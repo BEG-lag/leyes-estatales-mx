@@ -32,87 +32,87 @@ La presente Ley es de orden público, interés social y de observancia general. 
 
 Para los efectos de esta ley se entenderá por:
 
-Aire espirado: Aire proveniente de los pulmones de una persona, producto de la exhalación;
+I. Aire espirado: Aire proveniente de los pulmones de una persona, producto de la exhalación;
 
-Alcoholímetro: Aparato para medir la cantidad de alcohol presente en el aire espirado de una persona;
+II. Alcoholímetro: Aparato para medir la cantidad de alcohol presente en el aire espirado de una persona;
 
-Aliento alcohólico: Espiración de aire con contenido de 0.08 a 0.19 miligramos por litro;
+III. Aliento alcohólico: Espiración de aire con contenido de 0.08 a 0.19 miligramos por litro;
 
-Audiencia pública: Momento del proceso en el que el oficial calificador determina o no la existencia de una infracción administrativa y, en su caso, determina la sanción a ser aplicada;
+IV. Audiencia pública: Momento del proceso en el que el oficial calificador determina o no la existencia de una infracción administrativa y, en su caso, determina la sanción a ser aplicada;
 
-Auxiliar vial: Persona encargada de guiar el desplazamiento de los peatones en zonas donde pueda estar en riesgo su seguridad, así como indicar a peatones y vehículos, los momentos en que deben efectuar su desplazamiento;
+V. Auxiliar vial: Persona encargada de guiar el desplazamiento de los peatones en zonas donde pueda estar en riesgo su seguridad, así como indicar a peatones y vehículos, los momentos en que deben efectuar su desplazamiento;
 
-Boleta de infracción: Documento que consiste en el formato por medio del cual se comunican al presunto infractor los hechos que se le imputan y que pueden constituir faltas a esta Ley o alguno de sus reglamentos;
+VI. Boleta de infracción: Documento que consiste en el formato por medio del cual se comunican al presunto infractor los hechos que se le imputan y que pueden constituir faltas a esta Ley o alguno de sus reglamentos;
 
-Centro de Sanciones Administrativas: Área de la Dirección de Policía Vial Preventiva, donde se cumple el arresto administrativo;
+VII. Centro de Sanciones Administrativas: Área de la Dirección de Policía Vial Preventiva, donde se cumple el arresto administrativo;
 
-Ciclista: Persona que maneja o conduce una bicicleta, cualquiera que sea su clasificación;
+VIII. Ciclista: Persona que maneja o conduce una bicicleta, cualquiera que sea su clasificación;
 
-Concesión: Acto administrativo emitido por el Gobernador de acuerdo al interés público, mediante el cual faculta a las personas físicas y morales para explotar el servicio público de transporte;
+IX. Concesión: Acto administrativo emitido por el Gobernador de acuerdo al interés público, mediante el cual faculta a las personas físicas y morales para explotar el servicio público de transporte;
 
-Concesionario: Persona titular de los derechos de una concesión para explotar el servicio público de transporte;
+X. Concesionario: Persona titular de los derechos de una concesión para explotar el servicio público de transporte;
 
-Consejo Estatal: Consejo Estatal del Tránsito y Transporte;
+XI. Consejo Estatal: Consejo Estatal del Tránsito y Transporte;
 
-Detenido: Persona que es asegurada por la probable comisión de una infracción administrativa y puesta a disposición del oficial calificador;
+XII. Detenido: Persona que es asegurada por la probable comisión de una infracción administrativa y puesta a disposición del oficial calificador;
 
-Gobernador o Gobernadora: Persona titular del Poder Ejecutivo del estado de Zacatecas;
+XIII. Gobernador o Gobernadora: Persona titular del Poder Ejecutivo del estado de Zacatecas;
 
-Ley: Ley de Transporte, Tránsito y Vialidad del Estado de Zacatecas;
+XIV. Ley: Ley de Transporte, Tránsito y Vialidad del Estado de Zacatecas;
 
-Ley General: Ley General de Movilidad y Seguridad Vial;
+XV. Ley General: Ley General de Movilidad y Seguridad Vial;
 
-Licencia de conducir: Documento expedido por la Secretaría de Seguridad a fin de certificar que el conductor, tiene la capacidad física, los conocimientos y la habilidad necesaria para operar vehículos automotores;
+XVI. Licencia de conducir: Documento expedido por la Secretaría de Seguridad a fin de certificar que el conductor, tiene la capacidad física, los conocimientos y la habilidad necesaria para operar vehículos automotores;
 
-Medidas de alcohol en la sangre:
+XVII. Medidas de alcohol en la sangre:
 
-mg/L: Miligramos por litro.
+a) mg/L: Miligramos por litro.
 
-g/Dl: Gramos por decilitro;
+b) g/Dl: Gramos por decilitro;
 
-Movilidad: Conjunto de desplazamientos de personas, bienes y mercancías, a través de diversos modos, orientados a satisfacer las necesidades de las personas;
+XVIII. Movilidad: Conjunto de desplazamientos de personas, bienes y mercancías, a través de diversos modos, orientados a satisfacer las necesidades de las personas;
 
-Oficial calificador: Persona que conoce, califica y sanciona a las personas cuando cometen infracción que amerite arresto administrativo;
+XIX. Oficial calificador: Persona que conoce, califica y sanciona a las personas cuando cometen infracción que amerite arresto administrativo;
 
-Operador: La persona que tenga una concesión de transporte público o que sea trabajador del mismo;
+XX. Operador: La persona que tenga una concesión de transporte público o que sea trabajador del mismo;
 
-Persona peatona: La persona que transita a pie;
+XXI. Persona peatona: La persona que transita a pie;
 
-Planes: A los distintos Planes Integrales de Movilidad Urbana Sustentable de las zonas urbanas o conurbadas del Estado de Zacatecas;
+XXII. Planes: A los distintos Planes Integrales de Movilidad Urbana Sustentable de las zonas urbanas o conurbadas del Estado de Zacatecas;
 
-Prueba de alcoholemia: Análisis para determinar la presencia o no de alcohol en la sangre de una persona, puede ser directamente de la sangre, o indirectamente por la cantidad de alcohol presente en aire espirado por conductores de vehículos motorizados, y que en caso de ser positivo, cuantifica el nivel para aplicar las sanciones correspondientes;
+XXIII. Prueba de alcoholemia: Análisis para determinar la presencia o no de alcohol en la sangre de una persona, puede ser directamente de la sangre, o indirectamente por la cantidad de alcohol presente en aire espirado por conductores de vehículos motorizados, y que en caso de ser positivo, cuantifica el nivel para aplicar las sanciones correspondientes;
 
-Registro: Matriculación de los vehículos que circulen en el Estado de Zacatecas, operado e instituido por la Secretaría de Finanzas de Gobierno del Estado;
+XXIV. Registro: Matriculación de los vehículos que circulen en el Estado de Zacatecas, operado e instituido por la Secretaría de Finanzas de Gobierno del Estado;
 
-Reincidencia: La violación de la Ley o de sus reglamentos por la misma causa, en más de una ocasión, en el lapso de un año;
+XXV. Reincidencia: La violación de la Ley o de sus reglamentos por la misma causa, en más de una ocasión, en el lapso de un año;
 
-Reglamento General: Reglamento General de la Ley de Transporte, Tránsito y Vialidad del Estado de Zacatecas;
+XXVI. Reglamento General: Reglamento General de la Ley de Transporte, Tránsito y Vialidad del Estado de Zacatecas;
 
-Secretaría General: Secretaría General de Gobierno del Estado de Zacatecas;
+XXVII. Secretaría General: Secretaría General de Gobierno del Estado de Zacatecas;
 
-Secretaría de Seguridad: Secretaría de Seguridad Pública del Gobierno del Estado de Zacatecas;
+XXVIII. Secretaría de Seguridad: Secretaría de Seguridad Pública del Gobierno del Estado de Zacatecas;
 
-Seguridad vial: Conjunto de políticas y sistemas orientados a controlar los factores de riesgo, con el fin de prevenir y reducir las muertes y lesiones graves ocasionadas por siniestros de tránsito;
+XXIX. Seguridad vial: Conjunto de políticas y sistemas orientados a controlar los factores de riesgo, con el fin de prevenir y reducir las muertes y lesiones graves ocasionadas por siniestros de tránsito;
 
-Suspensión de derechos: A la suspensión temporal de los derechos derivados de licencias para conducir vehículos, permisos experimentales o de las concesiones para prestar servicios públicos de transporte;
+XXX. Suspensión de derechos: A la suspensión temporal de los derechos derivados de licencias para conducir vehículos, permisos experimentales o de las concesiones para prestar servicios públicos de transporte;
 
-Tránsito: la acción o efecto de desplazarse por la vía pública;
+XXXI. Tránsito: la acción o efecto de desplazarse por la vía pública;
 
-Transporte público: Al servicio de carga o pasajeros que se presta al público mediante el cobro de una tarifa, que deberá estar previamente autorizada por el Gobernador;
+XXXII. Transporte público: Al servicio de carga o pasajeros que se presta al público mediante el cobro de una tarifa, que deberá estar previamente autorizada por el Gobernador;
 
-UMA: Unidad de Medida y Actualización: es una referencia económica que sirve como base para calcular los pagos, obligaciones o multas, su valor actualizado se publica anualmente;
+XXXIII. UMA: Unidad de Medida y Actualización: es una referencia económica que sirve como base para calcular los pagos, obligaciones o multas, su valor actualizado se publica anualmente;
 
-Vehículo: Todo medio terrestre motorizado o de propulsión ya sea para carga o pasajeros, y
+XXXIV. Vehículo: Todo medio terrestre motorizado o de propulsión ya sea para carga o pasajeros, y
 
-Vías públicas:
+XXXV. Vías públicas:
 
-Las carreteras que constituyen la vía de comunicación de jurisdicción estatal, que siendo pavimentadas con cintas asfálticas o concreto hidráulico, construidas por el Estado o por los municipios, o confiadas al Estado por la Federación para su vigilancia, comunique a dos o más municipios y poblaciones;
+a) Las carreteras que constituyen la vía de comunicación de jurisdicción estatal, que siendo pavimentadas con cintas asfálticas o concreto hidráulico, construidas por el Estado o por los municipios, o confiadas al Estado por la Federación para su vigilancia, comunique a dos o más municipios y poblaciones;
 
-Los caminos que constituyen la vía de comunicación de jurisdicción estatal que comunica a las cabeceras municipales con las comunidades o que entronca con una carretera de jurisdicción estatal o federal, construidas por el Estado o por los municipios, o confiadas al Estado por la Federación para su vigilancia;
+b) Los caminos que constituyen la vía de comunicación de jurisdicción estatal que comunica a las cabeceras municipales con las comunidades o que entronca con una carretera de jurisdicción estatal o federal, construidas por el Estado o por los municipios, o confiadas al Estado por la Federación para su vigilancia;
 
-Las carreteras, caminos o calles construidos por los particulares con sus recursos propios, y
+c) Las carreteras, caminos o calles construidos por los particulares con sus recursos propios, y
 
-Las avenidas, calles, calzadas, paseos, plazas, puentes peatonales y demás lugares de tránsito público.
+d) Las avenidas, calles, calzadas, paseos, plazas, puentes peatonales y demás lugares de tránsito público.
 
 ###### Artículo 3.
 
@@ -156,135 +156,135 @@ Todos los miembros de las distintas corporaciones policiales, estarán obligados
 
 Compete la aplicación de la presente Ley a las siguientes autoridades:
 
-Al Gobernador;
+I. Al Gobernador;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2017*
 
-A la Secretaría General;
+II. A la Secretaría General;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2017*
 
-A la Secretaría de Finanzas;
+III. A la Secretaría de Finanzas;
 
-A los Recaudadores de Rentas que dependan de la Secretaría de Finanzas;
+IV. A los Recaudadores de Rentas que dependan de la Secretaría de Finanzas;
 
 *REFORMADA, P.O. 10 DE AGOSTO DE 2024*
 
-A la Secretaría de Seguridad y sus áreas de Policía Vial Preventiva y Centro de Sanciones Administrativas;
+V. A la Secretaría de Seguridad y sus áreas de Policía Vial Preventiva y Centro de Sanciones Administrativas;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2017*
 
-A la Secretaría de Economía;
+VI. A la Secretaría de Economía;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2017*
 
-A la Secretaría del Agua y Medio Ambiente;
+VII. A la Secretaría del Agua y Medio Ambiente;
 
-(DEROGADA, P.O. 31 DE MAYO DE 2017)
+VIII. (DEROGADA, P.O. 31 DE MAYO DE 2017)
 
-(DEROGADA, P.O. 31 DE MAYO DE 2017)
+IX. (DEROGADA, P.O. 31 DE MAYO DE 2017)
 
-A los Ayuntamientos.
+X. A los Ayuntamientos.
 
 ###### Artículo 10.
 
 Serán auxiliares de las autoridades anteriores:
 
-La Policía Ministerial del Estado;
+I. La Policía Ministerial del Estado;
 
-La Policía Estatal;
+II. La Policía Estatal;
 
-La Policía Preventiva de los Municipios;
-
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
-
-El Instituto Zacatecano de Ciencias Forenses de la Fiscalía General de Justicia del Estado y el personal dependiente del mismo;
-
-El Consejo Estatal, y
+III. La Policía Preventiva de los Municipios;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2017*
 
-La Secretaría de Desarrollo Urbano, Vivienda y Ordenamiento Territorial.
+IV. El Instituto Zacatecano de Ciencias Forenses de la Fiscalía General de Justicia del Estado y el personal dependiente del mismo;
+
+V. El Consejo Estatal, y
+
+*REFORMADA, P.O. 31 DE MAYO DE 2017*
+
+VI. La Secretaría de Desarrollo Urbano, Vivienda y Ordenamiento Territorial.
 
 ###### Artículo 11.
 
 Son atribuciones del Gobernador:
 
-Reglamentar, instituir, organizar y controlar el financiamiento del Registro;
+I. Reglamentar, instituir, organizar y controlar el financiamiento del Registro;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2017*
 
-Coordinar y ejercer el mando supremo de las instituciones policiales, incluidas las encargadas del tránsito y la seguridad vial, con base en lo dispuesto por la Constitución Política del Estado, organizarlas y movilizarlas conforme a las necesidades y requerimientos que demande el interés público;
+II. Coordinar y ejercer el mando supremo de las instituciones policiales, incluidas las encargadas del tránsito y la seguridad vial, con base en lo dispuesto por la Constitución Política del Estado, organizarlas y movilizarlas conforme a las necesidades y requerimientos que demande el interés público;
 
-Celebrar convenios de coordinación en materia de tránsito de vehículos y transporte público con las otras entidades federativas y municipios del Estado;
+III. Celebrar convenios de coordinación en materia de tránsito de vehículos y transporte público con las otras entidades federativas y municipios del Estado;
 
-(DEROGADA, P.O. 31 DE MAYO DE 2017)
+IV. (DEROGADA, P.O. 31 DE MAYO DE 2017)
 
-Convocar a concurso para el otorgamiento de concesiones sobre la prestación del servicio público de transporte en cualquiera de sus modalidades;
+V. Convocar a concurso para el otorgamiento de concesiones sobre la prestación del servicio público de transporte en cualquiera de sus modalidades;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2017*
 
-Participar en las Sesiones del Consejo Estatal, cuando así lo estime necesario;
+VI. Participar en las Sesiones del Consejo Estatal, cuando así lo estime necesario;
 
-Con base en la Ley, otorgar, cancelar, modificar, autorizar la transmisión, suspender o revocar las concesiones de explotación del servicio público de transporte en cualquiera de sus modalidades;
+VII. Con base en la Ley, otorgar, cancelar, modificar, autorizar la transmisión, suspender o revocar las concesiones de explotación del servicio público de transporte en cualquiera de sus modalidades;
 
-Otorgar y revocar el número de concesiones del servicio público de transporte;
+VIII. Otorgar y revocar el número de concesiones del servicio público de transporte;
 
-Establecer, administrar y aplicar programas de educación vial y de mejoramiento ambiental en relación con el servicio público de transporte;
+IX. Establecer, administrar y aplicar programas de educación vial y de mejoramiento ambiental en relación con el servicio público de transporte;
 
-Programar el fomento y estímulo para la conservación, renovación y mejoramiento tecnológico del parque vehicular de concesionarios y permisionarios;
+X. Programar el fomento y estímulo para la conservación, renovación y mejoramiento tecnológico del parque vehicular de concesionarios y permisionarios;
 
-Aprobar las tarifas del servicio público de transporte;
+XI. Aprobar las tarifas del servicio público de transporte;
 
-Establecer las medidas necesarias para evitar que en la prestación del servicio público de transporte se efectúen prácticas monopólicas o de competencia desleal o que afecten la prestación general, regular, la seguridad y la eficiencia de tal servicio;
+XII. Establecer las medidas necesarias para evitar que en la prestación del servicio público de transporte se efectúen prácticas monopólicas o de competencia desleal o que afecten la prestación general, regular, la seguridad y la eficiencia de tal servicio;
 
 *REFORMADA, P.O. 4 DE OCTUBRE DE 2025*
 
-Promover, impulsar e implementar programas tendientes a fomentar el uso del transporte no motorizado, el uso de la bicicleta como medio de transporte alternativo y no contaminante, en colaboración con las autoridades municipales, lo anterior debe ser prioridad en la planeación y ejecución de acciones en favor de peatones y ciclistas;
+XIII. Promover, impulsar e implementar programas tendientes a fomentar el uso del transporte no motorizado, el uso de la bicicleta como medio de transporte alternativo y no contaminante, en colaboración con las autoridades municipales, lo anterior debe ser prioridad en la planeación y ejecución de acciones en favor de peatones y ciclistas;
 
 *REUBICADA [N. DE E. ANTES FRACCIÓN XIII], P.O. 4 DE OCTUBRE DE 2025*
 
-Promover la más amplia participación ciudadana que sea posible en el análisis y propuestas de solución de los problemas de tránsito y transporte. También, instituir mecanismos de consulta popular para mejorar el servicio público de transporte;
+XIV. Promover la más amplia participación ciudadana que sea posible en el análisis y propuestas de solución de los problemas de tránsito y transporte. También, instituir mecanismos de consulta popular para mejorar el servicio público de transporte;
 
 *REUBICADA [N. DE E. ANTES FRACCIÓN XIV], P.O. 4 DE OCTUBRE DE 2025*
 
-Impulsar que en el servicio público de transporte de pasajeros se destinen espacios para personas con discapacidad, personas adultas mayores y mujeres gestantes;
+XV. Impulsar que en el servicio público de transporte de pasajeros se destinen espacios para personas con discapacidad, personas adultas mayores y mujeres gestantes;
 
 *REUBICADA [N. DE E. ANTES FRACCIÓN XV], P.O. 4 DE OCTUBRE DE 2025*
 
-Otorgar concesiones o permisos experimentales de arrastre, guarda y custodia de vehículos, así como autorizar las tarifas correspondientes;
+XVI. Otorgar concesiones o permisos experimentales de arrastre, guarda y custodia de vehículos, así como autorizar las tarifas correspondientes;
 
 *REUBICADA [N. DE E. ANTES FRACCIÓN XVI], P.O. 4 DE OCTUBRE DE 2025*
 
-Aprobar las nuevas modalidades del servicio público de transporte, derivadas de los avances tecnológicos;
+XVII. Aprobar las nuevas modalidades del servicio público de transporte, derivadas de los avances tecnológicos;
 
 *REUBICADA [N. DE E. ANTES FRACCIÓN XVII], P.O. 4 DE OCTUBRE DE 2025*
 
-Ordenar la inspección y vigilancia necesarias a fin de que las concesiones y permisos experimentales cumplan con las óptimas condiciones de higiene, comodidad y seguridad en la prestación del servicio público de transporte;
+XVIII. Ordenar la inspección y vigilancia necesarias a fin de que las concesiones y permisos experimentales cumplan con las óptimas condiciones de higiene, comodidad y seguridad en la prestación del servicio público de transporte;
 
 *REFORMADA Y REUBICADA, [N. DE E. ANTES FRACCIÓN XVIII] P.O. 4 DE OCTUBRE DE 2025*
 
-Promover e impulsar los programas tendientes a la profesionalización del personal de tránsito y seguridad vial y, en su caso, coadyuvar con las instituciones que pretendan dicho propósito;
+XIX. Promover e impulsar los programas tendientes a la profesionalización del personal de tránsito y seguridad vial y, en su caso, coadyuvar con las instituciones que pretendan dicho propósito;
 
 *REUBICADA [N. DE E. ANTES FRACCIÓN XIX], P.O. 4 DE OCTUBRE DE 2025*
 
-Decretar, provisional o definitivamente, la intervención del Estado en la prestación de los servicios públicos de transporte, cuando así lo exija el interés social;
+XX. Decretar, provisional o definitivamente, la intervención del Estado en la prestación de los servicios públicos de transporte, cuando así lo exija el interés social;
 
 *REFORMADA Y REUBICADA, [N. DE E. ANTES FRACCIÓN XX] P.O. 4 DE OCTUBRE DE 2025*
 
-Modificar, previa audiencia de los interesados, los itinerarios o rutas, los horarios y frecuencias de vehículos, tomando en cuenta el interés público, las áreas de riesgo para las mujeres y la demanda de transporte;
+XXI. Modificar, previa audiencia de los interesados, los itinerarios o rutas, los horarios y frecuencias de vehículos, tomando en cuenta el interés público, las áreas de riesgo para las mujeres y la demanda de transporte;
 
 *REFORMADA Y REUBICADA, [N. DE E. ANTES FRACCIÓN XXI] P.O. 4 DE OCTUBRE DE 2025*
 
-Aprobar los Planes y su instrumentación en las zonas urbanas o conurbadas de conformidad a lo que se establezca en los reglamentos de la presente Ley;
+XXII. Aprobar los Planes y su instrumentación en las zonas urbanas o conurbadas de conformidad a lo que se establezca en los reglamentos de la presente Ley;
 
 *ADICIONADA, P.O. 4 DE OCTUBRE DE 2025*
 
-Establecer las medidas necesarias para la prevención, atención y eliminación de la violencia contra las mujeres usuarias del trasporte público, y
+XXIII. Establecer las medidas necesarias para la prevención, atención y eliminación de la violencia contra las mujeres usuarias del trasporte público, y
 
 *REUBICADA [N. DE E. ANTES FRACCIÓN XXII], P.O. 4 DE OCTUBRE DE 2025*
 
-Las demás que expresa o tácitamente le otorga la presente Ley y otras disposiciones legales.
+XXIV. Las demás que expresa o tácitamente le otorga la presente Ley y otras disposiciones legales.
 
 ###### Artículo 12.
 
@@ -292,89 +292,89 @@ Las demás que expresa o tácitamente le otorga la presente Ley y otras disposic
 
 Son atribuciones de la Secretaría General:
 
-Auxiliar al Gobernador en el cumplimiento de las atribuciones que la Ley le señale en materia de transporte;
+I. Auxiliar al Gobernador en el cumplimiento de las atribuciones que la Ley le señale en materia de transporte;
 
-Vigilar, supervisar y promover lo necesario, en la esfera de su competencia, para el cabal cumplimiento de lo ordenado por esta Ley;
-
-*REFORMADA, P.O. 4 DE OCTUBRE DE 2025*
-
-Proponer al Gobernador las políticas públicas y programas en materia de transporte que a éste corresponda establecer, en las que incorpore la perspectiva de género y se consideren las necesarias para la prevención, atención y eliminación de la violencia contra las mujeres;
-
-Coordinar con los concesionarios y permisionarios la elaboración de programas que tiendan a mejorar el desarrollo del transporte público en Zacatecas;
-
-Presidir, las sesiones del Consejo Estatal cuando no las presida el Gobernador;
-
-Proponer al Gobernador los dictámenes de procedencia, conforme a esta Ley, respecto del otorgamiento, modificación, renovación, transmisión, suspensión, revocación o cancelación de concesiones y permisos experimentales de transporte público;
-
-Tramitar los procedimientos que en la materia, le corresponda resolver al Gobernador y presentar a éste los proyectos de resolución correspondientes;
-
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
-
-Recibir, tramitar e instruir el procedimiento para el otorgamiento, modificación, renovación, transmisión, suspensión, revocación y cancelación de concesiones y permisos experimentales del servicio público de transporte;
-
-Proponer al Gobernador los acuerdos administrativos para la suspensión y revocación de las concesiones del servicio público de transporte, y
-
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
-
-Organizar, controlar y vigilar el servicio público de transporte en el Estado, con las pautas generales que señale el Gobernador;
-
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
-
-Participar, en coordinación con la Secretaría de Desarrollo Urbano, Vivienda y Ordenamiento Territorial, en la elaboración y actualización de los Planes;
+II. Vigilar, supervisar y promover lo necesario, en la esfera de su competencia, para el cabal cumplimiento de lo ordenado por esta Ley;
 
 *REFORMADA, P.O. 4 DE OCTUBRE DE 2025*
 
-Realizar los estudios necesarios para adecuar el servicio público de transporte de acuerdo con las necesidades sociales considerando las áreas de riesgo para las mujeres;
+III. Proponer al Gobernador las políticas públicas y programas en materia de transporte que a éste corresponda establecer, en las que incorpore la perspectiva de género y se consideren las necesarias para la prevención, atención y eliminación de la violencia contra las mujeres;
+
+IV. Coordinar con los concesionarios y permisionarios la elaboración de programas que tiendan a mejorar el desarrollo del transporte público en Zacatecas;
+
+V. Presidir, las sesiones del Consejo Estatal cuando no las presida el Gobernador;
+
+VI. Proponer al Gobernador los dictámenes de procedencia, conforme a esta Ley, respecto del otorgamiento, modificación, renovación, transmisión, suspensión, revocación o cancelación de concesiones y permisos experimentales de transporte público;
+
+VII. Tramitar los procedimientos que en la materia, le corresponda resolver al Gobernador y presentar a éste los proyectos de resolución correspondientes;
+
+*REFORMADA, P.O. 31 DE MAYO DE 2017*
+
+VIII. Recibir, tramitar e instruir el procedimiento para el otorgamiento, modificación, renovación, transmisión, suspensión, revocación y cancelación de concesiones y permisos experimentales del servicio público de transporte;
+
+IX. Proponer al Gobernador los acuerdos administrativos para la suspensión y revocación de las concesiones del servicio público de transporte, y
+
+*REFORMADA, P.O. 31 DE MAYO DE 2017*
+
+X. Organizar, controlar y vigilar el servicio público de transporte en el Estado, con las pautas generales que señale el Gobernador;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Organizar programas de aplicación permanente de:
+XI. Participar, en coordinación con la Secretaría de Desarrollo Urbano, Vivienda y Ordenamiento Territorial, en la elaboración y actualización de los Planes;
 
-Capacitación, profesionalización y actualización de conocimiento de los conductores de vehículos del servicio público de transporte;
+*REFORMADA, P.O. 4 DE OCTUBRE DE 2025*
 
-Transparencia, rendición de cuentas y combate a la corrupción dentro de los procedimientos para el otorgamiento, modificación, renovación, transmisión, suspensión, revocación o cancelación de concesiones y permisos experimentales de transporte público;
+XII. Realizar los estudios necesarios para adecuar el servicio público de transporte de acuerdo con las necesidades sociales considerando las áreas de riesgo para las mujeres;
 
-Preservación del medio ambiente en la prestación del servicio público del transporte a través del fomento de tecnologías y fuentes de energía alternativas en colaboración con la Secretaría del Agua y Medio Ambiente y la Secretaría de Economía, y
+*ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Respeto a los derechos de los niños, adultos mayores, mujeres gestantes y personas con discapacidad para acceder al servicio público de transporte;
+XIII. Organizar programas de aplicación permanente de:
+
+a) Capacitación, profesionalización y actualización de conocimiento de los conductores de vehículos del servicio público de transporte;
+
+b) Transparencia, rendición de cuentas y combate a la corrupción dentro de los procedimientos para el otorgamiento, modificación, renovación, transmisión, suspensión, revocación o cancelación de concesiones y permisos experimentales de transporte público;
+
+c) Preservación del medio ambiente en la prestación del servicio público del transporte a través del fomento de tecnologías y fuentes de energía alternativas en colaboración con la Secretaría del Agua y Medio Ambiente y la Secretaría de Economía, y
+
+d) Respeto a los derechos de los niños, adultos mayores, mujeres gestantes y personas con discapacidad para acceder al servicio público de transporte;
 
 *REFORMADO, P.O. 4 DE OCTUBRE DE 2025*
 
-Promover el uso de la bicicleta como medio de transporte alternativo a los medios de transporte motorizados, así como de su uso deportivo y recreativo para mejorar la salud pública, de sustitución de energéticos para el mejoramiento del ambiente y de desarrollo sustentable; dichos programas deben incluir la seguridad en la vía pública a las personas que se desplazan en bicicleta.
+e) Promover el uso de la bicicleta como medio de transporte alternativo a los medios de transporte motorizados, así como de su uso deportivo y recreativo para mejorar la salud pública, de sustitución de energéticos para el mejoramiento del ambiente y de desarrollo sustentable; dichos programas deben incluir la seguridad en la vía pública a las personas que se desplazan en bicicleta.
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Imponer las sanciones aplicables a los infractores de esta Ley y los reglamentos que deriven de las atribuciones que la misma otorga, dentro del ámbito de su competencia.
+XIV. Imponer las sanciones aplicables a los infractores de esta Ley y los reglamentos que deriven de las atribuciones que la misma otorga, dentro del ámbito de su competencia.
 
 Para efectos de lo dispuesto en esta fracción, los mencionados reglamentos precisarán los servidores públicos que puedan ejercer la facultad sancionadora;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Actuar como árbitro o mediador en los conflictos que se susciten entre los concesionarios y permisionarios del transporte público, cuando unos u otros lo soliciten por escrito; pero en caso de no ser posible llegar a un acuerdo conciliatorio, proceder con apego estricto a lo ordenado por la Ley y sus reglamentos;
+XV. Actuar como árbitro o mediador en los conflictos que se susciten entre los concesionarios y permisionarios del transporte público, cuando unos u otros lo soliciten por escrito; pero en caso de no ser posible llegar a un acuerdo conciliatorio, proceder con apego estricto a lo ordenado por la Ley y sus reglamentos;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Con la aprobación del Gobernador, expedir el Manual de Organización y Procedimientos, los acuerdos y circulares de carácter interno en materia de servicio público de transporte.
+XVI. Con la aprobación del Gobernador, expedir el Manual de Organización y Procedimientos, los acuerdos y circulares de carácter interno en materia de servicio público de transporte.
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Determinar los exámenes médicos y de conocimientos en la materia a que deban sujetarse el conductor de un vehículo del servicio público de transporte, así como el procedimiento para ser acreditado;
+XVII. Determinar los exámenes médicos y de conocimientos en la materia a que deban sujetarse el conductor de un vehículo del servicio público de transporte, así como el procedimiento para ser acreditado;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Vigilar la estricta observancia de las tarifas del servicio público de transporte;
+XVIII. Vigilar la estricta observancia de las tarifas del servicio público de transporte;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Vigilar y evitar prácticas monopólicas o de competencia desleal en el transporte público;
+XIX. Vigilar y evitar prácticas monopólicas o de competencia desleal en el transporte público;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Fungir como instancia conciliadora en los conflictos que se generen entre concesionarios y particulares, derivados de la prestación del servicio, y
+XX. Fungir como instancia conciliadora en los conflictos que se generen entre concesionarios y particulares, derivados de la prestación del servicio, y
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Las demás que le atribuyan la presente Ley y sus reglamentos.
+XXI. Las demás que le atribuyan la presente Ley y sus reglamentos.
 
 ###### Artículo 13.
 
@@ -382,17 +382,17 @@ Las demás que le atribuyan la presente Ley y sus reglamentos.
 
 Son atribuciones de la Secretaría de Finanzas:
 
-Expedir placas, tarjetas, calcomanías y demás signos de identificación que por la naturaleza de los vehículos y condiciones de prestación de los servicios, se consideren necesarios;
+I. Expedir placas, tarjetas, calcomanías y demás signos de identificación que por la naturaleza de los vehículos y condiciones de prestación de los servicios, se consideren necesarios;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2017*
 
-Controlar el Registro de vehículos dados de alta en el Estado y mantenerlo actualizado, en coordinación con la Secretaría de Seguridad;
+II. Controlar el Registro de vehículos dados de alta en el Estado y mantenerlo actualizado, en coordinación con la Secretaría de Seguridad;
 
-Diseñar y emitir los formatos para el control vehicular, conforme a los lineamientos y normas correspondientes;
+III. Diseñar y emitir los formatos para el control vehicular, conforme a los lineamientos y normas correspondientes;
 
-Recaudar los diversos conceptos tributarios que deberán cubrir las personas, en materia de servicios de tránsito y transporte a que se refiere la presente Ley, y
+IV. Recaudar los diversos conceptos tributarios que deberán cubrir las personas, en materia de servicios de tránsito y transporte a que se refiere la presente Ley, y
 
-Las demás que establezca la presente Ley.
+V. Las demás que establezca la presente Ley.
 
 ###### Artículo 14.
 
@@ -402,117 +402,117 @@ Son atribuciones de la Secretaría de Seguridad:
 
 *REFORMADA, P.O. 4 DE OCTUBRE DE 2025*
 
-Planear, organizar, controlar y vigilar el tránsito y la seguridad vial dentro del Estado para garantizar el libre tránsito y la seguridad de las personas, debiendo favorecer en todo momento a la persona, los grupos en situación de vulnerabilidad y sus necesidades, garantizando la prioridad en el uso y disposición de las vías, de acuerdo con la jerarquía de la movilidad establecida en el artículo 6 de la Ley General de Movilidad y Seguridad Vial;
+I. Planear, organizar, controlar y vigilar el tránsito y la seguridad vial dentro del Estado para garantizar el libre tránsito y la seguridad de las personas, debiendo favorecer en todo momento a la persona, los grupos en situación de vulnerabilidad y sus necesidades, garantizando la prioridad en el uso y disposición de las vías, de acuerdo con la jerarquía de la movilidad establecida en el artículo 6 de la Ley General de Movilidad y Seguridad Vial;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2017*
 
-Coordinar y ejercer el mando de la institución policial encargada del tránsito y la seguridad vial en el Estado, para organizarla y movilizarla, conforme a las necesidades y requerimientos del interés público, sin menoscabo de las atribuciones de mando supremo de las instituciones policiales que ejerza el Gobernador del Estado;
+II. Coordinar y ejercer el mando de la institución policial encargada del tránsito y la seguridad vial en el Estado, para organizarla y movilizarla, conforme a las necesidades y requerimientos del interés público, sin menoscabo de las atribuciones de mando supremo de las instituciones policiales que ejerza el Gobernador del Estado;
 
-Fijar y conducir las políticas públicas en materia de tránsito y vialidad y vigilar el cumplimiento de la presente Ley en su respectiva competencia;
+III. Fijar y conducir las políticas públicas en materia de tránsito y vialidad y vigilar el cumplimiento de la presente Ley en su respectiva competencia;
 
-Promover programas de educación vial y prevención de hechos de tránsito;
+IV. Promover programas de educación vial y prevención de hechos de tránsito;
 
-Garantizar la seguridad de las personas que utilicen la vialidad a fin de manifestar sus ideas, demandas o peticiones ante la autoridad competente, y
+V. Garantizar la seguridad de las personas que utilicen la vialidad a fin de manifestar sus ideas, demandas o peticiones ante la autoridad competente, y
 
 *REFORMADA, P.O. 31 DE MAYO DE 2017*
 
-Establecer programas y lineamientos de acuerdo con las normas estatales y federales aplicables al ingreso, permanencia, promoción, profesionalización, cese o remoción de los integrantes de la corporación de policía encargada del tránsito y la seguridad vial del Estado;
+VI. Establecer programas y lineamientos de acuerdo con las normas estatales y federales aplicables al ingreso, permanencia, promoción, profesionalización, cese o remoción de los integrantes de la corporación de policía encargada del tránsito y la seguridad vial del Estado;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Vigilar el estricto cumplimiento de esta Ley, sus reglamentos y demás disposiciones legales relacionadas;
+VII. Vigilar el estricto cumplimiento de esta Ley, sus reglamentos y demás disposiciones legales relacionadas;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Participar, en coordinación con la Secretaría de Desarrollo Urbano, Vivienda y Ordenamiento Territorial, en la elaboración y actualización de los Planes;
+VIII. Participar, en coordinación con la Secretaría de Desarrollo Urbano, Vivienda y Ordenamiento Territorial, en la elaboración y actualización de los Planes;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Realizar los estudios necesarios para mejorar el tránsito y la seguridad vial de acuerdo con las necesidades sociales;
+IX. Realizar los estudios necesarios para mejorar el tránsito y la seguridad vial de acuerdo con las necesidades sociales;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Instrumentar en coordinación con otras dependencias y con los Municipios, programas y campañas permanentes de:
+X. Instrumentar en coordinación con otras dependencias y con los Municipios, programas y campañas permanentes de:
 
-Capacitación, profesionalización y actualización de conocimiento del personal bajo su mando;
+a) Capacitación, profesionalización y actualización de conocimiento del personal bajo su mando;
 
-Transparencia, rendición de cuentas y combate a la corrupción en las unidades administrativas, corporaciones y los elementos de policía encargados del tránsito y la seguridad vial;
+b) Transparencia, rendición de cuentas y combate a la corrupción en las unidades administrativas, corporaciones y los elementos de policía encargados del tránsito y la seguridad vial;
 
-Educación vial y cortesía urbana;
+c) Educación vial y cortesía urbana;
 
-Prevención de hechos de tránsito y medidas de seguridad vial;
+d) Prevención de hechos de tránsito y medidas de seguridad vial;
 
 *REFORMADO, P.O. 10 DE AGOSTO DE 2024*
 
-Preservación del medio ambiente en materia de tránsito y vialidad,
+e) Preservación del medio ambiente en materia de tránsito y vialidad,
 
 *REFORMADO, P.O. 10 DE AGOSTO DE 2024*
 
-Respeto a los derechos de los niños, adultos mayores, mujeres gestantes y personas con discapacidad, incluyendo las medidas de infraestructura vial que permitan hacer efectivos tales derechos, y
+f) Respeto a los derechos de los niños, adultos mayores, mujeres gestantes y personas con discapacidad, incluyendo las medidas de infraestructura vial que permitan hacer efectivos tales derechos, y
 
 *ADICIONADO, P.O. 10 DE AGOSTO DE 2024*
 
-Implementar programas integrales de información, educación e investigación en materia de sensibilización y formación sobre movilidad y seguridad vial con enfoque especial en prevención, conforme los criterios establecidos en la Ley General.
+g) Implementar programas integrales de información, educación e investigación en materia de sensibilización y formación sobre movilidad y seguridad vial con enfoque especial en prevención, conforme los criterios establecidos en la Ley General.
 
 Para prevenir muertes y lesiones graves por siniestros viales, se implementará un programa específico en coordinación con la Secretaría de Salud del Estado;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Proponer a las instancias correspondientes, alternativas que permitan una mejor utilización de las vías públicas, agilizar el tránsito de las mismas y disminuir los índices de contaminación ambiental producidos por el tránsito de vehículos;
+XI. Proponer a las instancias correspondientes, alternativas que permitan una mejor utilización de las vías públicas, agilizar el tránsito de las mismas y disminuir los índices de contaminación ambiental producidos por el tránsito de vehículos;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Expedir licencias para el manejo de vehículos;
+XII. Expedir licencias para el manejo de vehículos;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Imponer las sanciones aplicables a los infractores de esta Ley y los reglamentos que deriven de las atribuciones que la misma otorga, dentro del ámbito de su competencia.
+XIII. Imponer las sanciones aplicables a los infractores de esta Ley y los reglamentos que deriven de las atribuciones que la misma otorga, dentro del ámbito de su competencia.
 
 Para efectos de lo dispuesto en esta fracción, los mencionados reglamentos precisarán los servidores públicos que puedan ejercer la facultad sancionadora;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Con la aprobación del Gobernador, expedir el Manual de Organización y Procedimientos, los acuerdos y circulares de carácter interno respecto a las atribuciones que esta Ley y los reglamentos le otorgan;
+XIV. Con la aprobación del Gobernador, expedir el Manual de Organización y Procedimientos, los acuerdos y circulares de carácter interno respecto a las atribuciones que esta Ley y los reglamentos le otorgan;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Imponer y aplicar las correcciones disciplinarias al personal operativo, que infrinja las disposiciones contenidas en la presente Ley, sus reglamentos y normas de aplicación general a todas las instituciones policiales del Estado;
+XV. Imponer y aplicar las correcciones disciplinarias al personal operativo, que infrinja las disposiciones contenidas en la presente Ley, sus reglamentos y normas de aplicación general a todas las instituciones policiales del Estado;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Poner a disposición de las autoridades competentes, a los conductores, vehículos y objetos, cuando de los hechos se considere que se ha cometido un delito;
+XVI. Poner a disposición de las autoridades competentes, a los conductores, vehículos y objetos, cuando de los hechos se considere que se ha cometido un delito;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Establecer los operativos de prevención de hechos de tránsito, en puntos aleatorios en las vialidades;
+XVII. Establecer los operativos de prevención de hechos de tránsito, en puntos aleatorios en las vialidades;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Operar y alimentar una base de datos en relación con los hechos de tránsito, infracciones a la Ley y a los reglamentos de conductores de vehículos;
+XVIII. Operar y alimentar una base de datos en relación con los hechos de tránsito, infracciones a la Ley y a los reglamentos de conductores de vehículos;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Ejecutar medidas necesarias para el correcto y eficaz desarrollo de sus funciones;
+XIX. Ejecutar medidas necesarias para el correcto y eficaz desarrollo de sus funciones;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Ejecutar acciones tendientes al mejoramiento del tránsito y la seguridad vial;
+XX. Ejecutar acciones tendientes al mejoramiento del tránsito y la seguridad vial;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Ejecutar las resoluciones que emita el Consejo de Honor y Justicia de las Instituciones Policiales del Estado;
+XXI. Ejecutar las resoluciones que emita el Consejo de Honor y Justicia de las Instituciones Policiales del Estado;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Colocar, conservar y mejorar el sistema de señales preventivas, restrictivas, informativas y dispositivos de control, de acuerdo con la utilidad de cada vía, las necesidades de cada centro de población y la afluencia vehicular;
+XXII. Colocar, conservar y mejorar el sistema de señales preventivas, restrictivas, informativas y dispositivos de control, de acuerdo con la utilidad de cada vía, las necesidades de cada centro de población y la afluencia vehicular;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Expedir permisos de carga y descarga, para conducir sin placas o sin tarjeta de circulación, de placas para demostración de vehículos nuevos y los demás que establezcan los reglamentos para garantizar el libre tránsito y la seguridad vial; y
+XXIII. Expedir permisos de carga y descarga, para conducir sin placas o sin tarjeta de circulación, de placas para demostración de vehículos nuevos y los demás que establezcan los reglamentos para garantizar el libre tránsito y la seguridad vial; y
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2017*
 
-Las demás que le atribuyan la presente Ley y sus reglamentos.
+XXIV. Las demás que le atribuyan la presente Ley y sus reglamentos.
 
 ###### Artículo 15.
 
@@ -560,25 +560,25 @@ En cuanto a las funciones de la Secretaría de Seguridad, a través de los Regla
 
 *REFORMADA, P.O. 31 DE MAYO DE 2017*
 
-La estructura orgánica, jerárquica, línea de mando y los rangos;
+I. La estructura orgánica, jerárquica, línea de mando y los rangos;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2017*
 
-El régimen disciplinario y las correcciones;
+II. El régimen disciplinario y las correcciones;
 
-Obligaciones;
+III. Obligaciones;
 
-Responsabilidades;
+IV. Responsabilidades;
 
-Atribuciones;
+V. Atribuciones;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2017*
 
-Los servidores públicos que estén facultados para detener la marcha de un vehículo e imponer las sanciones y medios de apremio a que se refiere esta ley, así como su procedimiento;
+VI. Los servidores públicos que estén facultados para detener la marcha de un vehículo e imponer las sanciones y medios de apremio a que se refiere esta ley, así como su procedimiento;
 
-Procedimiento para la atención a hechos de tránsito, y
+VII. Procedimiento para la atención a hechos de tránsito, y
 
-Procedimiento para remover objetos de la vialidad.
+VIII. Procedimiento para remover objetos de la vialidad.
 
 ###### Artículo 19.
 
@@ -586,15 +586,15 @@ Son atribuciones de los Ayuntamientos:
 
 *REFORMADA, P.O. 31 DE MAYO DE 2017*
 
-El tránsito y la seguridad vial dentro de su ámbito competencial de acuerdo a lo dispuesto en la presente Ley, cuando se hayan cubierto los requisitos constitucionales para ejercer dichas funciones;
+I. El tránsito y la seguridad vial dentro de su ámbito competencial de acuerdo a lo dispuesto en la presente Ley, cuando se hayan cubierto los requisitos constitucionales para ejercer dichas funciones;
 
-Auxiliar al Ejecutivo del Estado en el cumplimiento de sus atribuciones y para integrar el Registro;
+II. Auxiliar al Ejecutivo del Estado en el cumplimiento de sus atribuciones y para integrar el Registro;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2017*
 
-Someter a los procesos de selección, ingreso, formación, actualización, capacitación, permanencia, evaluación, reconocimiento, certificación y registro de los servidores públicos de las instituciones de seguridad pública, a los agentes o policías municipales que cumplan con las funciones de tránsito y seguridad vial, quienes se regirán por los principios de legalidad, objetividad, eficiencia, profesionalismo, honradez y respeto a los derechos humanos;
+III. Someter a los procesos de selección, ingreso, formación, actualización, capacitación, permanencia, evaluación, reconocimiento, certificación y registro de los servidores públicos de las instituciones de seguridad pública, a los agentes o policías municipales que cumplan con las funciones de tránsito y seguridad vial, quienes se regirán por los principios de legalidad, objetividad, eficiencia, profesionalismo, honradez y respeto a los derechos humanos;
 
-Las demás que señale la presente Ley, los reglamentos y otras disposiciones legales.
+IV. Las demás que señale la presente Ley, los reglamentos y otras disposiciones legales.
 
 ###### Artículo 20.
 
@@ -614,19 +614,19 @@ Para los efectos de esta Ley y sus reglamentos se entiende por vehículo todo me
 
 Para los efectos de esta Ley y su reglamentación los vehículos se clasifican de acuerdo a:
 
-Su tipo;
+I. Su tipo;
 
-Su peso;
+II. Su peso;
 
-De Uso Oficial;
+III. De Uso Oficial;
 
-De seguridad, y
+IV. De seguridad, y
 
-El servicio a que estén destinados:
+V. El servicio a que estén destinados:
 
-De uso privado. Los utilizados en el transporte de personas u objetos, para satisfacer las necesidades particulares de sus propietarios o poseedores legales, ya sean de personas físicas o morales sin que dicho transporte constituya de manera alguna actividad remunerada, y
+a) De uso privado. Los utilizados en el transporte de personas u objetos, para satisfacer las necesidades particulares de sus propietarios o poseedores legales, ya sean de personas físicas o morales sin que dicho transporte constituya de manera alguna actividad remunerada, y
 
-De transporte público. Los destinados al de transporte de personas o cosas mediante concesión otorgada por el Gobernador.
+b) De transporte público. Los destinados al de transporte de personas o cosas mediante concesión otorgada por el Gobernador.
 
 ###### Artículo 23.
 
@@ -670,63 +670,63 @@ Serán obligaciones y derechos de los ciclistas:
 
 *ADICIONADA, P.O. 23 DE NOVIEMBRE DE 2019*
 
-Respetar las disposiciones legales y reglamentarias, las señales de tránsito y las indicaciones de los elementos de la Secretaría de Seguridad Pública responsables de vigilar el cumplimiento de las normas de tránsito;
+I. Respetar las disposiciones legales y reglamentarias, las señales de tránsito y las indicaciones de los elementos de la Secretaría de Seguridad Pública responsables de vigilar el cumplimiento de las normas de tránsito;
 
 *ADICIONADA, P.O. 23 DE NOVIEMBRE DE 2019*
 
-Respetar los señalamientos y dispositivos que regulen la circulación vial compartida o la exclusiva, los espacios de circulación o accesibilidad peatonal y dar preferencia a las personas con discapacidad;
+II. Respetar los señalamientos y dispositivos que regulen la circulación vial compartida o la exclusiva, los espacios de circulación o accesibilidad peatonal y dar preferencia a las personas con discapacidad;
 
 *ADICIONADA, P.O. 23 DE NOVIEMBRE DE 2019*
 
-Circular en el sentido de la vía;
+III. Circular en el sentido de la vía;
 
 *ADICIONADA, P.O. 23 DE NOVIEMBRE DE 2019*
 
-No exceder la capacidad de transporte o carga de la bicicleta, evitando transportar a niños y niñas menores de cuatro años a menos que sea en un asiento especial para ese fin;
+IV. No exceder la capacidad de transporte o carga de la bicicleta, evitando transportar a niños y niñas menores de cuatro años a menos que sea en un asiento especial para ese fin;
 
 *ADICIONADA, P.O. 23 DE NOVIEMBRE DE 2019*
 
-Mantener su bicicleta en buen estado de modo que no corra riesgo de accidentes por la falla de la misma;
+V. Mantener su bicicleta en buen estado de modo que no corra riesgo de accidentes por la falla de la misma;
 
 *ADICIONADA, P.O. 23 DE NOVIEMBRE DE 2019*
 
-Usar aditamentos, bandas reflejantes y en su caso luces, para uso nocturno;
+VI. Usar aditamentos, bandas reflejantes y en su caso luces, para uso nocturno;
 
 *ADICIONADA, P.O. 23 DE NOVIEMBRE DE 2019*
 
-Rebasar sólo por el carril izquierdo; y
+VII. Rebasar sólo por el carril izquierdo; y
 
 *REFORMADA, P.O. 4 DE OCTUBRE DE 2025*
 
-Indicar la dirección de su giro o cambio de carril, mediante señales con el brazo o la mano. El Ejecutivo dispondrá en los reglamentos y normas técnicas correspondientes, los implementos con los que deban contar los vehículos de movilidad no motorizada;
+VIII. Indicar la dirección de su giro o cambio de carril, mediante señales con el brazo o la mano. El Ejecutivo dispondrá en los reglamentos y normas técnicas correspondientes, los implementos con los que deban contar los vehículos de movilidad no motorizada;
 
 *ADICIONADA, P.O. 4 DE OCTUBRE DE 2025*
 
-Contar, preferentemente, con una zona de espera que salvaguarde su integridad física y que se garantice su respeto por parte de los conductores de vehículos motorizados;
+IX. Contar, preferentemente, con una zona de espera que salvaguarde su integridad física y que se garantice su respeto por parte de los conductores de vehículos motorizados;
 
 *ADICIONADA, P.O. 4 DE OCTUBRE DE 2025*
 
-Se respete la distancia entre el vehículo automotor y el ciclista, mínimo de 1.5 metros;
+X. Se respete la distancia entre el vehículo automotor y el ciclista, mínimo de 1.5 metros;
 
 *ADICIONADA, P.O. 4 DE OCTUBRE DE 2025*
 
-Obtener preferencia sobre el tránsito vehicular;
+XI. Obtener preferencia sobre el tránsito vehicular;
 
 *ADICIONADA, P.O. 4 DE OCTUBRE DE 2025*
 
-Se implementen medidas para garantizar la protección al ciclista;
+XII. Se implementen medidas para garantizar la protección al ciclista;
 
 *ADICIONADA, P.O. 4 DE OCTUBRE DE 2025*
 
-Acceder a los programas de estímulo al uso de la bicicleta que promuevan e implementen las instituciones gubernamentales, en los términos de la presente Ley;
+XIII. Acceder a los programas de estímulo al uso de la bicicleta que promuevan e implementen las instituciones gubernamentales, en los términos de la presente Ley;
 
 *ADICIONADA, P.O. 4 DE OCTUBRE DE 2025*
 
-Hacer uso de los estacionamientos para bicicleta que para tales efectos implementen las autoridades, y
+XIV. Hacer uso de los estacionamientos para bicicleta que para tales efectos implementen las autoridades, y
 
 *ADICIONADA, P.O. 4 DE OCTUBRE DE 2025*
 
-Los demás derechos que establezcan otras disposiciones legales o reglamentarias.
+XV. Los demás derechos que establezcan otras disposiciones legales o reglamentarias.
 
 ###### Artículo 30.
 
@@ -752,9 +752,9 @@ La Secretaría de Seguridad ordenará e instalará en las vías públicas regula
 
 Para los efectos de esta Ley y sus reglamentos deberá entenderse:
 
-Por conductor, toda persona física que conduzca vehículos, y
+a) Por conductor, toda persona física que conduzca vehículos, y
 
-Por pasajero, la persona física que, sin ser el conductor es transportado en algún vehículo.
+b) Por pasajero, la persona física que, sin ser el conductor es transportado en algún vehículo.
 
 ###### Artículo 35.
 
@@ -764,23 +764,23 @@ Todo tipo de conductores y usuarios de los vehículos que circulen en las vías 
 
 Son obligaciones de los conductores de vehículos en su tránsito y estacionamiento en las vialidades, las siguientes:
 
-Portar la documentación necesaria para conducir vehículos;
+I. Portar la documentación necesaria para conducir vehículos;
 
-Usar dispositivos como cinturones de seguridad y sillas especiales para niños, prohibiéndose el transporte de niños, mascotas u objetos en brazos del conductor o acompañantes;
+II. Usar dispositivos como cinturones de seguridad y sillas especiales para niños, prohibiéndose el transporte de niños, mascotas u objetos en brazos del conductor o acompañantes;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2017*
 
-Acatar las indicaciones de la Secretaría de Seguridad y sus elementos, así como los dispositivos electrónicos, gráficos, sonoros y de tiempo que regulan el tránsito por las vialidades;
+III. Acatar las indicaciones de la Secretaría de Seguridad y sus elementos, así como los dispositivos electrónicos, gráficos, sonoros y de tiempo que regulan el tránsito por las vialidades;
 
-Conocer el significado de las señalizaciones así como su clasificación;
+IV. Conocer el significado de las señalizaciones así como su clasificación;
 
-Respetar al peatón y a las vialidades de tránsito peatonal, prohibiendo arrojar objetos o basura desde el interior de los vehículos hacia las vialidades;
+V. Respetar al peatón y a las vialidades de tránsito peatonal, prohibiendo arrojar objetos o basura desde el interior de los vehículos hacia las vialidades;
 
-Respetar los carriles de conducción, condiciones para rebasar vehículos, cambios de dirección, preferencias de paso, y
+VI. Respetar los carriles de conducción, condiciones para rebasar vehículos, cambios de dirección, preferencias de paso, y
 
 *REFORMADA, P.O. 10 DE AGOSTO DE 2024*
 
-Someterse ante la autoridad a la prueba de alcoholemia.
+VII. Someterse ante la autoridad a la prueba de alcoholemia.
 
 *[N. DE E. PERTENECE A LA FRACCIÓN VII, P.O. 10 DE AGOSTO DE 2024]*
 
@@ -790,25 +790,25 @@ Cuando la persona conductora se niegue a la práctica de la prueba será sancion
 
 Son prohibiciones para los conductores de vehículos en su tránsito y estacionamiento en las vialidades las siguientes:
 
-Usar teléfonos celulares o dispositivos de radiocomunicación y en general cualquier dispositivo u objeto que distraiga la atención del conductor, así como las instalaciones de televisiones o pantallas para reproducir imágenes en la parte interior delantera del vehículo;
+I. Usar teléfonos celulares o dispositivos de radiocomunicación y en general cualquier dispositivo u objeto que distraiga la atención del conductor, así como las instalaciones de televisiones o pantallas para reproducir imágenes en la parte interior delantera del vehículo;
 
-Instalar faros deslumbrantes al vehículo que ponga en riesgo la seguridad de los demás conductores y peatones;
+II. Instalar faros deslumbrantes al vehículo que ponga en riesgo la seguridad de los demás conductores y peatones;
 
-Circular, si se obstruye la visibilidad del conductor o hacia el interior del vehículo debido a la intensidad del polarizado, oscurecido o ahumado en los vidrios o por la colocación de cualquier otro aditamento;
+III. Circular, si se obstruye la visibilidad del conductor o hacia el interior del vehículo debido a la intensidad del polarizado, oscurecido o ahumado en los vidrios o por la colocación de cualquier otro aditamento;
 
-Transitar con más pasajeros de los permitidos de acuerdo a las características del vehículo y a lo señalado en la tarjeta de circulación correspondiente;
+IV. Transitar con más pasajeros de los permitidos de acuerdo a las características del vehículo y a lo señalado en la tarjeta de circulación correspondiente;
 
-Instalar claxon, bocinas, escapes y en general dispositivos que emitan sonido que provoquen contaminación auditiva, y
+V. Instalar claxon, bocinas, escapes y en general dispositivos que emitan sonido que provoquen contaminación auditiva, y
 
 *REFORMADA, P.O. 30 DE SEPTIEMBRE DE 2026*
 
-Ingerir bebidas alcohólicas, estupefacientes, psicotrópicos o cualquier otra sustancia tóxica en el interior de cualquier vehículo clasificado en la presente Ley y su reglamento;
+VI. Ingerir bebidas alcohólicas, estupefacientes, psicotrópicos o cualquier otra sustancia tóxica en el interior de cualquier vehículo clasificado en la presente Ley y su reglamento;
 
 *ADICIONADA, P.O. 30 DE SEPTIEMBRE DE 2026*
 
-Transportar a menores de edad en la parte trasera de camionetas de carga, sin la supervisión de una persona adulta responsable, y
+VII. Transportar a menores de edad en la parte trasera de camionetas de carga, sin la supervisión de una persona adulta responsable, y
 
-Todas las demás que se consideren necesarias y se establezcan en los reglamentos.
+VIII. Todas las demás que se consideren necesarias y se establezcan en los reglamentos.
 
 ###### Artículo 38.
 
@@ -842,17 +842,17 @@ Las licencias y permisos podrán ser suspendidos o cancelados antes de que se ve
 
 Los vehículos sólo podrán ser suspendidos de su circulación:
 
-Por orden judicial;
+I. Por orden judicial;
 
-Por no portar una o ambas placas de circulación vigente;
+II. Por no portar una o ambas placas de circulación vigente;
 
-Por no portar la tarjeta de circulación vigente;
+III. Por no portar la tarjeta de circulación vigente;
 
-Por no estar inscrito en el Registro;
+IV. Por no estar inscrito en el Registro;
 
-Por la probable comisión de algún hecho constitutivo de delito, y
+V. Por la probable comisión de algún hecho constitutivo de delito, y
 
-Por el incumplimiento de las obligaciones derivadas de la presente Ley y sus reglamentos.
+VI. Por el incumplimiento de las obligaciones derivadas de la presente Ley y sus reglamentos.
 
 *DEROGADO SEGUNDO PÁRRAFO, P.O. 31 DE MAYO DE 2017*
 
@@ -874,35 +874,35 @@ Independientemente de los derechos de preferencia establecidos en el Capítulo d
 
 *REFORMADA, P.O. 31 DE MAYO DE 2017*
 
-Que las autoridades que coordinen el servicio público de transporte, el tránsito y la seguridad vial, instalen las señales que se requieran para facilitar la protección, acceso y desplazamiento de tales personas, según lo que corresponda a cada autoridad;
+I. Que las autoridades que coordinen el servicio público de transporte, el tránsito y la seguridad vial, instalen las señales que se requieran para facilitar la protección, acceso y desplazamiento de tales personas, según lo que corresponda a cada autoridad;
 
-Preferencia en el paso en las zonas con semáforos o sin éstos;
+II. Preferencia en el paso en las zonas con semáforos o sin éstos;
 
-Que los conductores detengan sus vehículos hasta que dichas personas alcancen a pasar cuando habiendo intentado, el tiempo del semáforo no les alcance;
+III. Que los conductores detengan sus vehículos hasta que dichas personas alcancen a pasar cuando habiendo intentado, el tiempo del semáforo no les alcance;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2017*
 
-A ser auxiliados por la Secretaría de Seguridad y peatones para el cruce de calles e intersecciones;
+IV. A ser auxiliados por la Secretaría de Seguridad y peatones para el cruce de calles e intersecciones;
 
-A obtener las seguridades, ayuda y tiempo necesarios al abordar y descender de los vehículos;
+V. A obtener las seguridades, ayuda y tiempo necesarios al abordar y descender de los vehículos;
 
-A que, cuando utilicen vehículos automotores, ya sea por sí mismos o por conductor autorizado, dispongan de placas y tarjetas de circulación distintas a las ordinarias, que deban portar en lugar visible del vehículo a fin de priorizar el trato digno que merecen;
+VI. A que, cuando utilicen vehículos automotores, ya sea por sí mismos o por conductor autorizado, dispongan de placas y tarjetas de circulación distintas a las ordinarias, que deban portar en lugar visible del vehículo a fin de priorizar el trato digno que merecen;
 
-A circular por las banquetas aunque se desplacen en carros de mano, sillas con ruedas o aparatos similares o aún cuando se trasladen auxiliados por otras personas;
+VII. A circular por las banquetas aunque se desplacen en carros de mano, sillas con ruedas o aparatos similares o aún cuando se trasladen auxiliados por otras personas;
 
-A que en los vehículos de transporte colectivo se les asigne por lo menos el 10% del total de asientos de la unidad, inmediatos o cercanos a la puerta de abordaje que, en el caso de ellos, podrá servir también de salida;
-
-*REFORMADA, P.O. 4 DE OCTUBRE DE 2025*
-
-A que en todos los estacionamientos públicos, permitidos en las calles, se les asignen, con los debidos señalamientos, preferentemente, un mínimo de tres cajones de estacionamiento;
+VIII. A que en los vehículos de transporte colectivo se les asigne por lo menos el 10% del total de asientos de la unidad, inmediatos o cercanos a la puerta de abordaje que, en el caso de ellos, podrá servir también de salida;
 
 *REFORMADA, P.O. 4 DE OCTUBRE DE 2025*
 
-A que en todos los estacionamientos públicos, privados o pensiones, preferentemente el 15% de la totalidad de cajones estarán reservados a personas con discapacidad, adultos mayores y mujeres embarazadas. Los cuales deberán ubicarse, en los lugares de más fácil acceso o salida, y
+IX. A que en todos los estacionamientos públicos, permitidos en las calles, se les asignen, con los debidos señalamientos, preferentemente, un mínimo de tres cajones de estacionamiento;
 
 *REFORMADA, P.O. 4 DE OCTUBRE DE 2025*
 
-En general, a que las autoridades encargadas de aplicar esta Ley y sus reglamentos, pongan especial interés en la ejecución de los anteriores y similares medidas que tiendan a facilitar el acceso y circulación de vehículos o aparatos que utilicen en su desplazamiento las personas con discapacidad, adultos mayores y mujeres embarazadas, también, a concientizar a peatones, usuarios y conductores a fin de que les den el trato preferente que su dignidad exige.
+X. A que en todos los estacionamientos públicos, privados o pensiones, preferentemente el 15% de la totalidad de cajones estarán reservados a personas con discapacidad, adultos mayores y mujeres embarazadas. Los cuales deberán ubicarse, en los lugares de más fácil acceso o salida, y
+
+*REFORMADA, P.O. 4 DE OCTUBRE DE 2025*
+
+XI. En general, a que las autoridades encargadas de aplicar esta Ley y sus reglamentos, pongan especial interés en la ejecución de los anteriores y similares medidas que tiendan a facilitar el acceso y circulación de vehículos o aparatos que utilicen en su desplazamiento las personas con discapacidad, adultos mayores y mujeres embarazadas, también, a concientizar a peatones, usuarios y conductores a fin de que les den el trato preferente que su dignidad exige.
 
 ###### Artículo 47.
 
@@ -956,17 +956,17 @@ Las medidas necesarias para evitar el bloqueo en vías primarias de circulación
 
 Con la finalidad de tener un mejor control respecto de las concesiones y vehículos, se establecerá el Registro Estatal de Vehículos y Concesiones, dependiente de la Secretaría de Finanzas del Gobierno del Estado y tendrá por objeto llevar la inscripción de:
 
-Todos los vehículos que queden comprendidos dentro del ámbito material de esta Ley;
+I. Todos los vehículos que queden comprendidos dentro del ámbito material de esta Ley;
 
-Las concesiones, autorizaciones, licencias y permisos experimentales comprendidos dentro de ella;
+II. Las concesiones, autorizaciones, licencias y permisos experimentales comprendidos dentro de ella;
 
-Las transmisiones de propiedad de tales vehículos;
+III. Las transmisiones de propiedad de tales vehículos;
 
-La cancelación, extinción, revocación o nulidad de autorizaciones, licencias, concesiones y permisos experimentales;
+IV. La cancelación, extinción, revocación o nulidad de autorizaciones, licencias, concesiones y permisos experimentales;
 
-Testimonios de las escrituras constitutivas de las personas morales que tengan como objeto social las (sic) realización del servicio público de transporte y tengan otorgadas a su favor las concesiones, autorizaciones o permisos experimentales correspondientes, y
+V. Testimonios de las escrituras constitutivas de las personas morales que tengan como objeto social las (sic) realización del servicio público de transporte y tengan otorgadas a su favor las concesiones, autorizaciones o permisos experimentales correspondientes, y
 
-Los demás actos y documentos que ordenen la Ley y sus reglamentos. La inscripción obligará no sólo a las personas morales constituidas en el Estado, sino a las que, habiendo sido creadas en otras entidades, presten en Zacatecas tal servicio y utilicen vías públicas de la jurisdicción de éste.
+VI. Los demás actos y documentos que ordenen la Ley y sus reglamentos. La inscripción obligará no sólo a las personas morales constituidas en el Estado, sino a las que, habiendo sido creadas en otras entidades, presten en Zacatecas tal servicio y utilicen vías públicas de la jurisdicción de éste.
 
 ###### Artículo 56.
 
@@ -1004,51 +1004,51 @@ El servicio público de transporte es la actividad del Estado tendiente a satisf
 
 Para efectos legales el servicio público de transporte se clasifica en las siguientes modalidades:
 
-Transporte de personas:
+I. Transporte de personas:
 
-Colectivo urbano;
+a) Colectivo urbano;
 
-Colectivo suburbano;
+b) Colectivo suburbano;
 
-Colectivo conurbado;
+c) Colectivo conurbado;
 
-Colectivo foráneo;
+d) Colectivo foráneo;
 
-Taxis;
+e) Taxis;
 
-Turístico;
+f) Turístico;
 
-Arrendadora de automóviles;
+g) Arrendadora de automóviles;
 
-Servicio de ambulancias;
+h) Servicio de ambulancias;
 
-De discapacitados;
+i) De discapacitados;
 
-Escolar;
+j) Escolar;
 
-De personal de empresas, y
+k) De personal de empresas, y
 
-De agencias funerarias.
+l) De agencias funerarias.
 
-Transporte de carga:
+II. Transporte de carga:
 
-Carga general;
+a) Carga general;
 
-Materiales de construcción y Minerales;
+b) Materiales de construcción y Minerales;
 
-Carga liviana;
+c) Carga liviana;
 
-De grúas, con las submodalidades de arrastre, arrastre y salvamento, y
+d) De grúas, con las submodalidades de arrastre, arrastre y salvamento, y
 
-De sustancias tóxicas, inflamables o explosivas.
+e) De sustancias tóxicas, inflamables o explosivas.
 
 ###### Artículo 63.
 
 Todos los vehículos destinados al servicio público deberán contar con:
 
-Condiciones mecánicas y de seguridad que garanticen al usuario un transporte seguro, y
+I. Condiciones mecánicas y de seguridad que garanticen al usuario un transporte seguro, y
 
-Datos de identificación y colores que señalen su número económico, sitio, servicio y ruta.
+II. Datos de identificación y colores que señalen su número económico, sitio, servicio y ruta.
 
 ###### Artículo 64.
 
@@ -1062,29 +1062,29 @@ En el transporte público colectivo de personas se podrán aplicar tarifas prefe
 
 Para determinar el comportamiento de las tarifas, la autoridad considerará los siguientes aspectos señalados:
 
-Técnicos. Relacionados directamente con el nivel de la calidad que se presta el servicio y la satisfacción del usuario que lo recibe, respecto de:
+I. Técnicos. Relacionados directamente con el nivel de la calidad que se presta el servicio y la satisfacción del usuario que lo recibe, respecto de:
 
-Eficiencia del servicio, cantidad de usuarios, itinerarios de servicio y efectividad de su trabajo, y
+a) Eficiencia del servicio, cantidad de usuarios, itinerarios de servicio y efectividad de su trabajo, y
 
-Cumplimiento de las obligaciones legales.
+b) Cumplimiento de las obligaciones legales.
 
-Financieros. Relacionados con la rentabilidad económica del servicio para los concesionarios, en función de:
+II. Financieros. Relacionados con la rentabilidad económica del servicio para los concesionarios, en función de:
 
-El costo administrativo y operativo de la prestación del servicio;
+a) El costo administrativo y operativo de la prestación del servicio;
 
-La infraestructura vial de la ruta del servicio;
+b) La infraestructura vial de la ruta del servicio;
 
-El costo de transporte y el costo de los energéticos utilizados;
+c) El costo de transporte y el costo de los energéticos utilizados;
 
-La zona económica correspondiente del Estado;
+d) La zona económica correspondiente del Estado;
 
-Los horarios del servicio;
+e) Los horarios del servicio;
 
-Amortización y conservación de las unidades;
+f) Amortización y conservación de las unidades;
 
-Utilidad justa con respecto al monto de la inversión, y
+g) Utilidad justa con respecto al monto de la inversión, y
 
-El índice inflacionario en el país y el comportamiento de los salarios mínimos.
+h) El índice inflacionario en el país y el comportamiento de los salarios mínimos.
 
 ###### Artículo 66.
 
@@ -1100,9 +1100,9 @@ Si se trata de servicio que opera fuera del esquema de tarifas, el operador esta
 
 Estarán exentos de pago de la tarifa en el uso de transporte público colectivo urbano:
 
-Los menores de tres años, y
+I. Los menores de tres años, y
 
-Los adultos mayores de 75 años, previa identificación.
+II. Los adultos mayores de 75 años, previa identificación.
 
 ###### Artículo 69.
 
@@ -1134,21 +1134,21 @@ En la planeación y diseño de los planes y programas de movilidad y seguridad v
 
 Los Planes Integrados de Movilidad Urbana Sustentable se sujetarán a las siguientes disposiciones:
 
-Se entenderá como un proceso para dirigir los esfuerzos de la autoridad responsable de aplicar esta Ley;
+I. Se entenderá como un proceso para dirigir los esfuerzos de la autoridad responsable de aplicar esta Ley;
 
-Podrá considerar la reestructuración de las rutas de transporte, la inclusión de nuevas tecnologías, la creación de nuevas modalidades de transporte, el desarrollo de infraestructuras especializadas para el transporte, la delimitación de zonas peatonales, redes de ciclovías, entre otros conceptos;
+II. Podrá considerar la reestructuración de las rutas de transporte, la inclusión de nuevas tecnologías, la creación de nuevas modalidades de transporte, el desarrollo de infraestructuras especializadas para el transporte, la delimitación de zonas peatonales, redes de ciclovías, entre otros conceptos;
 
-Establecerá las bases de integración, coordinación y funcionamiento de lo considerado en la fracción anterior con las diversas modalidades de transporte que considera esta Ley;
+III. Establecerá las bases de integración, coordinación y funcionamiento de lo considerado en la fracción anterior con las diversas modalidades de transporte que considera esta Ley;
 
-Promoverá el equilibrio de los sectores público y privado tendientes a la estabilidad económica y social;
+IV. Promoverá el equilibrio de los sectores público y privado tendientes a la estabilidad económica y social;
 
-Implicará el establecimiento de mecanismos de coordinación entre los diferentes niveles de gobierno por lo que concierne al transporte, vialidad e infraestructura especializada, y
+V. Implicará el establecimiento de mecanismos de coordinación entre los diferentes niveles de gobierno por lo que concierne al transporte, vialidad e infraestructura especializada, y
 
-Los programas, proyectos y acciones que de ellos deriven estarán sujetos a un procedimiento de revisión y actualización que permita ajustarlos a los cambios del sector, de conformidad con los procesos establecidos en el propio instrumento de planeación.
+VI. Los programas, proyectos y acciones que de ellos deriven estarán sujetos a un procedimiento de revisión y actualización que permita ajustarlos a los cambios del sector, de conformidad con los procesos establecidos en el propio instrumento de planeación.
 
 *ADICIONADA, P.O. 4 DE OCTUBRE DE 2025*
 
-Incorporarán la perspectiva de género, así como la implementación de mecanismos para la eliminación de áreas de riesgo para las mujeres.
+VII. Incorporarán la perspectiva de género, así como la implementación de mecanismos para la eliminación de áreas de riesgo para las mujeres.
 
 #### Capítulo III · De las Concesiones
 
@@ -1174,53 +1174,53 @@ Las concesiones y permisos experimentales solamente se otorgarán a personas de 
 
 Para obtener una concesión o permiso experimental los solicitantes deberán reunir los siguientes requisitos:
 
-Si es persona física:
+I. Si es persona física:
 
-Ser mexicano, preferentemente originario y residente en la Entidad;
+a) Ser mexicano, preferentemente originario y residente en la Entidad;
 
-Ser mayor de edad;
+b) Ser mayor de edad;
 
-Tener capacidad física y mental para la prestación del servicio;
+c) Tener capacidad física y mental para la prestación del servicio;
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 6 DE AGOSTO DE 2016*
 
-Comprobar la propiedad, legal posesión o la promesa de adquirir la unidad con la que pretenda prestarse el servicio y declarar las características de la misma.
+d) Comprobar la propiedad, legal posesión o la promesa de adquirir la unidad con la que pretenda prestarse el servicio y declarar las características de la misma.
 
 *ADICIONADO, P.O. 6 DE AGOSTO DE 2016*
 
 En el caso de la promesa, la concesión se otorgará con la leyenda de que se expide condicionada al cumplimiento de ésta en un plazo de cuarenta y cinco días hábiles, y si al final de éste término no se cumpliera, automáticamente quedará cancelada.
 
-Acreditar que el vehículo mantiene condiciones de baja emisión de contaminantes;
+e) Acreditar que el vehículo mantiene condiciones de baja emisión de contaminantes;
 
-Contratar seguro del viajero para los usuarios del servicio, y
+f) Contratar seguro del viajero para los usuarios del servicio, y
 
-Tener capacidad económica para la prestación del servicio.
+g) Tener capacidad económica para la prestación del servicio.
 
-Si es persona moral:
+II. Si es persona moral:
 
-Estar legalmente constituida y tener su domicilio fiscal en el Estado;
+a) Estar legalmente constituida y tener su domicilio fiscal en el Estado;
 
-No tener incapacidad para contratar;
+b) No tener incapacidad para contratar;
 
-Acreditar la propiedad del vehículo con el que se pretenda otorgar el servicio;
+c) Acreditar la propiedad del vehículo con el que se pretenda otorgar el servicio;
 
-Acreditar que el vehículo mantiene condiciones de baja emisión de contaminantes;
+d) Acreditar que el vehículo mantiene condiciones de baja emisión de contaminantes;
 
-Contratar seguro contra terceros, y
+e) Contratar seguro contra terceros, y
 
-Tener capacidad económica para la prestación del servicio cuya modalidad solicite.
+f) Tener capacidad económica para la prestación del servicio cuya modalidad solicite.
 
-Los dos tipos de personas deberán, además:
+III. Los dos tipos de personas deberán, además:
 
-Presentar sus solicitudes por escrito, dirigidas al Gobernador;
+a) Presentar sus solicitudes por escrito, dirigidas al Gobernador;
 
-Acreditar su personalidad;
+b) Acreditar su personalidad;
 
-Pagar los derechos correspondientes;
+c) Pagar los derechos correspondientes;
 
-Cubrir los demás requisitos que establezcan la Ley y sus reglamentos, y
+d) Cubrir los demás requisitos que establezcan la Ley y sus reglamentos, y
 
-Participar en los concursos respectivos.
+e) Participar en los concursos respectivos.
 
 De conformidad con la Constitución del Estado, serán preferidos los zacatecanos frente a quienes no lo sean para toda clase de concesiones que deban otorgar los gobiernos del Estado o de sus Municipios, y en la asignación de empleos, cargos o comisiones, remunerados u honoríficos, que corresponda discernir a dichos gobiernos.
 
@@ -1228,15 +1228,15 @@ De conformidad con la Constitución del Estado, serán preferidos los zacatecano
 
 El documento que contenga la concesión, especificará:
 
-Lugar y fecha;
+I. Lugar y fecha;
 
-Fundamento legal, nombre y firma de las autoridades que lo expiden;
+II. Fundamento legal, nombre y firma de las autoridades que lo expiden;
 
-El tipo de servicio que se autoriza;
+III. El tipo de servicio que se autoriza;
 
-Número económico, número de concesión y número de expediente, y
+IV. Número económico, número de concesión y número de expediente, y
 
-Nombre completo del concesionario y su domicilio.
+V. Nombre completo del concesionario y su domicilio.
 
 ###### Artículo 80.
 
@@ -1250,35 +1250,35 @@ El otorgamiento de concesiones a que se refiere esta Ley se efectuará tomando e
 
 *REFORMADA, P.O. 31 DE MAYO DE 2017*
 
-Se publicará una convocatoria en el Periódico Oficial, Órgano del Gobierno del Estado y en otro de mayor circulación en la Entidad. En ella se fijarán plazo y término dentro del cual se recibirán las solicitudes y documentos que los interesados presenten ante la Secretaría General convocante, a fin de demostrar que reúnen los requisitos legales para participar en el concurso.
+I. Se publicará una convocatoria en el Periódico Oficial, Órgano del Gobierno del Estado y en otro de mayor circulación en la Entidad. En ella se fijarán plazo y término dentro del cual se recibirán las solicitudes y documentos que los interesados presenten ante la Secretaría General convocante, a fin de demostrar que reúnen los requisitos legales para participar en el concurso.
 
 *REFORMADO, P.O. 6 DE AGOSTO DE 2016*
 
 La convocatoria se publicará, a más tardar, con cinco días hábiles de anticipación al inicio del plazo de recepción de solicitudes y documentos, cuyo período será de diez días hábiles.
 
-La convocatoria contendrá:
+II. La convocatoria contendrá:
 
-La modalidad del servicio público de transporte de que se trate, los términos y condiciones en que se otorgará la concesión;
+a) La modalidad del servicio público de transporte de que se trate, los términos y condiciones en que se otorgará la concesión;
 
-Los requisitos para obtener ésta y la forma de cumplirlos;
+b) Los requisitos para obtener ésta y la forma de cumplirlos;
 
-El plazo y término para la presentación de propuestas y entrega de documentos, entre las que deberá incluirse la revisión operativa.
+c) El plazo y término para la presentación de propuestas y entrega de documentos, entre las que deberá incluirse la revisión operativa.
 
 *REFORMADO, P.O. 31 DE MAYO DE 2017*
 
 Por tal revisión deberá entenderse el documento que expida la Secretaría General, en el cual consten las pautas conforme a las cuales deberá prestarse el servicio público de transporte, en el supuesto de que le fuera otorgada la correspondiente revisión. Dichas pautas deberán incluirse en el título de concesión como condiciones de prestación de servicio público de transporte;
 
-En su caso, señalará los requisitos de instalación de terminales, bodegas, estaciones intermedias, talleres y similares, correspondientes a la modalidad en la prestación del servicio público de transporte y a la calidad de éste;
+d) En su caso, señalará los requisitos de instalación de terminales, bodegas, estaciones intermedias, talleres y similares, correspondientes a la modalidad en la prestación del servicio público de transporte y a la calidad de éste;
 
-Las características técnicas que debe reunir el equipo para cubrir el servicio sujeto a concurso;
+e) Las características técnicas que debe reunir el equipo para cubrir el servicio sujeto a concurso;
 
-Las garantías que deben otorgar quienes participen en el concurso, las cuales se consignarán en el billete de depósito otorgado a favor de la Secretaría de Finanzas. El monto de tal suma será del 2% de la inversión que se pretende realizar y la garantía se hará efectiva en la hipótesis de que otorgada la concesión al depositante, éste no comience a prestar el servicio concesionado dentro del plazo de treinta días, contados a partir de que se le notifique dicho otorgamiento;
+f) Las garantías que deben otorgar quienes participen en el concurso, las cuales se consignarán en el billete de depósito otorgado a favor de la Secretaría de Finanzas. El monto de tal suma será del 2% de la inversión que se pretende realizar y la garantía se hará efectiva en la hipótesis de que otorgada la concesión al depositante, éste no comience a prestar el servicio concesionado dentro del plazo de treinta días, contados a partir de que se le notifique dicho otorgamiento;
 
-Día, hora y lugar en que se abrirán las propuestas, las cuales deberán haberse presentado en sobre cerrado. Una vez abiertos, quien presida el concurso les dará lectura en voz alta y levantará el acta respectiva;
+g) Día, hora y lugar en que se abrirán las propuestas, las cuales deberán haberse presentado en sobre cerrado. Una vez abiertos, quien presida el concurso les dará lectura en voz alta y levantará el acta respectiva;
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 6 DE AGOSTO DE 2016*
 
-Dentro de los cinco días hábiles siguientes a la celebración del concurso, el Gobernador emitirá el fallo que determine, en su caso, cuál o cuáles de los solicitantes merecen el otorgamiento de la concesión o concesiones. En tal resolución tomará en cuenta las mejores propuestas técnicas y materiales, para prestar el servicio, ofrezcan mejores condiciones de seguridad, comodidad y salubridad para los usuarios.
+III. Dentro de los cinco días hábiles siguientes a la celebración del concurso, el Gobernador emitirá el fallo que determine, en su caso, cuál o cuáles de los solicitantes merecen el otorgamiento de la concesión o concesiones. En tal resolución tomará en cuenta las mejores propuestas técnicas y materiales, para prestar el servicio, ofrezcan mejores condiciones de seguridad, comodidad y salubridad para los usuarios.
 
 *REFORMADO, P.O. 31 DE MAYO DE 2017*
 
@@ -1290,15 +1290,15 @@ Entre otras, las consecuencias jurídicas de la notificación serán obligar a l
 
 Los criterios que servirán al Gobernador para otorgar las concesiones serán los siguientes:
 
-En el caso de las personas morales, aquellas se otorgarán a la empresa que compruebe que realizará una inversión mayor a fin de prestar el servicio concedido en las condiciones óptimas, incluidas la capacitación de personal, la calidad de los vehículos, los servicios y obras accesorias, y
+I. En el caso de las personas morales, aquellas se otorgarán a la empresa que compruebe que realizará una inversión mayor a fin de prestar el servicio concedido en las condiciones óptimas, incluidas la capacitación de personal, la calidad de los vehículos, los servicios y obras accesorias, y
 
-Cuando se trate de personas físicas, se dará prioridad, respectivamente:
+II. Cuando se trate de personas físicas, se dará prioridad, respectivamente:
 
-A quienes tengan mayor antigüedad como operadores en el servicio público de que se trate;
+a) A quienes tengan mayor antigüedad como operadores en el servicio público de que se trate;
 
-A los que tengan mayor antigüedad como solicitantes, y
+b) A los que tengan mayor antigüedad como solicitantes, y
 
-A los que, según el estudio socioeconómico que al efecto se realice, justifiquen la solvencia para el desempeño del servicio. Las resoluciones que emita el Gobernador al otorgar las concesiones serán irrecurribles, conforme a esta Ley.
+c) A los que, según el estudio socioeconómico que al efecto se realice, justifiquen la solvencia para el desempeño del servicio. Las resoluciones que emita el Gobernador al otorgar las concesiones serán irrecurribles, conforme a esta Ley.
 
 ###### Artículo 83.
 
@@ -1308,11 +1308,11 @@ Las concesiones para explotar el servicio público de transporte son personales,
 
 *REFORMADA, P.O. 6 DE AGOSTO DE 2016*
 
-Causa de muerte o incapacidad física o mental, a favor de la persona que aparezca como beneficiario en el título concesión designado por su titular; y
+I. Causa de muerte o incapacidad física o mental, a favor de la persona que aparezca como beneficiario en el título concesión designado por su titular; y
 
 *REFORMADA, P.O. 6 DE AGOSTO DE 2016*
 
-Cesión de derechos, autorizada por el titular del Ejecutivo del Estado o por el titular de la dependencia en que delegue esa facultad. El concesionario que ceda los derechos de la concesión, quedará imposibilitado para obtener otra en un plazo de cinco años, excepto el caso en que la cesión se haga en nombre del mismo concesionario, a favor de una sociedad como aportación al capital social.
+II. Cesión de derechos, autorizada por el titular del Ejecutivo del Estado o por el titular de la dependencia en que delegue esa facultad. El concesionario que ceda los derechos de la concesión, quedará imposibilitado para obtener otra en un plazo de cinco años, excepto el caso en que la cesión se haga en nombre del mismo concesionario, a favor de una sociedad como aportación al capital social.
 
 *REFORMADO, P.O. 31 DE MAYO DE 2017*
 
@@ -1326,13 +1326,13 @@ Toda transmisión formará parte de la concesión originalmente otorgada, quedan
 
 No podrán otorgarse concesiones de transporte público, ni permisos experimentales o servicios complementarios a favor de:
 
-Los funcionarios públicos titulares de las dependencias y entidades de la administración pública estatal; los miembros de los organismos públicos autónomos; los Magistrados; los Diputados y los integrantes de los ayuntamientos municipales, durante el ejercicio de su cargo y un año después;
+I. Los funcionarios públicos titulares de las dependencias y entidades de la administración pública estatal; los miembros de los organismos públicos autónomos; los Magistrados; los Diputados y los integrantes de los ayuntamientos municipales, durante el ejercicio de su cargo y un año después;
 
-Quien habiendo sido titular de una concesión de transporte público, ésta haya sido revocada;
+II. Quien habiendo sido titular de una concesión de transporte público, ésta haya sido revocada;
 
-Quien haya prestado un servicio público de transporte, sin contar con la concesión correspondiente, y
+III. Quien haya prestado un servicio público de transporte, sin contar con la concesión correspondiente, y
 
-Menores de edad o personas con incapacidad mental permanente, salvo en los casos de sucesión.
+IV. Menores de edad o personas con incapacidad mental permanente, salvo en los casos de sucesión.
 
 ###### Artículo 85.
 
@@ -1340,89 +1340,89 @@ Regirán la naturaleza de las concesiones los siguientes principios:
 
 *REFORMADA, P.O. 31 DE MAYO DE 2017*
 
-Tendrán una vigencia indefinida, pero deberán ser refrendadas anualmente ante la Secretaría General y pagar los derechos respectivos;
+I. Tendrán una vigencia indefinida, pero deberán ser refrendadas anualmente ante la Secretaría General y pagar los derechos respectivos;
 
-En el caso de las personas físicas sólo se les otorgará un máximo de cinco concesiones particulares;
+II. En el caso de las personas físicas sólo se les otorgará un máximo de cinco concesiones particulares;
 
-En el caso de las personas morales, únicamente se les otorgará un máximo de quince concesiones por titular, a excepción de que los concesionarios o permisionarios que se encuentren prestando el servicio, conformen un consorcio para la operación de alguno de los servicios integrales definidos en los Planes, en cuyo caso el limite serán las suficientes para la consecución del objeto de dicha persona moral;
+III. En el caso de las personas morales, únicamente se les otorgará un máximo de quince concesiones por titular, a excepción de que los concesionarios o permisionarios que se encuentren prestando el servicio, conformen un consorcio para la operación de alguno de los servicios integrales definidos en los Planes, en cuyo caso el limite serán las suficientes para la consecución del objeto de dicha persona moral;
 
-En cualquiera de las dos hipótesis anteriores, cada concesión sólo podrá amparar un vehículo;
+IV. En cualquiera de las dos hipótesis anteriores, cada concesión sólo podrá amparar un vehículo;
 
-En las mismas hipótesis, los derechos derivados de las concesiones serán considerados como patrimonio de familia respecto de dos concesiones de autos de alquiler y una de las demás modalidades del servicio público de transporte;
+V. En las mismas hipótesis, los derechos derivados de las concesiones serán considerados como patrimonio de familia respecto de dos concesiones de autos de alquiler y una de las demás modalidades del servicio público de transporte;
 
-Las que se consideren patrimonio de familia no podrán ser enajenadas, sino con la previa autorización del Gobernador y existiendo discapacidad física o mental del titular, debidamente comprobada;
+VI. Las que se consideren patrimonio de familia no podrán ser enajenadas, sino con la previa autorización del Gobernador y existiendo discapacidad física o mental del titular, debidamente comprobada;
 
-Dentro del término de cinco días hábiles al en que reciban la notificación de las concesiones adscritas al patrimonio de familia, sus titulares dirigirán escrito al Gobernador en el que designen como beneficiarios, por su orden, a su esposa e hijos menores de edad, hijos mayores de edad, concubina o persona que dependa económicamente de dichos titulares. El Gobernador resolverá dentro del término de quince días hábiles acordando de conformidad la propuesta de beneficiarios, a condición de que ninguno de ellos sea ya titular de una concesión.
+VII. Dentro del término de cinco días hábiles al en que reciban la notificación de las concesiones adscritas al patrimonio de familia, sus titulares dirigirán escrito al Gobernador en el que designen como beneficiarios, por su orden, a su esposa e hijos menores de edad, hijos mayores de edad, concubina o persona que dependa económicamente de dichos titulares. El Gobernador resolverá dentro del término de quince días hábiles acordando de conformidad la propuesta de beneficiarios, a condición de que ninguno de ellos sea ya titular de una concesión.
 
 Para que surta sus efectos legales contra terceros, la respuesta aprobatoria del Gobernador deberá ser inscrita en el Registro;
 
-Los derechos de las concesiones que formen parte del patrimonio familiar serán inalienables, inembargables y no gravables en forma alguna. Sólo serán transmisibles, en la forma predicha, en caso de muerte de su titular, y
+VIII. Los derechos de las concesiones que formen parte del patrimonio familiar serán inalienables, inembargables y no gravables en forma alguna. Sólo serán transmisibles, en la forma predicha, en caso de muerte de su titular, y
 
-Las concesiones que no formen parte del patrimonio de familia sólo serán transmisibles por cualquier medio jurídico idóneo señalado en esta Ley, previa autorización, fundada y motivada del Gobernador.
+IX. Las concesiones que no formen parte del patrimonio de familia sólo serán transmisibles por cualquier medio jurídico idóneo señalado en esta Ley, previa autorización, fundada y motivada del Gobernador.
 
 ###### Artículo 86.
 
 Los titulares de las concesiones tendrán los siguientes derechos:
 
-Explotar el servicio público concesionado;
+I. Explotar el servicio público concesionado;
 
-Cobrar a los usuarios las tarifas autorizadas;
+II. Cobrar a los usuarios las tarifas autorizadas;
 
-Proponer a las autoridades de transporte público y vialidad medidas tendientes a mejorar el servicio y aprovechamiento de sus equipos e instalaciones, y
+III. Proponer a las autoridades de transporte público y vialidad medidas tendientes a mejorar el servicio y aprovechamiento de sus equipos e instalaciones, y
 
 *REFORMADA, P.O. 31 DE MAYO DE 2017*
 
-Obtener de la Secretaría General la información que requieran para la mejor prestación del servicio.
+IV. Obtener de la Secretaría General la información que requieran para la mejor prestación del servicio.
 
 ###### Artículo 87.
 
 Serán obligaciones de los concesionarios:
 
-Prestar el servicio sujetándose estrictamente a los términos de la concesión;
+I. Prestar el servicio sujetándose estrictamente a los términos de la concesión;
 
-Cumplir con los horarios, rutas, itinerarios y tarifas apegándose a las pautas señaladas en el título de concesión;
+II. Cumplir con los horarios, rutas, itinerarios y tarifas apegándose a las pautas señaladas en el título de concesión;
 
-Participar en los cursos de capacitación y actualización que impartan u organicen las autoridades aludidas;
+III. Participar en los cursos de capacitación y actualización que impartan u organicen las autoridades aludidas;
 
-Mantener los vehículos, terminales, bases de operación y servicios conexos en condiciones de seguridad e higiene que los hagan aptos para la prestación del servicio;
+IV. Mantener los vehículos, terminales, bases de operación y servicios conexos en condiciones de seguridad e higiene que los hagan aptos para la prestación del servicio;
 
-Emplear personal que cumpla con los requisitos de eficiencia, exigidos por las autoridades de transporte público y vialidad así como salud, con base en las normas aplicables;
+V. Emplear personal que cumpla con los requisitos de eficiencia, exigidos por las autoridades de transporte público y vialidad así como salud, con base en las normas aplicables;
 
-Dar a los usuarios el trato correcto, exigir y vigilar a su personal para que también ellos lo brinden;
+VI. Dar a los usuarios el trato correcto, exigir y vigilar a su personal para que también ellos lo brinden;
 
-Contar con las garantías vigentes exigidas por esta Ley para la explotación del servicio y la protección de usuarios, peatones y conductores, por daños a terceros y presentarlas oportunamente ante la autoridad correspondiente;
+VII. Contar con las garantías vigentes exigidas por esta Ley para la explotación del servicio y la protección de usuarios, peatones y conductores, por daños a terceros y presentarlas oportunamente ante la autoridad correspondiente;
 
-Garantizar a los usuarios y terceros el resarcimiento de los daños que pudieren serles causados con motivo de la prestación del servicio; para ello, deberán contar con un seguro, por cada unidad, que ampare la concesión;
+VIII. Garantizar a los usuarios y terceros el resarcimiento de los daños que pudieren serles causados con motivo de la prestación del servicio; para ello, deberán contar con un seguro, por cada unidad, que ampare la concesión;
 
-Explotar la concesión dentro del plazo de tres meses a partir de su otorgamiento;
+IX. Explotar la concesión dentro del plazo de tres meses a partir de su otorgamiento;
 
-Cumplir las disposiciones legales en materia de ecología y protección del medio ambiente;
+X. Cumplir las disposiciones legales en materia de ecología y protección del medio ambiente;
 
-Mantener el buen estado físico y mecánico de su parque vehicular y atender las exigencias que la autoridad le haga respecto de las condiciones de éste;
+XI. Mantener el buen estado físico y mecánico de su parque vehicular y atender las exigencias que la autoridad le haga respecto de las condiciones de éste;
 
-Destinar el diez por ciento de los asientos de la unidad de transporte público, para lugares exclusivos de personas con discapacidad, adultos mayores y mujeres embarazadas y contar con mecanismos adecuados de acceso y salida;
+XII. Destinar el diez por ciento de los asientos de la unidad de transporte público, para lugares exclusivos de personas con discapacidad, adultos mayores y mujeres embarazadas y contar con mecanismos adecuados de acceso y salida;
 
-Dar el mantenimiento adecuado a sus sitios y bases de servicio, a fin de conservarlos con buena imagen, facilitando la accesibilidad para personas con discapacidad;
+XIII. Dar el mantenimiento adecuado a sus sitios y bases de servicio, a fin de conservarlos con buena imagen, facilitando la accesibilidad para personas con discapacidad;
 
-Exigir de sus operadores un trato amable y respetuoso a los usuarios;
+XIV. Exigir de sus operadores un trato amable y respetuoso a los usuarios;
 
-Verificar que sus operadores cuenten con la licencia de manejo vigente;
+XV. Verificar que sus operadores cuenten con la licencia de manejo vigente;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2017*
 
-Presentar ante la Secretaría General dentro de los cinco primeros días hábiles del mes de diciembre de cada año, sus programas anuales de capacitación de operadores y mejora del parque vehicular y dar cumplimiento a los mismos;
+XVI. Presentar ante la Secretaría General dentro de los cinco primeros días hábiles del mes de diciembre de cada año, sus programas anuales de capacitación de operadores y mejora del parque vehicular y dar cumplimiento a los mismos;
 
-Facilitar a las autoridades de tránsito la inspección de las unidades de trasporte, instalaciones y la documentación relacionada con la concesión;
+XVII. Facilitar a las autoridades de tránsito la inspección de las unidades de trasporte, instalaciones y la documentación relacionada con la concesión;
 
-Establecer dentro del territorio del Estado, preferentemente en sus terminales, las oficinas administrativas así como el domicilio para efectos legales;
+XVIII. Establecer dentro del territorio del Estado, preferentemente en sus terminales, las oficinas administrativas así como el domicilio para efectos legales;
 
-Abstenerse de realizar actos que signifiquen competencia desleal a otros concesionarios;
+XIX. Abstenerse de realizar actos que signifiquen competencia desleal a otros concesionarios;
 
-Prestar al Gobierno del Estado, en forma gratuita, los servicios especiales que le sean requeridos en casos de emergencia social grave o fuerza mayor;
+XX. Prestar al Gobierno del Estado, en forma gratuita, los servicios especiales que le sean requeridos en casos de emergencia social grave o fuerza mayor;
 
-Ceñirse rigurosamente a los términos de la concesión sin hacer uso indebido de ésta, como sería el prestar el servicio en lugar o ruta distintas para los que aquella otorgó, con excepción de los servicios complementarios debidamente autorizados; y
+XXI. Ceñirse rigurosamente a los términos de la concesión sin hacer uso indebido de ésta, como sería el prestar el servicio en lugar o ruta distintas para los que aquella otorgó, con excepción de los servicios complementarios debidamente autorizados; y
 
-Las demás que establezcan esta Ley y sus reglamentos.
+XXII. Las demás que establezcan esta Ley y sus reglamentos.
 
 ###### Artículo 88.
 
@@ -1448,57 +1448,57 @@ El concesionario de transporte de carga estará libre de responsabilidad cuando 
 
 La Secretaría General, respetando la garantía de audiencia del concesionario, podrá proponer al Gobernador la suspensión hasta por tres meses de los derechos derivados de una concesión cuando el titular de ella:
 
-Deje de prestar el servicio público de transporte, durante diez días consecutivos sin justificación en la modalidad señalada en la concesión;
+I. Deje de prestar el servicio público de transporte, durante diez días consecutivos sin justificación en la modalidad señalada en la concesión;
 
-Altere la tarifa pública autorizada;
+II. Altere la tarifa pública autorizada;
 
-Preste el servicio en una modalidad distinta a la concesionada;
+III. Preste el servicio en una modalidad distinta a la concesionada;
 
-Deje de prestar, sin causa justificada, el servicio por más de treinta días;
+IV. Deje de prestar, sin causa justificada, el servicio por más de treinta días;
 
-Altere la documentación que ampare la concesión o cualquiera de los documentos del vehículo;
+V. Altere la documentación que ampare la concesión o cualquiera de los documentos del vehículo;
 
-Permita el uso o disfrute de la concesión a terceros sin la autorización del Gobernador;
+VI. Permita el uso o disfrute de la concesión a terceros sin la autorización del Gobernador;
 
-Permita que en la prestación del servicio, el vehículo sea conducido por quien carezca de la licencia o tarjeta de circulación correspondiente o que, a pesar de tenerla, se encuentre suspendida, y
+VII. Permita que en la prestación del servicio, el vehículo sea conducido por quien carezca de la licencia o tarjeta de circulación correspondiente o que, a pesar de tenerla, se encuentre suspendida, y
 
-Permita o tolere que algún vehículo, destinado al transporte como consecuencia de una concesión, una terminal o un servicio conexo, no reúna, por falta de mantenimiento, las condiciones de seguridad e higiene que exijan la Ley o sus reglamentos.
+VIII. Permita o tolere que algún vehículo, destinado al transporte como consecuencia de una concesión, una terminal o un servicio conexo, no reúna, por falta de mantenimiento, las condiciones de seguridad e higiene que exijan la Ley o sus reglamentos.
 
 ###### Artículo 93.
 
 Previa audiencia del interesado, en la que se le otorgue la oportunidad de contradecir, probar y alegar, el Gobernador podrá revocar la concesión al titular cuando éste hubiere incurrido en alguna de las causas siguientes:
 
-Incurra por tercera ocasión, en alguna de las causas de suspensión;
+I. Incurra por tercera ocasión, en alguna de las causas de suspensión;
 
-Ejecute actos para impedir a otros concesionarios la prestación del servicio público de transporte en alguna de sus modalidades;
+II. Ejecute actos para impedir a otros concesionarios la prestación del servicio público de transporte en alguna de sus modalidades;
 
-Incida en la comisión de un delito intencional respecto del cual resulte condenado y para cuya ejecución hubiese utilizado el vehículo destinado al servicio;
+III. Incida en la comisión de un delito intencional respecto del cual resulte condenado y para cuya ejecución hubiese utilizado el vehículo destinado al servicio;
 
-Efectúe el servicio de transporte en alguna modalidad distinta a aquella para la cual se le haya expedido la concesión;
+IV. Efectúe el servicio de transporte en alguna modalidad distinta a aquella para la cual se le haya expedido la concesión;
 
-Viole en más de tres ocasiones, las condiciones establecidas en la concesión;
+V. Viole en más de tres ocasiones, las condiciones establecidas en la concesión;
 
-Niegue, sin causa justificada, a cualquier persona el servicio que solicite;
+VI. Niegue, sin causa justificada, a cualquier persona el servicio que solicite;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2017*
 
-Cambie el vehículo autorizado para prestar el servicio sin haber obtenido la aprobación de la Secretaría General; y
+VII. Cambie el vehículo autorizado para prestar el servicio sin haber obtenido la aprobación de la Secretaría General; y
 
-Incumpla con los pagos que le corresponden derivados de la concesión.
+VIII. Incumpla con los pagos que le corresponden derivados de la concesión.
 
 ###### Artículo 94.
 
 Independientemente de la revocación, las concesiones o permisos experimentales serán declarados extintos o terminados por las siguientes causas:
 
-Renuncia del titular;
+I. Renuncia del titular;
 
-Muerte del titular sin que hubiera designado beneficiarios;
+II. Muerte del titular sin que hubiera designado beneficiarios;
 
-Cuando no se explote dentro del plazo de tres meses a partir de su otorgamiento;
+III. Cuando no se explote dentro del plazo de tres meses a partir de su otorgamiento;
 
-Por revocación, y
+IV. Por revocación, y
 
-Por liquidación, disolución o quiebra, para el caso de personas morales.
+V. Por liquidación, disolución o quiebra, para el caso de personas morales.
 
 Lo no previsto en el presente artículo será establecido en el Reglamento correspondiente.
 
@@ -1516,9 +1516,9 @@ La Secretaría General, de oficio o a petición de parte con interés legítimo,
 
 En ambos casos el procedimiento se compondrá de las siguientes etapas:
 
-Diez días para que el interesado contradiga por escrito, la causa de la revocación que se le imputa y ofrezca las pruebas documentales de que disponga, adjuntándolas a su escrito o señalando la oficina pública en que se encuentren, a fin de que la autoridad que conozca del procedimiento, solicite la incorporación respectiva, siempre que el oferente demuestre haberlas solicitado oportunamente y que le fueron negadas. También, cuando se requiera, podrá ofrecer la prueba pericial designando un perito, cuyo dictamen se complementará con el que ofrezca la contraparte interesada, en caso de haberla o designación que haga la autoridad que conozca del procedimiento, y
+a) Diez días para que el interesado contradiga por escrito, la causa de la revocación que se le imputa y ofrezca las pruebas documentales de que disponga, adjuntándolas a su escrito o señalando la oficina pública en que se encuentren, a fin de que la autoridad que conozca del procedimiento, solicite la incorporación respectiva, siempre que el oferente demuestre haberlas solicitado oportunamente y que le fueron negadas. También, cuando se requiera, podrá ofrecer la prueba pericial designando un perito, cuyo dictamen se complementará con el que ofrezca la contraparte interesada, en caso de haberla o designación que haga la autoridad que conozca del procedimiento, y
 
-Quince días para que la autoridad correspondiente resuelva sobre la cuestión planteada.
+b) Quince días para que la autoridad correspondiente resuelva sobre la cuestión planteada.
 
 ###### Artículo 97.
 
@@ -1534,33 +1534,33 @@ Con el propósito de que el Gobierno del Estado comparta con la ciudadanía, con
 
 El Consejo Estatal es un órgano consultivo, con facultades ejecutivas, integrado de la siguiente manera:
 
-El Secretario General, quien lo presidirá, salvo cuando a las sesiones respectivas asista el Gobernador, quien en tal caso, la dirigirá;
+I. El Secretario General, quien lo presidirá, salvo cuando a las sesiones respectivas asista el Gobernador, quien en tal caso, la dirigirá;
 
-El Secretario de Economía;
+II. El Secretario de Economía;
 
-El Secretario de Finanzas;
-
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
-
-El Secretario de Desarrollo Urbano, Vivienda y Ordenamiento Territorial del Estado;
+III. El Secretario de Finanzas;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2017*
 
-El Secretario de Seguridad Pública del Estado quien podrá ser suplido por el titular de la unidad administrativa de la Secretaría de Seguridad, que tenga bajo su cargo el área de Tránsito y Seguridad Vial;
+IV. El Secretario de Desarrollo Urbano, Vivienda y Ordenamiento Territorial del Estado;
 
-El o los Presidentes Municipales del Estado cuando se traten asuntos de su competencia territorial;
+*REFORMADA, P.O. 31 DE MAYO DE 2017*
 
-Un representante de los concesionarios de las líneas de autobuses, en representación de los concesionarios respectivos, designado por el organismo de mayor representación en el sector;
+V. El Secretario de Seguridad Pública del Estado quien podrá ser suplido por el titular de la unidad administrativa de la Secretaría de Seguridad, que tenga bajo su cargo el área de Tránsito y Seguridad Vial;
 
-Un representante de los concesionarios de taxis, designado por el organismo más representativo en el sector;
+VI. El o los Presidentes Municipales del Estado cuando se traten asuntos de su competencia territorial;
 
-Un representante de los concesionarios de los transportes de carga, designado por el organismo más representativo del sector;
+VII. Un representante de los concesionarios de las líneas de autobuses, en representación de los concesionarios respectivos, designado por el organismo de mayor representación en el sector;
 
-Un representante de la Federación de Cámaras de Comercio de Zacatecas;
+VIII. Un representante de los concesionarios de taxis, designado por el organismo más representativo en el sector;
 
-Un representante de la Facultad de Ingeniería de la Universidad Autónoma de Zacatecas que sea especialista en vialidad, y
+IX. Un representante de los concesionarios de los transportes de carga, designado por el organismo más representativo del sector;
 
-Un representante del Colegio de Ingenieros relacionado con el transporte y la vialidad.
+X. Un representante de la Federación de Cámaras de Comercio de Zacatecas;
+
+XI. Un representante de la Facultad de Ingeniería de la Universidad Autónoma de Zacatecas que sea especialista en vialidad, y
+
+XII. Un representante del Colegio de Ingenieros relacionado con el transporte y la vialidad.
 
 *REFORMADO, P.O. 31 DE MAYO DE 2017*
 
@@ -1586,17 +1586,17 @@ De igual modo, servirá como foro de concertación para coordinar los intereses 
 
 Específicamente el Consejo Estatal, podrá proponer al Gobernador:
 
-Los programas sectoriales respectivos;
+I. Los programas sectoriales respectivos;
 
-Con base en los estudios técnicos y financieros, las tarifas que habrán de regir en las diversas modalidades del servicio público de transporte;
+II. Con base en los estudios técnicos y financieros, las tarifas que habrán de regir en las diversas modalidades del servicio público de transporte;
 
-Las convocatorias referentes a los concursos para asignar concesiones;
+III. Las convocatorias referentes a los concursos para asignar concesiones;
 
-Auxiliar en la planeación y diseño de proyectos de transporte y vialidad;
+IV. Auxiliar en la planeación y diseño de proyectos de transporte y vialidad;
 
-Su Reglamento Interior, y
+V. Su Reglamento Interior, y
 
-Las recomendaciones que estimen necesarias para el mejoramiento de los objetivos de esta Ley y su Reglamento.
+VI. Las recomendaciones que estimen necesarias para el mejoramiento de los objetivos de esta Ley y su Reglamento.
 
 ### Título CUARTO · DE LA EDUCACIÓN VIAL
 
@@ -1618,29 +1618,29 @@ La Secretaría de Seguridad contará con un órgano encargado de la capacitació
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 31 DE MAYO DE 2017*
 
-Instrumentar programas permanentes de seguridad de tránsito y seguridad vial a fin de prevenir accidentes de tránsito y salvar vidas. Tales programas deberán estar dirigidos a:
+I. Instrumentar programas permanentes de seguridad de tránsito y seguridad vial a fin de prevenir accidentes de tránsito y salvar vidas. Tales programas deberán estar dirigidos a:
 
-Alumnos de educación preescolar, básica y media;
+a) Alumnos de educación preescolar, básica y media;
 
-A las sociedades de padres de familia;
+b) A las sociedades de padres de familia;
 
-A profesores de educación preescolar, básica y media;
+c) A profesores de educación preescolar, básica y media;
 
-A quienes pretendan obtener licencia para conducir;
+d) A quienes pretendan obtener licencia para conducir;
 
-A conductores de servicio particular;
-
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
-A conductores de vehículos del servicio público de transporte, sin perjuicio de los cursos específicos de capacitación que las empresas contraten con el órgano de capacitación;
+e) A conductores de servicio particular;
 
 *REFORMADO, P.O. 31 DE MAYO DE 2017*
 
-Al personal de la Secretaría de Seguridad que se encargue del tránsito y la seguridad vial, quienes recibirán permanentemente cursos de actualización sobre el conocimiento de esta Ley, sus reglamentos, la aplicación de ellos y el respeto a los derechos humanos;
+f) A conductores de vehículos del servicio público de transporte, sin perjuicio de los cursos específicos de capacitación que las empresas contraten con el órgano de capacitación;
 
-Impartir al personal perteneciente a las empresas de los concesionarios del servicio público de transporte y mediante el pago de los respectivos derechos, cursos especiales de capacitación y profesionalización para los conductores y demás personal que labore en ellas, a fin de mejorar la prestación del servicio aludido, y
+*REFORMADO, P.O. 31 DE MAYO DE 2017*
 
-Con iguales requisitos, establecer una escuela de manejo, sin perjuicio de las que, previa concesión del Gobernador, los particulares establezcan.
+g) Al personal de la Secretaría de Seguridad que se encargue del tránsito y la seguridad vial, quienes recibirán permanentemente cursos de actualización sobre el conocimiento de esta Ley, sus reglamentos, la aplicación de ellos y el respeto a los derechos humanos;
+
+II. Impartir al personal perteneciente a las empresas de los concesionarios del servicio público de transporte y mediante el pago de los respectivos derechos, cursos especiales de capacitación y profesionalización para los conductores y demás personal que labore en ellas, a fin de mejorar la prestación del servicio aludido, y
+
+III. Con iguales requisitos, establecer una escuela de manejo, sin perjuicio de las que, previa concesión del Gobernador, los particulares establezcan.
 
 ###### Artículo 106.
 
@@ -1648,21 +1648,21 @@ Los programas de educación vial que se impartan deben referirse cuando menos a 
 
 *REFORMADA, P.O. 4 DE OCTUBRE DE 2025*
 
-Movilidad y Seguridad Vial;
+I. Movilidad y Seguridad Vial;
 
-Normas básicas para el peatón;
+II. Normas básicas para el peatón;
 
-Normas básicas para el conductor;
+III. Normas básicas para el conductor;
 
-Prevención de hechos de tránsito;
+IV. Prevención de hechos de tránsito;
 
-Señalización o dispositivos para el control de tránsito;
+V. Señalización o dispositivos para el control de tránsito;
 
-Primeros auxilios;
+VI. Primeros auxilios;
 
-Educación ambiental en relación con el tránsito de vehículos, y
+VII. Educación ambiental en relación con el tránsito de vehículos, y
 
-Nociones de mecánica automotriz.
+VIII. Nociones de mecánica automotriz.
 
 ###### Artículo 107.
 
@@ -1682,9 +1682,9 @@ Sin perjuicio de las asignaciones presupuestales que se destinen al órgano enca
 
 *REFORMADO, P.O. 31 DE MAYO DE 2017*
 
-La escuela de manejo que de éste dependa, cuyas constancias serán tomadas en cuenta, por la Secretaría de Seguridad para expedir los distintos tipos de licencia que expida a los conductores de vehículos, y
+a) La escuela de manejo que de éste dependa, cuyas constancias serán tomadas en cuenta, por la Secretaría de Seguridad para expedir los distintos tipos de licencia que expida a los conductores de vehículos, y
 
-Los cursos permanentes de capacitación y actualización que imparta a operadores de vehículos de las empresas de transporte las que tendrán la obligación de hacer que sus trabajadores reciban un curso anual, medido por horas efectivas de enseñanza teórica y práctica, orientada a mejorar la calidad del servicio público de transporte y a disminuir los accidentes respectivos. Al concluir cada curso, previa evaluación, se expedirá la constancia correspondiente.
+b) Los cursos permanentes de capacitación y actualización que imparta a operadores de vehículos de las empresas de transporte las que tendrán la obligación de hacer que sus trabajadores reciban un curso anual, medido por horas efectivas de enseñanza teórica y práctica, orientada a mejorar la calidad del servicio público de transporte y a disminuir los accidentes respectivos. Al concluir cada curso, previa evaluación, se expedirá la constancia correspondiente.
 
 ###### Artículo 110.
 
@@ -1714,9 +1714,9 @@ Las personas físicas o morales dedicadas a impartir cursos o clases de manejo d
 
 Las operaciones de carga y descarga de objetos y mercancías deberán sujetarse al siguiente horario:
 
-En las zonas de intenso tránsito de las ciudades más pobladas del Estado, de las veintiún horas a las ocho horas del día, y
+I. En las zonas de intenso tránsito de las ciudades más pobladas del Estado, de las veintiún horas a las ocho horas del día, y
 
-En las demás zonas de las ocho a las veintidós horas.
+II. En las demás zonas de las ocho a las veintidós horas.
 
 *REFORMADO, P.O. 31 DE MAYO DE 2017*
 
@@ -1740,9 +1740,9 @@ La vía pública en lo referente a la vialidad se integra por un conjunto de ele
 
 Las vías públicas en lo referente a la vialidad se clasifican en:
 
-Vías de tránsito vehicular destinadas exclusivamente al tránsito de vehículos y se clasifican en vías primarias y secundarias, y
+I. Vías de tránsito vehicular destinadas exclusivamente al tránsito de vehículos y se clasifican en vías primarias y secundarias, y
 
-Vías de tránsito peatonal, que son los espacios destinados al tránsito de personas y alojamiento de instalaciones o mobiliario urbano y por tanto en ello, no debe circular ningún tipo de vehículo.
+II. Vías de tránsito peatonal, que son los espacios destinados al tránsito de personas y alojamiento de instalaciones o mobiliario urbano y por tanto en ello, no debe circular ningún tipo de vehículo.
 
 Los reglamentos de esta Ley definirán y establecerán las demás clasificaciones de las vialidades señaladas en este artículo.
 
@@ -1774,17 +1774,17 @@ La Secretaría del Agua y Medio Ambiente dictará las medidas necesarias para no
 
 Con tales propósitos regirán, entre otras las siguientes normas que se desarrollarán en los reglamentos:
 
-Los dueños o usuarios de los vehículos automotores registrados en el Estado deberán someter a éstos, según lo determine el programa correspondiente, a las revisiones necesarias para verificar el grado de emisión de contaminantes que su uso produzca;
+I. Los dueños o usuarios de los vehículos automotores registrados en el Estado deberán someter a éstos, según lo determine el programa correspondiente, a las revisiones necesarias para verificar el grado de emisión de contaminantes que su uso produzca;
 
-Tales vehículos ostentarán en su parabrisas o en el vidrio posterior, las calcomanías que demuestren dichas verificaciones;
+II. Tales vehículos ostentarán en su parabrisas o en el vidrio posterior, las calcomanías que demuestren dichas verificaciones;
 
-Serán retirados de la circulación hasta que sus propietarios o usuarios corrijan las emisiones contaminantes y satisfagan las multas respectivas, los vehículos que carezcan de la calcomanía o comprobante aludidos o bien, los que, aún teniéndolos, emitan ostensiblemente humo o tóxicos que excedan los límites ecológicamente tolerables;
+III. Serán retirados de la circulación hasta que sus propietarios o usuarios corrijan las emisiones contaminantes y satisfagan las multas respectivas, los vehículos que carezcan de la calcomanía o comprobante aludidos o bien, los que, aún teniéndolos, emitan ostensiblemente humo o tóxicos que excedan los límites ecológicamente tolerables;
 
-Se prohíbe a los conductores de vehículos usar innecesariamente el claxon o bocina, así como modificar tales accesorios o los silenciadores de fabricación original para instalar válvulas de escape que produzcan ruido excesivo con respecto a las normas técnicas aplicables.
+IV. Se prohíbe a los conductores de vehículos usar innecesariamente el claxon o bocina, así como modificar tales accesorios o los silenciadores de fabricación original para instalar válvulas de escape que produzcan ruido excesivo con respecto a las normas técnicas aplicables.
 
 Al respecto, la Secretaría del Agua y Medio Ambiente, se fundará en las Normas Oficiales Mexicanas (N.O.M.), que sobre la materia haya emitido o emita, la Secretaría de Medio Ambiente y Recursos Naturales del Gobierno Federal, y en los tratados internacionales aplicables que hubieran sido y sean, suscritos por México y que resulten aplicables, y
 
-Se prohíbe también a los conductores de vehículos la utilización en volumen excesivo, con respecto a tales normas oficiales mexicanas y tratados, de radios, tocacintas o aparatos estereofónicos que produzcan daño a la salud o perturben la tranquilidad pública.
+V. Se prohíbe también a los conductores de vehículos la utilización en volumen excesivo, con respecto a tales normas oficiales mexicanas y tratados, de radios, tocacintas o aparatos estereofónicos que produzcan daño a la salud o perturben la tranquilidad pública.
 
 La violación de tales normas será sancionada conforme a los reglamentos y a las disposiciones aplicables en materia de ecología y medio ambiente.
 
@@ -1798,13 +1798,13 @@ La violación de tales normas será sancionada conforme a los reglamentos y a la
 
 El Gobernador, la Secretaría General y la Secretaría de Seguridad, en el ámbito de su competencia, podrán sancionar por las violaciones a esta Ley y sus reglamentos a:
 
-Los conductores de vehículos;
+I. Los conductores de vehículos;
 
-A los propietarios de vehículos, y
+II. A los propietarios de vehículos, y
 
 *REFORMADA, P.O. 31 DE MAYO DE 2017*
 
-A los concesionarios y permisionarios.
+III. A los concesionarios y permisionarios.
 
 *ADICIONADO, P.O. 31 DE MAYO DE 2017*
 
@@ -1816,23 +1816,23 @@ Para efectos de lo dispuesto en esta fracción, los reglamentos precisarán los 
 
 Las sanciones que la Secretaría de Seguridad podrá imponer, en los términos que dispongan los reglamentos de esta Ley, a las personas mencionadas en el artículo anterior serán:
 
-Amonestación;
+I. Amonestación;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2017*
 
-Multas de 1 hasta 1000 unidades de medida y actualización vigente en el Estado;
+II. Multas de 1 hasta 1000 unidades de medida y actualización vigente en el Estado;
 
-(DEROGADA, P.O. 10 DE AGOSTO DE 2024)
+III. (DEROGADA, P.O. 10 DE AGOSTO DE 2024)
 
-Retiro de vehículos de la circulación vial;
+IV. Retiro de vehículos de la circulación vial;
 
 *REFORMADA, P.O. 10 DE AGOSTO DE 2024*
 
-Aseguramiento y retención de licencias o permiso para conducir, hasta que el infractor cumpla lo ordenado por la ley o por sus reglamentos.
+V. Aseguramiento y retención de licencias o permiso para conducir, hasta que el infractor cumpla lo ordenado por la ley o por sus reglamentos.
 
 A las personas que sean sorprendidas conduciendo bajo el influjo del alcohol se les retirará la licencia o permiso para conducir por un periodo de uno a tres años. A quienes conduzcan vehículos destinados al transporte público, se les aplicará dicha sanción por un periodo de seis meses a tres años;
 
-Arresto hasta por treinta y seis horas.
+VI. Arresto hasta por treinta y seis horas.
 
 *ADICIONADO, P.O. 10 DE AGOSTO DE 2024*
 
@@ -1850,11 +1850,11 @@ La prueba de alcoholemia se aplicará para evitar la conducción de vehículos b
 
 Se prohíbe conducir con una alcoholemia superior a 0.25 mg/L en aire espirado o de 0.05 g/Dl en sangre, salvo las siguientes consideraciones:
 
-A quienes conduzcan motocicletas, se les prohíbe hacerlo con una alcoholemia superior a 0.1 mg/L en aire espirado o 0.02 g/Dl en sangre.
+a) A quienes conduzcan motocicletas, se les prohíbe hacerlo con una alcoholemia superior a 0.1 mg/L en aire espirado o 0.02 g/Dl en sangre.
 
 Quienes presenten consumo de alcohol mayor de 0.1 y hasta 0.25 mg/L en aire espirado o 0.02 a 0.5 g/Dl en sangre se les impondrá una multa de 20 a 60 UMA. Si presentan mayor concentración de alcohol serán sancionados de la misma forma que a los conductores que no sean de transporte público, e
 
-A quienes conduzcan vehículos destinados al transporte público, se les prohíbe hacerlo con cualquier concentración de alcohol por espiración o litro de sangre. En estos casos, procederá el arresto conforme a lo previsto en esta ley.
+b) A quienes conduzcan vehículos destinados al transporte público, se les prohíbe hacerlo con cualquier concentración de alcohol por espiración o litro de sangre. En estos casos, procederá el arresto conforme a lo previsto en esta ley.
 
 ###### Artículo 125 TER.
 
@@ -1960,9 +1960,9 @@ Cuando los concesionarios o permisionarios del servicio público de transporte, 
 
 La Secretaría de Seguridad, a través de los servidores públicos que para el efecto establezcan los reglamentos, en las actividades de inspección y vigilancia establecidas en la presente Ley y sus reglamentos, estará facultada para determinar una o varias de las siguientes providencias precautorias:
 
-Retirar de la circulación los vehículos que no cumplan con la normatividad, y
+I. Retirar de la circulación los vehículos que no cumplan con la normatividad, y
 
-Presentación de conductores ante autoridad competente, para sujetarse a exámenes médicos o toxicológicos.
+II. Presentación de conductores ante autoridad competente, para sujetarse a exámenes médicos o toxicológicos.
 
 La medida precautoria tendrá vigencia durante la tramitación del procedimiento.
 
@@ -2020,7 +2020,7 @@ A t e n t a m e n t e.
 
 EL GOBERNADOR DEL ESTADO DE ZACATECAS
 
-MIGUEL ALEJANDRO ALONSO REYES.
+LIC. MIGUEL ALEJANDRO ALONSO REYES.
 
 EL SECRETARIO GENERAL DE GOBIERNO
 
@@ -2050,7 +2050,7 @@ El Presente Decreto entrará en vigor al día siguiente de su publicación en el
 
 Se derogan todas aquellas disposiciones que contravengan el presente Decreto.
 
-.. (SIC)
+VII. .. (SIC)
 
 **Artículo Primero.**
 

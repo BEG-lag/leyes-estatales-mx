@@ -28,19 +28,19 @@ La persona Titular del Poder Ejecutivo del Estado podrá conceder exenciones de 
 
 La Hacienda Pública del Estado se integra, de conformidad con lo establecido por el artículo 158, de la Constitución Política del Estado Libre y Soberano de Durango:
 
-De los ingresos provenientes del Impuesto Sobre Nómina; del Impuesto para el Fomento de la Educación Pública en el Estado; del Impuesto por Servicio de Hospedaje; del Impuesto a las Demasías Caducas; del Impuesto Sobre Juegos con Apuestas, Rifas, Loterías, Sorteos y Premios; del Impuesto Sobre la Enajenación de Vehículos Automotores Usados; del Impuesto para la Modernización de los Registros Públicos; del Impuesto Sobre Tenencia o Uso de Vehículos; del Impuesto a la Venta Final de Bebidas Alcohólicas; del Impuesto para Preservación y Restauración Ecológica en la Extracción de Materiales; del Impuesto de la Emisión de Gases a la Atmósfera; del Impuesto de la Emisión de Contaminantes al Suelo, Subsuelo y Agua; del Impuesto al Depósito o Almacenamiento de Residuos; y del Impuesto por Otorgar el Uso o Goce Temporal de Bienes Inmuebles;
+I. De los ingresos provenientes del Impuesto Sobre Nómina; del Impuesto para el Fomento de la Educación Pública en el Estado; del Impuesto por Servicio de Hospedaje; del Impuesto a las Demasías Caducas; del Impuesto Sobre Juegos con Apuestas, Rifas, Loterías, Sorteos y Premios; del Impuesto Sobre la Enajenación de Vehículos Automotores Usados; del Impuesto para la Modernización de los Registros Públicos; del Impuesto Sobre Tenencia o Uso de Vehículos; del Impuesto a la Venta Final de Bebidas Alcohólicas; del Impuesto para Preservación y Restauración Ecológica en la Extracción de Materiales; del Impuesto de la Emisión de Gases a la Atmósfera; del Impuesto de la Emisión de Contaminantes al Suelo, Subsuelo y Agua; del Impuesto al Depósito o Almacenamiento de Residuos; y del Impuesto por Otorgar el Uso o Goce Temporal de Bienes Inmuebles;
 
-De los ingresos provenientes del pago de los derechos causados por la prestación de servicios públicos o por el uso y aprovechamiento de los bienes del dominio público del Estado, determinado en forma proporcional y equitativa en relación con el costo integral del servicio recibido y su beneficio o con relación directamente proporcional al uso y aprovechamiento de los bienes del dominio público;
+II. De los ingresos provenientes del pago de los derechos causados por la prestación de servicios públicos o por el uso y aprovechamiento de los bienes del dominio público del Estado, determinado en forma proporcional y equitativa en relación con el costo integral del servicio recibido y su beneficio o con relación directamente proporcional al uso y aprovechamiento de los bienes del dominio público;
 
-De los ingresos provenientes de los productos derivados de la enajenación de bienes muebles e inmuebles propiedad del Estado; el importe de los arrendamientos de bienes muebles e inmuebles propiedad del Estado; por bienes mostrencos y vacantes; por instituciones de asistencia social; por rendimientos bancarios; por aquellos que deriven de los contratos o leyes que lo establezcan y por la explotación de los recursos naturales propiedad de la Federación que se encuentren en el territorio del Estado, conforme a los términos y proporciones que le asignen las leyes y convenios relativos; de las utilidades de los organismos descentralizados de carácter Estatal, empresas de participación Estatal y fideicomisos;
+III. De los ingresos provenientes de los productos derivados de la enajenación de bienes muebles e inmuebles propiedad del Estado; el importe de los arrendamientos de bienes muebles e inmuebles propiedad del Estado; por bienes mostrencos y vacantes; por instituciones de asistencia social; por rendimientos bancarios; por aquellos que deriven de los contratos o leyes que lo establezcan y por la explotación de los recursos naturales propiedad de la Federación que se encuentren en el territorio del Estado, conforme a los términos y proporciones que le asignen las leyes y convenios relativos; de las utilidades de los organismos descentralizados de carácter Estatal, empresas de participación Estatal y fideicomisos;
 
-De los ingresos provenientes de los aprovechamientos originados por conceptos de recargos, garantías y multas, reintegros, donaciones, préstamos y aquellos que se deriven de concesiones y contratos, indemnizaciones a favor del Estado, fianzas a favor del Estado y gastos de administración e incentivos derivados de los convenios y sus anexos;
+IV. De los ingresos provenientes de los aprovechamientos originados por conceptos de recargos, garantías y multas, reintegros, donaciones, préstamos y aquellos que se deriven de concesiones y contratos, indemnizaciones a favor del Estado, fianzas a favor del Estado y gastos de administración e incentivos derivados de los convenios y sus anexos;
 
-De los ingresos extraordinarios tales como financiamientos, impuestos y derechos extraordinarios, expropiaciones, contribuciones de mejoras y apoyos financieros Federales;
+V. De los ingresos extraordinarios tales como financiamientos, impuestos y derechos extraordinarios, expropiaciones, contribuciones de mejoras y apoyos financieros Federales;
 
-De las participaciones en ingresos federales y de los fondos de aportación que se le asignen de acuerdo con lo dispuesto en la Ley Federal de la materia, el Convenio de Adhesión al Sistema Nacional de Coordinación Fiscal, y el Convenio de Colaboración Administrativa en materia Fiscal Federal y sus anexos; y
+VI. De las participaciones en ingresos federales y de los fondos de aportación que se le asignen de acuerdo con lo dispuesto en la Ley Federal de la materia, el Convenio de Adhesión al Sistema Nacional de Coordinación Fiscal, y el Convenio de Colaboración Administrativa en materia Fiscal Federal y sus anexos; y
 
-De las utilidades de los organismos descentralizados de carácter Estatal, empresas de participación Estatal y fideicomisos.
+VII. De las utilidades de los organismos descentralizados de carácter Estatal, empresas de participación Estatal y fideicomisos.
 
 ###### Artículo 2.
 
@@ -80,23 +80,23 @@ Con los pagos hechos en efectivo por cuota diaria, comisiones, premios, gratific
 
 Se excluyen como integrantes de la base de este impuesto, dada su naturaleza, los pagos por los siguientes conceptos:
 
-Los instrumentos de trabajo tales como herramientas, ropa y otros similares;
+I. Los instrumentos de trabajo tales como herramientas, ropa y otros similares;
 
-El ahorro, cuando se integre por un depósito de cantidad semanal, quincenal o mensual igual del trabajador y de la empresa; si se constituye en forma diversa o puede el trabajador retirarlo más de dos veces al año, integrará la base del impuesto a que se refiere este capítulo; tampoco se tomarán en cuenta las cantidades otorgadas por el patrón para fines sociales de carácter sindical;
+II. El ahorro, cuando se integre por un depósito de cantidad semanal, quincenal o mensual igual del trabajador y de la empresa; si se constituye en forma diversa o puede el trabajador retirarlo más de dos veces al año, integrará la base del impuesto a que se refiere este capítulo; tampoco se tomarán en cuenta las cantidades otorgadas por el patrón para fines sociales de carácter sindical;
 
-Las aportaciones adicionales que el patrón convenga otorgar a favor de sus trabajadores por concepto de cuotas del seguro de retiro, cesantía en edad avanzada y vejez;
+III. Las aportaciones adicionales que el patrón convenga otorgar a favor de sus trabajadores por concepto de cuotas del seguro de retiro, cesantía en edad avanzada y vejez;
 
-Las aportaciones al Instituto Mexicano del Seguro Social, al Instituto del Fondo Nacional de la Vivienda para los Trabajadores, al Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, a los Servicios de Salud del Estado de Durango, al Sistema de Ahorro para el Retiro y la Dirección de Pensiones del Estado;
+IV. Las aportaciones al Instituto Mexicano del Seguro Social, al Instituto del Fondo Nacional de la Vivienda para los Trabajadores, al Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, a los Servicios de Salud del Estado de Durango, al Sistema de Ahorro para el Retiro y la Dirección de Pensiones del Estado;
 
-La alimentación y la habitación cuando se entreguen en forma onerosa a trabajadores; se entiende que son onerosas estas prestaciones cuando representen cada una de ellas, como mínimo, el veinte por ciento del valor diario de la UMA vigente;
+V. La alimentación y la habitación cuando se entreguen en forma onerosa a trabajadores; se entiende que son onerosas estas prestaciones cuando representen cada una de ellas, como mínimo, el veinte por ciento del valor diario de la UMA vigente;
 
-Las despensas en especie o en dinero, hasta por un importe que no rebase el cuarenta por ciento del valor diario de la UMA vigente;
+VI. Las despensas en especie o en dinero, hasta por un importe que no rebase el cuarenta por ciento del valor diario de la UMA vigente;
 
-Los premios por asistencia y puntualidad hasta por un importe que no rebase el diez por ciento del valor diario de la UMA vigente, por cada uno de estos conceptos;
+VII. Los premios por asistencia y puntualidad hasta por un importe que no rebase el diez por ciento del valor diario de la UMA vigente, por cada uno de estos conceptos;
 
-Las cantidades aportadas para fines sociales, considerándose como tales las entregadas para constituir fondos de algún plan de pensiones establecido por el patrón o derivado de contratación colectiva. Los planes de pensiones serán sólo los que reúnan los requisitos que establezca la Comisión Nacional del Sistema de Ahorro para el Retiro; y
+VIII. Las cantidades aportadas para fines sociales, considerándose como tales las entregadas para constituir fondos de algún plan de pensiones establecido por el patrón o derivado de contratación colectiva. Los planes de pensiones serán sólo los que reúnan los requisitos que establezca la Comisión Nacional del Sistema de Ahorro para el Retiro; y
 
-El tiempo extraordinario dentro de los márgenes señalados en la Ley Federal del Trabajo.
+IX. El tiempo extraordinario dentro de los márgenes señalados en la Ley Federal del Trabajo.
 
 Para que los conceptos mencionados en este precepto, se excluyan como integrantes de la base del impuesto a que se refiere este capítulo, deberán estar debidamente registrados en la contabilidad del contribuyente.
 
@@ -120,43 +120,43 @@ Tratándose de contribuyentes con establecimientos en diversos lugares del terri
 
 Los sujetos de este impuesto están obligados a:
 
-Inscribirse ante la oficina recaudadora correspondiente a su domicilio fiscal en el Estado dentro del mes siguiente a la fecha de iniciación de sus operaciones, haciendo uso de las formas oficialmente aprobadas; y
+I. Inscribirse ante la oficina recaudadora correspondiente a su domicilio fiscal en el Estado dentro del mes siguiente a la fecha de iniciación de sus operaciones, haciendo uso de las formas oficialmente aprobadas; y
 
-Dar aviso oportuno ante cualquier oficina recaudadora en el Estado y/o oficinas autorizadas por la Secretaría de Finanzas y de Administración, conforme a lo establecido en el artículo 50, del Código Fiscal del Estado de Durango.
+II. Dar aviso oportuno ante cualquier oficina recaudadora en el Estado y/o oficinas autorizadas por la Secretaría de Finanzas y de Administración, conforme a lo establecido en el artículo 50, del Código Fiscal del Estado de Durango.
 
 ###### Artículo 11.
 
 No se causará este impuesto por los pagos que se hagan por concepto de:
 
-Indemnizaciones por riesgos o enfermedades profesionales;
+I. Indemnizaciones por riesgos o enfermedades profesionales;
 
-Pensiones y jubilaciones en los casos de invalidez, vejez, cesantía y muerte;
+II. Pensiones y jubilaciones en los casos de invalidez, vejez, cesantía y muerte;
 
-Gastos funerarios;
+III. Gastos funerarios;
 
-Participaciones de los trabajadores en las utilidades en las empresas;
+IV. Participaciones de los trabajadores en las utilidades en las empresas;
 
-Indemnizaciones por rescisión laboral que tenga su origen en la prestación de servicios subordinados; y
+V. Indemnizaciones por rescisión laboral que tenga su origen en la prestación de servicios subordinados; y
 
-Viáticos debidamente comprobados.
+VI. Viáticos debidamente comprobados.
 
 ###### Artículo 12.
 
 No son sujetos del impuesto que establece este capítulo:
 
-Las Entidades Federativas y los Municipios, excepto sus organismos descentralizados;
+I. Las Entidades Federativas y los Municipios, excepto sus organismos descentralizados;
 
-Las Instituciones de Beneficencia reconocidas por el Gobierno Estatal y Federal;
+II. Las Instituciones de Beneficencia reconocidas por el Gobierno Estatal y Federal;
 
-Las Instituciones de Educación pública mediante las cuáles el Estado o los Municipios y los organismos descentralizados de 1ambos (sic) órdenes de gobierno, proporcionen el servicio público de educación en los términos de la Ley respectiva;
+III. Las Instituciones de Educación pública mediante las cuáles el Estado o los Municipios y los organismos descentralizados de 1ambos (sic) órdenes de gobierno, proporcionen el servicio público de educación en los términos de la Ley respectiva;
 
 (F. DE E., P.O. 26 DE DICIEMBRE DE 2025)
 
 Los sujetos exentos mencionados en la fracción anterior, serán aquellos que realicen pagos a que se refieren los artículos 3 y 4 de esta Ley, exclusivamente por los servicios públicos de educación que sean cubiertos con recursos propios del Estado o de los municipios.
 
-Ejidos, comunidades, uniones de ejidos y de comunidades, la empresa social constituida por avecindados e hijos de ejidatarios con derecho a salvo, asociaciones rurales de interés colectivo, unidad agrícola industrial de la mujer campesina y colonias agrícolas y ganaderas; y
+IV. Ejidos, comunidades, uniones de ejidos y de comunidades, la empresa social constituida por avecindados e hijos de ejidatarios con derecho a salvo, asociaciones rurales de interés colectivo, unidad agrícola industrial de la mujer campesina y colonias agrícolas y ganaderas; y
 
-Las organizaciones de sindicatos de obreros, organismos empresariales, asociaciones de comerciantes e industriales, colegios o asociaciones de profesionistas, y agrupaciones políticas registradas conforme a la Ley de la materia, que no realicen actividades lucrativas.
+V. Las organizaciones de sindicatos de obreros, organismos empresariales, asociaciones de comerciantes e industriales, colegios o asociaciones de profesionistas, y agrupaciones políticas registradas conforme a la Ley de la materia, que no realicen actividades lucrativas.
 
 (F. DE E., P.O. 26 DE DICIEMBRE DE 2025)
 
@@ -246,23 +246,23 @@ Se entiende por plataforma tecnológica, aplicaciones informáticas y similares,
 
 Las personas que presten los servicios de hospedaje a que se refiere este capítulo, tendrán, además, las siguientes obligaciones:
 
-Inscribirse ante la oficina recaudadora correspondiente a su domicilio fiscal en el Estado, dentro del mes siguiente a la fecha de inicio de sus operaciones, haciendo uso de las formas oficiales aprobadas por la Secretaría de Finanzas y de Administración;
+I. Inscribirse ante la oficina recaudadora correspondiente a su domicilio fiscal en el Estado, dentro del mes siguiente a la fecha de inicio de sus operaciones, haciendo uso de las formas oficiales aprobadas por la Secretaría de Finanzas y de Administración;
 
-Las plataformas tecnológicas que intervengan como intermediarios, promotores o facilitadores en el cobro de las contraprestaciones por servicios de hospedaje, deberán inscribirse en el Registro Estatal de Contribuyentes, a través del representante legal nombrado ante la Secretaría de Hacienda y Crédito Público, para efectos del artículo 18-D de la Ley del Impuesto al Valor Agregado; y
+II. Las plataformas tecnológicas que intervengan como intermediarios, promotores o facilitadores en el cobro de las contraprestaciones por servicios de hospedaje, deberán inscribirse en el Registro Estatal de Contribuyentes, a través del representante legal nombrado ante la Secretaría de Hacienda y Crédito Público, para efectos del artículo 18-D de la Ley del Impuesto al Valor Agregado; y
 
-La plataforma tecnológica que intervenga en el cobro de las contraprestaciones por servicio de hospedaje, deberá proporcionar a la Secretaría de Finanzas y de Administración, el padrón de personas que prestan el servicio de hospedaje a través de dicha plataforma, que integre el importe de la retención pagada, de conformidad al procedimiento que establezca la citada Secretaría, mediante reglas de carácter general. Adicionalmente, deberán otorgar una constancia de manera individual del cumplimiento de esta obligación.
+III. La plataforma tecnológica que intervenga en el cobro de las contraprestaciones por servicio de hospedaje, deberá proporcionar a la Secretaría de Finanzas y de Administración, el padrón de personas que prestan el servicio de hospedaje a través de dicha plataforma, que integre el importe de la retención pagada, de conformidad al procedimiento que establezca la citada Secretaría, mediante reglas de carácter general. Adicionalmente, deberán otorgar una constancia de manera individual del cumplimiento de esta obligación.
 
 El registro de las personas que prestan el servicio de hospedaje a través de plataformas, deberá considerar al menos lo siguiente:
 
-Nombre o, en su caso, denominación o razón social;
+I. Nombre o, en su caso, denominación o razón social;
 
-Registro Federal de Contribuyentes;
+II. Registro Federal de Contribuyentes;
 
-El domicilio en el que prestarán los servicios de hospedaje;
+III. El domicilio en el que prestarán los servicios de hospedaje;
 
-Números telefónicos y direcciones de correo electrónico; y
+IV. Números telefónicos y direcciones de correo electrónico; y
 
-La denominación de la plataforma tecnológica a través de la cual se ofrecen y promocionan los servicios de hospedaje.
+V. La denominación de la plataforma tecnológica a través de la cual se ofrecen y promocionan los servicios de hospedaje.
 
 Sin perjuicio de lo anterior, las personas que prestan el servicio de Hospedaje a través de plataformas, deberán inscribirse en el Padrón Estatal de Contribuyentes, con esta modalidad de servicio.
 
@@ -298,19 +298,19 @@ Los sujetos del presente impuesto tienen la obligación de informar a la Secreta
 
 Es objeto de este impuesto:
 
-Los ingresos que se perciban sobre el total de billetes o boletos enajenados para participar en juegos con apuestas, rifas, loterías, sorteos y concursos de toda clase que se celebren en el Estado, autorizados legalmente; y
+I. Los ingresos que se perciban sobre el total de billetes o boletos enajenados para participar en juegos con apuestas, rifas, loterías, sorteos y concursos de toda clase que se celebren en el Estado, autorizados legalmente; y
 
-Los ingresos percibidos por la obtención de premios en efectivo o en especie derivados de juegos con apuestas, rifas, loterías, sorteos, y concursos de toda clase, autorizados legalmente.
+II. Los ingresos percibidos por la obtención de premios en efectivo o en especie derivados de juegos con apuestas, rifas, loterías, sorteos, y concursos de toda clase, autorizados legalmente.
 
 ###### Artículo 34.
 
 Son sujetos de este impuesto:
 
-Las personas físicas o morales que organicen juegos con apuestas, rifas, loterías, sorteos y concursos de toda clase que se celebren en el Estado;
+I. Las personas físicas o morales que organicen juegos con apuestas, rifas, loterías, sorteos y concursos de toda clase que se celebren en el Estado;
 
-Las personas físicas y morales que obtengan ingresos en efectivo o en especie por premios derivados de juegos con apuestas, rifas, loterías, sorteos y concursos de toda clase, independientemente de que el organizador y el evento mismo de cuyo resultado dependan la obtención del ingreso, se encuentren y/o celebren dentro de la entidad; y
+II. Las personas físicas y morales que obtengan ingresos en efectivo o en especie por premios derivados de juegos con apuestas, rifas, loterías, sorteos y concursos de toda clase, independientemente de que el organizador y el evento mismo de cuyo resultado dependan la obtención del ingreso, se encuentren y/o celebren dentro de la entidad; y
 
-Las personas físicas o morales que organicen juegos con apuestas, rifas, loterías, sorteos y concursos de toda clase cuyo premio sea en especie y lo obtengan las personas físicas, salvo que los organicen, organismos públicos descentralizados de la Administración Pública Estatal o Municipal, cuyo objeto sea la obtención de recursos para destinarlos a la asistencia pública.
+III. Las personas físicas o morales que organicen juegos con apuestas, rifas, loterías, sorteos y concursos de toda clase cuyo premio sea en especie y lo obtengan las personas físicas, salvo que los organicen, organismos públicos descentralizados de la Administración Pública Estatal o Municipal, cuyo objeto sea la obtención de recursos para destinarlos a la asistencia pública.
 
 Serán responsables solidarios de este impuesto los propietarios o quienes exploten los establecimientos en que se practiquen los juegos a que se refiere la fracción I del artículo 33 de la presente Ley.
 
@@ -322,29 +322,29 @@ Es base gravable de este impuesto, el monto total del ingreso obtenido por la en
 
 El impuesto se causará conforme a las siguientes tasas:
 
-Sobre el monto total de los ingresos por la enajenación de billetes o boletos y demás comprobantes que permitan participar en juegos, con apuestas; 8%
+I. Sobre el monto total de los ingresos por la enajenación de billetes o boletos y demás comprobantes que permitan participar en juegos, con apuestas; 8%
 
-Sobre el monto total de los ingresos por la enajenación de billetes o boletos y demás comprobantes que permitan participar en rifas, loterías, sorteos y concursos de toda clase; e 8%
+II. Sobre el monto total de los ingresos por la enajenación de billetes o boletos y demás comprobantes que permitan participar en rifas, loterías, sorteos y concursos de toda clase; e 8%
 
-Ingresos por la obtención de premios. 4.25%
+III. Ingresos por la obtención de premios. 4.25%
 
 ###### Artículo 37.
 
 Las personas físicas o morales, o instituciones que organicen o celebren eventos generadores de premios objeto de este impuesto, tendrán las siguientes obligaciones:
 
-El impuesto causado de acuerdo con las fracciones I y II del artículo 36 de esta Ley, se pagará mediante declaración que se presentará a más tardar el día 17 del mes siguiente al hecho generador, en el Portal de Pagos o a través de los medios y mecanismos que para tal efecto establezca la Secretaría de Finanzas y de Administración;
+I. El impuesto causado de acuerdo con las fracciones I y II del artículo 36 de esta Ley, se pagará mediante declaración que se presentará a más tardar el día 17 del mes siguiente al hecho generador, en el Portal de Pagos o a través de los medios y mecanismos que para tal efecto establezca la Secretaría de Finanzas y de Administración;
 
-Retener el impuesto causado y enterarlo a más tardar el día 17 del mes siguiente a la entrega del premio en la forma oficial autorizada, (sic) través de los medios y mecanismos que para tal efecto establezca la Secretaría de Finanzas y de Administración; y
+II. Retener el impuesto causado y enterarlo a más tardar el día 17 del mes siguiente a la entrega del premio en la forma oficial autorizada, (sic) través de los medios y mecanismos que para tal efecto establezca la Secretaría de Finanzas y de Administración; y
 
-Proporcionar, cuando lo solicite el interesado, constancia de retención de dicho impuesto.
+III. Proporcionar, cuando lo solicite el interesado, constancia de retención de dicho impuesto.
 
 ###### Artículo 38.
 
 Estarán exentos de este impuesto:
 
-Los ingresos obtenidos por premios con motivo de concursos científicos, artísticos o literarios, abiertos al público en general o bien a determinado gremio o grupo de profesionales; y
+I. Los ingresos obtenidos por premios con motivo de concursos científicos, artísticos o literarios, abiertos al público en general o bien a determinado gremio o grupo de profesionales; y
 
-Los ingresos obtenidos por la enajenación de billetes y demás comprobantes que permiten participar en loterías, rifas, sorteos y concursos de toda clase, organizados por organismos públicos descentralizados de la Administración Pública Federal, Estatal o Municipal, cuyo objeto social sea la obtención de recursos para destinarlos a la asistencia pública.
+II. Los ingresos obtenidos por la enajenación de billetes y demás comprobantes que permiten participar en loterías, rifas, sorteos y concursos de toda clase, organizados por organismos públicos descentralizados de la Administración Pública Federal, Estatal o Municipal, cuyo objeto social sea la obtención de recursos para destinarlos a la asistencia pública.
 
 #### Capítulo VI · DEL IMPUESTO SOBRE LA ENAJENACIÓN DE VEHÍCULOS AUTOMOTORES USADOS
 
@@ -370,19 +370,19 @@ Los adquirentes de vehículos automotores usados deberán efectuar la retención
 
 Son responsables solidarios del pago de este impuesto:
 
-Quienes adquieran el vehículo automotor, desde la fecha de la operación hasta el momento en que notifique a la autoridad competente el cambio de propietario;
+I. Quienes adquieran el vehículo automotor, desde la fecha de la operación hasta el momento en que notifique a la autoridad competente el cambio de propietario;
 
-Los servidores públicos que en ejercicio de sus funciones autoricen el cambio de propietario, sin haberse cerciorado del pago de ese impuesto, salvo en los casos en que el contribuyente acredite que se encuentra liberado de esta obligación; y
+II. Los servidores públicos que en ejercicio de sus funciones autoricen el cambio de propietario, sin haberse cerciorado del pago de ese impuesto, salvo en los casos en que el contribuyente acredite que se encuentra liberado de esta obligación; y
 
-Los consignatarios o comisionistas, en cualquier operación de enajenación de vehículos automotores usados.
+III. Los consignatarios o comisionistas, en cualquier operación de enajenación de vehículos automotores usados.
 
 ###### Artículo 43.
 
 Están exentos del pago de este impuesto:
 
-Los cambios de propietario por herencia o legado; y
+I. Los cambios de propietario por herencia o legado; y
 
-Las enajenaciones que realice el Estado y los Municipios, salvo sus organismos descentralizados.
+II. Las enajenaciones que realice el Estado y los Municipios, salvo sus organismos descentralizados.
 
 ###### Artículo 44.
 
@@ -410,13 +410,13 @@ Los sujetos acreedores al pago del presente impuesto, estarán obligados a enter
 
 Se consideran obligados solidarios en el cumplimiento del pago del presente impuesto:
 
-El Notario Público que formalice la operación;
+a) El Notario Público que formalice la operación;
 
-El Corredor, en su caso;
+b) El Corredor, en su caso;
 
-El tercero que participe como parte en la celebración de cualquiera de las operaciones descritas como objeto del impuesto; y
+c) El tercero que participe como parte en la celebración de cualquiera de las operaciones descritas como objeto del impuesto; y
 
-En su caso, los comisionistas y constructores que intervengan en la operación.
+d) En su caso, los comisionistas y constructores que intervengan en la operación.
 
 Cuando sean varias las operaciones sujetas al presente impuesto, éste se causará sobre el valor de cada uno de ellos.
 
@@ -464,45 +464,45 @@ Es objeto del impuesto a que se refiere este capítulo, la tenencia o uso de veh
 
 Para efectos de este Capítulo, se considerará como:
 
-Vehículos de Motor. A los automóviles, motocicletas, minibuses, microbuses, autobuses, omnibuses, camiones, vehículos eléctricos, híbridos y tractores no agrícolas tipo quinta rueda y demás a que se refiere esta Ley;
+I. Vehículos de Motor. A los automóviles, motocicletas, minibuses, microbuses, autobuses, omnibuses, camiones, vehículos eléctricos, híbridos y tractores no agrícolas tipo quinta rueda y demás a que se refiere esta Ley;
 
-Marca. Las denominaciones y distintivos que los fabricantes dan a sus vehículos de motor, para diferenciarlos de los demás;
+II. Marca. Las denominaciones y distintivos que los fabricantes dan a sus vehículos de motor, para diferenciarlos de los demás;
 
-Año Modelo. El año de fabricación o ejercicio automotriz comprendido, por el periodo entre el 1o. de octubre del año anterior y el 30 de septiembre del año que transcurra;
+III. Año Modelo. El año de fabricación o ejercicio automotriz comprendido, por el periodo entre el 1o. de octubre del año anterior y el 30 de septiembre del año que transcurra;
 
-Modelo. Todas aquellas versiones de la carrocería básica con dos, tres, cuatro o cinco puertas que se deriven de una misma línea;
+IV. Modelo. Todas aquellas versiones de la carrocería básica con dos, tres, cuatro o cinco puertas que se deriven de una misma línea;
 
-Carrocería Básica. El conjunto de piezas metálicas o de plástico, que configuran externamente a un vehículo y de las que derivan los diversos modelos;
+V. Carrocería Básica. El conjunto de piezas metálicas o de plástico, que configuran externamente a un vehículo y de las que derivan los diversos modelos;
 
-Versión. Cada una de las distintas presentaciones comerciales que tiene un modelo;
+VI. Versión. Cada una de las distintas presentaciones comerciales que tiene un modelo;
 
-Línea:
+VII. Línea:
 
-Automóviles con motor de gasolina o gas de hasta cuatro cilindros;
+a) Automóviles con motor de gasolina o gas de hasta cuatro cilindros;
 
-Automóviles con motor de gasolina o gas de seis u ocho cilindros;
+b) Automóviles con motor de gasolina o gas de seis u ocho cilindros;
 
-Automóviles de motor diesel;
+c) Automóviles de motor diesel;
 
-Camiones con motor de gasolina, gas o diesel;
+d) Camiones con motor de gasolina, gas o diesel;
 
-Tractores no agrícolas, tipo quinta rueda;
+e) Tractores no agrícolas, tipo quinta rueda;
 
-Autobuses integrales;
+f) Autobuses integrales;
 
-Vehículos eléctricos, y
+g) Vehículos eléctricos, y
 
-Automóviles cuyo motor combine energía proveniente de gas, gasolina o eléctrico;
+h) Automóviles cuyo motor combine energía proveniente de gas, gasolina o eléctrico;
 
-Comerciantes en el ramo de vehículos. A las personas físicas y morales cuya actividad sea la importación y venta de vehículos nuevos o usados;
+VIII. Comerciantes en el ramo de vehículos. A las personas físicas y morales cuya actividad sea la importación y venta de vehículos nuevos o usados;
 
-Vehículo nuevo:
+IX. Vehículo nuevo:
 
-El que se enajena por primera vez al consumidor por el fabricante, ensamblador, distribuidor o comerciante en el ramo de vehículos; y
+a) El que se enajena por primera vez al consumidor por el fabricante, ensamblador, distribuidor o comerciante en el ramo de vehículos; y
 
-El importado definitivamente al país, que corresponda al año modelo posterior al de aplicación de las disposiciones a que se refiere este Capítulo, al año modelo en que se efectúe la importación, o a los nueve años modelos inmediatos anteriores al año de la importación definitiva;
+b) El importado definitivamente al país, que corresponda al año modelo posterior al de aplicación de las disposiciones a que se refiere este Capítulo, al año modelo en que se efectúe la importación, o a los nueve años modelos inmediatos anteriores al año de la importación definitiva;
 
-Valor total del vehículo.- El precio de enajenación al consumidor, del fabricante, ensamblador, distribuidor autorizado, importador, empresas comerciales con registro ante la Secretaría de Economía Federal como empresa para importar autos usados o comerciantes en el ramo de vehículos, según sea el caso, incluyendo el equipo que provenga de fábrica o el que el enajenante le adicione a solicitud del consumidor, así como las contribuciones que se deban pagar con motivo de la importación, a excepción del Impuesto al Valor Agregado y en su caso, del valor de blindaje del vehículo.
+X. Valor total del vehículo.- El precio de enajenación al consumidor, del fabricante, ensamblador, distribuidor autorizado, importador, empresas comerciales con registro ante la Secretaría de Economía Federal como empresa para importar autos usados o comerciantes en el ramo de vehículos, según sea el caso, incluyendo el equipo que provenga de fábrica o el que el enajenante le adicione a solicitud del consumidor, así como las contribuciones que se deban pagar con motivo de la importación, a excepción del Impuesto al Valor Agregado y en su caso, del valor de blindaje del vehículo.
 
 En el valor total del vehículo a que hace referencia el párrafo anterior, no se incluirán los intereses derivados de créditos otorgados para la adquisición del mismo.
 
@@ -524,23 +524,23 @@ Los importadores ocasionales efectuarán el pago del Impuesto Sobre Tenencia o U
 
 No se pagará el impuesto a que se refiere este capítulo, por la tenencia o uso de los siguientes vehículos:
 
-Los destinados al servicio de misiones diplomáticas y consulares de carrera extranjeras y de sus agentes diplomáticos y consulares de carrera, excluyendo a los cónsules generales honorarios, cónsules y vicecónsules honorarios, siempre que sea exclusivamente para uso oficial y exista reciprocidad;
+I. Los destinados al servicio de misiones diplomáticas y consulares de carrera extranjeras y de sus agentes diplomáticos y consulares de carrera, excluyendo a los cónsules generales honorarios, cónsules y vicecónsules honorarios, siempre que sea exclusivamente para uso oficial y exista reciprocidad;
 
-Los que la Federación, el Estado y sus Municipios utilicen para la prestación de los servicios públicos de rescate, patrullas, transportes de limpia no concesionados, pipas de agua, servicios funerarios, y las ambulancias dependientes de cualquiera de esas entidades o de instituciones de beneficencia autorizadas por las leyes de la materia y, los destinados a los cuerpos de bomberos;
+II. Los que la Federación, el Estado y sus Municipios utilicen para la prestación de los servicios públicos de rescate, patrullas, transportes de limpia no concesionados, pipas de agua, servicios funerarios, y las ambulancias dependientes de cualquiera de esas entidades o de instituciones de beneficencia autorizadas por las leyes de la materia y, los destinados a los cuerpos de bomberos;
 
-Los eléctricos utilizados para el transporte público de personas;
+III. Los eléctricos utilizados para el transporte público de personas;
 
-Los importados temporalmente en los términos de la legislación aduanera;
+IV. Los importados temporalmente en los términos de la legislación aduanera;
 
-Los que tengan para su venta los fabricantes, las plantas ensambladoras, sus distribuidores y los comerciantes en el ramo de vehículos, siempre que carezcan de placas de circulación;
+V. Los que tengan para su venta los fabricantes, las plantas ensambladoras, sus distribuidores y los comerciantes en el ramo de vehículos, siempre que carezcan de placas de circulación;
 
-Las embarcaciones dedicadas a la pesca comercial;
+VI. Las embarcaciones dedicadas a la pesca comercial;
 
-Las aeronaves monomotoras de una plaza, fabricadas o adaptadas para fumigar, rociar o esparcir líquidos o sólidos, con tolva de carga;
+VII. Las aeronaves monomotoras de una plaza, fabricadas o adaptadas para fumigar, rociar o esparcir líquidos o sólidos, con tolva de carga;
 
-Las aeronaves con más de veinte pasajeros, destinadas al aerotransporte al público en general; y
+VIII. Las aeronaves con más de veinte pasajeros, destinadas al aerotransporte al público en general; y
 
-Los vehículos incorporados o que se vayan a incorporar al Programa de Emplacamiento Exprés, únicamente por cuanto hace a su vigencia, de conformidad a lo dispuesto por el artículo 132.
+IX. Los vehículos incorporados o que se vayan a incorporar al Programa de Emplacamiento Exprés, únicamente por cuanto hace a su vigencia, de conformidad a lo dispuesto por el artículo 132.
 
 Los tenedores o usuarios de los vehículos a que se refiere este artículo, para gozar del beneficio que el mismo establece, al momento de solicitarlo deberán comprobar ante las oficinas recaudadoras que se encuentran comprendidos en dichos supuestos.
 
@@ -600,13 +600,13 @@ Noviembre 0.92
 
 Son responsables solidarios del pago del impuesto establecido en este capítulo:
 
-Quienes adquieran por cualquier título la propiedad, tenencia o uso del vehículo, hasta por el monto del adeudo del impuesto que en su caso existiera, aun cuando se trate de personas que no están obligadas al pago de dicha contribución;
+I. Quienes adquieran por cualquier título la propiedad, tenencia o uso del vehículo, hasta por el monto del adeudo del impuesto que en su caso existiera, aun cuando se trate de personas que no están obligadas al pago de dicha contribución;
 
-Quiénes no realicen los actos administrativos previstos en la presente Ley, dentro del plazo establecido para ello;
+II. Quiénes no realicen los actos administrativos previstos en la presente Ley, dentro del plazo establecido para ello;
 
-Quiénes reciban vehículos en consignación o comisión para su enajenación, por el adeudo de este impuesto que en su caso existiera; y
+III. Quiénes reciban vehículos en consignación o comisión para su enajenación, por el adeudo de este impuesto que en su caso existiera; y
 
-Los servidores públicos del Estado que realicen los actos administrativos a que se refiere esta Ley, sin haberse cerciorado que no existan adeudos por este impuesto.
+IV. Los servidores públicos del Estado que realicen los actos administrativos a que se refiere esta Ley, sin haberse cerciorado que no existan adeudos por este impuesto.
 
 Los servidores o empleados públicos que realicen los actos administrativos a que se refiere el (sic) esta Ley, solamente registrarán vehículos cuyos propietarios se encuentren domiciliados en el territorio del Estado.
 
@@ -616,9 +616,9 @@ Los servidores o empleados públicos que realicen los actos administrativos a qu
 
 Tratándose de automóviles, minibuses, microbuses, autobuses, omnibuses, camiones y tractores no agrícolas tipo quinta rueda, nuevos, el impuesto a que se refiere este Capítulo, se calculará como a continuación se indica:
 
-En el caso de automóviles nuevos, destinados al transporte hasta de quince pasajeros, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo, la tarifa a que se refiere la Ley de Ingresos del Estado vigente en el ejercicio fiscal que corresponda; y
+I. En el caso de automóviles nuevos, destinados al transporte hasta de quince pasajeros, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo, la tarifa a que se refiere la Ley de Ingresos del Estado vigente en el ejercicio fiscal que corresponda; y
 
-Para vehículos nuevos destinados al transporte de más de quince pasajeros o para el transporte de efectos, cuyo peso bruto vehicular sea menor a 15 toneladas y para vehículos nuevos que cuenten con placas de servicio público de transporte de pasajeros y los automóviles de alquiler en su modalidad de taxis, el impuesto será la cantidad que resulte de aplicar el 0.245% al valor total del vehículo. Cuando el peso bruto vehicular sea de 15 a 35 toneladas, el impuesto se calculará multiplicando la cantidad que resulte de aplicar el 0.50% al valor total del vehículo, por el factor fiscal que resulte de dividir el peso bruto máximo vehicular expresado en toneladas, entre 30. En el caso de que el peso sea mayor de 35 toneladas se tomará como peso bruto máximo vehicular esta cantidad.
+II. Para vehículos nuevos destinados al transporte de más de quince pasajeros o para el transporte de efectos, cuyo peso bruto vehicular sea menor a 15 toneladas y para vehículos nuevos que cuenten con placas de servicio público de transporte de pasajeros y los automóviles de alquiler en su modalidad de taxis, el impuesto será la cantidad que resulte de aplicar el 0.245% al valor total del vehículo. Cuando el peso bruto vehicular sea de 15 a 35 toneladas, el impuesto se calculará multiplicando la cantidad que resulte de aplicar el 0.50% al valor total del vehículo, por el factor fiscal que resulte de dividir el peso bruto máximo vehicular expresado en toneladas, entre 30. En el caso de que el peso sea mayor de 35 toneladas se tomará como peso bruto máximo vehicular esta cantidad.
 
 Para efectos de esta fracción, peso bruto vehicular es el peso del vehículo totalmente equipado incluyendo chasis, cabina, carrocería, unidad de arrastre con el equipo y carga útil transportable.
 
@@ -664,9 +664,9 @@ El resultado obtenido conforme al párrafo anterior, se actualizará de acuerdo 
 
 Tratándose de automóviles de servicio particular que pasen a ser de servicio público de transporte de alquiler en su modalidad de taxis, de uno a nueve años modelo de antigüedad, el impuesto a que se refiere este capítulo, se calculará para el ejercicio fiscal siguiente a aquél en el que se dé este supuesto, conforme al siguiente procedimiento:
 
-El valor total del automóvil se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la tabla establecida en el artículo 54, de esta Ley; y
+I. El valor total del automóvil se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la tabla establecida en el artículo 54, de esta Ley; y
 
-La cantidad obtenida conforme a la fracción anterior, se actualizará de conformidad con lo dispuesto en el artículo 58 de esta Ley; el resultado obtenido se multiplicará por 0.245%.
+II. La cantidad obtenida conforme a la fracción anterior, se actualizará de conformidad con lo dispuesto en el artículo 58 de esta Ley; el resultado obtenido se multiplicará por 0.245%.
 
 Para efectos de este artículo, los años de antigüedad se calcularán con base en el número de años transcurridos a partir del año modelo al que corresponda el vehículo.
 
@@ -674,7 +674,7 @@ Para efectos de este artículo, los años de antigüedad se calcularán con base
 
 Tratándose de automóviles de fabricación nacional o importados, destinados al transporte de hasta quince pasajeros de uno a nueve años modelo de antigüedad, el impuesto será el que resulte de aplicar el procedimiento siguiente:
 
-El valor total del automóvil se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, como se precisa a continuación:
+I. El valor total del automóvil se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, como se precisa a continuación:
 
 Años de antigüedad Factor de depreciación
 
@@ -696,7 +696,7 @@ Años de antigüedad Factor de depreciación
 
 9 0.075
 
-La cantidad obtenida conforme a la fracción anterior, se actualizará de conformidad con lo dispuesto en el artículo 58 de este capítulo; al resultado se le aplicará la tarifa establecida en la Ley de Ingresos del Estado vigente en el ejercicio fiscal que corresponda.
+II. La cantidad obtenida conforme a la fracción anterior, se actualizará de conformidad con lo dispuesto en el artículo 58 de este capítulo; al resultado se le aplicará la tarifa establecida en la Ley de Ingresos del Estado vigente en el ejercicio fiscal que corresponda.
 
 Para efectos de la depreciación y actualización a que se refiere este artículo, los años de antigüedad se calcularán con base en el número de años transcurridos, a partir del año modelo al que corresponda el vehículo.
 
@@ -790,7 +790,7 @@ Tratándose de aeronaves de más de diez años de fabricación anteriores al de 
 
 Tratándose de embarcaciones, veleros, esquís acuáticos motorizados, motocicletas acuáticas y tablas de oleaje con motor, usados, el impuesto a que se refiere este capítulo será el que resulta de aplicar el procedimiento siguiente:
 
-El valor total del vehículo de que se trate se multiplicará por el factor de depreciación de acuerdo al año modelo, de conformidad con la siguiente:
+I. El valor total del vehículo de que se trate se multiplicará por el factor de depreciación de acuerdo al año modelo, de conformidad con la siguiente:
 
 Años de Antigüedad Factor de depreciación
 
@@ -832,7 +832,7 @@ Años de Antigüedad Factor de depreciación
 
 19 y siguientes 0.0375
 
-La cantidad obtenida conforme a la fracción anterior, se actualizará de conformidad con lo dispuesto en el artículo 58, de este capítulo; al resultado se le aplicará la tasa que señale la Ley de Ingresos del Estado vigente en el ejercicio fiscal que corresponda.
+II. La cantidad obtenida conforme a la fracción anterior, se actualizará de conformidad con lo dispuesto en el artículo 58, de este capítulo; al resultado se le aplicará la tasa que señale la Ley de Ingresos del Estado vigente en el ejercicio fiscal que corresponda.
 
 Para los efectos de la depreciación y actualización a que se refiere este artículo, los años de antigüedad se calcularán con base en el número de años transcurridos a partir del año modelo al que corresponda el vehículo.
 
@@ -844,23 +844,23 @@ Las autoridades competentes para expedir los certificados de aeronavegabilidad o
 
 A requerimiento de las autoridades fiscales, los sujetos obligados al pago del impuesto a que se refiere este capítulo, deberán:
 
-Presentar el original del documento que ampare la propiedad del vehículo;
+I. Presentar el original del documento que ampare la propiedad del vehículo;
 
-Presentar el comprobante de domicilio;
+II. Presentar el comprobante de domicilio;
 
-Presentar los comprobantes del pago de este impuesto y de los derechos por servicios de control vehicular, en los que conste el sello del lugar autorizado en que se haya realizado dicho pago o bien, el comprobante de pago computarizado, cuya anterioridad no sea mayor al plazo de 5 años, contados a partir de la fecha en la que se realizó o debió realizarse el pago que en dichos comprobantes se consigna;
+III. Presentar los comprobantes del pago de este impuesto y de los derechos por servicios de control vehicular, en los que conste el sello del lugar autorizado en que se haya realizado dicho pago o bien, el comprobante de pago computarizado, cuya anterioridad no sea mayor al plazo de 5 años, contados a partir de la fecha en la que se realizó o debió realizarse el pago que en dichos comprobantes se consigna;
 
-Tratándose de vehículos de procedencia extranjera, acreditar con la documentación respectiva, su legal y definitiva estancia en el país;
+IV. Tratándose de vehículos de procedencia extranjera, acreditar con la documentación respectiva, su legal y definitiva estancia en el país;
 
-Presentar copia del contrato de compraventa o de la factura en la que se cedan los derechos de propiedad del vehículo, para el caso de que se haya enajenado éste;
+V. Presentar copia del contrato de compraventa o de la factura en la que se cedan los derechos de propiedad del vehículo, para el caso de que se haya enajenado éste;
 
-Presentar, tratándose del servicio público, además, el acuerdo de otorgamiento y tarjetón de concesión o de permiso, según sea el caso;
+VI. Presentar, tratándose del servicio público, además, el acuerdo de otorgamiento y tarjetón de concesión o de permiso, según sea el caso;
 
-Anotar en los formatos de este impuesto, al momento de solicitar su incorporación o modificación al Registro Estatal Vehicular, su clave de los Registros Federal de Contribuyentes en los casos en que se encuentren inscritos en los mismos, y tratándose de personas físicas, además, señalar su Clave Única del Registro de Población;
+VII. Anotar en los formatos de este impuesto, al momento de solicitar su incorporación o modificación al Registro Estatal Vehicular, su clave de los Registros Federal de Contribuyentes en los casos en que se encuentren inscritos en los mismos, y tratándose de personas físicas, además, señalar su Clave Única del Registro de Población;
 
-Presentar copia del acta del Ministerio Público o del documento en el que conste el robo o siniestro del vehículo, en los casos que proceda; y
+VIII. Presentar copia del acta del Ministerio Público o del documento en el que conste el robo o siniestro del vehículo, en los casos que proceda; y
 
-Los demás casos que las leyes aplicables determinen.
+IX. Los demás casos que las leyes aplicables determinen.
 
 ##### Sección V · DEL OTORGAMIENTO DE BENEFICIOS EN EL PAGO DEL IMPUESTO
 
@@ -868,13 +868,13 @@ Los demás casos que las leyes aplicables determinen.
 
 La persona Titular del Poder Ejecutivo, por conducto de la Secretaría de Finanzas y de Administración, otorgará un subsidio del 100% en el pago del Impuesto Sobre Tenencia o Uso de Vehículos, en beneficio de todas las personas físicas y morales propietarias, tenedoras o usuarias de vehículos, que cumplan con los requisitos siguientes:
 
-Estar al corriente en el pago del Impuesto Sobre Tenencia o Uso de Vehículos Estatal;
+I. Estar al corriente en el pago del Impuesto Sobre Tenencia o Uso de Vehículos Estatal;
 
-Estar al corriente en el pago de los derechos e impuestos previstos en esta Ley de Hacienda del Estado, que se vinculen con la propiedad, tenencia o uso o prestación de servicios relacionados con los vehículos objeto de este impuesto;
+II. Estar al corriente en el pago de los derechos e impuestos previstos en esta Ley de Hacienda del Estado, que se vinculen con la propiedad, tenencia o uso o prestación de servicios relacionados con los vehículos objeto de este impuesto;
 
-Comprobar la adquisición en territorio del Estado, tratándose de vehículos nuevos; y
+III. Comprobar la adquisición en territorio del Estado, tratándose de vehículos nuevos; y
 
-Tener actualizados, en los casos que proceda, los datos en el Registro Estatal Vehicular, mediante la presentación de la declaración informativa o los avisos correspondientes.
+IV. Tener actualizados, en los casos que proceda, los datos en el Registro Estatal Vehicular, mediante la presentación de la declaración informativa o los avisos correspondientes.
 
 ##### Sección VI · DE LAS SANCIONES
 
@@ -936,9 +936,9 @@ Es objeto de este impuesto el aprovechamiento y la extracción del suelo y subsu
 
 Para efectos de esta Sección, se entiende como:
 
-Agregados pétreos: los materiales granulares sólidos inertes que se emplean en los firmes de las carreteras con o sin adición de elementos activos y con granulometrías adecuadas; se utilizan para la fabricación de productos artificiales resistentes, mediante su mezcla con materiales aglomerantes de activación hidráulica (cementos, cales, entre otros) o con ligantes asfálticos; y
+I. Agregados pétreos: los materiales granulares sólidos inertes que se emplean en los firmes de las carreteras con o sin adición de elementos activos y con granulometrías adecuadas; se utilizan para la fabricación de productos artificiales resistentes, mediante su mezcla con materiales aglomerantes de activación hidráulica (cementos, cales, entre otros) o con ligantes asfálticos; y
 
-Rocas: el granito, la roca volcánica, el mármol, el ónix, roca travertino, rocas sedimentarias y demás rocas para la construcción.
+II. Rocas: el granito, la roca volcánica, el mármol, el ónix, roca travertino, rocas sedimentarias y demás rocas para la construcción.
 
 No serán sujetos de este impuesto las personas físicas y morales que de acuerdo a la Ley de Minera, les hayan sido otorgadas concesiones mineras, por la remoción de los suelos o sustancias iguales a las que componen los terrenos, en los que se realicen los trabajos destinados a la preparación y desarrollo del área que comprende el depósito mineral, así como, los encaminados a desprender y extraer los productos minerales o sustancias existentes en el mismo para la exploración, explotación, beneficio y aprovechamiento de los minerales o sustancias, a que hacen referencia los artículos 2, 3 y 4 de dicha Ley.
 
@@ -988,17 +988,17 @@ Los contribuyentes deberán proporcionar la información que se les solicite en 
 
 Son obligaciones de los contribuyentes de este impuesto, las siguientes:
 
-Las personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades a que se refiere este capítulo, deberán registrar como domicilio fiscal estatal, el lugar en donde se originen sus actos;
+I. Las personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades a que se refiere este capítulo, deberán registrar como domicilio fiscal estatal, el lugar en donde se originen sus actos;
 
-Presentar las declaraciones del impuesto y enterar y pagar el impuesto correspondiente en la forma y los términos previstos en esta Sección;
+II. Presentar las declaraciones del impuesto y enterar y pagar el impuesto correspondiente en la forma y los términos previstos en esta Sección;
 
-Registrarse o empadronarse en la oficina recaudadora que corresponda al lugar de la ubicación de los terrenos explotados;
+III. Registrarse o empadronarse en la oficina recaudadora que corresponda al lugar de la ubicación de los terrenos explotados;
 
-Llevar un libro de registros de extracción en el que se hará constar diariamente la cantidad en metros cúbicos de material que se extraiga del suelo y subsuelo;
+IV. Llevar un libro de registros de extracción en el que se hará constar diariamente la cantidad en metros cúbicos de material que se extraiga del suelo y subsuelo;
 
-Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto; y
+V. Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto; y
 
-Las demás que señale la ley y los ordenamientos fiscales aplicables.
+VI. Las demás que señale la ley y los ordenamientos fiscales aplicables.
 
 ##### Sección II · DE LA EMISIÓN DE GASES A LA ATMÓSFERA
 
@@ -1082,9 +1082,9 @@ Estarán exentos del pago de este impuesto, los municipios, la Comisión del Agu
 
 Es base de este impuesto la cantidad en metros cuadrados de terreno o metros cúbicos de agua afectados, según corresponda, con sustancias contaminantes que se emitan o se viertan desde la o las instalaciones o fuentes fijas, expresadas en:
 
-Para suelo y subsuelo, en la cantidad de miligramos por kilogramo, base seca, obtenidos de muestras que se realicen conforme a las Normas Oficiales Mexicanas en cada cien metros cuadrados de terreno, de acuerdo con lo siguiente:
+I. Para suelo y subsuelo, en la cantidad de miligramos por kilogramo, base seca, obtenidos de muestras que se realicen conforme a las Normas Oficiales Mexicanas en cada cien metros cuadrados de terreno, de acuerdo con lo siguiente:
 
-Suelos contaminados por hidrocarburos:
+a) Suelos contaminados por hidrocarburos:
 
 Las muestras para determinar la cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno, se obtendrán conforme a la Norma Oficial Mexicana NOM-138-SEMARNAT/SSA1-2012: “Límites máximos permisibles de hidrocarburos en suelos y lineamientos para el muestreo en la caracterización y especificaciones para la remediación”.
 
@@ -1110,7 +1110,7 @@ Benzo[k]fluoranteno 8
 
 Indeno (1, 2, 3-cd) pireno 2
 
-Suelos contaminados por: arsénico, bario, berilio, cadmio, cromo hexavalente, mercurio, níquel, plata, plomo, selenio, talio y vanadio.
+b) Suelos contaminados por: arsénico, bario, berilio, cadmio, cromo hexavalente, mercurio, níquel, plata, plomo, selenio, talio y vanadio.
 
 Las muestras para determinar la cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno, se obtendrán conforme a la Norma Oficial Mexicana NOM-147-SEMARNAT/SSA1-2004: “Que establece criterios para determinar las concentraciones de remediación de suelos contaminados por arsénico, bario, berilio, cadmio, cromo hexavalente, mercurio, níquel, plata, plomo, selenio, talio y vanadio”.
 
@@ -1140,11 +1140,11 @@ Talio 5.2
 
 Vanadio 78
 
-Para agua en miligramos en litros, que se presenten por cada metro cúbico, con base en lo siguiente:
+II. Para agua en miligramos en litros, que se presenten por cada metro cúbico, con base en lo siguiente:
 
 Las muestras para determinar la cantidad de miligramos por litro por cada metro cúbico de agua, se obtendrán conforme a la Norma Oficial Mexicana NOM-001-SEMARNAT-2021, “Que establece los límites permisibles de contaminantes en las descargas de aguas residuales en cuerpos receptores propiedad de la Nación”, publicada el 11 de marzo de 2022.
 
-Contaminantes en aguas residuales básicos:
+a) Contaminantes en aguas residuales básicos:
 
 Contaminante Cantidad de miligramos por litro, por metro cúbico
 
@@ -1158,7 +1158,7 @@ Nitrógeno Total 25
 
 Fósforo Total 10
 
-Contaminantes en aguas residuales, ocasionado por metales pesados y cianuros:
+b) Contaminantes en aguas residuales, ocasionado por metales pesados y cianuros:
 
 Contaminante Cantidad de miligramos por litro, por metro cúbico
 
@@ -1186,9 +1186,9 @@ Para efectos de esta sección, se entenderá que los valores presentados en este
 
 El impuesto se causará aplicando los equivalentes y cuotas siguientes:
 
-Suelo y subsuelo: una cuota impositiva por el equivalente a 25 pesos por cada cien metros cuadrados afectados con las sustancias contaminantes señaladas en el artículo 93 fracción I de esta Ley; y
+I. Suelo y subsuelo: una cuota impositiva por el equivalente a 25 pesos por cada cien metros cuadrados afectados con las sustancias contaminantes señaladas en el artículo 93 fracción I de esta Ley; y
 
-Agua: contaminantes en aguas residuales básicos y en aguas residuales, ocasionado por metales pesados y cianuros, una cuota impositiva por el equivalente a 100 pesos por cada metro cúbico afectado con las sustancias contaminantes señaladas en el artículo 93, fracción II, de esta Ley.
+II. Agua: contaminantes en aguas residuales básicos y en aguas residuales, ocasionado por metales pesados y cianuros, una cuota impositiva por el equivalente a 100 pesos por cada metro cúbico afectado con las sustancias contaminantes señaladas en el artículo 93, fracción II, de esta Ley.
 
 ###### Artículo 95.
 
@@ -1208,9 +1208,9 @@ Cuando no sea posible determinar la base gravable en los términos de la fracci�
 
 Los contribuyentes sujetos al pago de este Impuesto, deberán cumplir con las siguientes obligaciones:
 
-Presentar aviso de inscripción ante la Secretaría de Finanzas y de Administración; y
+I. Presentar aviso de inscripción ante la Secretaría de Finanzas y de Administración; y
 
-Llevar un registro específico de las sustancias contaminantes mencionadas en esta Sección, que sean adquiridas y utilizadas en los procesos de producción, su uso y destino, así como las cantidades que en estado físico sólido, semisólido o líquido se emitieron al suelo, subsuelo o agua.
+II. Llevar un registro específico de las sustancias contaminantes mencionadas en esta Sección, que sean adquiridas y utilizadas en los procesos de producción, su uso y destino, así como las cantidades que en estado físico sólido, semisólido o líquido se emitieron al suelo, subsuelo o agua.
 
 ##### Sección IV · DEL IMPUESTO AL DEPÓSITO O ALMACENAMIENTO DE RESIDUOS
 
@@ -1228,9 +1228,9 @@ Es base gravable para este impuesto la cantidad en tonelada de residuos deposita
 
 Para efectos del párrafo anterior, no constituirá base del impuesto, la proporción del residuo depositado o almacenado, destinado a la reutilización, reciclado, coprocesamiento o valorización, con excepción de lo siguiente:
 
-Cuando el residuo permanezca un año o más, depositado o almacenado, sin llevar a cabo el proceso de reutilización, de reciclado, de coprocesamiento o de valorización; y
+I. Cuando el residuo permanezca un año o más, depositado o almacenado, sin llevar a cabo el proceso de reutilización, de reciclado, de coprocesamiento o de valorización; y
 
-Cuando el residuo sea peligroso y permanezca seis meses o más, depositado o almacenado, sin llevar a cabo el proceso de reutilización, de reciclado, de coprocesamiento o de valorización.
+II. Cuando el residuo sea peligroso y permanezca seis meses o más, depositado o almacenado, sin llevar a cabo el proceso de reutilización, de reciclado, de coprocesamiento o de valorización.
 
 No existirá base del impuesto, cuando el residuo depositado o almacenado tenga las características técnicas de disposición final, con base en la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley General para la Prevención y Gestión Integral de los Residuos, o alguna de las Normas Oficiales Mexicanas.
 
@@ -1252,9 +1252,9 @@ Cuando no sea posible determinar la base gravable en los términos de la fracci�
 
 Los contribuyentes sujetos al pago de este Impuesto, deberán cumplir con las siguientes obligaciones:
 
-Presentar aviso de inscripción ante la Secretaría de Finanzas y de Administración; y
+I. Presentar aviso de inscripción ante la Secretaría de Finanzas y de Administración; y
 
-Llevar un registro específico de los residuos en el que se identifique la cantidad en toneladas y el lugar de depósito o almacenamiento, así como señalar si fue depositado o almacenado en un vertedero público, privado y su ubicación.
+II. Llevar un registro específico de los residuos en el que se identifique la cantidad en toneladas y el lugar de depósito o almacenamiento, así como señalar si fue depositado o almacenado en un vertedero público, privado y su ubicación.
 
 ###### Artículo 106.
 
@@ -1306,11 +1306,11 @@ El impuesto del ejercicio se calculará disminuyendo a la totalidad de los ingre
 
 Los contribuyentes que obtengan ingresos de los señalados en este capítulo, además de efectuar los pagos de este impuesto, tendrán las siguientes obligaciones:
 
-Inscribirse en el Padrón Estatal de Contribuyentes, dentro del mes siguiente a la fecha de inicio de sus operaciones, ante la autoridad fiscal que corresponda a su domicilio, mediante aviso que será presentado en las formas autorizadas;
+I. Inscribirse en el Padrón Estatal de Contribuyentes, dentro del mes siguiente a la fecha de inicio de sus operaciones, ante la autoridad fiscal que corresponda a su domicilio, mediante aviso que será presentado en las formas autorizadas;
 
-El aviso a que se refiere esta fracción deberá ser presentado por cada local establecimiento, agencia o sucursal que se ubique dentro del territorio del Estado; y
+II. El aviso a que se refiere esta fracción deberá ser presentado por cada local establecimiento, agencia o sucursal que se ubique dentro del territorio del Estado; y
 
-Presentar declaraciones provisionales y anuales.
+III. Presentar declaraciones provisionales y anuales.
 
 ### Título TERCERO · DE LOS DERECHOS
 
@@ -1350,7 +1350,7 @@ Los servicios que se presten por el Registro Público de la Propiedad y del Come
 
 SERVICIO UMA PORCENTAJE
 
-La inscripción o registro de títulos, ya sea de documentos públicos o privados, de resoluciones judiciales, administrativas o de cualquier otra naturaleza por virtud de los cuales se adquiera, trasmita, modifique o extinga el dominio o la posesión de bienes inmuebles: 200
+I. La inscripción o registro de títulos, ya sea de documentos públicos o privados, de resoluciones judiciales, administrativas o de cualquier otra naturaleza por virtud de los cuales se adquiera, trasmita, modifique o extinga el dominio o la posesión de bienes inmuebles: 200
 
 Tratándose de la primera enajenación de vivienda, no causarán los derechos por el registro, cuando las mismas se encuentren edificadas en una superficie no mayor de 180 m2 de terreno, con una superficie construida máxima de 80 m2 cuyo valor no exceda de la cantidad que resulte de multiplicar por veinte el valor anual de la UMA vigente.
 
@@ -1364,115 +1364,115 @@ Los subsidios antes mencionados en esta fracción, sólo serán otorgados a cont
 
 Por tanto, quedan excluidas las personas físicas o morales cuya actividad habitual sea la compra venta de inmuebles con fines de lucro;
 
-La inscripción de gravámenes sobre inmuebles por contratos; por resoluciones judiciales; por disposición testamentaria; por títulos que limiten el dominio del vendedor; por embargos; deudas hipotecarias; servidumbres y fianzas; por títulos en virtud de los cuales se adquieran, trasmitan, modifiquen o extingan derechos reales sobre inmuebles distintos de dominio; sobre el monto de la obligación garantizada o sobre el monto de la operación, según corresponda; 2.00%
+II. La inscripción de gravámenes sobre inmuebles por contratos; por resoluciones judiciales; por disposición testamentaria; por títulos que limiten el dominio del vendedor; por embargos; deudas hipotecarias; servidumbres y fianzas; por títulos en virtud de los cuales se adquieran, trasmitan, modifiquen o extingan derechos reales sobre inmuebles distintos de dominio; sobre el monto de la obligación garantizada o sobre el monto de la operación, según corresponda; 2.00%
 
-La cancelación de la inscripción a que se refiere la fracción anterior, sobre el monto de la obligación garantizada o sobre el monto de la operación, según corresponda. 0.37%
+III. La cancelación de la inscripción a que se refiere la fracción anterior, sobre el monto de la obligación garantizada o sobre el monto de la operación, según corresponda. 0.37%
 
 Siendo la cancelación de gravamen por prescripción administrativa, y teniéndose dicha hipoteca con año anterior a 1993, por cada carga;
 
 5
 
-La inscripción de contratos de créditos hipotecarios, prendarios, refaccionarios y de habilitación o avío, celebrados por instituciones de crédito, de seguros o fianzas y organizaciones auxiliares o por sociedades financieras de objeto limitado, Sociedades Financieras de Objeto Múltiple y Sociedades Nacionales de Crédito. Así como, la inscripción de créditos con garantía hipotecaria otorgados por los gobiernos Federal, Estatal y Municipales, dependencias gubernamentales, órganos desconcentrados, organismos descentralizados y en general por instituciones públicas pertenecientes a cualquiera de los tres niveles de gobierno. 100
+IV. La inscripción de contratos de créditos hipotecarios, prendarios, refaccionarios y de habilitación o avío, celebrados por instituciones de crédito, de seguros o fianzas y organizaciones auxiliares o por sociedades financieras de objeto limitado, Sociedades Financieras de Objeto Múltiple y Sociedades Nacionales de Crédito. Así como, la inscripción de créditos con garantía hipotecaria otorgados por los gobiernos Federal, Estatal y Municipales, dependencias gubernamentales, órganos desconcentrados, organismos descentralizados y en general por instituciones públicas pertenecientes a cualquiera de los tres niveles de gobierno. 100
 
 La cancelación de inscripción a que se refiere la presente fracción, sobre el monto de la operación; 0.15%
 
-El registro de la reestructuración de créditos, cuando ésta no implique financiamiento adicional o constitución de gravamen, sobre el monto de la operación. En los casos a que se refiere esta fracción, las cancelaciones no causarán derecho alguno; 0.25%
+V. El registro de la reestructuración de créditos, cuando ésta no implique financiamiento adicional o constitución de gravamen, sobre el monto de la operación. En los casos a que se refiere esta fracción, las cancelaciones no causarán derecho alguno; 0.25%
 
-El registro de la cédula hipotecaria, sobre su valor; 1%
+VI. El registro de la cédula hipotecaria, sobre su valor; 1%
 
-La inscripción de la constitución del patrimonio familiar; Exento
+VII. La inscripción de la constitución del patrimonio familiar; Exento
 
-La cancelación del registro del patrimonio familiar; Exento
+VIII. La cancelación del registro del patrimonio familiar; Exento
 
-La inscripción de las informaciones ad-perpetuam, sobre el valor catastral del inmueble; 1.35%
+IX. La inscripción de las informaciones ad-perpetuam, sobre el valor catastral del inmueble; 1.35%
 
-La cancelación del registro de la información ad-perpetuam, sobre el valor catastral del inmueble; 3
+X. La cancelación del registro de la información ad-perpetuam, sobre el valor catastral del inmueble; 3
 
-El depósito de testamentos ológrafos o cualquier otro documento; 5
+XI. El depósito de testamentos ológrafos o cualquier otro documento; 5
 
-Depósito de testamento ológrafo fuera de la oficina del registro; 10
+XII. Depósito de testamento ológrafo fuera de la oficina del registro; 10
 
-La inscripción de cualquier clase de testamento; 5
+XIII. La inscripción de cualquier clase de testamento; 5
 
-La inscripción de resoluciones dictadas en juicios sucesorios; 5
+XIV. La inscripción de resoluciones dictadas en juicios sucesorios; 5
 
-La cancelación de la inscripción a que se refiere la fracción anterior; 3
+XV. La cancelación de la inscripción a que se refiere la fracción anterior; 3
 
-La inscripción de la autorización de fraccionamientos de terrenos, por cada lote; 1
+XVI. La inscripción de la autorización de fraccionamientos de terrenos, por cada lote; 1
 
-La inscripción de la escritura por la cual se constituya el régimen de condominios de un inmueble, por cada departamento, despacho o local; 1
+XVII. La inscripción de la escritura por la cual se constituya el régimen de condominios de un inmueble, por cada departamento, despacho o local; 1
 
-La inscripción de contratos mercantiles o civiles no incluidos en otras fracciones de este artículo; 5
+XVIII. La inscripción de contratos mercantiles o civiles no incluidos en otras fracciones de este artículo; 5
 
-La inscripción de contratos relativos a bienes muebles en los que se estipule una condición resolutoria o la transmisión con reserva de dominio, sobre el monto de la operación; 0.70%
+XIX. La inscripción de contratos relativos a bienes muebles en los que se estipule una condición resolutoria o la transmisión con reserva de dominio, sobre el monto de la operación; 0.70%
 
-La inscripción de contratos de corresponsalía de instituciones de crédito; 5
+XX. La inscripción de contratos de corresponsalía de instituciones de crédito; 5
 
-La cancelación de la inscripción a que se refiere la fracción anterior; 3
+XXI. La cancelación de la inscripción a que se refiere la fracción anterior; 3
 
-La inscripción de gravámenes sobre bienes muebles, sobre el monto de la operación garantizada; 0.70%
+XXII. La inscripción de gravámenes sobre bienes muebles, sobre el monto de la operación garantizada; 0.70%
 
-La inscripción de los convenios modificatorios que no afecten capital, o contratos mercantiles que den lugar a inscripción complementaria para su perfeccionamiento; 5
+XXIII. La inscripción de los convenios modificatorios que no afecten capital, o contratos mercantiles que den lugar a inscripción complementaria para su perfeccionamiento; 5
 
-La inscripción de escrituras constitutivas de personas morales y de aumentos de capital o patrimonio, sobre el capital, patrimonio o aumento establecido. 0.60%
+XXIV. La inscripción de escrituras constitutivas de personas morales y de aumentos de capital o patrimonio, sobre el capital, patrimonio o aumento establecido. 0.60%
 
 En los casos que no se establezca capital o patrimonio; 10
 
-La inscripción de cualquier modificación a la escritura constitutiva de personas morales que no implique aumento de capital o patrimonio; 5
+XXV. La inscripción de cualquier modificación a la escritura constitutiva de personas morales que no implique aumento de capital o patrimonio; 5
 
-La inscripción de actas de emisión de bonos u obligaciones de personas morales, o cualquier otro instrumento bursátil, sobre el valor de la emisión; 1.50%
+XXVI. La inscripción de actas de emisión de bonos u obligaciones de personas morales, o cualquier otro instrumento bursátil, sobre el valor de la emisión; 1.50%
 
-La inscripción de actas de asambleas de socios, accionistas de consejo de administración o de cualquier otro tipo no estipuladas en otras fracciones de este artículo, referidas a personas morales; 5
+XXVII. La inscripción de actas de asambleas de socios, accionistas de consejo de administración o de cualquier otro tipo no estipuladas en otras fracciones de este artículo, referidas a personas morales; 5
 
-La cancelación de la inscripción del registro de escrituras constitutivas de personas morales; 3
+XXVIII. La cancelación de la inscripción del registro de escrituras constitutivas de personas morales; 3
 
-Si como consecuencia de la liquidación de la persona moral se adjudican bienes inmuebles, sobre el valor de adjudicación; 1.35%
+XXIX. Si como consecuencia de la liquidación de la persona moral se adjudican bienes inmuebles, sobre el valor de adjudicación; 1.35%
 
-La inscripción de poderes y sustitución de los mismos, por cada uno; 5
+XXX. La inscripción de poderes y sustitución de los mismos, por cada uno; 5
 
-La inscripción de revocación de poderes, por cada uno; 1
+XXXI. La inscripción de revocación de poderes, por cada uno; 1
 
-La ratificación de documentos públicos o privados o de firmas ante el registro; 2
+XXXII. La ratificación de documentos públicos o privados o de firmas ante el registro; 2
 
-La búsqueda de constancias o datos para la expedición de certificados o informes, por cada período de 5 años o fracción; 1
+XXXIII. La búsqueda de constancias o datos para la expedición de certificados o informes, por cada período de 5 años o fracción; 1
 
-La expedición de certificados o certificaciones relativas a las constancias del registro, independientemente de la búsqueda, por cada hoja:
+XXXIV. La expedición de certificados o certificaciones relativas a las constancias del registro, independientemente de la búsqueda, por cada hoja:
 
-En carácter de ordinario. 1
+a) En carácter de ordinario. 1
 
-En carácter de urgente; 3
+b) En carácter de urgente; 3
 
-La expedición de copia simple, por cada hoja:
+XXXV. La expedición de copia simple, por cada hoja:
 
-En carácter de ordinario. 0.20
+a) En carácter de ordinario. 0.20
 
-En carácter de urgente; 0.40
+b) En carácter de urgente; 0.40
 
-Los informes que se rindan por escrito, a solicitud de las autoridades incluyendo la búsqueda; 2
+XXXVI. Los informes que se rindan por escrito, a solicitud de las autoridades incluyendo la búsqueda; 2
 
-La inscripción de las capitulaciones matrimoniales y sus modificaciones; 1
+XXXVII. La inscripción de las capitulaciones matrimoniales y sus modificaciones; 1
 
-El examen de todo documento, sea público o privado, que se presente al registro para su inscripción, cuando se rehúse ésta por no ser inscribible o cuando se devuelva sin inscribir a petición del interesado o por resolución judicial; 1
+XXXVIII. El examen de todo documento, sea público o privado, que se presente al registro para su inscripción, cuando se rehúse ésta por no ser inscribible o cuando se devuelva sin inscribir a petición del interesado o por resolución judicial; 1
 
-La inscripción de resoluciones judiciales en que se declare una quiebra o suspensión de pagos o se admita una liquidación judicial; 5
+XXXIX. La inscripción de resoluciones judiciales en que se declare una quiebra o suspensión de pagos o se admita una liquidación judicial; 5
 
-Cada búsqueda de datos o constancias para informes y certificados; 1
+XL. Cada búsqueda de datos o constancias para informes y certificados; 1
 
-Cada anotación; 5
+XLI. Cada anotación; 5
 
-La expedición de cada certificado de libertad o existencia de gravámenes, incluyendo la búsqueda.
+XLII. La expedición de cada certificado de libertad o existencia de gravámenes, incluyendo la búsqueda.
 
-En carácter de ordinario 3
+a) En carácter de ordinario 3
 
-En carácter de urgente; 6
+b) En carácter de urgente; 6
 
-Por cada anotación de Aviso Pre-preventivo; 3
+XLIII. Por cada anotación de Aviso Pre-preventivo; 3
 
-Por cada anotación de Aviso Preventivo; 3
+XLIV. Por cada anotación de Aviso Preventivo; 3
 
-La expedición de cada certificado de no propiedad o de existencia de propiedad, incluyendo la búsqueda; y 3
+XLV. La expedición de cada certificado de no propiedad o de existencia de propiedad, incluyendo la búsqueda; y 3
 
-En los casos de servicios no previstos expresamente en este artículo, sobre el valor o monto que corresponda. 1.35%
+XLVI. En los casos de servicios no previstos expresamente en este artículo, sobre el valor o monto que corresponda. 1.35%
 
 O cuando no exista valor o monto. 5
 
@@ -1496,11 +1496,11 @@ Las fundaciones de beneficencia privada, reconocidas por la Federación o por el
 
 No se causarán los derechos a que se refiere el artículo 120, de esta Ley:
 
-Cuando se trate de inscripciones relativas a bienes inmuebles o derechos reales pertenecientes al Estado o a los Municipios, previa solicitud de la dependencia interesada;
+I. Cuando se trate de inscripciones relativas a bienes inmuebles o derechos reales pertenecientes al Estado o a los Municipios, previa solicitud de la dependencia interesada;
 
-Por los informes o certificaciones que soliciten el Gobierno Federal o los Municipios para fines que no sean fiscales; y
+II. Por los informes o certificaciones que soliciten el Gobierno Federal o los Municipios para fines que no sean fiscales; y
 
-Por los informes que soliciten las autoridades para asuntos penales o para Juicios de Amparo.
+III. Por los informes que soliciten las autoridades para asuntos penales o para Juicios de Amparo.
 
 #### Capítulo III · DE LOS DERECHOS POR LEGALIZACIÓN DE FIRMAS, CERTIFICACIONES, SERVICIOS, DICTÁMENES, EXPEDICIÓN DE COPIAS DE DOCUMENTOS Y OTROS
 
@@ -1510,95 +1510,95 @@ Los Derechos por Concepto de Legalización de Firmas, Certificación y Expedici�
 
 DERECHO UMA
 
-Legalización de firmas:
+I. Legalización de firmas:
 
-Asentadas por el Ejecutivo; y 5
+a) Asentadas por el Ejecutivo; y 5
 
-Asentadas por otros funcionarios competentes; 2
+b) Asentadas por otros funcionarios competentes; 2
 
-Certificación de firmas en actas constitutivas de sociedades cooperativas; 1
+II. Certificación de firmas en actas constitutivas de sociedades cooperativas; 1
 
-Certificación de no adeudo. 1
+III. Certificación de no adeudo. 1
 
-Copias certificadas de documentos por hoja; 1
+IV. Copias certificadas de documentos por hoja; 1
 
-Expedición de copias simples de documento, por hoja; 0.20
+V. Expedición de copias simples de documento, por hoja; 0.20
 
-Oficio de opinión del ejecutivo para compra, transporte o almacenamiento de explosivos y sus artificios; 5
+VI. Oficio de opinión del ejecutivo para compra, transporte o almacenamiento de explosivos y sus artificios; 5
 
-Expedición de constancias de existencia o no, de antecedentes penales o de cualquier otra constancia; 1
+VII. Expedición de constancias de existencia o no, de antecedentes penales o de cualquier otra constancia; 1
 
-Cualquier otro certificado o certificación que se expida distinta de las mencionadas en este artículo; 5
+VIII. Cualquier otro certificado o certificación que se expida distinta de las mencionadas en este artículo; 5
 
-Respecto de los servicios que presta la Dirección General de Notarías causarán derechos conforme a lo siguiente:
+IX. Respecto de los servicios que presta la Dirección General de Notarías causarán derechos conforme a lo siguiente:
 
-Informes por la búsqueda de constancias o datos, por cada período de cinco años; 3
+a) Informes por la búsqueda de constancias o datos, por cada período de cinco años; 3
 
-Certificación de constancias de documentos que obran en su custodia; 3
+b) Certificación de constancias de documentos que obran en su custodia; 3
 
-Disposiciones Testamentarias; 3
+c) Disposiciones Testamentarias; 3
 
-Testamentos Ológrafos; 7
+d) Testamentos Ológrafos; 7
 
-Expedición de Testimonios; 18
+e) Expedición de Testimonios; 18
 
-Examen de aspirante al ejercicio del notariado; y 178
+f) Examen de aspirante al ejercicio del notariado; y 178
 
-Examen de oposición para la obtención de patente de Notario; 356
+g) Examen de oposición para la obtención de patente de Notario; 356
 
-Registro administrativo:
+X. Registro administrativo:
 
-De avisos notariales; y 1
+a) De avisos notariales; y 1
 
-De poderes en escrito privado o carta poder; 1
+b) De poderes en escrito privado o carta poder; 1
 
-Oficio de opinión para la realización de carreras de caballos, peleas de gallos y palenques; 30
+XI. Oficio de opinión para la realización de carreras de caballos, peleas de gallos y palenques; 30
 
-Oficio de opinión de cumplimiento, conforme al artículo 60 BIS, del Código Fiscal del Estado de Durango; 3
+XII. Oficio de opinión de cumplimiento, conforme al artículo 60 BIS, del Código Fiscal del Estado de Durango; 3
 
-Oficio de opinión para la realización de rifas y sorteos; 15
+XIII. Oficio de opinión para la realización de rifas y sorteos; 15
 
-Apostillamiento de documentos; 2
+XIV. Apostillamiento de documentos; 2
 
-Inscripción o refrendo en el Padrón de Proveedores; 17
+XV. Inscripción o refrendo en el Padrón de Proveedores; 17
 
-Inscripción o refrendo en el Padrón de Contratistas; 17
+XVI. Inscripción o refrendo en el Padrón de Contratistas; 17
 
-Cualquier otra constancia que se expida distinta de las mencionadas en este artículo; 1
+XVII. Cualquier otra constancia que se expida distinta de las mencionadas en este artículo; 1
 
-Por las publicaciones que se hagan en el Periódico Oficial del Gobierno del Estado conforme a lo siguiente:
+XVIII. Por las publicaciones que se hagan en el Periódico Oficial del Gobierno del Estado conforme a lo siguiente:
 
-Por una plana; 20
+a) Por una plana; 20
 
-Por media plana; y 11
+b) Por media plana; y 11
 
-Por un cuarto de plana o menos; 6
+c) Por un cuarto de plana o menos; 6
 
-Expedición de constancias de no inhabilitación; 3
+XIX. Expedición de constancias de no inhabilitación; 3
 
-El otorgamiento de permisos para la instalación y funcionamiento, modificación, renovación y cancelación de los establecimientos por la Ley que regula las Casas de Empeño en el Estado de Durango causarán los derechos siguientes:
+XX. El otorgamiento de permisos para la instalación y funcionamiento, modificación, renovación y cancelación de los establecimientos por la Ley que regula las Casas de Empeño en el Estado de Durango causarán los derechos siguientes:
 
-Por el estudio de viabilidad para su instalación y funcionamiento; 10
+a) Por el estudio de viabilidad para su instalación y funcionamiento; 10
 
-Por la expedición del permiso para su instalación y funcionamiento; 400
+b) Por la expedición del permiso para su instalación y funcionamiento; 400
 
-Por la modificación de permiso; 100
+c) Por la modificación de permiso; 100
 
-Por la revalidación anual; y 240
+d) Por la revalidación anual; y 240
 
-Por su cancelación; 5
+e) Por su cancelación; 5
 
-El otorgamiento de permisos para la instalación y funcionamiento, modificación, renovación y cancelación de las sucursales de los establecimientos regulados por la Ley que regula las Casas de Empeño en el Estado de Durango causarán los derechos siguientes:
+XXI. El otorgamiento de permisos para la instalación y funcionamiento, modificación, renovación y cancelación de las sucursales de los establecimientos regulados por la Ley que regula las Casas de Empeño en el Estado de Durango causarán los derechos siguientes:
 
-Por el estudio de viabilidad para su instalación y funcionamiento; 10
+a) Por el estudio de viabilidad para su instalación y funcionamiento; 10
 
-Por la expedición del permiso para su instalación y funcionamiento; 100
+b) Por la expedición del permiso para su instalación y funcionamiento; 100
 
-Por la modificación de permiso; 25
+c) Por la modificación de permiso; 25
 
-Por la revalidación anual; y 60
+d) Por la revalidación anual; y 60
 
-Por su cancelación. 5
+e) Por su cancelación. 5
 
 ###### Artículo 126.
 
@@ -1606,123 +1606,123 @@ Por los servicios que presten por la Coordinación Estatal de Protección Civil 
 
 DERECHO UMA
 
-Dictamen de riesgos y/o constancia de factibilidad en materia de protección civil para la autorización y ejecución de una obra pública:
+I. Dictamen de riesgos y/o constancia de factibilidad en materia de protección civil para la autorización y ejecución de una obra pública:
 
-De 1 m2 hasta 350 m2; 15
+a) De 1 m2 hasta 350 m2; 15
 
-De 351 m2 hasta 1000 m2; 50
+b) De 351 m2 hasta 1000 m2; 50
 
-De 1001 m2 a 1300 m2; 75
+c) De 1001 m2 a 1300 m2; 75
 
-De 1301 m2 a 1650 m2; 150
+d) De 1301 m2 a 1650 m2; 150
 
-De 1651 m2 a 2000 m2; 175
+e) De 1651 m2 a 2000 m2; 175
 
-De 2000 m2 a 2300 m2; 200
+f) De 2000 m2 a 2300 m2; 200
 
-De 2301 m2 a 3000 m2; y 250
+g) De 2301 m2 a 3000 m2; y 250
 
-De 3001 m2 en adelante; 300
+h) De 3001 m2 en adelante; 300
 
-Derechos por inspecciones, verificaciones, vigilancia, evaluación de simulacros, se causarán:
+II. Derechos por inspecciones, verificaciones, vigilancia, evaluación de simulacros, se causarán:
 
-De 1 m2 a 350 m2; 15
+a) De 1 m2 a 350 m2; 15
 
-De 351 m2 a 1000 m2; 50
+b) De 351 m2 a 1000 m2; 50
 
-De 1001 m2 a 1300 m2; 75
+c) De 1001 m2 a 1300 m2; 75
 
-De 1301 m2 a 1650 m2; 150
+d) De 1301 m2 a 1650 m2; 150
 
-De 1651 m2 a 2000 m2; 175
+e) De 1651 m2 a 2000 m2; 175
 
-De 2001 m2 a 2300 m2; 200
+f) De 2001 m2 a 2300 m2; 200
 
-De 2301 m2 a 3000 m2; y 250
+g) De 2301 m2 a 3000 m2; y 250
 
-De 3001 m2 en adelante; 300
+h) De 3001 m2 en adelante; 300
 
-Derechos por validación de programas internos, planes de contingencia, y/o programas especiales en inmuebles, con forme (sic) a normas oficiales mexicanas aplicables, leyes y reglamentos en materia de protección civil, se causarán:
+III. Derechos por validación de programas internos, planes de contingencia, y/o programas especiales en inmuebles, con forme (sic) a normas oficiales mexicanas aplicables, leyes y reglamentos en materia de protección civil, se causarán:
 
-Riesgo Ordinario; 15
+a) Riesgo Ordinario; 15
 
-Riesgo Bajo; 50
+b) Riesgo Bajo; 50
 
-Riesgo Medio; 150
+c) Riesgo Medio; 150
 
-Riesgo Alto; y 250
+d) Riesgo Alto; y 250
 
-Riesgo Máximo; 300
+e) Riesgo Máximo; 300
 
-Por la expedición de registro para particulares y dependencias públicas que ejerzan actividades de asesoría, capacitación, evaluación, elaboración de programas internos de protección civil, continuidad de operaciones y estudios de vulnerabilidad y riesgo en materia de protección civil:
+IV. Por la expedición de registro para particulares y dependencias públicas que ejerzan actividades de asesoría, capacitación, evaluación, elaboración de programas internos de protección civil, continuidad de operaciones y estudios de vulnerabilidad y riesgo en materia de protección civil:
 
-Registro de Consultor nivel 1. Capacitación de personal en materia de Protección Civil; 60
+a) Registro de Consultor nivel 1. Capacitación de personal en materia de Protección Civil; 60
 
-Registro de Consultor nivel 2. Capacitación y elaboración de programas internos de protección civil de riesgo ordinario; 110
+b) Registro de Consultor nivel 2. Capacitación y elaboración de programas internos de protección civil de riesgo ordinario; 110
 
-Registro de Consultor nivel 3, Capacitación de personal, elaboración de programas internos de riesgo ordinario y alto, elaboración de programas especiales, estudio de riesgo de vulnerabilidad y actividades específicas en la materia; 165
+c) Registro de Consultor nivel 3, Capacitación de personal, elaboración de programas internos de riesgo ordinario y alto, elaboración de programas especiales, estudio de riesgo de vulnerabilidad y actividades específicas en la materia; 165
 
-Por Revalidación de Registro Consultor nivel 1. Capacitación de personal en materia de Protección Civil; 53
+d) Por Revalidación de Registro Consultor nivel 1. Capacitación de personal en materia de Protección Civil; 53
 
-Por Revalidación de Registro Consultor Nivel 2. Capacitación y elaboración de Programas Internos de Protección Civil de Riesgo. Ordinario; y 103
+e) Por Revalidación de Registro Consultor Nivel 2. Capacitación y elaboración de Programas Internos de Protección Civil de Riesgo. Ordinario; y 103
 
-Por Revalidación de Registro Consultor Nivel 3. Capacitación de personal, elaboración de programas internos de riesgo ordinario y alto, elaboración de programas especiales, estudio de riesgo de vulnerabilidad y actividades específicas en la materia; 158
+f) Por Revalidación de Registro Consultor Nivel 3. Capacitación de personal, elaboración de programas internos de riesgo ordinario y alto, elaboración de programas especiales, estudio de riesgo de vulnerabilidad y actividades específicas en la materia; 158
 
-Por la revisión y aprobación del programa de seguridad, salvamento y rescate acuático por aguas cerradas, abiertas o confinadas:
+V. Por la revisión y aprobación del programa de seguridad, salvamento y rescate acuático por aguas cerradas, abiertas o confinadas:
 
-De 1 m2 a 350 m2; 15
+a) De 1 m2 a 350 m2; 15
 
-De 351 m2 a 1000 m2; 50
+b) De 351 m2 a 1000 m2; 50
 
-De 1001 m2 a 1300 m2; 75
+c) De 1001 m2 a 1300 m2; 75
 
-De 1301 m2 a 1650 m2; 150
+d) De 1301 m2 a 1650 m2; 150
 
-De 1651 m2 a 2000 m2; 175
+e) De 1651 m2 a 2000 m2; 175
 
-De 2001 m2 a 2300 m2; 200
+f) De 2001 m2 a 2300 m2; 200
 
-De 2301 m2 a 3000 m2; y 250
+g) De 2301 m2 a 3000 m2; y 250
 
-De 3001 m2 en adelante; 300
+h) De 3001 m2 en adelante; 300
 
-Capacitación integral para la conformación y formación de brigadas internas de Protección Civil, organizados e impartidos por la Escuela Estatal de Protección Civil, conforme a los lineamientos técnicos y operativos de la Coordinación Estatal de Protección Civil, por persona capacitada:
+VI. Capacitación integral para la conformación y formación de brigadas internas de Protección Civil, organizados e impartidos por la Escuela Estatal de Protección Civil, conforme a los lineamientos técnicos y operativos de la Coordinación Estatal de Protección Civil, por persona capacitada:
 
-Para guarderías, estancias infantiles, primarias, secundarias y preparatorias del sector privado; 2.5
+a) Para guarderías, estancias infantiles, primarias, secundarias y preparatorias del sector privado; 2.5
 
-Para Institutos, universidades y organizaciones públicas y privadas; 2.5
+b) Para Institutos, universidades y organizaciones públicas y privadas; 2.5
 
-Para pequeñas industrias hasta 50 trabajadores; 2.5
+c) Para pequeñas industrias hasta 50 trabajadores; 2.5
 
-Para mediana industria hasta 100 trabajadores; 3
+d) Para mediana industria hasta 100 trabajadores; 3
 
-Para gran industria, mayor a 100 trabajadores; y 4
+e) Para gran industria, mayor a 100 trabajadores; y 4
 
-Para industria minera; 6
+f) Para industria minera; 6
 
-Por Capacitación y/o cursos de especialización en materia de Protección Civil, organizados e impartidos por la Escuela Estatal de Protección Civil, conforme a los lineamientos técnicos y operativos de la Coordinación Estatal de Protección Civil, por Persona Capacitada; 9
+VII. Por Capacitación y/o cursos de especialización en materia de Protección Civil, organizados e impartidos por la Escuela Estatal de Protección Civil, conforme a los lineamientos técnicos y operativos de la Coordinación Estatal de Protección Civil, por Persona Capacitada; 9
 
-Por concepto de diplomados especializados en materia de Protección Civil, organizados e impartidos por la Escuela Estatal de Protección Civil, conforme a los lineamientos técnicos, académicos y operativos establecidos por la Coordinación Estatal, por Persona Capacitada; 40
+VIII. Por concepto de diplomados especializados en materia de Protección Civil, organizados e impartidos por la Escuela Estatal de Protección Civil, conforme a los lineamientos técnicos, académicos y operativos establecidos por la Coordinación Estatal, por Persona Capacitada; 40
 
-Análisis, detención y emisión de dictamen de necesidades de capacitación en protección civil; 3
+IX. Análisis, detención y emisión de dictamen de necesidades de capacitación en protección civil; 3
 
-Capacitación de cursos organizados e impartidos por la Escuela Estatal de Protección Civil, conforme a los lineamientos técnicos, académicos y operativos establecidos por la propia coordinación, en la constitución, integración y funcionamiento de las brigadas de emergencia, por Persona Capacitada; 2.5
+X. Capacitación de cursos organizados e impartidos por la Escuela Estatal de Protección Civil, conforme a los lineamientos técnicos, académicos y operativos establecidos por la propia coordinación, en la constitución, integración y funcionamiento de las brigadas de emergencia, por Persona Capacitada; 2.5
 
-Capacitación y/o curso de entrenamiento de brigada contra incendios de acuerdo con el grado de riesgo y organizado e impartidos por la Escuela Estatal de Protección Civil, conforme a los lineamientos técnicos, académicos y operativos establecidos por la propia coordinación, de conformidad con la norma aplicable, por persona capacitada, conforme a lo siguiente:
+XI. Capacitación y/o curso de entrenamiento de brigada contra incendios de acuerdo con el grado de riesgo y organizado e impartidos por la Escuela Estatal de Protección Civil, conforme a los lineamientos técnicos, académicos y operativos establecidos por la propia coordinación, de conformidad con la norma aplicable, por persona capacitada, conforme a lo siguiente:
 
-Brigadas contra incendios en el nivel básico (fase incipiente); 3
+a) Brigadas contra incendios en el nivel básico (fase incipiente); 3
 
-Brigadas contra incendios en el nivel intermedio (fase alertamiento); y 4
+b) Brigadas contra incendios en el nivel intermedio (fase alertamiento); y 4
 
-Brigadas contra incendios en nivel avanzados (fase de emergencia); 6
+c) Brigadas contra incendios en nivel avanzados (fase de emergencia); 6
 
-Curso de capacitación por hora hombre de entrenamiento de psicología en la emergencia; 2
+XII. Curso de capacitación por hora hombre de entrenamiento de psicología en la emergencia; 2
 
-Revisión y aprobación para la detención de riesgos de incendios explosión o incendio provocado, cursos de capacitación por hora hombre de entrenamiento de psicología en la emergencia; 50
+XIII. Revisión y aprobación para la detención de riesgos de incendios explosión o incendio provocado, cursos de capacitación por hora hombre de entrenamiento de psicología en la emergencia; 50
 
-Por la revisión y aprobación de sistemas fijos contra incendios; y 50
+XIV. Por la revisión y aprobación de sistemas fijos contra incendios; y 50
 
-Derecho por aprobación o validación para el Manejo y Uso de Explosivos otorgado conforme a normas oficiales mexicanas aplicables, leyes y reglamentos en materia de protección civil. 118
+XV. Derecho por aprobación o validación para el Manejo y Uso de Explosivos otorgado conforme a normas oficiales mexicanas aplicables, leyes y reglamentos en materia de protección civil. 118
 
 En términos del artículo 136 de la Ley de Protección Civil del Estado de Durango, la Coordinación Estatal de Protección Civil podrá prestar los servicios referidos en el presente artículo, conforme a las cuotas establecidas para tales efectos.
 
@@ -1732,15 +1732,15 @@ Las personas físicas y morales que soliciten información, ante el ente públic
 
 DERECHO UMA
 
-Copias certificadas de documentos solicitados, por hoja; 0.50
+I. Copias certificadas de documentos solicitados, por hoja; 0.50
 
-Expedición de copias simples de documentos solicitados, impresas en papel, por hoja; 0.018
+II. Expedición de copias simples de documentos solicitados, impresas en papel, por hoja; 0.018
 
-Expedición de disco compacto del ente público de copias simples de documentos; 0.16
+III. Expedición de disco compacto del ente público de copias simples de documentos; 0.16
 
-Expedición en disco versátil digital del ente público, de copias simples de documentos solicitados; y 0.21
+IV. Expedición en disco versátil digital del ente público, de copias simples de documentos solicitados; y 0.21
 
-Por envío de información al interior del Estado, Mediante servicios de mensajería o correo, por documento remitido, sin importar la forma de su impresión; hasta 2.3
+V. Por envío de información al interior del Estado, Mediante servicios de mensajería o correo, por documento remitido, sin importar la forma de su impresión; hasta 2.3
 
 En el caso de la fracción II, de este artículo, después de las primeras 100 hojas el monto se reducirá en 0.0085 UMA diaria por hoja hasta 100 hojas más, las hojas que se soliciten adicionalmente a éstas su costo serán de 0.0034 UMA diaria por hoja.
 
@@ -1752,49 +1752,49 @@ Los servicios que se presten por Actos del Registro Civil, causarán el pago de 
 
 DERECHO UMA
 
-Registro de Nacimiento y primer acta;
+I. Registro de Nacimiento y primer acta;
 
-Dentro de la oficina del Registro Civil hasta los 18 años incumplidos; y EXENTO
+a) Dentro de la oficina del Registro Civil hasta los 18 años incumplidos; y EXENTO
 
-Fuera de la oficina del Registro Civil, salvo en el caso de enfermedad cuando el menor no pueda salir del lugar donde ocurrió el nacimiento; 20
+b) Fuera de la oficina del Registro Civil, salvo en el caso de enfermedad cuando el menor no pueda salir del lugar donde ocurrió el nacimiento; 20
 
-Registro de defunciones; 5
+II. Registro de defunciones; 5
 
-Registro de matrimonios;
+III. Registro de matrimonios;
 
-Dentro de las oficinas del Registro Civil; y 5
+a) Dentro de las oficinas del Registro Civil; y 5
 
-Fuera de la oficina del Registro Civil, salvo en caso de enfermedad de los contrayentes; 20
+b) Fuera de la oficina del Registro Civil, salvo en caso de enfermedad de los contrayentes; 20
 
-Registro de Divorcios; 7
+IV. Registro de Divorcios; 7
 
-Por todo el contenido a corregir o anotar marginalmente en el acta; 4
+V. Por todo el contenido a corregir o anotar marginalmente en el acta; 4
 
-La inscripción de actas de adopción, tutela, de ejecutorias que declaren la ausencia, la presunción de muerte o que se ha perdido la capacidad legal para administrar bienes; o bien de las resoluciones o sentencias que rectifiquen o modifiquen un acto del Registro Civil; 10
+VI. La inscripción de actas de adopción, tutela, de ejecutorias que declaren la ausencia, la presunción de muerte o que se ha perdido la capacidad legal para administrar bienes; o bien de las resoluciones o sentencias que rectifiquen o modifiquen un acto del Registro Civil; 10
 
-La inscripción de actos o hechos registrados en el extranjero; 10
+VII. La inscripción de actos o hechos registrados en el extranjero; 10
 
-La búsqueda de registros o datos; 1
+VIII. La búsqueda de registros o datos; 1
 
-Expedición de certificados de inexistencia de registro de actos del estado civil; 2
+IX. Expedición de certificados de inexistencia de registro de actos del estado civil; 2
 
-Expedición de copias certificadas de actas de registro, por cada hoja; 1
+X. Expedición de copias certificadas de actas de registro, por cada hoja; 1
 
-Certificación de firmas; 3
+XI. Certificación de firmas; 3
 
-Registro de reconocimientos; 5
+XII. Registro de reconocimientos; 5
 
-Anotaciones en los registros por mandato judicial a petición de la parte interesada; 6
+XIII. Anotaciones en los registros por mandato judicial a petición de la parte interesada; 6
 
-Por la expedición de formato para registro; 0.5
+XIV. Por la expedición de formato para registro; 0.5
 
-Impresión de copias certificadas de otros estados, a través de procesos sistematizados o de interconexión de redes informáticas del Registro Civil; 3
+XV. Impresión de copias certificadas de otros estados, a través de procesos sistematizados o de interconexión de redes informáticas del Registro Civil; 3
 
-Impresión de copias certificadas en el extranjero, a través de procesos sistematizados o de interconexión de redes informáticas del Registro Civil; 5
+XVI. Impresión de copias certificadas en el extranjero, a través de procesos sistematizados o de interconexión de redes informáticas del Registro Civil; 5
 
-Por solicitud de actas o constancias que obran en las oficinas registradoras de otras Entidades Federativas; y 4
+XVII. Por solicitud de actas o constancias que obran en las oficinas registradoras de otras Entidades Federativas; y 4
 
-Otros servicios no especificados en las fracciones anteriores. 3
+XVIII. Otros servicios no especificados en las fracciones anteriores. 3
 
 #### Capítulo V · DE LOS DERECHOS POR SERVICIOS CATASTRALES
 
@@ -1804,33 +1804,33 @@ Los servicios que preste la Dirección General de Catastro, o sus delegaciones, 
 
 DERECHOS UMA PORCENTAJE
 
-Certificación de inscripción en el padrón catastral, por cada predio; 2
+I. Certificación de inscripción en el padrón catastral, por cada predio; 2
 
-Certificación de no inscripción en el padrón catastral, por cada predio; 2
+II. Certificación de no inscripción en el padrón catastral, por cada predio; 2
 
-Por la expedición del título de propiedad del lote dentro del fundo legal; 6
+III. Por la expedición del título de propiedad del lote dentro del fundo legal; 6
 
-Certificación de antecedentes de expedición de título de propiedad de lote dentro de un fundo legal; 6
+IV. Certificación de antecedentes de expedición de título de propiedad de lote dentro de un fundo legal; 6
 
-Constancia de antecedentes del lote o fracción de éste, del fundo legal; 6
+V. Constancia de antecedentes del lote o fracción de éste, del fundo legal; 6
 
-Por medición de predios y elaboración de plano, tratándose de predios urbanos, en tamaño carta u oficio, de acuerdo con la siguiente tabla:
+VI. Por medición de predios y elaboración de plano, tratándose de predios urbanos, en tamaño carta u oficio, de acuerdo con la siguiente tabla:
 
 Por predio:
 
-De 1 m2 hasta 200 m2; 10
+a) De 1 m2 hasta 200 m2; 10
 
-De 200.01 m2 hasta 350.0 m2; 11
+b) De 200.01 m2 hasta 350.0 m2; 11
 
-De 350.01 m2 hasta 550.0 m2; 12
+c) De 350.01 m2 hasta 550.0 m2; 12
 
-De 550.01 m2 hasta 1000.0 m2; 14
+d) De 550.01 m2 hasta 1000.0 m2; 14
 
-De1000.01 m2 hasta 3000.0 m2; 16
+e) De1000.01 m2 hasta 3000.0 m2; 16
 
-De 3000.01 m2 hasta 5000 m2; y 21
+f) De 3000.01 m2 hasta 5000 m2; y 21
 
-De 5,000.01 m2 en adelante, pagarán el importe señalado en el inciso f) y por el excedente del límite superior de dicho numeral, por cada 100 m² o fracción. 0.10
+g) De 5,000.01 m2 en adelante, pagarán el importe señalado en el inciso f) y por el excedente del límite superior de dicho numeral, por cada 100 m² o fracción. 0.10
 
 El excedente de la medida del plano tamaño oficio, se cobrará por decímetro cuadrado a razón de: 0.10
 
@@ -1842,9 +1842,9 @@ Los costos citados en la presente fracción, se incrementarán de acuerdo a la d
 
 La clasificación del predio y la distancia se determinarán de acuerdo con las siguientes cartas topográficas oficiales.
 
-Por medición de predio rústico y elaboración de plano en tamaño carta u oficio, de acuerdo con la siguiente tabla:
+VII. Por medición de predio rústico y elaboración de plano en tamaño carta u oficio, de acuerdo con la siguiente tabla:
 
-Por predio con topografía plana o lomerío:
+a. Por predio con topografía plana o lomerío:
 
 1\) De 1 a 10 hectáreas; 55
 
@@ -1866,7 +1866,7 @@ El excedente de la medida del plano tamaño oficio, se cobrará por decímetro c
 
 Los costos citados en la presente fracción, se incrementarán de acuerdo a la distancia que exista entre el límite urbano de la ciudad donde radica la oficina de Catastro encargada de la medición de predios y elaboración de planos, con la ubicación del bien inmueble, de acuerdo a lo siguiente:
 
-Por predio con topografía irregular:
+b). Por predio con topografía irregular:
 
 1\) De 1 a 10 hectáreas; 136
 
@@ -1894,65 +1894,65 @@ Los costos citados en la presente fracción, se incrementarán de acuerdo a la d
 
 La clasificación del predio y la distancia se determinarán de acuerdo con las siguientes cartas topográficas oficiales:
 
-Elaboración de plano tamaño carta. 3
+VIII. Elaboración de plano tamaño carta. 3
 
-Expedición de carta urbana. 4
+IX. Expedición de carta urbana. 4
 
-Expedición de copia de plano, tamaño carta. 2
+X. Expedición de copia de plano, tamaño carta. 2
 
-Certificación de cada plano. 3
+XI. Certificación de cada plano. 3
 
-Registro catastral de fraccionamientos o relotificación, por lote. 2
+XII. Registro catastral de fraccionamientos o relotificación, por lote. 2
 
-Por la expedición de avaluó catastral:
+XIII. Por la expedición de avaluó catastral:
 
-Con valor catastral de 1 hasta 1875 UMA diaria; 6
+a) Con valor catastral de 1 hasta 1875 UMA diaria; 6
 
-Por el excedente del valor catastral de 1875 hasta 7200 UMA diario; y 0.25%
+b) Por el excedente del valor catastral de 1875 hasta 7200 UMA diario; y 0.25%
 
-Por el excedente del valor catastral de 7200 UMA diario. 0.20%
+c) Por el excedente del valor catastral de 7200 UMA diario. 0.20%
 
-Deslinde catastral dentro del perímetro urbano de la ubicación de la sede de la Dirección General de Catastro o sus delegaciones; 5
+XIV. Deslinde catastral dentro del perímetro urbano de la ubicación de la sede de la Dirección General de Catastro o sus delegaciones; 5
 
-Expedición de copia de plano superior al tamaño carta; 4
+XV. Expedición de copia de plano superior al tamaño carta; 4
 
-Por la búsqueda de toda información relacionada con los predios catastrales registrados; 2
+XVI. Por la búsqueda de toda información relacionada con los predios catastrales registrados; 2
 
-Por corrección de información remitida por usuarios; 2
+XVII. Por corrección de información remitida por usuarios; 2
 
-Llenado de la Forma para el pago del derecho de inscripción al Registro Público de la Propiedad y para el pago del impuesto municipal por Traslado de Dominio; 1
+XVIII. Llenado de la Forma para el pago del derecho de inscripción al Registro Público de la Propiedad y para el pago del impuesto municipal por Traslado de Dominio; 1
 
-Expedición de copias de antecedentes; 1
+XIX. Expedición de copias de antecedentes; 1
 
-Validación de planos para trámites de actos de traslado de dominio; 2
+XX. Validación de planos para trámites de actos de traslado de dominio; 2
 
-Registro Catastral; 3
+XXI. Registro Catastral; 3
 
-Certificación de documentos por cada hoja; 1
+XXII. Certificación de documentos por cada hoja; 1
 
-Fusión de dos o más predios; 3
+XXIII. Fusión de dos o más predios; 3
 
-Subdivisión de predio; 3
+XXIV. Subdivisión de predio; 3
 
-Cálculo de Impuestos y derechos de inscripción al Registro Público; 1
+XXV. Cálculo de Impuestos y derechos de inscripción al Registro Público; 1
 
-Reexpedición de avalúo catastral; 2
+XXVI. Reexpedición de avalúo catastral; 2
 
-Expedición de cedula catastral; 2
+XXVII. Expedición de cedula catastral; 2
 
-Expedición de ficha técnica; 2
+XXVIII. Expedición de ficha técnica; 2
 
-Cuando por así convenir a los intereses del contribuyente, solicite un servicio de cálculo de derechos (sic) manera urgente, se adiciona al costo; 3
+XXIX. Cuando por así convenir a los intereses del contribuyente, solicite un servicio de cálculo de derechos (sic) manera urgente, se adiciona al costo; 3
 
-Validación de avalúo comercial para trámites de actos de traslado de dominio; 3
+XXX. Validación de avalúo comercial para trámites de actos de traslado de dominio; 3
 
-Actualización del cálculo del derecho de inscripción al registro público de la propiedad; 1
+XXXI. Actualización del cálculo del derecho de inscripción al registro público de la propiedad; 1
 
-Replanteo de polígono de fundo legal o centro de población; 100
+XXXII. Replanteo de polígono de fundo legal o centro de población; 100
 
-Replanteo de lote o fracción de lote de fundo legal y/o centro de población de 1 m2 hasta 1000 m2; y 14
+XXXIII. Replanteo de lote o fracción de lote de fundo legal y/o centro de población de 1 m2 hasta 1000 m2; y 14
 
-Otros servicios no especificados en las fracciones anteriores. 3
+XXXIV. Otros servicios no especificados en las fracciones anteriores. 3
 
 #### Capítulo VI · DE LOS DERECHOS POR SERVICIOS DE CONTROL DE VEHÍCULOS Y POR EXPEDICIÓN DE CONCESIONES, PERMISOS Y AUTORIZACIONES DE RUTA
 
@@ -1964,111 +1964,111 @@ DERECHO UMA
 
 A.- CONTROL VEHICULAR
 
-El servicio por control en la dotación inicial de placas, reposición, canje o replaqueo causará un derecho que deberá ser cubierto al estado, en los términos siguientes:
+I. El servicio por control en la dotación inicial de placas, reposición, canje o replaqueo causará un derecho que deberá ser cubierto al estado, en los términos siguientes:
 
-Automóviles, camiones y autobuses para uso particular; 8
+a) Automóviles, camiones y autobuses para uso particular; 8
 
-Camiones de carga, grúas, automóviles y autobuses de pasajeros de servicio público; 26
+b) Camiones de carga, grúas, automóviles y autobuses de pasajeros de servicio público; 26
 
-Remolques, tractores y similares, excepto agrícolas; 17
+c) Remolques, tractores y similares, excepto agrícolas; 17
 
-Motocicletas, motonetas y similares; 7
+d) Motocicletas, motonetas y similares; 7
 
-Bicicletas; 1
+e) Bicicletas; 1
 
-Placas de demostración; y 21
+f) Placas de demostración; y 21
 
-Vehículos todo terreno de tres o cuatro ruedas, con motor a gasolina, destinado específicamente para ser utilizado en actividades deportivas, recreativas, turísticas, de seguridad o laborales. 8
+g) Vehículos todo terreno de tres o cuatro ruedas, con motor a gasolina, destinado específicamente para ser utilizado en actividades deportivas, recreativas, turísticas, de seguridad o laborales. 8
 
 El pago por servicio de control en la dotación de placas, por canje o replaqueo, deberá realizarse cada seis años en la forma y términos indicados en los artículos 130 y 133, de la presente ley.
 
-Los derechos que se causen por refrendo al servicio de control vehicular para aquellos vehículos que cuenten con juego de placas, deberán ser cubiertos cada año en la forma establecida en el artículo 133, de la presente Ley:
+II. Los derechos que se causen por refrendo al servicio de control vehicular para aquellos vehículos que cuenten con juego de placas, deberán ser cubiertos cada año en la forma establecida en el artículo 133, de la presente Ley:
 
-Automóviles, camiones y autobuses para uso particular; 16
+a) Automóviles, camiones y autobuses para uso particular; 16
 
-Camiones de carga, grúas, automóviles y autobuses de servicio público; 21
+b) Camiones de carga, grúas, automóviles y autobuses de servicio público; 21
 
-Remolques, tractores similares, excepto agrícolas; 14
+c) Remolques, tractores similares, excepto agrícolas; 14
 
-Motocicletas, motonetas y similares; 6
+d) Motocicletas, motonetas y similares; 6
 
-Bicicletas; 1
+e) Bicicletas; 1
 
-Placas de demostración; y 18
+f) Placas de demostración; y 18
 
-Vehículos todo terreno de tres o cuatro ruedas, con motor a gasolina, destinado específicamente para ser utilizado en actividades deportivas, recreativas, turísticas, de seguridad o laborales. 16
+g) Vehículos todo terreno de tres o cuatro ruedas, con motor a gasolina, destinado específicamente para ser utilizado en actividades deportivas, recreativas, turísticas, de seguridad o laborales. 16
 
 Los derechos que se generen por el servicio de control vehicular en la expedición del holograma por refrendo para aquellos vehículos que cuenten con juego de placas, deberán ser cubiertos cada año en la forma establecida en el artículo 133, de la presente ley.
 
 En ningún caso, se considerará como único elemento del servicio por control vehicular de los supuestos descritos en este artículo, el material de identificación del vehículo que se entrega al contribuyente una vez que se presta el servicio.
 
-Por la expedición de permisos provisionales para circulación de vehículos hasta por quince días; 6
+III. Por la expedición de permisos provisionales para circulación de vehículos hasta por quince días; 6
 
-Reposición de tarjeta de circulación; 7
+IV. Reposición de tarjeta de circulación; 7
 
-Por los avisos de actualización de datos al padrón de vehículos;
+V. Por los avisos de actualización de datos al padrón de vehículos;
 
-Cambio de propietario; 7
+a) Cambio de propietario; 7
 
-Cambio de domicilio; Exento
+b) Cambio de domicilio; Exento
 
-Cambio del servicio al que se encuentre destinado; 4
+c) Cambio del servicio al que se encuentre destinado; 4
 
-Cambio de vehículo en el servicio público 4
+d) Cambio de vehículo en el servicio público 4
 
-Robo; Exento
+e) Robo; Exento
 
-Recuperación de vehículo robado; Exento
+f) Recuperación de vehículo robado; Exento
 
-Baja ocasionada por destrucción o desarme; y Exento
+g) Baja ocasionada por destrucción o desarme; y Exento
 
-Baja de vehículos con placas de otros estados. 4
+h) Baja de vehículos con placas de otros estados. 4
 
 Los avisos anteriores deberán presentarse ante la oficina recaudadora correspondiente, dentro de los 10 días hábiles posteriores a la actualización de cualquier causa. Su presentación extemporánea será sancionada con una multa de 5 UMAS diarias.
 
 Para obtener la baja definitiva del vehículo en los casos de cambio de propietario y cambio de domicilio fuera del Estado, por destrucción, desarme y cambio en el servicio a que se destine el vehículo, será preciso comprobar que no se tiene adeudo con el fisco del Estado, y devolver las placas y tarjeta de circulación correspondiente;
 
-Por la inspección o revisión de automóviles, camionetas, camiones, autobuses, remolques y similares; 4
+VI. Por la inspección o revisión de automóviles, camionetas, camiones, autobuses, remolques y similares; 4
 
-Por la incorporación al servicio de control vehicular. 16
+VII. Por la incorporación al servicio de control vehicular. 16
 
 B.- LICENCIAS DE MANEJO
 
 DERECHO UMA
 
-Por la expedición o reposición de licencias;
+I. Por la expedición o reposición de licencias;
 
 1\. Con vigencia de tres años;
 
-Automovilista; y 6
+a) Automovilista; y 6
 
-Motociclista; 4
+b) Motociclista; 4
 
 2\. Con vigencia de cuatro años;
 
-Chofer de servicio público; y 8
+a) Chofer de servicio público; y 8
 
-Chofer de servicio particular. 8
+b) Chofer de servicio particular. 8
 
 3\. Por la reposición o reexpedición de licencia de manejo de automovilista y motociclista tramitadas en representaciones del Gobierno del Estado; 20
 
-Examen médico para obtener licencia de manejo o en su caso el requerido por infracciones a la Ley de Tránsito para los Municipios del Estado de Durango; 3
+II. Examen médico para obtener licencia de manejo o en su caso el requerido por infracciones a la Ley de Tránsito para los Municipios del Estado de Durango; 3
 
-Examen médico para obtener licencia de manejo para chofer de servicio público o particular; 3
+III. Examen médico para obtener licencia de manejo para chofer de servicio público o particular; 3
 
-Examen psicológico para obtener licencia de chofer de servicio público o particular; y 3
+IV. Examen psicológico para obtener licencia de chofer de servicio público o particular; y 3
 
-Examen teórico práctico para obtener licencia de chofer de servicio público o particular. 3
+V. Examen teórico práctico para obtener licencia de chofer de servicio público o particular. 3
 
 ###### Artículo 131.
 
 Se implementa hasta el 14 de septiembre del año 2028, el Programa de Emplacamiento Exprés, destinado a personas morales y personas físicas propietarios de vehículos que estén dados de alta en otras entidades federativas y cuya residencia o domicilio se ubique fuera del territorio estatal de Durango, que cuenten con un mínimo de 50 unidades y que realicen actividades en los siguientes rubros:
 
-Arrendamiento para el sector turismo y el sector público;
+a) Arrendamiento para el sector turismo y el sector público;
 
-Empresas con flotillas vehiculares de más de 50 unidades; y
+b) Empresas con flotillas vehiculares de más de 50 unidades; y
 
-Plataformas digitales para el servicio de transporte de pasajeros.
+c) Plataformas digitales para el servicio de transporte de pasajeros.
 
 ###### Artículo 132.
 
@@ -2076,19 +2076,19 @@ Los derechos por los servicios que presta el Estado en el Programa de Emplacamie
 
 DERECHO UMA
 
-El servicio por control en la dotación inicial de placas, tarjeta de circulación y engomado; reposición, canje o replaqueo, causará un derecho que deberá ser cubierto al Estado, en los términos siguientes:
+I. El servicio por control en la dotación inicial de placas, tarjeta de circulación y engomado; reposición, canje o replaqueo, causará un derecho que deberá ser cubierto al Estado, en los términos siguientes:
 
-Automóviles, camionetas, camiones y autobuses para uso particular; 48
+a) Automóviles, camionetas, camiones y autobuses para uso particular; 48
 
-Automóviles de transporte de pasajeros para uso en aplicaciones digitales; 48
+b) Automóviles de transporte de pasajeros para uso en aplicaciones digitales; 48
 
-Camiones de carga, grúas, automóviles, camionetas y autobuses de pasajeros, integrantes de flotillas empresariales; o, destinados al arrendamiento en el sector turismo o en el sector público; 48
+c) Camiones de carga, grúas, automóviles, camionetas y autobuses de pasajeros, integrantes de flotillas empresariales; o, destinados al arrendamiento en el sector turismo o en el sector público; 48
 
-Remolques, tractores y similares, excepto agrícolas; y 48
+d) Remolques, tractores y similares, excepto agrícolas; y 48
 
-Motocicletas, motonetas y similares. 20
+e) Motocicletas, motonetas y similares. 20
 
-Los derechos que se causen por refrendo al servicio de control vehicular para aquellos vehículos que cuenten con juego de placas y tarjeta de circulación, dados de alta en el Programa de Emplacamiento Exprés, estarán exentos de este pago durante la vigencia del propio programa, de conformidad a lo establecido en el artículo 131, de esta Ley.
+II. Los derechos que se causen por refrendo al servicio de control vehicular para aquellos vehículos que cuenten con juego de placas y tarjeta de circulación, dados de alta en el Programa de Emplacamiento Exprés, estarán exentos de este pago durante la vigencia del propio programa, de conformidad a lo establecido en el artículo 131, de esta Ley.
 
 ###### Artículo 133.
 
@@ -2118,51 +2118,51 @@ Los derechos por la expedición de concesiones, permisos o autorizaciones, se ca
 
 DERECHO UMA
 
-Por el otorgamiento de concesiones, permisos o autorizaciones;
+I. Por el otorgamiento de concesiones, permisos o autorizaciones;
 
 1\. Para la prestación dentro del Estado, del servicio público de transporte urbano o sub-urbano de personas:
 
-Automóviles hasta de 5 pasajeros; 850
+a) Automóviles hasta de 5 pasajeros; 850
 
-Autobuses de los llamados combis; 850
+b) Autobuses de los llamados combis; 850
 
-Autobuses hasta de 24 asientos; y 900
+c) Autobuses hasta de 24 asientos; y 900
 
-Autobuses hasta de más de 24 asientos. 950
+d) Autobuses hasta de más de 24 asientos. 950
 
 2\. Para la prestación, dentro del Estado, del servicio público de transporte foráneo de personas:
 
-Autobuses hasta de 24 asientos; y 950
+a) Autobuses hasta de 24 asientos; y 950
 
-Autobuses de más de 24 asientos. 1000
+b) Autobuses de más de 24 asientos. 1000
 
 3\. Para la prestación de servicios públicos de transporte de carga en vehículos de cualquier característica;
 
-Vehículos de capacidad hasta 3 toneladas; 500
+a) Vehículos de capacidad hasta 3 toneladas; 500
 
-Vehículos de más de 3 toneladas hasta 5 toneladas; 550
+b) Vehículos de más de 3 toneladas hasta 5 toneladas; 550
 
-Vehículos de más de 5 toneladas hasta 10 toneladas; 575
+c) Vehículos de más de 5 toneladas hasta 10 toneladas; 575
 
-Vehículos de más de 10 toneladas hasta 15 toneladas; y 600
+d) Vehículos de más de 10 toneladas hasta 15 toneladas; y 600
 
-Vehículos de más de 15 toneladas. 650
+e) Vehículos de más de 15 toneladas. 650
 
 4\. La ratificación de concesiones a que se refiere esta fracción, causará anualmente el 5% sobre el valor actual de la concesión correspondiente.
 
 5\. Para la prestación del servicio público de transporte de personas:
 
-Especializado de personal escolar y turístico; 250
+a) Especializado de personal escolar y turístico; 250
 
-Servicio de transporte especial adaptado para personas con discapacidad, adultos mayores y público en general; y 250
+b) Servicio de transporte especial adaptado para personas con discapacidad, adultos mayores y público en general; y 250
 
-Servicio de transporte especializado en la modalidad de ejecutivo privado. 250
+c) Servicio de transporte especializado en la modalidad de ejecutivo privado. 250
 
 6\. Por la expedición de autorizaciones provisionales a que se refiere el artículo 102, de la Ley de Transportes del Estado de Durango. 5
 
 7\. Por la prórroga de concesiones y permisos, el 30% del importe del derecho por el otorgamiento de los mismos.
 
-Por el otorgamiento del permiso anual para el transporte de servicio particular y mercantil a que se refiere el Capítulo Décimo Segundo del Reglamento de la Ley de Transportes del Estado de Durango;
+II. Por el otorgamiento del permiso anual para el transporte de servicio particular y mercantil a que se refiere el Capítulo Décimo Segundo del Reglamento de la Ley de Transportes del Estado de Durango;
 
 1\. Vehículos para el transporte de escolares por la propia institución educativa; 24
 
@@ -2172,55 +2172,55 @@ Por el otorgamiento del permiso anual para el transporte de servicio particular 
 
 4\. Vehículos para el transporte de productos o artículos propios de la actividad comercial, industrial, pesquera, minera o de la construcción que los propietarios de las unidades desarrollan, con excepción de las actividades agropecuarias y forestales. 20
 
-Por la autorización de traspaso de cada concesión, permiso o autorización a que se refieren las fracciones anteriores; 400
+III. Por la autorización de traspaso de cada concesión, permiso o autorización a que se refieren las fracciones anteriores; 400
 
-Por la explotación de permisos de ruta cada año;
+IV. Por la explotación de permisos de ruta cada año;
 
 1\. Transporte de personas;
 
-Por autobuses de los llamados combis; y 9
+a) Por autobuses de los llamados combis; y 9
 
-Autobuses de pasajeros hasta de 24 asientos; y 12
+b) Autobuses de pasajeros hasta de 24 asientos; y 12
 
-Por autobuses de más de 24 asientos. 15
+c) Por autobuses de más de 24 asientos. 15
 
 2\. Transporte de carga;
 
-Vehículos de capacidad de hasta 3 toneladas; 4
+a) Vehículos de capacidad de hasta 3 toneladas; 4
 
-Vehículos de capacidad de más de 3 toneladas y hasta de 5 toneladas; y 5
+b) Vehículos de capacidad de más de 3 toneladas y hasta de 5 toneladas; y 5
 
-Vehículos de capacidad de más de 5 toneladas. 8
+c) Vehículos de capacidad de más de 5 toneladas. 8
 
-Por la ampliación y cambio de ruta, el 30% del importe correspondiente al permiso a que se refiere la fracción IV de este artículo.
+V. Por la ampliación y cambio de ruta, el 30% del importe correspondiente al permiso a que se refiere la fracción IV de este artículo.
 
-Por la autorización de publicidad en los medios de transporte público de acuerdo a las normas Técnicas para la instalación y Autorización de Publicidad en los Medios de Transporte Público;
+VI. Por la autorización de publicidad en los medios de transporte público de acuerdo a las normas Técnicas para la instalación y Autorización de Publicidad en los Medios de Transporte Público;
 
-Para vehículos hasta de cinco pasajeros; y 5
+a) Para vehículos hasta de cinco pasajeros; y 5
 
-Para vehículos de más de cinco pasajeros. 7
+b) Para vehículos de más de cinco pasajeros. 7
 
-Por los permisos provisionales que se expidan por la Dirección General de Transportes del Estado. 5
+VII. Por los permisos provisionales que se expidan por la Dirección General de Transportes del Estado. 5
 
-Por la expedición de la Identificación a que se refiere el artículo 46, fracción XI, de la Ley de Transportes para el Estado de Durango. 2
+VIII. Por la expedición de la Identificación a que se refiere el artículo 46, fracción XI, de la Ley de Transportes para el Estado de Durango. 2
 
-Por la verificación de los vehículos de servicio público que circulan en el Estado de Durango y que se encuentran registrados en él, a que se refiere la Ley de Transportes del Estado de Durango. 4
+IX. Por la verificación de los vehículos de servicio público que circulan en el Estado de Durango y que se encuentran registrados en él, a que se refiere la Ley de Transportes del Estado de Durango. 4
 
-Por la capacitación y expedición de certificado a que se refiere el artículo 64 de la Ley de Transportes del Estado de Durango. 19
+X. Por la capacitación y expedición de certificado a que se refiere el artículo 64 de la Ley de Transportes del Estado de Durango. 19
 
-Por la Expedición del código QR, a que se refiere el segundo párrafo del artículo 56, de la Ley de Transportes del Estado de Durango. 2
+XI. Por la Expedición del código QR, a que se refiere el segundo párrafo del artículo 56, de la Ley de Transportes del Estado de Durango. 2
 
-La búsqueda de documentos o datos para la expedición de certificados o informes relativos a concesiones o permisos para la explotación del servicio público de transporte. 1
+XII. La búsqueda de documentos o datos para la expedición de certificados o informes relativos a concesiones o permisos para la explotación del servicio público de transporte. 1
 
-La expedición de certificados o certificaciones relativas a las concesiones o permisos para la explotación del servicio público de transporte, independientemente de la búsqueda, por cada hoja. 2
+XIII. La expedición de certificados o certificaciones relativas a las concesiones o permisos para la explotación del servicio público de transporte, independientemente de la búsqueda, por cada hoja. 2
 
-Por el Registro de operadores de vehículos que prestan el servicio de transporte a través de una aplicación;
+XIV. Por el Registro de operadores de vehículos que prestan el servicio de transporte a través de una aplicación;
 
-Registro; y 40
+a) Registro; y 40
 
-Refrendo. 32
+b) Refrendo. 32
 
-Las demás autorizaciones no consideradas en el presente artículo. 10
+XV. Las demás autorizaciones no consideradas en el presente artículo. 10
 
 #### Capítulo VII · DE LOS DERECHOS POR LOS SERVICIOS DE LA SECRETARÍA DE RECURSOS NATURALES Y MEDIO AMBIENTE
 
@@ -2230,73 +2230,73 @@ Los servicios que la Secretaría de Recursos Naturales y Medio Ambiente proporci
 
 DERECHO UMA
 
-Las personas físicas y morales a las que se les presten servicios por concepto de prevención y control de la contaminación correspondientes a obras y actividades que causen impacto ambiental en los términos de la Ley de Gestión Ambiental Sustentable para el Estado de Durango y de sus reglamentos, causarán derechos conforme a lo siguiente:
+I. Las personas físicas y morales a las que se les presten servicios por concepto de prevención y control de la contaminación correspondientes a obras y actividades que causen impacto ambiental en los términos de la Ley de Gestión Ambiental Sustentable para el Estado de Durango y de sus reglamentos, causarán derechos conforme a lo siguiente:
 
 1\. Por la evaluación y dictaminación del informe preventivo, manifestación de impacto ambiental, estudio de riesgo y/o estudio de evaluación de daños ambientales:
 
-Inversión de menos de 500,000.00 pesos; 25
+a) Inversión de menos de 500,000.00 pesos; 25
 
-Inversión de 500,000.00 hasta 1,000,000.00 de pesos; 50
+b) Inversión de 500,000.00 hasta 1,000,000.00 de pesos; 50
 
-Inversión de 1,000,000.01 hasta 5,000,000.00 de pesos; 100
+c) Inversión de 1,000,000.01 hasta 5,000,000.00 de pesos; 100
 
-Inversión de 5,000,000.01 hasta 10,000,000.00 de pesos; 200
+d) Inversión de 5,000,000.01 hasta 10,000,000.00 de pesos; 200
 
-Inversión de 10,000,000.01 hasta 15,000,000.00 de pesos; 300
+e) Inversión de 10,000,000.01 hasta 15,000,000.00 de pesos; 300
 
-Inversión de 15,000,000.01 hasta 20,000,000.00 de pesos; 400
+f) Inversión de 15,000,000.01 hasta 20,000,000.00 de pesos; 400
 
-Inversión de 20,000,000.01 hasta 25,000,000.00 de pesos; 500
+g) Inversión de 20,000,000.01 hasta 25,000,000.00 de pesos; 500
 
-Inversión de 25,000,000.01 hasta 30,000,000.00 de pesos; 600
+h) Inversión de 25,000,000.01 hasta 30,000,000.00 de pesos; 600
 
-Inversión de 30,000,000.01 hasta 35,000,000.00 de pesos; 700
+i) Inversión de 30,000,000.01 hasta 35,000,000.00 de pesos; 700
 
-Inversión de 35,000,000.01 hasta 40,000,000.00 de pesos; 800
+j) Inversión de 35,000,000.01 hasta 40,000,000.00 de pesos; 800
 
-Inversión de 40,000,000.01 hasta 45,000,000.00 de pesos; 900
+k) Inversión de 40,000,000.01 hasta 45,000,000.00 de pesos; 900
 
-Inversión de 45,000,000,01 hasta 50,000,000.00 de pesos; y 1000
+l) Inversión de 45,000,000,01 hasta 50,000,000.00 de pesos; y 1000
 
-Inversión de más de 50,000,000.00 pesos. 1100
+m) Inversión de más de 50,000,000.00 pesos. 1100
 
 2\. Por la evaluación y dictaminación de quemas a cielo abierto; 15
 
 3\. Por la solicitud de prórrogas del informe preventivo, la manifestación de impacto ambiental y/o el estudio de riesgo;
 
-Prórrogas por 6 meses; y 60
+a) Prórrogas por 6 meses; y 60
 
-Prórrogas por 1 año. 100
+b) Prórrogas por 1 año. 100
 
 4\. Por la evaluación y dictaminación simple:
 
-Menos de 500,000; 15
+a) Menos de 500,000; 15
 
-500,000 a 1 millón; 30
+b) 500,000 a 1 millón; 30
 
-1 millón un peso a 5 millones; 60
+c) 1 millón un peso a 5 millones; 60
 
-5 millones un peso a 10 millones; 120
+d) 5 millones un peso a 10 millones; 120
 
-10 millones un peso a 15 millones; 180
+e) 10 millones un peso a 15 millones; 180
 
-15 millones un peso a 20 millones; 240
+f) 15 millones un peso a 20 millones; 240
 
-20 millones un peso a 25 millones; 300
+g) 20 millones un peso a 25 millones; 300
 
-25 millones un peso a 30 millones; 360
+h) 25 millones un peso a 30 millones; 360
 
-30 millones un peso a 35 millones; 420
+i) 30 millones un peso a 35 millones; 420
 
-35 millones un peso a 40 millones; 480
+j) 35 millones un peso a 40 millones; 480
 
-40 millones un peso a 45 millones; 540
+k) 40 millones un peso a 45 millones; 540
 
-45 millones un peso a 50 millones; y 600
+l) 45 millones un peso a 50 millones; y 600
 
-Más de 50 millones; 660
+m) Más de 50 millones; 660
 
-Se causarán derechos por concepto de control de flora y fauna, en concordancia con la Ley de Gestión Ambiental Sustentable para el Estado de Durango y sus Reglamentos, como sigue:
+II. Se causarán derechos por concepto de control de flora y fauna, en concordancia con la Ley de Gestión Ambiental Sustentable para el Estado de Durango y sus Reglamentos, como sigue:
 
 1\. Por la expedición de cada certificado para exportación de flora silvestre; 14
 
@@ -2304,77 +2304,77 @@ Se causarán derechos por concepto de control de flora y fauna, en concordancia 
 
 3\. Por la expedición de permisos cinegéticos a propietarios de predios (por hectárea). 3
 
-Los derechos que se causarán por concepto de control y prevención de la contaminación del aire, se dividen en fuentes fijas y fuentes móviles en los términos de la Ley de Gestión Ambiental Sustentable para el Estado de Durango y sus reglamentos.
+III. Los derechos que se causarán por concepto de control y prevención de la contaminación del aire, se dividen en fuentes fijas y fuentes móviles en los términos de la Ley de Gestión Ambiental Sustentable para el Estado de Durango y sus reglamentos.
 
 1\. Los derechos correspondientes a fuentes fijas, se pagarán conforme a lo siguiente;
 
-Por la evaluación y dictaminación de la licencia ambiental única; 50
+a) Por la evaluación y dictaminación de la licencia ambiental única; 50
 
-Por solicitud de cambio y/o actualización de la licencia ambiental única; y 50
+b) Por solicitud de cambio y/o actualización de la licencia ambiental única; y 50
 
-Por la recepción y evaluación de la cédula de operación anual. 10
+c) Por la recepción y evaluación de la cédula de operación anual. 10
 
 2\. Los derechos por servicios prestados correspondientes a fuentes móviles, se establecen por varios conceptos;
 
-Por la licencia para operar plantas móviles de emergencia; 10
+a) Por la licencia para operar plantas móviles de emergencia; 10
 
-Por el servicio de certificación y verificación de emisiones de contaminantes de vehículos automotores de combustión interna correspondientes a transporte público; 6
+b) Por el servicio de certificación y verificación de emisiones de contaminantes de vehículos automotores de combustión interna correspondientes a transporte público; 6
 
-Por el servicio de certificación y verificación de emisiones contaminantes de vehículos automotores de combustión interna correspondiente a transporte del servicio particular; y 2
+c) Por el servicio de certificación y verificación de emisiones contaminantes de vehículos automotores de combustión interna correspondiente a transporte del servicio particular; y 2
 
-Por la reposición del certificado o de la calcamonía de verificación vehicular, relativos a la emisión de contaminantes. 2
+d) Por la reposición del certificado o de la calcamonía de verificación vehicular, relativos a la emisión de contaminantes. 2
 
-Para los derechos por la prestación de servicios para la prevención y control de la contaminación del agua, se establece la siguiente cuota:
+IV. Para los derechos por la prestación de servicios para la prevención y control de la contaminación del agua, se establece la siguiente cuota:
 
 1\. Por inscripción en el padrón de descargas de aguas residuales y supervisión y verificación de la calidad de las mismas. 43
 
-En sus funciones de derecho público, el Estado prestará los servicios correspondientes a la prevención y control de la contaminación por residuos que no sean de competencia federal, ni municipal, de acuerdo con las leyes, reglamentos y normas de su competencia, estableciéndose los siguientes derechos:
+V. En sus funciones de derecho público, el Estado prestará los servicios correspondientes a la prevención y control de la contaminación por residuos que no sean de competencia federal, ni municipal, de acuerdo con las leyes, reglamentos y normas de su competencia, estableciéndose los siguientes derechos:
 
 1\. Por la evaluación y dictaminación de planes de manejo que se presentan por primera vez de Empresas públicas y privadas, se causará un Derecho de acuerdo a lo siguiente;
 
-Generadoras, recicladoras, almacenadoras y/o transportistas de residuos; 70
+a) Generadoras, recicladoras, almacenadoras y/o transportistas de residuos; 70
 
-Recicladora, almacenadora y/o transportista de residuos con más de una actividad; 106
+b) Recicladora, almacenadora y/o transportista de residuos con más de una actividad; 106
 
-Para las dedicadas al tratamiento de residuos; y 141
+c) Para las dedicadas al tratamiento de residuos; y 141
 
-Para las dedicadas a la incineración de residuos. 350
+d) Para las dedicadas a la incineración de residuos. 350
 
 2\. Por la evaluación y dictaminación y en su caso autorización de las renovaciones en empresas públicas y privadas de las siguientes actividades en materia de residuos, se causará un derecho de acuerdo a lo siguiente:
 
-Para generadoras de residuos; 30
+a) Para generadoras de residuos; 30
 
-Para las dedicadas a la recolección y transporte de residuos; 35
+b) Para las dedicadas a la recolección y transporte de residuos; 35
 
-Para las dedicadas al almacenamiento de residuos; 35
+c) Para las dedicadas al almacenamiento de residuos; 35
 
-Para las dedicadas al reciclaje de residuos; 35
+d) Para las dedicadas al reciclaje de residuos; 35
 
-Para las dedicadas al reúso de residuos; 35
+e) Para las dedicadas al reúso de residuos; 35
 
-Para las con más de una actividad de entre recicladora, almacenadora y/o transportista de residuos; 40
+f) Para las con más de una actividad de entre recicladora, almacenadora y/o transportista de residuos; 40
 
-Para las dedicadas al tratamiento de residuos; y 70
+g) Para las dedicadas al tratamiento de residuos; y 70
 
-Para las dedicadas a la incineración de residuos. 500
+h) Para las dedicadas a la incineración de residuos. 500
 
 3\. Por la evaluación de cada solicitud y en su caso autorización de proyectos para la construcción o rehabilitación o clausura de sitios de disposición final;
 
-Para sitios de disposición final con recepción mayor a 100 toneladas por día de residuos; 100
+a) Para sitios de disposición final con recepción mayor a 100 toneladas por día de residuos; 100
 
-Para sitios de disposición final con recepción de 50 hasta 100 toneladas por día de residuos; 75
+b) Para sitios de disposición final con recepción de 50 hasta 100 toneladas por día de residuos; 75
 
-Para sitios de disposición final con recepción de 10 hasta menos de 50 toneladas por día de residuos; y 50
+c) Para sitios de disposición final con recepción de 10 hasta menos de 50 toneladas por día de residuos; y 50
 
-Para sitios de disposición final con recepción menor a 10 toneladas por día de residuos. 25
+d) Para sitios de disposición final con recepción menor a 10 toneladas por día de residuos. 25
 
-Se causarán derechos por los servicios prestados para la prevención de control de la contaminación generada por ruido, vibraciones, olores, energía lumínica, térmica y radiaciones electromagnéticas no ionizantes.
+VI. Se causarán derechos por los servicios prestados para la prevención de control de la contaminación generada por ruido, vibraciones, olores, energía lumínica, térmica y radiaciones electromagnéticas no ionizantes.
 
 1\. Por la licencia para operar establecimientos industriales de Fuentes fijas que generen ruido, vibraciones, olores, visual, energía lumínica, térmica y-o radiaciones electromagnéticas no ionizantes. 159
 
 2\. Por la licencia para operar fuentes móviles que generen ruido, vibraciones, olores, visual, energía lumínica, térmica y-o radiaciones electromagnéticas no ionizantes. 46
 
-Las personas físicas y morales que presten servicios en materia ambiental en general, y en materia de impacto y riesgo ambiental, así como los laboratorios ambientales, en los términos de la Ley de Gestión Ambiental Sustentable para el Estado de Durango y sus Reglamentos causarán derecho conforme a lo siguiente:
+VII. Las personas físicas y morales que presten servicios en materia ambiental en general, y en materia de impacto y riesgo ambiental, así como los laboratorios ambientales, en los términos de la Ley de Gestión Ambiental Sustentable para el Estado de Durango y sus Reglamentos causarán derecho conforme a lo siguiente:
 
 1\. Por la inscripción al Registro Estatal de Prestadores de Servicios en materia ambiental; y 50
 
@@ -2388,143 +2388,143 @@ Los servicios que presta la Comisión para la Protección Contra Riesgos Sanitar
 
 DERECHO UMA
 
-De las autorizaciones:
+I. De las autorizaciones:
 
-Por la autorización de Libros de Control de medicamentos para uso de farmacias, boticas y droguerías, por cada 100 hojas; 6
+a. Por la autorización de Libros de Control de medicamentos para uso de farmacias, boticas y droguerías, por cada 100 hojas; 6
 
-Autorización de libros de control de medicamentos para uso intrahospitalario por libro, por cada 100 hojas; 10
+b. Autorización de libros de control de medicamentos para uso intrahospitalario por libro, por cada 100 hojas; 10
 
-Autorización de responsable sanitario en farmacia; 6
+c. Autorización de responsable sanitario en farmacia; 6
 
-Cambio de responsable sanitario y libros de control en farmacias; 9
+d. Cambio de responsable sanitario y libros de control en farmacias; 9
 
-Autorización para recetarios especiales con códigos de barras; 10
+e. Autorización para recetarios especiales con códigos de barras; 10
 
-Autorización subsecuente para recetarios especiales con código de barras; 10
+f. Autorización subsecuente para recetarios especiales con código de barras; 10
 
-Autorización anual para responsable embalsamador; y 15
+g. Autorización anual para responsable embalsamador; y 15
 
-Otras autorizaciones no consideradas en esta fracción; 10
+h. Otras autorizaciones no consideradas en esta fracción; 10
 
-De las constancias de los procesos de destrucción y respectiva expedición:
+II. De las constancias de los procesos de destrucción y respectiva expedición:
 
-De la destrucción de productos, desde 1 Kilogramo a 1,000 kilogramo Si excede, por cada 1,000 kilogramo pagarán una cuota igual; 10
+a) De la destrucción de productos, desde 1 Kilogramo a 1,000 kilogramo Si excede, por cada 1,000 kilogramo pagarán una cuota igual; 10
 
-Para la baja y destrucción de medicamentos controlados; 10
+b) Para la baja y destrucción de medicamentos controlados; 10
 
-De funcionamiento adecuado a establecimientos de atención médica; 50
+c) De funcionamiento adecuado a establecimientos de atención médica; 50
 
-De funcionamiento adecuado a establecimientos de asistencia social; 10
+d) De funcionamiento adecuado a establecimientos de asistencia social; 10
 
-De no inconveniente para el funcionamiento entre otros establecimientos de: baños públicos, albercas, balnearios, centro (sic) recreativos y deportivos con fines de lucro, salones de belleza y peluquerías, establecimientos de hospedaje, por habitación y transporte de agua en cualquier modalidad de vehículo; 15
+e) De no inconveniente para el funcionamiento entre otros establecimientos de: baños públicos, albercas, balnearios, centro (sic) recreativos y deportivos con fines de lucro, salones de belleza y peluquerías, establecimientos de hospedaje, por habitación y transporte de agua en cualquier modalidad de vehículo; 15
 
-De destrucción de objetos, productos o sustancias que puedan ser nocivas para la salud de las personas, hasta cincuenta kilogramos o litros; 10
+f) De destrucción de objetos, productos o sustancias que puedan ser nocivas para la salud de las personas, hasta cincuenta kilogramos o litros; 10
 
-De destrucción de objetos, productos o sustancias que puedan ser nocivas para la salud de las personas, más de cincuenta kilogramos o litros; 20
+g) De destrucción de objetos, productos o sustancias que puedan ser nocivas para la salud de las personas, más de cincuenta kilogramos o litros; 20
 
-De productos o sustancias asegurados en visitas de verificación sanitaria, cantidad menor a 5 kilogramos; 2
+h) De productos o sustancias asegurados en visitas de verificación sanitaria, cantidad menor a 5 kilogramos; 2
 
-De productos o sustancias asegurados en visitas de verificación sanitaria, cantidad mayor a 5 kilos, pero menor de 30 kilogramos; 4
+i) De productos o sustancias asegurados en visitas de verificación sanitaria, cantidad mayor a 5 kilos, pero menor de 30 kilogramos; 4
 
-De productos o sustancias asegurados en visitas de verificación sanitaria, cantidad mayor a 30 kilogramos; y 15
+j) De productos o sustancias asegurados en visitas de verificación sanitaria, cantidad mayor a 30 kilogramos; y 15
 
-Otras constancias no consideradas en esta fracción; 15
+k) Otras constancias no consideradas en esta fracción; 15
 
-Por Capacitación y asesoría;
+III. Por Capacitación y asesoría;
 
-Capacitación a petición de parte para manejadores de alimentos, plantas purificadoras y empacadoras de alimentos, uso y manejo de plaguicidas y control sanitario de la publicidad, dirigido a personal operativo o directivo; por persona; 2
+a) Capacitación a petición de parte para manejadores de alimentos, plantas purificadoras y empacadoras de alimentos, uso y manejo de plaguicidas y control sanitario de la publicidad, dirigido a personal operativo o directivo; por persona; 2
 
-Capacitación a domicilio de la negociación para manejadores de alimentos, plantas purificadoras y empacadoras de alimentos, uso y manejo de plaguicidas y control sanitario de la publicidad, dirigido a personal operativo o directivo, por persona; 4
+b) Capacitación a domicilio de la negociación para manejadores de alimentos, plantas purificadoras y empacadoras de alimentos, uso y manejo de plaguicidas y control sanitario de la publicidad, dirigido a personal operativo o directivo, por persona; 4
 
-Capacitación de manejo y dispensación de medicamentos para personal de farmacias, por persona; 2
+c) Capacitación de manejo y dispensación de medicamentos para personal de farmacias, por persona; 2
 
-Capacitación en materia sanitaria al personal médico y paramédico que labora en hospitales, clínicas, consultorios médicos y laboratorios de análisis clínicos; entre otros; 5
+d) Capacitación en materia sanitaria al personal médico y paramédico que labora en hospitales, clínicas, consultorios médicos y laboratorios de análisis clínicos; entre otros; 5
 
-Capacitación a petición de parte para propietarios y empleados de establecimientos o locales cuyo giro sea el control de plagas y a los de maquiladoras y empresas con programas de exportación que utilicen sustancias químicas en sus procesos; por persona; 5
+e) Capacitación a petición de parte para propietarios y empleados de establecimientos o locales cuyo giro sea el control de plagas y a los de maquiladoras y empresas con programas de exportación que utilicen sustancias químicas en sus procesos; por persona; 5
 
-Asesoría en materia de operatividad técnica de establecimientos de atención médica, por evento; 10
+f) Asesoría en materia de operatividad técnica de establecimientos de atención médica, por evento; 10
 
-Asesoría en materia de normatividad sanitaria de establecimientos de atención médica, por evento; y 10
+g) Asesoría en materia de normatividad sanitaria de establecimientos de atención médica, por evento; y 10
 
-Otras no consideradas en esta fracción, por unidad o por evento; 10
+h) Otras no consideradas en esta fracción, por unidad o por evento; 10
 
-De los Servicios del Laboratorio Estatal de Salud Pública;
+IV. De los Servicios del Laboratorio Estatal de Salud Pública;
 
-Prueba Tamiz VIH; 2
+a) Prueba Tamiz VIH; 2
 
-Confirmatorio de VIH CON W BLOT; 25
+b) Confirmatorio de VIH CON W BLOT; 25
 
-VDRL (Sífilis); 1
+c) VDRL (Sífilis); 1
 
-Prueba confirmatoria Sífilis (Treponema Pallidum); 2.5
+d) Prueba confirmatoria Sífilis (Treponema Pallidum); 2.5
 
-Hepatitis B superficie y core; 5.5
+e) Hepatitis B superficie y core; 5.5
 
-Hepatitis C; 2
+f) Hepatitis C; 2
 
-Hepatitis A; 2
+g) Hepatitis A; 2
 
-Hepatitis B; 5.5
+h) Hepatitis B; 5.5
 
-Paludismo; 2
+i) Paludismo; 2
 
-cholerae, hisopo de Moore e Hisopos rectales; 4
+j) cholerae, hisopo de Moore e Hisopos rectales; 4
 
-Dengue Ig M; 2
+k) Dengue Ig M; 2
 
-Dengue Ig G; 3
+l) Dengue Ig G; 3
 
-Sarampión Ig M; 4
+m) Sarampión Ig M; 4
 
-Sarampión Ig G; 5
+n) Sarampión Ig G; 5
 
-Rubéola Ig G; 4.5
+o) Rubéola Ig G; 4.5
 
-Rubéola Ig M; 6
+p) Rubéola Ig M; 6
 
-TORCH; 26
+q) TORCH; 26
 
-Brucella Tamiz con Rosa de Bengala; 1
+r) Brucella Tamiz con Rosa de Bengala; 1
 
-Brucella confirmatoria; 3
+s) Brucella confirmatoria; 3
 
-Conteo de Linfocitos CD 4 y CD 8; 12
+t) Conteo de Linfocitos CD 4 y CD 8; 12
 
-Carga Viral para VIH; 38
+u) Carga Viral para VIH; 38
 
-Aislamiento e identificación de entero bacterias en muestras fecales; 4
+v) Aislamiento e identificación de entero bacterias en muestras fecales; 4
 
-Identificación del virus de rabia en necropsias; 3
+w) Identificación del virus de rabia en necropsias; 3
 
-Cuenta de Mesofílicos Aerobios; 3.5
+x) Cuenta de Mesofílicos Aerobios; 3.5
 
-Coniformes totales en placa; 3
+y) Coniformes totales en placa; 3
 
-Coniformes Totales; 3 aa) Coliformes fecales; 3.5 bb) Escherichia coli; 3.5 cc) Salmonella; 5.5 dd) Staphylococcus Aureus; 5.5 ee) Hongos y levaduras; 5.5 ff) Cholerae; 4 gg) Fluor en Agua; 3 hh) Arsénico en agua; 3 ii) Plomo en agua; 3 jj) Tuberculosis (baciloscopia); 1 kk) Tuberculosis (cultivo Mycobacterium); y 6 ll) Otras pruebas no consideradas. 10
+z) Coniformes Totales; 3 aa) Coliformes fecales; 3.5 bb) Escherichia coli; 3.5 cc) Salmonella; 5.5 dd) Staphylococcus Aureus; 5.5 ee) Hongos y levaduras; 5.5 ff) Cholerae; 4 gg) Fluor en Agua; 3 hh) Arsénico en agua; 3 ii) Plomo en agua; 3 jj) Tuberculosis (baciloscopia); 1 kk) Tuberculosis (cultivo Mycobacterium); y 6 ll) Otras pruebas no consideradas. 10
 
-De las Licencias;
+V. De las Licencias;
 
-Licencia sanitaria estatal anual para microempresa: ferreteras, tiendas de pinturas con ventas de solventes; 10
+a) Licencia sanitaria estatal anual para microempresa: ferreteras, tiendas de pinturas con ventas de solventes; 10
 
-Licencia sanitaria estatal anual para pequeña empresa: Ferreteras, tiendas de pinturas con ventas de solventes; 20
+b) Licencia sanitaria estatal anual para pequeña empresa: Ferreteras, tiendas de pinturas con ventas de solventes; 20
 
-Licencia sanitaria estatal anual para mediana empresa: ferreteras, tiendas de pinturas con ventas de solventes; 40
+c) Licencia sanitaria estatal anual para mediana empresa: ferreteras, tiendas de pinturas con ventas de solventes; 40
 
-Licencia sanitaria estatal anual para gran empresa: Ferreteras, tiendas de pinturas con ventas de solventes; y 100
+d) Licencia sanitaria estatal anual para gran empresa: Ferreteras, tiendas de pinturas con ventas de solventes; y 100
 
-Otras licencias no consideradas. 20
+e) Otras licencias no consideradas. 20
 
-Servicios diversos:
+VI. Servicios diversos:
 
-Visita de verificación de las condiciones sanitarias de establecimientos; 15
+a) Visita de verificación de las condiciones sanitarias de establecimientos; 15
 
-Permiso de exhumación y/o reinhumación; 10
+b) Permiso de exhumación y/o reinhumación; 10
 
-Expedición de certificado sobre calidad bacteriológica de pozo de agua para abastecimiento privado; 20
+c) Expedición de certificado sobre calidad bacteriológica de pozo de agua para abastecimiento privado; 20
 
-Expedición de copias certificadas de documentos; por cada foja; y 0.2
+d) Expedición de copias certificadas de documentos; por cada foja; y 0.2
 
-Otros servicios no considerados. 10
+e) Otros servicios no considerados. 10
 
 #### Capítulo IX · DE LOS DERECHOS POR SERVICIOS QUE PRESTA LA SECRETARÍA DE SEGURIDAD PÚBLICA
 
@@ -2534,25 +2534,25 @@ Los Servicios que presta la Secretaría de Seguridad Pública, en el territorio 
 
 DERECHO UMA
 
-De la autorización y otros trámites para el funcionamiento de las empresas de seguridad privada:
+I. De la autorización y otros trámites para el funcionamiento de las empresas de seguridad privada:
 
 1\. Por el estudio y trámite de la solicitud para la autorización o para su revalidación. 37
 
 2\. Los derechos por la expedición de la autorización o su revalidación de acuerdo a cada modalidad de seguridad privada se causarán;
 
-Para prestar los servicios de traslado y protección de personas; 230
+a) Para prestar los servicios de traslado y protección de personas; 230
 
-Para prestar los servicios de traslado y custodia de bienes o valores; 226
+b) Para prestar los servicios de traslado y custodia de bienes o valores; 226
 
-Para prestar los servicios de vigilancia en inmuebles; 230
+c) Para prestar los servicios de vigilancia en inmuebles; 230
 
-Para prestar los servicios de localización e información sobre personas físicas o morales y bienes; 214
+d) Para prestar los servicios de localización e información sobre personas físicas o morales y bienes; 214
 
-Por la prestación del servicio consistente en la preservación, integridad y disponibilidad de la información del prestatario, vinculada directamente con los servicios de seguridad privada; 214
+e) Por la prestación del servicio consistente en la preservación, integridad y disponibilidad de la información del prestatario, vinculada directamente con los servicios de seguridad privada; 214
 
-Prestación de servicios relacionados de manera directa o indirecta con la instalación o comercialización de sistemas de blindaje en todo tipo de vehículos automotores y vinculada directamente con los servicios de seguridad privada; y 214
+f) Prestación de servicios relacionados de manera directa o indirecta con la instalación o comercialización de sistemas de blindaje en todo tipo de vehículos automotores y vinculada directamente con los servicios de seguridad privada; y 214
 
-Prestación de servicios relacionados con la actividad de sistemas de alarmas a establecimientos industriales, comerciales o a casas habitación y vinculada directamente con servicios de seguridad privada. 214
+g) Prestación de servicios relacionados con la actividad de sistemas de alarmas a establecimientos industriales, comerciales o a casas habitación y vinculada directamente con servicios de seguridad privada. 214
 
 3\. Por la inscripción en el Registro Nacional del Personal de Seguridad Pública. Por cada persona física operativa con que cuentan los prestadores de servicios de seguridad privada; 2
 
@@ -2568,9 +2568,9 @@ Todas las empresas, personas físicas o morales, de los sectores industrial, min
 
 DERECHO UMA
 
-Por inscripción en el Registro Estatal de Empresas; y 2
+I. Por inscripción en el Registro Estatal de Empresas; y 2
 
-Por refrendo en el Registro Estatal de Empresas. 1
+II. Por refrendo en el Registro Estatal de Empresas. 1
 
 #### Capítulo XI · DE LOS DERECHOS POR SERVICIOS QUE PRESTA LA FISCALÍA GENERAL DEL ESTADO
 
@@ -2580,41 +2580,41 @@ Los Servicios que presta la Fiscalía General del Estado, en el territorio del E
 
 DERECHO UMA
 
-Por la expedición del certificado de legalidad de cada vehículo para el otorgamiento de concesión de servicio público de transporte; 20
+I. Por la expedición del certificado de legalidad de cada vehículo para el otorgamiento de concesión de servicio público de transporte; 20
 
-Por la expedición de constancia de no sujeto a investigación en la Fiscalía General del Estado; 3
+II. Por la expedición de constancia de no sujeto a investigación en la Fiscalía General del Estado; 3
 
-Por el rastreo y expedición a particulares de certificado de reporte de no robo de los vehículos y de que no esté alterado que circulen en el Estado; 10
+III. Por el rastreo y expedición a particulares de certificado de reporte de no robo de los vehículos y de que no esté alterado que circulen en el Estado; 10
 
-Por los avalúos y peritajes solicitados por autoridades administrativas o judiciales dentro de un procedimiento a petición o en beneficio de particulares; 5
+IV. Por los avalúos y peritajes solicitados por autoridades administrativas o judiciales dentro de un procedimiento a petición o en beneficio de particulares; 5
 
-Expedición de copias certificadas de la denuncia que genera el inicio de un acta circunstanciada por pérdida o extravío de documentos y objetos; 2
+V. Expedición de copias certificadas de la denuncia que genera el inicio de un acta circunstanciada por pérdida o extravío de documentos y objetos; 2
 
-Traslado de motocicletas, automóviles, SUV o camioneta al depósito destinado para tal efecto o puesto a disposición con equipo de grúa, con maniobra simple; y 10
+VI. Traslado de motocicletas, automóviles, SUV o camioneta al depósito destinado para tal efecto o puesto a disposición con equipo de grúa, con maniobra simple; y 10
 
-Servicios prestados por la Dirección de Servicios Periciales;
+VII. Servicios prestados por la Dirección de Servicios Periciales;
 
-Examen toxicológico; 9
+a) Examen toxicológico; 9
 
-Examen de detección de alcohol en sangre y orina; 22
+b) Examen de detección de alcohol en sangre y orina; 22
 
-Prueba de paternidad Padre-Hijo; 113
+c) Prueba de paternidad Padre-Hijo; 113
 
-Prueba de paternidad Padre-Hija; 75
+d) Prueba de paternidad Padre-Hija; 75
 
-Prueba de paternidad Madre-Hija; 75
+e) Prueba de paternidad Madre-Hija; 75
 
-Prueba de paternidad Madre-Hijo; 75
+f) Prueba de paternidad Madre-Hijo; 75
 
-Dictamen de valuación; 18
+g) Dictamen de valuación; 18
 
-Dictamen de Lofoscopía; 23
+h) Dictamen de Lofoscopía; 23
 
-Dictamen en grafoscopía y documentoscopía; 26
+i) Dictamen en grafoscopía y documentoscopía; 26
 
-Valoraciones psicológicas; 26
+j) Valoraciones psicológicas; 26
 
-Dictamen topográfico en el municipio de Durango; y 89 i (sic)) Dictamen topográfico en los municipios del Estado de Durango, de conformidad con el siguiente tabulador.
+k) Dictamen topográfico en el municipio de Durango; y 89 i (sic)) Dictamen topográfico en los municipios del Estado de Durango, de conformidad con el siguiente tabulador.
 
 Tabulador de costo de Actividades periciales en materia de Topografía en UMA Mensual vigente.
 
@@ -2634,45 +2634,45 @@ Los servicios que la Secretaría de Comunicaciones y Obras Públicas proporcione
 
 DERECHO UMA
 
-Las personas físicas y morales a las que se les presten servicios que tengan por objeto concebir, diseñar y calcular los elementos que integran un proyecto de obra pública, causarán derechos conforme a lo siguiente:
+I. Las personas físicas y morales a las que se les presten servicios que tengan por objeto concebir, diseñar y calcular los elementos que integran un proyecto de obra pública, causarán derechos conforme a lo siguiente:
 
 1\. Proyecto Ejecutivo;
 
-Inversión de menos de 500,000.00 pesos; 150
+a) Inversión de menos de 500,000.00 pesos; 150
 
-Inversión de 500,000.00 hasta 1,000.000.00 de pesos; 300
+b) Inversión de 500,000.00 hasta 1,000.000.00 de pesos; 300
 
-Inversión de 1,000,000.01 hasta 3,000,000.00 de pesos; 450
+c) Inversión de 1,000,000.01 hasta 3,000,000.00 de pesos; 450
 
-Inversión de 3,000,000.01 hasta 5,000,000.00 de pesos; 1,000
+d) Inversión de 3,000,000.01 hasta 5,000,000.00 de pesos; 1,000
 
-Inversión de 5,000,000.01 hasta 10,000,000.00 de pesos; 2,000
+e) Inversión de 5,000,000.01 hasta 10,000,000.00 de pesos; 2,000
 
-Inversión de 10,000,000.01 hasta 15,000,000.00 de pesos; 2,500
+f) Inversión de 10,000,000.01 hasta 15,000,000.00 de pesos; 2,500
 
-Inversión de 15,000,000.01 hasta 20,000,000.00 de pesos; 4,000
+g) Inversión de 15,000,000.01 hasta 20,000,000.00 de pesos; 4,000
 
-Inversión de 20,000,000.01 hasta 30,000,000.00 de pesos; 5,000
+h) Inversión de 20,000,000.01 hasta 30,000,000.00 de pesos; 5,000
 
-Inversión de 30,000,000.01 hasta 40,000,000.00 de pesos; 7,000
+i) Inversión de 30,000,000.01 hasta 40,000,000.00 de pesos; 7,000
 
-Inversión de 40,000,000.01 hasta 50,000,000.00 de pesos; y 8,500
+j) Inversión de 40,000,000.01 hasta 50,000,000.00 de pesos; y 8,500
 
-Inversión mayor a 50,000,000.01 de pesos. 10,000
+k) Inversión mayor a 50,000,000.01 de pesos. 10,000
 
 2\. Dictamen Estructural /Eléctrico;
 
-Por superficie hasta 250 m²; 20
+a) Por superficie hasta 250 m²; 20
 
-Por superficie de los 251 m² hasta 500 m²; 45
+b) Por superficie de los 251 m² hasta 500 m²; 45
 
-Por superficie de 501 m² a 1000 m²; 80
+c) Por superficie de 501 m² a 1000 m²; 80
 
-Por superficie de 1001 m² a 1500 m²; 120
+d) Por superficie de 1001 m² a 1500 m²; 120
 
-Por superficie de 1501 m² a 2000 m²; y 150
+e) Por superficie de 1501 m² a 2000 m²; y 150
 
-Por superficie de 2001 m² en adelante. 180
+f) Por superficie de 2001 m² en adelante. 180
 
 3\. Elaboración de Proyecto de un Camino de 1 hasta 5 Kilómetros; 88.3
 
@@ -2686,33 +2686,33 @@ Por superficie de 2001 m² en adelante. 180
 
 8\. Elaboración de Proyecto de Relleno Sanitario. 70.7
 
-Se causarán derechos por concepto de Estudios, conforme a lo siguiente:
+II. Se causarán derechos por concepto de Estudios, conforme a lo siguiente:
 
 1\. Levantamiento Topográfico;
 
-Por superficie hasta 2500 m²; 25
+a) Por superficie hasta 2500 m²; 25
 
-Por superficie 2501 m² a 5000 m²; 40
+b) Por superficie 2501 m² a 5000 m²; 40
 
-Por superficie de 5001 m² a 10000 m²; y 60
+c) Por superficie de 5001 m² a 10000 m²; y 60
 
-Por superficies mayores (sic) 10000 m² por cada hectárea. 25
+d) Por superficies mayores (sic) 10000 m² por cada hectárea. 25
 
 2\. Estudio de Manifiesto de Impacto Ambiental y Estudio Técnico Justificativo. 53
 
-Los derechos que se causarán por concepto de dictámenes, permisos y revisiones, serán los siguientes:
+III. Los derechos que se causarán por concepto de dictámenes, permisos y revisiones, serán los siguientes:
 
 1\. Dictaminación y autorización de obra menor. 35.3
 
 2\. Por la emisión de permisos de ocupación marginal del derecho de vía. Se causarán los derechos conforme a la ubicación en que se derechos conforme a la ubicación en que se preste el servicio, es decir:
 
-Si el servicio se encuentra dentro de los 150 kilómetros de la ciudad será de; y 18
+a) Si el servicio se encuentra dentro de los 150 kilómetros de la ciudad será de; y 18
 
-Si excede los 150 kilómetros de la ciudad será de; 97.2
+b) Si excede los 150 kilómetros de la ciudad será de; 97.2
 
 3\. Revisión de Proyecto Técnico; 35.3
 
-Por la emisión de documentos, se causarán los derechos siguientes:
+IV. Por la emisión de documentos, se causarán los derechos siguientes:
 
 1\. Constancia de Validación en Procedimientos de Contratación; 5
 
@@ -2720,15 +2720,15 @@ Por la emisión de documentos, se causarán los derechos siguientes:
 
 3\. Carta de interés sobre derecho de preferencia;
 
-Por superficies de menos de 1 hectárea; 8.8
+a) Por superficies de menos de 1 hectárea; 8.8
 
-Superficies de 1 hectárea a 5 hectárea; 13.2
+b) Superficies de 1 hectárea a 5 hectárea; 13.2
 
-Superficies de 6 hectárea a 10 hectárea; y 26.5
+c) Superficies de 6 hectárea a 10 hectárea; y 26.5
 
-Superficies de más de 10 hectárea; 44.1
+d) Superficies de más de 10 hectárea; 44.1
 
-Por la validación de Expedientes Técnicos, los derechos se causarán conforme al monto de la obra:
+V. Por la validación de Expedientes Técnicos, los derechos se causarán conforme al monto de la obra:
 
 1\. Si el monto de la obra va de los 1 a 1’000,000.00 de pesos; 13.2
 
@@ -2744,23 +2744,23 @@ Por la validación de Expedientes Técnicos, los derechos se causarán conforme 
 
 Se consideran ingresos por productos:
 
-El resultado de la enajenación de bienes muebles e inmuebles propiedad del Estado;
+I. El resultado de la enajenación de bienes muebles e inmuebles propiedad del Estado;
 
-El arrendamiento de bienes muebles e inmuebles propiedad del Estado;
+II. El arrendamiento de bienes muebles e inmuebles propiedad del Estado;
 
-Explotación o enajenación de cualquier naturaleza, de los bienes propiedad del Estado;
+III. Explotación o enajenación de cualquier naturaleza, de los bienes propiedad del Estado;
 
-Rendimientos en capitales y valores del Estado;
+IV. Rendimientos en capitales y valores del Estado;
 
-La venta de publicaciones oficiales, leyes y reglamentos que edite el Gobierno del Estado;
+V. La venta de publicaciones oficiales, leyes y reglamentos que edite el Gobierno del Estado;
 
-Los provenientes de la venta del Periódico Oficial del Estado de Durango;
+VI. Los provenientes de la venta del Periódico Oficial del Estado de Durango;
 
-La venta de formas oficiales impresas;
+VII. La venta de formas oficiales impresas;
 
-La venta de mercancías o productos que contengan la marca turística oficial; y
+VIII. La venta de mercancías o productos que contengan la marca turística oficial; y
 
-Otros no especificados en las fracciones anteriores.
+IX. Otros no especificados en las fracciones anteriores.
 
 ### Título QUINTO · DE LOS APROVECHAMIENTOS
 
@@ -2770,19 +2770,19 @@ Otros no especificados en las fracciones anteriores.
 
 Se consideran ingresos por aprovechamientos:
 
-Las indemnizaciones a favor del Estado;
+I. Las indemnizaciones a favor del Estado;
 
-Las responsabilidades de los funcionarios públicos;
+II. Las responsabilidades de los funcionarios públicos;
 
-Las fianzas a favor del Estado;
+III. Las fianzas a favor del Estado;
 
-Las herencias, donaciones y legados;
+IV. Las herencias, donaciones y legados;
 
-En general cualquier otro ingreso no clasificable como impuesto, derecho y producto;
+V. En general cualquier otro ingreso no clasificable como impuesto, derecho y producto;
 
-Los aprovechamientos originados por conceptos de recargos, garantías, multas y reintegros; y
+VI. Los aprovechamientos originados por conceptos de recargos, garantías, multas y reintegros; y
 
-Los que se deriven de concesiones, contratos y convenios a favor del Estado.
+VII. Los que se deriven de concesiones, contratos y convenios a favor del Estado.
 
 ###### Artículo 147.
 
@@ -2802,11 +2802,11 @@ Para tal efecto, el Gobierno del Estado de Durango, la Cruz Roja Mexicana, y la 
 
 Son ingresos extraordinarios:
 
-Aquellos cuya percepción se decreta excepcionalmente para proveer el pago de los gastos o inversiones eventuales o extraordinarios del Estado, incluyendo los que provengan de empréstitos contratados por el Gobierno del Estado, destinados a la realización de obras públicas;
+I. Aquellos cuya percepción se decreta excepcionalmente para proveer el pago de los gastos o inversiones eventuales o extraordinarios del Estado, incluyendo los que provengan de empréstitos contratados por el Gobierno del Estado, destinados a la realización de obras públicas;
 
-Aportaciones extraordinarias del Gobierno Federal, de Organismos Públicos o de particulares; y
+II. Aportaciones extraordinarias del Gobierno Federal, de Organismos Públicos o de particulares; y
 
-Otros que no se encuentren comprendidos en las fracciones anteriores.
+III. Otros que no se encuentren comprendidos en las fracciones anteriores.
 
 ### Título SÉPTIMO · DE LOS INGRESOS FEDERADOS
 

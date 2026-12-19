@@ -319,15 +319,15 @@ El Estado reconoce, protege y tutela, el derecho a la vida que todo ser humano t
 
 Las autoridades estatales y municipales, en los términos y condiciones que establezcan la Constitución General de la República, la particular del Estado, las leyes que de ellas emanan, los Tratados y Convenios Internacionales ratificados y vigentes en México, garantizarán:
 
-El derecho a la identidad a toda persona nacida en Chiapas, para que cuenten con nombre y nacionalidad mexicana.
+I. El derecho a la identidad a toda persona nacida en Chiapas, para que cuenten con nombre y nacionalidad mexicana.
 
 La inscripción ante el registro civil de los menores de un año será gratuita.
 
 A nadie se le exigirá comprobar la legal estancia en el país para la inscripción ante el registro civil de sus hijos nacidos en territorio estatal.
 
-(DEROGADA, P.O. 14 DE FEBRERO DE 2019)
+II. (DEROGADA, P.O. 14 DE FEBRERO DE 2019)
 
-El respeto y protección de los derechos humanos de los migrantes, entre ellos el derecho a la salud, derechos laborales, derecho a la seguridad pública y a la procuración de justicia.
+III. El respeto y protección de los derechos humanos de los migrantes, entre ellos el derecho a la salud, derechos laborales, derecho a la seguridad pública y a la procuración de justicia.
 
 En el Estado de Chiapas, tratándose de delitos del fuero común, queda prohibida la figura del arraigo dentro de los procedimientos inherentes a la averiguación previa o etapa de investigación.
 
@@ -337,41 +337,41 @@ En el Estado de Chiapas, tratándose de delitos del fuero común, queda prohibid
 
 Toda persona tendrá derecho:
 
-A la protección de su dignidad, como el principio inherente al ser humano y sobre el que se sustenta la base para el disfrute de todos sus derechos, para que sea tratada con respeto y no como un objeto o cosa, ni sea humillada, degradada o envilecida.
+I. A la protección de su dignidad, como el principio inherente al ser humano y sobre el que se sustenta la base para el disfrute de todos sus derechos, para que sea tratada con respeto y no como un objeto o cosa, ni sea humillada, degradada o envilecida.
 
-A no ser discriminada por causa de raza, color, sexo, idioma, religión, opinión política o de cualquier otra índole; origen étnico o social, posición económica, nacimiento, preferencia sexual o cualquier otra condición.
+II. A no ser discriminada por causa de raza, color, sexo, idioma, religión, opinión política o de cualquier otra índole; origen étnico o social, posición económica, nacimiento, preferencia sexual o cualquier otra condición.
 
-A la protección de su libertad. Ninguna persona podrá ser sometida a esclavitud ni a servidumbre; la esclavitud y la trata de personas están prohibidas en todas sus formas.
+III. A la protección de su libertad. Ninguna persona podrá ser sometida a esclavitud ni a servidumbre; la esclavitud y la trata de personas están prohibidas en todas sus formas.
 
-A no ser sometida a torturas ni a penas o tratos crueles, inhumanos o degradantes.
+IV. A no ser sometida a torturas ni a penas o tratos crueles, inhumanos o degradantes.
 
-Al reconocimiento de su personalidad jurídica.
+V. Al reconocimiento de su personalidad jurídica.
 
-A transitar libremente y elegir dónde vivir.
+VI. A transitar libremente y elegir dónde vivir.
 
-Al reconocimiento y protección de su propiedad, individual o colectiva. Ninguna persona podrá ser privada arbitrariamente de su propiedad.
+VII. Al reconocimiento y protección de su propiedad, individual o colectiva. Ninguna persona podrá ser privada arbitrariamente de su propiedad.
 
-A la seguridad en sus bienes, domicilio y correspondencia; así como el acceso a la protección civil del Estado y los Municipios, teniendo los habitantes, a su vez, el deber de participar activamente, cumpliendo con las medidas necesarias y colaborando con las autoridades en la prevención de los desastres.
+VIII. A la seguridad en sus bienes, domicilio y correspondencia; así como el acceso a la protección civil del Estado y los Municipios, teniendo los habitantes, a su vez, el deber de participar activamente, cumpliendo con las medidas necesarias y colaborando con las autoridades en la prevención de los desastres.
 
-A la libertad de pensamiento y manifestación de sus ideas. Las personas profesionales de la información tienen derecho a mantener la identidad de sus fuentes.
+IX. A la libertad de pensamiento y manifestación de sus ideas. Las personas profesionales de la información tienen derecho a mantener la identidad de sus fuentes.
 
-A no ser molestada a causa de sus opiniones; podrá investigar y recibir información pública y difundirla, por cualquier medio de expresión.
+X. A no ser molestada a causa de sus opiniones; podrá investigar y recibir información pública y difundirla, por cualquier medio de expresión.
 
-A la libertad de conciencia y de religión o credo.
+XI. A la libertad de conciencia y de religión o credo.
 
-A acceder de forma libre y universal a internet y a las tecnologías de la información y la comunicación.
+XII. A acceder de forma libre y universal a internet y a las tecnologías de la información y la comunicación.
 
-A la libertad de reunión y asociación pacífica. Ninguna persona podrá ser obligada a pertenecer a una asociación.
+XIII. A la libertad de reunión y asociación pacífica. Ninguna persona podrá ser obligada a pertenecer a una asociación.
 
-A asociarse sindicalmente para la defensa de sus derechos.
+XIV. A asociarse sindicalmente para la defensa de sus derechos.
 
 *REFORMADA, P.O. 28 DE MAYO DE 2025*
 
-A acceder a la información pública.
+XV. A acceder a la información pública.
 
 *ADICIONADA, P.O. 28 DE MAYO DE 2025*
 
-A la protección de sus datos personales, así como al acceso, rectificación, cancelación y portabilidad de los mismos u oponerse al tratamiento de estos.
+XVI. A la protección de sus datos personales, así como al acceso, rectificación, cancelación y portabilidad de los mismos u oponerse al tratamiento de estos.
 
 ###### Artículo 6.
 
@@ -379,21 +379,21 @@ A la protección de sus datos personales, así como al acceso, rectificación, c
 
 Toda persona tendrá las siguientes garantías procesales:
 
-Un recurso judicial eficaz para la protección de la vida y la integridad personal.
+I. Un recurso judicial eficaz para la protección de la vida y la integridad personal.
 
-Que se le presuma inocente mientras no se declare su responsabilidad en una sentencia firme, como resultado de un proceso público con todas las garantías necesarias para su defensa adecuada.
+II. Que se le presuma inocente mientras no se declare su responsabilidad en una sentencia firme, como resultado de un proceso público con todas las garantías necesarias para su defensa adecuada.
 
-No será detenida arbitrariamente o desterrada.
+III. No será detenida arbitrariamente o desterrada.
 
-Cuando una persona que pertenezca a un pueblo indígena y su lengua materna no sea el idioma español, tendrá derecho a que se le asigne un defensor social que hable su misma lengua y conozca su cultura, para que lo patrocine legalmente.
+IV. Cuando una persona que pertenezca a un pueblo indígena y su lengua materna no sea el idioma español, tendrá derecho a que se le asigne un defensor social que hable su misma lengua y conozca su cultura, para que lo patrocine legalmente.
 
-Será juzgada públicamente, en condiciones de igualdad y de manera imparcial por un tribunal independiente y conforme a las reglas del debido proceso.
+V. Será juzgada públicamente, en condiciones de igualdad y de manera imparcial por un tribunal independiente y conforme a las reglas del debido proceso.
 
-No será sometida a juicio por una conducta que en el momento de su realización no fuese considerada como delito; tampoco se impondrá una pena mayor a la aplicable en el instante en que se cometió.
+VI. No será sometida a juicio por una conducta que en el momento de su realización no fuese considerada como delito; tampoco se impondrá una pena mayor a la aplicable en el instante en que se cometió.
 
-Toda persona tiene derecho a un medio de defensa efectivo, que la proteja contra actos que violen sus derechos humanos reconocidos por esta Constitución.
+VII. Toda persona tiene derecho a un medio de defensa efectivo, que la proteja contra actos que violen sus derechos humanos reconocidos por esta Constitución.
 
-Las penas y medidas impuestas por la realización de un hecho tipificado como delito por la ley penal y demás leyes especializadas, deberán ser racionales y proporcionales al delito que sancione y al bien jurídico afectado, y corresponderá su aplicación al órgano competente del Poder Judicial del Estado, bajo el Sistema Acusatorio.
+VIII. Las penas y medidas impuestas por la realización de un hecho tipificado como delito por la ley penal y demás leyes especializadas, deberán ser racionales y proporcionales al delito que sancione y al bien jurídico afectado, y corresponderá su aplicación al órgano competente del Poder Judicial del Estado, bajo el Sistema Acusatorio.
 
 #### Capítulo II · De los Pueblos Indígenas
 
@@ -427,47 +427,47 @@ Se reconoce a los pueblos y comunidades indígenas como sujetos de derecho públ
 
 A. Esta Constitución reconoce y garantiza el derecho de los pueblos y las comunidades indígenas a la libre determinación y, en consecuencia, a la autonomía para:
 
-Decidir, conforme a sus sistemas normativos y de acuerdo con la Constitución Política de los Estados Unidos Mexicanos, y esta Constitución, sus formas internas de gobierno, de convivencia y de organización social, económica, política y cultural.
+I. Decidir, conforme a sus sistemas normativos y de acuerdo con la Constitución Política de los Estados Unidos Mexicanos, y esta Constitución, sus formas internas de gobierno, de convivencia y de organización social, económica, política y cultural.
 
-Aplicar y desarrollar sus propios sistemas normativos en la regulación y solución de sus conflictos internos, sujetándose a los principios generales de la Constitución Política de los Estados Unidos Mexicanos, y de esta Constitución, respetando las garantías individuales, los derechos humanos y, de manera relevante, la dignidad e integridad de las mujeres. La ley establecerá los casos y procedimientos de validación por los jueces o tribunales correspondientes.
+II. Aplicar y desarrollar sus propios sistemas normativos en la regulación y solución de sus conflictos internos, sujetándose a los principios generales de la Constitución Política de los Estados Unidos Mexicanos, y de esta Constitución, respetando las garantías individuales, los derechos humanos y, de manera relevante, la dignidad e integridad de las mujeres. La ley establecerá los casos y procedimientos de validación por los jueces o tribunales correspondientes.
 
 La jurisdicción indígena se ejercerá por las autoridades comunitarias de acuerdo con los sistemas normativos de los pueblos y comunidades indígenas, dentro del marco del orden jurídico vigente, en los términos de la Constitución Política de los Estados Unidos Mexicanos, esta Constitución, y leyes aplicables.
 
-Reconocer y proteger el derecho de las comunidades indígenas a elegir de acuerdo con sus sistemas normativos a las autoridades o representantes para el ejercicio de sus formas propias de gobierno interno, garantizando que las mujeres y los hombres indígenas disfrutarán y ejercerán su derecho de votar y ser votados en condiciones de igualdad, fomentando la participación y empoderamiento de las mujeres; así como a acceder y desempeñar los cargos públicos y de elección popular para los que hayan sido electos o designados, en un marco que respete el pacto federal, y la soberanía del Estado. En ningún caso, sus sistemas normativos limitarán los derechos político-electorales de los y las ciudadanas en la elección de sus autoridades municipales.
+III. Reconocer y proteger el derecho de las comunidades indígenas a elegir de acuerdo con sus sistemas normativos a las autoridades o representantes para el ejercicio de sus formas propias de gobierno interno, garantizando que las mujeres y los hombres indígenas disfrutarán y ejercerán su derecho de votar y ser votados en condiciones de igualdad, fomentando la participación y empoderamiento de las mujeres; así como a acceder y desempeñar los cargos públicos y de elección popular para los que hayan sido electos o designados, en un marco que respete el pacto federal, y la soberanía del Estado. En ningún caso, sus sistemas normativos limitarán los derechos político-electorales de los y las ciudadanas en la elección de sus autoridades municipales.
 
-Preservar, proteger y promover el desarrollo del patrimonio cultural, material e inmaterial, que comprende todos los elementos que constituyen su cultura e identidad; lenguas, usos, costumbres, tradiciones, sistemas normativos y formas de organización social, política y económica de las comunidades indígenas. Se reconoce la propiedad intelectual colectiva respecto de dicho patrimonio, en los términos que dispongan las leyes. También garantizará a sus integrantes el acceso pleno a la justicia, una vida libre de violencia, los servicios de salud y a una educación bilingüe que preserve y enriquezca su cultura, con perspectiva de género, equidad y no discriminación. Fomentará, asimismo, la plena vigencia de los derechos de los indígenas a decidir de manera libre, responsable e informada sobre el número y espaciamiento de sus hijos, a una vivienda digna y decorosa, así como los derechos de las mujeres, niñas y niños.
+IV. Preservar, proteger y promover el desarrollo del patrimonio cultural, material e inmaterial, que comprende todos los elementos que constituyen su cultura e identidad; lenguas, usos, costumbres, tradiciones, sistemas normativos y formas de organización social, política y económica de las comunidades indígenas. Se reconoce la propiedad intelectual colectiva respecto de dicho patrimonio, en los términos que dispongan las leyes. También garantizará a sus integrantes el acceso pleno a la justicia, una vida libre de violencia, los servicios de salud y a una educación bilingüe que preserve y enriquezca su cultura, con perspectiva de género, equidad y no discriminación. Fomentará, asimismo, la plena vigencia de los derechos de los indígenas a decidir de manera libre, responsable e informada sobre el número y espaciamiento de sus hijos, a una vivienda digna y decorosa, así como los derechos de las mujeres, niñas y niños.
 
-Promover el uso, desarrollo, preservación, estudio y difusión de las lenguas indígenas como un elemento constitutivo de la diversidad cultural del Estado, así como una política lingüística multilingüe que permita su uso en los espacios públicos y en los privados que correspondan.
+V. Promover el uso, desarrollo, preservación, estudio y difusión de las lenguas indígenas como un elemento constitutivo de la diversidad cultural del Estado, así como una política lingüística multilingüe que permita su uso en los espacios públicos y en los privados que correspondan.
 
-Participar, en términos del artículo 3o. de la Constitución Política de los Estados Unidos Mexicanos, en la construcción de los modelos educativos para reconocer la composición pluricultural del Estado con base en sus culturas, lenguas y métodos de enseñanza y aprendizaje.
+VI. Participar, en términos del artículo 3o. de la Constitución Política de los Estados Unidos Mexicanos, en la construcción de los modelos educativos para reconocer la composición pluricultural del Estado con base en sus culturas, lenguas y métodos de enseñanza y aprendizaje.
 
-Desarrollar, practicar, fortalecer y promover la medicina tradicional, así como la partería para la atención del embarazo, parto y puerperio. Se reconoce a las personas que las ejercen, incluidos sus saberes y prácticas de salud.
+VII. Desarrollar, practicar, fortalecer y promover la medicina tradicional, así como la partería para la atención del embarazo, parto y puerperio. Se reconoce a las personas que las ejercen, incluidos sus saberes y prácticas de salud.
 
-Promover el eficaz ejercicio de los derechos de uso, disfrute y aprovechamiento sustentable de los recursos naturales, flora y fauna silvestres de las comunidades indígenas, conservar y mejorar el hábitat, y preservar la bioculturalidad y la integridad de sus tierras, incluidos sus lugares sagrados declarados por la autoridad competente, de conformidad con las disposiciones jurídicas aplicables en la materia, la Constitución Política de los Estados Unidos Mexicanos y las leyes reglamentarias respectivas.
+VIII. Promover el eficaz ejercicio de los derechos de uso, disfrute y aprovechamiento sustentable de los recursos naturales, flora y fauna silvestres de las comunidades indígenas, conservar y mejorar el hábitat, y preservar la bioculturalidad y la integridad de sus tierras, incluidos sus lugares sagrados declarados por la autoridad competente, de conformidad con las disposiciones jurídicas aplicables en la materia, la Constitución Política de los Estados Unidos Mexicanos y las leyes reglamentarias respectivas.
 
-Acceder, con respeto a las formas y modalidades de propiedad y tenencia de la tierra establecidas en la Constitución Política de los Estados Unidos Mexicanos, en esta Constitución, y las leyes de la materia, así como a los derechos adquiridos por terceros o por integrantes de la comunidad, al uso y disfrute preferente de los recursos naturales de los lugares que habitan y ocupan las comunidades, salvo aquellos que corresponden a las áreas estratégicas, en términos de la Constitución Política de los Estados Unidos Mexicanos. Para estos efectos las comunidades podrán asociarse en términos de ley.
+IX. Acceder, con respeto a las formas y modalidades de propiedad y tenencia de la tierra establecidas en la Constitución Política de los Estados Unidos Mexicanos, en esta Constitución, y las leyes de la materia, así como a los derechos adquiridos por terceros o por integrantes de la comunidad, al uso y disfrute preferente de los recursos naturales de los lugares que habitan y ocupan las comunidades, salvo aquellos que corresponden a las áreas estratégicas, en términos de la Constitución Política de los Estados Unidos Mexicanos. Para estos efectos las comunidades podrán asociarse en términos de ley.
 
-Instrumentar con la participación de las comunidades indígenas los planes y programas necesarios para impulsar su desarrollo socioeconómico con perspectiva de género.
+X. Instrumentar con la participación de las comunidades indígenas los planes y programas necesarios para impulsar su desarrollo socioeconómico con perspectiva de género.
 
-Se reconoce el derecho a elegir, en los municipios con población indígena, representantes en los ayuntamientos, de acuerdo con los principios de paridad de género y pluriculturalidad conforme a las normas aplicables, con el propósito de fortalecer su participación y representación política.
+XI. Se reconoce el derecho a elegir, en los municipios con población indígena, representantes en los ayuntamientos, de acuerdo con los principios de paridad de género y pluriculturalidad conforme a las normas aplicables, con el propósito de fortalecer su participación y representación política.
 
-Acceder plenamente a la jurisdicción del Estado. Para garantizar este derecho, en todo procedimiento o juicio, así como el trámite de resolución de controversias, en el que sean parte individual o colectivamente indígena, se deberán tomar en consideración sus sistemas normativos y especificidades culturales, usos, costumbres y tradiciones, con respeto a los preceptos consagrados en la Constitución Política de los Estados Unidos Mexicanos.
+XII. Acceder plenamente a la jurisdicción del Estado. Para garantizar este derecho, en todo procedimiento o juicio, así como el trámite de resolución de controversias, en el que sean parte individual o colectivamente indígena, se deberán tomar en consideración sus sistemas normativos y especificidades culturales, usos, costumbres y tradiciones, con respeto a los preceptos consagrados en la Constitución Política de los Estados Unidos Mexicanos.
 
 Las personas indígenas tienen en todo tiempo, el derecho a ser asistidas y asesoradas por personas intérpretes, traductoras, defensores y peritas especializadas en derechos indígenas, pluralismo jurídico, perspectiva de género, y diversidad cultural y lingüística.
 
-Las personas indígenas deberán compurgar sus penas, preferentemente en los establecimientos más próximos a sus comunidades, a fin de propiciar su reintegración a éstas, como parte de su readaptación social.
+XIII. Las personas indígenas deberán compurgar sus penas, preferentemente en los establecimientos más próximos a sus comunidades, a fin de propiciar su reintegración a éstas, como parte de su readaptación social.
 
-Prohibir toda forma de discriminación de origen étnico o por razón de lengua, sexo, religión, costumbre, o condición social. La contravención a esta disposición será sancionada en los términos de la legislación penal vigente.
+XIV. Prohibir toda forma de discriminación de origen étnico o por razón de lengua, sexo, religión, costumbre, o condición social. La contravención a esta disposición será sancionada en los términos de la legislación penal vigente.
 
-Promover y proteger la organización y el desarrollo de la familia indígena, incorporando y reconociendo sus formas tradicionales de constituirla, siempre con respeto a los derechos humanos y a la protección de la dignidad de las mujeres, las niñas y niños.
+XV. Promover y proteger la organización y el desarrollo de la familia indígena, incorporando y reconociendo sus formas tradicionales de constituirla, siempre con respeto a los derechos humanos y a la protección de la dignidad de las mujeres, las niñas y niños.
 
-Reconocer y garantizar el derecho de los municipios indígenas a la libre determinación expresada en la autonomía para decidir sobre sus formas de organización política, así como para elegir, de acuerdo con sus normas, procedimientos y prácticas tradicionales, a las autoridades o representantes, garantizando la participación de las mujeres en condiciones de igualdad frente a los hombres.
+XVI. Reconocer y garantizar el derecho de los municipios indígenas a la libre determinación expresada en la autonomía para decidir sobre sus formas de organización política, así como para elegir, de acuerdo con sus normas, procedimientos y prácticas tradicionales, a las autoridades o representantes, garantizando la participación de las mujeres en condiciones de igualdad frente a los hombres.
 
-Proteger los derechos de los indígenas que esta Constitución consagra regulados por la ley reglamentaria respectiva y por las demás leyes, en sus correspondientes ámbitos de competencia, y serán, además, garantizados por las autoridades estatales y municipales, así como por las autoridades tradicionales de las comunidades indígenas.
+XVII. Proteger los derechos de los indígenas que esta Constitución consagra regulados por la ley reglamentaria respectiva y por las demás leyes, en sus correspondientes ámbitos de competencia, y serán, además, garantizados por las autoridades estatales y municipales, así como por las autoridades tradicionales de las comunidades indígenas.
 
-Ejercer su derecho al desarrollo integral con base en sus formas de organización económica, social y cultural, con respeto a la integridad del medio ambiente y recursos naturales en términos de las disposiciones jurídicas aplicables.
+XVIII. Ejercer su derecho al desarrollo integral con base en sus formas de organización económica, social y cultural, con respeto a la integridad del medio ambiente y recursos naturales en términos de las disposiciones jurídicas aplicables.
 
-Ser consultados sobre las medidas legislativas o administrativas que se pretendan adoptar, cuando estas puedan causar afectaciones o impactos significativos en su vida o entorno, con la finalidad de obtener su consentimiento o, en su caso, llegar a un acuerdo sobre tales medidas.
+XIX. Ser consultados sobre las medidas legislativas o administrativas que se pretendan adoptar, cuando estas puedan causar afectaciones o impactos significativos en su vida o entorno, con la finalidad de obtener su consentimiento o, en su caso, llegar a un acuerdo sobre tales medidas.
 
 *REFORMADO, P.O. 27 DE FEBRERO DE 2025*
 
@@ -493,47 +493,47 @@ B. El Estado y los Municipios, establecerán las instituciones y determinaran la
 
 Para tal efecto, tendrán las obligaciones siguientes:
 
-Impulsar el desarrollo comunitario y regional de los pueblos y comunidades indígenas, para mejorar sus condiciones de vida y bienestar común, mediante planes de desarrollo que fortalezcan sus economías y fomenten la agroecología, los cultivos tradicionales, en especial el sistema milpa, las semillas nativas, los recursos agroalimentarios y el óptimo uso de la tierra, libres del uso de sustancias peligrosas y productos químicos tóxicos.
+I. Impulsar el desarrollo comunitario y regional de los pueblos y comunidades indígenas, para mejorar sus condiciones de vida y bienestar común, mediante planes de desarrollo que fortalezcan sus economías y fomenten la agroecología, los cultivos tradicionales, en especial el sistema milpa, las semillas nativas, los recursos agroalimentarios y el óptimo uso de la tierra, libres del uso de sustancias peligrosas y productos químicos tóxicos.
 
 La ley en la materia establecerá los mecanismos que faciliten la organización y desarrollo de las economías de los pueblos y comunidades indígenas, y reconocerá el trabajo comunitario como parte de su organización social y cultural.
 
-Determinar, mediante normas y criterios compensatorios, equitativos, justos y proporcionales, asignaciones presupuestales para los pueblos y comunidades indígenas, que serán administradas directamente por estos.
+II. Determinar, mediante normas y criterios compensatorios, equitativos, justos y proporcionales, asignaciones presupuestales para los pueblos y comunidades indígenas, que serán administradas directamente por estos.
 
-Adoptar las medidas necesarias para reconocer y proteger el patrimonio cultural, la propiedad intelectual colectiva, los conocimientos y las expresiones culturales tradicionales de los pueblos y comunidades indígenas, en los términos que establezca la ley.
+III. Adoptar las medidas necesarias para reconocer y proteger el patrimonio cultural, la propiedad intelectual colectiva, los conocimientos y las expresiones culturales tradicionales de los pueblos y comunidades indígenas, en los términos que establezca la ley.
 
-Garantizar y fortalecer la educación indígena intercultural y plurilingüe, mediante:
+IV. Garantizar y fortalecer la educación indígena intercultural y plurilingüe, mediante:
 
-La alfabetización y la educación en todos los niveles, gratuita, integral y con pertinencia cultural y lingüística;
+a) La alfabetización y la educación en todos los niveles, gratuita, integral y con pertinencia cultural y lingüística;
 
-La formación de profesionales indígenas y la implementación de la educación comunitaria;
+b) La formación de profesionales indígenas y la implementación de la educación comunitaria;
 
-El establecimiento de un sistema de becas para las personas indígenas que cursen cualquier nivel educativo;
+c) El establecimiento de un sistema de becas para las personas indígenas que cursen cualquier nivel educativo;
 
-La promoción de programas educativos bilingües, en concordancia con los métodos de enseñanza y aprendizaje de los pueblos y comunidades indígenas, y
+d) La promoción de programas educativos bilingües, en concordancia con los métodos de enseñanza y aprendizaje de los pueblos y comunidades indígenas, y
 
-La definición y desarrollo de programas educativos que reconozcan e impulsen la herencia cultural de los pueblos y comunidades indígenas y su importancia para el Estado; así como, la promoción de una relación intercultural, de no discriminación y libre de racismo.
+e) La definición y desarrollo de programas educativos que reconozcan e impulsen la herencia cultural de los pueblos y comunidades indígenas y su importancia para el Estado; así como, la promoción de una relación intercultural, de no discriminación y libre de racismo.
 
-Asegurar el acceso efectivo a los servicios de salud mediante la ampliación de la cobertura del sistema estatal con perspectiva intercultural, así como reconocer las prácticas de la medicina tradicional.
+V. Asegurar el acceso efectivo a los servicios de salud mediante la ampliación de la cobertura del sistema estatal con perspectiva intercultural, así como reconocer las prácticas de la medicina tradicional.
 
-Garantizar el derecho a la alimentación nutritiva, suficiente y de calidad con pertinencia cultural, en especial para la población infantil.
+VI. Garantizar el derecho a la alimentación nutritiva, suficiente y de calidad con pertinencia cultural, en especial para la población infantil.
 
-Mejorar las condiciones de vida de los pueblos y comunidades indígenas y de sus espacios para la convivencia y recreación, mediante acciones que garanticen el acceso al financiamiento para la construcción y mejoramiento de vivienda, así como ampliar la cobertura de los servicios sociales básicos, en armonía con su entorno natural y cultural, sus conocimientos y tecnologías tradicionales.
+VII. Mejorar las condiciones de vida de los pueblos y comunidades indígenas y de sus espacios para la convivencia y recreación, mediante acciones que garanticen el acceso al financiamiento para la construcción y mejoramiento de vivienda, así como ampliar la cobertura de los servicios sociales básicos, en armonía con su entorno natural y cultural, sus conocimientos y tecnologías tradicionales.
 
-Garantizar la participación efectiva de las mujeres indígenas, en condiciones de igualdad, en los procesos de desarrollo integral de los pueblos y comunidades indígenas; su acceso a la educación, así como a la propiedad y posesión de la tierra; su participación en la toma de decisiones de carácter público, y la promoción y respeto de sus derechos humanos.
+VIII. Garantizar la participación efectiva de las mujeres indígenas, en condiciones de igualdad, en los procesos de desarrollo integral de los pueblos y comunidades indígenas; su acceso a la educación, así como a la propiedad y posesión de la tierra; su participación en la toma de decisiones de carácter público, y la promoción y respeto de sus derechos humanos.
 
-Garantizar y extender la red de comunicaciones que permita la articulación de los pueblos y comunidades indígenas, mediante la construcción y ampliación de vías de comunicación, caminos artesanales, radiodifusión, telecomunicación e Internet de banda ancha.
+IX. Garantizar y extender la red de comunicaciones que permita la articulación de los pueblos y comunidades indígenas, mediante la construcción y ampliación de vías de comunicación, caminos artesanales, radiodifusión, telecomunicación e Internet de banda ancha.
 
-Establecer y garantizar las condiciones para que los pueblos y comunidades indígenas puedan adquirir, operar, promover, desarrollar y administrar sus medios de comunicación, telecomunicaciones y nuevas tecnologías de la información, garantizando espacios óptimos del espectro radioeléctrico y de las redes e infraestructura, haciendo uso de sus lenguas y otros elementos culturales.
+X. Establecer y garantizar las condiciones para que los pueblos y comunidades indígenas puedan adquirir, operar, promover, desarrollar y administrar sus medios de comunicación, telecomunicaciones y nuevas tecnologías de la información, garantizando espacios óptimos del espectro radioeléctrico y de las redes e infraestructura, haciendo uso de sus lenguas y otros elementos culturales.
 
-Adoptar medidas para que los pueblos y comunidades indígenas accedan a los medios de comunicación e información en condiciones de dignidad, equidad e interculturalidad, sin discriminación alguna para que reflejen la diversidad cultural indígena.
+XI. Adoptar medidas para que los pueblos y comunidades indígenas accedan a los medios de comunicación e información en condiciones de dignidad, equidad e interculturalidad, sin discriminación alguna para que reflejen la diversidad cultural indígena.
 
-Apoyar las actividades productivas y el desarrollo sustentable de las comunidades indígenas mediante acciones que permitan alcanzar la suficiencia de sus ingresos económicos, la creación de empleos, la incorporación de tecnologías y sus sistemas tradicionales de producción, para incrementar su propia capacidad productiva, así como para asegurar el acceso equitativo a los sistemas de abasto y comercialización.
+XII. Apoyar las actividades productivas y el desarrollo sustentable de las comunidades indígenas mediante acciones que permitan alcanzar la suficiencia de sus ingresos económicos, la creación de empleos, la incorporación de tecnologías y sus sistemas tradicionales de producción, para incrementar su propia capacidad productiva, así como para asegurar el acceso equitativo a los sistemas de abasto y comercialización.
 
-Establecer políticas públicas para proteger a las comunidades y personas indígenas migrantes.
+XIII. Establecer políticas públicas para proteger a las comunidades y personas indígenas migrantes.
 
-Consultar a los pueblos indígenas en la elaboración del Plan Estatal de Desarrollo y de los Planes Municipales de Desarrollo y, en su caso, incorporar las recomendaciones y propuestas que realicen.
+XIV. Consultar a los pueblos indígenas en la elaboración del Plan Estatal de Desarrollo y de los Planes Municipales de Desarrollo y, en su caso, incorporar las recomendaciones y propuestas que realicen.
 
-Celebrar consultas y cooperar de buena fe con los pueblos y comunidades indígenas, por medio de sus instituciones representativas, antes de adoptar y aplicar medidas legislativas o administrativas que puedan causar afectaciones o impactos significativos en su vida o entorno, en los términos de la fracción XIX del Apartado A del presente artículo.
+XV. Celebrar consultas y cooperar de buena fe con los pueblos y comunidades indígenas, por medio de sus instituciones representativas, antes de adoptar y aplicar medidas legislativas o administrativas que puedan causar afectaciones o impactos significativos en su vida o entorno, en los términos de la fracción XIX del Apartado A del presente artículo.
 
 *REFORMADO, P.O. 27 DE FEBRERO DE 2025*
 
@@ -555,11 +555,11 @@ Los pueblos y comunidades afromexicanas se integran por descendientes de persona
 
 Los pueblos y comunidades afromexicanas tienen el carácter de sujetos de derecho público, con personalidad jurídica y patrimonio propio. Tienen además derecho a:
 
-La protección de su identidad cultural, modos de vida, expresiones espirituales y de todos los elementos que integran su patrimonio cultural, material e inmaterial y su propiedad intelectual colectiva, en los términos que establezca la ley.
+I. La protección de su identidad cultural, modos de vida, expresiones espirituales y de todos los elementos que integran su patrimonio cultural, material e inmaterial y su propiedad intelectual colectiva, en los términos que establezca la ley.
 
-La promoción, reconocimiento y protección de sus conocimientos, aportes y contribuciones en la historia nacional y a la diversidad cultural del Estado, debiendo quedar insertas en las modalidades y niveles del Sistema Educativo Nacional, y
+II. La promoción, reconocimiento y protección de sus conocimientos, aportes y contribuciones en la historia nacional y a la diversidad cultural del Estado, debiendo quedar insertas en las modalidades y niveles del Sistema Educativo Nacional, y
 
-Ser incluidos en la producción y registros de datos, información, estadísticas, censos y encuestas oficiales, para lo cual las instituciones competentes establecerán los procedimientos, métodos y criterios para inscribir su identidad y autoadscripción.
+III. Ser incluidos en la producción y registros de datos, información, estadísticas, censos y encuestas oficiales, para lo cual las instituciones competentes establecerán los procedimientos, métodos y criterios para inscribir su identidad y autoadscripción.
 
 *REFORMADO, P.O. 27 DE FEBRERO DE 2025*
 
@@ -589,19 +589,19 @@ Se establecen en el presente artículo las bases y mecanismos para asegurar la e
 
 En el Estado de Chiapas se garantiza:
 
-Que todas las personas son iguales ante la ley y que no habrá diversidad de tratamiento por razón de raza, color, sexo, idioma, religión, opinión política posición económica, origen étnico o social, lugar de nacimiento, o de cualquier otra índole o condición.
+I. Que todas las personas son iguales ante la ley y que no habrá diversidad de tratamiento por razón de raza, color, sexo, idioma, religión, opinión política posición económica, origen étnico o social, lugar de nacimiento, o de cualquier otra índole o condición.
 
-La libertad para decidir sobre el número y espaciamiento de los hijos.
+II. La libertad para decidir sobre el número y espaciamiento de los hijos.
 
-El derecho de las mujeres embarazadas al pago del 50% de los gastos derivados del embarazo y parto de quien indiquen como el padre.
+III. El derecho de las mujeres embarazadas al pago del 50% de los gastos derivados del embarazo y parto de quien indiquen como el padre.
 
-El derecho de la mujer a conservar la custodia de los hijos menores de edad, en caso de separación y abandono, mientras se resuelva la custodia legal.
+IV. El derecho de la mujer a conservar la custodia de los hijos menores de edad, en caso de separación y abandono, mientras se resuelva la custodia legal.
 
-El derecho de las mujeres al menaje del hogar y a permanecer en el domicilio conyugal en caso de separación o abandono.
+V. El derecho de las mujeres al menaje del hogar y a permanecer en el domicilio conyugal en caso de separación o abandono.
 
-El derecho de toda persona con discapacidad a vivir en un entorno adecuado con las condiciones necesarias para desarrollarse de manera independiente. A tener acceso a la educación, a contar con un empleo, a que se reconozca su personalidad jurídica y a gozar de sus derechos políticos electorales.
+VI. El derecho de toda persona con discapacidad a vivir en un entorno adecuado con las condiciones necesarias para desarrollarse de manera independiente. A tener acceso a la educación, a contar con un empleo, a que se reconozca su personalidad jurídica y a gozar de sus derechos políticos electorales.
 
-El derecho de todas las mujeres que habitan en Chiapas a la protección efectiva contra todo tipo de violencia. incluyendo la violencia en procesos electorales y post-electorales en donde las mujeres pasen a ejercer una función pública.
+VII. El derecho de todas las mujeres que habitan en Chiapas a la protección efectiva contra todo tipo de violencia. incluyendo la violencia en procesos electorales y post-electorales en donde las mujeres pasen a ejercer una función pública.
 
 #### Capítulo IV · De las políticas para la protección de los Derechos
 
@@ -611,49 +611,49 @@ El derecho de todas las mujeres que habitan en Chiapas a la protección efectiva
 
 El Estado de Chiapas impulsará políticas dirigidas a garantizar el derecho de toda persona a:
 
-Un medio ambiente adecuado que garantice su bienestar en un entorno de desarrollo sustentable.
+I. Un medio ambiente adecuado que garantice su bienestar en un entorno de desarrollo sustentable.
 
-La protección del desarrollo de su familia.
+II. La protección del desarrollo de su familia.
 
-Recibir los servicios de seguridad social.
+III. Recibir los servicios de seguridad social.
 
-La satisfacción de los derechos económicos, sociales y culturales, propios de su dignidad para el desarrollo de su personalidad.
+IV. La satisfacción de los derechos económicos, sociales y culturales, propios de su dignidad para el desarrollo de su personalidad.
 
 *ADICIONADO, P.O. 27 DE JULIO DE 2022*
 
 El Estado promoverá el desarrollo integral de las personas jóvenes, a través de políticas públicas con enfoque multidisciplinario, que propicien su inclusión en el ámbito político, social, económico y cultural.
 
-Al trabajo; a su libre elección y desarrollo en condiciones equitativas y satisfactorias, y a la protección contra el desempleo para garantizar su subsistencia digna y la de su familia.
+V. Al trabajo; a su libre elección y desarrollo en condiciones equitativas y satisfactorias, y a la protección contra el desempleo para garantizar su subsistencia digna y la de su familia.
 
-Al descanso, al disfrute del tiempo libre, a una limitación razonable de la duración del trabajo y a vacaciones periódicas pagadas, de acuerdo a la ley respectiva.
+VI. Al descanso, al disfrute del tiempo libre, a una limitación razonable de la duración del trabajo y a vacaciones periódicas pagadas, de acuerdo a la ley respectiva.
 
-A un nivel de vida adecuado que le asegure, así como a su familia, la salud y el bienestar, la alimentación, el vestido, la vivienda, la asistencia médica y los servicios sociales necesarios.
+VII. A un nivel de vida adecuado que le asegure, así como a su familia, la salud y el bienestar, la alimentación, el vestido, la vivienda, la asistencia médica y los servicios sociales necesarios.
 
-A igual protección social durante toda su niñez, sin importar el estado civil de sus padres. La maternidad y la infancia tienen derecho a cuidados y asistencia especiales.
+VIII. A igual protección social durante toda su niñez, sin importar el estado civil de sus padres. La maternidad y la infancia tienen derecho a cuidados y asistencia especiales.
 
-A la educación de calidad. El Estado impartirá educación inicial, preescolar, primaria, secundaria y media superior. La educación preescolar, primaria y secundaria conforman la educación básica; ésta y la media superior serán obligatorias. La instrucción técnica y profesional habrá de ser generalizada; toda persona tendrá igual acceso a los estudios superiores en función de los méritos respectivos.
+IX. A la educación de calidad. El Estado impartirá educación inicial, preescolar, primaria, secundaria y media superior. La educación preescolar, primaria y secundaria conforman la educación básica; ésta y la media superior serán obligatorias. La instrucción técnica y profesional habrá de ser generalizada; toda persona tendrá igual acceso a los estudios superiores en función de los méritos respectivos.
 
-A tomar parte libremente en la vida cultural de la comunidad, a gozar de las artes y a participar en el progreso científico y en los beneficios que de él resulten.
+X. A tomar parte libremente en la vida cultural de la comunidad, a gozar de las artes y a participar en el progreso científico y en los beneficios que de él resulten.
 
-A la protección de los intereses morales y materiales que le correspondan por razón de las producciones científicas, literarias o artísticas de que sea autora.
+XI. A la protección de los intereses morales y materiales que le correspondan por razón de las producciones científicas, literarias o artísticas de que sea autora.
 
-A que se establezca un orden social en el que los derechos y libertades proclamados en la Constitución Política de los Estados Unidos Mexicanos y en esta Constitución particular, se hagan plenamente efectivos
+XII. A que se establezca un orden social en el que los derechos y libertades proclamados en la Constitución Política de los Estados Unidos Mexicanos y en esta Constitución particular, se hagan plenamente efectivos
 
-A la cultura física y a la práctica del deporte.
+XIII. A la cultura física y a la práctica del deporte.
 
-La prevención, protección y atención para el cumplimiento de una vida libre de violencia política para las mujeres en la entidad.
+XIV. La prevención, protección y atención para el cumplimiento de una vida libre de violencia política para las mujeres en la entidad.
 
-Al acceso y plena disposición del agua para consumo personal y doméstico en forma suficiente, potable y salubre a fin de no poner en riesgo su salud y supervivencia, en condiciones de igualdad y no discriminación.
+XV. Al acceso y plena disposición del agua para consumo personal y doméstico en forma suficiente, potable y salubre a fin de no poner en riesgo su salud y supervivencia, en condiciones de igualdad y no discriminación.
 
 La ley establecerá los mecanismos para garantizar este derecho.
 
 *ADICIONADO, P.O. 20 DE MARZO DE 2024*
 
-La atención médica y servicios de salud con enfoque humanizado, intercultural y seguro durante el embarazo, parto y puerperio de las mujeres y para los recién nacidos.
+XVI. La atención médica y servicios de salud con enfoque humanizado, intercultural y seguro durante el embarazo, parto y puerperio de las mujeres y para los recién nacidos.
 
 *ADICIONADA, P.O. 26 DE JUNIO DE 2024*
 
-La movilidad en condiciones de seguridad vial, accesibilidad, eficiencia, sostenibilidad, calidad, inclusión e igualdad.
+XVII. La movilidad en condiciones de seguridad vial, accesibilidad, eficiencia, sostenibilidad, calidad, inclusión e igualdad.
 
 #### Capítulo V · De los Derechos de la Niñez y la Adolescencia
 
@@ -663,17 +663,17 @@ La movilidad en condiciones de seguridad vial, accesibilidad, eficiencia, sosten
 
 El Estado de Chiapas protegerá y garantizará a la niñez y adolescencia su derecho:
 
-A la educación.
+I. A la educación.
 
-A la protección contra la explotación infantil, en cualquiera de sus formas: trabajo, matrimonio, pornografía, violencia, esclavitud, y prostitución.
+II. A la protección contra la explotación infantil, en cualquiera de sus formas: trabajo, matrimonio, pornografía, violencia, esclavitud, y prostitución.
 
-A tener una vida digna, libre de violencia física o mental.
+III. A tener una vida digna, libre de violencia física o mental.
 
-A la información y a expresarse libremente.
+IV. A la información y a expresarse libremente.
 
-A tener un hogar y una familia.
+V. A tener un hogar y una familia.
 
-A tener acceso a la cultura y las artes.
+VI. A tener acceso a la cultura y las artes.
 
 El Estado está obligado a adoptar medidas protectoras y procedimientos eficaces a favor de la niñez. Deberá proteger a la niñez contra el matrimonio y toda forma de unión forzada.
 
@@ -693,17 +693,17 @@ El Estado establecerá e implementará políticas públicas con el propósito de
 
 Las políticas públicas del Estado y los Municipios de Chiapas, tendrán como prioridad:
 
-Erradicar la pobreza extrema y el hambre.
+I. Erradicar la pobreza extrema y el hambre.
 
-Cubrir la demanda de educación básica e incrementar el acceso a la educación media y superior.
+II. Cubrir la demanda de educación básica e incrementar el acceso a la educación media y superior.
 
-Promover la igualdad plena entre todas las personas.
+III. Promover la igualdad plena entre todas las personas.
 
-Implementar programas de salud que reduzcan la mortalidad infantil y materna, combatan el virus de la inmunodeficiencia humana, las enfermedades endémicas, epidémicas y de trasmisión por vectores; procurando otorgar servicios de salud de calidad, mediante el ejercicio responsable y profesional de la medicina.
+IV. Implementar programas de salud que reduzcan la mortalidad infantil y materna, combatan el virus de la inmunodeficiencia humana, las enfermedades endémicas, epidémicas y de trasmisión por vectores; procurando otorgar servicios de salud de calidad, mediante el ejercicio responsable y profesional de la medicina.
 
-Garantizar la protección de los recursos naturales, el acceso al agua potable, el saneamiento y los servicios básicos; así también, como la implementación de las medidas necesarias para reducir la emisión de gases de efecto invernadero.
+V. Garantizar la protección de los recursos naturales, el acceso al agua potable, el saneamiento y los servicios básicos; así también, como la implementación de las medidas necesarias para reducir la emisión de gases de efecto invernadero.
 
-Garantizar el acceso a viviendas seguras y asequibles, en especial para los grupos en situación de desigualdad, así como mejorar la infraestructura de los asentamientos humanos marginales.
+VI. Garantizar el acceso a viviendas seguras y asequibles, en especial para los grupos en situación de desigualdad, así como mejorar la infraestructura de los asentamientos humanos marginales.
 
 Los planes de desarrollo estatal y municipal, establecerán mecanismos e instrumentos para alcanzar los objetivos descritos, en concordancia con el Plan Nacional de Desarrollo y los lineamientos internacionales adoptados por México.
 
@@ -759,21 +759,21 @@ Para su ejercicio, el poder público se divide en: legislativo, ejecutivo y judi
 
 Son habitantes del Estado quienes residan de manera permanente o temporal dentro de su territorio, sea cual sea su nacionalidad o estado migratorio; sus obligaciones son:
 
-Respetar y hacer respetar los derechos de las personas reconocidos en la Constitución Política de los Estados Unidos Mexicanos y en esta Constitución.
+I. Respetar y hacer respetar los derechos de las personas reconocidos en la Constitución Política de los Estados Unidos Mexicanos y en esta Constitución.
 
-Conocer y cumplir la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y las leyes secundarias que ellas (sic) se fundamentan.
+II. Conocer y cumplir la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y las leyes secundarias que ellas (sic) se fundamentan.
 
-Reconocer como un valor la diversidad cultural en el estado como un valor y no ejercer actos de violencia o discriminación; respetar los valores cívicos y culturales del pueblo chiapaneco para coadyuvar a su superación y la paz social en el estado.
+III. Reconocer como un valor la diversidad cultural en el estado como un valor y no ejercer actos de violencia o discriminación; respetar los valores cívicos y culturales del pueblo chiapaneco para coadyuvar a su superación y la paz social en el estado.
 
-Contribuir al gasto público del Estado y de los municipios, de manera proporcional y equitativa conforme lo dispongan las leyes.
+IV. Contribuir al gasto público del Estado y de los municipios, de manera proporcional y equitativa conforme lo dispongan las leyes.
 
-No cometer actos que atenten contra el medio ambiente y participar en las actividades para su preservación y manejo responsable. La ley establecerá la responsabilidad por daño al medio ambiente
+V. No cometer actos que atenten contra el medio ambiente y participar en las actividades para su preservación y manejo responsable. La ley establecerá la responsabilidad por daño al medio ambiente
 
-Hacer que sus hijas, hijos o pupilos, concurran a las escuelas a recibir educación preescolar, primaria, secundaria y media superior.
+VI. Hacer que sus hijas, hijos o pupilos, concurran a las escuelas a recibir educación preescolar, primaria, secundaria y media superior.
 
 *ADICIONADA, P.O. 24 DE JUNIO DE 2020*
 
-Tratándose de los pueblos y comunidades indígenas, cumplir con las obligaciones, contribuciones y los cargos que la comunidad les señale conforme a los sistemas normativos internos, en estricto respeto a las garantías que establecen las constituciones federal y local.
+VII. Tratándose de los pueblos y comunidades indígenas, cumplir con las obligaciones, contribuciones y los cargos que la comunidad les señale conforme a los sistemas normativos internos, en estricto respeto a las garantías que establecen las constituciones federal y local.
 
 ###### Artículo 19.
 
@@ -781,9 +781,9 @@ Tratándose de los pueblos y comunidades indígenas, cumplir con las obligacione
 
 Son personas chiapanecas por nacimiento:
 
-Quienes hayan nacido en el territorio estatal.
+I. Quienes hayan nacido en el territorio estatal.
 
-Las hijas e hijos de padre o madre chiapanecos, aunque hayan nacido fuera de Chiapas.
+II. Las hijas e hijos de padre o madre chiapanecos, aunque hayan nacido fuera de Chiapas.
 
 #### Capítulo II · De la Ciudadanía Chiapaneca
 
@@ -799,15 +799,15 @@ La ciudadanía chiapaneca se reconoce a quienes nazcan en Chiapas, así como a l
 
 Las obligaciones de quien tenga la ciudadanía chiapaneca son:
 
-Inscribirse a los dieciocho años en el Padrón Electoral y votar en las elecciones correspondientes.
+I. Inscribirse a los dieciocho años en el Padrón Electoral y votar en las elecciones correspondientes.
 
-Desempeñar los cargos de elección popular en los cuales haya resultado electos o aquellos para los que haya sido designado
+II. Desempeñar los cargos de elección popular en los cuales haya resultado electos o aquellos para los que haya sido designado
 
-Tomar las armas para defender al Estado mexicano y sus instituciones de acuerdo a lo que establezca la legislación correspondiente.
+III. Tomar las armas para defender al Estado mexicano y sus instituciones de acuerdo a lo que establezca la legislación correspondiente.
 
-Desempeñar las funciones municipales y electorales que señalen las leyes.
+IV. Desempeñar las funciones municipales y electorales que señalen las leyes.
 
-Colaborar con las autoridades en materia de protección civil cuando existan riesgos colectivos que puedan afectar la comunidad en donde habitan.
+V. Colaborar con las autoridades en materia de protección civil cuando existan riesgos colectivos que puedan afectar la comunidad en donde habitan.
 
 ###### Artículo 22.
 
@@ -817,23 +817,23 @@ Toda persona que sea ciudadana en el Estado tienen derecho a:
 
 *REFORMADA, P.O. 14 DE MARZO DE 2025*
 
-Poder ser votada en condiciones de paridad para todos los cargos de elección popular, teniendo las calidades que establezca la ley.
+I. Poder ser votada en condiciones de paridad para todos los cargos de elección popular, teniendo las calidades que establezca la ley.
 
 El derecho de solicitar el registro de candidatos y candidatas ante la autoridad electoral, para el caso de gubernatura, diputaciones locales y miembros de Ayuntamientos, corresponde a los partidos políticos, en los términos que determine la legislación.
 
-Votar en las elecciones correspondientes e intervenir en todos los procesos de participación ciudadana, de acuerdo a la legislación de la materia. Quienes residan en el extranjero podrán votar de acuerdo a lo que especifique la ley.
+II. Votar en las elecciones correspondientes e intervenir en todos los procesos de participación ciudadana, de acuerdo a la legislación de la materia. Quienes residan en el extranjero podrán votar de acuerdo a lo que especifique la ley.
 
-A ser preferidas, cuando exista igualdad de condiciones, frente a quienes no lo sean para desempeñar cualquier cargo o comisión siempre que cumplan con los requisitos establecidos en la normatividad correspondiente.
+III. A ser preferidas, cuando exista igualdad de condiciones, frente a quienes no lo sean para desempeñar cualquier cargo o comisión siempre que cumplan con los requisitos establecidos en la normatividad correspondiente.
 
-Tomar parte en los asuntos políticos del estado mediante la formulación de peticiones y la asociación libre y pacífica.
+IV. Tomar parte en los asuntos políticos del estado mediante la formulación de peticiones y la asociación libre y pacífica.
 
-Exigir que los actos de los poderes públicos del Estado sean transparentes y públicos.
+V. Exigir que los actos de los poderes públicos del Estado sean transparentes y públicos.
 
 *REFORMADA, P.O. 14 DE MARZO DE 2025*
 
-Solicitar el registro de candidaturas independientes conforme a los requisitos, condiciones y términos que señale la ley, con excepción de las candidaturas para ser Jueza, Juez, Magistrada, Magistrado del Tribunal Superior de Justicia; y Magistrada y Magistrado del Tribunal de Disciplina Judicial.
+VI. Solicitar el registro de candidaturas independientes conforme a los requisitos, condiciones y términos que señale la ley, con excepción de las candidaturas para ser Jueza, Juez, Magistrada, Magistrado del Tribunal Superior de Justicia; y Magistrada y Magistrado del Tribunal de Disciplina Judicial.
 
-Participar en las consultas relativas al presupuesto participativo de su municipio o del Gobierno del Estado, conforme a las reglas establecidas en la ley de la materia.
+VII. Participar en las consultas relativas al presupuesto participativo de su municipio o del Gobierno del Estado, conforme a las reglas establecidas en la ley de la materia.
 
 El presupuesto participativo es un instrumento de participación ciudadana, por el cual se decide el destino de un porcentaje de los recursos públicos; para ello, el Gobierno del Estado y los Ayuntamientos Municipales destinarán en su presupuesto de egresos, una partida equivalente al menos al quince por ciento del presupuesto dedicado a inversión pública.
 
@@ -841,7 +841,7 @@ Los ayuntamientos podrán convenir entre sí cuando se trate de zonas metropolit
 
 *ADICIONADA, P.O. 22 DE ENERO DE 2025*
 
-Participar y votar en las consultas populares en los términos de la ley que para tal efecto emita el Congreso del Estado, y que tengan trascendencia estatal, regional o municipal, las cuales se constituyen como el principal mecanismo para garantizar la inclusión y participación del pueblo en la toma de decisiones y ejercicio del poder político, con el objetivo de contribuir a la gobernabilidad, el fortalecimiento de la eficacia y eficiencia del Estado y en su legitimidad frente a la ciudadanía.
+VIII. Participar y votar en las consultas populares en los términos de la ley que para tal efecto emita el Congreso del Estado, y que tengan trascendencia estatal, regional o municipal, las cuales se constituyen como el principal mecanismo para garantizar la inclusión y participación del pueblo en la toma de decisiones y ejercicio del poder político, con el objetivo de contribuir a la gobernabilidad, el fortalecimiento de la eficacia y eficiencia del Estado y en su legitimidad frente a la ciudadanía.
 
 ###### Artículo 23.
 
@@ -849,21 +849,21 @@ Participar y votar en las consultas populares en los términos de la ley que par
 
 Los derechos derivados de la ciudadanía chiapaneca pueden suspenderse:
 
-Cuando quien los ejerza sea declarado incapaz
+I. Cuando quien los ejerza sea declarado incapaz
 
-Durante la ejecución de una sentencia de condena privativa de la libertad.
+II. Durante la ejecución de una sentencia de condena privativa de la libertad.
 
-Por ser una persona prófuga de la justicia.
+III. Por ser una persona prófuga de la justicia.
 
 *REFORMADA, P.O. 30 DE SEPTIEMBRE DE 2026*
 
-Por negarse a desempeñar a una sindicatura, regiduría, presidencia municipal, diputación, gubernatura, cargo de Jueza, Juez, Magistrada o Magistrado del Tribunal Superior de Justicia; y Magistrada o Magistrado del Tribunal de Disciplina Judicial;
+IV. Por negarse a desempeñar a una sindicatura, regiduría, presidencia municipal, diputación, gubernatura, cargo de Jueza, Juez, Magistrada o Magistrado del Tribunal Superior de Justicia; y Magistrada o Magistrado del Tribunal de Disciplina Judicial;
 
-Por sentencia o resolución que imponga como sanción esta suspensión.
+V. Por sentencia o resolución que imponga como sanción esta suspensión.
 
 *ADICIONADA, P.O. 13 DE SEPTIEMBRE DE 2023*
 
-Por tener sentencia firme por la comisión intencional de delitos contra la vida y la integridad corporal; contra la libertad sexual y el normal desarrollo psicosexual; por violencia familiar, violencia familiar equiparada, delito contra la privacidad sexual o intimidad corporal; por violencia política contra las mujeres en razón de género, en cualquiera de sus modalidades y tipos.
+VI. Por tener sentencia firme por la comisión intencional de delitos contra la vida y la integridad corporal; contra la libertad sexual y el normal desarrollo psicosexual; por violencia familiar, violencia familiar equiparada, delito contra la privacidad sexual o intimidad corporal; por violencia política contra las mujeres en razón de género, en cualquiera de sus modalidades y tipos.
 
 Por ser declarada como persona deudora alimentaria morosa.
 
@@ -1083,25 +1083,25 @@ La ley determinará las formas y procedimientos para la agrupación de Diputados
 
 Los requisitos para ocupar una diputación en el Congreso del Estado:
 
-Tener la ciudadanía chiapaneca por nacimiento, en el ejercicio de sus derechos.
+I. Tener la ciudadanía chiapaneca por nacimiento, en el ejercicio de sus derechos.
 
 *REFORMADA, P.O. 26 DE JULIO DE 2023*
 
-Tener dieciocho años cumplidos el día de la elección.
+II. Tener dieciocho años cumplidos el día de la elección.
 
-No pertenecer al Estado eclesiástico o ser Ministro de algún culto.
+III. No pertenecer al Estado eclesiástico o ser Ministro de algún culto.
 
-Haber residido en el Estado, al menos, durante los cinco años previos a la elección.
+IV. Haber residido en el Estado, al menos, durante los cinco años previos a la elección.
 
-No ejercer o haber ejercido el cargo de Gobernador del Estado, aun cuando se separe definitivamente de su puesto.
+V. No ejercer o haber ejercido el cargo de Gobernador del Estado, aun cuando se separe definitivamente de su puesto.
 
 *REFORMADA, P.O. 9 DE SEPTIEMBRE DE 2026*
 
-No ejercer los cargos de Secretario de Despacho, Subsecretario de Gobierno, Presidente Municipal, Jueza, Juez, Magistrada o Magistrado del Tribunal Superior de Justicia, Magistrada o Magistrado del Tribunal de Disciplina Judicial, Integrante del Pleno del Órgano de Administración Judicial, Presidente de la Junta Local de Conciliación y Arbitraje, salvo que se hubieren separado de su encargo noventa días antes de la Jornada Electoral.
+VI. No ejercer los cargos de Secretario de Despacho, Subsecretario de Gobierno, Presidente Municipal, Jueza, Juez, Magistrada o Magistrado del Tribunal Superior de Justicia, Magistrada o Magistrado del Tribunal de Disciplina Judicial, Integrante del Pleno del Órgano de Administración Judicial, Presidente de la Junta Local de Conciliación y Arbitraje, salvo que se hubieren separado de su encargo noventa días antes de la Jornada Electoral.
 
-No ser Consejero Presidente, Consejero Electoral ni Secretario Ejecutivo del Instituto de Elecciones y Participación Ciudadana del Estado de Chiapas, o personal profesional directivo del propio Instituto, o sus equivalentes de los organismos locales o federales, a menos que se separen de sus funciones 3 años antes de la fecha de la elección;
+VII. No ser Consejero Presidente, Consejero Electoral ni Secretario Ejecutivo del Instituto de Elecciones y Participación Ciudadana del Estado de Chiapas, o personal profesional directivo del propio Instituto, o sus equivalentes de los organismos locales o federales, a menos que se separen de sus funciones 3 años antes de la fecha de la elección;
 
-No estar en servicio activo en la Fuerza Armada Permanente, ni tener mando en la policía federal, estatal o municipal cuando menos sesenta días antes de la elección.
+VIII. No estar en servicio activo en la Fuerza Armada Permanente, ni tener mando en la policía federal, estatal o municipal cuando menos sesenta días antes de la elección.
 
 ###### Artículo 41.
 
@@ -1143,21 +1143,21 @@ Las leyes y decretos se comunicarán al Ejecutivo para su promulgación.
 
 Son atribuciones del Congreso del Estado:
 
-Legislar en las materias que no estén reservadas al Congreso de la Unión, así como en aquellas en que existan facultades concurrentes de acuerdo con el pacto federal.
+I. Legislar en las materias que no estén reservadas al Congreso de la Unión, así como en aquellas en que existan facultades concurrentes de acuerdo con el pacto federal.
 
-Iniciar ante el Congreso de la Unión las leyes o decretos que sean de la competencia de éste.
+II. Iniciar ante el Congreso de la Unión las leyes o decretos que sean de la competencia de éste.
 
-Aprobar o rechazar las reformas a la Constitución Política de los Estados Unidos Mexicanos, como parte del Poder Revisor de la Constitución.
+III. Aprobar o rechazar las reformas a la Constitución Política de los Estados Unidos Mexicanos, como parte del Poder Revisor de la Constitución.
 
-Examinar y aprobar el Plan Estatal de Desarrollo, los programas sectoriales, especiales y regionales para el desarrollo que presente el Ejecutivo del Estado, así como los Planes Municipales de Desarrollo que presenten los Ayuntamientos para el periodo de su encargo. En caso de que el Congreso no se pronuncie en los plazos establecidos en la ley de la materia, se considerarán aprobados dichos Planes y Programas.
+IV. Examinar y aprobar el Plan Estatal de Desarrollo, los programas sectoriales, especiales y regionales para el desarrollo que presente el Ejecutivo del Estado, así como los Planes Municipales de Desarrollo que presenten los Ayuntamientos para el periodo de su encargo. En caso de que el Congreso no se pronuncie en los plazos establecidos en la ley de la materia, se considerarán aprobados dichos Planes y Programas.
 
 Además, examinará y emitirá opinión sobre la evaluación anual del nivel de cumplimiento de dichos Planes y Programas, conforme a la ley de la materia.
 
-Conceder al Ejecutivo por un tiempo limitado y con la aprobación de las dos terceras partes de los Diputados presentes, las facultades extraordinarias que necesite en caso de invasión, alteración o peligro públicos, o requerirlo así la administración general del Estado. El Ejecutivo deberá dar cuenta del uso que haga de las facultades conferidas, en el siguiente periodo ordinario de sesiones.
+V. Conceder al Ejecutivo por un tiempo limitado y con la aprobación de las dos terceras partes de los Diputados presentes, las facultades extraordinarias que necesite en caso de invasión, alteración o peligro públicos, o requerirlo así la administración general del Estado. El Ejecutivo deberá dar cuenta del uso que haga de las facultades conferidas, en el siguiente periodo ordinario de sesiones.
 
 *REFORMADA [N. DE E. ESTE PÁRRAFO], P.O. 27 DE JULIO DE 2022*
 
-Examinar, discutir y aprobar a más tardar el 15 de diciembre del año respectivo, la iniciativa de Ley de Ingresos y el proyecto de Presupuesto de Egresos del Estado que serán aplicables para el ejercicio fiscal siguiente. Al aprobar el Presupuesto de Egresos no podrá dejar de señalar la retribución que corresponda a un empleo establecido por la ley, y en caso de que por cualquier circunstancia se omita fijar la remuneración, se entenderá señalada la que hubiere tenido el presupuesto anterior o en la ley que estableció el empleo.
+VI. Examinar, discutir y aprobar a más tardar el 15 de diciembre del año respectivo, la iniciativa de Ley de Ingresos y el proyecto de Presupuesto de Egresos del Estado que serán aplicables para el ejercicio fiscal siguiente. Al aprobar el Presupuesto de Egresos no podrá dejar de señalar la retribución que corresponda a un empleo establecido por la ley, y en caso de que por cualquier circunstancia se omita fijar la remuneración, se entenderá señalada la que hubiere tenido el presupuesto anterior o en la ley que estableció el empleo.
 
 *ADICIONADO, P.O. 27 DE JULIO DE 2022*
 
@@ -1165,53 +1165,53 @@ Cuando el Gobernador del Estado inicie su encargo en la fecha prevista en el art
 
 El presupuesto anual de egresos deberá construirse con perspectiva de género, equidad y no discriminación.
 
-En materia de obligaciones y empréstitos:
+VII. En materia de obligaciones y empréstitos:
 
 Legislar y establecer, observando las prohibiciones y limitaciones previstas por el artículo 117, fracción VIII, de la Constitución Política de los Estados Unidos Mexicanos, las bases conforme a las cuales el Estado, los municipios y las entidades de la administración pública paraestatal y paramunicipal, podrán contratar obligaciones o empréstitos, siempre que los recursos correspondientes se destinen a inversiones públicas productivas, así como fijar en las leyes de ingresos del Estado y de los municipios los conceptos y montos respectivos.
 
 Autorizar, conforme a las bases establecidas en la legislación a que se refiere el párrafo anterior, al Estado, los Municipios y Entidades de la administración pública paraestatal y paramunicipal, para la contratación de empréstitos o créditos, para la afectación como fuente de garantía de pago, o en cualquier otra forma, de los ingresos que les correspondan o, en su caso, de los derechos al cobro derivados de los mismos, respecto al cumplimiento de todo tipo de obligaciones o empréstitos; y para las demás modalidades y actos jurídicos que, en términos de lo previsto por la misma lo requieran.
 
-Aprobar o desaprobar, cualquier otro compromiso por el que se afecte el patrimonio del Estado o de los Municipios, siempre y cuando sea de notorio beneficio a la colectividad.
+VIII. Aprobar o desaprobar, cualquier otro compromiso por el que se afecte el patrimonio del Estado o de los Municipios, siempre y cuando sea de notorio beneficio a la colectividad.
 
-Expedir la Ley de Desarrollo Constitucional de la Estructura, Funcionamiento del Congreso y Proceso Legislativo.
+IX. Expedir la Ley de Desarrollo Constitucional de la Estructura, Funcionamiento del Congreso y Proceso Legislativo.
 
-Autorizar al Ejecutivo y a los ayuntamientos, en cada caso, para que enajenen bienes propiedad del Estado o de los Municipios y hagan donaciones a instituciones de interés público o de beneficencia, en los términos y condiciones que fije el mismo Congreso en ley.
+X. Autorizar al Ejecutivo y a los ayuntamientos, en cada caso, para que enajenen bienes propiedad del Estado o de los Municipios y hagan donaciones a instituciones de interés público o de beneficencia, en los términos y condiciones que fije el mismo Congreso en ley.
 
-Autorizar premios y recompensas por servicios eminentes prestados al Estado.
+XI. Autorizar premios y recompensas por servicios eminentes prestados al Estado.
 
 *REFORMADA, P.O. 14 DE MARZO DE 2025*
 
-Con relación a la elección de Juezas, Jueces, Magistradas y Magistrados del Tribunal Superior de Justicia y Magistradas y Magistrados del Tribunal de Disciplina del Poder Judicial:
+XII. Con relación a la elección de Juezas, Jueces, Magistradas y Magistrados del Tribunal Superior de Justicia y Magistradas y Magistrados del Tribunal de Disciplina del Poder Judicial:
 
-Nombrar por el voto de las dos terceras partes de los miembros presentes, a una persona integrante del Órgano de Administración Judicial.
+a) Nombrar por el voto de las dos terceras partes de los miembros presentes, a una persona integrante del Órgano de Administración Judicial.
 
-Emitir la convocatoria para la integración del listado de candidaturas del Poder Judicial.
+b) Emitir la convocatoria para la integración del listado de candidaturas del Poder Judicial.
 
-Integrar al Comité de Evaluación del Poder Legislativo.
+c) Integrar al Comité de Evaluación del Poder Legislativo.
 
-Recibir las candidaturas de los Poderes Ejecutivo y Judicial e integrar las del Poder Legislativo; hecho lo anterior, remitirlas al Instituto de Elecciones y Participación Ciudadana.
+d) Recibir las candidaturas de los Poderes Ejecutivo y Judicial e integrar las del Poder Legislativo; hecho lo anterior, remitirlas al Instituto de Elecciones y Participación Ciudadana.
 
-Tomar Protesta a las Juezas, Jueces, Magistradas y Magistrados del Tribunal Superior de Justicia y Magistradas y Magistrados del Tribunal de Disciplina Judicial.
+e) Tomar Protesta a las Juezas, Jueces, Magistradas y Magistrados del Tribunal Superior de Justicia y Magistradas y Magistrados del Tribunal de Disciplina Judicial.
 
-Designar al Fiscal General del Estado y formular objeción a la remoción del mismo, de conformidad con el procedimiento previsto en el artículo 94, de esta Constitución.
+XIII. Designar al Fiscal General del Estado y formular objeción a la remoción del mismo, de conformidad con el procedimiento previsto en el artículo 94, de esta Constitución.
 
-Formular objeción del nombramiento o remoción de los Fiscales de Delitos Electorales y de Combate a la Corrupción, en los plazos que fije la ley.
+XIV. Formular objeción del nombramiento o remoción de los Fiscales de Delitos Electorales y de Combate a la Corrupción, en los plazos que fije la ley.
 
-Conceder licencia al Gobernador del Estado y a los Diputados para separarse de su cargo, en los términos de esta Constitución.
+XV. Conceder licencia al Gobernador del Estado y a los Diputados para separarse de su cargo, en los términos de esta Constitución.
 
 *REFORMADA, P.O. 30 DE AGOSTO DE 2018*
 
-Constituirse en Colegio Electoral para elegir soberanamente al ciudadano que deba sustituir al Gobernador, ya sea con el carácter de provisional, de interino o de sustituto, en los términos de los artículos (sic) 55, de esta Constitución.
+XVI. Constituirse en Colegio Electoral para elegir soberanamente al ciudadano que deba sustituir al Gobernador, ya sea con el carácter de provisional, de interino o de sustituto, en los términos de los artículos (sic) 55, de esta Constitución.
 
-Autorizar al Ejecutivo para que celebre arreglos sobre los límites del Estado y sancionar en su caso dichos arreglos, previamente a que sean sometidos a la aprobación del Congreso de la Unión.
+XVII. Autorizar al Ejecutivo para que celebre arreglos sobre los límites del Estado y sancionar en su caso dichos arreglos, previamente a que sean sometidos a la aprobación del Congreso de la Unión.
 
-Fijar los ingresos que deban integrar la hacienda de los Municipios, procurando que sean suficientes para cubrir sus necesidades; examinar y en su caso señalar las bases normativas conforme a las cuales elaborarán y aprobarán sus presupuestos de egresos y glosar mensualmente las cuentas que le presenten los municipios.
+XVIII. Fijar los ingresos que deban integrar la hacienda de los Municipios, procurando que sean suficientes para cubrir sus necesidades; examinar y en su caso señalar las bases normativas conforme a las cuales elaborarán y aprobarán sus presupuestos de egresos y glosar mensualmente las cuentas que le presenten los municipios.
 
-Crear o suprimir Municipios, una vez que se hayan satisfecho los requisitos que la Ley respectiva establezca.
+XIX. Crear o suprimir Municipios, una vez que se hayan satisfecho los requisitos que la Ley respectiva establezca.
 
 *REFORMADA, P.O. 19 DE ABRIL DE 2017*
 
-Revisar la cuenta pública del año anterior presentada por el Estado y los municipios, con el objeto de evaluar los resultados de la gestión financiera, comprobar si se han ajustado a los criterios señalados por el Presupuesto y verificar el cumplimiento de los objetivos contenidos en los programas.
+XX. Revisar la cuenta pública del año anterior presentada por el Estado y los municipios, con el objeto de evaluar los resultados de la gestión financiera, comprobar si se han ajustado a los criterios señalados por el Presupuesto y verificar el cumplimiento de los objetivos contenidos en los programas.
 
 *REFORMADO, P.O. 27 DE NOVIEMBRE DE 2024*
 
@@ -1225,45 +1225,45 @@ La cuenta pública del ejercicio fiscal correspondiente deberá ser presentada a
 
 El Congreso del Estado concluirá la revisión de la Cuenta Pública a que hace referencia el párrafo cuarto de esta fracción, a más tardar el 31 de octubre del año siguiente al de su presentación, con base en el análisis de su contenido y en las conclusiones técnicas del Informe General Ejecutivo del resultado de la Fiscalización Superior, a que se refiere el artículo 50 de esta Constitución, sin menoscabo de que el trámite de las observaciones, recomendaciones y acciones promovidas por la Auditoría Superior del Estado, seguirán su curso en términos de lo dispuesto en dicho artículo.
 
-Emitir la convocatoria para elecciones extraordinarias en los términos que señalen las leyes.
+XXI. Emitir la convocatoria para elecciones extraordinarias en los términos que señalen las leyes.
 
-Pedir la protección de los poderes de la Unión en caso de trastorno o sublevación interior, si no lo hubiere hecho antes el Ejecutivo del Estado.
+XXII. Pedir la protección de los poderes de la Unión en caso de trastorno o sublevación interior, si no lo hubiere hecho antes el Ejecutivo del Estado.
 
-Celebrar Sesiones del Pleno del Congreso del Estado o de la Comisión Permanente en su caso, fuera de su recinto Oficial previo acuerdo de la Junta de Coordinación Política.
+XXIII. Celebrar Sesiones del Pleno del Congreso del Estado o de la Comisión Permanente en su caso, fuera de su recinto Oficial previo acuerdo de la Junta de Coordinación Política.
 
-Recibir del Órgano de Fiscalización Superior del Congreso del Estado, los informes a que se refiere la fracción II, del artículo 50, de esta Constitución.
+XXIV. Recibir del Órgano de Fiscalización Superior del Congreso del Estado, los informes a que se refiere la fracción II, del artículo 50, de esta Constitución.
 
 *REFORMADA, P.O. 14 DE MARZO DE 2025*
 
-Dirimir los conflictos que se susciten entre el Poder Ejecutivo y el Poder Judicial del Estado, salvo que se trate de controversias sobre la constitucionalidad de sus actos, las que están reservadas a la Suprema Corte de Justicia de la Nación.
+XXV. Dirimir los conflictos que se susciten entre el Poder Ejecutivo y el Poder Judicial del Estado, salvo que se trate de controversias sobre la constitucionalidad de sus actos, las que están reservadas a la Suprema Corte de Justicia de la Nación.
 
-Recibir del Gobernador la protesta a que se refiere el artículo 54, de esta Constitución, así como la correspondiente de los Diputados y Magistrados.
+XXVI. Recibir del Gobernador la protesta a que se refiere el artículo 54, de esta Constitución, así como la correspondiente de los Diputados y Magistrados.
 
-Suspender hasta por tres meses, previa garantía de audiencia, a los miembros de los Ayuntamientos por sí o a petición del Ejecutivo cuando ello sea indispensable para la práctica de alguna averiguación, y en su caso, separarlos del cargo previa formación de causa, en los supuestos establecidos por el capítulo III de esta Constitución.
+XXVII. Suspender hasta por tres meses, previa garantía de audiencia, a los miembros de los Ayuntamientos por sí o a petición del Ejecutivo cuando ello sea indispensable para la práctica de alguna averiguación, y en su caso, separarlos del cargo previa formación de causa, en los supuestos establecidos por el capítulo III de esta Constitución.
 
-Conocer, como jurado de acusación, de los procedimientos que por responsabilidad política se inicien contra los servidores públicos a que se refiere esta Constitución.
+XXVIII. Conocer, como jurado de acusación, de los procedimientos que por responsabilidad política se inicien contra los servidores públicos a que se refiere esta Constitución.
 
-Erigirse en jurado para declarar si ha o no lugar para proceder contra alguno de los servidores públicos que gocen de inmunidad procesal constitucional, cuando sean acusados por delitos del orden común.
+XXIX. Erigirse en jurado para declarar si ha o no lugar para proceder contra alguno de los servidores públicos que gocen de inmunidad procesal constitucional, cuando sean acusados por delitos del orden común.
 
-Sancionar las licencias mayores de quince días que soliciten los integrantes de los Ayuntamientos.
+XXX. Sancionar las licencias mayores de quince días que soliciten los integrantes de los Ayuntamientos.
 
-Autorizar al Titular del Poder Ejecutivo, así como a los Municipios del Estado, la celebración de contratos de prestación de servicios y cualesquiera otros actos jurídicos a largo plazo, que tengan por objeto crear infraestructura o realizar inversiones públicas productivas con la participación del sector privado. Asimismo, aprobar en el presupuesto de egresos correspondiente, las partidas necesarias para cumplir con las obligaciones contraídas con motivo de dichos contratos, durante la vigencia de los mismos.
+XXXI. Autorizar al Titular del Poder Ejecutivo, así como a los Municipios del Estado, la celebración de contratos de prestación de servicios y cualesquiera otros actos jurídicos a largo plazo, que tengan por objeto crear infraestructura o realizar inversiones públicas productivas con la participación del sector privado. Asimismo, aprobar en el presupuesto de egresos correspondiente, las partidas necesarias para cumplir con las obligaciones contraídas con motivo de dichos contratos, durante la vigencia de los mismos.
 
-Aprobar la creación de Delegaciones Municipales en Centros Urbanos a solicitud del H. Ayuntamiento respectivo conforme a la Legislación aplicable.
+XXXII. Aprobar la creación de Delegaciones Municipales en Centros Urbanos a solicitud del H. Ayuntamiento respectivo conforme a la Legislación aplicable.
 
-Citar a comparecer a los funcionarios del Gobierno del Estado y los Municipios a solicitud de la Comisión Estatal de los Derechos Humanos para exponer las razones de no aceptación o incumplimiento de recomendaciones en materia de Derechos Humanos.
+XXXIII. Citar a comparecer a los funcionarios del Gobierno del Estado y los Municipios a solicitud de la Comisión Estatal de los Derechos Humanos para exponer las razones de no aceptación o incumplimiento de recomendaciones en materia de Derechos Humanos.
 
-Convocar a la celebración de los referendos en los términos de esta Constitución y de la ley en la materia.
+XXXIV. Convocar a la celebración de los referendos en los términos de esta Constitución y de la ley en la materia.
 
-Nombrar al Contralor General del Instituto de Elecciones y Participación Ciudadana y del Tribunal Electoral del Estado de Chiapas.
+XXXV. Nombrar al Contralor General del Instituto de Elecciones y Participación Ciudadana y del Tribunal Electoral del Estado de Chiapas.
 
-Ratificar los nombramientos que el Gobernador haga de los funcionarios que integren el gobierno de coalición, con excepción del gabinete de seguridad pública.
+XXXVI. Ratificar los nombramientos que el Gobernador haga de los funcionarios que integren el gobierno de coalición, con excepción del gabinete de seguridad pública.
 
-Aprobar, por mayoría de sus miembros presentes, el convenio y el programa que regularán al gobierno de coalición.
+XXXVII. Aprobar, por mayoría de sus miembros presentes, el convenio y el programa que regularán al gobierno de coalición.
 
 *ADICIONADA, P.O. 2 DE MARZO DE 2018*
 
-Nombrar al Titular del Centro de Conciliación Laboral de la terna que someta a su consideración el C. Gobernador del Estado.
+XXXVIII. Nombrar al Titular del Centro de Conciliación Laboral de la terna que someta a su consideración el C. Gobernador del Estado.
 
 Estas facultades serán ejercidas por el pleno del congreso en los términos de la ley.
 
@@ -1289,35 +1289,35 @@ El día de la clausura del periodo ordinario de sesiones del Congreso del Estado
 
 La Comisión Permanente, además de las atribuciones que expresamente le confiere esta Constitución, tendrá las siguientes:
 
-Convocar al Congreso del Estado a sesiones extraordinarias.
+I. Convocar al Congreso del Estado a sesiones extraordinarias.
 
-Dictaminar los asuntos que se le presenten en tiempo de sus funciones y los que queden pendientes al clausurarse el periodo ordinario.
+II. Dictaminar los asuntos que se le presenten en tiempo de sus funciones y los que queden pendientes al clausurarse el periodo ordinario.
 
-Resolver todos los asuntos concernientes a las elecciones de servidores públicos municipales.
+III. Resolver todos los asuntos concernientes a las elecciones de servidores públicos municipales.
 
-Conocer de los asuntos relacionados con la hacienda de los Municipios y revisar y aprobar sus cuentas.
+IV. Conocer de los asuntos relacionados con la hacienda de los Municipios y revisar y aprobar sus cuentas.
 
-Resolver todo lo relativo a las licencias y renuncias que presenten ante el Congreso del Estado los munícipes para separarse del ejercicio de sus funciones.
+V. Resolver todo lo relativo a las licencias y renuncias que presenten ante el Congreso del Estado los munícipes para separarse del ejercicio de sus funciones.
 
-Aprobar o desaprobar todo lo relacionado a la afectación del patrimonio del Estado o de los Municipios.
+VI. Aprobar o desaprobar todo lo relacionado a la afectación del patrimonio del Estado o de los Municipios.
 
-Autorizar a los Ayuntamientos Municipales, para la celebración de contratos de Prestación de Servicios Públicos y cualquier otro acto jurídico a largo plazo, pudiéndolos otorgar en concesión y/o licencia dichos servicios, con la participación del sector privado.
+VII. Autorizar a los Ayuntamientos Municipales, para la celebración de contratos de Prestación de Servicios Públicos y cualquier otro acto jurídico a largo plazo, pudiéndolos otorgar en concesión y/o licencia dichos servicios, con la participación del sector privado.
 
-Conocer y resolver sobre las solicitudes de licencia que les sean presentados por los legisladores.
+VIII. Conocer y resolver sobre las solicitudes de licencia que les sean presentados por los legisladores.
 
 *REFORMADA, P.O. 14 DE MARZO DE 2025*
 
-Ejercer las atribuciones a que se refiere la fracción XII del artículo 45 de esta Constitución, en relación a la elección de Juezas, Jueces, Magistradas y Magistrados del Tribunal Superior de Justicia y Magistradas y Magistrados del Tribunal de Disciplina del Poder Judicial.
+IX. Ejercer las atribuciones a que se refiere la fracción XII del artículo 45 de esta Constitución, en relación a la elección de Juezas, Jueces, Magistradas y Magistrados del Tribunal Superior de Justicia y Magistradas y Magistrados del Tribunal de Disciplina del Poder Judicial.
 
-Nombrar Gobernador interino o provisional en los supuestos a que se refiere esta Constitución y recibir su protesta.
+X. Nombrar Gobernador interino o provisional en los supuestos a que se refiere esta Constitución y recibir su protesta.
 
-Conceder licencia por más de treinta días al Titular del Ejecutivo del Estado.
+XI. Conceder licencia por más de treinta días al Titular del Ejecutivo del Estado.
 
-Recibir, en su caso, la protesta de Gobernador interino o provisional.
+XII. Recibir, en su caso, la protesta de Gobernador interino o provisional.
 
-Revisar y aprobar los avances financieros de la Cuenta Pública que envíe el Ejecutivo del Estado; y las demás que le asigne la presente Constitución.
+XIII. Revisar y aprobar los avances financieros de la Cuenta Pública que envíe el Ejecutivo del Estado; y las demás que le asigne la presente Constitución.
 
-Recibir el informe anual que rinda quien presida la Comisión Estatal de los Derechos Humanos.
+XIV. Recibir el informe anual que rinda quien presida la Comisión Estatal de los Derechos Humanos.
 
 Los Asuntos cuya resolución corresponda al Pleno del Congreso del Estado que durante el receso se presenten a la Comisión Permanente, se turnarán a la Comisión que corresponda.
 
@@ -1329,21 +1329,21 @@ Los Asuntos cuya resolución corresponda al Pleno del Congreso del Estado que du
 
 El derecho de iniciar leyes o decretos compete:
 
-Al Titular del Poder Ejecutivo del Estado.
+I. Al Titular del Poder Ejecutivo del Estado.
 
-A los Diputados del Congreso del Estado.
+II. A los Diputados del Congreso del Estado.
 
-Al Titular del poder Judicial del Estado, en lo relativo a su orden jurídico interno; así como de aquellas materias que en razón de su actividad jurisdiccional tengan conocimiento.
+III. Al Titular del poder Judicial del Estado, en lo relativo a su orden jurídico interno; así como de aquellas materias que en razón de su actividad jurisdiccional tengan conocimiento.
 
 *REFORMADA, P.O. 14 DE MARZO DE 2025*
 
-Al Titular del Tribunal de Justicia Administrativa del Estado de Chiapas, en lo relativo a su orden jurídico interno; así como de aquellas materias que en razón de su actividad jurisdiccional tenga conocimiento.
+IV. Al Titular del Tribunal de Justicia Administrativa del Estado de Chiapas, en lo relativo a su orden jurídico interno; así como de aquellas materias que en razón de su actividad jurisdiccional tenga conocimiento.
 
-A quien presida la Comisión Estatal de los Derechos Humanos, en materia de su ramo.
+V. A quien presida la Comisión Estatal de los Derechos Humanos, en materia de su ramo.
 
-A los Ayuntamientos, en asuntos municipales.
+VI. A los Ayuntamientos, en asuntos municipales.
 
-A los ciudadanos del Estado, en los términos que disponga la Ley, la cual establecerá los requisitos, alcances, términos y procedimientos para su ejercicio.
+VII. A los ciudadanos del Estado, en los términos que disponga la Ley, la cual establecerá los requisitos, alcances, términos y procedimientos para su ejercicio.
 
 ###### Artículo 49.
 
@@ -1387,7 +1387,7 @@ La Auditoria Superior del Estado, tendrá a su cargo:
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2016*
 
-Fiscalizar en forma posterior los ingresos y egresos; el manejo, la custodia y la aplicación de fondos, recursos locales y deuda pública, así como realizar auditorías sobre el desempeño en el cumplimiento de los objetivos contenidos en los programas estatales y municipales, a través de los informes que se rendirán en los términos que disponga la Ley.
+I. Fiscalizar en forma posterior los ingresos y egresos; el manejo, la custodia y la aplicación de fondos, recursos locales y deuda pública, así como realizar auditorías sobre el desempeño en el cumplimiento de los objetivos contenidos en los programas estatales y municipales, a través de los informes que se rendirán en los términos que disponga la Ley.
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
 
@@ -1407,7 +1407,7 @@ Sin perjuicio de lo previsto en el párrafo anterior, en las situaciones que det
 
 *REFORMADA, P.O. 27 DE NOVIEMBRE DE 2024*
 
-Entregar al Congreso del Estado, el último día hábil de los meses de junio y octubre, así como el 20 de febrero del año siguiente al de la presentación de la Cuenta Pública, los informes individuales de auditoría que concluya durante el periodo respectivo. Asimismo, en esta última fecha, entregar el Informe General Ejecutivo del Resultado de la Fiscalización Superior de las Cuentas Públicas, los cuales se someterá a la consideración del Pleno del Congreso. El Informe General Ejecutivo y los informes individuales serán de carácter público y tendrán el contenido que determine la ley; estos últimos incluirán como mínimo el dictamen de su revisión, un apartado específico con las observaciones de la Auditoria Superior del Estado, así como las justificaciones y aclaraciones que, en su caso, las entidades fiscalizadas hayan presentado sobre las mismas.
+II. Entregar al Congreso del Estado, el último día hábil de los meses de junio y octubre, así como el 20 de febrero del año siguiente al de la presentación de la Cuenta Pública, los informes individuales de auditoría que concluya durante el periodo respectivo. Asimismo, en esta última fecha, entregar el Informe General Ejecutivo del Resultado de la Fiscalización Superior de las Cuentas Públicas, los cuales se someterá a la consideración del Pleno del Congreso. El Informe General Ejecutivo y los informes individuales serán de carácter público y tendrán el contenido que determine la ley; estos últimos incluirán como mínimo el dictamen de su revisión, un apartado específico con las observaciones de la Auditoria Superior del Estado, así como las justificaciones y aclaraciones que, en su caso, las entidades fiscalizadas hayan presentado sobre las mismas.
 
 Para tal efecto, de manera previa a la presentación del Informe General Ejecutivo y de los informes individuales de auditoría, se darán a conocer a las entidades fiscalizadas la parte que les corresponda de los resultados de su revisión, a efecto de que éstas presenten las justificaciones y aclaraciones que correspondan, las cuales deberán ser valoradas por la Auditoria Superior del Estado para la elaboración de los informes individuales de auditoría.
 
@@ -1427,11 +1427,11 @@ La Auditoria Superior del Estado deberá guardar reserva de sus actuaciones y ob
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
 
-Investigar los actos u omisiones que impliquen alguna irregularidad o conducta ilícita en el ingreso, egreso, manejo, custodia y aplicación de fondos y recursos estatales y municipales, y efectuar visitas domiciliarias, únicamente para exigir la exhibición de libros, papeles o archivos indispensables para la realización de sus investigaciones, sujetándose a las leyes y a las formalidades establecidas para los cateos, y
+III. Investigar los actos u omisiones que impliquen alguna irregularidad o conducta ilícita en el ingreso, egreso, manejo, custodia y aplicación de fondos y recursos estatales y municipales, y efectuar visitas domiciliarias, únicamente para exigir la exhibición de libros, papeles o archivos indispensables para la realización de sus investigaciones, sujetándose a las leyes y a las formalidades establecidas para los cateos, y
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 14 DE MARZO DE 2025*
 
-Derivado de sus investigaciones, promover las responsabilidades que sean procedentes ante el Tribunal de Justicia Administrativa del Estado de Chiapas y la Fiscalía de Combate a la Corrupción, para la imposición de las sanciones que correspondan a los servidores públicos estatales y municipales y a los particulares.
+IV. Derivado de sus investigaciones, promover las responsabilidades que sean procedentes ante el Tribunal de Justicia Administrativa del Estado de Chiapas y la Fiscalía de Combate a la Corrupción, para la imposición de las sanciones que correspondan a los servidores públicos estatales y municipales y a los particulares.
 
 *REFORMADO, P.O. 27 DE NOVIEMBRE DE 2024*
 
@@ -1473,27 +1473,27 @@ Su elección será directa y en los términos que disponga la ley de la materia.
 
 Requisitos para ser Titular del Poder Ejecutivo:
 
-Ser chiapaneco por nacimiento.
+I. Ser chiapaneco por nacimiento.
 
-Ser ciudadano chiapaneco, en pleno goce de sus derechos y con residencia efectiva no menor a ocho años.
+II. Ser ciudadano chiapaneco, en pleno goce de sus derechos y con residencia efectiva no menor a ocho años.
 
-Tener 30 años cumplidos al día de la elección.
+III. Tener 30 años cumplidos al día de la elección.
 
-No pertenecer al estado eclesiástico ni ser ministro de algún culto religioso o haberse separado ocho años antes de la fecha de la elección o, en su caso, designación.
-
-*REFORMADA, P.O. 9 DE OCTUBRE DE 2019*
-
-No tener empleo, cargo o comisión en el gobierno federal, estatal o municipal, o renunciar o estar separado de cualquiera de ellos cuando menos ciento veinte días antes del día de la elección. En los casos de los cargos de elección popular, obtener la licencia respectiva en el plazo antes señalado.
+IV. No pertenecer al estado eclesiástico ni ser ministro de algún culto religioso o haberse separado ocho años antes de la fecha de la elección o, en su caso, designación.
 
 *REFORMADA, P.O. 9 DE OCTUBRE DE 2019*
 
-No haber ocupado anteriormente el cargo de Gobernador o Gobernadora por elección popular.
+V. No tener empleo, cargo o comisión en el gobierno federal, estatal o municipal, o renunciar o estar separado de cualquiera de ellos cuando menos ciento veinte días antes del día de la elección. En los casos de los cargos de elección popular, obtener la licencia respectiva en el plazo antes señalado.
 
-No haber ocupado en el periodo inmediato anterior la Titularidad del Ejecutivo de manera provisional, interina o sustituta.
+*REFORMADA, P.O. 9 DE OCTUBRE DE 2019*
 
-No haber sido condenado por delito que amerite pena privativa de la libertad mayor a un año.
+VI. No haber ocupado anteriormente el cargo de Gobernador o Gobernadora por elección popular.
 
-No ser cónyuge o concubino, hermana o hermano, madre, padre, hija, hijo, o tener parentesco consanguíneo hasta el cuarto grado, así como tampoco tener parentesco por afinidad hasta el segundo grado, con el Gobernador en funciones.
+VII. No haber ocupado en el periodo inmediato anterior la Titularidad del Ejecutivo de manera provisional, interina o sustituta.
+
+VIII. No haber sido condenado por delito que amerite pena privativa de la libertad mayor a un año.
+
+IX. No ser cónyuge o concubino, hermana o hermano, madre, padre, hija, hijo, o tener parentesco consanguíneo hasta el cuarto grado, así como tampoco tener parentesco por afinidad hasta el segundo grado, con el Gobernador en funciones.
 
 ###### Artículo 53.
 
@@ -1515,11 +1515,11 @@ Al tomar posesión del cargo, rendirá protesta ante el pleno del Congreso del E
 
 En caso de falta absoluta del Gobernador del Estado, se procederá de la siguiente manera:
 
-Cuando la falta ocurra en los primeros dos años del periodo inmediatamente después de la elección, si el Congreso del Estado estuviere en funciones, inmediatamente se constituirá en Colegio Electoral y, con la concurrencia de cuando menos las dos terceras partes del número total de sus miembros, nombrará en escrutinio secreto y por mayoría calificada de las dos terceras partes de los miembros presentes, un Gobernador Interino; el mismo Congreso expedirá la convocatoria para elecciones en un plazo no mayor de diez días naturales, contados a partir del siguiente al del nombramiento de Gobernador Interino.
+I. Cuando la falta ocurra en los primeros dos años del periodo inmediatamente después de la elección, si el Congreso del Estado estuviere en funciones, inmediatamente se constituirá en Colegio Electoral y, con la concurrencia de cuando menos las dos terceras partes del número total de sus miembros, nombrará en escrutinio secreto y por mayoría calificada de las dos terceras partes de los miembros presentes, un Gobernador Interino; el mismo Congreso expedirá la convocatoria para elecciones en un plazo no mayor de diez días naturales, contados a partir del siguiente al del nombramiento de Gobernador Interino.
 
 Si el Congreso del Estado estuviere en receso, la Comisión Permanente nombrará a la brevedad, por mayoría simple, un Gobernador provisional y convocará en un plazo de diez días naturales a Sesión Extraordinaria a fin de que el Congreso del Estado designe al Gobernador interino y expida la convocatoria para elección de Gobernador.
 
-Cuando la falta absoluta del Gobernador ocurra en los últimos cuatro años del periodo, si el Congreso del Estado se encontrare en sesiones, se elegirá con la concurrencia de cuando menos las dos terceras partes del número total de sus miembros y por mayoría calificada de dos terceras partes de los presentes, en escrutinio secreto, al Gobernador Sustituto, quien deberá concluir el periodo.
+II. Cuando la falta absoluta del Gobernador ocurra en los últimos cuatro años del periodo, si el Congreso del Estado se encontrare en sesiones, se elegirá con la concurrencia de cuando menos las dos terceras partes del número total de sus miembros y por mayoría calificada de dos terceras partes de los presentes, en escrutinio secreto, al Gobernador Sustituto, quien deberá concluir el periodo.
 
 *REFORMADO [N. DE E. PERTENECE A LA FRACCIÓN II], P.O. 30 DE AGOSTO DE 2018*
 
@@ -1531,13 +1531,13 @@ Si el Congreso no estuviere reunido, la Comisión Permanente nombrará por mayor
 
 Se considerará, que existe falta absoluta del Gobernador en los siguientes casos:
 
-Por muerte, o incapacidad total y permanente.
+I. Por muerte, o incapacidad total y permanente.
 
-Por ser sentenciado por cargos de responsabilidad política o por delitos del orden común calificados por el Congreso del Estado, erigido en Gran Jurado.
+II. Por ser sentenciado por cargos de responsabilidad política o por delitos del orden común calificados por el Congreso del Estado, erigido en Gran Jurado.
 
 *REFORMADA, P.O. 30 DE AGOSTO DE 2018*
 
-Por renuncia expresa o por causa grave que será calificada por el Congreso del Estado.
+III. Por renuncia expresa o por causa grave que será calificada por el Congreso del Estado.
 
 ###### Artículo 57.
 
@@ -1567,47 +1567,47 @@ Si la falta temporal se convirtiera en absoluta, se procederá en los términos 
 
 Son facultades y obligaciones del Gobernador, las siguientes:
 
-Promulgar y ejecutar las leyes y decretos que expida el Congreso del Estado, para proveer en la esfera administrativa a su fiel observancia, así como ejecutar los actos administrativos que al Ejecutivo del Estado encomienden las leyes federales.
+I. Promulgar y ejecutar las leyes y decretos que expida el Congreso del Estado, para proveer en la esfera administrativa a su fiel observancia, así como ejecutar los actos administrativos que al Ejecutivo del Estado encomienden las leyes federales.
 
-Mantener relaciones políticas y resolver con el Gobierno Federal y con los órganos de gobierno de las demás Entidades de la Federación, los asuntos de su competencia.
+II. Mantener relaciones políticas y resolver con el Gobierno Federal y con los órganos de gobierno de las demás Entidades de la Federación, los asuntos de su competencia.
 
-Solicitar la protección de los Poderes de la Unión en caso de sublevación o trastorno interior.
+III. Solicitar la protección de los Poderes de la Unión en caso de sublevación o trastorno interior.
 
-Cuidar que los fondos públicos en todo caso estén bien asegurados y de que su recaudación y distribución se hagan con apego a la ley.
+IV. Cuidar que los fondos públicos en todo caso estén bien asegurados y de que su recaudación y distribución se hagan con apego a la ley.
 
-Otorgar a los particulares, mediante concesión, la explotación de bienes propiedad del Estado, o la prestación de servicios públicos cuando así proceda con arreglo a la ley aplicable, el Titular del Poder Ejecutivo puede delegar la presente facultad en la dependencia o entidad de la Administración Pública Estatal, que determine la ley.
+V. Otorgar a los particulares, mediante concesión, la explotación de bienes propiedad del Estado, o la prestación de servicios públicos cuando así proceda con arreglo a la ley aplicable, el Titular del Poder Ejecutivo puede delegar la presente facultad en la dependencia o entidad de la Administración Pública Estatal, que determine la ley.
 
-Elevar y garantizar la cobertura y calidad de la educación pública en todos sus niveles y la enseñanza bilingüe en las zonas predominantemente indígenas.
+VI. Elevar y garantizar la cobertura y calidad de la educación pública en todos sus niveles y la enseñanza bilingüe en las zonas predominantemente indígenas.
 
 Promover la educación en desarrollo y programación de tecnologías informáticas.
 
-Fomentar el desarrollo y mejoramiento social del pueblo chiapaneco, para este fin, el titular del ejecutivo proveerá, ejecutará y acordará la realización de toda clase de mejoras en beneficio o interés de la colectividad.
+VII. Fomentar el desarrollo y mejoramiento social del pueblo chiapaneco, para este fin, el titular del ejecutivo proveerá, ejecutará y acordará la realización de toda clase de mejoras en beneficio o interés de la colectividad.
 
-Las obras públicas serán realizadas por el Poder Ejecutivo por sí o por adjudicación en concurso, mediante convocatoria, en los términos de la Ley respectiva. Así mismo, podrá decretar la requisa y pago de materiales para la ejecución de éstas.
+VIII. Las obras públicas serán realizadas por el Poder Ejecutivo por sí o por adjudicación en concurso, mediante convocatoria, en los términos de la Ley respectiva. Así mismo, podrá decretar la requisa y pago de materiales para la ejecución de éstas.
 
-Velar por la protección ciudadana, la seguridad pública, la conservación del orden, la tranquilidad y la seguridad de los habitantes del Estado.
+IX. Velar por la protección ciudadana, la seguridad pública, la conservación del orden, la tranquilidad y la seguridad de los habitantes del Estado.
 
-Ejercer el mando de la fuerza pública Estatal y la de los Municipios donde residiere habitual o transitoriamente.
+X. Ejercer el mando de la fuerza pública Estatal y la de los Municipios donde residiere habitual o transitoriamente.
 
-Iniciar leyes de amnistía o libertad con sentencia suspendida y conceder amnistía por delitos cuyo conocimiento corresponda a los Tribunales Locales.
+XI. Iniciar leyes de amnistía o libertad con sentencia suspendida y conceder amnistía por delitos cuyo conocimiento corresponda a los Tribunales Locales.
 
-Declarar los casos en que proceda la expropiación de bienes y derechos de particulares por causa de utilidad pública, en la forma que establezcan las leyes.
+XII. Declarar los casos en que proceda la expropiación de bienes y derechos de particulares por causa de utilidad pública, en la forma que establezcan las leyes.
 
-Autorizar, expedir y cancelar patentes para el desempeño de la función notarial en los términos de la legislación respectiva.
+XIII. Autorizar, expedir y cancelar patentes para el desempeño de la función notarial en los términos de la legislación respectiva.
 
-Decretar, de acuerdo con la legislación respectiva, las medidas necesarias para ordenar los asentamientos humanos y establecer provisiones, usos, reservas y destinos de tierras, aguas y bosques, a efecto de ejecutar obras públicas, planear y regular la fundación, conservación, mejoramiento y crecimiento de los centros de población.
+XIV. Decretar, de acuerdo con la legislación respectiva, las medidas necesarias para ordenar los asentamientos humanos y establecer provisiones, usos, reservas y destinos de tierras, aguas y bosques, a efecto de ejecutar obras públicas, planear y regular la fundación, conservación, mejoramiento y crecimiento de los centros de población.
 
-Expedir Títulos profesionales conforme a la ley.
+XV. Expedir Títulos profesionales conforme a la ley.
 
-Iniciar ante el Congreso del Estado, las leyes y decretos que juzgue convenientes.
+XVI. Iniciar ante el Congreso del Estado, las leyes y decretos que juzgue convenientes.
 
-Solicitar a la Comisión Permanente que convoque al Congreso del Estado a Sesiones Extraordinarias.
+XVII. Solicitar a la Comisión Permanente que convoque al Congreso del Estado a Sesiones Extraordinarias.
 
 *REFORMADA, P.O. 23 DE OCTUBRE DE 2019*
 
-Presentar al Congreso del Estado, en términos del artículo 46 de esta Constitución, un informe debidamente documentado del estado que guarden los diversos ramos de la Administración Pública Estatal.
+XVIII. Presentar al Congreso del Estado, en términos del artículo 46 de esta Constitución, un informe debidamente documentado del estado que guarden los diversos ramos de la Administración Pública Estatal.
 
-Presentar al Congreso del Estado y, en sus recesos, a la Comisión Permanente, la cuenta pública correspondiente al año anterior, a más tardar el día 30 de abril de cada año.
+XIX. Presentar al Congreso del Estado y, en sus recesos, a la Comisión Permanente, la cuenta pública correspondiente al año anterior, a más tardar el día 30 de abril de cada año.
 
 *REFORMADO, P.O. 10 DE ABRIL DE 2024*
 
@@ -1615,57 +1615,57 @@ El ejercicio en el que proceda la renovación sexenal del Poder Ejecutivo, la cu
 
 *REFORMADA [N. DE E. ESTE PÁRRAFO], P.O. 27 DE JULIO DE 2022*
 
-Presentar anualmente al H. Congreso del Estado, a más tardar el 30 de noviembre, para su examen, discusión y aprobación, la iniciativa de Ley de Ingresos y proyecto de Presupuesto de Egresos del Estado que deberán regir en el año fiscal inmediato siguiente.
+XX. Presentar anualmente al H. Congreso del Estado, a más tardar el 30 de noviembre, para su examen, discusión y aprobación, la iniciativa de Ley de Ingresos y proyecto de Presupuesto de Egresos del Estado que deberán regir en el año fiscal inmediato siguiente.
 
 *ADICIONADO, P.O. 27 DE JULIO DE 2022*
 
 Cuando inicie una administración gubernamental estatal en la fecha prevista en el artículo 53 de esta Constitución, el Gobernador del Estado, por única ocasión, hará llegar al H. Congreso del Estado la iniciativa de la Ley de Ingresos y el proyecto de Presupuesto de Egresos del Estado a más tardar el 15 de diciembre del año en el que inicie el período constitucional para el cual fue electo.
 
-Facilitar al Poder Judicial los auxilios que necesite para el ejercicio expedito de sus funciones.
+XXI. Facilitar al Poder Judicial los auxilios que necesite para el ejercicio expedito de sus funciones.
 
 *REFORMADA, P.O. 14 DE MARZO DE 2025*
 
-Designar a una persona integrante del Órgano de Administración Judicial.
+XXII. Designar a una persona integrante del Órgano de Administración Judicial.
 
-Nombrar y remover libremente a los servidores públicos de la Administración Pública del Estado siempre y cuando no se haya optado por establecer un gobierno de coalición.
+XXIII. Nombrar y remover libremente a los servidores públicos de la Administración Pública del Estado siempre y cuando no se haya optado por establecer un gobierno de coalición.
 
-Nombrar con la ratificación del Congreso del Estado, o en su caso, de la Comisión Permanente al Titular del Órgano Interno de Control del Poder Ejecutivo, y removerlo libremente.
+XXIV. Nombrar con la ratificación del Congreso del Estado, o en su caso, de la Comisión Permanente al Titular del Órgano Interno de Control del Poder Ejecutivo, y removerlo libremente.
 
-Intervenir en la designación del Fiscal General del Estado y removerlo, en términos de lo dispuesto en el artículo 94, de esta Constitución.
+XXV. Intervenir en la designación del Fiscal General del Estado y removerlo, en términos de lo dispuesto en el artículo 94, de esta Constitución.
 
-Acordar que comparezcan, los titulares de las Dependencias a las sesiones del Congreso del Estado, para que den a éste los informes que pida o para apoyar en los debates las iniciativas que presentare o las observaciones que haga el Ejecutivo a los Proyectos de ley o decretos.
+XXVI. Acordar que comparezcan, los titulares de las Dependencias a las sesiones del Congreso del Estado, para que den a éste los informes que pida o para apoyar en los debates las iniciativas que presentare o las observaciones que haga el Ejecutivo a los Proyectos de ley o decretos.
 
-Pedir la destitución por mala conducta, violación a los derechos humanos o comisión de algún ilícito, a los servidores públicos judiciales a que se refiere el párrafo segundo del artículo 111, de esta Constitución.
+XXVII. Pedir la destitución por mala conducta, violación a los derechos humanos o comisión de algún ilícito, a los servidores públicos judiciales a que se refiere el párrafo segundo del artículo 111, de esta Constitución.
 
-Crear Patronatos en los cuales participe la ciudadanía como coadyuvante de la Administración Pública en actividad de interés social y dotarles de los recursos necesarios para el mejor logro de sus fines, así como vigilar la correcta aplicación de dichos recursos por medio de supervisiones o auditorías.
+XXVIII. Crear Patronatos en los cuales participe la ciudadanía como coadyuvante de la Administración Pública en actividad de interés social y dotarles de los recursos necesarios para el mejor logro de sus fines, así como vigilar la correcta aplicación de dichos recursos por medio de supervisiones o auditorías.
 
-Otorgar concesiones de transporte público de conformidad con la ley respectiva.
+XXIX. Otorgar concesiones de transporte público de conformidad con la ley respectiva.
 
-Convocar a plebiscito en los términos que establezca esta Constitución y la ley. No podrán consultarse por esta vía los actos o resoluciones de los poderes Legislativo y Judicial del Estado.
+XXX. Convocar a plebiscito en los términos que establezca esta Constitución y la ley. No podrán consultarse por esta vía los actos o resoluciones de los poderes Legislativo y Judicial del Estado.
 
-Atender el fenómeno global del cambio climático, a través de acciones que permitan evitar la emisión de gases de efecto invernadero; tales como los procesos de reconversión productiva; producción de biodiesel; y programas que tengan como objeto evitar la degradación y deforestación de las áreas forestales; así como para coadyuvar al desarrollo sustentable, formular e instrumentar las políticas públicas para la adaptación al cambio climático y reducción de sus efectos adversos.
+XXXI. Atender el fenómeno global del cambio climático, a través de acciones que permitan evitar la emisión de gases de efecto invernadero; tales como los procesos de reconversión productiva; producción de biodiesel; y programas que tengan como objeto evitar la degradación y deforestación de las áreas forestales; así como para coadyuvar al desarrollo sustentable, formular e instrumentar las políticas públicas para la adaptación al cambio climático y reducción de sus efectos adversos.
 
-Cumplir y hacer cumplir la Constitución Política de los Estados Unidos Mexicanos, las leyes del Congreso de la Unión y los tratados internacionales; así como cuidar el cumplimiento de la presente Constitución y de las leyes, reglamentos, acuerdos y demás disposiciones que de ella emanen.
+XXXII. Cumplir y hacer cumplir la Constitución Política de los Estados Unidos Mexicanos, las leyes del Congreso de la Unión y los tratados internacionales; así como cuidar el cumplimiento de la presente Constitución y de las leyes, reglamentos, acuerdos y demás disposiciones que de ella emanen.
 
-Presentar al Congreso del Estado, el Plan Estatal de Desarrollo así como los programas sectoriales, especiales y regionales que de él deriven, para su examinación y aprobación correspondiente, los cuales deberán ser publicados en los términos y condiciones establecidas en las leyes de la materia.
+XXXIII. Presentar al Congreso del Estado, el Plan Estatal de Desarrollo así como los programas sectoriales, especiales y regionales que de él deriven, para su examinación y aprobación correspondiente, los cuales deberán ser publicados en los términos y condiciones establecidas en las leyes de la materia.
 
-Evaluar el nivel de cumplimiento del Plan Estatal de Desarrollo así como de los programas sectoriales, especiales y regionales que de él deriven, y en general fomentar la práctica de la evaluación en la administración pública.
+XXXIV. Evaluar el nivel de cumplimiento del Plan Estatal de Desarrollo así como de los programas sectoriales, especiales y regionales que de él deriven, y en general fomentar la práctica de la evaluación en la administración pública.
 
-En cualquier momento, optar por un gobierno de coalición con uno o varios de los partidos políticos representados en el Congreso del Estado de Chiapas;
+XXXV. En cualquier momento, optar por un gobierno de coalición con uno o varios de los partidos políticos representados en el Congreso del Estado de Chiapas;
 
 El gobierno se regulará por el convenio y el programa de coalición, los cuales deberán ser aprobados por mayoría de los miembros presentes del Congreso del Estado de Chiapas.
 
 El convenio establecerá las causas de la disolución del gobierno de coalición.
 
-Formular, conducir y evaluar la política estatal en materia de cambio climático en concordancia con la política nacional; deberá incorporar en los instrumentos de política ambiental, criterios de mitigación y adaptación al cambio climático.
+XXXVI. Formular, conducir y evaluar la política estatal en materia de cambio climático en concordancia con la política nacional; deberá incorporar en los instrumentos de política ambiental, criterios de mitigación y adaptación al cambio climático.
 
 *REFORMADA, P.O. 2 DE MARZO DE 2018*
 
-Presentar a consideración del Congreso del Estado, la terna para la designación del Titular del Organismo Público Descentralizado denominado Centro de Conciliación Laboral.
+XXXVII. Presentar a consideración del Congreso del Estado, la terna para la designación del Titular del Organismo Público Descentralizado denominado Centro de Conciliación Laboral.
 
 *ADICIONADA, P.O. 2 DE MARZO DE 2018*
 
-Las demás que le confiera esta Constitución y las leyes que de ella emanen, para elevar el índice de desarrollo humano y calidad de vida de la población del Estado y de los Municipios que lo integran.
+XXXVIII. Las demás que le confiera esta Constitución y las leyes que de ella emanen, para elevar el índice de desarrollo humano y calidad de vida de la población del Estado y de los Municipios que lo integran.
 
 #### Capítulo II · De la Organización del Poder Ejecutivo
 
@@ -1679,15 +1679,15 @@ Los titulares de las Dependencias y Entidades deberán cumplir los siguientes re
 
 *REFORMADA, P.O. 26 DE JULIO DE 2023*
 
-Tener veinticinco años cumplidos.
+I. Tener veinticinco años cumplidos.
 
-No pertenecer al estado eclesiástico.
+II. No pertenecer al estado eclesiástico.
 
-No haber cometido delito grave doloso.
+III. No haber cometido delito grave doloso.
 
-Ser ciudadano chiapaneco.
+IV. Ser ciudadano chiapaneco.
 
-Los demás que señale la Ley.
+V. Los demás que señale la Ley.
 
 El Titular del Ejecutivo será responsable de impulsar la equidad de género en la integración de la Administración Pública Estatal, por lo que no podrá nombrar a más del cincuenta por cierto (sic) de personas de un mismo género como titulares de las Dependencias de la Administración Pública del Estado.
 
@@ -1803,11 +1803,11 @@ El Servicio Profesional de Carrera se regirá por los principios de: mérito, ig
 
 El Poder Judicial, para el ejercicio de sus atribuciones, se deposita en los órganos siguientes:
 
-El Tribunal Superior de Justicia.
+I. El Tribunal Superior de Justicia.
 
-El Tribunal de Disciplina Judicial.
+II. El Tribunal de Disciplina Judicial.
 
-El Órgano de Administración Judicial.
+III. El Órgano de Administración Judicial.
 
 *REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2026*
 
@@ -1865,35 +1865,35 @@ La legislación aplicable establecerá las condiciones para su elección por vot
 
 El Tribunal Superior de Justicia se integra por:
 
-El Pleno de Distrito.
+I. El Pleno de Distrito.
 
-Las Salas Regionales Colegiadas o Unitarias, especializadas en materia Civil, Familiar, Mercantil, Penal y de Justicia para Adolescentes, que conocerán y resolverán los asuntos que determine la legislación correspondiente.
+II. Las Salas Regionales Colegiadas o Unitarias, especializadas en materia Civil, Familiar, Mercantil, Penal y de Justicia para Adolescentes, que conocerán y resolverán los asuntos que determine la legislación correspondiente.
 
-Las Salas Regionales Colegiadas o Unitarias Mixtas, que conocerán y resolverán las materias que determine el Órgano de Administración Judicial, de conformidad con la legislación correspondiente.
+III. Las Salas Regionales Colegiadas o Unitarias Mixtas, que conocerán y resolverán las materias que determine el Órgano de Administración Judicial, de conformidad con la legislación correspondiente.
 
-Los Juzgados de Primera Instancia, que serán:
+IV. Los Juzgados de Primera Instancia, que serán:
 
-Juzgados Especializados o Mixtos, que conocerán las materias que determine el Órgano de Administración Judicial, en términos de la legislación correspondiente.
+a) Juzgados Especializados o Mixtos, que conocerán las materias que determine el Órgano de Administración Judicial, en términos de la legislación correspondiente.
 
-Juzgados de Control y Tribunales de Enjuiciamiento.
+b) Juzgados de Control y Tribunales de Enjuiciamiento.
 
-Juzgados de Primera Instancia Especializados en Juicio Oral que determine el Órgano de Administración Judicial.
+c) Juzgados de Primera Instancia Especializados en Juicio Oral que determine el Órgano de Administración Judicial.
 
-Juzgados Especializados en Justicia para Adolescentes.
+d) Juzgados Especializados en Justicia para Adolescentes.
 
-Los Juzgados Especializados en Materia Burocrática.
+V. Los Juzgados Especializados en Materia Burocrática.
 
-Los Juzgados Especializados en Materia Laboral.
+VI. Los Juzgados Especializados en Materia Laboral.
 
-Los Juzgados de Paz y Conciliación.
+VII. Los Juzgados de Paz y Conciliación.
 
-Los Juzgados de Paz y Conciliación Indígena.
+VIII. Los Juzgados de Paz y Conciliación Indígena.
 
-Los Juzgados Municipales.
+IX. Los Juzgados Municipales.
 
-El Centro Estatal de Justicia Alternativa.
+X. El Centro Estatal de Justicia Alternativa.
 
-El Instituto de la Defensoría Pública.
+XI. El Instituto de la Defensoría Pública.
 
 La Presidenta o el Presidente del Tribunal Superior de Justicia será titular del Poder Judicial, durará en su encargo tres años y su designación estará a cargo del Pleno de Distrito de entre las Magistradas o Magistrados Regionales, pudiendo ser reelecto por otro periodo.
 
@@ -1911,49 +1911,49 @@ Las Juezas, Jueces, Magistradas y Magistrados del Tribunal Superior de Justicia,
 
 Para ser Magistrada o Magistrado se necesita:
 
-Tener ciudadanía mexicana por nacimiento, en pleno ejercicio de sus derechos civiles y políticos; así como contar con la ciudadanía chiapaneca;
+I. Tener ciudadanía mexicana por nacimiento, en pleno ejercicio de sus derechos civiles y políticos; así como contar con la ciudadanía chiapaneca;
 
-Contar el día de la publicación de la convocatoria correspondiente, con título de licenciatura en derecho expedido legalmente y haber obtenido un promedio general de calificación de cuando menos ocho puntos o su equivalente y de nueve puntos o equivalente en las materias relacionadas con el cargo al que se postula en la licenciatura, especialidad, maestría o doctorado. Para el caso de Magistrada y Magistrado deberá contar además con práctica profesional de al menos tres años en un área jurídica afín a su candidatura;
+II. Contar el día de la publicación de la convocatoria correspondiente, con título de licenciatura en derecho expedido legalmente y haber obtenido un promedio general de calificación de cuando menos ocho puntos o su equivalente y de nueve puntos o equivalente en las materias relacionadas con el cargo al que se postula en la licenciatura, especialidad, maestría o doctorado. Para el caso de Magistrada y Magistrado deberá contar además con práctica profesional de al menos tres años en un área jurídica afín a su candidatura;
 
-Gozar de buena reputación y no haber sido condenado por delito doloso con sanción privativa de la libertad;
+III. Gozar de buena reputación y no haber sido condenado por delito doloso con sanción privativa de la libertad;
 
-Haber residido en el país durante el año anterior al día de la publicación de la convocatoria;
+IV. Haber residido en el país durante el año anterior al día de la publicación de la convocatoria;
 
-No ser ministra o ministro de culto religioso, salvo que se separe del cargo dos años antes del día de su nombramiento.
+V. No ser ministra o ministro de culto religioso, salvo que se separe del cargo dos años antes del día de su nombramiento.
 
-Que la persona que vaya a designarse no haya sido titular de una Secretaría de Estado, de la Fiscalía General del Estado o Diputada o Diputado local, a menos que se haya separado del cargo un año antes de la publicación de la convocatoria correspondiente.
+VI. Que la persona que vaya a designarse no haya sido titular de una Secretaría de Estado, de la Fiscalía General del Estado o Diputada o Diputado local, a menos que se haya separado del cargo un año antes de la publicación de la convocatoria correspondiente.
 
 Para ser Jueza o Juez se necesitan los mismos requisitos a que se refiere el párrafo anterior, con excepción del contenido en la fracción VI.
 
 Para la postulación y elección de Juezas, Jueces, Magistradas y Magistrados, se atenderá a lo siguiente:
 
-El Órgano de Administración Judicial hará del conocimiento del Congreso del Estado los cargos sujetos a elección y demás información que requiera.
+I. El Órgano de Administración Judicial hará del conocimiento del Congreso del Estado los cargos sujetos a elección y demás información que requiera.
 
-El Congreso del Estado publicará la convocatoria para la integración del listado de candidaturas dentro de los treinta días naturales siguientes a la instalación del primer periodo ordinario de sesiones del año anterior al de la elección que corresponda, que contendrá las etapas completas del procedimiento, sus fechas y plazos improrrogables y los cargos a elegir.
+II. El Congreso del Estado publicará la convocatoria para la integración del listado de candidaturas dentro de los treinta días naturales siguientes a la instalación del primer periodo ordinario de sesiones del año anterior al de la elección que corresponda, que contendrá las etapas completas del procedimiento, sus fechas y plazos improrrogables y los cargos a elegir.
 
-Los Poderes Ejecutivo, Legislativo y Judicial postularán el número de candidaturas que corresponda a cada cargo. Para la evaluación y selección de sus postulaciones, observarán lo siguiente:
+III. Los Poderes Ejecutivo, Legislativo y Judicial postularán el número de candidaturas que corresponda a cada cargo. Para la evaluación y selección de sus postulaciones, observarán lo siguiente:
 
-Los Poderes establecerán mecanismos públicos, abiertos, transparentes, inclusivos y accesibles que permitan la participación de todas las personas interesadas que acrediten los requisitos establecidos en esta Constitución y en las leyes, presenten un ensayo de tres cuartillas donde justifiquen los motivos de su postulación y remitan cinco cartas de referencia de sus vecinos, colegas o personas que respalden su idoneidad para desempeñar el cargo.
+a) Los Poderes establecerán mecanismos públicos, abiertos, transparentes, inclusivos y accesibles que permitan la participación de todas las personas interesadas que acrediten los requisitos establecidos en esta Constitución y en las leyes, presenten un ensayo de tres cuartillas donde justifiquen los motivos de su postulación y remitan cinco cartas de referencia de sus vecinos, colegas o personas que respalden su idoneidad para desempeñar el cargo.
 
 *REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2026*
 
-Cada Poder integrará un Comité de Evaluación conformado por tres personas reconocidas en la actividad jurídica, quienes elegirán de entre sus integrantes a la persona que coordinará sus trabajos.
+b) Cada Poder integrará un Comité de Evaluación conformado por tres personas reconocidas en la actividad jurídica, quienes elegirán de entre sus integrantes a la persona que coordinará sus trabajos.
 
 Las personas coordinadoras de los tres Comités integrarán una Comisión Coordinadora, responsable de verificar el cumplimiento de los requisitos constitucionales y legales de las personas participantes, establecer criterios y metodologías homologadas de evaluación, selección y exámenes de conocimientos, y emitir acuerdos que regulen los trabajos de los tres Comités.
 
 Cada Comité seleccionará, conforme a los criterios definidos por la Comisión Coordinadora, a las personas mejor evaluadas que cuenten con los conocimientos técnicos necesarios para el desempeño del cargo y se hayan distinguido por su honestidad, buena fama pública, competencia y antecedentes académicos y profesionales en el ejercicio de la actividad jurídica.
 
-Los Comités de Evaluación integrarán un listado de las diez personas mejor evaluadas para cada cargo en los casos de Magistradas y Magistrados del Tribunal de Disciplina Judicial, y de las seis personas mejor evaluadas para cada cargo en los casos de Juezas, Jueces, Magistradas y Magistrados del Tribunal Superior de Justicia. Posteriormente, dicho listado será remitido a las personas titulares del Poder al que pertenezcan para ajustarlo al número de postulaciones para cada cargo, observando la paridad de género.
+c) Los Comités de Evaluación integrarán un listado de las diez personas mejor evaluadas para cada cargo en los casos de Magistradas y Magistrados del Tribunal de Disciplina Judicial, y de las seis personas mejor evaluadas para cada cargo en los casos de Juezas, Jueces, Magistradas y Magistrados del Tribunal Superior de Justicia. Posteriormente, dicho listado será remitido a las personas titulares del Poder al que pertenezcan para ajustarlo al número de postulaciones para cada cargo, observando la paridad de género.
 
 Para el caso de Juezas, Jueces, Magistradas y Magistrados del Tribunal Superior de Justicia, y Magistradas y Magistrados del Tribunal de Disciplina Judicial, la postulación se realizará en los términos que dispongan las leyes y conforme a lo siguiente: cada uno de los Poderes postulará de manera paritaria, para cada cargo, hasta dos personas, el Poder Ejecutivo lo hará por conducto de su titular; el Poder Legislativo mediante votación calificada de sus integrantes presentes; y el Poder Judicial por conducto de la persona titular de la presidencia del Pleno de Distrito, por mayoría de votos.
 
 Las personas candidatas podrán ser postuladas simultáneamente por más de uno de los Poderes, siempre que aspiren al mismo cargo. Los Poderes que no remitan sus postulaciones al término del plazo previsto en la convocatoria no podrán hacerlo posteriormente.
 
-El Congreso del Estado recibirá las postulaciones y remitirá los listados al Instituto de Elecciones y Participación Ciudadana a más tardar el 12 de febrero del año de la elección que corresponda, a efecto de que organice el proceso electivo.
+IV. El Congreso del Estado recibirá las postulaciones y remitirá los listados al Instituto de Elecciones y Participación Ciudadana a más tardar el 12 de febrero del año de la elección que corresponda, a efecto de que organice el proceso electivo.
 
 El Congreso del Estado incorporará a los listados que remita al Instituto de Elecciones y Participación Ciudadana a las Juezas, Jueces, Magistradas y Magistrados del Tribunal Superior de Justicia que se encuentren en funciones al cierre de la convocatoria respectiva, excepto cuando manifiesten la declinación de su candidatura dentro de los treinta días posteriores a la publicación de la convocatoria o sean postuladas para un cargo diverso. La asignación de los cargos electos se realizará por materia de especialización entre las candidaturas que obtengan el mayor número de votos.
 
-La etapa de preparación de la elección iniciará con la primera sesión que el Consejo General del Instituto de Elecciones y Participación Ciudadana celebre durante la segunda semana del mes de enero del año en que deban realizarse las elecciones ordinarias.
+V. La etapa de preparación de la elección iniciará con la primera sesión que el Consejo General del Instituto de Elecciones y Participación Ciudadana celebre durante la segunda semana del mes de enero del año en que deban realizarse las elecciones ordinarias.
 
 Las personas candidatas tendrán derecho de acceso a radio y televisión de manera igualitaria, conforme a la distribución del tiempo que señale la ley y determine el Instituto Nacional Electoral. Podrán, además, participar en debates organizados por el Instituto de Elecciones y Participación Ciudadana o en aquellos brindados gratuitamente por el sector público, privado o social en condiciones de equidad.
 
@@ -1971,7 +1971,7 @@ El escrutinio y cómputo de los votos se realizará en la casilla donde fueron s
 
 *REFORMADA, P.O. 30 DE SEPTIEMBRE DE 2026*
 
-El Instituto de Elecciones y Participación Ciudadana efectuará los cómputos de la elección, publicará los resultados y entregará las constancias de mayoría a las candidaturas que obtengan el mayor número de votos. También declarará la validez de la elección y enviará sus resultados al Tribunal Electoral del Estado de Chiapas, el cual resolverá las impugnaciones a más tardar en el mes de agosto del año de la elección judicial. Las personas electas tomarán protesta de su encargo ante el Congreso del Estado. Las autoridades electorales no podrán modificar los resultados de la elección ni la asignación de cargos después de esa fecha.
+VI. El Instituto de Elecciones y Participación Ciudadana efectuará los cómputos de la elección, publicará los resultados y entregará las constancias de mayoría a las candidaturas que obtengan el mayor número de votos. También declarará la validez de la elección y enviará sus resultados al Tribunal Electoral del Estado de Chiapas, el cual resolverá las impugnaciones a más tardar en el mes de agosto del año de la elección judicial. Las personas electas tomarán protesta de su encargo ante el Congreso del Estado. Las autoridades electorales no podrán modificar los resultados de la elección ni la asignación de cargos después de esa fecha.
 
 Lo relativo a las licencias, renuncias, ausencias y faltas definitivas de una Jueza, Juez, Magistrada o Magistrado del Tribunal Superior de Justicia, así como de una Magistrada o Magistrado del Tribunal de Disciplina Judicial, se resolverán conforme a lo establecido en la legislación aplicable.
 
@@ -2009,9 +2009,9 @@ El Tribunal de Disciplina Judicial evaluará el desempeño de las Juezas, Jueces
 
 La ley establecerá los criterios, metodologías, etapas, áreas intervinientes en los procesos de evaluación y seguimiento de resultados, garantizando la transparencia, imparcialidad y objetividad de los procesos de evaluación y de las personas evaluadoras, así como los procedimientos para ordenar las siguientes medidas correctivas o sancionadoras cuando la evaluación resulte insatisfactoria:
 
-Medidas de fortalecimiento, consistentes en actividades de capacitación y otras tendientes a reforzar los conocimientos o competencias de la persona evaluada, a cuyo término se aplicará una nueva evaluación.
+I. Medidas de fortalecimiento, consistentes en actividades de capacitación y otras tendientes a reforzar los conocimientos o competencias de la persona evaluada, a cuyo término se aplicará una nueva evaluación.
 
-Cuando la persona servidora pública no acredite favorablemente la evaluación que derive de las medidas correctivas ordenadas o se niegue a acatarlas, el Tribunal de Disciplina Judicial podrá ordenar su suspensión de hasta un año y determinar las acciones y condiciones para su restitución. Transcurrido el año de suspensión sin acreditar satisfactoriamente la evaluación, el Tribunal de Disciplina Judicial resolverá de manera fundada y motivada la destitución de la persona servidora pública, sin responsabilidad para el Poder Judicial.
+II. Cuando la persona servidora pública no acredite favorablemente la evaluación que derive de las medidas correctivas ordenadas o se niegue a acatarlas, el Tribunal de Disciplina Judicial podrá ordenar su suspensión de hasta un año y determinar las acciones y condiciones para su restitución. Transcurrido el año de suspensión sin acreditar satisfactoriamente la evaluación, el Tribunal de Disciplina Judicial resolverá de manera fundada y motivada la destitución de la persona servidora pública, sin responsabilidad para el Poder Judicial.
 
 Cualquier persona o autoridad podrá denunciar ante el Tribunal de Disciplina Judicial hechos que pudieran ser objeto de responsabilidad administrativa o penal cometidos por alguna persona servidora pública del Poder Judicial, incluyendo Juezas, Jueces, Magistradas y Magistrados, a efecto de que investigue y, en su caso, sancione la conducta denunciada.
 
@@ -2031,13 +2031,13 @@ El Pleno del Órgano de Administración Judicial se integrará por tres personas
 
 Para ser integrante del Pleno del Órgano de Administración Judicial deberán reunir los siguientes requisitos:
 
-Tener nacionalidad mexicana por nacimiento y contar con ciudadanía chiapaneca, en pleno ejercicio de sus derechos civiles y políticos.
+I. Tener nacionalidad mexicana por nacimiento y contar con ciudadanía chiapaneca, en pleno ejercicio de sus derechos civiles y políticos.
 
-Contar con experiencia profesional mínima de cinco años.
+II. Contar con experiencia profesional mínima de cinco años.
 
-Contar con título de licenciatura en derecho, economía, actuaría, administración, contabilidad o cualquier título profesional relacionado con las actividades del Órgano de Administración Judicial, con antigüedad mínima de cinco años.
+III. Contar con título de licenciatura en derecho, economía, actuaría, administración, contabilidad o cualquier título profesional relacionado con las actividades del Órgano de Administración Judicial, con antigüedad mínima de cinco años.
 
-No estar inhabilitados para desempeñar un empleo, cargo o comisión en el servicio público, ni haber sido condenados por delito doloso con sanción privativa de la libertad.
+IV. No estar inhabilitados para desempeñar un empleo, cargo o comisión en el servicio público, ni haber sido condenados por delito doloso con sanción privativa de la libertad.
 
 Durante su encargo, las personas integrantes del Pleno del Órgano de Administración Judicial sólo podrán ser removidas en los términos del Título Décimo de esta Constitución. En caso de defunción, renuncia o ausencia definitiva de alguna de las personas integrantes, la autoridad que la designó hará un nuevo nombramiento por el tiempo que reste al periodo de designación respectivo.
 
@@ -2063,45 +2063,45 @@ La justicia del control constitucional local se erige dentro del régimen interi
 
 Para el cumplimiento de las atribuciones de control constitucional local que establece esta Constitución y demás legislación aplicable, con excepción en materia electoral, conocerá y resolverá el Pleno de Distrito en los términos que establezca la ley, de los medios de control constitucional siguientes:
 
-De las controversias constitucionales que surjan entre:
+I. De las controversias constitucionales que surjan entre:
 
-Dos o más Municipios del Estado.
+a) Dos o más Municipios del Estado.
 
-Uno o más Municipios y el Poder Ejecutivo o el Legislativo del Estado.
+b) Uno o más Municipios y el Poder Ejecutivo o el Legislativo del Estado.
 
-El Poder Ejecutivo y el Legislativo del Estado.
+c) El Poder Ejecutivo y el Legislativo del Estado.
 
 Siempre que las controversias versen sobre disposiciones generales de los Poderes Ejecutivo, Legislativo, o de los Municipios del Estado, y las resoluciones del Pleno de Distrito las declaren inconstitucionales, tendrán efectos generales si hubieren sido aprobadas por unanimidad de votos, y surtirán efectos a partir de su publicación en el Periódico Oficial.
 
-De las acciones de inconstitucionalidad que tengan por objeto plantear la posible contradicción entre una norma de carácter general y esta Constitución, y que se ejerzan dentro de los treinta días naturales siguientes a su publicación por:
+II. De las acciones de inconstitucionalidad que tengan por objeto plantear la posible contradicción entre una norma de carácter general y esta Constitución, y que se ejerzan dentro de los treinta días naturales siguientes a su publicación por:
 
-El Gobernador del Estado.
+a) El Gobernador del Estado.
 
-El equivalente al 33% de los integrantes del Congreso del Estado, en contra de leyes expedidas por el Congreso del Estado.
+b) El equivalente al 33% de los integrantes del Congreso del Estado, en contra de leyes expedidas por el Congreso del Estado.
 
-El Fiscal General del Estado, respecto de leyes emitidas por el Congreso del Estado, en materia penal, así como las relacionadas con el ámbito de su competencia.
+c) El Fiscal General del Estado, respecto de leyes emitidas por el Congreso del Estado, en materia penal, así como las relacionadas con el ámbito de su competencia.
 
-La Presidenta o Presidente del Tribunal Superior de Justicia del Estado.
+d) La Presidenta o Presidente del Tribunal Superior de Justicia del Estado.
 
-El equivalente al 33% de los Ayuntamientos de la Entidad.
+e) El equivalente al 33% de los Ayuntamientos de la Entidad.
 
-La Presidenta o Presidente de la Comisión Estatal de los Derechos Humanos, en el ámbito de su competencia.
+f) La Presidenta o Presidente de la Comisión Estatal de los Derechos Humanos, en el ámbito de su competencia.
 
 Las resoluciones dictadas tendrán efectos generales cuando hubieren sido aprobadas por unanimidad en el Pleno de Distrito, y surtirán efectos a partir de su publicación en el Periódico Oficial, sin efecto retroactivo, excepto cuando se trate de asuntos del orden penal en beneficio del inculpado o imputado.
 
-De las acciones por omisión legislativa cuando se considere que el Congreso del Estado no ha resuelto alguna ley o decreto y que dicha omisión afecte el debido cumplimiento de esta Constitución, que interponga:
+III. De las acciones por omisión legislativa cuando se considere que el Congreso del Estado no ha resuelto alguna ley o decreto y que dicha omisión afecte el debido cumplimiento de esta Constitución, que interponga:
 
-El Gobernador del Estado.
+a) El Gobernador del Estado.
 
-Cuando menos la tercera parte de los miembros del Congreso del Estado.
+b) Cuando menos la tercera parte de los miembros del Congreso del Estado.
 
-Cuando menos la tercera parte de los Ayuntamientos.
+c) Cuando menos la tercera parte de los Ayuntamientos.
 
-Cuando menos el 5% de los ciudadanos inscritos en el padrón electoral.
+d) Cuando menos el 5% de los ciudadanos inscritos en el padrón electoral.
 
 Las resoluciones que por unanimidad emita el Pleno de Distrito, a través de las cuales se decrete la existencia de omisión legislativa, surtirán efectos a partir de que sean publicadas en el Periódico Oficial. En esas resoluciones se determinará, como plazo, un periodo ordinario de sesiones del Congreso del Estado, para que éste resuelva la omisión correspondiente. Tratándose de legislación que deba de aprobarse por el mismo Congreso del Estado, por mandato de la Constitución Política de los Estados Unidos Mexicanos o de la Constitución Local, si el Congreso del Estado no lo hiciere en el plazo fijado, el Pleno de Distrito lo hará provisionalmente en su lugar y dicha legislación estará vigente hasta que el Congreso del Estado subsane la omisión legislativa.
 
-A efecto de dar respuesta fundada y motivada a las cuestiones de inconstitucionalidad formulada (sic) por Juezas, Jueces, Magistradas o Magistrados cuando tengan duda sobre la constitucionalidad o aplicación de una ley local, en el proceso sobre el cual tengan conocimiento, las peticiones deberán ser desahogadas en un plazo no mayor de treinta días.
+IV. A efecto de dar respuesta fundada y motivada a las cuestiones de inconstitucionalidad formulada (sic) por Juezas, Jueces, Magistradas o Magistrados cuando tengan duda sobre la constitucionalidad o aplicación de una ley local, en el proceso sobre el cual tengan conocimiento, las peticiones deberán ser desahogadas en un plazo no mayor de treinta días.
 
 ###### Artículo 78.
 
@@ -2113,19 +2113,19 @@ El Pleno de Distrito será el órgano rector de los criterios jurídicos de inte
 
 El Pleno de Distrito tendrá las atribuciones generales siguientes:
 
-Garantizar la supremacía y control de esta Constitución mediante su interpretación; siempre y cuando no sea contrario a lo establecido en el artículo 133, de la Constitución Política de los Estados Unidos Mexicanos, ni a la jurisprudencia de la Suprema Corte de Justicia de la Nación.
+I. Garantizar la supremacía y control de esta Constitución mediante su interpretación; siempre y cuando no sea contrario a lo establecido en el artículo 133, de la Constitución Política de los Estados Unidos Mexicanos, ni a la jurisprudencia de la Suprema Corte de Justicia de la Nación.
 
-Conocer de las controversias constitucionales, acciones de inconstitucionalidad, acciones por omisión legislativa y de las cuestiones de inconstitucionalidad en términos de esta Constitución.
+II. Conocer de las controversias constitucionales, acciones de inconstitucionalidad, acciones por omisión legislativa y de las cuestiones de inconstitucionalidad en términos de esta Constitución.
 
-Conocer de oficio, los casos de contradicción de criterios que se susciten entre las Salas Regionales y determinar la aplicación obligatoria de sus resoluciones.
+III. Conocer de oficio, los casos de contradicción de criterios que se susciten entre las Salas Regionales y determinar la aplicación obligatoria de sus resoluciones.
 
-Resolver los conflictos de competencia que se susciten entre Salas Regionales o entre los Juzgados del Tribunal Superior de Justicia.
+IV. Resolver los conflictos de competencia que se susciten entre Salas Regionales o entre los Juzgados del Tribunal Superior de Justicia.
 
-Designar al Presidente del Poder Judicial, de entre los Magistrados que integren el Tribunal Superior de Justicia.
+V. Designar al Presidente del Poder Judicial, de entre los Magistrados que integren el Tribunal Superior de Justicia.
 
-Conocer de los asuntos que por su interés o trascendencia así lo ameriten a petición fundada del Fiscal General del Estado.
+VI. Conocer de los asuntos que por su interés o trascendencia así lo ameriten a petición fundada del Fiscal General del Estado.
 
-Las demás atribuciones que les confieran esta Constitución y la ley.
+VII. Las demás atribuciones que les confieran esta Constitución y la ley.
 
 Las decisiones del Pleno de Distrito serán definitivas e inatacables.
 
@@ -2211,13 +2211,13 @@ Las comunidades indígenas, dentro del ámbito municipal podrán coordinarse y a
 
 Los Municipios administrarán libremente su hacienda, la cual se formará de los rendimientos de los bienes que les pertenezcan, así como de las contribuciones y otros ingresos que la Ley establezca a su favor, y en todo caso:
 
-Percibirán las contribuciones, incluyendo tasas adicionales, que establezca el Congreso del Estado sobre la propiedad inmobiliaria, de su fraccionamiento, división, consolidación, traslación y mejora, así como las que tengan por base el cambio de valor de los inmuebles.
+a) Percibirán las contribuciones, incluyendo tasas adicionales, que establezca el Congreso del Estado sobre la propiedad inmobiliaria, de su fraccionamiento, división, consolidación, traslación y mejora, así como las que tengan por base el cambio de valor de los inmuebles.
 
 Los Municipios podrán celebrar convenios con el Estado para que éste se haga cargo de algunas de las funciones relacionadas con la administración de esas contribuciones.
 
-Las participaciones federales, que serán cubiertas por la Federación a los Municipios con arreglo a las bases, montos y plazos que anualmente determine el Congreso del Estado.
+b) Las participaciones federales, que serán cubiertas por la Federación a los Municipios con arreglo a las bases, montos y plazos que anualmente determine el Congreso del Estado.
 
-Los ingresos derivados de la prestación de servicios públicos a su cargo.
+c) Los ingresos derivados de la prestación de servicios públicos a su cargo.
 
 Las leyes estatales no establecerán exenciones o subsidios en favor de persona o institución alguna respecto de las contribuciones señaladas en los incisos a) y c). Sólo estarán exentos los bienes de dominio público de la Federación, del Estado o del Municipio, salvo que tales bienes sean utilizados por entidades paraestatales o por particulares, bajo cualquier título, para fines administrativos o propósitos distintos a los de su objeto público.
 
@@ -2233,25 +2233,25 @@ Los Recursos que integran la hacienda municipal serán ejercidos en forma direct
 
 Los Municipios, en los términos de las leyes federales y estatales relativas, estarán facultados para:
 
-Formular, aprobar y administrar la zonificación y planes de desarrollo urbano municipal.
+a) Formular, aprobar y administrar la zonificación y planes de desarrollo urbano municipal.
 
-Participar en la creación y administración de sus reservas territoriales.
+b) Participar en la creación y administración de sus reservas territoriales.
 
-Participar en la formulación de Planes de Desarrollo Regional, los cuales deberán estar en concordancia con los planes generales de la materia. Cuando el Estado elabore proyectos de desarrollo regional deberá asegurar la participación de los Municipios.
+c) Participar en la formulación de Planes de Desarrollo Regional, los cuales deberán estar en concordancia con los planes generales de la materia. Cuando el Estado elabore proyectos de desarrollo regional deberá asegurar la participación de los Municipios.
 
-Autorizar, controlar y vigilar la utilización del suelo, en el ámbito de su competencia, en sus jurisdicciones territoriales.
+d) Autorizar, controlar y vigilar la utilización del suelo, en el ámbito de su competencia, en sus jurisdicciones territoriales.
 
-Intervenir en la regularización de la tenencia de la tierra urbana.
+e) Intervenir en la regularización de la tenencia de la tierra urbana.
 
-Otorgar licencias y permisos para construcciones.
+f) Otorgar licencias y permisos para construcciones.
 
-Participar en la creación y administración de zonas de reservas ecológicas y en la elaboración y aplicación de programas de ordenamiento en esta materia.
+g) Participar en la creación y administración de zonas de reservas ecológicas y en la elaboración y aplicación de programas de ordenamiento en esta materia.
 
-Intervenir en la formulación y aplicación de programas de transporte público de pasajeros cuando aquellos afecten su ámbito territorial.
+h) Intervenir en la formulación y aplicación de programas de transporte público de pasajeros cuando aquellos afecten su ámbito territorial.
 
-Promover acciones que mitiguen el cambio climático y que fomenten el desarrollo sostenible.
+i) Promover acciones que mitiguen el cambio climático y que fomenten el desarrollo sostenible.
 
-Celebrar convenios para la administración y custodia de las zonas federales.
+j) Celebrar convenios para la administración y custodia de las zonas federales.
 
 De conformidad a los fines señalados en el párrafo tercero del artículo 27, de la Constitución Política de los Estados Unidos Mexicanos, los Municipios expedirán los reglamentos y disposiciones administrativas que fueren necesarios.
 
@@ -2335,15 +2335,15 @@ Para ser nombrado Fiscal General del Estado, se deberá cumplir con los requisit
 
 *REFORMADA, P.O. 24 DE JUNIO DE 2020*
 
-Ser Ciudadana o Ciudadano chiapaneco por nacimiento, en pleno ejercicio de sus derechos políticos y civiles.
+I. Ser Ciudadana o Ciudadano chiapaneco por nacimiento, en pleno ejercicio de sus derechos políticos y civiles.
 
-Tener cuando menos treinta y cinco años cumplidos el día de su designación.
+II. Tener cuando menos treinta y cinco años cumplidos el día de su designación.
 
-Contar al día de su designación, con una trayectoria mínima de diez años, título y cédula profesional de licenciado en derecho, expedida por autoridad o institución legalmente facultada para ello.
+III. Contar al día de su designación, con una trayectoria mínima de diez años, título y cédula profesional de licenciado en derecho, expedida por autoridad o institución legalmente facultada para ello.
 
-Gozar de buena reputación y no haber sido condenado por violación a los derechos humanos, o delito que amerite pena corporal de más de un año de prisión, pero si se tratare de robo, fraude, falsificación, abuso de confianza u otro que lastime seriamente la buena fama en el concepto público, lo inhabilitará para el cargo cualquiera que haya sido la pena.
+IV. Gozar de buena reputación y no haber sido condenado por violación a los derechos humanos, o delito que amerite pena corporal de más de un año de prisión, pero si se tratare de robo, fraude, falsificación, abuso de confianza u otro que lastime seriamente la buena fama en el concepto público, lo inhabilitará para el cargo cualquiera que haya sido la pena.
 
-Las demás que señale su Ley Reglamentaria.
+V. Las demás que señale su Ley Reglamentaria.
 
 El Fiscal General del Estado, durará en su cargo nueve años, y será designado y removido conforme a lo siguiente:
 
@@ -2429,35 +2429,35 @@ La Comisión impulsará los mecanismos necesarios para promover una cultura de p
 
 La Comisión Estatal de los Derechos Humanos estará facultada para:
 
-Conocer e investigar, a petición de parte o de oficio, presuntas violaciones de derechos humanos en asuntos individuales o colectivos cuando se presuma la existencia de violación a los derechos humanos de las personas.
+I. Conocer e investigar, a petición de parte o de oficio, presuntas violaciones de derechos humanos en asuntos individuales o colectivos cuando se presuma la existencia de violación a los derechos humanos de las personas.
 
-Formular propuestas conciliatorias en los asuntos que conozca, para la inmediata solución del conflicto planteado cuando la naturaleza del caso lo permita.
+II. Formular propuestas conciliatorias en los asuntos que conozca, para la inmediata solución del conflicto planteado cuando la naturaleza del caso lo permita.
 
-Formular recomendaciones públicas autónomas, no vinculatorias y denuncias.
+III. Formular recomendaciones públicas autónomas, no vinculatorias y denuncias.
 
-Impulsar la observancia de los derechos humanos en el Estado de Chiapas.
+IV. Impulsar la observancia de los derechos humanos en el Estado de Chiapas.
 
-Proponer a las autoridades del Estado de Chiapas en el ámbito de su competencia, la formulación de modificaciones a las disposiciones legislativas y reglamentarias, así como de prácticas administrativas que redunden en una mejor protección de los derechos humanos.
+V. Proponer a las autoridades del Estado de Chiapas en el ámbito de su competencia, la formulación de modificaciones a las disposiciones legislativas y reglamentarias, así como de prácticas administrativas que redunden en una mejor protección de los derechos humanos.
 
-Promover el estudio, la enseñanza y la divulgación de los derechos humanos en su ámbito territorial.
+VI. Promover el estudio, la enseñanza y la divulgación de los derechos humanos en su ámbito territorial.
 
-Elaborar e instrumentar programas preventivos en materia de derechos humanos.
+VII. Elaborar e instrumentar programas preventivos en materia de derechos humanos.
 
-Supervisar que las condiciones de las personas privadas de su libertad que se encuentren en los centros de detención, de internamiento y de reinserción social del Estado de Chiapas estén apegadas a derecho y se garantice la plena vigencia de los derechos humanos.
+VIII. Supervisar que las condiciones de las personas privadas de su libertad que se encuentren en los centros de detención, de internamiento y de reinserción social del Estado de Chiapas estén apegadas a derecho y se garantice la plena vigencia de los derechos humanos.
 
-Formular programas y proponer acciones en coordinación con las dependencias competentes, para impulsar el cumplimiento de los tratados, convenciones, acuerdos internacionales signados y ratificados por México en materia de derechos humanos.
+IX. Formular programas y proponer acciones en coordinación con las dependencias competentes, para impulsar el cumplimiento de los tratados, convenciones, acuerdos internacionales signados y ratificados por México en materia de derechos humanos.
 
-Practicar visitas e inspecciones a los centros de asistencia social e instituciones de asistencia privada donde se presten servicios asistenciales, para cerciorarse del absoluto respeto a los derechos humanos de los internos.
+X. Practicar visitas e inspecciones a los centros de asistencia social e instituciones de asistencia privada donde se presten servicios asistenciales, para cerciorarse del absoluto respeto a los derechos humanos de los internos.
 
-Proponer reformas y adiciones cuando alguna ley pretenda coartar los derechos humanos.
+XI. Proponer reformas y adiciones cuando alguna ley pretenda coartar los derechos humanos.
 
-Recomendar medidas de no repetición de hechos violatorios de derechos humanos.
+XII. Recomendar medidas de no repetición de hechos violatorios de derechos humanos.
 
-Recomendar la reparación del daño para víctimas de violaciones de derechos humanos.
+XIII. Recomendar la reparación del daño para víctimas de violaciones de derechos humanos.
 
-Formular denuncias y quejas ante las autoridades competentes, cuando tenga conocimiento de hechos en los que se advierta la probable comisión de delitos; violación a los derechos de los trabajadores u omisiones de servidores públicos que redunden en responsabilidades administrativas o penales.
+XIV. Formular denuncias y quejas ante las autoridades competentes, cuando tenga conocimiento de hechos en los que se advierta la probable comisión de delitos; violación a los derechos de los trabajadores u omisiones de servidores públicos que redunden en responsabilidades administrativas o penales.
 
-Promover la profesionalización de sus trabajadores.
+XV. Promover la profesionalización de sus trabajadores.
 
 El Congreso del Estado asignará anualmente a la Comisión Estatal de los Derechos Humanos, el presupuesto necesario para cumplir con sus atribuciones, tomando en consideración las previsiones generales del presupuesto de egresos; el cual no podrá ser menor al aprobado en el ejercicio inmediato anterior.
 
@@ -2655,19 +2655,19 @@ La Presidenta o Presidente del Tribunal de Justicia Administrativa del Estado de
 
 Para ser Magistrada o Magistrado del Tribunal de Justicia Administrativa del Estado de Chiapas se requiere:
 
-Tener nacionalidad mexicana por nacimiento y contar con ciudadanía chiapaneca, en ejercicio de sus derechos civiles y políticos.
+I. Tener nacionalidad mexicana por nacimiento y contar con ciudadanía chiapaneca, en ejercicio de sus derechos civiles y políticos.
 
-Tener la capacidad demostrada en el ámbito jurídico administrativo, sin distinción de edad, bajo los criterios de experiencia profesional, formación continua y méritos en el ejercicio del derecho.
+II. Tener la capacidad demostrada en el ámbito jurídico administrativo, sin distinción de edad, bajo los criterios de experiencia profesional, formación continua y méritos en el ejercicio del derecho.
 
-Ser Licenciado en Derecho con título y cédula profesional debidamente registrados ante la autoridad competente, por lo menos con cinco años de antigüedad a la fecha de su nombramiento como Magistrada o Magistrado.
+III. Ser Licenciado en Derecho con título y cédula profesional debidamente registrados ante la autoridad competente, por lo menos con cinco años de antigüedad a la fecha de su nombramiento como Magistrada o Magistrado.
 
-Contar con experiencia profesional mínima de cinco años.
+IV. Contar con experiencia profesional mínima de cinco años.
 
-No pertenecer al estado eclesiástico, ni ser ministra o ministro de algún culto religioso, a menos que se haya separado cinco años anteriores a la fecha de su designación.
+V. No pertenecer al estado eclesiástico, ni ser ministra o ministro de algún culto religioso, a menos que se haya separado cinco años anteriores a la fecha de su designación.
 
-Gozar de buena reputación y no haber sido condenado que amerite pena corporal de más de un año de prisión; pero si se tratare de robo, fraude, falsificación, abuso de confianza y otro que lastime seriamente la buena fama en el concepto público.
+VI. Gozar de buena reputación y no haber sido condenado que amerite pena corporal de más de un año de prisión; pero si se tratare de robo, fraude, falsificación, abuso de confianza y otro que lastime seriamente la buena fama en el concepto público.
 
-No haber sido titular de alguna Secretaría de Estado, Fiscalía General del Estado, Senaduría, Diputación Federal, Diputación Local o Presidencia Municipal, a menos que se haya separado del cargo dos años antes del día de su nombramiento.
+VII. No haber sido titular de alguna Secretaría de Estado, Fiscalía General del Estado, Senaduría, Diputación Federal, Diputación Local o Presidencia Municipal, a menos que se haya separado del cargo dos años antes del día de su nombramiento.
 
 Los nombramientos de las personas titulares de las Magistraturas se realizarán en apego al principio de paridad de género y deberán recaer preferentemente entre aquellas personas que hayan servido con eficiencia, capacidad y probidad en la impartición de justicia o que se hayan distinguido por su honorabilidad, competencia y antecedentes profesionales en el ejercicio de la actividad jurídica.
 
@@ -2701,15 +2701,15 @@ Toda persona que desempeñe una función de servicio público en los tres podere
 
 Los servidores públicos y particulares que incurran en responsabilidad frente al Estado, serán sancionados conforme a lo siguiente:
 
-Se impondrán, mediante juicio político, las sanciones indicadas en el artículo 111 de esta Constitución, a los servidores públicos señalados en el mismo precepto, cuando en el ejercicio de sus funciones incurran en actos u omisiones que redunden en perjuicio de los intereses públicos fundamentales o de su buen despacho.
+I. Se impondrán, mediante juicio político, las sanciones indicadas en el artículo 111 de esta Constitución, a los servidores públicos señalados en el mismo precepto, cuando en el ejercicio de sus funciones incurran en actos u omisiones que redunden en perjuicio de los intereses públicos fundamentales o de su buen despacho.
 
 No procede el juicio político por la mera expresión de ideas.
 
-La comisión de delitos por parte de cualquier servidor público o particulares que incurra en hechos de corrupción, será sancionada en los términos de la legislación penal aplicable.
+II. La comisión de delitos por parte de cualquier servidor público o particulares que incurra en hechos de corrupción, será sancionada en los términos de la legislación penal aplicable.
 
 Las leyes determinarán los casos y las circunstancias en los que se deba sancionar penalmente por causa de enriquecimiento ilícito a los servidores públicos que, durante el tiempo de su encargo, o por motivos del mismo, por sí o por interpósita persona, aumenten su patrimonio, adquieran bienes o se conduzcan como dueños sobre ellos, cuya procedencia lícita no pudiesen justificar. Las leyes penales sancionarán con el decomiso y con la privación de la propiedad de dichos bienes, además de las otras penas que correspondan;
 
-Se aplicarán sanciones administrativas a los servidores públicos por los actos u omisiones que afecten la legalidad, honradez, lealtad, imparcialidad y eficiencia que deban observar en el desempeño de sus empleos, cargos o comisiones. Dichas sanciones consistirán en amonestación, suspensión, destitución e inhabilitación, así como en sanciones económicas, y deberán establecerse de acuerdo con los beneficios económicos que, en su caso, haya obtenido el responsable y con los daños y perjuicios patrimoniales causados por los actos u omisiones. La ley establecerá los procedimientos para la investigación y sanción de dichos actos u omisiones.
+III. Se aplicarán sanciones administrativas a los servidores públicos por los actos u omisiones que afecten la legalidad, honradez, lealtad, imparcialidad y eficiencia que deban observar en el desempeño de sus empleos, cargos o comisiones. Dichas sanciones consistirán en amonestación, suspensión, destitución e inhabilitación, así como en sanciones económicas, y deberán establecerse de acuerdo con los beneficios económicos que, en su caso, haya obtenido el responsable y con los daños y perjuicios patrimoniales causados por los actos u omisiones. La ley establecerá los procedimientos para la investigación y sanción de dichos actos u omisiones.
 
 *REFORMADO, P.O. 14 DE MARZO DE 2025*
 
@@ -2725,7 +2725,7 @@ Los entes públicos tendrán órganos internos de control con las facultades que
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 14 DE MARZO DE 2025*
 
-El Tribunal de Justicia Administrativa del Estado de Chiapas impondrá a los particulares que intervengan en actos vinculados con faltas administrativas graves, con independencia de otro tipo de responsabilidades, las sanciones económicas; inhabilitación para participar en adquisiciones, arrendamientos, prestación de servicios u obras públicas; así como el resarcimiento de los daños y perjuicios ocasionados a la Hacienda Pública o a los entes públicos estatales o municipales. Las personas morales serán sancionadas en los términos de esta fracción cuando los actos vinculados con faltas administrativas graves sean realizados por personas físicas que actúen a nombre o representación de la persona moral y en beneficio de ella.
+IV. El Tribunal de Justicia Administrativa del Estado de Chiapas impondrá a los particulares que intervengan en actos vinculados con faltas administrativas graves, con independencia de otro tipo de responsabilidades, las sanciones económicas; inhabilitación para participar en adquisiciones, arrendamientos, prestación de servicios u obras públicas; así como el resarcimiento de los daños y perjuicios ocasionados a la Hacienda Pública o a los entes públicos estatales o municipales. Las personas morales serán sancionadas en los términos de esta fracción cuando los actos vinculados con faltas administrativas graves sean realizados por personas físicas que actúen a nombre o representación de la persona moral y en beneficio de ella.
 
 También podrá ordenarse la suspensión de actividades, disolución o intervención de la sociedad respectiva cuando se trate de faltas administrativas graves que causen perjuicio a la Hacienda Pública o a los entes públicos estatales o municipales, siempre que la sociedad obtenga un beneficio económico y se acredite participación de sus órganos de administración, de vigilancia o de sus socios, o en aquellos casos que se advierta que la sociedad es utilizada de manera sistemática para vincularse con faltas administrativas graves; en estos supuestos la sanción se ejecutará hasta que la resolución sea definitiva. Las leyes establecerán los procedimientos para la investigación e imposición de las sanciones aplicables de dichos actos u omisiones.
 
@@ -2819,19 +2819,19 @@ El Sistema contará con un Comité Coordinador y un Consejo de Participación Ci
 
 La ley que regule al Sistema Anticorrupción del Estado de Chiapas, desarrollará su integración, atribuciones, funcionamiento atendiendo a las siguientes bases:
 
-Contará con una integración y atribuciones equivalentes a las que la Ley General del Sistema Nacional Anticorrupción otorga al referido Sistema Nacional.
+I. Contará con una integración y atribuciones equivalentes a las que la Ley General del Sistema Nacional Anticorrupción otorga al referido Sistema Nacional.
 
-El Sistema tendrá acceso a la información pública necesaria, adecuada y oportuna para el mejor desempeño de sus funciones.
+II. El Sistema tendrá acceso a la información pública necesaria, adecuada y oportuna para el mejor desempeño de sus funciones.
 
-Las recomendaciones, políticas públicas e informes que emita deberán tener respuesta de los sujetos públicos a quienes se dirija.
+III. Las recomendaciones, políticas públicas e informes que emita deberán tener respuesta de los sujetos públicos a quienes se dirija.
 
-Preverá atribuciones y procedimientos adecuados para dar seguimiento a las recomendaciones, informes y políticas que emita.
+IV. Preverá atribuciones y procedimientos adecuados para dar seguimiento a las recomendaciones, informes y políticas que emita.
 
-Rendirá un informe público a los titulares de los poderes en el que dé cuenta de las acciones anticorrupción, los riesgos identificados, los costos potenciales generados y los resultados de sus recomendaciones. Para este efecto deberá seguir las metodologías que emita el Sistema Nacional.
+V. Rendirá un informe público a los titulares de los poderes en el que dé cuenta de las acciones anticorrupción, los riesgos identificados, los costos potenciales generados y los resultados de sus recomendaciones. Para este efecto deberá seguir las metodologías que emita el Sistema Nacional.
 
-La Presidencia de la instancia de coordinación del Sistema Anticorrupción del Estado de Chiapas, deberá corresponder al Consejo de Participación Ciudadana, y
+VI. La Presidencia de la instancia de coordinación del Sistema Anticorrupción del Estado de Chiapas, deberá corresponder al Consejo de Participación Ciudadana, y
 
-Los integrantes del Consejo de Participación Ciudadana deberán reunir como mínimo los requisitos previstos en la Ley General del Sistema Nacional Anticorrupción y ser designados mediante un procedimiento análogo al previsto para el Comité de Participación Ciudadana.
+VII. Los integrantes del Consejo de Participación Ciudadana deberán reunir como mínimo los requisitos previstos en la Ley General del Sistema Nacional Anticorrupción y ser designados mediante un procedimiento análogo al previsto para el Comité de Participación Ciudadana.
 
 ###### Artículo 116.
 
@@ -2907,13 +2907,13 @@ Las leyes de desarrollo constitucional serán discutidas y aprobadas por mayorí
 
 Para que las adiciones y reformas a la presente Constitución puedan ser parte de la misma, se requiere:
 
-Que el Congreso del Estado, con la aprobación de las dos terceras partes de los Diputados que lo integren, acuerden las reformas o adiciones.
+I. Que el Congreso del Estado, con la aprobación de las dos terceras partes de los Diputados que lo integren, acuerden las reformas o adiciones.
 
-Que la Minuta Proyecto de Decreto se publique en el Periódico Oficial del Estado.
+II. Que la Minuta Proyecto de Decreto se publique en el Periódico Oficial del Estado.
 
-Que la mayoría de los Ayuntamientos den su aprobación dentro de los 30 días siguientes a aquel en que hubiere comunicado la Minuta Proyecto de Decreto de reformas y/o adiciones, entendiéndose que su abstención es aprobación.
+III. Que la mayoría de los Ayuntamientos den su aprobación dentro de los 30 días siguientes a aquel en que hubiere comunicado la Minuta Proyecto de Decreto de reformas y/o adiciones, entendiéndose que su abstención es aprobación.
 
-El Congreso del Estado o la Comisión Permanente en su caso, harán el computo de los votos de los Ayuntamientos que aprueben la Minuta Proyecto de Decreto de reformas y adiciones y realice la declaratoria correspondiente.
+IV. El Congreso del Estado o la Comisión Permanente en su caso, harán el computo de los votos de los Ayuntamientos que aprueben la Minuta Proyecto de Decreto de reformas y adiciones y realice la declaratoria correspondiente.
 
 #### Capítulo II · De la Inviolabilidad de la Constitución
 
@@ -3549,17 +3549,17 @@ El personal administrativo que actualmente labora en el Consejo Estatal Electora
 
 Por esta única vez, la elección del Consejero Presidente y de los Consejeros Electorales que integrarán el Consejo General del Instituto Estatal Electoral, se hará sucesivamente, a más tardar el día dos del mes de noviembre del año 2000; y deberá quedar instalado el día primero de diciembre de ese mismo año, conforme al procedimiento siguiente:
 
-\- A más tardar el día 28 del mes de octubre del año 2000, las fracciones parlamentarias deberán presentar ante la Comisión Permanente del Congreso del Estado una relación con el nombre de las personas propuestas, hasta en número igual al de los Consejeros Electorales propietarios a elegir;
+A). - A más tardar el día 28 del mes de octubre del año 2000, las fracciones parlamentarias deberán presentar ante la Comisión Permanente del Congreso del Estado una relación con el nombre de las personas propuestas, hasta en número igual al de los Consejeros Electorales propietarios a elegir;
 
-\- Recibidas las propuestas, que en su caso se presenten, la Comisión Permanente convocará a un período extraordinario de sesiones del Congreso del Estado, con el único objeto de elegir de entre las propuestas formuladas al Consejero Presidente y a los Consejeros Electorales que habrán de integrar el Consejo General del Instituto Estatal Electoral;
+B). - Recibidas las propuestas, que en su caso se presenten, la Comisión Permanente convocará a un período extraordinario de sesiones del Congreso del Estado, con el único objeto de elegir de entre las propuestas formuladas al Consejero Presidente y a los Consejeros Electorales que habrán de integrar el Consejo General del Instituto Estatal Electoral;
 
-\- En la fecha prevista por la convocatoria que se refiere el inciso anterior, el Congreso del Estado previa lectura de las propuestas recibidas, las turnará a la Comisión de Gobernación y puntos Constitucionales, a efecto de que verifique el cumplimiento de los requisitos establecidos en el Código Electoral así como para evaluar y calificar los merecimientos, capacidad, idoneidad, estudios y experiencia en la materia de las personas propuestas. La verificación se circunscribirá a los elementos objetivos, por lo que los requisitos exigidos se acreditarán con las constancias respectivas emitidas por las instancias competentes;
+C). - En la fecha prevista por la convocatoria que se refiere el inciso anterior, el Congreso del Estado previa lectura de las propuestas recibidas, las turnará a la Comisión de Gobernación y puntos Constitucionales, a efecto de que verifique el cumplimiento de los requisitos establecidos en el Código Electoral así como para evaluar y calificar los merecimientos, capacidad, idoneidad, estudios y experiencia en la materia de las personas propuestas. La verificación se circunscribirá a los elementos objetivos, por lo que los requisitos exigidos se acreditarán con las constancias respectivas emitidas por las instancias competentes;
 
-\- Hecha la verificación, evaluación y calificación a que se refiere el inciso anterior, la Comisión de Gobernación y puntos Constitucionales emitirá y presentará dictamen para someterlo a la consideración del Congreso del Estado;
+D). - Hecha la verificación, evaluación y calificación a que se refiere el inciso anterior, la Comisión de Gobernación y puntos Constitucionales emitirá y presentará dictamen para someterlo a la consideración del Congreso del Estado;
 
-\- El Congreso del Estado, con base en el dictamen que formule la Comisión de Gobernación y puntos constitucionales, procederá a elegir sucesivamente, por el voto de las dos terceras partes de sus miembros presentes, al Consejero Presidente y a los consejeros electorales propietarios y suplentes del Consejo General del Instituto Estatal Electoral; y
+E). - El Congreso del Estado, con base en el dictamen que formule la Comisión de Gobernación y puntos constitucionales, procederá a elegir sucesivamente, por el voto de las dos terceras partes de sus miembros presentes, al Consejero Presidente y a los consejeros electorales propietarios y suplentes del Consejo General del Instituto Estatal Electoral; y
 
-\- El Consejero Presidente y los Consejeros Electorales del Consejo General del Instituto Estatal Electoral, elegidos conforme a las disposiciones del presente decreto durarán en funciones hasta el 15 de diciembre del año 2007, salvo aquellos que se hayan nombrado de conformidad con lo dispuesto por el artículo quinto transitorio de este decreto.
+F). - El Consejero Presidente y los Consejeros Electorales del Consejo General del Instituto Estatal Electoral, elegidos conforme a las disposiciones del presente decreto durarán en funciones hasta el 15 de diciembre del año 2007, salvo aquellos que se hayan nombrado de conformidad con lo dispuesto por el artículo quinto transitorio de este decreto.
 
 **Artículo OCTAVO.**
 
@@ -4013,9 +4013,9 @@ Las reformas de los artículos 22 y 61, de la Constitución Política del Estado
 
 Como excepción a lo dispuesto por los artículos 16 y 61, de la Constitución Política del Estado, por única ocasión:
 
-La elección para Diputados al Congreso del Estado que integrarán la Sexagésima Cuarta Legislatura, se celebrará el primer domingo de octubre del año dos mil diez; tomarán protesta el día dieciséis de noviembre del año de la elección y cesarán en sus funciones el día treinta de septiembre del año dos mil doce.
+a) La elección para Diputados al Congreso del Estado que integrarán la Sexagésima Cuarta Legislatura, se celebrará el primer domingo de octubre del año dos mil diez; tomarán protesta el día dieciséis de noviembre del año de la elección y cesarán en sus funciones el día treinta de septiembre del año dos mil doce.
 
-Los integrantes de los Ayuntamientos serán electos el primer domingo de octubre del año dos mil diez; tomarán la protesta respectiva el día primero de enero del año dos mil once y cesarán en sus funciones el treinta de septiembre del año dos mil doce.
+b) Los integrantes de los Ayuntamientos serán electos el primer domingo de octubre del año dos mil diez; tomarán la protesta respectiva el día primero de enero del año dos mil once y cesarán en sus funciones el treinta de septiembre del año dos mil doce.
 
 **Transitorio Tercero.**
 
@@ -4345,13 +4345,13 @@ El presente Decreto entrará en vigor al día siguiente de su publicación en el
 
 Para la LXIV Legislatura que inicia el día 16 de noviembre del año 2010 y concluye el 30 de septiembre del año 2012, por única ocasión la Presidencia de la Junta de Coordinación Política y la Mesa Directiva del Congreso del Estado se regirán conforme a lo siguiente:
 
-La responsabilidad de presidir la Junta de Coordinación Política, tendrá una duración de siete meses y quince días. Esta encomienda se desempeñara sucesivamente por los coordinadores de los grupos parlamentarios, en orden decreciente del número de Legisladores que la integren.
+a) La responsabilidad de presidir la Junta de Coordinación Política, tendrá una duración de siete meses y quince días. Esta encomienda se desempeñara sucesivamente por los coordinadores de los grupos parlamentarios, en orden decreciente del número de Legisladores que la integren.
 
-La Mesa Directiva será electa por mayoría calificada de las dos terceras partes de los diputados que integran el congreso; la integrará un presidente, dos vice-presidentes, dos secretarios y dos prosecretarios, quienes duraran en funciones siete meses y quince días, inclusive en los recesos del congreso en la que, sin mayor trámite se convertirá en comisión permanente.
+b) La Mesa Directiva será electa por mayoría calificada de las dos terceras partes de los diputados que integran el congreso; la integrará un presidente, dos vice-presidentes, dos secretarios y dos prosecretarios, quienes duraran en funciones siete meses y quince días, inclusive en los recesos del congreso en la que, sin mayor trámite se convertirá en comisión permanente.
 
 El nombramiento del Presidente de la Mesa Directiva deberá de recaer sucesivamente entre los miembros de los tres grupos parlamentarios con mayor número de Diputados, en orden decreciente.
 
-En ningún caso podrán fungir simultáneamente como Presidente de la Junta de Coordinación Política y de la Mesa Directiva, dos Diputados de la misma filiación partidista.
+c) En ningún caso podrán fungir simultáneamente como Presidente de la Junta de Coordinación Política y de la Mesa Directiva, dos Diputados de la misma filiación partidista.
 
 **Transitorio Tercero.**
 
@@ -4513,9 +4513,9 @@ En observancia a lo dispuesto en el párrafo quinto, del artículo 19 de la Cons
 
 Para la elección del diputado 41 que integrará la circunscripción especial a que se refiere el párrafo quinto, del artículo 19 de la Constitución Política del Estado de Chiapas, que por este Decreto se adiciona, se deberá legislar las siguientes reglas:
 
-Se establecerán casillas para recepción de votación plurinominal donde exista mayor población de chiapanecos en el extranjero.
+a) Se establecerán casillas para recepción de votación plurinominal donde exista mayor población de chiapanecos en el extranjero.
 
-La integración de la lista de la circunscripción plurinominal especial.
+b) La integración de la lista de la circunscripción plurinominal especial.
 
 **Artículo Cuarto.**
 
@@ -5615,15 +5615,15 @@ Con el propósito de no retrasar la atención y resolución de los conflictos de
 
 Las referencias, atribuciones o menciones que hagan otros ordenamientos legales, administrativos y demás normativa aplicable, en relación a los Tribunales que por este Decreto se extinguen, se entenderán conferidas y serán atendidas de la forma siguiente:
 
-Las contenidas en la Ley del Servicio Civil del Estado y los Municipios de Chiapas, el Código de Organización del Poder Judicial del Estado y demás legislación aplicable, atribuidas al extinto Tribunal del Trabajo Burocrático, funcionando en Pleno o en Salas, a los Juzgados Especializados en materia Burocrática.
+a) Las contenidas en la Ley del Servicio Civil del Estado y los Municipios de Chiapas, el Código de Organización del Poder Judicial del Estado y demás legislación aplicable, atribuidas al extinto Tribunal del Trabajo Burocrático, funcionando en Pleno o en Salas, a los Juzgados Especializados en materia Burocrática.
 
-Las contenidas en la Ley de Control Constitucional para el Estado de Chiapas, el Código de Organización del Poder Judicial del Estado y demás legislación aplicable en materia de control constitucional, que correspondían al extinto Tribunal de Justicia Constitucional, al Pleno de Distrito que por este Decreto se instituye.
+b) Las contenidas en la Ley de Control Constitucional para el Estado de Chiapas, el Código de Organización del Poder Judicial del Estado y demás legislación aplicable en materia de control constitucional, que correspondían al extinto Tribunal de Justicia Constitucional, al Pleno de Distrito que por este Decreto se instituye.
 
-Las relativas a la resolución de las diferencias o conflictos entre trabajadores y patrones que no sea (sic) competencia del Tribunal Laboral o Juzgados de Distrito del Poder Judicial de la Federación, a que se refiere la fracción XX, del artículo 123, Apartado A, de la Constitución Política de los Estados Unidos Mexicanos, y su ley reglamentaria, a partir de la implementación del nuevo sistema de justicia laboral, a los Juzgados Especializados en Materia Laboral.
+c) Las relativas a la resolución de las diferencias o conflictos entre trabajadores y patrones que no sea (sic) competencia del Tribunal Laboral o Juzgados de Distrito del Poder Judicial de la Federación, a que se refiere la fracción XX, del artículo 123, Apartado A, de la Constitución Política de los Estados Unidos Mexicanos, y su ley reglamentaria, a partir de la implementación del nuevo sistema de justicia laboral, a los Juzgados Especializados en Materia Laboral.
 
 Los Juzgados Especializados en Materia Laboral, empezarán a funcionar conforme lo establecen los Artículos Transitorios del Decreto por el que se Reforman, Adicionan y Derogan diversas disposiciones de la Ley Federal del Trabajo, de la Ley Orgánica del Poder Judicial de la Federación, de la Ley Federal de la Defensoría Pública, de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores y de la Ley del Seguro Social, en materia de justicia laboral, libertad sindical y negociación colectiva, publicado en el Diario Oficial de la Federación el día uno de mayo de dos mil diecinueve.
 
-Las contenidas en la Ley de Procedimientos Administrativos para el Estado de Chiapas, la Ley de Responsabilidades Administrativas y demás normativa que se refiera o correspondan al Tribunal de Justicia Administrativa, que se extingue, al Tribunal Administrativo del Poder Judicial del Estado que por este Decreto se instituye.
+d) Las contenidas en la Ley de Procedimientos Administrativos para el Estado de Chiapas, la Ley de Responsabilidades Administrativas y demás normativa que se refiera o correspondan al Tribunal de Justicia Administrativa, que se extingue, al Tribunal Administrativo del Poder Judicial del Estado que por este Decreto se instituye.
 
 El Congreso del Estado deberá legislar lo conducente para la creación y funcionamiento de los Juzgados Especializados en Responsabilidad Administrativa y de Jurisdicción Administrativa, en un plazo de sesenta días siguientes a la publicación de este Decreto.
 

@@ -64,11 +64,11 @@ La recaudación y en general el manejo de la Hacienda Pública Municipal, corres
 
 El pago de los impuestos, derechos, aprovechamientos, contribuciones de mejoras y productos se hará en la Tesorería Municipal o en las oficinas que previamente se autoricen para ese efecto o salvo cuando la Ley disponga expresamente otra cosa, observándose las reglas siguientes:
 
-Los pagos mensuales y bimestrales se efectuarán en los quince primeros días de cada mes o bimestre en el que se generaron;
+I. Los pagos mensuales y bimestrales se efectuarán en los quince primeros días de cada mes o bimestre en el que se generaron;
 
-Los pagos anuales en los primeros treinta días del año al que corresponda el pago;
+II. Los pagos anuales en los primeros treinta días del año al que corresponda el pago;
 
-Fuera de los casos anteriores y a falta de disposición expresa, las demás contribuciones se causarán al efectuarse el acto que causa el tributo o al solicitarse o recibirse el servicio respectivo.
+III. Fuera de los casos anteriores y a falta de disposición expresa, las demás contribuciones se causarán al efectuarse el acto que causa el tributo o al solicitarse o recibirse el servicio respectivo.
 
 ### Título SEGUNDO · DE LOS IMPUESTOS
 
@@ -84,39 +84,39 @@ El objeto del impuesto predial incluye la propiedad o posesión de las construcc
 
 Son sujetos de este impuesto:
 
-Los propietarios, copropietarios y condóminos de predios;
+I. Los propietarios, copropietarios y condóminos de predios;
 
-Los titulares de certificados de participación inmobiliaria o de cualquier otro título similar;
+II. Los titulares de certificados de participación inmobiliaria o de cualquier otro título similar;
 
-Los fideicomitentes y los fideicomisarios, según sea el caso;
+III. Los fideicomitentes y los fideicomisarios, según sea el caso;
 
-Los titulares de los derechos agrarios sobre la propiedad ejidal o comunal, de conformidad con lo establecido en la Ley Agraria;
+IV. Los titulares de los derechos agrarios sobre la propiedad ejidal o comunal, de conformidad con lo establecido en la Ley Agraria;
 
-Quienes tengan la posesión de predios por cualquier titulo;
+V. Quienes tengan la posesión de predios por cualquier titulo;
 
-Los poseedores que por cualquier título tengan la concesión, uso y goce de predios del dominio privado del Estado, de sus Municipios o de la Federación; y,
+VI. Los poseedores que por cualquier título tengan la concesión, uso y goce de predios del dominio privado del Estado, de sus Municipios o de la Federación; y,
 
-Los poseedores de bienes vacantes, mientras los detenten.
+VII. Los poseedores de bienes vacantes, mientras los detenten.
 
 ###### Artículo 11.
 
 Son responsables solidarios con los contribuyentes obligados de este impuesto:
 
-El enajenante de bienes inmuebles mediante contrato de compra-venta con reserva de dominio mientras no se trasmita la propiedad.
+I. El enajenante de bienes inmuebles mediante contrato de compra-venta con reserva de dominio mientras no se trasmita la propiedad.
 
-Los representantes legales de los condominios tratándose de copropietarios regidos por este sistema;
+II. Los representantes legales de los condominios tratándose de copropietarios regidos por este sistema;
 
-Los representantes legales de sociedad, asociaciones, comunidades y particulares respecto de los predios de sus representados;
+III. Los representantes legales de sociedad, asociaciones, comunidades y particulares respecto de los predios de sus representados;
 
-Los fideicomitentes mientras sean poseedores del predio objeto del fideicomiso o de los fideicomisarios que tengan posesión del predio, aún cuando todavía no se les transmita la propiedad;
+IV. Los fideicomitentes mientras sean poseedores del predio objeto del fideicomiso o de los fideicomisarios que tengan posesión del predio, aún cuando todavía no se les transmita la propiedad;
 
-Los funcionarios, notarios y empleados públicos que autoricen algún acto jurídico, o den trámite (sic) algún documento, sin que haya cubierto el pago de este impuesto, con independencia de la determinación de las sanciones a que haya lugar;
+V. Los funcionarios, notarios y empleados públicos que autoricen algún acto jurídico, o den trámite (sic) algún documento, sin que haya cubierto el pago de este impuesto, con independencia de la determinación de las sanciones a que haya lugar;
 
-Los usufructuarios de bienes inmuebles;
+VI. Los usufructuarios de bienes inmuebles;
 
-Los comisariados o representantes ejidales en los términos de la ley de la materia; y,
+VII. Los comisariados o representantes ejidales en los términos de la ley de la materia; y,
 
-Los adquirentes de predios en relación al impuesto y sus accesorios insolutos a la fecha de la adquisición; en todo caso los predios quedarán preferentemente afectados al pago del impuesto y sus accesorios, independientemente de quien detente la propiedad o posesión de los mismos.
+VIII. Los adquirentes de predios en relación al impuesto y sus accesorios insolutos a la fecha de la adquisición; en todo caso los predios quedarán preferentemente afectados al pago del impuesto y sus accesorios, independientemente de quien detente la propiedad o posesión de los mismos.
 
 ###### Artículo 12.
 
@@ -142,21 +142,21 @@ En el caso de bienes inmuebles en copropiedad destinados a uso habitacional, se 
 
 Es base gravable del impuesto:
 
-Tratándose de predios urbanos edificados el 60% de su valor catastral;
+I. Tratándose de predios urbanos edificados el 60% de su valor catastral;
 
-Tratándose de predios urbanos no edificados el 100% de su valor catastral;
+II. Tratándose de predios urbanos no edificados el 100% de su valor catastral;
 
-Tratándose de predios rústicos edificados el 60% de su valor catastral;
+III. Tratándose de predios rústicos edificados el 60% de su valor catastral;
 
-Tratándose de predios rústicos no edificados el 100% de su valor catastral;
+IV. Tratándose de predios rústicos no edificados el 100% de su valor catastral;
 
-Para predios rústicos mayores a 5000 metros cuadrados con fines agrícolas, ganaderos o forestales el 60% de su valor catastral;
+V. Para predios rústicos mayores a 5000 metros cuadrados con fines agrícolas, ganaderos o forestales el 60% de su valor catastral;
 
-En los casos de predios sujetos al régimen ejidal, el valor fiscal con el que lo haya manifestado el poseedor;
+VI. En los casos de predios sujetos al régimen ejidal, el valor fiscal con el que lo haya manifestado el poseedor;
 
-Tratándose de construcciones en predios ejidales, el 60% de su valor catastral; y,
+VII. Tratándose de construcciones en predios ejidales, el 60% de su valor catastral; y,
 
-Tratándose de predios y edificaciones con fines industriales, incluidas haciendas de beneficio de metales y establecimientos metalúrgicos, el 100% de su valor catastral.
+VIII. Tratándose de predios y edificaciones con fines industriales, incluidas haciendas de beneficio de metales y establecimientos metalúrgicos, el 100% de su valor catastral.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
@@ -222,11 +222,11 @@ Las manifestaciones y avisos de los particulares y notarios que exijan esta ley,
 
 Los sujetos de este impuesto están obligados a presentar los avisos correspondientes, dentro de los 30 días naturales siguientes en que se celebren o se realicen según sea el caso, los contratos, permisos, hechos o actos siguientes:
 
-De compra-venta, venta con reserva de dominio, promesa de venta o cualquier otro traslativo de dominio de bienes inmuebles;
+I. De compra-venta, venta con reserva de dominio, promesa de venta o cualquier otro traslativo de dominio de bienes inmuebles;
 
-De construcción, reconstrucción, ampliación, modificación, demolición de construcciones ya existentes; y,
+II. De construcción, reconstrucción, ampliación, modificación, demolición de construcciones ya existentes; y,
 
-De fusión, subdivisión y fraccionamiento de predios.
+III. De fusión, subdivisión y fraccionamiento de predios.
 
 Se tendrá por cumplida esta obligación, respecto de la fracción I, con la presentación de los avisos exigidos por esta Ley, para el pago del impuesto sobre traslación de dominio y otras operaciones con bienes inmuebles.
 
@@ -246,27 +246,27 @@ El Ayuntamiento podrá reducir o condonar el pago del impuesto predial de predio
 
 Para la determinación de este impuesto correspondiente a predios en general cuya venta se opere mediante el sistema de fraccionamiento, se aplicarán las tasas correspondientes a predios no edificados que les sean relativas conforme a la Ley de Ingresos Municipal, debiéndose determinar bimestralmente la base fiscal, de acuerdo al siguiente procedimiento:
 
-Se obtendrá la suma de los siguientes valores: a). El de adquisición o aportación del predio, obtenido en los términos de esta Ley o la Ley de Catastro del Estado, con deducción de un 15% correspondiente a las áreas de donación Municipal; y b). El del costo, integrados todos sus elementos con las modificaciones o adiciones efectuadas en el bimestre de que se trate.
+I. Se obtendrá la suma de los siguientes valores: a). El de adquisición o aportación del predio, obtenido en los términos de esta Ley o la Ley de Catastro del Estado, con deducción de un 15% correspondiente a las áreas de donación Municipal; y b). El del costo, integrados todos sus elementos con las modificaciones o adiciones efectuadas en el bimestre de que se trate.
 
-A la suma obtenida, se le restará el importe de las fracciones vendidas en el mismo bimestre;
+II. A la suma obtenida, se le restará el importe de las fracciones vendidas en el mismo bimestre;
 
-La diferencia resultante, constituirá la base fiscal correspondiente al bimestre;
+III. La diferencia resultante, constituirá la base fiscal correspondiente al bimestre;
 
-La cantidad obtenida por la diferencia a que se refiere la fracción II, para un bimestre determinado, representará el valor de adquisición o aportación del predio para el bimestre siguiente; y,
+IV. La cantidad obtenida por la diferencia a que se refiere la fracción II, para un bimestre determinado, representará el valor de adquisición o aportación del predio para el bimestre siguiente; y,
 
-Una vez entregado al Municipio el fraccionamiento, las partes del mismo que no se hayan vendido, se reputarán como propiedad del fraccionamiento, y a partir de ese momento se les dará el tratamiento señalado en la Ley de Catastro del Estado, y en esta Ley.
+V. Una vez entregado al Municipio el fraccionamiento, las partes del mismo que no se hayan vendido, se reputarán como propiedad del fraccionamiento, y a partir de ese momento se les dará el tratamiento señalado en la Ley de Catastro del Estado, y en esta Ley.
 
 ###### Artículo 27.
 
 Los sujetos del impuesto a que se refiere el Artículo anterior, podrán optar por sujetarse al siguiente sistema de tributación:
 
-La base fiscal la constituirá el valor de adquisición o aportación del predio, determinado en los términos previstos en el presente ordenamiento o los de la Ley de Catastro del Estado. Esta base permanecerá constante y por tanto no sufrirá ni aumentos ni disminuciones, desde la iniciación del fraccionamiento y hasta su entrega al municipio;
+I. La base fiscal la constituirá el valor de adquisición o aportación del predio, determinado en los términos previstos en el presente ordenamiento o los de la Ley de Catastro del Estado. Esta base permanecerá constante y por tanto no sufrirá ni aumentos ni disminuciones, desde la iniciación del fraccionamiento y hasta su entrega al municipio;
 
-La tasa aplicable sobre la base determinada conforme a la fracción anterior, será de 12 al millar anual;
+II. La tasa aplicable sobre la base determinada conforme a la fracción anterior, será de 12 al millar anual;
 
-El pago del impuesto deberá efectuarse por anualidades anticipadas: a). Tratándose de fraccionamientos en fase preventiva en el mes siguiente al de su iniciación, cubriendo hasta el sexto bimestre del año de su constitución. b). Tratándose de fraccionamientos en operación, durante los meses de enero y febrero de cada año; y,
+III. El pago del impuesto deberá efectuarse por anualidades anticipadas: a). Tratándose de fraccionamientos en fase preventiva en el mes siguiente al de su iniciación, cubriendo hasta el sexto bimestre del año de su constitución. b). Tratándose de fraccionamientos en operación, durante los meses de enero y febrero de cada año; y,
 
-Una vez entregado al Municipio el fraccionamiento, las partes del mismo que no se hayan vendido se reputarán como propiedad del fraccionamiento, y a partir, de ese momento se les dará el tratamiento señalado en la Ley de Catastro del Estado y en la presente Ley.
+IV. Una vez entregado al Municipio el fraccionamiento, las partes del mismo que no se hayan vendido se reputarán como propiedad del fraccionamiento, y a partir, de ese momento se les dará el tratamiento señalado en la Ley de Catastro del Estado y en la presente Ley.
 
 #### Capítulo SEGUNDO · DEL IMPUESTO SOBRE TRASLACION DE DOMINIO Y OTRAS OPERACIONES CON BIENES INMUEBLES
 
@@ -276,29 +276,29 @@ Están obligados a pago del impuesto sobre traslación de dominio y otras operac
 
 Para los efectos de esta Ley se entiende por traslación de dominio la que deriva de:
 
-Todo acto por el que se trasmita la propiedad, incluyendo la donación, la que ocurra por causa de muerte y la aportación a toda clase de asociaciones o sociedades;
+I. Todo acto por el que se trasmita la propiedad, incluyendo la donación, la que ocurra por causa de muerte y la aportación a toda clase de asociaciones o sociedades;
 
-La compra-venta en la que el vendedor se reserva la propiedad, aún cuando la transferencia de ésta opere con posterioridad;
+II. La compra-venta en la que el vendedor se reserva la propiedad, aún cuando la transferencia de ésta opere con posterioridad;
 
-La promesa de adquirir, cuando se pacte que el futuro comprador entrará en posesión de los bienes o que el futuro vendedor recibirá el predio de la venta o parte de él, antes de que se celebre el contrato prometido;
+III. La promesa de adquirir, cuando se pacte que el futuro comprador entrará en posesión de los bienes o que el futuro vendedor recibirá el predio de la venta o parte de él, antes de que se celebre el contrato prometido;
 
-La sesión de derechos de comprador o del futuro comprador en los casos de las fracciones II y III que anteceden, respectivamente;
+IV. La sesión de derechos de comprador o del futuro comprador en los casos de las fracciones II y III que anteceden, respectivamente;
 
-Fusión o escisión de sociedades;
+V. Fusión o escisión de sociedades;
 
-La dación en pago y la liquidación reducción de capital, pago de especie de remanentes, utilidades o dividendos de asociaciones o sociedades civiles o mercantiles;
+VI. La dación en pago y la liquidación reducción de capital, pago de especie de remanentes, utilidades o dividendos de asociaciones o sociedades civiles o mercantiles;
 
-Constitución de usufructo, transmisión de éste o de la nuda propiedad, así como la extinción de usufructo temporal;
+VII. Constitución de usufructo, transmisión de éste o de la nuda propiedad, así como la extinción de usufructo temporal;
 
-Prescripción positiva;
+VIII. Prescripción positiva;
 
-La cesión de derechos del heredero o legatario, cuando entre los bienes de la sucesión haya inmuebles, en la parte relativa y en proporción a éstos;
+IX. La cesión de derechos del heredero o legatario, cuando entre los bienes de la sucesión haya inmuebles, en la parte relativa y en proporción a éstos;
 
-Enajenación a través del fideicomiso, en los términos del Código Fiscal de la Federación;
+X. Enajenación a través del fideicomiso, en los términos del Código Fiscal de la Federación;
 
-En las permutas se considerará que se efectúan dos adquisiciones; y,
+XI. En las permutas se considerará que se efectúan dos adquisiciones; y,
 
-Información testimonial ad-perpetuam.
+XII. Información testimonial ad-perpetuam.
 
 ###### Artículo 29.
 
@@ -308,9 +308,9 @@ La base del impuesto se calculará aplicando la tasa que establece el artículo 
 
 Será base gravable de este impuesto:
 
-El valor del inmueble determinado mediante avalúo que a solicitud de los interesados practique la autoridad catastral municipal y ante la imposibilidad técnica, alguna institución especializada.
+I. El valor del inmueble determinado mediante avalúo que a solicitud de los interesados practique la autoridad catastral municipal y ante la imposibilidad técnica, alguna institución especializada.
 
-El precio o valor del inmueble señalado en el acto traslativo de dominio, si es mayor al del avaluo a que se refiere la fracción anterior.
+II. El precio o valor del inmueble señalado en el acto traslativo de dominio, si es mayor al del avaluo a que se refiere la fracción anterior.
 
 En caso de existir diferencias entre el valor catastral, de avalúo, contractual o comercial, la base para el pago del impuesto será el mayor de tales valores.
 
@@ -332,15 +332,15 @@ Quedan eximidos de la obligación de presentar el avalúo a que se refiere la fr
 
 La reducción a que se refiere el Artículo 29, se realizará conforme a lo siguiente:
 
-Se considerará como un sólo inmueble, los bienes que sean o resulten colindantes adquiridos por la misma persona en un período de 24 meses;
+I. Se considerará como un sólo inmueble, los bienes que sean o resulten colindantes adquiridos por la misma persona en un período de 24 meses;
 
 De la suma de los precios o valores de los predios únicamente se tendrá derecho a hacer una sola vez la reducción, la que se calculará al momento en que se realice la primera adquisición. El adquiriente deberá manifestar, bajo protesta de decir verdad, al fedatario ante quien se formalice toda adquisición si el predio objeto de la operación colinda con otro que hubiere adquirido con anterioridad, para que se ajuste el monto de la reducción y pagará en su caso las diferencias del impuesto que corresponda. Lo dispuesto en esta fracción no es aplicable a las adquisiciones por causa de muerte;
 
-Cuando se adquiera parte de la propiedad o de los derechos de un inmueble, a que se refiere el Artículo 29 de esta Ley, la reducción se hará en la proporción que corresponda a dicha parte;
+II. Cuando se adquiera parte de la propiedad o de los derechos de un inmueble, a que se refiere el Artículo 29 de esta Ley, la reducción se hará en la proporción que corresponda a dicha parte;
 
-Tratándose del usufructo o de la nuda propiedad únicamente se tendrá derecho al 50% de la reducción por cada uno de ellos; y,
+III. Tratándose del usufructo o de la nuda propiedad únicamente se tendrá derecho al 50% de la reducción por cada uno de ellos; y,
 
-Cuando del inmueble formen parte departamentos habitacionales, la reducción se hará por cada uno de ellos. Lo dispuesto en este párrafo no es aplicable a hoteles.
+IV. Cuando del inmueble formen parte departamentos habitacionales, la reducción se hará por cada uno de ellos. Lo dispuesto en este párrafo no es aplicable a hoteles.
 
 No se consideran departamentos habitacionales los que por sus características originales, se destinen a servicios domésticos, portería o guarda de vehículos, aún cuando se utilicen para otros fines.
 
@@ -352,27 +352,27 @@ El impuesto sobre traslación de dominio y otras operaciones con bienes inmueble
 
 Los sujetos de este impuesto presentarán en la Tesorería Municipal una declaración por quintuplicado que contendrá:
 
-Nombre y domicilio de los contratantes o del adquiriente en su caso;
+I. Nombre y domicilio de los contratantes o del adquiriente en su caso;
 
-Fecha en que se extendió la escritura pública o de la celebración del contrato privado o de la resolución judicial y en este último caso, fecha en que se causó ejecutoria;
+II. Fecha en que se extendió la escritura pública o de la celebración del contrato privado o de la resolución judicial y en este último caso, fecha en que se causó ejecutoria;
 
-Nombre del notario ante quien se haya otorgado la escritura, mención de que se trata, de contrato privado o indicación de que el juzgado dictó la resolución;
+III. Nombre del notario ante quien se haya otorgado la escritura, mención de que se trata, de contrato privado o indicación de que el juzgado dictó la resolución;
 
-Naturaleza del acto o concepto de la adquisición;
+IV. Naturaleza del acto o concepto de la adquisición;
 
-Publicación, nomenclatura, superficie y linderos del predio;
+V. Publicación, nomenclatura, superficie y linderos del predio;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Antecedentes de propiedad del inmueble en el Registro Público de la Propiedad y del Comercio;
+VI. Antecedentes de propiedad del inmueble en el Registro Público de la Propiedad y del Comercio;
 
-Valor gravable que se haya determinado por la institución que hubiere efectuado el avalúo y la fecha de éste;
+VII. Valor gravable que se haya determinado por la institución que hubiere efectuado el avalúo y la fecha de éste;
 
-Número de la cuenta del impuesto predial del inmueble;
+VIII. Número de la cuenta del impuesto predial del inmueble;
 
-Liquidación del impuesto; y,
+IX. Liquidación del impuesto; y,
 
-Los demás datos que exija la forma oficial en que deberán hacerse las liquidaciones.
+X. Los demás datos que exija la forma oficial en que deberán hacerse las liquidaciones.
 
 Cuando se trate de divisiones de la casa común y disolución de la sociedad conyugal, a la declaración se acompañará una copia de la escritura o del contrato privado en su caso.
 
@@ -390,35 +390,35 @@ La declaración deberá acompañarse, además de lo señalado en los párrafos a
 
 Las declaraciones a que se refiere este artículo se harán en las formas oficiales que apruebe la Tesorería Municipal y se presentarán dentro de un plazo de 20 días hábiles, contados:
 
-\- A partir de la fecha de la autorización preventiva de la escritura pública o la fecha del contrato privado en su caso;
+a). - A partir de la fecha de la autorización preventiva de la escritura pública o la fecha del contrato privado en su caso;
 
-\- Cuando se trate de cesión de derechos hereditarios efectuados antes de que se haga la adjudicación de bienes en el juicio sucesorio, a partir de la fecha de adjudicación;
+b). - Cuando se trate de cesión de derechos hereditarios efectuados antes de que se haga la adjudicación de bienes en el juicio sucesorio, a partir de la fecha de adjudicación;
 
-\- Tratándose de compra-venta con reserva de dominio o cualesquiera otros contratos traslativos de dominio sujetos a condición suspensiva, a partir de la fecha de autorización preventiva de la escritura pública en que se haga constar el cumplimiento de la condición para que la transmisión opere, o de la fecha del documento privado en que se exprese dicha constancia;
-
-*REFORMADO, P.O. 25 DE DICIEMBRE DE 2017*
-
-Tratándose de la adquisición de la propiedad de bienes inmuebles en virtud de prescripción o de remate, judicial o administrativo, el plazo será de setenta días hábiles contados a partir de la fecha en que hubiera causado ejecutoria la resolución judicial respectiva, si se trata de prescripción o de la fecha en que hubiere quedado firme el auto que fincó el remate;
+c). - Tratándose de compra-venta con reserva de dominio o cualesquiera otros contratos traslativos de dominio sujetos a condición suspensiva, a partir de la fecha de autorización preventiva de la escritura pública en que se haga constar el cumplimiento de la condición para que la transmisión opere, o de la fecha del documento privado en que se exprese dicha constancia;
 
 *REFORMADO, P.O. 25 DE DICIEMBRE DE 2017*
 
-En los casos de traslación de dominio, como consecuencia de sentencias judiciales, el término será de setenta días hábiles contados a partir de la fecha en que dicha sentencia hubiera causado ejecutoria.
+d) Tratándose de la adquisición de la propiedad de bienes inmuebles en virtud de prescripción o de remate, judicial o administrativo, el plazo será de setenta días hábiles contados a partir de la fecha en que hubiera causado ejecutoria la resolución judicial respectiva, si se trata de prescripción o de la fecha en que hubiere quedado firme el auto que fincó el remate;
+
+*REFORMADO, P.O. 25 DE DICIEMBRE DE 2017*
+
+e) En los casos de traslación de dominio, como consecuencia de sentencias judiciales, el término será de setenta días hábiles contados a partir de la fecha en que dicha sentencia hubiera causado ejecutoria.
 
 ###### Artículo 34.
 
 El pago del impuesto deberá hacerse dentro del mes siguiente a aquel en que se realice cualquiera de los supuestos que a continuación se señalan:
 
-Cuando se constituya o adquiera el usufructo o la nuda propiedad. En el caso de usufructo temporal, cuando se extinga;
+I. Cuando se constituya o adquiera el usufructo o la nuda propiedad. En el caso de usufructo temporal, cuando se extinga;
 
-A la adjudicación de los bienes de la sucesión o a los tres años de la muerte del autor de la misma si transcurrido dicho plazo no se hubiere llevado a cabo la adjudicación así como al cederse los derechos hereditarios o al enajenarse bienes por la sucesión. En estos dos últimos casos, el impuesto correspondiente a la adquisición por causa de muerte, se causará en el momento que se realice la sesión o la enajenación, independientemente del que se cause por el cesionario o por el adquiriente;
+II. A la adjudicación de los bienes de la sucesión o a los tres años de la muerte del autor de la misma si transcurrido dicho plazo no se hubiere llevado a cabo la adjudicación así como al cederse los derechos hereditarios o al enajenarse bienes por la sucesión. En estos dos últimos casos, el impuesto correspondiente a la adquisición por causa de muerte, se causará en el momento que se realice la sesión o la enajenación, independientemente del que se cause por el cesionario o por el adquiriente;
 
-Tratándose de adquisiciones efectuadas a través de fideicomisos, cuando se realicen los supuestos de la enajenación, en los términos del Código Fiscal de la Federación;
+III. Tratándose de adquisiciones efectuadas a través de fideicomisos, cuando se realicen los supuestos de la enajenación, en los términos del Código Fiscal de la Federación;
 
-Al protocolizarse o inscribirse el reconocimiento judicial de la prescripción positiva; y,
+IV. Al protocolizarse o inscribirse el reconocimiento judicial de la prescripción positiva; y,
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-En los no previstos en las fracciones anteriores, cuando los actos de que se trate se eleven a escrituras públicas o se inscriban en el Registro Público de la Propiedad y del Comercio, para poder surtir efectos ante terceros en los términos del derecho común, y si no están sujetos a ésta formalidad, al adquirirse el dominio conforme a las leyes.
+V. En los no previstos en las fracciones anteriores, cuando los actos de que se trate se eleven a escrituras públicas o se inscriban en el Registro Público de la Propiedad y del Comercio, para poder surtir efectos ante terceros en los términos del derecho común, y si no están sujetos a ésta formalidad, al adquirirse el dominio conforme a las leyes.
 
 El contribuyente podrá pagar el impuesto por anticipado
 
@@ -426,9 +426,9 @@ El contribuyente podrá pagar el impuesto por anticipado
 
 Son responsables solidarios con los sujetos de este impuesto:
 
-Quienes trasmitan o adquieran según el caso los bienes y derechos a que se refiere este impuesto; y,
+I. Quienes trasmitan o adquieran según el caso los bienes y derechos a que se refiere este impuesto; y,
 
-Los funcionarios y empleados públicos, notarios y corredores que expidan testimonios o den trámite a algún documento en que se consignen actos, convenios, contratos u operaciones objeto de este impuesto, sin que éste se encuentre cubierto, independientemente de las sanciones por las infracciones en que se hubiere incurrido.
+II. Los funcionarios y empleados públicos, notarios y corredores que expidan testimonios o den trámite a algún documento en que se consignen actos, convenios, contratos u operaciones objeto de este impuesto, sin que éste se encuentre cubierto, independientemente de las sanciones por las infracciones en que se hubiere incurrido.
 
 ###### Artículo 36.
 
@@ -442,13 +442,13 @@ Los notarios o quienes hagan sus veces los registradores y las autoridades compe
 
 Las personas físicas o morales cuya actividad preponderante sea la venta de inmuebles, tendrán además, las siguientes obligaciones:
 
-Presentar para su autorización ante la Tesorería Municipal, los contratos debidamente pre numerados;
+I. Presentar para su autorización ante la Tesorería Municipal, los contratos debidamente pre numerados;
 
-Conservar copia de los contratos, facturas y recibos de cobranza que originen las ventas;
+II. Conservar copia de los contratos, facturas y recibos de cobranza que originen las ventas;
 
-Llevar un registro por cada operación que consigne como mínimo los siguientes datos: a) nombre del comprador; b) domicilio; c) número de contrato; d) manzana y lote; e) monto total de la operación e importe de cada una de las mensualidades; f) fecha y número del recibo de abono y g) saldo por amortizar incluyendo capital e interés determinado mensualmente.
+III. Llevar un registro por cada operación que consigne como mínimo los siguientes datos: a) nombre del comprador; b) domicilio; c) número de contrato; d) manzana y lote; e) monto total de la operación e importe de cada una de las mensualidades; f) fecha y número del recibo de abono y g) saldo por amortizar incluyendo capital e interés determinado mensualmente.
 
-Deberán formular una declaración mensual para el pago de este impuesto, en las formas aprobadas, dentro de los primeros quince días siguientes al mes en que se realizaron las operaciones. Estas declaraciones deberán presentarse en la Tesorería Municipal, adjuntando para el efecto, copia de los contratos celebrados. La Tesorería Municipal al recibir el pago del impuesto a que se refiere este capítulo, deberán entregar al contribuyente un recibo por cada predio, que contendrá el número de cuenta predial, la clave catastral, número de contrato, nombre del comprador, número de manzana, superficie e importe de la operación. Los fraccionadores que cumplan con lo establecido en este Artículo, dejarán de ser solidarios responsables del pago de impuesto predial de los inmuebles por ellos enajenados.
+IV. Deberán formular una declaración mensual para el pago de este impuesto, en las formas aprobadas, dentro de los primeros quince días siguientes al mes en que se realizaron las operaciones. Estas declaraciones deberán presentarse en la Tesorería Municipal, adjuntando para el efecto, copia de los contratos celebrados. La Tesorería Municipal al recibir el pago del impuesto a que se refiere este capítulo, deberán entregar al contribuyente un recibo por cada predio, que contendrá el número de cuenta predial, la clave catastral, número de contrato, nombre del comprador, número de manzana, superficie e importe de la operación. Los fraccionadores que cumplan con lo establecido en este Artículo, dejarán de ser solidarios responsables del pago de impuesto predial de los inmuebles por ellos enajenados.
 
 Para el caso de que la operación no llegue a concretarse, el interesado tendrá derecho a la devolución que corresponda o a la compensación contra el impuesto a pagar por otras operaciones.
 
@@ -456,19 +456,19 @@ Para el caso de que la operación no llegue a concretarse, el interesado tendrá
 
 No se pagará este impuesto en los siguientes casos:
 
-En las adquisiciones por las instituciones de asistencia o de beneficencia, autorizadas por las leyes de la materia, instituciones públicas de enseñanza, con autorización o con reconocimiento de validez oficial de estudios en los términos de la Ley Federal de Educación por los bienes destinados exclusivamente a sus fines educativos;
+I. En las adquisiciones por las instituciones de asistencia o de beneficencia, autorizadas por las leyes de la materia, instituciones públicas de enseñanza, con autorización o con reconocimiento de validez oficial de estudios en los términos de la Ley Federal de Educación por los bienes destinados exclusivamente a sus fines educativos;
 
-En las adquisiciones que se realicen al constituir o disolver la sociedad conyugal; así como en el acto en que se cambien las capitulaciones matrimoniales. No queda incluida en esta fracción la transmisión hereditaria de la parte correspondiente a cada cónyuge en la sociedad conyugal;
+II. En las adquisiciones que se realicen al constituir o disolver la sociedad conyugal; así como en el acto en que se cambien las capitulaciones matrimoniales. No queda incluida en esta fracción la transmisión hereditaria de la parte correspondiente a cada cónyuge en la sociedad conyugal;
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2013*
 
-En las adquisiciones por el Estado y los municipios;
+III. En las adquisiciones por el Estado y los municipios;
 
-(DEROGADA, P.O. 21 DE MAYO DE 2012)
+IV. (DEROGADA, P.O. 21 DE MAYO DE 2012)
 
-En las adquisiciones realizadas por los organismos descentralizados de la Federación, Estados y Municipios que promuevan la vivienda de interés social;
+V. En las adquisiciones realizadas por los organismos descentralizados de la Federación, Estados y Municipios que promuevan la vivienda de interés social;
 
-Tampoco se pagará el impuesto sobre traslación de dominio y otras operaciones con bienes inmuebles, en la adquisición de inmuebles que hagan los arrendatarios financieros al ejercer la opción de compra en los términos del contrato de arrendamiento financiero.
+VI. Tampoco se pagará el impuesto sobre traslación de dominio y otras operaciones con bienes inmuebles, en la adquisición de inmuebles que hagan los arrendatarios financieros al ejercer la opción de compra en los términos del contrato de arrendamiento financiero.
 
 ###### Artículo 40.
 
@@ -516,17 +516,17 @@ La base para determinar el monto del impuesto, serán los ingresos totales perci
 
 El impuesto a que se refiere el presente capítulo se liquidará de conformidad con las cuotas, tasas o tarifas que al efecto se establezcan en la Ley de Ingresos de cada Municipio, en términos del Artículo 5º de esta Ley, al cerrarse la taquilla, caja o al obtenerse del Ayuntamiento el permiso correspondiente, de conformidad con las siguientes reglas:
 
-Tratándose de diversiones o espectáculos en los que el boletaje se expenda fuera de la taquilla con anterioridad a la fecha en que se realice el evento, sobre el número total de los boletos vendidos, debiendo el empresario mostrar al interventor el boletaje no utilizado, a efecto de que se calcule el número total de los vendidos;
+I. Tratándose de diversiones o espectáculos en los que el boletaje se expenda fuera de la taquilla con anterioridad a la fecha en que se realice el evento, sobre el número total de los boletos vendidos, debiendo el empresario mostrar al interventor el boletaje no utilizado, a efecto de que se calcule el número total de los vendidos;
 
-Tratándose de juegos con premios, tales como rifas, loterías, concursos o sorteos, el impuesto será liquidado con una anticipación de cinco días, respecto de la fecha en que han de celebrarse. En el caso de que, celebrada la actividad gravada, no se haya cubierto el crédito fiscal en términos de este Artículo, la Tesorería Municipal podrá ordenar la retención del o los premios como garantía del pago del crédito fiscal, sin perjuicio de que se aplique el procedimiento administrativo de ejecución en términos del Código Fiscal Municipal.
+II. Tratándose de juegos con premios, tales como rifas, loterías, concursos o sorteos, el impuesto será liquidado con una anticipación de cinco días, respecto de la fecha en que han de celebrarse. En el caso de que, celebrada la actividad gravada, no se haya cubierto el crédito fiscal en términos de este Artículo, la Tesorería Municipal podrá ordenar la retención del o los premios como garantía del pago del crédito fiscal, sin perjuicio de que se aplique el procedimiento administrativo de ejecución en términos del Código Fiscal Municipal.
 
-Tratándose de impuesto cobrable por cuota, deberá liquidarse con tres días de anticipación a la fecha en que se ofrezca la diversión, juego o espectáculo, motivo del gravamen;
+III. Tratándose de impuesto cobrable por cuota, deberá liquidarse con tres días de anticipación a la fecha en que se ofrezca la diversión, juego o espectáculo, motivo del gravamen;
 
-Tratándose de juegos, aparatos mecánicos y/o electrónicos accionados por monedas o fichas que se exploten en forma temporal y mediante permiso otorgado por el ayuntamiento el impuesto se liquidará por anticipado y al momento de obtener el permiso de referencia.
+IV. Tratándose de juegos, aparatos mecánicos y/o electrónicos accionados por monedas o fichas que se exploten en forma temporal y mediante permiso otorgado por el ayuntamiento el impuesto se liquidará por anticipado y al momento de obtener el permiso de referencia.
 
-Tratándose de contribuyentes habituales del presente impuesto el pago lo realizarán por mensualidades adelantadas. Se entenderá habitual cuando el periodo autorizado sea mayor a 30 días y eventual si es menor a dicho periodo,
+V. Tratándose de contribuyentes habituales del presente impuesto el pago lo realizarán por mensualidades adelantadas. Se entenderá habitual cuando el periodo autorizado sea mayor a 30 días y eventual si es menor a dicho periodo,
 
-Las cantidades que se paguen por el derecho a reservar localidades en los espectáculos gravados por este capítulo, se considerarán como sobre-precios de las entradas y causarán el impuesto de acuerdo con las tasas y cuotas que al efecto se fijen en la Ley de Ingresos del Municipio.
+VI. Las cantidades que se paguen por el derecho a reservar localidades en los espectáculos gravados por este capítulo, se considerarán como sobre-precios de las entradas y causarán el impuesto de acuerdo con las tasas y cuotas que al efecto se fijen en la Ley de Ingresos del Municipio.
 
 ###### Artículo 50.
 
@@ -560,11 +560,11 @@ Para efectos de este impuesto, se entiende por comercio ambulante, toda aquella 
 
 Se exceptúan del pago de este impuesto a:
 
-Los vendedores de periódicos;
+I. Los vendedores de periódicos;
 
-A quien transporte sin comercializar, toda clase de mercancías, productos y animales en tránsito en los Municipios.
+II. A quien transporte sin comercializar, toda clase de mercancías, productos y animales en tránsito en los Municipios.
 
-A quien realice actos de comercio en forma accidental.
+III. A quien realice actos de comercio en forma accidental.
 
 Las autoridades Municipales tomarán las medidas de identificación que estimen pertinentes, para determinar las excepciones del presente Artículo.
 
@@ -812,11 +812,11 @@ Los derechos que se causan por los servicios que presta el Registro del Estado F
 
 Las autoridades municipales exentarán de cobro los derechos por:
 
-Registro de nacimiento;
+a) Registro de nacimiento;
 
-Realización del procedimiento administrativo de corrección de actas; y
+b) Realización del procedimiento administrativo de corrección de actas; y
 
-Búsqueda de actas cuando las personas no presenten datos sobre el registro.
+c) Búsqueda de actas cuando las personas no presenten datos sobre el registro.
 
 ###### Artículo 99.
 
@@ -836,13 +836,13 @@ Los derechos que se causen por estos servicios, se pagarán de conformidad con l
 
 No causan este derecho las certificaciones, legalizaciones y expedición de copias certificadas solicitadas de oficio, por las autoridades de la federación, estado o municipios y:
 
-Las que se expidan para acreditar la clausura de algún establecimiento comercial o cualquiera otra causa que justifique la exención de este gravamen.
+I. Las que se expidan para acreditar la clausura de algún establecimiento comercial o cualquiera otra causa que justifique la exención de este gravamen.
 
-Las que acuerde el Ayuntamiento, el Presidente Municipal o cualquiera otra de las autoridades fiscales Municipales, con las prerrogativas que les otorga el Código Fiscal Municipal.
+II. Las que acuerde el Ayuntamiento, el Presidente Municipal o cualquiera otra de las autoridades fiscales Municipales, con las prerrogativas que les otorga el Código Fiscal Municipal.
 
 *ADICIONADA, P.O. 27 DE JULIO DE 2015*
 
-La primera copia certificada del acta de nacimiento, será expedida sin costo, por las autoridades municipales
+III. La primera copia certificada del acta de nacimiento, será expedida sin costo, por las autoridades municipales
 
 ##### Sección TERCERA · DERECHOS POR SERVICIOS DE EXPEDICIÓN Y RENOVACIÓN DE PLACA DE FUNCIONAMIENTO DE ESTABLECIMIENTOS COMERCIALES E INDUSTRIALES
 
@@ -866,17 +866,17 @@ Las cuotas y tarifas señaladas en el Artículo anterior deberán considerar ent
 
 Cualquier cambio o modificación de las características del establecimiento o negociación, deberá avisarse por escrito, a la Tesorería Municipal que corresponda, como sigue:
 
-En caso de traspaso, con diez días de anticipación y no podrá efectuarse éste sin que previamente se compruebe que el establecimiento o negociación está al corriente en el pago de sus obligaciones fiscales;
+I. En caso de traspaso, con diez días de anticipación y no podrá efectuarse éste sin que previamente se compruebe que el establecimiento o negociación está al corriente en el pago de sus obligaciones fiscales;
 
-En caso de cambio de nombre o razón social, con diez días de anticipación;
+II. En caso de cambio de nombre o razón social, con diez días de anticipación;
 
-En caso de modificación del capital social, dentro de los diez días siguientes de aquel en que se efectúe;
+III. En caso de modificación del capital social, dentro de los diez días siguientes de aquel en que se efectúe;
 
-En caso de cambio de local, el aviso se dará con diez días de anticipación como mínimo, acompañándose de los certificados necesarios que expida la presidencia municipal, de que el nuevo local reúne los requisitos y condiciones necesarias para su objeto;
+IV. En caso de cambio de local, el aviso se dará con diez días de anticipación como mínimo, acompañándose de los certificados necesarios que expida la presidencia municipal, de que el nuevo local reúne los requisitos y condiciones necesarias para su objeto;
 
-En caso de que se cambie el giro o actividad de la negociación o establecimiento, se considerará como apertura; y,
+V. En caso de que se cambie el giro o actividad de la negociación o establecimiento, se considerará como apertura; y,
 
-En caso de clausura, dentro de los siguientes veinte días.
+VI. En caso de clausura, dentro de los siguientes veinte días.
 
 ###### Artículo 108.
 
@@ -922,17 +922,17 @@ Los derechos establecidos en el Artículo 114 de esta Ley, se pagarán de confor
 
 Cualquier cambio o modificación de las características del establecimiento o negociación, deberá avisarse por escrito, a la Tesorería Municipal que corresponda, como sigue:
 
-En caso de traspaso, con diez días de anticipación y no podrá efectuarse éste sin que previamente se compruebe que el establecimiento o negociación está al corriente en el pago de sus obligaciones fiscales;
+I. En caso de traspaso, con diez días de anticipación y no podrá efectuarse éste sin que previamente se compruebe que el establecimiento o negociación está al corriente en el pago de sus obligaciones fiscales;
 
-En caso de cambio de nombre o razón social, con diez días de anticipación;
+II. En caso de cambio de nombre o razón social, con diez días de anticipación;
 
-En caso de modificación del capital social, dentro de los diez días siguientes de aquel en que se efectúe;
+III. En caso de modificación del capital social, dentro de los diez días siguientes de aquel en que se efectúe;
 
-En caso de cambio de local, el aviso se dará con diez días de anticipación como mínimo, acompañándose de los certificados necesarios que expida la presidencia municipal, de que el nuevo local reúne los requisitos y condiciones necesarias para su objeto;
+IV. En caso de cambio de local, el aviso se dará con diez días de anticipación como mínimo, acompañándose de los certificados necesarios que expida la presidencia municipal, de que el nuevo local reúne los requisitos y condiciones necesarias para su objeto;
 
-En caso de que se cambie el giro o actividad de la negociación o establecimiento, se considerará como apertura; y,
+V. En caso de que se cambie el giro o actividad de la negociación o establecimiento, se considerará como apertura; y,
 
-En caso de clausura, dentro de los siguientes veinte días.
+VI. En caso de clausura, dentro de los siguientes veinte días.
 
 ###### Artículo 117.
 
@@ -988,17 +988,17 @@ El interesado deberá manifestar a la autoridad municipal correspondiente, a má
 
 Los derechos que se causen por estos servicios, se pagarán con base en la siguiente clasificación y de conformidad con las cuotas y tarifas establecidas en la Ley de Ingresos de cada Municipio, de conformidad con el Artículo 5º de esta Ley.
 
-Para estacionamientos y pensiones de primera categoría, y que son los que cuenten con pavimento o con techo, según el número de cajones:
+I. Para estacionamientos y pensiones de primera categoría, y que son los que cuenten con pavimento o con techo, según el número de cajones:
 
-\- Por apertura
+a). - Por apertura
 
-\- Por renovación
+b). - Por renovación
 
-Para estacionamientos y pensiones de segunda categoría y que son los que no cuentan con pavimento o con techo, según el número de cajones:
+II. Para estacionamientos y pensiones de segunda categoría y que son los que no cuentan con pavimento o con techo, según el número de cajones:
 
-\- Por apertura
+a). - Por apertura
 
-\- Por renovación
+b). - Por renovación
 
 Para la determinación de las tasas o tarifas aplicables a los derechos establecidos en este Artículo, en las leyes de ingresos de aquellos municipios que cuenten con plan de desarrollo Urbano en términos de la Ley de Asentamientos Humanos, Desarrollo Urbano, y Ordenamiento Territorial del Estado de Hidalgo y su Reglamento, podrá considerarse además como elemento para su determinación, la ubicación del inmueble.
 
@@ -1032,67 +1032,67 @@ Para el caso de controversias respecto de límites, medidas y colindancias, se e
 
 El pago de los derechos por alineamiento, deslinde y nomenclatura, así como por la realización de levantamientos topográficos se determinara de conformidad con las cuotas y tarifas establecidas en la Ley de Ingresos de cada Municipio de conformidad con el Artículo 5º de esta Ley, según los siguientes conceptos:
 
-Otorgamiento de número oficial;
+I. Otorgamiento de número oficial;
 
-Verificación física y ubicación oficial de inmueble;
+II. Verificación física y ubicación oficial de inmueble;
 
-Constancia de no afectación de fraccionamientos, áreas verdes y vialidades:
+III. Constancia de no afectación de fraccionamientos, áreas verdes y vialidades:
 
 1.- Verificación de la poligonal de fraccionamiento
 
 2.- Levantamiento topográfico de poligonales, incluye planos y cálculos:
 
-\- Hasta 5,000 M2
+a). - Hasta 5,000 M2
 
-\- De 5,001 hasta menos de 10,000 M2
+b). - De 5,001 hasta menos de 10,000 M2
 
-\- De 1 a 2 has.
+c). - De 1 a 2 has.
 
-\- De más de 2 a 5 has.
+d). - De más de 2 a 5 has.
 
-\- De más de 5 a 10 has.
+e). - De más de 5 a 10 has.
 
-\- De más de 10 a 20 has.
+f). - De más de 10 a 20 has.
 
-\- De más 20 a 50 has.
+g). - De más 20 a 50 has.
 
-\- De más 50 a 100 has.
+h). - De más 50 a 100 has.
 
-\- De más de 100 has.
+i). - De más de 100 has.
 
-Levantamiento topográfico de predio con área de terreno y edificación
+IV. Levantamiento topográfico de predio con área de terreno y edificación
 
-\- Hasta 150 m2
+a). - Hasta 150 m2
 
-\- De 151 a 250 m2
+b). - De 151 a 250 m2
 
-\- De 251 a 500 m2
+c). - De 251 a 500 m2
 
-\- De 501 a 750 m2
+d). - De 501 a 750 m2
 
-\- De 751 a 1,000 m2
+e). - De 751 a 1,000 m2
 
-\- De 1,001 a 1,500 m2
+f). - De 1,001 a 1,500 m2
 
-\- De 1,501 a 2,000 m2
+g). - De 1,501 a 2,000 m2
 
-\- De 2,001 a 2,500 m2
+h). - De 2,001 a 2,500 m2
 
-\- Más de 2,500 m2
+i). - Más de 2,500 m2
 
-Levantamiento topográfico en calle:
+V. Levantamiento topográfico en calle:
 
-\- Por los primeros 2,000 m2
+a). - Por los primeros 2,000 m2
 
-\- De 2,001 a 10, 000 m2
+b). - De 2,001 a 10, 000 m2
 
-\- De 10,001 a 50,000 m2
+c). - De 10,001 a 50,000 m2
 
-\- De 50,000 a 100,00 m2
+d). - De 50,000 a 100,00 m2
 
-Certificado o certificación de la ubicación del predio en fraccionamiento autorizado y
+VI. Certificado o certificación de la ubicación del predio en fraccionamiento autorizado y
 
-Aprobación, registro de planos y otorgamiento de claves catastrales.
+VIII. Aprobación, registro de planos y otorgamiento de claves catastrales.
 
 ##### Sección SEGUNDA · DERECHOS POR REALIZACION Y EXPEDICION DE AVALÚOS CATASTRALES
 
@@ -1128,79 +1128,79 @@ Por la expedición de constancias y el otorgamiento de licencias de uso del suel
 
 1.- Por la expedición de constancias:
 
-\- Si el Municipio cuenta con Plan de Desarrollo Urbano vigente, en términos de la Ley de Asentamientos Humanos, Desarrollo Urbano y Ordenamiento Territorial del Estado de Hidalgo y su reglamento.
+a). - Si el Municipio cuenta con Plan de Desarrollo Urbano vigente, en términos de la Ley de Asentamientos Humanos, Desarrollo Urbano y Ordenamiento Territorial del Estado de Hidalgo y su reglamento.
 
-\- Si el Municipio no cuenta con el plan referido en el párrafo que antecede.
+b). - Si el Municipio no cuenta con el plan referido en el párrafo que antecede.
 
 2.- Por el otorgamiento de licencias de uso de suelo unifamiliares, cuya ubicación del predio se localice dentro o fuera de un fraccionamiento, conforme a la siguiente clasificación:
 
-\- Habitacional residencial alto
+a). - Habitacional residencial alto
 
-\- Habitacional residencial medio
+b). - Habitacional residencial medio
 
-\- Habitacional de interés medio
+c). - Habitacional de interés medio
 
-\- Habitacional de interés social
+d). - Habitacional de interés social
 
-\- Habitacional popular
+e). - Habitacional popular
 
-\- Habitacional económico
+f). - Habitacional económico
 
-\- Habitacional de urbanización progresiva
+g). - Habitacional de urbanización progresiva
 
-\- Habitacional campestre
+h). - Habitacional campestre
 
 3.- Licencias de uso del suelo para efectos de construir fraccionamientos o subdivisiones conforme a los siguientes tipos:
 
-\- Subdivisión sin alterar el uso
+a). - Subdivisión sin alterar el uso
 
-\- Subdivisión sin trazo de calles
+b). - Subdivisión sin trazo de calles
 
-\- Subdivisión con trazos de calles
+c). - Subdivisión con trazos de calles
 
-\- Fraccionamiento de urbanización progresiva
+d). - Fraccionamiento de urbanización progresiva
 
-\- Fraccionamiento habitacional económico
+e). - Fraccionamiento habitacional económico
 
-\- Fraccionamiento habitacional popular
+f). - Fraccionamiento habitacional popular
 
-\- Fraccionamiento habitacional de interés social
+g). - Fraccionamiento habitacional de interés social
 
-\- Fraccionamiento habitacional de interés medio
+h). - Fraccionamiento habitacional de interés medio
 
-\- Fraccionamiento habitacional residencial medio
+i). - Fraccionamiento habitacional residencial medio
 
-\- Fraccionamiento habitacional residencial alto
+j). - Fraccionamiento habitacional residencial alto
 
-\- Fraccionamiento campestre
+k). - Fraccionamiento campestre
 
 4.- Licencia de uso del suelo comercial y de servicios, de acuerdo con las siguientes superficies:
 
-\- Comercial de hasta 30 M2
+a). - Comercial de hasta 30 M2
 
-\- Comercial de 31 M2 hasta 120 M2
+b). - Comercial de 31 M2 hasta 120 M2
 
-\- Comercial de más de 120 M2,
+c). - Comercial de más de 120 M2,
 
-\- Servicios de hasta 30 M2
+d). - Servicios de hasta 30 M2
 
-\- Servicios de 31 M2 hasta 120 M2
+e). - Servicios de 31 M2 hasta 120 M2
 
-\- Servicios de más de 120 M2
+f). - Servicios de más de 120 M2
 
-\- Por cada 30 m2 adicionales.
+g). - Por cada 30 m2 adicionales.
 
 Para la determinación de las tasas o tarifas aplicables a este numeral 4, en las Leyes de ingresos de aquellos Municipios que cuenten con Plan de Desarrollo Urbano en términos de la Ley de Asentamientos Humanos, Desarrollo Urbano, y Ordenamiento Territorial del Estado de Hidalgo y su Reglamento, podrá considerarse además como elemento para su determinación, la ubicación del local.
 
 5.- Licencia de uso de suelo industrial, con base en la clasificación normativa federal vigente y aplicable:
 
-\- Microindustria
+a). - Microindustria
 
-\- Pequeña Industria
+b). - Pequeña Industria
 
-\- Mediana Industria
+c). - Mediana Industria
 
-\- Gran Industria
+d). - Gran Industria
 
 6.- Por la emisión de dictamen de impacto urbano, en términos de lo establecido en la Ley de Asentamientos Humanos, Desarrollo Urbano, y Ordenamiento Territorial del Estado de Hidalgo y su reglamento.
 
@@ -1218,33 +1218,33 @@ Para el cobro de los derechos previstos en el Artículo anterior, los Municipios
 
 Por la revisión y evaluación de los siguientes expedientes técnicos:
 
-\- Subdivisiones sin trazo de calles
+a). - Subdivisiones sin trazo de calles
 
-\- Subdivisiones para vivienda de interés social
+b). - Subdivisiones para vivienda de interés social
 
-\- Subdivisiones para vivienda de tipo medio
+c). - Subdivisiones para vivienda de tipo medio
 
-\- Subdivisiones para vivienda tipo residencial
+d). - Subdivisiones para vivienda tipo residencial
 
-\- Subdivisiones para industria y comercio
+e). - Subdivisiones para industria y comercio
 
-\- Subdivisiones con trazos de calles de usos mixto
+f). - Subdivisiones con trazos de calles de usos mixto
 
-\- Fraccionamiento de urbanización progresiva
+g). - Fraccionamiento de urbanización progresiva
 
-\- Fraccionamiento habitacional económico
+h). - Fraccionamiento habitacional económico
 
-\- Fraccionamiento habitacional popular
+i). - Fraccionamiento habitacional popular
 
-\- Fraccionamiento habitacional de interés social
+j). - Fraccionamiento habitacional de interés social
 
-\- Fraccionamiento habitacional de interés medio
+k). - Fraccionamiento habitacional de interés medio
 
-\- Fraccionamiento habitacional residencial medio
+l). - Fraccionamiento habitacional residencial medio
 
-\- Fraccionamiento habitacional residencial alto
+m). - Fraccionamiento habitacional residencial alto
 
-\- Fraccionamiento campestre
+n). - Fraccionamiento campestre
 
 ###### Artículo 141.
 
@@ -1252,17 +1252,17 @@ Por la expedición de las licencias de subdivisión y autorización de fracciona
 
 1.- Por la autorización de subdivisiones y/o fraccionamientos habitacionales de tipos:
 
-\- Económico, popular, de interés social y de interés medio, así como relotificaciones de los mismos, fusión de predios y constitución de régimen de propiedad en condominio:
+a). - Económico, popular, de interés social y de interés medio, así como relotificaciones de los mismos, fusión de predios y constitución de régimen de propiedad en condominio:
 
-\- Los que se ubiquen en zona metropolitana, por lote
+b). - Los que se ubiquen en zona metropolitana, por lote
 
-\- Para los que se ubiquen en el resto del territorio del municipio, por lote
+c). - Para los que se ubiquen en el resto del territorio del municipio, por lote
 
-\- Relotificaciones en subdivisiones o fraccionamientos, pagarán en forma proporcional a la superficie a relotificar, sobre el costo de los derechos causados por la expedición de la licencia.
+d). - Relotificaciones en subdivisiones o fraccionamientos, pagarán en forma proporcional a la superficie a relotificar, sobre el costo de los derechos causados por la expedición de la licencia.
 
-\- Por fusión de predios
+e). - Por fusión de predios
 
-\- Constitución de régimen de propiedad en condominio se pagará tomando como base la suma de las áreas de propiedad
+f). - Constitución de régimen de propiedad en condominio se pagará tomando como base la suma de las áreas de propiedad
 
 Por autorización y certificación de libros de actas de régimen de propiedad en condominio
 
@@ -1290,53 +1290,53 @@ Es objeto de este derecho el otorgamiento de licencias para la construcción, re
 
 Este derecho se causará y pagará considerando la siguiente clasificación y las cuotas y tarifas aplicables establecidas en la Ley de Ingresos de cada Municipio, de conformidad con el Artículo 5º de esta Ley:
 
-casa habitación por construir por metro cuadrado en:
+I. casa habitación por construir por metro cuadrado en:
 
-\- Fraccionamiento habitacional económico;
+a). - Fraccionamiento habitacional económico;
 
-\- Fraccionamiento habitacional popular;
+b). - Fraccionamiento habitacional popular;
 
-\- Fraccionamiento habitacional de interés social;
+c). - Fraccionamiento habitacional de interés social;
 
-\- Fraccionamiento habitacional de interés medio;
+d). - Fraccionamiento habitacional de interés medio;
 
-\- Fraccionamiento habitacional residencial medio;
+e). - Fraccionamiento habitacional residencial medio;
 
-\- Fraccionamiento habitacional residencial alto;
+f). - Fraccionamiento habitacional residencial alto;
 
-\- Fraccionamiento campestre;
+g). - Fraccionamiento campestre;
 
 La clasificación anterior deberá atender a las características establecidas en el reglamento de la Ley de Asentamientos Humanos, Desarrollo Urbano y Ordenamiento Territorial del Estado de Hidalgo.
 
-para fines comerciales y/o de servicios;
+II. para fines comerciales y/o de servicios;
 
 De conformidad con la clasificación establecida en la Ley de Ingresos para cada Municipio.
 
-Para fines industriales;
+III. Para fines industriales;
 
 De conformidad con la clasificación establecida en la Ley de Ingresos para cada Municipio.
 
-Para cualquier caso no contemplado en las fracciones anteriores, se deberá presentar presupuesto de la obra debidamente validado por la Autoridad Municipal competente y en este caso la determinación de derechos se hará aplicando el 80% del valor reconocido por la autoridad, como base.
+IV. Para cualquier caso no contemplado en las fracciones anteriores, se deberá presentar presupuesto de la obra debidamente validado por la Autoridad Municipal competente y en este caso la determinación de derechos se hará aplicando el 80% del valor reconocido por la autoridad, como base.
 
 Los contribuyentes podrán optar por solicitar la licencia de construcción por etapas, en este caso los derechos a pagar serán los que resulten de aplicar los porcentajes que se establecen a continuación al total de los derechos que se determinaran conforme a lo previsto en las fracciones I a IV de este articulo;
 
 1.- Obra negra 60%
 
-\- cimentación exclusivamente 15%
+a). - cimentación exclusivamente 15%
 
-\- cimentación y levantamiento de pilares y/o columnas estructurales; y muros 30%
+b). - cimentación y levantamiento de pilares y/o columnas estructurales; y muros 30%
 
-\- techado en muros existentes, sin acabados 15%
+c). - techado en muros existentes, sin acabados 15%
 
 2.- acabados 40%
 
-\- aplanado de muros y/o colocación de otros recubrimientos 20%
+a). - aplanado de muros y/o colocación de otros recubrimientos 20%
 
-\- pisos y/o recubrimiento de estos con cualquier material 20%
+b). - pisos y/o recubrimiento de estos con cualquier material 20%
 
-Por la solicitud de renovación de licencia se pagara el 10% de los derechos que correspondería pagar por la primera, atendiendo en su caso, la etapa constructiva de la obra que falte por ejecutar conforme a los porcentajes referidos en la fracción que antecede.
+V. Por la solicitud de renovación de licencia se pagara el 10% de los derechos que correspondería pagar por la primera, atendiendo en su caso, la etapa constructiva de la obra que falte por ejecutar conforme a los porcentajes referidos en la fracción que antecede.
 
-En los casos de modificación de licencia por cambio de proyecto con licencia vigente, los derechos se pagaran aplicando las tarifas que corresponda al tipo de inmueble de que se trate, con relación a la superficie que se modifique o se incremente.
+VI. En los casos de modificación de licencia por cambio de proyecto con licencia vigente, los derechos se pagaran aplicando las tarifas que corresponda al tipo de inmueble de que se trate, con relación a la superficie que se modifique o se incremente.
 
 En los cambios de proyecto con licencia vigente, por una sola ocasión cuando la superficie solicitada sea igual o menor a la superficie autorizada, no se pagaran derechos.
 
@@ -1388,23 +1388,23 @@ Este derecho se causará y pagará de acuerdo con la clasificación establecida 
 
 En las leyes de ingresos de los municipios se establecerán cuotas y tarifas para el pago de derechos por los siguientes servicios relacionados con el desarrollo urbano:
 
-Por expedición de constancias diversas, con excepción de las previstas en el numeral 1 del Artículo 138 de esta Ley.
+I. Por expedición de constancias diversas, con excepción de las previstas en el numeral 1 del Artículo 138 de esta Ley.
 
-Por revisión de documentos diversos, así como por reposición de los emitidos por la autoridad;
+II. Por revisión de documentos diversos, así como por reposición de los emitidos por la autoridad;
 
-Placa de construcción
+III. Placa de construcción
 
-Aviso de terminación de obra
+IV. Aviso de terminación de obra
 
-Por entrega recepción de fraccionamientos
+V. Por entrega recepción de fraccionamientos
 
-Expedición de constancia de seguridad estructural
+VI. Expedición de constancia de seguridad estructural
 
-Copias compulsadas de documentos que obren en el archivo del área responsable de la prestación de servicios en materia de desarrollo urbano y ecología
+VII. Copias compulsadas de documentos que obren en el archivo del área responsable de la prestación de servicios en materia de desarrollo urbano y ecología
 
-Copia de plano de la localidad, copias de fotografías, fotoaéreas, croquis, planos, inspección de predios, examen de planos.
+VIII. Copia de plano de la localidad, copias de fotografías, fotoaéreas, croquis, planos, inspección de predios, examen de planos.
 
-Otros
+IX. Otros
 
 ##### Sección OCTAVA · DERECHOS POR LA PARTICIPACIÓN EN CONCURSOS, LICITACIONES Y EJECUCIÓN DE OBRA PÚBLICA
 
@@ -1454,31 +1454,31 @@ Son derechos especiales para obras por cooperación, los ingresos que perciben (
 
 Se consideran de utilidad pública las siguientes obras:
 
-La pavimentación de la vías públicas de las localidades del municipio, misma que no deberá efectuarse hasta que hayan quedado concluidas las redes de agua y drenaje correspondiente;
+I. La pavimentación de la vías públicas de las localidades del municipio, misma que no deberá efectuarse hasta que hayan quedado concluidas las redes de agua y drenaje correspondiente;
 
-La construcción de banquetas y guarniciones;
+II. La construcción de banquetas y guarniciones;
 
-La instalación en las localidades del municipio de alumbrado público o el mejoramiento y ampliación del existente.
+III. La instalación en las localidades del municipio de alumbrado público o el mejoramiento y ampliación del existente.
 
-La introducción, rehabilitación o ampliación de las redes de agua potable, drenaje y alcantarillado.
+IV. La introducción, rehabilitación o ampliación de las redes de agua potable, drenaje y alcantarillado.
 
 ###### Artículo 166.
 
 Las iniciativas o proyectos sobre construcción o reconstrucción de las obras a que se refiere este capítulo, serán presentadas para su aprobación al Congreso del Estado, por medio del presidente municipal, acompañándola de la siguiente documentación:
 
-Solicitud para la ejecución de la obra;
+I. Solicitud para la ejecución de la obra;
 
-Estudio socioeconómico de la zona afectada por la obra;
+II. Estudio socioeconómico de la zona afectada por la obra;
 
-Estudio técnico de la obra que se trata de ejecutar;
+III. Estudio técnico de la obra que se trata de ejecutar;
 
-Constancia de aprobación de los propietarios de los predios afectados por la obra a ejecutarse;
+IV. Constancia de aprobación de los propietarios de los predios afectados por la obra a ejecutarse;
 
-Relación de todos los predios comprendidos en la zona afectada por la obra, especificando según sea el caso, el número total de metros lineales de frente o de metros cuadrados de superficie, en dicha zona;
+V. Relación de todos los predios comprendidos en la zona afectada por la obra, especificando según sea el caso, el número total de metros lineales de frente o de metros cuadrados de superficie, en dicha zona;
 
-Presupuesto de la obra, especificando la cuota por metro lineal de frente o por metro cuadrado de superficie, según se trate del tipo de obra.
+VI. Presupuesto de la obra, especificando la cuota por metro lineal de frente o por metro cuadrado de superficie, según se trate del tipo de obra.
 
-Constancia de aprobación del proyecto, por parte del cabildo.
+VII. Constancia de aprobación del proyecto, por parte del cabildo.
 
 ###### Artículo 167.
 
@@ -1488,23 +1488,23 @@ La cuota correspondiente por metro lineal de frente o por metro cuadrado de supe
 
 La aprobación para la realización de obras por cooperación, que dicte el Congreso del Estado, deberá ser mediante decreto que se Publicará en el Periódico Oficial del Estado, indicando los siguientes datos:
 
-Naturaleza de la obra, con especificación de si se trata de construcción de obra nueva, reconstrucción o ampliación de la ya existente;
+I. Naturaleza de la obra, con especificación de si se trata de construcción de obra nueva, reconstrucción o ampliación de la ya existente;
 
-Costo total de la obra;
+II. Costo total de la obra;
 
-Deducciones tales como:
+III. Deducciones tales como:
 
-(sic).- Aportaciones de los Gobiernos Federal, Estatal y Municipal.
+b) (sic).- Aportaciones de los Gobiernos Federal, Estatal y Municipal.
 
-\- Donativos de los particulares;
+c). - Donativos de los particulares;
 
-Costo neto de la obra;
+IV. Costo neto de la obra;
 
-Determinación del perímetro de la zona afectada por la obra a realizarse.
+V. Determinación del perímetro de la zona afectada por la obra a realizarse.
 
-Relación de todos los predios comprendidos en la zona de la obra.
+VI. Relación de todos los predios comprendidos en la zona de la obra.
 
-Cuota correspondiente por metro lineal de frente o metro cuadrado de superficie según el tipo de obra de que se trate.
+VII. Cuota correspondiente por metro lineal de frente o metro cuadrado de superficie según el tipo de obra de que se trate.
 
 ###### Artículo 169.
 
@@ -1522,13 +1522,13 @@ La base de los derechos a que se refiere esta sección será el costo neto de la
 
 El costo total de una obra de utilidad pública está constituido por los siguientes conceptos:
 
-Importe del anteproyecto y del proyecto;
+I. Importe del anteproyecto y del proyecto;
 
-Importe de todas las erogaciones inherentes a la ejecución material de la obra;
+II. Importe de todas las erogaciones inherentes a la ejecución material de la obra;
 
-Pago de intereses y gastos bancarios, si se requiere financiamiento,
+III. Pago de intereses y gastos bancarios, si se requiere financiamiento,
 
-Importe de cualquier otra erogación que sea necesaria para realizar el proyecto.
+IV. Importe de cualquier otra erogación que sea necesaria para realizar el proyecto.
 
 ###### Artículo 172.
 
@@ -1566,21 +1566,21 @@ La liquidación de la cantidad a pagar por cada contribuyente se efectuará en b
 
 La notificación a la liquidación deberá contener:
 
-El nombre del propietario;
+I. El nombre del propietario;
 
-La ubicación del predio;
+II. La ubicación del predio;
 
-El número de cuenta predial;
+III. El número de cuenta predial;
 
-El importe total del costo neto de la obra;
+IV. El importe total del costo neto de la obra;
 
-La cuota por metro cuadrado o lineal de frente;
+V. La cuota por metro cuadrado o lineal de frente;
 
-La superficie total del predio o metros lineales del frente según sea el caso;
+VI. La superficie total del predio o metros lineales del frente según sea el caso;
 
-El importe líquido total de la contribución,
+VII. El importe líquido total de la contribución,
 
-El importe de cada pago bimestral.
+VIII. El importe de cada pago bimestral.
 
 ###### Artículo 181.
 
@@ -1604,17 +1604,17 @@ Los notarios, corredores y funcionarios autorizados para dar fe pública, no aut
 
 Por los servicios prestados en materia de seguridad pública y tránsito, se pagarán derechos atendiendo las siguientes disposiciones y de conformidad con las cuotas y tarifas establecidas en la Ley de Ingresos de cada Municipio, de conformidad con el Artículo 5º de esta Ley:
 
-Por los servicios de grúa
+I. Por los servicios de grúa
 
-Por maniobras de rescate de vehículos
+II. Por maniobras de rescate de vehículos
 
-Por almacenamiento de vehículos en corralón municipal
+III. Por almacenamiento de vehículos en corralón municipal
 
 El pago de los derechos establecidos en este Artículo se realizará con independencia del pago de sanciones por infracciones a cualquier disposición legal que en su caso haya sido violentada, debiendo acreditar en todo caso primeramente, el pago de estas últimas.
 
 Para el supuesto previsto en la fracción III de este Artículo, el interesado podrá optar por la dación en pago del vehículo almacenado para cubrir el crédito fiscal generado por tal concepto, en términos de lo previsto en el Código Fiscal Municipal; en este caso, el crédito fiscal correspondiente podrá incluir los derechos, accesorios, infracciones, daños a propiedad municipal y demás gastos erogados por el Municipio.
 
-Por elaboración y expedición de dictamen de riesgo emitido en materia de protección civil, seguridad y transporte.
+IV. Por elaboración y expedición de dictamen de riesgo emitido en materia de protección civil, seguridad y transporte.
 
 ###### Artículo 186.
 
@@ -1628,27 +1628,27 @@ Por los servicios de seguridad, vigilancia y vialidad especial prestados por ele
 
 Quedan comprendidos dentro de este capítulo todos los ingresos ordinarios del municipio no clasificables como impuestos, derechos, productos e ingresos extraordinarios; que se catalogan como:
 
-Intereses moratorios sobre saldos insolutos a la tasa que anualmente se establezca en la Ley de Ingresos para cada Municipio, así como los gastos y honorarios generados por su cobro.
+I. Intereses moratorios sobre saldos insolutos a la tasa que anualmente se establezca en la Ley de Ingresos para cada Municipio, así como los gastos y honorarios generados por su cobro.
 
-Recargos, a la tasa que anualmente se establezca en la Ley de Ingresos para cada Municipio.
+II. Recargos, a la tasa que anualmente se establezca en la Ley de Ingresos para cada Municipio.
 
-Multas impuestas a los infractores de los reglamentos administrativos por bando de policía, así como aquellas impuestas por autoridades federales no fiscales cuyo cobro corresponda al Municipio en términos de los convenios de coordinación fiscal vigentes entre la Federación y el Estado.
+III. Multas impuestas a los infractores de los reglamentos administrativos por bando de policía, así como aquellas impuestas por autoridades federales no fiscales cuyo cobro corresponda al Municipio en términos de los convenios de coordinación fiscal vigentes entre la Federación y el Estado.
 
-Tesoros ocultos;
+IV. Tesoros ocultos;
 
-Bienes y herencias vacantes
+V. Bienes y herencias vacantes
 
-Donaciones hechas a favor del Municipio;
+VI. Donaciones hechas a favor del Municipio;
 
-Cauciones y fianzas, cuya pérdida se declare por resolución firme a favor del Municipio;
+VII. Cauciones y fianzas, cuya pérdida se declare por resolución firme a favor del Municipio;
 
-Reintegros, incluidos los derivados de responsabilidad oficial;
+VIII. Reintegros, incluidos los derivados de responsabilidad oficial;
 
-Intereses;
+IX. Intereses;
 
-Indemnización por daños a bienes Municipales.
+X. Indemnización por daños a bienes Municipales.
 
-Rezagos
+XI. Rezagos
 
 ### Título QUINTO · DE LOS PRODUCTOS
 
@@ -1656,25 +1656,25 @@ Rezagos
 
 Quedarán comprendidos dentro de este capítulo los ingresos que obtenga el Municipio por los siguientes conceptos:
 
-Venta de bienes muebles e inmuebles propiedad del Municipio
+I. Venta de bienes muebles e inmuebles propiedad del Municipio
 
-Arrendamiento de bienes muebles o inmuebles propiedad del Municipio:
+II. Arrendamiento de bienes muebles o inmuebles propiedad del Municipio:
 
-\- Uso de plazas y pisos en las calles, pasajes y lugares públicos;
+A). - Uso de plazas y pisos en las calles, pasajes y lugares públicos;
 
-\- Locales situados en el interior y exterior de los mercados;
+B). - Locales situados en el interior y exterior de los mercados;
 
-\- Estacionamiento en la vía pública;
+C). - Estacionamiento en la vía pública;
 
-\- Arrendamiento de terrenos, montes, pastos y demás bienes del Municipio.
+D). - Arrendamiento de terrenos, montes, pastos y demás bienes del Municipio.
 
-La explotación o enajenación de cualquier naturaleza de los bienes propiedad del Municipio
+III. La explotación o enajenación de cualquier naturaleza de los bienes propiedad del Municipio
 
-Los capitales y valores del municipio y sus rendimientos
+IV. Los capitales y valores del municipio y sus rendimientos
 
-Los bienes de beneficencia
+V. Los bienes de beneficencia
 
-Establecimientos y empresas del Municipio
+VI. Establecimientos y empresas del Municipio
 
 ###### Artículo 189.
 
@@ -1720,19 +1720,19 @@ Son ingresos extraordinarios todos aquellos que la hacienda pública de los muni
 
 Los ingresos a que se refiere el Artículo que antecede son los siguientes:
 
-Aquellos que con ese carácter y excepcionalmente decrete el Congreso del Estado, para el pago de obras o servicios de urgente atención;
+I. Aquellos que con ese carácter y excepcionalmente decrete el Congreso del Estado, para el pago de obras o servicios de urgente atención;
 
-Los que procedan de empréstitos, financiamientos y obligaciones que adquiera el Municipio para fines de interés público, con autorización y aprobación del Congreso del Estado, y conforme a lo que establezcan las Leyes vigentes;
+II. Los que procedan de empréstitos, financiamientos y obligaciones que adquiera el Municipio para fines de interés público, con autorización y aprobación del Congreso del Estado, y conforme a lo que establezcan las Leyes vigentes;
 
-Apoyos financieros del Gobierno Federal o Estatal;
+III. Apoyos financieros del Gobierno Federal o Estatal;
 
-Impuestos y derechos extraordinarios
+IV. Impuestos y derechos extraordinarios
 
-Las aportaciones para obras de beneficencia social
+V. Las aportaciones para obras de beneficencia social
 
-Expropiaciones,
+VI. Expropiaciones,
 
-Otras participaciones extraordinarias.
+VII. Otras participaciones extraordinarias.
 
 ## TRANSITORIOS
 
@@ -1776,7 +1776,7 @@ DADO EN LA RESIDENCIA DEL PODER EJECUTIVO DEL ESTADO LIBRE Y SOBERANO DE HIDALGO
 
 EL GOBERNADOR CONSTITUCIONAL DEL ESTADO DE HIDALGO
 
-JOSÉ FRANCISCO OLVERA RUIZ
+LIC. JOSÉ FRANCISCO OLVERA RUIZ
 
 N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
 

@@ -35,27 +35,27 @@ Definiciones
 
 Para los efectos de esta ley, se entenderá por:
 
-Aportaciones: los recursos públicos que la federación transfiere a la hacienda pública municipal, condicionando su gasto a la consecución y cumplimiento de los objetivos que para cada tipo de aportación establece la Ley de Coordinación Fiscal federal.
+I. Aportaciones: los recursos públicos que la federación transfiere a la hacienda pública municipal, condicionando su gasto a la consecución y cumplimiento de los objetivos que para cada tipo de aportación establece la Ley de Coordinación Fiscal federal.
 
-Aprovechamientos: los ingresos que perciben los ayuntamientos por funciones de derecho público distintos de las contribuciones, participaciones, aportaciones federales que se reciban de acuerdo con las normas del Sistema Nacional de Coordinación Fiscal, de los ingresos derivados de financiamientos y de los que obtengan los organismos paramunicipales.
+II. Aprovechamientos: los ingresos que perciben los ayuntamientos por funciones de derecho público distintos de las contribuciones, participaciones, aportaciones federales que se reciban de acuerdo con las normas del Sistema Nacional de Coordinación Fiscal, de los ingresos derivados de financiamientos y de los que obtengan los organismos paramunicipales.
 
-Contribuciones: los impuestos, contribuciones de mejoras y derechos que perciban los municipios.
+III. Contribuciones: los impuestos, contribuciones de mejoras y derechos que perciban los municipios.
 
-Contribuciones de mejoras: las prestaciones previstas en esta ley a cargo de las personas físicas o morales que se beneficien de manera directa por obras públicas.
+IV. Contribuciones de mejoras: las prestaciones previstas en esta ley a cargo de las personas físicas o morales que se beneficien de manera directa por obras públicas.
 
-Créditos fiscales: las cantidades de contenido monetario que tiene derecho a percibir el municipio o sus organismos descentralizados por contribuciones, aprovechamientos y sus respectivos accesorios o aprovechamientos.
+V. Créditos fiscales: las cantidades de contenido monetario que tiene derecho a percibir el municipio o sus organismos descentralizados por contribuciones, aprovechamientos y sus respectivos accesorios o aprovechamientos.
 
-Derechos: los ingresos establecidos en la ley como contraprestación por los servicios que presta el ayuntamiento o sus organismos paramunicipales en sus funciones de derecho público y los previstos por el uso o aprovechamiento de los bienes de dominio público del patrimonio municipal.
+VI. Derechos: los ingresos establecidos en la ley como contraprestación por los servicios que presta el ayuntamiento o sus organismos paramunicipales en sus funciones de derecho público y los previstos por el uso o aprovechamiento de los bienes de dominio público del patrimonio municipal.
 
-Ejercicio fiscal: el año calendario que comprende del 1 de enero al 31 de diciembre.
+VII. Ejercicio fiscal: el año calendario que comprende del 1 de enero al 31 de diciembre.
 
-Impuestos: las contribuciones establecidas en la ley que deben pagar las personas físicas y morales que se encuentren en la situación jurídica o de hecho prevista por esta y que sean distintas a los derechos y contribuciones de mejoras.
+VIII. Impuestos: las contribuciones establecidas en la ley que deben pagar las personas físicas y morales que se encuentren en la situación jurídica o de hecho prevista por esta y que sean distintas a los derechos y contribuciones de mejoras.
 
-Participaciones: las cantidades de ingresos federales o estatales que los municipios tienen derecho a percibir conforme a las normas del Sistema Nacional de Coordinación Fiscal y del Sistema de Coordinación Fiscal del Estado.
+IX. Participaciones: las cantidades de ingresos federales o estatales que los municipios tienen derecho a percibir conforme a las normas del Sistema Nacional de Coordinación Fiscal y del Sistema de Coordinación Fiscal del Estado.
 
-Productos: las contraprestaciones por los servicios que los municipios prestan en sus funciones de derecho privado, así como por el uso, aprovechamiento o enajenación de bienes del dominio privado.
+X. Productos: las contraprestaciones por los servicios que los municipios prestan en sus funciones de derecho privado, así como por el uso, aprovechamiento o enajenación de bienes del dominio privado.
 
-Recargos: las cantidades que el municipio tiene derecho a recibir por falta de cumplimiento oportuno de las obligaciones fiscales.
+XI. Recargos: las cantidades que el municipio tiene derecho a recibir por falta de cumplimiento oportuno de las obligaciones fiscales.
 
 ###### Artículo 3.
 
@@ -127,15 +127,15 @@ Sujetos del impuesto
 
 Son sujetos del impuesto predial:
 
-Los propietarios de predios urbanos, rústicos, ejidales y comunales, así como de las construcciones permanentes sobre ellas edificadas, ubicados dentro del territorio del municipio.
+I. Los propietarios de predios urbanos, rústicos, ejidales y comunales, así como de las construcciones permanentes sobre ellas edificadas, ubicados dentro del territorio del municipio.
 
-Los copropietarios de bienes inmuebles sujetos a régimen de copropiedad o condominio, y los titulares de certificados de participación inmobiliaria.
+II. Los copropietarios de bienes inmuebles sujetos a régimen de copropiedad o condominio, y los titulares de certificados de participación inmobiliaria.
 
-Los fideicomitentes, mientras el fiduciario no transmita la propiedad del predio al fideicomisario o a otras personas en cumplimiento del fideicomiso.
+III. Los fideicomitentes, mientras el fiduciario no transmita la propiedad del predio al fideicomisario o a otras personas en cumplimiento del fideicomiso.
 
-Los usufructuarios de bienes inmuebles.
+IV. Los usufructuarios de bienes inmuebles.
 
-Los ejidatarios, comuneros y propietarios de certificados de derechos de los que se derive un derecho de propiedad agraria, otorgados por el organismo encargado de la regularización de la tenencia de la tierra.
+V. Los ejidatarios, comuneros y propietarios de certificados de derechos de los que se derive un derecho de propiedad agraria, otorgados por el organismo encargado de la regularización de la tenencia de la tierra.
 
 ###### Artículo 13.
 
@@ -143,13 +143,13 @@ Responsables solidarios del pago del impuesto
 
 Son responsables solidarios del pago del impuesto predial:
 
-El enajenante de bienes inmuebles mediante contrato de compraventa con reserva de dominio, mientras no se transmita la propiedad.
+I. El enajenante de bienes inmuebles mediante contrato de compraventa con reserva de dominio, mientras no se transmita la propiedad.
 
-Los fideicomitentes mientras sean poseedores del predio objeto del fideicomiso o de los fideicomisarios que tengan posesión del predio, aun cuando todavía no se les transmita la propiedad.
+II. Los fideicomitentes mientras sean poseedores del predio objeto del fideicomiso o de los fideicomisarios que tengan posesión del predio, aun cuando todavía no se les transmita la propiedad.
 
-Los funcionarios, fedatarios públicos y empleados que autoricen algún acto, o den trámite a algún documento, sin que se haya cubierto el pago de este impuesto.
+III. Los funcionarios, fedatarios públicos y empleados que autoricen algún acto, o den trámite a algún documento, sin que se haya cubierto el pago de este impuesto.
 
-Los comisariados o representantes ejidales en los términos de la ley de la materia.
+IV. Los comisariados o representantes ejidales en los términos de la ley de la materia.
 
 ###### Artículo 14.
 
@@ -293,31 +293,31 @@ Es objeto de este impuesto la adquisición de inmuebles que consistan en el suel
 
 Para efectos de este impuesto, se entenderá por adquisición:
 
-Todo acto por el que se transmita la propiedad y el usufructo de inmuebles, incluyendo la donación, herencia o legado y la aportación a toda clase de sociedades y asociaciones, a excepción de las que se realicen al constituir la copropiedad o la sociedad conyugal, siempre que sean inmuebles propiedad de los copropietarios o de los cónyuges.
+I. Todo acto por el que se transmita la propiedad y el usufructo de inmuebles, incluyendo la donación, herencia o legado y la aportación a toda clase de sociedades y asociaciones, a excepción de las que se realicen al constituir la copropiedad o la sociedad conyugal, siempre que sean inmuebles propiedad de los copropietarios o de los cónyuges.
 
-La compraventa en la que el vendedor se reserve la propiedad, aun cuando la transferencia de esta opere con posterioridad.
+II. La compraventa en la que el vendedor se reserve la propiedad, aun cuando la transferencia de esta opere con posterioridad.
 
-La promesa de adquirir, cuando se pacte que el futuro comprador entrará en posesión de los bienes inmuebles o que el futuro vendedor recibirá el precio de la venta o parte de él, antes de que se celebre el contrato prometido.
+III. La promesa de adquirir, cuando se pacte que el futuro comprador entrará en posesión de los bienes inmuebles o que el futuro vendedor recibirá el precio de la venta o parte de él, antes de que se celebre el contrato prometido.
 
-La cesión de derechos del comprador o del futuro comprador en los casos de las fracciones II y III que anteceden, respectivamente.
+IV. La cesión de derechos del comprador o del futuro comprador en los casos de las fracciones II y III que anteceden, respectivamente.
 
-La fusión y escisión de sociedades.
+V. La fusión y escisión de sociedades.
 
-La dación en pago y la liquidación, reducción de capital, pago en especie de remanentes, utilidades o dividendos de asociaciones o sociedades civiles o mercantiles.
+VI. La dación en pago y la liquidación, reducción de capital, pago en especie de remanentes, utilidades o dividendos de asociaciones o sociedades civiles o mercantiles.
 
-La prescripción positiva.
+VII. La prescripción positiva.
 
-La cesión de derechos del heredero, legatario o copropietario en la parte relativa y en proporción a los inmuebles. La renuncia de la herencia o legado efectuada después de la declaratoria de herederos o legatarios, se entenderá como cesión de derechos.
+VIII. La cesión de derechos del heredero, legatario o copropietario en la parte relativa y en proporción a los inmuebles. La renuncia de la herencia o legado efectuada después de la declaratoria de herederos o legatarios, se entenderá como cesión de derechos.
 
-La enajenación a través de fideicomisos, en los términos de las leyes respectivas.
+IX. La enajenación a través de fideicomisos, en los términos de las leyes respectivas.
 
-La disolución de la copropiedad y de la sociedad conyugal, por la parte que se adquiera en demasía del porcentaje que le corresponde como copropietario o cónyuge.
+X. La disolución de la copropiedad y de la sociedad conyugal, por la parte que se adquiera en demasía del porcentaje que le corresponde como copropietario o cónyuge.
 
-La celebración de contratos de arrendamiento financiero y la cesión de derechos del arrendatario financiero.
+XI. La celebración de contratos de arrendamiento financiero y la cesión de derechos del arrendatario financiero.
 
-La adquisición de la propiedad de bienes inmuebles, en virtud de remate judicial o administrativo.
+XII. La adquisición de la propiedad de bienes inmuebles, en virtud de remate judicial o administrativo.
 
-La permuta, supuesto en el cual se considerará que se efectúan dos adquisiciones.
+XIII. La permuta, supuesto en el cual se considerará que se efectúan dos adquisiciones.
 
 ###### Artículo 32.
 
@@ -331,11 +331,11 @@ Base del impuesto
 
 La base para determinar el importe a pagar por concepto de este impuesto será el valor mayor que resulte entre:
 
-El valor pactado para la adquisición.
+I. El valor pactado para la adquisición.
 
-El valor catastral.
+II. El valor catastral.
 
-El valor contenido en el avalúo pericial expedido por las autoridades fiscales, las instituciones de crédito, el Instituto de Administración y Avalúos de Bienes Nacionales, por corredor público, valuador con cédula profesional en valuación expedida por la Secretaría de Educación Pública o perito valuador que se registre ante la autoridad fiscal municipal competente.
+III. El valor contenido en el avalúo pericial expedido por las autoridades fiscales, las instituciones de crédito, el Instituto de Administración y Avalúos de Bienes Nacionales, por corredor público, valuador con cédula profesional en valuación expedida por la Secretaría de Educación Pública o perito valuador que se registre ante la autoridad fiscal municipal competente.
 
 Tratándose de adquisiciones de inmuebles en proceso de construcción, los valores catastrales y de avalúo se determinarán de acuerdo con las características estructurales y arquitectónicas del proyecto respectivo.
 
@@ -361,17 +361,17 @@ Los sujetos obligados al pago de este impuesto deberán enterarlo dentro del mes
 
 Este impuesto deberá pagarse dentro del mismo plazo cuando se realice cualquiera de los supuestos que a continuación se señalan:
 
-Cuando el contrato se celebre con reserva de dominio o la venta sea a plazos.
+I. Cuando el contrato se celebre con reserva de dominio o la venta sea a plazos.
 
-Cuando se constituya o adquiera el usufructo o la nuda propiedad. En el caso de usufructo temporal, cuando se extinga.
+II. Cuando se constituya o adquiera el usufructo o la nuda propiedad. En el caso de usufructo temporal, cuando se extinga.
 
-Cuando se cedan derechos hereditarios o se enajenen bienes de la sucesión. En este caso, el impuesto se causará en el momento en que se realice la cesión o la enajenación.
+III. Cuando se cedan derechos hereditarios o se enajenen bienes de la sucesión. En este caso, el impuesto se causará en el momento en que se realice la cesión o la enajenación.
 
-Tratándose de adquisiciones efectuadas a través del fideicomiso, cuando se realicen los supuestos de enajenación en los términos del Código Fiscal del Estado de Yucatán.
+IV. Tratándose de adquisiciones efectuadas a través del fideicomiso, cuando se realicen los supuestos de enajenación en los términos del Código Fiscal del Estado de Yucatán.
 
-Al protocolizarse o inscribirse el reconocimiento judicial de la prescripción positiva.
+V. Al protocolizarse o inscribirse el reconocimiento judicial de la prescripción positiva.
 
-En los demás casos no previstos en las fracciones anteriores, cuando los actos de que se trate se eleven a escritura pública o se inscriban en el Registro Público de la Propiedad del Estado.
+VI. En los demás casos no previstos en las fracciones anteriores, cuando los actos de que se trate se eleven a escritura pública o se inscriban en el Registro Público de la Propiedad del Estado.
 
 Para los efectos del pago del impuesto, en caso de escrituras, adjudicaciones o contratos que se celebren fuera del municipio, de bienes ubicados en este, el adquirente dentro de los sesenta días siguientes a la fecha de la suscripción, deberá presentar su declaración ante la tesorería municipal, en cuya jurisdicción se encuentre ubicado el o los inmuebles.
 
@@ -387,11 +387,11 @@ Casos en los que no se causa el impuesto
 
 No se causará este impuesto por las adquisiciones que realicen la federación, las entidades federativas, los municipios y los estados extranjeros, en casos de reciprocidad y en los siguientes casos:
 
-Cuando el adquirente sea una institución de beneficencia pública o la Universidad Autónoma de Yucatán.
+I. Cuando el adquirente sea una institución de beneficencia pública o la Universidad Autónoma de Yucatán.
 
-Cuando se trate de transformación de sociedades.
+II. Cuando se trate de transformación de sociedades.
 
-Cuando se transmita la propiedad de bienes inmuebles, por herencia, legado o por donación entre consortes, ascendientes y descendientes en línea directa, previa comprobación del parentesco respectivo ante la tesorería municipal.
+III. Cuando se transmita la propiedad de bienes inmuebles, por herencia, legado o por donación entre consortes, ascendientes y descendientes en línea directa, previa comprobación del parentesco respectivo ante la tesorería municipal.
 
 ###### Artículo 38.
 
@@ -399,9 +399,9 @@ Requisitos para ser perito valuador
 
 Para registrarse como perito valuador ante la autoridad fiscal del municipio de que se trate, en términos de lo dispuesto en la fracción III del artículo 33 de esta ley, se requerirá el cumplimiento de los siguientes requisitos:
 
-Ser ciudadano mexicano en pleno goce de sus derechos.
+I. Ser ciudadano mexicano en pleno goce de sus derechos.
 
-Acreditar con documentación fehaciente, experiencia valuatoria mínima de tres años inmediatos anteriores a la fecha de solicitud del registro.
+II. Acreditar con documentación fehaciente, experiencia valuatoria mínima de tres años inmediatos anteriores a la fecha de solicitud del registro.
 
 ###### Artículo 39.
 
@@ -409,51 +409,51 @@ Requisitos del avaluó pericial
 
 En los casos relacionados en el artículo 31 de esta ley, se deberá practicar avalúo sobre los inmuebles objeto de las operaciones consignadas en ese artículo y a ellos deberá anexarse el resumen valuatorio que contendrá los siguientes elementos:
 
-Un apartado de antecedentes, con los siguientes datos:
+I. Un apartado de antecedentes, con los siguientes datos:
 
-Valuador.
+a) Valuador.
 
-Registro municipal o cédula profesional.
+b) Registro municipal o cédula profesional.
 
-Fecha de avalúo.
+c) Fecha de avalúo.
 
-Tipo de inmueble.
+d) Tipo de inmueble.
 
-Un apartado de ubicación del inmueble, con los siguientes datos:
+II. Un apartado de ubicación del inmueble, con los siguientes datos:
 
-Localidad.
+a) Localidad.
 
-Sección catastral.
+b) Sección catastral.
 
-Calle y número.
+c) Calle y número.
 
-Colonia.
+d) Colonia.
 
-Observaciones, en su caso.
+e) Observaciones, en su caso.
 
-Un reporte gráfico, que contendrá:
+III. Un reporte gráfico, que contendrá:
 
-Fotografías de fachada, calle de ubicación y tres áreas interiores representativas.
+a) Fotografías de fachada, calle de ubicación y tres áreas interiores representativas.
 
-Planta arquitectónica, planta de conjunto o croquis catastral debidamente acotado y que muestre el sembrado de las construcciones con relación al terreno.
+b) Planta arquitectónica, planta de conjunto o croquis catastral debidamente acotado y que muestre el sembrado de las construcciones con relación al terreno.
 
-Un resumen valuatorio del terreno y de la construcción, que incluirá:
+IV. Un resumen valuatorio del terreno y de la construcción, que incluirá:
 
-Superficie total de metros cuadrados.
+a) Superficie total de metros cuadrados.
 
-Valor unitario.
+b) Valor unitario.
 
-Valor del terreno.
+c) Valor del terreno.
 
-Valor comercial.
+d) Valor comercial.
 
-En su caso, un resumen de la unidad condominal, que contendrá:
+V. En su caso, un resumen de la unidad condominal, que contendrá:
 
-Total de metros cuadrados de la superficie privativa;
+a) Total de metros cuadrados de la superficie privativa;
 
-Valor unitario.
+b) Valor unitario.
 
-Valor comercial.
+c) Valor comercial.
 
 Los avalúos que se practiquen para efecto del pago del impuesto sobre adquisición de bienes inmuebles tendrán una vigencia de seis meses, contados a partir de la fecha de su expedición.
 
@@ -517,9 +517,9 @@ La tasa o cuota para el pago de este impuesto será señalada por las leyes de i
 
 El impuesto sobre espectáculos y diversiones públicas se pagará de la siguiente manera:
 
-Cuando se trate de contribuyentes temporales, el pago se hará por adelantado cuando se pueda determinar previamente el monto de los ingresos que se obtendrán por la realización del espectáculo o diversión pública de que se trate, en caso contrario, al finalizar la actividad relativa, los servidores públicos de la tesorería municipal formularán la liquidación respectiva, y el impuesto se pagará a más tardar el siguiente día hábil.
+I. Cuando se trate de contribuyentes temporales, el pago se hará por adelantado cuando se pueda determinar previamente el monto de los ingresos que se obtendrán por la realización del espectáculo o diversión pública de que se trate, en caso contrario, al finalizar la actividad relativa, los servidores públicos de la tesorería municipal formularán la liquidación respectiva, y el impuesto se pagará a más tardar el siguiente día hábil.
 
-Tratándose de contribuyentes establecidos o registrados en el padrón municipal, dentro de los primeros quince días de cada mes, mediante una declaración de los ingresos que hayan obtenido en el mes inmediato anterior.
+II. Tratándose de contribuyentes establecidos o registrados en el padrón municipal, dentro de los primeros quince días de cada mes, mediante una declaración de los ingresos que hayan obtenido en el mes inmediato anterior.
 
 ###### Artículo 48.
 
@@ -527,29 +527,29 @@ Obligaciones de los sujetos del impuesto
 
 Los sujetos de este impuesto tendrán las siguientes obligaciones:
 
-Proporcionar a la tesorería municipal los siguientes datos:
+I. Proporcionar a la tesorería municipal los siguientes datos:
 
-Nombre y domicilio de quien promueve la diversión o espectáculo autorizado.
+a) Nombre y domicilio de quien promueve la diversión o espectáculo autorizado.
 
-Clase de diversión o espectáculo.
+b) Clase de diversión o espectáculo.
 
-Ubicación del inmueble en que se va a efectuar la diversión o espectáculo así como el nombre de su propietario.
+c) Ubicación del inmueble en que se va a efectuar la diversión o espectáculo así como el nombre de su propietario.
 
-Hora señalada para el inicio de las funciones.
+d) Hora señalada para el inicio de las funciones.
 
-Número de localidades de cada clase que haya en el local destinado al espectáculo y su precio al público.
+e) Número de localidades de cada clase que haya en el local destinado al espectáculo y su precio al público.
 
 Cualquier modificación de los datos comprendidos en los incisos que anteceden deberá comunicarse por escrito a la tesorería municipal dentro de los tres días hábiles anteriores a la fecha en que deba tener efecto el espectáculo o la diversión.
 
-Entregar a la tesorería municipal, por duplicado y cuando menos un día antes al en que se vaya a realizar el espectáculo o la diversión, los programas correspondientes.
+II. Entregar a la tesorería municipal, por duplicado y cuando menos un día antes al en que se vaya a realizar el espectáculo o la diversión, los programas correspondientes.
 
-Presentar a la tesorería municipal, dentro del término previsto en la fracción anterior, la emisión total de los boletos de entrada, a fin de que se autoricen con el sello respectivo.
+III. Presentar a la tesorería municipal, dentro del término previsto en la fracción anterior, la emisión total de los boletos de entrada, a fin de que se autoricen con el sello respectivo.
 
-No variar los programas y precios autorizados y dados a conocer sin que se dé aviso a la tesorería municipal y obtengan nueva autorización, cuando menos tres horas antes de la señalada para iniciar la función.
+IV. No variar los programas y precios autorizados y dados a conocer sin que se dé aviso a la tesorería municipal y obtengan nueva autorización, cuando menos tres horas antes de la señalada para iniciar la función.
 
-Otorgar garantía del interés fiscal de acuerdo con las formas que al efecto establece el Código Fiscal del Estado de Yucatán antes de dar inicio a sus actividades.
+V. Otorgar garantía del interés fiscal de acuerdo con las formas que al efecto establece el Código Fiscal del Estado de Yucatán antes de dar inicio a sus actividades.
 
-Permitir que los inspectores, interventores, liquidadores y comisionados de la tesorería municipal desempeñen sus funciones, así como proporcionar a estos los libros, documentos y cuantos datos requieran para definir la correcta causación del impuesto a que se refiere este capítulo.
+VI. Permitir que los inspectores, interventores, liquidadores y comisionados de la tesorería municipal desempeñen sus funciones, así como proporcionar a estos los libros, documentos y cuantos datos requieran para definir la correcta causación del impuesto a que se refiere este capítulo.
 
 ###### Artículo 49.
 
@@ -591,21 +591,21 @@ El objeto de los derechos a que se refiere este capítulo lo constituyen las lic
 
 *REFORMADA [N. DE E. REPUBLICADA], D.O. 24 DE JUNIO DE 2020*
 
-Las licencias, permisos o autorizaciones para el funcionamiento de establecimientos o locales cuyos giros sean la enajenación de bebidas alcohólicas o la prestación de servicios que incluyan el expendio de dichas bebidas, siempre que se efectúen total o parcialmente con el público en general.
+I. Las licencias, permisos o autorizaciones para el funcionamiento de establecimientos o locales cuyos giros sean la enajenación de bebidas alcohólicas o la prestación de servicios que incluyan el expendio de dichas bebidas, siempre que se efectúen total o parcialmente con el público en general.
 
 *REFORMADA [N. DE E. REPUBLICADA], D.O. 24 DE JUNIO DE 2020*
 
-Las licencias para instalación de anuncios de toda índole, conforme a la reglamentación municipal correspondiente.
+II. Las licencias para instalación de anuncios de toda índole, conforme a la reglamentación municipal correspondiente.
 
 *REFORMADA [N. DE E. REPUBLICADA], D.O. 24 DE JUNIO DE 2020*
 
-Los permisos de construcción, reconstrucción, ampliación o demolición de inmuebles; de fraccionamientos; de construcción de pozos o albercas; de ruptura de banquetas, empedrados o pavimento.
+III. Los permisos de construcción, reconstrucción, ampliación o demolición de inmuebles; de fraccionamientos; de construcción de pozos o albercas; de ruptura de banquetas, empedrados o pavimento.
 
 *ADICIONADA, D.O. 24 DE JUNIO DE 2020*
 
-Las licencias, permisos o autorizaciones para el funcionamiento de establecimientos o locales comerciales o de servicios.
+IV. Las licencias, permisos o autorizaciones para el funcionamiento de establecimientos o locales comerciales o de servicios.
 
-Cualquier otro tipo de permisos y autorizaciones de tipo eventual que se señalen en las leyes de ingresos de los municipios.
+V. Cualquier otro tipo de permisos y autorizaciones de tipo eventual que se señalen en las leyes de ingresos de los municipios.
 
 ###### Artículo 54.
 
@@ -621,31 +621,31 @@ La base para el pago de estos derechos será:
 
 *REFORMADA [N. DE E. REPUBLICADA], D.O. 24 DE JUNIO DE 2020*
 
-En relación con el funcionamiento de giros relacionados con la venta de bebidas alcohólicas, la base del gravamen será el tipo de autorización, licencia, permiso o revalidación de estos, así como el número de días y horas, tratándose de permisos eventuales o de funcionamiento en horarios extraordinarios. No podrán establecerse tarifas diferenciadas para el cobro de los derechos a los que se refiere esta fracción, salvo que la autoridad municipal así lo justifique y lo haga constar en la ley de ingresos respectiva.
+I. En relación con el funcionamiento de giros relacionados con la venta de bebidas alcohólicas, la base del gravamen será el tipo de autorización, licencia, permiso o revalidación de estos, así como el número de días y horas, tratándose de permisos eventuales o de funcionamiento en horarios extraordinarios. No podrán establecerse tarifas diferenciadas para el cobro de los derechos a los que se refiere esta fracción, salvo que la autoridad municipal así lo justifique y lo haga constar en la ley de ingresos respectiva.
 
 *REFORMADA [N. DE E. REPUBLICADA], D.O. 24 DE JUNIO DE 2020*
 
-Tratándose de licencias para anuncios, el metro cuadrado de superficie del anuncio.
+II. Tratándose de licencias para anuncios, el metro cuadrado de superficie del anuncio.
 
 *REFORMADA [N. DE E. REPUBLICADA], D.O. 24 DE JUNIO DE 2020*
 
-En permisos de construcción, reconstrucción, ampliación y demolición de inmuebles, la base se determinará en función del metro cuadrado de superficie construida o demolida.
+III. En permisos de construcción, reconstrucción, ampliación y demolición de inmuebles, la base se determinará en función del metro cuadrado de superficie construida o demolida.
 
 *REFORMADA [N. DE E. REPUBLICADA], D.O. 24 DE JUNIO DE 2020*
 
-Para la construcción de pozos y albercas, será base el metro cúbico de capacidad.
+IV. Para la construcción de pozos y albercas, será base el metro cúbico de capacidad.
 
 *REFORMADA [N. DE E. REPUBLICADA], D.O. 24 DE JUNIO DE 2020*
 
-Por la construcción y demolición de bardas y obras lineales, será base el metro lineal de construcción.
+V. Por la construcción y demolición de bardas y obras lineales, será base el metro lineal de construcción.
 
 *REFORMADA [N. DE E. REPUBLICADA], D.O. 24 DE JUNIO DE 2020*
 
-Los permisos para fraccionamientos serán en función de los metros cuadrados de superficie vendible.
+VI. Los permisos para fraccionamientos serán en función de los metros cuadrados de superficie vendible.
 
 *ADICIONADA, D.O. 24 DE JUNIO DE 2020*
 
-En relación con el funcionamiento de establecimientos o locales comerciales o de servicios, el tipo de autorización, licencia, permiso o revalidación de estos, así como el número de días y horas, tratándose de permisos eventuales o de funcionamiento en horarios extraordinarios.
+VII. En relación con el funcionamiento de establecimientos o locales comerciales o de servicios, el tipo de autorización, licencia, permiso o revalidación de estos, así como el número de días y horas, tratándose de permisos eventuales o de funcionamiento en horarios extraordinarios.
 
 ###### Artículo 56.
 
@@ -653,11 +653,11 @@ Responsables solidarios
 
 Serán responsables solidarios en el pago de los derechos a que se refiere este capítulo, las siguientes personas:
 
-Tratándose de licencias, los propietarios de los inmuebles donde funcionen los giros o donde se instalen los anuncios.
+I. Tratándose de licencias, los propietarios de los inmuebles donde funcionen los giros o donde se instalen los anuncios.
 
-Tratándose de permisos de construcción, ampliación, reconstrucción, demolición, construcción de albercas, pozos y, en general, los relacionados con la construcción, los ingenieros o contratistas encargados de la realización de las obras.
+II. Tratándose de permisos de construcción, ampliación, reconstrucción, demolición, construcción de albercas, pozos y, en general, los relacionados con la construcción, los ingenieros o contratistas encargados de la realización de las obras.
 
-Tratándose de espectáculos, los propietarios de los inmuebles en que estos se llevan a cabo.
+III. Tratándose de espectáculos, los propietarios de los inmuebles en que estos se llevan a cabo.
 
 ###### Artículo 57.
 
@@ -665,9 +665,9 @@ Exenciones
 
 Sólo podrán establecerse exenciones en el pago de los derechos a que se refiere este capítulo, por los siguientes supuestos:
 
-Permisos relacionados con las construcciones de todo tipo llevadas a cabo por la federación, el estado y los municipios, siempre y cuando se trate de construcción de bienes de dominio público.
+I. Permisos relacionados con las construcciones de todo tipo llevadas a cabo por la federación, el estado y los municipios, siempre y cuando se trate de construcción de bienes de dominio público.
 
-Licencias, permisos o autorizaciones para la realización de espectáculos y diversiones públicas, siempre que estos se realicen con fines asistenciales o para el sostenimiento de instituciones educativas, previa comprobación de tal circunstancia y con autorización expresa del Presidente Municipal.
+II. Licencias, permisos o autorizaciones para la realización de espectáculos y diversiones públicas, siempre que estos se realicen con fines asistenciales o para el sostenimiento de instituciones educativas, previa comprobación de tal circunstancia y con autorización expresa del Presidente Municipal.
 
 #### Capítulo III · Derechos por servicios de catastro
 
@@ -741,11 +741,11 @@ Sujetos obligados al pago
 
 Son sujetos de este derecho:
 
-Los propietarios o poseedores de predios ubicados en el área territorial del municipio que se determine con la cobertura de recolección de basura.
+I. Los propietarios o poseedores de predios ubicados en el área territorial del municipio que se determine con la cobertura de recolección de basura.
 
-Los propietarios de lotes baldíos en los que el ayuntamiento respectivo preste el servicio público de limpieza.
+II. Los propietarios de lotes baldíos en los que el ayuntamiento respectivo preste el servicio público de limpieza.
 
-Los ciudadanos que soliciten servicios especiales de limpia, debiendo para tal fin celebrar contrato especial con el ayuntamiento, independientemente de que el servicio vaya a prestarse en forma eventual, periódica o permanente.
+III. Los ciudadanos que soliciten servicios especiales de limpia, debiendo para tal fin celebrar contrato especial con el ayuntamiento, independientemente de que el servicio vaya a prestarse en forma eventual, periódica o permanente.
 
 ###### Artículo 69.
 
@@ -753,11 +753,11 @@ Base
 
 Servirá de base para el cobro de este derecho:
 
-Tratándose del servicio de recolección de basura, la periodicidad y forma en que el servicio deba prestarse.
+I. Tratándose del servicio de recolección de basura, la periodicidad y forma en que el servicio deba prestarse.
 
-La superficie total del predio que sea objeto de limpia por parte del personal del municipio.
+II. La superficie total del predio que sea objeto de limpia por parte del personal del municipio.
 
-Tratándose de servicio contratado, la periodicidad y forma en que el servicio deba prestarse de acuerdo con lo estipulado en el contrato, tomando además en consideración los volúmenes y peso de la basura y residuos sólidos que habrán de retirarse.
+III. Tratándose de servicio contratado, la periodicidad y forma en que el servicio deba prestarse de acuerdo con lo estipulado en el contrato, tomando además en consideración los volúmenes y peso de la basura y residuos sólidos que habrán de retirarse.
 
 ###### Artículo 70.
 
@@ -765,9 +765,9 @@ Tratándose de servicio contratado, la periodicidad y forma en que el servicio d
 
 El pago de este derecho deberá efectuarse:
 
-En los casos de las fracciones I y III del artículo anterior, en forma mensual durante los primeros cinco días del mes, aplicando las cuotas que establezcan las leyes de Ingresos de los municipios.
+I. En los casos de las fracciones I y III del artículo anterior, en forma mensual durante los primeros cinco días del mes, aplicando las cuotas que establezcan las leyes de Ingresos de los municipios.
 
-En los casos de la fracción II del artículo anterior, dentro de los cinco días siguientes a la fecha en que concluya el ayuntamiento la limpieza del predio, conforme la cuota por metro cuadrado de superficie que señale la ley de ingresos municipal correspondiente.
+II. En los casos de la fracción II del artículo anterior, dentro de los cinco días siguientes a la fecha en que concluya el ayuntamiento la limpieza del predio, conforme la cuota por metro cuadrado de superficie que señale la ley de ingresos municipal correspondiente.
 
 ###### Artículo 71.
 
@@ -873,9 +873,9 @@ Objeto
 
 Son objeto de estos derechos los servicios prestados por las autoridades municipales por concepto de la expedición de:
 
-Certificados de residencia.
+I. Certificados de residencia.
 
-Constancias y copias certificadas.
+II. Constancias y copias certificadas.
 
 ###### Artículo 87.
 
@@ -927,9 +927,9 @@ Base
 
 Los derechos por este servicio se pagarán de acuerdo con las siguientes bases:
 
-Por metro cuadrado de superficie asignada en locales ubicados en mercados construidos, centrales de abasto, así como plazas, calles, terrenos y espacios.
+I. Por metro cuadrado de superficie asignada en locales ubicados en mercados construidos, centrales de abasto, así como plazas, calles, terrenos y espacios.
 
-Por cuota fija para comerciantes ambulantes.
+II. Por cuota fija para comerciantes ambulantes.
 
 ###### Artículo 95.
 
@@ -1207,11 +1207,11 @@ Conceptos por productos de sus bienes inmuebles
 
 Los municipios percibirán productos derivados de sus bienes inmuebles por los siguientes conceptos:
 
-Por arrendamiento o enajenación de bienes inmuebles.
+I. Por arrendamiento o enajenación de bienes inmuebles.
 
-Por arrendamiento temporal o concesión por el tiempo útil de locales ubicados en bienes de dominio público, tales como mercados, plazas, jardines, unidades deportivas y otros bienes destinados a un servicio público.
+II. Por arrendamiento temporal o concesión por el tiempo útil de locales ubicados en bienes de dominio público, tales como mercados, plazas, jardines, unidades deportivas y otros bienes destinados a un servicio público.
 
-Por concesión del uso del piso en la vía pública o en bienes destinados a un servicio público como mercados, unidades deportivas, plazas y otros bienes de dominio público.
+III. Por concesión del uso del piso en la vía pública o en bienes destinados a un servicio público como mercados, unidades deportivas, plazas y otros bienes de dominio público.
 
 ###### Artículo 128.
 
@@ -1271,9 +1271,9 @@ Conceptos por productos de sus bienes muebles
 
 Los municipios percibirán productos derivados de sus bienes muebles por los siguientes conceptos:
 
-Por enajenación de sus bienes muebles siempre y cuando estos resulten innecesarios para la administración municipal, o bien que resulte incosteable su mantenimiento y conservación.
+I. Por enajenación de sus bienes muebles siempre y cuando estos resulten innecesarios para la administración municipal, o bien que resulte incosteable su mantenimiento y conservación.
 
-Por el arrendamiento de sus bienes muebles, cuyo costo será fijado por el tesorero municipal.
+II. Por el arrendamiento de sus bienes muebles, cuyo costo será fijado por el tesorero municipal.
 
 ###### Artículo 137.
 
@@ -1371,11 +1371,11 @@ Aprovechamientos por sanciones municipales
 
 El municipio percibirá aprovechamientos por:
 
-Sanciones derivadas de infracciones por faltas administrativas.
+I. Sanciones derivadas de infracciones por faltas administrativas.
 
-Sanciones derivadas de infracciones por faltas de carácter fiscal.
+II. Sanciones derivadas de infracciones por faltas de carácter fiscal.
 
-Sanciones por falta de pago oportuno de créditos fiscales.
+III. Sanciones por falta de pago oportuno de créditos fiscales.
 
 ###### Artículo 151.
 
@@ -1421,25 +1421,25 @@ Aprovechamientos por recursos transferidos a los municipios
 
 Corresponderán a este capítulo de ingresos, los que perciban los municipios por cuenta de:
 
-Cesiones.
+I. Cesiones.
 
-Herencias.
+II. Herencias.
 
-Legados.
+III. Legados.
 
-Donaciones.
+IV. Donaciones.
 
-Adjudicaciones judiciales.
+V. Adjudicaciones judiciales.
 
-Adjudicaciones administrativas.
+VI. Adjudicaciones administrativas.
 
-Subsidios de otro nivel de Gobierno.
+VII. Subsidios de otro nivel de Gobierno.
 
-Subsidios de organismos públicos y privados.
+VIII. Subsidios de organismos públicos y privados.
 
-Multas impuestas por autoridades administrativas federales no fiscales.
+IX. Multas impuestas por autoridades administrativas federales no fiscales.
 
-Derechos por el otorgamiento de la concesión y por el uso o goce de la zona federal marítimo terrestre.
+X. Derechos por el otorgamiento de la concesión y por el uso o goce de la zona federal marítimo terrestre.
 
 ###### Artículo 158.
 
@@ -1447,13 +1447,13 @@ Criterios para la percepción de los aprovechamientos
 
 Los aprovechamientos que perciban los municipios por los supuestos a que se refiere el artículo anterior, se sujetarán a lo siguiente:
 
-Los aprovechamientos por los casos a que se refieren las fracciones I, II, III y IV, solamente serán admitidos a beneficio de inventarios.
+I. Los aprovechamientos por los casos a que se refieren las fracciones I, II, III y IV, solamente serán admitidos a beneficio de inventarios.
 
-Los aprovechamientos por los supuestos a que se refieren las fracciones V y VI, se percibirán de acuerdo con las disposiciones legales aplicables.
+II. Los aprovechamientos por los supuestos a que se refieren las fracciones V y VI, se percibirán de acuerdo con las disposiciones legales aplicables.
 
-La percepción de los aprovechamientos por los casos a que se refieren las fracciones VII y VIII, se sujetará a lo dispuesto en los convenios o compromisos que establezcan y que den origen a dichos subsidios.
+III. La percepción de los aprovechamientos por los casos a que se refieren las fracciones VII y VIII, se sujetará a lo dispuesto en los convenios o compromisos que establezcan y que den origen a dichos subsidios.
 
-Para los aprovechamientos a que se refieren las fracciones IX y X, se atenderá a lo dispuesto en el convenio de colaboración suscrito por la Secretaría de Hacienda y Crédito Público y el Gobierno del estado, así como a sus anexos correspondientes.
+IV. Para los aprovechamientos a que se refieren las fracciones IX y X, se atenderá a lo dispuesto en el convenio de colaboración suscrito por la Secretaría de Hacienda y Crédito Público y el Gobierno del estado, así como a sus anexos correspondientes.
 
 ###### Artículo 159.
 

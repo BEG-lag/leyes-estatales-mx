@@ -61,175 +61,175 @@ En el Estado de Tabasco:
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Los derechos fundamentales reconocidos en esta Constitución sólo pueden ser restringidos con fundamento en una ley del Congreso del Estado. Esta respetará el contenido esencial de los derechos humanos;
+I. Los derechos fundamentales reconocidos en esta Constitución sólo pueden ser restringidos con fundamento en una ley del Congreso del Estado. Esta respetará el contenido esencial de los derechos humanos;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Toda persona tiene derecho a que se respete su vida;
+II. Toda persona tiene derecho a que se respete su vida;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Toda persona tiene derecho a que se respete su integridad física, psíquica y moral;
+III. Toda persona tiene derecho a que se respete su integridad física, psíquica y moral;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Toda persona tiene derecho a la libertad y a la seguridad;
+IV. Toda persona tiene derecho a la libertad y a la seguridad;
 
 *ADICIONADA, P.O. 20 DE AGOSTO DE 2025*
 
-Toda persona tiene derecho a una vida libre de violencias, el Estado tiene deberes reforzados de protección con las mujeres, niñas, niños y adolescentes. La ley establecerá las bases y modalidades para garantizar el ejercicio de este derecho;
+IV BIS. Toda persona tiene derecho a una vida libre de violencias, el Estado tiene deberes reforzados de protección con las mujeres, niñas, niños y adolescentes. La ley establecerá las bases y modalidades para garantizar el ejercicio de este derecho;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Nadie puede ser sometido a esclavitud o servidumbre, y tanto éstas, como la trata de personas, están prohibidas en todas sus formas;
+V. Nadie puede ser sometido a esclavitud o servidumbre, y tanto éstas, como la trata de personas, están prohibidas en todas sus formas;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Toda persona tiene derecho a usar y disfrutar de sus bienes. La ley puede subordinar tal uso y disfrute al interés social. Ninguna persona puede ser privada de susbienes (sic), excepto mediante el pago de indemnización justa, por razones de utilidad pública o de interés social y en los casos y según las formas establecidas por la ley;
+VI. Toda persona tiene derecho a usar y disfrutar de sus bienes. La ley puede subordinar tal uso y disfrute al interés social. Ninguna persona puede ser privada de susbienes (sic), excepto mediante el pago de indemnización justa, por razones de utilidad pública o de interés social y en los casos y según las formas establecidas por la ley;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Toda persona que se halle en el territorio del Estado de Tabasco tiene derecho a circular por el mismo y a residir en él con sujeción a las disposiciones legales;
+VII. Toda persona que se halle en el territorio del Estado de Tabasco tiene derecho a circular por el mismo y a residir en él con sujeción a las disposiciones legales;
 
 *REFORMADA, P.O. 9 DE DICIEMBRE DE 2025*
 
-Todas las personas son iguales ante la ley. En consecuencia, tienen derecho sin discriminación a igual protección o beneficio de la ley. Queda prohibida en el Estado toda forma de discriminación motivada por origen étnico o nacional, el género, la edad, las discapacidades, la lengua o idioma, religión, costumbre, opiniones, preferencias, condición social, salud, estado civil o cualquier otra que atente contra la dignidad humana y tenga por objeto anular o menoscabar los derechos y las libertades de las personas. El Estado garantizará el goce y ejercicio del derecho a la igualdad sustantiva de las mujeres;
+VIII. Todas las personas son iguales ante la ley. En consecuencia, tienen derecho sin discriminación a igual protección o beneficio de la ley. Queda prohibida en el Estado toda forma de discriminación motivada por origen étnico o nacional, el género, la edad, las discapacidades, la lengua o idioma, religión, costumbre, opiniones, preferencias, condición social, salud, estado civil o cualquier otra que atente contra la dignidad humana y tenga por objeto anular o menoscabar los derechos y las libertades de las personas. El Estado garantizará el goce y ejercicio del derecho a la igualdad sustantiva de las mujeres;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Toda persona tiene derecho a ser oída, con las debidas garantías y dentro de un plazo razonable, por un juez o tribunal competente, independiente e imparcial, establecido con anterioridad por la ley, en la sustanciación de cualquier acusación penal formulada contra ella, o para la determinación de sus derechos y obligaciones de orden civil, laboral, fiscal, administrativo o de cualquier otro carácter;
+IX. Toda persona tiene derecho a ser oída, con las debidas garantías y dentro de un plazo razonable, por un juez o tribunal competente, independiente e imparcial, establecido con anterioridad por la ley, en la sustanciación de cualquier acusación penal formulada contra ella, o para la determinación de sus derechos y obligaciones de orden civil, laboral, fiscal, administrativo o de cualquier otro carácter;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-A nadie podrá imponerse pena o medida de seguridad, o ser condenado por acciones u omisiones que en el momento de cometerse no fueran delitos según el derecho vigente. Tampoco se puede imponer pena más grave que la aplicable en el momento de la comisión del delito. Si con posterioridad a la comisión del delito la ley dispone la imposición de una pena más leve o cuando la ley suprima un tipo penal, el sentenciado se beneficiará de ello;
+X. A nadie podrá imponerse pena o medida de seguridad, o ser condenado por acciones u omisiones que en el momento de cometerse no fueran delitos según el derecho vigente. Tampoco se puede imponer pena más grave que la aplicable en el momento de la comisión del delito. Si con posterioridad a la comisión del delito la ley dispone la imposición de una pena más leve o cuando la ley suprima un tipo penal, el sentenciado se beneficiará de ello;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Toda persona relacionada con la comisión de un delito tendrá el derecho a que se presuma su inocencia mientras no se declare su responsabilidad mediante sentencia emitida por el juez de la causa;
+XI. Toda persona relacionada con la comisión de un delito tendrá el derecho a que se presuma su inocencia mientras no se declare su responsabilidad mediante sentencia emitida por el juez de la causa;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Son derechos de las víctimas u ofendidos el que se les haga justicia; al que se les repare el daño; y a recibir el apoyo necesario del Estado para el restablecimiento de su salud física y psíquica, así como de su situación laboral, en la forma en que determinen las leyes;
+XII. Son derechos de las víctimas u ofendidos el que se les haga justicia; al que se les repare el daño; y a recibir el apoyo necesario del Estado para el restablecimiento de su salud física y psíquica, así como de su situación laboral, en la forma en que determinen las leyes;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Toda persona tiene derecho a ser indemnizada conforme a la ley en caso de haber sido condenada en sentencia firme por error judicial;
+XIII. Toda persona tiene derecho a ser indemnizada conforme a la ley en caso de haber sido condenada en sentencia firme por error judicial;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Toda persona tiene derecho a la protección de su vida privada, su familia, su domicilio, su correspondencia, su honra, su reputación y su dignidad;
+XIV. Toda persona tiene derecho a la protección de su vida privada, su familia, su domicilio, su correspondencia, su honra, su reputación y su dignidad;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Toda persona tiene derecho a la libertad de conciencia y de religión;
+XV. Toda persona tiene derecho a la libertad de conciencia y de religión;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Toda persona tiene derecho a la libertad de pensamiento y de expresión. Este derecho comprende la libertad de buscar, recibir y difundir informaciones e ideas de toda índole. La manifestación de las ideas no será objeto de inquisición judicial o administrativa, sino en el caso de que ataque a la moral, los derechos de terceras personas, provoque algún delito, o perturbe el orden público;
+XVI. Toda persona tiene derecho a la libertad de pensamiento y de expresión. Este derecho comprende la libertad de buscar, recibir y difundir informaciones e ideas de toda índole. La manifestación de las ideas no será objeto de inquisición judicial o administrativa, sino en el caso de que ataque a la moral, los derechos de terceras personas, provoque algún delito, o perturbe el orden público;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-El estado y los municipios garantizarán el derecho de acceso libre y gratuito a internet; a tal efecto, en los términos de la ley, establecerán los mecanismos y políticas públicas necesarias para asegurar progresivamente la efectividad de este derecho;
+XVII. El estado y los municipios garantizarán el derecho de acceso libre y gratuito a internet; a tal efecto, en los términos de la ley, establecerán los mecanismos y políticas públicas necesarias para asegurar progresivamente la efectividad de este derecho;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Toda persona afectada por informaciones inexactas o agravantes emitidas en su perjuicio a través de medios de difusión tiene derecho a efectuar por el mismo órgano de difusión su rectificación o respuesta en las condiciones que establezca la ley;
+XVIII. Toda persona afectada por informaciones inexactas o agravantes emitidas en su perjuicio a través de medios de difusión tiene derecho a efectuar por el mismo órgano de difusión su rectificación o respuesta en las condiciones que establezca la ley;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Se reconoce el derecho de reunión pacífica y sin armas. El ejercicio de tal derecho sólo puede estar sujeto a las restricciones previstas por la ley, que sean necesarias en una sociedad democrática, en interés de la seguridad, orden, salud o moral públicos, o los derechos y libertades de las demás personas;
+XIX. Se reconoce el derecho de reunión pacífica y sin armas. El ejercicio de tal derecho sólo puede estar sujeto a las restricciones previstas por la ley, que sean necesarias en una sociedad democrática, en interés de la seguridad, orden, salud o moral públicos, o los derechos y libertades de las demás personas;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Todas las personas tienen derecho a asociarse libremente con fines ideológicos, religiosos, políticos, económicos, laborales, sociales, culturales, deportivos, o de cualquier otra índole, siendo lícito.
+XX. Todas las personas tienen derecho a asociarse libremente con fines ideológicos, religiosos, políticos, económicos, laborales, sociales, culturales, deportivos, o de cualquier otra índole, siendo lícito.
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Se reconoce el derecho de las personas a contraer matrimonio y fundar una familia;
+XXI. Se reconoce el derecho de las personas a contraer matrimonio y fundar una familia;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Toda persona tiene derecho a decidir de manera libre, responsable e informada sobre el número y el espaciamiento de sus hijos e hijas. Su cuidado y crianza es un derecho de los padres y madres, y una obligación que a ellos les incumbe;
+XXII. Toda persona tiene derecho a decidir de manera libre, responsable e informada sobre el número y el espaciamiento de sus hijos e hijas. Su cuidado y crianza es un derecho de los padres y madres, y una obligación que a ellos les incumbe;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-El Estado garantizará el respeto, la protección, acceso y libre ejercicio del derecho a la salud reproductiva de las personas que residen en Tabasco;
+XXIII. El Estado garantizará el respeto, la protección, acceso y libre ejercicio del derecho a la salud reproductiva de las personas que residen en Tabasco;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Toda persona tiene derecho a un nombre propio y a los apellidos de su padre y madre o al de uno de ellos;
+XXIV. Toda persona tiene derecho a un nombre propio y a los apellidos de su padre y madre o al de uno de ellos;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Todo niño, niña o adolescente, sin discriminación, tiene derecho a las medidas de protección que requiere por parte de su familia, de la sociedad y del Estado;
+XXV. Todo niño, niña o adolescente, sin discriminación, tiene derecho a las medidas de protección que requiere por parte de su familia, de la sociedad y del Estado;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Los hombres y las mujeres deben tener formal y materialmente derechos iguales. Las leyes deberán garantizar la igualdad en el derecho vigente y procurar su implantación en la costumbre social, particularmente en la familia, en la educación y en el lugar de trabajo;
+XXVI. Los hombres y las mujeres deben tener formal y materialmente derechos iguales. Las leyes deberán garantizar la igualdad en el derecho vigente y procurar su implantación en la costumbre social, particularmente en la familia, en la educación y en el lugar de trabajo;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Las leyes y políticas públicas deben procurar la eliminación de las desigualdades sociales que afectan a las personas con discapacidad;
+XXVII. Las leyes y políticas públicas deben procurar la eliminación de las desigualdades sociales que afectan a las personas con discapacidad;
 
 *REFORMADA, P.O. 5 DE JUNIO DE 2019*
 
-Toda persona tiene derecho a un procedimiento judicial ante los jueces o tribunales locales competentes para proteger los derechos y libertades que la Constitución y las leyes del estado le reconocen. Las autoridades deberán privilegiar la solución del conflicto sobre los formalismos procedimentales, siempre que no se afecte la igualdad entre las partes, el debido proceso u otros derechos en los juicios o procedimientos seguidos en forma de juicio;
+XXVIII. Toda persona tiene derecho a un procedimiento judicial ante los jueces o tribunales locales competentes para proteger los derechos y libertades que la Constitución y las leyes del estado le reconocen. Las autoridades deberán privilegiar la solución del conflicto sobre los formalismos procedimentales, siempre que no se afecte la igualdad entre las partes, el debido proceso u otros derechos en los juicios o procedimientos seguidos en forma de juicio;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Los poderes públicos del Estado procurarán que los derechos humanos se respeten en las relaciones entre particulares;
+XXIX. Los poderes públicos del Estado procurarán que los derechos humanos se respeten en las relaciones entre particulares;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Toda persona tiene derecho a la protección de la salud física y mental. La Ley definirá las bases y modalidades para el acceso a los servicios de salud del Estado y establecerá la concurrencia con los municipios en materia de salubridad local;
+XXX. Toda persona tiene derecho a la protección de la salud física y mental. La Ley definirá las bases y modalidades para el acceso a los servicios de salud del Estado y establecerá la concurrencia con los municipios en materia de salubridad local;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Toda persona tiene derecho a la cultura física y a la práctica del deporte. Corresponde al estado y a los municipios su promoción, fomento y estímulo;
+XXXI. Toda persona tiene derecho a la cultura física y a la práctica del deporte. Corresponde al estado y a los municipios su promoción, fomento y estímulo;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Toda persona tiene derecho a recibir educación obligatoria, laica y gratuita por parte del Estado y los municipios de Tabasco, la que estará orientada hacia el pleno desarrollo de la personalidad humana y del sentido de su dignidad, y el respeto a los derechos humanos y las libertades fundamentales;
+XXXII. Toda persona tiene derecho a recibir educación obligatoria, laica y gratuita por parte del Estado y los municipios de Tabasco, la que estará orientada hacia el pleno desarrollo de la personalidad humana y del sentido de su dignidad, y el respeto a los derechos humanos y las libertades fundamentales;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Toda persona tiene derecho al acceso a la cultura y al disfrute de los bienes y servicios que prestan el Estado y los municipios en la materia, así como al ejercicio de sus derechos culturales. El Estado deberá asegurar el pleno ejercicio de este derecho mediante la conservación, el desarrollo y la difusión de la ciencia y la cultura;
+XXXIII. Toda persona tiene derecho al acceso a la cultura y al disfrute de los bienes y servicios que prestan el Estado y los municipios en la materia, así como al ejercicio de sus derechos culturales. El Estado deberá asegurar el pleno ejercicio de este derecho mediante la conservación, el desarrollo y la difusión de la ciencia y la cultura;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Toda persona tiene derecho al trabajo digno y socialmente útil; al efecto, se promoverán la creación de empleos y la organización social para el trabajo, conforme a la ley;
+XXXIV. Toda persona tiene derecho al trabajo digno y socialmente útil; al efecto, se promoverán la creación de empleos y la organización social para el trabajo, conforme a la ley;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Toda persona y su familia tienen derecho a disfrutar de vivienda adecuada, digna y decorosa;
+XXXV. Toda persona y su familia tienen derecho a disfrutar de vivienda adecuada, digna y decorosa;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Toda persona tiene derecho a la alimentación nutritiva, suficiente y de calidad. El Estado adoptará medidas para mejorar los métodos, conservación y distribución de alimentos mediante la plena utilización de conocimiento técnico y científico;
+XXXVI. Toda persona tiene derecho a la alimentación nutritiva, suficiente y de calidad. El Estado adoptará medidas para mejorar los métodos, conservación y distribución de alimentos mediante la plena utilización de conocimiento técnico y científico;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Toda persona tiene derecho al acceso, disposición y saneamiento de agua para consumo personal y doméstico en forma suficiente, salubre, aceptable y asequible;
+XXXVII. Toda persona tiene derecho al acceso, disposición y saneamiento de agua para consumo personal y doméstico en forma suficiente, salubre, aceptable y asequible;
 
 *REFORMADA, P.O. 9 DE DICIEMBRE DE 2025*
 
-Cualquier persona en situación de necesidad que no tenga la capacidad de valerse por sí mismo tendrá derecho al cuidado digno, a la asistencia del Estado, y a la provisión de los medios indispensables para una vida digna;
+XXXVIII. Cualquier persona en situación de necesidad que no tenga la capacidad de valerse por sí mismo tendrá derecho al cuidado digno, a la asistencia del Estado, y a la provisión de los medios indispensables para una vida digna;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Toda persona tiene derecho a un ambiente saludable y equilibrado en el Estado de Tabasco. Las autoridades instrumentarán y aplicarán, en el ámbito de su competencia, planes, programas y acciones destinadas a: la preservación, aprovechamiento racional, protección y resarcimiento de los recursos naturales, de la flora y la fauna existente en su territorio; prevenir, evitar y castigar toda forma de contaminación ambiental; y promover el uso de energías alternativas. El estado y los municipios realizarán asimismo acciones de prevención y control de cambio climático. La ciudadanía tiene la obligación y el derecho de contribuir, participar y exigir la preservación, restauración y el equilibrio ecológico, disponiendo libremente de la acción popular para denunciar cualquier daño o deterioro ambiental ante el Estado o los Ayuntamientos;
+XXXIX. Toda persona tiene derecho a un ambiente saludable y equilibrado en el Estado de Tabasco. Las autoridades instrumentarán y aplicarán, en el ámbito de su competencia, planes, programas y acciones destinadas a: la preservación, aprovechamiento racional, protección y resarcimiento de los recursos naturales, de la flora y la fauna existente en su territorio; prevenir, evitar y castigar toda forma de contaminación ambiental; y promover el uso de energías alternativas. El estado y los municipios realizarán asimismo acciones de prevención y control de cambio climático. La ciudadanía tiene la obligación y el derecho de contribuir, participar y exigir la preservación, restauración y el equilibrio ecológico, disponiendo libremente de la acción popular para denunciar cualquier daño o deterioro ambiental ante el Estado o los Ayuntamientos;
 
 *REFORMADA, P.O. 20 DE AGOSTO DE 2025*
 
-El Estado promoverá, mediante leyes y políticas públicas que la práctica social y el desempeño de las personas dedicadas al servicio público se apeguen a códigos de conducta y valores éticos que combatan la corrupción; además de la expedición de leyes que la castiguen severamente, con el fin de que toda persona pueda aspirar a una vida libre de corrupción;
+XL. El Estado promoverá, mediante leyes y políticas públicas que la práctica social y el desempeño de las personas dedicadas al servicio público se apeguen a códigos de conducta y valores éticos que combatan la corrupción; además de la expedición de leyes que la castiguen severamente, con el fin de que toda persona pueda aspirar a una vida libre de corrupción;
 
 *REFORMADA, P.O. 20 DE AGOSTO DE 2025*
 
-Toda persona tiene derecho a la seguridad social; y
+XLI. Toda persona tiene derecho a la seguridad social; y
 
 *ADICIONADA, P.O. 20 DE AGOSTO DE 2025*
 
-La ley protegerá la organización y el desarrollo de las familias.
+XLII. La ley protegerá la organización y el desarrollo de las familias.
 
 *REFORMADO, P.O. 13 DE SEPTIEMBRE DE 2013*
 
@@ -241,23 +241,23 @@ El Estado de Tabasco, en el marco de distribución de competencias establecido e
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Derecho a la vida, a la libertad y a la seguridad de su persona;
+I. Derecho a la vida, a la libertad y a la seguridad de su persona;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Derecho a la igualdad y a la no discriminación;
+II. Derecho a la igualdad y a la no discriminación;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Derecho a la vida familiar;
+III. Derecho a la vida familiar;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Derecho a la protección integral a los niños, niñas y adolescentes extranjeros no acompañados; y
+IV. Derecho a la protección integral a los niños, niñas y adolescentes extranjeros no acompañados; y
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Derecho de acceso a la justicia y al debido proceso.
+V. Derecho de acceso a la justicia y al debido proceso.
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
@@ -285,27 +285,27 @@ El Estado de Tabasco reconoce expresamente en términos del artículo 2 de la Co
 
 Se reconoce a los pueblos y comunidades indígenas establecidos en el Estado, su derecho a la libre determinación, mismo que se ejercerá en un marco constitucional de autonomía que asegure la unidad estatal y nacional. En consecuencia tendrán autonomía para:
 
-Conservar y mejorar el control sobre su hábitat;
+I. Conservar y mejorar el control sobre su hábitat;
 
-Preservar y enriquecer su lengua sin limitación alguna;
+II. Preservar y enriquecer su lengua sin limitación alguna;
 
-Decidir sus formas internas de convivencia y organización social, económica, política y cultural;
-
-*REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
-
-Elegir de acuerdo con sus normas, procedimientos y prácticas tradicionales, a las autoridades o representantes para el ejercicio de sus formas propias de gobierno interno, observando el principio de paridad de género conforme a las normas aplicables, en un marco que respete el pacto federal y la soberanía del Estado;
+III. Decidir sus formas internas de convivencia y organización social, económica, política y cultural;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-De acuerdo con sus normas, procedimientos y prácticas tradicionales, elegir en cada pueblo o comunidad a una persona indígena que los represente ante el ayuntamiento, debiendo alternarse el género en cada elección sucesiva. La persona electa tendrá derecho a voz en las sesiones del cabildo en que se traten asuntos relacionados con la población correspondiente, así como las demás facultades y obligaciones que las leyes secundarias le confieran;
+IV. Elegir de acuerdo con sus normas, procedimientos y prácticas tradicionales, a las autoridades o representantes para el ejercicio de sus formas propias de gobierno interno, observando el principio de paridad de género conforme a las normas aplicables, en un marco que respete el pacto federal y la soberanía del Estado;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Aplicar sus sistemas normativos en la regulación y resolución de sus conflictos internos, sujetándose a los principios generales de la Constitución Política de los Estados Unidos Mexicanos respetando a las garantías individuales, a los derechos humanos y, de manera relevante, la dignidad de mujeres, niños, niñas, adolescentes y personas adultas mayores. Las leyes secundarias establecerán los casos y procedimientos de validación por la autoridad judicial correspondiente; y
+V. De acuerdo con sus normas, procedimientos y prácticas tradicionales, elegir en cada pueblo o comunidad a una persona indígena que los represente ante el ayuntamiento, debiendo alternarse el género en cada elección sucesiva. La persona electa tendrá derecho a voz en las sesiones del cabildo en que se traten asuntos relacionados con la población correspondiente, así como las demás facultades y obligaciones que las leyes secundarias le confieran;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Acceder, con respeto a las formas y modalidades de propiedad y tenencia de la tierra establecidas en la Constitución federal y en las leyes de la materia, así como a los derechos adquiridos por terceras personas o por integrantes de las comunidades, al uso y disfrute preferente de los recursos naturales de los lugares que habitan y ocupan las comunidades, salvo aquéllos que corresponden a las áreas estratégicas. Para tales efectos, las comunidades podrán asociarse en términos de ley.
+VI. Aplicar sus sistemas normativos en la regulación y resolución de sus conflictos internos, sujetándose a los principios generales de la Constitución Política de los Estados Unidos Mexicanos respetando a las garantías individuales, a los derechos humanos y, de manera relevante, la dignidad de mujeres, niños, niñas, adolescentes y personas adultas mayores. Las leyes secundarias establecerán los casos y procedimientos de validación por la autoridad judicial correspondiente; y
+
+*REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
+
+VII. Acceder, con respeto a las formas y modalidades de propiedad y tenencia de la tierra establecidas en la Constitución federal y en las leyes de la materia, así como a los derechos adquiridos por terceras personas o por integrantes de las comunidades, al uso y disfrute preferente de los recursos naturales de los lugares que habitan y ocupan las comunidades, salvo aquéllos que corresponden a las áreas estratégicas. Para tales efectos, las comunidades podrán asociarse en términos de ley.
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
@@ -381,9 +381,9 @@ La elección de las personas integrantes del Consejo Consultivo, incluyendo quie
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Con la antelación de cuando menos 60 días previos a la fecha de la elección, se emitirá convocatoria pública en la forma y plazos que disponga la ley, que contenga los requisitos y perfiles de quienes aspiren, cuyas propuestas habrán de ser formuladas, preferentemente, por asociaciones civiles legalmente constituidas y cuyo objeto social esté vinculado con el respeto y protección a los derechos humanos; y
+I. Con la antelación de cuando menos 60 días previos a la fecha de la elección, se emitirá convocatoria pública en la forma y plazos que disponga la ley, que contenga los requisitos y perfiles de quienes aspiren, cuyas propuestas habrán de ser formuladas, preferentemente, por asociaciones civiles legalmente constituidas y cuyo objeto social esté vinculado con el respeto y protección a los derechos humanos; y
 
-Concluida esta fase se revisarán las listas de las personas que hayan sido propuestas que cumplan con los requisitos constitucionales y legales; luego, previo dictamen de su procedencia, se darán a conocer en forma pública, para después ser sometidas a la decisión de la plenaria, conforme las prevenciones a que se contrae este precepto.
+II. Concluida esta fase se revisarán las listas de las personas que hayan sido propuestas que cumplan con los requisitos constitucionales y legales; luego, previo dictamen de su procedencia, se darán a conocer en forma pública, para después ser sometidas a la decisión de la plenaria, conforme las prevenciones a que se contrae este precepto.
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
@@ -409,29 +409,29 @@ La ley establecerá las demás disposiciones relativas a la competencia, faculta
 
 El derecho a la información es inherente al ser humano y por lo tanto el Estado tiene la obligación primigenia de reconocerlo y garantizarlo, tomando en consideración los siguientes principios:
 
-Es información pública la generada o en posesión de cualquier autoridad, entidad, órgano y organismo estatal o municipal, así como de las personas físicas o jurídicas colectivas que reciban recursos públicos, cuando esté directamente relacionada con el ejercicio de éstos;
+I. Es información pública la generada o en posesión de cualquier autoridad, entidad, órgano y organismo estatal o municipal, así como de las personas físicas o jurídicas colectivas que reciban recursos públicos, cuando esté directamente relacionada con el ejercicio de éstos;
 
-Sólo con motivo de salvaguardar el interés público y por un período de tiempo previamente determinado, la información pública podrá reservarse en los términos y condiciones que fijen las leyes;
+II. Sólo con motivo de salvaguardar el interés público y por un período de tiempo previamente determinado, la información pública podrá reservarse en los términos y condiciones que fijen las leyes;
 
-El derecho a la intimidad que incluye la privacidad de la vida familiar en primer grado y en general la que se refiere a sus datos personales, deberá ser garantizado por el Estado en los términos y excepciones que fijen las leyes, teniendo siempre como referente el respeto a la dignidad humana;
+III. El derecho a la intimidad que incluye la privacidad de la vida familiar en primer grado y en general la que se refiere a sus datos personales, deberá ser garantizado por el Estado en los términos y excepciones que fijen las leyes, teniendo siempre como referente el respeto a la dignidad humana;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Atendiendo al principio de máxima publicidad en el ejercicio del derecho de acceso a la información pública y al cumplimiento de las obligaciones en materia de transparencia, toda persona, sin distinción de ningún tipo y sin necesidad de acreditar interés alguno o justificar su utilización, podrá acceder gratuitamente a la información pública y a sus datos personales, o solicitar la rectificación de éstos;
+IV. Atendiendo al principio de máxima publicidad en el ejercicio del derecho de acceso a la información pública y al cumplimiento de las obligaciones en materia de transparencia, toda persona, sin distinción de ningún tipo y sin necesidad de acreditar interés alguno o justificar su utilización, podrá acceder gratuitamente a la información pública y a sus datos personales, o solicitar la rectificación de éstos;
 
 *REFORMADA, P.O. 19 DE MARZO DE 2025*
 
-Toda autoridad, entidad, órgano y organismo estatal o municipal y toda persona física o jurídica colectiva generadora o en posesión de información pública deberá preservar sus documentos en archivos administrativos actualizados y los primeros publicarán a través de los medios electrónicos disponibles la información completa y actualizada sobre sus indicadores de gestión, el ejercicio de los recursos públicos, incluyendo aquella relativa a los recursos públicos que entregan a las personas físicas o jurídicas colectivas;
+V. Toda autoridad, entidad, órgano y organismo estatal o municipal y toda persona física o jurídica colectiva generadora o en posesión de información pública deberá preservar sus documentos en archivos administrativos actualizados y los primeros publicarán a través de los medios electrónicos disponibles la información completa y actualizada sobre sus indicadores de gestión, el ejercicio de los recursos públicos, incluyendo aquella relativa a los recursos públicos que entregan a las personas físicas o jurídicas colectivas;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 19 DE MARZO DE 2025*
 
-Los sujetos obligados deberán promover, respetar, proteger y garantizar los derechos de acceso a la información pública y a la protección de datos personales. Se regirán por la ley general en la materia, en los términos que emita el Congreso de la Unión, para determinar las bases, principios generales y procedimientos del ejercicio de estos derechos.
+VI. Los sujetos obligados deberán promover, respetar, proteger y garantizar los derechos de acceso a la información pública y a la protección de datos personales. Se regirán por la ley general en la materia, en los términos que emita el Congreso de la Unión, para determinar las bases, principios generales y procedimientos del ejercicio de estos derechos.
 
 El ejercicio de este derecho se regirá por los principios de certeza, legalidad, independencia, imparcialidad, eficacia, objetividad, profesionalismo, transparencia y máxima publicidad; y
 
 *ADICIONADA [N. DE E. REFORMADA], P.O. 19 DE MARZO DE 2025*
 
-El Estado establecerá mecanismos y procedimientos de revisión contra los actos que emitan los sujetos obligados, los cuales deberán ser expeditos para hacer efectivo el derecho a la información. Los procedimientos se sustanciarán ante las autoridades de control interno y vigilancia u homólogos, en los términos que fije la Constitución Política de los Estados Unidos Mexicanos y las leyes en la materia.
+VII. El Estado establecerá mecanismos y procedimientos de revisión contra los actos que emitan los sujetos obligados, los cuales deberán ser expeditos para hacer efectivo el derecho a la información. Los procedimientos se sustanciarán ante las autoridades de control interno y vigilancia u homólogos, en los términos que fije la Constitución Política de los Estados Unidos Mexicanos y las leyes en la materia.
 
 ###### Artículo 4° TER.
 
@@ -445,11 +445,11 @@ El Estado establecerá mecanismos y procedimientos de revisión contra los actos
 
 Son tabasqueños y tabasqueñas:
 
-Las personas nacidas en territorio de la Entidad;
+I. Las personas nacidas en territorio de la Entidad;
 
-Las hijas e hijos de padres y madres tabasqueños nacidos fuera del Estado; y
+II. Las hijas e hijos de padres y madres tabasqueños nacidos fuera del Estado; y
 
-Las personas mexicanas que tengan domicilio establecido con residencia efectiva de dos años por lo menos, dentro de la circunscripción territorial del Estado y estén dedicados al desempeño de actividad lícita.
+III. Las personas mexicanas que tengan domicilio establecido con residencia efectiva de dos años por lo menos, dentro de la circunscripción territorial del Estado y estén dedicados al desempeño de actividad lícita.
 
 #### Capítulo V · DE LAS OBLIGACIONES Y DERECHOS DE LA CIUDADANÍA EN EL ESTADO
 
@@ -461,23 +461,23 @@ Son obligaciones de la ciudadanía tabasqueña:
 
 *REFORMADA, P.O. 2 DE ABRIL DE 1975*
 
-Inscribirse en los padrones electorales y en el catastro de la municipalidad, en la forma que determinen las leyes;
+I. Inscribirse en los padrones electorales y en el catastro de la municipalidad, en la forma que determinen las leyes;
 
 *REFORMADA, P.O. 30 DE NOVIEMBRE DE 2024*
 
-Votar en las elecciones populares, así como en las consultas populares y participar en los procesos de revocación de mandato, en los términos que señale la ley;
+II. Votar en las elecciones populares, así como en las consultas populares y participar en los procesos de revocación de mandato, en los términos que señale la ley;
 
 *REFORMADA, P.O. 2 DE ABRIL DE 1975*
 
-Desempeñar los cargos de elección del Estado, que en ningún caso serán gratuitos;
+III. Desempeñar los cargos de elección del Estado, que en ningún caso serán gratuitos;
 
 *REFORMADA, P.O. 2 DE ABRIL DE 1975*
 
-Desempeñar los cargos que les impongan las funciones electorales y las de jurado en el municipio en que residan; y
+IV. Desempeñar los cargos que les impongan las funciones electorales y las de jurado en el municipio en que residan; y
 
 *REFORMADA, P.O. 2 DE ABRIL DE 1975*
 
-Las demás que las leyes señalen.
+V. Las demás que las leyes señalen.
 
 ###### Artículo 7°.
 
@@ -487,27 +487,27 @@ Son derechos de la ciudadanía tabasqueña:
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Votar en las elecciones populares y ser electa para los cargos públicos en condiciones de paridad de género. El derecho de solicitar el registro de candidaturas ante la autoridad electoral corresponde a los partidos políticos, así como a las ciudadanas y ciudadanos que de manera independiente deseen participar. En ambos casos, deberá cumplirse con los requisitos, condiciones y términos que establezca la ley;
+I. Votar en las elecciones populares y ser electa para los cargos públicos en condiciones de paridad de género. El derecho de solicitar el registro de candidaturas ante la autoridad electoral corresponde a los partidos políticos, así como a las ciudadanas y ciudadanos que de manera independiente deseen participar. En ambos casos, deberá cumplirse con los requisitos, condiciones y términos que establezca la ley;
 
 *REFORMADA, P.O. 30 DE NOVIEMBRE DE 2024*
 
-Participar en las consultas populares sobre temas de trascendencia estatal o municipal, así como en los procedimientos de revocación de mandato, de conformidad con lo establecido por esta Constitución y las leyes respectivas;
+II. Participar en las consultas populares sobre temas de trascendencia estatal o municipal, así como en los procedimientos de revocación de mandato, de conformidad con lo establecido por esta Constitución y las leyes respectivas;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Ser nombrada, si se satisfacen los requisitos legales, para desempeñar cargos, empleos o comisiones de la administración pública estatal o municipal. En el nombramiento, elección o designación de las personas titulares de las dependencias y entidades de la administración, se observará el principio de paridad de género. En la integración de los organismos autónomos se observará el mismo principio;
+III. Ser nombrada, si se satisfacen los requisitos legales, para desempeñar cargos, empleos o comisiones de la administración pública estatal o municipal. En el nombramiento, elección o designación de las personas titulares de las dependencias y entidades de la administración, se observará el principio de paridad de género. En la integración de los organismos autónomos se observará el mismo principio;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Ejercer el de petición por escrito, en forma pacífica y respetuosa; a toda petición la autoridad ante quien se ejercite, dictará su proveído dentro de quince días hábiles cuando las leyes no señalen otros términos;
+IV. Ejercer el de petición por escrito, en forma pacífica y respetuosa; a toda petición la autoridad ante quien se ejercite, dictará su proveído dentro de quince días hábiles cuando las leyes no señalen otros términos;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Asociarse individual y libremente para tomar parte en forma pacífica en los asuntos políticos del Estado; y
+V. Asociarse individual y libremente para tomar parte en forma pacífica en los asuntos políticos del Estado; y
 
 *ADICIONADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Iniciar leyes, en los términos y con los requisitos que señalen esta Constitución y la Ley del Congreso. La autoridad electoral tendrá las facultades que en esta materia le otorgue la ley.
+VI. Iniciar leyes, en los términos y con los requisitos que señalen esta Constitución y la Ley del Congreso. La autoridad electoral tendrá las facultades que en esta materia le otorgue la ley.
 
 ###### Artículo 8.
 
@@ -515,17 +515,17 @@ Iniciar leyes, en los términos y con los requisitos que señalen esta Constituc
 
 Los derechos de la ciudadanía se suspenden:
 
-Por falta de cumplimiento, sin causa justificada, de las obligaciones señaladas en el artículo sexto de esta Constitución. Tal suspensión durará un año y se impondrá sin perjuicio de otras penas que por el mismo hecho señalen las leyes;
+I. Por falta de cumplimiento, sin causa justificada, de las obligaciones señaladas en el artículo sexto de esta Constitución. Tal suspensión durará un año y se impondrá sin perjuicio de otras penas que por el mismo hecho señalen las leyes;
 
-Por sentencia ejecutoriada que imponga como pena esa suspensión;
+II. Por sentencia ejecutoriada que imponga como pena esa suspensión;
 
-Por tener sentencia firme por la comisión dolosa de delitos contra la vida y la integridad corporal; contra la libertad y seguridad sexuales, el normal desarrollo psicosexual; por violencia familiar, violencia familiar equiparada o doméstica, violación a la intimidad sexual; por violencia política contra las mujeres en razón de género, en cualquiera de sus modalidades y tipos; o por ser declarada como persona deudora alimentaria morosa.
+III. Por tener sentencia firme por la comisión dolosa de delitos contra la vida y la integridad corporal; contra la libertad y seguridad sexuales, el normal desarrollo psicosexual; por violencia familiar, violencia familiar equiparada o doméstica, violación a la intimidad sexual; por violencia política contra las mujeres en razón de género, en cualquiera de sus modalidades y tipos; o por ser declarada como persona deudora alimentaria morosa.
 
 En los supuestos de esta fracción, la persona no podrá ser registrada como candidata para cualquier cargo de elección popular, ni ser nombrada para empleo, cargo o comisión en el servicio público.
 
 Las leyes fijarán los supuestos en que se pierdan, suspendan y rehabiliten los derechos ciudadanos; y
 
-En los demás casos que las leyes señalen.
+IV. En los demás casos que las leyes señalen.
 
 #### Capítulo VI · DE LA PARTICIPACION CIUDADANA
 
@@ -535,37 +535,37 @@ En los demás casos que las leyes señalen.
 
 Las consultas populares se sujetarán a lo siguiente:
 
-Serán convocadas por el Congreso del Estado a petición de:
+I. Serán convocadas por el Congreso del Estado a petición de:
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
-El Gobernador o Gobernadora;
+a) El Gobernador o Gobernadora;
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
-El equivalente al treinta y tres por ciento de quienes integren el Congreso;
+b) El equivalente al treinta y tres por ciento de quienes integren el Congreso;
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
-La ciudadanía, en un número equivalente, al menos, al dos por ciento de las personas inscritas en la lista nominal de electores del estado o del municipio, según corresponda, en los términos que determine la ley.
+c) La ciudadanía, en un número equivalente, al menos, al dos por ciento de las personas inscritas en la lista nominal de electores del estado o del municipio, según corresponda, en los términos que determine la ley.
 
 Con excepción de la hipótesis prevista en el inciso c) de esta fracción, la petición deberá ser aprobada por la mayoría de los miembros presentes del Congreso.
 
-Cada ayuntamiento puede convocar a consulta popular, en los términos de la ley, previa aprobación de cuando menos dos terceras partes de sus integrantes.
+II. Cada ayuntamiento puede convocar a consulta popular, en los términos de la ley, previa aprobación de cuando menos dos terceras partes de sus integrantes.
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Cuando la participación total corresponda, al menos, al cuarenta por ciento de la ciudadanía inscrita en la lista nominal de electores del estado o del municipio, según corresponda, el resultado será vinculatorio para los Poderes Ejecutivo y Legislativo del Estado, los ayuntamientos y las autoridades competentes;
+III. Cuando la participación total corresponda, al menos, al cuarenta por ciento de la ciudadanía inscrita en la lista nominal de electores del estado o del municipio, según corresponda, el resultado será vinculatorio para los Poderes Ejecutivo y Legislativo del Estado, los ayuntamientos y las autoridades competentes;
 
-No podrán ser objeto de consulta popular la restricción de los derechos humanos reconocidos por la Constitución Federal y la del Estado; los principios consagrados en el artículo 1° de la Constitución local; las reformas a la Constitución Política del Estado y a las leyes locales, que deriven de reformas o adiciones a la Constitución Política de los Estados Unidos Mexicanos; la materia electoral; y las leyes o disposiciones de carácter tributario o fiscal. El Tribunal Superior de Justicia del Estado resolverá, previo a la convocatoria que realicen el Congreso o los ayuntamientos, sobre la constitucionalidad de la materia de la consulta;
+IV. No podrán ser objeto de consulta popular la restricción de los derechos humanos reconocidos por la Constitución Federal y la del Estado; los principios consagrados en el artículo 1° de la Constitución local; las reformas a la Constitución Política del Estado y a las leyes locales, que deriven de reformas o adiciones a la Constitución Política de los Estados Unidos Mexicanos; la materia electoral; y las leyes o disposiciones de carácter tributario o fiscal. El Tribunal Superior de Justicia del Estado resolverá, previo a la convocatoria que realicen el Congreso o los ayuntamientos, sobre la constitucionalidad de la materia de la consulta;
 
-El Instituto Electoral y de Participación Ciudadana tendrá a su cargo la verificación del requisito establecido en el inciso c) del párrafo primero de la fracción I del presente artículo, así como la organización, desarrollo, cómputo y declaración de resultados de la consulta;
+V. El Instituto Electoral y de Participación Ciudadana tendrá a su cargo la verificación del requisito establecido en el inciso c) del párrafo primero de la fracción I del presente artículo, así como la organización, desarrollo, cómputo y declaración de resultados de la consulta;
 
-La consulta popular se realizará el mismo día de la jornada electoral estatal. Cuando sea convocada por el Congreso a petición de sus integrantes o convocada por un ayuntamiento, se realizará a la mitad del período constitucional que corresponda, conforme a los requisitos y procedimiento que señale la ley secundaria;
+VI. La consulta popular se realizará el mismo día de la jornada electoral estatal. Cuando sea convocada por el Congreso a petición de sus integrantes o convocada por un ayuntamiento, se realizará a la mitad del período constitucional que corresponda, conforme a los requisitos y procedimiento que señale la ley secundaria;
 
-Las resoluciones del Instituto Electoral y de Participación Ciudadana podrán ser impugnadas en los términos de lo dispuesto en el Apartado D del artículo 9 de esta Constitución; y
+VII. Las resoluciones del Instituto Electoral y de Participación Ciudadana podrán ser impugnadas en los términos de lo dispuesto en el Apartado D del artículo 9 de esta Constitución; y
 
-Las leyes establecerán lo conducente para hacer efectivo lo dispuesto en el presente artículo, regulando en forma específica el plebiscito y el referéndum, además de las otras modalidades de participación ciudadana que resulten pertinentes.
+VIII. Las leyes establecerán lo conducente para hacer efectivo lo dispuesto en el presente artículo, regulando en forma específica el plebiscito y el referéndum, además de las otras modalidades de participación ciudadana que resulten pertinentes.
 
 ###### Artículo 8° TER.
 
@@ -573,25 +573,25 @@ Las leyes establecerán lo conducente para hacer efectivo lo dispuesto en el pre
 
 La revocación de mandato del Gobernador o Gobernadora del Estado, es el instrumento de participación solicitado por la ciudadanía para determinar la conclusión anticipada en el desempeño del cargo por la pérdida de la confianza, el cual se llevará a cabo conforme a lo siguiente:
 
-Será convocado por el Instituto Electoral y de Participación Ciudadana de Tabasco, dentro de los tres meses siguientes a la conclusión del tercer año del período constitucional a petición de la ciudadanía, en un número equivalente, al menos, al diez por ciento de las personas inscritas en la lista nominal de electores, siempre y cuando en la solicitud correspondan a por lo menos la mitad más uno de los municipios de la entidad. Este instrumento no será aplicable en los casos en que durante el período de ejercicio constitucional se haya nombrado a un Gobernador o Gobernadora interina o sustituta.
+I. Será convocado por el Instituto Electoral y de Participación Ciudadana de Tabasco, dentro de los tres meses siguientes a la conclusión del tercer año del período constitucional a petición de la ciudadanía, en un número equivalente, al menos, al diez por ciento de las personas inscritas en la lista nominal de electores, siempre y cuando en la solicitud correspondan a por lo menos la mitad más uno de los municipios de la entidad. Este instrumento no será aplicable en los casos en que durante el período de ejercicio constitucional se haya nombrado a un Gobernador o Gobernadora interina o sustituta.
 
-El Instituto Electoral y de Participación Ciudadana de Tabasco, dentro de los treinta días siguientes a que se reciba la solicitud, verificará el requisito establecido en la fracción anterior y emitirá inmediatamente la convocatoria al proceso para la revocación de mandato;
+II. El Instituto Electoral y de Participación Ciudadana de Tabasco, dentro de los treinta días siguientes a que se reciba la solicitud, verificará el requisito establecido en la fracción anterior y emitirá inmediatamente la convocatoria al proceso para la revocación de mandato;
 
 *REFORMADA, P.O. 26 DE AGOSTO DE 2026*
 
-Podrá llevarse a cabo en una sola ocasión, el primer domingo de junio del cuarto año del periodo constitucional de forma coincidente con las jornadas electorales, federal o locales, mediante votación libre, directa y secreta; será vinculante cuando la participación corresponda como mínimo al cuarenta por ciento de dicha lista y la votación sea por mayoría absoluta.
+III. Podrá llevarse a cabo en una sola ocasión, el primer domingo de junio del cuarto año del periodo constitucional de forma coincidente con las jornadas electorales, federal o locales, mediante votación libre, directa y secreta; será vinculante cuando la participación corresponda como mínimo al cuarenta por ciento de dicha lista y la votación sea por mayoría absoluta.
 
 Los ciudadanos y las ciudadanas podrán recabar firmas para la solicitud de revocación de mandato durante el mes previo a la fecha prevista en la fracción I de este artículo. El Instituto Electoral y de Participación Ciudadana de Tabasco emitirá, a partir de esta fecha, los formatos y medios para la recopilación de firmas, así como los lineamientos para las actividades relacionadas;
 
 *REFORMADA, P.O. 26 DE AGOSTO DE 2026*
 
-Quien asuma el mandato del ejecutivo revocado concluirá el período constitucional;
+IV. Quien asuma el mandato del ejecutivo revocado concluirá el período constitucional;
 
-El Instituto Electoral y de Participación Ciudadana de Tabasco, tendrá a su cargo, en forma directa, la organización, desarrollo y cómputo de la votación. Emitirá los resultados de los procesos de revocación de mandato de la persona titular del Poder Ejecutivo Estatal, los cuales podrán ser impugnados ante el Tribunal Electoral de Tabasco, en los términos de lo dispuesto en la fracción I del apartado D, del artículo 9, así como en la fracción VIII, del artículo 63 bis de esta Constitución;
+V. El Instituto Electoral y de Participación Ciudadana de Tabasco, tendrá a su cargo, en forma directa, la organización, desarrollo y cómputo de la votación. Emitirá los resultados de los procesos de revocación de mandato de la persona titular del Poder Ejecutivo Estatal, los cuales podrán ser impugnados ante el Tribunal Electoral de Tabasco, en los términos de lo dispuesto en la fracción I del apartado D, del artículo 9, así como en la fracción VIII, del artículo 63 bis de esta Constitución;
 
-El Tribunal Electoral de Tabasco, realizará el cómputo final del proceso de revocación de mandato, una vez resueltas las impugnaciones que se hubieren interpuesto. En su caso, emitirá la declaratoria de revocación y se estará a lo dispuesto en el artículo 43, de esta Constitución; y
+VI. El Tribunal Electoral de Tabasco, realizará el cómputo final del proceso de revocación de mandato, una vez resueltas las impugnaciones que se hubieren interpuesto. En su caso, emitirá la declaratoria de revocación y se estará a lo dispuesto en el artículo 43, de esta Constitución; y
 
-Queda prohibido el uso de recursos públicos para la recolección de firmas, así como con fines de promoción y propaganda relacionados con los procesos de revocación de mandato.
+VII. Queda prohibido el uso de recursos públicos para la recolección de firmas, así como con fines de promoción y propaganda relacionados con los procesos de revocación de mandato.
 
 El Instituto Electoral y de Participación Ciudadana de Tabasco, según corresponda, promoverá la participación ciudadana y será la única instancia a cargo de la difusión respectiva. La promoción será objetiva, imparcial y con fines informativos.
 
@@ -625,27 +625,27 @@ APARTADO A.- De los Partidos Políticos y las Candidaturas Independientes:
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Los partidos políticos son entidades de interés público, la ley determinará las normas y requisitos para su registro legal, así como las formas específicas de su intervención en el proceso electoral, incluyendo otras formas de participación o asociación, con el fin de postular candidaturas, conforme lo señala el artículo 85, párrafo 5, de la Ley General de Partidos Políticos.
+I. Los partidos políticos son entidades de interés público, la ley determinará las normas y requisitos para su registro legal, así como las formas específicas de su intervención en el proceso electoral, incluyendo otras formas de participación o asociación, con el fin de postular candidaturas, conforme lo señala el artículo 85, párrafo 5, de la Ley General de Partidos Políticos.
 
 Los partidos políticos tienen como fin promover la participación del pueblo en la vida democrática, garantizar el principio de paridad de género, contribuir a la integración de los órganos de representación política y como organizaciones ciudadanas hacer posible su acceso al ejercicio del poder público, de acuerdo con los programas, principios e ideas que postulan y mediante el sufragio universal, libre, secreto, directo, personal e intransferible.
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Sólo los ciudadanos y ciudadanas podrán formar partidos políticos y afiliarse libre e individualmente a ellos; por tanto, queda prohibida la intervención de organizaciones gremiales o con objeto social diferente en la creación de partidos y cualquier forma de afiliación corporativa; la infracción a esta disposición será castigada con multa o cancelación del registro del partido político en los términos que establezca la ley;
+II. Sólo los ciudadanos y ciudadanas podrán formar partidos políticos y afiliarse libre e individualmente a ellos; por tanto, queda prohibida la intervención de organizaciones gremiales o con objeto social diferente en la creación de partidos y cualquier forma de afiliación corporativa; la infracción a esta disposición será castigada con multa o cancelación del registro del partido político en los términos que establezca la ley;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Los ciudadanos y ciudadanas tendrán derecho de solicitar por sí mismas, su registro a candidaturas independientes para cargos de elección popular por el principio de mayoría relativa.
+III. Los ciudadanos y ciudadanas tendrán derecho de solicitar por sí mismas, su registro a candidaturas independientes para cargos de elección popular por el principio de mayoría relativa.
 
 De conformidad con lo señalado por el artículo 116, fracción IV, inciso k), de la Constitución Política de los Estados Unidos Mexicanos, la ley electoral del estado regulará el régimen aplicable a la postulación, registro, derechos y obligaciones de las candidaturas independientes, garantizando su derecho al financiamiento público y al acceso a la radio y la televisión en los términos establecidos en la Constitución de la República y en las leyes correspondientes;
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Los partidos políticos garantizarán la paridad de género en la postulación de sus candidaturas a diputaciones locales y regidurías, por ambos principios, conforme lo disponga la ley. Esta disposición será aplicable, en lo referente a planillas de regidores y regidoras, para las candidaturas independientes;
+IV. Los partidos políticos garantizarán la paridad de género en la postulación de sus candidaturas a diputaciones locales y regidurías, por ambos principios, conforme lo disponga la ley. Esta disposición será aplicable, en lo referente a planillas de regidores y regidoras, para las candidaturas independientes;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 4 DE NOVIEMBRE DE 2023*
 
-La ley regulará los procesos de selección de candidaturas y el proselitismo que realicen las y los aspirantes a ocupar los diversos puestos de elección popular al interior de los partidos políticos, así como los procesos de obtención de apoyos ciudadanos de quienes aspiren a las candidaturas independientes; asimismo establecerá las reglas para la realización de precampañas y campañas electorales. Del mismo modo se fijarán en la ley los impedimentos para la participación de las personas dedicas al servicio público en activo durante las precampañas de los partidos.
+V. La ley regulará los procesos de selección de candidaturas y el proselitismo que realicen las y los aspirantes a ocupar los diversos puestos de elección popular al interior de los partidos políticos, así como los procesos de obtención de apoyos ciudadanos de quienes aspiren a las candidaturas independientes; asimismo establecerá las reglas para la realización de precampañas y campañas electorales. Del mismo modo se fijarán en la ley los impedimentos para la participación de las personas dedicas al servicio público en activo durante las precampañas de los partidos.
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
@@ -655,11 +655,11 @@ Toda persona que realice actos de proselitismo o de promoción personal de cualq
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-La duración de las campañas en el año de elecciones para la gubernatura, diputaciones, presidencias municipales y regidurías, será de setenta y cinco días; en el año en que sólo se elijan diputaciones locales y Ayuntamientos, las campañas serán de cuarenta y cinco días. En ningún caso las precampañas excederán las dos terceras partes del tiempo previsto para las campañas electorales respectivas;
+VI. La duración de las campañas en el año de elecciones para la gubernatura, diputaciones, presidencias municipales y regidurías, será de setenta y cinco días; en el año en que sólo se elijan diputaciones locales y Ayuntamientos, las campañas serán de cuarenta y cinco días. En ningún caso las precampañas excederán las dos terceras partes del tiempo previsto para las campañas electorales respectivas;
 
 La violación a estas disposiciones por cualquier persona física o jurídica colectiva será sancionada conforme a la ley;
 
-La ley garantizará que los partidos políticos nacionales y locales cuenten de manera equitativa con elementos para llevar a cabo sus actividades y señalará las reglas a que se sujetará el financiamiento de los propios partidos para sus precampañas y sus campañas electorales, debiendo garantizar que los recursos públicos prevalezcan sobre los de origen privado;
+VII. La ley garantizará que los partidos políticos nacionales y locales cuenten de manera equitativa con elementos para llevar a cabo sus actividades y señalará las reglas a que se sujetará el financiamiento de los propios partidos para sus precampañas y sus campañas electorales, debiendo garantizar que los recursos públicos prevalezcan sobre los de origen privado;
 
 *ADICIONADO, P.O. 21 DE JUNIO DE 2014*
 
@@ -667,19 +667,19 @@ Al partido político local que no obtenga, al menos, el tres por ciento del tota
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 4 DE NOVIEMBRE DE 2023*
 
-El financiamiento público para los partidos políticos nacionales y locales, que mantengan su registro y alcancen el tres por ciento de la votación en la elección para diputaciones inmediata anterior, se compondrá de las ministraciones destinadas al sostenimiento de sus actividades ordinarias permanentes, así como las tendientes a la obtención del voto durante los procesos electorales y las de carácter específico, el que se otorgará conforme a lo siguiente y a lo que disponga la ley:
+VIII. El financiamiento público para los partidos políticos nacionales y locales, que mantengan su registro y alcancen el tres por ciento de la votación en la elección para diputaciones inmediata anterior, se compondrá de las ministraciones destinadas al sostenimiento de sus actividades ordinarias permanentes, así como las tendientes a la obtención del voto durante los procesos electorales y las de carácter específico, el que se otorgará conforme a lo siguiente y a lo que disponga la ley:
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
-El financiamiento público para el sostenimiento de las actividades ordinarias permanentes de los partidos políticos locales se fijará anualmente en los términos establecidos por la Ley General de Partidos Políticos. El financiamiento público para el sostenimiento de las actividades ordinarias permanentes de los partidos políticos nacionales se fijará anualmente, multiplicando el número total de la ciudadanía inscrita en el padrón electoral del Estado por el treinta y dos punto cinco por ciento (32.5 %) del valor diario de la Unidad de Medida y Actualización. El treinta por ciento (30%) de la cantidad total que resulte de acuerdo a lo señalado anteriormente, se distribuirá entre los partidos políticos en forma igualitaria y el setenta por ciento (70%) restante se distribuirá entre los mismos de acuerdo con el porcentaje de votos que hubieren obtenido en la elección de diputaciones inmediata anterior;
+a) El financiamiento público para el sostenimiento de las actividades ordinarias permanentes de los partidos políticos locales se fijará anualmente en los términos establecidos por la Ley General de Partidos Políticos. El financiamiento público para el sostenimiento de las actividades ordinarias permanentes de los partidos políticos nacionales se fijará anualmente, multiplicando el número total de la ciudadanía inscrita en el padrón electoral del Estado por el treinta y dos punto cinco por ciento (32.5 %) del valor diario de la Unidad de Medida y Actualización. El treinta por ciento (30%) de la cantidad total que resulte de acuerdo a lo señalado anteriormente, se distribuirá entre los partidos políticos en forma igualitaria y el setenta por ciento (70%) restante se distribuirá entre los mismos de acuerdo con el porcentaje de votos que hubieren obtenido en la elección de diputaciones inmediata anterior;
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
-El financiamiento público para las actividades tendentes a la obtención del voto durante el año en que se elijan Gobernador o Gobernadora del Estado, diputaciones locales, presidencias municipales y regidurías, equivaldrá al cincuenta por ciento del financiamiento público que le corresponda a cada partido por actividades ordinarias en ese mismo año; cuando sólo se elijan diputaciones locales, presidencias municipales y regidurías, equivaldrá al treinta por ciento de dicho financiamiento por actividades ordinarias; y
+b) El financiamiento público para las actividades tendentes a la obtención del voto durante el año en que se elijan Gobernador o Gobernadora del Estado, diputaciones locales, presidencias municipales y regidurías, equivaldrá al cincuenta por ciento del financiamiento público que le corresponda a cada partido por actividades ordinarias en ese mismo año; cuando sólo se elijan diputaciones locales, presidencias municipales y regidurías, equivaldrá al treinta por ciento de dicho financiamiento por actividades ordinarias; y
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
-El financiamiento público por actividades específicas, relativas a la educación, capacitación, investigación socioeconómica y política, así como a las tareas editoriales, equivaldrá al tres por ciento del monto total del financiamiento público que corresponda a cada año por actividades ordinarias. El treinta por ciento de la cantidad que resulte de acuerdo a lo señalado anteriormente, se distribuirá entre los partidos políticos de forma igualitaria y el setenta por ciento restante de acuerdo a su fuerza electoral, calculada con el porcentaje de votos que hubieren obtenido en la elección de diputaciones inmediata anterior.
+c) El financiamiento público por actividades específicas, relativas a la educación, capacitación, investigación socioeconómica y política, así como a las tareas editoriales, equivaldrá al tres por ciento del monto total del financiamiento público que corresponda a cada año por actividades ordinarias. El treinta por ciento de la cantidad que resulte de acuerdo a lo señalado anteriormente, se distribuirá entre los partidos políticos de forma igualitaria y el setenta por ciento restante de acuerdo a su fuerza electoral, calculada con el porcentaje de votos que hubieren obtenido en la elección de diputaciones inmediata anterior.
 
 La ley fijará los límites a las erogaciones de las campañas electorales de los partidos políticos.
 
@@ -695,9 +695,9 @@ La propia ley establecerá el monto máximo que tendrán las aportaciones de sus
 
 VIII-Bis.- Asimismo las leyes, general o estatal, según corresponda, establecerán las reglas y límites a que se sujetará el financiamiento público y privado de las actividades de las personas que obtengan su registro a candidaturas independientes dentro de un proceso electoral, así como los procedimientos para el control y vigilancia del origen, uso y destino de todos los recursos con los que cuenten, incluyendo aquellos que hubiesen utilizado para financiar las actividades tendentes a obtener dicho registro y dispondrán las sanciones que deban imponerse por el incumplimiento de estas disposiciones.
 
-Las autoridades electorales solamente podrán intervenir en los asuntos internos de los partidos políticos en los términos que señalen esta Constitución y la ley; y
+IX. Las autoridades electorales solamente podrán intervenir en los asuntos internos de los partidos políticos en los términos que señalen esta Constitución y la ley; y
 
-En la ley se establecerá el procedimiento para la liquidación de las obligaciones de los partidos que pierdan su registro; el destino de sus bienes y remanentes adquiridos con financiamiento público de origen estatal, serán adjudicadas al estado.
+X. En la ley se establecerá el procedimiento para la liquidación de las obligaciones de los partidos que pierdan su registro; el destino de sus bienes y remanentes adquiridos con financiamiento público de origen estatal, serán adjudicadas al estado.
 
 Los partidos políticos nacionales que pierdan su registro, deberán reintegrar al estado los bienes y remanentes adquiridos con financiamiento público de origen estatal.
 
@@ -709,23 +709,23 @@ En el ámbito estatal los partidos políticos tendrán derecho al uso en forma p
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-El Instituto Nacional Electoral administrará el tiempo que corresponda al Estado de Tabasco en radio y televisión, destinado para fines electorales y al ejercicio del derecho de los partidos políticos y, en su caso, de las candidaturas independientes en el ámbito estatal, conforme a lo que establecen el apartado B de la base III del artículo 41 de la Constitución Política de los Estados Unidos Mexicanos y las leyes aplicables;
+I. El Instituto Nacional Electoral administrará el tiempo que corresponda al Estado de Tabasco en radio y televisión, destinado para fines electorales y al ejercicio del derecho de los partidos políticos y, en su caso, de las candidaturas independientes en el ámbito estatal, conforme a lo que establecen el apartado B de la base III del artículo 41 de la Constitución Política de los Estados Unidos Mexicanos y las leyes aplicables;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Los partidos políticos, las y los aspirantes, personas precandidatas o candidatas a cargos de elección popular, no podrán contratar o adquirir en ningún momento, por sí o por terceras personas, tiempos en cualquier modalidad de radio y televisión;
+II. Los partidos políticos, las y los aspirantes, personas precandidatas o candidatas a cargos de elección popular, no podrán contratar o adquirir en ningún momento, por sí o por terceras personas, tiempos en cualquier modalidad de radio y televisión;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Ninguna persona física o jurídicas-colectivas, sea a título propio o por cuenta de terceras personas, podrá contratar propaganda en radio y televisión dirigida a influir en las preferencias electorales de la ciudadanía, ni a favor, ni en contra de partidos políticos o de personas candidatas a cargos de elección popular. Queda prohibida la transmisión en territorio de la entidad de este tipo de mensajes contratados en otras entidades federativas o en el extranjero;
+III. Ninguna persona física o jurídicas-colectivas, sea a título propio o por cuenta de terceras personas, podrá contratar propaganda en radio y televisión dirigida a influir en las preferencias electorales de la ciudadanía, ni a favor, ni en contra de partidos políticos o de personas candidatas a cargos de elección popular. Queda prohibida la transmisión en territorio de la entidad de este tipo de mensajes contratados en otras entidades federativas o en el extranjero;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-En la propaganda política o electoral se privilegiará la difusión de la ideología, principios, propuestas de los partidos o de las personas candidatas, el respeto a las instituciones o la promoción de la participación ciudadana para el ejercicio del poder público. En la propaganda política o electoral que difundan los partidos y quienes ostenten las candidaturas deberán abstenerse de expresiones que calumnien a las personas;
+IV. En la propaganda política o electoral se privilegiará la difusión de la ideología, principios, propuestas de los partidos o de las personas candidatas, el respeto a las instituciones o la promoción de la participación ciudadana para el ejercicio del poder público. En la propaganda política o electoral que difundan los partidos y quienes ostenten las candidaturas deberán abstenerse de expresiones que calumnien a las personas;
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 21 DE JUNIO DE 2014*
 
-Durante el tiempo que comprendan las precampañas y campañas electorales y hasta la conclusión de la respectiva jornada comicial, deberá suspenderse la difusión en los medios de comunicación social de toda propaganda gubernamental, tanto de los poderes federales y estatales, como de los municipios, órganos autónomos, organismos descentralizados, fideicomisos públicos, órganos desconcentrados, empresas paraestatales y paramunicipales, y cualquier otro ente público.
+V. Durante el tiempo que comprendan las precampañas y campañas electorales y hasta la conclusión de la respectiva jornada comicial, deberá suspenderse la difusión en los medios de comunicación social de toda propaganda gubernamental, tanto de los poderes federales y estatales, como de los municipios, órganos autónomos, organismos descentralizados, fideicomisos públicos, órganos desconcentrados, empresas paraestatales y paramunicipales, y cualquier otro ente público.
 
 Las únicas excepciones a lo anterior serán las campañas de información de las autoridades electorales, las relativas a servicios educativos y de salud, o las necesarias para la protección civil en casos de emergencia.
 
@@ -737,17 +737,17 @@ APARTADO C.- Del Instituto Electoral y de Participación Ciudadana de Tabasco.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 16 DE DICIEMBRE DE 2024*
 
-La organización de las elecciones estatal, distritales y municipales es una función pública del Estado que se realiza a través de un organismo público autónomo denominado Instituto Electoral y de Participación Ciudadana de Tabasco, dotado de personalidad jurídica y patrimonio propio, en cuya integración participan el Instituto Nacional Electoral, el Poder Legislativo del Estado, los partidos políticos, nacionales y locales, así como la ciudadanía en los términos que ordene la ley. De igual manera, en los términos que establezcan las leyes generales y locales aplicables, será el encargado de organizar y llevar a cabo la elección de las personas titulares de las magistraturas del Tribunal de Disciplina Judicial y del Tribunal Superior de Justicia, así como las Juezas y Jueces. En el ejercicio de esa función estatal, la certeza, legalidad, independencia, imparcialidad, máxima publicidad y objetividad serán sus principios rectores. El Instituto cumplirá sus funciones conforme a las siguientes bases:
+I. La organización de las elecciones estatal, distritales y municipales es una función pública del Estado que se realiza a través de un organismo público autónomo denominado Instituto Electoral y de Participación Ciudadana de Tabasco, dotado de personalidad jurídica y patrimonio propio, en cuya integración participan el Instituto Nacional Electoral, el Poder Legislativo del Estado, los partidos políticos, nacionales y locales, así como la ciudadanía en los términos que ordene la ley. De igual manera, en los términos que establezcan las leyes generales y locales aplicables, será el encargado de organizar y llevar a cabo la elección de las personas titulares de las magistraturas del Tribunal de Disciplina Judicial y del Tribunal Superior de Justicia, así como las Juezas y Jueces. En el ejercicio de esa función estatal, la certeza, legalidad, independencia, imparcialidad, máxima publicidad y objetividad serán sus principios rectores. El Instituto cumplirá sus funciones conforme a las siguientes bases:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 4 DE NOVIEMBRE DE 2023*
 
-El Instituto Electoral y de Participación Ciudadana de Tabasco será autoridad competente en la materia, autónomo en su funcionamiento, independiente en sus decisiones y profesional en su desempeño; contará en su estructura con órganos de dirección, ejecutivos y técnicos. El Consejo Estatal será su órgano de dirección superior y se integrará por una consejera o consejero presidente, así como tres consejeros y tres consejeras electorales, en total siete, y concurrirán, con voz pero sin voto los consejeros o consejeras representantes de los partidos políticos y la persona titular de la Secretaría Ejecutiva. La ley determinará las reglas para la organización y funcionamiento de los órganos, así como las relaciones de mando entre éstos. Los órganos de dirección, ejecutivos y técnicos dispondrán del personal calificado necesario para prestar el servicio profesional electoral, el cual se integrará conforme lo establezca la ley general. Las mesas directivas de casilla estarán integradas por ciudadanas y ciudadanos.
+a) El Instituto Electoral y de Participación Ciudadana de Tabasco será autoridad competente en la materia, autónomo en su funcionamiento, independiente en sus decisiones y profesional en su desempeño; contará en su estructura con órganos de dirección, ejecutivos y técnicos. El Consejo Estatal será su órgano de dirección superior y se integrará por una consejera o consejero presidente, así como tres consejeros y tres consejeras electorales, en total siete, y concurrirán, con voz pero sin voto los consejeros o consejeras representantes de los partidos políticos y la persona titular de la Secretaría Ejecutiva. La ley determinará las reglas para la organización y funcionamiento de los órganos, así como las relaciones de mando entre éstos. Los órganos de dirección, ejecutivos y técnicos dispondrán del personal calificado necesario para prestar el servicio profesional electoral, el cual se integrará conforme lo establezca la ley general. Las mesas directivas de casilla estarán integradas por ciudadanas y ciudadanos.
 
 El Instituto Electoral y de Participación Ciudadana de Tabasco, podrá convenir con el Instituto Nacional Electoral, previa aprobación de su Consejo Estatal, para que éste último asuma la organización de procesos electorales locales, en los términos que disponga la legislación aplicable;
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Las personas que integren el Consejo Estatal, incluyendo a quien presida, serán designadas por el Consejo General del Instituto Nacional Electoral, en los términos previstos por la ley; deberán ser originarias del Estado de Tabasco o contar con una residencia efectiva en su territorio, de por lo menos cinco años anteriores a su designación, y cumplir con los requisitos y el perfil que acredite su idoneidad para el cargo que establezca la ley.
+b) Las personas que integren el Consejo Estatal, incluyendo a quien presida, serán designadas por el Consejo General del Instituto Nacional Electoral, en los términos previstos por la ley; deberán ser originarias del Estado de Tabasco o contar con una residencia efectiva en su territorio, de por lo menos cinco años anteriores a su designación, y cumplir con los requisitos y el perfil que acredite su idoneidad para el cargo que establezca la ley.
 
 En caso de que ocurra una vacante de Consejera o Consejero en el Consejo Estatal, el Consejo General del Instituto Nacional Electoral hará la designación correspondiente en términos de este artículo y la ley. Si la vacante se verifica durante los primeros cuatro años de su encargo, se elegirá una persona sustituta para concluir el período. Si la falta ocurriese dentro de los últimos tres años, se elegirá a un consejero o consejera para un nuevo periodo.
 
@@ -755,23 +755,23 @@ Las personas integrantes del Consejo Estatal tendrán un período de desempeño 
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Quienes integren el Consejo Estatal y las demás personas dedicadas al servicio público que establezca la ley, no podrán tener otro empleo, cargo o comisión, con excepción de los no remunerados en actividades docentes, científicas, culturales, de investigación o de beneficencia.
+c) Quienes integren el Consejo Estatal y las demás personas dedicadas al servicio público que establezca la ley, no podrán tener otro empleo, cargo o comisión, con excepción de los no remunerados en actividades docentes, científicas, culturales, de investigación o de beneficencia.
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
-La persona titular de la Secretaría Ejecutiva será nombrada por el voto de las dos terceras partes de las consejeras y los consejeros integrantes del Consejo Estatal a propuesta de quien presida, al inicio de su periodo, según sea el caso, en los términos que disponga la Ley.
+d) La persona titular de la Secretaría Ejecutiva será nombrada por el voto de las dos terceras partes de las consejeras y los consejeros integrantes del Consejo Estatal a propuesta de quien presida, al inicio de su periodo, según sea el caso, en los términos que disponga la Ley.
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Quienes integren el Consejo Estatal y la Secretaria Ejecutiva del Instituto Electoral y de Participación Ciudadana de Tabasco deberán contar con experiencia y conocimiento en la materia electoral, la ley establecerá los mecanismos para acreditarlo así como los demás requisitos que deberán reunir para su designación.
+e) Quienes integren el Consejo Estatal y la Secretaria Ejecutiva del Instituto Electoral y de Participación Ciudadana de Tabasco deberán contar con experiencia y conocimiento en la materia electoral, la ley establecerá los mecanismos para acreditarlo así como los demás requisitos que deberán reunir para su designación.
 
 Las personas que integren el Consejo y la persona titular de la Secretaría Ejecutiva, la Contraloría General y las demás personas integrantes del Instituto Electoral y de Participación Ciudadana de Tabasco, desde el momento en que sean nombradas estarán sujetas al régimen de responsabilidades administrativas establecido en el Título Séptimo de esta Constitución, sin perjuicio de las de orden penal, civil o patrimonial, en los términos de las leyes en la materia. Las personas integrantes del Consejo, incluyendo la que ocupe la presidencia, sólo podrán ser removidas por el Consejo General del Instituto Nacional Electoral, por las causas graves que establezca la ley.
 
 Quienes hayan ocupado algunos de los cargos a que se refiere el párrafo anterior, no podrán asumir un cargo público en los órganos emanados de las elecciones en cuya organización y desarrollo hubieren participado, ni ser postulados para un cargo de elección popular o asumir un cargo de dirigencia partidista, durante los dos años posteriores al término de su encargo.
 
-(DEROGADO, P.O. 21 DE JUNIO DE 2014)
+f) (DEROGADO, P.O. 21 DE JUNIO DE 2014)
 
-El Instituto Electoral y de Participación Ciudadana de Tabasco contará con una Contraloría General, dotada de autonomía técnica y de gestión, que tendrá a su cargo la fiscalización de todos los ingresos y egresos del propio Instituto, sin perjuicio de la función que desarrolla el Órgano Superior de Fiscalización a que se refieren los artículos 40 y 41 de ésta Constitución;
+g) El Instituto Electoral y de Participación Ciudadana de Tabasco contará con una Contraloría General, dotada de autonomía técnica y de gestión, que tendrá a su cargo la fiscalización de todos los ingresos y egresos del propio Instituto, sin perjuicio de la función que desarrolla el Órgano Superior de Fiscalización a que se refieren los artículos 40 y 41 de ésta Constitución;
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
@@ -779,61 +779,61 @@ La persona titular de la Contraloría General será designada por el voto de las
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2014*
 
-El Instituto contará con una oficialía electoral investida de fe pública para actos de naturaleza electoral, cuyas atribuciones y funcionamiento serán reguladas por la ley.
+h) El Instituto contará con una oficialía electoral investida de fe pública para actos de naturaleza electoral, cuyas atribuciones y funcionamiento serán reguladas por la ley.
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
-El Instituto Electoral y de Participación Ciudadana de Tabasco tendrá a su cargo en forma integral y directa, además de las que le determine la ley, las actividades relativas a: los derechos y prerrogativas de los partidos políticos y las personas candidatas; educación cívica; preparación de la jornada electoral; impresión de documentos y producción de materiales electorales; escrutinios y cómputos en los términos que señale la ley; resultados preliminares; encuestas o sondeos de opinión con fines electorales; observación electoral, y conteos rápidos, conforme a los lineamientos que establezca el Instituto Nacional Electoral; organización, desarrollo, cómputo y declaración de resultados en los mecanismos de participación ciudadana que prevea la legislación local; así como todas las no reservadas al Instituto Nacional Electoral. Las sesiones de todos los órganos colegiados de dirección serán públicas en los términos que señala la ley;
+i) El Instituto Electoral y de Participación Ciudadana de Tabasco tendrá a su cargo en forma integral y directa, además de las que le determine la ley, las actividades relativas a: los derechos y prerrogativas de los partidos políticos y las personas candidatas; educación cívica; preparación de la jornada electoral; impresión de documentos y producción de materiales electorales; escrutinios y cómputos en los términos que señale la ley; resultados preliminares; encuestas o sondeos de opinión con fines electorales; observación electoral, y conteos rápidos, conforme a los lineamientos que establezca el Instituto Nacional Electoral; organización, desarrollo, cómputo y declaración de resultados en los mecanismos de participación ciudadana que prevea la legislación local; así como todas las no reservadas al Instituto Nacional Electoral. Las sesiones de todos los órganos colegiados de dirección serán públicas en los términos que señala la ley;
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2024*
 
-El Instituto Electoral y de Participación Ciudadana de Tabasco, en los términos establecidos en la ley de la materia, está facultado para verificar el cumplimiento de los requisitos legales de las propuestas de iniciativa ciudadana. Será el órgano responsable de organizar y realizar los procesos de consulta popular y de revocación de mandato en la forma y términos que señalen esta Constitución y las leyes de la materia; tendrá además la obligación de comunicar los resultados a los Poderes de la Entidad y ordenará su publicación en el Periódico Oficial del Estado; y
+j) El Instituto Electoral y de Participación Ciudadana de Tabasco, en los términos establecidos en la ley de la materia, está facultado para verificar el cumplimiento de los requisitos legales de las propuestas de iniciativa ciudadana. Será el órgano responsable de organizar y realizar los procesos de consulta popular y de revocación de mandato en la forma y términos que señalen esta Constitución y las leyes de la materia; tendrá además la obligación de comunicar los resultados a los Poderes de la Entidad y ordenará su publicación en el Periódico Oficial del Estado; y
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
-El Instituto Electoral y de Participación Ciudadana de Tabasco declarará la validez de las elecciones de gubernatura, diputaciones, presidencias municipales y regidurías de acuerdo con lo que disponga la ley; otorgará las constancias de mayoría respectivas a la persona candidata, o a las fórmulas y planillas de candidaturas, según la elección de que se trate, que hubiesen obtenido mayoría de votos; y hará la declaración de validez y la asignación de diputaciones y regidurías según el Principio de Representación Proporcional de conformidad con lo previsto en esta Constitución y la propia ley. Las determinaciones sobre la declaración de validez, el otorgamiento de las constancias y las asignaciones respectivas podrán ser impugnadas ante el Pleno del Tribunal Electoral de Tabasco, en los términos que señale la ley;
+k) El Instituto Electoral y de Participación Ciudadana de Tabasco declarará la validez de las elecciones de gubernatura, diputaciones, presidencias municipales y regidurías de acuerdo con lo que disponga la ley; otorgará las constancias de mayoría respectivas a la persona candidata, o a las fórmulas y planillas de candidaturas, según la elección de que se trate, que hubiesen obtenido mayoría de votos; y hará la declaración de validez y la asignación de diputaciones y regidurías según el Principio de Representación Proporcional de conformidad con lo previsto en esta Constitución y la propia ley. Las determinaciones sobre la declaración de validez, el otorgamiento de las constancias y las asignaciones respectivas podrán ser impugnadas ante el Pleno del Tribunal Electoral de Tabasco, en los términos que señale la ley;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-El Consejo Estatal, a través de la persona que lo presida, deberá remitir al Ejecutivo Estatal el anteproyecto de egresos de cada año, para su inclusión en el proyecto del Presupuesto General de Egresos del Estado, mismo que será revisado y, en su caso, aprobado por el Congreso. En los años electorales se aumentará conforme a lo dispuesto por las leyes en la materia, tomando en cuenta las elecciones de que se trate;
+II. El Consejo Estatal, a través de la persona que lo presida, deberá remitir al Ejecutivo Estatal el anteproyecto de egresos de cada año, para su inclusión en el proyecto del Presupuesto General de Egresos del Estado, mismo que será revisado y, en su caso, aprobado por el Congreso. En los años electorales se aumentará conforme a lo dispuesto por las leyes en la materia, tomando en cuenta las elecciones de que se trate;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-La retribución económica que perciban quienes integren el Consejo Estatal, incluyendo a quien lo presida, no será superior, en ningún caso, a la que perciban las magistradas y los magistrados del Tribunal Superior de Justicia del Estado; y
+III. La retribución económica que perciban quienes integren el Consejo Estatal, incluyendo a quien lo presida, no será superior, en ningún caso, a la que perciban las magistradas y los magistrados del Tribunal Superior de Justicia del Estado; y
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-El Consejo Estatal, por conducto de la persona que lo presida deberá dar cumplimiento a lo establecido en el artículo 41 de esta Constitución, remitiendo al Congreso, a través del Órgano Superior de Fiscalización, su cuenta pública para su examen y fiscalización correspondiente.
+IV. El Consejo Estatal, por conducto de la persona que lo presida deberá dar cumplimiento a lo establecido en el artículo 41 de esta Constitución, remitiendo al Congreso, a través del Órgano Superior de Fiscalización, su cuenta pública para su examen y fiscalización correspondiente.
 
 APARTADO D.- Del Sistema de Medios de Impugnación.
 
 *REFORMADA, P.O. 30 DE NOVIEMBRE DE 2024*
 
-Para garantizar los principios de constitucionalidad y legalidad de los actos y resoluciones electorales, así como en los procesos de consulta popular y de revocación de mandato, se establecerá un sistema de medios de impugnación en los términos que señalen esta Constitución y la ley, mismo que incluirá las causales de nulidad para las elecciones locales por violaciones graves, dolosas y determinantes, previstas en el párrafo segundo, Base VI, del Artículo 41, de la Constitución General de la República. Dicho sistema dará definitividad a las distintas etapas de esos procesos y garantizará la protección de los derechos políticos de la ciudadanía de votar, ser votado y de asociación, en los términos del artículo 63 bis de esta Constitución y de las demás disposiciones jurídicas aplicables;
+I. Para garantizar los principios de constitucionalidad y legalidad de los actos y resoluciones electorales, así como en los procesos de consulta popular y de revocación de mandato, se establecerá un sistema de medios de impugnación en los términos que señalen esta Constitución y la ley, mismo que incluirá las causales de nulidad para las elecciones locales por violaciones graves, dolosas y determinantes, previstas en el párrafo segundo, Base VI, del Artículo 41, de la Constitución General de la República. Dicho sistema dará definitividad a las distintas etapas de esos procesos y garantizará la protección de los derechos políticos de la ciudadanía de votar, ser votado y de asociación, en los términos del artículo 63 bis de esta Constitución y de las demás disposiciones jurídicas aplicables;
 
-La ley establecerá los presupuestos, requisitos de procedencia y el trámite del sistema de impugnación;
+II. La ley establecerá los presupuestos, requisitos de procedencia y el trámite del sistema de impugnación;
 
-Los supuestos y las reglas para la realización de recuentos totales o parciales en los ámbitos administrativo y jurisdiccional de la votación, se establecerán en la ley;
+III. Los supuestos y las reglas para la realización de recuentos totales o parciales en los ámbitos administrativo y jurisdiccional de la votación, se establecerán en la ley;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-La ley fijará los procedimientos y plazos convenientes para el desahogo de todas las instancias impugnativas respecto a las causales de nulidad de las elecciones de la persona titular del poder ejecutivo, diputadas, diputados e integrantes de los Cabildos Municipales que se establezcan en la ley;
+IV. La ley fijará los procedimientos y plazos convenientes para el desahogo de todas las instancias impugnativas respecto a las causales de nulidad de las elecciones de la persona titular del poder ejecutivo, diputadas, diputados e integrantes de los Cabildos Municipales que se establezcan en la ley;
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2014*
 
-Los fallos del Pleno del Tribunal Electoral de Tabasco serán definitivos;
+V. Los fallos del Pleno del Tribunal Electoral de Tabasco serán definitivos;
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2024*
 
-En materia electoral la interposición de los medios de impugnación, constitucionales y legales, no producirá efectos suspensivos sobre la resolución o el acto impugnado;
+VI. En materia electoral la interposición de los medios de impugnación, constitucionales y legales, no producirá efectos suspensivos sobre la resolución o el acto impugnado;
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2024*
 
-Las impugnaciones en contra de los actos que, conforme a la base V del artículo 41 de la Constitución General de la República, realice el Instituto Nacional Electoral con motivo de los procesos electorales locales, serán resueltas por el Tribunal Electoral del Poder Judicial de la Federación, según lo determine la ley; y
+VII. Las impugnaciones en contra de los actos que, conforme a la base V del artículo 41 de la Constitución General de la República, realice el Instituto Nacional Electoral con motivo de los procesos electorales locales, serán resueltas por el Tribunal Electoral del Poder Judicial de la Federación, según lo determine la ley; y
 
 *ADICIONADA, P.O. 16 DE DICIEMBRE DE 2024*
 
-Las impugnaciones derivadas del proceso de elección de personas que ocupen las magistraturas, la de Juezas y Jueces del Tribunal Superior de Justicia y del Tribunal de Disciplina Judicial, se regirá por lo que establece la legislación secundaria en la materia.
+VIII. Las impugnaciones derivadas del proceso de elección de personas que ocupen las magistraturas, la de Juezas y Jueces del Tribunal Superior de Justicia y del Tribunal de Disciplina Judicial, se regirá por lo que establece la legislación secundaria en la materia.
 
 #### Capítulo II · FORMA DE GOBIERNO
 
@@ -883,31 +883,31 @@ La elección de las diputaciones se sujetará a las Bases Generales siguientes y
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Para obtener el registro de su lista de candidatos y candidatas, el Partido Político que lo solicite, deberá acreditar que participa con candidaturas a diputaciones por mayoría relativa en, por lo menos, las dos terceras partes de los Distritos Electorales Uninominales;
+I. Para obtener el registro de su lista de candidatos y candidatas, el Partido Político que lo solicite, deberá acreditar que participa con candidaturas a diputaciones por mayoría relativa en, por lo menos, las dos terceras partes de los Distritos Electorales Uninominales;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 4 DE NOVIEMBRE DE 2023*
 
-Todo partido político que alcance por lo menos el tres por ciento de la votación válida emitida para la lista de la circunscripción plurinominal, tendrá derecho a participar en la asignación de diputaciones según el principio de representación proporcional, mediante la aplicación de una fórmula de proporcionalidad pura, integrada por los siguientes elementos:
+II. Todo partido político que alcance por lo menos el tres por ciento de la votación válida emitida para la lista de la circunscripción plurinominal, tendrá derecho a participar en la asignación de diputaciones según el principio de representación proporcional, mediante la aplicación de una fórmula de proporcionalidad pura, integrada por los siguientes elementos:
 
-Cociente natural, y
+a) Cociente natural, y
 
-Resto mayor.
-
-*REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
-
-Al partido político que cumpla con las dos fracciones anteriores, independiente y adicionalmente a las constancias de mayoría relativa que hubiesen obtenido sus candidaturas, le serán asignados por el principio de representación proporcional, de acuerdo con su votación estatal emitida, el número de diputaciones de su lista. En la asignación se seguirá el orden que tuviesen las candidaturas en la lista correspondiente;
+b) Resto mayor.
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-En ningún caso, un partido político podrá contar con más de 21 diputaciones por ambos principios;
+III. Al partido político que cumpla con las dos fracciones anteriores, independiente y adicionalmente a las constancias de mayoría relativa que hubiesen obtenido sus candidaturas, le serán asignados por el principio de representación proporcional, de acuerdo con su votación estatal emitida, el número de diputaciones de su lista. En la asignación se seguirá el orden que tuviesen las candidaturas en la lista correspondiente;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Ningún partido político podrá contar con un número de diputaciones por ambos principios que representen un porcentaje del total de la Cámara que exceda en ocho puntos a su porcentaje de votación estatal emitida. Esta disposición no se aplicará al partido político que, por sus triunfos en distritos uninominales, obtenga un porcentaje de curules del total de la Cámara, superior a la suma del porcentaje de su votación estatal emitida más el ocho por ciento; asimismo, en la integración de la Legislatura, el porcentaje de representación de un partido Político no será menor al porcentaje de votación que hubiere recibido menos ocho puntos porcentuales; y
+IV. En ningún caso, un partido político podrá contar con más de 21 diputaciones por ambos principios;
+
+*REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
+
+V. Ningún partido político podrá contar con un número de diputaciones por ambos principios que representen un porcentaje del total de la Cámara que exceda en ocho puntos a su porcentaje de votación estatal emitida. Esta disposición no se aplicará al partido político que, por sus triunfos en distritos uninominales, obtenga un porcentaje de curules del total de la Cámara, superior a la suma del porcentaje de su votación estatal emitida más el ocho por ciento; asimismo, en la integración de la Legislatura, el porcentaje de representación de un partido Político no será menor al porcentaje de votación que hubiere recibido menos ocho puntos porcentuales; y
 
 *REFORMADA, P.O. 26 DE AGOSTO DE 2021*
 
-En los términos de lo establecido en las fracciones II, III, IV y V anteriores, las diputaciones de representación proporcional que resten después de asignar las que correspondan al partido político que se halle en los supuestos de las fracciones IV o V, se adjudicarán a los demás partidos políticos con derecho a ello, en proporción directa con la respectiva votación estatal emitida de estos últimos. La ley desarrollará las reglas y fórmulas para estos efectos.
+VI. En los términos de lo establecido en las fracciones II, III, IV y V anteriores, las diputaciones de representación proporcional que resten después de asignar las que correspondan al partido político que se halle en los supuestos de las fracciones IV o V, se adjudicarán a los demás partidos políticos con derecho a ello, en proporción directa con la respectiva votación estatal emitida de estos últimos. La ley desarrollará las reglas y fórmulas para estos efectos.
 
 #### Capítulo II · DE LA ELECCION
 
@@ -919,19 +919,19 @@ Para ser Diputada o Diputado se requiere:
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Ser ciudadana o ciudadano tabasqueño, en pleno ejercicio de sus derechos. En todo caso, se deberá contar con residencia efectiva en el Estado por un período no menor de dos años anteriores al día de la elección;
+I. Ser ciudadana o ciudadano tabasqueño, en pleno ejercicio de sus derechos. En todo caso, se deberá contar con residencia efectiva en el Estado por un período no menor de dos años anteriores al día de la elección;
 
 *REFORMADA, P.O. 19 DE ABRIL DE 2023*
 
-Tener dieciocho años cumplidos;
+II. Tener dieciocho años cumplidos;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-No estar en servicio activo en el Ejército ni tener mando de algún cuerpo policial en el distrito donde se haga la elección, cuando menos noventa días naturales antes de la fecha de la elección;
+III. No estar en servicio activo en el Ejército ni tener mando de algún cuerpo policial en el distrito donde se haga la elección, cuando menos noventa días naturales antes de la fecha de la elección;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 4 DE NOVIEMBRE DE 2023*
 
-No ser titular de alguna dependencia de la Administración Pública Estatal, ni Fiscal General del Estado de Tabasco; ni Magistrado o Magistrada del Tribunal Superior de Justicia, del Tribunal de Justicia Administrativa o del Tribunal de Conciliación y Arbitraje; ni ser titular de presidencia municipal, regiduría, secretaría de ayuntamiento, dirección en las administraciones municipales, integrante del concejo municipal; ni ser parte del servicio público federal con rango de titular de dirección general o superior, a menos que permanezca separado definitivamente de sus funciones desde noventa días naturales antes de la fecha de la elección;
+IV. No ser titular de alguna dependencia de la Administración Pública Estatal, ni Fiscal General del Estado de Tabasco; ni Magistrado o Magistrada del Tribunal Superior de Justicia, del Tribunal de Justicia Administrativa o del Tribunal de Conciliación y Arbitraje; ni ser titular de presidencia municipal, regiduría, secretaría de ayuntamiento, dirección en las administraciones municipales, integrante del concejo municipal; ni ser parte del servicio público federal con rango de titular de dirección general o superior, a menos que permanezca separado definitivamente de sus funciones desde noventa días naturales antes de la fecha de la elección;
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
@@ -947,11 +947,11 @@ No ser titular de una Magistratura o de la Secretaría del Tribunal Electoral, J
 
 *REFORMADA, P.O. 1 DE NOVIEMBRE DE 2023*
 
-No ser ministro o ministra de culto religioso alguno; y
+V. No ser ministro o ministra de culto religioso alguno; y
 
 *ADICIONADA, P.O. 1 DE NOVIEMBRE DE 2023*
 
-Estar en pleno ejercicio de sus derechos.
+VI. Estar en pleno ejercicio de sus derechos.
 
 *DEROGADO SEGUNDO PÁRRAFO, P.O. 26 DE AGOSTO DE 2021*
 
@@ -1105,27 +1105,27 @@ El derecho de iniciar las leyes o decretos corresponde:
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Al Gobernador o Gobernadora del Estado;
+I. Al Gobernador o Gobernadora del Estado;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-A los Diputados y Diputadas;
+II. A los Diputados y Diputadas;
 
 *REFORMADA, P.O. 3 DE OCTUBRE DE 2015*
 
-Al Poder Judicial, por conducto del Tribunal Superior de Justicia, en asuntos relativos a su organización y funcionamiento;
+III. Al Poder Judicial, por conducto del Tribunal Superior de Justicia, en asuntos relativos a su organización y funcionamiento;
 
 *REFORMADA, P.O. 3 DE OCTUBRE DE 2015*
 
-A los Ayuntamientos en asuntos de competencia municipal;
+IV. A los Ayuntamientos en asuntos de competencia municipal;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-A la ciudadanía en un número equivalente, por lo menos, al cero punto trece por ciento de la lista nominal de electores, en los términos que señalen las leyes; y
+V. A la ciudadanía en un número equivalente, por lo menos, al cero punto trece por ciento de la lista nominal de electores, en los términos que señalen las leyes; y
 
 *REFORMADA, P.O. 3 DE OCTUBRE DE 2015*
 
-A la Comisión Estatal de los Derechos Humanos, en la materia de su competencia.
+VI. A la Comisión Estatal de los Derechos Humanos, en la materia de su competencia.
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
@@ -1169,51 +1169,51 @@ Son facultades del Congreso:
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 1996*
 
-Expedir, reformar, adicionar, derogar y abrogar las Leyes y Decretos para la mejor Administración del Estado, planeando su desarrollo económico y social;
+I. Expedir, reformar, adicionar, derogar y abrogar las Leyes y Decretos para la mejor Administración del Estado, planeando su desarrollo económico y social;
 
 *REFORMADA, P.O. 3 DE OCTUBRE DE 2015*
 
-Determinar los fundos legales de las ciudades, villas, pueblos y rancherías;
+II. Determinar los fundos legales de las ciudades, villas, pueblos y rancherías;
 
 *REFORMADA, P.O. 3 DE OCTUBRE DE 2015*
 
-Crear nuevos poblados de cualquiera de las categorías establecidas por la Ley Orgánica de los Municipios del Estado de Tabasco;
+III. Crear nuevos poblados de cualquiera de las categorías establecidas por la Ley Orgánica de los Municipios del Estado de Tabasco;
 
-Legislar sobre expropiación por causa de utilidad pública;
+IV. Legislar sobre expropiación por causa de utilidad pública;
 
 *REFORMADO, P.O. 3 DE OCTUBRE DE 2015*
 
-Legislar en materia electoral, con base en el sufragio universal, libre, secreto, directo, personal e intransferible;
+V. Legislar en materia electoral, con base en el sufragio universal, libre, secreto, directo, personal e intransferible;
 
 *REFORMADA, P.O. 22 DE OCTUBRE DE 1977*
 
-Legislar en la forma que proceda sobre Educación, Instrucción y seguridad pública;
+VI. Legislar en la forma que proceda sobre Educación, Instrucción y seguridad pública;
 
 *REFORMADA, P.O. 3 DE OCTUBRE DE 2015*
 
-Imponer las contribuciones que deban corresponder al Estado y a los municipios, aprobando anualmente los ingresos que fueren necesarios para cubrir los presupuestos de Egresos de los poderes del Estado, órganos autónomos y los Ayuntamientos, en sus respectivos ámbitos.
+VII. Imponer las contribuciones que deban corresponder al Estado y a los municipios, aprobando anualmente los ingresos que fueren necesarios para cubrir los presupuestos de Egresos de los poderes del Estado, órganos autónomos y los Ayuntamientos, en sus respectivos ámbitos.
 
 Asimismo, podrá autorizar en el presupuesto de Egresos de los poderes del Estado y órganos autónomos las erogaciones plurianuales para los proyectos y contratos a los que se refiere la fracción XLIV de este mismo artículo; las erogaciones correspondientes deberán incluirse en los subsecuentes Presupuestos de Egresos;
 
 *REFORMADA, P.O. 3 DE OCTUBRE DE 2015*
 
-Expedir la ley reglamentaria de las fracciones I, II y IV, del Artículo 61 de esta Constitución;
+VIII. Expedir la ley reglamentaria de las fracciones I, II y IV, del Artículo 61 de esta Constitución;
 
 *REFORMADA, P.O. 3 DE OCTUBRE DE 2015*
 
-Legislar sobre Administración de Justicia, Salud Pública Estatal, Materia Indígena y vías de comunicaciones estatales y municipales; expedir leyes para la programación, promoción, concertación y ejecución de acciones de orden económico, especialmente en lo referente al abasto y otras que tengan como finalidad la producción suficiente y oportuna de bienes y servicios socialmente necesarios en la entidad.
+IX. Legislar sobre Administración de Justicia, Salud Pública Estatal, Materia Indígena y vías de comunicaciones estatales y municipales; expedir leyes para la programación, promoción, concertación y ejecución de acciones de orden económico, especialmente en lo referente al abasto y otras que tengan como finalidad la producción suficiente y oportuna de bienes y servicios socialmente necesarios en la entidad.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 17 DE DICIEMBRE DE 2008*
 
-Determinar, conforme a la Constitución Política de los Estados Unidos Mexicanos, esta Constitución, y demás disposiciones aplicables las participaciones que correspondan a los Municipios en los impuestos federales y estatales; y legislar sobre la integración del patrimonio del Estado y de los municipios;
+X. Determinar, conforme a la Constitución Política de los Estados Unidos Mexicanos, esta Constitución, y demás disposiciones aplicables las participaciones que correspondan a los Municipios en los impuestos federales y estatales; y legislar sobre la integración del patrimonio del Estado y de los municipios;
 
 *REFORMADA, P.O. 3 DE OCTUBRE DE 2015*
 
-Autorizar al Ejecutivo, cuando así lo dispongan las leyes respectivas, para que celebre los instrumentos jurídicos necesarios con la Federación, otros estados y los municipios de la entidad, sobre asuntos relacionados con la administración;
+XI. Autorizar al Ejecutivo, cuando así lo dispongan las leyes respectivas, para que celebre los instrumentos jurídicos necesarios con la Federación, otros estados y los municipios de la entidad, sobre asuntos relacionados con la administración;
 
 *REFORMADA, P.O. 12 DE DICIEMBRE DE 2016*
 
-Establecer en la ley las bases conforme a las cuales el Ejecutivo y los Ayuntamientos puedan contraer obligaciones o empréstitos a nombre del Estado y de los Municipios, inclusive los que contraigan organismos descentralizados, empresas públicas y fideicomisos, siempre y cuando se destinen a inversiones públicas productivas y a su refinanciamiento o reestructura, bajo las mejores condiciones del mercado. De igual modo se establecerán las bases para el otorgamiento de garantías que otorgue el Estado respecto del endeudamiento de los municipios. Los ejecutivos informarán de su ejercicio al rendir la cuenta pública. En ningún caso podrán destinar empréstitos para cubrir gasto corriente.
+XII. Establecer en la ley las bases conforme a las cuales el Ejecutivo y los Ayuntamientos puedan contraer obligaciones o empréstitos a nombre del Estado y de los Municipios, inclusive los que contraigan organismos descentralizados, empresas públicas y fideicomisos, siempre y cuando se destinen a inversiones públicas productivas y a su refinanciamiento o reestructura, bajo las mejores condiciones del mercado. De igual modo se establecerán las bases para el otorgamiento de garantías que otorgue el Estado respecto del endeudamiento de los municipios. Los ejecutivos informarán de su ejercicio al rendir la cuenta pública. En ningún caso podrán destinar empréstitos para cubrir gasto corriente.
 
 Las bases referidas en el párrafo anterior se fijarán conforme a lo establecido en el artículo 117, fracción VIII, de la Constitución Política de los Estados Unidos Mexicanos y en las leyes generales aplicables.
 
@@ -1223,123 +1223,123 @@ El Ejecutivo y los Municipios podrán contratar obligaciones a corto plazo, sin 
 
 *REFORMADA, P.O. 28 DE JUNIO DE 2017*
 
-Supervisar, coordinar y evaluar, sin perjuicio de su autonomía técnica y de gestión, al Órgano Superior de Fiscalización del Estado. Expedir la Ley que regule su organización y atribuciones, así como los ordenamientos que normen la gestión, control y evaluación de los Poderes del Estado, los municipios y demás entes públicos estatales y municipales;
+XIII. Supervisar, coordinar y evaluar, sin perjuicio de su autonomía técnica y de gestión, al Órgano Superior de Fiscalización del Estado. Expedir la Ley que regule su organización y atribuciones, así como los ordenamientos que normen la gestión, control y evaluación de los Poderes del Estado, los municipios y demás entes públicos estatales y municipales;
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2024*
 
-Reclamar ante la Suprema Corte de Justicia de la Nación, cuando así resulte procedente, en los supuestos y conforme a lo señalado en los artículos 105 de la Constitución General de la República y 61 de esta Constitución;
+XIV. Reclamar ante la Suprema Corte de Justicia de la Nación, cuando así resulte procedente, en los supuestos y conforme a lo señalado en los artículos 105 de la Constitución General de la República y 61 de esta Constitución;
 
 *REFORMADA, P.O. 22 DE OCTUBRE DE 1977*
 
-Decretar recompensas y honores a los que se distingan por servicios prestados a la Patria o a la Humanidad;
+XV. Decretar recompensas y honores a los que se distingan por servicios prestados a la Patria o a la Humanidad;
 
 *REFORMADA, P.O. 28 DE JUNIO DE 2017*
 
-Expedir la Ley que establezca el Sistema Estatal Anticorrupción, de conformidad con lo señalado en el artículo 113 de la Constitución Política de los Estados Unidos Mexicanos, y demás ordenamientos en la materia;
+XVI. Expedir la Ley que establezca el Sistema Estatal Anticorrupción, de conformidad con lo señalado en el artículo 113 de la Constitución Política de los Estados Unidos Mexicanos, y demás ordenamientos en la materia;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Aprobar el Plan Estatal de Desarrollo que proponga la persona titular del Poder Ejecutivo en el plazo que disponga la ley. En caso que la Cámara no se pronuncie en dicho plazo, el Plan se entenderá aprobado;
+XVII. Aprobar el Plan Estatal de Desarrollo que proponga la persona titular del Poder Ejecutivo en el plazo que disponga la ley. En caso que la Cámara no se pronuncie en dicho plazo, el Plan se entenderá aprobado;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 4 DE NOVIEMBRE DE 2023*
 
-Conceder a la persona titular del Poder Ejecutivo, por tiempo limitado y por el voto de las dos terceras partes de las y los diputados presentes, las facultades extraordinarias que se requieran para hacer frente a situaciones de sublevación o trastorno interior grave. De estar en periodo de receso, se convocará de inmediato al Congreso para que acuerde lo conducente.
+XVIII. Conceder a la persona titular del Poder Ejecutivo, por tiempo limitado y por el voto de las dos terceras partes de las y los diputados presentes, las facultades extraordinarias que se requieran para hacer frente a situaciones de sublevación o trastorno interior grave. De estar en periodo de receso, se convocará de inmediato al Congreso para que acuerde lo conducente.
 
 En caso de ser necesario y de encontrarse reunido el Congreso, se solicitará la intervención de los Poderes de la Unión, en términos del artículo 119 de la Constitución general;
 
 *REFORMADA, P.O. 19 DE MARZO DE 2025*
 
-Designar a la persona titular de la Fiscalía General del Estado y del Órgano Superior de Fiscalización del Estado y a la persona titular de la Contraloría General del Instituto Electoral y de Participación Ciudadana de Tabasco, y de los órganos de control interno de los órganos constitucionales autónomos. Ratificar, en su caso, la designación de magistradas y magistrados del Tribunal de Justicia Administrativa que haga el Gobernador o Gobernadora del Estado; y nombrar a la persona titular de la presidencia del Tribunal de Conciliación y Arbitraje, de una terna propuesta por la persona titular del Poder Ejecutivo. En cada caso, de conformidad con esta Constitución y las leyes aplicables, y debiendo observarse el principio de paridad de género;
+XIX. Designar a la persona titular de la Fiscalía General del Estado y del Órgano Superior de Fiscalización del Estado y a la persona titular de la Contraloría General del Instituto Electoral y de Participación Ciudadana de Tabasco, y de los órganos de control interno de los órganos constitucionales autónomos. Ratificar, en su caso, la designación de magistradas y magistrados del Tribunal de Justicia Administrativa que haga el Gobernador o Gobernadora del Estado; y nombrar a la persona titular de la presidencia del Tribunal de Conciliación y Arbitraje, de una terna propuesta por la persona titular del Poder Ejecutivo. En cada caso, de conformidad con esta Constitución y las leyes aplicables, y debiendo observarse el principio de paridad de género;
 
 *REFORMADA, P.O. 3 DE OCTUBRE DE 2015*
 
-Dirimir los conflictos políticos entre uno o más municipios con el Estado o de los municipios entre sí; o de límites territoriales, tratándose de estos últimos;
+XX. Dirimir los conflictos políticos entre uno o más municipios con el Estado o de los municipios entre sí; o de límites territoriales, tratándose de estos últimos;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 16 DE DICIEMBRE DE 2024*
 
-Resolver acerca de las renuncias y licencias del Gobernador o de la Gobernadora y de las diputaciones; así como dar trámite a las renuncias de las magistraturas del Tribunal Superior de Justicia y del Tribunal de Disciplina Judicial, y otorgarles licencia en los términos que esta Constitución y las leyes secundarias señalen.
+XXI. Resolver acerca de las renuncias y licencias del Gobernador o de la Gobernadora y de las diputaciones; así como dar trámite a las renuncias de las magistraturas del Tribunal Superior de Justicia y del Tribunal de Disciplina Judicial, y otorgarles licencia en los términos que esta Constitución y las leyes secundarias señalen.
 
 *DEROGADO SEGUNDO PÁRRAFO DE ESTA FRACCIÓN, P.O. 16 DE DICIEMBRE DE 2024*
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Convocar a elecciones extraordinarias para cubrir las vacantes definitivas de sus miembros por el período respectivo, electos por el principio de mayoría relativa, salvo que la vacante ocurra dentro del año final del ejercicio de la diputación correspondiente;
+XXII. Convocar a elecciones extraordinarias para cubrir las vacantes definitivas de sus miembros por el período respectivo, electos por el principio de mayoría relativa, salvo que la vacante ocurra dentro del año final del ejercicio de la diputación correspondiente;
 
 *REFORMADA, P.O. 3 DE OCTUBRE DE 2015*
 
-Convocar a elecciones Extraordinarias de Ayuntamientos, en los términos de la legislación aplicable.
+XXIII. Convocar a elecciones Extraordinarias de Ayuntamientos, en los términos de la legislación aplicable.
 
 *ADICIONADA, P.O. 12 DE DICIEMBRE DE 2016*
 
-Legislar, en el ámbito competencial del Estado, en materia de disciplina y responsabilidad hacendaria para el manejo sostenible de las finanzas públicas, de conformidad con la Constitución Política de los Estados Unidos Mexicanos, las leyes generales respectivas y esta Constitución;
+XXIV. Legislar, en el ámbito competencial del Estado, en materia de disciplina y responsabilidad hacendaria para el manejo sostenible de las finanzas públicas, de conformidad con la Constitución Política de los Estados Unidos Mexicanos, las leyes generales respectivas y esta Constitución;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Conocer de las imputaciones que se hagan a las personas dedicadas al servicio público a que se refiere el artículo 68 de esta Constitución y fungir como órgano de acusación en los Juicios Políticos que contra éstos se instauren.
+XXV. Conocer de las imputaciones que se hagan a las personas dedicadas al servicio público a que se refiere el artículo 68 de esta Constitución y fungir como órgano de acusación en los Juicios Políticos que contra éstos se instauren.
 
 *REFORMADA, P.O. 3 DE OCTUBRE DE 2015*
 
-Aprobar los convenios amistosos por los que se resuelvan conflictos de límites del Estado con otra entidad federativa y someterlos a la consideración de la Cámara de Senadores, en términos del artículo 46 de la Constitución federal;
+XXVI. Aprobar los convenios amistosos por los que se resuelvan conflictos de límites del Estado con otra entidad federativa y someterlos a la consideración de la Cámara de Senadores, en términos del artículo 46 de la Constitución federal;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Citar al Secretario o Secretaria del ramo que corresponda, para que informe cuando se discuta una Ley, o se estudie un negocio relativo a su Secretaría;
+XXVII. Citar al Secretario o Secretaria del ramo que corresponda, para que informe cuando se discuta una Ley, o se estudie un negocio relativo a su Secretaría;
 
 *REFORMADA, P.O. 25 DE JULIO DE 2001*
 
-Expedir la Ley Orgánica de los Municipios y demás leyes sobre la organización, administración y procedimientos municipales en términos del artículo 65, de ésta Constitución;
+XXVIII. Expedir la Ley Orgánica de los Municipios y demás leyes sobre la organización, administración y procedimientos municipales en términos del artículo 65, de ésta Constitución;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2008*
 
-Autorizar la enajenación o gravámen de bienes inmuebles del Estado;
+XXIX. Autorizar la enajenación o gravámen de bienes inmuebles del Estado;
 
 *REFORMADA, P.O. 19 DE MARZO DE 2025*
 
-Recibir la protesta constitucional a diputados y diputadas, al Gobernador o Gobernadora, a magistrados y magistradas del Tribunal Superior de Justicia, a magistrados y magistradas del Tribunal de Justicia Administrativa, a la magistrada o magistrado titular de la presidencia del Tribunal de Conciliación y Arbitraje; así como a las personas titulares de la Presidencia de la Comisión Estatal de los Derechos Humanos, de la Fiscalía General del Estado, del Órgano Superior de Fiscalización y de la Contraloría General del Instituto Electoral y de Participación Ciudadana de Tabasco;
+XXX. Recibir la protesta constitucional a diputados y diputadas, al Gobernador o Gobernadora, a magistrados y magistradas del Tribunal Superior de Justicia, a magistrados y magistradas del Tribunal de Justicia Administrativa, a la magistrada o magistrado titular de la presidencia del Tribunal de Conciliación y Arbitraje; así como a las personas titulares de la Presidencia de la Comisión Estatal de los Derechos Humanos, de la Fiscalía General del Estado, del Órgano Superior de Fiscalización y de la Contraloría General del Instituto Electoral y de Participación Ciudadana de Tabasco;
 
-Crear y suprimir empleos públicos del Estado según los requerimientos del servicio público y señalar, aumentar o disminuir las respectivas partidas presupuestarias atendiendo a las circunstancias del Erario;
+XXXI. Crear y suprimir empleos públicos del Estado según los requerimientos del servicio público y señalar, aumentar o disminuir las respectivas partidas presupuestarias atendiendo a las circunstancias del Erario;
 
 *REFORMADA, P.O. 3 DE OCTUBRE DE 2015*
 
-Suspender, por acuerdo de las dos terceras partes de sus integrantes, a los Ayuntamientos o declarar que éstos han desaparecido; asimismo, suspender o revocar el mandato a alguno o algunos de sus miembros por causas graves, siempre y cuando los afectados hayan tenido la oportunidad para rendir las pruebas y alegarlo (sic) que a su juicio convenga.
+XXXII. Suspender, por acuerdo de las dos terceras partes de sus integrantes, a los Ayuntamientos o declarar que éstos han desaparecido; asimismo, suspender o revocar el mandato a alguno o algunos de sus miembros por causas graves, siempre y cuando los afectados hayan tenido la oportunidad para rendir las pruebas y alegarlo (sic) que a su juicio convenga.
 
 Se consideran causas graves las previstas como tales en los artículos 66 y 67 de esta Constitución y en las leyes aplicables, según corresponda;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 4 DE NOVIEMBRE DE 2023*
 
-En caso de declarar desaparecido un Ayuntamiento por renuncia o por falta absoluta de sus miembros y conforme a la Ley no proceda que entren en funciones las y los suplentes o se declaren nulas las elecciones por la autoridad competente, nombrar un Concejo Municipal integrado, de manera paritaria, por tres personas, el cual se hará cargo de la administración municipal temporalmente hasta que conforme a la ley de la materia se realicen nuevas elecciones y tomen posesión quienes resulten electos.
+XXXIII. En caso de declarar desaparecido un Ayuntamiento por renuncia o por falta absoluta de sus miembros y conforme a la Ley no proceda que entren en funciones las y los suplentes o se declaren nulas las elecciones por la autoridad competente, nombrar un Concejo Municipal integrado, de manera paritaria, por tres personas, el cual se hará cargo de la administración municipal temporalmente hasta que conforme a la ley de la materia se realicen nuevas elecciones y tomen posesión quienes resulten electos.
 
 Cuando la declaratoria de desaparición de un ayuntamiento se produzca en su tercer año de ejercicio, el Concejo que se designe concluirá el período constitucional respectivo.
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 1996*
 
-Expedir y modificar la Ley Orgánica del Poder Legislativo y el Reglamento Interior del H. Congreso del Estado;
+XXXIV. Expedir y modificar la Ley Orgánica del Poder Legislativo y el Reglamento Interior del H. Congreso del Estado;
 
-Cambiar provisional o definitivamente la residencia de los Poderes del Estado por el voto de las dos terceras partes de los miembros de la Legislatura;
+XXXV. Cambiar provisional o definitivamente la residencia de los Poderes del Estado por el voto de las dos terceras partes de los miembros de la Legislatura;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Conceder licencia a los Diputados y Diputadas para separarse del cargo, en los términos establecidos en esta Constitución y en la Ley Orgánica del Congreso;
+XXXVI. Conceder licencia a los Diputados y Diputadas para separarse del cargo, en los términos establecidos en esta Constitución y en la Ley Orgánica del Congreso;
 
 *REFORMADA, P.O. 3 DE OCTUBRE DE 2015*
 
-Crear nuevos Municipios y modificar o suprimir algunos de los existentes;
+XXXVII. Crear nuevos Municipios y modificar o suprimir algunos de los existentes;
 
 *REFORMADA, P.O. 3 DE OCTUBRE DE 2015*
 
-Designar, previo a la clausura de los períodos de sesiones ordinarias del Congreso, la Comisión Permanente que ha de funcionar en sus recesos;
+XXXVIII. Designar, previo a la clausura de los períodos de sesiones ordinarias del Congreso, la Comisión Permanente que ha de funcionar en sus recesos;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 31 DE MARZO DE 2010*
 
-Legislar sobre la forma en que los poderes del Estado, órganos autónomos y los Ayuntamientos deberán establecer los tabuladores desglosados de las remuneraciones que habrán de percibir sus servidores públicos;
+XXXIX. Legislar sobre la forma en que los poderes del Estado, órganos autónomos y los Ayuntamientos deberán establecer los tabuladores desglosados de las remuneraciones que habrán de percibir sus servidores públicos;
 
 *REFORMADA, P.O. 28 DE JUNIO DE 2017*
 
-Expedir la Ley que instituya al Tribunal de Justicia Administrativa, le dote de plena autonomía y establezca su organización, funcionamiento, procedimientos y, en su caso, los recursos contra sus resoluciones, de conformidad con lo señalado en el artículo 116 de la Constitución General de la República y en esta Constitución;
+XL. Expedir la Ley que instituya al Tribunal de Justicia Administrativa, le dote de plena autonomía y establezca su organización, funcionamiento, procedimientos y, en su caso, los recursos contra sus resoluciones, de conformidad con lo señalado en el artículo 116 de la Constitución General de la República y en esta Constitución;
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 3 DE OCTUBRE DE 2015*
 
-Revisar, fiscalizar y calificar las cuentas públicas de los tres Poderes del Estado, de los Municipios y de los demás entes fiscalizables, por períodos anuales, sin perjuicio de las evaluaciones trimestrales, a más tardar en el período de sesiones ordinario siguiente al de la entrega del informe de resultados, con base en los reportes técnicos, financieros y los demás soportes documentales suficientes, que en términos de Ley presente el Órgano Superior de Fiscalización del Estado.
+XLI. Revisar, fiscalizar y calificar las cuentas públicas de los tres Poderes del Estado, de los Municipios y de los demás entes fiscalizables, por períodos anuales, sin perjuicio de las evaluaciones trimestrales, a más tardar en el período de sesiones ordinario siguiente al de la entrega del informe de resultados, con base en los reportes técnicos, financieros y los demás soportes documentales suficientes, que en términos de Ley presente el Órgano Superior de Fiscalización del Estado.
 
 *REFORMADO, P.O. 28 DE JUNIO DE 2017*
 
@@ -1355,33 +1355,33 @@ En la evaluación del desempeño del Órgano Superior de Fiscalización que real
 
 *REFORMADA, P.O. 30 DE NOVIEMBRE DE 2024*
 
-Legislar en materia de participación ciudadana, estableciendo las normas para la presentación de las iniciativas ciudadanas: así como la procedencia, aplicación y ejecución de las consultas populares y de revocación de mandato;
+XLII. Legislar en materia de participación ciudadana, estableciendo las normas para la presentación de las iniciativas ciudadanas: así como la procedencia, aplicación y ejecución de las consultas populares y de revocación de mandato;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Aprobar, en su caso, los acuerdos parlamentarios o acuerdos económicos que propongan a la Legislatura la Junta de Coordinación Política, la Mesa Directiva, las fracciones parlamentarias o los Diputados y Diputadas en lo individual, para gestionar ante las instancias competentes, apoyo a la población o que busquen el beneficio de la ciudadanía tabasqueña; o para el mejor ejercicio de las atribuciones del propio Congreso;
+XLIII. Aprobar, en su caso, los acuerdos parlamentarios o acuerdos económicos que propongan a la Legislatura la Junta de Coordinación Política, la Mesa Directiva, las fracciones parlamentarias o los Diputados y Diputadas en lo individual, para gestionar ante las instancias competentes, apoyo a la población o que busquen el beneficio de la ciudadanía tabasqueña; o para el mejor ejercicio de las atribuciones del propio Congreso;
 
 *REFORMADA, P.O. 3 DE OCTUBRE DE 2015*
 
-Legislar en materia de proyectos y contratos relativos a la asociación o colaboración entre las personas físicas o jurídicas colectivas y las entidades de la administración pública estatal, así como lo referido a obra pública, adquisiciones y arrendamiento contraídos por el Estado y en su caso, por los municipios, cuyas obligaciones tienen una vigencia plurianual.
+XLIV. Legislar en materia de proyectos y contratos relativos a la asociación o colaboración entre las personas físicas o jurídicas colectivas y las entidades de la administración pública estatal, así como lo referido a obra pública, adquisiciones y arrendamiento contraídos por el Estado y en su caso, por los municipios, cuyas obligaciones tienen una vigencia plurianual.
 
 Los contratos plurianuales deben ser autorizados por el Congreso del Estado;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Legislar en materia de derechos humanos, y elegir, bajo el principio de paridad de género, al titular de la presidencia de la Comisión Estatal de los Derechos Humanos, y a los integrantes del Consejo Consultivo, mediante un procedimiento de consulta pública, que deberá ser transparente, en los términos y condiciones que mediante convocatoria se emita conforme las disposiciones previstas en la ley de la materia;
+XLV. Legislar en materia de derechos humanos, y elegir, bajo el principio de paridad de género, al titular de la presidencia de la Comisión Estatal de los Derechos Humanos, y a los integrantes del Consejo Consultivo, mediante un procedimiento de consulta pública, que deberá ser transparente, en los términos y condiciones que mediante convocatoria se emita conforme las disposiciones previstas en la ley de la materia;
 
 *REFORMADA, P.O. 24 DE ENERO DE 2026*
 
-Solicitar a la Comisión Nacional de los Derechos Humanos, que investigue hechos que constituyan violaciones graves de derechos humanos;
+XLVI. Solicitar a la Comisión Nacional de los Derechos Humanos, que investigue hechos que constituyan violaciones graves de derechos humanos;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE ENERO DE 2026*
 
-Legislar en la forma que proceda, para Prevenir, Investigar y Sancionar los delitos en general; y
+XLVII. Legislar en la forma que proceda, para Prevenir, Investigar y Sancionar los delitos en general; y
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 24 DE ENERO DE 2026*
 
-Expedir las leyes necesarias para hacer efectivas todas las anteriores facultades y las demás conferidas por la Constitución Política de los Estados Unidos Mexicanos, las leyes generales y por esta Constitución.
+XLVIII. Expedir las leyes necesarias para hacer efectivas todas las anteriores facultades y las demás conferidas por la Constitución Política de los Estados Unidos Mexicanos, las leyes generales y por esta Constitución.
 
 ###### Artículo 37.
 
@@ -1407,35 +1407,35 @@ Son obligaciones de la Comisión Permanente:
 
 *REFORMADA, P.O. 3 DE OCTUBRE DE 2015*
 
-Acordar, cuando a su juicio lo exija el bien o la seguridad del Estado, o a solicitud del Poder Ejecutivo, la convocatoria a la Legislatura para periodos o sesiones extraordinarias, señalando los asuntos a tratarse en los mismos, sin que se puedan atender otros diversos a aquellos para los que fuese convocada;
+I. Acordar, cuando a su juicio lo exija el bien o la seguridad del Estado, o a solicitud del Poder Ejecutivo, la convocatoria a la Legislatura para periodos o sesiones extraordinarias, señalando los asuntos a tratarse en los mismos, sin que se puedan atender otros diversos a aquellos para los que fuese convocada;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Recibir la protesta de ley a las personas dedicadas al servicio público que deban rendirla ante el Congreso;
+II. Recibir la protesta de ley a las personas dedicadas al servicio público que deban rendirla ante el Congreso;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Conceder las licencias que sean competencia del Congreso a las personas dedicadas al servicio público que la soliciten en los términos establecidos por las leyes aplicables;
+III. Conceder las licencias que sean competencia del Congreso a las personas dedicadas al servicio público que la soliciten en los términos establecidos por las leyes aplicables;
 
-(DEROGADA, P.O. 16 DE DICIEMBRE DE 2024)
-
-*REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
-
-Nombrar con carácter provisional a todas las personas dedicadas al servicio público cuya designación compete al Congreso del Estado;
+IV. (DEROGADA, P.O. 16 DE DICIEMBRE DE 2024)
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Recibir durante los recesos del Congreso las iniciativas de ley y las proposiciones de acuerdo; así como las observaciones a los proyectos de ley o decreto que envíe la persona Titular del Poder Ejecutivo, turnándolas a las comisiones respectivas, para los efectos correspondientes;
+V. Nombrar con carácter provisional a todas las personas dedicadas al servicio público cuya designación compete al Congreso del Estado;
+
+*REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
+
+VI. Recibir durante los recesos del Congreso las iniciativas de ley y las proposiciones de acuerdo; así como las observaciones a los proyectos de ley o decreto que envíe la persona Titular del Poder Ejecutivo, turnándolas a las comisiones respectivas, para los efectos correspondientes;
 
 *REFORMADO, P.O. 3 DE OCTUBRE DE 2015*
 
-Convocar a elecciones extraordinarias de Ayuntamientos, conforme a la ley respectiva;
+VII. Convocar a elecciones extraordinarias de Ayuntamientos, conforme a la ley respectiva;
 
 *ADICIONADA, P.O. 3 DE OCTUBRE DE 2015*
 
-Resolver los asuntos de mero trámite parlamentario o de gestoría, que no impliquen reforma, adición, derogación o abrogación de leyes o decretos; y
+VIII. Resolver los asuntos de mero trámite parlamentario o de gestoría, que no impliquen reforma, adición, derogación o abrogación de leyes o decretos; y
 
-Las demás que le otorguen esta Constitución y otras disposiciones legales.
+IX. Las demás que le otorguen esta Constitución y otras disposiciones legales.
 
 #### Capítulo VII · DE LA FISCALIZACION SUPERIOR DEL ESTADO
 
@@ -1459,23 +1459,23 @@ El Órgano Superior de Fiscalización del Estado, tendrá las siguientes faculta
 
 *REFORMADA, P.O. 12 DE DICIEMBRE DE 2016*
 
-Revisar y fiscalizar las acciones de los Poderes del Estado, los Municipios y demás entes públicos locales, en materia de fondos, recursos locales y deuda pública. Los informes de auditoría de la entidad estatal de fiscalización tendrán carácter público;
+I. Revisar y fiscalizar las acciones de los Poderes del Estado, los Municipios y demás entes públicos locales, en materia de fondos, recursos locales y deuda pública. Los informes de auditoría de la entidad estatal de fiscalización tendrán carácter público;
 
 *REFORMADA, P.O. 28 DE JUNIO DE 2017*
 
-Fiscalizar, los recursos que como aportaciones participaciones, convenios, transferencias, asignaciones, subsidios y otras ayudas del erario federal a la Hacienda estatal o municipal, reciban, administren y ejerzan los entes públicos del Estado y los municipios, incluidos los recursos que se obtengan en contraprestación a los servicios que brinden o bienes que comercialicen y demás ingresos propios; y, en su caso, los particulares, en los términos de la Constitución Política de los Estados Unidos Mexicanos, la particular del Estado y las leyes que de ellas emanen;
+II. Fiscalizar, los recursos que como aportaciones participaciones, convenios, transferencias, asignaciones, subsidios y otras ayudas del erario federal a la Hacienda estatal o municipal, reciban, administren y ejerzan los entes públicos del Estado y los municipios, incluidos los recursos que se obtengan en contraprestación a los servicios que brinden o bienes que comercialicen y demás ingresos propios; y, en su caso, los particulares, en los términos de la Constitución Política de los Estados Unidos Mexicanos, la particular del Estado y las leyes que de ellas emanen;
 
 *REFORMADA, P.O. 28 DE JUNIO DE 2017*
 
-Investigar los actos u omisiones que impliquen alguna irregularidad o conducta ilícita en el ingreso, egreso, manejo, custodia y aplicación de fondos y recursos públicos; y efectuar visitas domiciliarias, únicamente para exigir la exhibición de libros, documentos o archivos indispensables para la realización de sus investigaciones, sujetándose a las leyes y a las formalidades establecidas para los cateos;
+III. Investigar los actos u omisiones que impliquen alguna irregularidad o conducta ilícita en el ingreso, egreso, manejo, custodia y aplicación de fondos y recursos públicos; y efectuar visitas domiciliarias, únicamente para exigir la exhibición de libros, documentos o archivos indispensables para la realización de sus investigaciones, sujetándose a las leyes y a las formalidades establecidas para los cateos;
 
 *REFORMADA, P.O. 28 DE JUNIO DE 2017*
 
-Entregar a la Cámara de Diputados, sin perjuicio de las evaluaciones que por períodos trimestrales establece esta Constitución respecto al gasto público ejercido, a más tardar el 31 de agosto del año de la presentación de la Cuenta Pública, el informe final técnico y financiero de la revisión correspondiente. Dentro de dicho informe se incluirán los dictámenes de su revisión y el apartado correspondiente a la fiscalización y verificación del cumplimiento de los programas, que comprenderá los comentarios y observaciones de los auditados, mismo que tendrá carácter público;
+IV. Entregar a la Cámara de Diputados, sin perjuicio de las evaluaciones que por períodos trimestrales establece esta Constitución respecto al gasto público ejercido, a más tardar el 31 de agosto del año de la presentación de la Cuenta Pública, el informe final técnico y financiero de la revisión correspondiente. Dentro de dicho informe se incluirán los dictámenes de su revisión y el apartado correspondiente a la fiscalización y verificación del cumplimiento de los programas, que comprenderá los comentarios y observaciones de los auditados, mismo que tendrá carácter público;
 
 *REFORMADA, P.O. 28 DE JUNIO DE 2017*
 
-Determinar la existencia o inexistencia de actos u omisiones que la ley señale como faltas administrativas y, en su caso, calificarlas como graves o no graves; así como precisar los daños o perjuicios que afecten la Hacienda Pública del Estado, de los Municipios o el patrimonio de los entes públicos locales, derivados de la fiscalización realizada.
+V. Determinar la existencia o inexistencia de actos u omisiones que la ley señale como faltas administrativas y, en su caso, calificarlas como graves o no graves; así como precisar los daños o perjuicios que afecten la Hacienda Pública del Estado, de los Municipios o el patrimonio de los entes públicos locales, derivados de la fiscalización realizada.
 
 Derivado de lo anterior, substanciará el procedimiento por las faltas administrativas graves; y dará cuenta a los órganos internos de control, según corresponda, cuando en el desarrollo de sus funciones detecte posibles faltas administrativas no graves, para que continúen la investigación respectiva y promuevan las acciones que procedan. En los casos en que, derivado de sus investigaciones, se presuma la comisión de delitos o faltas graves, presentará las denuncias correspondientes ante el fiscal del ministerio público competente o el Tribunal de Justicia Administrativa.
 
@@ -1483,13 +1483,13 @@ Las sanciones económicas impuestas por el Tribunal de Justicia Administrativa c
 
 *REFORMADA, P.O. 28 DE JUNIO DE 2017*
 
-Sin perjuicio de lo previsto en las fracciones anteriores, en las situaciones que determine la Ley, derivado de denuncias, el Órgano Superior de Fiscalización, previa autorización de su Titular, podrá revisar durante el ejercicio fiscal en curso a los entes fiscalizados, así como respecto de ejercicios anteriores. Los entes fiscalizados proporcionarán la información que se solicite para la revisión, en los plazos y términos señalados por la Ley y, en caso de incumplimiento, serán aplicables las sanciones previstas en la misma. El Órgano Superior de Fiscalización rendirá un informe específico a la Cámara de Diputados y, en su caso, promoverá las acciones que correspondan ante el Tribunal de Justicia Administrativa, la Fiscalía Especializada en Combate a la Corrupción o las autoridades competentes;
+VI. Sin perjuicio de lo previsto en las fracciones anteriores, en las situaciones que determine la Ley, derivado de denuncias, el Órgano Superior de Fiscalización, previa autorización de su Titular, podrá revisar durante el ejercicio fiscal en curso a los entes fiscalizados, así como respecto de ejercicios anteriores. Los entes fiscalizados proporcionarán la información que se solicite para la revisión, en los plazos y términos señalados por la Ley y, en caso de incumplimiento, serán aplicables las sanciones previstas en la misma. El Órgano Superior de Fiscalización rendirá un informe específico a la Cámara de Diputados y, en su caso, promoverá las acciones que correspondan ante el Tribunal de Justicia Administrativa, la Fiscalía Especializada en Combate a la Corrupción o las autoridades competentes;
 
 *REFORMADA, P.O. 28 DE JUNIO DE 2017*
 
-Promover ante las autoridades competentes las denuncias y querellas penales, en los asuntos derivados de la fiscalización de las cuentas públicas; en cuyos procedimientos tendrá la intervención que señale la ley; y
+VII. Promover ante las autoridades competentes las denuncias y querellas penales, en los asuntos derivados de la fiscalización de las cuentas públicas; en cuyos procedimientos tendrá la intervención que señale la ley; y
 
-Suscribir sin detrimento de sus atribuciones, y para el mejor cumplimiento de sus deberes, convenios de colaboración con el ente público similar de la federación, para los fines de la fiscalización de los recursos que con respecto al Estado o municipios, sean convenidos, transferidos o reasignados por las entidades fiscalizadas del ámbito federal; así como con los órganos de control preventivo de los entes estatales y municipales, obligados a rendir cuenta pública.
+VIII. Suscribir sin detrimento de sus atribuciones, y para el mejor cumplimiento de sus deberes, convenios de colaboración con el ente público similar de la federación, para los fines de la fiscalización de los recursos que con respecto al Estado o municipios, sean convenidos, transferidos o reasignados por las entidades fiscalizadas del ámbito federal; así como con los órganos de control preventivo de los entes estatales y municipales, obligados a rendir cuenta pública.
 
 *REFORMADO, P.O. 9 DE OCTUBRE DE 2002*
 
@@ -1521,23 +1521,23 @@ Para ser titular del Órgano Superior de Fiscalización del Estado, se requiere:
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Tener la ciudadanía mexicana por nacimiento, en pleno goce de sus derechos políticos y civiles;
+a). Tener la ciudadanía mexicana por nacimiento, en pleno goce de sus derechos políticos y civiles;
 
-Tener cuando menos treinta años de edad cumplidos, el día de la designación;
+b). Tener cuando menos treinta años de edad cumplidos, el día de la designación;
 
-Gozar de buena reputación y no haber sido condenado por delito doloso que amerite pena corporal de más de un año de prisión; pero si se tratare de robo, fraude, falsificación, abuso de confianza u otro que lastime seriamente la buena fama en el concepto público, inhabilitará para el cargo, cualquiera que haya sido la pena;
-
-*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
-
-Poseer el día de la designación, cédula profesional, indistintamente, de Licenciatura en Contaduría Pública, Derecho, Economía, Administración o de cualquier otra profesión relacionada con las actividades de fiscalización, expedida por autoridad o institución legalmente facultada para ello con antigüedad mínima de diez años;
-
-Haber residido en el país durante los dos años anteriores al día de la designación;
+c). Gozar de buena reputación y no haber sido condenado por delito doloso que amerite pena corporal de más de un año de prisión; pero si se tratare de robo, fraude, falsificación, abuso de confianza u otro que lastime seriamente la buena fama en el concepto público, inhabilitará para el cargo, cualquiera que haya sido la pena;
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
-No haber tenido en la entidad el cargo de titular de alguna Secretaría o equivalente de la administración pública, de la Fiscalía General del Estado de Tabasco, o magistrada o magistrado del Tribunal de Conciliación y Arbitraje; no haber desempeñado el cargo de senadora, senador, diputada o diputado federal o local, presidenta o presidente municipal, regidora, regidor, titular, comisionada, comisionado, consejera ni consejero de algún órgano constitucional autónomo; así como titular de dirigencia, tesorería o de las finanzas o de la administración de algún partido político; ni haber sido postulado para cargo de elección popular alguno, durante los dos años previos al día de su elección; y
+d). Poseer el día de la designación, cédula profesional, indistintamente, de Licenciatura en Contaduría Pública, Derecho, Economía, Administración o de cualquier otra profesión relacionada con las actividades de fiscalización, expedida por autoridad o institución legalmente facultada para ello con antigüedad mínima de diez años;
 
-Las demás que se señalen en la Ley de Fiscalización Superior del Estado.
+e). Haber residido en el país durante los dos años anteriores al día de la designación;
+
+*REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
+
+f). No haber tenido en la entidad el cargo de titular de alguna Secretaría o equivalente de la administración pública, de la Fiscalía General del Estado de Tabasco, o magistrada o magistrado del Tribunal de Conciliación y Arbitraje; no haber desempeñado el cargo de senadora, senador, diputada o diputado federal o local, presidenta o presidente municipal, regidora, regidor, titular, comisionada, comisionado, consejera ni consejero de algún órgano constitucional autónomo; así como titular de dirigencia, tesorería o de las finanzas o de la administración de algún partido político; ni haber sido postulado para cargo de elección popular alguno, durante los dos años previos al día de su elección; y
+
+g). Las demás que se señalen en la Ley de Fiscalización Superior del Estado.
 
 *REFORMADO, P.O. 9 DE OCTUBRE DE 2002*
 
@@ -1597,7 +1597,7 @@ La elección de la persona titular del Poder Ejecutivo será popular y directa, 
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Tener la ciudadanía mexicana por nacimiento y ser nativo del Estado, o con residencia en él no menor de cinco años inmediatamente anteriores al día de la elección;
+I. Tener la ciudadanía mexicana por nacimiento y ser nativo del Estado, o con residencia en él no menor de cinco años inmediatamente anteriores al día de la elección;
 
 *ADICIONADO, P.O. 27 DE NOVIEMBRE DE 2002*
 
@@ -1605,15 +1605,15 @@ La residencia no se pierde por ausencia en el desempeño de cargos públicos de 
 
 *REFORMADA, P.O. 8 DE NOVIEMBRE DE 2008*
 
-Tener treinta años o más al día de la elección;
+II. Tener treinta años o más al día de la elección;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-No ser ministro o ministra de culto religioso alguno;
+III. No ser ministro o ministra de culto religioso alguno;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 4 DE NOVIEMBRE DE 2023*
 
-No ser titular de alguna dependencia de la Administración Pública del Estado, de la Fiscalía General del Estado de Tabasco, de Organismos Autónomos, ni presidenta o presidente municipal, regidor, regidora, ni titular de la secretaría del ayuntamiento o de alguna dirección en las administraciones municipales; ni magistrado o magistrada del Tribunal Superior de Justicia, del Tribunal de Justicia Administrativa o del Tribunal de Conciliación y Arbitraje; ni diputado o diputada al Congreso del Estado; ni ser miembro de las fuerzas armadas, ni haber tenido mando de fuerza pública o policial alguna, ni legislador, legisladora o persona dedicada al servicio público federal con rango de Dirección General o superior, a menos que permanezca separada definitivamente de sus funciones, por lo menos, ciento veinte días naturales antes de la fecha de la elección;
+IV. No ser titular de alguna dependencia de la Administración Pública del Estado, de la Fiscalía General del Estado de Tabasco, de Organismos Autónomos, ni presidenta o presidente municipal, regidor, regidora, ni titular de la secretaría del ayuntamiento o de alguna dirección en las administraciones municipales; ni magistrado o magistrada del Tribunal Superior de Justicia, del Tribunal de Justicia Administrativa o del Tribunal de Conciliación y Arbitraje; ni diputado o diputada al Congreso del Estado; ni ser miembro de las fuerzas armadas, ni haber tenido mando de fuerza pública o policial alguna, ni legislador, legisladora o persona dedicada al servicio público federal con rango de Dirección General o superior, a menos que permanezca separada definitivamente de sus funciones, por lo menos, ciento veinte días naturales antes de la fecha de la elección;
 
 *REFORMADO, P.O. 2 DE ABRIL DE 1975*
 
@@ -1625,11 +1625,11 @@ No ser titular de una magistratura o de la Secretaría del Tribunal Electoral, j
 
 *REFORMADA, P.O. 1 DE NOVIEMBRE DE 2023*
 
-No estar comprendido dentro de alguna de las incapacidades del artículo 116 de la Constitución Política de los Estados Unidos Mexicanos; y
+V. No estar comprendido dentro de alguna de las incapacidades del artículo 116 de la Constitución Política de los Estados Unidos Mexicanos; y
 
 *ADICIONADA, P.O. 1 DE NOVIEMBRE DE 2023*
 
-Estar en pleno ejercicio de sus derechos.
+VI. Estar en pleno ejercicio de sus derechos.
 
 ###### Artículo 45.
 
@@ -1641,9 +1641,9 @@ La persona titular del Poder Ejecutivo del Estado, cuyo origen sea la elección 
 
 Nunca podrá ser electa para el período inmediato:
 
-\- La persona que haya sido designada para sustituir y concluir el período en el caso de falta absoluta del Gobernador o Gobernadora, aun cuando tenga distintas denominaciones.
+a). - La persona que haya sido designada para sustituir y concluir el período en el caso de falta absoluta del Gobernador o Gobernadora, aun cuando tenga distintas denominaciones.
 
-\- La persona que de manera interina, provisional o que bajo cualquier denominación, supla las faltas temporales del Gobernador o Gobernadora, siempre que desempeñe el cargo en los dos últimos años del período.
+b). - La persona que de manera interina, provisional o que bajo cualquier denominación, supla las faltas temporales del Gobernador o Gobernadora, siempre que desempeñe el cargo en los dos últimos años del período.
 
 ###### Artículo 46.
 
@@ -1715,15 +1715,15 @@ Son facultades y obligaciones del Gobernador o Gobernadora:
 
 *REFORMADA, P.O. 14 DE MAYO DE 2014*
 
-Promulgar y ejecutar las leyes y decretos que expida el Congreso del Estado, proveyendo en la esfera administrativa a su exacta observancia;
+I. Promulgar y ejecutar las leyes y decretos que expida el Congreso del Estado, proveyendo en la esfera administrativa a su exacta observancia;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Nombrar y remover libremente a las personas dedicadas al servicio público de la administración pública del Estado, observando en todo momento el principio de paridad de género, cuyo nombramiento o remoción no estén determinados en otra forma por esta Constitución y por las leyes;
+II. Nombrar y remover libremente a las personas dedicadas al servicio público de la administración pública del Estado, observando en todo momento el principio de paridad de género, cuyo nombramiento o remoción no estén determinados en otra forma por esta Constitución y por las leyes;
 
 *REFORMADA, P.O. 25 DE JULIO DE 2001*
 
-Tener bajo su mando la corporación de seguridad pública estatal, de acuerdo a su competencia, las leyes y convenios respectivos, así como, disponer de la policía preventiva municipal en los términos del artículo 65 de esta propia Constitución;
+III. Tener bajo su mando la corporación de seguridad pública estatal, de acuerdo a su competencia, las leyes y convenios respectivos, así como, disponer de la policía preventiva municipal en los términos del artículo 65 de esta propia Constitución;
 
 *ADICIONADO, P.O. 7 DE JULIO DE 2012*
 
@@ -1735,45 +1735,45 @@ La actuación de las instituciones de seguridad pública se regirá por los prin
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Nombrar apoderado o apoderada para toda clase de asuntos dentro o fuera del Estado;
+IV. Nombrar apoderado o apoderada para toda clase de asuntos dentro o fuera del Estado;
 
 *REFORMADA, P.O. 2 DE ABRIL DE 1975*
 
-Solicitar a la Comisión Permanente que convoque a sesiones extraordinarias;
+V. Solicitar a la Comisión Permanente que convoque a sesiones extraordinarias;
 
 *REFORMADA, P.O. 2 DE ABRIL DE 1975*
 
-Facilitar al Poder Judicial los auxilios que necesite, para hacer expedito el ejercicio de sus funciones;
+VI. Facilitar al Poder Judicial los auxilios que necesite, para hacer expedito el ejercicio de sus funciones;
 
 *REFORMADA, P.O. 12 DE DICIEMBRE DE 2016*
 
-Remitir al H. Congreso del Estado, a través del Órgano Superior de Fiscalización, dentro del mes siguiente respectivo, los informes que contengan el avance financiero y presupuestal; así como entregar a dicho órgano, a más tardar el 30 de abril del ejercicio fiscal siguiente, la cuenta pública, en los términos del artículo 41 de esta Constitución. La cuenta pública deberá contener de manera homogénea, la información financiera, de ingresos y egresos, así como patrimonial, debidamente registrada conforme al sistema de contabilidad gubernamental y las disposiciones que emita el Consejo Nacional de Armonización Contable, a fin de garantizar su armonización a nivel nacional.
+VII. Remitir al H. Congreso del Estado, a través del Órgano Superior de Fiscalización, dentro del mes siguiente respectivo, los informes que contengan el avance financiero y presupuestal; así como entregar a dicho órgano, a más tardar el 30 de abril del ejercicio fiscal siguiente, la cuenta pública, en los términos del artículo 41 de esta Constitución. La cuenta pública deberá contener de manera homogénea, la información financiera, de ingresos y egresos, así como patrimonial, debidamente registrada conforme al sistema de contabilidad gubernamental y las disposiciones que emita el Consejo Nacional de Armonización Contable, a fin de garantizar su armonización a nivel nacional.
 
 *REFORMADA, P.O. 2 DE ABRIL DE 1975*
 
-Otorgar los títulos profesionales conforme a las leyes que regulen los estudios correspondientes;
+VIII. Otorgar los títulos profesionales conforme a las leyes que regulen los estudios correspondientes;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Solicitar al Congreso, en los términos que establecen esta Constitución y las demás disposiciones jurídicas aplicables, la convocatoria a consultas populares;
+IX. Solicitar al Congreso, en los términos que establecen esta Constitución y las demás disposiciones jurídicas aplicables, la convocatoria a consultas populares;
 
-(DEROGADA, P.O. 7 DE JULIO DE 2012)
-
-*REFORMADA, P.O. 2 DE ABRIL DE 1975*
-
-Celebrar contratos, convenios, otorgar permisos, concesiones y autorizaciones de acuerdo con la ley;
+X. (DEROGADA, P.O. 7 DE JULIO DE 2012)
 
 *REFORMADA, P.O. 2 DE ABRIL DE 1975*
 
-Enajenar, con autorización del Congreso, los bienes que según las leyes pertenezcan al Estado;
+XI. Celebrar contratos, convenios, otorgar permisos, concesiones y autorizaciones de acuerdo con la ley;
 
 *REFORMADA, P.O. 2 DE ABRIL DE 1975*
 
-Otorgar autorización para el ejercicio de la Función Notarial;
+XII. Enajenar, con autorización del Congreso, los bienes que según las leyes pertenezcan al Estado;
 
 *REFORMADA, P.O. 2 DE ABRIL DE 1975*
 
-Formular el Programa Anual de Gobierno de acuerdo a un estudio que para tal efecto se elabore, mediante una adecuada planificación, en el que se jerarquicen las necesidades públicas a satisfacer, buscando con el mayor rigor el máximo aprovechamiento de los recursos disponibles;
+XIII. Otorgar autorización para el ejercicio de la Función Notarial;
+
+*REFORMADA, P.O. 2 DE ABRIL DE 1975*
+
+XIV. Formular el Programa Anual de Gobierno de acuerdo a un estudio que para tal efecto se elabore, mediante una adecuada planificación, en el que se jerarquicen las necesidades públicas a satisfacer, buscando con el mayor rigor el máximo aprovechamiento de los recursos disponibles;
 
 *ADICIONADO, P.O. 15 DE NOVIEMBRE DE 2003*
 
@@ -1781,33 +1781,33 @@ Impulsar programas y acciones tendentes a fortalecer las tradiciones comunitaria
 
 *REFORMADA, P.O. 2 DE ABRIL DE 1975*
 
-Coordinar la inversión pública estatal y municipal para los efectos de la fracción anterior y propiciar su armonización con los programas del Gobierno Federal;
+XV. Coordinar la inversión pública estatal y municipal para los efectos de la fracción anterior y propiciar su armonización con los programas del Gobierno Federal;
 
 *REFORMADA, P.O. 2 DE ABRIL DE 1975*
 
-Promover la inversión de todos los sectores de acuerdo con el Programa de Gobierno, con sentido social que genere empleos y propicie el desarrollo económico;
+XVI. Promover la inversión de todos los sectores de acuerdo con el Programa de Gobierno, con sentido social que genere empleos y propicie el desarrollo económico;
 
 *REFORMADA, P.O. 20 DE AGOSTO DE 2025*
 
-Enviar o presentar personalmente un informe escrito al Congreso del Estado, el segundo domingo del mes de noviembre de cada año de su ejercicio constitucional, en el que manifieste el estado general que guarde la Administración Pública del Estado, salvo el último año de ejercicio, cuando dicho informe se presentará el tercer domingo del mes de agosto, en sesión extraordinaria del Congreso;
+XVII. Enviar o presentar personalmente un informe escrito al Congreso del Estado, el segundo domingo del mes de noviembre de cada año de su ejercicio constitucional, en el que manifieste el estado general que guarde la Administración Pública del Estado, salvo el último año de ejercicio, cuando dicho informe se presentará el tercer domingo del mes de agosto, en sesión extraordinaria del Congreso;
 
 *DEROGADO SEGUNDO PÁRRAFO, P.O. 20 DE AGOSTO DE 2025*
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Acordar que concurra a las sesiones de la Legislatura el Secretario o Secretaria del ramo que corresponde, cuando sea citado por el Congreso para informar acerca de alguna iniciativa de Ley, presentada por el Ejecutivo, o tratar temas relevantes de interés para el Congreso, relacionados con su ramo.
+XVIII. Acordar que concurra a las sesiones de la Legislatura el Secretario o Secretaria del ramo que corresponde, cuando sea citado por el Congreso para informar acerca de alguna iniciativa de Ley, presentada por el Ejecutivo, o tratar temas relevantes de interés para el Congreso, relacionados con su ramo.
 
 *REFORMADO, P.O. 3 DE OCTUBRE DE 2015*
 
-Pedir al Congreso del Estado, le conceda las facultades extraordinarias que necesite en situaciones de sublevación o trastorno interior. De ser necesario, si no estuviere reunido el Congreso del Estado, solicitar la protección de los poderes de la Unión, en caso de sublevación o trastorno interior.
+XIX. Pedir al Congreso del Estado, le conceda las facultades extraordinarias que necesite en situaciones de sublevación o trastorno interior. De ser necesario, si no estuviere reunido el Congreso del Estado, solicitar la protección de los poderes de la Unión, en caso de sublevación o trastorno interior.
 
 *REFORMADA, P.O. 26 DE SEPTIEMBRE DE 2012*
 
-Solicitar a la Comisión Nacional de los Derechos Humanos, que investigue hechos que constituyan violaciones graves de derechos humanos; y
+XX. Solicitar a la Comisión Nacional de los Derechos Humanos, que investigue hechos que constituyan violaciones graves de derechos humanos; y
 
 *ADICIONADA, P.O. 26 DE SEPTIEMBRE DE 2012*
 
-Las demás que le confiera esta Constitución y la Federal.
+XXI. Las demás que le confiera esta Constitución y la Federal.
 
 ###### Artículo 51 Bis.
 
@@ -1881,17 +1881,17 @@ Para ser titular de la Fiscalía General del Estado de Tabasco se requiere: Ser 
 
 La persona titular de la Fiscalía General durará en su encargo nueve años, y será designada y removida conforme a lo siguiente:
 
-A partir de la ausencia definitiva de la persona titular de la Fiscalía General, el Gobernador o Gobernadora del Estado contará con veinte días para integrar una terna de candidatas y candidatos al cargo, la cual enviará al Congreso del Estado, observando en todo momento el principio de paridad de género.
+I. A partir de la ausencia definitiva de la persona titular de la Fiscalía General, el Gobernador o Gobernadora del Estado contará con veinte días para integrar una terna de candidatas y candidatos al cargo, la cual enviará al Congreso del Estado, observando en todo momento el principio de paridad de género.
 
-El Congreso, con base en la terna y previa comparecencia de las personas propuestas, designará a quien deba ocupar el cargo de titular de la Fiscalía General con el voto de las dos terceras partes de sus integrantes presentes dentro del plazo de diez días.
+II. El Congreso, con base en la terna y previa comparecencia de las personas propuestas, designará a quien deba ocupar el cargo de titular de la Fiscalía General con el voto de las dos terceras partes de sus integrantes presentes dentro del plazo de diez días.
 
 Si el Congreso no hace la designación en el plazo que establece el párrafo anterior, el Ejecutivo lo hará de entre las candidaturas que integren la terna respectiva.
 
-La o el Fiscal General podrá ser removido por la persona titular del Ejecutivo por las causas graves que establezca la ley. La remoción deberá ser ratificada por el voto de la mayoría de las y los diputados presentes de la Cámara dentro de un plazo de diez días hábiles; de no ser ratificada expresamente, la o el Fiscal General será restituido en el ejercicio de sus funciones. Si el Congreso no se pronuncia al respecto, se entenderá que no existe objeción.
+III. La o el Fiscal General podrá ser removido por la persona titular del Ejecutivo por las causas graves que establezca la ley. La remoción deberá ser ratificada por el voto de la mayoría de las y los diputados presentes de la Cámara dentro de un plazo de diez días hábiles; de no ser ratificada expresamente, la o el Fiscal General será restituido en el ejercicio de sus funciones. Si el Congreso no se pronuncia al respecto, se entenderá que no existe objeción.
 
-En los recesos del Congreso, la Comisión Permanente lo convocará de inmediato a sesiones extraordinarias para la designación o ratificación a la remoción de la persona titular de la Fiscalía General.
+IV. En los recesos del Congreso, la Comisión Permanente lo convocará de inmediato a sesiones extraordinarias para la designación o ratificación a la remoción de la persona titular de la Fiscalía General.
 
-Las ausencias de la persona titular de la Fiscalía General serán suplidas en los términos que determine la ley.
+V. Las ausencias de la persona titular de la Fiscalía General serán suplidas en los términos que determine la ley.
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
@@ -1953,25 +1953,25 @@ Para el ejercicio de sus funciones el Poder Judicial del Estado se compone de lo
 
 *REFORMADA, P.O. 1 DE AGOSTO DE 2015*
 
-Tribunal Superior de Justicia, que distribuye los asuntos de su competencia en:
+I. Tribunal Superior de Justicia, que distribuye los asuntos de su competencia en:
 
 *REFORMADO, P.O. 1 DE AGOSTO DE 2015*
 
-El Pleno;
+a) El Pleno;
 
-(DEROGADO, P.O. 16 DE DICIEMBRE DE 2024)
-
-*REFORMADO, P.O. 1 DE AGOSTO DE 2015*
-
-Las salas en materia Civil;
+b) (DEROGADO, P.O. 16 DE DICIEMBRE DE 2024)
 
 *REFORMADO, P.O. 1 DE AGOSTO DE 2015*
 
-Las s alas (sic) en materia Penal; y
+c) Las salas en materia Civil;
+
+*REFORMADO, P.O. 1 DE AGOSTO DE 2015*
+
+d) Las s alas (sic) en materia Penal; y
 
 *REFORMADA, P.O. 1 DE AGOSTO DE 2015*
 
-Los tribunales y juzgados que las leyes establezcan. La Ley Orgánica regulará su organización y determinará sus respectivas competencias, de conformidad con las disposiciones generales aplicables, en su caso.
+II. Los tribunales y juzgados que las leyes establezcan. La Ley Orgánica regulará su organización y determinará sus respectivas competencias, de conformidad con las disposiciones generales aplicables, en su caso.
 
 *REFORMADO, P.O. 1 DE AGOSTO DE 2015*
 
@@ -1979,21 +1979,21 @@ El Tribunal Superior de Justicia del Estado funciona y se organiza de la siguien
 
 *REFORMADA, P.O. 19 DE MARZO DE 2025*
 
-Funciona en Pleno o en salas colegiadas y unitarias para conocer de asuntos de legalidad, y para la aplicación e interpretación de esta Constitución;
+I. Funciona en Pleno o en salas colegiadas y unitarias para conocer de asuntos de legalidad, y para la aplicación e interpretación de esta Constitución;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-El Pleno se integra por el Presidente o Presidenta del Tribunal Superior y los magistrados y magistradas de las salas y tiene las atribuciones que determina la Ley Orgánica. Esta fija, además, el número de salas, su composición, su especialización por materia, la forma de adscripción de las magistraturas a cada una de ellas, así como el procedimiento de designación de quienes las presiden;
+II. El Pleno se integra por el Presidente o Presidenta del Tribunal Superior y los magistrados y magistradas de las salas y tiene las atribuciones que determina la Ley Orgánica. Esta fija, además, el número de salas, su composición, su especialización por materia, la forma de adscripción de las magistraturas a cada una de ellas, así como el procedimiento de designación de quienes las presiden;
 
-(DEROGADA, P.O. 19 DE MARZO DE 2025)
-
-*REFORMADA, P.O. 1 DE AGOSTO DE 2015*
-
-En los términos que la Ley disponga, las sesiones del Pleno y de las salas serán públicas o, por excepción, privadas en los casos que así lo exijan la moral o el interés público. Sus resoluciones se tomarán por mayoría de votos; y
+III. (DEROGADA, P.O. 19 DE MARZO DE 2025)
 
 *REFORMADA, P.O. 1 DE AGOSTO DE 2015*
 
-Las sentencias que dicten el Pleno o las salas en todo tipo de procesos, serán públicas y de acceso universal en su versión digital, de conformidad con lo que la ley determine para la protección del derecho al honor y a la vida privada, así como por lo establecido en la materia por la Suprema Corte de Justicia de la Nación y la Corte Interamericana de Derechos Humanos.
+IV. En los términos que la Ley disponga, las sesiones del Pleno y de las salas serán públicas o, por excepción, privadas en los casos que así lo exijan la moral o el interés público. Sus resoluciones se tomarán por mayoría de votos; y
+
+*REFORMADA, P.O. 1 DE AGOSTO DE 2015*
+
+V. Las sentencias que dicten el Pleno o las salas en todo tipo de procesos, serán públicas y de acceso universal en su versión digital, de conformidad con lo que la ley determine para la protección del derecho al honor y a la vida privada, así como por lo establecido en la materia por la Suprema Corte de Justicia de la Nación y la Corte Interamericana de Derechos Humanos.
 
 ###### Artículo 55 BIS.
 
@@ -2027,9 +2027,9 @@ El Tribunal de Disciplina Judicial evaluará el desempeño de las personas integ
 
 La ley señalará los criterios, metodologías, etapas, áreas intervinientes en los procesos de evaluación y seguimiento de resultados, garantizando la transparencia, imparcialidad y objetividad de los procesos de evaluación y de las personas evaluadoras, así como los procedimientos para ordenar las siguientes medidas correctivas o sancionadoras cuando la evaluación correspondiente resulte insatisfactoria:
 
-Medidas de fortalecimiento, consistentes en actividades de capacitación y otras tendientes a reforzar los conocimientos o competencias de la persona evaluada, a cuyo término se aplicará una nueva evaluación, y
+a) Medidas de fortalecimiento, consistentes en actividades de capacitación y otras tendientes a reforzar los conocimientos o competencias de la persona evaluada, a cuyo término se aplicará una nueva evaluación, y
 
-Cuando la persona servidora pública no acredite favorablemente la evaluación que derive de las medidas correctivas ordenadas o se niegue a acatarlas, el Tribunal podrá ordenar su suspensión de hasta un año y determinar las acciones y condiciones para su restitución. Transcurrido el año de suspensión sin acreditar satisfactoriamente la evaluación, el Tribunal resolverá de manera fundada y motivada la destitución de la persona servidora pública, sin responsabilidad para el Poder Judicial.
+b) Cuando la persona servidora pública no acredite favorablemente la evaluación que derive de las medidas correctivas ordenadas o se niegue a acatarlas, el Tribunal podrá ordenar su suspensión de hasta un año y determinar las acciones y condiciones para su restitución. Transcurrido el año de suspensión sin acreditar satisfactoriamente la evaluación, el Tribunal resolverá de manera fundada y motivada la destitución de la persona servidora pública, sin responsabilidad para el Poder Judicial.
 
 Las Magistradas y los Magistrados del Tribunal de Disciplina Judicial ejercerán su función con independencia e imparcialidad. Durante su encargo, sólo podrán ser removidos en los términos del Título VII de esta Constitución.
 
@@ -2039,25 +2039,25 @@ Las Magistradas y los Magistrados del Tribunal de Disciplina Judicial ejercerán
 
 El Órgano de Administración Judicial contará con independencia técnica y de gestión, y será responsable de la administración y carrera judicial del Poder Judicial. Tendrá a su cargo:
 
-La determinación del número, división en distritos, competencia territorial y especialización por materias de las Salas de Segunda Instancia y los Juzgados de Primera Instancia;
+I. La determinación del número, división en distritos, competencia territorial y especialización por materias de las Salas de Segunda Instancia y los Juzgados de Primera Instancia;
 
-El ingreso, permanencia y separación del personal de carrera judicial y administrativo, así como su formación, promoción y evaluación de desempeño;
+II. El ingreso, permanencia y separación del personal de carrera judicial y administrativo, así como su formación, promoción y evaluación de desempeño;
 
-La inspección del cumplimiento de las normas de funcionamiento administrativo del Poder Judicial; y
+III. La inspección del cumplimiento de las normas de funcionamiento administrativo del Poder Judicial; y
 
-Las demás que establezcan las leyes.
+IV. Las demás que establezcan las leyes.
 
 El Pleno del Órgano de Administración Judicial se integrará por cinco personas que durarán en su encargo seis años improrrogables, de las cuales una será designada por la persona titular del Poder Ejecutivo; una por el Congreso del Estado, mediante votación calificada de dos tercios de sus integrantes presentes; y tres por el Pleno del Tribunal Superior de Justicia, electo por mayoría simple de votos. La presidencia del Órgano durará dos años y será rotatoria, en términos de lo que establezcan las leyes.
 
 Las personas que integren el Pleno del Órgano de Administración Judicial deberán:
 
-Tener ciudadanía mexicana por nacimiento, en pleno ejercicio de sus derechos civiles y políticos;
+I. Tener ciudadanía mexicana por nacimiento, en pleno ejercicio de sus derechos civiles y políticos;
 
-Contar con título de licenciatura en derecho, economía, actuaría, administración, contabilidad o cualquier título profesional relacionado con las actividades del órgano de administración judicial, con antigüedad y experiencia profesional mínima de cinco años;
+II. Contar con título de licenciatura en derecho, economía, actuaría, administración, contabilidad o cualquier título profesional relacionado con las actividades del órgano de administración judicial, con antigüedad y experiencia profesional mínima de cinco años;
 
-No estar inhabilitadas para desempeñar un empleo, cargo o comisión en el servicio público; y
+III. No estar inhabilitadas para desempeñar un empleo, cargo o comisión en el servicio público; y
 
-No haber sido condenadas por delito doloso con sanción privativa de la libertad, ni tener suspendidos sus derechos en términos de la fracción III del artículo 8 de esta Constitución.
+IV. No haber sido condenadas por delito doloso con sanción privativa de la libertad, ni tener suspendidos sus derechos en términos de la fracción III del artículo 8 de esta Constitución.
 
 Durante su encargo, las personas integrantes del Pleno del Órgano de Administración Judicial sólo podrán ser removidas en los términos del Título VII, de esta Constitución. En caso de defunción, renuncia o ausencia definitiva de alguno de sus integrantes, la autoridad que lo designó hará un nuevo nombramiento por el tiempo que reste al periodo de designación respectivo.
 
@@ -2083,15 +2083,15 @@ Las Magistradas y Magistrados del Tribunal de Disciplina Judicial y las Magistra
 
 *REFORMADA, P.O. 26 DE AGOSTO DE 2026*
 
-El Congreso del Estado publicará la convocatoria para la integración del listado de candidaturas a más tardar el treinta de abril del año anterior al de la elección judicial que corresponda, que contendrá las etapas completas del procedimiento, sus fechas y plazos improrrogables y los cargos a elegir. El Órgano de Administración Judicial hará del conocimiento del Congreso, los cargos sujetos a elección y demás información que requiera;
+I. El Congreso del Estado publicará la convocatoria para la integración del listado de candidaturas a más tardar el treinta de abril del año anterior al de la elección judicial que corresponda, que contendrá las etapas completas del procedimiento, sus fechas y plazos improrrogables y los cargos a elegir. El Órgano de Administración Judicial hará del conocimiento del Congreso, los cargos sujetos a elección y demás información que requiera;
 
-Los Poderes del Estado postularán el número de candidaturas que corresponda a cada cargo conforme a los párrafos segundo y tercero del presente artículo. Para la evaluación y selección de sus postulaciones, observarán lo siguiente:
+II. Los Poderes del Estado postularán el número de candidaturas que corresponda a cada cargo conforme a los párrafos segundo y tercero del presente artículo. Para la evaluación y selección de sus postulaciones, observarán lo siguiente:
 
-Los Poderes establecerán mecanismos públicos, abiertos, transparentes, inclusivos y accesibles que permitan la participación de todas las personas interesadas que acrediten los requisitos establecidos en esta Constitución y en las leyes aplicables, presenten un ensayo de tres cuartillas donde justifiquen los motivos de su postulación y remitan cinco cartas de referencia de sus vecinos, colegas o personas que respalden su idoneidad para desempeñar el cargo;
+a) Los Poderes establecerán mecanismos públicos, abiertos, transparentes, inclusivos y accesibles que permitan la participación de todas las personas interesadas que acrediten los requisitos establecidos en esta Constitución y en las leyes aplicables, presenten un ensayo de tres cuartillas donde justifiquen los motivos de su postulación y remitan cinco cartas de referencia de sus vecinos, colegas o personas que respalden su idoneidad para desempeñar el cargo;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 26 DE AGOSTO DE 2026*
 
-Cada Poder integrará un Comité de Evaluación conformado por tres personas reconocidas en la actividad jurídica, quienes elegirán de entre sus integrantes a la persona que coordine sus trabajos.
+b) Cada Poder integrará un Comité de Evaluación conformado por tres personas reconocidas en la actividad jurídica, quienes elegirán de entre sus integrantes a la persona que coordine sus trabajos.
 
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2026*
 
@@ -2103,7 +2103,7 @@ Cada comité seleccionará, conforme a los criterios definidos por la comisión 
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 26 DE AGOSTO DE 2026*
 
-Los Comités de Evaluación integrarán un listado de las cuatro personas mejor evaluadas para cada cargo. Posteriormente, depurarán dicho listado mediante insaculación pública, para ajustarlo a dos personas para cada cargo. Los comités garantizarán la paridad de género en el listado de personas a insacular por especialidad y circuito judicial, de ser aplicable. Asimismo, observarán la paridad de género en el listado de propuesta posterior a la insaculación. Ajustados los listados, los Comités los remitirán a la autoridad que represente a cada Poder del Estado para su aprobación y envío al Congreso.
+c) Los Comités de Evaluación integrarán un listado de las cuatro personas mejor evaluadas para cada cargo. Posteriormente, depurarán dicho listado mediante insaculación pública, para ajustarlo a dos personas para cada cargo. Los comités garantizarán la paridad de género en el listado de personas a insacular por especialidad y circuito judicial, de ser aplicable. Asimismo, observarán la paridad de género en el listado de propuesta posterior a la insaculación. Ajustados los listados, los Comités los remitirán a la autoridad que represente a cada Poder del Estado para su aprobación y envío al Congreso.
 
 *ADICIONADO, P.O. 26 DE AGOSTO DE 2026*
 
@@ -2111,13 +2111,13 @@ Para los efectos del párrafo anterior, cada uno de los Poderes del Estado postu
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 26 DE AGOSTO DE 2026*
 
-El Congreso recibirá las postulaciones y remitirá los listados al Instituto Electoral y de Participación Ciudadana de Tabasco, en los plazos que refiera la convocatoria, a efecto de que organice el proceso electivo.
+III. El Congreso recibirá las postulaciones y remitirá los listados al Instituto Electoral y de Participación Ciudadana de Tabasco, en los plazos que refiera la convocatoria, a efecto de que organice el proceso electivo.
 
 Las personas candidatas podrán ser postuladas simultáneamente por uno o varios Poderes del Estado, siempre que aspiren al mismo cargo. Los Poderes que no remitan sus postulaciones al término del plazo previsto en la convocatoria no podrán hacerlo posteriormente; y
 
 *REFORMADA, P.O. 26 DE AGOSTO DE 2026*
 
-El Instituto Electoral y de Participación Ciudadana de Tabasco, efectuará los cómputos de la elección, publicará los resultados y entregará las constancias de mayoría a las candidaturas que obtengan el mayor número de votos, asignando los cargos alternadamente entre mujeres y hombres. También declarará la validez de la elección y enviará sus resultados al Tribunal Electoral de Tabasco, el cual resolverá las impugnaciones antes de que el Congreso instale el primer periodo ordinario de sesiones del año de la elección que corresponda, fecha en que las personas electas rendirán protesta de su encargo ante dicho órgano legislativo. Las autoridades electorales no podrán modificar los resultados de la elección ni la asignación de cargos después de esa fecha.
+IV. El Instituto Electoral y de Participación Ciudadana de Tabasco, efectuará los cómputos de la elección, publicará los resultados y entregará las constancias de mayoría a las candidaturas que obtengan el mayor número de votos, asignando los cargos alternadamente entre mujeres y hombres. También declarará la validez de la elección y enviará sus resultados al Tribunal Electoral de Tabasco, el cual resolverá las impugnaciones antes de que el Congreso instale el primer periodo ordinario de sesiones del año de la elección que corresponda, fecha en que las personas electas rendirán protesta de su encargo ante dicho órgano legislativo. Las autoridades electorales no podrán modificar los resultados de la elección ni la asignación de cargos después de esa fecha.
 
 *REFORMADO, P.O. 26 DE AGOSTO DE 2026*
 
@@ -2171,21 +2171,21 @@ El escrutinio y cómputo de los votos se realizará en la casilla donde fueron s
 
 Para ser electo Magistrada o Magistrado, Jueza o Juez se requiere:
 
-Tener ciudadanía mexicana por nacimiento, en pleno ejercicio de sus derechos civiles y políticos;
+I. Tener ciudadanía mexicana por nacimiento, en pleno ejercicio de sus derechos civiles y políticos;
 
-Tener al día de la elección correspondiente, veinticinco años cumplidos para el caso de Jueza o Juez y treinta años cumplidos para el caso de Magistrada o Magistrado;
+II. Tener al día de la elección correspondiente, veinticinco años cumplidos para el caso de Jueza o Juez y treinta años cumplidos para el caso de Magistrada o Magistrado;
 
-Contar el día de la publicación de la convocatoria señalada en la fracción I del artículo 56 de esta Constitución, con título de licenciatura en derecho expedido legalmente y haber obtenido un promedio general de calificación de cuando menos ocho puntos o su equivalente y de nueve puntos o equivalente en las materias relacionadas con el cargo al que se postula en la licenciatura, especialidad, maestría o doctorado. Para el caso de Magistrada y Magistrado deberá contar además, con práctica profesional de al menos tres años en un área jurídica afín a su candidatura;
+III. Contar el día de la publicación de la convocatoria señalada en la fracción I del artículo 56 de esta Constitución, con título de licenciatura en derecho expedido legalmente y haber obtenido un promedio general de calificación de cuando menos ocho puntos o su equivalente y de nueve puntos o equivalente en las materias relacionadas con el cargo al que se postula en la licenciatura, especialidad, maestría o doctorado. Para el caso de Magistrada y Magistrado deberá contar además, con práctica profesional de al menos tres años en un área jurídica afín a su candidatura;
 
-Gozar de buena reputación y no haber sido condenado por delito doloso con sanción privativa de la libertad;
+IV. Gozar de buena reputación y no haber sido condenado por delito doloso con sanción privativa de la libertad;
 
-Haber residido en el país durante el año anterior al día de la publicación de la convocatoria señalada en la fracción I del artículo 56 de esta Constitución;
+V. Haber residido en el país durante el año anterior al día de la publicación de la convocatoria señalada en la fracción I del artículo 56 de esta Constitución;
 
-No haber sido en la entidad, titular de una Secretaría o equivalente en la Administración Pública, de la Fiscalía General del Estado de Tabasco, ni senador, senadora, diputado o diputada federal o local, durante el año previo al día de la publicación de la convocatoria señalada en la fracción I del artículo 56 de esta Constitución;
+VI. No haber sido en la entidad, titular de una Secretaría o equivalente en la Administración Pública, de la Fiscalía General del Estado de Tabasco, ni senador, senadora, diputado o diputada federal o local, durante el año previo al día de la publicación de la convocatoria señalada en la fracción I del artículo 56 de esta Constitución;
 
-No haber sido sancionado, por sentencia firme, por la comisión dolosa de delitos contra la vida y la integridad corporal; contra la libertad y seguridad sexual, el normal desarrollo psicosexual; por violencia familiar, violencia familiar equiparada o doméstica, violación a la intimidad sexual; por violencia política contra las mujeres en razón de género, en cualquiera de sus modalidades y tipos; o haber sido declarada persona deudora alimentaria morosa; y
+VII. No haber sido sancionado, por sentencia firme, por la comisión dolosa de delitos contra la vida y la integridad corporal; contra la libertad y seguridad sexual, el normal desarrollo psicosexual; por violencia familiar, violencia familiar equiparada o doméstica, violación a la intimidad sexual; por violencia política contra las mujeres en razón de género, en cualquiera de sus modalidades y tipos; o haber sido declarada persona deudora alimentaria morosa; y
 
-Las demás que se establezcan en las leyes secundarias.
+VIII. Las demás que se establezcan en las leyes secundarias.
 
 La elección de las Magistradas, Magistrados, Juezas y Jueces, se realizará mediante un mecanismo público, abierto, transparente, inclusivo, accesible y paritario de evaluación y selección que garantice la participación de personas que cuenten con los conocimientos técnicos necesarios para el desempeño del cargo y se hayan distinguido por su honestidad, buena fama pública, competencia y antecedentes profesionales y académicos en el ejercicio de la actividad jurídica, para lo cual, se observarán, en lo que resulten aplicables, las bases, procedimientos, términos, modalidades y requisitos que señalan la Constitución Política de los Estados Unidos Mexicanos para el Poder Judicial de la Federación, así como las leyes generales y locales aplicables.
 
@@ -2257,39 +2257,39 @@ Con excepción de los asuntos que corresponde resolver directamente al Tribunal 
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Las impugnaciones en las elecciones de diputaciones;
+I. Las impugnaciones en las elecciones de diputaciones;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Las impugnaciones que se presenten sobre la elección ordinaria o extraordinaria de Gobernador o Gobernadora del Estado;
+II. Las impugnaciones que se presenten sobre la elección ordinaria o extraordinaria de Gobernador o Gobernadora del Estado;
 
 *REFORMADA, P.O. 30 DE NOVIEMBRE DE 2024*
 
-Las impugnaciones que se presenten en las elecciones de presidencias municipales y regidurías, así como las relativas a las delegaciones y subdelegaciones municipales;
+III. Las impugnaciones que se presenten en las elecciones de presidencias municipales y regidurías, así como las relativas a las delegaciones y subdelegaciones municipales;
 
 *ADICIONADA, P.O. 21 DE DICIEMBRE DE 1996*
 
-Las impugnaciones de actos o resoluciones de la autoridad electoral estatal, distintas a las señaladas en las tres fracciones anteriores, que violen normas constitucionales o legales;
+IV. Las impugnaciones de actos o resoluciones de la autoridad electoral estatal, distintas a las señaladas en las tres fracciones anteriores, que violen normas constitucionales o legales;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Las impugnaciones de actos y resoluciones que violen los derechos político electorales de la ciudadanía para votar, ser votada y de afiliación libre y pacífica para tomar parte en los asuntos políticos del Estado, en los términos que señalen esta Constitución y las leyes. Para que un ciudadano o ciudadana pueda acudir a la jurisdicción del Tribunal por violación a sus derechos por el partido político al que se encuentre afiliado, deberá haber agotado previamente las instancias de solución de conflictos previstas en sus normas internas, la Ley establecerá las reglas y plazos aplicables;
+V. Las impugnaciones de actos y resoluciones que violen los derechos político electorales de la ciudadanía para votar, ser votada y de afiliación libre y pacífica para tomar parte en los asuntos políticos del Estado, en los términos que señalen esta Constitución y las leyes. Para que un ciudadano o ciudadana pueda acudir a la jurisdicción del Tribunal por violación a sus derechos por el partido político al que se encuentre afiliado, deberá haber agotado previamente las instancias de solución de conflictos previstas en sus normas internas, la Ley establecerá las reglas y plazos aplicables;
 
 *REFORMADA, P.O. 8 DE NOVIEMBRE DE 2008*
 
-La determinación e imposición de sanciones por parte del Instituto Electoral y de Participación Ciudadana de Tabasco a partidos o agrupaciones políticas o personas físicas o jurídicas colectivas, locales, nacionales o extranjeras, que infrinjan disposiciones de esta Constitución y demás ordenamientos aplicables;
+VI. La determinación e imposición de sanciones por parte del Instituto Electoral y de Participación Ciudadana de Tabasco a partidos o agrupaciones políticas o personas físicas o jurídicas colectivas, locales, nacionales o extranjeras, que infrinjan disposiciones de esta Constitución y demás ordenamientos aplicables;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Los conflictos laborales entre el Instituto Electoral y de Participación Ciudadana y su personal dedicado al servicio público; con excepción de aquellos que formen parte del Servicio Profesional Electoral Nacional así como los que surjan entre el Tribunal Electoral y su personal dedicado al servicio público, en términos de las disposiciones aplicables;
+VII. Los conflictos laborales entre el Instituto Electoral y de Participación Ciudadana y su personal dedicado al servicio público; con excepción de aquellos que formen parte del Servicio Profesional Electoral Nacional así como los que surjan entre el Tribunal Electoral y su personal dedicado al servicio público, en términos de las disposiciones aplicables;
 
 *REFORMADA, P.O. 30 DE NOVIEMBRE DE 2024*
 
-Las impugnaciones que se presenten respecto de la celebración de consultas populares, revocación de mandato o la presentación de iniciativas ciudadanas; y
+VIII. Las impugnaciones que se presenten respecto de la celebración de consultas populares, revocación de mandato o la presentación de iniciativas ciudadanas; y
 
 *ADICIONADA [N. DE E. REFORMADA], P.O. 27 DE NOVIEMBRE DE 2002*
 
-Las demás que señale esta Constitución, la Ley Orgánica y demás leyes secundarias y reglamentarias.
+IX. Las demás que señale esta Constitución, la Ley Orgánica y demás leyes secundarias y reglamentarias.
 
 *ADICIONADO, P.O. 8 DE NOVIEMBRE DE 2008*
 
@@ -2361,23 +2361,23 @@ Para ser magistrado o magistrada de la Sala Superior, deberá tener 30 años de 
 
 *REFORMADA, P.O. 20 DE AGOSTO DE 2025*
 
-Tener ciudadanía mexicana por nacimiento, en pleno ejercicio de sus derechos civiles y políticos;
+I. Tener ciudadanía mexicana por nacimiento, en pleno ejercicio de sus derechos civiles y políticos;
 
 *REFORMADA, P.O. 20 DE AGOSTO DE 2025*
 
-Gozar de buena reputación y no haber sido condenado por delito doloso con sanción privativa de la libertad;
+II. Gozar de buena reputación y no haber sido condenado por delito doloso con sanción privativa de la libertad;
 
 *REFORMADA, P.O. 20 DE AGOSTO DE 2025*
 
-Haber residido en el país durante el año anterior al día de la designación;
+III. Haber residido en el país durante el año anterior al día de la designación;
 
 *REFORMADA, P.O. 20 DE AGOSTO DE 2025*
 
-No haber sido en la entidad, titular de una Secretaría o equivalente en la Administración Pública, de la Fiscalía General del Estado de Tabasco, ni senador, senadora, diputado o diputada federal o local, durante el año previo al día de la designación; y
+IV. No haber sido en la entidad, titular de una Secretaría o equivalente en la Administración Pública, de la Fiscalía General del Estado de Tabasco, ni senador, senadora, diputado o diputada federal o local, durante el año previo al día de la designación; y
 
 *REFORMADA, P.O. 20 DE AGOSTO DE 2025*
 
-No haber sido sancionado, por sentencia firme, por la comisión dolosa de delitos contra la vida y la integridad corporal; contra la libertad y seguridad sexual, el normal desarrollo psicosexual; por violencia familiar, violencia familiar equiparada o doméstica, violación a la intimidad sexual; por violencia política contra las mujeres en razón de género, en cualquiera de sus modalidades y tipos; o haber sido declarada persona deudora alimentaria morosa.
+V. No haber sido sancionado, por sentencia firme, por la comisión dolosa de delitos contra la vida y la integridad corporal; contra la libertad y seguridad sexual, el normal desarrollo psicosexual; por violencia familiar, violencia familiar equiparada o doméstica, violación a la intimidad sexual; por violencia política contra las mujeres en razón de género, en cualquiera de sus modalidades y tipos; o haber sido declarada persona deudora alimentaria morosa.
 
 Las magistradas y los magistrados de la Sala Superior serán designados por la persona titular del Poder Ejecutivo, observando en todo momento el principio de paridad de género, y ratificados por el voto de las dos terceras partes de las y los miembros presentes del Congreso del Estado o, en sus recesos, por la Comisión Permanente. Durarán en su encargo siete años, pudiendo ser designados para un solo periodo más.
 
@@ -2399,7 +2399,7 @@ El Estado tiene como base de su división territorial y de su organización pol�
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 4 DE NOVIEMBRE DE 2023*
 
-Cada Municipio será gobernado por un Ayuntamiento de elección popular directa; integrado por un Presidente o Presidenta Municipal, un Síndico o Síndica de Hacienda y el número de regidurías que la ley determine, de conformidad con el principio de paridad de género. Todos serán electos mediante sufragio universal, libre, secreto, directo, personal e intransferible o bajo el principio de representación proporcional, y en su caso, por quienes los sustituyan en términos de esta Constitución. La competencia que la Constitución General de la República y la Constitución local, otorgan al gobierno municipal se ejercerá por el Ayuntamiento de manera exclusiva y no habrá autoridad intermedia alguna entre ésta y el Gobierno del Estado.
+I. Cada Municipio será gobernado por un Ayuntamiento de elección popular directa; integrado por un Presidente o Presidenta Municipal, un Síndico o Síndica de Hacienda y el número de regidurías que la ley determine, de conformidad con el principio de paridad de género. Todos serán electos mediante sufragio universal, libre, secreto, directo, personal e intransferible o bajo el principio de representación proporcional, y en su caso, por quienes los sustituyan en términos de esta Constitución. La competencia que la Constitución General de la República y la Constitución local, otorgan al gobierno municipal se ejercerá por el Ayuntamiento de manera exclusiva y no habrá autoridad intermedia alguna entre ésta y el Gobierno del Estado.
 
 *REFORMADO, P.O. 13 DE SEPTIEMBRE DE 2013*
 
@@ -2407,13 +2407,13 @@ El Ayuntamiento entrará en funciones el día cinco de octubre siguiente a las e
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-El Ayuntamiento se integrará con el número de regidurías que determine la Ley correspondiente y radicará en la cabecera del Municipio respectivo;
+II. El Ayuntamiento se integrará con el número de regidurías que determine la Ley correspondiente y radicará en la cabecera del Municipio respectivo;
 
-(DEROGADA, P.O. 25 DE JULIO DE 2001)
+III. (DEROGADA, P.O. 25 DE JULIO DE 2001)
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Las presidencias municipales, regidurías y sindicaturas de los Ayuntamientos, electas popularmente por elección directa, podrán ser reelectas para el período inmediato por una sola ocasión. La postulación sólo podrá ser realizada por el mismo partido o por cualquiera de los partidos integrantes de la coalición que los hubieren postulado para el primer período, salvo que hayan renunciado o perdido su militancia antes de la mitad de su mandato. Quienes hayan participado bajo candidaturas independientes podrán reelegirse para un período inmediato, cumpliendo con los requisitos establecidos en la ley; igualmente, podrán postularse por un partido o coalición para su reelección, siempre y cuando se hayan afiliado al partido que les postule o a un partido de los que integren la coalición, en su caso, antes de la mitad de su mandato.
+IV. Las presidencias municipales, regidurías y sindicaturas de los Ayuntamientos, electas popularmente por elección directa, podrán ser reelectas para el período inmediato por una sola ocasión. La postulación sólo podrá ser realizada por el mismo partido o por cualquiera de los partidos integrantes de la coalición que los hubieren postulado para el primer período, salvo que hayan renunciado o perdido su militancia antes de la mitad de su mandato. Quienes hayan participado bajo candidaturas independientes podrán reelegirse para un período inmediato, cumpliendo con los requisitos establecidos en la ley; igualmente, podrán postularse por un partido o coalición para su reelección, siempre y cuando se hayan afiliado al partido que les postule o a un partido de los que integren la coalición, en su caso, antes de la mitad de su mandato.
 
 Las personas postuladas para ser reelectas deberán separarse del cargo en el plazo establecido en el inciso f), fracción XI, de este artículo y satisfacer, en lo conducente, los requisitos establecidos en el mismo y en la Ley. Dicha separación deberá mantenerse hasta que concluya el proceso electoral correspondiente.
 
@@ -2421,45 +2421,45 @@ Si alguna de las personas que integran el gobierno municipal dejare de desempeñ
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Las Leyes respectivas determinarán el número de regidurías de representación proporcional, de acuerdo al porcentaje de votación alcanzada por los partidos minoritarios, salvaguardando siempre el principio democrático del mandato de las mayorías;
+V. Las Leyes respectivas determinarán el número de regidurías de representación proporcional, de acuerdo al porcentaje de votación alcanzada por los partidos minoritarios, salvaguardando siempre el principio democrático del mandato de las mayorías;
 
-Para crear un Municipio se requiere que exista un mínimo de treinta mil habitantes en el territorio que pretende constituirse; que las fuentes de ingresos sean suficientes para cubrir sus necesidades; que no afecte seriamente la economía del Municipio del que pretenda segregarse; que, mediante plesbiscito (sic) y por mayoría de las dos terceras partes de la población, se confirme el deseo de los habitantes de integrar un nuevo municipio y que se consulte al Ayuntamiento del que el nuevo cuerpo intente desmembrarse.
-
-*REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
-
-Los Ayuntamientos asignarán los ramos de su administración a comisiones integradas por una o más regidurías;
+VI. Para crear un Municipio se requiere que exista un mínimo de treinta mil habitantes en el territorio que pretende constituirse; que las fuentes de ingresos sean suficientes para cubrir sus necesidades; que no afecte seriamente la economía del Municipio del que pretenda segregarse; que, mediante plesbiscito (sic) y por mayoría de las dos terceras partes de la población, se confirme el deseo de los habitantes de integrar un nuevo municipio y que se consulte al Ayuntamiento del que el nuevo cuerpo intente desmembrarse.
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-El cargo de regidor o regidora solo es renunciable por causas graves que serán calificadas por la Legislatura del Estado;
+VII. Los Ayuntamientos asignarán los ramos de su administración a comisiones integradas por una o más regidurías;
 
-En los diversos Centros de Población del Municipio, excepto la Cabecera Municipal, se designarán o eligirán (sic) de acuerdo con la Ley correspondiente, las Autoridades Municipales que representen al Ayuntamiento.
+*REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-El Ayuntamiento deberá sesionar publicamente cuando menos una vez al mes.
+VIII. El cargo de regidor o regidora solo es renunciable por causas graves que serán calificadas por la Legislatura del Estado;
+
+IX. En los diversos Centros de Población del Municipio, excepto la Cabecera Municipal, se designarán o eligirán (sic) de acuerdo con la Ley correspondiente, las Autoridades Municipales que representen al Ayuntamiento.
+
+X. El Ayuntamiento deberá sesionar publicamente cuando menos una vez al mes.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 4 DE NOVIEMBRE DE 2023*
 
-Para ser regidor o regidora se requiere:
+XI. Para ser regidor o regidora se requiere:
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Tener la ciudadanía mexicana por nacimiento;
+a) Tener la ciudadanía mexicana por nacimiento;
 
-Tener residencia no menor de 3 años anteriores al día de la elección en el Municipio correspondiente;
+b) Tener residencia no menor de 3 años anteriores al día de la elección en el Municipio correspondiente;
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
-No ser ministro o ministra de algún culto religioso;
+c) No ser ministro o ministra de algún culto religioso;
 
-No tener antecedentes penales;
+d) No tener antecedentes penales;
 
 *REFORMADO, P.O. 19 DE ABRIL DE 2023*
 
-Tener dieciocho años cumplidos;
+e) Tener dieciocho años cumplidos;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 4 DE NOVIEMBRE DE 2023*
 
-No ser titular de alguna de las dependencias de la Administración Pública Estatal, de la Fiscalía General del Estado de Tabasco, o de Organismos Autónomos; magistrada o magistrado del Tribunal Superior de Justicia, del Tribunal de Justicia Administrativa, ni del Tribunal de Conciliación y Arbitraje; presidente o presidenta municipal, síndico, síndica, regidor, regidora; secretaria o secretario de Ayuntamiento o titular de alguna de las dependencias, entidades o direcciones de la propia administración municipal; ni persona dedicada al servicio público federal con rango de dirección general o superior, a menos que permanezca separada definitivamente de sus funciones desde noventa días naturales antes de la fecha de la elección;
+f). No ser titular de alguna de las dependencias de la Administración Pública Estatal, de la Fiscalía General del Estado de Tabasco, o de Organismos Autónomos; magistrada o magistrado del Tribunal Superior de Justicia, del Tribunal de Justicia Administrativa, ni del Tribunal de Conciliación y Arbitraje; presidente o presidenta municipal, síndico, síndica, regidor, regidora; secretaria o secretario de Ayuntamiento o titular de alguna de las dependencias, entidades o direcciones de la propia administración municipal; ni persona dedicada al servicio público federal con rango de dirección general o superior, a menos que permanezca separada definitivamente de sus funciones desde noventa días naturales antes de la fecha de la elección;
 
 No ser titular de alguna de las entidades u organismos descentralizados o desconcentrados de la Administración Pública Estatal, a menos que se separe definitivamente de sus funciones noventa días naturales antes de la fecha de la elección;
 
@@ -2469,15 +2469,15 @@ No ser magistrado o magistrada, juez o jueza, ni secretario o secretaria del Tri
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 1 DE NOVIEMBRE DE 2023*
 
-Estar en pleno ejercicio de sus derechos; y
+g) Estar en pleno ejercicio de sus derechos; y
 
 *ADICIONADO [N. DE E. REUBICADO], P.O. 1 DE NOVIEMBRE DE 2023*
 
-Los demás requisitos que exijan las Leyes correspondientes.
+h) Los demás requisitos que exijan las Leyes correspondientes.
 
 *REFORMADA, P.O. 19 DE MARZO DE 2025*
 
-Las relaciones de trabajo entre el Estado, los Municipios y sus trabajadores y trabajadoras, se regirán por las leyes vigentes basadas en lo dispuesto en el artículo 123 de la Constitución Federal y sus disposiciones reglamentarias. Los asuntos relacionados con el acceso a la información pública de los sindicatos de los trabajadores al servicio del Estado y de los recursos de revisión que interpongan los particulares respecto de las resoluciones de los mismos, serán resueltos conforme a la Constitución Política de los Estados Unidos Mexicanos y a las leyes aplicables en la materia.
+XII. Las relaciones de trabajo entre el Estado, los Municipios y sus trabajadores y trabajadoras, se regirán por las leyes vigentes basadas en lo dispuesto en el artículo 123 de la Constitución Federal y sus disposiciones reglamentarias. Los asuntos relacionados con el acceso a la información pública de los sindicatos de los trabajadores al servicio del Estado y de los recursos de revisión que interpongan los particulares respecto de las resoluciones de los mismos, serán resueltos conforme a la Constitución Política de los Estados Unidos Mexicanos y a las leyes aplicables en la materia.
 
 *ADICIONADO, P.O. 15 DE NOVIEMBRE DE 2003*
 
@@ -2491,35 +2491,35 @@ El Municipio Libre tiene personalidad jurídica para todos los efectos legales y
 
 *REFORMADA, P.O. 25 DE JULIO DE 2001*
 
-Aprobar, de acuerdo con las leyes o decretos que en materia municipal expida el Congreso del Estado, los bandos de policía y gobierno; los reglamentos, circulares y disposiciones administrativas de observancia general dentro de sus respectivas jurisdicciones, que organicen la administración pública municipal, regulen las materias, procedimientos, funciones y servicios públicos de su competencia y aseguren la participación ciudadana y vecinal.
+I. Aprobar, de acuerdo con las leyes o decretos que en materia municipal expida el Congreso del Estado, los bandos de policía y gobierno; los reglamentos, circulares y disposiciones administrativas de observancia general dentro de sus respectivas jurisdicciones, que organicen la administración pública municipal, regulen las materias, procedimientos, funciones y servicios públicos de su competencia y aseguren la participación ciudadana y vecinal.
 
 El objeto de las leyes y decretos a que se refiere el párrafo anterior será establecer:
 
-Las bases generales de la administración pública municipal y del procedimiento administrativo, incluyendo los medios de impugnación y los órganos para dirimir las controversias entre dicha administración y los particulares, con sujeción a los principios de igualdad, publicidad, audiencia y legalidad;
+a) Las bases generales de la administración pública municipal y del procedimiento administrativo, incluyendo los medios de impugnación y los órganos para dirimir las controversias entre dicha administración y los particulares, con sujeción a los principios de igualdad, publicidad, audiencia y legalidad;
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Los casos en que se requiera el acuerdo de las dos terceras partes de las y los integrantes de los ayuntamientos para dictar resoluciones que afecten el patrimonio inmobiliario municipal o para celebrar actos o convenios que comprometan al Municipio por un plazo mayor al periodo del Ayuntamiento;
+b) Los casos en que se requiera el acuerdo de las dos terceras partes de las y los integrantes de los ayuntamientos para dictar resoluciones que afecten el patrimonio inmobiliario municipal o para celebrar actos o convenios que comprometan al Municipio por un plazo mayor al periodo del Ayuntamiento;
 
-Las normas de aplicación general para celebrar los convenios a que se refieren tanto las fracciones III y IV del artículo 115, así como, el segundo párrafo de la fracción VII del artículo 116 ambos de la Constitución Federal;
+c) Las normas de aplicación general para celebrar los convenios a que se refieren tanto las fracciones III y IV del artículo 115, así como, el segundo párrafo de la fracción VII del artículo 116 ambos de la Constitución Federal;
 
-El procedimiento y condiciones para que el gobierno estatal asuma una función o servicio municipal, cuando, al no existir el convenio correspondiente, la legislatura estatal considere que el municipio de que se trate está imposibilitado para ejercerlos o prestarlos; en este caso, será necesaria solicitud previa del ayuntamiento respectivo, aprobada por cuando menos las dos terceras partes de sus integrantes;
+d) El procedimiento y condiciones para que el gobierno estatal asuma una función o servicio municipal, cuando, al no existir el convenio correspondiente, la legislatura estatal considere que el municipio de que se trate está imposibilitado para ejercerlos o prestarlos; en este caso, será necesaria solicitud previa del ayuntamiento respectivo, aprobada por cuando menos las dos terceras partes de sus integrantes;
 
 *REFORMADO, P.O. 1 DE AGOSTO DE 2015*
 
-Las disposiciones aplicables en aquellos municipios que no cuenten con los bandos o reglamentos correspondientes; y
+e) Las disposiciones aplicables en aquellos municipios que no cuenten con los bandos o reglamentos correspondientes; y
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
-El procedimiento que debe observarse para que las regidurías que integran el cuerpo edilicio, tengan derecho a obtener la información necesaria, para el desempeño de sus funciones.
+f) El procedimiento que debe observarse para que las regidurías que integran el cuerpo edilicio, tengan derecho a obtener la información necesaria, para el desempeño de sus funciones.
 
-(DEROGADO, P.O. 1 DE AGOSTO DE 2015)
+g) (DEROGADO, P.O. 1 DE AGOSTO DE 2015)
 
 El Congreso del Estado emitirá las normas que establezcan los procedimientos mediante los cuales se resolverán los conflictos que se presenten entre los municipios y el gobierno del estado, o entre aquellos, con motivo de los actos derivados de los incisos c) y d) anteriores.
 
 *REFORMADA, P.O. 25 DE JULIO DE 2001*
 
-Los municipios tendrán a su cargo las funciones y servicios públicos siguientes: a) Agua potable, drenaje, alcantarillado, tratamiento y disposición de sus aguas residuales; b) Alumbrado Público; c) Limpia, recolección, traslado, tratamiento y disposición final de residuos; d) Mercados y Central de Abastos; e) Panteones; f) Rastros; g) Calles, parques, jardines y su equipamiento; h) Seguridad pública, en los términos del artículo 21 de la Constitución Política de los Estados Unidos Mexicanos, policía preventiva municipal y tránsito; i) Los demás que las Legislaturas del Estado determinen, según las condiciones territoriales y socioeconómicas de los Municipios, así como su capacidad administrativa y financiera.
+II. Los municipios tendrán a su cargo las funciones y servicios públicos siguientes: a) Agua potable, drenaje, alcantarillado, tratamiento y disposición de sus aguas residuales; b) Alumbrado Público; c) Limpia, recolección, traslado, tratamiento y disposición final de residuos; d) Mercados y Central de Abastos; e) Panteones; f) Rastros; g) Calles, parques, jardines y su equipamiento; h) Seguridad pública, en los términos del artículo 21 de la Constitución Política de los Estados Unidos Mexicanos, policía preventiva municipal y tránsito; i) Los demás que las Legislaturas del Estado determinen, según las condiciones territoriales y socioeconómicas de los Municipios, así como su capacidad administrativa y financiera.
 
 Sin perjuicio de su competencia constitucional, en el desempeño de las funciones o la prestación de los servicios a su cargo, los municipios observarán lo dispuesto por la Constitución Política de los Estados Unidos Mexicanos, la particular del Estado y las leyes federales y estatales.
 
@@ -2533,7 +2533,7 @@ La policía preventiva municipal estará al mando de la presidencia o Concejo Mu
 
 La persona titular del Poder Ejecutivo Federal, tendrá el mando de la fuerza pública local en el municipio donde resida habitual o transitoriamente.
 
-Los Municipios, en los términos de las Leyes Federales y Estatales relativas, estarán facultados para elaborar, dentro del Sistema Estatal de Planeación Democrática, sus Planes Municipales trianuales y sus programas operativos anuales.
+III. Los Municipios, en los términos de las Leyes Federales y Estatales relativas, estarán facultados para elaborar, dentro del Sistema Estatal de Planeación Democrática, sus Planes Municipales trianuales y sus programas operativos anuales.
 
 *REFORMADO, P.O. 15 DE NOVIEMBRE DE 2003*
 
@@ -2545,19 +2545,19 @@ Cuando dos o más centros urbanos situados en territorios de dos o más municipi
 
 Una vez aprobado por el Ayuntamiento el Plan Municipal y los Programas que de el se deriven, serán obligatorios para toda la administración municipal en el ámbito de sus respectivas competencias.
 
-Los Municipios podrán convenir con el Gobierno del Estado, satisfaciendo las formalidades que en cada caso procedan, la coordinación que se requiera a efecto de que dichos Gobiernos participen en la Planeación Estatal de Desarrollo; coadyuven, en el ámbito de sus respectivas jurisdicciones, a la consecución de los objetivos de la planeación general; para que los planes Estatales y Municipales tengan congruencia entre sí y para que los programas operativos de ambos ámbitos de Gobierno guarden la debida coordinación.
+IV. Los Municipios podrán convenir con el Gobierno del Estado, satisfaciendo las formalidades que en cada caso procedan, la coordinación que se requiera a efecto de que dichos Gobiernos participen en la Planeación Estatal de Desarrollo; coadyuven, en el ámbito de sus respectivas jurisdicciones, a la consecución de los objetivos de la planeación general; para que los planes Estatales y Municipales tengan congruencia entre sí y para que los programas operativos de ambos ámbitos de Gobierno guarden la debida coordinación.
 
 El Estado y los Municipios, en los términos de las Leyes aplicables, podrán celebrar convenios únicos de Desarrollo Municipales que comprendan todos los aspectos de carácter económico y social para el desarrollo integral de la comunidad, quedando especialmente comprendido en dichos convenios que el Estado podrá hacerse cargo de algunas de las funciones relacionadas con la administración de las contribuciones que de por Ley les corresponda a los Municipios; Planeación; Ejecución y Operación de Obras; Prestación de Servicios Públicos encomendados legalmente a los Municipios; funcionamiento, organización y dirección técnica de la fuerza Municipal.
 
 Podrá convenir, asimismo, la asunción por parte de los Municipios el ejercicio en funciones, la ejecución y operación de obras y la prestación de servicios públicos del ámbito del Estado, cuando el desarrollo económico y social lo haga necesario y la capacidad operativa de los Municipios garanticen eficiencia.
 
-Los Municipios administrarán libremente su Hacienda, la cual se formará de los rendimientos de los bienes que les pertenezcan, así como de las contribuciones y otros ingresos que la Legislatura del Estado establezca a su favor, y en todo caso;
+V. Los Municipios administrarán libremente su Hacienda, la cual se formará de los rendimientos de los bienes que les pertenezcan, así como de las contribuciones y otros ingresos que la Legislatura del Estado establezca a su favor, y en todo caso;
 
-Percibirán las contribuciones, incluyendo las tasas adicionales que establezca el Estado sobre la propiedad inmobiliaria, de su fraccionamiento, división, consolidación, traslación y mejoras así como las que tengan por base el cambio de valor de los inmuebles.
+a) Percibirán las contribuciones, incluyendo las tasas adicionales que establezca el Estado sobre la propiedad inmobiliaria, de su fraccionamiento, división, consolidación, traslación y mejoras así como las que tengan por base el cambio de valor de los inmuebles.
 
-Las participaciones federales que serán cubiertas por la Federación a los Municipios con arreglo a las bases, montos y plazos que anualmentee (sic) determine la Legislatura del Estado.
+b) Las participaciones federales que serán cubiertas por la Federación a los Municipios con arreglo a las bases, montos y plazos que anualmentee (sic) determine la Legislatura del Estado.
 
-Los ingresos derivados de la prestación de servicios públicos a su cargo.
+c) Los ingresos derivados de la prestación de servicios públicos a su cargo.
 
 *REFORMADO, P.O. 25 DE JULIO DE 2001*
 
@@ -2565,7 +2565,7 @@ Las leyes locales no establecerán exenciones o subsidios respecto de las mencio
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 25 DE JULIO DE 2001*
 
-El Congreso del Estado, aprobará las Leyes de Ingresos de los municipios; así mismo, revisara y fiscalizará sus cuentas públicas, en relación a los planes municipales y a sus programas operativos anuales.
+VI. El Congreso del Estado, aprobará las Leyes de Ingresos de los municipios; así mismo, revisara y fiscalizará sus cuentas públicas, en relación a los planes municipales y a sus programas operativos anuales.
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
@@ -2597,31 +2597,31 @@ Las obligaciones a corto plazo, deberán liquidarse a más tardar tres meses ant
 
 *ADICIONADA, P.O. 25 DE JULIO DE 2001*
 
-Los recursos que integran la hacienda municipal, serán ejercidos en forma directa por los ayuntamientos, o bien, por quien ellos autoricen, en términos de las leyes o disposiciones aplicables.
+VII. Los recursos que integran la hacienda municipal, serán ejercidos en forma directa por los ayuntamientos, o bien, por quien ellos autoricen, en términos de las leyes o disposiciones aplicables.
 
 *ADICIONADA, P.O. 25 DE JULIO DE 2001*
 
-Los Municipios del Estado de Tabasco, en los términos de las leyes federales y estatales relativas, están facultados para:
+VIII. Los Municipios del Estado de Tabasco, en los términos de las leyes federales y estatales relativas, están facultados para:
 
-Formular, aprobar y administrar la zonificación y planes de desarrollo urbano municipal;
+a) Formular, aprobar y administrar la zonificación y planes de desarrollo urbano municipal;
 
-Participar en la creación y administración de sus reservas territoriales;
+b) Participar en la creación y administración de sus reservas territoriales;
 
-Participar en la formulación de planes de desarrollo regional, los cuales deberán estar en concordancia con los planes generales de la materia. Cuando la Federación o los Estados elaboren proyectos de desarrollo regional deberán asegurar la participación de los municipios;
+c) Participar en la formulación de planes de desarrollo regional, los cuales deberán estar en concordancia con los planes generales de la materia. Cuando la Federación o los Estados elaboren proyectos de desarrollo regional deberán asegurar la participación de los municipios;
 
-Autorizar, controlar y vigilar la utilización del suelo, en el ámbito de su competencia, en sus jurisdicciones territoriales;
+d) Autorizar, controlar y vigilar la utilización del suelo, en el ámbito de su competencia, en sus jurisdicciones territoriales;
 
-Intervenir en la regularización de la tenencia de la tierra urbana;
+e) Intervenir en la regularización de la tenencia de la tierra urbana;
 
-Otorgar licencias y permisos para construcciones;
+f) Otorgar licencias y permisos para construcciones;
 
-Participar en la creación y administración de zonas de reservas ecológicas y en la elaboración y aplicación de programas de ordenamiento en esta materia;
+g) Participar en la creación y administración de zonas de reservas ecológicas y en la elaboración y aplicación de programas de ordenamiento en esta materia;
 
-Intervenir conjuntamente con las autoridades competentes, en la formulación y aplicación de programas de transporte público de pasajeros cuando aquellos afecten su ámbito territorial; e
+h) Intervenir conjuntamente con las autoridades competentes, en la formulación y aplicación de programas de transporte público de pasajeros cuando aquellos afecten su ámbito territorial; e
 
 *REFORMADO, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Celebrar convenios para la administración y custodia de las zonas federales.
+i) Celebrar convenios para la administración y custodia de las zonas federales.
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 13 DE SEPTIEMBRE DE 2013*
 
@@ -2629,7 +2629,7 @@ En lo conducente y de conformidad con los fines señalados en el párrafo tercer
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2013*
 
-Convocar en los términos establecidos por esta Constitución y las leyes respectivas a consultas populares.
+IX. Convocar en los términos establecidos por esta Constitución y las leyes respectivas a consultas populares.
 
 ### Título VII · DE LA RESPONSABILIDAD DE LAS PERSONAS DEDICADAS AL SERVICIO PÚBLICO Y DEL SISTEMA ESTATAL ANTICORRUPCIÓN
 
@@ -2661,13 +2661,13 @@ El Congreso del Estado expedirá la Ley de Responsabilidades de los Servidores P
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 4 DE NOVIEMBRE DE 2023*
 
-Se impondrán, mediante Juicio Político, las sanciones indicadas en esta Constitución a las personas dedicadas al servicio público, cuando en el ejercicio de sus funciones incurran en actos u omisiones que redunden en perjuicio de los intereses públicos fundamentales o de su buen despacho.
+I. Se impondrán, mediante Juicio Político, las sanciones indicadas en esta Constitución a las personas dedicadas al servicio público, cuando en el ejercicio de sus funciones incurran en actos u omisiones que redunden en perjuicio de los intereses públicos fundamentales o de su buen despacho.
 
 No procede el Juicio Político por la mera expresión de ideas; y
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-La comisión de delitos por parte de cualquier persona dedicada al servicio público será perseguida y sancionada en los términos de la Legislación Penal. En ningún caso se requerirá declaración de procedencia por el Congreso del Estado.
+II. La comisión de delitos por parte de cualquier persona dedicada al servicio público será perseguida y sancionada en los términos de la Legislación Penal. En ningún caso se requerirá declaración de procedencia por el Congreso del Estado.
 
 *DEROGADO SEGUNDO PÁRRAFO, P.O. 13 DE OCTUBRE DE 2018*
 
@@ -2811,23 +2811,23 @@ Los poderes Legislativo, Ejecutivo y Judicial del Estado, los Ayuntamientos, as�
 
 Dicha remuneración será determinada anual y equitativamente en los presupuestos de egresos correspondientes, bajo las siguientes bases:
 
-Se considera remuneración o retribución toda percepción en efectivo o en especie, incluyendo dietas, aguinaldos, gratificaciones, premios, recompensas, bonos, estímulos, comisiones, compensaciones y cualquier otra, con excepción de los apoyos y los gastos sujetos a comprobación que sean propios del desarrollo del trabajo y los gastos de viaje en actividades oficiales;
+I. Se considera remuneración o retribución toda percepción en efectivo o en especie, incluyendo dietas, aguinaldos, gratificaciones, premios, recompensas, bonos, estímulos, comisiones, compensaciones y cualquier otra, con excepción de los apoyos y los gastos sujetos a comprobación que sean propios del desarrollo del trabajo y los gastos de viaje en actividades oficiales;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Ninguna persona dedicada al servicio público podrá recibir remuneración por el desempeño de su función, empleo, cargo o comisión, mayor a la establecida en el presupuesto de egresos que corresponda, para las personas titulares de la Presidencia de la República y del Poder Ejecutivo del Estado, respectivamente;
+II. Ninguna persona dedicada al servicio público podrá recibir remuneración por el desempeño de su función, empleo, cargo o comisión, mayor a la establecida en el presupuesto de egresos que corresponda, para las personas titulares de la Presidencia de la República y del Poder Ejecutivo del Estado, respectivamente;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Ninguna persona dedicada al servicio público podrá tener una remuneración igual o mayor que su superior jerárquico, salvo que el excedente sea consecuencia del desempeño de varios empleos públicos, que su remuneración sea producto de las condiciones generales de trabajo, derivado de un trabajo técnico calificado o por especialización en su función, la suma de dichas retribuciones no deberá exceder la mitad de la remuneración establecida en el presupuesto, que corresponda para la persona titular del Poder Ejecutivo del Estado;
+III. Ninguna persona dedicada al servicio público podrá tener una remuneración igual o mayor que su superior jerárquico, salvo que el excedente sea consecuencia del desempeño de varios empleos públicos, que su remuneración sea producto de las condiciones generales de trabajo, derivado de un trabajo técnico calificado o por especialización en su función, la suma de dichas retribuciones no deberá exceder la mitad de la remuneración establecida en el presupuesto, que corresponda para la persona titular del Poder Ejecutivo del Estado;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-No se concederán ni cubrirán jubilaciones, pensiones o haberes de retiro, ni liquidaciones por servicios prestados, como tampoco préstamos o créditos, sin que éstas se encuentren asignadas por la ley, decreto legislativo, contrato colectivo o condiciones generales de trabajo. Estos conceptos no formarán parte de la remuneración. Quedan excluidos los servicios de seguridad que requieren las personas dedicadas al servicio público por razón del cargo desempeñado;
+IV. No se concederán ni cubrirán jubilaciones, pensiones o haberes de retiro, ni liquidaciones por servicios prestados, como tampoco préstamos o créditos, sin que éstas se encuentren asignadas por la ley, decreto legislativo, contrato colectivo o condiciones generales de trabajo. Estos conceptos no formarán parte de la remuneración. Quedan excluidos los servicios de seguridad que requieren las personas dedicadas al servicio público por razón del cargo desempeñado;
 
-Las remuneraciones y sus tabuladores serán públicos, y deberán especificar y diferenciarla totalidad de sus elementos fijos y variables tanto en efectivo como en especie; y
+V. Las remuneraciones y sus tabuladores serán públicos, y deberán especificar y diferenciarla totalidad de sus elementos fijos y variables tanto en efectivo como en especie; y
 
-El Congreso del Estado, expedirá las leyes para hacer efectivo el cumplimiento de las reformas y adiciones previstas en esta Constitución.
+VI. El Congreso del Estado, expedirá las leyes para hacer efectivo el cumplimiento de las reformas y adiciones previstas en esta Constitución.
 
 ###### Artículo 76.
 
@@ -3789,11 +3789,11 @@ Para efectos de dar cumplimiento a lo ordenado en el presente Decreto, el Ejecut
 
 La aplicación de esta reforma constitucional, en lo que respecta a la responsabilidad patrimonial del Estado, implicará un término que no debe exceder al 13 de junio del año 2004, para la adecuación de las disposiciones jurídicas secundarias, en la que se deberán tomar en cuenta los criterios siguientes:
 
-El pago de la indemnización se efectuaría después de seguir los procedimientos para determinar que al particular efectivamente le corresponde dicha indemnización;
+a) El pago de la indemnización se efectuaría después de seguir los procedimientos para determinar que al particular efectivamente le corresponde dicha indemnización;
 
-El pago de la indemnización estará sujeto a la disponibilidad presupuestaria del ejercicio fiscal de que se trate y en caso de insuficiencia, la obligación subsistirá para el siguiente ejercicio fiscal; y
+b) El pago de la indemnización estará sujeto a la disponibilidad presupuestaria del ejercicio fiscal de que se trate y en caso de insuficiencia, la obligación subsistirá para el siguiente ejercicio fiscal; y
 
-Hasta en tanto se expidan las reformas a las leyes secundarias, será exigible por los particulares la responsabilidad patrimonial del Estado, en los términos establecidos en las disposiciones jurídicas anteriores.
+c) Hasta en tanto se expidan las reformas a las leyes secundarias, será exigible por los particulares la responsabilidad patrimonial del Estado, en los términos establecidos en las disposiciones jurídicas anteriores.
 
 **Artículo Quinto.**
 
@@ -3867,9 +3867,9 @@ Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 Para los efectos de lo establecido en el apartado C, fracción I, inciso b) del artículo 9, de esta Constitución y a fin de integrar totalmente el Consejo Estatal, en un plazo no mayor a tres días naturales contados a partir de la publicación del presente Decreto en el Periódico Oficial del Estado el Congreso del Estado procederá a elegir cuatro Consejeros Electorales e igual números de Consejeros Electorales Suplentes Generales; a efectos de permitir en lo posterior, la renovación paulatina de los Consejeros Electorales, por esta única ocasión, se elegirán conforme a las siguientes bases:
 
-Cuatro Consejeros Electorales Propietarios y siete Consejeros Electorales Suplentes Generales, de los cuales tres serán quienes actualmente son Consejeros Electorales suplentes, cuyo mandato concluirá al vencerse el periodo para el que fueron electos; del resto, su mandato concluirá el 31 de diciembre de 2015, y
+a) Cuatro Consejeros Electorales Propietarios y siete Consejeros Electorales Suplentes Generales, de los cuales tres serán quienes actualmente son Consejeros Electorales suplentes, cuyo mandato concluirá al vencerse el periodo para el que fueron electos; del resto, su mandato concluirá el 31 de diciembre de 2015, y
 
-Los Consejeros Electorales y el Consejero Presidente del Consejo Estatal del Instituto Electoral y de Participación Ciudadana de Tabasco, en funciones a la entrada en vigor del presente Decreto, continuarán en su cargo hasta el término de su nombramiento.
+b) Los Consejeros Electorales y el Consejero Presidente del Consejo Estatal del Instituto Electoral y de Participación Ciudadana de Tabasco, en funciones a la entrada en vigor del presente Decreto, continuarán en su cargo hasta el término de su nombramiento.
 
 **Artículo CUARTO.**
 
@@ -3879,21 +3879,21 @@ El Tribunal podrá declarar la nulidad de una elección de Gobernador, de diputa
 
 Son causas de nulidad de la elección de gobernador, de diputado de mayoría relativa en un distrito electoral o de un ayuntamiento en un municipio, cuando en la etapa de preparación de la elección o de la jornada electoral el partido o coalición, cuyos candidatos obtengan la constancia de mayoría incurran en cualquiera de los siguientes hechos:
 
-En forma generalizada se den violaciones sustanciales en el proceso electoral tales como, ejercer violencia física o psicológica de tal manera que provoque temor o afecte la libertad y esos hechos sean determinantes para el resultado de la elección de que se trate, y se demuestre que las mismas fueron determinantes para el resultado de la elección;
+a) En forma generalizada se den violaciones sustanciales en el proceso electoral tales como, ejercer violencia física o psicológica de tal manera que provoque temor o afecte la libertad y esos hechos sean determinantes para el resultado de la elección de que se trate, y se demuestre que las mismas fueron determinantes para el resultado de la elección;
 
-En el caso de utilización, en actividades y actos de precampaña y campaña, de recursos provenientes de actividades ilícitas;
+b) En el caso de utilización, en actividades y actos de precampaña y campaña, de recursos provenientes de actividades ilícitas;
 
-Cuando se excedan los topes para gastos de campaña establecidos en la ley y se demuestre que ello fue determinante para el resultado de la elección;
+c) Cuando se excedan los topes para gastos de campaña establecidos en la ley y se demuestre que ello fue determinante para el resultado de la elección;
 
-Cuando se utilicen recursos públicos o se destinen programas sociales de cualquier ámbito de gobierno para favorecer a determinado partido político y sus candidatos, y se demuestre que ello fue determinante para el resultado de la elección;
+d) Cuando se utilicen recursos públicos o se destinen programas sociales de cualquier ámbito de gobierno para favorecer a determinado partido político y sus candidatos, y se demuestre que ello fue determinante para el resultado de la elección;
 
-Cuando el candidato o fórmula que haya obtenido la mayoría de votos en la elección de que se trate, no reúna los requisitos de elegibilidad;
+e) Cuando el candidato o fórmula que haya obtenido la mayoría de votos en la elección de que se trate, no reúna los requisitos de elegibilidad;
 
-Cuando alguna o algunas de las causales de nulidad de votación que se señalan en la ley, se acrediten en por lo menos el 20% del total de las casillas instaladas en la demarcación territorial de la elección de que se trate;
+f) Cuando alguna o algunas de las causales de nulidad de votación que se señalan en la ley, se acrediten en por lo menos el 20% del total de las casillas instaladas en la demarcación territorial de la elección de que se trate;
 
-Cuando no se instale el 20% o más de las casillas electorales que correspondan al territorio de la elección de que se trate; y
+g) Cuando no se instale el 20% o más de las casillas electorales que correspondan al territorio de la elección de que se trate; y
 
-Las demás que señale la Ley.
+h) Las demás que señale la Ley.
 
 Las causales señaladas no procederán cuando los hechos de las mismas sean imputables a los partidos promoventes o a sus candidatos.
 
@@ -3901,29 +3901,29 @@ Las causales señaladas no procederán cuando los hechos de las mismas sean impu
 
 Las sanciones a que se refiere el artículo 9, apartado A, fracción V, tercer párrafo, de esta Constitución, consistirán, cuando menos en:
 
-No podrá participar en los procesos de selección interna de candidatos que realicen los partidos políticos;
+a) No podrá participar en los procesos de selección interna de candidatos que realicen los partidos políticos;
 
-No será registrado como candidato al cargo de elección popular por el cual realizó dichos actos; y
+b) No será registrado como candidato al cargo de elección popular por el cual realizó dichos actos; y
 
-Será cancelado su registro como candidato.
+c) Será cancelado su registro como candidato.
 
 **Artículo SEXTO.**
 
 Para garantizar la efectividad de las Coaliciones Parciales a que se refiere el artículo 9, Apartado A, fracción I, se establecerán como mínimo en la ley las siguientes bases:
 
-Dos o más partidos podrán postular candidatos en coalición parcial para las elecciones de diputados o ayuntamientos, sin que ello implique la obligación de coaligarse para los demás tipos. Las agrupaciones políticas locales podrán coaligarse con los partidos políticos;
+a) Dos o más partidos podrán postular candidatos en coalición parcial para las elecciones de diputados o ayuntamientos, sin que ello implique la obligación de coaligarse para los demás tipos. Las agrupaciones políticas locales podrán coaligarse con los partidos políticos;
 
-Los partidos políticos y agrupaciones políticas locales que se coaliguen para participar en las elecciones, deberán celebrar y registrar el convenio correspondiente;
+b) Los partidos políticos y agrupaciones políticas locales que se coaliguen para participar en las elecciones, deberán celebrar y registrar el convenio correspondiente;
 
-Independientemente del tipo de elección, convenio y términos que en el mismo adopten los partidos coaligados, cada uno de ellos aparecerá con su propio emblema en la boleta electoral, según la elección de que se trate; los votos se sumarán para el candidato de la coalición y contarán para cada uno de los partidos políticos;
+c) Independientemente del tipo de elección, convenio y términos que en el mismo adopten los partidos coaligados, cada uno de ellos aparecerá con su propio emblema en la boleta electoral, según la elección de que se trate; los votos se sumarán para el candidato de la coalición y contarán para cada uno de los partidos políticos;
 
-En todo caso, cada uno de los partidos coaligados deberá registrar listas propias de candidatos a diputados por el principio de representación proporcional, así como su propia lista de candidatos a regidores por el mismo principio en cada demarcación municipal;
+d) En todo caso, cada uno de los partidos coaligados deberá registrar listas propias de candidatos a diputados por el principio de representación proporcional, así como su propia lista de candidatos a regidores por el mismo principio en cada demarcación municipal;
 
-Ningún partido político podrá participar en más de una coalición, por tipo de elección, en un distrito o demarcación electoral;
+e) Ningún partido político podrá participar en más de una coalición, por tipo de elección, en un distrito o demarcación electoral;
 
-Concluida la etapa de resultados y de declaraciones de validez de las elecciones de ayuntamientos y diputados, terminará automáticamente la coalición por la que se hayan postulado candidatos, en cuyo caso los candidatos a regidores o diputados de la coalición que resultaren electos quedarán comprendidos en el partido político o fracción parlamentaria que en su caso, se haya señalado en el convenio de coalición; y
+f) Concluida la etapa de resultados y de declaraciones de validez de las elecciones de ayuntamientos y diputados, terminará automáticamente la coalición por la que se hayan postulado candidatos, en cuyo caso los candidatos a regidores o diputados de la coalición que resultaren electos quedarán comprendidos en el partido político o fracción parlamentaria que en su caso, se haya señalado en el convenio de coalición; y
 
-Las demás que señale la Ley.
+g) Las demás que señale la Ley.
 
 **Artículo SÉPTIMO.**
 
@@ -4703,9 +4703,9 @@ El Congreso del Estado tendrá un plazo de treinta días naturales posteriores a
 
 Para el caso de las Magistradas y Magistrados integrantes del Pleno del Tribunal Superior de Justicia, Juezas y Jueces, la elección será escalonada, renovándose los cargos establecidos en el párrafo primero del presente transitorio en la elección extraordinaria del año 2025 y la parte restante en la elección del año 2028, conforme a lo siguiente:
 
-Para seleccionar los cargos a renovar en la elección extraordinaria del año 2025, el Consejo de la Judicatura del Estado entregará al Congreso local un listado con la totalidad de cargos de Magistradas y Magistrados, Juezas y Jueces, indicando su adscripción, especialización por materia, género, vacancias, renuncias y retiros programados, y la demás información que se le requiera, y
+a) Para seleccionar los cargos a renovar en la elección extraordinaria del año 2025, el Consejo de la Judicatura del Estado entregará al Congreso local un listado con la totalidad de cargos de Magistradas y Magistrados, Juezas y Jueces, indicando su adscripción, especialización por materia, género, vacancias, renuncias y retiros programados, y la demás información que se le requiera, y
 
-El órgano legislativo determinará los cargos a elegir en cada distrito o región judicial considerando en primer término las vacancias, renuncias y retiros programados. Los cargos restantes serán seleccionados mediante insaculación, tomando como base la renovación de un cincuenta por ciento de los cargos que correspondan a cada especialización por materia.
+b) El órgano legislativo determinará los cargos a elegir en cada distrito o región judicial considerando en primer término las vacancias, renuncias y retiros programados. Los cargos restantes serán seleccionados mediante insaculación, tomando como base la renovación de un cincuenta por ciento de los cargos que correspondan a cada especialización por materia.
 
 El Consejo Estatal del Instituto Electoral y de Participación Ciudadana de Tabasco podrá emitir los acuerdos que estime necesarios para la organización, integración de la estructura, desarrollo, cómputo, vigilancia y fiscalización del proceso electoral extraordinario del año 2025 y para garantizar el cumplimiento de las disposiciones constitucionales y legales aplicables para los procesos electorales estatales, observando los principios de certeza, legalidad, independencia, imparcialidad, máxima publicidad, objetividad y paridad de género. Las y los representantes de los partidos políticos ante el Consejo Estatal no podrán participar en las acciones, actividades y sesiones relacionadas a este proceso.
 

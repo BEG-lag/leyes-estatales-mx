@@ -37,61 +37,61 @@ Se considera de utilidad pública e interés general:
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-La prestación de los servicios públicos de transporte en la Ciudad, cuya obligación original de proporcionarlos corresponde a la Administración Pública, ya sea en forma directa o mediante concesiones o permisos a particulares, en los términos de este ordenamiento y demás disposiciones jurídicas y administrativas aplicables;
+I. La prestación de los servicios públicos de transporte en la Ciudad, cuya obligación original de proporcionarlos corresponde a la Administración Pública, ya sea en forma directa o mediante concesiones o permisos a particulares, en los términos de este ordenamiento y demás disposiciones jurídicas y administrativas aplicables;
 
-El establecimiento, mejoramiento y uso adecuado de las áreas de tránsito peatonal y vehicular, conforme a la jerarquía de movilidad;
+II. El establecimiento, mejoramiento y uso adecuado de las áreas de tránsito peatonal y vehicular, conforme a la jerarquía de movilidad;
 
-La señalización vial y nomenclatura;
-
-*REFORMADA, G.O. 19 DE NOVIEMBRE DE 2019*
-
-La utilización de infraestructura de movilidad, servicios y demás elementos inherentes o incorporados a la vialidad;
+III. La señalización vial y nomenclatura;
 
 *REFORMADA, G.O. 19 DE NOVIEMBRE DE 2019*
 
-La infraestructura de movilidad y equipamiento auxiliar de los servicios públicos de transporte de pasajeros y de carga que garantice la eficiencia en la prestación del servicio; y
+IV. La utilización de infraestructura de movilidad, servicios y demás elementos inherentes o incorporados a la vialidad;
+
+*REFORMADA, G.O. 19 DE NOVIEMBRE DE 2019*
+
+V. La infraestructura de movilidad y equipamiento auxiliar de los servicios públicos de transporte de pasajeros y de carga que garantice la eficiencia en la prestación del servicio; y
 
 *ADICIONADA, G.O. 19 DE NOVIEMBRE DE 2019*
 
-La promoción del acceso de mujeres y niñas a transporte de calidad, seguro y eficiente, fomentando acciones para eliminar la violencia basada en género y el acoso sexual.
+VI. La promoción del acceso de mujeres y niñas a transporte de calidad, seguro y eficiente, fomentando acciones para eliminar la violencia basada en género y el acoso sexual.
 
 ###### Artículo 3.
 
 A falta de disposición expresa en esta Ley se aplicarán de manera supletoria en lo que resulten aplicables, los siguientes ordenamientos legales:
 
-Ley del Régimen Patrimonial y del Servicio Público;
+I. Ley del Régimen Patrimonial y del Servicio Público;
 
-Ley Ambiental de Protección a la Tierra en el Distrito Federal;
+II. Ley Ambiental de Protección a la Tierra en el Distrito Federal;
 
-Ley de Desarrollo Urbano del Distrito Federal;
-
-*REFORMADA, G.O. 23 DE ABRIL DE 2020*
-
-Ley de Procedimiento Administrativo de la Ciudad de México;
-
-Código Penal para el Distrito Federal;
-
-Código Civil para el Distrito Federal;
-
-Código de Procedimientos Penales para el Distrito Federal;
-
-Código de Procedimientos Civiles para el Distrito Federal; y
-
-Reglamento de Verificación Administrativa del Distrito Federal.
-
-Ley de Desarrollo Metropolitano para el Distrito Federal
-
-Ley de Seguridad Privada del Distrito Federal
+III. Ley de Desarrollo Urbano del Distrito Federal;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Ley para la integración al Desarrollo de las Personas con Discapacidad del Distrito Federal;
+IV. Ley de Procedimiento Administrativo de la Ciudad de México;
+
+V. Código Penal para el Distrito Federal;
+
+VI. Código Civil para el Distrito Federal;
+
+VII. Código de Procedimientos Penales para el Distrito Federal;
+
+VIII. Código de Procedimientos Civiles para el Distrito Federal; y
+
+IX. Reglamento de Verificación Administrativa del Distrito Federal.
+
+X. Ley de Desarrollo Metropolitano para el Distrito Federal
+
+XI. Ley de Seguridad Privada del Distrito Federal
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Ley de Cultura Cívica de la Ciudad de México;
+XII. Ley para la integración al Desarrollo de las Personas con Discapacidad del Distrito Federal;
 
-Todas aquellas, que con independencia de las legislaciones aquí señaladas, deberán de entenderse de manera enunciativa más no limitativa, y que se requieran para la aplicación de la ley.
+*REFORMADA, G.O. 23 DE ABRIL DE 2020*
+
+XIII. Ley de Cultura Cívica de la Ciudad de México;
+
+XIV. Todas aquellas, que con independencia de las legislaciones aquí señaladas, deberán de entenderse de manera enunciativa más no limitativa, y que se requieran para la aplicación de la ley.
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
@@ -125,19 +125,19 @@ La Administración Pública proporcionará los medios necesarios para que las pe
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Peatones, prioritariamente personas con discapacidad y personas con movilidad limitada;
+I. Peatones, prioritariamente personas con discapacidad y personas con movilidad limitada;
 
-Ciclistas;
+II. Ciclistas;
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2021*
 
-Personas usuarias del servicio de transporte público de pasajeros;
+III. Personas usuarias del servicio de transporte público de pasajeros;
 
-Prestadores del servicio de transporte público de pasajeros;
+IV. Prestadores del servicio de transporte público de pasajeros;
 
-Prestadores del servicio de transporte de carga y distribución de mercancías; y
+V. Prestadores del servicio de transporte de carga y distribución de mercancías; y
 
-Usuarios de transporte particular automotor.
+VI. Usuarios de transporte particular automotor.
 
 En el ámbito de sus atribuciones, las autoridades en materia de movilidad deben contemplar lo dispuesto en este artículo como referente y fin último en la elaboración de políticas públicas y programas, procurando en todo momento su cumplimiento y protección.
 
@@ -145,25 +145,25 @@ En el ámbito de sus atribuciones, las autoridades en materia de movilidad deben
 
 La Administración Pública al diseñar e implementar las políticas, programas y acciones públicas en materia de movilidad, observarán los principios siguientes:
 
-Seguridad. Privilegiar las acciones de prevención del delito e incidentes de tránsito durante los desplazamientos de la población, con el fin de proteger la integridad física de las personas y evitar la afectación a los bienes públicos y privados;
+I. Seguridad. Privilegiar las acciones de prevención del delito e incidentes de tránsito durante los desplazamientos de la población, con el fin de proteger la integridad física de las personas y evitar la afectación a los bienes públicos y privados;
 
-Accesibilidad. Garantizar que la movilidad esté al alcance de todos, sin discriminación de género, edad, capacidad o condición, a costos accesibles y con información clara y oportuna;
+II. Accesibilidad. Garantizar que la movilidad esté al alcance de todos, sin discriminación de género, edad, capacidad o condición, a costos accesibles y con información clara y oportuna;
 
-Eficiencia. Maximizar los desplazamientos ágiles y asequibles optimizando los recursos disponibles, sin que su diseño y operación produzcan externalidades negativas desproporcionadas a sus beneficios.
+III. Eficiencia. Maximizar los desplazamientos ágiles y asequibles optimizando los recursos disponibles, sin que su diseño y operación produzcan externalidades negativas desproporcionadas a sus beneficios.
 
-Igualdad. Equiparar las oportunidades de la población para alcanzar un efectivo ejercicio de su derecho a la movilidad, poniendo especial énfasis en grupos en desventaja física, social y económica, para reducir mecanismos de exclusión;
+IV. Igualdad. Equiparar las oportunidades de la población para alcanzar un efectivo ejercicio de su derecho a la movilidad, poniendo especial énfasis en grupos en desventaja física, social y económica, para reducir mecanismos de exclusión;
 
-Calidad. Procurar que los componentes del sistema de movilidad cuenten con los requerimientos y las propiedades aceptables para cumplir con su función, producir el menor daño ambiental, ofrecer un espacio apropiado y confortable para las personas y encontrarse en buen estado, en condiciones higiénicas, de seguridad, y con mantenimiento regular, para proporcionar una adecuada experiencia de viaje;
+V. Calidad. Procurar que los componentes del sistema de movilidad cuenten con los requerimientos y las propiedades aceptables para cumplir con su función, producir el menor daño ambiental, ofrecer un espacio apropiado y confortable para las personas y encontrarse en buen estado, en condiciones higiénicas, de seguridad, y con mantenimiento regular, para proporcionar una adecuada experiencia de viaje;
 
-Resiliencia. Lograr que el sistema de movilidad tenga capacidad para soportar situaciones fortuitas o de fuerza mayor, con una recuperación de bajo costo para la sociedad y al medio ambiente;
+VI. Resiliencia. Lograr que el sistema de movilidad tenga capacidad para soportar situaciones fortuitas o de fuerza mayor, con una recuperación de bajo costo para la sociedad y al medio ambiente;
 
-Multimodalidad. Ofrecer a los diferentes grupos de usuarios opciones de servicios y modos de transporte integrados, que proporcionen disponibilidad, velocidad, densidad y accesibilidad que permitan reducir la dependencia del uso del automóvil particular;
+VII. Multimodalidad. Ofrecer a los diferentes grupos de usuarios opciones de servicios y modos de transporte integrados, que proporcionen disponibilidad, velocidad, densidad y accesibilidad que permitan reducir la dependencia del uso del automóvil particular;
 
-Sustentabilidad y bajo carbono. Solucionar los desplazamientos de personas y sus bienes, con los mínimos efectos negativos sobre la calidad de vida y el medio ambiente, al incentivar el uso de transporte público y no motorizado, así como impulsar el uso de tecnologías sustentables en los medios de transporte;
+VIII. Sustentabilidad y bajo carbono. Solucionar los desplazamientos de personas y sus bienes, con los mínimos efectos negativos sobre la calidad de vida y el medio ambiente, al incentivar el uso de transporte público y no motorizado, así como impulsar el uso de tecnologías sustentables en los medios de transporte;
 
-Participación y corresponsabilidad social. Establecer un sistema de movilidad basado en soluciones colectivas, que resuelva los desplazamientos de toda la población y en el que se promuevan nuevos hábitos de movilidad, a través de la aportación de todos los actores sociales, en el ámbito de sus capacidades y responsabilidades, y
+IX. Participación y corresponsabilidad social. Establecer un sistema de movilidad basado en soluciones colectivas, que resuelva los desplazamientos de toda la población y en el que se promuevan nuevos hábitos de movilidad, a través de la aportación de todos los actores sociales, en el ámbito de sus capacidades y responsabilidades, y
 
-Innovación tecnológica. Emplear soluciones apoyadas en tecnología de punta, para almacenar, procesar y distribuir información que permita contar con nuevos sistemas, aplicaciones y servicios que contribuyan a una gestión eficiente, tendiente a la automatización y eliminación del error subjetivo, así como a la reducción de las externalidades negativas de los desplazamientos.
+X. Innovación tecnológica. Emplear soluciones apoyadas en tecnología de punta, para almacenar, procesar y distribuir información que permita contar con nuevos sistemas, aplicaciones y servicios que contribuyan a una gestión eficiente, tendiente a la automatización y eliminación del error subjetivo, así como a la reducción de las externalidades negativas de los desplazamientos.
 
 ###### Artículo 8.
 
@@ -175,359 +175,359 @@ Para aplicación, interpretación y efectos de la presente Ley, se entiende por:
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Administración Pública: Administración Pública de la Ciudad de México;
+I. Administración Pública: Administración Pública de la Ciudad de México;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Alcaldía: Los órganos políticos administrativos en cada una de las demarcaciones territoriales en que se divide la Ciudad de México;
+II. Alcaldía: Los órganos políticos administrativos en cada una de las demarcaciones territoriales en que se divide la Ciudad de México;
 
-Área de transferencia para el transporte: Espacios destinados a la conexión entre los diversos modos de transporte que permiten un adecuado funcionamiento del tránsito peatonal y vehicular;
+III. Área de transferencia para el transporte: Espacios destinados a la conexión entre los diversos modos de transporte que permiten un adecuado funcionamiento del tránsito peatonal y vehicular;
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2021*
 
-Auditoría de movilidad y seguridad vial: Procedimiento sistemático en el que se comprueban las condiciones de seguridad y diseño universal de un proyecto de vialidad existente o nuevo que pueda afectar a las personas usuarias de las vías, del acceso al transporte público y del entorno de movilidad peatonal, con objeto de garantizar desde la primera fase de planeación, que se diseñen con los criterios óptimos para todas las personas y verificando que se mantengan dichos criterios durante las fases de proyecto, construcción y puesta en operación de la misma;
+IV. Auditoría de movilidad y seguridad vial: Procedimiento sistemático en el que se comprueban las condiciones de seguridad y diseño universal de un proyecto de vialidad existente o nuevo que pueda afectar a las personas usuarias de las vías, del acceso al transporte público y del entorno de movilidad peatonal, con objeto de garantizar desde la primera fase de planeación, que se diseñen con los criterios óptimos para todas las personas y verificando que se mantengan dichos criterios durante las fases de proyecto, construcción y puesta en operación de la misma;
 
-Autorregulación: Esquema voluntario que le permite a las empresas llevar a cabo la verificación técnica de los vehículos de carga, previa autorización de la autoridad competente para el cumplimiento de la normatividad vigente;
+V. Autorregulación: Esquema voluntario que le permite a las empresas llevar a cabo la verificación técnica de los vehículos de carga, previa autorización de la autoridad competente para el cumplimiento de la normatividad vigente;
 
-Autorización: Acto administrativo mediante el cual se autoriza a organismos, entidades y órganos político administrativos, la prestación del servicio público de transporte, o a personas físicas o morales la incorporación de infraestructura, elementos o servicios a la vialidad, o bien, el uso y aprovechamiento de estos últimos;
-
-*REFORMADA, G.O. 23 DE ABRIL DE 2020*
-
-Aviso de Inscripción: Acto Administrativo mediante el cual, las Alcaldías registran los elementos, infraestructura y servicios inherentes o incorporados a la vialidad por parte de la Administración Pública y/o particulares;
+VI. Autorización: Acto administrativo mediante el cual se autoriza a organismos, entidades y órganos político administrativos, la prestación del servicio público de transporte, o a personas físicas o morales la incorporación de infraestructura, elementos o servicios a la vialidad, o bien, el uso y aprovechamiento de estos últimos;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Ayudas técnicas: Dispositivos tecnológicos y materiales que permiten habilitar, rehabilitar o compensar una o más limitaciones funcionales, motrices, sensoriales o intelectuales de las personas con discapacidad;
-
-Banco de proyectos: Plataforma informática que permite almacenar, actualizar y consultar documentos técnicos referentes a estudios y proyectos en materia de movilidad y seguridad vial;
-
-Base de Servicio: Espacio físico autorizado a los prestadores del servicio de transporte público de pasajeros o de carga, para el ascenso, descenso, transferencia de usuarios, carga y descarga de mercancía y, en su caso, contratación del servicio;
-
-Bicicleta: Vehículo no motorizado de propulsión humana a través de pedales;
-
-Biciestacionamiento: Espacio físico y/o mobiliario urbano utilizado para sujetar, resguardar y/o custodiar bicicletas por tiempo determinado;
-
-Bloqueo: Es el cierre definido de las vialidades;
-
-Carril Confinado: Superficie de rodadura con dispositivos de delimitación en su perímetro para el uso preferente o exclusivo de servicios de transporte;
-
-Centro de Transferencia Modal: Espacio físico con infraestructura y equipamiento auxiliar de transporte, que sirve de conexión a los usuarios entre dos o más rutas o modos de transporte;
-
-Ciclista: Conductor de un vehículo de tracción humana a través de pedales. Se considera ciclista a aquellos que conducen bicicletas asistidas por motores eléctricos, siempre y cuando ésta desarrolle velocidades de hasta 25 kilómetros por hora. Los menores de doce años a bordo de un vehículo no motorizado serán considerados peatones;
-
-Ciclotaxi: Vehículo de propulsión humana a pedales que puede contar con motor eléctrico para asistir su tracción con el propósito de brindar el servicio público de transporte individual de pasajeros, constituido por una estructura que cuenta con asientos para el conductor y pasajeros y que podrá contar con remolque;
-
-Ciudad: Ciudad de México;
-
-Complementariedad: Característica del Sistema Integrado de Transporte Público, en el que los diversos servicios de transporte de pasajeros se estructuran para generar una sola red que permita a los usuarios tener diversas opciones para sus desplazamientos, teniendo como base el sistema de transporte masivo;
+VII. Aviso de Inscripción: Acto Administrativo mediante el cual, las Alcaldías registran los elementos, infraestructura y servicios inherentes o incorporados a la vialidad por parte de la Administración Pública y/o particulares;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Concesión: Acto administrativo por virtud del cual la Secretaría confiere a una persona física o moral la prestación temporal del servicio de transporte público de pasajeros o de carga, mediante la utilización de bienes del dominio público o privado de la Ciudad;
+VIII. Ayudas técnicas: Dispositivos tecnológicos y materiales que permiten habilitar, rehabilitar o compensar una o más limitaciones funcionales, motrices, sensoriales o intelectuales de las personas con discapacidad;
 
-Concesionario: Persona física o moral que es titular de una concesión otorgada por la Secretaría, para prestar el servicio de transporte público de pasajeros y/o de carga;
+IX. Banco de proyectos: Plataforma informática que permite almacenar, actualizar y consultar documentos técnicos referentes a estudios y proyectos en materia de movilidad y seguridad vial;
 
-Conductor: Toda persona que maneje un vehículo en cualquiera de sus modalidades;
+X. Base de Servicio: Espacio físico autorizado a los prestadores del servicio de transporte público de pasajeros o de carga, para el ascenso, descenso, transferencia de usuarios, carga y descarga de mercancía y, en su caso, contratación del servicio;
 
-Congestionamiento vial: La condición de un flujo vehicular que se ve saturado debido al exceso de demanda de las vías comúnmente en las horas de máxima demanda, produciendo incrementos en los tiempos de viaje, recorridos y consumo excesivo de combustible;
+XI. Bicicleta: Vehículo no motorizado de propulsión humana a través de pedales;
+
+XII. Biciestacionamiento: Espacio físico y/o mobiliario urbano utilizado para sujetar, resguardar y/o custodiar bicicletas por tiempo determinado;
+
+XIII. Bloqueo: Es el cierre definido de las vialidades;
+
+XIV. Carril Confinado: Superficie de rodadura con dispositivos de delimitación en su perímetro para el uso preferente o exclusivo de servicios de transporte;
+
+XV. Centro de Transferencia Modal: Espacio físico con infraestructura y equipamiento auxiliar de transporte, que sirve de conexión a los usuarios entre dos o más rutas o modos de transporte;
+
+XVI. Ciclista: Conductor de un vehículo de tracción humana a través de pedales. Se considera ciclista a aquellos que conducen bicicletas asistidas por motores eléctricos, siempre y cuando ésta desarrolle velocidades de hasta 25 kilómetros por hora. Los menores de doce años a bordo de un vehículo no motorizado serán considerados peatones;
+
+XVII. Ciclotaxi: Vehículo de propulsión humana a pedales que puede contar con motor eléctrico para asistir su tracción con el propósito de brindar el servicio público de transporte individual de pasajeros, constituido por una estructura que cuenta con asientos para el conductor y pasajeros y que podrá contar con remolque;
+
+XVIII. Ciudad: Ciudad de México;
+
+XIX. Complementariedad: Característica del Sistema Integrado de Transporte Público, en el que los diversos servicios de transporte de pasajeros se estructuran para generar una sola red que permita a los usuarios tener diversas opciones para sus desplazamientos, teniendo como base el sistema de transporte masivo;
+
+*REFORMADA, G.O. 23 DE ABRIL DE 2020*
+
+XX. Concesión: Acto administrativo por virtud del cual la Secretaría confiere a una persona física o moral la prestación temporal del servicio de transporte público de pasajeros o de carga, mediante la utilización de bienes del dominio público o privado de la Ciudad;
+
+XXI. Concesionario: Persona física o moral que es titular de una concesión otorgada por la Secretaría, para prestar el servicio de transporte público de pasajeros y/o de carga;
+
+XXII. Conductor: Toda persona que maneje un vehículo en cualquiera de sus modalidades;
+
+XXIII. Congestionamiento vial: La condición de un flujo vehicular que se ve saturado debido al exceso de demanda de las vías comúnmente en las horas de máxima demanda, produciendo incrementos en los tiempos de viaje, recorridos y consumo excesivo de combustible;
 
 *REFORMADA [N. DE E. ADICIONADA], G.O. 23 DE ABRIL DE 2020*
 
-Consejería Jurídica: La Consejería Jurídica y de Servicios Legales de la Ciudad de México;
+XXIV. Consejería Jurídica: La Consejería Jurídica y de Servicios Legales de la Ciudad de México;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Corredor de Transporte: Transporte público de pasajeros colectivo, con operación regulada, controlada y con un recaudo centralizado, que opera de manera preferencial o exclusiva en una vialidad, total o parcialmente confinados, que cuenta con paradas predeterminadas y con una infraestructura para el ascenso y descenso de pasajeros, terminales en su origen y destino, con una organización para la prestación del servicio con personas morales;
+XXV. Corredor de Transporte: Transporte público de pasajeros colectivo, con operación regulada, controlada y con un recaudo centralizado, que opera de manera preferencial o exclusiva en una vialidad, total o parcialmente confinados, que cuenta con paradas predeterminadas y con una infraestructura para el ascenso y descenso de pasajeros, terminales en su origen y destino, con una organización para la prestación del servicio con personas morales;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Corredor Vial Metropolitano: Vialidad que tiene continuidad, longitud y ancho suficientes para concentrar el tránsito de personas y mercancías, comunica a la ciudad con el resto de la zona metropolitana del Valle de México;
+XXVI. Corredor Vial Metropolitano: Vialidad que tiene continuidad, longitud y ancho suficientes para concentrar el tránsito de personas y mercancías, comunica a la ciudad con el resto de la zona metropolitana del Valle de México;
 
-Dictamen: Resultado de la evaluación técnico-jurídica emitida por la autoridad competente, respecto de un asunto sometido a su análisis;
+XXVII. Dictamen: Resultado de la evaluación técnico-jurídica emitida por la autoridad competente, respecto de un asunto sometido a su análisis;
 
-Diseño universal: Diseño de productos, entornos, programas y servicios que pueda (sic) utilizar todas las personas en la mayor medida posible sin necesidad de adaptación ni diseño especializado, dicho diseño no excluirá las ayudas técnicas para grupos particulares de personas con discapacidad cuando se necesite. Esta condición será esencial para el diseño de las vialidades y los servicios de transporte público con el fin de permitir su fácil uso y aprovechamiento por parte de las personas, independientemente de sus condiciones;
+XXVIII. Diseño universal: Diseño de productos, entornos, programas y servicios que pueda (sic) utilizar todas las personas en la mayor medida posible sin necesidad de adaptación ni diseño especializado, dicho diseño no excluirá las ayudas técnicas para grupos particulares de personas con discapacidad cuando se necesite. Esta condición será esencial para el diseño de las vialidades y los servicios de transporte público con el fin de permitir su fácil uso y aprovechamiento por parte de las personas, independientemente de sus condiciones;
 
 *ADICIONADA, G.O. 4 DE AGOSTO DE 2021*
 
-Educación vial: Conjunto de principios, valores, conductas y prácticas que contribuyen a la formación y conocimiento integral de una cultura de la movilidad por parte de peatones, usuarios, ciclistas, conductores y autoridades para garantizar la vida, la integridad física, la seguridad, la responsabilidad, el buen comportamiento y la observancia de los derechos humanos.
+XXVIII Bis. Educación vial: Conjunto de principios, valores, conductas y prácticas que contribuyen a la formación y conocimiento integral de una cultura de la movilidad por parte de peatones, usuarios, ciclistas, conductores y autoridades para garantizar la vida, la integridad física, la seguridad, la responsabilidad, el buen comportamiento y la observancia de los derechos humanos.
 
-Elementos incorporados a la vialidad: Conjunto de objetos adicionados a la vialidad que no forman parte intrínseca de la misma;
+XXIX. Elementos incorporados a la vialidad: Conjunto de objetos adicionados a la vialidad que no forman parte intrínseca de la misma;
 
-Elementos inherentes a la vialidad: Conjunto de objetos que forman parte intrínseca de la vialidad;
+XXX. Elementos inherentes a la vialidad: Conjunto de objetos que forman parte intrínseca de la vialidad;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Entidades: Organismos descentralizados, empresas de participación estatal mayoritaria y fideicomisos públicos;
+XXXI. Entidades: Organismos descentralizados, empresas de participación estatal mayoritaria y fideicomisos públicos;
 
-Equipamiento auxiliar de transporte: Los accesorios directos e indirectos que resulten complementarios a la prestación del servicio de transporte público de pasajeros y de carga, que sean susceptibles de permiso o autorización por parte de la Secretaría;
+XXXII. Equipamiento auxiliar de transporte: Los accesorios directos e indirectos que resulten complementarios a la prestación del servicio de transporte público de pasajeros y de carga, que sean susceptibles de permiso o autorización por parte de la Secretaría;
 
-Estacionamiento: Espacio físico o lugar utilizado para detener, custodiar y/o guardar un vehículo por tiempo determinado;
+XXXIII. Estacionamiento: Espacio físico o lugar utilizado para detener, custodiar y/o guardar un vehículo por tiempo determinado;
 
-Estacionamiento en vía pública: Espacio físico establecido en la vialidad, para detener y desocupar los vehículos, cuando así lo disponga la autoridad se realizará el pago de una tarifa;
+XXXIV. Estacionamiento en vía pública: Espacio físico establecido en la vialidad, para detener y desocupar los vehículos, cuando así lo disponga la autoridad se realizará el pago de una tarifa;
 
-Estacionamiento Público: Espacio físico para satisfacer las necesidades del público en general para el resguardo al público en general, mediante el pago de una tarifa;
+XXXV. Estacionamiento Público: Espacio físico para satisfacer las necesidades del público en general para el resguardo al público en general, mediante el pago de una tarifa;
 
-Estacionamiento Privado: Es aquel espacio físico para satisfacer las necesidades de individuos, instituciones o empresas para el resguardo de vehículos, siempre que el servicio sea gratuito;
+XXXVI. Estacionamiento Privado: Es aquel espacio físico para satisfacer las necesidades de individuos, instituciones o empresas para el resguardo de vehículos, siempre que el servicio sea gratuito;
 
-Externalidades: Efectos indirectos que generan los desplazamientos de personas y bienes y que no se reflejan en los costos de los mismos. Los impactos positivos o negativos pueden afectar tanto aquellos que realizan el viaje como a la sociedad en su conjunto;
+XXXVII. Externalidades: Efectos indirectos que generan los desplazamientos de personas y bienes y que no se reflejan en los costos de los mismos. Los impactos positivos o negativos pueden afectar tanto aquellos que realizan el viaje como a la sociedad en su conjunto;
 
-Externalidades negativas: Efectos indirectos de los desplazamientos que reducen el bienestar de las personas que realizan los viajes y/o a la sociedad en su conjunto. Algunos de estos daños pueden ser: contaminación atmosférica y auditiva, congestionamiento vial, hechos de tránsito, sedentarismo, entre otros;
+XXXVIII. Externalidades negativas: Efectos indirectos de los desplazamientos que reducen el bienestar de las personas que realizan los viajes y/o a la sociedad en su conjunto. Algunos de estos daños pueden ser: contaminación atmosférica y auditiva, congestionamiento vial, hechos de tránsito, sedentarismo, entre otros;
 
-Externalidades positivas: Efectos indirectos de los desplazamientos que generan bienestar a las personas que realizan los viajes y/o a la sociedad en su conjunto. Algunos de estos beneficios pueden ser: uso eficiente del espacio público, revitalización de la vía pública, reducción de hechos de tránsito, eliminación de emisiones al ambiente, entre otros;
+XXXIX. Externalidades positivas: Efectos indirectos de los desplazamientos que generan bienestar a las personas que realizan los viajes y/o a la sociedad en su conjunto. Algunos de estos beneficios pueden ser: uso eficiente del espacio público, revitalización de la vía pública, reducción de hechos de tránsito, eliminación de emisiones al ambiente, entre otros;
 
-Funcionalidad de la vía pública: El uso adecuado y eficiente de la vía pública, generado a través de la interacción de los elementos que la conforman y de la dinámica propia que en ella se desarrolla, para la óptima prestación de los servicios públicos urbanos, la movilidad y la imagen urbana, procurando la seguridad, comodidad y disfrute de todos sus usuarios.
+XL. Funcionalidad de la vía pública: El uso adecuado y eficiente de la vía pública, generado a través de la interacción de los elementos que la conforman y de la dinámica propia que en ella se desarrolla, para la óptima prestación de los servicios públicos urbanos, la movilidad y la imagen urbana, procurando la seguridad, comodidad y disfrute de todos sus usuarios.
 
-Grupo Vulnerable: Sectores de la población que por cierta característica puedan encontrar barreras para ejercer su derecho a la movilidad, tales como población de menores ingresos, población indígena, personas con discapacidad, adultos mayores, mujeres y niños.
+XLI. Grupo Vulnerable: Sectores de la población que por cierta característica puedan encontrar barreras para ejercer su derecho a la movilidad, tales como población de menores ingresos, población indígena, personas con discapacidad, adultos mayores, mujeres y niños.
 
-Hecho de tránsito: Evento producido por el tránsito vehicular, en el que interviene por lo menos un vehículo, causando lesiones o muerte de personas y/o daños materiales;
+XLII. Hecho de tránsito: Evento producido por el tránsito vehicular, en el que interviene por lo menos un vehículo, causando lesiones o muerte de personas y/o daños materiales;
 
-Impacto de movilidad: Influencia o alteración en los desplazamientos de personas y bienes que causa una obra privada en el entorno en el que se ubica;
+XLIII. Impacto de movilidad: Influencia o alteración en los desplazamientos de personas y bienes que causa una obra privada en el entorno en el que se ubica;
 
-Infraestructura: Conjunto de elementos con que cuenta la vialidad que tienen una finalidad de beneficio general, y que permiten su mejor funcionamiento e imagen urbana;
+XLIV. Infraestructura: Conjunto de elementos con que cuenta la vialidad que tienen una finalidad de beneficio general, y que permiten su mejor funcionamiento e imagen urbana;
 
-Infraestructura para la movilidad: Infraestructura especial que permite el desplazamiento de personas y bienes, así como el funcionamiento de los sistemas de transporte público;
+XLV. Infraestructura para la movilidad: Infraestructura especial que permite el desplazamiento de personas y bienes, así como el funcionamiento de los sistemas de transporte público;
 
 *ADICIONADA, G.O. 4 DE AGOSTO DE 2021*
 
-Ingresos no tarifarios: Aquellos relativos al Sistema Integrado de Transporte Público, que se originan por el cobro de bienes y servicios complementarios a los de transporte y que pueden ser incluidos en los ingresos que se integran en la cámara de compensación;
+XLV Bis. Ingresos no tarifarios: Aquellos relativos al Sistema Integrado de Transporte Público, que se originan por el cobro de bienes y servicios complementarios a los de transporte y que pueden ser incluidos en los ingresos que se integran en la cámara de compensación;
 
-Instituto: Instituto de Verificación Administrativa del Distrito Federal;
+XLVI. Instituto: Instituto de Verificación Administrativa del Distrito Federal;
 
 *ADICIONADA, G.O. 4 DE AGOSTO DE 2021*
 
-Institución de Seguros: Sociedad anónima autorizada para organizarse y operar conforme a la Ley de Instituciones de Seguros y Fianzas, reconocida por la Comisión Nacional de Seguros y Fianzas, en los términos y para los efectos previstos en la legislación aplicable en la materia, siendo su objeto la realización de operaciones en los términos de dicha Ley;
+XLVI Bis. Institución de Seguros: Sociedad anónima autorizada para organizarse y operar conforme a la Ley de Instituciones de Seguros y Fianzas, reconocida por la Comisión Nacional de Seguros y Fianzas, en los términos y para los efectos previstos en la legislación aplicable en la materia, siendo su objeto la realización de operaciones en los términos de dicha Ley;
 
-Itinerario: Recorrido o trayecto determinado que realizan las unidades de transporte público de pasajeros;
-
-*REFORMADA, G.O. 23 DE ABRIL DE 2020*
-
-Lanzadera: Espacio físico para el estacionamiento momentáneo de unidades del transporte público, mientras se libera la zona de maniobras de ascenso y descenso en los centros de transferencia modal o bases de servicio;
+XLVII. Itinerario: Recorrido o trayecto determinado que realizan las unidades de transporte público de pasajeros;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Licencia de conducir: Documento que concede la Secretaría a una persona física y que lo autoriza para conducir un vehículo motorizado, previo cumplimiento de los requisitos establecidos en esta Ley y demás ordenamientos jurídicos y administrativos;
+XLVIII. Lanzadera: Espacio físico para el estacionamiento momentáneo de unidades del transporte público, mientras se libera la zona de maniobras de ascenso y descenso en los centros de transferencia modal o bases de servicio;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Ley: La Ley de Movilidad de la Ciudad de México;
+XLIX. Licencia de conducir: Documento que concede la Secretaría a una persona física y que lo autoriza para conducir un vehículo motorizado, previo cumplimiento de los requisitos establecidos en esta Ley y demás ordenamientos jurídicos y administrativos;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Manifestación: Concentración humana generalmente al aire libre, incluyéndose en esta la marcha y plantón;
+L. Ley: La Ley de Movilidad de la Ciudad de México;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Marcha: Cualquier desplazamiento organizado, de un conjunto de individuos por la vialidad hacia un lugar determinado;
+LI. Manifestación: Concentración humana generalmente al aire libre, incluyéndose en esta la marcha y plantón;
+
+*REFORMADA, G.O. 23 DE ABRIL DE 2020*
+
+LII. Marcha: Cualquier desplazamiento organizado, de un conjunto de individuos por la vialidad hacia un lugar determinado;
 
 *REFORMADA, G.O. 27 DE AGOSTO DE 2025*
 
-Motocicleta: Vehículo motorizado que utiliza manubrio para su conducción, con dos o más ruedas, que está equipado con motor eléctrico que proporciona una potencia continua nominal mayor a 1 KW (1.34HP) o de combustión interna de dos o cuatro tiempos, con un cilindraje a partir de cuarenta y nueve centímetros cúbicos de desplazamiento, o que alcance velocidades superiores a los 25 kilómetros por hora;
+LIII. Motocicleta: Vehículo motorizado que utiliza manubrio para su conducción, con dos o más ruedas, que está equipado con motor eléctrico que proporciona una potencia continua nominal mayor a 1 KW (1.34HP) o de combustión interna de dos o cuatro tiempos, con un cilindraje a partir de cuarenta y nueve centímetros cúbicos de desplazamiento, o que alcance velocidades superiores a los 25 kilómetros por hora;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Motociclista: Persona que conduce una motocicleta;
+LIV. Motociclista: Persona que conduce una motocicleta;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Movilidad: Conjunto de desplazamientos de personas y bienes que se realizan a través de diversos modos de transporte, que se llevan a cabo para que la sociedad pueda satisfacer sus necesidades y acceder a las oportunidades de trabajo, educación, salud, recreación y demás que ofrece la Ciudad;
+LV. Movilidad: Conjunto de desplazamientos de personas y bienes que se realizan a través de diversos modos de transporte, que se llevan a cabo para que la sociedad pueda satisfacer sus necesidades y acceder a las oportunidades de trabajo, educación, salud, recreación y demás que ofrece la Ciudad;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Movilidad no motorizada: Desplazamientos realizados a pie y a través de vehículos no motorizados;
+LVI. Movilidad no motorizada: Desplazamientos realizados a pie y a través de vehículos no motorizados;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Nomenclatura: Conjunto de elementos y objetos visuales que se colocan en la vialidad para indicar los nombres de las colonias, pueblos, barrios, vías y espacios públicos de la Ciudad, con el propósito de su identificación por parte de las personas;
+LVII. Nomenclatura: Conjunto de elementos y objetos visuales que se colocan en la vialidad para indicar los nombres de las colonias, pueblos, barrios, vías y espacios públicos de la Ciudad, con el propósito de su identificación por parte de las personas;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Parque vehicular: Conjunto de unidades vehiculares destinados a la prestación de servicios de transporte;
+LVIII. Parque vehicular: Conjunto de unidades vehiculares destinados a la prestación de servicios de transporte;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Peatón: Persona que transita por la vialidad a pie y/o que utiliza de ayudas técnicas por su condición de discapacidad o movilidad limitada, así como en patines, patineta u otros vehículos recreativos no motorizados; incluye menores de doce años a bordo de un vehículo no motorizado;
+LIX. Peatón: Persona que transita por la vialidad a pie y/o que utiliza de ayudas técnicas por su condición de discapacidad o movilidad limitada, así como en patines, patineta u otros vehículos recreativos no motorizados; incluye menores de doce años a bordo de un vehículo no motorizado;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Permisionario: Persona física o moral que al amparo de un permiso otorgado por la Secretaría, realiza la prestación del servicio público, privado, mercantil o particular de transporte de pasajeros o de carga, sujetándose a las disposiciones de la presente Ley;
+LX. Permisionario: Persona física o moral que al amparo de un permiso otorgado por la Secretaría, realiza la prestación del servicio público, privado, mercantil o particular de transporte de pasajeros o de carga, sujetándose a las disposiciones de la presente Ley;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Permiso: Acto administrativo por virtud del cual, la Secretaría confiere a una persona física o moral la prestación temporal del servicio de transporte público, privado, mercantil y particular de pasajeros o de carga;
+LXI. Permiso: Acto administrativo por virtud del cual, la Secretaría confiere a una persona física o moral la prestación temporal del servicio de transporte público, privado, mercantil y particular de pasajeros o de carga;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Permiso para conducir: Documento que concede la Secretaría a una persona física mayor de quince y menor de dieciocho años de edad y que lo autoriza para conducir un vehículo motorizado, previo cumplimiento de los requisitos establecidos en esta Ley y demás ordenamientos jurídicos y administrativos;
+LXII. Permiso para conducir: Documento que concede la Secretaría a una persona física mayor de quince y menor de dieciocho años de edad y que lo autoriza para conducir un vehículo motorizado, previo cumplimiento de los requisitos establecidos en esta Ley y demás ordenamientos jurídicos y administrativos;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Personas con movilidad limitada: Personas que de forma temporal o permanente, debido a enfermedad, edad, accidente o alguna otra condición, realizan un desplazamiento lento, difícil o desequilibrado. Incluye a niños, mujeres en periodo de gestación, adultos mayores, adultos que transitan con niños pequeños, personas con discapacidad, personas con equipaje o paquetes;
+LXIII. Personas con movilidad limitada: Personas que de forma temporal o permanente, debido a enfermedad, edad, accidente o alguna otra condición, realizan un desplazamiento lento, difícil o desequilibrado. Incluye a niños, mujeres en periodo de gestación, adultos mayores, adultos que transitan con niños pequeños, personas con discapacidad, personas con equipaje o paquetes;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Persona titular de la Jefatura de Gobierno: La Jefa o Jefe de Gobierno de la Ciudad de México;
+LXIV. Persona titular de la Jefatura de Gobierno: La Jefa o Jefe de Gobierno de la Ciudad de México;
 
 *ADICIONADA, G.O. 4 DE AGOSTO DE 2021*
 
-Perspectiva de Género: la metodología y los mecanismos que permiten identificar, cuestionar y valorar la discriminación, desigualdad y exclusión de las mujeres, que se pretende justificar con base en las diferencias biológicas entre mujeres y hombres, así como las acciones que deben emprenderse para actuar sobre los factores de género y crear las condiciones de cambio que permitan avanzar en la construcción de la igualdad de género;
+LXIV Bis. Perspectiva de Género: la metodología y los mecanismos que permiten identificar, cuestionar y valorar la discriminación, desigualdad y exclusión de las mujeres, que se pretende justificar con base en las diferencias biológicas entre mujeres y hombres, así como las acciones que deben emprenderse para actuar sobre los factores de género y crear las condiciones de cambio que permitan avanzar en la construcción de la igualdad de género;
 
-Plantón: Grupo de individuos que se congrega y permanece cierto tiempo en un lugar público determinado;
-
-*ADICIONADA, G.O. 4 DE AGOSTO DE 2021*
-
-Póliza de Seguro: Documento emitido por una Institución de Seguros, que ampara el contrato de seguro en el que dicha Institución se obliga, mediante una prima, a resarcir un daño o a pagar una suma de dinero al verificarse la eventualidad prevista en dicho contrato.
-
-Promovente: Persona física o moral, con personalidad jurídica, que solicita autorización del impacto de movilidad, y que somete a consideración de la Secretaría las solicitudes de factibilidad de movilidad, informe preventivo y las manifestaciones de impacto de movilidad que correspondan;
-
-*REFORMADA, G.O. 23 DE ABRIL DE 2020*
-
-Registro: Acto administrativo mediante el cual la Secretaría inscribe la situación jurídica de los vehículos, los titulares y el transporte local de pasajeros y carga, incluyendo la actualización de la transmisión de propiedad y demás actos jurídicos que conforme a la ley deban registrarse;
-
-*REFORMADA, G.O. 23 DE ABRIL DE 2020*
-
-Reglamento: El Reglamento de la Ley de Movilidad de la Ciudad de México;
+LXV. Plantón: Grupo de individuos que se congrega y permanece cierto tiempo en un lugar público determinado;
 
 *ADICIONADA, G.O. 4 DE AGOSTO DE 2021*
 
-Reglamento de Tránsito: Reglamento de Tránsito de la Ciudad de México;
+LXV Bis. Póliza de Seguro: Documento emitido por una Institución de Seguros, que ampara el contrato de seguro en el que dicha Institución se obliga, mediante una prima, a resarcir un daño o a pagar una suma de dinero al verificarse la eventualidad prevista en dicho contrato.
 
-Reincidencia: La comisión de dos o más infracciones establecidas en la presente Ley o sus reglamentos, en un periodo no mayor de seis meses;
-
-Remolque: Vehículo no dotado de medios de propulsión y destinado a ser llevado por otro vehículo. Para efectos de esta Ley los remolques y casas rodantes que dependan de un vehículo motorizado serán registrados como vehículos independientes;
-
-Revista vehicular: Es la revisión documental y la inspección física y mecánica de las unidades, equipamiento auxiliar de las unidades de transporte de pasajeros y carga, a fin de comprobar el cumplimiento de las disposiciones en materia de seguridad, equipo, aditamentos, sistemas y en general, las condiciones de operación y especificaciones técnicas para la óptima prestación del servicio;
+LXVI. Promovente: Persona física o moral, con personalidad jurídica, que solicita autorización del impacto de movilidad, y que somete a consideración de la Secretaría las solicitudes de factibilidad de movilidad, informe preventivo y las manifestaciones de impacto de movilidad que correspondan;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Secretaría: La Secretaría de Movilidad de la Ciudad de México;
+LXVII. Registro: Acto administrativo mediante el cual la Secretaría inscribe la situación jurídica de los vehículos, los titulares y el transporte local de pasajeros y carga, incluyendo la actualización de la transmisión de propiedad y demás actos jurídicos que conforme a la ley deban registrarse;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Secretaría de Desarrollo Urbano: La Secretaría de Desarrollo Urbano y Vivienda de la Ciudad de México;
+LXVIII. Reglamento: El Reglamento de la Ley de Movilidad de la Ciudad de México;
+
+*ADICIONADA, G.O. 4 DE AGOSTO DE 2021*
+
+LXVIII Bis. Reglamento de Tránsito: Reglamento de Tránsito de la Ciudad de México;
+
+LXIX. Reincidencia: La comisión de dos o más infracciones establecidas en la presente Ley o sus reglamentos, en un periodo no mayor de seis meses;
+
+LXX. Remolque: Vehículo no dotado de medios de propulsión y destinado a ser llevado por otro vehículo. Para efectos de esta Ley los remolques y casas rodantes que dependan de un vehículo motorizado serán registrados como vehículos independientes;
+
+LXXI. Revista vehicular: Es la revisión documental y la inspección física y mecánica de las unidades, equipamiento auxiliar de las unidades de transporte de pasajeros y carga, a fin de comprobar el cumplimiento de las disposiciones en materia de seguridad, equipo, aditamentos, sistemas y en general, las condiciones de operación y especificaciones técnicas para la óptima prestación del servicio;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Secretaría de Educación: La Secretaría de Educación, Ciencia, Tecnología e Innovación de la Ciudad de México;
+LXXII. Secretaría: La Secretaría de Movilidad de la Ciudad de México;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Secretaría de Finanzas: La Secretaría de Administración y Finanzas de la Ciudad de México;
+LXXIII. Secretaría de Desarrollo Urbano: La Secretaría de Desarrollo Urbano y Vivienda de la Ciudad de México;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Secretaría del Medio Ambiente: La Secretaría del Medio Ambiente de la Ciudad de México;
+LXXIV. Secretaría de Educación: La Secretaría de Educación, Ciencia, Tecnología e Innovación de la Ciudad de México;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Secretaría de Obras: La Secretaría de Obras y Servicios de la Ciudad de México;
+LXXV. Secretaría de Finanzas: La Secretaría de Administración y Finanzas de la Ciudad de México;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Seguridad Ciudadana: La Secretaría de Seguridad Ciudadana de la Ciudad de México;
+LXXVI. Secretaría del Medio Ambiente: La Secretaría del Medio Ambiente de la Ciudad de México;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Seguridad Vial: Conjunto de políticas y sistemas orientados a la prevención de hechos de tránsito;
+LXXVII. Secretaría de Obras: La Secretaría de Obras y Servicios de la Ciudad de México;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Señalización Vial: Conjunto de elementos y objetos visuales de contenido informativo, indicativo, restrictivo, preventivo, prohibitivo o de cualquier otro carácter, que se colocan en la infraestructura vial;
+LXXVIII. Seguridad Ciudadana: La Secretaría de Seguridad Ciudadana de la Ciudad de México;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Servicios Auxiliares o Conexos: Son todos los bienes muebles o inmuebles e infraestructura que resulten complementarios a la prestación del servicio de transporte público, previstos por esta Ley y sus reglamentos y que son susceptibles de autorización, permiso o concesión a particulares;
+LXXIX. Seguridad Vial: Conjunto de políticas y sistemas orientados a la prevención de hechos de tránsito;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Servicio Mercantil de Transporte: Es la actividad mediante la cual previa la obtención del permiso otorgado por la Secretaría y la acreditación legal ante las autoridades fiscales o administrativas correspondientes, las personas físicas o morales debidamente registradas proporcionan servicios de transporte, siempre y cuando no esté considerado como público;
+LXXX. Señalización Vial: Conjunto de elementos y objetos visuales de contenido informativo, indicativo, restrictivo, preventivo, prohibitivo o de cualquier otro carácter, que se colocan en la infraestructura vial;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Servicio Metropolitano de Transporte: Es el que se presta entre la Ciudad de México y sus zonas conurbadas en cualquiera de sus modalidades, con sujeción a las disposiciones del presente ordenamiento y de las demás disposiciones jurídicas aplicables en las entidades federativas involucradas;
+LXXXI. Servicios Auxiliares o Conexos: Son todos los bienes muebles o inmuebles e infraestructura que resulten complementarios a la prestación del servicio de transporte público, previstos por esta Ley y sus reglamentos y que son susceptibles de autorización, permiso o concesión a particulares;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Servicio Particular de Transporte: Es la actividad por virtud de la cual, mediante el registro correspondiente ante la Administración Pública, las personas físicas o morales satisfacen sus necesidades de transporte, de pasajeros o de carga, siempre que tengan como fin, el desarrollo de sus actividades personales o el cumplimiento de su objeto social y en tanto no impliquen un fin lucrativo o de carácter comercial;
+LXXXII. Servicio Mercantil de Transporte: Es la actividad mediante la cual previa la obtención del permiso otorgado por la Secretaría y la acreditación legal ante las autoridades fiscales o administrativas correspondientes, las personas físicas o morales debidamente registradas proporcionan servicios de transporte, siempre y cuando no esté considerado como público;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Servicio Privado de Transporte: Es la actividad por virtud de la cual, mediante el permiso otorgado por la Secretaría, las personas físicas o morales satisfacen sus necesidades de transporte de pasajeros o de carga, relacionadas directamente ya sea con el cumplimiento de su objeto social o con la realización de actividades comerciales, sean éstas de carácter transitorio o permanente y que no se ofrece al público en general;
+LXXXIII. Servicio Metropolitano de Transporte: Es el que se presta entre la Ciudad de México y sus zonas conurbadas en cualquiera de sus modalidades, con sujeción a las disposiciones del presente ordenamiento y de las demás disposiciones jurídicas aplicables en las entidades federativas involucradas;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Servicio Privado de Transporte de Seguridad Privada: Es la actividad por virtud de la cual, los prestadores de servicios de seguridad privada en términos de lo dispuesto en la Ley de Seguridad Privada del Distrito Federal, satisfacen necesidades de transporte relacionadas con el cumplimiento de su objeto social o con actividades autorizadas;
+LXXXIV. Servicio Particular de Transporte: Es la actividad por virtud de la cual, mediante el registro correspondiente ante la Administración Pública, las personas físicas o morales satisfacen sus necesidades de transporte, de pasajeros o de carga, siempre que tengan como fin, el desarrollo de sus actividades personales o el cumplimiento de su objeto social y en tanto no impliquen un fin lucrativo o de carácter comercial;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Servicio de Transporte Público: Es la actividad a través de la cual, la Administración Pública satisface las necesidades de transporte de pasajeros o carga, por si, a través de Entidades, concesionarios o mediante permisos en los casos que establece la Ley y que se ofrece en forma continua, uniforme, regular, permanente e ininterrumpida a persona indeterminada o al público en general, mediante diversos medios;
+LXXXV. Servicio Privado de Transporte: Es la actividad por virtud de la cual, mediante el permiso otorgado por la Secretaría, las personas físicas o morales satisfacen sus necesidades de transporte de pasajeros o de carga, relacionadas directamente ya sea con el cumplimiento de su objeto social o con la realización de actividades comerciales, sean éstas de carácter transitorio o permanente y que no se ofrece al público en general;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Sistema de Movilidad: Conjunto de elementos y recursos relacionados, cuya estructura e interacción permiten el desplazamiento de personas y bienes; y todos aquellos que se relacionen directa o indirectamente con la movilidad;
+LXXXVI. Servicio Privado de Transporte de Seguridad Privada: Es la actividad por virtud de la cual, los prestadores de servicios de seguridad privada en términos de lo dispuesto en la Ley de Seguridad Privada del Distrito Federal, satisfacen necesidades de transporte relacionadas con el cumplimiento de su objeto social o con actividades autorizadas;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Sistema de Transporte Individual en Bicicleta Pública: Conjunto de elementos, que incluye bicicletas, estaciones, equipo tecnológico, entre otros, para prestar el servicio de transporte individual en bicicleta pública de uso compartido al que se accede mediante membresía. Este servicio funge como complemento al Sistema Integrado de Transporte Público para satisfacer la demanda de viajes cortos en la ciudad de manera eficiente;
+LXXXVII. Servicio de Transporte Público: Es la actividad a través de la cual, la Administración Pública satisface las necesidades de transporte de pasajeros o carga, por si, a través de Entidades, concesionarios o mediante permisos en los casos que establece la Ley y que se ofrece en forma continua, uniforme, regular, permanente e ininterrumpida a persona indeterminada o al público en general, mediante diversos medios;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Sistema Integrado de Transporte Público: Conjunto de servicios de transporte público de pasajeros que están articulados de manera física, operacional, informativa, de imagen y que tienen un mismo medio de pago;
+LXXXVIII. Sistema de Movilidad: Conjunto de elementos y recursos relacionados, cuya estructura e interacción permiten el desplazamiento de personas y bienes; y todos aquellos que se relacionen directa o indirectamente con la movilidad;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Tarifa: Es el pago unitario previamente autorizado que realizan los usuarios por la prestación de un servicio;
+LXXXIX. Sistema de Transporte Individual en Bicicleta Pública: Conjunto de elementos, que incluye bicicletas, estaciones, equipo tecnológico, entre otros, para prestar el servicio de transporte individual en bicicleta pública de uso compartido al que se accede mediante membresía. Este servicio funge como complemento al Sistema Integrado de Transporte Público para satisfacer la demanda de viajes cortos en la ciudad de manera eficiente;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Tarifa Preferencial: Pago unitario a un precio menor que realizan los usuarios por la prestación del servicio de transporte de pasajeros que será autorizado tomando en cuenta las condiciones particulares de grupos específicos de usuarios;
+XC. Sistema Integrado de Transporte Público: Conjunto de servicios de transporte público de pasajeros que están articulados de manera física, operacional, informativa, de imagen y que tienen un mismo medio de pago;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Tarifa especial: Pago unitario a un precio menor que realizan los usuarios por la prestación del servicio de transporte de pasajeros que será autorizado por eventos de fuerza mayor;
+XCI. Tarifa: Es el pago unitario previamente autorizado que realizan los usuarios por la prestación de un servicio;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Tarifa promocional: Pago unitario a un precio menor que realizan los usuarios que será autorizado para permitir que los usuarios se habitúen a un nuevo servicio de transporte;
+XCII. Tarifa Preferencial: Pago unitario a un precio menor que realizan los usuarios por la prestación del servicio de transporte de pasajeros que será autorizado tomando en cuenta las condiciones particulares de grupos específicos de usuarios;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Taxi: Vehículo destinado al servicio de transporte público individual de pasajeros;
+XCIII. Tarifa especial: Pago unitario a un precio menor que realizan los usuarios por la prestación del servicio de transporte de pasajeros que será autorizado por eventos de fuerza mayor;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Tecnologías sustentables: Tecnologías que incluyen productos, dispositivos, servicios y procesos amigables con el medio ambiente que reducen o eliminan el impacto al entorno a través del incremento de la eficiencia en el uso de recursos, mejoras en el desempeño y reducción de emisiones contaminantes;
+XCIV. Tarifa promocional: Pago unitario a un precio menor que realizan los usuarios que será autorizado para permitir que los usuarios se habitúen a un nuevo servicio de transporte;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Transferencia modal: Cambio de un modo de transporte a otro que realiza una persona para continuar con un desplazamiento;
+XCV. Taxi: Vehículo destinado al servicio de transporte público individual de pasajeros;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Transporte de uso particular: Vehículo destinado a satisfacer necesidades de movilidad propias y que no presta ningún tipo de servicio;
+XCVI. Tecnologías sustentables: Tecnologías que incluyen productos, dispositivos, servicios y procesos amigables con el medio ambiente que reducen o eliminan el impacto al entorno a través del incremento de la eficiencia en el uso de recursos, mejoras en el desempeño y reducción de emisiones contaminantes;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Unidad: Todo vehículo autorizado para prestar el servicio de transporte en los términos de esta Ley y sus reglamentos;
+XCVII. Transferencia modal: Cambio de un modo de transporte a otro que realiza una persona para continuar con un desplazamiento;
+
+*REFORMADA, G.O. 23 DE ABRIL DE 2020*
+
+XCVIII. Transporte de uso particular: Vehículo destinado a satisfacer necesidades de movilidad propias y que no presta ningún tipo de servicio;
+
+*REFORMADA, G.O. 23 DE ABRIL DE 2020*
+
+XCIX. Unidad: Todo vehículo autorizado para prestar el servicio de transporte en los términos de esta Ley y sus reglamentos;
 
 *REFORMADA [N. DE E. ADICIONADA], G.O. 23 DE ABRIL DE 2020*
 
-Unidad de Medida y Actualización de la Ciudad de México vigente: El valor expresado en pesos que se utilizará, de manera individual o por múltiplos de ésta, para determinar sanciones y multas administrativas, conceptos de pago y montos de referencia, previstos en las normas locales vigentes de la Ciudad de México;
+C. Unidad de Medida y Actualización de la Ciudad de México vigente: El valor expresado en pesos que se utilizará, de manera individual o por múltiplos de ésta, para determinar sanciones y multas administrativas, conceptos de pago y montos de referencia, previstos en las normas locales vigentes de la Ciudad de México;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Usuario: Todas las personas que realizan desplazamientos haciendo uso del sistema de movilidad;
+CI. Usuario: Todas las personas que realizan desplazamientos haciendo uso del sistema de movilidad;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Vehículo: Todo medio autopropulsado que se usa para transportar personas o bienes;
+CII. Vehículo: Todo medio autopropulsado que se usa para transportar personas o bienes;
 
 *REFORMADA, G.O. 27 DE AGOSTO DE 2025*
 
-Vehículo motorizado: Aquellos vehículos de transporte terrestre de pasajeros o carga, que para su tracción dependen de un motor de combustión interna, eléctrica, o de cualquier otra tecnología que le proporciona una velocidad superior a 25 kilómetros por hora;
+CIII. Vehículo motorizado: Aquellos vehículos de transporte terrestre de pasajeros o carga, que para su tracción dependen de un motor de combustión interna, eléctrica, o de cualquier otra tecnología que le proporciona una velocidad superior a 25 kilómetros por hora;
 
 *ADICIONADA, G.O. 27 DE AGOSTO DE 2025*
 
-Vehículo Motorizado Eléctrico Personal (VEMEPE): Vehículo que para su conducción, cuenta con acelerador independiente, tiene dos o más ruedas y está equipado con un motor eléctrico cuya velocidad máxima excede los 25 kilómetros por hora. Su motor tiene una potencia continua nominal a partir de 250 watts y hasta 1 KW (1.34 HP).
+CIII Bis. Vehículo Motorizado Eléctrico Personal (VEMEPE): Vehículo que para su conducción, cuenta con acelerador independiente, tiene dos o más ruedas y está equipado con un motor eléctrico cuya velocidad máxima excede los 25 kilómetros por hora. Su motor tiene una potencia continua nominal a partir de 250 watts y hasta 1 KW (1.34 HP).
 
 Se clasifica en:
 
@@ -537,15 +537,15 @@ Tipo B: Con peso mayor a 35 kilogramos y hasta 350 kilogramos.
 
 *REFORMADA, G.O. 27 DE AGOSTO DE 2025*
 
-Vehículo no motorizado: Vehículo de tracción humana como bicicleta, monociclo, triciclo, cuatriciclo; vehículos recreativos como patines, patinetas y monopatines; incluye aquellos asistidos por motor de baja potencia no susceptible de alcanzar velocidades mayores a veinticinco kilómetros por hora, y los que son utilizados por personas con discapacidad.
+CIV. Vehículo no motorizado: Vehículo de tracción humana como bicicleta, monociclo, triciclo, cuatriciclo; vehículos recreativos como patines, patinetas y monopatines; incluye aquellos asistidos por motor de baja potencia no susceptible de alcanzar velocidades mayores a veinticinco kilómetros por hora, y los que son utilizados por personas con discapacidad.
 
 *REFORMADA [N. DE E. REUBICADA Y REPUBLICADA], G.O. 23 DE ABRIL DE 2020*
 
-Vía pública: Todo espacio de uso común destinado al tránsito de peatones y vehículos; así como a la prestación de servicios públicos y colocación de mobiliario urbano; y
+CV. Vía pública: Todo espacio de uso común destinado al tránsito de peatones y vehículos; así como a la prestación de servicios públicos y colocación de mobiliario urbano; y
 
 *REFORMADA [N. DE E. Y REUBICADA], G.O. 23 DE ABRIL DE 2020*
 
-Vialidad: Conjunto integrado de vías de uso común que conforman la traza urbana de la ciudad, cuya función es facilitar el tránsito eficiente y seguro de personas y vehículos; (sic)
+CVI. Vialidad: Conjunto integrado de vías de uso común que conforman la traza urbana de la ciudad, cuya función es facilitar el tránsito eficiente y seguro de personas y vehículos; (sic)
 
 #### Capítulo II · DE LAS AUTORIDADES COMPETENTES
 
@@ -555,35 +555,35 @@ Vialidad: Conjunto integrado de vías de uso común que conforman la traza urban
 
 Corresponde a la persona titular de la Jefatura de Gobierno, en su calidad de titular de la Administración Pública en los términos señalados por el artículo 122 de la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política de la Ciudad de México y la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México, la aplicación de la presente Ley a través de:
 
-La Secretaría;
+I. La Secretaría;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Seguridad Ciudadana;
+II. Seguridad Ciudadana;
 
-Secretaría de Desarrollo Urbano;
+III. Secretaría de Desarrollo Urbano;
 
-Secretaría de Medio Ambiente;
+IV. Secretaría de Medio Ambiente;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Secretaría de Obras;
+V. Secretaría de Obras;
 
 *REFORMADA [N. DE E. ADICIONADA], G.O. 23 DE ABRIL DE 2020*
 
-Secretaría de Educación;
+VI. Secretaría de Educación;
 
 *REFORMADA [N. DE E. REUBICADA], G.O. 23 DE ABRIL DE 2020*
 
-Instituto de Verificación Administrativa
+VII. Instituto de Verificación Administrativa
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Las Alcaldías, en lo que compete a su demarcación; y
+VIII. Las Alcaldías, en lo que compete a su demarcación; y
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Las demás autoridades que tengan funciones relacionadas con la movilidad en la Ciudad.
+IX. Las demás autoridades que tengan funciones relacionadas con la movilidad en la Ciudad.
 
 La Secretaría será la encargada de planear, diseñar, aplicar y evaluar la política de movilidad en la Ciudad, así como de realizar las acciones necesarias para lograr el objeto de esta Ley.
 
@@ -597,23 +597,23 @@ Son atribuciones de la persona titular de la Jefatura de Gobierno en materia de 
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Establecer los criterios generales para promover la movilidad en el marco del respeto por los derechos humanos, la seguridad, el medio ambiente, la educación vial y la calidad del entorno urbano;
+I. Establecer los criterios generales para promover la movilidad en el marco del respeto por los derechos humanos, la seguridad, el medio ambiente, la educación vial y la calidad del entorno urbano;
 
-Definir los lineamientos fundamentales de la política de movilidad y seguridad vial atendiendo a lo señalado en el Programa General del Desarrollo en esa materia;
+II. Definir los lineamientos fundamentales de la política de movilidad y seguridad vial atendiendo a lo señalado en el Programa General del Desarrollo en esa materia;
 
-Fomentar en la sociedad, las condiciones generales para la implementación y desarrollo sistematizado de la cultura de la movilidad;
+III. Fomentar en la sociedad, las condiciones generales para la implementación y desarrollo sistematizado de la cultura de la movilidad;
 
-Establecer canales de comunicación abierta que impulsen a los diversos sectores de la población a presentar propuestas que ayuden a mejorar la calidad y eficiencia del transporte, la preservación y ampliación de la infraestructura para la movilidad;
+IV. Establecer canales de comunicación abierta que impulsen a los diversos sectores de la población a presentar propuestas que ayuden a mejorar la calidad y eficiencia del transporte, la preservación y ampliación de la infraestructura para la movilidad;
 
-Celebrar, convenios o acuerdos de coordinación y concertación con otros niveles de gobierno, así como también, con los sectores privado, académico y social, a efecto de promover la planeación y desarrollo de proyectos en materia de vialidad, transporte y movilidad;
+V. Celebrar, convenios o acuerdos de coordinación y concertación con otros niveles de gobierno, así como también, con los sectores privado, académico y social, a efecto de promover la planeación y desarrollo de proyectos en materia de vialidad, transporte y movilidad;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Proponer en el Presupuesto de Egresos de la Ciudad de México los recursos para el correcto funcionamiento y aplicación de la presente Ley;
+VI. Proponer en el Presupuesto de Egresos de la Ciudad de México los recursos para el correcto funcionamiento y aplicación de la presente Ley;
 
-Determinar las tarifas de transporte público de pasajeros en todas sus modalidades, a propuesta de la Secretaría, y
+VII. Determinar las tarifas de transporte público de pasajeros en todas sus modalidades, a propuesta de la Secretaría, y
 
-Las demás que ésta y otras disposiciones legales expresamente le confieran.
+VIII. Las demás que ésta y otras disposiciones legales expresamente le confieran.
 
 ###### Artículo 12.
 
@@ -621,189 +621,189 @@ La Secretaría tendrá las siguientes atribuciones:
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Fomentar, impulsar, estimular, ordenar y regular el desarrollo de la movilidad en la Ciudad, tomando el derecho a la movilidad como referente y fin último en la elaboración de políticas públicas y programas;
+I. Fomentar, impulsar, estimular, ordenar y regular el desarrollo de la movilidad en la Ciudad, tomando el derecho a la movilidad como referente y fin último en la elaboración de políticas públicas y programas;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Proponer a la persona titular de la Jefatura de Gobierno, la reglamentación en materia de transporte público, privado, mercantil y particular, uso de la vialidad y tránsito, así como la política integral de estacionamientos públicos en la Ciudad, de conformidad a la presente Ley y demás disposiciones jurídicas y administrativas aplicables;
+II. Proponer a la persona titular de la Jefatura de Gobierno, la reglamentación en materia de transporte público, privado, mercantil y particular, uso de la vialidad y tránsito, así como la política integral de estacionamientos públicos en la Ciudad, de conformidad a la presente Ley y demás disposiciones jurídicas y administrativas aplicables;
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2021*
 
-Remitir la propuesta de tarifas para los estacionamientos públicos con base en los estudios correspondientes, a efecto de que las Alcaldías determinen lo que corresponda.
+III. Remitir la propuesta de tarifas para los estacionamientos públicos con base en los estudios correspondientes, a efecto de que las Alcaldías determinen lo que corresponda.
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Establecer los lineamientos, mecanismos y parámetros para la conformación y desarrollo del Sistema Integrado de Transporte Público, impulsando el transporte de cero o bajas emisiones contaminantes;
+IV. Establecer los lineamientos, mecanismos y parámetros para la conformación y desarrollo del Sistema Integrado de Transporte Público, impulsando el transporte de cero o bajas emisiones contaminantes;
 
-Establecer, en el ámbito de sus atribuciones, las políticas, normas y lineamientos para promover y fomentar la utilización adecuada de la vialidad, su infraestructura, equipamiento auxiliar, servicios y elementos inherentes o incorporados a ella;
-
-*REFORMADA, G.O. 23 DE ABRIL DE 2020*
-
-Realizar todas las acciones necesarias para la transición gradual de unidades con tecnologías no contaminantes o de bajas emisiones en los servicios públicos y privados de transporte de pasajeros y de carga, que además de ser eficientes y eficaces, garanticen la seguridad de los usuarios, los derechos de los permisionarios y concesionarios y el cumplimiento de sus obligaciones;
-
-Realizar por sí misma o a través de organismos, dependencias o instituciones académicas, estudios sobre oferta y demanda de servicio público de transporte, así como los estudios de origen - destino dentro del periodo que determine esta Ley y su Reglamento;
+V. Establecer, en el ámbito de sus atribuciones, las políticas, normas y lineamientos para promover y fomentar la utilización adecuada de la vialidad, su infraestructura, equipamiento auxiliar, servicios y elementos inherentes o incorporados a ella;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Elaborar y someter a la aprobación de la persona titular de la Jefatura de Gobierno el Programa Integral de Movilidad y el Programa Integral de Seguridad Vial, los cuales deberán guardar congruencia con los objetivos, políticas, metas y previsiones establecidas en los Planes Generales de Desarrollo, Programa General de Ordenamiento Ecológico, todos de la Ciudad de México; y del Programa de Ordenación de la Zona Metropolitana del Valle de México, así como los acuerdos regionales en los que participe la Ciudad.
+VI. Realizar todas las acciones necesarias para la transición gradual de unidades con tecnologías no contaminantes o de bajas emisiones en los servicios públicos y privados de transporte de pasajeros y de carga, que además de ser eficientes y eficaces, garanticen la seguridad de los usuarios, los derechos de los permisionarios y concesionarios y el cumplimiento de sus obligaciones;
+
+VII. Realizar por sí misma o a través de organismos, dependencias o instituciones académicas, estudios sobre oferta y demanda de servicio público de transporte, así como los estudios de origen - destino dentro del periodo que determine esta Ley y su Reglamento;
+
+*REFORMADA, G.O. 23 DE ABRIL DE 2020*
+
+VIII. Elaborar y someter a la aprobación de la persona titular de la Jefatura de Gobierno el Programa Integral de Movilidad y el Programa Integral de Seguridad Vial, los cuales deberán guardar congruencia con los objetivos, políticas, metas y previsiones establecidas en los Planes Generales de Desarrollo, Programa General de Ordenamiento Ecológico, todos de la Ciudad de México; y del Programa de Ordenación de la Zona Metropolitana del Valle de México, así como los acuerdos regionales en los que participe la Ciudad.
 
 *REFORMADA, G.O. 27 DE AGOSTO DE 2025*
 
-Realizar los estudios necesarios para la creación, redistribución, modificación y adecuación de las vialidades de acuerdo con las necesidades y condiciones impuestas por la planeación de la Ciudad, promoviendo una mejor utilización de las vialidades al brindar prioridad a las personas peatonas, con discapacidad y movilidad limitada; personas ciclistas y personas usuarias de vehículos no motorizados; personas usuarias y prestadoras del servicio de transporte público de pasajeros; personas prestadoras de servicios de transporte y distribución de bienes y mercancías, y personas usuarias de vehículos motorizados particulares.
+IX. Realizar los estudios necesarios para la creación, redistribución, modificación y adecuación de las vialidades de acuerdo con las necesidades y condiciones impuestas por la planeación de la Ciudad, promoviendo una mejor utilización de las vialidades al brindar prioridad a las personas peatonas, con discapacidad y movilidad limitada; personas ciclistas y personas usuarias de vehículos no motorizados; personas usuarias y prestadoras del servicio de transporte público de pasajeros; personas prestadoras de servicios de transporte y distribución de bienes y mercancías, y personas usuarias de vehículos motorizados particulares.
 
-En coordinación con las entidades federativas colindantes, establecer e implementar un programa metropolitano de movilidad, mismo que deberá ser complementario y bajo las directrices que señale el Programa Integral de Movilidad y el Programa Integral de Seguridad Vial;
-
-*REFORMADA, G.O. 23 DE ABRIL DE 2020*
-
-Presentar a la persona titular de la Jefatura de Gobierno, los programas de inversiones en materia de movilidad, transporte y vialidad;
+X. En coordinación con las entidades federativas colindantes, establecer e implementar un programa metropolitano de movilidad, mismo que deberá ser complementario y bajo las directrices que señale el Programa Integral de Movilidad y el Programa Integral de Seguridad Vial;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Establecer las alternativas que permitan una mejor utilización de las vialidades, en coordinación con Seguridad Ciudadana evitar el congestionamiento vial, priorizando en todo momento el transporte público sustentable y el transporte no motorizado, que contribuya en la disminución de los índices de contaminación ambiental;
-
-Diseñar, aprobar, difundir y, en su caso, supervisar, con base en los resultados de estudios que para tal efecto se realicen, los dispositivos de información, señalización vial y nomenclatura que deban ser utilizados en la vialidad, coadyuvando en la disminución de los índices de contaminación ambiental;
-
-Instaurar, sustanciar, resolver y ejecutar los procedimientos administrativos derivados del ejercicio de sus facultades relacionadas con la movilidad y establecidas en esta Ley y su Reglamento;
-
-Aplicar en el ámbito de sus facultades, las sanciones previstas en la presente Ley, previo cumplimiento del procedimiento legal correspondiente;
-
-Regular, programar, orientar, organizar, controlar, aprobar y, en su caso, modificar, la prestación de los servicios público, mercantil y privado de transporte de pasajeros y de carga en el Distrito Federal, conforme a lo establecido en esta Ley y demás disposiciones jurídicas y administrativas aplicables; así como también, a las necesidades de movilidad de la Ciudad, procurando la preservación del medio ambiente y la seguridad de los usuarios del sistema de movilidad;
+XI. Presentar a la persona titular de la Jefatura de Gobierno, los programas de inversiones en materia de movilidad, transporte y vialidad;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-En coordinación con la Secretaría del Medio Ambiente; en el ámbito de sus respectivas atribuciones, promover, impulsar, y fomentar el uso de vehículos limpios, no motorizados y/o eficientes, sistemas con tecnologías sustentables y sostenibles, así como el uso de otros medios de transporte amigables con el medio ambiente, utilizando los avances científicos y tecnológicos, así como la transición gradual hacia patrones donde predominen formas de movilidad colectivas, no motorizadas y motorizadas no contaminantes;
+XII. Establecer las alternativas que permitan una mejor utilización de las vialidades, en coordinación con Seguridad Ciudadana evitar el congestionamiento vial, priorizando en todo momento el transporte público sustentable y el transporte no motorizado, que contribuya en la disminución de los índices de contaminación ambiental;
 
-Elaborar los estudios necesarios para el diseño y ejecución de un programa y marco normativo de operación, conducentes a incentivar la circulación de vehículos limpios y eficientes en la Ciudad, con las adecuaciones de la infraestructura vial y el equipamiento auxiliar que esto implique;
+XIII. Diseñar, aprobar, difundir y, en su caso, supervisar, con base en los resultados de estudios que para tal efecto se realicen, los dispositivos de información, señalización vial y nomenclatura que deban ser utilizados en la vialidad, coadyuvando en la disminución de los índices de contaminación ambiental;
 
-*REFORMADA, G.O. 23 DE ABRIL DE 2020*
+XIV. Instaurar, sustanciar, resolver y ejecutar los procedimientos administrativos derivados del ejercicio de sus facultades relacionadas con la movilidad y establecidas en esta Ley y su Reglamento;
 
-Promover en coordinación con la Secretaría de Finanzas, en el ámbito de sus respectivas competencias, un programa de financiamiento para aquéllos que adquieran tecnologías sustentables o accesorios que favorezcan la reducción de emisiones contaminantes de sus unidades de transporte;
+XV. Aplicar en el ámbito de sus facultades, las sanciones previstas en la presente Ley, previo cumplimiento del procedimiento legal correspondiente;
 
-Establecer políticas que estimulen el uso racional del automóvil particular y planificar alternativas de transporte de mayor capacidad y/o no motorizada, así como establecer zonas de movilidad sustentable a efecto de reducir las externalidades negativas de su uso;
-
-En coordinación con las autoridades competentes promover en las actuales vialidades y en los nuevos desarrollos urbanos, la construcción de vías peatonales, accesibles a personas con discapacidad, y vías ciclistas, basada en los estudios correspondientes que para tal efecto se realicen, a fin de fomentar entre la población la utilización del transporte no motorizado;
+XVI. Regular, programar, orientar, organizar, controlar, aprobar y, en su caso, modificar, la prestación de los servicios público, mercantil y privado de transporte de pasajeros y de carga en el Distrito Federal, conforme a lo establecido en esta Ley y demás disposiciones jurídicas y administrativas aplicables; así como también, a las necesidades de movilidad de la Ciudad, procurando la preservación del medio ambiente y la seguridad de los usuarios del sistema de movilidad;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Otorgar las concesiones, permisos y autorizaciones relacionadas con los servicios de transporte de pasajeros y de carga, previstas en esta Ley y en las demás disposiciones jurídicas y administrativas aplicables, con sujeción a las disposiciones en la materia, procedimientos y políticas establecidas por la Administración Pública, dando prioridad a aquellos vehículos de cero o bajas emisiones contaminantes;
+XVII. En coordinación con la Secretaría del Medio Ambiente; en el ámbito de sus respectivas atribuciones, promover, impulsar, y fomentar el uso de vehículos limpios, no motorizados y/o eficientes, sistemas con tecnologías sustentables y sostenibles, así como el uso de otros medios de transporte amigables con el medio ambiente, utilizando los avances científicos y tecnológicos, así como la transición gradual hacia patrones donde predominen formas de movilidad colectivas, no motorizadas y motorizadas no contaminantes;
 
-Otorgar permisos temporales para la prestación del servicio de transporte público, a personas físicas y morales, aún y cuando no sean concesionarias, en casos de suspensión total o parcial del servicio, por causas de caso fortuito, fuerza mayor o por necesidades de interés público;
-
-Coordinar con las dependencias y organismos de la Administración Pública, las acciones y estrategias que coadyuven a la protección de la vida y del medio ambiente en la prestación de los servicios de transporte de pasajeros y de carga, así como impulsar la utilización de energías alternasy (sic) medidas de seguridad vial;
+XVIII. Elaborar los estudios necesarios para el diseño y ejecución de un programa y marco normativo de operación, conducentes a incentivar la circulación de vehículos limpios y eficientes en la Ciudad, con las adecuaciones de la infraestructura vial y el equipamiento auxiliar que esto implique;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Establecer y promover políticas públicas para proponer mejoras e impulsar que los servicios públicos de transporte de pasajeros, sean incluyentes para personas con discapacidad y personas con movilidad limitada, así como instrumentar los programas y acciones necesarias que les faciliten su libre desplazamiento con seguridad en las vialidades, coordinando la instalación de ajustes necesarios en la infraestructura y señalamientos existentes que se requieran para cumplir con dicho fin;
+XIX. Promover en coordinación con la Secretaría de Finanzas, en el ámbito de sus respectivas competencias, un programa de financiamiento para aquéllos que adquieran tecnologías sustentables o accesorios que favorezcan la reducción de emisiones contaminantes de sus unidades de transporte;
 
-Realizar o aprobar estudios que sustenten la necesidad de otorgar nuevas concesiones para la prestación del servicio de transporte público de pasajeros y de carga, así como para aprobar el establecimiento de nuevos sistemas, rutas de transporte, y las modificaciones de las ya existentes; tomando como base los objetivos, metas y previsiones establecidas en el Programa Integral de Movilidad;
+XX. Establecer políticas que estimulen el uso racional del automóvil particular y planificar alternativas de transporte de mayor capacidad y/o no motorizada, así como establecer zonas de movilidad sustentable a efecto de reducir las externalidades negativas de su uso;
 
-Redistribuir, modificar y adecuar itinerarios o rutas de acuerdo con las necesidades de la población y las condiciones impuestas por la planeación del transporte;
-
-Determinar las características y especificaciones técnicas de las unidades, parque vehicular e infraestructura de los servicios de transporte de pasajeros y carga;
-
-Dictar los acuerdos necesarios para la conservación, mantenimiento y renovación del parque vehicular destinado a la prestación de los servicios público, mercantil y privado de transporte de pasajeros y de carga, implementando las medidas adecuadas para mantener en buen estado la infraestructura utilizada para tal fin;
-
-Decretar la suspensión temporal o definitiva, la nulidad, cancelación o extinción de las concesiones y permisos en los casos que correspondan;
-
-Calificar las infracciones e imponer las sanciones correspondientes por violaciones a la presente Ley y sus reglamentos, cometidas por los concesionarios, permisionarios, operadores, empleados o personas relacionados directamente con la prestación del servicio de transporte público, a excepción de aquellas que deriven de un procedimiento de verificación administrativa cuya atribución corresponde exclusivamente al Instituto;
-
-Constituir comités técnicos en materias relativas al desarrollo integral de la movilidad, el transporte y planeación de vialidades, cuya integración y funcionamiento se establecerá en el reglamento respectivo;
-
-Instrumentar, programas y campañas permanentes de cultura de movilidad, encaminados a mejorar las condiciones en que se realizan los desplazamientos, fomentar cambios de hábitos de movilidad y la sana convivencia entre los distintos usuarios de la vía, así como la prevención de hechos de tránsito, en coordinación con otras dependencias;
+XXI. En coordinación con las autoridades competentes promover en las actuales vialidades y en los nuevos desarrollos urbanos, la construcción de vías peatonales, accesibles a personas con discapacidad, y vías ciclistas, basada en los estudios correspondientes que para tal efecto se realicen, a fin de fomentar entre la población la utilización del transporte no motorizado;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Promover en coordinación con las autoridades locales y federales, los mecanismos necesarios para regular, asignar rutas, reubicar terminales y, en su caso, ampliar o restringir el tránsito en la Ciudad del transporte de pasajeros y de carga del servicio público federal y metropolitano, tomando en cuenta el impacto de movilidad, el impacto ambiental, el uso del suelo, las condiciones de operación de los modos de transporte de la Ciudad, el orden público y el interés general;
+XXII. Otorgar las concesiones, permisos y autorizaciones relacionadas con los servicios de transporte de pasajeros y de carga, previstas en esta Ley y en las demás disposiciones jurídicas y administrativas aplicables, con sujeción a las disposiciones en la materia, procedimientos y políticas establecidas por la Administración Pública, dando prioridad a aquellos vehículos de cero o bajas emisiones contaminantes;
+
+XXIII. Otorgar permisos temporales para la prestación del servicio de transporte público, a personas físicas y morales, aún y cuando no sean concesionarias, en casos de suspensión total o parcial del servicio, por causas de caso fortuito, fuerza mayor o por necesidades de interés público;
+
+XXIV. Coordinar con las dependencias y organismos de la Administración Pública, las acciones y estrategias que coadyuven a la protección de la vida y del medio ambiente en la prestación de los servicios de transporte de pasajeros y de carga, así como impulsar la utilización de energías alternasy (sic) medidas de seguridad vial;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Actualizar permanentemente el Registro Público del Transporte, que incluya los vehículos de todas las modalidades del transporte en la Ciudad; concesiones; los actos relativos a la transmisión de la propiedad; permisos; licencias y permisos para conducir; infracciones, sanciones y delitos; representantes, apoderados y mandatarios legales autorizados para realizar trámites y gestiones, relacionados con las concesiones de transporte y los demás registros que sean necesarios a juicio de la Secretaría;
+XXV. Establecer y promover políticas públicas para proponer mejoras e impulsar que los servicios públicos de transporte de pasajeros, sean incluyentes para personas con discapacidad y personas con movilidad limitada, así como instrumentar los programas y acciones necesarias que les faciliten su libre desplazamiento con seguridad en las vialidades, coordinando la instalación de ajustes necesarios en la infraestructura y señalamientos existentes que se requieran para cumplir con dicho fin;
 
-Regular y autorizar la publicidad en los vehículos de transporte público, privado y mercantil, de pasajeros y de carga de conformidad a la presente Ley y demás disposiciones jurídicas y administrativas aplicables;
+XXVI. Realizar o aprobar estudios que sustenten la necesidad de otorgar nuevas concesiones para la prestación del servicio de transporte público de pasajeros y de carga, así como para aprobar el establecimiento de nuevos sistemas, rutas de transporte, y las modificaciones de las ya existentes; tomando como base los objetivos, metas y previsiones establecidas en el Programa Integral de Movilidad;
 
-*REFORMADA, G.O. 23 DE ABRIL DE 2020*
+XXVII. Redistribuir, modificar y adecuar itinerarios o rutas de acuerdo con las necesidades de la población y las condiciones impuestas por la planeación del transporte;
 
-Realizar la supervisión, vigilancia y control de los servicios de transporte de pasajeros y de carga en la Ciudad; imponer las sanciones establecidas en la normatividad de la materia; substanciar y resolver los procedimientos administrativos para la prórroga, revocación, caducidad, cancelación, rescisión y extinción de los permisos y concesiones, cuando proceda conforme a lo estipulado en la presente Ley y demás disposiciones reglamentarias de la materia que sean de su competencia;
+XXVIII. Determinar las características y especificaciones técnicas de las unidades, parque vehicular e infraestructura de los servicios de transporte de pasajeros y carga;
 
-Calificar y determinar en los casos en que exista controversia, respecto a la representatividad de los concesionarios y/o permisionarios y la titularidad de los derechos derivados de las concesiones, permisos y autorizaciones, a fin de que el servicio de transporte público de pasajeros o de carga no se vea afectado en su prestación regular, permanente, continua, uniforme e ininterrumpida;
+XXIX. Dictar los acuerdos necesarios para la conservación, mantenimiento y renovación del parque vehicular destinado a la prestación de los servicios público, mercantil y privado de transporte de pasajeros y de carga, implementando las medidas adecuadas para mantener en buen estado la infraestructura utilizada para tal fin;
 
-Establecer en el Programa Integral de Movilidad, la política de estacionamiento; así como emitir los manuales y lineamientos técnicos para su regulación;
+XXX. Decretar la suspensión temporal o definitiva, la nulidad, cancelación o extinción de las concesiones y permisos en los casos que correspondan;
 
-Denunciar ante la autoridad correspondiente, cuando se presuma la comisión de un delito en materia de servicio de transporte público de pasajeros o de carga y en su caso constituirse en coadyuvante del Ministerio Público;
+XXXI. Calificar las infracciones e imponer las sanciones correspondientes por violaciones a la presente Ley y sus reglamentos, cometidas por los concesionarios, permisionarios, operadores, empleados o personas relacionados directamente con la prestación del servicio de transporte público, a excepción de aquellas que deriven de un procedimiento de verificación administrativa cuya atribución corresponde exclusivamente al Instituto;
 
-Adoptar todas las medidas que tiendan a satisfacer, eficientar y regular el transporte de pasajeros y de carga y, en su caso, coordinarse con las dependencias y entidades de la Administración Pública para este propósito;
+XXXII. Constituir comités técnicos en materias relativas al desarrollo integral de la movilidad, el transporte y planeación de vialidades, cuya integración y funcionamiento se establecerá en el reglamento respectivo;
 
-Registrar peritos en materia de transporte, tránsito y vialidad, acreditados ante las instancias correspondientes;
-
-Promover la investigación y el desarrollo tecnológico en materia de movilidad, transporte, vialidad y tránsito;
-
-Coadyuvar con las instancias de la Administración Pública Local y Federal, para utilizar los servicios de transporte público de personas y de carga en caso de emergencia, desastres naturales y seguridad nacional;
+XXXIII. Instrumentar, programas y campañas permanentes de cultura de movilidad, encaminados a mejorar las condiciones en que se realizan los desplazamientos, fomentar cambios de hábitos de movilidad y la sana convivencia entre los distintos usuarios de la vía, así como la prevención de hechos de tránsito, en coordinación con otras dependencias;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Planear, ordenar, regular, inspeccionar, vigilar, supervisar y controlar el servicio de transporte de pasajeros en ciclotaxis; elaborar o aprobar los estudios técnicos y de necesidades de esta modalidad de servicio; expedir el manual técnico del vehículo tipo autorizado para la Ciudad; otorgar los permisos correspondientes a los prestadores del servicio; así como, mantener un padrón actualizado con todos los datos que se determinen en el reglamento correspondiente;
-
-Llevar un registro de la capacitación impartida por la Secretaría a las personas involucradas o relacionadas con los servicios de transporte en el Distrito Federal, así como aquella que es impartida por otros organismos, dependencias e instituciones en acuerdo con la Secretaría y por los concesionarios o permisionarios con sus propios medios;
-
-Promover e impulsar en coordinación con la Secretaría del Medio Ambiente el transporte escolar y programas que fomenten el uso racional del automóvil particular para el traslado de los estudiantes;
-
-Otorgar permisos y autorizaciones para el establecimiento de prórrogas de recorridos, bases, lanzaderas, sitios de transporte y demás áreas de transferencia para el transporte, de acuerdo a los estudios técnicos necesarios;
+XXXIV. Promover en coordinación con las autoridades locales y federales, los mecanismos necesarios para regular, asignar rutas, reubicar terminales y, en su caso, ampliar o restringir el tránsito en la Ciudad del transporte de pasajeros y de carga del servicio público federal y metropolitano, tomando en cuenta el impacto de movilidad, el impacto ambiental, el uso del suelo, las condiciones de operación de los modos de transporte de la Ciudad, el orden público y el interés general;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Otorgar las autorizaciones y las concesiones necesarias para la prestación de servicio de transporte de pasajeros en los Corredores del Sistema de Transporte Público de Pasajeros de la Ciudad; autorizar el uso de los carriles exclusivos, mecanismos y elementos de confinamiento;
+XXXV. Actualizar permanentemente el Registro Público del Transporte, que incluya los vehículos de todas las modalidades del transporte en la Ciudad; concesiones; los actos relativos a la transmisión de la propiedad; permisos; licencias y permisos para conducir; infracciones, sanciones y delitos; representantes, apoderados y mandatarios legales autorizados para realizar trámites y gestiones, relacionados con las concesiones de transporte y los demás registros que sean necesarios a juicio de la Secretaría;
 
-Establecer un programa que fomente la cultura de donación de órganos y tejidos en la expedición o renovación de la licencia de conducir, diseñando mecanismos para incluir una anotación que exprese la voluntad del titular de la misma respecto a la donación de sus órganos o tejidos;
-
-*REFORMADA, G.O. 23 DE ABRIL DE 2020*
-
-Desarrollar conjuntamente con el Órgano Regulador de Transporte de la Ciudad de México políticas para el control y operación en los Centros de Transferencia Modal;
-
-Sugerir a las instancias competentes, mecanismos de simplificación de trámites y procedimientos, para la aplicación de esta Ley y su Reglamento;
-
-Evaluar los estudios de impacto de movilidad de su competencia y, emitir opiniones técnicas o dictámenes para la realización de proyectos, obra y actividades por parte de particulares, de conformidad con esta ley, el Reglamento y demás normativa aplicable.
-
-Otorgar y revocar los permisos, licencias, autorizaciones y certificaciones establecidas en la presente Ley;
-
-Otorgar licencias y permisos para conducir en todas las modalidades de transporte de pasajeros, de carga y de uso particular, así como la documentación para que los vehículos circulen conforme a las leyes y reglamentos vigentes;
+XXXVI. Regular y autorizar la publicidad en los vehículos de transporte público, privado y mercantil, de pasajeros y de carga de conformidad a la presente Ley y demás disposiciones jurídicas y administrativas aplicables;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Desarrollar, en coordinación con Seguridad Ciudadana, políticas en materia de control y operación vial, para contribuir a la movilidad de las personas en la Ciudad;
+XXXVII. Realizar la supervisión, vigilancia y control de los servicios de transporte de pasajeros y de carga en la Ciudad; imponer las sanciones establecidas en la normatividad de la materia; substanciar y resolver los procedimientos administrativos para la prórroga, revocación, caducidad, cancelación, rescisión y extinción de los permisos y concesiones, cuando proceda conforme a lo estipulado en la presente Ley y demás disposiciones reglamentarias de la materia que sean de su competencia;
+
+XXXVIII. Calificar y determinar en los casos en que exista controversia, respecto a la representatividad de los concesionarios y/o permisionarios y la titularidad de los derechos derivados de las concesiones, permisos y autorizaciones, a fin de que el servicio de transporte público de pasajeros o de carga no se vea afectado en su prestación regular, permanente, continua, uniforme e ininterrumpida;
+
+XXXIX. Establecer en el Programa Integral de Movilidad, la política de estacionamiento; así como emitir los manuales y lineamientos técnicos para su regulación;
+
+XL. Denunciar ante la autoridad correspondiente, cuando se presuma la comisión de un delito en materia de servicio de transporte público de pasajeros o de carga y en su caso constituirse en coadyuvante del Ministerio Público;
+
+XLI. Adoptar todas las medidas que tiendan a satisfacer, eficientar y regular el transporte de pasajeros y de carga y, en su caso, coordinarse con las dependencias y entidades de la Administración Pública para este propósito;
+
+XLII. Registrar peritos en materia de transporte, tránsito y vialidad, acreditados ante las instancias correspondientes;
+
+XLIII. Promover la investigación y el desarrollo tecnológico en materia de movilidad, transporte, vialidad y tránsito;
+
+XLIV. Coadyuvar con las instancias de la Administración Pública Local y Federal, para utilizar los servicios de transporte público de personas y de carga en caso de emergencia, desastres naturales y seguridad nacional;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Asignar la jerarquía y categoría de las vías de circulación en la Ciudad, de acuerdo a la tipología que corresponda;
+XLV. Planear, ordenar, regular, inspeccionar, vigilar, supervisar y controlar el servicio de transporte de pasajeros en ciclotaxis; elaborar o aprobar los estudios técnicos y de necesidades de esta modalidad de servicio; expedir el manual técnico del vehículo tipo autorizado para la Ciudad; otorgar los permisos correspondientes a los prestadores del servicio; así como, mantener un padrón actualizado con todos los datos que se determinen en el reglamento correspondiente;
+
+XLVI. Llevar un registro de la capacitación impartida por la Secretaría a las personas involucradas o relacionadas con los servicios de transporte en el Distrito Federal, así como aquella que es impartida por otros organismos, dependencias e instituciones en acuerdo con la Secretaría y por los concesionarios o permisionarios con sus propios medios;
+
+XLVII. Promover e impulsar en coordinación con la Secretaría del Medio Ambiente el transporte escolar y programas que fomenten el uso racional del automóvil particular para el traslado de los estudiantes;
+
+XLVIII. Otorgar permisos y autorizaciones para el establecimiento de prórrogas de recorridos, bases, lanzaderas, sitios de transporte y demás áreas de transferencia para el transporte, de acuerdo a los estudios técnicos necesarios;
+
+*REFORMADA, G.O. 23 DE ABRIL DE 2020*
+
+XLIX. Otorgar las autorizaciones y las concesiones necesarias para la prestación de servicio de transporte de pasajeros en los Corredores del Sistema de Transporte Público de Pasajeros de la Ciudad; autorizar el uso de los carriles exclusivos, mecanismos y elementos de confinamiento;
+
+L. Establecer un programa que fomente la cultura de donación de órganos y tejidos en la expedición o renovación de la licencia de conducir, diseñando mecanismos para incluir una anotación que exprese la voluntad del titular de la misma respecto a la donación de sus órganos o tejidos;
+
+*REFORMADA, G.O. 23 DE ABRIL DE 2020*
+
+LI. Desarrollar conjuntamente con el Órgano Regulador de Transporte de la Ciudad de México políticas para el control y operación en los Centros de Transferencia Modal;
+
+LII. Sugerir a las instancias competentes, mecanismos de simplificación de trámites y procedimientos, para la aplicación de esta Ley y su Reglamento;
+
+LIII. Evaluar los estudios de impacto de movilidad de su competencia y, emitir opiniones técnicas o dictámenes para la realización de proyectos, obra y actividades por parte de particulares, de conformidad con esta ley, el Reglamento y demás normativa aplicable.
+
+LIV. Otorgar y revocar los permisos, licencias, autorizaciones y certificaciones establecidas en la presente Ley;
+
+LV. Otorgar licencias y permisos para conducir en todas las modalidades de transporte de pasajeros, de carga y de uso particular, así como la documentación para que los vehículos circulen conforme a las leyes y reglamentos vigentes;
+
+*REFORMADA, G.O. 23 DE ABRIL DE 2020*
+
+LVI. Desarrollar, en coordinación con Seguridad Ciudadana, políticas en materia de control y operación vial, para contribuir a la movilidad de las personas en la Ciudad;
+
+*REFORMADA, G.O. 23 DE ABRIL DE 2020*
+
+LVII. Asignar la jerarquía y categoría de las vías de circulación en la Ciudad, de acuerdo a la tipología que corresponda;
 
 *REFORMADA, G.O. 7 DE OCTUBRE DE 2016*
 
-Emitir manuales o lineamientos técnicos para el diseño de la infraestructura y equipamiento para la movilidad, que considere el impacto ambiental;
+LVIII. Emitir manuales o lineamientos técnicos para el diseño de la infraestructura y equipamiento para la movilidad, que considere el impacto ambiental;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Emitir, en coordinación con dependencias del Gobierno de la Ciudad de México y las Alcaldías los mecanismos necesarios para hacer eficiente la circulación vehicular, mejorar la seguridad de los peatones y coadyuvar al cuidado del medio ambiente;
+LIX. Emitir, en coordinación con dependencias del Gobierno de la Ciudad de México y las Alcaldías los mecanismos necesarios para hacer eficiente la circulación vehicular, mejorar la seguridad de los peatones y coadyuvar al cuidado del medio ambiente;
 
-Coadyuvar con el Instituto de Verificación Administrativa para iniciar procedimientos administrativos por posibles incumplimientos a las resoluciones administrativas emitidas en materia de impacto de movilidad;
+LX. Coadyuvar con el Instituto de Verificación Administrativa para iniciar procedimientos administrativos por posibles incumplimientos a las resoluciones administrativas emitidas en materia de impacto de movilidad;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Disponer un centro de atención al usuario que se encuentra en funcionamiento las veinticuatro horas del día para la recepción de denuncias y solicitudes de información;
+LXI. Disponer un centro de atención al usuario que se encuentra en funcionamiento las veinticuatro horas del día para la recepción de denuncias y solicitudes de información;
 
 *REFORMADA [N. DE E. ADICIONADA], G.O. 23 DE ABRIL DE 2020*
 
-En coordinación con la Secretaría de Educación, en el ámbito de sus respectivas atribuciones, promover e impulsar la educación vial, con el objetivo de preservar la vida y la integridad física; y
+LXII. En coordinación con la Secretaría de Educación, en el ámbito de sus respectivas atribuciones, promover e impulsar la educación vial, con el objetivo de preservar la vida y la integridad física; y
 
 *REFORMADA [N. DE E. ADICIONADA], G.O. 4 DE AGOSTO DE 2021*
 
-Proponer a la persona titular de la Jefatura de Gobierno, las tarifas del servicio público de transporte de pasajeros;
+LXIII. Proponer a la persona titular de la Jefatura de Gobierno, las tarifas del servicio público de transporte de pasajeros;
 
 *ADICIONADA, G.O. 4 DE AGOSTO DE 2021*
 
-Dar seguimiento a los hechos de tránsito que se susciten en el transporte para brindar información requerida por las autoridades competentes en el marco de las investigaciones ministeriales que correspondan, así como para implementar los mecanismos de sanción que correspondan en los casos donde se encuentren involucrados vehículos de concesionarios o permisionarios de transporte público y privado de pasajeros y/o mercancías. En coordinación con las demás dependencias de gobierno, contribuir en el diseño e implementación de mecanismos de prevención, supervisión y sanción en materia de seguridad vial, así como en la elaboración y aplicación de los protocolos interinstitucionales que se establezcan para la atención oportuna de hechos de tránsito, y
+LXIV. Dar seguimiento a los hechos de tránsito que se susciten en el transporte para brindar información requerida por las autoridades competentes en el marco de las investigaciones ministeriales que correspondan, así como para implementar los mecanismos de sanción que correspondan en los casos donde se encuentren involucrados vehículos de concesionarios o permisionarios de transporte público y privado de pasajeros y/o mercancías. En coordinación con las demás dependencias de gobierno, contribuir en el diseño e implementación de mecanismos de prevención, supervisión y sanción en materia de seguridad vial, así como en la elaboración y aplicación de los protocolos interinstitucionales que se establezcan para la atención oportuna de hechos de tránsito, y
 
 *ADICIONADA [N. DE E. REPUBLICADA Y REUBICADA], G.O. 4 DE AGOSTO DE 2021*
 
-Aquellas que con el carácter de delegables, le otorgue la persona titular de la Jefatura de Gobierno y las demás que le confieran la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México y demás disposiciones jurídicas y administrativas aplicables.
+LXV. Aquellas que con el carácter de delegables, le otorgue la persona titular de la Jefatura de Gobierno y las demás que le confieran la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México y demás disposiciones jurídicas y administrativas aplicables.
 
 ###### Artículo 13.
 
@@ -811,21 +811,21 @@ Aquellas que con el carácter de delegables, le otorgue la persona titular de la
 
 Para el cumplimiento de la presente Ley y los ordenamientos que de ella emanen, Seguridad Ciudadana tendrá las siguientes atribuciones:
 
-Garantizar en el ámbito de sus atribuciones que la vialidad, su infraestructura, servicios y elementos inherentes o incorporados a ellos, se utilicen en forma adecuada conforme a su naturaleza, con base en las políticas de movilidad que emita la Secretaría, coordinándose, en su caso, con las áreas correspondientes para lograr este objetivo;
+I. Garantizar en el ámbito de sus atribuciones que la vialidad, su infraestructura, servicios y elementos inherentes o incorporados a ellos, se utilicen en forma adecuada conforme a su naturaleza, con base en las políticas de movilidad que emita la Secretaría, coordinándose, en su caso, con las áreas correspondientes para lograr este objetivo;
 
-Llevar a cabo el control de tránsito y la vialidad, preservar el orden público y la seguridad;
+II. Llevar a cabo el control de tránsito y la vialidad, preservar el orden público y la seguridad;
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2021*
 
-Mantener dentro del ámbito de sus atribuciones, que la vialidad esté libre de obstáculos y elementos que impidan, dificulten u obstaculicen el tránsito vehicular y peatonal, excepto en aquellos casos debidamente autorizados, en cuyo caso, en la medida de lo posible, no se deberán obstruir los accesos destinados a las personas con discapacidad o con movilidad limitada;
+III. Mantener dentro del ámbito de sus atribuciones, que la vialidad esté libre de obstáculos y elementos que impidan, dificulten u obstaculicen el tránsito vehicular y peatonal, excepto en aquellos casos debidamente autorizados, en cuyo caso, en la medida de lo posible, no se deberán obstruir los accesos destinados a las personas con discapacidad o con movilidad limitada;
 
-Garantizar la seguridad de las personas que utilicen la vialidad a fin de manifestar sus ideas y/o demandas ante la autoridad competente;
+IV. Garantizar la seguridad de las personas que utilicen la vialidad a fin de manifestar sus ideas y/o demandas ante la autoridad competente;
 
-Aplicar en el ámbito de sus facultades las sanciones previstas en el presente ordenamiento, y demás disposiciones aplicables en materia de tránsito y vialidad; y
+V. Aplicar en el ámbito de sus facultades las sanciones previstas en el presente ordenamiento, y demás disposiciones aplicables en materia de tránsito y vialidad; y
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Aplicar las sanciones procedentes a los conductores de vehículos en todas sus modalidades, por violaciones a las normas de tránsito. Conforme a lo dispuesto en la Ley de Cultura Cívica de la Ciudad de México, el Reglamento de Tránsito de la Ciudad de México y demás ordenamientos aplicables.
+VI. Aplicar las sanciones procedentes a los conductores de vehículos en todas sus modalidades, por violaciones a las normas de tránsito. Conforme a lo dispuesto en la Ley de Cultura Cívica de la Ciudad de México, el Reglamento de Tránsito de la Ciudad de México y demás ordenamientos aplicables.
 
 ###### Artículo 14.
 
@@ -833,15 +833,15 @@ Para el cumplimiento de la presente Ley y los ordenamientos que de ella emanen, 
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Emitir y verificar las normas y lineamientos que deberán cumplir los vehículos motorizados que cuenten con registro en la Ciudad en materia de protección al medio ambiente;
+I. Emitir y verificar las normas y lineamientos que deberán cumplir los vehículos motorizados que cuenten con registro en la Ciudad en materia de protección al medio ambiente;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Promover, fomentar e impulsar, en coordinación con la Secretaría, en el ámbito de sus respectivas atribuciones, el uso de vehículos no motorizados y/o de bajas emisiones contaminantes; sistemas con tecnologías sustentables, así como el uso de otros medios de transporte público de pasajeros y de carga amigables con el medio ambiente, utilizando los avances científicos y tecnológicos; y
+II. Promover, fomentar e impulsar, en coordinación con la Secretaría, en el ámbito de sus respectivas atribuciones, el uso de vehículos no motorizados y/o de bajas emisiones contaminantes; sistemas con tecnologías sustentables, así como el uso de otros medios de transporte público de pasajeros y de carga amigables con el medio ambiente, utilizando los avances científicos y tecnológicos; y
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Establecer y aprobar, en coordinación con la Secretaría y las demás autoridades competentes, los Programas de Ordenamiento Vial y transporte escolar.
+III. Establecer y aprobar, en coordinación con la Secretaría y las demás autoridades competentes, los Programas de Ordenamiento Vial y transporte escolar.
 
 ###### Artículo 15.
 
@@ -851,37 +851,37 @@ Para el cumplimiento de la presente Ley y los ordenamientos que de ella emanen, 
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Procurar que la vialidad de sus demarcaciones territoriales, su infraestructura, servicios y elementos inherentes o incorporados a éstos, se utilicen adecuadamente conforme a su naturaleza, garantizando la accesibilidad y el diseño universal, procurando un diseño vial que permita el transito seguro de todos los usuarios de la vía, conforme a la jerarquía de movilidad y coordinándose con la Secretaría y las autoridades correspondientes para llevar a cabo este fin;
+I. Procurar que la vialidad de sus demarcaciones territoriales, su infraestructura, servicios y elementos inherentes o incorporados a éstos, se utilicen adecuadamente conforme a su naturaleza, garantizando la accesibilidad y el diseño universal, procurando un diseño vial que permita el transito seguro de todos los usuarios de la vía, conforme a la jerarquía de movilidad y coordinándose con la Secretaría y las autoridades correspondientes para llevar a cabo este fin;
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2021*
 
-Mantener, dentro del ámbito de su competencia, la vialidad libre de obstáculos y elementos que impidan, dificulten u obstaculicen el tránsito vehicular y peatonal, excepto en aquellos casos debidamente autorizados, en cuyo caso, en la medida de lo posible, no se deberán obstruir los accesos destinados a las personas con discapacidad o con movilidad limitada;
+II. Mantener, dentro del ámbito de su competencia, la vialidad libre de obstáculos y elementos que impidan, dificulten u obstaculicen el tránsito vehicular y peatonal, excepto en aquellos casos debidamente autorizados, en cuyo caso, en la medida de lo posible, no se deberán obstruir los accesos destinados a las personas con discapacidad o con movilidad limitada;
 
-Autorizar el uso de las vías secundarias para otros fines distintos a su naturaleza o destino, cuando sea procedente, en los términos y condiciones previstos en las normas jurídicas y administrativas aplicables;
+III. Autorizar el uso de las vías secundarias para otros fines distintos a su naturaleza o destino, cuando sea procedente, en los términos y condiciones previstos en las normas jurídicas y administrativas aplicables;
 
-Conformar y mantener actualizado un registro de las autorizaciones y avisos de inscripción para el uso de la vialidad, cuando conforme a la normatividad sea procedente;
+IV. Conformar y mantener actualizado un registro de las autorizaciones y avisos de inscripción para el uso de la vialidad, cuando conforme a la normatividad sea procedente;
 
-Conformar y mantener actualizado un inventario de los servicios, infraestructura y demás elementos inherentes o incorporados a la vialidad, vigilando que en su caso, cuenten con las autorizaciones o avisos necesarios para el efecto;
+V. Conformar y mantener actualizado un inventario de los servicios, infraestructura y demás elementos inherentes o incorporados a la vialidad, vigilando que en su caso, cuenten con las autorizaciones o avisos necesarios para el efecto;
 
-Colocar, mantener y preservar en estado óptimo de utilización, la señalización y la nomenclatura de la vialidad de sus demarcaciones territoriales;
+VI. Colocar, mantener y preservar en estado óptimo de utilización, la señalización y la nomenclatura de la vialidad de sus demarcaciones territoriales;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Crear un Consejo Asesor de la alcaldía en materia de Movilidad y Seguridad Vial, como órgano de asesoría y consulta, de carácter honorífico, que tendrá por objeto proponer, opinar y emitir recomendaciones en dicha materia. Asimismo, como instancia de captación, seguimiento, atención de las peticiones y demandas ciudadanas;
+VII. Crear un Consejo Asesor de la alcaldía en materia de Movilidad y Seguridad Vial, como órgano de asesoría y consulta, de carácter honorífico, que tendrá por objeto proponer, opinar y emitir recomendaciones en dicha materia. Asimismo, como instancia de captación, seguimiento, atención de las peticiones y demandas ciudadanas;
 
-Mantener una coordinación eficiente con la Secretaría para coadyuvar en el cumplimiento oportuno del Programa Integral de Movilidad y Programa Integral de Seguridad Vial;
+VIII. Mantener una coordinación eficiente con la Secretaría para coadyuvar en el cumplimiento oportuno del Programa Integral de Movilidad y Programa Integral de Seguridad Vial;
 
-Emitir visto bueno para la autorización que expida la Secretaría, respecto a las bases, sitios y lanzaderas de transporte público, en las vías secundarias de su demarcación;
+IX. Emitir visto bueno para la autorización que expida la Secretaría, respecto a las bases, sitios y lanzaderas de transporte público, en las vías secundarias de su demarcación;
 
-Remitir en forma mensual a la Secretaría las actualizaciones para la integración del padrón de estacionamientos públicos;
+X. Remitir en forma mensual a la Secretaría las actualizaciones para la integración del padrón de estacionamientos públicos;
 
-Implementar programas de seguridad vial en los entornos escolares y áreas habitacionales que garanticen la movilidad integral;
+XI. Implementar programas de seguridad vial en los entornos escolares y áreas habitacionales que garanticen la movilidad integral;
 
-Fomentar la movilidad no motorizada y el uso racional del automóvil particular mediante la coordinación con asociaciones civiles, organizaciones sociales, empresas, comités ciudadanos, padres de familias, escuela y habitantes de su demarcación;
+XII. Fomentar la movilidad no motorizada y el uso racional del automóvil particular mediante la coordinación con asociaciones civiles, organizaciones sociales, empresas, comités ciudadanos, padres de familias, escuela y habitantes de su demarcación;
 
-Aplicar en el ámbito de sus facultades las sanciones previstas en el presente ordenamiento, previo cumplimiento del procedimiento legal correspondiente; y
+XIII. Aplicar en el ámbito de sus facultades las sanciones previstas en el presente ordenamiento, previo cumplimiento del procedimiento legal correspondiente; y
 
-Las demás facultades y atribuciones que ésta y otras disposiciones legales expresamente le confieran.
+XIV. Las demás facultades y atribuciones que ésta y otras disposiciones legales expresamente le confieran.
 
 ###### Artículo 16.
 
@@ -889,13 +889,13 @@ Las demás facultades y atribuciones que ésta y otras disposiciones legales exp
 
 En la vía pública las alcaldías tendrán, dentro del ámbito se (sic) sus atribuciones, las siguientes facultades:
 
-Remitir a los depósitos vehiculares, los vehículos que se encuentren abandonados, deteriorados, inservibles, destruidos e inutilizados;
+I. Remitir a los depósitos vehiculares, los vehículos que se encuentren abandonados, deteriorados, inservibles, destruidos e inutilizados;
 
-Trasladar a los depósitos correspondientes las cajas, remolques y vehículos de carga, que obstaculicen, limiten o impidan el uso adecuado de las vialidades, sin la autorización correspondiente, en términos de la normativa aplicable y que no cuenten con el permiso correspondiente de la Secretaría; y
+II. Trasladar a los depósitos correspondientes las cajas, remolques y vehículos de carga, que obstaculicen, limiten o impidan el uso adecuado de las vialidades, sin la autorización correspondiente, en términos de la normativa aplicable y que no cuenten con el permiso correspondiente de la Secretaría; y
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Retirar todo tipo de elementos que obstaculicen, limiten o impidan el uso adecuado de las vialidades y que hayan sido colocados sin la documentación que acredite su legal instalación o colocación. Los objetos retirados se reputarán como mostrencos y su destino quedará al arbitrio de la Alcaldía que los retiró.
+III. Retirar todo tipo de elementos que obstaculicen, limiten o impidan el uso adecuado de las vialidades y que hayan sido colocados sin la documentación que acredite su legal instalación o colocación. Los objetos retirados se reputarán como mostrencos y su destino quedará al arbitrio de la Alcaldía que los retiró.
 
 *REFORMADO, G.O. 23 DE ABRIL DE 2020*
 
@@ -907,33 +907,33 @@ Para el cumplimiento de las facultades anteriores, las Alcaldías establecerán 
 
 Son obligaciones de las Alcaldías en materia de servicio de transporte de pasajeros en ciclotaxis:
 
-Emitir opinión previa para la autorización que expida la Secretaría a los permisionarios del servicio de transporte de pasajeros en ciclotaxis, dentro de su demarcación; y
+I. Emitir opinión previa para la autorización que expida la Secretaría a los permisionarios del servicio de transporte de pasajeros en ciclotaxis, dentro de su demarcación; y
 
-Contribuir con todas aquellas acciones de la Secretaría tendientes a que el servicio de transporte de pasajeros en ciclotaxis, además de prestarse con eficacia y eficiencia, garanticen la seguridad de los usuarios y los derechos de los permisionarios.
+II. Contribuir con todas aquellas acciones de la Secretaría tendientes a que el servicio de transporte de pasajeros en ciclotaxis, además de prestarse con eficacia y eficiencia, garanticen la seguridad de los usuarios y los derechos de los permisionarios.
 
-Emitir opinión previa ante la Secretaría sobre la estructuración, redistribución, modificación y adecuación de los circuitos, derroteros y recorridos en los cuales se autoriza la prestación del servicio, de conformidad con las disposiciones de esta Ley.
+III. Emitir opinión previa ante la Secretaría sobre la estructuración, redistribución, modificación y adecuación de los circuitos, derroteros y recorridos en los cuales se autoriza la prestación del servicio, de conformidad con las disposiciones de esta Ley.
 
 ###### Artículo 18.
 
 Para la ejecución de la política de movilidad la Secretaría se auxiliará de los siguientes órganos:
 
-Consejo Asesor de Movilidad y Seguridad Vial;
+I. Consejo Asesor de Movilidad y Seguridad Vial;
 
-Comisiones Metropolitanas que se establezcan;
+II. Comisiones Metropolitanas que se establezcan;
 
-Comité del Sistema Integrado de Transporte Público;
+III. Comité del Sistema Integrado de Transporte Público;
 
-Comisión de Clasificación de Vialidades;
+IV. Comisión de Clasificación de Vialidades;
 
-Comité de Promoción para el Financiamiento del Transporte Público; y
+V. Comité de Promoción para el Financiamiento del Transporte Público; y
 
 *REFORMADA, G.O. 19 DE ABRIL DE 2016*
 
-Fondo Público de Movilidad Seguridad Vial y;
+VI. Fondo Público de Movilidad Seguridad Vial y;
 
 *ADICIONADA, G.O. 19 DE ABRIL DE 2016*
 
-Fondo Público de Atención al Ciclista y al Peatón.
+VII. Fondo Público de Atención al Ciclista y al Peatón.
 
 Podrán ser órganos auxiliares de consulta en todo lo relativo a la aplicación del presente ordenamiento, los demás Comités y subcomités en los que participa la Secretaría, las instituciones de educación superior y demás institutos, asociaciones u organizaciones especializadas en las materias contenidas en esta Ley.
 
@@ -955,17 +955,17 @@ De igual manera podrá plantear, para su consideración, acciones o bien modific
 
 Son facultades del Consejo Asesor:
 
-Proponer políticas públicas, acciones y programas prioritarios que en su caso ejecute la Secretaría para cumplir con el objeto de esta Ley;
+I. Proponer políticas públicas, acciones y programas prioritarios que en su caso ejecute la Secretaría para cumplir con el objeto de esta Ley;
 
-Emitir opinión acerca de proyectos prioritarios de vialidad y transporte, así como el establecimiento de nuevos sistemas, para la prestación del servicio de transporte público de pasajeros y de carga;
-
-*REFORMADA, G.O. 23 DE ABRIL DE 2020*
-
-Participar en la formulación del Programa Integral de Movilidad, el Programa Integral de Seguridad Vial y los demás programas específicos para los que sea convocado por la persona titular de la Jefatura de Gobierno y/o el Secretario de Movilidad; y
+II. Emitir opinión acerca de proyectos prioritarios de vialidad y transporte, así como el establecimiento de nuevos sistemas, para la prestación del servicio de transporte público de pasajeros y de carga;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Dar opinión sobre las herramientas de seguimiento, evaluación y control para la planeación de la movilidad. Los proyectos expuestos ante el Consejo Asesor de Movilidad y Seguridad Vial, serán evaluados con los estándares que garanticen la movilidad de acuerdo a esta Ley, dichas opiniones serán publicadas mediante un documento técnico, en el que se expondrán las resoluciones referidas en las fracciones anteriores, a efecto que sean considerados por la persona titular de la Jefatura de Gobierno.
+III. Participar en la formulación del Programa Integral de Movilidad, el Programa Integral de Seguridad Vial y los demás programas específicos para los que sea convocado por la persona titular de la Jefatura de Gobierno y/o el Secretario de Movilidad; y
+
+*REFORMADA, G.O. 23 DE ABRIL DE 2020*
+
+IV. Dar opinión sobre las herramientas de seguimiento, evaluación y control para la planeación de la movilidad. Los proyectos expuestos ante el Consejo Asesor de Movilidad y Seguridad Vial, serán evaluados con los estándares que garanticen la movilidad de acuerdo a esta Ley, dichas opiniones serán publicadas mediante un documento técnico, en el que se expondrán las resoluciones referidas en las fracciones anteriores, a efecto que sean considerados por la persona titular de la Jefatura de Gobierno.
 
 ###### Artículo 21.
 
@@ -989,15 +989,15 @@ El Comité del Sistema Integrado de Transporte Público, tiene como propósito d
 
 Son facultades del Comité del Sistema Integrado de Transporte Público:
 
-Establecer programas, procesos y lineamientos para implementar la integración de los servicios de transporte público de pasajeros proporcionado por la Administración Pública y los servicios de transporte concesionado, al Sistema Integrado de Trasporte (sic) Público;
+I. Establecer programas, procesos y lineamientos para implementar la integración de los servicios de transporte público de pasajeros proporcionado por la Administración Pública y los servicios de transporte concesionado, al Sistema Integrado de Trasporte (sic) Público;
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2021*
 
-Elaborar esquemas financieros y propuestas tecnológicas que permitan contar con una recaudación centralizada de las tarifas de pago, cámara de compensación e ingresos no tarifarios que determine el propio Comité; y
+II. Elaborar esquemas financieros y propuestas tecnológicas que permitan contar con una recaudación centralizada de las tarifas de pago, cámara de compensación e ingresos no tarifarios que determine el propio Comité; y
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Evaluar el Sistema Integrado de Transporte Público y presentar informes anuales a la persona titular de la Jefatura de Gobierno.
+III. Evaluar el Sistema Integrado de Transporte Público y presentar informes anuales a la persona titular de la Jefatura de Gobierno.
 
 ###### Artículo 25.
 
@@ -1015,11 +1015,11 @@ La Comisión de Clasificación de Vialidades tendrá por objeto asignar la jerar
 
 Son facultades de la Comisión de Clasificación de Vialidades:
 
-Clasificar, revisar y, en su caso, modificar la categoría de las vías;
+I. Clasificar, revisar y, en su caso, modificar la categoría de las vías;
 
-Elaborar el directorio georreferenciado de vialidades; e
+II. Elaborar el directorio georreferenciado de vialidades; e
 
-Informar a la Secretaría de Desarrollo Urbano la categoría asignada a cada vialidad para la modificación del contenido de los planos de alineamiento y derechos de vía, así como las placas de nomenclatura oficial de vías.
+III. Informar a la Secretaría de Desarrollo Urbano la categoría asignada a cada vialidad para la modificación del contenido de los planos de alineamiento y derechos de vía, así como las placas de nomenclatura oficial de vías.
 
 ###### Artículo 28.
 
@@ -1037,17 +1037,17 @@ Son funciones del Comité de Promoción para el Financiamiento del Transporte P�
 
 *REFORMADA, G.O. 7 DE DICIEMBRE DE 2017*
 
-Crear a través de la figura del fideicomiso, un Fondo de Promoción para el Financiamiento del Transporte Público; el cual deberá ser publicado en el portal oficial de la Secretaría conteniendo un informe detallado, de los conceptos y montos que para tal efecto se asignen.
+I. Crear a través de la figura del fideicomiso, un Fondo de Promoción para el Financiamiento del Transporte Público; el cual deberá ser publicado en el portal oficial de la Secretaría conteniendo un informe detallado, de los conceptos y montos que para tal efecto se asignen.
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Proponer y aplicar conjuntamente con la Secretaría, en coordinación con otras dependencias, programas de financiamiento para la renovación y mejoramiento del parque vehicular e infraestructura del servicio de transporte público concesionado, brindando apoyo a través de bonos por el porcentaje del valor de la unidad que determine el Comité, tomando como base el presupuesto que autorice el Congreso de la Ciudad de México para tal efecto;
+II. Proponer y aplicar conjuntamente con la Secretaría, en coordinación con otras dependencias, programas de financiamiento para la renovación y mejoramiento del parque vehicular e infraestructura del servicio de transporte público concesionado, brindando apoyo a través de bonos por el porcentaje del valor de la unidad que determine el Comité, tomando como base el presupuesto que autorice el Congreso de la Ciudad de México para tal efecto;
 
-Crear y vigilar el funcionamiento del Fondo de promoción para el financiamiento del transporte público, que se regirá bajo los criterios de equidad social y productividad;
+III. Crear y vigilar el funcionamiento del Fondo de promoción para el financiamiento del transporte público, que se regirá bajo los criterios de equidad social y productividad;
 
-Proponer a la Secretaría la autorización de gravámenes de las concesiones de transporte público, para que los concesionarios puedan acceder a financiamientos para la renovación, mejora del parque vehicular o infraestructura de dicho servicio; y
+IV. Proponer a la Secretaría la autorización de gravámenes de las concesiones de transporte público, para que los concesionarios puedan acceder a financiamientos para la renovación, mejora del parque vehicular o infraestructura de dicho servicio; y
 
-Supervisar y prevenir que en el caso de incumplimiento de pago por parte del concesionario acreditado, la Secretaría transmita los derechos y obligaciones derivados de la concesión a un tercero, con el propósito de evitar la suspensión o deterioro del servicio de transporte público en perjuicio de los usuarios.
+V. Supervisar y prevenir que en el caso de incumplimiento de pago por parte del concesionario acreditado, la Secretaría transmita los derechos y obligaciones derivados de la concesión a un tercero, con el propósito de evitar la suspensión o deterioro del servicio de transporte público en perjuicio de los usuarios.
 
 La Secretaría deberá prever en su anteproyecto de presupuesto, los recursos que aportará al Fondo, que no excederán del monto recaudado por concepto del pago de derechos de revista vehicular.
 
@@ -1055,19 +1055,19 @@ La Secretaría deberá prever en su anteproyecto de presupuesto, los recursos qu
 
 El Comité de Promoción para el Financiamiento del Transporte Público estará integrado por un representante de:
 
-La Secretaría;
+I. La Secretaría;
 
-La Secretaría de Desarrollo Económico;
+II. La Secretaría de Desarrollo Económico;
 
-La Secretaría de Obras y Servicios;
+III. La Secretaría de Obras y Servicios;
 
-La Secretaría de Finanzas;
+IV. La Secretaría de Finanzas;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-La Secretaría de la Contraloría General; y
+V. La Secretaría de la Contraloría General; y
 
-La Comisión Metropolitana de la materia.
+VI. La Comisión Metropolitana de la materia.
 
 ###### Artículo 32.
 
@@ -1083,47 +1083,47 @@ Los recursos del Fondo Público de Movilidad y Seguridad Vial estarán integrado
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Los recursos destinados para ese efecto en el Presupuesto de Egresos de la Ciudad de México;
+I. Los recursos destinados para ese efecto en el Presupuesto de Egresos de la Ciudad de México;
 
-Los productos de sus operaciones y de la inversión de fondos;
+II. Los productos de sus operaciones y de la inversión de fondos;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Los relativos al pago de derechos correspondientes a la resolución administrativa de impacto de movilidad y cualquier otro tipo de ingresos por la realización de acciones de compensación de los efectos negativos sobre la movilidad y la calidad de vida que; en su caso, le sean transferidos por la Secretaría de Finanzas de la Ciudad; en términos de los ordenamientos jurídicos aplicables;
+III. Los relativos al pago de derechos correspondientes a la resolución administrativa de impacto de movilidad y cualquier otro tipo de ingresos por la realización de acciones de compensación de los efectos negativos sobre la movilidad y la calidad de vida que; en su caso, le sean transferidos por la Secretaría de Finanzas de la Ciudad; en términos de los ordenamientos jurídicos aplicables;
 
-Las herencias, legados y donaciones que reciba; y
+IV. Las herencias, legados y donaciones que reciba; y
 
 *ADICIONADA, G.O. 19 DE ABRIL DE 2016*
 
-Los provenientes de Fideicomisos
+V. Los provenientes de Fideicomisos
 
-Los demás recursos que se generen por cualquier otro concepto.
+VI. Los demás recursos que se generen por cualquier otro concepto.
 
 ###### Artículo 34.
 
 Son funciones del Fondo Público de Movilidad y Seguridad Vial:
 
-Promover alternativas de movilidad a través de propulsión humana, el mayor uso del transporte público, energías alternativas, menor dependencia de modos de transporte motorizados individuales y mejorar tecnologías y combustibles;
+I. Promover alternativas de movilidad a través de propulsión humana, el mayor uso del transporte público, energías alternativas, menor dependencia de modos de transporte motorizados individuales y mejorar tecnologías y combustibles;
 
-Implementar acciones para la integración y mejora del servicio de transporte público;
+II. Implementar acciones para la integración y mejora del servicio de transporte público;
 
-Proponer mejoras a la infraestructura para la movilidad y servicios auxiliares;
+III. Proponer mejoras a la infraestructura para la movilidad y servicios auxiliares;
 
-Realizar estudios para la innovación, mejora tecnológica e informática del sector movilidad;
+IV. Realizar estudios para la innovación, mejora tecnológica e informática del sector movilidad;
 
-Desarrollar programas de información, educación e investigación en materia de cultura de la movilidad;
+V. Desarrollar programas de información, educación e investigación en materia de cultura de la movilidad;
 
-Elaborar iniciativas que promuevan el diseño universal en la infraestructura para la movilidad y de transporte;
+VI. Elaborar iniciativas que promuevan el diseño universal en la infraestructura para la movilidad y de transporte;
 
-Desarrollar acciones para reducir hechos de tránsito en los puntos conflictivos de la Ciudad;
+VII. Desarrollar acciones para reducir hechos de tránsito en los puntos conflictivos de la Ciudad;
 
-Fomentar el desarrollo urbano orientado al transporte público y la distribución eficiente de bienes y mercancías; y
+VIII. Fomentar el desarrollo urbano orientado al transporte público y la distribución eficiente de bienes y mercancías; y
 
-Desarrollar acciones vinculadas con inspección y vigilancia en las materias a que se refiere esta Ley y a los Programas Integrales de Movilidad y Seguridad Vial.
+IX. Desarrollar acciones vinculadas con inspección y vigilancia en las materias a que se refiere esta Ley y a los Programas Integrales de Movilidad y Seguridad Vial.
 
 *ADICIONADA, G.O. 19 DE ABRIL DE 2016*
 
-Desarrollar acciones que protejan a los peatones y a los ciclistas.
+X. Desarrollar acciones que protejan a los peatones y a los ciclistas.
 
 ###### Artículo 34 Bis.
 
@@ -1133,11 +1133,11 @@ Los recursos del Fondo Público de Atención al Ciclista y al Peatón, estarán 
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Los recursos destinados para ese efecto en el Presupuesto de Egresos de la Ciudad de México.
+I. Los recursos destinados para ese efecto en el Presupuesto de Egresos de la Ciudad de México.
 
-Los productos de sus operaciones y de la inversión de fondos;
+II. Los productos de sus operaciones y de la inversión de fondos;
 
-Los demás recursos que se generen por cualquier otro concepto.
+III. Los demás recursos que se generen por cualquier otro concepto.
 
 ###### Artículo 34 Ter.
 
@@ -1145,9 +1145,9 @@ Los demás recursos que se generen por cualquier otro concepto.
 
 Son funciones del Fondo Público de Atención al Ciclista y al Peatón:
 
-Implementar mejoras a la infraestructura para la movilidad no motorizada y peatonal;
+I. Implementar mejoras a la infraestructura para la movilidad no motorizada y peatonal;
 
-Desarrollar acciones para reducir los accidentes a peatones y ciclistas.
+II. Desarrollar acciones para reducir los accidentes a peatones y ciclistas.
 
 ### Título SEGUNDO · DE LA PLANEACIÓN Y LA POLÍTICA DE MOVILIDAD
 
@@ -1175,37 +1175,37 @@ La planeación deberá fijar objetivos, metas, tiempos de ejecución, estrategia
 
 La planeación de la movilidad y de la seguridad vial en la Ciudad, observará los siguientes criterios:
 
-Procurar la integración física, operativa, informativa, de imagen y de modo de pago para garantizar que los horarios, transferencias modales, frecuencias de paso y demás infraestructura y condiciones en las que se proporciona el servicio de transporte público colectivo, sean de calidad para el usuario y que busque la conexión de rutas urbanas y metropolitanas;
+I. Procurar la integración física, operativa, informativa, de imagen y de modo de pago para garantizar que los horarios, transferencias modales, frecuencias de paso y demás infraestructura y condiciones en las que se proporciona el servicio de transporte público colectivo, sean de calidad para el usuario y que busque la conexión de rutas urbanas y metropolitanas;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Adoptar medidas en materia de educación vial, con el objetivo de garantizar la protección de la vida y de la integridad física especialmente, de las personas con discapacidad y/o movilidad limitada;
+II. Adoptar medidas en materia de educación vial, con el objetivo de garantizar la protección de la vida y de la integridad física especialmente, de las personas con discapacidad y/o movilidad limitada;
 
-Establecer criterios y acciones de diseño universal en la infraestructura para la movilidad con especial atención a los requerimientos de personas con discapacidad y movilidad limitada;
+III. Establecer criterios y acciones de diseño universal en la infraestructura para la movilidad con especial atención a los requerimientos de personas con discapacidad y movilidad limitada;
 
-Establecer las medidas que incentiven y fomenten el uso del transporte público y el uso racional del automóvil particular;
+IV. Establecer las medidas que incentiven y fomenten el uso del transporte público y el uso racional del automóvil particular;
 
-Promover la participación ciudadana en la toma de decisiones que incidan en la movilidad;
+V. Promover la participación ciudadana en la toma de decisiones que incidan en la movilidad;
 
-Garantizar que la movilidad fomente el desarrollo urbano sustentable y la funcionalidad de la vía pública, en observancia a las disposiciones relativas al uso del suelo y la imagen urbana con relación a la oferta de transporte público, a través de medidas coordinadas con la Secretaría de Desarrollo Urbano y los municipios metropolitanos que desincentiven el desarrollo de proyectos inmobiliarios en lugares que no estén cubiertos por el Sistema Integrado de Transporte;
+VI. Garantizar que la movilidad fomente el desarrollo urbano sustentable y la funcionalidad de la vía pública, en observancia a las disposiciones relativas al uso del suelo y la imagen urbana con relación a la oferta de transporte público, a través de medidas coordinadas con la Secretaría de Desarrollo Urbano y los municipios metropolitanos que desincentiven el desarrollo de proyectos inmobiliarios en lugares que no estén cubiertos por el Sistema Integrado de Transporte;
 
-Impulsar programas y proyectos que permitan la aproximación entre la vivienda, el trabajo y servicios educativos, de salud o culturales y complementarios que eviten y reduzcan las externalidades negativas de la movilidad;
+VII. Impulsar programas y proyectos que permitan la aproximación entre la vivienda, el trabajo y servicios educativos, de salud o culturales y complementarios que eviten y reduzcan las externalidades negativas de la movilidad;
 
-Priorizar la planeación de los sistemas de transporte público y de la movilidad no motorizada;
+VIII. Priorizar la planeación de los sistemas de transporte público y de la movilidad no motorizada;
 
-Incrementar la resiliencia del sistema de movilidad fomentando diversas opciones de transporte y procurando la autonomía, eficiencia, evaluación continua y fortaleza en los elementos cruciales del sistema;
-
-*REFORMADA, G.O. 4 DE AGOSTO DE 2021*
-
-Promover acciones para hacer más eficiente la distribución de mercancías con objeto de aumentar la productividad de la Ciudad, y reducir los impactos de los vehículos de carga en los demás usuarios del sistema de movilidad;
+IX. Incrementar la resiliencia del sistema de movilidad fomentando diversas opciones de transporte y procurando la autonomía, eficiencia, evaluación continua y fortaleza en los elementos cruciales del sistema;
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2021*
 
-Tomar decisiones con base en diagnósticos, pronósticos y criterios técnicos que garanticen el uso eficiente de los recursos públicos, y
+X. Promover acciones para hacer más eficiente la distribución de mercancías con objeto de aumentar la productividad de la Ciudad, y reducir los impactos de los vehículos de carga en los demás usuarios del sistema de movilidad;
+
+*REFORMADA, G.O. 4 DE AGOSTO DE 2021*
+
+XI. Tomar decisiones con base en diagnósticos, pronósticos y criterios técnicos que garanticen el uso eficiente de los recursos públicos, y
 
 *ADICIONADA, G.O. 4 DE AGOSTO DE 2021*
 
-Promover políticas y planes con perspectiva de género que promuevan y garanticen la igualdad sustantiva, la equidad, la seguridad e integridad física de las mujeres en materia de movilidad, así como estrategias y acciones que prevengan y erradiquen la violencia sexual, el acoso y las agresiones dentro del sistema de transporte público integrado y concesionado.
+XII. Promover políticas y planes con perspectiva de género que promuevan y garanticen la igualdad sustantiva, la equidad, la seguridad e integridad física de las mujeres en materia de movilidad, así como estrategias y acciones que prevengan y erradiquen la violencia sexual, el acoso y las agresiones dentro del sistema de transporte público integrado y concesionado.
 
 #### Capítulo II · PLANEACIÓN DE LA MOVILIDAD
 
@@ -1217,11 +1217,11 @@ Los servicios públicos referentes a movilidad, transporte y vialidad en todas s
 
 La planeación de la movilidad y de la seguridad vial se ejecutará a través de los siguientes instrumentos:
 
-Programa Integral de Movilidad;
+I. Programa Integral de Movilidad;
 
-Programa Integral de Seguridad Vial; y
+II. Programa Integral de Seguridad Vial; y
 
-Programas específicos.
+III. Programas específicos.
 
 Los programas y sus modificaciones serán formulados con base en los resultados que arrojen los sistemas de información y seguimiento de movilidad y de seguridad vial, a fin de verificar su congruencia con otros instrumentos de planeación y determinar si los factores de aprobación de un programa persisten y, en su caso, modificarlo o formular uno nuevo.
 
@@ -1241,43 +1241,43 @@ Dentro de este programa, deberá contemplarse la elaboración y aplicación de u
 
 El Programa Integral de Movilidad debe contener como mínimo:
 
-El diagnóstico;
+I. El diagnóstico;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Las metas y objetivos específicos en función de las prioridades establecidas en el Plan General de Desarrollo de la Ciudad;
+II. Las metas y objetivos específicos en función de las prioridades establecidas en el Plan General de Desarrollo de la Ciudad;
 
-Los subprogramas, líneas programáticas y acciones que especifiquen la forma en que contribuirán a la conducción del desarrollo sustentable de la Ciudad; como mínimo debe incluir temas referentes a:
+III. Los subprogramas, líneas programáticas y acciones que especifiquen la forma en que contribuirán a la conducción del desarrollo sustentable de la Ciudad; como mínimo debe incluir temas referentes a:
 
-Ordenación del tránsito de vehículos;
+a) Ordenación del tránsito de vehículos;
 
-Promoción e integración del transporte público de pasajeros;
+b) Promoción e integración del transporte público de pasajeros;
 
-Fomento del uso de la bicicleta y de los desplazamientos a pie, así como la accesibilidad para el desplazamiento de personas con discapacidad;
+c) Fomento del uso de la bicicleta y de los desplazamientos a pie, así como la accesibilidad para el desplazamiento de personas con discapacidad;
 
-Ordenación y aprovechamiento de la red vial primaria;
+d) Ordenación y aprovechamiento de la red vial primaria;
 
-Mejoramiento y eficiencia del transporte público de pasajeros, con énfasis en la accesibilidad para las personas con discapacidad;
+e) Mejoramiento y eficiencia del transporte público de pasajeros, con énfasis en la accesibilidad para las personas con discapacidad;
 
-Infraestructura para la movilidad;
+f) Infraestructura para la movilidad;
 
-Gestión del estacionamiento;
+g) Gestión del estacionamiento;
 
-Transporte y distribución de mercancías;
+h) Transporte y distribución de mercancías;
 
-Gestión del transporte metropolitano;
+i) Gestión del transporte metropolitano;
 
-Medidas para promover la circulación de personas y vehículos con prudencia y cortesía, así como la promoción de un cambio de hábitos en la forma en que se realizan los desplazamientos diarios que suscite una movilidad más sustentable; y
+j) Medidas para promover la circulación de personas y vehículos con prudencia y cortesía, así como la promoción de un cambio de hábitos en la forma en que se realizan los desplazamientos diarios que suscite una movilidad más sustentable; y
 
-Acciones encaminadas a reducir hechos de tránsito.
+k) Acciones encaminadas a reducir hechos de tránsito.
 
-Las relaciones con otros instrumentos de planeación;
+IV. Las relaciones con otros instrumentos de planeación;
 
-Las responsabilidades que rigen el desempeño de su ejecución;
+V. Las responsabilidades que rigen el desempeño de su ejecución;
 
-Las acciones de coordinación con dependencias federales, entidades federativas y municipios; y
+VI. Las acciones de coordinación con dependencias federales, entidades federativas y municipios; y
 
-Los mecanismos específicos para la evaluación, actualización y, en su caso, corrección del programa.
+VII. Los mecanismos específicos para la evaluación, actualización y, en su caso, corrección del programa.
 
 ###### Artículo 42.
 
@@ -1291,31 +1291,31 @@ Corresponde a la Secretaría, en coordinación con Seguridad Ciudadana, Secretar
 
 El Programa Integral de Seguridad Vial debe incluir como mínimo:
 
-El diagnóstico;
+I. El diagnóstico;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Las metas y objetivos específicos en función de las prioridades establecidas en el Plan General de Desarrollo de la Ciudad;
+II. Las metas y objetivos específicos en función de las prioridades establecidas en el Plan General de Desarrollo de la Ciudad;
 
-Los subprogramas, líneas programáticas y acciones, que especifiquen la forma en que contribuirán a la conducción del desarrollo de la Ciudad; como mínimo debe incluir temas referentes a:
+III. Los subprogramas, líneas programáticas y acciones, que especifiquen la forma en que contribuirán a la conducción del desarrollo de la Ciudad; como mínimo debe incluir temas referentes a:
 
-Patrón de ocurrencia de hechos de tránsito;
+a) Patrón de ocurrencia de hechos de tránsito;
 
-Condiciones de la infraestructura y de los elementos incorporados a la vía;
+b) Condiciones de la infraestructura y de los elementos incorporados a la vía;
 
-Intersecciones y corredores con mayor índice de hechos de tránsito en vías primarias;
+c) Intersecciones y corredores con mayor índice de hechos de tránsito en vías primarias;
 
-Actividades de prevención de hechos de tránsito; y
+d) Actividades de prevención de hechos de tránsito; y
 
-Ordenamiento y regulación del uso de la motocicleta.
+e) Ordenamiento y regulación del uso de la motocicleta.
 
-Las relaciones con otros instrumentos de planeación;
+IV. Las relaciones con otros instrumentos de planeación;
 
-Las responsabilidades que regirán el desempeño en su ejecución;
+V. Las responsabilidades que regirán el desempeño en su ejecución;
 
-Las acciones de coordinación con dependencias federales, entidades federativas y municipios; y
+VI. Las acciones de coordinación con dependencias federales, entidades federativas y municipios; y
 
-Los mecanismos específicos para la evaluación, actualización y, en su caso, corrección del programa.
+VII. Los mecanismos específicos para la evaluación, actualización y, en su caso, corrección del programa.
 
 ###### Artículo 44.
 
@@ -1329,19 +1329,19 @@ Los programas específicos tienen por objeto fijar las estrategias puntuales par
 
 El seguimiento, evaluación y control de la política, los programas y proyectos en materia de movilidad y seguridad vial se realizarán a través de las siguientes herramientas:
 
-Sistema de información y seguimiento de movilidad;
+I. Sistema de información y seguimiento de movilidad;
 
-Sistema de información y seguimiento de seguridad vial;
+II. Sistema de información y seguimiento de seguridad vial;
 
-Anuario de movilidad;
+III. Anuario de movilidad;
 
-Auditorías de movilidad y seguridad vial;
+IV. Auditorías de movilidad y seguridad vial;
 
-Banco de proyectos de infraestructura para la movilidad; y
+V. Banco de proyectos de infraestructura para la movilidad; y
 
-Encuesta ciudadana.
+VI. Encuesta ciudadana.
 
-Consulta ciudadana.
+VII. Consulta ciudadana.
 
 ###### Artículo 47.
 
@@ -1379,9 +1379,9 @@ La Secretaría pondrá a disposición de la ciudadanía un informe anual de los 
 
 Las auditorías de movilidad y seguridad vial se llevarán a cabo por la Secretaría y se podrán aplicar a todos los proyectos viales y de transporte:
 
-Como instrumentos preventivos y correctivos que analicen la operación de la infraestructura de movilidad e identifiquen las medidas necesarias que se deben emprender para que se cumplan los criterios de movilidad y seguridad vial enunciados en esta Ley; y
+I. Como instrumentos preventivos y correctivos que analicen la operación de la infraestructura de movilidad e identifiquen las medidas necesarias que se deben emprender para que se cumplan los criterios de movilidad y seguridad vial enunciados en esta Ley; y
 
-Como instrumentos para evaluar proyectos y obras relacionadas con movilidad, transporte y vialidad, que deberán ser remitidas a la Secretaría para su aprobación. Dichos proyectos y obras deberán ajustarse a los objetivos de los Programas Integrales de Movilidad y de Seguridad Vial.
+II. Como instrumentos para evaluar proyectos y obras relacionadas con movilidad, transporte y vialidad, que deberán ser remitidas a la Secretaría para su aprobación. Dichos proyectos y obras deberán ajustarse a los objetivos de los Programas Integrales de Movilidad y de Seguridad Vial.
 
 Para la aplicación de estas auditorías la Secretaría se ajustará a lo establecido en el Reglamento y a los lineamientos técnicos que publique para tal fin.
 
@@ -1413,9 +1413,9 @@ En respuesta a la solicitud presentada por el promovente respecto a la evaluaci�
 
 El informe preventivo es el documento que los promoventes de nuevos proyectos y obras privadas deberán presentar ante la Secretaría, conforme a los lineamientos técnicos que para efecto se establezcan, así como los plazos para emitirlo, los cuales no podrán ser mayores a quince días hábiles, para que la Secretaría defina conforme al Reglamento, el tipo de Manifestación de Impacto de Movilidad a que estarán sujetos, en las siguientes modalidades:
 
-Manifestación de impacto de movilidad general; y
+a) Manifestación de impacto de movilidad general; y
 
-Manifestación de impacto de movilidad especifica.
+b) Manifestación de impacto de movilidad especifica.
 
 En el Reglamento se establecen las obras privadas que estarán sujetas a la presentación de un estudio de impacto de movilidad en cualquiera de sus modalidades.
 
@@ -1433,81 +1433,81 @@ Con la finalidad de contribuir con la simplificación administrativa y no contra
 
 El Servicio de Transporte en la Ciudad, para los efectos de esta Ley, se clasifica en:
 
-Servicio de Transporte de Pasajeros, y
+I. Servicio de Transporte de Pasajeros, y
 
-Servicio de Transporte de Carga.
+II. Servicio de Transporte de Carga.
 
 ###### Artículo 56.
 
 El Servicio de Transporte de Pasajeros se clasifica en:
 
-Público:
+I. Público:
 
-Masivo;
+a) Masivo;
 
-Colectivo;
+b) Colectivo;
 
-Individual; y
+c) Individual; y
 
-Ciclotaxis.
+d) Ciclotaxis.
 
-Mercantil:
+II. Mercantil:
 
-Escolar;
+a) Escolar;
 
-De personal;
+b) De personal;
 
-Turístico; y
+c) Turístico; y
 
-Especializado en todas sus modalidades.
+d) Especializado en todas sus modalidades.
 
-Privado:
+III. Privado:
 
-Escolar;
+a) Escolar;
 
-De personal;
+b) De personal;
 
-Turístico;
+c) Turístico;
 
-Especializado en todas sus modalidades; y
+d) Especializado en todas sus modalidades; y
 
-Seguridad Privada.
+e) Seguridad Privada.
 
-Particular
+IV. Particular
 
 ###### Artículo 57.
 
 El servicio de transporte de carga, se clasifica en:
 
-Público:
+I. Público:
 
-Carga en general; y
+a) Carga en general; y
 
-Grúas de arrastre o salvamento.
+b) Grúas de arrastre o salvamento.
 
-Mercantil:
+II. Mercantil:
 
-De valores y mensajería;
+a) De valores y mensajería;
 
-Carga de sustancias tóxicas o peligrosas;
+b) Carga de sustancias tóxicas o peligrosas;
 
-Grúas de arrastre o salvamento; y
+c) Grúas de arrastre o salvamento; y
 
-Carga especializada en todas sus modalidades.
+d) Carga especializada en todas sus modalidades.
 
-Privado:
+III. Privado:
 
-Para el servicio de una negociación o empresa;
+a) Para el servicio de una negociación o empresa;
 
-De valores y mensajería;
+b) De valores y mensajería;
 
-Carga de sustancias tóxicas o peligrosas;
+c) Carga de sustancias tóxicas o peligrosas;
 
-Grúas de arrastre o salvamento; y
+d) Grúas de arrastre o salvamento; y
 
-Carga especializada en todas sus modalidades.
+e) Carga especializada en todas sus modalidades.
 
-Particular
+IV. Particular
 
 ###### Artículo 58.
 
@@ -1567,11 +1567,11 @@ Para la obtención de licencias o permisos para conducir de cualquier tipo, ser�
 
 Las licencias o permisos para conducir se extinguen por las siguientes causas:
 
-Suspensión o cancelación;
+I. Suspensión o cancelación;
 
-Expiración del plazo por el que fue otorgada; y
+II. Expiración del plazo por el que fue otorgada; y
 
-Las previstas en las disposiciones jurídicas y administrativas aplicables.
+III. Las previstas en las disposiciones jurídicas y administrativas aplicables.
 
 ###### Artículo 67.
 
@@ -1581,39 +1581,39 @@ La Secretaría deberá cancelar de forma definitiva las licencias o permisos par
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2021*
 
-Cuando el titular sea sancionado por segunda vez en un periodo de un año, por conducir un vehículo motorizado bajo los efectos del alcohol y/o narcóticos en los términos del Reglamento de Tránsito;
+I. Cuando el titular sea sancionado por segunda vez en un periodo de un año, por conducir un vehículo motorizado bajo los efectos del alcohol y/o narcóticos en los términos del Reglamento de Tránsito;
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2021*
 
-Cuando el titular sea sancionado por tercera ocasión en un periodo de tres años por conducir un vehículo motorizado bajo los efectos del alcohol y/o narcóticos en los términos del Reglamento de Tránsito;
+II. Cuando el titular sea sancionado por tercera ocasión en un periodo de tres años por conducir un vehículo motorizado bajo los efectos del alcohol y/o narcóticos en los términos del Reglamento de Tránsito;
 
-Cuando al titular se le sancione en dos ocasiones con la suspensión del permiso o la licencia de conducir;
+IV. Cuando al titular se le sancione en dos ocasiones con la suspensión del permiso o la licencia de conducir;
 
-Cuando se compruebe que la información proporcionada para su expedición es falsa, o bien que alguno de los documentos presentados es falso o alterado, en cuyo caso se dará vista a la autoridad competente; y
+V. Cuando se compruebe que la información proporcionada para su expedición es falsa, o bien que alguno de los documentos presentados es falso o alterado, en cuyo caso se dará vista a la autoridad competente; y
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2021*
 
-Cuando una autoridad jurisdiccional o ministerial determine en definitiva que el hecho de tránsito fue causado por negligencia, impericia, falta de cuidado o irresponsabilidad del titular y éste tenga como consecuencia la perdida de la vida o cause lesiones que pongan en peligro la seguridad o la vida de los usuarios y/o terceros o; y
+VI. Cuando una autoridad jurisdiccional o ministerial determine en definitiva que el hecho de tránsito fue causado por negligencia, impericia, falta de cuidado o irresponsabilidad del titular y éste tenga como consecuencia la perdida de la vida o cause lesiones que pongan en peligro la seguridad o la vida de los usuarios y/o terceros o; y
 
 *ADICIONADA, G.O. 4 DE AGOSTO DE 2021*
 
-Tratándose de transporte privado o público de pasajeros o de carga, cuando el titular conduzca en estado de ebriedad y/o bajo la influencia de los efectos del alcohol y/o narcóticos, la cancelación procederá desde la primera ocasión en que sea sancionado en los términos del Reglamento de Tránsito. Los conductores de vehículos destinados al servicio de transporte privado o público de pasajeros o de carga que se hayan visto involucradas (sic) en algún hecho de tránsito están obligados a someterse a las pruebas de detección de ingestión de alcohol o de narcóticos, estupefacientes o psicotrópicos; mismas que deberán ser realizadas por el personal autorizado para tal efecto, en los términos de lo establecido en el Reglamento de Tránsito.
+VII. Tratándose de transporte privado o público de pasajeros o de carga, cuando el titular conduzca en estado de ebriedad y/o bajo la influencia de los efectos del alcohol y/o narcóticos, la cancelación procederá desde la primera ocasión en que sea sancionado en los términos del Reglamento de Tránsito. Los conductores de vehículos destinados al servicio de transporte privado o público de pasajeros o de carga que se hayan visto involucradas (sic) en algún hecho de tránsito están obligados a someterse a las pruebas de detección de ingestión de alcohol o de narcóticos, estupefacientes o psicotrópicos; mismas que deberán ser realizadas por el personal autorizado para tal efecto, en los términos de lo establecido en el Reglamento de Tránsito.
 
 ###### Artículo 68.
 
 La Secretaría suspenderá en forma temporal el uso de licencia o permiso para conducir, por un término de seis meses a tres años, en los siguientes casos:
 
-Si el conductor acumula tres infracciones a la presente Ley o sus reglamentos en el transcurso de un año;
+I. Si el conductor acumula tres infracciones a la presente Ley o sus reglamentos en el transcurso de un año;
 
-Cuando el titular de la misma haya causado algún daño a terceros o a sus bienes sin resarcirlo, al conducir un vehículo;
+II. Cuando el titular de la misma haya causado algún daño a terceros o a sus bienes sin resarcirlo, al conducir un vehículo;
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2021*
 
-Por un año, cuando la persona titular sea sancionado (sic) por primera ocasión por conducir un vehículo motorizado bajo los efectos del alcohol y/o narcóticos en los términos del Reglamento de Tránsito; quedando obligada la persona infractora a someterse, a su costa, a un tratamiento de combate a las adicciones que determine su rehabilitación en una institución especializada pública o privada; y
+III. Por un año, cuando la persona titular sea sancionado (sic) por primera ocasión por conducir un vehículo motorizado bajo los efectos del alcohol y/o narcóticos en los términos del Reglamento de Tránsito; quedando obligada la persona infractora a someterse, a su costa, a un tratamiento de combate a las adicciones que determine su rehabilitación en una institución especializada pública o privada; y
 
 *REFORMADO, G.O. 4 DE AGOSTO DE 2021*
 
-Por tres años, cuando la persona titular sea sancionado (sic) por segunda ocasión en un periodo menor a tres años por conducir un vehículo motorizado bajo los efectos del alcohol y/o narcóticos en los términos del Reglamento de Tránsito; quedando obligada la persona infractora a someterse, a su costa, a un tratamiento de combate a las adicciones que determine su rehabilitación en una institución especializada pública o privada.
+IV. Por tres años, cuando la persona titular sea sancionado (sic) por segunda ocasión en un periodo menor a tres años por conducir un vehículo motorizado bajo los efectos del alcohol y/o narcóticos en los términos del Reglamento de Tránsito; quedando obligada la persona infractora a someterse, a su costa, a un tratamiento de combate a las adicciones que determine su rehabilitación en una institución especializada pública o privada.
 
 *REFORMADO, G.O. 23 DE ABRIL DE 2020*
 
@@ -1629,19 +1629,19 @@ El conductor que infrinja el párrafo anterior, se le impondrá una sanción de 
 
 A ninguna persona se le reexpedirá un permiso o licencia para conducir en los siguientes casos:
 
-Si el permiso o licencia para conducir está suspendida o cancelada;
+I. Si el permiso o licencia para conducir está suspendida o cancelada;
 
 *REFORMADA [N. DE E. REUBICADA ANTES FRACCIÓN III], G.O. 23 DE ABRIL DE 2020*
 
-Cuando presente documentación falsa o alterada o proporcione informes falsos, en la solicitud correspondiente;
+II. Cuando presente documentación falsa o alterada o proporcione informes falsos, en la solicitud correspondiente;
 
 *REFORMADA [N. DE E. REUBICADA ANTES FRACCIÓN IV], G.O. 23 DE ABRIL DE 2020*
 
-Cuando le haya sido cancelado un permiso o concesión por causas imputables a su persona; y
+III. Cuando le haya sido cancelado un permiso o concesión por causas imputables a su persona; y
 
 *REFORMADA [N. DE E. REUBICADA ANTES FRACCIÓN V], G.O. 23 DE ABRIL DE 2020*
 
-Cuando así lo ordene la autoridad judicial o administrativa.
+IV. Cuando así lo ordene la autoridad judicial o administrativa.
 
 ###### Artículo 69 Bis.
 
@@ -1707,31 +1707,31 @@ La prestación del servicio público de transporte de pasajeros proporcionado di
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-El Sistema de Transporte Colectivo “Metro”, Organismo Público descentralizado con personalidad jurídica y patrimonio propio, cuya planeación, organización, crecimiento y desarrollo se regirá por su decreto de creación y por las disposiciones jurídicas y administrativas aplicables, forma parte del Programa Integral de Movilidad de la Ciudad de México; la red pública de transporte de pasajeros deberá ser planeada como alimentador de este sistema;
+I. El Sistema de Transporte Colectivo “Metro”, Organismo Público descentralizado con personalidad jurídica y patrimonio propio, cuya planeación, organización, crecimiento y desarrollo se regirá por su decreto de creación y por las disposiciones jurídicas y administrativas aplicables, forma parte del Programa Integral de Movilidad de la Ciudad de México; la red pública de transporte de pasajeros deberá ser planeada como alimentador de este sistema;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-El Servicio de Transportes Eléctricos de la Ciudad de México, Organismo Público descentralizado con personalidad jurídica y patrimonio propios, en su planeación, crecimiento y desarrollo se ajustará a su instrumento de creación y por las disposiciones jurídicas y administrativas aplicables, forma parte del Programa Integral de Movilidad de la Ciudad de México;
+II. El Servicio de Transportes Eléctricos de la Ciudad de México, Organismo Público descentralizado con personalidad jurídica y patrimonio propios, en su planeación, crecimiento y desarrollo se ajustará a su instrumento de creación y por las disposiciones jurídicas y administrativas aplicables, forma parte del Programa Integral de Movilidad de la Ciudad de México;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-La Red de Transporte de Pasajeros de la Ciudad de México, Organismo Público Descentralizado con personalidad jurídica y patrimonio propios, en su planeación, crecimiento y desarrollo se ajustará a su instrumento de creación y por las disposiciones jurídicas y administrativas aplicables, forma parte del Programa Integral de Movilidad de la Ciudad de México; será un alimentador de los sistemas masivos de transporte;
+III. La Red de Transporte de Pasajeros de la Ciudad de México, Organismo Público Descentralizado con personalidad jurídica y patrimonio propios, en su planeación, crecimiento y desarrollo se ajustará a su instrumento de creación y por las disposiciones jurídicas y administrativas aplicables, forma parte del Programa Integral de Movilidad de la Ciudad de México; será un alimentador de los sistemas masivos de transporte;
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2021*
 
-El Sistema de Corredores de Transporte Público de Pasajeros de la Ciudad de México “Metrobús”, Organismo Público Descentralizado de la Administración Pública de la Ciudad, sectorizado a la Secretaría; cuenta con personalidad jurídica y patrimonio propios, además de autonomía técnica y administrativa en su planeación, crecimiento y desarrollo, se ajustará a su instrumento de creación y por las disposiciones jurídicas y administrativas aplicables, forma parte del Programa Integral de Movilidad de la Ciudad de México;
+IV. El Sistema de Corredores de Transporte Público de Pasajeros de la Ciudad de México “Metrobús”, Organismo Público Descentralizado de la Administración Pública de la Ciudad, sectorizado a la Secretaría; cuenta con personalidad jurídica y patrimonio propios, además de autonomía técnica y administrativa en su planeación, crecimiento y desarrollo, se ajustará a su instrumento de creación y por las disposiciones jurídicas y administrativas aplicables, forma parte del Programa Integral de Movilidad de la Ciudad de México;
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2021*
 
-El Sistema de Transporte Público Cablebús, Unidad Administrativa adscrita al Servicio de Transportes Eléctricos de la Ciudad de México, su desarrollo se ajustará a su instrumento de creación y por las disposiciones jurídicas y administrativas aplicables, forma parte del Programa Integral de Movilidad de la Ciudad de México.
+V. El Sistema de Transporte Público Cablebús, Unidad Administrativa adscrita al Servicio de Transportes Eléctricos de la Ciudad de México, su desarrollo se ajustará a su instrumento de creación y por las disposiciones jurídicas y administrativas aplicables, forma parte del Programa Integral de Movilidad de la Ciudad de México.
 
 *REFORMADA [N. DE E. ADICIONADA], G.O. 4 DE AGOSTO DE 2021*
 
-El Organismo Regulador de Transporte, Organismo Público Descentralizado de la Administración Pública de la Ciudad, sectorizado a la Secretaría; cuenta con personalidad jurídica y patrimonio propios, además de su autonomía técnica y administrativa en su planeación, crecimiento y desarrollo, se ajustará a su instrumento de creación y por las disposiciones jurídicas y administrativas aplicables, forma parte del Programa Integral de Movilidad de la Ciudad de México; y
+VI. El Organismo Regulador de Transporte, Organismo Público Descentralizado de la Administración Pública de la Ciudad, sectorizado a la Secretaría; cuenta con personalidad jurídica y patrimonio propios, además de su autonomía técnica y administrativa en su planeación, crecimiento y desarrollo, se ajustará a su instrumento de creación y por las disposiciones jurídicas y administrativas aplicables, forma parte del Programa Integral de Movilidad de la Ciudad de México; y
 
 *ADICIONADA [N. DE E. REFORMADA Y REUBICADA], G.O. 4 DE AGOSTO DE 2021*
 
-Adicionalmente, aquellos establecidos o los que decrete la persona titular de la Jefatura de Gobierno para satisfacer las necesidades de traslado de la población.
+VII. Adicionalmente, aquellos establecidos o los que decrete la persona titular de la Jefatura de Gobierno para satisfacer las necesidades de traslado de la población.
 
 ###### Artículo 79.
 
@@ -1785,15 +1785,15 @@ Para efectos de esta Ley y sus reglamentos, constituye servicio público de carg
 
 El servicio de transporte concesionado se clasifica en:
 
-Corredores;
+I. Corredores;
 
-Colectivo;
+II. Colectivo;
 
-Individual;
+III. Individual;
 
-Metropolitano; y
+IV. Metropolitano; y
 
-Carga.
+V. Carga.
 
 ###### Artículo 86.
 
@@ -1821,17 +1821,17 @@ La Secretaría llevará a cabo, el control, atención y tratamiento de los conce
 
 Para los efectos de este artículo, los estudios de factibilidad deberán contemplar los siguientes requisitos:
 
-Los resultados de los estudios técnicos que justifiquen el servicio;
+I. Los resultados de los estudios técnicos que justifiquen el servicio;
 
-El número de unidades necesarias para prestar el servicio;
+II. El número de unidades necesarias para prestar el servicio;
 
-El tipo y características de los vehículos que se requerirán;
+III. El tipo y características de los vehículos que se requerirán;
 
-Que la prestación de este servicio de transporte, no genere una competencia ruinosa a los concesionarios;
+IV. Que la prestación de este servicio de transporte, no genere una competencia ruinosa a los concesionarios;
 
-Las afectaciones que tendrá la prestación del servicio de transporte público sobre la vialidad; y
+V. Las afectaciones que tendrá la prestación del servicio de transporte público sobre la vialidad; y
 
-Las demás que señalen las disposiciones jurídicas y administrativas aplicables.
+VI. Las demás que señalen las disposiciones jurídicas y administrativas aplicables.
 
 ###### Artículo 89.
 
@@ -1869,17 +1869,17 @@ La Secretaría otorgará concesiones, bajo invitación restringida, cuando se tr
 
 La Secretaría contará con un Comité Adjudicador que tendrá por objeto otorgar las concesiones, sin necesidad de sujetarse a los procedimientos que establece el párrafo anterior, en los siguientes casos:
 
-Cuando el otorgamiento, pudiere crear competencia desleal o monopolios;
+I. Cuando el otorgamiento, pudiere crear competencia desleal o monopolios;
 
-Cuando se ponga en peligro la prestación del servicio de transporte público o se justifique en necesidades de interés público;
+II. Cuando se ponga en peligro la prestación del servicio de transporte público o se justifique en necesidades de interés público;
 
-Cuando se trate del establecimiento de sistemas de transporte que impliquen el uso o aplicación de tecnología sustentable o la preservación del medio ambiente;
+III. Cuando se trate del establecimiento de sistemas de transporte que impliquen el uso o aplicación de tecnología sustentable o la preservación del medio ambiente;
 
-Por sentencia judicial, resolución administrativa o convenio de autoridad competente;
+IV. Por sentencia judicial, resolución administrativa o convenio de autoridad competente;
 
-Tratándose del servicio de transporte público de pasajeros individual; y
+V. Tratándose del servicio de transporte público de pasajeros individual; y
 
-Cuando se modifique el esquema de organización de los prestadores del servicio, de persona física a moral.
+VI. Cuando se modifique el esquema de organización de los prestadores del servicio, de persona física a moral.
 
 *REFORMADO, G.O. 23 DE ABRIL DE 2020*
 
@@ -1897,33 +1897,33 @@ Se considera que existe competencia ruinosa, cuando se sobrepasen rutas en itine
 
 Previo al otorgamiento de la concesión para la prestación del servicio público de transporte, los solicitantes deberán acreditar los siguientes requisitos:
 
-De forma general:
+I. De forma general:
 
-Contar con una edad mayor de dieciocho años y ser de nacionalidad mexicana;
+a) Contar con una edad mayor de dieciocho años y ser de nacionalidad mexicana;
 
-Acreditar su capacidad técnica administrativa y financiera para la prestación del servicio;
+b) Acreditar su capacidad técnica administrativa y financiera para la prestación del servicio;
 
-Presentar carta de objetivos y plan de trabajo, que ponga de manifiesto la forma en que se prestará el servicio de transporte público, con base a los preceptos enmarcados en esta Ley;
+c) Presentar carta de objetivos y plan de trabajo, que ponga de manifiesto la forma en que se prestará el servicio de transporte público, con base a los preceptos enmarcados en esta Ley;
 
-Presentar el programa anual de mantenimiento de la unidad o parque vehicular objeto del transporte;
+d) Presentar el programa anual de mantenimiento de la unidad o parque vehicular objeto del transporte;
 
-Presentar el programa para la sustitución o cambio de la unidad o parque vehicular;
+e) Presentar el programa para la sustitución o cambio de la unidad o parque vehicular;
 
-Presentar declaración y programa sobre la adquisición de la tecnología requerida que le permita participar de las concesiones;
+f) Presentar declaración y programa sobre la adquisición de la tecnología requerida que le permita participar de las concesiones;
 
-Declarar bajo protesta de decir verdad, acerca de si el solicitante tiene algún servicio de transporte establecido, y en caso afirmativo, sobre el número de concesiones o permisos que posea y de los vehículos que ampare; y
+g) Declarar bajo protesta de decir verdad, acerca de si el solicitante tiene algún servicio de transporte establecido, y en caso afirmativo, sobre el número de concesiones o permisos que posea y de los vehículos que ampare; y
 
-Presentar documento de autorización para que la Secretaría verifique la debida observancia de las prestaciones de seguridad social ante el Instituto Mexicano del Seguro Social, durante la vigencia de la concesión.
+h) Presentar documento de autorización para que la Secretaría verifique la debida observancia de las prestaciones de seguridad social ante el Instituto Mexicano del Seguro Social, durante la vigencia de la concesión.
 
-Cumplir con los requisitos exigidos en esta y otras leyes, en la Declaratoria de Necesidades y en las bases de licitación, en su caso.
+i) Cumplir con los requisitos exigidos en esta y otras leyes, en la Declaratoria de Necesidades y en las bases de licitación, en su caso.
 
-Adicionalmente, las personas morales tendrán que:
+II. Adicionalmente, las personas morales tendrán que:
 
-Acreditar su existencia legal y personalidad jurídica vigente de su representante o apoderado, así como, presentar sus estatutos en términos de la Ley de Inversión Extranjera y en su objeto social deberá considerar expresamente, la prestación del servicio de transporte de pasajeros o de carga, según corresponda;
+a) Acreditar su existencia legal y personalidad jurídica vigente de su representante o apoderado, así como, presentar sus estatutos en términos de la Ley de Inversión Extranjera y en su objeto social deberá considerar expresamente, la prestación del servicio de transporte de pasajeros o de carga, según corresponda;
 
-Garantizar su experiencia y solvencia económica; y
+b) Garantizar su experiencia y solvencia económica; y
 
-Presentar el programa general de capacitación que se aplicará anualmente a sus trabajadores, en su caso.
+c) Presentar el programa general de capacitación que se aplicará anualmente a sus trabajadores, en su caso.
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
@@ -1963,33 +1963,33 @@ Para el otorgamiento de concesiones para la prestación del servicio de transpor
 
 Asimismo, deberá publicar en la Gaceta Oficial de la Ciudad de México:
 
-El estudio que contenga el balance entre la oferta y demanda del servicio materia de la concesión; y
+I. El estudio que contenga el balance entre la oferta y demanda del servicio materia de la concesión; y
 
-Conjuntamente con la declaratoria respectiva, los estudios técnicos que justifiquen la necesidad de otorgar concesiones o incrementarlas.
+II. Conjuntamente con la declaratoria respectiva, los estudios técnicos que justifiquen la necesidad de otorgar concesiones o incrementarlas.
 
 ###### Artículo 100.
 
 La Declaratoria de Necesidad que se emita para el otorgamiento de concesiones para la prestación del servicio de transporte público de pasajeros y de carga, deberá contener:
 
-Exposición de las circunstancias que sustenten el incremento de concesiones, así como los resultados de los estudios técnicos que justifiquen su otorgamiento;
+I. Exposición de las circunstancias que sustenten el incremento de concesiones, así como los resultados de los estudios técnicos que justifiquen su otorgamiento;
 
-La modalidad y número de concesiones a expedir;
-
-*REFORMADA, G.O. 23 DE ABRIL DE 2020*
-
-Datos estadísticos obtenidos por la Secretaría en relación a la oferta y demanda del servicio, a efecto de sustentar la necesidad de incrementar el número de concesionarios;
+II. La modalidad y número de concesiones a expedir;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-La periodicidad con que serán publicados en la Gaceta Oficial de la Ciudad de México, los balances generales respecto del número de concesiones otorgadas al amparo de la declaratoria respectiva;
-
-El tipo y características de los vehículos que se requerirán;
-
-Las condiciones generales para la prestación del servicio; y
+III. Datos estadísticos obtenidos por la Secretaría en relación a la oferta y demanda del servicio, a efecto de sustentar la necesidad de incrementar el número de concesionarios;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Las demás que la persona titular de la Jefatura de Gobierno estime pertinentes para la mejor prestación del servicio, así como las que se prevean en las disposiciones jurídicas y administrativas aplicables.
+IV. La periodicidad con que serán publicados en la Gaceta Oficial de la Ciudad de México, los balances generales respecto del número de concesiones otorgadas al amparo de la declaratoria respectiva;
+
+V. El tipo y características de los vehículos que se requerirán;
+
+VI. Las condiciones generales para la prestación del servicio; y
+
+*REFORMADA, G.O. 23 DE ABRIL DE 2020*
+
+VII. Las demás que la persona titular de la Jefatura de Gobierno estime pertinentes para la mejor prestación del servicio, así como las que se prevean en las disposiciones jurídicas y administrativas aplicables.
 
 *REFORMADO, G.O. 23 DE ABRIL DE 2020*
 
@@ -2005,13 +2005,13 @@ Las concesiones que otorgue la Secretaría de conformidad con esta Ley, señalar
 
 El término de vigencia de las concesiones podrá prorrogarse por un período igual o menor al inicial, siempre y cuando se den los siguientes supuestos:
 
-Que el concesionario haya cumplido a satisfacción de la Secretaría con todas y cada una de las condiciones y requisitos establecidos en la concesión, en la presente Ley y en las demás disposiciones jurídicas y administrativas aplicables;
+I. Que el concesionario haya cumplido a satisfacción de la Secretaría con todas y cada una de las condiciones y requisitos establecidos en la concesión, en la presente Ley y en las demás disposiciones jurídicas y administrativas aplicables;
 
-Que se determine la necesidad de que el servicio se siga proporcionando;
+II. Que se determine la necesidad de que el servicio se siga proporcionando;
 
-Que no exista conflicto respecto a la personalidad del órgano directivo, en caso de personas morales, ni controversia de titularidad respecto a la concesión o infraestructura, bienes, vialidades, itinerarios o rutas y demás elementos que son inherentes a los mismos; y
+III. Que no exista conflicto respecto a la personalidad del órgano directivo, en caso de personas morales, ni controversia de titularidad respecto a la concesión o infraestructura, bienes, vialidades, itinerarios o rutas y demás elementos que son inherentes a los mismos; y
 
-Que en todo caso, el concesionario acepte las modificaciones que por cuestiones de interés general o mejoramiento del servicio, le sean determinadas por la Secretaría.
+IV. Que en todo caso, el concesionario acepte las modificaciones que por cuestiones de interés general o mejoramiento del servicio, le sean determinadas por la Secretaría.
 
 Las solicitudes de prórroga de la concesión y refrendo o revalidación del equipamiento auxiliar de transporte que presenten los concesionarios, deberán acompañarse del pago de derechos de los estudios técnicos correspondientes que considere la Secretaría.
 
@@ -2039,13 +2039,13 @@ La persona física titular de una concesión, tendrá derecho a nombrar hasta tr
 
 La Secretaría deberá aprobar la cesión o transmisión de los derechos y obligaciones derivadas de una concesión; siempre y cuando se den los siguientes supuestos:
 
-Que la concesión de que se trate, este vigente y a nombre del titular cedente;
+I. Que la concesión de que se trate, este vigente y a nombre del titular cedente;
 
-Que el titular cedente haya cumplido con todas las obligaciones establecidas en la concesión y en las demás disposiciones jurídicas y administrativas aplicables hasta el momento en que se actualice la hipótesis;
+II. Que el titular cedente haya cumplido con todas las obligaciones establecidas en la concesión y en las demás disposiciones jurídicas y administrativas aplicables hasta el momento en que se actualice la hipótesis;
 
-Que el titular propuesto reúna los requisitos establecidos en la concesión y en las demás disposiciones jurídicas y administrativas aplicables; y
+III. Que el titular propuesto reúna los requisitos establecidos en la concesión y en las demás disposiciones jurídicas y administrativas aplicables; y
 
-Que el titular propuesto acepte expresamente, en su caso, las modificaciones establecidas por la Secretaría para garantizar la adecuada prestación del servicio.
+IV. Que el titular propuesto acepte expresamente, en su caso, las modificaciones establecidas por la Secretaría para garantizar la adecuada prestación del servicio.
 
 ###### Artículo 107.
 
@@ -2069,57 +2069,57 @@ Si agotado el plazo mencionado no se ha resuelto la petición respectiva, se ent
 
 Son obligaciones de los concesionarios:
 
-Prestar el servicio de transporte público en los términos y condiciones señalados en la concesión otorgada;
+I. Prestar el servicio de transporte público en los términos y condiciones señalados en la concesión otorgada;
 
-No interrumpir la prestación del servicio, salvo por las causas establecidas en esta Ley;
+II. No interrumpir la prestación del servicio, salvo por las causas establecidas en esta Ley;
 
-Cumplir con todas las disposiciones legales y administrativas en materia de movilidad, así como con las políticas y programas de la Secretaría;
+III. Cumplir con todas las disposiciones legales y administrativas en materia de movilidad, así como con las políticas y programas de la Secretaría;
 
-Construir, ampliar y adecuar, con sus propios recursos, el equipamiento auxiliar de transporte, para la debida prestación del servicio de transporte público;
+IV. Construir, ampliar y adecuar, con sus propios recursos, el equipamiento auxiliar de transporte, para la debida prestación del servicio de transporte público;
 
-Proporcionar a la Secretaría, cuando lo requiera, todos los informes, datos y documentos necesarios, así como los reportes de operación, constancia de no adeudo de las obligaciones obrero-patronales, estados financieros de acuerdo a la periodicidad que establezca el reglamento para conocer y evaluar la prestación del servicio público encomendado;
+V. Proporcionar a la Secretaría, cuando lo requiera, todos los informes, datos y documentos necesarios, así como los reportes de operación, constancia de no adeudo de las obligaciones obrero-patronales, estados financieros de acuerdo a la periodicidad que establezca el reglamento para conocer y evaluar la prestación del servicio público encomendado;
 
-Prestar el servicio de transporte público de manera gratuita, cuando por causas de caso fortuito, fuerza mayor, movimientos sociales, cuestiones de seguridad pública o seguridad nacional así lo requieran y en cuyas situaciones la Secretaría informará a los concesionarios;
+VI. Prestar el servicio de transporte público de manera gratuita, cuando por causas de caso fortuito, fuerza mayor, movimientos sociales, cuestiones de seguridad pública o seguridad nacional así lo requieran y en cuyas situaciones la Secretaría informará a los concesionarios;
 
-En caso de personas morales, presentar a más tardar el diez de noviembre de cada año, el programa anual de capacitación para su aprobación ante la Secretaría, la cual antes del treinta de noviembre, emitirá su respuesta, comentarios y/o modificaciones;
+VII. En caso de personas morales, presentar a más tardar el diez de noviembre de cada año, el programa anual de capacitación para su aprobación ante la Secretaría, la cual antes del treinta de noviembre, emitirá su respuesta, comentarios y/o modificaciones;
 
-En caso de personas morales, capacitar a sus operadores y demás personas que tengan relación con el servicio proporcionado, de acuerdo a los lineamientos de contenidos mínimos que establezca la Secretaría y en los términos de esta Ley y demás disposiciones jurídicas y administrativas aplicables;
+VIII. En caso de personas morales, capacitar a sus operadores y demás personas que tengan relación con el servicio proporcionado, de acuerdo a los lineamientos de contenidos mínimos que establezca la Secretaría y en los términos de esta Ley y demás disposiciones jurídicas y administrativas aplicables;
 
-Las personas referidas en el párrafo anterior, deberán cursar y acreditar de acuerdo a lo que la Secretaría determine, un curso de actualización, así como un curso de primeros auxilios y sensibilización para la prestación del servicio a personas con discapacidad y/o movilidad limitada;
+IX. Las personas referidas en el párrafo anterior, deberán cursar y acreditar de acuerdo a lo que la Secretaría determine, un curso de actualización, así como un curso de primeros auxilios y sensibilización para la prestación del servicio a personas con discapacidad y/o movilidad limitada;
 
-Cumplir con las disposiciones jurídicas y administrativas aplicables en materia ambiental y a las prioridades que determine la Secretaría;
+X. Cumplir con las disposiciones jurídicas y administrativas aplicables en materia ambiental y a las prioridades que determine la Secretaría;
 
-Vigilar que los conductores de sus vehículos, cuenten con la licencia exigida por las disposiciones jurídicas y administrativas aplicables para operar unidades de transporte público y con los requisitos y documentos necesarios para desempeñar esta actividad; e informar por escrito a la Secretaría los datos de identificación y localización de sus conductores;
+XI. Vigilar que los conductores de sus vehículos, cuenten con la licencia exigida por las disposiciones jurídicas y administrativas aplicables para operar unidades de transporte público y con los requisitos y documentos necesarios para desempeñar esta actividad; e informar por escrito a la Secretaría los datos de identificación y localización de sus conductores;
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2021*
 
-Contar con póliza de seguro vigente, que cubra los daños y perjuicios que la unidad registrada en la concesión pudiese ocasionar a las personas usuarias, conductoras o terceros en su persona o patrimonio. La cobertura mínima asegurada deberá cumplir con lo establecido en el artículo 90 de esta Ley, según el tipo de vehículo que corresponda;
+XII. Contar con póliza de seguro vigente, que cubra los daños y perjuicios que la unidad registrada en la concesión pudiese ocasionar a las personas usuarias, conductoras o terceros en su persona o patrimonio. La cobertura mínima asegurada deberá cumplir con lo establecido en el artículo 90 de esta Ley, según el tipo de vehículo que corresponda;
 
-Para el caso de las personas morales, contar con al menos el veinte por ciento del total de unidades en operación destinadas a la prestación del servicio de transporte público colectivo y al menos el cinco por ciento para el servicio de transporte público individual de pasajeros, acondicionadas con ayudas técnicas, conforme a la normatividad aplicable y las condiciones de operación adecuadas que permitan el óptimo servicio para que las personas con discapacidad puedan hacer uso del servicio de transporte público en condiciones de seguridad, comodidad, higiene y eficiencia.
+XIII. Para el caso de las personas morales, contar con al menos el veinte por ciento del total de unidades en operación destinadas a la prestación del servicio de transporte público colectivo y al menos el cinco por ciento para el servicio de transporte público individual de pasajeros, acondicionadas con ayudas técnicas, conforme a la normatividad aplicable y las condiciones de operación adecuadas que permitan el óptimo servicio para que las personas con discapacidad puedan hacer uso del servicio de transporte público en condiciones de seguridad, comodidad, higiene y eficiencia.
 
-Asegurarse que las unidades de nueva adquisición destinadas a la prestación del servicio de transporte público colectivo y el servicio de transporte público individual de pasajeros se ajusten a las condiciones que se establezcan en la concesión correspondiente, así como al Manual de lineamientos técnicos para vehículos del servicio de transporte público de pasajeros, con especial atención a las condiciones de diseño universal que permitan satisfacer las necesidades de movilidad de las personas con discapacidad y movilidad limitada.
+XIV. Asegurarse que las unidades de nueva adquisición destinadas a la prestación del servicio de transporte público colectivo y el servicio de transporte público individual de pasajeros se ajusten a las condiciones que se establezcan en la concesión correspondiente, así como al Manual de lineamientos técnicos para vehículos del servicio de transporte público de pasajeros, con especial atención a las condiciones de diseño universal que permitan satisfacer las necesidades de movilidad de las personas con discapacidad y movilidad limitada.
 
-Mantener actualizados sus registros ante la Secretaría, respecto a su representatividad y personalidad jurídica, parque vehicular existente y en operación, conductores, y demás datos relacionados con la concesión otorgada, debiendo utilizar los lineamientos que al efecto autorice la Secretaría;
+XV. Mantener actualizados sus registros ante la Secretaría, respecto a su representatividad y personalidad jurídica, parque vehicular existente y en operación, conductores, y demás datos relacionados con la concesión otorgada, debiendo utilizar los lineamientos que al efecto autorice la Secretaría;
 
-Realizar el pago de los derechos correspondientes a todos y cada uno de los trámites administrativos, concesiones otorgadas por la Administración Pública, para la explotación del servicio;
+XVI. Realizar el pago de los derechos correspondientes a todos y cada uno de los trámites administrativos, concesiones otorgadas por la Administración Pública, para la explotación del servicio;
 
-Ejercer el control, guarda, custodia y responsabilidad de los documentos e infraestructura para la prestación del servicio concesionado;
+XVII. Ejercer el control, guarda, custodia y responsabilidad de los documentos e infraestructura para la prestación del servicio concesionado;
 
-No encomendar la realización de trámites, gestiones o procedimientos relacionados con la concesión y equipamiento auxiliar de transporte, a personas que no estén debidamente acreditadas y reconocidas ante la Secretaría;
+XVIII. No encomendar la realización de trámites, gestiones o procedimientos relacionados con la concesión y equipamiento auxiliar de transporte, a personas que no estén debidamente acreditadas y reconocidas ante la Secretaría;
 
-Constituir en tiempo y forma, las garantías que de acuerdo con la naturaleza de la concesión y el término de vigencia de la misma, determine la Secretaría;
+XIX. Constituir en tiempo y forma, las garantías que de acuerdo con la naturaleza de la concesión y el término de vigencia de la misma, determine la Secretaría;
 
-Vigilar que las bases, lanzaderas, centros de transferencia modal y demás lugares destinados a la prestación del servicio, se conserven permanentemente en condiciones higiénicas y con la calidad que el servicio requiere;
+XX. Vigilar que las bases, lanzaderas, centros de transferencia modal y demás lugares destinados a la prestación del servicio, se conserven permanentemente en condiciones higiénicas y con la calidad que el servicio requiere;
 
-Mantener los vehículos en buen estado general mecánico, eléctrico y de pintura, que para cada caso fije la Secretaría. El concesionario será responsable además, de la correcta presentación y aseo del vehículo;
+XXI. Mantener los vehículos en buen estado general mecánico, eléctrico y de pintura, que para cada caso fije la Secretaría. El concesionario será responsable además, de la correcta presentación y aseo del vehículo;
 
-Contar con un sistema de localización vía satelital que pueda ser monitoreado desde el Centro de Gestión de Movilidad, en cada uno de los vehículos sujetos a la concesión. La Secretaría establecerá los lineamientos que deben cubrir dichos dispositivos;
+XXII. Contar con un sistema de localización vía satelital que pueda ser monitoreado desde el Centro de Gestión de Movilidad, en cada uno de los vehículos sujetos a la concesión. La Secretaría establecerá los lineamientos que deben cubrir dichos dispositivos;
 
-Disponer de un centro de atención al usuario que se encuentre en funcionamiento las veinticuatro horas del día para la recepción de denuncias y solicitudes de información. Dicho centro de atención podrá prestar servicio a varios concesionarios;
+XXIII. Disponer de un centro de atención al usuario que se encuentre en funcionamiento las veinticuatro horas del día para la recepción de denuncias y solicitudes de información. Dicho centro de atención podrá prestar servicio a varios concesionarios;
 
-Instalar en las unidades un equipo de radio comunicación que permita informar al centro de atención al usuario la ruta y destino del vehículo concesionado, así como para poder ser asistido en caso de que ocurra un hecho de tránsito; y
+XXIV. Instalar en las unidades un equipo de radio comunicación que permita informar al centro de atención al usuario la ruta y destino del vehículo concesionado, así como para poder ser asistido en caso de que ocurra un hecho de tránsito; y
 
-En general, cumplir con los preceptos de esta Ley y las disposiciones jurídicas y administrativas aplicables en la materia.
+XXV. En general, cumplir con los preceptos de esta Ley y las disposiciones jurídicas y administrativas aplicables en la materia.
 
 ###### Artículo 111.
 
@@ -2141,89 +2141,89 @@ En la declaratoria de rescate se establecerán las bases y lineamientos para la 
 
 Se consideran causas de extinción de las concesiones:
 
-La expiración del plazo o de la prórroga que en su caso se hubiere otorgado;
+I. La expiración del plazo o de la prórroga que en su caso se hubiere otorgado;
 
-La caducidad, revocación o nulidad;
+II. La caducidad, revocación o nulidad;
 
-La renuncia del titular de la concesión;
+III. La renuncia del titular de la concesión;
 
-La desaparición del objeto de la concesión;
+IV. La desaparición del objeto de la concesión;
 
-La quiebra, liquidación o disolución, en caso de personas morales;
+V. La quiebra, liquidación o disolución, en caso de personas morales;
 
-La muerte del titular de la concesión, salvo las excepciones previstas en la presente Ley;
+VI. La muerte del titular de la concesión, salvo las excepciones previstas en la presente Ley;
 
-Declaratoria de rescate;
+VII. Declaratoria de rescate;
 
-Que el concesionario cambie su nacionalidad mexicana; y
+VIII. Que el concesionario cambie su nacionalidad mexicana; y
 
-Las causas adicionales establecidas en este ordenamiento y demás disposiciones jurídicas y administrativas aplicables.
+IX. Las causas adicionales establecidas en este ordenamiento y demás disposiciones jurídicas y administrativas aplicables.
 
 ###### Artículo 114.
 
 Opera la caducidad de las concesiones cuando:
 
-No se inicie la prestación del servicio de transporte público, dentro del plazo señalado en la concesión, salvo caso fortuito o fuerza mayor;
+I. No se inicie la prestación del servicio de transporte público, dentro del plazo señalado en la concesión, salvo caso fortuito o fuerza mayor;
 
-Se suspenda la prestación del servicio de transporte público durante un plazo mayor de quince días, por causas imputables al concesionario; y
+II. Se suspenda la prestación del servicio de transporte público durante un plazo mayor de quince días, por causas imputables al concesionario; y
 
-No se otorgue la garantía para la prestación del servicio de transporte público, en la forma y términos establecidos o señalados por la Secretaría.
+III. No se otorgue la garantía para la prestación del servicio de transporte público, en la forma y términos establecidos o señalados por la Secretaría.
 
 ###### Artículo 115.
 
 Son causas de revocación de las concesiones:
 
-La enajenación, arrendamiento o gravamen de la concesión, del equipamiento auxiliar, de bienes o derechos relacionados con el servicio de transporte público, sin autorización expresa de la Secretaría;
+I. La enajenación, arrendamiento o gravamen de la concesión, del equipamiento auxiliar, de bienes o derechos relacionados con el servicio de transporte público, sin autorización expresa de la Secretaría;
 
-Cuando la garantía exhibida por el concesionario para el otorgamiento de la concesión, deje de ser satisfactoria y suficiente, previa notificación que le realice la Secretaría;
+II. Cuando la garantía exhibida por el concesionario para el otorgamiento de la concesión, deje de ser satisfactoria y suficiente, previa notificación que le realice la Secretaría;
 
-La omisión del pago de derechos, productos o aprovechamientos, relacionados con las concesiones, permisos, licencias y demás actos jurídicos relacionados con el servicio de transporte público;
+III. La omisión del pago de derechos, productos o aprovechamientos, relacionados con las concesiones, permisos, licencias y demás actos jurídicos relacionados con el servicio de transporte público;
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2021*
 
-No contar con póliza de seguro vigente que cubra los daños y perjuicios que la unidad registrada en la concesión pudiese ocasionar a las personas usuarias, conductoras o terceros en su persona o patrimonio. La cobertura mínima asegurada deberá cumplir con lo establecido en el artículo 90 de esta Ley.
+IV. No contar con póliza de seguro vigente que cubra los daños y perjuicios que la unidad registrada en la concesión pudiese ocasionar a las personas usuarias, conductoras o terceros en su persona o patrimonio. La cobertura mínima asegurada deberá cumplir con lo establecido en el artículo 90 de esta Ley.
 
-No cubrir las indemnizaciones por daños que se originen a la Administración Pública, a los usuarios o terceros, con motivo de la prestación del servicio de transporte público;
+V. No cubrir las indemnizaciones por daños que se originen a la Administración Pública, a los usuarios o terceros, con motivo de la prestación del servicio de transporte público;
 
-La alteración del orden público o la vialidad, en forma tal, que se deje de prestar el servicio de transporte público de manera regular, permanente, continua, uniforme.
+VI. La alteración del orden público o la vialidad, en forma tal, que se deje de prestar el servicio de transporte público de manera regular, permanente, continua, uniforme.
 
-Que el concesionario por sí mismo o a través de sus operadores, empleados o personas relacionadas con la prestación del servicio público encomendado, se haga acreedor a infracciones calificadas como graves por la Secretaría, por incumplir con las obligaciones o condiciones establecidas en la presente Ley, y en las disposiciones jurídicas y administrativas aplicables;
+VII. Que el concesionario por sí mismo o a través de sus operadores, empleados o personas relacionadas con la prestación del servicio público encomendado, se haga acreedor a infracciones calificadas como graves por la Secretaría, por incumplir con las obligaciones o condiciones establecidas en la presente Ley, y en las disposiciones jurídicas y administrativas aplicables;
 
-Modificar o alterar las tarifas, horarios y demás condiciones en que fue originalmente entregada la concesión o permiso, sin aprobación previa y por escrito de la Secretaría, en lo que se aplique a cada tipo de servicio;
+VIII. Modificar o alterar las tarifas, horarios y demás condiciones en que fue originalmente entregada la concesión o permiso, sin aprobación previa y por escrito de la Secretaría, en lo que se aplique a cada tipo de servicio;
 
-No acatar en tiempo y forma, las disposiciones de la Secretaría relacionadas con la renovación, mantenimiento o reacondicionamiento del parque vehicular; y demás disposiciones relacionadas con las especificaciones, condiciones y modalidades del servicio;
+IX. No acatar en tiempo y forma, las disposiciones de la Secretaría relacionadas con la renovación, mantenimiento o reacondicionamiento del parque vehicular; y demás disposiciones relacionadas con las especificaciones, condiciones y modalidades del servicio;
 
-Alterar o modificar en cualquier forma sin aprobación expresa y por escrito de la Secretaría, el diseño, estructura o construcción original de las unidades afectas al servicio;
+X. Alterar o modificar en cualquier forma sin aprobación expresa y por escrito de la Secretaría, el diseño, estructura o construcción original de las unidades afectas al servicio;
 
-Exhibir documentación apócrifa, alterada o proporcionar informes o datos falsos a la Secretaría;
+XI. Exhibir documentación apócrifa, alterada o proporcionar informes o datos falsos a la Secretaría;
 
-Cuando se compruebe por la autoridad competente y en última instancia que el vehículo sujeto a concesión ha sido instrumento para la comisión de algún delito, por el concesionario, algún miembro operador o partícipe de la concesión y que el concesionario tenga conocimiento; y
+XII. Cuando se compruebe por la autoridad competente y en última instancia que el vehículo sujeto a concesión ha sido instrumento para la comisión de algún delito, por el concesionario, algún miembro operador o partícipe de la concesión y que el concesionario tenga conocimiento; y
 
 *REFORMADA [N. DE E. ADICIONADA], G.O. 4 DE AGOSTO DE 2021*
 
-Cuando se presenten tres sucesos de lesiones, por hechos de tránsito derivados de la prestación del servicio, a una o más personas que, de acuerdo con las investigaciones realizadas por la autoridad ministerial competentes (sic) sean imputables al conductor;
+XIII. Cuando se presenten tres sucesos de lesiones, por hechos de tránsito derivados de la prestación del servicio, a una o más personas que, de acuerdo con las investigaciones realizadas por la autoridad ministerial competentes (sic) sean imputables al conductor;
 
 *ADICIONADA, G.O. 4 DE AGOSTO DE 2021*
 
-Cuando se presente un suceso de muerte por un hecho de tránsito derivado de la prestación de servicio que de acuerdo a la investigación realizada por la autoridad ministerial competente sea imputable al conductor; y
+XIV. Cuando se presente un suceso de muerte por un hecho de tránsito derivado de la prestación de servicio que de acuerdo a la investigación realizada por la autoridad ministerial competente sea imputable al conductor; y
 
 *ADICIONADA [N. DE E. REFORMADA Y REUBICADA], G.O. 4 DE AGOSTO DE 2021*
 
-Las demás causas reguladas en la presente Ley y otras disposiciones jurídicas y administrativas aplicables.
+XV. Las demás causas reguladas en la presente Ley y otras disposiciones jurídicas y administrativas aplicables.
 
 ###### Artículo 116.
 
 La extinción de una concesión por cualquiera de las causas establecidas en éste u otros ordenamientos, será declarada administrativamente por la Secretaría, de acuerdo con el siguiente procedimiento:
 
-La Secretaría notificará por escrito al concesionario los motivos de extinción en que a su juicio haya incurrido y fijará un plazo de diez días para que presente pruebas, alegatos y manifieste lo que a su derecho convenga;
+I. La Secretaría notificará por escrito al concesionario los motivos de extinción en que a su juicio haya incurrido y fijará un plazo de diez días para que presente pruebas, alegatos y manifieste lo que a su derecho convenga;
 
-Transcurrido dicho plazo, la Secretaría emitirá acuerdo señalando fecha y hora dentro de los diez días siguientes para el desahogo de las pruebas que así lo ameriten;
+II. Transcurrido dicho plazo, la Secretaría emitirá acuerdo señalando fecha y hora dentro de los diez días siguientes para el desahogo de las pruebas que así lo ameriten;
 
-Concluido el periodo probatorio, la Secretaría tendrá quince días hábiles para dictar resolución, la cual deberá notificarse personalmente al concesionario o a su representante legal;
+III. Concluido el periodo probatorio, la Secretaría tendrá quince días hábiles para dictar resolución, la cual deberá notificarse personalmente al concesionario o a su representante legal;
 
 En el caso de que no sea posible notificar al concesionario después de buscarle en tres ocasiones en el domicilio que señale o bien se niegue a recibir y firmar la cedula correspondiente, se procederá a su notificación tanto por correo certificado como por estrados.
 
-Declarada la extinción de la concesión, la Secretaría llevará a cabo las gestiones necesarias para otorgar la concesión a otra persona.
+IV. Declarada la extinción de la concesión, la Secretaría llevará a cabo las gestiones necesarias para otorgar la concesión a otra persona.
 
 La Secretaría, en el ámbito de su competencia, está facultada para abstenerse de revocar las concesiones, por una sola vez al titular, cuando lo estime pertinente y se justifique de manera fehaciente que se trata de hechos que no revisten gravedad, no constituyen delito y no se afecta la prestación del servicio.
 
@@ -2285,21 +2285,21 @@ Para la prestación de los servicios de transporte mercantil y privado de pasaje
 
 Los permisos para la prestación de los servicios de transporte mercantil y privado de pasajeros y de carga, así como en ciclotaxis, se otorgarán a las personas físicas o morales que reúnan los siguientes requisitos:
 
-Presentar solicitud por escrito a la Secretaría, especificando la modalidad para la cual solicita el permiso;
+I. Presentar solicitud por escrito a la Secretaría, especificando la modalidad para la cual solicita el permiso;
 
-En caso de las personas morales, acreditar su existencia legal y personalidad jurídica vigente del representante o apoderado;
+II. En caso de las personas morales, acreditar su existencia legal y personalidad jurídica vigente del representante o apoderado;
 
-Presentar un padrón de las unidades materia del permiso, que deberá contener todos los datos de identificación de los vehículos;
+III. Presentar un padrón de las unidades materia del permiso, que deberá contener todos los datos de identificación de los vehículos;
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2021*
 
-Presentar un padrón de conductores que deberá señalar la unidad a la cual estarán asignados, Clave Única de Registro de Población y, en caso de que la unidad sea un vehículo motorizado, número de licencia que lo autoriza a conducir el vehículo;
+IV. Presentar un padrón de conductores que deberá señalar la unidad a la cual estarán asignados, Clave Única de Registro de Población y, en caso de que la unidad sea un vehículo motorizado, número de licencia que lo autoriza a conducir el vehículo;
 
-Indicar el lugar de encierro de las unidades;
+V. Indicar el lugar de encierro de las unidades;
 
-Acreditar el pago de derechos correspondientes; y
+VI. Acreditar el pago de derechos correspondientes; y
 
-Demostrar el cumplimiento de los demás requisitos establecidos en las disposiciones jurídicas y administrativas aplicables.
+VII. Demostrar el cumplimiento de los demás requisitos establecidos en las disposiciones jurídicas y administrativas aplicables.
 
 Los requisitos y plazos para el otorgamiento de permisos de lanzaderas sitios, bases de servicio así como del equipamiento auxiliar se ajustarán al Reglamento y Manual correspondiente.
 
@@ -2307,9 +2307,9 @@ Los requisitos y plazos para el otorgamiento de permisos de lanzaderas sitios, b
 
 Las personas físicas y morales podrán proporcionar el servicio de transporte mercantil de carga, siempre y cuando, además de cumplir con los requisitos señalados en el artículo anterior, se satisfaga lo siguiente:
 
-Tratándose de personas físicas, deberán acreditar haberse registrado ante las autoridades fiscales administrativas correspondientes, como prestadores de servicio de transporte mercantil de carga; y
+I. Tratándose de personas físicas, deberán acreditar haberse registrado ante las autoridades fiscales administrativas correspondientes, como prestadores de servicio de transporte mercantil de carga; y
 
-En el caso de personas morales, deberán tener como objeto la prestación de servicio de transporte mercantil de carga y cumplir con el requisito señalado en la fracción anterior.
+II. En el caso de personas morales, deberán tener como objeto la prestación de servicio de transporte mercantil de carga y cumplir con el requisito señalado en la fracción anterior.
 
 La Secretaría podrá otorgar permisos ocasionales a los particulares en caso de que el transporte de carga sea ocasional, para cuya expedición sólo se deberá presentar solicitud por escrito ante la Secretaría.
 
@@ -2339,17 +2339,17 @@ Presentada la solicitud de prórroga en tiempo y forma, la Secretaría resolver�
 
 Se consideran causas de extinción de los permisos las siguientes:
 
-Vencimiento del plazo o de la prórroga que en su caso, se haya otorgado;
+I. Vencimiento del plazo o de la prórroga que en su caso, se haya otorgado;
 
-Renuncia del permisionario;
+II. Renuncia del permisionario;
 
-Desaparición de su finalidad, del bien u objeto del permiso;
+III. Desaparición de su finalidad, del bien u objeto del permiso;
 
-Revocación;
+IV. Revocación;
 
-Las que se especifiquen en el documento que materialice el permiso; y
+V. Las que se especifiquen en el documento que materialice el permiso; y
 
-Las señaladas en las disposiciones jurídicas y administrativas aplicables.
+VI. Las señaladas en las disposiciones jurídicas y administrativas aplicables.
 
 ###### Artículo 131.
 
@@ -2357,25 +2357,25 @@ Las señaladas en las disposiciones jurídicas y administrativas aplicables.
 
 Son causas de revocación de los permisos para la prestación de los servicios de transporte mercantil y privado de pasajeros y de carga, así como en ciclotaxis:
 
-El incumplimiento por parte del permisionario de cualquiera de las obligaciones que se establezcan en el mismo;
+I. El incumplimiento por parte del permisionario de cualquiera de las obligaciones que se establezcan en el mismo;
 
-Enajenar en cualquier forma los derechos en ellos conferidos;
+II. Enajenar en cualquier forma los derechos en ellos conferidos;
 
-No contar con póliza de seguro vigente de conformidad con lo dispuesto en la presente ley, para indemnizar los daños que con motivo de la prestación del servicio se causen a usuarios o terceros en su persona y/o propiedad;
+III. No contar con póliza de seguro vigente de conformidad con lo dispuesto en la presente ley, para indemnizar los daños que con motivo de la prestación del servicio se causen a usuarios o terceros en su persona y/o propiedad;
 
-No cubrir las indemnizaciones por daños causados a usuarios y terceros, con motivo de la prestación del servicio;
+IV. No cubrir las indemnizaciones por daños causados a usuarios y terceros, con motivo de la prestación del servicio;
 
-Cuando se exhiba documentación apócrifa, alterada o se proporcionen informes o datos falsos a la Secretaría; y
+V. Cuando se exhiba documentación apócrifa, alterada o se proporcionen informes o datos falsos a la Secretaría; y
 
-Hacerse acreedor a infracciones calificadas como graves por la Secretaría, por incumplir con las obligaciones o condiciones establecidas en la presente Ley, en el permiso o en las disposiciones jurídicas y administrativas aplicables, ya sea por sí mismo o a través de sus conductores o personas relacionadas con la prestación de los servicios de transporte.
-
-*ADICIONADA, G.O. 4 DE AGOSTO DE 2021*
-
-Cuando se presenten tres sucesos de lesiones, por hechos de tránsito derivados de la prestación del servicio, a una o más personas que, de acuerdo a las investigaciones realizadas por la autoridad ministerial competente sean imputables a la persona conductora; y
+VI. Hacerse acreedor a infracciones calificadas como graves por la Secretaría, por incumplir con las obligaciones o condiciones establecidas en la presente Ley, en el permiso o en las disposiciones jurídicas y administrativas aplicables, ya sea por sí mismo o a través de sus conductores o personas relacionadas con la prestación de los servicios de transporte.
 
 *ADICIONADA, G.O. 4 DE AGOSTO DE 2021*
 
-Cuando se presente un suceso de muerte por un hecho de tránsito derivado de la prestación de (sic) servicio, que de acuerdo con la investigación realizada por la autoridad ministerial competente sea imputable a la persona conductora.
+VII. Cuando se presenten tres sucesos de lesiones, por hechos de tránsito derivados de la prestación del servicio, a una o más personas que, de acuerdo a las investigaciones realizadas por la autoridad ministerial competente sean imputables a la persona conductora; y
+
+*ADICIONADA, G.O. 4 DE AGOSTO DE 2021*
+
+VIII. Cuando se presente un suceso de muerte por un hecho de tránsito derivado de la prestación de (sic) servicio, que de acuerdo con la investigación realizada por la autoridad ministerial competente sea imputable a la persona conductora.
 
 #### Capítulo IX · DE LA REPARACIÓN DE LOS DAÑOS OCASIONADOS CON MOTIVO DE LA PRESTACIÓN DEL SERVICIO DE TRANSPORTE PÚBLICO DE PASAJEROS
 
@@ -2411,19 +2411,19 @@ El Registro Público del Transporte a través de su titular, será el depositari
 
 La función registral se prestará con base en los siguientes principios registrales de manera enunciativa más no limitativa de conformidad con la Ley Registral para la Ciudad de México:
 
-Publicidad;
+I. Publicidad;
 
-Inscripción;
+II. Inscripción;
 
-Especialidad o determinación;
+III. Especialidad o determinación;
 
-Tracto Sucesivo;
+IV. Tracto Sucesivo;
 
-Legalidad;
+V. Legalidad;
 
-Fe Pública Registral; y
+VI. Fe Pública Registral; y
 
-La seguridad jurídica.
+VII. La seguridad jurídica.
 
 ###### Artículo 137.
 
@@ -2431,43 +2431,43 @@ El Registro Público del Transporte se integrará por los siguientes registros:
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-De los titulares de las Concesiones y permisos;
+I. De los titulares de las Concesiones y permisos;
 
-De los gravámenes a las concesiones;
+II. De los gravámenes a las concesiones;
 
-De las autorizaciones para prestar el servicio de transporte a Entidades;
+III. De las autorizaciones para prestar el servicio de transporte a Entidades;
 
-De permisos de transporte privado, mercantil y ciclotaxis;
+IV. De permisos de transporte privado, mercantil y ciclotaxis;
 
-De licencias y permisos de conducir;
+V. De licencias y permisos de conducir;
 
-De representantes legales, mandatarios y apoderados de personas morales concesionarias y permisionarios del servicio de transporte, privado y mercantil de pasajeros y de carga;
+VI. De representantes legales, mandatarios y apoderados de personas morales concesionarias y permisionarios del servicio de transporte, privado y mercantil de pasajeros y de carga;
 
-De personas físicas o morales que presten servicios profesionales relacionados con el transporte por motivo de su especialidad a particulares y a la Secretaría.
-
-*REFORMADA, G.O. 23 DE ABRIL DE 2020*
-
-De vehículos matriculados en la Ciudad;
-
-De vehículos de Transporte de Seguridad Privada;
-
-De infracciones, sanciones y delitos relacionados con el transporte;
-
-De operadores no aptos y de aquellos solicitantes de permisos o licencias para conducir que se encuentren en la misma situación;
+VII. De personas físicas o morales que presten servicios profesionales relacionados con el transporte por motivo de su especialidad a particulares y a la Secretaría.
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-De operadores por concesión de transporte público, individual, en corredores, metropolitano y colectivo de pasajeros y de carga;
+VIII. De vehículos matriculados en la Ciudad;
+
+IX. De vehículos de Transporte de Seguridad Privada;
+
+X. De infracciones, sanciones y delitos relacionados con el transporte;
+
+XI. De operadores no aptos y de aquellos solicitantes de permisos o licencias para conducir que se encuentren en la misma situación;
+
+*REFORMADA, G.O. 23 DE ABRIL DE 2020*
+
+XII. De operadores por concesión de transporte público, individual, en corredores, metropolitano y colectivo de pasajeros y de carga;
 
 *REFORMADA [N. DE E. ADICIONADA], G.O. 23 DE ABRIL DE 2020*
 
-Transmisión de dominio, incluyendo al titular y la persona a la que se le transfiera la propiedad por cualquier acto jurídico, que deberá acreditarse con la factura original o similar, así como cualquier documento oficial que acredite que la propiedad es legal o el interés es legítimo.
+XIII. Transmisión de dominio, incluyendo al titular y la persona a la que se le transfiera la propiedad por cualquier acto jurídico, que deberá acreditarse con la factura original o similar, así como cualquier documento oficial que acredite que la propiedad es legal o el interés es legítimo.
 
 Las personas físicas y morales que se dediquen a la venta de vehículos deberán registrar ante la Secretaría, los datos de la persona que adquiere el vehículo.
 
 *REFORMADA [N. DE E. REUBICADA], G.O. 23 DE ABRIL DE 2020*
 
-Las demás que sean necesarias a juicio de la Secretaría.
+XIV. Las demás que sean necesarias a juicio de la Secretaría.
 
 ###### Artículo 138.
 
@@ -2495,15 +2495,15 @@ La Secretaría podrá emitir placas de matrícula y/o distintivo oficial para id
 
 El registro para realizar transporte particular de pasajeros o de carga en la Ciudad, se otorgarán a las personas físicas o morales que reúnan los siguientes requisitos:
 
-Presentar solicitud por escrito a la Secretaría especificando la modalidad para la cual requiere registro;
+I. Presentar solicitud por escrito a la Secretaría especificando la modalidad para la cual requiere registro;
 
-En el caso de personas morales, acreditar su existencia legal y personalidad jurídica vigente del representante legal o apoderado;
+II. En el caso de personas morales, acreditar su existencia legal y personalidad jurídica vigente del representante legal o apoderado;
 
-Proporcionar todos los datos de identificación, del o los vehículos materia (sic) registro;
+III. Proporcionar todos los datos de identificación, del o los vehículos materia (sic) registro;
 
-Acreditar el pago de los derechos correspondientes; y
+IV. Acreditar el pago de los derechos correspondientes; y
 
-Cumplir con los demás requisitos establecidos en la presente Ley y demás disposiciones jurídicas y administrativas aplicables.
+V. Cumplir con los demás requisitos establecidos en la presente Ley y demás disposiciones jurídicas y administrativas aplicables.
 
 Los reglamentos de la presente Ley establecerán el procedimiento, términos, condiciones, vigencia, causas de extinción de los registros, así como los casos en que se necesite autorización específica para realizar transporte particular de pasajeros o de carga.
 
@@ -2517,17 +2517,17 @@ En lo que respecta al peso, dimensiones y capacidad los vehículos de transporte
 
 El registro de vehículos de transporte de seguridad privada, se otorgará a las personas físicas o morales que reúnan los siguientes requisitos:
 
-Presentar solicitud por escrito a la Secretaría especificando la modalidad para la cual se requiere el registro;
+I. Presentar solicitud por escrito a la Secretaría especificando la modalidad para la cual se requiere el registro;
 
-En el caso de personas morales, acreditar su existencia legal y la personalidad jurídica vigente del representante legal o apoderado;
+II. En el caso de personas morales, acreditar su existencia legal y la personalidad jurídica vigente del representante legal o apoderado;
 
-Proporcionar todos los datos de identificación, de los vehículos materia de registro;
+III. Proporcionar todos los datos de identificación, de los vehículos materia de registro;
 
-Acreditar el pago de los derechos correspondientes; y
+IV. Acreditar el pago de los derechos correspondientes; y
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Contar con licencia o permiso de Seguridad Ciudadana para la prestación de servicios de seguridad privada.
+V. Contar con licencia o permiso de Seguridad Ciudadana para la prestación de servicios de seguridad privada.
 
 ###### Artículo 144.
 
@@ -2587,15 +2587,15 @@ La publicidad que porten los vehículos destinados al servicio de transporte pú
 
 La publicidad se clasifica en:
 
-Denominativa: Cuando contenga nombre o razón social, profesión o actividad a la que se dedica la persona física o moral de que se trate;
+I. Denominativa: Cuando contenga nombre o razón social, profesión o actividad a la que se dedica la persona física o moral de que se trate;
 
-Identificativa: Ya sea de una negociación o un producto como los son logotipos de propaganda, marcas, productos, eventos, servicios o actividades análogas, para promover su venta, uso o consumo;
+II. Identificativa: Ya sea de una negociación o un producto como los son logotipos de propaganda, marcas, productos, eventos, servicios o actividades análogas, para promover su venta, uso o consumo;
 
-Cívica: Cuando se refiera a las pautas mínimas de comportamiento social que nos permiten convivir en colectividad; y,
+III. Cívica: Cuando se refiera a las pautas mínimas de comportamiento social que nos permiten convivir en colectividad; y,
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Electoral y/o Política: Cuando se trate de dar a conocer al electorado los programas políticos sociales de un candidato a elección popular, o bien las metas alcanzadas por el titular o algún otro miembro de la Administración Pública de la Ciudad u otra Entidad Federativa.
+IV. Electoral y/o Política: Cuando se trate de dar a conocer al electorado los programas políticos sociales de un candidato a elección popular, o bien las metas alcanzadas por el titular o algún otro miembro de la Administración Pública de la Ciudad u otra Entidad Federativa.
 
 ###### Artículo 157.
 
@@ -2609,11 +2609,11 @@ Toda publicidad deberá ser reciclable, fabricada con materiales biodegradables 
 
 La solicitud para la portación de la publicidad deberá acompañarse de la siguiente documentación:
 
-Original y copia del documento que ampare la propiedad del vehículo;
+I. Original y copia del documento que ampare la propiedad del vehículo;
 
-Contrato de publicidad; y
+II. Contrato de publicidad; y
 
-Imagen y descripción que muestre su forma, ubicación, estructura, dimensiones, colores y demás elementos que constituyan el anuncio publicitario.
+III. Imagen y descripción que muestre su forma, ubicación, estructura, dimensiones, colores y demás elementos que constituyan el anuncio publicitario.
 
 La publicidad deberá conducirse en todo momento con respeto, trato digno y honradez, garantizando la no discriminación, violencia de género, civismo, en apego a los derechos humanos.
 
@@ -2623,13 +2623,13 @@ Tratándose de propaganda de tipo electoral deberá obtenerse previamente la con
 
 Con la finalidad de implementar un control de empresas comercializadoras de publicidad, la Secretaría tendrá dentro de sus facultades:
 
-La creación de un padrón de empresas comercializadoras de publicidad;
+I. La creación de un padrón de empresas comercializadoras de publicidad;
 
-La recepción de documentación necesaria para la inscripción de empresas comercializadoras ante dicho padrón;
+II. La recepción de documentación necesaria para la inscripción de empresas comercializadoras ante dicho padrón;
 
-La actualización del padrón;
+III. La actualización del padrón;
 
-La remoción de empresas comercializadoras de publicidad del padrón.
+IV. La remoción de empresas comercializadoras de publicidad del padrón.
 
 ###### Artículo 160.
 
@@ -2701,15 +2701,15 @@ Los requisitos y procedimiento para dicha autorización se establecen en el regl
 
 La infraestructura para la movilidad, sus servicios y los usos de estos espacios en la Ciudad, se sujetará a lo previsto en la presente Ley y demás disposiciones jurídicas y administrativas aplicables, así como a las políticas establecidas por la Administración Pública, de acuerdo con los siguientes criterios:
 
-La infraestructura para la movilidad y sus servicios deberán promover el respeto a los derechos humanos, así como la salvaguarda del orden público y serán planeados, diseñados y regulados bajo los principios establecidos en la presente Ley;
+I. La infraestructura para la movilidad y sus servicios deberán promover el respeto a los derechos humanos, así como la salvaguarda del orden público y serán planeados, diseñados y regulados bajo los principios establecidos en la presente Ley;
 
-Establecer políticas y mecanismos que eviten actividades que interfieran en la seguridad de los usuarios, especialmente en los sistemas de transporte público de vía exclusiva o que utilizan carriles preferenciales. Así como el retiro de los vehículos y objetos que limiten o impidan su uso adecuado;
+II. Establecer políticas y mecanismos que eviten actividades que interfieran en la seguridad de los usuarios, especialmente en los sistemas de transporte público de vía exclusiva o que utilizan carriles preferenciales. Así como el retiro de los vehículos y objetos que limiten o impidan su uso adecuado;
 
-Promover un diseño vial que procure un uso equitativo, del espacio público por parte de todos los usuarios y que regule la circulación de vehículos motorizados para que se fomente la realización de otras actividades diferentes a la circulación;
+III. Promover un diseño vial que procure un uso equitativo, del espacio público por parte de todos los usuarios y que regule la circulación de vehículos motorizados para que se fomente la realización de otras actividades diferentes a la circulación;
 
-Establecer lineamientos para regular el estacionamiento de vehículos en la vía pública y definir políticas de estacionamiento fuera de la vía pública de acuerdo con el uso de suelo autorizado y las disposiciones aplicables en materia de construcción y funcionamiento;
+IV. Establecer lineamientos para regular el estacionamiento de vehículos en la vía pública y definir políticas de estacionamiento fuera de la vía pública de acuerdo con el uso de suelo autorizado y las disposiciones aplicables en materia de construcción y funcionamiento;
 
-Instaurar las medidas de protección civil y emergencia que se adopten en relación con el desplazamiento de personas y sus bienes en situaciones de caso fortuito, fuerza mayor o alteración del orden público. Para ello la Secretaría deberá preservar bajo su control, una red vial estratégica que garantice la movilidad en dichas situaciones.
+V. Instaurar las medidas de protección civil y emergencia que se adopten en relación con el desplazamiento de personas y sus bienes en situaciones de caso fortuito, fuerza mayor o alteración del orden público. Para ello la Secretaría deberá preservar bajo su control, una red vial estratégica que garantice la movilidad en dichas situaciones.
 
 ###### Artículo 171.
 
@@ -2717,15 +2717,15 @@ Las vialidades están integradas por elementos inherentes e incorporados, los cu
 
 La incorporación de infraestructura, servicios y demás elementos a la vialidad se sujetará a las siguientes prioridades:
 
-Los necesarios para proporcionar servicios públicos a la población;
+I. Los necesarios para proporcionar servicios públicos a la población;
 
-Los relacionados con la señalización vial y la nomenclatura;
+II. Los relacionados con la señalización vial y la nomenclatura;
 
-Los que menos afecten, obstaculicen u obstruyan su uso adecuado;
+III. Los que menos afecten, obstaculicen u obstruyan su uso adecuado;
 
-Los relacionados con la publicidad y la preservación del entorno; y
+IV. Los relacionados con la publicidad y la preservación del entorno; y
 
-Los demás elementos susceptibles legal y materialmente de incorporación.
+V. Los demás elementos susceptibles legal y materialmente de incorporación.
 
 ###### Artículo 172.
 
@@ -2777,23 +2777,23 @@ Las alcaldías informarán semestralmente a la Secretaría de las autorizaciones
 
 Las vialidades se clasifican en:
 
-Vialidades primarias: Espacio físico cuya función es facilitar el flujo del tránsito vehicular continuo o controlado por semáforo, entre distintas zonas de la Ciudad, con la posibilidad de reserva para carriles exclusivos;
+I. Vialidades primarias: Espacio físico cuya función es facilitar el flujo del tránsito vehicular continuo o controlado por semáforo, entre distintas zonas de la Ciudad, con la posibilidad de reserva para carriles exclusivos;
 
-Acceso controlado: Vías primarias cuyas intersecciones generalmente son a desnivel; cuentan con carriles centrales y laterales separados por camellones. La incorporación y desincorporación al cuerpo de flujo continuo deberá realizarse a través de carriles de aceleración y desaceleración en puntos específicos; y
+II. Acceso controlado: Vías primarias cuyas intersecciones generalmente son a desnivel; cuentan con carriles centrales y laterales separados por camellones. La incorporación y desincorporación al cuerpo de flujo continuo deberá realizarse a través de carriles de aceleración y desaceleración en puntos específicos; y
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Vialidades secundarias: Espacio físico cuya función es permitir el acceso a los predios y facilitar el flujo del tránsito vehicular no continuo. Sus intersecciones pueden estar controladas por semáforos.
+III. Vialidades secundarias: Espacio físico cuya función es permitir el acceso a los predios y facilitar el flujo del tránsito vehicular no continuo. Sus intersecciones pueden estar controladas por semáforos.
 
 ###### Artículo 179.
 
 Las vialidades primarias deberán contar con:
 
-Vías peatonales: Conjunto de espacios destinados al tránsito exclusivo o prioritario de peatones, accesibles para personas con discapacidad y con diseño universal, y al alojamiento de instalaciones o mobiliario urbano;
+I. Vías peatonales: Conjunto de espacios destinados al tránsito exclusivo o prioritario de peatones, accesibles para personas con discapacidad y con diseño universal, y al alojamiento de instalaciones o mobiliario urbano;
 
-Vías ciclistas: Conjunto de espacios destinados al tránsito exclusivo o prioritario de vehículos no motorizados. Estos pueden ser parte del espacio de rodadura de las vías o tener un trazo independiente; y
+II. Vías ciclistas: Conjunto de espacios destinados al tránsito exclusivo o prioritario de vehículos no motorizados. Estos pueden ser parte del espacio de rodadura de las vías o tener un trazo independiente; y
 
-Superficie de rodadura: Espacio destinado a la circulación de vehículos, incluyendo la circulación de vehículos no motorizados.
+III. Superficie de rodadura: Espacio destinado a la circulación de vehículos, incluyendo la circulación de vehículos no motorizados.
 
 Las vialidades secundarías deberán contar con los mismos componentes mínimos, excepto cuando sean vías exclusivas peatonales o ciclistas.
 
@@ -2867,19 +2867,19 @@ La clasificación de las áreas de transferencia; los lineamientos para el uso y
 
 Las áreas de transferencia para el transporte deberán garantizar:
 
-Condiciones de diseño universal y accesibles para personas con discapacidad;
+I. Condiciones de diseño universal y accesibles para personas con discapacidad;
 
-Niveles de servicio óptimos para todos los modos en los accesos y salidas, así como las áreas circundantes para todos los modos de transporte;
+II. Niveles de servicio óptimos para todos los modos en los accesos y salidas, así como las áreas circundantes para todos los modos de transporte;
 
 III Áreas de tránsito que faciliten a los vehículos de transporte público movimientos de ascenso y descenso de pasajeros, incluidos aquellos con discapacidad con diferentes ayudas técnicas, de forma segura y eficiente;
 
-Áreas que permitan la intermodalidad del transporte público con modos no motorizados;
+IV. Áreas que permitan la intermodalidad del transporte público con modos no motorizados;
 
-Disponibilidad de información oportuna al usuario y señalización que oriente sus movimientos;
+V. Disponibilidad de información oportuna al usuario y señalización que oriente sus movimientos;
 
-Servicios básicos para que la conexión se efectúe con seguridad y comodidad; y
+VI. Servicios básicos para que la conexión se efectúe con seguridad y comodidad; y
 
-Tiempos de transferencia mínimos.
+VII. Tiempos de transferencia mínimos.
 
 ###### Artículo 189.
 
@@ -3123,21 +3123,21 @@ Los programas de cultura de movilidad se regirán bajo los siguientes principios
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2021*
 
-La circulación en las vialidades de la Ciudad será en condiciones de seguridad vial, las autoridades en el ámbito de su competencia deberán adoptar medidas para garantizar la protección de la vida; así como la prevención de la violencia contra las mujeres en la vía pública y en el tránsito vehicular;
+I. La circulación en las vialidades de la Ciudad será en condiciones de seguridad vial, las autoridades en el ámbito de su competencia deberán adoptar medidas para garantizar la protección de la vida; así como la prevención de la violencia contra las mujeres en la vía pública y en el tránsito vehicular;
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2021*
 
-La circulación en la vía pública será con cortesía, por lo que las personas deberán observar un trato respetuoso hacia el personal de apoyo vial, agentes de tránsito y prestadoras y prestadores de servicio de transporte público de pasajeros;
+II. La circulación en la vía pública será con cortesía, por lo que las personas deberán observar un trato respetuoso hacia el personal de apoyo vial, agentes de tránsito y prestadoras y prestadores de servicio de transporte público de pasajeros;
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2021*
 
-Dar prioridad del uso del espacio a las y los usuarios de acuerdo a la jerarquía de movilidad establecida en la presente Ley;
+III. Dar prioridad del uso del espacio a las y los usuarios de acuerdo a la jerarquía de movilidad establecida en la presente Ley;
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2021*
 
-Las y los conductores de vehículos motorizados deberán conducir de forma prudente y con cautela, y
+IV. Las y los conductores de vehículos motorizados deberán conducir de forma prudente y con cautela, y
 
-Promover la utilización del transporte público y no motorizado para mejorar las condiciones de salud y protección del medio ambiente.
+V. Promover la utilización del transporte público y no motorizado para mejorar las condiciones de salud y protección del medio ambiente.
 
 ###### Artículo 226.
 
@@ -3147,29 +3147,29 @@ Los usuarios del sistema de movilidad tienen derecho a utilizar la infraestructu
 
 La Secretaría coordinará con las dependencias y entidades correspondientes e impulsará la vinculación con el sector social y privado para el diseño e instrumentación de programas de educación vial y campañas de comunicación para difundir:
 
-La cortesía entre los usuarios de la vía;
+I. La cortesía entre los usuarios de la vía;
 
-La promoción de la elección consciente del modo de transporte más eficiente, con menor costo y que responda a las necesidades de desplazamiento de cada usuario;
+II. La promoción de la elección consciente del modo de transporte más eficiente, con menor costo y que responda a las necesidades de desplazamiento de cada usuario;
 
-Las externalidades negativas del uso desmedido del automóvil particular y sus consecuencias en la salud y el medio ambiente;
+III. Las externalidades negativas del uso desmedido del automóvil particular y sus consecuencias en la salud y el medio ambiente;
 
-La utilización de modos de transporte activo para abatir el sedentarismo;
+IV. La utilización de modos de transporte activo para abatir el sedentarismo;
 
-El respeto a las reglas de circulación, así como las infracciones y sanciones contemplados en el Reglamento de tránsito y demás ordenamientos;
+V. El respeto a las reglas de circulación, así como las infracciones y sanciones contemplados en el Reglamento de tránsito y demás ordenamientos;
 
-Los riesgos que conlleva la utilización de vehículos motorizados en la incidencia de hechos de tránsito;
+VI. Los riesgos que conlleva la utilización de vehículos motorizados en la incidencia de hechos de tránsito;
 
-El respeto a los espacios de circulación peatonal, ciclista y de transporte público, así como a los espacios reservados a las personas con discapacidad;
+VII. El respeto a los espacios de circulación peatonal, ciclista y de transporte público, así como a los espacios reservados a las personas con discapacidad;
 
-La preferencia de paso de peatones y ciclistas; en razón de su vulnerabilidad;
+VIII. La preferencia de paso de peatones y ciclistas; en razón de su vulnerabilidad;
 
-El significado y preservación de la señalización vial; y
+IX. El significado y preservación de la señalización vial; y
 
-El cumplimiento de los programas de verificación y protección al medio ambiente.
+X. El cumplimiento de los programas de verificación y protección al medio ambiente.
 
 *ADICIONADA, G.O. 4 DE AGOSTO DE 2021*
 
-La promoción de la perspectiva de género en la cultura vial.
+XI. La promoción de la perspectiva de género en la cultura vial.
 
 *ADICIONADO, G.O. 23 DE ABRIL DE 2020*
 
@@ -3221,13 +3221,13 @@ En materia de seguridad vial, la Secretaría coordinará el diseño e instrument
 
 Con la finalidad de incentivar, reconocer y distinguir públicamente a los concesionarios del transporte público de pasajeros, la Administración Pública otorgará un reconocimiento a las personas morales y concesionarios del transporte público individual de pasajeros que hayan destacado en cualquiera de los siguientes casos:
 
-Desarrollo y calidad de los servicios prestados a los ciudadanos o instituciones públicas;
+a) Desarrollo y calidad de los servicios prestados a los ciudadanos o instituciones públicas;
 
-Profesionalización de los prestadores del servicio;
+b) Profesionalización de los prestadores del servicio;
 
-Contribución a la mejora de la cultura de movilidad; y,
+c) Contribución a la mejora de la cultura de movilidad; y,
 
-La adopción de tecnologías sustentables en la prestación del servicio.
+d) La adopción de tecnologías sustentables en la prestación del servicio.
 
 Las características, condiciones y requisitos para el otorgamiento de dicho reconocimiento se establecerán en el Reglamento.
 
@@ -3257,13 +3257,13 @@ Para fomentar la cultura de la movilidad entre los habitantes de la Ciudad, la S
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2021*
 
-Promover la participación ciudadana mediante el conocimiento, ejercicio, respeto y cumplimiento de sus derechos y obligaciones en materia de educación vial y cultura de la movilidad, en concordancia con la Ley de Participación Ciudadana de la Ciudad de México;
+I. Promover la participación ciudadana mediante el conocimiento, ejercicio, respeto y cumplimiento de sus derechos y obligaciones en materia de educación vial y cultura de la movilidad, en concordancia con la Ley de Participación Ciudadana de la Ciudad de México;
 
-Promover el derecho que todo habitante tiene a ser sujeto activo en el mejoramiento de su entorno social, procurando acciones en materia de educación vial y movilidad, que garanticen la máxima transparencia de los procesos de planificación que permitan tomar decisiones democráticas y participativas.
+II. Promover el derecho que todo habitante tiene a ser sujeto activo en el mejoramiento de su entorno social, procurando acciones en materia de educación vial y movilidad, que garanticen la máxima transparencia de los procesos de planificación que permitan tomar decisiones democráticas y participativas.
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2021*
 
-Promover cursos, foros, seminarios y conferencias, con la participación de especialistas y académicos sobre temas de educación vial y movilidad, que generen el desarrollo y adopción de tecnologías y políticas sustentables e incluyentes, orientadas al peatón, el uso de la bicicleta y al transporte público, que incluyan con especial atención a los grupos vulnerables y fomenten el uso responsable del transporte particular en la Ciudad.
+III. Promover cursos, foros, seminarios y conferencias, con la participación de especialistas y académicos sobre temas de educación vial y movilidad, que generen el desarrollo y adopción de tecnologías y políticas sustentables e incluyentes, orientadas al peatón, el uso de la bicicleta y al transporte público, que incluyan con especial atención a los grupos vulnerables y fomenten el uso responsable del transporte particular en la Ciudad.
 
 ###### Artículo 239.
 
@@ -3357,91 +3357,91 @@ Las infracciones por la violación a los preceptos de esta Ley, a la concesión 
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Prestar el servicio de transporte público, sin contar con la concesión o permiso correspondiente, se sancionará con multa de trescientos cincuenta a cuatrocientos cincuenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente, tratándose de transporte individual de pasajeros y con multa de quinientos a seiscientos ochenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente, cuando se aplique a transporte colectivo de pasajeros y transporte de carga;
+I. Prestar el servicio de transporte público, sin contar con la concesión o permiso correspondiente, se sancionará con multa de trescientos cincuenta a cuatrocientos cincuenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente, tratándose de transporte individual de pasajeros y con multa de quinientos a seiscientos ochenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente, cuando se aplique a transporte colectivo de pasajeros y transporte de carga;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Cuando se compruebe fehacientemente el cobro de tarifas distintas a las autorizadas por la Secretaría para el servicio de transporte público de pasajeros, se sancionará con multa de cuarenta a sesenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente;
+II. Cuando se compruebe fehacientemente el cobro de tarifas distintas a las autorizadas por la Secretaría para el servicio de transporte público de pasajeros, se sancionará con multa de cuarenta a sesenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-A quien en la prestación del servicio de transporte público de pasajeros, modifique o altere los itinerarios o rutas, horarios, equipos para determinar la tarifa o las condiciones de prestación del servicio en los términos de esta Ley, de la propia concesión y de las demás disposiciones jurídicas y administrativas aplicables, se sancionará con multa de cuarenta a sesenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente;
+III. A quien en la prestación del servicio de transporte público de pasajeros, modifique o altere los itinerarios o rutas, horarios, equipos para determinar la tarifa o las condiciones de prestación del servicio en los términos de esta Ley, de la propia concesión y de las demás disposiciones jurídicas y administrativas aplicables, se sancionará con multa de cuarenta a sesenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Negar la prestación del servicio de transporte público a cualquier usuario sin causa justificada, así como los actos de maltrato que se reciban de quien brinde dicho servicio, se sancionará con multa (sic) ochenta a cien veces la Unidad de Medida y Actualización de la Ciudad de México vigente tratándose de servicio de pasajeros y de sesenta a ochenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente, tratándose de servicio de carga;
+IV. Negar la prestación del servicio de transporte público a cualquier usuario sin causa justificada, así como los actos de maltrato que se reciban de quien brinde dicho servicio, se sancionará con multa (sic) ochenta a cien veces la Unidad de Medida y Actualización de la Ciudad de México vigente tratándose de servicio de pasajeros y de sesenta a ochenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente, tratándose de servicio de carga;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Negar, impedir u obstaculizar el uso del servicio de transporte a las personas con discapacidad, se sancionará con multa equivalente de ciento sesenta a doscientos veces la Unidad de Medida y Actualización de la Ciudad de México vigente;
+V. Negar, impedir u obstaculizar el uso del servicio de transporte a las personas con discapacidad, se sancionará con multa equivalente de ciento sesenta a doscientos veces la Unidad de Medida y Actualización de la Ciudad de México vigente;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Transportar materiales, sustancias o residuos peligrosos sin contar con los permisos correspondientes, se sancionará con multa de quinientos a mil veces la Unidad de Medida y Actualización de la Ciudad de México vigente;
+VI. Transportar materiales, sustancias o residuos peligrosos sin contar con los permisos correspondientes, se sancionará con multa de quinientos a mil veces la Unidad de Medida y Actualización de la Ciudad de México vigente;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Realizar servicios de transporte privado o mercantil de pasajeros o de carga, sin contar con el permiso correspondiente, se impondrá multa deciento (sic) sesenta a doscientos veces la Unidad de Medida y Actualización de la Ciudad de México vigente;
+VII. Realizar servicios de transporte privado o mercantil de pasajeros o de carga, sin contar con el permiso correspondiente, se impondrá multa deciento (sic) sesenta a doscientos veces la Unidad de Medida y Actualización de la Ciudad de México vigente;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Conducir una unidad afecta a concesión o permiso sin contar con licencia para conducir o se encuentre vencida, se sancionará al propietario y al conductor de la unidad, con multa de ochenta a cien veces la Unidad de Medida y Actualización de la Ciudad de México vigente, tratándose de unidades de pasajeros y de sesenta a ochenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente, en el caso de unidades de carga, así mismo se retirarán las unidades de la circulación;
+VIII. Conducir una unidad afecta a concesión o permiso sin contar con licencia para conducir o se encuentre vencida, se sancionará al propietario y al conductor de la unidad, con multa de ochenta a cien veces la Unidad de Medida y Actualización de la Ciudad de México vigente, tratándose de unidades de pasajeros y de sesenta a ochenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente, en el caso de unidades de carga, así mismo se retirarán las unidades de la circulación;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Conducir las unidades bajo los efectos del alcohol, drogas, enervantes o cualquier otra sustancia tóxica, se impondrá multa de trescientos cincuenta a cuatrocientos cincuenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente, en el caso de unidades de servicio de pasajeros y de doscientos cincuenta a trescientos cincuenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente, en el caso de servicio de carga, sin perjuicio de la detención de la unidad y las demás responsabilidades en que se pueda incurrir;
+IX. Conducir las unidades bajo los efectos del alcohol, drogas, enervantes o cualquier otra sustancia tóxica, se impondrá multa de trescientos cincuenta a cuatrocientos cincuenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente, en el caso de unidades de servicio de pasajeros y de doscientos cincuenta a trescientos cincuenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente, en el caso de servicio de carga, sin perjuicio de la detención de la unidad y las demás responsabilidades en que se pueda incurrir;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Cuando no se respete con las unidades, el derecho para el paso de peatones en la vía de circulación o invadan los (sic) vías peatones y ciclistas, se impondrá multa de sesenta a ochenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente, tratándose de servicio de pasajeros y de cuarenta a sesenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente, tratándose de servicio de carga;
+X. Cuando no se respete con las unidades, el derecho para el paso de peatones en la vía de circulación o invadan los (sic) vías peatones y ciclistas, se impondrá multa de sesenta a ochenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente, tratándose de servicio de pasajeros y de cuarenta a sesenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente, tratándose de servicio de carga;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-A los concesionarios o permisionarios que se nieguen a proporcionar la documentación, datos, información y demás elementos inherentes a la naturaleza de las concesiones o permisos otorgados, que se les haya solicitado, se les sancionará con multa de ochenta a cien veces la Unidad de Medida y Actualización de la Ciudad de México vigente;
+XI. A los concesionarios o permisionarios que se nieguen a proporcionar la documentación, datos, información y demás elementos inherentes a la naturaleza de las concesiones o permisos otorgados, que se les haya solicitado, se les sancionará con multa de ochenta a cien veces la Unidad de Medida y Actualización de la Ciudad de México vigente;
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2021*
 
-Cancelación definitiva de la concesión o permiso correspondiente a los concesionarios o permisionarios que no cuenten con póliza de seguro vigente, que cubra los daños y perjuicios que la unidad registrada en la concesión o permiso, según corresponda, pudiese ocasionar a las personas usuarias, conductoras o terceros en su persona o patrimonio. En el caso de las concesiones, la cobertura mínima asegurada deberá cumplir con lo establecido en el artículo 90 de esta Ley;
+XII. Cancelación definitiva de la concesión o permiso correspondiente a los concesionarios o permisionarios que no cuenten con póliza de seguro vigente, que cubra los daños y perjuicios que la unidad registrada en la concesión o permiso, según corresponda, pudiese ocasionar a las personas usuarias, conductoras o terceros en su persona o patrimonio. En el caso de las concesiones, la cobertura mínima asegurada deberá cumplir con lo establecido en el artículo 90 de esta Ley;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-A los concesionarios o permisionarios que no porten en sus unidades la póliza de seguro vigente, para indemnizar los daños que con motivo de la prestación del servicio, se causen a los usuarios, peatones o terceros se les sancionará con multa de sesenta a ochenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente, tratándose de servicio de pasajeros y de cuarenta a sesenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente, en el caso de servicio de carga;
+XIII. A los concesionarios o permisionarios que no porten en sus unidades la póliza de seguro vigente, para indemnizar los daños que con motivo de la prestación del servicio, se causen a los usuarios, peatones o terceros se les sancionará con multa de sesenta a ochenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente, tratándose de servicio de pasajeros y de cuarenta a sesenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente, en el caso de servicio de carga;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Al concesionario que altere la forma, diseño, estructura y construcción original de la unidad sin aprobación de la Secretaría, se sancionará con multa de cien a doscientos veces la Unidad de Medida y Actualización de la Ciudad de México vigente, tratándose de servicio de pasajeros y de ochenta a cien veces la Unidad de Medida y Actualización de la Ciudad de México vigente, en el caso de servicio de carga;
+XIV. Al concesionario que altere la forma, diseño, estructura y construcción original de la unidad sin aprobación de la Secretaría, se sancionará con multa de cien a doscientos veces la Unidad de Medida y Actualización de la Ciudad de México vigente, tratándose de servicio de pasajeros y de ochenta a cien veces la Unidad de Medida y Actualización de la Ciudad de México vigente, en el caso de servicio de carga;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-A los prestadores del servicio de transporte de pasajeros o de carga que hagan base en lugares prohibidos o no destinados para ello, se les impondrá una multa de cien a doscientos veces la Unidad de Medida y Actualización de la Ciudad de México vigente, dependiendo de las particularidades que se establezcan en el Reglamento de Tránsito;
+XV. A los prestadores del servicio de transporte de pasajeros o de carga que hagan base en lugares prohibidos o no destinados para ello, se les impondrá una multa de cien a doscientos veces la Unidad de Medida y Actualización de la Ciudad de México vigente, dependiendo de las particularidades que se establezcan en el Reglamento de Tránsito;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-A los prestadores del servicio de transporte de pasajeros o de carga que realicen maniobras de ascenso y/o descenso de personas, así como también, carga y/o descarga en lugares inseguros y no destinados para tal fin, se les impondrá una multa de cien a doscientos veces la Unidad de Medida y Actualización de la Ciudad de México vigente, dependiendo de las particularidades que se establezcan en el Reglamento de Tránsito;
+XVI. A los prestadores del servicio de transporte de pasajeros o de carga que realicen maniobras de ascenso y/o descenso de personas, así como también, carga y/o descarga en lugares inseguros y no destinados para tal fin, se les impondrá una multa de cien a doscientos veces la Unidad de Medida y Actualización de la Ciudad de México vigente, dependiendo de las particularidades que se establezcan en el Reglamento de Tránsito;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-A las personas que incorporen elementos a la vialidad, sin autorización de la Administración Pública, se le impondrá una multa de treinta a cincuenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente y el retiro de los mismos;
+XVII. A las personas que incorporen elementos a la vialidad, sin autorización de la Administración Pública, se le impondrá una multa de treinta a cincuenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente y el retiro de los mismos;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Las personas que no retiren los elementos incorporados a la vialidad en el plazo otorgado por la Administración Pública, se les impondrá una multa de dieciséis a treinta veces la Unidad de Medida y Actualización de la Ciudad de México vigente y el pago de los gastos de ejecución;
+XVIII. Las personas que no retiren los elementos incorporados a la vialidad en el plazo otorgado por la Administración Pública, se les impondrá una multa de dieciséis a treinta veces la Unidad de Medida y Actualización de la Ciudad de México vigente y el pago de los gastos de ejecución;
 
 *REFORMADA, G.O. 23 DE ABRIL DE 2020*
 
-Las personas que utilicen inadecuadamente, obstruyan, limiten, dañen, deterioren o destruyan la nomenclatura o señalización vial, se les impondrá una multa de treinta a cincuenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente;
+XIX. Las personas que utilicen inadecuadamente, obstruyan, limiten, dañen, deterioren o destruyan la nomenclatura o señalización vial, se les impondrá una multa de treinta a cincuenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente;
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2021*
 
-A la contravención a la Ley, permiso y demás disposiciones jurídicas y administrativas aplicables, por la prestación del servicio de transporte en ciclotaxis y cuya sanción no esté expresamente prevista, se impondrá multa de cuarenta a sesenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente;
+XX. A la contravención a la Ley, permiso y demás disposiciones jurídicas y administrativas aplicables, por la prestación del servicio de transporte en ciclotaxis y cuya sanción no esté expresamente prevista, se impondrá multa de cuarenta a sesenta veces la Unidad de Medida y Actualización de la Ciudad de México vigente;
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2021*
 
-Cuando por motivo de la prestación del servicio de transporte público colectivo, se causen daños a los usuarios, peatones o terceros, la Secretaría podrá suspender por causa de interés general hasta por treinta días, la autorización de la derivación o derrotero del vehículo que originó el daño, atendiendo a las circunstancias del hecho de tránsito, sin menoscabo de la responsabilidad civil, penal o administrativa que se desprenda. Durante la suspensión, se atenderá la demanda del servicio de transporte, con unidades de los organismos descentralizados de la administración pública adscritas a la Secretaría; y
+XXI. Cuando por motivo de la prestación del servicio de transporte público colectivo, se causen daños a los usuarios, peatones o terceros, la Secretaría podrá suspender por causa de interés general hasta por treinta días, la autorización de la derivación o derrotero del vehículo que originó el daño, atendiendo a las circunstancias del hecho de tránsito, sin menoscabo de la responsabilidad civil, penal o administrativa que se desprenda. Durante la suspensión, se atenderá la demanda del servicio de transporte, con unidades de los organismos descentralizados de la administración pública adscritas a la Secretaría; y
 
 *ADICIONADA, G.O. 4 DE AGOSTO DE 2021*
 
-A los concesionarios o permisionarios que no cumplan con las medidas determinadas por las autoridades correspondientes debido a la declaración de emergencia y/o contingencia se les sancionará con multa de cuarenta a sesenta veces la Unidad de Medida y Actualización de la Ciudad de México Vigente.
+XXII. A los concesionarios o permisionarios que no cumplan con las medidas determinadas por las autoridades correspondientes debido a la declaración de emergencia y/o contingencia se les sancionará con multa de cuarenta a sesenta veces la Unidad de Medida y Actualización de la Ciudad de México Vigente.
 
 Las sanciones que se señalan en este capítulo se aplicarán sin perjuicio de la responsabilidad civil o penal que resulte, o de la revocación de la concesión o permiso respectivos.
 
@@ -3457,23 +3457,23 @@ En caso de reincidencia, la Administración Pública podrá imponer una multa qu
 
 Independientemente de las sanciones previstas en los artículos que anteceden, las unidades de transporte público, privado, mercantil de pasajeros y de carga, serán impedidas de circular y remitidas a los depósitos vehiculares, por las siguientes causas:
 
-No contar con la concesión o permiso para realizar el servicio de transporte, según corresponda;
+I. No contar con la concesión o permiso para realizar el servicio de transporte, según corresponda;
 
-Por falta de una o ambas placas, excepto que cuenten con el comprobante vigente de reposición o con el acta levantada ante el agente del Ministerio Público, cuya fecha no sea mayor a cinco días de antelación;
+II. Por falta de una o ambas placas, excepto que cuenten con el comprobante vigente de reposición o con el acta levantada ante el agente del Ministerio Público, cuya fecha no sea mayor a cinco días de antelación;
 
-No haber acreditado la revista vehicular en el término fijado por la Secretaría, o no portar la póliza de seguro vigente;
+III. No haber acreditado la revista vehicular en el término fijado por la Secretaría, o no portar la póliza de seguro vigente;
 
-Prestar el servicio público fuera de la ruta concesionada o hacer base y/o lanzadera en lugar no autorizado;
+IV. Prestar el servicio público fuera de la ruta concesionada o hacer base y/o lanzadera en lugar no autorizado;
 
-Alterar las tarifas vigentes, carecer de taxímetro, no usarlo o traerlo en mal estado;
+V. Alterar las tarifas vigentes, carecer de taxímetro, no usarlo o traerlo en mal estado;
 
-Cuando el conductor no porte licencia, no sea la que corresponda al tipo de vehículo o se encuentre vencida;
+VI. Cuando el conductor no porte licencia, no sea la que corresponda al tipo de vehículo o se encuentre vencida;
 
-Alterar en cualquier forma el diseño, estructura y construcción original de las unidades destinadas al servicio, sin aprobación expresa y por escrito de la Secretaría;
+VII. Alterar en cualquier forma el diseño, estructura y construcción original de las unidades destinadas al servicio, sin aprobación expresa y por escrito de la Secretaría;
 
-No haber respetado las restricciones a la circulación; y
+VIII. No haber respetado las restricciones a la circulación; y
 
-Cuando el conductor se encuentre bajo los efectos de bebidas alcohólicas, enervantes o cualquier otra sustancia tóxica.
+IX. Cuando el conductor se encuentre bajo los efectos de bebidas alcohólicas, enervantes o cualquier otra sustancia tóxica.
 
 ###### Artículo 255.
 
@@ -3485,9 +3485,9 @@ Para la aplicación de sanciones a las normas de circulación contenidas en el p
 
 Las infracciones por la violación a los preceptos de esta Ley, a lo contenido en la resolución administrativa en materia de impacto de movilidad, así como de operación de estacionamientos públicos, se sancionarán conforme a lo dispuesto en el Reglamento y demás disposiciones jurídicas y administrativas aplicables. Las sanciones que resulten por la violación a la presente Ley, serán aplicadas por la autoridad competente tomando en cuenta:
 
-La gravedad de la infracción;
+I. La gravedad de la infracción;
 
-La reincidencia.
+II. La reincidencia.
 
 #### Capítulo III · DE LOS RECURSOS Y MEDIOS DE DEFENSA
 

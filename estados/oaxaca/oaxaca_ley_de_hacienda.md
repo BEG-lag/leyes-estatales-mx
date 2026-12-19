@@ -33,39 +33,39 @@ El Código Fiscal para el Estado de Oaxaca será supletorio de esta Ley en lo co
 
 Para efectos de esta Ley, se entiende por:
 
-Base: A la manifestación de riqueza gravada, siendo necesaria una estrecha relación entre el hecho imponible y la base gravable a la que se aplica la tasa o tarifa del impuesto;
+I. Base: A la manifestación de riqueza gravada, siendo necesaria una estrecha relación entre el hecho imponible y la base gravable a la que se aplica la tasa o tarifa del impuesto;
 
-Causación: Al Momento exacto en que se considera consumado el hecho generador de la contribución;
+II. Causación: Al Momento exacto en que se considera consumado el hecho generador de la contribución;
 
-Código: Al Código Fiscal para el Estado de Oaxaca;
+III. Código: Al Código Fiscal para el Estado de Oaxaca;
 
 *REFORMADA, P.O. 24 DE DICIEMBRE DE 2019*
 
-Lugar de pago: La Secretaría, las sucursales o a través de los medios electrónicos que al efecto proporcionen los bancos y entidades financieras; así como en casas comerciales, sus sucursales y demás establecimientos, oficinas postales y otros organismos públicos o privados;
+IV. Lugar de pago: La Secretaría, las sucursales o a través de los medios electrónicos que al efecto proporcionen los bancos y entidades financieras; así como en casas comerciales, sus sucursales y demás establecimientos, oficinas postales y otros organismos públicos o privados;
 
-Objeto: Al elemento económico sobre el que se asienta la contribución;
+V. Objeto: Al elemento económico sobre el que se asienta la contribución;
 
-Obligaciones específicas de cada contribución: A los deberes a cargo de los contribuyentes que no pueden generalizarse;
+VI. Obligaciones específicas de cada contribución: A los deberes a cargo de los contribuyentes que no pueden generalizarse;
 
-Pago: Al elemento temporal en que se deben cubrir las contribuciones;
+VII. Pago: Al elemento temporal en que se deben cubrir las contribuciones;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 20 DE DICIEMBRE DE 2017*
 
-Reglas: Reglas de Carácter General;
+VIII. Reglas: Reglas de Carácter General;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
 
-Secretaría: Secretaría de Finanzas del Poder Ejecutivo del Estado;
+IX. Secretaría: Secretaría de Finanzas del Poder Ejecutivo del Estado;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
 
-Tasa o Tarifa: Porcentaje que se aplica a la base para determinar el monto de la contribución, y
+X. Tasa o Tarifa: Porcentaje que se aplica a la base para determinar el monto de la contribución, y
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2016*
 
-Unidad de Medida y Actualización (UMA): Unidad de cuenta, índice, base, medida o referencia establecida por el Instituto Nacional de Estadística y Geografía, en términos de lo dispuesto en la Constitución Política de los Estados Unidos Mexicanos, y la ley reglamentaria de la materia.
+XI. Unidad de Medida y Actualización (UMA): Unidad de cuenta, índice, base, medida o referencia establecida por el Instituto Nacional de Estadística y Geografía, en términos de lo dispuesto en la Constitución Política de los Estados Unidos Mexicanos, y la ley reglamentaria de la materia.
 
-(DEROGADA, P.O. 16 DE DICIEMBRE DE 2023)
+XII. (DEROGADA, P.O. 16 DE DICIEMBRE DE 2023)
 
 ###### Artículo 3.
 
@@ -87,9 +87,9 @@ Se faculta al titular de la Secretaría de Finanzas delegar la suscripción de t
 
 Es objeto de este impuesto:
 
-Los ingresos que se perciban sobre el total de billetes o boletos enajenados para participar en rifas, loterías, sorteos y concursos de toda clase que se celebren dentro del territorio del Estado.
+I. Los ingresos que se perciban sobre el total de billetes o boletos enajenados para participar en rifas, loterías, sorteos y concursos de toda clase que se celebren dentro del territorio del Estado.
 
-Los ingresos obtenidos de premios en efectivo o en especie derivados de rifas, loterías, sorteos y concursos de toda clase.
+II. Los ingresos obtenidos de premios en efectivo o en especie derivados de rifas, loterías, sorteos y concursos de toda clase.
 
 *ADICIONADO, P.O. 16 DE DICIEMBRE DE 2023*
 
@@ -99,21 +99,21 @@ No serán objeto de este impuesto los ingresos obtenidos por premios con motivo 
 
 Son sujetos de este impuesto:
 
-Las personas físicas, morales o unidades económicas que organicen rifas, loterías, sorteos y concursos de toda clase que se celebren dentro del territorio del Estado.
+I. Las personas físicas, morales o unidades económicas que organicen rifas, loterías, sorteos y concursos de toda clase que se celebren dentro del territorio del Estado.
 
 *ADICIONADO, P.O. 10 DE DICIEMBRE DE 2025*
 
 Los sujetos referidos en esta fracción, deberán inscribirse en el Registro Estatal de Contribuyentes, así como cumplir con las obligaciones y avisos a su cargo establecidos en este capítulo.
 
-Las personas físicas, morales o unidades económicas que obtengan ingresos en efectivo o en especie por premios derivados de rifas, loterías, sorteos y concursos de toda clase, independientemente de que el organizador y el evento mismo de cuyo resultado dependan la obtención del ingreso, se encuentren y/o celebren dentro o fuera de la entidad.
+II. Las personas físicas, morales o unidades económicas que obtengan ingresos en efectivo o en especie por premios derivados de rifas, loterías, sorteos y concursos de toda clase, independientemente de que el organizador y el evento mismo de cuyo resultado dependan la obtención del ingreso, se encuentren y/o celebren dentro o fuera de la entidad.
 
 ###### Artículo 6.
 
 Es base de este impuesto:
 
-El monto total del ingreso obtenido por la enajenación de billetes o boletos y demás comprobantes que permitan participar en rifas, loterías, sorteos y concursos de toda clase, y
+I. El monto total del ingreso obtenido por la enajenación de billetes o boletos y demás comprobantes que permitan participar en rifas, loterías, sorteos y concursos de toda clase, y
 
-La obtención de premios, sin deducción alguna.
+II. La obtención de premios, sin deducción alguna.
 
 Tratándose de premios en especie, será base del impuesto el valor con el que se promocione cada uno de los premios, el valor de facturación, o el del avalúo comercial vigente en el momento de su entrega, el que sea mayor.
 
@@ -121,9 +121,9 @@ Tratándose de premios en especie, será base del impuesto el valor con el que s
 
 El impuesto se causará conforme a las siguientes tasas:
 
-Sobre el monto total de los ingresos por la enajenación de billetes o boletos y demás comprobantes que permitan participar en rifas, loterías, sorteos y concursos de toda clase 6 por ciento, y
+I. Sobre el monto total de los ingresos por la enajenación de billetes o boletos y demás comprobantes que permitan participar en rifas, loterías, sorteos y concursos de toda clase 6 por ciento, y
 
-Ingresos por la obtención de premios 6 por ciento.
+II. Ingresos por la obtención de premios 6 por ciento.
 
 ###### Artículo 8.
 
@@ -133,27 +133,27 @@ Las personas físicas, morales o unidades económicas que organicen o celebren e
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 10 DE DICIEMBRE DE 2025*
 
-Presentar ante la Secretaría, Centro Integral de Atención al Contribuyente o Módulo de Atención al Contribuyente que corresponda a su domicilio fiscal en el Estado, a más tardar diez días hábiles antes de realizarse el evento:
+I. Presentar ante la Secretaría, Centro Integral de Atención al Contribuyente o Módulo de Atención al Contribuyente que corresponda a su domicilio fiscal en el Estado, a más tardar diez días hábiles antes de realizarse el evento:
 
 *REFORMADO, P.O. 10 DE DICIEMBRE DE 2025*
 
-Constancia de inscripción en el Registro Estatal de Contribuyentes y Formato de aviso del evento generador de premios conforme a lo establecido en las Reglas;
+a) Constancia de inscripción en el Registro Estatal de Contribuyentes y Formato de aviso del evento generador de premios conforme a lo establecido en las Reglas;
 
 *REFORMADO, P.O. 10 DE DICIEMBRE DE 2025*
 
-Garantizar el interés fiscal que ampare el 6 por ciento del valor total del boletaje a vender, mediante efectivo, a través de medios electrónicos de pago autorizados o cheque certificado, y
+b) Garantizar el interés fiscal que ampare el 6 por ciento del valor total del boletaje a vender, mediante efectivo, a través de medios electrónicos de pago autorizados o cheque certificado, y
 
-En los casos de ampliación o suspensión del evento, presentar el aviso correspondiente a más tardar un día antes de la realización prevista.
-
-*REFORMADA, P.O. 10 DE DICIEMBRE DE 2025*
-
-Presentar su declaración de pago dentro de los quince días siguientes a la realización de las rifas, loterías, sorteos o concursos, cuando se trate del impuesto causado conforme a la fracción I del artículo 7 de esta Ley.
+c) En los casos de ampliación o suspensión del evento, presentar el aviso correspondiente a más tardar un día antes de la realización prevista.
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2025*
 
-Retener y enterar el impuesto retenido mediante declaración, dentro de los quince días siguientes a la entrega del premio, en la Secretaría o en los Centros Integrales de Atención al Contribuyente que corresponda a su domicilio fiscal en el Estado, para el caso de la fracción II del artículo 7 de esta Ley; debiendo obtener la constancia de retención correspondiente.
+II. Presentar su declaración de pago dentro de los quince días siguientes a la realización de las rifas, loterías, sorteos o concursos, cuando se trate del impuesto causado conforme a la fracción I del artículo 7 de esta Ley.
 
-Proporcionar, cuando lo solicite el interesado, constancia de retención de dicho impuesto.
+*REFORMADA, P.O. 10 DE DICIEMBRE DE 2025*
+
+III. Retener y enterar el impuesto retenido mediante declaración, dentro de los quince días siguientes a la entrega del premio, en la Secretaría o en los Centros Integrales de Atención al Contribuyente que corresponda a su domicilio fiscal en el Estado, para el caso de la fracción II del artículo 7 de esta Ley; debiendo obtener la constancia de retención correspondiente.
+
+IV. Proporcionar, cuando lo solicite el interesado, constancia de retención de dicho impuesto.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2016*
 
@@ -249,15 +249,15 @@ Los sujetos de este impuesto, con excepción de los que realicen la intermediaci
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2025*
 
-Constancia de inscripción en el Registro Estatal de Contribuyentes y Formato de aviso del evento de diversión o espectáculo público conforme a lo establecido en las Reglas;
+I. Constancia de inscripción en el Registro Estatal de Contribuyentes y Formato de aviso del evento de diversión o espectáculo público conforme a lo establecido en las Reglas;
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2025*
 
-Garantizar el interés fiscal que ampare el 4 por ciento del valor total del boletaje a vender, mediante efectivo, a través de medios electrónicos de pago autorizados o cheque certificado, y
+II. Garantizar el interés fiscal que ampare el 4 por ciento del valor total del boletaje a vender, mediante efectivo, a través de medios electrónicos de pago autorizados o cheque certificado, y
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2025*
 
-Formato de aviso en caso de ampliación para la realización o suspensión de la diversión o espectáculo conforme a lo establecido en las Reglas, a más tardar el último día hábil a que concluya el período señalado en el aviso a ampliar o suspender.
+III. Formato de aviso en caso de ampliación para la realización o suspensión de la diversión o espectáculo conforme a lo establecido en las Reglas, a más tardar el último día hábil a que concluya el período señalado en el aviso a ampliar o suspender.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2016*
 
@@ -269,11 +269,11 @@ Ante el incumplimiento de cualquiera de las obligaciones previstas en las fracci
 
 Las personas físicas, morales o unidades económicas que realicen la intermediación en la venta de boletos de la diversión o espectáculo público, tendrán las siguientes obligaciones:
 
-Inscribirse con ese carácter en el Registro Estatal de Contribuyentes;
+I. Inscribirse con ese carácter en el Registro Estatal de Contribuyentes;
 
-Verificar que, previo a la venta de los boletos, se haya presentado el aviso a que refiere la (sic) fracciones I y III del artículo 15 de la presente Ley, y
+II. Verificar que, previo a la venta de los boletos, se haya presentado el aviso a que refiere la (sic) fracciones I y III del artículo 15 de la presente Ley, y
 
-Efectuar el pago del impuesto a su cargo por los ingresos obtenidos en la intermediación por la venta de boletos, al organizador del evento.
+III. Efectuar el pago del impuesto a su cargo por los ingresos obtenidos en la intermediación por la venta de boletos, al organizador del evento.
 
 Si el intermediario realiza la venta de boletos sin haber verificado el cumplimiento a lo dispuesto en la fracción II de este artículo, se hará acreedor a una multa de cincuenta a cien veces el valor de la Unidad de Medida y Actualización vigente, la cual se hará efectiva conjuntamente con el impuesto que se determine a su cargo por la autoridad fiscal.
 
@@ -301,13 +301,13 @@ Son responsables solidarios en el pago de este impuesto los que organicen, manej
 
 Estarán exentos de este impuesto:
 
-Las diversiones o espectáculos públicos organizados directamente por la Federación, Estado, Municipios o instituciones de beneficencia pública debidamente reconocidas; y
+I. Las diversiones o espectáculos públicos organizados directamente por la Federación, Estado, Municipios o instituciones de beneficencia pública debidamente reconocidas; y
 
-Las diversiones y espectáculos públicos cuyos cobros de derechos de entrada o participación estén gravados por el impuesto al valor agregado.
+II. Las diversiones y espectáculos públicos cuyos cobros de derechos de entrada o participación estén gravados por el impuesto al valor agregado.
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Las representaciones culturales que se realicen por artistas o grupos independientes.
+III. Las representaciones culturales que se realicen por artistas o grupos independientes.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2013*
 
@@ -315,15 +315,15 @@ Para efectos del presente artículo se entenderá por:
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2024*
 
-Organización Directa: cuando el pago por las diversiones o espectáculos públicos ingresen al erario Federal, Estatal o Municipal, o bien, al patrimonio de la institución de beneficencia pública, según sea el caso, y acrediten el ingreso del pago total obtenido por las diversiones o espectáculos públicos con el comprobante en medio físico y/o electrónico correspondiente;
+I. Organización Directa: cuando el pago por las diversiones o espectáculos públicos ingresen al erario Federal, Estatal o Municipal, o bien, al patrimonio de la institución de beneficencia pública, según sea el caso, y acrediten el ingreso del pago total obtenido por las diversiones o espectáculos públicos con el comprobante en medio físico y/o electrónico correspondiente;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2024*
 
-Artista Independiente: al creador o intérprete que no depende de institución o empresa alguna, comercializando por sí mismo sus productos culturales y que de manera autónoma financia sus actividades, y
+II. Artista Independiente: al creador o intérprete que no depende de institución o empresa alguna, comercializando por sí mismo sus productos culturales y que de manera autónoma financia sus actividades, y
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2024*
 
-Grupo Independiente: a dos o más individuos interactuantes e interdependientes, que se reúnen para crear o interpretar por sí mismos sus productos culturales y que financian con recursos propios la realización de sus actividades.
+III. Grupo Independiente: a dos o más individuos interactuantes e interdependientes, que se reúnen para crear o interpretar por sí mismos sus productos culturales y que financian con recursos propios la realización de sus actividades.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 21 DE DICIEMBRE DE 2024*
 
@@ -331,17 +331,17 @@ Los sujetos a que se refiere este artículo, deberán cumplir con las siguientes
 
 *ADICIONADA, P.O. 21 DE DICIEMBRE DE 2024*
 
-Las establecidas en el artículo 15 de esta Ley, a excepción de la fracción II;
+I. Las establecidas en el artículo 15 de esta Ley, a excepción de la fracción II;
 
 *ADICIONADA, P.O. 21 DE DICIEMBRE DE 2024*
 
-Permitir la intervención de la autoridad fiscal para vigilar la entrada, constatar y determinar el ingreso del pago total obtenido por la organización directa de las diversiones o espectáculos públicos.
+II. Permitir la intervención de la autoridad fiscal para vigilar la entrada, constatar y determinar el ingreso del pago total obtenido por la organización directa de las diversiones o espectáculos públicos.
 
 Para efectos de lo anterior, se observará el procedimiento establecido en el artículo 173 del Código, y
 
 *ADICIONADA, P.O. 21 DE DICIEMBRE DE 2024*
 
-Que los boletos o pases de cortesía otorgados, no excedan del 5 por ciento del total de boletos que se hayan declarado por cada función de la diversión o espectáculo de que se trate.
+III. Que los boletos o pases de cortesía otorgados, no excedan del 5 por ciento del total de boletos que se hayan declarado por cada función de la diversión o espectáculo de que se trate.
 
 *REFORMADO, P.O. 16 DE DICIEMBRE DE 2023*
 
@@ -367,9 +367,9 @@ Son sujetos de este impuesto las personas físicas que perciban ingresos por oto
 
 Se consideran ingresos por otorgar el uso o goce temporal de bienes inmuebles los siguientes:
 
-Los provenientes de arrendamiento o subarrendamiento o en general, por otorgar a título oneroso el uso o goce temporal de bienes inmuebles en cualquier otra forma, y
+I. Los provenientes de arrendamiento o subarrendamiento o en general, por otorgar a título oneroso el uso o goce temporal de bienes inmuebles en cualquier otra forma, y
 
-Los rendimientos de certificados de participación inmobiliaria no amortizables.
+II. Los rendimientos de certificados de participación inmobiliaria no amortizables.
 
 *ADICIONADO, P.O. 10 DE DICIEMBRE DE 2025*
 
@@ -409,15 +409,15 @@ La base de este impuesto son los ingresos obtenidos por los conceptos a que refi
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DEL 2018*
 
-Los pagos efectuados por el Impuesto Predial correspondiente al año de calendario sobre dichos inmuebles, así como por las contribuciones de mejoras que afecten a los mismos;
+I. Los pagos efectuados por el Impuesto Predial correspondiente al año de calendario sobre dichos inmuebles, así como por las contribuciones de mejoras que afecten a los mismos;
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DEL 2018*
 
-Los gastos de mantenimiento que no impliquen adiciones o mejoras al bien de que se trate y por consumo de agua, siempre que no los paguen quienes usen o gocen el inmueble;
+II. Los gastos de mantenimiento que no impliquen adiciones o mejoras al bien de que se trate y por consumo de agua, siempre que no los paguen quienes usen o gocen el inmueble;
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2025*
 
-Los intereses reales pagados por préstamos utilizados para la compra, construcción o mejoras de los bienes inmuebles, siempre y cuando obtenga el comprobante fiscal correspondiente.
+III. Los intereses reales pagados por préstamos utilizados para la compra, construcción o mejoras de los bienes inmuebles, siempre y cuando obtenga el comprobante fiscal correspondiente.
 
 *ADICIONADO, P.O. 10 DE DICIEMBRE DE 2025*
 
@@ -425,17 +425,17 @@ Se consideran intereses reales los montos en que dichos intereses excedan del aj
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DEL 2018*
 
-Los salarios, comisiones, honorarios, así como los impuestos, cuotas o contribuciones que conforme a la ley les corresponda cubrir sobre dichos salarios, efectivamente pagados.
+IV. Los salarios, comisiones, honorarios, así como los impuestos, cuotas o contribuciones que conforme a la ley les corresponda cubrir sobre dichos salarios, efectivamente pagados.
 
 Los salarios serán deducibles siempre y cuando se cumpla la obligación de inscribir a sus trabajadores en el Instituto Mexicano del Seguro Social y tengan enteradas en tiempo y forma las cuotas obrero- patronales correspondientes. Los salarios, comisiones y honorarios, pagados por quien concede el uso o goce temporal de bienes inmuebles en un año de calendario, no deberán exceder en su conjunto, del 10 por ciento de los ingresos anuales obtenidos por conceder el uso o goce temporal de bienes inmuebles;
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DEL 2018*
 
-El importe de las primas de seguros que amparen los bienes respectivos, y
+V. El importe de las primas de seguros que amparen los bienes respectivos, y
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DEL 2018*
 
-Las inversiones en construcciones, incluyendo adiciones y mejoras.
+VI. Las inversiones en construcciones, incluyendo adiciones y mejoras.
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DEL 2018*
 
@@ -515,19 +515,19 @@ Los sujetos obligados al pago de este impuesto tendrán a su cargo las siguiente
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2017*
 
-Llevar contabilidad de conformidad con el Código;
+I. Llevar contabilidad de conformidad con el Código;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2014*
 
-Expedir comprobantes que reúnan los requisitos fiscales previstos en el Código, por las contraprestaciones recibidas;
+II. Expedir comprobantes que reúnan los requisitos fiscales previstos en el Código, por las contraprestaciones recibidas;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2014*
 
-Presentar las declaraciones bimestrales definitivas de este impuesto de conformidad con el Código; y
+III. Presentar las declaraciones bimestrales definitivas de este impuesto de conformidad con el Código; y
 
 *ADICIONADA, P.O. 27 DE DICIEMBRE DE 2014*
 
-Presentar declaración anual informativa del ejercicio dentro de los tres meses siguientes al cierre del mismo, cuando hayan obtenido ingresos anuales superiores (sic) \$100,000.00.
+IV. Presentar declaración anual informativa del ejercicio dentro de los tres meses siguientes al cierre del mismo, cuando hayan obtenido ingresos anuales superiores (sic) \$100,000.00.
 
 Cuando los ingresos a que se refiere este capítulo sean percibidos a través de operaciones de fideicomiso, será la institución fiduciaria la que cumpla con las obligaciones previstas en este artículo.
 
@@ -589,63 +589,63 @@ Los sujetos obligados al pago de este impuesto, tendrán a su cargo la obligaci�
 
 Para los efectos de este Capítulo se considera como:
 
-Año Modelo: Al año de fabricación o ejercicio automotriz;
+I. Año Modelo: Al año de fabricación o ejercicio automotriz;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
 
-Automóviles: A los autos, camionetas, minibuses, microbuses, camiones, motocarros, autobuses integrales, omnibuses, así como, tractores no agrícolas tipo quinta rueda;
+II. Automóviles: A los autos, camionetas, minibuses, microbuses, camiones, motocarros, autobuses integrales, omnibuses, así como, tractores no agrícolas tipo quinta rueda;
 
-Comerciantes en el ramo de vehículos: A las personas físicas, morales y unidades económicas cuya actividad sea la importación y venta de vehículos nuevos o usados con registro ante la Secretaría de Economía;
+III. Comerciantes en el ramo de vehículos: A las personas físicas, morales y unidades económicas cuya actividad sea la importación y venta de vehículos nuevos o usados con registro ante la Secretaría de Economía;
 
-Carrocería básica: Al conjunto de piezas metálicas o de plástico que configuran externamente a un vehículo y de la que derivan los diversos modelos;
+IV. Carrocería básica: Al conjunto de piezas metálicas o de plástico que configuran externamente a un vehículo y de la que derivan los diversos modelos;
 
-Línea:
+V. Línea:
 
-Automóviles con motor de gasolina o gas hasta de 4 cilindros;
+a) Automóviles con motor de gasolina o gas hasta de 4 cilindros;
 
-Automóviles con motor de gasolina o gas de 6 u 8 cilindros;
+b) Automóviles con motor de gasolina o gas de 6 u 8 cilindros;
 
-Automóviles con motor diesel;
+c) Automóviles con motor diesel;
 
 (F. DE E., P.O. 22 DE DICIEMBRE DE 2012)
 
-Camiones con motor de gasolina, gas o diesel;
+d) Camiones con motor de gasolina, gas o diesel;
 
-Tractores no agrícolas tipo quinta rueda;
+e) Tractores no agrícolas tipo quinta rueda;
 
-Autobuses integrales, y
+f) Autobuses integrales, y
 
-Automóviles eléctricos.
+g) Automóviles eléctricos.
 
-Marca: A las denominaciones y distintivos que los fabricantes de automóviles y camiones dan a sus vehículos para diferenciarlos de los demás;
+VI. Marca: A las denominaciones y distintivos que los fabricantes de automóviles y camiones dan a sus vehículos para diferenciarlos de los demás;
 
-Modelo: A todas aquellas versiones de la carrocería básica con dos, tres, cuatro o cinco puertas que se deriven de una misma línea;
+VII. Modelo: A todas aquellas versiones de la carrocería básica con dos, tres, cuatro o cinco puertas que se deriven de una misma línea;
 
-Registro: A la incorporación de los datos de un Vehículo en el Registro Estatal de
+VIII. Registro: A la incorporación de los datos de un Vehículo en el Registro Estatal de
 
 Contribuyentes;
 
-Servicio privado: A los vehículos destinados al servicio particular de las personas;
+IX. Servicio privado: A los vehículos destinados al servicio particular de las personas;
 
-Servicio público: A los vehículos destinados a operar mediante cobro de tarifas autorizadas en cualquiera de sus modalidades con sujeción a concesiones o permisos otorgadas por autoridades federales y locales;
+X. Servicio público: A los vehículos destinados a operar mediante cobro de tarifas autorizadas en cualquiera de sus modalidades con sujeción a concesiones o permisos otorgadas por autoridades federales y locales;
 
-Valor total del vehículo: Al precio de enajenación del fabricante, ensamblador, distribuidor autorizado, importador, empresas comerciales con registro ante la Secretaría de Economía como empresa para importar autos usados o comerciantes en el ramo de vehículos, según sea el caso, al consumidor, incluyendo el equipo que provenga de fábrica o el que el enajenante le adicione a solicitud del consumidor, incluyendo las contribuciones que se deban pagar con motivo de la importación, a excepción del Impuesto al Valor Agregado.
+XI. Valor total del vehículo: Al precio de enajenación del fabricante, ensamblador, distribuidor autorizado, importador, empresas comerciales con registro ante la Secretaría de Economía como empresa para importar autos usados o comerciantes en el ramo de vehículos, según sea el caso, al consumidor, incluyendo el equipo que provenga de fábrica o el que el enajenante le adicione a solicitud del consumidor, incluyendo las contribuciones que se deban pagar con motivo de la importación, a excepción del Impuesto al Valor Agregado.
 
 En el valor total del vehículo a que hace referencia el párrafo anterior, no se incluirán los intereses derivados de créditos otorgados para la adquisición del mismo;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
 
-Vehículos: A los autos, camionetas, minibuses, microbuses, camiones, autobuses integrales, omnibuses, así como, tractores no agrícolas tipo quinta rueda, motocicletas, motocarros, embarcaciones, veleros, esquís acuáticos motorizados, acuáticas, tablas de oleaje con motor, aeronaves hélice, turbohélice, reacción y helicópteros;
+XII. Vehículos: A los autos, camionetas, minibuses, microbuses, camiones, autobuses integrales, omnibuses, así como, tractores no agrícolas tipo quinta rueda, motocicletas, motocarros, embarcaciones, veleros, esquís acuáticos motorizados, acuáticas, tablas de oleaje con motor, aeronaves hélice, turbohélice, reacción y helicópteros;
 
-Vehículo nuevo:
+XIII. Vehículo nuevo:
 
 (F. DE E., P.O. 22 DE DICIEMBRE DE 2012)
 
-El que se enajena por primera vez al consumidor por el fabricante, ensamblador, distribuidor o comerciante en el ramo de vehículos, y
+a) El que se enajena por primera vez al consumidor por el fabricante, ensamblador, distribuidor o comerciante en el ramo de vehículos, y
 
-El importado definitivamente al país que corresponda al año modelo en que se efectúa la importación o a un año posterior y que dicha información corresponda al número de identificación vehicular;
+b) El importado definitivamente al país que corresponda al año modelo en que se efectúa la importación o a un año posterior y que dicha información corresponda al número de identificación vehicular;
 
-Versión: A cada una de las distintas presentaciones comerciales que tiene un modelo.
+XIV. Versión: A cada una de las distintas presentaciones comerciales que tiene un modelo.
 
 *ADICIONADO, P.O. 29 DE DICIEMBRE DEL 2018*
 
@@ -659,15 +659,15 @@ Es objeto de este impuesto los Vehículos motorizados con la capacidad de auto m
 
 Son sujetos de este impuesto los propietarios y/o tenedores de Vehículos cuando:
 
-El domicilio del propietario y/o tenedor se encuentre dentro de la circunscripción territorial del Estado, y
+I. El domicilio del propietario y/o tenedor se encuentre dentro de la circunscripción territorial del Estado, y
 
-Se solicite el Registro del Vehículo.
+II. Se solicite el Registro del Vehículo.
 
 ###### Artículo 37.
 
 Tratándose de Vehículos nuevos se sujetarán a lo siguiente:
 
-Vehículos nuevos o importados, el impuesto deberá calcularse y enterarse en el momento en el cual se solicite el registro.
+I. Vehículos nuevos o importados, el impuesto deberá calcularse y enterarse en el momento en el cual se solicite el registro.
 
 Los importadores ocasionales efectuarán el pago del impuesto en el momento en que soliciten el Registro.
 
@@ -703,7 +703,7 @@ Noviembre 0.17
 
 Diciembre 0.08
 
-Vehículos nuevos destinados al transporte hasta de quince pasajeros, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo la siguiente tarifa:
+II. Vehículos nuevos destinados al transporte hasta de quince pasajeros, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo la siguiente tarifa:
 
 Límite Límite Cuota fija Tasa para
 
@@ -721,9 +721,9 @@ Inferior superior (Pesos) aplicarse
 
 1,911,245.79 En adelante 182,221.98 19.1
 
-Automóviles nuevos destinados al transporte de carga y de más de quince pasajeros, el impuesto será la cantidad que resulte de aplicar el 0.50 por ciento al valor total;
+III. Automóviles nuevos destinados al transporte de carga y de más de quince pasajeros, el impuesto será la cantidad que resulte de aplicar el 0.50 por ciento al valor total;
 
-Aeronaves nuevas, el impuesto será la cantidad que resulte de multiplicar el peso máximo, incluyendo la carga de la aeronave expresado en toneladas, por las cantidades que al efecto se consignan:
+IV. Aeronaves nuevas, el impuesto será la cantidad que resulte de multiplicar el peso máximo, incluyendo la carga de la aeronave expresado en toneladas, por las cantidades que al efecto se consignan:
 
 Aeronaves nuevas: Cantidad
 
@@ -731,9 +731,9 @@ Aeronaves de pistón, turbohélice y helicópteros: 10,033.55
 
 Aeronaves de reacción 10,807.37
 
-Embarcaciones, veleros, esquís acuáticos motorizados, motocicletas acuáticas y tablas de oleaje con motor nuevo, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo de que se trate el 1.5 por ciento;
+V. Embarcaciones, veleros, esquís acuáticos motorizados, motocicletas acuáticas y tablas de oleaje con motor nuevo, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo de que se trate el 1.5 por ciento;
 
-El impuesto para motocicletas nuevas se calculará aplicando al valor total de la misma tarifa donde se ubique el valor de la misma:
+VI. El impuesto para motocicletas nuevas se calculará aplicando al valor total de la misma tarifa donde se ubique el valor de la misma:
 
 Límite Límite Cuota fija Tasa para
 
@@ -749,7 +749,7 @@ Inferior superior aplicarse sobre el excedente del límite inferior %
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2015*
 
-Vehículos nuevos que se destinen al servicio público de transporte de pasaje y/o carga que cuenten con concesión vigente del servicio público, el impuesto será la cantidad que resulte de aplicar el 0.25 por ciento al valor total del vehículo.
+VII. Vehículos nuevos que se destinen al servicio público de transporte de pasaje y/o carga que cuenten con concesión vigente del servicio público, el impuesto será la cantidad que resulte de aplicar el 0.25 por ciento al valor total del vehículo.
 
 ###### Artículo 38.
 
@@ -759,9 +759,9 @@ Las autoridades competentes, para expedir los certificados de aeronavegabilidad 
 
 Los Vehículos de hasta nueve años modelo anterior se sujetarán a lo siguiente:
 
-Automóviles de fabricación nacional o importados, excepto los destinados al transporte de hasta quince pasajeros:
+I. Automóviles de fabricación nacional o importados, excepto los destinados al transporte de hasta quince pasajeros:
 
-El impuesto será el que resulte de multiplicar el valor total del Vehículo por el factor que corresponda conforme a los años de antigüedad, de acuerdo con la siguiente tabla:
+a) El impuesto será el que resulte de multiplicar el valor total del Vehículo por el factor que corresponda conforme a los años de antigüedad, de acuerdo con la siguiente tabla:
 
 Años de antigüedad Factor de depreciación
 
@@ -783,17 +783,17 @@ Años de antigüedad Factor de depreciación
 
 9 0.500
 
-El resultado obtenido, se actualizará de conformidad con lo previsto en el Código, y
+b) El resultado obtenido, se actualizará de conformidad con lo previsto en el Código, y
 
-La cantidad actualizada se multiplicará por el 0.50 por ciento.
+c) La cantidad actualizada se multiplicará por el 0.50 por ciento.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 27 DE DICIEMBRE DE 2014*
 
-Vehículos que se destinen al servicio público, el impuesto se calculará, conforme el procedimiento siguiente:
+II. Vehículos que se destinen al servicio público, el impuesto se calculará, conforme el procedimiento siguiente:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2013*
 
-El valor total del Automóvil se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la siguiente tabla:
+a) El valor total del Automóvil se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la siguiente tabla:
 
 Años de antigüedad Factor de depreciación
 
@@ -817,19 +817,19 @@ Años de antigüedad Factor de depreciación
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2013*
 
-La cantidad obtenida se actualizará atendiendo lo dispuesto en el Código; y
+b) La cantidad obtenida se actualizará atendiendo lo dispuesto en el Código; y
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2013*
 
-El resultado obtenido se multiplicará por la tasa del 0.25 por ciento.
+c) El resultado obtenido se multiplicará por la tasa del 0.25 por ciento.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2013*
 
 Para los efectos de este artículo, los años de antigüedad se calcularán con base en el número de años transcurridos a partir del año modelo al que corresponda el Vehículo;
 
-Tratándose de Automóviles de fabricación nacional o importada, de hasta nueve años modelo anterior destinados al transporte de hasta quince pasajeros, el impuesto será el que resulte de aplicar el procedimiento siguiente:
+III. Tratándose de Automóviles de fabricación nacional o importada, de hasta nueve años modelo anterior destinados al transporte de hasta quince pasajeros, el impuesto será el que resulte de aplicar el procedimiento siguiente:
 
-El valor total del Automóvil se multiplicará por el factor de depreciación, de acuerdo al año modelo del Vehículo, de conformidad con la siguiente tabla:
+a) El valor total del Automóvil se multiplicará por el factor de depreciación, de acuerdo al año modelo del Vehículo, de conformidad con la siguiente tabla:
 
 Años de antigüedad Factor de depreciación
 
@@ -851,9 +851,9 @@ Años de antigüedad Factor de depreciación
 
 9 0.075
 
-El resultado obtenido, se actualizará de conformidad con lo previsto en el Código, y
+b) El resultado obtenido, se actualizará de conformidad con lo previsto en el Código, y
 
-Al resultado se le aplicará la tarifa que corresponda de la tabla siguiente:
+c) Al resultado se le aplicará la tarifa que corresponda de la tabla siguiente:
 
 Límite Límite Cuota fija Tasa para
 
@@ -875,9 +875,9 @@ Inferior superior (Pesos) aplicar se (sic)
 
 Para efectos de la depreciación y actualización a que se refiere este artículo, los años de antigüedad se calcularán con base en el número de años transcurridos a partir del año modelo al que corresponda el vehículo;
 
-Tratándose de motocicletas de fabricación nacional o importada, de hasta nueve años modelo anterior, el impuesto será el que resulte de aplicar el procedimiento siguiente:
+IV. Tratándose de motocicletas de fabricación nacional o importada, de hasta nueve años modelo anterior, el impuesto será el que resulte de aplicar el procedimiento siguiente:
 
-El valor total de la motocicleta se multiplicará por el factor de depreciación, de acuerdo al año modelo, de conformidad con la siguiente tabla:
+a) El valor total de la motocicleta se multiplicará por el factor de depreciación, de acuerdo al año modelo, de conformidad con la siguiente tabla:
 
 Años de antigüedad Factor de depreciación
 
@@ -899,7 +899,7 @@ Años de antigüedad Factor de depreciación
 
 9 0.1
 
-El resultado obtenido se le aplicará la tarifa contenida en la siguiente tabla:
+b) El resultado obtenido se le aplicará la tarifa contenida en la siguiente tabla:
 
 Límite Límite Cuota fija Tasa para
 
@@ -917,9 +917,9 @@ Inferior superior aplicarse sobre el excedente del límite inferior
 
 Para efectos de la depreciación a que se refiere esta fracción, los años de antigüedad se calcularán con base en el número de años transcurridos a partir del año modelo al que corresponda la motocicleta;
 
-Tratándose de embarcaciones, veleros, esquís acuáticos motorizados, motocicletas acuáticas y tablas de oleaje con motor, usados, el impuesto será el que resulte de aplicar el procedimiento siguiente:
+V. Tratándose de embarcaciones, veleros, esquís acuáticos motorizados, motocicletas acuáticas y tablas de oleaje con motor, usados, el impuesto será el que resulte de aplicar el procedimiento siguiente:
 
-El valor total del vehículo de que se trate se multiplicará por el factor de depreciación de acuerdo al año modelo, de conformidad con la siguiente tabla:
+a) El valor total del vehículo de que se trate se multiplicará por el factor de depreciación de acuerdo al año modelo, de conformidad con la siguiente tabla:
 
 Años de antigüedad Factor de depreciación
 
@@ -941,15 +941,15 @@ Años de antigüedad Factor de depreciación
 
 9 0.4500
 
-El resultado obtenido se actualizará de conformidad con lo previsto en el Código, y
+b) El resultado obtenido se actualizará de conformidad con lo previsto en el Código, y
 
-A la cantidad que resulte se le aplicará la tasa del 1.5. por ciento.
+c) A la cantidad que resulte se le aplicará la tasa del 1.5. por ciento.
 
 Para los efectos de la depreciación y actualización a que se refiere esta fracción, los años de antigüedad se calcularán con base en el número de años transcurridos a partir del año modelo al que corresponda el vehículo;
 
-Aeronaves tipo: hélice, turbohélice; reacción, pistón, y helicópteros, hasta nueve años modelo anterior al ejercicio fiscal en curso, el impuesto será el que resulte de aplicar el siguiente procedimiento:
+VI. Aeronaves tipo: hélice, turbohélice; reacción, pistón, y helicópteros, hasta nueve años modelo anterior al ejercicio fiscal en curso, el impuesto será el que resulte de aplicar el siguiente procedimiento:
 
-La cantidad que resulte de multiplicar el peso máximo, incluyendo la carga de la aeronave expresado en toneladas, por las cantidades que al efecto se consignan:
+a) La cantidad que resulte de multiplicar el peso máximo, incluyendo la carga de la aeronave expresado en toneladas, por las cantidades que al efecto se consignan:
 
 Aeronaves: Cantidad
 
@@ -957,7 +957,7 @@ Aeronaves de pistón, turbohélice y helicópteros: 10,033.55
 
 Aeronaves de reacción 10,807.37
 
-El resultado obtenido se multiplicará por el factor que corresponda a los años de antigüedad de la Aeronave, aplicando la siguiente tabla:
+b) El resultado obtenido se multiplicará por el factor que corresponda a los años de antigüedad de la Aeronave, aplicando la siguiente tabla:
 
 Años de antigüedad Factor de depreciación
 
@@ -987,7 +987,7 @@ Los Vehículos de diez o más años modelo anterior, se sujetaran a lo siguiente
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
 
-Automóviles destinados al transporte de hasta quince pasajeros o carga, el impuesto se determinará atendiendo al cilindraje del motor, conforme a lo siguiente:
+I. Automóviles destinados al transporte de hasta quince pasajeros o carga, el impuesto se determinará atendiendo al cilindraje del motor, conforme a lo siguiente:
 
 *REFORMADA SU DENOMINACIÓN, P.O. 31 DE DICIEMBRE DE 2016*
 
@@ -1003,7 +1003,7 @@ Cilindraje mínimo Número de Unidad de Medida y Actualización
 
 Más de 8 3.50
 
-Automóviles destinados al transporte demás (sic) de quince pasajeros o carga, el impuesto a pagar se determinará atendiendo lo siguiente:
+II. Automóviles destinados al transporte demás (sic) de quince pasajeros o carga, el impuesto a pagar se determinará atendiendo lo siguiente:
 
 *REFORMADA SU DENOMINACIÓN, P.O. 31 DE DICIEMBRE DE 2016*
 
@@ -1013,7 +1013,7 @@ Camionetas tipo pick up, omnibus, autobus, minibús, microbús, camiones y tract
 
 Otros: 6.00
 
-Embarcaciones, veleros, esquís acuáticos motorizados, motocicleta acuática y tablas de oleaje con motor, el impuesto será el que resulte de aplicar la siguiente tarifa:
+III. Embarcaciones, veleros, esquís acuáticos motorizados, motocicleta acuática y tablas de oleaje con motor, el impuesto será el que resulte de aplicar la siguiente tarifa:
 
 *REFORMADA SU DENOMINACIÓN, P.O. 31 DE DICIEMBRE DE 2016*
 
@@ -1029,7 +1029,7 @@ Motocicleta acuática: 4.00
 
 Tabla de oleaje con motor: 2.00
 
-Aeronaves tipo: hélice, turbohélice, reacción, pistón y helicópteros, cuyo modelo tenga de diez o más años de antigüedad al ejercicio fiscal en curso, pagarán aplicando la tarifa que a continuación se señala:
+IV. Aeronaves tipo: hélice, turbohélice, reacción, pistón y helicópteros, cuyo modelo tenga de diez o más años de antigüedad al ejercicio fiscal en curso, pagarán aplicando la tarifa que a continuación se señala:
 
 *REFORMADA SU DENOMINACIÓN, P.O. 31 DE DICIEMBRE DE 2016*
 
@@ -1067,17 +1067,17 @@ La Secretaría emitirá mediante reglas de carácter general los requisitos y tr
 
 Son responsables solidarios del pago de este impuesto:
 
-Quienes por cualquier título adquieran la propiedad, tenencia o uso del vehículo, por el adeudo del impuesto previsto en este Capítulo, que en su caso existiera;
+I. Quienes por cualquier título adquieran la propiedad, tenencia o uso del vehículo, por el adeudo del impuesto previsto en este Capítulo, que en su caso existiera;
 
-Quienes reciban vehículos en consignación o comisión, para su enajenación, por el adeudo del impuesto previsto en este Capítulo, que en su caso existiera, y
+II. Quienes reciban vehículos en consignación o comisión, para su enajenación, por el adeudo del impuesto previsto en este Capítulo, que en su caso existiera, y
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DEL 2018*
 
-Los servidores públicos que autoricen el registro de Vehículos, sin haberse cerciorado de la existencia de adeudos por este impuesto a favor de la Hacienda Pública del Estado de Oaxaca, y
+III. Los servidores públicos que autoricen el registro de Vehículos, sin haberse cerciorado de la existencia de adeudos por este impuesto a favor de la Hacienda Pública del Estado de Oaxaca, y
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2015*
 
-Quienes por cualquier título enajenen o transfieran la propiedad, tenencia o uso del Vehículo, sin haber presentado el aviso y baja correspondiente, por los adeudos del impuesto que en su caso se generen posteriores a dicha enajenación.
+IV. Quienes por cualquier título enajenen o transfieran la propiedad, tenencia o uso del Vehículo, sin haber presentado el aviso y baja correspondiente, por los adeudos del impuesto que en su caso se generen posteriores a dicha enajenación.
 
 ###### Artículo 45.
 
@@ -1085,25 +1085,25 @@ Quienes por cualquier título enajenen o transfieran la propiedad, tenencia o us
 
 No son objeto de este impuesto, los siguientes vehículos:
 
-Los eléctricos utilizados para el transporte público de personas;
+I. Los eléctricos utilizados para el transporte público de personas;
 
-Los importados temporalmente, en los términos de la legislación aduanera;
+II. Los importados temporalmente, en los términos de la legislación aduanera;
 
-Los automóviles al servicio de misiones Diplomáticas y Consulares de carrera extranjeras y de sus agentes diplomáticos y consulares de carrera, excluyendo a los cónsules generales honorarios, cónsules y vicecónsules honorarios, siempre que sea exclusivamente para uso oficial y exista reciprocidad;
+III. Los automóviles al servicio de misiones Diplomáticas y Consulares de carrera extranjeras y de sus agentes diplomáticos y consulares de carrera, excluyendo a los cónsules generales honorarios, cónsules y vicecónsules honorarios, siempre que sea exclusivamente para uso oficial y exista reciprocidad;
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 27 DE DICIEMBRE DE 2014*
 
-Los que tengan para su venta los fabricantes, las plantas ensambladoras o sus distribuidores.
+IV. Los que tengan para su venta los fabricantes, las plantas ensambladoras o sus distribuidores.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2014*
 
 Quedan comprendidos dentro del supuesto de esta fracción, los vehículos destinados a demostración y que correspondan al año modelo o año modelo posterior al del otorgamiento de la placa de demostración. Los tenedores de los vehículos deberán comprobar ante la Secretaria que estos se encuentran comprendidos en tal supuesto, debiendo para tal efecto solicitar su registro y expedición de placa de circulación que así los identifique;
 
-Las embarcaciones dedicadas al transporte mercante o a la pesca comercial;
+V. Las embarcaciones dedicadas al transporte mercante o a la pesca comercial;
 
-Las aeronaves monomotoras de una plaza, fabricadas o adaptadas para fumigar, rociar o esparcir líquidos o sólidos, con tolva de carga, y
+VI. Las aeronaves monomotoras de una plaza, fabricadas o adaptadas para fumigar, rociar o esparcir líquidos o sólidos, con tolva de carga, y
 
-Las aeronaves con capacidad de más de 20 pasajeros, destinadas al aerotransporte al público en general.
+VII. Las aeronaves con capacidad de más de 20 pasajeros, destinadas al aerotransporte al público en general.
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DEL 2018*
 
@@ -1159,11 +1159,11 @@ Este impuesto se pagará dentro de los primeros 30 días hábiles siguientes a a
 
 Son responsables solidarios del pago de este impuesto:
 
-Los enajenantes, cuando no se dé el aviso oportunamente, resulten falsos los datos proporcionados en el aviso o no se localice al comprador del vehículo, y
+I. Los enajenantes, cuando no se dé el aviso oportunamente, resulten falsos los datos proporcionados en el aviso o no se localice al comprador del vehículo, y
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DEL 2018*
 
-Los servidores públicos que autoricen cualquier trámite relacionado con vehículos de motor gravados con este impuesto, sin haberse cerciorado de su pago, base del impuesto o no considere una fecha de compraventa para su cobro.
+II. Los servidores públicos que autoricen cualquier trámite relacionado con vehículos de motor gravados con este impuesto, sin haberse cerciorado de su pago, base del impuesto o no considere una fecha de compraventa para su cobro.
 
 #### Capítulo SÉPTIMO · SOBRE LA PRESTACIÓN DE SERVICIOS DE HOSPEDAJE
 
@@ -1173,9 +1173,9 @@ Los servidores públicos que autoricen cualquier trámite relacionado con vehíc
 
 Es objeto de este impuesto, los servicios de hospedaje que se presten en:
 
-Hoteles, moteles, albergues, posadas, hosterías, mesones, casas de huéspedes, cabañas, bungalows, áreas de pernoctación destinadas a albergues móviles, tales como campamentos o paraderos de casas rodantes, y otros establecimientos que presten servicios de esta naturaleza, incluyendo los prestados bajo la modalidad de tiempo compartido; y
+I. Hoteles, moteles, albergues, posadas, hosterías, mesones, casas de huéspedes, cabañas, bungalows, áreas de pernoctación destinadas a albergues móviles, tales como campamentos o paraderos de casas rodantes, y otros establecimientos que presten servicios de esta naturaleza, incluyendo los prestados bajo la modalidad de tiempo compartido; y
 
-Departamentos y casas utilizadas total o parcialmente para dicho fin.
+II. Departamentos y casas utilizadas total o parcialmente para dicho fin.
 
 También se considerará objeto de este impuesto, el importe determinado por las autoridades fiscales inclusive de manera presuntiva, en los casos en que proceda conforme a las disposiciones fiscales aplicables.
 
@@ -1221,15 +1221,15 @@ Se entenderá por traslado del impuesto, el cobro o cargo que el contribuyente d
 
 Los sujetos obligados al pago de este impuesto tendrán las obligaciones siguientes:
 
-Enterar una cantidad equivalente a la que debieron cobrar en los términos de este capítulo, aun cuando no hubieren efectuado el cobro correspondiente o no hayan recibido el pago de las contraprestaciones relativas al servicio prestado;
+I. Enterar una cantidad equivalente a la que debieron cobrar en los términos de este capítulo, aun cuando no hubieren efectuado el cobro correspondiente o no hayan recibido el pago de las contraprestaciones relativas al servicio prestado;
 
-El pago de este impuesto se efectuará mediante declaración bimestral definitiva que deberá ser presentada en los primeros 17 días de los meses de marzo, mayo, julio, septiembre, noviembre, y enero del año siguiente;
+II. El pago de este impuesto se efectuará mediante declaración bimestral definitiva que deberá ser presentada en los primeros 17 días de los meses de marzo, mayo, julio, septiembre, noviembre, y enero del año siguiente;
 
-Presentar declaración anual informativa del ejercicio dentro de los tres meses siguientes al cierre del mismo, cuando hayan obtenido ingresos anuales superiores a \$100,000.00;
+III. Presentar declaración anual informativa del ejercicio dentro de los tres meses siguientes al cierre del mismo, cuando hayan obtenido ingresos anuales superiores a \$100,000.00;
 
-Llevar la contabilidad de conformidad con el Código, y
+IV. Llevar la contabilidad de conformidad con el Código, y
 
-Realizar su inscripción al Registro Estatal de Contribuyentes. Los intermediarios, promotores o facilitadores, deberán inscribirse con ese carácter.
+V. Realizar su inscripción al Registro Estatal de Contribuyentes. Los intermediarios, promotores o facilitadores, deberán inscribirse con ese carácter.
 
 Tratándose de contribuyentes con establecimientos en diversos lugares del territorio del Estado, deberán presentar una sola declaración en la Secretaría o en las oficinas autorizadas que correspondan, o bien, a través de la página de internet de la Secretaría, acumulando en la misma el valor total de las operaciones realizadas en los diversos establecimientos y el total del impuesto retenido.
 
@@ -1255,13 +1255,13 @@ Para efectos de este Capítulo, se entenderá como venta final la que se efectú
 
 Asimismo, para efectos de la determinación del impuesto por parte de la autoridad fiscal, se entenderá por:
 
-Distribuidor: A la persona física, moral o unidad económica dedicada a la distribución de bebidas alcohólicas;
+I. Distribuidor: A la persona física, moral o unidad económica dedicada a la distribución de bebidas alcohólicas;
 
-Envasador: A la persona física, moral o unidad económica que preste el servicio únicamente de introducir o colocar la bebida alcohólica en los recipientes que la habrán de contener, quien debe cumplir las autorizaciones y disposiciones normativas que le sean aplicables;
+II. Envasador: A la persona física, moral o unidad económica que preste el servicio únicamente de introducir o colocar la bebida alcohólica en los recipientes que la habrán de contener, quien debe cumplir las autorizaciones y disposiciones normativas que le sean aplicables;
 
-Importador: A la persona física, moral o unidad económica que introduce al país mercancías extranjeras; y,
+III. Importador: A la persona física, moral o unidad económica que introduce al país mercancías extranjeras; y,
 
-Productor: A la persona física, moral o unidad económica que cuenta con las instalaciones para la elaboración, y en su caso envasado, de bebidas alcohólicas.
+IV. Productor: A la persona física, moral o unidad económica que cuenta con las instalaciones para la elaboración, y en su caso envasado, de bebidas alcohólicas.
 
 *ADICIONADO, P.O. 16 DE DICIEMBRE DE 2023*
 
@@ -1323,15 +1323,15 @@ Los contribuyentes del Impuesto a la Venta Final de Bebidas con contenido Alcoh�
 
 Los sujetos obligados de este impuesto, además de las obligaciones establecidas en la Ley, tendrán las siguientes:
 
-Registrarse para los efectos de este impuesto, ante la Secretaría, mediante aviso que será presentado en las formas o medios electrónicos, que para tal efecto se autorice por la misma.
+I. Registrarse para los efectos de este impuesto, ante la Secretaría, mediante aviso que será presentado en las formas o medios electrónicos, que para tal efecto se autorice por la misma.
 
-Llevar un registro pormenorizado de las ventas, por cada establecimiento, local, agencia o sucursal en que se efectúen, identificando los montos de cada una de dichas operaciones y las cantidades que integran la base del impuesto.
+II. Llevar un registro pormenorizado de las ventas, por cada establecimiento, local, agencia o sucursal en que se efectúen, identificando los montos de cada una de dichas operaciones y las cantidades que integran la base del impuesto.
 
-Expedir comprobantes por cada una de las operaciones, sin que el impuesto establecido en este Capítulo se traslade en forma expresa y por separado.
+III. Expedir comprobantes por cada una de las operaciones, sin que el impuesto establecido en este Capítulo se traslade en forma expresa y por separado.
 
-Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, documentos, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto, así como del resto de las obligaciones a su cargo en términos del Código, y
+IV. Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, documentos, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto, así como del resto de las obligaciones a su cargo en términos del Código, y
 
-Las demás que se establezcan en esta Ley y los demás ordenamientos fiscales.
+V. Las demás que se establezcan en esta Ley y los demás ordenamientos fiscales.
 
 ###### Artículo 57 H.
 
@@ -1371,41 +1371,41 @@ No causarán este impuesto los derechos por la prestación de servicios público
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2023*
 
-Atención en Salud;
+I. Atención en Salud;
 
-Supervisión de obra pública;
-
-*REFORMADA, P.O. 16 DE DICIEMBRE DE 2023*
-
-Suministro de agua potable, alcantarillado y drenaje;
+II. Supervisión de obra pública;
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2023*
 
-Talleres o cursos impartidos por las instituciones siguientes: Taller de Artes Plásticas "Rufino Tamayo", Centro de Iniciación Musical de Oaxaca, Casa de la Cultura Oaxaqueña, Instituto de Capacitación y Productividad para el Trabajo del Estado de Oaxaca, y Centro de Atención y Desarrollo Infantil;
+III. Suministro de agua potable, alcantarillado y drenaje;
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2023*
 
-Servicio de guía;
+IV. Talleres o cursos impartidos por las instituciones siguientes: Taller de Artes Plásticas "Rufino Tamayo", Centro de Iniciación Musical de Oaxaca, Casa de la Cultura Oaxaqueña, Instituto de Capacitación y Productividad para el Trabajo del Estado de Oaxaca, y Centro de Atención y Desarrollo Infantil;
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2023*
 
-Atención Social;
+V. Servicio de guía;
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2023*
 
-Servicio de vigilancia, inspección y control de obra pública;
+VI. Atención Social;
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2023*
 
-Acceso por persona a museos, teatros, exposiciones y eventos de promoción comercial;
+VII. Servicio de vigilancia, inspección y control de obra pública;
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2023*
 
-En materia de publicaciones, y
+VIII. Acceso por persona a museos, teatros, exposiciones y eventos de promoción comercial;
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2023*
 
-Adquisición de boletos de "Lunes del Cerro".
+IX. En materia de publicaciones, y
+
+*REFORMADA, P.O. 16 DE DICIEMBRE DE 2023*
+
+X. Adquisición de boletos de "Lunes del Cerro".
 
 *DEROGADO SEGUNDO PÁRRAFO, P.O. 16 DE DICIEMBRE DE 2023*
 
@@ -1419,9 +1419,9 @@ Son objeto de este impuesto:
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2021*
 
-Las erogaciones en efectivo o en especie, por concepto de remuneraciones al trabajo personal, prestado dentro del territorio del Estado, bajo la dirección o dependencia de un patrón, o que se realicen mediante la subcontratación de la prestación de servicios especializados o la ejecución de obras especializadas, en términos de los artículos 12, 13, 14 y 15 de la Ley Federal del Trabajo, aun cuando cualesquiera de los sujetos mencionados en esta fracción, o todos ellos tengan su domicilio fiscal fuera del Estado, y
+I. Las erogaciones en efectivo o en especie, por concepto de remuneraciones al trabajo personal, prestado dentro del territorio del Estado, bajo la dirección o dependencia de un patrón, o que se realicen mediante la subcontratación de la prestación de servicios especializados o la ejecución de obras especializadas, en términos de los artículos 12, 13, 14 y 15 de la Ley Federal del Trabajo, aun cuando cualesquiera de los sujetos mencionados en esta fracción, o todos ellos tengan su domicilio fiscal fuera del Estado, y
 
-Las erogaciones en efectivo o en especie, por concepto de remuneraciones al trabajo personal, por los Servicios prestados dentro del territorio del estado, aún cuando los prestadores del servicio o los beneficiaros del mismo, o ambos, tengan su domicilio fiscal fuera de éste.
+II. Las erogaciones en efectivo o en especie, por concepto de remuneraciones al trabajo personal, por los Servicios prestados dentro del territorio del estado, aún cuando los prestadores del servicio o los beneficiaros del mismo, o ambos, tengan su domicilio fiscal fuera de éste.
 
 *REFORMADO, P.O. 20 DE DICIEMBRE DE 2017*
 
@@ -1489,57 +1489,57 @@ Se exceptúan para el cálculo del impuesto, las erogaciones que se efectúen po
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2017*
 
-Aportaciones del patrón al fondo de ahorro constituido a favor de sus trabajadores, cuando éste se encuentre registrado ante la Comisión Nacional del Sistema de Ahorro para el Retiro;
+I. Aportaciones del patrón al fondo de ahorro constituido a favor de sus trabajadores, cuando éste se encuentre registrado ante la Comisión Nacional del Sistema de Ahorro para el Retiro;
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2023*
 
-Depósitos a la cuenta individual del trabajador de ahorro para el retiro, hasta por el monto de las aportaciones que se hayan realizado de manera obligatoria conforme a la Ley de la materia, y las aportaciones voluntarias y complementarias, hasta por un monto equivalente a veinte veces el salario mínimo general diario vigente en la Ciudad de México elevado al año, tal como establece la Ley de los Sistemas de Ahorro para el Retiro;
+II. Depósitos a la cuenta individual del trabajador de ahorro para el retiro, hasta por el monto de las aportaciones que se hayan realizado de manera obligatoria conforme a la Ley de la materia, y las aportaciones voluntarias y complementarias, hasta por un monto equivalente a veinte veces el salario mínimo general diario vigente en la Ciudad de México elevado al año, tal como establece la Ley de los Sistemas de Ahorro para el Retiro;
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2023*
 
-Membrecías o mantenimiento de clubes sociales o deportivos, colegiaturas y becas para trabajadores o para hijos de éstos, seguro de vida, seguro de gastos médicos mayores, gastos y honorarios médicos, siempre y cuando éstos no excedan por cada trabajador de 1 Salario mínimo general, elevado al bimestre respectivo y se otorguen de manera general en términos de lo dispuesto por la Ley del Impuesto Sobre la Renta;
+III. Membrecías o mantenimiento de clubes sociales o deportivos, colegiaturas y becas para trabajadores o para hijos de éstos, seguro de vida, seguro de gastos médicos mayores, gastos y honorarios médicos, siempre y cuando éstos no excedan por cada trabajador de 1 Salario mínimo general, elevado al bimestre respectivo y se otorguen de manera general en términos de lo dispuesto por la Ley del Impuesto Sobre la Renta;
 
-Indemnizaciones por la rescisión o terminación de la relación laboral;
+IV. Indemnizaciones por la rescisión o terminación de la relación laboral;
 
-Indemnizaciones por riesgo de trabajo y enfermedades profesionales que se concedan de acuerdo a las leyes o contratos respectivos;
+V. Indemnizaciones por riesgo de trabajo y enfermedades profesionales que se concedan de acuerdo a las leyes o contratos respectivos;
 
-Pensiones y jubilaciones en los casos de invalidez, vejez, cesantía en edad avanzada y muerte;
+VI. Pensiones y jubilaciones en los casos de invalidez, vejez, cesantía en edad avanzada y muerte;
 
-Viáticos y gastos de representación efectivamente erogados por cuenta del patrón y que hayan sido debidamente comprobados en los mismos términos que, para su deducibilidad, requiere la Ley de Impuesto Sobre la Renta;
+VII. Viáticos y gastos de representación efectivamente erogados por cuenta del patrón y que hayan sido debidamente comprobados en los mismos términos que, para su deducibilidad, requiere la Ley de Impuesto Sobre la Renta;
 
-Los instrumentos de trabajo tales como herramientas, ropa y otros similares;
+VIII. Los instrumentos de trabajo tales como herramientas, ropa y otros similares;
 
-Participaciones de los trabajadores en las utilidades de las empresas;
+IX. Participaciones de los trabajadores en las utilidades de las empresas;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2024*
 
-Aportaciones al Instituto Mexicano del Seguro Social (IMSS), al Instituto del Fondo Nacional para la Vivienda de los Trabajadores (INFONAVIT), Fondo de la Vivienda del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado (FOVISSSTE), al Instituto de Seguridad y Servicios Sociales para los Trabajadores al Servicio del Estado (ISSSTE), a la Oficina de Pensiones del Estado y las del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas (ISSFAM), de las cuotas a cargo del patrón;
+X. Aportaciones al Instituto Mexicano del Seguro Social (IMSS), al Instituto del Fondo Nacional para la Vivienda de los Trabajadores (INFONAVIT), Fondo de la Vivienda del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado (FOVISSSTE), al Instituto de Seguridad y Servicios Sociales para los Trabajadores al Servicio del Estado (ISSSTE), a la Oficina de Pensiones del Estado y las del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas (ISSFAM), de las cuotas a cargo del patrón;
 
 *REFORMADA, P.O. 24 DE DICIEMBRE DE 2019*
 
-Los pagos por tiempo extraordinario cuando este no rebase tres horas diarias ni tres veces por semana de trabajo, en caso de existir excedentes por este concepto, estos formarán parte de la base del impuesto y deberán enterarse conforme al artículo 63 de esta ley.
+XI. Los pagos por tiempo extraordinario cuando este no rebase tres horas diarias ni tres veces por semana de trabajo, en caso de existir excedentes por este concepto, estos formarán parte de la base del impuesto y deberán enterarse conforme al artículo 63 de esta ley.
 
 *REFORMADA [N. DE E. CON SUS INCISOS], P.O. 21 DE DICIEMBRE DE 2024*
 
-Alimentación y habitación cuando reúnan los siguientes requisitos:
+XII. Alimentación y habitación cuando reúnan los siguientes requisitos:
 
-Se entreguen en forma onerosa a los trabajadores. Se entiende que son onerosas estas prestaciones cuando el trabajador pague por cada una de ellas, como mínimo, el 20 por ciento del salario mínimo general diario vigente en la Ciudad de México, y
+a) Se entreguen en forma onerosa a los trabajadores. Se entiende que son onerosas estas prestaciones cuando el trabajador pague por cada una de ellas, como mínimo, el 20 por ciento del salario mínimo general diario vigente en la Ciudad de México, y
 
-Estar amparadas con documentación que acredite que las cantidades entregadas por estos conceptos se destinaron para satisfacer dichas necesidades.
+b) Estar amparadas con documentación que acredite que las cantidades entregadas por estos conceptos se destinaron para satisfacer dichas necesidades.
 
 La excepción establecida se limitará al 10 por ciento del salario del trabajador, para cada uno de los conceptos aludidos en esta fracción.
 
 *ADICIONADA, P.O. 21 DE DICIEMBRE DE 2024*
 
-Vales de despensa, siempre y cuando su entrega se realice a través de los monederos electrónicos que autorice el Servicio de Administración Tributaria, y que su importe no rebase el 40 por ciento del salario mínimo general diario vigente en la Ciudad de México;
+XIII. Vales de despensa, siempre y cuando su entrega se realice a través de los monederos electrónicos que autorice el Servicio de Administración Tributaria, y que su importe no rebase el 40 por ciento del salario mínimo general diario vigente en la Ciudad de México;
 
-Gastos funerarios;
+XIV. Gastos funerarios;
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2023*
 
-El ahorro cuando se integra por una cantidad igual del trabajador y del patrón, la aportación del contribuyente no exceda del trece por ciento del salario del trabajador y sin que en ningún caso dicha aportación exceda del monto equivalente de 1.3 veces el salario mínimo general elevado al año, siempre y cuando no sea retirado por el trabajador más de una vez al año, y
+XV. El ahorro cuando se integra por una cantidad igual del trabajador y del patrón, la aportación del contribuyente no exceda del trece por ciento del salario del trabajador y sin que en ningún caso dicha aportación exceda del monto equivalente de 1.3 veces el salario mínimo general elevado al año, siempre y cuando no sea retirado por el trabajador más de una vez al año, y
 
-Pagos realizados a personas físicas, morales o unidades económicas, por la prestación de su trabajo personal independiente, por el cual se deba pagar y en su caso retener el Impuesto al Valor Agregado.
+XVI. Pagos realizados a personas físicas, morales o unidades económicas, por la prestación de su trabajo personal independiente, por el cual se deba pagar y en su caso retener el Impuesto al Valor Agregado.
 
 Para que los conceptos anteriormente señalados se exceptúen deberán estar debidamente registrados en la contabilidad, en términos de lo dispuesto por el Código.
 
@@ -1551,39 +1551,39 @@ Estarán exentos de este impuesto:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 24 DE DICIEMBRE DE 2019*
 
-Las instituciones de asistencia o de beneficencia autorizadas por las leyes de la materia, así como las sociedades o asociaciones civiles autorizadas sin fines de lucro para recibir donativos en los términos de la Ley del Impuesto Sobre la Renta que, sin designar individualmente a los beneficiarios, tengan las siguientes actividades:
+I. Las instituciones de asistencia o de beneficencia autorizadas por las leyes de la materia, así como las sociedades o asociaciones civiles autorizadas sin fines de lucro para recibir donativos en los términos de la Ley del Impuesto Sobre la Renta que, sin designar individualmente a los beneficiarios, tengan las siguientes actividades:
 
-Atención a personas que, por sus carencias socioeconómicas o por problemas de invalidez, se vean impedidas para satisfacer sus requerimientos básicos de subsistencia y desarrollo;
+a) Atención a personas que, por sus carencias socioeconómicas o por problemas de invalidez, se vean impedidas para satisfacer sus requerimientos básicos de subsistencia y desarrollo;
 
-Atención en establecimientos especializados a menores o ancianos en estado de abandono o desamparo y discapacitados de escasos recursos;
+b) Atención en establecimientos especializados a menores o ancianos en estado de abandono o desamparo y discapacitados de escasos recursos;
 
-La prestación de asistencia médica o jurídica, de orientación social, y de servicios funerarios a personas de escasos recursos, especialmente a menores, ancianos o discapacitados;
+c) La prestación de asistencia médica o jurídica, de orientación social, y de servicios funerarios a personas de escasos recursos, especialmente a menores, ancianos o discapacitados;
 
-La readaptación social de personas que han llevado acabo (sic) conductas ilícitas;
+d) La readaptación social de personas que han llevado acabo (sic) conductas ilícitas;
 
-La rehabilitación de farmacodependientes o dependientes de escasos recursos;
+e) La rehabilitación de farmacodependientes o dependientes de escasos recursos;
 
-Las empresas socialmente constituidas por avecindados, ejidatarios o hijos de éstos;
+II. Las empresas socialmente constituidas por avecindados, ejidatarios o hijos de éstos;
 
-Asociaciones rurales de interés colectivo;
+III. Asociaciones rurales de interés colectivo;
 
-Colonias agrícolas y ganaderas;
+IV. Colonias agrícolas y ganaderas;
 
-Los ejidos y comunidades;
-
-*REFORMADA, P.O. 7 DE OCTUBRE DE 2017*
-
-Las uniones de ejidos y comunidades;
+V. Los ejidos y comunidades;
 
 *REFORMADA, P.O. 7 DE OCTUBRE DE 2017*
 
-Las unidades agrícolas industriales de la mujer campesina, y;
+VI. Las uniones de ejidos y comunidades;
 
-(DEROGADA, P.O. 16 DE DICIEMBRE DE 2023)
+*REFORMADA, P.O. 7 DE OCTUBRE DE 2017*
+
+VII. Las unidades agrícolas industriales de la mujer campesina, y;
+
+VIII. (DEROGADA, P.O. 16 DE DICIEMBRE DE 2023)
 
 *ADICIONADA, P.O. 24 DE DICIEMBRE DE 2019*
 
-Los organismos públicos descentralizados del Estado cuando tengan por objeto la prestación de servicios de educación inicial básica incluyendo la indígena, especial, la normal y demás para la formación de maestros, así como la prestación de los servicios de salud a población abierta en el territorio del Estado.
+IX. Los organismos públicos descentralizados del Estado cuando tengan por objeto la prestación de servicios de educación inicial básica incluyendo la indígena, especial, la normal y demás para la formación de maestros, así como la prestación de los servicios de salud a población abierta en el territorio del Estado.
 
 *DEROGADO SEGUNDO PÁRRAFO, P.O. 16 DE DICIEMBRE DE 2023*
 
@@ -1599,23 +1599,23 @@ Los contribuyentes que se encuentran en este artículo deberán cumplir con las 
 
 Los sujetos obligados al pago de este impuesto tendrán a su cargo las obligaciones siguientes:
 
-Cuando el domicilio fiscal de las personas físicas, morales o unidades económicas, se encuentre ubicado fuera del territorio del, estado de Oaxaca, deberán señalar un domicilio dentro de éste para su registro;
+I. Cuando el domicilio fiscal de las personas físicas, morales o unidades económicas, se encuentre ubicado fuera del territorio del, estado de Oaxaca, deberán señalar un domicilio dentro de éste para su registro;
 
-Las personas físicas, morales o unidades económicas, cuyo domicilio fiscal y establecimientos se encuentren ubicados en el territorio del estado de Oaxaca, deberán presentar una sola declaración en los lugares de pago autorizados por la Secretaría correspondiente a su domicilio fiscal, acumulando los pagos por la prestación de un servicio personal subordinado que efectúen tanto en el domicilio fiscal como en sus establecimientos;
+II. Las personas físicas, morales o unidades económicas, cuyo domicilio fiscal y establecimientos se encuentren ubicados en el territorio del estado de Oaxaca, deberán presentar una sola declaración en los lugares de pago autorizados por la Secretaría correspondiente a su domicilio fiscal, acumulando los pagos por la prestación de un servicio personal subordinado que efectúen tanto en el domicilio fiscal como en sus establecimientos;
 
-Cuando el domicilio fiscal de las personas físicas, morales o unidades económicas, se encuentre ubicado fuera del territorio del estado de Oaxaca, y realicen erogaciones por remuneraciones al trabajo personal en establecimientos dentro de dicho territorio, deberán presentar una sola declaración en los lugares de pago autorizados por la Secretaría, en razón del domicilio fiscal que al efecto hayan manifestado ante la Secretaría, para realizar el pago respectivo, acumulando los pagos por la prestación de un servicio personal que realicen en cada uno de los establecimientos;
+III. Cuando el domicilio fiscal de las personas físicas, morales o unidades económicas, se encuentre ubicado fuera del territorio del estado de Oaxaca, y realicen erogaciones por remuneraciones al trabajo personal en establecimientos dentro de dicho territorio, deberán presentar una sola declaración en los lugares de pago autorizados por la Secretaría, en razón del domicilio fiscal que al efecto hayan manifestado ante la Secretaría, para realizar el pago respectivo, acumulando los pagos por la prestación de un servicio personal que realicen en cada uno de los establecimientos;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 24 DE DICIEMBRE DE 2019*
 
-Presentar declaración anual informativa dentro de los tres primeros meses del año, cuando presten servicios mediante los cuales proporcionen trabajadores a terceros cuyo domicilio se encuentre dentro y fuera del territorio del estado.
+IV. Presentar declaración anual informativa dentro de los tres primeros meses del año, cuando presten servicios mediante los cuales proporcionen trabajadores a terceros cuyo domicilio se encuentre dentro y fuera del territorio del estado.
 
-(DEROGADO, P.O. 24 DE DICIEMBRE DE 2019)
+a) (DEROGADO, P.O. 24 DE DICIEMBRE DE 2019)
 
-(DEROGADO, P.O. 24 DE DICIEMBRE DE 2019)
+b) (DEROGADO, P.O. 24 DE DICIEMBRE DE 2019)
 
 *ADICIONADA, P.O. 10 DE DICIEMBRE DE 2025*
 
-Llevar la contabilidad de conformidad con el Código.
+V. Llevar la contabilidad de conformidad con el Código.
 
 La presentación de declaraciones informativas a que refiere este artículo se realizará en los formatos y conforme a las reglas de carácter general que emita la Secretaría.
 
@@ -1635,9 +1635,9 @@ Para estos efectos, la extracción deberá realizarse por medio de trabajos a ci
 
 Para efectos del presente artículo se entenderá como:
 
-Agregados Pétreos: Los materiales granulares sólidos inertes que se emplean en los firmes de las carreteras con o sin adición de elementos activos y con granulometrías adecuadas; se utilizarán para la fabricación de productos artificiales resistentes, mediante su mezcla con materiales aglomerados de activación hidráulica (cementos, cales, entre otros) o con ligantes asfálticos, y
+I. Agregados Pétreos: Los materiales granulares sólidos inertes que se emplean en los firmes de las carreteras con o sin adición de elementos activos y con granulometrías adecuadas; se utilizarán para la fabricación de productos artificiales resistentes, mediante su mezcla con materiales aglomerados de activación hidráulica (cementos, cales, entre otros) o con ligantes asfálticos, y
 
-Rocas dimensionables: el granito, la cantera, el mármol, el ónix, roca travertino, rocas sedimentarias y demás rocas para la construcción.
+II. Rocas dimensionables: el granito, la cantera, el mármol, el ónix, roca travertino, rocas sedimentarias y demás rocas para la construcción.
 
 ###### Artículo 69 B.
 
@@ -1697,19 +1697,19 @@ El pago de este impuesto se efectuará mediante declaración bimestral definitiv
 
 Los sujetos obligados al pago de este impuesto tendrán a su cargo las obligaciones siguientes:
 
-Las personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades a que se refiere este Capítulo, deberán registrar como domicilio fiscal estatal, el lugar en donde se originen sus actos;
+I. Las personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades a que se refiere este Capítulo, deberán registrar como domicilio fiscal estatal, el lugar en donde se originen sus actos;
 
-Presentar las declaraciones del impuesto y enterar y pagar el impuesto correspondiente en la forma y los términos previstos en este Capítulo y en las Reglas;
+II. Presentar las declaraciones del impuesto y enterar y pagar el impuesto correspondiente en la forma y los términos previstos en este Capítulo y en las Reglas;
 
-Llevar la contabilidad de conformidad con el Código.
+III. Llevar la contabilidad de conformidad con el Código.
 
-Llevar un libro de registros de extracción en el que se hará constar diariamente la cantidad en metros cúbicos de material que se extraiga del suelo y subsuelo;
+IV. Llevar un libro de registros de extracción en el que se hará constar diariamente la cantidad en metros cúbicos de material que se extraiga del suelo y subsuelo;
 
-Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto;
+V. Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto;
 
-Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, los informes, documentos, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto, así como del resto de las obligaciones a su cargo en términos del Código; y
+VI. Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, los informes, documentos, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto, así como del resto de las obligaciones a su cargo en términos del Código; y
 
-Las demás que señale la ley y los ordenamientos fiscales aplicables.
+VII. Las demás que señale la ley y los ordenamientos fiscales aplicables.
 
 ### Título TERCERO · DE LAS CONTRIBUCIONES DE MEJORAS
 
@@ -1729,9 +1729,9 @@ Son contribuciones de mejoras las establecidas en Ley a cargo de las personas f�
 
 Son productos las contraprestaciones por los servicios que preste el Estado en sus funciones de derecho privado, así como por el uso, aprovechamiento o enajenación de bienes del dominio privado.
 
-(DEROGADA, P.O. 21 DE DICIEMBRE DE 2024)
+I. (DEROGADA, P.O. 21 DE DICIEMBRE DE 2024)
 
-(DEROGADA, P.O. 21 DE DICIEMBRE DE 2024)
+II. (DEROGADA, P.O. 21 DE DICIEMBRE DE 2024)
 
 ###### Artículo 72.
 
@@ -1747,11 +1747,11 @@ Los productos por conceptos diversos de los señalados, en el artículo que ante
 
 Se consideran aprovechamientos, los ingresos que percibe el Estado por funciones de derecho público, distintos de las contribuciones, de los ingresos derivados de financiamientos y de los que obtengan los organismos descentralizados y las empresas de participación estatal.
 
-(DEROGADA, P.O. 21 DE DICIEMBRE DE 2024)
+I. (DEROGADA, P.O. 21 DE DICIEMBRE DE 2024)
 
-(DEROGADA, P.O. 21 DE DICIEMBRE DE 2024)
+II. (DEROGADA, P.O. 21 DE DICIEMBRE DE 2024)
 
-(DEROGADA, P.O. 21 DE DICIEMBRE DE 2024)
+III. (DEROGADA, P.O. 21 DE DICIEMBRE DE 2024)
 
 *ADICIONADO, P.O. 10 DE DICIEMBRE DE 2025*
 
@@ -1771,11 +1771,11 @@ Los recargos, las sanciones, los gastos de ejecución y la indemnización a que 
 
 Son los ingresos propios obtenidos por las Instituciones Públicas de Seguridad Social, las Empresas Productivas del Estado, las entidades de la administración pública paraestatal y paramunicipal, los poderes legislativo y judicial, y los órganos autónomos federales y estatales, por sus actividades de producción, comercialización o prestación de servicios; así como otros ingresos por sus actividades diversas no inherentes a su operación, que generen recursos.
 
-(DEROGADA, P.O. 21 DE DICIEMBRE DE 2024)
+I. (DEROGADA, P.O. 21 DE DICIEMBRE DE 2024)
 
-(DEROGADA, P.O. 21 DE DICIEMBRE DE 2024)
+II. (DEROGADA, P.O. 21 DE DICIEMBRE DE 2024)
 
-(DEROGADA, P.O. 21 DE DICIEMBRE DE 2024)
+III. (DEROGADA, P.O. 21 DE DICIEMBRE DE 2024)
 
 ### Título SÉPTIMO · DE LAS PARTICIPACIONES, APORTACIONES, CONVENIOS, INCENTIVOS DERIVADOS DE LA COLABORACIÓN FISCAL Y FONDOS DISTINTOS DE APORTACIONES
 
@@ -1805,11 +1805,11 @@ Son los recursos que reciben en forma directa o indirecta los entes públicos co
 
 Son ingresos derivados de financiamientos los siguientes:
 
-Los obtenidos por la celebración de empréstitos y otras obligaciones de pago autorizados por la Legislatura del Estado;
+I. Los obtenidos por la celebración de empréstitos y otras obligaciones de pago autorizados por la Legislatura del Estado;
 
-Los créditos por instrumento de emisiones en los mercados nacionales e internacionales de capital, organismos financieros internacionales, y
+II. Los créditos por instrumento de emisiones en los mercados nacionales e internacionales de capital, organismos financieros internacionales, y
 
-Los financiamientos derivados de la aplicación de activos financieros.
+III. Los financiamientos derivados de la aplicación de activos financieros.
 
 ## TRANSITORIOS
 
@@ -1847,7 +1847,7 @@ Palacio de Gobierno, Centro, Oax., a 13 de Diciembre del 2012.
 
 EL GOBERNADOR CONSTITUCIONAL DEL ESTADO
 
-GABINO CUÉ MONTEAGUDO.
+LIC. GABINO CUÉ MONTEAGUDO.
 
 EL SECRETARIO GENERAL DE GOBIERNO
 

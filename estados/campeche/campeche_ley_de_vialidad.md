@@ -68,11 +68,11 @@ La operación y mantenimiento de las carreteras de cuota estatal, podrá realiza
 
 *REFORMADA, P.O. 7 DE JUNIO DE 2022*
 
-Directamente a través de la Secretaría de Administración y Finanzas, y la Secretaría de Desarrollo Territorial, Urbano y Obras Públicas, en sus respectivos ámbitos de competencia;
+I. Directamente a través de la Secretaría de Administración y Finanzas, y la Secretaría de Desarrollo Territorial, Urbano y Obras Públicas, en sus respectivos ámbitos de competencia;
 
-Mediante organismos descentralizados especializados; y
+II. Mediante organismos descentralizados especializados; y
 
-A través de particulares mediante concesión o el esquema jurídico-financiero que al efecto se determine.
+III. A través de particulares mediante concesión o el esquema jurídico-financiero que al efecto se determine.
 
 #### Capítulo II · DE LAS FACULTADES
 
@@ -82,21 +82,21 @@ A través de particulares mediante concesión o el esquema jurídico-financiero 
 
 Para el cumplimiento de la presente Ley y los ordenamientos que de ella emanen, la Secretaría de Desarrollo Territorial, Urbano y Obras Públicas tendrá, además de las disposiciones contenidas en otras leyes, las siguientes facultades:
 
-Proveer en el ámbito de su competencia, que la vialidad, su infraestructura, equipamiento auxiliar, servicios y elementos inherentes o incorporados a ella, se utilicen en forma adecuada conforme a su naturaleza, coordinándose en su caso, con las áreas correspondientes para lograr este objetivo;
+I. Proveer en el ámbito de su competencia, que la vialidad, su infraestructura, equipamiento auxiliar, servicios y elementos inherentes o incorporados a ella, se utilicen en forma adecuada conforme a su naturaleza, coordinándose en su caso, con las áreas correspondientes para lograr este objetivo;
 
-Dictar las medidas necesarias para garantizar el debido cumplimiento del Programa Sectorial de Vialidad del Estado y para su actualización, acorde con las necesidades e infraestructura requeridas;
+II. Dictar las medidas necesarias para garantizar el debido cumplimiento del Programa Sectorial de Vialidad del Estado y para su actualización, acorde con las necesidades e infraestructura requeridas;
 
-Realizar los estudios necesarios para la creación, redistribución, modificación y adecuación de las vialidades de acuerdo con las necesidades y las condiciones impuestas por la planeación del Estado;
+III. Realizar los estudios necesarios para la creación, redistribución, modificación y adecuación de las vialidades de acuerdo con las necesidades y las condiciones impuestas por la planeación del Estado;
 
-Diseñar las vialidades necesarias y los dispositivos de control de tránsito, con base en los estudios integrales que para tal efecto se realicen y de acuerdo al manual de dispositivos para el control del tránsito;
+IV. Diseñar las vialidades necesarias y los dispositivos de control de tránsito, con base en los estudios integrales que para tal efecto se realicen y de acuerdo al manual de dispositivos para el control del tránsito;
 
-Asesorar a los Ayuntamientos y en su caso a solicitud de los mismos formular los estudios, proyectos y presupuestos para la construcción y evaluación de obras de vialidad;
+V. Asesorar a los Ayuntamientos y en su caso a solicitud de los mismos formular los estudios, proyectos y presupuestos para la construcción y evaluación de obras de vialidad;
 
-Presentar al Ejecutivo del Estado, dentro de los primeros seis meses siguientes al inicio del periodo Constitucional de Gobierno, un programa de inversiones en materia de vialidad;
+VI. Presentar al Ejecutivo del Estado, dentro de los primeros seis meses siguientes al inicio del periodo Constitucional de Gobierno, un programa de inversiones en materia de vialidad;
 
-Instrumentar los programas y acciones necesarias con especial referencia a la población infantil escolar, personas con discapacidad, de la tercera edad, y mujeres en periodo de gestación, que les faciliten el transporte y libre desplazamiento en las vialidades, coordinando la instalación de la infraestructura y señalamientos que se requieran para cumplir con dicho fin; y
+VII. Instrumentar los programas y acciones necesarias con especial referencia a la población infantil escolar, personas con discapacidad, de la tercera edad, y mujeres en periodo de gestación, que les faciliten el transporte y libre desplazamiento en las vialidades, coordinando la instalación de la infraestructura y señalamientos que se requieran para cumplir con dicho fin; y
 
-Las demás que le confiera esta Ley y los reglamentos que de ella emanen.
+VIII. Las demás que le confiera esta Ley y los reglamentos que de ella emanen.
 
 ###### Artículo 10.
 
@@ -104,99 +104,99 @@ Las demás que le confiera esta Ley y los reglamentos que de ella emanen.
 
 Para el cumplimiento de la presente Ley y los reglamentos que de ella emanen, la Secretaría de Protección y Seguridad Ciudadana tendrá, además de las disposiciones contenidas en otros ordenamientos, las siguientes facultades:
 
-Garantizar el libre transito y la seguridad de las personas;
+I. Garantizar el libre transito y la seguridad de las personas;
 
 *REFORMADA, P.O. 11 DE JULIO DE 2022*
 
-Coordinar y ejercer el mando de las y los policías estatales en materia de vialidad y tránsito, así como organizar y movilizar a los mismos, conforme a las necesidades y requerimientos que demande el interés público;
+II. Coordinar y ejercer el mando de las y los policías estatales en materia de vialidad y tránsito, así como organizar y movilizar a los mismos, conforme a las necesidades y requerimientos que demande el interés público;
 
-Proveer en el ámbito de su competencia que la vialidad, su infraestructura, equipamiento auxiliar, servicios y elementos inherentes o incorporados a ella, se utilicen en forma adecuada conforme a su naturaleza, coordinándose en su caso, con las áreas correspondientes para lograr este objetivo;
+III. Proveer en el ámbito de su competencia que la vialidad, su infraestructura, equipamiento auxiliar, servicios y elementos inherentes o incorporados a ella, se utilicen en forma adecuada conforme a su naturaleza, coordinándose en su caso, con las áreas correspondientes para lograr este objetivo;
 
-Diseñar en términos de la normatividad aplicable y difundir los dispositivos de información y señalización vial que deben ser utilizados;
+IV. Diseñar en términos de la normatividad aplicable y difundir los dispositivos de información y señalización vial que deben ser utilizados;
 
-Publicar y mantener actualizado el manual de dispositivos para el control del tránsito en áreas urbanas y suburbanas;
+V. Publicar y mantener actualizado el manual de dispositivos para el control del tránsito en áreas urbanas y suburbanas;
 
-Procurar dentro del ámbito de sus atribuciones, que la vialidad este libre de obstáculos u objetos que impidan, dificulten u obstaculicen el tránsito vehicular y peatonal, excepto en aquellos casos debidamente autorizados;
+VI. Procurar dentro del ámbito de sus atribuciones, que la vialidad este libre de obstáculos u objetos que impidan, dificulten u obstaculicen el tránsito vehicular y peatonal, excepto en aquellos casos debidamente autorizados;
 
-Garantizar la seguridad de las personas que utilicen la vialidad a fin de manifestar sus ideas y/o demandas ante la autoridad competente;
+VII. Garantizar la seguridad de las personas que utilicen la vialidad a fin de manifestar sus ideas y/o demandas ante la autoridad competente;
 
-Celebrar convenios de coordinación con las autoridades federales, municipales, o de las demás entidades federativas, en materia de tránsito y control vehicular;
+VIII. Celebrar convenios de coordinación con las autoridades federales, municipales, o de las demás entidades federativas, en materia de tránsito y control vehicular;
 
 *REFORMADA, P.O. 28 DE MAYO DE 2026*
 
-Expedir las licencias y permisos que para la conducción de vehículos señala la presente ley, implementando un mecanismo claro, accesible y verificable para recabar la manifestación expresa de la persona solicitante respecto a su voluntad de ser o no donante de órganos, tejidos o células para fines de trasplante, dejando constancia de dicha decisión en el trámite correspondiente, garantizando en todo momento que dicha manifestación se realice de manera libre, informada, expresa y conforme a la legislación aplicable en materia de salud, protección de datos personales y donación de órganos;
+IX. Expedir las licencias y permisos que para la conducción de vehículos señala la presente ley, implementando un mecanismo claro, accesible y verificable para recabar la manifestación expresa de la persona solicitante respecto a su voluntad de ser o no donante de órganos, tejidos o células para fines de trasplante, dejando constancia de dicha decisión en el trámite correspondiente, garantizando en todo momento que dicha manifestación se realice de manera libre, informada, expresa y conforme a la legislación aplicable en materia de salud, protección de datos personales y donación de órganos;
 
-Determinar las características que deberán tener las placas y engomados que identifiquen a los vehículos registrados en el Estado;
+X. Determinar las características que deberán tener las placas y engomados que identifiquen a los vehículos registrados en el Estado;
 
-Proponer a las instancias correspondientes, alternativas que permitan una mejor utilización de las vías públicas, agilizar el tránsito sobre las mismas o disminuir los índices de contaminación ambiental;
+XI. Proponer a las instancias correspondientes, alternativas que permitan una mejor utilización de las vías públicas, agilizar el tránsito sobre las mismas o disminuir los índices de contaminación ambiental;
 
-Promover la investigación y el desarrollo tecnológico en materia de vialidad y tránsito;
+XII. Promover la investigación y el desarrollo tecnológico en materia de vialidad y tránsito;
 
-Actualizar permanentemente el Registro Público de Transito;
+XIII. Actualizar permanentemente el Registro Público de Transito;
 
-Llevar el registro de los peritos en materia de tránsito y vialidad, acreditados ante las instancias correspondientes;
+XIV. Llevar el registro de los peritos en materia de tránsito y vialidad, acreditados ante las instancias correspondientes;
 
-Instaurar, substanciar, resolver y ejecutar los procedimientos administrativos derivados del ejercicio de sus facultades relacionadas con la vialidad, tránsito y el control vehicular;
+XV. Instaurar, substanciar, resolver y ejecutar los procedimientos administrativos derivados del ejercicio de sus facultades relacionadas con la vialidad, tránsito y el control vehicular;
 
-Aplicar en el ámbito de sus facultades, las sanciones previstas en el presente ordenamiento, previo cumplimiento del procedimiento legal correspondiente;
+XVI. Aplicar en el ámbito de sus facultades, las sanciones previstas en el presente ordenamiento, previo cumplimiento del procedimiento legal correspondiente;
 
-Remitir a las personas poniéndolas a disposición de las instancias legales correspondientes a petición de parte, cuando se presuma la comisión de un ilícito, se transgredan los derechos de terceros y de forma oficiosa cuando se de lugar a conductas de carácter delictivo en la vialidad;
+XVII. Remitir a las personas poniéndolas a disposición de las instancias legales correspondientes a petición de parte, cuando se presuma la comisión de un ilícito, se transgredan los derechos de terceros y de forma oficiosa cuando se de lugar a conductas de carácter delictivo en la vialidad;
 
-Instrumentar en coordinación con otras dependencias y con los Municipios, programas y campañas permanentes de educación vial y cortesía urbana, encaminados a mejorar las condiciones bajo las cuales se presta el servicio de transporte en el Estado, respeto al peatón, así como la prevención de accidentes, a través de la formación de una conciencia social de los problemas viales y una cultura urbana en la población; y
+XVIII. Instrumentar en coordinación con otras dependencias y con los Municipios, programas y campañas permanentes de educación vial y cortesía urbana, encaminados a mejorar las condiciones bajo las cuales se presta el servicio de transporte en el Estado, respeto al peatón, así como la prevención de accidentes, a través de la formación de una conciencia social de los problemas viales y una cultura urbana en la población; y
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE DICIEMBRE DE 2019*
 
-Implementar campañas de educación vial específica dirigidas a los conductores de motocicletas y bicicletas, para observar las disposiciones de vialidad a que se refiere el presente ordenamiento y su reglamento, con el propósito de evitar accidentes que pongan en riesgo la vida de las personas.
+XIX. Implementar campañas de educación vial específica dirigidas a los conductores de motocicletas y bicicletas, para observar las disposiciones de vialidad a que se refiere el presente ordenamiento y su reglamento, con el propósito de evitar accidentes que pongan en riesgo la vida de las personas.
 
 *REFORMADA, P.O. 24 DE OCTUBRE DE 2023*
 
-Difundir entre los peatones las disposiciones de vialidad orientadas a la cultura de prevención de accidentes en la vía pública, a fin de ser observadas en todas las vialidades;
+XX. Difundir entre los peatones las disposiciones de vialidad orientadas a la cultura de prevención de accidentes en la vía pública, a fin de ser observadas en todas las vialidades;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE OCTUBRE DE 2023*
 
-Realizar operativos para la inspección y/o verificación de los signos vitales básicos de los conductores que transiten por la red carretera a cargo del Estado de Campeche, en coordinación con la Secretaría de Salud y la Secretaría de Protección Civil de la Administración Pública del Estado; y
+XXI. Realizar operativos para la inspección y/o verificación de los signos vitales básicos de los conductores que transiten por la red carretera a cargo del Estado de Campeche, en coordinación con la Secretaría de Salud y la Secretaría de Protección Civil de la Administración Pública del Estado; y
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 24 DE OCTUBRE DE 2023*
 
-Las demás que le confiera esta Ley y los reglamentos que de ella emanen.
+XXII. Las demás que le confiera esta Ley y los reglamentos que de ella emanen.
 
 ###### Artículo 11.
 
 Para el cumplimiento de la presente Ley, los Municipios tendrán, además de las disposiciones contenidas en otros cuerpos legales, las siguientes facultades:
 
-Procurar que la vialidad de sus demarcaciones territoriales, su infraestructura, servicios y elementos inherentes o incorporados a éstos, se utilicen adecuadamente conforme a su naturaleza, coordinándose en su caso, con las autoridades correspondientes para lograr este objetivo;
+I. Procurar que la vialidad de sus demarcaciones territoriales, su infraestructura, servicios y elementos inherentes o incorporados a éstos, se utilicen adecuadamente conforme a su naturaleza, coordinándose en su caso, con las autoridades correspondientes para lograr este objetivo;
 
-Mantener la vialidad libre de obstáculos u objetos que impidan, dificulten u obstaculicen el tránsito vehicular y peatonal, excepto en aquellos casos debidamente autorizados;
-
-*REFORMADA, P.O. 7 DE JUNIO DE 2022*
-
-Realizar los estudios necesarios para la creación, redistribución, modificación y adecuación de las vialidades y dispositivos de control de tránsito de acuerdo con las necesidades y las condiciones establecidas por la planeación del Municipio, pudiendo solicitar tanto a la Secretaría de Desarrollo Territorial, Urbano y Obras Públicas, como a la Secretaría de Protección y Seguridad Ciudadana, el apoyo técnico que requiera en el ámbito de sus competencias;
-
-Autorizar el uso de las vías secundarias para otros fines distintos a su naturaleza o destino, cuando sea procedente, en los términos y condiciones previstas en los reglamentos que al efecto se expidan;
-
-Conformar y mantener actualizado un registro de las autorizaciones para el uso de la vialidad, cuando conforme a la normatividad sea procedente;
-
-Conformar y mantener actualizado un inventario de los servicios, infraestructura y demás elementos inherentes o incorporados a la vialidad, vigilando que en su caso, cuenten con las autorizaciones necesarias para el efecto;
-
-Constituir Comités Municipales de Vialidad en materias relativas a la planeación de las vialidades, cuyo funcionamiento se establecerá en el reglamento respectivo;
-
-Crear comités ciudadanos de vialidad, como medio para captar, dar seguimiento y atención a las peticiones y demandas ciudadanas, su funcionamiento y conformación se establecerá en el reglamento correspondiente;
-
-Colocar, mantener y preservar en estado óptimo de utilización, la nomenclatura de la vialidad de sus demarcaciones territoriales;
-
-Instrumentar los programas y acciones necesarias con especial referencia a la población infantil escolar, personas con discapacidad, de la tercera edad, y mujeres en periodo de gestación, que les faciliten el transporte y libre desplazamiento en las vialidades, coordinando la instalación de la infraestructura y señalamientos que se requieran para cumplir con dicho fin;
-
-Regular la operación de los estacionamientos públicos;
-
-Emitir el Reglamento en donde se regulen las facultades otorgadas en materia de vialidad y tránsito;
+II. Mantener la vialidad libre de obstáculos u objetos que impidan, dificulten u obstaculicen el tránsito vehicular y peatonal, excepto en aquellos casos debidamente autorizados;
 
 *REFORMADA, P.O. 7 DE JUNIO DE 2022*
 
-Remitir a la Secretaría de Protección y Seguridad Ciudadana las actualizaciones para la integración del padrón de estacionamientos públicos, con el número de declaraciones de apertura presentadas y las sanciones que en su caso hayan sido aplicadas;
+III. Realizar los estudios necesarios para la creación, redistribución, modificación y adecuación de las vialidades y dispositivos de control de tránsito de acuerdo con las necesidades y las condiciones establecidas por la planeación del Municipio, pudiendo solicitar tanto a la Secretaría de Desarrollo Territorial, Urbano y Obras Públicas, como a la Secretaría de Protección y Seguridad Ciudadana, el apoyo técnico que requiera en el ámbito de sus competencias;
 
-Instaurar, substanciar, resolver y ejecutar los procedimientos administrativos derivados del ejercicio de sus facultades relacionadas con la vialidad y el tránsito; y
+IV. Autorizar el uso de las vías secundarias para otros fines distintos a su naturaleza o destino, cuando sea procedente, en los términos y condiciones previstas en los reglamentos que al efecto se expidan;
 
-Las demás que le confiera esta Ley y los reglamentos que de ella emanen.
+V. Conformar y mantener actualizado un registro de las autorizaciones para el uso de la vialidad, cuando conforme a la normatividad sea procedente;
+
+VI. Conformar y mantener actualizado un inventario de los servicios, infraestructura y demás elementos inherentes o incorporados a la vialidad, vigilando que en su caso, cuenten con las autorizaciones necesarias para el efecto;
+
+VII. Constituir Comités Municipales de Vialidad en materias relativas a la planeación de las vialidades, cuyo funcionamiento se establecerá en el reglamento respectivo;
+
+VIII. Crear comités ciudadanos de vialidad, como medio para captar, dar seguimiento y atención a las peticiones y demandas ciudadanas, su funcionamiento y conformación se establecerá en el reglamento correspondiente;
+
+IX. Colocar, mantener y preservar en estado óptimo de utilización, la nomenclatura de la vialidad de sus demarcaciones territoriales;
+
+X. Instrumentar los programas y acciones necesarias con especial referencia a la población infantil escolar, personas con discapacidad, de la tercera edad, y mujeres en periodo de gestación, que les faciliten el transporte y libre desplazamiento en las vialidades, coordinando la instalación de la infraestructura y señalamientos que se requieran para cumplir con dicho fin;
+
+XI. Regular la operación de los estacionamientos públicos;
+
+XII. Emitir el Reglamento en donde se regulen las facultades otorgadas en materia de vialidad y tránsito;
+
+*REFORMADA, P.O. 7 DE JUNIO DE 2022*
+
+XIII. Remitir a la Secretaría de Protección y Seguridad Ciudadana las actualizaciones para la integración del padrón de estacionamientos públicos, con el número de declaraciones de apertura presentadas y las sanciones que en su caso hayan sido aplicadas;
+
+XIV. Instaurar, substanciar, resolver y ejecutar los procedimientos administrativos derivados del ejercicio de sus facultades relacionadas con la vialidad y el tránsito; y
+
+XV. Las demás que le confiera esta Ley y los reglamentos que de ella emanen.
 
 ### Título SEGUNDO · DE LA COORDINACIÓN ENTRE EL ESTADO Y LOS MUNICIPIOS EN MATERIA DE VIALIDAD
 
@@ -214,13 +214,13 @@ En el seno de la Comisión Estatal de Vialidad del Estado se formulará el Progr
 
 Corresponde a la Comisión Estatal de Vialidad:
 
-Formular estudios técnicos relativos a el establecimiento o modificación de vialidades u obras de infraestructura auxiliar;
+I. Formular estudios técnicos relativos a el establecimiento o modificación de vialidades u obras de infraestructura auxiliar;
 
-Dar a conocer los estudios a que se refiere la fracción anterior al Ejecutivo del Estado;
+II. Dar a conocer los estudios a que se refiere la fracción anterior al Ejecutivo del Estado;
 
-Conocer y en su caso, colaborar en la formulación de estudios técnicos que realicen las Comisiones Municipales de Vialidad; y
+III. Conocer y en su caso, colaborar en la formulación de estudios técnicos que realicen las Comisiones Municipales de Vialidad; y
 
-Recomendar la realización de acciones para la modernización de vialidades.
+IV. Recomendar la realización de acciones para la modernización de vialidades.
 
 ###### Artículo 15.
 
@@ -250,31 +250,31 @@ En cada uno de los Municipios, el Ayuntamiento establecerá un Consejo Municipal
 
 Corresponde a cada uno de los Consejos Municipales de Vialidad:
 
-La planeación de las vialidades del Municipio;
+I. La planeación de las vialidades del Municipio;
 
-Formular estudios técnicos relativos a el establecimiento o modificación de vialidades u obras de infraestructura auxiliar;
+II. Formular estudios técnicos relativos a el establecimiento o modificación de vialidades u obras de infraestructura auxiliar;
 
-Dar a conocer los estudios a que se refiere la fracción anterior a la Comisión Estatal de Vialidad;
+III. Dar a conocer los estudios a que se refiere la fracción anterior a la Comisión Estatal de Vialidad;
 
-Conocer y en su caso, colaborar en la formulación de estudios técnicos que realice la Comisión Estatal de Vialidad; y
+IV. Conocer y en su caso, colaborar en la formulación de estudios técnicos que realice la Comisión Estatal de Vialidad; y
 
-Recomendar la realización de acciones para la modernización de vialidades.
+V. Recomendar la realización de acciones para la modernización de vialidades.
 
 ###### Artículo 20.
 
 Cada Consejo Municipal de Vialidad se conformará con el respectivo:
 
-Presidente Municipal, quien lo presidirá;
+I. Presidente Municipal, quien lo presidirá;
 
-Director de Desarrollo Urbano Municipal;
+II. Director de Desarrollo Urbano Municipal;
 
-Director de Seguridad Pública y Tránsito Municipal;
+III. Director de Seguridad Pública y Tránsito Municipal;
 
-Director de Obras Públicas Municipal;
+IV. Director de Obras Públicas Municipal;
 
-A propuesta del Presidente Municipal, dos representantes de Instituciones Académicas, dos representantes de la Sociedad Civil y según sea el caso, dos representantes de Colegios de Profesionistas vinculados al tema de vialidad; y
+V. A propuesta del Presidente Municipal, dos representantes de Instituciones Académicas, dos representantes de la Sociedad Civil y según sea el caso, dos representantes de Colegios de Profesionistas vinculados al tema de vialidad; y
 
-Funcionarios de la Administración Pública Municipal que determine el Reglamento Municipal correspondiente.
+VI. Funcionarios de la Administración Pública Municipal que determine el Reglamento Municipal correspondiente.
 
 ###### Artículo 21.
 
@@ -358,15 +358,15 @@ Para tales efectos, coadyuvará con la Secretaría de Salud de la Administració
 
 Los conductores de vehículos se clasifican en:
 
-Automovilistas: Estos son quienes cuentan con la licencia o permiso para conducir automóviles y camionetas, cuya capacidad sea hasta de dos toneladas de carga o quince pasajeros; siempre que tales vehículos no estén destinados a la prestación de un servicio público de transporte;
+I. Automovilistas: Estos son quienes cuentan con la licencia o permiso para conducir automóviles y camionetas, cuya capacidad sea hasta de dos toneladas de carga o quince pasajeros; siempre que tales vehículos no estén destinados a la prestación de un servicio público de transporte;
 
-Motociclistas: Estos son los conductores de vehículos de propulsión motriz, de dos, tres o cuatro ruedas, sin importar su capacidad, tamaño o cilindrada;
+II. Motociclistas: Estos son los conductores de vehículos de propulsión motriz, de dos, tres o cuatro ruedas, sin importar su capacidad, tamaño o cilindrada;
 
 *REFORMADA, P.O. 12 DE JULIO DE 2022*
 
-Choferes: Estos son los conductores de vehículos destinados a la prestación del servicio de transporte, mediante salario y que manejan a las órdenes de un patrón un vehículo de servicio particular. Para efecto que los choferes puedan conducir vehículos del servicio público de transporte en el Estado, o mercantil y privado en la modalidad de pasajeros, deberán contar con la certificación y cumplir con los requisitos establecidos en el Título Décimo de la Ley de Transporte del Estado de Campeche.
+III. Choferes: Estos son los conductores de vehículos destinados a la prestación del servicio de transporte, mediante salario y que manejan a las órdenes de un patrón un vehículo de servicio particular. Para efecto que los choferes puedan conducir vehículos del servicio público de transporte en el Estado, o mercantil y privado en la modalidad de pasajeros, deberán contar con la certificación y cumplir con los requisitos establecidos en el Título Décimo de la Ley de Transporte del Estado de Campeche.
 
-(DEROGADA, P.O. 12 DE JULIO DE 2022)
+IV. (DEROGADA, P.O. 12 DE JULIO DE 2022)
 
 ###### Artículo 34.
 
@@ -388,11 +388,11 @@ Adicionalmente a los requisitos que establezca el reglamento de esta ley se exig
 
 Las licencias o permisos para conducir se extinguen por las siguientes causas:
 
-Cancelación;
+I. Cancelación;
 
-Expiración del plazo por el que fue otorgada; y
+II. Expiración del plazo por el que fue otorgada; y
 
-Las que se preveén (sic) en las disposiciones jurídicas y administrativas aplicables.
+III. Las que se preveén (sic) en las disposiciones jurídicas y administrativas aplicables.
 
 ###### Artículo 37.
 
@@ -400,21 +400,21 @@ Las que se preveén (sic) en las disposiciones jurídicas y administrativas apli
 
 La Secretaría de Protección y Seguridad Ciudadana está facultada para cancelar de forma definitiva las licencias o permisos para conducir por las siguientes causas:
 
-Por resolución de la autoridad judicial competente;
+I. Por resolución de la autoridad judicial competente;
 
-Cuando al titular se le sancione en tres ocasiones con la suspensión del permiso o la licencia de conducir;
+II. Cuando al titular se le sancione en tres ocasiones con la suspensión del permiso o la licencia de conducir;
 
-Cuando se compruebe que la información proporcionada para su expedición sea falsa, o bien que alguno de los documentos sea falso o apócrifo, en cuyo caso se dará vista a la autoridad competente; y
+III. Cuando se compruebe que la información proporcionada para su expedición sea falsa, o bien que alguno de los documentos sea falso o apócrifo, en cuyo caso se dará vista a la autoridad competente; y
 
-Cuando mediante dictamen pericial se compruebe que el conductor ha quedado imposibilitado física o mentalmente para conducir vehículos; y
+IV. Cuando mediante dictamen pericial se compruebe que el conductor ha quedado imposibilitado física o mentalmente para conducir vehículos; y
 
 *REFORMADA, P.O. 12 DE SEPTIEMBRE DE 2016*
 
-Cuando sea sancionado por segunda vez en un periodo de un año, por conducir un vehículo en estado de ebriedad
+V. Cuando sea sancionado por segunda vez en un periodo de un año, por conducir un vehículo en estado de ebriedad
 
 *ADICIONADA, P.O. 12 DE SEPTIEMBRE DE 2016*
 
-Las que señale el reglamento
+VI. Las que señale el reglamento
 
 En el supuesto de haber sido cancelada o durante el término de suspensión del permiso o de la licencia para conducir, no procederá su reexpedición. En el primer caso, el titular deberá reintegrarla en un término de cinco días a partir de la respectiva notificación a la autoridad que la expidió; misma que realizará las anotaciones correspondientes en el registro público de transito.
 
@@ -424,13 +424,13 @@ En el supuesto de haber sido cancelada o durante el término de suspensión del 
 
 La Secretaría de Protección y Seguridad Ciudadana está facultada para suspender en forma temporal a los conductores el uso de licencia o permiso para conducir, en los siguientes casos:
 
-Por resolución de la autoridad judicial competente;
+I. Por resolución de la autoridad judicial competente;
 
-Si al conducir un vehículo acumula seis infracciones a la presente Ley o sus Reglamentos en el transcurso de un año; y
+II. Si al conducir un vehículo acumula seis infracciones a la presente Ley o sus Reglamentos en el transcurso de un año; y
 
-Cuando el titular sea sorprendido conduciendo en estado de ebriedad o bajo la influencia de estupefacientes, psicotrópicos u otras sustancias tóxicas; y
+III. Cuando el titular sea sorprendido conduciendo en estado de ebriedad o bajo la influencia de estupefacientes, psicotrópicos u otras sustancias tóxicas; y
 
-Los que señale el reglamento
+IV. Los que señale el reglamento
 
 La suspensión, en el caso de la fracción I, será por el tiempo que indique la sentencia; en los otros casos, podrá ser de uno a tres meses. En el expediente del titular de la licencia o permiso se anotarán las suspensiones en que incurra. El titular de la licencia estará obligado a entregarla a la autoridad en un plazo no mayor de cinco días naturales.
 
@@ -442,17 +442,17 @@ En el caso de la fracción III, el conductor sancionado deberá acudir ante el C
 
 A ninguna persona se le reexpedirá un permiso o licencia para conducir, cuando se encuentre en los siguientes casos:
 
-Cuando el permiso o la licencia para conducir esté suspendida o cancelada;
+I. Cuando el permiso o la licencia para conducir esté suspendida o cancelada;
 
-Cuando la autoridad compruebe que el solicitante ha sido calificado con incapacidad mental o física, que le impida conducir vehículos y no compruebe mediante certificado médico haberse rehabilitado;
+II. Cuando la autoridad compruebe que el solicitante ha sido calificado con incapacidad mental o física, que le impida conducir vehículos y no compruebe mediante certificado médico haberse rehabilitado;
 
-Cuando la documentación exhibida sea falsa o proporcione informes falsos, en la solicitud correspondiente;
+III. Cuando la documentación exhibida sea falsa o proporcione informes falsos, en la solicitud correspondiente;
 
-Cuando le haya sido cancelado un permiso o concesión de transporte público por causas imputables a su persona; y
+IV. Cuando le haya sido cancelado un permiso o concesión de transporte público por causas imputables a su persona; y
 
-Cuando así lo ordene la autoridad judicial o administrativa; y
+V. Cuando así lo ordene la autoridad judicial o administrativa; y
 
-Los que señale el reglamento.
+VI. Los que señale el reglamento.
 
 ###### Artículo 40.
 
@@ -484,33 +484,33 @@ El uso indebido de licencias o permisos cancelados o suspendidos, hará acreedor
 
 El reglamento de esta Ley establecerá las obligaciones a las que se sujetarán las y los conductores de vehículos motorizados y de tracción humana o animal en su tránsito por las vialidades, considerando como mínimo los siguientes rubros:
 
-Documentación necesaria para conducir un vehiculo;
+I. Documentación necesaria para conducir un vehiculo;
 
-Uso de dispositivos como cinturones de seguridad y sillas especiales para niños, prohibiéndose el transporte de niños y mascotas en brazos del conductor o acompañantes;
+II. Uso de dispositivos como cinturones de seguridad y sillas especiales para niños, prohibiéndose el transporte de niños y mascotas en brazos del conductor o acompañantes;
 
 *REFORMADA, P.O. 11 DE JULIO DE 2022*
 
-Indicaciones de las y los policías estatales y los cuerpos municipales de policía de tránsito, así como de dispositivos electrónicos, gráficos, sonoros y de tiempo que regulan el tránsito por las vialidades;
+III. Indicaciones de las y los policías estatales y los cuerpos municipales de policía de tránsito, así como de dispositivos electrónicos, gráficos, sonoros y de tiempo que regulan el tránsito por las vialidades;
 
-Conocimiento del significado de las señalizaciones, así como su clasificación;
+IV. Conocimiento del significado de las señalizaciones, así como su clasificación;
 
-Respeto al peatón y a las vialidades de transito peatonal, prohibiendo arrojar objetos o basura desde el interior de los vehículos hacia las vialidades;
+V. Respeto al peatón y a las vialidades de transito peatonal, prohibiendo arrojar objetos o basura desde el interior de los vehículos hacia las vialidades;
 
-Carriles de conducción, condiciones para rebasar vehículos, cambios de dirección, preferencias de paso, aplicación del método de cruce de uno por uno en cruceros y uso de dispositivos luminosos del vehículo;
+VI. Carriles de conducción, condiciones para rebasar vehículos, cambios de dirección, preferencias de paso, aplicación del método de cruce de uno por uno en cruceros y uso de dispositivos luminosos del vehículo;
 
-Prohibición de uso de teléfonos celulares a menos que el vehiculo cuente con dispositivo de manos libres, y en general el uso de cualquier dispositivo electrónico o mecánico que distraiga la atención del conductor así como la instalación de televisores o pantallas para reproducir imágenes en la parte interior delantera del vehiculo;
+VII. Prohibición de uso de teléfonos celulares a menos que el vehiculo cuente con dispositivo de manos libres, y en general el uso de cualquier dispositivo electrónico o mecánico que distraiga la atención del conductor así como la instalación de televisores o pantallas para reproducir imágenes en la parte interior delantera del vehiculo;
 
-Prohibición de instalar faros deslumbrantes al vehiculo que pongan en riesgo la seguridad de los demás conductores y peatones;
+VIII. Prohibición de instalar faros deslumbrantes al vehiculo que pongan en riesgo la seguridad de los demás conductores y peatones;
 
 *REFORMADA, P.O. 5 DE NOVIEMBRE DE 2019*
 
-Ningún vehículo podrá circular en el Estado si se obstruye la visibilidad del conductor o hacia el interior del vehículo debido a la intensidad del polarizado, oscurecido o ahumado de los vidrios o por la colocación de cualquier otro aditamento. Quedando prohibida la instalación de lo antes señalado en el cristal delantero. Quedan exceptuados los vehículos conducidos o al servicio de personas que padezcan enfermedades o afecciones de la piel que deban evitar exponerse directamente a la luz solar. Bastará la exhibición del justificante expedido por médico especialista o institución de salud pública, ante la autoridad que lo requiera para que opere esta excepción.
+IX. Ningún vehículo podrá circular en el Estado si se obstruye la visibilidad del conductor o hacia el interior del vehículo debido a la intensidad del polarizado, oscurecido o ahumado de los vidrios o por la colocación de cualquier otro aditamento. Quedando prohibida la instalación de lo antes señalado en el cristal delantero. Quedan exceptuados los vehículos conducidos o al servicio de personas que padezcan enfermedades o afecciones de la piel que deban evitar exponerse directamente a la luz solar. Bastará la exhibición del justificante expedido por médico especialista o institución de salud pública, ante la autoridad que lo requiera para que opere esta excepción.
 
-Prohibición de transitar con más pasajeros de los permitidos de acuerdo a la (sic) características del vehiculo motorizado y que se señalaran en la tarjeta de circulación correspondiente;
+X. Prohibición de transitar con más pasajeros de los permitidos de acuerdo a la (sic) características del vehiculo motorizado y que se señalaran en la tarjeta de circulación correspondiente;
 
-Prohibición de instalar claxon, bocinas, escapes y en general dispositivos que emitan un sonido estridente y que provoquen contaminación auditiva; y
+XI. Prohibición de instalar claxon, bocinas, escapes y en general dispositivos que emitan un sonido estridente y que provoquen contaminación auditiva; y
 
-Todas las demás que se consideren necesarias.
+XII. Todas las demás que se consideren necesarias.
 
 *REFORMADO, P.O. 11 DE JULIO DE 2022*
 
@@ -558,19 +558,19 @@ En las vías de jurisdicción estatal, el servicio público de tránsito y su vi
 
 De conformidad con el artículo anterior, los Convenios que celebren el Estado y el H. Ayuntamiento del Municipio que corresponda deberán contener, como mínimo, lo siguiente:
 
-El o los objetivos del mismo;
+I. El o los objetivos del mismo;
 
-La forma, los mecanismos de coordinación y grados de participación que se asumirán para la prestación del servicio público para el ejercicio conjunto, o cuando el Estado asuma en su totalidad la prestación del servicio, de manera temporal, los mecanismos de comunicación entre el Estado y el Municipio;
+II. La forma, los mecanismos de coordinación y grados de participación que se asumirán para la prestación del servicio público para el ejercicio conjunto, o cuando el Estado asuma en su totalidad la prestación del servicio, de manera temporal, los mecanismos de comunicación entre el Estado y el Municipio;
 
-Cuando el Estado asuma la totalidad de la prestación del servicio público de tránsito, éste se hará cargo del mantenimiento y preservación de la señalización vial y semáforos; en el caso del ejercicio coordinado entre Estado y Municipio se especificará la participación que cada uno tenga en tales actividades;
+III. Cuando el Estado asuma la totalidad de la prestación del servicio público de tránsito, éste se hará cargo del mantenimiento y preservación de la señalización vial y semáforos; en el caso del ejercicio coordinado entre Estado y Municipio se especificará la participación que cada uno tenga en tales actividades;
 
-Si el Estado es quien prestará en su totalidad el servicio público de tránsito, la especificación que corresponderá al Estado el cien por ciento de la recaudación de los derechos de la prestación del servicio público de tránsito, así como de lo recaudado por las multas e infracciones, de conformidad con la Ley de Hacienda de los Municipios del Estado de Campeche; en caso del ejercicio coordinado entre Estado y Municipio respecto a la prestación del servicio, se especificará la participación que le corresponderá a cada uno, dependiendo de la forma de coordinación pactada;
+IV. Si el Estado es quien prestará en su totalidad el servicio público de tránsito, la especificación que corresponderá al Estado el cien por ciento de la recaudación de los derechos de la prestación del servicio público de tránsito, así como de lo recaudado por las multas e infracciones, de conformidad con la Ley de Hacienda de los Municipios del Estado de Campeche; en caso del ejercicio coordinado entre Estado y Municipio respecto a la prestación del servicio, se especificará la participación que le corresponderá a cada uno, dependiendo de la forma de coordinación pactada;
 
-Los supuestos de terminación anticipada y recisión;
+V. Los supuestos de terminación anticipada y recisión;
 
-La vigencia del Convenio; en caso de que éste tenga una duración hasta el término del período constitucional municipal, se prorrogará por 30 días posteriores a la conclusión de la administración municipal; y
+VI. La vigencia del Convenio; en caso de que éste tenga una duración hasta el término del período constitucional municipal, se prorrogará por 30 días posteriores a la conclusión de la administración municipal; y
 
-Las demás condiciones y especificaciones que resulten necesarias para el desempeño de la prestación del servicio público que se asuma o para el ejercicio coordinado de la misma.
+VII. Las demás condiciones y especificaciones que resulten necesarias para el desempeño de la prestación del servicio público que se asuma o para el ejercicio coordinado de la misma.
 
 Para que los Convenios citados en el presente artículo surtan efectos frente a terceros, deberán publicarse en el Periódico Oficial del Estado de Campeche.
 
@@ -588,53 +588,53 @@ Las y los policías estatales y los cuerpos municipales de policía de tránsito
 
 *REFORMADA, P.O. 11 DE JULIO DE 2022*
 
-A una o un conductor se le encuentre cometiendo violaciones a las disposiciones legales de tránsito y su comportamiento sea de agresividad física o verbal hacia las o los policías estatales o a los cuerpos municipales de policía de tránsito;
+I. A una o un conductor se le encuentre cometiendo violaciones a las disposiciones legales de tránsito y su comportamiento sea de agresividad física o verbal hacia las o los policías estatales o a los cuerpos municipales de policía de tránsito;
 
-Al ocurrir un accidente de tránsito y se produzcan hechos que puedan configurar un delito;
+II. Al ocurrir un accidente de tránsito y se produzcan hechos que puedan configurar un delito;
 
-El conductor sea sorprendido prestando el servicio público de transporte en cualquiera de sus modalidades, sin contar con concesión o permiso;
+III. El conductor sea sorprendido prestando el servicio público de transporte en cualquiera de sus modalidades, sin contar con concesión o permiso;
 
-Por interferir, obstaculizar o impedir deliberadamente el tránsito de vehículos en las vías de circulación;
+IV. Por interferir, obstaculizar o impedir deliberadamente el tránsito de vehículos en las vías de circulación;
 
-Emitan humo ostensiblemente contaminante.
+V. Emitan humo ostensiblemente contaminante.
 
-Cuando no porten una o ambas placas de circulación; las que ostente no se encuentren vigentes o no coincidan con la tarjeta de circulación, ni con la base de datos del registro de tránsito;
+VI. Cuando no porten una o ambas placas de circulación; las que ostente no se encuentren vigentes o no coincidan con la tarjeta de circulación, ni con la base de datos del registro de tránsito;
 
-Sus conductores no presenten para su revisión, la tarjeta de circulación o ésta se encuentre vencida; o se carezca de la misma y no se acredite haber cubierto el pago de derechos por tenencia o uso de vehículos;
+VII. Sus conductores no presenten para su revisión, la tarjeta de circulación o ésta se encuentre vencida; o se carezca de la misma y no se acredite haber cubierto el pago de derechos por tenencia o uso de vehículos;
 
 *REFORMADA, P.O. 28 DE MAYO DE 2026*
 
-Permanezcan notoriamente abandonados en la vía pública o bien aquellos vehículos que, sin encontrarse en tal condición, permanezcan estacionados por lapsos excesivos, conforme a los plazos previstos en la reglamentación respectiva, que generen afectaciones a la movilidad, al uso adecuado de los espacios públicos o que puedan implicar un riesgo a la seguridad, el medio ambiente, la salud pública o al bienestar de la comunidad.
+VIII. Permanezcan notoriamente abandonados en la vía pública o bien aquellos vehículos que, sin encontrarse en tal condición, permanezcan estacionados por lapsos excesivos, conforme a los plazos previstos en la reglamentación respectiva, que generen afectaciones a la movilidad, al uso adecuado de los espacios públicos o que puedan implicar un riesgo a la seguridad, el medio ambiente, la salud pública o al bienestar de la comunidad.
 
 De manera particular, la autoridad de tránsito podrá disponer medidas para su retiro cuando dichos vehículos sean localizados por las autoridades competentes o mediante denuncia ciudadana, en las inmediaciones de centros escolares, hospitales, clínicas, unidades de emergencia, instalaciones de seguridad pública o en otros espacios públicos determinados en la reglamentación correspondiente y constituyan un peligro, causen perturbaciones a la circulación de vehículos, peatones o al funcionamiento de algún servicio público;
 
-Se encuentren estacionados en los lugares prohibidos;
+IX. Se encuentren estacionados en los lugares prohibidos;
 
-Se utilicen para realizar competencias vehiculares de alta velocidad en vías públicas;
+X. Se utilicen para realizar competencias vehiculares de alta velocidad en vías públicas;
 
-Sean conducidos sin licencia o permiso correspondiente, estos se encuentren vencidos, aquellos no lo autoricen a manejar ese vehículo, los mismos estén suspendidos o hayan sido cancelados;
+XI. Sean conducidos sin licencia o permiso correspondiente, estos se encuentren vencidos, aquellos no lo autoricen a manejar ese vehículo, los mismos estén suspendidos o hayan sido cancelados;
 
-Cuando el conductor se encuentre consumiendo bebidas alcohólicas en la vía pública en el interior del vehículo estacionado en la vía pública o en estacionamientos públicos, así como en aquellos vehículos que se encuentren en circulación;
+XII. Cuando el conductor se encuentre consumiendo bebidas alcohólicas en la vía pública en el interior del vehículo estacionado en la vía pública o en estacionamientos públicos, así como en aquellos vehículos que se encuentren en circulación;
 
-Circulen ocultando las placas del vehículo, o bien portándolas alteradas o modificadas;
+XIII. Circulen ocultando las placas del vehículo, o bien portándolas alteradas o modificadas;
 
-Cuando su conductor se encuentre en notorio estado de ebriedad o influjo de drogas;
+XIV. Cuando su conductor se encuentre en notorio estado de ebriedad o influjo de drogas;
 
-Cuando circulen utilizando cromática, torretas o sirenas de unidades de vehículos de emergencia, patrullas o servicio público, sin la autorización correspondiente; sin perjuicio de las sanciones que procedan conforme a otras disposiciones;
+XV. Cuando circulen utilizando cromática, torretas o sirenas de unidades de vehículos de emergencia, patrullas o servicio público, sin la autorización correspondiente; sin perjuicio de las sanciones que procedan conforme a otras disposiciones;
 
-Cuando sean utilizados para Impartir clases de manejo sin contar con el permiso correspondiente, y
+XVI. Cuando sean utilizados para Impartir clases de manejo sin contar con el permiso correspondiente, y
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 5 DE DICIEMBRE DE 2014*
 
-Por no portar en el parabrisas el engomado con chip de radiofrecuencia y no tener su comprobante de inscripción o actualización emitido por el Registro Público Vehicular del Estado, o teniendo el chip no pueda ser leído con los dispositivos RFID o porque se detecte que ha sido dañado intencionalmente para impedir la lectura.
+XVII. Por no portar en el parabrisas el engomado con chip de radiofrecuencia y no tener su comprobante de inscripción o actualización emitido por el Registro Público Vehicular del Estado, o teniendo el chip no pueda ser leído con los dispositivos RFID o porque se detecte que ha sido dañado intencionalmente para impedir la lectura.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 22 DE OCTUBRE DE 2025*
 
-Por no portar en el vehículo una o ambas placas de manera visible en los lugares destinados por el fabricante para tal uso. Si el vehículo no cuenta con un lugar destinado por el fabricante para la portación de una o ambas placas, la persona propietaria o poseedora deberá realizar las adecuaciones necesarias para instalar las placas metálicas en un lugar visible al exterior del vehículo, en las posiciones previstas por la normatividad aplicable, garantizando su visibilidad e identificación permanente; y
+XVIII. Por no portar en el vehículo una o ambas placas de manera visible en los lugares destinados por el fabricante para tal uso. Si el vehículo no cuenta con un lugar destinado por el fabricante para la portación de una o ambas placas, la persona propietaria o poseedora deberá realizar las adecuaciones necesarias para instalar las placas metálicas en un lugar visible al exterior del vehículo, en las posiciones previstas por la normatividad aplicable, garantizando su visibilidad e identificación permanente; y
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 22 DE OCTUBRE DE 2025*
 
-En los demás casos que señale esta Ley y su Reglamento.
+XIX. En los demás casos que señale esta Ley y su Reglamento.
 
 *REFORMADO, P.O. 11 DE JULIO DE 2022*
 
@@ -660,21 +660,21 @@ Así mismo, coordinaran con las dependencias y entidades correspondientes, el di
 
 Los programas de educación vial que se impartan deben referirse cuando menos, a los siguientes temas:
 
-Vialidad;
+I. Vialidad;
 
-Normas básicas para el peatón;
+II. Normas básicas para el peatón;
 
-Normas básicas para el conductor;
+III. Normas básicas para el conductor;
 
-Prevención de accidentes de tránsito;
+IV. Prevención de accidentes de tránsito;
 
-Señalización o dispositivo para el control de tránsito;
+V. Señalización o dispositivo para el control de tránsito;
 
-Primeros auxilios;
+VI. Primeros auxilios;
 
-Educación ambiental en relación con el tránsito de vehículos; y
+VII. Educación ambiental en relación con el tránsito de vehículos; y
 
-Nociones de mecánica automotriz.
+VIII. Nociones de mecánica automotriz.
 
 ###### Artículo 56.
 
@@ -722,57 +722,57 @@ Para volvérsele a otorgar el permiso se deberán subsanar previamente las irreg
 
 El Ejecutivo del Estado, en el Reglamento de esta ley, establecerá la clasificación que corresponda a los vehículos que deban registrarse, la cual se realizará con base en los siguientes criterios:
 
-Por su peso, en ligeros o pesados;
+I. Por su peso, en ligeros o pesados;
 
-Por su tipo, en;
+II. Por su tipo, en;
 
-Bicicletas y triciclos;
+a) Bicicletas y triciclos;
 
-Bicimotos hasta de cincuenta centímetros cúbicos;
+b) Bicimotos hasta de cincuenta centímetros cúbicos;
 
 *[N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE INCISO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.]*
 
 *REFORMADO, P.O. 12 DE SEPTIEMBRE DE 2016*
 
-Motocicletas, motonetas, cuatrimotos de más de cincuenta centímetros cúbicos y motocicletas adaptadas para personas con discapacidad;
+c) Motocicletas, motonetas, cuatrimotos de más de cincuenta centímetros cúbicos y motocicletas adaptadas para personas con discapacidad;
 
-Triciclos automotores;
+d) Triciclos automotores;
 
-Automóviles;
+e) Automóviles;
 
-Camionetas;
+f) Camionetas;
 
-Vehículos de transporte colectivo;
+g) Vehículos de transporte colectivo;
 
-Camiones unitarios;
+h) Camiones unitarios;
 
-Remolques y semirremolques; y
+i) Remolques y semirremolques; y
 
-Diversos.
+j) Diversos.
 
-Por su naturaleza, en:
+III. Por su naturaleza, en:
 
-De fuerza motriz;
+a) De fuerza motriz;
 
-De propulsión humana;
+b) De propulsión humana;
 
-De tracción animal;
+c) De tracción animal;
 
-Equipo especial movible.- aquél que no se encuentra comprendido en los artículos anteriores y que en forma eventual transita sobre las vías públicas;
+d) Equipo especial movible.- aquél que no se encuentra comprendido en los artículos anteriores y que en forma eventual transita sobre las vías públicas;
 
 *ADICIONADO, P.O. 8 DE JUNIO DE 2026*
 
-Vehículos de movilidad personal eléctricos: son bicicletas, patinetas o scooters eléctricos, segways, así como, otros dispositivos de tracción eléctrica análogos, que utilicen como medio para transportar a personas de un sitio determinado de origen a otro determinado o determinable por el usuario.
+e) Vehículos de movilidad personal eléctricos: son bicicletas, patinetas o scooters eléctricos, segways, así como, otros dispositivos de tracción eléctrica análogos, que utilicen como medio para transportar a personas de un sitio determinado de origen a otro determinado o determinable por el usuario.
 
-Por el servicio que prestan, en:
+IV. Por el servicio que prestan, en:
 
-De servicio particular;
+a) De servicio particular;
 
-De servicios (sic) privado;
+b) De servicios (sic) privado;
 
-De servicio mercantil; y
+c) De servicio mercantil; y
 
-De servicio público.
+d) De servicio público.
 
 En el Reglamento se podrán establecer las subclasificaciones necesarias, de conformidad con las características propias de cada tipo de vehículos.
 
@@ -846,15 +846,15 @@ El reglamento de esta ley establecerá el procedimiento para dar cumplimiento al
 
 Las placas de circulación para transitar en el Estado son:
 
-De servicio particular;
+I. De servicio particular;
 
-De servicio público;
+II. De servicio público;
 
-De demostración;
+III. De demostración;
 
-De vehículos de emergencias; y
+IV. De vehículos de emergencias; y
 
-Distintivas de personas con capacidades diferentes.
+V. Distintivas de personas con capacidades diferentes.
 
 El reglamento de esta ley determinara todo lo concerniente al proceso de matriculación de vehículos.
 
@@ -870,27 +870,27 @@ Estará a cargo de la Secretaría de Protección y Seguridad Ciudadana el Regist
 
 El Registro Público de Tránsito se integrará cuando menos por los siguientes rubros:
 
-Licencias y permisos de conducir;
+I. Licencias y permisos de conducir;
 
-Vehículos matriculados en el Estado;
+II. Vehículos matriculados en el Estado;
 
-Alta de vehículos nuevos en el padrón vehicular;
+III. Alta de vehículos nuevos en el padrón vehicular;
 
-Alta de vehículos usados en el padrón vehicular, provenientes de las entidades federativas, así como de procedencia extranjera; en estos últimos, la Secretaría antes de autorizar el trámite podrá realizar consultas ante las instancias competentes para corroborar la legal estancia en el país de los mismos;
+IV. Alta de vehículos usados en el padrón vehicular, provenientes de las entidades federativas, así como de procedencia extranjera; en estos últimos, la Secretaría antes de autorizar el trámite podrá realizar consultas ante las instancias competentes para corroborar la legal estancia en el país de los mismos;
 
-Baja de vehículos del padrón vehicular;
+V. Baja de vehículos del padrón vehicular;
 
-Reposición de tarjeta de circulación, de calcomanía o de placas de circulación;
+VI. Reposición de tarjeta de circulación, de calcomanía o de placas de circulación;
 
-Cambio de propietario, domicilio o motor;
+VII. Cambio de propietario, domicilio o motor;
 
-Permiso para circular sin placas, tarjeta de circulación o calcomanía;
+VIII. Permiso para circular sin placas, tarjeta de circulación o calcomanía;
 
-Registro de incidentes de tránsito, de infracciones, sanciones y delitos;
+IX. Registro de incidentes de tránsito, de infracciones, sanciones y delitos;
 
-Registro de operadores no aptos y de aquellos solicitantes de permisos o licencias para conducir que se encuentren en la misma situación; y
+X. Registro de operadores no aptos y de aquellos solicitantes de permisos o licencias para conducir que se encuentren en la misma situación; y
 
-Todos los demás que se establezcan en el Reglamento de esta ley.
+XI. Todos los demás que se establezcan en el Reglamento de esta ley.
 
 ### Título SEXTO · DE LAS VIALIDADES
 
@@ -900,21 +900,21 @@ Todos los demás que se establezcan en el Reglamento de esta ley.
 
 La vialidad y el tránsito en el Estado, se sujetarán a lo previsto en esta Ley, los reglamentos que de ella emanen y demás disposiciones aplicables, y a las políticas establecidas por la administración pública estatal y municipal, de acuerdo con las siguientes bases:
 
-La aplicación de políticas que tiendan a una mejor utilización de vialidad, así como del tránsito de personas y vehículos;
+I. La aplicación de políticas que tiendan a una mejor utilización de vialidad, así como del tránsito de personas y vehículos;
 
-Las limitaciones y restricciones que se establezcan con objeto de preservar el ambiente y salvaguardar el orden público en la vialidad;
+II. Las limitaciones y restricciones que se establezcan con objeto de preservar el ambiente y salvaguardar el orden público en la vialidad;
 
-Las limitaciones y restricciones que se establezcan para el tránsito de vehículos en la vialidad, con objeto de mejorar la circulación y salvaguardar la seguridad de personas;
+III. Las limitaciones y restricciones que se establezcan para el tránsito de vehículos en la vialidad, con objeto de mejorar la circulación y salvaguardar la seguridad de personas;
 
-El registro de vehículos, la expedición de identificación de los mismos, control de la infraestructura, servicios y elementos inherentes o incorporados a la vialidad, bajo la vigilancia, verificación y supervisión de las autoridades competentes, a fin de que reúnan las condiciones y requisitos que establezcan las disposiciones jurídicas y administrativas aplicables;
+IV. El registro de vehículos, la expedición de identificación de los mismos, control de la infraestructura, servicios y elementos inherentes o incorporados a la vialidad, bajo la vigilancia, verificación y supervisión de las autoridades competentes, a fin de que reúnan las condiciones y requisitos que establezcan las disposiciones jurídicas y administrativas aplicables;
 
-La determinación de lineamientos para permitir el aprovechamiento de la vialidad, siempre y cuando, se cumpla con las disposiciones aplicables en materia de construcción y diseño, así como las medidas de seguridad para el tránsito de vehículos y peatones;
+V. La determinación de lineamientos para permitir el aprovechamiento de la vialidad, siempre y cuando, se cumpla con las disposiciones aplicables en materia de construcción y diseño, así como las medidas de seguridad para el tránsito de vehículos y peatones;
 
-La verificación que realicen los centros autorizados sobre emisión de contaminantes, a vehículos automotores;
+VI. La verificación que realicen los centros autorizados sobre emisión de contaminantes, a vehículos automotores;
 
-El retiro de la vialidad de los vehículos y objetos que ilícitamente obstaculicen, limiten o impidan el uso adecuado de la vialidad o pongan en peligro el tránsito de personas o vehículos; y
+VII. El retiro de la vialidad de los vehículos y objetos que ilícitamente obstaculicen, limiten o impidan el uso adecuado de la vialidad o pongan en peligro el tránsito de personas o vehículos; y
 
-La determinación de lineamientos para permitir el estacionamiento de vehículos en la vialidad y fuera de ella, de acuerdo con el uso de suelo autorizado y las disposiciones aplicables en materia de construcción, así como las medidas de auxilio, protección civil y emergencia que se adopten en relación con el tránsito de vehículos o peatones, en situaciones de fuerza mayor, caso fortuito, accidentes o alteración del orden público.
+VIII. La determinación de lineamientos para permitir el estacionamiento de vehículos en la vialidad y fuera de ella, de acuerdo con el uso de suelo autorizado y las disposiciones aplicables en materia de construcción, así como las medidas de auxilio, protección civil y emergencia que se adopten en relación con el tránsito de vehículos o peatones, en situaciones de fuerza mayor, caso fortuito, accidentes o alteración del orden público.
 
 ###### Artículo 74.
 
@@ -934,15 +934,15 @@ En caso de duda respecto a la jurisdicción de alguna vía pública, las autorid
 
 Las vías públicas en lo referente a la vialidad se clasifican en:
 
-Vías de tránsito vehicular: Espacio físico destinado exclusivamente al tránsito de vehículos; considerado como componente de la vialidad:
+I. Vías de tránsito vehicular: Espacio físico destinado exclusivamente al tránsito de vehículos; considerado como componente de la vialidad:
 
-Vías primarias: Espacio físico cuya función es facilitar el flujo del tránsito vehicular continuo o controlado por semáforo, entre distintas zonas del lugar, de extensa longitud y con volúmenes de tránsito considerables;
+a) Vías primarias: Espacio físico cuya función es facilitar el flujo del tránsito vehicular continuo o controlado por semáforo, entre distintas zonas del lugar, de extensa longitud y con volúmenes de tránsito considerables;
 
 1\. Vía de circulación continua: vía primaria cuyas entradas y salidas están situadas en puntos específicos, cuentan con carriles de aceleración y desaceleración; en algunos casos, cuentan con calles laterales de servicio a ambos lados de los arroyos centrales separados por camellones, flujo vehicular continuo.
 
 2\. Vía periférica: vía primaria de circulación continua perimetral, dispuestas en anillos concéntricos que intercomunican la estructura vial en general.
 
-Vías secundarias: espacio físico cuya función es facultar el flujo del tránsito vehicular no continuo, que puede o no ser controlado por semáforos entre distintas zonas de la ciudad:
+b) Vías secundarias: espacio físico cuya función es facultar el flujo del tránsito vehicular no continuo, que puede o no ser controlado por semáforos entre distintas zonas de la ciudad:
 
 1\. Avenida secundaria o calle colectora: Vía secundaria que liga las vías primarias con las calles locales; tiene características geométricas más reducidas, pueden tener un tránsito intenso de corto recorrido, movimientos de vueltas, estacionamiento, ascenso y descenso de pasaje, carga y descarga y acceso a las propiedades colindantes;
 
@@ -954,27 +954,27 @@ Vías secundarias: espacio físico cuya función es facultar el flujo del tráns
 
 5\. Terracería: Vía secundaria abierta a la circulación vehicular y que no cuenta con ningún tipo de recubrimiento.
 
-Vías de tránsito peatonal: Conjunto de espacios que integran el uso de suelo, destinándolo al tránsito de personas y alojamiento de instalaciones o mobiliario urbano y por lo tanto en ellos, no debe circular ningún tipo de vehículo:
+II. Vías de tránsito peatonal: Conjunto de espacios que integran el uso de suelo, destinándolo al tránsito de personas y alojamiento de instalaciones o mobiliario urbano y por lo tanto en ellos, no debe circular ningún tipo de vehículo:
 
-Calle peatonal: tiene como función el permitir el desplazamiento libre y autónomo de las personas, dando acceso directo a las propiedades colindantes, a espacios abiertos, a sitios de gran concentración de personas, pueden ser exclusivas de una zona de interés histórico o turístico;
+a) Calle peatonal: tiene como función el permitir el desplazamiento libre y autónomo de las personas, dando acceso directo a las propiedades colindantes, a espacios abiertos, a sitios de gran concentración de personas, pueden ser exclusivas de una zona de interés histórico o turístico;
 
-Acera: Vía peatonal de la corona de una calle destinada al tránsito de personas, generalmente comprendida entre la vía de circulación de vehículos y el alineamiento de las propiedades;
+b) Acera: Vía peatonal de la corona de una calle destinada al tránsito de personas, generalmente comprendida entre la vía de circulación de vehículos y el alineamiento de las propiedades;
 
-Pasaje: Vía peatonal cubierta en el interior de un predio, con circulación exclusivamente para peatones;
+c) Pasaje: Vía peatonal cubierta en el interior de un predio, con circulación exclusivamente para peatones;
 
-Andador: Vía peatonal de dimensiones reducidas que puede estar rodeada de áreas verdes, de uso exclusivo para peatones;
+d) Andador: Vía peatonal de dimensiones reducidas que puede estar rodeada de áreas verdes, de uso exclusivo para peatones;
 
-Camellón: Espacio construido para dividir dos vialidades, sean o no del mismo sentido de circulación;
+e) Camellón: Espacio construido para dividir dos vialidades, sean o no del mismo sentido de circulación;
 
-Portal: Vía peatonal de circulación cubierta y abierta lateralmente, exclusivamente para peatones; y
+f) Portal: Vía peatonal de circulación cubierta y abierta lateralmente, exclusivamente para peatones; y
 
-Paso peatonal: espacio en el cual los peatones tienen derecho de paso sobre las vías de tránsito vehicular, pueden consistir en elevaciones de la propia vialidad o en espacios sombreados que se caracterizan por sus rayas longitudinales paralelas al flujo del tráfico, alternando un color claro y uno oscuro, puede ser controlado mediante semáforo, pero en todo caso el peatón tiene derecho de preferencia y es obligación de los conductores el detenerse y permitir el cruce.
+g) Paso peatonal: espacio en el cual los peatones tienen derecho de paso sobre las vías de tránsito vehicular, pueden consistir en elevaciones de la propia vialidad o en espacios sombreados que se caracterizan por sus rayas longitudinales paralelas al flujo del tráfico, alternando un color claro y uno oscuro, puede ser controlado mediante semáforo, pero en todo caso el peatón tiene derecho de preferencia y es obligación de los conductores el detenerse y permitir el cruce.
 
-Ciclo vías: Vía pública exclusiva para circulación en bicicleta:
+III. Ciclo vías: Vía pública exclusiva para circulación en bicicleta:
 
-Ciclo vías confinadas: Ciclo vía confinada en las fajas separadoras de las vías primarias; y
+a) Ciclo vías confinadas: Ciclo vía confinada en las fajas separadoras de las vías primarias; y
 
-Ciclo vías secundarias: Ciclo vía diseñada en cualquier vía pública, sin estar confinada propiamente.
+b) Ciclo vías secundarias: Ciclo vía diseñada en cualquier vía pública, sin estar confinada propiamente.
 
 ###### Artículo 76.
 
@@ -1002,83 +1002,83 @@ Están sujetas a las disposiciones de este apartado, las personas físicas o mor
 
 En materia de planeación y diseño de vialidades de los centros de población las atribuciones del Estado, a través de la Secretaría de Desarrollo Territorial, Urbano y Obras Públicas serán:
 
-Elaborar el Programa Sectorial de Vialidad del Estado en coordinación con los Ayuntamientos y en el seno de la Comisión Estatal de Vialidad;
+I. Elaborar el Programa Sectorial de Vialidad del Estado en coordinación con los Ayuntamientos y en el seno de la Comisión Estatal de Vialidad;
 
-Gestionar la publicación en el Periódico Oficial del Estado, e inscripción de los programas sectoriales de vialidad que expidan las autoridades competentes, en el Registro Público de la Propiedad y del Comercio;
+II. Gestionar la publicación en el Periódico Oficial del Estado, e inscripción de los programas sectoriales de vialidad que expidan las autoridades competentes, en el Registro Público de la Propiedad y del Comercio;
 
-Participar y opinar en la elaboración, ejecución, control, modificación, actualización y evaluación de los Programas Sectoriales de Vialidad para los centros de población;
+III. Participar y opinar en la elaboración, ejecución, control, modificación, actualización y evaluación de los Programas Sectoriales de Vialidad para los centros de población;
 
-Asesorar a los ayuntamientos, y en su caso a solicitud de los mismos formular los estudios, proyectos y presupuestos para construcción y evaluación de obras de vialidad;
+IV. Asesorar a los ayuntamientos, y en su caso a solicitud de los mismos formular los estudios, proyectos y presupuestos para construcción y evaluación de obras de vialidad;
 
-Promover en coordinación con los Ayuntamientos, la adquisición de derechos de vía para la construcción de vialidades futuras conforme a los programas de desarrollo urbano; y
+V. Promover en coordinación con los Ayuntamientos, la adquisición de derechos de vía para la construcción de vialidades futuras conforme a los programas de desarrollo urbano; y
 
-Las demás que le otorgue esta Ley y disposiciones aplicables.
+VI. Las demás que le otorgue esta Ley y disposiciones aplicables.
 
 ###### Artículo 81.
 
 Los Ayuntamientos tendrán las siguientes atribuciones en materia de planeación y diseño de vialidades en los centros de población:
 
-Participar y opinar en la elaboración, ejecución, control, modificación, actualización y evaluación del Programa Sectorial de Vialidad del Estado;
+I. Participar y opinar en la elaboración, ejecución, control, modificación, actualización y evaluación del Programa Sectorial de Vialidad del Estado;
 
-Formular, aprobar, ejecutar, y evaluar los Programas Sectoriales de Vialidad en el ámbito de su jurisdicción;
+II. Formular, aprobar, ejecutar, y evaluar los Programas Sectoriales de Vialidad en el ámbito de su jurisdicción;
 
-Asegurar la congruencia de los programas a que se refiere la fracción II de este artículo, con el Programa Sectorial de Vialidad del Estado, haciendo al efecto las proposiciones que estimen pertinentes;
+III. Asegurar la congruencia de los programas a que se refiere la fracción II de este artículo, con el Programa Sectorial de Vialidad del Estado, haciendo al efecto las proposiciones que estimen pertinentes;
 
-Gestionar la publicación en el Periódico Oficial del Estado y el registro de los Programas Sectoriales de Vialidad de su jurisdicción en el Registro Público de la Propiedad y del Comercio;
+IV. Gestionar la publicación en el Periódico Oficial del Estado y el registro de los Programas Sectoriales de Vialidad de su jurisdicción en el Registro Público de la Propiedad y del Comercio;
 
-Otorgar o negar autorizaciones o licencias de construcción en base a lo dispuesto por esta ley, los reglamentos derivados de ella y demás disposiciones aplicables.; (sic)
+V. Otorgar o negar autorizaciones o licencias de construcción en base a lo dispuesto por esta ley, los reglamentos derivados de ella y demás disposiciones aplicables.; (sic)
 
-Expedir los reglamentos y las disposiciones administrativas que fueren necesarias, de conformidad con esta ley;
+VI. Expedir los reglamentos y las disposiciones administrativas que fueren necesarias, de conformidad con esta ley;
 
-Las demás que les otorguen la presente ley y disposiciones legales relativas.
+VII. Las demás que les otorguen la presente ley y disposiciones legales relativas.
 
 ###### Artículo 82.
 
 La planeación, diseño y regulación de las acciones en materia de vialidad de los centros de población se efectuará a través de:
 
-El sistema de Programas de la Planeación Urbana señalados en el articulo 10 de la Ley de Asentamientos Humanos del Estado de Campeche; y
+I. El sistema de Programas de la Planeación Urbana señalados en el articulo 10 de la Ley de Asentamientos Humanos del Estado de Campeche; y
 
-Los programas, proyectos y normas técnicas de carácter sectorial en materia de vialidad como:
+II. Los programas, proyectos y normas técnicas de carácter sectorial en materia de vialidad como:
 
-El Programa Estatal de Vialidad;
+a) El Programa Estatal de Vialidad;
 
-Los Programas sectoriales de vialidad de jurisdicción municipal;
+b) Los Programas sectoriales de vialidad de jurisdicción municipal;
 
-Los Programas y Proyectos de Estructura Vial de centros de población;
+c) Los Programas y Proyectos de Estructura Vial de centros de población;
 
-Los programas, proyectos y normas técnicas para la infraestructura vial que de esta ley se deriven para: ingeniería de tránsito de vialidades, trazo geométrico de vialidades, proyecto de derecho de vía, programa y proyecto de estacionamientos, programa de ciclo vías y calles peatonales.
+d) Los programas, proyectos y normas técnicas para la infraestructura vial que de esta ley se deriven para: ingeniería de tránsito de vialidades, trazo geométrico de vialidades, proyecto de derecho de vía, programa y proyecto de estacionamientos, programa de ciclo vías y calles peatonales.
 
 ###### Artículo 83.
 
 Los Programas Sectoriales de Vialidad que apliquen en la jurisdicción municipal contendrán como mínimo:
 
-La determinación de los elementos, componentes o acciones que sean materia del programa;
+I. La determinación de los elementos, componentes o acciones que sean materia del programa;
 
-La referencia al Sistema de Programas de la Planeación Urbana y de todos aquellos de los que derivan;
+II. La referencia al Sistema de Programas de la Planeación Urbana y de todos aquellos de los que derivan;
 
-La integración del proyecto con la estructura urbana;
+III. La integración del proyecto con la estructura urbana;
 
-Las políticas y los objetivos que se persiguen;
+IV. Las políticas y los objetivos que se persiguen;
 
-La descripción del área o sector al que aplican;
+V. La descripción del área o sector al que aplican;
 
-La problemática que presenta y el diagnóstico estratégico;
+VI. La problemática que presenta y el diagnóstico estratégico;
 
-El establecimiento de derechos de vía y servicios públicos;
+VII. El establecimiento de derechos de vía y servicios públicos;
 
-Las especificaciones y normas técnicas relativas al diseño, operación y modificación de los espacios destinados a las vías públicas;
+VIII. Las especificaciones y normas técnicas relativas al diseño, operación y modificación de los espacios destinados a las vías públicas;
 
-Los esquemas de optimización en la operación de los sistemas de transporte de pasajeros y de carga que apliquen en la zona;
+IX. Los esquemas de optimización en la operación de los sistemas de transporte de pasajeros y de carga que apliquen en la zona;
 
-La programación de la cartera de proyectos estratégicos, acciones, proyectos, obras o servicios, señalando las etapas y condiciones para su ejercicio;
+X. La programación de la cartera de proyectos estratégicos, acciones, proyectos, obras o servicios, señalando las etapas y condiciones para su ejercicio;
 
-En general, las medidas e instrumentos para la sujeción de los programas;
+XI. En general, las medidas e instrumentos para la sujeción de los programas;
 
-Los estudios económicos, financieros y fiscales preliminares, cuando por las características del proyecto se requieran;
+XII. Los estudios económicos, financieros y fiscales preliminares, cuando por las características del proyecto se requieran;
 
-Las obligaciones y responsabilidades de las autoridades y de los usuarios, en su caso; y
+XIII. Las obligaciones y responsabilidades de las autoridades y de los usuarios, en su caso; y
 
-Las memorias descriptivas de los proyectos ejecutivos de desarrollo.
+XIV. Las memorias descriptivas de los proyectos ejecutivos de desarrollo.
 
 ###### Artículo 84.
 
@@ -1098,17 +1098,17 @@ Los municipios en sus respectivos reglamentos establecerán el procedimiento a s
 
 Para el análisis de la solicitud a que se refiere el artículo anterior, la autoridad correspondiente tomará en consideración entre otros los siguientes aspectos:
 
-Compatibilidad con los programas de la Planeación Urbana;
+I. Compatibilidad con los programas de la Planeación Urbana;
 
-Usos de suelo autorizados;
+II. Usos de suelo autorizados;
 
-Destino de la obra;
+III. Destino de la obra;
 
-Distribución y densidad de población en la zona;
+IV. Distribución y densidad de población en la zona;
 
-La estructura vial y el sistema de transporte de la zona; y
+V. La estructura vial y el sistema de transporte de la zona; y
 
-Las afectaciones a otras redes de infraestructura.
+VI. Las afectaciones a otras redes de infraestructura.
 
 ###### Artículo 88.
 
@@ -1134,15 +1134,15 @@ Las autoridades de la administración pública estatal y municipal dentro del á
 
 La incorporación de infraestructura y elementos a la vialidad se sujetará a las siguientes prioridades:
 
-Los necesarios para proporcionar servicios públicos a la población;
+I. Los necesarios para proporcionar servicios públicos a la población;
 
-Los relacionados con la señalización vial y la nomenclatura;
+II. Los relacionados con la señalización vial y la nomenclatura;
 
-Los que menos afecten, obstaculicen u obstruyan su uso adecuado;
+III. Los que menos afecten, obstaculicen u obstruyan su uso adecuado;
 
-Los relacionados con la publicidad y la preservación del entorno; y
+IV. Los relacionados con la publicidad y la preservación del entorno; y
 
-Los demás elementos susceptibles legal y materialmente de incorporación.
+V. Los demás elementos susceptibles legal y materialmente de incorporación.
 
 ###### Artículo 93.
 
@@ -1160,21 +1160,21 @@ Los particulares únicamente podrán incorporar elementos a la vialidad, previa 
 
 Las autorizaciones para la incorporación de elementos a la vialidad, se otorgarán a las personas físicas o morales que reúnan los siguientes requisitos:
 
-Presentar solicitud por escrito, especificando las características, dimensiones y especificaciones del elemento a incorporar;
+I. Presentar solicitud por escrito, especificando las características, dimensiones y especificaciones del elemento a incorporar;
 
-En caso de las personas morales, acreditar su existencia legal y la personalidad jurídica vigente del representante o apoderado;
+II. En caso de las personas morales, acreditar su existencia legal y la personalidad jurídica vigente del representante o apoderado;
 
-Presentar fotografías, diagramas o fichas técnicas del elemento, según corresponda;
+III. Presentar fotografías, diagramas o fichas técnicas del elemento, según corresponda;
 
-Exhibir un croquis de localización del lugar exacto en el que se pretende ubicar el elemento;
+IV. Exhibir un croquis de localización del lugar exacto en el que se pretende ubicar el elemento;
 
-Indicar la naturaleza del elemento y la finalidad de su incorporación a la vialidad;
+V. Indicar la naturaleza del elemento y la finalidad de su incorporación a la vialidad;
 
-Mencionar el número de elementos similares incorporados por el solicitante en la demarcación territorial de que se trate;
+VI. Mencionar el número de elementos similares incorporados por el solicitante en la demarcación territorial de que se trate;
 
-Acreditar el pago de los derechos correspondientes; y
+VII. Acreditar el pago de los derechos correspondientes; y
 
-Demostrar el cumplimiento de los demás requisitos establecidos en las disposiciones jurídicas y administrativas aplicables.
+VIII. Demostrar el cumplimiento de los demás requisitos establecidos en las disposiciones jurídicas y administrativas aplicables.
 
 ###### Artículo 96.
 
@@ -1202,31 +1202,31 @@ Si existiere algún inconveniente legal o material para el refrendo de la autori
 
 Se consideran causas de extinción de las autorizaciones, las siguientes:
 
-Vencimiento del término o del refrendo, si dentro de los diez días hábiles previos a la conclusión de la vigencia, no se presenta el pago respectivo;
+I. Vencimiento del término o del refrendo, si dentro de los diez días hábiles previos a la conclusión de la vigencia, no se presenta el pago respectivo;
 
-Renuncia del titular;
+II. Renuncia del titular;
 
-Desaparición de su finalidad, del bien u objeto de la autorización o modificación de las condiciones bajo las cuales fue otorgado;
+III. Desaparición de su finalidad, del bien u objeto de la autorización o modificación de las condiciones bajo las cuales fue otorgado;
 
-Revocación;
+IV. Revocación;
 
-Las que se especifiquen en el documento que materialice la autorización; y
+V. Las que se especifiquen en el documento que materialice la autorización; y
 
-Las señaladas en las disposiciones jurídicas y administrativas aplicables.
+VI. Las señaladas en las disposiciones jurídicas y administrativas aplicables.
 
 ###### Artículo 101.
 
 Son causas de revocación de las autorizaciones:
 
-El incumplimiento por parte del titular de la autorización, de cualquiera de las obligaciones que se establezcan en el mismo;
+I. El incumplimiento por parte del titular de la autorización, de cualquiera de las obligaciones que se establezcan en el mismo;
 
-Enajenar de cualquier forma los derechos en ellos conferidos, sin la aprobación previa y por escrito de la autoridad municipal;
+II. Enajenar de cualquier forma los derechos en ellos conferidos, sin la aprobación previa y por escrito de la autoridad municipal;
 
-No cubrir las indemnizaciones por daños causados a terceros, con motivo del elemento que ampare la autorización;
+III. No cubrir las indemnizaciones por daños causados a terceros, con motivo del elemento que ampare la autorización;
 
-Cuando se exhiba documentación apócrifa o se proporcionen informes o datos falsos; y
+IV. Cuando se exhiba documentación apócrifa o se proporcionen informes o datos falsos; y
 
-Cuando el Titular se haya hecho acreedor a dos sanciones en un periodo de un año, por incumplir cualquiera de las obligaciones o condiciones establecidas en esta Ley, en la autorización o en las disposiciones jurídicas y administrativas aplicables.
+V. Cuando el Titular se haya hecho acreedor a dos sanciones en un periodo de un año, por incumplir cualquiera de las obligaciones o condiciones establecidas en esta Ley, en la autorización o en las disposiciones jurídicas y administrativas aplicables.
 
 ###### Artículo 102.
 
@@ -1242,15 +1242,15 @@ Para la incorporación de infraestructura, servicios o elementos a la vialidad p
 
 La constancia de autorización se otorgará a las dependencias y entidades de la administración pública una vez cubiertos los siguientes requisitos:
 
-Documento que exprese las características, dimensiones y especificaciones del elemento a incorporar;
+I. Documento que exprese las características, dimensiones y especificaciones del elemento a incorporar;
 
-Presentar fotografías, diagramas o fichas técnicas del elemento, según corresponda;
+II. Presentar fotografías, diagramas o fichas técnicas del elemento, según corresponda;
 
-Exhibir un croquis de localización del lugar exacto en el que se pretende ubicar el elemento, especificando todos y cada uno de los elementos adicionales con que cuenta la vía al momento de la solicitud, en una longitud o diámetro de un kilómetro, respectivamente;
+III. Exhibir un croquis de localización del lugar exacto en el que se pretende ubicar el elemento, especificando todos y cada uno de los elementos adicionales con que cuenta la vía al momento de la solicitud, en una longitud o diámetro de un kilómetro, respectivamente;
 
-Indicar la naturaleza del elemento y la finalidad de su incorporación a la vialidad; y
+IV. Indicar la naturaleza del elemento y la finalidad de su incorporación a la vialidad; y
 
-Mencionar el número de elementos similares incorporados por la dependencia, institución o entidad solicitante, en la demarcación territorial de que se trate.
+V. Mencionar el número de elementos similares incorporados por la dependencia, institución o entidad solicitante, en la demarcación territorial de que se trate.
 
 ###### Artículo 105.
 
@@ -1272,13 +1272,13 @@ Cuando se realice alguna modificación o incorporación de infraestructura o ser
 
 Los elementos, servicios e infraestructura incorporados a la vialidad serán retirados de ésta, por las siguientes causas:
 
-No contar con la autorización legalmente expedida para el efecto;
+I. No contar con la autorización legalmente expedida para el efecto;
 
-Cuando los elementos o infraestructura provoquen daños a terceros, impliquen un riesgo inminente o algún peligro para la población;
+II. Cuando los elementos o infraestructura provoquen daños a terceros, impliquen un riesgo inminente o algún peligro para la población;
 
-En el caso de que habiendo requerido legalmente al titular de la autorización, no se hubiese retirado en los plazos correspondientes; y
+III. En el caso de que habiendo requerido legalmente al titular de la autorización, no se hubiese retirado en los plazos correspondientes; y
 
-Cuando se alteren en cualquier forma las condiciones de otorgamiento de la autorización, el diseño, estructura y/o construcción original de los elementos o infraestructura, sin autorización expresa y por escrito de la autoridad municipal.
+IV. Cuando se alteren en cualquier forma las condiciones de otorgamiento de la autorización, el diseño, estructura y/o construcción original de los elementos o infraestructura, sin autorización expresa y por escrito de la autoridad municipal.
 
 ###### Artículo 109.
 
@@ -1340,19 +1340,19 @@ Para estacionar un vehículo en la vía pública deben observarse las disposicio
 
 El Reglamento de esta Ley contendrá las disposiciones relativas al estacionamiento de vehículos, considerando por lo menos los siguientes rubros:
 
-Orientación del vehiculo en el sentido de la circulación, excepto cuando esté ordenado el estacionarse en batería, así como sitios permitidos en calles y avenidas, distancia entre vehículos y de estos con relación a vías de transito peatonal;
+I. Orientación del vehiculo en el sentido de la circulación, excepto cuando esté ordenado el estacionarse en batería, así como sitios permitidos en calles y avenidas, distancia entre vehículos y de estos con relación a vías de transito peatonal;
 
-Supuestos de prohibición para estacionar vehículos de uso particular;
+II. Supuestos de prohibición para estacionar vehículos de uso particular;
 
-Supuestos de prohibición para estacionar vehículos de transporte público;
+III. Supuestos de prohibición para estacionar vehículos de transporte público;
 
-Áreas de estacionamiento para motocicletas, las cuales se acomodarán en batería;
+IV. Áreas de estacionamiento para motocicletas, las cuales se acomodarán en batería;
 
 *REFORMADA, P.O. 13 DE MAYO DE 2025*
 
-Estacionamiento de vehículos de los que desciendan o asciendan personas con discapacidad o personas de movilidad limitada; y
+V. Estacionamiento de vehículos de los que desciendan o asciendan personas con discapacidad o personas de movilidad limitada; y
 
-Los demás que se consideren necesarios.
+VI. Los demás que se consideren necesarios.
 
 *ADICIONADO, P.O. 13 DE MAYO DE 2025*
 
@@ -1430,13 +1430,13 @@ Para la imposición de las sanciones derivadas de la trasgresión de las disposi
 
 Las infracciones a la presente ley, en materia de tránsito y control vehicular serán sancionadas por la autoridad vial estatal o municipal competente, dependiendo de su gravedad, mediante:
 
-Amonestación;
+I. Amonestación;
 
-Retiro de la circulación del vehículo, mediante su aseguramiento y posterior retención en los lugares destinados para tal efecto por la autoridad de tránsito;
+II. Retiro de la circulación del vehículo, mediante su aseguramiento y posterior retención en los lugares destinados para tal efecto por la autoridad de tránsito;
 
-Sanción económica, por un importe de cuatro a cincuenta días de salario mínimo general diario vigente en la capital del Estado; y
+III. Sanción económica, por un importe de cuatro a cincuenta días de salario mínimo general diario vigente en la capital del Estado; y
 
-Cancelación o suspensión de la licencia o permiso para conducir.
+IV. Cancelación o suspensión de la licencia o permiso para conducir.
 
 *REFORMADO, P.O. 11 DE JULIO DE 2022*
 
@@ -1464,15 +1464,15 @@ La elaboración del catálogo de sanciones aplicables corresponde a los Municipi
 
 Las infracciones cometidas en contravención de lo previsto en esta Ley respecto con la incorporación de elementos a la vialidad, se sancionarán conforme a lo siguiente:
 
-A las personas que incorporen elementos a la vialidad, sin contar con la autorización, se le impondrá una multa de treinta a cincuenta días de salario mínimo vigente y el retiro de los mismos;
+I. A las personas que incorporen elementos a la vialidad, sin contar con la autorización, se le impondrá una multa de treinta a cincuenta días de salario mínimo vigente y el retiro de los mismos;
 
-A las personas que no retiren los elementos incorporados a la vialidad, habiendo transcurrido el plazo otorgado por la autoridad municipal, se les impondrá una multa de dieciséis a treinta días de salario mínimo vigente y el pago de los gastos de ejecución;
+II. A las personas que no retiren los elementos incorporados a la vialidad, habiendo transcurrido el plazo otorgado por la autoridad municipal, se les impondrá una multa de dieciséis a treinta días de salario mínimo vigente y el pago de los gastos de ejecución;
 
-A las personas que le den un uso inadecuado, obstruyan o limiten la nomenclatura o señalización vial, se les impondrá una multa de treinta a cincuenta días de salario mínimo vigente;
+III. A las personas que le den un uso inadecuado, obstruyan o limiten la nomenclatura o señalización vial, se les impondrá una multa de treinta a cincuenta días de salario mínimo vigente;
 
-A las personas que dañen, deterioren o destruyan la nomenclatura o señalización vial, se les impondrá una multa de treinta a cincuenta días de salario mínimo vigente; y
+IV. A las personas que dañen, deterioren o destruyan la nomenclatura o señalización vial, se les impondrá una multa de treinta a cincuenta días de salario mínimo vigente; y
 
-A las personas que habiendo sido requeridas, se nieguen a proporcionar la documentación, datos, información y demás elementos inherentes a la autorización de incorporación de elementos a la vialidad, se le impondrá una multa de treinta a cincuenta días de salario mínimo vigente y el retiro de los mismos.
+V. A las personas que habiendo sido requeridas, se nieguen a proporcionar la documentación, datos, información y demás elementos inherentes a la autorización de incorporación de elementos a la vialidad, se le impondrá una multa de treinta a cincuenta días de salario mínimo vigente y el retiro de los mismos.
 
 Las sanciones que se señalan en este capítulo, se aplicarán sin perjuicio de la responsabilidad civil o penal que resulten de la comisión de la infracción.
 

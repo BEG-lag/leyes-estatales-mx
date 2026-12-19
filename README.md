@@ -15,7 +15,6 @@ Las leyes federales no están aquí: viven en [leyes-mx](https://github.com/BEG-
 
 - **No están todas las leyes de cada estado.** Hay entre 9 y 13 por entidad.
 - **Casi no hay historial.** Es el texto a la fecha en que se consultó (`captured`, en el encabezado). Sólo se guarda la versión anterior cuando la reforma publicada aún no rige.
-- **Faltan números de fracción e inciso en 325 textos.** El contenido está completo, pero sin las etiquetas «I.» o «a)». En los 24 revisados el 19-12-2026 ya están.
 - **No se cotejaron contra el periódico oficial.** La numeración de los artículos se revisó en los 349: en 26 falta algún número y en 41 hay alguno repetido.
 
 ## ¿Están vigentes?

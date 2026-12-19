@@ -33,17 +33,17 @@ La Hacienda Pública de los Municipios del Estado de Campeche, para cubrir los g
 
 Son autoridades fiscales en los Municipios del Estado de Campeche, las siguientes:
 
-Los HH. Ayuntamientos;
+I. Los HH. Ayuntamientos;
 
-Los Presidentes Municipales;
+II. Los Presidentes Municipales;
 
-Los Tesoreros Municipales;
+III. Los Tesoreros Municipales;
 
-Los Titulares de los Organismos Operadores de Agua Potable;
+IV. Los Titulares de los Organismos Operadores de Agua Potable;
 
-El servidor público encargado del área de ingresos, en aquellos municipios en que exista;
+V. El servidor público encargado del área de ingresos, en aquellos municipios en que exista;
 
-Los Servidores Públicos que las Leyes determinen
+VI. Los Servidores Públicos que las Leyes determinen
 
 ###### Artículo 3.
 
@@ -51,21 +51,21 @@ Los Servidores Públicos que las Leyes determinen
 
 Son atribuciones del Presidente Municipal:
 
-Ordenar la baja de establecimientos comerciales, industriales o de prestación de servicios en los casos en que se omita el aviso de clausura, por muerte o ausencia de los contribuyentes, debiendo recaer acuerdo escrito fundado y motivado sobre el particular;
+I. Ordenar la baja de establecimientos comerciales, industriales o de prestación de servicios en los casos en que se omita el aviso de clausura, por muerte o ausencia de los contribuyentes, debiendo recaer acuerdo escrito fundado y motivado sobre el particular;
 
-Condonar parcialmente las multas por infracciones a las disposiciones fiscales, debiendo recaer acuerdo escrito debidamente motivado sobre el particular;
+II. Condonar parcialmente las multas por infracciones a las disposiciones fiscales, debiendo recaer acuerdo escrito debidamente motivado sobre el particular;
 
-Condonar las multas administrativas, únicamente cuando el infractor sea persona insolvente o cuando la infracción sea leve y no haya mediado mala fe, ni intención de eludir las obligaciones correspondientes;
+III. Condonar las multas administrativas, únicamente cuando el infractor sea persona insolvente o cuando la infracción sea leve y no haya mediado mala fe, ni intención de eludir las obligaciones correspondientes;
 
-Delegar facultades a los servidores públicos del Ayuntamiento, para el despacho y vigilancia de los asuntos que sean de su competencia;
+IV. Delegar facultades a los servidores públicos del Ayuntamiento, para el despacho y vigilancia de los asuntos que sean de su competencia;
 
-Autorizar la matanza de ganado, aves y otras especies, fuera de los rastros municipales;
+V. Autorizar la matanza de ganado, aves y otras especies, fuera de los rastros municipales;
 
-Otorgar las licencias para funcionamiento de giros;
+VI. Otorgar las licencias para funcionamiento de giros;
 
-Acordar la revocación de licencias de funcionamiento de giros; y
+VII. Acordar la revocación de licencias de funcionamiento de giros; y
 
-Las demás que le otorguen las leyes y reglamentos.
+VIII. Las demás que le otorguen las leyes y reglamentos.
 
 ###### Artículo 4.
 
@@ -73,41 +73,41 @@ Las demás que le otorguen las leyes y reglamentos.
 
 Son atribuciones del Tesorero Municipal:
 
-Efectuar la recaudación y cobro de impuestos, derechos, productos, aprovechamientos, participaciones, fondos de aportaciones federales, convenios, transferencias, asignaciones, subsidios y otras ayudas e ingresos derivados de financiamientos;
+I. Efectuar la recaudación y cobro de impuestos, derechos, productos, aprovechamientos, participaciones, fondos de aportaciones federales, convenios, transferencias, asignaciones, subsidios y otras ayudas e ingresos derivados de financiamientos;
 
-Encomendar, previo acuerdo del Presidente Municipal, la recepción de pago de los ingresos a otros organismos gubernamentales o a instituciones autorizadas;
+II. Encomendar, previo acuerdo del Presidente Municipal, la recepción de pago de los ingresos a otros organismos gubernamentales o a instituciones autorizadas;
 
-Vigilar el cumplimiento de las disposiciones contenidas en las leyes fiscales municipales, y en especial, para ordenar:
+III. Vigilar el cumplimiento de las disposiciones contenidas en las leyes fiscales municipales, y en especial, para ordenar:
 
-Se verifique que los contribuyentes municipales cumplan correctamente las disposiciones fiscales municipales y, en caso que omitan total o parcialmente el cumplimiento de las mismas, se proceda a hacer efectivo cobro de lo omitido, sin perjuicio de las sanciones a que haya lugar;
+a. Se verifique que los contribuyentes municipales cumplan correctamente las disposiciones fiscales municipales y, en caso que omitan total o parcialmente el cumplimiento de las mismas, se proceda a hacer efectivo cobro de lo omitido, sin perjuicio de las sanciones a que haya lugar;
 
-La práctica de auditorías a los contribuyentes, así como la obtención de los datos e informes que tengan relación con el objeto de las mismas;
+b. La práctica de auditorías a los contribuyentes, así como la obtención de los datos e informes que tengan relación con el objeto de las mismas;
 
-Se exija, en el domicilio de los contribuyentes, la exhibición de los elementos comprobatorios de sus operaciones; y
+c. Se exija, en el domicilio de los contribuyentes, la exhibición de los elementos comprobatorios de sus operaciones; y
 
-Se efectúen toda clase de investigaciones con los datos, informes o documentos solicitados a los contribuyentes o a los terceros;
+d. Se efectúen toda clase de investigaciones con los datos, informes o documentos solicitados a los contribuyentes o a los terceros;
 
-Imponer las multas derivadas de infracciones a las disposiciones fiscales;
+IV. Imponer las multas derivadas de infracciones a las disposiciones fiscales;
 
-En los casos de rebeldía de los propietarios, inscribir en los padrones o registros municipales los giros gravados por esta ley, cuyo ocultamiento motive omisión del pago de impuestos o derechos;
+V. En los casos de rebeldía de los propietarios, inscribir en los padrones o registros municipales los giros gravados por esta ley, cuyo ocultamiento motive omisión del pago de impuestos o derechos;
 
-Ordenar la clausura de los establecimientos, en los términos legales y reglamentarios;
+VI. Ordenar la clausura de los establecimientos, en los términos legales y reglamentarios;
 
-Ordenar se intervengan las taquillas de cualquier diversión o espectáculo público, cuando los sujetos pasivos no cumplan con las disposiciones que señala esta ley;
+VII. Ordenar se intervengan las taquillas de cualquier diversión o espectáculo público, cuando los sujetos pasivos no cumplan con las disposiciones que señala esta ley;
 
-Delegar facultades a servidores públicos de la Tesorería para el despacho y vigilancia de los asuntos que sean de su competencia;
+VIII. Delegar facultades a servidores públicos de la Tesorería para el despacho y vigilancia de los asuntos que sean de su competencia;
 
-Determinar la existencia de obligaciones fiscales, dar las bases para su liquidación o fijarlas en cantidad líquida; cerciorarse del cumplimiento de las disposiciones fiscales y comprobar la comisión de infracciones a dichas disposiciones, para tal efecto, podrá ordenar:
+IX. Determinar la existencia de obligaciones fiscales, dar las bases para su liquidación o fijarlas en cantidad líquida; cerciorarse del cumplimiento de las disposiciones fiscales y comprobar la comisión de infracciones a dichas disposiciones, para tal efecto, podrá ordenar:
 
-Practicar revisiones en el establecimiento o dependencias de los sujetos pasivos, de los responsables solidarios, de los responsables objetivos y de los terceros;
+a) Practicar revisiones en el establecimiento o dependencias de los sujetos pasivos, de los responsables solidarios, de los responsables objetivos y de los terceros;
 
-Se proceda a la verificación física, clasificación, valuación o comprobación de toda clase de bienes;
+b) Se proceda a la verificación física, clasificación, valuación o comprobación de toda clase de bienes;
 
-Se solicite de los sujetos pasivos, responsables solidarios, responsables objetivos o terceros, datos o informes relacionados con el cumplimiento de las disposiciones fiscales;
+c) Se solicite de los sujetos pasivos, responsables solidarios, responsables objetivos o terceros, datos o informes relacionados con el cumplimiento de las disposiciones fiscales;
 
-Se recabe de los servidores públicos y de los fedatarios, los informes y datos que posean, con motivo de sus funciones;
+d) Se recabe de los servidores públicos y de los fedatarios, los informes y datos que posean, con motivo de sus funciones;
 
-Emplear cualquiera de los siguientes medios de apremio, que se juzguen eficaces, para hacer cumplir sus determinaciones:
+e) Emplear cualquiera de los siguientes medios de apremio, que se juzguen eficaces, para hacer cumplir sus determinaciones:
 
 *REFORMADO, P.O. 23 DE DICIEMBRE DE 2014*
 
@@ -117,11 +117,11 @@ Emplear cualquiera de los siguientes medios de apremio, que se juzguen eficaces,
 
 3\. La denuncia ante el Ministerio Público, para la consignación respectiva, por desobediencia a un mandato legítimo de autoridad competente;
 
-Se embarguen precautoriamente los bienes, el establecimiento o la negociación, cuando el contribuyente no atienda tres requerimientos de la autoridad, por una misma omisión. El embargo quedará sin efectos, cuando el contribuyente cumpla con la obligación de que se trate, o dos meses después de practicado el embargo, si la obligación no es cumplida y las autoridades fiscales no inician el ejercicio de sus facultades de comprobación;
+f) Se embarguen precautoriamente los bienes, el establecimiento o la negociación, cuando el contribuyente no atienda tres requerimientos de la autoridad, por una misma omisión. El embargo quedará sin efectos, cuando el contribuyente cumpla con la obligación de que se trate, o dos meses después de practicado el embargo, si la obligación no es cumplida y las autoridades fiscales no inician el ejercicio de sus facultades de comprobación;
 
-Allegarse las pruebas necesarias, para denunciar al Ministerio Público la posible comisión de delitos fiscales o, en su caso, para formular la querella respectiva. Las actuaciones que practique el personal autorizado de la Tesorería Municipal, tendrá el mismo valor probatorio que la ley relativa concede a las actas de la Policía Judicial; la propia Tesorería, a través de los agentes hacendarios que designe; será coadyuvante del Ministerio Público, en los términos del Código de Procedimientos Penales, y
+g) Allegarse las pruebas necesarias, para denunciar al Ministerio Público la posible comisión de delitos fiscales o, en su caso, para formular la querella respectiva. Las actuaciones que practique el personal autorizado de la Tesorería Municipal, tendrá el mismo valor probatorio que la ley relativa concede a las actas de la Policía Judicial; la propia Tesorería, a través de los agentes hacendarios que designe; será coadyuvante del Ministerio Público, en los términos del Código de Procedimientos Penales, y
 
-Las demás que le otorguen otras leyes o disposiciones fiscales.
+X. Las demás que le otorguen otras leyes o disposiciones fiscales.
 
 *ADICIONADO, P.O. 26 DE DICIEMBRE DE 2012*
 
@@ -151,9 +151,9 @@ Los ingresos que se establecen en este ordenamiento, se regularán por lo establ
 
 El pago de los impuestos, derechos, productos, y aprovechamientos se hará en la Tesorería Municipal de cada H. Ayuntamiento, salvo cuando la ley disponga expresamente otra cosa observándose las reglas siguientes:
 
-Tratándose de pagos mensuales y bimestrales se efectuarán en los primeros quince días de cada mes o bimestre siguiente al en que se genere el crédito; y
+I. Tratándose de pagos mensuales y bimestrales se efectuarán en los primeros quince días de cada mes o bimestre siguiente al en que se genere el crédito; y
 
-Fuera de los casos anteriores y a falta de disposición expresa, los demás ingresos se causarán y enterarán al efectuarse el acto que causa el tributo o al solicitarse o recibirse el servicio respectivo.
+II. Fuera de los casos anteriores y a falta de disposición expresa, los demás ingresos se causarán y enterarán al efectuarse el acto que causa el tributo o al solicitarse o recibirse el servicio respectivo.
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 18 DE ENERO DE 2021*
 
@@ -269,11 +269,11 @@ Los lineamientos establecidos en la presente Ley no son limitativos de las facul
 
 Son leyes fiscales del Municipio:
 
-La presente ley;
+I. La presente ley;
 
-La Ley de Ingresos de cada Municipio; y
+II. La Ley de Ingresos de cada Municipio; y
 
-Las leyes y demás disposiciones de carácter hacendario, aplicables en el Municipio.
+III. Las leyes y demás disposiciones de carácter hacendario, aplicables en el Municipio.
 
 ###### Artículo 20.
 
@@ -313,19 +313,19 @@ Igualmente será objeto del Impuesto Predial, la propiedad o posesión de bienes
 
 Son sujetos de este impuesto:
 
-Los propietarios, copropietarios y condóminos de predios;
+I. Los propietarios, copropietarios y condóminos de predios;
 
-Los fideicomitentes y los fideicomisarios, según el caso;
+II. Los fideicomitentes y los fideicomisarios, según el caso;
 
-Quienes tengan la posesión a título de dueño o útil, de predios;
+III. Quienes tengan la posesión a título de dueño o útil, de predios;
 
-Las entidades paraestatales que por cualquier título se encuentren en posesión de bienes inmuebles del dominio público propiedad de la Federación, Estado y Municipios, así como las personas físicas y morales que por cualquier título se encuentren en posesión de bienes inmuebles del dominio público propiedad de la Federación, Estado y Municipios
+IV. Las entidades paraestatales que por cualquier título se encuentren en posesión de bienes inmuebles del dominio público propiedad de la Federación, Estado y Municipios, así como las personas físicas y morales que por cualquier título se encuentren en posesión de bienes inmuebles del dominio público propiedad de la Federación, Estado y Municipios
 
-Los poseedores de bienes vacantes, mientras los detenten;
+V. Los poseedores de bienes vacantes, mientras los detenten;
 
-Los usufructuarios; y
+VI. Los usufructuarios; y
 
-Los posesionarios de predios ejidales.
+VII. Los posesionarios de predios ejidales.
 
 ###### Artículo 24.
 
@@ -333,13 +333,13 @@ Los posesionarios de predios ejidales.
 
 Son solidariamente responsables del pago del impuesto predial:
 
-Los promitentes vendedores, quienes vendan con reserva de dominio o con sujeción a condición;
+I. Los promitentes vendedores, quienes vendan con reserva de dominio o con sujeción a condición;
 
-Los nudos propietarios;
+II. Los nudos propietarios;
 
-Los fideicomitentes, mientras sean poseedores del predio objeto del fideicomiso, o los fideicomisarios que tengan posesión del predio, aún cuando todavía no se les transmita la propiedad; y
+III. Los fideicomitentes, mientras sean poseedores del predio objeto del fideicomiso, o los fideicomisarios que tengan posesión del predio, aún cuando todavía no se les transmita la propiedad; y
 
-Los funcionarios, notarios y empleados públicos que autoricen algún acto jurídico o den trámite a algún documento, sin que se haya cubierto el pago de este impuesto o sus accesorios, independientemente de las sanciones que procedan en su contra.
+IV. Los funcionarios, notarios y empleados públicos que autoricen algún acto jurídico o den trámite a algún documento, sin que se haya cubierto el pago de este impuesto o sus accesorios, independientemente de las sanciones que procedan en su contra.
 
 ##### Sección TERCERA · DE LA BASE
 
@@ -605,15 +605,15 @@ Previo a la aplicación de la tarifa señalada en este artículo para la determi
 
 *REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
 
-Es la única propiedad raíz de un jubilado, pensionado, discapacitado o adulto mayor;
+a. Es la única propiedad raíz de un jubilado, pensionado, discapacitado o adulto mayor;
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2011*
 
-Éste lo destina para habitarlo por sí; y
+b. Éste lo destina para habitarlo por sí; y
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2011*
 
-Su valor no exceda de 8,500 veces el salario mínimo general diario vigente en la entidad.
+c. Su valor no exceda de 8,500 veces el salario mínimo general diario vigente en la entidad.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2011*
 
@@ -697,13 +697,13 @@ Es objeto de este impuesto la adquisición de vehículos de motor usados en gene
 
 Para los efectos de este artículo se considerará adquisición de vehículos:
 
-Toda transmisión onerosa de la propiedad sobre vehículos de motor aún en la que exista reserva de dominio;
+I. Toda transmisión onerosa de la propiedad sobre vehículos de motor aún en la que exista reserva de dominio;
 
-Las adquisiciones por donación, legado, cesión de derechos, la aportación a una sociedad o asociación y con motivo de un sorteo o rifa;
+II. Las adquisiciones por donación, legado, cesión de derechos, la aportación a una sociedad o asociación y con motivo de un sorteo o rifa;
 
-Las adjudicaciones aun cuando se realicen por el acreedor y la dación en pago; y
+III. Las adjudicaciones aun cuando se realicen por el acreedor y la dación en pago; y
 
-La permuta en la cual se considerará que se efectúan dos adquisiciones.
+IV. La permuta en la cual se considerará que se efectúan dos adquisiciones.
 
 Para los efectos de este capítulo, se entiende por vehículo de motor usado aquél cuya propiedad sea transferida por segunda o ulteriores manos.
 
@@ -747,11 +747,11 @@ El pago de este impuesto deberá efectuarse en las oficinas recaudadoras corresp
 
 Para los efectos del pago, los sujetos de este impuesto están obligados a exhibir ante la oficina recaudadora correspondiente los siguientes documentos:
 
-Factura original con una copia que ampare la propiedad del vehículo;
+I. Factura original con una copia que ampare la propiedad del vehículo;
 
-Comprobante de pago de placas de circulación y tenencia del año en curso; y
+II. Comprobante de pago de placas de circulación y tenencia del año en curso; y
 
-Comprobante de domicilio original con una copia.
+III. Comprobante de domicilio original con una copia.
 
 Las oficinas recaudadoras al recibir el pago expedirán el comprobante respectivo para hacer constar que el impuesto ha sido cubierto.
 
@@ -773,11 +773,11 @@ Para efectos de cambio de placas del automotor, así como para realizar los refr
 
 Son sujetos responsables solidarios de este impuesto:
 
-Los funcionarios o empleados públicos que autoricen cualquier trámite relacionado con los vehículos de motor gravados por este impuesto, sin haberse cerciorado de su pago;
+I. Los funcionarios o empleados públicos que autoricen cualquier trámite relacionado con los vehículos de motor gravados por este impuesto, sin haberse cerciorado de su pago;
 
-El adquirente de vehículos de motor por endosos anteriores; y
+II. El adquirente de vehículos de motor por endosos anteriores; y
 
-Los comisionistas o intermediarios que intervengan en las adquisiciones.
+III. Los comisionistas o intermediarios que intervengan en las adquisiciones.
 
 Tienen obligación los adjudicantes de vehículos de motor, de endosar la factura a la persona o sociedad a la que se adjudique señalando la fecha en que esto suceda; en caso de no hacerlo incurrirán en responsabilidad solidaria, estando facultada la autoridad a cobrar indistintamente a ambos el impuesto correspondiente.
 
@@ -807,9 +807,9 @@ Son sujetos de este impuesto las personas físicas, morales o unidades económic
 
 Responden solidariamente del pago de este impuesto:
 
-Los propietarios o poseedores de establecimientos en los que permanente u ocasionalmente por cualquier acto o contrato se autorice a personas sujetas de este impuesto para que exploten los giros señalados en el artículos 42 de esta Ley, a menos que den aviso de la celebración del contrato; y
+I. Los propietarios o poseedores de establecimientos en los que permanente u ocasionalmente por cualquier acto o contrato se autorice a personas sujetas de este impuesto para que exploten los giros señalados en el artículos 42 de esta Ley, a menos que den aviso de la celebración del contrato; y
 
-Los funcionarios que tengan a su cargo el otorgamiento de permisos o licencias para la celebración de espectáculos públicos, cuando no efectúen el aviso a la oficina recaudadora, de las autorizaciones que otorguen; a más tardar el día anterior al que vaya a realizarse o a principiar la explotación de las actividades o eventos.
+II. Los funcionarios que tengan a su cargo el otorgamiento de permisos o licencias para la celebración de espectáculos públicos, cuando no efectúen el aviso a la oficina recaudadora, de las autorizaciones que otorguen; a más tardar el día anterior al que vaya a realizarse o a principiar la explotación de las actividades o eventos.
 
 ##### Sección TERCERA · DE LA BASE
 
@@ -835,9 +835,9 @@ El impuesto sobre espectáculos públicos se calculará aplicando a la base dete
 
 El pago de este impuesto deberá realizarse en la Tesorería Municipal correspondiente al domicilio del contribuyente o al lugar donde el espectáculo se realice, dentro de los siguientes plazos:
 
-Cuando la explotación de espectáculos públicos se realice permanente en establecimientos fijos, será a más tardar el día quince del mes siguiente al en que se hubiesen percibido los ingresos objeto del gravamen; y
+I. Cuando la explotación de espectáculos públicos se realice permanente en establecimientos fijos, será a más tardar el día quince del mes siguiente al en que se hubiesen percibido los ingresos objeto del gravamen; y
 
-Cuando se trate de contribuyentes eventuales, al término de la función, liquidarán el impuesto, por conducto del interventor que al efecto designe la Tesorería Municipal.
+II. Cuando se trate de contribuyentes eventuales, al término de la función, liquidarán el impuesto, por conducto del interventor que al efecto designe la Tesorería Municipal.
 
 En el caso del párrafo anterior, la Tesorería Municipal podrá autorizar al contribuyente de que se trate, para enterar del impuesto causado, al siguiente día hábil de aquél en que se celebre la actividad o función.
 
@@ -849,11 +849,11 @@ En el caso del párrafo anterior, la Tesorería Municipal podrá autorizar al co
 
 Los contribuyentes de este impuesto tienen además, las siguientes obligaciones:
 
-Presentarse ante la Tesorería Municipal en su caso, para llenar la solicitud para la obtención de su licencia de funcionamiento, haciendo uso de las formas aprobadas y proporcionando los requisitos que en ella se requieran, mínimo el día anterior al que vayan a dar principio a la explotación de los espectáculos;
+a) Presentarse ante la Tesorería Municipal en su caso, para llenar la solicitud para la obtención de su licencia de funcionamiento, haciendo uso de las formas aprobadas y proporcionando los requisitos que en ella se requieran, mínimo el día anterior al que vayan a dar principio a la explotación de los espectáculos;
 
-Presentar avisos de cambio de giro o domicilio, suspensión de actividades, traspaso o clausura ante las autoridades mencionadas en el párrafo que antecede previamente a la fecha en que ocurran tales actos o circunstancias;
+b) Presentar avisos de cambio de giro o domicilio, suspensión de actividades, traspaso o clausura ante las autoridades mencionadas en el párrafo que antecede previamente a la fecha en que ocurran tales actos o circunstancias;
 
-Cuando los espectáculos públicos se realicen en forma eventual, o no cuenten con establecimiento fijo deberán:
+c) Cuando los espectáculos públicos se realicen en forma eventual, o no cuenten con establecimiento fijo deberán:
 
 1\) Presentar un informe ante la Tesorería Municipal en su caso, que indique el periodo durante el que se realizarán los hechos o actos que originen el impuesto, a más tardar el día anterior al que se inicien;
 
@@ -861,35 +861,35 @@ Cuando los espectáculos públicos se realicen en forma eventual, o no cuenten c
 
 3\) Dar el aviso correspondiente, en los casos de ampliación del periodo de explotación, ante la Tesorería Municipal en su caso, a más tardar, el último día que comprende el aviso cuya vigencia se vaya a ampliar.
 
-En el caso de que se utilicen medios electrónicos para la expedición de boletos o control de asistencia a los eventos, o espectáculos públicos, las personas físicas o jurídicas responsables de la operación de estos medios, previamente pondrán a disposición de la autoridad municipal los manuales de operación de los sistemas; y entregar al día siguiente los reportes de resultados que se les soliciten;
+d) En el caso de que se utilicen medios electrónicos para la expedición de boletos o control de asistencia a los eventos, o espectáculos públicos, las personas físicas o jurídicas responsables de la operación de estos medios, previamente pondrán a disposición de la autoridad municipal los manuales de operación de los sistemas; y entregar al día siguiente los reportes de resultados que se les soliciten;
 
-Presentar ante la Tesorería Municipal en su caso, para su resello, el boletaje y el programa que corresponda a cada función, cuando menos un día antes de que se verifiquen los espectáculos;
+e) Presentar ante la Tesorería Municipal en su caso, para su resello, el boletaje y el programa que corresponda a cada función, cuando menos un día antes de que se verifiquen los espectáculos;
 
-No vender boletos en tanto no estén resellados por las autoridades municipales;
+f) No vender boletos en tanto no estén resellados por las autoridades municipales;
 
-Permitir a los supervisores que designe el ayuntamiento o sus oficinas de recaudación municipal, la verificación y determinación del pago del impuesto, dándoles las facilidades que requieran para su cumplimiento;
+g) Permitir a los supervisores que designe el ayuntamiento o sus oficinas de recaudación municipal, la verificación y determinación del pago del impuesto, dándoles las facilidades que requieran para su cumplimiento;
 
-En general, adoptar las medidas de control que, para la correcta determinación de este impuesto, establezca la tesorería Municipal; y
+h) En general, adoptar las medidas de control que, para la correcta determinación de este impuesto, establezca la tesorería Municipal; y
 
-Este impuesto, en ningún caso, deberá ser trasladado al espectador.
+i) Este impuesto, en ningún caso, deberá ser trasladado al espectador.
 
 Quedan preferentemente afectos a garantizar el pago de este impuesto:
 
-Los bienes inmuebles en que se exploten espectáculos públicos, cuando sean propiedad de los contribuyentes de este impuesto; y
+a) Los bienes inmuebles en que se exploten espectáculos públicos, cuando sean propiedad de los contribuyentes de este impuesto; y
 
-El equipo y las instalaciones que se utilicen en el mencionado espectáculo.
-
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2013*
-
-Presentar dictamen emitido por la dirección de protección civil municipal.
+b) El equipo y las instalaciones que se utilicen en el mencionado espectáculo.
 
 *ADICIONADO, P.O. 26 DE DICIEMBRE DE 2013*
 
-Clase de diversión o espectáculo
+j) Presentar dictamen emitido por la dirección de protección civil municipal.
 
 *ADICIONADO, P.O. 26 DE DICIEMBRE DE 2013*
 
-Ubicación del inmueble y predio en que se va a efectuar y nombre del propietario del mismo
+k) Clase de diversión o espectáculo
+
+*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2013*
+
+l) Ubicación del inmueble y predio en que se va a efectuar y nombre del propietario del mismo
 
 *ADICIONADO, P.O. 26 DE DICIEMBRE DE 2013*
 
@@ -907,11 +907,11 @@ Es objeto de este impuesto la percepción de ingresos dentro del territorio de l
 
 Para los efectos de este impuesto, se considera percibido el ingreso dentro del territorio de los Municipios del Estado:
 
-ICuando (sic) en él se presten o surtan efectos de hecho o de derecho los servicios profesionales de medicina a que se refiere este artículo;
+I. ICuando (sic) en él se presten o surtan efectos de hecho o de derecho los servicios profesionales de medicina a que se refiere este artículo;
 
-ICuando (sic) quién cubra los ingresos gravables resida en el Territorio de los Municipios del Estado; o
+II. ICuando (sic) quién cubra los ingresos gravables resida en el Territorio de los Municipios del Estado; o
 
-Cuando el domicilio del contribuyente se encuentre en el Territorio de los Municipios del Estado, siempre que no sea la casa en que habite, a menos que en la misma preste sus servicios de manera habitual.
+III. Cuando el domicilio del contribuyente se encuentre en el Territorio de los Municipios del Estado, siempre que no sea la casa en que habite, a menos que en la misma preste sus servicios de manera habitual.
 
 ##### Sección SEGUNDA · DE LOS SUJETOS
 
@@ -959,11 +959,11 @@ Los profesionistas de la medicina, dentistas y médicos en todas sus especialida
 
 Los sujetos de este impuesto están obligados a:
 
-Empadronarse en la Tesorería Municipal del lugar de su domicilio una vez iniciadas sus actividades, haciendo uso de las formas oficiales aprobadas;
+I. Empadronarse en la Tesorería Municipal del lugar de su domicilio una vez iniciadas sus actividades, haciendo uso de las formas oficiales aprobadas;
 
-Comunicar por escrito su cambio de domicilio; y
+II. Comunicar por escrito su cambio de domicilio; y
 
-Dar aviso de suspensión temporal o definitiva de su ejercicio profesional.
+III. Dar aviso de suspensión temporal o definitiva de su ejercicio profesional.
 
 Las obligaciones a que se refiere el presente artículo, deberán cumplirse dentro del término de quince días contados a partir de la fecha en que se sucedan los hechos generadores de las mismas.
 
@@ -985,27 +985,27 @@ Es objeto de este impuesto, el traslado del dominio, de la propiedad o de los de
 
 Para efectos de este artículo, se entiende que existe traslado de dominio o de derechos de propiedad o copropiedad de bienes inmuebles siempre que se realice:
 
-Todo acto por el que se transmita la propiedad, incluyendo la donación, la que ocurra por causa de muerte y la aportación a toda clase de asociaciones o sociedades, a excepción de las que se realicen al constituirse la copropiedad o la sociedad conyugal siempre que sean inmuebles propiedad de los copropietarios o de los cónyuges;
+I. Todo acto por el que se transmita la propiedad, incluyendo la donación, la que ocurra por causa de muerte y la aportación a toda clase de asociaciones o sociedades, a excepción de las que se realicen al constituirse la copropiedad o la sociedad conyugal siempre que sean inmuebles propiedad de los copropietarios o de los cónyuges;
 
-La compraventa en la que el vendedor se reserva la propiedad, aun cuando la transferencia de ésta opere con posterioridad;
+II. La compraventa en la que el vendedor se reserva la propiedad, aun cuando la transferencia de ésta opere con posterioridad;
 
-La promesa de adquirir, cuando se pacte que el futuro comprador entrará en posesión de los bienes o que el futuro vendedor recibirá el precio de la venta, o parte de él, antes de que se celebre el contrato prometido;
+III. La promesa de adquirir, cuando se pacte que el futuro comprador entrará en posesión de los bienes o que el futuro vendedor recibirá el precio de la venta, o parte de él, antes de que se celebre el contrato prometido;
 
-La cesión de derechos del comprador o del futuro comprador en los casos de las fracciones II y III que antecede, respectivamente;
+IV. La cesión de derechos del comprador o del futuro comprador en los casos de las fracciones II y III que antecede, respectivamente;
 
-La fusión de sociedades;
+V. La fusión de sociedades;
 
-La dación en pago y la liquidación, reducción de capital, pago en especie de remanentes utilidades o dividendos de asociaciones o sociedades civiles o mercantiles;
+VI. La dación en pago y la liquidación, reducción de capital, pago en especie de remanentes utilidades o dividendos de asociaciones o sociedades civiles o mercantiles;
 
-La constitución de usufructo o su acrecentamiento, transmisión de la nuda propiedad, así como la extinción del usufructo;
+VII. La constitución de usufructo o su acrecentamiento, transmisión de la nuda propiedad, así como la extinción del usufructo;
 
-Usucapión o Prescripción positiva;
+VIII. Usucapión o Prescripción positiva;
 
-La cesión de derechos del heredero, legatario o copropietario en la parte relativa y en proporción a los inmuebles; cuando entre los bienes de la sucesión haya inmuebles, en la parte relativa y en proporción a éstos;
+IX. La cesión de derechos del heredero, legatario o copropietario en la parte relativa y en proporción a los inmuebles; cuando entre los bienes de la sucesión haya inmuebles, en la parte relativa y en proporción a éstos;
 
 Se entenderá como cesión de derechos la renuncia de la herencia o legado efectuada después de la declaratoria de herederos o legatarios.
 
-Enajenación a través del fideicomiso, en los términos siguientes:
+X. Enajenación a través del fideicomiso, en los términos siguientes:
 
 1\. En el caso en que el fideicomitente designa o se obliga a designar fideicomisario diverso de él y siempre que no tenga derecho a readquirir del fiduciario los bienes;
 
@@ -1013,23 +1013,23 @@ Enajenación a través del fideicomiso, en los términos siguientes:
 
 3\. La cesión de los derechos que se tengan sobre los bienes afectos al fideicomiso, en cualquiera de los siguientes momentos:
 
-En el acto en que el fideicomisario designado ceda sus derechos o dé instrucciones al fiduciario para que transmita la propiedad de los bienes a un tercero. En estos casos, se considerará que el fideicomisario adquiere los bienes en el acto de su designación y que los enajena en el momento de ceder sus derechos o de dar dichas instrucciones; y
+a) En el acto en que el fideicomisario designado ceda sus derechos o dé instrucciones al fiduciario para que transmita la propiedad de los bienes a un tercero. En estos casos, se considerará que el fideicomisario adquiere los bienes en el acto de su designación y que los enajena en el momento de ceder sus derechos o de dar dichas instrucciones; y
 
-En el acto en que el fideicomitente ceda sus derechos, si entre éstos se incluye el de que los bienes se transmitan a su favor;
+b) En el acto en que el fideicomitente ceda sus derechos, si entre éstos se incluye el de que los bienes se transmitan a su favor;
 
-La división, liquidación de la copropiedad o de la sociedad conyugal o legal, por lo que se refiere a los excedentes del valor que le correspondería a la porción de cada copropietario o cónyuge;
+XI. La división, liquidación de la copropiedad o de la sociedad conyugal o legal, por lo que se refiere a los excedentes del valor que le correspondería a la porción de cada copropietario o cónyuge;
 
 *REFORMADA, P.O. 23 DE DICIEMBRE DE 2014*
 
-Las transmisiones de la propiedad realizadas en procedimientos judiciales o administrativos.
+XII. Las transmisiones de la propiedad realizadas en procedimientos judiciales o administrativos.
 
-La constitución y transmisión del derecho de superficie;
+XIII. La constitución y transmisión del derecho de superficie;
 
-Cualquier otro acto o contrato por el que se transmitan bienes inmuebles o derechos sobre los mismos.
+XIV. Cualquier otro acto o contrato por el que se transmitan bienes inmuebles o derechos sobre los mismos.
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2013*
 
-La cancelación y revocación de los traslados previamente tramitados.
+XV. La cancelación y revocación de los traslados previamente tramitados.
 
 Tratándose de permutas, se considerará que se efectúan dos adquisiciones.
 
@@ -1043,33 +1043,33 @@ En la determinación de la base del impuesto sobre adquisición de inmuebles, se
 
 *REFORMADA, P.O. 23 DE DICIEMBRE DE 2014*
 
-Será base del impuesto el valor catastral actualizado con los valores unitarios vigentes en la fecha de causación.
+I. Será base del impuesto el valor catastral actualizado con los valores unitarios vigentes en la fecha de causación.
 
-(DEROGADA, P.O. 23 DE DICIEMBRE DE 2014)
+II. (DEROGADA, P.O. 23 DE DICIEMBRE DE 2014)
 
-(DEROGADA, P.O. 23 DE DICIEMBRE DE 2014)
+III. (DEROGADA, P.O. 23 DE DICIEMBRE DE 2014)
 
-(DEROGADA, P.O. 23 DE DICIEMBRE DE 2014)
+IV. (DEROGADA, P.O. 23 DE DICIEMBRE DE 2014)
 
-(DEROGADA, P.O. 23 DE DICIEMBRE DE 2014)
+V. (DEROGADA, P.O. 23 DE DICIEMBRE DE 2014)
 
-(DEROGADA, P.O. 23 DE DICIEMBRE DE 2014)
+VI. (DEROGADA, P.O. 23 DE DICIEMBRE DE 2014)
 
-(DEROGADA, P.O. 23 DE DICIEMBRE DE 2014)
+VII. (DEROGADA, P.O. 23 DE DICIEMBRE DE 2014)
 
 *REFORMADA, P.O. 23 DE DICIEMBRE DE 2014*
 
-En la constitución, adquisición, acrecentamiento y extinción del usufructo, del derecho de superficie o de la nuda propiedad, y en la adquisición de bienes en remate, la base de este impuesto será el valor catastral actualizado, de conformidad con la fracción I de este artículo.
+VIII. En la constitución, adquisición, acrecentamiento y extinción del usufructo, del derecho de superficie o de la nuda propiedad, y en la adquisición de bienes en remate, la base de este impuesto será el valor catastral actualizado, de conformidad con la fracción I de este artículo.
 
-Tratándose de permutas será base de este impuesto el 100% cien por ciento del valor de cada uno de los bienes permutados, determinado de conformidad con lo dispuesto en las fracciones I y II de este artículo;
+IX. Tratándose de permutas será base de este impuesto el 100% cien por ciento del valor de cada uno de los bienes permutados, determinado de conformidad con lo dispuesto en las fracciones I y II de este artículo;
 
-En los casos de transmisión o cesión de derechos hereditarios, o de disolución de copropiedad o de sociedad legal, la base del impuesto será el valor de la parte proporcional del bien o bienes que correspondan a los derechos que se transmiten o en que se incrementen las correspondientes porciones de los copropietarios o coherederos, determinado de acuerdo con lo señalado en las fracciones I y II de este artículo;
+X. En los casos de transmisión o cesión de derechos hereditarios, o de disolución de copropiedad o de sociedad legal, la base del impuesto será el valor de la parte proporcional del bien o bienes que correspondan a los derechos que se transmiten o en que se incrementen las correspondientes porciones de los copropietarios o coherederos, determinado de acuerdo con lo señalado en las fracciones I y II de este artículo;
 
-Si en la disolución de copropiedad o de la sociedad legal se recurre a la compensación de valores pecuniarios que repercuta en los inmuebles a repartir, la Tesorería Municipal estará facultada para exigir que se acredite la existencia de los mismos a efecto de determinar este impuesto;
+XI. Si en la disolución de copropiedad o de la sociedad legal se recurre a la compensación de valores pecuniarios que repercuta en los inmuebles a repartir, la Tesorería Municipal estará facultada para exigir que se acredite la existencia de los mismos a efecto de determinar este impuesto;
 
-Cuando los inmuebles que forman el patrimonio de la copropiedad o sociedad conyugal se ubiquen en distintos municipios, el excedente se cubrirá en aquél en que exista el mayor porcentaje de valor del patrimonio; y
+XII. Cuando los inmuebles que forman el patrimonio de la copropiedad o sociedad conyugal se ubiquen en distintos municipios, el excedente se cubrirá en aquél en que exista el mayor porcentaje de valor del patrimonio; y
 
-En el caso de municipios que no cuenten con tablas de valores actualizadas, el dictamen de valor se hará con base en las tablas vigentes, multiplicadas por el factor que establezcan sus respectivas leyes de ingresos.
+XIII. En el caso de municipios que no cuenten con tablas de valores actualizadas, el dictamen de valor se hará con base en las tablas vigentes, multiplicadas por el factor que establezcan sus respectivas leyes de ingresos.
 
 ##### Sección TERCERA · DE LA TASA
 
@@ -1091,25 +1091,25 @@ USUFRUCTO O NUDA PROPIEDAD.
 
 *REFORMADA, P.O. 23 DE DICIEMBRE DE 2014*
 
-Cuando se constituya o adquiera el usufructo o la nuda propiedad.
+I. Cuando se constituya o adquiera el usufructo o la nuda propiedad.
 
 ADJUDICACIÓN POR SUCESIÓN O HERENCIA.
 
-A la adjudicación de los bienes de la sucesión o a los tres años de la muerte del autor de la misma si transcurrido dicho plazo no se hubiera llevado a cabo la adjudicación, así como al cederse los derechos hereditarios o al enajenarse bienes por la sucesión.
+II. A la adjudicación de los bienes de la sucesión o a los tres años de la muerte del autor de la misma si transcurrido dicho plazo no se hubiera llevado a cabo la adjudicación, así como al cederse los derechos hereditarios o al enajenarse bienes por la sucesión.
 
 En estos dos últimos casos, el impuesto correspondiente a la adquisición por causa de muerte, se causará en el momento en que se realice la cesión o la enajenación, independientemente del que se cause por el cesionario o por el adquirente.
 
 ADJUDICACIÓN MEDIANTE FIDEICOMISO.
 
-Tratándose de adquisiciones efectuadas a través de fideicomiso, cuando se realicen los supuestos de enajenación en los términos del Código Fiscal de la Federación.
+III. Tratándose de adquisiciones efectuadas a través de fideicomiso, cuando se realicen los supuestos de enajenación en los términos del Código Fiscal de la Federación.
 
 PRESCRIPCIÓN POSITIVA.
 
-Al protocolizarse o inscribirse el reconocimiento judicial de la prescripción positiva.
+IV. Al protocolizarse o inscribirse el reconocimiento judicial de la prescripción positiva.
 
 ACTOS CON ESCRITURA O REGISTRO PÚBLICO.
 
-En los casos no previstos en las fracciones anteriores, cuando los actos de que se trate se eleven a escritura pública o se inscriban en registro público, para poder surtir efectos ante terceros en los términos del derecho común; y si no están sujetos a esta formalidad, al adquirirse el dominio conforme a las leyes.
+V. En los casos no previstos en las fracciones anteriores, cuando los actos de que se trate se eleven a escritura pública o se inscriban en registro público, para poder surtir efectos ante terceros en los términos del derecho común; y si no están sujetos a esta formalidad, al adquirirse el dominio conforme a las leyes.
 
 El contribuyente podrá pagar el impuesto por anticipado.
 
@@ -1141,11 +1141,11 @@ El enajenante responde solidariamente del impuesto que deba pagar el adquirente.
 
 No se pagará este impuesto en las adquisiciones de inmuebles que hagan:
 
-La Federación, las Entidades Federativas y los Municipios para formar parte del dominio público, a excepción de aquellos bienes que adquieran bajo cualquier título para ser utilizados por entidades paraestatales o personas físicas y morales a fines administrativos o propósito distinto a los de su objeto público;
+I. La Federación, las Entidades Federativas y los Municipios para formar parte del dominio público, a excepción de aquellos bienes que adquieran bajo cualquier título para ser utilizados por entidades paraestatales o personas físicas y morales a fines administrativos o propósito distinto a los de su objeto público;
 
-Los Partidos Políticos Nacionales, siempre y cuando dichos inmuebles sean para su propio uso;
+II. Los Partidos Políticos Nacionales, siempre y cuando dichos inmuebles sean para su propio uso;
 
-Los Arrendatarios Financieros al ejercer la opción de compra en los términos de contrato de arrendamiento financiero; y
+III. Los Arrendatarios Financieros al ejercer la opción de compra en los términos de contrato de arrendamiento financiero; y
 
 ###### Artículo 62.
 
@@ -1169,13 +1169,13 @@ Esta contribución grava los diversos documentos e instrumentos públicos y priv
 
 Son sujetos de este gravamen:
 
-El propietario del inmueble, en los actos o contratos de obra;
+I. El propietario del inmueble, en los actos o contratos de obra;
 
-Quien obtenga el beneficio, en el caso de los contratos unilaterales;
+II. Quien obtenga el beneficio, en el caso de los contratos unilaterales;
 
-El solicitante, en los casos de instrumentos notariales de índole no contractual y en los protestos; y
+III. El solicitante, en los casos de instrumentos notariales de índole no contractual y en los protestos; y
 
-Las partes en los actos o contratos e instrumentos públicos no comprendidos en las fracciones anteriores.
+IV. Las partes en los actos o contratos e instrumentos públicos no comprendidos en las fracciones anteriores.
 
 ##### Sección SEGUNDA · DE LA BASE
 
@@ -1185,11 +1185,11 @@ Las partes en los actos o contratos e instrumentos públicos no comprendidos en 
 
 La base del impuesto será:
 
-El monto, en los contratos y actos jurídicos en general, en que se estipulan obligaciones pecuniarias o reducibles a valor;
+I. El monto, en los contratos y actos jurídicos en general, en que se estipulan obligaciones pecuniarias o reducibles a valor;
 
-Si las obligaciones pecuniarias se estipulan a base de prestaciones periódicas, el impuesto se calculará sobre el monto de una anualidad; y
+II. Si las obligaciones pecuniarias se estipulan a base de prestaciones periódicas, el impuesto se calculará sobre el monto de una anualidad; y
 
-En los casos de renovación, el importe del nuevo beneficio establecido.
+III. En los casos de renovación, el importe del nuevo beneficio establecido.
 
 ##### Sección TERCERA · DEL PAGO
 
@@ -1265,7 +1265,7 @@ T AR I FA
 
 G R U P O S 1 2 3
 
-Por juego de placas de circulación, incluyendo calcomanía y tarjeta de circulación del año:
+I. Por juego de placas de circulación, incluyendo calcomanía y tarjeta de circulación del año:
 
 A. Para automóviles de servicio particular o privado 13.5
 
@@ -1283,41 +1283,41 @@ G. Para demostración y para vehículos propiedad de empresas arrendadoras 20
 
 H. Para motocicletas o motonetas 4.5
 
-Para bicicletas 1.15
+l. Para bicicletas 1.15
 
 J. Por reposición de placas se cubrirá la misma cuota que corresponda de acuerdo con los sub incisos que anteceden. Si es por extravío o robo, deberá comprobarse haber denunciado previamente el hecho ante la autoridad competente.
 
-Por otros servicios de tránsito
+II. Por otros servicios de tránsito
 
 A. Permisos para que transiten vehículos sin placas hasta por quince días 20
 
 B. Por expedición de licencias para conducir que tendrán vigencia de tres años.
 
-Para automovilistas 5
+a). Para automovilistas 5
 
-Para chofer 7
+b). Para chofer 7
 
-Para motociclistas 4
+c). Para motociclistas 4
 
-Para automovilistas de servicio público 17
+d). Para automovilistas de servicio público 17
 
-Para chofer de servicio público 17
+e). Para chofer de servicio público 17
 
-Para Motocicletas de servicio público 7
+f). Para Motocicletas de servicio público 7
 
 C. Por expedición de licencias para conducir que tendrán vigencia de seis años.
 
-Para automovilistas 10
+a). Para automovilistas 10
 
-Para chofer 14
+b). Para chofer 14
 
-Para motociclistas 8
+c). Para motociclistas 8
 
-Para automovilistas de servicio público 34
+d). Para automovilistas de servicio público 34
 
-Para chofer de servicio público 34
+e). Para chofer de servicio público 34
 
-Para Motocicletas de servicio público 14
+f). Para Motocicletas de servicio público 14
 
 D. Permiso para práctica de manejo sin licencia, hasta por quince días 20
 
@@ -1327,7 +1327,7 @@ F. Por refrendo anual de placas, que incluye calcomanía y tarjeta de circulaci�
 
 G. Por refrendo anual de placas, que incluye calcomanía y tarjeta de circulación para motocicletas, cuatrimotos, motonetas, trimotos o similares. 1
 
-Las cuotas que anteceden se efectuarán en las oficinas autorizadas al efecto.
+III. Las cuotas que anteceden se efectuarán en las oficinas autorizadas al efecto.
 
 El plazo para el pago de canje de placas de circulación y del refrendo anual a que se refiere la fracción I apartado A, B, C, D, E, F, H y fracción II apartado E y F, deberá realizarse durante el primer trimestre del año. En los demás casos dentro de los quince días hábiles siguientes a la adquisición del vehículo.
 
@@ -1335,7 +1335,7 @@ Las placas de circulación tendrán una vigencia de tres años considerando el a
 
 El plazo para el canje de placas de circulación a que se refiere la fracción I apartado I, deberá de realizarse de forma anual durante el primer trimestre del año.
 
-Para los efectos de la fracción I, previo a la solicitud de estas contraprestaciones será requisito indispensable que los contribuyentes acrediten haber cumplido con las contribuciones en materia vehicular y no tener adeudos derivadas de multas administrativas por sanciones e infracciones de tránsito y control vehicular previstas en los artículos 129 y 130 de la Ley de Vialidad, Tránsito y Control Vehicular del Estado de Campeche, y su reglamento.
+IV. Para los efectos de la fracción I, previo a la solicitud de estas contraprestaciones será requisito indispensable que los contribuyentes acrediten haber cumplido con las contribuciones en materia vehicular y no tener adeudos derivadas de multas administrativas por sanciones e infracciones de tránsito y control vehicular previstas en los artículos 129 y 130 de la Ley de Vialidad, Tránsito y Control Vehicular del Estado de Campeche, y su reglamento.
 
 ###### Artículo 74-BIS.
 
@@ -1391,7 +1391,7 @@ T A R I F A
 
 C O N C E P T O GRUPO I GRUPO 2 GRUPO 3
 
-Uso de rastro municipal para sacrificios de semovientes (por cabeza)
+I. Uso de rastro municipal para sacrificios de semovientes (por cabeza)
 
 A. Ganado Vacuno \$195.00 \$15.68 \$100 00
 
@@ -1399,13 +1399,13 @@ B. Ganado Porcino \$95.00 \$12.54 \$80.00
 
 C. Ganado caprino, equino y bovino \$80 \$8.36 \$50.00
 
-Sacrificio de aves menos de 3 kilos
+II. Sacrificio de aves menos de 3 kilos
 
 (por cabeza) \$0.50 y más de 3 kilos \$15.00 \$0.21 \$5
 
-Por sacrificio de otras especies (por cabeza) \$10.00 \$0.26 \$5
+III. Por sacrificio de otras especies (por cabeza) \$10.00 \$0.26 \$5
 
-Servicios de corrales (por cabeza por día)
+IV. Servicios de corrales (por cabeza por día)
 
 A. Ganado vacuno \$20.90 \$2.09 \$2.09
 
@@ -1413,17 +1413,17 @@ B. Ganado porcino \$15.68 \$1.05 \$1.05
 
 C. Ganado caprino, equino y bovino \$10.97 \$0.31 \$0.21
 
-Por uso de
+V. Por uso de
 
 Refrigeración \$41.80 \$4.18 \$4.18
 
-Por uso de báscula \$10.45 \$5.23 \$5.23
+VI. Por uso de báscula \$10.45 \$5.23 \$5.23
 
-Por aseo de panzas \$52.25 \$1.05 \$1.05
+VII. Por aseo de panzas \$52.25 \$1.05 \$1.05
 
-Por aseo de patas \$20.90 \$1.05 \$1.05
+VIII. Por aseo de patas \$20.90 \$1.05 \$1.05
 
-Los servicios por transporte de semovientes en vehículos propiedad del ayuntamiento
+IX. Los servicios por transporte de semovientes en vehículos propiedad del ayuntamiento
 
 A. Res \$100
 
@@ -1469,7 +1469,7 @@ RECOLECTA
 
 DE BASURA GRUPO 1 GRUPO 2 GRUPO 3
 
-Domiciliario por mes:
+I. Domiciliario por mes:
 
 (F. DE E., P.O. 1 DE ABRIL DE 2016)
 
@@ -1489,13 +1489,13 @@ D. Precaria 0.50 a 1.00 (DEROGADO) 0.37 a 30.30
 
 (F. DE E., P.O. 1 DE ABRIL DE 2016)
 
-Comercial, Industrial y de prestación de servicios por mes: 5 a 300 (DEROGADO) 0.37 a 30.30
+II. Comercial, Industrial y de prestación de servicios por mes: 5 a 300 (DEROGADO) 0.37 a 30.30
 
 (F. DE E., P.O. 1 DE ABRIL DE 2016)
 
-Servicios especiales por viaje: 50 (DEROGADO) 3.78
+III. Servicios especiales por viaje: 50 (DEROGADO) 3.78
 
-Por recolecta de productos dentro del relleno sanitario se cobrará por tonelada:
+IV. Por recolecta de productos dentro del relleno sanitario se cobrará por tonelada:
 
 A. Vidrio y chatarra 0.75 (DEROGADO) 0.37
 
@@ -1613,7 +1613,7 @@ TARIFA
 
 Se cobrará en veces de salario mínimo general vigente en la entidad
 
-EN LOS SAN STA. SAMULÁ SIGLO XXI
+I. EN LOS SAN STA. SAMULÁ SIGLO XXI
 
 PANTEONES ROMÁN LUCÍA
 
@@ -1623,7 +1623,7 @@ A. Cripta 80 80 80 60
 
 B. Osario 55 55 55 45
 
-EN LOS PANTEONES DEL INTERIOR DEL MUNICIPIO.
+II. EN LOS PANTEONES DEL INTERIOR DEL MUNICIPIO.
 
 A. Cripta 3.00
 
@@ -1633,7 +1633,7 @@ C. Por metro cuadrado 0.50
 
 G R U P O 2
 
-En los panteones de la cabecera municipal:
+I. En los panteones de la cabecera municipal:
 
 A. Bóveda \$1,045.00
 
@@ -1643,7 +1643,7 @@ C. Por metro cuadrado \$522.50
 
 D. Osario \$261.25
 
-En los panteones del interior del Municipio
+II. En los panteones del interior del Municipio
 
 A. Bóveda \$313.50
 
@@ -1655,7 +1655,7 @@ D. Osario \$104.50
 
 G R U P O 3
 
-En los panteones de la cabecera municipal:
+I. En los panteones de la cabecera municipal:
 
 A. Bóveda De \$126.00 a \$ 523.00
 
@@ -1665,7 +1665,7 @@ C. Por metro cuadrado \$63.00
 
 D. Osario \$261.25
 
-En los panteones del interior del municipio:
+II. En los panteones del interior del municipio:
 
 A. Bóveda De \$ 63.00 a \$126.00
 
@@ -1697,7 +1697,7 @@ Los derechos por el uso temporal en panteones municipales causarán y pagarán e
 
 T A R I F A
 
-PANTEONES MUNICIPALES
+I. PANTEONES MUNICIPALES
 
 *REFORMADO, P.O. 23 DE DICIEMBRE DE 2014*
 
@@ -1737,7 +1737,7 @@ B. En los panteones del interior del Municipio:
 
 *ADICIONADA, P.O. 23 DE DICIEMBRE DE 2014*
 
-EN LOS PANTEONES DEL INTERIOR DEL MUNICIPIO.
+II. EN LOS PANTEONES DEL INTERIOR DEL MUNICIPIO.
 
 1.- Fosa o Tumba por 5 años 3.00
 
@@ -1841,13 +1841,13 @@ T A R I F A
 
 T I P O GRUPO 1 GRUPO 2 GRUPO 3
 
-Habitación popular e interés social 0.50% 0.30% 0.50%
+I. Habitación popular e interés social 0.50% 0.30% 0.50%
 
-Habitación media 0.75% 0.50% 0.50%
+II. Habitación media 0.75% 0.50% 0.50%
 
-Habitación residencial, comercial e industrial. 1.00% 0.75% 1.00%
+III. Habitación residencial, comercial e industrial. 1.00% 0.75% 1.00%
 
-Industrial y Servicios
+IV. Industrial y Servicios
 
 (equipamiento urbano) 2.00% 1.31% 2.00%
 
@@ -1927,7 +1927,7 @@ TIPO GRUPO 1 GRUPO 2 GRUPO 3
 
 *REFORMADA, P.O. 23 DE DICIEMBRE DE 2014*
 
-Para casa-habitación
+I. Para casa-habitación
 
 Hasta 65.00 m2 construidos. 3 3 3
 
@@ -1939,7 +1939,7 @@ De 120.10 m2 en adelante 7 7 7
 
 *REFORMADA, P.O. 23 DE DICIEMBRE DE 2014*
 
-Para Comercio e Industria
+II. Para Comercio e Industria
 
 A. De hasta 50 M2 7 7 7
 
@@ -1957,7 +1957,7 @@ D. De 500.01 a
 
 E. De 2500.01 en adelante 80 80 80
 
-(DEROGADA, P.O. 23 DE DICIEMBRE DE 2014)
+III. (DEROGADA, P.O. 23 DE DICIEMBRE DE 2014)
 
 ###### Artículo 106.
 
@@ -2075,7 +2075,7 @@ TARIFA
 
 GRUPOS 1 2 3
 
-De pared, en panel de vidrio, adosados al piso o azotea
+I. De pared, en panel de vidrio, adosados al piso o azotea
 
 A. Pintados 1.05
 
@@ -2093,7 +2093,7 @@ G. Mantas en propiedad privada 1.05
 
 H. Bancas y cobertizos publicitarios 1.05
 
-Torre tipo directorio dentro de centros comerciales:
+l. Torre tipo directorio dentro de centros comerciales:
 
 Pintado, fijado o adherido hasta 3 metros de altura: 3.00
 
@@ -2133,7 +2133,7 @@ Luminosos 2.00
 
 Electrónicos 4.50
 
-Por cada anuncio colocado en vehículos de servicio público de pasajeros de ruta fija, urbana, suburbana y foránea.
+II. Por cada anuncio colocado en vehículos de servicio público de pasajeros de ruta fija, urbana, suburbana y foránea.
 
 A. En el exterior del vehículo y 2.50
 
@@ -2141,13 +2141,13 @@ Tratándose de cuerpos adheridos al techo del mismo 5.00
 
 B. En el interior de la unidad 2.00
 
-De servicio particular 3.00
+III. De servicio particular 3.00
 
-Por difusión fonética de publicidad en la vía pública por hora y por unidad de sonido 2.50
+IV. Por difusión fonética de publicidad en la vía pública por hora y por unidad de sonido 2.50
 
-Por difusión de publicidad con anuncios electrónicos no sonoros en la vía pública por hora y por unidad móvil 2.00
+V. Por difusión de publicidad con anuncios electrónicos no sonoros en la vía pública por hora y por unidad móvil 2.00
 
-Todos aquellos que no se encuentren relacionados en las fracciones I al IV, estarán sujetos a lo que disponga la autoridad municipal competente, acorde a su naturaleza y magnitud.
+VI. Todos aquellos que no se encuentren relacionados en las fracciones I al IV, estarán sujetos a lo que disponga la autoridad municipal competente, acorde a su naturaleza y magnitud.
 
 ###### Artículo 118.
 
@@ -2169,11 +2169,11 @@ Al término de la licencia, permiso o autorización, los anuncios deberán ser r
 
 No se causarán estos derechos cuando se trate de la siguiente publicidad:
 
-La que se realice por medio de televisión, radio, periódicos o revistas;
+I. La que se realice por medio de televisión, radio, periódicos o revistas;
 
-Por la colocación de un letrero o anuncio del nombre, denominación o razón social del negocio o establecimiento, el cual deberá estar colocado en el marco superior de la entrada o acceso principal de las fincas o establecimientos del mismo, siempre y cuando no excedan el ancho del referido marco; no aplicará este beneficio si excede de dichas dimensiones, así como la publicidad adicional, mismas que se sujetarán a las tarifas establecidas en el artículo 117; y
+II. Por la colocación de un letrero o anuncio del nombre, denominación o razón social del negocio o establecimiento, el cual deberá estar colocado en el marco superior de la entrada o acceso principal de las fincas o establecimientos del mismo, siempre y cuando no excedan el ancho del referido marco; no aplicará este beneficio si excede de dichas dimensiones, así como la publicidad adicional, mismas que se sujetarán a las tarifas establecidas en el artículo 117; y
 
-Las que realicen las entidades gubernamentales en sus funciones de derecho público; los partidos políticos; las instituciones de asistencia o beneficencia públicas; las iglesias y las de carácter cultural no comercial.
+III. Las que realicen las entidades gubernamentales en sus funciones de derecho público; los partidos políticos; las instituciones de asistencia o beneficencia públicas; las iglesias y las de carácter cultural no comercial.
 
 ###### Artículo 121.
 
@@ -2235,31 +2235,31 @@ Será objeto de este derecho, la expedición por parte de servidores públicos m
 
 T A R I F A
 
-Por certificado de no adeudar 2.09
+I. Por certificado de no adeudar 2.09
 
-Por certificado de no causar 2.09
+II. Por certificado de no causar 2.09
 
-Por certificado de seguridad del lugar de consumo de explosivos, radiactivos, artificios o sustancias relacionadas con los mismos, se causará sobre el valor de factura. 10.45%
+III. Por certificado de seguridad del lugar de consumo de explosivos, radiactivos, artificios o sustancias relacionadas con los mismos, se causará sobre el valor de factura. 10.45%
 
-Por certificados de seguridad de polvorines o almacenes, se causará sobre el valor de los (sic) 1.05%
+IV. Por certificados de seguridad de polvorines o almacenes, se causará sobre el valor de los (sic) 1.05%
 
-Por certificación de medidas, colindancias y superficies de inmuebles inscritos en el Padrón Catastral, se causará sobre el valor catastral del predio:
-
-Hasta \$10,000.00 2.09
-
-Por cada \$1,000.00 o fracción 0.21%
-
-Los certificados que tengan por objeto acreditar el valor catastral de la propiedad raíz,
+V. Por certificación de medidas, colindancias y superficies de inmuebles inscritos en el Padrón Catastral, se causará sobre el valor catastral del predio:
 
 Hasta \$10,000.00 2.09
 
 Por cada \$1,000.00 o fracción 0.21%
 
-Por constancia de alineamiento y/o número oficial 2.09
+VI. Los certificados que tengan por objeto acreditar el valor catastral de la propiedad raíz,
 
-Por duplicados de documentos 2.09
+Hasta \$10,000.00 2.09
 
-Por los demás certificados, certificaciones y constancias 1 a 3
+Por cada \$1,000.00 o fracción 0.21%
+
+VII. Por constancia de alineamiento y/o número oficial 2.09
+
+VIII. Por duplicados de documentos 2.09
+
+IX. Por los demás certificados, certificaciones y constancias 1 a 3
 
 ###### Artículo 129.
 
@@ -2273,39 +2273,39 @@ Diario Vigente en el Estado
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JULIO DE 2012*
 
-Por expedición de copias certificadas, constancias y cualesquiera otra certificación de documentos que expidan los Entes Públicos:
+I. Por expedición de copias certificadas, constancias y cualesquiera otra certificación de documentos que expidan los Entes Públicos:
 
-\- Por la primera hoja. 1.50
+a). - Por la primera hoja. 1.50
 
-\- Por las hojas subsecuentes, cada una. 0.10
-
-*ADICIONADO, P.O. 19 DE JULIO DE 2012*
-
-\- Por la primera hoja:.59
+b). - Por las hojas subsecuentes, cada una. 0.10
 
 *ADICIONADO, P.O. 19 DE JULIO DE 2012*
 
-\- Por las hojas subsecuentes, cada una:.017
+c). - Por la primera hoja:.59
+
+*ADICIONADO, P.O. 19 DE JULIO DE 2012*
+
+d). - Por las hojas subsecuentes, cada una:.017
 
 *REFORMADA, P.O. 19 DE JULIO DE 2012*
 
-Por expedición de copias simples, cada hoja:.017
+II. Por expedición de copias simples, cada hoja:.017
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JULIO DE 2012*
 
-Por reproducción de la información en medios electrónicos:
+III. Por reproducción de la información en medios electrónicos:
 
-\- Disco magnético y CD, por cada uno 0.91
+a). - Disco magnético y CD, por cada uno 0.91
 
-\- DVD, por cada uno 1.82
-
-*ADICIONADO, P.O. 19 DE JULIO DE 2012*
-
-\- Disco magnético y CD, por cada uno:.17
+b). - DVD, por cada uno 1.82
 
 *ADICIONADO, P.O. 19 DE JULIO DE 2012*
 
-(sic) DVD, por cada uno:.34
+c). - Disco magnético y CD, por cada uno:.17
+
+*ADICIONADO, P.O. 19 DE JULIO DE 2012*
+
+a) (sic) DVD, por cada uno:.34
 
 *REFORMADO, P.O. 19 DE JULIO DE 2012*
 
@@ -2323,11 +2323,11 @@ El envío de la información solicitada podrá realizarse por correo o paqueter�
 
 No se cobrarán costos de envío cuando el solicitante manifieste expresamente en su solicitud que se presentará personalmente a recoger la información solicitada.
 
-Por concepto de costos de envío
+IV. Por concepto de costos de envío
 
-\- Dentro del Estado 3.00
+a). - Dentro del Estado 3.00
 
-\- Fuera del Estado, pero dentro del territorio nacional 7.00
+b). - Fuera del Estado, pero dentro del territorio nacional 7.00
 
 ###### Artículo 130.
 
@@ -2409,11 +2409,11 @@ Se consideran como otros productos, aquellos que no se encuentren comprendidos e
 
 Constituyen los ingresos por este ramo las multas impuestas por:
 
-Infracciones a las disposiciones reglamentarias de los servicios públicos municipales contenidas en la fracción III del artículo 115 de la Constitución General de la República,
+I. Infracciones a las disposiciones reglamentarias de los servicios públicos municipales contenidas en la fracción III del artículo 115 de la Constitución General de la República,
 
-Infracciones a las leyes fiscales municipales; y
+II. Infracciones a las leyes fiscales municipales; y
 
-Infracciones a los Reglamentos, Bandos y demás disposiciones de carácter municipal.
+III. Infracciones a los Reglamentos, Bandos y demás disposiciones de carácter municipal.
 
 ###### Artículo 139 A.
 
@@ -2465,13 +2465,13 @@ Son aquellos que perciben los municipios que derivan del Convenio de Adhesión d
 
 Se consideran asimismo aprovechamientos:
 
-Concesiones y contratos;
+I. Concesiones y contratos;
 
-Indemnizaciones por daños a bienes municipales;
+II. Indemnizaciones por daños a bienes municipales;
 
-Cauciones cuya pérdida se declare por resolución firme a favor del Municipio; y
+III. Cauciones cuya pérdida se declare por resolución firme a favor del Municipio; y
 
-Indemnizaciones por responsabilidades fincadas a terceros.
+IV. Indemnizaciones por responsabilidades fincadas a terceros.
 
 ###### Artículo 144 BIS.
 
@@ -2481,7 +2481,7 @@ Los servicios prestados por las Direcciones de Protección Civil Municipales, se
 
 CONCEPTO SMGV
 
-CONSTANCIA DE MEDIDAS BÁSICAS DE
+I. CONSTANCIA DE MEDIDAS BÁSICAS DE
 
 PROTECCIÓN CIVIL
 
@@ -2495,7 +2495,7 @@ D. DE 500.01a 2500.00 M2 20
 
 E. DE 2500.01 EN ADELANTE 25
 
-ANALISIS DE DAÑOS
+II. ANALISIS DE DAÑOS
 
 A. DE HASTA 50 M2 5
 
@@ -2507,7 +2507,7 @@ D. DE 500.01 a 2500.00 M2 20
 
 E. DE 2500.01 EN ADELANTE 25
 
-ANALISIS DE RIESGOS
+III. ANALISIS DE RIESGOS
 
 A. DE HASTA 50 M2 5
 
@@ -2519,7 +2519,7 @@ D. DE 500.01 a 2500.00 M2 20
 
 E. DE 2500.01 EN ADELANTE 25
 
-CONSTANCIA DE APROBACION DEL PROGRAMA INTERNO DE PROTECCION CIVIL
+IV. CONSTANCIA DE APROBACION DEL PROGRAMA INTERNO DE PROTECCION CIVIL
 
 A. DE HASTA 50 M2 5
 
@@ -2531,7 +2531,7 @@ D. DE 500.01a 2500.00 M2 20
 
 E. DE 2500.01 EN ADELANTE 25
 
-CONSTANCIA DE ZONA DE RIESGO
+V. CONSTANCIA DE ZONA DE RIESGO
 
 A. DE HASTA 50 M2 5
 
@@ -2573,9 +2573,9 @@ Son ingresos extraordinarios los que perciba la Hacienda Pública Municipal, cua
 
 Los ingresos a que se refiere el artículo que antecede, serán los siguientes:
 
-Impuestos y Derechos Extraordinarios; y
+I. Impuestos y Derechos Extraordinarios; y
 
-Cooperación para Obras Públicas.
+II. Cooperación para Obras Públicas.
 
 ### Título OCTAVO · DE LAS PARTICIPACIONES
 
@@ -2995,11 +2995,11 @@ El presente decreto entrará en vigor el día uno de enero de (sic) año dos mil
 
 En un término de 120 días contados a partir de la entrada en vigor del presente decreto, los Ayuntamientos deberán regular en su normatividad interior la prevención, procedimiento y sanción con la finalidad de hacer efectiva la pirámide de atención prioritaria a que se refiere el artículo 162 Bis de la Ley Orgánica de los Municipios del Estado de Campeche, considerando al menos, lo siguiente:
 
-Calendario de la pirámide de atención prioritaria;
+I. Calendario de la pirámide de atención prioritaria;
 
-Las reglas de ordenamiento de los terrenos o inmuebles que se encuentren en zonas urbanas que carezcan de construcción, en construcción sin terminar y con construcción desocupada; que cuenten en su interior con maleza, basura o escombros, dichas reglas deberán cubrir por lo menos los siguientes apartados: prevención en materia de salud pública, imagen urbana, medio ambiente y la seguridad pública, y
+II. Las reglas de ordenamiento de los terrenos o inmuebles que se encuentren en zonas urbanas que carezcan de construcción, en construcción sin terminar y con construcción desocupada; que cuenten en su interior con maleza, basura o escombros, dichas reglas deberán cubrir por lo menos los siguientes apartados: prevención en materia de salud pública, imagen urbana, medio ambiente y la seguridad pública, y
 
-Los cobros, multas y en su caso beneficios para el servicio de limpia que proporcionen los Ayuntamientos por incumplimiento de sus poseedores o propietarios.
+III. Los cobros, multas y en su caso beneficios para el servicio de limpia que proporcionen los Ayuntamientos por incumplimiento de sus poseedores o propietarios.
 
 **Transitorio TERCERO.**
 

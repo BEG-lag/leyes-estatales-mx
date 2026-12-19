@@ -67,13 +67,13 @@ Por vía pública se entiende una superficie inmueble de dominio público y de u
 
 Para efectos del artículo anterior de la presente Ley, son vías públicas estatales:
 
-Aquellas que no siendo de jurisdicción federal, comuniquen a dos o más municipios entre sí;
+I. Aquellas que no siendo de jurisdicción federal, comuniquen a dos o más municipios entre sí;
 
-Las que sean cedidas por la Federación al Estado;
+II. Las que sean cedidas por la Federación al Estado;
 
-Las construidas en su totalidad o en su mayor parte por el Estado y que no hayan sido cedidas a los Ayuntamientos; y
+III. Las construidas en su totalidad o en su mayor parte por el Estado y que no hayan sido cedidas a los Ayuntamientos; y
 
-Las que por cualquier otra causa o razón legal, no corresponden a los Ayuntamientos.
+IV. Las que por cualquier otra causa o razón legal, no corresponden a los Ayuntamientos.
 
 ###### Artículo 11.
 
@@ -97,15 +97,15 @@ El Estado y los Ayuntamientos podrán celebrar Convenios en cuanto a la aplicaci
 
 Son autoridades de Tránsito:
 
-El Gobernador del Estado;
+I. El Gobernador del Estado;
 
-Los Ayuntamientos de los Municipios;
+II. Los Ayuntamientos de los Municipios;
 
-Los Directores, y en su caso, los Subdirectores de la dependencia respectiva, cualesquiera que sea la denominación que les den los Ayuntamientos; y
+III. Los Directores, y en su caso, los Subdirectores de la dependencia respectiva, cualesquiera que sea la denominación que les den los Ayuntamientos; y
 
 *REFORMADA, P.O. 9 DE DICIEMBRE DE 2010*
 
-Los Jefes de Servicios, comandantes, oficiales y policía vial.
+IV. Los Jefes de Servicios, comandantes, oficiales y policía vial.
 
 ###### Artículo 16.
 
@@ -115,49 +115,49 @@ Se consideran autoridades auxiliares en materia de tránsito, a los peritos, ins
 
 Compete al Titular del Poder Ejecutivo del Estado:
 
-Celebrar Convenios de Coordinación, a través de las dependencias del ramo con la Federación y los Municipios, para la mejor prestación del Servicio de Tránsito del Estado.
+I. Celebrar Convenios de Coordinación, a través de las dependencias del ramo con la Federación y los Municipios, para la mejor prestación del Servicio de Tránsito del Estado.
 
-Analizar la problemática de tránsito y vialidad en el Estado, proponiendo los planes y programas de la materia y los objetivos y políticas para su adecuada solución;
+II. Analizar la problemática de tránsito y vialidad en el Estado, proponiendo los planes y programas de la materia y los objetivos y políticas para su adecuada solución;
 
-Proveer la exacta observancia de las disposiciones de la presente Ley; y
+III. Proveer la exacta observancia de las disposiciones de la presente Ley; y
 
-Las que le confieren la Ley y los demás ordenamientos legales aplicables.
+IV. Las que le confieren la Ley y los demás ordenamientos legales aplicables.
 
 ###### Artículo 18.
 
 Son facultades y obligaciones de los Ayuntamientos de los Municipios, que se ejercerán y cumplirán a través de los Presidentes Municipales y de las Direcciones Municipales competentes:
 
-La regulación y control de tránsito de vehículos dentro del territorio de su Municipio, incluyendo los vehículos que prestan al Servicio Público de Transporte y Carga;
+I. La regulación y control de tránsito de vehículos dentro del territorio de su Municipio, incluyendo los vehículos que prestan al Servicio Público de Transporte y Carga;
 
-La adquisición, instalación, operación y mantenimiento de la señalización vial y dispositivos para el control de tránsito;
+II. La adquisición, instalación, operación y mantenimiento de la señalización vial y dispositivos para el control de tránsito;
 
-La calificación y recaudación del importe de las multas por infracciones de las disposiciones de tránsito, en la forma y términos previstos en los ordenamientos aplicables;
+III. La calificación y recaudación del importe de las multas por infracciones de las disposiciones de tránsito, en la forma y términos previstos en los ordenamientos aplicables;
 
-La imposición de sanciones por infracciones a los ordenamientos legales en materia de tránsito;
+IV. La imposición de sanciones por infracciones a los ordenamientos legales en materia de tránsito;
 
-La autorización de horarios de carga y descarga de vehículos;
+V. La autorización de horarios de carga y descarga de vehículos;
 
-El control y vigilancia de las zonas de estacionamiento en la vía pública y el servicio público de guarda de vehículos para su estacionamiento en edificios y locales abiertos al público;
+VI. El control y vigilancia de las zonas de estacionamiento en la vía pública y el servicio público de guarda de vehículos para su estacionamiento en edificios y locales abiertos al público;
 
-Establecer medidas de operación para que los peatones transiten con seguridad;
+VII. Establecer medidas de operación para que los peatones transiten con seguridad;
 
-La operación del servicio de depósito de vehículos y grúas, conforme a las normas legales respectivas;
+VIII. La operación del servicio de depósito de vehículos y grúas, conforme a las normas legales respectivas;
 
-Establecer las políticas de vialidad y tránsito peatonal y vehicular en su respectivo ámbito de competencia con apego a la normatividad federal, estatal y los reglamentos correspondientes;
+IX. Establecer las políticas de vialidad y tránsito peatonal y vehicular en su respectivo ámbito de competencia con apego a la normatividad federal, estatal y los reglamentos correspondientes;
 
-La vigilancia, supervisión y control de vehículos automotores, para verificar el cumplimiento de sus condiciones mecánicas y de equipamiento, con el objeto de mejorar la vialidad, preservar el ambiente, salvaguardar la seguridad de las personas y el orden público. La verificación ecológica de los vehículos se realizará tomando en consideración las normas y disposiciones legales aplicables. Los ingresos derivados de los derechos por la revisión mecánica y ecológica de vehículos serán recaudados por los Municipios, de conformidad con la tarifa que se autorice en la Ley de Ingresos del año fiscal correspondiente y de acuerdo con el Reglamento Municipal aplicable;
+X. La vigilancia, supervisión y control de vehículos automotores, para verificar el cumplimiento de sus condiciones mecánicas y de equipamiento, con el objeto de mejorar la vialidad, preservar el ambiente, salvaguardar la seguridad de las personas y el orden público. La verificación ecológica de los vehículos se realizará tomando en consideración las normas y disposiciones legales aplicables. Los ingresos derivados de los derechos por la revisión mecánica y ecológica de vehículos serán recaudados por los Municipios, de conformidad con la tarifa que se autorice en la Ley de Ingresos del año fiscal correspondiente y de acuerdo con el Reglamento Municipal aplicable;
 
 La revisión mecánica y ecológica de los vehículos se realizará semestralmente, tomando en consideración las normas y disposiciones legales aplicables.
 
-Diseñar y aplicar mecanismos de educación en materia de vialidad y seguridad de los usuarios;
+XI. Diseñar y aplicar mecanismos de educación en materia de vialidad y seguridad de los usuarios;
 
-Estimular la creación y el uso de vehículos de tecnología alternativa, diferente a los automotores actuales, que representan un beneficio social;
+XII. Estimular la creación y el uso de vehículos de tecnología alternativa, diferente a los automotores actuales, que representan un beneficio social;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2015*
 
-Instrumentar las medidas necesarias para proteger a los peatones, a los menores de edad, a las personas con discapacidad y a los adultos mayores, en su carácter de usuarios de la vía pública; y
+XIII. Instrumentar las medidas necesarias para proteger a los peatones, a los menores de edad, a las personas con discapacidad y a los adultos mayores, en su carácter de usuarios de la vía pública; y
 
-Proteger la salud, la seguridad individual y el patrimonio de la ciudadanía frente a los riesgos producidos por la conducción de vehículos automotores.
+XIV. Proteger la salud, la seguridad individual y el patrimonio de la ciudadanía frente a los riesgos producidos por la conducción de vehículos automotores.
 
 ###### Artículo 18 BIS.
 
@@ -165,21 +165,21 @@ Proteger la salud, la seguridad individual y el patrimonio de la ciudadanía fre
 
 Los peatones gozarán de los siguientes derechos:
 
-Que los centros urbanos ofrezcan la posibilidad de desplazamiento peatonal, con las condiciones óptimas de comodidad, habitabilidad, seguridad y el uso de medios de transporte acordes.
+I. Que los centros urbanos ofrezcan la posibilidad de desplazamiento peatonal, con las condiciones óptimas de comodidad, habitabilidad, seguridad y el uso de medios de transporte acordes.
 
-Disfrutar del espacio público y de un medio ambiente sano, en condiciones de seguridad, comodidad y accesibilidad adecuadas para su salud física, emocional y mental;
+II. Disfrutar del espacio público y de un medio ambiente sano, en condiciones de seguridad, comodidad y accesibilidad adecuadas para su salud física, emocional y mental;
 
-Acceder a un sistema de movilidad libre, seguro e incluyente, a través de un servicio de transporte público debidamente equipado, así como de zonas seguras para todo tipo de movilidad urbana y la disposición de áreas de aparcamiento que no afecten su movilidad;
+III. Acceder a un sistema de movilidad libre, seguro e incluyente, a través de un servicio de transporte público debidamente equipado, así como de zonas seguras para todo tipo de movilidad urbana y la disposición de áreas de aparcamiento que no afecten su movilidad;
 
-Derecho de paso en todas las intersecciones, en las zonas con señalamiento para tal efecto y en aquellas en que el tránsito vehicular esté controlado por dispositivos electrónicos o por agentes de tránsito;
+IV. Derecho de paso en todas las intersecciones, en las zonas con señalamiento para tal efecto y en aquellas en que el tránsito vehicular esté controlado por dispositivos electrónicos o por agentes de tránsito;
 
-Derecho de paso libre sobre las aceras y zonas peatonales;
+V. Derecho de paso libre sobre las aceras y zonas peatonales;
 
-Derecho de preferencia al cruzar las calles, cuando el señalamiento de tránsito permita el paso simultáneo de vehículos y peatones, en los cruces peatonales con señalamiento específico en vuelta continua de los vehículos a la derecha o a la izquierda o con señalamiento manual o electrónico, cuando habiéndoles correspondido el paso de acuerdo con el ciclo del semáforo no alcancen a cruzar totalmente la vía, cuando transiten en formación, desfile, filas escolares o comitivas organizadas y cuando transiten por la banqueta y algún conductor deba cruzarla para entrar o salir de alguna cochera, estacionamiento o calle privada;
+VI. Derecho de preferencia al cruzar las calles, cuando el señalamiento de tránsito permita el paso simultáneo de vehículos y peatones, en los cruces peatonales con señalamiento específico en vuelta continua de los vehículos a la derecha o a la izquierda o con señalamiento manual o electrónico, cuando habiéndoles correspondido el paso de acuerdo con el ciclo del semáforo no alcancen a cruzar totalmente la vía, cuando transiten en formación, desfile, filas escolares o comitivas organizadas y cuando transiten por la banqueta y algún conductor deba cruzarla para entrar o salir de alguna cochera, estacionamiento o calle privada;
 
-Derecho de orientación, entendido como la obligación a cargo de los agentes, a proporcionar la información que soliciten los peatones, sobre el señalamiento vial, ubicación de las calles, normas que regulen el tránsito de personas y bienes; y
+VII. Derecho de orientación, entendido como la obligación a cargo de los agentes, a proporcionar la información que soliciten los peatones, sobre el señalamiento vial, ubicación de las calles, normas que regulen el tránsito de personas y bienes; y
 
-Derecho de asistencia o auxilio, es decir, la obligación de los ciudadanos y agentes de tránsito de ayudar a los peatones menores de diez años, a los ancianos y a quienes no se encuentren en uso de sus facultades físicas o mentales para cruzar las calles, gozando de prioridad en el paso; en estos casos los agentes de tránsito, deberán acompañar a los menores y personas con movilidad limitada, hasta que se complemente el cruzamiento.
+VIII. Derecho de asistencia o auxilio, es decir, la obligación de los ciudadanos y agentes de tránsito de ayudar a los peatones menores de diez años, a los ancianos y a quienes no se encuentren en uso de sus facultades físicas o mentales para cruzar las calles, gozando de prioridad en el paso; en estos casos los agentes de tránsito, deberán acompañar a los menores y personas con movilidad limitada, hasta que se complemente el cruzamiento.
 
 ###### Artículo 18 TER.
 
@@ -187,17 +187,17 @@ Derecho de asistencia o auxilio, es decir, la obligación de los ciudadanos y ag
 
 Al transitar por la vía pública, los peatones tienen la obligación de cumplir las disposiciones siguientes:
 
-Cruzar las calles en las esquinas o en las zonas especiales de paso, de forma perpendicular a las aceras, atendiendo las indicaciones de los oficiales de tránsito, cuando se encuentren presentes;
+I. Cruzar las calles en las esquinas o en las zonas especiales de paso, de forma perpendicular a las aceras, atendiendo las indicaciones de los oficiales de tránsito, cuando se encuentren presentes;
 
-Abstenerse de caminar a lo largo de la superficie de rodamiento de las calles;
+II. Abstenerse de caminar a lo largo de la superficie de rodamiento de las calles;
 
-Dar preferencia de paso y asistencia a las personas que utilicen ayudas técnicas o tengan movilidad limitada;
+III. Dar preferencia de paso y asistencia a las personas que utilicen ayudas técnicas o tengan movilidad limitada;
 
-En intersecciones no controladas por semáforos o agentes de tránsito, deberán cruzar las calles cerciorándose que pueden hacerlo con toda seguridad;
+IV. En intersecciones no controladas por semáforos o agentes de tránsito, deberán cruzar las calles cerciorándose que pueden hacerlo con toda seguridad;
 
-Cuando no existan banquetas en las vialidades, deberá circular por el acotamiento y a falta de éste, por la orilla de la vía. En todo caso, procurarán circular en sentido contrario al tránsito de los vehículos; y
+V. Cuando no existan banquetas en las vialidades, deberá circular por el acotamiento y a falta de éste, por la orilla de la vía. En todo caso, procurarán circular en sentido contrario al tránsito de los vehículos; y
 
-Al abordar o descender de un vehículo, no deberán obstaculizar la circulación, hasta el momento que se acerque el vehículo a la orilla de la banqueta y puedan hacerlo con toda seguridad.
+VI. Al abordar o descender de un vehículo, no deberán obstaculizar la circulación, hasta el momento que se acerque el vehículo a la orilla de la banqueta y puedan hacerlo con toda seguridad.
 
 ###### Artículo 18 Quater.
 
@@ -205,31 +205,31 @@ Al abordar o descender de un vehículo, no deberán obstaculizar la circulación
 
 Los conductores de motocicletas tendrán las siguientes obligaciones:
 
-Sólo podrán circular en la motocicleta el conductor y un acompañante como máximo;
+I. Sólo podrán circular en la motocicleta el conductor y un acompañante como máximo;
 
-Sólo podrá transportar como acompañante a personas mayores de cinco años, y que puedan sujetarse por sus propios medios y alcanzar el posapiés o pedal que tenga la motocicleta para ese efecto.
+II. Sólo podrá transportar como acompañante a personas mayores de cinco años, y que puedan sujetarse por sus propios medios y alcanzar el posapiés o pedal que tenga la motocicleta para ese efecto.
 
-Cuando el conductor circule con un acompañante o transporte carga, deberá transitar por el carril de la extrema derecha de la vía y proceder con precaución al rebasar a los vehículos estacionados;
+III. Cuando el conductor circule con un acompañante o transporte carga, deberá transitar por el carril de la extrema derecha de la vía y proceder con precaución al rebasar a los vehículos estacionados;
 
-No podrá transitar sobre las aceras y áreas destinadas exclusivamente al uso de peatones y ciclistas;
+IV. No podrá transitar sobre las aceras y áreas destinadas exclusivamente al uso de peatones y ciclistas;
 
-Deberán circular por el carril destinado a vehículos automotores, quedando prohibido que dos o más motocicletas circulen en paralelo dentro del mismo carril;
+V. Deberán circular por el carril destinado a vehículos automotores, quedando prohibido que dos o más motocicletas circulen en paralelo dentro del mismo carril;
 
-Para rebasar un vehículo de motor, deberán utilizar el carril de la izquierda;
+VI. Para rebasar un vehículo de motor, deberán utilizar el carril de la izquierda;
 
-Deberán usar el sistema de alumbrado delantero y trasero durante (sic) noche o cuando no haya suficiente visibilidad durante el día;
+VII. Deberán usar el sistema de alumbrado delantero y trasero durante (sic) noche o cuando no haya suficiente visibilidad durante el día;
 
-El conductor y en su caso, el acompañante, deberán portar el equipo de protección mínima, como casco, chaleco reflejante y anteojos protectores;
+VIII. El conductor y en su caso, el acompañante, deberán portar el equipo de protección mínima, como casco, chaleco reflejante y anteojos protectores;
 
-Deberán abstenerse de asirse o sujetar la motocicleta a otros vehículos que transiten por la vía pública;
+IX. Deberán abstenerse de asirse o sujetar la motocicleta a otros vehículos que transiten por la vía pública;
 
-Deberán señalar de manera anticipada que van a efectuar una vuelta;
+X. Deberán señalar de manera anticipada que van a efectuar una vuelta;
 
-No deberán adelantar vehículos circulando por el espacio existente entre carriles;
+XI. No deberán adelantar vehículos circulando por el espacio existente entre carriles;
 
-Podrán transportar carga únicamente cuando la motocicleta esté especialmente acondicionada para ello, y siempre que esta no dificulte su visibilidad, equilibrio, adecuada operación o represente un peligro para el conductor o para otros usuarios de la vía pública; y
+XII. Podrán transportar carga únicamente cuando la motocicleta esté especialmente acondicionada para ello, y siempre que esta no dificulte su visibilidad, equilibrio, adecuada operación o represente un peligro para el conductor o para otros usuarios de la vía pública; y
 
-Las demás que disponga la normatividad aplicable.
+XIII. Las demás que disponga la normatividad aplicable.
 
 Los Ayuntamientos sancionaran en los reglamentos que correspondan la violación a estas disposiciones.
 
@@ -237,41 +237,41 @@ Los Ayuntamientos sancionaran en los reglamentos que correspondan la violación 
 
 Son atribuciones de los Directores Municipales de Tránsito y Seguridad Vial, o cualquiera que sea su denominación:
 
-Ejercer el mando directo del personal operativo de Tránsito, de acuerdo a las jerarquías que establecerán la presente Ley, su Reglamento o la normatividad interna;
+I. Ejercer el mando directo del personal operativo de Tránsito, de acuerdo a las jerarquías que establecerán la presente Ley, su Reglamento o la normatividad interna;
 
-Organizar y dirigir la corporación, evaluando constantemente con objetividad la conducta, eficiencia y preparación de cada uno de sus integrantes;
+II. Organizar y dirigir la corporación, evaluando constantemente con objetividad la conducta, eficiencia y preparación de cada uno de sus integrantes;
 
-Establecer las disposiciones, normas operativas, administrativas y disciplinarias que determinen la Ley y los Reglamentos respectivos;
+III. Establecer las disposiciones, normas operativas, administrativas y disciplinarias que determinen la Ley y los Reglamentos respectivos;
 
-Mantener en condiciones adecuadas los centros de capacitación para formar al personal de nuevo ingreso y adiestrar al que se encuentre activo, en los conocimientos técnicos o científicos necesarios;
+IV. Mantener en condiciones adecuadas los centros de capacitación para formar al personal de nuevo ingreso y adiestrar al que se encuentre activo, en los conocimientos técnicos o científicos necesarios;
 
-Determinar los indicadores básicos de los que deriven el número de personal y equipo necesario para la prestación del servicio;
+V. Determinar los indicadores básicos de los que deriven el número de personal y equipo necesario para la prestación del servicio;
 
-Publicar la convocatoria para la selección de aspirantes a formar parte de la corporación;
+VI. Publicar la convocatoria para la selección de aspirantes a formar parte de la corporación;
 
-Establecer y mantener en óptimas condiciones, los sistemas de comunicación por radio, telefonía o cualquier otro, en el aspecto interno, como en el de coordinación con otras corporaciones;
+VII. Establecer y mantener en óptimas condiciones, los sistemas de comunicación por radio, telefonía o cualquier otro, en el aspecto interno, como en el de coordinación con otras corporaciones;
 
-Realizar las medidas que juzgue pertinentes para una mejor prestación del Servicio de Tránsito, en vista del interés público y el respeto a los derechos públicos individuales;
+VIII. Realizar las medidas que juzgue pertinentes para una mejor prestación del Servicio de Tránsito, en vista del interés público y el respeto a los derechos públicos individuales;
 
-Vigilar la observancia de la presente Ley, Reglamentos y Acuerdos aplicables al tránsito vehicular en las vías públicas comprendidas dentro de la jurisdicción municipal;
+IX. Vigilar la observancia de la presente Ley, Reglamentos y Acuerdos aplicables al tránsito vehicular en las vías públicas comprendidas dentro de la jurisdicción municipal;
 
-Imponer las sanciones que resulten aplicables en los términos de esta Ley o su Reglamento en materia de tránsito;
+X. Imponer las sanciones que resulten aplicables en los términos de esta Ley o su Reglamento en materia de tránsito;
 
-promover la formación de comisiones mixtas de seguridad y educación vial, consejos consultivos ciudadanos, o cualquier otra colaboración que coadyuve a la realización de las funciones específicas;
+XI. promover la formación de comisiones mixtas de seguridad y educación vial, consejos consultivos ciudadanos, o cualquier otra colaboración que coadyuve a la realización de las funciones específicas;
 
-Sugerir las modificaciones o reformas a la presente Ley o su Reglamento, fundamentando la necesidad o conveniencia de las mismas;
+XII. Sugerir las modificaciones o reformas a la presente Ley o su Reglamento, fundamentando la necesidad o conveniencia de las mismas;
 
-Evaluar y llevar registro del comportamiento, eficiencia y preparación de los integrantes de la corporación, estableciendo un sistema de estímulos, recompensas y sanciones de manera justa, mediante la reglamentación interna;
+XIII. Evaluar y llevar registro del comportamiento, eficiencia y preparación de los integrantes de la corporación, estableciendo un sistema de estímulos, recompensas y sanciones de manera justa, mediante la reglamentación interna;
 
-Poner a disposición de la autoridad competente a los elementos que cometan actos constitutivos de delitos, en el desempeño de sus funciones;
+XIV. Poner a disposición de la autoridad competente a los elementos que cometan actos constitutivos de delitos, en el desempeño de sus funciones;
 
-Formular mensualmente un cuadro estadístico de accidentes, infracciones y sanciones y hacerlo del conocimiento del Presidente Municipal;
+XV. Formular mensualmente un cuadro estadístico de accidentes, infracciones y sanciones y hacerlo del conocimiento del Presidente Municipal;
 
-Designar al personal a su cargo, con la salvedad de que los Jefes de Servicio y Comandantes serán designados por los Ayuntamientos, a propuesta de los Directores Municipales;
+XVI. Designar al personal a su cargo, con la salvedad de que los Jefes de Servicio y Comandantes serán designados por los Ayuntamientos, a propuesta de los Directores Municipales;
 
-Dictar las medidas operativas necesarias para atender, promover y resguardar el tránsito y la seguridad vial en el Municipio; y
+XVII. Dictar las medidas operativas necesarias para atender, promover y resguardar el tránsito y la seguridad vial en el Municipio; y
 
-Las demás que les confiera esta Ley, el Reglamento o disposiciones aplicables.
+XVIII. Las demás que les confiera esta Ley, el Reglamento o disposiciones aplicables.
 
 ###### Artículo 20.
 
@@ -279,11 +279,11 @@ Son atribuciones del Subdirector de Tránsito y Seguridad vial:
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2015*
 
-Coadyuvar en las funciones del Director;
+I. Coadyuvar en las funciones del Director;
 
-Substituir al Director en sus ausencias y asumir sus funciones; y
+II. Substituir al Director en sus ausencias y asumir sus funciones; y
 
-Las demás que confieren la Ley y sus Reglamentos Internos.
+III. Las demás que confieren la Ley y sus Reglamentos Internos.
 
 ###### Artículo 21.
 
@@ -291,43 +291,43 @@ Las demás que confieren la Ley y sus Reglamentos Internos.
 
 Son funciones del personal operativo de la corporación; como son los jefes de servicios, comandantes, oficiales y policía vial:
 
-Mantener el orden y tranquilidad pública en materia de Tránsito en el Municipio;
+I. Mantener el orden y tranquilidad pública en materia de Tránsito en el Municipio;
 
-Auxiliar al Ministerio Público, autoridades judiciales y administrativas cuando sean requeridos para ello en el cumplimiento de las facultades de dichas autoridades;
+II. Auxiliar al Ministerio Público, autoridades judiciales y administrativas cuando sean requeridos para ello en el cumplimiento de las facultades de dichas autoridades;
 
-Ejecutar programas y acciones diseñadas para garantizar la fluidez y seguridad en el tránsito de personas y vehículos por la vía pública, en el ámbito de la jurisdicción municipal;
+III. Ejecutar programas y acciones diseñadas para garantizar la fluidez y seguridad en el tránsito de personas y vehículos por la vía pública, en el ámbito de la jurisdicción municipal;
 
-Realizar acciones de auxilio a la población en caso de siniestros o accidentes, en coordinación con los responsables de la ejecución de los programas de protección civil;
+IV. Realizar acciones de auxilio a la población en caso de siniestros o accidentes, en coordinación con los responsables de la ejecución de los programas de protección civil;
 
-Ejercer las funciones de vialidad y tránsito, que son:
+V. Ejercer las funciones de vialidad y tránsito, que son:
 
 *REFORMADO, P.O. 20 DE DICIEMBRE DE 2015*
 
-DE EDUCACIÓN: Instruyendo, durante el desempeño de sus funciones, a los usuarios sobre el uso apropiado de la vía pública, el respeto a los peatones y las consideraciones especiales a las niñas, niños, adolescentes, adultos mayores y personas con discapacidad;
+a) DE EDUCACIÓN: Instruyendo, durante el desempeño de sus funciones, a los usuarios sobre el uso apropiado de la vía pública, el respeto a los peatones y las consideraciones especiales a las niñas, niños, adolescentes, adultos mayores y personas con discapacidad;
 
-DE PREVENCION: Ejecutando medidas tendientes a evitar infracciones y accidentes de tránsito en la vía pública;
+b) DE PREVENCION: Ejecutando medidas tendientes a evitar infracciones y accidentes de tránsito en la vía pública;
 
-DE INSPECCION: Vigilando el cumplimiento de esta Ley y de sus disposiciones reglamentarias en las zonas de adscripción que se les asignen y en los casos y circunstancias que les marque la superioridad;
+c) DE INSPECCION: Vigilando el cumplimiento de esta Ley y de sus disposiciones reglamentarias en las zonas de adscripción que se les asignen y en los casos y circunstancias que les marque la superioridad;
 
-DE ASISTENCIA: Dando auxilio oportuno a los lesionados en accidentes de tránsito, tomando las medidas de emergencia que aseguren la vida y la integridad física de las personas y que logren el desalojo de las vías en caso de obstrucción de las mismas o del congestionamiento del tránsito.
+d) DE ASISTENCIA: Dando auxilio oportuno a los lesionados en accidentes de tránsito, tomando las medidas de emergencia que aseguren la vida y la integridad física de las personas y que logren el desalojo de las vías en caso de obstrucción de las mismas o del congestionamiento del tránsito.
 
 *ADICIONADO, P.O. 2 DE JUNIO DE 2022*
 
-DE INFRACCIÓN: Elaborar las actas de infracción por las violaciones en materia de tránsito y vialidad que se contemplen en las leyes y la reglamentación municipal.
+e) DE INFRACCIÓN: Elaborar las actas de infracción por las violaciones en materia de tránsito y vialidad que se contemplen en las leyes y la reglamentación municipal.
 
-Obedecer las medidas de orden y disciplina que se indiquen en esta Ley y el Reglamento respectivo para la prestación del Servicio de Tránsito;
+VI. Obedecer las medidas de orden y disciplina que se indiquen en esta Ley y el Reglamento respectivo para la prestación del Servicio de Tránsito;
 
-Asistir puntualmente a colegios, escuelas y centros de capacitación con el objeto de adquirir el adiestramiento que fomente su superación académica;
+VII. Asistir puntualmente a colegios, escuelas y centros de capacitación con el objeto de adquirir el adiestramiento que fomente su superación académica;
 
-Usar y cuidar, con la debida prudencia, el equipo móvil, radiotransmisor, el arma de cargo, las municiones y todo cuanto le sea proporcionado por la corporación a que pertenecen, destinándolos exclusivamente al cumplimiento de sus funciones;
+VIII. Usar y cuidar, con la debida prudencia, el equipo móvil, radiotransmisor, el arma de cargo, las municiones y todo cuanto le sea proporcionado por la corporación a que pertenecen, destinándolos exclusivamente al cumplimiento de sus funciones;
 
-Asistir puntualmente a los servicios ordinarios y extraordinarios que se les asigne;
+IX. Asistir puntualmente a los servicios ordinarios y extraordinarios que se les asigne;
 
-Respetar las señales y demás dispositivos de tránsito y usar sólo en caso de emergencia la sirena, luces y altavoz del vehículo a su cargo;
+X. Respetar las señales y demás dispositivos de tránsito y usar sólo en caso de emergencia la sirena, luces y altavoz del vehículo a su cargo;
 
-Proporcionar a los turistas y población en general toda clase de auxilio, orientación e informes; y
+XI. Proporcionar a los turistas y población en general toda clase de auxilio, orientación e informes; y
 
-Las demás que le confieran esta ley y los ordenamientos relativos.
+XII. Las demás que le confieran esta ley y los ordenamientos relativos.
 
 #### Capítulo CUARTO · DE LA ORGANIZACION DE LAS DIRECCIONES MUNICIPALES DE TRANSITO Y SEGURIDAD VIAL
 
@@ -345,13 +345,13 @@ El domicilio oficial de las Direcciones Municipales de Tránsito y Seguridad Via
 
 Los miembros de los cuerpos de tránsito en ningún caso podrán:
 
-Invadir funciones que son competencia de otras autoridades;
+I. Invadir funciones que son competencia de otras autoridades;
 
-Recibir gratificaciones o dádivas por servicios prestados en el ejercicio de sus funciones, así como aceptar ofrecimientos o favores por cualquier acto de omisión en relación al servicio;
+II. Recibir gratificaciones o dádivas por servicios prestados en el ejercicio de sus funciones, así como aceptar ofrecimientos o favores por cualquier acto de omisión en relación al servicio;
 
-Cobrar multas o retener para sí los vehículos y objetos que se llegasen a recoger a quienes infrinjan esta Ley o el Reglamento de tránsito y Vialidad de los Municipios; y
+III. Cobrar multas o retener para sí los vehículos y objetos que se llegasen a recoger a quienes infrinjan esta Ley o el Reglamento de tránsito y Vialidad de los Municipios; y
 
-Ejecutar actos de molestia en contra de los usuarios, sin que exista causa legal para ello.
+IV. Ejecutar actos de molestia en contra de los usuarios, sin que exista causa legal para ello.
 
 ###### Artículo 25.
 
@@ -365,19 +365,19 @@ Las sanciones disciplinarias para los integrantes de los cuerpos de tránsito, s
 
 Las sanciones disciplinarias pueden ser:
 
-Amonestación;
+I. Amonestación;
 
-Arresto hasta por 36 horas;
+II. Arresto hasta por 36 horas;
 
-Cambio de adscripción o comisión;
+III. Cambio de adscripción o comisión;
 
-Suspensión temporal de funciones;
+IV. Suspensión temporal de funciones;
 
-Baja;
+V. Baja;
 
-Las demás que determinen las disposiciones legales; y
+VI. Las demás que determinen las disposiciones legales; y
 
-Las previstas en los Reglamentos de Tránsito y Vialidad aplicables de los Municipios del Estado
+VII. Las previstas en los Reglamentos de Tránsito y Vialidad aplicables de los Municipios del Estado
 
 #### Capítulo SEXTO · ASPECTOS DISCIPLINARIOS, DE SALARIOS, ESTIMULOS Y CARRERA
 
@@ -461,29 +461,29 @@ Sin perjuicio de lo dispuesto por los artículos 34, 35 y 36 de esta Ley, las di
 
 *ADICIONADA, P.O. 16 DE FEBRERO DE 2014*
 
-A los automovilistas que de manera temporal presenten una discapacidad parcial o total.
+I. A los automovilistas que de manera temporal presenten una discapacidad parcial o total.
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2015*
 
-A las personas con discapacidad temporal, que sin ser propietarios o poseedores de un vehículo automotor, sean transportados por automovilistas que no cuenten con placas para personas con discapacidad.
+II. A las personas con discapacidad temporal, que sin ser propietarios o poseedores de un vehículo automotor, sean transportados por automovilistas que no cuenten con placas para personas con discapacidad.
 
 *ADICIONADO, P.O. 16 DE FEBRERO DE 2014*
 
 Para efectos de las fracciones anteriores, los permisos temporales deberán contener como mínimo los siguientes datos:
 
-La autoridad que emite el permiso temporal;
+I. La autoridad que emite el permiso temporal;
 
-El nombre del automovilista con discapacidad temporal o, en su caso, el de la persona responsable de su traslado;
+II. El nombre del automovilista con discapacidad temporal o, en su caso, el de la persona responsable de su traslado;
 
-La fotografía del titular del permiso temporal;
+III. La fotografía del titular del permiso temporal;
 
-La Autoridad del sector Salud que expide el Certificado de incapacidad temporal o el dictamen médico;
+IV. La Autoridad del sector Salud que expide el Certificado de incapacidad temporal o el dictamen médico;
 
-La vigencia que corresponderá a la incapacidad temporal que señale el dictamen médico;
+V. La vigencia que corresponderá a la incapacidad temporal que señale el dictamen médico;
 
-Los datos del vehículo debiendo de estar completamente visible el número de placas en que se trasladará a la persona discapacitada temporalmente; y
+VI. Los datos del vehículo debiendo de estar completamente visible el número de placas en que se trasladará a la persona discapacitada temporalmente; y
 
-La leyenda: "El presente permiso temporal es utilizado por la persona con discapacidad temporal, para que el vehículo que lo transporte pueda hacer uso de los espacios destinados para personas con discapacidad. Solicitando a las autoridades correspondientes, brindar la (sic) facilidades necesarias, para el correcto uso del presente permiso temporal."
+VII. La leyenda: "El presente permiso temporal es utilizado por la persona con discapacidad temporal, para que el vehículo que lo transporte pueda hacer uso de los espacios destinados para personas con discapacidad. Solicitando a las autoridades correspondientes, brindar la (sic) facilidades necesarias, para el correcto uso del presente permiso temporal."
 
 *ADICIONADO, P.O. 16 DE FEBRERO DE 2014*
 
@@ -509,15 +509,15 @@ En los Municipios se reconocerá la validez de las licencias de conducir vigente
 
 De acuerdo a la categoría de vehículos, para cuyo manejo es necesaria la licencia, los conductores se clasificarán en las siguientes categorías:
 
-Automovilista
+I. Automovilista
 
 La persona que conduce vehículos de servicio particular, sin percibir retribución de terceros por dicha actividad.
 
-CHOFER
+II. CHOFER
 
 El conductor de toda clase de vehículos automotores de Servicio Público de Transporte de Pasajeros y de Carga, así como los Mercantiles de Servicio de Carga.
 
-MOTOCICLISTA
+III. MOTOCICLISTA
 
 La persona que conduce este tipo de vehículos.
 
@@ -535,55 +535,55 @@ Las licencias deberán contener la información suficiente para la identificaci�
 
 Para obtener o renovar licencia de conducción de vehículos, previo pago de los derechos correspondientes, el interesado presentará la solicitud a la Dirección Municipal respectiva, debiendo cumplir los requisitos que a continuación se enlistan, atendiendo al tipo solicitado, y a lo dispuesto en el artículo anterior.
 
-De Automovilista
+I. De Automovilista
 
-Acreditar haber cumplido dieciséis años, con copia certificada del acta de nacimiento;
+a) Acreditar haber cumplido dieciséis años, con copia certificada del acta de nacimiento;
 
-Saber leer y escribir;
+b) Saber leer y escribir;
 
-Comprobar domicilio actual;
+c) Comprobar domicilio actual;
 
-Presentar examen médico de agudeza audiovisual y de integridad física ante la Dirección, o constancia de que dicho examen fue efectuado por alguna institución médica en fecha reciente.
+d) Presentar examen médico de agudeza audiovisual y de integridad física ante la Dirección, o constancia de que dicho examen fue efectuado por alguna institución médica en fecha reciente.
 
 *REFORMADO, P.O. 20 DE DICIEMBRE DE 2015*
 
 En el caso de las personas con discapacidad, el reconocimiento médico deberá tomar en cuenta el tipo de incapacidad del solicitante, su habilidad para superarla, y el acondicionamiento de su vehículo.
 
-Aprobar examen teórico sobre el conocimiento de esta Ley y del reglamento Municipal de la materia;
+e) Aprobar examen teórico sobre el conocimiento de esta Ley y del reglamento Municipal de la materia;
 
-Aprobar examen práctico de conducción.
+f) Aprobar examen práctico de conducción.
 
 Los requisitos indicados en los incisos e) y f) que anteceden, quedarán satisfechos con la constancia de aprobación expedida por la Dirección Municipal.
 
-Manifestación del grupo sanguíneo y factor RH.
+g) Manifestación del grupo sanguíneo y factor RH.
 
-De Chofer del Servicio Público
+II. De Chofer del Servicio Público
 
-Acreditar haber cumplido dieciocho años, con copia certificada del acta de nacimiento;
+a) Acreditar haber cumplido dieciocho años, con copia certificada del acta de nacimiento;
 
-Saber leer y escribir;
+b) Saber leer y escribir;
 
-Comprobar domicilio actual;
+c) Comprobar domicilio actual;
 
-Presentar examen médico de agudeza audiovisual, de integridad física y psicométrico, ante la Dirección Municipal o constancia de que dicho examen fue efectuado por alguna institución médica en fecha reciente;
+d) Presentar examen médico de agudeza audiovisual, de integridad física y psicométrico, ante la Dirección Municipal o constancia de que dicho examen fue efectuado por alguna institución médica en fecha reciente;
 
-Aprobar examen teórico sobre el conocimiento de la presente Ley y del Reglamento Municipal correspondiente;
+e) Aprobar examen teórico sobre el conocimiento de la presente Ley y del Reglamento Municipal correspondiente;
 
-Aprobar examen práctico de conducción y pericia en el manejo de toda clase de automóviles o camiones, y sobre el tránsito en el Municipio.
+f) Aprobar examen práctico de conducción y pericia en el manejo de toda clase de automóviles o camiones, y sobre el tránsito en el Municipio.
 
 Los requisitos indicados en los incisos e) y f), que anteceden, quedarán satisfechos con la constancia de aprobación expedida por la Dirección Municipal.
 
-Manifestación del grupo sanguíneo y factor RH;
+g) Manifestación del grupo sanguíneo y factor RH;
 
-Comprobar mediante constancia expedida por autoridad competente, que no ha sido condenado por sentencia ejecutoria, por delitos contra la salud y la moral, robo, asalto, homicidio y lesiones provocadas por accidentes de vehículo, o de cualquier otro que indique conducta incompatible con la seguridad de los pasajeros;
+h) Comprobar mediante constancia expedida por autoridad competente, que no ha sido condenado por sentencia ejecutoria, por delitos contra la salud y la moral, robo, asalto, homicidio y lesiones provocadas por accidentes de vehículo, o de cualquier otro que indique conducta incompatible con la seguridad de los pasajeros;
 
-No estar suspendido o privado por sentencia ejecutoria, para ejercer como chofer; y
+i) No estar suspendido o privado por sentencia ejecutoria, para ejercer como chofer; y
 
-Para solicitar la reposición de la licencia, deberá presentarse el examen de conservación de aptitudes de manejo.
+j) Para solicitar la reposición de la licencia, deberá presentarse el examen de conservación de aptitudes de manejo.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 23 DE OCTUBRE DE 2025*
 
-DE MOTOCICLISTA
+III. DE MOTOCICLISTA
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 23 DE OCTUBRE DE 2025*
 
@@ -595,11 +595,11 @@ Tratándose de menores de dieciocho años, deberán exhibir autorización del pa
 
 Para solicitar la reposición o reexpedición de las licencias, previo pago de los derechos y en su caso de las multas, se requerirá:
 
-Entregar copia de la licencia vencida, o en su defecto, proporcionar número;
+I. Entregar copia de la licencia vencida, o en su defecto, proporcionar número;
 
-Aprobar el examen médico que corresponda al tipo de licencia de que se trate; y
+II. Aprobar el examen médico que corresponda al tipo de licencia de que se trate; y
 
-Para las licencias de chofer, además deberá presentarse el examen de conservación de aptitudes de manejo.
+III. Para las licencias de chofer, además deberá presentarse el examen de conservación de aptitudes de manejo.
 
 ###### Artículo 43.
 
@@ -615,23 +615,23 @@ Los padres o tutores de los menores que tengan entre 16 años cumplidos y menos 
 
 *REFORMADA, P.O. 12 DE MAYO DE 2011*
 
-Presentar solicitud en la forma que proporcione la Dirección Municipal de Tránsito y Seguridad Vial o sus equivalentes, firmada por uno de los padres o tutores, quien manifestará su responsabilidad civil con los daños que sus hijos o pupilos puedan causar a terceros;
+I. Presentar solicitud en la forma que proporcione la Dirección Municipal de Tránsito y Seguridad Vial o sus equivalentes, firmada por uno de los padres o tutores, quien manifestará su responsabilidad civil con los daños que sus hijos o pupilos puedan causar a terceros;
 
 *REFORMADA, P.O. 12 DE MAYO DE 2011*
 
-Entregar carta responsiva firmada por el padre, la madre o el tutor en donde declare bajo protesta de decir verdad que el menor sabe leer y escribir y que tiene capacidad física para conducir el vehículo conforme al permiso solicitado;
+II. Entregar carta responsiva firmada por el padre, la madre o el tutor en donde declare bajo protesta de decir verdad que el menor sabe leer y escribir y que tiene capacidad física para conducir el vehículo conforme al permiso solicitado;
 
 *REFORMADA, P.O. 12 DE MAYO DE 2011*
 
-Comprobar la edad con la respectiva acta de nacimiento, y acreditar la identidad del menor;
+III. Comprobar la edad con la respectiva acta de nacimiento, y acreditar la identidad del menor;
 
 *REFORMADA, P.O. 12 DE MAYO DE 2011*
 
-Presentar identificación del padre o tutor del menor, acreditando su domicilio con un comprobante que tenga una antigüedad mayor a tres meses;
+IV. Presentar identificación del padre o tutor del menor, acreditando su domicilio con un comprobante que tenga una antigüedad mayor a tres meses;
 
 *REFORMADA, P.O. 12 DE MAYO DE 2011*
 
-Aprobar examen de manejo y conocimiento de la ley y el reglamento de la materia.
+V. Aprobar examen de manejo y conocimiento de la ley y el reglamento de la materia.
 
 *REFORMADO, P.O. 12 DE MAYO DE 2011*
 
@@ -639,19 +639,19 @@ Estos requisitos quedarán satisfechos con la constancia de aprobación expedida
 
 *REFORMADA, P.O. 12 DE MAYO DE 2011*
 
-Presentar examen médico de agudeza audiovisual efectuado por la autoridad competente en materia de vialidad;
+VI. Presentar examen médico de agudeza audiovisual efectuado por la autoridad competente en materia de vialidad;
 
 *REFORMADA, P.O. 12 DE MAYO DE 2011*
 
-Presentar identificación vigente, carta de buena conducta y copia de calificaciones expedidas por la institución educativa en la que curse sus estudios o del lugar donde labora;
+VII. Presentar identificación vigente, carta de buena conducta y copia de calificaciones expedidas por la institución educativa en la que curse sus estudios o del lugar donde labora;
 
 *REFORMADA, P.O. 12 DE MAYO DE 2011*
 
-Entregar copia de la póliza del seguro vigente con cobertura de daños a terceros del vehículo que conducirá; y
+VIII. Entregar copia de la póliza del seguro vigente con cobertura de daños a terceros del vehículo que conducirá; y
 
 *REFORMADA, P.O. 12 DE MAYO DE 2011*
 
-En caso de tutela, deberá ser demostrada documentalmente.
+IX. En caso de tutela, deberá ser demostrada documentalmente.
 
 *REFORMADO, P.O. 12 DE MAYO DE 2011*
 
@@ -681,13 +681,13 @@ El propietario del vehículo manejado por un menor de edad que no haya obtenido 
 
 Cuando un menor de edad con licencia cometa alguna infracción en estado de ebriedad o bajo influjo de estupefacientes, sicotrópicos y otras sustancias tóxicas, la autoridad municipal deberá impedir la circulación del vehículo. En estos casos, la autoridad competente deberá observar las siguientes prevenciones:
 
-Notificará de inmediato a los padres del menor, o a quien tenga su representación legal;
+I. Notificará de inmediato a los padres del menor, o a quien tenga su representación legal;
 
-Cancelará la licencia hasta que cumpla la mayoría de edad, haciendo la notificación al interesado;
+II. Cancelará la licencia hasta que cumpla la mayoría de edad, haciendo la notificación al interesado;
 
-Impondrá las sanciones que procedan, sin perjuicios de la responsabilidad legal; y
+III. Impondrá las sanciones que procedan, sin perjuicios de la responsabilidad legal; y
 
-Retirar el vehículo.
+IV. Retirar el vehículo.
 
 ###### Artículo 45.
 
@@ -699,49 +699,49 @@ A toda persona con discapacidad para la conducción normal de vehículos de moto
 
 A ninguna persona se le expedirá o reexpedirá una licencia cuando se encuentre en los siguientes casos:
 
-Cuando la licencia esté suspendida o cancelada;
+I. Cuando la licencia esté suspendida o cancelada;
 
-Cuando la Dirección Municipal compruebe que el solicitante es adicto a las bebidas alcohólicas o a los estupefacientes, psicotrópicos u otras sustancias tóxicas;
+II. Cuando la Dirección Municipal compruebe que el solicitante es adicto a las bebidas alcohólicas o a los estupefacientes, psicotrópicos u otras sustancias tóxicas;
 
-Cuando se advierta que el solicitante presenta alguna incapacidad mental o física que le impida conducir vehículos de motor, y no demuestre mediante certificado médico haberse rehabilitado; y
+III. Cuando se advierta que el solicitante presenta alguna incapacidad mental o física que le impida conducir vehículos de motor, y no demuestre mediante certificado médico haberse rehabilitado; y
 
-Cuando la documentación exhibida sea falsa o se proporcionen informes falsos en la solicitud correspondiente.
+IV. Cuando la documentación exhibida sea falsa o se proporcionen informes falsos en la solicitud correspondiente.
 
-Cuando el solicitante no acredite cumplir con los requisitos consignados en el artículo 41 de la presente Ley.
+V. Cuando el solicitante no acredite cumplir con los requisitos consignados en el artículo 41 de la presente Ley.
 
-Cuando así lo ordene la autoridad judicial.
+VI. Cuando así lo ordene la autoridad judicial.
 
 ###### Artículo 47.
 
 La validez de la licencia se suspenderá de uno a doce meses:
 
-Cuando el titular de la misma sea sancionado por cometer alguna infracción a la Ley o conduciendo en estado de ebriedad, bajo los efectos de sustancias tóxicas o psicotrópicos;
+I. Cuando el titular de la misma sea sancionado por cometer alguna infracción a la Ley o conduciendo en estado de ebriedad, bajo los efectos de sustancias tóxicas o psicotrópicos;
 
-Cuando el titular de la misma reincida en el exceso de los límites de velocidad establecidos;
+II. Cuando el titular de la misma reincida en el exceso de los límites de velocidad establecidos;
 
-Cuando dolosamente el titular de la misma haya causado algún daño; y
+III. Cuando dolosamente el titular de la misma haya causado algún daño; y
 
-En los demás casos que establezca la presente Ley y el reglamento de la materia.
+IV. En los demás casos que establezca la presente Ley y el reglamento de la materia.
 
 ###### Artículo 48.
 
 Las licencias se cancelarán en los siguientes casos:
 
-Cuando el titular sea sancionado por segunda vez en un año, por cometer alguna infracción a la Ley o al reglamento municipal, conduciendo un vehículo en estado de ebriedad, legalmente comprobado;
+I. Cuando el titular sea sancionado por segunda vez en un año, por cometer alguna infracción a la Ley o al reglamento municipal, conduciendo un vehículo en estado de ebriedad, legalmente comprobado;
 
-Cuando el titular cometa por segunda vez en un año alguna infracción a la presente Ley o al reglamento municipal bajo la influencia, legalmente comprobada, de estupefacientes, psicotrópicos u otras sustancias tóxicas;
-
-*REFORMADA, P.O. 19 DE MAYO DE 2024*
-
-Cuando al titular se le sancione en dos ocasiones con la suspensión de la licencia;
+II. Cuando el titular cometa por segunda vez en un año alguna infracción a la presente Ley o al reglamento municipal bajo la influencia, legalmente comprobada, de estupefacientes, psicotrópicos u otras sustancias tóxicas;
 
 *REFORMADA, P.O. 19 DE MAYO DE 2024*
 
-Cuando se compruebe que la información proporcionada para su expedición sea falsa, o alguno de los documentos o constancias exhibidas sean falsas o apócrifas, y
+III. Cuando al titular se le sancione en dos ocasiones con la suspensión de la licencia;
+
+*REFORMADA, P.O. 19 DE MAYO DE 2024*
+
+IV. Cuando se compruebe que la información proporcionada para su expedición sea falsa, o alguno de los documentos o constancias exhibidas sean falsas o apócrifas, y
 
 *ADICIONADA, P.O. 19 DE MAYO DE 2024*
 
-Por resolución judicial firme que así lo determine.
+V. Por resolución judicial firme que así lo determine.
 
 Estos hechos serán puestos del conocimiento de la autoridad competente, en su caso.
 
@@ -749,11 +749,11 @@ Estos hechos serán puestos del conocimiento de la autoridad competente, en su c
 
 En los casos de suspensión o de cancelación de licencias se procederá como sigue:
 
-Suspensión:
+I. Suspensión:
 
 El Titular deberá reintegrar la licencia a la Dirección Municipal en un término de cinco días, contados a partir de la notificación de suspensión. La Dirección Municipal retendrá la licencia y comunicará tal hecho a la autoridad competente del Gobierno del Estado de Durango, señalando el término de suspensión.
 
-Cancelación:
+II. Cancelación:
 
 El Titular deberá reintegrar la licencia a la Dirección Municipal en un término de cinco días, contados a partir de la notificación de cancelación. La Dirección Municipal registrará la cancelación en el registro que al efecto lleve y comunicará tal hecho a la autoridad competente del Gobierno del Estado de Durango, para evitar sea expedida una nueva licencia al referido Titular.
 
@@ -877,15 +877,15 @@ Dentro de los 30 días posteriores a la publicación del presente Decreto, el Ej
 
 El reglamento deberá contener entre otras disposiciones lo siguiente:
 
-La fecha de inicio del programa de registro;
+a) La fecha de inicio del programa de registro;
 
-La fecha de inicio del retiro de circulación de los vehículos que incumplan con lo dispuesto en el presente decreto;
+b) La fecha de inicio del retiro de circulación de los vehículos que incumplan con lo dispuesto en el presente decreto;
 
-La obligación de no generar conceptos por multa por las infracciones a las disposiciones del presente Decreto, en lo relativo al registro estatal de vehículos; y
+c) La obligación de no generar conceptos por multa por las infracciones a las disposiciones del presente Decreto, en lo relativo al registro estatal de vehículos; y
 
-La obligación de establecer los supuestos en que deberán actualizarse el registro y en su caso si existe algún costo de recuperación.
+d) La obligación de establecer los supuestos en que deberán actualizarse el registro y en su caso si existe algún costo de recuperación.
 
-En caso de que el Gobierno del Estado de Durango, considere necesario el cobro de algún aprovechamiento, en relación a la alta, actualización y/o operación del Registro Estatal de Vehículos, deberá establecerse dicho cobro en el Reglamento de esta Ley que, para el efecto emita la Secretaría de Seguridad Pública del Estado de Durango, con excepción de los vehículos a que se refiere el segundo párrafo del artículo 128 quater.
+e) En caso de que el Gobierno del Estado de Durango, considere necesario el cobro de algún aprovechamiento, en relación a la alta, actualización y/o operación del Registro Estatal de Vehículos, deberá establecerse dicho cobro en el Reglamento de esta Ley que, para el efecto emita la Secretaría de Seguridad Pública del Estado de Durango, con excepción de los vehículos a que se refiere el segundo párrafo del artículo 128 quater.
 
 **Transitorio TERCERO.**
 

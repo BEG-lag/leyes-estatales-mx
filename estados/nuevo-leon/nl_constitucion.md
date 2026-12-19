@@ -583,11 +583,11 @@ El Estado promoverá políticas públicas destinadas a prevenir, minimizar o eli
 
 El Estado, de conformidad con su ámbito de competencia, adoptará las medidas necesarias para garantizar el ejercicio de este derecho, así como:
 
-Prevenir y sancionar cualquier tipo de violencia contra las mujeres y niñas.
+I. Prevenir y sancionar cualquier tipo de violencia contra las mujeres y niñas.
 
-El derecho a la participación ciudadana y a la defensa de sus derechos conforme a lo dispuesto por la Constitución y las leyes correspondientes.
+II. El derecho a la participación ciudadana y a la defensa de sus derechos conforme a lo dispuesto por la Constitución y las leyes correspondientes.
 
-El derecho a una vida libre de todo tipo de violencia o discriminación.
+III. El derecho a una vida libre de todo tipo de violencia o discriminación.
 
 ### Título III · DEL TERRITORIO Y LOS HABITANTES DEL ESTADO
 
@@ -607,9 +607,9 @@ El territorio del Estado es el que actualmente tiene de conformidad con el artí
 
 Son neoloneses:
 
-Las personas nacidas en el territorio del Estado o fuera de este que sean descendientes de madre o padre neoleonés.
+I. Las personas nacidas en el territorio del Estado o fuera de este que sean descendientes de madre o padre neoleonés.
 
-Las personas mexicanas por nacimiento o naturalización avecindadas en el Estado.
+II. Las personas mexicanas por nacimiento o naturalización avecindadas en el Estado.
 
 ###### Artículo 53.
 
@@ -623,9 +623,9 @@ La vecindad se adquiere por la residencia habitual y constante en territorio del
 
 Las personas en el Estado tienen derecho a lo siguiente:
 
-A la protección decidida y eficaz de las leyes y de las autoridades del Estado.
+I. A la protección decidida y eficaz de las leyes y de las autoridades del Estado.
 
-A la preferencia, en igualdad de circunstancias, en toda clase de concesiones y para todos los empleos, honores o cargos públicos dependientes del Estado o de los municipios.
+II. A la preferencia, en igualdad de circunstancias, en toda clase de concesiones y para todos los empleos, honores o cargos públicos dependientes del Estado o de los municipios.
 
 ###### Artículo 55.
 
@@ -633,17 +633,17 @@ A la preferencia, en igualdad de circunstancias, en toda clase de concesiones y 
 
 Son obligaciones de quienes habitan en el Estado:
 
-Ser responsables de que sus hijos y pupilos menores de dieciocho años concurran a las escuelas para recibir educación obligatoria y, en su caso, reciban la militar, en los términos que establezca la ley, así como participar en su proceso educativo, a revisar su progreso y desempeño, velando siempre por el interés superior de la niñez y de la primera infancia, e inculcando los valores sociales y familiares. Del mismo modo, deberán velar por el bienestar de las madres y los padres cuando estos últimos sean adultos mayores.
+I. Ser responsables de que sus hijos y pupilos menores de dieciocho años concurran a las escuelas para recibir educación obligatoria y, en su caso, reciban la militar, en los términos que establezca la ley, así como participar en su proceso educativo, a revisar su progreso y desempeño, velando siempre por el interés superior de la niñez y de la primera infancia, e inculcando los valores sociales y familiares. Del mismo modo, deberán velar por el bienestar de las madres y los padres cuando estos últimos sean adultos mayores.
 
-Contribuir para los gastos públicos, así de la Federación como del Estado y municipio en que residan, de la manera proporcional y equitativa que dispongan las leyes, inscribiéndose en las Oficinas recaudadoras respectivas, manifestando el valor real de sus propiedades o la importancia de la profesión o giro de que subsistan.
+II. Contribuir para los gastos públicos, así de la Federación como del Estado y municipio en que residan, de la manera proporcional y equitativa que dispongan las leyes, inscribiéndose en las Oficinas recaudadoras respectivas, manifestando el valor real de sus propiedades o la importancia de la profesión o giro de que subsistan.
 
 La forma de efectuar el cumplimiento de la obligación señalada en la presente fracción será establecida mediante las leyes.
 
-Honrar la memoria del Estado, cumplir y vigilar el cumplimiento de las leyes y procurar, por todos los medios lícitos que estén a su alcance, el engrandecimiento y prosperidad del Estado.
+III. Honrar la memoria del Estado, cumplir y vigilar el cumplimiento de las leyes y procurar, por todos los medios lícitos que estén a su alcance, el engrandecimiento y prosperidad del Estado.
 
-Cuidar y velar por sus tradiciones, su identidad regional, y de su patrimonio ecológico, cultural y artístico.
+IV. Cuidar y velar por sus tradiciones, su identidad regional, y de su patrimonio ecológico, cultural y artístico.
 
-Las obligaciones establecidas en la Constitución Política de los Estados Unidos Mexicanos.
+V. Las obligaciones establecidas en la Constitución Política de los Estados Unidos Mexicanos.
 
 ###### Artículo 56.
 
@@ -653,17 +653,17 @@ Son derechos de la ciudadanía mexicana que habite en el Estado:
 
 I- Ejercer el sufragio efectivo, universal, libre, directo y secreto.
 
-Ser votado en condiciones de paridad para todos los cargos de elección popular, cumpliendo los criterios que establezca la ley. El derecho de solicitar el registro de candidaturas ante cualquier autoridad electoral corresponde a los partidos políticos, así como a los ciudadanos que soliciten su registro de manera independiente y cumplan con los requisitos, condiciones y términos que determine la ley.
+II. Ser votado en condiciones de paridad para todos los cargos de elección popular, cumpliendo los criterios que establezca la ley. El derecho de solicitar el registro de candidaturas ante cualquier autoridad electoral corresponde a los partidos políticos, así como a los ciudadanos que soliciten su registro de manera independiente y cumplan con los requisitos, condiciones y términos que determine la ley.
 
-Hacer peticiones, reclamaciones o protestas en asuntos políticos e iniciar leyes ante el Congreso del Estado.
+III. Hacer peticiones, reclamaciones o protestas en asuntos políticos e iniciar leyes ante el Congreso del Estado.
 
-Asociarse individual y libremente para tratar en forma pacífica los asuntos políticos del Estado.
+IV. Asociarse individual y libremente para tratar en forma pacífica los asuntos políticos del Estado.
 
-Formar partidos políticos y afiliarse a ellos de manera libre, voluntaria e individual, en los términos que prevean las leyes.
+V. Formar partidos políticos y afiliarse a ellos de manera libre, voluntaria e individual, en los términos que prevean las leyes.
 
-Votar en las consultas populares sobre temas de trascendencia estatal o municipal que se llevarán a cabo conforme a lo siguiente y lo que establezcan las leyes aplicables.
+VI. Votar en las consultas populares sobre temas de trascendencia estatal o municipal que se llevarán a cabo conforme a lo siguiente y lo que establezcan las leyes aplicables.
 
-Participar en los procesos de revocación de mandato, en términos de esta Constitución.
+VII. Participar en los procesos de revocación de mandato, en términos de esta Constitución.
 
 ###### Artículo 57.
 
@@ -673,11 +673,11 @@ Son obligaciones de la ciudadanía mexicana que habite en el Estado:
 
 I-. Inscribirse en los padrones electorales en los términos que determinen las leyes.
 
-Votar en las elecciones populares en el Distrito y Sección que les corresponda.
+II. Votar en las elecciones populares en el Distrito y Sección que les corresponda.
 
-Desempeñar los cargos de elección popular en el Estado, siempre que tengan los requisitos que determina la ley para cada uno de ellos.
+III. Desempeñar los cargos de elección popular en el Estado, siempre que tengan los requisitos que determina la ley para cada uno de ellos.
 
-Desempeñar los cargos concejiles y las funciones electorales.
+IV. Desempeñar los cargos concejiles y las funciones electorales.
 
 #### Capítulo III · DE LOS INSTRUMENTOS DE PARTICIPACIÓN CIUDADANA
 
@@ -689,19 +689,19 @@ Las personas tienen el derecho a participar en las decisiones del Estado a trav�
 
 Los instrumentos de participación ciudadana serán mínimo los siguientes:
 
-Consulta popular.
+I. Consulta popular.
 
-Consulta ciudadana.
+II. Consulta ciudadana.
 
-Iniciativa popular.
+III. Iniciativa popular.
 
-Audiencia pública.
+IV. Audiencia pública.
 
-Contralorías sociales.
+V. Contralorías sociales.
 
-Presupuesto participativo.
+VI. Presupuesto participativo.
 
-Revocación de mandato.
+VII. Revocación de mandato.
 
 La ley determinará la forma y los mecanismos por los que se organizarán, convocarán y desarrollarán los instrumentos de participación ciudadana.
 
@@ -711,33 +711,33 @@ La ley determinará la forma y los mecanismos por los que se organizarán, convo
 
 La consulta popular se organizará, convocará y desarrollará de conformidad con lo dispuesto por la ley correspondiente, de acuerdo a las siguientes disposiciones:
 
-Serán convocadas por el Congreso del Estado a petición de:
+I. Serán convocadas por el Congreso del Estado a petición de:
 
-El Ejecutivo del Estado.
+a) El Ejecutivo del Estado.
 
-El equivalente al treinta y tres por ciento de quienes integran el Congreso del Estado.
+b) El equivalente al treinta y tres por ciento de quienes integran el Congreso del Estado.
 
-Para el caso de las consultas populares de temas de trascendencia estatal, la ciudadanía en un número equivalente, al menos, al dos por ciento de las personas inscritas en la lista nominal de electores del Estado, en los términos que determine la ley.
+c) Para el caso de las consultas populares de temas de trascendencia estatal, la ciudadanía en un número equivalente, al menos, al dos por ciento de las personas inscritas en la lista nominal de electores del Estado, en los términos que determine la ley.
 
 Para el caso de las consultas populares de temas de trascendencia municipal, la ciudadanía del municipio en un número equivalente, al menos, al dos por ciento de las personas inscritas en la lista nominal de electores del municipio que corresponda, en los términos que determine la ley.
 
 Con excepción de las hipótesis previstas en el inciso c) anterior, la petición deberá ser aprobada por la mayoría del Congreso.
 
-Cuando la participación total corresponda, al menos, al cuarenta por ciento de las personas inscritas en la lista nominal de electores del Estado o del municipio, según corresponda, el resultado será vinculatorio para el poder Ejecutivo, el Congreso del Estado, los Ayuntamientos y las autoridades competentes.
+II. Cuando la participación total corresponda, al menos, al cuarenta por ciento de las personas inscritas en la lista nominal de electores del Estado o del municipio, según corresponda, el resultado será vinculatorio para el poder Ejecutivo, el Congreso del Estado, los Ayuntamientos y las autoridades competentes.
 
-No podrán ser objeto de consulta popular la restricción de los derechos humanos reconocidos por esta Constitución, ni en los tratados internacionales de los que el Estado Mexicano sea parte, ni las garantías para su protección, así como los principios consagrados en sus artículos 1, 29 y 30; la permanencia o continuidad en el cargo de los servidores públicos de elección popular, la materia electoral, el sistema financiero, ingresos, gastos y el Presupuesto de Egresos del Estado, las obras de infraestructura en ejecución y la seguridad en el Estado. El Tribunal Superior de Justicia del Estado resolverá, previo a la convocatoria que realice el Congreso, sobre la constitucionalidad de la materia a que se refiera la consulta.
+III. No podrán ser objeto de consulta popular la restricción de los derechos humanos reconocidos por esta Constitución, ni en los tratados internacionales de los que el Estado Mexicano sea parte, ni las garantías para su protección, así como los principios consagrados en sus artículos 1, 29 y 30; la permanencia o continuidad en el cargo de los servidores públicos de elección popular, la materia electoral, el sistema financiero, ingresos, gastos y el Presupuesto de Egresos del Estado, las obras de infraestructura en ejecución y la seguridad en el Estado. El Tribunal Superior de Justicia del Estado resolverá, previo a la convocatoria que realice el Congreso, sobre la constitucionalidad de la materia a que se refiera la consulta.
 
-El Instituto Estatal Electoral y de Participación Ciudadana tendrá a su cargo, en forma directa, la verificación del requisito establecido en el inciso c) de la fracción I del presente artículo, así como la organización, difusión, desarrollo, cómputo y declaración de resultados.
+IV. El Instituto Estatal Electoral y de Participación Ciudadana tendrá a su cargo, en forma directa, la verificación del requisito establecido en el inciso c) de la fracción I del presente artículo, así como la organización, difusión, desarrollo, cómputo y declaración de resultados.
 
 El Instituto Estatal Electoral y de Participación Ciudadana promoverá la participación de la ciudadanía en las consultas populares y será la única instancia a cargo de la difusión de las mismas. La promoción deberá ser imparcial y de ninguna manera podrá estar dirigida a influir en las preferencias de la ciudadanía, sino que deberá enfocarse en promover la discusión informada y la reflexión. Ninguna otra persona física o moral, sea a título propio o por cuenta de terceros, podrá contratar propaganda en radio y televisión dirigida a influir en la opinión ciudadana sobre las consultas populares.
 
 Durante el tiempo que comprende el proceso de consulta popular, desde la convocatoria y hasta la conclusión de la jornada, deberá suspenderse la difusión en los medios de comunicación de toda propaganda gubernamental del Estado y los municipios, salvo aquellas que tengan como fin difundir campañas de información de las autoridades electorales, las relativas a los servicios educativos y de salud, o las necesarias para la protección civil en casos de emergencia.
 
-Las consultas populares convocadas con base en la presente fracción, se realizarán el primer domingo de agosto, conforme a los requisitos y procedimiento que señale la ley secundaria.
+V. Las consultas populares convocadas con base en la presente fracción, se realizarán el primer domingo de agosto, conforme a los requisitos y procedimiento que señale la ley secundaria.
 
-Las resoluciones del Instituto Estatal Electoral y de Participación Ciudadana podrán ser impugnadas ante el Tribunal Electoral del Estado; en términos de lo dispuesto en el artículo 164 de la presente Constitución.
+VI. Las resoluciones del Instituto Estatal Electoral y de Participación Ciudadana podrán ser impugnadas ante el Tribunal Electoral del Estado; en términos de lo dispuesto en el artículo 164 de la presente Constitución.
 
-Las leyes establecerán lo conducente para hacer efectivo lo dispuesto en la presente fracción.
+VII. Las leyes establecerán lo conducente para hacer efectivo lo dispuesto en la presente fracción.
 
 ###### Artículo 60.
 
@@ -745,23 +745,23 @@ Las leyes establecerán lo conducente para hacer efectivo lo dispuesto en la pre
 
 La revocación de mandato del Gobernador del Estado es el instrumento de participación solicitado por la ciudadanía para determinar la conclusión anticipada en el desempeño del cargo a partir de la pérdida de la confianza y se llevará a cabo conforme a lo siguiente y lo que establezcan las leyes aplicables:
 
-Será convocado por el Instituto Estatal Electoral y de Participación Ciudadana a petición de la ciudadanía en un número equivalente, al menos, al diez por ciento de los inscritos en la lista nominal de electores, siempre y cuando la solicitud corresponda a por lo menos a la mitad más uno de los municipios de la entidad.
+I. Será convocado por el Instituto Estatal Electoral y de Participación Ciudadana a petición de la ciudadanía en un número equivalente, al menos, al diez por ciento de los inscritos en la lista nominal de electores, siempre y cuando la solicitud corresponda a por lo menos a la mitad más uno de los municipios de la entidad.
 
 El Instituto Estatal Electoral y de Participación Ciudadana, dentro de los siguientes treinta días a que se reciba la solicitud, verificará el requisito establecido en el párrafo anterior y emitirá inmediatamente la convocatoria al proceso para la revocación de mandato.
 
-Se podrá solicitar en una sola ocasión y durante los tres meses posteriores a la conclusión del tercer año del periodo constitucional.
+II. Se podrá solicitar en una sola ocasión y durante los tres meses posteriores a la conclusión del tercer año del periodo constitucional.
 
 La ciudadanía podrá recabar firmas para la solicitud de revocación de mandato durante el mes previo a la fecha prevista en el párrafo anterior. El Instituto Estatal Electoral y de Participación Ciudadana emitirá, a partir de esta fecha, los formatos y medios para la recopilación de firmas, así como los lineamientos para las actividades relacionadas.
 
-La jornada, se realizará mediante votación libre, directa y secreta de ciudadanos inscritos en la lista nominal, el domingo siguiente a los noventa días posteriores a la convocatoria y en fecha no coincidente con las jornadas electorales, federal o locales.
+III. La jornada, se realizará mediante votación libre, directa y secreta de ciudadanos inscritos en la lista nominal, el domingo siguiente a los noventa días posteriores a la convocatoria y en fecha no coincidente con las jornadas electorales, federal o locales.
 
-Para que el proceso de revocación de mandato sea válido deberá haber una participación de, por lo menos, el cuarenta por ciento de las personas inscritas en la lista nominal de electores. La revocación de mandato solo procederá por mayoría absoluta.
+IV. Para que el proceso de revocación de mandato sea válido deberá haber una participación de, por lo menos, el cuarenta por ciento de las personas inscritas en la lista nominal de electores. La revocación de mandato solo procederá por mayoría absoluta.
 
-El Instituto Estatal Electoral y de Participación Ciudadana, tendrá a su cargo, en forma directa, la organización, desarrollo y cómputo de la votación. Emitirá los resultados de los procesos de revocación de mandato, los cuales podrán ser impugnados ante el Tribunal Electoral del Estado, con base en lo dispuesto en el artículo 164 de la presente Constitución.
+V. El Instituto Estatal Electoral y de Participación Ciudadana, tendrá a su cargo, en forma directa, la organización, desarrollo y cómputo de la votación. Emitirá los resultados de los procesos de revocación de mandato, los cuales podrán ser impugnados ante el Tribunal Electoral del Estado, con base en lo dispuesto en el artículo 164 de la presente Constitución.
 
-Una vez resueltas las impugnaciones que se hubieren interpuesto, el Instituto Estatal Electoral y de Participación Ciudadana emitirá la declaratoria de revocación de mandato. En caso de proceder, asumirá provisionalmente la titularidad del Poder Ejecutivo quien ocupe la Presidencia del Congreso. Dentro de los treinta días siguientes, el Congreso nombrará a quien concluirá el periodo constitucional, en ese periodo, en lo conducente, se aplicará lo dispuesto en el artículo 91 de esta Constitución.
+VI. Una vez resueltas las impugnaciones que se hubieren interpuesto, el Instituto Estatal Electoral y de Participación Ciudadana emitirá la declaratoria de revocación de mandato. En caso de proceder, asumirá provisionalmente la titularidad del Poder Ejecutivo quien ocupe la Presidencia del Congreso. Dentro de los treinta días siguientes, el Congreso nombrará a quien concluirá el periodo constitucional, en ese periodo, en lo conducente, se aplicará lo dispuesto en el artículo 91 de esta Constitución.
 
-Queda prohibido el uso de recursos públicos para la recolección de firmas, así como con fines de promoción y propaganda relacionados con los procesos de revocación de mandato.
+VII. Queda prohibido el uso de recursos públicos para la recolección de firmas, así como con fines de promoción y propaganda relacionados con los procesos de revocación de mandato.
 
 El Instituto Estatal Electoral y de Participación Ciudadana promoverá la participación ciudadana y será la única instancia a cargo de la difusión del proceso de revocación de mandato. La promoción será objetiva, imparcial y con fines informativos.
 
@@ -845,15 +845,15 @@ En la propaganda política o electoral que difundan los partidos políticos por 
 
 La ley electoral establecerá, entre otras, las disposiciones siguientes:
 
-Las reglas para establecer los límites a las erogaciones de los partidos políticos en sus procesos de precampaña y en las campañas electorales, los montos máximos que tengan las aportaciones de sus militantes y simpatizantes y el establecimiento de las sanciones para el incumplimiento de las disposiciones que se expidan en estas materias.
+I. Las reglas para establecer los límites a las erogaciones de los partidos políticos en sus procesos de precampaña y en las campañas electorales, los montos máximos que tengan las aportaciones de sus militantes y simpatizantes y el establecimiento de las sanciones para el incumplimiento de las disposiciones que se expidan en estas materias.
 
-Las bases y requisitos para la postulación y registro de personas candidatas independientes, así como sus derechos y obligaciones, garantizando su derecho al financiamiento público y el acceso a la radio y televisión en los términos establecidos en la Constitución Política de los Estados Unidos Mexicanos, en esta Constitución, así como en las leyes de la materia.
+II. Las bases y requisitos para la postulación y registro de personas candidatas independientes, así como sus derechos y obligaciones, garantizando su derecho al financiamiento público y el acceso a la radio y televisión en los términos establecidos en la Constitución Política de los Estados Unidos Mexicanos, en esta Constitución, así como en las leyes de la materia.
 
-Las reglas para que, de manera permanente, los organismos electorales y los partidos políticos, así como las candidaturas y precandidaturas en los períodos de campaña y precampaña, transparenten sus ingresos y egresos.
+III. Las reglas para que, de manera permanente, los organismos electorales y los partidos políticos, así como las candidaturas y precandidaturas en los períodos de campaña y precampaña, transparenten sus ingresos y egresos.
 
-Los términos y condiciones en que será obligatoria la participación de las personas candidatas en un debate público durante las campañas para las elecciones de la Gubernatura, Diputaciones al Congreso del Estado y los integrantes de los Ayuntamientos, cuya organización corresponderá al Instituto Estatal Electoral y de Participación Ciudadana.
+IV. Los términos y condiciones en que será obligatoria la participación de las personas candidatas en un debate público durante las campañas para las elecciones de la Gubernatura, Diputaciones al Congreso del Estado y los integrantes de los Ayuntamientos, cuya organización corresponderá al Instituto Estatal Electoral y de Participación Ciudadana.
 
-Las reglas y plazos para la realización de los procesos de precampañas y campañas electorales.
+V. Las reglas y plazos para la realización de los procesos de precampañas y campañas electorales.
 
 En todo caso, la duración de las campañas será de sesenta días naturales para la elección de Gobernador, los diputados al Congreso del Estado y los integrantes de los Ayuntamientos del Estado. En ningún caso, la duración de las precampañas podrá exceder de las dos terceras partes del tiempo de las respectivas campañas electorales.
 
@@ -929,27 +929,27 @@ Asimismo, en la integración de la legislatura, el porcentaje de representación
 
 Para ser Diputado se requiere lo siguiente:
 
-Ser ciudadano mexicano por nacimiento, en ejercicio de sus derechos civiles y políticos.
+I. Ser ciudadano mexicano por nacimiento, en ejercicio de sus derechos civiles y políticos.
 
 *REFORMADA, P.O. 6 DE JULIO DE 2026*
 
-Tener dieciocho años cumplidos al día de la elección.
+II. Tener dieciocho años cumplidos al día de la elección.
 
-Ser vecino del Estado, con residencia no menor de cinco años inmediatos anteriores a la fecha de la elección. Para quien haya nacido en el Estado bastará con que cuente con una residencia de al menos seis meses anteriores a la fecha de la elección.
+III. Ser vecino del Estado, con residencia no menor de cinco años inmediatos anteriores a la fecha de la elección. Para quien haya nacido en el Estado bastará con que cuente con una residencia de al menos seis meses anteriores a la fecha de la elección.
 
-No ser ministro de culto religioso.
+IV. No ser ministro de culto religioso.
 
-No ser Ejecutivo del Estado, Titular de cualquier dependencia, Titular del Órgano Interno de Control Estatal, Titular de algún órgano desconcentrado, descentralizado o paraestatal en la entidad.
+V. No ser Ejecutivo del Estado, Titular de cualquier dependencia, Titular del Órgano Interno de Control Estatal, Titular de algún órgano desconcentrado, descentralizado o paraestatal en la entidad.
 
-No ser Magistrado del Tribunal Superior de Justicia, del Tribunal de Justicia Administrativa, o del Tribunal Electoral del Estado.
+VI. No ser Magistrado del Tribunal Superior de Justicia, del Tribunal de Justicia Administrativa, o del Tribunal Electoral del Estado.
 
-No ser Consejero de la Judicatura del Estado, Consejero Electoral del Instituto Estatal Electoral y de Participación Ciudadana, Presidente de la Comisión Estatal de Derechos Humanos, Consejero del Instituto Estatal de Transparencia, Acceso a la Información y Protección de Datos Personales, Fiscal General del Estado, Fiscal Especializado en Combate a la Corrupción, Fiscal Especializado en Delitos Electorales, o rector de cualquier universidad pública.
+VII. No ser Consejero de la Judicatura del Estado, Consejero Electoral del Instituto Estatal Electoral y de Participación Ciudadana, Presidente de la Comisión Estatal de Derechos Humanos, Consejero del Instituto Estatal de Transparencia, Acceso a la Información y Protección de Datos Personales, Fiscal General del Estado, Fiscal Especializado en Combate a la Corrupción, Fiscal Especializado en Delitos Electorales, o rector de cualquier universidad pública.
 
-No ser Diputado ni Senador del Congreso de la Unión, ni funcionario, o empleado federal en el Estado.
+VIII. No ser Diputado ni Senador del Congreso de la Unión, ni funcionario, o empleado federal en el Estado.
 
-No ser Presidente Municipal.
+IX. No ser Presidente Municipal.
 
-No estar en servicio activo del Ejército, seis meses antes del día de la elección correspondiente.
+X. No estar en servicio activo del Ejército, seis meses antes del día de la elección correspondiente.
 
 Los servidores públicos mencionados en las fracciones anteriores, con excepción del Ejecutivo, los Consejeros electorales y los Magistrados electorales, podrán ser electos como diputados si se separan de sus cargos a más tardar un día antes del inicio de la campaña electoral correspondiente.
 
@@ -1035,11 +1035,11 @@ El Congreso del Estado se reunirá en la capital del Estado, pero podrá cambiar
 
 Las sesiones del Congreso del Estado y de las comisiones de trabajo legislativo serán presenciales, salvo que, por algún evento extraordinario decretado por autoridad competente, fuere imposible o resultare un riesgo que los Diputados concurrieran a las instalaciones del recinto oficial. De ser así, las sesiones se llevarán a cabo de manera no presencial a través de medios electrónicos, solo mientras se supera la eventualidad. Para la determinación y celebración de las sesiones no presenciales se procederá conforme a lo siguiente:
 
-Deberá emitirse una declaratoria para sesionar de manera no presencial a través de medios electrónicos y, en caso de que la naturaleza del evento así lo permita, esta deberá ser aprobada por el voto presencial de las dos terceras partes de la legislatura. Si el evento no permite la aprobación presencial, podrá autorizarse que dicha aprobación se realice de manera no presencial por dos terceras partes de la legislatura.
+I. Deberá emitirse una declaratoria para sesionar de manera no presencial a través de medios electrónicos y, en caso de que la naturaleza del evento así lo permita, esta deberá ser aprobada por el voto presencial de las dos terceras partes de la legislatura. Si el evento no permite la aprobación presencial, podrá autorizarse que dicha aprobación se realice de manera no presencial por dos terceras partes de la legislatura.
 
-La declaratoria establecerá el procedimiento mediante el cual se permita la continuidad de los trabajos legislativos, garantizando la libertad absoluta para hablar de los Diputados, la veracidad de los trabajos y el libre ejercicio del voto legislativo. Dicha declaratoria deberá ser publicada en el Periódico Oficial del Estado para que surta sus efectos y durará hasta que termine la causa que le dio origen.
+II. La declaratoria establecerá el procedimiento mediante el cual se permita la continuidad de los trabajos legislativos, garantizando la libertad absoluta para hablar de los Diputados, la veracidad de los trabajos y el libre ejercicio del voto legislativo. Dicha declaratoria deberá ser publicada en el Periódico Oficial del Estado para que surta sus efectos y durará hasta que termine la causa que le dio origen.
 
-Todas las sesiones que se celebren como consecuencia de la declaratoria emitida deberán ser transmitidas en vivo al público en general por medios electrónicos, y deberá garantizarse la máxima publicidad de estas.
+III. Todas las sesiones que se celebren como consecuencia de la declaratoria emitida deberán ser transmitidas en vivo al público en general por medios electrónicos, y deberá garantizarse la máxima publicidad de estas.
 
 Cualquier intento de simulación de un evento extraordinario deberá ser sancionado por las autoridades competentes.
 
@@ -1137,17 +1137,17 @@ Cuando el Gobernador disponga reglamentar alguna ley o decreto, fuera del caso s
 
 Las siguientes leyes tendrán el carácter de constitucionales:
 
-La que regule el proceso electoral.
+I. La que regule el proceso electoral.
 
-La que desarrolle las funciones de la Auditoría Superior del Estado.
+II. La que desarrolle las funciones de la Auditoría Superior del Estado.
 
-La que establezca el Sistema Estatal Anticorrupción.
+III. La que establezca el Sistema Estatal Anticorrupción.
 
-La que organice al Poder Judicial del Estado.
+IV. La que organice al Poder Judicial del Estado.
 
-La que desarrolle los medios de control constitucional previstos en esta Constitución.
+V. La que desarrolle los medios de control constitucional previstos en esta Constitución.
 
-La que regule al gobierno municipal.
+VI. La que regule al gobierno municipal.
 
 En la aprobación o reforma de las leyes constitucionales se guardarán las mismas reglas que en las de cualquier artículo de la Constitución, pudiendo ser discutidas y votadas en el mismo período en que sean propuestas, si así lo acordare el Congreso del Estado.
 
@@ -1159,27 +1159,27 @@ En la aprobación o reforma de las leyes constitucionales se guardarán las mism
 
 Corresponde al Congreso del Estado:
 
-Decretar las leyes relativas a la administración y gobierno interior del Estado en todos sus ramos, reformarlas y abrogarlas, en caso necesario, procurando desarrollar al máximo la autonomía constitucional del Estado de Nuevo León en lo que atañe a su régimen interior.
+I. Decretar las leyes relativas a la administración y gobierno interior del Estado en todos sus ramos, reformarlas y abrogarlas, en caso necesario, procurando desarrollar al máximo la autonomía constitucional del Estado de Nuevo León en lo que atañe a su régimen interior.
 
-Iniciar leyes y decretos ante el Congreso de la Unión, así como su reforma o abrogación y secundar, cuando lo estime conveniente, las iniciativas hechas por las legislaturas de otros estados.
+II. Iniciar leyes y decretos ante el Congreso de la Unión, así como su reforma o abrogación y secundar, cuando lo estime conveniente, las iniciativas hechas por las legislaturas de otros estados.
 
-Reclamar ante quien corresponda las leyes que emita el Congreso de la Unión y las Legislaturas de otras entidades federativas, cuando ataquen la soberanía o independencia del Estado, o que por cualquier otro motivo se consideren inconstitucionales; así como proponer vía exhorto, a los sujetos legitimados, la promoción de los medios de control constitucional procedentes en contra de aquéllas.
+III. Reclamar ante quien corresponda las leyes que emita el Congreso de la Unión y las Legislaturas de otras entidades federativas, cuando ataquen la soberanía o independencia del Estado, o que por cualquier otro motivo se consideren inconstitucionales; así como proponer vía exhorto, a los sujetos legitimados, la promoción de los medios de control constitucional procedentes en contra de aquéllas.
 
-Vigilar el cumplimiento de la Constitución y de las leyes, especialmente de las que garanticen la seguridad de las personas y de sus propiedades, así como el interés superior de la niñez y sus derechos.
+IV. Vigilar el cumplimiento de la Constitución y de las leyes, especialmente de las que garanticen la seguridad de las personas y de sus propiedades, así como el interés superior de la niñez y sus derechos.
 
-Expedir las leyes en materia municipal con base en las cuales, los Ayuntamientos podrán aprobar las normas administrativas de carácter general de aplicación en sus respectivos territorios.
+V. Expedir las leyes en materia municipal con base en las cuales, los Ayuntamientos podrán aprobar las normas administrativas de carácter general de aplicación en sus respectivos territorios.
 
-Ordenar, el establecimiento o supresión de municipios, por el voto de las dos terceras partes de quienes integren la Legislatura, especificando la extensión territorial y fijando sus límites y colindancias.
+VI. Ordenar, el establecimiento o supresión de municipios, por el voto de las dos terceras partes de quienes integren la Legislatura, especificando la extensión territorial y fijando sus límites y colindancias.
 
 Por acuerdo de las dos terceras partes de la Legislatura, se podrán suspender Ayuntamientos o declarar que estos han desaparecido, así como suspender o revocar el mandato de alguno de sus miembros, por alguna de las causas graves que la ley prevenga, respetándose en todos los casos la garantía de previa audiencia.
 
-Examinar y aprobar anualmente, a propuesta del Ejecutivo, la Ley de Ingresos del Estado y los proyectos y arbitrios de pública utilidad. Una vez analizado y discutido el proyecto de Ley de Ingresos de (sic) Estado de Nuevo León que corresponda, el Congreso del Estado podrá modificarlo, motivando y justificando los cambios realizados.
+VII. Examinar y aprobar anualmente, a propuesta del Ejecutivo, la Ley de Ingresos del Estado y los proyectos y arbitrios de pública utilidad. Una vez analizado y discutido el proyecto de Ley de Ingresos de (sic) Estado de Nuevo León que corresponda, el Congreso del Estado podrá modificarlo, motivando y justificando los cambios realizados.
 
 Si terminado un año, por cualquier circunstancia no se hubiere aprobado la Ley de Ingresos del Estado de Nuevo León que deba aplicarse al siguiente ejercicio, mientras no haya aprobación expresa en diverso sentido seguirá vigente la misma del ejercicio que termina.
 
-Aprobar la Ley Orgánica que establezca la estructura fundamental de la organización de la Administración Pública, señalando los ramos que la integran y sus respectivas competencias.
+VIII. Aprobar la Ley Orgánica que establezca la estructura fundamental de la organización de la Administración Pública, señalando los ramos que la integran y sus respectivas competencias.
 
-Examinar y aprobar anualmente, a propuesta del Ejecutivo, el Presupuesto de Egresos de los Poderes del Estado y los proyectos y arbitrios de pública utilidad. Una vez analizado y discutido el proyecto de ley correspondiente, el Congreso podrá modificarlo, motivando y justificando los cambios realizados; además establecerá en él, los sueldos aplicables a el Ejecutivo y los Secretarios que le reporten, así como las partidas autorizadas para remuneraciones de todos los servidores públicos del Estado.
+IX. Examinar y aprobar anualmente, a propuesta del Ejecutivo, el Presupuesto de Egresos de los Poderes del Estado y los proyectos y arbitrios de pública utilidad. Una vez analizado y discutido el proyecto de ley correspondiente, el Congreso podrá modificarlo, motivando y justificando los cambios realizados; además establecerá en él, los sueldos aplicables a el Ejecutivo y los Secretarios que le reporten, así como las partidas autorizadas para remuneraciones de todos los servidores públicos del Estado.
 
 El presupuesto seguirá el proceso establecido en el Artículo 90 de esta Constitución con excepción del plazo para hacer las observaciones que será de tres días.
 
@@ -1191,35 +1191,35 @@ Dentro de la Ley de Egresos del Estado también se incluirán las partidas pluri
 
 La aprobación del establecimiento de compromisos plurianuales deberá hacerse siempre y cuando no se cause perjuicio a la viabilidad financiera del Estado y municipios ni se modifiquen ramos, programas y proyectos prioritarios.
 
-Fijar anualmente, a propuesta del Ejecutivo o de los Ayuntamientos, las contribuciones y demás ingresos que deberán formar la Hacienda Pública Estatal o Municipal respectivamente, procurando que sean suficientes para cubrir sus necesidades.
+X. Fijar anualmente, a propuesta del Ejecutivo o de los Ayuntamientos, las contribuciones y demás ingresos que deberán formar la Hacienda Pública Estatal o Municipal respectivamente, procurando que sean suficientes para cubrir sus necesidades.
 
 Si terminado un año, por cualquier circunstancia no se hubiere aprobado lo señalado en el párrafo anterior, mientras no haya aprobación expresa en diverso sentido seguirán vigentes las mismas del ejercicio que termina.
 
-Dispensar honores a la memoria de las personas neoleonesas que hayan prestado servicios de importancia al Estado.
+XI. Dispensar honores a la memoria de las personas neoleonesas que hayan prestado servicios de importancia al Estado.
 
-Gestionar la solución de las demandas de las personas neoleonesas.
+XII. Gestionar la solución de las demandas de las personas neoleonesas.
 
-Fiscalizar, revisar, vigilar, evaluar, aprobar o rechazar, en su caso, con el apoyo de la Auditoría Superior del Estado, las Cuentas Públicas que presenten los Poderes del Estado, los Órganos Constitucionales Autónomos, los Organismos Descentralizados y Desconcentrados y Fideicomisos Públicos de la Administración Pública del Estado, los Municipios y sus Organismos Descentralizados y Desconcentrados, con el objeto de evaluar los resultados de la gestión financiera, comprobar si se ajustaron a los criterios señalados en los presupuestos respectivos y verificar el cumplimiento de los objetivos contenidos en los programas, así como fiscalizar a las personas físicas o morales de derecho privado que hayan recibido recursos públicos.
+XIII. Fiscalizar, revisar, vigilar, evaluar, aprobar o rechazar, en su caso, con el apoyo de la Auditoría Superior del Estado, las Cuentas Públicas que presenten los Poderes del Estado, los Órganos Constitucionales Autónomos, los Organismos Descentralizados y Desconcentrados y Fideicomisos Públicos de la Administración Pública del Estado, los Municipios y sus Organismos Descentralizados y Desconcentrados, con el objeto de evaluar los resultados de la gestión financiera, comprobar si se ajustaron a los criterios señalados en los presupuestos respectivos y verificar el cumplimiento de los objetivos contenidos en los programas, así como fiscalizar a las personas físicas o morales de derecho privado que hayan recibido recursos públicos.
 
 El Congreso del Estado concluirá la revisión de las Cuentas Públicas a más tardar en los dos periodos ordinarios de sesiones siguientes a la fecha de recepción del Informe del Resultado correspondiente con base en el análisis de su contenido y en las conclusiones técnicas del informe de resultados emitido por la Auditoría Superior del Estado, sin menoscabo de que el trámite de las observaciones, recomendaciones y acciones promovidas por la Auditoría Superior del Estado seguirán su curso en los términos de las leyes aplicables.
 
-Expedir la ley que establezca las bases de coordinación del Sistema Estatal Anticorrupción a que se refiere esta Constitución.
+XIV. Expedir la ley que establezca las bases de coordinación del Sistema Estatal Anticorrupción a que se refiere esta Constitución.
 
-Promover e impulsar la educación pública, la cultura física, el deporte, y el engrandecimiento de todos los ramos de prosperidad en general.
+XV. Promover e impulsar la educación pública, la cultura física, el deporte, y el engrandecimiento de todos los ramos de prosperidad en general.
 
-Expedir el Bando Solemne para dar a conocer en todo el Estado la declaración de Gobernador Electo, que hubiere hecho la autoridad electoral correspondiente.
+XVI. Expedir el Bando Solemne para dar a conocer en todo el Estado la declaración de Gobernador Electo, que hubiere hecho la autoridad electoral correspondiente.
 
-Recibir la protesta de guardar y hacer guardar la Constitución Política de los Estados Unidos Mexicanos, la Constitución del Estado y las leyes que de ambas emanen por parte de las personas que hayan sido elegidas o designadas para desempeñarse como Gobernador, Diputado del Congreso del Estado, Magistrado del Tribunal Superior de Justicia o del Tribunal de Justicia Administrativa, Fiscal General de Justicia, Fiscal Especializado en Combate a la Corrupción o en Delitos Electorales, Consejero de la Judicatura del Estado, Presidente de la Comisión Estatal de Derechos Humanos, Consejero del Instituto Estatal de Transparencia, Acceso a la Información y Protección de Datos Personales y Auditor General del Estado.
+XVII. Recibir la protesta de guardar y hacer guardar la Constitución Política de los Estados Unidos Mexicanos, la Constitución del Estado y las leyes que de ambas emanen por parte de las personas que hayan sido elegidas o designadas para desempeñarse como Gobernador, Diputado del Congreso del Estado, Magistrado del Tribunal Superior de Justicia o del Tribunal de Justicia Administrativa, Fiscal General de Justicia, Fiscal Especializado en Combate a la Corrupción o en Delitos Electorales, Consejero de la Judicatura del Estado, Presidente de la Comisión Estatal de Derechos Humanos, Consejero del Instituto Estatal de Transparencia, Acceso a la Información y Protección de Datos Personales y Auditor General del Estado.
 
-Conocer, y en su caso, aceptar las renuncias de las personas que desempeñen los cargos a que se contrae la fracción anterior, cuando se funden en una imposibilidad justificada para desempeñarlos.
+XVIII. Conocer, y en su caso, aceptar las renuncias de las personas que desempeñen los cargos a que se contrae la fracción anterior, cuando se funden en una imposibilidad justificada para desempeñarlos.
 
-Facultar a el Ejecutivo estatal para que celebre arreglos amistosos relativos a límites del Estado; aprobar éstos en su caso, y pedir al Congreso de la Unión su aprobación.
+XIX. Facultar a el Ejecutivo estatal para que celebre arreglos amistosos relativos a límites del Estado; aprobar éstos en su caso, y pedir al Congreso de la Unión su aprobación.
 
-Dirimir las competencias que se susciten entre el Ejecutivo y el Tribunal Superior de Justicia.
+XX. Dirimir las competencias que se susciten entre el Ejecutivo y el Tribunal Superior de Justicia.
 
-Nombrar al Gobernador interino o sustituto del Estado, en los casos previstos en esta Constitución.
+XXI. Nombrar al Gobernador interino o sustituto del Estado, en los casos previstos en esta Constitución.
 
-Aprobar la propuesta que realice el Ejecutivo respecto de los cargos del titular del Órgano Interno de Control Estatal y del Secretario de Finanzas y Tesorería General del Estado, bajo el siguiente procedimiento:
+XXII. Aprobar la propuesta que realice el Ejecutivo respecto de los cargos del titular del Órgano Interno de Control Estatal y del Secretario de Finanzas y Tesorería General del Estado, bajo el siguiente procedimiento:
 
 Los titulares de las dependencias antes señaladas serán propuestas al Congreso del Estado por el Ejecutivo. La aprobación se hará, previa comparecencia de la persona propuesta, por el voto secreto de cuando menos las dos terceras partes de los integrantes del Congreso del Estado, dentro de los cinco días siguientes a la fecha de la comparecencia. Si el Congreso del Estado no se encontrase reunido, la Diputación Permanente convocará de inmediato a un Período Extraordinario de Sesiones.
 
@@ -1227,43 +1227,43 @@ En caso de que, transcurrido el plazo de cinco días, el Congreso del Estado rec
 
 Si presentada la segunda propuesta, el Congreso del Estado la rechaza o no reúne la votación requerida dentro de los plazos señalados, en ese mismo acto, la aprobación se llevará a cabo mediante el voto secreto de cuando menos la mayoría de los diputados asistentes a la sesión; de no reunirse esta votación o si el Congreso del Estado se abstiene de resolver dentro de los plazos señalados, el órgano proponente, dentro de los diez días posteriores a la celebración de la sesión, realizará la designación, la cual no podrá recaer en ninguna de las personas que en ese mismo procedimiento ya hubieran sido propuestas al Congreso del Estado para ocupar dicho cargo.
 
-Elegir al Presidente de la Comisión Estatal de Derechos Humanos y conocer, para su aprobación, de las propuestas que sobre los cargos de Magistrados del Tribunal de Justicia Administrativa le presente el Poder Ejecutivo; así como nombrar a los consejeros del Instituto Estatal de Transparencia, Acceso a la Información y Protección de Datos, en los términos establecidos en esta Constitución y la ley.
+XXIII. Elegir al Presidente de la Comisión Estatal de Derechos Humanos y conocer, para su aprobación, de las propuestas que sobre los cargos de Magistrados del Tribunal de Justicia Administrativa le presente el Poder Ejecutivo; así como nombrar a los consejeros del Instituto Estatal de Transparencia, Acceso a la Información y Protección de Datos, en los términos establecidos en esta Constitución y la ley.
 
-Conceder o negar al Ejecutivo licencia temporal para separarse de su puesto y para salir fuera del Estado; y, en su caso, designar a la persona que deba suplirle interinamente.
+XXIV. Conceder o negar al Ejecutivo licencia temporal para separarse de su puesto y para salir fuera del Estado; y, en su caso, designar a la persona que deba suplirle interinamente.
 
-Decretar, en su caso, el modo de cubrir el contingente de mujeres y hombres que corresponda dar al Estado para el Ejército de la Nación.
+XXV. Decretar, en su caso, el modo de cubrir el contingente de mujeres y hombres que corresponda dar al Estado para el Ejército de la Nación.
 
-Elegir al Consejero de la Judicatura del Estado, a que se refiere el Artículo 144, conforme al procedimiento previsto por el artículo 148, ambos de esta Constitución.
+XXVI. Elegir al Consejero de la Judicatura del Estado, a que se refiere el Artículo 144, conforme al procedimiento previsto por el artículo 148, ambos de esta Constitución.
 
-Autorizar a el Ejecutivo para crear fuerzas de servicio temporal cuando lo demanden las necesidades del Estado.
+XXVII. Autorizar a el Ejecutivo para crear fuerzas de servicio temporal cuando lo demanden las necesidades del Estado.
 
-Autorizar por las dos terceras partes de los miembros presentes, la contratación de obligaciones o empréstitos cuando en garantía se afecten ingresos o bienes del Estado o de los municipios.
+XXVIII. Autorizar por las dos terceras partes de los miembros presentes, la contratación de obligaciones o empréstitos cuando en garantía se afecten ingresos o bienes del Estado o de los municipios.
 
-Conocer de las imputaciones que se hagan a los servidores públicos a que se refiere el artículo 202 de esta Constitución y fungir como órgano de acusación en los juicios políticos que contra éstos se instauren.
+XXIX. Conocer de las imputaciones que se hagan a los servidores públicos a que se refiere el artículo 202 de esta Constitución y fungir como órgano de acusación en los juicios políticos que contra éstos se instauren.
 
-Elegir y conocer, para su aprobación, las propuestas que, sobre los cargos de Magistrados del Tribunal Superior de Justicia, le presente el Consejo de la Judicatura en los términos establecidos por el artículo 137 de esta Constitución.
+XXX. Elegir y conocer, para su aprobación, las propuestas que, sobre los cargos de Magistrados del Tribunal Superior de Justicia, le presente el Consejo de la Judicatura en los términos establecidos por el artículo 137 de esta Constitución.
 
-Expedir la ley en materia de Educación, la cual deberá ser uniforme en todo el Estado y estará sujeta a las bases y competencias que determinan las normas constitucionales y la Ley General correspondiente.
+XXXI. Expedir la ley en materia de Educación, la cual deberá ser uniforme en todo el Estado y estará sujeta a las bases y competencias que determinan las normas constitucionales y la Ley General correspondiente.
 
-Expedir su Ley Orgánica y tomar las providencias para hacer concurrir a los diputados ausentes y corregir las faltas u omisiones de los presentes.
+XXXII. Expedir su Ley Orgánica y tomar las providencias para hacer concurrir a los diputados ausentes y corregir las faltas u omisiones de los presentes.
 
-Ejercer las facultades propias de un cuerpo legislativo en todo aquello que no le prohíban la Constitución Federal o la del Estado.
+XXXIII. Ejercer las facultades propias de un cuerpo legislativo en todo aquello que no le prohíban la Constitución Federal o la del Estado.
 
-Autorizar, mediante decreto aprobado por el voto de las dos terceras partes de los integrantes de la Legislatura, los Convenios Amistosos que, sobre sus respectivos límites territoriales celebren los municipios del Estado.
+XXXIV. Autorizar, mediante decreto aprobado por el voto de las dos terceras partes de los integrantes de la Legislatura, los Convenios Amistosos que, sobre sus respectivos límites territoriales celebren los municipios del Estado.
 
-Resolver, fijando sus límites territoriales, de manera definitiva, los conflictos limítrofes de los municipios del Estado, mediante decreto aprobado por el voto de las dos terceras partes de los integrantes de la Legislatura.
+XXXV. Resolver, fijando sus límites territoriales, de manera definitiva, los conflictos limítrofes de los municipios del Estado, mediante decreto aprobado por el voto de las dos terceras partes de los integrantes de la Legislatura.
 
-Conceder amnistía por delitos políticos, previo acuerdo de las dos terceras partes de los miembros de la Legislatura, así como expedir la ley en la materia.
+XXXVI. Conceder amnistía por delitos políticos, previo acuerdo de las dos terceras partes de los miembros de la Legislatura, así como expedir la ley en la materia.
 
-Legislar sobre franquicias a la industria.
+XXXVII. Legislar sobre franquicias a la industria.
 
-Elegir la Diputación Permanente.
+XXXVIII. Elegir la Diputación Permanente.
 
-Formular las leyes que reglamenten los artículos de esta Constitución, interpretando fielmente su contenido.
+XXXIX. Formular las leyes que reglamenten los artículos de esta Constitución, interpretando fielmente su contenido.
 
-Elevar las Villas a la categoría de Ciudades por iniciativa de aquéllas y por conducto del Ejecutivo, tomando en cuenta el número de habitantes, sus condiciones económicas y los servicios públicos con que cuentan.
+XL. Elevar las Villas a la categoría de Ciudades por iniciativa de aquéllas y por conducto del Ejecutivo, tomando en cuenta el número de habitantes, sus condiciones económicas y los servicios públicos con que cuentan.
 
-Expedir leyes relativas al trabajo digno y socialmente útil, que rijan la relación del trabajo entre el Estado, los municipios o las entidades paraestatales y sus trabajadoras y trabajadores, así como las prestaciones de seguridad social de estos.
+XLI. Expedir leyes relativas al trabajo digno y socialmente útil, que rijan la relación del trabajo entre el Estado, los municipios o las entidades paraestatales y sus trabajadoras y trabajadores, así como las prestaciones de seguridad social de estos.
 
 El trabajo exige respeto para las libertades y dignidad de quien lo presta y debe de efectuarse en condiciones que aseguren la vida, la salud y un nivel económico decoroso para el trabajador y su familia.
 
@@ -1281,31 +1281,31 @@ Las controversias del Estado, los Municipios o las entidades paraestatales y sus
 
 En el ámbito privado, la resolución de las diferencias o los conflictos entre los trabajadores y patrones estará a cargo de los Juzgados Laborales del Poder Judicial del Estado, conforme al procedimiento que establezca la ley de la materia.
 
-Designar de entre los vecinos, los Concejos Municipales, en los casos que establezca esta Constitución y las leyes.
+XLII. Designar de entre los vecinos, los Concejos Municipales, en los casos que establezca esta Constitución y las leyes.
 
-Remover a los Magistrados y a los Consejeros de la Judicatura del Estado cuando incurran en algunas de las causas a que se refiere el artículo 130 de esta Constitución.
+XLIII. Remover a los Magistrados y a los Consejeros de la Judicatura del Estado cuando incurran en algunas de las causas a que se refiere el artículo 130 de esta Constitución.
 
-Recibir del Tribunal Superior de Justicia y del Consejo de la Judicatura del Estado informe estadístico trimestral del Poder Judicial del Estado.
+XLIV. Recibir del Tribunal Superior de Justicia y del Consejo de la Judicatura del Estado informe estadístico trimestral del Poder Judicial del Estado.
 
-Aprobar o no la asociación de municipios del Estado de Nuevo León con los de otros Estados, para coordinarse y asociarse para la más eficaz prestación de los servicios públicos o el mejor ejercicio de las funciones que les corresponden.
+XLV. Aprobar o no la asociación de municipios del Estado de Nuevo León con los de otros Estados, para coordinarse y asociarse para la más eficaz prestación de los servicios públicos o el mejor ejercicio de las funciones que les corresponden.
 
-Expedir leyes en materia de revisión y fiscalización de la Cuenta Pública; evaluación del cumplimiento de los objetivos de los programas; indicadores de evaluación y desempeño; transparencia de la fiscalización; imposición de sanciones y verificación de su cumplimiento. Así como de la contabilidad gubernamental que regirá el control, la contabilidad pública y la presentación homogénea de información financiera, de ingresos y egresos, así como patrimonial, incluyendo deuda y pasivos contingentes, de todos los sujetos de fiscalización en relación con los recursos públicos propios y los que les sean transferidos o asignados de acuerdo con los criterios que establezca la ley, a fin de garantizar su armonización y la generación de indicadores de gestión y desempeño.
+XLVI. Expedir leyes en materia de revisión y fiscalización de la Cuenta Pública; evaluación del cumplimiento de los objetivos de los programas; indicadores de evaluación y desempeño; transparencia de la fiscalización; imposición de sanciones y verificación de su cumplimiento. Así como de la contabilidad gubernamental que regirá el control, la contabilidad pública y la presentación homogénea de información financiera, de ingresos y egresos, así como patrimonial, incluyendo deuda y pasivos contingentes, de todos los sujetos de fiscalización en relación con los recursos públicos propios y los que les sean transferidos o asignados de acuerdo con los criterios que establezca la ley, a fin de garantizar su armonización y la generación de indicadores de gestión y desempeño.
 
 El Congreso del Estado establecerá los lineamientos para la operación de contralorías sociales como auxiliares del Congreso del Estado y de la Auditoría Superior del Estado, facilitando la participación de la ciudadanía en la denuncia, fiscalización y evaluación del uso de los recursos públicos.
 
-Dictar los lineamientos generales de las instalaciones técnicas para la evaluación del uso de recursos, estatales y municipales aplicables a todos los sujetos de fiscalización por parte del Congreso del Estado. Estas funciones de evaluación serán ejercidas por la Auditoría Superior del Estado, sin perjuicio de que los sujetos de fiscalización establezcan sus propias instancias de evaluación.
+XLVII. Dictar los lineamientos generales de las instalaciones técnicas para la evaluación del uso de recursos, estatales y municipales aplicables a todos los sujetos de fiscalización por parte del Congreso del Estado. Estas funciones de evaluación serán ejercidas por la Auditoría Superior del Estado, sin perjuicio de que los sujetos de fiscalización establezcan sus propias instancias de evaluación.
 
-Expedir las leyes reglamentarias que desarrollen los principios y bases en materia de transparencia gubernamental, acceso a la información y protección de datos personales en posesión de las autoridades, entidades, órganos y organismos gubernamentales de todos los niveles de gobierno.
+XLVIII. Expedir las leyes reglamentarias que desarrollen los principios y bases en materia de transparencia gubernamental, acceso a la información y protección de datos personales en posesión de las autoridades, entidades, órganos y organismos gubernamentales de todos los niveles de gobierno.
 
-Expedir la ley que establezca la organización y administración homogénea de los archivos de los órdenes estatal y municipal.
+XLIX. Expedir la ley que establezca la organización y administración homogénea de los archivos de los órdenes estatal y municipal.
 
-Expedir, de conformidad con la Ley General en la materia, la ley que distribuya competencias para establecer las responsabilidades administrativas de los servidores públicos, sus obligaciones, las sanciones aplicables por los actos u omisiones en que éstos incurran y las que correspondan a los particulares vinculados con hechos de corrupción y faltas administrativas graves que al efecto prevea, así como los procedimientos para su aplicación.
+L. Expedir, de conformidad con la Ley General en la materia, la ley que distribuya competencias para establecer las responsabilidades administrativas de los servidores públicos, sus obligaciones, las sanciones aplicables por los actos u omisiones en que éstos incurran y las que correspondan a los particulares vinculados con hechos de corrupción y faltas administrativas graves que al efecto prevea, así como los procedimientos para su aplicación.
 
-Nombrar a los titulares de los órganos constitucionales autónomos de acuerdo al proceso constitucional que corresponda.
+LI. Nombrar a los titulares de los órganos constitucionales autónomos de acuerdo al proceso constitucional que corresponda.
 
-Expedir la legislación en materia de Justicia Cívica, la cual establecerá como mínimo los principios, infracciones, procedimiento, estructura básica de los juzgados cívicos, autoridades participantes y bases a las que deberá sujetarse.
+LII. Expedir la legislación en materia de Justicia Cívica, la cual establecerá como mínimo los principios, infracciones, procedimiento, estructura básica de los juzgados cívicos, autoridades participantes y bases a las que deberá sujetarse.
 
-Ejercer las demás facultades que le otorguen esta Constitución y las Leyes.
+LIII. Ejercer las demás facultades que le otorguen esta Constitución y las Leyes.
 
 ###### Artículo 97.
 
@@ -1313,13 +1313,13 @@ Ejercer las demás facultades que le otorguen esta Constitución y las Leyes.
 
 No puede el Congreso:
 
-Establecer más contribuciones que las indispensables para satisfacer las necesidades generales del Estado y los municipios.
+I. Establecer más contribuciones que las indispensables para satisfacer las necesidades generales del Estado y los municipios.
 
-Imponer préstamos forzosos de cualquiera especie o naturaleza, ni facultar al Ejecutivo para que los imponga.
+II. Imponer préstamos forzosos de cualquiera especie o naturaleza, ni facultar al Ejecutivo para que los imponga.
 
-Conceder ni abrogarse en ningún caso facultades extraordinarias.
+III. Conceder ni abrogarse en ningún caso facultades extraordinarias.
 
-Consentir en que funcionen como autoridades las que debiendo ser electas popularmente, según esta Constitución, no tengan tal origen.
+IV. Consentir en que funcionen como autoridades las que debiendo ser electas popularmente, según esta Constitución, no tengan tal origen.
 
 ###### Artículo 98.
 
@@ -1333,17 +1333,17 @@ En la última sesión de los Períodos Ordinarios de Sesiones, el Congreso del E
 
 A la Diputación Permanente le corresponde lo siguiente:
 
-Vigilar el cumplimiento de la Constitución y dar informe al Congreso del Estado de las infracciones que haya notado.
+I. Vigilar el cumplimiento de la Constitución y dar informe al Congreso del Estado de las infracciones que haya notado.
 
-Resolver los asuntos de su competencia.
+II. Resolver los asuntos de su competencia.
 
-Recibir durante el receso del Congreso las iniciativas de ley, las observaciones a los proyectos de ley o decreto que envíe el Ejecutivo y proposiciones dirigidas a las autoridades y turnarlas para dictamen a las comisiones correspondientes, a fin de que se despachen en el inmediato periodo de sesiones.
+III. Recibir durante el receso del Congreso las iniciativas de ley, las observaciones a los proyectos de ley o decreto que envíe el Ejecutivo y proposiciones dirigidas a las autoridades y turnarlas para dictamen a las comisiones correspondientes, a fin de que se despachen en el inmediato periodo de sesiones.
 
-Convocar al Congreso del Estado a Periodo Extraordinario de Sesiones, cuando así convenga a la salud del Estado, lo exija el cumplimiento de alguna ley general o lo solicite el Ejecutivo.
+IV. Convocar al Congreso del Estado a Periodo Extraordinario de Sesiones, cuando así convenga a la salud del Estado, lo exija el cumplimiento de alguna ley general o lo solicite el Ejecutivo.
 
-Recibir durante sus funciones las protestas de ley que deben otorgarse ante el Congreso.
+V. Recibir durante sus funciones las protestas de ley que deben otorgarse ante el Congreso.
 
-Ejercer las demás facultades que le otorgan esta Constitución y las leyes.
+VI. Ejercer las demás facultades que le otorgan esta Constitución y las leyes.
 
 ###### Artículo 100.
 
@@ -1375,17 +1375,17 @@ Los Poderes del Estado, los Órganos Constitucionales Autónomos, los Organismos
 
 La Auditoría Superior del Estado tendrá las siguientes facultades:
 
-Fiscalizar en forma posterior los ingresos, egresos y deuda; el manejo, la custodia y la aplicación de fondos y recursos de los Poderes del Estado y de los entes públicos estatales y municipales, así como realizar auditorías sobre el desempeño en el cumplimiento de los objetivos contenidos en los planes y programas estatales y municipales. Fiscalizará además, de manera coordinada con las autoridades de la Federación, las participaciones federales asignadas al Estado y a los municipios.
+I. Fiscalizar en forma posterior los ingresos, egresos y deuda; el manejo, la custodia y la aplicación de fondos y recursos de los Poderes del Estado y de los entes públicos estatales y municipales, así como realizar auditorías sobre el desempeño en el cumplimiento de los objetivos contenidos en los planes y programas estatales y municipales. Fiscalizará además, de manera coordinada con las autoridades de la Federación, las participaciones federales asignadas al Estado y a los municipios.
 
-Fiscalizar los recursos públicos que se hayan destinado o ejercido por cualquier entidad, persona física o moral, pública o privada, y los transferidos, bajo cualquier título a fideicomisos, mandatos, fondos o cualquier otra figura jurídica, de conformidad con los procedimientos establecidos en las leyes.
+II. Fiscalizar los recursos públicos que se hayan destinado o ejercido por cualquier entidad, persona física o moral, pública o privada, y los transferidos, bajo cualquier título a fideicomisos, mandatos, fondos o cualquier otra figura jurídica, de conformidad con los procedimientos establecidos en las leyes.
 
-Fiscalizar la situación de los bienes muebles e inmuebles y patrimonial de los sujetos fiscalizados.
+III. Fiscalizar la situación de los bienes muebles e inmuebles y patrimonial de los sujetos fiscalizados.
 
-Investigar los actos u omisiones que impliquen alguna irregularidad o conducta ilícita en el ingreso, egreso, manejo, custodia, administración y aplicación de fondos y recursos estatales y municipales, y efectuar visitas domiciliarias, únicamente para exigir la exhibición de libros, papeles o archivos indispensables para la realización de sus revisiones e investigaciones, sujetándose a las leyes y a las formalidades establecidas para los cateos.
+IV. Investigar los actos u omisiones que impliquen alguna irregularidad o conducta ilícita en el ingreso, egreso, manejo, custodia, administración y aplicación de fondos y recursos estatales y municipales, y efectuar visitas domiciliarias, únicamente para exigir la exhibición de libros, papeles o archivos indispensables para la realización de sus revisiones e investigaciones, sujetándose a las leyes y a las formalidades establecidas para los cateos.
 
-Derivado de sus investigaciones, promover las responsabilidades que sean procedentes ante el Tribunal de Justicia Administrativa y la Fiscalía Especializada en Combate a la Corrupción, para la imposición de las sanciones que correspondan a los servidores públicos y a los particulares.
+V. Derivado de sus investigaciones, promover las responsabilidades que sean procedentes ante el Tribunal de Justicia Administrativa y la Fiscalía Especializada en Combate a la Corrupción, para la imposición de las sanciones que correspondan a los servidores públicos y a los particulares.
 
-Las demás facultades que esta Constitución y las leyes le otorguen.
+VI. Las demás facultades que esta Constitución y las leyes le otorguen.
 
 ###### Artículo 103.
 
@@ -1493,9 +1493,9 @@ Quien haya ejercido el cargo de Gobernador a través de elección popular ordina
 
 No podrá ser electo como Gobernador para el período inmediato siguiente:
 
-El Gobernador sustituto o designado para concluir el período en caso de falta absoluta del constitucional, aun cuando tenga distinta denominación.
+I. El Gobernador sustituto o designado para concluir el período en caso de falta absoluta del constitucional, aun cuando tenga distinta denominación.
 
-El Gobernador interino, provisional o el ciudadano que, bajo cualquier denominación, supla las faltas temporales del Gobernador, siempre que desempeñe el cargo los dos últimos años del periodo.
+II. El Gobernador interino, provisional o el ciudadano que, bajo cualquier denominación, supla las faltas temporales del Gobernador, siempre que desempeñe el cargo los dos últimos años del periodo.
 
 ###### Artículo 118.
 
@@ -1503,17 +1503,17 @@ El Gobernador interino, provisional o el ciudadano que, bajo cualquier denominac
 
 Para ser Gobernador del Estado se requiere lo siguiente:
 
-Ser ciudadano mexicano por nacimiento, en pleno goce de sus derechos, nativo del Estado o con residencia efectiva no menor de cinco años inmediatamente anteriores al día de la elección.
+I. Ser ciudadano mexicano por nacimiento, en pleno goce de sus derechos, nativo del Estado o con residencia efectiva no menor de cinco años inmediatamente anteriores al día de la elección.
 
 *REFORMADA, P.O. 6 DE JULIO DE 2026*
 
-Tener cuando menos veintiocho años cumplidos al día de la elección.
+II. Tener cuando menos veintiocho años cumplidos al día de la elección.
 
-No pertenecer al estado eclesiástico ni ser ministro de algún culto.
+III. No pertenecer al estado eclesiástico ni ser ministro de algún culto.
 
-No estar en servicio activo, en caso de pertenecer al Ejército, seis meses antes del día de la elección.
+IV. No estar en servicio activo, en caso de pertenecer al Ejército, seis meses antes del día de la elección.
 
-No ser Secretario de una dependencia, Órgano Desconcentrado, Descentralizado o Paraestatal en la Federación o en la Entidad, Titular del Órgano Interno de Control Estatal, Senador o Diputado del Congreso de la Unión, Diputado del Congreso del Estado, Magistrado del Tribunal Superior de Justicia, del Tribunal de Justicia Administrativa, o del Tribunal Electoral, Consejero de la Judicatura del Estado, Consejero Electoral del Instituto Estatal Electoral y de Participación Ciudadana, Presidente de la Comisión Estatal de Derechos Humanos, Consejero del Instituto Estatal de Transparencia, Acceso a la Información y Protección de Datos Personales, Fiscal General del Estado, Fiscal Especializado en Combate a la Corrupción, Fiscal Especializado en Delitos Electorales o Presidente Municipal.
+V. No ser Secretario de una dependencia, Órgano Desconcentrado, Descentralizado o Paraestatal en la Federación o en la Entidad, Titular del Órgano Interno de Control Estatal, Senador o Diputado del Congreso de la Unión, Diputado del Congreso del Estado, Magistrado del Tribunal Superior de Justicia, del Tribunal de Justicia Administrativa, o del Tribunal Electoral, Consejero de la Judicatura del Estado, Consejero Electoral del Instituto Estatal Electoral y de Participación Ciudadana, Presidente de la Comisión Estatal de Derechos Humanos, Consejero del Instituto Estatal de Transparencia, Acceso a la Información y Protección de Datos Personales, Fiscal General del Estado, Fiscal Especializado en Combate a la Corrupción, Fiscal Especializado en Delitos Electorales o Presidente Municipal.
 
 Los servidores públicos mencionados en las fracciones anteriores, con excepción de los consejeros electorales y los magistrados electorales, podrán ser electos si se separan de su cargo cuando menos cien días naturales antes del día de la elección correspondiente.
 
@@ -1581,63 +1581,63 @@ El Consejo Nuevo León para la Planeación Estratégica será el encargado de di
 
 Al Poder Ejecutivo corresponde:
 
-Proteger la seguridad de las personas y sus bienes, así como los Derechos Humanos de las personas, a efecto de mantener la paz, tranquilidad y el orden público en todo el Estado.
+I. Proteger la seguridad de las personas y sus bienes, así como los Derechos Humanos de las personas, a efecto de mantener la paz, tranquilidad y el orden público en todo el Estado.
 
-Nombrar y remover libremente a los titulares de las dependencias y personal de confianza que integran la administración centralizada, así como de los organismos y entidades que integran el sector paraestatal y demás personas servidoras públicas cuyo nombramiento o remoción no esté determinado de otro modo en esta Constitución, la Ley del Servicio Civil o en otras disposiciones aplicables. Se deberá garantizar la paridad de género en los nombramientos de las Secretarías de Estado, conforme a la legislación aplicable.
+II. Nombrar y remover libremente a los titulares de las dependencias y personal de confianza que integran la administración centralizada, así como de los organismos y entidades que integran el sector paraestatal y demás personas servidoras públicas cuyo nombramiento o remoción no esté determinado de otro modo en esta Constitución, la Ley del Servicio Civil o en otras disposiciones aplicables. Se deberá garantizar la paridad de género en los nombramientos de las Secretarías de Estado, conforme a la legislación aplicable.
 
-Auxiliar a los Tribunales del Estado para que la justicia se administre en forma pronta y expedita y para que se ejecuten las sentencias, prestando a aquéllos el apoyo que necesiten para el mejor ejercicio de sus funciones.
+III. Auxiliar a los Tribunales del Estado para que la justicia se administre en forma pronta y expedita y para que se ejecuten las sentencias, prestando a aquéllos el apoyo que necesiten para el mejor ejercicio de sus funciones.
 
-Ejercer el presupuesto asignado al Poder Ejecutivo aprobado por el Congreso con eficiencia, eficacia, economía, transparencia y honradez para satisfacer los objetivos del Estado a los que están destinados; contratar obligaciones o empréstitos previa ley o decreto del Congreso del Estado con las limitaciones que establece el artículo 117 fracción VIII de la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y las Leyes aplicables; garantizar las obligaciones que contraigan las entidades paraestatales y los Ayuntamientos del Estado. El Ejecutivo dará cuenta al Congreso del Estado de los términos en que ejerza las atribuciones anteriores.
+IV. Ejercer el presupuesto asignado al Poder Ejecutivo aprobado por el Congreso con eficiencia, eficacia, economía, transparencia y honradez para satisfacer los objetivos del Estado a los que están destinados; contratar obligaciones o empréstitos previa ley o decreto del Congreso del Estado con las limitaciones que establece el artículo 117 fracción VIII de la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y las Leyes aplicables; garantizar las obligaciones que contraigan las entidades paraestatales y los Ayuntamientos del Estado. El Ejecutivo dará cuenta al Congreso del Estado de los términos en que ejerza las atribuciones anteriores.
 
-Ejercer la superior inspección de la función ejecutiva.
+V. Ejercer la superior inspección de la función ejecutiva.
 
-Combatir la corrupción e impulsar y proteger la integridad pública y la transparencia en el ejercicio del poder, mediante políticas, controles y procedimientos adecuados.
+VI. Combatir la corrupción e impulsar y proteger la integridad pública y la transparencia en el ejercicio del poder, mediante políticas, controles y procedimientos adecuados.
 
-Proponer al Congreso del Estado, de acuerdo con el procedimiento de esta Constitución, al titular del Órgano Interno de Control Estatal, el cual tendrá autonomía de ejercicio presupuestal y de gestión para organizar su estructura y funcionamiento.
+VII. Proponer al Congreso del Estado, de acuerdo con el procedimiento de esta Constitución, al titular del Órgano Interno de Control Estatal, el cual tendrá autonomía de ejercicio presupuestal y de gestión para organizar su estructura y funcionamiento.
 
-Comunicar al Congreso y al Poder Judicial del Estado, las Leyes Federales, circularlas y hacerlas cumplir.
+VIII. Comunicar al Congreso y al Poder Judicial del Estado, las Leyes Federales, circularlas y hacerlas cumplir.
 
-Publicar, circular, cumplir y hacer cumplir las leyes y demás disposiciones del Congreso del Estado, y ordenar y reglamentar en lo administrativo, lo necesario para su ejecución.
+IX. Publicar, circular, cumplir y hacer cumplir las leyes y demás disposiciones del Congreso del Estado, y ordenar y reglamentar en lo administrativo, lo necesario para su ejecución.
 
-Hacer observaciones a cualesquiera ley o disposición del Congreso dentro de los diez primeros días hábiles contados desde su recepción.
+X. Hacer observaciones a cualesquiera ley o disposición del Congreso dentro de los diez primeros días hábiles contados desde su recepción.
 
-Llevar las comunicaciones y relaciones del Estado con el Gobierno federal y con los de los otros Estados.
+XI. Llevar las comunicaciones y relaciones del Estado con el Gobierno federal y con los de los otros Estados.
 
-Pedir a la Diputación Permanente convoque al Congreso a período extraordinario de sesiones cuando lo juzgue necesario.
+XII. Pedir a la Diputación Permanente convoque al Congreso a período extraordinario de sesiones cuando lo juzgue necesario.
 
-Visitar dentro del período de su Gobierno todos los pueblos del Estado para conocer sus necesidades, promover sus mejoras y la solución de sus problemas. Fomentar la cultura y el regionalismo del Estado y promover acciones para el cuidado y uso sustentable de sus recursos naturales, especialmente el del agua.
+XIII. Visitar dentro del período de su Gobierno todos los pueblos del Estado para conocer sus necesidades, promover sus mejoras y la solución de sus problemas. Fomentar la cultura y el regionalismo del Estado y promover acciones para el cuidado y uso sustentable de sus recursos naturales, especialmente el del agua.
 
-Turnar al Secretario General de Gobierno, los asuntos que deban ventilarse ante los Tribunales para que ejercite las atribuciones de su ministerio.
+XIV. Turnar al Secretario General de Gobierno, los asuntos que deban ventilarse ante los Tribunales para que ejercite las atribuciones de su ministerio.
 
-Dictar los mecanismos y las medidas necesarias para la protección de la economía de las personas, así como garantizar la productividad laboral en todo el Estado en los términos que establezca la ley de la materia.
+XV. Dictar los mecanismos y las medidas necesarias para la protección de la economía de las personas, así como garantizar la productividad laboral en todo el Estado en los términos que establezca la ley de la materia.
 
-Ordenar el uso de la fuerza pública municipal en términos de lo dispuesto por el Artículo 181, fracción I, inciso h) de esta Constitución, en aquellos casos que juzgue como de fuerza mayor o alteración grave del orden público.
+XVI. Ordenar el uso de la fuerza pública municipal en términos de lo dispuesto por el Artículo 181, fracción I, inciso h) de esta Constitución, en aquellos casos que juzgue como de fuerza mayor o alteración grave del orden público.
 
-Expedir los títulos profesionales con arreglo a las leyes.
+XVII. Expedir los títulos profesionales con arreglo a las leyes.
 
-Someter a la aprobación del Congreso del Estado, las propuestas que le presente respecto a los cargos de Magistrados de la Sala Superior y de las Salas Ordinarias del Tribunal de Justicia Administrativa con excepción del Magistrado de la Sala Especializada en materia de Responsabilidades Administrativas, de acuerdo con lo dispuesto en esta Constitución.
+XVIII. Someter a la aprobación del Congreso del Estado, las propuestas que le presente respecto a los cargos de Magistrados de la Sala Superior y de las Salas Ordinarias del Tribunal de Justicia Administrativa con excepción del Magistrado de la Sala Especializada en materia de Responsabilidades Administrativas, de acuerdo con lo dispuesto en esta Constitución.
 
-Presentar al Congreso del Estado a más tardar el día veinte de noviembre, el presupuesto de egresos del año siguiente, proponiendo los arbitrios para cubrirlo.
+XIX. Presentar al Congreso del Estado a más tardar el día veinte de noviembre, el presupuesto de egresos del año siguiente, proponiendo los arbitrios para cubrirlo.
 
-Proponer al Congreso del Estado, mediante la presentación de la iniciativa correspondiente, la creación del organismo público descentralizado, especializado e imparcial, que contará con personalidad jurídica y patrimonio propios, plena autonomía técnica, operativa, presupuestaria, de decisión y de gestión, que tendrá como objeto constituirse en la instancia conciliatoria, entre los trabajadores y los patrones, antes de acudir a los juzgados laborales. La ley establecerá su integración y funcionamiento. El Ejecutivo del Estado designará al Titular del organismo conciliador de entre una terna que le presenten las organizaciones patronales y sindicales que conforman el sector productivo, quien deberá acreditar amplios y reconocidos conocimientos en materia laboral, además de cumplir con los requisitos que establezca la ley.
+XX. Proponer al Congreso del Estado, mediante la presentación de la iniciativa correspondiente, la creación del organismo público descentralizado, especializado e imparcial, que contará con personalidad jurídica y patrimonio propios, plena autonomía técnica, operativa, presupuestaria, de decisión y de gestión, que tendrá como objeto constituirse en la instancia conciliatoria, entre los trabajadores y los patrones, antes de acudir a los juzgados laborales. La ley establecerá su integración y funcionamiento. El Ejecutivo del Estado designará al Titular del organismo conciliador de entre una terna que le presenten las organizaciones patronales y sindicales que conforman el sector productivo, quien deberá acreditar amplios y reconocidos conocimientos en materia laboral, además de cumplir con los requisitos que establezca la ley.
 
-Rendir los informes a que se refiere la sección I del capítulo II del título VII de esta Constitución.
+XXI. Rendir los informes a que se refiere la sección I del capítulo II del título VII de esta Constitución.
 
-Someter a la aprobación del Congreso, la propuesta sobre los cargos del Secretario de Finanzas y Tesorería General del Estado y Titular del Órgano Interno de Control estatal y, en su caso, expedir el nombramiento correspondiente.
+XXII. Someter a la aprobación del Congreso, la propuesta sobre los cargos del Secretario de Finanzas y Tesorería General del Estado y Titular del Órgano Interno de Control estatal y, en su caso, expedir el nombramiento correspondiente.
 
 En el caso de ausencias mayores a quince días hábiles sin causa justificada de las personas que ejerzan la titularidad de los cargos anteriores se deberá de realizar la propuesta por parte del Ejecutivo al Congreso del Estado dentro del término de noventa días naturales.
 
-Nombrar, remover y cesar directamente a los Oficiales del Registro Civil de todos los municipios del Estado; y establecer el número de ellos y su jurisdicción, atendiendo a las necesidades y crecimiento de la población.
+XXIII. Nombrar, remover y cesar directamente a los Oficiales del Registro Civil de todos los municipios del Estado; y establecer el número de ellos y su jurisdicción, atendiendo a las necesidades y crecimiento de la población.
 
-Conceder indulto en los términos de la ley respectiva y resolver sobre reducción de penas y retención, con arreglo a las leyes.
+XXIV. Conceder indulto en los términos de la ley respectiva y resolver sobre reducción de penas y retención, con arreglo a las leyes.
 
-Designar a un Consejero del Consejo de la Judicatura del Estado de acuerdo con lo establecido en los artículos 144 y 148 de esta Constitución.
+XXV. Designar a un Consejero del Consejo de la Judicatura del Estado de acuerdo con lo establecido en los artículos 144 y 148 de esta Constitución.
 
-Promover el aprovechamiento de las energías limpias y renovables en la entidad.
+XXVI. Promover el aprovechamiento de las energías limpias y renovables en la entidad.
 
-Celebrar convenios en materia penitenciaria con otros órdenes de gobierno de acuerdo con la normatividad aplicable.
+XXVII. Celebrar convenios en materia penitenciaria con otros órdenes de gobierno de acuerdo con la normatividad aplicable.
 
-Ejercer las demás atribuciones que le confieran esta Constitución y las leyes.
+XXVIII. Ejercer las demás atribuciones que le confieran esta Constitución y las leyes.
 
 ###### Artículo 126.
 
@@ -1645,13 +1645,13 @@ Ejercer las demás atribuciones que le confieran esta Constitución y las leyes.
 
 No puede el Gobernador:
 
-Impedir, obstaculizar, retrasar o alterar con pretexto alguno las elecciones populares, ni la reunión y deliberación del Congreso.
+I. Impedir, obstaculizar, retrasar o alterar con pretexto alguno las elecciones populares, ni la reunión y deliberación del Congreso.
 
-Imponer contribución alguna que no esté prevista por ley o decreto.
+II. Imponer contribución alguna que no esté prevista por ley o decreto.
 
-Hacer observaciones a las leyes constitucionales ni a los actos electorales del Congreso.
+III. Hacer observaciones a las leyes constitucionales ni a los actos electorales del Congreso.
 
-Mandar inmediata y personalmente, en campaña, a los cuerpos de reserva y demás fuerzas del Estado, sin haber obtenido permiso del Congreso del Estado o de la Diputación Permanente.
+IV. Mandar inmediata y personalmente, en campaña, a los cuerpos de reserva y demás fuerzas del Estado, sin haber obtenido permiso del Congreso del Estado o de la Diputación Permanente.
 
 ###### Artículo 127.
 
@@ -1669,9 +1669,9 @@ Todos los reglamentos, decretos y acuerdos del Gobernador deberán estar firmado
 
 Al Poder Judicial le corresponde la jurisdicción local en las materias siguientes:
 
-Control de la constitucionalidad local en los términos que señale la ley correspondiente.
+I. Control de la constitucionalidad local en los términos que señale la ley correspondiente.
 
-Civil, familiar, penal, laboral y de personas adolescentes sujetas al Sistema Integral de Justicia Penal para Adolescentes.
+II. Civil, familiar, penal, laboral y de personas adolescentes sujetas al Sistema Integral de Justicia Penal para Adolescentes.
 
 También garantizará la vigencia de las normas de la Constitución y leyes federales, en las materias en que estas autoricen la jurisdicción concurrente.
 
@@ -1741,35 +1741,35 @@ El Presidente del Tribunal Superior de Justicia también presidirá el Consejo d
 
 Corresponde al Tribunal Superior de Justicia:
 
-Resolver en Pleno las controversias, de inconstitucionalidad y las acciones de inconstitucionalidad local.
+I. Resolver en Pleno las controversias, de inconstitucionalidad y las acciones de inconstitucionalidad local.
 
-A través de las Salas, conocer en grado de revisión de los negocios civiles, familiares, penales, laborales entre particulares, de adolescentes infractores o de jurisdicción concurrente, que le remitan los jueces.
+II. A través de las Salas, conocer en grado de revisión de los negocios civiles, familiares, penales, laborales entre particulares, de adolescentes infractores o de jurisdicción concurrente, que le remitan los jueces.
 
-Elegir en Pleno, cada dos años, al Magistrado que se desempeñará en la Presidencia del Tribunal Superior de Justicia, conforme lo determine la ley.
+III. Elegir en Pleno, cada dos años, al Magistrado que se desempeñará en la Presidencia del Tribunal Superior de Justicia, conforme lo determine la ley.
 
-Determinar en Pleno, el número de las Salas, su integración colegiada y unitaria, su especialidad y la adscripción de las Magistraturas.
+IV. Determinar en Pleno, el número de las Salas, su integración colegiada y unitaria, su especialidad y la adscripción de las Magistraturas.
 
-Conocer en Pleno para resolver, en definitiva, a instancia de parte interesada, de los Magistrados o de los jueces, qué tesis debe prevalecer cuando las Salas del Tribunal sustenten criterios contradictorios al resolver los recursos de su competencia, las cuales serán de observancia obligatoria en las Salas y Juzgados.
+V. Conocer en Pleno para resolver, en definitiva, a instancia de parte interesada, de los Magistrados o de los jueces, qué tesis debe prevalecer cuando las Salas del Tribunal sustenten criterios contradictorios al resolver los recursos de su competencia, las cuales serán de observancia obligatoria en las Salas y Juzgados.
 
-En Pleno, dirimir los conflictos de competencia que se susciten entre las Salas, y entre los Juzgados, de acuerdo con lo que establezca la ley.
+VI. En Pleno, dirimir los conflictos de competencia que se susciten entre las Salas, y entre los Juzgados, de acuerdo con lo que establezca la ley.
 
-En Pleno, expedir y modificar su reglamento interno para el cumplimiento de las facultades de los servidores públicos del Tribunal Superior de Justicia.
+VII. En Pleno, expedir y modificar su reglamento interno para el cumplimiento de las facultades de los servidores públicos del Tribunal Superior de Justicia.
 
-Presentar ante el Congreso del Estado, las iniciativas de leyes que estime pertinentes, relacionadas con la administración de justicia y la organización y funcionamiento del Poder Judicial.
+VIII. Presentar ante el Congreso del Estado, las iniciativas de leyes que estime pertinentes, relacionadas con la administración de justicia y la organización y funcionamiento del Poder Judicial.
 
-Conocer en Pleno, erigido en Jurado de Sentencia, de la responsabilidad de los servidores públicos a que alude el Capítulo III del Título VII de esta Constitución.
+IX. Conocer en Pleno, erigido en Jurado de Sentencia, de la responsabilidad de los servidores públicos a que alude el Capítulo III del Título VII de esta Constitución.
 
-Acordar y autorizar las licencias de las Magistraturas.
+X. Acordar y autorizar las licencias de las Magistraturas.
 
-En Pleno, expedir los acuerdos necesarios para el mejor ejercicio de sus funciones.
+XI. En Pleno, expedir los acuerdos necesarios para el mejor ejercicio de sus funciones.
 
-Examinar los informes que mensualmente deberán remitirle los Juzgados, acerca de los negocios pendientes y de los despachados.
+XII. Examinar los informes que mensualmente deberán remitirle los Juzgados, acerca de los negocios pendientes y de los despachados.
 
-En Pleno, acordar lo necesario para la implementación de dispositivos electrónicos necesarios para la realización de la función jurisdiccional.
+XIII. En Pleno, acordar lo necesario para la implementación de dispositivos electrónicos necesarios para la realización de la función jurisdiccional.
 
-Elegir en Pleno a los jueces que ocuparán el cargo de Consejero de la Judicatura.
+XIV. Elegir en Pleno a los jueces que ocuparán el cargo de Consejero de la Judicatura.
 
-Las demás facultades que las leyes le otorguen.
+XV. Las demás facultades que las leyes le otorguen.
 
 ###### Artículo 136.
 
@@ -1777,17 +1777,17 @@ Las demás facultades que las leyes le otorguen.
 
 Para ser Magistrado del Tribunal Superior de Justicia, se requiere:
 
-Ser ciudadano mexicano por nacimiento en pleno ejercicio de sus derechos civiles y políticos.
+I. Ser ciudadano mexicano por nacimiento en pleno ejercicio de sus derechos civiles y políticos.
 
-Tener cuando menos 35 años el día de la designación.
+II. Tener cuando menos 35 años el día de la designación.
 
-Poseer el día de la designación, título profesional de licenciatura en derecho, con antigüedad mínima de diez años, expedido por autoridad o institución legalmente facultada para ello.
+III. Poseer el día de la designación, título profesional de licenciatura en derecho, con antigüedad mínima de diez años, expedido por autoridad o institución legalmente facultada para ello.
 
-Gozar de buena reputación y no haber sido condenado por delito doloso que amerite pena corporal de más de un año de prisión; pero si se tratare de robo, fraude, falsificación, abuso de confianza, peculado u otro que lastime seriamente la buena fama en el concepto público, se inhabilitará para el cargo, cualquiera que haya sido la pena.
+IV. Gozar de buena reputación y no haber sido condenado por delito doloso que amerite pena corporal de más de un año de prisión; pero si se tratare de robo, fraude, falsificación, abuso de confianza, peculado u otro que lastime seriamente la buena fama en el concepto público, se inhabilitará para el cargo, cualquiera que haya sido la pena.
 
-Haber residido en el Estado durante los dos años anteriores al día de la designación.
+V. Haber residido en el Estado durante los dos años anteriores al día de la designación.
 
-No haber sido Gobernador, Secretario de Despacho del Ejecutivo, Fiscal General de Justicia del Estado, Fiscal Especializado en Combate a la Corrupción, Fiscal Especializado en Delitos Electorales, Senador, ni Diputado Federal o Local, cuando menos un año previo al día de su nombramiento.
+VI. No haber sido Gobernador, Secretario de Despacho del Ejecutivo, Fiscal General de Justicia del Estado, Fiscal Especializado en Combate a la Corrupción, Fiscal Especializado en Delitos Electorales, Senador, ni Diputado Federal o Local, cuando menos un año previo al día de su nombramiento.
 
 ###### Artículo 137.
 
@@ -1825,11 +1825,11 @@ Antes de acudir a los tribunales laborales, los trabajadores y los patrones debe
 
 El Poder Judicial del Estado tendrá jurisdicción para resolver, en los términos que señale la ley reglamentaria, los siguientes medios de control de la constitucionalidad local:
 
-Los jueces del Estado, en el ámbito de sus competencias conforme a su régimen interior, de acuerdo a lo previsto en la Constitución y las leyes, están obligados a garantizar la supremacía constitucional y el respeto a los derechos humanos que reconoce esta Constitución. Por lo cual, podrán desaplicar las normas estatales que estén en contra de la Constitución del Estado.
+I. Los jueces del Estado, en el ámbito de sus competencias conforme a su régimen interior, de acuerdo a lo previsto en la Constitución y las leyes, están obligados a garantizar la supremacía constitucional y el respeto a los derechos humanos que reconoce esta Constitución. Por lo cual, podrán desaplicar las normas estatales que estén en contra de la Constitución del Estado.
 
-El Tribunal Superior de Justicia, con plena jurisdicción, resolver las controversias de inconstitucionalidad local, que podrá promover el Estado y los Municipios, así como los poderes u órganos públicos estatales o municipales, para impugnar actos de autoridad o normas generales que invadan su competencia garantizada por esta Constitución, y que provengan de otro diverso poder u órgano estatal o municipal. El Poder Judicial del Estado no podrá ser parte actora ni demandada en estas controversias.
+II. El Tribunal Superior de Justicia, con plena jurisdicción, resolver las controversias de inconstitucionalidad local, que podrá promover el Estado y los Municipios, así como los poderes u órganos públicos estatales o municipales, para impugnar actos de autoridad o normas generales que invadan su competencia garantizada por esta Constitución, y que provengan de otro diverso poder u órgano estatal o municipal. El Poder Judicial del Estado no podrá ser parte actora ni demandada en estas controversias.
 
-El Tribunal Superior de Justicia, con plena jurisdicción, resolver las acciones de inconstitucionalidad local para impugnar normas generales expedidas por el Congreso del Estado o por cualquier Ayuntamiento, que en abstracto violen los derechos humanos reconocidos en esta Constitución, o violen la distribución de competencias que en esta Constitución se establecen para el Estado y los municipios, o para cualquiera de los poderes u órganos públicos estatales o municipales. Esta acción de inconstitucionalidad podrá ser promovida por los Diputados, tratándose de normas generales expedidas por el Congreso del Estado, y por los Regidores tratándose de normas generales expedidas por su respectivo Ayuntamiento, en los términos que determine la ley reglamentaria. Esta acción también podrá promoverla el Gobernador o el Fiscal General de Justicia del Estado.
+III. El Tribunal Superior de Justicia, con plena jurisdicción, resolver las acciones de inconstitucionalidad local para impugnar normas generales expedidas por el Congreso del Estado o por cualquier Ayuntamiento, que en abstracto violen los derechos humanos reconocidos en esta Constitución, o violen la distribución de competencias que en esta Constitución se establecen para el Estado y los municipios, o para cualquiera de los poderes u órganos públicos estatales o municipales. Esta acción de inconstitucionalidad podrá ser promovida por los Diputados, tratándose de normas generales expedidas por el Congreso del Estado, y por los Regidores tratándose de normas generales expedidas por su respectivo Ayuntamiento, en los términos que determine la ley reglamentaria. Esta acción también podrá promoverla el Gobernador o el Fiscal General de Justicia del Estado.
 
 Las sentencias dictadas para resolver una controversia de inconstitucionalidad local o una acción de inconstitucionalidad local, que declaren inconstitucional una norma general, tendrán efectos generales en todo el Estado cuando sean votadas por la mayoría simple, a partir de la fecha en que sean publicadas en el Periódico Oficial del Estado o de la fecha posterior a la publicación que la propia sentencia ordene.
 
@@ -1883,41 +1883,41 @@ El Consejo de la Judicatura del Estado funcionará en Pleno o en Comisiones. El 
 
 Corresponde al Consejo de la Judicatura del Estado:
 
-Nombrar, adscribir, confirmar o remover al personal del Poder Judicial, excepto al del Tribunal Superior de Justicia y a aquel que tenga señalado un procedimiento específico.
+I. Nombrar, adscribir, confirmar o remover al personal del Poder Judicial, excepto al del Tribunal Superior de Justicia y a aquel que tenga señalado un procedimiento específico.
 
-Definir el Distrito Judicial, número, materia y domicilio de cada Juzgado.
+II. Definir el Distrito Judicial, número, materia y domicilio de cada Juzgado.
 
-Crear nuevos juzgados y distritos judiciales, previa la sustentación presupuestal para ello.
+III. Crear nuevos juzgados y distritos judiciales, previa la sustentación presupuestal para ello.
 
-Conceder las licencias, admitir las renuncias y sancionar las faltas del personal del Poder Judicial, excepto el del Tribunal Superior de Justicia y aquel que tenga señalado un procedimiento especial, en los términos que establezca la ley.
+IV. Conceder las licencias, admitir las renuncias y sancionar las faltas del personal del Poder Judicial, excepto el del Tribunal Superior de Justicia y aquel que tenga señalado un procedimiento especial, en los términos que establezca la ley.
 
-Administrar y ejercer el presupuesto del Poder Judicial.
+V. Administrar y ejercer el presupuesto del Poder Judicial.
 
-Elaborar el Presupuesto de Egresos del Poder Judicial, remitiéndolo al Congreso del Estado para su aprobación.
+VI. Elaborar el Presupuesto de Egresos del Poder Judicial, remitiéndolo al Congreso del Estado para su aprobación.
 
-Expedir y modificar los reglamentos y acuerdos necesarios para el funcionamiento del Poder Judicial, excepto del Tribunal Superior de Justicia.
+VII. Expedir y modificar los reglamentos y acuerdos necesarios para el funcionamiento del Poder Judicial, excepto del Tribunal Superior de Justicia.
 
-Nombrar Visitadoras y Visitadores Judiciales, quienes tendrán las facultades señaladas en la ley.
+VIII. Nombrar Visitadoras y Visitadores Judiciales, quienes tendrán las facultades señaladas en la ley.
 
-Examinar los informes que mensualmente deberán remitirle las Salas y los Juzgados acerca de los negocios pendientes y de los despachados.
+IX. Examinar los informes que mensualmente deberán remitirle las Salas y los Juzgados acerca de los negocios pendientes y de los despachados.
 
-Dirigir y administrar el Instituto de la Judicatura como organismo responsable de la capacitación y actualización de los servidores públicos del Poder Judicial.
+X. Dirigir y administrar el Instituto de la Judicatura como organismo responsable de la capacitación y actualización de los servidores públicos del Poder Judicial.
 
-Organizar, operar y mantener actualizado el Sistema de la Carrera Judicial, el cual se regirá por los principios de excelencia, objetividad, imparcialidad, profesionalismo e independencia.
+XI. Organizar, operar y mantener actualizado el Sistema de la Carrera Judicial, el cual se regirá por los principios de excelencia, objetividad, imparcialidad, profesionalismo e independencia.
 
-Diseñar, integrar y mantener actualizado el Sistema de Información Estadística del Poder Judicial del Estado.
+XII. Diseñar, integrar y mantener actualizado el Sistema de Información Estadística del Poder Judicial del Estado.
 
-Entregar por conducto de su Presidente al Pleno del Tribunal Superior de Justicia y al Congreso del Estado un informe estadístico trimestral del Poder Judicial del Estado.
+XIII. Entregar por conducto de su Presidente al Pleno del Tribunal Superior de Justicia y al Congreso del Estado un informe estadístico trimestral del Poder Judicial del Estado.
 
-Dar su opinión al Congreso del Estado y proporcionarle la información que le solicite, en los casos en que esté tratando el nombramiento de algún Magistrado.
+XIV. Dar su opinión al Congreso del Estado y proporcionarle la información que le solicite, en los casos en que esté tratando el nombramiento de algún Magistrado.
 
-Elaborar la cuenta pública anual del Poder Judicial.
+XV. Elaborar la cuenta pública anual del Poder Judicial.
 
-Dictar las medidas necesarias para la recepción, control y destino de los bienes asegurados y decomisados dentro de un proceso penal o de adolescentes infractores.
+XVI. Dictar las medidas necesarias para la recepción, control y destino de los bienes asegurados y decomisados dentro de un proceso penal o de adolescentes infractores.
 
-Enviar al Pleno del Congreso la terna con propuestas para el nombramiento de Magistrados de Tribunal Superior de Justicia.
+XVII. Enviar al Pleno del Congreso la terna con propuestas para el nombramiento de Magistrados de Tribunal Superior de Justicia.
 
-Las demás facultades que las leyes le otorguen.
+XVIII. Las demás facultades que las leyes le otorguen.
 
 ###### Artículo 146.
 
@@ -1937,21 +1937,21 @@ El Consejo de la Judicatura del Estado formulará el presupuesto de egresos del 
 
 Los Consejeros del Consejo de la Judicatura a los que se refiere el artículo 144 de esta Constitución serán nombrados de acuerdo a los siguientes procedimientos:
 
-Para el Consejero nombrado por el Congreso del Estado se seguirán los siguientes pasos:
+I. Para el Consejero nombrado por el Congreso del Estado se seguirán los siguientes pasos:
 
-Dentro de los diez días naturales posteriores a la ausencia definitiva del Consejero de la Judicatura o ciento cincuenta días naturales previos a que finalice el periodo de su encargo, el Congreso del Estado emitirá una convocatoria pública por un plazo de quince días hábiles y contará con treinta días hábiles después de concluido dicho plazo para integrar la lista de los candidatos, de entre las personas acreditadas de acuerdo al procedimiento que se fije en la propia convocatoria, la cual establecerá los mecanismos de análisis de perfiles de las personas participantes.
+a) Dentro de los diez días naturales posteriores a la ausencia definitiva del Consejero de la Judicatura o ciento cincuenta días naturales previos a que finalice el periodo de su encargo, el Congreso del Estado emitirá una convocatoria pública por un plazo de quince días hábiles y contará con treinta días hábiles después de concluido dicho plazo para integrar la lista de los candidatos, de entre las personas acreditadas de acuerdo al procedimiento que se fije en la propia convocatoria, la cual establecerá los mecanismos de análisis de perfiles de las personas participantes.
 
-Previa comparecencia, el Congreso del Estado elegirá al candidato, de entre los que conforman la lista, que ocupará la vacante al cargo de Consejero de la Judicatura mediante el voto aprobatorio secreto de al menos las dos terceras partes de los integrantes del Congreso. De no alcanzarse dicha votación, se procederá a una segunda votación entre las dos personas que hayan obtenido más votos. En caso de empate entre quienes no obtuvieron el mayor número de votos, habrá una votación para definir por mayoría quién, entre dichos candidatos, participará en la segunda votación.
+b) Previa comparecencia, el Congreso del Estado elegirá al candidato, de entre los que conforman la lista, que ocupará la vacante al cargo de Consejero de la Judicatura mediante el voto aprobatorio secreto de al menos las dos terceras partes de los integrantes del Congreso. De no alcanzarse dicha votación, se procederá a una segunda votación entre las dos personas que hayan obtenido más votos. En caso de empate entre quienes no obtuvieron el mayor número de votos, habrá una votación para definir por mayoría quién, entre dichos candidatos, participará en la segunda votación.
 
 Si en la segunda votación ninguno de los dos obtiene el voto aprobatorio de las dos terceras partes de los integrantes de la legislatura, se procederá a la insaculación de entre estos últimos dos.
 
-Para el Consejero nombrado por el Gobernador se seguirán los siguientes pasos:
+II. Para el Consejero nombrado por el Gobernador se seguirán los siguientes pasos:
 
-Dentro de los diez días naturales posteriores a la ausencia definitiva del Consejero de la Judicatura o ciento cincuenta días naturales previos a que finalice el periodo de su encargo, el Gobernador del Estado emitirá una convocatoria pública por un plazo de quince días hábiles y contará con treinta días hábiles después de concluido dicho plazo para integrar la lista de aspirantes, de entre las personas acreditadas de acuerdo al procedimiento que se fije en la propia convocatoria, la cual establecerá los mecanismos de análisis de perfiles de las personas participantes.
+a) Dentro de los diez días naturales posteriores a la ausencia definitiva del Consejero de la Judicatura o ciento cincuenta días naturales previos a que finalice el periodo de su encargo, el Gobernador del Estado emitirá una convocatoria pública por un plazo de quince días hábiles y contará con treinta días hábiles después de concluido dicho plazo para integrar la lista de aspirantes, de entre las personas acreditadas de acuerdo al procedimiento que se fije en la propia convocatoria, la cual establecerá los mecanismos de análisis de perfiles de las personas participantes.
 
-Previa comparecencia, el Gobernador del Estado elegirá a él candidato, de entre los que conforman la lista, que ocupará la vacante al cargo de Consejero del Consejo de la Judicatura.
+b) Previa comparecencia, el Gobernador del Estado elegirá a él candidato, de entre los que conforman la lista, que ocupará la vacante al cargo de Consejero del Consejo de la Judicatura.
 
-El Pleno del Tribunal Superior de Justicia elegirá a los jueces que ocuparán el cargo de Consejeros de la Judicatura.
+III. El Pleno del Tribunal Superior de Justicia elegirá a los jueces que ocuparán el cargo de Consejeros de la Judicatura.
 
 #### Capítulo VII · DEL TRIBUNAL DE JUSTICIA ADMINISTRATIVA
 
@@ -2029,7 +2029,7 @@ Corresponde al Congreso del Estado designar, por el voto de las dos terceras par
 
 La designación se hará de la propuesta que los órganos constitucionalmente autónomos presenten al Congreso del Estado de conformidad al siguiente procedimiento:
 
-Las personas titulares de los órganos internos de control antes señalados serán propuestas al Congreso del Estado. La aprobación se hará, previa comparecencia de la persona propuesta, por el voto secreto de cuando menos las dos terceras partes de los integrantes del Congreso del Estado, dentro de los cinco días hábiles siguientes a la fecha de la comparecencia.
+I) Las personas titulares de los órganos internos de control antes señalados serán propuestas al Congreso del Estado. La aprobación se hará, previa comparecencia de la persona propuesta, por el voto secreto de cuando menos las dos terceras partes de los integrantes del Congreso del Estado, dentro de los cinco días hábiles siguientes a la fecha de la comparecencia.
 
 Si el Congreso del Estado no se encontrase reunido, la Diputación Permanente convocará de inmediato a un Período Extraordinario de Sesiones.
 
@@ -2051,15 +2051,15 @@ La renuncia a los cargos de Fiscal General de Justicia del Estado, Fiscal Especi
 
 Para ser Fiscal General de Justicia del Estado, Fiscal Especializado en Combate a la Corrupción y Fiscal Especializado en Delitos Electorales se deberán reunir los requisitos que señale la ley y los siguientes:
 
-Ser ciudadano mexicano por nacimiento en pleno ejercicio de sus derechos civiles y políticos.
+I. Ser ciudadano mexicano por nacimiento en pleno ejercicio de sus derechos civiles y políticos.
 
-Tener cuando menos 35 años el día de la designación.
+II. Tener cuando menos 35 años el día de la designación.
 
-Poseer el día de la designación, título profesional de licenciatura en derecho, con antigüedad mínima de diez años, expedido por autoridad o institución legalmente facultada para ello.
+III. Poseer el día de la designación, título profesional de licenciatura en derecho, con antigüedad mínima de diez años, expedido por autoridad o institución legalmente facultada para ello.
 
-No haber sido condenado por delito doloso que amerite pena corporal de más de un año de prisión. Sin embargo, si se tratare de robo, fraude, falsificación, abuso de confianza, peculado, cohecho u otro hecho de corrupción o delito en general que lastime seriamente la buena fama en el concepto público, se inhabilitará para el cargo, cualquiera que haya sido la pena.
+IV. No haber sido condenado por delito doloso que amerite pena corporal de más de un año de prisión. Sin embargo, si se tratare de robo, fraude, falsificación, abuso de confianza, peculado, cohecho u otro hecho de corrupción o delito en general que lastime seriamente la buena fama en el concepto público, se inhabilitará para el cargo, cualquiera que haya sido la pena.
 
-No haber sido Gobernador o secretario de despacho del Ejecutivo, cuando menos un año previo al día de su nombramiento y tener un perfil que le permita que la función de procuración de justicia cumpla con los principios de autonomía, eficiencia, imparcialidad, legalidad, objetividad, profesionalismo, responsabilidad y respeto a los derechos humanos.
+V. No haber sido Gobernador o secretario de despacho del Ejecutivo, cuando menos un año previo al día de su nombramiento y tener un perfil que le permita que la función de procuración de justicia cumpla con los principios de autonomía, eficiencia, imparcialidad, legalidad, objetividad, profesionalismo, responsabilidad y respeto a los derechos humanos.
 
 ###### Artículo 159.
 
@@ -2067,23 +2067,23 @@ No haber sido Gobernador o secretario de despacho del Ejecutivo, cuando menos un
 
 El Fiscal General de Justicia del Estado será nombrado por el término de seis años y será designado y removido conforme a lo siguiente:
 
-Dentro de los diez días posteriores a la ausencia definitiva o aceptación de la renuncia del Fiscal General o noventa días previos a que finalice su término, el Congreso del Estado emitirá una convocatoria por un plazo de quince días y contará con treinta días después de concluido dicho plazo para integrar una lista de cuatro candidatos al cargo de entre la lista de candidatos remitida por el Comité de Selección del Sistema Estatal Anticorrupción, en caso de ser más de cuatro. Para elegir a los cuatro candidatos, cada legislador votará por cuatro opciones de la lista de candidatos remitida y los cuatro candidatos con la votación más alta integrarán la lista.
+I. Dentro de los diez días posteriores a la ausencia definitiva o aceptación de la renuncia del Fiscal General o noventa días previos a que finalice su término, el Congreso del Estado emitirá una convocatoria por un plazo de quince días y contará con treinta días después de concluido dicho plazo para integrar una lista de cuatro candidatos al cargo de entre la lista de candidatos remitida por el Comité de Selección del Sistema Estatal Anticorrupción, en caso de ser más de cuatro. Para elegir a los cuatro candidatos, cada legislador votará por cuatro opciones de la lista de candidatos remitida y los cuatro candidatos con la votación más alta integrarán la lista.
 
 La ley preverá la participación de los integrantes del Comité de Selección del Sistema Estatal Anticorrupción a que hace referencia la fracción III del artículo 201 de esta Constitución en la elaboración de la convocatoria, diseño de los mecanismos de evaluación y análisis de perfiles. El Comité de Selección del Sistema, posterior al análisis de los perfiles, definirá de manera fundada y motivada quiénes integran la lista de los candidatos que cumplan con los requisitos constitucionales y legales para ocupar dicho cargo y remitirá dicha lista al Pleno del Congreso.
 
-Recibida la lista a que se refiere la fracción anterior y dentro de los cinco días siguientes, el Gobernador seleccionará de ella la terna definitiva y la enviará para la consideración del Congreso del Estado.
+II. Recibida la lista a que se refiere la fracción anterior y dentro de los cinco días siguientes, el Gobernador seleccionará de ella la terna definitiva y la enviará para la consideración del Congreso del Estado.
 
-El Congreso del Estado, con base en la terna definitiva enviada por el Gobernador y previa comparecencia, designará al Fiscal General mediante el voto de las dos terceras partes de los integrantes de la Legislatura. De no alcanzarse dicha votación, se procederá a una segunda votación entre los dos integrantes de la terna que hayan obtenido más votos. En caso de empate entre quienes no obtuvieron el mayor número de votos, habrá una votación para definir por mayoría quien entre dichos candidatos participará en la segunda votación. Si persiste el empate, se resolverá por insaculación entre ellos.
+III. El Congreso del Estado, con base en la terna definitiva enviada por el Gobernador y previa comparecencia, designará al Fiscal General mediante el voto de las dos terceras partes de los integrantes de la Legislatura. De no alcanzarse dicha votación, se procederá a una segunda votación entre los dos integrantes de la terna que hayan obtenido más votos. En caso de empate entre quienes no obtuvieron el mayor número de votos, habrá una votación para definir por mayoría quien entre dichos candidatos participará en la segunda votación. Si persiste el empate, se resolverá por insaculación entre ellos.
 
 Si en la segunda votación, ninguno de los dos obtiene el voto de las dos terceras partes de los integrantes de la Legislatura, se procederá a la insaculación de entre estos últimos dos.
 
 En caso de que el Gobernador no envíe la terna a que se refiere la fracción anterior, el Congreso del Estado tendrá diez días para designar al Fiscal General de entre los cuatro candidatos de la lista que señala la fracción I de este artículo.
 
-El Fiscal General podrá ser removido por el voto de las dos terceras partes de los integrantes del Congreso o en virtud de previa solicitud del Gobernador, por las causas que establezca la ley, la cual deberá ser resuelta dentro del término de diez días; si el Congreso del Estado no resuelve en dicho plazo, se tendrá por rechazada la solicitud de remoción.
+IV. El Fiscal General podrá ser removido por el voto de las dos terceras partes de los integrantes del Congreso o en virtud de previa solicitud del Gobernador, por las causas que establezca la ley, la cual deberá ser resuelta dentro del término de diez días; si el Congreso del Estado no resuelve en dicho plazo, se tendrá por rechazada la solicitud de remoción.
 
-En los recesos del Congreso del Estado, la Comisión Permanente lo convocará de inmediato a sesiones extraordinarias para conocer de la designación u objeción a la remoción del Fiscal General.
+V. En los recesos del Congreso del Estado, la Comisión Permanente lo convocará de inmediato a sesiones extraordinarias para conocer de la designación u objeción a la remoción del Fiscal General.
 
-Las ausencias del Fiscal General serán suplidas en los términos que determine la Ley.
+VI. Las ausencias del Fiscal General serán suplidas en los términos que determine la Ley.
 
 La imputación de los delitos del orden común cuando el acusado sea uno de los servidores públicos a que hace referencia el artículo 204 de esta Constitución será realizada de forma exclusiva e indelegable por el Fiscal General de Justicia o el Fiscal Especializado en Combate a la Corrupción, según corresponda.
 
@@ -2143,11 +2143,11 @@ Toda la información en posesión de cualquier autoridad, dependencia, unidades 
 
 Se establecerán mecanismos de acceso a la información y procedimientos de inconformidad expeditos que se sustanciarán ante el organismo autónomo especializado e imparcial que establece esta Constitución, de acuerdo a las siguientes bases mínimas:
 
-La información relativa a la vida privada y datos personales será protegida en los términos y con las excepciones que determine la ley.
+I. La información relativa a la vida privada y datos personales será protegida en los términos y con las excepciones que determine la ley.
 
-Toda persona, sin necesidad de acreditar interés alguno o justificar su utilización tendrá acceso gratuito a la información pública, a sus datos personales o a la rectificación de estos, en los términos que determine la legislación aplicable.
+II. Toda persona, sin necesidad de acreditar interés alguno o justificar su utilización tendrá acceso gratuito a la información pública, a sus datos personales o a la rectificación de estos, en los términos que determine la legislación aplicable.
 
-Un organismo autónomo, especializado, imparcial, colegiado, con personalidad jurídica y patrimonio propio, conformado por ciudadanos designados por el Poder Legislativo, con plena autonomía técnica, de gestión, de capacidad para decidir sobre el ejercicio de su presupuesto y determinar su organización interna, responsable de garantizar el cumplimiento del derecho de acceso a la información pública y a la protección de datos personales en posesión de los sujetos obligados en los términos que establezca la ley.
+III. Un organismo autónomo, especializado, imparcial, colegiado, con personalidad jurídica y patrimonio propio, conformado por ciudadanos designados por el Poder Legislativo, con plena autonomía técnica, de gestión, de capacidad para decidir sobre el ejercicio de su presupuesto y determinar su organización interna, responsable de garantizar el cumplimiento del derecho de acceso a la información pública y a la protección de datos personales en posesión de los sujetos obligados en los términos que establezca la ley.
 
 El organismo autónomo previsto en esta fracción, se denominará Instituto Estatal de Transparencia, Acceso a la Información y Protección de Datos Personales se regirá por la ley en materia de transparencia y acceso a la información pública y protección de datos personales en posesión de sujetos obligados, en los términos que establezca la ley que emita el Congreso del Estado para establecer las bases, principios generales y procedimientos del ejercicio de este derecho.
 
@@ -2163,21 +2163,21 @@ Las resoluciones del Instituto Estatal Estatal (sic) de Transparencia, Acceso a 
 
 En la conformación del Instituto Estatal de Transparencia, Acceso a la Información y Protección de Datos Personales se debe respetar la paridad de género, y será integrado por cinco consejeros, quienes deberán reunir los siguientes requisitos:
 
-Ser ciudadano mexicano, en pleno ejercicio de sus derechos políticos, e inscrito en la lista nominal de electores del Estado.
+a) Ser ciudadano mexicano, en pleno ejercicio de sus derechos políticos, e inscrito en la lista nominal de electores del Estado.
 
-Tener treinta años de edad cumplidos cuando menos al día de la propuesta de su designación.
+b) Tener treinta años de edad cumplidos cuando menos al día de la propuesta de su designación.
 
-Ser profesionista, con experiencia mínima de cinco años a la fecha de la propuesta de su designación, con conocimientos y experiencia afines en materia de acceso a la información pública y protección de datos personales.
+c) Ser profesionista, con experiencia mínima de cinco años a la fecha de la propuesta de su designación, con conocimientos y experiencia afines en materia de acceso a la información pública y protección de datos personales.
 
-Tener reputación de independencia y buen juicio, y haberse desempeñado destacadamente en actividades profesionales, de servicio público o académicas.
+d) Tener reputación de independencia y buen juicio, y haberse desempeñado destacadamente en actividades profesionales, de servicio público o académicas.
 
-No haber sido condenado por delito doloso.
+e) No haber sido condenado por delito doloso.
 
-No haber desempeñado en el período de dos años anteriores a la fecha de la propuesta de su designación ningún cargo público en la federación, las entidades federativas o los municipios.
+f) No haber desempeñado en el período de dos años anteriores a la fecha de la propuesta de su designación ningún cargo público en la federación, las entidades federativas o los municipios.
 
-No haber sido dirigente de ningún partido o asociación política a nivel nacional, estatal o municipal en el período de cinco años anteriores a la fecha de la propuesta para su designación.
+g) No haber sido dirigente de ningún partido o asociación política a nivel nacional, estatal o municipal en el período de cinco años anteriores a la fecha de la propuesta para su designación.
 
-No haber sido postulado como candidato para algún cargo de elección popular en el período de tres años anteriores a la fecha de la propuesta de su designación.
+h) No haber sido postulado como candidato para algún cargo de elección popular en el período de tres años anteriores a la fecha de la propuesta de su designación.
 
 Los consejeros, previa convocatoria pública, serán designados por el Congreso del Estado en sesión pública, mediante el voto de las dos terceras partes de sus integrantes. De no alcanzarse dicha votación, se procederá a la designación mediante insaculación.
 
@@ -2193,11 +2193,11 @@ Toda autoridad y servidor público estará obligada a coadyuvar con el Instituto
 
 El Instituto Estatal de Transparencia, Acceso a la Información y Protección de Datos Personales coordinará sus acciones con la entidad de fiscalización superior del Estado, con la entidad especializada en materia de archivos y con el organismo encargado de regular la captación, procesamiento y publicación de la información estadística y geográfica, con el objeto de fortalecer la rendición de cuentas del Estado mexicano.
 
-Los sujetos obligados deberán preservar sus documentos en archivos administrativos actualizados.
+IV. Los sujetos obligados deberán preservar sus documentos en archivos administrativos actualizados.
 
-Se establecerán mecanismos eficientes, de universal y fácil acceso, para que los sujetos obligados publiquen a través de los medios electrónicos disponibles la información completa y actualizada sobre el ejercicio de los recursos públicos y los indicadores que permitan rendir cuenta del cumplimiento de sus objetivos y de los resultados obtenidos; así como la cultura de la transparencia y el acceso a la información.
+V. Se establecerán mecanismos eficientes, de universal y fácil acceso, para que los sujetos obligados publiquen a través de los medios electrónicos disponibles la información completa y actualizada sobre el ejercicio de los recursos públicos y los indicadores que permitan rendir cuenta del cumplimiento de sus objetivos y de los resultados obtenidos; así como la cultura de la transparencia y el acceso a la información.
 
-La inobservancia a las disposiciones en materia de transparencia y acceso a la información será sancionada en los términos que disponga la ley.
+VI. La inobservancia a las disposiciones en materia de transparencia y acceso a la información será sancionada en los términos que disponga la ley.
 
 #### Capítulo V · DEL INSTITUTO ESTATAL ELECTORAL Y DE PARTICIPACIÓN CIUDADANA
 
@@ -2213,9 +2213,9 @@ Durante el tiempo que comprende el proceso de consulta popular, desde la convoca
 
 Los procesos de consulta popular seguirán los siguientes lineamientos:
 
-Las consultas populares convocadas, se realizarán el primer domingo de agosto, conforme a los requisitos y procedimiento que señale la ley secundaria.
+I. Las consultas populares convocadas, se realizarán el primer domingo de agosto, conforme a los requisitos y procedimiento que señale la ley secundaria.
 
-Las resoluciones del Instituto Estatal Electoral y de Participación Ciudadana podrán ser impugnadas ante el Tribunal Electoral del Estado.
+II. Las resoluciones del Instituto Estatal Electoral y de Participación Ciudadana podrán ser impugnadas ante el Tribunal Electoral del Estado.
 
 #### Capítulo VI · DEL TRIBUNAL ELECTORAL
 
@@ -2301,17 +2301,17 @@ Además de los Regidores de elección directa habrá los de representación prop
 
 Para ser miembro de un Ayuntamiento se requiere:
 
-Ser ciudadano mexicano en pleno ejercicio de sus derechos civiles y políticos.
+I. Ser ciudadano mexicano en pleno ejercicio de sus derechos civiles y políticos.
 
 *REFORMADA, P.O. 6 DE JULIO DE 2026*
 
-Ser mayor de dieciocho años.
+II. Ser mayor de dieciocho años.
 
-Tener residencia no menor de un año para el día de la elección en el Municipio en que esta se verifique.
+III. Tener residencia no menor de un año para el día de la elección en el Municipio en que esta se verifique.
 
 *REFORMADA, P.O. 29 DE MAYO DE 2023*
 
-No tener empleo o cargo remunerados en el Municipio en donde se verifique la elección, ya sea que dependan de este, del Estado o de la Federación, podrán ser electos si se separan de sus cargos a más tardar al momento del registro de la candidatura correspondiente; con excepción del Gobernador, los consejeros electorales y los magistrados electorales.
+IV. No tener empleo o cargo remunerados en el Municipio en donde se verifique la elección, ya sea que dependan de este, del Estado o de la Federación, podrán ser electos si se separan de sus cargos a más tardar al momento del registro de la candidatura correspondiente; con excepción del Gobernador, los consejeros electorales y los magistrados electorales.
 
 ###### Artículo 173.
 
@@ -2381,25 +2381,25 @@ El Congreso del Estado deberá expedir las normas que establezcan los procedimie
 
 Los Municipios tendrán las siguientes atribuciones:
 
-Prestar las funciones y servicios públicos siguientes:
+I. Prestar las funciones y servicios públicos siguientes:
 
-Agua potable, drenaje, alcantarillado, tratamiento y disposición de sus aguas residuales.
+a) Agua potable, drenaje, alcantarillado, tratamiento y disposición de sus aguas residuales.
 
-Alumbrado público.
+b) Alumbrado público.
 
-Limpia, recolección, traslado, tratamiento y disposición final de residuos.
+c) Limpia, recolección, traslado, tratamiento y disposición final de residuos.
 
-Mercados y centrales de abastos.
+d) Mercados y centrales de abastos.
 
-Panteones.
+e) Panteones.
 
-Rastro.
+f) Rastro.
 
-Calles, parques y jardines y su equipamiento.
+g) Calles, parques y jardines y su equipamiento.
 
-Seguridad pública en los términos del artículo 21 de la Constitución Política de los Estados Unidos Mexicanos, policía municipal y tránsito. La policía municipal estará al mando del Presidente Municipal, en los términos de la Ley de Seguridad Pública del Estado. Aquélla acatará las órdenes que el Gobernador del Estado le transmita en aquellos casos que éste juzgue como de fuerza mayor o alteración grave del orden público.
+h) Seguridad pública en los términos del artículo 21 de la Constitución Política de los Estados Unidos Mexicanos, policía municipal y tránsito. La policía municipal estará al mando del Presidente Municipal, en los términos de la Ley de Seguridad Pública del Estado. Aquélla acatará las órdenes que el Gobernador del Estado le transmita en aquellos casos que éste juzgue como de fuerza mayor o alteración grave del orden público.
 
-Las demás que el Congreso del Estado determine según las condiciones territoriales, socioeconómicas, capacidad administrativa y financiera de los municipios, los que previo acuerdo entre sus Ayuntamientos y sujeción a la ley, podrán coordinarse y asociarse para la más eficaz prestación de los servicios públicos o el mejor ejercicio de las funciones que les corresponden. Cuando a juicio del Ayuntamiento respectivo sea necesario, podrán celebrar convenios con el Estado para que éste, de manera directa o a través del organismo correspondiente, se haga cargo en forma temporal de alguno de ellos, o bien se presten o ejerzan coordinadamente por el Estado y el propio municipio.
+i) Las demás que el Congreso del Estado determine según las condiciones territoriales, socioeconómicas, capacidad administrativa y financiera de los municipios, los que previo acuerdo entre sus Ayuntamientos y sujeción a la ley, podrán coordinarse y asociarse para la más eficaz prestación de los servicios públicos o el mejor ejercicio de las funciones que les corresponden. Cuando a juicio del Ayuntamiento respectivo sea necesario, podrán celebrar convenios con el Estado para que éste, de manera directa o a través del organismo correspondiente, se haga cargo en forma temporal de alguno de ellos, o bien se presten o ejerzan coordinadamente por el Estado y el propio municipio.
 
 Las funciones y servicios públicos enumerados, que sean prestados por el Estado, por sí o de manera coordinada con los municipios, podrán ser asumidos por el municipio que corresponda. La autoridad municipal, previa aprobación del Ayuntamiento, deberá remitir al Gobierno del Estado la solicitud respectiva a fin de que éste disponga lo necesario para que la transferencia se realice de manera ordenada, conforme al programa de transferencia que presente el Gobierno del Estado, en un plazo máximo de noventa días contados a partir de la recepción de la solicitud.
 
@@ -2407,57 +2407,57 @@ En el caso de las funciones y servicios previstos por el inciso a) de esta fracc
 
 Los municipios, previo acuerdo entre sus Ayuntamientos, podrán coordinarse y asociarse para la más eficaz prestación de los servicios públicos o el mejor ejercicio de las funciones que les correspondan. En este caso y tratándose de la asociación de municipios de dos o más Estados, deberán contar con la aprobación de las legislaturas respectivas de los Estados. Así mismo, cuando a juicio del Ayuntamiento respectivo lo considere necesario, podrán celebrar convenios con el Estado para que este, de manera directa o a través del organismo correspondiente, se haga cargo en forma temporal de algunos de ellos, o bien, se presten o ejerzan coordinadamente por el Estado y el propio municipio.
 
-Asimismo, los municipios, en los términos de las leyes federales y estatales relativas, estarán facultados para:
+II. Asimismo, los municipios, en los términos de las leyes federales y estatales relativas, estarán facultados para:
 
-Formular, aprobar y administrar la zonificación y Planes de Desarrollo Urbano Municipal. Estos planes deberán establecer la prohibición de usos de suelo y uso de edificación para casinos, centros de apuestas, salas de sorteos, casas de juego y similares.
+a) Formular, aprobar y administrar la zonificación y Planes de Desarrollo Urbano Municipal. Estos planes deberán establecer la prohibición de usos de suelo y uso de edificación para casinos, centros de apuestas, salas de sorteos, casas de juego y similares.
 
-Participar en la creación y administración de sus reservas territoriales.
+b) Participar en la creación y administración de sus reservas territoriales.
 
-Participar en la formulación de planes de desarrollo regional, los cuales deberán estar en concordancia con los planes generales de la materia; cuando la Federación o el Estado elaboren proyectos de desarrollo regional deberán asegurar la participación de los municipios.
+c) Participar en la formulación de planes de desarrollo regional, los cuales deberán estar en concordancia con los planes generales de la materia; cuando la Federación o el Estado elaboren proyectos de desarrollo regional deberán asegurar la participación de los municipios.
 
-Autorizar, controlar y vigilar, por conducto del Ayuntamiento o por la autoridad que señalen las normas de carácter general, la utilización del suelo, en el ámbito de su competencia y dentro de sus respectivos territorios. No estarán permitidos en el Estado los permisos o licencias de construcción para casinos, centros de apuestas, salas de sorteos, casas de juego y similares.
+d) Autorizar, controlar y vigilar, por conducto del Ayuntamiento o por la autoridad que señalen las normas de carácter general, la utilización del suelo, en el ámbito de su competencia y dentro de sus respectivos territorios. No estarán permitidos en el Estado los permisos o licencias de construcción para casinos, centros de apuestas, salas de sorteos, casas de juego y similares.
 
-Intervenir en la regularización de la tenencia de la tierra urbana.
+e) Intervenir en la regularización de la tenencia de la tierra urbana.
 
-Otorgar licencias y permisos para construcciones por conducto del Ayuntamiento o por la autoridad que señalen las normas de carácter general. No estarán permitidos en el Estado los permisos o licencias de construcción para casinos, centros de apuestas, salas de sorteos, casas de juego y similares.
+f) Otorgar licencias y permisos para construcciones por conducto del Ayuntamiento o por la autoridad que señalen las normas de carácter general. No estarán permitidos en el Estado los permisos o licencias de construcción para casinos, centros de apuestas, salas de sorteos, casas de juego y similares.
 
-Participar en la creación y administración de zonas de reservas ecológicas y en la elaboración y aplicación de programas de ordenamiento en esta materia.
+g) Participar en la creación y administración de zonas de reservas ecológicas y en la elaboración y aplicación de programas de ordenamiento en esta materia.
 
-Intervenir en la formulación y aplicación de programas de transporte público de pasajeros cuando aquellos afecten su ámbito territorial.
+h) Intervenir en la formulación y aplicación de programas de transporte público de pasajeros cuando aquellos afecten su ámbito territorial.
 
-Celebrar convenios para la administración y custodia de las zonas federales y del estado.
+i) Celebrar convenios para la administración y custodia de las zonas federales y del estado.
 
 Sin perjuicio de su competencia constitucional, en el desempeño de las funciones o la prestación de los servicios a su cargo, los municipios observarán lo dispuesto por las leyes federales y estatales.
 
 En lo conducente y de conformidad a los fines señalados en el párrafo tercero del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos, expedirán los reglamentos y disposiciones que fueren necesarios.
 
-Preservar su patrimonio cultural y promover el patrimonio cultural estatal.
+III. Preservar su patrimonio cultural y promover el patrimonio cultural estatal.
 
-Promover el desarrollo cultural y creativo de sus comunidades, así como su gastronomía, música y tradiciones.
+IV. Promover el desarrollo cultural y creativo de sus comunidades, así como su gastronomía, música y tradiciones.
 
-Promover la conservación, en coordinación con las autoridades competentes, de las zonas patrimonio de la humanidad.
+V. Promover la conservación, en coordinación con las autoridades competentes, de las zonas patrimonio de la humanidad.
 
-Garantizar el acceso de la población a los espacios públicos y a la infraestructura social, deportiva, recreativa y cultural dentro de su territorio.
+VI. Garantizar el acceso de la población a los espacios públicos y a la infraestructura social, deportiva, recreativa y cultural dentro de su territorio.
 
-Participar en los instrumentos y mecanismos de cooperación entre los municipios del Estado.
+VII. Participar en los instrumentos y mecanismos de cooperación entre los municipios del Estado.
 
-Promover las acciones y actividades tendientes a fomentar el desarrollo turístico de sus comunidades, preservando el patrimonio cultural y sus riquezas turísticas. Así como apoyar con acciones de promoción al sector privado para una mayor difusión.
+VIII. Promover las acciones y actividades tendientes a fomentar el desarrollo turístico de sus comunidades, preservando el patrimonio cultural y sus riquezas turísticas. Así como apoyar con acciones de promoción al sector privado para una mayor difusión.
 
-Los Ayuntamientos quedan facultados para aprobar, de acuerdo con las leyes que en materia municipal deberá expedir el Congreso del Estado, los bandos de policía y gobierno, los reglamentos, circulares y disposiciones administrativas de observancia general dentro de sus respectivos territorios, que organicen la administración pública municipal, regulen las materias, procedimientos, funciones y servicios públicos de su competencia y aseguren la participación ciudadana y vecinal.
+IX. Los Ayuntamientos quedan facultados para aprobar, de acuerdo con las leyes que en materia municipal deberá expedir el Congreso del Estado, los bandos de policía y gobierno, los reglamentos, circulares y disposiciones administrativas de observancia general dentro de sus respectivos territorios, que organicen la administración pública municipal, regulen las materias, procedimientos, funciones y servicios públicos de su competencia y aseguren la participación ciudadana y vecinal.
 
 El objeto de las leyes a que se refiere el párrafo anterior será establecer:
 
-Las bases generales de la administración pública municipal y del procedimiento administrativo, incluyendo los medios de impugnación y los órganos para dirimir las controversias entre dicha administración y los particulares, con sujeción a los principios de igualdad, publicidad, audiencia y legalidad.
+a) Las bases generales de la administración pública municipal y del procedimiento administrativo, incluyendo los medios de impugnación y los órganos para dirimir las controversias entre dicha administración y los particulares, con sujeción a los principios de igualdad, publicidad, audiencia y legalidad.
 
-Los casos en que se requiera el acuerdo de las dos terceras partes de los miembros de los ayuntamientos para dictar resoluciones que afecten el patrimonio inmobiliario municipal o para celebrar actos o convenios que comprometan al municipio por un plazo mayor al periodo del Ayuntamiento.
+b) Los casos en que se requiera el acuerdo de las dos terceras partes de los miembros de los ayuntamientos para dictar resoluciones que afecten el patrimonio inmobiliario municipal o para celebrar actos o convenios que comprometan al municipio por un plazo mayor al periodo del Ayuntamiento.
 
-Las normas de aplicación general para celebrar los convenios a que se refieren tanto las fracciones III y IV del artículo 115, como el segundo párrafo de la fracción VII del artículo 116 de la Constitución Política de los Estados Unidos Mexicanos.
+c) Las normas de aplicación general para celebrar los convenios a que se refieren tanto las fracciones III y IV del artículo 115, como el segundo párrafo de la fracción VII del artículo 116 de la Constitución Política de los Estados Unidos Mexicanos.
 
-El procedimiento y condiciones para que el gobierno estatal asuma una función o servicio municipal cuando, al no existir el convenio correspondiente la Legislatura estatal considere que el municipio de que se trate esté imposibilitado para ejercerlos o prestarlos; en este caso, será necesaria solicitud previa del Ayuntamiento respectivo, aprobada por cuando menos las dos terceras partes de sus integrantes.
+d) El procedimiento y condiciones para que el gobierno estatal asuma una función o servicio municipal cuando, al no existir el convenio correspondiente la Legislatura estatal considere que el municipio de que se trate esté imposibilitado para ejercerlos o prestarlos; en este caso, será necesaria solicitud previa del Ayuntamiento respectivo, aprobada por cuando menos las dos terceras partes de sus integrantes.
 
-Las disposiciones aplicables en aquellos municipios que no cuenten con los bandos o reglamentos correspondientes.
+e) Las disposiciones aplicables en aquellos municipios que no cuenten con los bandos o reglamentos correspondientes.
 
-Las demás que esta Constitución determine.
+X. Las demás que esta Constitución determine.
 
 #### Capítulo III · DE LA COORDINACIÓN Y GOBERNANZA METROPOLITANA
 
@@ -2615,11 +2615,11 @@ El Ejecutivo del Estado; los Diputados al H. Congreso del Estado; los Presidente
 
 El Congreso del Estado expedirá la Ley de Responsabilidades Administrativas del Estado de Nuevo León, y las demás normas conducentes para sancionar a quienes, teniendo este carácter, incurran en responsabilidad, de conformidad con las siguientes prevenciones:
 
-No procede el juicio político por la mera expresión de ideas.
+I. No procede el juicio político por la mera expresión de ideas.
 
-La comisión de delitos por parte de cualquier servidor público o particular que incurra en hechos de corrupción será perseguida y sancionada en los términos del Código Penal del Estado.
+II. La comisión de delitos por parte de cualquier servidor público o particular que incurra en hechos de corrupción será perseguida y sancionada en los términos del Código Penal del Estado.
 
-Se aplicarán sanciones administrativas a los servidores públicos por los hechos, actos u omisiones que, sin constituir delito, puedan afectar la eficiencia y buena marcha de los asuntos públicos o sean hechos de corrupción. Los superiores jerárquicos serán corresponsables de las faltas administrativas graves o hechos de corrupción de los servidores públicos cuando exista nepotismo o colusión.
+III. Se aplicarán sanciones administrativas a los servidores públicos por los hechos, actos u omisiones que, sin constituir delito, puedan afectar la eficiencia y buena marcha de los asuntos públicos o sean hechos de corrupción. Los superiores jerárquicos serán corresponsables de las faltas administrativas graves o hechos de corrupción de los servidores públicos cuando exista nepotismo o colusión.
 
 Las sanciones consistirán en amonestación, suspensión, destitución o inhabilitación, así como en sanciones económicas y deberán establecerse de acuerdo con los beneficios económicos que, en su caso, haya obtenido el responsable y con los daños y perjuicios patrimoniales causados por los hechos, actos u omisiones. La ley establecerá los procedimientos para la investigación y sanción de dichos hechos, actos u omisiones.
 
@@ -2635,9 +2635,9 @@ La ley establecerá la clasificación de los hechos de corrupción y las faltas 
 
 Los entes públicos estatales y municipales contarán con órganos internos de control que deberán, en su ámbito de competencia, ejercer las facultades que determine la ley para prevenir, corregir e investigar hechos, actos u omisiones que pudieran constituir responsabilidades administrativas o hechos de corrupción; para sancionar aquellas distintas a las que son competencia del Tribunal de Justicia Administrativa; revisar el ingreso, egreso, manejo, custodia y aplicación de recursos públicos estatales y municipales y participaciones estatales; así como presentar las denuncias por hechos, actos u omisiones que pudieran ser constitutivos de delito ante la Fiscalía Especializada en Combate a la Corrupción a que se refiere esta Constitución.
 
-La jurisdicción administrativa conocerá de las controversias en que se reclame a la Administración Pública Estatal o Municipal el pago de indemnización conforme al último párrafo del artículo 18 de esta Constitución.
+IV. La jurisdicción administrativa conocerá de las controversias en que se reclame a la Administración Pública Estatal o Municipal el pago de indemnización conforme al último párrafo del artículo 18 de esta Constitución.
 
-El Tribunal de Justicia Administrativa impondrá a los particulares que intervengan en hechos de corrupción o actos vinculados con faltas administrativas graves, con independencia de otro tipo de responsabilidades, las sanciones económicas; inhabilitación temporal para participar en adquisiciones, arrendamientos, servicios u obras públicas; así como el resarcimiento de los daños y perjuicios ocasionados a la Hacienda Pública o a los entes públicos federales, locales o municipales.
+V. El Tribunal de Justicia Administrativa impondrá a los particulares que intervengan en hechos de corrupción o actos vinculados con faltas administrativas graves, con independencia de otro tipo de responsabilidades, las sanciones económicas; inhabilitación temporal para participar en adquisiciones, arrendamientos, servicios u obras públicas; así como el resarcimiento de los daños y perjuicios ocasionados a la Hacienda Pública o a los entes públicos federales, locales o municipales.
 
 También podrá ordenarse la suspensión de actividades, disolución o intervención de la persona jurídica cuando se trate de hechos de corrupción o faltas administrativas graves que causen perjuicio a la Hacienda Pública o a los entes públicos, federales, locales o municipales, siempre que se acredite la participación de sus órganos de administración, decisión o vigilancia, o de sus socios o socias, accionistas, dueños o dueñas o personas con poder de mando, en aquellos casos en que se advierta que la persona jurídica es utilizada de manera sistemática para participar en la comisión de hechos de corrupción o faltas administrativas graves. En estos supuestos, la sanción se ejecutará hasta que la resolución sea definitiva. Para sancionar los hechos de corrupción cometidos por particulares y personas jurídicas, la ley considerará la capacidad económica de los responsables y la cuantía de la afectación.
 
@@ -2665,27 +2665,27 @@ El Sistema Estatal Anticorrupción es la instancia de coordinación entre las au
 
 Para el cumplimiento de su objetivo se sujetará a las siguientes bases mínimas:
 
-El Sistema contará con un Comité Coordinador del Sistema Estatal Anticorrupción que estará integrado por los titulares de la Auditoría Superior del Estado; de la Fiscalía Especializada en Combate a la Corrupción; de la Dependencia del Ejecutivo del Estado responsable del control interno; por el Magistrado de la Sala Especializada en materia de Responsabilidades Administrativas y, el Presidente del órgano garante en materia de transparencia.
+I. El Sistema contará con un Comité Coordinador del Sistema Estatal Anticorrupción que estará integrado por los titulares de la Auditoría Superior del Estado; de la Fiscalía Especializada en Combate a la Corrupción; de la Dependencia del Ejecutivo del Estado responsable del control interno; por el Magistrado de la Sala Especializada en materia de Responsabilidades Administrativas y, el Presidente del órgano garante en materia de transparencia.
 
-Un representante del Consejo de la Judicatura del Estado y tres del Comité de Participación Ciudadana. El Comité Coordinador será presidido por uno de los representantes del Comité de Participación Ciudadana, y la presidencia será rotativa entre dichos representantes. La ley podrá contemplar la participación de otros integrantes con voz.
+II. Un representante del Consejo de la Judicatura del Estado y tres del Comité de Participación Ciudadana. El Comité Coordinador será presidido por uno de los representantes del Comité de Participación Ciudadana, y la presidencia será rotativa entre dichos representantes. La ley podrá contemplar la participación de otros integrantes con voz.
 
-El Comité de Selección del Sistema Estatal Anticorrupción será designado por el Congreso del Estado y estará integrado por nueve ciudadanos con el objeto de realizar una amplia consulta pública estatal dirigida a toda la sociedad en general para que presenten sus postulaciones de aspirantes a ocupar el cargo de integrante del Comité de Participación Ciudadana del Sistema, además de las otras atribuciones determinadas en esta Constitución y la ley.
+III. El Comité de Selección del Sistema Estatal Anticorrupción será designado por el Congreso del Estado y estará integrado por nueve ciudadanos con el objeto de realizar una amplia consulta pública estatal dirigida a toda la sociedad en general para que presenten sus postulaciones de aspirantes a ocupar el cargo de integrante del Comité de Participación Ciudadana del Sistema, además de las otras atribuciones determinadas en esta Constitución y la ley.
 
 La forma de la designación del Comité de Selección quedará determinada en esta Constitución y la ley, debiéndose hacer una convocatoria en la cual se presenten propuestas de candidatos por un grupo amplio de instituciones y organizaciones de reconocido prestigio, incluyendo instituciones de educación superior e investigación; organizaciones de la sociedad civil que participen en fiscalización, rendición de cuentas y combate a la corrupción; y agrupaciones profesionales. Dichos candidatos deberán presentar los documentos que acrediten el perfil solicitado en la convocatoria la cual deberá incluir como requisito que los aspirantes tengan experiencia o conocimiento en materia de fiscalización, de rendición de cuentas o combate a la corrupción o en otras que se consideren relevantes.
 
-El Comité de Participación Ciudadana del Sistema Estatal Anticorrupción será designado por el Comité de Selección y estará integrado por cinco ciudadanos que se hayan destacado por su contribución a la transparencia, la rendición de cuentas o el combate a la corrupción. La forma para su designación y sus atribuciones quedarán determinadas en la ley. Quienes integren el Comité de Participación Ciudadana durarán cinco años en sus cargos y solo podrán ser removidos por las causas graves que prevea la ley de la materia.
+IV. El Comité de Participación Ciudadana del Sistema Estatal Anticorrupción será designado por el Comité de Selección y estará integrado por cinco ciudadanos que se hayan destacado por su contribución a la transparencia, la rendición de cuentas o el combate a la corrupción. La forma para su designación y sus atribuciones quedarán determinadas en la ley. Quienes integren el Comité de Participación Ciudadana durarán cinco años en sus cargos y solo podrán ser removidos por las causas graves que prevea la ley de la materia.
 
-Corresponderá al Comité Coordinador del Sistema lo siguiente, en los términos que determine la ley:
+V. Corresponderá al Comité Coordinador del Sistema lo siguiente, en los términos que determine la ley:
 
-La coordinación con las autoridades estatales y municipales competentes en la prevención, detección y sanción de responsabilidades administrativas y hechos de corrupción.
+a) La coordinación con las autoridades estatales y municipales competentes en la prevención, detección y sanción de responsabilidades administrativas y hechos de corrupción.
 
-El diseño y promoción de políticas integrales en materia de fiscalización y control de recursos públicos, de prevención, control y disuasión de faltas administrativas y hechos de corrupción, en especial sobre las causas que los generan.
+b) El diseño y promoción de políticas integrales en materia de fiscalización y control de recursos públicos, de prevención, control y disuasión de faltas administrativas y hechos de corrupción, en especial sobre las causas que los generan.
 
-La determinación de los mecanismos de suministro, intercambio, sistematización y actualización de la información que sobre estas materias generen las instituciones competentes de los órdenes de gobierno.
+c) La determinación de los mecanismos de suministro, intercambio, sistematización y actualización de la información que sobre estas materias generen las instituciones competentes de los órdenes de gobierno.
 
-El establecimiento de bases y principios para la efectiva coordinación de las autoridades de los órdenes de gobierno en materia de fiscalización y control de los recursos públicos.
+d) El establecimiento de bases y principios para la efectiva coordinación de las autoridades de los órdenes de gobierno en materia de fiscalización y control de los recursos públicos.
 
-La elaboración de un informe anual que contenga los avances y resultados del ejercicio de sus funciones y de la aplicación de políticas y programas en la materia, sin perjuicio de poder elaborar informes adicionales durante el transcurso del año.
+e) La elaboración de un informe anual que contenga los avances y resultados del ejercicio de sus funciones y de la aplicación de políticas y programas en la materia, sin perjuicio de poder elaborar informes adicionales durante el transcurso del año.
 
 Derivado de sus informes, el Comité Coordinador del Sistema podrá emitir recomendaciones y observaciones dirigidas a las autoridades.
 
@@ -3651,9 +3651,9 @@ El presente Decreto entrará en vigor el día siguiente al de su publicación en
 
 El Congreso, el Ejecutivo y los Ayuntamientos del Estado deberán adecuar el marco jurídico de la entidad, modificando o emitiendo los ordenamientos jurídicos necesarios para efecto de proveer el debido cumplimiento del mismo, así como para incluir en sus respectivos presupuestos una partida para hacer frente a su Responsabilidad Patrimonial, conforme a los siguientes criterios:
 
-El pago de la indemnización se efectuará después de seguir los procedimientos para determinar que al particular efectivamente le corresponde dicha indemnización; y
+a) El pago de la indemnización se efectuará después de seguir los procedimientos para determinar que al particular efectivamente le corresponde dicha indemnización; y
 
-El pago de la indemnización estará sujeto a la disponibilidad presupuestaria del Ejercicio Fiscal de que se trate.
+b) El pago de la indemnización estará sujeto a la disponibilidad presupuestaria del Ejercicio Fiscal de que se trate.
 
 P.O. 2 DE OCTUBRE DE 2003.
 
@@ -4709,17 +4709,17 @@ A los nombramientos realizados previo a la entrada en vigor de esta reforma inte
 
 Los tres magistrados designados de la sala superior del Tribunal de Justicia Administrativa del Estado de Nuevo León, así como los cuatro de las salas ordinarias y el de la sala especializada, designados por el Congreso del Estado de Nuevo León, desempeñaran su encargo conforme a lo siguiente:
 
-El Magistrado de la Sala Especializada en materia de Responsabilidades Administrativas, el C. Mario Treviño Martínez, terminara su periodo de designación el día 30 de abril del año 2029.
+a) El Magistrado de la Sala Especializada en materia de Responsabilidades Administrativas, el C. Mario Treviño Martínez, terminara su periodo de designación el día 30 de abril del año 2029.
 
-La Magistrada de la Sala Ordinaria, la C. Norma Leticia Platas Gómez, terminara su periodo el día 16 de diciembre del año 2031.
+b) La Magistrada de la Sala Ordinaria, la C. Norma Leticia Platas Gómez, terminara su periodo el día 16 de diciembre del año 2031.
 
-La Magistrada de la Sala Superior, la C. Ethel María Maldonado Guerra, terminara su periodo el día 26 de octubre de 2032.
+c) La Magistrada de la Sala Superior, la C. Ethel María Maldonado Guerra, terminara su periodo el día 26 de octubre de 2032.
 
-El Magistrado de la Sala Ordinaria, el C. José Mercedes Hernández Díaz, terminara su periodo el día 4 de abril de 2033.
+d) El Magistrado de la Sala Ordinaria, el C. José Mercedes Hernández Díaz, terminara su periodo el día 4 de abril de 2033.
 
-El Magistrado de la Sala Ordinaria, el C. Walid Tijerina Sepúlveda y los Magistrados de la Sala Superior, los CC. Karla Alejandra Rodríguez Bautista y Roberto Rodríguez Garza terminaran su periodo el día 24 de abril de 2033.
+e) El Magistrado de la Sala Ordinaria, el C. Walid Tijerina Sepúlveda y los Magistrados de la Sala Superior, los CC. Karla Alejandra Rodríguez Bautista y Roberto Rodríguez Garza terminaran su periodo el día 24 de abril de 2033.
 
-La Magistrada de la Sala Ordinaria, la C. Claudia González Rodríguez el día 2 de mayo de 2033.
+f) La Magistrada de la Sala Ordinaria, la C. Claudia González Rodríguez el día 2 de mayo de 2033.
 
 A la entrada en vigor del presente Decreto, el Congreso del Estado de Nuevo León realizará, durante la presente Legislatura, las acciones necesarias para dar cumplimiento al mismo en relación a los magistrados anteriormente mencionados. Las acciones deberán de incluir la correspondiente toma de protesta para el desempeño del cargo con su nueva duración.
 

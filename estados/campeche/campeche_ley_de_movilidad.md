@@ -24,155 +24,155 @@ audit_date: '2026-12-19'
 
 La presente Ley contiene disposiciones de orden público e interés general, su observancia y aplicación es de carácter general y obligatorio en el estado de Campeche y sus Municipios, emanada del artículo 4 de la Constitución Política de los Estados Unidos Mexicanos, acorde a la Ley General de Movilidad y Seguridad Vial, y tiene por objeto:
 
-Promover, respetar, proteger y garantizar el derecho a la movilidad.
+I. Promover, respetar, proteger y garantizar el derecho a la movilidad.
 
-Fijar los principios, instrumentos básicos, causas de utilidad pública y de interés general que orienten la política, planeación y acciones de movilidad.
+II. Fijar los principios, instrumentos básicos, causas de utilidad pública y de interés general que orienten la política, planeación y acciones de movilidad.
 
-Establecer las atribuciones de las autoridades competentes del Estado de Campeche y de los Municipios en materia de movilidad.
+III. Establecer las atribuciones de las autoridades competentes del Estado de Campeche y de los Municipios en materia de movilidad.
 
-Definir mecanismos para una efectiva congruencia, coordinación y participación entre el Estado y los Municipios, y entre éstos y la Federación.
+IV. Definir mecanismos para una efectiva congruencia, coordinación y participación entre el Estado y los Municipios, y entre éstos y la Federación.
 
-Establecer los elementos componentes de la movilidad y su relación sistémica para propiciar desplazamientos eficientes y seguros de personas y mercancías.
+V. Establecer los elementos componentes de la movilidad y su relación sistémica para propiciar desplazamientos eficientes y seguros de personas y mercancías.
 
-Establecer la política Estatal de movilidad y su inclusión en los instrumentos de planeación del territorio en sus distintas escalas.
+VI. Establecer la política Estatal de movilidad y su inclusión en los instrumentos de planeación del territorio en sus distintas escalas.
 
-Fijar criterios de movilidad para asegurar la inclusión de la materia en los instrumentos de planeación del ordenamiento territorial, urbano, ecológico y de cambio climático, entre otros.
+VII. Fijar criterios de movilidad para asegurar la inclusión de la materia en los instrumentos de planeación del ordenamiento territorial, urbano, ecológico y de cambio climático, entre otros.
 
-Asegurar la inclusión de la movilidad en el análisis y acciones de las instancias de gobernanza metropolitana para garantizar la corresponsabilidad del Estado, los Municipios y la ciudadanía en la formulación, implementación, seguimiento y evaluación de la política de movilidad.
+VIII. Asegurar la inclusión de la movilidad en el análisis y acciones de las instancias de gobernanza metropolitana para garantizar la corresponsabilidad del Estado, los Municipios y la ciudadanía en la formulación, implementación, seguimiento y evaluación de la política de movilidad.
 
-Promover una movilidad segura para proteger la vida humana.
+IX. Promover una movilidad segura para proteger la vida humana.
 
 ###### Artículo 2.
 
 Para los efectos de la presente Ley se entenderá por:
 
-Accidente: Al hecho súbito que ocasione daños a la salud, y que se produzca por la concurrencia de condiciones potencialmente prevenibles y cuyos efectos adversos son atenuables;
+I. Accidente: Al hecho súbito que ocasione daños a la salud, y que se produzca por la concurrencia de condiciones potencialmente prevenibles y cuyos efectos adversos son atenuables;
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2024*
 
-Autoridades Administrativas Estatales: A las Secretarías, Dependencias y Entidades de la Administración Pública del Estado de Campeche, encargadas de la aplicación de la presente Ley;
+II. Autoridades Administrativas Estatales: A las Secretarías, Dependencias y Entidades de la Administración Pública del Estado de Campeche, encargadas de la aplicación de la presente Ley;
 
-Ambiente: Al conjunto de elementos naturales e inducidos por la humanidad, que hacen posible la existencia y desarrollo de la vida de los seres humanos y demás organismos que interactúan en un espacio y tiempo determinados;
+III. Ambiente: Al conjunto de elementos naturales e inducidos por la humanidad, que hacen posible la existencia y desarrollo de la vida de los seres humanos y demás organismos que interactúan en un espacio y tiempo determinados;
 
-Asentamiento Humano: Al establecimiento de un conglomerado demográfico, con el conjunto de sus sistemas de convivencia, en un área físicamente localizada, considerando dentro de la misma los elementos naturales y las obras materiales que lo integran;
+IV. Asentamiento Humano: Al establecimiento de un conglomerado demográfico, con el conjunto de sus sistemas de convivencia, en un área físicamente localizada, considerando dentro de la misma los elementos naturales y las obras materiales que lo integran;
 
-Auditorías de Seguridad Vial: Metodología aplicable a cualquier infraestructura vial para identificar, reconocer y corregir las deficiencias antes de que ocurran siniestros viales o cuando éstos ya están sucediendo. Las auditorías de seguridad vial buscan identificar riesgos de la vía con el fin de emitir recomendaciones que, al materializarse, contribuyan a la reducción de los riesgos;
+V. Auditorías de Seguridad Vial: Metodología aplicable a cualquier infraestructura vial para identificar, reconocer y corregir las deficiencias antes de que ocurran siniestros viales o cuando éstos ya están sucediendo. Las auditorías de seguridad vial buscan identificar riesgos de la vía con el fin de emitir recomendaciones que, al materializarse, contribuyan a la reducción de los riesgos;
 
-Cambio climático: A la variación del clima atribuida directa o indirectamente a la actividad humana, que altera la composición de la atmósfera global y se suma a la variabilidad natural del clima observada durante períodos comparables;
+VI. Cambio climático: A la variación del clima atribuida directa o indirectamente a la actividad humana, que altera la composición de la atmósfera global y se suma a la variabilidad natural del clima observada durante períodos comparables;
 
-Centros de Población: A las áreas constituidas por las zonas urbanizadas y las que se reserven para su expansión;
+VII. Centros de Población: A las áreas constituidas por las zonas urbanizadas y las que se reserven para su expansión;
 
-Ciclista: A la persona que se desplaza en bicicleta o modos equiparables de tipo activo;
+VIII. Ciclista: A la persona que se desplaza en bicicleta o modos equiparables de tipo activo;
 
-Ciudades densas: A las áreas urbanizadas cuya estructura y trama urbana presentan cierta compacidad para generar espacios de sociabilidad, a través de la cercanía de los servicios públicos y propiciar el encuentro de actividades para el desarrollo de la vida en comunidad.
+IX. Ciudades densas: A las áreas urbanizadas cuya estructura y trama urbana presentan cierta compacidad para generar espacios de sociabilidad, a través de la cercanía de los servicios públicos y propiciar el encuentro de actividades para el desarrollo de la vida en comunidad.
 
-Concesión: Al acto administrativo, mediante el cual el Estado, a través del órgano u organismo correspondiente, otorga a una persona física o moral, la aprobación para la prestación del servicio público de transporte por un tiempo y número determinado de vehículos, bajo las modalidades y condiciones que establece la Ley;
+X. Concesión: Al acto administrativo, mediante el cual el Estado, a través del órgano u organismo correspondiente, otorga a una persona física o moral, la aprobación para la prestación del servicio público de transporte por un tiempo y número determinado de vehículos, bajo las modalidades y condiciones que establece la Ley;
 
-Conductor: A la persona que lleva el dominio del movimiento de un vehículo;
+XI. Conductor: A la persona que lleva el dominio del movimiento de un vehículo;
 
-Contaminación: A la presencia en el ambiente de uno o más contaminantes o de cualquier combinación de ellos que cause desequilibrio ecológico;
+XII. Contaminación: A la presencia en el ambiente de uno o más contaminantes o de cualquier combinación de ellos que cause desequilibrio ecológico;
 
-Criterio: Al estándar, regla o prueba en las que se puede basar un juicio, una toma de decisión o la evaluación de un producto, servicio, resultado o proceso;
+XIII. Criterio: Al estándar, regla o prueba en las que se puede basar un juicio, una toma de decisión o la evaluación de un producto, servicio, resultado o proceso;
 
-Daño ambiental: Al perjuicio, alteración negativa, lesión, menoscabo o deterioro del ambiente, alterando negativamente su estado existente;
+XIV. Daño ambiental: Al perjuicio, alteración negativa, lesión, menoscabo o deterioro del ambiente, alterando negativamente su estado existente;
 
-Desarrollo Urbano: Al proceso de planeación y regulación de la Fundación, Conservación, Mejoramiento y Crecimiento de los Centros de Población;
+XV. Desarrollo Urbano: Al proceso de planeación y regulación de la Fundación, Conservación, Mejoramiento y Crecimiento de los Centros de Población;
 
-Desarrollo Sostenible: Al proceso evaluable mediante criterios e indicadores del carácter ambiental, económico y social que tiende a mejorar la calidad de vida y la productividad de las personas, que se funda en medidas apropiadas de preservación del equilibrio ecológico, protección del ambiente y aprovechamiento de recursos naturales, de manera que no se comprometa la satisfacción de las necesidades de las generaciones futuras;
+XVI. Desarrollo Sostenible: Al proceso evaluable mediante criterios e indicadores del carácter ambiental, económico y social que tiende a mejorar la calidad de vida y la productividad de las personas, que se funda en medidas apropiadas de preservación del equilibrio ecológico, protección del ambiente y aprovechamiento de recursos naturales, de manera que no se comprometa la satisfacción de las necesidades de las generaciones futuras;
 
-Discapacidad: A la interacción entre las personas con deficiencias y las barreras debidas a la actitud y al entorno que evitan su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás;
+XVII. Discapacidad: A la interacción entre las personas con deficiencias y las barreras debidas a la actitud y al entorno que evitan su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás;
 
-Elementos componentes de la movilidad: Al fundamento, medio o recurso necesarios para propiciar la movilidad, incluyendo los asentamientos humanos, medio ambiente y cambio climático, tránsito y el transporte;
+XVIII. Elementos componentes de la movilidad: Al fundamento, medio o recurso necesarios para propiciar la movilidad, incluyendo los asentamientos humanos, medio ambiente y cambio climático, tránsito y el transporte;
 
-Emisiones: A la liberación a la atmósfera de sustancias tales como gases y/o sus precursores y aerosoles, incluyendo compuestos de efecto invernadero y otros contaminantes;
+XIX. Emisiones: A la liberación a la atmósfera de sustancias tales como gases y/o sus precursores y aerosoles, incluyendo compuestos de efecto invernadero y otros contaminantes;
 
-Espacio Público: A las áreas, espacios abiertos o predios de los asentamientos humanos destinados al uso, disfrute o aprovechamiento colectivo, de acceso generalizado y libre tránsito;
+XX. Espacio Público: A las áreas, espacios abiertos o predios de los asentamientos humanos destinados al uso, disfrute o aprovechamiento colectivo, de acceso generalizado y libre tránsito;
 
-Estrategia Estatal: Se refiere a la Estrategia Estatal de Movilidad y Seguridad Vial;
+XXI. Estrategia Estatal: Se refiere a la Estrategia Estatal de Movilidad y Seguridad Vial;
 
-Gestión de la demanda: Al conjunto de políticas, estrategias y planes orientados a producir la disminución de la demanda de viajes en automóvil, con el fin de promover una movilidad sostenible, segura y eficiente.
+XXII. Gestión de la demanda: Al conjunto de políticas, estrategias y planes orientados a producir la disminución de la demanda de viajes en automóvil, con el fin de promover una movilidad sostenible, segura y eficiente.
 
-Infraestructura: A los sistemas y redes de organización y distribución de bienes y servicios en los Centros de Población;
+XXIII. Infraestructura: A los sistemas y redes de organización y distribución de bienes y servicios en los Centros de Población;
 
-Micromovilidad: A los desplazamientos mediante vehículos ligeros de transporte individual de propulsión humana o de energía eléctrica o electricoasistida;
+XXIV. Micromovilidad: A los desplazamientos mediante vehículos ligeros de transporte individual de propulsión humana o de energía eléctrica o electricoasistida;
 
-Mitigación del cambio climático: A la aplicación de políticas y acciones destinadas a reducir las emisiones de las fuentes, o mejorar los sumideros de gases y compuestos de efecto invernadero;
+XXV. Mitigación del cambio climático: A la aplicación de políticas y acciones destinadas a reducir las emisiones de las fuentes, o mejorar los sumideros de gases y compuestos de efecto invernadero;
 
-Modo de movilidad: Al medio por el cual se desplazan las personas o los bienes de un lugar a otro;
+XXVI. Modo de movilidad: Al medio por el cual se desplazan las personas o los bienes de un lugar a otro;
 
-Movilidad: El conjunto de desplazamiento de las personas, bienes y mercancías, a través de diversos modos en el espacio público urbano y no urbano del territorio, para acceder a servicios y bienes que permitan garantizar el ejercicio de sus derechos;
+XXVII. Movilidad: El conjunto de desplazamiento de las personas, bienes y mercancías, a través de diversos modos en el espacio público urbano y no urbano del territorio, para acceder a servicios y bienes que permitan garantizar el ejercicio de sus derechos;
 
-Movilidad activa o no motorizada: A la capacidad, facilidad y eficiencia de tránsito o desplazamiento de las personas y bienes en el territorio a pie, en bicicleta o a través de otros vehículos impulsados por tracción humana;
+XXVIII. Movilidad activa o no motorizada: A la capacidad, facilidad y eficiencia de tránsito o desplazamiento de las personas y bienes en el territorio a pie, en bicicleta o a través de otros vehículos impulsados por tracción humana;
 
-Movilidad asistida: Al desplazamiento de personas con alguna discapacidad o con movilidad limitada con asistencia de algún elemento, tales como sillas de ruedas, sillas de ruedas motorizadas con velocidades máximas de 10 km/h, andaderas, bastones y perros guía; en un modo de movilidad de baja velocidad (<25 Kms/Hr.) o en un modo de micromovilidad;
+XXIX. Movilidad asistida: Al desplazamiento de personas con alguna discapacidad o con movilidad limitada con asistencia de algún elemento, tales como sillas de ruedas, sillas de ruedas motorizadas con velocidades máximas de 10 km/h, andaderas, bastones y perros guía; en un modo de movilidad de baja velocidad (<25 Kms/Hr.) o en un modo de micromovilidad;
 
-Movilidad del cuidado: Viajes realizados en la consecución de actividades relacionadas con el trabajo no remunerado, de cuidados y el cuidado de las personas que requieren de otra persona para su traslado, dependientes o con necesidades específicas;
+XXX. Movilidad del cuidado: Viajes realizados en la consecución de actividades relacionadas con el trabajo no remunerado, de cuidados y el cuidado de las personas que requieren de otra persona para su traslado, dependientes o con necesidades específicas;
 
-Movilidad sustentable: Es el modelo de traslado de bajo consumo de carbono que además de ser saludable, privilegia el elevar la calidad de vida urbana y el bienestar colectivo, así como la creación (sic) espacios públicos confortables que favorezcan la convivencia ciudadana.
+XXXI. Movilidad sustentable: Es el modelo de traslado de bajo consumo de carbono que además de ser saludable, privilegia el elevar la calidad de vida urbana y el bienestar colectivo, así como la creación (sic) espacios públicos confortables que favorezcan la convivencia ciudadana.
 
-Observatorios ciudadanos: Los Observatorios de Movilidad y Seguridad Vial;
+XXXII. Observatorios ciudadanos: Los Observatorios de Movilidad y Seguridad Vial;
 
-Ordenamiento ecológico: Al instrumento de política ambiental cuyo objeto es regular o inducir el uso del suelo y las actividades productivas, con el fin de lograr la protección del medio ambiente y la preservación y el aprovechamiento sustentable de los recursos naturales, a partir del análisis de las tendencias de deterioro y las potencialidades de aprovechamiento de los mismos;
+XXXIII. Ordenamiento ecológico: Al instrumento de política ambiental cuyo objeto es regular o inducir el uso del suelo y las actividades productivas, con el fin de lograr la protección del medio ambiente y la preservación y el aprovechamiento sustentable de los recursos naturales, a partir del análisis de las tendencias de deterioro y las potencialidades de aprovechamiento de los mismos;
 
-Peatón: A la persona que se desplaza en el territorio a pie o con su propio cuerpo mediante ayudas técnicas, incluyendo a personas con discapacidad y personas de movilidad limitada;
+XXXIV. Peatón: A la persona que se desplaza en el territorio a pie o con su propio cuerpo mediante ayudas técnicas, incluyendo a personas con discapacidad y personas de movilidad limitada;
 
-Permiso: Al acto administrativo, mediante el cual el Estado a través del órgano u organismo correspondiente, autoriza a una persona física o moral, la operación de un vehículo con la finalidad de prestar el servicio privado o mercantil de transporte, bajo las modalidades y condiciones que establece la Ley;
+XXXV. Permiso: Al acto administrativo, mediante el cual el Estado a través del órgano u organismo correspondiente, autoriza a una persona física o moral, la operación de un vehículo con la finalidad de prestar el servicio privado o mercantil de transporte, bajo las modalidades y condiciones que establece la Ley;
 
-Personas con discapacidad: A aquellas que tengan deficiencias físicas, mentales, intelectuales o sensoriales a largo plazo y que, al interactuar con diversas barreras que le impone el entorno, se impida su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás.
+XXXVI. Personas con discapacidad: A aquellas que tengan deficiencias físicas, mentales, intelectuales o sensoriales a largo plazo y que, al interactuar con diversas barreras que le impone el entorno, se impida su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás.
 
 *REFORMADA, P.O. 13 DE MAYO DE 2025*
 
-Personas de movilidad limitada: A las personas que de forma temporal o permanentemente, debido a enfermedad, embarazo, edad, accidente o alguna otra condición diversa a la discapacidad, presenten dificultad en el desplazamiento;
+XXXVII. Personas de movilidad limitada: A las personas que de forma temporal o permanentemente, debido a enfermedad, embarazo, edad, accidente o alguna otra condición diversa a la discapacidad, presenten dificultad en el desplazamiento;
 
-Personas o grupos en situación de vulnerabilidad: Se entiende a aquellas personas o grupos que encuentran especiales dificultades para la movilidad y ejercer con plenitud los derechos, por circunstancias o condiciones diversas en cada situación de vulnerabilidad;
+XXXVIII. Personas o grupos en situación de vulnerabilidad: Se entiende a aquellas personas o grupos que encuentran especiales dificultades para la movilidad y ejercer con plenitud los derechos, por circunstancias o condiciones diversas en cada situación de vulnerabilidad;
 
-Persona peatona: Persona que transita por la vía a pie o que por su condición de discapacidad o de movilidad limitada utilizan ayudas técnicas para desplazarse; incluye menores de doce años a bordo de un vehículo no motorizado;
+XXXIX. Persona peatona: Persona que transita por la vía a pie o que por su condición de discapacidad o de movilidad limitada utilizan ayudas técnicas para desplazarse; incluye menores de doce años a bordo de un vehículo no motorizado;
 
-Persona usuaria: La persona que realiza desplazamientos haciendo uso del sistema de movilidad;
+XL. Persona usuaria: La persona que realiza desplazamientos haciendo uso del sistema de movilidad;
 
-Polígono de actuación: A las superficies delimitadas del suelo concertadas por las propietarias de los predios que la componen y la autoridad competente para implementar acciones urbanísticas específicas, con el fin de satisfacer las necesidades de las personas en los centros de población.
+XLI. Polígono de actuación: A las superficies delimitadas del suelo concertadas por las propietarias de los predios que la componen y la autoridad competente para implementar acciones urbanísticas específicas, con el fin de satisfacer las necesidades de las personas en los centros de población.
 
-Principio: A la base, origen, razón fundamental o característica esencial a partir de la cual se determina cualquier materia;
+XLII. Principio: A la base, origen, razón fundamental o característica esencial a partir de la cual se determina cualquier materia;
 
-Programa: Al instrumento de política que conjunta la planeación de proyectos enfocados al desarrollo territorial, urbano, ecológico, seguridad, salud y económico, donde se delimitan los objetivos específicos, ordena los recursos en torno a objetivos, entre otras características del mismo;
+XLIII. Programa: Al instrumento de política que conjunta la planeación de proyectos enfocados al desarrollo territorial, urbano, ecológico, seguridad, salud y económico, donde se delimitan los objetivos específicos, ordena los recursos en torno a objetivos, entre otras características del mismo;
 
-Reparto Modal: A la proporción de personas que utilizan cada medio de transporte para transitar o desplazarse.
+XLIV. Reparto Modal: A la proporción de personas que utilizan cada medio de transporte para transitar o desplazarse.
 
-Servicio: A la actividad o actividades llevadas a cabo entre un proveedor y un usuario sobre un producto tangible suministrado por el usuario, un producto intangible suministrado por un usuario, la entrega de un producto intangible o la creación de un ambiente para el usuario;
+XLV. Servicio: A la actividad o actividades llevadas a cabo entre un proveedor y un usuario sobre un producto tangible suministrado por el usuario, un producto intangible suministrado por un usuario, la entrega de un producto intangible o la creación de un ambiente para el usuario;
 
-Seguridad vial: Conjunto de políticas y sistemas orientados a controlar los factores de riesgo, con el fin de prevenir y reducir las muertes y lesiones graves ocasionadas por siniestros de tránsito;
+XLVI. Seguridad vial: Conjunto de políticas y sistemas orientados a controlar los factores de riesgo, con el fin de prevenir y reducir las muertes y lesiones graves ocasionadas por siniestros de tránsito;
 
-Sensibilización: Transmisión de información a la población, con el fin de concientizarla sobre el uso de la vía y la problemática que en ella se genera;
+XLVII. Sensibilización: Transmisión de información a la población, con el fin de concientizarla sobre el uso de la vía y la problemática que en ella se genera;
 
-Señalización: Conjunto integrado de dispositivos, marcas y señales que indican la geometría de las vías, sus acotamientos, las velocidades máximas, la dirección de tránsito, así como sus bifurcaciones, cruces y pasos a nivel, garantizando su adecuada visibilidad de manera permanente;
-
-*REFORMADA, P.O. 26 DE DICIEMBRE DE 2024*
-
-Servicio de transporte: Actividad mediante la cual las Entidades Federativas otorgan concesión, permiso o autorización a personas físicas o morales para que suministren el servicio de transporte para satisfacer las necesidades de movilidad de las personas, bienes y mercancías, de conformidad con su normatividad aplicable;
+XLVIII. Señalización: Conjunto integrado de dispositivos, marcas y señales que indican la geometría de las vías, sus acotamientos, las velocidades máximas, la dirección de tránsito, así como sus bifurcaciones, cruces y pasos a nivel, garantizando su adecuada visibilidad de manera permanente;
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2024*
 
-Servicio de transporte público: Actividad a través de la cual las Entidades Federativas, satisfacen las necesidades de transporte accesible e incluyente de pasajeros o carga en todas sus modalidades, dentro del área de su jurisdicción;
+XLIX. Servicio de transporte: Actividad mediante la cual las Entidades Federativas otorgan concesión, permiso o autorización a personas físicas o morales para que suministren el servicio de transporte para satisfacer las necesidades de movilidad de las personas, bienes y mercancías, de conformidad con su normatividad aplicable;
 
-Servicios auxiliares: Son todos los bienes muebles o inmuebles e infraestructura, así como los servicios a los que hace referencia la Ley de Caminos, Puentes y Autotransporte Federal y que resulten complementarios a la prestación del servicio de transporte público, previstos en la legislación aplicable y que son susceptibles de autorización, permiso o concesión a particulares, por parte de los tres órdenes de gobierno;
+*REFORMADA, P.O. 26 DE DICIEMBRE DE 2024*
 
-Siniestro: Cualquier suceso, hecho, accidente o evento en la vía pública derivado del tránsito vehicular y de personas, en el que interviene por lo menos un vehículo y en el cual se causan la muerte, lesiones, incluidas en las que se adquiere alguna discapacidad, o daños materiales, que puede prevenirse y sus efectos adversos atenuarse;
+L. Servicio de transporte público: Actividad a través de la cual las Entidades Federativas, satisfacen las necesidades de transporte accesible e incluyente de pasajeros o carga en todas sus modalidades, dentro del área de su jurisdicción;
 
-SMI: Se refiere al Sistema de Movilidad Integrada del Estado.
+LI. Servicios auxiliares: Son todos los bienes muebles o inmuebles e infraestructura, así como los servicios a los que hace referencia la Ley de Caminos, Puentes y Autotransporte Federal y que resulten complementarios a la prestación del servicio de transporte público, previstos en la legislación aplicable y que son susceptibles de autorización, permiso o concesión a particulares, por parte de los tres órdenes de gobierno;
 
-Sistemas Estatales Rurales: A las unidades espaciales básicas del ordenamiento territorial, que agrupan a áreas no urbanizadas, centros de población y asentamientos rurales vinculados funcionalmente;
+LII. Siniestro: Cualquier suceso, hecho, accidente o evento en la vía pública derivado del tránsito vehicular y de personas, en el que interviene por lo menos un vehículo y en el cual se causan la muerte, lesiones, incluidas en las que se adquiere alguna discapacidad, o daños materiales, que puede prevenirse y sus efectos adversos atenuarse;
 
-Tecnología: Al conjunto de teorías, técnicas, instrumentos, plataformas y procedimientos que permiten el aprovechamiento práctico del conocimiento científico para ofrecer un bien o servicio público o privado que asista, facilite o mejore cualquier modo de movilidad en beneficio de la persona;
+LIII. SMI: Se refiere al Sistema de Movilidad Integrada del Estado.
 
-Usuario de la movilidad: A las personas, bienes y servicios que mediante cualquier modo se desplace por el territorio en satisfacción de su necesidad de movilidad.
+LIV. Sistemas Estatales Rurales: A las unidades espaciales básicas del ordenamiento territorial, que agrupan a áreas no urbanizadas, centros de población y asentamientos rurales vinculados funcionalmente;
 
-Vehículo: Modo de transporte diseñado para facilitar la movilidad y tránsito de personas o bienes por el espacio público, propulsado por una fuerza humana directa o asistido para ello por un motor de combustión interna, eléctrico o cualquier fuerza motriz;
+LV. Tecnología: Al conjunto de teorías, técnicas, instrumentos, plataformas y procedimientos que permiten el aprovechamiento práctico del conocimiento científico para ofrecer un bien o servicio público o privado que asista, facilite o mejore cualquier modo de movilidad en beneficio de la persona;
 
-Vía pública: A todo espacio de dominio público y uso común que por razones del servicio a que se destine al peatón y tránsito vehicular para facilitar el desplazamiento de todos los usuarios;
+LVI. Usuario de la movilidad: A las personas, bienes y servicios que mediante cualquier modo se desplace por el territorio en satisfacción de su necesidad de movilidad.
 
-Vialidad: Al conjunto integrado de vías de uso común que conforman la traza urbana de la ciudad, un centro de población y el territorio Estatal, cuya función es facilitar el tránsito eficiente y seguro de personas y vehículos; y
+LVII. Vehículo: Modo de transporte diseñado para facilitar la movilidad y tránsito de personas o bienes por el espacio público, propulsado por una fuerza humana directa o asistido para ello por un motor de combustión interna, eléctrico o cualquier fuerza motriz;
 
-Zona Metropolitana: A los Centros de Población o conurbaciones que, por su complejidad, interacciones, relevancia social y económica, conforman una unidad territorial de influencia dominante y revisten importancia estratégica para el desarrollo nacional que requiere coordinación de los tres órdenes de gobierno.
+LVIII. Vía pública: A todo espacio de dominio público y uso común que por razones del servicio a que se destine al peatón y tránsito vehicular para facilitar el desplazamiento de todos los usuarios;
+
+LIX. Vialidad: Al conjunto integrado de vías de uso común que conforman la traza urbana de la ciudad, un centro de población y el territorio Estatal, cuya función es facilitar el tránsito eficiente y seguro de personas y vehículos; y
+
+LX. Zona Metropolitana: A los Centros de Población o conurbaciones que, por su complejidad, interacciones, relevancia social y económica, conforman una unidad territorial de influencia dominante y revisten importancia estratégica para el desarrollo nacional que requiere coordinación de los tres órdenes de gobierno.
 
 Los conceptos y definiciones no contenidos en este artículo se podrán describir en el reglamento respectivo.
 
@@ -182,77 +182,77 @@ Lo dispuesto por la presente Ley deberá interpretarse siempre en favor de la pe
 
 La promoción, respeto, protección y garantía del derecho a la movilidad abarca diversos ámbitos de la organización Estatal y Municipal, por lo que la presente Ley forma parte de un conjunto normativo, que contempla las siguientes leyes, las cuales, en conjunto con la presente, deberán ser aplicadas de manera armónica y coordinada, entre otras que pudieran resultar aplicables:
 
-Leyes Generales y Federales:
+I. Leyes Generales y Federales:
 
-Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano
+a. Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano
 
-Ley General del Equilibrio Ecológico y la Protección al Ambiente
+b. Ley General del Equilibrio Ecológico y la Protección al Ambiente
 
-Ley General de Cambio Climático
+c. Ley General de Cambio Climático
 
-Ley General de Salud
+d. Ley General de Salud
 
-Ley General para la Inclusión de las Personas con Discapacidad
+e. Ley General para la Inclusión de las Personas con Discapacidad
 
-Ley de Caminos, Puentes y Autotransporte Federal
+f. Ley de Caminos, Puentes y Autotransporte Federal
 
-Ley de Obras Públicas y Servicios Relacionados con las Mismas
+g. Ley de Obras Públicas y Servicios Relacionados con las Mismas
 
-Ley de Planeación
+h. Ley de Planeación
 
-Leyes Estatales:
+II. Leyes Estatales:
 
-Ley del Equilibrio Ecológico y Protección al Ambiente del Estado de Campeche.
+a. Ley del Equilibrio Ecológico y Protección al Ambiente del Estado de Campeche.
 
-Ley del Cambio Climático del Estado de Campeche.
+b. Ley del Cambio Climático del Estado de Campeche.
 
-Ley de Salud para el Estado de Campeche.
+c. Ley de Salud para el Estado de Campeche.
 
-Ley Integral para las Personas con Discapacidad del Estado de Campeche.
+d. Ley Integral para las Personas con Discapacidad del Estado de Campeche.
 
-Ley de Obras Públicas del Estado de Campeche.
+e. Ley de Obras Públicas del Estado de Campeche.
 
-Ley de Planeación del Estado de Campeche y sus Municipios.
+f. Ley de Planeación del Estado de Campeche y sus Municipios.
 
-Ley de Asentamientos Humanos del Estado de Campeche.
+g. Ley de Asentamientos Humanos del Estado de Campeche.
 
 ###### Artículo 4.
 
 Son de interés público y de beneficio social por lo que serán consideradas causas de utilidad pública prevaleciendo el interés general sobre el particular, las siguientes:
 
-La ejecución y utilización de infraestructura, de equipamiento auxiliar, de servicios urbanos y metropolitanos, y demás elementos inherentes al desplazamiento de personas y bienes;
+I. La ejecución y utilización de infraestructura, de equipamiento auxiliar, de servicios urbanos y metropolitanos, y demás elementos inherentes al desplazamiento de personas y bienes;
 
-La planeación del territorio, el desarrollo urbano, el desarrollo de los asentamientos humanos, el ordenamiento ecológico y la movilidad:
+II. La planeación del territorio, el desarrollo urbano, el desarrollo de los asentamientos humanos, el ordenamiento ecológico y la movilidad:
 
-El establecimiento de usos de suelo y destinos para la vivienda que favorezcan la accesibilidad, la movilidad, transporte y servicios;
+III. El establecimiento de usos de suelo y destinos para la vivienda que favorezcan la accesibilidad, la movilidad, transporte y servicios;
 
-La creación, recuperación, mantenimiento y defensa del Espacio Público para el uso, aprovechamiento y custodia para la Movilidad en su caso;
+IV. La creación, recuperación, mantenimiento y defensa del Espacio Público para el uso, aprovechamiento y custodia para la Movilidad en su caso;
 
-La prestación del servicio público y privado de transporte de personas, de transporte de carga y distribución de bienes;
+V. La prestación del servicio público y privado de transporte de personas, de transporte de carga y distribución de bienes;
 
-El servicio de tránsito de las personas y sus bienes, prestado constantemente por el Estado relacionado con la seguridad vial, emergencias y la salud.
+VI. El servicio de tránsito de las personas y sus bienes, prestado constantemente por el Estado relacionado con la seguridad vial, emergencias y la salud.
 
-El equipamiento auxiliar de la movilidad, necesaria para la prestación de los servicios de transporte de pasajeros y de carga que garantice la eficiencia en la prestación del servicio;
+VII. El equipamiento auxiliar de la movilidad, necesaria para la prestación de los servicios de transporte de pasajeros y de carga que garantice la eficiencia en la prestación del servicio;
 
-El establecimiento y acciones relacionadas con la señalización vial y dispositivos para el Control de Tránsito;
+VIII. El establecimiento y acciones relacionadas con la señalización vial y dispositivos para el Control de Tránsito;
 
-El establecimiento, mejoramiento y uso adecuado de las áreas de tránsito peatonal, estacionamiento y tránsito vehicular, conforme a la jerarquía de movilidad;
+IX. El establecimiento, mejoramiento y uso adecuado de las áreas de tránsito peatonal, estacionamiento y tránsito vehicular, conforme a la jerarquía de movilidad;
 
-La atención a la resiliencia en materia de movilidad ante situaciones de emergencia debidas al cambio climático o caso fortuito y fuerza mayor;
+X. La atención a la resiliencia en materia de movilidad ante situaciones de emergencia debidas al cambio climático o caso fortuito y fuerza mayor;
 
-La formulación y ejecución de acciones de movilidad para la mitigación y adaptación al cambio climático, para la protección y preservación del ambiente en el territorio Estatal y para la resiliencia;
+XI. La formulación y ejecución de acciones de movilidad para la mitigación y adaptación al cambio climático, para la protección y preservación del ambiente en el territorio Estatal y para la resiliencia;
 
-Las demás que se establezcan en la presente Ley, sus reglamentos y demás normas de la materia o por mandato de autoridad competente.
+XII. Las demás que se establezcan en la presente Ley, sus reglamentos y demás normas de la materia o por mandato de autoridad competente.
 
 ###### Artículo 5.
 
 La presente Ley promueve, respeta, protege y garantiza el derecho a la movilidad de toda persona en el Estado de Campeche. En el cumplimiento de dicho mandato, se establece como sujeto principal a la persona en los diversos modos de movilidad en el territorio, entre otros sujetos:
 
-Las personas en sus diversos modos de movilidad.
+I. Las personas en sus diversos modos de movilidad.
 
-Las autoridades Estatales y Municipales competentes en materia de movilidad.
+II. Las autoridades Estatales y Municipales competentes en materia de movilidad.
 
-Quienes tengan como actividad principal, el transporte público y privado en todas sus modalidades.
+III. Quienes tengan como actividad principal, el transporte público y privado en todas sus modalidades.
 
 #### Capítulo II · DERECHO A LA MOVILIDAD
 
@@ -264,15 +264,15 @@ Toda persona tiene derecho a la movilidad accesible, sostenible, asequible, incl
 
 Las acciones, políticas, planeación, obras y actividades de la administración pública Estatal y Municipal, en materia de movilidad deben favorecer en todo momento a la persona en el ordenamiento territorial, el urbano, el medio ambiente, el tránsito, y el transporte, así como mediante la infraestructura adecuada, segura y confortable, así como el financiamiento, privilegiando a la persona y a la sostenibilidad para expandir y mejorar las redes de movilidad, considerando tanto el nivel de vulnerabilidad de las personas, como las externalidades que genera cada modo de movilidad, y se otorgará prioridad en la utilización del espacio público observando la siguiente jerarquía de los modos de movilidad:
 
-Personas peatonas, con un enfoque equitativo en razón de género, con discapacidad y movilidad limitada;
+I. Personas peatonas, con un enfoque equitativo en razón de género, con discapacidad y movilidad limitada;
 
-Personas usuarias de diversos vehículos no motorizados;
+II. Personas usuarias de diversos vehículos no motorizados;
 
-Personas usuarias y prestadoras del servicio de transporte público multimodal de pasajeros, con un enfoque equitativo;
+III. Personas usuarias y prestadoras del servicio de transporte público multimodal de pasajeros, con un enfoque equitativo;
 
-Personas prestadoras de servicios de transporte y distribución, de bienes y mercancías, y;
+IV. Personas prestadoras de servicios de transporte y distribución, de bienes y mercancías, y;
 
-Personas usuarias de vehículos motorizados particulares.
+V. Personas usuarias de vehículos motorizados particulares.
 
 En todas las decisiones y actuaciones del Estado de Campeche y sus Municipios se deberán velar y cumplir los principios del derecho a la movilidad, garantizándolos de manera plena. Los principios de esta Ley deberán guiar el diseño, ejecución, seguimiento y evaluación de las políticas públicas dirigidas a la movilidad. La Administración Pública Estatal o Municipal, en su caso, deberá valorar la distribución de recursos presupuestales de acuerdo a su competencia en la jerarquía de los modos a la movilidad establecida en la presente Ley.
 
@@ -286,59 +286,59 @@ Los principios establecidos en la presente Ley constituyen un conjunto de parám
 
 Los principios generales, derivados de los derechos humanos, aplicables a la movilidad, se exponen a continuación de manera enunciativa más no limitativa:
 
-Accesibilidad: La movilidad deberá brindar a todas las personas la posibilidad de acceder a los bienes, servicios y oportunidades que ofrece el entorno físico en el que se desenvuelven a través de los diferentes modos de movilidad. La movilidad debe ser accesible universalmente tanto en zonas urbanas como rurales, generar la mayor independencia posible (plenitud y participación en la vida y sociedad) mediante facilidad y cercanía en igualdad de condiciones para todas las personas mediante la identificación y eliminación de obstáculos y barreras de acceso.
+I. Accesibilidad: La movilidad deberá brindar a todas las personas la posibilidad de acceder a los bienes, servicios y oportunidades que ofrece el entorno físico en el que se desenvuelven a través de los diferentes modos de movilidad. La movilidad debe ser accesible universalmente tanto en zonas urbanas como rurales, generar la mayor independencia posible (plenitud y participación en la vida y sociedad) mediante facilidad y cercanía en igualdad de condiciones para todas las personas mediante la identificación y eliminación de obstáculos y barreras de acceso.
 
-Inclusión: La movilidad deberá atender de forma plena, satisfactoria, incluyente, responsable y accesible, las necesidades de movilidad de todas las personas, garantizar el ejercicio pleno de derechos en condiciones de igualdad, promoviendo la cohesión social a través de medidas que impidan la discriminación, segregación o marginación de individuos o grupos, así como promover el respeto de los derechos de los grupos vulnerables y la perspectiva de género.
+II. Inclusión: La movilidad deberá atender de forma plena, satisfactoria, incluyente, responsable y accesible, las necesidades de movilidad de todas las personas, garantizar el ejercicio pleno de derechos en condiciones de igualdad, promoviendo la cohesión social a través de medidas que impidan la discriminación, segregación o marginación de individuos o grupos, así como promover el respeto de los derechos de los grupos vulnerables y la perspectiva de género.
 
-Igualdad y no discriminación: La movilidad debe favorecer en todo momento a la persona permitiéndole acceder al ejercicio de sus derechos sin discriminación. La movilidad debe favorecer en todo momento a la persona, la igualdad y el disfrute de condiciones de vida adecuadas en un medio ambiente de calidad para una vida digna en igualdad de condiciones con las demás, al entorno físico.
+III. Igualdad y no discriminación: La movilidad debe favorecer en todo momento a la persona permitiéndole acceder al ejercicio de sus derechos sin discriminación. La movilidad debe favorecer en todo momento a la persona, la igualdad y el disfrute de condiciones de vida adecuadas en un medio ambiente de calidad para una vida digna en igualdad de condiciones con las demás, al entorno físico.
 
-Equidad: La movilidad debe equiparar las oportunidades de la población para alcanzar un efectivo ejercicio de sus derechos humanos, poniendo especial énfasis en grupos en condiciones de vulnerabilidad. La movilidad debe conducirse con perspectiva de género, reconociendo los patrones de movilidad de las mujeres con el objeto de erradicar las causales de la discriminación y violencia contra ellas en su movilidad, promoviendo una igualdad sustantiva.
+IV. Equidad: La movilidad debe equiparar las oportunidades de la población para alcanzar un efectivo ejercicio de sus derechos humanos, poniendo especial énfasis en grupos en condiciones de vulnerabilidad. La movilidad debe conducirse con perspectiva de género, reconociendo los patrones de movilidad de las mujeres con el objeto de erradicar las causales de la discriminación y violencia contra ellas en su movilidad, promoviendo una igualdad sustantiva.
 
-Acceso a la información, participación y justicia en asuntos de movilidad: Se deberá garantizar el derecho de todas las personas a tener acceso en materia de movilidad: a la información de manera oportuna y adecuada, poniendo a su disposición la información relativa a la movilidad que les brinde certeza; a la participación ciudadana de manera significativa en la toma de decisiones en la materia, promoviéndola en la formulación, ejecución, monitoreo y evaluación de la movilidad; y el acceso a la justicia en la materia, cuando los derechos de las personas hayan sido vulnerados.
+V. Acceso a la información, participación y justicia en asuntos de movilidad: Se deberá garantizar el derecho de todas las personas a tener acceso en materia de movilidad: a la información de manera oportuna y adecuada, poniendo a su disposición la información relativa a la movilidad que les brinde certeza; a la participación ciudadana de manera significativa en la toma de decisiones en la materia, promoviéndola en la formulación, ejecución, monitoreo y evaluación de la movilidad; y el acceso a la justicia en la materia, cuando los derechos de las personas hayan sido vulnerados.
 
 ###### Artículo 10.
 
 Los principios rectores en materia de movilidad serán los que, de manera enunciativa más no limitativa, se enlistan a continuación:
 
-Sostenibilidad: La movilidad deberá procurar el menor daño ambiental, lo que resultará en proteger al ambiente y al sistema climático, en cumplimiento del derecho de todas las personas a un medio ambiente sano para su pleno desarrollo y bienestar y del derecho a un desarrollo sostenible. Se deberá conservar una calidad del aire aceptable para la salud de las personas mediante la reducción y control de emisiones, el uso de tecnologías limpias y energías alternativas a las de origen fósil. Las políticas de movilidad se orientarán a garantizar la satisfacción de las necesidades de las generaciones presentes sin poner en riesgo aquellas de las generaciones futuras, observando el principio de precaución ambiental.
+I. Sostenibilidad: La movilidad deberá procurar el menor daño ambiental, lo que resultará en proteger al ambiente y al sistema climático, en cumplimiento del derecho de todas las personas a un medio ambiente sano para su pleno desarrollo y bienestar y del derecho a un desarrollo sostenible. Se deberá conservar una calidad del aire aceptable para la salud de las personas mediante la reducción y control de emisiones, el uso de tecnologías limpias y energías alternativas a las de origen fósil. Las políticas de movilidad se orientarán a garantizar la satisfacción de las necesidades de las generaciones presentes sin poner en riesgo aquellas de las generaciones futuras, observando el principio de precaución ambiental.
 
-Seguridad: Se deberá garantizar que todas las personas tengan acceso a una movilidad segura, privilegiando la implementación de un sistema seguro para la prevención y control de accidentes de tránsito y actos delictivos que deriven en muertes y lesiones durante los desplazamientos de la población, con el fin de proteger la vida y la integridad física, así como evitar la afectación a los bienes públicos y privados. La movilidad segura incluye los siguientes aspectos:
+II. Seguridad: Se deberá garantizar que todas las personas tengan acceso a una movilidad segura, privilegiando la implementación de un sistema seguro para la prevención y control de accidentes de tránsito y actos delictivos que deriven en muertes y lesiones durante los desplazamientos de la población, con el fin de proteger la vida y la integridad física, así como evitar la afectación a los bienes públicos y privados. La movilidad segura incluye los siguientes aspectos:
 
 A. Seguridad vial: Se deberá proteger la vida y la integridad física de las personas en sus desplazamientos bajo el principio de que todo accidente de tránsito es prevenible, mediante un diseño vial de espacios seguros bajo criterios de accesibilidad universal que promueva el uso cordial, pacificado y responsable de la vía pública. Se deberá diseñar un entorno tolerante al error humano que disminuya la probabilidad de accidentes que causen lesiones o muerte, responsabilidad compartida entre el diseño del espacio público y las personas conductoras de los distintos modos de movilidad y sus usuarios. Los modos de movilidad deberán ser más seguros y mejorarse los servicios de atención médica prehospitalaria e intrahospitalaria por accidentes de tránsito.
 
 B. Seguridad pública: Se debe garantizar la reducción de la incidencia delictiva en el desarrollo de la movilidad a fin de evitar la necesidad de cambiar los hábitos de movilidad de las personas. La movilidad debe ser libre de acoso y violencia, especialmente en el caso de las mujeres y personas de grupos en situación de vulnerabilidad. Se propiciará un entorno de movilidad: funcional, estético y atractivo, que aumente la afluencia, actividad y convivencia de las personas en el tejido social.
 
-Eficiencia: Se deberán maximizar los desplazamientos ágiles y asequibles, optimizando los recursos disponibles sin que su diseño y operación produzcan externalidades negativas desproporcionadas a sus beneficios.
+III. Eficiencia: Se deberán maximizar los desplazamientos ágiles y asequibles, optimizando los recursos disponibles sin que su diseño y operación produzcan externalidades negativas desproporcionadas a sus beneficios.
 
-Calidad: Se deberá proporcionar valor y óptimo funcionamiento en la movilidad mediante el cumplimiento de los requerimientos, necesidades y expectativas de los usuarios. La movilidad deberá contar con la capacidad para satisfacer a los usuarios, y su beneficio, así como con los aditamentos aceptables para una adecuada experiencia de movilidad, ofreciendo un espacio apropiado y confortable para las personas.
+IV. Calidad: Se deberá proporcionar valor y óptimo funcionamiento en la movilidad mediante el cumplimiento de los requerimientos, necesidades y expectativas de los usuarios. La movilidad deberá contar con la capacidad para satisfacer a los usuarios, y su beneficio, así como con los aditamentos aceptables para una adecuada experiencia de movilidad, ofreciendo un espacio apropiado y confortable para las personas.
 
-Intermodalidad o multimodalidad: Alternativa, conjunción y articulación de los diversos modos de movilidad. Se deberá ofrecer a los diferentes grupos de usuarios opciones de movilidad y modos de transporte integrados, que proporcionen disponibilidad, eficiencia, interconexión/interconectividad y cobertura. Se deberán articular los modos de transporte interurbanos a fin de garantizar la movilidad de carga y personas en comunidades remotas o no urbanas.
+V. Intermodalidad o multimodalidad: Alternativa, conjunción y articulación de los diversos modos de movilidad. Se deberá ofrecer a los diferentes grupos de usuarios opciones de movilidad y modos de transporte integrados, que proporcionen disponibilidad, eficiencia, interconexión/interconectividad y cobertura. Se deberán articular los modos de transporte interurbanos a fin de garantizar la movilidad de carga y personas en comunidades remotas o no urbanas.
 
-Resiliencia: La movilidad deberá contar con capacidad para soportar casos fortuitos o de fuerza mayor, y una recuperación de bajo costo para la sociedad y el medio ambiente, a través de la preservación y restauración de sus estructuras básicas y funcionales. Se propiciará el fortalecimiento de todas las instituciones y medidas de prevención, mitigación, atención y adaptación que tengan por objetivo proteger a las personas y su patrimonio, frente a los riesgos naturales y antropogénicos en la movilidad para lograr una mejor protección futura y medidas de reducción de riesgos.
+VI. Resiliencia: La movilidad deberá contar con capacidad para soportar casos fortuitos o de fuerza mayor, y una recuperación de bajo costo para la sociedad y el medio ambiente, a través de la preservación y restauración de sus estructuras básicas y funcionales. Se propiciará el fortalecimiento de todas las instituciones y medidas de prevención, mitigación, atención y adaptación que tengan por objetivo proteger a las personas y su patrimonio, frente a los riesgos naturales y antropogénicos en la movilidad para lograr una mejor protección futura y medidas de reducción de riesgos.
 
 ###### Artículo 11.
 
 Se deberán considerar principios para la aplicación práctica y la operación de la política de movilidad los siguientes:
 
-Transversalidad: Adoptar un enfoque de coordinación y cooperación entre órdenes de gobierno, así como con los sectores social y privado para asegurar la instrumentación de la política local de movilidad, bajo una visión nacional. Se deberán instrumentar las políticas, programas y acciones en la materia, desarrollados por las Secretarías, Dependencias y Entidades de la Administración Pública Estatal con un propósito común, y basados en un esquema de acción y coordinación de esfuerzos y recursos.
+I. Transversalidad: Adoptar un enfoque de coordinación y cooperación entre órdenes de gobierno, así como con los sectores social y privado para asegurar la instrumentación de la política local de movilidad, bajo una visión nacional. Se deberán instrumentar las políticas, programas y acciones en la materia, desarrollados por las Secretarías, Dependencias y Entidades de la Administración Pública Estatal con un propósito común, y basados en un esquema de acción y coordinación de esfuerzos y recursos.
 
-Coordinación: Se deberán establecer mecanismos de coordinación administrativa en materia de movilidad, conjuntando esfuerzos para lograr objetivos comunes. Estos deben estar basados en el desarrollo de sistemas de información, procedimientos operativos estándar, monitoreo y control de las acciones para la movilidad.
+II. Coordinación: Se deberán establecer mecanismos de coordinación administrativa en materia de movilidad, conjuntando esfuerzos para lograr objetivos comunes. Estos deben estar basados en el desarrollo de sistemas de información, procedimientos operativos estándar, monitoreo y control de las acciones para la movilidad.
 
-Mejora continua: Se deberán establecer objetivos y hallazgo de oportunidades de mejora en la política local de movilidad, mediante la evaluación de las actividades, análisis de datos y revisiones que conduzcan a una acción correctiva o una acción preventiva.
+III. Mejora continua: Se deberán establecer objetivos y hallazgo de oportunidades de mejora en la política local de movilidad, mediante la evaluación de las actividades, análisis de datos y revisiones que conduzcan a una acción correctiva o una acción preventiva.
 
-Multisectorialidad; Proponer medidas interinstitucionales involucrando a las personas a quienes van dirigidas, la cooperación interdisciplinaria e interinstitucional, la colaboración y coordinación entre los sectores clave para la movilidad. Los sectores están integrados por todas las instituciones, Entidades, personas y recursos que van orientados a objetivos específicos en la materia.
+IV. Multisectorialidad; Proponer medidas interinstitucionales involucrando a las personas a quienes van dirigidas, la cooperación interdisciplinaria e interinstitucional, la colaboración y coordinación entre los sectores clave para la movilidad. Los sectores están integrados por todas las instituciones, Entidades, personas y recursos que van orientados a objetivos específicos en la materia.
 
-Multidisciplinariedad: La movilidad se deberá conducir mediante varias disciplinas con un objetivo en común, coordinadas y con independencia metodológica, conceptual y epistemológica y proveer un interés técnico sin que medie la subjetividad desde la perspectiva e intereses del conocimiento.
+V. Multidisciplinariedad: La movilidad se deberá conducir mediante varias disciplinas con un objetivo en común, coordinadas y con independencia metodológica, conceptual y epistemológica y proveer un interés técnico sin que medie la subjetividad desde la perspectiva e intereses del conocimiento.
 
-Coherencia y racionalidad: Adoptar perspectivas que promuevan la movilidad de manera equilibrada, armónica, racional y congruente, acorde a los planes y políticas de ordenamiento territorial y otros nacionales, así como procurar la eficiencia y transparencia en el uso de los recursos públicos;
+VI. Coherencia y racionalidad: Adoptar perspectivas que promuevan la movilidad de manera equilibrada, armónica, racional y congruente, acorde a los planes y políticas de ordenamiento territorial y otros nacionales, así como procurar la eficiencia y transparencia en el uso de los recursos públicos;
 
-Productividad y eficiencia: Fortalecer la productividad y eficiencia de las ciudades y del territorio como eje del crecimiento económico, a través de la consolidación de la política de movilidad. Maximizar la capacidad de la ciudad para atraer y retener talentos e inversiones, minimizando costos y facilitando una movilidad que propicie la actividad económica.
+VII. Productividad y eficiencia: Fortalecer la productividad y eficiencia de las ciudades y del territorio como eje del crecimiento económico, a través de la consolidación de la política de movilidad. Maximizar la capacidad de la ciudad para atraer y retener talentos e inversiones, minimizando costos y facilitando una movilidad que propicie la actividad económica.
 
-Transparencia: La administración pública se conducirá con transparencia, garantizando contar con datos abiertos, disposiciones y actos mediante los cuales los sujetos obligados tienen el deber de poner a disposición de las personas solicitantes la información pública que poseen. Asimismo, darán a conocer, en su caso, el proceso y la toma de decisiones de acuerdo con su competencia, así como las acciones en el ejercicio de sus funciones. Se requieren acciones de concertación entre los sectores público, privado y social a través de mecanismos transparentes de participación.
+VIII. Transparencia: La administración pública se conducirá con transparencia, garantizando contar con datos abiertos, disposiciones y actos mediante los cuales los sujetos obligados tienen el deber de poner a disposición de las personas solicitantes la información pública que poseen. Asimismo, darán a conocer, en su caso, el proceso y la toma de decisiones de acuerdo con su competencia, así como las acciones en el ejercicio de sus funciones. Se requieren acciones de concertación entre los sectores público, privado y social a través de mecanismos transparentes de participación.
 
-Progresividad: El cumplimiento de las metas de esta Ley deberá presentar una progresión y gradualidad a lo largo del tiempo, mediante la implementación permanente y continua de acciones que permitan una evolución favorable en beneficio de la movilidad de las personas. Se deberán considerar como factor en este cumplimiento las diferentes circunstancias nacionales, y el contexto de la movilidad y el desarrollo sostenible.
+IX. Progresividad: El cumplimiento de las metas de esta Ley deberá presentar una progresión y gradualidad a lo largo del tiempo, mediante la implementación permanente y continua de acciones que permitan una evolución favorable en beneficio de la movilidad de las personas. Se deberán considerar como factor en este cumplimiento las diferentes circunstancias nacionales, y el contexto de la movilidad y el desarrollo sostenible.
 
-Monitoreo y control: Se propiciarán las actividades de recolección, medición y difusión de datos de desempeño en materia de movilidad para la comparación del desempeño real con el planificado, el análisis de las variaciones y la evaluación de las tendencias que propicien el mejoramiento de las problemáticas, la evaluación de las alternativas posibles y recomendaciones de las acciones correctivas apropiadas en la materia.
+X. Monitoreo y control: Se propiciarán las actividades de recolección, medición y difusión de datos de desempeño en materia de movilidad para la comparación del desempeño real con el planificado, el análisis de las variaciones y la evaluación de las tendencias que propicien el mejoramiento de las problemáticas, la evaluación de las alternativas posibles y recomendaciones de las acciones correctivas apropiadas en la materia.
 
 #### Capítulo IV · LOS ELEMENTOS DE LA MOVILIDAD
 
@@ -346,35 +346,35 @@ Monitoreo y control: Se propiciarán las actividades de recolección, medición 
 
 Para los efectos de esta ley, la movilidad se compone de al menos los siguientes elementos con los cuales deberá relacionarse y en cuyos ámbitos y alcances se deberá planear, gestionar y regular la política en materia de movilidad:
 
-Ordenamiento territorial: La planeación, ocupación y utilización racional del territorio y sus recursos determina, entre otras cuestiones, la forma en que la población se desplaza dentro de los asentamientos humanos urbanos y rurales, y entre ellos. La movilidad se desenvuelve en el ámbito de los asentamientos humanos con el objetivo de crear y preservar un hábitat adecuado para las personas contemplando diversas dimensiones del ordenamiento territorial como: espacio público, vivienda, desarrollo urbano y metropolitano, entre otros.
+I. Ordenamiento territorial: La planeación, ocupación y utilización racional del territorio y sus recursos determina, entre otras cuestiones, la forma en que la población se desplaza dentro de los asentamientos humanos urbanos y rurales, y entre ellos. La movilidad se desenvuelve en el ámbito de los asentamientos humanos con el objetivo de crear y preservar un hábitat adecuado para las personas contemplando diversas dimensiones del ordenamiento territorial como: espacio público, vivienda, desarrollo urbano y metropolitano, entre otros.
 
-Ambiente y cambio climático. El entorno en el cual se desenvuelve la vida, del que forma parte la movilidad, condiciona la forma en que la población se desplaza. La movilidad determina a su vez las condiciones y calidad del ambiente en el que vive una población como entorno de desenvolvimiento de sus libertades, así como la cantidad de emisiones de gases de efecto invernadero y de otros contaminantes en el aire, que dañan a la salud, la biodiversidad, la sostenibilidad y resiliencia de nuestro país.
+II. Ambiente y cambio climático. El entorno en el cual se desenvuelve la vida, del que forma parte la movilidad, condiciona la forma en que la población se desplaza. La movilidad determina a su vez las condiciones y calidad del ambiente en el que vive una población como entorno de desenvolvimiento de sus libertades, así como la cantidad de emisiones de gases de efecto invernadero y de otros contaminantes en el aire, que dañan a la salud, la biodiversidad, la sostenibilidad y resiliencia de nuestro país.
 
-Tránsito. En la movilidad se desenvuelve el derecho al libre tránsito de las personas y los desplazamientos de sus bienes. El tránsito es una actividad técnica realizada directamente por la administración pública, que está encaminada a satisfacer la necesidad de carácter general de disfrutar de seguridad vial en el espacio público y poder circular por ella con fluidez como peatón, pasajero o pasajera, conductor o conductora de cualquier tipo de vehículo. Es por ello que el tránsito determina los modos de desplazamientos que lleva a cabo la población, mediante la adecuada regulación de la circulación de las personas y la utilización del espacio público y la red vial.
+III. Tránsito. En la movilidad se desenvuelve el derecho al libre tránsito de las personas y los desplazamientos de sus bienes. El tránsito es una actividad técnica realizada directamente por la administración pública, que está encaminada a satisfacer la necesidad de carácter general de disfrutar de seguridad vial en el espacio público y poder circular por ella con fluidez como peatón, pasajero o pasajera, conductor o conductora de cualquier tipo de vehículo. Es por ello que el tránsito determina los modos de desplazamientos que lleva a cabo la población, mediante la adecuada regulación de la circulación de las personas y la utilización del espacio público y la red vial.
 
-Transporte. El transporte como elemento de la movilidad es una actividad consistente en llevar personas o cosas de un punto a otro y se divide, en atención a sus usuarios, en público y privado; y, en razón de su objeto, en transporte de pasajeros, de carga o mixto. El transporte como servicio se dirige a usuarios en particular y puede ser tanto de gestión pública como privada. El transporte representa un modo para satisfacer la necesidad (sic) la movilidad de trasladar personas o bienes de un lugar a otro, que puede ser realizado directa o indirectamente por la administración pública.
+IV. Transporte. El transporte como elemento de la movilidad es una actividad consistente en llevar personas o cosas de un punto a otro y se divide, en atención a sus usuarios, en público y privado; y, en razón de su objeto, en transporte de pasajeros, de carga o mixto. El transporte como servicio se dirige a usuarios en particular y puede ser tanto de gestión pública como privada. El transporte representa un modo para satisfacer la necesidad (sic) la movilidad de trasladar personas o bienes de un lugar a otro, que puede ser realizado directa o indirectamente por la administración pública.
 
 ###### Artículo 13.
 
 Del Enfoque Sistémico y de Sistemas Seguros, las medidas que deriven de la presente Ley tendrán como objetivo prioritario la protección de la vida y la integridad física de las personas en sus desplazamientos, el uso o disfrute en las vías públicas del Estado, por medio de un enfoque de prevención que disminuya los factores de riesgo y la incidencia de lesiones graves, a través de la generación de sistemas de movilidad seguros, los cuales deben seguir los siguientes criterios:
 
-Las muertes o lesiones graves ocasionadas por un siniestro de tránsito son prevenibles;
+I. Las muertes o lesiones graves ocasionadas por un siniestro de tránsito son prevenibles;
 
-Los sistemas de movilidad y de transporte y la infraestructura vial deberán ser diseñados para tolerar el error humano, para que no se produzcan lesiones graves o muerte, así como reducir los factores de riesgo que atenten contra la integridad y dignidad de los grupos en situación de vulnerabilidad;
+II. Los sistemas de movilidad y de transporte y la infraestructura vial deberán ser diseñados para tolerar el error humano, para que no se produzcan lesiones graves o muerte, así como reducir los factores de riesgo que atenten contra la integridad y dignidad de los grupos en situación de vulnerabilidad;
 
-Las velocidades vehiculares deben mantenerse de acuerdo con los límites establecidos en la Ley General, en la Ley de Vialidad, Tránsito y Control Vehicular del Estado de Campeche y los Reglamentos conducentes para reducir muertes y la gravedad de las lesiones;
+III. Las velocidades vehiculares deben mantenerse de acuerdo con los límites establecidos en la Ley General, en la Ley de Vialidad, Tránsito y Control Vehicular del Estado de Campeche y los Reglamentos conducentes para reducir muertes y la gravedad de las lesiones;
 
-La integridad física de las personas es responsabilidad compartida de quienes diseñan, construyen, gestionan, operan y usan la red vial y los servicios de transporte;
+IV. La integridad física de las personas es responsabilidad compartida de quienes diseñan, construyen, gestionan, operan y usan la red vial y los servicios de transporte;
 
-Las soluciones cuando se produzca un siniestro de tránsito deben buscarse en todo el sistema, en lugar de responsabilizar a alguna de las personas usuarias de la vía;
+V. Las soluciones cuando se produzca un siniestro de tránsito deben buscarse en todo el sistema, en lugar de responsabilizar a alguna de las personas usuarias de la vía;
 
-Los derechos de las víctimas se deberán reconocer y garantizar de conformidad con lo establecido en la Constitución Política de los Estados Unidos Mexicanos, en la Ley General de Víctimas y los Tratados Internacionales de los que el Estado Mexicano sea parte;
+VI. Los derechos de las víctimas se deberán reconocer y garantizar de conformidad con lo establecido en la Constitución Política de los Estados Unidos Mexicanos, en la Ley General de Víctimas y los Tratados Internacionales de los que el Estado Mexicano sea parte;
 
-Las decisiones deben ser tomadas conforme las bases de datos e indicadores del Sistema Estatal de Información del Ordenamiento Territorial, Desarrollo Urbano y Vivienda, para lo cual se deben establecer sistemas de seguimiento, información, documentación y control de lo relativo a la seguridad de los sistemas de movilidad. En caso de que no exista evidencia local, se deberá incorporar el conocimiento generado a nivel internacional;
+VII. Las decisiones deben ser tomadas conforme las bases de datos e indicadores del Sistema Estatal de Información del Ordenamiento Territorial, Desarrollo Urbano y Vivienda, para lo cual se deben establecer sistemas de seguimiento, información, documentación y control de lo relativo a la seguridad de los sistemas de movilidad. En caso de que no exista evidencia local, se deberá incorporar el conocimiento generado a nivel internacional;
 
-Las acciones de concertación son necesarias entre los sectores público, privado y social con enfoque multisectorial, a través de mecanismos eficientes y transparentes de participación, y
+VIII. Las acciones de concertación son necesarias entre los sectores público, privado y social con enfoque multisectorial, a través de mecanismos eficientes y transparentes de participación, y
 
-El diseño vial y servicio de transporte debe ser modificado o adaptado, incorporando acciones afirmativas sin que se imponga una carga desproporcionada o indebida, a fin de que se garantice la seguridad integral y accesibilidad de los grupos en situación de vulnerabilidad, con base en las necesidades de cada municipio.
+IX. El diseño vial y servicio de transporte debe ser modificado o adaptado, incorporando acciones afirmativas sin que se imponga una carga desproporcionada o indebida, a fin de que se garantice la seguridad integral y accesibilidad de los grupos en situación de vulnerabilidad, con base en las necesidades de cada municipio.
 
 ### Título SEGUNDO · POLÍTICA DE LA MOVILIDAD
 
@@ -396,13 +396,13 @@ La Administración Pública Estatal y Municipal, en el ámbito de sus respectiva
 
 Para la implementación de la política local de la movilidad, el Estado de Campeche y sus Municipios, en el ámbito de sus competencias:
 
-Establecerán las acciones de planeación, gestión, regulación, obras y actividades que realice el Estado para ejercer su rectoría en la movilidad;
+I. Establecerán las acciones de planeación, gestión, regulación, obras y actividades que realice el Estado para ejercer su rectoría en la movilidad;
 
-Deberán contar con el personal, las herramientas y presupuesto para implementar soluciones específicas de movilidad, articulando los distintos elementos que la componen, tales como los ordenamientos: territorial, urbano, medio ambiente, vial, tránsito y transporte; con el objetivo de garantizar el derecho a la movilidad y la consideración de la jerarquía señalada en esta Ley en toda acción pública;
+II. Deberán contar con el personal, las herramientas y presupuesto para implementar soluciones específicas de movilidad, articulando los distintos elementos que la componen, tales como los ordenamientos: territorial, urbano, medio ambiente, vial, tránsito y transporte; con el objetivo de garantizar el derecho a la movilidad y la consideración de la jerarquía señalada en esta Ley en toda acción pública;
 
-Implementarán acciones para asegurar el desplazamiento seguro y eficiente de todas las personas usuarias de la red vial y mercancías, en modos de transporte seguros, sostenibles, inclusivos y resilientes, así como de vivienda adecuada en cercanía, equipamientos, infraestructura, servicios, espacio público, ordenamiento territorial, desarrollo urbano y metropolitano;
+III. Implementarán acciones para asegurar el desplazamiento seguro y eficiente de todas las personas usuarias de la red vial y mercancías, en modos de transporte seguros, sostenibles, inclusivos y resilientes, así como de vivienda adecuada en cercanía, equipamientos, infraestructura, servicios, espacio público, ordenamiento territorial, desarrollo urbano y metropolitano;
 
-Con base en la política local de movilidad, deberán plantear las políticas, proyectos, acciones, indicadores y metas que posicionen a (sic) movilidad como una actividad trascendental para el desarrollo económico y social en el Estado de Campeche y los Municipios, así como para la calidad de vida de su población.
+IV. Con base en la política local de movilidad, deberán plantear las políticas, proyectos, acciones, indicadores y metas que posicionen a (sic) movilidad como una actividad trascendental para el desarrollo económico y social en el Estado de Campeche y los Municipios, así como para la calidad de vida de su población.
 
 #### Capítulo II · PLANEACIÓN DE LA POLÍTICA DE MOVILIDAD
 
@@ -410,11 +410,11 @@ Con base en la política local de movilidad, deberán plantear las políticas, p
 
 La planeación Estatal y Municipal de la movilidad en los asentamientos humanos deberá aplicar y ajustarse a lo establecido en el Plan Nacional de Desarrollo vigente, así como al Sistema de Planeación del Ordenamiento Territorial, Desarrollo urbano y Metropolitano, a la planeación nacional en materia de cambio climático en las materias relacionadas con la movilidad como gestión de riesgos, desarrollo territorial, inventarios de emisiones de gases de efecto invernadero y escenarios climáticos, así como a las disposiciones de la presente Ley, considerando:
 
-Los lineamientos generales de articulación y congruencia con la Estrategia Nacional de Ordenamiento Territorial (ENOT);
+I. Los lineamientos generales de articulación y congruencia con la Estrategia Nacional de Ordenamiento Territorial (ENOT);
 
-El análisis y congruencia territorial con el Programa Nacional de Ordenamiento Territorial y Desarrollo Urbano, el Programa Nacional de Vivienda, los Programas de Ordenamiento Ecológico, de Cambio Climático, de Prevención de Riesgos y de otros programas sectoriales que incidan en su ámbito territorial a escala Estatal, metropolitana, y Municipal.
+II. El análisis y congruencia territorial con el Programa Nacional de Ordenamiento Territorial y Desarrollo Urbano, el Programa Nacional de Vivienda, los Programas de Ordenamiento Ecológico, de Cambio Climático, de Prevención de Riesgos y de otros programas sectoriales que incidan en su ámbito territorial a escala Estatal, metropolitana, y Municipal.
 
-El marco general de leyes, reglamentos y normas y los planes territoriales de ámbitos territoriales más amplios o que se inscriben en el programa en formulación.
+III. El marco general de leyes, reglamentos y normas y los planes territoriales de ámbitos territoriales más amplios o que se inscriben en el programa en formulación.
 
 ###### Artículo 19.
 
@@ -428,129 +428,129 @@ Las autoridades correspondientes deberán establecer instrumentos y mecanismos p
 
 Los Programas de Planeación de Ordenamiento Territorial, Desarrollo Urbano y Metropolitano de las diversas escalas del territorio, integrarán a la Movilidad y deberán:
 
-Procurar la accesibilidad universal de las personas, garantizando la máxima interconexión entre vialidades, medios de transporte, rutas y destinos, priorizando todos los medios de movilidad activa;
+I. Procurar la accesibilidad universal de las personas, garantizando la máxima interconexión entre vialidades, medios de transporte, rutas y destinos, priorizando todos los medios de movilidad activa;
 
-Fomentar la distribución equitativa del Espacio Público de vialidades que permita la máxima armonía entre los diferentes tipos de usuarios;
+II. Fomentar la distribución equitativa del Espacio Público de vialidades que permita la máxima armonía entre los diferentes tipos de usuarios;
 
-Promover los usos del suelo mixtos, la distribución jerárquica de equipamientos, favorecer una mayor flexibilidad en las alturas y densidades de las edificaciones y limitar la cantidad de cajones de estacionamiento en la vía pública y fuera de ella en las construcciones y estacionamientos públicos, evitando la imposición de mínimos de estacionamiento;
+III. Promover los usos del suelo mixtos, la distribución jerárquica de equipamientos, favorecer una mayor flexibilidad en las alturas y densidades de las edificaciones y limitar la cantidad de cajones de estacionamiento en la vía pública y fuera de ella en las construcciones y estacionamientos públicos, evitando la imposición de mínimos de estacionamiento;
 
-Promover la innovación tecnológica de punta, para almacenar, procesar y distribuir información que permita contar con nuevos sistemas, aplicaciones y servicios que contribuyan a una gestión eficiente, así como a la reducción de las externalidades negativas en la materia;
+IV. Promover la innovación tecnológica de punta, para almacenar, procesar y distribuir información que permita contar con nuevos sistemas, aplicaciones y servicios que contribuyan a una gestión eficiente, así como a la reducción de las externalidades negativas en la materia;
 
-Incrementar la oferta de opciones de servicios y modos de transporte integrados, a los diferentes grupos de usuarios, que proporcionen disponibilidad, velocidad, densidad y accesibilidad universal, que permitan reducir la dependencia del uso del automóvil particular, aquellas innovaciones tecnológicas que permitan el uso compartido del automóvil, el uso seguro de la motocicleta y desarrollar nuevas alternativas al transporte público;
+V. Incrementar la oferta de opciones de servicios y modos de transporte integrados, a los diferentes grupos de usuarios, que proporcionen disponibilidad, velocidad, densidad y accesibilidad universal, que permitan reducir la dependencia del uso del automóvil particular, aquellas innovaciones tecnológicas que permitan el uso compartido del automóvil, el uso seguro de la motocicleta y desarrollar nuevas alternativas al transporte público;
 
-Propiciar una movilidad sostenible con base en la protección ambiental, considerando las contribuciones locales que aporten a las determinadas a nivel nacional para el cumplimiento de los objetivos del Acuerdo de París, el acceso a recursos financieros, la transferencia de tecnología y el desarrollo de capacidades, así como la prevención, mitigación y resiliencia ante los riesgos y los efectos del cambio climático, casos fortuitos o de fuerza mayor;
+VI. Propiciar una movilidad sostenible con base en la protección ambiental, considerando las contribuciones locales que aporten a las determinadas a nivel nacional para el cumplimiento de los objetivos del Acuerdo de París, el acceso a recursos financieros, la transferencia de tecnología y el desarrollo de capacidades, así como la prevención, mitigación y resiliencia ante los riesgos y los efectos del cambio climático, casos fortuitos o de fuerza mayor;
 
-Comprender criterios de eficiencia energética y mitigación de emisiones directas e indirectas, generadas por los desplazamientos y servicios requeridos por la población, evitando la dispersión de los asentamientos humanos y procurando aprovechar los espacios urbanos vacantes en las ciudades;
+VII. Comprender criterios de eficiencia energética y mitigación de emisiones directas e indirectas, generadas por los desplazamientos y servicios requeridos por la población, evitando la dispersión de los asentamientos humanos y procurando aprovechar los espacios urbanos vacantes en las ciudades;
 
-La información relacionada con la movilidad será integrada y actualizada al Sistema de Información Territorial y Urbano;
+VIII. La información relacionada con la movilidad será integrada y actualizada al Sistema de Información Territorial y Urbano;
 
-Implementar políticas y acciones de movilidad ý vivienda que faciliten la venta, renta, o intercambio de inmuebles, para una mejor interrelación entre el lugar de vivienda, el empleo y demás satisfactores urbanos, tendientes a disminuir la distancia y frecuencia de los traslados y hacerlos más eficientes;
+IX. Implementar políticas y acciones de movilidad ý vivienda que faciliten la venta, renta, o intercambio de inmuebles, para una mejor interrelación entre el lugar de vivienda, el empleo y demás satisfactores urbanos, tendientes a disminuir la distancia y frecuencia de los traslados y hacerlos más eficientes;
 
-Establecer políticas, planes y programas para la prevención de accidentes y el Mejoramiento de la infraestructura vial y de Movilidad;
+X. Establecer políticas, planes y programas para la prevención de accidentes y el Mejoramiento de la infraestructura vial y de Movilidad;
 
-Promover el acceso de mujeres y niñas a espacios públicos y transporte de calidad, seguro y eficiente, incluyendo acciones para eliminar la violencia basada en género y el acoso sexual;
+XI. Promover el acceso de mujeres y niñas a espacios públicos y transporte de calidad, seguro y eficiente, incluyendo acciones para eliminar la violencia basada en género y el acoso sexual;
 
-Aumentar el número de opciones de servicios y modos de transporte, por medio del fomento de mecanismos para el financiamiento de la operación del transporte público;
+XII. Aumentar el número de opciones de servicios y modos de transporte, por medio del fomento de mecanismos para el financiamiento de la operación del transporte público;
 
-Establecer políticas, planes y programas para la prevención de accidentes automovilísticos, que desincentiven el uso de los teléfonos celulares al conducir, o manejar bajo el influjo del alcohol o cualquier droga, psicotrópico o estupefaciente implantando sistemas de gestión de accidentes, con base en estadística que incluya (sic) causas, incluso las deficiencias en el diseño vial; y
+XIII. Establecer políticas, planes y programas para la prevención de accidentes automovilísticos, que desincentiven el uso de los teléfonos celulares al conducir, o manejar bajo el influjo del alcohol o cualquier droga, psicotrópico o estupefaciente implantando sistemas de gestión de accidentes, con base en estadística que incluya (sic) causas, incluso las deficiencias en el diseño vial; y
 
-Promover políticas que integren al transporte de carga y fomenten la movilidad institucional, entendida esta última, como aquella realizada por el sector público y privado o instituciones académicas orientadas a racionalizar el uso del automóvil entre quienes acuden a sus instalaciones, incluyendo sistemas de auto compartido, transporte público privado, fomento al uso de la bicicleta, redistribución de acuerdo a su residencia y todo tipo de innovación en el sector privado encaminada a dichos fines.
+XIV. Promover políticas que integren al transporte de carga y fomenten la movilidad institucional, entendida esta última, como aquella realizada por el sector público y privado o instituciones académicas orientadas a racionalizar el uso del automóvil entre quienes acuden a sus instalaciones, incluyendo sistemas de auto compartido, transporte público privado, fomento al uso de la bicicleta, redistribución de acuerdo a su residencia y todo tipo de innovación en el sector privado encaminada a dichos fines.
 
 ###### Artículo 21.
 
 El Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano, incluirá a la movilidad observando los derechos y principios establecidos en la presente Ley, así como en la legislación Estatal correspondiente, impulsando acciones en la materia para facilitar la integración y complementariedad de los asentamientos urbanos y rurales en los Sistemas Urbano Rurales y al interior de ellos, a través de la integración de usos de suelo, densidades, reservas territoriales y movilidad, para mejorar el acceso a servicios, las condiciones de habitabilidad y el nivel de bienestar de la población. y considerando los criterios siguientes:
 
-El análisis de la situación de la movilidad en el territorio Estatal, sus tendencias, y la enunciación de objetivos y resultados deseados, que deben abordarse simultáneamente; así como la forma en la cual se efectuará el diagnóstico y pronósticos tendenciales y normativos, que resumen la confrontación entre la realidad y lo deseado en la materia;
+a) El análisis de la situación de la movilidad en el territorio Estatal, sus tendencias, y la enunciación de objetivos y resultados deseados, que deben abordarse simultáneamente; así como la forma en la cual se efectuará el diagnóstico y pronósticos tendenciales y normativos, que resumen la confrontación entre la realidad y lo deseado en la materia;
 
-Las estrategias en materia de movilidad a mediano y largo plazo para su implementación, su evaluación y selección de la más favorable para cerrar las brechas entre la situación, sus tendencias y el escenario deseado;
+b) Las estrategias en materia de movilidad a mediano y largo plazo para su implementación, su evaluación y selección de la más favorable para cerrar las brechas entre la situación, sus tendencias y el escenario deseado;
 
-La definición de las acciones en materia de movilidad y de los proyectos estratégicos que permitan su implementación;
+c) La definición de las acciones en materia de movilidad y de los proyectos estratégicos que permitan su implementación;
 
-La determinación de metas y los mecanismos y periodos para la evaluación de resultados en materia de movilidad;
+d) La determinación de metas y los mecanismos y periodos para la evaluación de resultados en materia de movilidad;
 
-Los instrumentos para el cumplimiento y ejecución de los establecido (sic) en materia de movilidad en el programa, y
+e) Los instrumentos para el cumplimiento y ejecución de los establecido (sic) en materia de movilidad en el programa, y
 
-La congruencia de lo establecido en materia de movilidad con el atlas nacional de riesgos.
+f) La congruencia de lo establecido en materia de movilidad con el atlas nacional de riesgos.
 
-La gestión de instrumentos orientados hacia la gestión de la demanda en la materia, y;
+g) La gestión de instrumentos orientados hacia la gestión de la demanda en la materia, y;
 
-Otros que determinen las autoridades competentes.
+h) Otros que determinen las autoridades competentes.
 
 ###### Artículo 22.
 
 Los Programas de Ordenamiento Territorial y Desarrollo Urbano de las Zonas Metropolitanas o Conurbadas deberán incluir a la movilidad como una materia de interés metropolitano, considerando la accesibilidad universal, infraestructura vial, el tránsito, el transporte, entre otras acciones que se consideren relevantes en la materia; observando los derechos y principios establecidos en la presente Ley, la integración de usos de suelo, densidades, reservas territoriales y movilidad, así como los lineamientos que emita el gobierno Federal en la materia y considerar los criterios siguientes:
 
-Incluir a la movilidad como parte del diagnóstico integral que incluya una visión prospectiva de corto, mediano y largo plazo;
+a) Incluir a la movilidad como parte del diagnóstico integral que incluya una visión prospectiva de corto, mediano y largo plazo;
 
-Estrategias y proyectos de movilidad para el desarrollo integral de la Zona Metropolitana o Conurbación, que articulen los distintos ordenamientos, planes o programas de desarrollo social, económico, urbano, turístico, ambiental y de cambio climático que impactan en su territorio;
+b) Estrategias y proyectos de movilidad para el desarrollo integral de la Zona Metropolitana o Conurbación, que articulen los distintos ordenamientos, planes o programas de desarrollo social, económico, urbano, turístico, ambiental y de cambio climático que impactan en su territorio;
 
-La visión de movilidad en la delimitación de los Centros de Población con espacios geográficos de reserva para una expansión ordenada a largo plazo, que considere estimaciones técnicas del crecimiento;
+c) La visión de movilidad en la delimitación de los Centros de Población con espacios geográficos de reserva para una expansión ordenada a largo plazo, que considere estimaciones técnicas del crecimiento;
 
-Las necesidades de movilidad de la población y las mercancías en las prioridades para la ocupación de suelo urbano vacante, la urbanización ordenada de la expansión periférica y la localización adecuada con relación al área urbana consolidada de suelo apto para la urbanización progresiva;
+d) Las necesidades de movilidad de la población y las mercancías en las prioridades para la ocupación de suelo urbano vacante, la urbanización ordenada de la expansión periférica y la localización adecuada con relación al área urbana consolidada de suelo apto para la urbanización progresiva;
 
-Los objetivos de movilidad en las políticas e instrumentos para la reestructuración, localización, Mejoramiento de la infraestructura y los equipamientos del ámbito metropolitano;
+e) Los objetivos de movilidad en las políticas e instrumentos para la reestructuración, localización, Mejoramiento de la infraestructura y los equipamientos del ámbito metropolitano;
 
-Las acciones de movilidad, incluyendo la expansión y mejoramiento del servicio de los medios de transporte público; el mejoramiento de infraestructura que fomente a la Movilidad Activa y acciones que desestimulen el uso del vehículo particular automotor como parte de las acciones y las previsiones de inversión para la dotación de infraestructura, equipamiento y servicios Urbanos que sean comunes a los Centros de Población de la zona conurbada;
+f) Las acciones de movilidad, incluyendo la expansión y mejoramiento del servicio de los medios de transporte público; el mejoramiento de infraestructura que fomente a la Movilidad Activa y acciones que desestimulen el uso del vehículo particular automotor como parte de las acciones y las previsiones de inversión para la dotación de infraestructura, equipamiento y servicios Urbanos que sean comunes a los Centros de Población de la zona conurbada;
 
-Las acciones de movilidad en las previsiones y acciones para mejorar las condiciones ambientales y el manejo integral de agua;
+g) Las acciones de movilidad en las previsiones y acciones para mejorar las condiciones ambientales y el manejo integral de agua;
 
-Las previsiones y acciones en materia de movilidad prioritarias para conservar, proteger, acrecentar y mejorar el Espacio Público;
+h) Las previsiones y acciones en materia de movilidad prioritarias para conservar, proteger, acrecentar y mejorar el Espacio Público;
 
-Las estrategias de movilidad que se requieran para la Conservación y el Mejoramiento de la Imagen Urbana, del Patrimonio Natural, Cultural, y Construido en un centro de población;
+i) Las estrategias de movilidad que se requieran para la Conservación y el Mejoramiento de la Imagen Urbana, del Patrimonio Natural, Cultural, y Construido en un centro de población;
 
-Las acciones de movilidad en las estrategias de seguridad, prevención del riesgo y Resiliencia;
+j) Las acciones de movilidad en las estrategias de seguridad, prevención del riesgo y Resiliencia;
 
-La inclusión de la movilidad en la metodología e indicadores para dar seguimiento y evaluar la aplicación y el cumplimiento de los objetivos del programa de la Zona Metropolitana o Conurbación;
+k) La inclusión de la movilidad en la metodología e indicadores para dar seguimiento y evaluar la aplicación y el cumplimiento de los objetivos del programa de la Zona Metropolitana o Conurbación;
 
-La priorización, congruencia y eficacia en las inversiones públicas, considerando el nivel de vulnerabilidad de usuarios, las externalidades que genera cada modo de transporte y su contribución a la productividad de la colectividad;
+l) La priorización, congruencia y eficacia en las inversiones públicas, considerando el nivel de vulnerabilidad de usuarios, las externalidades que genera cada modo de transporte y su contribución a la productividad de la colectividad;
 
-La localización de espacios para desarrollo industrial de carácter metropolitano;
+m) La localización de espacios para desarrollo industrial de carácter metropolitano;
 
-La gestión de instrumentos orientados hacia la gestión de la demanda en la materia;
+n) La gestión de instrumentos orientados hacia la gestión de la demanda en la materia;
 
-Los planes o programas de conurbaciones y de zonas metropolitanas definirán la dotación de Espacio Público en cantidades no menores a lo establecido por las normas oficiales mexicanas aplicables. Privilegiarán la dotación y preservación del espacio para el tránsito de los peatones y para las bicicletas, y criterios de conectividad entre vialidades que propicien la Movilidad; igualmente, los espacios abiertos para el deporte, los parques y las plazas de manera que cada colonia, Barrio y localidad cuente con la dotación igual o mayor a la establecida en las normas mencionadas;
+ñ) Los planes o programas de conurbaciones y de zonas metropolitanas definirán la dotación de Espacio Público en cantidades no menores a lo establecido por las normas oficiales mexicanas aplicables. Privilegiarán la dotación y preservación del espacio para el tránsito de los peatones y para las bicicletas, y criterios de conectividad entre vialidades que propicien la Movilidad; igualmente, los espacios abiertos para el deporte, los parques y las plazas de manera que cada colonia, Barrio y localidad cuente con la dotación igual o mayor a la establecida en las normas mencionadas;
 
-De la misma manera, en ello se establecerán los lineamientos para que el diseño y traza de vialidades en los Centros de Población asegure su continuidad, procurando una cantidad mínima de intersecciones, que fomente la Movilidad, de acuerdo a las características topográficas y culturales de cada región; y
+o) De la misma manera, en ello se establecerán los lineamientos para que el diseño y traza de vialidades en los Centros de Población asegure su continuidad, procurando una cantidad mínima de intersecciones, que fomente la Movilidad, de acuerdo a las características topográficas y culturales de cada región; y
 
-Otras acciones que, a propuesta de la comisión de ordenamiento, se establezcan o declaren por las autoridades competentes.
+p) Otras acciones que, a propuesta de la comisión de ordenamiento, se establezcan o declaren por las autoridades competentes.
 
 ###### Artículo 23.
 
 Los programas Municipales de Desarrollo Urbano, que podrían ser denominados como “planes”, deberán incluir a la movilidad como parte de las acciones específicas necesarias para la Conservación, Mejoramiento y Crecimiento de los Centros de Población y en el establecimiento de la Zonificación correspondiente, observando los derechos y principios establecidos en la presente Ley, la integración de usos de suelo, densidades, reservas territoriales y movilidad y considerar los criterios siguientes:
 
-Considerar el vínculo de la movilidad con los ordenamientos ecológicos y los criterios generales de regulación ecológica de los Asentamientos Humanos establecidos en el artículo 23 de la Ley General del Equilibrio Ecológico y la Protección al Ambiente y en las normas oficiales mexicanas en materia ecológica.
+a) Considerar el vínculo de la movilidad con los ordenamientos ecológicos y los criterios generales de regulación ecológica de los Asentamientos Humanos establecidos en el artículo 23 de la Ley General del Equilibrio Ecológico y la Protección al Ambiente y en las normas oficiales mexicanas en materia ecológica.
 
-Las autorizaciones de manifestación de impacto ambiental que otorgue la Secretaría de Medio Ambiente y Recursos Naturales o las Entidades federativas y los municipios conforme a las disposiciones jurídicas ambientales, deberán considerar la observancia de lo establecido en materia de movilidad en la legislación y los planes o programas en materia de Desarrollo Urbano.
+b) Las autorizaciones de manifestación de impacto ambiental que otorgue la Secretaría de Medio Ambiente y Recursos Naturales o las Entidades federativas y los municipios conforme a las disposiciones jurídicas ambientales, deberán considerar la observancia de lo establecido en materia de movilidad en la legislación y los planes o programas en materia de Desarrollo Urbano.
 
-Los planes o programas de Desarrollo Urbano deberán considerar las normas oficiales mexicanas emitidas en materia de movilidad, así como la relación de esta en las medidas y criterios en materia de Resiliencia previstos en el programa nacional de ordenamiento territorial y desarrollo urbano y en los atlas de riesgos para la definición de los Usos del suelo, Destinos y Reservas.
+c) Los planes o programas de Desarrollo Urbano deberán considerar las normas oficiales mexicanas emitidas en materia de movilidad, así como la relación de esta en las medidas y criterios en materia de Resiliencia previstos en el programa nacional de ordenamiento territorial y desarrollo urbano y en los atlas de riesgos para la definición de los Usos del suelo, Destinos y Reservas.
 
-La construcción, edificación, realización de obras de infraestructura que ejecute la Secretaría o las Entidades federativas y los municipios deberán realizar un análisis de riesgo y en su caso definir las medidas de mitigación para su reducción en el marco de la Ley General de Protección Civil.
+d) La construcción, edificación, realización de obras de infraestructura que ejecute la Secretaría o las Entidades federativas y los municipios deberán realizar un análisis de riesgo y en su caso definir las medidas de mitigación para su reducción en el marco de la Ley General de Protección Civil.
 
-Los planes o programas Municipales de Desarrollo Urbano, definirán la dotación de Espacio Público en cantidades no menores a lo establecido por las normas oficiales mexicanas aplicables. Privilegiarán la dotación y preservación del espacio para el tránsito de los peatones y para las bicicletas, y criterios de conectividad entre vialidades que propicien la Movilidad; igualmente, los espacios abiertos para el deporte, los parques y las plazas de manera que cada colonia, Barrio y localidad cuente con la dotación igual o mayor a la establecida en las normas mencionadas;
+e) Los planes o programas Municipales de Desarrollo Urbano, definirán la dotación de Espacio Público en cantidades no menores a lo establecido por las normas oficiales mexicanas aplicables. Privilegiarán la dotación y preservación del espacio para el tránsito de los peatones y para las bicicletas, y criterios de conectividad entre vialidades que propicien la Movilidad; igualmente, los espacios abiertos para el deporte, los parques y las plazas de manera que cada colonia, Barrio y localidad cuente con la dotación igual o mayor a la establecida en las normas mencionadas;
 
-De la misma manera se establecerán en ellos los lineamientos para que el diseño y traza de vialidades en los Centros de Población asegure su continuidad, que fomente la Movilidad, de acuerdo a las características topográficas y culturales de cada región;
+f) De la misma manera se establecerán en ellos los lineamientos para que el diseño y traza de vialidades en los Centros de Población asegure su continuidad, que fomente la Movilidad, de acuerdo a las características topográficas y culturales de cada región;
 
-Los planes de desarrollo urbano deben tomar en cuenta los lineamientos de los programas de ordenamiento ecológico, así como diversos criterios para la regulación ambiental en los asentamientos humanos, como evitar los usos de suelo segregados y la suburbanización extensiva y establecer sistemas de transporte colectivo;
+g) Los planes de desarrollo urbano deben tomar en cuenta los lineamientos de los programas de ordenamiento ecológico, así como diversos criterios para la regulación ambiental en los asentamientos humanos, como evitar los usos de suelo segregados y la suburbanización extensiva y establecer sistemas de transporte colectivo;
 
-Las acciones específicas necesarias para la Conservación, Mejoramiento y Crecimiento de los Centros de Población, asimismo establecerán la Zonificación correspondiente. En caso de que el H. Ayuntamiento expida el programa de Desarrollo Urbano del centro de población respectivo, dichas acciones específicas y la Zonificación aplicable se contendrán en este programa;
+h) Las acciones específicas necesarias para la Conservación, Mejoramiento y Crecimiento de los Centros de Población, asimismo establecerán la Zonificación correspondiente. En caso de que el H. Ayuntamiento expida el programa de Desarrollo Urbano del centro de población respectivo, dichas acciones específicas y la Zonificación aplicable se contendrán en este programa;
 
-Los planes o programas de desarrollo urbano deberán tomar en cuenta los lineamientos y estrategias contenidas en los programas de ordenamiento ecológico del territorio;
+i) Los planes o programas de desarrollo urbano deberán tomar en cuenta los lineamientos y estrategias contenidas en los programas de ordenamiento ecológico del territorio;
 
-En la determinación de los usos del suelo habitacionales o comerciales, se buscará lograr una diversidad y eficiencia de los mismos y se evitará el desarrollo de esquemas segregados o unifuncionales, así como las tendencias a la suburbanización extensiva; propiciando una ciudad compacta, mixta y policéntrica con un sistema de movilidad adecuado;
+j) En la determinación de los usos del suelo habitacionales o comerciales, se buscará lograr una diversidad y eficiencia de los mismos y se evitará el desarrollo de esquemas segregados o unifuncionales, así como las tendencias a la suburbanización extensiva; propiciando una ciudad compacta, mixta y policéntrica con un sistema de movilidad adecuado;
 
-La gestión de instrumentos orientados hacia la gestión de la demanda en la materia;
+k) La gestión de instrumentos orientados hacia la gestión de la demanda en la materia;
 
-Las contribuciones locales a las determinadas a nivel nacional para el cumplimiento de los objetivos del Acuerdo de París, el acceso a recursos financieros, la transferencia de tecnología y el desarrollo de capacidades;
+l) Las contribuciones locales a las determinadas a nivel nacional para el cumplimiento de los objetivos del Acuerdo de París, el acceso a recursos financieros, la transferencia de tecnología y el desarrollo de capacidades;
 
-Promover la utilización de instrumentos económicos, fiscales y financieros de política de movilidad para inducir conductas compatibles con la protección y restauración del medio ambiente y con un desarrollo urbano sostenible;
+m) Promover la utilización de instrumentos económicos, fiscales y financieros de política de movilidad para inducir conductas compatibles con la protección y restauración del medio ambiente y con un desarrollo urbano sostenible;
 
-En la determinación de áreas para actividades altamente riesgosas, se establecerán las zonas intermedias de salvaguarda en las que no se permitirán los usos habitacionales, comerciales u otros que pongan en riesgo a la población;
+n) En la determinación de áreas para actividades altamente riesgosas, se establecerán las zonas intermedias de salvaguarda en las que no se permitirán los usos habitacionales, comerciales u otros que pongan en riesgo a la población;
 
-Se deberá privilegiar el establecimiento de sistemas de transporte colectivo y otros medios de alta eficiencia energética y ambiental;
+ñ) Se deberá privilegiar el establecimiento de sistemas de transporte colectivo y otros medios de alta eficiencia energética y ambiental;
 
-En la determinación de las áreas para el crecimiento de los centros de población, se fomentará la mezcla de los usos habitacionales con los productivos que no representen riesgos o daños a la salud de la población y se evitará que se afecten áreas con alto valor ambiental y/o cultural; y
+o) En la determinación de las áreas para el crecimiento de los centros de población, se fomentará la mezcla de los usos habitacionales con los productivos que no representen riesgos o daños a la salud de la población y se evitará que se afecten áreas con alto valor ambiental y/o cultural; y
 
-Otros que determinen las autoridades competentes.
+p) Otros que determinen las autoridades competentes.
 
 ###### Artículo 24.
 
@@ -558,15 +558,15 @@ Para una mejor estructuración y ponderación de los espacios de implementación
 
 En el caso de la Zonificación Primaria, con visión de mediano y largo plazo, deberá establecerse en los programas Municipales de Desarrollo Urbano, en congruencia con los programas metropolitanos en su caso, en la que se determinarán, por lo menos:
 
-La red de vialidades primarias que estructure la conectividad, la Movilidad y la accesibilidad universal, así como a los espacios públicos y equipamientos de mayor jerarquía;
+a) La red de vialidades primarias que estructure la conectividad, la Movilidad y la accesibilidad universal, así como a los espacios públicos y equipamientos de mayor jerarquía;
 
-Las normas y disposiciones técnicas aplicables para el diseño o adecuación de Destinos específicos tales como para vialidades, parques, plazas, áreas verdes o equipamientos que garanticen las condiciones materiales de la vida comunitaria y la Movilidad.
+b) Las normas y disposiciones técnicas aplicables para el diseño o adecuación de Destinos específicos tales como para vialidades, parques, plazas, áreas verdes o equipamientos que garanticen las condiciones materiales de la vida comunitaria y la Movilidad.
 
 La Zonificación Secundaria, en las zonas que no se determinen de Conservación, se establecerá en los planes o programas Municipales de Desarrollo Urbano de acuerdo a los criterios siguientes:
 
-Se considerarán compatibles y, por lo tanto, no se podrá establecer una separación entre los Usos de suelo residenciales, comerciales y centros de trabajo, siempre y cuando éstos no amenacen la seguridad, salud y la integridad de las personas, o se rebasen la capacidad de los servicios de agua, drenaje y electricidad o la Movilidad;
+a) Se considerarán compatibles y, por lo tanto, no se podrá establecer una separación entre los Usos de suelo residenciales, comerciales y centros de trabajo, siempre y cuando éstos no amenacen la seguridad, salud y la integridad de las personas, o se rebasen la capacidad de los servicios de agua, drenaje y electricidad o la Movilidad;
 
-Se deberá permitir la Densificación en las edificaciones, siempre y cuando no se rebase la capacidad de los servicios de agua, drenaje, electricidad e infraestructura vial.
+b) Se deberá permitir la Densificación en las edificaciones, siempre y cuando no se rebase la capacidad de los servicios de agua, drenaje, electricidad e infraestructura vial.
 
 #### Capítulo IV · DE LA MOVILIDAD EN OTROS INSTRUMENTOS DE PLANEACIÓN
 
@@ -580,19 +580,19 @@ Además de ser congruentes con la planeación nacional y local de la movilidad, 
 
 Los programas Estatal y Municipales en materia de cambio climático expedidos por las autoridades correspondientes de conformidad con la Ley del Cambio Climático del Estado de Campeche y la Ley General de Cambio Climático, deberán considerar a la movilidad y observar los derechos y principios establecidos en la presente Ley, e incluirán en su contenido, entre otras, las siguientes disposiciones:
 
-Promover el diseño y la elaboración de políticas y acciones de mitigación asociadas para la Reducción de emisiones en el Sector Transporte;
+I. Promover el diseño y la elaboración de políticas y acciones de mitigación asociadas para la Reducción de emisiones en el Sector Transporte;
 
-Las acciones de Movilidad que busquen fomentar a los medios de transporte público, a la Movilidad Activa, y al desestimulo del uso del vehículo particular auto motor;
+II. Las acciones de Movilidad que busquen fomentar a los medios de transporte público, a la Movilidad Activa, y al desestimulo del uso del vehículo particular auto motor;
 
-Promover la inversión en la construcción de ciclovías o infraestructura de transporte activo, así como la implementación de reglamentos de tránsito que promuevan la micromovilidad.
+III. Promover la inversión en la construcción de ciclovías o infraestructura de transporte activo, así como la implementación de reglamentos de tránsito que promuevan la micromovilidad.
 
 ###### Artículo 27.
 
 Los programas de ordenamiento ecológico local, expedidos por las autoridades correspondientes de conformidad con las leyes Estatales en materia ambiental y en congruencia con el ordenamiento ecológico general del territorio, deberán de incluir criterios de movilidad, observando los derechos y principios establecidos en la presente Ley, así como incluir, al menos, las siguientes disposiciones:
 
-Considerar a la movilidad, pues también en los territorios no urbanos las personas se mueven cuando en dichas áreas se pretenda la ampliación de un centro de población o la realización de proyectos de desarrollo urbano, se estará a lo que establezca el programa de ordenamiento ecológico respectivo.
+I. Considerar a la movilidad, pues también en los territorios no urbanos las personas se mueven cuando en dichas áreas se pretenda la ampliación de un centro de población o la realización de proyectos de desarrollo urbano, se estará a lo que establezca el programa de ordenamiento ecológico respectivo.
 
-Las autoridades locales harán compatibles el ordenamiento ecológico del territorio y el ordenamiento territorial de los asentamientos humanos, integrando en el ordenamiento del territorio criterios de movilidad e incorporando las previsiones correspondientes en los programas de ordenamiento ecológico local.
+II. Las autoridades locales harán compatibles el ordenamiento ecológico del territorio y el ordenamiento territorial de los asentamientos humanos, integrando en el ordenamiento del territorio criterios de movilidad e incorporando las previsiones correspondientes en los programas de ordenamiento ecológico local.
 
 #### Capítulo V · DEL SISTEMA ESTATAL DE MOVILIDAD Y SEGURIDAD VIAL
 
@@ -604,31 +604,31 @@ El Sistema Estatal de Movilidad y Seguridad Vial será el mecanismo de coordinac
 
 El Sistema Estatal estará integrado por:
 
-La o el Depositario del Poder Ejecutivo, quien podrá designar a la persona que la represente o supla;
+I. La o el Depositario del Poder Ejecutivo, quien podrá designar a la persona que la represente o supla;
 
-La o el titular de la Secretaría de Desarrollo Urbano, Movilidad y Obras Públicasdel (sic) Estado de Campeche, quien presidirá el Sistema;
+II. La o el titular de la Secretaría de Desarrollo Urbano, Movilidad y Obras Públicasdel (sic) Estado de Campeche, quien presidirá el Sistema;
 
-La o el titular de la Secretaría de Gobierno;
+III. La o el titular de la Secretaría de Gobierno;
 
-La o el titular de la Secretaría de Administración y Finanzas;
+IV. La o el titular de la Secretaría de Administración y Finanzas;
 
-La o el titular de la Secretaría de Modernización Administrativa e Innovación Gubernamental;
+V. La o el titular de la Secretaría de Modernización Administrativa e Innovación Gubernamental;
 
-La o el titular de la Secretaría de Salud;
+VI. La o el titular de la Secretaría de Salud;
 
-La o el titular de la Secretaría de Inclusión;
+VII. La o el titular de la Secretaría de Inclusión;
 
-La o el titular de la Secretaría de Medio Ambiente, Biodiversidad, Cambio Climático y Energía;
+VIII. La o el titular de la Secretaría de Medio Ambiente, Biodiversidad, Cambio Climático y Energía;
 
-La o el titular de la Secretaría de Protección y Seguridad Ciudadana;
+IX. La o el titular de la Secretaría de Protección y Seguridad Ciudadana;
 
-La o el titular de la Agencia Reguladora del Transporte del Estado de Campeche;
+X. La o el titular de la Agencia Reguladora del Transporte del Estado de Campeche;
 
-Las o los Presidentes Municipales;
+XI. Las o los Presidentes Municipales;
 
-El o los Observatorios Ciudadanos, por conducto de sus representantes; y
+XII. El o los Observatorios Ciudadanos, por conducto de sus representantes; y
 
-La o el titular del Instituto de la Mujer.
+XIII. La o el titular del Instituto de la Mujer.
 
 Cada una o uno de los integrantes contará con voz y voto, pudiendo designar a la persona que los supla en las sesiones respectivas. Asimismo, a petición de cualquiera de las personas integrantes, se podrá invitar a personas de las diversas Dependencias y Entidades de la Administración Pública, de los otros dos Poderes, de los organismos constitucionales autónomos, así como representantes de la Administración Pública Federal, quienes podrán acudir con voz, pero sin voto.
 
@@ -638,53 +638,53 @@ La presidencia del Sistema Estatal será ejercida de manera permanente por la pe
 
 El Sistema Estatal tendrá las siguientes facultades:
 
-Emitir la Estrategia Estatal de Movilidad y Seguridad Vial;
+I. Emitir la Estrategia Estatal de Movilidad y Seguridad Vial;
 
-Emitir los lineamientos para su organización y operación;
+II. Emitir los lineamientos para su organización y operación;
 
-Establecer la instancia que fungirá como órgano técnico de apoyo para el seguimiento de los acuerdos y resoluciones que se emitan;
+III. Establecer la instancia que fungirá como órgano técnico de apoyo para el seguimiento de los acuerdos y resoluciones que se emitan;
 
-Emitir acuerdos y resoluciones generales para el funcionamiento del Sistema Estatal;
+IV. Emitir acuerdos y resoluciones generales para el funcionamiento del Sistema Estatal;
 
-Establecer las bases de planeación, operación, funcionamiento y evaluación de las políticas en materia de movilidad y seguridad vial de carácter Estatal a fin de desarrollar los objetivos de la estrategia Estatal de Movilidad y Seguridad Vial, los Planes de Desarrollo Urbano, Ecológico y Territorial, los programas Estatales y Municipales;
+V. Establecer las bases de planeación, operación, funcionamiento y evaluación de las políticas en materia de movilidad y seguridad vial de carácter Estatal a fin de desarrollar los objetivos de la estrategia Estatal de Movilidad y Seguridad Vial, los Planes de Desarrollo Urbano, Ecológico y Territorial, los programas Estatales y Municipales;
 
-Establecer de manera transversal los mecanismos y criterios de la vinculación de la movilidad y la seguridad vial como fenómenos multifactoriales y multidisciplinarios con el transporte, la accesibilidad, tránsito, ordenamiento territorial, desarrollo urbano, medio ambiente, cambio climático, desarrollo sostenible y espacio público, así como el ejercicio de los derechos sociales relacionados con accesibilidad, que deberán ser observados para la coordinación entre las autoridades de los tres órdenes de gobierno;
+VI. Establecer de manera transversal los mecanismos y criterios de la vinculación de la movilidad y la seguridad vial como fenómenos multifactoriales y multidisciplinarios con el transporte, la accesibilidad, tránsito, ordenamiento territorial, desarrollo urbano, medio ambiente, cambio climático, desarrollo sostenible y espacio público, así como el ejercicio de los derechos sociales relacionados con accesibilidad, que deberán ser observados para la coordinación entre las autoridades de los tres órdenes de gobierno;
 
-Diseñar y aprobar la política Estatal en materia de movilidad y seguridad vial, la cual retomará las opiniones de los grupos de la sociedad civil, de los pueblos y comunidades indígenas, afro mexicanos, organizaciones de personas con discapacidad y de la población en municipios insulares, según los estándares que aplican a cada grupo;
+VII. Diseñar y aprobar la política Estatal en materia de movilidad y seguridad vial, la cual retomará las opiniones de los grupos de la sociedad civil, de los pueblos y comunidades indígenas, afro mexicanos, organizaciones de personas con discapacidad y de la población en municipios insulares, según los estándares que aplican a cada grupo;
 
-Proponer variables e indicadores de los programas, planes o sistemas de ordenamiento territorial, desarrollo urbano, asentamientos humanos y vivienda en materia de movilidad y seguridad vial, así como los mecanismos de recolección, integración, sistematización y análisis de información, de conformidad con lo establecido en las Leyes General de Transparencia y Acceso a la Información Pública y General de Protección de Datos Personales en Posesión de Sujetos Obligados, previa opinión técnica del Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales, incluyendo fuentes;
+VIII. Proponer variables e indicadores de los programas, planes o sistemas de ordenamiento territorial, desarrollo urbano, asentamientos humanos y vivienda en materia de movilidad y seguridad vial, así como los mecanismos de recolección, integración, sistematización y análisis de información, de conformidad con lo establecido en las Leyes General de Transparencia y Acceso a la Información Pública y General de Protección de Datos Personales en Posesión de Sujetos Obligados, previa opinión técnica del Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales, incluyendo fuentes;
 
-Coordinar la realización de estudios, diagnósticos, proponer iniciativas, intervenciones, acciones afirmativas y ajustes razonables en materias de asentamientos humanos, ordenamiento territorial, desarrollo urbano y vivienda, para dar seguimiento y evaluación de las políticas e intervenciones dirigidas a mejorar las condiciones de la movilidad y la seguridad vial con perspectiva interseccional y de derechos humanos;
+IX. Coordinar la realización de estudios, diagnósticos, proponer iniciativas, intervenciones, acciones afirmativas y ajustes razonables en materias de asentamientos humanos, ordenamiento territorial, desarrollo urbano y vivienda, para dar seguimiento y evaluación de las políticas e intervenciones dirigidas a mejorar las condiciones de la movilidad y la seguridad vial con perspectiva interseccional y de derechos humanos;
 
-Expedir los lineamientos que establecerán los métodos y procedimientos para guiar los proyectos y acciones en materia de movilidad, vinculados con políticas, directrices y acciones de interés, que cumplan con su objetivo de cobertura y guarden congruencia con los distintos niveles y ámbitos de planeación, así como con los principios de esta Ley;
+X. Expedir los lineamientos que establecerán los métodos y procedimientos para guiar los proyectos y acciones en materia de movilidad, vinculados con políticas, directrices y acciones de interés, que cumplan con su objetivo de cobertura y guarden congruencia con los distintos niveles y ámbitos de planeación, así como con los principios de esta Ley;
 
-Analizar los distintos tipos de vías del territorio Estatal, de conformidad con sus características físicas y usos, a efecto de establecer límites de velocidad de referencia, que deberán ser tomados en cuenta por las autoridades correspondientes, con el fin de garantizar la seguridad de todas las personas usuarias de éstas;
+XI. Analizar los distintos tipos de vías del territorio Estatal, de conformidad con sus características físicas y usos, a efecto de establecer límites de velocidad de referencia, que deberán ser tomados en cuenta por las autoridades correspondientes, con el fin de garantizar la seguridad de todas las personas usuarias de éstas;
 
-Formular manuales y lineamientos de acuerdo a la dependencia correspondiente, que orienten la política para los sistemas de movilidad en los centros de población, con perspectiva interseccional y de derechos humanos, que:
+XII. Formular manuales y lineamientos de acuerdo a la dependencia correspondiente, que orienten la política para los sistemas de movilidad en los centros de población, con perspectiva interseccional y de derechos humanos, que:
 
-Orienten criterios para el diseño vial que permitan la identificación de las necesidades o requerimientos de las personas usuarias de la vía;
+a. Orienten criterios para el diseño vial que permitan la identificación de las necesidades o requerimientos de las personas usuarias de la vía;
 
-Promuevan la seguridad vial y la utilización adecuada de la red vial, enfoque de sistemas seguros, su infraestructura, equipamiento auxiliar, dispositivos para el control del tránsito, servicios auxiliares y elementos inherentes o incorporados a ella;
+b. Promuevan la seguridad vial y la utilización adecuada de la red vial, enfoque de sistemas seguros, su infraestructura, equipamiento auxiliar, dispositivos para el control del tránsito, servicios auxiliares y elementos inherentes o incorporados a ella;
 
-Propongan las especificaciones técnicas del parque vehicular;
+c. Propongan las especificaciones técnicas del parque vehicular;
 
-Otras que fortalezcan la movilidad y la seguridad vial equitativa, igualitaria e incluyente;
+d. Otras que fortalezcan la movilidad y la seguridad vial equitativa, igualitaria e incluyente;
 
-Establecer los lineamientos para la conformación y desarrollo de los sistemas integrados de transporte en los diferentes centros de población, así como los criterios de diseño, implementación, ejecución y evaluación de la articulación física, operacional, informativa y de imagen, que permitan el desplazamiento de personas, bienes y mercancías entre ellos;
+e. Establecer los lineamientos para la conformación y desarrollo de los sistemas integrados de transporte en los diferentes centros de población, así como los criterios de diseño, implementación, ejecución y evaluación de la articulación física, operacional, informativa y de imagen, que permitan el desplazamiento de personas, bienes y mercancías entre ellos;
 
-Promover los acuerdos y la coordinación entre las autoridades para fortalecer la regulación del transporte de carga a efecto de mejorar su eficiencia operacional y ambiental;
+f. Promover los acuerdos y la coordinación entre las autoridades para fortalecer la regulación del transporte de carga a efecto de mejorar su eficiencia operacional y ambiental;
 
-Realizar el seguimiento, revisión y evaluación de programas, planes y proyectos en materia de movilidad y seguridad vial y sus impactos en los grupos en situación de vulnerabilidad, a través de los instrumentos que para tal efecto se emitan;
+g. Realizar el seguimiento, revisión y evaluación de programas, planes y proyectos en materia de movilidad y seguridad vial y sus impactos en los grupos en situación de vulnerabilidad, a través de los instrumentos que para tal efecto se emitan;
 
-Promover la coordinación efectiva de las instancias que integran el Sistema Estatal y dar seguimiento a las acciones que para tal efecto se establezcan;
+h. Promover la coordinación efectiva de las instancias que integran el Sistema Estatal y dar seguimiento a las acciones que para tal efecto se establezcan;
 
-Elaborar un informe anual sobre el cumplimiento del objeto y objetivos de la presente Ley, que será remitida a las autoridades competentes para su conocimiento;
+i. Elaborar un informe anual sobre el cumplimiento del objeto y objetivos de la presente Ley, que será remitida a las autoridades competentes para su conocimiento;
 
-Establecer los lineamientos para la práctica de auditorías e inspecciones de infraestructura y seguridad vial;
+j. Establecer los lineamientos para la práctica de auditorías e inspecciones de infraestructura y seguridad vial;
 
-En aquellos territorios insulares, se establecerán los mecanismos de participación de los municipios correspondientes dentro del Sistema, y
+XIII. En aquellos territorios insulares, se establecerán los mecanismos de participación de los municipios correspondientes dentro del Sistema, y
 
-Las demás que se establezcan para el funcionamiento del Sistema (sic) el cumplimiento del objeto de la presente Ley.
+XIV. Las demás que se establezcan para el funcionamiento del Sistema (sic) el cumplimiento del objeto de la presente Ley.
 
 ### Título TERCERO · DE LAS AUTORIDADES COMPETENTES
 
@@ -700,117 +700,117 @@ En la aplicación de esta Ley y sus reglamentos, concurrirán el Poder Ejecutivo
 
 Corresponde a la Administración Pública Estatal, en coordinación con las autoridades Federales y Municipales cuando corresponda, la aplicación y vigilancia de la presente Ley, a través de las siguientes Secretarías, Dependencias y Entidades de la Administración Pública del Estado:
 
-Secretaría de Gobierno;
+I. Secretaría de Gobierno;
 
-Secretaría de Administración y Finanzas;
+II. Secretaría de Administración y Finanzas;
 
-Secretaría de Modernización Administrativa e Innovación Gubernamental;
+III. Secretaría de Modernización Administrativa e Innovación Gubernamental;
 
-Secretaría de Salud;
+IV. Secretaría de Salud;
 
-Secretaría de Desarrollo Urbano, Movilidad y Obras Públicas;
+V. Secretaría de Desarrollo Urbano, Movilidad y Obras Públicas;
 
-Secretaría de Medio Ambiente, Biodiversidad, Cambio Climático y Energía;
+VI. Secretaría de Medio Ambiente, Biodiversidad, Cambio Climático y Energía;
 
-Secretaría de Protección y Seguridad Ciudadana;
+VII. Secretaría de Protección y Seguridad Ciudadana;
 
-Agencia Reguladora del Transporte del Estado de Campeche;
+VIII. Agencia Reguladora del Transporte del Estado de Campeche;
 
-Comisión Estatal de Desarrollo de Suelo y Vivienda; y
+IX. Comisión Estatal de Desarrollo de Suelo y Vivienda; y
 
-Las demás Secretarías, Dependencias y/o Entidades de la Administración Pública Estatal y Municipal a la que expresamente se le atribuyen facultades por esta Ley.
+X. Las demás Secretarías, Dependencias y/o Entidades de la Administración Pública Estatal y Municipal a la que expresamente se le atribuyen facultades por esta Ley.
 
 ###### Artículo 32.
 
 Son atribuciones de la Secretaría de Gobierno las siguientes:
 
-Conducir y ejecutar la política Estatal en materia del servicio (sic) transporte, de manera coordinada con la Secretaría de Desarrollo Urbano, Movilidad y Obras Públicas, con la Federación, así como con otras Entidades federativas, municipios y entre las dependencias involucradas en la implementación de la política local de movilidad;
+I. Conducir y ejecutar la política Estatal en materia del servicio (sic) transporte, de manera coordinada con la Secretaría de Desarrollo Urbano, Movilidad y Obras Públicas, con la Federación, así como con otras Entidades federativas, municipios y entre las dependencias involucradas en la implementación de la política local de movilidad;
 
-Participar y brindar asesoría técnica en la elaboración, así como dar visto bueno a los programas de política pública a nivel Estatales y Municipal (sic) en materia de servicio de transporte conforme a lo establecido en la presente Ley, en coordinación con la Secretaría de Modernización Administrativa e Innovación Gubernamental y la Secretaría de Desarrollo Urbano, Movilidad y Obras Públicas;
+II. Participar y brindar asesoría técnica en la elaboración, así como dar visto bueno a los programas de política pública a nivel Estatales y Municipal (sic) en materia de servicio de transporte conforme a lo establecido en la presente Ley, en coordinación con la Secretaría de Modernización Administrativa e Innovación Gubernamental y la Secretaría de Desarrollo Urbano, Movilidad y Obras Públicas;
 
-Aprobar el Programa Integral del Transporte a nivel metropolitano respecto al servicio de transporte a escala metropolitana en el marco del respeto por los derechos humanos, la seguridad, el medio ambiente y la calidad del entorno urbano, elaborado por la Secretaría de Modernización Administrativa e Innovación Gubernamental, en coordinación con la Secretaría de Desarrollo Urbano Movilidad y Obras Públicas;
+III. Aprobar el Programa Integral del Transporte a nivel metropolitano respecto al servicio de transporte a escala metropolitana en el marco del respeto por los derechos humanos, la seguridad, el medio ambiente y la calidad del entorno urbano, elaborado por la Secretaría de Modernización Administrativa e Innovación Gubernamental, en coordinación con la Secretaría de Desarrollo Urbano Movilidad y Obras Públicas;
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2024*
 
-Elaborar, en coordinación con las demás Secretarías, Dependencias y Entidades, según el caso, las normas generales de carácter técnico en las materias objeto de esta Ley, que deba expedir la o el Depositario del Ejecutivo Estatal; así como los proyectos de reglamentos Estatales que resulten necesarios para proveer su observancia, en materia del servicio de transporte;
+IV. Elaborar, en coordinación con las demás Secretarías, Dependencias y Entidades, según el caso, las normas generales de carácter técnico en las materias objeto de esta Ley, que deba expedir la o el Depositario del Ejecutivo Estatal; así como los proyectos de reglamentos Estatales que resulten necesarios para proveer su observancia, en materia del servicio de transporte;
 
-Celebrar, convenios o acuerdos de coordinación y concertación con otros órdenes de gobierno, así como con los sectores privado, académico y social, a efecto de promover la planeación y el desarrollo de acciones e inversiones concertadas en materia del servicio de transporte, atendiendo a los principios de esta Ley y a la opinión de la Secretaría de Modernización Administrativa e Innovación Gubernamental, en coordinación con la Secretaría de Desarrollo Urbano, Movilidad y Obras Públicas;
+V. Celebrar, convenios o acuerdos de coordinación y concertación con otros órdenes de gobierno, así como con los sectores privado, académico y social, a efecto de promover la planeación y el desarrollo de acciones e inversiones concertadas en materia del servicio de transporte, atendiendo a los principios de esta Ley y a la opinión de la Secretaría de Modernización Administrativa e Innovación Gubernamental, en coordinación con la Secretaría de Desarrollo Urbano, Movilidad y Obras Públicas;
 
-Promover la movilidad en materia del servicio de transporte conforme a lo previsto en esta ley;
+VI. Promover la movilidad en materia del servicio de transporte conforme a lo previsto en esta ley;
 
-Fortalecer la inclusión de la movilidad, en congruencia y vinculación que deberán observar los distintos planes y programas de planeación del territorio, en materia del servicio de transporte, en sus diferentes escalas, ordenamiento ecológico y cambio climático, así como con otros instrumentos de planeación, en coordinación con las Secretarías de Modernización Administrativa e Innovación Gubernamental, Medio Ambiente, Biodiversidad, Cambio Climático y Energía y con la Secretaría de Desarrollo Urbano, Movilidad y Obras Públicas;
+VII. Fortalecer la inclusión de la movilidad, en congruencia y vinculación que deberán observar los distintos planes y programas de planeación del territorio, en materia del servicio de transporte, en sus diferentes escalas, ordenamiento ecológico y cambio climático, así como con otros instrumentos de planeación, en coordinación con las Secretarías de Modernización Administrativa e Innovación Gubernamental, Medio Ambiente, Biodiversidad, Cambio Climático y Energía y con la Secretaría de Desarrollo Urbano, Movilidad y Obras Públicas;
 
-Si fuere el caso, atender las consultas que realicen los Municipios y acatar la apropiada congruencia, coordinación y ajuste de la movilidad en materia del servicio de transporte, entre los diversos planes y programas Estatales y Municipales, en coordinación con la Secretaría de Modernización Administrativa e Innovación Gubernamental y con la Secretaría de Desarrollo Urbano, Movilidad y Obras Públicas;
+VIII. Si fuere el caso, atender las consultas que realicen los Municipios y acatar la apropiada congruencia, coordinación y ajuste de la movilidad en materia del servicio de transporte, entre los diversos planes y programas Estatales y Municipales, en coordinación con la Secretaría de Modernización Administrativa e Innovación Gubernamental y con la Secretaría de Desarrollo Urbano, Movilidad y Obras Públicas;
 
-En conjunto con la Secretaría de Desarrollo Urbano, Movilidad y Obras Públicas, coordinar la política Estatal de movilidad en observancia de la visión nacional en la materia; así como con la de los Municipios;
+IX. En conjunto con la Secretaría de Desarrollo Urbano, Movilidad y Obras Públicas, coordinar la política Estatal de movilidad en observancia de la visión nacional en la materia; así como con la de los Municipios;
 
-Coordinarse con las Entidades y dependencias de la Administración Pública Federal, con otras Entidades federativas o con Municipios del Estado para dar cumplimiento a las disposiciones de esta ley;
+X. Coordinarse con las Entidades y dependencias de la Administración Pública Federal, con otras Entidades federativas o con Municipios del Estado para dar cumplimiento a las disposiciones de esta ley;
 
-Elaborar la reglamentación en materia de transporte que deba expedir la o el Depositario del Ejecutivo Estatal, de conformidad a la presente Ley y demás disposiciones jurídicas y administrativas aplicables;
+XI. Elaborar la reglamentación en materia de transporte que deba expedir la o el Depositario del Ejecutivo Estatal, de conformidad a la presente Ley y demás disposiciones jurídicas y administrativas aplicables;
 
-Establecer los lineamientos, mecanismos y parámetros para la conformación y desarrollo de un Sistema Integrado de Transporte Público; y
+XII. Establecer los lineamientos, mecanismos y parámetros para la conformación y desarrollo de un Sistema Integrado de Transporte Público; y
 
-Las demás establecidas en la presente Ley y demás aplicables.
+XIII. Las demás establecidas en la presente Ley y demás aplicables.
 
 ###### Artículo 33.
 
 A la Secretaría de Desarrollo Urbano, Movilidad y Obras Públicas le competen las siguientes atribuciones:
 
-Conducir la política Estatal de movilidad, y coordinar la ejecución de acciones, obras e inversiones con la Federación, así como con otras Entidades federativas, municipios y entre las dependencias involucradas en la implementación de la política local de movilidad, según corresponda;
+I. Conducir la política Estatal de movilidad, y coordinar la ejecución de acciones, obras e inversiones con la Federación, así como con otras Entidades federativas, municipios y entre las dependencias involucradas en la implementación de la política local de movilidad, según corresponda;
 
-Participar y brindar asesoría técnica en la elaboración, así como dar visto bueno a los programas de política pública a nivel Estatales y Municipal (sic) relacionados con la movilidad conforme a lo establecido en la presente Ley, en coordinación con la Secretaría de Gobierno;
+II. Participar y brindar asesoría técnica en la elaboración, así como dar visto bueno a los programas de política pública a nivel Estatales y Municipal (sic) relacionados con la movilidad conforme a lo establecido en la presente Ley, en coordinación con la Secretaría de Gobierno;
 
-Elaborar el Programa Integral de Movilidad a escala metropolitana en el marco del respeto por los derechos humanos, la seguridad, el medio ambiente y la calidad del entorno urbano, y aprobarlo en coordinación con la Secretaría de Modernización Administrativa e Innovación Gubernamental, en coordinación con la Secretaría de Gobierno;
+III. Elaborar el Programa Integral de Movilidad a escala metropolitana en el marco del respeto por los derechos humanos, la seguridad, el medio ambiente y la calidad del entorno urbano, y aprobarlo en coordinación con la Secretaría de Modernización Administrativa e Innovación Gubernamental, en coordinación con la Secretaría de Gobierno;
 
-Promover la movilidad conforme a lo previsto en esta ley, en coordinación con los integrantes del Sistema Estatal de Movilidad y Seguridad Vial;
+IV. Promover la movilidad conforme a lo previsto en esta ley, en coordinación con los integrantes del Sistema Estatal de Movilidad y Seguridad Vial;
 
-Asegurar la inclusión de la movilidad, congruencia y vinculación que deberán observar los distintos planes y programas de planeación del territorio y desarrollo urbano en sus diferentes escalas, ordenamiento ecológico y cambio climático, así como con otros instrumentos de planeación, en coordinación con las Secretarías de Modernización Administrativa e Innovación Gubernamental, Medio Ambiente, Biodiversidad, Cambio Climático y Energía y con la Secretaría de Gobierno;
+V. Asegurar la inclusión de la movilidad, congruencia y vinculación que deberán observar los distintos planes y programas de planeación del territorio y desarrollo urbano en sus diferentes escalas, ordenamiento ecológico y cambio climático, así como con otros instrumentos de planeación, en coordinación con las Secretarías de Modernización Administrativa e Innovación Gubernamental, Medio Ambiente, Biodiversidad, Cambio Climático y Energía y con la Secretaría de Gobierno;
 
-Formular, conducir, dirigir y aplicar las políticas y acciones en materia de desarrollo urbano, gestión del suelo, conservación del Patrimonio Natural, Cultural y Construido y accesibilidad universal, siguiendo los principios y la jerarquía de movilidad establecida en la presente Ley;
+VI. Formular, conducir, dirigir y aplicar las políticas y acciones en materia de desarrollo urbano, gestión del suelo, conservación del Patrimonio Natural, Cultural y Construido y accesibilidad universal, siguiendo los principios y la jerarquía de movilidad establecida en la presente Ley;
 
-En coordinación con las autoridades competentes asegurar que las modificaciones de la infraestructura vial y en los nuevos desarrollos urbanos, el diseño, intervención y construcción de esta infraestructura vial, consideren a todos los usuarios de la vía bajo la jerarquía estipulada en la presente Ley.
+VII. En coordinación con las autoridades competentes asegurar que las modificaciones de la infraestructura vial y en los nuevos desarrollos urbanos, el diseño, intervención y construcción de esta infraestructura vial, consideren a todos los usuarios de la vía bajo la jerarquía estipulada en la presente Ley.
 
-Promover la elaboración de programas parciales y polígonos de actuación que permitan ejecutar acciones específicas en materia de movilidad para el crecimiento, mejoramiento y conservación de los centros de población, para la formación de conjuntos urbanos y barrios integrales en los que se realicen los desplazamientos de personas y mercancías de manera eficiente.
+VIII. Promover la elaboración de programas parciales y polígonos de actuación que permitan ejecutar acciones específicas en materia de movilidad para el crecimiento, mejoramiento y conservación de los centros de población, para la formación de conjuntos urbanos y barrios integrales en los que se realicen los desplazamientos de personas y mercancías de manera eficiente.
 
-Evaluar y dar seguimiento, en los términos de las leyes locales relativas, al impacto vial, impacto urbano, metropolitano o regional de obras y proyectos de movilidad;
+IX. Evaluar y dar seguimiento, en los términos de las leyes locales relativas, al impacto vial, impacto urbano, metropolitano o regional de obras y proyectos de movilidad;
 
-Fomentar la coordinación y la concertación de acciones e inversiones entre los sectores público, social y privado para promover la construcción y adecuación de la infraestructura vial, el equipamiento y los servicios urbanos inherentes a la movilidad, y que sean necesarios para la población;
+X. Fomentar la coordinación y la concertación de acciones e inversiones entre los sectores público, social y privado para promover la construcción y adecuación de la infraestructura vial, el equipamiento y los servicios urbanos inherentes a la movilidad, y que sean necesarios para la población;
 
-Determinar, en coordinación con las autoridades Municipales correspondientes, los procedimientos para que el propietario o promovente de cualquier tipo de acción o aprovechamiento urbano fuera de los límites de un centro de población, que no cuente con un plan o programa de Desarrollo Urbano y Ordenamiento Territorial vigente, o de aquellos proyectos en áreas rurales que requieran la construcción o introducción de obras de cabecera o de redes de infraestructura primaria, así como fraccionamientos, asuma el costo de las obras viales y sistemas de Movilidad necesarias para garantizar la conectividad entre la Acción Urbanística de que se trate y el centro de población más cercano, bajo los principios que establece la presente Ley;
+XI. Determinar, en coordinación con las autoridades Municipales correspondientes, los procedimientos para que el propietario o promovente de cualquier tipo de acción o aprovechamiento urbano fuera de los límites de un centro de población, que no cuente con un plan o programa de Desarrollo Urbano y Ordenamiento Territorial vigente, o de aquellos proyectos en áreas rurales que requieran la construcción o introducción de obras de cabecera o de redes de infraestructura primaria, así como fraccionamientos, asuma el costo de las obras viales y sistemas de Movilidad necesarias para garantizar la conectividad entre la Acción Urbanística de que se trate y el centro de población más cercano, bajo los principios que establece la presente Ley;
 
-Aprobar las especificaciones a fin de garantizar que se efectúen las donaciones y cesiones correspondientes a vías públicas locales, equipamientos y espacios públicos que se requieran para el desarrollo y funcionamiento de los Centros de Población, así como, para asegurar la factibilidad, sustentabilidad y prestación de los servicios públicos, el diseño y construcción de una infraestructura vial como parte de una retícula, que faciliten la conectividad y Movilidad;
+XII. Aprobar las especificaciones a fin de garantizar que se efectúen las donaciones y cesiones correspondientes a vías públicas locales, equipamientos y espacios públicos que se requieran para el desarrollo y funcionamiento de los Centros de Población, así como, para asegurar la factibilidad, sustentabilidad y prestación de los servicios públicos, el diseño y construcción de una infraestructura vial como parte de una retícula, que faciliten la conectividad y Movilidad;
 
-Establecer los estudios de prevención de riesgos para las obras e instalaciones de los equipamientos de propiedad pública en donde se brinde el servicio de transporte, tomando en cuenta su escala y efecto;
+XIII. Establecer los estudios de prevención de riesgos para las obras e instalaciones de los equipamientos de propiedad pública en donde se brinde el servicio de transporte, tomando en cuenta su escala y efecto;
 
-Establecer las disposiciones para la construcción y adecuación de la infraestructura, el equipamiento y los servicios urbanos para garantizar la seguridad, libre tránsito y accesibilidad universal requeridas por las personas con discapacidad, estableciendo los procedimientos de consulta a las personas con discapacidad sobre las características técnicas de los proyectos en la ejecución de acciones de Mejoramiento y Conservación de los Centros de Población;
+XIV. Establecer las disposiciones para la construcción y adecuación de la infraestructura, el equipamiento y los servicios urbanos para garantizar la seguridad, libre tránsito y accesibilidad universal requeridas por las personas con discapacidad, estableciendo los procedimientos de consulta a las personas con discapacidad sobre las características técnicas de los proyectos en la ejecución de acciones de Mejoramiento y Conservación de los Centros de Población;
 
-Promover la inversión en la construcción de ciclovías o infraestructura de transporte activo y la implementación de reglamentos de tránsito que promuevan la micromovilidad;
+XV. Promover la inversión en la construcción de ciclovías o infraestructura de transporte activo y la implementación de reglamentos de tránsito que promuevan la micromovilidad;
 
-Emitir manuales o lineamientos técnicos para el diseño de la infraestructura y equipamiento para la movilidad en el Estado, que considere lo establecido en la presente Ley;
+XVI. Emitir manuales o lineamientos técnicos para el diseño de la infraestructura y equipamiento para la movilidad en el Estado, que considere lo establecido en la presente Ley;
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2024*
 
-Elaborar, en coordinación con las demás Secretarías, Dependencias y Entidades, según el caso, las normas generales de carácter técnico en las materias objeto de esta Ley, que deba expedir la o el Depositario del Ejecutivo Estatal;
+XVII. Elaborar, en coordinación con las demás Secretarías, Dependencias y Entidades, según el caso, las normas generales de carácter técnico en las materias objeto de esta Ley, que deba expedir la o el Depositario del Ejecutivo Estatal;
 
-Realizar las acciones que en materia de movilidad se hayan dispuesto en el artículo anterior, en coordinación con la Secretaría de Gobierno y demás Secretarías allí señaladas;
+XVIII. Realizar las acciones que en materia de movilidad se hayan dispuesto en el artículo anterior, en coordinación con la Secretaría de Gobierno y demás Secretarías allí señaladas;
 
-Las demás establecidas en la presente Ley y demás aplicables.
+XIX. Las demás establecidas en la presente Ley y demás aplicables.
 
 ###### Artículo 34.
 
 A la Secretaría de Protección y Seguridad Ciudadana le competen las siguientes atribuciones:
 
-Realizar convenios con la Secretaría de Salud Estatal o las dependencias Federales adscritas a la misma para determinar los exámenes psicofísicos integrales que se practicarán como requisito previo para la emisión o revalidación de licencias de conducir, así como para establecer otras medidas de prevención de accidentes;
+I. Realizar convenios con la Secretaría de Salud Estatal o las dependencias Federales adscritas a la misma para determinar los exámenes psicofísicos integrales que se practicarán como requisito previo para la emisión o revalidación de licencias de conducir, así como para establecer otras medidas de prevención de accidentes;
 
-Elaborar la reglamentación en materia de tránsito y seguridad vial que deba expedir la o el Depositario del Ejecutivo Estatal, que incluya la política integral de la movilidad y sus elementos accesorios públicos en el Estado en coordinación con los municipios, la Secretaría de Desarrollo Urbano, Movilidad y Obras Públicas y la Secretaría de Modernización Administrativa e Innovación Gubernamental, de conformidad a la presente Ley y demás disposiciones jurídicas y administrativas aplicables;
+II. Elaborar la reglamentación en materia de tránsito y seguridad vial que deba expedir la o el Depositario del Ejecutivo Estatal, que incluya la política integral de la movilidad y sus elementos accesorios públicos en el Estado en coordinación con los municipios, la Secretaría de Desarrollo Urbano, Movilidad y Obras Públicas y la Secretaría de Modernización Administrativa e Innovación Gubernamental, de conformidad a la presente Ley y demás disposiciones jurídicas y administrativas aplicables;
 
 *ADICIONADO, P.O. 28 DE MAYO DE 2026*
 
-Incorporar, dentro de la política integral de movilidad y en los instrumentos administrativos relativos a la expedición, renovación o reposición de licencias de conducir, un mecanismo que permita asentar de manera expresa la voluntad de la persona titular respecto de ser o no donadora de órganos, tejidos y células para fines de trasplante, garantizando que dicha manifestación se realice de manera libre, informada, expresa, accesible y conforme a la legislación aplicable en materia de salud, protección de datos personales y donación de órganos;
+II Bis. Incorporar, dentro de la política integral de movilidad y en los instrumentos administrativos relativos a la expedición, renovación o reposición de licencias de conducir, un mecanismo que permita asentar de manera expresa la voluntad de la persona titular respecto de ser o no donadora de órganos, tejidos y células para fines de trasplante, garantizando que dicha manifestación se realice de manera libre, informada, expresa, accesible y conforme a la legislación aplicable en materia de salud, protección de datos personales y donación de órganos;
 
-Desarrollar el reglamento en materia de tránsito, control y operación vial, para propiciar la movilidad segura y eficiente de personas y mercancías en la infraestructura vial Estatal, en coordinación con la Secretaría de Desarrollo Urbano, Movilidad y Obras Públicas.
+III. Desarrollar el reglamento en materia de tránsito, control y operación vial, para propiciar la movilidad segura y eficiente de personas y mercancías en la infraestructura vial Estatal, en coordinación con la Secretaría de Desarrollo Urbano, Movilidad y Obras Públicas.
 
-Las demás establecidas en la presente Ley y otros ordenamientos aplicables.
+IV. Las demás establecidas en la presente Ley y otros ordenamientos aplicables.
 
 ###### Artículo 35.
 
@@ -824,21 +824,21 @@ El Ejecutivo Estatal podrá destinar recursos para el otorgamiento de apoyos a t
 
 Corresponden a la Secretaría de Salud las siguientes atribuciones:
 
-Formar parte del Sistema Estatal, de conformidad con lo establecido en el presente ordenamiento;
+I. Formar parte del Sistema Estatal, de conformidad con lo establecido en el presente ordenamiento;
 
-Elaborar guías de práctica clínica y protocolos que permitan mejorar la calidad de la atención médica prehospitalaria e intrahospitalaria por siniestros de tránsito;
+II. Elaborar guías de práctica clínica y protocolos que permitan mejorar la calidad de la atención médica prehospitalaria e intrahospitalaria por siniestros de tránsito;
 
-Elaborar e implementar los programas de capacitación para el personal de salud responsable de la atención médica prehospitalaria e intrahospitalaria por siniestros de tránsito;
+III. Elaborar e implementar los programas de capacitación para el personal de salud responsable de la atención médica prehospitalaria e intrahospitalaria por siniestros de tránsito;
 
-Realizar campañas, en coordinación con el Sistema Estatal, en materia de prevención de siniestros de tránsito, así como evitar manejar bajo el influjo del alcohol o cualquier droga, psicotrópico o estupefaciente;
+IV. Realizar campañas, en coordinación con el Sistema Estatal, en materia de prevención de siniestros de tránsito, así como evitar manejar bajo el influjo del alcohol o cualquier droga, psicotrópico o estupefaciente;
 
-Celebrar convenios de cooperación y coordinación en la materia;
+V. Celebrar convenios de cooperación y coordinación en la materia;
 
-Capacitar a quienes realicen las auditorías de seguridad vial y estudios de mejoramiento de sitios con elevada incidencia de siniestros de tránsito, en materias de su competencia;
+VI. Capacitar a quienes realicen las auditorías de seguridad vial y estudios de mejoramiento de sitios con elevada incidencia de siniestros de tránsito, en materias de su competencia;
 
-Fijar los límites de alcohol en la sangre y aire expirado, con base en lo establecido en la normativa Estatal, que deberán ser los referentes en los operativos de alcoholimetría en todo el territorio nacional, y
+VII. Fijar los límites de alcohol en la sangre y aire expirado, con base en lo establecido en la normativa Estatal, que deberán ser los referentes en los operativos de alcoholimetría en todo el territorio nacional, y
 
-Las demás previstas para el cumplimiento de la presente Ley.
+VIII. Las demás previstas para el cumplimiento de la presente Ley.
 
 Las demás Secretarías, Dependencias, Entidades y/u órganos tendrán las atribuciones que esta Ley les otorgue, en el ámbito de sus competencias, de conformidad con el contenido de la misma Ley.
 
@@ -848,13 +848,13 @@ Las demás Secretarías, Dependencias, Entidades y/u órganos tendrán las atrib
 
 Corresponde a los HH. Ayuntamientos, en el ámbito de su competencia, en coordinación con las autoridades Federales y Estatales en el ámbito de sus respectivas competencias, la aplicación y vigilancia de la observancia de la presente Ley, a través de:
 
-El Cabildo;
+I. El Cabildo;
 
-La Tesorería Municipal;
+II. La Tesorería Municipal;
 
-La o las Direcciones en materia de movilidad, de desarrollo urbano, de seguridad pública, de medio ambiente, de obras públicas, de tránsito y vialidad, de planeación, de transporte y de vivienda;
+III. La o las Direcciones en materia de movilidad, de desarrollo urbano, de seguridad pública, de medio ambiente, de obras públicas, de tránsito y vialidad, de planeación, de transporte y de vivienda;
 
-La o las Direcciones u organismos de la administración pública paramunicipal que se determine en sus respectivos Reglamentos que tengan relación con las materias establecidas en la presente Ley.
+IV. La o las Direcciones u organismos de la administración pública paramunicipal que se determine en sus respectivos Reglamentos que tengan relación con las materias establecidas en la presente Ley.
 
 #### Capítulo III · DE LAS ATRIBUCIONES MUNICIPALES
 
@@ -862,45 +862,45 @@ La o las Direcciones u organismos de la administración pública paramunicipal q
 
 Las autoridades Municipales tendrán las siguientes atribuciones:
 
-Recopilar y asentar en un documento oficial las necesidades en materia de movilidad del municipio para incluirlas en el proceso de elaboración del Plan Estatal de Desarrollo y los demás instrumentos que correspondan;
+I. Recopilar y asentar en un documento oficial las necesidades en materia de movilidad del municipio para incluirlas en el proceso de elaboración del Plan Estatal de Desarrollo y los demás instrumentos que correspondan;
 
-En el marco de la atribución de los ayuntamientos para aprobar, los bandos de policía y gobierno, los reglamentos, circulares y disposiciones administrativas de observancia general dentro de sus respectivas jurisdicciones, que organicen la administración pública Municipal, aquellos que regulen las materias, procedimientos, funciones y servicios públicos de su competencia relacionados con movilidad, incluyendo y sin limitar al transporte como servicio público, deberán ajustarse a los principios establecidos en la presente Ley, así como a lo dispuesto en el Plan Estatal de Desarrollo;
+II. En el marco de la atribución de los ayuntamientos para aprobar, los bandos de policía y gobierno, los reglamentos, circulares y disposiciones administrativas de observancia general dentro de sus respectivas jurisdicciones, que organicen la administración pública Municipal, aquellos que regulen las materias, procedimientos, funciones y servicios públicos de su competencia relacionados con movilidad, incluyendo y sin limitar al transporte como servicio público, deberán ajustarse a los principios establecidos en la presente Ley, así como a lo dispuesto en el Plan Estatal de Desarrollo;
 
-Expedir reglamentos para ordenar, regular y administrar los servicios de tránsito en los centros de población ubicados en su territorio y en las vías públicas de jurisdicción Municipal, conforme a las disposiciones de esta ley y su reglamento;
+III. Expedir reglamentos para ordenar, regular y administrar los servicios de tránsito en los centros de población ubicados en su territorio y en las vías públicas de jurisdicción Municipal, conforme a las disposiciones de esta ley y su reglamento;
 
-Intervenir en la formulación y aplicación de programas de transporte público de pasajeros y mercancías cuando aquellos afecten su ámbito territorial;
+IV. Intervenir en la formulación y aplicación de programas de transporte público de pasajeros y mercancías cuando aquellos afecten su ámbito territorial;
 
-Asegurar la inclusión, congruencia y vinculación de la movilidad en los planes o programas Municipales de Desarrollo Urbano y sus derivados, así como en la planeación Estatal;
+V. Asegurar la inclusión, congruencia y vinculación de la movilidad en los planes o programas Municipales de Desarrollo Urbano y sus derivados, así como en la planeación Estatal;
 
-Promover la elaboración de programas parciales y polígonos de actuación que permitan llevar a cabo acciones específicas en materia de movilidad para el crecimiento, mejoramiento y conservación de los centros de población, para la formación de conjuntos urbanos y barrios integrales en los que se realicen los desplazamientos de personas y mercancías de manera eficiente;
+VI. Promover la elaboración de programas parciales y polígonos de actuación que permitan llevar a cabo acciones específicas en materia de movilidad para el crecimiento, mejoramiento y conservación de los centros de población, para la formación de conjuntos urbanos y barrios integrales en los que se realicen los desplazamientos de personas y mercancías de manera eficiente;
 
-Participar en la planeación y regulación de la movilidad de las zonas metropolitanas y conurbaciones;
+VII. Participar en la planeación y regulación de la movilidad de las zonas metropolitanas y conurbaciones;
 
-Prestar los servicios públicos Municipales relacionados con la movilidad;
+VIII. Prestar los servicios públicos Municipales relacionados con la movilidad;
 
-Asegurar la inclusión de la movilidad en la formulación, aprobación y administración de la Zonificación de los Centros de Población ubicados en su territorio;
+IX. Asegurar la inclusión de la movilidad en la formulación, aprobación y administración de la Zonificación de los Centros de Población ubicados en su territorio;
 
-Formular e instrumentar políticas y acciones para enfrentar al cambio climático a través de Transporte público de pasajeros eficiente y sustentable en su ámbito jurisdiccional, en congruencia con el Plan Nacional de Desarrollo, la Estrategia Nacional, el Programa, el Programa Estatal en materia de cambio climático y con las leyes aplicables;
+X. Formular e instrumentar políticas y acciones para enfrentar al cambio climático a través de Transporte público de pasajeros eficiente y sustentable en su ámbito jurisdiccional, en congruencia con el Plan Nacional de Desarrollo, la Estrategia Nacional, el Programa, el Programa Estatal en materia de cambio climático y con las leyes aplicables;
 
-Promover la inversión en la construcción de ciclovías o infraestructura de transporte activo y la implementación de reglamentos de tránsito que promuevan la micromovilidad;
+XI. Promover la inversión en la construcción de ciclovías o infraestructura de transporte activo y la implementación de reglamentos de tránsito que promuevan la micromovilidad;
 
-Diseñar e implementar sistemas de transporte público integrales, y programas de movilidad sustentable en las zonas urbanas o conurbadas;
+XII. Diseñar e implementar sistemas de transporte público integrales, y programas de movilidad sustentable en las zonas urbanas o conurbadas;
 
-Promover, apoyar y participar en las acciones de fomento a la cultura de la movilidad;
+XIII. Promover, apoyar y participar en las acciones de fomento a la cultura de la movilidad;
 
-Participar en la formulación de las necesidades de movilidad en los programas metropolitanos;
+XIV. Participar en la formulación de las necesidades de movilidad en los programas metropolitanos;
 
-Coordinarse con las Entidades y dependencias de la Administración Pública Federal, el Poder Ejecutivo del Estado y con otros municipios de la Entidad federativa, para dar cumplimiento a las disposiciones de esta Ley;
+XV. Coordinarse con las Entidades y dependencias de la Administración Pública Federal, el Poder Ejecutivo del Estado y con otros municipios de la Entidad federativa, para dar cumplimiento a las disposiciones de esta Ley;
 
-Expedir reglamentos para ordenar, regular y administrar los servicios públicos relacionados con la movilidad en los centros de población ubicados en su territorio y en las vías públicas de jurisdicción Municipal, conforme a las disposiciones de esta Ley y sus reglamentos;
+XVI. Expedir reglamentos para ordenar, regular y administrar los servicios públicos relacionados con la movilidad en los centros de población ubicados en su territorio y en las vías públicas de jurisdicción Municipal, conforme a las disposiciones de esta Ley y sus reglamentos;
 
-Participar en la expedición de la reglamentación en materia de tránsito y transporte;
+XVII. Participar en la expedición de la reglamentación en materia de tránsito y transporte;
 
-Desarrollar políticas en materia de tránsito, control y operación vial, para propiciar la movilidad segura y eficiente de personas y mercancías en la red vial Municipal;
+XVIII. Desarrollar políticas en materia de tránsito, control y operación vial, para propiciar la movilidad segura y eficiente de personas y mercancías en la red vial Municipal;
 
-Emitir manuales o lineamientos técnicos para el diseño de la infraestructura; y equipamiento para la movilidad en el municipio, que considere lo establecido en la presente Ley;
+XIX. Emitir manuales o lineamientos técnicos para el diseño de la infraestructura; y equipamiento para la movilidad en el municipio, que considere lo establecido en la presente Ley;
 
-Las demás establecidas en la presente Ley y su Reglamento, las Normas Oficiales Mexicanas y demás disposiciones aplicables.
+XX. Las demás establecidas en la presente Ley y su Reglamento, las Normas Oficiales Mexicanas y demás disposiciones aplicables.
 
 ### Título CUARTO · DE LA COORDINACIÓN, CONCURRENCIA Y GOBERNANZA DE LA MOVILIDAD
 
@@ -916,11 +916,11 @@ La coordinación deberá buscar la ejecución y mejora de acciones, entre otras:
 
 En materia de movilidad, las autoridades Estatales y Municipales cuentan con las facultades para coordinarse en las siguientes modalidades:
 
-Autoridades Estatales y Municipales hacia la Federación.– El Estado podrá convenir con la Federación la asunción del ejercicio de sus funciones, la ejecución y operación de obras y la prestación de servicios públicos, acciones, obras y servicios para la movilidad, cuando el desarrollo económico y social lo haga necesario, en los términos de la legislación aplicable.
+I. Autoridades Estatales y Municipales hacia la Federación.– El Estado podrá convenir con la Federación la asunción del ejercicio de sus funciones, la ejecución y operación de obras y la prestación de servicios públicos, acciones, obras y servicios para la movilidad, cuando el desarrollo económico y social lo haga necesario, en los términos de la legislación aplicable.
 
-Autoridades Estatales y Municipales.- Las autoridades Estatales estarán facultadas para celebrar esos convenios con sus Municipios para convenir la asunción por parte de estas del ejercicio de sus funciones en materia de movilidad, la ejecución y operación de obras y la prestación de servicios públicos, acciones, obras y servicios en la materia, en los casos que el desarrollo económico y social lo haga necesario, en los términos de la legislación aplicable. En los casos que a juicio del ayuntamiento respectivo sea necesario, estos podrán celebrar convenios con el Estado para que éste, de manera directa o a través del organismo correspondiente, se haga cargo en forma temporal de alguna o varias de sus funciones en materia de movilidad o bien se presten o ejerzan coordinadamente por el Estado y el propio municipio.
+II. Autoridades Estatales y Municipales.- Las autoridades Estatales estarán facultadas para celebrar esos convenios con sus Municipios para convenir la asunción por parte de estas del ejercicio de sus funciones en materia de movilidad, la ejecución y operación de obras y la prestación de servicios públicos, acciones, obras y servicios en la materia, en los casos que el desarrollo económico y social lo haga necesario, en los términos de la legislación aplicable. En los casos que a juicio del ayuntamiento respectivo sea necesario, estos podrán celebrar convenios con el Estado para que éste, de manera directa o a través del organismo correspondiente, se haga cargo en forma temporal de alguna o varias de sus funciones en materia de movilidad o bien se presten o ejerzan coordinadamente por el Estado y el propio municipio.
 
-Autoridades Municipales.- Los Municipios, previo acuerdo entre sus ayuntamientos, podrán coordinarse y asociarse para la más eficaz prestación de los servicios, ejecución y operación de acciones, obras y servicios de movilidad o el mejor ejercicio de otras funciones relacionadas con la movilidad que les correspondan.
+III. Autoridades Municipales.- Los Municipios, previo acuerdo entre sus ayuntamientos, podrán coordinarse y asociarse para la más eficaz prestación de los servicios, ejecución y operación de acciones, obras y servicios de movilidad o el mejor ejercicio de otras funciones relacionadas con la movilidad que les correspondan.
 
 #### Capítulo II · GOBERNANZA DE LA MOVILIDAD
 
@@ -932,13 +932,13 @@ El Estado de Campeche y los Municipios, en coordinación con la Federación en l
 
 El Estado de Campeche y los municipios, en el ámbito de sus respectivas competencias, generarán los mecanismos de participación necesarios para, recoger las aspiraciones y demandas de la sociedad en materia de movilidad, con el objetivo de incorporarlas a los planes y los programas de planeación del territorio en sus distintas escalas, así como para la ejecución de la política de movilidad establecida en la presente Ley y participar en la toma de decisiones en materia de movilidad. Con el propósito tanto de estimular, así como de fortalecer la gobernanza en la elaboración, diseño y evaluación de las acciones de movilidad, se asegurará la participación de dependencias, Entidades, instituciones, organismos, sectores y ciudadanía interesada en la materia, en los siguientes órganos auxiliares de participación ciudadana y conformación plural:
 
-El Consejo Estatal de Ordenamiento Territorial y Desarrollo Urbano;
+I. El Consejo Estatal de Ordenamiento Territorial y Desarrollo Urbano;
 
-Los Consejos Metropolitanos y de Conurbaciones;
+II. Los Consejos Metropolitanos y de Conurbaciones;
 
-Los Consejos Municipales de Desarrollo Urbano;
+III. Los Consejos Municipales de Desarrollo Urbano;
 
-Las comisiones edilicias dentro de los respectivos Cabildos.
+IV. Las comisiones edilicias dentro de los respectivos Cabildos.
 
 En el ámbito de la Administración Pública del Estado, corresponde a la Secretaría de Gobierno, a la Secretaría de Modernización Administrativa e Innovación Gubernamental y a la Secretaría de Desarrollo Urbano, Movilidad y Obras Públicas, la operación de los Consejos señalados en las fracciones I y II; asimismo, dichos Consejos deberán crearse con base a los (sic) establecido en las leyes correspondientes y mediante la emisión del Acuerdo respectivo, en el cual se asegure la participación en materia de movilidad.
 
@@ -950,9 +950,9 @@ En todo momento será responsabilidad de las autoridades en la materia proveer i
 
 Toda persona tiene derecho a participar en la toma de decisiones en materia de movilidad. Las autoridades deberán garantizar la participación social efectiva a través de la consulta, la opinión y la deliberación con las personas y sus organizaciones, observatorios ciudadanos e instituciones, y sin menoscabo de lo señalado en la Ley de Planeación del Estado de Campeche y sus Municipios, para determinar las prioridades y los proyectos relacionados con los elementos de la movilidad, tales como:
 
-El ordenamiento territorial, el medio ambiente, el tránsito y el transporte;
+a) El ordenamiento territorial, el medio ambiente, el tránsito y el transporte;
 
-Seguimiento a la ejecución de obras, la evaluación de los programas y la operación y funcionamiento de infraestructura vial, servicios públicos y privados de transporte de personas, y de carga y distribución de bienes y su equipamiento auxiliar
+b) Seguimiento a la ejecución de obras, la evaluación de los programas y la operación y funcionamiento de infraestructura vial, servicios públicos y privados de transporte de personas, y de carga y distribución de bienes y su equipamiento auxiliar
 
 ###### Artículo 44.
 
@@ -980,11 +980,11 @@ Como parte del funcionamiento de los observatorios urbanos, con la asociación o
 
 El Estado de Campeche y los Municipios, en el ámbito de sus competencias, establecerán los instrumentos y mecanismos para garantizar el tránsito a la Movilidad, mediante:
 
-El diagnóstico, información, seguimiento y evaluación de las políticas y programas de Movilidad, incorporando entre otras, la perspectiva de género;
+I. El diagnóstico, información, seguimiento y evaluación de las políticas y programas de Movilidad, incorporando entre otras, la perspectiva de género;
 
-La gestión de instrumentos en la materia, tales como: cargos por congestión o restricciones de circulación en zonas determinadas; infraestructura peatonal, ciclista o de pacificación de tránsito; sistemas integrados de transporte; zonas de bajas o nulas emisiones; cargos y prohibiciones por estacionamientos en vía pública; estímulos a vehículos motorizados con baja o nula contaminación, entre otros, y
+II. La gestión de instrumentos en la materia, tales como: cargos por congestión o restricciones de circulación en zonas determinadas; infraestructura peatonal, ciclista o de pacificación de tránsito; sistemas integrados de transporte; zonas de bajas o nulas emisiones; cargos y prohibiciones por estacionamientos en vía pública; estímulos a vehículos motorizados con baja o nula contaminación, entre otros, y
 
-La priorización, congruencia y eficacia en las inversiones públicas, considerando el nivel de vulnerabilidad de usuarios, las externalidades que genera cada modo de transporte y su contribución a la productividad de la colectividad.
+III. La priorización, congruencia y eficacia en las inversiones públicas, considerando el nivel de vulnerabilidad de usuarios, las externalidades que genera cada modo de transporte y su contribución a la productividad de la colectividad.
 
 ###### Artículo 48.
 
@@ -1052,11 +1052,11 @@ Las autoridades Estatales y Municipales encargadas de la aplicación de la prese
 
 Coordinarse y ejecutar políticas, programas y acciones de promoción de una sana convivencia en las calles con el objetivo de:
 
-Asegurar el respeto a las personas peatonas, personas con discapacidad y que utilizan modos de transporte activo;
+a) Asegurar el respeto a las personas peatonas, personas con discapacidad y que utilizan modos de transporte activo;
 
-Prevenir conflictos de tránsito; desestimular el uso del automóvil particular; y,
+b) Prevenir conflictos de tránsito; desestimular el uso del automóvil particular; y,
 
-Promover el uso intensivo del transporte público y activo buscando la participación en la promoción de los beneficios de la movilidad más allá de las agendas personales, privadas y gubernamentales.
+c) Promover el uso intensivo del transporte público y activo buscando la participación en la promoción de los beneficios de la movilidad más allá de las agendas personales, privadas y gubernamentales.
 
 ###### Artículo 61.
 
@@ -1130,29 +1130,29 @@ La Secretaría de Desarrollo Urbano, Movilidad y Obras Públicas, así como las 
 
 Las Secretarías de Gobierno, de Desarrollo Urbano, Movilidad y Obras Públicas, de Protección y Seguridad Ciudadana y de Medio Ambiente, Biodiversidad, Cambio Climático y Energía, así como los Municipios, en el ámbito de sus competencias, podrán:
 
-Promover estrategias integradas de información para sensibilizar a las personas sobre los efectos negativos del tráfico motorizado particular.
+I. Promover estrategias integradas de información para sensibilizar a las personas sobre los efectos negativos del tráfico motorizado particular.
 
-Comunicar los efectos positivos de realizar desplazamientos a pie, en bicicleta, y en transporte público, incluidos los efectos para el medio ambiente y la salud.
+II. Comunicar los efectos positivos de realizar desplazamientos a pie, en bicicleta, y en transporte público, incluidos los efectos para el medio ambiente y la salud.
 
-Desarrollar programas de pacificación vial, protección a usuarios vulnerables y de creación de infraestructura segura.
+III. Desarrollar programas de pacificación vial, protección a usuarios vulnerables y de creación de infraestructura segura.
 
-Implementar sistemas de detección automática de infracciones incluyendo radares de velocidad y fotomultas.
+IV. Implementar sistemas de detección automática de infracciones incluyendo radares de velocidad y fotomultas.
 
-Aumentar la paz mental al transportarse o la disminución del estrés por medio de vehículos cómodos y seguros.
+V. Aumentar la paz mental al transportarse o la disminución del estrés por medio de vehículos cómodos y seguros.
 
-Impulsar campañas de promoción sobre medios de transporte sostenibles como el transporte público, modos de transporte activo, vehículos de bajas emisiones, uso compartido de vehículos, etc.
+VI. Impulsar campañas de promoción sobre medios de transporte sostenibles como el transporte público, modos de transporte activo, vehículos de bajas emisiones, uso compartido de vehículos, etc.
 
-Impulsar iniciativas civiles e incorporar a los ciudadanos en las conversaciones sobre asuntos de movilidad y procesos de planificación.
+VII. Impulsar iniciativas civiles e incorporar a los ciudadanos en las conversaciones sobre asuntos de movilidad y procesos de planificación.
 
-Desarrollar plataformas de aprendizaje electrónico para el público en general, escuelas o para empresas con el fin de informar sobre las posibilidades de utilizar vehículos limpios, el transporte público, etc. o cómo poner en marcha prácticas de gestión de la movilidad.
+VIII. Desarrollar plataformas de aprendizaje electrónico para el público en general, escuelas o para empresas con el fin de informar sobre las posibilidades de utilizar vehículos limpios, el transporte público, etc. o cómo poner en marcha prácticas de gestión de la movilidad.
 
-Promover cursos, seminarios y conferencias, con la participación de especialistas y académicos sobre temas de educación vial y movilidad, que generen el desarrollo de políticas sustentables e incluyentes, orientadas al peatón, la bicicleta y al transporte público, que incluyan con especial atención a los grupos históricamente vulnerados y fomenten el uso responsable del transporte particular en las ciudades y centros de población.
+IX. Promover cursos, seminarios y conferencias, con la participación de especialistas y académicos sobre temas de educación vial y movilidad, que generen el desarrollo de políticas sustentables e incluyentes, orientadas al peatón, la bicicleta y al transporte público, que incluyan con especial atención a los grupos históricamente vulnerados y fomenten el uso responsable del transporte particular en las ciudades y centros de población.
 
-Promover la realización de cursos de conducción ecológica para enseñar a los conductores a utilizar los vehículos motorizados de manera energéticamente eficiente.
+X. Promover la realización de cursos de conducción ecológica para enseñar a los conductores a utilizar los vehículos motorizados de manera energéticamente eficiente.
 
-Promover la elaboración de cortos televisivos o de radio y artículos periodísticos para promocionar la movilidad y sus beneficios.
+XI. Promover la elaboración de cortos televisivos o de radio y artículos periodísticos para promocionar la movilidad y sus beneficios.
 
-Llevar a cabo acciones para aumentar la percepción positiva sobre el transporte público.
+XII. Llevar a cabo acciones para aumentar la percepción positiva sobre el transporte público.
 
 ### Título SEXTO · DISPOSICIONES ARTICULADORAS DE LA MOVILIDAD
 
@@ -1162,11 +1162,11 @@ Llevar a cabo acciones para aumentar la percepción positiva sobre el transporte
 
 La Secretaría de Desarrollo Urbano, Movilidad y Obras Públicas, en coordinación con la Secretaría de Gobierno, la Secretaría de Medio Ambiente, Biodiversidad, Cambio Climático y Energía y la Secretaría de Modernización Administrativa e Innovación Gubernamental, junto con los Municipios del Estado, diseñarán y aprobarán el Programa Integral de Movilidad en tres escalas:
 
-Estatal
+a. Estatal
 
-Metropolitano
+b. Metropolitano
 
-Municipal
+c. Municipal
 
 Este Programa será el marco que establezca los objetivos, estrategias, acciones, metas e indicadores, pronóstico e impactos, así como mecanismos de evaluación para lograr la articulación de los distintos elementos de la movilidad y facilitar el acceso de la población a servicios, empleos y equipamientos, a través de desplazamientos de personas y bienes en condiciones de seguridad, sostenibilidad, inclusión y resiliencia.
 
@@ -1188,27 +1188,27 @@ Establecerá subprogramas y líneas programáticas en las que se especifiquen la
 
 Las políticas estipuladas en el Programa deberán:
 
-Procurar la accesibilidad universal de las personas, garantizando la máxima interconexión entre vialidades, medios de transporte, rutas y destinos, priorizando la movilidad peatonal y no motorizada;
+I. Procurar la accesibilidad universal de las personas, garantizando la máxima interconexión entre vialidades, medios de transporte, rutas y destinos, priorizando la movilidad peatonal y no motorizada;
 
-Fomentar la distribución equitativa del Espacio Público de vialidades que permita la máxima armonía entre los diferentes tipos de usuarios;
+II. Fomentar la distribución equitativa del Espacio Público de vialidades que permita la máxima armonía entre los diferentes tipos de usuarios;
 
-Promover los usos del suelo mixtos, la distribución jerárquica de equipamientos, favorecer una mayor flexibilidad en las alturas y densidades de las edificaciones y limitar la cantidad de cajones de estacionamiento en la vía pública y fuera de ella en las construcciones y estacionamientos públicos evitar la imposición de cajones de estacionamiento;
+III. Promover los usos del suelo mixtos, la distribución jerárquica de equipamientos, favorecer una mayor flexibilidad en las alturas y densidades de las edificaciones y limitar la cantidad de cajones de estacionamiento en la vía pública y fuera de ella en las construcciones y estacionamientos públicos evitar la imposición de cajones de estacionamiento;
 
-Promover la innovación tecnológica de punta, para almacenar, procesar y distribuir información que permita contar con nuevos sistemas, plataformas, aplicaciones y servicios tecnológicos que contribuyan a una gestión eficiente, así como a la reducción de las externalidades negativas en la materia;
+IV. Promover la innovación tecnológica de punta, para almacenar, procesar y distribuir información que permita contar con nuevos sistemas, plataformas, aplicaciones y servicios tecnológicos que contribuyan a una gestión eficiente, así como a la reducción de las externalidades negativas en la materia;
 
-Incrementar la oferta de opciones de servicios y modos de transporte integrados, a los diferentes grupos de usuarios, que proporcionen disponibilidad, velocidad, densidad y accesibilidad universal, que permitan reducir la dependencia del uso del automóvil particular, aquellas innovaciones tecnológicas que permitan el uso compartido del automóvil, el uso de la motocicleta y desarrollar nuevas alternativas al transporte público;
+V. Incrementar la oferta de opciones de servicios y modos de transporte integrados, a los diferentes grupos de usuarios, que proporcionen disponibilidad, velocidad, densidad y accesibilidad universal, que permitan reducir la dependencia del uso del automóvil particular, aquellas innovaciones tecnológicas que permitan el uso compartido del automóvil, el uso de la motocicleta y desarrollar nuevas alternativas al transporte público;
 
-Implementar políticas y acciones de movilidad residencial que faciliten la venta, renta, o intercambio de inmuebles, para una mejor interrelación entre el lugar de vivienda, el empleo y demás satisfactores urbanos, tendientes a disminuir la distancia y frecuencia de los traslados y hacerlos más eficientes;
+VI. Implementar políticas y acciones de movilidad residencial que faciliten la venta, renta, o intercambio de inmuebles, para una mejor interrelación entre el lugar de vivienda, el empleo y demás satisfactores urbanos, tendientes a disminuir la distancia y frecuencia de los traslados y hacerlos más eficientes;
 
-Establecer políticas, planes y programas para la prevención de accidentes y el Mejoramiento de la infraestructura vial y de Movilidad;
+VII. Establecer políticas, planes y programas para la prevención de accidentes y el Mejoramiento de la infraestructura vial y de Movilidad;
 
-Promover el acceso de mujeres y niñas a espacios públicos y transporte de calidad, seguro y eficiente, incluyendo acciones para eliminar la violencia basada en género y el acoso sexual;
+VIII. Promover el acceso de mujeres y niñas a espacios públicos y transporte de calidad, seguro y eficiente, incluyendo acciones para eliminar la violencia basada en género y el acoso sexual;
 
-Aumentar el número de opciones de servicios y modos de transporte, por medio del asesoramiento de mecanismos para el financiamiento de la operación del transporte público;
+IX. Aumentar el número de opciones de servicios y modos de transporte, por medio del asesoramiento de mecanismos para el financiamiento de la operación del transporte público;
 
-Establecer políticas, planes y programas para la prevención de accidentes automovilísticos, que desincentiven el uso de los teléfonos celulares al conducir, o manejar bajo el influjo del alcohol o cualquier droga, psicotrópico o estupefaciente, y
+X. Establecer políticas, planes y programas para la prevención de accidentes automovilísticos, que desincentiven el uso de los teléfonos celulares al conducir, o manejar bajo el influjo del alcohol o cualquier droga, psicotrópico o estupefaciente, y
 
-Promover políticas que integren al transporte de carga y fomenten la movilidad institucional, entendida esta última, como aquella realizada por el sector público y privado o instituciones académicas orientadas a racionalizar el uso del automóvil entre quienes acuden a sus instalaciones, incluyendo sistemas de auto compartido, transporte público privado, fomento al uso de la bicicleta, redistribución de acuerdo a su residencia y todo tipo de innovación en el sector privado encaminada a dichos fines.
+XI. Promover políticas que integren al transporte de carga y fomenten la movilidad institucional, entendida esta última, como aquella realizada por el sector público y privado o instituciones académicas orientadas a racionalizar el uso del automóvil entre quienes acuden a sus instalaciones, incluyendo sistemas de auto compartido, transporte público privado, fomento al uso de la bicicleta, redistribución de acuerdo a su residencia y todo tipo de innovación en el sector privado encaminada a dichos fines.
 
 #### Capítulo II · ORDENAMIENTO TERRITORIAL DE LOS ASENTAMIENTOS HUMANOS Y MOVILIDAD
 
@@ -1216,21 +1216,21 @@ Promover políticas que integren al transporte de carga y fomenten la movilidad 
 
 Las autoridades Estatales y Municipales, en el ámbito de sus respectivas competencias, deberán:
 
-Promover, impulsar, y fomentar el uso de vehículos limpios, no motorizados y/o eficientes, sistemas con tecnologías sustentables, así como el uso de otros medios de transporte amigables con el medio ambiente, utilizando los avances científicos y tecnológicos;
+I. Promover, impulsar, y fomentar el uso de vehículos limpios, no motorizados y/o eficientes, sistemas con tecnologías sustentables, así como el uso de otros medios de transporte amigables con el medio ambiente, utilizando los avances científicos y tecnológicos;
 
-Elaborar los estudios necesarios para el diseño y ejecución de acciones de movilidad y marco normativo de operación, conducentes a incentivar la circulación de vehículos limpios y eficientes, con las adecuaciones de la infraestructura vial y el equipamiento auxiliar que esto implique;
+II. Elaborar los estudios necesarios para el diseño y ejecución de acciones de movilidad y marco normativo de operación, conducentes a incentivar la circulación de vehículos limpios y eficientes, con las adecuaciones de la infraestructura vial y el equipamiento auxiliar que esto implique;
 
-Establecer un programa de financiamiento para aquéllos que adquieran tecnologías sustentables o accesorios que favorezcan la reducción de emisiones contaminantes de sus unidades de transporte;
+III. Establecer un programa de financiamiento para aquéllos que adquieran tecnologías sustentables o accesorios que favorezcan la reducción de emisiones contaminantes de sus unidades de transporte;
 
-Establecer políticas que estimulen el uso racional del automóvil particular y planificar alternativas de transporte de mayor capacidad y/o no motorizada, así como establecer zonas de movilidad sustentable a efecto de reducir las externalidades negativas de su uso;
+IV. Establecer políticas que estimulen el uso racional del automóvil particular y planificar alternativas de transporte de mayor capacidad y/o no motorizada, así como establecer zonas de movilidad sustentable a efecto de reducir las externalidades negativas de su uso;
 
-Realizar acciones para la densificación, consolidación urbana y uso eficiente del territorio, con espacios públicos seguros y de calidad, como eje articulador;
+V. Realizar acciones para la densificación, consolidación urbana y uso eficiente del territorio, con espacios públicos seguros y de calidad, como eje articulador;
 
-Promover los Usos del suelo mixtos, la distribución jerárquica de equipamientos, favorecer una mayor flexibilidad en las alturas y densidades de las edificaciones;
+VI. Promover los Usos del suelo mixtos, la distribución jerárquica de equipamientos, favorecer una mayor flexibilidad en las alturas y densidades de las edificaciones;
 
-Implementar políticas y acciones de movilidad residencial que faciliten la venta, renta, o intercambio de inmuebles, para una mejor interrelación entre el lugar de vivienda, el empleo y demás satisfactores urbanos, tendientes a disminuir la distancia y frecuencia de los traslados y hacerlos más eficientes;
+VII. Implementar políticas y acciones de movilidad residencial que faciliten la venta, renta, o intercambio de inmuebles, para una mejor interrelación entre el lugar de vivienda, el empleo y demás satisfactores urbanos, tendientes a disminuir la distancia y frecuencia de los traslados y hacerlos más eficientes;
 
-Las demás que se establezcan en las leyes generales y Estatales en materia de asentamientos humanos, desarrollo urbano, ordenamiento territorial y movilidad.
+VIII. Las demás que se establezcan en las leyes generales y Estatales en materia de asentamientos humanos, desarrollo urbano, ordenamiento territorial y movilidad.
 
 ###### Artículo 79.
 
@@ -1240,13 +1240,13 @@ En los Reglamentos o instrumentos jurídicos que deriven de la presente Ley, se 
 
 En materia de movilidad, el uso, aprovechamiento y custodia del Espacio Público se sujetará a lo siguiente:
 
-Prevalecerá el interés general sobre el particular;
+I. Prevalecerá el interés general sobre el particular;
 
-Se deberá promover la equidad en su uso y disfrute;
+II. Se deberá promover la equidad en su uso y disfrute;
 
-Se deberá asegurar la accesibilidad universal y libre circulación de todas las personas, promoviendo espacios públicos que sirvan como transición y conexión entre barrios y fomenten la pluralidad y la cohesión social;
+III. Se deberá asegurar la accesibilidad universal y libre circulación de todas las personas, promoviendo espacios públicos que sirvan como transición y conexión entre barrios y fomenten la pluralidad y la cohesión social;
 
-Se promoverá la creación, recuperación, mantenimiento y defensa del Espacio Público para la movilidad.
+IV. Se promoverá la creación, recuperación, mantenimiento y defensa del Espacio Público para la movilidad.
 
 De conformidad con la legislación local en la materia, se efectuarán las donaciones y cesiones correspondientes a vías públicas locales, equipamientos y espacios públicos que se requieran para el desarrollo y buen funcionamiento de los Centros de Población, en favor del Estado o de los Municipios, en localización, superficie y proporción adecuadas, así como, para asegurar la factibilidad, sustentabilidad y prestación de los servicios públicos, el diseño y construcción de una red de vialidades primarias, como partes de una retícula, que faciliten la conectividad, la movilidad y el desarrollo de infraestructura.
 
@@ -1270,19 +1270,19 @@ En todo instrumento jurídico que derive de la presente Ley, se promoverá la as
 
 En el ámbito de sus respectivas competencias, los Reglamentos, instrumentos jurídicos, así como los Programas que deriven de la presente Ley, deberán contener:
 
-Mecanismos que propicien una movilidad sostenible con base en la protección ambiental;
+I. Mecanismos que propicien una movilidad sostenible con base en la protección ambiental;
 
-Comprender criterios de eficiencia energética y mitigación de emisiones directas e indirectas, generadas por los desplazamientos y servicios requeridos por la población;
+II. Comprender criterios de eficiencia energética y mitigación de emisiones directas e indirectas, generadas por los desplazamientos y servicios requeridos por la población;
 
-El impacto de la movilidad en la preservación y restauración del equilibrio ecológico, el aprovechamiento sustentable de los recursos naturales y la protección al ambiente, incluyendo la calidad del aire y la protección de la atmósfera;
+III. El impacto de la movilidad en la preservación y restauración del equilibrio ecológico, el aprovechamiento sustentable de los recursos naturales y la protección al ambiente, incluyendo la calidad del aire y la protección de la atmósfera;
 
-Disposiciones que deberán cumplir los vehículos motorizados que cuenten con registro en el Estado en materia de protección al medio ambiente;
+IV. Disposiciones que deberán cumplir los vehículos motorizados que cuenten con registro en el Estado en materia de protección al medio ambiente;
 
-La promoción del uso de tecnologías sustentables en las unidades que prestan el servicio de transporte público de pasajeros y carga;
+V. La promoción del uso de tecnologías sustentables en las unidades que prestan el servicio de transporte público de pasajeros y carga;
 
-El fomento para el uso de vehículos limpios, activos y/o eficientes, sistemas con tecnologías sustentables, así como el uso de otros modos de transporte amigables con el medio ambiente, utilizando los avances científicos y tecnológicos; y
+VI. El fomento para el uso de vehículos limpios, activos y/o eficientes, sistemas con tecnologías sustentables, así como el uso de otros modos de transporte amigables con el medio ambiente, utilizando los avances científicos y tecnológicos; y
 
-Establecimiento de mecanismos para la ejecución de acciones de movilidad para la mitigación y adaptación al cambio climático.
+VII. Establecimiento de mecanismos para la ejecución de acciones de movilidad para la mitigación y adaptación al cambio climático.
 
 ###### Artículo 85.
 
@@ -1298,9 +1298,9 @@ En el Reglamento o instrumento jurídico respectivo, el Ejecutivo del Estado deb
 
 El servicio público de tránsito se proporciona en los caminos, puentes y vías públicas o privadas que están abiertas al público, de jurisdicción Estatal y Municipal.
 
-Son de jurisdicción Estatal las vías públicas que atraviesen los límites de dos o más Municipios, las que entronquen con alguna vía de jurisdicción Federal, las que en su totalidad o en su mayor parte sean construidas por el Estado con fondos Estatales o mediante concesión Estatal a particulares o municipios.
+I. Son de jurisdicción Estatal las vías públicas que atraviesen los límites de dos o más Municipios, las que entronquen con alguna vía de jurisdicción Federal, las que en su totalidad o en su mayor parte sean construidas por el Estado con fondos Estatales o mediante concesión Estatal a particulares o municipios.
 
-Son de jurisdicción Municipal las vías públicas dentro de los límites de las localidades, poblaciones y ciudades comprendidas en el territorio del Municipio, así como los caminos y demás vías que no atraviesen los límites de dos o más Municipios.
+II. Son de jurisdicción Municipal las vías públicas dentro de los límites de las localidades, poblaciones y ciudades comprendidas en el territorio del Municipio, así como los caminos y demás vías que no atraviesen los límites de dos o más Municipios.
 
 En caso de duda respecto a la jurisdicción de alguna vía pública, las autoridades Estatales y Municipales en materia de tránsito y vialidad determinarán de manera conjunta los límites correspondientes con base a los convenios que para tal efecto celebren.
 
@@ -1328,19 +1328,19 @@ En las vías de jurisdicción Estatal, el servicio público de tránsito y su vi
 
 Los Convenios que celebren el Estado y el H. Ayuntamiento del Municipio que corresponda deberán contener, como mínimo, lo siguiente:
 
-El o los objetivos del mismo;
+I. El o los objetivos del mismo;
 
-La forma, los mecanismos de coordinación y grados de participación que se asumirán para la prestación del servicio público para el ejercicio conjunto, o cuando el Estado asuma en su totalidad la prestación del servicio, de manera temporal, los mecanismos de comunicación entre el Estado y el Municipio;
+II. La forma, los mecanismos de coordinación y grados de participación que se asumirán para la prestación del servicio público para el ejercicio conjunto, o cuando el Estado asuma en su totalidad la prestación del servicio, de manera temporal, los mecanismos de comunicación entre el Estado y el Municipio;
 
-Cuando el Estado asuma la totalidad de la prestación del servicio público de tránsito, éste se hará cargo del mantenimiento y preservación de la señalización vial y semáforos; en el caso del ejercicio coordinado entre Estado y Municipio se especificará la participación que cada uno tenga en tales actividades;
+III. Cuando el Estado asuma la totalidad de la prestación del servicio público de tránsito, éste se hará cargo del mantenimiento y preservación de la señalización vial y semáforos; en el caso del ejercicio coordinado entre Estado y Municipio se especificará la participación que cada uno tenga en tales actividades;
 
-Si el Estado es quien prestará en su totalidad el servicio público de tránsito, la especificación que corresponderá al Estado (sic) el cien por ciento de la recaudación de los derechos de la prestación del servicio público de tránsito, así como de lo recaudado por las multas e infracciones, de conformidad con la Ley de Hacienda de los Municipios del Estado de Campeche; en caso del ejercicio coordinado entre Estado y Municipio respecto a la prestación del servicio, se especificará la participación que le corresponderá a cada uno, dependiendo de la forma de coordinación pactada;
+IV. Si el Estado es quien prestará en su totalidad el servicio público de tránsito, la especificación que corresponderá al Estado (sic) el cien por ciento de la recaudación de los derechos de la prestación del servicio público de tránsito, así como de lo recaudado por las multas e infracciones, de conformidad con la Ley de Hacienda de los Municipios del Estado de Campeche; en caso del ejercicio coordinado entre Estado y Municipio respecto a la prestación del servicio, se especificará la participación que le corresponderá a cada uno, dependiendo de la forma de coordinación pactada;
 
-Los supuestos de terminación anticipada y recisión;
+V. Los supuestos de terminación anticipada y recisión;
 
-La vigencia del Convenio; en caso de que éste tenga una duración hasta el término del período Constitucional Municipal, se prorrogará por 30 días posteriores a la conclusión de la administración Municipal; y
+VI. La vigencia del Convenio; en caso de que éste tenga una duración hasta el término del período Constitucional Municipal, se prorrogará por 30 días posteriores a la conclusión de la administración Municipal; y
 
-Las demás condiciones y especificaciones que resulten necesarias para el desempeño de la prestación del servicio público que se asuma o para el ejercicio coordinado de la misma.
+VII. Las demás condiciones y especificaciones que resulten necesarias para el desempeño de la prestación del servicio público que se asuma o para el ejercicio coordinado de la misma.
 
 Para que los Convenios citados en el presente artículo surtan efectos frente a terceros, deberán publicarse en el Periódico Oficial del Estado de Campeche.
 
@@ -1360,23 +1360,23 @@ La Red vial deberá permitir, por un lado, la circulación segura y eficiente de
 
 Se realizará la jerarquización y clasificación funcional (sic) la red vial propiciando la organización de su estructura, considerando:
 
-La función de la vialidad, es decir el tipo de tránsito que permite;
+I. La función de la vialidad, es decir el tipo de tránsito que permite;
 
-La forma de la vialidad, considerando sus características físicas, geométricas, señalización y las de la red vial en su conjunto;
+II. La forma de la vialidad, considerando sus características físicas, geométricas, señalización y las de la red vial en su conjunto;
 
-El uso de la vialidad, en relación con los usos de suelo colindantes; y
+III. El uso de la vialidad, en relación con los usos de suelo colindantes; y
 
-En nivel de habitabilidad-movilidad, su nivel de servicio y operación vial.
+IV. En nivel de habitabilidad-movilidad, su nivel de servicio y operación vial.
 
 La jerarquización y clasificación funcional de la red vial deberá facilitar el acceso y la habitabilidad, unir los distintos sectores de la ciudad asegurando la movilidad eficiente (sic) conexión entre la ciudad; así como con la red Estatal y nacional de carreteras.
 
 Conforme a lo anterior, las vialidades que conforman la red vial en un centro de población se deberán clasificar en:
 
-Vialidades primarias, en las que se incluyen las vías de acceso controlado y arterias;
+I. Vialidades primarias, en las que se incluyen las vías de acceso controlado y arterias;
 
-Vialidades secundarias, considerando las calles colectoras; y
+II. Vialidades secundarias, considerando las calles colectoras; y
 
-Vialidades terciarias, incluyendo las calles locales.
+III. Vialidades terciarias, incluyendo las calles locales.
 
 ###### Artículo 96.
 
@@ -1502,23 +1502,23 @@ También, se incluirá la posibilidad de ser donante de órganos a través de su
 
 Las autoridades Estatales y Municipales, en el ámbito de sus respectivas competencias, deberán:
 
-Crear Áreas o zonas peatonales exclusivas, así como aquellas de uso multimodal o las que por sus características así lo requieran;
+I. Crear Áreas o zonas peatonales exclusivas, así como aquellas de uso multimodal o las que por sus características así lo requieran;
 
-Coordinar la red de ciclovías para garantizar su conectividad;
+II. Coordinar la red de ciclovías para garantizar su conectividad;
 
-Promover Calles, vías y carriles preferentes, confinados o exclusivos para el transporte público, así como paraderos y paradas para los usuarios del transporte;
+III. Promover Calles, vías y carriles preferentes, confinados o exclusivos para el transporte público, así como paraderos y paradas para los usuarios del transporte;
 
-Asignar, modificar o retirar zonas de estacionamiento en vías públicas y privadas, o privadas con acceso al público;
+IV. Asignar, modificar o retirar zonas de estacionamiento en vías públicas y privadas, o privadas con acceso al público;
 
 *REFORMADA, P.O. 18 DE JUNIO DE 2026*
 
-Crear áreas de estacionamiento exclusivas para el uso de personas con discapacidad en vías públicas y privadas, o privadas con acceso al público.
+V. Crear áreas de estacionamiento exclusivas para el uso de personas con discapacidad en vías públicas y privadas, o privadas con acceso al público.
 
 El acceso y utilización de dichos espacios se acreditará mediante los medios de identificación, distintivos, placas o mecanismos oficialmente reconocidos por las autoridades competentes, procurando su homologación y reconocimiento en todo el territorio estatal, en términos del marco normativo aplicable;
 
-Fomentar las condiciones de la movilidad en áreas específicas en cuanto a sentidos de circulación, accesos controlados o selectivos; y
+VI. Fomentar las condiciones de la movilidad en áreas específicas en cuanto a sentidos de circulación, accesos controlados o selectivos; y
 
-Instalar, autorizar o retirar de (sic) topes fijos o móviles, reductores de velocidad, o señalamientos viales.
+VII. Instalar, autorizar o retirar de (sic) topes fijos o móviles, reductores de velocidad, o señalamientos viales.
 
 ###### Artículo 117.
 
@@ -1538,13 +1538,13 @@ Las licencias de conducción, expedidas en otro país, que se encuentren vigente
 
 El Sistema de movilidad integrada (SMI) es el conjunto de servicios y componentes de movilidad y transporte público de pasajeros que están articulados de manera física, operacional, informativa, de imagen y que tienen un mismo medio de pago; el cual integra tanto a los elementos y servicios contratados, así como los proporcionados por el Estado por medio de sus instancias del sector central y paraestatal.
 
-Con el Sistema de Movilidad Integrada se planifica, regula y gestiona la movilidad de las personas y bienes considerando los componentes: territorial y urbano, vial, tránsito, infraestructura, servicios, operación, control, tecnología, entre otros.
+I. Con el Sistema de Movilidad Integrada se planifica, regula y gestiona la movilidad de las personas y bienes considerando los componentes: territorial y urbano, vial, tránsito, infraestructura, servicios, operación, control, tecnología, entre otros.
 
-El SMI implementará estrategias de movilidad urbana, interurbana, rural e insular sostenible a mediano y largo plazo, incentivando el uso del transporte público, vehículos no motorizados, vehículos no contaminantes y otros modos de movilidad de alta eficiencia energética, cuando el entorno lo permita y bajo un enfoque sistémico.
+II. El SMI implementará estrategias de movilidad urbana, interurbana, rural e insular sostenible a mediano y largo plazo, incentivando el uso del transporte público, vehículos no motorizados, vehículos no contaminantes y otros modos de movilidad de alta eficiencia energética, cuando el entorno lo permita y bajo un enfoque sistémico.
 
-Con el objeto de facilitar y promover la intermodalidad en el SMI, las autoridades correspondientes, tomarán las medidas necesarias para articular los sistemas de bicicleta pública y demás servicios de movilidad activa o asistida, así como de la bicicleta particular, a través de la implementación de biciestacionamientos, estacionamientos masivos de bicicletas, implementación de portabicicletas en unidades de transporte público y facilidades de ingreso con bicicleta al Sistema de Movilidad Integrado.
+III. Con el objeto de facilitar y promover la intermodalidad en el SMI, las autoridades correspondientes, tomarán las medidas necesarias para articular los sistemas de bicicleta pública y demás servicios de movilidad activa o asistida, así como de la bicicleta particular, a través de la implementación de biciestacionamientos, estacionamientos masivos de bicicletas, implementación de portabicicletas en unidades de transporte público y facilidades de ingreso con bicicleta al Sistema de Movilidad Integrado.
 
-El estado podrá establecer en el SMI los requerimientos técnicos y tecnológicos, los mecanismos legales, institucionales, financieros y administrativos, así como los esquemas de incentivos fiscales, económicos y comerciales que permitan impulsar la implementación y operación de infraestructura, servicios y sistemas de movilidad eléctrica como alternativa sostenible y eficiente.
+IV. El estado podrá establecer en el SMI los requerimientos técnicos y tecnológicos, los mecanismos legales, institucionales, financieros y administrativos, así como los esquemas de incentivos fiscales, económicos y comerciales que permitan impulsar la implementación y operación de infraestructura, servicios y sistemas de movilidad eléctrica como alternativa sostenible y eficiente.
 
 ###### Artículo 120.
 
@@ -1556,11 +1556,11 @@ Para la determinación de la estrategia de gestión de la demanda, el estado pod
 
 Los elementos que integran el componente territorial y urbano son:
 
-Planeación urbana
+A) Planeación urbana
 
 En la estructuración/integración del Sistema de Movilidad Integrada del estado, se considerará el factor de planeación urbana consistente en el proceso de análisis de la situación actual y previsión de escenarios futuros del desarrollo de los asentamientos humanos; identificando específicamente las problemáticas de los territorios, los requerimientos urbanos, las tasas de expansión, las prioridades, y los elementos de sustentabilidad y equidad, entre otros.
 
-Logística del territorio
+B) Logística del territorio
 
 Además, deberá considerarse la logística territorial en la que se identifiquen los nodos de transporte desde una perspectiva micro y macro; los servicios de transporte público y de carga prevalecientes; la inter y multimodalidad; las actividades económicas y sociales preponderantes; entre otros.
 
@@ -1568,15 +1568,15 @@ Además, deberá considerarse la logística territorial en la que se identifique
 
 Los elementos que integran el componente vial son:
 
-Infraestructura vial.
+A) Infraestructura vial.
 
 La infraestructura vial considerará en todos los casos elementos inherentes como son: banquetas y espacios de circulación peatonal y ciclista, así como los carriles de circulación vehicular y estacionamiento; además de elementos incorporados como infraestructura tecnológica eléctrica, mobiliario, áreas verdes y señalización.
 
-Equipamiento vial.
+B) Equipamiento vial.
 
 El componente de equipamiento vial deberá considerar la señalización vertical, la señalización horizontal, la señalización de obras, los elementos de balizamiento, los elementos de contención vehicular y los reductores de velocidad; entre otros.
 
-Operación vial
+C) Operación vial
 
 Asimismo, deberá contemplarse la operación vial como parte del Sistema de Movilidad Integrada, la cual se compone de las actividades a través de las cuales se interviene la vía, como son el cuidado y vigilancia de los elementos confortantes de la vía incluyendo la preservación de la integridad física del Derecho de Vía, el control de cargas y pesos vehiculares, los servicios complementarios, medidas de seguridad vial, así como la prevención y atención de emergencias viales.
 
@@ -1584,9 +1584,9 @@ Asimismo, deberá contemplarse la operación vial como parte del Sistema de Movi
 
 El componente del transporte se clasifica en:
 
-La movilidad en el Estado se clasifica en:
+I) La movilidad en el Estado se clasifica en:
 
-Movilidad No Motorizada y Activa
+A) Movilidad No Motorizada y Activa
 
 1\. Peatones
 
@@ -1594,75 +1594,75 @@ Movilidad No Motorizada y Activa
 
 3\. Bicitaxis
 
-Movilidad Motorizada
+B) Movilidad Motorizada
 
-Transporte de pasajeros
+I. Transporte de pasajeros
 
 *REFORMADO [N. DE E. CON SUS INCISOS], P.O. 26 DE DICIEMBRE DE 2024*
 
 1\. Público
 
-Masivo;
+a) Masivo;
 
-Colectivo;
+b) Colectivo;
 
-Individual; y
+c) Individual; y
 
-Mototaxi
+d) Mototaxi
 
 2\. Mercantil:
 
-Escolar;
+a) Escolar;
 
-De personal;
+b) De personal;
 
-Turístico; y
+c) Turístico; y
 
-Especializado en todas sus modalidades.
+d) Especializado en todas sus modalidades.
 
 3\. Privado:
 
-Escolar;
+a) Escolar;
 
-De personal;
+b) De personal;
 
-Turístico;
+c) Turístico;
 
-Especializado en todas sus modalidades; y
+d) Especializado en todas sus modalidades; y
 
-Seguridad Privada.
+e) Seguridad Privada.
 
 4\. Particular o privado
 
-Transporte de carga
+II. Transporte de carga
 
 1\. Público:
 
-Carga en general; y
+a) Carga en general; y
 
-Grúas de arrastre o salvamento.
+b) Grúas de arrastre o salvamento.
 
 2\. Mercantil:
 
-De valores y mensajería;
+a) De valores y mensajería;
 
-Carga de sustancias tóxicas o peligrosas;
+b) Carga de sustancias tóxicas o peligrosas;
 
-Grúas de arrastre o salvamento; y
+c) Grúas de arrastre o salvamento; y
 
-Carga especializada en todas sus modalidades.
+d) Carga especializada en todas sus modalidades.
 
 3\. Privado:
 
-Para el servicio de una negociación o empresa;
+a) Para el servicio de una negociación o empresa;
 
-De valores y mensajería;
+b) De valores y mensajería;
 
-Carga de sustancias tóxicas o peligrosas;
+c) Carga de sustancias tóxicas o peligrosas;
 
-Grúas de arrastre o salvamento; y
+d) Grúas de arrastre o salvamento; y
 
-Carga especializada en todas sus modalidades.
+e) Carga especializada en todas sus modalidades.
 
 4\. Particular o privado.
 
@@ -1684,7 +1684,7 @@ El cambio de un modo de transporte urbano a otro, que realiza una persona para c
 
 El objetivo principal del reparto modal es ofrecer a las personas usuarias acceso, disponibilidad, velocidad, densidad y efectividad de los servicios y modos de transporte con que cuenta la Entidad.
 
-Equipamiento auxiliar.
+V) Equipamiento auxiliar.
 
 El equipamiento auxiliar se conforma de los accesorios directos e indirectos que resulten complementarios a la prestación del servicio de transporte público de pasajeros y de carga, que sean susceptibles de permiso o autorización por parte de la autoridad de la movilidad.
 
@@ -1698,7 +1698,7 @@ En el caso del cobro tarifario por medio de los sistemas de recaudo basados ente
 
 *ADICIONADA [N. DE E. CON LOS PÁRRAFOS QUE LA INTEGRAN], P.O. 8 DE JUNIO DE 2026*
 
-Movilidad personal eléctrica.
+VII. Movilidad personal eléctrica.
 
 Aquella que se realiza mediante dispositivos o vehículos de transporte individual asistidos por motor eléctrico o tecnología similar, tales como scooters eléctricos, patinetas o bicicletas asistidas.
 
@@ -1712,9 +1712,9 @@ Asimismo, se prohíbe la circulación de estos vehículos sobre aceras, banqueta
 
 La gestión operativa del SMI será la siguiente:
 
-Sistema.
+A) Sistema.
 
-Componentes de integración
+i) Componentes de integración
 
 Los componentes de integración que sirven de base para la gestión operativa del Sistema de Movilidad Integrada son:
 
@@ -1748,11 +1748,11 @@ Asimismo, el SMI deberá contar con un mecanismo de información a las personas 
 
 5\. Conocer el estado de funcionamiento del sistema de movilidad, así como la disponibilidad de los servicios auxiliares al transporte.
 
-Vehículos
+B) Vehículos
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2024*
 
-Tipología.
+i) Tipología.
 
 Con el propósito de definir la mejor oferta de servicios y las condiciones de calidad de servicio a las personas usuarias, se definirá mediante reglas / lineamientos / normas técnicas, la tipología vehicular que se utilizará en el territorio del Estado, para cada modo de transporte urbano o servicio de movilidad; en cuyo caso se especificarán las características físicas, mecánicas y tecnológicas de los vehículos disponibles en el mercado.
 
@@ -1760,9 +1760,9 @@ ii) Criterios sustentables.
 
 Los prestadores de los servicios de transporte público podrán contar, de ser económicamente viable, con un parque vehicular integrado por unidades con tecnología verde, que incluya tanto el parque vehicular en servicio y la reserva técnica para cubrir el mantenimiento y contingencias. Las especificaciones técnicas/tecnológicas en materia de sustentabilidad/eficiencia energética/emisiones/etc., se especificarán en los títulos de concesión respectivos y deberán cumplir con las disposiciones técnicas que al efecto se emitan.
 
-Operadores del transporte urbano.
+C) Operadores del transporte urbano.
 
-Programación de los servicios.
+i) Programación de los servicios.
 
 Con el propósito de optimizar los tiempos de los desplazamientos, la programación que efectúen los prestadores de los servicios de movilidad del Sistema de Movilidad Integrada, deberá responder a las necesidades dinámicas de la distribución de la demanda de los servicios, considerando el factor de interconectividad y la conducta de los usuarios; lo cual resulte en una disminución de viajes y en una reducción del intercambio modal.
 
@@ -1816,29 +1816,29 @@ Para los efectos de esta se Ley, se establecerán los criterios para prestar el 
 
 El Servicio de Transporte, en razón de sus usuarios, se clasifica en:
 
-Servicio de Transporte Público: Es el que se encuentra a cargo del Estado, para satisfacer la necesidad de transporte accesible e incluyente de personas o de carga en todas sus modalidades, a cambio de un precio o tarifa, que puede ser prestado por terceros mediante concesión o permiso otorgado por el Estado.
+I. Servicio de Transporte Público: Es el que se encuentra a cargo del Estado, para satisfacer la necesidad de transporte accesible e incluyente de personas o de carga en todas sus modalidades, a cambio de un precio o tarifa, que puede ser prestado por terceros mediante concesión o permiso otorgado por el Estado.
 
-Servicios de Transporte Privado: Se refiere al que se realiza para satisfacer la necesidad de transporte de personas o de carga en todas sus modalidades que se ofrece a través de permisos otorgados a partir de una serie de requisitos de carácter técnico, financiero y de seguridad.
+II. Servicios de Transporte Privado: Se refiere al que se realiza para satisfacer la necesidad de transporte de personas o de carga en todas sus modalidades que se ofrece a través de permisos otorgados a partir de una serie de requisitos de carácter técnico, financiero y de seguridad.
 
 El Servicio de Transporte, en razón de su objeto, tendrá las siguientes modalidades:
 
-Pasajeros; para trasladar en lo individual o de manera colectiva a personas.
+I. Pasajeros; para trasladar en lo individual o de manera colectiva a personas.
 
-Carga; para transportar bienes y mercancías.
+II. Carga; para transportar bienes y mercancías.
 
-Mixto; para trasladar pasajeros y carga.
+III. Mixto; para trasladar pasajeros y carga.
 
 El Reglamento de Transporte, establecerá las disposiciones para regular la prestación del servicio de transporte en cualquiera de las modalidades antes señaladas, conforme a lo dispuesto en esta Ley.
 
 El servicio de transporte puede prestarse en las siguientes dimensiones geográficas:
 
-Urbano: Se da al interior de las ciudades.
+I. Urbano: Se da al interior de las ciudades.
 
-Metropolitano: Se realiza entre las ciudades y sus áreas suburbanas.
+II. Metropolitano: Se realiza entre las ciudades y sus áreas suburbanas.
 
-Interurbano: Tiene como origen y destino de los viajes, a las ciudades.
+III. Interurbano: Tiene como origen y destino de los viajes, a las ciudades.
 
-Rural: Se realiza entre zonas rurales, aunque el destino final sea una ciudad.
+IV. Rural: Se realiza entre zonas rurales, aunque el destino final sea una ciudad.
 
 El Estado y los Municipios, en el ámbito de sus respectivas competencias, realizarán las acciones necesarias para propiciar la integración, desarrollo y operación del transporte en las distintas modalidades para prestar el servicio a nivel urbano, metropolitano, interurbano y rural, propiciando la celebración de convenios de coordinación entre el Estado con la Federación, otras Entidades y Municipios, en los términos de (sic) que lo permita la legislación correspondiente.
 
@@ -1848,7 +1848,7 @@ Se deberán considerar las disposiciones que se contengan en dichos instrumentos
 
 El servicio de transporte de pasajeros puede prestarse en cualquiera de las siguientes modalidades:
 
-Servicio Público General:
+I. Servicio Público General:
 
 A. Autobús o Colectivo;
 
@@ -1860,11 +1860,11 @@ C. BRT;
 
 D. DRT.
 
-Servicio Público Especial:
+II. Servicio Público Especial:
 
 A. Mototaxis;
 
-Servicio Mercantil:
+III. Servicio Mercantil:
 
 A. Escolar;
 
@@ -1872,7 +1872,7 @@ B. De personal; y
 
 C. Especializado, el que como tal determine el Reglamento.
 
-Servicio Privado:
+IV. Servicio Privado:
 
 A. Escolar;
 
@@ -1880,19 +1880,19 @@ B. De personal; y
 
 C. Especializado, el que como tal determine el Reglamento.
 
-Servicio Particular.
+V. Servicio Particular.
 
 ###### Artículo 130.
 
 El servicio de transporte de carga puede prestarse en cualquiera de las siguientes modalidades:
 
-Servicio Público:
+I. Servicio Público:
 
 A. Carga en general; y
 
 B. Grúas de arrastre y/o salvamento.
 
-Servicio Mercantil:
+II. Servicio Mercantil:
 
 A. De valores o mensajería;
 
@@ -1902,7 +1902,7 @@ C. Grúas de arrastre; y
 
 D. Carga especializada, la que como tal determine el Reglamento;
 
-Servicio Privado:
+III. Servicio Privado:
 
 A. De valores o mensajería;
 
@@ -1914,7 +1914,7 @@ D. Carga especializada, la que como tal determine el Reglamento; y
 
 E. Carga en general.
 
-Servicio particular.
+IV. Servicio particular.
 
 ###### Artículo 131.
 
@@ -1940,23 +1940,23 @@ De igual forma, para efectos de la presente Ley, se entiende por DRT (Digital Ra
 
 Se crea la Agencia Reguladora del Transporte del Estado de Campeche, como Organismo Descentralizado de la Administración Pública del Estado de Campeche, con personalidad jurídica y patrimonio propio, sectorizado a la Secretaría de Gobierno de la Administración Pública Estatal, el cual tiene por objeto:
 
-Vigilar la prestación del servicio público de transporte en todo el territorio del Estado y prestar el mismo, de conformidad con la legislación correspondiente;
+I. Vigilar la prestación del servicio público de transporte en todo el territorio del Estado y prestar el mismo, de conformidad con la legislación correspondiente;
 
-Promover el desarrollo y modernización del servicio público de transporte;
+II. Promover el desarrollo y modernización del servicio público de transporte;
 
-Velar porque la satisfacción del servicio público de transporte se realice en las condiciones sociales y económicas más convenientes conforme a los principios de generalidad, regularidad, seguridad y eficiencia; y salvaguardando los derechos de los usuarios del transporte público, en los términos de la presente ley;
+III. Velar porque la satisfacción del servicio público de transporte se realice en las condiciones sociales y económicas más convenientes conforme a los principios de generalidad, regularidad, seguridad y eficiencia; y salvaguardando los derechos de los usuarios del transporte público, en los términos de la presente ley;
 
-Prevenir que en la prestación del servicio público de transporte se realicen prácticas monopólicas o de competencia desleal;
+IV. Prevenir que en la prestación del servicio público de transporte se realicen prácticas monopólicas o de competencia desleal;
 
-Determinar los términos y condiciones para la prestación del servicio público, privado y mercantil de transporte; para el otorgamiento de las concesiones y permisos, así como para su prestación;
+V. Determinar los términos y condiciones para la prestación del servicio público, privado y mercantil de transporte; para el otorgamiento de las concesiones y permisos, así como para su prestación;
 
-Vigilar el cumplimiento de esta Ley, la legislación general en materia de transporte y movilidad y las disposiciones que conforme a ella se emitan;
+VI. Vigilar el cumplimiento de esta Ley, la legislación general en materia de transporte y movilidad y las disposiciones que conforme a ella se emitan;
 
-Imponer sanciones e infracciones, en los términos de la presente ley y del Reglamento en materia de transporte que emane de ésta;
+VII. Imponer sanciones e infracciones, en los términos de la presente ley y del Reglamento en materia de transporte que emane de ésta;
 
-Llevar un Registro Público de Transporte, de conformidad con lo que disponga el Reglamento en materia de Transporte; y
+VIII. Llevar un Registro Público de Transporte, de conformidad con lo que disponga el Reglamento en materia de Transporte; y
 
-Las demás que le señalen otras disposiciones legales.
+IX. Las demás que le señalen otras disposiciones legales.
 
 La Agencia Reguladora de Transporte tendrá su sede en la ciudad de San Francisco de Campeche, Municipio de Campeche, capital del Estado de Campeche, sin perjuicio de poder establecer oficinas en los Municipios del mismo Estado.
 
@@ -1972,23 +1972,23 @@ La administración de la Agencia Reguladora del Transporte del Estado de Campech
 
 La Junta de Gobierno es el Órgano de Gobierno de la Agencia Reguladora del Transporte, y estará integrado por:
 
-Una o un presidente, que será la persona titular de la Secretaría de Gobierno;
+I. Una o un presidente, que será la persona titular de la Secretaría de Gobierno;
 
-Como vocales, las y los titulares de las siguientes Secretarías de la Administración Pública Estatal:
+II. Como vocales, las y los titulares de las siguientes Secretarías de la Administración Pública Estatal:
 
-Secretaría de Administración y Finanzas;
+a) Secretaría de Administración y Finanzas;
 
-Secretaría de Modernización Administrativa e Innovación Gubernamental;
+b) Secretaría de Modernización Administrativa e Innovación Gubernamental;
 
-Secretaría de Desarrollo Urbano, Movilidad y Obras Públicas;
+c) Secretaría de Desarrollo Urbano, Movilidad y Obras Públicas;
 
-Secretaría de Desarrollo Económico;
+d) Secretaría de Desarrollo Económico;
 
-Secretaría de Medio Ambiente, Cambio Climático y Energía;
+e) Secretaría de Medio Ambiente, Cambio Climático y Energía;
 
-Secretaría de Protección y Seguridad Ciudadana; y
+f) Secretaría de Protección y Seguridad Ciudadana; y
 
-Secretaría de la Contraloría.
+g) Secretaría de la Contraloría.
 
 El cargo de integrante de la Junta de Gobierno será honorífico, por lo que no dará derecho a percepción alguna. Las personas con carácter de vocales tendrán derecho a voz y voto. Cada integrante de la Junta de Gobierno nombrará a una persona suplente que asistirá a las sesiones en sus ausencias.
 
@@ -2006,17 +2006,17 @@ Las facultades y obligaciones de la Junta de Gobierno, del Director General y de
 
 El Patrimonio de la Agencia Reguladora del Transporte estará constituido por:
 
-Los bienes muebles e inmuebles, así como los derechos que por cualquier título legal obtenga;
+I. Los bienes muebles e inmuebles, así como los derechos que por cualquier título legal obtenga;
 
-Los ingresos que perciba por los servicios, productos, asociaciones, convenios y acciones que realice en cumplimiento de sus objetivos o que pueda obtener por cualquier otro medio legal;
+II. Los ingresos que perciba por los servicios, productos, asociaciones, convenios y acciones que realice en cumplimiento de sus objetivos o que pueda obtener por cualquier otro medio legal;
 
-Las cantidades que por diferentes conceptos se le asignen en el Presupuesto de Egresos del Estado para el cumplimiento de sus objetivos y fines;
+III. Las cantidades que por diferentes conceptos se le asignen en el Presupuesto de Egresos del Estado para el cumplimiento de sus objetivos y fines;
 
-Los rendimientos y demás ingresos que obtenga de la inversión de los recursos a que se refiere este artículo;
+IV. Los rendimientos y demás ingresos que obtenga de la inversión de los recursos a que se refiere este artículo;
 
-Las donaciones, herencias y legados que se hicieren a su favor, así como en los fideicomisos en los que tenga el carácter de fideicomisario; y
+V. Las donaciones, herencias y legados que se hicieren a su favor, así como en los fideicomisos en los que tenga el carácter de fideicomisario; y
 
-Los demás bienes, derechos o recursos que adquiera u obtenga por cualquier otro título legal, para el cumplimiento de su objeto.
+VI. Los demás bienes, derechos o recursos que adquiera u obtenga por cualquier otro título legal, para el cumplimiento de su objeto.
 
 ###### Artículo 133 Sexies.
 
@@ -2046,7 +2046,7 @@ La prestación del servicio público de transporte se realizará mediante conces
 
 En el caso de las concesiones, podrán otorgarse para prestar el servicio público de transporte a las personas físicas o morales de nacionalidad mexicana siempre que satisfagan los requisitos siguientes:
 
-En el caso de personas físicas:
+I. En el caso de personas físicas:
 
 A. Ser mayor de edad;
 
@@ -2056,7 +2056,7 @@ C. Contar con solvencia económica; y
 
 D. No estar sujeto a ninguno de los impedimentos que señale este artículo y el Reglamento de transporte que emane de la presente Ley.
 
-Tratándose de personas morales:
+II. Tratándose de personas morales:
 
 A. Estar debidamente constituida como sociedad mercantil o sociedad cooperativa;
 
@@ -2070,33 +2070,33 @@ E. Contar con la solvencia económica requerida.
 
 Estarán impedidos para tener una concesión del servicio público de transporte quienes:
 
-Les haya sido revocada una concesión o permiso;
+I. Les haya sido revocada una concesión o permiso;
 
-Hubiesen sido sancionados por prestar el servicio público de transporte en cualquiera de sus modalidades sin contar con la concesión o permiso correspondiente, en términos de esta Ley; y
+II. Hubiesen sido sancionados por prestar el servicio público de transporte en cualquiera de sus modalidades sin contar con la concesión o permiso correspondiente, en términos de esta Ley; y
 
-Les hubiese sido revocado el tarjetón de conductor certificado expedido por la Agencia Reguladora del Transporte por infracciones a las disposiciones de tránsito o transporte.
+III. Les hubiese sido revocado el tarjetón de conductor certificado expedido por la Agencia Reguladora del Transporte por infracciones a las disposiciones de tránsito o transporte.
 
 Sin perjuicio de los impedimentos anteriores, estarán impedidos para obtener una concesión para prestar el servicio público de transporte:
 
-Titulares, Subsecretarias, Subsecretarios, Directoras y Directores de cualquiera de las Secretarías, Dependencias y Entidades de la Administración Pública Estatal; titulares y directores de los Entes Públicos de la Administración Pública Federal o Municipal; integrantes del Cabildo de los Ayuntamientos y Juntas Municipales; servidores públicos de la Agencia Reguladora del Transporte; Legisladores Federales y Locales, Jueces y Magistrados del Poder Judicial del Estado y de la Federación, así como los titulares y directores de los Órganos Constitucionales Autónomos;
+I. Titulares, Subsecretarias, Subsecretarios, Directoras y Directores de cualquiera de las Secretarías, Dependencias y Entidades de la Administración Pública Estatal; titulares y directores de los Entes Públicos de la Administración Pública Federal o Municipal; integrantes del Cabildo de los Ayuntamientos y Juntas Municipales; servidores públicos de la Agencia Reguladora del Transporte; Legisladores Federales y Locales, Jueces y Magistrados del Poder Judicial del Estado y de la Federación, así como los titulares y directores de los Órganos Constitucionales Autónomos;
 
-Cónyuges, ascendientes, descendientes y parientes consanguíneos en primer grado en línea recta, de las y los servidores públicos a que se refiere la fracción anterior;
+II. Cónyuges, ascendientes, descendientes y parientes consanguíneos en primer grado en línea recta, de las y los servidores públicos a que se refiere la fracción anterior;
 
-Sociedades en las que cualquiera de los referidos en las fracciones anteriores tenga o hubiese tenido alguna participación accionaria, sea o hubiese sido miembro de su consejo de administración o su representante legal; y
+III. Sociedades en las que cualquiera de los referidos en las fracciones anteriores tenga o hubiese tenido alguna participación accionaria, sea o hubiese sido miembro de su consejo de administración o su representante legal; y
 
-En los demás supuestos previstos por las leyes.
+IV. En los demás supuestos previstos por las leyes.
 
 En el Reglamento en materia de transporte se fijará el plazo de vigencia de las concesiones para la prestación del servicio, el cual podrá prorrogarse a solicitud del interesado cuando la Agencia Reguladora del Transporte determine que:
 
-El concesionario haya cumplido con las condiciones conforme a las que se otorgó la concesión;
+I. El concesionario haya cumplido con las condiciones conforme a las que se otorgó la concesión;
 
-No haber sido sancionado por infracciones graves a esta Ley;
+II. No haber sido sancionado por infracciones graves a esta Ley;
 
-Los vehículos autorizados dentro de la concesión cumplan los requisitostécnicos (sic), mecánicos y de buen estado requeridos;
+III. Los vehículos autorizados dentro de la concesión cumplan los requisitostécnicos (sic), mecánicos y de buen estado requeridos;
 
-Tratándose de personas morales no existan controversias entre los órganos de gobierno o de administración de las mismas y sus socios que afecten la debida prestación del servicio público de transporte;
+IV. Tratándose de personas morales no existan controversias entre los órganos de gobierno o de administración de las mismas y sus socios que afecten la debida prestación del servicio público de transporte;
 
-El interesado se obligue a satisfacer las modificaciones al título de concesión que determine la Agencia Reguladora del Transporte conforme a las disposiciones que al efecto establezca el Reglamento de transporte que emane de la presente Ley para la modalidad del servicio de que se trate y que tengan por objeto satisfacerlos (sic) principios de generalidad, regularidad, seguridad y eficiencia en la prestación del servicio público del transporte.
+V. El interesado se obligue a satisfacer las modificaciones al título de concesión que determine la Agencia Reguladora del Transporte conforme a las disposiciones que al efecto establezca el Reglamento de transporte que emane de la presente Ley para la modalidad del servicio de que se trate y que tengan por objeto satisfacerlos (sic) principios de generalidad, regularidad, seguridad y eficiencia en la prestación del servicio público del transporte.
 
 Cualquier persona física o moral que aspire a obtener una concesión, deberá presentar su solicitud ante la Agencia Reguladora del Transporte, quien integrará un expediente y realizará el análisis correspondiente de conformidad con esta Ley y en el Reglamento de transporte.
 
@@ -2128,37 +2128,37 @@ La Secretaría de Gobierno y la Agencia Reguladora del Transporte realizarán la
 
 Las y los usuarios del servicio público de transporte tienen los siguientes derechos y obligaciones:
 
-Que el servicio público de transporte se preste conforme a los principios de generalidad, regularidad, seguridad y eficiencia, en las mejores condiciones de comodidad e higiene; así como conforme a todas las disposiciones que en materia de movilidad se establecen en la presente Ley;
+I. Que el servicio público de transporte se preste conforme a los principios de generalidad, regularidad, seguridad y eficiencia, en las mejores condiciones de comodidad e higiene; así como conforme a todas las disposiciones que en materia de movilidad se establecen en la presente Ley;
 
-Recibir un trato digno y respetuoso por parte de los operarios del servicio;
+II. Recibir un trato digno y respetuoso por parte de los operarios del servicio;
 
-Pagar solo la tarifa autorizada; en caso de que la persona tenga derecho a una tarifa preferencial, tienen derecho a pagar sólo la tarifa autorizada sin que exista algún acto de discriminación al respecto;
+III. Pagar solo la tarifa autorizada; en caso de que la persona tenga derecho a una tarifa preferencial, tienen derecho a pagar sólo la tarifa autorizada sin que exista algún acto de discriminación al respecto;
 
-Hacer uso de los paraderos, itinerarios y rutas establecidas;
+IV. Hacer uso de los paraderos, itinerarios y rutas establecidas;
 
-Identificar a los conductores de la unidad a través del tarjetón correspondiente, el número económico, la empresa y la ruta, según la modalidad del servicio;
+V. Identificar a los conductores de la unidad a través del tarjetón correspondiente, el número económico, la empresa y la ruta, según la modalidad del servicio;
 
-A recibir el pago de los daños y los gastos que resulte de algún percance o accidente en el que participe la unidad en el transcurso de la prestación del servicio público de transporte de pasajeros, con cargo al concesionario o permisionario;
+VI. A recibir el pago de los daños y los gastos que resulte de algún percance o accidente en el que participe la unidad en el transcurso de la prestación del servicio público de transporte de pasajeros, con cargo al concesionario o permisionario;
 
-Disponer de todas las medidas especiales en los vehículos del servicio público de transporte para personas con discapacidad, mujeres embarazadas, adultos mayores y, de cualquier persona que, conforme a esta Ley, se requiere alguna medida especial;
+VII. Disponer de todas las medidas especiales en los vehículos del servicio público de transporte para personas con discapacidad, mujeres embarazadas, adultos mayores y, de cualquier persona que, conforme a esta Ley, se requiere alguna medida especial;
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2024*
 
-Comprobar el pago del servicio mediante la acreditación por el medio que corresponda, y hacer las reclamaciones a que tenga derecho, sin perjuicio de comprobar esta circunstancia en alguna otra forma;
+VIII. Comprobar el pago del servicio mediante la acreditación por el medio que corresponda, y hacer las reclamaciones a que tenga derecho, sin perjuicio de comprobar esta circunstancia en alguna otra forma;
 
-Solicitar ascenso y descenso únicamente en los lugares autorizados;
+IX. Solicitar ascenso y descenso únicamente en los lugares autorizados;
 
-Abstenerse de maltratar o usar indebidamente la unidad de transporte o los servicios auxiliares y conexos; obligándose a pagar los daños ocasionados, previa comprobación de los mismos;
+X. Abstenerse de maltratar o usar indebidamente la unidad de transporte o los servicios auxiliares y conexos; obligándose a pagar los daños ocasionados, previa comprobación de los mismos;
 
-Tratar con respeto y cortesía a la o el operador de la unidad;
+XI. Tratar con respeto y cortesía a la o el operador de la unidad;
 
-Abstenerse de distraer la atención de la o el operador, cuando el vehículo se encuentre en movimiento;
+XII. Abstenerse de distraer la atención de la o el operador, cuando el vehículo se encuentre en movimiento;
 
-Abstenerse de fumar o ingerir bebidas embriagantes, y/o consumir enervantes o cualquier sustancia tóxica;
+XIII. Abstenerse de fumar o ingerir bebidas embriagantes, y/o consumir enervantes o cualquier sustancia tóxica;
 
-No ocupar ninguno de los asientos especiales, así como evitar cualquier acto de discriminación contra las personas ocupantes de dichos asientos;
+XIV. No ocupar ninguno de los asientos especiales, así como evitar cualquier acto de discriminación contra las personas ocupantes de dichos asientos;
 
-Los demás que se establezcan en el Reglamento de transporte emane (sic) de la presente Ley.
+XV. Los demás que se establezcan en el Reglamento de transporte emane (sic) de la presente Ley.
 
 *REFORMADO, P.O. 26 DE DICIEMBRE DE 2024*
 
@@ -2196,13 +2196,13 @@ Tomando en cuenta las circunstancias particulares de las personas usuarias, las 
 
 Las tarifas preferenciales comprenderán, de manera enunciativa más no limitativa, a:
 
-Estudiantes de instituciones educativas públicas y privadas, en todos los niveles educativos del Estado;
+I. Estudiantes de instituciones educativas públicas y privadas, en todos los niveles educativos del Estado;
 
-Personas adultas mayores;
+II. Personas adultas mayores;
 
-Personas con discapacidad; y
+III. Personas con discapacidad; y
 
-Otros sectores de la población que, atendiendo a condiciones de vulnerabilidad o interés social, determine la autoridad competente conforme a las disposiciones aplicables.
+IV. Otros sectores de la población que, atendiendo a condiciones de vulnerabilidad o interés social, determine la autoridad competente conforme a las disposiciones aplicables.
 
 Para la implementación de tarifas preferenciales, las autoridades competentes podrán coordinarse con instituciones públicas, educativas o sociales, a efecto de facilitar mecanismos de acreditación, actualización o validación de personas beneficiarias, conforme a las disposiciones administrativas aplicables.
 
@@ -2350,27 +2350,27 @@ De igual forma, se regularán las atribuciones específicas de las Secretarías,
 
 Las sanciones e infracciones que deriven de las violaciones a la presente Ley, deberán establecerse en los Reglamentos que emanen de la misma, de conformidad con lo siguiente:
 
-La sanción o infracción será proporcional al hecho cometido, debiendo considerarse, como mínimo, las siguientes:
+I. La sanción o infracción será proporcional al hecho cometido, debiendo considerarse, como mínimo, las siguientes:
 
-Amonestación
+a. Amonestación
 
-Suspensión temporal de las licencias, permisos, tarjetones, entre otros, debiéndose especificar cuál es el plazo que corresponde a la temporalidad, ya sea en días, semanas o meses;
+b. Suspensión temporal de las licencias, permisos, tarjetones, entre otros, debiéndose especificar cuál es el plazo que corresponde a la temporalidad, ya sea en días, semanas o meses;
 
-Multas. La sanción o la infracción a la que le corresponda la imposición de multas, serán tasadas en Unidades de Medidas de Actualización;
+c. Multas. La sanción o la infracción a la que le corresponda la imposición de multas, serán tasadas en Unidades de Medidas de Actualización;
 
-Revocación de la licencia, permisos, tarjetones, entre otros.
+d. Revocación de la licencia, permisos, tarjetones, entre otros.
 
-Rescisión de los contratos de gestión de la prestación del servicio en cualquiera de sus modalidades.
+e. Rescisión de los contratos de gestión de la prestación del servicio en cualquiera de sus modalidades.
 
-En cada Reglamento emanado de la presente Ley, se deberá establecer de manera clara cuál es el hecho a sancionar o infraccionar con la correspondiente sanción o infracción; no deberá quedar duda de los hechos suscitados con la infracción o sanción a imponer;
+II. En cada Reglamento emanado de la presente Ley, se deberá establecer de manera clara cuál es el hecho a sancionar o infraccionar con la correspondiente sanción o infracción; no deberá quedar duda de los hechos suscitados con la infracción o sanción a imponer;
 
-El procedimiento para imponer una sanción o infracción será desarrollado en el Reglamento que corresponda, tomando en consideración la ley específica en materia de procedimiento administrativo;
+III. El procedimiento para imponer una sanción o infracción será desarrollado en el Reglamento que corresponda, tomando en consideración la ley específica en materia de procedimiento administrativo;
 
-Se deberá especificar con claridad qué autoridad será competente para la imposición de la sanción o infracción, tomando en cuenta lo dispuesto en la presente Ley;
+IV. Se deberá especificar con claridad qué autoridad será competente para la imposición de la sanción o infracción, tomando en cuenta lo dispuesto en la presente Ley;
 
-Deberán establecerse medios de defensa contra las resoluciones dictadas por la imposición de sanciones o infracciones;
+V. Deberán establecerse medios de defensa contra las resoluciones dictadas por la imposición de sanciones o infracciones;
 
-Se deberá establecer, en cada Reglamento, un Registro para dar seguimiento a las sanciones o infracciones impuestas, esto para llevar un seguimiento puntual de todas las medidas que se impongan y poder identificar a las personas sancionadas o infraccionadas.
+VI. Se deberá establecer, en cada Reglamento, un Registro para dar seguimiento a las sanciones o infracciones impuestas, esto para llevar un seguimiento puntual de todas las medidas que se impongan y poder identificar a las personas sancionadas o infraccionadas.
 
 ## TRANSITORIOS
 

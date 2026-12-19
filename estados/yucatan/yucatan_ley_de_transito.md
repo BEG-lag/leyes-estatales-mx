@@ -33,47 +33,47 @@ El Poder Ejecutivo y los Ayuntamientos de los municipios, todos del Estado de Yu
 
 Para los efectos de esta Ley, se entenderá por:
 
-Agente: el servidor público de la Secretaría de Seguridad Pública o de las unidades administrativas de Tránsito y Vialidad o su equivalente en los Ayuntamientos del Estado de Yucatán, su actuar se regirá por los principios de legalidad, objetividad, eficiencia, profesionalismo, honradez y respeto a los derechos humanos, estará facultado para realizar las funciones de control, supervisión y vigilancia del Tránsito de vehículos, peatones y semovientes y de las disposiciones de Vialidad, así como también de aplicar las sanciones por infracciones a las disposiciones de esta Ley, su Reglamento y demás disposiciones normativas aplicables;
+I. Agente: el servidor público de la Secretaría de Seguridad Pública o de las unidades administrativas de Tránsito y Vialidad o su equivalente en los Ayuntamientos del Estado de Yucatán, su actuar se regirá por los principios de legalidad, objetividad, eficiencia, profesionalismo, honradez y respeto a los derechos humanos, estará facultado para realizar las funciones de control, supervisión y vigilancia del Tránsito de vehículos, peatones y semovientes y de las disposiciones de Vialidad, así como también de aplicar las sanciones por infracciones a las disposiciones de esta Ley, su Reglamento y demás disposiciones normativas aplicables;
 
-Ayuntamientos: los Ayuntamientos de los municipios del Estado de Yucatán;
+II. Ayuntamientos: los Ayuntamientos de los municipios del Estado de Yucatán;
 
-Conductor: la persona que guía un Vehículo o que tiene control físico sobre él cuando éste se encuentra en movimiento;
+III. Conductor: la persona que guía un Vehículo o que tiene control físico sobre él cuando éste se encuentra en movimiento;
 
-Consejo Consultivo: el Consejo Consultivo de Tránsito y Vialidad del Estado de Yucatán;
+IV. Consejo Consultivo: el Consejo Consultivo de Tránsito y Vialidad del Estado de Yucatán;
 
-Dispositivos para el control del Tránsito y la Vialidad: los medios físicos empleados para regular y guiar el Tránsito de vehículos, peatones y semovientes, tales como los semáforos, señalamientos, marcas, reductores de velocidad, medios electrónicos, instrumentos tecnológicos, programas y otros similares;
+V. Dispositivos para el control del Tránsito y la Vialidad: los medios físicos empleados para regular y guiar el Tránsito de vehículos, peatones y semovientes, tales como los semáforos, señalamientos, marcas, reductores de velocidad, medios electrónicos, instrumentos tecnológicos, programas y otros similares;
 
-Estacionamientos: las áreas o espacios destinados al aparcamiento de vehículos;
+VI. Estacionamientos: las áreas o espacios destinados al aparcamiento de vehículos;
 
-Poder Ejecutivo: el Poder Ejecutivo del Estado de Yucatán;
+VII. Poder Ejecutivo: el Poder Ejecutivo del Estado de Yucatán;
 
-Ley: la Ley de Tránsito y Vialidad del Estado de Yucatán;
+VIII. Ley: la Ley de Tránsito y Vialidad del Estado de Yucatán;
 
-Pasajero: la persona distinta al Conductor que viaja a bordo de un vehículo;
+IX. Pasajero: la persona distinta al Conductor que viaja a bordo de un vehículo;
 
-Peatón: la persona que transita por las vías públicas, mediante sus propios medios naturales de locomoción, valiéndose de una silla de ruedas o auxiliado por cualquier aparato o dispositivo ortopédico;
+X. Peatón: la persona que transita por las vías públicas, mediante sus propios medios naturales de locomoción, valiéndose de una silla de ruedas o auxiliado por cualquier aparato o dispositivo ortopédico;
 
-Persona con discapacidad: es aquella con capacidad disminuida o limitada temporal o permanentemente en sus facultades físicas, intelectuales o sensoriales que lo imposibilitan a realizar por sí misma las actividades necesarias para su normal desempeño físico, mental, social, ocupacional y económico;
+XI. Persona con discapacidad: es aquella con capacidad disminuida o limitada temporal o permanentemente en sus facultades físicas, intelectuales o sensoriales que lo imposibilitan a realizar por sí misma las actividades necesarias para su normal desempeño físico, mental, social, ocupacional y económico;
 
-Polarizado: la capa plástica que se adhiere a los cristales de los vehículos con objeto de disminuir los efectos térmicos de la luz solar al interior de los mismos;
+XII. Polarizado: la capa plástica que se adhiere a los cristales de los vehículos con objeto de disminuir los efectos térmicos de la luz solar al interior de los mismos;
 
-Reglamento: el Reglamento de la Ley de Tránsito y Vialidad del Estado de Yucatán;
+XIII. Reglamento: el Reglamento de la Ley de Tránsito y Vialidad del Estado de Yucatán;
 
-Secretaría: la Secretaría de Seguridad Pública del Estado de Yucatán;
+XIV. Secretaría: la Secretaría de Seguridad Pública del Estado de Yucatán;
 
-Semovientes: los animales que se desplazan por sí mismos en las vías públicas;
+XV. Semovientes: los animales que se desplazan por sí mismos en las vías públicas;
 
-Tránsito: el desplazamiento de vehículos, peatones y semovientes por las vías públicas;
+XVI. Tránsito: el desplazamiento de vehículos, peatones y semovientes por las vías públicas;
 
-Usuario de las vías públicas: la persona que utiliza las vías públicas como Conductor, Pasajero o Peatón;
+XVII. Usuario de las vías públicas: la persona que utiliza las vías públicas como Conductor, Pasajero o Peatón;
 
-Vehículo: todo medio de transportación de motor o de cualquier otra forma de propulsión que sirve para trasladar personas o bienes muebles por las vías públicas;
+XVIII. Vehículo: todo medio de transportación de motor o de cualquier otra forma de propulsión que sirve para trasladar personas o bienes muebles por las vías públicas;
 
-Vehículo destinado al Servicio Público Especializado de Transporte de Carga: todo medio de transportación de motor o de cualquier otra forma de propulsión que sirve para trasladar vehículos, productos, maquinarias o mercancías pesadas de un lugar a otro, tales como grúas, pipas, vehículos adaptados con equipo de refrigeración, góndolas y vehículos paletizados;
+XIX. Vehículo destinado al Servicio Público Especializado de Transporte de Carga: todo medio de transportación de motor o de cualquier otra forma de propulsión que sirve para trasladar vehículos, productos, maquinarias o mercancías pesadas de un lugar a otro, tales como grúas, pipas, vehículos adaptados con equipo de refrigeración, góndolas y vehículos paletizados;
 
-Vialidad: el conjunto de procedimientos y mecanismos destinados a regular el Tránsito, y
+XX. Vialidad: el conjunto de procedimientos y mecanismos destinados a regular el Tránsito, y
 
-Vía Pública: la calle, avenida, camellón, pasaje y, en general, todo espacio de dominio público y uso común que por disposición de la autoridad o por razón del servicio, está destinado al Tránsito de peatones y vehículos en el Estado de Yucatán.
+XXI. Vía Pública: la calle, avenida, camellón, pasaje y, en general, todo espacio de dominio público y uso común que por disposición de la autoridad o por razón del servicio, está destinado al Tránsito de peatones y vehículos en el Estado de Yucatán.
 
 ###### Artículo 4.
 
@@ -97,51 +97,51 @@ Todo Usuario de las vías públicas está obligado a obedecer las disposiciones 
 
 Corresponde al Poder Ejecutivo:
 
-Determinar la normatividad técnica básica que, de manera directa, deba aplicarse en materia de seguridad vial;
+I. Determinar la normatividad técnica básica que, de manera directa, deba aplicarse en materia de seguridad vial;
 
-Expedir las normas básicas para los programas en materia de educación vial;
+II. Expedir las normas básicas para los programas en materia de educación vial;
 
-Aprobar el cuadro de enfermedades y defectos físicos y psíquicos que inhabiliten la conducción, así como la determinación de los requisitos sanitarios mínimos para efectuar los reconocimientos para su detección;
+III. Aprobar el cuadro de enfermedades y defectos físicos y psíquicos que inhabiliten la conducción, así como la determinación de los requisitos sanitarios mínimos para efectuar los reconocimientos para su detección;
 
-Determinar las drogas, psicotrópicos y medicamentos que afecten la conducción, así como las pruebas para su detección y sus niveles máximos;
+IV. Determinar las drogas, psicotrópicos y medicamentos que afecten la conducción, así como las pruebas para su detección y sus niveles máximos;
 
 *REFORMADA, D.O. 19 DE DICIEMBRE DE 2011*
 
-Expedir o refrendar placas de circulación, tarjetas de circulación, calcomanías y hologramas de identificación vehicular, con los requisitos y condiciones que la Reglamentación establezca;
+V. Expedir o refrendar placas de circulación, tarjetas de circulación, calcomanías y hologramas de identificación vehicular, con los requisitos y condiciones que la Reglamentación establezca;
 
-Expedir y renovar los permisos y licencias para conducir vehículos, así como la suspensión o revocación de las mismas;
+VI. Expedir y renovar los permisos y licencias para conducir vehículos, así como la suspensión o revocación de las mismas;
 
-Expedir los permisos temporales para la circulación de vehículos con motivo de la matriculación de los mismos;
+VII. Expedir los permisos temporales para la circulación de vehículos con motivo de la matriculación de los mismos;
 
-Autorizar la apertura y funcionamiento de las escuelas de manejo, que fomenten la educación vial, para garantizar la seguridad de las vías públicas, de las personas y de su patrimonio;
+VIII. Autorizar la apertura y funcionamiento de las escuelas de manejo, que fomenten la educación vial, para garantizar la seguridad de las vías públicas, de las personas y de su patrimonio;
 
-Emitir los certificados de aptitud y autorización para el ejercicio de la enseñanza de la conducción y los destinados al reconocimiento de aptitudes psicofísicas de los conductores, con los requisitos y condiciones que el Reglamento establezca;
+IX. Emitir los certificados de aptitud y autorización para el ejercicio de la enseñanza de la conducción y los destinados al reconocimiento de aptitudes psicofísicas de los conductores, con los requisitos y condiciones que el Reglamento establezca;
 
-Crear y mantener actualizado el Registro Estatal de Control Vehicular;
+X. Crear y mantener actualizado el Registro Estatal de Control Vehicular;
 
-Aplicar esta Ley y su Reglamento en las vías públicas de su competencia, así como denunciar y sancionar las infracciones a las normas de Tránsito y Vialidad que se cometan en las mismas;
+XI. Aplicar esta Ley y su Reglamento en las vías públicas de su competencia, así como denunciar y sancionar las infracciones a las normas de Tránsito y Vialidad que se cometan en las mismas;
 
-Establecer las directrices básicas para la formación y actualización de los agentes;
+XII. Establecer las directrices básicas para la formación y actualización de los agentes;
 
-Autorizar los eventos que vayan a celebrarse en todo o en parte de las vías públicas de jurisdicción estatal;
+XIII. Autorizar los eventos que vayan a celebrarse en todo o en parte de las vías públicas de jurisdicción estatal;
 
-Prestar el Servicio Público Especializado de Transporte de Carga en su modalidad de arrastre y salvamento en los accidentes de Tránsito a través de la Secretaría, en los casos y términos que establezca el Reglamento;
+XIV. Prestar el Servicio Público Especializado de Transporte de Carga en su modalidad de arrastre y salvamento en los accidentes de Tránsito a través de la Secretaría, en los casos y términos que establezca el Reglamento;
 
-Prestar los servicios públicos de tránsito, peritación, arrastre y auxilio vial, a través de la Secretaría, en los casos y términos que establezca el Reglamento, y
+XV. Prestar los servicios públicos de tránsito, peritación, arrastre y auxilio vial, a través de la Secretaría, en los casos y términos que establezca el Reglamento, y
 
-Las demás que establezca esta Ley, su Reglamento y otras disposiciones legales aplicables.
+XVI. Las demás que establezca esta Ley, su Reglamento y otras disposiciones legales aplicables.
 
 ###### Artículo 8.
 
 Corresponde a los Ayuntamientos:
 
-Aplicar esta Ley y sus disposiciones reglamentarias, en las vías públicas de su competencia, así como denunciar y sancionar las infracciones a las normas de Tránsito y Vialidad que se cometan en las mismas, en términos de esta Ley, sus disposiciones Reglamentarias y los convenios que suscriban con el Estado;
+I. Aplicar esta Ley y sus disposiciones reglamentarias, en las vías públicas de su competencia, así como denunciar y sancionar las infracciones a las normas de Tránsito y Vialidad que se cometan en las mismas, en términos de esta Ley, sus disposiciones Reglamentarias y los convenios que suscriban con el Estado;
 
-Expedir su Reglamento en materia de Tránsito y Vialidad municipal que regule el uso de las vías públicas en el ámbito de su competencia o, en su caso, aplicar el Reglamento de la Ley, y
+II. Expedir su Reglamento en materia de Tránsito y Vialidad municipal que regule el uso de las vías públicas en el ámbito de su competencia o, en su caso, aplicar el Reglamento de la Ley, y
 
-Autorizar los eventos que vayan a celebrarse en todo o en parte de las vías públicas de su jurisdicción, y
+III. Autorizar los eventos que vayan a celebrarse en todo o en parte de las vías públicas de su jurisdicción, y
 
-Las demás que establezcan esta Ley, su Reglamento y otras disposiciones legales aplicables.
+IV. Las demás que establezcan esta Ley, su Reglamento y otras disposiciones legales aplicables.
 
 #### Capítulo II · De las Autoridades de Tránsito y Vialidad
 
@@ -149,25 +149,25 @@ Las demás que establezcan esta Ley, su Reglamento y otras disposiciones legales
 
 Son autoridades estatales en materia de Tránsito y Vialidad:
 
-El Titular del Poder Ejecutivo;
+I. El Titular del Poder Ejecutivo;
 
-El Secretario General de Gobierno;
+II. El Secretario General de Gobierno;
 
-El Secretario de Seguridad Pública, y
+III. El Secretario de Seguridad Pública, y
 
-Las demás que establezca esta Ley y su Reglamento.
+IV. Las demás que establezca esta Ley y su Reglamento.
 
 ###### Artículo 10.
 
 Son autoridades municipales en materia de Tránsito y Vialidad:
 
-El Ayuntamiento;
+I. El Ayuntamiento;
 
-El Presidente Municipal;
+II. El Presidente Municipal;
 
-El titular de la unidad administrativa de Tránsito y Vialidad o su equivalente, y
+III. El titular de la unidad administrativa de Tránsito y Vialidad o su equivalente, y
 
-Las demás que establezca esta Ley y la reglamentación municipal correspondiente.
+IV. Las demás que establezca esta Ley y la reglamentación municipal correspondiente.
 
 #### Capítulo III · De las Facultades y Obligaciones de las Autoridades de Tránsito y Vialidad
 
@@ -177,13 +177,13 @@ El Titular del Poder Ejecutivo, en el ámbito de su competencia, tendrá las sig
 
 l.- Expedir la normatividad necesaria para la exacta observancia de las disposiciones de esta Ley;
 
-Establecer políticas encaminadas a consolidar y fomentar la cultura vial entre los diversos sectores de nuestra población, así como las relativas a brindar seguridad a los peatones y disminuir la incidencia de hechos o accidentes de Tránsito;
+II. Establecer políticas encaminadas a consolidar y fomentar la cultura vial entre los diversos sectores de nuestra población, así como las relativas a brindar seguridad a los peatones y disminuir la incidencia de hechos o accidentes de Tránsito;
 
-Dictar medidas de carácter general a fin de favorecer la formación integral y continua de los agentes de la Secretaría;
+III. Dictar medidas de carácter general a fin de favorecer la formación integral y continua de los agentes de la Secretaría;
 
-Celebrar convenios con la autoridad federal, con otros estados y con los Ayuntamientos que lo soliciten para prestar el servicio público de Tránsito y Vialidad en sus respectivas circunscripciones, y
+IV. Celebrar convenios con la autoridad federal, con otros estados y con los Ayuntamientos que lo soliciten para prestar el servicio público de Tránsito y Vialidad en sus respectivas circunscripciones, y
 
-Las demás que le confiera esta Ley, su Reglamento y otras disposiciones legales aplicables.
+V. Las demás que le confiera esta Ley, su Reglamento y otras disposiciones legales aplicables.
 
 ###### Artículo 12.
 
@@ -191,77 +191,77 @@ El Secretario General de Gobierno, en el ámbito de su competencia, tendrá las 
 
 l.- Fijar con los Ayuntamientos las especificaciones para la coordinación intermunicipal del Tránsito y la Vialidad;
 
-Proponer al Titular del Poder Ejecutivo las modificaciones, reformas o adiciones que requiera esta Ley o su Reglamento, y
+II. Proponer al Titular del Poder Ejecutivo las modificaciones, reformas o adiciones que requiera esta Ley o su Reglamento, y
 
-Las demás que le confiera esta Ley, su Reglamento y otras disposiciones legales aplicables.
+III. Las demás que le confiera esta Ley, su Reglamento y otras disposiciones legales aplicables.
 
 ###### Artículo 13.
 
 El Secretario de Seguridad Pública, en el ámbito de su competencia, tendrá las siguientes facultades y obligaciones en materia de Tránsito y Vialidad:
 
-Vigilar el Tránsito de vehículos, peatones y semovientes en los caminos, carreteras y zonas de jurisdicción estatal, y de aquéllas otras bajo su responsabilidad en virtud de convenios celebrados, así como el cumplimiento de las disposiciones de Vialidad a que se refiere esta Ley;
+I. Vigilar el Tránsito de vehículos, peatones y semovientes en los caminos, carreteras y zonas de jurisdicción estatal, y de aquéllas otras bajo su responsabilidad en virtud de convenios celebrados, así como el cumplimiento de las disposiciones de Vialidad a que se refiere esta Ley;
 
-Coordinar la planeación, operación, regulación, seguridad y vigilancia del sistema de Tránsito y Vialidad en las vías públicas de jurisdicción estatal;
+II. Coordinar la planeación, operación, regulación, seguridad y vigilancia del sistema de Tránsito y Vialidad en las vías públicas de jurisdicción estatal;
 
-Ordenar la implementación del Programa de Educación Vial del Estado, con objeto de elevar el índice de seguridad en el uso de las vías públicas, en favor de la integridad física y patrimonial de las personas;
+III. Ordenar la implementación del Programa de Educación Vial del Estado, con objeto de elevar el índice de seguridad en el uso de las vías públicas, en favor de la integridad física y patrimonial de las personas;
 
-Dirigir y ordenar a su personal el estricto cumplimiento de las actividades relativas a la Vialidad y al Tránsito de vehículos, peatones y semovientes, previstas en esta Ley;
+IV. Dirigir y ordenar a su personal el estricto cumplimiento de las actividades relativas a la Vialidad y al Tránsito de vehículos, peatones y semovientes, previstas en esta Ley;
 
-Proporcionar el auxilio e información a la población respecto de los servicios de Tránsito y Vialidad a su cargo, y de los que proporciona coordinadamente con otras autoridades, así como atender y resolver las quejas de los ciudadanos;
+V. Proporcionar el auxilio e información a la población respecto de los servicios de Tránsito y Vialidad a su cargo, y de los que proporciona coordinadamente con otras autoridades, así como atender y resolver las quejas de los ciudadanos;
 
-Expedir, por conducto de los agentes de la Secretaría, las boletas de infracción que correspondan a las personas que violen el contenido de esta Ley y su Reglamento;
+VI. Expedir, por conducto de los agentes de la Secretaría, las boletas de infracción que correspondan a las personas que violen el contenido de esta Ley y su Reglamento;
 
-Colaborar, por conducto del área de la Secretaría que corresponda, en la elaboración de los programas de Tránsito y Vialidad municipales, previa solicitud de los Ayuntamientos y, en su caso, hacer las recomendaciones pertinentes para la adecuada prestación de esa función pública;
+VII. Colaborar, por conducto del área de la Secretaría que corresponda, en la elaboración de los programas de Tránsito y Vialidad municipales, previa solicitud de los Ayuntamientos y, en su caso, hacer las recomendaciones pertinentes para la adecuada prestación de esa función pública;
 
-Coordinar sus acciones con las autoridades federales y locales, cuando sea necesario, para dar cumplimiento a las medidas de Tránsito y Vialidad;
+VIII. Coordinar sus acciones con las autoridades federales y locales, cuando sea necesario, para dar cumplimiento a las medidas de Tránsito y Vialidad;
 
-Vigilar que el desempeño de los concesionarios y los vehículos destinados a los servicios públicos de transporte de pasajeros y transporte de carga, incluidos los vehículos destinados al Servicio Público Especializado de Transporte de Carga, se ajusten a lo previsto en esta Ley, el Reglamento, y demás disposiciones aplicables;
+IX. Vigilar que el desempeño de los concesionarios y los vehículos destinados a los servicios públicos de transporte de pasajeros y transporte de carga, incluidos los vehículos destinados al Servicio Público Especializado de Transporte de Carga, se ajusten a lo previsto en esta Ley, el Reglamento, y demás disposiciones aplicables;
 
-Proponer al Titular del Poder Ejecutivo las modificaciones, reformas o adiciones que requiera esta Ley o su Reglamento;
+X. Proponer al Titular del Poder Ejecutivo las modificaciones, reformas o adiciones que requiera esta Ley o su Reglamento;
 
-Vigilar el cumplimiento de esta Ley y su Reglamento, y
+XI. Vigilar el cumplimiento de esta Ley y su Reglamento, y
 
-Las demás que le confiera esta Ley, su Reglamento y otras disposiciones legales aplicables.
+XII. Las demás que le confiera esta Ley, su Reglamento y otras disposiciones legales aplicables.
 
 ###### Artículo 14.
 
 Los Ayuntamientos, en el ámbito de su competencia, tendrán las siguientes atribuciones en materia de Tránsito y Vialidad:
 
-Celebrar convenios en materia de Tránsito y Vialidad, conforme a lo dispuesto en esta Ley;
+I. Celebrar convenios en materia de Tránsito y Vialidad, conforme a lo dispuesto en esta Ley;
 
-Disponer, en el ámbito de su competencia, lo necesario para la debida observancia y aplicación de esta Ley;
+II. Disponer, en el ámbito de su competencia, lo necesario para la debida observancia y aplicación de esta Ley;
 
-Expedir la reglamentación de Tránsito y Vialidad municipal, con base a las disposiciones de esta Ley y su Reglamento, y
+III. Expedir la reglamentación de Tránsito y Vialidad municipal, con base a las disposiciones de esta Ley y su Reglamento, y
 
-Las demás que le confiera esta Ley, su Reglamento y otras disposiciones legales aplicables.
+IV. Las demás que le confiera esta Ley, su Reglamento y otras disposiciones legales aplicables.
 
 ###### Artículo 15.
 
 Los presidentes municipales, en el ámbito de su competencia, tendrán las siguientes facultades y obligaciones en materia de Tránsito y Vialidad:
 
-Proponer al Ayuntamiento la reglamentación necesaria para la efectiva regulación del Tránsito y la Vialidad;
+I. Proponer al Ayuntamiento la reglamentación necesaria para la efectiva regulación del Tránsito y la Vialidad;
 
-Ordenar la elaboración de los estudios técnicos necesarios que requieran los servicios de Tránsito y Vialidad dentro de su jurisdicción y competencia;
+II. Ordenar la elaboración de los estudios técnicos necesarios que requieran los servicios de Tránsito y Vialidad dentro de su jurisdicción y competencia;
 
-Cumplir y hacer cumplir esta Ley y la reglamentación de la materia, para lo cual podrán solicitar la colaboración de otras autoridades en la forma prevista en esta Ley, su Reglamento y demás disposiciones legales aplicables;
+III. Cumplir y hacer cumplir esta Ley y la reglamentación de la materia, para lo cual podrán solicitar la colaboración de otras autoridades en la forma prevista en esta Ley, su Reglamento y demás disposiciones legales aplicables;
 
-Suscribir los convenios que apruebe el Ayuntamiento para el cumplimiento del objeto de esta Ley;
+IV. Suscribir los convenios que apruebe el Ayuntamiento para el cumplimiento del objeto de esta Ley;
 
-Ordenar la implementación de programas de educación vial que garanticen la seguridad de las personas y de su patrimonio, en las vías públicas de su competencia, y
+V. Ordenar la implementación de programas de educación vial que garanticen la seguridad de las personas y de su patrimonio, en las vías públicas de su competencia, y
 
-Las demás que le confiera esta Ley, su Reglamento y otras disposiciones legales aplicables.
+VI. Las demás que le confiera esta Ley, su Reglamento y otras disposiciones legales aplicables.
 
 ###### Artículo 16.
 
 Los titulares de las unidades administrativas de Tránsito y Vialidad o su equivalente de los Ayuntamientos, dentro del ámbito de su competencia, tendrán las siguientes facultades y obligaciones:
 
-Establecer las medidas tendientes a evitar contravenciones a esta Ley y a la reglamentación de la materia, y prevenir accidentes de Tránsito en las vías públicas de su competencia;
+I. Establecer las medidas tendientes a evitar contravenciones a esta Ley y a la reglamentación de la materia, y prevenir accidentes de Tránsito en las vías públicas de su competencia;
 
-Ejercer el mando directo de los agentes de tránsito municipales, con la finalidad de que actúen de manera coordinada y desarrollen sus funciones con eficacia y eficiencia;
+II. Ejercer el mando directo de los agentes de tránsito municipales, con la finalidad de que actúen de manera coordinada y desarrollen sus funciones con eficacia y eficiencia;
 
-Expedir, por conducto de los agentes, las boletas de infracciones a conductores y vehículos por las violaciones cometidas a esta Ley y a la reglamentación de la materia, y
+III. Expedir, por conducto de los agentes, las boletas de infracciones a conductores y vehículos por las violaciones cometidas a esta Ley y a la reglamentación de la materia, y
 
-Las demás que le confiera esta Ley, su Reglamento y otras disposiciones legales aplicables.
+IV. Las demás que le confiera esta Ley, su Reglamento y otras disposiciones legales aplicables.
 
 ### Título TERCERO · CLASIFICACIÓN Y EQUIPAMIENTO DE VEHÍCULOS
 
@@ -271,15 +271,15 @@ Las demás que le confiera esta Ley, su Reglamento y otras disposiciones legales
 
 Para los efectos de esta Ley, los vehículos se clasifican, de manera general, de la siguiente forma:
 
-De combustión;
+I. De combustión;
 
-Híbridos o Mixtos;
+II. Híbridos o Mixtos;
 
-Eléctricos;
+III. Eléctricos;
 
-De propulsión humana, y
+IV. De propulsión humana, y
 
-De tracción animal.
+V. De tracción animal.
 
 El Reglamento establecerá la clasificación específica de los vehículos, de acuerdo con las características particulares de los mismos.
 
@@ -289,49 +289,49 @@ El Reglamento establecerá la clasificación específica de los vehículos, de a
 
 Los vehículos señalados en el artículo 17 de esta Ley, que transiten en las vías públicas del Estado, deberán encontrarse en condiciones satisfactorias de funcionamiento y estar provistos, al menos, de los siguientes dispositivos:
 
-Vehículos automotores:
+I. Vehículos automotores:
 
-Un espejo retrovisor interior y, dos espejos retrovisores laterales;
+a) Un espejo retrovisor interior y, dos espejos retrovisores laterales;
 
-Faros o luces que expresamente señale esta Ley o su Reglamento;
+b) Faros o luces que expresamente señale esta Ley o su Reglamento;
 
-Cinturones de seguridad para el Conductor y los pasajeros;
+c) Cinturones de seguridad para el Conductor y los pasajeros;
 
-Bocina de altavoz con una amplitud máxima de 90 decibeles;
+d) Bocina de altavoz con una amplitud máxima de 90 decibeles;
 
-Silenciador en el sistema de escape;
+e) Silenciador en el sistema de escape;
 
-Velocímetro con iluminación para uso nocturno;
+f) Velocímetro con iluminación para uso nocturno;
 
-Parabrisas y limpia parabrisas;
+g) Parabrisas y limpia parabrisas;
 
-Llanta de refacción y herramientas indispensables para efectuar el cambio de ésta;
+h) Llanta de refacción y herramientas indispensables para efectuar el cambio de ésta;
 
-Equipo de señalización para los casos de emergencia, así como un extintor de fuego;
+i) Equipo de señalización para los casos de emergencia, así como un extintor de fuego;
 
-Silla porta-infante, en caso de transportar a niños menores de 5 años, y
+j) Silla porta-infante, en caso de transportar a niños menores de 5 años, y
 
-Los demás que establezca esta Ley, su Reglamento y otras disposiciones legales aplicables.
+k) Los demás que establezca esta Ley, su Reglamento y otras disposiciones legales aplicables.
 
-Bicicletas, triciclos y vehículos de tracción animal:
+II. Bicicletas, triciclos y vehículos de tracción animal:
 
-Frenos en estado de funcionamiento;
+a) Frenos en estado de funcionamiento;
 
-Un faro delantero que emita luz blanca, para circulación nocturna;
+b) Un faro delantero que emita luz blanca, para circulación nocturna;
 
-Un reflejante de color rojo en la parte posterior, y
+c) Un reflejante de color rojo en la parte posterior, y
 
-Las demás que establezca esta Ley, su Reglamento y otras disposiciones legales aplicables.
+d) Las demás que establezca esta Ley, su Reglamento y otras disposiciones legales aplicables.
 
-Bicimotos, motocicletas, triciclos automotores y cuatrimotos:
+III. Bicimotos, motocicletas, triciclos automotores y cuatrimotos:
 
-Un faro en la parte delantera con mecanismo para el cambio de luz baja a la de alta intensidad y viceversa;
+a) Un faro en la parte delantera con mecanismo para el cambio de luz baja a la de alta intensidad y viceversa;
 
-Una lámpara indicadora de frenado de luz roja reflejante, luces direccionales e intermitentes en la parte trasera;
+b) Una lámpara indicadora de frenado de luz roja reflejante, luces direccionales e intermitentes en la parte trasera;
 
-Silenciador en el sistema de escape, y
+c) Silenciador en el sistema de escape, y
 
-Las demás que establezca esta Ley, su Reglamento y otras disposiciones legales aplicables.
+d) Las demás que establezca esta Ley, su Reglamento y otras disposiciones legales aplicables.
 
 Los usuarios de motocicletas, triciclos automotores, bicimotos y cuatrimotos, deberán usar casco protector. De igual forma, los usuarios de bicicletas y triciclos procurarán utilizarlo.
 
@@ -341,19 +341,19 @@ Los usuarios de bicicletas y triciclos deberán, además, utilizar chaleco refle
 
 Todo Vehículo de combustión, híbrido o mixto o eléctrico, deberá estar provisto de las siguientes luces:
 
-Dos faros frontales que proyecten luz blanca, o uno sólo tratándose de motocicletas, y estar dotados de un mecanismo para el cambio de luz baja a la de alta intensidad y viceversa;
+I. Dos faros frontales que proyecten luz blanca, o uno sólo tratándose de motocicletas, y estar dotados de un mecanismo para el cambio de luz baja a la de alta intensidad y viceversa;
 
-Dos luces indicadoras de frenado en la parte trasera, cubiertas con micas de color rojo, o una sola tratándose de motocicletas, visibles a una distancia de, al menos, 200 metros;
+II. Dos luces indicadoras de frenado en la parte trasera, cubiertas con micas de color rojo, o una sola tratándose de motocicletas, visibles a una distancia de, al menos, 200 metros;
 
-Dos luces direccionales de color ámbar o rojo en la parte frontal y en la parte trasera con proyección de luces intermitentes;
+III. Dos luces direccionales de color ámbar o rojo en la parte frontal y en la parte trasera con proyección de luces intermitentes;
 
-Luces de destello intermitente para parada de emergencia;
+IV. Luces de destello intermitente para parada de emergencia;
 
-Dos cuartos frontales de luz amarilla y dos traseros de luz roja;
+V. Dos cuartos frontales de luz amarilla y dos traseros de luz roja;
 
-Luz que ilumine la placa posterior, y
+VI. Luz que ilumine la placa posterior, y
 
-Luz de reversa.
+VII. Luz de reversa.
 
 La ubicación de estos faros o luces deberá adecuarse a las normas previstas por los fabricantes de dichos vehículos. Los conductores estarán obligados a accionar los faros o luces indicados en este artículo, de acuerdo con las condiciones de visibilidad o medidas de advertencia a terceros, conforme a lo señalado por otras disposiciones aplicables.
 
@@ -391,19 +391,19 @@ Todos los vehículos que transiten por el territorio del Estado deberán llevar 
 
 Las placas de circulación se clasificarán de la siguiente manera:
 
-Bicicletas, triciclos y vehículos de tracción humana;
+I. Bicicletas, triciclos y vehículos de tracción humana;
 
-Bicimotos, motocicletas, triciclos automotores, cuatrimotos y vehículos de ruedas motorizadas para personas con discapacidad;
+II. Bicimotos, motocicletas, triciclos automotores, cuatrimotos y vehículos de ruedas motorizadas para personas con discapacidad;
 
-Vehículos particulares;
+III. Vehículos particulares;
 
-Vehículos en venta o demostración;
+IV. Vehículos en venta o demostración;
 
-Vehículos de servicio público de transporte;
+V. Vehículos de servicio público de transporte;
 
-Vehículos de tracción animal, y
+VI. Vehículos de tracción animal, y
 
-Remolques.
+VII. Remolques.
 
 En cuanto a la vigencia de las placas de circulación éstas podrán ser fijas y provisionales.
 
@@ -413,17 +413,17 @@ Una vez vencida la vigencia de las placas de circulación, el Poder Ejecutivo po
 
 Para transitar en el Estado de Yucatán, todo Vehículo de combustión, híbrido o mixto o eléctrico, deberá contar con lo siguiente:
 
-Tarjeta de circulación vigente;
+I. Tarjeta de circulación vigente;
 
-Placas de circulación o permiso provisional vigente;
+II. Placas de circulación o permiso provisional vigente;
 
-La calcomanía correspondiente a la placa de circulación vigente;
+III. La calcomanía correspondiente a la placa de circulación vigente;
 
-Holograma de verificación de contaminantes vigente;
+IV. Holograma de verificación de contaminantes vigente;
 
-Holograma que acredite el seguro de daños a terceros vigente, y
+V. Holograma que acredite el seguro de daños a terceros vigente, y
 
-Lo demás que se establezca en el Reglamento.
+VI. Lo demás que se establezca en el Reglamento.
 
 El extravío de los documentos, placas y hologramas a que se refiere este artículo, así como los demás que señale esta Ley y su Reglamento deberán notificarse a la Secretaría. Para su reposición, el interesado deberá presentar el documento jurídico que acredite el robo, pérdida o destrucción del mismo, previo pago de los derechos correspondientes.
 
@@ -515,11 +515,11 @@ Dicha cancelación sin perjuicio de las sanciones civiles o penales que correspo
 
 Con independencia de lo establecido en el reglamento relativo a las sanciones que pudieren aplicarse a las personas que contravengan las disposiciones de tránsito y vialidad se dispondrá lo siguiente:
 
-Si el conductor del vehículo presenta una tasa de alcohol en la sangre (BAC) superior a 0.080 miligramos por 100 mililitros o de alcohol en aire espirado (BrAC) superior a 0.40 miligramos/litro o se encuentren bajo el influjo de drogas, psicotrópicos, estupefacientes, u otras sustancias análogas, entre las que se incluirán, en cualquier caso, los medicamentes (sic) u otras sustancias bajo cuyo efecto se altere el estado físico o mental apropiado para conducir sin peligro, además de las sanciones y/o infracciones a las que sea acreedor el referido conductor, se procederá a la suspensión de su licencia o permiso de conducir por un lapso de tiempo de 18 meses.
+I. Si el conductor del vehículo presenta una tasa de alcohol en la sangre (BAC) superior a 0.080 miligramos por 100 mililitros o de alcohol en aire espirado (BrAC) superior a 0.40 miligramos/litro o se encuentren bajo el influjo de drogas, psicotrópicos, estupefacientes, u otras sustancias análogas, entre las que se incluirán, en cualquier caso, los medicamentes (sic) u otras sustancias bajo cuyo efecto se altere el estado físico o mental apropiado para conducir sin peligro, además de las sanciones y/o infracciones a las que sea acreedor el referido conductor, se procederá a la suspensión de su licencia o permiso de conducir por un lapso de tiempo de 18 meses.
 
-Si el conductor del vehículo reincide por segunda ocasión en los supuestos estipulados en la fracción primera de este artículo, y se encontrare conduciendo con licencia o sin ella, además de las sanciones y/o infracciones a las que sea acreedor el referido conductor, se procederá a la suspensión de su licencia o permiso de conducir por un lapso de 3 años.
+II. Si el conductor del vehículo reincide por segunda ocasión en los supuestos estipulados en la fracción primera de este artículo, y se encontrare conduciendo con licencia o sin ella, además de las sanciones y/o infracciones a las que sea acreedor el referido conductor, se procederá a la suspensión de su licencia o permiso de conducir por un lapso de 3 años.
 
-Si el conductor del vehículo reincide por tercera ocasión en los supuestos estipulados en la fracción primera de este artículo, y se encontrare conduciendo con licencia o sin ella, además de las sanciones y/o infracciones a las que sea acreedor el referido conductor, se procederá a la suspensión de su licencia o permiso de conducir de manera definitiva.
+III. Si el conductor del vehículo reincide por tercera ocasión en los supuestos estipulados en la fracción primera de este artículo, y se encontrare conduciendo con licencia o sin ella, además de las sanciones y/o infracciones a las que sea acreedor el referido conductor, se procederá a la suspensión de su licencia o permiso de conducir de manera definitiva.
 
 Los conductores de vehículos destinados al servicio público de transporte, no deberán presentar ninguna cantidad de alcohol en la sangre, síntomas simples de aliento alcohólico, síntomas simples de estar bajo la influencia de enervantes, estupefacientes, psicotrópicos o sustancias análogas, y en caso de presentarlos, el conductor será remitido a la Secretaría en calidad de detenido y será sancionado de acuerdo a este artículo, a los ordenamientos y demás disposiciones legales y normativas aplicables.
 
@@ -529,11 +529,11 @@ Los conductores de vehículos destinados al servicio público de transporte, no 
 
 Los propietarios de los vehículos de combustión, híbridos o mixtos o eléctricos que circulen en las vías públicas del Estado de Yucatán, tendrán las siguientes obligaciones:
 
-Presentar el Vehículo para su registro ante la Secretaría, en el término que establezca el Reglamento;
+I. Presentar el Vehículo para su registro ante la Secretaría, en el término que establezca el Reglamento;
 
-Mantener vigentes todos los requisitos administrativos establecidos en el artículo 25 de esta Ley, para transitar en el Estado de Yucatán, y
+II. Mantener vigentes todos los requisitos administrativos establecidos en el artículo 25 de esta Ley, para transitar en el Estado de Yucatán, y
 
-Los demás que establezca esta Ley, su Reglamento y otras disposiciones legales aplicables.
+III. Los demás que establezca esta Ley, su Reglamento y otras disposiciones legales aplicables.
 
 ###### Artículo 36.
 
@@ -549,55 +549,55 @@ La Secretaría estará a cargo del Registro Estatal de Control Vehicular, que ti
 
 El Registro Estatal de Control Vehicular se integrará con los siguientes rubros:
 
-Vehículos matriculados en el Estado;
+l. Vehículos matriculados en el Estado;
 
-El número de motor;
+a) El número de motor;
 
-El número de serie;
+b) El número de serie;
 
-Los datos que permitan identificar la carrocería;
+c) Los datos que permitan identificar la carrocería;
 
-Placas asignadas al Vehículo, y
+d) Placas asignadas al Vehículo, y
 
-Nombre, denominación o razón social y domicilio del propietario.
+e) Nombre, denominación o razón social y domicilio del propietario.
 
-Bajas;
+II. Bajas;
 
-Cambio de Propietario;
+III. Cambio de Propietario;
 
-Pérdidas;
+IV. Pérdidas;
 
-Robos;
+V. Robos;
 
-Recuperaciones de vehículos;
+VI. Recuperaciones de vehículos;
 
-Pago de contribuciones;
+VII. Pago de contribuciones;
 
-Destrucción de vehículos;
+VIII. Destrucción de vehículos;
 
-Permisos provisionales para conducir sin placas;
+IX. Permisos provisionales para conducir sin placas;
 
-Permisos para aprender a conducir;
+X. Permisos para aprender a conducir;
 
-Licencias y permisos para conducir;
+XI. Licencias y permisos para conducir;
 
-Conductores;
+XII. Conductores;
 
-Infracciones cometidas, y
+a) Infracciones cometidas, y
 
-Reincidencias de infracciones;
+b) Reincidencias de infracciones;
 
-Accidentes de Tránsito;
+XIII. Accidentes de Tránsito;
 
-Personas físicas o morales concesionadas para brindar el servicio público de transporte de pasajeros, de carga, carga especializada, taxis o grúas;
+XIV. Personas físicas o morales concesionadas para brindar el servicio público de transporte de pasajeros, de carga, carga especializada, taxis o grúas;
 
-Vehículos ingresados al depósito de vehículos;
+XV. Vehículos ingresados al depósito de vehículos;
 
-Vehículos destinados para el uso y traslado de personas con discapacidad;
+XVI. Vehículos destinados para el uso y traslado de personas con discapacidad;
 
-Embargos de vehículos decretados por la autoridad competente, y
+XVII. Embargos de vehículos decretados por la autoridad competente, y
 
-Los demás que se establezcan en el Reglamento.
+XVIII. Los demás que se establezcan en el Reglamento.
 
 Los Ayuntamientos, estarán obligadas a proporcionar la información necesaria para integrar el Registro Estatal de Control Vehicular, y compartir la información que obre en sus bases de datos en los términos de esta Ley, su Reglamento y demás disposiciones legales aplicables.
 
@@ -643,11 +643,11 @@ Queda estrictamente prohibida la circulación en carreteras de jurisdicción est
 
 Se exceptúa de lo anterior en los siguientes casos:
 
-Se trate de menores de edad con discapacidad, cuyo transporte debe contener las medidas de seguridad que garanticen su protección.
+I. Se trate de menores de edad con discapacidad, cuyo transporte debe contener las medidas de seguridad que garanticen su protección.
 
-Traslado médico de emergencia.
+II. Traslado médico de emergencia.
 
-Las personas que padecen acondroplasia, trastorno o alteración de talla que sean mayores de 5 años, dentro de lo establecido en el artículo 2 de la Ley General para la Inclusión de las Personas con Discapacidad.
+III. Las personas que padecen acondroplasia, trastorno o alteración de talla que sean mayores de 5 años, dentro de lo establecido en el artículo 2 de la Ley General para la Inclusión de las Personas con Discapacidad.
 
 Adicionalmente para transportar a menores de edad en alguno de los vehículos señalados, se deberán tomar todas las medidas preventivas de seguridad tales como el uso de casco apropiado, así como algún aditamento que los sujete con firmeza a la persona que conduce. Dichas medidas y aditamentos deberán ser de acuerdo al tamaño corporal del menor de edad.
 
@@ -673,91 +673,91 @@ Las autoridades correspondientes tomarán las medidas que procedan para garantiz
 
 Los peatones tendrán preferencia de paso sobre el Tránsito vehicular cuando:
 
-Hayan iniciado su movimiento para atravesar la Vía Pública, siempre que se trate de cruceros o zonas señaladas para ese efecto y los vehículos por su cercanía o velocidad no constituyan un peligro, de acuerdo con lo que disponga el Reglamento;
+I. Hayan iniciado su movimiento para atravesar la Vía Pública, siempre que se trate de cruceros o zonas señaladas para ese efecto y los vehículos por su cercanía o velocidad no constituyan un peligro, de acuerdo con lo que disponga el Reglamento;
 
-Hagan uso de los pasos peatonales, excepto cuando se trate de vehículos de emergencia y seguridad pública en servicios de urgencia;
+II. Hagan uso de los pasos peatonales, excepto cuando se trate de vehículos de emergencia y seguridad pública en servicios de urgencia;
 
-El señalamiento de Vialidad permita el paso simultáneo de vehículos y peatones;
+III. El señalamiento de Vialidad permita el paso simultáneo de vehículos y peatones;
 
-Exista un semáforo u otro Dispositivo para el control del Tránsito y la Vialidad que les permita hacerlo;
+IV. Exista un semáforo u otro Dispositivo para el control del Tránsito y la Vialidad que les permita hacerlo;
 
-El Agente a cargo del control del Tránsito se los indique;
+V. El Agente a cargo del control del Tránsito se los indique;
 
-Hagan uso de la señal favorable del semáforo y no alcancen a cruzar la totalidad de la Vía Pública;
+VI. Hagan uso de la señal favorable del semáforo y no alcancen a cruzar la totalidad de la Vía Pública;
 
-Los vehículos deban dar vuelta para entrar a otra Vía Pública y existan peatones cruzando ésta;
+VII. Los vehículos deban dar vuelta para entrar a otra Vía Pública y existan peatones cruzando ésta;
 
-Transiten sobre el acotamiento, porque no exista zona peatonal;
+VIII. Transiten sobre el acotamiento, porque no exista zona peatonal;
 
-Transiten en tropas en formación, comitivas organizadas o filas escolares;
+IX. Transiten en tropas en formación, comitivas organizadas o filas escolares;
 
-Transiten por la acera o banqueta y algún Conductor deba cruzarla para entrar o salir de una cochera, estacionamiento o calle privada, y
+X. Transiten por la acera o banqueta y algún Conductor deba cruzarla para entrar o salir de una cochera, estacionamiento o calle privada, y
 
-En los demás casos que establezca el Reglamento y otras disposiciones legales aplicables.
+XI. En los demás casos que establezca el Reglamento y otras disposiciones legales aplicables.
 
 ###### Artículo 49.
 
 El peatón deberá:
 
-Cruzar las vías públicas por las esquinas o por las zonas marcadas para tal efecto;
+I. Cruzar las vías públicas por las esquinas o por las zonas marcadas para tal efecto;
 
-Transitar por las aceras o banquetas, sin invadir la Vía Pública de manera intempestiva;
+II. Transitar por las aceras o banquetas, sin invadir la Vía Pública de manera intempestiva;
 
-Obedecer las indicaciones del Agente o semáforo para atravesar la Vía Pública;
+III. Obedecer las indicaciones del Agente o semáforo para atravesar la Vía Pública;
 
-Cruzar las intersecciones que no estén controladas por semáforos o agentes, tomando las medidas precautorias para su seguridad;
+IV. Cruzar las intersecciones que no estén controladas por semáforos o agentes, tomando las medidas precautorias para su seguridad;
 
-En áreas suburbanas o rurales, ceder el paso a los vehículos que se les aproximen;
+V. En áreas suburbanas o rurales, ceder el paso a los vehículos que se les aproximen;
 
-Transitar a su lado derecho en las aceras para no entorpecer la circulación de los demás peatones;
+VI. Transitar a su lado derecho en las aceras para no entorpecer la circulación de los demás peatones;
 
-Utilizar los puentes y pasos peatonales que existan en las vías públicas. A las persona (sic) con discapacidad se les deberá prestar todas las facilidades y seguridad necesaria para efectuar el cruce;
+VII. Utilizar los puentes y pasos peatonales que existan en las vías públicas. A las persona (sic) con discapacidad se les deberá prestar todas las facilidades y seguridad necesaria para efectuar el cruce;
 
-Abordar un Vehículo sin invadir la superficie de rodamiento;
+VIII. Abordar un Vehículo sin invadir la superficie de rodamiento;
 
-Respetar las indicaciones de los agentes, comisionado escolar de Vialidad, auxiliar de Vialidad, patrullero escolar y las señales de los Dispositivos para el Control del Tránsito y la Vialidad, al transitar por la Vía Pública;
+IX. Respetar las indicaciones de los agentes, comisionado escolar de Vialidad, auxiliar de Vialidad, patrullero escolar y las señales de los Dispositivos para el Control del Tránsito y la Vialidad, al transitar por la Vía Pública;
 
-Cruzar las vías públicas sin demora, y
+X. Cruzar las vías públicas sin demora, y
 
-Las demás que establezcan el Reglamento y otras disposiciones legales aplicables.
+XI. Las demás que establezcan el Reglamento y otras disposiciones legales aplicables.
 
 ###### Artículo 50.
 
 El peatón tiene prohibido:
 
-Cruzar entre vehículos que se encuentren sin movimiento temporal por indicación de algún Agente o de algún Dispositivo para el control del Tránsito y la Vialidad;
+I. Cruzar entre vehículos que se encuentren sin movimiento temporal por indicación de algún Agente o de algún Dispositivo para el control del Tránsito y la Vialidad;
 
-Caminar con carga que les obstruya la visibilidad y el libre movimiento;
+II. Caminar con carga que les obstruya la visibilidad y el libre movimiento;
 
-Utilizar la Vía Pública como espacio destinado a la práctica de diversos juegos, carreras u otros similares, sin el permiso de la autoridad competente;
+III. Utilizar la Vía Pública como espacio destinado a la práctica de diversos juegos, carreras u otros similares, sin el permiso de la autoridad competente;
 
-Sujetarse o abordar un Vehículo que se encuentre en movimiento o en circulación;
+IV. Sujetarse o abordar un Vehículo que se encuentre en movimiento o en circulación;
 
-Lanzar o arrojar objetos a los vehículos;
+V. Lanzar o arrojar objetos a los vehículos;
 
-Atravesar vallas militares, policíacas o barreras de cualquier tipo que se instalen para salvaguardar la seguridad y el orden;
+VI. Atravesar vallas militares, policíacas o barreras de cualquier tipo que se instalen para salvaguardar la seguridad y el orden;
 
-Permanecer y obstaculizar las labores de los cuerpos de seguridad o de rescate en un área de siniestro;
+VII. Permanecer y obstaculizar las labores de los cuerpos de seguridad o de rescate en un área de siniestro;
 
-Abordar en estado de ebriedad o bajo la influencia de estupefacientes o psicotrópicos, vehículos del servicio público de transporte colectivo de personas;
+VIII. Abordar en estado de ebriedad o bajo la influencia de estupefacientes o psicotrópicos, vehículos del servicio público de transporte colectivo de personas;
 
-Interferir o impedir que los agentes realicen su labor o trabajo;
+IX. Interferir o impedir que los agentes realicen su labor o trabajo;
 
-Abordar o descender de un Vehículo a mitad de la calle o avenida, fuera de la acera o banqueta o cuando se encuentre estacionado en más de una fila;
+X. Abordar o descender de un Vehículo a mitad de la calle o avenida, fuera de la acera o banqueta o cuando se encuentre estacionado en más de una fila;
 
-Transitar en las aceras o banquetas con bicicletas, triciclos, patinetas, patines así como vehículos motorizados no autorizados por el Reglamento;
+XI. Transitar en las aceras o banquetas con bicicletas, triciclos, patinetas, patines así como vehículos motorizados no autorizados por el Reglamento;
 
-Transitar a lo largo de la superficie de rodamiento, o desplazarse por éstas, en patinetas, patines u otros vehículos no autorizados, salvo que exista el permiso expedido por la autoridad competente;
+XII. Transitar a lo largo de la superficie de rodamiento, o desplazarse por éstas, en patinetas, patines u otros vehículos no autorizados, salvo que exista el permiso expedido por la autoridad competente;
 
-Cruzar intempestivamente la Vía Pública;
+XIII. Cruzar intempestivamente la Vía Pública;
 
-Alterar el orden, la seguridad pública, el Tránsito y la Vialidad;
+XIV. Alterar el orden, la seguridad pública, el Tránsito y la Vialidad;
 
-No cruzar diagonalmente los cruceros;
+XV. No cruzar diagonalmente los cruceros;
 
-Pasar debajo de los vagones del ferrocarril, aún y cuando éste se encuentre estacionado, y
+XVI. Pasar debajo de los vagones del ferrocarril, aún y cuando éste se encuentre estacionado, y
 
-Las demás que establezcan el Reglamento y otras disposiciones legales aplicables.
+XVII. Las demás que establezcan el Reglamento y otras disposiciones legales aplicables.
 
 ###### Artículo 51.
 
@@ -769,19 +769,19 @@ El Reglamento de esta Ley deberá establecer condiciones que favorezcan el Trán
 
 En la Vía Pública queda prohibido:
 
-Exhibir vehículos para su venta fuera de los espacios autorizados para tal efecto, con las excepciones establecidas en el Reglamento;
+I. Exhibir vehículos para su venta fuera de los espacios autorizados para tal efecto, con las excepciones establecidas en el Reglamento;
 
-Depositar objetos, materiales de construcción o de cualquier otra índole;
+II. Depositar objetos, materiales de construcción o de cualquier otra índole;
 
-Estacionar vehículos o remolques deteriorados, inservibles por más de 72 horas;
+III. Estacionar vehículos o remolques deteriorados, inservibles por más de 72 horas;
 
-Fijar anuncios, propaganda, promoción o carteles en los Dispositivos para el control del Tránsito y la Vialidad y en el equipamiento urbano;
+IV. Fijar anuncios, propaganda, promoción o carteles en los Dispositivos para el control del Tránsito y la Vialidad y en el equipamiento urbano;
 
-Reparar vehículos cuando esta actividad se realice de manera habitual o permanente;
+V. Reparar vehículos cuando esta actividad se realice de manera habitual o permanente;
 
-Instalar boyas, topes o cualquier objeto sin autorización de la autoridad competente, así como fijar objetos para apartar áreas de estacionamiento, y
+VI. Instalar boyas, topes o cualquier objeto sin autorización de la autoridad competente, así como fijar objetos para apartar áreas de estacionamiento, y
 
-Las demás actividades que determine el Reglamento y otras disposiciones legales aplicables.
+VII. Las demás actividades que determine el Reglamento y otras disposiciones legales aplicables.
 
 #### Capítulo IV · De los Dispositivos para el Control del Tránsito y la Vialidad
 
@@ -893,15 +893,15 @@ La persona física o moral que pretenda establecer una escuela de manejo de veh�
 
 La persona física o moral, que tenga autorización para establecer una escuela de manejo, deberá contar con lo siguiente:
 
-Vehículos con los dispositivos de seguridad que determine la Secretaría;
+I. Vehículos con los dispositivos de seguridad que determine la Secretaría;
 
-Personal acreditado para impartir los cursos o clases teóricas y prácticas sobre la conducción de vehículos;
+II. Personal acreditado para impartir los cursos o clases teóricas y prácticas sobre la conducción de vehículos;
 
-Instalaciones que cuenten con simuladores, aulas, material didáctico y demás dispositivos pedagógicos o de seguridad que determine la Secretaría;
+III. Instalaciones que cuenten con simuladores, aulas, material didáctico y demás dispositivos pedagógicos o de seguridad que determine la Secretaría;
 
-Póliza de seguro vigente de responsabilidad civil contra daños a terceros en sus bienes e integridad física, y
+IV. Póliza de seguro vigente de responsabilidad civil contra daños a terceros en sus bienes e integridad física, y
 
-Los demás requisitos que establezca el Reglamento.
+V. Los demás requisitos que establezca el Reglamento.
 
 ### Título OCTAVO · ACCIDENTES DE TRÁNSITO Y RESPONSABILIDAD CIVIL
 
@@ -951,19 +951,19 @@ La persona que viole diversas disposiciones de esta Ley y demás reglamentarias,
 
 Las sanciones que se aplicarán por contravenir las disposiciones a esta Ley y las demás reglamentarias, serán las siguientes:
 
-Amonestación o apercibimiento;
+I. Amonestación o apercibimiento;
 
-Multa;
+II. Multa;
 
-Arresto hasta por treinta y seis horas;
+III. Arresto hasta por treinta y seis horas;
 
-Suspensión de licencia o permiso de conducir;
+IV. Suspensión de licencia o permiso de conducir;
 
-Revocación de licencia o permiso de conducir;
+V. Revocación de licencia o permiso de conducir;
 
-Retención de vehículos, y
+VI. Retención de vehículos, y
 
-Las demás que determine el Reglamento.
+VII. Las demás que determine el Reglamento.
 
 El Reglamento de esta Ley, establecerá los parámetros para la aplicación de las sanciones establecidas en esta Ley.
 
@@ -971,13 +971,13 @@ El Reglamento de esta Ley, establecerá los parámetros para la aplicación de l
 
 Las medidas cautelares o preventivas contenidas en este artículo, no tendrán el carácter de sanción, en los términos siguientes:
 
-La inmovilización del Vehículo: por consecuencia del incumplimiento de los preceptos de esta Ley y su Reglamento, pueda derivarse un riesgo grave para la circulación, las personas o sus bienes, en los casos en que:
+I. La inmovilización del Vehículo: por consecuencia del incumplimiento de los preceptos de esta Ley y su Reglamento, pueda derivarse un riesgo grave para la circulación, las personas o sus bienes, en los casos en que:
 
-El Conductor se niegue a someterse a las pruebas que se establezcan para la detección de posibles intoxicaciones por alcohol, drogas, psicotrópicos y demás sustancias similares, o
+a) El Conductor se niegue a someterse a las pruebas que se establezcan para la detección de posibles intoxicaciones por alcohol, drogas, psicotrópicos y demás sustancias similares, o
 
-El Vehículo no cuente con la póliza a que se refiere el artículo 30 de esta Ley.
+b) El Vehículo no cuente con la póliza a que se refiere el artículo 30 de esta Ley.
 
-El retiro del Vehículo de la Vía Pública: siempre que éste constituya peligro, cause graves perturbaciones a la circulación de vehículos, peatones o al funcionamiento de algún servicio público o pueda presumirse racionalmente su abandono.
+II. El retiro del Vehículo de la Vía Pública: siempre que éste constituya peligro, cause graves perturbaciones a la circulación de vehículos, peatones o al funcionamiento de algún servicio público o pueda presumirse racionalmente su abandono.
 
 ###### Artículo 80 Bis.
 
@@ -1023,17 +1023,17 @@ El Secretario de Seguridad Pública del Estado de Yucatán y el Ayuntamiento seg
 
 El Juez de Vialidad tendrá las siguientes facultades y obligaciones:
 
-Conocer del recurso de revisión que se promueva en contra de la calificación e imposición de sanciones por infracciones a esta Ley y su Reglamento;
+I. Conocer del recurso de revisión que se promueva en contra de la calificación e imposición de sanciones por infracciones a esta Ley y su Reglamento;
 
-Llevar un libro de registro de los casos sometidos a su consideración anotándose en el mismo la resolución que emita;
+II. Llevar un libro de registro de los casos sometidos a su consideración anotándose en el mismo la resolución que emita;
 
-Notificar a la Secretaría de Hacienda o la Tesorería Municipal, según el ámbito de su competencia, el asunto en que se confirme, modifique o revoque la sanción pecuniaria por infracciones;
+III. Notificar a la Secretaría de Hacienda o la Tesorería Municipal, según el ámbito de su competencia, el asunto en que se confirme, modifique o revoque la sanción pecuniaria por infracciones;
 
-Rendir al Secretario de Seguridad Pública del Estado de Yucatán o al Ayuntamiento que corresponda, según el ámbito de su competencia, un informe mensual de las actividades que desarrolle;
+IV. Rendir al Secretario de Seguridad Pública del Estado de Yucatán o al Ayuntamiento que corresponda, según el ámbito de su competencia, un informe mensual de las actividades que desarrolle;
 
-Notificar al Secretario de Seguridad Pública del Estado de Yucatán o al Ayuntamiento que corresponda, según el ámbito de su competencia, de las irregularidades detectadas en el proceso de levantamiento de infracciones, y
+V. Notificar al Secretario de Seguridad Pública del Estado de Yucatán o al Ayuntamiento que corresponda, según el ámbito de su competencia, de las irregularidades detectadas en el proceso de levantamiento de infracciones, y
 
-Las demás que le otorgue esta Ley, su Reglamento y otras disposiciones legales aplicables.
+VI. Las demás que le otorgue esta Ley, su Reglamento y otras disposiciones legales aplicables.
 
 #### Capítulo II · Del Recurso de Revisión
 
@@ -1059,47 +1059,47 @@ El Consejo Consultivo de Tránsito y Vialidad del Estado de Yucatán, es un orga
 
 El Consejo Consultivo tiene por objeto:
 
-Coordinar las acciones en materia de Tránsito y Vialidad entre la Administración Pública Estatal y la de los Municipios del Estado;
+I. Coordinar las acciones en materia de Tránsito y Vialidad entre la Administración Pública Estatal y la de los Municipios del Estado;
 
-Analizar, opinar y emitir propuestas sobre las políticas, programas y acciones encaminadas a mejorar el Tránsito y la Vialidad en el Estado de Yucatán, y
+II. Analizar, opinar y emitir propuestas sobre las políticas, programas y acciones encaminadas a mejorar el Tránsito y la Vialidad en el Estado de Yucatán, y
 
-Los demás objetivos que establezca el Reglamento o le encargue el Secretario de Seguridad Pública del Estado de Yucatán.
+III. Los demás objetivos que establezca el Reglamento o le encargue el Secretario de Seguridad Pública del Estado de Yucatán.
 
 ###### Artículo 89.
 
 El Consejo Consultivo, tendrá las siguientes atribuciones:
 
-Analizar y diagnosticar la problemática en materia de Tránsito y Vialidad, así como recomendar la realización de acciones para la modernización de las vialidades;
+I. Analizar y diagnosticar la problemática en materia de Tránsito y Vialidad, así como recomendar la realización de acciones para la modernización de las vialidades;
 
-Opinar y proponer por escrito ante las autoridades competentes, acerca de los comentarios, estudios, propuestas y demandas que en materia de Tránsito y Vialidad, sean presentados al Consejo Consultivo;
+II. Opinar y proponer por escrito ante las autoridades competentes, acerca de los comentarios, estudios, propuestas y demandas que en materia de Tránsito y Vialidad, sean presentados al Consejo Consultivo;
 
-Emitir opiniones acerca de las medidas administrativas y de servicio en materia de Tránsito y Vialidad, que sean acordadas por la Secretaría y las demás autoridades en la materia;
+III. Emitir opiniones acerca de las medidas administrativas y de servicio en materia de Tránsito y Vialidad, que sean acordadas por la Secretaría y las demás autoridades en la materia;
 
-Realizar estudios relacionados con el Tránsito, la Vialidad, la seguridad vial y la prevención de accidentes viales en el Estado de Yucatán;
+IV. Realizar estudios relacionados con el Tránsito, la Vialidad, la seguridad vial y la prevención de accidentes viales en el Estado de Yucatán;
 
-Participar, previa invitación, en la elaboración y revisión de los programas especiales que formulen la Secretaría y otras autoridades en materia de Tránsito y Vialidad;
+V. Participar, previa invitación, en la elaboración y revisión de los programas especiales que formulen la Secretaría y otras autoridades en materia de Tránsito y Vialidad;
 
-Formular estudios técnicos relativos al establecimiento o modificación de vialidades u obras de infraestructura auxiliar al Tránsito y la Vialidad;
+VI. Formular estudios técnicos relativos al establecimiento o modificación de vialidades u obras de infraestructura auxiliar al Tránsito y la Vialidad;
 
-Establecer mecanismos que tiendan a fomentar la cultura y la educación vial, a través de los diversos medios de comunicación;
+VII. Establecer mecanismos que tiendan a fomentar la cultura y la educación vial, a través de los diversos medios de comunicación;
 
-Determinar mecanismos que promuevan la participación de las dependencias y entidades públicas competentes y de la sociedad civil, en la elaboración, seguimiento y evaluación de los programas, proyectos y obras de desarrollo vial;
+VIII. Determinar mecanismos que promuevan la participación de las dependencias y entidades públicas competentes y de la sociedad civil, en la elaboración, seguimiento y evaluación de los programas, proyectos y obras de desarrollo vial;
 
-Formular, ejecutar y actualizar su Programa Anual de Trabajo;
+IX. Formular, ejecutar y actualizar su Programa Anual de Trabajo;
 
-Integrar, las comisiones técnicas temporales necesarias para el desempeño de sus funciones en materia de Tránsito y Vialidad;
+X. Integrar, las comisiones técnicas temporales necesarias para el desempeño de sus funciones en materia de Tránsito y Vialidad;
 
-Promover y apoyar la investigación académica dirigida a resolver la problemática en materia de Tránsito y Vialidad;
+XI. Promover y apoyar la investigación académica dirigida a resolver la problemática en materia de Tránsito y Vialidad;
 
-Implementar cursos de capacitación especializada en materia de Tránsito y Vialidad para las autoridades municipales, cuando éstas lo soliciten al Poder Ejecutivo;
+XII. Implementar cursos de capacitación especializada en materia de Tránsito y Vialidad para las autoridades municipales, cuando éstas lo soliciten al Poder Ejecutivo;
 
-Elaborar un informe anual de sus actividades que contenga además los documentos e información referentes a la problemática actualizada en materia de Tránsito y Vialidad en el Estado;
+XIII. Elaborar un informe anual de sus actividades que contenga además los documentos e información referentes a la problemática actualizada en materia de Tránsito y Vialidad en el Estado;
 
-Proponer a la Secretaría y a las autoridades competentes en la materia, las medidas conducentes para impedir que las personas pongan en riesgo su integridad física realizando determinadas actividades en la Vía Pública o que afecten el Tránsito y la Vialidad;
+XIV. Proponer a la Secretaría y a las autoridades competentes en la materia, las medidas conducentes para impedir que las personas pongan en riesgo su integridad física realizando determinadas actividades en la Vía Pública o que afecten el Tránsito y la Vialidad;
 
-Proponer a las autoridades municipales competentes el retiro, reubicación o modificación de las pantallas luminosas mediante las cuales se proyectan anuncios publicitarios, cuando su intensidad afecte o menoscabe la visibilidad del conductor, y
+XV. Proponer a las autoridades municipales competentes el retiro, reubicación o modificación de las pantallas luminosas mediante las cuales se proyectan anuncios publicitarios, cuando su intensidad afecte o menoscabe la visibilidad del conductor, y
 
-Las demás que determine el Reglamento y sean necesarias para cumplir con su objeto.
+XVI. Las demás que determine el Reglamento y sean necesarias para cumplir con su objeto.
 
 ###### Artículo 90.
 

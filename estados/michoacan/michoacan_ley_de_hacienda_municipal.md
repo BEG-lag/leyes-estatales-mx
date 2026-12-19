@@ -34,13 +34,13 @@ Las Leyes de Ingresos de los Municipios del Estado de Michoacán de Ocampo, que 
 
 Para los efectos de la presente Ley, se entenderá salvo mención expresa:
 
-Autoridad Municipal: Al Presidente Municipal y al Tesorero Municipal de cada uno de los Municipios del Estado;
+I. Autoridad Municipal: Al Presidente Municipal y al Tesorero Municipal de cada uno de los Municipios del Estado;
 
-Código Fiscal Municipal: Al Código Fiscal Municipal del Estado de Michoacán de Ocampo; y,
+II. Código Fiscal Municipal: Al Código Fiscal Municipal del Estado de Michoacán de Ocampo; y,
 
 *REFORMADA, P.O. 9 DE ENERO DE 2026*
 
-Ley de la Función Registral y Catastral: A la Ley de la Función Registral y Catastral del Estado de Michoacán de Ocampo.
+III. Ley de la Función Registral y Catastral: A la Ley de la Función Registral y Catastral del Estado de Michoacán de Ocampo.
 
 Las disposiciones de la presente Ley son aplicables para los 113 Municipios del Estado de Michoacán de Ocampo.
 
@@ -88,11 +88,11 @@ El entero del impuesto sobre Espectáculos Públicos deberá efectuarse en la Te
 
 La Tesorería Municipal correspondiente, podrá establecer cuotas mensuales a los sujetos de este impuesto, cuando la celebración de espectáculos públicos se realice permanentemente en establecimientos fijos. Para la determinación de la cuota mensual que corresponda se tomará en consideración lo siguiente:
 
-El promedio de los ingresos brutos obtenidos por el sujeto de este impuesto en un período determinado, según las circunstancias de cada caso;
+I. El promedio de los ingresos brutos obtenidos por el sujeto de este impuesto en un período determinado, según las circunstancias de cada caso;
 
-Aplicará a los ingresos determinados en los términos del inciso anterior, la tasa que establezcan las Leyes de Ingresos de los Municipios del Estado de Michoacán de Ocampo, para el espectáculo de que se trate; y,
+II. Aplicará a los ingresos determinados en los términos del inciso anterior, la tasa que establezcan las Leyes de Ingresos de los Municipios del Estado de Michoacán de Ocampo, para el espectáculo de que se trate; y,
 
-La cuota determinada se incrementará cada vez que se apliquen los incrementos autorizados a los precios de acceso al evento de que se trate o cuando la Tesorería Municipal correspondiente compruebe mediante intervención, que el ingreso promedio que obtenga el contribuyente en un período determinado, es superior al considerado como base para la determinación de la cuota anterior.
+III. La cuota determinada se incrementará cada vez que se apliquen los incrementos autorizados a los precios de acceso al evento de que se trate o cuando la Tesorería Municipal correspondiente compruebe mediante intervención, que el ingreso promedio que obtenga el contribuyente en un período determinado, es superior al considerado como base para la determinación de la cuota anterior.
 
 Cuando se incrementen los precios de acceso, el incremento a la cuota correspondiente se hará en la misma proporción en que se incrementen los precios, o en su defecto, se llevará a cabo intervención por parte de la Tesorería Municipal correspondiente, para determinar la nueva base de la misma.
 
@@ -102,25 +102,25 @@ Para la designación de interventores y determinación de las cuotas a que se re
 
 Para la determinación y cobro del impuesto sobre Espectáculos Públicos, la Tesorería Municipal correspondiente designará a los interventores atendiendo a lo siguiente:
 
-La designación deberá ser por escrito y dirigida al sujeto del impuesto conforme a la licencia previamente expedida;
+I. La designación deberá ser por escrito y dirigida al sujeto del impuesto conforme a la licencia previamente expedida;
 
-Señalar el lugar y fecha, o en su caso, el período de celebración del evento de que se trate; y,
+II. Señalar el lugar y fecha, o en su caso, el período de celebración del evento de que se trate; y,
 
-Los interventores designados deberán identificarse con credencial vigente, expedida por la autoridad competente del Honorable Ayuntamiento que corresponda.
+III. Los interventores designados deberán identificarse con credencial vigente, expedida por la autoridad competente del Honorable Ayuntamiento que corresponda.
 
 Los interventores designados elaborarán cédula de determinación del impuesto, en la que anotarán los datos siguientes:
 
-Nombre del sujeto del impuesto;
+A) Nombre del sujeto del impuesto;
 
-Fecha de celebración o período y evento de que se trate;
+B) Fecha de celebración o período y evento de que se trate;
 
-Cantidad de boletos por cada localidad, importe unitario, suma por localidad e importe total del ingreso bruto, tasa del impuesto, importe del impuesto, e impuesto total;
+C) Cantidad de boletos por cada localidad, importe unitario, suma por localidad e importe total del ingreso bruto, tasa del impuesto, importe del impuesto, e impuesto total;
 
-Recabará la firma de conformidad del sujeto del impuesto, la firmará en su carácter de interventor designado y entregará el original como comprobante de pago provisional, previa recaudación del impuesto correspondiente;
+D) Recabará la firma de conformidad del sujeto del impuesto, la firmará en su carácter de interventor designado y entregará el original como comprobante de pago provisional, previa recaudación del impuesto correspondiente;
 
-Informará al sujeto del impuesto que podrá acudir a las oficinas de la Tesorería Municipal correspondiente, al día hábil siguiente, a canjear el comprobante provisional por el recibo oficial y que de no hacerlo, aquél adquirirá el carácter de comprobante oficial definitivo; y,
+E) Informará al sujeto del impuesto que podrá acudir a las oficinas de la Tesorería Municipal correspondiente, al día hábil siguiente, a canjear el comprobante provisional por el recibo oficial y que de no hacerlo, aquél adquirirá el carácter de comprobante oficial definitivo; y,
 
-Enterará al día hábil siguiente al de la celebración del evento, el importe del impuesto recaudado a la caja de la Tesorería Municipal correspondiente, conjuntamente con la copia de la cédula de su determinación elaborada.
+F) Enterará al día hábil siguiente al de la celebración del evento, el importe del impuesto recaudado a la caja de la Tesorería Municipal correspondiente, conjuntamente con la copia de la cédula de su determinación elaborada.
 
 Cuando no se permita a los interventores designados, la determinación y cobro del impuesto correspondiente, se estimará el monto a pagar, considerando el aforo y cantidad de asistentes al evento de que se trate o por cualquier otro medio indirecto de apreciación que sirva de base. El pago del monto estimado así como de la sanción correspondiente, se exigirá mediante intervención a la caja o taquilla, en su caso, con el auxilio de la fuerza pública, procediendo en los términos de los incisos d) y e) de este artículo.
 
@@ -130,19 +130,19 @@ Cuando no se permita a los interventores designados, la determinación y cobro d
 
 Los sujetos del impuesto sobre Espectáculos Públicos tendrán, además, las obligaciones siguientes:
 
-Si realizan los espectáculos públicos permanentemente en establecimiento fijo, manifestar por escrito a la Tesorería Municipal correspondiente, dentro de los diez días hábiles siguientes a la fecha en que ocurran: Apertura o cierre de establecimiento, suspensión o reanudación de actividad y cambio de domicilio; y,
+I. Si realizan los espectáculos públicos permanentemente en establecimiento fijo, manifestar por escrito a la Tesorería Municipal correspondiente, dentro de los diez días hábiles siguientes a la fecha en que ocurran: Apertura o cierre de establecimiento, suspensión o reanudación de actividad y cambio de domicilio; y,
 
-Si realizan espectáculos públicos en forma eventual, o si realizándose permanentemente, no se cuenta con establecimiento fijo:
+II. Si realizan espectáculos públicos en forma eventual, o si realizándose permanentemente, no se cuenta con establecimiento fijo:
 
-Presentar ante la Tesorería Municipal correspondiente, la licencia o permiso expedido por autoridad competente y el boletaje emitido para ser sellado, cuando menos con dos días hábiles de anticipación a la fecha de celebración del espectáculo público de que se trate.
+A) Presentar ante la Tesorería Municipal correspondiente, la licencia o permiso expedido por autoridad competente y el boletaje emitido para ser sellado, cuando menos con dos días hábiles de anticipación a la fecha de celebración del espectáculo público de que se trate.
 
 Se exceptúan de la presentación del boletaje para su sellado, a los sujetos que para el acceso al evento de que se trate expidan boletaje en rollo. En estos casos se proporcionarán a los interventores designados los números inicial y final de cada rollo, según localidad y función o evento. Cuando se trate de juegos mecánicos los números inicial y final de cada rollo, según el aparato correspondiente;
 
-No vender boletos de acceso si éstos no están sellados por la Tesorería Municipal correspondiente;
+B) No vender boletos de acceso si éstos no están sellados por la Tesorería Municipal correspondiente;
 
-Destruir los boletos entregados por los espectadores a la entrada del espectáculo y proporcionar a la Tesorería Municipal correspondiente, el boletaje sellado sobrante para su inutilización; y,
+C) Destruir los boletos entregados por los espectadores a la entrada del espectáculo y proporcionar a la Tesorería Municipal correspondiente, el boletaje sellado sobrante para su inutilización; y,
 
-Permitir a los interventores designados, la realización de sus actividades para la determinación y cobro del impuesto correspondiente.
+D) Permitir a los interventores designados, la realización de sus actividades para la determinación y cobro del impuesto correspondiente.
 
 ##### Sección QUINTA · DE LAS INFRACCIONES Y SANCIONES
 
@@ -200,21 +200,21 @@ IMPUESTOS SOBRE EL PATRIMONIO
 
 Es objeto del impuesto Predial:
 
-La propiedad o copropiedad de predios rústicos, urbanos y las construcciones adheridas a ellas, así como la propiedad de condominios;
+I. La propiedad o copropiedad de predios rústicos, urbanos y las construcciones adheridas a ellas, así como la propiedad de condominios;
 
-Los derechos sobre la propiedad o posesión de terrenos ejidales o comunales y de parcelamiento, así como la posesión de construcciones permanentes en zonas urbanas, ejidales o comunales;
+II. Los derechos sobre la propiedad o posesión de terrenos ejidales o comunales y de parcelamiento, así como la posesión de construcciones permanentes en zonas urbanas, ejidales o comunales;
 
-La posesión de predios rústicos o urbanos y las construcciones adheridas a ellos;
+III. La posesión de predios rústicos o urbanos y las construcciones adheridas a ellos;
 
-Cuando por cualquier título se tenga la concesión, uso o goce de predios rústicos o urbanos del dominio del Estado, Municipio o de la Federación;
+IV. Cuando por cualquier título se tenga la concesión, uso o goce de predios rústicos o urbanos del dominio del Estado, Municipio o de la Federación;
 
-El usufructo; y,
+V. El usufructo; y,
 
-La propiedad o concesión de plantas de beneficio y establecimientos mineros o metalúrgicos, en los términos de la Legislación Federal de la materia, comprendiendo:
+VI. La propiedad o concesión de plantas de beneficio y establecimientos mineros o metalúrgicos, en los términos de la Legislación Federal de la materia, comprendiendo:
 
-El terreno; y,
+A) El terreno; y,
 
-Las construcciones y sus mejoras.
+B) Las construcciones y sus mejoras.
 
 ##### Sección SEGUNDA · DE LOS SUJETOS
 
@@ -222,35 +222,35 @@ Las construcciones y sus mejoras.
 
 Son sujetos del impuesto Predial:
 
-Los propietarios, copropietarios, condóminos y poseedores de predios;
+I. Los propietarios, copropietarios, condóminos y poseedores de predios;
 
-Los poseedores de predios;
+II. Los poseedores de predios;
 
-Los titulares de los derechos de propiedad o de posesión de los predios fideicomitidos;
+III. Los titulares de los derechos de propiedad o de posesión de los predios fideicomitidos;
 
-Los titulares de derechos agrarios sobre la propiedad ejidal o comunal, así como los poseedores de construcciones permanentes en zonas urbanas ejidales o comunales;
+IV. Los titulares de derechos agrarios sobre la propiedad ejidal o comunal, así como los poseedores de construcciones permanentes en zonas urbanas ejidales o comunales;
 
-Los poseedores que por cualquier título tengan la concesión, uso o goce de predios del dominio del Estado, de sus Municipios o de la Federación;
+V. Los poseedores que por cualquier título tengan la concesión, uso o goce de predios del dominio del Estado, de sus Municipios o de la Federación;
 
-Los usufructuarios; y,
+VI. Los usufructuarios; y,
 
-Los propietarios de empresas mineras o metalúrgicas, en los términos de la Legislación Federal de la materia.
+VII. Los propietarios de empresas mineras o metalúrgicas, en los términos de la Legislación Federal de la materia.
 
 ###### Artículo 19.
 
 Son solidariamente responsables del pago del impuesto Predial:
 
-Los promitentes vendedores, quienes vendan con reserva de dominio o sujetos a condición;
+I. Los promitentes vendedores, quienes vendan con reserva de dominio o sujetos a condición;
 
-Los nudos propietarios;
+II. Los nudos propietarios;
 
-Los fiduciarios respecto de los bienes sujetos a fideicomiso;
+III. Los fiduciarios respecto de los bienes sujetos a fideicomiso;
 
-Los concesionarios, o quienes no siendo propietarios tengan la explotación de las empresas mineras o metalúrgicas;
+IV. Los concesionarios, o quienes no siendo propietarios tengan la explotación de las empresas mineras o metalúrgicas;
 
-Los adquirentes de predios en relación al impuesto y sus accesorios insolutos a la fecha de la adquisición; en todo caso los predios quedarán preferentemente afectos al pago del impuesto y sus accesorios, independientemente de quien detenta la propiedad o posesión de los mismos; y,
+V. Los adquirentes de predios en relación al impuesto y sus accesorios insolutos a la fecha de la adquisición; en todo caso los predios quedarán preferentemente afectos al pago del impuesto y sus accesorios, independientemente de quien detenta la propiedad o posesión de los mismos; y,
 
-Los funcionarios y empleados públicos que autoricen algún acto jurídico o den trámite a algún documento, sin que esté al corriente en el pago de este impuesto y sus accesorios, independientemente de las sanciones que procedan en su contra.
+VI. Los funcionarios y empleados públicos que autoricen algún acto jurídico o den trámite a algún documento, sin que esté al corriente en el pago de este impuesto y sus accesorios, independientemente de las sanciones que procedan en su contra.
 
 ##### Sección TERCERA · DE LA BASE
 
@@ -258,19 +258,19 @@ Los funcionarios y empleados públicos que autoricen algún acto jurídico o den
 
 La base del impuesto predial tanto de predios urbanos como rústicos será el valor catastral registrado.
 
-La base de este impuesto podrá modificarse por:
+I. La base de este impuesto podrá modificarse por:
 
 *REFORMADO, P.O. 9 DE ENERO DE 2026*
 
-El valor determinado mediante avalúo practicado por la Secretaría de Finanzas y Administración a través del Instituto Registral y Catastral del Estado de Michoacán de Ocampo, o la Autoridad Municipal correspondiente en los términos de la Ley de la Función Registral y Catastral y su Reglamento; y,
+A) El valor determinado mediante avalúo practicado por la Secretaría de Finanzas y Administración a través del Instituto Registral y Catastral del Estado de Michoacán de Ocampo, o la Autoridad Municipal correspondiente en los términos de la Ley de la Función Registral y Catastral y su Reglamento; y,
 
-El valor determinado para efectos del impuesto sobre Adquisición de Inmuebles, en los términos del artículo 53 de esta Ley.
+B) El valor determinado para efectos del impuesto sobre Adquisición de Inmuebles, en los términos del artículo 53 de esta Ley.
 
 No obstante lo establecido en el párrafo anterior, en los casos de adquisición por causa de muerte, de la nuda propiedad, del usufructo y de parte de los derechos de propiedad de un inmueble, no se tomarán en cuenta dichos valores, sino el de avalúo practicado por la Secretaría de Finanzas y Administración.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 9 DE ENERO DE 2026*
 
-Cuando surjan nuevos predios con motivo de la constitución de condominios, conjuntos habitacionales, fraccionamientos o subdivisiones, la base de este impuesto se determinará por la Secretaría de Finanzas y Administración, mediante avalúos que practique conforme a lo dispuesto por la Ley de la Función Registral y Catastral, a partir de la autorización expedida por autoridad competente. Tratándose de condominios, los avalúos se practicarán a partir de la fecha en que se haya autorizado preventivamente la escritura de constitución correspondiente.
+II. Cuando surjan nuevos predios con motivo de la constitución de condominios, conjuntos habitacionales, fraccionamientos o subdivisiones, la base de este impuesto se determinará por la Secretaría de Finanzas y Administración, mediante avalúos que practique conforme a lo dispuesto por la Ley de la Función Registral y Catastral, a partir de la autorización expedida por autoridad competente. Tratándose de condominios, los avalúos se practicarán a partir de la fecha en que se haya autorizado preventivamente la escritura de constitución correspondiente.
 
 *REFORMADO, P.O. 9 DE ENERO DE 2026*
 
@@ -306,27 +306,27 @@ Si como resultado de la determinación del impuesto se obtienen cantidades infer
 
 Independientemente del supuesto a que se refiere el párrafo anterior, previo dictamen de la autoridad fiscal competente, se pagarán cuotas mínimas anuales, respecto de:
 
-Los predios de los planteles escolares públicos destinados al servicio de educación, cuya constitución y funcionamiento se ajusten a las leyes que rigen el Sistema Educativo Nacional, siempre y cuando sea propio.
+I. Los predios de los planteles escolares públicos destinados al servicio de educación, cuya constitución y funcionamiento se ajusten a las leyes que rigen el Sistema Educativo Nacional, siempre y cuando sea propio.
 
 No quedan comprendidos en este supuesto, los inmuebles de los planteles escolares donde se imparta enseñanza preescolar, primaria, secundaria, media superior y superior que cobren colegiaturas;
 
-Los predios que perteneciendo a particulares, estén destinados a un servicio público gratuito autorizado por el Estado o por el Gobierno Municipal, siempre que por los mismos sus propietarios no perciban renta;
+II. Los predios que perteneciendo a particulares, estén destinados a un servicio público gratuito autorizado por el Estado o por el Gobierno Municipal, siempre que por los mismos sus propietarios no perciban renta;
 
-Los predios propiedad de asociaciones, fundaciones e instituciones de beneficencia pública o privada y asociaciones deportivas o sociales que no tengan fines lucrativos, siempre que dichos inmuebles estén destinados directamente a los fines de las mismas;
+III. Los predios propiedad de asociaciones, fundaciones e instituciones de beneficencia pública o privada y asociaciones deportivas o sociales que no tengan fines lucrativos, siempre que dichos inmuebles estén destinados directamente a los fines de las mismas;
 
-Los predios que pertenezcan a:
+IV. Los predios que pertenezcan a:
 
-Veteranos de la Revolución o a su cónyuge;
+A) Veteranos de la Revolución o a su cónyuge;
 
-Personas incapacitadas físicamente para trabajar; y,
+B) Personas incapacitadas físicamente para trabajar; y,
 
-Jubilados y pensionados o a su cónyuge, siempre y cuando no perciban ingresos por otros conceptos.
+C) Jubilados y pensionados o a su cónyuge, siempre y cuando no perciban ingresos por otros conceptos.
 
 Para los efectos de este inciso, el pago de la cuota mínima anual procederá siempre y cuando sólo posean un predio;
 
-Predios con restricciones de uso de suelo, por disposición oficial, siempre y cuando no se exploten con fines de lucro; y,
+V. Predios con restricciones de uso de suelo, por disposición oficial, siempre y cuando no se exploten con fines de lucro; y,
 
-Los predios que se destinen totalmente en la instalación de nuevas industrias, ya sean micro, pequeñas, medianas y grandes, por el término de diez años a partir de la fecha de inicio de la construcción, y siempre y cuando se cumpla con los requisitos establecidos por la Ley de Fomento y Desarrollo Económico del Estado de Michoacán de Ocampo.
+VI. Los predios que se destinen totalmente en la instalación de nuevas industrias, ya sean micro, pequeñas, medianas y grandes, por el término de diez años a partir de la fecha de inicio de la construcción, y siempre y cuando se cumpla con los requisitos establecidos por la Ley de Fomento y Desarrollo Económico del Estado de Michoacán de Ocampo.
 
 Cuando por cualquier causa se cambie el uso del predio a propósito distinto del señalado en el párrafo anterior, se dejará de causar la cuota mínima anual y se aplicará lo dispuesto en el primer párrafo de este artículo.
 
@@ -430,11 +430,11 @@ Si transcurre dicho plazo y no se expresan los datos o no se presentan los docum
 
 Las manifestaciones a que se refiere este Capítulo y la Ley de la Función Registral y Catastral del Estado de Michoacán de Ocampo, respecto de contratos de compraventa o cualesquiera otros transmitivos de dominio, resoluciones administrativas o judiciales, deberán presentarse dentro de los quince días hábiles contados a partir de los siguientes supuestos:
 
-La fecha de firma, autorización y conclusión de la escritura por los otorgantes o representantes legales, los testigos e intérpretes si los hubiere;
+I. La fecha de firma, autorización y conclusión de la escritura por los otorgantes o representantes legales, los testigos e intérpretes si los hubiere;
 
-La fecha; en que hubiere causado ejecutoria o estado la resolución judicial y se expidan los oficios y copias certificadas de la misma o se hubiere notificado la resolución administrativa; y,
+II. La fecha; en que hubiere causado ejecutoria o estado la resolución judicial y se expidan los oficios y copias certificadas de la misma o se hubiere notificado la resolución administrativa; y,
 
-La fecha; de firma, autorización y conclusión de celebración del contrato privado o documento de que se trate.
+III. La fecha; de firma, autorización y conclusión de celebración del contrato privado o documento de que se trate.
 
 También se considerarán comprendidas en este Capítulo las manifestaciones de división o fusión de predios, en que no se opere transmisión de dominio alguno, porque las porciones de predio dividido no salen del dominio del propietario o porque los predios divididos o fusionados sean de un sólo propietario.
 
@@ -454,11 +454,11 @@ El Impuesto Predial se causará aplicando las tasas que fije anualmente la Ley d
 
 Este impuesto se sujetará además a las siguientes bases:
 
-Cuando haya parcelamiento ejidal de la tierra, provisional o definitivo, el impuesto lo cubrirá individualmente cada ejidatario. Si no hay parcelamiento, el impuesto será pagado por el núcleo de población, y por lo mismo, obliga a todos los ejidatarios que lo forman;
+I. Cuando haya parcelamiento ejidal de la tierra, provisional o definitivo, el impuesto lo cubrirá individualmente cada ejidatario. Si no hay parcelamiento, el impuesto será pagado por el núcleo de población, y por lo mismo, obliga a todos los ejidatarios que lo forman;
 
-Tratándose de posesiones provisionales, los ejidatarios pagarán en el primer año, el 25% del impuesto Predial que les corresponda; y en los subsecuentes el impuesto aumentará en un 10% cada año, hasta alcanzar la cuota total, o hasta que se ejecute la resolución presidencial, de acuerdo con los avisos que den las autoridades agrarias; y,
+II. Tratándose de posesiones provisionales, los ejidatarios pagarán en el primer año, el 25% del impuesto Predial que les corresponda; y en los subsecuentes el impuesto aumentará en un 10% cada año, hasta alcanzar la cuota total, o hasta que se ejecute la resolución presidencial, de acuerdo con los avisos que den las autoridades agrarias; y,
 
-Las sociedades, agrupaciones, empresas o personas que exploten bosques de comunidades agrarias o de sociedades cooperativas agrícolas, están obligadas a exhibir a las autoridades fiscales las guías, contratos o documentos que sean necesarios para definir el impuesto Predial Ejidal que corresponda al fisco municipal y para calcular el monto del impuesto de dichas comunidades; en la inteligencia de que el valor de esta tributación predial, no será determinado sobre la base de contratos de arrendamiento, sino sobre el producto total que se obtenga. De no exhibir esos documentos serán sancionados de conformidad con el Código Fiscal vigente.
+III. Las sociedades, agrupaciones, empresas o personas que exploten bosques de comunidades agrarias o de sociedades cooperativas agrícolas, están obligadas a exhibir a las autoridades fiscales las guías, contratos o documentos que sean necesarios para definir el impuesto Predial Ejidal que corresponda al fisco municipal y para calcular el monto del impuesto de dichas comunidades; en la inteligencia de que el valor de esta tributación predial, no será determinado sobre la base de contratos de arrendamiento, sino sobre el producto total que se obtenga. De no exhibir esos documentos serán sancionados de conformidad con el Código Fiscal vigente.
 
 El impuesto Predial de los bienes comunales, se sujetará a las disposiciones contenidas en el artículo anterior, en cuanto sean aplicables.
 
@@ -522,35 +522,35 @@ IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES
 
 Es objeto del impuesto sobre Adquisición de Inmuebles, la adquisición de éstos que se derive de:
 
-Todo acto por el que se transmita la propiedad, incluyendo la donación, la que ocurra por causa de muerte y la aportación a toda clase de asociaciones o sociedades a excepción de las que se realicen al constituir la copropiedad o la sociedad conyugal, siempre que sean inmuebles propiedad de los copropietarios o de los cónyuges;
+I. Todo acto por el que se transmita la propiedad, incluyendo la donación, la que ocurra por causa de muerte y la aportación a toda clase de asociaciones o sociedades a excepción de las que se realicen al constituir la copropiedad o la sociedad conyugal, siempre que sean inmuebles propiedad de los copropietarios o de los cónyuges;
 
-La compraventa en la que el vendedor se reserve el dominio, aún y cuando la transferencia de ésta opere con posterioridad;
+II. La compraventa en la que el vendedor se reserve el dominio, aún y cuando la transferencia de ésta opere con posterioridad;
 
-La promesa de adquirir, cuando se pacte que el futuro comprador entrará en posesión de los bienes o que el futuro vendedor recibirá el precio de la venta o parte de él, antes de que se celebre el contrato prometido:
+III. La promesa de adquirir, cuando se pacte que el futuro comprador entrará en posesión de los bienes o que el futuro vendedor recibirá el precio de la venta o parte de él, antes de que se celebre el contrato prometido:
 
-La cesión de derechos del comprador o del futuro comprador en los casos de las fracciones II y III que anteceden, respectivamente;
+IV. La cesión de derechos del comprador o del futuro comprador en los casos de las fracciones II y III que anteceden, respectivamente;
 
-Fusión de sociedades;
+V. Fusión de sociedades;
 
-La dación en pago y la liquidación, reducción de capital, pago en especie de remanentes, utilidades o dividendos de asociaciones o sociedades civiles o mercantiles;
+VI. La dación en pago y la liquidación, reducción de capital, pago en especie de remanentes, utilidades o dividendos de asociaciones o sociedades civiles o mercantiles;
 
-Constitución de usufructo, transmisión de éste o de la nuda propiedad, así como la extinción del usufructo temporal;
+VII. Constitución de usufructo, transmisión de éste o de la nuda propiedad, así como la extinción del usufructo temporal;
 
-Prescripción Positiva;
+VIII. Prescripción Positiva;
 
-La cesión de derechos del heredero, legatario o copropietario, en la parte relativa y en proporción a los inmuebles;
+IX. La cesión de derechos del heredero, legatario o copropietario, en la parte relativa y en proporción a los inmuebles;
 
 Se entenderá como cesión de derechos la renuncia de la herencia o legado, efectuada después de la declaratoria de herederos o legatarios.
 
-La enajenación a través de fideicomiso, en los términos del artículo 14 del Código Fiscal de la Federación;
+X. La enajenación a través de fideicomiso, en los términos del artículo 14 del Código Fiscal de la Federación;
 
-La división de la copropiedad y la disolución de la sociedad conyugal, por la parte que se adquiera en demasía del porciento (sic) que le correspondía al copropietario o cónyuge;
+XI. La división de la copropiedad y la disolución de la sociedad conyugal, por la parte que se adquiera en demasía del porciento (sic) que le correspondía al copropietario o cónyuge;
 
-En las permutas se considerará que se efectúan dos adquisiciones;
+XII. En las permutas se considerará que se efectúan dos adquisiciones;
 
-Resoluciones judiciales o administrativas; y,
+XIII. Resoluciones judiciales o administrativas; y,
 
-Adjudicación de la propiedad de inmuebles en virtud de remate judicial o administrativo.
+XIV. Adjudicación de la propiedad de inmuebles en virtud de remate judicial o administrativo.
 
 ##### Sección SEGUNDA · DE LOS SUJETOS Y RESPONSABLES SOLIDARIOS
 
@@ -562,13 +562,13 @@ Están obligados al pago del impuesto Sobre Adquisición de Inmuebles, las perso
 
 Son solidariamente responsables del pago del impuesto sobre Adquisición de Inmuebles y sus accesorios, los siguientes:
 
-Los transmitentes, cuando el adquirente lo haya eludido;
+I. Los transmitentes, cuando el adquirente lo haya eludido;
 
-Los notarios públicos, corredores y demás funcionarios encargados de llevar la fe pública, cuando autoricen algún documento que sea objeto del impuesto sin que previamente se haya efectuado el pago correspondiente a la Tesorería Municipal donde se encuentre ubicado el inmueble;
+II. Los notarios públicos, corredores y demás funcionarios encargados de llevar la fe pública, cuando autoricen algún documento que sea objeto del impuesto sin que previamente se haya efectuado el pago correspondiente a la Tesorería Municipal donde se encuentre ubicado el inmueble;
 
-Los demás funcionarios y empleados que inscriban o registren esta clase de documentos sin comprobar que se hayan cumplido las obligaciones inherentes a este gravamen; y,
+III. Los demás funcionarios y empleados que inscriban o registren esta clase de documentos sin comprobar que se hayan cumplido las obligaciones inherentes a este gravamen; y,
 
-Los peritos valuadores autorizados que no apliquen correctamente en la valuación de predios, los valores unitarios aprobados, atendiendo a la clasificación del terreno y construcción de que se trate, por las cantidades dejadas de recaudar.
+IV. Los peritos valuadores autorizados que no apliquen correctamente en la valuación de predios, los valores unitarios aprobados, atendiendo a la clasificación del terreno y construcción de que se trate, por las cantidades dejadas de recaudar.
 
 ##### Sección TERCERA · DE LA BASE
 
@@ -596,21 +596,21 @@ Para efectuar la reducción a que se refiere el artículo anterior, se aplicará
 
 La reducción se realizará conforme a lo siguiente:
 
-Se considerarán como un sólo inmueble los bienes que sean o resulten colindantes adquiridos por la misma persona en un período de 24 meses. De la suma de los precios o valores de los predios, únicamente se tendrá derecho a hacer una sola vez la reducción, la que se calculará al momento en que se realice la primera adquisición.
+I. Se considerarán como un sólo inmueble los bienes que sean o resulten colindantes adquiridos por la misma persona en un período de 24 meses. De la suma de los precios o valores de los predios, únicamente se tendrá derecho a hacer una sola vez la reducción, la que se calculará al momento en que se realice la primera adquisición.
 
 Asimismo sólo tendrán derecho a hacer una reducción las personas físicas o morales que dentro del período antes mencionado, adquieran lotes en un mismo fraccionamiento, sin importar la distancia que dichos lotes guarden entre sí.
 
 El adquirente deberá manifestar bajo protesta de decir verdad, al fedatario ante quien formalice toda adquisición, si el inmueble objeto de la operación se encuentra comprendido en algunos de los supuestos de este artículo, para que se ajuste al monto de la reducción, pagando en su caso las diferencias del impuesto que correspondan;
 
-Cuando se adquiera parte de los derechos de propiedad de un inmueble, la reducción se hará en la proporción que corresponda a dicha parte;
+II. Cuando se adquiera parte de los derechos de propiedad de un inmueble, la reducción se hará en la proporción que corresponda a dicha parte;
 
-Tratándose del usufructo o de la nuda propiedad, únicamente se tendrá derecho al 50% de la reducción por cada uno de ellos;
+III. Tratándose del usufructo o de la nuda propiedad, únicamente se tendrá derecho al 50% de la reducción por cada uno de ellos;
 
-Tratándose de condominios, la reducción se hará por cada uno de los apartamentos, locales o cajones de estacionamiento en su caso. Lo dispuesto en esta fracción no es aplicable a hoteles;
+IV. Tratándose de condominios, la reducción se hará por cada uno de los apartamentos, locales o cajones de estacionamiento en su caso. Lo dispuesto en esta fracción no es aplicable a hoteles;
 
-No se considerarán departamentos habitacionales, los que por sus características originales, se destinen a servicios domésticos o de portería, aún y cuando se utilicen para otros fines; y,
+V. No se considerarán departamentos habitacionales, los que por sus características originales, se destinen a servicios domésticos o de portería, aún y cuando se utilicen para otros fines; y,
 
-Para el caso de adquisición de inmuebles construidos que tengan distintos usos, las reducciones que le correspondan conforme al artículo 53 de esta Ley, serán aplicadas proporcionalmente, dicha proporción será determinada en función del valor del inmueble que tenga cada parte con distinto uso, respecto del valor total del predio determinado en el avalúo que se presenta anexo al aviso de adquisición de inmuebles.
+VI. Para el caso de adquisición de inmuebles construidos que tengan distintos usos, las reducciones que le correspondan conforme al artículo 53 de esta Ley, serán aplicadas proporcionalmente, dicha proporción será determinada en función del valor del inmueble que tenga cada parte con distinto uso, respecto del valor total del predio determinado en el avalúo que se presenta anexo al aviso de adquisición de inmuebles.
 
 ###### Artículo 55.
 
@@ -624,23 +624,23 @@ Para los efectos del impuesto sobre Adquisición de Inmuebles, el avalúo que pr
 
 Los sujetos de este impuesto lo enterarán mediante declaración que presentarán en los tantos requeridos, en la Tesorería Municipal que corresponda al Municipio en donde se encuentre el inmueble de que se trate, la que contendrá los datos que exija la forma oficial autorizada para tal efecto:
 
-Nombres y domicilios de los contratantes o del adquirente, en su caso;
+I. Nombres y domicilios de los contratantes o del adquirente, en su caso;
 
-Fecha en que se extendió la escritura ante notario, de la celebración del contrato privado o de la resolución judicial, y en este último caso, fecha en que se causó ejecutoria;
+II. Fecha en que se extendió la escritura ante notario, de la celebración del contrato privado o de la resolución judicial, y en este último caso, fecha en que se causó ejecutoria;
 
-Nombre del notario ante quien se haya extendido la escritura, mención de que se trata de contrato privado o indicación del juzgado que dictó la resolución;
+III. Nombre del notario ante quien se haya extendido la escritura, mención de que se trata de contrato privado o indicación del juzgado que dictó la resolución;
 
-Naturaleza del acto o concepto de la adquisición;
+IV. Naturaleza del acto o concepto de la adquisición;
 
-Ubicación, nomenclatura, superficie y linderos del predio;
+V. Ubicación, nomenclatura, superficie y linderos del predio;
 
-Antecedentes de propiedad del inmueble en el Registro Público de la Propiedad;
+VI. Antecedentes de propiedad del inmueble en el Registro Público de la Propiedad;
 
-Número de la cuenta del impuesto predial del inmueble;
+VII. Número de la cuenta del impuesto predial del inmueble;
 
-Croquis de localización del predio, con sus respectivos nombres de calle; y,
+VIII. Croquis de localización del predio, con sus respectivos nombres de calle; y,
 
-Los demás datos que exija la forma oficial en que deberán hacerse las declaraciones.
+IX. Los demás datos que exija la forma oficial en que deberán hacerse las declaraciones.
 
 Si el acto o contrato transmitivo de dominio se hace constar en la escritura otorgada en el Estado, la declaración será firmada por los interesados o por el notario y presentada por este último en los términos de esta Ley.
 
@@ -666,11 +666,11 @@ Cuando lo estime necesario, la Tesorería Municipal correspondiente podrá solic
 
 Las declaraciones a que se refiere el artículo anterior, se presentarán en las formas oficiales aprobadas para efectos del artículo 82 de la Ley de la Función Registral y Catastral, dentro del plazo de quince días hábiles naturales contados a partir de:
 
-La fecha de firma de la escritura pública o privada por los otorgantes o representantes legales, los testigos e intérpretes si los hubiere;
+I. La fecha de firma de la escritura pública o privada por los otorgantes o representantes legales, los testigos e intérpretes si los hubiere;
 
-La fecha en que hubiere causado ejecutoria o estado la resolución judicial o se hubiere notificado la resolución administrativa; y,
+II. La fecha en que hubiere causado ejecutoria o estado la resolución judicial o se hubiere notificado la resolución administrativa; y,
 
-La fecha de celebración del contrato privado o documento de que se trate.
+III. La fecha de celebración del contrato privado o documento de que se trate.
 
 ###### Artículo 58.
 
@@ -754,15 +754,15 @@ El monto total de la contribución que realizarán los beneficiarios, en cada ca
 
 El costo por derramar de una obra de urbanización, estará constituido por lo siguiente:
 
-Importe del anteproyecto y del proyecto;
+I. Importe del anteproyecto y del proyecto;
 
-Importe de las indemnizaciones;
+II. Importe de las indemnizaciones;
 
-Importe de la obra de urbanización;
+III. Importe de la obra de urbanización;
 
-Pago de intereses y gastos bancarios si se requiere financiamiento; y,
+IV. Pago de intereses y gastos bancarios si se requiere financiamiento; y,
 
-Gastos generales para la realización del proyecto.
+V. Gastos generales para la realización del proyecto.
 
 ###### Artículo 71.
 
@@ -782,17 +782,17 @@ La contribución deberá ser pagada en la fecha que señale el Decreto Legislati
 
 Para calcular la contribución se requiere determinar primeramente su área de imposición atendiendo a los siguientes factores:
 
-Las características, magnitud e importancia de la obra; y,
+I. Las características, magnitud e importancia de la obra; y,
 
-La estimación de los beneficios que se derivan de la obra, y de los que se traduzcan en forma de aumento de valor de los terrenos de la zona o zonas que abarque, considerando las condiciones previas y posteriores a la ejecución de la obra, así como el alcance o extensión de los beneficios o aumentos de valor para los predios colindantes o próximos a dicha obra.
+II. La estimación de los beneficios que se derivan de la obra, y de los que se traduzcan en forma de aumento de valor de los terrenos de la zona o zonas que abarque, considerando las condiciones previas y posteriores a la ejecución de la obra, así como el alcance o extensión de los beneficios o aumentos de valor para los predios colindantes o próximos a dicha obra.
 
 ###### Artículo 75.
 
 Determinada dicha área de imposición, se calculará la contribución correspondiente a cada predio, tomándose para ello en cuenta lo siguiente:
 
-Costo de la obra por desembolsar; y,
+I. Costo de la obra por desembolsar; y,
 
-El plano de conjunto del área de imposición, señalándose para cada predio su ubicación, su área, la distancia de su centro de gravedad al eje de la mejora, y sus características propias como son: su importancia actual y futura probable dentro de la zona en que esté ubicado, así como la proporcionalidad actual y futura probable, respecto a la importancia entre él y los demás predios de manzana, entre él y las demás manzanas de su zona y entre él y las demás zonas incluidas en el área de imposición en su caso.
+II. El plano de conjunto del área de imposición, señalándose para cada predio su ubicación, su área, la distancia de su centro de gravedad al eje de la mejora, y sus características propias como son: su importancia actual y futura probable dentro de la zona en que esté ubicado, así como la proporcionalidad actual y futura probable, respecto a la importancia entre él y los demás predios de manzana, entre él y las demás manzanas de su zona y entre él y las demás zonas incluidas en el área de imposición en su caso.
 
 ###### Artículo 76.
 
@@ -806,21 +806,21 @@ La Tesorería Municipal correspondiente formulará la liquidación de la contrib
 
 La notificación de la liquidación deberá practicarse mediante un instructivo que contenga:
 
-Nombre del propietario;
+I. Nombre del propietario;
 
-La ubicación del predio;
+II. La ubicación del predio;
 
-La superficie real;
+III. La superficie real;
 
-La superficie afecta a la contribución;
+IV. La superficie afecta a la contribución;
 
-La distancia al eje de la obra;
+V. La distancia al eje de la obra;
 
-El monto total de la derrama;
+VI. El monto total de la derrama;
 
-La cuota de imposición por metro cuadrado; y,
+VII. La cuota de imposición por metro cuadrado; y,
 
-El importe líquido total de la contribución.
+VIII. El importe líquido total de la contribución.
 
 ##### Sección QUINTA · DE LAS DISPOSICIONES GENERALES
 
@@ -858,13 +858,13 @@ Las infracciones al presente Capítulo, se sancionarán conforme las disposicion
 
 Es objeto de la Aportación para Mejoras a que se refiere este Capítulo, la realización por parte de los Ayuntamientos de las siguientes obras públicas de urbanización:
 
-Construcción o reparación de pavimentos;
+I. Construcción o reparación de pavimentos;
 
-Construcción o reparación de banquetas;
+II. Construcción o reparación de banquetas;
 
-Instalación de tuberías de distribución de agua potable; y,
+III. Instalación de tuberías de distribución de agua potable; y,
 
-Cualquier otra obra similar considerada de urbanización.
+IV. Cualquier otra obra similar considerada de urbanización.
 
 ###### Artículo 86.
 
@@ -886,13 +886,13 @@ La contribución a que se refiere este Capítulo se pagará al terminarse las ob
 
 Para la determinación de las cuotas que los contribuyentes deban pagar por concepto de Aportación para Mejoras, se observarán las reglas siguientes:
 
-Cuando se trate de obras de construcción o reparación de pavimentos del arroyo de la calle, la contribución se pagará por los propietarios o poseedores de los predios ubicados a uno y otro lado de la calle;
+I. Cuando se trate de obras de construcción o reparación de pavimentos del arroyo de la calle, la contribución se pagará por los propietarios o poseedores de los predios ubicados a uno y otro lado de la calle;
 
-Tratándose de construcción o reparación de banquetas, pagarán la contribución los propietarios o poseedores de predios ubicados en el lado de la calle en que se construya o repare la banqueta;
+II. Tratándose de construcción o reparación de banquetas, pagarán la contribución los propietarios o poseedores de predios ubicados en el lado de la calle en que se construya o repare la banqueta;
 
-En el caso de instalación de tuberías de distribución de agua potable, la contribución la pagarán los propietarios o poseedores de los predios ubicados a uno y a otro lado de la calle, si la tubería presta servicios a ambas aceras. Si las tuberías instaladas solamente proporcionan servicio a los predios en una de las aceras de la calle, sólo los propietarios o poseedores de éstos están obligados a pagar la contribución; y,
+III. En el caso de instalación de tuberías de distribución de agua potable, la contribución la pagarán los propietarios o poseedores de los predios ubicados a uno y a otro lado de la calle, si la tubería presta servicios a ambas aceras. Si las tuberías instaladas solamente proporcionan servicio a los predios en una de las aceras de la calle, sólo los propietarios o poseedores de éstos están obligados a pagar la contribución; y,
 
-Para el pago de otras construcciones o instalaciones de obras públicas de urbanización, se aplicará la regla similar de las fracciones anteriores.
+IV. Para el pago de otras construcciones o instalaciones de obras públicas de urbanización, se aplicará la regla similar de las fracciones anteriores.
 
 ##### Sección CUARTA · DISPOSICIONES GENERALES
 
@@ -972,19 +972,19 @@ Son sujetos de este derecho las personas físicas o morales propietarias, poseed
 
 La base gravable de este derecho, es el gasto que implica al Municipio la prestación del servicio de alumbrado público, la cual se integra de los conceptos siguientes:
 
-El importe del suministro de energía eléctrica para la prestación del servicio de alumbrado público;
+I. El importe del suministro de energía eléctrica para la prestación del servicio de alumbrado público;
 
-Los sueldos del personal necesario para la prestación del servicio de alumbrado público;
+II. Los sueldos del personal necesario para la prestación del servicio de alumbrado público;
 
-El costo de los insumos y materiales necesarios para la planeación, operación y mantenimiento de la infraestructura del servicio de alumbrado público;
+III. El costo de los insumos y materiales necesarios para la planeación, operación y mantenimiento de la infraestructura del servicio de alumbrado público;
 
-El costo de los equipos requeridos para la planeación, instalación, conservación, y operación de la infraestructura del alumbrado público;
+IV. El costo de los equipos requeridos para la planeación, instalación, conservación, y operación de la infraestructura del alumbrado público;
 
-El costo de los insumos requeridos para la reposición al término de vida útil y/o actualización tecnológica, de la infraestructura e instalaciones del servicio de alumbrado público;
+V. El costo de los insumos requeridos para la reposición al término de vida útil y/o actualización tecnológica, de la infraestructura e instalaciones del servicio de alumbrado público;
 
-Los gastos relativos a la administración y recaudación del pago de los derechos del servicio de alumbrado público; y,
+VI. Los gastos relativos a la administración y recaudación del pago de los derechos del servicio de alumbrado público; y,
 
-En general el costo que representa al Municipio correspondiente la instalación de la infraestructura para el servicio de alumbrado público.
+VII. En general el costo que representa al Municipio correspondiente la instalación de la infraestructura para el servicio de alumbrado público.
 
 ##### Sección QUINTA · DEL PAGO DEL DERECHO
 
@@ -1276,17 +1276,17 @@ El derecho por expedición, revalidación y canje de permisos o licencias de fun
 
 Cualquier cambio o modificación de las características del establecimiento o negociación, deberá avisarse por escrito, a la Tesorería Municipal que corresponda, conforme a lo siguiente:
 
-En caso de traspaso, con diez días hábiles de anticipación y no podrá efectuarse éste sin que previamente se compruebe que el establecimiento o negociación está al corriente en el pago de sus obligaciones fiscales;
+I. En caso de traspaso, con diez días hábiles de anticipación y no podrá efectuarse éste sin que previamente se compruebe que el establecimiento o negociación está al corriente en el pago de sus obligaciones fiscales;
 
-En caso de cambio de nombre o razón social, con diez días hábiles de anticipación;
+II. En caso de cambio de nombre o razón social, con diez días hábiles de anticipación;
 
-En caso de modificación del capital social, dentro de los diez días hábiles siguientes de aquel en que se efectúe;
+III. En caso de modificación del capital social, dentro de los diez días hábiles siguientes de aquel en que se efectúe;
 
-En caso de cambio de local, el aviso se dará con diez días hábiles de anticipación como mínimo, acompañándose de los certificados necesarios que expida la Presidencia Municipal respectiva, de que el nuevo local reúne los requisitos y condiciones necesarias para su objeto;
+IV. En caso de cambio de local, el aviso se dará con diez días hábiles de anticipación como mínimo, acompañándose de los certificados necesarios que expida la Presidencia Municipal respectiva, de que el nuevo local reúne los requisitos y condiciones necesarias para su objeto;
 
-En caso de que se cambie el giro o actividad de la negociación o establecimiento, se considerará como apertura; y,
+V. En caso de que se cambie el giro o actividad de la negociación o establecimiento, se considerará como apertura; y,
 
-En caso de clausura, dentro de los siguientes veinte días naturales.
+VI. En caso de clausura, dentro de los siguientes veinte días naturales.
 
 ###### Artículo 143.
 
@@ -1488,19 +1488,19 @@ Las infracciones al presente Capítulo se sancionarán conforme lo dispone el C�
 
 Es objeto de los derechos a que se refiere este Capítulo, la prestación de servicios que proporcione el Ayuntamiento respectivo, sobre:
 
-Autorización de fraccionamientos, condominios y conjuntos habitacionales;
+I. Autorización de fraccionamientos, condominios y conjuntos habitacionales;
 
-Revisión de proyectos de fraccionamientos y rectificación de autorización de fraccionamientos, condominios y conjuntos habitacionales;
+II. Revisión de proyectos de fraccionamientos y rectificación de autorización de fraccionamientos, condominios y conjuntos habitacionales;
 
-Inspecciones del desarrollo de fraccionamientos;
+III. Inspecciones del desarrollo de fraccionamientos;
 
-Revisión de proyectos para el desarrollo de condominios y conjuntos habitacionales;
+IV. Revisión de proyectos para el desarrollo de condominios y conjuntos habitacionales;
 
-Elaboración de estudios y proyectos para fraccionamientos populares de urbanización;
+V. Elaboración de estudios y proyectos para fraccionamientos populares de urbanización;
 
-Por subdivisiones y fusiones de predios; y,
+VI. Por subdivisiones y fusiones de predios; y,
 
-Asesoría y supervisión de obras de urbanización.
+VII. Asesoría y supervisión de obras de urbanización.
 
 ##### Sección SEGUNDA · DE LOS SUJETOS
 
@@ -1604,15 +1604,15 @@ Tendrán el carácter de productos, las contraprestaciones por los servicios que
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-Rendimiento o intereses de capital y valores del Estado;
+I. Rendimiento o intereses de capital y valores del Estado;
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-Venta de publicaciones oficiales que edite el Municipio respectivo; y,
+II. Venta de publicaciones oficiales que edite el Municipio respectivo; y,
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-Otros Productos, que señalen las Leyes de Ingresos de los Municipios del Estado de Michoacán de Ocampo para el ejercicio fiscal respectivo.
+III. Otros Productos, que señalen las Leyes de Ingresos de los Municipios del Estado de Michoacán de Ocampo para el ejercicio fiscal respectivo.
 
 ###### Artículo 188.
 
@@ -1658,69 +1658,69 @@ Son los ingresos que percibe el Municipio por funciones de derecho público dist
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 31 DE DICIEMBRE DE 2021*
 
-Por Venta de Bases de Licitación:
+I. Por Venta de Bases de Licitación:
 
-Bases de invitación restringida; y,
+A) Bases de invitación restringida; y,
 
-Bases de Licitación Pública.
-
-*ADICIONADA, P.O. 31 DE DICIEMBRE DE 2021*
-
-Multas: Multas por infracciones a leyes, reglamentos y demás disposiciones normativas de carácter municipal, mismas que no se consideran fiscales;
+B) Bases de Licitación Pública.
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-Donaciones de cualquier naturaleza, distintas a las que se establezcan en las disposiciones de Desarrollo Urbano del Estado de Michoacán de Ocampo;
+II. Multas: Multas por infracciones a leyes, reglamentos y demás disposiciones normativas de carácter municipal, mismas que no se consideran fiscales;
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-Donaciones a favor del Gobierno Municipal, en cumplimiento de la obligación establecida en los Artículos 297 y 329 del Código de Desarrollo Urbano del Estado de Michoacán de Ocampo;
+III. Donaciones de cualquier naturaleza, distintas a las que se establezcan en las disposiciones de Desarrollo Urbano del Estado de Michoacán de Ocampo;
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-Indemnizaciones por cheques no pagados por las instituciones bancarias, en los términos de lo dispuesto por el Código Fiscal municipal del Estado de Michoacán de Ocampo, y otras indemnizaciones a favor del Erario Municipal, independientemente de su origen;
+IV. Donaciones a favor del Gobierno Municipal, en cumplimiento de la obligación establecida en los Artículos 297 y 329 del Código de Desarrollo Urbano del Estado de Michoacán de Ocampo;
+
+*ADICIONADA, P.O. 31 DE DICIEMBRE DE 2021*
+
+V. Indemnizaciones por cheques no pagados por las instituciones bancarias, en los términos de lo dispuesto por el Código Fiscal municipal del Estado de Michoacán de Ocampo, y otras indemnizaciones a favor del Erario Municipal, independientemente de su origen;
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 31 DE DICIEMBRE DE 2021*
 
-Recuperación de los costos por la realización de los procedimientos de adjudicación de contratos para la adquisición de bienes o servicios, o ejecución de obras públicas, ya sea por licitación pública o por invitación restringida, de conformidad con las leyes y demás disposiciones aplicables en cada materia, como sigue:
+VI. Recuperación de los costos por la realización de los procedimientos de adjudicación de contratos para la adquisición de bienes o servicios, o ejecución de obras públicas, ya sea por licitación pública o por invitación restringida, de conformidad con las leyes y demás disposiciones aplicables en cada materia, como sigue:
 
-Conforme al monto que determine la dependencia o entidad competente del Municipio que corresponda, que resulte suficiente para recuperar el costo de la elaboración de las bases de licitación y de la publicación de la convocatoria respectiva o envío de las cartas de invitación, para la adquisición de bienes o servicios; y,
+A) Conforme al monto que determine la dependencia o entidad competente del Municipio que corresponda, que resulte suficiente para recuperar el costo de la elaboración de las bases de licitación y de la publicación de la convocatoria respectiva o envío de las cartas de invitación, para la adquisición de bienes o servicios; y,
 
-Conforme al monto que determine la dependencia o entidad del Municipio de que se trate, que resulte suficiente para recuperar el costo de la elaboración de las bases de licitación y de la publicación de la convocatoria respectiva o envío de las cartas de invitación, para la ejecución de obra pública.
+B) Conforme al monto que determine la dependencia o entidad del Municipio de que se trate, que resulte suficiente para recuperar el costo de la elaboración de las bases de licitación y de la publicación de la convocatoria respectiva o envío de las cartas de invitación, para la ejecución de obra pública.
 
 Independientemente de la dependencia o entidad del Municipio de que se trate, que realice la adjudicación de contratos a que se refieren los incisos anteriores, el importe que se cobre a los proveedores de bienes y servicios y contratistas de obra, deberá enterarse en la caja de la Tesorería Municipal o del organismo descentralizado municipal respectivo;
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-Herencias vacantes, inmuebles mostrencos y legados en favor del Municipio;
+VII. Herencias vacantes, inmuebles mostrencos y legados en favor del Municipio;
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-Fianzas que se hagan efectivas a favor del Gobierno Municipal, distintas a las que se otorguen en garantía de créditos fiscales;
+VIII. Fianzas que se hagan efectivas a favor del Gobierno Municipal, distintas a las que se otorguen en garantía de créditos fiscales;
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-Reintegros por responsabilidades de servidores públicos, de conformidad con la Ley de la Materia;
+IX. Reintegros por responsabilidades de servidores públicos, de conformidad con la Ley de la Materia;
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-Recuperación de Primas de Seguro por Siniestros de vehículos terrestres y aéreos;
+X. Recuperación de Primas de Seguro por Siniestros de vehículos terrestres y aéreos;
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-Arrendamiento y explotación de Bienes Muebles e Inmuebles;
+XI. Arrendamiento y explotación de Bienes Muebles e Inmuebles;
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-Enajenación de Bienes Muebles e Inmuebles;
+XII. Enajenación de Bienes Muebles e Inmuebles;
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-Otros Aprovechamientos; y,
+XIII. Otros Aprovechamientos; y,
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-Otros no especificados.
+XIV. Otros no especificados.
 
 ###### Artículo 194 Bis.
 
@@ -1842,39 +1842,39 @@ Son los ingresos que recibe el Municipio que se derivan de la adhesión del Esta
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 31 DE DICIEMBRE DE 2021*
 
-Participaciones e Incentivos en Ingresos Federales
+I. Participaciones e Incentivos en Ingresos Federales
 
-Fondo General;
+A) Fondo General;
 
-Fondo de Fomento Municipal.
+B) Fondo de Fomento Municipal.
 
-ISR Participable.
+C) ISR Participable.
 
-Fondo de Compensación en la Exención del Impuesto sobre Automóviles Nuevos;
+D) Fondo de Compensación en la Exención del Impuesto sobre Automóviles Nuevos;
 
-Impuesto Especial sobre Producción y Servicios;
+E) Impuesto Especial sobre Producción y Servicios;
 
-Incentivo por la Administración del Impuesto sobre Automóviles Nuevos;
+F) Incentivo por la Administración del Impuesto sobre Automóviles Nuevos;
 
-Fondo de Fiscalización y Recaudación;
+G) Fondo de Fiscalización y Recaudación;
 
-Fondo de Compensación, derivado del Impuesto Especial sobre Producción y Servicios a la Venta Final de Gasolinas y Diésel;
+H) Fondo de Compensación, derivado del Impuesto Especial sobre Producción y Servicios a la Venta Final de Gasolinas y Diésel;
 
-Impuesto Especial sobre Producción y Servicios a la Venta Final de Gasolinas y Diésel;
+I) Impuesto Especial sobre Producción y Servicios a la Venta Final de Gasolinas y Diésel;
 
-Derechos de Peaje Puente La Piedad (Capufe);
+J) Derechos de Peaje Puente La Piedad (Capufe);
 
-Incentivo por la Administración del Impuesto sobre la Renta por de (sic) los Ingresos por Enajenación de Bienes Inmuebles que establece el artículo 126 de la Ley del Impuesto sobre la Renta; y,
+K) Incentivo por la Administración del Impuesto sobre la Renta por de (sic) los Ingresos por Enajenación de Bienes Inmuebles que establece el artículo 126 de la Ley del Impuesto sobre la Renta; y,
 
-Municipio de Lázaro Cárdenas, por contar con litoral por el que se realizan materialmente la entrada al país o la salida de él de los bienes que se importen o exporten, la Secretaría de Hacienda y Crédito Público, le ministra directamente por el concepto del 0.136% de la Recaudación Federal Participable. Los montos por este concepto, son adicionales a lo estimado de Participaciones e Incentivos en Ingresos Federales, señalados en la fracción I de este artículo.
+L) Municipio de Lázaro Cárdenas, por contar con litoral por el que se realizan materialmente la entrada al país o la salida de él de los bienes que se importen o exporten, la Secretaría de Hacienda y Crédito Público, le ministra directamente por el concepto del 0.136% de la Recaudación Federal Participable. Los montos por este concepto, son adicionales a lo estimado de Participaciones e Incentivos en Ingresos Federales, señalados en la fracción I de este artículo.
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 31 DE DICIEMBRE DE 2021*
 
-Participaciones en Ingresos Estatales:
+II. Participaciones en Ingresos Estatales:
 
-Impuesto sobre Loterías Rifas, Sorteos y Concursos; y,
+A) Impuesto sobre Loterías Rifas, Sorteos y Concursos; y,
 
-Impuesto a la Venta Final de Bebidas con Contenido Alcohólico.
+B) Impuesto a la Venta Final de Bebidas con Contenido Alcohólico.
 
 #### Capítulo II · APORTACIONES FEDERALES Y ESTATALES
 
@@ -1886,11 +1886,11 @@ Son los ingresos que recibe el Municipio previstos en la Ley de Coordinación Fi
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 31 DE DICIEMBRE DE 2021*
 
-Aportaciones Federales:
+I. Aportaciones Federales:
 
-Para la Infraestructura Social Municipal y las Demarcaciones Territoriales de la Ciudad de México; y,
+A) Para la Infraestructura Social Municipal y las Demarcaciones Territoriales de la Ciudad de México; y,
 
-Para el Fortalecimiento de los Municipios y las Demarcaciones Territoriales de la Ciudad de México.
+B) Para el Fortalecimiento de los Municipios y las Demarcaciones Territoriales de la Ciudad de México.
 
 (REPUBLICADO [N. DE E. ESTE PÁRRAFO PERTENECE AL ARTÍCULO], P.O. 31 DE DICIEMBRE DE 2021)
 
@@ -1902,9 +1902,9 @@ Así también, y conforme a lo dispuesto por la Ley de Coordinación Fiscal, el 
 
 *ADICIONADA [N. DE E. CON SU INCISO], P.O. 31 DE DICIEMBRE DE 2021*
 
-Aportaciones Estatales:
+II. Aportaciones Estatales:
 
-Fondo de Aportaciones Estatales para la Infraestructura de los Servicios Públicos Municipales.
+A) Fondo de Aportaciones Estatales para la Infraestructura de los Servicios Públicos Municipales.
 
 #### Capítulo III · CONVENIOS
 
@@ -1942,15 +1942,15 @@ Se consideran ingresos derivados de financiamientos, los siguientes:
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-Los de corto plazo, de conformidad con lo dispuesto por la Ley de Deuda Pública para el Estado de Michoacán de Ocampo y sus Municipios y la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios;
+I. Los de corto plazo, de conformidad con lo dispuesto por la Ley de Deuda Pública para el Estado de Michoacán de Ocampo y sus Municipios y la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios;
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-Los de largo plazo, de conformidad con lo dispuesto por la Ley de Deuda Pública para el Estado de Michoacán de Ocampo y sus Municipios, la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, así como el decreto Legislativo por el que se constituya el correspondiente empréstito; y,
+II. Los de largo plazo, de conformidad con lo dispuesto por la Ley de Deuda Pública para el Estado de Michoacán de Ocampo y sus Municipios, la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, así como el decreto Legislativo por el que se constituya el correspondiente empréstito; y,
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-En general, todas las operaciones de endeudamiento que comprendan obligaciones a plazos, así como obligaciones de exigibilidad contingente derivadas de actos jurídicos, independientemente de la forma en que se les documente.
+III. En general, todas las operaciones de endeudamiento que comprendan obligaciones a plazos, así como obligaciones de exigibilidad contingente derivadas de actos jurídicos, independientemente de la forma en que se les documente.
 
 ## TRANSITORIOS
 
@@ -1958,11 +1958,11 @@ En general, todas las operaciones de endeudamiento que comprendan obligaciones a
 
 Debido a la actual pandemia de COVID-19, los Ayuntamientos del Estado de Michoacán y el Concejo Mayor de Cherán, si están en condiciones de hacerlo, podrán celebrar el siguiente Acuerdo:
 
-Establecer, para el usuario que lo solicite, el no cobro del agua potable mientras dure la contingencia y, en su caso, la emergencia sanitaria a causa del COVID-19. El monto que el usuario acumule durante este periodo será prorrateado durante los siguientes cuatro meses posteriores al término de la contingencia y/o emergencia sanitaria, o en su defecto, durante diciembre de 2020, lo que ocurra primero. El usuario que solicite este beneficio, no pagará ni multas ni recargos durante este periodo;
+I. Establecer, para el usuario que lo solicite, el no cobro del agua potable mientras dure la contingencia y, en su caso, la emergencia sanitaria a causa del COVID-19. El monto que el usuario acumule durante este periodo será prorrateado durante los siguientes cuatro meses posteriores al término de la contingencia y/o emergencia sanitaria, o en su defecto, durante diciembre de 2020, lo que ocurra primero. El usuario que solicite este beneficio, no pagará ni multas ni recargos durante este periodo;
 
-Establecer que no se cortará ni reducirá el suministro de agua potable durante el tiempo que dure la contingencia y/ o emergencia sanitaria; y,
+II. Establecer que no se cortará ni reducirá el suministro de agua potable durante el tiempo que dure la contingencia y/ o emergencia sanitaria; y,
 
-Si hay condiciones financieras, emitir descuentos al consumo de agua potable a adultos mayores, sector popular y sector vulnerable, siempre y cuando la superficie del domicilio no rebase los 120m2.
+III. Si hay condiciones financieras, emitir descuentos al consumo de agua potable a adultos mayores, sector popular y sector vulnerable, siempre y cuando la superficie del domicilio no rebase los 120m2.
 
 *ADICIONADO, P.O. 26 DE OCTUBRE DE 2020*
 
@@ -2080,15 +2080,15 @@ El presente Decreto entrará en vigor el día 1º de enero de 2023, previa publi
 
 Los Ingresos de Origen Federal que percibirá el Gobierno del Estado, referidos en el artículo 1º codificación numeral 8.1, 8.2, 8.3, 8.4 y 8.5 de la Ley de Ingresos contenida en el presente Decreto, podrán modificarse conforme a lo siguiente:
 
-Los montos de Participaciones en Ingresos Federales referidos en el numeral 8.1, estarán sujetos a lo que se publique en el Decreto de Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2023;
+I. Los montos de Participaciones en Ingresos Federales referidos en el numeral 8.1, estarán sujetos a lo que se publique en el Decreto de Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2023;
 
-Los montos de los Fondos de Aportaciones Federales referidos en el numeral 8.2, estarán sujetos a lo que señale el Decreto de Presupuesto de Egresos de la Federación para el Año 2023;
+II. Los montos de los Fondos de Aportaciones Federales referidos en el numeral 8.2, estarán sujetos a lo que señale el Decreto de Presupuesto de Egresos de la Federación para el Año 2023;
 
-Los montos de los Convenios de Reasignación de Recursos, referidos en el numeral 8.3, se sujetarán a los importes que efectivamente se acuerde por las partes y se consignen en los convenios que en su oportunidad suscriba el Gobierno del Estado de Michoacán de Ocampo, con las dependencias y entidades de la Administración Pública Federal sujetos por a (sic) los montos previstos para tal efecto. Dichos montos fueron determinados de conformidad con lo dispuesto por el artículo 5° de la Ley de Disciplina Financiera para las Entidades Federativas y los Municipios;
+III. Los montos de los Convenios de Reasignación de Recursos, referidos en el numeral 8.3, se sujetarán a los importes que efectivamente se acuerde por las partes y se consignen en los convenios que en su oportunidad suscriba el Gobierno del Estado de Michoacán de Ocampo, con las dependencias y entidades de la Administración Pública Federal sujetos por a (sic) los montos previstos para tal efecto. Dichos montos fueron determinados de conformidad con lo dispuesto por el artículo 5° de la Ley de Disciplina Financiera para las Entidades Federativas y los Municipios;
 
-Los montos de los Incentivos derivados de la Colaboración Fiscal, referidos en el numeral 8.4, se sujetarán a los importes que efectivamente se determinen y recauden;
+IV. Los montos de los Incentivos derivados de la Colaboración Fiscal, referidos en el numeral 8.4, se sujetarán a los importes que efectivamente se determinen y recauden;
 
-Los montos de los Fondos Distintos de Aportaciones, referidos en el numeral 8.5, se sujetarán a los importes que efectivamente se consignen en los convenios que en su oportunidad suscriba el Gobierno del Estado de Michoacán de Ocampo, con las dependencias y entidades de la Administración Pública Federal.
+V. Los montos de los Fondos Distintos de Aportaciones, referidos en el numeral 8.5, se sujetarán a los importes que efectivamente se consignen en los convenios que en su oportunidad suscriba el Gobierno del Estado de Michoacán de Ocampo, con las dependencias y entidades de la Administración Pública Federal.
 
 Al conocerse los montos referidos en este artículo, la Secretaría de Finanzas y Administración los incorporará en el trimestre fiscal respectivo, que formará parte de la Cuenta Pública de la Hacienda Estatal, para el Ejercicio Fiscal del Año 2023.
 
@@ -2112,23 +2112,23 @@ Por lo que corresponde a las tres primeras columnas (lado izquierdo) del artícu
 
 Se implementará el Programa "Apoyo de Escrituración Social" por parte del Gobierno del Estado a través del Instituto Registral y Catastral del Estado de Michoacán de Ocampo durante todo el Ejercicio Fiscal 2023, en materia de Derechos por Servicios de la Dirección del Registro Público de la Propiedad y Derechos por Servicios de Catastro, que consiste en otorgar un estímulo fiscal del 100% de los Derechos que estén obligados a pagar los contribuyentes en materia de inscripción de documentos de propiedad, certificado de libertad de gravamen, desglose de predios, valuación, revisión de aviso y/o cancelación (traslado de dominio) y certificados catastrales siempre y cuando se dé cumplimiento a lo siguiente:
 
-Tengan como objetivo la Regularización de Asentamientos Humanos a través de la Secretaría de Desarrollo Urbano y Movilidad del Estado de Michoacán, el Registro Agrario Nacional y el Instituto Nacional del Suelo Sustentable;
+I. Tengan como objetivo la Regularización de Asentamientos Humanos a través de la Secretaría de Desarrollo Urbano y Movilidad del Estado de Michoacán, el Registro Agrario Nacional y el Instituto Nacional del Suelo Sustentable;
 
-Se hayan cubierto en especie o en pago las Áreas de donación a las que están obligados los interesados al momento de fraccionar;
+II. Se hayan cubierto en especie o en pago las Áreas de donación a las que están obligados los interesados al momento de fraccionar;
 
-Los beneficiarios no cuenten con vivienda propia;
+III. Los beneficiarios no cuenten con vivienda propia;
 
-La familia que ocupe un predio no sea propietaria de otro inmueble o tenga posesión de terrenos en otros asentamientos irregulares y no sea beneficiada por la regulación de más de un lote, cuya superficie no podrá exceder de la extensión determinada por la reglamentación y los programas de desarrollo urbano;
+IV. La familia que ocupe un predio no sea propietaria de otro inmueble o tenga posesión de terrenos en otros asentamientos irregulares y no sea beneficiada por la regulación de más de un lote, cuya superficie no podrá exceder de la extensión determinada por la reglamentación y los programas de desarrollo urbano;
 
-Se encuentren dentro de los municipios de alta y muy alta marginación;
+V. Se encuentren dentro de los municipios de alta y muy alta marginación;
 
-En ningún caso el estímulo fiscal a que se refiere este artículo dará lugar a devolución, compensación, acreditación o saldo a favor alguno;
+VI. En ningún caso el estímulo fiscal a que se refiere este artículo dará lugar a devolución, compensación, acreditación o saldo a favor alguno;
 
-La solicitud del estímulo fiscal a que se refiere el presente programa no constituirá instancia y las resoluciones que dicte la autoridad fiscal al respecto, no podrán ser impugnadas por los medios de defensa;
+VII. La solicitud del estímulo fiscal a que se refiere el presente programa no constituirá instancia y las resoluciones que dicte la autoridad fiscal al respecto, no podrán ser impugnadas por los medios de defensa;
 
-La Secretaría de Finanzas y Administración del Gobierno del Estado de Michoacán deberá expedir las disposiciones de carácter general que sean necesarias para la correcta y debida aplicación del programa de estímulo fiscal; y,
+VIII. La Secretaría de Finanzas y Administración del Gobierno del Estado de Michoacán deberá expedir las disposiciones de carácter general que sean necesarias para la correcta y debida aplicación del programa de estímulo fiscal; y,
 
-Los demás que considere necesarios el Instituto Registral y Catastral del Estado de Michoacán de Ocampo.
+IX. Los demás que considere necesarios el Instituto Registral y Catastral del Estado de Michoacán de Ocampo.
 
 **Transitorio OCTAVO.**
 

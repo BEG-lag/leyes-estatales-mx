@@ -86,19 +86,19 @@ Son personas físicas los individuos de la especie humana, desde que nacen hasta
 
 Son personas morales:
 
-La nación, los estados, los municipios y las demás instituciones de carácter público reconocidas por la ley.
+I. La nación, los estados, los municipios y las demás instituciones de carácter público reconocidas por la ley.
 
-Las sociedades civiles y mercantiles.
+II. Las sociedades civiles y mercantiles.
 
-Los sindicatos, las asociaciones profesionales y las demás a que se refiere la ley federal del trabajo.
+III. Los sindicatos, las asociaciones profesionales y las demás a que se refiere la ley federal del trabajo.
 
-Las sociedades cooperativas y mutualistas
+IV. Las sociedades cooperativas y mutualistas
 
-Las asociaciones, corporaciones o fundaciones, temporales o perpetuas, constituídas para algún fin o por algún motivo de utilidad pública, o de utilidad pública y particular juntamente.
+V. Las asociaciones, corporaciones o fundaciones, temporales o perpetuas, constituídas para algún fin o por algún motivo de utilidad pública, o de utilidad pública y particular juntamente.
 
-Las asociaciones distintas de las ya enumeradas, que se propongan fines políticos, científicos, artísticos, de recreo o cualquiera otro que sea lícito, siempre que no fueren desconocidas por la ley.
+VI. Las asociaciones distintas de las ya enumeradas, que se propongan fines políticos, científicos, artísticos, de recreo o cualquiera otro que sea lícito, siempre que no fueren desconocidas por la ley.
 
-Todas las agrupaciones a las que la ley reconozca este carácter.
+VII. Todas las agrupaciones a las que la ley reconozca este carácter.
 
 ###### Artículo 16.
 
@@ -138,15 +138,15 @@ El domicilio legal de una persona es el lugar donde la ley le fija su residencia
 
 Se reputa domicilio legal:
 
-Del menor de edad, el de la persona a cuya patria potestad esté sujeto, o la institución que tenga la custodia del mencionado menor.
+I. Del menor de edad, el de la persona a cuya patria potestad esté sujeto, o la institución que tenga la custodia del mencionado menor.
 
-Del menor que no esté bajo la patria potestad y del mayor incapacitado, el de su tutor.
+II. Del menor que no esté bajo la patria potestad y del mayor incapacitado, el de su tutor.
 
-De los militares en servicio activo, el lugar en que estén destinados.
+III. De los militares en servicio activo, el lugar en que estén destinados.
 
-De los servidores públicos, el lugar donde desempeñen sus funciones por más de seis meses. Los que por tiempo menor desempeñen alguna comisión, no adquirirán domicilio en el lugar donde la cumplen, sino que conservarán su domicilio anterior.
+IV. De los servidores públicos, el lugar donde desempeñen sus funciones por más de seis meses. Los que por tiempo menor desempeñen alguna comisión, no adquirirán domicilio en el lugar donde la cumplen, sino que conservarán su domicilio anterior.
 
-De los sentenciados a cumplir una pena privativa de la libertad por más de seis meses, la población en que la extingan.
+V. De los sentenciados a cumplir una pena privativa de la libertad por más de seis meses, la población en que la extingan.
 
 ###### Artículo 25.
 
@@ -3678,27 +3678,27 @@ Están fuera del comercio por su naturaleza las cosas que no pueden ser poseída
 
 Son bienes inmuebles:
 
-El suelo y las construcciones adheridas a él.
+I. El suelo y las construcciones adheridas a él.
 
-Las plantas y árboles, mientras estén unidos a la tierra, y los frutos pendientes de los mismos árboles y plantas mientras no sean separadas de ellos por cosechas o cortes regulares.
+II. Las plantas y árboles, mientras estén unidos a la tierra, y los frutos pendientes de los mismos árboles y plantas mientras no sean separadas de ellos por cosechas o cortes regulares.
 
-Todo lo que esté unido a un inmueble de una manera fija, de modo que no pueda separarse sin deterioro del mismo mueble o del objeto a él adherido.
+III. Todo lo que esté unido a un inmueble de una manera fija, de modo que no pueda separarse sin deterioro del mismo mueble o del objeto a él adherido.
 
-Las estatuas, relieves, pinturas u otros objetos de ornamentación, colocados en edificios o heredades por el dueño del inmueble, en tal forma que revele el propósito de unirlos de un modo permanente al fundo.
+IV. Las estatuas, relieves, pinturas u otros objetos de ornamentación, colocados en edificios o heredades por el dueño del inmueble, en tal forma que revele el propósito de unirlos de un modo permanente al fundo.
 
-Los palomares, colmenas, estanques de peces o criaderos análogos, cuando el propietario los conserve con el propósito de mantenerlos unidos a la finca y formando parte de ella de un modo permanente.
+V. Los palomares, colmenas, estanques de peces o criaderos análogos, cuando el propietario los conserve con el propósito de mantenerlos unidos a la finca y formando parte de ella de un modo permanente.
 
-Las máquinas, vasos, instrumentos o utensilios destinados por el propietario de la finca directa y exclusivamente a la industria o explotación de la misma.
+VI. Las máquinas, vasos, instrumentos o utensilios destinados por el propietario de la finca directa y exclusivamente a la industria o explotación de la misma.
 
-Los abonos destinados al cultivo de una heredad, que estén en las tierras donde hayan de utilizarse, y las semillas necesarias para el cultivo de la finca.
+VII. Los abonos destinados al cultivo de una heredad, que estén en las tierras donde hayan de utilizarse, y las semillas necesarias para el cultivo de la finca.
 
-Los aparatos eléctricos y accesorios adheridos al suelo o a los edificios por el dueño de éstos, salvo convenio en contrario.
+VIII. Los aparatos eléctricos y accesorios adheridos al suelo o a los edificios por el dueño de éstos, salvo convenio en contrario.
 
-Los manantiales, estanques, aljibes y corriente de agua, así como los acueductos y las cañerías de cualquiera especie que sirvan para conducir los líquidos o gases a una finca, o para extraerlos de ella.
+IX. Los manantiales, estanques, aljibes y corriente de agua, así como los acueductos y las cañerías de cualquiera especie que sirvan para conducir los líquidos o gases a una finca, o para extraerlos de ella.
 
-Los animales que formen el pie de cría en los predios rústicos destinados total o parcialmente al ramo de ganadería; así como las bestias de trabajo indispensables para el cultivo de la finca mientras están destinadas a ese objeto.
+X. Los animales que formen el pie de cría en los predios rústicos destinados total o parcialmente al ramo de ganadería; así como las bestias de trabajo indispensables para el cultivo de la finca mientras están destinadas a ese objeto.
 
-Los derechos reales sobre inmuebles.
+XI. Los derechos reales sobre inmuebles.
 
 ###### Artículo 590.
 
@@ -3998,21 +3998,21 @@ El poseedor tiene el derecho que confiere al propietario el artículo 667 de est
 
 La posesión se pierde:
 
-Por abandono.
+I. Por abandono.
 
-Por cesión a título oneroso o gratuito.
+II. Por cesión a título oneroso o gratuito.
 
 (F. DE E., D.O. 28 DE MARZO DE 1994)
 
-Por la destrucción o pérdida de la cosa o por quedar ésta fuera del comercio.
+III. Por la destrucción o pérdida de la cosa o por quedar ésta fuera del comercio.
 
-Por resolución judicial.
+IV. Por resolución judicial.
 
-Por despojo, si la posesión del despojante dura más de un año.
+V. Por despojo, si la posesión del despojante dura más de un año.
 
-Por reivindicación del propietario.
+VI. Por reivindicación del propietario.
 
-Por expropiación por causa de utilidad pública.
+VII. Por expropiación por causa de utilidad pública.
 
 ###### Artículo 658.
 
@@ -4130,13 +4130,13 @@ Si el dominio no es divisible, o la cosa no admite cómoda división y los part�
 
 La venta a que se refiere el artículo inmediato anterior se sujetará a las siguientes reglas:
 
-Bastará que uno de los copartícipes solicite de la autoridad judicial la venta en pública subasta de la cosa común para que se decrete de plano, notificándose a los otros copropietarios que el remate se realizará y dándoles treinta días hábiles de plazo para que asistan al remate y designen peritos si la cosa común fuese mueble, pero si fuese inmueble servirá de base el valor catastral.
+I. Bastará que uno de los copartícipes solicite de la autoridad judicial la venta en pública subasta de la cosa común para que se decrete de plano, notificándose a los otros copropietarios que el remate se realizará y dándoles treinta días hábiles de plazo para que asistan al remate y designen peritos si la cosa común fuese mueble, pero si fuese inmueble servirá de base el valor catastral.
 
-Transcurrido el plazo de treinta días, el juez fijará día y hora para el remate, el que se efectuará de acuerdo con lo que dispone el código de procedimientos civiles, para los remates judiciales.
+II. Transcurrido el plazo de treinta días, el juez fijará día y hora para el remate, el que se efectuará de acuerdo con lo que dispone el código de procedimientos civiles, para los remates judiciales.
 
-El avalúo, en su caso, de la cosa común, se verificará dentro de los treinta días que fija la fracción I de este artículo, y en la forma y términos que dispone el código de procedimientos civiles.
+III. El avalúo, en su caso, de la cosa común, se verificará dentro de los treinta días que fija la fracción I de este artículo, y en la forma y términos que dispone el código de procedimientos civiles.
 
-Cualquier copropietario podrá concurrir al acto del remate, y en caso de que por ser mejor su postura, fincare el remate en su favor, tendrá derecho de pagar solamente la mitad del precio al contado reconociendo la otra mitad, en primera hipoteca, sobre la cosa adjudicada con plazo no mayor de tres años e interés no menor del nueve por ciento anual.
+IV. Cualquier copropietario podrá concurrir al acto del remate, y en caso de que por ser mejor su postura, fincare el remate en su favor, tendrá derecho de pagar solamente la mitad del precio al contado reconociendo la otra mitad, en primera hipoteca, sobre la cosa adjudicada con plazo no mayor de tres años e interés no menor del nueve por ciento anual.
 
 ###### Artículo 684.
 
@@ -4214,33 +4214,33 @@ Cuando haya constancia que demuestre quién fabricó la pared que divide los pre
 
 Se presume la copropiedad mientras no haya signo exterior que demuestre lo contrario:
 
-En las paredes divisorias de los edificios contiguos, hasta el punto común de elevación.
+I. En las paredes divisorias de los edificios contiguos, hasta el punto común de elevación.
 
-En las paredes divisorias de los jardines o corrales, situados en poblado o en el campo.
+II. En las paredes divisorias de los jardines o corrales, situados en poblado o en el campo.
 
-En las cercas, vallados y setos vivos que dividan los predios rústicos. Si las construcciones no tienen una misma altura, sólo hay presunción de copropiedad hasta la altura de la construcción menos elevada.
+III. En las cercas, vallados y setos vivos que dividan los predios rústicos. Si las construcciones no tienen una misma altura, sólo hay presunción de copropiedad hasta la altura de la construcción menos elevada.
 
 ###### Artículo 702.
 
 Hay signo contrario a la copropiedad:
 
-Cuando hay ventanas o huecos abiertos en la pared divisoria de los edificios.
+I. Cuando hay ventanas o huecos abiertos en la pared divisoria de los edificios.
 
-Cuando conocidamente toda la pared, vallado, cerca o seto están construidos sobre el terreno de una de las fincas y no por mitad entre una y otra de las contiguas.
+II. Cuando conocidamente toda la pared, vallado, cerca o seto están construidos sobre el terreno de una de las fincas y no por mitad entre una y otra de las contiguas.
 
-Cuando la pared soporte las cargas y carreras, pasos y armaduras de una de las posesiones y no las de la contigua.
+III. Cuando la pared soporte las cargas y carreras, pasos y armaduras de una de las posesiones y no las de la contigua.
 
-Cuando la pared divisoria entre patios, jardines y otras heredades, esté construida de modo que la albardilla caiga hacia una sola de las propiedades.
+IV. Cuando la pared divisoria entre patios, jardines y otras heredades, esté construida de modo que la albardilla caiga hacia una sola de las propiedades.
 
-Cuando la pared divisoria, construida de mampostería presenta piedras llamadas pasaderas, que de distancia en distancia salen fuera de la superficie sólo por un lado de la pared, y no por el otro.
+V. Cuando la pared divisoria, construida de mampostería presenta piedras llamadas pasaderas, que de distancia en distancia salen fuera de la superficie sólo por un lado de la pared, y no por el otro.
 
-Cuando la pared fuere divisoria entre un edificio del cual forma parte, y un jardín, campo, corral o sitio sin edificio.
+VI. Cuando la pared fuere divisoria entre un edificio del cual forma parte, y un jardín, campo, corral o sitio sin edificio.
 
-Cuando una heredad se halle cercada o defendida por vallados, cercas o setos vivos y las contiguas no lo estén.
+VII. Cuando una heredad se halle cercada o defendida por vallados, cercas o setos vivos y las contiguas no lo estén.
 
-Cuando la cerca que encierra completamente una heredad, es de distinta especie de la que tiene la vecina en sus lados contiguos a la primera.
+VIII. Cuando la cerca que encierra completamente una heredad, es de distinta especie de la que tiene la vecina en sus lados contiguos a la primera.
 
-Cuando la tierra o broza sacada de la zanja o acequia para abrirla o limpiarla, se halla sólo de un lado.
+IX. Cuando la tierra o broza sacada de la zanja o acequia para abrirla o limpiarla, se halla sólo de un lado.
 
 ###### Artículo 703.
 
@@ -4514,9 +4514,9 @@ Se entiende que hay mala fe por parte del dueño, siempre que a su vista o conoc
 
 Si los materiales, plantas o semillas, pertenecen a un tercero que no haya procedido de mala fe, el dueño del terreno es responsable subsidiariamente del valor de aquellos objetos, siempre que concurran las dos circunstancias siguientes:
 
-Que el que de mala fe empleó los materiales, plantas o semillas, no tenga bienes con qué responder de su valor.
+I. Que el que de mala fe empleó los materiales, plantas o semillas, no tenga bienes con qué responder de su valor.
 
-Que lo edificado, plantado o sembrado, aproveche al dueño.
+II. Que lo edificado, plantado o sembrado, aproveche al dueño.
 
 ###### Artículo 767.
 
@@ -4598,9 +4598,9 @@ La mala fe, en los casos de mezcla o confusión, se calificará conforme a lo di
 
 Constituyen el patrimonio de la familia:
 
-El predio en que la familia habite, o que ésta señale, sin perjuicio, de tener otros bienes inmuebles que no tendrán ese carácter.
+I. El predio en que la familia habite, o que ésta señale, sin perjuicio, de tener otros bienes inmuebles que no tendrán ese carácter.
 
-En defecto o además de la casa habitación, una parcela de terreno que cultiven directamente los individuos de la familia.
+II. En defecto o además de la casa habitación, una parcela de terreno que cultiven directamente los individuos de la familia.
 
 ###### Artículo 786.
 
@@ -4630,27 +4630,27 @@ Cada familia sólo puede constituir un patrimonio. Los que se constituyan subsis
 
 El que trate de constituir patrimonio de familia presentará ante el juez de lo familiar del departamento de su domicilio escrito en que conste:
 
-Su nombre completo, nacionalidad, lugar y fecha de nacimiento, edad, domicilio, estado civil, en caso de ser casado el régimen matrimonial y ocupación.
+I. Su nombre completo, nacionalidad, lugar y fecha de nacimiento, edad, domicilio, estado civil, en caso de ser casado el régimen matrimonial y ocupación.
 
-Los nombres y demás generales de los miembros de la familia.
+II. Los nombres y demás generales de los miembros de la familia.
 
-La designación precisa y detallada de los bienes que quedarán afectos al patrimonio.
+III. La designación precisa y detallada de los bienes que quedarán afectos al patrimonio.
 
-La manifestación expresa de ser su voluntad constituir el patrimonio de familia en favor de las personas que mencione y con los bienes señalados en el escrito.
+IV. La manifestación expresa de ser su voluntad constituir el patrimonio de familia en favor de las personas que mencione y con los bienes señalados en el escrito.
 
 ###### Artículo 793.
 
 Con el memorial a que se refiere el artículo anterior, el interesado exhibirá los documentos que justifiquen:
 
-Que el que va a constituir el patrimonio de familia es mayor de edad.
+I. Que el que va a constituir el patrimonio de familia es mayor de edad.
 
-Que los miembros de la familia a cuyo favor se va a constituir el patrimonio son de los especificados en el artículo 786 de este código.
+II. Que los miembros de la familia a cuyo favor se va a constituir el patrimonio son de los especificados en el artículo 786 de este código.
 
-Que los bienes que formarán el patrimonio de la familia son de la propiedad del que trata de constituirlo, y están ubicados en el municipio donde está domiciliada la familia.
+III. Que los bienes que formarán el patrimonio de la familia son de la propiedad del que trata de constituirlo, y están ubicados en el municipio donde está domiciliada la familia.
 
-Que esos propios bienes no adeudan contribuciones, no reportan gravamen, ni están embargados.
+IV. Que esos propios bienes no adeudan contribuciones, no reportan gravamen, ni están embargados.
 
-Que los predios que van a constituir patrimonio de familia reúnen todos los requisitos exigidos por los reglamentos municipales y por el código sanitario del Estado.
+V. Que los predios que van a constituir patrimonio de familia reúnen todos los requisitos exigidos por los reglamentos municipales y por el código sanitario del Estado.
 
 ###### Artículo 794.
 
@@ -4670,15 +4670,15 @@ La constitución del patrimonio de la familia no podrá hacerse en fraude de los
 
 El patrimonio de la familia se extingue:
 
-Cuando se demuestre que hay gran necesidad o notoria utilidad para la familia, de que el patrimonio quede extinguido.
+I. Cuando se demuestre que hay gran necesidad o notoria utilidad para la familia, de que el patrimonio quede extinguido.
 
-En caso de divorcio o nulidad del matrimonio, si no se hubiesen procreado hijos durante el matrimonio disuelto.
+II. En caso de divorcio o nulidad del matrimonio, si no se hubiesen procreado hijos durante el matrimonio disuelto.
 
 Si hubiese hijos, el patrimonio subsistirá en beneficio de éstos, hasta que todos ellos cumplan la mayor edad.
 
-Cuando todos los beneficiarios dejen legalmente de tener derecho de percibir alimentos.
+III. Cuando todos los beneficiarios dejen legalmente de tener derecho de percibir alimentos.
 
-Cuando por causa de utilidad pública se expropien los bienes que lo forman.
+IV. Cuando por causa de utilidad pública se expropien los bienes que lo forman.
 
 ###### Artículo 798.
 
@@ -4808,9 +4808,9 @@ No corresponden al usufructuario los productos de las minas que se exploten en e
 
 El usufructuario, antes de entrar en el goce de los bienes está obligado:
 
-A formar a sus expensas, con citación del dueño, un inventario de todos ellos, haciendo tasar los muebles y constar el estado en que se hallen los inmuebles.
+I. A formar a sus expensas, con citación del dueño, un inventario de todos ellos, haciendo tasar los muebles y constar el estado en que se hallen los inmuebles.
 
-A dar la correspondiente fianza de que cuidará las cosas, y las restituirá al propietario con sus accesiones, al extinguirse el usufructo, no empeoradas ni deterioradas por su negligencia, salvo lo dispuesto en el artículo 339 de este código.
+II. A dar la correspondiente fianza de que cuidará las cosas, y las restituirá al propietario con sus accesiones, al extinguirse el usufructo, no empeoradas ni deterioradas por su negligencia, salvo lo dispuesto en el artículo 339 de este código.
 
 ###### Artículo 828.
 
@@ -4942,25 +4942,25 @@ Si el usufructuario en el caso del artículo anterior, consume todos los frutos 
 
 El usufructo se extingue:
 
-Por muerte del usufructuario, salvo lo dispuesto en el artículo siguiente.
+I. Por muerte del usufructuario, salvo lo dispuesto en el artículo siguiente.
 
-Por vencimiento del plazo por el cual se constituyó.
+II. Por vencimiento del plazo por el cual se constituyó.
 
-Por cumplirse la condición impuesta en el título constitutivo para la cesación de este derecho.
+III. Por cumplirse la condición impuesta en el título constitutivo para la cesación de este derecho.
 
-Por la reunión del usufructo y de la propiedad en una misma persona; mas si la reunión se verifica en una sola cosa o parte de lo usufructuado, en lo demás subsistirá el usufructo.
+IV. Por la reunión del usufructo y de la propiedad en una misma persona; mas si la reunión se verifica en una sola cosa o parte de lo usufructuado, en lo demás subsistirá el usufructo.
 
 (F. DE E., D.O. 28 DE MARZO DE 1994)
 
-Por prescripción conforme a lo prevenido respecto de los derechos reales.
+V. Por prescripción conforme a lo prevenido respecto de los derechos reales.
 
-Por la renuncia expresa del usufructuario, salvo lo dispuesto respecto de las renuncias hechas en fraude de los acreedores.
+VI. Por la renuncia expresa del usufructuario, salvo lo dispuesto respecto de las renuncias hechas en fraude de los acreedores.
 
-Por la pérdida total de la cosa que era objeto del usufructo. Si la destrucción no es total, el derecho continúa sobre lo que de la cosa haya quedado.
+VII. Por la pérdida total de la cosa que era objeto del usufructo. Si la destrucción no es total, el derecho continúa sobre lo que de la cosa haya quedado.
 
-Por la cesación del derecho del que constituyó el usufructo, cuando teniendo un dominio revocable llega el caso de la revocación.
+VIII. Por la cesación del derecho del que constituyó el usufructo, cuando teniendo un dominio revocable llega el caso de la revocación.
 
-Por no dar fianza el usufructuario por título gratuito, si el dueño no lo ha eximido de esa obligación.
+IX. Por no dar fianza el usufructuario por título gratuito, si el dueño no lo ha eximido de esa obligación.
 
 ###### Artículo 860.
 
@@ -5164,15 +5164,15 @@ El que sin dicho permiso previo, pasare el agua o la derrame sobre el camino o c
 
 El que pretende usar el derecho consignado en el artículo 899 de este código, debe previamente:
 
-Justificar que puede disponer del agua que pretende conducir.
+I. Justificar que puede disponer del agua que pretende conducir.
 
-Acreditar que el paso que solicita es el más conveniente para el uso a que destina el agua.
+II. Acreditar que el paso que solicita es el más conveniente para el uso a que destina el agua.
 
-Acreditar que dicho paso es el menos oneroso para los predios por donde debe pasar el agua.
+III. Acreditar que dicho paso es el menos oneroso para los predios por donde debe pasar el agua.
 
-Pagar el valor del terreno que ha de ocupar el canal o tubería, según estimación de peritos, y un diez por ciento más.
+IV. Pagar el valor del terreno que ha de ocupar el canal o tubería, según estimación de peritos, y un diez por ciento más.
 
-Resarcir los daños inmediatos, con inclusión del que resulte por dividirse en dos o más partes el predio sirviente, y por cualquier otro deterioro.
+V. Resarcir los daños inmediatos, con inclusión del que resulte por dividirse en dos o más partes el predio sirviente, y por cualquier otro deterioro.
 
 ###### Artículo 907.
 
@@ -5294,15 +5294,15 @@ Lo dispuesto en la parte final del artículo anterior no comprende aquellos medi
 
 Las servidumbres voluntarias se extinguen:
 
-Por reunirse en una misma persona la propiedad de ambos predios dominante y sirviente, y no reviven por una nueva separación, salvo lo dispuesto en el artículo 935 de este código; pero si el acto de reunión era resoluble por su naturaleza, y llega el caso de la resolución, renacen todas las servidumbres como estaban antes de la reunión.
+I. Por reunirse en una misma persona la propiedad de ambos predios dominante y sirviente, y no reviven por una nueva separación, salvo lo dispuesto en el artículo 935 de este código; pero si el acto de reunión era resoluble por su naturaleza, y llega el caso de la resolución, renacen todas las servidumbres como estaban antes de la reunión.
 
-Por el no uso. Cuando la servidumbre fuere continua y aparente, por el no uso de tres años si hubiere buena fe, y de diez si no la hubiere, contados desde el día en que dejó de existir el signo aparente de la servidumbre. Cuando fuere discontinua o no aparente, por el no uso de cinco años si hubiere buena fe, y de diez si no la hubiere, contados desde el día en que dejó de usarse por haber ejecutado el dueño del fundo sirviente acto contrario a la servidumbre, o por haber prohibido que se usara de ella. Si no hubo acto contrario o prohibición, aunque no se haya usado de la servidumbre, o si hubo tales actos, pero continúa el uso, no corre el tiempo de la prescripción.
+II. Por el no uso. Cuando la servidumbre fuere continua y aparente, por el no uso de tres años si hubiere buena fe, y de diez si no la hubiere, contados desde el día en que dejó de existir el signo aparente de la servidumbre. Cuando fuere discontinua o no aparente, por el no uso de cinco años si hubiere buena fe, y de diez si no la hubiere, contados desde el día en que dejó de usarse por haber ejecutado el dueño del fundo sirviente acto contrario a la servidumbre, o por haber prohibido que se usara de ella. Si no hubo acto contrario o prohibición, aunque no se haya usado de la servidumbre, o si hubo tales actos, pero continúa el uso, no corre el tiempo de la prescripción.
 
-Cuando los predios llegaren sin culpa del dueño del sirviente a tal estado, que no pueda usarse la servidumbre. Si en lo sucesivo los predios se restablecen de manera que pueda usarse la servidumbre, revivirá ésta, a no ser que desde el día en que pudo volverse a usar, haya transcurrido el tiempo suficiente para la prescripción.
+III. Cuando los predios llegaren sin culpa del dueño del sirviente a tal estado, que no pueda usarse la servidumbre. Si en lo sucesivo los predios se restablecen de manera que pueda usarse la servidumbre, revivirá ésta, a no ser que desde el día en que pudo volverse a usar, haya transcurrido el tiempo suficiente para la prescripción.
 
-Por la remisión gratuita u onerosa, hecha por el dueño del predio dominante.
+IV. Por la remisión gratuita u onerosa, hecha por el dueño del predio dominante.
 
-Cuando constituida en virtud de un derecho revocable, se vence el plazo, se cumple la condición o sobreviene la circunstancia que debe poner término a aquél.
+V. Cuando constituida en virtud de un derecho revocable, se vence el plazo, se cumple la condición o sobreviene la circunstancia que debe poner término a aquél.
 
 ###### Artículo 934.
 
@@ -5328,11 +5328,11 @@ Si los predios entre los que está constituida una servidumbre legal, pasan a po
 
 El dueño de un predio sujeto a una servidumbre legal, puede por medio de convenio librarse de ella, con las restricciones siguientes:
 
-Si la servidumbre está constituida a favor de un municipio o población, no surtirá el convenio efecto alguno respecto de toda la población, si no se ha celebrado interviniendo la autoridad municipal que corresponda.
+I. Si la servidumbre está constituida a favor de un municipio o población, no surtirá el convenio efecto alguno respecto de toda la población, si no se ha celebrado interviniendo la autoridad municipal que corresponda.
 
-Si la servidumbre es de uso público, el convenio es nulo en todo caso.
+II. Si la servidumbre es de uso público, el convenio es nulo en todo caso.
 
-Si la servidumbre es de paso o desagüe, el convenio se entenderá celebrado con la condición de que lo aprueben los dueños de los predios circunvecinos, o, por lo menos, el dueño del predio por donde nuevamente se constituya la servidumbre.
+III. Si la servidumbre es de paso o desagüe, el convenio se entenderá celebrado con la condición de que lo aprueben los dueños de los predios circunvecinos, o, por lo menos, el dueño del predio por donde nuevamente se constituya la servidumbre.
 
 ### Título SEPTIMO · DE LA PRESCRIPCION
 
@@ -5410,13 +5410,13 @@ El que prescribe, puede completar el término necesario para su prescripción, r
 
 La posesión necesaria para prescribir, debe ser:
 
-En concepto de propietario.
+I. En concepto de propietario.
 
-Pacífica.
+II. Pacífica.
 
-Continua.
+III. Continua.
 
-Pública.
+IV. Pública.
 
 ###### Artículo 957.
 
@@ -5482,31 +5482,31 @@ La prescripción no procederá en perjuicio de niñas, niños y adolescentes, en
 
 Prescriben en dos años:
 
-Los honorarios, sueldos, salarios, jornales u otras retribuciones por la prestación de cualquier servicio personal o profesional.
+I. Los honorarios, sueldos, salarios, jornales u otras retribuciones por la prestación de cualquier servicio personal o profesional.
 
 (F. DE E., D.O. 28 DE MARZO DE 1994)
 
 La prescripción comienza a correr desde la fecha en que dejaron de prestarse los servicios.
 
-La acción de cualquier comerciante para cobrar el precio de objetos vendidos a personas que no fueren revendedoras.
+II. La acción de cualquier comerciante para cobrar el precio de objetos vendidos a personas que no fueren revendedoras.
 
 (F. DE E., D.O. 28 DE MARZO DE 1994)
 
 La prescripción corre desde el día en que fueron entregados los objetos, si la venta no se hizo a plazo.
 
-La acción de los dueños de hoteles y casas de huéspedes para cobrar el importe del hospedaje; y la de éstos y la de los fondistas para cobrar el precio de los alimentos que ministren.
+III. La acción de los dueños de hoteles y casas de huéspedes para cobrar el importe del hospedaje; y la de éstos y la de los fondistas para cobrar el precio de los alimentos que ministren.
 
 (F. DE E., D.O. 28 DE MARZO DE 1994)
 
 La prescripción corre desde el día en que debió ser pagado el hospedaje, o desde aquel en que se ministraron los alimentos.
 
-La responsabilidad civil por injurias, ya sean (sic) hecha de palabra o por escrito y la que nace del daño causado por personas o animales y que la ley impone al representante de aquellas o al dueño de éstos.
+IV. La responsabilidad civil por injurias, ya sean (sic) hecha de palabra o por escrito y la que nace del daño causado por personas o animales y que la ley impone al representante de aquellas o al dueño de éstos.
 
 (F. DE E., D.O. 28 DE MARZO DE 1994)
 
 La prescripción comienza a correr desde el día en que se recibió o fue conocida la injuria o desde aquel en que se causó el daño.
 
-La responsabilidad civil proveniente de actos ilícitos que no constituyen delitos.
+V. La responsabilidad civil proveniente de actos ilícitos que no constituyen delitos.
 
 (F. DE E., D.O. 28 DE MARZO DE 1994)
 
@@ -5544,15 +5544,15 @@ La prescripción no puede comenzar ni correr:
 
 (F. DE E., D.O. 28 DE MARZO DE 1994)
 
-Entre ascendientes y descendientes, durante la patria potestad.
+I. Entre ascendientes y descendientes, durante la patria potestad.
 
-Entre los consortes.
+II. Entre los consortes.
 
-Entre los incapacitados y sus tutores o curadores, mientras dure la tutela.
+III. Entre los incapacitados y sus tutores o curadores, mientras dure la tutela.
 
-Contra los ausentes del Estado, en servicio público.
+IV. Contra los ausentes del Estado, en servicio público.
 
-Contra los militares en servicio activo en tiempo de guerra, tanto fuera como dentro del Estado.
+V. Contra los militares en servicio activo en tiempo de guerra, tanto fuera como dentro del Estado.
 
 #### Capítulo V · DE LA INTERRUPCION DE LA PRESCRIPCION
 
@@ -5560,11 +5560,11 @@ Contra los militares en servicio activo en tiempo de guerra, tanto fuera como de
 
 La prescripción se interrumpe:
 
-Si el poseedor es privado de la posesión de la cosa o del goce del derecho por más de un año.
+I. Si el poseedor es privado de la posesión de la cosa o del goce del derecho por más de un año.
 
-Por demanda u otro cualquier género de interpelación judicial notificada al poseedor o al deudor en su caso. Se considerará la prescripción como no interrumpida por la interpelación judicial si el actor desistiese de ella, o fuese desestimada su demanda.
+II. Por demanda u otro cualquier género de interpelación judicial notificada al poseedor o al deudor en su caso. Se considerará la prescripción como no interrumpida por la interpelación judicial si el actor desistiese de ella, o fuese desestimada su demanda.
 
-Porque la persona a cuyo favor corre la prescripción reconozca expresamente, de palabra o por escrito, o tácitamente por hechos indudables, el derecho de la persona contra quien prescribe. Empezará a contarse el nuevo término de la prescripción en caso de reconocimiento de las obligaciones, desde el día en que se haga; si se renueva el documento, desde la fecha del nuevo título y si se hubiere prorrogado el plazo del cumplimiento de la obligación desde que la prórroga hubiere vencido.
+III. Porque la persona a cuyo favor corre la prescripción reconozca expresamente, de palabra o por escrito, o tácitamente por hechos indudables, el derecho de la persona contra quien prescribe. Empezará a contarse el nuevo término de la prescripción en caso de reconocimiento de las obligaciones, desde el día en que se haga; si se renueva el documento, desde la fecha del nuevo título y si se hubiere prorrogado el plazo del cumplimiento de la obligación desde que la prórroga hubiere vencido.
 
 ###### Artículo 978.
 
@@ -5632,13 +5632,13 @@ Convenio es el acuerdo de dos o más personas para crear, transferir, modificar 
 
 Para que el contrato sea válido, debe reunir las siguientes condiciones:
 
-Capacidad de los contratantes.
+I. Capacidad de los contratantes.
 
-Mutuo consentimiento.
+II. Mutuo consentimiento.
 
-Que el objeto materia del contrato sea lícito.
+III. Que el objeto materia del contrato sea lícito.
 
-Que se celebre con las formalidades que exigen las leyes.
+IV. Que se celebre con las formalidades que exigen las leyes.
 
 ###### Artículo 992.
 
@@ -5764,9 +5764,9 @@ Si habiendo cesado la violencia, o siendo conocido el dolo o el error, el que su
 
 Son objeto de los contratos:
 
-La cosa que el obligado debe dar.
+I. La cosa que el obligado debe dar.
 
-El hecho que el obligado debe hacer o no hacer.
+II. El hecho que el obligado debe hacer o no hacer.
 
 ###### Artículo 1020.
 
@@ -5780,9 +5780,9 @@ Las cosas futuras pueden ser objeto de un contrato. Sin embargo, no puede serlo 
 
 El hecho positivo o negativo, objeto del contrato, debe ser:
 
-Posible.
+I. Posible.
 
-Lícito.
+II. Lícito.
 
 ###### Artículo 1023.
 
@@ -5958,11 +5958,11 @@ Si se hubiere señalado plazo para la ejecución de la obra, no podrá revocar e
 
 Si el acto señalado por el promitente fuere ejecutado por más de un individuo, tendrán derecho a la recompensa:
 
-El que primero ejecutó la obra o cumplió la condición.
+I. El que primero ejecutó la obra o cumplió la condición.
 
-Si la ejecución es simultánea, o varios llenan al mismo tiempo la condición, se repartirá la recompensa por partes iguales.
+II. Si la ejecución es simultánea, o varios llenan al mismo tiempo la condición, se repartirá la recompensa por partes iguales.
 
-Si la recompensa no fuere divisible se sorteará entre los interesados.
+III. Si la recompensa no fuere divisible se sorteará entre los interesados.
 
 ###### Artículo 1062.
 
@@ -6222,13 +6222,13 @@ El Estado tiene obligación de responder de los daños causados por sus funciona
 
 El dueño de un animal pagará el daño causado por éste, si no probara alguna de las circunstancias siguientes:
 
-Que lo guardaba y vigilaba con el cuidado necesario.
+I. Que lo guardaba y vigilaba con el cuidado necesario.
 
-Que el animal fue provocado.
+II. Que el animal fue provocado.
 
-Que hubo imprudencia por parte del ofendido.
+III. Que hubo imprudencia por parte del ofendido.
 
-Que el hecho resultó de caso fortuito o de fuerza mayor.
+IV. Que el hecho resultó de caso fortuito o de fuerza mayor.
 
 ###### Artículo 1119.
 
@@ -6242,17 +6242,17 @@ El propietario de un edificio es responsable de los daños que resulten por la r
 
 Igualmente responderán los propietarios de los daños causados:
 
-Por la explosión de máquinas o por la inflamación de substancias explosivas.
+I. Por la explosión de máquinas o por la inflamación de substancias explosivas.
 
-Por el humo o gases que sean nocivos a las personas o a las propiedades.
+II. Por el humo o gases que sean nocivos a las personas o a las propiedades.
 
-Por la caída de sus árboles, cuando no sea ocasionada por fuerza mayor.
+III. Por la caída de sus árboles, cuando no sea ocasionada por fuerza mayor.
 
-Por las emanaciones de cloacas o depósitos de materias infectantes.
+IV. Por las emanaciones de cloacas o depósitos de materias infectantes.
 
-Por los depósitos de agua que humedezcan la pared del vecino o derramen sobre la propiedad de éste.
+V. Por los depósitos de agua que humedezcan la pared del vecino o derramen sobre la propiedad de éste.
 
-Por el peso o movimiento de las máquinas, por las aglomeraciones de materias o animales nocivos a la salud o por cualquier causa que sin derecho origine algún daño.
+VI. Por el peso o movimiento de las máquinas, por las aglomeraciones de materias o animales nocivos a la salud o por cualquier causa que sin derecho origine algún daño.
 
 ###### Artículo 1122.
 
@@ -6324,17 +6324,17 @@ Si no hubiere tiempo fijado, la condición deberá reputarse cumplida transcurri
 
 Cuando las obligaciones se hayan contraído bajo la condición suspensiva, y pendiente ésta, se perdiere, deteriorare o bien se mejorare la cosa que fue objeto del contrato, se observarán las disposiciones siguientes:
 
-Si la cosa se pierde sin culpa del deudor, quedará extinguida la obligación.
+I. Si la cosa se pierde sin culpa del deudor, quedará extinguida la obligación.
 
-Si la cosa se pierde por culpa del deudor, éste queda obligado al resarcimiento de daños y perjuicios. Entiéndese que la cosa se pierde cuando se encuentra en alguno de los casos mencionados en el artículo 1199 de este código.
+II. Si la cosa se pierde por culpa del deudor, éste queda obligado al resarcimiento de daños y perjuicios. Entiéndese que la cosa se pierde cuando se encuentra en alguno de los casos mencionados en el artículo 1199 de este código.
 
-Cuando la cosa se deteriorare sin culpa del deudor, éste cumple su obligación entregando la cosa al acreedor en el estado en que se encuentre al cumplirse la condición.
+III. Cuando la cosa se deteriorare sin culpa del deudor, éste cumple su obligación entregando la cosa al acreedor en el estado en que se encuentre al cumplirse la condición.
 
-Deteriorándose por culpa del deudor, el acreedor podrá optar entre la resolución de la obligación o su cumplimiento, con la indemnización de daños y perjuicios en ambos casos.
+IV. Deteriorándose por culpa del deudor, el acreedor podrá optar entre la resolución de la obligación o su cumplimiento, con la indemnización de daños y perjuicios en ambos casos.
 
-Si la cosa se mejora por su naturaleza o por el tiempo, las mejoras ceden en favor del acreedor.
+V. Si la cosa se mejora por su naturaleza o por el tiempo, las mejoras ceden en favor del acreedor.
 
-Si se mejora a expensas del deudor, no tendrá éste otro derecho que el concedido al usufructuario.
+VI. Si se mejora a expensas del deudor, no tendrá éste otro derecho que el concedido al usufructuario.
 
 ###### Artículo 1137.
 
@@ -6386,11 +6386,11 @@ El plazo se presume establecido en beneficio del deudor en todos los contratos, 
 
 Perderá el deudor todo derecho a utilizar el plazo:
 
-Cuando después de contraída la obligación, resultare insolvente, salvo que garantice la deuda.
+I. Cuando después de contraída la obligación, resultare insolvente, salvo que garantice la deuda.
 
-Cuando no otorgue al acreedor las garantías a que estuviere comprometido.
+II. Cuando no otorgue al acreedor las garantías a que estuviere comprometido.
 
-Cuando por actos propios hubieren disminuido aquellas garantías después de establecidas, y cuando por caso fortuito desaparecieren, a menos que sean inmediatamente substituidas por otras igualmente seguras.
+III. Cuando por actos propios hubieren disminuido aquellas garantías después de establecidas, y cuando por caso fortuito desaparecieren, a menos que sean inmediatamente substituidas por otras igualmente seguras.
 
 ###### Artículo 1149.
 
@@ -6418,33 +6418,33 @@ Cuando se hayan prometido dos cosas alternativamente, si una de las dos no podí
 
 En caso de pérdida, si la elección compete al acreedor, se observarán las reglas siguientes:
 
-Si una de las cosas se pierde por culpa del deudor, puede el acreedor elegir la cosa que ha quedado o el valor de la pérdida.
+I. Si una de las cosas se pierde por culpa del deudor, puede el acreedor elegir la cosa que ha quedado o el valor de la pérdida.
 
-Si una de las cosas se perdió sin culpa del deudor, estará obligado el acreedor a recibir la que haya quedado.
+II. Si una de las cosas se perdió sin culpa del deudor, estará obligado el acreedor a recibir la que haya quedado.
 
-Si ambas cosas se perdieron por culpa del deudor podrá pedir el acreedor el valor de cualquiera de ellas con los daños y perjuicios o la rescisión del contrato.
+III. Si ambas cosas se perdieron por culpa del deudor podrá pedir el acreedor el valor de cualquiera de ellas con los daños y perjuicios o la rescisión del contrato.
 
-Si ambas cosas se perdieron sin culpa del deudor y el acreedor hubiere ya hecho la elección o designación de la cosa, la pérdida será por cuenta del acreedor.
+IV. Si ambas cosas se perdieron sin culpa del deudor y el acreedor hubiere ya hecho la elección o designación de la cosa, la pérdida será por cuenta del acreedor.
 
-En el caso de la fracción anterior, si la elección no se hubiere hecho, quedará el contrato sin efecto.
+V. En el caso de la fracción anterior, si la elección no se hubiere hecho, quedará el contrato sin efecto.
 
-Si una de las dos cosas se pierde por culpa del acreedor, con la cosa perdida quedará satisfecha la obligación.
+VI. Si una de las dos cosas se pierde por culpa del acreedor, con la cosa perdida quedará satisfecha la obligación.
 
-Si las dos cosas se pierden por culpa del acreedor, quedará al arbitrio de éste devolver el precio de la cosa que elija, pagando los daños y perjuicios que hubiere causado.
+VII. Si las dos cosas se pierden por culpa del acreedor, quedará al arbitrio de éste devolver el precio de la cosa que elija, pagando los daños y perjuicios que hubiere causado.
 
 ###### Artículo 1155.
 
 En el caso de pérdida, si la elección compete al deudor, se observarán las reglas siguientes:
 
-Si una de las cosas se pierde sin culpa del deudor o por caso fortuito, el acreedor está obligado a recibir la que quede.
+I. Si una de las cosas se pierde sin culpa del deudor o por caso fortuito, el acreedor está obligado a recibir la que quede.
 
-Si las dos cosas se han perdido, ambas o una sola por culpa del deudor, éste debe pagar el precio de la última que se perdió.
+II. Si las dos cosas se han perdido, ambas o una sola por culpa del deudor, éste debe pagar el precio de la última que se perdió.
 
-Si las dos cosas se han perdido por caso fortuito, el deudor queda libre de la obligación.
+III. Si las dos cosas se han perdido por caso fortuito, el deudor queda libre de la obligación.
 
-Si una de las cosas se pierde por culpa del acreedor, podrá el deudor pedir que se le dé por libre de la obligación, o que se rescinda el contrato, con indemnización de los daños y perjuicios.
+IV. Si una de las cosas se pierde por culpa del acreedor, podrá el deudor pedir que se le dé por libre de la obligación, o que se rescinda el contrato, con indemnización de los daños y perjuicios.
 
-Si las dos cosas se pierden por culpa del acreedor, el deudor designará el precio de una de las cosas que deberá devolver el acreedor, más el pago por éste de daños y perjuicios.
+V. Si las dos cosas se pierden por culpa del acreedor, el deudor designará el precio de una de las cosas que deberá devolver el acreedor, más el pago por éste de daños y perjuicios.
 
 ###### Artículo 1156.
 
@@ -6590,9 +6590,9 @@ El heredero del deudor, apremiado por la totalidad de la obligación, puede pedi
 
 Pierde la calidad de indivisible, la obligación que se resuelve en el pago de daños y perjuicios y, entonces, se observarán las reglas siguientes:
 
-Si para que se produzca esa conversión hubo culpa de parte de todos los deudores, todos responderán de los daños y perjuicios proporcionalmente al interés que representen en la obligación.
+I. Si para que se produzca esa conversión hubo culpa de parte de todos los deudores, todos responderán de los daños y perjuicios proporcionalmente al interés que representen en la obligación.
 
-Si sólo algunos fueron culpables, únicamente ellos responderán de los daños y perjuicios.
+II. Si sólo algunos fueron culpables, únicamente ellos responderán de los daños y perjuicios.
 
 #### Capítulo VI · DE LAS OBLIGACIONES DE DAR
 
@@ -6600,11 +6600,11 @@ Si sólo algunos fueron culpables, únicamente ellos responderán de los daños 
 
 La prestación de cosa puede consistir:
 
-En la traslación de dominio de cosa cierta.
+I. En la traslación de dominio de cosa cierta.
 
-En la enajenación temporal del uso o goce de cosa cierta.
+II. En la enajenación temporal del uso o goce de cosa cierta.
 
-En la restitución de cosa ajena o pago de cosa debida.
+III. En la restitución de cosa ajena o pago de cosa debida.
 
 ###### Artículo 1190.
 
@@ -6632,17 +6632,17 @@ En el caso del artículo inmediato anterior, si no se designa la calidad de la c
 
 En los casos en que la obligación de dar cosa cierta importe la traslación de la propiedad de esa cosa y se pierde o deteriora en poder del deudor, se observarán las reglas siguientes:
 
-Si la pérdida fue por culpa del deudor, éste responderá al acreedor por el valor de la cosa y por los daños y perjuicios.
+I. Si la pérdida fue por culpa del deudor, éste responderá al acreedor por el valor de la cosa y por los daños y perjuicios.
 
-Si la cosa se deteriora por culpa del deudor, el acreedor puede optar por la rescisión del contrato y el pago de daños y perjuicios, o por recibir la cosa en el estado que se encuentre y exigir la reducción de precio y el pago de daños y perjuicios.
+II. Si la cosa se deteriora por culpa del deudor, el acreedor puede optar por la rescisión del contrato y el pago de daños y perjuicios, o por recibir la cosa en el estado que se encuentre y exigir la reducción de precio y el pago de daños y perjuicios.
 
-Si la cosa se pierde por culpa del acreedor, el deudor queda libre de la obligación.
+III. Si la cosa se pierde por culpa del acreedor, el deudor queda libre de la obligación.
 
-Si se deteriora por culpa del acreedor, éste tiene obligación de recibir la cosa en el estado en que se halle.
+IV. Si se deteriora por culpa del acreedor, éste tiene obligación de recibir la cosa en el estado en que se halle.
 
-Si la cosa se pierde por caso fortuito o fuerza mayor, la obligación queda sin efecto y el dueño sufre la pérdida, a menos que otra cosa se haya convenido.
+V. Si la cosa se pierde por caso fortuito o fuerza mayor, la obligación queda sin efecto y el dueño sufre la pérdida, a menos que otra cosa se haya convenido.
 
-Si la cosa se deteriora por caso fortuito o fuerza mayor, el dueño sufre el deterioro a menos que otra cosa se haya convenido.
+VI. Si la cosa se deteriora por caso fortuito o fuerza mayor, el dueño sufre el deterioro a menos que otra cosa se haya convenido.
 
 ###### Artículo 1196.
 
@@ -6660,9 +6660,9 @@ El deudor de una cosa perdida o deteriorada sin culpa suya, está obligado a ced
 
 La pérdida de la cosa puede ocurrir:
 
-Pereciendo la cosa o quedando fuera del comercio.
+I. Pereciendo la cosa o quedando fuera del comercio.
 
-Desapareciendo de modo que no se tengan noticias de ella o que aunque se tenga alguna, la cosa no se puede recobrar.
+II. Desapareciendo de modo que no se tengan noticias de ella o que aunque se tenga alguna, la cosa no se puede recobrar.
 
 ###### Artículo 1200.
 
@@ -6672,13 +6672,13 @@ Cuando la obligación de dar tenga por objeto una cosa designada sólo por su g�
 
 En los casos de enajenación con reserva de la posesión, uso o goce de la cosa, hasta cierto tiempo, se observarán las reglas siguientes:
 
-Si hay convenio expreso se estará a lo estipulado.
+I. Si hay convenio expreso se estará a lo estipulado.
 
-Si la pérdida fuere por culpa de alguno de los contratantes, el importe será de la responsabilidad de éste.
+II. Si la pérdida fuere por culpa de alguno de los contratantes, el importe será de la responsabilidad de éste.
 
-A falta de convenio o de culpa, cada interesado sufrirá la pérdida que le corresponda, en todo, si la cosa perece totalmente, o en parte, si la pérdida fuere solamente parcial.
+III. A falta de convenio o de culpa, cada interesado sufrirá la pérdida que le corresponda, en todo, si la cosa perece totalmente, o en parte, si la pérdida fuere solamente parcial.
 
-En el caso de la fracción que precede, si la pérdida fuere parcial y las partes no se convinieren en la disminución de sus respectivos derechos, se nombrarán peritos que la determinen.
+IV. En el caso de la fracción que precede, si la pérdida fuere parcial y las partes no se convinieren en la disminución de sus respectivos derechos, se nombrarán peritos que la determinen.
 
 ###### Artículo 1202.
 
@@ -6694,13 +6694,13 @@ Hay culpa o negligencia cuando el obligado ejecuta actos contrarios a la conserv
 
 Si fueren varios los obligados a prestar la misma cosa, cada uno de ellos responderá, proporcionalmente, exceptuándose en los casos siguientes:
 
-Cuando cada uno de ellos se hubiere obligado solidariamente.
+I. Cuando cada uno de ellos se hubiere obligado solidariamente.
 
-Cuando la prestación consistiere en cosa cierta y determinada que se encuentre en poder de uno de ellos, o cuando dependa de hecho que sólo uno de los obligados pueda prestar.
+II. Cuando la prestación consistiere en cosa cierta y determinada que se encuentre en poder de uno de ellos, o cuando dependa de hecho que sólo uno de los obligados pueda prestar.
 
-Cuando la obligación sea indivisible.
+III. Cuando la obligación sea indivisible.
 
-Cuando por el contrato se ha determinado otra cosa.
+IV. Cuando por el contrato se ha determinado otra cosa.
 
 #### Capítulo VII · DE LAS OBLIGACIONES DE HACER O DE NO HACER
 
@@ -6744,11 +6744,11 @@ El deudor de cualquiera obligación litigiosa, cedida por título oneroso, puede
 
 El pago de que habla el artículo anterior, no libra de la obligación:
 
-Si la cesión se hace en favor del heredero o copropietario del derecho cedido.
+I. Si la cesión se hace en favor del heredero o copropietario del derecho cedido.
 
-Si se hace en favor del poseedor del inmueble que es objeto del derecho cedido.
+II. Si se hace en favor del poseedor del inmueble que es objeto del derecho cedido.
 
-Si se hace al acreedor en pago de su deuda.
+III. Si se hace al acreedor en pago de su deuda.
 
 ###### Artículo 1212.
 
@@ -6880,17 +6880,17 @@ Cuando se declara nula la sustitución de deudor, la antigua deuda renace con to
 
 La subrogación se verifica por ministerio de la ley y sin necesidad de declaración alguna de los interesados:
 
-Cuando el que es acreedor paga a otro acreedor preferente.
+I. Cuando el que es acreedor paga a otro acreedor preferente.
 
-Cuando el que paga tiene interés jurídico en el cumplimiento de la obligación.
+II. Cuando el que paga tiene interés jurídico en el cumplimiento de la obligación.
 
 (F. DE E., D.O. 28 DE MARZO DE 1994)
 
-Cuando algún heredero paga con sus bienes propios alguna deuda de la herencia.
+III. Cuando algún heredero paga con sus bienes propios alguna deuda de la herencia.
 
-Cuando el que adquiere un inmueble paga a un acreedor que tiene sobre la finca un crédito hipotecario anterior a la adquisición.
+IV. Cuando el que adquiere un inmueble paga a un acreedor que tiene sobre la finca un crédito hipotecario anterior a la adquisición.
 
-Cuando se hace el pago con consentimiento expreso o tácito del deudor, salvo lo dispuesto en el artículo 1263 de este código.
+V. Cuando se hace el pago con consentimiento expreso o tácito del deudor, salvo lo dispuesto en el artículo 1263 de este código.
 
 ###### Artículo 1238.
 
@@ -6940,11 +6940,11 @@ El acreedor no puede exigir el pago que haya dejado a la posibilidad del deudor,
 
 En todo contrato se designará expresamente el lugar en donde el deudor debe ser requerido para el pago. Si no se designare lugar, salvo los casos en que la ley establezca otra cosa, se observará el orden siguiente:
 
-Si el objeto de la obligación es un mueble determinado, el pago se hará en el lugar en que el objeto se hallaba al celebrarse el contrato.
+I. Si el objeto de la obligación es un mueble determinado, el pago se hará en el lugar en que el objeto se hallaba al celebrarse el contrato.
 
-En cualquiera otro caso se preferirá el domicilio del deudor, sea cual fuere la acción que se ejerza.
+II. En cualquiera otro caso se preferirá el domicilio del deudor, sea cual fuere la acción que se ejerza.
 
-A falta de domicilio fijo, se preferirá el lugar donde se celebró el contrato, cuando la acción sea personal, y el de la ubicación de los bienes, cuando la acción sea real.
+III. A falta de domicilio fijo, se preferirá el lugar donde se celebró el contrato, cuando la acción sea personal, y el de la ubicación de los bienes, cuando la acción sea real.
 
 ###### Artículo 1249.
 
@@ -6990,13 +6990,13 @@ Si el pago hecho por el que no sea dueño de la cosa o no tenga capacidad para e
 
 El pago puede ser hecho:
 
-Por el mismo deudor, por sus representantes o por otra persona interesada en el contrato.
+I. Por el mismo deudor, por sus representantes o por otra persona interesada en el contrato.
 
-Por un tercero no interesado en el cumplimiento de la obligación, que obre con consentimiento expreso o presunto del deudor.
+II. Por un tercero no interesado en el cumplimiento de la obligación, que obre con consentimiento expreso o presunto del deudor.
 
-Por un tercero, ignorándolo el deudor.
+III. Por un tercero, ignorándolo el deudor.
 
-Contra la voluntad del deudor.
+IV. Contra la voluntad del deudor.
 
 ###### Artículo 1260.
 
@@ -7070,9 +7070,9 @@ El que falta al cumplimiento de una obligación, sea en la sustancia, sea en el 
 
 El que se hubiere obligado a prestar algún hecho y dejare de prestarlo, o no lo prestare conforme a lo convenido, será responsable de los daños y perjuicios en los términos siguientes:
 
-Si la obligación fuere a plazo, comenzará la responsabilidad desde el vencimiento de éste.
+I. Si la obligación fuere a plazo, comenzará la responsabilidad desde el vencimiento de éste.
 
-Si la obligación no dependiere de plazo cierto, solamente correrá la responsabilidad desde el día en que el deudor sea requerido de pago judicialmente.
+II. Si la obligación no dependiere de plazo cierto, solamente correrá la responsabilidad desde el día en que el deudor sea requerido de pago judicialmente.
 
 En las obligaciones de dar se observará también lo dispuesto en este artículo.
 
@@ -7162,23 +7162,23 @@ El adquirente debe pedir antes de contestar la demanda de evicción que se notif
 
 El fallo judicial impone al que enajena, la obligación de indemnizar en los términos siguientes:
 
-Si el que enajenó hubiere procedido de buena fe, estará obligado a entregar al que sufrió la evicción:
+I. Si el que enajenó hubiere procedido de buena fe, estará obligado a entregar al que sufrió la evicción:
 
-\- El precio íntegro que recibió por la cosa.
+a). - El precio íntegro que recibió por la cosa.
 
-\- Los gastos causados en el contrato, si fueron satisfechos por el adquirente.
+b). - Los gastos causados en el contrato, si fueron satisfechos por el adquirente.
 
-\- Los causados en el pleito de evicción y en el de saneamiento.
+c). - Los causados en el pleito de evicción y en el de saneamiento.
 
-\- El valor de las mejoras útiles y necesarias, siempre que en la sentencia no se determine que el vencedor satisfaga su importe.
+d). - El valor de las mejoras útiles y necesarias, siempre que en la sentencia no se determine que el vencedor satisfaga su importe.
 
-Si el que enajenó hubiere procedido de mala fe, tendrá las obligaciones que expresa la fracción anterior, con las agravaciones siguientes:
+II. Si el que enajenó hubiere procedido de mala fe, tendrá las obligaciones que expresa la fracción anterior, con las agravaciones siguientes:
 
-\- Devolverá, a elección del adquirente, el precio que la cosa tenía al tiempo de la adquisición, o el que tenga al tiempo en que se sufra la evicción.
+a). - Devolverá, a elección del adquirente, el precio que la cosa tenía al tiempo de la adquisición, o el que tenga al tiempo en que se sufra la evicción.
 
-\- Satisfacerá al adquirente el importe de las mejoras voluntarias, y de mero placer que haya hecho en la cosa.
+b). - Satisfacerá al adquirente el importe de las mejoras voluntarias, y de mero placer que haya hecho en la cosa.
 
-\- Pagará los daños y perjuicios.
+c). - Pagará los daños y perjuicios.
 
 ###### Artículo 1297.
 
@@ -7240,19 +7240,19 @@ Las acciones rescisorias y de indemnización a que se refiere el artículo que p
 
 El que enajena no responde por la evicción:
 
-Si así se hubiere convenido.
+I. Si así se hubiere convenido.
 
-En el caso del artículo 1294 de este código.
+II. En el caso del artículo 1294 de este código.
 
-Si conociendo el que adquiere el derecho del que entabla la evicción, lo hubiere ocultado dolosamente al que enajena.
+III. Si conociendo el que adquiere el derecho del que entabla la evicción, lo hubiere ocultado dolosamente al que enajena.
 
-Si la evicción procede de una causa posterior al acto de la traslación, no imputable al que enajena, o de hecho del que adquiere, ya sea anterior o posterior al mismo acto.
+IV. Si la evicción procede de una causa posterior al acto de la traslación, no imputable al que enajena, o de hecho del que adquiere, ya sea anterior o posterior al mismo acto.
 
-Si el adquirente no cumple lo prevenido en el artículo 1295 de este código.
+V. Si el adquirente no cumple lo prevenido en el artículo 1295 de este código.
 
-Si el adquirente o el que reclama transigen o comprometen el negocio en arbitrio sin consentimiento del que enajenó.
+VI. Si el adquirente o el que reclama transigen o comprometen el negocio en arbitrio sin consentimiento del que enajenó.
 
-Si la evicción tuvo lugar por culpa del adquirente.
+VII. Si la evicción tuvo lugar por culpa del adquirente.
 
 #### Capítulo V · DE LOS ACTOS EN PERJUICIO DE TERCERO
 
@@ -7392,21 +7392,21 @@ Si las deudas no fueren de igual cantidad, hecha la compensación conforme al ar
 
 La compensación no tendrá lugar:
 
-Si una de las partes la hubiere renunciado.
+I. Si una de las partes la hubiere renunciado.
 
-Si una de las deudas toma su origen de fallo condenatorio por causa de despojo, pues entonces el que obtuvo aquel a su favor, deberá ser pagado, aunque el despojante le oponga la compensación.
+II. Si una de las deudas toma su origen de fallo condenatorio por causa de despojo, pues entonces el que obtuvo aquel a su favor, deberá ser pagado, aunque el despojante le oponga la compensación.
 
-Si una de las deudas fuere por alimentos.
+III. Si una de las deudas fuere por alimentos.
 
-Si la deuda fuere de cosa que no puede ser compensada, ya sea por disposición de la ley o por el título de que proceda, a no ser que ambas deudas fueren igualmente privilegiadas.
+IV. Si la deuda fuere de cosa que no puede ser compensada, ya sea por disposición de la ley o por el título de que proceda, a no ser que ambas deudas fueren igualmente privilegiadas.
 
-Si la deuda fuere de cosa puesta en depósito.
+V. Si la deuda fuere de cosa puesta en depósito.
 
-Si las deudas fueren fiscales, excepto en los casos en que la ley lo permita.
+VI. Si las deudas fueren fiscales, excepto en los casos en que la ley lo permita.
 
-Si una de las deudas toma su origen de una renta vitalicia.
+VII. Si una de las deudas toma su origen de una renta vitalicia.
 
-Si una de las deudas procede de salario mínimo.
+VIII. Si una de las deudas procede de salario mínimo.
 
 ###### Artículo 1344.
 
@@ -7722,17 +7722,17 @@ Los hijos menores pueden vender a sus padres cualesquiera bienes de los comprend
 
 No pueden comprar los bienes de cuya venta o administración se hallan encargados:
 
-Los tutores y curadores.
+I. Los tutores y curadores.
 
-Los mandatarios.
+II. Los mandatarios.
 
-Los ejecutores testamentarios y los que fueren nombrados en caso de intestado, salvo que sean herederos.
+III. Los ejecutores testamentarios y los que fueren nombrados en caso de intestado, salvo que sean herederos.
 
-Los interventores nombrados por el testador o por los herederos, salvo que sean herederos.
+IV. Los interventores nombrados por el testador o por los herederos, salvo que sean herederos.
 
-Los representantes, administradores e interventores en caso de ausencia.
+V. Los representantes, administradores e interventores en caso de ausencia.
 
-Los empleados públicos.
+VI. Los empleados públicos.
 
 ###### Artículo 1416.
 
@@ -7818,9 +7818,9 @@ Las acciones que nacen de los artículos del 1424 al 1428 de este código, se pr
 
 Si una misma cosa fuere vendida por el mismo vendedor a diversas personas, se observará lo siguiente:
 
-Si la cosa vendida fuere mueble, prevalecerá la venta primera en fecha, y si no fuese posible verificar la prioridad de ésta, prevalecerá la hecha al que se halle en posesión de la cosa.
+I. Si la cosa vendida fuere mueble, prevalecerá la venta primera en fecha, y si no fuese posible verificar la prioridad de ésta, prevalecerá la hecha al que se halle en posesión de la cosa.
 
-Si la cosa vendida fuere raíz, prevalecerá la venta que primero se haya registrado, y si ninguna lo ha sido, se observará lo dispuesto en la parte final de la fracción anterior.
+II. Si la cosa vendida fuere raíz, prevalecerá la venta que primero se haya registrado, y si ninguna lo ha sido, se observará lo dispuesto en la parte final de la fracción anterior.
 
 En cualesquiera de los casos previstos en este artículo, el vendedor responde del precio que haya recibido indebidamente.
 
@@ -7926,11 +7926,11 @@ Si ocurre duda sobre cuál de los contratantes deberá hacer primero la entrega,
 
 El comprador debe intereses por el tiempo que media entre la entrega de la cosa y el pago del precio en los tres casos siguientes:
 
-Si así se hubiere convenido.
+I. Si así se hubiere convenido.
 
-Si la cosa vendida y entregada produce fruto o renta.
+II. Si la cosa vendida y entregada produce fruto o renta.
 
-Si se hubiere constituido en mora con arreglo al artículo 1276 de este código.
+III. Si se hubiere constituido en mora con arreglo al artículo 1276 de este código.
 
 ###### Artículo 1458.
 
@@ -7986,11 +7986,11 @@ Tratándose de bienes muebles servirá de título de propiedad la copia certific
 
 La venta que se haga facultando al comprador para que pague el precio en abonos, se sujetará a las reglas siguientes:
 
-Si la venta es de bienes inmuebles, puede pactarse que la falta de pago de uno o varios abonos ocasionará la rescisión del contrato. La rescisión producirá efectos contra tercero que hubiere adquirido los bienes de que se trata, siempre que la cláusula rescisoria se haya inscrito en el registro público.
+I. Si la venta es de bienes inmuebles, puede pactarse que la falta de pago de uno o varios abonos ocasionará la rescisión del contrato. La rescisión producirá efectos contra tercero que hubiere adquirido los bienes de que se trata, siempre que la cláusula rescisoria se haya inscrito en el registro público.
 
-Si se trata de bienes muebles, tales como automóviles, motores, pianos, máquinas de coser y otros que sean susceptibles de identificarse de manera indubitable, podrá también pactarse la cláusula resolutoria de que habla la fracción anterior, y esa cláusula producirá efectos contra tercero que haya adquirido los bienes, si se inscribió en el registro público.
+II. Si se trata de bienes muebles, tales como automóviles, motores, pianos, máquinas de coser y otros que sean susceptibles de identificarse de manera indubitable, podrá también pactarse la cláusula resolutoria de que habla la fracción anterior, y esa cláusula producirá efectos contra tercero que haya adquirido los bienes, si se inscribió en el registro público.
 
-Si se trata de bienes muebles que no sean susceptibles de identificarse indubitablemente y que, por lo mismo, su venta no pueda registrarse, los contratantes podrán pactar la rescisión de la venta por falta de pago del precio, pero esa cláusula no producirá efectos contra tercero de buena fe que hubiere adquirido los bienes a que esta fracción se refiere.
+III. Si se trata de bienes muebles que no sean susceptibles de identificarse indubitablemente y que, por lo mismo, su venta no pueda registrarse, los contratantes podrán pactar la rescisión de la venta por falta de pago del precio, pero esa cláusula no producirá efectos contra tercero de buena fe que hubiere adquirido los bienes a que esta fracción se refiere.
 
 ###### Artículo 1469.
 
@@ -8146,13 +8146,13 @@ La donación no podrá ser revocada por superveniencia de hijos:
 
 *REFORMADA, D.O. 28 DE DICIEMBRE DE 2016*
 
-Cuando no exceda de cien unidades de medida y actualización.
+I. Cuando no exceda de cien unidades de medida y actualización.
 
-Cuando sea ante nupcial.
+II. Cuando sea ante nupcial.
 
-Cuando sea entre consortes.
+III. Cuando sea entre consortes.
 
-Cuando sea puramente remuneratoria.
+IV. Cuando sea puramente remuneratoria.
 
 ###### Artículo 1502.
 
@@ -8194,11 +8194,11 @@ En cualquier caso de rescisión o revocación del contrato de donación, se obse
 
 La donación puede ser revocada por ingratitud:
 
-Si el donatario comete algún delito contra la persona, la honra o los bienes del donante, o de los ascendientes, descendientes, o cónyuges de éste.
+I. Si el donatario comete algún delito contra la persona, la honra o los bienes del donante, o de los ascendientes, descendientes, o cónyuges de éste.
 
 (F. DE E., D.O. 28 DE MARZO DE 1994)
 
-Si el donatario, rehusa socorrer, según el valor de la donación, al donante que ha venido a pobreza.
+II. Si el donatario, rehusa socorrer, según el valor de la donación, al donante que ha venido a pobreza.
 
 ###### Artículo 1512.
 
@@ -8358,11 +8358,11 @@ El mutuatario tiene obligación de restituir en el plazo convenido, otro tanto d
 
 Si no hubiere convenio acerca del plazo de la restitución se observarán las reglas siguientes:
 
-Si el mutuatario fuere labrador y el préstamo consistiere en cereales u otros productos del campo, la restitución se hará en la siguiente cosecha de los mismos o semejantes frutos o productos.
+I. Si el mutuatario fuere labrador y el préstamo consistiere en cereales u otros productos del campo, la restitución se hará en la siguiente cosecha de los mismos o semejantes frutos o productos.
 
-Lo mismo se observará respecto de los mutuatarios que, no siendo labradores, hayan de percibir frutos semejantes por otro título.
+II. Lo mismo se observará respecto de los mutuatarios que, no siendo labradores, hayan de percibir frutos semejantes por otro título.
 
-En todos los demás casos la obligación de restituir se rige por lo dispuesto en el artículo 1246 de este código.
+III. En todos los demás casos la obligación de restituir se rige por lo dispuesto en el artículo 1246 de este código.
 
 ###### Artículo 1549.
 
@@ -8478,15 +8478,15 @@ Todo contrato de arrendamiento debe constar por escrito, sea cual fuere la cuant
 
 El arrendador está obligado, aunque no haya pacto expreso:
 
-A entregar al arrendatario la finca arrendada con todas sus pertenencias y en estado de servir para el uso convenido; y si no hubo convenio expreso, para aquél a que por su misma naturaleza estuviera destinada.
+I. A entregar al arrendatario la finca arrendada con todas sus pertenencias y en estado de servir para el uso convenido; y si no hubo convenio expreso, para aquél a que por su misma naturaleza estuviera destinada.
 
-A conservar el predio arrendado en estado de servir para el uso convenido o para el que sea conforme a su naturaleza, durante el arrendamiento, haciendo para ello todas las reparaciones necesarias, salvo pacto en contrario.
+II. A conservar el predio arrendado en estado de servir para el uso convenido o para el que sea conforme a su naturaleza, durante el arrendamiento, haciendo para ello todas las reparaciones necesarias, salvo pacto en contrario.
 
-A no estorbar ni a embarazar en manera alguna el uso de la cosa arrendada, a no ser por causa de reparaciones urgentes e indispensables.
+III. A no estorbar ni a embarazar en manera alguna el uso de la cosa arrendada, a no ser por causa de reparaciones urgentes e indispensables.
 
-A garantizar el uso y goce pacífico de la cosa por todo el tiempo del contrato.
+IV. A garantizar el uso y goce pacífico de la cosa por todo el tiempo del contrato.
 
-A responder de los daños y perjuicios que sufra el arrendatario, por los defectos ocultos de la cosa, anteriores al arrendamiento.
+V. A responder de los daños y perjuicios que sufra el arrendatario, por los defectos ocultos de la cosa, anteriores al arrendamiento.
 
 ###### Artículo 1575.
 
@@ -8524,11 +8524,11 @@ Si al terminar el arrendamiento hubiere algún saldo a favor del arrendatario, e
 
 El arrendatario está obligado:
 
-A satisfacer la renta o precio en el tiempo y forma convenidos.
+I. A satisfacer la renta o precio en el tiempo y forma convenidos.
 
-A responder de los daños y perjuicios que la cosa arrendada sufra por su culpa o negligencia, o la de sus familiares y subarrendatarios.
+II. A responder de los daños y perjuicios que la cosa arrendada sufra por su culpa o negligencia, o la de sus familiares y subarrendatarios.
 
-A servirse de la cosa solamente para el uso convenido o conforme a la naturaleza de ella.
+III. A servirse de la cosa solamente para el uso convenido o conforme a la naturaleza de ella.
 
 ###### Artículo 1584.
 
@@ -8728,11 +8728,11 @@ El arrendamiento de predios urbanos o rústicos que se celebre por tiempo determ
 
 El contrato de arrendamiento puede rescindirse:
 
-Por falta de pago de tres meses de renta, si se tratare de predios urbanos destinados para habitación; de dos, si se tratare de cualesquiera otros predios urbanos; y de un semestre, si se tratare de predios rústicos.
+I. Por falta de pago de tres meses de renta, si se tratare de predios urbanos destinados para habitación; de dos, si se tratare de cualesquiera otros predios urbanos; y de un semestre, si se tratare de predios rústicos.
 
-Por usarse de la cosa en contravención a lo dispuesto en la fracción III del artículo 1583 de este código.
+II. Por usarse de la cosa en contravención a lo dispuesto en la fracción III del artículo 1583 de este código.
 
-Por subarriendo, salvo pacto o disposición expresa de la ley en contrario.
+III. Por subarriendo, salvo pacto o disposición expresa de la ley en contrario.
 
 ###### Artículo 1630.
 
@@ -9118,11 +9118,11 @@ El mandato puede celebrarse entre ausentes y se entenderá en este caso aceptado
 
 El mandato debe otorgarse en escritura pública ante notario público:
 
-Cuando sea general.
+I. Cuando sea general.
 
-(DEROGADA, D.O. 7 DE JUNIO DE 2022)
+II. (DEROGADA, D.O. 7 DE JUNIO DE 2022)
 
-Cuando en virtud de él, haya de ejecutar el mandatario, a nombre del mandante, algún acto que, conforme a la ley, deba constar en escritura pública.
+III. Cuando en virtud de él, haya de ejecutar el mandatario, a nombre del mandante, algún acto que, conforme a la ley, deba constar en escritura pública.
 
 ###### Artículo 1716.
 
@@ -9256,31 +9256,31 @@ El mandato judicial podrá otorgarse en escritura pública ante notario público
 
 No pueden ser procuradores en juicio:
 
-Los incapacitados.
+I. Los incapacitados.
 
-Los magistrados, jueces y demás funcionarios y empleados de la administración de justicia en ejercicio, dentro de los límites de su jurisdicción.
+II. Los magistrados, jueces y demás funcionarios y empleados de la administración de justicia en ejercicio, dentro de los límites de su jurisdicción.
 
-Los empleados del fisco del Estado, en cualquier causa en que puedan intervenir de oficio, dentro de los límites de sus respectivos distritos.
+III. Los empleados del fisco del Estado, en cualquier causa en que puedan intervenir de oficio, dentro de los límites de sus respectivos distritos.
 
 ###### Artículo 1744.
 
 El procurador no necesita poder o cláusula especial sino en los casos siguientes:
 
-Para desistirse.
+I. Para desistirse.
 
-Para transigir.
+II. Para transigir.
 
-Para comprometer en árbitros.
+III. Para comprometer en árbitros.
 
-Para absolver y articular posiciones.
+IV. Para absolver y articular posiciones.
 
-Para hacer cesión de bienes.
+V. Para hacer cesión de bienes.
 
-Para recusar.
+VI. Para recusar.
 
-Para recibir pagos.
+VII. Para recibir pagos.
 
-Para los demás actos que expresamente determine la ley.
+VIII. Para los demás actos que expresamente determine la ley.
 
 Cuando en los poderes generales se desee conferir alguna o algunas de las facultades acabadas de enumerar, se observará lo dispuesto en el párrafo primero del artículo 1710 de este código.
 
@@ -9288,11 +9288,11 @@ Cuando en los poderes generales se desee conferir alguna o algunas de las facult
 
 El procurador, aceptado el poder, está obligado:
 
-A seguir el juicio por todos sus trámites e instancias, mientras no haya cesado su encargo por alguna de las causas de terminación del mandato.
+I. A seguir el juicio por todos sus trámites e instancias, mientras no haya cesado su encargo por alguna de las causas de terminación del mandato.
 
-A pagar los gastos que se causen a su instancia, observándose lo dispuesto en el artículo 1734 de este código.
+II. A pagar los gastos que se causen a su instancia, observándose lo dispuesto en el artículo 1734 de este código.
 
-A practicar, bajo la responsabilidad que este código impone al mandatario, cuanto sea necesario para la defensa de su poderdante, arreglándose al efecto a las instrucciones que éste le hubiere dado, y si no las tuviere, a lo que exijan la naturaleza e índole del litigio.
+III. A practicar, bajo la responsabilidad que este código impone al mandatario, cuanto sea necesario para la defensa de su poderdante, arreglándose al efecto a las instrucciones que éste le hubiere dado, y si no las tuviere, a lo que exijan la naturaleza e índole del litigio.
 
 ###### Artículo 1746.
 
@@ -9310,13 +9310,13 @@ El procurador que tuviere justo impedimento para desempeñar su encargo, no podr
 
 La representación del procurador cesa, además de los casos expresados en el artículo 1752 de este código:
 
-Por separarse el poderdante de la acción u oposición que haya formulado.
+I. Por separarse el poderdante de la acción u oposición que haya formulado.
 
-Por haber terminado la personalidad del poderdante.
+II. Por haber terminado la personalidad del poderdante.
 
-Por haber transmitido el mandante a otros sus derechos sobre la cosa litigiosa, luego que la transmisión o cesión sea notificada debidamente y se haga constar en autos.
+III. Por haber transmitido el mandante a otros sus derechos sobre la cosa litigiosa, luego que la transmisión o cesión sea notificada debidamente y se haga constar en autos.
 
-Por hacer el dueño del negocio alguna gestión en el juicio, manifestando que revoca el mandato.
+IV. Por hacer el dueño del negocio alguna gestión en el juicio, manifestando que revoca el mandato.
 
 ###### Artículo 1750.
 
@@ -9332,17 +9332,17 @@ La parte puede ratificar antes de la sentencia que cause ejecutoria, lo que el p
 
 El mandato termina:
 
-Por revocación.
+I. Por revocación.
 
-Por renuncia del mandatario.
+II. Por renuncia del mandatario.
 
-Por muerte del mandante o del mandatario.
+III. Por muerte del mandante o del mandatario.
 
-Por interdicción de uno u otro.
+IV. Por interdicción de uno u otro.
 
-Por vencimiento del plazo o por conclusión del negocio para el que fue concedido.
+V. Por vencimiento del plazo o por conclusión del negocio para el que fue concedido.
 
-En los casos previstos por los artículos 544, 545 y 546 de este código.
+VI. En los casos previstos por los artículos 544, 545 y 546 de este código.
 
 ###### Artículo 1753.
 
@@ -9440,9 +9440,9 @@ El trabajo a destajo se rige por las estipulaciones con arreglo a las cuales se 
 
 El contrato de obras a destajo, puede celebrarse:
 
-Encargándose el empresario por un precio determinado de la dirección de la obra, y poniendo los materiales.
+I. Encargándose el empresario por un precio determinado de la dirección de la obra, y poniendo los materiales.
 
-Poniendo el empresario sólo su trabajo o industria por un honorario fijo.
+II. Poniendo el empresario sólo su trabajo o industria por un honorario fijo.
 
 ###### Artículo 1775.
 
@@ -9616,13 +9616,13 @@ La falta de forma preescrita (sic) para el contrato de sociedad, sólo produce e
 
 El contrato de sociedad debe contener:
 
-Los nombres y apellidos de los otorgantes que son capaces de obligarse;
+I. Los nombres y apellidos de los otorgantes que son capaces de obligarse;
 
-La razón social;
+II. La razón social;
 
-El objeto de la sociedad;
+III. El objeto de la sociedad;
 
-El importe de capital social y la aportación con que cada socio debe contribuir.
+IV. El importe de capital social y la aportación con que cada socio debe contribuir.
 
 Si falta alguno de estos requisitos se aplicará lo que dispone el artículo anterior de este código.
 
@@ -9660,9 +9660,9 @@ El contrato de sociedad debe inscribirse en el registro de sociedades civiles pa
 
 La sociedad universal, puede ser:
 
-De todos los bienes presentes.
+I. De todos los bienes presentes.
 
-De todas las ganancias.
+II. De todas las ganancias.
 
 ###### Artículo 1821.
 
@@ -9708,9 +9708,9 @@ En la sociedad universal de todos los bienes, las deudas contraídas antes o des
 
 En la sociedad universal de ganancias se hará la distinción siguiente:
 
-Si las deudas se han contraído por causa de la sociedad, serán carga de ella.
+I. Si las deudas se han contraído por causa de la sociedad, serán carga de ella.
 
-Si las deudas son anteriores a la celebración del contrato, o posteriores a él, pero contraídas respecto a los bienes propios de cada socio, será de cuenta de éste el capital de la deuda, y los intereses serán carga de la sociedad.
+II. Si las deudas son anteriores a la celebración del contrato, o posteriores a él, pero contraídas respecto a los bienes propios de cada socio, será de cuenta de éste el capital de la deuda, y los intereses serán carga de la sociedad.
 
 ###### Artículo 1832.
 
@@ -9822,13 +9822,13 @@ La parte de los socios en las ganancias o pérdidas será proporcional a sus cuo
 
 Si alguno de los socios contribuye solamente con su industria, sin que ésta se estime, ni se designe la cuota que por ella deba recibir, se observarán las reglas siguientes:
 
-Si sólo hubiere un socio industrial y otro capitalista, se dividirán entre sí por partes iguales las ganancias.
+I. Si sólo hubiere un socio industrial y otro capitalista, se dividirán entre sí por partes iguales las ganancias.
 
-Si fueren uno o varios los socios industriales y el trabajo de éstos pudiere hacerse por otro, la cuota de cada uno de ellos será la que le corresponda por razón de sueldo u honorarios.
+II. Si fueren uno o varios los socios industriales y el trabajo de éstos pudiere hacerse por otro, la cuota de cada uno de ellos será la que le corresponda por razón de sueldo u honorarios.
 
-Si el trabajo del industrial no pudiere ser hecho por otro, su cuota será igual a la del socio capitalista que tenga más.
+III. Si el trabajo del industrial no pudiere ser hecho por otro, su cuota será igual a la del socio capitalista que tenga más.
 
-Si son varios los socios industriales y están en el caso de la fracción anterior, llevarán entre todos la mitad de las ganancias y la dividirán entre sí por convenio, y a falta de éste por decisión arbitral.
+IV. Si son varios los socios industriales y están en el caso de la fracción anterior, llevarán entre todos la mitad de las ganancias y la dividirán entre sí por convenio, y a falta de éste por decisión arbitral.
 
 ###### Artículo 1855.
 
@@ -9862,11 +9862,11 @@ El socio administrador debe ceñirse a los términos en que se le ha confiado la
 
 El socio administrador necesita autorización expresa y por escrito de los otros socios:
 
-Para enajenar las cosas de la sociedad, si ésta no se ha constituido con ese objeto.
+I. Para enajenar las cosas de la sociedad, si ésta no se ha constituido con ese objeto.
 
-Para empeñarlas, hipotecarlas o gravarlas con cualquier otro derecho real.
+II. Para empeñarlas, hipotecarlas o gravarlas con cualquier otro derecho real.
 
-Para tomar capitales prestados.
+III. Para tomar capitales prestados.
 
 ###### Artículo 1863.
 
@@ -9944,19 +9944,19 @@ El contrato de sociedad queda sin efecto si habiendo prometido uno de los socios
 
 La sociedad se disuelve:
 
-Por consentimiento unánime de los socios;
+I. Por consentimiento unánime de los socios;
 
-Por haberse cumplido el término prefijado en el contrato de sociedad;
+II. Por haberse cumplido el término prefijado en el contrato de sociedad;
 
-Por la realización completa del fin social, o por haberse vuelto imposible la consecución del objeto de la sociedad;
+III. Por la realización completa del fin social, o por haberse vuelto imposible la consecución del objeto de la sociedad;
 
-Por la muerte o incapacidad de uno de los socios que tenga responsabilidad ilimitada por los compromisos sociales, salvo que en escritura constitutiva se haya pactado que la sociedad continue con los sobrevivientes o con los herederos de aquél;
+IV. Por la muerte o incapacidad de uno de los socios que tenga responsabilidad ilimitada por los compromisos sociales, salvo que en escritura constitutiva se haya pactado que la sociedad continue con los sobrevivientes o con los herederos de aquél;
 
-Por la muerte del socio industrial, siempre que su industria haya dado nacimiento a la sociedad;
+V. Por la muerte del socio industrial, siempre que su industria haya dado nacimiento a la sociedad;
 
-Por la renuncia de uno de los socios, cuando se trate de sociedades de duración indeterminada y los otros socios no deseen continuar asociados, siempre que esa renuncia no sea maliciosa ni extemporánea;
+VI. Por la renuncia de uno de los socios, cuando se trate de sociedades de duración indeterminada y los otros socios no deseen continuar asociados, siempre que esa renuncia no sea maliciosa ni extemporánea;
 
-Por resolución judicial.
+VII. Por resolución judicial.
 
 Para que la disolución de la sociedad resulte efecto contra tercero, es necesario que se haga constar en el registro público de la propiedad del Estado.
 
@@ -10026,15 +10026,15 @@ La asamblea general se reunirá en la época fijada en los estatutos o cuando se
 
 La asamblea general resolverá:
 
-Sobre la admisión y exclusión de los asociados.
+I. Sobre la admisión y exclusión de los asociados.
 
-Sobre la disolución anticipada de la asociación o sobre su prórroga por más tiempo del fijado en la escritura de constitución.
+II. Sobre la disolución anticipada de la asociación o sobre su prórroga por más tiempo del fijado en la escritura de constitución.
 
-Sobre el nombramiento de director o directores cuando no hayan sido nombrados en la escritura constitutiva.
+III. Sobre el nombramiento de director o directores cuando no hayan sido nombrados en la escritura constitutiva.
 
-Sobre la revocación de los nombramientos hechos.
+IV. Sobre la revocación de los nombramientos hechos.
 
-Sobre los demás asuntos que le encomienden los estatutos.
+V. Sobre los demás asuntos que le encomienden los estatutos.
 
 ###### Artículo 1895.
 
@@ -10074,13 +10074,13 @@ La calidad de socio es intransferible.
 
 Las asociaciones, además de las causas previstas en los estatutos, se extinguen:
 
-Por consentimiento de la asamblea general.
+I. Por consentimiento de la asamblea general.
 
-Por haber concluido el término fijado para su duración o por haber conseguido totalmente el objeto de su fundación.
+II. Por haber concluido el término fijado para su duración o por haber conseguido totalmente el objeto de su fundación.
 
-Por haberse vuelto incapaces de realizar el fin para que fueron fundadas.
+III. Por haberse vuelto incapaces de realizar el fin para que fueron fundadas.
 
-Por resolución dictada por autoridad competente.
+IV. Por resolución dictada por autoridad competente.
 
 ###### Artículo 1904.
 
@@ -10288,9 +10288,9 @@ Si la fianza fuere para garantizar la administración de bienes, cesará ésta s
 
 El acreedor no puede ser obligado a recibir al fiador que se le proponga, si la persona propuesta no tiene:
 
-Capacidad para obligarse.
+I. Capacidad para obligarse.
 
-Bienes raíces libres de gravamen, que estén situados en el lugar en que debe hacerse el pago y cuyo valor catastral importe cuando menos el triple de la cantidad en que se estime la obligación garantizada.
+II. Bienes raíces libres de gravamen, que estén situados en el lugar en que debe hacerse el pago y cuyo valor catastral importe cuando menos el triple de la cantidad en que se estime la obligación garantizada.
 
 *REFORMADO, D.O. 28 DE DICIEMBRE DE 2016*
 
@@ -10322,29 +10322,29 @@ La excusión consiste en aplicar todo el valor libre de los bienes del deudor al
 
 La excusión no tendrá lugar:
 
-Cuando el fiador haya renunciado expresamente a ella.
+I. Cuando el fiador haya renunciado expresamente a ella.
 
-Cuando se obligó solidariamente con el deudor.
+II. Cuando se obligó solidariamente con el deudor.
 
-En los casos de concurso o de insolvencia probada del deudor.
+III. En los casos de concurso o de insolvencia probada del deudor.
 
-Cuando el deudor no pueda ser judicialmente demandado dentro del territorio del Estado.
+IV. Cuando el deudor no pueda ser judicialmente demandado dentro del territorio del Estado.
 
-Cuando el negocio para que se prestó la fianza sea propio del fiador.
+V. Cuando el negocio para que se prestó la fianza sea propio del fiador.
 
-Cuando se ignore el paradero del deudor, siempre que llamado éste por edictos no comparezca, ni tenga bienes embargables en el Estado.
+VI. Cuando se ignore el paradero del deudor, siempre que llamado éste por edictos no comparezca, ni tenga bienes embargables en el Estado.
 
-Cuando la fianza se otorgue para garantizar intereses de la hacienda pública, de los municipios, de la instrucción pública o de la beneficencia del Estado.
+VII. Cuando la fianza se otorgue para garantizar intereses de la hacienda pública, de los municipios, de la instrucción pública o de la beneficencia del Estado.
 
 ###### Artículo 1958.
 
 Para que el beneficio de excusión aproveche al fiador, son indispensables los requisitos siguientes:
 
-Que el fiador alegue el beneficio luego que se le requiera de pago.
+I. Que el fiador alegue el beneficio luego que se le requiera de pago.
 
-Que designe bienes del deudor que basten para cubrir el crédito, que estén libres y no embargados, y que se hallen dentro del departamento judicial en que debe hacerse el pago.
+II. Que designe bienes del deudor que basten para cubrir el crédito, que estén libres y no embargados, y que se hallen dentro del departamento judicial en que debe hacerse el pago.
 
-Que anticipe o asegure competentemente los gastos de la excusión.
+III. Que anticipe o asegure competentemente los gastos de la excusión.
 
 ###### Artículo 1959.
 
@@ -10398,15 +10398,15 @@ El fiador solidario que paga, tiene derecho de reclamar a los demás la parte qu
 
 El beneficio de división no tiene lugar entre los fiadores:
 
-Cuando se renuncia expresamente.
+I. Cuando se renuncia expresamente.
 
-Cuando cada uno se ha obligado solidariamente con el deudor.
+II. Cuando cada uno se ha obligado solidariamente con el deudor.
 
-Cuando alguno o algunos de los fiadores son concursados o se hallan insolventes.
+III. Cuando alguno o algunos de los fiadores son concursados o se hallan insolventes.
 
-En el caso de la fracción V del artículo 1957 de este código.
+IV. En el caso de la fracción V del artículo 1957 de este código.
 
-Cuando alguno o algunos de los fiadores se encuentren en alguno de los casos señalados para el deudor en las fracciones IV y VI del referido artículo 1957 de este código.
+V. Cuando alguno o algunos de los fiadores se encuentren en alguno de los casos señalados para el deudor en las fracciones IV y VI del referido artículo 1957 de este código.
 
 ###### Artículo 1972.
 
@@ -10422,13 +10422,13 @@ El fiador que paga debe ser indemnizado por el deudor, aunque éste no haya pres
 
 El fiador que paga por el deudor, debe ser indemnizado por éste:
 
-De la deuda principal.
+I. De la deuda principal.
 
-De los intereses respectivos desde que haya notificado el pago al deudor, aún cuando éste no estuviere obligado por razón del contrato a pagarlos al acreedor.
+II. De los intereses respectivos desde que haya notificado el pago al deudor, aún cuando éste no estuviere obligado por razón del contrato a pagarlos al acreedor.
 
-De los gastos que haya hecho desde que dio noticia al deudor de haber sido requerido de pago.
+III. De los gastos que haya hecho desde que dio noticia al deudor de haber sido requerido de pago.
 
-De los daños y perjuicios, que haya sufrido por causa del deudor.
+IV. De los daños y perjuicios, que haya sufrido por causa del deudor.
 
 ###### Artículo 1975.
 
@@ -10462,17 +10462,17 @@ Si la deuda fuere a plazo o bajo condición, y el fiador la pagare antes de que 
 
 El fiador puede, aún antes de haber pagado, exigir que el deudor asegure el pago o le releve de la fianza:
 
-Si fue demandado judicialmente por el pago.
+I. Si fue demandado judicialmente por el pago.
 
-Si el deudor sufre menoscabo en sus bienes, de modo que se halle en riesgo de quedar insolvente.
+II. Si el deudor sufre menoscabo en sus bienes, de modo que se halle en riesgo de quedar insolvente.
 
-Si pretende ausentarse del Estado.
+III. Si pretende ausentarse del Estado.
 
-Si se obligó a relevarle de la fianza en tiempo determinado y éste ha transcurrido.
+IV. Si se obligó a relevarle de la fianza en tiempo determinado y éste ha transcurrido.
 
-Si la deuda se hace exigible por el vencimiento del plazo.
+V. Si la deuda se hace exigible por el vencimiento del plazo.
 
-Si han transcurrido diez años, no teniendo la obligación principal término fijo, y no siendo la fianza por título oneroso.
+VI. Si han transcurrido diez años, no teniendo la obligación principal término fijo, y no siendo la fianza por título oneroso.
 
 ###### Artículo 1983.
 
@@ -10662,13 +10662,13 @@ El derecho de prenda, sea cual fuere el valor de la obligación principal, no su
 
 El acreedor adquiere por el empeño:
 
-El derecho de ser pagado de su deuda con el precio de la cosa empeñada, preferentemente a cualquier otro acreedor.
+I. El derecho de ser pagado de su deuda con el precio de la cosa empeñada, preferentemente a cualquier otro acreedor.
 
-El de deducir todas las acciones posesorias y querellarse de quien le haya robado la cosa empeñada, aun cuando sea el mismo dueño.
+II. El de deducir todas las acciones posesorias y querellarse de quien le haya robado la cosa empeñada, aun cuando sea el mismo dueño.
 
-El de ser indemnizado de los gastos necesarios y útiles que hiciere para conservar la cosa empeñada, a no ser que use de ella por convenio.
+III. El de ser indemnizado de los gastos necesarios y útiles que hiciere para conservar la cosa empeñada, a no ser que use de ella por convenio.
 
-El de exigir del deudor otra prenda, o el pago de la deuda, aun antes del plazo convenido, si la cosa empeñada se pierde o se deteriora sin su culpa.
+IV. El de exigir del deudor otra prenda, o el pago de la deuda, aun antes del plazo convenido, si la cosa empeñada se pierde o se deteriora sin su culpa.
 
 ###### Artículo 2026.
 
@@ -10682,9 +10682,9 @@ Si perdida la prenda el deudor ofreciere otra o alguna caución, queda al arbitr
 
 El acreedor estará obligado, si tuviere la prenda en su poder:
 
-A conservar la cosa empeñada como si fuera propia, y responder de los deterioros y perjuicios que sufra por su culpa o negligencia.
+I. A conservar la cosa empeñada como si fuera propia, y responder de los deterioros y perjuicios que sufra por su culpa o negligencia.
 
-A restituir la prenda luego que estén pagados íntegramente la deuda, sus intereses y los gastos de conservación de la cosa, si se han estipulado los primeros y hecho los segundos.
+II. A restituir la prenda luego que estén pagados íntegramente la deuda, sus intereses y los gastos de conservación de la cosa, si se han estipulado los primeros y hecho los segundos.
 
 ###### Artículo 2029.
 
@@ -10776,13 +10776,13 @@ Siempre que fueren hipotecadas fincas sujetas a gravámenes reales, no comprende
 
 La hipoteca se extiende aunque no se exprese:
 
-A las accesiones naturales del bien hipotecado.
+I. A las accesiones naturales del bien hipotecado.
 
-A las mejoras hechas por el propietario en los bienes gravados.
+II. A las mejoras hechas por el propietario en los bienes gravados.
 
-A los objetos muebles incorporados permanentemente por el propietario a la finca y que no puedan separarse sin menoscabo de ésta o deterioro de esos objetos.
+III. A los objetos muebles incorporados permanentemente por el propietario a la finca y que no puedan separarse sin menoscabo de ésta o deterioro de esos objetos.
 
-A los nuevos edificios que el propietario construya sobre el terreno hipotecado, y a los nuevos pisos que levante sobre los edificios hipotecados.
+IV. A los nuevos edificios que el propietario construya sobre el terreno hipotecado, y a los nuevos pisos que levante sobre los edificios hipotecados.
 
 ###### Artículo 2050.
 
@@ -10800,13 +10800,13 @@ La hipoteca constituida sobre derechos reales, sólo durará mientras éstos sub
 
 No se podrán hipotecar:
 
-Los frutos y rentas pendientes con separación del predio que los produzca.
+I. Los frutos y rentas pendientes con separación del predio que los produzca.
 
-Los objetos muebles colocados permanentemente en los edificios, bien para su adorno y comodidad, o bien para el servicio de alguna industria, a no ser que se hipotequen juntamente con dichos edificios.
+II. Los objetos muebles colocados permanentemente en los edificios, bien para su adorno y comodidad, o bien para el servicio de alguna industria, a no ser que se hipotequen juntamente con dichos edificios.
 
-Las servidumbres, a no ser que se hipotequen juntamente con el predio dominante.
+III. Las servidumbres, a no ser que se hipotequen juntamente con el predio dominante.
 
-El derecho de percibir los frutos en el usufructo concedido por este código a los ascendientes sobre los bienes de sus descendientes.
+IV. El derecho de percibir los frutos en el usufructo concedido por este código a los ascendientes sobre los bienes de sus descendientes.
 
 ###### Artículo 2054.
 
@@ -10976,27 +10976,27 @@ La hipoteca necesaria durará el mismo tiempo que la obligación que con ella se
 
 Tienen derecho de pedir la hipoteca necesaria para la seguridad de sus créditos:
 
-El coheredero o partícipe sobre los inmuebles repartidos, en cuanto importen los respectivos saneamientos o el exceso de los bienes que hayan recibido.
+I. El coheredero o partícipe sobre los inmuebles repartidos, en cuanto importen los respectivos saneamientos o el exceso de los bienes que hayan recibido.
 
 (F. DE E., D.O. 28 DE MARZO DE 1994)
 
-Los descendientes de cuyos bienes fueren meros administradores, los ascendientes, sobre los bienes de estos, para garantizar la conservación y devolución de aquellos teniendo en cuenta lo que dispone la fracción III del artículo 419 de este código.
+II. Los descendientes de cuyos bienes fueren meros administradores, los ascendientes, sobre los bienes de estos, para garantizar la conservación y devolución de aquellos teniendo en cuenta lo que dispone la fracción III del artículo 419 de este código.
 
-Los menores y demás incapacitados sobre los bienes de sus tutores, por los que éstos administren.
+III. Los menores y demás incapacitados sobre los bienes de sus tutores, por los que éstos administren.
 
-Los legatarios, por el importe de sus legados, si no hubiere hipoteca especial designada por el mismo testador.
+IV. Los legatarios, por el importe de sus legados, si no hubiere hipoteca especial designada por el mismo testador.
 
-El Estado, los pueblos y los establecimientos públicos sobre los bienes de sus administradores o recaudadores, para asegurar las rentas de sus respectivos cargos.
+V. El Estado, los pueblos y los establecimientos públicos sobre los bienes de sus administradores o recaudadores, para asegurar las rentas de sus respectivos cargos.
 
 ###### Artículo 2092.
 
 La constitución de la hipoteca en los casos a que se refieren las fracciones II y III del artículo inmediato anterior, puede ser pedida:
 
-En el caso de bienes de que fueren meros administradores los padres, por los herederos legítimos del menor.
+I. En el caso de bienes de que fueren meros administradores los padres, por los herederos legítimos del menor.
 
-En el caso de bienes que administren los tutores, por los herederos legítimos, por el curador del menor o incapacitado o por el consejo local de tutelas.
+II. En el caso de bienes que administren los tutores, por los herederos legítimos, por el curador del menor o incapacitado o por el consejo local de tutelas.
 
-Por el ministerio público, si no la pidieran las personas enumeradas en las fracciones anteriores.
+III. Por el ministerio público, si no la pidieran las personas enumeradas en las fracciones anteriores.
 
 ###### Artículo 2093.
 
@@ -11052,21 +11052,21 @@ Siempre que en el caso del artículo 2096 de este código se advierta que por ne
 
 Las hipotecas se extinguen:
 
-Por la rescisión, nulidad y extinción de las obligaciones que sirvan de garantía.
+I. Por la rescisión, nulidad y extinción de las obligaciones que sirvan de garantía.
 
-Por la destrucción del predio hipotecado, salvo lo dispuesto en el artículo 2064 de este código.
+II. Por la destrucción del predio hipotecado, salvo lo dispuesto en el artículo 2064 de este código.
 
-Por la remisión expresa del acreedor.
+III. Por la remisión expresa del acreedor.
 
 (F. DE E., D.O. 28 DE MARZO DE 1994)
 
-Por la declaración de estar prescrita la acción hipotecaria, conforme a los artículos 2066 y del 2082 al 2085 de este código.
+IV. Por la declaración de estar prescrita la acción hipotecaria, conforme a los artículos 2066 y del 2082 al 2085 de este código.
 
-Por la resolución o extinción del derecho del deudor sobre el predio hipotecado.
+V. Por la resolución o extinción del derecho del deudor sobre el predio hipotecado.
 
-Por la expropiación del predio hipotecado por causa de utilidad pública sin perjuicio de lo dispuesto en el artículo 2064 de este código.
+VI. Por la expropiación del predio hipotecado por causa de utilidad pública sin perjuicio de lo dispuesto en el artículo 2064 de este código.
 
-Por remate judicial de la finca conforme al artículo 1465 de este código.
+VII. Por remate judicial de la finca conforme al artículo 1465 de este código.
 
 ###### Artículo 2104.
 
@@ -11090,11 +11090,11 @@ La cancelación legal del registro por efecto de decisión judicial ejecutoriada
 
 (F. DE E., D.O. 28 DE MARZO DE 1994)
 
-Cuando extinguida la deuda en todo o en parte, rehusa el acreedor injustamente dar su consentimiento para la cancelación total o parcial.
+I. Cuando extinguida la deuda en todo o en parte, rehusa el acreedor injustamente dar su consentimiento para la cancelación total o parcial.
 
-En caso de nulidad del registro.
+II. En caso de nulidad del registro.
 
-En los demás casos que establezca la ley.
+III. En los demás casos que establezca la ley.
 
 ###### Artículo 2109.
 
@@ -11154,15 +11154,15 @@ Es válida la transacción sobre los derechos pecuniarios que de la declaración
 
 Será nula la transacción que versare:
 
-Sobre delito, dolo o culpa futuros.
+I. Sobre delito, dolo o culpa futuros.
 
-Sobre la responsabilidad civil que nazca del delito o culpa futuros.
+II. Sobre la responsabilidad civil que nazca del delito o culpa futuros.
 
-Sobre sucesión futura.
+III. Sobre sucesión futura.
 
-Sobre una herencia, antes de visto el testamento, si lo hay.
+IV. Sobre una herencia, antes de visto el testamento, si lo hay.
 
-Sobre el derecho de recibir alimentos.
+V. Sobre el derecho de recibir alimentos.
 
 ###### Artículo 2122.
 
@@ -11246,15 +11246,15 @@ Dentro de los ocho días siguientes a la celebración de la junta en que se hubi
 
 Las únicas causas en que podrá fundarse la oposición al convenio serán:
 
-Defectos en las formas prescritas para la convocación, celebración y deliberación de la junta.
+I. Defectos en las formas prescritas para la convocación, celebración y deliberación de la junta.
 
-Falta de personalidad o representación en alguno de los votantes, siempre que su voto decida la mayoría en número o en cantidad.
+II. Falta de personalidad o representación en alguno de los votantes, siempre que su voto decida la mayoría en número o en cantidad.
 
-Inteligencia fraudulentas entre el deudor y uno o más acreedores o de los acreedores entre sí, para votar a favor del convenio.
+III. Inteligencia fraudulentas entre el deudor y uno o más acreedores o de los acreedores entre sí, para votar a favor del convenio.
 
-Exageración fraudulenta de créditos para procurar la mayoría de cantidad.
+IV. Exageración fraudulenta de créditos para procurar la mayoría de cantidad.
 
-Inexactitud fraudulenta en el inventario de los bienes del deudor o en los informes de los síndicos, para facilitar la admisión de las proposiciones del deudor.
+V. Inexactitud fraudulenta en el inventario de los bienes del deudor o en los informes de los síndicos, para facilitar la admisión de las proposiciones del deudor.
 
 ###### Artículo 2141.
 
@@ -11320,13 +11320,13 @@ Para que el acreedor pignoraticio goce del derecho que le concede el artículo 2
 
 Del precio de los bienes hipotecados o dados en prenda, se pagarán en el orden siguiente:
 
-Los gastos del juicio respectivo y los que causen las ventas de esos bienes.
+I. Los gastos del juicio respectivo y los que causen las ventas de esos bienes.
 
-Los gastos de conservación y administración de los mencionados bienes.
+II. Los gastos de conservación y administración de los mencionados bienes.
 
-La deuda de seguros de los propios bienes.
+III. La deuda de seguros de los propios bienes.
 
-Los créditos hipotecarios de acuerdo con lo dispuesto en el artículo 2152, de este código comprendiéndose en el pago de los réditos de los últimos tres años, o los créditos pignoraticios, según su fecha, así como sus réditos, durante los últimos seis meses.
+IV. Los créditos hipotecarios de acuerdo con lo dispuesto en el artículo 2152, de este código comprendiéndose en el pago de los réditos de los últimos tres años, o los créditos pignoraticios, según su fecha, así como sus réditos, durante los últimos seis meses.
 
 ###### Artículo 2156.
 
@@ -11348,9 +11348,9 @@ Si entre los bienes del deudor se hallaren comprendidos bienes muebles o raíces
 
 El derecho reconocido en el artículo anterior no tendrá lugar:
 
-Si la separación de los bienes no fuere pedida dentro de tres meses, contados desde que se inició el concurso o desde la aceptación de la herencia.
+I. Si la separación de los bienes no fuere pedida dentro de tres meses, contados desde que se inició el concurso o desde la aceptación de la herencia.
 
-Si los acreedores hubieren hecho novación de la deuda o de cualquier otro modo hubieren aceptado la responsabilidad personal del heredero.
+II. Si los acreedores hubieren hecho novación de la deuda o de cualquier otro modo hubieren aceptado la responsabilidad personal del heredero.
 
 ###### Artículo 2161.
 
@@ -11362,23 +11362,23 @@ Los acreedores que obtuvieren la separación de bienes, no podrán entrar al con
 
 Con el valor de los bienes que se mencionan en seguida serán pagados preferentemente:
 
-La deuda por gastos de salvamento, con el valor de la cosa salvada.
+I. La deuda por gastos de salvamento, con el valor de la cosa salvada.
 
-La deuda contraída antes del concurso, expresamente para ejecutar obras de rigurosa conservación de algunos bienes, con el valor de éstos, siempre que se pruebe que la cantidad prestada se empleó en esas obras.
+II. La deuda contraída antes del concurso, expresamente para ejecutar obras de rigurosa conservación de algunos bienes, con el valor de éstos, siempre que se pruebe que la cantidad prestada se empleó en esas obras.
 
-Los créditos a que se refiere el artículo 1807 de este código, con el precio de la obra construida.
+III. Los créditos a que se refiere el artículo 1807 de este código, con el precio de la obra construida.
 
-Los créditos por semillas, gastos de cultivo y recolección, con el precio de la cosecha para que sirvieron y que se hallen en poder del deudor.
+IV. Los créditos por semillas, gastos de cultivo y recolección, con el precio de la cosecha para que sirvieron y que se hallen en poder del deudor.
 
-El crédito por fletes, con el precio de los efectos transportados, si se encuentran en poder del acreedor.
+V. El crédito por fletes, con el precio de los efectos transportados, si se encuentran en poder del acreedor.
 
-El crédito por hospedaje, con el precio de los muebles del deudor que se encuentren en la casa o establecimientos donde está hospedado.
+VI. El crédito por hospedaje, con el precio de los muebles del deudor que se encuentren en la casa o establecimientos donde está hospedado.
 
-El crédito del arrendador, con el precio de los bienes muebles embargables, que se hallen dentro de la finca arrendada o con el precio de los frutos de la cosecha respectiva si el predio fuere rústico.
+VII. El crédito del arrendador, con el precio de los bienes muebles embargables, que se hallen dentro de la finca arrendada o con el precio de los frutos de la cosecha respectiva si el predio fuere rústico.
 
-El crédito que provenga del precio de los bienes vendidos y no pagados, con el valor de ellos, si el acreedor hace su reclamación dentro de los sesenta días siguientes a la venta, si se hizo al contado, o del vencimiento, si la venta fue a plazo. Tratándose de bienes muebles, cesará la preferencia si hubieren sido inmovilizados.
+VIII. El crédito que provenga del precio de los bienes vendidos y no pagados, con el valor de ellos, si el acreedor hace su reclamación dentro de los sesenta días siguientes a la venta, si se hizo al contado, o del vencimiento, si la venta fue a plazo. Tratándose de bienes muebles, cesará la preferencia si hubieren sido inmovilizados.
 
-Los créditos anotados en el registro de la propiedad, en virtud de mandamiento judicial, por embargos, secuestros o ejecución de sentencias, sobre los bienes anotados, y solamente en cuanto a créditos posteriores.
+IX. Los créditos anotados en el registro de la propiedad, en virtud de mandamiento judicial, por embargos, secuestros o ejecución de sentencias, sobre los bienes anotados, y solamente en cuanto a créditos posteriores.
 
 #### Capítulo IV · DE LOS CREDITOS DE PRIMERA CLASE
 
@@ -11386,17 +11386,17 @@ Los créditos anotados en el registro de la propiedad, en virtud de mandamiento 
 
 Pagados los créditos mencionados en los dos capítulos anteriores y con el valor de todos los bienes que queden, se pagarán:
 
-Los gastos judiciales comunes, en los términos que establezca el código de procedimientos.
+I. Los gastos judiciales comunes, en los términos que establezca el código de procedimientos.
 
-Los gastos de rigurosa conservación y administración de los bienes concursados.
+II. Los gastos de rigurosa conservación y administración de los bienes concursados.
 
-Los gastos de funerales del deudor, proporcionados a su posición social y también los de su mujer e hijos que estén bajo su patria potestad y no tuvieren bienes propios.
+III. Los gastos de funerales del deudor, proporcionados a su posición social y también los de su mujer e hijos que estén bajo su patria potestad y no tuvieren bienes propios.
 
-Los gastos de la última enfermedad de las personas mencionadas en la fracción anterior, hechos en los últimos seis meses que precedieron al día del fallecimiento.
+IV. Los gastos de la última enfermedad de las personas mencionadas en la fracción anterior, hechos en los últimos seis meses que precedieron al día del fallecimiento.
 
-El crédito por alimentos fiados al deudor para su subsistencia y la de su familia, en los seis meses anteriores a la formación del concurso.
+V. El crédito por alimentos fiados al deudor para su subsistencia y la de su familia, en los seis meses anteriores a la formación del concurso.
 
-La responsabilidad civil en la parte que comprende el pago de los gastos, depuración o del funeral del ofendido y las pensiones que por concepto de alimentos se deban a sus familiares. En lo que se refiere a la obligación de restituir, por tratarse de devoluciones de cosa ajena, no entra en concurso, y por lo que toca a las otras indemnizaciones que se deban por el delito, se pagarán como si se tratara de acreedores comunes de cuarta clase.
+VI. La responsabilidad civil en la parte que comprende el pago de los gastos, depuración o del funeral del ofendido y las pensiones que por concepto de alimentos se deban a sus familiares. En lo que se refiere a la obligación de restituir, por tratarse de devoluciones de cosa ajena, no entra en concurso, y por lo que toca a las otras indemnizaciones que se deban por el delito, se pagarán como si se tratara de acreedores comunes de cuarta clase.
 
 #### Capítulo V · DE LOS CREDITOS DE SEGUNDA CLASE
 
@@ -11404,11 +11404,11 @@ La responsabilidad civil en la parte que comprende el pago de los gastos, depura
 
 Pagados los créditos antes mencionados, se pagarán:
 
-Los créditos de las personas comprendidas en las fracciones II, III y IV del artículo 2091 de este código, que no hubieren exigido la hipoteca necesaria.
+I. Los créditos de las personas comprendidas en las fracciones II, III y IV del artículo 2091 de este código, que no hubieren exigido la hipoteca necesaria.
 
-Los créditos del erario que no están comprendidos en el artículo 2149 de este código y los créditos a que se refiere la fracción V del artículo 2091 del mismo, que no hayan sido garantizados en la forma allí prevenida.
+II. Los créditos del erario que no están comprendidos en el artículo 2149 de este código y los créditos a que se refiere la fracción V del artículo 2091 del mismo, que no hayan sido garantizados en la forma allí prevenida.
 
-Los créditos de los establecimientos de beneficencia pública o privada.
+III. Los créditos de los establecimientos de beneficencia pública o privada.
 
 #### Capítulo VI · DE LOS CREDITOS DE TERCERA CLASE
 
@@ -11438,13 +11438,13 @@ El Registro Público de la Propiedad, es la institución jurídica cuya finalida
 
 l.- La inscripción o anotación de la constitución, transmisión, modificación gravamen y extinción del derecho de la propiedad y los demás derechos reales sobre los bienes inmuebles;
 
-La inscripción o anotación de la constitución, modificación y extinción de las personas morales;
+II. La inscripción o anotación de la constitución, modificación y extinción de las personas morales;
 
-La inscripción o anotación de los demás actos, negocios, resoluciones y diligencias judiciales a que este mismo título se refiere;
+III. La inscripción o anotación de los demás actos, negocios, resoluciones y diligencias judiciales a que este mismo título se refiere;
 
-La inscripción o anotación de las consecuencias inherentes a dichas inscripciones, y
+IV. La inscripción o anotación de las consecuencias inherentes a dichas inscripciones, y
 
-La expedición de las respectivas constancias de los actos y convenios jurídicos y los documentos relacionados con los mismos, que se encuentren archivados.
+V. La expedición de las respectivas constancias de los actos y convenios jurídicos y los documentos relacionados con los mismos, que se encuentren archivados.
 
 ###### Artículo 2168 BIS.
 
@@ -11486,33 +11486,33 @@ Son objeto de inscripción o anotación, los siguientes actos y convenios:
 
 l.- Los títulos por los cuales se cree, declare, reconozca, adquiera, transmita, modifique, limite, grave o extinga el dominio, posesión originaria y los demás derechos reales sobre inmuebles;
 
-La constitución, modificación y extinción del patrimonio de familia;
+II. La constitución, modificación y extinción del patrimonio de familia;
 
-Los contratos de arrendamiento de bienes inmuebles, cuando el plazo exceda de tres años;
+III. Los contratos de arrendamiento de bienes inmuebles, cuando el plazo exceda de tres años;
 
-Las capitulaciones o convenios que celebren los cónyuges en relación con sus bienes matrimoniales; sus modificaciones y su terminación;
+IV. Las capitulaciones o convenios que celebren los cónyuges en relación con sus bienes matrimoniales; sus modificaciones y su terminación;
 
-El nombramiento de representante a un ausente y las sentencias que declaren la ausencia y la presunción de muerte, cuando afecten bienes inmuebles;
+V. El nombramiento de representante a un ausente y las sentencias que declaren la ausencia y la presunción de muerte, cuando afecten bienes inmuebles;
 
-La constitución de las asociaciones y sociedades civiles, las reformas a sus estatutos y los nombramientos de sus representantes y las revocaciones a dichos nombramientos;
+VI. La constitución de las asociaciones y sociedades civiles, las reformas a sus estatutos y los nombramientos de sus representantes y las revocaciones a dichos nombramientos;
 
-Las bases de las fundaciones de beneficencia privada, así como su modificación o disolución;
+VII. Las bases de las fundaciones de beneficencia privada, así como su modificación o disolución;
 
-Las resoluciones judiciales, administrativas o de árbitros o arbitradores que produzcan algunos de los efectos mencionados en la fracción I de este artículo;
+VIII. Las resoluciones judiciales, administrativas o de árbitros o arbitradores que produzcan algunos de los efectos mencionados en la fracción I de este artículo;
 
-En los casos de testamentarías, el reconocimiento de herederos y el nombramiento de albacea;
+IX. En los casos de testamentarías, el reconocimiento de herederos y el nombramiento de albacea;
 
-En los casos de intestado, el auto declaratorio de los herederos legítimos y el nombramiento del albacea definitivo.
+X. En los casos de intestado, el auto declaratorio de los herederos legítimos y el nombramiento del albacea definitivo.
 
 En los casos previstos en las dos fracciones inmediatas anteriores, se tomará razón del acta de defunción del autor de la herencia;
 
-Las resoluciones judiciales que declaren un concurso o admitan una cesión de bienes;
+XI. Las resoluciones judiciales que declaren un concurso o admitan una cesión de bienes;
 
-Las sentencias o autos que ordenen la sujeción de un inmueble a juicio hipotecario, un embargo, un secuestro, prohibición de la enajenación de bienes inmuebles o derechos reales sobre los mismos, una intervención o una fianza carcelera. Tratándose de esta última, deberá observarse lo dispuesto en los artículos 2000, 2001 y 2002 de este código;
+XII. Las sentencias o autos que ordenen la sujeción de un inmueble a juicio hipotecario, un embargo, un secuestro, prohibición de la enajenación de bienes inmuebles o derechos reales sobre los mismos, una intervención o una fianza carcelera. Tratándose de esta última, deberá observarse lo dispuesto en los artículos 2000, 2001 y 2002 de este código;
 
-Las promesas de contratar a que se refiere el artículo 1395 de este código, o
+XIII. Las promesas de contratar a que se refiere el artículo 1395 de este código, o
 
-Los demás títulos que la ley ordene expresamente sean registrados o anotados.
+XIV. Los demás títulos que la ley ordene expresamente sean registrados o anotados.
 
 #### Capítulo III · DE LAS INSCRIPCIONES O ANOTACIONES
 
@@ -11570,17 +11570,17 @@ Serán inscritos los secuestros provenientes de una acción real ordenados por a
 
 Cuando se pretenda formalizar un acto o celebrar un convenio en el que se cree, declare, reconozca, adquiera, transmita, modifique, limite, grave o extinga el dominio, la posesión originaria o cualquier derecho real sobre bienes inmuebles, o que sin serlo, sea inscribible, los fedatarios públicos y las autoridades judiciales, cuando por disposición legal tengan funciones de fedatarios, ante quienes se vaya a otorgar, procederán en la siguiente forma:
 
-Solicitarán al Registro Público de la Propiedad un certificado en el que se haga constar:
+I. Solicitarán al Registro Público de la Propiedad un certificado en el que se haga constar:
 
-La existencia o la inexistencia de gravámenes;
+a) La existencia o la inexistencia de gravámenes;
 
-La existencia o la inexistencia de restricciones al derecho de propiedad, y
+b) La existencia o la inexistencia de restricciones al derecho de propiedad, y
 
-Cualquier anotación que pudiera afectar la propiedad, la posesión o el derecho real impuesto sobre le (sic) inmueble de que se trate.
+c) Cualquier anotación que pudiera afectar la propiedad, la posesión o el derecho real impuesto sobre le (sic) inmueble de que se trate.
 
 La fecha del certificado deberá estar comprendida dentro de los diez días hábiles anteriores a la fecha de la escritura, excepto cuando se trate de hipoteca, en cuyo caso la fecha deberá estar comprendida dentro de los dos días hábiles.
 
-Darán un aviso preventivo al Registro Público de la Propiedad, el cual, además de ser firmado por el fedatario público o por la autoridad judicial en funciones de fedatario público, deberá contener los nombres de los interesados, el acto o convenio de que se trate, así como los datos del inmueble y el antecedente registral.
+II. Darán un aviso preventivo al Registro Público de la Propiedad, el cual, además de ser firmado por el fedatario público o por la autoridad judicial en funciones de fedatario público, deberá contener los nombres de los interesados, el acto o convenio de que se trate, así como los datos del inmueble y el antecedente registral.
 
 (F. DE E., D.O. 27 DE JUNIO DE 2007)
 
@@ -11608,11 +11608,11 @@ El documento en el que conste el acto o el convenio en el que se cree, declare, 
 
 l.- La fecha de presentación del aviso preventivo, si el acto o contrato se celebró dentro del período de vigencia establecido en el párrafo segundo de la fracción II.- del artículo 2180 de este código, y el aviso definitivo fue dado dentro del plazo previsto para ello en el artículo anterior;
 
-La fecha de presentación del aviso definitivo, si éste se dio dentro del plazo previsto para ello y no se hubiere dado el aviso preventivo;
+II. La fecha de presentación del aviso definitivo, si éste se dio dentro del plazo previsto para ello y no se hubiere dado el aviso preventivo;
 
-La fecha de presentación del aviso definitivo, si tanto éste como el aviso preventivo se hubieran dado dentro de los plazos establecidos en los artículos 2182 y 2180, respectivamente, o
+III. La fecha de presentación del aviso definitivo, si tanto éste como el aviso preventivo se hubieran dado dentro de los plazos establecidos en los artículos 2182 y 2180, respectivamente, o
 
-La fecha de la presentación del documento que los contenga al Registro Público de la Propiedad, si no se dio ninguno de los avisos previstos en este capítulo.
+IV. La fecha de la presentación del documento que los contenga al Registro Público de la Propiedad, si no se dio ninguno de los avisos previstos en este capítulo.
 
 ###### Artículo 2184.
 
@@ -11648,9 +11648,9 @@ Son requisitos para efectuar la inscripción o anotación, presentar:
 
 l.- El testimonio de escritura pública u otros documentos auténticos;
 
-La (sic) sentencias y providencia judiciales certificadas legalmente, o
+II. La (sic) sentencias y providencia judiciales certificadas legalmente, o
 
-El embargo y secuestro trabados por autoridad administrativa competente, así como las garantías prendarias otorgadas a favor de las mismas.
+III. El embargo y secuestro trabados por autoridad administrativa competente, así como las garantías prendarias otorgadas a favor de las mismas.
 
 ###### Artículo 2187 Bis.
 
@@ -11660,21 +11660,21 @@ Para proceder a la inscripción o anotación a que se refiere el artículo anter
 
 l.- No sean de los que deben inscribirse o anotarse;
 
-No revistan las formas extrínsecas que establezca la ley;
+II. No revistan las formas extrínsecas que establezca la ley;
 
-Los funcionarios ante quienes se haya otorgado el acto o convenio, no hayan hecho constar la capacidad de los otorgantes o cuando sea notoria la incapacidad de éstos;
+III. Los funcionarios ante quienes se haya otorgado el acto o convenio, no hayan hecho constar la capacidad de los otorgantes o cuando sea notoria la incapacidad de éstos;
 
-El contenido sea contrario a las leyes prohibitivas o de interés público;
+IV. El contenido sea contrario a las leyes prohibitivas o de interés público;
 
-Haya incompatibilidad entre el texto del título o documentos y los asientos del registro;
+V. Haya incompatibilidad entre el texto del título o documentos y los asientos del registro;
 
-No se individualicen los bienes del deudor sobre los que se constituya un derecho real, o cuando no se fije la cantidad máxima que garantice un gravamen en el caso de obligaciones de monto indeterminado;
+VI. No se individualicen los bienes del deudor sobre los que se constituya un derecho real, o cuando no se fije la cantidad máxima que garantice un gravamen en el caso de obligaciones de monto indeterminado;
 
-Tratándose de la primera inscripción en el Registro Público, no mencionen los antecedentes que acrediten la adquisición, la existencia y el origen del predio;
+VII. Tratándose de la primera inscripción en el Registro Público, no mencionen los antecedentes que acrediten la adquisición, la existencia y el origen del predio;
 
-No se acredite haber cubierto las obligaciones fiscales que genere la celebración el acto o convenio, o
+VIII. No se acredite haber cubierto las obligaciones fiscales que genere la celebración el acto o convenio, o
 
-Falte algún otro requisito, que para su inscripción deba llenar el documento, de acuerdo con este código u otras leyes aplicables.
+IX. Falte algún otro requisito, que para su inscripción deba llenar el documento, de acuerdo con este código u otras leyes aplicables.
 
 ###### Artículo 2188.
 
@@ -11692,17 +11692,17 @@ Toda inscripción o anotación deberá expresarlo (sic) siguiente:
 
 l.- La situación, linderos o colindancias de los inmuebles objeto de la operación, a los cuales afecte el derecho de que se trate, su medida superficial, o bien el lugar donde se encuentren registrados algunos o todos éstos datos, así como también se señalará el lugar del registro del título antecedente;
 
-La naturaleza, extensión, condiciones y cargas del derecho que se constituye, transmita, modifique o extinga;
+II. La naturaleza, extensión, condiciones y cargas del derecho que se constituye, transmita, modifique o extinga;
 
-El valor de los bienes o derechos a que se refieren las fracciones anteriores. Si el derecho no fuere de cantidad determinada, los interesados fijarán en el título la estimación que le den;
+III. El valor de los bienes o derechos a que se refieren las fracciones anteriores. Si el derecho no fuere de cantidad determinada, los interesados fijarán en el título la estimación que le den;
 
-Tratándose de hipoteca, la época en que podrá exigirse el pago del capital garantizado, y si causare réditos, la tasa o el monto de éstos y la fecha en que empezarán a correr;
+IV. Tratándose de hipoteca, la época en que podrá exigirse el pago del capital garantizado, y si causare réditos, la tasa o el monto de éstos y la fecha en que empezarán a correr;
 
-Los nombres, edades, domicilios y profesiones u oficios de las personas que por sí mismas o por medio de representantes hubieren celebrado el contrato o ejecutado el acto. Las personas morales se designarán por el nombre oficial que lleven y las sociedades, por su razón o denominación;
+V. Los nombres, edades, domicilios y profesiones u oficios de las personas que por sí mismas o por medio de representantes hubieren celebrado el contrato o ejecutado el acto. Las personas morales se designarán por el nombre oficial que lleven y las sociedades, por su razón o denominación;
 
-La naturaleza del acto o contrato, y
+VI. La naturaleza del acto o contrato, y
 
-La fecha del título, así como el nombre y demás datos que permitan identificar al funcionario que lo haya autorizado.
+VII. La fecha del título, así como el nombre y demás datos que permitan identificar al funcionario que lo haya autorizado.
 
 Hecha la inscripción o anotación, será devuelto el título o documento a quien lo presentó, con una constancia que contendrá la fecha y datos del lugar de su inscripción o anotación.
 
@@ -11730,15 +11730,15 @@ Podrá pedirse a la autoridad judicial y ésta deberá ordenar la cancelación t
 
 l.- Se extinga por completo el inmueble objeto de la inscripción;
 
-Se extinga por completo el derecho inscrito;
+II. Se extinga por completo el derecho inscrito;
 
-Se declare la nulidad del título, en cuya virtud se haya hecho la inscripción;
+III. Se declare la nulidad del título, en cuya virtud se haya hecho la inscripción;
 
-Se declare la nulidad de la inscripción;
+IV. Se declare la nulidad de la inscripción;
 
-Sea vendido el inmueble que soporte el gravamen, en el caso previsto en el artículo 1465 de este código, o
+V. Sea vendido el inmueble que soporte el gravamen, en el caso previsto en el artículo 1465 de este código, o
 
-Tratándose de cédula hipotecaria o de embargo, hayan transcurrido dos años desde la fecha del asiento, sin que el interesado haya promovido en el juicio correspondiente.
+VI. Tratándose de cédula hipotecaria o de embargo, hayan transcurrido dos años desde la fecha del asiento, sin que el interesado haya promovido en el juicio correspondiente.
 
 ###### Artículo 2193.
 
@@ -11748,7 +11748,7 @@ Podrá pedirse a la autoridad judicial y ésta deberá decretar la cancelación 
 
 l.- Se reduzca el inmueble objeto de la inscripción, o
 
-Se reduzca el derecho inscrito a favor del dueño de la finca gravada.
+II. Se reduzca el derecho inscrito a favor del dueño de la finca gravada.
 
 ###### Artículo 2194.
 

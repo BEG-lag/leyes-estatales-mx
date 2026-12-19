@@ -402,71 +402,71 @@ Es objeto del Impuesto General al Comercio, Industria y Prestación de Servicios
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 1979*
 
-Por enajenación de Bienes.
+I. Por enajenación de Bienes.
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 1979*
 
-Por Prestación de Servicios.
+II. Por Prestación de Servicios.
 
-(DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
+III. (DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
 
-(DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
+IV. (DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
 
-(DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
+V. (DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
 
 ###### Artículo 70.
 
 Son ingresos gravados en los términos de la fracción I del Artículo 69 de este capítulo:
 
-(DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
+I. (DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
 
-(DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
+II. (DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
 
-Los que procedan de la enajenación de los siguientes artículos:
-
-*REFORMADO, B.O. 31 DE DICIEMBRE DE 1979*
-
-\- Vegetales no industrializados, en operación de segunda o ulteriores manos;
-
-\- Azúcar, mascabado, piloncillo y sal;
-
-\- Carnes en estado natural, frescas, refrigeradas o congeladas, destinadas a la alimentación humana;
-
-\- Pescados y mariscos en estado natural, frescos, refrigerados o congelados, siempre que no se consuman en el establecimiento que los expende;
+III. Los que procedan de la enajenación de los siguientes artículos:
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 1979*
 
-\- Huevo, en operaciones subsecuentes a las de primera mano;
+a). - Vegetales no industrializados, en operación de segunda o ulteriores manos;
 
-\- (DEROGADO, B.O. 31 DE DICIEMBRE DE 1979)
+b). - Azúcar, mascabado, piloncillo y sal;
 
-*REFORMADO, B.O. 31 DE MARZO DE 1980*
+c). - Carnes en estado natural, frescas, refrigeradas o congeladas, destinadas a la alimentación humana;
 
-\- Tortillas, masa, harina, pan, galletas y pastel, sean de maíz o trigo, así como nixtamal. En tratándose de harina de trigo sólo se gravarán operaciones de segunda o ulteriores manos;
-
-*REFORMADO, B.O. 31 DE MARZO DE 1980*
-
-\- Leche natural, pasteurizada, homogeneizada, condensada, evaporada, deshidratada, rehidratada, enlatada o en polvo;
-
-\- Carbón vegetal;
-
-\- (DEROGADO, B.O. 31 DE DICIEMBRE DE 1979)
+d). - Pescados y mariscos en estado natural, frescos, refrigerados o congelados, siempre que no se consuman en el establecimiento que los expende;
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 1979*
 
-\- Aguas purificadas, destiladas, o potables, no gaseosas ni compuestas, excepto hielo;
+e). - Huevo, en operaciones subsecuentes a las de primera mano;
 
-\- (DEROGADO, B.O. 31 DE DICIEMBRE DE 1977) ll).- (DEROGADO, B.O. 31 DE DICIEMBRE DE 1979)
+f). - (DEROGADO, B.O. 31 DE DICIEMBRE DE 1979)
 
 *REFORMADO, B.O. 31 DE MARZO DE 1980*
 
-\- Animales, siempre que no estén gravados con impuestos estatales sobre la producción, explotación o venta de primera mano;
+g). - Tortillas, masa, harina, pan, galletas y pastel, sean de maíz o trigo, así como nixtamal. En tratándose de harina de trigo sólo se gravarán operaciones de segunda o ulteriores manos;
 
-(DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
+*REFORMADO, B.O. 31 DE MARZO DE 1980*
+
+h). - Leche natural, pasteurizada, homogeneizada, condensada, evaporada, deshidratada, rehidratada, enlatada o en polvo;
+
+i). - Carbón vegetal;
+
+j). - (DEROGADO, B.O. 31 DE DICIEMBRE DE 1979)
+
+*REFORMADO, B.O. 31 DE DICIEMBRE DE 1979*
+
+k). - Aguas purificadas, destiladas, o potables, no gaseosas ni compuestas, excepto hielo;
+
+l). - (DEROGADO, B.O. 31 DE DICIEMBRE DE 1977) ll).- (DEROGADO, B.O. 31 DE DICIEMBRE DE 1979)
+
+*REFORMADO, B.O. 31 DE MARZO DE 1980*
+
+m). - Animales, siempre que no estén gravados con impuestos estatales sobre la producción, explotación o venta de primera mano;
+
+IV. (DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
 
 *REFORMADA, B.O. 29 DE DICIEMBRE DE 1980*
 
-Los obtenidos por la enajenación de segunda o ulteriores manos de fertilizantes y maquinaria y equipo que únicamente sean susceptibles de ser utilizados en la agricultura y ganadería. No quedan comprendidas en esta fracción, la maquinaria y equipo para industrializar los productos agrícolas y ganaderos.
+V. Los obtenidos por la enajenación de segunda o ulteriores manos de fertilizantes y maquinaria y equipo que únicamente sean susceptibles de ser utilizados en la agricultura y ganadería. No quedan comprendidas en esta fracción, la maquinaria y equipo para industrializar los productos agrícolas y ganaderos.
 
 ###### Artículo 71.
 
@@ -474,19 +474,19 @@ Son ingresos gravados en los términos de la Fracción II del artículo 69 de é
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 1979*
 
-Los obtenidos por la maquila de harina o masa, de maíz o trigo y los de pasteurización de leche.
+I. Los obtenidos por la maquila de harina o masa, de maíz o trigo y los de pasteurización de leche.
 
-(DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
+II. (DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
 
-(DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
+III. (DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
 
 *REFORMADA, B.O. 18 DE DICIEMBRE DE 2003*
 
-Los obtenidos por personas físicas o morales que en cualquiera de las modalidades previstas en la Ley de Transporte para el Estado de Sonora, operen el servicio público de transporte de personas en el ámbito estatal o municipal; y
+IV. Los obtenidos por personas físicas o morales que en cualquiera de las modalidades previstas en la Ley de Transporte para el Estado de Sonora, operen el servicio público de transporte de personas en el ámbito estatal o municipal; y
 
 *ADICIONADA, B.O. 31 DE DICIEMBRE DE 1979*
 
-Los que proceden de servicios prestados directamente a los agricultores o ganaderos, por concepto de perforaciones de pozos, alumbramiento y formación de retenes de agua, desmontes y caminos en el interior de las fincas, preparación de terrenos, riego y fumigación agrícola; cosecha y recolección; así como vacunación, desinfección e inseminación artificial de ganado, siempre que sean indispensables para la realización de actividades agrícolas o ganaderas.
+V. Los que proceden de servicios prestados directamente a los agricultores o ganaderos, por concepto de perforaciones de pozos, alumbramiento y formación de retenes de agua, desmontes y caminos en el interior de las fincas, preparación de terrenos, riego y fumigación agrícola; cosecha y recolección; así como vacunación, desinfección e inseminación artificial de ganado, siempre que sean indispensables para la realización de actividades agrícolas o ganaderas.
 
 ###### Artículo 72.
 
@@ -522,15 +522,15 @@ La tasa del impuesto será:
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 1979*
 
-Del 1.4% para los ingresos comprendidos en los artículos 70, excepción de los señalados en el inciso k) de la fracción III, y 71, excepción de los señalados en la fracción IV; y
+I. Del 1.4% para los ingresos comprendidos en los artículos 70, excepción de los señalados en el inciso k) de la fracción III, y 71, excepción de los señalados en la fracción IV; y
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 1979*
 
-De 1.8% para los ingresos a que aluden los artículos 70 en su fracción III inciso k), y 71 en su fracción IV.
+II. De 1.8% para los ingresos a que aluden los artículos 70 en su fracción III inciso k), y 71 en su fracción IV.
 
 *ADICIONADA, B.O. 21 DE DICIEMBRE DE 2017*
 
-Los contribuyentes señalados en el artículo 71 fracción IV de la presente Ley, que les corresponda pagar conforme a cuotas fijas se ajustarán a lo establecido en el artículo 94 del presente ordenamiento.
+III. Los contribuyentes señalados en el artículo 71 fracción IV de la presente Ley, que les corresponda pagar conforme a cuotas fijas se ajustarán a lo establecido en el artículo 94 del presente ordenamiento.
 
 ###### Artículo 78.
 
@@ -554,21 +554,21 @@ De las Deducciones y de las Rectificaciones
 
 Para los efectos de este impuesto no se consideran ingresos gravables, en los términos de la fracción I del artículo 69:
 
-Los reembolsos de pagos hechos a terceros por concepto de gastos por seguros, acarreos, fletes, empaques, envolturas, envases exteriores, impuestos, derechos y otros semejantes que hagan el vendedor con motivo del envío de las mercancías, siempre que estos carguen al comprador, sin que se altere su monto y siempre que los importes se expresen específicamente en las facturas o notas de venta que se expidan. No se aplicará, lo dispuesto en esta fracción cuando el precio se pacte libre de gastos para el comprador.
+I. Los reembolsos de pagos hechos a terceros por concepto de gastos por seguros, acarreos, fletes, empaques, envolturas, envases exteriores, impuestos, derechos y otros semejantes que hagan el vendedor con motivo del envío de las mercancías, siempre que estos carguen al comprador, sin que se altere su monto y siempre que los importes se expresen específicamente en las facturas o notas de venta que se expidan. No se aplicará, lo dispuesto en esta fracción cuando el precio se pacte libre de gastos para el comprador.
 
 Se considerarán ingresos gravables los derivados de la enajenación de empaques, envolturas y envases que sean necesarios para la enajenación o venta de mercancías al detalle;
 
-Los descuentos y bonificaciones hechos por el vendedor al comprador; y
+II. Los descuentos y bonificaciones hechos por el vendedor al comprador; y
 
-Los que se reintegren con motivo de la devolución de mercancías, en los casos en que las enajenaciones se rescindan total o parcialmente.
+III. Los que se reintegren con motivo de la devolución de mercancías, en los casos en que las enajenaciones se rescindan total o parcialmente.
 
 ###### Artículo 82.
 
 No se considerarán ingresos gravables los que provengan del reintegro o del anticipo que haga la persona que reciba el servicio a quien lo presta, de los gastos que sean ocasionados por los servicios complementarios del principal, siempre que se hagan por cuenta del cliente, se señalen específicamente en la factura o nota de venta que se expidan y reúnan los requisitos siguientes:
 
-Que el prestador del servicio principal no pueda proporcionar directamente los servicios complementarios; y
+I. Que el prestador del servicio principal no pueda proporcionar directamente los servicios complementarios; y
 
-Que el prestador del servicio principal no altere los precios de los servicios complementarios al cargarlos en cuenta al cliente.
+II. Que el prestador del servicio principal no altere los precios de los servicios complementarios al cargarlos en cuenta al cliente.
 
 Tampoco se considerarán gravables los descuentos y bonificaciones que haga el prestador del servicio a quien lo recibe y los que se reintegren con motivo de la rescisión total o parcial de los contratos.
 
@@ -674,13 +674,13 @@ De las Obligaciones de los Contribuyentes
 
 Son obligaciones de los contribuyentes:
 
-Registrarse, declarar y pagar el impuesto;
+I. Registrarse, declarar y pagar el impuesto;
 
-Llevar los libros, registros y documentos en los términos que señale el Código de Comercio y Leyes Fiscales Federales;
+II. Llevar los libros, registros y documentos en los términos que señale el Código de Comercio y Leyes Fiscales Federales;
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2004*
 
-Los contribuyentes con ingresos anuales hasta \$360,000.00, sujetos al pago de cuota fija mensual deberán llevar un registro simplificado de ingresos y egresos.
+III. Los contribuyentes con ingresos anuales hasta \$360,000.00, sujetos al pago de cuota fija mensual deberán llevar un registro simplificado de ingresos y egresos.
 
 De las Obligaciones de terceros y de la Responsabilidad Solidaria
 
@@ -688,11 +688,11 @@ De las Obligaciones de terceros y de la Responsabilidad Solidaria
 
 Están obligados a retener y enterar el impuesto en los términos del artículo 93:
 
-El sujeto productor cuando el ingreso se perciba fuera de la entidad;
+I. El sujeto productor cuando el ingreso se perciba fuera de la entidad;
 
-(DEROGADA, B.O. 4 DE JUNIO DE 1977)
+II. (DEROGADA, B.O. 4 DE JUNIO DE 1977)
 
-(DEROGADA, B.O. 4 DE JUNIO DE 1977)
+III. (DEROGADA, B.O. 4 DE JUNIO DE 1977)
 
 ###### Artículo 98.
 
@@ -724,11 +724,11 @@ Son responsables solidarios, los adquirentes por cualquier título de la semilla
 
 La tasa del Impuesto será:
 
-(DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
+I. (DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 1979*
 
-De 2% sobre el ingreso bruto percibido por la enajenación de la semilla de algodón o sobre el valor de la semilla industrializada por las empresas despepitadoras.
+II. De 2% sobre el ingreso bruto percibido por la enajenación de la semilla de algodón o sobre el valor de la semilla industrializada por las empresas despepitadoras.
 
 ###### Artículo 103.
 
@@ -784,17 +784,17 @@ El pago del impuesto deberá efectuarse mediante declaración presentada dentro 
 
 Son obligaciones a cargo de los sujetos de este impuesto y de los que alude el Artículo 106, las siguientes:
 
-Registrarse en la oficina recaudadora de su jurisdicción dentro de los diez días siguientes a la iniciación de sus operaciones;
+I. Registrarse en la oficina recaudadora de su jurisdicción dentro de los diez días siguientes a la iniciación de sus operaciones;
 
-Presentar ante la misma oficina y dentro del mismo plazo, un informe de la capacidad abstracta de producción de la maquinaria o equipo a utilizar, atendiendo a la materia prima que se emplee;
+II. Presentar ante la misma oficina y dentro del mismo plazo, un informe de la capacidad abstracta de producción de la maquinaria o equipo a utilizar, atendiendo a la materia prima que se emplee;
 
-Expedir de un talonario de recibos numerados autorizados por la oficina receptora correspondiente, un recibo cuando perciban productos comprendidos en este capítulo para su guarda o maquila;
+III. Expedir de un talonario de recibos numerados autorizados por la oficina receptora correspondiente, un recibo cuando perciban productos comprendidos en este capítulo para su guarda o maquila;
 
-Exhibir, cuando lo requiera la Tesorería General del Estado, la documentación o informes que con respecto a los impuestos comprendidos en este Capítulo, exijan que se lleven por las Leyes Fiscales Federales;
+IV. Exhibir, cuando lo requiera la Tesorería General del Estado, la documentación o informes que con respecto a los impuestos comprendidos en este Capítulo, exijan que se lleven por las Leyes Fiscales Federales;
 
-Dar aviso de clausura, traspaso y cambio de nombre, razón social o domicilio, dentro de los diez días siguientes a la realización de estos actos; y
+V. Dar aviso de clausura, traspaso y cambio de nombre, razón social o domicilio, dentro de los diez días siguientes a la realización de estos actos; y
 
-Las demás que impongan otras disposiciones fiscales.
+VI. Las demás que impongan otras disposiciones fiscales.
 
 ###### Artículo 113 Bis.
 
@@ -836,15 +836,15 @@ Son obligaciones de los sujetos del impuesto las que señala el artículo 127 y 
 
 Es objeto del impuesto la enajenación de primera mano de los siguientes productos:
 
-Refrescos elaborados con jugos naturales de fruta;
+I. Refrescos elaborados con jugos naturales de fruta;
 
-Refrescos gasificados o sin gas, elaborados con extractos o esencias de frutas o cualquier otra materia prima;
+II. Refrescos gasificados o sin gas, elaborados con extractos o esencias de frutas o cualquier otra materia prima;
 
-Aguas minerales gasificadas o sin gas;
+III. Aguas minerales gasificadas o sin gas;
 
-Aguas potables envasadas o gasificadas; y
+IV. Aguas potables envasadas o gasificadas; y
 
-Aguas purificadas.
+V. Aguas purificadas.
 
 ###### Artículo 121.
 
@@ -878,17 +878,17 @@ Son obligaciones de los sujetos del impuesto las que señala el Artículo siguie
 
 Son obligaciones a cargo de los sujetos a que aluden los artículos 106, 113, 119 y 126, las siguientes:
 
-Registrarse en la Oficina Recaudadora de su jurisdicción dentro de los diez días siguientes a la iniciación de sus operaciones;
+I. Registrarse en la Oficina Recaudadora de su jurisdicción dentro de los diez días siguientes a la iniciación de sus operaciones;
 
-Presentar ante la misma oficina y dentro del mismo plazo, un informe de la capacidad abstracta de producción de la maquinaria o equipo a utilizar, atendiendo a la materia prima que se emplee;
+II. Presentar ante la misma oficina y dentro del mismo plazo, un informe de la capacidad abstracta de producción de la maquinaria o equipo a utilizar, atendiendo a la materia prima que se emplee;
 
-Expedir de un talonario de recibos numerados autorizado por la oficina receptora correspondiente, un recibo cuando perciban productos comprendidos en este capítulo para su guarda o maquila;
+III. Expedir de un talonario de recibos numerados autorizado por la oficina receptora correspondiente, un recibo cuando perciban productos comprendidos en este capítulo para su guarda o maquila;
 
-Exhibir, cuando lo requiera la Tesorería General del Estado, la documentación o informes que con respecto a los impuestos comprendidos en este capítulo, exijan que se lleven por las Leyes Fiscales Federales;
+IV. Exhibir, cuando lo requiera la Tesorería General del Estado, la documentación o informes que con respecto a los impuestos comprendidos en este capítulo, exijan que se lleven por las Leyes Fiscales Federales;
 
-Dar aviso de clausura, cambio de nombre, de razón social, traspaso, de domicilio, dentro de los diez días siguientes a la realización de estos actos; y
+V. Dar aviso de clausura, cambio de nombre, de razón social, traspaso, de domicilio, dentro de los diez días siguientes a la realización de estos actos; y
 
-Las demás que impongan otras disposiciones fiscales.
+VI. Las demás que impongan otras disposiciones fiscales.
 
 ###### Artículo 128.
 
@@ -900,17 +900,17 @@ Los edificios, terrenos, maquinaria y en general todos los bienes de las empresa
 
 Es objeto de este impuesto:
 
-La enajenación de alcohol que se realice por primera vez dentro del territorio del Estado; y
+I. La enajenación de alcohol que se realice por primera vez dentro del territorio del Estado; y
 
-La enajenación de alcohol de segunda o ulteriores manos que se realice en el territorio del Estado.
+II. La enajenación de alcohol de segunda o ulteriores manos que se realice en el territorio del Estado.
 
 ###### Artículo 130.
 
 Para efectos del artículo anterior se considera como primera enajenación en territorio del Estado:
 
-La efectuada por quienes tengan su planta elaboradora de alcohol en el territorio del Estado, aun cuando la operación se realice fuera de la entidad; y
+I. La efectuada por quienes tengan su planta elaboradora de alcohol en el territorio del Estado, aun cuando la operación se realice fuera de la entidad; y
 
-La efectuada por quienes tengan su domicilio fuera del Estado y realicen operaciones con residentes en el Estado, ya sea directamente o a través de representantes, distribuidores, comisionistas mediadores o comerciantes.
+II. La efectuada por quienes tengan su domicilio fuera del Estado y realicen operaciones con residentes en el Estado, ya sea directamente o a través de representantes, distribuidores, comisionistas mediadores o comerciantes.
 
 ###### Artículo 131.
 
@@ -934,9 +934,9 @@ Se considera como alcohol la solución acuosa con las impurezas que la acompaña
 
 No causan el impuesto:
 
-La enajenación de alcohol desnaturalizado; y
+I. La enajenación de alcohol desnaturalizado; y
 
-La enajenación de alcohol en recipientes menores de cinco litros.
+II. La enajenación de alcohol en recipientes menores de cinco litros.
 
 ###### Artículo 136.
 
@@ -958,31 +958,31 @@ Los sujetos a que alude el artículo 131 segundo párrafo están obligados a ret
 
 Son obligaciones de los sujetos del impuesto:
 
-Empadronarse en la oficina receptora de su jurisdicción;
+I. Empadronarse en la oficina receptora de su jurisdicción;
 
-Solicitar autorización a la Tesorería General del Estado para la elaboración de alcohol.
+II. Solicitar autorización a la Tesorería General del Estado para la elaboración de alcohol.
 
-Señalar la maquinaria y equipo a utilizarse, así como de la capacidad abstracta de producción de la misma y volumen de materias primas a emplearse;
+III. Señalar la maquinaria y equipo a utilizarse, así como de la capacidad abstracta de producción de la misma y volumen de materias primas a emplearse;
 
-Una vez obtenido el permiso de elaboración, avisar del inicio del proceso de elaboración y del tiempo que durará la fabricación;
+IV. Una vez obtenido el permiso de elaboración, avisar del inicio del proceso de elaboración y del tiempo que durará la fabricación;
 
-Presentar a la oficina receptora de su jurisdicción copia del pedido que formulen para la adquisición de alcohol, dentro del término de ocho días siguientes a su fecha;
+V. Presentar a la oficina receptora de su jurisdicción copia del pedido que formulen para la adquisición de alcohol, dentro del término de ocho días siguientes a su fecha;
 
-Dar aviso en la fecha de vencimiento del permiso de elaboración, si es que no se ha surtido el pedido;
+VI. Dar aviso en la fecha de vencimiento del permiso de elaboración, si es que no se ha surtido el pedido;
 
-Dar aviso dentro de los tres días siguientes de la llegada de la mercancía solicitada, expresando la cantidad recibida;
+VII. Dar aviso dentro de los tres días siguientes de la llegada de la mercancía solicitada, expresando la cantidad recibida;
 
-Presentar el conocimiento de embarque que amparo la mercancía recibida y la factura correspondiente, junto con el aviso a que se refiere la fracción anterior; y
+VIII. Presentar el conocimiento de embarque que amparo la mercancía recibida y la factura correspondiente, junto con el aviso a que se refiere la fracción anterior; y
 
-Llevar los libros de almacén acostumbrados y exhibir, cuando lo requiera la Tesorería General del Estado, los que señale la Ley Federal del Impuesto a las Industrias del azúcar, alcohol, aguardiente y envasamiento de bebidas alcohólicas.
+IX. Llevar los libros de almacén acostumbrados y exhibir, cuando lo requiera la Tesorería General del Estado, los que señale la Ley Federal del Impuesto a las Industrias del azúcar, alcohol, aguardiente y envasamiento de bebidas alcohólicas.
 
 ###### Artículo 141.
 
 Los productores y expendedores de alcohol, para la movilización de sus productos, procederán en la siguiente forma:
 
-Cuando se transporten dentro de la ciudad mercancías de primera o segunda mano, las ampararán con las notas de remisión correspondientes, foliadas y autorizadas por la oficina recaudadora, en las que deberán aparecer el nombre del remitente, la cantidad de litros que se remiten, el importe de la mercancía, el nombre del consignatario y su dirección y el número de empadronamiento del remitente ante el Fisco Estatal, o en su defecto, la copia del pedido para la adquisición de la mercancía; y
+I. Cuando se transporten dentro de la ciudad mercancías de primera o segunda mano, las ampararán con las notas de remisión correspondientes, foliadas y autorizadas por la oficina recaudadora, en las que deberán aparecer el nombre del remitente, la cantidad de litros que se remiten, el importe de la mercancía, el nombre del consignatario y su dirección y el número de empadronamiento del remitente ante el Fisco Estatal, o en su defecto, la copia del pedido para la adquisición de la mercancía; y
 
-Cuando la mercancía se transporte fuera de la localidad, se usarán las guías acostumbradas según formas oficiales, y se manejarán de acuerdo con los reglamentos respectivos.
+II. Cuando la mercancía se transporte fuera de la localidad, se usarán las guías acostumbradas según formas oficiales, y se manejarán de acuerdo con los reglamentos respectivos.
 
 ###### Artículo 142.
 
@@ -994,11 +994,11 @@ Se encuentran afectos al pago del impuesto los bienes a que alude el artículo 1
 
 Es objeto de este impuesto la percepción de ingresos derivados de:
 
-La enajenación de aguardiente a granel de segunda o ulteriores manos;
+I. La enajenación de aguardiente a granel de segunda o ulteriores manos;
 
-La enajenación de bebidas alcohólicas en botella cerrada de segunda o ulteriores manos; y
+II. La enajenación de bebidas alcohólicas en botella cerrada de segunda o ulteriores manos; y
 
-El expendio de bebidas alcohólicas al copeo.
+III. El expendio de bebidas alcohólicas al copeo.
 
 ###### Artículo 144.
 
@@ -1016,47 +1016,47 @@ La base del Impuesto es el ingreso bruto que perciban los sujetos del impuesto.
 
 La tasa del Impuesto es de:
 
-1.8% sobre el monto total de los ingresos a que se refieren las fracciones I y II del artículo 143.
+I. 1.8% sobre el monto total de los ingresos a que se refieren las fracciones I y II del artículo 143.
 
-4% sobre el monto total de los ingresos a que se refiere la fracción III del artículo 143.
+II. 4% sobre el monto total de los ingresos a que se refiere la fracción III del artículo 143.
 
 *REFORMADO PRIMER PÁRRAFO, B.O. 31 DE DICIEMBRE DE 1977*
 
 Los giros comprendidos en las fracciones I y II precedentes, podrán pagar el impuesto mediante una cuota fija mensual, a juicio de la Tesorería General del Estado, que será en proporción a los ingresos del período anterior, como sigue:
 
-\- Cantinas, según su importancia, de \$1,625.00 a \$12,500.00;
+a). - Cantinas, según su importancia, de \$1,625.00 a \$12,500.00;
 
-\- Cantinas, en que solamente se expendan bebidas tales como vermouth (sic), aperitales, anizados, vinos generosos, cremas, sidras, vinos de uva para mesa, tintos rosados y blancos, de \$1,500.00 a \$3,750.00;
+b). - Cantinas, en que solamente se expendan bebidas tales como vermouth (sic), aperitales, anizados, vinos generosos, cremas, sidras, vinos de uva para mesa, tintos rosados y blancos, de \$1,500.00 a \$3,750.00;
 
-\- Cantinas, anexas a restaurantes, que expendan bebidas tales como vemouth (sic), aperitales, anizados, vinos generosos, cremas, sidras, vinos de uva para mesa, tintos, rosados y blancos de \$1,000.00 a \$2,500.00;
+c). - Cantinas, anexas a restaurantes, que expendan bebidas tales como vemouth (sic), aperitales, anizados, vinos generosos, cremas, sidras, vinos de uva para mesa, tintos, rosados y blancos de \$1,000.00 a \$2,500.00;
 
 *REFORMADO, B.O. 27 DE JULIO DE 1977*
 
-\- Venta de vinos y licores en restaurante, de \$250.00 a \$12,500.00.
+d). - Venta de vinos y licores en restaurante, de \$250.00 a \$12,500.00.
 
 En estos establecimientos únicamente debe darse servicio de vinos y licores en el restaurante, sin poseer barra adicional para servicio al público.
 
 *REFORMADO, B.O. 27 DE JULIO DE 1977*
 
-\- Cantinas anexas a restaurante de \$375.00 a \$12,500.00.
+e). - Cantinas anexas a restaurante de \$375.00 a \$12,500.00.
 
-\- (DEROGADO, B.O. 27 DE JULIO DE 1977)
+f). - (DEROGADO, B.O. 27 DE JULIO DE 1977)
 
-\- (DEROGADO, B.O. 27 DE JULIO DE 1977)
+g). - (DEROGADO, B.O. 27 DE JULIO DE 1977)
 
-\- Cabarets y cantinas, dentro de hoteles y centros de turismo de \$2,450.00 a \$12,500.00;
+h). - Cabarets y cantinas, dentro de hoteles y centros de turismo de \$2,450.00 a \$12,500.00;
 
-\- Cabarets, según su importancia y ubicación, de \$3,000.00 a \$12,500.00;
+i). - Cabarets, según su importancia y ubicación, de \$3,000.00 a \$12,500.00;
 
-\- Establecimientos con ventas al copeo según su ubicación, atendidos por mujeres, de \$3,000.00 a \$ 12,500.00;
-
-*ADICIONADO, B.O. 31 DE DICIEMBRE DE 1977*
-
-\- Los establecimientos con ventas por botella cerrada de \$1,725.00 a \$11,500.00;
+j). - Establecimientos con ventas al copeo según su ubicación, atendidos por mujeres, de \$3,000.00 a \$ 12,500.00;
 
 *ADICIONADO, B.O. 31 DE DICIEMBRE DE 1977*
 
-\- Los establecimientos con ventas por botella cerrada, anexos a supermercados de \$750.00 a \$11,500.00.
+k). - Los establecimientos con ventas por botella cerrada de \$1,725.00 a \$11,500.00;
+
+*ADICIONADO, B.O. 31 DE DICIEMBRE DE 1977*
+
+l). - Los establecimientos con ventas por botella cerrada, anexos a supermercados de \$750.00 a \$11,500.00.
 
 ###### Artículo 148.
 
@@ -1166,45 +1166,45 @@ Para determinar la cantidad de producto que queda amparado por lo dispuesto en e
 
 Son obligaciones de los causantes de este impuesto:
 
-Empadronarse ante la oficina recaudadora de su jurisdicción, requisitando la solicitud respectiva;
+I. Empadronarse ante la oficina recaudadora de su jurisdicción, requisitando la solicitud respectiva;
 
-Dar aviso por escrito a la Oficina Recaudadora de su jurisdicción dentro de los treinta días siguientes al inicio de sus siembras, manifestando los productos que van a cultivar; la extensión de tierras que ocuparán y su localización y colindancias;
+II. Dar aviso por escrito a la Oficina Recaudadora de su jurisdicción dentro de los treinta días siguientes al inicio de sus siembras, manifestando los productos que van a cultivar; la extensión de tierras que ocuparán y su localización y colindancias;
 
-Presentar una manifestación dentro de los treinta días siguientes a la fecha en que se levanten las cosechas, expresando la producción obtenida y los datos que sean necesarios para la determinación y control del Impuesto, conforme a las formas aprobadas por la Tesorería General del Estado;
+III. Presentar una manifestación dentro de los treinta días siguientes a la fecha en que se levanten las cosechas, expresando la producción obtenida y los datos que sean necesarios para la determinación y control del Impuesto, conforme a las formas aprobadas por la Tesorería General del Estado;
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 1979*
 
-Pagar el Impuesto sobre los productos obtenidos dentro del mes siguiente a la fecha en que se levante la cosecha. La tesorería General del Estado, podrá conceder en determinada región ó a algún causante determinado, un plazo mayor del señalado en esta fracción, cuando existan causas que lo justifiquen;
+IV. Pagar el Impuesto sobre los productos obtenidos dentro del mes siguiente a la fecha en que se levante la cosecha. La tesorería General del Estado, podrá conceder en determinada región ó a algún causante determinado, un plazo mayor del señalado en esta fracción, cuando existan causas que lo justifiquen;
 
-Presentar a la Oficina Recaudadora la factura o documentación en que conste la enajenación de los productos o su envío por cualquier concepto fuera del lugar de producción. La presentación debe hacerse dentro de los cinco días siguientes a la operación si el producto queda dentro del Estado, o el mismo día del embarque si va a remitirse fuera de la entidad. La Oficina recaudadora hará la anotación respectiva en sus padrones, en los que debe constar el número que corresponda a cada causante y la producción sobre la que se pago el impuesto. En caso de que la producción vendida o remitida fuera del lugar de producción, exceda a la registrada, se exigirá al causante el impuesto omitido con recargos y la multa que proceda; y
+V. Presentar a la Oficina Recaudadora la factura o documentación en que conste la enajenación de los productos o su envío por cualquier concepto fuera del lugar de producción. La presentación debe hacerse dentro de los cinco días siguientes a la operación si el producto queda dentro del Estado, o el mismo día del embarque si va a remitirse fuera de la entidad. La Oficina recaudadora hará la anotación respectiva en sus padrones, en los que debe constar el número que corresponda a cada causante y la producción sobre la que se pago el impuesto. En caso de que la producción vendida o remitida fuera del lugar de producción, exceda a la registrada, se exigirá al causante el impuesto omitido con recargos y la multa que proceda; y
 
-Cuando los productores envíen sus productos en consignación o en cualquier otra forma que no sea la enajenación, presentarán a la Oficina receptora dentro del plazo de cinco días, los documentos que comprueben la operación, como la carta pedido, carta de remisión, conocimiento de embarque del ferrocarril o recibos de fletes, acuse de recibo u otros que a juicio de la Tesorería General o de las Oficinas recaudadoras sean necesarios. La Oficina hará la anotación en los padrones, en los términos de la fracción anterior.
+VI. Cuando los productores envíen sus productos en consignación o en cualquier otra forma que no sea la enajenación, presentarán a la Oficina receptora dentro del plazo de cinco días, los documentos que comprueben la operación, como la carta pedido, carta de remisión, conocimiento de embarque del ferrocarril o recibos de fletes, acuse de recibo u otros que a juicio de la Tesorería General o de las Oficinas recaudadoras sean necesarios. La Oficina hará la anotación en los padrones, en los términos de la fracción anterior.
 
 ###### Artículo 159.
 
 Las personas físicas o morales que operen con los productos gravados o que únicamente los reciban para su guarda y las Asociaciones agrícolas están obligadas:
 
-A empadronarse en la Oficina Receptora de su jurisdicción;
+I. A empadronarse en la Oficina Receptora de su jurisdicción;
 
-A cerciorarse, al recibir el producto, de que se ha pagado el impuesto correspondiente y, de no acreditarse ello, a recaudarlo, expidiendo el recibo de acuerdo con las normas establecidas. Tratándose de productos de procedencia ejidal, para comprobar su exención, a exigir certificado del Comisariado Ejidal respectivo, debidamente requisitado; y
+II. A cerciorarse, al recibir el producto, de que se ha pagado el impuesto correspondiente y, de no acreditarse ello, a recaudarlo, expidiendo el recibo de acuerdo con las normas establecidas. Tratándose de productos de procedencia ejidal, para comprobar su exención, a exigir certificado del Comisariado Ejidal respectivo, debidamente requisitado; y
 
 *REFORMADO PRIMER PÁRRAFO, B.O. 31 DE DICIEMBRE DE 1979*
 
-A presentar a la oficina recaudadora de su jurisdicción, dentro de los días 1o. al 20 de cada mes una manifestación por cuadruplicado de los productos recibidos durante el mes anterior, enterando el importe del impuesto recaudado.
+III. A presentar a la oficina recaudadora de su jurisdicción, dentro de los días 1o. al 20 de cada mes una manifestación por cuadruplicado de los productos recibidos durante el mes anterior, enterando el importe del impuesto recaudado.
 
 Esta manifestación deberá contener los siguientes datos:
 
-\- Fecha en que se recibieron los productos gravados;
+a). - Fecha en que se recibieron los productos gravados;
 
-\- Nombre del propietario del producto;
+b). - Nombre del propietario del producto;
 
-\- Cantidad de kilogramos del producto recibido;
+c). - Cantidad de kilogramos del producto recibido;
 
-\- Nombre y ubicación del predio del que procedan, con expresión de Municipio en el que esté ubicado;
+d). - Nombre y ubicación del predio del que procedan, con expresión de Municipio en el que esté ubicado;
 
-\- Fecha en la que el propietario pagó el impuesto de producción y el número del recibo correspondiente;
+e). - Fecha en la que el propietario pagó el impuesto de producción y el número del recibo correspondiente;
 
-\- La cantidad en kilogramos de las ventas que realice delos (sic) productos naturales o elaborados, señalando expresamente los que se destinen al interior del Estado y los que se envíen fuera.
+f). - La cantidad en kilogramos de las ventas que realice delos (sic) productos naturales o elaborados, señalando expresamente los que se destinen al interior del Estado y los que se envíen fuera.
 
 ##### Sección Segunda · Del Impuesto a la Producción, Sacrificio y Tenencia de Ganado
 
@@ -1298,21 +1298,21 @@ AD-VALOREM.
 
 %
 
-\- Ave en pie. Gallinas de más de un año de producción 1.0
+a). - Ave en pie. Gallinas de más de un año de producción 1.0
 
-\- Pollos, gallinas, gallos y patos de engorda 1.0
+b). - Pollos, gallinas, gallos y patos de engorda 1.0
 
 (F. DE E., B.O. 22 DE ENERO DE 1977)
 
-\- Pavo 1.0
+c). - Pavo 1.0
 
-\- Pollitas de uno a siete días de nacidas 1.0
+d). - Pollitas de uno a siete días de nacidas 1.0
 
-\- Pollas empezadas 1.0
+e). - Pollas empezadas 1.0
 
-\- Pollitos de engorda de uno a siete días de nacidos 1.0
+f). - Pollitos de engorda de uno a siete días de nacidos 1.0
 
-\- Huevo 1.0
+g). - Huevo 1.0
 
 Quedan comprendidas dentro de esta tarifa, las operaciones que realicen entre si los avicultores.
 
@@ -1376,15 +1376,15 @@ Los sujetos de este impuesto deberán registrarse en la oficina recaudadora de s
 
 Es objeto de este impuesto, la traslación de dominio de bienes muebles, comprendida en las siguientes operaciones:
 
-(DEROGADA, B.O. 29 DE DICIEMBRE DE 1983)
+I. (DEROGADA, B.O. 29 DE DICIEMBRE DE 1983)
 
 *REFORMADA, B.O. 31 DICIEMBRE DE 2000*
 
-La enajenación, adjudicación y permuta de bienes muebles usados, a excepción de las realizadas por empresas.
+II. La enajenación, adjudicación y permuta de bienes muebles usados, a excepción de las realizadas por empresas.
 
 *REFORMADA, B.O. 3 DE MARZO DE 1983*
 
-La donación de bienes muebles. En tratándose de empresas únicamente se gravará cuando el donativo sea deducible para los fines del Impuesto Sobre la Renta.
+III. La donación de bienes muebles. En tratándose de empresas únicamente se gravará cuando el donativo sea deducible para los fines del Impuesto Sobre la Renta.
 
 ###### Artículo 184.
 
@@ -1402,19 +1402,19 @@ El impuesto se causa en el momento en que se realicen las operaciones gravadas, 
 
 Son sujetos de este impuesto:
 
-(DEROGADA, B.O. 29 DE DICIEMBRE DE 1983)
+I. (DEROGADA, B.O. 29 DE DICIEMBRE DE 1983)
 
-\- (DEROGADO, B.O. 29 DE DICIEMBRE DE 1983)
+a). - (DEROGADO, B.O. 29 DE DICIEMBRE DE 1983)
 
-En operaciones sobre muebles:
+II. En operaciones sobre muebles:
 
-\- Las partes en la enajenación.
+a). - Las partes en la enajenación.
 
-\- El adjudicatario, en la adjudicación.
+b). - El adjudicatario, en la adjudicación.
 
-\- Cada uno de los permutantes, en la transmisión de bienes por permuta.
+c). - Cada uno de los permutantes, en la transmisión de bienes por permuta.
 
-\- El donatario en la donación.
+d). - El donatario en la donación.
 
 ###### Artículo 187.
 
@@ -1430,17 +1430,17 @@ La base del impuesto será la siguiente, salvo los supuestos a que se refiere el
 
 *REFORMADA, B.O. 19 DE DICIEMBRE DE 2013*
 
-Para los bienes muebles distintos a los señalados en las fracciones II y III de este artículo, el valor más alto entre el que tengan en el mercado y el de la factura o del acto o contrato del que derive la traslación de dominio; y
+I. Para los bienes muebles distintos a los señalados en las fracciones II y III de este artículo, el valor más alto entre el que tengan en el mercado y el de la factura o del acto o contrato del que derive la traslación de dominio; y
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2004*
 
-Para vehículos de propulsión mecánica:
+II. Para vehículos de propulsión mecánica:
 
-\- El 80% del valor total del vehículo de la primera facturación, para vehículos cuyo modelo corresponda al año de aplicación de esta Ley;
+a). - El 80% del valor total del vehículo de la primera facturación, para vehículos cuyo modelo corresponda al año de aplicación de esta Ley;
 
 *REFORMADO, B.O. 30 DE DICIEMBRE DE 2022*
 
-\- Tratándose de vehículos que su modelo sea hasta 10 años anteriores a la fecha en que se cause el impuesto, el valor de compra que se determine en base al Tabulador Oficial para el pago del Impuesto Sobre Traslación de Dominio de Bienes Muebles, determinado para vehículos de propulsión mecánica, sobre precios de automóviles usados.
+b). - Tratándose de vehículos que su modelo sea hasta 10 años anteriores a la fecha en que se cause el impuesto, el valor de compra que se determine en base al Tabulador Oficial para el pago del Impuesto Sobre Traslación de Dominio de Bienes Muebles, determinado para vehículos de propulsión mecánica, sobre precios de automóviles usados.
 
 El Tabulador Oficial para el pago del Impuesto Sobre Traslación de Dominio de Bienes Muebles, determinado para vehículos de propulsión mecánica, sobre precios de automóviles usados, será publicado una vez al año, en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1450,11 +1450,11 @@ Las personas físicas o morales que realicen las operaciones de traslación de d
 
 *REFORMADO, B.O. 30 DE DICIEMBRE DE 2022*
 
-\- El avalúo pericial presentado por el contribuyente cuando se trate de vehículos no clasificados en el Tabulador Oficial para el pago del Impuesto Sobre Traslación de Dominio de Bienes Muebles, determinado para vehículos de propulsión mecánica, sobre precios de automóviles usados, a que se refiere el inciso anterior, accidentados o en condiciones de avanzado deterioro. Las autoridades fiscales estarán facultadas para revisar el peritaje presentado por el contribuyente y rechazarlo en caso de que no se apegue al valor real del vehículo. Esta revisión se efectuará como un requisito previo al pago del impuesto.
+c). - El avalúo pericial presentado por el contribuyente cuando se trate de vehículos no clasificados en el Tabulador Oficial para el pago del Impuesto Sobre Traslación de Dominio de Bienes Muebles, determinado para vehículos de propulsión mecánica, sobre precios de automóviles usados, a que se refiere el inciso anterior, accidentados o en condiciones de avanzado deterioro. Las autoridades fiscales estarán facultadas para revisar el peritaje presentado por el contribuyente y rechazarlo en caso de que no se apegue al valor real del vehículo. Esta revisión se efectuará como un requisito previo al pago del impuesto.
 
 *ADICIONADO, B.O. 19 DE DICIEMBRE DE 2013*
 
-\- Tratándose de vehículos tipo motocicletas de fabricación nacional o importados que su modelo sea hasta 10 años anteriores a la fecha en que se cause el impuesto, el valor total del vehículo contenido en la factura de origen o en el caso de los importados, el valor equiparado con uno similar que sea facturado en México, se multiplicara por el factor de depreciación de conformidad con la siguiente:
+d). - Tratándose de vehículos tipo motocicletas de fabricación nacional o importados que su modelo sea hasta 10 años anteriores a la fecha en que se cause el impuesto, el valor total del vehículo contenido en la factura de origen o en el caso de los importados, el valor equiparado con uno similar que sea facturado en México, se multiplicara por el factor de depreciación de conformidad con la siguiente:
 
 TABLA
 
@@ -1482,7 +1482,7 @@ Años de Antigüedad Factor de depreciación
 
 *ADICIONADA, B.O. 19 DE DICIEMBRE DE 2013*
 
-Tratándose de vehículos de arrastre denominados remolques y semirremolques, de fabricación nacional o importados que su modelo sea hasta 10 años anteriores a la fecha en que se cause el impuesto, el valor total del vehículo contenido en la factura de origen o en el caso de los importados, en el pedimento de importación, se multiplicara por el factor de depreciación que corresponda de la tabla del inciso anterior.
+III. Tratándose de vehículos de arrastre denominados remolques y semirremolques, de fabricación nacional o importados que su modelo sea hasta 10 años anteriores a la fecha en que se cause el impuesto, el valor total del vehículo contenido en la factura de origen o en el caso de los importados, en el pedimento de importación, se multiplicara por el factor de depreciación que corresponda de la tabla del inciso anterior.
 
 ###### Artículo 188-BIS.
 
@@ -1520,17 +1520,17 @@ La tasa del impuesto, será:
 
 *REFORMADA, B.O. 14 DE DICIEMBRE DE 2015*
 
-Cuando por la naturaleza de la operación o por las condiciones pactadas no fuere posible determinar el valor de los bienes muebles al realizarse la operación se pagará \$1,000.00 por cada uno o juego de muebles afines, salvo que se trate de vehículos de propulsión mecánica.
+I. Cuando por la naturaleza de la operación o por las condiciones pactadas no fuere posible determinar el valor de los bienes muebles al realizarse la operación se pagará \$1,000.00 por cada uno o juego de muebles afines, salvo que se trate de vehículos de propulsión mecánica.
 
 *REFORMADA, B.O. 19 DE DICIEMBRE DE 2013*
 
-Sobre la base determinada conforme a las fracciones I, II y III del artículo 188 del presente ordenamiento, el 2%.
+II. Sobre la base determinada conforme a las fracciones I, II y III del artículo 188 del presente ordenamiento, el 2%.
 
-(DEROGADA, B.O. 29 DE DICIEMBRE DE 1983)
+III. (DEROGADA, B.O. 29 DE DICIEMBRE DE 1983)
 
 *REFORMADA, B.O. 30 DE DICIEMBRE DE 1982*
 
-Cuando no sea posible especificar en forma separada el valor de los muebles e inmuebles: 3%.
+IV. Cuando no sea posible especificar en forma separada el valor de los muebles e inmuebles: 3%.
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
@@ -1544,15 +1544,15 @@ Cuando el sujeto del impuesto acredite su calidad de jubilado, pensionado o pers
 
 Son responsables solidarios en el pago del impuesto:
 
-Los contratantes que este Capítulo no señale como sujetos pasivos;
+I. Los contratantes que este Capítulo no señale como sujetos pasivos;
 
-Los notarios, corredores públicos, jueces y demás fedatarios que por disposición legal tengan funciones notariales, cuando autoricen los actos o contratos sin que se encuentre cubierta la prestación fiscal respectiva; y
+II. Los notarios, corredores públicos, jueces y demás fedatarios que por disposición legal tengan funciones notariales, cuando autoricen los actos o contratos sin que se encuentre cubierta la prestación fiscal respectiva; y
 
-Los funcionarios públicos o empleados de la Federación, del Estado o de sus Municipios, por los gravámenes omitidos en escritos presentados ante ellos, donde consten actos, contratos o documentos que aludan a operaciones gravadas por este impuesto, si no los consignan a la Tesorería General del Estado dentro de los treinta días siguientes a la presentación.
+III. Los funcionarios públicos o empleados de la Federación, del Estado o de sus Municipios, por los gravámenes omitidos en escritos presentados ante ellos, donde consten actos, contratos o documentos que aludan a operaciones gravadas por este impuesto, si no los consignan a la Tesorería General del Estado dentro de los treinta días siguientes a la presentación.
 
 *ADICIONADA, B.O. 18 DE DICIEMBRE DE 2003*
 
-Las autoridades federales, estatales o municipales competentes en el Estado, que autoricen el registro de vehículos, altas, cambios o bajas de placas o realicen el canje de placas por el término de su vigencia, sin haberse cerciorado que no existan adeudos por este impuesto, correspondiente a los últimos 5 años, salvo en los casos en que el contribuyente acredite que se encuentra liberado de esta obligación.
+IV. Las autoridades federales, estatales o municipales competentes en el Estado, que autoricen el registro de vehículos, altas, cambios o bajas de placas o realicen el canje de placas por el término de su vigencia, sin haberse cerciorado que no existan adeudos por este impuesto, correspondiente a los últimos 5 años, salvo en los casos en que el contribuyente acredite que se encuentra liberado de esta obligación.
 
 ###### Artículo 191.
 
@@ -1594,15 +1594,15 @@ Es objeto del Impuesto la percepción de ingresos por concepto de:
 
 *REFORMADA, B.O. 29 DE DICIEMBRE DE 1980*
 
-Intereses provenientes de toda clase de actos, convenios o contratos.
+I. Intereses provenientes de toda clase de actos, convenios o contratos.
 
-(DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
+II. (DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
 
-(DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
+III. (DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
 
 *REFORMADO PRIMER PÁRRAFO, B.O. 31 DE DICIEMBRE DE 1979*
 
-Arrendamiento o subarrendamiento de negociaciones ganaderas, agrícolas y de pesca.
+IV. Arrendamiento o subarrendamiento de negociaciones ganaderas, agrícolas y de pesca.
 
 Se entiende por negociación un conjunto de bienes organizados en tal forma, con fines de lucro, en que sólo se requiera el elemento humano y los gastos de administración indispensables para que produzca ingresos.
 
@@ -1612,19 +1612,19 @@ Cuando los propietarios o poseedores de bienes constitutivos de una negociación
 
 *REFORMADO PRIMER PÁRRAFO, B.O. 31 DE DICIEMBRE DE 1979*
 
-El subarrendamiento de bienes inmuebles, destinados exclusivamente para casa-habitación.
+V. El subarrendamiento de bienes inmuebles, destinados exclusivamente para casa-habitación.
 
 En el caso de esta fracción para determinar la base gravable, se observarán las siguientes reglas:
 
-\- Cuando el bien se subarriende en su totalidad, el impuesto se causará sobre la diferencia que resulte entre la cantidad que el arrendatario pague al arrendador y la que reciba por el subarrendamiento; y
+a). - Cuando el bien se subarriende en su totalidad, el impuesto se causará sobre la diferencia que resulte entre la cantidad que el arrendatario pague al arrendador y la que reciba por el subarrendamiento; y
 
-\- Cuando el arrendatario dé en subarriendo sólo parte del bien arrendado, el impuesto se pagará sobre la diferencia entre la renta que pague el arrendador y que corresponda a la parte subarrendada y la renta que perciba el subarrendatario;
+b). - Cuando el arrendatario dé en subarriendo sólo parte del bien arrendado, el impuesto se pagará sobre la diferencia entre la renta que pague el arrendador y que corresponda a la parte subarrendada y la renta que perciba el subarrendatario;
 
-(DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
+VI. (DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
 
-(DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
+VII. (DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
 
-De inversiones u operaciones de cualquier clase siempre que las mismas no se encuentren gravadas conforme a otras disposiciones de esta Ley, ni expresamente exceptuadas por la misma.
+VIII. De inversiones u operaciones de cualquier clase siempre que las mismas no se encuentren gravadas conforme a otras disposiciones de esta Ley, ni expresamente exceptuadas por la misma.
 
 ###### Artículo 199.
 
@@ -1644,19 +1644,19 @@ Si el sujeto pasivo no reside en el Estado, el responsable solidario tiene la ob
 
 No causan el impuesto las percepciones derivadas:
 
-Del arrendamiento de inmuebles;
+I. Del arrendamiento de inmuebles;
 
-De valores mobiliarios o de Renta Fija expedidos por instituciones de créditos;
+II. De valores mobiliarios o de Renta Fija expedidos por instituciones de créditos;
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 1979*
 
-De operaciones por las cuales se causa el Impuesto al Valor Agregado o el Impuesto General al Comercio, Industria y Prestación de Servicios;
+III. De operaciones por las cuales se causa el Impuesto al Valor Agregado o el Impuesto General al Comercio, Industria y Prestación de Servicios;
 
 *REFORMADO PRIMER PÁRRAFO, B.O. 31 DE DICIEMBRE DE 1979*
 
-De operaciones celebradas con empresas o instituciones de crédito y organizaciones auxiliares, instituciones de seguros o fianzas, que solamente la Federación puede gravar.
+IV. De operaciones celebradas con empresas o instituciones de crédito y organizaciones auxiliares, instituciones de seguros o fianzas, que solamente la Federación puede gravar.
 
-De dividendos.
+V. De dividendos.
 
 *DEROGADO ÚLTIMO PÁRRAFO, B.O. 31 DE DICIEMBRE DE 1979*
 
@@ -1682,57 +1682,57 @@ Las quitas o remisiones de adeudos que comprendan la totalidad o parte de los in
 
 En los casos de adjudicación de bienes en el pago de créditos que incluyan ingresos por algunos de los conceptos a que se refiere este título, se observarán las reglas siguientes:
 
-Si la adjudicación se hace al acreedor o a un tercero, previo los trámites judiciales respectivos, se considerará que aquél percibió la totalidad de los intereses vencidos hasta la fecha de la adjudicación y el impuesto se cobrará sobre el monto total de ellos, siempre que el valor del bien adjudicado alcance a cubrir la suerte principal y los réditos devengados;
+I. Si la adjudicación se hace al acreedor o a un tercero, previo los trámites judiciales respectivos, se considerará que aquél percibió la totalidad de los intereses vencidos hasta la fecha de la adjudicación y el impuesto se cobrará sobre el monto total de ellos, siempre que el valor del bien adjudicado alcance a cubrir la suerte principal y los réditos devengados;
 
-Si en el caso de la fracción anterior el bien adjudicado sólo bastare para cubrir el importe principal del adeudo, no se causará el impuesto cuando el acreedor declare en el acto de la adjudicación no reservarse derechos contra el deudor.
+II. Si en el caso de la fracción anterior el bien adjudicado sólo bastare para cubrir el importe principal del adeudo, no se causará el impuesto cuando el acreedor declare en el acto de la adjudicación no reservarse derechos contra el deudor.
 
-Si en el caso de la fracción I el valor del bien adjudicado alcanza para cubrir el monto de la suerte principal y una parte de los intereses, sólo sobre el monto de estos, que resulte cubierto, se causará el impuesto si el acreedor no se reserva ningunos derechos contra el deudor, pues si se lo reserva se causará también el impuesto sobre los intereses no cubiertos, cuando obtenga el pago de los mismos;
+III. Si en el caso de la fracción I el valor del bien adjudicado alcanza para cubrir el monto de la suerte principal y una parte de los intereses, sólo sobre el monto de estos, que resulte cubierto, se causará el impuesto si el acreedor no se reserva ningunos derechos contra el deudor, pues si se lo reserva se causará también el impuesto sobre los intereses no cubiertos, cuando obtenga el pago de los mismos;
 
-Si en el caso de las fracciones II y III, el bien adjudicado no cubre el monto total de los intereses, conforme al valor que a los bienes se haya dado en la adjudicación, la Tesorería General del Estado tendrá facultad para mandar valuar dichos bienes, a fin de conocer el monto real de las percepciones obtenidas y, de acuerdo con ellas, hacer el cobro del impuesto correspondiente; y
+IV. Si en el caso de las fracciones II y III, el bien adjudicado no cubre el monto total de los intereses, conforme al valor que a los bienes se haya dado en la adjudicación, la Tesorería General del Estado tendrá facultad para mandar valuar dichos bienes, a fin de conocer el monto real de las percepciones obtenidas y, de acuerdo con ellas, hacer el cobro del impuesto correspondiente; y
 
-Si la adjudicación al acreedor se hiciere por convenio, deberá considerarse en todo caso, que percibió la totalidad de los intereses, causándose el impuesto sobre los mismos.
+V. Si la adjudicación al acreedor se hiciere por convenio, deberá considerarse en todo caso, que percibió la totalidad de los intereses, causándose el impuesto sobre los mismos.
 
 ###### Artículo 206.
 
 Son obligaciones del sujeto del impuesto:
 
-Empadronarse en las oficinas receptoras de su jurisdicción y comunicar el domicilio del responsable solidario;
+I. Empadronarse en las oficinas receptoras de su jurisdicción y comunicar el domicilio del responsable solidario;
 
-Presentar mensualmente su declaración para el pago del impuesto aun cuando no se perciba ingreso gravable;
+II. Presentar mensualmente su declaración para el pago del impuesto aun cuando no se perciba ingreso gravable;
 
-Llevar un registro simplificado de las operaciones que celebre;
+III. Llevar un registro simplificado de las operaciones que celebre;
 
-Dar aviso del cambio de su domicilio, así como el del responsable solidario si residen en la Entidad;
+IV. Dar aviso del cambio de su domicilio, así como el del responsable solidario si residen en la Entidad;
 
-Dar aviso de la terminación de sus actividades como sujeto del impuesto; y
+V. Dar aviso de la terminación de sus actividades como sujeto del impuesto; y
 
-Proporcionar la información y documentación que la autoridad solicite en relación con los actos, contratos u operaciones de los que deriven los ingresos gravados.
+VI. Proporcionar la información y documentación que la autoridad solicite en relación con los actos, contratos u operaciones de los que deriven los ingresos gravados.
 
 ###### Artículo 207.
 
 Son obligaciones del responsable solidario:
 
-Empadronarse cuando el sujeto del Impuesto resida fuera del Estado;
+I. Empadronarse cuando el sujeto del Impuesto resida fuera del Estado;
 
-Registrar ante la Oficina receptora de su jurisdicción, los actos, contratos o convenios a que alude el Artículo 198;
+II. Registrar ante la Oficina receptora de su jurisdicción, los actos, contratos o convenios a que alude el Artículo 198;
 
-Retener y enterar el impuesto dentro del término legal;
+III. Retener y enterar el impuesto dentro del término legal;
 
-Proporcionar la información y documentación que le solicite la autoridad hacendaría; y
+IV. Proporcionar la información y documentación que le solicite la autoridad hacendaría; y
 
-Las demás que impongan otras disposiciones fiscales.
+V. Las demás que impongan otras disposiciones fiscales.
 
 ###### Artículo 208.
 
 Los notarios ante quienes se celebre (sic) los contratos, actos u operaciones a que alude el Artículo 198 están obligados:
 
-Al informar a la Oficina recaudadora de su jurisdicción, dentro de los quince días siguientes a la celebración de dichos actos, convenios o contratos, así como de toda modificación que a estos se haga, anexando copia de la escritura correspondiente;
+I. Al informar a la Oficina recaudadora de su jurisdicción, dentro de los quince días siguientes a la celebración de dichos actos, convenios o contratos, así como de toda modificación que a estos se haga, anexando copia de la escritura correspondiente;
 
-A dar aviso, dentro del término de quince días siguientes, del otorgamiento de las escrituras en que se haga constar la extinción de las obligaciones que originan los ingresos gravables;
+II. A dar aviso, dentro del término de quince días siguientes, del otorgamiento de las escrituras en que se haga constar la extinción de las obligaciones que originan los ingresos gravables;
 
-A proporcionar toda información y documentación que les soliciten las autoridades hacendarias; y
+III. A proporcionar toda información y documentación que les soliciten las autoridades hacendarias; y
 
-Las demás que impongan otras disposiciones fiscales.
+IV. Las demás que impongan otras disposiciones fiscales.
 
 ###### Artículo 209.
 
@@ -1898,13 +1898,13 @@ Son sujetos de este Impuesto las personas físicas, morales o unidades económic
 
 Se consideran sujetos de este impuesto, las personas a que se refiere el párrafo anterior, que obtengan ingresos premios gravados por este impuesto en los siguientes casos:
 
-Que el billete, boleto, contraseña o cualquier otro comprobante que permita participar en el evento de cuyo resultado dependa la obtención del premio haya sido enajenado o distribuido dentro del Estado de Sonora y que el premio haya sido pagado o entregado en dicho Estado.
+a) Que el billete, boleto, contraseña o cualquier otro comprobante que permita participar en el evento de cuyo resultado dependa la obtención del premio haya sido enajenado o distribuido dentro del Estado de Sonora y que el premio haya sido pagado o entregado en dicho Estado.
 
-Que el billete, boleto, contraseña o cualquier otro comprobante que permita participar en el evento de cuyo resultado dependa la obtención del premio haya sido enajenado o distribuido fuera del Estado de Sonora y que el premio haya sido pagado o entregado en el Estado de Sonora.
+b) Que el billete, boleto, contraseña o cualquier otro comprobante que permita participar en el evento de cuyo resultado dependa la obtención del premio haya sido enajenado o distribuido fuera del Estado de Sonora y que el premio haya sido pagado o entregado en el Estado de Sonora.
 
-Que el organizador y el evento de cuyo resultado dependa la obtención del premio se encuentren y/o celebren dentro del Estado de Sonora y el premio haya sido pagado o entregado en dicho Estado.
+c) Que el organizador y el evento de cuyo resultado dependa la obtención del premio se encuentren y/o celebren dentro del Estado de Sonora y el premio haya sido pagado o entregado en dicho Estado.
 
-Que el organizador y el evento de cuyo resultado dependa la obtención del premio se encuentren y /o celebren fuera del Estado de Sonora y el premio haya sido pagado o entregado en el Estado de Sonora.
+d) Que el organizador y el evento de cuyo resultado dependa la obtención del premio se encuentren y /o celebren fuera del Estado de Sonora y el premio haya sido pagado o entregado en el Estado de Sonora.
 
 Las personas o instituciones que organicen, vendan o enajenen los comprobantes que permitan participar en los eventos objeto de este impuesto, deberán retener a las personas físicas, morales o unidades económicas sin personalidad jurídica que obtengan ingresos por premios el impuesto que se cause, cuando realicen el pago o entrega del premio.
 
@@ -1960,13 +1960,13 @@ Asimismo, se considera dentro del concepto de premio a que se refiere el párraf
 
 Las máquinas a que se refiere el párrafo anterior incluyen, de manera enunciativa más no limitativa, las siguientes:
 
-Máquinas programadas.- En las cuales el premio depende de un programa interno en la máquina, de tal forma que al cabo de una secuencia de jugadas la máquina ha de devolver una cantidad determinada de la que se ha introducido en ella, sean de tipo mecánico o digital, que se utilicen programas computarizados o sistemas electrónicos de cualquier tipo.
+I. Máquinas programadas.- En las cuales el premio depende de un programa interno en la máquina, de tal forma que al cabo de una secuencia de jugadas la máquina ha de devolver una cantidad determinada de la que se ha introducido en ella, sean de tipo mecánico o digital, que se utilicen programas computarizados o sistemas electrónicos de cualquier tipo.
 
-Máquinas de azar.- En las cuales los premios dependen exclusivamente del azar.
+II. Máquinas de azar.- En las cuales los premios dependen exclusivamente del azar.
 
 Las máquinas a que se refieren las fracciones I y II, anteriores, son con independencia de que se trate de máquinas digitales o de rodillos, máquinas mixtas, en las que se combinen rodillos en el juego inferior y un sistema digital en el superior, o incluso cuando se interactúe por medio de internet.
 
-Maquinas electrónicas de bingo, juegos de números o de símbolos o video juegos electrónicos.
+III. Maquinas electrónicas de bingo, juegos de números o de símbolos o video juegos electrónicos.
 
 *REFORMADO, B.O. 19 DE DICIEMBRE DE 2013*
 
@@ -1994,15 +1994,15 @@ Será base de este Impuesto:
 
 *REFORMADA, B.O. 12 DE DICIEMBRE DE 2025*
 
-En los juegos con apuestas, el monto total de las apuestas recibidas incluidas las recargas y créditos disminuido únicamente con el valor de los premios efectivamente pagados o entregados conforme a las disposiciones aplicables; y en los sorteos y las actividades a que se refiere el artículo 212-M de la presente Ley, el monto total del valor de la emisión, una vez disminuido el valor de los premios efectivamente pagados o entregados conforme a las disposiciones aplicables.
+I. En los juegos con apuestas, el monto total de las apuestas recibidas incluidas las recargas y créditos disminuido únicamente con el valor de los premios efectivamente pagados o entregados conforme a las disposiciones aplicables; y en los sorteos y las actividades a que se refiere el artículo 212-M de la presente Ley, el monto total del valor de la emisión, una vez disminuido el valor de los premios efectivamente pagados o entregados conforme a las disposiciones aplicables.
 
 Se entenderá por premio efectivamente pagado el valor de las cantidades en dinero, bienes, vales o servicios efectivamente entregados al ganador o acreditados en cuenta o monedero de libre disposición, mismas que deberá soportarse con la documentación comprobatoria que acredite la entrega del recurso.
 
 No se considerarán premios efectivamente pagados los devengados y no reclamados, los caducos, los reinvertidos automáticamente ni las bonificaciones o créditos promocionales otorgados por el organizador.
 
-En los juegos, sorteos y actividades a que se refiere el artículo 212-M de la presente Ley, en los que la apuesta o valor de la emisión se realice mediante fichas, tarjetas, contraseñas, bandas magnéticas, dispositivos electrónicos u objetos similares, que se utilicen para apostar o participar en sustitución de cantidades de dinero y sean aceptadas para esos fines por la persona que realice el juego, el valor total de las cantidades equivalentes en moneda nacional que amparen dichos medios, una vez disminuido el valor de los premios efectivamente pagados o entregados conforme a las disposiciones aplicables.
+II. En los juegos, sorteos y actividades a que se refiere el artículo 212-M de la presente Ley, en los que la apuesta o valor de la emisión se realice mediante fichas, tarjetas, contraseñas, bandas magnéticas, dispositivos electrónicos u objetos similares, que se utilicen para apostar o participar en sustitución de cantidades de dinero y sean aceptadas para esos fines por la persona que realice el juego, el valor total de las cantidades equivalentes en moneda nacional que amparen dichos medios, una vez disminuido el valor de los premios efectivamente pagados o entregados conforme a las disposiciones aplicables.
 
-En el caso de concursos, el monto total de los ingresos obtenidos por las inscripciones que permitan participar en el evento, una vez disminuido el valor de los premios efectivamente pagados o entregados conforme a las disposiciones aplicables.
+III. En el caso de concursos, el monto total de los ingresos obtenidos por las inscripciones que permitan participar en el evento, una vez disminuido el valor de los premios efectivamente pagados o entregados conforme a las disposiciones aplicables.
 
 *ADICIONADO, B.O. 12 DE DICIEMBRE DE 2025*
 
@@ -2062,11 +2062,11 @@ Tratándose de sorteos, cuando todos los participantes obtengan dicha calidad a 
 
 *ADICIONADO, B.O. 28 DE DICIEMBRE DE 2023*
 
-No obtenga más de tres permisos para celebrar sorteos en un año de calendario.
+a) No obtenga más de tres permisos para celebrar sorteos en un año de calendario.
 
 *ADICIONADO, B.O. 28 DE DICIEMBRE DE 2023*
 
-El monto total de los premios ofrecidos en un año de calendario no exceda el 3% de los ingresos obtenidos en el año inmediato anterior.
+b) El monto total de los premios ofrecidos en un año de calendario no exceda el 3% de los ingresos obtenidos en el año inmediato anterior.
 
 *ADICIONADO, B.O. 28 DE DICIEMBRE DE 2023*
 
@@ -2086,19 +2086,19 @@ Las personas físicas, morales o unidades económicas sin personalidad jurídica
 
 *ADICIONADA, B.O. 30 DE DICIEMBRE DE 1996*
 
-Solicitar su inscripción en el registro estatal de contribuyentes, utilizando para tales efectos las formas aprobadas;
+I. Solicitar su inscripción en el registro estatal de contribuyentes, utilizando para tales efectos las formas aprobadas;
 
 *ADICIONADA, B.O. 30 DE DICIEMBRE DE 1996*
 
-Presentar ante las autoridades fiscales, las declaraciones y pagos correspondientes, los avisos e informes dentro de los plazos y en los lugares señalados para tales efectos;
+II. Presentar ante las autoridades fiscales, las declaraciones y pagos correspondientes, los avisos e informes dentro de los plazos y en los lugares señalados para tales efectos;
 
 *REFORMADA, B.O. 30 DE DICIEMBRE DE 2010*
 
-Retener el Impuesto Estatal Sobre los Ingresos Derivados por la Obtención de Premios, que se cause a las personas que obtengan los premios y expedirles la constancia de retención en el formato que autorice la Secretaría de Hacienda, así como enterar el impuesto en la oficina recaudadora que corresponda; y
+III. Retener el Impuesto Estatal Sobre los Ingresos Derivados por la Obtención de Premios, que se cause a las personas que obtengan los premios y expedirles la constancia de retención en el formato que autorice la Secretaría de Hacienda, así como enterar el impuesto en la oficina recaudadora que corresponda; y
 
 *REFORMADA, B.O. 30 DE DICIEMBRE DE 2010*
 
-Conservar a disposición de las autoridades fiscales y exhibir cuando se les solicite, la documentación comprobatoria del pago del impuesto que corresponda.
+IV. Conservar a disposición de las autoridades fiscales y exhibir cuando se les solicite, la documentación comprobatoria del pago del impuesto que corresponda.
 
 ###### Artículo 212-Ñ.
 
@@ -2144,7 +2144,7 @@ Para los efectos de lo dispuesto por esta Sección (sic), se entiende por:
 
 *ADICIONADA, B.O. 24 DE DICIEMBRE DE 2018*
 
-Juegos con apuestas, todos aquellos juegos con cruce de apuestas, independientemente del nombre con el que se les designe, así como las actividades que requieran permiso, de conformidad con la Ley Federal de Juegos y Sorteos o su Reglamento.
+I. Juegos con apuestas, todos aquellos juegos con cruce de apuestas, independientemente del nombre con el que se les designe, así como las actividades que requieran permiso, de conformidad con la Ley Federal de Juegos y Sorteos o su Reglamento.
 
 Quedan comprendidos en los juegos con apuestas, aquellos concursos en los que el premio se obtenga por el mero azar o la destreza del participante en el uso de máquinas o que, en su desarrollo, utilicen imágenes visuales electrónicas como números, símbolos, figuras u otras similares.
 
@@ -2152,25 +2152,25 @@ También quedan comprendidos en los juegos con apuestas, aquellos en los que só
 
 *ADICIONADA, B.O. 24 DE DICIEMBRE DE 2018*
 
-Sorteos y Concursos, aquellas actividades en las que los poseedores o titulares de un boleto, mediante la selección previa de un número, combinación de números o cualquier otro símbolo, imagen, figura o similares, obtienen derecho a participar mediante un pago, en un procedimiento previamente estipulado y aprobado por las autoridades federales o locales, según corresponda, conforme el cual se determina al azar un número, combinación de números, símbolo o símbolos, imagen, figura o similares, que generen uno o varios ganadores de un premio.
+II. Sorteos y Concursos, aquellas actividades en las que los poseedores o titulares de un boleto, mediante la selección previa de un número, combinación de números o cualquier otro símbolo, imagen, figura o similares, obtienen derecho a participar mediante un pago, en un procedimiento previamente estipulado y aprobado por las autoridades federales o locales, según corresponda, conforme el cual se determina al azar un número, combinación de números, símbolo o símbolos, imagen, figura o similares, que generen uno o varios ganadores de un premio.
 
 Asimismo, quedan comprendidos los concursos en los que se ofrezcan premios y, en alguna etapa de su desarrollo, intervenga directa o indirectamente el azar;
 
 *ADICIONADA, B.O. 24 DE DICIEMBRE DE 2018*
 
-Boleto, cualquier documento o registro electrónico, contraseña física, digital o cualquier otro, que acredita al portador, poseedor o titular, el derecho de participar en un juego con apuestas, sorteos o concursos, según sea el caso, independientemente del nombre con el que se le designe;
+III. Boleto, cualquier documento o registro electrónico, contraseña física, digital o cualquier otro, que acredita al portador, poseedor o titular, el derecho de participar en un juego con apuestas, sorteos o concursos, según sea el caso, independientemente del nombre con el que se le designe;
 
 *ADICIONADA, B.O. 24 DE DICIEMBRE DE 2018*
 
-Apuesta, monto susceptible de apreciarse en moneda nacional, que se paga, se arriesga o se pone a disposición en un juego, sorteo o concurso, con la posibilidad de obtener o ganar un premio;
+IV. Apuesta, monto susceptible de apreciarse en moneda nacional, que se paga, se arriesga o se pone a disposición en un juego, sorteo o concurso, con la posibilidad de obtener o ganar un premio;
 
 *ADICIONADA, B.O. 24 DE DICIEMBRE DE 2018*
 
-Azar, causalidad o aleatoriedad a la que se fía o en la que se basa el resultado de un juego con apuestas, sorteos o concursos, siendo dicho resultado ajeno a la voluntad del jugador;
+V. Azar, causalidad o aleatoriedad a la que se fía o en la que se basa el resultado de un juego con apuestas, sorteos o concursos, siendo dicho resultado ajeno a la voluntad del jugador;
 
 *ADICIONADA, B.O. 24 DE DICIEMBRE DE 2018*
 
-Establecimiento, lugar abierto o cerrado en el que se llevan a cabo juegos con apuestas, sorteos o concursos, que requieran permiso de conformidad con la Ley Federal de Juegos y Sorteos y su Reglamento o con la legislación del Estado de Sonora. Para los efectos de este Apartado, el término establecimiento incluye a cualquier prestador de servicios de juegos con apuestas, sorteos o concursos, aún cuando no cuenten con un lugar físico.
+VI. Establecimiento, lugar abierto o cerrado en el que se llevan a cabo juegos con apuestas, sorteos o concursos, que requieran permiso de conformidad con la Ley Federal de Juegos y Sorteos y su Reglamento o con la legislación del Estado de Sonora. Para los efectos de este Apartado, el término establecimiento incluye a cualquier prestador de servicios de juegos con apuestas, sorteos o concursos, aún cuando no cuenten con un lugar físico.
 
 ###### Artículo 212-T.
 
@@ -2212,17 +2212,17 @@ La causación y el pago del impuesto previsto en este capítulo, es independient
 
 Los operadores de los establecimientos o prestadores de servicios de juegos con apuestas, sorteos o concursos, tendrán las siguientes obligaciones:
 
-Darse de alta en el Registro Estatal de Contribuyentes;
+I. Darse de alta en el Registro Estatal de Contribuyentes;
 
-Expedir comprobantes por todas las contraprestaciones que cobren y del impuesto que retengan, con los requisitos que para tal efecto establezca la Secretaría de Hacienda del Estado de Sonora mediante reglas de carácter general;
+II. Expedir comprobantes por todas las contraprestaciones que cobren y del impuesto que retengan, con los requisitos que para tal efecto establezca la Secretaría de Hacienda del Estado de Sonora mediante reglas de carácter general;
 
-Presentar a más tardar el último día hábil del mes de marzo, la declaración informativa de las operaciones del ejercicio fiscal anterior, con la información y en las formas aprobadas por la Secretaría de Hacienda mediante reglas de carácter general para tales efectos;
+III. Presentar a más tardar el último día hábil del mes de marzo, la declaración informativa de las operaciones del ejercicio fiscal anterior, con la información y en las formas aprobadas por la Secretaría de Hacienda mediante reglas de carácter general para tales efectos;
 
-Llevar los sistemas de cómputo siguientes:
+IV. Llevar los sistemas de cómputo siguientes:
 
-Sistema central de apuestas en el que se registren y totalicen las transacciones efectuadas con motivo de los juegos con apuestas, sorteos o concursos que realicen.
+a) Sistema central de apuestas en el que se registren y totalicen las transacciones efectuadas con motivo de los juegos con apuestas, sorteos o concursos que realicen.
 
-Sistema de caja y control de efectivo en el que se registren cada una de las cantidades efectivamente percibidas de los participantes en juegos con apuestas, sorteos y concursos.
+b) Sistema de caja y control de efectivo en el que se registren cada una de las cantidades efectivamente percibidas de los participantes en juegos con apuestas, sorteos y concursos.
 
 La información contenida en los sistemas de registro mencionados en los incisos a) y b) de esta fracción, se deberán entregar a las autoridades fiscales en los plazos y términos que establezca la Secretaría de Hacienda mediante reglas de carácter general.
 
@@ -2288,57 +2288,57 @@ No causan este impuesto los pagos que se realicen por concepto de:
 
 *REFORMADA [N. DE E. ADICIONADA], B.O. 27 DE DICIEMBRE DE 2024*
 
-Viáticos y gastos de representación erogados por cuenta del patrón, comprobados en los mismos términos que para su deducción exijan la Ley del Impuesto Sobre la Renta.
+I. Viáticos y gastos de representación erogados por cuenta del patrón, comprobados en los mismos términos que para su deducción exijan la Ley del Impuesto Sobre la Renta.
 
 *REFORMADA [N. DE E. ADICIONADA], B.O. 27 DE DICIEMBRE DE 2024*
 
-Las herramientas y uniformes proporcionados de manera general a todos los trabajadores que utilicen para desempeñar con seguridad e higiene sus labores.
+II. Las herramientas y uniformes proporcionados de manera general a todos los trabajadores que utilicen para desempeñar con seguridad e higiene sus labores.
 
 *REFORMADA [N. DE E. ADICIONADA], B.O. 27 DE DICIEMBRE DE 2024*
 
-Prestaciones en especie por concepto de servicios de comida y/o comedor, así como los servicios de transporte y habitación proporcionados de manera gratuita y general a todos los trabajadores, siempre y cuando sea el patrón quien proporcione o contrate directamente a los prestadores de dichos servicios.
+III. Prestaciones en especie por concepto de servicios de comida y/o comedor, así como los servicios de transporte y habitación proporcionados de manera gratuita y general a todos los trabajadores, siempre y cuando sea el patrón quien proporcione o contrate directamente a los prestadores de dichos servicios.
 
 *REFORMADA, B.O. 27 DE DICIEMBRE DE 2019*
 
-Contraprestaciones cubiertas por instituciones y asociaciones con fines no lucrativos que promuevan o realicen asistencia social en cualquiera de sus formas, así como las que lleven a cabo gratuitamente, actividades sociales, deportivas o culturales.
+IV. Contraprestaciones cubiertas por instituciones y asociaciones con fines no lucrativos que promuevan o realicen asistencia social en cualquiera de sus formas, así como las que lleven a cabo gratuitamente, actividades sociales, deportivas o culturales.
 
-(DEROGADA, B.O. 24 DE DICIEMBRE DE 2018)
+V. (DEROGADA, B.O. 24 DE DICIEMBRE DE 2018)
 
 *ADICIONADO, B.O. 30 DE DICIEMBRE DE 1999*
 
-Contraprestaciones pagadas a personas con discapacidad;
+VI. Contraprestaciones pagadas a personas con discapacidad;
 
-(DEROGADA, B.O. 26 DE DICIEMBRE DE 2016)
+VII. (DEROGADA, B.O. 26 DE DICIEMBRE DE 2016)
 
 *REFORMADA, B.O. 19 DE DICIEMBRE DE 2013*
 
-Aportaciones al Sistema de Ahorro para el Retiro, al Instituto del Fondo Nacional para la Vivienda de los Trabajadores, al Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado de Sonora, Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, al Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas y las cuotas al Instituto Mexicano del Seguro Social a cargo del patrón.
+VIII. Aportaciones al Sistema de Ahorro para el Retiro, al Instituto del Fondo Nacional para la Vivienda de los Trabajadores, al Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado de Sonora, Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, al Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas y las cuotas al Instituto Mexicano del Seguro Social a cargo del patrón.
 
 *ADICIONADA, B.O. 31 DE DICIEMBRE DE 2000*
 
-Gastos funerarios;
+IX. Gastos funerarios;
 
 *ADICIONADA, B.O. 31 DE DICIEMBRE DE 2000*
 
-Becas educacionales a favor de trabajadores y sus hijos, siempre y cuando sean en Instituciones con reconocimiento de validez oficial;
+X. Becas educacionales a favor de trabajadores y sus hijos, siempre y cuando sean en Instituciones con reconocimiento de validez oficial;
 
 *REFORMADA, B.O. 27 DE DICIEMBRE DE 2024*
 
-Primas de seguro de gastos médicos y de vida, proporcionados de manera general a todos los trabajadores.
+XI. Primas de seguro de gastos médicos y de vida, proporcionados de manera general a todos los trabajadores.
 
 *REFORMADA, B.O. 29 DE DICIEMBRE DE 2005*
 
-Aportación del patrón a los fondos de ahorro siempre y cuando se integre por una cantidad igual a la aportada por el trabajador y se retire una vez al año, y
+XII. Aportación del patrón a los fondos de ahorro siempre y cuando se integre por una cantidad igual a la aportada por el trabajador y se retire una vez al año, y
 
 *REFORMADA, B.O. 14 DE DICIEMBRE DE 2015*
 
-Pagos que resulten del subsidio para el empleo conforme a la Ley del Impuesto Sobre la Renta.
+XIII. Pagos que resulten del subsidio para el empleo conforme a la Ley del Impuesto Sobre la Renta.
 
-(DEROGADA, B.O. 26 DE DICIEMBRE DE 2016)
+XIV. (DEROGADA, B.O. 26 DE DICIEMBRE DE 2016)
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], B.O. 21 DE DICIEMBRE DE 2017*
 
-Al patrón que contrate algún trabajador de recién ingreso para ocupar algún puesto de nueva creación, sin que pueda recibir este beneficio alguna entidad o dependencia pública, siendo aplicable únicamente respecto de trabajadores que perciban, diariamente, hasta seis veces Unidad de Medida y Actualización general vigente en el Estado prevaleciente en la zona donde se haya dado la contratación.
+XIV Bis. Al patrón que contrate algún trabajador de recién ingreso para ocupar algún puesto de nueva creación, sin que pueda recibir este beneficio alguna entidad o dependencia pública, siendo aplicable únicamente respecto de trabajadores que perciban, diariamente, hasta seis veces Unidad de Medida y Actualización general vigente en el Estado prevaleciente en la zona donde se haya dado la contratación.
 
 *ADICIONADO [N. DE E. CON SUS INCISOS], B.O. 2 DE JUNIO DE 2014*
 
@@ -2346,15 +2346,15 @@ Para los efectos de la presente fracción, se entenderá por trabajador de reci�
 
 *REFORMADO, B.O. 21 DE DICIEMBRE DE 2017*
 
-Tener entre 18 y 29 años de edad, que no hayan causado previamente alta ante el Instituto Mexicano del Seguro Social o cualquier otro instituto de seguridad social legalmente reconocido, y que hayan terminado su educación obligatoria, salvo los casos de excepción que apruebe la autoridad correspondiente, en términos de lo dispuesto en el artículo 22 de la Ley Federal del Trabajo; así como también, la autorización de sus padres o tutores a que se refiere el artículo 23 de la misma Ley señalada;
+a) Tener entre 18 y 29 años de edad, que no hayan causado previamente alta ante el Instituto Mexicano del Seguro Social o cualquier otro instituto de seguridad social legalmente reconocido, y que hayan terminado su educación obligatoria, salvo los casos de excepción que apruebe la autoridad correspondiente, en términos de lo dispuesto en el artículo 22 de la Ley Federal del Trabajo; así como también, la autorización de sus padres o tutores a que se refiere el artículo 23 de la misma Ley señalada;
 
 *REFORMADO, B.O. 21 DE DICIEMBRE DE 2017*
 
-Ser recién egresado de una universidad, tecnológico, colegio de bachilleres u otro centro de preparación académica y que no haya cotizado previamente ante el Instituto Mexicano del Seguro Social o cualquier otro instituto de seguridad social legalmente reconocido;
+b) Ser recién egresado de una universidad, tecnológico, colegio de bachilleres u otro centro de preparación académica y que no haya cotizado previamente ante el Instituto Mexicano del Seguro Social o cualquier otro instituto de seguridad social legalmente reconocido;
 
-(DEROGADO, B.O. 24 DE DICIEMBRE DE 2018)
+c) (DEROGADO, B.O. 24 DE DICIEMBRE DE 2018)
 
-(DEROGADO, B.O. 24 DE DICIEMBRE DE 2018)
+d) (DEROGADO, B.O. 24 DE DICIEMBRE DE 2018)
 
 *ADICIONADO, B.O. 24 DE DICIEMBRE DE 2020*
 
@@ -2362,17 +2362,17 @@ El beneficio establecido en la presente fracción, tendrá una vigencia de doce 
 
 *ADICIONADA, B.O. 19 DE DICIEMBRE DE 2013*
 
-El tiempo extraordinario dentro de los márgenes señalados en la Ley Federal del Trabajo;
+XV. El tiempo extraordinario dentro de los márgenes señalados en la Ley Federal del Trabajo;
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], B.O. 12 DE DICIEMBRE DE 2025*
 
-Remuneraciones pagadas a las personas trabajadoras del hogar, a que se refiere el artículo 331 de la Ley Federal del Trabajo.
+XVI. Remuneraciones pagadas a las personas trabajadoras del hogar, a que se refiere el artículo 331 de la Ley Federal del Trabajo.
 
 En el entendido de que no se considera persona trabajadora del hogar a:
 
-\- Quien realice trabajo del hogar únicamente de forma ocasional o esporádica, y
+a). - Quien realice trabajo del hogar únicamente de forma ocasional o esporádica, y
 
-\- Quien preste servicio de aseo, asistencia, atención a clientes y otros semejantes, en hoteles, casas de asistencia, restaurantes, fondas, bares, hospitales, sanatorios, colegios, internados y otros establecimientos análogos.
+b). - Quien preste servicio de aseo, asistencia, atención a clientes y otros semejantes, en hoteles, casas de asistencia, restaurantes, fondas, bares, hospitales, sanatorios, colegios, internados y otros establecimientos análogos.
 
 *REFORMADO, B.O. 21 DE DICIEMBRE DE 2017*
 
@@ -2532,7 +2532,7 @@ Son obligaciones a cargo de los sujetos que realizan los pagos gravados por este
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], B.O. 21 DE DICIEMBRE DE 2017*
 
-Solicitar su inscripción en el Registro Estatal de Contribuyentes de la Secretaría de Hacienda y proporcionar la información relacionada con su identidad, CURP las personas físicas, su domicilio, correo electrónico y en su caso, su representación legal y en general sobre su situación fiscal, mediante los avisos respectivos, dentro de los 30 días siguientes a aquél en que se realicen las erogaciones por remuneración al trabajo personal.
+I. Solicitar su inscripción en el Registro Estatal de Contribuyentes de la Secretaría de Hacienda y proporcionar la información relacionada con su identidad, CURP las personas físicas, su domicilio, correo electrónico y en su caso, su representación legal y en general sobre su situación fiscal, mediante los avisos respectivos, dentro de los 30 días siguientes a aquél en que se realicen las erogaciones por remuneración al trabajo personal.
 
 *ADICIONADO, B.O. 19 DE DICIEMBRE DE 2013*
 
@@ -2544,7 +2544,7 @@ La Secretaría de Hacienda podrá enviar invitaciones y avisos a sus contribuyen
 
 *REFORMADA, B.O. 23 DE DICIEMBRE DE 2002*
 
-Presentar las declaraciones correspondientes para el pago del impuesto así como los demás avisos correspondientes al Registro Estatal de Contribuyentes;
+II. Presentar las declaraciones correspondientes para el pago del impuesto así como los demás avisos correspondientes al Registro Estatal de Contribuyentes;
 
 *REFORMADO, B.O. 3 DE AGOSTO DE 2017*
 
@@ -2560,7 +2560,7 @@ Así mismo, la autoridad podrá realizar la baja de oficio a los contribuyentes 
 
 *REFORMADA, B.O. 28 DE DICIEMBRE DE 1995*
 
-Tratándose de personas físicas o morales cuya casa matriz y sucursales se encuentren en el territorio del Estado, deberán presentar una sola declaración en la oficina recaudadora o institución autorizada al efecto, correspondiente al domicilio de la matriz. En dicha declaración deberán incluirse las erogaciones en forma desglosada tanto de la matriz como de las sucursales o dependencias;
+III. Tratándose de personas físicas o morales cuya casa matriz y sucursales se encuentren en el territorio del Estado, deberán presentar una sola declaración en la oficina recaudadora o institución autorizada al efecto, correspondiente al domicilio de la matriz. En dicha declaración deberán incluirse las erogaciones en forma desglosada tanto de la matriz como de las sucursales o dependencias;
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 2000*
 
@@ -2576,23 +2576,23 @@ Los contribuyentes que cuenten con varias sucursales en el Estado y que por cues
 
 *REFORMADA, B.O. 24 DE DICIEMBRE DE 2018*
 
-Los contribuyentes que dejen de causar este impuesto, presentarán ante la oficina recaudadora que corresponda o mediante el portal implementado por la Secretaría, la declaración correspondiente sin impuesto a cargo, acompañada por la constancia de baja del trabajador presentada ante el Seguro Social, anotando "0" (cero) en el renglón o renglones de dicha declaración que correspondan a este impuesto. Cuando el periodo de no causación por alta de trabajadores excede de 6 meses deberá presentar el aviso de disminución o suspensión de obligaciones fiscales.
+IV. Los contribuyentes que dejen de causar este impuesto, presentarán ante la oficina recaudadora que corresponda o mediante el portal implementado por la Secretaría, la declaración correspondiente sin impuesto a cargo, acompañada por la constancia de baja del trabajador presentada ante el Seguro Social, anotando "0" (cero) en el renglón o renglones de dicha declaración que correspondan a este impuesto. Cuando el periodo de no causación por alta de trabajadores excede de 6 meses deberá presentar el aviso de disminución o suspensión de obligaciones fiscales.
 
 En el supuesto de presentación de la declaración mediante el portal de la Secretaría, deberá de subir el archivo electrónico de la constancia de baja del trabajador, misma que será validada por la oficina recaudadora ante las autoridades correspondientes.
 
 *REFORMADA, B.O. 23 DE DICIEMBRE DE 2002*
 
-Las personas físicas que tengan registrados varios establecimientos con distintas actividades deberán presentar una sola declaración del impuesto en la oficina recaudadora o institución autorizada al efecto, correspondiente a su domicilio fiscal. En dicha declaración deberán incluirse las erogaciones en forma desglosada de cada uno de los establecimientos;
+V. Las personas físicas que tengan registrados varios establecimientos con distintas actividades deberán presentar una sola declaración del impuesto en la oficina recaudadora o institución autorizada al efecto, correspondiente a su domicilio fiscal. En dicha declaración deberán incluirse las erogaciones en forma desglosada de cada uno de los establecimientos;
 
-(DEROGADA, B.O. 21 DE DICIEMBRE DE 2017)
+VI. (DEROGADA, B.O. 21 DE DICIEMBRE DE 2017)
 
 *REFORMADA [N. DE E. ADICIONADA], B.O. 24 DE DICIEMBRE DE 2018*
 
-Los contribuyentes que encuadran en los supuestos de no causación del Artículo 218 fracción VI, de ésta Ley, deberán presentar declaración de acuerdo a los Lineamientos emitidos por la Secretaría de Hacienda.
+VII. Los contribuyentes que encuadran en los supuestos de no causación del Artículo 218 fracción VI, de ésta Ley, deberán presentar declaración de acuerdo a los Lineamientos emitidos por la Secretaría de Hacienda.
 
 *ADICIONADA [N. DE E. REUBICADA], B.O. 24 DE DICIEMBRE DE 2018*
 
-Las demás que impongan otras disposiciones fiscales.
+VIII. Las demás que impongan otras disposiciones fiscales.
 
 ###### Artículo 220 Bis.
 
@@ -2600,23 +2600,23 @@ Las demás que impongan otras disposiciones fiscales.
 
 Son responsables solidarios en el pago de este impuesto:
 
-Los sujetos que perciban los pagos gravados con este impuesto, cuando quien los realiza resida fuera del Estado.
+I. Los sujetos que perciban los pagos gravados con este impuesto, cuando quien los realiza resida fuera del Estado.
 
 *REFORMADA, B.O. 27 DE DICIEMBRE DE 2024*
 
-Las personas físicas o morales que contraten la prestación de servicios especializados, en los términos del artículo 13 de la Ley Federal del Trabajo, para que éstas les proporcionen algún servicio especializado, siempre y cuando este último no cuente con domicilio fiscal dentro del Estado, en el entendido de que la persona física o moral contratante, deberá solicitarle el aviso de inscripción expedido por la Secretaría de Hacienda Estatal.
+II. Las personas físicas o morales que contraten la prestación de servicios especializados, en los términos del artículo 13 de la Ley Federal del Trabajo, para que éstas les proporcionen algún servicio especializado, siempre y cuando este último no cuente con domicilio fiscal dentro del Estado, en el entendido de que la persona física o moral contratante, deberá solicitarle el aviso de inscripción expedido por la Secretaría de Hacienda Estatal.
 
 ###### Artículo 221.
 
 Son obligaciones a cargo de los sujetos que perciban los pagos gravados por este impuesto, cuando quien los realiza resida fuera del Estado:
 
-Empadronarse en la oficina recaudadora de su jurisdicción, cuando la percepción de su remuneración provenga del exterior del Estado;
+I. Empadronarse en la oficina recaudadora de su jurisdicción, cuando la percepción de su remuneración provenga del exterior del Estado;
 
 *REFORMADA, B.O. 30 DE DICIEMBRE DE 1999*
 
-Retener el impuesto que se cause conforme a las disposiciones contenidas en esta Sección y expedir al contribuyente constancia de la retención mediante el formato de retención de impuestos, autorizado por la Secretaría de Finanzas, así como enterar el impuesto mediante declaración dentro de los veinte días siguientes al mes de aquel en que se haya obtenido la remuneración en la oficina recaudadora de su jurisdicción; y
+II. Retener el impuesto que se cause conforme a las disposiciones contenidas en esta Sección y expedir al contribuyente constancia de la retención mediante el formato de retención de impuestos, autorizado por la Secretaría de Finanzas, así como enterar el impuesto mediante declaración dentro de los veinte días siguientes al mes de aquel en que se haya obtenido la remuneración en la oficina recaudadora de su jurisdicción; y
 
-Las demás que impongan otras disposiciones fiscales.
+III. Las demás que impongan otras disposiciones fiscales.
 
 ###### Artículo 221 BIS.
 
@@ -2634,11 +2634,11 @@ La realización de pagos por concepto del Impuesto Sobre Remuneraciones al Traba
 
 No obstante lo dispuesto en el artículo 221 BIS-1 anterior, el Ejecutivo del Estado, a través de la Secretaría de Hacienda, deberá destinar recursos correspondientes al 30% de los ingresos efectivamente recaudados en el ejercicio fiscal que corresponda, por concepto del Impuesto Sobre Remuneraciones al Trabajo Personal, de la siguiente manera:
 
-Un tercio del porcentaje citado en el párrafo anterior para el sostenimiento de las Universidades de Sonora. El recurso se concentrará en la Tesorería General del Estado, para que ésta lo entregue a la Tesorería del Patronato de las Universidades. El recurso deberá destinarse en razón de un 80% a la Universidad de Sonora y el 20% restante para el resto de las Universidades estatales.
+I. Un tercio del porcentaje citado en el párrafo anterior para el sostenimiento de las Universidades de Sonora. El recurso se concentrará en la Tesorería General del Estado, para que ésta lo entregue a la Tesorería del Patronato de las Universidades. El recurso deberá destinarse en razón de un 80% a la Universidad de Sonora y el 20% restante para el resto de las Universidades estatales.
 
-Un tercio del porcentaje citado en el párrafo anterior, para el Consejo Estatal de Concertación para la Obra Pública, mismo que deberá destinarse para el cumplimiento del objeto para el que fue creado.
+II. Un tercio del porcentaje citado en el párrafo anterior, para el Consejo Estatal de Concertación para la Obra Pública, mismo que deberá destinarse para el cumplimiento del objeto para el que fue creado.
 
-El tercio restante del porcentaje citado en el párrafo anterior, para el Fortalecimiento de la Infraestructura Educativa, mismo que deberá destinarse para conservar, crear y mantener infraestructura educativa, equipamiento para la prestación del servicio de educación en todos los niveles, incluyendo el servicio de transporte escolar, así como el financiamiento del programa de apoyo escolar.
+III. El tercio restante del porcentaje citado en el párrafo anterior, para el Fortalecimiento de la Infraestructura Educativa, mismo que deberá destinarse para conservar, crear y mantener infraestructura educativa, equipamiento para la prestación del servicio de educación en todos los niveles, incluyendo el servicio de transporte escolar, así como el financiamiento del programa de apoyo escolar.
 
 Los recursos a que hace referencia el primer párrafo de este artículo, en ningún caso podrán exceder el 20% del presupuesto aprobado en la Ley de Ingresos y Presupuesto de Ingresos del Estado de Sonora del ejercicio que se trate, por concepto del Impuesto Sobre Remuneraciones al Trabajo Personal.
 
@@ -2764,19 +2764,19 @@ Será base de este impuesto, el ingreso neto que perciban los sujetos del mismo,
 
 (F. DE E., B.O. 22 DE ENERO DE 1977)
 
-\-.41% para amortización de activos intangibles y de gastos y cargos diferidos;
+a). -.41% para amortización de activos intangibles y de gastos y cargos diferidos;
 
 (F. DE E., B.O. 22 DE ENERO DE 1977)
 
-\-.25% para depreciación de edificios y construcciones;
+b). -.25% para depreciación de edificios y construcciones;
 
 (F. DE E., B.O. 22 DE ENERO DE 1977)
 
-\-.83% para depreciación de inversiones en maquinaria, equipo y bienes muebles, no comprendidos en el inciso siguiente;
+c). -.83% para depreciación de inversiones en maquinaria, equipo y bienes muebles, no comprendidos en el inciso siguiente;
 
 (F. DE E., B.O. 22 DE ENERO DE 1977)
 
-\- 1.66% para depreciación de automóviles y otros equipos de transporte.
+d). - 1.66% para depreciación de automóviles y otros equipos de transporte.
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 1979*
 
@@ -2794,23 +2794,23 @@ Para efectos de este impuesto el ingreso se considera percibido en el Estado cua
 
 Son responsables solidarios de este impuesto, y deben retenerlo quienes efectúen pago, cuando quien realice las actividades comprendidas en el Artículo 236:
 
-No acredite estar registrado en la Tesorería General del Estado;
+I. No acredite estar registrado en la Tesorería General del Estado;
 
-No tenga residencia fija en el Estado; y
+II. No tenga residencia fija en el Estado; y
 
-Forme parte de agrupaciones profesionales, sociedades o asociaciones civiles y éstas o miembros de ellas que estén domiciliadas fuera del Estado. En este caso la retención deberá efectuarse sobre el total de la remuneración.
+III. Forme parte de agrupaciones profesionales, sociedades o asociaciones civiles y éstas o miembros de ellas que estén domiciliadas fuera del Estado. En este caso la retención deberá efectuarse sobre el total de la remuneración.
 
 ###### Artículo 241.
 
 No causan este impuesto:
 
-Las remuneraciones que perciban los técnicos extranjeros contratados por la Federación, el Estado de Sonora o por los Municipios; y
+I. Las remuneraciones que perciban los técnicos extranjeros contratados por la Federación, el Estado de Sonora o por los Municipios; y
 
-(DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
+II. (DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
 
 *ADICIONADA, B.O. 29 DE DICIEMBRE DE 1983*
 
-Las percepciones que se encuentren gravadas con el Impuesto al Valor Agregado.
+III. Las percepciones que se encuentren gravadas con el Impuesto al Valor Agregado.
 
 ###### Artículo 242.
 
@@ -2830,29 +2830,29 @@ En los casos a que se refiere el Artículo 240, los responsables solidarios debe
 
 Son obligaciones de los sujetos de este impuesto:
 
-Empadronarse, declarar y pagar el impuesto;
+I. Empadronarse, declarar y pagar el impuesto;
 
-Llevar los libros y expedir los documentos que establezcan las disposiciones fiscales Federales que les sean aplicables; y
+II. Llevar los libros y expedir los documentos que establezcan las disposiciones fiscales Federales que les sean aplicables; y
 
-Las demás que dispongan las leyes.
+III. Las demás que dispongan las leyes.
 
 ###### Artículo 245.
 
 La Tesorería General del Estado podrá determinar estimativamente el ingreso gravable de los sujetos de este impuesto, en los siguientes casos:
 
-Cuando no se encuentren empadronados;
+I. Cuando no se encuentren empadronados;
 
-Cuando no se presenten declaraciones;
+II. Cuando no se presenten declaraciones;
 
-Cuando no se lleven o no exhiban a requerimiento de la autoridad competente, los libros y documentos que están obligados a llevar;
+III. Cuando no se lleven o no exhiban a requerimiento de la autoridad competente, los libros y documentos que están obligados a llevar;
 
-Cuando los libros de contabilidad se encuentren en blanco, o atrazados (sic), o no expidan los documentos que establecen las Leyes Fiscales Federales que les sean aplicables;
+IV. Cuando los libros de contabilidad se encuentren en blanco, o atrazados (sic), o no expidan los documentos que establecen las Leyes Fiscales Federales que les sean aplicables;
 
-Cuando se opongan u obstaculicen la iniciación o desarrollo de una visita domiciliaria ordenada por la Tesorería General del Estado;
+V. Cuando se opongan u obstaculicen la iniciación o desarrollo de una visita domiciliaria ordenada por la Tesorería General del Estado;
 
 *ADICIONADA, B.O. 31 DE DICIEMBRE DE 1979*
 
-Cuando de las revisiones hechas a sus declaraciones, se encuentren omisiones superiores a un 3% de lo declarado.
+VI. Cuando de las revisiones hechas a sus declaraciones, se encuentren omisiones superiores a un 3% de lo declarado.
 
 #### Capítulo Séptimo · Del Impuesto para el Sostenimiento de las Universidades de Sonora
 
@@ -2862,9 +2862,9 @@ Es objeto de este impuesto:
 
 *REFORMADA, B.O. 12 DE DICIEMBRE DE 2025*
 
-La realización de los pagos por concepto de ingresos previstos en la Ley de Ingresos del Estado; y
+I. La realización de los pagos por concepto de ingresos previstos en la Ley de Ingresos del Estado; y
 
-(DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
+II. (DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
 
 ###### Artículo 247.
 
@@ -2874,9 +2874,9 @@ Son sujetos del impuesto, quienes realicen los pagos a que se refiere el Artícu
 
 Es base del impuesto:
 
-En la situación prevista en la fracción I del Artículo 246, el monto total; y
+I. En la situación prevista en la fracción I del Artículo 246, el monto total; y
 
-(DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
+II. (DEROGADA, B.O. 31 DE DICIEMBRE DE 1979)
 
 ###### Artículo 249.
 
@@ -2892,31 +2892,31 @@ El entero del impuesto se hará en el momento en que se realicen los pagos objet
 
 No causan este impuesto la realización de pagos por:
 
-Multas;
+I. Multas;
 
-Reintegros;
+II. Reintegros;
 
-Recargos y gastos de ejecución;
+III. Recargos y gastos de ejecución;
 
-Registro de escrituras bancarias relativas a créditos hipotecarios, refaccionarios o de habilitación o avío;
+IV. Registro de escrituras bancarias relativas a créditos hipotecarios, refaccionarios o de habilitación o avío;
 
-Adquisición de bienes muebles e inmuebles del Estado;
+V. Adquisición de bienes muebles e inmuebles del Estado;
 
-Conceptos sujetos a Leyes especiales en las que se disponga que no lo causan, así como los que por disposición constitucional sean de competencia Federal;
+VI. Conceptos sujetos a Leyes especiales en las que se disponga que no lo causan, así como los que por disposición constitucional sean de competencia Federal;
 
 *REFORMADA, B.O. 18 DE DICIEMBRE DE 2003*
 
-Contribuciones para obras públicas;
+VII. Contribuciones para obras públicas;
 
-Impuesto a la prestación de servicios bajo la Dirección y dependencia de un tercero;
+VIII. Impuesto a la prestación de servicios bajo la Dirección y dependencia de un tercero;
 
 *REFORMADA, B.O. 27 DE SEPTIEMBRE DE 2018*
 
-Impuesto sobre traslación de dominio de bienes muebles, en los supuestos a que se refiere el artículo 189, último párrafo de este ordenamiento y por el pago de los derechos a que se refiere el artículo 298, fracción I de esta Ley, que realicen las personas adultas de 60 años o más edad, las que tengan el carácter de pensionados o jubilados o las que prestan sus servicios como socorristas de Cruz Roja Mexicana I. A. P., en cualquiera de las Delegaciones o Bases en el Estado de Sonora, con una antigüedad de, por lo menos, cuatro años; o que preste sus servicios como bombero o voluntario en cualquiera de los 72 municipios del Estado de Sonora, con una antigüedad de, por lo menos, cuatro años,
+IX. Impuesto sobre traslación de dominio de bienes muebles, en los supuestos a que se refiere el artículo 189, último párrafo de este ordenamiento y por el pago de los derechos a que se refiere el artículo 298, fracción I de esta Ley, que realicen las personas adultas de 60 años o más edad, las que tengan el carácter de pensionados o jubilados o las que prestan sus servicios como socorristas de Cruz Roja Mexicana I. A. P., en cualquiera de las Delegaciones o Bases en el Estado de Sonora, con una antigüedad de, por lo menos, cuatro años; o que preste sus servicios como bombero o voluntario en cualquiera de los 72 municipios del Estado de Sonora, con una antigüedad de, por lo menos, cuatro años,
 
 *ADICIONADA, B.O. 31 DE DICIEMBRE DE 2009*
 
-Impuesto Sobre Traslación de Dominio de Bienes Muebles y derechos por expedición, canje o revalidación de placas de transporte privado, por expedición de licencias para conducir, por servicios que presta el Registro Público de la Propiedad y en general por la legalización de firmas, expedición de certificados y certificaciones, que realicen las personas con discapacidad permanente. Para acreditar la calidad de persona con discapacidad permanente, deberá exhibirse al momento del pago del impuesto o derecho correspondiente, la credencial expedida por los Consejos Estatal o Municipales, para la integración de las personas con discapacidad.
+X. Impuesto Sobre Traslación de Dominio de Bienes Muebles y derechos por expedición, canje o revalidación de placas de transporte privado, por expedición de licencias para conducir, por servicios que presta el Registro Público de la Propiedad y en general por la legalización de firmas, expedición de certificados y certificaciones, que realicen las personas con discapacidad permanente. Para acreditar la calidad de persona con discapacidad permanente, deberá exhibirse al momento del pago del impuesto o derecho correspondiente, la credencial expedida por los Consejos Estatal o Municipales, para la integración de las personas con discapacidad.
 
 ###### Artículo 252.
 
@@ -2936,9 +2936,9 @@ La Secretaría de Hacienda descontará de los recursos que se obtengan por conce
 
 Son sujetos de las contribuciones:
 
-Para obras públicas, los propietarios de los predios beneficiados con las obras;
+I. Para obras públicas, los propietarios de los predios beneficiados con las obras;
 
-Para servicios públicos, las personas que con ellos sean beneficiados.
+II. Para servicios públicos, las personas que con ellos sean beneficiados.
 
 El poseedor será sujeto de la contribución, cuando el predio no tenga propietario, cuando el propietario no esté definido o cuando el propietario se obligue a transmitir el dominio del inmueble, dando desde luego su posesión.
 
@@ -2952,39 +2952,39 @@ Cuando se trate de edificios, sujetos al régimen de propiedad en condominio, di
 
 Quedan exentos de la obligación de pagar las contribuciones para obras públicas:
 
-El Gobierno Federal, el Estado de Sonora y los Municipios;
+I. El Gobierno Federal, el Estado de Sonora y los Municipios;
 
-La asistencia pública, las instituciones de beneficencia privada y la Universidad de Sonora;
+II. La asistencia pública, las instituciones de beneficencia privada y la Universidad de Sonora;
 
-Las misiones diplomáticas consulares;
+III. Las misiones diplomáticas consulares;
 
-El Instituto Mexicano del Seguro Social; y
+IV. El Instituto Mexicano del Seguro Social; y
 
-Las instituciones de Derecho Público que no tengan por objeto la explotación de actividades mercantiles o industriales.
+V. Las instituciones de Derecho Público que no tengan por objeto la explotación de actividades mercantiles o industriales.
 
 ###### Artículo 255.
 
 Tienen derecho a una reducción en la contribución para obras públicas:
 
-Los propietarios de inmuebles que legalmente hubieren sido catalogados o declarados monumentos. Para calcular la reducción se observarán las siguientes reglas:
+I. Los propietarios de inmuebles que legalmente hubieren sido catalogados o declarados monumentos. Para calcular la reducción se observarán las siguientes reglas:
 
 1.- Los edificios declarados monumentos o catalogados por su planta o patio, se considerarán con una reducción del 50% del área homogénea de la parte catalogada o declarada monumento;
 
 2.- Los edificios no comprendidos en el inciso anterior que estén catalogados por poseer detalles arquitectónicos o artísticos que deban conservarse, se considerarán con una reducción del 10% de su área homogénea;
 
-Los propietarios o poseedores de predios ubicados en colonias reconocidas oficialmente como proletarias, tendrán derecho a una reducción del 20% del importe de la cuota que les corresponda.
+II. Los propietarios o poseedores de predios ubicados en colonias reconocidas oficialmente como proletarias, tendrán derecho a una reducción del 20% del importe de la cuota que les corresponda.
 
 ###### Artículo 256.
 
 El Ejecutivo del Estado y el Organismo que señala la Ley Especial relativa determinará:
 
-El costo total de la obra;
+I. El costo total de la obra;
 
-Si los sujetos de la contribución deben cubrir el costo total o sólo parte de éste;
+II. Si los sujetos de la contribución deben cubrir el costo total o sólo parte de éste;
 
-La Cuota que debe cubrir cada causante; y
+III. La Cuota que debe cubrir cada causante; y
 
-El plazo para el pago. Este plazo empezará a correr desde el día siguiente a la fecha en que se notifique al contribuyente la terminación de la obra.
+IV. El plazo para el pago. Este plazo empezará a correr desde el día siguiente a la fecha en que se notifique al contribuyente la terminación de la obra.
 
 ###### Artículo 257.
 
@@ -2994,35 +2994,35 @@ El total de las cantidades recaudadas por concepto de contribuciones para obras 
 
 El costo de una obra de planificación comprenderá todas las erogaciones que deban hacerse para su realización. Estas erogaciones incluirán:
 
-Honorarios de asesores técnicos;
+I. Honorarios de asesores técnicos;
 
-Gastos que demanden los estudios preliminares, levantamientos de plano y proyectos;
+II. Gastos que demanden los estudios preliminares, levantamientos de plano y proyectos;
 
-Gastos Topográficos y de valuación;
+III. Gastos Topográficos y de valuación;
 
-Importe de maquetas;
+IV. Importe de maquetas;
 
-Precio de la superficie de terreno que sea necesario adquirir o expropiar para la ejecución de la obra;
+V. Precio de la superficie de terreno que sea necesario adquirir o expropiar para la ejecución de la obra;
 
-Valor de las construcciones que deberán demolerse para ejecutar la obra;
+VI. Valor de las construcciones que deberán demolerse para ejecutar la obra;
 
-Pago de indemnizaciones diversas;
+VII. Pago de indemnizaciones diversas;
 
-Gastos generales para la ejecución de la obra; y
+VIII. Gastos generales para la ejecución de la obra; y
 
-Cualquier otro gasto necesario.
+IX. Cualquier otro gasto necesario.
 
 ###### Artículo 259.
 
 Del costo de la obra de planificación se deducirán:
 
-El precio en que se estimen se venderán las fracciones de predios adquiridos que no se utilicen para la obra;
+I. El precio en que se estimen se venderán las fracciones de predios adquiridos que no se utilicen para la obra;
 
-El precio en que se estimen se venderán las superficies de vía pública que se retirarán del servicio con motivo de la ejecución de la obra;
+II. El precio en que se estimen se venderán las superficies de vía pública que se retirarán del servicio con motivo de la ejecución de la obra;
 
-El precio en que se estime se venderán los terrenos que se ganen a los cauces o lechos de los ríos, vasos, etc., y
+III. El precio en que se estime se venderán los terrenos que se ganen a los cauces o lechos de los ríos, vasos, etc., y
 
-Las aportaciones voluntarias de particulares o de entidades públicas, destinadas a la ejecución de la obra.
+IV. Las aportaciones voluntarias de particulares o de entidades públicas, destinadas a la ejecución de la obra.
 
 ###### Artículo 260.
 
@@ -3032,41 +3032,41 @@ Para estimar el precio en que se venderán las fracciones de predios que no se u
 
 Queda facultado el ejecutivo del Estado o el Organismo que señale la Ley especial relativa, para celebrar convenio con las organizaciones representativas de contribuyentes para determinar:
 
-La parte del costo de la obra que deben cubrir los particulares; y
+I. La parte del costo de la obra que deben cubrir los particulares; y
 
-La forma de hacer la determinación de las cuotas individuales.
+II. La forma de hacer la determinación de las cuotas individuales.
 
 ###### Artículo 262.
 
 La cuota a cargo de cada causante será determinada teniendo en cuenta:
 
-Si la contribución es para obras públicas:
+I. Si la contribución es para obras públicas:
 
-\- El beneficio directo que reciba el predio con la mejora; y
+a). - El beneficio directo que reciba el predio con la mejora; y
 
-\- El beneficio indirecto, en su caso;
+b). - El beneficio indirecto, en su caso;
 
-Si la contribución es para servicios públicos, será general y equitativa.
+II. Si la contribución es para servicios públicos, será general y equitativa.
 
 ###### Artículo 263.
 
 Determinado el costo total de la obra, la cantidad que deben cubrir los contribuyentes y la cuota que cada uno debe pagar, la Tesorería General del Estado o la Oficina Receptora correspondiente notificará a cada uno de los causantes lo siguiente:
 
-Una breve descripción de la obra pública relativa;
+I. Una breve descripción de la obra pública relativa;
 
-Determinación de los predios que reciben beneficio directo y cuales lo reciben indirecto;
+II. Determinación de los predios que reciben beneficio directo y cuales lo reciben indirecto;
 
-La ubicación del predio del causante;
+III. La ubicación del predio del causante;
 
-Cual es el costo total de la obra;
+IV. Cual es el costo total de la obra;
 
-La cantidad total que deben aportar los contribuyentes;
+V. La cantidad total que deben aportar los contribuyentes;
 
-La cantidad que le corresponde pagar individualmente;
+VI. La cantidad que le corresponde pagar individualmente;
 
-Término en que debe hacerse el pago y si es al contado o en parcialidades; y
+VII. Término en que debe hacerse el pago y si es al contado o en parcialidades; y
 
-Que la obra ha quedado terminada. Esta notificación se hará dentro del plazo de treinta días siguientes a la terminación de la obra.
+VIII. Que la obra ha quedado terminada. Esta notificación se hará dentro del plazo de treinta días siguientes a la terminación de la obra.
 
 ###### Artículo 264.
 
@@ -3096,7 +3096,7 @@ Los Notarios, Corredores y Funcionarios autorizados para dar fe pública, no aut
 
 Se pueden establecer contribuciones para las siguientes obras y servicios públicos:
 
-Obras de planificación, que comprende:
+I. Obras de planificación, que comprende:
 
 1.- La rectificación, ampliación, prolongación, alineamiento y mejoramiento de las vías públicas existentes.
 
@@ -3110,27 +3110,27 @@ Obras de planificación, que comprende:
 
 6.- La construcción y reconstrucción de:
 
-\- Atarjeas;
+a). - Atarjeas;
 
-\- Tuberías de distribución de aguas potables;
+b). - Tuberías de distribución de aguas potables;
 
-\- Pavimentos;
+c). - Pavimentos;
 
-\- Banquetas; y
+d). - Banquetas; y
 
-\- Alumbrado público ornamental.
+e). - Alumbrado público ornamental.
 
-Construcción de mercados, escuelas, rastros y otros edificios de utilidad pública;
+II. Construcción de mercados, escuelas, rastros y otros edificios de utilidad pública;
 
-Construcciones de carreteras;
+III. Construcciones de carreteras;
 
-Para el Fomento y Defensa de la Ganadería;
+IV. Para el Fomento y Defensa de la Ganadería;
 
 *REFORMADA, B.O. 30 DE DICIEMBRE DE 2021*
 
-Para el Consejo Estatal de Concertación para la Obra Pública; y
+V. Para el Consejo Estatal de Concertación para la Obra Pública; y
 
-Las demás contribuciones que señale la Ley de Ingresos o las leyes especiales que al efecto se expidan.
+VI. Las demás contribuciones que señale la Ley de Ingresos o las leyes especiales que al efecto se expidan.
 
 ###### Artículo 271.
 
@@ -3140,21 +3140,21 @@ En los casos de las fracciones I inciso 1 a 5, II, III, IV y V del Artículo ant
 
 Para que exista la obligación de pagar la contribución a que se refiere el inciso 6 de la Fracción I del Artículo 270, se requiere que los predios se encuentren en las siguientes circunstancias:
 
-Tener frente a la calle donde se hubieren ejecutado las obras; y
+I. Tener frente a la calle donde se hubieren ejecutado las obras; y
 
-Tener acceso a la calle en que se hubieren ejecutado las obras, en virtud de alguna servidumbre de paso, si son interiores.
+II. Tener acceso a la calle en que se hubieren ejecutado las obras, en virtud de alguna servidumbre de paso, si son interiores.
 
 ###### Artículo 273.
 
 Tratándose de las obras para atarjeas y tuberías de distribución de aguas potables, la determinación de las cuotas individuales se hará de acuerdo con las siguientes reglas:
 
-Si es una sola tubería y va por el eje de la calle, se considerarán beneficiadas ambas aceras, y la cuota señalada por metro lineal se dividirá por partes iguales entre los predios con frente a uno y a otro lado de la calle;
+I. Si es una sola tubería y va por el eje de la calle, se considerarán beneficiadas ambas aceras, y la cuota señalada por metro lineal se dividirá por partes iguales entre los predios con frente a uno y a otro lado de la calle;
 
-Si es una sola tubería instalada a uno de los lados de la calle y únicamente presta servicios a los predios de la acera más cercana, la cuota se cobrará a dichos predios.
+II. Si es una sola tubería instalada a uno de los lados de la calle y únicamente presta servicios a los predios de la acera más cercana, la cuota se cobrará a dichos predios.
 
 Si la misma tubería beneficia a los predios de la otra acera, la cuota se dividirá por mitad entre los predios con frente a cada lado de la calle; y
 
-Si son dos o más las tuberías y se instalan a ambos lados del arroyo, por el eje de la calle se considerarán beneficiadas ambas aceras y por los predios con frente a uno y otro lado de la calle se cobrarán íntegras las cuotas correspondientes.
+III. Si son dos o más las tuberías y se instalan a ambos lados del arroyo, por el eje de la calle se considerarán beneficiadas ambas aceras y por los predios con frente a uno y otro lado de la calle se cobrarán íntegras las cuotas correspondientes.
 
 ###### Artículo 274.
 
@@ -3166,11 +3166,11 @@ Todos los predios edificados, ubicados con frente a las calles por donde pasen t
 
 La contribución para las obras de pavimentación tanto de construcción como de reconstrucción, se causarán por metro cuadrado con las reglas siguientes:
 
-Si la pavimentación cubre la totalidad del ancho del arroyo, causarán la contribución los propietarios o poseedores de los predios ubicados en ambas aceras de la vía pública que se pavimente. Esta contribución se determinará multiplicando la cuota unitaria que corresponda, atendiendo a la clase de pavimento construido, por el número de metros lineales comprendidos desde la guarnición de la banqueta hasta el eje del arroyo, y el producto por el número de metros lineales del frente de cada predio. El producto así obtenido, será el monto de la contribución que se cubrirá por cada predio;
+I. Si la pavimentación cubre la totalidad del ancho del arroyo, causarán la contribución los propietarios o poseedores de los predios ubicados en ambas aceras de la vía pública que se pavimente. Esta contribución se determinará multiplicando la cuota unitaria que corresponda, atendiendo a la clase de pavimento construido, por el número de metros lineales comprendidos desde la guarnición de la banqueta hasta el eje del arroyo, y el producto por el número de metros lineales del frente de cada predio. El producto así obtenido, será el monto de la contribución que se cubrirá por cada predio;
 
-Si las obras de pavimentación únicamente cubren una faja cuyo ancho sea igual o menor a la cantidad del ancho del arroyo, sólo pagarán la contribución los propietarios poseedores de los predios situados sobre la acera más cercana a la parte del arroyo que se haya pavimentado. Esta contribución se determinará multiplicando la cuota unitaria que corresponda, atendiendo a la clase de pavimento construido, por la medida en metros lineales, del ancho de la faja pavimentada y el producto por el número de metros lineales del frente de cada predio. El producto que se obtenga en esa forma, será el monto de la contribución que debe cubrirse por cada predio; y
+II. Si las obras de pavimentación únicamente cubren una faja cuyo ancho sea igual o menor a la cantidad del ancho del arroyo, sólo pagarán la contribución los propietarios poseedores de los predios situados sobre la acera más cercana a la parte del arroyo que se haya pavimentado. Esta contribución se determinará multiplicando la cuota unitaria que corresponda, atendiendo a la clase de pavimento construido, por la medida en metros lineales, del ancho de la faja pavimentada y el producto por el número de metros lineales del frente de cada predio. El producto que se obtenga en esa forma, será el monto de la contribución que debe cubrirse por cada predio; y
 
-Si las obras de pavimentación cubren una faja que comprenda ambos lados del eje del arroyo, pero sin que abarque todo el ancho de éste, causarán la contribución los propietarios o poseedores de los predios situados en ambas aceras, proporcionalmente al ancho de la faja pavimentada, comprendida dentro de cada una de las mitades del arroyo. La contribución que corresponda por cada predio se determinará de acuerdo con la regla que establece la fracción anterior, aplicada separadamente a cada una de las fajas comprendidas a uno y a otro lado del eje del arroyo.
+III. Si las obras de pavimentación cubren una faja que comprenda ambos lados del eje del arroyo, pero sin que abarque todo el ancho de éste, causarán la contribución los propietarios o poseedores de los predios situados en ambas aceras, proporcionalmente al ancho de la faja pavimentada, comprendida dentro de cada una de las mitades del arroyo. La contribución que corresponda por cada predio se determinará de acuerdo con la regla que establece la fracción anterior, aplicada separadamente a cada una de las fajas comprendidas a uno y a otro lado del eje del arroyo.
 
 ###### Artículo 276.
 
@@ -3196,9 +3196,9 @@ Cuando por error en las medidas de los frentes de los predios, la determinación
 
 Para cubrir la cantidad correspondiente a los particulares por contribución para la construcción de carreteras, se procederá en la siguiente forma:
 
-Se establecerá una cuota sobre los productos agrícolas que, siguiéndose los procedimientos establecidos en el artículo 271 se obtengan en los predios cultivados; y
+I. Se establecerá una cuota sobre los productos agrícolas que, siguiéndose los procedimientos establecidos en el artículo 271 se obtengan en los predios cultivados; y
 
-Se fijará la cuota que corresponda a los predios no cultivados.
+II. Se fijará la cuota que corresponda a los predios no cultivados.
 
 ###### Artículo 281.
 
@@ -3212,17 +3212,17 @@ La cuota a cargo de los propietarios o poseedores de los predios no cultivados, 
 
 Para los efectos del presente título se considera:
 
-Atarjeas, las tuberías de saneamiento que se instalen en las vías públicas para que en ella sean conectados directamente los albañales de los predios, para el desalojo de aguas negras y fluviales;
+I. Atarjeas, las tuberías de saneamiento que se instalen en las vías públicas para que en ella sean conectados directamente los albañales de los predios, para el desalojo de aguas negras y fluviales;
 
-Tuberías de distribución de aguas potables, las que se instalen en las vías públicas para derivar de ellas las tomas domiciliarias que abastezcan a los predios;
+II. Tuberías de distribución de aguas potables, las que se instalen en las vías públicas para derivar de ellas las tomas domiciliarias que abastezcan a los predios;
 
-Arroyos, las partes de las vías públicas comprendidas entre las banquetas y que sirven para el tránsito de vehículos, incluyéndose los camellones;
+III. Arroyos, las partes de las vías públicas comprendidas entre las banquetas y que sirven para el tránsito de vehículos, incluyéndose los camellones;
 
-Andadores de banquetas, las fajas de estas que se encuentran pavimentadas para el tránsito de peatones;
+IV. Andadores de banquetas, las fajas de estas que se encuentran pavimentadas para el tránsito de peatones;
 
-Obras de construcción, las que se ejecutan por primera vez; y
+V. Obras de construcción, las que se ejecutan por primera vez; y
 
-Obras de reconstrucción, las que sustituyan total o parcialmente, a obras existentes con anterioridad.
+VI. Obras de reconstrucción, las que sustituyan total o parcialmente, a obras existentes con anterioridad.
 
 #### Capítulo Segundo · Contribuciones para el Sostenimiento del Comité De Fomento y Defensa de la Ganadería
 
@@ -3232,19 +3232,19 @@ A cargo de los ganaderos, se causaran las siguientes cuotas, que manejará el pr
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 1979*
 
-\- Para el fomento ganadero y para la campaña contra el abigeato en partes iguales, por cada operación traslativa de dominio y sacrificio de ganado bovino, por cabeza \$15.00
+a). - Para el fomento ganadero y para la campaña contra el abigeato en partes iguales, por cada operación traslativa de dominio y sacrificio de ganado bovino, por cabeza \$15.00
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 1979*
 
-\- En la operación traslativa de dominio y sacrificio de ganado caballar y mular, por cabeza \$10
+b). - En la operación traslativa de dominio y sacrificio de ganado caballar y mular, por cabeza \$10
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 1979*
 
-\- En la operación traslativa de dominio y sacrificio de ganado asnal y porcino, por cabeza \$5.00
+c). - En la operación traslativa de dominio y sacrificio de ganado asnal y porcino, por cabeza \$5.00
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 1979*
 
-\- En la operación traslativa de dominio y sacrificio de ganado caprino y ovino, por cabeza \$2.00
+d). - En la operación traslativa de dominio y sacrificio de ganado caprino y ovino, por cabeza \$2.00
 
 ###### Artículo 285.
 
@@ -3276,21 +3276,21 @@ Para beneficio del Consejo Estatal de Concertación para la Obra Pública, se ca
 
 En los impuestos que gravan los productos agrícolas, la contribución a que se refiere este Capítulo se aplicará como sigue:
 
-\- PRODUCCION AGRICOLA:
+A). - PRODUCCION AGRICOLA:
 
-\- Algodón en Hueso \$2.00 por tonelada
+a). - Algodón en Hueso \$2.00 por tonelada
 
-\- Trigo 1.00 por tonelada
+b). - Trigo 1.00 por tonelada
 
-\- Otros Productos 10% sobre el impuesto.
+c). - Otros Productos 10% sobre el impuesto.
 
-\- PRODUCCION INDUSTRIAL:
+B). - PRODUCCION INDUSTRIAL:
 
-\- (DEROGADO, B.O. 31 DE DICIEMBRE DE 1979)
+a). - (DEROGADO, B.O. 31 DE DICIEMBRE DE 1979)
 
-\- Harina de trigo \$1.20 Por tonelada
+b). - Harina de trigo \$1.20 Por tonelada
 
-\- (DEROGADO, B.O. 31 DE DICIEMBRE DE 1979)
+c). - (DEROGADO, B.O. 31 DE DICIEMBRE DE 1979)
 
 ###### Artículo 291.
 
@@ -3300,13 +3300,13 @@ No causará la contribución a que se refiere este Capítulo, los pagos que se r
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2012*
 
-Impuesto por la prestación de un servicio prestado bajo la dirección y dependencia de un tercero; impuesto al ejercicio de profesiones liberales, artísticas e innominadas e impuesto para el sostenimiento de las Universidades de Sonora ni las Contribuciones para el Fortalecimiento de la Infraestructura Educativa.
+I. Impuesto por la prestación de un servicio prestado bajo la dirección y dependencia de un tercero; impuesto al ejercicio de profesiones liberales, artísticas e innominadas e impuesto para el sostenimiento de las Universidades de Sonora ni las Contribuciones para el Fortalecimiento de la Infraestructura Educativa.
 
 *REFORMADA, B.O. 27 DE SEPTIEMBRE DE 2018*
 
-Impuesto sobre traslación de dominio de bienes muebles, en las operaciones a que se refiere el artículo 189, último párrafo y los derechos a que se refiere el artículo 298, fracción I de este ordenamiento, tratándose de personas adultas de 60 años o más edad o que tengan el carácter de pensionados o jubilados o las que prestan sus servicios como socorristas de Cruz Roja Mexicana l. A. P., en cualquiera de sus Delegaciones o Bases en el Estado de Sonora, con una antigüedad de, por lo menos, cuatro años, o que preste sus servicios como bombero o voluntario en cualquiera de los 72 municipios del Estado de Sonora, con una antigüedad de, por lo menos, cuatro años,
+II. Impuesto sobre traslación de dominio de bienes muebles, en las operaciones a que se refiere el artículo 189, último párrafo y los derechos a que se refiere el artículo 298, fracción I de este ordenamiento, tratándose de personas adultas de 60 años o más edad o que tengan el carácter de pensionados o jubilados o las que prestan sus servicios como socorristas de Cruz Roja Mexicana l. A. P., en cualquiera de sus Delegaciones o Bases en el Estado de Sonora, con una antigüedad de, por lo menos, cuatro años, o que preste sus servicios como bombero o voluntario en cualquiera de los 72 municipios del Estado de Sonora, con una antigüedad de, por lo menos, cuatro años,
 
-Impuesto Sobre Traslación de Dominio de Bienes Muebles y derechos por expedición, canje o revalidación de placas de transporte privado, por expedición de licencias para conducir, por servicios que presta el Registro Público de la Propiedad y en general por la legalización de firmas, expedición de certificados y certificaciones, que realicen las personas con discapacidad permanente. Para acreditar la calidad de persona con discapacidad permanente, deberá exhibirse al momento del pago del impuesto o derecho correspondiente, la credencial expedida por los Consejos Estatal o Municipales, para la integración de las personas con discapacidad.
+III. Impuesto Sobre Traslación de Dominio de Bienes Muebles y derechos por expedición, canje o revalidación de placas de transporte privado, por expedición de licencias para conducir, por servicios que presta el Registro Público de la Propiedad y en general por la legalización de firmas, expedición de certificados y certificaciones, que realicen las personas con discapacidad permanente. Para acreditar la calidad de persona con discapacidad permanente, deberá exhibirse al momento del pago del impuesto o derecho correspondiente, la credencial expedida por los Consejos Estatal o Municipales, para la integración de las personas con discapacidad.
 
 ###### Artículo 292.
 
@@ -3332,13 +3332,13 @@ Se causará una cuota adicional sobre los impuestos y derechos del Estado, equiv
 
 No causará la contribución a que se refiere este Capítulo, los pagos que se realicen por los siguientes conceptos:
 
-Impuesto por la prestación de un servicio prestado bajo la dirección y dependencia de un tercero; impuesto al ejercicio de profesiones liberales, artísticas e innominadas e impuesto para el sostenimiento de las Universidades de Sonora y las Contribuciones para el Consejo Estatal de Concertación para la Obra Pública.
+I. Impuesto por la prestación de un servicio prestado bajo la dirección y dependencia de un tercero; impuesto al ejercicio de profesiones liberales, artísticas e innominadas e impuesto para el sostenimiento de las Universidades de Sonora y las Contribuciones para el Consejo Estatal de Concertación para la Obra Pública.
 
 *REFORMADA, B.O. 27 DE SEPTIEMBRE DE 2018*
 
-Impuesto sobre traslación de dominio de bienes muebles, en las operaciones a que se refiere el artículo 189, último párrafo y los derechos a que se refiere el artículo 298, fracción I de este ordenamiento, tratándose de personas adultas de 60 años o más edad o que tengan el carácter de pensionados o jubilados o las que prestan sus servicios como socorristas de Cruz Roja Mexicana l. A. P., en cualquiera de sus Delegaciones o Bases en el Estado de Sonora, con una antigüedad de, por lo menos, cuatro años, o que preste sus servicios como bombero o voluntario en cualquiera de los 72 municipios del Estado de Sonora, con una antigüedad de, por lo menos, cuatro años,
+II. Impuesto sobre traslación de dominio de bienes muebles, en las operaciones a que se refiere el artículo 189, último párrafo y los derechos a que se refiere el artículo 298, fracción I de este ordenamiento, tratándose de personas adultas de 60 años o más edad o que tengan el carácter de pensionados o jubilados o las que prestan sus servicios como socorristas de Cruz Roja Mexicana l. A. P., en cualquiera de sus Delegaciones o Bases en el Estado de Sonora, con una antigüedad de, por lo menos, cuatro años, o que preste sus servicios como bombero o voluntario en cualquiera de los 72 municipios del Estado de Sonora, con una antigüedad de, por lo menos, cuatro años,
 
-Impuesto Sobre Traslación de Dominio de Bienes Muebles y derechos por expedición, canje o revalidación de placas de transporte privado, por expedición de licencias para conducir, por servicios que presta el Registro Público de la Propiedad y en general por la legalización de firmas, expedición de certificados y certificaciones, que realicen las personas con discapacidad permanente. Para acreditar la calidad de persona con discapacidad permanente, deberá exhibirse al momento del pago del impuesto o derecho correspondiente, la credencial expedida por los Consejos Estatal o Municipales, para la integración de las personas con discapacidad.
+III. Impuesto Sobre Traslación de Dominio de Bienes Muebles y derechos por expedición, canje o revalidación de placas de transporte privado, por expedición de licencias para conducir, por servicios que presta el Registro Público de la Propiedad y en general por la legalización de firmas, expedición de certificados y certificaciones, que realicen las personas con discapacidad permanente. Para acreditar la calidad de persona con discapacidad permanente, deberá exhibirse al momento del pago del impuesto o derecho correspondiente, la credencial expedida por los Consejos Estatal o Municipales, para la integración de las personas con discapacidad.
 
 ###### Artículo 292 Bis-2.
 
@@ -3364,15 +3364,15 @@ Para efectos del cobro de esta contribución, únicamente se aplicará a los sig
 
 *ADICIONADO, B.O. 14 DE DICIEMBRE DE 2015*
 
-Por expedición de placas de circulación.
+a) Por expedición de placas de circulación.
 
 *ADICIONADO, B.O. 14 DE DICIEMBRE DE 2015*
 
-Por revalidación de placas de circulación.
+b) Por revalidación de placas de circulación.
 
 *ADICIONADO, B.O. 14 DE DICIEMBRE DE 2015*
 
-Por expedición de licencias de conducir.
+c) Por expedición de licencias de conducir.
 
 ###### Artículo 292 Bis-4.
 
@@ -3414,15 +3414,15 @@ Para efectos del cobro de esta contribución, únicamente se aplicará a los sig
 
 *ADICIONADO, B.O. 8 DE MARZO DE 2018*
 
-\- Por expedición de placas de circulación;
+a). - Por expedición de placas de circulación;
 
 *ADICIONADO, B.O. 8 DE MARZO DE 2018*
 
-\- Por revalidación de placas de circulación; y
+b). - Por revalidación de placas de circulación; y
 
 *ADICIONADO, B.O. 8 DE MARZO DE 2018*
 
-\- Por expedición de licencias y permisos de conducir.
+c). - Por expedición de licencias y permisos de conducir.
 
 ###### Artículo 292 Bis-7.
 
@@ -3494,13 +3494,13 @@ El Fiduciario presentará al Instituto Superior de Auditoría y Fiscalización y
 
 Para beneficio de las actividades que enseguida se enumeran, se establecen las siguientes contribuciones:
 
-Para la investigación de nuevos pastos, suplementación de ganado y mejoría de pies de cría, por cabeza de ganado vacuno \$1.00;
+I. Para la investigación de nuevos pastos, suplementación de ganado y mejoría de pies de cría, por cabeza de ganado vacuno \$1.00;
 
 (F. DE E., B.O. 22 DE ENERO DE 1977)
 
-Para la creación de fondos que se destinen a la movilización o transporte de los trabajadores necesarios para la pizca de algodón; el regreso a los centros de contratación de los braceros autorizados por el Gobierno Federal; para el regreso de los trabajadores que sean movilizados por conducto y cuenta de las comisiones mixtas de control de pizcadores de algodón en las regiones agrícolas del Distrito de Riego del Río Mayo, del Río Yaqui, del Valle de Guaymas, de la Costa de Hermosillo, Altar, Pitiquito y Caborca, \$15.00 por tonelada de algodón en hueso; y
+II. Para la creación de fondos que se destinen a la movilización o transporte de los trabajadores necesarios para la pizca de algodón; el regreso a los centros de contratación de los braceros autorizados por el Gobierno Federal; para el regreso de los trabajadores que sean movilizados por conducto y cuenta de las comisiones mixtas de control de pizcadores de algodón en las regiones agrícolas del Distrito de Riego del Río Mayo, del Río Yaqui, del Valle de Guaymas, de la Costa de Hermosillo, Altar, Pitiquito y Caborca, \$15.00 por tonelada de algodón en hueso; y
 
-Para sufragar el costo de las obras de los distritos de riego del Río Mayo, Río Yaqui, Valle de Guaymas y Empalme, Costa de Hermosillo, Caborca, San Luis Río Colorado, Alamos y Altar-La Laguna-Oquitoa-Atil-Tubutama-Sáric, los propietarios o poseedores o detentados de terrenos agrícolas ubicados en cada uno de los municipios citados, quedarán sujeto al pago de las cuotas que señala la siguiente
+III. Para sufragar el costo de las obras de los distritos de riego del Río Mayo, Río Yaqui, Valle de Guaymas y Empalme, Costa de Hermosillo, Caborca, San Luis Río Colorado, Alamos y Altar-La Laguna-Oquitoa-Atil-Tubutama-Sáric, los propietarios o poseedores o detentados de terrenos agrícolas ubicados en cada uno de los municipios citados, quedarán sujeto al pago de las cuotas que señala la siguiente
 
 TARIFA:
 
@@ -3570,21 +3570,21 @@ Por cada tonelada que se produzca de pepino 20.00
 
 *REFORMADA, B.O. 14 DE JULIO DE 1980*
 
-Para el fomento de la Industria Pecuaria, por cabeza de ganado vacuno que se sacrifique o movilice fuera de la Entidad, 5 al millar sobre los precios que fije el Ejecutivo del Estado, para los efectos de la aplicación y determinación del Impuesto sobre Producción, Sacrificio y Tenencia de Ganado.
+IV. Para el fomento de la Industria Pecuaria, por cabeza de ganado vacuno que se sacrifique o movilice fuera de la Entidad, 5 al millar sobre los precios que fije el Ejecutivo del Estado, para los efectos de la aplicación y determinación del Impuesto sobre Producción, Sacrificio y Tenencia de Ganado.
 
 ###### Artículo 294.
 
 El importe de las contribuciones que señala el Artículo anterior se entregará, vía subsidios para que se empleen en los fines indicados, a los siguientes entes:
 
-Lo señalado en la fracción I al Centro de Investigación Pecuario del Estado de Sonora, A.C.;
+I. Lo señalado en la fracción I al Centro de Investigación Pecuario del Estado de Sonora, A.C.;
 
-Lo señalado en la fracción II, a la comisión Mixta de Control de Pizcadores de algodón de los distritos de Riego del Río Mayo, del Río Yaqui, del Valle de Guaymas, de la Costa de Hermosillo, Altar y Pitiquito-Caborca; y
+II. Lo señalado en la fracción II, a la comisión Mixta de Control de Pizcadores de algodón de los distritos de Riego del Río Mayo, del Río Yaqui, del Valle de Guaymas, de la Costa de Hermosillo, Altar y Pitiquito-Caborca; y
 
-Lo señalado en la fracción III, a los Comités locales de Caminos Vecinales a que alude el Decreto de 23 de Enero de 1975;
+III. Lo señalado en la fracción III, a los Comités locales de Caminos Vecinales a que alude el Decreto de 23 de Enero de 1975;
 
 (F. DE E., B.O. 22 DE ENERO DE 1977)
 
-Lo señalado en la fracción IV, a la Unión Ganadera Regional de Sonora.
+IV. Lo señalado en la fracción IV, a la Unión Ganadera Regional de Sonora.
 
 ###### Artículo 295.
 
@@ -3618,39 +3618,39 @@ l.- Cuando el solicitante del servicio acredite su calidad de jubilado, pensiona
 
 *REFORMADO, B.O. 14 DE DICIEMBRE DE 2015*
 
-\- Derechos por expedición, canje o revalidación de placas de transporte privado, para un solo vehículo de su propiedad; ésta reducción será efectiva en el derecho que corresponda al ejercicio fiscal en curso.
+a). - Derechos por expedición, canje o revalidación de placas de transporte privado, para un solo vehículo de su propiedad; ésta reducción será efectiva en el derecho que corresponda al ejercicio fiscal en curso.
 
 *REFORMADO, B.O. 14 DE DICIEMBRE DE 2015*
 
-\- Derechos por expedición o renovación de licencias para conducir.
+b). - Derechos por expedición o renovación de licencias para conducir.
 
 *REFORMADA, B.O. 17 DE DICIEMBRE DE 2007*
 
-\- Derechos por los servicios que presta el Registro Público de la Propiedad.
+c). - Derechos por los servicios que presta el Registro Público de la Propiedad.
 
 *REFORMADA, B.O. 17 DE DICIEMBRE DE 2007*
 
-\- En general por la legalización de firmas, expedición de certificados y certificaciones por cuyos servicios deban pagarse derechos en los términos de la presente Ley, y
+d). - En general por la legalización de firmas, expedición de certificados y certificaciones por cuyos servicios deban pagarse derechos en los términos de la presente Ley, y
 
 *REFORMADO, B.O. 26 DE DICIEMBRE DE 2008*
 
-\- Derechos por los servicios que presta la Dirección General del Boletín Oficial y Archivo del Estado.
+e). - Derechos por los servicios que presta la Dirección General del Boletín Oficial y Archivo del Estado.
 
 *REFORMADO PRIMER PÁRRAFO, B.O. 29 DE DICIEMBRE DE 2006*
 
-Para los efectos anteriores, se consideran jubilados, pensionados o persona adulta de 60 años o más edad, aquéllas que acrediten la calidad correspondiente mediante la documentación oficial expedida por las instituciones públicas que a continuación se señalan:
+II. Para los efectos anteriores, se consideran jubilados, pensionados o persona adulta de 60 años o más edad, aquéllas que acrediten la calidad correspondiente mediante la documentación oficial expedida por las instituciones públicas que a continuación se señalan:
 
-\- Instituto de Seguridad y Servicios Sociales para los Trabajadores del Estado de Sonora.
+a). - Instituto de Seguridad y Servicios Sociales para los Trabajadores del Estado de Sonora.
 
-\- Instituto de Seguridad y Servicios Sociales de los Trabajadores al Servicio del Estado.
+b). - Instituto de Seguridad y Servicios Sociales de los Trabajadores al Servicio del Estado.
 
-\- Instituto Mexicano del Seguro Social.
+c). - Instituto Mexicano del Seguro Social.
 
-\- Instituto de Seguridad y Servicios Sociales de las Fuerzas Armadas Mexicanas, de Petróleos Mexicanos, de la Comisión Federal de Electricidad y de Ferrocarriles Nacionales de México.
+d). - Instituto de Seguridad y Servicios Sociales de las Fuerzas Armadas Mexicanas, de Petróleos Mexicanos, de la Comisión Federal de Electricidad y de Ferrocarriles Nacionales de México.
 
-\- Instituto Nacional para las Personas Adultas Mayores, y
+e). - Instituto Nacional para las Personas Adultas Mayores, y
 
-\- Otras instituciones de seguridad social de la federación, estados o municipios que presten estos servicios.
+f). - Otras instituciones de seguridad social de la federación, estados o municipios que presten estos servicios.
 
 *REFORMADO, B.O. 29 DE DICIEMBRE DE 2006*
 
@@ -3658,11 +3658,11 @@ Las personas mayores de 60 años de edad que no cuenten con alguna identificaci�
 
 *ADICIONADA, B.O. 9 DE JUNIO DE 2016*
 
-Para los efectos anteriores, se consideran personas que prestan sus servicios como socorristas de Cruz Roja Mexicana I. A. P., en cualquiera de sus Delegaciones o Bases en el Estado de Sonora, aquellas que acrediten la calidad correspondiente mediante la documentación expedida por la Delegación Estatal de Cruz Roja Mexicana en el Estado de Sonora.
+III. Para los efectos anteriores, se consideran personas que prestan sus servicios como socorristas de Cruz Roja Mexicana I. A. P., en cualquiera de sus Delegaciones o Bases en el Estado de Sonora, aquellas que acrediten la calidad correspondiente mediante la documentación expedida por la Delegación Estatal de Cruz Roja Mexicana en el Estado de Sonora.
 
 *ADICIONADA, B.O. 27 DE SEPTIEMBRE DE 2018*
 
-Para los efectos anteriores se consideran bomberos y voluntarios en cualquiera de los 72 municipios del Estado, aquellos que acrediten tal calidad mediante documento expedido por el H. Ayuntamiento correspondiente del Estado de Sonora.
+IV. Para los efectos anteriores se consideran bomberos y voluntarios en cualquiera de los 72 municipios del Estado, aquellos que acrediten tal calidad mediante documento expedido por el H. Ayuntamiento correspondiente del Estado de Sonora.
 
 *ADICIONADO, B.O. 15 DE DICIEMBRE DE 2014*
 
@@ -3728,67 +3728,67 @@ Los servicios de expedición, cambio de domicilio, cambio de propietario, revali
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], B.O. 24 DE DICIEMBRE DE 2018*
 
-Por la expedición de licencias y cambio:
+I. Por la expedición de licencias y cambio:
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 2004*
 
-\- Fábrica. \$300,000.00
+a). - Fábrica. \$300,000.00
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 2004*
 
-\- Agencia distribuidora. \$300,000.00
+b). - Agencia distribuidora. \$300,000.00
 
 *REFORMADO, B.O. 6 DE AGOSTO DE 2012*
 
-\- Expendio. \$495,596.00
+c). - Expendio. \$495,596.00
 
 *REFORMADO, B.O. 6 DE AGOSTO DE 2012*
 
-\- Cantina. \$330.399.00
+d). - Cantina. \$330.399.00
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 2004*
 
-\- Restaurante. \$50,000.00
+e). - Restaurante. \$50,000.00
 
 *REFORMADO, B.O. 24 DE DICIEMBRE DE 2018*
 
-\- Restaurante con bar anexo o Cine VIP. \$199,800.00
+f). - Restaurante con bar anexo o Cine VIP. \$199,800.00
 
 *REFORMADO, B.O. 24 DE DICIEMBRE DE 2018*
 
-\- Tienda de autoservicio. \$352,976.00
+g). - Tienda de autoservicio. \$352,976.00
 
 *REFORMADO, B.O. 30 DE DICIEMBRE DE 2022*
 
-\- Tienda departamental \$473,539.00
+h). - Tienda departamental \$473,539.00
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 2004*
 
-\- Tienda de abarrotes. \$200,000.00
+i). - Tienda de abarrotes. \$200,000.00
 
 *REFORMADO, B.O. 30 DE DICIEMBRE DE 2022*
 
-\- Centro nocturno \$803,245.00
+j). - Centro nocturno \$803,245.00
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 2004*
 
-\- Centro de eventos o salón de baile. \$200,000.00
+k). - Centro de eventos o salón de baile. \$200,000.00
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 2004*
 
-\- Centro deportivo o recreativo. \$80,000.00
+l). - Centro deportivo o recreativo. \$80,000.00
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 2004*
 
-\- Hotel o motel. \$100,000.00
+m). - Hotel o motel. \$100,000.00
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 2004*
 
-\- Porteadora. \$30,000.00
+n). - Porteadora. \$30,000.00
 
 *REFORMADO [N. DE E. CON SUS NUMERALES], B.O. 30 DE DICIEMBRE DE 2022*
 
-\- Autorizaciones con fines determinados. Por día. \$3,199.00
+ñ). - Autorizaciones con fines determinados. Por día. \$3,199.00
 
 1\. Autorizaciones con fines determinados. Por día.
 
@@ -3800,21 +3800,21 @@ En eventos con más de dos mil asistentes. \$4,799.00
 
 *ADICIONADO, B.O. 6 DE AGOSTO DE 2012*
 
-\- Billar o boliche. \$263,049.00
+o). - Billar o boliche. \$263,049.00
 
 *REFORMADO, B.O. 30 DE DICIEMBRE DE 2022*
 
-\- Centro nocturno con espectáculos de baile semidesnudos de hombres y/o mujeres, mayores de edad. \$803,245.00
+p). - Centro nocturno con espectáculos de baile semidesnudos de hombres y/o mujeres, mayores de edad. \$803,245.00
 
-\- (DEROGADO, B.O. 19 DE DICIEMBRE DE 2013)
+q). - (DEROGADO, B.O. 19 DE DICIEMBRE DE 2013)
 
 *REFORMADO, B.O. 21 DE DICIEMBRE DE 2017*
 
-\- Fabrica y comercialización de producto regional típico. \$3,000.00
+r). - Fabrica y comercialización de producto regional típico. \$3,000.00
 
 *REFORMADO, B.O. 27 DE DICIEMBRE DE 2019*
 
-\- Fábrica de Cerveza Artesanal que se elabore por fabricantes sonoroneses (sic) que tengan su principal establecimiento en el territorio del Estado de Sonora, de acuerdo a la siguiente tabla:
+s). - Fábrica de Cerveza Artesanal que se elabore por fabricantes sonoroneses (sic) que tengan su principal establecimiento en el territorio del Estado de Sonora, de acuerdo a la siguiente tabla:
 
 Volumen Anual de Cuota Expedición Licencia
 
@@ -3830,31 +3830,31 @@ Hasta 2,000 10,000
 
 *ADICIONADO, B.O. 4 DE DICIEMBRE DE 2014*
 
-\- Restaurante Rural \$10,000.00
+t). - Restaurante Rural \$10,000.00
 
 *ADICIONADO, B.O. 4 DE DICIEMBRE DE 2014*
 
-\- Hoteles o Moteles Rurales \$20,000.00
+u). - Hoteles o Moteles Rurales \$20,000.00
 
 *ADICIONADO, B.O. 21 DE DICIEMBRE DE 2017*
 
-\- Fábricas de producto vitivinícolas y sus derivados \$115,000.00
+v). - Fábricas de producto vitivinícolas y sus derivados \$115,000.00
 
 *ADICIONADO, B.O. 7 DE JUNIO DE 2018*
 
-\- Auto Servicio de Productos Típicos Regionales \$3,000.00
+w). - Auto Servicio de Productos Típicos Regionales \$3,000.00
 
 *ADICIONADO, B.O. 7 DE JUNIO DE 2018*
 
-\- Porteadora de Producto Regional Típico y de Cerveza Artesanal de Fabricación \$3.000.00
+x). - Porteadora de Producto Regional Típico y de Cerveza Artesanal de Fabricación \$3.000.00
 
 *ADICIONADO, B.O. 27 DE DICIEMBRE DE 2019*
 
-\- Boutique de cerveza artesanal de productores que tengan su principal establecimiento fuera del territorio del Estado \$150,000.00
+y). - Boutique de cerveza artesanal de productores que tengan su principal establecimiento fuera del territorio del Estado \$150,000.00
 
 *ADICIONADO, B.O. 27 DE DICIEMBRE DE 2019*
 
-\- Sala de Degustación para la venta exclusiva de cerveza artesanal de productores que tengan su principal establecimiento fuera del territorio del Estado \$90,000.00
+z). - Sala de Degustación para la venta exclusiva de cerveza artesanal de productores que tengan su principal establecimiento fuera del territorio del Estado \$90,000.00
 
 *ADICIONADO, B.O. 24 DE DICIEMBRE DE 2020*
 
@@ -3890,31 +3890,31 @@ hh) Sala de degustación para la venta exclusiva de vino regional hecho en Sonor
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2004*
 
-Por la revalidación:
+II. Por la revalidación:
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Fábrica \$94,227.00
+a). - Fábrica \$94,227.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Fábrica y comercialización de producto regional típico \$6,285.00
+b). - Fábrica y comercialización de producto regional típico \$6,285.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Agencia distribuidora \$94,227.00
+c). - Agencia distribuidora \$94,227.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Expendio \$81,576.00
+d). - Expendio \$81,576.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Cantina \$40,790.00
+e). - Cantina \$40,790.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Restaurante con bar anexo o Cine VIP \$16,753.00
+f). - Restaurante con bar anexo o Cine VIP \$16,753.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
@@ -3922,49 +3922,49 @@ f bis).- Restaurante \$10,046.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Tienda de autoservicio \$51,497.00
+g). - Tienda de autoservicio \$51,497.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Tienda departamental \$95,376.00
+h). - Tienda departamental \$95,376.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Tienda de abarrotes \$10,046.00
+i). - Tienda de abarrotes \$10,046.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Centro nocturno \$104,885.00
+j). - Centro nocturno \$104,885.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Porteadora \$7,532.00
+k). - Porteadora \$7,532.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Centro de eventos o salón de baile \$36,644.00
+l). - Centro de eventos o salón de baile \$36,644.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Centro deportivo o recreativo \$20,941.00
+m). - Centro deportivo o recreativo \$20,941.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Hotel o motel \$20,941.00
+n). - Hotel o motel \$20,941.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Billar o boliche \$30,155.00
+ñ). - Billar o boliche \$30,155.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Centro nocturno con espectáculos de baile semidesnudos de hombres y/o mujeres, mayores de edad \$122,366.00
+o). - Centro nocturno con espectáculos de baile semidesnudos de hombres y/o mujeres, mayores de edad \$122,366.00
 
-\- (DEROGADO, B.O. 28 DE DICIEMBRE DE 2023)
+p). - (DEROGADO, B.O. 28 DE DICIEMBRE DE 2023)
 
 *REFORMADO [N. DE E. CON SU TABLA], B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Fábrica de Cerveza Artesanal que se elabore por fabricantes sonorenses que tengan su principal establecimiento en el territorio del Estado de Sonora, de acuerdo a la siguiente tabla:
+q). - Fábrica de Cerveza Artesanal que se elabore por fabricantes sonorenses que tengan su principal establecimiento en el territorio del Estado de Sonora, de acuerdo a la siguiente tabla:
 
 Volumen Anual en Hectolitros Revalidación
 
@@ -3978,39 +3978,39 @@ Hasta 2,000 17,249.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Restaurante Rural \$1,726.00
+r). - Restaurante Rural \$1,726.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Hoteles o Moteles Rurales \$3,450.00
+s). - Hoteles o Moteles Rurales \$3,450.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Auto Servicio de Productos Típicos Regionales \$4,597.00
+t). - Auto Servicio de Productos Típicos Regionales \$4,597.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Porteadora de Producto Regional Típico y de Cerveza Artesanal de Fabricación \$4,597.00
+u). - Porteadora de Producto Regional Típico y de Cerveza Artesanal de Fabricación \$4,597.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Fábricas de producto vitivinícolas y sus derivados \$14,629.00
+v). - Fábricas de producto vitivinícolas y sus derivados \$14,629.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Porteadora por aplicación \$1,650.00
+w). - Porteadora por aplicación \$1,650.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Centros de consumo \$6,188.00
+x). - Centros de consumo \$6,188.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Boutique de cerveza artesanal de productores que tengan su principal establecimiento fuera del territorio del Estado \$10,339.00
+y). - Boutique de cerveza artesanal de productores que tengan su principal establecimiento fuera del territorio del Estado \$10,339.00
 
 *REFORMADO, B.O. 28 DE DICIEMBRE DE 2023*
 
-\- Boutique de cerveza artesanal de productores que tengan su principal establecimiento dentro del territorio del Estado de Sonora. Exento
+z). - Boutique de cerveza artesanal de productores que tengan su principal establecimiento dentro del territorio del Estado de Sonora. Exento
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
@@ -4032,11 +4032,11 @@ ee).- Sala de degustación para la venta exclusiva de vino de productores que te
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2004*
 
-Por expedición de guías para porteadores. \$500.00
+III. Por expedición de guías para porteadores. \$500.00
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2004*
 
-Por cada certificación expedida por la Dirección General de Bebidas Alcohólicas. \$320.00
+IV. Por cada certificación expedida por la Dirección General de Bebidas Alcohólicas. \$320.00
 
 *ADICIONADO, B.O. 6 DE AGOSTO DE 2012*
 
@@ -4044,15 +4044,15 @@ Las copias certificadas de las licencias a que se refiere la fracción I del pre
 
 *REFORMADA, B.O. 29 DE DICIEMBRE DE 2005*
 
-Causarán los derechos establecidos en la fracción I de este artículo la prestación de los siguientes servicios:
+V. Causarán los derechos establecidos en la fracción I de este artículo la prestación de los siguientes servicios:
 
-\- Por la expedición de la licencia a favor del o de los herederos por fallecimiento del titular de la licencia respectiva.
+a). - Por la expedición de la licencia a favor del o de los herederos por fallecimiento del titular de la licencia respectiva.
 
-\- Por cambio de propietario sin que implique cambio de domicilio del establecimiento.
+b). - Por cambio de propietario sin que implique cambio de domicilio del establecimiento.
 
-\- Por cambio de domicilio sin que se realice cambio de propietario.
+c). - Por cambio de domicilio sin que se realice cambio de propietario.
 
-\- Por cualquier otra modificación previamente autorizada.
+d). - Por cualquier otra modificación previamente autorizada.
 
 La cuota que se determine de conformidad con esta fracción podrá reducirse hasta en un 75% de acuerdo al giro de que se trate. Asimismo en el supuesto previsto en el inciso b) de esta fracción, en los trámites respectivos, no se requerirá la presentación de la anuencia municipal.
 
@@ -4062,11 +4062,11 @@ Cuando en un solo trámite se realicen simultáneamente dos o más trámites, so
 
 *REFORMADA, B.O. 29 DE DICIEMBRE DE 2005*
 
-Por los servicios que a continuación se indican se causarán los siguientes derechos:
+VI. Por los servicios que a continuación se indican se causarán los siguientes derechos:
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 2012*
 
-\- Por ampliación provisional de horario, por hora, por día. \$3,000.00
+a). - Por ampliación provisional de horario, por hora, por día. \$3,000.00
 
 Tratándose de los giros a que se refieren las fracciones
 
@@ -4080,25 +4080,25 @@ Distribución, Almacenamiento, Transportación, Venta y Consumo de Bebidas con C
 
 *REFORMADO, B.O. 6 DE AGOSTO DE 2012*
 
-\- Por reposición de la licencia o permiso. \$ 2,408.00
+b). - Por reposición de la licencia o permiso. \$ 2,408.00
 
 *REFORMADO, B.O. 6 DE AGOSTO DE 2012*
 
-\- Por cambio de nombre del establecimiento sin que implique cambio de propietario. \$ 2,408.00
+c). - Por cambio de nombre del establecimiento sin que implique cambio de propietario. \$ 2,408.00
 
-\- (DEROGADO, B.O. 27 DE DICIEMBRE DE 2024)
+d). - (DEROGADO, B.O. 27 DE DICIEMBRE DE 2024)
 
 *ADICIONADO, B.O. 21 DE DICIEMBRE DE 2017*
 
-\- Por la autorización y registro de la documentación que se exhiba para acreditar el legal uso o aprovechamiento de un tercero de una licencia de alcoholes distinta al propietario. \$1,000.00
+e). - Por la autorización y registro de la documentación que se exhiba para acreditar el legal uso o aprovechamiento de un tercero de una licencia de alcoholes distinta al propietario. \$1,000.00
 
 *ADICIONADO, B.O. 24 DE DICIEMBRE DE 2018*
 
-\- Por cada omisión en el pago del derecho respecto al trámite de cambio de propietario de las licencias. \$7,293.00
+f). - Por cada omisión en el pago del derecho respecto al trámite de cambio de propietario de las licencias. \$7,293.00
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], B.O. 30 DE DICIEMBRE DE 2021*
 
-Durante el período correspondiente a los trámites administrativos relacionados con la obtención de la licencia de funcionamiento para la venta y consumo de bebidas con contenido alcohólico, a petición del solicitante y previa evaluación del expediente otorgado al ayuntamiento respectivo para obtener la anuencia municipal, así como carta correspondiente por parte del ayuntamiento con el estatus jurídico en que se encuentre el trámite, y demás motivos que la justifiquen, la Secretaría de Hacienda podrá expedir permisos provisionales, previo pago de los derechos correspondientes, hasta por tres meses renovable por el plazo solicitado inicialmente hasta por un año, tiempo máximo que contará el permisionario para regularizar su situación con el municipio y obtener la anuencia municipal para tramitar la licencia respectiva.
+VII. Durante el período correspondiente a los trámites administrativos relacionados con la obtención de la licencia de funcionamiento para la venta y consumo de bebidas con contenido alcohólico, a petición del solicitante y previa evaluación del expediente otorgado al ayuntamiento respectivo para obtener la anuencia municipal, así como carta correspondiente por parte del ayuntamiento con el estatus jurídico en que se encuentre el trámite, y demás motivos que la justifiquen, la Secretaría de Hacienda podrá expedir permisos provisionales, previo pago de los derechos correspondientes, hasta por tres meses renovable por el plazo solicitado inicialmente hasta por un año, tiempo máximo que contará el permisionario para regularizar su situación con el municipio y obtener la anuencia municipal para tramitar la licencia respectiva.
 
 La expedición de estos permisos provisionales causará derechos, a razón de un 12% por mes de la tarifa establecida en la fracción I del presente artículo, para el giro correspondiente a la licencia en trámite.
 
@@ -4108,81 +4108,81 @@ Después de cumplido el plazo de 1 año sin haber regularizado el trámite de la
 
 *ADICIONADA, B.O. 6 DE AGOSTO DE 2012*
 
-Por él canje de licencias, en el año fiscal que corresponda:
+VIII. Por él canje de licencias, en el año fiscal que corresponda:
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Fábrica \$91,394.00
+a). - Fábrica \$91,394.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Agencia distribuidora \$91,394.00
+b). - Agencia distribuidora \$91,394.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Expendio \$82,507.00
+c). - Expendio \$82,507.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Cantina \$41,720.00
+d). - Cantina \$41,720.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Restaurante \$10,986.00
+e). - Restaurante \$10,986.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Restaurante con bar anexo o Cine VIP \$17,016.00
+f). - Restaurante con bar anexo o Cine VIP \$17,016.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Tienda de autoservicio \$52,446.00
+g). - Tienda de autoservicio \$52,446.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\-Tienda departamental \$92,510.00
+h). -Tienda departamental \$92,510.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Tienda de abarrotes \$10,986.00
+i). - Tienda de abarrotes \$10,986.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Centro nocturno \$105,816.00
+j). - Centro nocturno \$105,816.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Centro de evento o salón de baile \$36,113.00
+k). - Centro de evento o salón de baile \$36,113.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Centro deportivo o recreativo \$21,036.00
+l). - Centro deportivo o recreativo \$21,036.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Hotel o motel \$21,036.00
+m). - Hotel o motel \$21,036.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Porteadora \$8,473.00
+n). - Porteadora \$8,473.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Fabrica y comercialización de producto Regional típico \$6,965.00
+ñ). - Fabrica y comercialización de producto Regional típico \$6,965.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Billar o boliche \$31,087.00
+o). - Billar o boliche \$31,087.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Centro nocturno con espectáculos de baile semidesnudos de hombres y/o mujeres, mayores de edad. \$123,298.00
+p). - Centro nocturno con espectáculos de baile semidesnudos de hombres y/o mujeres, mayores de edad. \$123,298.00
 
-\- (DEROGADO, B.O. 28 DE DICIEMBRE DE 2023)
+q). - (DEROGADO, B.O. 28 DE DICIEMBRE DE 2023)
 
 *REFORMADO [N. DE E. CON SU TABLA], B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Fábrica de Cerveza Artesanal que se elabore por fabricantes sonorenses que tengan su principal establecimiento en el territorio del Estado de Sonora, de acuerdo a la siguiente tabla:
+r). - Fábrica de Cerveza Artesanal que se elabore por fabricantes sonorenses que tengan su principal establecimiento en el territorio del Estado de Sonora, de acuerdo a la siguiente tabla:
 
 Volumen Anual en Hectolitros Canje
 
@@ -4196,35 +4196,35 @@ Hasta 2,000 \$17,581.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Restaurante Rural \$1,759.00
+s). - Restaurante Rural \$1,759.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Hoteles o Moteles Rurales \$3,517.00
+t). - Hoteles o Moteles Rurales \$3,517.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Fábricas de producto (sic) vitivinícolas y sus derivados \$14,629.00
+u). - Fábricas de producto (sic) vitivinícolas y sus derivados \$14,629.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Auto Servicio de Productos Típicos Regionales \$4,389.00
+v). - Auto Servicio de Productos Típicos Regionales \$4,389.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Porteadora de Producto Regional Típico y de Cerveza Artesanal de Fabricación \$4,389.00
+w). - Porteadora de Producto Regional Típico y de Cerveza Artesanal de Fabricación \$4,389.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Porteadora por aplicación \$1,650.00
+x). - Porteadora por aplicación \$1,650.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Centros de consumo \$6,188.00
+y). - Centros de consumo \$6,188.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Boutique de cerveza artesanal de productores que tengan su principal establecimiento fuera del territorio del Estado \$10,979.00
+z). - Boutique de cerveza artesanal de productores que tengan su principal establecimiento fuera del territorio del Estado \$10,979.00
 
 *REFORMADO, B.O. 28 DE DICIEMBRE DE 2023*
 
@@ -4250,7 +4250,7 @@ ff).- Sala de degustación para la venta exclusiva de vino de productores que te
 
 *ADICIONADA, B.O. 24 DE DICIEMBRE DE 2020*
 
-Los giros Centro de evento o salón de baile y Centro deportivo o recreativo, cuyas licencias se encuentren en áreas rurales con un núcleo de población inferior a 10,000 habitantes, causarán el derecho por el pago de revalidación y canje del 20 por ciento del costo por revalidación y canje de las licencias del mismo giro que se encuentren en núcleos de población superior a 10,000 habitantes.
+IX. Los giros Centro de evento o salón de baile y Centro deportivo o recreativo, cuyas licencias se encuentren en áreas rurales con un núcleo de población inferior a 10,000 habitantes, causarán el derecho por el pago de revalidación y canje del 20 por ciento del costo por revalidación y canje de las licencias del mismo giro que se encuentren en núcleos de población superior a 10,000 habitantes.
 
 *ADICIONADO, B.O. 6 DE AGOSTO DE 2012*
 
@@ -4298,29 +4298,29 @@ Cuando se lleven a cabo traspasos, cambios de propietarios o de razón social y 
 
 Los derechos por estos servicios se cubrirán conforme a las siguientes cuotas:
 
-Producción Ganadera:
+I. Producción Ganadera:
 
-\- Registro de productores, por cada uno \$50.00
+a). - Registro de productores, por cada uno \$50.00
 
-\- Títulos de marcas de herrar y señales de sangre, por cada título 100.00
+b). - Títulos de marcas de herrar y señales de sangre, por cada título 100.00
 
-\- Revalidación de Títulos de marcas de herrar y señales de sangre por cada año 30.00
+c). - Revalidación de Títulos de marcas de herrar y señales de sangre por cada año 30.00
 
-\- Revalidación de patentes de productor, por cada año 20.00
+d). - Revalidación de patentes de productor, por cada año 20.00
 
-\- Traspasos de títulos de marcas de herrar y señales de sangre, por cada traspaso 50.00
+e). - Traspasos de títulos de marcas de herrar y señales de sangre, por cada traspaso 50.00
 
 Los títulos y patentes a que se refieren los apartados c) y d) anteriores, se revalidarán los años terminados en 0 y en 5, conforme lo dispone el artículo 99 de la Ley de Ganadería del Estado vigente.
 
-Producción Apícola:
+II. Producción Apícola:
 
-\- Registro de marcas \$50.00
+a). - Registro de marcas \$50.00
 
-\- Revalidación de marcas 25.00
+b). - Revalidación de marcas 25.00
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 1992*
 
-Por clasificación de carnes a cargo de los engordadores o introductores, se cobrará por cada kilo de carne en canal:
+III. Por clasificación de carnes a cargo de los engordadores o introductores, se cobrará por cada kilo de carne en canal:
 
 Cuota aplicable Cuota aplicable a carne en canal a carne en canal producida fuera producida en el del Estado Estado de Sonora
 
@@ -4328,27 +4328,27 @@ N\$.030 N\$.020
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2004*
 
-Por la acreditación anual de expendios de carnes clasificadas. \$406.00
+IV. Por la acreditación anual de expendios de carnes clasificadas. \$406.00
 
-(DEROGADA, B.O. 2 DE ABRIL DE 2007)
+V. (DEROGADA, B.O. 2 DE ABRIL DE 2007)
 
-(DEROGADO, B.O. 2 DE ABRIL DE 2007)
+a) (DEROGADO, B.O. 2 DE ABRIL DE 2007)
 
-(DEROGADA, B.O. 2 DE ABRIL DE 2007)
+b) (DEROGADA, B.O. 2 DE ABRIL DE 2007)
 
-(DEROGADO, B.O. 2 DE ABRIL DE 2007)
+c) (DEROGADO, B.O. 2 DE ABRIL DE 2007)
 
-(DEROGADO, B.O. 2 DE ABRIL DE 2007)
+d) (DEROGADO, B.O. 2 DE ABRIL DE 2007)
 
-(DEROGADO, B.O. 2 DE ABRIL DE 2007)
+e) (DEROGADO, B.O. 2 DE ABRIL DE 2007)
 
-(DEROGADO, B.O. 2 DE ABRIL DE 2007)
+f) (DEROGADO, B.O. 2 DE ABRIL DE 2007)
 
-(DEROGADO, B.O. 2 DE ABRIL DE 2007)
+g) (DEROGADO, B.O. 2 DE ABRIL DE 2007)
 
-(DEROGADO, B.O. 2 DE ABRIL DE 2007)
+h) (DEROGADO, B.O. 2 DE ABRIL DE 2007)
 
-(DEROGADO, B.O. 2 DE ABRIL DE 2007)
+i) (DEROGADO, B.O. 2 DE ABRIL DE 2007)
 
 #### Capítulo Quinto · Servicios por Expedición, Inscripción y Registro de Títulos y por Autorización para ejercer cualquier Profesión o Especialidad
 
@@ -4384,13 +4384,13 @@ Los derechos por estos servicios se cobrarán conforme a las siguientes cuotas:
 
 1.- Por los servicios de expedición, reposición y revalidación anual de la cédula para acreditar la inscripción en el Registro Único de Personas Acreditadas (RUPA), a cargo de licitantes, proveedores y contratistas que participen en procedimientos de licitaciones y contrataciones en materia de obras públicas, adquisiciones y servicios, a petición del solicitante:
 
-Primera expedición Gratuito
+a) Primera expedición Gratuito
 
-Primera expedición con firma electrónica \$ 300.00
+b) Primera expedición con firma electrónica \$ 300.00
 
-Por reposición \$ 500.00
+c) Por reposición \$ 500.00
 
-Por revalidación anual \$ 200.00
+d) Por revalidación anual \$ 200.00
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], B.O. 27 DE DICIEMBRE DE 2024*
 
@@ -4398,19 +4398,19 @@ Por revalidación anual \$ 200.00
 
 *REFORMADO, B.O. 29 DE DICIEMBRE DE 2005*
 
-\- Expedición de copias certificadas de documentos por cada hoja. \$15.00
+a). - Expedición de copias certificadas de documentos por cada hoja. \$15.00
 
 *REFORMADO, B.O. 27 DE DICIEMBRE DE 2024*
 
-\- Dispositivo magnético \$100.00
+b). - Dispositivo magnético \$100.00
 
 *REFORMADO, B.O. 29 DE DICIEMBRE DE 2005*
 
-Por cada disco compacto. \$25.00
+c) Por cada disco compacto. \$25.00
 
 *REFORMADO, B.O. 27 DE DICIEMBRE DE 2024*
 
-\- Copia simple De la primera a la vigésima hoja, gratuito.
+d). - Copia simple De la primera a la vigésima hoja, gratuito.
 
 A partir de la vigésima primera hoja,
 
@@ -4418,11 +4418,11 @@ A partir de la vigésima primera hoja,
 
 *REFORMADO, B.O. 29 DE DICIEMBRE DE 2006*
 
-\- Por cada hoja impresa por medio de dispositivo informático. \$8.00
+e). - Por cada hoja impresa por medio de dispositivo informático. \$8.00
 
 *ADICIONADO, B.O. 29 DE DICIEMBRE DE 2006*
 
-Por reproducción de documentos De la primera a la mediante digitalización de imágenes vigésima hoja, GRATUITO.
+f) Por reproducción de documentos De la primera a la mediante digitalización de imágenes vigésima hoja, GRATUITO.
 
 y textos (scanner) A partir de la vigésima primera hoja, \$ 1.00, por cada hoja.
 
@@ -4430,9 +4430,9 @@ y textos (scanner) A partir de la vigésima primera hoja, \$ 1.00, por cada hoja
 
 3.- Por expedición de copias de expedientes y documentos de archivo, por cada hoja.
 
-\- Copia simple. \$20.00
+a). - Copia simple. \$20.00
 
-\- Copia certificada \$50.00
+b). - Copia certificada \$50.00
 
 4.- (DEROGADO, B.O. 31 DE DICIEMBRE DE 2004)
 
@@ -4454,9 +4454,9 @@ y textos (scanner) A partir de la vigésima primera hoja, \$ 1.00, por cada hoja
 
 *REFORMADO, B.O. 24 DE DICIEMBRE DE 2020*
 
-\- Por expedición de constancia de no adeudo fiscal o inscripción sin obligaciones en el Registro Estatal de Contribuyentes \$205.00
+a). - Por expedición de constancia de no adeudo fiscal o inscripción sin obligaciones en el Registro Estatal de Contribuyentes \$205.00
 
-\- (DEROGADO, B.O. 24 DE DICIEMBRE DE 2020)
+b). - (DEROGADO, B.O. 24 DE DICIEMBRE DE 2020)
 
 *REFORMADO, B.O. 24 DE DICIEMBRE DE 2020*
 
@@ -4466,45 +4466,45 @@ La constancia a que se refiere este numeral tendrá una vigencia de treinta día
 
 11.- Por los servicios relativos a la inscripción, autorización y revalidación o actualización de datos, así como por constancias de reposición, de conformidad con la Ley que Regula el Funcionamiento y Operación de Yunques y Recicladoras para el Estado de Sonora:
 
-\- Inscripción en el Registro Estatal de Gratuita
+a). - Inscripción en el Registro Estatal de Gratuita
 
 Yunques y Recicladoras:
 
-\- Por reposición de la constancia de inscripción en el Registro Estatal de
+b). - Por reposición de la constancia de inscripción en el Registro Estatal de
 
 Yunques y Recicladoras, a petición del solicitante: \$ 240.00
 
-\- Autorización para el establecimiento de yunques: Gratuita
+c). - Autorización para el establecimiento de yunques: Gratuita
 
-\- Autorización para el establecimiento de recicladoras: Gratuita
+d). - Autorización para el establecimiento de recicladoras: Gratuita
 
-\- Reposición de la constancia de autorización para el establecimiento de yunques, a petición del solicitante: \$ 240.00
+e). - Reposición de la constancia de autorización para el establecimiento de yunques, a petición del solicitante: \$ 240.00
 
-\- Reposición de la constancia de autorización para el establecimiento de recicladoras, a petición del solicitante: \$ 240.00
+f). - Reposición de la constancia de autorización para el establecimiento de recicladoras, a petición del solicitante: \$ 240.00
 
-\- Revalidación o actualización bianual de datos, a partir del año de inscripción, en los primeros cuatro meses del año que ocurra: Gratuita
+g). - Revalidación o actualización bianual de datos, a partir del año de inscripción, en los primeros cuatro meses del año que ocurra: Gratuita
 
-\- Reposición de la constancia de revalidación o actualización bianual de datos, a petición del solicitante: \$ 240.00
+h). - Reposición de la constancia de revalidación o actualización bianual de datos, a petición del solicitante: \$ 240.00
 
 *ADICIONADO, B.O. 31 DE DICIEMBRE DE 2009*
 
 12.- Por los servicios relativos a la inscripción, permiso de operación y revalidación trianual, así como por constancias de reposición, de conformidad con la Ley que determina las Bases de Operación de las Casas de Empeño del Estado de Sonora:
 
-\- Inscripción en el Registro Estatal de Casas de Empeño. Gratuita
+a). - Inscripción en el Registro Estatal de Casas de Empeño. Gratuita
 
-\- Por reposición de la constancia de inscripción en el Registro Estatal de Casas de Empeño, a petición del solicitante. \$ 244.00
+b). - Por reposición de la constancia de inscripción en el Registro Estatal de Casas de Empeño, a petición del solicitante. \$ 244.00
 
-\- Permiso de Operación de Casa de Empeño. Gratuita
+c). - Permiso de Operación de Casa de Empeño. Gratuita
 
-\- Reposición de la constancia de Permiso de Operación de Casa de Empeño, a petición del solicitante. \$ 244.00
+d). - Reposición de la constancia de Permiso de Operación de Casa de Empeño, a petición del solicitante. \$ 244.00
 
 *REFORMADO, B.O. 24 DE DICIEMBRE DE 2020*
 
-\- Revalidación trianual \$385.00
+e). - Revalidación trianual \$385.00
 
 La revalidación trianual será gratuita si se tramita durante los primeros cuatro meses del año de que se trate.
 
-\- Reposición de la constancia de revalidación trianual a petición del solicitante. \$ 244.00
+f). - Reposición de la constancia de revalidación trianual a petición del solicitante. \$ 244.00
 
 *ADICIONADO, B.O. 6 DE AGOSTO DE 2012*
 
@@ -4534,9 +4534,9 @@ Por hoja de los testimonios. \$117.50
 
 3.- Por expedición de copias de escrituras públicas, por cada hoja del libro o apéndice.
 
-\- Copia simple \$16.50
+a). - Copia simple \$16.50
 
-\- Copia certificada \$56.00
+b). - Copia certificada \$56.00
 
 *REFORMADO, B.O. 30 DE DICIEMBRE DE 2022*
 
@@ -4568,23 +4568,23 @@ Por hoja de los testimonios. \$117.50
 
 12.- Por la sola búsqueda y localización de información relativa a escrituras públicas y antecedentes notariales y brindar información al interesado sin que esto implique la expedición y cobro del documento correspondiente:
 
-\- Por notario y por cada año de búsqueda \$120.00
+a). - Por notario y por cada año de búsqueda \$120.00
 
 *REFORMADO [N. DE E. CON SUS INCISOS], B.O. 24 DE DICIEMBRE DE 2018*
 
 13.- Por los servicios urgentes a petición del usuario se causará un derecho adicional equivalente al 50% sobre la cantidad fijada únicamente para los servicios siguientes:
 
-\- Copia simple
+a). - Copia simple
 
-\- Copia certificada
-
-*ADICIONADO, B.O. 30 DE DICIEMBRE DE 2022*
-
-Testimonios
+b). - Copia certificada
 
 *ADICIONADO, B.O. 30 DE DICIEMBRE DE 2022*
 
-Informes de testamentos
+c) Testimonios
+
+*ADICIONADO, B.O. 30 DE DICIEMBRE DE 2022*
+
+d) Informes de testamentos
 
 *[N. DE E. PERTENECE AL NUMERAL 13, B.O. 24 DE DICIEMBRE DE 2018]*
 
@@ -4660,31 +4660,31 @@ Los derechos por estos servicios se cobrarán conforme a las siguientes cuotas:
 
 *REFORMADO, B.O. 18 DE DICIEMBRE DE 2003*
 
-Por palabra, en cada publicación en menos de una página. \$ 2.00
+I. Por palabra, en cada publicación en menos de una página. \$ 2.00
 
-Por cada página completa en cada publicación. N\$ 460.00
+II. Por cada página completa en cada publicación. N\$ 460.00
 
-Por suscripción anual del Boletín Oficial, sin entrega a domicilio. N\$ 670.00
+III. Por suscripción anual del Boletín Oficial, sin entrega a domicilio. N\$ 670.00
 
-(DEROGADA, B.O. 21 DE DICIEMBRE DE 2017)
+IV. (DEROGADA, B.O. 21 DE DICIEMBRE DE 2017)
 
 *REFORMADO, B.O. 18 DE DICIEMBRE DE 2003*
 
-Costo unitario por Boletín \$ 8.00
+V. Costo unitario por Boletín \$ 8.00
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], B.O. 21 DE DICIEMBRE DE 2017*
 
-Por reproducción del archivo digitalizado del Boletín Oficial del Estado:
+VI. Por reproducción del archivo digitalizado del Boletín Oficial del Estado:
 
-\- Por cada hoja N\$ 2.00
+a). - Por cada hoja N\$ 2.00
 
-\- Por certificación del Boletín Oficial. N\$ 10.00
+b). - Por certificación del Boletín Oficial. N\$ 10.00
 
-(DEROGADA, B.O. 21 DE DICIEMBRE DE 2017)
+VII. (DEROGADA, B.O. 21 DE DICIEMBRE DE 2017)
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], B.O. 27 DE DICIEMBRE DE 2024*
 
-Por Boletín Oficial que se adquiera en fecha posterior a su publicación hasta una antigüedad de 25 años. \$94.00
+VIII. Por Boletín Oficial que se adquiera en fecha posterior a su publicación hasta una antigüedad de 25 años. \$94.00
 
 *REFORMADO, B.O. 29 DE DICIEMBRE DE 2005*
 
@@ -4696,45 +4696,45 @@ Tratándose de publicación de los actos que por disposición de alguna ley deba
 
 2.- Por los demás servicios prestados por la Dirección General de Documentación y Archivo, como sigue:
 
-Por la certificación de firmas autógrafas de Constancias expedidas por centros educativos. N\$ 10.00
+I. Por la certificación de firmas autógrafas de Constancias expedidas por centros educativos. N\$ 10.00
 
-Por legalización de actas de nacimiento, matrimonio y defunción. N\$ 10.00
+II. Por legalización de actas de nacimiento, matrimonio y defunción. N\$ 10.00
 
-Por la certificación de firmas autógrafas que autoricen documentos públicos. N\$ 35.00
+III. Por la certificación de firmas autógrafas que autoricen documentos públicos. N\$ 35.00
 
-Por la legalización de certificados de estudios: primaria, secundaria, preparatoria y profesional, constancias de servicio social y actas de examen profesional. N\$ 15.00
+IV. Por la legalización de certificados de estudios: primaria, secundaria, preparatoria y profesional, constancias de servicio social y actas de examen profesional. N\$ 15.00
 
-Por la legalización de títulos profesionales. N\$ 40.00
+V. Por la legalización de títulos profesionales. N\$ 40.00
 
-Por la legalización de firmas de Notarios. N\$ 50.00
+VI. Por la legalización de firmas de Notarios. N\$ 50.00
 
-(DEROGADA, B.O. 31 DE DICIEMBRE DE 2004)
+VII. (DEROGADA, B.O. 31 DE DICIEMBRE DE 2004)
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2004*
 
-Por apostillar documentos públicos para presentarse en países firmantes de la Convención de La Haya. \$200.00
+VIII. Por apostillar documentos públicos para presentarse en países firmantes de la Convención de La Haya. \$200.00
 
 *ADICIONADA [N. DE E. REFORMADA], B.O. 21 DE DICIEMBRE DE 2017*
 
-Por reproducción de documentos digitalizados del Archivo histórico del Estado:
+IX. Por reproducción de documentos digitalizados del Archivo histórico del Estado:
 
 Por primera foja digitalizada \$290.00
 
 Por foja adicional del mismo volumen \$90.00
 
-Por la certificación de constancias y copias de expedientes y documentos del Archivo Histórico. N\$ 20.00
+X. Por la certificación de constancias y copias de expedientes y documentos del Archivo Histórico. N\$ 20.00
 
 *ADICIONADO, B.O. 18 DE DICIEMBRE DE 2003*
 
-Por la expedición de constancias del archivo administrativo de Servidores Públicos del Estado y copias de los documentos contenidos en el expediente, sin importar el número de documentos. \$ 50.00
+XI. Por la expedición de constancias del archivo administrativo de Servidores Públicos del Estado y copias de los documentos contenidos en el expediente, sin importar el número de documentos. \$ 50.00
 
 *REFORMADA, B.O. 24 DE DICIEMBRE DE 2018*
 
-Por reproducción a digital de formatos amplios, planos y/o mapas del Acervo Histórico. \$200.00
+XII. Por reproducción a digital de formatos amplios, planos y/o mapas del Acervo Histórico. \$200.00
 
 *ADICIONADA, B.O. 30 DE DICIEMBRE DE 2022*
 
-Por la certificación de constancias y copias de expedientes y documentos del archivo administrativo de servidores públicos del Estado \$114.00
+XIII. Por la certificación de constancias y copias de expedientes y documentos del archivo administrativo de servidores públicos del Estado \$114.00
 
 #### Capítulo Noveno · Servicios por Expedición de Placas de Vehículos, Revalidaciones, Licencias para Manejar y Permisos
 
@@ -4752,11 +4752,11 @@ Las placas tipo único para todos los vehículos, se clasifican en los siguiente
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Por expedición, la cual se realizará al momento de tramitar el alta del vehículo en el padrón vehicular estatal, debiendo recibir las placas correspondientes \$1,614.00
+a). - Por expedición, la cual se realizará al momento de tramitar el alta del vehículo en el padrón vehicular estatal, debiendo recibir las placas correspondientes \$1,614.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Por revalidación anual de placas \$1,065.00
+b). - Por revalidación anual de placas \$1,065.00
 
 Por la revalidación extemporánea se pagará un adicional sobre el gravamen anual, el incremento por pago extemporáneo no causará impuestos adicionales, quedando de la siguiente manera:
 
@@ -4770,7 +4770,7 @@ Por la revalidación extemporánea se pagará un adicional sobre el gravamen anu
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Por baja \$186.00
+c). - Por baja \$186.00
 
 *ADICIONADO [N. DE E. REFORMADO], B.O. 27 DE DICIEMBRE DE 2024*
 
@@ -4782,11 +4782,11 @@ Por los servicios a que se refieren los incisos a), b) y c) anteriores, tratánd
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Por expedición: \$1,614.00
+a). - Por expedición: \$1,614.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Por revalidación anual \$742.00
+b). - Por revalidación anual \$742.00
 
 Por la revalidación extemporánea se pagará un adicional sobre el gravamen anual, el incremento por pago extemporáneo no causará impuestos adicionales, quedando de la siguiente manera:
 
@@ -4800,7 +4800,7 @@ Por la revalidación extemporánea se pagará un adicional sobre el gravamen anu
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Por baja \$186.00
+c). - Por baja \$186.00
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], B.O. 28 DE DICIEMBRE DE 2023*
 
@@ -4816,23 +4816,23 @@ El pago de la tarjeta de circulación no causará contribuciones adicionales ni 
 
 5.- Por los servicios relativos a la verificación física y de los documentos del vehículo a dar de alta en el Registro Vehicular del Estado de Sonora:
 
-\- Por inscripción en el Registro. Gratuito
+a). - Por inscripción en el Registro. Gratuito
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Por la verificación y validación del Número de Identificación Vehicular, se cobrará \$289.00
+b). - Por la verificación y validación del Número de Identificación Vehicular, se cobrará \$289.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Por la verificación y validación de factura, se cobrará \$289.00
+c). - Por la verificación y validación de factura, se cobrará \$289.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Por validar la documentación aduanera que acredite la legal importación, estancia o tenencia, transporte o manejo en el país de los vehículos importados en definitiva \$955.00
+d). - Por validar la documentación aduanera que acredite la legal importación, estancia o tenencia, transporte o manejo en el país de los vehículos importados en definitiva \$955.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Por expedición de constancia de inscripción en el Registro Vehicular a solicitud del propietario o bien, de su representante legal, se cobrará \$192.00
+e). - Por expedición de constancia de inscripción en el Registro Vehicular a solicitud del propietario o bien, de su representante legal, se cobrará \$192.00
 
 *REFORMADO PRIMER PÁRRAFO, B.O. 12 DE DICIEMBRE DE 2025*
 
@@ -4890,13 +4890,13 @@ Los remolques y semiremolques de transporte privado o de servicio público deber
 
 Por la revalidación extemporánea de placas se pagará un adicional sobre el gravamen respectivo, el incremento por pago extemporáneo no causará impuestos adicionales, quedando de la siguiente manera:
 
-\- Hasta tres meses de su vencimiento, el 25% del gravamen anual.
+a). - Hasta tres meses de su vencimiento, el 25% del gravamen anual.
 
-\- Más de tres meses y hasta seis meses de su vencimiento, el 50% del gravamen anual.
+b). - Más de tres meses y hasta seis meses de su vencimiento, el 50% del gravamen anual.
 
-\- Más de seis meses y hasta nueve meses de su vencimiento, el 75% del gravamen anual.
+c). - Más de seis meses y hasta nueve meses de su vencimiento, el 75% del gravamen anual.
 
-\- Más de nueve meses de su vencimiento, el 100% del gravamen anual.
+d). - Más de nueve meses de su vencimiento, el 100% del gravamen anual.
 
 *REFORMADO, B.O. 19 DE DICIEMBRE DE 2013*
 
@@ -4950,7 +4950,7 @@ La expedición o renovación de licencias para conducir, así como los permisos 
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 2012*
 
-\- De automovilista de acuerdo a su vigencia, como sigue:
+a). - De automovilista de acuerdo a su vigencia, como sigue:
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
@@ -4976,7 +4976,7 @@ Por cinco años \$1,773.00
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 2012*
 
-\- De chofer de acuerdo a su vigencia, como sigue:
+b). - De chofer de acuerdo a su vigencia, como sigue:
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
@@ -4998,7 +4998,7 @@ Por cuatro años \$1,433.00
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 2012*
 
-\- De operador de servicio público de transporte de acuerdo a su vigencia, como sigue:
+c). - De operador de servicio público de transporte de acuerdo a su vigencia, como sigue:
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
@@ -5010,7 +5010,7 @@ Por tres años \$1,141.00
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 2012*
 
-\- De motociclista como sigue:
+d). - De motociclista como sigue:
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
@@ -5040,15 +5040,15 @@ Permanente \$1,090.00
 
 3.- Permisos
 
-\- (DEROGADO, B.O. 19 DE DICIEMBRE DE 2013)
+a). - (DEROGADO, B.O. 19 DE DICIEMBRE DE 2013)
 
-\- (DEROGADO, B.O. 19 DE DICIEMBRE DE 2013)
+b). - (DEROGADO, B.O. 19 DE DICIEMBRE DE 2013)
 
-\- (DEROGADO, B.O. 19 DE DICIEMBRE DE 2013)
+c). - (DEROGADO, B.O. 19 DE DICIEMBRE DE 2013)
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], B.O. 27 DE DICIEMBRE DE 2019*
 
-\- Por conducir vehículos de propulsión automotriz en los casos previstos en el artículo 39, inciso f de la Ley de Control Vehicular para el Estado de Sonora. En este supuesto se podrán otorgar permisos con vigencia de 1 año y 2 años.
+d). - Por conducir vehículos de propulsión automotriz en los casos previstos en el artículo 39, inciso f de la Ley de Control Vehicular para el Estado de Sonora. En este supuesto se podrán otorgar permisos con vigencia de 1 año y 2 años.
 
 (DEROGADO SEGUNDO PÁRRAFO DEL INCISO D), B.O. 31 DE DICIEMBRE DE 2012)
 
@@ -5104,13 +5104,13 @@ Los derechos por expedición de placas de motocicletas y motonetas, revalidació
 
 Por la revalidación extemporánea de placas se pagará un adicional sobre el gravamen respectivo, el incremento por pago extemporáneo no causará impuestos adicionales, quedando de la siguiente manera:
 
-\- Hasta tres meses de su vencimiento, el 25% del gravamen anual.
+a). - Hasta tres meses de su vencimiento, el 25% del gravamen anual.
 
-\- Más de tres meses y hasta seis meses de su vencimiento, el 50% del gravamen anual.
+b). - Más de tres meses y hasta seis meses de su vencimiento, el 50% del gravamen anual.
 
-\- Más de seis meses y hasta nueve meses de su vencimiento, el 75% del gravamen anual.
+c). - Más de seis meses y hasta nueve meses de su vencimiento, el 75% del gravamen anual.
 
-\- Más de nueve meses de su vencimiento, el 100% del gravamen anual.
+d). - Más de nueve meses de su vencimiento, el 100% del gravamen anual.
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
@@ -5190,27 +5190,27 @@ Los servicios que el Instituto de Movilidad y Transporte para el Estado de Sonor
 
 *REFORMADO, B.O. 29 DE DICIEMBRE DE 2006*
 
-De jurisdicción estatal o municipal:
+I. De jurisdicción estatal o municipal:
 
-\- Pasaje. \$3,4110.00
+a). - Pasaje. \$3,4110.00
 
 *ADICIONADO, B.O. 12 DE DICIEMBRE DE 2025*
 
 1.- Sistemas de Micromovilidad \$8,673.00
 
-\- Carga. \$1,861.00
+b). - Carga. \$1,861.00
 
-De jurisdicción municipal;
+II. De jurisdicción municipal;
 
-\- Pasaje. \$1,800.00
+a). - Pasaje. \$1,800.00
 
-\- Carga. \$1,450.00
+b). - Carga. \$1,450.00
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 2004*
 
 2.- Por revisión anual de las concesiones que amparan la explotación del servicio público de transporte concesionado, de jurisdicción estatal o municipal, por unidad:
 
-\- Pasaje. \$800.00
+a). - Pasaje. \$800.00
 
 *ADICIONADO, B.O. 14 DE DICIEMBRE DE 2015*
 
@@ -5248,7 +5248,7 @@ De jurisdicción municipal;
 
 9.- Sistemas de Micromovilidad \$1,893.00
 
-\- Carga. \$500.00
+b). - Carga. \$500.00
 
 Los derechos a que se refiere el párrafo anterior deberán cubrirse por los interesados, dentro del primer cuatrimestre de cada año.
 
@@ -5256,11 +5256,11 @@ Los derechos a que se refiere el párrafo anterior deberán cubrirse por los int
 
 3.- Por la expedición de permisos para la explotación del servicio público de transporte, por unidad.
 
-Eventuales:
+I. Eventuales:
 
 *REFORMADO [N. DE E. CON SUS NUMERALES], B.O. 27 DE DICIEMBRE DE 2024*
 
-\- Pasaje:
+a). - Pasaje:
 
 1).- Hasta por tres meses \$717.00
 
@@ -5272,7 +5272,7 @@ Eventuales:
 
 *REFORMADO [N. DE E. CON SUS NUMERALES], B.O. 27 DE DICIEMBRE DE 2024*
 
-\- Carga:
+b). - Carga:
 
 1).- Hasta por tres meses \$617.00
 
@@ -5284,35 +5284,35 @@ Eventuales:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], B.O. 27 DE DICIEMBRE DE 2024*
 
-Temporales
+II. Temporales
 
-\- Pasaje \$510.00
+a). - Pasaje \$510.00
 
-\- Carga \$510.00
+b). - Carga \$510.00
 
-Particular:
+III. Particular:
 
-\- Hasta por tres meses \$717.00
+a). - Hasta por tres meses \$717.00
 
-\- Hasta por seis meses \$1,190.00
+b). - Hasta por seis meses \$1,190.00
 
-\- Hasta por un año \$1,613.00
+c). - Hasta por un año \$1,613.00
 
 4.- (DEROGADO, B.O. 27 DE DICIEMBRE DE 2024)
 
-\- Hasta por seis meses \$527.00
+a). - Hasta por seis meses \$527.00
 
-\- Hasta por un año \$715.00
+b). - Hasta por un año \$715.00
 
 5.- Autorización de alta y baja de la unidad para la explotación del servicio público de transporte tanto de jurisdicción estatal, como municipal, por unidad:
 
 *REFORMADO, B.O. 29 DE DICIEMBRE DE 2006*
 
-\- Pasaje \$ 100.00
+a). - Pasaje \$ 100.00
 
 *REFORMADO, B.O. 29 DE DICIEMBRE DE 2006*
 
-\- Carga \$ 100.00
+b). - Carga \$ 100.00
 
 *REFORMADO, B.O. 28 DE DICIEMBRE DE 2023*
 
@@ -5336,13 +5336,13 @@ Particular:
 
 Para empresas que brindan el servicio especial de transporte que cuentan:
 
-\- Con más de 20 unidades \$50,000.00
+a). - Con más de 20 unidades \$50,000.00
 
-\- Hasta con 20 unidades \$40,000.00
+b). - Hasta con 20 unidades \$40,000.00
 
-\- Hasta con 15 unidades \$30,000.00
+c). - Hasta con 15 unidades \$30,000.00
 
-\- Hasta con 10 unidades \$20,000.00
+d). - Hasta con 10 unidades \$20,000.00
 
 *REFORMADO, B.O. 27 DE DICIEMBRE DE 2024*
 
@@ -5354,13 +5354,13 @@ Para empresas que brindan el servicio especial de transporte que cuentan:
 
 Para empresas que brindan el servicio especial de transporte que cuentan:
 
-\- Con más de 20 unidades \$40,000.00
+a). - Con más de 20 unidades \$40,000.00
 
-\- Hasta con 20 unidades \$30,000.00
+b). - Hasta con 20 unidades \$30,000.00
 
-\- Hasta con 15 unidades \$20,000.00
+c). - Hasta con 15 unidades \$20,000.00
 
-\- Hasta con 10 unidades \$10,000.00
+d). - Hasta con 10 unidades \$10,000.00
 
 *REFORMADO, B.O. 27 DE DICIEMBRE DE 2024*
 
@@ -5372,13 +5372,13 @@ Para empresas que brindan el servicio especial de transporte que cuentan:
 
 Para las empresas que brindan el servicio de transporte de pasaje mercantil:
 
-\- Hasta con 10 unidades \$2,000.00
+a). - Hasta con 10 unidades \$2,000.00
 
-\- Hasta con 15 unidades \$3,000.00
+b). - Hasta con 15 unidades \$3,000.00
 
-\- Hasta con 20 unidades \$4,000.00
+c). - Hasta con 20 unidades \$4,000.00
 
-\- Con más de 20 unidades \$5,000.00
+d). - Con más de 20 unidades \$5,000.00
 
 *ADICIONADO, B.O. 12 DE DICIEMBRE DE 2025*
 
@@ -5390,27 +5390,27 @@ Para las empresas que brindan el servicio de transporte de pasaje mercantil:
 
 9.- Por la modificación de concesiones con motivo de ampliación de ruta o radios de jurisdicción en la explotación de servicio público de transporte de jurisdicción estatal o municipal.
 
-Pasaje
+I. Pasaje
 
-\- Que exceda del 50% del kilometraje que Tenga autorizado esta concesión, por unidad. N\$ 275.00
+a). - Que exceda del 50% del kilometraje que Tenga autorizado esta concesión, por unidad. N\$ 275.00
 
-\- Que no exceda del 50% del kilometraje que tenga autorizado en la concesión por unidad. N\$ 150.00
+b). - Que no exceda del 50% del kilometraje que tenga autorizado en la concesión por unidad. N\$ 150.00
 
-Carga:
+II. Carga:
 
-\- Que exceda del 50% del radio de acción Autorizado en la concesión, por unidad. N\$ 150.00
+a). - Que exceda del 50% del radio de acción Autorizado en la concesión, por unidad. N\$ 150.00
 
-\- Que no exceda del 50% del radio de acción Autorizado en la concesión, por unidad. N\$ 75.00
+b). - Que no exceda del 50% del radio de acción Autorizado en la concesión, por unidad. N\$ 75.00
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 2012*
 
 10.- Por expedición de concesiones para la explotación de centrales y terminales camioneras:
 
-Autobuses... (sic)
+a) Autobuses... (sic)
 
-De alquiler... (sic)
+b) De alquiler... (sic)
 
-Carga... (sic)
+c) Carga... (sic)
 
 11.- (DEROGADO, B.O. 28 DE DICIEMBRE DE 2023)
 
@@ -5420,17 +5420,17 @@ Carga... (sic)
 
 13.- Por certificación de copias de cualquier documento existente en los archivos del Instituto de Movilidad y Transporte para el Estado de Sonora, a solicitud de parte o en cumplimiento de un mandato judicial gestionado por particulares.
 
-\- Por cada hoja N\$ 20.00
+a). - Por cada hoja N\$ 20.00
 
-\- Por la búsqueda N\$ 20.00
+b). - Por la búsqueda N\$ 20.00
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 2012*
 
 14.- Por autorización o reubicación en la modalidad de automóviles de alquiler.
 
-Autorización o reubicación de sitio. (sic)
+a) Autorización o reubicación de sitio. (sic)
 
-Reubicación de lugar de sitio por unidad. (sic)
+b) Reubicación de lugar de sitio por unidad. (sic)
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 2004*
 
@@ -5438,7 +5438,7 @@ Reubicación de lugar de sitio por unidad. (sic)
 
 *REFORMADO, B.O. 29 DE DICIEMBRE DE 2006*
 
-Pasaje
+a) Pasaje
 
 Urbano, suburbano y foráneo. \$5,014.00
 
@@ -5446,7 +5446,7 @@ Exclusivo de turismo, automóvil \$2,740.00 de alquiler (taxi) especializado de 
 
 *REFORMADO, B.O. 29 DE DICIEMBRE DE 2006*
 
-Carga. \$2,481.00
+b) Carga. \$2,481.00
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 2004*
 
@@ -5454,7 +5454,7 @@ Carga. \$2,481.00
 
 *REFORMADO, B.O. 29 DE DICIEMBRE DE 2006*
 
-Pasaje
+a) Pasaje
 
 Por cada autorización hasta por un año \$800.00
 
@@ -5462,7 +5462,7 @@ Por cada autorización hasta por seis meses \$400.00
 
 *REFORMADO, B.O. 29 DE DICIEMBRE DE 2006*
 
-\- Carga
+b). - Carga
 
 Por cada autorización hasta por un año \$800.00
 
@@ -5480,53 +5480,53 @@ Por cada autorización hasta por seis meses \$400.00
 
 19.- Por reposición de título de concesión y tarjetón de revalidación del servicio público de transporte.
 
-Pasaje \$180.00
+a) Pasaje \$180.00
 
-Carga \$180.00
+b) Carga \$180.00
 
 *ADICIONADO, B.O. 29 DE DICIEMBRE DE 2006*
 
 20.- Por autorización de cambio de sucesor en el formato de concesión.
 
-Pasaje \$60.00
+a) Pasaje \$60.00
 
-Carga \$60.00
+b) Carga \$60.00
 
 *ADICIONADO, B.O. 29 DE DICIEMBRE DE 2006*
 
 21.- Por modificación o ampliación a los términos de explotación de la concesión:
 
-Por los que requieren estudio técnico \$841.00
+a) Por los que requieren estudio técnico \$841.00
 
-Por los que no requieren estudio técnico \$560.00
+b) Por los que no requieren estudio técnico \$560.00
 
 *ADICIONADO, B.O. 29 DE DICIEMBRE DE 2006*
 
 22.- Por la adjudicación de concesión para la explotación del servicio público de transporte, por unidad.
 
-Pasaje \$180.00
+a) Pasaje \$180.00
 
-Carga \$180.00
+b) Carga \$180.00
 
 *REFORMADO [N. DE E. CON SUS FRACCIONES], B.O. 27 DE DICIEMBRE DE 2024*
 
 23.- Por autorización para permitir publicidad en el vehículo autorizado para la explotación del servicio público de transporte:
 
-Publicidad instalada físicamente:
+I. Publicidad instalada físicamente:
 
-\- Hasta por tres meses \$500.00
+a). - Hasta por tres meses \$500.00
 
-\- Hasta por seis meses \$1,000.00
+b). - Hasta por seis meses \$1,000.00
 
-\- Hasta por doce meses \$1,500.00
+c). - Hasta por doce meses \$1,500.00
 
-Publicidad digital:
+II. Publicidad digital:
 
-\- Hasta por tres meses \$1,000.00
+a). - Hasta por tres meses \$1,000.00
 
-\- Hasta por seis meses \$1,500.00
+b). - Hasta por seis meses \$1,500.00
 
-\- Hasta por doce meses \$2,000.00
+c). - Hasta por doce meses \$2,000.00
 
 *REFORMADO, B.O. 27 DE DICIEMBRE DE 2024*
 
@@ -5554,9 +5554,9 @@ Por los servicios registrales que presta el Instituto Catastral y Registral del 
 
 *REFORMADA, B.O. 19 DE DICIEMBRE DEL 2013*
 
-Por el análisis o calificación de todo documento público o privado susceptible de ser inscrito en el registro público, conforme a las normas que rijan al caso concreto, deberá pagarse de la siguiente forma:
+I. Por el análisis o calificación de todo documento público o privado susceptible de ser inscrito en el registro público, conforme a las normas que rijan al caso concreto, deberá pagarse de la siguiente forma:
 
-En que se transmita la propiedad de un bien inmueble o de cualquier derecho real, se cobrará:
+a) En que se transmita la propiedad de un bien inmueble o de cualquier derecho real, se cobrará:
 
 \$2,000.00
 
@@ -5570,23 +5570,23 @@ En los casos que la transmisión de la propiedad del bien inmueble o de cualquie
 
 Tratándose del contrato de Compraventa, Donación, y Adjudicación por herencia, por el cual se transmita la propiedad destinada para vivienda, cuyo valor tomando como base el más alto entre el precio de la operación, el valor comercial y el valor catastral, no supere la suma que se obtenga de multiplicar por 25 veces elevado al año de la Unidad de Medida y Actualización, por cada acto jurídico se cobrará: \$749.00
 
-Por el que fraccione, lotifique, relotifique, subdivida, fusione, cualquier inmueble rústico o urbano, o se constituya el régimen de propiedad condominal se cobrará por cada acto:
+b) Por el que fraccione, lotifique, relotifique, subdivida, fusione, cualquier inmueble rústico o urbano, o se constituya el régimen de propiedad condominal se cobrará por cada acto:
 
 \$2,500.00
 
 *REFORMADO, B.O. 15 DE DICIEMBRE DE 2014*
 
-Por el que contenga gravamen hipotecario, se cobrará: \$2,030.00
+c) Por el que contenga gravamen hipotecario, se cobrará: \$2,030.00
 
 *REFORMADO, B.O. 27 DE DICIEMBRE DE 2019*
 
 Tratándose de transmisión de propiedad destinada para vivienda cuyo valor, tomando como base el valor más alto entre el avaluó catastral, el comercial y el precio pactado de la operación, no supere la suma que resulte de multiplicar por 25 veces elevado al año la unidad de medida y actualización, por cada acto jurídico se cobrará:...............................................................................
 
-Por el que se grave, limite, modifique la propiedad de un bien inmueble o de cualquier derecho real derivado de un contrato de crédito habilitación, avío o refaccionario, por cada acto jurídico se cobrará:
+d) Por el que se grave, limite, modifique la propiedad de un bien inmueble o de cualquier derecho real derivado de un contrato de crédito habilitación, avío o refaccionario, por cada acto jurídico se cobrará:
 
 \$2,500.00
 
-Por el que se grave, limite o modifique la propiedad de un bien inmueble o de cualquier derecho real emitido por autoridad competente, por cada acto jurídico se cobrará:
+e) Por el que se grave, limite o modifique la propiedad de un bien inmueble o de cualquier derecho real emitido por autoridad competente, por cada acto jurídico se cobrará:
 
 \$1,800.00
 
@@ -5596,7 +5596,7 @@ Por lo que hace al patrimonio familiar:
 
 *REFORMADO PRIMER PÁRRAFO, B.O. 14 DE DICIEMBRE DE 2015*
 
-\- Por el que cancele inscripción referente a gravamen, limitante, que pese sobre un bien inmueble, testamento ológrafo o poder, por cada antecedente se cobrará: \$522.00
+f). - Por el que cancele inscripción referente a gravamen, limitante, que pese sobre un bien inmueble, testamento ológrafo o poder, por cada antecedente se cobrará: \$522.00
 
 *ADICIONADO, B.O. 27 DE DICIEMBRE DE 2019*
 
@@ -5610,23 +5610,23 @@ Tratándose de la cancelación para la obtención de vivienda, cuyo valor tomand
 
 Tratándose de cancelación de primer aviso preventivo antes de su vencimiento se cobrará:..........................................
 
-En el que se formalice convenio modificatorio de un acto previamente registrado, por cada acto se cobrará:
+g) En el que se formalice convenio modificatorio de un acto previamente registrado, por cada acto se cobrará:
 
 \$1,800.00
 
-En el que se constituya sociedad o asociación de carácter colectivo se cobrará:
+h) En el que se constituya sociedad o asociación de carácter colectivo se cobrará:
 
 \$500.00
 
-En el que se haga constar acta de asamblea, por cada modificación o poder otorgado, se cobrará:
+i) En el que se haga constar acta de asamblea, por cada modificación o poder otorgado, se cobrará:
 
 \$1,500.00
 
-Aquel que conforme a la normatividad aplicable al caso concreto deba ser registrado y el cual no se encuentre previsto en los incisos que anteceden, por cada acto se cobrará:
+j) Aquel que conforme a la normatividad aplicable al caso concreto deba ser registrado y el cual no se encuentre previsto en los incisos que anteceden, por cada acto se cobrará:
 
 \$1,700.00
 
-Para el caso de que el documento público o privado presentado para análisis o calificación contenga más de un inmueble o derecho real a transmitir, se cobrará adicional por cada uno de éstos:
+k) Para el caso de que el documento público o privado presentado para análisis o calificación contenga más de un inmueble o derecho real a transmitir, se cobrará adicional por cada uno de éstos:
 
 \$250.00
 
@@ -5636,7 +5636,7 @@ Tratándose de documento público o privado presentado para análisis o califica
 
 *REFORMADA, B.O. 19 DE DICIEMBRE DEL 2013*
 
-Por el registro o anotación en los archivos documentales o electrónicos del Registro Público de la Propiedad y del Comercio en el Estado de todos los actos inscribibles conforme a las normas que rijan al caso concreto, deberá pagarse de la siguiente forma:
+II. Por el registro o anotación en los archivos documentales o electrónicos del Registro Público de la Propiedad y del Comercio en el Estado de todos los actos inscribibles conforme a las normas que rijan al caso concreto, deberá pagarse de la siguiente forma:
 
 De cualquier anotación en forma manual o electrónica, por cada anotación se cobrará:
 
@@ -5652,29 +5652,29 @@ De cualquier anotación en forma manual o electrónica, por cada anotación se c
 
 *REFORMADA, B.O. 19 DE DICIEMBRE DEL 2013*
 
-Por la expedición y firma autógrafa o electrónica de sello o constancia de registro de cualquier documento registrado en los archivos físicos o electrónicos del Registro Público de la Propiedad y del Comercio en el Estado se cobrará:
+III. Por la expedición y firma autógrafa o electrónica de sello o constancia de registro de cualquier documento registrado en los archivos físicos o electrónicos del Registro Público de la Propiedad y del Comercio en el Estado se cobrará:
 
 \$150.00
 
 *REFORMADA, B.O. 19 DE DICIEMBRE DEL 2013*
 
-Por la expedición de los siguientes documentos debidamente certificados deberá pagarse de la siguiente forma:
+IV. Por la expedición de los siguientes documentos debidamente certificados deberá pagarse de la siguiente forma:
 
 *REFORMADO, B.O. 24 DE DICIEMBRE DE 2018*
 
-\- Información de antecedentes registrales por persona física o persona moral, certificados de no propiedad, y de única propiedad, se cobrará: \$182.00
+a). - Información de antecedentes registrales por persona física o persona moral, certificados de no propiedad, y de única propiedad, se cobrará: \$182.00
 
 *REFORMADO, B.O. 24 DE DICIEMBRE DE 2018*
 
-\- Certificados de inscripción y de No inscripción, se cobrará: \$1,000.00
+b). - Certificados de inscripción y de No inscripción, se cobrará: \$1,000.00
 
-Por rendir informe sobre disposición testamentaria, y existencia de capitulaciones matrimoniales se cobrará:
+c) Por rendir informe sobre disposición testamentaria, y existencia de capitulaciones matrimoniales se cobrará:
 
 \$200.00
 
 *REFORMADO, B.O. 24 DE DICIEMBRE DE 2018*
 
-Por Certificado de Información Registral, se cobrará: \$486.00
+d) Por Certificado de Información Registral, se cobrará: \$486.00
 
 Para el caso de que la inscripción afecta a la certificación antes mencionada contenga más de cinco anotaciones de gravámenes, por cada anotación de gravamen adicional se cobrará: \$30.00
 
@@ -5688,11 +5688,11 @@ Por el servicio de Certificaciones solicitadas a petición del usuario mediante 
 
 *REFORMADO, B.O. 21 DE DICIEMBRE DE 2017*
 
-Por cada hoja copia certificada que forme parte de escritura pública que obre registrada, se cobrará: \$15.00
+e) Por cada hoja copia certificada que forme parte de escritura pública que obre registrada, se cobrará: \$15.00
 
 *ADICIONADO, B.O. 24 DE DICIEMBRE DE 2018*
 
-Por Certificación de Historia Registral por predio, por el primer antecedente se cobrará: \$850.00
+f) Por Certificación de Historia Registral por predio, por el primer antecedente se cobrará: \$850.00
 
 *[N. DE E. PERTENECE AL INCISO f), B.O. 24 DE DICIEMBRE DE 2018]*
 
@@ -5710,7 +5710,7 @@ Por el servicio de Certificaciones solicitadas a petición del usuario mediante 
 
 *REFORMADA, B.O. 19 DE DICIEMBRE DEL 2013*
 
-Por los servicios registrales que a continuación se enuncian, deberá pagarse de la siguiente manera:
+V. Por los servicios registrales que a continuación se enuncian, deberá pagarse de la siguiente manera:
 
 1.- El que es presentado para someterse de nuevo para análisis o calificación, se cobrará por cada ingreso:
 
@@ -5806,11 +5806,11 @@ Tratándose del primer aviso preventivo destinado para vivienda cuyo valor, toma
 
 *REFORMADA, B.O. 27 DE DICIEMBRE DE 2019*
 
-Tratándose de Títulos de propiedad que emitan los entes públicos facultados, derivados de programas oficiales para satisfacer necesidades de vivienda, los derechos por los servicios registrales señalados en los puntos e incisos aquí enunciados se reducirán en un 75%.
+VI. Tratándose de Títulos de propiedad que emitan los entes públicos facultados, derivados de programas oficiales para satisfacer necesidades de vivienda, los derechos por los servicios registrales señalados en los puntos e incisos aquí enunciados se reducirán en un 75%.
 
 *ADICIONADA, B.O. 27 DE DICIEMBRE DE 2019*
 
-Por el alta o actualización de datos en el servicio de alerta inmobiliaria según condiciones y disponibilidad de servicio se cobrará anualmente por cada folio electrónico o lote: \$298.00
+VII. Por el alta o actualización de datos en el servicio de alerta inmobiliaria según condiciones y disponibilidad de servicio se cobrará anualmente por cada folio electrónico o lote: \$298.00
 
 ###### Artículo 322.
 
@@ -5848,7 +5848,7 @@ Asimismo, se exceptúan de los derechos por registro de documentos públicos o p
 
 Los servicios que se presten por las Oficialías del registro civil, causarán los siguientes derechos:
 
-Por las inscripciones de:
+I. Por las inscripciones de:
 
 *REFORMADO, B.O. 24 DE DICIEMBRE DE 2018*
 
@@ -5920,7 +5920,7 @@ Código Civil deban registrarse. \$630.00
 
 *REFORMADO, [N. DE E. ESTE PÁRRAFO], B.O. 21 DE DICIEMBRE DE 2017*
 
-Por la expedición de actas del Registro Civil en las oficialías, Archivo Estatal, Cajeros automáticos expendedores y actas en línea vía internet:
+II. Por la expedición de actas del Registro Civil en las oficialías, Archivo Estatal, Cajeros automáticos expendedores y actas en línea vía internet:
 
 1.- Servicio Ordinario.
 
@@ -5934,7 +5934,7 @@ Por la expedición de actas del Registro Civil en las oficialías, Archivo Estat
 
 1.3.- Expedición de Actas por única ocasión a Adultos Mayores de 60 años y más, en situación de calle, vulnerabilidad o abandono sin seguridad social o pensión. Gratuita
 
-Por las anotaciones marginales:
+III. Por las anotaciones marginales:
 
 1.- De reconocimiento de hijos. Gratuita
 
@@ -6000,7 +6000,7 @@ Los servicios que presta el Archivo Estatal del Registro Civil, causarán los si
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2004*
 
-Por la expedición de actas:
+I. Por la expedición de actas:
 
 1.- Servicio ordinario.
 
@@ -6012,7 +6012,7 @@ Por la expedición de actas:
 
 *REFORMADA [N. DE E. CON SUS NUMERALES], B.O. 24 DE DICIEMBRE DE 2018*
 
-Por la búsqueda que se efectúe para la localización de un acta, de uno a cinco años, cuando el acta no ha sido localizada en la base de datos del sistema de consulta estatal e interestatal: \$146.00
+II. Por la búsqueda que se efectúe para la localización de un acta, de uno a cinco años, cuando el acta no ha sido localizada en la base de datos del sistema de consulta estatal e interestatal: \$146.00
 
 1.- Por la expedición de certificados de inexistencia de cualquier acto, exceptuando nacimiento: \$146.00
 
@@ -6044,7 +6044,7 @@ Quedan sujetos a las siguientes cuotas:
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2004*
 
-Servicios catastrales prestados por el Instituto Catastral y Registral del Estado de Sonora, respecto de:
+I. Servicios catastrales prestados por el Instituto Catastral y Registral del Estado de Sonora, respecto de:
 
 1.- Por copias de antecedentes catastrales y documentos de archivo, por cada hoja. \$52.00
 
@@ -6084,11 +6084,11 @@ Servicios catastrales prestados por el Instituto Catastral y Registral del Estad
 
 19.- Por la información que se genere por consulta en línea, de la siguiente manera:
 
-\- Certificado de valor catastral. \$40.00
+a). - Certificado de valor catastral. \$40.00
 
-\- Ficha catastral. \$40.00
+b). - Ficha catastral. \$40.00
 
-\- Cartografía del predio. \$40.00
+c). - Cartografía del predio. \$40.00
 
 *ADICIONADO, B.O. 17 DE DICIEMBRE DE 2007*
 
@@ -6098,9 +6098,9 @@ Servicios catastrales prestados por el Instituto Catastral y Registral del Estad
 
 21.- Por expedición de Historial Catastral
 
-Por el primer antecedente, se causará \$96.00
+a) Por el primer antecedente, se causará \$96.00
 
-Por cada uno de los subsecuentes Antecedentes catastrales hasta el origen del predio \$48.00
+b) Por cada uno de los subsecuentes Antecedentes catastrales hasta el origen del predio \$48.00
 
 *ADICIONADO, B.O. 17 DE DICIEMBRE DE 2007*
 
@@ -6142,7 +6142,7 @@ El Estado procederá a cobrar los derechos enunciados en esta fracción, siempre
 
 *REFORMADO PRIMER PÁRRAFO, B.O. 12 DE DICIEMBRE DE 2025*
 
-Servicios prestados en materia de Ecología y Desarrollo Sustentable.
+II. Servicios prestados en materia de Ecología y Desarrollo Sustentable.
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
@@ -6178,17 +6178,17 @@ Servicios prestados en materia de Ecología y Desarrollo Sustentable.
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Ingreso, evaluación y resolución en materia de riesgo ambiental \$14,338.00
+a). - Ingreso, evaluación y resolución en materia de riesgo ambiental \$14,338.00
 
-\- (DEROGADO, B.O. 31 DE DICIEMBRE DE 2009)
+b). - (DEROGADO, B.O. 31 DE DICIEMBRE DE 2009)
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Ingreso, evaluación y resolución en materia de impacto ambiental \$13,956.00
+c). - Ingreso, evaluación y resolución en materia de impacto ambiental \$13,956.00
 
-\- (DEROGADO, B.O. 31 DE DICIEMBRE DE 2009)
+d). - (DEROGADO, B.O. 31 DE DICIEMBRE DE 2009)
 
-\- (DEROGADO, B.O. 31 DE DICIEMBRE DE 2009)
+e). - (DEROGADO, B.O. 31 DE DICIEMBRE DE 2009)
 
 *REFORMADO, B.O. 26 DE DICIEMBRE DE 2008*
 
@@ -6196,33 +6196,33 @@ Servicios prestados en materia de Ecología y Desarrollo Sustentable.
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Ingreso, evaluación y resolución en materia de control y contaminación de la atmósfera (licencia de funcionamiento) \$12,519.00
+a). - Ingreso, evaluación y resolución en materia de control y contaminación de la atmósfera (licencia de funcionamiento) \$12,519.00
 
 *REFORMADO, B.O. 30 DE DICIEMBRE DE 2022*
 
-\- Ingreso, evaluación y resolución de excepción de impacto ambiental, por la ampliación, modificación, sustitución de infraestructura, rehabilitación y el mantenimiento de instalaciones relacionadas con las obras y actividades señaladas en el artículo 27 de la Ley del Equilibrio Ecológico y Protección al Ambiente del Estado de Sonora, así como las que se encuentren en operación, conforme al artículo 28 de dicha ley, cuando no requieran autorización en materia de impacto ambiental. \$4,455.00
+b). - Ingreso, evaluación y resolución de excepción de impacto ambiental, por la ampliación, modificación, sustitución de infraestructura, rehabilitación y el mantenimiento de instalaciones relacionadas con las obras y actividades señaladas en el artículo 27 de la Ley del Equilibrio Ecológico y Protección al Ambiente del Estado de Sonora, así como las que se encuentren en operación, conforme al artículo 28 de dicha ley, cuando no requieran autorización en materia de impacto ambiental. \$4,455.00
 
-\- (DEROGADO, B.O. 31 DE DICIEMBRE DE 2009)
+c). - (DEROGADO, B.O. 31 DE DICIEMBRE DE 2009)
 
 *REFORMADO, B.O. 18 DE DICIEMBRE DE 2003*
 
 14.- Por la inscripción en el Registro Estatal de:
 
-\- (DEROGADO, B.O. 31 DE DICIEMBRE DE 2009)
+a). - (DEROGADO, B.O. 31 DE DICIEMBRE DE 2009)
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
-\- Ingreso, evaluación y resolución de solicitudes de registro de prestadores de servicios ambientales, así como por las solicitudes de prórroga correspondientes \$8, 788.00
+b). - Ingreso, evaluación y resolución de solicitudes de registro de prestadores de servicios ambientales, así como por las solicitudes de prórroga correspondientes \$8, 788.00
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 2012*
 
 15.- Por los servicios de estudio y certificación de emisiones o concentración de:
 
-Contaminantes a la atmósfera de fuentes fijas. \$8,223.00
+a) Contaminantes a la atmósfera de fuentes fijas. \$8,223.00
 
-Ruido y/o vibraciones de fuentes fijas. \$4,114.00
+b) Ruido y/o vibraciones de fuentes fijas. \$4,114.00
 
-Contaminantes en aguas residuales. \$1,343.00
+c) Contaminantes en aguas residuales. \$1,343.00
 
 16.- (DEROGADO, B.O. 21 DE DICIEMBRE DE 2017)
 
@@ -6272,15 +6272,15 @@ Contaminantes en aguas residuales. \$1,343.00
 
 27.- Ingreso, evaluación y resolución de permiso para la prestación del servicio de recolección y transporte de residuos de manejo especial, el cual se podrá otorgar con las siguientes vigencias y cuotas:
 
-\- 1 año: \$2,255.00
+a). - 1 año: \$2,255.00
 
-\- 2 años: \$4,508.00
+b). - 2 años: \$4,508.00
 
-\- 3 años: \$6,763.00
+c). - 3 años: \$6,763.00
 
-\- 4 años: \$9,016.00
+d). - 4 años: \$9,016.00
 
-\- 5 años: \$11,271.00
+e). - 5 años: \$11,271.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
@@ -6298,29 +6298,29 @@ Contaminantes en aguas residuales. \$1,343.00
 
 30.- Ingreso, evaluación, inscripción y emisión de Registro como Empresa Generadora de Residuos de Manejo Especial, conforme a las siguientes cuotas:
 
-\- 1 año: \$1,841.00
+a). - 1 año: \$1,841.00
 
-\- 2 años: \$3,682.00
+b). - 2 años: \$3,682.00
 
-\- 3 años: \$5,523.00
+c). - 3 años: \$5,523.00
 
-\- 4 años: \$7,364.00
+d). - 4 años: \$7,364.00
 
-\- 5 años: \$9,204.00
+e). - 5 años: \$9,204.00
 
 *REFORMADO [N. DE E. CON SUS INCISOS], B.O. 30 DE DICIEMBRE DE 2022*
 
 31.- Inscripción y emisión de registro como Empresa Generadora de Residuos Peligrosos (Micro Generador), conforme a las siguientes cuotas:
 
-\- 1 año: \$1,639.00
+a). - 1 año: \$1,639.00
 
-\- 2 años: \$3,278.00
+b). - 2 años: \$3,278.00
 
-\- 3 años: \$4,917.00
+c). - 3 años: \$4,917.00
 
-\- 4 años: \$6,556.00
+d). - 4 años: \$6,556.00
 
-\- 5 años: \$8,195.00
+e). - 5 años: \$8,195.00
 
 *REFORMADO, B.O. 12 DE DICIEMBRE DE 2025*
 
@@ -6350,11 +6350,11 @@ Contaminantes en aguas residuales. \$1,343.00
 
 38.- Expedición y revalidación de licencias para la crianza y comercialización de perros, gatos y otros animales de compañía:
 
-Pequeño (1 a 10 jaulas, peceras y/o contenedores) \$7,862.00
+a) Pequeño (1 a 10 jaulas, peceras y/o contenedores) \$7,862.00
 
-Mediana (11 a 20 jaulas, peceras y /o contenedores) \$15,723.00
+b) Mediana (11 a 20 jaulas, peceras y /o contenedores) \$15,723.00
 
-Grande (21 o más jaulas, peceras y/o contenedores) \$26,205.00
+c) Grande (21 o más jaulas, peceras y/o contenedores) \$26,205.00
 
 *DEROGADO SEGUNDO PÁRRAFO, B.O. 27 DE DICIEMBRE DE 2024*
 
@@ -6362,7 +6362,7 @@ Grande (21 o más jaulas, peceras y/o contenedores) \$26,205.00
 
 *ADICIONADA, B.O. 12 DE DICIEMBRE DE 2025*
 
-Servicios prestados por la Dirección General del Bosque Urbano La Sauceda:
+II Bis. Servicios prestados por la Dirección General del Bosque Urbano La Sauceda:
 
 1.- Servicio de Go Karts por turno: Costo: \$30.00
 
@@ -6370,13 +6370,13 @@ Servicios prestados por la Dirección General del Bosque Urbano La Sauceda:
 
 3.- Servicio de Caja de bateo, conforme al número de fichas adquiridas:
 
-1 ficha \$25.00
+a) 1 ficha \$25.00
 
-3 fichas \$60.00
+b) 3 fichas \$60.00
 
-5 fichas \$90.00
+c) 5 fichas \$90.00
 
-10 fichas \$170.00
+d) 10 fichas \$170.00
 
 4.- Comercio Foro Exterior: Espacios al aire libre diseñados para la instalación de comercios temporales durante eventos o actividades regulares. Costo mensual por espacio: \$5,000.00
 
@@ -6390,11 +6390,11 @@ Servicios prestados por la Dirección General del Bosque Urbano La Sauceda:
 
 9.- Por el uso y disfrute de las instalaciones de "La Burbuja Museo del Niño". Tratándose de:
 
-Niños menores de tres años: Gratuito
+a) Niños menores de tres años: Gratuito
 
-Niños de tres a doce años: \$60.00
+b) Niños de tres a doce años: \$60.00
 
-Adolescentes y adultos: \$60.00
+c) Adolescentes y adultos: \$60.00
 
 Los pagos por los servicios señalados en los numerales del 1 al 9 de esta fracción, no causarán el Impuesto para el Sostenimiento de las Universidades de Sonora, las Contribuciones para el Consejo Estatal de Concertación para la Obra Pública ni la Contribución a la Infraestructura Educativa, establecidos en la presente Ley.
 
@@ -6402,7 +6402,7 @@ Asimismo, a las tarifas contempladas en los numerales del 1 al 9 de esta fracci�
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], B.O. 21 DE DICIEMBRE DE 2017*
 
-Servicios prestados por la Secretaría de Salud Pública del Estado.
+III. Servicios prestados por la Secretaría de Salud Pública del Estado.
 
 *REFORMADO, B.O. 29 DE DICIEMBRE DE 2005*
 
@@ -6454,27 +6454,27 @@ Ramo. N\$32.00
 
 16.- Análisis físicos, químicos o bacteriológicos de:
 
-\- Leches N\$105.00
+A). - Leches N\$105.00
 
-\- Carnes frías N\$160.00
+B). - Carnes frías N\$160.00
 
-\- Productos lácteos N\$105.00
+C). - Productos lácteos N\$105.00
 
-\- Bebidas alcohólicas y no alcohólicas N\$160.00
+D). - Bebidas alcohólicas y no alcohólicas N\$160.00
 
-\- Frituras de harina N\$160.00
+E). - Frituras de harina N\$160.00
 
-\- Especies N\$160.00
+F). - Especies N\$160.00
 
-\- Hielo N\$80.00
+G). - Hielo N\$80.00
 
-\- Paletas N\$109.00
+H). - Paletas N\$109.00
 
-\- Nieve N\$160.00
+I). - Nieve N\$160.00
 
-\- Agua N\$105.00
+J). - Agua N\$105.00
 
-\- Otros N\$160.00
+K). - Otros N\$160.00
 
 *REFORMADO [N. DE E. ADICIONADO], B.O. 29 DE DICIEMBRE DE 2006*
 
@@ -6490,13 +6490,13 @@ Mexicanas y Normas Técnicas de la materia. \$400.00
 
 19.- Autorización para exhumación de cadáveres y restos áridos, como sigue:
 
-\- Para la exhumación de restos áridos para ser reinhumados en el mismo panteón \$138.00
+A). - Para la exhumación de restos áridos para ser reinhumados en el mismo panteón \$138.00
 
-\- Por la exhumación de restos áridos para ser reinhumados en otro panteón dentro de la jurisdicción del municipio. \$190.00
+B). - Por la exhumación de restos áridos para ser reinhumados en otro panteón dentro de la jurisdicción del municipio. \$190.00
 
-\- Por la exhumación de restos áridos para ser reinhumados en otros municipios del Estado o fuera de la entidad. \$371.00
+C). - Por la exhumación de restos áridos para ser reinhumados en otros municipios del Estado o fuera de la entidad. \$371.00
 
-\- Por autorización para el traslado de un cadáver o restos áridos exhumados de un municipio a otro o a otra entidad federativa. \$91.00
+D). - Por autorización para el traslado de un cadáver o restos áridos exhumados de un municipio a otro o a otra entidad federativa. \$91.00
 
 No se causará ningún derecho por exhumación de cadáveres cuando esta sea decretada por autoridad judicial o por el Ministerio Público en un proceso penal.
 
@@ -6516,7 +6516,7 @@ No se causará ningún derecho por exhumación de cadáveres cuando esta sea dec
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], B.O. 21 DE DICIEMBRE DE 2017*
 
-Servicios prestados por la Secretaría de Educación y Cultura del Estado.
+IV. Servicios prestados por la Secretaría de Educación y Cultura del Estado.
 
 1.- Revisión de documentos por hoja. N\$3.00
 
@@ -6526,21 +6526,21 @@ Servicios prestados por la Secretaría de Educación y Cultura del Estado.
 
 3.- Por solicitud de revalidación de estudios:
 
-\- De educación básica. \$29.00
+a). - De educación básica. \$29.00
 
-\- De educación media superior. \$140.00
+b). - De educación media superior. \$140.00
 
-\- De educación superior. \$210.00
+c). - De educación superior. \$210.00
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 2001*
 
 4.- Por solicitud de equivalencia de estudios:
 
-\- (DEROGADO, B.O. 21 DE DICIEMBRE DE 2017)
+a). - (DEROGADO, B.O. 21 DE DICIEMBRE DE 2017)
 
-\- De educación media superior. \$140.00
+b). - De educación media superior. \$140.00
 
-\- De educación superior. \$210.00
+c). - De educación superior. \$210.00
 
 *REFORMADO, B.O. 24 DE DICIEMBRE DE 2018*
 
@@ -6552,9 +6552,9 @@ Servicios prestados por la Secretaría de Educación y Cultura del Estado.
 
 *REFORMADO, B.O. 14 DE DICIEMBRE DE 2015*
 
-\- Evaluación general de conocimientos de Educación Primaria. \$8.00
+a). - Evaluación general de conocimientos de Educación Primaria. \$8.00
 
-\- de tipos media y superior por materia. N\$3.00
+b). - de tipos media y superior por materia. N\$3.00
 
 7.- Exámenes extraordinarios de tipo media y superior por materia. N\$3.00
 
@@ -6764,17 +6764,17 @@ Grado Académico y Diploma de Especialidad \$800.00
 
 *REFORMADO PRIMER PÁRRAFO, B.O. 18 DE DICIEMBRE DE 2003*
 
-Servicios prestados por el Secretario Ejecutivo del Consejo Estatal de Seguridad Pública.
+V. Servicios prestados por el Secretario Ejecutivo del Consejo Estatal de Seguridad Pública.
 
 *REFORMADO [N. DE E. CON SUS INCISOS], B.O. 24 DE DICIEMBRE DE 2018*
 
 1.- Expedición de autorización y/o revalidación para la prestación de Seguridad Privada:
 
-Autorización y/o revalidación. \$6,800.00
+a) Autorización y/o revalidación. \$6,800.00
 
-Prestados por comité de vecinos. Gratuita.
+b) Prestados por comité de vecinos. Gratuita.
 
-De vigilancia interna. Gratuita.
+c) De vigilancia interna. Gratuita.
 
 *REFORMADO, B.O. 24 DE DICIEMBRE DE 2018*
 
@@ -6802,7 +6802,7 @@ De los ingresos que se perciban por los derechos a que se refiere esta fracción
 
 *REFORMADO PRIMER PÁRRAFO, B.O. 12 DE DICIEMBRE DE 2025*
 
-Servicios prestados por la Secretaría Anticorrupción y Buen Gobierno
+VI. Servicios prestados por la Secretaría Anticorrupción y Buen Gobierno
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], B.O. 12 DE DICIEMBRE DE 2025*
 
@@ -6820,23 +6820,23 @@ La Secretaría de Hacienda y las entidades paraestatales de la administración p
 
 3.- Bases de Licitación Pública para dependencias y entidades de la administración pública estatal.
 
-\- Adquisiciones
+a). - Adquisiciones
 
 1.- Monto presupuesto total autorizado de \$200,000.00 hasta \$3'000,000.00. \$1,000.00
 
 2.- Monto presupuesto total autorizado de \$3'000,001.00 en adelante. \$2,000.00
 
-\- Servicios y Arrendamientos
+b). - Servicios y Arrendamientos
 
 1.- Monto presupuesto total autorizado de \$36,270.00 en adelante. \$1,000.00
 
-\- Obra Pública
+c). - Obra Pública
 
 1.- Monto presupuesto total autorizado de \$2'015,000.00 hasta \$5'000,000.00. \$2,000.00
 
 2.- Monto presupuesto total autorizado de \$5'000,001.00 en adelante. \$3,000.00
 
-\- Servicios Relacionados con Obra Pública
+d). - Servicios Relacionados con Obra Pública
 
 1.- Monto presupuesto total autorizado de \$806.00.00 (SIC) en adelante. \$1,500.00
 
@@ -6850,7 +6850,7 @@ Los recursos que se obtengan por las bases de licitación señaladas en el prese
 
 *REFORMADA [N. DE E. CON SUS NUMERALES E INCISOS], B.O. 24 DE DICIEMBRE DE 2018*
 
-Servicios prestados por la Coordinación Estatal de Protección Civil.
+VII. Servicios prestados por la Coordinación Estatal de Protección Civil.
 
 1.- Por proporcionar asesoría para el la (sic) elaboración del Programa Interno de Protección Civil y el establecimiento de la unidad interna de protección civil que deberán contar los propietarios, poseedores, administradores o encargados de inmuebles o edificaciones que por su uso y destino concentren o reciban una afluencia masiva de personas o bien representen un riesgo de daños para la población, por hora incluyendo entregable. \$324.00
 
@@ -6866,23 +6866,23 @@ Servicios prestados por la Coordinación Estatal de Protección Civil.
 
 4.- Por la capacitación en materia de protección civil por un tiempo mínimo de 4 horas, como sigue:
 
-\- Capacitación en materia de protección civil, como sigue:
+a). - Capacitación en materia de protección civil, como sigue:
 
-\-1.- De 1 a 19 personas. \$16,000.00
+a) -1.- De 1 a 19 personas. \$16,000.00
 
-\-2.- De 20 a 49 personas. \$37,500.00
+a) -2.- De 20 a 49 personas. \$37,500.00
 
-\-3.- De 50 hasta 80 personas. \$56,000.00
+a) -3.- De 50 hasta 80 personas. \$56,000.00
 
-\- Por la formación de brigadas internas de protección civil, como sigue:
+b). - Por la formación de brigadas internas de protección civil, como sigue:
 
-\-1.- De 2 a 10 personas. \$25,000.00
+b) -1.- De 2 a 10 personas. \$25,000.00
 
-\-2.- De 11 a 29 personas. \$2,350.00 por persona.
+b) -2.- De 11 a 29 personas. \$2,350.00 por persona.
 
-\-3.- De 30 a 49 personas. \$2,200.00 por persona.
+b) -3.- De 30 a 49 personas. \$2,200.00 por persona.
 
-\-4.- De 50 personas en adelante. \$2,000.00 por persona.
+b) -4.- De 50 personas en adelante. \$2,000.00 por persona.
 
 *REFORMADO [N. DE E. CON SUS NUMERALES], B.O. 27 DE DICIEMBRE DE 2024*
 
@@ -6890,249 +6890,249 @@ Servicios prestados por la Coordinación Estatal de Protección Civil.
 
 5.1.- Tratándose de la dictaminación de diagnóstico de riesgo en materia de protección civil, de acuerdo a los Términos de Referencia TRES-004-UEPC-2016 para la Elaboración de Diagnósticos de Riesgos conforme a lo establecido en el artículo 71 de la Ley de Protección Civil para el Estado de Sonora, que deberán presentar las personas que pretendan construir, reconstruir, modificar o remodelar inmuebles referidos en el artículo 65 y 65 Bis de la Ley de Protección Civil para el Estado de Sonora, que por su uso y destino concentren o reciban una afluencia masiva de personas, o bien representen un riesgo de daños para la población.
 
-\- Por la dictaminación de diagnóstico de riesgo simplificado en materia de protección civil \$3,135.00
+a). - Por la dictaminación de diagnóstico de riesgo simplificado en materia de protección civil \$3,135.00
 
-\- Por la dictaminación de diagnóstico de riesgo integral, nivel de riesgo bajo en materia de protección civil \$5,229.00
+b). - Por la dictaminación de diagnóstico de riesgo integral, nivel de riesgo bajo en materia de protección civil \$5,229.00
 
-\- Por la dictaminación de diagnóstico de riesgo integral, nivel de riesgo medio en materia de protección civil \$8,711.00
+c). - Por la dictaminación de diagnóstico de riesgo integral, nivel de riesgo medio en materia de protección civil \$8,711.00
 
-\- Por la dictaminación de diagnóstico de riesgo integral, nivel de riesgo alto en materia de protección civil \$12,193.00
+d). - Por la dictaminación de diagnóstico de riesgo integral, nivel de riesgo alto en materia de protección civil \$12,193.00
 
 5.2.- Tratándose de dictaminación de diagnóstico de riesgo en materia de protección civil, de acuerdo a los Términos de Referencia TRES-001-CEPC-2019 Distribución de Petrolíferos, Gas Natural y Gas Licuado de Petróleo por medio de Ductos, que deberán presentar las personas que pretendan llevar a cabo obras para construir, ampliar, modificar o reconstruir sistemas de transporte por ductos para conducir hidrocarburos, petrolíferos, petroquímicos, gas natural y líquido de gas natural.
 
-\- Por la dictaminación de diagnóstico de riesgo con una trayectoria de 0 km a 50 km. \$11,639.00
+a). - Por la dictaminación de diagnóstico de riesgo con una trayectoria de 0 km a 50 km. \$11,639.00
 
-\- Por la dictaminación de diagnóstico de riesgo con una trayectoria de 51 km a 100 km. \$23,278.00
+b). - Por la dictaminación de diagnóstico de riesgo con una trayectoria de 51 km a 100 km. \$23,278.00
 
-\- Por la dictaminación de diagnóstico de riesgo con una trayectoria de 101 kilómetros en adelante \$34,914.00
+c). - Por la dictaminación de diagnóstico de riesgo con una trayectoria de 101 kilómetros en adelante \$34,914.00
 
 *REFORMADO PRIMER PÁRRAFO, B.O. 4 DE DICIEMBRE DE 2025*
 
 6.- Dictamen para la emisión favorable por parte del Gobierno del Estado como requisito para que la Secretaría de la Defensa Nacional otorgue el permiso correspondiente en relación a las actividades y operaciones que se realicen con armas, municiones, explosivos, artificios y sustancias químicas.
 
-\- Campos de tiro y club de caza, uso y compra-venta de municiones \$2,000.00
+a). - Campos de tiro y club de caza, uso y compra-venta de municiones \$2,000.00
 
 Adicionalmente, se aplicarán las siguientes cuotas por municiones adicionales:
 
-\-1.- De 01 a 50 municiones \$100.00
+a) -1.- De 01 a 50 municiones \$100.00
 
-\-2.- De 51 a 100 municiones \$200.00
+a) -2.- De 51 a 100 municiones \$200.00
 
-\-3.- De 101 a 200 municiones \$300.00
+a) -3.- De 101 a 200 municiones \$300.00
 
-\-4.- De 201 a 500 municiones \$500.00
+a) -4.- De 201 a 500 municiones \$500.00
 
-\-5.- De 501 a 1000 municiones \$800.00
+a) -5.- De 501 a 1000 municiones \$800.00
 
-\- Campos de tiro y club de caza, almacenamiento de municiones \$1,500.00.
+b). - Campos de tiro y club de caza, almacenamiento de municiones \$1,500.00.
 
 Adicionalmente, se aplicarán las siguientes cuotas por municiones adicionales:
 
-\-1.- De 01 a 50 municiones \$100.00
+b) -1.- De 01 a 50 municiones \$100.00
 
-\-2.- De 51 a 100 municiones \$200.00
+b) -2.- De 51 a 100 municiones \$200.00
 
-\-3.- De 101 a 200 municiones \$300.00
+b) -3.- De 101 a 200 municiones \$300.00
 
-\-4.- De 201 a 500 municiones \$500.00
+b) -4.- De 201 a 500 municiones \$500.00
 
-\-5.- De 501 a 1000 municiones \$800.00
+b) -5.- De 501 a 1000 municiones \$800.00
 
-\- Uso y compra-venta de pólvoras y/o explosivos:
+c). - Uso y compra-venta de pólvoras y/o explosivos:
 
-\-1.- \$7,971.00 de 0.001 g. hasta 100 kg.
+c) -1.- \$7,971.00 de 0.001 g. hasta 100 kg.
 
-\-2.- \$7,971.00, adicionalmente a partir de 101 kg. hasta 999 kg. se cobrará \$5.00 por cada kilo extra solicitado.
+c) -2.- \$7,971.00, adicionalmente a partir de 101 kg. hasta 999 kg. se cobrará \$5.00 por cada kilo extra solicitado.
 
-\-3.- \$10,227.00 por 1000 kg.
+c) -3.- \$10,227.00 por 1000 kg.
 
-\-4.- \$10,227.00, adicionalmente a partir de 1001 kg en adelante se cobrará \$ 17.00 por tonelada extra solicitada.
+c) -4.- \$10,227.00, adicionalmente a partir de 1001 kg en adelante se cobrará \$ 17.00 por tonelada extra solicitada.
 
-\- Almacenamiento de pólvoras y/o explosivos:
+d). - Almacenamiento de pólvoras y/o explosivos:
 
-\-1.- \$7,971.00 de 0.001 g hasta 100 kg.
+d) -1.- \$7,971.00 de 0.001 g hasta 100 kg.
 
-\-2.- \$7,971.00, adicionalmente a partir de 101 kg. hasta 999kg se cobrará \$5.00 por cada kilo extra solicitado.
+d) -2.- \$7,971.00, adicionalmente a partir de 101 kg. hasta 999kg se cobrará \$5.00 por cada kilo extra solicitado.
 
-\-3.- \$10,227.00 por 1000kg
+d) -3.- \$10,227.00 por 1000kg
 
-\-4.- \$10,227.00, adicionalmente a partir de 1001 kg en adelante se cobrará \$ 17.00 por tonelada extra solicitada.
+d) -4.- \$10,227.00, adicionalmente a partir de 1001 kg en adelante se cobrará \$ 17.00 por tonelada extra solicitada.
 
-\- Uso y compra-venta de artificios, se cobrara por pieza o metro \$1,000.00
-
-Adicionalmente, se aplicarán las siguientes cuotas por piezas o metros adicionales:
-
-\-1.- De 01 a 50 piezas o metros \$100.00
-
-\-2.- De 51 a 100 piezas o metros \$200.00
-
-\-3.- De 101 a 200 piezas o metros \$300.00
-
-\-4.- De 201 a 500 piezas o metros \$500.00
-
-\-5.- De 501 a 1000 piezas o metros \$800.00
-
-\- Almacenamiento de artificios, se cobrara por pieza o metro \$500.00
+e). - Uso y compra-venta de artificios, se cobrara por pieza o metro \$1,000.00
 
 Adicionalmente, se aplicarán las siguientes cuotas por piezas o metros adicionales:
 
-\-1.- De 01 a 50 piezas o metros \$100.00
+e) -1.- De 01 a 50 piezas o metros \$100.00
 
-\-2.- De 51 a 100 piezas o metros \$200.00
+e) -2.- De 51 a 100 piezas o metros \$200.00
 
-\-3.- De 101 a 200 piezas o metros \$300.00
+e) -3.- De 101 a 200 piezas o metros \$300.00
 
-\-4.- De 201 a 500 piezas o metros \$500.00
+e) -4.- De 201 a 500 piezas o metros \$500.00
 
-\-5.- De 501 a 1000 piezas o metros \$800.00
+e) -5.- De 501 a 1000 piezas o metros \$800.00
 
-\- Uso y compra-venta de substancias químicas relacionadas con explosivos, se cobrará \$5.00 por litro o kilogramo.
+f). - Almacenamiento de artificios, se cobrara por pieza o metro \$500.00
 
-*ADICIONADO [N. DE E. CON SUS SUBINCISOS], B.O. 26 DE DICIEMBRE DE 2025*
+Adicionalmente, se aplicarán las siguientes cuotas por piezas o metros adicionales:
 
-bis.- Uso y compra-venta de sustancias químicas relacionadas con explosivos utilizadas en la agricultura, se cobrará:
+f) -1.- De 01 a 50 piezas o metros \$100.00
 
-bis-1.- De 01 a 1000 litros o kilogramos \$1,250.00
+f) -2.- De 51 a 100 piezas o metros \$200.00
 
-bis-2.- De 1,001 a 5,000 litros o kilogramos \$1,750.00
+f) -3.- De 101 a 200 piezas o metros \$300.00
 
-bis-3.- De 5,001 a 10,000 litros o kilogramos \$2,250.00
+f) -4.- De 201 a 500 piezas o metros \$500.00
 
-bis-4.- De 10,00 l a 50,000 litros o kilogramos \$2,750.00
+f) -5.- De 501 a 1000 piezas o metros \$800.00
 
-bis-5.- De 50,001 a 100,000 litros o kilogramos \$3,250.00
-
-bis-6.- De 100,001 a 500,000 litros o kilogramos \$3,750.00
-
-bis-7.- De 500,001 a 1,000,000 litros o kilogramos \$4,250.00
-
-bis-8.- A partir de 1,000,001 litros o kilogramos, se cobrará por cada litro o kilogramo adicional la cantidad de \$0.05 centavos ( cinco centavos, moneda nacional).
-
-\- Almacenamiento de substancias químicas relacionadas con explosivos, se cobrará \$3.00 por litro o kilogramo.
+g). - Uso y compra-venta de substancias químicas relacionadas con explosivos, se cobrará \$5.00 por litro o kilogramo.
 
 *ADICIONADO [N. DE E. CON SUS SUBINCISOS], B.O. 26 DE DICIEMBRE DE 2025*
 
-bis- Almacenamiento de sustancias químicas relacionadas con explosivos utilizadas en la agricultura, se cobrará:
+g) bis.- Uso y compra-venta de sustancias químicas relacionadas con explosivos utilizadas en la agricultura, se cobrará:
 
-bis-1.- De 01 a 1000 litros o kilogramos \$150.00
+g) bis-1.- De 01 a 1000 litros o kilogramos \$1,250.00
 
-bis-2.- De 1,001 a 5,000 litros o kilogramos \$650.00
+g) bis-2.- De 1,001 a 5,000 litros o kilogramos \$1,750.00
 
-bis-3.- De 5,001 a 10,000 litros o kilogramos \$1,150.00
+g) bis-3.- De 5,001 a 10,000 litros o kilogramos \$2,250.00
 
-bis-4.-De 10,001 a 50,000 litros o kilogramos \$1,650.00
+g) bis-4.- De 10,00 l a 50,000 litros o kilogramos \$2,750.00
 
-bis-5.-De 50,001 a 100,000 litros o kilogramos \$2,150.00
+g) bis-5.- De 50,001 a 100,000 litros o kilogramos \$3,250.00
 
-bis-6.- De 100,001 a 500,000 litros o kilogramos \$2,650.00
+g) bis-6.- De 100,001 a 500,000 litros o kilogramos \$3,750.00
 
-bis-7.- De 500,001 a 1,000,000 litros o kilogramos \$3,150.00
+g) bis-7.- De 500,001 a 1,000,000 litros o kilogramos \$4,250.00
 
-bis-8.- A partir de 1,000,001 litros o kilogramos, se cobrará por cada litro o kilogramo adicional la cantidad de \$0.01 centavo (un centavo, moneda-nacional).
+g) bis-8.- A partir de 1,000,001 litros o kilogramos, se cobrará por cada litro o kilogramo adicional la cantidad de \$0.05 centavos ( cinco centavos, moneda nacional).
+
+h). - Almacenamiento de substancias químicas relacionadas con explosivos, se cobrará \$3.00 por litro o kilogramo.
+
+*ADICIONADO [N. DE E. CON SUS SUBINCISOS], B.O. 26 DE DICIEMBRE DE 2025*
+
+h) bis- Almacenamiento de sustancias químicas relacionadas con explosivos utilizadas en la agricultura, se cobrará:
+
+h) bis-1.- De 01 a 1000 litros o kilogramos \$150.00
+
+h) bis-2.- De 1,001 a 5,000 litros o kilogramos \$650.00
+
+h) bis-3.- De 5,001 a 10,000 litros o kilogramos \$1,150.00
+
+h) bis-4.-De 10,001 a 50,000 litros o kilogramos \$1,650.00
+
+h) bis-5.-De 50,001 a 100,000 litros o kilogramos \$2,150.00
+
+h) bis-6.- De 100,001 a 500,000 litros o kilogramos \$2,650.00
+
+h) bis-7.- De 500,001 a 1,000,000 litros o kilogramos \$3,150.00
+
+h) bis-8.- A partir de 1,000,001 litros o kilogramos, se cobrará por cada litro o kilogramo adicional la cantidad de \$0.01 centavo (un centavo, moneda-nacional).
 
 *ADICIONADO, B.O. 4 DE DICIEMBRE DE 2025*
 
-\- Armas
+i). - Armas
 
 *ADICIONADO [N. DE E. CON SUS NUMERALES], B.O. 4 DE DICIEMBRE DE 2025*
 
-\-1.- Las partes constitutivas de Armas de Fuego que figuran en los artículos 9 y 10 de la Ley Federal de Armas de Fuego y Explosivos, así como las partes constitutivas de armas de gas y de cañones industriales: \$200.00
+i) -1.- Las partes constitutivas de Armas de Fuego que figuran en los artículos 9 y 10 de la Ley Federal de Armas de Fuego y Explosivos, así como las partes constitutivas de armas de gas y de cañones industriales: \$200.00
 
 Adicionalmente, se aplicarán las siguientes cuotas por piezas adicionales:
 
-\-1.1 De 1 a 250 piezas \$1,250.00
+i) -1.1 De 1 a 250 piezas \$1,250.00
 
-\-1.2 De 251 a 500 piezas \$1,800.00
+i) -1.2 De 251 a 500 piezas \$1,800.00
 
-\-1.3 De 501 a 750 piezas \$2,350.00
+i) -1.3 De 501 a 750 piezas \$2,350.00
 
-\-1.4 De 751 a 1000 piezas \$2,900.00
+i) -1.4 De 751 a 1000 piezas \$2,900.00
 
-\-1.5 De 1001 a 1250 piezas \$3,450.00
+i) -1.5 De 1001 a 1250 piezas \$3,450.00
 
-\-1.6 De 1251 a 1500 piezas \$4,000.00
+i) -1.6 De 1251 a 1500 piezas \$4,000.00
 
-\-1.7 De 1501 a 2000 piezas \$4,550.00
+i) -1.7 De 1501 a 2000 piezas \$4,550.00
 
-\-1.8 De 2001 a 3000 piezas \$5,100.00
+i) -1.8 De 2001 a 3000 piezas \$5,100.00
 
-\-1.9 De 3001 a 4000 piezas \$5,650.00
+i) -1.9 De 3001 a 4000 piezas \$5,650.00
 
-\-1.10 De 4001 a 5000 piezas 6,200.00
+i) -1.10 De 4001 a 5000 piezas 6,200.00
 
-\-1.11 De 5001 a 7000 piezas \$6,750.00
+i) -1.11 De 5001 a 7000 piezas \$6,750.00
 
 7.- Para la elaboración de peritajes, a solicitud del interesado, de la evaluación inicial de la contingencia que se presente en la Entidad, por metro cuadrado de construcción, como sigue:
 
-\- Viviendas para cinco familias o más y edificaciones con habitaciones colectivas para más de veinte personas. \$7.00
+a). - Viviendas para cinco familias o más y edificaciones con habitaciones colectivas para más de veinte personas. \$7.00
 
-\- Edificios públicos y salas de espectáculos. \$7.00
+b). - Edificios públicos y salas de espectáculos. \$7.00
 
-\- Instituciones educativas. \$3.00
+c). - Instituciones educativas. \$3.00
 
-\- Hospitales, centros médicos, laboratorios, maternidades y puestos de socorro. \$5.00
+d). - Hospitales, centros médicos, laboratorios, maternidades y puestos de socorro. \$5.00
 
-\- Comercios. \$5.00
+e). - Comercios. \$5.00
 
-\- Almacenes y bodegas. \$7.00
+f). - Almacenes y bodegas. \$7.00
 
-\- Industrias y talleres. \$5.00
+g). - Industrias y talleres. \$5.00
 
-\- Oficinas públicas o privadas. \$7.00
+h). - Oficinas públicas o privadas. \$7.00
 
-\- Terminales terrestres, aéreas y marítimas. \$5.00
+i). - Terminales terrestres, aéreas y marítimas. \$5.00
 
-\- Granjas. \$5.00
+j). - Granjas. \$5.00
 
-\- Centrales de correo, teléfonos, telégrafos, radio, televisión y sistemas de microondas. \$5.00
+k). - Centrales de correo, teléfonos, telégrafos, radio, televisión y sistemas de microondas. \$5.00
 
 8.- Para la elaboración de peritajes a solicitud de parte, en las edificaciones para el almacenamiento, distribución o expendio de hidrocarburo, como sigue:
 
-\- De 1000 a 5000 litros. \$16,064.00
+a). - De 1000 a 5000 litros. \$16,064.00
 
-\- De 5001 a 20000 litros. \$24,093.00
+b). - De 5001 a 20000 litros. \$24,093.00
 
-\- De 20001 a 100000 litros. \$40,152.00
+c). - De 20001 a 100000 litros. \$40,152.00
 
-\- De 100001 a 250000 litros. \$56,213.00
+d). - De 100001 a 250000 litros. \$56,213.00
 
-\- De 250001 litros en adelante. \$96,360.00
+e). - De 250001 litros en adelante. \$96,360.00
 
 9.- Por la elaboración de peritajes de causalidad, a solicitud del interesado, que servirán de apoyo para programas preventivos y dictámenes en materia de protección civil, por metro cuadrado de construcción, como sigue:
 
-\- Viviendas para cinco familias o más y edificaciones con habitaciones colectivas para más de veinte personas. \$20.00
+a). - Viviendas para cinco familias o más y edificaciones con habitaciones colectivas para más de veinte personas. \$20.00
 
-\- Edificios públicos y salas de espectáculos. \$20.00
+b). - Edificios públicos y salas de espectáculos. \$20.00
 
-\- Instituciones educativas. \$11.00
+c). - Instituciones educativas. \$11.00
 
-\- Hospitales, centros médicos, laboratorios, maternidades y puestos de socorro. \$14.00
+d). - Hospitales, centros médicos, laboratorios, maternidades y puestos de socorro. \$14.00
 
-\- Comercios. \$14.00
+e). - Comercios. \$14.00
 
-\- Almacenes y bodegas. \$20.00
+f). - Almacenes y bodegas. \$20.00
 
-\- Industrias y talleres. \$20.00
+g). - Industrias y talleres. \$20.00
 
-\- Oficinas públicas o privadas. \$14.00
+h). - Oficinas públicas o privadas. \$14.00
 
-\- Terminales terrestres, aéreas y marítimas. \$20.00
+i). - Terminales terrestres, aéreas y marítimas. \$20.00
 
-\- Granjas. \$12.00
+j). - Granjas. \$12.00
 
-\- Centrales de correo, teléfonos, telégrafos, radio, televisión y sistemas de microondas. \$20.00
+k). - Centrales de correo, teléfonos, telégrafos, radio, televisión y sistemas de microondas. \$20.00
 
 10.- Para la elaboración de peritajes de causalidad a solicitud del interesado en las edificaciones para el almacenamiento, distribución o expendio de hidrocarburo, como sigue:
 
-\- De 1000 a 5000 litros \$24,093.00
+a). - De 1000 a 5000 litros \$24,093.00
 
-\- De 5001 a 20000 litros \$32,122.00
+b). - De 5001 a 20000 litros \$32,122.00
 
-\- De 20001 a 100000 litros \$48,183.00
+c). - De 20001 a 100000 litros \$48,183.00
 
-\- De 100001 a 250000 litros \$64,241.00
+d). - De 100001 a 250000 litros \$64,241.00
 
-\- De 250001 litros en adelante \$96,360.00
+e). - De 250001 litros en adelante \$96,360.00
 
 11.- Por la elaboración de programas internos de protección civil, con el que deberán contar los propietarios, poseedores, administradores o encargados de inmuebles o edificaciones que por su uso y destino concentren o reciban una afluencia masiva de personas, o bien representen un riesgo de daños para la población. \$8,035.00
 
@@ -7158,21 +7158,21 @@ A partir de \$13,000.00 dependiendo de las características propias de cada inmu
 
 *REFORMADO, B.O. 27 DE DICIEMBRE DE 2024*
 
-\- Para la elaboración de programas internos \$20,198.00
+a). - Para la elaboración de programas internos \$20,198.00
 
-\- Para la elaboración de diagnósticos de riesgo. \$14,330.00
+b). - Para la elaboración de diagnósticos de riesgo. \$14,330.00
 
-\- Para capacitación en materia de protección civil. \$10,000.00
+c). - Para capacitación en materia de protección civil. \$10,000.00
 
-\- Elaboración de programas de mantenimiento de instalaciones. \$5,000.00
+d). - Elaboración de programas de mantenimiento de instalaciones. \$5,000.00
 
-\- Elaboración de dictámenes técnicos y peritajes. \$5,000.00
+e). - Elaboración de dictámenes técnicos y peritajes. \$5,000.00
 
-\- En revisión de proyectos de factibilidad. \$8,110.00
+f). - En revisión de proyectos de factibilidad. \$8,110.00
 
-\- En realizar estudios para la continuidad de operaciones. \$5,000.00
+g). - En realizar estudios para la continuidad de operaciones. \$5,000.00
 
-\- En realizar estudios de vulnerabilidad y análisis de riesgos. \$8,110.00
+h). - En realizar estudios de vulnerabilidad y análisis de riesgos. \$8,110.00
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], B.O. 27 DE DICIEMBRE DE 2024*
 
@@ -7180,81 +7180,81 @@ A partir de \$13,000.00 dependiendo de las características propias de cada inmu
 
 *REFORMADO, B.O. 27 DE DICIEMBRE DE 2024*
 
-\- Para la elaboración de programas internos de protección civil \$20,198.00
+a). - Para la elaboración de programas internos de protección civil \$20,198.00
 
-\- Para la elaboración de diagnósticos de riesgo. \$14,330.00
+b). - Para la elaboración de diagnósticos de riesgo. \$14,330.00
 
-\- Para capacitación en materia de protección civil. \$10,000.00
+c). - Para capacitación en materia de protección civil. \$10,000.00
 
-\- Elaboración de programas de mantenimiento de instalaciones. \$3,000.00
+d). - Elaboración de programas de mantenimiento de instalaciones. \$3,000.00
 
-\- Elaboración de dictámenes técnicos y peritajes. \$3,000.00
+e). - Elaboración de dictámenes técnicos y peritajes. \$3,000.00
 
-\- En revisión de proyectos de factibilidad. \$5,793.00
+f). - En revisión de proyectos de factibilidad. \$5,793.00
 
-\- En realizar estudios para la continuidad de operaciones. \$3,000.00
+g). - En realizar estudios para la continuidad de operaciones. \$3,000.00
 
-\- En realizar estudios de vulnerabilidad y análisis de riesgos. \$5,793.00
+h). - En realizar estudios de vulnerabilidad y análisis de riesgos. \$5,793.00
 
 *ADICIONADO [N. DE E. CON SUS INCISOS], B.O. 27 DE DICIEMBRE DE 2024*
 
 22.- Por la dictaminación y autorización del programa especial de protección civil que deberán elaborar los organizadores de espectáculos públicos de concentración masiva de personas en lugares abiertos y de duración temporal dependiendo del aforo estimado para el evento, según el siguiente desglose:
 
-\- Aforo de 500 a 1000 personas \$5,000.00
+a). - Aforo de 500 a 1000 personas \$5,000.00
 
-\- Aforo de 1001 a 2000 personas \$8,000.00
+b). - Aforo de 1001 a 2000 personas \$8,000.00
 
-\- Aforo de 2001 a 5000 personas \$11,000.00
+c). - Aforo de 2001 a 5000 personas \$11,000.00
 
-\- Aforo de 5001 a 10,000 personas \$15,000.00
+d). - Aforo de 5001 a 10,000 personas \$15,000.00
 
-\- Aforo de 10,001 a 20,000 personas \$19,000.00
+e). - Aforo de 10,001 a 20,000 personas \$19,000.00
 
-\- Aforo de 20,001 en adelante de personas \$30,000.00
+f). - Aforo de 20,001 en adelante de personas \$30,000.00
 
 *ADICIONADA, B.O. 30 DE DICIEMBRE DE 2010*
 
-Servicios prestados por la Comisión Estatal de Bienes y Concesiones.
+VIII. Servicios prestados por la Comisión Estatal de Bienes y Concesiones.
 
 1.- Por el uso, goce, aprovechamiento o explotación de bienes del dominio público del Estado, se causarán las siguientes cuotas:
 
 *REFORMADO, B.O. 6 DE AGOSTO DE 2012*
 
-Por el uso y explotación de un espacio público para la instalación de maquinas expendedoras de café, mensualmente. \$ 400.00
+a) Por el uso y explotación de un espacio público para la instalación de maquinas expendedoras de café, mensualmente. \$ 400.00
 
 *REFORMADO, B.O. 6 DE AGOSTO DE 2012*
 
-Por el uso y explotación de un espacio público para la instalación de maquinas expendedoras de snack y sodas, mensualmente. \$ 500.00
+b) Por el uso y explotación de un espacio público para la instalación de maquinas expendedoras de snack y sodas, mensualmente. \$ 500.00
 
 *REFORMADO, B.O. 6 DE AGOSTO DE 2012*
 
-Por el uso y goce de inmuebles de dominio público del estado, mensualmente. \$ 10.00 por m2
+c) Por el uso y goce de inmuebles de dominio público del estado, mensualmente. \$ 10.00 por m2
 
-Por el uso o goce de inmuebles del dominio público del Estado destinados al esparcimiento y recreación de público familiar cuyo cobro se realiza mediante el sistema de boletaje expedidos 2% de los en taquilla. ingresos tarifarios anuales
+d) Por el uso o goce de inmuebles del dominio público del Estado destinados al esparcimiento y recreación de público familiar cuyo cobro se realiza mediante el sistema de boletaje expedidos 2% de los en taquilla. ingresos tarifarios anuales
 
 *REFORMADO, B.O. 6 DE AGOSTO DE 2012*
 
 2.- Por la explotación de bienes del dominio público del Estado (Auditorio Cívico del Estado).
 
-Escuelas públicas, instituciones de gobierno o instituciones de asistencia pública o beneficencia, por función. \$ 7,000.00
+a) Escuelas públicas, instituciones de gobierno o instituciones de asistencia pública o beneficencia, por función. \$ 7,000.00
 
-Empresarios foráneos, por función. \$12,000.00
+b) Empresarios foráneos, por función. \$12,000.00
 
-Empresarios locales, por función. \$ 9,000.00
+c) Empresarios locales, por función. \$ 9,000.00
 
-Empresarios locales por dos funciones en el mismo día. \$12,000.00
+d) Empresarios locales por dos funciones en el mismo día. \$12,000.00
 
-Empresarios locales para obras infantiles, por función. \$ 7,000.00
+e) Empresarios locales para obras infantiles, por función. \$ 7,000.00
 
-Instituciones privadas, por día. \$15,000.00
-
-*ADICIONADO, B.O. 27 DE DICIEMBRE DE 2019*
-
-Renta de las Taquillas del Auditorio Cívico por día por taquilla \$167.00
+f) Instituciones privadas, por día. \$15,000.00
 
 *ADICIONADO, B.O. 27 DE DICIEMBRE DE 2019*
 
-Renta de las Taquillas del Auditorio Cívico por mes por taquilla \$5,000.00
+g) Renta de las Taquillas del Auditorio Cívico por día por taquilla \$167.00
+
+*ADICIONADO, B.O. 27 DE DICIEMBRE DE 2019*
+
+h) Renta de las Taquillas del Auditorio Cívico por mes por taquilla \$5,000.00
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 2012*
 
@@ -7266,7 +7266,7 @@ La realización de pagos por el uso, goce, aprovechamiento o explotación de bie
 
 *ADICIONADA, B.O. 15 DE DICIEMBRE DE 2014*
 
-Servicios prestados por la Secretaría de Gobierno.
+IX. Servicios prestados por la Secretaría de Gobierno.
 
 1.- Por anuencia para la expedición de permisos de caza. \$1,215.00
 
@@ -7276,11 +7276,11 @@ Servicios prestados por la Secretaría de Gobierno.
 
 4.- Anuencias para realización de actividades reguladas por las Leyes de Juegos y Sorteos de Asociaciones Religiosas y Culto Público:
 
-\- Actos de culto público.
+a). - Actos de culto público.
 
-\- Carreras de caballos.
+b). - Carreras de caballos.
 
-\- Peleas de gallos.
+c). - Peleas de gallos.
 
 La cuota a pagar es asignable por la Dependencia que preste el servicio.
 
@@ -7290,11 +7290,11 @@ Ley que regula la operación y funcionamiento de los establecimientos destinados
 
 *ADICIONADA, B.O. 24 DE DICIEMBRE DE 2018*
 
-Servicios prestados por la Comisión del Deporte del Estado de Sonora.
+X. Servicios prestados por la Comisión del Deporte del Estado de Sonora.
 
 1.- Estadios de Softbol.
 
-\- Tarifas con alumbrado.
+a). - Tarifas con alumbrado.
 
 1.- Evento lucrativo deportivo \$2,500.00
 
@@ -7304,13 +7304,13 @@ Servicios prestados por la Comisión del Deporte del Estado de Sonora.
 
 4.- Evento de ligas y/o Asociaciones \$900.00
 
-\- Tarifas sin alumbrado.
+b). - Tarifas sin alumbrado.
 
 1.- Todos los eventos \$350.00
 
 2.- Gimnasio del Estado (Tarifa por evento duración 2 horas).
 
-\- Sin aire acondicionado.
+a). - Sin aire acondicionado.
 
 1.- Evento lucrativo deportivo \$4,800.00
 
@@ -7318,7 +7318,7 @@ Servicios prestados por la Comisión del Deporte del Estado de Sonora.
 
 3.- Evento no lucrativo. \$2,400.00
 
-\- Con aire acondicionado.
+b). - Con aire acondicionado.
 
 1.- Evento lucrativo deportivo. \$10,800.00
 
@@ -7328,7 +7328,7 @@ Servicios prestados por la Comisión del Deporte del Estado de Sonora.
 
 3.- Estadio Héroes de Nacozari (Tarifa por evento).
 
-\- Tarifas sin alumbrado.
+a). - Tarifas sin alumbrado.
 
 1.- Evento lucrativo deportivo. \$65,000.00
 
@@ -7336,7 +7336,7 @@ Servicios prestados por la Comisión del Deporte del Estado de Sonora.
 
 3.- Evento no lucrativo \$27,500.00
 
-\- Tarifas con alumbrado.
+b). - Tarifas con alumbrado.
 
 1\. - Primera vez en el mes \$100,000.00 adicionales a las tarifas sin luz.
 
@@ -7446,11 +7446,11 @@ Tarifas con alumbrado.
 
 13.- Campo de Fútbol.
 
-\- Sin alumbrado. \$350.00
+a). - Sin alumbrado. \$350.00
 
 14.- Campo de Softbol.
 
-\- Sin alumbrado. \$350.00
+a). - Sin alumbrado. \$350.00
 
 15.- Arrendamiento de Centro de Usos Múltiples (CUM).
 
@@ -7474,15 +7474,15 @@ Los recursos que se obtengan por parte del Estado por los servicios señalados e
 
 *ADICIONADA [N. DE E. CON SU NUMERAL E INCISOS], B.O. 24 DE DICIEMBRE DE 2018*
 
-Arrendamiento del Teatro Auditorio del Colegio de Bachilleres del Estado de Sonora (COBACH).
+XI. Arrendamiento del Teatro Auditorio del Colegio de Bachilleres del Estado de Sonora (COBACH).
 
 1.- Arancel Base.
 
-\- Por hora. \$1,500.00
+a). - Por hora. \$1,500.00
 
-\- Mínimo 4 horas por día. \$6,000.00
+b). - Mínimo 4 horas por día. \$6,000.00
 
-\- Máximo 12 horas por día. \$18,000.00
+c). - Máximo 12 horas por día. \$18,000.00
 
 Los pagos por los servicios señalados en la presente fracción no causarán el Impuesto para el Sostenimiento de las Universidades de Sonora, las Contribuciones para el Consejo Estatal de Concertación para la Obra Pública ni la contribución a la Infraestructura Educativa, establecidos en la presente Ley.
 
@@ -7492,7 +7492,7 @@ Los recursos que se obtengan por parte del Estado por los servicios señalados e
 
 *ADICIONADA [N. DE E. CON SUS NUMERALES], B.O. 24 DE DICIEMBRE DE 2018*
 
-Renta de Teatro de la Ciudad de la Casa de la Cultura.
+XII. Renta de Teatro de la Ciudad de la Casa de la Cultura.
 
 1.- Por 5 horas. \$18,311.00
 
@@ -7504,13 +7504,13 @@ Los pagos por los servicios señalados en la presente fracción no causarán el 
 
 Los recursos que se obtengan por parte del Estado por los servicios señalados en la presente fracción serán destinados a este Organismo Público Descentralizado para la operación del mismo.
 
-(DEROGADA, B.O. 27 DE DICIEMBRE DE 2019)
+XIII. (DEROGADA, B.O. 27 DE DICIEMBRE DE 2019)
 
-(DEROGADA, B.O. 27 DE DICIEMBRE DE 2024)
+XIV. (DEROGADA, B.O. 27 DE DICIEMBRE DE 2024)
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], B.O. 30 DE DICIEMBRE DE 2022*
 
-Instituto de Movilidad y Transporte para el Estado de Sonora.
+XV. Instituto de Movilidad y Transporte para el Estado de Sonora.
 
 *ADICIONADO, B.O. 24 DE DICIEMBRE DE 2018*
 
@@ -7536,15 +7536,15 @@ El costo de los numerales 3 y 3 BIS estarán sujetos a la tarifa autorizada y pu
 
 *REFORMADO [N. DE E. ADICIONADO], B.O. 28 DE DICIEMBRE DE 2023*
 
-Menos de 3 años de antigüedad: Desde \$10,001.00 hasta \$12,000.00
+a) Menos de 3 años de antigüedad: Desde \$10,001.00 hasta \$12,000.00
 
 *REFORMADO [N. DE E. ADICIONADO], B.O. 28 DE DICIEMBRE DE 2023*
 
-Entre 3 y 6 años de antigüedad: Desde \$7,001.00 hasta \$10,000.00
+b) Entre 3 y 6 años de antigüedad: Desde \$7,001.00 hasta \$10,000.00
 
 *REFORMADO [N. DE E. ADICIONADO], B.O. 28 DE DICIEMBRE DE 2023*
 
-Entre 6 y 10 años de antigüedad: Desde \$6.001 hasta \$7,000.00
+c) Entre 6 y 10 años de antigüedad: Desde \$6.001 hasta \$7,000.00
 
 *ADICIONADO, B.O. 24 DE DICIEMBRE DE 2018*
 
@@ -7556,7 +7556,7 @@ Los recursos que se obtengan por parte del Estado por los servicios señalados e
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], B.O. 12 DE DICIEMBRE DE 2025*
 
-Otros servicios prestados en materia de Ecología y Desarrollo Sustentable, derivados del Delfinario Sonora
+XVI. Otros servicios prestados en materia de Ecología y Desarrollo Sustentable, derivados del Delfinario Sonora
 
 *ADICIONADO, B.O. 27 DE DICIEMBRE DE 2024*
 
@@ -7582,27 +7582,27 @@ Otros servicios prestados en materia de Ecología y Desarrollo Sustentable, deri
 
 6.- Servicio de fotografía digital en las instalaciones del Delfinario Sonora:
 
-1 pieza fotográfica con lobos marinos \$250.00
+a) 1 pieza fotográfica con lobos marinos \$250.00
 
-1 pieza fotográfica con delfín \$250.00
+b) 1 pieza fotográfica con delfín \$250.00
 
-4 piezas fotográficas con lobo marino y/o delfín \$600.00
+c) 4 piezas fotográficas con lobo marino y/o delfín \$600.00
 
-6 piezas fotográficas con lobo marino y/o delfín \$800.00
+d) 6 piezas fotográficas con lobo marino y/o delfín \$800.00
 
-20 piezas fotográficas con lobo marino y/o delfín \$1,500.00
+e) 20 piezas fotográficas con lobo marino y/o delfín \$1,500.00
 
-paquete ilimitado de piezas fotográficas con lobo marino y/o delfín \$2,500.00
+f) paquete ilimitado de piezas fotográficas con lobo marino y/o delfín \$2,500.00
 
 *REFORMADO [N. DE E. CON SUS INCISOS], B.O. 12 DE DICIEMBRE DE 2025*
 
 7.- Servicio por el uso y disfrute de las instalaciones del Delfinario Sonora. Tratándose de:
 
-Niños menores de tres años: Gratuito
+a) Niños menores de tres años: Gratuito
 
-Niños de tres a doce años: \$100.00
+b) Niños de tres a doce años: \$100.00
 
-Adolescentes y adultos: \$200.00
+c) Adolescentes y adultos: \$200.00
 
 8.- (DEROGADO, B.O. 12 DE DICIEMBRE DE 2025)
 
@@ -7616,7 +7616,7 @@ Asimismo, a las tarifas contempladas en los numerales del 1 al 8 de esta fracci�
 
 *ADICIONADA [N. DE E. CON SUS NUMERALES E INCISOS], B.O. 27 DE DICIEMBRE DE 2019*
 
-Servicios prestados por la Procuraduría Ambiental del Estado de Sonora:
+XVII. Servicios prestados por la Procuraduría Ambiental del Estado de Sonora:
 
 1.- (DEROGADO, B.O. 30 DE DICIEMBRE DE 2022)
 
@@ -7678,7 +7678,7 @@ Los recursos que se obtengan por parte del Estado por los servicios señalados e
 
 *ADICIONADA [N. DE E. CON SUS NUMERALES], B.O. 30 DE DICIEMBRE DE 2022*
 
-Servicios prestados por la Fiscalía General de Justicia del Estado de Sonora:
+XVIII. Servicios prestados por la Fiscalía General de Justicia del Estado de Sonora:
 
 1.- Por expedición de certificados sobre antecedentes penales, por cada uno. \$114.00
 
@@ -7688,11 +7688,11 @@ Servicios prestados por la Fiscalía General de Justicia del Estado de Sonora:
 
 4.- Por la expedición de copias certificadas de carpetas y/o documentos.
 
-\- \$108.00 Primera hoja certificada
+a). - \$108.00 Primera hoja certificada
 
-\- \$10.00 Siguientes hojas certificadas
+b). - \$10.00 Siguientes hojas certificadas
 
-\- \$108.00 por copia simple de hasta 20 fojas útiles.
+c). - \$108.00 por copia simple de hasta 20 fojas útiles.
 
 5.- Por la expedición de constancias de denuncia de pérdida o extravío de documentos u objetos. \$108.00
 
@@ -7702,21 +7702,21 @@ Los recursos que se obtengan por parte del Estado por los servicios señalados e
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], B.O. 12 DE DICIEMBRE DE 2025*
 
-Servicios prestados por la Dirección General de Operación de la Red Estatal de Telecomunicaciones de la Agencia de Transformación Digital y Telecomunicaciones del Estado de Sonora:
+XIX. Servicios prestados por la Dirección General de Operación de la Red Estatal de Telecomunicaciones de la Agencia de Transformación Digital y Telecomunicaciones del Estado de Sonora:
 
-\- Por servicio de Telefonía
+a). - Por servicio de Telefonía
 
 Rango de costos: Desde \$150.00 hasta \$1,500.00
 
-\- Por servicio de Radiocomunicación
+b). - Por servicio de Radiocomunicación
 
 Rango de costos: Desde \$300.00 hasta \$8,000.00
 
-\- Por servicio de Conectividad
+c). - Por servicio de Conectividad
 
 Rango de costos: Desde \$400.00 hasta \$5,000.00
 
-\- Por renta de Infraestructura activa/pasiva
+d). - Por renta de Infraestructura activa/pasiva
 
 Rango de costos: Desde \$2,000.00 hasta \$11,000.00
 
@@ -7786,7 +7786,7 @@ BENJAMIN HURTADO ARELLANO.
 
 DIPUTADO SECRETARIO.
 
-ENRIQUE MORAILA VALDEZ.
+LIC. ENRIQUE MORAILA VALDEZ.
 
 DIPUTADO SECRETARIO.
 
@@ -8056,17 +8056,17 @@ La presente Ley entrará en vigor, previa su publicación en el Boletín Oficial
 
 Durante el período comprendido de la fecha de entrada en vigor de la presente Ley hasta el 31 de diciembre de 1996, se aplicarán las siguientes disposiciones transitorias:
 
-Los contribuyentes que realicen actividades empresariales y generen en forma directa nuevos empleos en la Entidad, gozarán de una reducción del 100% en el pago del Impuesto Sobre Remuneraciones al Trabajo Personal que causen las remuneraciones que correspondan a dichos empleos.
+I. Los contribuyentes que realicen actividades empresariales y generen en forma directa nuevos empleos en la Entidad, gozarán de una reducción del 100% en el pago del Impuesto Sobre Remuneraciones al Trabajo Personal que causen las remuneraciones que correspondan a dichos empleos.
 
 Para efectos de la disposición anterior, se considerarán nuevos empleos, todos aquellos que se contraten en forma adicional a la plantilla de personal que tengan las empresas al 15 de diciembre de 1995.
 
-Los contribuyentes que inicien actividades empresariales en el Estado gozarán de una reducción del 100% en el pago del Impuesto Sobre Remuneraciones al Trabajo Personal durante dicho período.
+II. Los contribuyentes que inicien actividades empresariales en el Estado gozarán de una reducción del 100% en el pago del Impuesto Sobre Remuneraciones al Trabajo Personal durante dicho período.
 
 Para los efectos del párrafo anterior, se entiende como fecha de iniciación de operaciones aquella en que tenga lugar la apertura del establecimiento.
 
 No quedan comprendidos en esta disposición, aquellas empresas que con anterioridad al año de 1996, ya se encontraban operando, así como aquellas que durante dicho ejercicio cambien de nombre, giro, domicilio, denominación o razón social.
 
-Tratándose de la inscripción de escrituras constitutivas de sociedades mercantiles que realicen actividades empresariales, el importe de la cuota por la prestación del servicio a que se refiere el Artículo 321 apartado 9 de la Ley de Hacienda del Estado, se reducirá en un 50%.
+III. Tratándose de la inscripción de escrituras constitutivas de sociedades mercantiles que realicen actividades empresariales, el importe de la cuota por la prestación del servicio a que se refiere el Artículo 321 apartado 9 de la Ley de Hacienda del Estado, se reducirá en un 50%.
 
 **Artículo TERCERO.**
 
@@ -8314,13 +8314,13 @@ El Registro Estatal Vehicular a que se refiere el primer párrafo de este artíc
 
 Para los efectos de las modificaciones a la Ley que Regula la Operación y Funcionamiento de los Establecimientos Destinados a la Fabricación, Envasamiento, Distribución, Almacenamiento, Transportación, Venta y Consumo de Bebidas con Contenido Alcohólico en el Estado de Sonora, previstas en el artículo anterior se estará a lo siguiente:
 
-Los permisionarios que se ubiquen dentro del supuesto a que se refiere el artículo 10 Fracción XV de la Ley que Regula la Operación y Funcionamiento de los Establecimientos Destinados a la Fabricación, Envasamiento, Distribución, Almacenamiento, Transportación, Venta y Consumo de Bebidas con Contenido Alcohólico en el Estado de Sonora, deberán presentar la licencia con la cual se encuentren operando a fin de que les sea canjeada bajo el giro de establecimiento que preste servicios de sorteos y juegos con apuestas, debiendo pagar los derechos correspondientes bajo la denominación del nuevo giro.
+I. Los permisionarios que se ubiquen dentro del supuesto a que se refiere el artículo 10 Fracción XV de la Ley que Regula la Operación y Funcionamiento de los Establecimientos Destinados a la Fabricación, Envasamiento, Distribución, Almacenamiento, Transportación, Venta y Consumo de Bebidas con Contenido Alcohólico en el Estado de Sonora, deberán presentar la licencia con la cual se encuentren operando a fin de que les sea canjeada bajo el giro de establecimiento que preste servicios de sorteos y juegos con apuestas, debiendo pagar los derechos correspondientes bajo la denominación del nuevo giro.
 
 Transcurrido el plazo a que se refiere la fracción II de este artículo, la Secretaría de Hacienda procederá de oficio a la cancelación de las licencias cuyos titulares no hayan solicitado su regularización conforme a esta Ley.
 
 *REFORMADO, B.O. 19 DE DICIEMBRE DEL 2013*
 
-Para los efectos de lo dispuesto en los artículos 45 Bis y 50 Bis de la Ley que Regula la Operación y Funcionamiento de los Establecimientos Destinados a la Fabricación, Envasamiento, Distribución, Almacenamiento, Transportación, Venta y Consumo de Bebidas con Contenido Alcohólico en el Estado de Sonora, el canje de las licencias se efectuará en el transcurso de los meses de enero a mayo del año de calendario que corresponda y tendrá una vigencia de tres años, contados a partir del canje del presente ejercicio de 2014, debiendo presentarse para tales efectos, los requisitos correspondientes.
+II. Para los efectos de lo dispuesto en los artículos 45 Bis y 50 Bis de la Ley que Regula la Operación y Funcionamiento de los Establecimientos Destinados a la Fabricación, Envasamiento, Distribución, Almacenamiento, Transportación, Venta y Consumo de Bebidas con Contenido Alcohólico en el Estado de Sonora, el canje de las licencias se efectuará en el transcurso de los meses de enero a mayo del año de calendario que corresponda y tendrá una vigencia de tres años, contados a partir del canje del presente ejercicio de 2014, debiendo presentarse para tales efectos, los requisitos correspondientes.
 
 Transcurrido el plazo a que se refiere el párrafo anterior, la Secretaría de Hacienda procederá de oficio a la cancelación de las licencias cuyos titulares no hayan solicitado su regularización conforme a esta Ley.
 
@@ -8518,11 +8518,11 @@ Tratándose de créditos fiscales por contribuciones que debieron pagarse antes 
 
 Se autoriza a la Secretaría de Hacienda a efectuar sustitución de la garantía de créditos fiscales pendientes de pago, en aquellos casos en que se hubiere:
 
-Practicado embargo sin sustracción.
+a) Practicado embargo sin sustracción.
 
-Se hubiesen embargado bienes muebles cuyo valor en el mercado se demerite.
+b) Se hubiesen embargado bienes muebles cuyo valor en el mercado se demerite.
 
-No sean bienes de fácil enajenación o requieran cuidados especiales.
+c) No sean bienes de fácil enajenación o requieran cuidados especiales.
 
 Para dicha sustracción, se aplicará la prelación establecida del artículo 151 del Código Fiscal del Estado de Sonora, en el caso de sustitución de bienes.
 

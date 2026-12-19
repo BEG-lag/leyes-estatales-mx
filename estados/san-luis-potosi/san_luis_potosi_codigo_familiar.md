@@ -127,21 +127,21 @@ Se entiende por violencia vicaria, las acciones de violencia ejercida sobre las 
 
 Se manifiesta a través de diversas conductas, entre otras:
 
-Amenazar con causar daño a las hijas e hijos;
+I. Amenazar con causar daño a las hijas e hijos;
 
-Amenazar con ocultar, retener, o sustraer a hijas e hijos fuera de su domicilio o de su lugar habitual de residencia;
+II. Amenazar con ocultar, retener, o sustraer a hijas e hijos fuera de su domicilio o de su lugar habitual de residencia;
 
-Utilizar a las hijas e hijos para obtener información respecto de la madre;
+III. Utilizar a las hijas e hijos para obtener información respecto de la madre;
 
-Promover, incitar o fomentar actos de violencia física de hijas e hijos en contra de la madre;
+IV. Promover, incitar o fomentar actos de violencia física de hijas e hijos en contra de la madre;
 
-Promover, incitar o fomentar actos de violencia psicológica que descalifiquen la figura materna afectando el vínculo materno filial;
+V. Promover, incitar o fomentar actos de violencia psicológica que descalifiquen la figura materna afectando el vínculo materno filial;
 
-Ocultar, retener o sustraer a hijas e hijos, así como a familiares o personas allegadas;
+VI. Ocultar, retener o sustraer a hijas e hijos, así como a familiares o personas allegadas;
 
-Interponer acciones legales con base en hechos falsos o inexistentes, en contra de las mujeres para obtener la guarda y custodia, cuidados y atenciones o pérdida de la patria potestad de las hijas e hijos en común; y
+VII. Interponer acciones legales con base en hechos falsos o inexistentes, en contra de las mujeres para obtener la guarda y custodia, cuidados y atenciones o pérdida de la patria potestad de las hijas e hijos en común; y
 
-Condicionar el cumplimiento de las obligaciones alimentarias a las mujeres y a sus hijas e hijos.
+VIII. Condicionar el cumplimiento de las obligaciones alimentarias a las mujeres y a sus hijas e hijos.
 
 ###### Artículo 13.
 
@@ -187,17 +187,17 @@ El matrimonio deberá celebrarse ante las o los oficiales del Registro Civil que
 
 Serán requisitos para contraer matrimonio:
 
-Celebrarse ante el Oficial del Registro Civil, habiendo satisfecho las formalidades exigidas por la ley;
+I. Celebrarse ante el Oficial del Registro Civil, habiendo satisfecho las formalidades exigidas por la ley;
 
 *REFORMADA, P.O. 17 DE SEPTIEMBRE DE 2015*
 
-La edad legal para contraer matrimonio es de dieciocho años cumplidos;
+II. La edad legal para contraer matrimonio es de dieciocho años cumplidos;
 
-Expresar la voluntad para unirse en matrimonio;
+III. Expresar la voluntad para unirse en matrimonio;
 
-Estar libre de impedimento legal, y
+IV. Estar libre de impedimento legal, y
 
-Certificado médico en el que se establezca el estado de salud de las o los pretendientes.
+V. Certificado médico en el que se establezca el estado de salud de las o los pretendientes.
 
 *ADICIONADO, P.O. 8 DE NOVIEMBRE DE 2016*
 
@@ -207,11 +207,11 @@ Certificado médico en el que se establezca el estado de salud de las o los pret
 
 El matrimonio se disuelve:
 
-Por muerte de uno de los cónyuges;
+I. Por muerte de uno de los cónyuges;
 
-Por divorcio, y
+II. Por divorcio, y
 
-Por nulidad judicialmente declarada.
+III. Por nulidad judicialmente declarada.
 
 ###### Artículo 19.
 
@@ -231,17 +231,17 @@ Bajo ninguna circunstancia se celebrarán matrimonios de menores de dieciocho a�
 
 Son impedimentos para celebrar el matrimonio civil:
 
-(DEROGADA, P.O. 17 DE SEPTIEMBRE DE 2015)
+I. (DEROGADA, P.O. 17 DE SEPTIEMBRE DE 2015)
 
-El parentesco por consanguinidad sin limitación del grado en línea recta ascendente o descendente. En línea colateral hasta el tercer grado;
+II. El parentesco por consanguinidad sin limitación del grado en línea recta ascendente o descendente. En línea colateral hasta el tercer grado;
 
-Cuando se prive de la vida a alguno de los cónyuges para contraer matrimonio con el que quede libre;
+III. Cuando se prive de la vida a alguno de los cónyuges para contraer matrimonio con el que quede libre;
 
-El consentimiento obtenido por violencia de cualquier tipo;
+IV. El consentimiento obtenido por violencia de cualquier tipo;
 
-La incapacidad legal declarada judicialmente, y
+V. La incapacidad legal declarada judicialmente, y
 
-Si el matrimonio subsiste por estar casado alguno de los pretendientes.
+VI. Si el matrimonio subsiste por estar casado alguno de los pretendientes.
 
 ###### Artículo 23.
 
@@ -283,15 +283,15 @@ Los cónyuges deberán vivir juntos en el domicilio conyugal. Se considera domic
 
 Cualquiera de los cónyuges, o ambos, podrán solicitar a la autoridad judicial su separación temporal del domicilio conyugal:
 
-Cuando alguno de ellos traslade su domicilio a país extranjero, a no ser que lo haga por razón de servicio público o social;
+I. Cuando alguno de ellos traslade su domicilio a país extranjero, a no ser que lo haga por razón de servicio público o social;
 
-Cuando el domicilio conyugal se establezca en lugar insalubre o indecoroso;
+II. Cuando el domicilio conyugal se establezca en lugar insalubre o indecoroso;
 
-Cuando alguno de ellos padezca temporalmente enfermedad psíquica y ésta represente un riesgo para la familia. Al cesar el peligro, los cónyuges deberán reunirse nuevamente;
+III. Cuando alguno de ellos padezca temporalmente enfermedad psíquica y ésta represente un riesgo para la familia. Al cesar el peligro, los cónyuges deberán reunirse nuevamente;
 
-Cuando uno de los cónyuges intente denunciar o haya denunciado la comisión de un delito, atribuido al otro cónyuge, y
+IV. Cuando uno de los cónyuges intente denunciar o haya denunciado la comisión de un delito, atribuido al otro cónyuge, y
 
-Cuando uno de los cónyuges realice actos de violencia familiar contra el otro, o hacia las hijas o los hijos de ambos o de alguno de ellos.
+V. Cuando uno de los cónyuges realice actos de violencia familiar contra el otro, o hacia las hijas o los hijos de ambos o de alguno de ellos.
 
 La separación conyugal otorgada por la autoridad judicial no disuelve el vínculo matrimonial, sólo suspende la obligación de los cónyuges de vivir juntos, pero subsisten todos los demás derechos, deberes y obligaciones entre ellos y con relación a sus hijas o hijos. Al autorizar la separación, que no excederá de seis meses, la autoridad judicial deberá proveer sobre los alimentos, guarda y custodia de los hijos.
 
@@ -353,9 +353,9 @@ Los cónyuges durante el matrimonio podrán ejercitar los derechos y acciones qu
 
 Se reconocen dos regímenes matrimoniales con relación a los bienes de los cónyuges, que son:
 
-Sociedad conyugal, y
+I. Sociedad conyugal, y
 
-Separación de bienes.
+II. Separación de bienes.
 
 ###### Artículo 41.
 
@@ -403,13 +403,13 @@ En caso de ausencia declarada judicialmente o de incapacidad sobrevenida en uno 
 
 La sociedad conyugal legal termina:
 
-Por disolución del matrimonio;
+I. Por disolución del matrimonio;
 
-Por la voluntad de los cónyuges;
+II. Por la voluntad de los cónyuges;
 
-Por sentencia que declare la presunción de muerte del cónyuge ausente, y
+III. Por sentencia que declare la presunción de muerte del cónyuge ausente, y
 
-Por resolución judicial.
+IV. Por resolución judicial.
 
 ###### Artículo 52.
 
@@ -483,17 +483,17 @@ Las mismas reglas señaladas en los artículos, 64 y 65 de este Código, se apli
 
 Los elementos esenciales del matrimonio son:
 
-La manifestación de:
+I. La manifestación de:
 
-El consentimiento de los contrayentes para celebrar ese matrimonio.
+a) El consentimiento de los contrayentes para celebrar ese matrimonio.
 
-El reconocimiento que el Estado otorga a ese matrimonio a través de la o el Oficial del Registro Civil.
+b) El reconocimiento que el Estado otorga a ese matrimonio a través de la o el Oficial del Registro Civil.
 
-La declaración de los testigos de que no existe ningún impedimento para celebrar el matrimonio;
+c) La declaración de los testigos de que no existe ningún impedimento para celebrar el matrimonio;
 
-El objeto física y jurídicamente posible, y
+II. El objeto física y jurídicamente posible, y
 
-La solemnidad, la cual consiste en que las manifestaciones de voluntad a que se refiere la fracción I de este artículo, se realicen en el mismo acto.
+III. La solemnidad, la cual consiste en que las manifestaciones de voluntad a que se refiere la fracción I de este artículo, se realicen en el mismo acto.
 
 ###### Artículo 68.
 
@@ -503,13 +503,13 @@ La inexistencia del matrimonio no producirá efecto con relación a los cónyuge
 
 Requisitos de validez:
 
-La licitud en el objeto;
+I. La licitud en el objeto;
 
-La ausencia de vicios del consentimiento, y
+II. La ausencia de vicios del consentimiento, y
 
 *REFORMADA, P.O. 17 DE SEPTIEMBRE DE 2015*
 
-La mayoría de edad.
+III. La mayoría de edad.
 
 #### Capítulo IX · De la Nulidad del Matrimonio
 
@@ -517,13 +517,13 @@ La mayoría de edad.
 
 Son causas de nulidad absoluta:
 
-La relación incestuosa que implica el parentesco consanguíneo en línea recta ascendente o descendente sin limitación de grado, y en línea colateral hasta el tercer grado;
+I. La relación incestuosa que implica el parentesco consanguíneo en línea recta ascendente o descendente sin limitación de grado, y en línea colateral hasta el tercer grado;
 
-La bigamia, entendiendo por ésta la existencia de un vínculo matrimonial anterior;
+II. La bigamia, entendiendo por ésta la existencia de un vínculo matrimonial anterior;
 
-La incapacidad legal declarada judicialmente, y
+III. La incapacidad legal declarada judicialmente, y
 
-Cuando uno (sic) los cónyuges privó de la vida a su cónyuge con el propósito de contraer nuevo matrimonio, o se priva de la vida al cónyuge de la persona con la que se contrae matrimonio.
+IV. Cuando uno (sic) los cónyuges privó de la vida a su cónyuge con el propósito de contraer nuevo matrimonio, o se priva de la vida al cónyuge de la persona con la que se contrae matrimonio.
 
 ###### Artículo 71.
 
@@ -535,19 +535,19 @@ Son causa de nulidad relativa:
 
 *REFORMADA, P.O. 17 DE SEPTIEMBRE DE 2015*
 
-Cuando los contrayentes sean menores de dieciocho años;
+I. Cuando los contrayentes sean menores de dieciocho años;
 
-Los vicios del consentimiento.
+II. Los vicios del consentimiento.
 
 ###### Artículo 73.
 
 La acción de nulidad relativa se extingue:
 
-Cuando haya habido hijas o hijos entre los consortes;
+I. Cuando haya habido hijas o hijos entre los consortes;
 
-(DEROGADA, P.O. 17 DE SEPTIEMBRE DE 2015)
+II. (DEROGADA, P.O. 17 DE SEPTIEMBRE DE 2015)
 
-(DEROGADA, P.O. 17 DE SEPTIEMBRE DE 2015)
+III. (DEROGADA, P.O. 17 DE SEPTIEMBRE DE 2015)
 
 Si no se ejercita la acción dentro de los sesenta días siguientes a la fecha de la celebración del matrimonio, o de la fecha en la cual el interesado tuvo conocimiento de la nulidad.
 
@@ -589,11 +589,11 @@ Declarada la nulidad del matrimonio se procederá a la división de los bienes c
 
 Declarada la nulidad del matrimonio, respecto de las donaciones antenupciales, se observarán las reglas siguientes:
 
-Las que hizo la o el cónyuge inocente al culpable quedarán sin efecto, y las cosas que fueron objeto de ellas se devolverán al donante con todos sus productos;
+I. Las que hizo la o el cónyuge inocente al culpable quedarán sin efecto, y las cosas que fueron objeto de ellas se devolverán al donante con todos sus productos;
 
-Las hechas al inocente por la o el cónyuge que obró de mala fe quedarán subsistentes, y
+II. Las hechas al inocente por la o el cónyuge que obró de mala fe quedarán subsistentes, y
 
-Si los dos cónyuges procedieron de mala fe, las donaciones que se hayan hecho quedarán a favor de sus hijas o hijos. Si no los tienen, los donantes no podrán hacer reclamación alguna con motivo de su liberalidad.
+III. Si los dos cónyuges procedieron de mala fe, las donaciones que se hayan hecho quedarán a favor de sus hijas o hijos. Si no los tienen, los donantes no podrán hacer reclamación alguna con motivo de su liberalidad.
 
 ###### Artículo 82.
 
@@ -627,9 +627,9 @@ La acción de divorcio es personal, y sólo se extingue por la muerte de uno o a
 
 Las dos formas de divorcio para disolver el vínculo matrimonial son:
 
-Incausado, cuando cualquiera de los cónyuges lo solicite, sin que se requiera que se señale la causa, razón o motivo que genere la petición, y
+I. Incausado, cuando cualquiera de los cónyuges lo solicite, sin que se requiera que se señale la causa, razón o motivo que genere la petición, y
 
-Voluntario, cuando ambos cónyuges pueden convenir en divorciarse, en cuyo caso se tramitará por la vía judicial, ante el Juez Familiar, o Mixto; o de forma administrativa ante el Oficial que designe el Director del Registro Civil en el Estado.
+II. Voluntario, cuando ambos cónyuges pueden convenir en divorciarse, en cuyo caso se tramitará por la vía judicial, ante el Juez Familiar, o Mixto; o de forma administrativa ante el Oficial que designe el Director del Registro Civil en el Estado.
 
 ###### Artículo 86 BIS.
 
@@ -639,17 +639,17 @@ La o el cónyuge que desee promover juicio de divorcio incausado, además de cum
 
 *REFORMADA, P.O. 8 DE SEPTIEMBRE DE 2022*
 
-La designación de la persona que tendrá la guarda y custodia de las o los hijos menores, o incapaces; la cual, podrá quedar a cargo de uno solo de los cónyuges o ambos, en términos del artículo 300 BIS de este código;
+I. La designación de la persona que tendrá la guarda y custodia de las o los hijos menores, o incapaces; la cual, podrá quedar a cargo de uno solo de los cónyuges o ambos, en términos del artículo 300 BIS de este código;
 
-Las modalidades bajo las cuales el padre o madre, que no tenga la guarda y custodia, ejercerá el derecho de convivencia;
+II. Las modalidades bajo las cuales el padre o madre, que no tenga la guarda y custodia, ejercerá el derecho de convivencia;
 
-La forma o términos bajo los cuales se atenderán o cubrirán las necesidades de las hijas o hijos y, en su caso, de la o el cónyuge a quien deba darse alimentos, tanto durante el procedimiento, como después de decretarse el divorcio, así como las medidas conducentes, en caso de que la mujer se encuentre encinta; especificándose forma, lugar y fecha del pago, así como la garantía para asegurar el debido cumplimiento;
+III. La forma o términos bajo los cuales se atenderán o cubrirán las necesidades de las hijas o hijos y, en su caso, de la o el cónyuge a quien deba darse alimentos, tanto durante el procedimiento, como después de decretarse el divorcio, así como las medidas conducentes, en caso de que la mujer se encuentre encinta; especificándose forma, lugar y fecha del pago, así como la garantía para asegurar el debido cumplimiento;
 
-La designación de la o el cónyuge al que corresponderá, en su caso, el uso del domicilio conyugal y el menaje de casa;
+IV. La designación de la o el cónyuge al que corresponderá, en su caso, el uso del domicilio conyugal y el menaje de casa;
 
-La forma y términos de administrar los bienes de la sociedad conyugal durante el procedimiento y hasta que se liquide, así como la forma de liquidarla, exhibiendo al efecto, las capitulaciones matrimoniales, el inventario, avalúo y el proyecto de participación. Para el caso de que los cónyuges hayan celebrado el matrimonio bajo el régimen de separación de bienes, deberá tomarse en consideración lo establecido en los artículos siguientes, y
+V. La forma y términos de administrar los bienes de la sociedad conyugal durante el procedimiento y hasta que se liquide, así como la forma de liquidarla, exhibiendo al efecto, las capitulaciones matrimoniales, el inventario, avalúo y el proyecto de participación. Para el caso de que los cónyuges hayan celebrado el matrimonio bajo el régimen de separación de bienes, deberá tomarse en consideración lo establecido en los artículos siguientes, y
 
-La compensación, en el caso de que los cónyuges hayan celebrado el matrimonio bajo el régimen de separación de bienes, la que no podrá ser superior al cincuenta por ciento del valor de los bienes que hubieren adquirido, a que tendrá derecho la o el cónyuge que, durante el matrimonio, se haya dedicado preponderantemente al desempeño del trabajo del hogar y, en su caso, al cuidado de los hijos. El Juez de lo Familiar o el Juez Mixto, en su caso, resolverá atendiendo a las circunstancias específicas de cada caso.
+VI. La compensación, en el caso de que los cónyuges hayan celebrado el matrimonio bajo el régimen de separación de bienes, la que no podrá ser superior al cincuenta por ciento del valor de los bienes que hubieren adquirido, a que tendrá derecho la o el cónyuge que, durante el matrimonio, se haya dedicado preponderantemente al desempeño del trabajo del hogar y, en su caso, al cuidado de los hijos. El Juez de lo Familiar o el Juez Mixto, en su caso, resolverá atendiendo a las circunstancias específicas de cada caso.
 
 Con el convenio de referencia, se dará vista al otro cónyuge, para que al contestar la demanda, manifieste su conformidad con el mismo o, en su caso, presente contrapropuesta de convenio.
 
@@ -685,11 +685,11 @@ El divorcio puede ser demandado cuando así lo considere la o el cónyuge que de
 
 En la demanda de divorcio la parte actora podrá demandar de la o el otro cónyuge, una compensación hasta del cincuenta por ciento del valor de los bienes que hubiere adquirido durante el matrimonio, siempre que:
 
-Hubieran estado casados bajo el régimen de separación de bienes;
+I. Hubieran estado casados bajo el régimen de separación de bienes;
 
-El demandante se haya dedicado en el lapso que duró el matrimonio, preponderantemente, al desempeño del trabajo del hogar y, en su caso, al cuidado de las hijas o hijos, y
+II. El demandante se haya dedicado en el lapso que duró el matrimonio, preponderantemente, al desempeño del trabajo del hogar y, en su caso, al cuidado de las hijas o hijos, y
 
-Durante el matrimonio el demandante no haya adquirido bienes propios, o habiéndolos adquirido, sean notoriamente menores a los de la contraparte.
+III. Durante el matrimonio el demandante no haya adquirido bienes propios, o habiéndolos adquirido, sean notoriamente menores a los de la contraparte.
 
 *REFORMADO, P.O. 19 DE JUNIO DE 2014*
 
@@ -767,27 +767,27 @@ Cuando ambos cónyuges convengan voluntariamente en divorciarse por la vía judi
 
 *REFORMADA, P.O. 8 DE SEPTIEMBRE DE 2022*
 
-Designación de la persona a quien sean confiadas las hijas o hijos del matrimonio, así como el domicilio en el que habitarán, del que se informará en caso de cambio del mismo, tanto durante el procedimiento, como después de ejecutoriado el divorcio, pudiendo optar por una custodia compartida en términos del artículo 300 BIS de este Código;
+I. Designación de la persona a quien sean confiadas las hijas o hijos del matrimonio, así como el domicilio en el que habitarán, del que se informará en caso de cambio del mismo, tanto durante el procedimiento, como después de ejecutoriado el divorcio, pudiendo optar por una custodia compartida en términos del artículo 300 BIS de este Código;
 
-El modo de proveer a las necesidades de las hijas o hijos, tanto durante el procedimiento como después de ejecutoriado el divorcio;
+II. El modo de proveer a las necesidades de las hijas o hijos, tanto durante el procedimiento como después de ejecutoriado el divorcio;
 
 *REFORMADA, P.O. 20 DE JUNIO DE 2022*
 
-La casa que servirá de habitación a la y el cónyuge durante el procedimiento, salvo oposición fundada que se realice en contrario;
+III. La casa que servirá de habitación a la y el cónyuge durante el procedimiento, salvo oposición fundada que se realice en contrario;
 
 *REFORMADA, P.O. 19 DE JUNIO DE 2014*
 
-Si hubiere sociedad conyugal, la manera de administrar los bienes de esta sociedad durante el procedimiento, y la de liquidar dicha sociedad después de ejecutoriado el divorcio, así como la designación de liquidadores. Para tal efecto, se presentará un inventario y avalúo de todos los bienes muebles o inmuebles de la sociedad, y
+IV. Si hubiere sociedad conyugal, la manera de administrar los bienes de esta sociedad durante el procedimiento, y la de liquidar dicha sociedad después de ejecutoriado el divorcio, así como la designación de liquidadores. Para tal efecto, se presentará un inventario y avalúo de todos los bienes muebles o inmuebles de la sociedad, y
 
 *ADICIONADA, P.O. 19 DE JUNIO DE 2014*
 
-En caso de que se haya celebrado el matrimonio bajo el régimen de separación de bienes, se podrá señalar una compensación hasta por el cincuenta por ciento del valor de los bienes adquiridos durante el matrimonio, a la que tendrá derecho el cónyuge; la forma y plazo en que se deberá pagar, presentando inventario y avalúo de los bienes muebles, o inmuebles con los que, en su caso, se solvente dicha compensación, siempre que:
+V. En caso de que se haya celebrado el matrimonio bajo el régimen de separación de bienes, se podrá señalar una compensación hasta por el cincuenta por ciento del valor de los bienes adquiridos durante el matrimonio, a la que tendrá derecho el cónyuge; la forma y plazo en que se deberá pagar, presentando inventario y avalúo de los bienes muebles, o inmuebles con los que, en su caso, se solvente dicha compensación, siempre que:
 
-Hubieran estado casados bajo el régimen de separación de bienes.
+a) Hubieran estado casados bajo el régimen de separación de bienes.
 
-Que la parte a la que se compensará se haya dedicado en el lapso que duró el matrimonio, preponderantemente, al desempeño del trabajo del hogar y, en su caso, al cuidado de las hijas o hijos; o haya colaborado con su trabajo en las actividades mercantiles, industriales o profesionales del otro cónyuge.
+b) Que la parte a la que se compensará se haya dedicado en el lapso que duró el matrimonio, preponderantemente, al desempeño del trabajo del hogar y, en su caso, al cuidado de las hijas o hijos; o haya colaborado con su trabajo en las actividades mercantiles, industriales o profesionales del otro cónyuge.
 
-Durante el matrimonio la parte que se vaya a compensar no haya adquirido bienes propios o habiéndolos adquirido, sean notoriamente menores a los del otro cónyuge.
+c) Durante el matrimonio la parte que se vaya a compensar no haya adquirido bienes propios o habiéndolos adquirido, sean notoriamente menores a los del otro cónyuge.
 
 ###### Artículo 102.
 
@@ -795,15 +795,15 @@ Durante el matrimonio la parte que se vaya a compensar no haya adquirido bienes 
 
 El divorcio voluntario por la vía administrativa podrá darse siempre y cuando:
 
-Ambos cónyuges convengan en divorciarse;
+I. Ambos cónyuges convengan en divorciarse;
 
-Que no hayan procreado, o adoptado hijos, o bien que éstos tengan veinticinco años, y no sean legalmente incapaces;
+II. Que no hayan procreado, o adoptado hijos, o bien que éstos tengan veinticinco años, y no sean legalmente incapaces;
 
-Que la cónyuge no se encuentre embarazada;
+III. Que la cónyuge no se encuentre embarazada;
 
-Que ambos cónyuges manifiesten su voluntad de no reclamarse mutuamente alimentos, gananciales, utilidades o indemnización alguna, y
+IV. Que ambos cónyuges manifiesten su voluntad de no reclamarse mutuamente alimentos, gananciales, utilidades o indemnización alguna, y
 
-En caso de sociedad conyugal, presentarán la liquidación de la misma.
+V. En caso de sociedad conyugal, presentarán la liquidación de la misma.
 
 ###### Artículo 102 BIS.
 
@@ -839,11 +839,11 @@ Si una misma persona establece varias uniones del tipo antes descrito, en ningun
 
 Para que exista jurídicamente el concubinato, es necesario que la manifestación de voluntad se prolongue de manera pública y permanente:
 
-Durante tres años ininterrumpidos;
+I. Durante tres años ininterrumpidos;
 
-Durante dos años si la unión se produjo por medio de rito indígena o religioso de carácter público, o
+II. Durante dos años si la unión se produjo por medio de rito indígena o religioso de carácter público, o
 
-Desde el nacimiento de la primer hija o hijo, si esto ocurre antes de los plazos anteriores.
+III. Desde el nacimiento de la primer hija o hijo, si esto ocurre antes de los plazos anteriores.
 
 ###### Artículo 107.
 
@@ -877,13 +877,13 @@ Las funciones paterno-filiales son iguales en el concubinato y en el matrimonio;
 
 El concubinato se termina por las siguientes causas:
 
-Por acuerdo mutuo entre las partes;
+I. Por acuerdo mutuo entre las partes;
 
-Por abandono del domicilio común por parte de uno de los concubinos, si la separación es injustificada y se prolonga por más de tres meses sin ánimo de reconciliación. Durante este plazo el concubinato sigue produciendo sus efectos, y
+II. Por abandono del domicilio común por parte de uno de los concubinos, si la separación es injustificada y se prolonga por más de tres meses sin ánimo de reconciliación. Durante este plazo el concubinato sigue produciendo sus efectos, y
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2012*
 
-Por muerte de la concubina o el concubinario.
+III. Por muerte de la concubina o el concubinario.
 
 ###### Artículo 113.
 
@@ -913,15 +913,15 @@ Son susceptibles de constituir el patrimonio familiar, los bienes inmuebles, mue
 
 Son objeto de patrimonio de familia:
 
-La casa habitación de la familia;
+I. La casa habitación de la familia;
 
-Un vehículo de transporte;
+II. Un vehículo de transporte;
 
-Los muebles, enseres, menaje y útiles de uso familiar;
+III. Los muebles, enseres, menaje y útiles de uso familiar;
 
-La parcela cultivable cuando la familia dependa de sus productos, así como los semovientes, provisiones y forrajes que sean necesarios para ésta, y
+IV. La parcela cultivable cuando la familia dependa de sus productos, así como los semovientes, provisiones y forrajes que sean necesarios para ésta, y
 
-La maquinaria e instrumentos necesarios para el cultivo de la finca.
+V. La maquinaria e instrumentos necesarios para el cultivo de la finca.
 
 ###### Artículo 116.
 
@@ -963,19 +963,19 @@ El incremento que sobrevenga respecto al valor de los mismos, originado por cual
 
 Para constituir el patrimonio familiar, la o el cónyuge; la concubina o el concubinario; o la hija o el hijo que quieran hacerlo, deberán satisfacer los siguientes requisitos:
 
-Se tramitará ante la autoridad judicial competente del lugar en que se encuentre ubicada la casa habitación, o los demás bienes destinados a la constitución del patrimonio familiar en la vía de jurisdicción voluntaria;
+I. Se tramitará ante la autoridad judicial competente del lugar en que se encuentre ubicada la casa habitación, o los demás bienes destinados a la constitución del patrimonio familiar en la vía de jurisdicción voluntaria;
 
-Indicar de manera clara y precisa los bienes que se pretenden afectar, a fin de poder efectuar oportunamente su inscripción en el Registro Público de la Propiedad y del Comercio;
+II. Indicar de manera clara y precisa los bienes que se pretenden afectar, a fin de poder efectuar oportunamente su inscripción en el Registro Público de la Propiedad y del Comercio;
 
-Ser mayor de edad;
+III. Ser mayor de edad;
 
-Estar domiciliado en el lugar donde pretende constituir el patrimonio de su intención;
+IV. Estar domiciliado en el lugar donde pretende constituir el patrimonio de su intención;
 
-Comprobar los vínculos familiares con y a favor de quienes se va a constituir el patrimonio;
+V. Comprobar los vínculos familiares con y a favor de quienes se va a constituir el patrimonio;
 
-Acreditar que los bienes destinados al patrimonio son legítimos del peticionante, y que los mismos no reportan gravamen alguno, y
+VI. Acreditar que los bienes destinados al patrimonio son legítimos del peticionante, y que los mismos no reportan gravamen alguno, y
 
-Que el valor de los bienes destinados a constituir el patrimonio familiar no exceda el máximo permitido; dicho valor solamente se acreditará mediante avalúo catastral tratándose de inmuebles, en tanto que los bienes muebles serán valuados mediante dictamen pericial.
+VII. Que el valor de los bienes destinados a constituir el patrimonio familiar no exceda el máximo permitido; dicho valor solamente se acreditará mediante avalúo catastral tratándose de inmuebles, en tanto que los bienes muebles serán valuados mediante dictamen pericial.
 
 ###### Artículo 123.
 
@@ -1005,9 +1005,9 @@ Constituido el patrimonio familiar, la familia debe de habitar la casa y usufruc
 
 Puede decretarse judicialmente la disminución del patrimonio familiar, a petición de los cónyuges o concubinos, en los siguientes casos:
 
-Cuando se acredite su disminución por caso fortuito, y
+I. Cuando se acredite su disminución por caso fortuito, y
 
-Por evidente necesidad o beneficio.
+II. Por evidente necesidad o beneficio.
 
 ###### Artículo 129.
 
@@ -1127,15 +1127,15 @@ El principio de reciprocidad alimentaria rige de igual forma en el caso de la ad
 
 Los derechos alimentarios comprenden:
 
-Los alimentos, el vestido, la habitación, la atención médica, la hospitalaria y, en su caso, los gastos del embarazo y parto;
+I. Los alimentos, el vestido, la habitación, la atención médica, la hospitalaria y, en su caso, los gastos del embarazo y parto;
 
-Respecto de las o los menores, además, los gastos necesarios para la educación básica obligatoria del acreedor alimentario, y para proporcionarle algún oficio, arte o profesión honestos y adecuados a sus circunstancias personales;
+II. Respecto de las o los menores, además, los gastos necesarios para la educación básica obligatoria del acreedor alimentario, y para proporcionarle algún oficio, arte o profesión honestos y adecuados a sus circunstancias personales;
 
 *REFORMADA, P.O. 3 DE DICIEMBRE DE 2026*
 
-Respecto a las personas con algún tipo o grado de discapacidad, aquellas personas declaradas en estado de interdicción, además, comprenden lo necesario para lograr, en lo posible, su rehabilitación, desarrollo e inclusión en la sociedad.
+III. Respecto a las personas con algún tipo o grado de discapacidad, aquellas personas declaradas en estado de interdicción, además, comprenden lo necesario para lograr, en lo posible, su rehabilitación, desarrollo e inclusión en la sociedad.
 
-Respecto a las personas adultas mayores que carezcan de capacidad económica se procurará, además, todo lo necesario para su atención geronto-geriátrica, independientemente de su integración al seno familiar.
+IV. Respecto a las personas adultas mayores que carezcan de capacidad económica se procurará, además, todo lo necesario para su atención geronto-geriátrica, independientemente de su integración al seno familiar.
 
 ###### Artículo 151.
 
@@ -1179,15 +1179,15 @@ La obligación de dar alimentos no comprende la de proveer de capital a las hija
 
 Tienen acción para pedir el aseguramiento de los alimentos:
 
-Quien sea acreedor alimentario;
+I. Quien sea acreedor alimentario;
 
-Quien le tenga bajo su patria potestad;
+II. Quien le tenga bajo su patria potestad;
 
-Quien ejerza la tutela;
+III. Quien ejerza la tutela;
 
-Los parientes consanguíneos hasta cuarto grado, y
+IV. Los parientes consanguíneos hasta cuarto grado, y
 
-El Ministerio Público.
+V. El Ministerio Público.
 
 ###### Artículo 159.
 
@@ -1211,21 +1211,21 @@ En los casos en que quienes ejerzan la patria potestad gocen de la mitad del usu
 
 Cesa la obligación de dar alimentos:
 
-Cuando el que la tiene carece de medios para cumplirla;
+I. Cuando el que la tiene carece de medios para cumplirla;
 
-Cuando el acreedor alimentario deja de necesitar los alimentos;
+II. Cuando el acreedor alimentario deja de necesitar los alimentos;
 
-En caso de injuria, falta o daño graves inferidos por el acreedor alimentario contra quien debe prestarlos;
+III. En caso de injuria, falta o daño graves inferidos por el acreedor alimentario contra quien debe prestarlos;
 
-Cuando el acreedor alimentario tenga una conducta viciosa;
+IV. Cuando el acreedor alimentario tenga una conducta viciosa;
 
-Cuando el acreedor alimentario no cumpla con las obligaciones propias de su edad, sin causa justificada;
+V. Cuando el acreedor alimentario no cumpla con las obligaciones propias de su edad, sin causa justificada;
 
-Si el acreedor alimentario, sin consentimiento del que debe dar los alimentos, abandona la casa de éste por causas injustificadas, y
+VI. Si el acreedor alimentario, sin consentimiento del que debe dar los alimentos, abandona la casa de éste por causas injustificadas, y
 
 *REFORMADA, P.O. 30 DE MAYO DE 2017*
 
-En caso de divorcio incausado en los términos del artículo 93 de este Código.
+VII. En caso de divorcio incausado en los términos del artículo 93 de este Código.
 
 ###### Artículo 164.
 
@@ -1251,13 +1251,13 @@ El acreedor alimentario, aun siendo mayor de edad, podrá solicitar el pago retr
 
 Los elementos que deberá considerar el juzgador en relación con el artículo 154 de este Código, a la luz del interés superior de la infancia, y del principio de igualdad y no discriminación, para el cálculo y pertinencia de la pensión alimenticia cuando ésta deba retrotraerse al momento del nacimiento de la persona, derivado del reconocimiento de paternidad y, en caso de que se indique su actualización para modular el monto, serán, los siguientes:
 
-Si existió o no conocimiento previo de su obligación;
+I. Si existió o no conocimiento previo de su obligación;
 
-La buena o mala fe del deudor alimentario, en referencia al conocimiento previo del embarazo o nacimiento de la niña o niño. Lo anterior, por ser una condición esencial para la ponderación de la cuantía;
+II. La buena o mala fe del deudor alimentario, en referencia al conocimiento previo del embarazo o nacimiento de la niña o niño. Lo anterior, por ser una condición esencial para la ponderación de la cuantía;
 
-La actuación del deudor alimentario en el transcurso del proceso para determinar la filiación y los alimentos, y
+III. La actuación del deudor alimentario en el transcurso del proceso para determinar la filiación y los alimentos, y
 
-La buena o mala fe durante la tramitación del proceso; si se mostró coadyuvante en el esclarecimiento de la verdad en la definición de la paternidad.
+IV. La buena o mala fe durante la tramitación del proceso; si se mostró coadyuvante en el esclarecimiento de la verdad en la definición de la paternidad.
 
 ###### Artículo 165.
 
@@ -1295,21 +1295,21 @@ Por orden de la o el Juez, en el Padrón Estatal de Personas Deudoras Alimentari
 
 La o el Juez, ordenará la inscripción en el Padrón Estatal de Personas Deudoras Alimentarias Morosas, mediante oficio que deberá contener los siguientes datos:
 
-Nombre y apellidos de la persona deudora alimentaria morosa;
+I. Nombre y apellidos de la persona deudora alimentaria morosa;
 
-Clave Única del Registro de Población de la persona deudora alimentaria morosa;
+II. Clave Única del Registro de Población de la persona deudora alimentaria morosa;
 
-Registro federal de contribuyentes de la persona deudora alimentaria morosa, en su caso;
+III. Registro federal de contribuyentes de la persona deudora alimentaria morosa, en su caso;
 
-Nombre y apellidos de la persona acreedora o acreedoras alimentarias, siempre y cuando se tenga el consentimiento en el supuesto de ser mayor de edad; para el caso de niñas, niños o adolescentes se reservará su identidad;
+IV. Nombre y apellidos de la persona acreedora o acreedoras alimentarias, siempre y cuando se tenga el consentimiento en el supuesto de ser mayor de edad; para el caso de niñas, niños o adolescentes se reservará su identidad;
 
-Autoridad que ordena el registro;
+V. Autoridad que ordena el registro;
 
-Número de expediente, o causa jurisdiccional de la que deriva la inscripción;
+VI. Número de expediente, o causa jurisdiccional de la que deriva la inscripción;
 
-Monto de la pensión alimenticia decretada, y
+VII. Monto de la pensión alimenticia decretada, y
 
-Monto de las cantidades no suministradas a la fecha del mandato de inscripción, o, en su caso, el número de meses de incumplimiento.
+VIII. Monto de las cantidades no suministradas a la fecha del mandato de inscripción, o, en su caso, el número de meses de incumplimiento.
 
 ###### Artículo 167 QUINQUE.
 
@@ -1317,9 +1317,9 @@ Monto de las cantidades no suministradas a la fecha del mandato de inscripción,
 
 La inscripción en el Padrón Estatal de Personas Deudoras Alimentarias Morosas, tendrá los efectos siguientes:
 
-Constituir prueba plena en el delito de incumplimiento de obligaciones de asistencia familiar, y
+I. Constituir prueba plena en el delito de incumplimiento de obligaciones de asistencia familiar, y
 
-Garantizar la preferencia en el pago de adeudos alimentarios.
+II. Garantizar la preferencia en el pago de adeudos alimentarios.
 
 ###### Artículo 167 Sexies.
 
@@ -1347,9 +1347,9 @@ Todas las personas tienen el derecho a conocer su origen biológico, su ascenden
 
 Se presumen hijas o hijos de los cónyuges, o de los concubinos:
 
-Quienes hayan nacido después de ciento ochenta días contados desde la celebración del matrimonio o iniciado el concubinato, y
+I. Quienes hayan nacido después de ciento ochenta días contados desde la celebración del matrimonio o iniciado el concubinato, y
 
-La hija o el hijo nacido dentro de los trescientos días siguientes a la disolución del matrimonio o concubinato, ya provenga ésta de nulidad, divorcio, separación o muerte del padre o madre. Este término se contará en los casos de divorcio o nulidad desde que quedaron separados de hecho los cónyuges por orden judicial. El mismo término se aplicará para las hijas o hijos nacidos en concubinato.
+II. La hija o el hijo nacido dentro de los trescientos días siguientes a la disolución del matrimonio o concubinato, ya provenga ésta de nulidad, divorcio, separación o muerte del padre o madre. Este término se contará en los casos de divorcio o nulidad desde que quedaron separados de hecho los cónyuges por orden judicial. El mismo término se aplicará para las hijas o hijos nacidos en concubinato.
 
 ###### Artículo 170.
 
@@ -1367,13 +1367,13 @@ El marido podrá desconocer a la hija o hijo nacido después de trescientos día
 
 El marido no podrá desconocer que es padre de la hija o hijo nacido dentro de los ciento ochenta días siguientes a la celebración del matrimonio:
 
-Si se probare que antes de casarse supo del embarazo de su futura consorte; para ésto se requiere un principio de prueba escrita;
+I. Si se probare que antes de casarse supo del embarazo de su futura consorte; para ésto se requiere un principio de prueba escrita;
 
-Si concurrió al levantamiento del acta de nacimiento y si ésta fue firmada por él o contiene su declaración de no saber firmar;
+II. Si concurrió al levantamiento del acta de nacimiento y si ésta fue firmada por él o contiene su declaración de no saber firmar;
 
-Si ha reconocido expresamente por suya a la hija o hijo de su mujer, y
+III. Si ha reconocido expresamente por suya a la hija o hijo de su mujer, y
 
-Si la hija o hijo no nació capaz de vivir.
+IV. Si la hija o hijo no nació capaz de vivir.
 
 ###### Artículo 173.
 
@@ -1401,13 +1401,13 @@ Los herederos del cónyuge o el concubinario, excepto en el caso del artículo a
 
 Si la viuda, la divorciada o aquélla cuyo matrimonio fuere declarado nulo, y contrajera nuevas nupcias dentro los trescientos días después de la disolución del vínculo matrimonial anterior, la filiación de la hija o el hijo, que naciere después de celebrado el nuevo matrimonio, se establecerá conforme a las reglas siguientes:
 
-Se presume que hija o hijo es del primer matrimonio, si nace dentro de los trescientos días siguientes a la disolución del primer matrimonio y antes de ciento ochenta días de la celebración del segundo;
+I. Se presume que hija o hijo es del primer matrimonio, si nace dentro de los trescientos días siguientes a la disolución del primer matrimonio y antes de ciento ochenta días de la celebración del segundo;
 
-Se supone que la hija o hijo es del segundo marido, si nace después de ciento ochenta días de la celebración del segundo matrimonio, aunque el nacimiento tenga lugar dentro de los trescientos días posteriores a la disolución del primer matrimonio;
+II. Se supone que la hija o hijo es del segundo marido, si nace después de ciento ochenta días de la celebración del segundo matrimonio, aunque el nacimiento tenga lugar dentro de los trescientos días posteriores a la disolución del primer matrimonio;
 
-La hija o el hijo se presume nacido fuera del matrimonio, si nace antes de ciento ochenta días de la celebración del segundo matrimonio y después de trescientos días de la disolución del primero, y
+III. La hija o el hijo se presume nacido fuera del matrimonio, si nace antes de ciento ochenta días de la celebración del segundo matrimonio y después de trescientos días de la disolución del primero, y
 
-El que negare las presunciones establecidas en las fracciones I y II de este artículo, deberá probar plenamente la imposibilidad física de que la hija o el hijo sea del marido a quien se atribuye.
+IV. El que negare las presunciones establecidas en las fracciones I y II de este artículo, deberá probar plenamente la imposibilidad física de que la hija o el hijo sea del marido a quien se atribuye.
 
 ###### Artículo 178.
 
@@ -1479,9 +1479,9 @@ Si hubiere hijas o hijos nacidos de dos personas que han vivido públicamente co
 
 Si una persona ha sido reconocida constantemente como hija o hijo de matrimonio o concubinato por la familia de la madre y el padre y en la sociedad, quedará probada la posesión de estado de hija o hijo de matrimonio o concubinato, si además concurre alguna de las circunstancias siguientes:
 
-Que la hija o el hijo haya usado constantemente el apellido del que pretende que es su padre, con anuencia de éste, y
+I. Que la hija o el hijo haya usado constantemente el apellido del que pretende que es su padre, con anuencia de éste, y
 
-Que la madre o el padre lo hayan tratado como a la hija o el hijo proveyéndole de alimentos.
+II. Que la madre o el padre lo hayan tratado como a la hija o el hijo proveyéndole de alimentos.
 
 ###### Artículo 193.
 
@@ -1503,9 +1503,9 @@ La acción que compete a la hija o hijo para reclamar su estado, es imprescripti
 
 Los demás herederos de la hija o hijo podrán intentar la acción de que trata el artículo anterior:
 
-Si la hija o el hijo ha muerto antes de cumplir veinticinco años, o
+I. Si la hija o el hijo ha muerto antes de cumplir veinticinco años, o
 
-Si la hija o el hijo cayó en algún tipo de discapacidad mental antes de cumplir los veinticinco años y murió después en el mismo estado.
+II. Si la hija o el hijo cayó en algún tipo de discapacidad mental antes de cumplir los veinticinco años y murió después en el mismo estado.
 
 ###### Artículo 198.
 
@@ -1543,15 +1543,15 @@ La madre soltera tiene derecho a que el padre reconozca a la hija o hijo en form
 
 El reconocimiento voluntario de una hija o hijo es irrevocable, y puede hacerse por cualquiera de las formas siguientes:
 
-En la partida de nacimiento ante la o el Oficial del Registro Civil;
+I. En la partida de nacimiento ante la o el Oficial del Registro Civil;
 
-En el acta de reconocimiento ante la o el Oficial del Registro Civil;
+II. En el acta de reconocimiento ante la o el Oficial del Registro Civil;
 
-En escritura pública;
+III. En escritura pública;
 
-Por testamento, en todas sus formas, y
+IV. Por testamento, en todas sus formas, y
 
-Por confesión judicial directa y expresa.
+V. Por confesión judicial directa y expresa.
 
 ###### Artículo 206.
 
@@ -1573,13 +1573,13 @@ La autoridad judicial en materia familiar resolverá lo más conveniente, ponder
 
 La hija o el hijo reconocido por el padre, la madre o por ambos, tiene derecho:
 
-A llevar el apellido del o de los que lo reconocen;
+I. A llevar el apellido del o de los que lo reconocen;
 
-A ser alimentado por el o los que lo reconocen;
+II. A ser alimentado por el o los que lo reconocen;
 
-A recibir la porción hereditaria, y
+III. A recibir la porción hereditaria, y
 
-En general, los derechos inherente a una hija o hijo.
+IV. En general, los derechos inherente a una hija o hijo.
 
 ###### Artículo 210.
 
@@ -1659,13 +1659,13 @@ Cuando la madre contradice el reconocimiento efectuado por el presunto padre sin
 
 La investigación de la paternidad de las hijas o hijos nacidos fuera de matrimonio, está permitida:
 
-En los casos de rapto, estupro o violación, cuando la época del delito coincida con la de la concepción;
+I. En los casos de rapto, estupro o violación, cuando la época del delito coincida con la de la concepción;
 
-Cuando la hija o el hijo se encuentre en posesión de estado de hija o hijo del presunto padre;
+II. Cuando la hija o el hijo se encuentre en posesión de estado de hija o hijo del presunto padre;
 
-Cuando la hija o el hijo haya sido concebido durante el tiempo que la madre habitaba bajo el mismo techo que el pretendido padre, viviendo maritalmente con él, y
+III. Cuando la hija o el hijo haya sido concebido durante el tiempo que la madre habitaba bajo el mismo techo que el pretendido padre, viviendo maritalmente con él, y
 
-Cuando la hija o el hijo tenga a su favor un principio de prueba en contra del pretendido padre.
+IV. Cuando la hija o el hijo tenga a su favor un principio de prueba en contra del pretendido padre.
 
 ###### Artículo 228.
 
@@ -1717,11 +1717,11 @@ Se entiende por técnicas de reproducción asistida aquéllas donde la unión de
 
 Las técnicas de reproducción asistida que podrán practicarse serán las siguientes:
 
-Transferencia intratubaria de cigoto o transferencia tubárica de embriones, consistente en la colocación de los embriones en la matriz de la mujer, utilizando material quirúrgico;
+I. Transferencia intratubaria de cigoto o transferencia tubárica de embriones, consistente en la colocación de los embriones en la matriz de la mujer, utilizando material quirúrgico;
 
-Fertilización in vitro, método en el que los espermatozoides previamente preparados y seleccionados son depositados en una caja de vidrio que contiene un medio de cultivo especial, y
+II. Fertilización in vitro, método en el que los espermatozoides previamente preparados y seleccionados son depositados en una caja de vidrio que contiene un medio de cultivo especial, y
 
-Fertilización ICSI, ésta se utiliza cuando los espermatozoides son muy pocos, o su capacidad de fertilización está disminuida.
+III. Fertilización ICSI, ésta se utiliza cuando los espermatozoides son muy pocos, o su capacidad de fertilización está disminuida.
 
 ###### Artículo 239.
 
@@ -1789,15 +1789,15 @@ La adopción procede respecto de, la y el menor de edad; la y el menor de edad a
 
 Son requisitos para la persona que adopte son (sic) los siguientes:
 
-Ser mayores de veinticinco años de edad;
+I. Ser mayores de veinticinco años de edad;
 
-Estar en pleno ejercicio de sus derechos;
+II. Estar en pleno ejercicio de sus derechos;
 
-Tener solvencia económica;
+III. Tener solvencia económica;
 
-Un modo honesto de vivir, y
+IV. Un modo honesto de vivir, y
 
-Tener quince años más de quien se adopte, excepto en el caso de las personas mayores de edad con discapacidad.
+V. Tener quince años más de quien se adopte, excepto en el caso de las personas mayores de edad con discapacidad.
 
 *ADICIONADO, P.O. 12 DE ABRIL DE 2012*
 
@@ -1823,15 +1823,15 @@ La persona tutora no podrá adoptar a la pupila o pupilo, sino hasta después qu
 
 Para que la adopción pueda efectuarse deberán consentir en ella, en sus respectivos casos:
 
-Quien o quienes ejerzan la patria potestad sobre el menor que se trata de adoptar;
+I. Quien o quienes ejerzan la patria potestad sobre el menor que se trata de adoptar;
 
-La persona tutora de quien va a ser adoptado;
+II. La persona tutora de quien va a ser adoptado;
 
-La persona o personas que lo hayan acogido y lo traten como a una hija o hijo, cuando no exista quien ejerza la patria potestad o la tutela;
+III. La persona o personas que lo hayan acogido y lo traten como a una hija o hijo, cuando no exista quien ejerza la patria potestad o la tutela;
 
-Los titulares de las instituciones de asistencia social públicas o privadas que alberguen a la o el menor, cuando éste no tenga madre o padre conocidos ni persona tutora, ni quien ostensiblemente le imparta su protección o le haya acogido como hija o hijo, y
+IV. Los titulares de las instituciones de asistencia social públicas o privadas que alberguen a la o el menor, cuando éste no tenga madre o padre conocidos ni persona tutora, ni quien ostensiblemente le imparta su protección o le haya acogido como hija o hijo, y
 
-La madre o el padre de la o las personas que pretendan adoptar.
+V. La madre o el padre de la o las personas que pretendan adoptar.
 
 ###### Artículo 253.
 
@@ -1905,23 +1905,23 @@ En el procedimiento de adopción internacional, en igualdad de circunstancias, s
 
 Las adopciones internacionales sólo procederán cuando las autoridades competentes, hayan:
 
-Dictaminado que el niño es adoptable;
+I. Dictaminado que el niño es adoptable;
 
-Constatado que una adopción internacional responde al interés superior de las niñas, los niños, y los adolescentes, después de haber examinado adecuadamente las posibilidades de la colocación en su Estado de origen;
+II. Constatado que una adopción internacional responde al interés superior de las niñas, los niños, y los adolescentes, después de haber examinado adecuadamente las posibilidades de la colocación en su Estado de origen;
 
-Asegurado y garantizado que las personas cuyo consentimiento se requiera para la adopción hayan sido adecuadamente asesoradas e informadas, en particular con relación al mantenimiento o ruptura de los vínculos jurídicos entre la niña, niño, o el adolescente con su familia de origen;
+III. Asegurado y garantizado que las personas cuyo consentimiento se requiera para la adopción hayan sido adecuadamente asesoradas e informadas, en particular con relación al mantenimiento o ruptura de los vínculos jurídicos entre la niña, niño, o el adolescente con su familia de origen;
 
-Verificado que el consentimiento dado por las personas materia de la adopción se otorgue por escrito, de manera libre y con las formalidades que establece la Ley;
+IV. Verificado que el consentimiento dado por las personas materia de la adopción se otorgue por escrito, de manera libre y con las formalidades que establece la Ley;
 
-Certificado que el consentimiento de las personas parte en la adopción no se haya obtenido mediante pago o compensación de (sic) económica de ninguna clase;
+V. Certificado que el consentimiento de las personas parte en la adopción no se haya obtenido mediante pago o compensación de (sic) económica de ninguna clase;
 
-Comprobado que el consentimiento de las personas parte en la adopción, no haya sido revocado;
+VI. Comprobado que el consentimiento de las personas parte en la adopción, no haya sido revocado;
 
-Tomado en cuenta, considerando la edad y el grado de madurez, los deseos y opiniones de la niña, del niño o el adolescente;
+VII. Tomado en cuenta, considerando la edad y el grado de madurez, los deseos y opiniones de la niña, del niño o el adolescente;
 
-Asegurado que los futuros padres adoptivos son adecuados y aptos para adoptar; y
+VIII. Asegurado que los futuros padres adoptivos son adecuados y aptos para adoptar; y
 
-Acreditado que la niña, el niño o el adolescente han sido o serán autorizados a entrar y residir permanentemente en el país de recepción.
+IX. Acreditado que la niña, el niño o el adolescente han sido o serán autorizados a entrar y residir permanentemente en el país de recepción.
 
 ###### Artículo 266.
 
@@ -1991,19 +1991,19 @@ Si uno de los progenitores que ejercen la patria potestad fallece o le sobrevien
 
 En el caso del artículo 271 de este Código, se aplicarán las siguientes disposiciones:
 
-Convenir entre ellos a quienes corresponde la patria potestad;
+I. Convenir entre ellos a quienes corresponde la patria potestad;
 
-Si no se pusieran de acuerdo ambas partes, decidirá la autoridad judicial tomando en cuenta los aspectos sociales y conductuales de éstos, oyendo a los ascendientes y al menor de edad si ya cumplió siete años;
+II. Si no se pusieran de acuerdo ambas partes, decidirá la autoridad judicial tomando en cuenta los aspectos sociales y conductuales de éstos, oyendo a los ascendientes y al menor de edad si ya cumplió siete años;
 
 *REFORMADA, P.O. 14 DE MARZO DE 2017*
 
-Si no se pusieran de acuerdo ambas partes, decidirá la autoridad judicial tomando en cuenta los aspectos sociales y conductuales de éstos, oyendo a los ascendientes, y permitiendo la intervención del niño o la niña en la medida de lo posible, sin partir de una regla fija en razón de su edad. El principio que servirá al juzgador para examinar a una persona menor de edad será su capacidad cognitiva, su desarrollo psicológico, y que la niña, el o la menor entienda y pueda responder los planteamientos que se le realicen.
+III. Si no se pusieran de acuerdo ambas partes, decidirá la autoridad judicial tomando en cuenta los aspectos sociales y conductuales de éstos, oyendo a los ascendientes, y permitiendo la intervención del niño o la niña en la medida de lo posible, sin partir de una regla fija en razón de su edad. El principio que servirá al juzgador para examinar a una persona menor de edad será su capacidad cognitiva, su desarrollo psicológico, y que la niña, el o la menor entienda y pueda responder los planteamientos que se le realicen.
 
 Para tal efecto, el juzgador deberá valorar las condiciones específicas de éstos, con el objeto de favorecer la eficacia de su derecho de participación dentro del procedimiento; ponderando en todo momento el interés superior de la niñez;
 
-Si el abuelo o abuela por una de las líneas es viudo o casado en ulteriores nupcias, y los dos abuelos por la otra línea viven juntos, puede confiar a éstos o a aquéllos, la patria potestad, según sea más conveniente para el menor, y
+IV. Si el abuelo o abuela por una de las líneas es viudo o casado en ulteriores nupcias, y los dos abuelos por la otra línea viven juntos, puede confiar a éstos o a aquéllos, la patria potestad, según sea más conveniente para el menor, y
 
-Si la patria potestad se difiere por convenio o por resolución judicial, a los ascendientes por una línea, a falta o por impedimento de éstos, corresponderá ejercerla a los de la otra línea.
+V. Si la patria potestad se difiere por convenio o por resolución judicial, a los ascendientes por una línea, a falta o por impedimento de éstos, corresponderá ejercerla a los de la otra línea.
 
 ###### Artículo 274.
 
@@ -2025,13 +2025,13 @@ Quienes ejercen la patria potestad, aún cuando no tengan la custodia o guarda, 
 
 Si se trata de hija o hijo adoptivos, se aplicarán las siguientes disposiciones:
 
-Cuando la adopción se hizo por un matrimonio, ambos cónyuges ejercerán la patria potestad;
+I. Cuando la adopción se hizo por un matrimonio, ambos cónyuges ejercerán la patria potestad;
 
-Si la adopción fue decretada a favor de una sola persona, a ésta corresponde ejercer la patria potestad, y
+II. Si la adopción fue decretada a favor de una sola persona, a ésta corresponde ejercer la patria potestad, y
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2012*
 
-A falta de madre o padre adoptivos, la patria potestad se ejercerá por sus ascendientes, en los términos señalados en este Código, para la hija o hijo consanguíneos.
+III. A falta de madre o padre adoptivos, la patria potestad se ejercerá por sus ascendientes, en los términos señalados en este Código, para la hija o hijo consanguíneos.
 
 ###### Artículo 278.
 
@@ -2065,11 +2065,11 @@ Las y los administradores de los bienes de la o el menor, responden de los daño
 
 Hasta el cincuenta por ciento del usufructo de los bienes de la o el menor se concederá a quienes ejercen la patria potestad, el resto se aplicará al pago de alimentos de la o el menor. Los ascendientes que gocen de este derecho, están sujetos a las obligaciones impuestas a los usufructuarios, con la excepción de la obligación de dar fianza para caucionar el manejo de los bienes, salvo en los casos siguientes:
 
-Cuando las o los que ejerzan la patria potestad, han sido declarados en quiebra o estén concursados;
+I. Cuando las o los que ejerzan la patria potestad, han sido declarados en quiebra o estén concursados;
 
-Cuando contraigan ulteriores nupcias, y
+II. Cuando contraigan ulteriores nupcias, y
 
-Cuando su administración sea notoriamente ruinosa para la persona menor o menores.
+III. Cuando su administración sea notoriamente ruinosa para la persona menor o menores.
 
 ###### Artículo 284.
 
@@ -2115,15 +2115,15 @@ La patria potestad termina:
 
 *REFORMADA, P.O. 26 DE OCTUBRE DE 2013*
 
-Por la muerte de quien la ejerce, si no hay otra persona en quien recaiga;
+I. Por la muerte de quien la ejerce, si no hay otra persona en quien recaiga;
 
 *REFORMADA, P.O. 26 DE OCTUBRE DE 2013*
 
-Por la mayoría de edad de la o el menor, o
+II. Por la mayoría de edad de la o el menor, o
 
 N. DE E. DEL ANÁLISIS DE LA REFORMA PUBLICADA EN EL P.O. EL 26 DE OCTUBRE DE 2013, SE ADVIERTE QUE SE AGREGÓ ESTA FRACCIÓN, TODA VEZ QUE EN EL TEXTO ORIGINAL CONSTABA SÓLO CON DOS FRACCIONES.
 
-Por sentencia que decrete el desconocimiento de hija o hijo.
+III. Por sentencia que decrete el desconocimiento de hija o hijo.
 
 ###### Artículo 292.
 
@@ -2135,49 +2135,49 @@ Por la adopción del menor, la patria potestad se transmite al adoptante.
 
 La patria potestad se pierde por resolución judicial:
 
-Cuando quien la ejerce sea condenado por la comisión de un delito doloso en contra de la o el menor;
+I. Cuando quien la ejerce sea condenado por la comisión de un delito doloso en contra de la o el menor;
 
 *REFORMADA, P.O. 14 DE MARZO DE 2017*
 
-Por el abandono de las obligaciones alimenticias sin causa justificada por un periodo mayor a cuatro meses; este periodo deberá ser computado a partir de pruebas fehacientes sobre el cese del cumplimiento de las obligaciones inherentes al acreedor alimentario;
+II. Por el abandono de las obligaciones alimenticias sin causa justificada por un periodo mayor a cuatro meses; este periodo deberá ser computado a partir de pruebas fehacientes sobre el cese del cumplimiento de las obligaciones inherentes al acreedor alimentario;
 
 *REFORMADA, P.O. 14 DE MARZO DE 2017*
 
-Por la desatención de manera intencional y sin causa justificada, de las obligaciones de convivencia por un término mayor a cuatro meses;
+III. Por la desatención de manera intencional y sin causa justificada, de las obligaciones de convivencia por un término mayor a cuatro meses;
 
-Cuando por resolución judicial se hubiere suspendido el ejercicio de la patria potestad por más de una vez;
+IV. Cuando por resolución judicial se hubiere suspendido el ejercicio de la patria potestad por más de una vez;
 
 *REFORMADA, P.O. 24 DE ENERO DE 2023*
 
-Por la comisión del, o los actos ejecutados por quien ejerce la patria potestad que pueda corromper a la o el menor;
+V. Por la comisión del, o los actos ejecutados por quien ejerce la patria potestad que pueda corromper a la o el menor;
 
 *REFORMADA, P.O. 12 DE FEBRERO DE 2025*
 
-Por padecer, quien ejerza la patria potestad, enajenación mental incurable, previa declaración de estado de interdicción;
+VI. Por padecer, quien ejerza la patria potestad, enajenación mental incurable, previa declaración de estado de interdicción;
 
 *ADICIONADA, P.O. 24 DE ENERO DE 2023*
 
-Por la imposición de:
+VII. Por la imposición de:
 
-Castigos corporales o físicos, por cualquier medio y en cualquiera de sus manifestaciones;
+a) Castigos corporales o físicos, por cualquier medio y en cualquiera de sus manifestaciones;
 
-Agresiones.
+b) Agresiones.
 
-Tortura.
+c) Tortura.
 
-Tratos crueles, inhumanos, degradantes, violentos, abusivos o humillantes, o
+d) Tratos crueles, inhumanos, degradantes, violentos, abusivos o humillantes, o
 
 *REFORMADO, P.O. 11 DE JULIO DE 2025*
 
-Todo tipo de práctica que lesione la integridad personal de los niños, niñas y adolescentes;
+e) Todo tipo de práctica que lesione la integridad personal de los niños, niñas y adolescentes;
 
 *REFORMADA, P.O. 11 DE JULIO DE 2025*
 
-Cuando el progenitor de la o el menor teniendo el ejercicio de este derecho, sea condenado mediante sentencia ejecutoria, por la comisión del delito de feminicidio cometido en contra de la progenitora de la o el menor, y
+VIII. Cuando el progenitor de la o el menor teniendo el ejercicio de este derecho, sea condenado mediante sentencia ejecutoria, por la comisión del delito de feminicidio cometido en contra de la progenitora de la o el menor, y
 
 *ADICIONADA, P.O. 11 DE JULIO DE 2025*
 
-Cuando el progenitor ejerza violencia vicaria, sustraiga ilegalmente a los hijos o hijas del hogar, los lesione, o cualquier otra conducta dirigida a perjudicar a la mujer a través del daño a sus hijos o hijas.
+IX. Cuando el progenitor ejerza violencia vicaria, sustraiga ilegalmente a los hijos o hijas del hogar, los lesione, o cualquier otra conducta dirigida a perjudicar a la mujer a través del daño a sus hijos o hijas.
 
 ###### Artículo 293 BIS.
 
@@ -2185,15 +2185,15 @@ Cuando el progenitor ejerza violencia vicaria, sustraiga ilegalmente a los hijos
 
 La persona que haya perdido la patria potestad por el abandono de las obligaciones alimenticias sin causa justificada, la podrá recuperar, siempre y cuándo:
 
-La recuperación de la patria potestad suponga un beneficio en favor de la niña, niño o adolescente;
+I. La recuperación de la patria potestad suponga un beneficio en favor de la niña, niño o adolescente;
 
-Compruebe que ha cumplido con esta obligación por más de un año;
+II. Compruebe que ha cumplido con esta obligación por más de un año;
 
-Otorgue garantía anual de cumplimiento;
+III. Otorgue garantía anual de cumplimiento;
 
-No represente ningún peligro o riesgo para la niña, niño o adolescente, y
+IV. No represente ningún peligro o riesgo para la niña, niño o adolescente, y
 
-Demuestre solvencia para el cumplimiento de sus obligaciones, mediante un estudio socioeconómico y cualquier otra prueba que la o el juez considere pertinente; dichos estudios serán realizados por personal del Poder Judicial, de instituciones públicas, o peritos particulares.
+V. Demuestre solvencia para el cumplimiento de sus obligaciones, mediante un estudio socioeconómico y cualquier otra prueba que la o el juez considere pertinente; dichos estudios serán realizados por personal del Poder Judicial, de instituciones públicas, o peritos particulares.
 
 ###### Artículo 294.
 
@@ -2207,25 +2207,25 @@ El nuevo cónyuge no ejercerá la patria potestad sobre las hijas o hijos del ma
 
 La patria potestad se suspende:
 
-Por incapacidad declarada judicialmente;
+I. Por incapacidad declarada judicialmente;
 
-Por la ausencia declarada en forma;
+II. Por la ausencia declarada en forma;
 
 *REFORMADA, P.O. 12 DE OCTUBRE DE 2017*
 
-Por sentencia firme que resuelva como medida protectora del interés superior del menor dicha suspensión;
+III. Por sentencia firme que resuelva como medida protectora del interés superior del menor dicha suspensión;
 
 *REFORMADA, P.O. 26 DE OCTUBRE DE 2013*
 
-Cuando quien la ejerza esté compurgando una pena privativa de libertad, por delito doloso;
+IV. Cuando quien la ejerza esté compurgando una pena privativa de libertad, por delito doloso;
 
 *ADICIONADA, P.O. 26 DE OCTUBRE DE 2013*
 
-Por el incumplimiento injustificado de las determinaciones de las autoridades judiciales, tendientes a corregir los actos de violencia familiar hacia la o el menor, y
+V. Por el incumplimiento injustificado de las determinaciones de las autoridades judiciales, tendientes a corregir los actos de violencia familiar hacia la o el menor, y
 
 *ADICIONADA, P.O. 26 DE OCTUBRE DE 2013*
 
-Por disponer de los bienes de la o el menor en los casos en que se requiera autorización judicial para ello y no se hubiere obtenido previamente.
+VI. Por disponer de los bienes de la o el menor en los casos en que se requiera autorización judicial para ello y no se hubiere obtenido previamente.
 
 Cualquier persona interesada, o el Ministerio Público, podrán promover la suspensión.
 
@@ -2241,9 +2241,9 @@ En caso de suspensión de la patria potestad, la autoridad judicial de Primera I
 
 La patria potestad no es renunciable; pero a quienes corresponda ejercerla pueden excusarse:
 
-Cuando tengan sesenta años cumplidos, y
+I. Cuando tengan sesenta años cumplidos, y
 
-Cuando por su estado habitual de salud no puedan atender debidamente a su desempeño.
+II. Cuando por su estado habitual de salud no puedan atender debidamente a su desempeño.
 
 #### Capítulo IV · De la Custodia
 
@@ -2253,23 +2253,23 @@ Cuando por su estado habitual de salud no puedan atender debidamente a su desemp
 
 Para efectos de la custodia de las niñas, niños, adolescentes e impedidos, este código reconoce su aplicación a través de uno solo de los padres o de manera compartida, siempre velando por el interés y el bienestar de las y los hijos.
 
-El padre y la madre convendrán entre sí con quien habitarán las hijas o hijos;
+I. El padre y la madre convendrán entre sí con quien habitarán las hijas o hijos;
 
-El padre y la madre convendrán quién de ellos se hará cargo de la administración de los bienes de las hijas o hijos, y
+II. El padre y la madre convendrán quién de ellos se hará cargo de la administración de los bienes de las hijas o hijos, y
 
-Si la madre y el padre no llegan a ningún acuerdo:
-
-*REFORMADO, P.O. 8 DE SEPTIEMBRE DE 2022*
-
-La autoridad judicial decidirá quién debe hacerse cargo de la custodia de las hijas e hijos; para lo cual gozará de las más amplias facultades, teniendo en cuenta el interés superior de la niñez. Para tal efecto, la autoridad judicial deberá oír a la madre y al padre y recibirles las pruebas que ofrezcan y oír a la persona menor de edad, si las condiciones específicas de éstos lo permiten, con la intención de que manifiesten quien de ambos progenitores desean se haga cargo de ellos y, si es necesario, a las abuelas, abuelos, tías, tíos, hermanas o hermanos mayores de edad o demás parientes interesados, así como, a la Procuraduría de la Defensa de Niñas, Niños, Adolescentes, la Mujer, la Familia, y el Adulto Mayor, y al Ministerio Público.
+III. Si la madre y el padre no llegan a ningún acuerdo:
 
 *REFORMADO, P.O. 8 DE SEPTIEMBRE DE 2022*
 
-En ningún caso se concederá la custodia de la o el menor, al ascendiente que se pruebe que ha tenido un comportamiento que afectó o afecta física o emocionalmente a la o el menor.
+a) La autoridad judicial decidirá quién debe hacerse cargo de la custodia de las hijas e hijos; para lo cual gozará de las más amplias facultades, teniendo en cuenta el interés superior de la niñez. Para tal efecto, la autoridad judicial deberá oír a la madre y al padre y recibirles las pruebas que ofrezcan y oír a la persona menor de edad, si las condiciones específicas de éstos lo permiten, con la intención de que manifiesten quien de ambos progenitores desean se haga cargo de ellos y, si es necesario, a las abuelas, abuelos, tías, tíos, hermanas o hermanos mayores de edad o demás parientes interesados, así como, a la Procuraduría de la Defensa de Niñas, Niños, Adolescentes, la Mujer, la Familia, y el Adulto Mayor, y al Ministerio Público.
+
+*REFORMADO, P.O. 8 DE SEPTIEMBRE DE 2022*
+
+b) En ningún caso se concederá la custodia de la o el menor, al ascendiente que se pruebe que ha tenido un comportamiento que afectó o afecta física o emocionalmente a la o el menor.
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 8 DE SEPTIEMBRE DE 2022*
 
-El juez, atendiendo al interés superior de la niñez, con intervención del Ministerio Público y la opinión de los hijos, podrá modificar en cualquier tiempo las reglas de la guarda y custodia, así como de las convivencias familiares.
+c) El juez, atendiendo al interés superior de la niñez, con intervención del Ministerio Público y la opinión de los hijos, podrá modificar en cualquier tiempo las reglas de la guarda y custodia, así como de las convivencias familiares.
 
 ###### Artículo 300 BIS.
 
@@ -2297,33 +2297,33 @@ En observancia al principio de igualdad y no discriminación, el concubinato es 
 
 Existen los siguientes tipos de tutela:
 
-Autoasignada;
+I. Autoasignada;
 
-Testamentaria;
+II. Testamentaria;
 
-Legítima;
+III. Legítima;
 
-Pactada, y
+IV. Pactada, y
 
-Dativa.
+V. Dativa.
 
 ###### Artículo 303.
 
 Tienen incapacidad natural y legal:
 
-La o el menor de edad, y
+I. La o el menor de edad, y
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2012*
 
-La o el mayor de edad en los siguientes casos:
+II. La o el mayor de edad en los siguientes casos:
 
-Con algún tipo de discapacidad mental.
+a) Con algún tipo de discapacidad mental.
 
-Por disminución en su capacidad intelectual por locura, aunque tengan intérvalos lúcidos.
+b) Por disminución en su capacidad intelectual por locura, aunque tengan intérvalos lúcidos.
 
-Por padecer alguna afección originada por enfermedad o deficiencia persistente de carácter físico y psicológico, siempre que debido a la limitación en la inteligencia que esto les provoque, no puedan gobernarse u obligarse por sí mismos, o manifestar su voluntad por algún medio.
+c) Por padecer alguna afección originada por enfermedad o deficiencia persistente de carácter físico y psicológico, siempre que debido a la limitación en la inteligencia que esto les provoque, no puedan gobernarse u obligarse por sí mismos, o manifestar su voluntad por algún medio.
 
-Por adicción a sustancias tóxicas como el alcohol, los psicotrópicos o los estupefacientes, siempre que debido a la limitación en la inteligencia que esto les provoque, no puedan gobernarse u obligarse por sí mismos, o manifestar su voluntad por algún medio.
+d) Por adicción a sustancias tóxicas como el alcohol, los psicotrópicos o los estupefacientes, siempre que debido a la limitación en la inteligencia que esto les provoque, no puedan gobernarse u obligarse por sí mismos, o manifestar su voluntad por algún medio.
 
 Si al cumplirse la mayoría de edad continúa el impedimento, el incapaz se sujetará a nueva tutela, previo juicio de interdicción, en el cual serán oídos la persona tutora y la curadora anteriores.
 
@@ -2403,17 +2403,17 @@ Ningún extraño puede rehusarse a tratar con la persona tutora, judicial o extr
 
 La persona tutora está obligada a:
 
-Alimentar y educar a la persona sobre quien se ejerza la tutela;
+I. Alimentar y educar a la persona sobre quien se ejerza la tutela;
 
-Destinar de preferencia los ingresos de la persona incapaz a la curación de sus enfermedades, o a su rehabilitación en el caso de adicciones;
+II. Destinar de preferencia los ingresos de la persona incapaz a la curación de sus enfermedades, o a su rehabilitación en el caso de adicciones;
 
-A formar inventario solemne y circunstanciado de cuanto constituya el patrimonio de la persona sobre quien se ejerza la tutela, dentro del término que la autoridad judicial designe, con intervención del curador y del mismo incapacitado si goza de discernimiento y ha cumplido dieciséis años de edad. El término para formar el inventario no podrá ser mayor de seis meses;
+III. A formar inventario solemne y circunstanciado de cuanto constituya el patrimonio de la persona sobre quien se ejerza la tutela, dentro del término que la autoridad judicial designe, con intervención del curador y del mismo incapacitado si goza de discernimiento y ha cumplido dieciséis años de edad. El término para formar el inventario no podrá ser mayor de seis meses;
 
-Administrar el caudal de la persona incapaz. La o el pupilo será consultado para los actos importantes de la administración, cuando sea capaz de discernimiento y mayor de dieciséis años, en caso de desacuerdo resolverá la autoridad judicial;
+IV. Administrar el caudal de la persona incapaz. La o el pupilo será consultado para los actos importantes de la administración, cuando sea capaz de discernimiento y mayor de dieciséis años, en caso de desacuerdo resolverá la autoridad judicial;
 
-Representar a la persona incapaz mayor de edad en juicio y fuera de el, en todos los actos civiles, y
+V. Representar a la persona incapaz mayor de edad en juicio y fuera de el, en todos los actos civiles, y
 
-Solicitar oportunamente la autorización judicial para todo lo que legalmente no puede hacer sin ella.
+VI. Solicitar oportunamente la autorización judicial para todo lo que legalmente no puede hacer sin ella.
 
 ###### Artículo 319.
 
@@ -2587,9 +2587,9 @@ La expropiación por causa de utilidad pública de bienes de la persona incapaz,
 
 Cuando la persona tutora de un incapaz sea la o el cónyuge, continuará ejerciendo los derechos conyugales con las siguientes modificaciones:
 
-En los casos en que conforme a derecho se requiera del consentimiento de la o el cónyuge, se suplirá éste por la autoridad judicial con audiencia del curador, y
+I. En los casos en que conforme a derecho se requiera del consentimiento de la o el cónyuge, se suplirá éste por la autoridad judicial con audiencia del curador, y
 
-En los casos en que la o el cónyuge incapaz pueda querellarse del otro, denunciarlo o demandarlo para asegurar sus derechos violados o amenazados, será representado por una persona que ejerza una tutoría interina que la autoridad judicial le nombrará. Es obligación de la persona curadora promover este nombramiento y, si no lo cumple, será responsable de los perjuicios que se causen a la persona incapaz.
+II. En los casos en que la o el cónyuge incapaz pueda querellarse del otro, denunciarlo o demandarlo para asegurar sus derechos violados o amenazados, será representado por una persona que ejerza una tutoría interina que la autoridad judicial le nombrará. Es obligación de la persona curadora promover este nombramiento y, si no lo cumple, será responsable de los perjuicios que se causen a la persona incapaz.
 
 ###### Artículo 359.
 
@@ -2681,19 +2681,19 @@ La persona autora de un testamento que deje bienes, ya sea por legado o por here
 
 La tutela legítima tiene lugar en los siguientes casos:
 
-Cuando no hay quien ejerza la patria potestad, ni persona que ejerza la tutela autoasignada, pactada, ni testamentaria, o
+I. Cuando no hay quien ejerza la patria potestad, ni persona que ejerza la tutela autoasignada, pactada, ni testamentaria, o
 
-En el caso de divorcio de los progenitores, cuando sea necesario nombrar una persona tutora.
+II. En el caso de divorcio de los progenitores, cuando sea necesario nombrar una persona tutora.
 
 ###### Artículo 376.
 
 La tutela legítima corresponde:
 
-A las o los hermanos, prefiriéndose a los que lo sean por ambas líneas;
+I. A las o los hermanos, prefiriéndose a los que lo sean por ambas líneas;
 
-Por falta o incapacidad de las o los hermanos a los demás colaterales dentro del cuarto grado inclusive, y
+II. Por falta o incapacidad de las o los hermanos a los demás colaterales dentro del cuarto grado inclusive, y
 
-A la persona que ejerza la tutela autoasiganda (sic).
+III. A la persona que ejerza la tutela autoasiganda (sic).
 
 ###### Artículo 377.
 
@@ -2733,13 +2733,13 @@ Quien ejerza la tutela de una persona incapaz, que tenga hijas o hijos menores b
 
 La tutela pactada tiene lugar cuando:
 
-Quien ejerza la patria potestad pacte su ejercicio con persona de su confianza;
+I. Quien ejerza la patria potestad pacte su ejercicio con persona de su confianza;
 
-Sea sobre una o un menor o mayor de edad con algún tipo de discapacidad;
+II. Sea sobre una o un menor o mayor de edad con algún tipo de discapacidad;
 
-Exista el consentimiento de la persona que ejercerá la tutela, y
+III. Exista el consentimiento de la persona que ejercerá la tutela, y
 
-Las estipulaciones salvaguarden el interés superior de la o el menor y la dignidad de la persona.
+IV. Las estipulaciones salvaguarden el interés superior de la o el menor y la dignidad de la persona.
 
 La designación de la persona tutora o curadora debe hacerse ante Notario Público e inscribirse en escritura pública, y deberá contener expresamente todas las reglas a las que se sujetará quien ejerza la tutela o curatela. Esta designación es revocable en cualquier momento, mediante las mismas formalidades.
 
@@ -2765,9 +2765,9 @@ Las o los responsables de las instituciones de asistencia social pública o priv
 
 La tutela dativa tiene lugar en los siguientes casos:
 
-Cuando no hay persona que ejerza la tutela autoasignada, testamentaria, ni persona a quien, conforme a la ley, corresponda la tutela legítima, o
+I. Cuando no hay persona que ejerza la tutela autoasignada, testamentaria, ni persona a quien, conforme a la ley, corresponda la tutela legítima, o
 
-Cuando quien ejerza la tutela testamentaria está impedida temporalmente de ejercer su cargo, y no haya algún pariente de las o los designados en el artículo 389 de este Código.
+II. Cuando quien ejerza la tutela testamentaria está impedida temporalmente de ejercer su cargo, y no haya algún pariente de las o los designados en el artículo 389 de este Código.
 
 ###### Artículo 388.
 
@@ -2783,33 +2783,33 @@ Siempre será dativa la tutela para asuntos judiciales de la o el menor de edad.
 
 No pueden ser personas tutoras, aunque estén anuentes en recibir el cargo:
 
-Las o los menores de edad;
+I. Las o los menores de edad;
 
-Las o los mayores de edad que se encuentren bajo tutela;
+II. Las o los mayores de edad que se encuentren bajo tutela;
 
-Las o los que hayan sido removidos de otra tutela;
+III. Las o los que hayan sido removidos de otra tutela;
 
-Las o los que por sentencia que cause ejecutoria hayan sido condenados a la privación de esté cargo, o a la inhabilitación para obtenerlo;
+IV. Las o los que por sentencia que cause ejecutoria hayan sido condenados a la privación de esté cargo, o a la inhabilitación para obtenerlo;
 
-La o el que haya sido condenado por cualquier delito intencional del orden penal;
+V. La o el que haya sido condenado por cualquier delito intencional del orden penal;
 
-Las o los que tengan notoriamente mala conducta;
+VI. Las o los que tengan notoriamente mala conducta;
 
-Las o los que al diferirse la tutela tengan litigio pendiente con la persona incapaz;
+VII. Las o los que al diferirse la tutela tengan litigio pendiente con la persona incapaz;
 
-Las o los deudores de la persona incapaz;
+VIII. Las o los deudores de la persona incapaz;
 
-Las o los acreedores de la persona incapaz;
+IX. Las o los acreedores de la persona incapaz;
 
-Las o los jueces, magistrados y demás funcionarios o empleados del Poder Judicial;
+X. Las o los jueces, magistrados y demás funcionarios o empleados del Poder Judicial;
 
-La o el que no esté domiciliado en el lugar en que deba ejercer la tutela;
+XI. La o el que no esté domiciliado en el lugar en que deba ejercer la tutela;
 
-Las o los empleados públicos de hacienda que por razón de su destino tengan responsabilidad pecuniaria actual, o la hubieren tenido y no la hubieren cubierto;
+XII. Las o los empleados públicos de hacienda que por razón de su destino tengan responsabilidad pecuniaria actual, o la hubieren tenido y no la hubieren cubierto;
 
-La o el que padezca enfermedad crónica y contagiosa, y
+XIII. La o el que padezca enfermedad crónica y contagiosa, y
 
-Las o los demás a quienes les prohíba la ley.
+XIV. Las o los demás a quienes les prohíba la ley.
 
 ###### Artículo 391.
 
@@ -2817,23 +2817,23 @@ Serán separadas y separados de la tutela:
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2012*
 
-La o el que sin haber caucionado su manejo conforme a la ley, ejerzan la administración de la tutela;
+I. La o el que sin haber caucionado su manejo conforme a la ley, ejerzan la administración de la tutela;
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2012*
 
-La o el que se conduzca mal en el desempeño de la tutela, ya sea respecto de la persona, o de la administración de los bienes del incapacitado;
+II. La o el que se conduzca mal en el desempeño de la tutela, ya sea respecto de la persona, o de la administración de los bienes del incapacitado;
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2012*
 
-La o el tutor que no rindan sus cuentas dentro del término fijado por el artículo 419 de este Código;
+III. La o el tutor que no rindan sus cuentas dentro del término fijado por el artículo 419 de este Código;
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2012*
 
-La o el comprendido en el artículo anterior, desde que sobrevenga o se averigüe su incapacidad;
+IV. La o el comprendido en el artículo anterior, desde que sobrevenga o se averigüe su incapacidad;
 
-La o el tutor que se encuentre en el caso previsto en el artículo 24 de este Código, y
+V. La o el tutor que se encuentre en el caso previsto en el artículo 24 de este Código, y
 
-La o el tutor que permanezca ausente, por más de seis meses, del lugar en que debe desempeñar la tutela.
+VI. La o el tutor que permanezca ausente, por más de seis meses, del lugar en que debe desempeñar la tutela.
 
 ###### Artículo 392.
 
@@ -2861,21 +2861,21 @@ Absuelta la persona que ejerza la tutela, volverá al ejercicio de su encargo.
 
 Pueden excusarse de ser tutores:
 
-Las personas que laboren en el servicio público;
+I. Las personas que laboren en el servicio público;
 
-Las personas militares en ejercicio activo;
+II. Las personas militares en ejercicio activo;
 
-Las personas que tengan bajo su patria potestad tres o más descendientes;
+III. Las personas que tengan bajo su patria potestad tres o más descendientes;
 
-Las personas que por su precaria condición económica, no puedan atender la tutela, sin menoscabo de su subsistencia;
+IV. Las personas que por su precaria condición económica, no puedan atender la tutela, sin menoscabo de su subsistencia;
 
-Las personas que por su mal estado de salud o ignorancia, no puedan atender debidamente a la tutela;
+V. Las personas que por su mal estado de salud o ignorancia, no puedan atender debidamente a la tutela;
 
-Las personas que tengan sesenta años cumplidos;
+VI. Las personas que tengan sesenta años cumplidos;
 
-Las personas que tengan a su cargo otra tutela o curaduría, y
+VII. Las personas que tengan a su cargo otra tutela o curaduría, y
 
-Las personas que por su inexperiencia o por causa grave, a juicio de la autoridad judicial, no estén en aptitud de desempeñar convenientemente la tutela.
+VIII. Las personas que por su inexperiencia o por causa grave, a juicio de la autoridad judicial, no estén en aptitud de desempeñar convenientemente la tutela.
 
 ###### Artículo 398.
 
@@ -2917,17 +2917,17 @@ Están exceptuadas de la obligación de dar garantía las siguientes personas:
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2012*
 
-La que ejerza la tutela testamentaria, cuando expresamente las haya relevado de esta obligación el testador;
+I. La que ejerza la tutela testamentaria, cuando expresamente las haya relevado de esta obligación el testador;
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2012*
 
-La que ejerza la tutela y que no administre bienes;
+II. La que ejerza la tutela y que no administre bienes;
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2012*
 
-El padre, la madre, o ascendientes en los casos en que, conforme a la ley, son llamados a desempeñar la tutela de sus descendientes, salvo lo dispuesto en el artículo 407 de este Código, y
+III. El padre, la madre, o ascendientes en los casos en que, conforme a la ley, son llamados a desempeñar la tutela de sus descendientes, salvo lo dispuesto en el artículo 407 de este Código, y
 
-Las instituciones de asistencia social, pública o privada, que acojan a una persona en estado de expósito.
+IV. Las instituciones de asistencia social, pública o privada, que acojan a una persona en estado de expósito.
 
 ###### Artículo 406.
 
@@ -2959,13 +2959,13 @@ Cuando los bienes que tenga no alcancen a cubrir la cantidad que ha de asegurar 
 
 La hipoteca o prenda y, en su caso, la fianza, se darán:
 
-Por el importe de las rentas de los bienes raíces en los dos últimos años y por los réditos de los capitales impuestos durante ese mismo tiempo;
+I. Por el importe de las rentas de los bienes raíces en los dos últimos años y por los réditos de los capitales impuestos durante ese mismo tiempo;
 
-Por el valor de los bienes muebles;
+II. Por el valor de los bienes muebles;
 
-Por el de los productos de las fincas rústicas en dos años, calculados por peritos, o por el término medio en un quinquenio, a elección de la autoridad judicial, y
+III. Por el de los productos de las fincas rústicas en dos años, calculados por peritos, o por el término medio en un quinquenio, a elección de la autoridad judicial, y
 
-En las negociaciones mercantiles e industriales, por el veinte por ciento del importe de las mercancías y demás efectos muebles, calculado por los libros si están llevados en debida forma, o a juicio de peritos.
+IV. En las negociaciones mercantiles e industriales, por el veinte por ciento del importe de las mercancías y demás efectos muebles, calculado por los libros si están llevados en debida forma, o a juicio de peritos.
 
 ###### Artículo 413.
 
@@ -3065,9 +3065,9 @@ Antes de que transcurra un mes desde la rendición de cuentas, es nulo todo conv
 
 La tutela se extingue:
 
-Por la muerte de la persona incapaz, o porque desaparezca su incapacidad, y
+I. Por la muerte de la persona incapaz, o porque desaparezca su incapacidad, y
 
-Cuando la persona incapaz, sujeta a tutela, quede bajo la patria potestad por reconocimiento o por adopción.
+II. Cuando la persona incapaz, sujeta a tutela, quede bajo la patria potestad por reconocimiento o por adopción.
 
 ###### Artículo 436.
 
@@ -3155,13 +3155,13 @@ Quien ejerza la curatela de todas las personas sujetas a tutela, será nombrado 
 
 La persona que ejerza la curatela está obligada a:
 
-Defender los derechos de la persona incapaz en juicio o fuera de el, exclusivamente en el caso de que estén en oposición con los de la persona tutora;
+I. Defender los derechos de la persona incapaz en juicio o fuera de el, exclusivamente en el caso de que estén en oposición con los de la persona tutora;
 
-Vigilar la conducta de quien ejerza la tutela y a poner en conocimiento de la autoridad judicial, todo aquello que considere que puede ser dañino al incapaz;
+II. Vigilar la conducta de quien ejerza la tutela y a poner en conocimiento de la autoridad judicial, todo aquello que considere que puede ser dañino al incapaz;
 
-Dar aviso a la autoridad judicial para que se haga el nombramiento de la persona tutora, cuando ésta faltare o abandonare la tutela, y
+III. Dar aviso a la autoridad judicial para que se haga el nombramiento de la persona tutora, cuando ésta faltare o abandonare la tutela, y
 
-Cumplir las demás obligaciones que la ley le señale.
+IV. Cumplir las demás obligaciones que la ley le señale.
 
 ###### Artículo 456.
 
@@ -3585,13 +3585,13 @@ Solo cuando la rectificación tenga como fin, complementar información faltante
 
 Pueden pedir la rectificación de un acta del estado civil:
 
-La persona de cuyo estado se trata;
+I. La persona de cuyo estado se trata;
 
-Las que se mencionan en el acta como relacionadas con el estado civil de alguno;
+II. Las que se mencionan en el acta como relacionadas con el estado civil de alguno;
 
-Las o los herederos de las personas comprendidos (sic) en la (sic) dos fracciones anteriores, y
+III. Las o los herederos de las personas comprendidos (sic) en la (sic) dos fracciones anteriores, y
 
-Los que según los artículos, 197, 198 y 199 de este Código, pueden continuar o intentar la acción de que en ellos se trata.
+IV. Los que según los artículos, 197, 198 y 199 de este Código, pueden continuar o intentar la acción de que en ellos se trata.
 
 ###### Artículo 553.
 

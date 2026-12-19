@@ -43,183 +43,183 @@ Para los efectos de este Código, se entenderá por:
 
 *REFORMADA [N. DE E. REPUBLICADA], G.O. 31 DE DICIEMBRE DE 2018*
 
-Acuse de Recibo Electrónico: El mensaje de datos que se emite o genera a través de medios de comunicación electrónica que sirve de constancia que acredita la fecha y hora de recepción de documentos electrónicos. La Secretaría, establecerá los medios para que los contribuyentes puedan verificar la autenticidad de los acuses de recibo electrónico;
+I. Acuse de Recibo Electrónico: El mensaje de datos que se emite o genera a través de medios de comunicación electrónica que sirve de constancia que acredita la fecha y hora de recepción de documentos electrónicos. La Secretaría, establecerá los medios para que los contribuyentes puedan verificar la autenticidad de los acuses de recibo electrónico;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Alcaldía: El Órgano político administrativo de cada demarcación territorial de la Ciudad de México;
+II. Alcaldía: El Órgano político administrativo de cada demarcación territorial de la Ciudad de México;
 
 *ADICIONADA, G.O. 30 DE DICIEMBRE DE 2021*
 
-Aviso de confirmación de datos, aclaración, rectificación o ajuste: El aviso que emite la autoridad fiscal competente a través de los sistemas establecidos para la gestión de los procesos inherentes al cumplimiento de obligaciones fiscales establecidas en este Código, por medio del cual se informa a los contribuyentes sobre inconsistencias, diferencias o errores, o bien, se realiza cualquier solicitud de información adicional a efecto de que regularicen su situación fiscal previo a que se inicien los procedimientos de comprobación por parte de la autoridad fiscal;
+III. Aviso de confirmación de datos, aclaración, rectificación o ajuste: El aviso que emite la autoridad fiscal competente a través de los sistemas establecidos para la gestión de los procesos inherentes al cumplimiento de obligaciones fiscales establecidas en este Código, por medio del cual se informa a los contribuyentes sobre inconsistencias, diferencias o errores, o bien, se realiza cualquier solicitud de información adicional a efecto de que regularicen su situación fiscal previo a que se inicien los procedimientos de comprobación por parte de la autoridad fiscal;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Clave de Acceso o Usuario: Conjunto único de caracteres alfanuméricos que identifican a una persona como usuario en los sistemas que opere la Secretaría;
+IV. Clave de Acceso o Usuario: Conjunto único de caracteres alfanuméricos que identifican a una persona como usuario en los sistemas que opere la Secretaría;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Código: El Código Fiscal de la Ciudad de México;
+V. Código: El Código Fiscal de la Ciudad de México;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Congreso: El Congreso de la Ciudad de México;
+VI. Congreso: El Congreso de la Ciudad de México;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Constitución: La Constitución Política de los Estados Unidos Mexicanos;
+VII. Constitución: La Constitución Política de los Estados Unidos Mexicanos;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Contraloría: La Secretaría de la Contraloría General de la Ciudad de México;
+VIII. Contraloría: La Secretaría de la Contraloría General de la Ciudad de México;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Contraseña: Conjunto único de caracteres alfanuméricos y/o especiales, asignados de manera confidencial y que valida la identificación de la persona a la que se le asignó una clave de acceso, por los sistemas que opere la Secretaría;
+IX. Contraseña: Conjunto único de caracteres alfanuméricos y/o especiales, asignados de manera confidencial y que valida la identificación de la persona a la que se le asignó una clave de acceso, por los sistemas que opere la Secretaría;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Demarcación territorial: Cada una de las partes en que se divide el territorio de la Ciudad de México para efectos de organización político administrativa;
+X. Demarcación territorial: Cada una de las partes en que se divide el territorio de la Ciudad de México para efectos de organización político administrativa;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Dependencias: Las Secretarías y la Consejería Jurídica y de Servicios Legales;
+XI. Dependencias: Las Secretarías y la Consejería Jurídica y de Servicios Legales;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Dirección de Correo Electrónico: El buzón postal electrónico de una persona o institución que permite enviar y recibir mensajes a través de internet mediante sistemas de comunicación electrónicos. En el caso de los servidores públicos será el correo electrónico institucional;
+XII. Dirección de Correo Electrónico: El buzón postal electrónico de una persona o institución que permite enviar y recibir mensajes a través de internet mediante sistemas de comunicación electrónicos. En el caso de los servidores públicos será el correo electrónico institucional;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Documento Digital: Todo mensaje de datos que contiene información o escritura generada, enviada, recibida o archivada por medios electrónicos, ópticos o de cualquier otra tecnología;
+XIII. Documento Digital: Todo mensaje de datos que contiene información o escritura generada, enviada, recibida o archivada por medios electrónicos, ópticos o de cualquier otra tecnología;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Documento Electrónico: Documento o archivo electrónico creado con una aplicación, que incluye información en texto, imagen o audio, enviada o recibida por medios electrónicos o migrada a éstos a través de un tratamiento automatizado y que requiera de una herramienta informática específica para ser legible o recuperable;
+XIV. Documento Electrónico: Documento o archivo electrónico creado con una aplicación, que incluye información en texto, imagen o audio, enviada o recibida por medios electrónicos o migrada a éstos a través de un tratamiento automatizado y que requiera de una herramienta informática específica para ser legible o recuperable;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Documento Electrónico Oficial: Documento o archivo electrónico creado con una aplicación que contiene información en texto, imagen o audio, enviada o recibida por medios electrónicos o migrada a éstos a través de un tratamiento automatizado y que requiera de una herramienta informática específica para ser legible o recuperable, emitida por la autoridad fiscal que contiene un sello digital que le otorga validez oficial;
+XV. Documento Electrónico Oficial: Documento o archivo electrónico creado con una aplicación que contiene información en texto, imagen o audio, enviada o recibida por medios electrónicos o migrada a éstos a través de un tratamiento automatizado y que requiera de una herramienta informática específica para ser legible o recuperable, emitida por la autoridad fiscal que contiene un sello digital que le otorga validez oficial;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Entidades: Los organismos descentralizados, empresas de participación estatal mayoritaria y los fideicomisos públicos del Sector Paraestatal de la Ciudad de México;
+XVI. Entidades: Los organismos descentralizados, empresas de participación estatal mayoritaria y los fideicomisos públicos del Sector Paraestatal de la Ciudad de México;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Expediente Electrónico: Conjunto de documentos electrónicos ordenados de acuerdo con un método determinado y que tratan de un mismo asunto, de carácter indivisible y estructura básica de la Serie Documental;
+XVII. Expediente Electrónico: Conjunto de documentos electrónicos ordenados de acuerdo con un método determinado y que tratan de un mismo asunto, de carácter indivisible y estructura básica de la Serie Documental;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Firma Digital: Medio gráfico de identificación consistente en la digitalización de una firma autógrafa mediante un dispositivo electrónico, que es utilizada para reconocer a su autor y expresar su consentimiento;
+XVIII. Firma Digital: Medio gráfico de identificación consistente en la digitalización de una firma autógrafa mediante un dispositivo electrónico, que es utilizada para reconocer a su autor y expresar su consentimiento;
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2021*
 
-Firma Electrónica Avanzada: Aquella amparada por un certificado vigente que confirme el vínculo entre un firmante y los datos de creación de esta, expedida por el Servicio de Administración Tributaria de conformidad con el Convenio de Colaboración vigente y demás normatividad aplicable, misma que sustituirá, en los casos en que se utilice, a la firma autógrafa del firmante, con lo cual se garantizará la integridad del documento y producirá los mismos efectos que las leyes otorgan a los documentos con firma autógrafa, teniendo el mismo valor probatorio;
+XIX. Firma Electrónica Avanzada: Aquella amparada por un certificado vigente que confirme el vínculo entre un firmante y los datos de creación de esta, expedida por el Servicio de Administración Tributaria de conformidad con el Convenio de Colaboración vigente y demás normatividad aplicable, misma que sustituirá, en los casos en que se utilice, a la firma autógrafa del firmante, con lo cual se garantizará la integridad del documento y producirá los mismos efectos que las leyes otorgan a los documentos con firma autógrafa, teniendo el mismo valor probatorio;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Fiscalía: Fiscalía General de Justicia de la Ciudad de México;
+XX. Fiscalía: Fiscalía General de Justicia de la Ciudad de México;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Grandes Contribuyentes: Las personas físicas y morales que en términos de la normatividad que emita la Tesorería, se consideren como tales;
+XXI. Grandes Contribuyentes: Las personas físicas y morales que en términos de la normatividad que emita la Tesorería, se consideren como tales;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Instituto: El Instituto de Transparencia, Acceso a la Información Pública, Protección de Datos Personales y Rendición de Cuentas de la Ciudad de México;
+XXII. Instituto: El Instituto de Transparencia, Acceso a la Información Pública, Protección de Datos Personales y Rendición de Cuentas de la Ciudad de México;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Investigación y desarrollo de tecnología: Los gastos e inversión destinados directa y exclusivamente a la ejecución de proyectos que se encuentren dirigidos al desarrollo de productos, materiales o procesos de producción, que representen un avance científico o tecnológico, de conformidad con las reglas generales acordadas por el Sistema de Aguas y la Secretaría de Educación, Ciencia, Tecnología e Innovación de la Ciudad de México;
+XXIII. Investigación y desarrollo de tecnología: Los gastos e inversión destinados directa y exclusivamente a la ejecución de proyectos que se encuentren dirigidos al desarrollo de productos, materiales o procesos de producción, que representen un avance científico o tecnológico, de conformidad con las reglas generales acordadas por el Sistema de Aguas y la Secretaría de Educación, Ciencia, Tecnología e Innovación de la Ciudad de México;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Jefe de Gobierno: La persona titular de la Jefatura de Gobierno de la Ciudad de México;
+XXIV. Jefe de Gobierno: La persona titular de la Jefatura de Gobierno de la Ciudad de México;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Ley de Ingresos: Ley de Ingresos de la Ciudad de México;
+XXV. Ley de Ingresos: Ley de Ingresos de la Ciudad de México;
 
 *REFORMADA, G.O. 23 DE DICIEMBRE DE 2019*
 
-Ley de Austeridad: Ley de Austeridad, Transparencia en Remuneraciones, Prestaciones y Ejercicio de Recursos de la Ciudad de México;
+XXVI. Ley de Austeridad: Ley de Austeridad, Transparencia en Remuneraciones, Prestaciones y Ejercicio de Recursos de la Ciudad de México;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Ley Orgánica: Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México;
+XXVII. Ley Orgánica: Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Medios Electrónicos: Dispositivos tecnológicos para transmitir o almacenar datos e información, a través de computadoras, líneas telefónicas, enlaces dedicados, microondas o de cualquier otra tecnología;
+XXVIII. Medios Electrónicos: Dispositivos tecnológicos para transmitir o almacenar datos e información, a través de computadoras, líneas telefónicas, enlaces dedicados, microondas o de cualquier otra tecnología;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Notificación Electrónica: Acto administrativo jurídico formal por medio del cual, a través del uso de medios electrónicos y telemáticos, tales como páginas web o correos electrónicos, observando las formalidades legales preestablecidas, se hace fehacientemente del conocimiento de los contribuyentes, terceros, responsables solidarios, representantes o personas autorizadas el contenido de un acto o resolución;
+XXIX. Notificación Electrónica: Acto administrativo jurídico formal por medio del cual, a través del uso de medios electrónicos y telemáticos, tales como páginas web o correos electrónicos, observando las formalidades legales preestablecidas, se hace fehacientemente del conocimiento de los contribuyentes, terceros, responsables solidarios, representantes o personas autorizadas el contenido de un acto o resolución;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Órganos Desconcentrados: Los que con este carácter se establezcan conforme a la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México y su Reglamento, que integran la Administración Pública Desconcentrada;
+XXX. Órganos Desconcentrados: Los que con este carácter se establezcan conforme a la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México y su Reglamento, que integran la Administración Pública Desconcentrada;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Procuraduría Fiscal: La Procuraduría Fiscal de la Ciudad de México;
+XXXI. Procuraduría Fiscal: La Procuraduría Fiscal de la Ciudad de México;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Promoción electrónica: Cualquier solicitud, entrega de documentación o información a través de medios electrónicos;
+XXXII. Promoción electrónica: Cualquier solicitud, entrega de documentación o información a través de medios electrónicos;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Recurso de revocación en la vía tradicional: El recurso de revocación que se substancia recibiendo las promociones y demás documentales en manuscrito o impresos en papel, y formando un expediente también en papel, donde se agregan las actuaciones procesales correspondientes al propio recurso;
+XXXIII. Recurso de revocación en la vía tradicional: El recurso de revocación que se substancia recibiendo las promociones y demás documentales en manuscrito o impresos en papel, y formando un expediente también en papel, donde se agregan las actuaciones procesales correspondientes al propio recurso;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Recurso de revocación en línea: Substanciación y resolución del recurso de revocación en todas sus etapas, así como de los procedimientos previstos en el Código, a través del Sistema que la propia Secretaría implemente y desarrolle, formando un expediente electrónico;
+XXXIV. Recurso de revocación en línea: Substanciación y resolución del recurso de revocación en todas sus etapas, así como de los procedimientos previstos en el Código, a través del Sistema que la propia Secretaría implemente y desarrolle, formando un expediente electrónico;
 
 *REFORMADA, G.O. 23 DE DICIEMBRE DE 2019*
 
-Reglamento Interior: El Reglamento Interior del Poder Ejecutivo y de la Administración Pública de la Ciudad de México;
+XXXV. Reglamento Interior: El Reglamento Interior del Poder Ejecutivo y de la Administración Pública de la Ciudad de México;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Secretaría: La Secretaría de Administración y Finanzas;
+XXXVI. Secretaría: La Secretaría de Administración y Finanzas;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Sello Digital: Cadena de caracteres que acredita que un archivo electrónico oficial, fue emitido por la autoridad fiscal;
+XXXVII. Sello Digital: Cadena de caracteres que acredita que un archivo electrónico oficial, fue emitido por la autoridad fiscal;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Sistema de Aguas: El Sistema de Aguas de la Ciudad de México;
+XXXVIII. Sistema de Aguas: El Sistema de Aguas de la Ciudad de México;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Sistema en Línea: Sistema de Recurso de Revocación en Línea;
+XXXIX. Sistema en Línea: Sistema de Recurso de Revocación en Línea;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Teso Buzón Fiscal CDMX: Sistema de comunicación electrónico a través del portal de internet de la Secretaría;
+XL. Teso Buzón Fiscal CDMX: Sistema de comunicación electrónico a través del portal de internet de la Secretaría;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Tesorería: La Tesorería de la Ciudad de México;
+XLI. Tesorería: La Tesorería de la Ciudad de México;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Tribunal: El Tribunal Superior de Justicia de la Ciudad de México;
+XLII. Tribunal: El Tribunal Superior de Justicia de la Ciudad de México;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Tribunal de Justicia Administrativa: El Tribunal de Justicia Administrativa de la Ciudad de México;
+XLIII. Tribunal de Justicia Administrativa: El Tribunal de Justicia Administrativa de la Ciudad de México;
 
 *REFORMADA, G.O. 2 DE SEPTIEMBRE DE 2021*
 
-Vivienda de Interés Popular: Vivienda cuyo precio de venta al público es superior a 6,000 veces el valor diario de la Unidad de Medida y Actualización vigente y no exceda de 10,800 veces el valor diario de dicha Unidad; y
+XLIV. Vivienda de Interés Popular: Vivienda cuyo precio de venta al público es superior a 6,000 veces el valor diario de la Unidad de Medida y Actualización vigente y no exceda de 10,800 veces el valor diario de dicha Unidad; y
 
 *REFORMADA, G.O. 2 DE SEPTIEMBRE DE 2021*
 
-Vivienda de Interés Social: Vivienda cuyo precio máximo de venta al público es de 6,000 veces el valor diario de la Unidad de Medida y Actualización vigente.
+XLV. Vivienda de Interés Social: Vivienda cuyo precio máximo de venta al público es de 6,000 veces el valor diario de la Unidad de Medida y Actualización vigente.
 
 ###### Artículo 3.
 
@@ -259,21 +259,21 @@ Para los efectos de este Código y demás leyes vigentes son autoridades fiscale
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-La Jefatura de Gobierno de la Ciudad de México;
+I. La Jefatura de Gobierno de la Ciudad de México;
 
-La Secretaría;
+II. La Secretaría;
 
-La Tesorería;
+III. La Tesorería;
 
-La Procuraduría Fiscal;
+IV. La Procuraduría Fiscal;
 
-La Unidad de Inteligencia Financiera;
+V. La Unidad de Inteligencia Financiera;
 
-La dependencia, órgano desconcentrado, entidad o unidad administrativa que en términos de las disposiciones jurídicas correspondientes, tenga competencia para llevar a cabo las atribuciones a que se refiere el artículo anterior, y
+VI. La dependencia, órgano desconcentrado, entidad o unidad administrativa que en términos de las disposiciones jurídicas correspondientes, tenga competencia para llevar a cabo las atribuciones a que se refiere el artículo anterior, y
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2017*
 
-El Sistema de Aguas.
+VII. El Sistema de Aguas.
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
@@ -291,13 +291,13 @@ Las personas físicas y las morales están obligadas al pago de las contribucion
 
 Las contribuciones establecidas en este Código, se clasifican en:
 
-Impuestos. Son los que deben pagar las personas físicas y morales, que se encuentran en la situación jurídica o de hecho prevista en este Código, y que sean distintas a las señaladas en las fracciones II y III de este artículo;
+I. Impuestos. Son los que deben pagar las personas físicas y morales, que se encuentran en la situación jurídica o de hecho prevista en este Código, y que sean distintas a las señaladas en las fracciones II y III de este artículo;
 
-Contribuciones de mejoras. Son aquéllas a cargo de personas físicas o morales, privadas o públicas, cuyos inmuebles se beneficien directamente por la realización de obras públicas, y
+II. Contribuciones de mejoras. Son aquéllas a cargo de personas físicas o morales, privadas o públicas, cuyos inmuebles se beneficien directamente por la realización de obras públicas, y
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Derechos. Son las contraprestaciones por el uso o aprovechamiento de los bienes del dominio público de la Ciudad de México, con excepción de las concesiones o los permisos, así como por recibir los servicios que presta la Entidad en sus funciones de derecho público, excepto cuando se presten por organismos descentralizados u órganos desconcentrados cuando, en este último caso, se trate de contraprestaciones que no se encuentren previstas como tales en este Código.
+III. Derechos. Son las contraprestaciones por el uso o aprovechamiento de los bienes del dominio público de la Ciudad de México, con excepción de las concesiones o los permisos, así como por recibir los servicios que presta la Entidad en sus funciones de derecho público, excepto cuando se presten por organismos descentralizados u órganos desconcentrados cuando, en este último caso, se trate de contraprestaciones que no se encuentren previstas como tales en este Código.
 
 ###### Artículo 10.
 
@@ -349,13 +349,13 @@ La presentación de promociones, trámites, informes, avisos, declaraciones, man
 
 Los sistemas informáticos que habiliten las autoridades fiscales para la gestión de las obligaciones fiscales referidas en este Código también serán medios para el envío de:
 
-Invitaciones y Avisos de la autoridad fiscal al contribuyente.
+a) Invitaciones y Avisos de la autoridad fiscal al contribuyente.
 
-Información sobre programas especiales en materia fiscal.
+b) Información sobre programas especiales en materia fiscal.
 
-Requerimientos de información complementaria relacionada con declaraciones, manifestaciones y avisos.
+c) Requerimientos de información complementaria relacionada con declaraciones, manifestaciones y avisos.
 
-Avisos de confirmación de datos, aclaración, rectificación o ajuste.
+d) Avisos de confirmación de datos, aclaración, rectificación o ajuste.
 
 *ADICIONADO, G.O. 30 DE DICIEMBRE DE 2021*
 
@@ -415,45 +415,45 @@ Para lo anterior, el contribuyente deberá presentar ante la autoridad administr
 
 Se considera domicilio fiscal:
 
-Tratándose de personas físicas:
+I. Tratándose de personas físicas:
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
-El local en que se encuentre el principal asiento de sus negocios, en la Ciudad de México;
+a). El local en que se encuentre el principal asiento de sus negocios, en la Ciudad de México;
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
-Cuando sus actividades las realicen en la vía pública, la casa en que habiten en la Ciudad de México;
+b). Cuando sus actividades las realicen en la vía pública, la casa en que habiten en la Ciudad de México;
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
-Cuando tengan bienes que den lugar a contribuciones, el lugar de la Ciudad de México en que se encuentren los bienes, y
+c). Cuando tengan bienes que den lugar a contribuciones, el lugar de la Ciudad de México en que se encuentren los bienes, y
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
-En los demás casos, el lugar de la Ciudad de México donde tengan el asiento principal de sus actividades.
+d). En los demás casos, el lugar de la Ciudad de México donde tengan el asiento principal de sus actividades.
 
-En el caso de personas morales:
-
-*REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
-
-El lugar de la Ciudad de México en el que esté establecida la administración principal del negocio;
+II. En el caso de personas morales:
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
-En caso de que la administración principal se encuentre fuera de la Ciudad de México, será el local que dentro de la Ciudad de México se ocupe para la realización de sus actividades;
+a). El lugar de la Ciudad de México en el que esté establecida la administración principal del negocio;
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
-Tratándose de sucursales o agencias, de negociaciones radicadas fuera del territorio de la Ciudad de México, el lugar de ésta donde se establezcan, y
+b). En caso de que la administración principal se encuentre fuera de la Ciudad de México, será el local que dentro de la Ciudad de México se ocupe para la realización de sus actividades;
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
-A falta de los anteriores, el lugar de la Ciudad de México en el que se hubiere realizado el hecho generador de la obligación fiscal.
+c). Tratándose de sucursales o agencias, de negociaciones radicadas fuera del territorio de la Ciudad de México, el lugar de ésta donde se establezcan, y
+
+*REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
+
+d). A falta de los anteriores, el lugar de la Ciudad de México en el que se hubiere realizado el hecho generador de la obligación fiscal.
 
 *REFORMADA, G.O. 23 DE DICIEMBRE DE 2019*
 
-Tratándose de contribuciones relacionadas con bienes inmuebles, el lugar en donde se encuentre el inmueble respectivo, a menos que el contribuyente hubiera señalado, por escrito, a la autoridad fiscal competente otro domicilio distinto, dentro de la Ciudad de México. En caso de que el inmueble se encuentre desocupado o baldío, el contribuyente tendrá la obligación de indicar, por escrito, a la autoridad fiscal competente otro domicilio distinto, dentro de la Ciudad de México.
+III. Tratándose de contribuciones relacionadas con bienes inmuebles, el lugar en donde se encuentre el inmueble respectivo, a menos que el contribuyente hubiera señalado, por escrito, a la autoridad fiscal competente otro domicilio distinto, dentro de la Ciudad de México. En caso de que el inmueble se encuentre desocupado o baldío, el contribuyente tendrá la obligación de indicar, por escrito, a la autoridad fiscal competente otro domicilio distinto, dentro de la Ciudad de México.
 
 *ADICIONADO, G.O. 30 DE DICIEMBRE DE 2015*
 
@@ -467,17 +467,17 @@ Para efectos fiscales los avalúos vinculados con las contribuciones establecida
 
 *REFORMADA, G.O. 23 DE DICIEMBRE DE 2019*
 
-Peritos valuadores con registro vigente por la autoridad fiscal;
+I. Peritos valuadores con registro vigente por la autoridad fiscal;
 
-Instituciones de Crédito;
+II. Instituciones de Crédito;
 
-Sociedades civiles o mercantiles cuyo objeto específico sea la realización de avalúos;
+III. Sociedades civiles o mercantiles cuyo objeto específico sea la realización de avalúos;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2017*
 
-Dirección General de Patrimonio Inmobiliario, cuando se auxilie por peritos valuadores auxiliares o independientes, éstos deberán contar con registro vigente ante la autoridad fiscal, y
+IV. Dirección General de Patrimonio Inmobiliario, cuando se auxilie por peritos valuadores auxiliares o independientes, éstos deberán contar con registro vigente ante la autoridad fiscal, y
 
-Corredores públicos.
+V. Corredores públicos.
 
 *REFORMADO, G.O. 30 DE DICIEMBRE DE 2010*
 
@@ -491,11 +491,11 @@ Los requisitos para obtener el registro para la práctica de avalúos con fines 
 
 Los corredores públicos deberán acreditar ante la autoridad fiscal que se encuentren legalmente habilitados para ejercer como corredores, así como cumplir con los siguientes requisitos:
 
-Que tengan como mínimo una experiencia de dos años en valuación inmobiliaria;
+a). Que tengan como mínimo una experiencia de dos años en valuación inmobiliaria;
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
-Que tengan conocimiento suficiente de los procedimientos y lineamientos técnicos de valuación inmobiliaria, así como del mercado de inmuebles de la Ciudad de México, para lo cual se someterá a los aspirantes a los exámenes teóricos-prácticos que la propia autoridad fiscal estime conveniente.
+b). Que tengan conocimiento suficiente de los procedimientos y lineamientos técnicos de valuación inmobiliaria, así como del mercado de inmuebles de la Ciudad de México, para lo cual se someterá a los aspirantes a los exámenes teóricos-prácticos que la propia autoridad fiscal estime conveniente.
 
 *REFORMADO, G.O. 23 DE DICIEMBRE DE 2019*
 
@@ -587,15 +587,15 @@ En caso de que las autoridades fiscales deban hacer la determinación, los contr
 
 Los créditos fiscales a que este Código se refiere podrán garantizarse en alguna de las formas siguientes:
 
-Depósito de dinero;
+I. Depósito de dinero;
 
-Prenda o hipoteca;
+II. Prenda o hipoteca;
 
-Fianza otorgada por compañía autorizada, la que no gozará de los beneficios de orden y excusión;
+III. Fianza otorgada por compañía autorizada, la que no gozará de los beneficios de orden y excusión;
 
-Obligación solidaria asumida por tercero que compruebe su idoneidad y solvencia, y
+IV. Obligación solidaria asumida por tercero que compruebe su idoneidad y solvencia, y
 
-Embargo en la vía administrativa.
+V. Embargo en la vía administrativa.
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2012*
 
@@ -605,57 +605,57 @@ La garantía deberá comprender, además del crédito fiscal actualizado, los ac
 
 La garantía a que se refiere el artículo anterior se otorgará a favor de la Tesorería en los siguientes términos:
 
-El depósito de dinero, podrá otorgarse mediante billete o certificado expedido por Nacional Financiera, S.N.C., el cual quedará en poder de la Secretaría, o en efectivo mediante recibo oficial expedido por la propia Secretaría, cuyo original se entregará al interesado;
+I. El depósito de dinero, podrá otorgarse mediante billete o certificado expedido por Nacional Financiera, S.N.C., el cual quedará en poder de la Secretaría, o en efectivo mediante recibo oficial expedido por la propia Secretaría, cuyo original se entregará al interesado;
 
-Tratándose de prenda o hipoteca se constituirá sobre los siguientes bienes:
+II. Tratándose de prenda o hipoteca se constituirá sobre los siguientes bienes:
 
-Bienes muebles por el 75% de su valor de avalúo siempre que estén libres de gravámenes hasta por ese porciento. La Secretaría podrá autorizar a instituciones o corredores públicos para valuar o mantener en depósito determinados bienes. La prenda deberá inscribirse en el Registro Público de la Propiedad correspondiente, cuando los bienes en que recaiga estén sujetos a esta formalidad.
+a). Bienes muebles por el 75% de su valor de avalúo siempre que estén libres de gravámenes hasta por ese porciento. La Secretaría podrá autorizar a instituciones o corredores públicos para valuar o mantener en depósito determinados bienes. La prenda deberá inscribirse en el Registro Público de la Propiedad correspondiente, cuando los bienes en que recaiga estén sujetos a esta formalidad.
 
 No serán admisibles como garantía los bienes que ya se encuentren embargados por autoridades fiscales, judiciales o en el dominio de los acreedores. Los de procedencia extranjera, sólo se admitirán cuando se compruebe su legal estancia en el país.
 
 Las garantías a que se refiere este inciso, podrán otorgarse entregando contratos de administración celebrados con instituciones financieras que amparen la inversión en Certificados de la Tesorería de la Federación o cualquier otro título emitido por el Gobierno Federal, que sea de renta fija, siempre que se designe como beneficiario único a la Tesorería. En estos supuestos se aceptará como garantía el 100% del valor nominal de los certificados o títulos, debiendo reinvertirse una cantidad suficiente para cubrir el interés fiscal, pudiendo el contribuyente retirar los rendimientos, y
 
-Bienes inmuebles por el 75% del valor de avalúo o catastral. Para estos efectos se deberá acompañar a la solicitud respectiva el certificado del Registro Público de la Propiedad y de Comercio en el que no aparezca anotado algún gravamen ni afectación urbanística o agraria, que hubiera sido expedido cuando más con tres meses de anticipación. En el supuesto de que el inmueble reporte gravámenes, la suma del monto total de éstos y el interés fiscal a garantizar no podrá exceder del 75% del valor.
+b). Bienes inmuebles por el 75% del valor de avalúo o catastral. Para estos efectos se deberá acompañar a la solicitud respectiva el certificado del Registro Público de la Propiedad y de Comercio en el que no aparezca anotado algún gravamen ni afectación urbanística o agraria, que hubiera sido expedido cuando más con tres meses de anticipación. En el supuesto de que el inmueble reporte gravámenes, la suma del monto total de éstos y el interés fiscal a garantizar no podrá exceder del 75% del valor.
 
 En la hipoteca, el otorgamiento de la garantía se hará en escritura pública que deberá inscribirse en el Registro Público de la Propiedad correspondiente, y contener los datos relacionados con el crédito fiscal. El otorgante podrá garantizar con la misma hipoteca los recargos futuros o ampliar la garantía cada año en los términos del artículo 30 de este Código;
 
 *REFORMADO PRIMER PÁRRAFO, G.O. 29 DE DICIEMBRE DE 2016*
 
-En caso de que garantice mediante fianza, ésta deberá quedar en poder y guarda de la Tesorería o de la autoridad recaudadora de la Ciudad de México que sea competente para cobrar coactivamente créditos fiscales;
+III. En caso de que garantice mediante fianza, ésta deberá quedar en poder y guarda de la Tesorería o de la autoridad recaudadora de la Ciudad de México que sea competente para cobrar coactivamente créditos fiscales;
 
 *ADICIONADO, G. O. 31 DE DICIEMBRE DE 2013*
 
 En el caso de que la póliza de fianza se exhiba en documento digital, deberá contener la firma electrónica avanzada o el sello digital de la afianzadora.
 
-Tratándose del embargo en la vía administrativa, se sujetará a las siguientes reglas:
+IV. Tratándose del embargo en la vía administrativa, se sujetará a las siguientes reglas:
 
-Se practicará a solicitud del contribuyente;
+a). Se practicará a solicitud del contribuyente;
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2018*
 
-El contribuyente señalará los bienes o negociaciones en que deba trabarse, debiendo ser suficientes para garantizar el interés fiscal, siempre que se cumplan con los requisitos y porcientos que establece este artículo. No serán susceptibles de embargo los bienes de fácil descomposición o deterioro o materias flamables, tóxicas o peligrosas; tampoco serán susceptibles de embargo los bienes necesarios para trabajar y llevar a cabo la actividad principal del negocio;
+b). El contribuyente señalará los bienes o negociaciones en que deba trabarse, debiendo ser suficientes para garantizar el interés fiscal, siempre que se cumplan con los requisitos y porcientos que establece este artículo. No serán susceptibles de embargo los bienes de fácil descomposición o deterioro o materias flamables, tóxicas o peligrosas; tampoco serán susceptibles de embargo los bienes necesarios para trabajar y llevar a cabo la actividad principal del negocio;
 
 *ADICIONADO, G.O. 31 DE DICIEMBRE DE 2018*
 
-El contribuyente deberá presentar avalúo de los bienes o negociaciones otorgados como garantía, mismo que deberá ser practicado en términos de lo establecido en el presente Código;
+c). El contribuyente deberá presentar avalúo de los bienes o negociaciones otorgados como garantía, mismo que deberá ser practicado en términos de lo establecido en el presente Código;
 
 *ADICIONADO, G.O. 31 DE DICIEMBRE DE 2018*
 
-Tratándose de bienes inmuebles y negociaciones, deberá presentar certificado de libertad de existencia o inexistencia de gravámenes, limitaciones de dominio y anotaciones preventivas único, vigente a la fecha de presentación del otorgamiento de la garantía;
+d). Tratándose de bienes inmuebles y negociaciones, deberá presentar certificado de libertad de existencia o inexistencia de gravámenes, limitaciones de dominio y anotaciones preventivas único, vigente a la fecha de presentación del otorgamiento de la garantía;
 
-Tratándose de personas físicas el depositario de los bienes será el propietario y en el caso de personas morales el representante legal. Cuando a juicio del superior jerárquico de la autoridad recaudadora exista peligro de que el depositario se ausente, enajene u oculte sus bienes o realice maniobras tendientes a evadir el cumplimiento de sus obligaciones, podrá removerlo del cargo; en este supuesto los bienes se depositarán en un almacén general de depósito, o en su caso, con la persona que designe el mismo;
+e). Tratándose de personas físicas el depositario de los bienes será el propietario y en el caso de personas morales el representante legal. Cuando a juicio del superior jerárquico de la autoridad recaudadora exista peligro de que el depositario se ausente, enajene u oculte sus bienes o realice maniobras tendientes a evadir el cumplimiento de sus obligaciones, podrá removerlo del cargo; en este supuesto los bienes se depositarán en un almacén general de depósito, o en su caso, con la persona que designe el mismo;
 
-Deberá inscribirse en el Registro Público de la Propiedad correspondiente, el embargo de los bienes que estén sujetos a esta formalidad, y
+f). Deberá inscribirse en el Registro Público de la Propiedad correspondiente, el embargo de los bienes que estén sujetos a esta formalidad, y
 
-Deberá cubrirse, con anticipación a la práctica de la diligencia de embargo en la vía administrativa, los gastos de ejecución señalados en la fracción II del artículo 373 de este Código. El pago así efectuado tendrá el carácter de definitivo y en ningún caso procederá su devolución una vez practicada la diligencia.
+g). Deberá cubrirse, con anticipación a la práctica de la diligencia de embargo en la vía administrativa, los gastos de ejecución señalados en la fracción II del artículo 373 de este Código. El pago así efectuado tendrá el carácter de definitivo y en ningún caso procederá su devolución una vez practicada la diligencia.
 
-Para que un tercero asuma la obligación de garantizar el interés fiscal, deberá sujetarse a lo siguiente:
+V. Para que un tercero asuma la obligación de garantizar el interés fiscal, deberá sujetarse a lo siguiente:
 
-Manifestará su aceptación mediante escrito firmado ante notario público o ante la autoridad recaudadora que tenga encomendado el cobro del crédito fiscal, requiriéndose en este caso la presencia de dos testigos;
+a). Manifestará su aceptación mediante escrito firmado ante notario público o ante la autoridad recaudadora que tenga encomendado el cobro del crédito fiscal, requiriéndose en este caso la presencia de dos testigos;
 
-Cuando sea persona moral la que garantice el interés fiscal, el monto de la garantía deberá ser menor al 10% de su capital social mínimo fijo, y siempre que dicha persona no haya tenido pérdida fiscal para efectos del impuesto sobre la renta en los dos últimos ejercicios de doce meses o que aún teniéndola, ésta no haya excedido de un 10% de su capital social mínimo fijo, y
+b). Cuando sea persona moral la que garantice el interés fiscal, el monto de la garantía deberá ser menor al 10% de su capital social mínimo fijo, y siempre que dicha persona no haya tenido pérdida fiscal para efectos del impuesto sobre la renta en los dos últimos ejercicios de doce meses o que aún teniéndola, ésta no haya excedido de un 10% de su capital social mínimo fijo, y
 
-En caso de que sea una persona física la que garantice el interés fiscal, el monto de la garantía deberá ser menor al 10% de los ingresos declarados para efectos del impuesto sobre la renta en el último ejercicio, sin incluir el 75% de los ingresos declarados como actividades empresariales o del 10% del capital afecto a su actividad empresarial, en su caso.
+c). En caso de que sea una persona física la que garantice el interés fiscal, el monto de la garantía deberá ser menor al 10% de los ingresos declarados para efectos del impuesto sobre la renta en el último ejercicio, sin incluir el 75% de los ingresos declarados como actividades empresariales o del 10% del capital afecto a su actividad empresarial, en su caso.
 
 Para formalizar el otorgamiento de la garantía, el titular de la oficina recaudadora que corresponda, deberá levantar un acta de la que entregará copia a los interesados y solicitará que se hagan las anotaciones correspondientes en el Registro Público de la Propiedad correspondiente.
 
@@ -683,13 +683,13 @@ La garantía constituida podrá comprender uno o varios créditos fiscales, siem
 
 La cancelación de la garantía procederá en los siguientes casos:
 
-Por sustitución de garantía;
+I. Por sustitución de garantía;
 
-Por el pago del crédito fiscal;
+II. Por el pago del crédito fiscal;
 
-Cuando en definitiva quede sin efectos la resolución que dio origen al otorgamiento de la garantía, y
+III. Cuando en definitiva quede sin efectos la resolución que dio origen al otorgamiento de la garantía, y
 
-En cualquier otro caso en que deba cancelarse de conformidad con las disposiciones de este Código.
+IV. En cualquier otro caso en que deba cancelarse de conformidad con las disposiciones de este Código.
 
 La garantía podrá disminuirse o sustituirse por una menor en la misma proporción en que se reduzca el crédito fiscal por pago de una parte de éste.
 
@@ -705,17 +705,17 @@ Procede garantizar el interés fiscal, cuando:
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2017*
 
-Se solicite la suspensión del procedimiento administrativo de ejecución y el crédito fiscal exceda de ochocientas veces el valor diario de la Unidad de Medida y Actualización vigente;
+I. Se solicite la suspensión del procedimiento administrativo de ejecución y el crédito fiscal exceda de ochocientas veces el valor diario de la Unidad de Medida y Actualización vigente;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2017*
 
-Se solicite prórroga para el pago de los créditos fiscales o para que sean cubiertos en parcialidades, si dichas facilidades se conceden individualmente y siempre que el crédito fiscal tenga un monto superior a mil quinientas veces el valor diario de la Unidad de Medida y Actualización vigente;
+II. Se solicite prórroga para el pago de los créditos fiscales o para que sean cubiertos en parcialidades, si dichas facilidades se conceden individualmente y siempre que el crédito fiscal tenga un monto superior a mil quinientas veces el valor diario de la Unidad de Medida y Actualización vigente;
 
-Se solicite la aplicación del producto en los términos del artículo 385 de este Código;
+III. Se solicite la aplicación del producto en los términos del artículo 385 de este Código;
 
-Tratándose de créditos derivados de multas administrativas y éstos sean impugnados, independientemente de su monto, y
+IV. Tratándose de créditos derivados de multas administrativas y éstos sean impugnados, independientemente de su monto, y
 
-En los demás casos que señale este ordenamiento y demás disposiciones legales aplicables.
+V. En los demás casos que señale este ordenamiento y demás disposiciones legales aplicables.
 
 *REFORMADO, G.O. 30 DE DICIEMBRE DE 2011*
 
@@ -831,9 +831,9 @@ El Jefe de Gobierno mediante resoluciones de carácter general podrá:
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Condonar o eximir, total o parcialmente, el pago de contribuciones, aprovecamientos (sic) y sus accesorios autorizar su pago a plazo, diferido o en parcialidades cuando se haya afectado o trate de impedir que se afecte la situación de alguna zona de la Ciudad de México, una rama de actividad o su realización, así como en casos de catástrofe sufridas por fenómenos naturales, plagas o epidemias; y
+I. Condonar o eximir, total o parcialmente, el pago de contribuciones, aprovecamientos (sic) y sus accesorios autorizar su pago a plazo, diferido o en parcialidades cuando se haya afectado o trate de impedir que se afecte la situación de alguna zona de la Ciudad de México, una rama de actividad o su realización, así como en casos de catástrofe sufridas por fenómenos naturales, plagas o epidemias; y
 
-Dictar las medidas relacionadas con la administración, control, forma de pago y procedimientos señalados en este Código, sin variar las disposiciones relacionadas con el sujeto, el objeto, la base, la cuota, la tasa o la tarifa de los gravámenes, las infracciones o las sanciones, a fin de facilitar el cumplimiento de las obligaciones de los contribuyentes.
+II. Dictar las medidas relacionadas con la administración, control, forma de pago y procedimientos señalados en este Código, sin variar las disposiciones relacionadas con el sujeto, el objeto, la base, la cuota, la tasa o la tarifa de los gravámenes, las infracciones o las sanciones, a fin de facilitar el cumplimiento de las obligaciones de los contribuyentes.
 
 *REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO PRIMER PÁRRAFO], G.O. 29 DE DICIEMBRE DE 2016*
 
@@ -843,21 +843,21 @@ La emisión de resoluciones de carácter general que conforme a este artículo d
 
 1\. En cuanto al sujeto, deberán mencionar:
 
-Las personas beneficiarias y las porciones del padrón que se incluirán, detallando zona catastral o área de valor, colonia y predios;
+a. Las personas beneficiarias y las porciones del padrón que se incluirán, detallando zona catastral o área de valor, colonia y predios;
 
-Las personas beneficiarias en el caso de ramas de actividad, determinando los giros que la integran, y de acuerdo al padrón de la Tesorería.
+b. Las personas beneficiarias en el caso de ramas de actividad, determinando los giros que la integran, y de acuerdo al padrón de la Tesorería.
 
 *REFORMADO, G.O. 30 DE DICIEMBRE DE 2010*
 
 2\. Respecto al alcance de los beneficios, se deberán contemplar en el resolutivo:
 
-Lo relacionado en cuanto al importe o porcentaje de condonación;
+a. Lo relacionado en cuanto al importe o porcentaje de condonación;
 
-Las contribuciones, aprovechamientos y accesorios que estarán incluidos en el beneficio;
+b. Las contribuciones, aprovechamientos y accesorios que estarán incluidos en el beneficio;
 
-Los ejercicios fiscales contemplados en el beneficio; y
+c. Los ejercicios fiscales contemplados en el beneficio; y
 
-El plazo en que se difieren los pagos otorgados por el beneficio.
+d. El plazo en que se difieren los pagos otorgados por el beneficio.
 
 *REFORMADO, G.O. 30 DE DICIEMBRE DE 2010*
 
@@ -873,11 +873,11 @@ El plazo en que se difieren los pagos otorgados por el beneficio.
 
 Las autoridades fiscales competentes, a petición de los contribuyentes, podrán autorizar el pago a plazos de los créditos fiscales, ya sea diferido o en parcialidades, sin que la duración total de los plazos autorizados para pagar exceda de cuarenta y ocho meses. Para estos efectos, los contribuyentes deberán pagar por lo menos la primera parcialidad, al momento de la autorización del pago a plazos. El monto total del adeudo se integrará por la suma de los siguientes conceptos:
 
-El monto de las contribuciones omitidas actualizado desde el mes en que se debieron pagar y hasta aquél en que se autorice el pago a plazos.
+a). El monto de las contribuciones omitidas actualizado desde el mes en que se debieron pagar y hasta aquél en que se autorice el pago a plazos.
 
-Las multas que correspondan actualizadas desde el mes en que se debieron pagar y hasta aquél en que se autorice el pago a plazos.
+b). Las multas que correspondan actualizadas desde el mes en que se debieron pagar y hasta aquél en que se autorice el pago a plazos.
 
-Los accesorios distintos de las multas que tenga a su cargo el contribuyente a la fecha en que se autorice el pago a plazos.
+c). Los accesorios distintos de las multas que tenga a su cargo el contribuyente a la fecha en que se autorice el pago a plazos.
 
 No procederá la autorización que refiere el párrafo anterior, tratándose de los créditos derivados de los Impuestos sobre Adquisición de Inmuebles, sobre Loterías, Rifas, Sorteos y Concursos y por la Prestación de Servicios de Hospedaje, de multas administrativas, así como a los provenientes de derechos, con excepción de los de Suministro de Agua.
 
@@ -911,29 +911,29 @@ En los casos en que el crédito fiscal esté controvertido, la autoridad fiscal,
 
 Cesará la autorización para pagar a plazo en forma diferida o en parcialidades, y será inmediatamente exigible el crédito fiscal, cuando:
 
-No se otorgue, desaparezca o resulte insuficiente la garantía del interés fiscal, sin que el contribuyente dé nueva garantía o amplíe la que resulte insuficiente, en los términos establecidos en este Código;
+I. No se otorgue, desaparezca o resulte insuficiente la garantía del interés fiscal, sin que el contribuyente dé nueva garantía o amplíe la que resulte insuficiente, en los términos establecidos en este Código;
 
-El contribuyente sea declarado en concurso mercantil o solicite su liquidación judicial;
+II. El contribuyente sea declarado en concurso mercantil o solicite su liquidación judicial;
 
-El contribuyente no pague tres parcialidades sucesivas con sus recargos, o no efectúe el pago de alguna de las dos últimas parcialidades autorizadas, en el transcurso de los dos meses siguientes al vencimiento de la parcialidad omitida.
+III. El contribuyente no pague tres parcialidades sucesivas con sus recargos, o no efectúe el pago de alguna de las dos últimas parcialidades autorizadas, en el transcurso de los dos meses siguientes al vencimiento de la parcialidad omitida.
 
 Cuando no se paguen oportunamente los montos de las parcialidades autorizadas, el contribuyente estará obligado a pagar recargos por falta de pago oportuno sobre la parcialidad no cubierta oportunamente;
 
-El deudor cambie de domicilio, sin dar aviso a la autoridad fiscal que otorgó dicha autorización, y
+IV. El deudor cambie de domicilio, sin dar aviso a la autoridad fiscal que otorgó dicha autorización, y
 
-El contribuyente no pague el crédito fiscal en el plazo otorgado en el caso de diferimiento de pago.
+V. El contribuyente no pague el crédito fiscal en el plazo otorgado en el caso de diferimiento de pago.
 
 ###### Artículo 47.
 
 Los pagos que haga el deudor se aplicarán, antes que al crédito principal, a cubrir los accesorios en el siguiente orden:
 
-La indemnización a que se refiere el artículo 37 de este Código;
+I. La indemnización a que se refiere el artículo 37 de este Código;
 
-Los recargos;
+II. Los recargos;
 
-Las multas, y
+III. Las multas, y
 
-Los gastos de ejecución.
+IV. Los gastos de ejecución.
 
 Cuando se trate de contribuciones que se causen periódicamente, y se adeuden los correspondientes a diversos períodos, si los pagos relativos a esas contribuciones no cubren la totalidad del adeudo, se aplicarán a cuenta de los adeudos que corresponden a los períodos más antiguos.
 
@@ -947,59 +947,59 @@ Las oficinas recaudadoras recibirán las declaraciones, formatos para trámite d
 
 Son responsables solidarios del pago de los créditos fiscales:
 
-Los retenedores y las personas a quienes las leyes impongan la obligación de recaudar contribuciones, hasta por el monto de dichas contribuciones;
+I. Los retenedores y las personas a quienes las leyes impongan la obligación de recaudar contribuciones, hasta por el monto de dichas contribuciones;
 
-Quien manifieste expresamente su voluntad de asumir responsabilidad solidaria;
+II. Quien manifieste expresamente su voluntad de asumir responsabilidad solidaria;
 
-Los liquidadores y síndicos por las contribuciones que debieron pagar a cargo de la sociedad en liquidación o concurso mercantil, así como de aquéllas que se causaron durante su gestión;
+III. Los liquidadores y síndicos por las contribuciones que debieron pagar a cargo de la sociedad en liquidación o concurso mercantil, así como de aquéllas que se causaron durante su gestión;
 
-La persona o personas cualquiera que sea el nombre con que se les designe, que tengan conferida la dirección general, la gerencia general, o la administración única de las personas morales, por las contribuciones causadas o no retenidas por dichas personas morales durante su gestión, así como por las que debieron pagarse o enterarse durante la misma, en la parte del interés fiscal que no alcance a ser garantizada con los bienes de la persona moral que dirigen, cuando:
+IV. La persona o personas cualquiera que sea el nombre con que se les designe, que tengan conferida la dirección general, la gerencia general, o la administración única de las personas morales, por las contribuciones causadas o no retenidas por dichas personas morales durante su gestión, así como por las que debieron pagarse o enterarse durante la misma, en la parte del interés fiscal que no alcance a ser garantizada con los bienes de la persona moral que dirigen, cuando:
 
 *REFORMADO, G.O. 30 DE DICIEMBRE DE 2021*
 
-No presenten solicitud de inscripción a los padrones de contribuciones locales;
+a). No presenten solicitud de inscripción a los padrones de contribuciones locales;
 
-Cambien de domicilio sin presentar el aviso respectivo, siempre que el cambio se efectúe después de que se hubiera notificado el inicio del ejercicio de las facultades de comprobación previstas en este Código y antes de que se haya notificado la resolución que se dicte con motivo de dicho ejercicio, o cuando se realice después de que se le hubiera notificado un crédito fiscal y antes de que éste se haya cubierto o hubiera quedado sin efectos, y
+b). Cambien de domicilio sin presentar el aviso respectivo, siempre que el cambio se efectúe después de que se hubiera notificado el inicio del ejercicio de las facultades de comprobación previstas en este Código y antes de que se haya notificado la resolución que se dicte con motivo de dicho ejercicio, o cuando se realice después de que se le hubiera notificado un crédito fiscal y antes de que éste se haya cubierto o hubiera quedado sin efectos, y
 
-No lleven contabilidad, la oculten o la destruyan;
+c). No lleven contabilidad, la oculten o la destruyan;
 
-Los adquirentes de negociaciones, respecto de las contribuciones que se hubieran causado en la negociación, cuando pertenecía a otra persona, sin que la responsabilidad exceda del valor de la propia negociación;
+V. Los adquirentes de negociaciones, respecto de las contribuciones que se hubieran causado en la negociación, cuando pertenecía a otra persona, sin que la responsabilidad exceda del valor de la propia negociación;
 
-Los representantes legales y mandatarios, incluyendo a los albaceas, por los créditos fiscales que dejen de pagar sus representados o mandantes, en relación con las operaciones en que aquéllos intervengan, hasta por el monto de dichos créditos;
+VI. Los representantes legales y mandatarios, incluyendo a los albaceas, por los créditos fiscales que dejen de pagar sus representados o mandantes, en relación con las operaciones en que aquéllos intervengan, hasta por el monto de dichos créditos;
 
-Quienes ejerzan la patria potestad o la tutela, por las contribuciones a cargo de su representado;
+VII. Quienes ejerzan la patria potestad o la tutela, por las contribuciones a cargo de su representado;
 
-Los legatarios y los donatarios a título particular respecto de los créditos fiscales que se hubieran causado en relación con los bienes legados o donados, hasta por el monto de éstos;
+VIII. Los legatarios y los donatarios a título particular respecto de los créditos fiscales que se hubieran causado en relación con los bienes legados o donados, hasta por el monto de éstos;
 
-Los adquirentes de bienes inmuebles, cuando los enajenantes no hayan pagado las contribuciones o lo hayan hecho en cantidad menor a lo señalado en este Código, sin que la responsabilidad exceda del valor del inmueble. En el caso de inmuebles bajo el régimen de propiedad en condominio, la responsabilidad solidaria del adquirente de los derechos de una unidad de propiedad exclusiva, será proporcional al porcentaje indiviso que le corresponda a esa unidad, en relación al total del inmueble condominal;
+IX. Los adquirentes de bienes inmuebles, cuando los enajenantes no hayan pagado las contribuciones o lo hayan hecho en cantidad menor a lo señalado en este Código, sin que la responsabilidad exceda del valor del inmueble. En el caso de inmuebles bajo el régimen de propiedad en condominio, la responsabilidad solidaria del adquirente de los derechos de una unidad de propiedad exclusiva, será proporcional al porcentaje indiviso que le corresponda a esa unidad, en relación al total del inmueble condominal;
 
-Los terceros que para garantizar el interés fiscal constituyan depósito, prenda o hipoteca o permitan el embargo de bienes, hasta por el valor de los dados en garantía, sin que en ningún caso su responsabilidad exceda del monto del interés garantizado;
+X. Los terceros que para garantizar el interés fiscal constituyan depósito, prenda o hipoteca o permitan el embargo de bienes, hasta por el valor de los dados en garantía, sin que en ningún caso su responsabilidad exceda del monto del interés garantizado;
 
-Los socios o accionistas, respecto de las contribuciones que se hubieran causado por la sociedad cuando tenía tal calidad, en la parte del interés fiscal que no alcance a ser garantizada con sus bienes, siempre que dicha sociedad incurra en cualquiera de los supuestos a que se refieren los incisos a), b) y c) de la fracción IV de este artículo, sin que la responsabilidad exceda de la participación que tenían en el capital social de la sociedad durante el periodo o la fecha de que se trate, siempre que hubieren tenido algún cargo de dirección o administración en la sociedad;
+XI. Los socios o accionistas, respecto de las contribuciones que se hubieran causado por la sociedad cuando tenía tal calidad, en la parte del interés fiscal que no alcance a ser garantizada con sus bienes, siempre que dicha sociedad incurra en cualquiera de los supuestos a que se refieren los incisos a), b) y c) de la fracción IV de este artículo, sin que la responsabilidad exceda de la participación que tenían en el capital social de la sociedad durante el periodo o la fecha de que se trate, siempre que hubieren tenido algún cargo de dirección o administración en la sociedad;
 
-Los propietarios de los inmuebles en donde se instalen tomas de agua, cuando los usuarios del servicio no cubran la contribución por el suministro de este líquido;
+XII. Los propietarios de los inmuebles en donde se instalen tomas de agua, cuando los usuarios del servicio no cubran la contribución por el suministro de este líquido;
 
-Las sociedades escindidas, por las contribuciones causadas en relación con la adquisición de los inmuebles transmitidos por la escindente, así como por las contribuciones causadas por esta última con anterioridad a la escisión, sin que la responsabilidad exceda del valor del capital de cada una de ellas al momento de la escisión;
+XIII. Las sociedades escindidas, por las contribuciones causadas en relación con la adquisición de los inmuebles transmitidos por la escindente, así como por las contribuciones causadas por esta última con anterioridad a la escisión, sin que la responsabilidad exceda del valor del capital de cada una de ellas al momento de la escisión;
 
-Las sociedades nacionales de crédito, instituciones de crédito y cualquier otra persona autorizada por la ley para llevar a cabo operaciones fiduciarias, respecto de los créditos fiscales que se hubieren causado por las operaciones derivadas de la actividad objeto del fideicomiso, hasta por el valor de los bienes fideicomitidos;
+XIV. Las sociedades nacionales de crédito, instituciones de crédito y cualquier otra persona autorizada por la ley para llevar a cabo operaciones fiduciarias, respecto de los créditos fiscales que se hubieren causado por las operaciones derivadas de la actividad objeto del fideicomiso, hasta por el valor de los bienes fideicomitidos;
 
-Los copropietarios, o los participantes en derechos mancomunados, respecto de los créditos fiscales derivados del bien o derecho en común y hasta por el valor de éste. Por el excedente de los créditos fiscales cada uno quedará obligado en la proporción que le corresponda en el bien o derecho mancomunado;
+XV. Los copropietarios, o los participantes en derechos mancomunados, respecto de los créditos fiscales derivados del bien o derecho en común y hasta por el valor de éste. Por el excedente de los créditos fiscales cada uno quedará obligado en la proporción que le corresponda en el bien o derecho mancomunado;
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Las personas autorizadas y registradas para practicar avalúos con fines fiscales, así como los peritos valuadores que auxilien a las primeras, con relación a los avalúos que hayan emitido, siempre que con ellos se hayan determinado contribuciones de manera incorrecta, en perjuicio de la Hacienda Pública de la Ciudad de México;
+XVI. Las personas autorizadas y registradas para practicar avalúos con fines fiscales, así como los peritos valuadores que auxilien a las primeras, con relación a los avalúos que hayan emitido, siempre que con ellos se hayan determinado contribuciones de manera incorrecta, en perjuicio de la Hacienda Pública de la Ciudad de México;
 
-Quien exprese su voluntad por medio de un contrato o título de concesión, de pagar las contribuciones en lugar del sujeto directo obligado en la relación jurídico principal;
+XVII. Quien exprese su voluntad por medio de un contrato o título de concesión, de pagar las contribuciones en lugar del sujeto directo obligado en la relación jurídico principal;
 
-La persona que libre un cheque para cubrir el monto de un crédito fiscal a cargo de un tercero, que no sea pagado por causas imputables al propio librador, será responsable solidario de la suerte principal y los accesorios que se hubieren generado a cargo del contribuyente, de conformidad con lo dispuesto por el artículo 37 de este Código;
+XVIII. La persona que libre un cheque para cubrir el monto de un crédito fiscal a cargo de un tercero, que no sea pagado por causas imputables al propio librador, será responsable solidario de la suerte principal y los accesorios que se hubieren generado a cargo del contribuyente, de conformidad con lo dispuesto por el artículo 37 de este Código;
 
-(DEROGADA, G. O. 31 DE DICIEMBRE DE 2013)
+XIX. (DEROGADA, G. O. 31 DE DICIEMBRE DE 2013)
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2011*
 
-Los usufructuarios de bienes inmuebles así como los que tengan derechos de uso y de habitación, por las contribuciones que se hubieren causado con relación a los bienes usufructuados, y
+XX. Los usufructuarios de bienes inmuebles así como los que tengan derechos de uso y de habitación, por las contribuciones que se hubieren causado con relación a los bienes usufructuados, y
 
-Las demás personas físicas o morales que señale este Código y las leyes aplicables.
+XXI. Las demás personas físicas o morales que señale este Código y las leyes aplicables.
 
 *REFORMADO, G.O. 30 DE DICIEMBRE DE 2015*
 
@@ -1053,11 +1053,11 @@ La obligación de devolver prescribe en el término de tres años, contados a pa
 
 En el caso de contribuciones pagadas cuyo cobro esté controvertido, la autoridad recaudadora, podrá convenir con el contribuyente la reducción en el monto de la devolución, siempre y cuando se reúnan los siguientes requisitos:
 
-Que lo solicite el contribuyente previo desistimiento de la acción intentada;
+I. Que lo solicite el contribuyente previo desistimiento de la acción intentada;
 
-Que el contribuyente acredite fehacientemente que interpuso los medios de defensa que este Código o las leyes establecen, y
+II. Que el contribuyente acredite fehacientemente que interpuso los medios de defensa que este Código o las leyes establecen, y
 
-Que la reducción no sea superior a un 40%.
+III. Que la reducción no sea superior a un 40%.
 
 *REFORMADO, G.O. 22 DE DICIEMBRE DE 2014*
 
@@ -1175,7 +1175,7 @@ En los casos en que no opere la afirmativa ficta, el interesado podrá considera
 
 Son obligaciones de los contribuyentes:
 
-Inscribirse ante la autoridad fiscal en los padrones que les corresponda, por las obligaciones fiscales a su cargo previstas en el Código, en un plazo que no excederá de quince días a partir de la fecha en que se dé el hecho generador del crédito fiscal, utilizando las formas oficiales que apruebe la Secretaría de acuerdo con el procedimiento que determine mediante reglas de carácter general.
+a). Inscribirse ante la autoridad fiscal en los padrones que les corresponda, por las obligaciones fiscales a su cargo previstas en el Código, en un plazo que no excederá de quince días a partir de la fecha en que se dé el hecho generador del crédito fiscal, utilizando las formas oficiales que apruebe la Secretaría de acuerdo con el procedimiento que determine mediante reglas de carácter general.
 
 Cuando en las declaraciones, manifestaciones y avisos previstos en este Código, se requiera la clave de registro al padrón correspondiente y el código de barras, se deberán proporcionar los que hubiesen sido asignados por la autoridad fiscal.
 
@@ -1183,39 +1183,39 @@ Para el caso de que un inmueble se encuentre en copropiedad, deberá registrarse
 
 *REFORMADO PRIMER PÁRRAFO, G.O. 29 DE DICIEMBRE DE 2016*
 
-Presentar los avisos que modifiquen los datos registrados en los padrones de la Ciudad de México, en un plazo que no excederá de quince días a partir de la fecha en que se dé la modificación.
+b). Presentar los avisos que modifiquen los datos registrados en los padrones de la Ciudad de México, en un plazo que no excederá de quince días a partir de la fecha en que se dé la modificación.
 
 Los avisos a que se refiere este inciso que se presenten en forma extemporánea, surtirán sus efectos a partir de la fecha en que sean presentados. Tratándose del aviso de cambio de domicilio fiscal, éste no surtirá efectos cuando en el nuevo domicilio manifestado por el contribuyente sea impreciso o no exista;
 
-Declarar y en su caso pagar los créditos fiscales en los términos que disponga este Código;
+c). Declarar y en su caso pagar los créditos fiscales en los términos que disponga este Código;
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2013*
 
-Firmar las declaraciones, manifestaciones y avisos previstos por este Código, de manera autógrafa o a través de cualquier medio digital que establezca la Secretaría, bajo protesta de decir verdad;
+d). Firmar las declaraciones, manifestaciones y avisos previstos por este Código, de manera autógrafa o a través de cualquier medio digital que establezca la Secretaría, bajo protesta de decir verdad;
 
-Mostrar los libros exigidos por la legislación correspondiente, cuando les sean solicitados;
+e). Mostrar los libros exigidos por la legislación correspondiente, cuando les sean solicitados;
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
-Llevar un registro acorde con sus sistemas de contabilidad, en el que se consignarán tanto el monto de las erogaciones realizadas para remunerar el trabajo personal subordinado en la Ciudad de México, como los conceptos por los cuales efectuaron tales erogaciones. El registro deberá conformarse en un plazo que no excederá de cuarenta y cinco días naturales a partir de la fecha de presentación del aviso de inscripción al padrón del Impuesto sobre Nóminas, o de la fecha en que se realice el primer hecho generador del impuesto;
+f). Llevar un registro acorde con sus sistemas de contabilidad, en el que se consignarán tanto el monto de las erogaciones realizadas para remunerar el trabajo personal subordinado en la Ciudad de México, como los conceptos por los cuales efectuaron tales erogaciones. El registro deberá conformarse en un plazo que no excederá de cuarenta y cinco días naturales a partir de la fecha de presentación del aviso de inscripción al padrón del Impuesto sobre Nóminas, o de la fecha en que se realice el primer hecho generador del impuesto;
 
-Llevar un registro acorde con sus sistemas de contabilidad en el que se consigne el monto correspondiente al valor de la contraprestación por los servicios de hospedaje, donde se desglosen los servicios accesorios que en su caso se presenten. El registro deberá conformarse en un plazo que no excederá de cuarenta y cinco días naturales a partir de la fecha de presentación del aviso de inscripción al padrón del Impuesto por la Prestación de Servicios de Hospedaje, o de la fecha en que se realice el primer hecho generador del impuesto.
+g). Llevar un registro acorde con sus sistemas de contabilidad en el que se consigne el monto correspondiente al valor de la contraprestación por los servicios de hospedaje, donde se desglosen los servicios accesorios que en su caso se presenten. El registro deberá conformarse en un plazo que no excederá de cuarenta y cinco días naturales a partir de la fecha de presentación del aviso de inscripción al padrón del Impuesto por la Prestación de Servicios de Hospedaje, o de la fecha en que se realice el primer hecho generador del impuesto.
 
 En el caso de que un contribuyente cuente con dos o más inmuebles donde se presten servicios de hospedaje deberá llevar el registro a que se refiere el párrafo anterior para cada uno de ellos, a excepción de los inmuebles colindantes por los que se llevará un sólo registro;
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
-Conservar la documentación y demás elementos contables y comprobatorios, en domicilio ubicado en la Ciudad de México durante el período de cinco años, contados a partir de la fecha de presentación de la última declaración o de que realizó el pago de la contribución de que se trate, en su caso;
+h). Conservar la documentación y demás elementos contables y comprobatorios, en domicilio ubicado en la Ciudad de México durante el período de cinco años, contados a partir de la fecha de presentación de la última declaración o de que realizó el pago de la contribución de que se trate, en su caso;
 
 *REFORMADO, G.O. 21 DE DICIEMBRE DE 2020*
 
-Proporcionar a las autoridades fiscales los datos, información o documentos, que se les soliciten, directamente relacionadas con el cumplimiento de sus obligaciones fiscales, dentro del plazo señalado para ello;
+i). Proporcionar a las autoridades fiscales los datos, información o documentos, que se les soliciten, directamente relacionadas con el cumplimiento de sus obligaciones fiscales, dentro del plazo señalado para ello;
 
 *ADICIONADO, G.O. 21 DE DICIEMBRE DE 2020*
 
-Verificar los datos registrados en los padrones de la Ciudad de México, y
+j). Verificar los datos registrados en los padrones de la Ciudad de México, y
 
-Las demás que establezca este Código.
+k). Las demás que establezca este Código.
 
 ###### Artículo 56 BIS.
 
@@ -1223,21 +1223,21 @@ Las demás que establezca este Código.
 
 Cualquier autoridad, ente público, entidad, órgano u organismo de los poderes Legislativo, Ejecutivo y Judicial de la Ciudad de México y de las alcaldías, órganos autónomos, partidos políticos, fideicomisos y fondos, así como cualquier persona física, moral o sindicato, que reciban y ejerzan recursos públicos, en ningún caso contratarán adquisiciones, arrendamientos, servicios u obra pública con las personas físicas, morales o entes jurídicos que:
 
-Tengan a su cargo créditos fiscales firmes.
+I. Tengan a su cargo créditos fiscales firmes.
 
-Tengan a su cargo créditos fiscales determinados, firmes o no, que no se encuentren pagados o con garantía vigente en alguna de las formas permitidas por este Código.
+II. Tengan a su cargo créditos fiscales determinados, firmes o no, que no se encuentren pagados o con garantía vigente en alguna de las formas permitidas por este Código.
 
-No se encuentren inscritos en el Padrón de contribuyentes de la Tesorería o en el Registro Federal de Contribuyentes.
+III. No se encuentren inscritos en el Padrón de contribuyentes de la Tesorería o en el Registro Federal de Contribuyentes.
 
-Habiendo vencido el plazo para presentar alguna declaración, provisional o no, y con independencia de que en la misma resulte o no cantidad a pagar, ésta no haya sido presentada. Lo dispuesto en esta fracción también aplicará a la falta de cumplimiento de cualquier otra declaración informativa, que establezca la Secretaría mediante reglas de carácter general.
+IV. Habiendo vencido el plazo para presentar alguna declaración, provisional o no, y con independencia de que en la misma resulte o no cantidad a pagar, ésta no haya sido presentada. Lo dispuesto en esta fracción también aplicará a la falta de cumplimiento de cualquier otra declaración informativa, que establezca la Secretaría mediante reglas de carácter general.
 
-Estando inscritos en el Padrón de Contribuyentes, se encuentren como no localizados.
+V. Estando inscritos en el Padrón de Contribuyentes, se encuentren como no localizados.
 
-Tengan sentencia condenatoria firme por algún delito fiscal. El impedimento para contratar será por un periodo igual al de la pena impuesta, a partir de que quede firme la sentencia.
+VI. Tengan sentencia condenatoria firme por algún delito fiscal. El impedimento para contratar será por un periodo igual al de la pena impuesta, a partir de que quede firme la sentencia.
 
-No hayan desvirtuado la presunción de emitir comprobantes fiscales que amparan operaciones inexistentes o transmitir indebidamente pérdidas fiscales y, por tanto, se encuentren en los listados a que se refieren los artículos 69-B o 69-B Bis, noveno párrafo del Código Fiscal de la Federación.
+VII. No hayan desvirtuado la presunción de emitir comprobantes fiscales que amparan operaciones inexistentes o transmitir indebidamente pérdidas fiscales y, por tanto, se encuentren en los listados a que se refieren los artículos 69-B o 69-B Bis, noveno párrafo del Código Fiscal de la Federación.
 
-Hayan manifestado en las declaraciones de pagos provisionales, retenciones, definitivos o anuales, ingresos y retenciones que no concuerden con los comprobantes fiscales digitales por Internet, expedientes, documentos o bases de datos que lleven las autoridades fiscales, tengan en su poder o a las que tengan acceso.
+VIII. Hayan manifestado en las declaraciones de pagos provisionales, retenciones, definitivos o anuales, ingresos y retenciones que no concuerden con los comprobantes fiscales digitales por Internet, expedientes, documentos o bases de datos que lleven las autoridades fiscales, tengan en su poder o a las que tengan acceso.
 
 La prohibición establecida en este artículo no será aplicable a los particulares que se encuentren en los supuestos de las fracciones I y II de este artículo, siempre que celebren convenio con las autoridades fiscales en los términos que este Código establece para cubrir a plazos, ya sea como pago diferido o en parcialidades, los adeudos fiscales que tengan a su cargo con los recursos que obtengan por enajenación, arrendamiento, servicios u obra pública que se pretendan contratar y que no se ubiquen en algún otro de los supuestos contenidos en este artículo.
 
@@ -1259,23 +1259,23 @@ Para participar como proveedores de los sujetos señalados en el primer párrafo
 
 Son derechos de los contribuyentes:
 
-Obtener de las autoridades fiscales asistencia gratuita, para el cumplimiento de sus obligaciones fiscales;
+a). Obtener de las autoridades fiscales asistencia gratuita, para el cumplimiento de sus obligaciones fiscales;
 
-Obtener la devolución de cantidades indebidamente pagadas;
+b). Obtener la devolución de cantidades indebidamente pagadas;
 
-Interponer recursos administrativos y demás medios de defensa;
+c). Interponer recursos administrativos y demás medios de defensa;
 
-Obtener la contestación de las consultas que sobre situaciones reales y concretas, formulen a las autoridades fiscales;
+d). Obtener la contestación de las consultas que sobre situaciones reales y concretas, formulen a las autoridades fiscales;
 
-(DEROGADO, G.O. 30 DE DICIEMBRE DE 2010)
+e). (DEROGADO, G.O. 30 DE DICIEMBRE DE 2010)
 
-Optar por autodeterminar el consumo de agua y los derechos correspondientes;
+f). Optar por autodeterminar el consumo de agua y los derechos correspondientes;
 
-Autocorregir su situación fiscal, una vez iniciada la visita domiciliaria por parte de la autoridad fiscal, siempre y cuando no se haya determinado crédito fiscal alguno;
+g). Autocorregir su situación fiscal, una vez iniciada la visita domiciliaria por parte de la autoridad fiscal, siempre y cuando no se haya determinado crédito fiscal alguno;
 
 *REFORMADO PRIMER PÁRRAFO, G.O. 29 DE DICIEMBRE DE 2016*
 
-Efectuar el pago anticipado de las contribuciones a su cargo, en los términos que disponga este Código.
+h). Efectuar el pago anticipado de las contribuciones a su cargo, en los términos que disponga este Código.
 
 Para los efectos del presente inciso, la autoridad recaudadora no podrá negarse a recibir los pagos anticipados de contribuciones, pero tampoco estará obligada a efectuar descuento alguno, si así lo solicitare el contribuyente, excepto en aquellos casos en que expresamente se señale en este Código.
 
@@ -1289,71 +1289,71 @@ Tratándose del pago de derechos realizado en un año diferente al en que se sol
 
 En caso de que resulte una diferencia en el pago favorable al contribuyente, éste podrá solicitar a la autoridad fiscal su devolución, en términos del artículo 49 de este Código;
 
-Contar con atención especializada a través de la Tesorería, para atender, entre otros, a grandes contribuyentes, en el cumplimiento de sus obligaciones fiscales;
+i). Contar con atención especializada a través de la Tesorería, para atender, entre otros, a grandes contribuyentes, en el cumplimiento de sus obligaciones fiscales;
 
 *REFORMADO, G.O. 22 DE DICIEMBRE DE 2014*
 
-Domiciliar el pago de las contribuciones a su cargo;
+j). Domiciliar el pago de las contribuciones a su cargo;
 
 *REFORMADO, G.O. 22 DE DICIEMBRE DE 2014*
 
-Que el ejercicio de las facultades de revisión se concluya dentro de los plazos establecidos en este Código, y se les comunique su conclusión;
+k). Que el ejercicio de las facultades de revisión se concluya dentro de los plazos establecidos en este Código, y se les comunique su conclusión;
 
 *ADICIONADO, G.O. 22 DE DICIEMBRE DE 2014*
 
-Ser tratados con el debido respeto y consideración por parte de las autoridades fiscales;
+l). Ser tratados con el debido respeto y consideración por parte de las autoridades fiscales;
 
 *ADICIONADO, G.O. 22 DE DICIEMBRE DE 2014*
 
-Obtener los beneficios fiscales a que se refiere este Código, siempre que cumplan con los requisitos y procedimientos que al efecto se establezcan;
+m). Obtener los beneficios fiscales a que se refiere este Código, siempre que cumplan con los requisitos y procedimientos que al efecto se establezcan;
 
 *ADICIONADO, G.O. 22 DE DICIEMBRE DE 2014*
 
-Que las multas que se impongan se encuentren debidamente fundadas y motivadas;
+n). Que las multas que se impongan se encuentren debidamente fundadas y motivadas;
 
 *ADICIONADO, G.O. 22 DE DICIEMBRE DE 2014*
 
-El carácter reservado de los datos, informes o antecedentes que de los contribuyentes y terceros con ellos relacionados, conozcan las autoridades fiscales, los cuales sólo podrán ser utilizados de conformidad con lo dispuesto por el artículo 102 de este Código;
+ñ). El carácter reservado de los datos, informes o antecedentes que de los contribuyentes y terceros con ellos relacionados, conozcan las autoridades fiscales, los cuales sólo podrán ser utilizados de conformidad con lo dispuesto por el artículo 102 de este Código;
 
 *REFORMADO, G.O. 23 DE DICIEMBRE DE 2019*
 
-Que las personas con discapacidad, adultos mayores, mujeres embarazadas y personas que acudan con menores de 5 años de edad, reciban atención prioritaria, procurando contar con instalaciones adecuadas como lugares donde se puedan sentar y rampas que faciliten el acceso y estancia en los inmuebles de la autoridad fiscal;
+o). Que las personas con discapacidad, adultos mayores, mujeres embarazadas y personas que acudan con menores de 5 años de edad, reciban atención prioritaria, procurando contar con instalaciones adecuadas como lugares donde se puedan sentar y rampas que faciliten el acceso y estancia en los inmuebles de la autoridad fiscal;
 
 *ADICIONADO, G.O. 29 DE DICIEMBRE DE 2016*
 
-No aportar los documentos que ya se encuentren en poder de la autoridad fiscal actuante, ante la cual se lleve el trámite correspondiente, y
+p). No aportar los documentos que ya se encuentren en poder de la autoridad fiscal actuante, ante la cual se lleve el trámite correspondiente, y
 
 *ADICIONADO, G.O. 22 DE DICIEMBRE DE 2014*
 
-Las demás que este Código establezca.
+q). Las demás que este Código establezca.
 
 ###### Artículo 58.
 
 Están obligadas a dictaminar el cumplimiento de sus obligaciones fiscales, en los términos de este Código y de las reglas de carácter general que publique la Secretaría, a más tardar el 15 de enero del ejercicio siguiente al que se dictaminará, las personas físicas y morales, que se encuentren en alguno de los supuestos siguientes y únicamente por cada uno de ellos:
 
-Las que en el año calendario anterior a aquel que se dictamina, hayan contado con un promedio mensual de ciento cincuenta o más trabajadores;
+I. Las que en el año calendario anterior a aquel que se dictamina, hayan contado con un promedio mensual de ciento cincuenta o más trabajadores;
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2011) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Las que en el año calendario anterior a aquel que se dictamina, hayan contado con inmuebles, de uso diferente al habitacional, cuyo valor catastral por cada uno o en su conjunto, en cualquiera de los bimestres del año, sea superior a \$38,707,156.00. El dictamen deberá referirse a las obligaciones fiscales establecidas en este Código por el inmueble o los inmuebles que en su conjunto rebasen ese valor.
+II. Las que en el año calendario anterior a aquel que se dictamina, hayan contado con inmuebles, de uso diferente al habitacional, cuyo valor catastral por cada uno o en su conjunto, en cualquiera de los bimestres del año, sea superior a \$38,707,156.00. El dictamen deberá referirse a las obligaciones fiscales establecidas en este Código por el inmueble o los inmuebles que en su conjunto rebasen ese valor.
 
-Las que en el año calendario anterior a aquel que se dictamina, hayan contado con inmuebles de uso mixto, cuyo valor catastral por cada uno o en su conjunto que rebasen el valor indicado en la fracción anterior;
+III. Las que en el año calendario anterior a aquel que se dictamina, hayan contado con inmuebles de uso mixto, cuyo valor catastral por cada uno o en su conjunto que rebasen el valor indicado en la fracción anterior;
 
 *REFORMADA, G.O. 21 DE DICIEMBRE DE 2020*
 
-Las que en el año calendario anterior a aquel que se dictamina, hayan consumido por una o más tomas de uso no doméstico o mixto más de 300 m3 de agua bimestral promedio, o en su caso, cuando se trate de una o más tomas de uso doméstico, más de 1000 m3 de agua bimestral promedio; en este último caso siempre que el inmueble donde se encuentre instalada dicha toma o tomas de agua, se haya otorgado en uso o goce temporal, total o parcialmente;
+IV. Las que en el año calendario anterior a aquel que se dictamina, hayan consumido por una o más tomas de uso no doméstico o mixto más de 300 m3 de agua bimestral promedio, o en su caso, cuando se trate de una o más tomas de uso doméstico, más de 1000 m3 de agua bimestral promedio; en este último caso siempre que el inmueble donde se encuentre instalada dicha toma o tomas de agua, se haya otorgado en uso o goce temporal, total o parcialmente;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2013*
 
-Estar constituidos como organismos descentralizados, empresas de participación estatal mayoritaria y fideicomisos públicos conforme a la ley de la materia;
+V. Estar constituidos como organismos descentralizados, empresas de participación estatal mayoritaria y fideicomisos públicos conforme a la ley de la materia;
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Las que en el año calendario anterior a aquel que se dictamina, hayan utilizado agua de fuentes diversas a la red de suministro de la Ciudad de México y hayan efectuado las descargas de este líquido en la red de drenaje, y
+VI. Las que en el año calendario anterior a aquel que se dictamina, hayan utilizado agua de fuentes diversas a la red de suministro de la Ciudad de México y hayan efectuado las descargas de este líquido en la red de drenaje, y
 
 *ADICIONADA, G.O. 31 DE DICIEMBRE DE 2013) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Las que en el año calendario anterior a aquel que se dictamina, hayan prestado los servicios de hospedaje contemplados en el artículo 162 de este Código y que, en el ejercicio dictaminado, hayan percibido un monto igual o mayor a los \$14,913,178.00, como contraprestación por los servicios prestados.
+VII. Las que en el año calendario anterior a aquel que se dictamina, hayan prestado los servicios de hospedaje contemplados en el artículo 162 de este Código y que, en el ejercicio dictaminado, hayan percibido un monto igual o mayor a los \$14,913,178.00, como contraprestación por los servicios prestados.
 
 Las personas físicas y morales que no se encuentren en alguno de los supuestos señalados en las fracciones de este artículo, tendrán la opción de hacer dictaminar el cumplimiento de sus obligaciones fiscales.
 
@@ -1379,11 +1379,11 @@ El registro para formular dictámenes del cumplimiento de obligaciones fiscales 
 
 *REFORMADA, G.O. 23 DE DICIEMBRE DE 2019*
 
-Copia Certificada de la Cédula Profesional, y
+I. Copia Certificada de la Cédula Profesional, y
 
 *REFORMADA, G.O. 23 DE DICIEMBRE DE 2019*
 
-Constancia original emitida por un colegio de contadores públicos que acredite su calidad de miembro activo por un período mínimo de tres años, expedida dentro de los dos meses anteriores a la fecha de la presentación de la solicitud.
+II. Constancia original emitida por un colegio de contadores públicos que acredite su calidad de miembro activo por un período mínimo de tres años, expedida dentro de los dos meses anteriores a la fecha de la presentación de la solicitud.
 
 *REFORMADO, G.O. 30 DE DICIEMBRE DE 2021*
 
@@ -1407,21 +1407,21 @@ Los contribuyentes que dictaminen el cumplimiento de sus obligaciones fiscales d
 
 El aviso a que se refiere este artículo no surtirá efectos cuando:
 
-No se presente en el formato publicado;
+a). No se presente en el formato publicado;
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
-El Contador Público propuesto no cuente con el registro correspondiente ante las autoridades fiscales de la Ciudad de México antes de la presentación del aviso y compruebe haber cumplido con lo dispuesto en el párrafo segundo del artículo 59, o su registro se encuentre suspendido en los términos del artículo 98, fracción II, de este Código;
+b). El Contador Público propuesto no cuente con el registro correspondiente ante las autoridades fiscales de la Ciudad de México antes de la presentación del aviso y compruebe haber cumplido con lo dispuesto en el párrafo segundo del artículo 59, o su registro se encuentre suspendido en los términos del artículo 98, fracción II, de este Código;
 
-Exista impedimento del Contador Público que suscriba el aviso;
+c). Exista impedimento del Contador Público que suscriba el aviso;
 
-Se esté practicando visita domiciliaria al contribuyente por el período al cual corresponde el aviso para dictaminar, salvo que se encuentren obligados por disposición del artículo 58 de este Código;
+d). Se esté practicando visita domiciliaria al contribuyente por el período al cual corresponde el aviso para dictaminar, salvo que se encuentren obligados por disposición del artículo 58 de este Código;
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2013*
 
-El Contador Público propuesto no cumpla con lo dispuesto en el párrafo segundo del artículo 59, y
+e). El Contador Público propuesto no cumpla con lo dispuesto en el párrafo segundo del artículo 59, y
 
-Cuando se presente de manera extemporánea; no obstante lo anterior, los contribuyentes a que hace referencia el artículo 58 de este Código, deberán cumplir con esta obligación.
+f). Cuando se presente de manera extemporánea; no obstante lo anterior, los contribuyentes a que hace referencia el artículo 58 de este Código, deberán cumplir con esta obligación.
 
 El período del dictamen deberá abarcar las contribuciones causadas durante un año de calendario.
 
@@ -1439,31 +1439,31 @@ Cuando el Contador Público señalado en el aviso no pueda formular el dictamen 
 
 Son impedimentos para que el Contador Público dictamine el cumplimiento de obligaciones fiscales:
 
-Ser cónyuge, pariente por consanguinidad o civil en línea recta sin limitación de grado, transversal dentro del cuarto grado y por afinidad dentro del segundo, del propietario o socio principal de la empresa o de algún director, administrador o empleado que tenga intervención importante en la administración;
+a). Ser cónyuge, pariente por consanguinidad o civil en línea recta sin limitación de grado, transversal dentro del cuarto grado y por afinidad dentro del segundo, del propietario o socio principal de la empresa o de algún director, administrador o empleado que tenga intervención importante en la administración;
 
-Ser o haber sido en el ejercicio fiscal que dictamina, director, miembro del consejo administrativo, administrador o empleado del contribuyente o de una empresa afiliada, subsidiaria o que está vinculada económica o administrativamente a él, cualquiera que sea la forma como se le designe y se le retribuyan sus servicios.
+b). Ser o haber sido en el ejercicio fiscal que dictamina, director, miembro del consejo administrativo, administrador o empleado del contribuyente o de una empresa afiliada, subsidiaria o que está vinculada económica o administrativamente a él, cualquiera que sea la forma como se le designe y se le retribuyan sus servicios.
 
 El comisario de la sociedad no se considerará impedido para dictaminar, salvo que concurra otra causal de las mencionadas en este artículo;
 
-Ser arrendador o arrendatario de los bienes inmuebles del contribuyente, cuando sobre dichos bienes recaiga la opinión del cumplimiento de las obligaciones fiscales en el dictamen;
+c). Ser arrendador o arrendatario de los bienes inmuebles del contribuyente, cuando sobre dichos bienes recaiga la opinión del cumplimiento de las obligaciones fiscales en el dictamen;
 
-Tener o haber tenido en el ejercicio fiscal que dictamine, alguna injerencia o vinculación económica en los negocios del contribuyente, que le impida mantener su independencia o imparcialidad;
+d). Tener o haber tenido en el ejercicio fiscal que dictamine, alguna injerencia o vinculación económica en los negocios del contribuyente, que le impida mantener su independencia o imparcialidad;
 
-Recibir, por cualquier circunstancia o motivo, participación directa en función de los resultados de su auditoría o emita su dictamen relativo al cumplimiento de las obligaciones fiscales del contribuyente, en circunstancias en las cuales su emolumento dependa de su resultado;
+e). Recibir, por cualquier circunstancia o motivo, participación directa en función de los resultados de su auditoría o emita su dictamen relativo al cumplimiento de las obligaciones fiscales del contribuyente, en circunstancias en las cuales su emolumento dependa de su resultado;
 
-Estar prestando sus servicios en la Secretaría o en cualquier otro organismo fiscal competente para determinar contribuciones locales o federales;
-
-*REFORMADO, G. O. 31 DE DICIEMBRE DE 2013*
-
-Ser agente o corredor de bolsa de valores en ejercicio;
+f). Estar prestando sus servicios en la Secretaría o en cualquier otro organismo fiscal competente para determinar contribuciones locales o federales;
 
 *REFORMADO, G. O. 31 DE DICIEMBRE DE 2013*
 
-Encontrarse vinculado en cualquier otra forma con el contribuyente, que le impida independencia e imparcialidad de criterio, y
+g). Ser agente o corredor de bolsa de valores en ejercicio;
+
+*REFORMADO, G. O. 31 DE DICIEMBRE DE 2013*
+
+h). Encontrarse vinculado en cualquier otra forma con el contribuyente, que le impida independencia e imparcialidad de criterio, y
 
 *ADICIONADO, G. O. 31 DE DICIEMBRE DE 2013*
 
-Cuando se acredite fehacientemente que dejó de existir la relación contractual entre el Contador Público que dictamine y el contribuyente que lo contrató.
+i). Cuando se acredite fehacientemente que dejó de existir la relación contractual entre el Contador Público que dictamine y el contribuyente que lo contrató.
 
 ###### Artículo 64.
 
@@ -1503,31 +1503,31 @@ El dictamen deberá contener la opinión sobre el cumplimiento de las disposicio
 
 Para los efectos del artículo anterior, las normas de auditoría se consideran cumplidas en la forma siguiente:
 
-Las relativas a la capacidad, independencia e imparcialidad profesionales, cuando su registro se encuentre vigente y no tenga impedimento para dictaminar;
+I. Las relativas a la capacidad, independencia e imparcialidad profesionales, cuando su registro se encuentre vigente y no tenga impedimento para dictaminar;
 
-Las relativas al trabajo profesional, cuando:
+II. Las relativas al trabajo profesional, cuando:
 
-La planeación del trabajo y la supervisión de sus auxiliares le permitan allegarse de elementos de juicio suficientes para fundar su dictamen, y
+a). La planeación del trabajo y la supervisión de sus auxiliares le permitan allegarse de elementos de juicio suficientes para fundar su dictamen, y
 
-El estudio y evaluación del sistema de control interno del contribuyente le permita determinar el alcance y naturaleza de los procedimientos de auditoría que habrán de emplearse.
+b). El estudio y evaluación del sistema de control interno del contribuyente le permita determinar el alcance y naturaleza de los procedimientos de auditoría que habrán de emplearse.
 
 En caso de excepciones a lo anterior, el Contador Público deberá mencionar claramente en qué consisten y su efecto sobre el dictamen, emitiendo, en consecuencia, un dictamen con salvedades, un dictamen negativo o con abstención de opinión, según sea el caso;
 
-El informe que se emitirá conjuntamente con el dictamen se integra en la forma siguiente:
+III. El informe que se emitirá conjuntamente con el dictamen se integra en la forma siguiente:
 
-Se declarará, bajo protesta de decir verdad, que se emite el informe con base en la revisión practicada conforme a las normas de auditoría y a las reglas de carácter general que emita la Secretaría, por el período correspondiente;
+a). Se declarará, bajo protesta de decir verdad, que se emite el informe con base en la revisión practicada conforme a las normas de auditoría y a las reglas de carácter general que emita la Secretaría, por el período correspondiente;
 
-Se manifestará que dentro de las pruebas llevadas a cabo, en cumplimiento de las normas y procedimientos de auditoría, se examinó la situación fiscal del contribuyente por el período dictaminado. En caso de haber observado cualquier omisión respecto al cumplimiento de sus obligaciones fiscales, ésta se mencionará en forma expresa; de lo contrario se señalará que no se observó omisión alguna;
+b). Se manifestará que dentro de las pruebas llevadas a cabo, en cumplimiento de las normas y procedimientos de auditoría, se examinó la situación fiscal del contribuyente por el período dictaminado. En caso de haber observado cualquier omisión respecto al cumplimiento de sus obligaciones fiscales, ésta se mencionará en forma expresa; de lo contrario se señalará que no se observó omisión alguna;
 
-Se hará mención expresa de que se verificó el cálculo y entero de las contribuciones sujetas a dictamen y que se encuentran establecidas en este Código a cargo y/o retenidas por el contribuyente, y
+c). Se hará mención expresa de que se verificó el cálculo y entero de las contribuciones sujetas a dictamen y que se encuentran establecidas en este Código a cargo y/o retenidas por el contribuyente, y
 
-En el caso del dictamen para efectos de la fracción IV del artículo 58, se deberá hacer mención expresa dentro del mismo, que se verificó que efectivamente estaba funcionando correctamente el medidor;
+d). En el caso del dictamen para efectos de la fracción IV del artículo 58, se deberá hacer mención expresa dentro del mismo, que se verificó que efectivamente estaba funcionando correctamente el medidor;
 
-Se deberán presentar anexos en las formas oficiales aprobadas respecto de cada contribución a que esté sujeto el contribuyente, y
+IV. Se deberán presentar anexos en las formas oficiales aprobadas respecto de cada contribución a que esté sujeto el contribuyente, y
 
 *REFORMADA, G.O. 22 DE DICIEMBRE DE 2014*
 
-Las omisiones conocidas en la revisión efectuada por el Contador Público, deberán pagarse antes de la entrega del dictamen o, en su caso, informar de las mismas a las autoridades fiscales. La autoridad fiscal podrá requerir hasta por dos ocasiones al contribuyente para que exhiba los pagos de los saldos a cargo contenidos en su dictamen, así como la documentación soporte del dictamen correspondiente; sin que dicho requerimiento constituya el inicio de facultades de comprobación. Por cada requerimiento no atendido, se impondrá una multa en los términos de este Código.
+V. Las omisiones conocidas en la revisión efectuada por el Contador Público, deberán pagarse antes de la entrega del dictamen o, en su caso, informar de las mismas a las autoridades fiscales. La autoridad fiscal podrá requerir hasta por dos ocasiones al contribuyente para que exhiba los pagos de los saldos a cargo contenidos en su dictamen, así como la documentación soporte del dictamen correspondiente; sin que dicho requerimiento constituya el inicio de facultades de comprobación. Por cada requerimiento no atendido, se impondrá una multa en los términos de este Código.
 
 En los aspectos no contemplados en los artículos 58, 59, 60, 61, 63, 64, 65, 66 y 69 y en el presente, la Secretaría emitirá reglas de carácter general para el cumplimiento de las obligaciones fiscales.
 
@@ -1563,83 +1563,83 @@ La orden de comprobación será por escrito y deberá contener el nombre de las 
 
 Las autoridades competentes, a fin de determinar la existencia de créditos fiscales, dar las bases de su liquidación, cerciorarse del cumplimiento a las disposiciones que rigen la materia y comprobar infracciones a las mismas, así como para detectar hechos posiblemente constitutivos de delitos y para proporcionar información a otras autoridades fiscales, estarán facultadas para, en forma indistinta, sucesiva o conjunta, proceder a:
 
-Ordenar y practicar visitas a los contribuyentes, responsables solidarios o terceros relacionados con ellos y revisar su contabilidad, bienes y documentos que estén relacionados con sus obligaciones fiscales contenidas en este Código y, en su caso, asegurarlos dejando en calidad de depositario al visitado, previo inventario que al efecto se formule;
+I. Ordenar y practicar visitas a los contribuyentes, responsables solidarios o terceros relacionados con ellos y revisar su contabilidad, bienes y documentos que estén relacionados con sus obligaciones fiscales contenidas en este Código y, en su caso, asegurarlos dejando en calidad de depositario al visitado, previo inventario que al efecto se formule;
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2010*
 
-Ordenar y practicar visitas domiciliarias para verificar el estado y condiciones de las tomas de agua, sus ramificaciones y medidores, en su caso, adecuarlas y corregirlas; el de las instalaciones de los inmuebles en donde se encuentren, las áreas con existencia de fugas; el consumo de agua efectuado por los contribuyentes;
+II. Ordenar y practicar visitas domiciliarias para verificar el estado y condiciones de las tomas de agua, sus ramificaciones y medidores, en su caso, adecuarlas y corregirlas; el de las instalaciones de los inmuebles en donde se encuentren, las áreas con existencia de fugas; el consumo de agua efectuado por los contribuyentes;
 
 *REFORMADA, G.O. 23 DE DICIEMBRE DE 2019*
 
-Suspender o restringir, en términos del artículo 177 de este Código, el suministro de agua, a través de la tubería que conforma el cuadro donde se aloja el medidor o por la ubicada en la banqueta o arroyo, superficies que pertenecen a la vía pública y restablecer el servicio; ello de conformidad con lo establecido en la Ley del Derecho al Acceso, Disposición y Saneamiento del Agua de la Ciudad de México.
+III. Suspender o restringir, en términos del artículo 177 de este Código, el suministro de agua, a través de la tubería que conforma el cuadro donde se aloja el medidor o por la ubicada en la banqueta o arroyo, superficies que pertenecen a la vía pública y restablecer el servicio; ello de conformidad con lo establecido en la Ley del Derecho al Acceso, Disposición y Saneamiento del Agua de la Ciudad de México.
 
 Tratándose de usuarios no domésticos, que no paguen los derechos de agua a su cargo, la autoridad fiscal podrá suspender el servicio de descarga a la red de drenaje en términos del artículo 177 de este Código y el artículo 75 de la Ley del Derecho al Acceso, Disposición y Saneamiento del Agua de la Ciudad de México;
 
-Verificar los diámetros y usos de las tomas de agua;
+IV. Verificar los diámetros y usos de las tomas de agua;
 
-Practicar u ordenar la lectura del consumo en los medidores de agua;
+V. Practicar u ordenar la lectura del consumo en los medidores de agua;
 
-Instalar medidores de agua para cada uso y darles mantenimiento, en tomas generales y ramificaciones, cuando a juicio de la autoridad sea necesario, previo dictamen de factibilidad emitido por el Sistema de Aguas, medie o no solicitud del usuario; así como reparar o sustituir los medidores en malas condiciones o defectuosos;
+VI. Instalar medidores de agua para cada uso y darles mantenimiento, en tomas generales y ramificaciones, cuando a juicio de la autoridad sea necesario, previo dictamen de factibilidad emitido por el Sistema de Aguas, medie o no solicitud del usuario; así como reparar o sustituir los medidores en malas condiciones o defectuosos;
 
-Realizar la verificación física, clasificación, valuación o comprobación de toda clase de bienes relacionados con las obligaciones fiscales establecidas en este Código;
+VII. Realizar la verificación física, clasificación, valuación o comprobación de toda clase de bienes relacionados con las obligaciones fiscales establecidas en este Código;
 
-Verificar el monto total de salarios y demás prestaciones que se deriven de una relación laboral;
+VIII. Verificar el monto total de salarios y demás prestaciones que se deriven de una relación laboral;
 
-Verificar el registro cronológico de las mediciones del consumo de agua, así como la aplicación de las tarifas correspondientes;
+IX. Verificar el registro cronológico de las mediciones del consumo de agua, así como la aplicación de las tarifas correspondientes;
 
 *REFORMADA, G.O. 23 DE DICIEMBRE DE 2019*
 
-Requerir a los sujetos directamente obligados, responsables solidarios o terceros, con el fin de que exhiban en su domicilio, en las oficinas de las propias autoridades fiscales o por medios electrónicos conforme a lo previsto en el artículo 98 TER de este Código, los libros de contabilidad y los demás documentos que se estimen necesarios para comprobar el cumplimiento de las disposiciones fiscales;
+X. Requerir a los sujetos directamente obligados, responsables solidarios o terceros, con el fin de que exhiban en su domicilio, en las oficinas de las propias autoridades fiscales o por medios electrónicos conforme a lo previsto en el artículo 98 TER de este Código, los libros de contabilidad y los demás documentos que se estimen necesarios para comprobar el cumplimiento de las disposiciones fiscales;
 
-Recabar de los servidores públicos y de los fedatarios, los informes y datos que posean con motivo de sus funciones en materia fiscal y administrativa;
+XI. Recabar de los servidores públicos y de los fedatarios, los informes y datos que posean con motivo de sus funciones en materia fiscal y administrativa;
 
-(DEROGADA, G.O. 30 DE DICIEMBRE DE 2021)
+XII. (DEROGADA, G.O. 30 DE DICIEMBRE DE 2021)
 
-Practicar avalúos de bienes inmuebles y revisar los avalúos que presenten los contribuyentes o fedatarios públicos, y en caso de encontrar errores, ya sea aritméticos, de clasificación de inmuebles o de aplicación de valores y en métodos alternativos de valuación aplicados; manifestaciones incorrectas en la superficie de terreno, de la construcción, uso del inmueble, del número de niveles, determinación de la clase, omisión de la valuación de instalaciones especiales, elementos accesorios u obras complementarias, o incorrecta aplicación de factores de eficiencia que incrementen o demeriten el valor catastral o en su caso influyan en la determinación incorrecta no justificada y fundada técnicamente del valor comercial de los inmuebles, los comunicará a los contribuyentes mediante la liquidación del impuesto respectivo y sus accesorios legales. En caso de que la autoridad fiscal determine diferencias a favor de los contribuyentes, de oficio hará la corrección respectiva, teniendo derecho los contribuyentes a solicitar la devolución o a compensar el saldo resultante contra pagos posteriores;
+XIII. Practicar avalúos de bienes inmuebles y revisar los avalúos que presenten los contribuyentes o fedatarios públicos, y en caso de encontrar errores, ya sea aritméticos, de clasificación de inmuebles o de aplicación de valores y en métodos alternativos de valuación aplicados; manifestaciones incorrectas en la superficie de terreno, de la construcción, uso del inmueble, del número de niveles, determinación de la clase, omisión de la valuación de instalaciones especiales, elementos accesorios u obras complementarias, o incorrecta aplicación de factores de eficiencia que incrementen o demeriten el valor catastral o en su caso influyan en la determinación incorrecta no justificada y fundada técnicamente del valor comercial de los inmuebles, los comunicará a los contribuyentes mediante la liquidación del impuesto respectivo y sus accesorios legales. En caso de que la autoridad fiscal determine diferencias a favor de los contribuyentes, de oficio hará la corrección respectiva, teniendo derecho los contribuyentes a solicitar la devolución o a compensar el saldo resultante contra pagos posteriores;
 
-Revisar las declaraciones que en los términos de este Código se presenten, así como toda la información con que dispongan con base en la que puedan verificar tanto la presentación en tiempo y forma de tales declaraciones, como el entero de las contribuciones previstas en este Código y, en general, la correcta aplicación de sus disposiciones;
+XIV. Revisar las declaraciones que en los términos de este Código se presenten, así como toda la información con que dispongan con base en la que puedan verificar tanto la presentación en tiempo y forma de tales declaraciones, como el entero de las contribuciones previstas en este Código y, en general, la correcta aplicación de sus disposiciones;
 
-Verificar previamente a la realización de los espectáculos públicos y celebración de loterías, rifas, sorteos, concursos, juegos con apuestas y apuestas permitidas de toda clase, según el caso, que se cuente con las licencias, permisos o autorizaciones de las autoridades competentes en los términos de este Código, y en caso de no exhibirse éstos, se hará del conocimiento a dichas autoridades para los efectos legales a que haya lugar;
+XV. Verificar previamente a la realización de los espectáculos públicos y celebración de loterías, rifas, sorteos, concursos, juegos con apuestas y apuestas permitidas de toda clase, según el caso, que se cuente con las licencias, permisos o autorizaciones de las autoridades competentes en los términos de este Código, y en caso de no exhibirse éstos, se hará del conocimiento a dichas autoridades para los efectos legales a que haya lugar;
 
-Verificar el número de personas que ingresan a los espectáculos públicos, así como el valor que se perciba y la forma en que se manejan los boletos;
+XVI. Verificar el número de personas que ingresan a los espectáculos públicos, así como el valor que se perciba y la forma en que se manejan los boletos;
 
-Presenciar la celebración de loterías, rifas, sorteos, concursos, juegos con apuestas y apuestas permitidas de toda clase y verificar los ingresos que se perciban;
+XVII. Presenciar la celebración de loterías, rifas, sorteos, concursos, juegos con apuestas y apuestas permitidas de toda clase y verificar los ingresos que se perciban;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2012*
 
-Ordenar y practicar visitas domiciliarias para verificar el estado y condiciones de los dispositivos permanentes de medición continua en las descargas a la red de drenaje, así como verificar el volumen de agua extraída del pozo;
+XVIII. Ordenar y practicar visitas domiciliarias para verificar el estado y condiciones de los dispositivos permanentes de medición continua en las descargas a la red de drenaje, así como verificar el volumen de agua extraída del pozo;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2013*
 
-Verificar el registro cronológico de las mediciones del volumen de agua descargada a la red de drenaje, en el formato correspondiente o en medio idóneo de registro electrónico en el que se encuentre, así como la aplicación de las tarifas correspondientes;
+XIX. Verificar el registro cronológico de las mediciones del volumen de agua descargada a la red de drenaje, en el formato correspondiente o en medio idóneo de registro electrónico en el que se encuentre, así como la aplicación de las tarifas correspondientes;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2013*
 
-Intercambiar o compartir información inmobiliaria y administrativa con el Registro Público de la Propiedad y de Comercio, de conformidad con lo previsto en el artículo 102 de este Código;
+XX. Intercambiar o compartir información inmobiliaria y administrativa con el Registro Público de la Propiedad y de Comercio, de conformidad con lo previsto en el artículo 102 de este Código;
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2015*
 
-Practicar revisiones electrónicas a los contribuyentes, responsables solidarios o terceros con ellos relacionados, basándose en el análisis de la información y documentación que obre en poder de la autoridad, sobre uno o más rubros o conceptos específicos de una o varias contribuciones, conforme a lo previsto en los artículos 98 BIS y 98 TER de este Código;
+XXI. Practicar revisiones electrónicas a los contribuyentes, responsables solidarios o terceros con ellos relacionados, basándose en el análisis de la información y documentación que obre en poder de la autoridad, sobre uno o más rubros o conceptos específicos de una o varias contribuciones, conforme a lo previsto en los artículos 98 BIS y 98 TER de este Código;
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2015*
 
-Solicitar de la Comisión Nacional Bancaria y de Valores la información relacionada con las cuentas bancarias de los contribuyentes;
+XXII. Solicitar de la Comisión Nacional Bancaria y de Valores la información relacionada con las cuentas bancarias de los contribuyentes;
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2021*
 
-Informar al contribuyente o a su representante legal de los hechos u omisiones que se vayan conociendo en el ejercicio de las facultades de comprobación a fin de invitarlos a corregirse previo al levantamiento de la última acta parcial o notificación del oficio de observaciones o antes de que se emita la resolución por la que se determina el crédito fiscal correspondiente;
+XXIII. Informar al contribuyente o a su representante legal de los hechos u omisiones que se vayan conociendo en el ejercicio de las facultades de comprobación a fin de invitarlos a corregirse previo al levantamiento de la última acta parcial o notificación del oficio de observaciones o antes de que se emita la resolución por la que se determina el crédito fiscal correspondiente;
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2021*
 
-Validar y determinar, en su caso, el valor catastral de los inmuebles, considerando los resultados obtenidos en el ejercicio de las facultades de comprobación a que se refieren los artículos 90, 92 y 98 BIS de este Código, y
+XXIV. Validar y determinar, en su caso, el valor catastral de los inmuebles, considerando los resultados obtenidos en el ejercicio de las facultades de comprobación a que se refieren los artículos 90, 92 y 98 BIS de este Código, y
 
 *ADICIONADA, G.O. 30 DE DICIEMBRE DE 2021*
 
-Asignar cuentas catastrales de conformidad con las disposiciones que establece este Código.
+XXV. Asignar cuentas catastrales de conformidad con las disposiciones que establece este Código.
 
 *ADICIONADA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Inscribir o actualizar en los padrones correspondientes a los sujetos obligados, con base en los datos e información que obren en su poder, o aquellos que sean proporcionados por terceros autorizados, fedatarios públicos o autoridades de otros niveles de gobierno, sin perjuicio de las sanciones que procedan por la omisión de la presentación de los avisos respectivos por parte del contribuyente.
+XXVI. Inscribir o actualizar en los padrones correspondientes a los sujetos obligados, con base en los datos e información que obren en su poder, o aquellos que sean proporcionados por terceros autorizados, fedatarios públicos o autoridades de otros niveles de gobierno, sin perjuicio de las sanciones que procedan por la omisión de la presentación de los avisos respectivos por parte del contribuyente.
 
 *[N. DE E. PERTENECE A LA FRACCIÓN XXVI, G.O. 19 DE DICIEMBRE DE 2025.]*
 
@@ -1659,29 +1659,29 @@ Concluida la visita en el domicilio fiscal, para iniciar otra al mismo sujeto ob
 
 Las autoridades fiscales al determinar las contribuciones podrán considerar presuntivamente los ingresos de los contribuyentes, para lo cual considerarán que:
 
-La información contenida en libros, registros, sistemas de contabilidad y documentación comprobatoria que se encuentre en poder del contribuyente, corresponde a operaciones celebradas por él, aun cuando aparezcan sin su nombre o a nombre de otra persona;
+I. La información contenida en libros, registros, sistemas de contabilidad y documentación comprobatoria que se encuentre en poder del contribuyente, corresponde a operaciones celebradas por él, aun cuando aparezcan sin su nombre o a nombre de otra persona;
 
-La información escrita o documentos de terceros relacionados con el contribuyente, localizados en poder de personas a su servicio, o de accionistas o propietarios de la empresa, corresponde a operaciones del contribuyente;
+II. La información escrita o documentos de terceros relacionados con el contribuyente, localizados en poder de personas a su servicio, o de accionistas o propietarios de la empresa, corresponde a operaciones del contribuyente;
 
-La información escrita o documentos de terceros relacionados con el contribuyente, corresponde a operaciones realizadas por éste, en cualquiera de los casos siguientes:
+III. La información escrita o documentos de terceros relacionados con el contribuyente, corresponde a operaciones realizadas por éste, en cualquiera de los casos siguientes:
 
-Cuando se refieran al contribuyente designado por su nombre, denominación o razón social;
+a). Cuando se refieran al contribuyente designado por su nombre, denominación o razón social;
 
-Cuando señalen como lugar para la entrega o recibo de bienes o prestación de servicios cualquiera de los establecimientos del contribuyente, aun cuando exprese el nombre, denominación o razón social de un tercero real o ficticio;
+b). Cuando señalen como lugar para la entrega o recibo de bienes o prestación de servicios cualquiera de los establecimientos del contribuyente, aun cuando exprese el nombre, denominación o razón social de un tercero real o ficticio;
 
-Cuando señalen el nombre o domicilio de un tercero, real o ficticio, si se comprueba que el contribuyente entrega o recibe bienes o servicios a ese nombre o en su domicilio, y
+c). Cuando señalen el nombre o domicilio de un tercero, real o ficticio, si se comprueba que el contribuyente entrega o recibe bienes o servicios a ese nombre o en su domicilio, y
 
-Cuando se refiera a cobros o pagos efectuados por el contribuyente o por su cuenta, por persona interpósita o ficticia;
+d). Cuando se refiera a cobros o pagos efectuados por el contribuyente o por su cuenta, por persona interpósita o ficticia;
 
-Los depósitos en la cuenta bancaria del contribuyente que no correspondan a registros de su contabilidad, son ingresos del mismo.
-
-*ADICIONADA, G.O. 19 DE DICIEMBRE DE 2025*
-
-La información obtenida por las autoridades fiscales federales y locales, dependencia o entidad gubernamental, corresponde a operaciones celebradas por él; y
+IV. Los depósitos en la cuenta bancaria del contribuyente que no correspondan a registros de su contabilidad, son ingresos del mismo.
 
 *ADICIONADA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Los datos contenidos en las declaraciones formuladas por el contribuyente presentadas ante las autoridades fiscales federales, corresponde a operaciones celebradas por él.
+V. La información obtenida por las autoridades fiscales federales y locales, dependencia o entidad gubernamental, corresponde a operaciones celebradas por él; y
+
+*ADICIONADA, G.O. 19 DE DICIEMBRE DE 2025*
+
+VI. Los datos contenidos en las declaraciones formuladas por el contribuyente presentadas ante las autoridades fiscales federales, corresponde a operaciones celebradas por él.
 
 ###### Artículo 77.
 
@@ -1689,29 +1689,29 @@ Las autoridades fiscales también podrán estimar los ingresos de los sujetos pa
 
 *REFORMADA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Cuando se resistan y obstaculicen por cualquier medio el inicio o desarrollo de las facultades de comprobación de las autoridades fiscales;
+I. Cuando se resistan y obstaculicen por cualquier medio el inicio o desarrollo de las facultades de comprobación de las autoridades fiscales;
 
-Cuando no proporcionen los libros, documentos, informes o datos que se les soliciten;
-
-*REFORMADA, G.O. 19 DE DICIEMBRE DE 2025*
-
-Cuando presenten libros, documentos, informes o datos alterados o falsificados, o existan vicios o irregularidades en su contabilidad;
+II. Cuando no proporcionen los libros, documentos, informes o datos que se les soliciten;
 
 *REFORMADA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Cuando no lleven los libros o registros a que están obligados, o no los conserven en domicilio ubicado en la Ciudad de México, y
+III. Cuando presenten libros, documentos, informes o datos alterados o falsificados, o existan vicios o irregularidades en su contabilidad;
+
+*REFORMADA, G.O. 19 DE DICIEMBRE DE 2025*
+
+IV. Cuando no lleven los libros o registros a que están obligados, o no los conserven en domicilio ubicado en la Ciudad de México, y
 
 *ADICIONADA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Cuando se adviertan otras irregularidades en sus registros, o documentos, que imposibiliten el conocimiento de sus ingresos o impidan la determinación de sus ingresos.
+V. Cuando se adviertan otras irregularidades en sus registros, o documentos, que imposibiliten el conocimiento de sus ingresos o impidan la determinación de sus ingresos.
 
 ###### Artículo 78.
 
 En caso de que los contribuyentes se coloquen en alguna de las causales de estimativa se presumirá, salvo que comprueben su ingreso por el período respectivo, que el ingreso es igual al resultado de alguna de las siguientes operaciones:
 
-Si con base en la contabilidad y documentación del contribuyente, información de terceros y cualquier otro medio pudieran reconstruirse las operaciones correspondientes cuando menos a treinta días, el ingreso diario promedio que resulte se multiplicará por el número de días que corresponda al período objeto de la revisión, y
+I. Si con base en la contabilidad y documentación del contribuyente, información de terceros y cualquier otro medio pudieran reconstruirse las operaciones correspondientes cuando menos a treinta días, el ingreso diario promedio que resulte se multiplicará por el número de días que corresponda al período objeto de la revisión, y
 
-Si la contabilidad y documentación del contribuyente no permite reconstruir las operaciones de treinta días, la Secretaría tomará como base los ingresos que observe durante tres días cuando menos de operaciones normales y el promedio diario resultante se multiplicará por el número de días que comprende el período objeto de revisión.
+II. Si la contabilidad y documentación del contribuyente no permite reconstruir las operaciones de treinta días, la Secretaría tomará como base los ingresos que observe durante tres días cuando menos de operaciones normales y el promedio diario resultante se multiplicará por el número de días que comprende el período objeto de revisión.
 
 Al ingreso estimado presuntivamente por alguno de los procedimientos anteriores, se le aplicará la tasa o tarifa impositiva que corresponda.
 
@@ -1719,19 +1719,19 @@ Al ingreso estimado presuntivamente por alguno de los procedimientos anteriores,
 
 Las autoridades fiscales podrán determinar presuntivamente el valor catastral de los inmuebles, cuando:
 
-Los contribuyentes se opongan u obstaculicen el inicio o desarrollo de las facultades de comprobación de las autoridades fiscales;
+I. Los contribuyentes se opongan u obstaculicen el inicio o desarrollo de las facultades de comprobación de las autoridades fiscales;
 
 *REFORMADA, G.O. 21 DE DICIEMBRE DE 2020*
 
-Los contribuyentes no cuenten con la información o documentación relativa al cumplimiento de las obligaciones fiscales a que se refiere este Código, que le sea solicitada por las autoridades fiscales en el ejercicio de sus facultades de comprobación, no proporcionen dicha información o documentación, la oculten o la destruyan;
+II. Los contribuyentes no cuenten con la información o documentación relativa al cumplimiento de las obligaciones fiscales a que se refiere este Código, que le sea solicitada por las autoridades fiscales en el ejercicio de sus facultades de comprobación, no proporcionen dicha información o documentación, la oculten o la destruyan;
 
 *REFORMADA, G.O. 21 DE DICIEMBRE DE 2020*
 
-Los contribuyentes se ubiquen en los supuestos que establece el artículo 128 de este Código, y
+III. Los contribuyentes se ubiquen en los supuestos que establece el artículo 128 de este Código, y
 
 *ADICIONADA, G.O. 21 DE DICIEMBRE DE 2020*
 
-Los contribuyentes exhiban avalúos que no reúnan los requisitos establecidos para que produzcan efectos fiscales o por no corresponder al periodo revisado.
+IV. Los contribuyentes exhiban avalúos que no reúnan los requisitos establecidos para que produzcan efectos fiscales o por no corresponder al periodo revisado.
 
 ###### Artículo 80.
 
@@ -1753,45 +1753,45 @@ Para los efectos de la determinación presuntiva a que se refiere el artículo a
 
 5\. Indirectos de investigación económica, geográfica, geodésica o de cualquier otra clase, que la Administración Pública de la Ciudad de México o cualquier otra dependencia gubernamental o entidad paraestatal de la Administración Pública Federal utilice para tener un mejor conocimiento del territorio de la Ciudad de México y de los inmuebles que en él se asientan, información que por tener la naturaleza de comunicación para la colaboración entre autoridades no deberá observar lo dispuesto por el artículo 101 de este Código, siendo éstos, los siguientes:
 
-Fotogrametría, incluyendo la verificación de linderos en campo;
+a). Fotogrametría, incluyendo la verificación de linderos en campo;
 
-Topografía;
+b). Topografía;
 
-Investigación de campo sobre las características físicas de los inmuebles, considerando el suelo, construcciones e instalaciones especiales, y
+c). Investigación de campo sobre las características físicas de los inmuebles, considerando el suelo, construcciones e instalaciones especiales, y
 
-Otros medios que permita el avance tecnológico en la materia.
+d). Otros medios que permita el avance tecnológico en la materia.
 
 ###### Artículo 81.
 
 Las autoridades fiscales podrán determinar presuntivamente el consumo de agua, cuando:
 
-(DEROGADA, G.O. 11 DE NOVIEMBRE DE 2011)
+I. (DEROGADA, G.O. 11 DE NOVIEMBRE DE 2011)
 
 *REFORMADA, G.O. 21 DE DICIEMBRE DE 2020*
 
-Se trate de tomas no registradas para lo que se calcularán los derechos a pagar por cuota fija, por los últimos cinco años, de conformidad con lo establecido en el artículo 172 de este Código, de acuerdo con el uso del inmueble;
+II. Se trate de tomas no registradas para lo que se calcularán los derechos a pagar por cuota fija, por los últimos cinco años, de conformidad con lo establecido en el artículo 172 de este Código, de acuerdo con el uso del inmueble;
 
-Se retire el medidor sin la autorización correspondiente o los medidores hayan sido cambiados de lugar o retirados sin autorización de las autoridades competentes;
+III. Se retire el medidor sin la autorización correspondiente o los medidores hayan sido cambiados de lugar o retirados sin autorización de las autoridades competentes;
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2015*
 
-El contribuyente o usuario impida u obstaculice la lectura, verificación e instalación de aparatos medidores, así como la iniciación o desarrollo de las facultades de comprobación de las autoridades siempre que éstas acrediten ser servidores públicos de la institución con la correspondiente orden de trabajo;
+IV. El contribuyente o usuario impida u obstaculice la lectura, verificación e instalación de aparatos medidores, así como la iniciación o desarrollo de las facultades de comprobación de las autoridades siempre que éstas acrediten ser servidores públicos de la institución con la correspondiente orden de trabajo;
 
-No declaren el consumo de agua en los términos del artículo 174 de este Código;
-
-*REFORMADA [N. DE E. ADICIONADA], G.O. 31 DE DICIEMBRE DE 2012*
-
-No funcione el medidor o exista cualquier situación que impida su lectura, cuando se compruebe ante la autoridad fiscal que dichas circunstancias no son imputables al usuario, y no reporten esta situación a la autoridad competente;
-
-Estén rotos los sellos del medidor o se haya alterado su funcionamiento;
-
-Se lleven a cabo instalaciones hidráulicas, así como derivaciones de agua, sin la autorización respectiva, o cuando se realicen modificaciones o manipulaciones a los ramales de las tuberías de distribución;
+V. No declaren el consumo de agua en los términos del artículo 174 de este Código;
 
 *REFORMADA [N. DE E. ADICIONADA], G.O. 31 DE DICIEMBRE DE 2012*
 
-Existan circunstancias que impidan u obstaculicen la lectura, verificación e instalación de aparatos medidores, así como la iniciación de desarrollo de las facultades de comprobación de las autoridades fiscales. La determinación presuntiva a que se refiere este artículo, procederá independientemente de los recargos y sanciones a que haya lugar, y
+VI. No funcione el medidor o exista cualquier situación que impida su lectura, cuando se compruebe ante la autoridad fiscal que dichas circunstancias no son imputables al usuario, y no reporten esta situación a la autoridad competente;
 
-El Sistema de Aguas de la Ciudad de México, detecte un uso diferente al registrado en su padrón de usuarios y el contribuyente no lo haya notificado en términos de lo dispuesto en los artículos 56, inciso b) y 176, fracción V de este Código.
+VII. Estén rotos los sellos del medidor o se haya alterado su funcionamiento;
+
+VIII. Se lleven a cabo instalaciones hidráulicas, así como derivaciones de agua, sin la autorización respectiva, o cuando se realicen modificaciones o manipulaciones a los ramales de las tuberías de distribución;
+
+*REFORMADA [N. DE E. ADICIONADA], G.O. 31 DE DICIEMBRE DE 2012*
+
+IX. Existan circunstancias que impidan u obstaculicen la lectura, verificación e instalación de aparatos medidores, así como la iniciación de desarrollo de las facultades de comprobación de las autoridades fiscales. La determinación presuntiva a que se refiere este artículo, procederá independientemente de los recargos y sanciones a que haya lugar, y
+
+X. El Sistema de Aguas de la Ciudad de México, detecte un uso diferente al registrado en su padrón de usuarios y el contribuyente no lo haya notificado en términos de lo dispuesto en los artículos 56, inciso b) y 176, fracción V de este Código.
 
 *REFORMADO [N. DE E. ADICIONADO], G.O. 11 DE NOVIEMBRE DE 2011*
 
@@ -1805,9 +1805,9 @@ Para efectos de la determinación prevista en el artículo anterior, las autorid
 
 *REFORMADA, G.O. 21 DE DICIEMBRE DE 2020*
 
-Tomando como base dos lecturas que se hagan al aparato medidor instalado en la toma de agua, al aparato instalado cuando la toma no hubiere contado con él o al aparato medidor cuando se encuentre funcionando correctamente con motivo de su reparación, las cuales corresponderán a un lapso que en ningún caso será inferior a 21 días, de las que se obtendrá la diferencia y se dividirá entre el número de días naturales transcurridos entre ellas para obtener el consumo promedio diario que se multiplicará por los días naturales de cada bimestre.
+I. Tomando como base dos lecturas que se hagan al aparato medidor instalado en la toma de agua, al aparato instalado cuando la toma no hubiere contado con él o al aparato medidor cuando se encuentre funcionando correctamente con motivo de su reparación, las cuales corresponderán a un lapso que en ningún caso será inferior a 21 días, de las que se obtendrá la diferencia y se dividirá entre el número de días naturales transcurridos entre ellas para obtener el consumo promedio diario que se multiplicará por los días naturales de cada bimestre.
 
-Cualquier otra información obtenida por la autoridad fiscal en ejercicio de sus facultades, que incluye información estadística derivada de los registros históricos de consumos del propio contribuyente.
+II. Cualquier otra información obtenida por la autoridad fiscal en ejercicio de sus facultades, que incluye información estadística derivada de los registros históricos de consumos del propio contribuyente.
 
 *DEROGADO ÚLTIMO PÁRRAFO, G.O. 31 DE DICIEMBRE DE 2013*
 
@@ -1815,33 +1815,33 @@ Cualquier otra información obtenida por la autoridad fiscal en ejercicio de sus
 
 Las autoridades fiscales podrán determinar presuntivamente las erogaciones realizadas por los contribuyentes para remunerar el trabajo personal subordinado, cuando:
 
-Los contribuyentes se opongan u obstaculicen el inicio o desarrollo de las facultades de comprobación de las autoridades fiscales;
+I. Los contribuyentes se opongan u obstaculicen el inicio o desarrollo de las facultades de comprobación de las autoridades fiscales;
 
-Los contribuyentes no presenten sus libros de contabilidad, registros, documentación o no proporcionen informes relativos al cumplimiento de las disposiciones fiscales, y
+II. Los contribuyentes no presenten sus libros de contabilidad, registros, documentación o no proporcionen informes relativos al cumplimiento de las disposiciones fiscales, y
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Se adviertan otras irregularidades en sus registros, o documentación para efectos del Impuesto sobre Nóminas a que se refiere este Código, que imposibiliten el conocimiento de sus erogaciones o impidan la determinación del monto de las erogaciones efectuadas en la Ciudad de México.
+III. Se adviertan otras irregularidades en sus registros, o documentación para efectos del Impuesto sobre Nóminas a que se refiere este Código, que imposibiliten el conocimiento de sus erogaciones o impidan la determinación del monto de las erogaciones efectuadas en la Ciudad de México.
 
 ###### Artículo 84.
 
 Cuando se den los supuestos previstos en el artículo anterior, la determinación presuntiva se hará a través de cualquiera de los siguientes procedimientos:
 
-Utilizando los registros, contabilidad o documentación que obre en poder del contribuyente;
+I. Utilizando los registros, contabilidad o documentación que obre en poder del contribuyente;
 
-Tomando como base los datos contenidos en declaraciones formuladas por el contribuyente presentadas ante las autoridades fiscales federales;
+II. Tomando como base los datos contenidos en declaraciones formuladas por el contribuyente presentadas ante las autoridades fiscales federales;
 
-Con base en cualquier otra información obtenida por las autoridades fiscales en ejercicio de sus facultades, con aquélla proporcionada por terceros o por cualquier dependencia o entidad gubernamental;
+III. Con base en cualquier otra información obtenida por las autoridades fiscales en ejercicio de sus facultades, con aquélla proporcionada por terceros o por cualquier dependencia o entidad gubernamental;
 
-Calculando el monto de las erogaciones correspondientes a cuando menos 30 días, los más cercanos posibles al período revisado, cuando ello pueda llevarse a cabo con base en la documentación que obra en poder del contribuyente, en su contabilidad, en la información de tercero o en la de cualquier dependencia o entidad gubernamental;
+IV. Calculando el monto de las erogaciones correspondientes a cuando menos 30 días, los más cercanos posibles al período revisado, cuando ello pueda llevarse a cabo con base en la documentación que obra en poder del contribuyente, en su contabilidad, en la información de tercero o en la de cualquier dependencia o entidad gubernamental;
 
-Observando las erogaciones realizadas por el contribuyente durante un lapso de siete días cuando menos, incluyendo los inhábiles.
+V. Observando las erogaciones realizadas por el contribuyente durante un lapso de siete días cuando menos, incluyendo los inhábiles.
 
 Para efectos de las fracciones IV y V anteriores, se obtendrá el promedio diario de erogaciones correspondientes al período calculado u observado, el cual se multiplicará por el número de días del período sujeto a revisión, respecto del cual no se acreditó el pago del impuesto en los términos de este Código, y
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Cuando el contribuyente omita llevar el registro a que se refiere el inciso f), del artículo 56 de este Código, o llevándolo no sea posible identificar las erogaciones que llevó a cabo en la Ciudad de México, así como los conceptos por los que se realizaron dichas erogaciones, se considerará, salvo prueba en contrario, como monto de las erogaciones gravadas a su cargo, el total de aquéllas que hubiese realizado en dinero o en especie, por concepto de remuneración al trabajo personal subordinado, en el período sujeto a revisión.
+VI. Cuando el contribuyente omita llevar el registro a que se refiere el inciso f), del artículo 56 de este Código, o llevándolo no sea posible identificar las erogaciones que llevó a cabo en la Ciudad de México, así como los conceptos por los que se realizaron dichas erogaciones, se considerará, salvo prueba en contrario, como monto de las erogaciones gravadas a su cargo, el total de aquéllas que hubiese realizado en dinero o en especie, por concepto de remuneración al trabajo personal subordinado, en el período sujeto a revisión.
 
 Lo dispuesto en las fracciones V y VI sólo se aplicará cuando no se pueda determinar el monto total de las erogaciones y conceptos siguiendo cualquiera de los procedimientos a que se refiere este artículo.
 
@@ -1849,49 +1849,49 @@ Lo dispuesto en las fracciones V y VI sólo se aplicará cuando no se pueda dete
 
 Las autoridades fiscales podrán determinar presuntivamente los derechos de descarga a la red de drenaje, cuando:
 
-El contribuyente impida u obstaculice la lectura, la verificación de los dispositivos de medición instalados en las descargas a la red de drenaje, o bien, la iniciación o desarrollo de las facultades de comprobación de las autoridades fiscales;
+I. El contribuyente impida u obstaculice la lectura, la verificación de los dispositivos de medición instalados en las descargas a la red de drenaje, o bien, la iniciación o desarrollo de las facultades de comprobación de las autoridades fiscales;
 
-No lleven control o medición del agua extraída;
+II. No lleven control o medición del agua extraída;
 
-No lleven el registro cronológico de sus lecturas o no instalen los dispositivos de medición en las descargas a la red de drenaje en caso de ejercer la opción de determinar, declarar y pagar el derecho;
+III. No lleven el registro cronológico de sus lecturas o no instalen los dispositivos de medición en las descargas a la red de drenaje en caso de ejercer la opción de determinar, declarar y pagar el derecho;
 
-No declaren los derechos en los términos del artículo 267 de este Código;
+IV. No declaren los derechos en los términos del artículo 267 de este Código;
 
-No funcionen los dispositivos de medición en las descargas a la red de drenaje o exista cualquier situación que impida su lectura, y
+V. No funcionen los dispositivos de medición en las descargas a la red de drenaje o exista cualquier situación que impida su lectura, y
 
-Se trate de descargas no registradas, para lo que se calcularán los derechos a pagar por los últimos cinco años.
+VI. Se trate de descargas no registradas, para lo que se calcularán los derechos a pagar por los últimos cinco años.
 
 ###### Artículo 86.
 
 Para efectos de la determinación presuntiva prevista en el artículo anterior, las autoridades fiscales calcularán el volumen de descarga a la red de drenaje utilizando indistintamente cualquiera de los siguientes procedimientos:
 
-Tomando como base las lecturas de los medidores del agua extraída;
+I. Tomando como base las lecturas de los medidores del agua extraída;
 
-Con otra información obtenida por las autoridades fiscales en el ejercicio de sus facultades de comprobación, y
+II. Con otra información obtenida por las autoridades fiscales en el ejercicio de sus facultades de comprobación, y
 
-Empleando los medios indirectos de investigación de cualquier clase, que las autoridades administrativas utilicen, siendo entre otros:
+III. Empleando los medios indirectos de investigación de cualquier clase, que las autoridades administrativas utilicen, siendo entre otros:
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
-Los datos aportados por los propios contribuyentes en declaraciones presentadas ante las autoridades fiscales federales o de la Ciudad de México;
+a). Los datos aportados por los propios contribuyentes en declaraciones presentadas ante las autoridades fiscales federales o de la Ciudad de México;
 
-Información proporcionada por terceros a solicitud de la autoridad fiscal;
+b). Información proporcionada por terceros a solicitud de la autoridad fiscal;
 
-Cualquier otra información obtenida por la autoridad fiscal en el ejercicio de sus facultades, y
+c). Cualquier otra información obtenida por la autoridad fiscal en el ejercicio de sus facultades, y
 
-Otros medios que permita el avance tecnológico en la materia.
+d). Otros medios que permita el avance tecnológico en la materia.
 
 ###### Artículo 87.
 
 Cuando los contribuyentes, los responsables solidarios o terceros con ellos relacionados, se opongan, impidan u obstaculicen físicamente el inicio o desarrollo del ejercicio de las facultades de las autoridades fiscales, éstas podrán aplicar como medidas de apremio, las siguientes:
 
-Imponer la multa que corresponda en los términos de este Código;
+I. Imponer la multa que corresponda en los términos de este Código;
 
-Auxilio de la fuerza pública;
+II. Auxilio de la fuerza pública;
 
-Denuncia respectiva, en su caso, por desobediencia a un mandato legítimo de autoridad competente, y
+III. Denuncia respectiva, en su caso, por desobediencia a un mandato legítimo de autoridad competente, y
 
-Decretar el aseguramiento precautorio de los bienes o de la negociación del contribuyente.
+IV. Decretar el aseguramiento precautorio de los bienes o de la negociación del contribuyente.
 
 En los casos, en que la autoridad practique el aseguramiento precautorio deberá levantar acta circunstanciada en la que precise de qué manera el contribuyente se opuso, impidió u obstaculizo físicamente el inicio o desarrollo del ejercicio de las facultades de las autoridades fiscales, y deberá observar en todo momento las disposiciones contenidas en el Título Primero Libro Tercero de este Código.
 
@@ -1907,7 +1907,7 @@ El apoyo a que se refiere el párrafo anterior consistirá en efectuar las accio
 
 Cuando las personas obligadas a presentar declaraciones, avisos y demás documentos no lo hagan dentro de los plazos señalados en las disposiciones fiscales, o cuando habiéndolos presentado, la autoridad fiscal advierta de la información con que dispongan, que los contribuyentes han omitido parcial o totalmente el pago de alguna contribución prevista en este Código, mediante requerimiento de obligaciones omitidas, el cual podrá realizarse también por medios electrónicos, exigirán al contribuyente la presentación de la declaración y pago respectivo ante las oficinas correspondientes, procediendo en forma simultánea o sucesiva a realizar uno o varios de los actos siguientes:
 
-Tratándose de la omisión en la presentación de una declaración para el pago de contribuciones, en el caso de que la autoridad fiscal únicamente conozca de la omisión de la presentación de la declaración, más no el monto de la contribución omitida, podrá hacer efectiva al contribuyente o responsable solidario que haya incurrido en la omisión, una cantidad igual a la contribución que se hubiera determinado en la última o cualquiera de las seis últimas declaraciones de que se trate, o a la que resulte para dichos períodos de la determinación formulada por la autoridad, según corresponda, cuando haya omitido presentar oportunamente alguna declaración subsecuente para el pago de contribuciones propias o retenidas. Esta cantidad a pagar tendrá el carácter de pago provisional y no libera a los obligados de presentar la declaración omitida.
+I. Tratándose de la omisión en la presentación de una declaración para el pago de contribuciones, en el caso de que la autoridad fiscal únicamente conozca de la omisión de la presentación de la declaración, más no el monto de la contribución omitida, podrá hacer efectiva al contribuyente o responsable solidario que haya incurrido en la omisión, una cantidad igual a la contribución que se hubiera determinado en la última o cualquiera de las seis últimas declaraciones de que se trate, o a la que resulte para dichos períodos de la determinación formulada por la autoridad, según corresponda, cuando haya omitido presentar oportunamente alguna declaración subsecuente para el pago de contribuciones propias o retenidas. Esta cantidad a pagar tendrá el carácter de pago provisional y no libera a los obligados de presentar la declaración omitida.
 
 Cuando la omisión sea de una declaración de las que se conozca de manera fehaciente el importe de la contribución, la propia autoridad fiscal podrá hacer efectiva al contribuyente, con carácter provisional, una cantidad igual a la contribución que a éste corresponda determinar, sin que el pago lo libere de presentar la declaración omitida.
 
@@ -1915,7 +1915,7 @@ Si el contribuyente o responsable solidario presenta la declaración omitida ant
 
 Cuando la autoridad fiscal con base en la información con que dispone, advierta que los contribuyentes han omitido parcial o totalmente el pago de alguna contribución prevista en este Código, aún y cuando hubieren cumplido con la obligación formal de presentación de la declaración, la propia autoridad fiscal podrá hacer efectiva al contribuyente con carácter provisional la contribución omitida.
 
-Imponer la multa que corresponda en los términos de este Código y requerir la presentación del documento omitido en un plazo de seis días. Si no atiende el requerimiento se impondrá multa por cada requerimiento no atendido. La autoridad en ningún caso formulará más de tres requerimientos por una misma omisión.
+II. Imponer la multa que corresponda en los términos de este Código y requerir la presentación del documento omitido en un plazo de seis días. Si no atiende el requerimiento se impondrá multa por cada requerimiento no atendido. La autoridad en ningún caso formulará más de tres requerimientos por una misma omisión.
 
 En el caso de la fracción II y agotados los actos señalados en la misma, se pondrán los hechos en conocimiento de la autoridad competente, para que se proceda por desobediencia a mandato legítimo de autoridad competente.
 
@@ -1923,21 +1923,21 @@ En el caso de la fracción II y agotados los actos señalados en la misma, se po
 
 Las visitas domiciliarias para comprobar que los contribuyentes o responsables solidarios han acatado las disposiciones fiscales, se sujetarán a lo siguiente:
 
-Sólo se practicarán mediante orden de visita domiciliaria, suscrita y emitida por autoridad fiscal competente, el cual deberá expresar, por lo menos, los siguientes requisitos:
+I. Sólo se practicarán mediante orden de visita domiciliaria, suscrita y emitida por autoridad fiscal competente, el cual deberá expresar, por lo menos, los siguientes requisitos:
 
-El nombre de la persona a quien va dirigida la visita y el lugar o lugares en los que deberá efectuarse. Cuando se ignore el nombre de la persona que debe ser visitada, se señalará en la orden datos suficientes que permitan su identificación;
+a). El nombre de la persona a quien va dirigida la visita y el lugar o lugares en los que deberá efectuarse. Cuando se ignore el nombre de la persona que debe ser visitada, se señalará en la orden datos suficientes que permitan su identificación;
 
-El nombre de los servidores públicos que deban efectuar la visita, los cuales podrán ser sustituidos, aumentados o reducidos en su número en cualquier tiempo por la autoridad competente, sin más requisito que notificar por escrito esta circunstancia al visitado; dichos servidores públicos podrán actuar conjunta o separadamente, y
+b). El nombre de los servidores públicos que deban efectuar la visita, los cuales podrán ser sustituidos, aumentados o reducidos en su número en cualquier tiempo por la autoridad competente, sin más requisito que notificar por escrito esta circunstancia al visitado; dichos servidores públicos podrán actuar conjunta o separadamente, y
 
 *REFORMADO, G. O. 31 DE DICIEMBRE DE 2013*
 
-El período sujeto a revisión, el cual no excederá de los cinco años anteriores a la fecha de notificación de la orden o, en su caso, la fecha del acto o actos sujetos a revisión, la cual no excederá de los cinco años anteriores a la fecha de notificación de la orden, salvo que opere alguno de los supuestos de suspensión previstos en el tercer párrafo del artículo 99 de este Código.
+c). El período sujeto a revisión, el cual no excederá de los cinco años anteriores a la fecha de notificación de la orden o, en su caso, la fecha del acto o actos sujetos a revisión, la cual no excederá de los cinco años anteriores a la fecha de notificación de la orden, salvo que opere alguno de los supuestos de suspensión previstos en el tercer párrafo del artículo 99 de este Código.
 
-Para el desarrollo de la visita domiciliaria, los visitadores, visitado, la persona con quien se entienda la diligencia y responsables solidarios estarán a lo siguiente:
+II. Para el desarrollo de la visita domiciliaria, los visitadores, visitado, la persona con quien se entienda la diligencia y responsables solidarios estarán a lo siguiente:
 
-La visita se realizará en el lugar o lugares señalados en la orden de visita;
+a). La visita se realizará en el lugar o lugares señalados en la orden de visita;
 
-Si al presentarse los visitadores al lugar en donde debe practicarse la visita no estuviera el visitado o su representante legal, dejarán citatorio con la persona que se encuentre en dicho lugar, para que el mencionado visitado o su representante legal los esperen a hora determinada del día siguiente para recibir la orden, así como la carta de derechos del contribuyente; si no lo hicieran, la visita se iniciará con quien se encuentre en el lugar visitado.
+b). Si al presentarse los visitadores al lugar en donde debe practicarse la visita no estuviera el visitado o su representante legal, dejarán citatorio con la persona que se encuentre en dicho lugar, para que el mencionado visitado o su representante legal los esperen a hora determinada del día siguiente para recibir la orden, así como la carta de derechos del contribuyente; si no lo hicieran, la visita se iniciará con quien se encuentre en el lugar visitado.
 
 En este caso, los visitadores al citar al visitado o su representante legal podrán hacer una relación de los sistemas, libros, registros, licencias, comprobantes de pago de contribuciones locales, avisos y demás documentación que integre la contabilidad. Si el contribuyente presenta aviso de cambio de domicilio después de recibido el citatorio, la visita podrá llevarse a cabo en el nuevo domicilio y en el anterior, cuando el visitado conserve el local de éste, sin que para ello se requiera nueva orden o ampliación de la orden de visita, haciendo constar tales hechos en el acta que levanten.
 
@@ -1945,7 +1945,7 @@ Cuando se presuma que el visitado se ausente o pueda realizar maniobras para imp
 
 *REFORMADO PRIMER PÁRRAFO, G.O. 30 DE DICIEMBRE DE 2011*
 
-Al iniciarse la visita en el domicilio señalado en la orden, así como en cada ocasión que los visitadores acudan al domicilio o domicilios señalados en la orden de visita a levantar cualquier tipo de actas parciales, complementarias, última parcial y final, los visitadores que en ella intervengan, se deberán identificar ante la persona con quien se entienda la diligencia, a fin de que el visitado constate que las personas nombradas en la orden de visita y las que comparecen a su realización son las mismas, lo cual quedará debidamente asentado en el acta que al efecto se levante, así como la vigencia de la credencial identificatoria, nombre de la autoridad que expide dicha credencial, cargo del visitador actuante, y dependencia a la cual está adscrito.
+c). Al iniciarse la visita en el domicilio señalado en la orden, así como en cada ocasión que los visitadores acudan al domicilio o domicilios señalados en la orden de visita a levantar cualquier tipo de actas parciales, complementarias, última parcial y final, los visitadores que en ella intervengan, se deberán identificar ante la persona con quien se entienda la diligencia, a fin de que el visitado constate que las personas nombradas en la orden de visita y las que comparecen a su realización son las mismas, lo cual quedará debidamente asentado en el acta que al efecto se levante, así como la vigencia de la credencial identificatoria, nombre de la autoridad que expide dicha credencial, cargo del visitador actuante, y dependencia a la cual está adscrito.
 
 En el mismo acto, los visitadores requerirán a la persona con quien se entienda la visita para que designe dos testigos; si éstos no son designados o los designados no aceptan servir como tales, los visitadores procederán a designar otros de inmediato, haciendo constar esta situación en el acta que levanten, sin que esta circunstancia invalide los resultados de la visita.
 
@@ -1953,15 +1953,15 @@ Los testigos pueden ser sustituidos en cualquier tiempo por no comparecer al lug
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
-Los visitados, sus representantes, o la persona con quien se entienda la visita, están obligados a permitir a los visitadores designados por las autoridades fiscales el acceso al lugar o lugares objeto de la misma, así como mantener a su disposición la contabilidad, documentación comprobatoria de pagos efectuados, registro cronológico de lecturas al aparato medidor, registro de erogaciones realizadas por concepto de remuneración al trabajo personal subordinado en la Ciudad de México, licencias y demás papeles que acrediten el cumplimiento de las obligaciones fiscales, de los que los visitadores podrán sacar copias para que previo cotejo con sus originales se certifiquen por éstos y sean anexados a las actas parciales o finales que levanten con motivo de la visita. También deberán permitir la verificación de instrumentos, aparatos medidores, documentos, discos, cintas o cualquier otro medio procesable de almacenamiento de datos que tenga el contribuyente en los lugares visitados, incluso, cuando los visitados lleven su contabilidad o parte de ella en el registro electrónico, o microfilmen o graben en discos ópticos o en cualquier otro medio, deberán poner a disposición de los visitadores, el equipo de cómputo y sus operadores, para que los auxilien en el desarrollo de la visita, y
+d). Los visitados, sus representantes, o la persona con quien se entienda la visita, están obligados a permitir a los visitadores designados por las autoridades fiscales el acceso al lugar o lugares objeto de la misma, así como mantener a su disposición la contabilidad, documentación comprobatoria de pagos efectuados, registro cronológico de lecturas al aparato medidor, registro de erogaciones realizadas por concepto de remuneración al trabajo personal subordinado en la Ciudad de México, licencias y demás papeles que acrediten el cumplimiento de las obligaciones fiscales, de los que los visitadores podrán sacar copias para que previo cotejo con sus originales se certifiquen por éstos y sean anexados a las actas parciales o finales que levanten con motivo de la visita. También deberán permitir la verificación de instrumentos, aparatos medidores, documentos, discos, cintas o cualquier otro medio procesable de almacenamiento de datos que tenga el contribuyente en los lugares visitados, incluso, cuando los visitados lleven su contabilidad o parte de ella en el registro electrónico, o microfilmen o graben en discos ópticos o en cualquier otro medio, deberán poner a disposición de los visitadores, el equipo de cómputo y sus operadores, para que los auxilien en el desarrollo de la visita, y
 
-Los libros, registros y documentos serán examinados en el domicilio del visitado. Para tal efecto, éste deberá mantenerlos a disposición de los visitadores desde el momento en que inicie la visita y hasta que ésta concluya.
+e). Los libros, registros y documentos serán examinados en el domicilio del visitado. Para tal efecto, éste deberá mantenerlos a disposición de los visitadores desde el momento en que inicie la visita y hasta que ésta concluya.
 
 ###### Artículo 90.
 
 La visita domiciliaria se desarrollará conforme a las siguientes reglas:
 
-De toda visita domiciliaria se levantará acta en la que se hará constar en forma circunstanciada los hechos u omisiones que se hubieran conocido por los visitadores. Los hechos u omisiones consignados por los visitadores en las actas harán prueba plena de la existencia de tales hechos o de las omisiones encontradas, respecto de las contribuciones a cargo del visitado en el período sujeto a revisión, sin producir efectos de resolución fiscal.
+I. De toda visita domiciliaria se levantará acta en la que se hará constar en forma circunstanciada los hechos u omisiones que se hubieran conocido por los visitadores. Los hechos u omisiones consignados por los visitadores en las actas harán prueba plena de la existencia de tales hechos o de las omisiones encontradas, respecto de las contribuciones a cargo del visitado en el período sujeto a revisión, sin producir efectos de resolución fiscal.
 
 Las actas que al efecto se levanten deberán ser firmadas por los visitadores, por el visitado, su representante legal o la persona con quien se entienda la diligencia y por los testigos, debiéndose proporcionar una copia legible al visitado. Si el visitado, su representante legal o la persona con quien se entienda la diligencia, así como los testigos no comparecen a firmar las actas o se niegan a firmarlas, dicha circunstancia se asentará en el acta, sin que esto afecte la validez y valor probatorio de la misma.
 
@@ -1969,7 +1969,7 @@ Las actas que al efecto se levanten deberán ser firmadas por los visitadores, p
 
 *REFORMADO PRIMER PÁRRAFO, G.O. 29 DE DICIEMBRE DE 2016*
 
-Durante el desarrollo de la visita, los visitadores a fin de asegurar la contabilidad, correspondencia, registros cronológicos de lecturas al aparato medidor, registros de erogaciones por concepto de remuneración al trabajo personal subordinado en la Ciudad de México, comprobantes de pago y en general toda la documentación que no estén registrados en la contabilidad, podrán, indistintamente, sellar o colocar marcas en dichos documentos, así como dejarlos en calidad de depósito al visitado o a la persona con quien se entienda la diligencia, previo inventario que al efecto se formule, siempre que dicho aseguramiento no impida la realización de las actividades del visitado.
+II. Durante el desarrollo de la visita, los visitadores a fin de asegurar la contabilidad, correspondencia, registros cronológicos de lecturas al aparato medidor, registros de erogaciones por concepto de remuneración al trabajo personal subordinado en la Ciudad de México, comprobantes de pago y en general toda la documentación que no estén registrados en la contabilidad, podrán, indistintamente, sellar o colocar marcas en dichos documentos, así como dejarlos en calidad de depósito al visitado o a la persona con quien se entienda la diligencia, previo inventario que al efecto se formule, siempre que dicho aseguramiento no impida la realización de las actividades del visitado.
 
 *ADICIONADO, G.O. 22 DE DICIEMBRE DE 2014*
 
@@ -1977,7 +1977,7 @@ Para efectos de esta fracción, se considera que no se impide la realización de
 
 En caso de que algún documento que se encuentre en los muebles, archiveros u oficinas que se sellen, sea necesario al visitado para realizar sus actividades, se le permitirá extraerlo ante la presencia de los visitadores, quienes podrán sacar copia de los mismos.
 
-Con las mismas formalidades a que se refiere este artículo, se podrán levantar actas parciales o complementarias en las que se hagan constar hechos, omisiones que puedan entrañar incumplimiento a las disposiciones fiscales o circunstancias de carácter concreto, de los que se tenga conocimiento en el desarrollo de una visita; también se consignarán en dichas actas los hechos u omisiones que se conozcan por terceros. Si al levantamiento de las actas parciales o complementarias no estuviere presente el visitado o el representante legal, se dejará citatorio para que se presente a una hora determinada del día siguiente. Si no se presentare, el acta se levantará ante quien esté presente en el lugar visitado.
+III. Con las mismas formalidades a que se refiere este artículo, se podrán levantar actas parciales o complementarias en las que se hagan constar hechos, omisiones que puedan entrañar incumplimiento a las disposiciones fiscales o circunstancias de carácter concreto, de los que se tenga conocimiento en el desarrollo de una visita; también se consignarán en dichas actas los hechos u omisiones que se conozcan por terceros. Si al levantamiento de las actas parciales o complementarias no estuviere presente el visitado o el representante legal, se dejará citatorio para que se presente a una hora determinada del día siguiente. Si no se presentare, el acta se levantará ante quien esté presente en el lugar visitado.
 
 En la última acta parcial que al efecto se levante, se hará mención expresa de tal circunstancia, y entre ésta y el acta final, deberán transcurrir veinte días, durante los cuales el contribuyente podrá presentar los documentos, libros o registros que desvirtúen los hechos u omisiones consignados. Cuando se trate de más de un ejercicio revisado se ampliará el plazo hasta por quince días más, siempre que el contribuyente presente aviso dentro del plazo inicial de veinte días.
 
@@ -1985,51 +1985,51 @@ Se tendrán por consentidos los hechos u omisiones consignados en las actas a qu
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2012*
 
-Cuando resulte imposible continuar o concluir la visita domiciliaria en el lugar o lugares señalados en la orden de visita, las actas podrán levantarse en las oficinas de las autoridades fiscales. En este caso, se deberá notificar previamente a la persona con quien se entiende la visita, a fin de que acuda al levantamiento y se haga acompañar de sus testigos de asistencia; excepto en el supuesto de que el visitado hubiere desaparecido del domicilio en donde se está desarrollando la visita domiciliaria.
+IV. Cuando resulte imposible continuar o concluir la visita domiciliaria en el lugar o lugares señalados en la orden de visita, las actas podrán levantarse en las oficinas de las autoridades fiscales. En este caso, se deberá notificar previamente a la persona con quien se entiende la visita, a fin de que acuda al levantamiento y se haga acompañar de sus testigos de asistencia; excepto en el supuesto de que el visitado hubiere desaparecido del domicilio en donde se está desarrollando la visita domiciliaria.
 
-Si en el cierre del acta final de visita no estuviera presente el visitado o su representante legal, se dejará citatorio para que se presente a una hora determinada del día siguiente. Si no se presentare, el acta se levantará ante quien esté presente en el lugar visitado.
+V. Si en el cierre del acta final de visita no estuviera presente el visitado o su representante legal, se dejará citatorio para que se presente a una hora determinada del día siguiente. Si no se presentare, el acta se levantará ante quien esté presente en el lugar visitado.
 
 Cerrada el acta final no se podrán levantar actas complementarias sin que exista nueva orden de visita.
 
-Las actas parciales se entenderá que forman parte integrante del acta final de visita aunque no se señale así expresamente.
+VI. Las actas parciales se entenderá que forman parte integrante del acta final de visita aunque no se señale así expresamente.
 
-Las autoridades fiscales deberán concluir la visita domiciliaria o la revisión de la documentación que se realice en las oficinas de las propias autoridades, dentro de un plazo máximo de doce meses contados a partir de que se notifique la orden de visita o el requerimiento respectivo. Cuando las autoridades no cierren el acta final de visita o no notifiquen el oficio de observaciones, o en su caso, el de conclusión de la revisión, en el plazo mencionado, se entenderá concluida en esa fecha, y quedará sin efectos la orden y las actuaciones que se derivaron durante la visita o revisión de que se trate.
+VII. Las autoridades fiscales deberán concluir la visita domiciliaria o la revisión de la documentación que se realice en las oficinas de las propias autoridades, dentro de un plazo máximo de doce meses contados a partir de que se notifique la orden de visita o el requerimiento respectivo. Cuando las autoridades no cierren el acta final de visita o no notifiquen el oficio de observaciones, o en su caso, el de conclusión de la revisión, en el plazo mencionado, se entenderá concluida en esa fecha, y quedará sin efectos la orden y las actuaciones que se derivaron durante la visita o revisión de que se trate.
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2015*
 
-Cuando durante el desarrollo de la visita domiciliaria, los contribuyentes corrijan su situación fiscal, ésta se dará por concluida, si a juicio de las autoridades fiscales y conforme a la investigación realizada, se desprende que el contribuyente ha corregido en su totalidad las obligaciones fiscales por las que se ejercieron las facultades de comprobación y por el período objeto de revisión. En el supuesto mencionado, se hará constar la corrección fiscal mediante oficio que se hará del conocimiento del contribuyente y la conclusión de la visita domiciliaria de que se trate;
+VIII. Cuando durante el desarrollo de la visita domiciliaria, los contribuyentes corrijan su situación fiscal, ésta se dará por concluida, si a juicio de las autoridades fiscales y conforme a la investigación realizada, se desprende que el contribuyente ha corregido en su totalidad las obligaciones fiscales por las que se ejercieron las facultades de comprobación y por el período objeto de revisión. En el supuesto mencionado, se hará constar la corrección fiscal mediante oficio que se hará del conocimiento del contribuyente y la conclusión de la visita domiciliaria de que se trate;
 
 *REFORMADA, G.O. 21 DE DICIEMBRE DE 2020*
 
-Cuando de la revisión de los citatorios o de las actas de visita que se hayan levantado y demás documentación vinculada a éstas, se observe que el procedimiento de fiscalización no se hubiese ajustado a las normas aplicables, lo que pudiera provocar la invalidación de la determinación del crédito fiscal que en su caso se realizara o causar un daño al erario público, la autoridad podrá por una sola vez reponer el procedimiento de oficio, a partir de que se cometió la irregularidad.
+IX. Cuando de la revisión de los citatorios o de las actas de visita que se hayan levantado y demás documentación vinculada a éstas, se observe que el procedimiento de fiscalización no se hubiese ajustado a las normas aplicables, lo que pudiera provocar la invalidación de la determinación del crédito fiscal que en su caso se realizara o causar un daño al erario público, la autoridad podrá por una sola vez reponer el procedimiento de oficio, a partir de que se cometió la irregularidad.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 21 DE DICIEMBRE DE 2020*
 
-Los plazos para concluir las visitas domiciliarias o las revisiones de gabinete, se suspenderán en los casos de:
+X. Los plazos para concluir las visitas domiciliarias o las revisiones de gabinete, se suspenderán en los casos de:
 
-Huelga, a partir de que se suspenda temporalmente el trabajo y hasta que termine la misma;
+a). Huelga, a partir de que se suspenda temporalmente el trabajo y hasta que termine la misma;
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2012*
 
-Fallecimiento del contribuyente, hasta en tanto se designe al representante legal de la sucesión;
+b). Fallecimiento del contribuyente, hasta en tanto se designe al representante legal de la sucesión;
 
 *REFORMADO, G.O. 21 DE DICIEMBRE DE 2020*
 
-Cuando el contribuyente desocupe su domicilio fiscal sin haber presentado el aviso de cambio correspondiente o cuando no se le localice en el que haya señalado, hasta que se le localice;
+c). Cuando el contribuyente desocupe su domicilio fiscal sin haber presentado el aviso de cambio correspondiente o cuando no se le localice en el que haya señalado, hasta que se le localice;
 
 *REFORMADO, G.O. 21 DE DICIEMBRE DE 2020*
 
-Cuando el contribuyente no atienda el requerimiento de datos, informes o documentos solicitados por las autoridades fiscales para verificar el cumplimiento de sus obligaciones fiscales, durante el periodo que transcurra entre el día del vencimiento del plazo otorgado en el requerimiento y hasta el día en que conteste o atienda el requerimiento, sin que la suspensión pueda exceder de seis meses. En el caso de dos o más solicitudes de información, se sumarán los distintos periodos de suspensión y en ningún caso el periodo de suspensión podrá exceder de un año;
+d). Cuando el contribuyente no atienda el requerimiento de datos, informes o documentos solicitados por las autoridades fiscales para verificar el cumplimiento de sus obligaciones fiscales, durante el periodo que transcurra entre el día del vencimiento del plazo otorgado en el requerimiento y hasta el día en que conteste o atienda el requerimiento, sin que la suspensión pueda exceder de seis meses. En el caso de dos o más solicitudes de información, se sumarán los distintos periodos de suspensión y en ningún caso el periodo de suspensión podrá exceder de un año;
 
 *ADICIONADO, G.O. 21 DE DICIEMBRE DE 2020*
 
-Tratándose de la fracción IX del presente artículo, el plazo se suspenderá a partir de que la autoridad informe al contribuyente la reposición del procedimiento.
+e). Tratándose de la fracción IX del presente artículo, el plazo se suspenderá a partir de que la autoridad informe al contribuyente la reposición del procedimiento.
 
 Dicha suspensión no podrá exceder de un plazo de dos meses contados a partir de que la autoridad notifique al contribuyente la reposición del procedimiento, y
 
 *ADICIONADO, G.O. 21 DE DICIEMBRE DE 2020*
 
-Cuando la autoridad se vea impedida para continuar el ejercicio de sus facultades de comprobación por caso fortuito o fuerza mayor, hasta que la causa desaparezca, lo cual se deberá publicar en la Gaceta Oficial de la Ciudad de México y en la página de internet de la Secretaría.
+f). Cuando la autoridad se vea impedida para continuar el ejercicio de sus facultades de comprobación por caso fortuito o fuerza mayor, hasta que la causa desaparezca, lo cual se deberá publicar en la Gaceta Oficial de la Ciudad de México y en la página de internet de la Secretaría.
 
 *ADICIONADO, G.O. 31 DE DICIEMBRE DE 2012*
 
@@ -2043,11 +2043,11 @@ Las visitas domiciliarias ordenadas por las autoridades fiscales, deberán concl
 
 *ADICIONADA, G.O. 23 DE DICIEMBRE DE 2019*
 
-Cuando el contribuyente haya presentado ante la Tesorería, antes del inicio de la visita, aviso para dictaminar el cumplimiento de sus obligaciones fiscales, siempre que dicho aviso se haya presentado en el plazo y cumpliendo los requisitos establecidos en este Código. La conclusión anticipada de la visita, sólo será con relación a las contribuciones y el período a dictaminar.
+I. Cuando el contribuyente haya presentado ante la Tesorería, antes del inicio de la visita, aviso para dictaminar el cumplimiento de sus obligaciones fiscales, siempre que dicho aviso se haya presentado en el plazo y cumpliendo los requisitos establecidos en este Código. La conclusión anticipada de la visita, sólo será con relación a las contribuciones y el período a dictaminar.
 
 *ADICIONADA, G.O. 23 DE DICIEMBRE DE 2019*
 
-Cuando durante el ejercicio de las facultades de comprobación de las autoridades fiscales, los contribuyentes corrijan su situación fiscal y haya transcurrido, al menos, un plazo de tres meses contados a partir del inicio del ejercicio de dichas facultades, se dará por concluida la visita domiciliaria o la revisión de que se trate, si a juicio de las autoridades fiscales y conforme a la investigación realizada, se desprende que el contribuyente ha corregido en su totalidad las obligaciones fiscales por las que se ejercieron las facultades de comprobación y por el período objeto de revisión. En el supuesto mencionado, se hará constar la corrección fiscal mediante oficio que se hará del conocimiento del contribuyente y la conclusión de la visita domiciliaria o revisión de que se trate.
+II. Cuando durante el ejercicio de las facultades de comprobación de las autoridades fiscales, los contribuyentes corrijan su situación fiscal y haya transcurrido, al menos, un plazo de tres meses contados a partir del inicio del ejercicio de dichas facultades, se dará por concluida la visita domiciliaria o la revisión de que se trate, si a juicio de las autoridades fiscales y conforme a la investigación realizada, se desprende que el contribuyente ha corregido en su totalidad las obligaciones fiscales por las que se ejercieron las facultades de comprobación y por el período objeto de revisión. En el supuesto mencionado, se hará constar la corrección fiscal mediante oficio que se hará del conocimiento del contribuyente y la conclusión de la visita domiciliaria o revisión de que se trate.
 
 En estos casos se deberá levantar acta en la que se señale esta situación.
 
@@ -2057,7 +2057,7 @@ Cuando las autoridades fiscales soliciten de los contribuyentes, responsables so
 
 *REFORMADO PRIMER PÁRRAFO, G.O. 22 DE DICIEMBRE DE 2014*
 
-La solicitud se notificará en el domicilio fiscal de la persona a la que va dirigida y en su defecto, tratándose de personas físicas, también podrá notificarse en su casa habitación o en el lugar donde éstas se encuentren. Si al presentarse el notificador en el lugar donde deba de practicarse la diligencia, no estuviere la persona a quien va dirigida la solicitud o su representante legal, se dejará citatorio con la persona que se encuentre en dicho lugar, para que el contribuyente, responsable solidario, tercero o representante legal lo esperen a hora determinada el día siguiente para recibir la solicitud; si la persona que se encuentre en el domicilio se negare a recibir el citatorio, a identificarse o a firmar el mismo, la cita se hará por instructivo que se fijará en la puerta del domicilio o en un lugar visible del mismo y se hará constar esta situación en el acta que al efecto se levante.
+I. La solicitud se notificará en el domicilio fiscal de la persona a la que va dirigida y en su defecto, tratándose de personas físicas, también podrá notificarse en su casa habitación o en el lugar donde éstas se encuentren. Si al presentarse el notificador en el lugar donde deba de practicarse la diligencia, no estuviere la persona a quien va dirigida la solicitud o su representante legal, se dejará citatorio con la persona que se encuentre en dicho lugar, para que el contribuyente, responsable solidario, tercero o representante legal lo esperen a hora determinada el día siguiente para recibir la solicitud; si la persona que se encuentre en el domicilio se negare a recibir el citatorio, a identificarse o a firmar el mismo, la cita se hará por instructivo que se fijará en la puerta del domicilio o en un lugar visible del mismo y se hará constar esta situación en el acta que al efecto se levante.
 
 *ADICIONADO, G.O. 22 DE DICIEMBRE DE 2014*
 
@@ -2067,13 +2067,13 @@ Si el domicilio se encontrare cerrado, el citatorio se dejará con un vecino y s
 
 Si no se atendiere el citatorio, la solicitud se notificará con quien se encuentre en el domicilio señalado en la misma y de negarse a recibirla ésta, a identificarse o a firmar la misma, se realizará por instructivo que se fijará en la puerta del domicilio o en un lugar visible del mismo; si el domicilio se encuentra cerrado también la notificación se realizará por instructivo.
 
-En la solicitud se indicará el lugar y el plazo en el cual se deberán proporcionar los informes o documentos;
+II. En la solicitud se indicará el lugar y el plazo en el cual se deberán proporcionar los informes o documentos;
 
-Los informes, libros o documentos requeridos deberán ser proporcionados por la persona a quien se dirigió la solicitud o por su representante;
+III. Los informes, libros o documentos requeridos deberán ser proporcionados por la persona a quien se dirigió la solicitud o por su representante;
 
-Como consecuencia de la revisión de informes, datos, documentos o contabilidad requeridos a los contribuyentes, responsables solidarios o terceros, las autoridades fiscales formularán oficio de observaciones, en el cual harán constar en forma circunstanciada los hechos u omisiones que se hubieren conocido y entrañen incumplimiento de las disposiciones fiscales del contribuyente o responsable solidario. En el caso de que no existan observaciones, las autoridades fiscales dentro del plazo a que se refiere la fracción VII del artículo 90 de este Código, formularán oficio en el que se dé a conocer al contribuyente, responsable solidario o tercero, el resultado de la revisión;
+IV. Como consecuencia de la revisión de informes, datos, documentos o contabilidad requeridos a los contribuyentes, responsables solidarios o terceros, las autoridades fiscales formularán oficio de observaciones, en el cual harán constar en forma circunstanciada los hechos u omisiones que se hubieren conocido y entrañen incumplimiento de las disposiciones fiscales del contribuyente o responsable solidario. En el caso de que no existan observaciones, las autoridades fiscales dentro del plazo a que se refiere la fracción VII del artículo 90 de este Código, formularán oficio en el que se dé a conocer al contribuyente, responsable solidario o tercero, el resultado de la revisión;
 
-El oficio de observaciones a que se refiere la fracción IV anterior, se notificará en el lugar señalado en la fracción I de este artículo. El contribuyente contará con un plazo de veinte días contados a partir del siguiente a aquel en que se notificó el oficio de observaciones, para presentar los documentos, libros o registros que desvirtúen los hechos u omisiones asentados en el mismo.
+V. El oficio de observaciones a que se refiere la fracción IV anterior, se notificará en el lugar señalado en la fracción I de este artículo. El contribuyente contará con un plazo de veinte días contados a partir del siguiente a aquel en que se notificó el oficio de observaciones, para presentar los documentos, libros o registros que desvirtúen los hechos u omisiones asentados en el mismo.
 
 *REFORMADO, G. O. 31 DE DICIEMBRE DE 2013*
 
@@ -2081,11 +2081,11 @@ Se tendrán por consentidos los hechos u omisiones consignados en el oficio de o
 
 *REFORMADA, G. O. 31 DE DICIEMBRE DE 2013*
 
-La resolución que determine las contribuciones omitidas se notificará en el lugar señalado en la fracción I de este artículo, y
+VI. La resolución que determine las contribuciones omitidas se notificará en el lugar señalado en la fracción I de este artículo, y
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2015*
 
-La revisión de gabinete se dará por concluida si a juicio de las autoridades fiscales y conforme a la investigación realizada, se desprende que el contribuyente ha corregido en su totalidad las obligaciones fiscales por las que se ejercieron las facultades de comprobación y por el período objeto de revisión. En el supuesto mencionado, se hará constar la corrección fiscal mediante oficio que se hará del conocimiento del contribuyente y la conclusión de la revisión de que se trate.
+VII. La revisión de gabinete se dará por concluida si a juicio de las autoridades fiscales y conforme a la investigación realizada, se desprende que el contribuyente ha corregido en su totalidad las obligaciones fiscales por las que se ejercieron las facultades de comprobación y por el período objeto de revisión. En el supuesto mencionado, se hará constar la corrección fiscal mediante oficio que se hará del conocimiento del contribuyente y la conclusión de la revisión de que se trate.
 
 *ADICIONADO, G. O. 31 DE DICIEMBRE DE 2013*
 
@@ -2095,11 +2095,11 @@ Para efectos de este artículo, se considera como parte de la documentación o i
 
 En el caso de que con motivo de sus facultades de comprobación, las autoridades fiscales soliciten informes, datos, documentos, la presentación de la contabilidad o parte de ella, del contribuyente, responsable solidario o tercero, deberán presentarse dentro de los siguientes plazos:
 
-Las boletas o declaraciones de pago de contribuciones, libros o registros que forman parte de la contabilidad, solicitados en el curso de una visita domiciliaria, deberán presentarse de inmediato, así como los diagramas y el diseño de sistema de registro electrónico, en su caso;
+a). Las boletas o declaraciones de pago de contribuciones, libros o registros que forman parte de la contabilidad, solicitados en el curso de una visita domiciliaria, deberán presentarse de inmediato, así como los diagramas y el diseño de sistema de registro electrónico, en su caso;
 
-Seis días contados a partir del siguiente a aquel en que se notificó la solicitud respectiva, cuando se trate de documentos que deba tener en su poder el contribuyente conforme a la legislación aplicable y le sean solicitados durante el desarrollo de la visita domiciliaria, y
+b). Seis días contados a partir del siguiente a aquel en que se notificó la solicitud respectiva, cuando se trate de documentos que deba tener en su poder el contribuyente conforme a la legislación aplicable y le sean solicitados durante el desarrollo de la visita domiciliaria, y
 
-Diez días contados a partir del siguiente a aquel en que se le notificó la solicitud respectiva, en los demás casos.
+c). Diez días contados a partir del siguiente a aquel en que se le notificó la solicitud respectiva, en los demás casos.
 
 Las autoridades fiscales podrán ampliar hasta en diez días más los plazos antes señalados, cuando se trate de informes cuyo contenido sea difícil de proporcionar o de obtener.
 
@@ -2139,11 +2139,11 @@ En el caso de que concluida la visita domiciliaria, y una vez que la autoridad f
 
 Los hechos afirmados por Contadores Públicos en los dictámenes formulados en relación al cumplimiento de las obligaciones fiscales, así como en las aclaraciones respecto a dichos dictámenes, se presumirán ciertos, salvo prueba en contrario, si reúnen los siguientes requisitos:
 
-Que el Contador Público que dictamine cuente con registro actualizado ante la Secretaría para dictaminar contribuciones locales;
+I. Que el Contador Público que dictamine cuente con registro actualizado ante la Secretaría para dictaminar contribuciones locales;
 
-Que el dictamen se formule de acuerdo a las disposiciones de este Código y de las reglas de carácter general que al efecto publique la Secretaría, y
+II. Que el dictamen se formule de acuerdo a las disposiciones de este Código y de las reglas de carácter general que al efecto publique la Secretaría, y
 
-Que el Contador Público emita conjuntamente con su dictamen, un informe sobre la revisión fiscal en el que se consigne, bajo protesta de decir verdad, los datos que señale este Código y las reglas de carácter general que al efecto publique la Secretaría.
+III. Que el Contador Público emita conjuntamente con su dictamen, un informe sobre la revisión fiscal en el que se consigne, bajo protesta de decir verdad, los datos que señale este Código y las reglas de carácter general que al efecto publique la Secretaría.
 
 Cuando el dictamen se haya presentado con abstención de opinión, opinión negativa, con salvedades que tengan implicaciones fiscales o no reúnan los requisitos establecidos en este Código, las autoridades fiscales podrán ejercer directamente sus facultades de comprobación sin necesidad de agotar el procedimiento que establece el artículo 97 de este Código. Tampoco se seguirá el mencionado procedimiento en el caso de que se determinen en el dictamen diferencias de contribuciones a pagar o contribuciones omitidas y éstas no se enteren de conformidad con lo dispuesto en la fracción V del artículo 68 de este Código. Dicha circunstancia se hará del conocimiento del Contador Público y del Contribuyente.
 
@@ -2155,25 +2155,25 @@ La revisión de los dictámenes y demás documentos relativos a los mismos, podr
 
 Las autoridades fiscales, estarán facultadas para revisar los dictámenes presentados por los contribuyentes, de acuerdo a lo siguiente:
 
-Requerirán al Contador Público, por escrito, con copia al contribuyente:
+I. Requerirán al Contador Público, por escrito, con copia al contribuyente:
 
-Los papeles de trabajo elaborados con motivo de la auditoría practicada, los cuales, en todo caso, se entiende que son propiedad del Contador Público que dictamine, y
+a). Los papeles de trabajo elaborados con motivo de la auditoría practicada, los cuales, en todo caso, se entiende que son propiedad del Contador Público que dictamine, y
 
-Información y documentos que se consideren pertinentes para cerciorarse del cumplimiento de las obligaciones fiscales del contribuyente.
+b). Información y documentos que se consideren pertinentes para cerciorarse del cumplimiento de las obligaciones fiscales del contribuyente.
 
 *ADICIONADO, G.O. 30 DE DICIEMBRE DE 2021*
 
 La revisión a la que se refiere esta fracción, se llevará a cabo con el Contador Público que haya formulado el dictamen. Esta revisión no deberá exceder de un plazo de seis meses, contados a partir de que se notifique al Contador Público la solicitud de información.
 
-Concederán al Contador Público, un plazo máximo de quince días hábiles contados a partir de la notificación del requerimiento, para que le proporcione la documentación o información requerida.
+II. Concederán al Contador Público, un plazo máximo de quince días hábiles contados a partir de la notificación del requerimiento, para que le proporcione la documentación o información requerida.
 
-Podrán requerir al contribuyente para que exhiba la documentación o informes requeridos, cuando ésta no sea proporcionada por el Contador Público en el plazo previsto en la fracción anterior, o bien, cuando habiéndola proporcionado no sea suficiente para comprobar los datos y cifras consignados en el dictamen y demás documentos.
+III. Podrán requerir al contribuyente para que exhiba la documentación o informes requeridos, cuando ésta no sea proporcionada por el Contador Público en el plazo previsto en la fracción anterior, o bien, cuando habiéndola proporcionado no sea suficiente para comprobar los datos y cifras consignados en el dictamen y demás documentos.
 
 Una vez realizado lo anterior, si a juicio de las autoridades fiscales el dictamen no satisface los requisitos establecidos en este Código, dicha circunstancia se hará del conocimiento del Contador Público y del contribuyente, procediendo a ejercer directamente las facultades de comprobación.
 
 Cuando la autoridad fiscal advierta del dictamen a revisar, que existe omisión o diferencias en el pago de alguna contribución establecida en este Código, podrá requerir directamente al contribuyente, haciendo constar dicha circunstancia.
 
-No deberán transcurrir más de doce meses, de la fecha en que surta efectos la notificación del inicio de facultades de comprobación al Contador Público o al propio contribuyente, a la fecha en que se formule el oficio de observaciones.
+IV. No deberán transcurrir más de doce meses, de la fecha en que surta efectos la notificación del inicio de facultades de comprobación al Contador Público o al propio contribuyente, a la fecha en que se formule el oficio de observaciones.
 
 Respecto de la revisión efectuada a la documentación y/o informes requeridos al Contador Público o al contribuyente si no existieran hechos u omisiones observadas las autoridades fiscales dentro del plazo a que se refiere la fracción IV de este artículo, formularán oficio en el que se dé a conocer el resultado de la revisión. Asimismo, respecto a la revisión efectuada al contribuyente, las autoridades fiscales deberán notificar el oficio de observaciones, contando el contribuyente con un plazo de 20 días a partir de la fecha en que surta efectos dicha notificación, para desvirtuar los hechos u omisiones observadas.
 
@@ -2181,47 +2181,47 @@ Respecto de la revisión efectuada a la documentación y/o informes requeridos a
 
 Cuando el Contador Público no dé cumplimiento a las disposiciones establecidas en este Código y en las reglas de carácter general que al efecto publique la Secretaría, las autoridades fiscales previa audiencia estarán facultadas para:
 
-Amonestar por escrito cuando:
+I. Amonestar por escrito cuando:
 
-Se presente incompleta la información a que se refieren los artículos 61, 64, 65, 66, 67, 68 y 70, de este Código, y
+a). Se presente incompleta la información a que se refieren los artículos 61, 64, 65, 66, 67, 68 y 70, de este Código, y
 
-No cumpla con lo señalado en el artículo 97, fracción I, incisos a) y b), de este Código.
+b). No cumpla con lo señalado en el artículo 97, fracción I, incisos a) y b), de este Código.
 
-Suspender los efectos de su registro para emitir dictámenes, cuando:
+II. Suspender los efectos de su registro para emitir dictámenes, cuando:
 
-Formule el dictamen en contravención a lo dispuesto en el artículo 96 de este Código. En este caso la suspensión será de un año para la primera ocasión y dos años para la segunda;
+a). Formule el dictamen en contravención a lo dispuesto en el artículo 96 de este Código. En este caso la suspensión será de un año para la primera ocasión y dos años para la segunda;
 
-No formule el dictamen debiendo hacerlo. En este caso la suspensión será de un año para la primera ocasión y dos años para la segunda;
+b). No formule el dictamen debiendo hacerlo. En este caso la suspensión será de un año para la primera ocasión y dos años para la segunda;
 
-Acumule dos amonestaciones. En este caso la suspensión será de dos años;
-
-*REFORMADO, G.O. 30 DE DICIEMBRE DE 2021*
-
-Se encuentre sujeto a proceso por la comisión de delitos de carácter fiscal o delitos dolosos que ameriten pena privativa de libertad. En este caso, la suspensión durará el tiempo en que el Contador se encuentre sujeto a dicho proceso;
+c). Acumule dos amonestaciones. En este caso la suspensión será de dos años;
 
 *REFORMADO, G.O. 30 DE DICIEMBRE DE 2021*
 
-El Contador Público se haya auxiliado de personas distintas a las que se refiere el artículo 22 de este Código, para la determinación de la base gravable del Impuesto Predial. En este caso la suspensión será de un año para la primera ocasión y dos años para la segunda; y
+d). Se encuentre sujeto a proceso por la comisión de delitos de carácter fiscal o delitos dolosos que ameriten pena privativa de libertad. En este caso, la suspensión durará el tiempo en que el Contador se encuentre sujeto a dicho proceso;
+
+*REFORMADO, G.O. 30 DE DICIEMBRE DE 2021*
+
+e). El Contador Público se haya auxiliado de personas distintas a las que se refiere el artículo 22 de este Código, para la determinación de la base gravable del Impuesto Predial. En este caso la suspensión será de un año para la primera ocasión y dos años para la segunda; y
 
 *ADICIONADO, G.O. 30 DE DICIEMBRE DE 2021*
 
-Cuando el Contador Público no informe su cambio de domicilio fiscal a la autoridad competente, la suspensión será de un año para la primera ocasión y dos años para la segunda.
+f). Cuando el Contador Público no informe su cambio de domicilio fiscal a la autoridad competente, la suspensión será de un año para la primera ocasión y dos años para la segunda.
 
 El cómputo de las amonestaciones, se hará por cada actuación del Contador Público, independientemente del contribuyente a que se refieran.
 
-Proceder a la cancelación definitiva de su registro para emitir dictámenes, cuando:
+III. Proceder a la cancelación definitiva de su registro para emitir dictámenes, cuando:
 
-Exista reincidencia en la violación de las disposiciones que rigen la formulación del dictamen y demás información para efectos fiscales. Para estos efectos se entiende que hay reincidencia cuando el Contador Público acumule tres suspensiones, y
+a). Exista reincidencia en la violación de las disposiciones que rigen la formulación del dictamen y demás información para efectos fiscales. Para estos efectos se entiende que hay reincidencia cuando el Contador Público acumule tres suspensiones, y
 
 *REFORMADO, G.O. 18 DE DICIEMBRE DE 2014*
 
-Hubiera intervenido en la comisión de delitos de carácter fiscal o delitos dolosos que ameriten pena privativa de libertad, respecto de los cuales se haya dictado sentencia definitiva que lo declare culpable.
+b). Hubiera intervenido en la comisión de delitos de carácter fiscal o delitos dolosos que ameriten pena privativa de libertad, respecto de los cuales se haya dictado sentencia definitiva que lo declare culpable.
 
-La audiencia a que se refiere este artículo, se sujetará a lo siguiente:
+IV. La audiencia a que se refiere este artículo, se sujetará a lo siguiente:
 
-Determinada la irregularidad se le notificará por oficio al Contador Público, concediéndole un plazo de quince días naturales contados a partir de la fecha de su notificación, a efecto de que manifieste, por escrito, lo que a su derecho convenga y ofrezca las pruebas documentales pertinentes, mismas que deberá acompañar a su escrito, y
+a). Determinada la irregularidad se le notificará por oficio al Contador Público, concediéndole un plazo de quince días naturales contados a partir de la fecha de su notificación, a efecto de que manifieste, por escrito, lo que a su derecho convenga y ofrezca las pruebas documentales pertinentes, mismas que deberá acompañar a su escrito, y
 
-Agotada la fase anterior, con vista en los elementos que obren en el expediente, la Secretaría emitirá la resolución que proceda, misma que deberá hacerse del conocimiento del Colegio respectivo, sin perjuicio de las demás sanciones que pudiera llegar a incurrir el Contador Público.
+b). Agotada la fase anterior, con vista en los elementos que obren en el expediente, la Secretaría emitirá la resolución que proceda, misma que deberá hacerse del conocimiento del Colegio respectivo, sin perjuicio de las demás sanciones que pudiera llegar a incurrir el Contador Público.
 
 *ADICIONADO, G.O. 30 DE DICIEMBRE DE 2021*
 
@@ -2235,19 +2235,19 @@ Para los efectos de lo dispuesto en el artículo 73, fracción XXI de este Códi
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Con base en la información y documentación que obre en su poder, las autoridades fiscales darán a conocer los hechos que deriven en la omisión de contribuciones y aprovechamientos o en la comisión de otras irregularidades, a través de una resolución provisional que, en su caso, contenga las bases para la autocorreción;
+I. Con base en la información y documentación que obre en su poder, las autoridades fiscales darán a conocer los hechos que deriven en la omisión de contribuciones y aprovechamientos o en la comisión de otras irregularidades, a través de una resolución provisional que, en su caso, contenga las bases para la autocorreción;
 
-En la resolución provisional se le requerirá al contribuyente, responsable solidario o tercero, para que en un plazo de quince días siguientes a la notificación de la citada resolución, manifieste lo que a su derecho convenga y proporcione la información y documentación, tendiente a desvirtuar las irregularidades o acreditar el pago de las contribuciones o aprovechamientos consignados en la resolución provisional.
+II. En la resolución provisional se le requerirá al contribuyente, responsable solidario o tercero, para que en un plazo de quince días siguientes a la notificación de la citada resolución, manifieste lo que a su derecho convenga y proporcione la información y documentación, tendiente a desvirtuar las irregularidades o acreditar el pago de las contribuciones o aprovechamientos consignados en la resolución provisional.
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
 En caso de que el contribuyente acepte las bases contenidas en la resolución provisional, podrá optar por corregir su situación fiscal dentro del plazo señalado en el párrafo que antecede, mediante el pago total de las contribuciones y aprovechamientos omitidos, actualizados al momento del pago, junto con sus accesorios, en cuyo caso, gozará del beneficio de pagar una multa equivalente al 20% de las contribuciones omitidas;
 
-Una vez recibidas y analizadas las pruebas aportadas por el contribuyente, si la autoridad fiscal identifica elementos adicionales que deban ser verificados, podrá actuar indistintamente conforme a cualquiera de los siguientes procedimientos:
+III. Una vez recibidas y analizadas las pruebas aportadas por el contribuyente, si la autoridad fiscal identifica elementos adicionales que deban ser verificados, podrá actuar indistintamente conforme a cualquiera de los siguientes procedimientos:
 
-Efectuará un segundo requerimiento al contribuyente, dentro del plazo de los diez días siguientes a aquél en que la autoridad fiscal reciba las pruebas, el cual deberá ser atendido por el contribuyente dentro del plazo de diez días siguientes contados a partir de la notificación del segundo requerimiento, mismo que suspenderá el plazo señalado en la fracción IV, primer párrafo de este artículo.
+a) Efectuará un segundo requerimiento al contribuyente, dentro del plazo de los diez días siguientes a aquél en que la autoridad fiscal reciba las pruebas, el cual deberá ser atendido por el contribuyente dentro del plazo de diez días siguientes contados a partir de la notificación del segundo requerimiento, mismo que suspenderá el plazo señalado en la fracción IV, primer párrafo de este artículo.
 
-Solicitará información y documentación de un tercero, en cuyo caso, desde el día en que se formule la solicitud y hasta aquel en que el tercero conteste, se suspenderá el plazo previsto en la fracción IV de este artículo, situación que deberá notificársele al contribuyente dentro de los diez días siguientes a la solicitud de la información. Dicha suspensión no podrá exceder de seis meses.
+b) Solicitará información y documentación de un tercero, en cuyo caso, desde el día en que se formule la solicitud y hasta aquel en que el tercero conteste, se suspenderá el plazo previsto en la fracción IV de este artículo, situación que deberá notificársele al contribuyente dentro de los diez días siguientes a la solicitud de la información. Dicha suspensión no podrá exceder de seis meses.
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
@@ -2255,7 +2255,7 @@ Una vez obtenida la información solicitada, la autoridad fiscal contará con un
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-En caso de que el contribuyente exhiba pruebas, la autoridad contará con un plazo máximo de cuarenta días contados a partir de su desahogo para la emisión y notificación de la resolución definitiva con base en la información con que se cuente en el expediente.
+IV. En caso de que el contribuyente exhiba pruebas, la autoridad contará con un plazo máximo de cuarenta días contados a partir de su desahogo para la emisión y notificación de la resolución definitiva con base en la información con que se cuente en el expediente.
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
@@ -2275,15 +2275,15 @@ Las personas físicas y morales tendrán asignado un “Teso Buzón Fiscal CDMX�
 
 *REFORMADA, G.O. 23 DE DICIEMBRE DE 2019*
 
-Los contribuyentes, para utilizar el “Teso Buzón Fiscal CDMX”, deberán ingresar a la página de internet de la Secretaría cuya dirección electrónica es www.finanzas.cdmx.gob.mx y seleccionar la opción “Teso Buzón Fiscal CDMX”.
+I. Los contribuyentes, para utilizar el “Teso Buzón Fiscal CDMX”, deberán ingresar a la página de internet de la Secretaría cuya dirección electrónica es www.finanzas.cdmx.gob.mx y seleccionar la opción “Teso Buzón Fiscal CDMX”.
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2021*
 
-Los actos administrativos que emitan las autoridades fiscales a través de medios electrónicos deberán contener por lo menos, los requisitos establecidos en el artículo 101 de este Código y serán considerados Documentos Electrónicos Oficiales de conformidad con lo establecido en el artículo 2, fracción XV del presente Código.
+II. Los actos administrativos que emitan las autoridades fiscales a través de medios electrónicos deberán contener por lo menos, los requisitos establecidos en el artículo 101 de este Código y serán considerados Documentos Electrónicos Oficiales de conformidad con lo establecido en el artículo 2, fracción XV del presente Código.
 
 *ADICIONADA, G.O. 22 DE DICIEMBRE DE 2014*
 
-Cuando los contribuyentes remitan un documento digital a las autoridades fiscales, a través del "Teso Buzón Fiscal CDMX" recibirán un acuse de recibo que contendrá sello digital.
+III. Cuando los contribuyentes remitan un documento digital a las autoridades fiscales, a través del "Teso Buzón Fiscal CDMX" recibirán un acuse de recibo que contendrá sello digital.
 
 En este caso, el sello digital identificará al área que recibió el documento y se presumirá, salvo prueba en contrario, que el documento digital fue recibido en la hora y fecha que se consignen en el acuse de recibo.
 
@@ -2291,21 +2291,21 @@ Tratándose de documentos digitales, se deberá manifestar la naturaleza de los 
 
 *ADICIONADA, G.O. 22 DE DICIEMBRE DE 2014*
 
-Los días hábiles establecidos en el artículo 433 de este Código, serán los mismos para el trámite efectuado a través de medios electrónicos, sin embargo, para este último se tomarán como hábiles las 24 horas del día, para lo cual la Secretaría garantizará la continuidad del servicio, y en su caso, se suspenderán los plazos de los contribuyentes que se vean afectados por una falla debidamente acreditada.
+IV. Los días hábiles establecidos en el artículo 433 de este Código, serán los mismos para el trámite efectuado a través de medios electrónicos, sin embargo, para este último se tomarán como hábiles las 24 horas del día, para lo cual la Secretaría garantizará la continuidad del servicio, y en su caso, se suspenderán los plazos de los contribuyentes que se vean afectados por una falla debidamente acreditada.
 
 En caso de que el contribuyente ingrese al "Teso Buzón Fiscal CDMX" para consultar los documentos digitales pendientes de notificar en día inhábil, generando el acuse de recibo electrónico, la notificación se tendrá por practicada al día hábil siguiente.
 
 *ADICIONADA [N. DE E. CON SUS INCISOS Y NUMERALES], G.O. 22 DE DICIEMBRE DE 2014*
 
-Las notificaciones personales de los actos administrativos a que se refieren los artículos 95, segundo párrafo, 434, fracción I y 436, párrafos segundo, tercero y cuarto de este Código, se regirán conforme a lo siguiente:
+V. Las notificaciones personales de los actos administrativos a que se refieren los artículos 95, segundo párrafo, 434, fracción I y 436, párrafos segundo, tercero y cuarto de este Código, se regirán conforme a lo siguiente:
 
-Previo a la realización de la notificación de los actos administrativos, al contribuyente le será enviado vía correo electrónico, un aviso indicándole que en "Teso Buzón Fiscal CDMX" se encuentra pendiente de notificación un documento emitido por la autoridad fiscal.
+a) Previo a la realización de la notificación de los actos administrativos, al contribuyente le será enviado vía correo electrónico, un aviso indicándole que en "Teso Buzón Fiscal CDMX" se encuentra pendiente de notificación un documento emitido por la autoridad fiscal.
 
 Dicho aviso se enviará en primer término al correo electrónico que haya señalado para tales efectos ante la Secretaría, en caso de no haber señalado alguno, se enviará al correo registrado en las bases de datos de las autoridades fiscales locales a las que tenga acceso la propia autoridad fiscal, y en caso de no contar con ninguno de los anteriores se enviará al correo registrado en las bases de datos de las autoridades fiscales federales a las que se tenga acceso.
 
-Las notificaciones electrónicas, se tendrán por realizadas cuando se genere el acuse de recibo electrónico de notificación del acto de autoridad de que se trate, en el que constará la fecha y hora en que el contribuyente se autenticó para abrir el documento a notificar y surtirán sus efectos al día hábil siguiente a aquél en que fueron hechas.
+b) Las notificaciones electrónicas, se tendrán por realizadas cuando se genere el acuse de recibo electrónico de notificación del acto de autoridad de que se trate, en el que constará la fecha y hora en que el contribuyente se autenticó para abrir el documento a notificar y surtirán sus efectos al día hábil siguiente a aquél en que fueron hechas.
 
-El acuse de recibo electrónico de notificación del acto de autoridad, deberá contener:
+c) El acuse de recibo electrónico de notificación del acto de autoridad, deberá contener:
 
 1\. Nombre del contribuyente.
 
@@ -2319,23 +2319,23 @@ El acuse de recibo electrónico de notificación del acto de autoridad, deberá 
 
 6\. Sello Digital.
 
-Los contribuyentes contarán con un plazo de tres días para abrir los documentos digitales pendientes de notificar, dicho plazo se contará a partir del día siguiente a aquél en que la Secretaría envíe el aviso por correo electrónico a que hace referencia el inciso a) de la fracción V de este artículo, de no abrirlo, la notificación electrónica se tendrá por realizada al cuarto día hábil, contado a partir del día siguiente a aquél en que fue enviado el referido aviso.
+d) Los contribuyentes contarán con un plazo de tres días para abrir los documentos digitales pendientes de notificar, dicho plazo se contará a partir del día siguiente a aquél en que la Secretaría envíe el aviso por correo electrónico a que hace referencia el inciso a) de la fracción V de este artículo, de no abrirlo, la notificación electrónica se tendrá por realizada al cuarto día hábil, contado a partir del día siguiente a aquél en que fue enviado el referido aviso.
 
 Será responsabilidad de los contribuyentes mantener vigente la cuenta de correo electrónico señalada para efectos de notificación ante las autoridades fiscales.
 
 *ADICIONADA, G.O. 22 DE DICIEMBRE DE 2014*
 
-Las notificaciones electrónicas estarán disponibles en el portal de internet de la Secretaría, las cuales podrán imprimirse por el contribuyente en cualquier momento y dicha impresión contendrá un sello digital que lo autentificará.
+VI. Las notificaciones electrónicas estarán disponibles en el portal de internet de la Secretaría, las cuales podrán imprimirse por el contribuyente en cualquier momento y dicha impresión contendrá un sello digital que lo autentificará.
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], G.O. 22 DE DICIEMBRE DE 2014*
 
-Los requerimientos que formulen las autoridades fiscales en términos de lo dispuesto en los artículos 73, fracción X y 88 de este Código, se realizarán con documentos digitales que se notificarán a los contribuyentes a través del "Teso Buzón Fiscal CDMX", y se deberán atender por éstos mediante el mismo medio de comunicación.
+VII. Los requerimientos que formulen las autoridades fiscales en términos de lo dispuesto en los artículos 73, fracción X y 88 de este Código, se realizarán con documentos digitales que se notificarán a los contribuyentes a través del "Teso Buzón Fiscal CDMX", y se deberán atender por éstos mediante el mismo medio de comunicación.
 
 Para dar atención a los requerimientos notificados vía electrónica, el contribuyente, deberá ingresar al "Teso Buzón Fiscal CDMX", dentro de los plazos establecidos en el mismo requerimiento y adjuntar en documento electrónico con formato PDF, la siguiente documentación:
 
-Escrito digitalizado en el cual manifieste lo que a su derecho convenga, con firma autógrafa o electrónica del contribuyente o su representante legal.
+a) Escrito digitalizado en el cual manifieste lo que a su derecho convenga, con firma autógrafa o electrónica del contribuyente o su representante legal.
 
-Los documentos que le fueron requeridos por la autoridad fiscal en el oficio notificado, los cuales deberán estar relacionados y detallados en el escrito a que hace referencia el inciso anterior.
+b) Los documentos que le fueron requeridos por la autoridad fiscal en el oficio notificado, los cuales deberán estar relacionados y detallados en el escrito a que hace referencia el inciso anterior.
 
 La autoridad fiscal enviará un aviso de recepción de documentación, y en un plazo de tres días hábiles, emitirá el acuse de recibo electrónico, en términos de lo dispuesto en el inciso c) de la fracción V de este artículo.
 
@@ -2345,67 +2345,67 @@ El escrito por el cual los sujetos directamente obligados, responsables solidari
 
 *ADICIONADA [N. DE E. CON SUS INCISOS Y NUMERALES], G.O. 22 DE DICIEMBRE DE 2014*
 
-Para el caso de las revisiones electrónicas a que se refieren los artículos 73, fracción XXI y 98 BIS de este Código, los actos administrativos y las promociones que deriven de éstas se notificarán por las autoridades fiscales y se presentarán por los contribuyentes a través del "Teso Buzón Fiscal CDMX", conforme a los términos y plazos establecidos en los citados artículos, tomando en consideración lo siguiente:
+VIII. Para el caso de las revisiones electrónicas a que se refieren los artículos 73, fracción XXI y 98 BIS de este Código, los actos administrativos y las promociones que deriven de éstas se notificarán por las autoridades fiscales y se presentarán por los contribuyentes a través del "Teso Buzón Fiscal CDMX", conforme a los términos y plazos establecidos en los citados artículos, tomando en consideración lo siguiente:
 
-Se realizarán en documentos digitales en formato PDF protegido.
+a) Se realizarán en documentos digitales en formato PDF protegido.
 
-La autoridad fiscal al inicio de la revisión enviará la Carta de los Derechos del Contribuyente.
+b) La autoridad fiscal al inicio de la revisión enviará la Carta de los Derechos del Contribuyente.
 
-El contribuyente, a efecto de atender la resolución provisional emitida por la autoridad fiscal, podrá solicitar una prórroga por una sola ocasión, la cual podrá ser por un máximo de diez días.
+c) El contribuyente, a efecto de atender la resolución provisional emitida por la autoridad fiscal, podrá solicitar una prórroga por una sola ocasión, la cual podrá ser por un máximo de diez días.
 
-El contribuyente para dar atención a la resolución provisional deberá enviar:
+d) El contribuyente para dar atención a la resolución provisional deberá enviar:
 
 1\. Escrito digitalizado en el cual manifieste lo que a su derecho convenga, con firma autógrafa o electrónica del contribuyente o su representante legal.
 
 2\. Los documentos con los que desvirtúe las irregularidades dadas a conocer o aquellos con los que acredite el pago de las contribuciones o aprovechamientos consignados en la resolución fiscal, los cuales deberán estar relacionados y detallados en el escrito a que se refiere el párrafo anterior.
 
-La autoridad fiscal enviará un aviso de recepción de documentación y en un plazo de tres días hábiles emitirá el acuse de recibo electrónico, en términos de lo dispuesto en el inciso c) de la fracción V de este artículo.
+e) La autoridad fiscal enviará un aviso de recepción de documentación y en un plazo de tres días hábiles emitirá el acuse de recibo electrónico, en términos de lo dispuesto en el inciso c) de la fracción V de este artículo.
 
-Los terceros requeridos podrán solicitar una prórroga por una sola vez, la cual se podrá otorgar por un máximo de diez días.
+f) Los terceros requeridos podrán solicitar una prórroga por una sola vez, la cual se podrá otorgar por un máximo de diez días.
 
-De las revisiones se formarán expedientes electrónicos, los cuales incluirán todas las promociones y pruebas que sean exhibidas por el contribuyente en la misma vía, así como los actos administrativos que emita la autoridad fiscal en forma digital, los cuales estarán disponibles para consulta del contribuyente en "Teso Buzón Fiscal CDMX".
+g) De las revisiones se formarán expedientes electrónicos, los cuales incluirán todas las promociones y pruebas que sean exhibidas por el contribuyente en la misma vía, así como los actos administrativos que emita la autoridad fiscal en forma digital, los cuales estarán disponibles para consulta del contribuyente en "Teso Buzón Fiscal CDMX".
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], G.O. 22 DE DICIEMBRE DE 2014*
 
-No será aplicable la fiscalización a través de medios electrónicos a:
+IX. No será aplicable la fiscalización a través de medios electrónicos a:
 
-Los contribuyentes que sean propietarios de inmuebles cuyo valor catastral de los inmuebles se ubiquen en los rangos A al D a que se refiere la fracción I del artículo 130 de este Código.
+a) Los contribuyentes que sean propietarios de inmuebles cuyo valor catastral de los inmuebles se ubiquen en los rangos A al D a que se refiere la fracción I del artículo 130 de este Código.
 
-A los contribuyentes a que se hace referencia en los artículos 281 y 282 de este Código.
+b) A los contribuyentes a que se hace referencia en los artículos 281 y 282 de este Código.
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2017*
 
-A los adultos mayores sin ingresos fijos y escasos recursos, jubilados o pensionados por cesantía en edad avanzada, que legalmente hayan aplicado cualquier tipo de beneficio fiscal.
+c) A los adultos mayores sin ingresos fijos y escasos recursos, jubilados o pensionados por cesantía en edad avanzada, que legalmente hayan aplicado cualquier tipo de beneficio fiscal.
 
 *REFORMADO, G.O. 23 DE DICIEMBRE DE 2019*
 
-A las personas con discapacidad permanente registradas ante el Instituto de las Personas con Discapacidad de la Ciudad de México, salvo que manifiesten ante la autoridad fiscal competente, su voluntad de que se realice por medios electrónicos.
+d) A las personas con discapacidad permanente registradas ante el Instituto de las Personas con Discapacidad de la Ciudad de México, salvo que manifiesten ante la autoridad fiscal competente, su voluntad de que se realice por medios electrónicos.
 
 ###### Artículo 99.
 
 Las facultades de las autoridades para determinar créditos fiscales derivados de contribuciones omitidas y sus accesorios; para imponer sanciones por infracciones a las disposiciones de este Código, así como determinar responsabilidades resarcitorias, se extinguirán en el plazo de cinco años contados a partir del día siguiente a aquel en que:
 
-Se presentó la declaración del ejercicio, cuando se tenga obligación de hacerlo. En estos casos las facultades se extinguirán por ejercicios completos, incluyendo aquellas facultades relacionadas con la exigibilidad de obligaciones distintas de la de presentar la declaración del ejercicio. No obstante lo anterior, cuando se presenten declaraciones complementarias el plazo empezará a computarse a partir del día siguiente a aquél en que se presenten, por lo que hace a los conceptos modificados en relación a la última declaración de esa misma contribución en el ejercicio;
+I. Se presentó la declaración del ejercicio, cuando se tenga obligación de hacerlo. En estos casos las facultades se extinguirán por ejercicios completos, incluyendo aquellas facultades relacionadas con la exigibilidad de obligaciones distintas de la de presentar la declaración del ejercicio. No obstante lo anterior, cuando se presenten declaraciones complementarias el plazo empezará a computarse a partir del día siguiente a aquél en que se presenten, por lo que hace a los conceptos modificados en relación a la última declaración de esa misma contribución en el ejercicio;
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2021*
 
-Se presentó la declaración que corresponda a una contribución que no se calcule por ejercicios o a partir de que se causaron las contribuciones cuando no exista la obligación de pagarlas mediante declaración;
+II. Se presentó la declaración que corresponda a una contribución que no se calcule por ejercicios o a partir de que se causaron las contribuciones cuando no exista la obligación de pagarlas mediante declaración;
 
-Se hubiere cometido la infracción a las disposiciones fiscales; pero si la infracción fuese de carácter continuo, el término correrá a partir del día siguiente al en que hubiese cesado la consumación o se hubiese realizado la última conducta o hecho, respectivamente;
+III. Se hubiere cometido la infracción a las disposiciones fiscales; pero si la infracción fuese de carácter continuo, el término correrá a partir del día siguiente al en que hubiese cesado la consumación o se hubiese realizado la última conducta o hecho, respectivamente;
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Se hubiere cometido la conducta que causa el daño o perjuicio a la Hacienda Pública de la Ciudad de México o al patrimonio de las entidades, y
+IV. Se hubiere cometido la conducta que causa el daño o perjuicio a la Hacienda Pública de la Ciudad de México o al patrimonio de las entidades, y
 
-Se presentó el dictamen de cumplimiento de obligaciones fiscales emitido por un Contador Público registrado, siempre que éste no dé origen a la presentación de declaraciones complementarias por dictamen, toda vez que en caso contrario se estará a lo dispuesto en las fracciones I y II de este artículo.
+V. Se presentó el dictamen de cumplimiento de obligaciones fiscales emitido por un Contador Público registrado, siempre que éste no dé origen a la presentación de declaraciones complementarias por dictamen, toda vez que en caso contrario se estará a lo dispuesto en las fracciones I y II de este artículo.
 
 *ADICIONADO, G. O. 31 DE DICIEMBRE DE 2013*
 
 El plazo a que se refiere este artículo será de diez años cuando el contribuyente omita realizar alguno de los siguientes actos:
 
-Inscribirse ante la autoridad fiscal en los padrones que le corresponda o no presente los avisos que modifiquen los datos registrados en éstos.
+a) Inscribirse ante la autoridad fiscal en los padrones que le corresponda o no presente los avisos que modifiquen los datos registrados en éstos.
 
-Presentar declaraciones en los términos que disponga este Código.
+b) Presentar declaraciones en los términos que disponga este Código.
 
 En este caso, el plazo será de cinco años si el contribuyente presenta en forma espontánea y sin que haya sido requerida la declaración omitida. No podrá ser sumado el tiempo transcurrido desde la fecha en la que debió ser presentada con el que trascurra posterior a su presentación.
 
@@ -2439,15 +2439,15 @@ Las copias, impresiones o reproducciones que deriven del microfilm, disco óptic
 
 Los actos administrativos que deben ser notificados deberán contener por lo menos los siguientes requisitos:
 
-Constar por escrito;
+I. Constar por escrito;
 
-Señalar la autoridad que lo emite;
+II. Señalar la autoridad que lo emite;
 
-Estar fundado y motivado y expresar la resolución, causa, objeto o propósito de que se trate, y
+III. Estar fundado y motivado y expresar la resolución, causa, objeto o propósito de que se trate, y
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2021*
 
-Ostentar la firma autógrafa o firma electrónica avanzada del servidor público competente que lo emite y, en su caso, el nombre o nombres de las personas a las que vaya dirigido. Cuando se ignore el nombre de la persona a la que va dirigido, se señalarán los datos suficientes que permitan su identificación. En el caso de actos administrativos que consten en documentos digitales, deberán contener la firma electrónica avanzada, la cual produce los mismos efectos jurídicos que la firma autógrafa.
+IV. Ostentar la firma autógrafa o firma electrónica avanzada del servidor público competente que lo emite y, en su caso, el nombre o nombres de las personas a las que vaya dirigido. Cuando se ignore el nombre de la persona a la que va dirigido, se señalarán los datos suficientes que permitan su identificación. En el caso de actos administrativos que consten en documentos digitales, deberán contener la firma electrónica avanzada, la cual produce los mismos efectos jurídicos que la firma autógrafa.
 
 *ADICIONADO, G. O. 31 DE DICIEMBRE DE 2013*
 
@@ -2475,51 +2475,51 @@ El personal oficial que intervenga en los diversos trámites relativos a la apli
 
 Las autoridades fiscales a efecto de proteger, respetar, garantizar y promover los derechos humanos de los contribuyentes, así como para el debido cumplimiento de sus facultades, les proporcionarán asistencia gratuita y además procurarán:
 
-Explicar las disposiciones fiscales utilizando en lo posible un lenguaje llano alejado de tecnicismos y en los casos en que sean de naturaleza compleja, elaborar y distribuir folletos a los contribuyentes;
+I. Explicar las disposiciones fiscales utilizando en lo posible un lenguaje llano alejado de tecnicismos y en los casos en que sean de naturaleza compleja, elaborar y distribuir folletos a los contribuyentes;
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2015*
 
-Brindar la asistencia necesaria a todos los contribuyentes y en especial a aquellos que no sepan leer ni escribir, hablen alguna lengua indígena, sean personas con discapacidad o adultos mayores;
+II. Brindar la asistencia necesaria a todos los contribuyentes y en especial a aquellos que no sepan leer ni escribir, hablen alguna lengua indígena, sean personas con discapacidad o adultos mayores;
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Mantener oficinas en diversos lugares de la Ciudad de México que se ocuparán de orientar y auxiliar a los contribuyentes en el cumplimiento de sus obligaciones;
+III. Mantener oficinas en diversos lugares de la Ciudad de México que se ocuparán de orientar y auxiliar a los contribuyentes en el cumplimiento de sus obligaciones;
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2015*
 
-Elaborar los formularios de declaración, manifestación o avisos, en forma que puedan ser llenados fácilmente por los contribuyentes y distribuirlos con oportunidad, e informar de las fechas y lugares de presentación de los que se consideren de mayor importancia;
+IV. Elaborar los formularios de declaración, manifestación o avisos, en forma que puedan ser llenados fácilmente por los contribuyentes y distribuirlos con oportunidad, e informar de las fechas y lugares de presentación de los que se consideren de mayor importancia;
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2015*
 
-Señalar en forma precisa en los requerimientos mediante los cuales se exija a los contribuyentes la presentación de declaraciones, manifestaciones, avisos y demás documentos a que estén obligados, cuál es el documento cuya presentación se exige;
+V. Señalar en forma precisa en los requerimientos mediante los cuales se exija a los contribuyentes la presentación de declaraciones, manifestaciones, avisos y demás documentos a que estén obligados, cuál es el documento cuya presentación se exige;
 
-Difundir entre los contribuyentes los derechos y medios de defensa que se pueden hacer valer contra las resoluciones de las autoridades fiscales. Para este efecto establecerán una carta de los derechos del contribuyente;
+VI. Difundir entre los contribuyentes los derechos y medios de defensa que se pueden hacer valer contra las resoluciones de las autoridades fiscales. Para este efecto establecerán una carta de los derechos del contribuyente;
 
-Efectuar reuniones de información con los contribuyentes, especialmente cuando se modifiquen las disposiciones fiscales;
+VII. Efectuar reuniones de información con los contribuyentes, especialmente cuando se modifiquen las disposiciones fiscales;
 
-Publicar anualmente las resoluciones dictadas por las autoridades fiscales que establezcan disposiciones de carácter general, agrupándolas de manera que faciliten su conocimiento por parte de los contribuyentes; se podrán publicar aisladamente aquellas disposiciones cuyos efectos se limitan a períodos inferiores a un año;
+VIII. Publicar anualmente las resoluciones dictadas por las autoridades fiscales que establezcan disposiciones de carácter general, agrupándolas de manera que faciliten su conocimiento por parte de los contribuyentes; se podrán publicar aisladamente aquellas disposiciones cuyos efectos se limitan a períodos inferiores a un año;
 
-Proporcionar información completa y confiable sobre los trámites, requisitos y plazos, para las instancias o peticiones que formulen los contribuyentes, para lo cual emitirán el Manual de Trámites y Servicios al Contribuyente, y
+IX. Proporcionar información completa y confiable sobre los trámites, requisitos y plazos, para las instancias o peticiones que formulen los contribuyentes, para lo cual emitirán el Manual de Trámites y Servicios al Contribuyente, y
 
-Proporcionar información de adeudos fiscales.
+X. Proporcionar información de adeudos fiscales.
 
 ###### Artículo 104.
 
 La Secretaría promoverá la colaboración de las organizaciones, de los particulares y de los colegios de profesionistas con las autoridades fiscales. Para tal efecto podrá:
 
-Solicitar o considerar sugerencias, en materia fiscal, sobre la adición o modificación de disposiciones reglamentarias o sobre proyectos de normas legales o de sus reformas;
+I. Solicitar o considerar sugerencias, en materia fiscal, sobre la adición o modificación de disposiciones reglamentarias o sobre proyectos de normas legales o de sus reformas;
 
-Analizar las observaciones que se le presenten, para que en su caso, se formulen instrucciones de carácter general que la Secretaría dicte a sus dependencias para la aplicación de las disposiciones fiscales;
+II. Analizar las observaciones que se le presenten, para que en su caso, se formulen instrucciones de carácter general que la Secretaría dicte a sus dependencias para la aplicación de las disposiciones fiscales;
 
-Solicitar de las organizaciones respectivas, estudios técnicos que faciliten el conocimiento de cada rama de la actividad económica, para su mejor tratamiento fiscal;
+III. Solicitar de las organizaciones respectivas, estudios técnicos que faciliten el conocimiento de cada rama de la actividad económica, para su mejor tratamiento fiscal;
 
-Recabar observaciones para la aprobación de formas e instructivos para el cumplimiento de las disposiciones fiscales;
+IV. Recabar observaciones para la aprobación de formas e instructivos para el cumplimiento de las disposiciones fiscales;
 
-Celebrar reuniones o audiencias periódicas con dichas organizaciones para tratar problemas de carácter general que afecten a los contribuyentes o a la administración fiscal y para buscar su solución;
+V. Celebrar reuniones o audiencias periódicas con dichas organizaciones para tratar problemas de carácter general que afecten a los contribuyentes o a la administración fiscal y para buscar su solución;
 
-Coordinar sus actividades con las organizaciones mencionadas para divulgar las normas sobre deberes fiscales y para la mejor orientación de los contribuyentes, y
+VI. Coordinar sus actividades con las organizaciones mencionadas para divulgar las normas sobre deberes fiscales y para la mejor orientación de los contribuyentes, y
 
-Realizar las demás actividades conducentes al logro de los fines señalados en este artículo.
+VII. Realizar las demás actividades conducentes al logro de los fines señalados en este artículo.
 
 Para lograr lo anterior, las autoridades fiscales podrán promover que las organizaciones de los particulares y los colegios de profesionistas, designen delegados ante las mismas, para que se reúnan cada dos meses con el fin de que se resuelva la problemática operativa e inmediata que se presente en el cumplimiento de las obligaciones fiscales.
 
@@ -2543,17 +2543,17 @@ No se considerará que las autoridades fiscales inician el ejercicio de sus facu
 
 Tratándose de créditos fiscales determinados por las autoridades fiscales, la persona titular de la Secretaría o de la Procuraduría Fiscal, deberán disminuir el monto del crédito fiscal, cuando medie petición del contribuyente, y opere indistintamente alguno de los siguientes supuestos:
 
-El adeudo fiscal sea exorbitante, ruinoso, confiscatorio o excesivo;
+I. El adeudo fiscal sea exorbitante, ruinoso, confiscatorio o excesivo;
 
-El crédito fiscal derive por causas no imputables directamente al contribuyente;
+II. El crédito fiscal derive por causas no imputables directamente al contribuyente;
 
-El contribuyente haya presentado dictamen de cumplimiento de obligaciones fiscales;
+III. El contribuyente haya presentado dictamen de cumplimiento de obligaciones fiscales;
 
-Cuando el crédito fiscal se haya incrementado por muerte del sujeto pasivo de la relación jurídica tributaria, o bien, por errores o dilación de las autoridades fiscales;
+IV. Cuando el crédito fiscal se haya incrementado por muerte del sujeto pasivo de la relación jurídica tributaria, o bien, por errores o dilación de las autoridades fiscales;
 
-Cuando el pago del crédito fiscal, implique la regularización de la propiedad inmobiliaria del contribuyente, y
+V. Cuando el pago del crédito fiscal, implique la regularización de la propiedad inmobiliaria del contribuyente, y
 
-Cuando el contribuyente realice actividades de beneficio social, y no tenga derecho a alguna reducción de las contempladas en este Código.
+VI. Cuando el contribuyente realice actividades de beneficio social, y no tenga derecho a alguna reducción de las contempladas en este Código.
 
 Lo previsto en este artículo no constituye instancia, ni interrumpe ni suspende los plazos para que los particulares puedan interponer los medios de defensa. Las resoluciones que se emitan por la autoridad fiscal no podrán ser impugnadas por los contribuyentes.
 
@@ -2573,17 +2573,17 @@ Las autoridades fiscales no estarán obligadas a contestar consultas cuando haya
 
 Los servidores públicos fiscales que estén debidamente facultados, podrán:
 
-Dar a conocer a las diversas dependencias de la Administración Pública de la Ciudad de México el criterio que deberán seguir en cuanto a la aplicación de las disposiciones fiscales, sin que por ello nazcan obligaciones para los particulares y únicamente derivarán derechos cuando se publiquen en la Gaceta Oficial de la Ciudad de México.
+I. Dar a conocer a las diversas dependencias de la Administración Pública de la Ciudad de México el criterio que deberán seguir en cuanto a la aplicación de las disposiciones fiscales, sin que por ello nazcan obligaciones para los particulares y únicamente derivarán derechos cuando se publiquen en la Gaceta Oficial de la Ciudad de México.
 
-Dar a conocer a los contribuyentes, a través de la Gaceta Oficial, los criterios de carácter interno que emitan para el debido cumplimiento de las disposiciones fiscales, salvo aquéllos que, a juicio de la propia autoridad, tengan el carácter de confidenciales.
+II. Dar a conocer a los contribuyentes, a través de la Gaceta Oficial, los criterios de carácter interno que emitan para el debido cumplimiento de las disposiciones fiscales, salvo aquéllos que, a juicio de la propia autoridad, tengan el carácter de confidenciales.
 
-Dar a conocer en forma periódica, mediante publicación en la Gaceta Oficial de la Ciudad de México, los criterios no vinculativos de las disposiciones fiscales para el mejor cumplimiento de sus facultades.
+III. Dar a conocer en forma periódica, mediante publicación en la Gaceta Oficial de la Ciudad de México, los criterios no vinculativos de las disposiciones fiscales para el mejor cumplimiento de sus facultades.
 
-Establecer facilidades administrativas mediante reglas de carácter general, para el debido cumplimiento de obligaciones fiscales.
+IV. Establecer facilidades administrativas mediante reglas de carácter general, para el debido cumplimiento de obligaciones fiscales.
 
 *ADICIONADA, G.O. 27 DE DICIEMBRE DE 2024*
 
-Publicar anualmente las resoluciones dictadas por las autoridades fiscales que establezcan disposiciones de carácter general agrupándolas de manera que faciliten su conocimiento por parte de los contribuyentes; se podrán publicar aisladamente aquellas disposiciones cuyos efectos se limitan a periodos inferiores a un año. Las resoluciones que se emitan conforme a esta fracción y que se refieran a sujeto, objeto, base, tasa o tarifa, no generarán obligaciones o cargas adicionales a las establecidas en las propias leyes fiscales.
+V. Publicar anualmente las resoluciones dictadas por las autoridades fiscales que establezcan disposiciones de carácter general agrupándolas de manera que faciliten su conocimiento por parte de los contribuyentes; se podrán publicar aisladamente aquellas disposiciones cuyos efectos se limitan a periodos inferiores a un año. Las resoluciones que se emitan conforme a esta fracción y que se refieran a sujeto, objeto, base, tasa o tarifa, no generarán obligaciones o cargas adicionales a las establecidas en las propias leyes fiscales.
 
 ###### Artículo 109.
 
@@ -2731,7 +2731,7 @@ Para los efectos de este capítulo, se entiende por adquisición, la que derive 
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 31 DE DICIEMBRE DE 2017*
 
-Todo acto por el que se transmita la propiedad, incluyendo la donación, la que ocurra por causa de muerte y la aportación a toda clase de asociaciones o sociedades, a excepción de las que se realicen al constituir o liquidar la sociedad conyugal, por la parte que no se adquiera en demasía, siempre que sean inmuebles propiedad de los cónyuges;
+I. Todo acto por el que se transmita la propiedad, incluyendo la donación, la que ocurra por causa de muerte y la aportación a toda clase de asociaciones o sociedades, a excepción de las que se realicen al constituir o liquidar la sociedad conyugal, por la parte que no se adquiera en demasía, siempre que sean inmuebles propiedad de los cónyuges;
 
 *REFORMADO, G.O. 28 DE DICIEMBRE DE 2016*
 
@@ -2751,33 +2751,33 @@ Se aplicará una tasa de 0% del Impuesto establecido en este Capítulo en caso d
 
 3.- La adjudicación del bien inmueble de que se trate sea a favor del cónyuge, concubino, descendientes y/o ascendientes en primer grado.
 
-La compraventa en la que el vendedor se reserve el dominio, aun cuando la transferencia de ésta opere con posterioridad;
+II. La compraventa en la que el vendedor se reserve el dominio, aun cuando la transferencia de ésta opere con posterioridad;
 
-La promesa de adquirir, cuando el futuro comprador entre en posesión de los bienes o el futuro vendedor reciba el precio de la venta o parte de él, antes de que se celebre el contrato prometido o cuando se pacte alguna de estas circunstancias;
+III. La promesa de adquirir, cuando el futuro comprador entre en posesión de los bienes o el futuro vendedor reciba el precio de la venta o parte de él, antes de que se celebre el contrato prometido o cuando se pacte alguna de estas circunstancias;
 
-La cesión de derechos del comprador o del futuro comprador, en los casos de las fracciones II y III que anteceden, respectivamente;
+IV. La cesión de derechos del comprador o del futuro comprador, en los casos de las fracciones II y III que anteceden, respectivamente;
 
-Fusión y escisión de sociedades;
+V. Fusión y escisión de sociedades;
 
-La dación en pago y la liquidación, reducción de capital, pago en especie de remanentes, utilidades o dividendos de asociaciones o sociedades civiles o mercantiles;
+VI. La dación en pago y la liquidación, reducción de capital, pago en especie de remanentes, utilidades o dividendos de asociaciones o sociedades civiles o mercantiles;
 
-Transmisión de usufructo o de la nuda propiedad, así como la extinción del usufructo, salvo que el mismo se extinga por muerte del usufructuario, independientemente de que el usufructo se haya constituido por tiempo determinado o como vitalicio;
+VII. Transmisión de usufructo o de la nuda propiedad, así como la extinción del usufructo, salvo que el mismo se extinga por muerte del usufructuario, independientemente de que el usufructo se haya constituido por tiempo determinado o como vitalicio;
 
-Prescripción positiva e información de dominio judicial o administrativa; salvo que el adquirente ya hubiera pagado el Impuesto sobre Adquisición de Inmuebles causado por la celebración del contrato base de la acción, previamente al ejercicio de la acción judicial en cuestión;
+VIII. Prescripción positiva e información de dominio judicial o administrativa; salvo que el adquirente ya hubiera pagado el Impuesto sobre Adquisición de Inmuebles causado por la celebración del contrato base de la acción, previamente al ejercicio de la acción judicial en cuestión;
 
-La cesión de derechos del heredero, legatario o copropietario, en la parte relativa y en proporción a los inmuebles.
+IX. La cesión de derechos del heredero, legatario o copropietario, en la parte relativa y en proporción a los inmuebles.
 
 Se asimila a la cesión de derechos la renuncia o repudio de la herencia o legado efectuados después de la aceptación de herencia o de la declaratoria de herederos o legatarios;
 
-Actos que se realicen a través de fideicomiso, así como la cesión de derechos en el mismo, en los siguientes supuestos:
+X. Actos que se realicen a través de fideicomiso, así como la cesión de derechos en el mismo, en los siguientes supuestos:
 
-En el acto en el que el fideicomitente designa o se obliga a designar fideicomisario diverso de él, y siempre que no tenga derecho a readquirir del fiduciario los bienes;
+a). En el acto en el que el fideicomitente designa o se obliga a designar fideicomisario diverso de él, y siempre que no tenga derecho a readquirir del fiduciario los bienes;
 
-En el acto en el que el fideicomitente pierda el derecho a readquirir los bienes del fiduciario, si se hubiera reservado tal derecho;
+b). En el acto en el que el fideicomitente pierda el derecho a readquirir los bienes del fiduciario, si se hubiera reservado tal derecho;
 
 Cuando el fideicomitente reciba certificados de participación por los bienes que afecte en fideicomiso, se considerarán enajenados esos bienes al momento en que el fideicomitente reciba los certificados, salvo que se trate de acciones.
 
-En el acto en el que el fideicomitente ceda los derechos que tenga sobre los bienes afectos al fideicomiso, si entre éstos se incluye el de que dichos bienes se transmitan a su favor;
+c). En el acto en el que el fideicomitente ceda los derechos que tenga sobre los bienes afectos al fideicomiso, si entre éstos se incluye el de que dichos bienes se transmitan a su favor;
 
 Cuando se emitan certificados de participación por los bienes afectos al fideicomiso y se coloquen entre el gran público inversionista, no se considerarán enajenados dichos bienes al enajenarse esos certificados, salvo que estos les den a sus tenedores derechos de aprovechamiento directo de esos bienes, o se trate de acciones. La enajenación de los certificados de participación se considerará como una enajenación de títulos de crédito que no representan la propiedad de bienes y tendrán las consecuencias fiscales que establecen las Leyes fiscales para la enajenación de tales títulos.
 
@@ -2785,29 +2785,29 @@ Cuando se emitan certificados de participación por los bienes afectos al fideic
 
 Sin perjuicio de lo anterior, cuando el fideicomitente reciba certificados de participación por los bienes que afecte en fideicomiso y cuando se emitan certificados de participación por los bienes afectos al fideicomiso y se coloquen entre el gran público inversionista se considerarán enajenados esos bienes al momento en que el fideicomiso enajene los bienes aportados.
 
-En el acto en el que el fideicomitente transmita total o parcialmente los derechos que tenga sobre los bienes afectos al fideicomiso a otro fideicomitente, aun cuando se reserve el derecho de readquirir dichos bienes;
+d). En el acto en el que el fideicomitente transmita total o parcialmente los derechos que tenga sobre los bienes afectos al fideicomiso a otro fideicomitente, aun cuando se reserve el derecho de readquirir dichos bienes;
 
-En el acto en el que el fideicomisario designado ceda los derechos que tenga sobre los bienes afectos al fideicomiso, o dé instrucciones al fiduciario para que transmita la propiedad de los bienes a un tercero. En estos casos, se considerará que el fideicomisario adquiere los bienes en el acto de su designación y que los enajena en el momento de ceder sus derechos o de dar dichas instrucciones, y
+e). En el acto en el que el fideicomisario designado ceda los derechos que tenga sobre los bienes afectos al fideicomiso, o dé instrucciones al fiduciario para que transmita la propiedad de los bienes a un tercero. En estos casos, se considerará que el fideicomisario adquiere los bienes en el acto de su designación y que los enajena en el momento de ceder sus derechos o de dar dichas instrucciones, y
 
-En el acto en el que el fideicomitente afecte en fideicomiso un inmueble para ser destinado a un desarrollo inmobiliario, para transmitirlo todo o en partes a terceros, o con la finalidad de recibir alguna contraprestación, no obstante que se haya reservado el derecho de readquirir;
+f). En el acto en el que el fideicomitente afecte en fideicomiso un inmueble para ser destinado a un desarrollo inmobiliario, para transmitirlo todo o en partes a terceros, o con la finalidad de recibir alguna contraprestación, no obstante que se haya reservado el derecho de readquirir;
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-La disolución de la copropiedad por la parte que se adquiera en demasía del porciento que le correspondía al copropietario, tomando como base los valores a que se refiere el artículo 116 de este Código;
+XI. La disolución de la copropiedad por la parte que se adquiera en demasía del porciento que le correspondía al copropietario, tomando como base los valores a que se refiere el artículo 116 de este Código;
 
-La cesión de derechos en los contratos de arrendamiento financiero, así como la adquisición de los bienes materia del mismo que se efectúe por persona distinta del arrendatario, y
+XII. La cesión de derechos en los contratos de arrendamiento financiero, así como la adquisición de los bienes materia del mismo que se efectúe por persona distinta del arrendatario, y
 
-La adjudicación judicial o administrativa y la cesión de dichos derechos.
+XIII. La adjudicación judicial o administrativa y la cesión de dichos derechos.
 
 ###### Artículo 116.
 
 El valor del inmueble que se considerará para efectos del artículo 113 de este Código, será el que resulte más alto entre:
 
-El valor de adquisición;
+I. El valor de adquisición;
 
-El valor catastral determinado con la aplicación de los valores unitarios a que se refiere el artículo 129 de este Código, o
+II. El valor catastral determinado con la aplicación de los valores unitarios a que se refiere el artículo 129 de este Código, o
 
-El valor comercial que resulte del avalúo practicado por la autoridad fiscal o por personas registradas o autorizadas por la misma.
+III. El valor comercial que resulte del avalúo practicado por la autoridad fiscal o por personas registradas o autorizadas por la misma.
 
 Tratándose de adquisiciones de inmuebles en proceso de construcción, los valores catastral y de avalúo, se determinarán de acuerdo a las características estructurales y arquitectónicas del proyecto respectivo.
 
@@ -2847,23 +2847,23 @@ En caso de que dichas personas, practiquen avalúos sin ajustarse a lo estableci
 
 El pago del impuesto deberá hacerse mediante declaración, a través de la forma oficial autorizada, que se presentará dentro de los 15 días siguientes a aquél en que se realicen cualquiera de los supuestos que a continuación se señalan:
 
-Cuando se adquiera el usufructo o la nuda propiedad. En el caso de cualquier usufructo, que se haya constituido por tiempo determinado o como vitalicio, cuando se extinga por cualquier causa distinta de la muerte del usufructuario;
+I. Cuando se adquiera el usufructo o la nuda propiedad. En el caso de cualquier usufructo, que se haya constituido por tiempo determinado o como vitalicio, cuando se extinga por cualquier causa distinta de la muerte del usufructuario;
 
-Cuando se adjudiquen los bienes de la sucesión, así como al cederse los derechos hereditarios o al enajenarse bienes por la sucesión. En estos dos últimos casos, el impuesto se causará en el momento en que se realice la cesión o la enajenación, independientemente del que se cause por el cesionario o por el adquirente; asimismo, en los casos de formalización de adquisiciones en las que el enajenante falleciere sin que se hubiere pagado el impuesto correspondiente, se deberán pagar tanto el impuesto por la adquisición por herencia o legado, como el del acto que se formalice;
+II. Cuando se adjudiquen los bienes de la sucesión, así como al cederse los derechos hereditarios o al enajenarse bienes por la sucesión. En estos dos últimos casos, el impuesto se causará en el momento en que se realice la cesión o la enajenación, independientemente del que se cause por el cesionario o por el adquirente; asimismo, en los casos de formalización de adquisiciones en las que el enajenante falleciere sin que se hubiere pagado el impuesto correspondiente, se deberán pagar tanto el impuesto por la adquisición por herencia o legado, como el del acto que se formalice;
 
-Cuando se realicen los supuestos de enajenación a través de fideicomiso;
+III. Cuando se realicen los supuestos de enajenación a través de fideicomiso;
 
-A la fecha en que cause ejecutoria la sentencia de la prescripción positiva, a la de la resolución correspondiente, en el caso de información de dominio judicial o administrativa, y a la de la formalización en escritura pública, tratándose de la adjudicación judicial o administrativa y a la fecha de la cesión de dichos derechos;
+IV. A la fecha en que cause ejecutoria la sentencia de la prescripción positiva, a la de la resolución correspondiente, en el caso de información de dominio judicial o administrativa, y a la de la formalización en escritura pública, tratándose de la adjudicación judicial o administrativa y a la fecha de la cesión de dichos derechos;
 
-En los contratos de compraventa con reserva de dominio y promesa de venta, cuando se celebre el contrato respectivo;
+V. En los contratos de compraventa con reserva de dominio y promesa de venta, cuando se celebre el contrato respectivo;
 
-En los contratos de arrendamiento financiero, cuando se cedan los derechos respectivos o la adquisición de los bienes materia del mismo la realice una persona distinta del arrendatario;
+VI. En los contratos de arrendamiento financiero, cuando se cedan los derechos respectivos o la adquisición de los bienes materia del mismo la realice una persona distinta del arrendatario;
 
-Cuando se formalice en escritura pública la transmisión de propiedad de inmuebles, con motivo de la aportación a toda clase de asociaciones o sociedades, de la fusión o escisión de sociedades, de la dación en pago y liquidación, reducción de capital, pago en especie de remanentes, utilidades o dividendos de asociaciones o sociedades civiles o mercantiles, y
+VII. Cuando se formalice en escritura pública la transmisión de propiedad de inmuebles, con motivo de la aportación a toda clase de asociaciones o sociedades, de la fusión o escisión de sociedades, de la dación en pago y liquidación, reducción de capital, pago en especie de remanentes, utilidades o dividendos de asociaciones o sociedades civiles o mercantiles, y
 
 *REFORMADA, G. O. 31 DE DICIEMBRE DE 2013*
 
-En los casos no previstos en las fracciones anteriores, cuando los actos de que se trate se eleven a escritura pública o en actos que no se eleven a escritura pública cuando se inscriban en el Registro Público, o si se trata de documentos privados, cuando se adquiera el dominio del bien conforme a las leyes, atendiendo a la fecha inicial de la escritura cuando esta última exista.
+VIII. En los casos no previstos en las fracciones anteriores, cuando los actos de que se trate se eleven a escritura pública o en actos que no se eleven a escritura pública cuando se inscriban en el Registro Público, o si se trata de documentos privados, cuando se adquiera el dominio del bien conforme a las leyes, atendiendo a la fecha inicial de la escritura cuando esta última exista.
 
 El contribuyente podrá pagar el impuesto por anticipado.
 
@@ -2997,7 +2997,7 @@ Las autoridades fiscales deberán generar y proporcionar al Congreso antes del 3
 
 El Impuesto Predial se calculará por períodos bimestrales, aplicando al valor catastral la tarifa a que se refiere este artículo:
 
-TARIFA.
+I. TARIFA.
 
 *REFORMADA EN SUS CUOTAS, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -3051,9 +3051,9 @@ P \$35,629,332.12 En adelante \$87,939.33 0.30909
 
 En el caso de que los inmuebles tengan un valor inferior a la cuota fija correspondiente al rango A, sólo se pagará el porcentaje a aplicar sobre el excedente del límite inferior correspondiente a dicho rango.
 
-(DEROGADA, G.O. 23 DE DICIEMBRE DE 2019)
+II. (DEROGADA, G.O. 23 DE DICIEMBRE DE 2019)
 
-Tratándose de los inmuebles que a continuación se mencionan, los contribuyentes tendrán derecho a una reducción del impuesto a su cargo:
+III. Tratándose de los inmuebles que a continuación se mencionan, los contribuyentes tendrán derecho a una reducción del impuesto a su cargo:
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2013*
 
@@ -3071,9 +3071,9 @@ Tratándose de los inmuebles que a continuación se mencionan, los contribuyente
 
 En inmuebles de uso mixto, para la aplicación de la reducción prevista en la fracción III de este artículo, se estará a lo siguiente:
 
-Presentar el certificado provisional de restauración o, en su caso, la prórroga del mismo, emitidos por la Secretaría de Desarrollo Urbano y Vivienda; y
+a) Presentar el certificado provisional de restauración o, en su caso, la prórroga del mismo, emitidos por la Secretaría de Desarrollo Urbano y Vivienda; y
 
-(DEROGADO, G.O. 23 DE DICIEMBRE DE 2019)
+b) (DEROGADO, G.O. 23 DE DICIEMBRE DE 2019)
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2012*
 
@@ -3145,19 +3145,19 @@ No se pagará el Impuesto Predial por los siguientes inmuebles:
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Los del dominio público de la Ciudad de México;
+I. Los del dominio público de la Ciudad de México;
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Los de propiedad de organismos descentralizados de la Administración Pública de la Ciudad de México, utilizados en las actividades específicas que tengan encomendadas conforme a sus respectivos objetos, exceptuando aquellos que sean utilizados por dichos organismos o por particulares bajo cualquier título, para fines administrativos o propósitos distintos a los de su objeto;
+II. Los de propiedad de organismos descentralizados de la Administración Pública de la Ciudad de México, utilizados en las actividades específicas que tengan encomendadas conforme a sus respectivos objetos, exceptuando aquellos que sean utilizados por dichos organismos o por particulares bajo cualquier título, para fines administrativos o propósitos distintos a los de su objeto;
 
-Los sujetos al régimen de dominio público de la Federación, en términos de la Ley General de Bienes Nacionales;
+III. Los sujetos al régimen de dominio público de la Federación, en términos de la Ley General de Bienes Nacionales;
 
-Los de propiedad de representaciones Diplomáticas de Estados Extranjeros acreditadas en el Estado Mexicano, en términos de la Convención de Viena sobre Relaciones Diplomáticas y, en su caso, de la Convención de Viena sobre Relaciones Consulares, y
+IV. Los de propiedad de representaciones Diplomáticas de Estados Extranjeros acreditadas en el Estado Mexicano, en términos de la Convención de Viena sobre Relaciones Diplomáticas y, en su caso, de la Convención de Viena sobre Relaciones Consulares, y
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Los de propiedad de Organismos Internacionales de los que el Estado Mexicano sea parte ubicados en la Ciudad de México, siempre que exista ratificación por parte del Senado del Convenio Constitutivo correspondiente debidamente publicado en el Diario Oficial de la Federación, y que en dicho Convenio se prevea la exención de contribuciones para los países miembros.
+V. Los de propiedad de Organismos Internacionales de los que el Estado Mexicano sea parte ubicados en la Ciudad de México, siempre que exista ratificación por parte del Senado del Convenio Constitutivo correspondiente debidamente publicado en el Diario Oficial de la Federación, y que en dicho Convenio se prevea la exención de contribuciones para los países miembros.
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
@@ -3221,23 +3221,23 @@ El Impuesto sobre Espectáculos Públicos se calculará aplicando la tasa del 8%
 
 Los contribuyentes del impuesto a que se refiere este Capítulo, que organicen, exploten o patrocinen algún espectáculo público, lo pagarán mediante declaración, que presentarán a través de los medios electrónicos que establezca la Secretaría, a más tardar el día diez del mes siguiente a la realización del espectáculo público, sobre el valor de los espectáculos del mes de calendario anterior.
 
-(DEROGADA, G.O. 31 DE DICIEMBRE DE 2018)
+I. (DEROGADA, G.O. 31 DE DICIEMBRE DE 2018)
 
-(DEROGADA, G.O. 31 DE DICIEMBRE DE 2018)
+II. (DEROGADA, G.O. 31 DE DICIEMBRE DE 2018)
 
 ###### Artículo 141.
 
 Los contribuyentes del Impuesto sobre Espectáculos Públicos tendrán las siguientes obligaciones:
 
-Llevar un registro específico de las operaciones relativas a este impuesto;
+I. Llevar un registro específico de las operaciones relativas a este impuesto;
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Presentar ante la autoridad fiscal el permiso o autorización otorgado por la autoridad competente para la realización del espectáculo público o el aviso cuando así esté dispuesto en la legislación respectiva, a través de los medios que establezca la Secretaría, a más tardar tres días antes de la iniciación de sus actividades o de la realización de los espectáculos;
+II. Presentar ante la autoridad fiscal el permiso o autorización otorgado por la autoridad competente para la realización del espectáculo público o el aviso cuando así esté dispuesto en la legislación respectiva, a través de los medios que establezca la Secretaría, a más tardar tres días antes de la iniciación de sus actividades o de la realización de los espectáculos;
 
 *REFORMADO PRIMER PÁRRAFO, G.O. 30 DE DICIEMBRE DE 2015*
 
-Manifestar ante la autoridad fiscal, dentro del mismo plazo a que se refiere la fracción anterior, el aforo, clase, precio de todas las localidades, especificando la cantidad de boletos destinados a cada localidad; así como las cortesías, las fechas y horarios en que se realizarán los espectáculos, así como la información y documentación que se establezca en el formato oficial aprobado o a través de los medios electrónicos que determine la Secretaría.
+III. Manifestar ante la autoridad fiscal, dentro del mismo plazo a que se refiere la fracción anterior, el aforo, clase, precio de todas las localidades, especificando la cantidad de boletos destinados a cada localidad; así como las cortesías, las fechas y horarios en que se realizarán los espectáculos, así como la información y documentación que se establezca en el formato oficial aprobado o a través de los medios electrónicos que determine la Secretaría.
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
@@ -3245,7 +3245,7 @@ Asimismo, deberán presentar ante la autoridad fiscal, a través de la forma ofi
 
 *REFORMADO PRIMER PÁRRAFO, G.O. 22 DE DICIEMBRE DE 2014*
 
-A más tardar un día antes de la celebración del espectáculo público, manifestar los cambios que al programa se hayan realizado con posterioridad al cumplimiento de las obligaciones previstas en las fracciones II y III de este artículo.
+IV. A más tardar un día antes de la celebración del espectáculo público, manifestar los cambios que al programa se hayan realizado con posterioridad al cumplimiento de las obligaciones previstas en las fracciones II y III de este artículo.
 
 *ADICIONADO, G.O. 22 DE DICIEMBRE DE 2014*
 
@@ -3259,19 +3259,19 @@ Están obligados a registrarse y contar con la autorización correspondiente por
 
 Las personas previstas en el artículo 134, que ocupen los servicios a los que se refiere el párrafo anterior, a través de personas físicas o morales que no estén autorizadas en términos de la presente fracción, se harán acreedoras a las sanciones establecidas en el artículo 465.
 
-Presentar ante las oficinas autorizadas las declaraciones a que se refiere el artículo 140 de este Código y pagar el impuesto en los términos de este Capítulo;
+V. Presentar ante las oficinas autorizadas las declaraciones a que se refiere el artículo 140 de este Código y pagar el impuesto en los términos de este Capítulo;
 
-Los contribuyentes de este impuesto deberán presentar, con las declaraciones a que se refiere el artículo 140 de este Código, los boletos que no hayan sido vendidos, los cuales deberán tener todas sus secciones y estar adheridos a los talonarios respectivos, ya que de no ser así se considerarán como vendidos.
+VI. Los contribuyentes de este impuesto deberán presentar, con las declaraciones a que se refiere el artículo 140 de este Código, los boletos que no hayan sido vendidos, los cuales deberán tener todas sus secciones y estar adheridos a los talonarios respectivos, ya que de no ser así se considerarán como vendidos.
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
 La Secretaría podrá autorizar en forma previa, sistemas electrónicos alternos de control, para la emisión de boletos de los espectáculos públicos que se realicen en la Ciudad de México, verificando que dichos sistemas cuenten con niveles de seguridad que garanticen su confiabilidad, respecto a los boletos no vendidos, de acuerdo con el procedimiento que la misma determine mediante reglas de carácter general;
 
-(DEROGADA, G.O. 31 DE DICIEMBRE DE 2018)
+VII. (DEROGADA, G.O. 31 DE DICIEMBRE DE 2018)
 
 *ADICIONADA, G.O. 31 DE DICIEMBRE DE 2013*
 
-Colocar a la venta en taquilla, todo boleto con valor nominal de acceso al espectáculo público, por lo cual no podrá ser considerado como cortesía.
+VIII. Colocar a la venta en taquilla, todo boleto con valor nominal de acceso al espectáculo público, por lo cual no podrá ser considerado como cortesía.
 
 ###### Artículo 142.
 
@@ -3305,9 +3305,9 @@ Las Alcaldías y la Tesorería, antes del 31 de enero, llevarán a cabo concilia
 
 Están obligadas al pago del Impuesto sobre Loterías, Rifas, Sorteos y Concursos que se celebren en la Ciudad de México, las personas físicas o las morales:
 
-Que organicen loterías, rifas, sorteos, juegos con apuestas, apuestas permitidas y concursos de toda clase, aun cuando por dichos eventos no se cobre cantidad alguna que represente el derecho de participar en los mismos;
+I. Que organicen loterías, rifas, sorteos, juegos con apuestas, apuestas permitidas y concursos de toda clase, aun cuando por dichos eventos no se cobre cantidad alguna que represente el derecho de participar en los mismos;
 
-Que obtengan los premios derivados o relacionados con las actividades a que se refiere la fracción anterior, incluyendo como premios las participaciones de bolsas formadas con el importe de las inscripciones o cuotas que se distribuyan en función del resultado de las propias actividades, salvo los obtenidos de sorteos de Bonos del Ahorro Nacional y de planes de ahorro administrados por el Patronato del Ahorro Nacional.
+II. Que obtengan los premios derivados o relacionados con las actividades a que se refiere la fracción anterior, incluyendo como premios las participaciones de bolsas formadas con el importe de las inscripciones o cuotas que se distribuyan en función del resultado de las propias actividades, salvo los obtenidos de sorteos de Bonos del Ahorro Nacional y de planes de ahorro administrados por el Patronato del Ahorro Nacional.
 
 Para efectos de este Capítulo, cuando en el mismo se haga mención a los juegos con apuestas, se entenderá que incluye a las apuestas permitidas.
 
@@ -3315,7 +3315,7 @@ El pago de este impuesto no libera de la obligación de obtener los permisos o a
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Que organicen las actividades a que se refiere la fracción I de este artículo u obtenga los premios derivados de las mismas, cuando los billetes, boletos o contraseñas, sean distribuidos o vendidos en la Ciudad de México, independientemente del lugar donde se realice el evento.
+III. Que organicen las actividades a que se refiere la fracción I de este artículo u obtenga los premios derivados de las mismas, cuando los billetes, boletos o contraseñas, sean distribuidos o vendidos en la Ciudad de México, independientemente del lugar donde se realice el evento.
 
 ###### Artículo 146.
 
@@ -3359,43 +3359,43 @@ Los contribuyentes a que se refiere el artículo 147 de este Código, tendrán l
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2015*
 
-Efectuar pagos provisionales mensuales mediante declaración a más tardar el día 20 de cada mes, por los ingresos obtenidos en el mes inmediato anterior;
+I. Efectuar pagos provisionales mensuales mediante declaración a más tardar el día 20 de cada mes, por los ingresos obtenidos en el mes inmediato anterior;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 31 DE DICIEMBRE DE 2018*
 
-Presentar una declaración, en la forma oficial aprobada, del ejercicio ante las oficinas autorizadas o a través de los medios que establezca la Secretaría, dentro de los tres meses siguientes al cierre del ejercicio, una vez deducidos los pagos provisionales mensuales en aquellos casos en los que se esté obligado a presentarlos;
+II. Presentar una declaración, en la forma oficial aprobada, del ejercicio ante las oficinas autorizadas o a través de los medios que establezca la Secretaría, dentro de los tres meses siguientes al cierre del ejercicio, una vez deducidos los pagos provisionales mensuales en aquellos casos en los que se esté obligado a presentarlos;
 
 *ADICIONADO, G.O. 30 DE DICIEMBRE DE 2015*
 
 Tratándose de los casos establecidos en el artículo 147, segundo párrafo, de este Código, deberán presentar una declaración en la forma oficial aprobada, ante las oficinas autorizadas o a través de medios electrónicos, a más tardar el día 20 del mes siguiente al inicio del evento.
 
-Llevar contabilidad en registro específico de las operaciones relativas a este impuesto;
+III. Llevar contabilidad en registro específico de las operaciones relativas a este impuesto;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Retener el impuesto que corresponda a los premios obtenidos y enterarlo el día 20 del mes siguiente a la retención del mismo, mediante declaración provisional, en aquellos casos que proceda, o declaración única, mediante formato oficial aprobado o a través de los medios que establezca la Secretaría;
+IV. Retener el impuesto que corresponda a los premios obtenidos y enterarlo el día 20 del mes siguiente a la retención del mismo, mediante declaración provisional, en aquellos casos que proceda, o declaración única, mediante formato oficial aprobado o a través de los medios que establezca la Secretaría;
 
-Proporcionar constancia de retención del impuesto a la persona que obtenga el premio;
+V. Proporcionar constancia de retención del impuesto a la persona que obtenga el premio;
 
-Proporcionar constancia de ingreso por los premios por los que no se está obligado al pago del impuesto en los términos de este Capítulo;
-
-*REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
-
-Presentar ante la autoridad fiscal, a través de los medios que establezca la Secretaría, la licencia o permiso otorgado por las autoridades competentes, 3 días antes del inicio de sus actividades o de la realización del evento.
+VI. Proporcionar constancia de ingreso por los premios por los que no se está obligado al pago del impuesto en los términos de este Capítulo;
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Manifestar ante la autoridad fiscal, 3 días antes del inicio de la vigencia de sus actividades de promoción, a través de los medios que establezca la Secretaría, el tipo de evento, precio y número de los boletos, billetes o contraseñas, la fecha de realización del mismo, así como la información y documentación que se establezca en el formato oficial aprobado.
+VII. Presentar ante la autoridad fiscal, a través de los medios que establezca la Secretaría, la licencia o permiso otorgado por las autoridades competentes, 3 días antes del inicio de sus actividades o de la realización del evento.
+
+*REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
+
+VIII. Manifestar ante la autoridad fiscal, 3 días antes del inicio de la vigencia de sus actividades de promoción, a través de los medios que establezca la Secretaría, el tipo de evento, precio y número de los boletos, billetes o contraseñas, la fecha de realización del mismo, así como la información y documentación que se establezca en el formato oficial aprobado.
 
 La Secretaría podrá autorizar en forma previa, sistemas electrónicos de control para la emisión de boletos, billetes o contraseñas de los eventos de cruce de apuestas, o de loterías, rifas, sorteos y concursos que se realicen en la Ciudad de México, verificando que dichos sistemas cuenten con niveles de seguridad que garanticen su confiabilidad, de acuerdo con el procedimiento que la misma determine mediante reglas de carácter general;
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Manifestar ante la autoridad fiscal competente, a través de los medios que establezca la Secretaría, cualquier modificación de las bases para la celebración de loterías, rifas, sorteos y concursos, dentro de los 15 días siguientes a que esto ocurra; y
+IX. Manifestar ante la autoridad fiscal competente, a través de los medios que establezca la Secretaría, cualquier modificación de las bases para la celebración de loterías, rifas, sorteos y concursos, dentro de los 15 días siguientes a que esto ocurra; y
 
 *ADICIONADA, G.O. 30 DE DICIEMBRE DE 2015*
 
-Realizar la inscripción al padrón de contribuyentes del Impuesto sobre Loterías, Rifas, Sorteos y Concursos.
+X. Realizar la inscripción al padrón de contribuyentes del Impuesto sobre Loterías, Rifas, Sorteos y Concursos.
 
 ###### Artículo 153.
 
@@ -3423,11 +3423,11 @@ Las personas que celebren loterías, rifas, sorteos, juegos con apuestas y concu
 
 Están obligados al pago del Impuesto a las Erogaciones en Juegos con Apuestas y Concursos previsto en este Capítulo, las personas físicas y morales que realicen erogaciones para participar en las siguientes actividades en el territorio de la Ciudad de México:
 
-Juegos y concursos con cruce de apuestas, independientemente del nombre con el que se designen;
+I. Juegos y concursos con cruce de apuestas, independientemente del nombre con el que se designen;
 
-Juegos y concursos en los que el premio se obtenga por el mero azar o la destreza del participante en el uso de máquinas, independientemente que en el desarrollo de los mismos se utilicen imágenes visuales electrónicas como números, cartas, símbolos, figuras u otras similares; y
+II. Juegos y concursos en los que el premio se obtenga por el mero azar o la destreza del participante en el uso de máquinas, independientemente que en el desarrollo de los mismos se utilicen imágenes visuales electrónicas como números, cartas, símbolos, figuras u otras similares; y
 
-Juegos en los que sólo se reciban, capten, crucen o exploten apuestas.
+III. Juegos en los que sólo se reciban, capten, crucen o exploten apuestas.
 
 ###### Artículo 155 BIS 1.
 
@@ -3489,13 +3489,13 @@ Asimismo, el impuesto previsto en este Capítulo, se causará y pagará con inde
 
 El organizador, supervisor, encargado, administrador, explotador u operador del establecimiento independientemente de la denominación que reciban en el que se realicen los juegos con apuestas o concursos, además de las obligaciones establecidas en este Código y en las demás disposiciones fiscales, está obligado a:
 
-Llevar contabilidad en registro específico de las operaciones relativas a este impuesto;
+I. Llevar contabilidad en registro específico de las operaciones relativas a este impuesto;
 
-Realizar la inscripción al padrón de contribuyentes;
+II. Realizar la inscripción al padrón de contribuyentes;
 
-Recaudar y enterar el impuesto de acuerdo con lo establecido en el artículo 155 BIS 4 de este Código; y
+III. Recaudar y enterar el impuesto de acuerdo con lo establecido en el artículo 155 BIS 4 de este Código; y
 
-Expedir y entregar comprobantes que amparen el monto de cada erogación que permita participar en los juegos con apuestas y concursos, así como conservar copia del mismo.
+IV. Expedir y entregar comprobantes que amparen el monto de cada erogación que permita participar en los juegos con apuestas y concursos, así como conservar copia del mismo.
 
 ###### Artículo 155 BIS 7.
 
@@ -3503,13 +3503,13 @@ Expedir y entregar comprobantes que amparen el monto de cada erogación que perm
 
 Serán responsables solidarios del pago de este impuesto, cualquiera de las siguientes personas físicas o morales:
 
-El organizador, supervisor, encargado, administrador, explotador, patrocinador u operador del establecimiento independientemente de la denominación que reciban en el que se realicen los juegos referidos en el presente Capítulo;
+I. El organizador, supervisor, encargado, administrador, explotador, patrocinador u operador del establecimiento independientemente de la denominación que reciban en el que se realicen los juegos referidos en el presente Capítulo;
 
-Los arrendatarios o propietarios de los establecimientos en los que se realicen los juegos o concursos a que se refiere este Capítulo;
+II. Los arrendatarios o propietarios de los establecimientos en los que se realicen los juegos o concursos a que se refiere este Capítulo;
 
-Las personas físicas o morales que reciban cantidades a fin de permitir la participación en los juegos objeto del presente impuesto; y
+III. Las personas físicas o morales que reciban cantidades a fin de permitir la participación en los juegos objeto del presente impuesto; y
 
-Los propietarios o legítimos poseedores de las máquinas de juegos a que se refiere este Capítulo.
+IV. Los propietarios o legítimos poseedores de las máquinas de juegos a que se refiere este Capítulo.
 
 La Secretaría de Desarrollo Económico y las Alcaldías tendrán la obligación de proporcionar a la Tesorería de forma trimestral la información con la que cuenten sobre los establecimientos que realicen actividades relacionadas con este impuesto, a fin de mantener actualizado el padrón correspondiente y ejercer las facultades con que cuenta la autoridad fiscal.
 
@@ -3529,23 +3529,23 @@ Se encuentran obligadas al pago del Impuesto sobre Nóminas, las personas físic
 
 Para los efectos de este impuesto, se considerarán erogaciones destinadas a remunerar el trabajo personal subordinado, las siguientes:
 
-Sueldos y salarios;
+I. Sueldos y salarios;
 
-Tiempo extraordinario de trabajo;
+II. Tiempo extraordinario de trabajo;
 
-Premios, primas, bonos, estímulos e incentivos;
+III. Premios, primas, bonos, estímulos e incentivos;
 
-Compensaciones;
+IV. Compensaciones;
 
-Gratificaciones y aguinaldos;
+V. Gratificaciones y aguinaldos;
 
-Participación patronal al fondo de ahorros;
+VI. Participación patronal al fondo de ahorros;
 
-Primas de antigüedad;
+VII. Primas de antigüedad;
 
-Comisiones, y
+VIII. Comisiones, y
 
-Pagos realizados a administradores, comisarios o miembros de los consejos directivos de vigilancia o administración de sociedades y asociaciones.
+IX. Pagos realizados a administradores, comisarios o miembros de los consejos directivos de vigilancia o administración de sociedades y asociaciones.
 
 ###### Artículo 156 BIS.
 
@@ -3565,41 +3565,41 @@ La Secretaría podrá requerir a las personas físicas o morales a que se refier
 
 No se causará el Impuesto sobre Nóminas, por las erogaciones que se realicen por concepto de:
 
-Instrumentos y materiales necesarios para la ejecución del trabajo;
+I. Instrumentos y materiales necesarios para la ejecución del trabajo;
 
-Aportaciones al Sistema de Ahorro para el Retiro;
+II. Aportaciones al Sistema de Ahorro para el Retiro;
 
-Gastos funerarios;
+III. Gastos funerarios;
 
-Jubilaciones, pensiones, haberes de retiro, así como las pensiones vitalicias u otras formas de retiro; las indemnizaciones por riesgos de trabajo de acuerdo a la ley aplicable;
+IV. Jubilaciones, pensiones, haberes de retiro, así como las pensiones vitalicias u otras formas de retiro; las indemnizaciones por riesgos de trabajo de acuerdo a la ley aplicable;
 
-Aportaciones al Instituto del Fondo Nacional de la Vivienda para los Trabajadores y al Fondo de Vivienda del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado destinadas al crédito para la vivienda de sus trabajadores;
+V. Aportaciones al Instituto del Fondo Nacional de la Vivienda para los Trabajadores y al Fondo de Vivienda del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado destinadas al crédito para la vivienda de sus trabajadores;
 
-Cuotas al Instituto Mexicano del Seguro Social y al Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado;
+VI. Cuotas al Instituto Mexicano del Seguro Social y al Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado;
 
-Las aportaciones adicionales que el patrón convenga otorgar a favor de sus trabajadores por concepto de cuotas del seguro de retiro, cesantía en edad avanzada y vejez, del sistema obligatorio y las que fueren aportadas para constituir fondos de algún plan de pensiones, establecido por el patrón o derivado de contratación colectiva que voluntariamente establezca el patrón. Los planes de pensiones serán sólo los que reúnan los requisitos que establezca la Comisión Nacional del Sistema de Ahorro para el Retiro;
+VII. Las aportaciones adicionales que el patrón convenga otorgar a favor de sus trabajadores por concepto de cuotas del seguro de retiro, cesantía en edad avanzada y vejez, del sistema obligatorio y las que fueren aportadas para constituir fondos de algún plan de pensiones, establecido por el patrón o derivado de contratación colectiva que voluntariamente establezca el patrón. Los planes de pensiones serán sólo los que reúnan los requisitos que establezca la Comisión Nacional del Sistema de Ahorro para el Retiro;
 
-Gastos de representación y viáticos;
+VIII. Gastos de representación y viáticos;
 
-Alimentación, habitación y despensas onerosas;
+IX. Alimentación, habitación y despensas onerosas;
 
-Intereses subsidiados en créditos al personal;
+X. Intereses subsidiados en créditos al personal;
 
-Primas por seguros obligatorios por disposición de Ley, en cuya vigencia de la póliza no se otorguen préstamos a los trabajadores por parte de la aseguradora;
+XI. Primas por seguros obligatorios por disposición de Ley, en cuya vigencia de la póliza no se otorguen préstamos a los trabajadores por parte de la aseguradora;
 
-Prestaciones de previsión social regulares y permanentes que se concedan de manera general, de acuerdo con las leyes o contratos de trabajo;
-
-*REFORMADA, G.O. 26 DE DICIEMBRE DE 2023*
-
-Las participaciones en las utilidades de la empresa;
+XII. Prestaciones de previsión social regulares y permanentes que se concedan de manera general, de acuerdo con las leyes o contratos de trabajo;
 
 *REFORMADA, G.O. 26 DE DICIEMBRE DE 2023*
 
-Personas contratadas con discapacidad, y
+XIII. Las participaciones en las utilidades de la empresa;
+
+*REFORMADA, G.O. 26 DE DICIEMBRE DE 2023*
+
+XIV. Personas contratadas con discapacidad, y
 
 *ADICIONADA, G.O. 26 DE DICIEMBRE DE 2023*
 
-Remuneraciones de Personas Trabajadoras del Hogar.
+XV. Remuneraciones de Personas Trabajadoras del Hogar.
 
 Para que los conceptos mencionados en este precepto, se excluyan como integrantes de la base del Impuesto sobre Nóminas, deberán estar registrados en la contabilidad del contribuyente, si fuera el caso.
 
@@ -3655,21 +3655,21 @@ Tratándose de vehículos nuevos y usados a que se refiere el presente Capítulo
 
 Son responsables solidarios del pago del impuesto:
 
-Quienes por cualquier título, adquieran la propiedad, tenencia o uso del vehículo, hasta por el monto del impuesto que, en su caso, existiera;
+I. Quienes por cualquier título, adquieran la propiedad, tenencia o uso del vehículo, hasta por el monto del impuesto que, en su caso, existiera;
 
 *REFORMADA, G.O. 23 DE DICIEMBRE DE 2019*
 
-Quienes reciban en consignación o comisión, para su enajenación, los vehículos a que se refiere este Capítulo, hasta por el monto del impuesto que se hubiese dejado de pagar;
+II. Quienes reciban en consignación o comisión, para su enajenación, los vehículos a que se refiere este Capítulo, hasta por el monto del impuesto que se hubiese dejado de pagar;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 21 DE DICIEMBRE DE 2020*
 
-Los servidores públicos que en ejercicio de sus funciones, autoricen altas, bajas, cambio de placas o cambio de propietario, sin cerciorarse del pago de las contribuciones que correspondan y que sean exigibles, o los ejercicios que tenga obligación de pagar de acuerdo a la fecha de alta en la Ciudad de México.
+III. Los servidores públicos que en ejercicio de sus funciones, autoricen altas, bajas, cambio de placas o cambio de propietario, sin cerciorarse del pago de las contribuciones que correspondan y que sean exigibles, o los ejercicios que tenga obligación de pagar de acuerdo a la fecha de alta en la Ciudad de México.
 
 *ADICIONADO, G.O. 21 DE DICIEMBRE DE 2020*
 
 Para el caso de vehículos provenientes de otra entidad federativa que soliciten los trámites de alta y registro en la Ciudad de México, se deberá verificar el pago de las contribuciones correspondientes del ejercicio fiscal en que se soliciten, en términos de este Capítulo, y
 
-(DEROGADA, G.O. 30 DE DICIEMBRE DE 2021)
+IV. (DEROGADA, G.O. 30 DE DICIEMBRE DE 2021)
 
 *REFORMADO, G.O. 21 DE DICIEMBRE DE 2020*
 
@@ -3747,41 +3747,41 @@ El factor de actualización aplicable al valor de vehículo que se utiliza de ba
 
 Para los efectos de este Capítulo se considera como:
 
-Marca, las denominaciones y distintivos que los fabricantes de automóviles y camiones dan a sus vehículos para diferenciarlos de los demás.
+I. Marca, las denominaciones y distintivos que los fabricantes de automóviles y camiones dan a sus vehículos para diferenciarlos de los demás.
 
-Año Modelo, el año de fabricación o ejercicio automotriz comprendido, por el periodo entre el 1o. de octubre del año anterior y el 30 de septiembre del año que transcurra.
+II. Año Modelo, el año de fabricación o ejercicio automotriz comprendido, por el periodo entre el 1o. de octubre del año anterior y el 30 de septiembre del año que transcurra.
 
-Modelo, todas aquellas versiones de la carrocería básica con dos, tres, cuatro o cinco puertas que se deriven de una misma línea. Por carrocería básica se entenderá, el conjunto de piezas metálicas o de plástico, que configuran externamente a un vehículo y de la que derivan los diversos modelos.
+III. Modelo, todas aquellas versiones de la carrocería básica con dos, tres, cuatro o cinco puertas que se deriven de una misma línea. Por carrocería básica se entenderá, el conjunto de piezas metálicas o de plástico, que configuran externamente a un vehículo y de la que derivan los diversos modelos.
 
-Versión, cada una de las distintas presentaciones comerciales que tiene un modelo.
+IV. Versión, cada una de las distintas presentaciones comerciales que tiene un modelo.
 
-Línea:
+V. Línea:
 
-Automóviles con motor de gasolina o gas hasta de 4 cilindros.
+a). Automóviles con motor de gasolina o gas hasta de 4 cilindros.
 
 *REFORMADO, G. O. 31 DE DICIEMBRE DE 2013*
 
-Automóviles con motor de gasolina o gas de 5, 6 u 8 cilindros.
+b). Automóviles con motor de gasolina o gas de 5, 6 u 8 cilindros.
 
-Automóviles con motor diesel.
+c). Automóviles con motor diesel.
 
-Camiones con motor de gasolina, gas o diesel.
+d). Camiones con motor de gasolina, gas o diesel.
 
-Tractores no agrícolas tipo quinta rueda.
+e). Tractores no agrícolas tipo quinta rueda.
 
-Autobuses integrales.
+f). Autobuses integrales.
 
-Automóviles eléctricos.
+g). Automóviles eléctricos.
 
-Comerciantes en el ramo de vehículos, a las personas físicas o morales cuya actividad sea la importación y venta de vehículos nuevos o usados.
+VI. Comerciantes en el ramo de vehículos, a las personas físicas o morales cuya actividad sea la importación y venta de vehículos nuevos o usados.
 
-Vehículo nuevo:
+VII. Vehículo nuevo:
 
-El que se enajena por primera vez al consumidor por el fabricante, ensamblador, distribuidor o comerciantes en el ramo de vehículos;
+a). El que se enajena por primera vez al consumidor por el fabricante, ensamblador, distribuidor o comerciantes en el ramo de vehículos;
 
-El importado definitivamente al país que corresponda al año modelo posterior al de aplicación de este Capítulo, al año modelo en que se efectúe la importación, o a los nueve años modelos inmediatos anteriores al año de la importación definitiva;
+b). El importado definitivamente al país que corresponda al año modelo posterior al de aplicación de este Capítulo, al año modelo en que se efectúe la importación, o a los nueve años modelos inmediatos anteriores al año de la importación definitiva;
 
-Valor total del vehículo, el precio de enajenación del fabricante, ensamblador, distribuidor autorizado, importador, empresas comerciales con registro ante la Secretaría de Economía como empresa para importar autos usados o comerciantes en el ramo de vehículos, según sea el caso, al consumidor, incluyendo el equipo que provenga de fábrica o el que el enajenante le adicione a solicitud del consumidor, incluyendo las contribuciones que se deban pagar con motivo de la importación, a excepción del impuesto al valor agregado.
+VIII. Valor total del vehículo, el precio de enajenación del fabricante, ensamblador, distribuidor autorizado, importador, empresas comerciales con registro ante la Secretaría de Economía como empresa para importar autos usados o comerciantes en el ramo de vehículos, según sea el caso, al consumidor, incluyendo el equipo que provenga de fábrica o el que el enajenante le adicione a solicitud del consumidor, incluyendo las contribuciones que se deban pagar con motivo de la importación, a excepción del impuesto al valor agregado.
 
 *REFORMADO, G.O. 23 DE DICIEMBRE DE 2019*
 
@@ -3801,23 +3801,23 @@ Así también, tratándose de vehículos usados en los que el valor total de la 
 
 No se pagará el impuesto por la tenencia o uso de los siguientes vehículos:
 
-Los eléctricos utilizados para el transporte público de personas.
+I. Los eléctricos utilizados para el transporte público de personas.
 
-Los importados temporalmente en los términos de la legislación aduanera.
+II. Los importados temporalmente en los términos de la legislación aduanera.
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2017*
 
-Los vehículos propiedad de la Federación, las Entidades Federativas y Municipios que sean utilizados para la prestación de los servicios públicos de rescate, patrullas, transportes de limpia, pipas de agua, servicios funerarios, y las ambulancias dependientes de cualquiera de esas entidades o de instituciones de beneficencia autorizadas por las leyes de la materia y los destinados a los cuerpos de bomberos;
+III. Los vehículos propiedad de la Federación, las Entidades Federativas y Municipios que sean utilizados para la prestación de los servicios públicos de rescate, patrullas, transportes de limpia, pipas de agua, servicios funerarios, y las ambulancias dependientes de cualquiera de esas entidades o de instituciones de beneficencia autorizadas por las leyes de la materia y los destinados a los cuerpos de bomberos;
 
-Los que tengan para su venta los fabricantes, las plantas ensambladoras, sus distribuidores y los comerciantes en el ramo de vehículos, siempre que carezcan de placas de circulación.
+IV. Los que tengan para su venta los fabricantes, las plantas ensambladoras, sus distribuidores y los comerciantes en el ramo de vehículos, siempre que carezcan de placas de circulación.
 
-Las embarcaciones dedicadas al transporte mercante o a la pesca comercial.
+V. Las embarcaciones dedicadas al transporte mercante o a la pesca comercial.
 
-Los automóviles al servicio de misiones diplomáticas y consulares de carrera extranjeras y de sus agentes diplomáticos y consulares de carrera, excluyendo los cónsules generales honorarios, y vicecónsules honorarios, siempre que sea exclusivamente para uso oficial y exista reciprocidad.
+VI. Los automóviles al servicio de misiones diplomáticas y consulares de carrera extranjeras y de sus agentes diplomáticos y consulares de carrera, excluyendo los cónsules generales honorarios, y vicecónsules honorarios, siempre que sea exclusivamente para uso oficial y exista reciprocidad.
 
-Las aeronaves monomotoras de una plaza, fabricadas o adaptadas para fumigar, rociar o esparcir líquidos o sólidos, con tolva de carga, y
+VII. Las aeronaves monomotoras de una plaza, fabricadas o adaptadas para fumigar, rociar o esparcir líquidos o sólidos, con tolva de carga, y
 
-Las aeronaves con capacidad de más de 20 pasajeros, destinadas al aerotransporte al público en general.
+VIII. Las aeronaves con capacidad de más de 20 pasajeros, destinadas al aerotransporte al público en general.
 
 Cuando por cualquier motivo un vehículo deje de estar comprendido en los supuestos a que se refieren las fracciones anteriores, el tenedor o usuario del mismo deberá pagar el impuesto correspondiente dentro de los 15 días siguientes a aquel en que tenga lugar el hecho de que se trate.
 
@@ -3885,11 +3885,11 @@ Tratándose de automóviles, omnibuses, camiones y tractores no agrícolas tipo 
 
 *REFORMADA, G.O. 23 DE DICIEMBRE DE 2019*
 
-En el caso de automóviles nuevos, destinados al transporte hasta de quince pasajeros, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo una tasa del 3%.
+I. En el caso de automóviles nuevos, destinados al transporte hasta de quince pasajeros, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo una tasa del 3%.
 
 Tratándose de automóviles blindados, excepto camiones, la tasa a que se refiere esta fracción, se aplicará sobre el valor total del vehículo, sin incluir el valor del material utilizado para el blindaje. En ningún caso, el impuesto que se tenga que pagar por dichos vehículos, será mayor al que tendrían que pagarse por la versión de mayor precio de enajenación de un automóvil sin blindaje del mismo modelo y año. Cuando no exista vehículo sin blindar que corresponda al mismo modelo, año o versión del automóvil blindado, el impuesto para este último, será la cantidad que resulte de aplicar al valor total del vehículo, la tasa establecida en esta fracción, multiplicando el resultado por el factor de 0.80.
 
-Para automóviles nuevos destinados al transporte de más de quince pasajeros o efectos cuyo peso bruto vehicular sea menor a 15 toneladas y para automóviles nuevos que cuenten con placas de servicio público de transporte de pasajeros y los denominados "taxis", el impuesto será la cantidad que resulte de aplicar el 0.245% al valor total del automóvil.
+II. Para automóviles nuevos destinados al transporte de más de quince pasajeros o efectos cuyo peso bruto vehicular sea menor a 15 toneladas y para automóviles nuevos que cuenten con placas de servicio público de transporte de pasajeros y los denominados "taxis", el impuesto será la cantidad que resulte de aplicar el 0.245% al valor total del automóvil.
 
 Cuando el peso bruto vehicular sea de 15 a 35 toneladas, el impuesto se calculará multiplicando la cantidad que resulte de aplicar el 0.50% al valor total del automóvil, por el factor fiscal que resulte de dividir el peso bruto máximo vehicular expresado en toneladas, entre 30. En el caso de que el peso sea mayor de 35 toneladas se tomará como peso bruto máximo vehicular esta cantidad.
 
@@ -3973,9 +3973,9 @@ El resultado obtenido se actualizará en términos de lo dispuesto por el artíc
 
 Tratándose de automóviles de servicio particular que pasen a ser de servicio público de transporte denominados "taxis", el impuesto sobre tenencia o uso de vehículos se calculará, para el ejercicio fiscal siguiente a aquél en el que se dé esta circunstancia, conforme al siguiente procedimiento:
 
-El valor total del automóvil se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la tabla establecida en este artículo, y
+I. El valor total del automóvil se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la tabla establecida en este artículo, y
 
-La cantidad obtenida conforme a la fracción anterior se actualizará de conformidad con el artículo 161 BIS 1 de este Código; el resultado obtenido se multiplicará por 0.245%.
+II. La cantidad obtenida conforme a la fracción anterior se actualizará de conformidad con el artículo 161 BIS 1 de este Código; el resultado obtenido se multiplicará por 0.245%.
 
 Para los efectos de este artículo, los años de antigüedad se calcularán con base al número de años transcurridos a partir del año modelo que corresponda al vehículo.
 
@@ -4019,7 +4019,7 @@ Tratándose de automóviles de fabricación nacional o importados, destinados al
 
 *ADICIONADO [N. DE E. CON SU TABLA], G.O. 30 DE DICIEMBRE DE 2011*
 
-El valor total del automóvil se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la siguiente:
+a) El valor total del automóvil se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la siguiente:
 
 TABLA:
 
@@ -4045,7 +4045,7 @@ Años de antigüedad Factor de depreciación
 
 *REFORMADO, G.O. 23 DE DICIEMBRE DE 2019*
 
-La cantidad obtenida conforme al inciso anterior, se actualizará de conformidad con lo dispuesto en el artículo 161 BIS 1 de este Código; al resultado se le aplicará la tasa a que hace referencia el artículo 161 BIS 5, fracción I de este Capítulo.
+b) La cantidad obtenida conforme al inciso anterior, se actualizará de conformidad con lo dispuesto en el artículo 161 BIS 1 de este Código; al resultado se le aplicará la tasa a que hace referencia el artículo 161 BIS 5, fracción I de este Capítulo.
 
 *ADICIONADO, G.O. 30 DE DICIEMBRE DE 2011*
 
@@ -4059,7 +4059,7 @@ Para efectos de la depreciación y actualización a que se refiere este artícul
 
 Tratándose de embarcaciones, veleros, esquís acuáticos motorizados, motocicletas acuáticas y tablas de oleaje con motor, usados, el impuesto será el que resulte de aplicar el procedimiento siguiente:
 
-El valor total del vehículo de que se trate se multiplicará por el factor de depreciación de acuerdo al año modelo, de conformidad con la siguiente:
+a) El valor total del vehículo de que se trate se multiplicará por el factor de depreciación de acuerdo al año modelo, de conformidad con la siguiente:
 
 TABLA:
 
@@ -4103,7 +4103,7 @@ Años de antigüedad Factor de depreciación
 
 19 y siguientes 0.0375
 
-La cantidad obtenida conforme al inciso anterior, se actualizará de conformidad con lo dispuesto en el artículo 161 BIS 1 de este Código; al resultado se le aplicará la tasa a que hace referencia el artículo 161 BIS 8 de la misma.
+b) La cantidad obtenida conforme al inciso anterior, se actualizará de conformidad con lo dispuesto en el artículo 161 BIS 1 de este Código; al resultado se le aplicará la tasa a que hace referencia el artículo 161 BIS 8 de la misma.
 
 Para los efectos de la depreciación y actualización a que se refiere este artículo, los años de antigüedad se calcularán con base en el número de años transcurridos a partir del año modelo al que corresponda el vehículo.
 
@@ -4159,7 +4159,7 @@ Tratándose de motocicletas eléctricas, el impuesto se pagará a la tasa de 0%.
 
 Los contribuyentes que de acuerdo con el presente Capítulo, se encuentren obligados al pago del Impuesto sobre Tenencia o Uso de Vehículos, cuyo año modelo del vehículo de que se trate sea anterior a 2002, pagarán el impuesto en la fecha y forma referida en el mencionado Capítulo y lo determinarán conforme a lo siguiente:
 
-En caso de vehículos de uso particular hasta de quince pasajeros, la determinación se hará atendiendo el cilindraje del motor, conforme a lo siguiente:
+I. En caso de vehículos de uso particular hasta de quince pasajeros, la determinación se hará atendiendo el cilindraje del motor, conforme a lo siguiente:
 
 *REFORMADA EN SUS CUOTAS, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -4173,23 +4173,23 @@ De 8 o más \$1,848.00
 
 *ADICIONADA, G.O. 23 DE DICIEMBRE DE 2019) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-En el caso de vehículos importados al país, de año modelo posterior a 1964, pagarán una cuota de \$3,368.00, los demás pagarán conforme a la cuota señalada en la fracción anterior;
+II. En el caso de vehículos importados al país, de año modelo posterior a 1964, pagarán una cuota de \$3,368.00, los demás pagarán conforme a la cuota señalada en la fracción anterior;
 
 *ADICIONADA, G.O. 23 DE DICIEMBRE DE 2019) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-En caso de motocicletas, se pagará una cuota de \$618.00;
+III. En caso de motocicletas, se pagará una cuota de \$618.00;
 
 *ADICIONADA, G.O. 23 DE DICIEMBRE DE 2019) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-En el caso de vehículos destinados al transporte público de pasajeros, se pagará una cuota de \$1,539.00;
+IV. En el caso de vehículos destinados al transporte público de pasajeros, se pagará una cuota de \$1,539.00;
 
 *ADICIONADA, G.O. 23 DE DICIEMBRE DE 2019) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-En el caso de vehículos de carga con placas de carga o de servicio particular, se pagará una cuota de \$300.00 por cada tonelada o fracción de capacidad de carga o de arrastre, y
+V. En el caso de vehículos de carga con placas de carga o de servicio particular, se pagará una cuota de \$300.00 por cada tonelada o fracción de capacidad de carga o de arrastre, y
 
 *ADICIONADA CON SU TABLA, G.O. 23 DE DICIEMBRE DE 2019) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Tratándose de aeronaves, el impuesto se pagará conforme a lo siguiente:
+VI. Tratándose de aeronaves, el impuesto se pagará conforme a lo siguiente:
 
 TIPO DE VEHÍCULOS CUOTA
 
@@ -4227,11 +4227,11 @@ Están obligados al pago del Impuesto por la Prestación de Servicios de Hospeda
 
 Para los efectos de este impuesto se consideran servicios de hospedaje, la prestación de alojamiento o albergue temporal de personas a cambio de una contraprestación, dentro de los que quedan comprendidos los servicios prestados por:
 
-Establecimientos hoteleros, hostales, moteles o tiempo compartido.
+I. Establecimientos hoteleros, hostales, moteles o tiempo compartido.
 
-Áreas de pernoctación destinadas a albergues móviles, tales como campamentos, o paraderos de casas rodantes.
+II. Áreas de pernoctación destinadas a albergues móviles, tales como campamentos, o paraderos de casas rodantes.
 
-Departamentos y casas, total o parcialmente.
+III. Departamentos y casas, total o parcialmente.
 
 *ADICIONADO, G.O. 29 DE DICIEMBRE DE 2016*
 
@@ -4327,11 +4327,11 @@ Los contribuyentes del Impuesto a la Venta Final de Bebidas con Contenido Alcoh�
 
 Los contribuyentes de este impuesto, además de las obligaciones establecidas en este Código y en las demás disposiciones fiscales, tendrán las siguientes:
 
-Registrarse, para los efectos de este impuesto, ante la Secretaría, mediante aviso que será presentado en las formas o medios electrónicos, que para tal efecto autorice dicha dependencia.
+I. Registrarse, para los efectos de este impuesto, ante la Secretaría, mediante aviso que será presentado en las formas o medios electrónicos, que para tal efecto autorice dicha dependencia.
 
-Llevar un registro pormenorizado de las ventas a que se refiere el artículo 164 BIS de este Código, por cada establecimiento, local, agencia o sucursal en que se efectúen, identificando los montos de cada una de dichas operaciones y las cantidades que integran la base del impuesto.
+II. Llevar un registro pormenorizado de las ventas a que se refiere el artículo 164 BIS de este Código, por cada establecimiento, local, agencia o sucursal en que se efectúen, identificando los montos de cada una de dichas operaciones y las cantidades que integran la base del impuesto.
 
-Expedir comprobante por cada una de las operaciones, sin que el impuesto establecido en este Capítulo se traslade en forma expresa y por separado.
+III. Expedir comprobante por cada una de las operaciones, sin que el impuesto establecido en este Capítulo se traslade en forma expresa y por separado.
 
 La Secretaría de Desarrollo Económico y las Alcaldías tendrán la obligación de proporcionar a la Tesorería, de forma trimestral la información con la que cuenten sobre los establecimientos que realicen actividades relacionadas con este impuesto, a fin de mantener actualizado el padrón correspondiente y ejercer las facultades con que cuenta la autoridad fiscal.
 
@@ -4395,7 +4395,7 @@ Los sujetos de este impuesto deberán manifestarlo y pagarlo en las formas y med
 
 Los contribuyentes obligados al pago de este impuesto, además de las obligaciones ya establecidas en este Código y en las demás disposiciones aplicables, tendrán las siguientes: I. Presentar el comprobante del registro respectivo ante la autoridad competente, según corresponda;
 
-Llevar un Registro de Emisiones Contaminantes.
+II. Llevar un Registro de Emisiones Contaminantes.
 
 Para el correcto cumplimiento de las obligaciones citadas, la Secretaría emitirá las reglas de carácter general correspondientes.
 
@@ -4519,9 +4519,9 @@ Están obligados al pago de los Derechos por el Suministro de Agua que provea la
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2011*
 
-USO DOMÉSTICO.
+I. USO DOMÉSTICO.
 
-Servicio Medido: Tratándose de tomas de agua donde se encuentre instalado o autorizado el medidor de consumo por parte del Sistema de Aguas, que para efectos de este Código son las que se encuentren instaladas en inmuebles de uso habitacional, el pago de los Derechos correspondientes se hará conforme al volumen de consumo medido en el bimestre, de acuerdo a la siguiente:
+a) Servicio Medido: Tratándose de tomas de agua donde se encuentre instalado o autorizado el medidor de consumo por parte del Sistema de Aguas, que para efectos de este Código son las que se encuentren instaladas en inmuebles de uso habitacional, el pago de los Derechos correspondientes se hará conforme al volumen de consumo medido en el bimestre, de acuerdo a la siguiente:
 
 *REFORMADA EN SUS CUOTAS, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -4819,7 +4819,7 @@ El cálculo del consumo de agua se realizará por medio de lecturas a los aparat
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 29 DE DICIEMBRE DE 2016) (REFORMADO EN SU CUOTA [N. DE E. ESTE PÁRRAFO], G.O. 19 DE DICIEMBRE DE 2025*
 
-Cuota Fija: Tratándose de tomas de agua de uso doméstico ubicadas en una zona con dictamen técnico emitido por el Sistema de Aguas y cuya colonia aparezca en la lista anual publicada en la Gaceta Oficial de la Ciudad de México que cataloga el suministro de agua como servicio por tandeo, se aplicará una cuota fija de \$4,912.46, a la cual le será otorgado un subsidio de acuerdo a la manzana donde se ubique la toma de agua, que conforme a este Código podrá ser Popular, Baja, Media o Alta, de acuerdo a lo siguiente:
+b) Cuota Fija: Tratándose de tomas de agua de uso doméstico ubicadas en una zona con dictamen técnico emitido por el Sistema de Aguas y cuya colonia aparezca en la lista anual publicada en la Gaceta Oficial de la Ciudad de México que cataloga el suministro de agua como servicio por tandeo, se aplicará una cuota fija de \$4,912.46, a la cual le será otorgado un subsidio de acuerdo a la manzana donde se ubique la toma de agua, que conforme a este Código podrá ser Popular, Baja, Media o Alta, de acuerdo a lo siguiente:
 
 *REFORMADA EN SUS CUOTAS, G.O. 31 DE DICIEMBRE DE 2012*
 
@@ -4859,7 +4859,7 @@ Los usuarios a que se refiere este inciso podrán renunciar a este beneficio y m
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2012*
 
-A Falta de Aparato Medidor de Consumo Instalado, en Proceso de Instalación o por Imposibilidad material para ser Instalado: Tratándose de tomas de agua de uso doméstico que no cuenten con aparato medidor de consumo, ya sea porque la autoridad aún no lo ha instalado, se encuentre en proceso de instalación; o exista la imposibilidad material para ser instalado, se pagará el derecho considerando el consumo promedio que corresponda a la colonia catastral en que se encuentre el inmueble en que esté instalada la toma, de acuerdo a la tarifa establecida en el inciso a), aplicando el subsidio correspondiente, siempre que en dicha colonia catastral el número de tomas con servicio medido sea mayor o igual al 70% del total de tomas existentes en esa colonia.
+c) A Falta de Aparato Medidor de Consumo Instalado, en Proceso de Instalación o por Imposibilidad material para ser Instalado: Tratándose de tomas de agua de uso doméstico que no cuenten con aparato medidor de consumo, ya sea porque la autoridad aún no lo ha instalado, se encuentre en proceso de instalación; o exista la imposibilidad material para ser instalado, se pagará el derecho considerando el consumo promedio que corresponda a la colonia catastral en que se encuentre el inmueble en que esté instalada la toma, de acuerdo a la tarifa establecida en el inciso a), aplicando el subsidio correspondiente, siempre que en dicha colonia catastral el número de tomas con servicio medido sea mayor o igual al 70% del total de tomas existentes en esa colonia.
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -4871,7 +4871,7 @@ El Sistema de Aguas publicará anualmente en la Gaceta Oficial de la Ciudad de M
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2013*
 
-Por Descompostura del Aparato Medidor de Consumo o cuando Exista la Imposibilidad de Efectuar su Lectura: El Derecho se pagará conforme al cálculo que realice el Sistema de Aguas, tomando como base el consumo promedio de los últimos seis bimestres medidos del mismo uso que el actual anteriores al que se factura, sin que exceda de los últimos cinco ejercicios fiscales, quedando fuera de la estadística, el bimestre con la facturación más alta.
+d) Por Descompostura del Aparato Medidor de Consumo o cuando Exista la Imposibilidad de Efectuar su Lectura: El Derecho se pagará conforme al cálculo que realice el Sistema de Aguas, tomando como base el consumo promedio de los últimos seis bimestres medidos del mismo uso que el actual anteriores al que se factura, sin que exceda de los últimos cinco ejercicios fiscales, quedando fuera de la estadística, el bimestre con la facturación más alta.
 
 Si el histórico de consumos del usuario no contara con los datos suficientes para calcular este consumo promedio, la emisión se realizará aplicando a cada vivienda, la tarifa de cuota fija que establece el inciso b) de esta misma fracción, a la cual le será otorgada el subsidio de acuerdo a la manzana donde se ubique la toma de agua.
 
@@ -4879,9 +4879,9 @@ En todos los casos, cuando al usuario le sea cobrado el suministro de agua media
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2011*
 
-USO DOMÉSTICO Y NO DOMÉSTICO SIMULTÁNEAMENTE (MIXTO).
+II. USO DOMÉSTICO Y NO DOMÉSTICO SIMULTÁNEAMENTE (MIXTO).
 
-Servicio Medido: A los usuarios del servicio de agua potable con uso doméstico y no doméstico simultáneamente (mixto) que cuenten con aparato medidor de consumo, el pago de los Derechos correspondientes se hará conforme al volumen de consumo medido en el bimestre, de acuerdo a la siguiente:
+a) Servicio Medido: A los usuarios del servicio de agua potable con uso doméstico y no doméstico simultáneamente (mixto) que cuenten con aparato medidor de consumo, el pago de los Derechos correspondientes se hará conforme al volumen de consumo medido en el bimestre, de acuerdo a la siguiente:
 
 *REFORMADA, G.O. 21 DE DICIEMBRE DE 2020) (REFORMADA EN SUS CUOTAS, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -5159,7 +5159,7 @@ El cálculo del consumo de agua se realizará por medio de lecturas a los aparat
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 31 DE DICIEMBRE DE 2013) (REFORMADO EN SU CUOTA [N. DE E. ESTE PÁRRAFO], G.O. 19 DE DICIEMBRE DE 2025*
 
-Cuota Fija por Falta de Aparato Medidor de Consumo Instalado, en Proceso de Instalación o por Imposibilidad Material para ser Instalado: Tratándose de tomas de agua de uso doméstico y no doméstico simultáneamente (mixto) que no cuenten con aparato medidor de consumo, ya sea porque la autoridad aún no lo ha instalado o se encuentre en proceso de instalación; o exista la imposibilidad material para ser instalado, por tratarse de una zona con dictamen técnico emitido por el Sistema de Aguas, que cataloga el suministro de agua como servicio por tandeo, se aplicará una cuota fija de \$4,912.46, a la cual le será otorgado un subsidio de acuerdo a la manzana donde se ubique la toma de agua, que conforme a este Código podrá ser Popular, Baja, Media o Alta, de acuerdo a lo siguiente:
+b) Cuota Fija por Falta de Aparato Medidor de Consumo Instalado, en Proceso de Instalación o por Imposibilidad Material para ser Instalado: Tratándose de tomas de agua de uso doméstico y no doméstico simultáneamente (mixto) que no cuenten con aparato medidor de consumo, ya sea porque la autoridad aún no lo ha instalado o se encuentre en proceso de instalación; o exista la imposibilidad material para ser instalado, por tratarse de una zona con dictamen técnico emitido por el Sistema de Aguas, que cataloga el suministro de agua como servicio por tandeo, se aplicará una cuota fija de \$4,912.46, a la cual le será otorgado un subsidio de acuerdo a la manzana donde se ubique la toma de agua, que conforme a este Código podrá ser Popular, Baja, Media o Alta, de acuerdo a lo siguiente:
 
 *REFORMADA EN SUS CUOTAS, G.O. 31 DE DICIEMBRE DE 2012*
 
@@ -5195,7 +5195,7 @@ ALTA \$1,529.33
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2013*
 
-Por Descompostura del Aparato Medidor de Consumo o cuando Exista la Imposibilidad de Efectuar su Lectura: El Derecho se pagará conforme al cálculo que realice el Sistema de Aguas, tomando como base el consumo promedio de los últimos seis bimestres medidos del mismo uso que el actual anteriores al que se factura, sin que exceda de los últimos cinco ejercicios fiscales, quedando fuera de la estadística, el bimestre con la facturación más alta.
+c) Por Descompostura del Aparato Medidor de Consumo o cuando Exista la Imposibilidad de Efectuar su Lectura: El Derecho se pagará conforme al cálculo que realice el Sistema de Aguas, tomando como base el consumo promedio de los últimos seis bimestres medidos del mismo uso que el actual anteriores al que se factura, sin que exceda de los últimos cinco ejercicios fiscales, quedando fuera de la estadística, el bimestre con la facturación más alta.
 
 Si el histórico de consumos del usuario no contara con los datos suficientes para calcular este consumo promedio, la emisión se realizará aplicando la tarifa de cuota fija que establece el inciso b) de esta fracción, a la cual le será otorgada el subsidio de acuerdo a la manzana donde se ubique la toma de agua.
 
@@ -5203,9 +5203,9 @@ En todos los casos, cuando al usuario le sea cobrado el suministro de agua media
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2011*
 
-USO NO DOMÉSTICO.
+III. USO NO DOMÉSTICO.
 
-Servicio Medido: Las tomas de agua instaladas en inmuebles distintos a los señalados en la fracción I de este artículo, se considerarán como de uso no doméstico para efectos de este Código y el pago de los Derechos correspondientes, se hará conforme al volumen de consumo medido en el bimestre, de acuerdo a la siguiente:
+a) Servicio Medido: Las tomas de agua instaladas en inmuebles distintos a los señalados en la fracción I de este artículo, se considerarán como de uso no doméstico para efectos de este Código y el pago de los Derechos correspondientes, se hará conforme al volumen de consumo medido en el bimestre, de acuerdo a la siguiente:
 
 *REFORMADA EN SUS CUOTAS, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -5251,7 +5251,7 @@ El cálculo del consumo de agua se realizará por medio de lecturas a los aparat
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2012*
 
-Cuota fija: por falta de aparato medidor de consumo, en proceso de instalación o por imposibilidad material para ser instalado, se pagará una cuota fija bimestral considerando el diámetro de la toma, conforme a lo siguiente:
+b) Cuota fija: por falta de aparato medidor de consumo, en proceso de instalación o por imposibilidad material para ser instalado, se pagará una cuota fija bimestral considerando el diámetro de la toma, conforme a lo siguiente:
 
 *REFORMADA, G.O. 21 DE DICIEMBRE DE 2020) (REFORMADA EN SUS CUOTAS, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -5291,7 +5291,7 @@ MAS DE 300 EN ADELANTE \$9,420,516.74
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2013*
 
-Por Descompostura del Aparato Medidor de Consumo o cuando Exista la Imposibilidad de Efectuar su Lectura: El Derecho se pagará conforme al cálculo que realice el Sistema de Aguas, tomando como base el consumo promedio de los últimos seis bimestres medidos del mismo uso que el actual anteriores al que se factura, sin que exceda de los últimos cinco ejercicios fiscales, quedando fuera de la estadística, el bimestre con la facturación más alta.
+c) Por Descompostura del Aparato Medidor de Consumo o cuando Exista la Imposibilidad de Efectuar su Lectura: El Derecho se pagará conforme al cálculo que realice el Sistema de Aguas, tomando como base el consumo promedio de los últimos seis bimestres medidos del mismo uso que el actual anteriores al que se factura, sin que exceda de los últimos cinco ejercicios fiscales, quedando fuera de la estadística, el bimestre con la facturación más alta.
 
 Si el histórico de consumos del usuario no contara con los datos suficientes para calcular este consumo promedio, la emisión se realizará aplicando la tarifa de cuota fija que establece el inciso b) de esta fracción.
 
@@ -5301,7 +5301,7 @@ Para efectos de la presente fracción, el Sistema de Aguas hará llegar a los us
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2012*
 
-La autoridad fiscal, a solicitud del contribuyente o usuario, recibirá los pagos de los derechos a que se refiere este artículo, con el carácter de provisionales, debiendo efectuarse los ajustes correspondientes cuando el aparato medidor de consumo se instale, repare o posibilite su lectura, a partir de la fecha en que se hubiere solicitado su instalación, reparación o lectura, ya sea para que los contribuyentes cubran la diferencia que resulte a su cargo o bien para que puedan acreditar contra pagos posteriores la cantidad que pagaron de más.
+IV. La autoridad fiscal, a solicitud del contribuyente o usuario, recibirá los pagos de los derechos a que se refiere este artículo, con el carácter de provisionales, debiendo efectuarse los ajustes correspondientes cuando el aparato medidor de consumo se instale, repare o posibilite su lectura, a partir de la fecha en que se hubiere solicitado su instalación, reparación o lectura, ya sea para que los contribuyentes cubran la diferencia que resulte a su cargo o bien para que puedan acreditar contra pagos posteriores la cantidad que pagaron de más.
 
 *REFORMADO, G.O. 23 DE DICIEMBRE DE 2019*
 
@@ -5311,7 +5311,7 @@ En caso de que el usuario considere que la determinación del crédito fiscal po
 
 *REFORMADA [N. DE E. ADICIONADA], G.O. 23 DE DICIEMBRE DE 2019*
 
-El propietario o usuario que considere que la clasificación de manzana para el otorgamiento de subsidio donde se ubique su toma de agua, ya sea de uso doméstico o doméstico y no doméstico simultáneamente (mixto) no corresponde a su realidad socioeconómica, o bien, no corresponda al determinado por este Código con base en el Índice de Desarrollo por Manzana, podrá acudir a la oficina correspondiente del Sistema de Aguas o de la Tesorería, a presentar su solicitud de reclasificación.
+V. El propietario o usuario que considere que la clasificación de manzana para el otorgamiento de subsidio donde se ubique su toma de agua, ya sea de uso doméstico o doméstico y no doméstico simultáneamente (mixto) no corresponde a su realidad socioeconómica, o bien, no corresponda al determinado por este Código con base en el Índice de Desarrollo por Manzana, podrá acudir a la oficina correspondiente del Sistema de Aguas o de la Tesorería, a presentar su solicitud de reclasificación.
 
 El Sistema de Aguas o la Tesorería en un plazo que en ningún caso excederá los treinta días naturales siguientes a la revisión de gabinete, o en su caso, visita de inspección, determinará la procedencia o no de la reclasificación.
 
@@ -5333,43 +5333,43 @@ El trámite de reclasificación previsto en esta fracción, se regulará por los
 
 Las personas físicas y las morales que usen o aprovechen agua residual o residual tratada que suministre la Ciudad de México en el caso de contar con excedentes, así como agua potable proporcionada por la misma la Ciudad de México, a través de los medios que en este artículo se indican, pagarán derechos conforme a las siguientes cuotas:
 
-Tratándose de agua potable:
+I. Tratándose de agua potable:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De tomas de válvula de tipo cuello de garza \$82.51 por m³
+a). De tomas de válvula de tipo cuello de garza \$82.51 por m³
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Cuando se surta en camiones cisterna para su comercialización incluyendo transporte en la Ciudad de México \$150.30 por m³
+b). Cuando se surta en camiones cisterna para su comercialización incluyendo transporte en la Ciudad de México \$150.30 por m³
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Agua residual \$5.88 por m³
+II. Agua residual \$5.88 por m³
 
-Agua residual tratada a nivel secundario:
+III. Agua residual tratada a nivel secundario:
 
-De tomas de válvula del tipo cuello de garza, el 40% de la cuota prevista en el inciso a) de la fracción I de este artículo;
-
-*REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
-
-Cuando exista toma y medidor en el inmueble \$53.78 por m³
-
-*REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
-
-Cuando se surta en camiones cisternas para su comercialización, incluyendo el transporte en la Ciudad de México, el 50% de la cuota prevista en el inciso b) de la fracción I de este artículo.
-
-Agua residual tratada a nivel terciario:
-
-De tomas de válvula del tipo cuello de garza, el 60% de la cuota prevista en el inciso a) de la fracción I de este artículo.
+a). De tomas de válvula del tipo cuello de garza, el 40% de la cuota prevista en el inciso a) de la fracción I de este artículo;
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Cuando exista toma y medidor en el inmueble \$76.47 por m³
+b). Cuando exista toma y medidor en el inmueble \$53.78 por m³
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
-Cuando se surtan en camiones cisternas para su comercialización, incluyendo el transporte en la Ciudad de México, el 70% de la cuota prevista en el inciso b) de la fracción I de este artículo.
+c). Cuando se surta en camiones cisternas para su comercialización, incluyendo el transporte en la Ciudad de México, el 50% de la cuota prevista en el inciso b) de la fracción I de este artículo.
+
+IV. Agua residual tratada a nivel terciario:
+
+a). De tomas de válvula del tipo cuello de garza, el 60% de la cuota prevista en el inciso a) de la fracción I de este artículo.
+
+*REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
+
+b). Cuando exista toma y medidor en el inmueble \$76.47 por m³
+
+*REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
+
+c). Cuando se surtan en camiones cisternas para su comercialización, incluyendo el transporte en la Ciudad de México, el 70% de la cuota prevista en el inciso b) de la fracción I de este artículo.
 
 En el caso de tomas en el inmueble, el pago de los derechos se realizará por periodos bimestrales, dentro de los treinta días naturales siguientes al de la emisión de la boleta correspondiente, ante las oficinas autorizadas; en los demás casos, los derechos deberán pagarse antes de la prestación del servicio respectivo.
 
@@ -5381,7 +5381,7 @@ La determinación de los derechos por el suministro de agua potable, residual y 
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 21 DE DICIEMBRE DE 2020*
 
-Tratándose de las tomas a que se refieren los artículos 172 y 173 de este Código, la determinación de los derechos a pagar será efectuada por la autoridad fiscal de la Ciudad de México, de acuerdo a las disposiciones establecidas en esta Sección y se hará constar en las boletas que para tal efecto se emitan. Dichas boletas serán enviadas mediante correo ordinario, correo electrónico u otro medio idóneo al domicilio en que se encuentre ubicada la toma o al que señalen los usuarios, o bien, a través de los medios electrónicos que para tal efecto habilite la autoridad fiscal. Los usuarios que no reciban las boletas a que se refiere esta fracción, deberán dar aviso oportuno y por escrito en las oficinas del Sistema de Aguas, y en su caso, solicitar la emisión de un documento que avale el resumen de los datos contenidos en la boleta emitida; ya que la falta de recepción de las mismas no los libera de la obligación de efectuar el pago dentro del plazo establecido.
+I. Tratándose de las tomas a que se refieren los artículos 172 y 173 de este Código, la determinación de los derechos a pagar será efectuada por la autoridad fiscal de la Ciudad de México, de acuerdo a las disposiciones establecidas en esta Sección y se hará constar en las boletas que para tal efecto se emitan. Dichas boletas serán enviadas mediante correo ordinario, correo electrónico u otro medio idóneo al domicilio en que se encuentre ubicada la toma o al que señalen los usuarios, o bien, a través de los medios electrónicos que para tal efecto habilite la autoridad fiscal. Los usuarios que no reciban las boletas a que se refiere esta fracción, deberán dar aviso oportuno y por escrito en las oficinas del Sistema de Aguas, y en su caso, solicitar la emisión de un documento que avale el resumen de los datos contenidos en la boleta emitida; ya que la falta de recepción de las mismas no los libera de la obligación de efectuar el pago dentro del plazo establecido.
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2012*
 
@@ -5391,11 +5391,11 @@ Los contribuyentes podrán optar por determinar el consumo de agua, declararlo y
 
 Para determinar el derecho que corresponda por cada bimestre, se atenderá a lo siguiente:
 
-Tratándose de Servicio Medido.- Los propios contribuyentes o usuarios efectuarán la lectura de los aparatos medidores de consumo de las tomas de agua el mismo día cada bimestre de acuerdo a lo establecido en el artículo 172 de este Código, anotándolo en el formato que al efecto se establezca, mismo que se entregará con el de autodeterminación de derechos al efectuar el pago ante las oficinas del Sistema de Aguas.
+a). Tratándose de Servicio Medido.- Los propios contribuyentes o usuarios efectuarán la lectura de los aparatos medidores de consumo de las tomas de agua el mismo día cada bimestre de acuerdo a lo establecido en el artículo 172 de este Código, anotándolo en el formato que al efecto se establezca, mismo que se entregará con el de autodeterminación de derechos al efectuar el pago ante las oficinas del Sistema de Aguas.
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
-Tratándose de Cuota Fija.- Los propios contribuyentes o usuarios efectuarán la consulta en la Gaceta Oficial de la Ciudad de México a efecto de localizar su colonia dentro de la lista a través de la cual se determinan y se dan a conocer las zonas en las que los contribuyentes de los derechos por el suministro de agua reciben el servicio por tandeo, al mismo tiempo que consultarán en el Código, la clasificación de su manzana con base en el Índice de Desarrollo establecido, para que, de acuerdo con estos datos, localice el momento y el subsidio que deberá pagar de acuerdo a lo establecido en el artículo 172; anotándolo en el formato que al efecto se establezca, mismo que se entregará con el de autodeterminación de derechos al efectuar el pago ante las oficinas del Sistema de Aguas.
+b). Tratándose de Cuota Fija.- Los propios contribuyentes o usuarios efectuarán la consulta en la Gaceta Oficial de la Ciudad de México a efecto de localizar su colonia dentro de la lista a través de la cual se determinan y se dan a conocer las zonas en las que los contribuyentes de los derechos por el suministro de agua reciben el servicio por tandeo, al mismo tiempo que consultarán en el Código, la clasificación de su manzana con base en el Índice de Desarrollo establecido, para que, de acuerdo con estos datos, localice el momento y el subsidio que deberá pagar de acuerdo a lo establecido en el artículo 172; anotándolo en el formato que al efecto se establezca, mismo que se entregará con el de autodeterminación de derechos al efectuar el pago ante las oficinas del Sistema de Aguas.
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2012*
 
@@ -5407,17 +5407,17 @@ En caso de que existan diferencias en la conciliación y el usuario no liquide l
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2012*
 
-El Sistema de Aguas podrá establecer el cálculo de los derechos por suministro de agua por anticipado, siempre y cuando el sistema de emisión sea Cuota Fija y no rebase el año fiscal del ejercicio, emitiéndose para tal efecto, una boleta que incluya los diferentes periodos bimestrales mencionando el cobro que corresponda con base en el artículo 172 de este Código. Se podrá realizar el pago total o bimestral dentro de los 30 días naturales siguientes al término de cada bimestre;
+II. El Sistema de Aguas podrá establecer el cálculo de los derechos por suministro de agua por anticipado, siempre y cuando el sistema de emisión sea Cuota Fija y no rebase el año fiscal del ejercicio, emitiéndose para tal efecto, una boleta que incluya los diferentes periodos bimestrales mencionando el cobro que corresponda con base en el artículo 172 de este Código. Se podrá realizar el pago total o bimestral dentro de los 30 días naturales siguientes al término de cada bimestre;
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2011*
 
-La autoridad fiscal asignará una cuenta:
+III. La autoridad fiscal asignará una cuenta:
 
-Para cada una de las tomas generales en el predio;
+a). Para cada una de las tomas generales en el predio;
 
 *REFORMADO, G.O. 27 DE DICIEMBRE DE 2022*
 
-Para cada una de las ramificaciones internas correspondientes a cada apartamento, vivienda o local en régimen en condominio.
+b). Para cada una de las ramificaciones internas correspondientes a cada apartamento, vivienda o local en régimen en condominio.
 
 *ADICIONADO, G.O. 27 DE DICIEMBRE DE 2022*
 
@@ -5425,7 +5425,7 @@ Tratándose de inmuebles constituidos bajo el régimen de propiedad en condomini
 
 *REFORMADO, G. O. 23 DE DICIEMBRE DE 2019*
 
-Para cada una de las ramificaciones internas correspondientes a cada apartamento, vivienda o local en regímenes distintos al condominio, a solicitud de todos los usuarios o del propietario del inmueble, previo dictamen técnico de la autoridad. Lo anterior será aplicable únicamente cuando el uso sea doméstico, así como doméstico y no doméstico simultáneamente (mixto).
+c). Para cada una de las ramificaciones internas correspondientes a cada apartamento, vivienda o local en regímenes distintos al condominio, a solicitud de todos los usuarios o del propietario del inmueble, previo dictamen técnico de la autoridad. Lo anterior será aplicable únicamente cuando el uso sea doméstico, así como doméstico y no doméstico simultáneamente (mixto).
 
 *REFORMADO, G. O. 31 DE DICIEMBRE DE 2013*
 
@@ -5433,7 +5433,7 @@ Para los efectos de este Código, se entenderá por ramificación la instalació
 
 *REFORMADO PRIMER PÁRRAFO, G.O. 31 DE DICIEMBRE DE 2012*
 
-Cuando exista medidor, el cálculo de los consumos realizados por los usuarios será a partir de los registros de los consumos de la o las tomas generales y, en su caso, de las ramificaciones internas.
+IV. Cuando exista medidor, el cálculo de los consumos realizados por los usuarios será a partir de los registros de los consumos de la o las tomas generales y, en su caso, de las ramificaciones internas.
 
 *REFORMADO, G.O. 30 DE DICIEMBRE DE 2011*
 
@@ -5441,61 +5441,61 @@ En los inmuebles en régimen en condominio que tengan varios apartamentos, vivie
 
 *REFORMADO, G. O. 31 DE DICIEMBRE DE 2013*
 
-Cuando exista medidor en la ramificación interna para cada apartamento, vivienda o local y cuenten con medidor o medidores generales, se emitirá una boleta para cada una de las ramificaciones, aplicando la tarifa que corresponda, según el uso que proceda. Asimismo, el remanente que resulte del cálculo del consumo de la toma o tomas generales que corresponde al consumo de las áreas comunes deberá dividirse entre los apartamentos, viviendas o locales, cantidad que deberá sumarse al consumo de cada apartamento, vivienda o local y a cada suma individual se le aplicará una sola vez la tarifa que corresponda, según el uso que proceda;
+a). Cuando exista medidor en la ramificación interna para cada apartamento, vivienda o local y cuenten con medidor o medidores generales, se emitirá una boleta para cada una de las ramificaciones, aplicando la tarifa que corresponda, según el uso que proceda. Asimismo, el remanente que resulte del cálculo del consumo de la toma o tomas generales que corresponde al consumo de las áreas comunes deberá dividirse entre los apartamentos, viviendas o locales, cantidad que deberá sumarse al consumo de cada apartamento, vivienda o local y a cada suma individual se le aplicará una sola vez la tarifa que corresponda, según el uso que proceda;
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2012*
 
-Cuando no existan medidores en las ramificaciones y se cuente con medidor en la toma general o tomas generales, el consumo será dividido entre el número de departamentos, viviendas o locales, al volumen de consumo así determinado se le aplicará la tarifa que corresponda según el uso que proceda y se emitirá una boleta por cada apartamento, vivienda o local.
+b). Cuando no existan medidores en las ramificaciones y se cuente con medidor en la toma general o tomas generales, el consumo será dividido entre el número de departamentos, viviendas o locales, al volumen de consumo así determinado se le aplicará la tarifa que corresponda según el uso que proceda y se emitirá una boleta por cada apartamento, vivienda o local.
 
 En caso de que en alguna o varias tomas generales el medidor no funcione o no exista la posibilidad de efectuar su lectura, el consumo se calculará con base en el consumo promedio de los bimestre (sic) medidos de los últimos seis bimestres anteriores al que se factura, quedando fuera de la estadística el bimestre con la facturación más alta.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 31 DE DICIEMBRE DE 2017*
 
-Cuando cuenten con medidor en la toma o tomas generales y la instalación hidráulica de por lo menos una ramificación no permita la instalación de medidor en cada apartamento, vivienda o local, el consumo de las ramificaciones no medidas será calculado con base en el promedio de las ramificaciones medidas, independientemente de su uso, siempre y cuando las ramificaciones medidas sean mayores al 75%, por lo que a la suma de los consumos de la(s) toma(s) general(es) se les restará el consumo de las ramificaciones, dividiéndolo en partes iguales entre el total de ramificaciones del predio, de lo contrario la diferencia del consumo de la toma general y las ramificaciones medidas será dividida en partes iguales entre todas las ramificaciones no medidas.
+c) Cuando cuenten con medidor en la toma o tomas generales y la instalación hidráulica de por lo menos una ramificación no permita la instalación de medidor en cada apartamento, vivienda o local, el consumo de las ramificaciones no medidas será calculado con base en el promedio de las ramificaciones medidas, independientemente de su uso, siempre y cuando las ramificaciones medidas sean mayores al 75%, por lo que a la suma de los consumos de la(s) toma(s) general(es) se les restará el consumo de las ramificaciones, dividiéndolo en partes iguales entre el total de ramificaciones del predio, de lo contrario la diferencia del consumo de la toma general y las ramificaciones medidas será dividida en partes iguales entre todas las ramificaciones no medidas.
 
 *REFORMADO, G. O. 31 DE DICIEMBRE DE 2013*
 
 En caso de que algún medidor instalado en ramificación no funcione o no exista la posibilidad de efectuar la lectura, se tomará el consumo promedio de los últimos seis bimestres medidos del mismo uso que el actual anteriores al que se factura, sin que exceda de los últimos cinco ejercicios fiscales, quedando fuera de la estadística, el bimestre con la facturación más alta y se aplicará lo dispuesto en el párrafo anterior, si el histórico de consumo del usuario no contara con los datos suficientes para calcular el consumo promedio, la toma se considerará como no medida y su consumo se calculará conforme al párrafo anterior, y
 
-(DEROGADO, G. O. 31 DE DICIEMBRE DE 2013)
+d). (DEROGADO, G. O. 31 DE DICIEMBRE DE 2013)
 
-(DEROGADA, G.O. 31 DE DICIEMBRE DE 2012)
+V. (DEROGADA, G.O. 31 DE DICIEMBRE DE 2012)
 
 *REFORMADO PRIMER PÁRRAFO, G. O. 31 DE DICIEMBRE DE 2013*
 
-En los inmuebles distintos al régimen en condominio que tengan varios apartamentos, viviendas y locales, sin cuenta individual asignada:
+VI. En los inmuebles distintos al régimen en condominio que tengan varios apartamentos, viviendas y locales, sin cuenta individual asignada:
 
-(DEROGADO, G. O. 31 DE DICIEMBRE DE 2013)
+a). (DEROGADO, G. O. 31 DE DICIEMBRE DE 2013)
 
 *REFORMADO, G. O. 31 DE DICIEMBRE DE 2013*
 
-Cuando cuenten con medidor en la toma o tomas generales, el consumo que corresponda a la toma o tomas generales será dividido entre el número de apartamentos, viviendas o locales, que sean servidos por la toma o tomas de que se trata y al volumen de consumo así calculado se le aplicará la tarifa que corresponda según el uso que proceda; si el uso es doméstico se aplicará lo determinado en el artículo 172, fracción I; si el uso es doméstico y no domestico simultáneamente, se aplicará para las viviendas la tarifa de uso doméstico y para los locales la tarifa de uso mixto y, si el uso es no domestico se aplicará la tarifa estipulada en el artículo 172, fracción III, inciso a), emitiéndose una sola boleta, salvo la asignación posterior de cuentas individuales, sin que lo anterior se considere como una excepción a lo dispuesto por la fracción I del artículo 176 de este Código.
+b). Cuando cuenten con medidor en la toma o tomas generales, el consumo que corresponda a la toma o tomas generales será dividido entre el número de apartamentos, viviendas o locales, que sean servidos por la toma o tomas de que se trata y al volumen de consumo así calculado se le aplicará la tarifa que corresponda según el uso que proceda; si el uso es doméstico se aplicará lo determinado en el artículo 172, fracción I; si el uso es doméstico y no domestico simultáneamente, se aplicará para las viviendas la tarifa de uso doméstico y para los locales la tarifa de uso mixto y, si el uso es no domestico se aplicará la tarifa estipulada en el artículo 172, fracción III, inciso a), emitiéndose una sola boleta, salvo la asignación posterior de cuentas individuales, sin que lo anterior se considere como una excepción a lo dispuesto por la fracción I del artículo 176 de este Código.
 
 En caso de que en alguna o varias tomas generales el medidor no funcione o no exista la posibilidad de efectuar su lectura, se tomará como base el consumo promedio de los últimos seis bimestres medidos del mismo uso que el actual anteriores al que se factura, sin que exceda de los últimos cinco ejercicios fiscales, quedando fuera de la estadística el bimestre con la facturación más alta y se aplicará lo dispuesto en el párrafo anterior. Si el histórico de consumo del usuario no contara con los datos suficientes para calcular el consumo promedio, se aplicará lo dispuesto en el inciso c) de esta misma fracción, y
 
 *REFORMADO, G. O. 31 DE DICIEMBRE DE 2013*
 
-En caso de que no exista medidor en la toma o tomas generales que tengan apartamentos, viviendas o locales sin cuenta asignada, se aplicará la cuota fija correspondiente, de acuerdo a lo siguiente: A los usuarios con uso doméstico se aplicará lo determinado en el artículo 172, fracción I, inciso b); si el uso es doméstico y no doméstico simultáneamente, se aplicará para las viviendas la cuota fija de uso doméstico y para los locales la cuota fija de uso mixto, lo anterior de acuerdo al índice de desarrollo donde se ubique la toma; y si el uso es no doméstico se aplicará la cuota fija por diámetro de toma por cada una de las tomas ubicadas en el predio.
+c) En caso de que no exista medidor en la toma o tomas generales que tengan apartamentos, viviendas o locales sin cuenta asignada, se aplicará la cuota fija correspondiente, de acuerdo a lo siguiente: A los usuarios con uso doméstico se aplicará lo determinado en el artículo 172, fracción I, inciso b); si el uso es doméstico y no doméstico simultáneamente, se aplicará para las viviendas la cuota fija de uso doméstico y para los locales la cuota fija de uso mixto, lo anterior de acuerdo al índice de desarrollo donde se ubique la toma; y si el uso es no doméstico se aplicará la cuota fija por diámetro de toma por cada una de las tomas ubicadas en el predio.
 
 *REFORMADA, G. O. 31 DE DICIEMBRE DE 2013*
 
-En los inmuebles que tengan varios apartamentos, viviendas, locales o unidades en condominio, que cuenten con medidores en las ramificaciones internas y que no cuenten con medidor en la toma o tomas generales, el consumo o los consumos por las áreas comunes que no sean registrados se pagarán dividiéndose entre el número de apartamentos, viviendas, locales o unidades en condominio el consumo equivalente a la tarifa de cuota fija que proceda de acuerdo a su uso, prevista en el artículo 172 de este Código.
+VII. En los inmuebles que tengan varios apartamentos, viviendas, locales o unidades en condominio, que cuenten con medidores en las ramificaciones internas y que no cuenten con medidor en la toma o tomas generales, el consumo o los consumos por las áreas comunes que no sean registrados se pagarán dividiéndose entre el número de apartamentos, viviendas, locales o unidades en condominio el consumo equivalente a la tarifa de cuota fija que proceda de acuerdo a su uso, prevista en el artículo 172 de este Código.
 
 *ADICIONADA, G.O. 29 DE MARZO DE 2012*
 
-Se aplicará la tarifa correspondiente a la suma de los consumos de las tomas:
+VIII. Se aplicará la tarifa correspondiente a la suma de los consumos de las tomas:
 
 *REFORMADO, G.O. 27 DE DICIEMBRE DE 2022*
 
-Tratándose de inmuebles que cuenten con más de una toma y número de cuenta.
+a) Tratándose de inmuebles que cuenten con más de una toma y número de cuenta.
 
 *ADICIONADO, G.O. 27 DE DICIEMBRE DE 2022*
 
 Se aplicará lo previsto en el presente inciso, tratándose de inmuebles de uso distinto al habitacional como plazas comerciales, hoteles y hospitales particulares u otros, constituidos bajo el régimen de propiedad en condominio, cuando de conformidad con la fracción III, inciso b) del presente artículo, existan cuentas asignadas a tomas generales y/o ramificaciones internas correspondientes a unidades de propiedad privativa de un solo usuario, propietario o poseedor. La Secretaría, podrá emitir Reglas de Carácter General para facilitar la aplicación de lo previsto en este inciso;
 
-Cuando dos o más tomas alimenten el mismo sistema hidráulico, y
+b). Cuando dos o más tomas alimenten el mismo sistema hidráulico, y
 
-Cuando se trata de inmuebles colindantes de un mismo usuario;
+c). Cuando se trata de inmuebles colindantes de un mismo usuario;
 
 *REFORMADO, G. O. 23 DE DICIEMBRE DE 2019*
 
@@ -5525,7 +5525,7 @@ En el caso de que la descompostura o defecto del medidor genere error en la emis
 
 Los contribuyentes de los servicios de agua y/o descarga a la red de drenaje tienen las siguientes obligaciones:
 
-Solicitar al Sistema de Aguas, el registro en el padrón de usuarios de agua y la instalación de aparatos medidores, así como el registro de conexiones a la red de drenaje o a otros puntos de descarga.
+I. Solicitar al Sistema de Aguas, el registro en el padrón de usuarios de agua y la instalación de aparatos medidores, así como el registro de conexiones a la red de drenaje o a otros puntos de descarga.
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
@@ -5537,7 +5537,7 @@ En el caso de viviendas plurifamiliares con una sola toma de agua, será optativ
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 21 DE DICIEMBRE DE 2020*
 
-Conservar y resguardar los aparatos medidores y sus aditamentos, así como los elementos que conforman el cuadro donde está instalado, en condiciones adecuadas de operación y, en caso de pérdida de su posesión o destrucción, deberán solicitar al Sistema de Aguas, la instalación de un nuevo medidor, realizando el pago de los derechos establecidos en el artículo 181, Apartado A, fracción III de éste Código, dicho pago se incluirá en la boleta de cobro durante un plazo máximo de 18 bimestres posteriores a la instalación del medidor, o bien, el usuario podrá efectuar el pago en una sola exhibición.
+II. Conservar y resguardar los aparatos medidores y sus aditamentos, así como los elementos que conforman el cuadro donde está instalado, en condiciones adecuadas de operación y, en caso de pérdida de su posesión o destrucción, deberán solicitar al Sistema de Aguas, la instalación de un nuevo medidor, realizando el pago de los derechos establecidos en el artículo 181, Apartado A, fracción III de éste Código, dicho pago se incluirá en la boleta de cobro durante un plazo máximo de 18 bimestres posteriores a la instalación del medidor, o bien, el usuario podrá efectuar el pago en una sola exhibición.
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2018*
 
@@ -5549,15 +5549,15 @@ El Sistema de Aguas instalará el aparato medidor y sus aditamentos, así como l
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2011*
 
-Dar aviso a las autoridades competentes de las descomposturas y fallas de su medidor y sus aditamentos o de sus situaciones que impidan su lectura, dentro del bimestre en que ello ocurra, siempre y cuando tenga conocimiento de ello;
+III. Dar aviso a las autoridades competentes de las descomposturas y fallas de su medidor y sus aditamentos o de sus situaciones que impidan su lectura, dentro del bimestre en que ello ocurra, siempre y cuando tenga conocimiento de ello;
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2011*
 
-Permitir el acceso a las personas autorizadas, así como al personal habilitado por la autoridad competente, para la instalación, renovación, verificación o inspección de tomas y medidores; para la adecuación y corrección de tomas; para efectuar y verificar la lectura del aparato medidor, previa identificación del personal y de la presentación de la orden de trabajo;
+IV. Permitir el acceso a las personas autorizadas, así como al personal habilitado por la autoridad competente, para la instalación, renovación, verificación o inspección de tomas y medidores; para la adecuación y corrección de tomas; para efectuar y verificar la lectura del aparato medidor, previa identificación del personal y de la presentación de la orden de trabajo;
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2011*
 
-Comunicar al Sistema de Aguas el cambio de uso de las tomas de agua, dentro del bimestre en que este hecho ocurra.
+V. Comunicar al Sistema de Aguas el cambio de uso de las tomas de agua, dentro del bimestre en que este hecho ocurra.
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2012*
 
@@ -5565,23 +5565,23 @@ Los usuarios de los servicios de suministro de agua con uso no doméstico que ca
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-El solicitante de una licencia de construcción o registro de manifestación de construcción, que cuente con toma de agua y no cuente con medidor, previamente a la obtención de la licencia o registro respectivo, deberá cubrir el costo de las adaptaciones, tuberías y accesorios necesarios para regularizar el cuadro de cada toma individual, así como el costo de la instalación del medidor, conforme a lo dispuesto por el artículo 181 de este Código, sin embargo el Gobierno de la Ciudad de México conservará la propiedad de los medidores;
+VI. El solicitante de una licencia de construcción o registro de manifestación de construcción, que cuente con toma de agua y no cuente con medidor, previamente a la obtención de la licencia o registro respectivo, deberá cubrir el costo de las adaptaciones, tuberías y accesorios necesarios para regularizar el cuadro de cada toma individual, así como el costo de la instalación del medidor, conforme a lo dispuesto por el artículo 181 de este Código, sin embargo el Gobierno de la Ciudad de México conservará la propiedad de los medidores;
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Presentar los avisos que modifiquen los datos registrados en los padrones de la Ciudad de México en un plazo que no excederá de 15 días a partir de la fecha en que se dé la modificación;
+VII. Presentar los avisos que modifiquen los datos registrados en los padrones de la Ciudad de México en un plazo que no excederá de 15 días a partir de la fecha en que se dé la modificación;
 
-Actualizar el nombre o razón social en los registros del padrón de usuarios de agua, dentro del bimestre en que ocurra dicho cambio;
+VIII. Actualizar el nombre o razón social en los registros del padrón de usuarios de agua, dentro del bimestre en que ocurra dicho cambio;
 
-Reportar anomalías de las lecturas, consumos, facturación de éstos, dentro del bimestre siguiente en que ello ocurra, dicha reclamación deberá ser por escrito y presentarse ante las oficinas del Sistema de Aguas que corresponda a su domicilio;
+IX. Reportar anomalías de las lecturas, consumos, facturación de éstos, dentro del bimestre siguiente en que ello ocurra, dicha reclamación deberá ser por escrito y presentarse ante las oficinas del Sistema de Aguas que corresponda a su domicilio;
 
-Tratándose de tomas de agua de uso no doméstico, o doméstico en que se haya optado por la determinación del consumo por parte del mismo contribuyente, deberán llevar un registro cronológico en la forma oficial aprobada por la autoridad fiscal, en donde consten las mediciones del consumo de agua que realicen el primer día de cada bimestre para determinar el monto del derecho a su cargo;
+X. Tratándose de tomas de agua de uso no doméstico, o doméstico en que se haya optado por la determinación del consumo por parte del mismo contribuyente, deberán llevar un registro cronológico en la forma oficial aprobada por la autoridad fiscal, en donde consten las mediciones del consumo de agua que realicen el primer día de cada bimestre para determinar el monto del derecho a su cargo;
 
-Pagar oportunamente los derechos derivados de los servicios por suministro de agua y/o de descarga a la red de drenaje, y
+XI. Pagar oportunamente los derechos derivados de los servicios por suministro de agua y/o de descarga a la red de drenaje, y
 
 *REFORMADA, G. O. 23 DE DICIEMBRE DE 2019*
 
-Solicitar la sustitución del aparato medidor cuando éste haya superado los siete años de servicio, o antes si lo solicita el usuario al Sistema de Aguas.
+XII. Solicitar la sustitución del aparato medidor cuando éste haya superado los siete años de servicio, o antes si lo solicita el usuario al Sistema de Aguas.
 
 ###### Artículo 177.
 
@@ -5645,29 +5645,29 @@ Las autoridades fiscales deberán generar y proporcionar al Congreso de la Ciuda
 
 Por los servicios de evaluación de fuentes móviles, que efectúe la autoridad competente en los términos de la legislación correspondiente, se pagarán las siguientes cuotas:
 
-(DEROGADA, G.O. 23 DE DICIEMBRE DE 2019)
+I. (DEROGADA, G.O. 23 DE DICIEMBRE DE 2019)
 
-(DEROGADA, G.O. 23 DE DICIEMBRE DE 2019)
+II. (DEROGADA, G.O. 23 DE DICIEMBRE DE 2019)
 
-(DEROGADA, G.O. 23 DE DICIEMBRE DE 2019)
+III. (DEROGADA, G.O. 23 DE DICIEMBRE DE 2019)
 
-(DEROGADA, G.O. 23 DE DICIEMBRE DE 2019)
+IV. (DEROGADA, G.O. 23 DE DICIEMBRE DE 2019)
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2017) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la certificación, acreditación y autorización a personas físicas y/o morales para la comercialización y/o instalación de sistemas, equipos y dispositivos de control de emisiones \$8,506.00
+V. Por la certificación, acreditación y autorización a personas físicas y/o morales para la comercialización y/o instalación de sistemas, equipos y dispositivos de control de emisiones \$8,506.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Para el caso de las renovaciones anuales de certificación, acreditación y autorización serán de \$2,125.00
+a). Para el caso de las renovaciones anuales de certificación, acreditación y autorización serán de \$2,125.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la revalidación de la autorización para operar y mantener un centro de verificación vehicular, por línea de verificación a gasolina y dual, una cuota de \$28,692.00
+VI. Por la revalidación de la autorización para operar y mantener un centro de verificación vehicular, por línea de verificación a gasolina y dual, una cuota de \$28,692.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la revalidación de la autorización para operar y mantener un centro de verificación vehicular, por línea de verificación a diesel, una cuota de \$8,428.00
+VII. Por la revalidación de la autorización para operar y mantener un centro de verificación vehicular, por línea de verificación a diesel, una cuota de \$8,428.00
 
 ###### Artículo 180.
 
@@ -5693,241 +5693,241 @@ APARTADO A: AGUA POTABLE Y RESIDUAL TRATADA
 
 *REFORMADO PRIMER PÁRRAFO, G. O. 31 DE DICIEMBRE DE 2013*
 
-Conexión, reconstrucción o reducción o cambio de lugar de tomas domiciliarias de agua potable y agua residual tratada, en terrenos tipo I y II, con los diámetros que se especifican:
+I. Conexión, reconstrucción o reducción o cambio de lugar de tomas domiciliarias de agua potable y agua residual tratada, en terrenos tipo I y II, con los diámetros que se especifican:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-13 mm \$11,690.26
+a). 13 mm \$11,690.26
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-19 mm \$14,975.34
+b). 19 mm \$14,975.34
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-25 mm \$22,574.99
+c). 25 mm \$22,574.99
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-32 mm \$25,081.99
+d). 32 mm \$25,081.99
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-38 mm \$30,290.53
+e). 38 mm \$30,290.53
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-51 mm \$36,842.95
+f). 51 mm \$36,842.95
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-64 mm \$40,888.38
+g). 64 mm \$40,888.38
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-76 mm \$47,087.20
+h). 76 mm \$47,087.20
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-102 mm \$55,299.83
+i). 102 mm \$55,299.83
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-152 mm \$61,139.06
+j). 152 mm \$61,139.06
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-202 mm \$67,864.39
+k). 202 mm \$67,864.39
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-252 mm \$75,328.51
+l). 252 mm \$75,328.51
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-302 mm \$83,615.78
+m). 302 mm \$83,615.78
 
 *REFORMADO PRIMER PÁRRAFO, G. O. 31 DE DICIEMBRE DE 2013*
 
-Conexión, reconstrucción o reducción o cambio de lugar de tomas domiciliarias de agua potable yagua residual tratada, en terrenos tipo III, con los diámetros que se especifican:
+II. Conexión, reconstrucción o reducción o cambio de lugar de tomas domiciliarias de agua potable yagua residual tratada, en terrenos tipo III, con los diámetros que se especifican:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-13 mm \$12,165.74
+a). 13 mm \$12,165.74
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-19 mm \$19,113.07
+b). 19 mm \$19,113.07
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-25 mm \$36,318.38
+c). 25 mm \$36,318.38
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-32 mm \$38,841.14
+d). 32 mm \$38,841.14
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-38 mm \$46,322.88
+e). 38 mm \$46,322.88
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-51 mm \$52,877.26
+f). 51 mm \$52,877.26
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-64 mm \$56,920.75
+g). 64 mm \$56,920.75
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-76 mm \$65,408.44
+h). 76 mm \$65,408.44
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-102 mm \$73,623.07
+i). 102 mm \$73,623.07
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-152 mm \$81,393.68
+j). 152 mm \$81,393.68
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-202 mm \$90,347.05
+k). 202 mm \$90,347.05
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-252 mm \$100,284.72
+l). 252 mm \$100,284.72
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-302 mm \$111,318.78
+m). 302 mm \$111,318.78
 
-Instalación de medidor, atendiendo al diámetro:
-
-*REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
-
-13 mm \$5,796.02
+III. Instalación de medidor, atendiendo al diámetro:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-19 mm \$8,379.63
+a). 13 mm \$5,796.02
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-25 mm \$11,326.80
+b). 19 mm \$8,379.63
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-32 mm \$17,930.27
+c). 25 mm \$11,326.80
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-38 mm \$23,576.98
+d). 32 mm \$17,930.27
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-51 mm \$35,477.47
+e). 38 mm \$23,576.98
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-64 mm \$40,426.69
+f). 51 mm \$35,477.47
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-76 mm \$45,028.70
+g). 64 mm \$40,426.69
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-102 mm \$62,836.63
+h). 76 mm \$45,028.70
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-152 mm \$183,753.17
+i). 102 mm \$62,836.63
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-202 mm \$201,141.21
+j). 152 mm \$183,753.17
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-252 mm \$268,516.38
+k). 202 mm \$201,141.21
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-302 mm \$322,218.88
-
-Armado de cuadro, atendiendo al diámetro:
+l). 252 mm \$268,516.38
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-13 mm \$1,007.93
+m). 302 mm \$322,218.88
+
+IV. Armado de cuadro, atendiendo al diámetro:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-19 mm \$1,620.90
+a). 13 mm \$1,007.93
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-25 mm \$2,369.50
+b). 19 mm \$1,620.90
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-32 mm \$4,112.25
+c). 25 mm \$2,369.50
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-38 mm \$5,296.97
+d). 32 mm \$4,112.25
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-51 mm \$7,772.54
+e). 38 mm \$5,296.97
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-64 mm \$53,853.78
+f). 51 mm \$7,772.54
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-76 mm \$72,493.36
+g). 64 mm \$53,853.78
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-102 mm \$100,744.50
+h). 76 mm \$72,493.36
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-152 mm \$139,269.31
+i). 102 mm \$100,744.50
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-202 mm \$225,119.01
+j). 152 mm \$139,269.31
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-252 mm \$324,289.73
+k). 202 mm \$225,119.01
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-302 mm \$389,148.06
+l). 252 mm \$324,289.73
+
+*REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
+
+m). 302 mm \$389,148.06
 
 *REFORMADO PRIMER PÁRRAFO, G.O. 19 DE MAYO DE 2011*
 
-Reinstalación de servicio hidráulico
+V. Reinstalación de servicio hidráulico
 
 A. Diámetros de 13 a 38 mm
 
 *REFORMADO, G.O. 19 DE MAYO DE 2011) (REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por Cuadro \$566.32
+a). Por Cuadro \$566.32
 
 *REFORMADO, G.O. 19 DE MAYO DE 2011) (REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por Banqueta \$1,887.73
+b). Por Banqueta \$1,887.73
 
 *REFORMADO, G.O. 19 DE MAYO DE 2011) (REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por Arroyo \$4,719.32
+c). Por Arroyo \$4,719.32
 
 *ADICIONADO, G.O. 19 DE MAYO DE 2011*
 
@@ -5937,15 +5937,15 @@ B. Diámetros mayores a 38 mm
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por Cuadro \$1,913.66
+a). Por Cuadro \$1,913.66
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por Banqueta \$12,112.68
+b). Por Banqueta \$12,112.68
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por Arroyo \$24,227.33
+c). Por Arroyo \$24,227.33
 
 Además, en los predios en que exista más de un usuario, que se sirvan de una misma toma, cada usuario deberá cubrir los derechos de la instalación de medidor y del armado de cuadro en el caso en que no cuente con dicho cuadro o el armado sea incorrecto, en el diámetro que le corresponda, de acuerdo con las cuotas establecidas.
 
@@ -5975,87 +5975,87 @@ DOMÉSTICO POPULAR 60%
 
 APARTADO B: DRENAJE
 
-Conexión, reconstrucción o cambio de diámetro de descargas domiciliarias, en terrenos tipo I y II, con los diámetros siguientes:
+I. Conexión, reconstrucción o cambio de diámetro de descargas domiciliarias, en terrenos tipo I y II, con los diámetros siguientes:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-15 cm \$15,285.73
+a). 15 cm \$15,285.73
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-20 cm \$21,559.23
+b). 20 cm \$21,559.23
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-25 cm \$32,885.59
+c). 25 cm \$32,885.59
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-30 cm \$38,583.73
+d). 30 cm \$38,583.73
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-38 cm \$44,340.44
+e). 38 cm \$44,340.44
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-45 cm \$48,910.47
+f). 45 cm \$48,910.47
 
-Conexión, reconstrucción o cambio de diámetro de descargas domiciliarias, en terrenos tipo III, de conformidad con los siguientes diámetros:
+II. Conexión, reconstrucción o cambio de diámetro de descargas domiciliarias, en terrenos tipo III, de conformidad con los siguientes diámetros:
 
 *REFORMADO EN SU CUOTA, G.O. 27 DE DICIEMBRE DE 2024*
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-15 cm \$19,712.34
+a). 15 cm \$19,712.34
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-20 cm \$29,915.25
+b). 20 cm \$29,915.25
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-25 cm \$59,372.76
+c). 25 cm \$59,372.76
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-30 cm \$69,015.75
+d). 30 cm \$69,015.75
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-38 cm \$85,040.22
+e). 38 cm \$85,040.22
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-45 cm \$94,944.54
+f). 45 cm \$94,944.54
 
 *REFORMADO PRIMER PÁRRAFO, G.O. 22 DE DICIEMBRE DE 2014*
 
-Reinstalación de descargas domiciliarias, por banqueta o por arroyo, con los diámetros siguientes:
+III. Reinstalación de descargas domiciliarias, por banqueta o por arroyo, con los diámetros siguientes:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-15 cm \$8,839.79
+a). 15 cm \$8,839.79
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-20 cm \$8,920.44
+b). 20 cm \$8,920.44
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-25 cm \$9,099.60
+c). 25 cm \$9,099.60
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-30 cm \$9,924.85
+d). 30 cm \$9,924.85
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-38 cm \$10,233.70
+e). 38 cm \$10,233.70
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-45 cm \$10,943.03
+f). 45 cm \$10,943.03
 
 El monto de los derechos a que se refiere este artículo, incluye los materiales, mano de obra directa y el valor del medidor de agua.
 
@@ -6085,7 +6085,7 @@ En cualquier caso, el Gobierno de la Ciudad de México conserva la propiedad de 
 
 Por la autorización para usar las redes de agua y drenaje o modificar las condiciones de uso, así como por el estudio y trámite, que implica esa autorización, se pagará ante la Tesorería o en las oficinas del Sistema de Aguas, los derechos conforme a las siguientes cuotas:
 
-Por el estudio de la solicitud y de la documentación técnica, administrativa y legal para el trámite de la obtención de dicha autorización; tratándose de nuevos fraccionamientos o conjuntos habitacionales, comerciales, industriales o de servicios y demás edificaciones de cualquier tipo, se pagará:
+I. Por el estudio de la solicitud y de la documentación técnica, administrativa y legal para el trámite de la obtención de dicha autorización; tratándose de nuevos fraccionamientos o conjuntos habitacionales, comerciales, industriales o de servicios y demás edificaciones de cualquier tipo, se pagará:
 
 1\. Cuando el inmueble sea destinado a casa habitación, se atenderá al diámetro de la toma de agua y se pagarán las siguientes cuotas:
 
@@ -6147,13 +6147,13 @@ DIÁMETRO DE LA TOMA CUOTA A PAGAR
 
 302 mm \$4,123,202.68
 
-Por el estudio de la solicitud y de la documentación técnica, administrativa y legal para el trámite del cambio de uso habitacional a uso distinto, se causará el 50% de la cuota prevista en el numeral 2 de la fracción I de este artículo;
+II. Por el estudio de la solicitud y de la documentación técnica, administrativa y legal para el trámite del cambio de uso habitacional a uso distinto, se causará el 50% de la cuota prevista en el numeral 2 de la fracción I de este artículo;
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la autorización para usar las redes de agua y drenaje o modificar las condiciones de uso, se pagará la cantidad de \$1,964.74
+III. Por la autorización para usar las redes de agua y drenaje o modificar las condiciones de uso, se pagará la cantidad de \$1,964.74
 
-Cuando se trate del estudio de la solicitud y de la documentación técnica, administrativa y legal para el trámite y obtención de la autorización e instalación de una toma de agua de diámetro de entrada más grande que la ya existente, a fin de atender una mayor demanda de agua, los derechos que se causen serán con base en la siguiente tabla:
+IV. Cuando se trate del estudio de la solicitud y de la documentación técnica, administrativa y legal para el trámite y obtención de la autorización e instalación de una toma de agua de diámetro de entrada más grande que la ya existente, a fin de atender una mayor demanda de agua, los derechos que se causen serán con base en la siguiente tabla:
 
 *REFORMADA, G.O. 21 DE DICIEMBRE DE 2020) (REFORMADA EN SUS CUOTAS, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -6265,29 +6265,29 @@ Los derechos a que se refiere este artículo comprende la revisión y estudio de
 
 Se pagarán derechos por la supervisión y revisión que efectúen las autoridades de la Ciudad de México, en los siguientes términos:
 
-El equivalente al 1.5% sobre el total de cada una de las estimaciones que presenten los contratistas antes de impuestos y/o deductivas y, en su caso, sobre la liquidación al momento de su pago, por concepto de:
+I. El equivalente al 1.5% sobre el total de cada una de las estimaciones que presenten los contratistas antes de impuestos y/o deductivas y, en su caso, sobre la liquidación al momento de su pago, por concepto de:
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
-Las obras o proyectos integrales sujetos a contrato que se realicen en la Ciudad de México en términos de la legislación de la materia,
+a). Las obras o proyectos integrales sujetos a contrato que se realicen en la Ciudad de México en términos de la legislación de la materia,
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
-Las obras públicas sujetas a contrato que se realicen en la Ciudad de México en términos de la legislación federal.
+b). Las obras públicas sujetas a contrato que se realicen en la Ciudad de México en términos de la legislación federal.
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
 Se entenderá que la supervisión y revisión de las obras públicas la efectúan las autoridades de la Ciudad de México, cuando a través de sus órganos presten dichos servicios o cuando la realicen terceros por encargo de dichas autoridades.
 
-Se pagarán derechos por los servicios de inspección, control y vigilancia de los contratos de:
+II. Se pagarán derechos por los servicios de inspección, control y vigilancia de los contratos de:
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
-Obra pública regulada en la legislación de la materia de la Ciudad de México y financiada exclusivamente con recursos locales, se pagarán derechos por la cantidad equivalente al 2% sobre las estimaciones antes de cualquier impuesto y/o deductiva y, en su caso, sobre la liquidación al momento de su pago, y
+a). Obra pública regulada en la legislación de la materia de la Ciudad de México y financiada exclusivamente con recursos locales, se pagarán derechos por la cantidad equivalente al 2% sobre las estimaciones antes de cualquier impuesto y/o deductiva y, en su caso, sobre la liquidación al momento de su pago, y
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
-Obra pública o de servicios relacionados con la obra pública, que se realicen en la Ciudad de México con recursos total o parcialmente federales, pagarán derechos de conformidad con lo que establece la normatividad federal.
+b). Obra pública o de servicios relacionados con la obra pública, que se realicen en la Ciudad de México con recursos total o parcialmente federales, pagarán derechos de conformidad con lo que establece la normatividad federal.
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2018*
 
@@ -6299,59 +6299,59 @@ Por supervisión de instalaciones subterráneas o áreas en la vía pública, un
 
 Por el registro, análisis y estudio de manifestación de construcción tipos "A", "B" y "C", se pagará el derecho respectivo conforme a las cuotas que a continuación se establecen:
 
-Inmuebles de uso habitacional
+A) Inmuebles de uso habitacional
 
-Manifestación de construcción tipo A
-
-*REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
-
-Por el registro \$447.00
+I. Manifestación de construcción tipo A
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el análisis y estudio, por m2 \$23.00
-
-Manifestación de construcción tipo B
+a). Por el registro \$447.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el registro \$816.00
+b). Por el análisis y estudio, por m2 \$23.00
+
+II. Manifestación de construcción tipo B
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el análisis y estudio, por m2 \$77.00
-
-Manifestación de construcción tipo C
+a). Por el registro \$816.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el registro \$1,189.00
+b). Por el análisis y estudio, por m2 \$77.00
+
+III. Manifestación de construcción tipo C
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el análisis y estudio, por m2 \$87.00
-
-Inmuebles de uso no habitacional
-
-Manifestación de construcción tipo B
+a). Por el registro \$1,189.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el registro \$885.00
+b). Por el análisis y estudio, por m2 \$87.00
+
+B) Inmuebles de uso no habitacional
+
+I. Manifestación de construcción tipo B
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el análisis y estudio, por m2 \$130.00
-
-Manifestación de construcción tipo C
+a). Por el registro \$885.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el registro \$1,294.00
+b). Por el análisis y estudio, por m2 \$130.00
+
+II. Manifestación de construcción tipo C
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el análisis y estudio, por m2 \$152.00
+a). Por el registro \$1,294.00
+
+*REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
+
+b). Por el análisis y estudio, por m2 \$152.00
 
 Para el caso de construcción de ampliaciones y reparaciones, se pagará por el registro, análisis y estudio de manifestación de construcción de que se trate, los derechos establecidos en los incisos A) y B) de este artículo, respecto de las áreas que se pretenda ampliar o reparar.
 
@@ -6365,9 +6365,9 @@ Por la prórroga del registro de manifestación de construcción, se pagará una
 
 Por la expedición de licencias de construcción especial, se pagarán derechos de acuerdo a las cuotas que a continuación se establecen:
 
-Para instalaciones subterráneas o aéreas en la vía pública:
+I. Para instalaciones subterráneas o aéreas en la vía pública:
 
-Excavaciones, rellenos, romper pavimento o hacer cortes en las banquetas y guarniciones de la vía pública, con un ancho de:
+a) Excavaciones, rellenos, romper pavimento o hacer cortes en las banquetas y guarniciones de la vía pública, con un ancho de:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -6383,15 +6383,15 @@ A cada una de las Alcaldías le corresponderá la mitad de los recursos que se r
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Perforación direccional por cada metro lineal \$413.00
+b). Perforación direccional por cada metro lineal \$413.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por cada poste de hasta 40 cm de diámetro \$1,173.00
+c). Por cada poste de hasta 40 cm de diámetro \$1,173.00
 
-Estaciones repetidoras de comunicación celular o inalámbrica:
+II. Estaciones repetidoras de comunicación celular o inalámbrica:
 
-Para soportes de antenas:
+a) Para soportes de antenas:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -6407,41 +6407,41 @@ Para soportes de antenas:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por cada antena de radio frecuencia o de microondas \$2,607.00
+b). Por cada antena de radio frecuencia o de microondas \$2,607.00
 
 *REFORMADA, G.O. 22 DE DICIEMBRE DE 2014) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por excavaciones o cortes cuya profundidad sea mayor de 1 metro, por cada m3 \$157.00
+III. Por excavaciones o cortes cuya profundidad sea mayor de 1 metro, por cada m3 \$157.00
 
-Para tapiales que invadan la acera en una medida superior a 50 cm:
-
-*REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
-
-Hasta 2.50 metros de altura, por metro lineal o fracción \$29.00
+IV. Para tapiales que invadan la acera en una medida superior a 50 cm:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la altura excedente a que se refiere el inciso anterior, por m2 o fracción \$10.10
+a). Hasta 2.50 metros de altura, por metro lineal o fracción \$29.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por tapial ocupando banquetas en paso cubierto (túnel elevado), sobre la superficie ocupada, por día, por cada m2 \$10.10
+b). Por la altura excedente a que se refiere el inciso anterior, por m2 o fracción \$10.10
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por andamios o cualquier otra forma de usar la vía pública, sobre la superficie ocupada, por día, por cada m2 \$23.00
+c). Por tapial ocupando banquetas en paso cubierto (túnel elevado), sobre la superficie ocupada, por día, por cada m2 \$10.10
+
+*REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
+
+d). Por andamios o cualquier otra forma de usar la vía pública, sobre la superficie ocupada, por día, por cada m2 \$23.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Ferias con aparatos mecánicos, circos, carpas, graderías desmontables y otros similares, por cada m2 \$29.00
+V. Ferias con aparatos mecánicos, circos, carpas, graderías desmontables y otros similares, por cada m2 \$29.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por instalaciones o modificaciones en edificaciones existentes, de ascensores para personas, montacargas, escaleras mecánicas o cualquier otro mecanismo de transporte electromecánico, excepto obra nueva \$15,636.00
+VI. Por instalaciones o modificaciones en edificaciones existentes, de ascensores para personas, montacargas, escaleras mecánicas o cualquier otro mecanismo de transporte electromecánico, excepto obra nueva \$15,636.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Demoliciones por la superficie cubierta, computando cada piso o planta, por cada m2 \$23.00
+VII. Demoliciones por la superficie cubierta, computando cada piso o planta, por cada m2 \$23.00
 
 Por la prórroga de la licencia para construcción de las obras a que se refiere este artículo, se pagará una cuota equivalente al 10% de los derechos causados por su expedición.
 
@@ -6501,27 +6501,27 @@ Por la expedición del Permiso para la Celebración de Espectáculos Públicos, 
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Musicales \$6,611.00
+a). Musicales \$6,611.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Deportivos \$11,022.00
+b). Deportivos \$11,022.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Taurinos \$6,611.00
+c). Taurinos \$6,611.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Teatrales \$2,205.00
+d). Teatrales \$2,205.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Cinematográficos \$2,115.00
+e). Cinematográficos \$2,115.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Circenses \$2,115.00
+f). Circenses \$2,115.00
 
 ###### Artículo 191.
 
@@ -6529,59 +6529,59 @@ Circenses \$2,115.00
 
 Por la presentación de los Avisos, así como por la expedición y revalidación de Avisos y Permisos para los establecimientos mercantiles, se pagarán derechos conforme a lo siguiente:
 
-Por la expedición de Permiso para la operación de un giro mercantil de impacto vecinal, se pagarán:
+I. Por la expedición de Permiso para la operación de un giro mercantil de impacto vecinal, se pagarán:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por los primeros 50 metros cuadrados de construcción, incluyendo todos sus accesorios \$14,277.00
+a). Por los primeros 50 metros cuadrados de construcción, incluyendo todos sus accesorios \$14,277.00
 
 *REFORMADO, G.O. 23 DE DICIEMBRE DE 2019) (REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por cada metro cuadrado que exceda a los 50 metros cuadrados y hasta 100 metros cuadrados de construcción, incluyendo todos sus accesorios \$286.00, más la cantidad que resulte del inciso a) de la presente fracción.
+b). Por cada metro cuadrado que exceda a los 50 metros cuadrados y hasta 100 metros cuadrados de construcción, incluyendo todos sus accesorios \$286.00, más la cantidad que resulte del inciso a) de la presente fracción.
 
 *REFORMADO, G.O. 23 DE DICIEMBRE DE 2019) (REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por cada metro cuadrado que exceda a los 100 metros cuadrados y hasta 300 metros cuadrados de construcción, incluyendo todos sus accesorios, \$572.00, más las cantidades que resulten de los incisos a) y b) de la presente fracción.
+c). Por cada metro cuadrado que exceda a los 100 metros cuadrados y hasta 300 metros cuadrados de construcción, incluyendo todos sus accesorios, \$572.00, más las cantidades que resulten de los incisos a) y b) de la presente fracción.
 
 Después de 300 metros cuadrados el costo del Permiso será lo que resulte de la suma de los incisos a), b) y c).
 
-Por la expedición de Permiso para la operación de un giro mercantil de impacto zonal, se pagarán:
+II. Por la expedición de Permiso para la operación de un giro mercantil de impacto zonal, se pagarán:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por los primeros 50 metros cuadrados de construcción, incluyendo todos sus accesorios \$28,556.00
+a). Por los primeros 50 metros cuadrados de construcción, incluyendo todos sus accesorios \$28,556.00
 
 *REFORMADO, G.O. 23 DE DICIEMBRE DE 2019) (REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por cada metro cuadrado que exceda a los 50 metros cuadrados y hasta 100 metros cuadrados de construcción \$572.00, más la cantidad que resulte del inciso a) de la presente fracción.
+b). Por cada metro cuadrado que exceda a los 50 metros cuadrados y hasta 100 metros cuadrados de construcción \$572.00, más la cantidad que resulte del inciso a) de la presente fracción.
 
 *REFORMADO, G.O. 23 DE DICIEMBRE DE 2019) (REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por cada metro cuadrado que exceda a los 100 metros cuadrados y hasta 300 metros cuadrados de construcción, incluyendo todos sus accesorios, \$1,143.00, más las cantidades que resulten de los incisos a) y b) de la presente fracción.
+c). Por cada metro cuadrado que exceda a los 100 metros cuadrados y hasta 300 metros cuadrados de construcción, incluyendo todos sus accesorios, \$1,143.00, más las cantidades que resulten de los incisos a) y b) de la presente fracción.
 
-(DEROGADO, G.O. 31 DE DICIEMBRE DE 2012)
+d) (DEROGADO, G.O. 31 DE DICIEMBRE DE 2012)
 
 Después de 300 metros cuadrados el costo del Permiso será lo que resulte de la suma de los incisos a), b) y c).
 
-Tratándose de Establecimientos Mercantiles que extiendan sus servicios a la vía pública, colocando enseres e instalaciones en los términos de la Ley de la materia, pagarán por el Aviso respectivo, una cuota anual por cada metro cuadrado que utilice, conforme a lo siguiente:
+III. Tratándose de Establecimientos Mercantiles que extiendan sus servicios a la vía pública, colocando enseres e instalaciones en los términos de la Ley de la materia, pagarán por el Aviso respectivo, una cuota anual por cada metro cuadrado que utilice, conforme a lo siguiente:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Para los establecimientos mercantiles de impacto zonal y vecinal \$4,362.00
+a). Para los establecimientos mercantiles de impacto zonal y vecinal \$4,362.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Para los establecimientos mercantiles de bajo impacto \$2,195.00
+b) Para los establecimientos mercantiles de bajo impacto \$2,195.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Tratándose de establecimientos mercantiles de impacto vecinal o de bajo impacto que requieran de un Permiso para operar como giro mercantil con impacto zonal, por una sola ocasión o por un periodo determinado de tiempo o por un solo evento en los términos de la Ley de la materia, pagarán una cuota por cada metro cuadrado de \$31.00
+IV. Tratándose de establecimientos mercantiles de impacto vecinal o de bajo impacto que requieran de un Permiso para operar como giro mercantil con impacto zonal, por una sola ocasión o por un periodo determinado de tiempo o por un solo evento en los términos de la Ley de la materia, pagarán una cuota por cada metro cuadrado de \$31.00
 
-Por el Aviso para realizar el traspaso de algún establecimiento mercantil en los términos de la Ley de la materia, se pagará una cuota equivalente al 30% del monto de los derechos previstos en este artículo para la expedición del Permiso, independientemente del término transcurrido de la vigencia de dicho Permiso.
+V. Por el Aviso para realizar el traspaso de algún establecimiento mercantil en los términos de la Ley de la materia, se pagará una cuota equivalente al 30% del monto de los derechos previstos en este artículo para la expedición del Permiso, independientemente del término transcurrido de la vigencia de dicho Permiso.
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el Aviso para realizar modificaciones a la superficie de algún establecimiento mercantil de impacto vecinal y/o zonal, se pagarán derechos conforme a una cuota de \$2,195.00
+VI. Por el Aviso para realizar modificaciones a la superficie de algún establecimiento mercantil de impacto vecinal y/o zonal, se pagarán derechos conforme a una cuota de \$2,195.00
 
 Para efectos de la revalidación del Permiso a que hacen referencia las fracciones I y II, se cobrará el 30% del valor del mismo al finalizar el periodo de vigencia que refiere la Ley de la materia.
 
@@ -6597,7 +6597,7 @@ Por los siguientes servicios prestados en los términos de la reglamentación de
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la evaluación y registro de aspirantes a directores responsables de obra o corresponsables, por la primera evaluación \$2,947.00
+I. Por la evaluación y registro de aspirantes a directores responsables de obra o corresponsables, por la primera evaluación \$2,947.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -6609,131 +6609,131 @@ Por las subsiguientes \$1,487.00
 
 Por la expedición de licencias, permisos y autorizaciones de medios publicitarios, conforme a lo establecido en la legislación de la materia en la Ciudad de México, y en las demás disposiciones jurídicas correspondientes, con excepción de los medios publicitarios que no requieran licencia, permiso o autorización, se pagarán derechos, de acuerdo con las cuotas que a continuación se establecen:
 
-Licencia para la instalación de medios publicitarios:
+I. Licencia para la instalación de medios publicitarios:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Denominativos en inmuebles ubicados en vías primarias, áreas de conservación patrimonial y demás elementos del patrimonio cultural urbano, así como en suelo de conservación, por metro cuadrado, con vigencia de tres años \$8,271.00
+a). Denominativos en inmuebles ubicados en vías primarias, áreas de conservación patrimonial y demás elementos del patrimonio cultural urbano, así como en suelo de conservación, por metro cuadrado, con vigencia de tres años \$8,271.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Denominativos mixtos permitidos por la ley de la materia, por metro cuadrado, por año \$2,807.00
+b). Denominativos mixtos permitidos por la ley de la materia, por metro cuadrado, por año \$2,807.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Tótem, por metro cuadrado, con vigencia de tres años \$8,421.00
+c). Tótem, por metro cuadrado, con vigencia de tres años \$8,421.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-En vallas con cartelera análoga, ubicadas en vías primarias, y áreas de conservación patrimonial, por metro cuadrado, por año \$2,801.00
+d). En vallas con cartelera análoga, ubicadas en vías primarias, y áreas de conservación patrimonial, por metro cuadrado, por año \$2,801.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-En vallas con cartelera análoga, ubicadas en vías secundarias, por metro cuadrado, por año \$2,801.00
+e). En vallas con cartelera análoga, ubicadas en vías secundarias, por metro cuadrado, por año \$2,801.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-En vallas digitales, ubicadas en vías primarias, y áreas de conservación patrimonial, por metro cuadrado, por año \$2,972.00
+f). En vallas digitales, ubicadas en vías primarias, y áreas de conservación patrimonial, por metro cuadrado, por año \$2,972.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-En vallas digitales, ubicadas en vías secundarias, por metro cuadrado, por año \$2,972.00
+g). En vallas digitales, ubicadas en vías secundarias, por metro cuadrado, por año \$2,972.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-En tapiales con cartelera análoga, en predios ubicados en vías primarias, áreas de conservación patrimonial y demás elementos del patrimonio cultural urbano, por metro cuadrado, por año \$1,876.00
+h). En tapiales con cartelera análoga, en predios ubicados en vías primarias, áreas de conservación patrimonial y demás elementos del patrimonio cultural urbano, por metro cuadrado, por año \$1,876.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-En tapiales con cartelera digital, en inmuebles ubicados en vías primarias, áreas de Conservación Patrimonial y demás elementos del patrimonio cultural urbano, por metro cuadrado, por año \$2,042.00
+i). En tapiales con cartelera digital, en inmuebles ubicados en vías primarias, áreas de Conservación Patrimonial y demás elementos del patrimonio cultural urbano, por metro cuadrado, por año \$2,042.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De información cívica o cultural contenidos en pendones o gallardetes, por pendón o gallardete, por mes \$95.00
+j). De información cívica o cultural contenidos en pendones o gallardetes, por pendón o gallardete, por mes \$95.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Denominativos masivos, por metro cuadrado y por cada uno de los medios publicitarios que se soliciten bajo esta modalidad, con vigencia de tres años \$8,271.00
+k). Denominativos masivos, por metro cuadrado y por cada uno de los medios publicitarios que se soliciten bajo esta modalidad, con vigencia de tres años \$8,271.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Carteleras en muros ciegos de planta baja en vías primarias, por metro cuadrado, por año \$923.00
+l). Carteleras en muros ciegos de planta baja en vías primarias, por metro cuadrado, por año \$923.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Información cívico cultural en vías primarias, secundarias y áreas de conservación patrimonial, con imágenes fijas no digitales, por metro cuadrado, por mes \$115.00
+m). Información cívico cultural en vías primarias, secundarias y áreas de conservación patrimonial, con imágenes fijas no digitales, por metro cuadrado, por mes \$115.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De información cívico cultural en vías primarias, secundarias y áreas de conservación patrimonial de proyección óptica, virtual y nuevas tecnologías, por metro cuadrado, por mes \$404.00
+n). De información cívico cultural en vías primarias, secundarias y áreas de conservación patrimonial de proyección óptica, virtual y nuevas tecnologías, por metro cuadrado, por mes \$404.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Temporal en mallas de protección para arreglo y mantenimiento de fachadas, por metro cuadrado, por mes \$12.00
+ñ). Temporal en mallas de protección para arreglo y mantenimiento de fachadas, por metro cuadrado, por mes \$12.00
 
-Por la expedición de permisos por un año, para contratar y colocar anuncios publicitarios en los vehículos que prestan el servicio público, mercantil, privado de pasajeros y carga, de conformidad con la legislación aplicable, se pagarán los derechos siguientes:
-
-*REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
-
-De 0 m2 hasta 3.0 m2 \$2,366.00
+II. Por la expedición de permisos por un año, para contratar y colocar anuncios publicitarios en los vehículos que prestan el servicio público, mercantil, privado de pasajeros y carga, de conformidad con la legislación aplicable, se pagarán los derechos siguientes:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De 3.01 m2 hasta 30.0 m2 \$10,486.00
+a). De 0 m2 hasta 3.0 m2 \$2,366.00
+
+*REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
+
+b). De 3.01 m2 hasta 30.0 m2 \$10,486.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la expedición de permisos por un año, para contratar y colocar anuncios publicitarios de tipo identificativo en bicicletas del Sistema de Transporte Individual en Bicicleta Pública, el prestador del servicio deberá pagar por bicicleta \$211.00
+III. Por la expedición de permisos por un año, para contratar y colocar anuncios publicitarios de tipo identificativo en bicicletas del Sistema de Transporte Individual en Bicicleta Pública, el prestador del servicio deberá pagar por bicicleta \$211.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la colocación de anuncios de publicidad en ciclotaxis, el anunciante pagará por la expedición del permiso \$211.00
+IV. Por la colocación de anuncios de publicidad en ciclotaxis, el anunciante pagará por la expedición del permiso \$211.00
 
-Autorizaciones para anuncios:
-
-*REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
-
-Información de compra, venta, renta, traspaso de inmuebles, oferta de empleo o similares, por metro cuadrado, por mes \$23.00
+V. Autorizaciones para anuncios:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Denominativos en inmuebles ubicados en vías secundarias, por metro cuadrado, con vigencia de tres años \$8,271.00
+a). Información de compra, venta, renta, traspaso de inmuebles, oferta de empleo o similares, por metro cuadrado, por mes \$23.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-En tapiales con cartelera análoga ubicados en vías secundarias, por metro cuadrado, por año \$1,686.00
+b). Denominativos en inmuebles ubicados en vías secundarias, por metro cuadrado, con vigencia de tres años \$8,271.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-En tapiales con cartelera digital, en inmuebles ubicados en vías secundarias, por metro cuadrado, por año \$1,856.00
+c). En tapiales con cartelera análoga ubicados en vías secundarias, por metro cuadrado, por año \$1,686.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Carteleras de muros ciegos en planta baja, ubicados en vías secundarias, por metro cuadrado, con vigencia de un año \$692.00
-
-Licencias otorgadas en función del artículo SÉPTIMO transitorio del Decreto por el que se abroga la Ley de Publicidad Exterior del Distrito Federal y se expide la Ley de Publicidad Exterior de la Ciudad de México, publicado el 06 de junio de 2022 en la Gaceta Oficial de la Ciudad de México, siempre que la Secretaría de Desarrollo Urbano y Vivienda de la Ciudad de México haya determinado la conclusión del proceso de reordenamiento correspondiente, en los siguientes términos:
+d). En tapiales con cartelera digital, en inmuebles ubicados en vías secundarias, por metro cuadrado, por año \$1,856.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Autosoportados análogos, por metro cuadrado, con vigencia de tres años \$3,151.00
+e). Carteleras de muros ciegos en planta baja, ubicados en vías secundarias, por metro cuadrado, con vigencia de un año \$692.00
+
+VI. Licencias otorgadas en función del artículo SÉPTIMO transitorio del Decreto por el que se abroga la Ley de Publicidad Exterior del Distrito Federal y se expide la Ley de Publicidad Exterior de la Ciudad de México, publicado el 06 de junio de 2022 en la Gaceta Oficial de la Ciudad de México, siempre que la Secretaría de Desarrollo Urbano y Vivienda de la Ciudad de México haya determinado la conclusión del proceso de reordenamiento correspondiente, en los siguientes términos:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Autosoportados digitales, por metro cuadrado, con vigencia de tres años \$3,657.00
+a). Autosoportados análogos, por metro cuadrado, con vigencia de tres años \$3,151.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-En muros ciegos de colindancia, por metro cuadrado, con vigencia de tres años \$1,051.00
+b). Autosoportados digitales, por metro cuadrado, con vigencia de tres años \$3,657.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Tótem, por metro cuadrado, con vigencia de tres años \$8,421.00
+c). En muros ciegos de colindancia, por metro cuadrado, con vigencia de tres años \$1,051.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Carteleras en muros ciegos de planta baja en vías primarias, por metro cuadrado, por año \$923.00
+d). Tótem, por metro cuadrado, con vigencia de tres años \$8,421.00
 
-Tratándose de la expedición de Licencias de los medios publicitarios valorados como viables por la Secretaría de Desarrollo Urbano y Vivienda de la Ciudad de México, de conformidad con lo previsto en el último párrafo del artículo 14 de la Ley de Publicidad Exterior de la Ciudad de México, se deberá cubrir el monto por concepto de derechos que la Secretaría de Desarrollo Urbano y Vivienda determine.
+*REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
+
+e). Carteleras en muros ciegos de planta baja en vías primarias, por metro cuadrado, por año \$923.00
+
+VII. Tratándose de la expedición de Licencias de los medios publicitarios valorados como viables por la Secretaría de Desarrollo Urbano y Vivienda de la Ciudad de México, de conformidad con lo previsto en el último párrafo del artículo 14 de la Ley de Publicidad Exterior de la Ciudad de México, se deberá cubrir el monto por concepto de derechos que la Secretaría de Desarrollo Urbano y Vivienda determine.
 
 Para efectos de lo dispuesto en el párrafo primero de la presente fracción, la Secretaría de Desarrollo Urbano y Vivienda deberá observar en su determinación los elementos objetivos de los medios publicitarios de que se trate, pudiendo considerar entre estos de manera enunciativa, más no limitativa, sus dimensiones, ubicación, modalidades, tecnologías empleadas, fines u objetivos, disponibilidad y duración, entre otros rubros, que a juicio de dicha Secretaría sean razonablemente relevantes y comprobables para la determinación que corresponda.
 
@@ -6759,11 +6759,11 @@ Por la expedición del permiso para impartir cursos y clases de manejo, en la Ci
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por su otorgamiento, por un año \$6,503.00
+I. Por su otorgamiento, por un año \$6,503.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por su revalidación \$6,503.00
+II. Por su revalidación \$6,503.00
 
 ###### Artículo 195.
 
@@ -6789,21 +6789,21 @@ Por cada inscripción, anotación o cancelación de asiento que practique el Reg
 
 *REFORMADA EN SU CUOTA [N. DE E. ESTE PÁRRAFO], G.O. 19 DE DICIEMBRE DE 2025*
 
-Se causará una cuota de \$25,098.00
+I. Se causará una cuota de \$25,098.00
 
 *REFORMADO, G.O. 30 DE DICIEMBRE DE 2011*
 
-Por la inscripción de documentos por los cuales se adquiera, transmita, modifique o extinga el dominio o la posesión de bienes inmuebles o derechos reales, incluyendo la afectación de los bienes inmuebles en Fideicomiso y la reversión de los mismos, así como las compraventas en las que el vendedor se reserve el dominio y las cesiones de derechos;
+a). Por la inscripción de documentos por los cuales se adquiera, transmita, modifique o extinga el dominio o la posesión de bienes inmuebles o derechos reales, incluyendo la afectación de los bienes inmuebles en Fideicomiso y la reversión de los mismos, así como las compraventas en las que el vendedor se reserve el dominio y las cesiones de derechos;
 
 *REFORMADO, G.O. 30 DE DICIEMBRE DE 2011*
 
-Por la inscripción de documentos por los que se constituyan gravámenes o limitaciones a la propiedad o posesión de bienes inmuebles, de contratos de arrendamiento o de comodato, y
+b). Por la inscripción de documentos por los que se constituyan gravámenes o limitaciones a la propiedad o posesión de bienes inmuebles, de contratos de arrendamiento o de comodato, y
 
-Por la inscripción de actos relacionados con la constitución, modificación, aumento de capital, escisión o fusión de personas morales. Así como la inscripción de actos relacionados con contratos de arrendamiento financiero, de crédito con garantía hipotecaria, refaccionarios o de habilitación o avío.
+c). Por la inscripción de actos relacionados con la constitución, modificación, aumento de capital, escisión o fusión de personas morales. Así como la inscripción de actos relacionados con contratos de arrendamiento financiero, de crédito con garantía hipotecaria, refaccionarios o de habilitación o avío.
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2013*
 
-Cuando los actos a que se refieren los incisos a), b) y c) de la fracción anterior no tengan valor determinado o éste sea menor al monto establecido para las viviendas de interés social en este Código, la cuota a pagar será la señalada en el primer párrafo de este artículo. Si el valor de los actos a inscribir es de hasta dos veces el monto señalado, la cuota a que se refiere el primer párrafo de este artículo aumentará en dos tantos por cada 25% adicional.
+II. Cuando los actos a que se refieren los incisos a), b) y c) de la fracción anterior no tengan valor determinado o éste sea menor al monto establecido para las viviendas de interés social en este Código, la cuota a pagar será la señalada en el primer párrafo de este artículo. Si el valor de los actos a inscribir es de hasta dos veces el monto señalado, la cuota a que se refiere el primer párrafo de este artículo aumentará en dos tantos por cada 25% adicional.
 
 *REFORMADO, G.O. 22 DE DICIEMBRE DE 2014*
 
@@ -6843,31 +6843,31 @@ Por la expedición de los documentos en que consten los actos que a continuació
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2013*
 
-Certificado de libertad de existencia o inexistencia de gravámenes, limitaciones de dominio y anotaciones preventivas único:
+I. Certificado de libertad de existencia o inexistencia de gravámenes, limitaciones de dominio y anotaciones preventivas único:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Ordinario \$849.00
+a). Ordinario \$849.00
 
-Urgente \$1,700.00
+b). Urgente \$1,700.00
 
 *REFORMADO EN SU CUOTA [N. DE E. ESTE PÁRRAFO], G.O. 19 DE DICIEMBRE DE 2025*
 
-Informe y/o constancia solicitados por autoridades de la Federación, de las Entidades Federativas, Municipios u organismos de ellos, por cada inmueble o persona física o moral \$1,578.00
+II. Informe y/o constancia solicitados por autoridades de la Federación, de las Entidades Federativas, Municipios u organismos de ellos, por cada inmueble o persona física o moral \$1,578.00
 
 No se generará el cobro de los derechos previstos en esta fracción cuando la prestación del servicio la requieran el Poder Judicial de la Federación y de la Ciudad de México, así como el Ministerio Público Federal y local, en el ejercicio de sus funciones.
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Certificados de adquisición o enajenación de bienes inmuebles por un período de veinte años a la fecha de expedición \$763.00
+III. Certificados de adquisición o enajenación de bienes inmuebles por un período de veinte años a la fecha de expedición \$763.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la investigación registral y, en su caso, el certificado de no inscripción de un bien inmueble, por cada periodo de cinco años a partir del año de 1871 \$540.00
+IV. Por la investigación registral y, en su caso, el certificado de no inscripción de un bien inmueble, por cada periodo de cinco años a partir del año de 1871 \$540.00
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2010) (REFORMADA EN SU CUOTA [N. DE E. ESTE PÁRRAFO], G.O. 19 DE DICIEMBRE DE 2025*
 
-Por copia certificada de asientos registrales de un folio o de una partida de los libros \$2,099.00
+V. Por copia certificada de asientos registrales de un folio o de una partida de los libros \$2,099.00
 
 *ADICIONADO, G.O. 31 DE DICIEMBRE DE 2013*
 
@@ -6879,7 +6879,7 @@ En el caso de que la copia certificada a que refiere esta fracción, exceda de 5
 
 *ADICIONADA, G.O. 30 DE DICIEMBRE DE 2010) (REFORMADO EN SU CUOTA [N. DE E. ESTE PÁRRAFO], G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el certificado de inscripción \$2,099.00
+VI. Por el certificado de inscripción \$2,099.00
 
 *ADICIONADO [N. DE E. PERTENECE A LA FRACCIÓN VI], G.O. 21 DE DICIEMBRE DE 2020*
 
@@ -6895,11 +6895,11 @@ Por el registro de los documentos en que consten los actos que a continuación s
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por otorgamiento de poderes, efectuados en un mismo folio \$1,151.00
+I. Por otorgamiento de poderes, efectuados en un mismo folio \$1,151.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por revocación o renuncia de poderes, efectuados en un mismo folio \$1,151.00
+II. Por revocación o renuncia de poderes, efectuados en un mismo folio \$1,151.00
 
 ###### Artículo 200.
 
@@ -6907,27 +6907,27 @@ Por el registro de los documentos en que consten los actos que a continuación s
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Fianzas, contrafianzas u obligaciones solidarias con el fiador, para el sólo efecto de comprobar la solvencia del fiador, contrafiador u obligado solidario \$1,578.00
+I. Fianzas, contrafianzas u obligaciones solidarias con el fiador, para el sólo efecto de comprobar la solvencia del fiador, contrafiador u obligado solidario \$1,578.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Sustitución de acreedor o deudor, modificaciones de plazo, intereses, garantías o cualquiera otras que no constituyan novación del contrato \$1,578.00
+II. Sustitución de acreedor o deudor, modificaciones de plazo, intereses, garantías o cualquiera otras que no constituyan novación del contrato \$1,578.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-División de crédito, en cualquier caso y por cada inmueble, con excepción de lo previsto por la siguiente fracción \$540.00
+III. División de crédito, en cualquier caso y por cada inmueble, con excepción de lo previsto por la siguiente fracción \$540.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la inscripción de individualización de gravámenes a que se refiere el artículo 2912 del Código Civil, se pagará, por la primera, la cuota que corresponda a la tarifa prevista en el artículo 196, fracción I de este Código, y por cada inscripción subsecuente se pagará \$2,518.00
+IV. Por la inscripción de individualización de gravámenes a que se refiere el artículo 2912 del Código Civil, se pagará, por la primera, la cuota que corresponda a la tarifa prevista en el artículo 196, fracción I de este Código, y por cada inscripción subsecuente se pagará \$2,518.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la anotación de embargo de varios bienes, se pagará por el primero la cuota que corresponda a la tarifa prevista en el artículo 196, fracción I de este Código, y por cada anotación en folio que se derive de la misma orden judicial, se pagará \$2,518.00
+V. Por la anotación de embargo de varios bienes, se pagará por el primero la cuota que corresponda a la tarifa prevista en el artículo 196, fracción I de este Código, y por cada anotación en folio que se derive de la misma orden judicial, se pagará \$2,518.00
 
 *REFORMADO EN SU CUOTA [N. DE E. ESTE PÁRRAFO], G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el asiento registral de la cancelación de hipoteca, incluidos sus ampliaciones, convenios y modificaciones, así como fianza o embargo, se pagará \$2,518.00
+VI. Por el asiento registral de la cancelación de hipoteca, incluidos sus ampliaciones, convenios y modificaciones, así como fianza o embargo, se pagará \$2,518.00
 
 *ADICIONADO [N. DE E. PERTENECE A LA FRACCIÓN VI], G.O. 21 DE DICIEMBRE DE 2020*
 
@@ -6951,21 +6951,21 @@ Por el registro de los documentos en que consten los actos que a continuación s
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la constitución del patrimonio familiar \$1,051.00
+I. Por la constitución del patrimonio familiar \$1,051.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la cancelación del patrimonio familiar \$1,051.00
+II. Por la cancelación del patrimonio familiar \$1,051.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la anotación del régimen patrimonial del matrimonio y capitulaciones matrimoniales \$1,051.00
+III. Por la anotación del régimen patrimonial del matrimonio y capitulaciones matrimoniales \$1,051.00
 
-(DEROGADA, G.O. 30 DE DICIEMBRE DE 2010)
+IV. (DEROGADA, G.O. 30 DE DICIEMBRE DE 2010)
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la aplicación de bienes por disolución de sociedad conyugal exclusivamente a favor del cónyuge que no sea titular registral \$2,099.00
+V. Por la aplicación de bienes por disolución de sociedad conyugal exclusivamente a favor del cónyuge que no sea titular registral \$2,099.00
 
 ###### Artículo 204.
 
@@ -6973,7 +6973,7 @@ Por el registro de los documentos en que consten los actos que a continuación s
 
 *REFORMADO EN SU CUOTA [N. DE E. ESTE PÁRRAFO], G.O. 19 DE DICIEMBRE DE 2025*
 
-Actos, contratos, convenios o resoluciones judiciales o administrativas por los que se constituya un fraccionamiento, se lotifique, relotifique, divida o subdivida un inmueble, por cada lote \$1,578.00
+I. Actos, contratos, convenios o resoluciones judiciales o administrativas por los que se constituya un fraccionamiento, se lotifique, relotifique, divida o subdivida un inmueble, por cada lote \$1,578.00
 
 *ADICIONADO, G.O. 21 DE DICIEMBRE DE 2020*
 
@@ -6981,11 +6981,11 @@ No se generará el cobro de los derechos previstos en esta fracción cuando sea 
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Fusión, por cada lote \$1,578.00
+II. Fusión, por cada lote \$1,578.00
 
 *REFORMADO EN SU CUOTA [N. DE E. ESTE PÁRRAFO], G.O. 19 DE DICIEMBRE DE 2025*
 
-Constitución de régimen de propiedad en condominio o sus modificaciones o extinciones, por cada unidad \$1,578.00
+III. Constitución de régimen de propiedad en condominio o sus modificaciones o extinciones, por cada unidad \$1,578.00
 
 *ADICIONADO, G.O. 21 DE DICIEMBRE DE 2020*
 
@@ -7001,15 +7001,15 @@ Por el registro de los documentos en que consten los actos que a continuación s
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Matrícula de comerciante persona física \$1,578.00
+I. Matrícula de comerciante persona física \$1,578.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Constitución o aumento de capital o inscripción de créditos, de sociedades mercantiles comprendidas en la Ley Federal para el Fomento de la Microindustria y la Actividad Artesanal \$1,051.00
+II. Constitución o aumento de capital o inscripción de créditos, de sociedades mercantiles comprendidas en la Ley Federal para el Fomento de la Microindustria y la Actividad Artesanal \$1,051.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De corresponsalía mercantil, por su registro o cancelación \$1,578.00
+III. De corresponsalía mercantil, por su registro o cancelación \$1,578.00
 
 ###### Artículo 206.
 
@@ -7023,11 +7023,11 @@ Por los servicios que a continuación se indican, se pagarán las siguientes cuo
 
 *ADICIONADA, G.O. 22 DE DICIEMBRE DE 2014) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el depósito del Registro de Constitución, Modificación, Adición o Terminación de la Sociedad de Convivencia en el Archivo General de Notarías \$112.00
+I. Por el depósito del Registro de Constitución, Modificación, Adición o Terminación de la Sociedad de Convivencia en el Archivo General de Notarías \$112.00
 
 *ADICIONADA, G.O. 22 DE DICIEMBRE DE 2014) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Informe de la existencia del Registro de Sociedades de Convivencia \$108.00
+II. Informe de la existencia del Registro de Sociedades de Convivencia \$108.00
 
 ###### Artículo 208.
 
@@ -7035,25 +7035,25 @@ Por los servicios que preste el Registro Público de la Propiedad correspondient
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2017) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De la búsqueda de antecedentes registrales de un inmueble, persona moral o bien mueble, utilizando los sistemas electrónicos, incluyendo la copia del primer antecedente localizado ya sea folio real, folio electrónico o libro \$765.00
+I. De la búsqueda de antecedentes registrales de un inmueble, persona moral o bien mueble, utilizando los sistemas electrónicos, incluyendo la copia del primer antecedente localizado ya sea folio real, folio electrónico o libro \$765.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la expedición de constancia de antecedentes registrales se pagará por las primeras 20 hojas \$297.00 y \$8.30 adicionales por cada hoja subsecuente.
+II. Por la expedición de constancia de antecedentes registrales se pagará por las primeras 20 hojas \$297.00 y \$8.30 adicionales por cada hoja subsecuente.
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por conexión y servicio de vinculación remota al Sistema Integral de Informática Registral del Registro Público de la Propiedad, se pagará una cuota anual de \$97,953.00
+III. Por conexión y servicio de vinculación remota al Sistema Integral de Informática Registral del Registro Público de la Propiedad, se pagará una cuota anual de \$97,953.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por cada ejemplar del Boletín Registral en la fecha de su expedición \$72.00
+IV. Por cada ejemplar del Boletín Registral en la fecha de su expedición \$72.00
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2017) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la búsqueda oficial de antecedentes registrales de un inmueble, sobre la base del lote y manzana registral, plano catastral o cualquier documento fehaciente aportado por el solicitante, incluyendo la copia del antecedente localizado \$2,494.00
+V. Por la búsqueda oficial de antecedentes registrales de un inmueble, sobre la base del lote y manzana registral, plano catastral o cualquier documento fehaciente aportado por el solicitante, incluyendo la copia del antecedente localizado \$2,494.00
 
-(DEROGADA, G.O. 30 DE DICIEMBRE DE 2011)
+VI. (DEROGADA, G.O. 30 DE DICIEMBRE DE 2011)
 
 ###### Artículo 209.
 
@@ -7065,11 +7065,11 @@ Para la integración de jurado para el exámen correspondiente, se pagará un de
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Examen para aspirante de Notario \$5,894.00
+I. Examen para aspirante de Notario \$5,894.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Examen de oposición para el ejercicio notarial \$9,825.00
+II. Examen de oposición para el ejercicio notarial \$9,825.00
 
 ###### Artículo 211.
 
@@ -7077,15 +7077,15 @@ Por los servicios de guarda definitiva y revisión de los libros del protocolo d
 
 *REFORMADA, G.O. 22 DE DICIEMBRE DE 2014) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la búsqueda en los índices de protocolos Notariales, en el Archivo General de Notarías, por año \$1,275.00
+I. Por la búsqueda en los índices de protocolos Notariales, en el Archivo General de Notarías, por año \$1,275.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la revisión y la certificación de la razón de cierre, por libro \$1,969.00
+II. Por la revisión y la certificación de la razón de cierre, por libro \$1,969.00
 
 *REFORMADO EN SU CUOTA [N. DE E. ESTE PÁRRAFO, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la recepción para guarda definitiva en el Archivo General de Notarías, de cada decena de protocolo \$5,894.00
+III. Por la recepción para guarda definitiva en el Archivo General de Notarías, de cada decena de protocolo \$5,894.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -7093,7 +7093,7 @@ Cuando el apéndice exceda de la decena, por cada libro adicional de apéndice \
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la recepción para guarda definitiva en el Archivo General de Notarías, de cada libro de registro de cotejos \$1,969.00
+IV. Por la recepción para guarda definitiva en el Archivo General de Notarías, de cada libro de registro de cotejos \$1,969.00
 
 ###### Artículo 212.
 
@@ -7101,27 +7101,27 @@ Por los servicios de registro, que preste la Dirección General Jurídica y de E
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Patente de Aspirante a Notario y Corredor Público \$5,894.00
+I. Patente de Aspirante a Notario y Corredor Público \$5,894.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Patente de Notario y Corredor Público \$9,825.00
+II. Patente de Notario y Corredor Público \$9,825.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Sello y/o firma \$3,776.00
+III. Sello y/o firma \$3,776.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Convenios de Notarios y Corredores Públicos \$3,776.00
+IV. Convenios de Notarios y Corredores Públicos \$3,776.00
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2017) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Registro de la constancia de certificación, sello, rúbrica o media firma y firma del mediador privado adscrito al Centro de Justicia Alternativa del Tribunal \$9,313.00
+V. Registro de la constancia de certificación, sello, rúbrica o media firma y firma del mediador privado adscrito al Centro de Justicia Alternativa del Tribunal \$9,313.00
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2017) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Los Convenios que inscriban los mediadores privados adscritos al Centro de Justicia Alternativa del Tribunal \$3,635.00
+VI. Los Convenios que inscriban los mediadores privados adscritos al Centro de Justicia Alternativa del Tribunal \$3,635.00
 
 ###### Artículo 213.
 
@@ -7133,37 +7133,37 @@ Se exceptúan de lo dispuesto en el artículo anterior, los siguientes servicios
 
 *REFORMADO EN SU CUOTA [N. DE E. ESTE PÁRRAFO], G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la expedición de testimonios o certificaciones de instrumentos o registros notariales en guarda del Archivo General de Notarías, por cada instrumento o registro incluyendo su apéndice \$4,213.00
+I. Por la expedición de testimonios o certificaciones de instrumentos o registros notariales en guarda del Archivo General de Notarías, por cada instrumento o registro incluyendo su apéndice \$4,213.00
 
 Se exceptúan de lo dispuesto en la fracción anterior:
 
 *REFORMADO, G.O. 30 DE DICIEMBRE DE 2011) (REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Testimonio o certificación de instrumento que sólo contenga testamento \$842.00
+a). Testimonio o certificación de instrumento que sólo contenga testamento \$842.00
 
 *REFORMADO, G.O. 30 DE DICIEMBRE DE 2011) (REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Testimonio o certificación de instrumento que sólo contenga mandato o poderes \$842.00
+b). Testimonio o certificación de instrumento que sólo contenga mandato o poderes \$842.00
 
 *REFORMADO, G.O. 30 DE DICIEMBRE DE 2011) (REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Testimonio o certificación de instrumento que sólo contenga fe de hechos o declaraciones ante notario \$842.00
+c). Testimonio o certificación de instrumento que sólo contenga fe de hechos o declaraciones ante notario \$842.00
 
 *REFORMADO, G.O. 30 DE DICIEMBRE DE 2011) (REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Testimonio o certificación de instrumento que contenga tomos completos del apéndice \$1,180.00 por cada tomo.
+d). Testimonio o certificación de instrumento que contenga tomos completos del apéndice \$1,180.00 por cada tomo.
 
 *REFORMADO, G.O. 30 DE DICIEMBRE DE 2011) (REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Certificación de instrumento que sólo contenga documento de Voluntad Anticipada \$842.00
+e). Certificación de instrumento que sólo contenga documento de Voluntad Anticipada \$842.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Cualquier anotación marginal o complementaria en un protocolo, aún y cuando se realicen varias en un mismo folio, se pagará por cada una \$111.00
+II. Cualquier anotación marginal o complementaria en un protocolo, aún y cuando se realicen varias en un mismo folio, se pagará por cada una \$111.00
 
 *REFORMADO EN SU CUOTA [N. DE E. ESTE PÁRRAFO], G.O. 19 DE DICIEMBRE DE 2025*
 
-Registro de avisos de testamentos \$108.00
+III. Registro de avisos de testamentos \$108.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -7171,11 +7171,11 @@ Por el informe respecto al registro o depósito de testamentos o designaciones d
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el asiento de la razón de haberse cumplido los requisitos legales de un instrumento notarial, que practique el Archivo General de Notarías, incluyendo el asiento de notas marginales o complementarias y, en su caso, la expedición de testimonio o copia certificada del instrumento \$4,213.00
+IV. Por el asiento de la razón de haberse cumplido los requisitos legales de un instrumento notarial, que practique el Archivo General de Notarías, incluyendo el asiento de notas marginales o complementarias y, en su caso, la expedición de testimonio o copia certificada del instrumento \$4,213.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Registro de avisos dados por notarios en el caso de designaciones de tutor cautelar \$95.00
+V. Registro de avisos dados por notarios en el caso de designaciones de tutor cautelar \$95.00
 
 ###### Artículo 215.
 
@@ -7203,35 +7203,35 @@ Por los servicios que preste el Registro Civil se pagarán derechos conforme las
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Inscripción de matrimonio en los Juzgados del Registro Civil \$1,652.00
+I. Inscripción de matrimonio en los Juzgados del Registro Civil \$1,652.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Inscripción de tutela, adopción, estado de interdicción, declaración de ausencia o presunción de muerte \$328.00
+II. Inscripción de tutela, adopción, estado de interdicción, declaración de ausencia o presunción de muerte \$328.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Expedición de constancia de inexistencia de registro de nacimiento, matrimonio o defunción \$98.00
+III. Expedición de constancia de inexistencia de registro de nacimiento, matrimonio o defunción \$98.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Inscripción de los hechos o actos del estado civil de los mexicanos en el extranjero \$1,655.00
+IV. Inscripción de los hechos o actos del estado civil de los mexicanos en el extranjero \$1,655.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el divorcio a que se refiere el artículo 272 del Código Civil para el Distrito Federal \$1,652.00
+V. Por el divorcio a que se refiere el artículo 272 del Código Civil para el Distrito Federal \$1,652.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Expedición de copias certificadas \$98.00 c/u
+VI. Expedición de copias certificadas \$98.00 c/u
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Búsqueda de datos registrales de actas del estado civil, independientemente del resultado de la búsqueda \$98.00
+VII. Búsqueda de datos registrales de actas del estado civil, independientemente del resultado de la búsqueda \$98.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por otras inscripciones \$328.00
+VIII. Por otras inscripciones \$328.00
 
 *REFORMADO, G.O. 22 DE DICIEMBRE DE 2014*
 
@@ -7251,31 +7251,31 @@ Por las anotaciones marginales e inserciones en las actas del Registro Civil se 
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De cambio de régimen patrimonial en el matrimonio \$3,319.00
+I. De cambio de régimen patrimonial en el matrimonio \$3,319.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De rectificación de actas por enmienda \$811.00
+II. De rectificación de actas por enmienda \$811.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De actas de defunción de personas fallecidas fuera de la Ciudad de México o en el extranjero \$328.00
+III. De actas de defunción de personas fallecidas fuera de la Ciudad de México o en el extranjero \$328.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De divorcio en el acta de matrimonio \$328.00
+IV. De divorcio en el acta de matrimonio \$328.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Del levantamiento de una nueva acta de nacimiento por reasignación sexo-genérica \$329.00
+V. Del levantamiento de una nueva acta de nacimiento por reasignación sexo-genérica \$329.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De nulidad del acta del estado civil \$308.00
+VI. De nulidad del acta del estado civil \$308.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por otras anotaciones e inserciones \$308.00
+VII. Por otras anotaciones e inserciones \$308.00
 
 Por las anotaciones marginales de reconocimiento y legitimación de descendientes, no se pagará el derecho a que se refiere este artículo.
 
@@ -7285,19 +7285,19 @@ Por los servicios que preste el Registro Civil fuera de sus oficinas se pagará 
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el registro de nacimientos y reconocimiento \$512.00
+I. Por el registro de nacimientos y reconocimiento \$512.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la celebración de matrimonios \$3,319.00
+II. Por la celebración de matrimonios \$3,319.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la autorización para que los jueces del Registro Civil celebren matrimonios, registro de nacimiento y reconocimiento, fuera de la circunscripción territorial que les corresponda, independientemente de las cuotas que señalan las fracciones anteriores, según corresponda \$6,834.00
+III. Por la autorización para que los jueces del Registro Civil celebren matrimonios, registro de nacimiento y reconocimiento, fuera de la circunscripción territorial que les corresponda, independientemente de las cuotas que señalan las fracciones anteriores, según corresponda \$6,834.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por otros servicios \$4,336.00
+IV. Por otros servicios \$4,336.00
 
 No se pagará el derecho a que refiere la fracción I de este artículo, por el registro de nacimiento que se celebre fuera de la oficina del Registro Civil, cuando el menor por cuestiones de salud no pueda salir del lugar donde ocurrió el nacimiento.
 
@@ -7307,57 +7307,57 @@ No se pagará el derecho a que refiere la fracción I de este artículo, por el 
 
 Por los servicios de control vehicular que se presten respecto a vehículos particulares, se pagarán derechos conforme a las siguientes cuotas:
 
-Por el refrendo para la vigencia anual de las placas de matrícula o para trámite de alta que comprende la expedición inicial de placas, tarjeta de circulación y calcomanía:
+I. Por el refrendo para la vigencia anual de las placas de matrícula o para trámite de alta que comprende la expedición inicial de placas, tarjeta de circulación y calcomanía:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el refrendo \$760.00
+a). Por el refrendo \$760.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el trámite de alta \$972.00
+b). Por el trámite de alta \$972.00
 
 *DEROGADO SEGUNDO PÁRRAFO, G.O. 30 DE DICIEMBRE DE 2021*
 
 *ADICIONADO, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el trámite de alta conmemorativa \$1,500.00
+c). Por el trámite de alta conmemorativa \$1,500.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la expedición del permiso de carga ocasional, por siete días, para que un vehículo de uso particular se destine temporalmente a fines de carga particular \$139.00
+II. Por la expedición del permiso de carga ocasional, por siete días, para que un vehículo de uso particular se destine temporalmente a fines de carga particular \$139.00
 
-Por expedición de permiso para circular sin placas, tarjeta de circulación o calcomanía:
+III. Por expedición de permiso para circular sin placas, tarjeta de circulación o calcomanía:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Hasta por 30 días \$297.00
+a). Hasta por 30 días \$297.00
 
-(DEROGADO, G.O. 31 DE DICIEMBRE DE 2018)
+b) (DEROGADO, G.O. 31 DE DICIEMBRE DE 2018)
 
 *REFORMADA, G.O. 23 DE DICIEMBRE DE 2019) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por reposición o refrendo de tarjeta de circulación \$433.00
+IV. Por reposición o refrendo de tarjeta de circulación \$433.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por cambio de propietario, carrocería, motor, domicilio y corrección de datos incluyendo la expedición de tarjeta de circulación \$433.00
+V. Por cambio de propietario, carrocería, motor, domicilio y corrección de datos incluyendo la expedición de tarjeta de circulación \$433.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por trámite de baja de vehículo \$590.00
+VI. Por trámite de baja de vehículo \$590.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por cualquier otro permiso que conceda la autoridad no especificado en este artículo, que no exceda de 90 días \$433.00
+VII. Por cualquier otro permiso que conceda la autoridad no especificado en este artículo, que no exceda de 90 días \$433.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por cualquier otro servicio distinto a los señalados en las fracciones anteriores \$433.00
+VIII. Por cualquier otro servicio distinto a los señalados en las fracciones anteriores \$433.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por reposición de calcomanía \$297.00
+IX. Por reposición de calcomanía \$297.00
 
 Tratándose de vehículos habilitados para personas con discapacidad y vehículos eléctricos, los pagos de contribuciones o derechos a que se refieren las fracciones I, incisos a) y b); III, incisos a) y b), y IV, tendrán una reducción del 50%.
 
@@ -7369,9 +7369,9 @@ No se causará el pago de los derechos a que se refiere este artículo, cuando s
 
 Por los servicios de control vehicular que se presten respecto a vehículos del servicio público, mercantil, privado y particular de transporte de pasajeros y de carga, así como lo relacionado al equipamiento auxiliar de transporte, excepto al servicio público de transporte individual de pasajeros, se pagarán las siguientes cuotas:
 
-Por el otorgamiento de concesiones y permisos:
+I. Por el otorgamiento de concesiones y permisos:
 
-Concesión de Servicio Público de Transporte Colectivo de Pasajeros:
+a) Concesión de Servicio Público de Transporte Colectivo de Pasajeros:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 26 DE DICIEMBRE DE 2023*
 
@@ -7403,7 +7403,7 @@ Concesión de Servicio Público de Transporte Colectivo de Pasajeros:
 
 4\. (DEROGADO, G.O. 31 DE DICIEMBRE DE 2012)
 
-Autorización de Servicio de Transporte Público Metropolitano de Pasajeros:
+b) Autorización de Servicio de Transporte Público Metropolitano de Pasajeros:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -7425,7 +7425,7 @@ Autorización de Servicio de Transporte Público Metropolitano de Pasajeros:
 
 5\. Por la realización de estudios técnicos para el establecimiento de itinerario y bases de servicio para la prestación del servicio público colectivo metropolitano de pasajeros \$1,122.00
 
-Concesiones para el servicio público de transporte de carga en general:
+c) Concesiones para el servicio público de transporte de carga en general:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -7453,7 +7453,7 @@ Concesiones para el servicio público de transporte de carga en general:
 
 *REFORMADO PRIMER PÁRRAFO, G.O. 22 DE DICIEMBRE DE 2014*
 
-Permisos de Transporte:
+d) Permisos de Transporte:
 
 1\. Por su otorgamiento o prórroga, por cada vehículo que comprenda, por año:
 
@@ -7461,79 +7461,79 @@ Permisos de Transporte:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De valores \$2,594.00
+a). De valores \$2,594.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De mensajería \$2,594.00
+b). De mensajería \$2,594.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De sustancias tóxicas o peligrosas \$3,523.00
+c). De sustancias tóxicas o peligrosas \$3,523.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Especializado de pasajeros y carga, y de turismo \$2,992.00
+d). Especializado de pasajeros y carga, y de turismo \$2,992.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Grúas \$2,992.00
+e). Grúas \$2,992.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Transporte de pasajeros escolar y de personal \$2,594.00
+f). Transporte de pasajeros escolar y de personal \$2,594.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Transporte de turistas en recorridos específicos \$31,913.00
+g). Transporte de turistas en recorridos específicos \$31,913.00
 
 1.2. Transporte privado de pasajeros y de carga:
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016) (REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De una negociación o empresa, así como las que operen y/o administren por sí mismas o a través de sus subsidiarias, aplicaciones para el control, programación y/o geolocalización en dispositivos fijos o móviles, para contratar servicios privados de transporte con chofer \$2,594.00
+a). De una negociación o empresa, así como las que operen y/o administren por sí mismas o a través de sus subsidiarias, aplicaciones para el control, programación y/o geolocalización en dispositivos fijos o móviles, para contratar servicios privados de transporte con chofer \$2,594.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De valores \$2,594.00
+b). De valores \$2,594.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De mensajería \$2,594.00
+c). De mensajería \$2,594.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De sustancias tóxicas o peligrosas \$3,328.00
+d). De sustancias tóxicas o peligrosas \$3,328.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Especializado de pasajeros y carga, y de turismo \$2,992.00
+e). Especializado de pasajeros y carga, y de turismo \$2,992.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Transporte Privado Escolar \$1,558.00
+f). Transporte Privado Escolar \$1,558.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Transporte Privado de Personal \$1,558.00
+g). Transporte Privado de Personal \$1,558.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Transporte de Pasajeros Especializado \$2,594.00
+h). Transporte de Pasajeros Especializado \$2,594.00
 
-(DEROGADO, G.O. 22 DE DICIEMBRE DE 2014)
-
-*REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
-
-Transporte de Pasajeros en Bicicletas o Motocicletas Adaptadas \$1,036.00
+i) (DEROGADO, G.O. 22 DE DICIEMBRE DE 2014)
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Grúas \$2,992.00
+j). Transporte de Pasajeros en Bicicletas o Motocicletas Adaptadas \$1,036.00
+
+*REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
+
+k). Grúas \$2,992.00
 
 *ADICIONADO, G.O. 22 DE DICIEMBRE DE 2014*
 
-Seguridad Privada:
+l) Seguridad Privada:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -7559,7 +7559,7 @@ Seguridad Privada:
 
 5\. Por la realización de estudios técnicos para el establecimiento de itinerarios y bases de servicio y sitios para la prestación del servicio público de transporte colectivo de pasajeros, y de carga \$1,063.00
 
-Autorización y Registro:
+II. Autorización y Registro:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -7569,9 +7569,9 @@ Autorización y Registro:
 
 2\. Autorización especial para transporte de carga mercantil de mensajería en vehículos de más de 3.5 toneladas \$2,594.00
 
-Por el trámite de alta que comprende expedición inicial de placas, tarjeta de circulación y calcomanía, así como por su refrendo para la vigencia anual de las placas de matrícula:
+III. Por el trámite de alta que comprende expedición inicial de placas, tarjeta de circulación y calcomanía, así como por su refrendo para la vigencia anual de las placas de matrícula:
 
-Tratándose de vehículos de servicio público de transporte:
+a) Tratándose de vehículos de servicio público de transporte:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -7583,7 +7583,7 @@ Tratándose de vehículos de servicio público de transporte:
 
 *REFORMADO PRIMER PÁRRAFO, G.O. 22 DE DICIEMBRE DE 2014*
 
-Tratándose de vehículos de servicio privado de transporte:
+b) Tratándose de vehículos de servicio privado de transporte:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -7593,7 +7593,7 @@ Tratándose de vehículos de servicio privado de transporte:
 
 2\. Por el refrendo \$1,382.00
 
-Tratándose de servicio de transporte de carga:
+c) Tratándose de servicio de transporte de carga:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -7603,75 +7603,75 @@ Tratándose de servicio de transporte de carga:
 
 2\. Por el refrendo \$1,461.00
 
-Por reposición de placas, por cada una:
+IV. Por reposición de placas, por cada una:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Vehículos de servicio público de transporte \$1,429.00
+a). Vehículos de servicio público de transporte \$1,429.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Vehículos de servicio particular de transporte \$1,186.00
+b). Vehículos de servicio particular de transporte \$1,186.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Vehículos de servicio de transporte de carga \$1,429.00
+c). Vehículos de servicio de transporte de carga \$1,429.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la expedición de permiso para circular sin placas, tarjeta de circulación o calcomanía, hasta por sesenta días naturales \$1,178.00
+V. Por la expedición de permiso para circular sin placas, tarjeta de circulación o calcomanía, hasta por sesenta días naturales \$1,178.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la expedición de permisos para circular con aditamentos a la carrocería \$435.00
+VI. Por la expedición de permisos para circular con aditamentos a la carrocería \$435.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por reposición de tarjeta de circulación o calcomanía \$295.00
+VII. Por reposición de tarjeta de circulación o calcomanía \$295.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por cambio de carrocería, motor o domicilio y corrección de datos, incluyendo la expedición de nueva tarjeta de circulación \$228.00
+VIII. Por cambio de carrocería, motor o domicilio y corrección de datos, incluyendo la expedición de nueva tarjeta de circulación \$228.00
 
 *REFORMADA, G.O. 22 DE DICIEMBRE DE 2014) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por sustitución de vehículos del servicio público de transporte de pasajeros o del servicio de transporte de carga, en todas sus modalidades, por vehículo, incluyendo la expedición de tarjeta de circulación \$729.00
+IX. Por sustitución de vehículos del servicio público de transporte de pasajeros o del servicio de transporte de carga, en todas sus modalidades, por vehículo, incluyendo la expedición de tarjeta de circulación \$729.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la vigencia anual de la concesión o permiso y la revista \$2,607.00
+X. Por la vigencia anual de la concesión o permiso y la revista \$2,607.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el trámite de baja de vehículo o la suspensión provisional de la prestación del servicio hasta por un año \$749.00
+XI. Por el trámite de baja de vehículo o la suspensión provisional de la prestación del servicio hasta por un año \$749.00
 
 *REFORMADA, G.O. 22 DE DICIEMBRE DE 2014) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la autorización de cesión o transmisión de los derechos y obligaciones de una concesión, por cada vehículo que comprenda, incluyendo la expedición de tarjeta de circulación \$15,709.00
+XII. Por la autorización de cesión o transmisión de los derechos y obligaciones de una concesión, por cada vehículo que comprenda, incluyendo la expedición de tarjeta de circulación \$15,709.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la autorización a centros de capacitación para impartir los cursos a transportistas de pasajeros y de carga y a clínicas para aplicar la evaluación médica integral \$7,487.00
+XIII. Por la autorización a centros de capacitación para impartir los cursos a transportistas de pasajeros y de carga y a clínicas para aplicar la evaluación médica integral \$7,487.00
 
 *REFORMADA, G.O. 22 DE DICIEMBRE DE 2014*
 
-Por el Registro:
+XIV. Por el Registro:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Registro de representantes legales, mandatarios y apoderados de personas morales concesionarias y permisionarios del servicio de transporte, privado y mercantil de pasajeros y de carga \$7,487.00
+a). Registro de representantes legales, mandatarios y apoderados de personas morales concesionarias y permisionarios del servicio de transporte, privado y mercantil de pasajeros y de carga \$7,487.00
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2017) (REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Registro de personas físicas o morales que presten servicios profesionales relacionados con el transporte motivo de su especialidad a particulares y a la Secretaría de Movilidad \$7,487.00
+b). Registro de personas físicas o morales que presten servicios profesionales relacionados con el transporte motivo de su especialidad a particulares y a la Secretaría de Movilidad \$7,487.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Registro o cancelación de gravamen de concesión de transporte \$2,273.00
+c). Registro o cancelación de gravamen de concesión de transporte \$2,273.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por cualquier otro servicio distinto a los señalados en las fracciones anteriores \$435.00
+XV. Por cualquier otro servicio distinto a los señalados en las fracciones anteriores \$435.00
 
 ###### Artículo 221.
 
@@ -7681,105 +7681,105 @@ Para efectos del artículo anterior, tratándose de vehículos habilitados para 
 
 Por los servicios de control vehicular que se presten respecto a vehículos de servicio público de transporte individual de pasajeros (taxi), se pagarán las cuotas siguientes:
 
-Concesión de Servicio Público de Transporte Individual de Pasajeros:
+I. Concesión de Servicio Público de Transporte Individual de Pasajeros:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por su otorgamiento, por cada vehículo que comprenda \$55,091.00
+a). Por su otorgamiento, por cada vehículo que comprenda \$55,091.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por su prórroga, por cada vehículo que comprenda \$11,460.00
+b). Por su prórroga, por cada vehículo que comprenda \$11,460.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por reposición de título concesión \$5,317.00
+c). Por reposición de título concesión \$5,317.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la autorización de cesión o transmisión de los derechos y obligaciones de una concesión \$13,838.00
+d). Por la autorización de cesión o transmisión de los derechos y obligaciones de una concesión \$13,838.00
 
-(DEROGADO, G.O. 22 DE DICIEMBRE DE 2014)
+e) (DEROGADO, G.O. 22 DE DICIEMBRE DE 2014)
 
 *REFORMADA [N. DE E. ESTE PÁRRAFO], G.O. 22 DE DICIEMBRE DE 2014) (REFORMADO EN SU CUOTA [N. DE E. ESTE PÁRRAFO], G.O. 19 DE DICIEMBRE DE 2025*
 
-Permiso para el establecimiento de equipamiento auxiliar de transporte \$1,985.00
+II. Permiso para el establecimiento de equipamiento auxiliar de transporte \$1,985.00
 
 *REFORMADO, G.O. 22 DE DICIEMBRE DE 2014) (REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la realización de estudios técnicos para el establecimiento de equipamiento auxiliar \$1,062.00
+a). Por la realización de estudios técnicos para el establecimiento de equipamiento auxiliar \$1,062.00
 
 *REFORMADO, G.O. 22 DE DICIEMBRE DE 2014) (REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la autorización para operación de base de servicio, por cada cajón vehicular autorizado, por anualidad \$1,822.00
+b). Por la autorización para operación de base de servicio, por cada cajón vehicular autorizado, por anualidad \$1,822.00
 
-Por el trámite de alta que comprende expedición inicial de placas, tarjeta de circulación y calcomanía, así como por su refrendo para la vigencia anual de las placas de matrícula:
-
-*REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
-
-Por el trámite de alta \$2,012.00
+III. Por el trámite de alta que comprende expedición inicial de placas, tarjeta de circulación y calcomanía, así como por su refrendo para la vigencia anual de las placas de matrícula:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el refrendo \$1,459.00
+a). Por el trámite de alta \$2,012.00
+
+*REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
+
+b). Por el refrendo \$1,459.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por reposición de placas, por cada una \$1,454.00
+IV. Por reposición de placas, por cada una \$1,454.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la expedición de permiso para circular sin placas, tarjeta de circulación o calcomanía, hasta por sesenta días naturales \$1,176.00
+V. Por la expedición de permiso para circular sin placas, tarjeta de circulación o calcomanía, hasta por sesenta días naturales \$1,176.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la expedición de permisos para circular con aditamentos a la carrocería \$431.00
+VI. Por la expedición de permisos para circular con aditamentos a la carrocería \$431.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por reposición de tarjeta de circulación o calcomanía \$297.00
+VII. Por reposición de tarjeta de circulación o calcomanía \$297.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por cambio de carrocería, motor o domicilio y corrección de datos, incluyendo la expedición de nueva tarjeta de circulación \$230.00
+VIII. Por cambio de carrocería, motor o domicilio y corrección de datos, incluyendo la expedición de nueva tarjeta de circulación \$230.00
 
 *REFORMADA, G.O. 22 DE DICIEMBRE DE 2014) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por sustitución de vehículos de servicio público de transporte individual de pasajeros, incluyendo la expedición de tarjeta de circulación, por vehículo \$730.00
+IX. Por sustitución de vehículos de servicio público de transporte individual de pasajeros, incluyendo la expedición de tarjeta de circulación, por vehículo \$730.00
 
 *REFORMADA, G.O. 22 DE DICIEMBRE DE 2014) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el trámite de revista vehicular anual \$2,229.00
+X. Por el trámite de revista vehicular anual \$2,229.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el trámite de baja de vehículo y suspensión provisional de la prestación del servicio hasta por un año \$881.00
+XI. Por el trámite de baja de vehículo y suspensión provisional de la prestación del servicio hasta por un año \$881.00
 
-(DEROGADA, G.O. 22 DE DICIEMBRE DE 2014)
+XII. (DEROGADA, G.O. 22 DE DICIEMBRE DE 2014)
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por cualquier otro servicio distinto a los señalados en las fracciones anteriores \$435.00
+XIII. Por cualquier otro servicio distinto a los señalados en las fracciones anteriores \$435.00
 
 *REFORMADA, G.O. 22 DE DICIEMBRE DE 2014*
 
-Por el Registro:
+XIV. Por el Registro:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Registro de representantes legales, mandatarios y apoderados de personas morales concesionarias y permisionarios del servicio de transporte público individual de pasajeros \$7,487.00
+a). Registro de representantes legales, mandatarios y apoderados de personas morales concesionarias y permisionarios del servicio de transporte público individual de pasajeros \$7,487.00
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2017) (REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Registro de personas físicas o morales que presten servicios profesionales relacionados con el transporte motivo de su especialidad a particulares y a la Secretaría de Movilidad \$7,487.00
+b). Registro de personas físicas o morales que presten servicios profesionales relacionados con el transporte motivo de su especialidad a particulares y a la Secretaría de Movilidad \$7,487.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Registro o cancelación de gravamen de concesión de transporte \$2,270.00
+c). Registro o cancelación de gravamen de concesión de transporte \$2,270.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la autorización de modificación de cromática oficial de vehículos del transporte público de taxi, por cada unidad \$1,822.00
+XV. Por la autorización de modificación de cromática oficial de vehículos del transporte público de taxi, por cada unidad \$1,822.00
 
 *REFORMADO, G.O. 22 DE DICIEMBRE DE 2014*
 
@@ -7791,31 +7791,31 @@ Por los servicios de control vehicular que se presten respecto a remolques, se p
 
 *REFORMADO EN SU CUOTA [N. DE E. ESTE PÁRRAFO], G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el trámite de alta que comprende expedición inicial de placa y tarjeta de circulación \$1,717.00
+I. Por el trámite de alta que comprende expedición inicial de placa y tarjeta de circulación \$1,717.00
 
 *DEROGADO SEGUNDO PÁRRAFO, G.O. 30 DE DICIEMBRE DE 2021*
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por refrendo para vigencia anual de placa \$610.00
+II. Por refrendo para vigencia anual de placa \$610.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la expedición de permiso para circular sin placa o tarjeta de circulación por sesenta días \$588.00
+III. Por la expedición de permiso para circular sin placa o tarjeta de circulación por sesenta días \$588.00
 
-(DEROGADA, G.O. 31 DE DICIEMBRE DE 2012)
-
-*REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
-
-Por reposición de tarjeta de circulación o por cambio de propietario o domicilio, incluyendo la expedición de nueva tarjeta de circulación \$283.00
+IV. (DEROGADA, G.O. 31 DE DICIEMBRE DE 2012)
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el trámite de baja \$485.00
+V. Por reposición de tarjeta de circulación o por cambio de propietario o domicilio, incluyendo la expedición de nueva tarjeta de circulación \$283.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por cualquier otro servicio distinto a los señalados en las fracciones anteriores \$472.00
+VI. Por el trámite de baja \$485.00
+
+*REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
+
+VII. Por cualquier otro servicio distinto a los señalados en las fracciones anteriores \$472.00
 
 *ADICIONADO, G.O. 23 DE DICIEMBRE DE 2019*
 
@@ -7829,31 +7829,31 @@ Por los servicios de control vehicular que se presten respecto a motocicletas, m
 
 *REFORMADO EN SU CUOTA [N. DE E. ESTE PÁRRAFO], G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el trámite de alta que comprende expedición inicial de placa y tarjeta de circulación \$709.00
+I. Por el trámite de alta que comprende expedición inicial de placa y tarjeta de circulación \$709.00
 
 *DEROGADO SEGUNDO PÁRRAFO, G.O. 30 DE DICIEMBRE DE 2021*
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por refrendo para vigencia anual de placa \$472.00
+II. Por refrendo para vigencia anual de placa \$472.00
 
-(DEROGADA, G.O. 31 DE DICIEMBRE DE 2012)
-
-*REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
-
-Por reposición de tarjeta de circulación o por cambio de propietario o domicilio o motor y corrección de datos, incluyendo la expedición de nueva tarjeta de circulación \$283.00
+III. (DEROGADA, G.O. 31 DE DICIEMBRE DE 2012)
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la expedición de permiso para circular sin placa o tarjeta de circulación por treinta días \$297.00
+IV. Por reposición de tarjeta de circulación o por cambio de propietario o domicilio o motor y corrección de datos, incluyendo la expedición de nueva tarjeta de circulación \$283.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el trámite de baja de vehículo \$485.00
+V. Por la expedición de permiso para circular sin placa o tarjeta de circulación por treinta días \$297.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por cualquier otro servicio distinto a los señalados en las fracciones anteriores \$230.00
+VI. Por el trámite de baja de vehículo \$485.00
+
+*REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
+
+VII. Por cualquier otro servicio distinto a los señalados en las fracciones anteriores \$230.00
 
 *REFORMADO, G.O. 8 DE OCTUBRE DE 2026*
 
@@ -7871,43 +7871,43 @@ Por los permisos y servicios de control vehicular que se presten respecto de cic
 
 *ADICIONADA, G.O. 22 DE DICIEMBRE DE 2014) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el otorgamiento de permiso para prestar el servicio \$1,539.00
+I. Por el otorgamiento de permiso para prestar el servicio \$1,539.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el trámite de alta que comprende expedición inicial de placa y tarjeta de circulación \$1,539.00
+II. Por el trámite de alta que comprende expedición inicial de placa y tarjeta de circulación \$1,539.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el refrendo para la vigencia anual de placas \$184.00
+III. Por el refrendo para la vigencia anual de placas \$184.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por reposición de tarjeta de circulación \$497.00
+IV. Por reposición de tarjeta de circulación \$497.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por reposición de placa, derivada de pérdida \$1,556.00
+V. Por reposición de placa, derivada de pérdida \$1,556.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por reposición de placa, derivada de mutilación o deterioro \$588.00
+VI. Por reposición de placa, derivada de mutilación o deterioro \$588.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por cambio de propietario o domicilio, incluyendo la expedición de nueva tarjeta de circulación \$497.00
+VII. Por cambio de propietario o domicilio, incluyendo la expedición de nueva tarjeta de circulación \$497.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la expedición de permiso para circular sin placa o tarjeta de circulación \$556.00
+VIII. Por la expedición de permiso para circular sin placa o tarjeta de circulación \$556.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el trámite de baja \$304.00
+IX. Por el trámite de baja \$304.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por cualquier otro servicio distinto a los señalados en las fracciones anteriores \$401.00
+X. Por cualquier otro servicio distinto a los señalados en las fracciones anteriores \$401.00
 
 ###### Artículo 226.
 
@@ -7929,15 +7929,15 @@ Por la expedición o refrendo de placas de demostración, sin engomado:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la expedición \$2,366.00
+a). Por la expedición \$2,366.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el refrendo \$1,835.00
+b). Por el refrendo \$1,835.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la baja \$583.00
+c). Por la baja \$583.00
 
 ###### Artículo 229.
 
@@ -7945,81 +7945,81 @@ Por los servicios relacionados con licencias y permisos para conducir vehículos
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por expedición o reposición de permiso para conducir vehículos particulares, con vigencia única \$587.00
+I. Por expedición o reposición de permiso para conducir vehículos particulares, con vigencia única \$587.00
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 21 DE DICIEMBRE DE 2020*
 
-Por licencia tipo "A" en las siguientes modalidades, por su expedición o renovación:
+II. Por licencia tipo "A" en las siguientes modalidades, por su expedición o renovación:
 
 *ADICIONADO, G.O. 21 DE DICIEMBRE DE 2020) (REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Tipo “A”, para conducir vehículos particulares \$1,142.00
+a). Tipo “A”, para conducir vehículos particulares \$1,142.00
 
 *ADICIONADO, G.O. 31 DE OCTUBRE DE 2024) (REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Tipo “A”, para conducir vehículos particulares, con vigencia permanente \$1,500.00
+b). Tipo “A”, para conducir vehículos particulares, con vigencia permanente \$1,500.00
 
 *REFORMADO, G.O. 8 DE OCTUBRE DE 2026) (REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Tipo "A1", para conducir motocicletas y Vehículos Motorizados Eléctricos Personales \$572.00, y
+c). Tipo "A1", para conducir motocicletas y Vehículos Motorizados Eléctricos Personales \$572.00, y
 
 *REFORMADO, G.O. 8 DE OCTUBRE DE 2026) (REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Tipo "A2", para conducir vehículos particulares, motocicletas y Vehículos Motorizados Eléctricos Personales \$1,142.00
+d). Tipo "A2", para conducir vehículos particulares, motocicletas y Vehículos Motorizados Eléctricos Personales \$1,142.00
 
-Por licencia tarjetón tipo "B" para conducir taxis, por su expedición y renovación:
-
-*REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
-
-Por dos años \$1,418.00
+III. Por licencia tarjetón tipo "B" para conducir taxis, por su expedición y renovación:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por tres años \$2,133.00
-
-Por licencia tarjetón tipo "C" para conducir vehículos de transporte de pasajeros por expedición y renovación:
+a). Por dos años \$1,418.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por dos años \$2,054.00
+b). Por tres años \$2,133.00
+
+IV. Por licencia tarjetón tipo "C" para conducir vehículos de transporte de pasajeros por expedición y renovación:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por tres años \$3,086.00
-
-Por licencia tarjetón tipo "D" para conducir vehículos de transporte de carga, por expedición y renovación:
+a). Por dos años \$2,054.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por dos años \$2,054.00
+b). Por tres años \$3,086.00
+
+V. Por licencia tarjetón tipo "D" para conducir vehículos de transporte de carga, por expedición y renovación:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por tres años \$3,086.00
+a). Por dos años \$2,054.00
+
+*REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
+
+b). Por tres años \$3,086.00
 
 *REFORMADA, G.O. 23 DE DICIEMBRE DE 2019*
 
-Por licencia tarjetón tipo “E” en todas las modalidades, por expedición y renovación:
+VI. Por licencia tarjetón tipo “E” en todas las modalidades, por expedición y renovación:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por dos años \$2,054.00
+a). Por dos años \$2,054.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por tres años \$3,086.00
+b). Por tres años \$3,086.00
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2013*
 
-Por reposición de las licencias a que se refieren las fracciones anteriores, se cobrarán las mismas cuotas que se prevén para la expedición de las mismas, y conservarán la vigencia de la licencia en reposición.
+VII. Por reposición de las licencias a que se refieren las fracciones anteriores, se cobrarán las mismas cuotas que se prevén para la expedición de las mismas, y conservarán la vigencia de la licencia en reposición.
 
 *REFORMADA, G.O. 22 DE DICIEMBRE DE 2014) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por certificación de expedición de antecedente de licencia o permiso \$260.00
+VIII. Por certificación de expedición de antecedente de licencia o permiso \$260.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por expedición de antecedente de licencia o permiso \$260.00
+IX. Por expedición de antecedente de licencia o permiso \$260.00
 
 ###### Artículo 230.
 
@@ -8029,19 +8029,19 @@ Por el servicio de grúa que se preste como consecuencia de la comisión de infr
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Cuando se preste el servicio con vehículos cuya capacidad de arrastre sea de hasta 3.5 toneladas \$1,001.00
+I. Cuando se preste el servicio con vehículos cuya capacidad de arrastre sea de hasta 3.5 toneladas \$1,001.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Cuando se preste el servicio con vehículos cuya capacidad de arrastre sea mayor a 3.5 toneladas \$1,995.00
+II. Cuando se preste el servicio con vehículos cuya capacidad de arrastre sea mayor a 3.5 toneladas \$1,995.00
 
 *REFORMADA, G.O. 23 DE DICIEMBRE DE 2019) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el servicio de retiro de candado inmovilizador que se utiliza en los casos a que se refiere el artículo 33 del Reglamento de Tránsito de la Ciudad de México, los propietarios de los vehículos pagarán una cuota de \$340.00
+III. Por el servicio de retiro de candado inmovilizador que se utiliza en los casos a que se refiere el artículo 33 del Reglamento de Tránsito de la Ciudad de México, los propietarios de los vehículos pagarán una cuota de \$340.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el servicio de retiro de candado inmovilizador colocado por estacionarse en los lugares y rampas designados para personas con discapacidad, los propietarios de los vehículos pagarán una cuota de \$1,541.00
+IV. Por el servicio de retiro de candado inmovilizador colocado por estacionarse en los lugares y rampas designados para personas con discapacidad, los propietarios de los vehículos pagarán una cuota de \$1,541.00
 
 El derecho a que se refiere este artículo se causará por la sola prestación del servicio, con independencia de las sanciones administrativas que procedan.
 
@@ -8117,49 +8117,49 @@ Por los servicios relacionados con la expedición de certificados, licencias, es
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2017) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el análisis, estudio y, en su caso, expedición de certificado de acreditación de uso del suelo por derechos adquiridos, se pagará el derecho respectivo por cada uno \$2,425.00
+I. Por el análisis, estudio y, en su caso, expedición de certificado de acreditación de uso del suelo por derechos adquiridos, se pagará el derecho respectivo por cada uno \$2,425.00
 
-Por el dictamen de estudio de impacto urbano que efectúe la autoridad competente, modificación o su prórroga:
-
-*REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
-
-En los proyectos de vivienda que tengan más de 10,000 metros cuadrados de construcción \$4,109.00
+II. Por el dictamen de estudio de impacto urbano que efectúe la autoridad competente, modificación o su prórroga:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-En los proyectos que incluyan oficinas, comercios, industrias, servicios o equipamientos, por más de 5,000 metros cuadrados de construcción, así como las estaciones de servicio de combustibles y crematorios \$8,203.00
+a). En los proyectos de vivienda que tengan más de 10,000 metros cuadrados de construcción \$4,109.00
+
+*REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
+
+b). En los proyectos que incluyan oficinas, comercios, industrias, servicios o equipamientos, por más de 5,000 metros cuadrados de construcción, así como las estaciones de servicio de combustibles y crematorios \$8,203.00
 
 *REFORMADA, G.O. 14 DE FEBRERO DE 2011) (REFORMADO EN SU CUOTA [N. DE E. ESTE PÁRRAFO], G.O. 19 DE DICIEMBRE DE 2025*
 
-Por certificado único de zonificación de uso del suelo \$2,104.00
+III. Por certificado único de zonificación de uso del suelo \$2,104.00
 
 *ADICIONADO, G. O. 31 DE DICIEMBRE DE 2013) (REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por certificado único de zonificación de uso de suelo, emitido a través de un sistema electrónico \$2,104.00
+a). Por certificado único de zonificación de uso de suelo, emitido a través de un sistema electrónico \$2,104.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por Certificado de Uso del Suelo por Reconocimiento de Actividad, emitido a través de un sistema electrónico \$2,104.00
+b). Por Certificado de Uso del Suelo por Reconocimiento de Actividad, emitido a través de un sistema electrónico \$2,104.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Dictamen de informe preliminar \$4,090.00
+IV. Dictamen de informe preliminar \$4,090.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por solicitud de modificación a los programas iniciada a solicitud de una persona distinta de los diputados del Congreso; de un órgano de representación ciudadana; de una dependencia, órgano o entidad de la Administración Pública o de una dependencia o entidad de la Administración Pública Federal \$7,900.00
+V. Por solicitud de modificación a los programas iniciada a solicitud de una persona distinta de los diputados del Congreso; de un órgano de representación ciudadana; de una dependencia, órgano o entidad de la Administración Pública o de una dependencia o entidad de la Administración Pública Federal \$7,900.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la resolución de modificación a los programas para cambiar el uso del suelo urbano en predios particulares, para destinarlos al comercio, servicios de bajo impacto urbano o a la micro y pequeña industria \$3,951.00
+VI. Por la resolución de modificación a los programas para cambiar el uso del suelo urbano en predios particulares, para destinarlos al comercio, servicios de bajo impacto urbano o a la micro y pequeña industria \$3,951.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el dictamen de Constitución de Polígono de Actuación \$7,489.00
+VII. Por el dictamen de Constitución de Polígono de Actuación \$7,489.00
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2017) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el dictamen de aplicación del Sistema de Transferencia de Potencialidades, predio receptor \$7,489.00
+VIII. Por el dictamen de aplicación del Sistema de Transferencia de Potencialidades, predio receptor \$7,489.00
 
 Tratándose de estudios y dictámenes de incremento de densidad, relacionados con viviendas de interés social, no se estará obligado al pago de los derechos correspondientes.
 
@@ -8185,11 +8185,11 @@ Por los servicios de almacenaje de bienes en bodegas o locales proporcionados po
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Cuando los bienes ocupen hasta tres metros cuadrados de superficie y hasta tres metros de altura, por día \$16.00
+I. Cuando los bienes ocupen hasta tres metros cuadrados de superficie y hasta tres metros de altura, por día \$16.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por cada metro o fracción que exceda de la superficie o de la altura mencionada, por día \$6.90
+II. Por cada metro o fracción que exceda de la superficie o de la altura mencionada, por día \$6.90
 
 El derecho de almacenaje se pagará a partir del día de ingreso de los bienes en las bodegas o locales de la Ciudad de México, con excepción de lo establecido en los artículos 408, cuarto párrafo y 417, segundo párrafo de este Código.
 
@@ -8211,59 +8211,59 @@ Para el caso de bienes embargados por las autoridades fiscales, el procedimiento
 
 Por los servicios de publicaciones, que preste la Ciudad de México, se pagará el derecho de publicaciones conforme a las siguientes cuotas:
 
-Publicaciones en el Boletín Judicial:
+I. Publicaciones en el Boletín Judicial:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Hasta 80 palabras \$59.00
+a). Hasta 80 palabras \$59.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Hasta 120 palabras \$87.00
+b). Hasta 120 palabras \$87.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Hasta 160 palabras \$112.00
+c). Hasta 160 palabras \$112.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Hasta 200 palabras \$141.00
+d). Hasta 200 palabras \$141.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por mayor número, además de la cuota anterior por cada palabra \$0.90
+e). Por mayor número, además de la cuota anterior por cada palabra \$0.90
 
 *REFORMADO PRIMER PÁRRAFO, G.O. 29 DE DICIEMBRE DE 2016*
 
-Publicaciones en la Gaceta Oficial de la Ciudad de México:
+II. Publicaciones en la Gaceta Oficial de la Ciudad de México:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por plana entera \$2,759.00
+a). Por plana entera \$2,759.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por media plana \$1,484.00
+b). Por media plana \$1,484.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por un cuarto de plana \$924.00
+c). Por un cuarto de plana \$924.00
 
 *REFORMADO PRIMER PÁRRAFO, G.O. 29 DE DICIEMBRE DE 2016*
 
-Publicaciones urgentes en la Gaceta Oficial de la Ciudad de México:
+III. Publicaciones urgentes en la Gaceta Oficial de la Ciudad de México:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por plana entera \$5,772.00
+a). Por plana entera \$5,772.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por media plana \$3,101.00
+b). Por media plana \$3,101.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por un cuarto de plana \$1,931.00
+c). Por un cuarto de plana \$1,931.00
 
 Para los efectos de la presente fracción se consideran publicaciones urgentes aquellas que sean realizadas dentro de los 3 días siguientes a la presentación de la solicitud respectiva.
 
@@ -8361,55 +8361,55 @@ Cuando en la constitución de un polígono de actuación y/o la aplicación de u
 
 Por los servicios de recolección, recepción y disposición final de residuos sólidos que generen los establecimientos mercantiles, empresas, fábricas, comerciantes en vía pública, tianguis y mercados sobre ruedas, mercados públicos, centros de abasto, grandes concentraciones comerciales, industrias y similares, así como las dependencias y entidades federales, generadoras de residuos sólidos en alto volumen que presta el Gobierno de la Ciudad de México, se pagarán los derechos correspondientes por cada kilogramo que exceda los 50 kilogramos, conforme a las siguientes cuotas:
 
-Por servicio de recolección:
+I. Por servicio de recolección:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De residuos sólidos urbanos separados, por cada kilogramo, excepto poda \$2.00
+a). De residuos sólidos urbanos separados, por cada kilogramo, excepto poda \$2.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De residuos de poda, por cada kilogramo \$3.60
+b). De residuos de poda, por cada kilogramo \$3.60
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De residuos de manejo especial, por cada kilogramo, excepto construcción \$5.10
+c). De residuos de manejo especial, por cada kilogramo, excepto construcción \$5.10
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De residuos de construcción, en vehículos registrados y autorizados, por cada kilogramo \$0.95
+d). De residuos de construcción, en vehículos registrados y autorizados, por cada kilogramo \$0.95
 
-Por servicio de recepción:
-
-*REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
-
-En estaciones de transferencia, por cada kilogramo de residuos sólidos urbanos separados, excepto poda \$1.10
+II. Por servicio de recepción:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-En estaciones de transferencia, por cada kilogramo de residuos sólidos de poda \$2.30
+a). En estaciones de transferencia, por cada kilogramo de residuos sólidos urbanos separados, excepto poda \$1.10
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-En centros de compostaje registrados y autorizados, por cada kilogramo de residuos orgánicos y/o de poda \$2.30
-
-Por el servicio de recepción de residuos de la construcción:
+b). En estaciones de transferencia, por cada kilogramo de residuos sólidos de poda \$2.30
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-En estaciones de transferencia, por cada kilogramo \$0.70
+c). En centros de compostaje registrados y autorizados, por cada kilogramo de residuos orgánicos y/o de poda \$2.30
+
+III. Por el servicio de recepción de residuos de la construcción:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-En sitio de disposición final autorizado, por cada kilogramo \$0.23
+a). En estaciones de transferencia, por cada kilogramo \$0.70
+
+*REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
+
+b). En sitio de disposición final autorizado, por cada kilogramo \$0.23
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el servicio de recepción de residuos sólidos urbanos separados en sitios de disposición final, por cada kilogramo, excepto poda \$0.50
+IV. Por el servicio de recepción de residuos sólidos urbanos separados en sitios de disposición final, por cada kilogramo, excepto poda \$0.50
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el servicio de recepción de residuos no peligrosos de manejo especial en sitios de disposición final, por cada kilogramo \$0.95
+V. Por el servicio de recepción de residuos no peligrosos de manejo especial en sitios de disposición final, por cada kilogramo \$0.95
 
 Para los efectos de estos derechos se considerarán residuos de manejo especial aquellos establecidos en la legislación aplicable.
 
@@ -8439,27 +8439,27 @@ La Secretaría celebrará convenios con los Órganos Político-Administrativos a
 
 Por el otorgamiento de permisos, licencias y autorizaciones, por un año, para prestar servicios o realizar actividades de seguridad privada en la Ciudad de México, así como por su revalidación, conforme a lo establecido en la legislación de la materia para la Ciudad de México, se pagarán derechos de acuerdo a las cuotas que a continuación se establecen:
 
-Permisos:
+a) Permisos:
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Seguridad y protección personal \$20,623.00
+I. Seguridad y protección personal \$20,623.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Vigilancia y protección de bienes \$19,477.00
+II. Vigilancia y protección de bienes \$19,477.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Custodia, traslado y vigilancia de bienes o valores \$22,915.00
+III. Custodia, traslado y vigilancia de bienes o valores \$22,915.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Localización e información de personas y bienes \$18,336.00
+IV. Localización e información de personas y bienes \$18,336.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Actividades inherentes a la seguridad privada \$17,417.00
+V. Actividades inherentes a la seguridad privada \$17,417.00
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2013*
 
@@ -8467,7 +8467,7 @@ Por la revalidación anual de los permisos a que se refiere este inciso, se paga
 
 *REFORMADO EN SU CUOTA [N. DE E. ESTE PÁRRAFO], G.O. 19 DE DICIEMBRE DE 2025*
 
-Licencias tipos "A" o "B", para la prestación de servicios de seguridad privada a terceros \$460.00
+b). Licencias tipos "A" o "B", para la prestación de servicios de seguridad privada a terceros \$460.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -8479,7 +8479,7 @@ Por la revalidación anual de las licencias a que se refiere este inciso, se pag
 
 *REFORMADO EN SU CUOTA [N. DE E. ESTE PÁRRAFO], G.O. 19 DE DICIEMBRE DE 2025*
 
-Autorizaciones a personas físicas o morales, para que realicen actividades de seguridad privada \$6,878.00
+c). Autorizaciones a personas físicas o morales, para que realicen actividades de seguridad privada \$6,878.00
 
 Por la revalidación anual de las autorizaciones a que se refiere este inciso, se pagará el mismo monto que se pagó por su otorgamiento.
 
@@ -8505,79 +8505,79 @@ Por la expedición de la constancia de certificación de aptitud, idoneidad y co
 
 Tratándose de los servicios que a continuación se enumeran que sean prestados por cualquiera de las autoridades administrativas y judiciales de la Ciudad de México y por la Fiscalía, se pagarán derechos conforme a las cuotas que para cada caso se indican, salvo en aquellos que en otros artículos de este Capítulo se establezcan cuotas distintas:
 
-Expedición de copias certificadas:
+I. Expedición de copias certificadas:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Heliográficas de plano \$478.00
+a). Heliográficas de plano \$478.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De planos en material distinto al inciso anterior \$480.00
+b). De planos en material distinto al inciso anterior \$480.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De documentos, por cada página tamaño carta u oficio \$18.00
+c). De documentos, por cada página tamaño carta u oficio \$18.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Expedición de copias simples de los documentos mencionados en los incisos a) y b) \$371.00
+d). Expedición de copias simples de los documentos mencionados en los incisos a) y b) \$371.00
 
 *REFORMADO PRIMER PÁRRAFO, G.O. 29 DE DICIEMBRE DE 2016*
 
-Expedición de copias simples o fotostáticas de documentos, tamaño carta u oficio, excepto los que obren en autos de los órganos judiciales de la Ciudad de México y en Agencias del Ministerio Público de la Ciudad de México:
+II. Expedición de copias simples o fotostáticas de documentos, tamaño carta u oficio, excepto los que obren en autos de los órganos judiciales de la Ciudad de México y en Agencias del Ministerio Público de la Ciudad de México:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Copia simple o fotostática, por una sola cara \$3.30
+a). Copia simple o fotostática, por una sola cara \$3.30
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Copia simple o fotostática en reducción o ampliación, por una sola cara \$3.30
+b). Copia simple o fotostática en reducción o ampliación, por una sola cara \$3.30
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por reposición de constancia o duplicado de la misma \$71.00
+III. Por reposición de constancia o duplicado de la misma \$71.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Compulsa de documentos, por página \$15.00
+IV. Compulsa de documentos, por página \$15.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la búsqueda de documento original en los archivos oficiales \$108.00
+V. Por la búsqueda de documento original en los archivos oficiales \$108.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Legalización de firma y sello de documento público \$128.00
+VI. Legalización de firma y sello de documento público \$128.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Apostilla en documento público \$128.00
+VII. Apostilla en documento público \$128.00
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2013) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Constancia de adeudos, por cada cuenta, placa o Registro Federal de Contribuyentes \$228.00
+VIII. Constancia de adeudos, por cada cuenta, placa o Registro Federal de Contribuyentes \$228.00
 
-(DEROGADA, G.O. 31 DE DICIEMBRE DE 2013)
+IX. (DEROGADA, G.O. 31 DE DICIEMBRE DE 2013)
 
-(DEROGADA, G.O. 30 DE DICIEMBRE DE 2011)
+X. (DEROGADA, G.O. 30 DE DICIEMBRE DE 2011)
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2013) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por certificaciones de pago, por cada cuenta, placa o Registro Federal de Contribuyentes \$114.00
+XI. Por certificaciones de pago, por cada cuenta, placa o Registro Federal de Contribuyentes \$114.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por cualquier otra certificación o expedición de constancias distintas a las señaladas en las fracciones anteriores \$228.00
+XII. Por cualquier otra certificación o expedición de constancias distintas a las señaladas en las fracciones anteriores \$228.00
 
-Por autorización para la práctica de avalúos para efectos fiscales:
+XIII. Por autorización para la práctica de avalúos para efectos fiscales:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la autorización a personas morales cuyo objeto sea la realización de avalúos \$21,133.00
+a). Por la autorización a personas morales cuyo objeto sea la realización de avalúos \$21,133.00
 
-Por la revalidación multianual de la autorización a que se refiere el inciso anterior:
+b) Por la revalidación multianual de la autorización a que se refiere el inciso anterior:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -8593,19 +8593,19 @@ Por la revalidación multianual de la autorización a que se refiere el inciso a
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la autorización a corredores públicos \$11,742.00
+c). Por la autorización a corredores públicos \$11,742.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la revalidación anual de la autorización a corredores públicos \$6,200.00
+d). Por la revalidación anual de la autorización a corredores públicos \$6,200.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el registro como perito valuador para auxiliar en la práctica de avalúos \$9,392.00
+e). Por el registro como perito valuador para auxiliar en la práctica de avalúos \$9,392.00
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2013*
 
-Por la revalidación multianual del registro a que se refiere el inciso anterior:
+f) Por la revalidación multianual del registro a que se refiere el inciso anterior:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -8621,11 +8621,11 @@ Por la revalidación multianual del registro a que se refiere el inciso anterior
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el registro como perito valuador independiente en la práctica de avalúos \$18,784.00
+g). Por el registro como perito valuador independiente en la práctica de avalúos \$18,784.00
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2013*
 
-Por la revalidación multianual del registro a que se refiere el inciso anterior:
+h) Por la revalidación multianual del registro a que se refiere el inciso anterior:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -8641,41 +8641,41 @@ Por la revalidación multianual del registro a que se refiere el inciso anterior
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el examen de materia de valuación inmobiliaria \$7,274.00
+i). Por el examen de materia de valuación inmobiliaria \$7,274.00
 
-(DEROGADA, G.O. 30 DE DICIEMBRE DE 2010)
+XIV. (DEROGADA, G.O. 30 DE DICIEMBRE DE 2010)
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2017) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la tramitación de la constitución de la sociedad de convivencia incluida la ratificación y el registro \$98.00
+XV. Por la tramitación de la constitución de la sociedad de convivencia incluida la ratificación y el registro \$98.00
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 23 DE DICIEMBRE DE 2019*
 
-Por los servicios que prestan las Alcaldías respecto de las modificaciones y/o terminación de la sociedad de convivencia se pagará conforme a lo siguiente:
+XVI. Por los servicios que prestan las Alcaldías respecto de las modificaciones y/o terminación de la sociedad de convivencia se pagará conforme a lo siguiente:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Inscripción de modificación y adición a la sociedad de convivencia \$3,319.00
+a). Inscripción de modificación y adición a la sociedad de convivencia \$3,319.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Registro del aviso de terminación de la sociedad de convivencia \$3,319.00
+b). Registro del aviso de terminación de la sociedad de convivencia \$3,319.00
 
 *REFORMADO PRIMER PÁRRAFO, G.O. 29 DE DICIEMBRE DE 2016*
 
-Por la expedición de las copias de expedientes o documentos que obren en autos de los órganos judiciales de la Ciudad de México, así como de las Averiguaciones Previas o carpetas de investigación de las Agencias del Ministerio Público de la Ciudad de México, por cada página tamaño carta u oficio, las siguientes:
+XVII. Por la expedición de las copias de expedientes o documentos que obren en autos de los órganos judiciales de la Ciudad de México, así como de las Averiguaciones Previas o carpetas de investigación de las Agencias del Ministerio Público de la Ciudad de México, por cada página tamaño carta u oficio, las siguientes:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Copias simples \$3.40
+a). Copias simples \$3.40
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Copias certificadas \$8.40
+b). Copias certificadas \$8.40
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Para las videograbaciones o cualquier otro medio digital, electrónico, óptico o de cualquier tecnología \$43.00
+c) Para las videograbaciones o cualquier otro medio digital, electrónico, óptico o de cualquier tecnología \$43.00
 
 La cuota indicada en la fracción XI de este artículo, comprenderá la totalidad de los registros de pago que se contengan en el sistema computarizado de la Secretaría, por número de cuenta, placa o registro.
 
@@ -8697,13 +8697,13 @@ Por la expedición en copia certificada, simple o fotostática o reproducción d
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2017) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De copias certificadas o versiones públicas de documentos en tamaño carta u oficio, por cada página \$3.40
+I. De copias certificadas o versiones públicas de documentos en tamaño carta u oficio, por cada página \$3.40
 
-(DEROGADA, G.O. 29 DE DICIEMBRE DE 2016)
+II. (DEROGADA, G.O. 29 DE DICIEMBRE DE 2016)
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 31 DE DICIEMBRE DE 2017) (REFORMADO EN SU CUOTA [N. DE E. ESTE PÁRRAFO], G.O. 19 DE DICIEMBRE DE 2025*
 
-De copias simples o fotostáticas, de documentos en tamaño carta u oficio, por cada página \$0.94
+III. De copias simples o fotostáticas, de documentos en tamaño carta u oficio, por cada página \$0.94
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2017*
 
@@ -8711,21 +8711,21 @@ Para efectos de esta fracción, la determinación de montos a cubrir, se deberá
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De planos, por cada uno \$148.00
+IV. De planos, por cada uno \$148.00
 
-(DEROGADA, G.O. 29 DE DICIEMBRE DE 2016)
-
-*REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
-
-De discos compactos, por cada uno \$31.00
+V. (DEROGADA, G.O. 29 DE DICIEMBRE DE 2016)
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De audiocasetes, por cada uno \$31.00
+VI. De discos compactos, por cada uno \$31.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De videocasetes, por cada uno \$81.00
+VII. De audiocasetes, por cada uno \$31.00
+
+*REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
+
+VIII. De videocasetes, por cada uno \$81.00
 
 ###### Artículo 249 BIS.
 
@@ -8735,19 +8735,19 @@ Tratándose de los servicios que sean prestados por la Secretaría de Desarrollo
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Certificación de profesional inmobiliario, así como su revalidación \$2,105.00
+I. Certificación de profesional inmobiliario, así como su revalidación \$2,105.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Registro como profesional inmobiliario \$2,105.00
+II. Registro como profesional inmobiliario \$2,105.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Registro como capacitador inmobiliario \$2,105.00
+III. Registro como capacitador inmobiliario \$2,105.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el examen en materia de servicios profesionales inmobiliarios \$2,105.00
+IV. Por el examen en materia de servicios profesionales inmobiliarios \$2,105.00
 
 ###### Artículo 249 TER.
 
@@ -8757,35 +8757,35 @@ Por los servicios que preste la Secretaría de Educación, Ciencia, Tecnología 
 
 *ADICIONADA, G.O. 30 DE DICIEMBRE DE 2015*
 
-Por solicitud, estudio y resolución del reconocimiento de validez oficial de estudios:
+I. Por solicitud, estudio y resolución del reconocimiento de validez oficial de estudios:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Educación superior \$93,448.00
+a). Educación superior \$93,448.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Educación media superior o equivalente y de formación para el trabajo \$50,462.00
+b). Educación media superior o equivalente y de formación para el trabajo \$50,462.00
 
 *ADICIONADA, G.O. 30 DE DICIEMBRE DE 2015*
 
-Por vigencia anual de derechos por reconocimiento de validez oficial de estudios a escuelas particulares:
+II. Por vigencia anual de derechos por reconocimiento de validez oficial de estudios a escuelas particulares:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Educación superior \$12,917.00
+a). Educación superior \$12,917.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Educación media superior o equivalente y de formación para el trabajo \$9,726.00
+b). Educación media superior o equivalente y de formación para el trabajo \$9,726.00
 
 *ADICIONADA, G.O. 30 DE DICIEMBRE DE 2015*
 
-Por cambios diversos al reconocimiento de validez oficial de estudios:
+III. Por cambios diversos al reconocimiento de validez oficial de estudios:
 
 *REFORMADO [N. DE E. CON SUS NUMERALES], G.O. 31 DE DICIEMBRE DE 2018*
 
-Por cambio de plan o programa de estudio o modalidad:
+a) Por cambio de plan o programa de estudio o modalidad:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -8795,7 +8795,7 @@ Por cambio de plan o programa de estudio o modalidad:
 
 2\. Educación media superior o equivalente y de formación para el trabajo \$36,098.00
 
-Por cambio de titular del reconocimiento de validez oficial de estudios:
+b) Por cambio de titular del reconocimiento de validez oficial de estudios:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -8805,7 +8805,7 @@ Por cambio de titular del reconocimiento de validez oficial de estudios:
 
 2\. Educación media superior o equivalente y de formación para el trabajo \$12,799.00
 
-Por cambio de domicilio o reapertura de plantel:
+c) Por cambio de domicilio o reapertura de plantel:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -8817,11 +8817,11 @@ Por cambio de domicilio o reapertura de plantel:
 
 *ADICIONADA, G.O. 31 DE DICIEMBRE DE 2017) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la reposición de certificado de terminación de estudios \$56.00
+IV. Por la reposición de certificado de terminación de estudios \$56.00
 
 *ADICIONADA, G.O. 31 DE DICIEMBRE DE 2017) (REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la certificación parcial de estudios \$44.00
+V. Por la certificación parcial de estudios \$44.00
 
 ###### Artículo 249 QUATER.
 
@@ -8847,23 +8847,23 @@ Por los servicios de revisión de datos catastrales en gabinete o mediante levan
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por revisión de datos catastrales de gabinete, cuando el inmueble no rebase los 1000 m2 de terreno y/o de construcción, por cada número de cuenta predial \$856.00
+I. Por revisión de datos catastrales de gabinete, cuando el inmueble no rebase los 1000 m2 de terreno y/o de construcción, por cada número de cuenta predial \$856.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por revisión de datos catastrales de gabinete cuando el inmueble rebase 1000 m2 de terreno más construcción, por cada número de cuenta predial \$1,711.00
+II. Por revisión de datos catastrales de gabinete cuando el inmueble rebase 1000 m2 de terreno más construcción, por cada número de cuenta predial \$1,711.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por revisión de datos catastrales mediante levantamiento físico de un inmueble para corrección de uso, tipo, clase, superficie de construcción o superficie de terreno, cuando éste no rebase los 1000 m2 de superficies de terreno más construcción, por cada número de cuenta predial o por predio fusionado \$1,461.00
+III. Por revisión de datos catastrales mediante levantamiento físico de un inmueble para corrección de uso, tipo, clase, superficie de construcción o superficie de terreno, cuando éste no rebase los 1000 m2 de superficies de terreno más construcción, por cada número de cuenta predial o por predio fusionado \$1,461.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por revisión de datos catastrales mediante levantamiento físico de inmueble para corrección de uso, tipo, clase, superficie de construcción o superficie de terreno y un uso diferente al pecuario, agrícola, forestal o de pastoreo controlado, se cobrará la cuota establecida en la fracción III de este artículo más una cuota sobre el excedente de los 1000 m2 de \$2.40 xm2
+IV. Por revisión de datos catastrales mediante levantamiento físico de inmueble para corrección de uso, tipo, clase, superficie de construcción o superficie de terreno y un uso diferente al pecuario, agrícola, forestal o de pastoreo controlado, se cobrará la cuota establecida en la fracción III de este artículo más una cuota sobre el excedente de los 1000 m2 de \$2.40 xm2
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por revisión de datos catastrales mediante levantamiento de un inmueble para corrección de uso, tipo, clase, superficie de construcción o superficie de terreno, cuando éste rebase los 1000 m2, de superficies de terreno y/o de construcción y tenga un uso pecuario, agrícola, forestal o de pastoreo controlado, se cobrará la cuota establecida en la fracción III de este artículo más una cuota sobre el excedente de los 1000 m2 de \$1.20 xm2
+V. Por revisión de datos catastrales mediante levantamiento de un inmueble para corrección de uso, tipo, clase, superficie de construcción o superficie de terreno, cuando éste rebase los 1000 m2, de superficies de terreno y/o de construcción y tenga un uso pecuario, agrícola, forestal o de pastoreo controlado, se cobrará la cuota establecida en la fracción III de este artículo más una cuota sobre el excedente de los 1000 m2 de \$1.20 xm2
 
 Quedan exentos del pago de servicios de levantamiento físico a que se refiere este artículo, los contribuyentes que soliciten este servicio por primera vez, siempre que se inscriba al padrón catastral el predio objeto a examen.
 
@@ -8873,19 +8873,19 @@ Quedan exentos del pago de servicios de levantamiento físico a que se refiere e
 
 Por los servicios de información catastral que preste la Ciudad de México, se pagarán los derechos conforme a las siguientes cuotas:
 
-Una vez realizada la búsqueda, previo pago de derechos establecidos en la fracción V, del artículo 248 de este Código, se efectuará la expedición de copias fotostáticas de planos catastrales y de fotografías aéreas de:
+I. Una vez realizada la búsqueda, previo pago de derechos establecidos en la fracción V, del artículo 248 de este Código, se efectuará la expedición de copias fotostáticas de planos catastrales y de fotografías aéreas de:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Cartografía catastral a nivel de manzana con la delimitación de predios y con información del predio de interés a escala 1:1,000 por cada hoja \$360.00
+a). Cartografía catastral a nivel de manzana con la delimitación de predios y con información del predio de interés a escala 1:1,000 por cada hoja \$360.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Planos catastrales correspondientes a un predio, con acotaciones a la escala que se requiera \$626.00
+b). Planos catastrales correspondientes a un predio, con acotaciones a la escala que se requiera \$626.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-De fotografía aérea de tamaño de 23 x 23 centímetros, a escala 1:4,500 o 1:10,000, por cada hoja \$3.40
+c). De fotografía aérea de tamaño de 23 x 23 centímetros, a escala 1:4,500 o 1:10,000, por cada hoja \$3.40
 
 En caso de que la información referida se requiera en copias certificadas, deberá adicionarse el monto señalado en el artículo 248, fracción I, inciso b) del presente Código.
 
@@ -8929,27 +8929,27 @@ Por los servicios para las autorizaciones y certificaciones a las que se refiere
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la expedición de certificados de venta de animales en establecimientos comerciales, ferias y exposiciones que se dedican a la venta de mascotas \$406.00
+I. Por la expedición de certificados de venta de animales en establecimientos comerciales, ferias y exposiciones que se dedican a la venta de mascotas \$406.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la expedición de certificados veterinarios de salud por la venta de mascotas \$272.00
+II. Por la expedición de certificados veterinarios de salud por la venta de mascotas \$272.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Liberación de animales en centros de control animal \$71.00
+III. Liberación de animales en centros de control animal \$71.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Autorización para la cría de animales \$272.00
+IV. Autorización para la cría de animales \$272.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Certificados para el adiestramiento de perros de seguridad \$1,355.00
+V. Certificados para el adiestramiento de perros de seguridad \$1,355.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el servicio de monta o tiro deportivo \$1,355.00
+VI. Por el servicio de monta o tiro deportivo \$1,355.00
 
 El pago de estos servicios será anual y los montos recibidos serán destinados al fondo para la protección de los animales que la Ley de Protección a los Animales prevé.
 
@@ -8961,19 +8961,19 @@ Por los servicios de Protección Ciudadana, se pagarán derechos conforme a las 
 
 *REFORMADO PRIMER PÁRRAFO, G.O. 29 DE DICIEMBRE DE 2016*
 
-Del Heroico Cuerpo de Bomberos de la Ciudad de México:
+A) Del Heroico Cuerpo de Bomberos de la Ciudad de México:
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el visto bueno para la celebración de espectáculos públicos masivos en lo relativo a extintores, señalización para el caso de incendio y sismos, rutas de evacuación y salidas de emergencia \$5,988.00
+I. Por el visto bueno para la celebración de espectáculos públicos masivos en lo relativo a extintores, señalización para el caso de incendio y sismos, rutas de evacuación y salidas de emergencia \$5,988.00
 
 *REFORMADA EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por la supervisión de campo en los lugares donde se celebren espectáculos públicos masivos \$8,380.00
+II. Por la supervisión de campo en los lugares donde se celebren espectáculos públicos masivos \$8,380.00
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 31 DE DICIEMBRE DE 2018*
 
-De la Secretaría de Seguridad Ciudadana de la Ciudad de México:
+B) De la Secretaría de Seguridad Ciudadana de la Ciudad de México:
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2018*
 
@@ -9069,15 +9069,15 @@ Por la emisión o renovación del Dictamen Técnico sobre Prevención de Incendi
 
 Por los servicios de evaluación y dictaminación del Estudio de Impacto de Movilidad que a continuación se indican, se cubrirán por concepto de derechos, las siguientes cuotas:
 
-Por el dictamen de estudio de impacto de movilidad que efectúe la autoridad competente, en las siguientes modalidades:
+I. Por el dictamen de estudio de impacto de movilidad que efectúe la autoridad competente, en las siguientes modalidades:
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Manifestación de impacto de movilidad general \$8,428.00
+a). Manifestación de impacto de movilidad general \$8,428.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Manifestación de impacto de movilidad específica \$12,834.00
+b). Manifestación de impacto de movilidad específica \$12,834.00
 
 #### Capítulo X · De los Derechos por el Uso o Aprovechamiento de Bienes del Dominio Público
 
@@ -9137,13 +9137,13 @@ El suministro de agua hasta por 30 m3 y energía eléctrica están comprendidos 
 
 Cuando los contribuyentes cumplan con la obligación de pagar la contribución establecida en este artículo, en forma anticipada, tendrán derecho a una reducción, en los términos siguientes:
 
-Del 10%, cuando se efectúe el pago del primer semestre del año, durante los meses de enero y febrero del mismo ejercicio;
+I. Del 10%, cuando se efectúe el pago del primer semestre del año, durante los meses de enero y febrero del mismo ejercicio;
 
 *REFORMADA, G. O. 31 DE DICIEMBRE DE 2013*
 
-Del 10%, cuando se efectúe el pago del segundo semestre del año, a más tardar en el mes de agosto del mismo ejercicio, y
+II. Del 10%, cuando se efectúe el pago del segundo semestre del año, a más tardar en el mes de agosto del mismo ejercicio, y
 
-(DEROGADA, G. O. 31 DE DICIEMBRE DE 2013)
+III. (DEROGADA, G. O. 31 DE DICIEMBRE DE 2013)
 
 *REFORMADO, G.O. 23 DE DICIEMBRE DE 2019*
 
@@ -9157,7 +9157,7 @@ Los recursos que se obtengan en exceso a los asignados en la Ley de Ingresos de 
 
 Están obligadas al pago de estos derechos, las personas físicas y morales que utilicen agua de fuentes diversas a la red de suministro de agua potable de la Ciudad de México, por las descargas de este líquido en la red de drenaje, este concepto incluye la conservación y el mantenimiento de la infraestructura hidráulica destinada a las descargas, así como la conducción de las mismas.
 
-En el caso de que la fuente de abastecimiento de agua cuente con medidor, el monto del derecho de descarga se calculará tomando como base el 80% del volumen de agua extraída, al que se le aplicará la cuota que corresponda por metro cúbico a que se refiere la tabla siguiente:
+I. En el caso de que la fuente de abastecimiento de agua cuente con medidor, el monto del derecho de descarga se calculará tomando como base el 80% del volumen de agua extraída, al que se le aplicará la cuota que corresponda por metro cúbico a que se refiere la tabla siguiente:
 
 *REFORMADA, G.O. 23 DE DICIEMBRE DE 2019) (REFORMADA EN SUS CUOTAS, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -9193,11 +9193,11 @@ MAS DE 1500 En adelante \$127,480.79 \$105.52
 
 *REFORMADO PRIMER PÁRRAFO, G.O. 29 DE DICIEMBRE DE 2016*
 
-El usuario que haya optado por instalar dispositivos permanentes de medición continua en las descargas a la red de drenaje del agua que provenga de fuentes diversas a la red de suministro de la Ciudad de México, pagará los derechos de descarga de acuerdo a la cuota que corresponda por metro cúbico a que se refiere la tabla anterior.
+II. El usuario que haya optado por instalar dispositivos permanentes de medición continua en las descargas a la red de drenaje del agua que provenga de fuentes diversas a la red de suministro de la Ciudad de México, pagará los derechos de descarga de acuerdo a la cuota que corresponda por metro cúbico a que se refiere la tabla anterior.
 
 El usuario que haya optado por no instalar dispositivos permanentes de medición continúa en las descargas a la red de drenaje, tendrá la obligación de solicitar a la autoridad competente la instalación del aparato medidor que determine la cantidad de agua que proviene de fuentes diversas, por lo cual deberá cubrir el pago de los derechos previstos en el artículo 181 de este Código, por la instalación del mismo.
 
-Cuando la fuente de abastecimiento de agua, carezca de medidor, no funcione o exista la imposibilidad de efectuar la lectura y no sea posible determinar el volumen extraído, se aplicará la cuota que corresponda de acuerdo a la tarifa establecida en la siguiente tabla:
+III. Cuando la fuente de abastecimiento de agua, carezca de medidor, no funcione o exista la imposibilidad de efectuar la lectura y no sea posible determinar el volumen extraído, se aplicará la cuota que corresponda de acuerdo a la tarifa establecida en la siguiente tabla:
 
 *REFORMADA, G.O. 23 DE DICIEMBRE DE 2019) (REFORMADA EN SUS CUOTAS, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -9229,9 +9229,9 @@ DE 251 A 300 \$6,630,142.33
 
 DE 301 EN ADELANTE \$6,979,690.33
 
-En caso de abastecimiento de agua por medio de carro tanque la tarifa de descarga se calculará conforme al 80% de la cuota fija establecida para el diámetro de la toma de agua potable que se encuentra en el inmueble.
+IV. En caso de abastecimiento de agua por medio de carro tanque la tarifa de descarga se calculará conforme al 80% de la cuota fija establecida para el diámetro de la toma de agua potable que se encuentra en el inmueble.
 
-En el caso de que el usuario cuente con sistemas de tratamiento y aprovechamiento de sus aguas residuales y no descargue a la red de drenaje, podrá optar por solicitar la cancelación de la instalación hidráulica de drenaje.
+V. En el caso de que el usuario cuente con sistemas de tratamiento y aprovechamiento de sus aguas residuales y no descargue a la red de drenaje, podrá optar por solicitar la cancelación de la instalación hidráulica de drenaje.
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
@@ -9263,27 +9263,27 @@ Tratándose de inmuebles que cuenten con más de un dispositivo permanente de me
 
 Los contribuyentes de los derechos de descarga a la red de drenaje, tienen las siguientes obligaciones:
 
-Solicitar a Sistema de Aguas, el registro al padrón de los derechos de descarga a la red de drenaje;
+I. Solicitar a Sistema de Aguas, el registro al padrón de los derechos de descarga a la red de drenaje;
 
-Conservar los dispositivos permanentes de medición continúa en condiciones adecuadas de operación;
-
-*REFORMADA, G. O. 31 DE DICIEMBRE DE 2013*
-
-Permitir el acceso a las personas autorizadas para efectuar y verificar la lectura a los dispositivos de medición instalados y en los casos que se requiera, la colocación temporal o definitiva de los equipos que garanticen la correcta medición de los dispositivos de medición utilizados por los usuarios;
-
-Formular declaraciones, en los casos que proceda, hasta en tanto no presenten el aviso de baja al padrón;
-
-Enviar mensualmente la información almacenada en el equipo accesorio en el formato que Sistema de Aguas, designe para el manejo de los datos y su posterior análisis;
+II. Conservar los dispositivos permanentes de medición continúa en condiciones adecuadas de operación;
 
 *REFORMADA, G. O. 31 DE DICIEMBRE DE 2013*
 
-Realizar la correcta calibración de sus equipos de medición una vez al año, empleando para ello un Laboratorio acreditado por la entidad competente y cuyo certificado tendrá que tener una vigencia máxima de 60 días a la fecha de ingreso de la solicitud de validación del usuario al Sistema de Aguas;
+III. Permitir el acceso a las personas autorizadas para efectuar y verificar la lectura a los dispositivos de medición instalados y en los casos que se requiera, la colocación temporal o definitiva de los equipos que garanticen la correcta medición de los dispositivos de medición utilizados por los usuarios;
 
-Enviar al Sistema de Aguas el comprobante correspondiente de la calibración (incluyendo la curva de calibración) efectuada al equipo de medición, en el primer mes del año siguiente, para poder validar su dispositivo de medición en la descarga;
+IV. Formular declaraciones, en los casos que proceda, hasta en tanto no presenten el aviso de baja al padrón;
 
-Avisar por escrito al Sistema de Aguas del mantenimiento que se tenga que dar al equipo de medición, ya sea por su uso normal o por cualquier falla cuando menos una semana antes cuando se trate de mantenimiento programado y de 3 días hábiles posteriores cuando se trate de un evento extraordinario que se origine y que no permita tomar la lectura correspondiente. En este último caso, el usuario pagará estos derechos con el promedio de los últimos tres bimestres anteriores a aquél en que se presentó la falla del medidor de descarga, y
+V. Enviar mensualmente la información almacenada en el equipo accesorio en el formato que Sistema de Aguas, designe para el manejo de los datos y su posterior análisis;
 
-Solicitar por escrito la baja en el padrón de derechos de descarga una vez que el pozo o los pozos han sido segados de acuerdo con la normatividad vigente en la materia, acompañada por el acta de cancelación del aprovechamiento subterráneo expedida por la Comisión Nacional del Agua, así como una constancia de adeudos por concepto de los Derechos de Descarga.
+*REFORMADA, G. O. 31 DE DICIEMBRE DE 2013*
+
+VI. Realizar la correcta calibración de sus equipos de medición una vez al año, empleando para ello un Laboratorio acreditado por la entidad competente y cuyo certificado tendrá que tener una vigencia máxima de 60 días a la fecha de ingreso de la solicitud de validación del usuario al Sistema de Aguas;
+
+VII. Enviar al Sistema de Aguas el comprobante correspondiente de la calibración (incluyendo la curva de calibración) efectuada al equipo de medición, en el primer mes del año siguiente, para poder validar su dispositivo de medición en la descarga;
+
+VIII. Avisar por escrito al Sistema de Aguas del mantenimiento que se tenga que dar al equipo de medición, ya sea por su uso normal o por cualquier falla cuando menos una semana antes cuando se trate de mantenimiento programado y de 3 días hábiles posteriores cuando se trate de un evento extraordinario que se origine y que no permita tomar la lectura correspondiente. En este último caso, el usuario pagará estos derechos con el promedio de los últimos tres bimestres anteriores a aquél en que se presentó la falla del medidor de descarga, y
+
+IX. Solicitar por escrito la baja en el padrón de derechos de descarga una vez que el pozo o los pozos han sido segados de acuerdo con la normatividad vigente en la materia, acompañada por el acta de cancelación del aprovechamiento subterráneo expedida por la Comisión Nacional del Agua, así como una constancia de adeudos por concepto de los Derechos de Descarga.
 
 ###### Artículo 267.
 
@@ -9315,31 +9315,31 @@ Por la expedición del Permiso de Filmación en la vía pública, se pagarán de
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Filmación de impacto regular \$1,382.00
+a). Filmación de impacto regular \$1,382.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Filmaciones de alto impacto \$6,893.00
+b). Filmaciones de alto impacto \$6,893.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Filmación en vías de tránsito vehicular \$6,236.00
+c). Filmación en vías de tránsito vehicular \$6,236.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Filmación de impacto extraordinario \$20,679.00
+d). Filmación de impacto extraordinario \$20,679.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Permiso urgente de filmación \$13,794.00
+e). Permiso urgente de filmación \$13,794.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Modificación de Permiso \$1,382.00
+f). Modificación de Permiso \$1,382.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Prórroga de Permiso \$1,382.00
+g). Prórroga de Permiso \$1,382.00
 
 El pago de los derechos previstos en este artículo aumentará en cincuenta por ciento, cuando la filmación solicitada se lleve a cabo en el perímetro vial del Centro histórico, conformado por el cruce del Eje 1 Poniente y calle Violeta, siguiendo por la calle Violeta hasta el cruce con Paseo de la Reforma en la glorieta Simón Bolívar; y hacia el Noroeste hasta la glorieta José de San Martín, para continuar hacia el Este por el Eje 1 Norte (Rayón – Granaditas), hasta encontrar el cruce con el Eje 1 Oriente. El Eje 1 Oriente (Vidal de Alcocer – Anillo de Circunvalación), hasta el cruce con la Avenida Fray Servando Teresa de Mier hasta encontrar el cruce con el Eje Central Lázaro Cárdenas, en el sitio conocido como Salto del Agua. Siguiendo por el Eje Central Lázaro Cárdenas hasta el cruce constituido por el Eje Central con Avenida Juárez. Y de Avenida Juárez hasta el cruce con el Eje 1 Poniente, en la glorieta conocida con el nombre de El Caballito, finalmente sigue a lo largo del Eje 1 Poniente (Avenida Guerrero), hasta el cruce con la calle Violeta.
 
@@ -9401,15 +9401,15 @@ Para la obtención de la reducción contenida en este artículo, los contribuyen
 
 *REFORMADA, G. O. 31 DE DICIEMBRE DE 2013*
 
-Presentar la Declaración de Valor Catastral y Pago del Impuesto Predial junto con el comprobante de pago;
+I. Presentar la Declaración de Valor Catastral y Pago del Impuesto Predial junto con el comprobante de pago;
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Que sean inmuebles ubicados dentro del área urbana de la Ciudad de México destinados a vivienda en su totalidad o en forma preponderante, cuando la superficie destinada a vivienda no sea inferior al 80% de la superficie total, siempre que el número de viviendas construidas en un mismo inmueble no exceda de 40, ya sea en forma horizontal o vertical, y
+II. Que sean inmuebles ubicados dentro del área urbana de la Ciudad de México destinados a vivienda en su totalidad o en forma preponderante, cuando la superficie destinada a vivienda no sea inferior al 80% de la superficie total, siempre que el número de viviendas construidas en un mismo inmueble no exceda de 40, ya sea en forma horizontal o vertical, y
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2011*
 
-En el caso de construcciones de vivienda plurifamiliar que tengan más de dos niveles, además de cumplir con lo dispuesto en las fracciones I y II de este artículo, deberán acreditar que presentaron ante la autoridad competente el dictamen de seguridad estructural suscrito por un Director Responsable de Obra o por un Corresponsable en Seguridad Estructural, según corresponda de conformidad con el Reglamento de Construcciones para el Distrito Federal.
+III. En el caso de construcciones de vivienda plurifamiliar que tengan más de dos niveles, además de cumplir con lo dispuesto en las fracciones I y II de este artículo, deberán acreditar que presentaron ante la autoridad competente el dictamen de seguridad estructural suscrito por un Director Responsable de Obra o por un Corresponsable en Seguridad Estructural, según corresponda de conformidad con el Reglamento de Construcciones para el Distrito Federal.
 
 ###### Artículo 273.
 
@@ -9445,11 +9445,11 @@ Las personas físicas propietarias de inmuebles que se encuentren catalogados o 
 
 Para lo anterior, el contribuyente deberá presentar lo siguiente:
 
-El certificado del Instituto Nacional de Antropología e Historia o del Instituto Nacional de Bellas Artes y Literatura, en el que se establezca que el inmueble está declarado o catalogado como monumento histórico o artístico, así como copia del mismo para su cotejo;
+I. El certificado del Instituto Nacional de Antropología e Historia o del Instituto Nacional de Bellas Artes y Literatura, en el que se establezca que el inmueble está declarado o catalogado como monumento histórico o artístico, así como copia del mismo para su cotejo;
 
-Un comprobante a satisfacción de la autoridad, que acredite que el inmueble es habitado por su propietario. En el caso de inmuebles ubicados dentro del perímetro A del Centro Histórico de la Ciudad de México, dicho comprobante será emitido por la Autoridad del Centro Histórico, y
+II. Un comprobante a satisfacción de la autoridad, que acredite que el inmueble es habitado por su propietario. En el caso de inmuebles ubicados dentro del perímetro A del Centro Histórico de la Ciudad de México, dicho comprobante será emitido por la Autoridad del Centro Histórico, y
 
-La declaración fiscal que corresponda.
+III. La declaración fiscal que corresponda.
 
 ###### Artículo 275.
 
@@ -9495,11 +9495,11 @@ Para efectos de la reducción de las contribuciones a que se refiere este artíc
 
 *REFORMADO EN SU VALOR, G.O. 19 DE DICIEMBRE DE 2025*
 
-Tratándose de inmuebles cuyo valor catastral sea de hasta \$1,706,311.00, el valor indicado en la Propuesta de Declaración de Valor Catastral y Pago del Impuesto Predial (boleta), correspondiente al último bimestre de la fecha en que se realice la formalización de la propiedad de que se trate.
+a) Tratándose de inmuebles cuyo valor catastral sea de hasta \$1,706,311.00, el valor indicado en la Propuesta de Declaración de Valor Catastral y Pago del Impuesto Predial (boleta), correspondiente al último bimestre de la fecha en que se realice la formalización de la propiedad de que se trate.
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2018) (REFORMADO EN SUS VALORES, G.O. 19 DE DICIEMBRE DE 2025*
 
-Tratándose de inmuebles cuyo valor catastral sea superior a \$1,706,311.00, el valor que se considerará será el que resulte mayor en términos del artículo 116 de este Código, siempre que dicho valor no exceda de \$2,417,272.00. En caso de que cualquiera de los valores resulte ser mayor a \$2,417,272.00, bajo ningún concepto será aplicable la reducción a que se refiere este artículo.
+b) Tratándose de inmuebles cuyo valor catastral sea superior a \$1,706,311.00, el valor que se considerará será el que resulte mayor en términos del artículo 116 de este Código, siempre que dicho valor no exceda de \$2,417,272.00. En caso de que cualquiera de los valores resulte ser mayor a \$2,417,272.00, bajo ningún concepto será aplicable la reducción a que se refiere este artículo.
 
 *REFORMADO EN SUS VALORES, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -9509,9 +9509,9 @@ En el caso de inmuebles con un valor de \$1,396,737.00 y hasta \$2,417,272.00 es
 
 Se entenderá que también se hace uso, en el mismo ejercicio fiscal, de la reducción a que este artículo se refiere por lo que respecta a las contribuciones previstas en los artículos 196, 197, 198, fracción I, 200, fracción VI y 208, fracción I, de este Código siempre que se cumpla lo siguiente:
 
-Los notarios deberán presentar para inscripción en el Registro Público de la Propiedad y de Comercio, el o los testimonios que correspondan, a más tardar el último día del mes de enero del año siguiente a aquél en el que fue otorgado el instrumento respectivo; y
+I. Los notarios deberán presentar para inscripción en el Registro Público de la Propiedad y de Comercio, el o los testimonios que correspondan, a más tardar el último día del mes de enero del año siguiente a aquél en el que fue otorgado el instrumento respectivo; y
 
-Que los derechos correspondientes hubieran sido pagados a más tardar el último día del mes de diciembre del año de otorgamiento del instrumento.
+II. Que los derechos correspondientes hubieran sido pagados a más tardar el último día del mes de diciembre del año de otorgamiento del instrumento.
 
 ###### Artículo 275 TER.
 
@@ -9535,9 +9535,9 @@ Para la obtención de las reducciones contenidas en este artículo, los contribu
 
 Se entenderá que también se hace uso, en el mismo ejercicio fiscal, de la reducción a que este artículo se refiere por lo que respecta a las contribuciones previstas en los artículos 196, 197, 198, fracción I, 200, fracción VI y 208, fracción I, de este Código siempre que se cumpla lo siguiente:
 
-Los notarios deberán presentar para inscripción en el Registro Público de la Propiedad y de Comercio, el o los testimonios que correspondan, a más tardar el último día del mes de enero del año siguiente a aquél en el que fue otorgado el instrumento respectivo; y
+I. Los notarios deberán presentar para inscripción en el Registro Público de la Propiedad y de Comercio, el o los testimonios que correspondan, a más tardar el último día del mes de enero del año siguiente a aquél en el que fue otorgado el instrumento respectivo; y
 
-Que los derechos correspondientes hubieran sido pagados a más tardar el último día del mes de diciembre del año de otorgamiento del instrumento.
+II. Que los derechos correspondientes hubieran sido pagados a más tardar el último día del mes de diciembre del año de otorgamiento del instrumento.
 
 ###### Artículo 275 QUATER.
 
@@ -9549,11 +9549,11 @@ Cuando ocurra cualquier circunstancia no prevista, que implique una declaratoria
 
 Las personas físicas o morales que para coadyuvar a combatir el deterioro ambiental, realicen actividades empresariales de reciclaje o que en su operación reprocesen parte de sus residuos sólidos generados, tendrán derecho a una reducción en el Impuesto sobre Nóminas, en los términos siguientes:
 
-Del 20%, cuando reprocesen o reciclen sus residuos sólidos, de un 33% hasta 44%;
+I. Del 20%, cuando reprocesen o reciclen sus residuos sólidos, de un 33% hasta 44%;
 
-Del 30%, cuando reprocesen o reciclen sus residuos sólidos, de un 45% hasta 59%, y
+II. Del 30%, cuando reprocesen o reciclen sus residuos sólidos, de un 45% hasta 59%, y
 
-Del 40% cuando reprocesen o reciclen sus residuos sólidos, de un 60% hasta 100%.
+III. Del 40% cuando reprocesen o reciclen sus residuos sólidos, de un 60% hasta 100%.
 
 Para la obtención de la reducción a que se refiere este artículo, los contribuyentes deberán presentar una constancia expedida por la Secretaría del Medio Ambiente, resultado de la acreditación de su Programa de Autorregulación y Auditoría Ambiental, en la que se señale el porcentaje de residuos sólidos que reprocesen o reciclen y el monto total de la inversión efectuada para llevar a cabo las actividades motivo de la reducción.
 
@@ -9567,11 +9567,11 @@ Los propietarios de los bienes inmuebles a que se refiere el párrafo anterior, 
 
 Las empresas o instituciones que cuenten con programas comprobables de mejoramiento de condiciones ambientales tendrán derecho a una reducción respecto del Impuesto Sobre Nóminas, en los términos siguientes:
 
-Del 20%, cuando disminuyan sus condiciones normales de operación de un 30% hasta 44%;
+I. Del 20%, cuando disminuyan sus condiciones normales de operación de un 30% hasta 44%;
 
-Del 30%, cuando disminuyan sus condiciones normales de operación de un 45% hasta 59%, y
+II. Del 30%, cuando disminuyan sus condiciones normales de operación de un 45% hasta 59%, y
 
-Del 40%, cuando disminuyan sus condiciones normales de operación de un 60% hasta 100%.
+III. Del 40%, cuando disminuyan sus condiciones normales de operación de un 60% hasta 100%.
 
 Tratándose de acciones relacionadas con el consumo de agua potable, combustible o energía eléctrica, o minimización o manejo adecuado de residuos mediante rediseño de empaques y embalajes y/o la utilización de materiales biodegradables y/o fácilmente reciclables, se deberá acreditar disminuir el valor original determinado antes de la aplicación del programa de Autorregulación y Auditoría Ambiental, además de precisar el tipo de acciones que realizan y los beneficios que representan para mejorar el medio ambiente.
 
@@ -9579,11 +9579,11 @@ Tratándose de acciones relacionadas con el consumo de agua potable, combustible
 
 Las empresas industriales o de servicios ubicadas en la Ciudad de México que adquieran, instalen y operen tecnologías, sistemas, equipos y materiales o realicen acciones que acrediten prevenir o reducir las emisiones contaminantes establecidos por las normas oficiales mexicanas y las ambientales para la Ciudad de México, podrán obtener una reducción respecto del Impuesto Predial, en los términos siguientes:
 
-Del 10%, cuando adquieran, instalen y operen tecnología, sistema, equipos y materiales que reduzcan sus emisiones contaminantes de un 30% hasta 39%;
+I. Del 10%, cuando adquieran, instalen y operen tecnología, sistema, equipos y materiales que reduzcan sus emisiones contaminantes de un 30% hasta 39%;
 
-Del 15%, cuando adquieran, instalen y operen tecnología, sistema, equipos y materiales que reduzcan sus emisiones contaminantes de un 40% hasta 49%, y
+II. Del 15%, cuando adquieran, instalen y operen tecnología, sistema, equipos y materiales que reduzcan sus emisiones contaminantes de un 40% hasta 49%, y
 
-Del 20%, cuando adquieran, instalen y operen tecnología, sistema, equipos y materiales que reduzcan sus emisiones contaminantes de un 50% hasta 100%.
+III. Del 20%, cuando adquieran, instalen y operen tecnología, sistema, equipos y materiales que reduzcan sus emisiones contaminantes de un 50% hasta 100%.
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
@@ -9615,19 +9615,19 @@ Tratándose de industrias, se entenderá que inicia operaciones a partir de la f
 
 Para los efectos de este artículo, no serán consideradas empresas que inician operaciones:
 
-Las que se constituyan como consecuencia de una escisión en los casos siguientes:
+I. Las que se constituyan como consecuencia de una escisión en los casos siguientes:
 
-Que conserven el mismo objeto social de la escindente.
+a). Que conserven el mismo objeto social de la escindente.
 
-Que sean constituidas por los mismos socios de la escindente.
+b). Que sean constituidas por los mismos socios de la escindente.
 
-Que su objeto social guarde relación con el de la escindente y ésta no se extinga.
+c). Que su objeto social guarde relación con el de la escindente y ésta no se extinga.
 
-Que mantenga relaciones de prestación de servicios de suministro, de materia prima o enajenación de productos terminados con la escindente.
+d). Que mantenga relaciones de prestación de servicios de suministro, de materia prima o enajenación de productos terminados con la escindente.
 
-Las que se constituyan como resultado de la fusión de varias sociedades, y
+II. Las que se constituyan como resultado de la fusión de varias sociedades, y
 
-Las administradoras o controladoras de nóminas de las empresas.
+III. Las administradoras o controladoras de nóminas de las empresas.
 
 *DEROGADO NOVENO PÁRRAFO, G.O. 27 DE DICIEMBRE DE 2024*
 
@@ -9635,13 +9635,13 @@ Las administradoras o controladoras de nóminas de las empresas.
 
 Para la obtención de las reducciones contenidas en este artículo, las empresas deberán presentar una declaración informativa conforme a las reglas de carácter general que emita la Tesorería.
 
-(DEROGADA, G.O. 27 DE DICIEMBRE DE 2024)
+I. (DEROGADA, G.O. 27 DE DICIEMBRE DE 2024)
 
-(DEROGADA, G.O. 27 DE DICIEMBRE DE 2024)
+II. (DEROGADA, G.O. 27 DE DICIEMBRE DE 2024)
 
-(DEROGADA, G.O. 27 DE DICIEMBRE DE 2024)
+III. (DEROGADA, G.O. 27 DE DICIEMBRE DE 2024)
 
-(DEROGADA, G.O. 27 DE DICIEMBRE DE 2024)
+IV. (DEROGADA, G.O. 27 DE DICIEMBRE DE 2024)
 
 ###### Artículo 279.
 
@@ -9649,33 +9649,33 @@ A las empresas que se ubiquen en los siguientes supuestos, se les aplicarán red
 
 *REFORMADO PRIMER PÁRRAFO, G.O. 30 DE DICIEMBRE DE 2010*
 
-Las que contraten a personas con discapacidad de acuerdo a la ley de la materia, tendrán una reducción por concepto del Impuesto sobre Nóminas, equivalente al impuesto que por cada una de las personas con discapacidad de acuerdo a la ley de la materia, que de integrar la base, se tendría que pagar.
+I. Las que contraten a personas con discapacidad de acuerdo a la ley de la materia, tendrán una reducción por concepto del Impuesto sobre Nóminas, equivalente al impuesto que por cada una de las personas con discapacidad de acuerdo a la ley de la materia, que de integrar la base, se tendría que pagar.
 
 Las empresas a que se refiere esta fracción para obtener la reducción, deberán acompañar a la declaración para pagar el Impuesto sobre Nóminas, lo siguiente:
 
 *REFORMADO, G.O. 30 DE DICIEMBRE DE 2010*
 
-Una manifestación del contribuyente en el sentido de que tiene establecida una relación laboral con personas con discapacidad, expresando el nombre de cada una de ellas y las condiciones de dicha relación; además, la empresa deberá llevar un registro especial y por separado en el que se consigne el monto de las erogaciones respecto de las cuales no se pagará el Impuesto sobre Nóminas y los conceptos por los que se efectuaron tales erogaciones;
+a) Una manifestación del contribuyente en el sentido de que tiene establecida una relación laboral con personas con discapacidad, expresando el nombre de cada una de ellas y las condiciones de dicha relación; además, la empresa deberá llevar un registro especial y por separado en el que se consigne el monto de las erogaciones respecto de las cuales no se pagará el Impuesto sobre Nóminas y los conceptos por los que se efectuaron tales erogaciones;
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
-Certificado que acredite una incapacidad parcial permanente o invalidez, expedido por el Instituto Mexicano del Seguro Social, o el Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, conforme a sus respectivas leyes, o constancia de discapacidad expedida por el Sistema para el Desarrollo Integral de la Familia de la Ciudad de México, tratándose de incapacidades congénitas o de nacimiento, y
+b). Certificado que acredite una incapacidad parcial permanente o invalidez, expedido por el Instituto Mexicano del Seguro Social, o el Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, conforme a sus respectivas leyes, o constancia de discapacidad expedida por el Sistema para el Desarrollo Integral de la Familia de la Ciudad de México, tratándose de incapacidades congénitas o de nacimiento, y
 
-Demostrar con la documentación correspondiente, que ha llevado a cabo adaptaciones, eliminación de barreras físicas o rediseño de sus áreas de trabajo.
+c). Demostrar con la documentación correspondiente, que ha llevado a cabo adaptaciones, eliminación de barreras físicas o rediseño de sus áreas de trabajo.
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Las empresas industriales instaladas en la Ciudad de México que sustituyan al menos el 50% del valor de materias primas importadas por insumos de producción local, tendrán derecho a una reducción equivalente al 30% por concepto del Impuesto sobre Nóminas.
+II. Las empresas industriales instaladas en la Ciudad de México que sustituyan al menos el 50% del valor de materias primas importadas por insumos de producción local, tendrán derecho a una reducción equivalente al 30% por concepto del Impuesto sobre Nóminas.
 
 Los contribuyentes para obtener la reducción, deberán presentar una constancia emitida por la Secretaría de Desarrollo Económico, con la que se acredite la sustitución de importaciones.
 
 La empresa deberá llevar un registro especial y por separado en el que se consigne el monto de las erogaciones respecto de las cuales no se pagará el Impuesto sobre Nóminas y los conceptos por los que se efectuaron tales erogaciones.
 
-Las empresas que realicen inversiones en equipamiento e infraestructura para la sustitución de agua potable por agua residual tratada en sus procesos productivos, incluyendo la instalación de la toma, tendrán derecho a una reducción equivalente al 80% de los Derechos por el Suministro de Agua a que se refiere el artículo 173 de este Código.
+III. Las empresas que realicen inversiones en equipamiento e infraestructura para la sustitución de agua potable por agua residual tratada en sus procesos productivos, incluyendo la instalación de la toma, tendrán derecho a una reducción equivalente al 80% de los Derechos por el Suministro de Agua a que se refiere el artículo 173 de este Código.
 
 Para la obtención de la reducción, los contribuyentes deberán presentar la constancia emitida por el Sistema de Aguas, en la que se haga constar la utilización del agua residual tratada.
 
-Las micro, pequeñas y medianas empresas industriales, que comprueben haber llevado a cabo la adquisición o arrendamiento de maquinaria y equipo que incremente la capacidad instalada de la empresa, tendrán derecho a una reducción equivalente al 10% por concepto del Impuesto Predial.
+IV. Las micro, pequeñas y medianas empresas industriales, que comprueben haber llevado a cabo la adquisición o arrendamiento de maquinaria y equipo que incremente la capacidad instalada de la empresa, tendrán derecho a una reducción equivalente al 10% por concepto del Impuesto Predial.
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2017*
 
@@ -9683,9 +9683,9 @@ Los contribuyentes para obtener la reducción a que se refiere esta fracción, d
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2017*
 
-Las empresas de producción agropecuaria o agroindustrial que realicen inversiones adicionales en maquinaria o equipo de por lo menos 3,000 veces el valor diario de la Unidad de Medida y Actualización vigente, tendrán derecho a una reducción equivalente al 30% por concepto del Impuesto Predial, para lo cual deberán presentar una constancia emitida por la Comisión de Recursos Naturales y Desarrollo Rural.
+V. Las empresas de producción agropecuaria o agroindustrial que realicen inversiones adicionales en maquinaria o equipo de por lo menos 3,000 veces el valor diario de la Unidad de Medida y Actualización vigente, tendrán derecho a una reducción equivalente al 30% por concepto del Impuesto Predial, para lo cual deberán presentar una constancia emitida por la Comisión de Recursos Naturales y Desarrollo Rural.
 
-Las empresas que acrediten que iniciaron operaciones en los sectores de alta tecnología, tendrán derecho a una reducción equivalente al 55% respecto del Impuesto sobre Nóminas, del 30% por concepto del Impuesto Predial y del 80% tratándose del Impuesto sobre Adquisición de Inmuebles.
+VI. Las empresas que acrediten que iniciaron operaciones en los sectores de alta tecnología, tendrán derecho a una reducción equivalente al 55% respecto del Impuesto sobre Nóminas, del 30% por concepto del Impuesto Predial y del 80% tratándose del Impuesto sobre Adquisición de Inmuebles.
 
 Para la obtención de la reducción a que se refiere esta fracción, las empresas deberán presentar una constancia de la Secretaría de Desarrollo Económico, con la que se acredite que la empresa de que se trate, tiene como objeto social la innovación y desarrollo de bienes y servicios de alta tecnología, en áreas como las relativas a desarrollo de procesos y productos de alta tecnología; incubación de empresas de alta tecnología; sistemas de control y automatización; desarrollo de nuevos materiales; tecnologías; informáticas; telecomunicaciones; robótica; biotecnología; nuevas tecnologías energéticas y energías renovables; tecnologías del agua; tecnología para el manejo de desechos; sistemas de prevención y control de la contaminación y áreas afines.
 
@@ -9693,23 +9693,23 @@ La empresa deberá llevar un registro especial y por separado en el que se consi
 
 A las empresas que se contemplan en esta fracción, ya no se les aplicará la reducción del Impuesto sobre Nóminas a que se refiere el artículo 278 de este Código.
 
-Las personas morales que se dediquen a la industria maquiladora de exportación y que adquieran un área de los espacios industriales construidos para tal fin por las entidades públicas o promotores privados, tendrán derecho a una reducción equivalente al 30%, respecto del Impuesto sobre Adquisición de Inmuebles y Derechos del Registro Público de la Propiedad y de Comercio.
+VII. Las personas morales que se dediquen a la industria maquiladora de exportación y que adquieran un área de los espacios industriales construidos para tal fin por las entidades públicas o promotores privados, tendrán derecho a una reducción equivalente al 30%, respecto del Impuesto sobre Adquisición de Inmuebles y Derechos del Registro Público de la Propiedad y de Comercio.
 
 Los contribuyentes para obtener la reducción a que se refiere esta fracción, deberán acreditar mediante una constancia expedida por la Secretaría de Desarrollo Económico, que se dedican a la industria maquiladora de exportación y que pretenden adquirir un área de las que hace referencia el párrafo anterior.
 
-Las empresas que acrediten que realizan actividades de maquila de exportación, tendrán derecho a una reducción equivalente al 10% respecto del Impuesto sobre Nóminas.
+VIII. Las empresas que acrediten que realizan actividades de maquila de exportación, tendrán derecho a una reducción equivalente al 10% respecto del Impuesto sobre Nóminas.
 
 Para obtener la reducción a que se refiere esta fracción, los contribuyentes deberán presentar una constancia de la Secretaría de Desarrollo Económico, en la que se indique la actividad de maquila de exportación que se realiza.
 
 La empresa deberá llevar un registro especial y por separado en el que se consigne el monto de las erogaciones respecto de las cuales no se pagará el Impuesto sobre Nóminas y los conceptos por los que se efectuaron tales erogaciones.
 
-Las empresas que acrediten que más del 50% de su planta laboral reside en la misma demarcación territorial donde está ubicado su lugar de trabajo, tendrán derecho a una reducción equivalente al 10% respecto del Impuesto sobre Nóminas. Para obtener la reducción a que se refiere esta fracción, los contribuyentes deberán presentar una constancia de la Secretaría de Desarrollo Económico en la que se acredite dicha calidad.
+IX. Las empresas que acrediten que más del 50% de su planta laboral reside en la misma demarcación territorial donde está ubicado su lugar de trabajo, tendrán derecho a una reducción equivalente al 10% respecto del Impuesto sobre Nóminas. Para obtener la reducción a que se refiere esta fracción, los contribuyentes deberán presentar una constancia de la Secretaría de Desarrollo Económico en la que se acredite dicha calidad.
 
 La empresa deberá llevar un registro especial y por separado en el que se consigne el monto de las erogaciones respecto de las cuales no se pagará el Impuesto sobre Nóminas y los conceptos por los cuales se efectuaron tales erogaciones.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 31 DE DICIEMBRE DE 2018*
 
-Las empresas que realicen proyectos de investigación aplicada y desarrollo tecnológico que impacten en la Ciudad de México, de conformidad con las reglas generales que establezca la Secretaría de Educación, Ciencia, Tecnología e Innovación de la Ciudad de México, tendrán derecho a una reducción equivalente al 60% del Impuesto sobre Nóminas causado por las erogaciones destinadas a remunerar el trabajo personal subordinado de investigadores y tecnólogos contratados especialmente para el desarrollo de dichos proyectos.
+X. Las empresas que realicen proyectos de investigación aplicada y desarrollo tecnológico que impacten en la Ciudad de México, de conformidad con las reglas generales que establezca la Secretaría de Educación, Ciencia, Tecnología e Innovación de la Ciudad de México, tendrán derecho a una reducción equivalente al 60% del Impuesto sobre Nóminas causado por las erogaciones destinadas a remunerar el trabajo personal subordinado de investigadores y tecnólogos contratados especialmente para el desarrollo de dichos proyectos.
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2018*
 
@@ -9741,31 +9741,31 @@ Para que los contribuyentes obtengan las reducciones a que se refiere este artí
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Acreditar que cuentan con una pensión o jubilación del Instituto Mexicano del Seguro Social, del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas, de Petróleos Mexicanos, de la Comisión Federal de Electricidad, de Ferrocarriles Nacionales de México, de la Asociación Nacional de Actores, del Banco Nacional de Obras y Servicios Públicos, S.N.C., de Nacional Financiera, S.N.C., de la Caja de Previsión de la Policía Preventiva de la Ciudad de México y de la Caja de Previsión para los Trabajadores a Lista de Raya de la Ciudad de México, o de aquel sistema de pensiones que conforme al artículo 277 de la Ley Federal del Trabajo se constituya;
+I. Acreditar que cuentan con una pensión o jubilación del Instituto Mexicano del Seguro Social, del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas, de Petróleos Mexicanos, de la Comisión Federal de Electricidad, de Ferrocarriles Nacionales de México, de la Asociación Nacional de Actores, del Banco Nacional de Obras y Servicios Públicos, S.N.C., de Nacional Financiera, S.N.C., de la Caja de Previsión de la Policía Preventiva de la Ciudad de México y de la Caja de Previsión para los Trabajadores a Lista de Raya de la Ciudad de México, o de aquel sistema de pensiones que conforme al artículo 277 de la Ley Federal del Trabajo se constituya;
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2021*
 
-Ser propietario del inmueble en que habiten, respecto del cual se aplicará única y exclusivamente la reducción, salvo el caso del cónyuge superviviente del propietario del inmueble, quien deberá demostrar la posesión del inmueble respectivo;
+II. Ser propietario del inmueble en que habiten, respecto del cual se aplicará única y exclusivamente la reducción, salvo el caso del cónyuge superviviente del propietario del inmueble, quien deberá demostrar la posesión del inmueble respectivo;
 
 *REFORMADA EN SU VALOR, G.O. 19 DE DICIEMBRE DE 2025*
 
-Que el valor catastral del inmueble, de uso habitacional, no exceda de la cantidad de \$2,808,466.00
+III. Que el valor catastral del inmueble, de uso habitacional, no exceda de la cantidad de \$2,808,466.00
 
 *REFORMADA, G.O. 23 DE DICIEMBRE DE 2019*
 
-Acreditar el divorcio y la existencia de los hijos mediante las actas de divorcio, de matrimonio con la anotación marginal respectiva o con la sentencia judicial correspondiente y el acta de nacimiento de los hijos, siempre que éstos sean menores de 18 años o hasta 25 años si se encuentra estudiando en planteles del sistema educativo nacional, o con discapacidad. La separación deberá probarse en términos de la legislación aplicable. La jefatura de hogar deberá acreditarse mediante declaración bajo protesta de decir verdad ante la propia autoridad fiscal.
+IV. Acreditar el divorcio y la existencia de los hijos mediante las actas de divorcio, de matrimonio con la anotación marginal respectiva o con la sentencia judicial correspondiente y el acta de nacimiento de los hijos, siempre que éstos sean menores de 18 años o hasta 25 años si se encuentra estudiando en planteles del sistema educativo nacional, o con discapacidad. La separación deberá probarse en términos de la legislación aplicable. La jefatura de hogar deberá acreditarse mediante declaración bajo protesta de decir verdad ante la propia autoridad fiscal.
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2021*
 
-Acreditar ser una persona con discapacidad permanente, mediante la presentación de la constancia o la credencial oficial en la que se certifique la discapacidad emitida por la autoridad competente;
+V. Acreditar ser una persona con discapacidad permanente, mediante la presentación de la constancia o la credencial oficial en la que se certifique la discapacidad emitida por la autoridad competente;
 
 *ADICIONADA, G.O. 30 DE DICIEMBRE DE 2021*
 
-Acreditar ser cónyuge superviviente del propietario del inmueble mediante la presentación del acta de matrimonio, contar con al menos 60 años de edad comprobables mediante identificación oficial y presentar el acta de defunción, así como las escrituras del inmueble respectivo en las cuales se contemple como único propietario al cónyuge fallecido, y
+VI. Acreditar ser cónyuge superviviente del propietario del inmueble mediante la presentación del acta de matrimonio, contar con al menos 60 años de edad comprobables mediante identificación oficial y presentar el acta de defunción, así como las escrituras del inmueble respectivo en las cuales se contemple como único propietario al cónyuge fallecido, y
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-En tratándose de los Derechos por el Suministro de Agua adicionalmente, el volumen de consumo de agua no exceda de 77 m3, en tomas con medidor, y si se carece de medidor, la toma deberá de ubicarse en las colonias catastrales 0, 1, 2, 3 y 8.
+VII. En tratándose de los Derechos por el Suministro de Agua adicionalmente, el volumen de consumo de agua no exceda de 77 m3, en tomas con medidor, y si se carece de medidor, la toma deberá de ubicarse en las colonias catastrales 0, 1, 2, 3 y 8.
 
 Los beneficios a que se refiere este artículo no serán aplicables cuando el propietario otorgue el uso o goce temporal del inmueble, incluso para la instalación o fijación de anuncios o cualquier otro tipo de publicidad.
 
@@ -9783,19 +9783,19 @@ Las reducciones previstas en este artículo, no serán aplicables en aquellos ca
 
 Los contribuyentes para obtener las reducciones a que se refiere este artículo, deberán:
 
-Presentar identificación oficial, con la que se acredite que se trata de un adulto mayor;
+I. Presentar identificación oficial, con la que se acredite que se trata de un adulto mayor;
 
-Ser propietario del inmueble en que habite, respecto del cual se aplicará única y exclusivamente la reducción;
+II. Ser propietario del inmueble en que habite, respecto del cual se aplicará única y exclusivamente la reducción;
 
-(DEROGADA, G.O. 31 DE DICIEMBRE DE 2017)
+III. (DEROGADA, G.O. 31 DE DICIEMBRE DE 2017)
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2013) (REFORMADA EN SU VALOR, G.O. 19 DE DICIEMBRE DE 2025*
 
-Que el valor catastral del inmueble, de uso habitacional, no exceda de la cantidad de \$2,808,466.00, y
+IV. Que el valor catastral del inmueble, de uso habitacional, no exceda de la cantidad de \$2,808,466.00, y
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-En tratándose de los Derechos por el Suministro de Agua adicionalmente, el volumen de consumo de agua no exceda de 77 m3, en tomas con medidor, y si se carece de medidor, la toma deberá de ubicarse en las colonias catastrales 0, 1, 2, 3 y 8.
+V. En tratándose de los Derechos por el Suministro de Agua adicionalmente, el volumen de consumo de agua no exceda de 77 m3, en tomas con medidor, y si se carece de medidor, la toma deberá de ubicarse en las colonias catastrales 0, 1, 2, 3 y 8.
 
 ###### Artículo 283.
 
@@ -9803,49 +9803,49 @@ En tratándose de los Derechos por el Suministro de Agua adicionalmente, el volu
 
 Tendrán derecho a una reducción de hasta el 100% respecto de las contribuciones a que se refieren los artículos 112, 126, 134, 145, 156, 172, 182, 185 y 186, así como los derechos establecidos en el Capítulo IX, de la Sección Quinta del Título Tercero del Libro Primero de este Código, con excepción de los Derechos del Archivo General de Notarías, las organizaciones que realicen las actividades que a continuación se señalan:
 
-Fortalezcan y fomenten el goce y ejercicio de los derechos humanos;
+I. Fortalezcan y fomenten el goce y ejercicio de los derechos humanos;
 
-Fomenten condiciones sociales que favorezcan integralmente el desarrollo humano;
+II. Fomenten condiciones sociales que favorezcan integralmente el desarrollo humano;
 
-Promuevan la realización de obras y la prestación de servicios públicos para beneficio de la población;
+III. Promuevan la realización de obras y la prestación de servicios públicos para beneficio de la población;
 
-Fomenten el desarrollo regional y comunitario, de manera sustentable y el aprovechamiento de los recursos naturales, la protección del medio ambiente y la conservación y restauración del equilibrio ecológico;
+IV. Fomenten el desarrollo regional y comunitario, de manera sustentable y el aprovechamiento de los recursos naturales, la protección del medio ambiente y la conservación y restauración del equilibrio ecológico;
 
-Realicen acciones de prevención y protección civil;
+V. Realicen acciones de prevención y protección civil;
 
-Apoyen a grupos vulnerables y en desventaja social en la realización de sus objetivos;
+VI. Apoyen a grupos vulnerables y en desventaja social en la realización de sus objetivos;
 
-Presten asistencia social en los términos de las leyes en la materia;
+VII. Presten asistencia social en los términos de las leyes en la materia;
 
-Promuevan la educación cívica y la participación ciudadana para beneficio de la población;
+VIII. Promuevan la educación cívica y la participación ciudadana para beneficio de la población;
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2015*
 
-Desarrollen servicios educativos en los términos de la Ley General de Educación, que beneficien a la población en condiciones de rezago social o extrema pobreza;
+IX. Desarrollen servicios educativos en los términos de la Ley General de Educación, que beneficien a la población en condiciones de rezago social o extrema pobreza;
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2021*
 
-Aporten recursos humanos, materiales o de servicios para la salud integral de la población, en el marco de la Ley General de Salud y de la Ley de Salud de la Ciudad de México;
+X. Aporten recursos humanos, materiales o de servicios para la salud integral de la población, en el marco de la Ley General de Salud y de la Ley de Salud de la Ciudad de México;
 
-Apoyen las actividades a favor del desarrollo urbano y el ordenamiento territorial;
+XI. Apoyen las actividades a favor del desarrollo urbano y el ordenamiento territorial;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2012*
 
-Impulsen el avance del conocimiento, el desarrollo cultural, así como la conservación de la lengua española y las lenguas originarias;
+XII. Impulsen el avance del conocimiento, el desarrollo cultural, así como la conservación de la lengua española y las lenguas originarias;
 
-Desarrollen y promuevan la investigación científica y tecnológica;
+XIII. Desarrollen y promuevan la investigación científica y tecnológica;
 
-Promuevan las bellas artes, las tradiciones populares y la restauración y mantenimiento de monumentos y sitios arqueológicos, artísticos e históricos, así como la preservación del patrimonio cultural, conforme a la legislación aplicable;
+XIV. Promuevan las bellas artes, las tradiciones populares y la restauración y mantenimiento de monumentos y sitios arqueológicos, artísticos e históricos, así como la preservación del patrimonio cultural, conforme a la legislación aplicable;
 
-Proporcionen servicios de apoyo a la creación y el fortalecimiento de las organizaciones civiles mediante:
+XV. Proporcionen servicios de apoyo a la creación y el fortalecimiento de las organizaciones civiles mediante:
 
-El uso de los medios de comunicación;
+a). El uso de los medios de comunicación;
 
-La prestación de asesoría y asistencia técnica;
+b). La prestación de asesoría y asistencia técnica;
 
-El fomento a la capacitación, y
+c). El fomento a la capacitación, y
 
-Favorecer el incremento de las capacidades productivas de las personas para alcanzar su autosuficiencia y desarrollo integral.
+XVI. Favorecer el incremento de las capacidades productivas de las personas para alcanzar su autosuficiencia y desarrollo integral.
 
 *REFORMADO, G.O. 26 DE DICIEMBRE DE 2023*
 
@@ -9869,19 +9869,19 @@ Tratándose de las organizaciones civiles que durante los meses de septiembre, o
 
 Las organizaciones a que se refiere este artículo, para la obtención de la reducción deberán acreditar lo siguiente:
 
-(REFORMADA [N. DE E. ADICIONADA], G.O. 26 DE DICIEMBRE DE 2023)
+I. (REFORMADA [N. DE E. ADICIONADA], G.O. 26 DE DICIEMBRE DE 2023)
 
-Que se encuentran al corriente en el pago de las contribuciones referidas en el presente artículo, incluidas también aquellas contribuciones por las que no soliciten la reducción, mediante las constancias de adeudos correspondientes a los últimos cinco años anteriores al ejercicio fiscal por el que se solicita la reducción; no obstante, podrá ser un plazo menor al mencionado, cuando sea el caso de que la obligación se configure en una temporalidad inferior.
+I. Que se encuentran al corriente en el pago de las contribuciones referidas en el presente artículo, incluidas también aquellas contribuciones por las que no soliciten la reducción, mediante las constancias de adeudos correspondientes a los últimos cinco años anteriores al ejercicio fiscal por el que se solicita la reducción; no obstante, podrá ser un plazo menor al mencionado, cuando sea el caso de que la obligación se configure en una temporalidad inferior.
 
 En caso de que la autoridad fiscal determine la omisión de las organizaciones en el pago de sus obligaciones fiscales, perderán el derecho a las reducciones obtenidas por el ejercicio fiscal del que se trate.
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Que estén inscritas en el Registro de Organizaciones Civiles de la Ciudad de México que lleva la Secretaría de Inclusión y Bienestar Social de la Ciudad de México, en los términos que establece la Ley de Fomento a las Actividades de Desarrollo Social de las Organizaciones Civiles para el Distrito Federal, y
+II. Que estén inscritas en el Registro de Organizaciones Civiles de la Ciudad de México que lleva la Secretaría de Inclusión y Bienestar Social de la Ciudad de México, en los términos que establece la Ley de Fomento a las Actividades de Desarrollo Social de las Organizaciones Civiles para el Distrito Federal, y
 
 *REFORMADA, G.O. 26 DE DICIEMBRE DE 2023*
 
-Que los recursos destinados por las organizaciones en el año inmediato anterior a las actividades de desarrollo social, de conformidad con lo establecido por la Ley de Fomento a las Actividades de Desarrollo Social de las Organizaciones Civiles para el Distrito Federal, hayan sido iguales o superiores al monto de las reducciones que soliciten, sin considerar las erogaciones que las Organizaciones realicen para dar cumplimiento a las obligaciones que conforme a otras leyes locales o federales se les impongan en relación con permisos, licencias, autorizaciones, reconocimientos o cualquier otra figura jurídica que les permita a las mismas, su correcto funcionamiento de acuerdo con el marco jurídico aplicable.
+III. Que los recursos destinados por las organizaciones en el año inmediato anterior a las actividades de desarrollo social, de conformidad con lo establecido por la Ley de Fomento a las Actividades de Desarrollo Social de las Organizaciones Civiles para el Distrito Federal, hayan sido iguales o superiores al monto de las reducciones que soliciten, sin considerar las erogaciones que las Organizaciones realicen para dar cumplimiento a las obligaciones que conforme a otras leyes locales o federales se les impongan en relación con permisos, licencias, autorizaciones, reconocimientos o cualquier otra figura jurídica que les permita a las mismas, su correcto funcionamiento de acuerdo con el marco jurídico aplicable.
 
 ###### Artículo 284.
 
@@ -9999,13 +9999,13 @@ Para ser sujetos del beneficio que prevé este artículo, se deberán reunir los
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Donar en favor del Gobierno de la Ciudad de México la obra a realizarse, renunciando a ejercer derecho alguno sobre la misma;
+I. Donar en favor del Gobierno de la Ciudad de México la obra a realizarse, renunciando a ejercer derecho alguno sobre la misma;
 
-Celebrar el convenio de donación correspondiente ante autoridad competente, por el contribuyente o por su representante legal;
+II. Celebrar el convenio de donación correspondiente ante autoridad competente, por el contribuyente o por su representante legal;
 
-La donación que se realice, será independientemente a la que, en su caso, se encuentre obligado en términos de la Ley de Desarrollo Urbano del Distrito Federal, y
+III. La donación que se realice, será independientemente a la que, en su caso, se encuentre obligado en términos de la Ley de Desarrollo Urbano del Distrito Federal, y
 
-La donación que se realice no dará derecho a devolución de bienes.
+IV. La donación que se realice no dará derecho a devolución de bienes.
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
@@ -10085,7 +10085,7 @@ N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE T
 
 *ADICIONADA, G.O. 22 DE DICIEMBRE DE 2010*
 
-de 25% a los que cuenten en su inmueble con árboles adultos y vivos o con áreas verdes no arboladas en su superficie, siempre y cuando el arbolado o las áreas verdes ocupen cuando menos la tercera parte de la superficie de los predios. En el caso de los árboles adultos y vivos deberán estar unidos a la tierra, y no a las plantaciones en macetas, macetones u otros recipientes similares, y recibir el mantenimiento necesario de conformidad con la normatividad ambiental.
+I) de 25% a los que cuenten en su inmueble con árboles adultos y vivos o con áreas verdes no arboladas en su superficie, siempre y cuando el arbolado o las áreas verdes ocupen cuando menos la tercera parte de la superficie de los predios. En el caso de los árboles adultos y vivos deberán estar unidos a la tierra, y no a las plantaciones en macetas, macetones u otros recipientes similares, y recibir el mantenimiento necesario de conformidad con la normatividad ambiental.
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2011*
 
@@ -10187,15 +10187,15 @@ Las personas físicas o morales que realicen obras o construcciones en la Ciudad
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Habitacional, por metro cuadrado de construcción \$147.00
+a). Habitacional, por metro cuadrado de construcción \$147.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Otros Usos, por metro cuadrado de construcción \$197.00
+b). Otros Usos, por metro cuadrado de construcción \$197.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Las estaciones de servicio, pagarán a razón de \$416,910.00, por cada dispensario.
+c). Las estaciones de servicio, pagarán a razón de \$416,910.00, por cada dispensario.
 
 Para llevar a cabo el cálculo de los aprovechamientos a que se refiere este artículo, no se considerarán los metros cuadrados destinados a estacionamiento.
 
@@ -10273,15 +10273,15 @@ En el caso de las Alcaldías, previa opinión de la Secretaría, éstas podrán 
 
 Para establecer el monto de los aprovechamientos a que hace referencia este artículo, se tomarán en consideración criterios de eficiencia y saneamiento financiero de las Alcaldías, Dependencias y Órganos Desconcentrados que realicen dichos actos conforme a lo siguiente:
 
-La cantidad que deba cubrirse por concepto de uso o aprovechamiento de bienes y servicios que tienen referencia internacional, se fijará considerando el cobro que se efectúe por el uso o aprovechamiento o la prestación del servicio de similares características en países con los que México mantiene vínculos comerciales estrechos.
+a). La cantidad que deba cubrirse por concepto de uso o aprovechamiento de bienes y servicios que tienen referencia internacional, se fijará considerando el cobro que se efectúe por el uso o aprovechamiento o la prestación del servicio de similares características en países con los que México mantiene vínculos comerciales estrechos.
 
-Los aprovechamientos que se cobren por el uso o disfrute de bienes o por la prestación de servicios que no tengan referencia internacional, se fijarán considerando su costo, siempre que se derive de una valuación de dichos costos en los términos de eficiencia económica.
+b). Los aprovechamientos que se cobren por el uso o disfrute de bienes o por la prestación de servicios que no tengan referencia internacional, se fijarán considerando su costo, siempre que se derive de una valuación de dichos costos en los términos de eficiencia económica.
 
-Se podrán establecer aprovechamientos diferenciales por el uso de bienes o prestación de servicios, cuando éstos respondan a estrategias de comercialización o racionalización y se otorguen de manera general. La omisión total o parcial en el cobro de los aprovechamientos establecidos en los términos de este Código, afectará a los Órganos, disminuyendo una cantidad equivalente a dos veces el valor de la omisión efectuada del presupuesto del Órgano de que se trate.
+c). Se podrán establecer aprovechamientos diferenciales por el uso de bienes o prestación de servicios, cuando éstos respondan a estrategias de comercialización o racionalización y se otorguen de manera general. La omisión total o parcial en el cobro de los aprovechamientos establecidos en los términos de este Código, afectará a los Órganos, disminuyendo una cantidad equivalente a dos veces el valor de la omisión efectuada del presupuesto del Órgano de que se trate.
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2017*
 
-Los aprovechamientos generados por multas administrativas causadas por establecimientos mercantiles con una superficie no mayor a 30 metros cuadrados, cuyo titular sea persona física y que funcionen con aviso o permiso con giro de impacto vecinal y que prohíban la venta de bebidas alcohólicas, podrán cubrirse en pagos parciales hasta por 36 meses, siempre que el monto de la multa impuesta no exceda de 40 veces el valor diario de la Unidad de Medida y Actualización vigente.
+d). Los aprovechamientos generados por multas administrativas causadas por establecimientos mercantiles con una superficie no mayor a 30 metros cuadrados, cuyo titular sea persona física y que funcionen con aviso o permiso con giro de impacto vecinal y que prohíban la venta de bebidas alcohólicas, podrán cubrirse en pagos parciales hasta por 36 meses, siempre que el monto de la multa impuesta no exceda de 40 veces el valor diario de la Unidad de Medida y Actualización vigente.
 
 *REFORMADO, G.O. 30 DE DICIEMBRE DE 2021*
 
@@ -10375,11 +10375,11 @@ La Alcaldía estará obligada a dar respuesta por escrito al solicitante, debida
 
 Cuando los contribuyentes que estén obligados al pago de estos aprovechamientos que cumplan con la obligación de pagar la cuota establecida en este Artículo, en forma anticipada, tendrán derecho a una reducción en los términos siguientes:
 
-Del 20% cuando se efectúe el pago del primer semestre del año, durante los meses de enero y febrero, del mismo ejercicio; y
+I. Del 20% cuando se efectúe el pago del primer semestre del año, durante los meses de enero y febrero, del mismo ejercicio; y
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2013*
 
-Del 20% cuando se efectúe el pago del segundo semestre del año, a más tardar en el mes de agosto del mismo ejercicio.
+II. Del 20% cuando se efectúe el pago del segundo semestre del año, a más tardar en el mes de agosto del mismo ejercicio.
 
 Los Comerciantes que hasta la fecha, no se hayan incorporado al Programa de Reordenamiento del Comercio en Vía Pública y se incorporen, causarán el pago de los aprovechamientos que se mencionan, a partir de la fecha de su incorporación.
 
@@ -10399,11 +10399,11 @@ Tratándose de los siguientes aprovechamientos por la utilización de bienes de 
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Los acomodadores de vehículos que utilicen para la recepción de los vehículos la vía pública, sin publicidad y que en ningún caso podrá exceder de un metro cuadrado de dimensión \$2,205.00
+a). Los acomodadores de vehículos que utilicen para la recepción de los vehículos la vía pública, sin publicidad y que en ningún caso podrá exceder de un metro cuadrado de dimensión \$2,205.00
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
-Los acomodadores de vehículos que utilicen para la recepción de los vehículos la vía pública, con publicidad y que en ningún caso podrá exceder de un metro cuadrado de dimensión \$11,022.00
+b). Los acomodadores de vehículos que utilicen para la recepción de los vehículos la vía pública, con publicidad y que en ningún caso podrá exceder de un metro cuadrado de dimensión \$11,022.00
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2018*
 
@@ -10435,11 +10435,11 @@ Se pagarán aprovechamientos por la demolición que lleve a cabo la Ciudad de M�
 
 Las personas morales que operen, utilicen y/o administren aplicaciones y plataformas informáticas para el control, programación y/o geolocalización en dispositivos fijos o móviles, a través de las cuales los usuarios puedan contratar el servicio de transporte privado de pasajeros especializado con chofer, deberán pagar mensualmente por concepto de aprovechamiento el 1.5% del cobro total antes de impuestos por cada viaje que haya iniciado en la Ciudad de México, con las excepciones siguientes:
 
-Pagarán 1% del cobro total antes de impuestos por cada viaje que haya iniciado en la Ciudad de México si la conductora del vehículo es mujer.
+a) Pagarán 1% del cobro total antes de impuestos por cada viaje que haya iniciado en la Ciudad de México si la conductora del vehículo es mujer.
 
-Pagarán 1% del cobro total antes de impuestos por cada viaje que haya iniciado en la Ciudad de México si el vehículo utilizado es híbrido.
+b) Pagarán 1% del cobro total antes de impuestos por cada viaje que haya iniciado en la Ciudad de México si el vehículo utilizado es híbrido.
 
-Se exceptuará del cobro total a los viajes que inicien en la Ciudad de México si el vehículo utilizado es eléctrico.
+c) Se exceptuará del cobro total a los viajes que inicien en la Ciudad de México si el vehículo utilizado es eléctrico.
 
 *REFORMADO, G.O. 21 DE DICIEMBRE DE 2020*
 
@@ -10543,21 +10543,21 @@ La Secretaría llevará los registros de los financiamientos contratados, confor
 
 Corresponde a la Secretaría, en relación a los financiamientos contratados, lo siguiente:
 
-Administrar los recursos procedentes de créditos para el financiamiento del presupuesto;
+I. Administrar los recursos procedentes de créditos para el financiamiento del presupuesto;
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Tomar las medidas de carácter administrativo relativas al pago del principal, liquidación de intereses, comisiones, gastos financieros, requisitos y formalidades de los documentos contractuales respectivos que deriven de los empréstitos concertados por la Federación para la Ciudad de México;
+II. Tomar las medidas de carácter administrativo relativas al pago del principal, liquidación de intereses, comisiones, gastos financieros, requisitos y formalidades de los documentos contractuales respectivos que deriven de los empréstitos concertados por la Federación para la Ciudad de México;
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2010*
 
-Efectuar oportunamente los pagos de capital, intereses y demás costos financieros de los créditos a que se refiere el artículo anterior;
+III. Efectuar oportunamente los pagos de capital, intereses y demás costos financieros de los créditos a que se refiere el artículo anterior;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Turnar simultáneamente al Congreso, copia de los informes completos que por disposición de Ley debe remitir trimestral y anualmente a la Secretaría de Hacienda y Crédito Público, y a través de ésta, al H. Congreso de la Unión respecto a la contratación, ejercicio y saldos de la deuda pública de la Ciudad de México, y
+IV. Turnar simultáneamente al Congreso, copia de los informes completos que por disposición de Ley debe remitir trimestral y anualmente a la Secretaría de Hacienda y Crédito Público, y a través de ésta, al H. Congreso de la Unión respecto a la contratación, ejercicio y saldos de la deuda pública de la Ciudad de México, y
 
-Las demás que otras leyes y ordenamientos le confieran.
+V. Las demás que otras leyes y ordenamientos le confieran.
 
 #### Capítulo IV · De las Participaciones, Aportaciones, Transferencias y Otros Ingresos Derivados de la Coordinación Fiscal
 
@@ -10617,9 +10617,9 @@ Para los efectos de este Código se entenderá por servicios de tesorería aqué
 
 Los servicios de tesorería a que se refiere este Capítulo, serán prestados por:
 
-La Secretaría y las distintas unidades administrativas que la integran, y
+I. La Secretaría y las distintas unidades administrativas que la integran, y
 
-Los auxiliares a que se refiere el artículo siguiente.
+II. Los auxiliares a que se refiere el artículo siguiente.
 
 ###### Artículo 329.
 
@@ -10627,17 +10627,17 @@ Son auxiliares de la Secretaría:
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Las unidades administrativas de las dependencias de la Administración Pública de la Ciudad de México expresamente autorizadas por la Secretaría para prestar estos servicios;
+I. Las unidades administrativas de las dependencias de la Administración Pública de la Ciudad de México expresamente autorizadas por la Secretaría para prestar estos servicios;
 
-Las sociedades nacionales de crédito y las instituciones de crédito, autorizadas por la Secretaría;
+II. Las sociedades nacionales de crédito y las instituciones de crédito, autorizadas por la Secretaría;
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Las unidades administrativas de los Órganos de Gobierno de la Ciudad de México y de las Entidades de la Administración Pública Paraestatal, Local y Federal, encargadas del manejo y administración de recursos presupuestales, y
+III. Las unidades administrativas de los Órganos de Gobierno de la Ciudad de México y de las Entidades de la Administración Pública Paraestatal, Local y Federal, encargadas del manejo y administración de recursos presupuestales, y
 
 *REFORMADA, G. O. 31 DE DICIEMBRE DE 2013*
 
-Las personas morales y físicas legalmente autorizadas por la Secretaría.
+IV. Las personas morales y físicas legalmente autorizadas por la Secretaría.
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
@@ -10693,15 +10693,15 @@ En el caso de servicios, el deudor deberá promover que le sea adjudicada su con
 
 La dación en pago quedará formalizada y se tendrá por extinguido el crédito conforme a lo siguiente:
 
-Cuando se trate de bienes inmuebles, a la fecha de la firma de la escritura pública en que se transmita el dominio del bien al Gobierno de la Ciudad de México, que se otorgará dentro de los 45 días hábiles siguientes a aquél en que se haya notificado la resolución de aceptación. Los gastos de escrituración y las contribuciones que origine la operación, serán por cuenta del deudor al que se le haya aceptado la dación en pago.
+I. Cuando se trate de bienes inmuebles, a la fecha de la firma de la escritura pública en que se transmita el dominio del bien al Gobierno de la Ciudad de México, que se otorgará dentro de los 45 días hábiles siguientes a aquél en que se haya notificado la resolución de aceptación. Los gastos de escrituración y las contribuciones que origine la operación, serán por cuenta del deudor al que se le haya aceptado la dación en pago.
 
-Tratándose de bienes muebles, a la fecha de la firma del acta de entrega de los mismos que será dentro de los cinco días hábiles siguientes a aquél en que se haya notificado la aceptación.
+II. Tratándose de bienes muebles, a la fecha de la firma del acta de entrega de los mismos que será dentro de los cinco días hábiles siguientes a aquél en que se haya notificado la aceptación.
 
 En el caso de que resulte algún gasto por la entrega del bien, corresponderá al deudor del crédito fiscal cubrirlo, así como las contribuciones que en su caso se generen.
 
 El plazo señalado en las fracciones I y II no será aplicable cuando el contribuyente hubiere ofrecido la entrega del bien mueble o inmueble en tiempo distinto al establecido en éstas, pero deberá formalizarse en los términos y condiciones previstos en las mismas, extinguiéndose el crédito fiscal al actualizarse dichos supuestos.
 
-Respecto a los servicios, en la fecha que éstos sean efectivamente prestados. En caso de cumplimiento parcial se extinguirá proporcionalmente el crédito respectivo.
+III. Respecto a los servicios, en la fecha que éstos sean efectivamente prestados. En caso de cumplimiento parcial se extinguirá proporcionalmente el crédito respectivo.
 
 En el caso de propuestas de dación en pago de bienes muebles e inmuebles o servicios, ofrecidos para ser entregados en tiempo determinado, el tiempo aproximado de formalización o prestación, deberá estar relacionado con el tipo de bien o servicio ofrecido, que tratándose de estos últimos no deberá exceder de 18 meses, y se deberá garantizar el crédito fiscal, en cualquiera de las formas previstas en el artículo 30 de este Código.
 
@@ -10725,11 +10725,11 @@ Todos los fondos que se recauden, provenientes de la aplicación de la Ley de In
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Los provenientes de cuotas de seguridad social destinadas a las Cajas de Previsión de la Policía Preventiva, Policía Auxiliar y de los Trabajadores a Lista de Raya del Gobierno de la Ciudad de México;
+I. Los provenientes de cuotas de seguridad social destinadas a las Cajas de Previsión de la Policía Preventiva, Policía Auxiliar y de los Trabajadores a Lista de Raya del Gobierno de la Ciudad de México;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 31 DE DICIEMBRE DE 2018*
 
-Los provenientes de productos y aprovechamientos, cuando la unidad administrativa o Alcaldía cuente con autorización de la Secretaría, para la aplicación directa de la totalidad de estos fondos o en la proporción que la propia Secretaría determine;
+II. Los provenientes de productos y aprovechamientos, cuando la unidad administrativa o Alcaldía cuente con autorización de la Secretaría, para la aplicación directa de la totalidad de estos fondos o en la proporción que la propia Secretaría determine;
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
@@ -10737,15 +10737,15 @@ Los aprovechamientos derivados de gastos y costas por juicios interpuestos en co
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2011*
 
-Los provenientes de Derechos, cuando se presten por el Tribunal, mismo que gozará de autonomía para concentrarlos y administrarlos, así como los ingresos por productos y aprovechamientos, incluyendo multas, con base en las disposiciones que al respecto emita su órgano de gobierno;
+III. Los provenientes de Derechos, cuando se presten por el Tribunal, mismo que gozará de autonomía para concentrarlos y administrarlos, así como los ingresos por productos y aprovechamientos, incluyendo multas, con base en las disposiciones que al respecto emita su órgano de gobierno;
 
 *ADICIONADA, G.O. 30 DE DICIEMBRE DE 2021*
 
-Los provenientes de Derechos, cuando se presten por la Fiscalía, misma que gozará de autonomía para concentrarlos y administrarlos, así como los ingresos por productos y aprovechamientos, incluyendo multas, con base en las disposiciones que al respecto se emitan en el marco de la legislación aplicable;
+IV. Los provenientes de Derechos, cuando se presten por la Fiscalía, misma que gozará de autonomía para concentrarlos y administrarlos, así como los ingresos por productos y aprovechamientos, incluyendo multas, con base en las disposiciones que al respecto se emitan en el marco de la legislación aplicable;
 
-Los ingresos propios de los organismos descentralizados y empresas de participación estatal mayoritaria, y
+V. Los ingresos propios de los organismos descentralizados y empresas de participación estatal mayoritaria, y
 
-Los demás que por disposición de este Código y demás leyes aplicables, se establezca la excepción de concentración de fondos.
+VI. Los demás que por disposición de este Código y demás leyes aplicables, se establezca la excepción de concentración de fondos.
 
 En el caso de los fondos destinados a un fin determinado, sólo podrá disponerse de ellos por aplicación del Presupuesto de Egresos.
 
@@ -10755,15 +10755,15 @@ Los fondos se concentrarán en la Secretaría, o en su caso, en el banco concent
 
 *REFORMADA, G. O. 31 DE DICIEMBRE DE 2013*
 
-Los organismos descentralizados concentrarán la recaudación el día hábil siguiente de efectuada, salvo que se trate de la realizada en viernes o en día inmediato anterior a otro inhábil, casos en los que deberá concentrarse el mismo día. La Secretaría podrá ampliar o autorizar la no sujeción a los plazos antes indicados, cuando por disposición legal los fondos estén destinados para fines patrimoniales de los propios organismos y tengan encomendada su administración hasta por los montos autorizados por la Secretaría;
+I. Los organismos descentralizados concentrarán la recaudación el día hábil siguiente de efectuada, salvo que se trate de la realizada en viernes o en día inmediato anterior a otro inhábil, casos en los que deberá concentrarse el mismo día. La Secretaría podrá ampliar o autorizar la no sujeción a los plazos antes indicados, cuando por disposición legal los fondos estén destinados para fines patrimoniales de los propios organismos y tengan encomendada su administración hasta por los montos autorizados por la Secretaría;
 
 *REFORMADA, G. O. 31 DE DICIEMBRE DE 2013*
 
-Las sociedades nacionales de crédito e instituciones de crédito, deberán concentrar en línea los recursos derivados de la recaudación diaria, y
+II. Las sociedades nacionales de crédito e instituciones de crédito, deberán concentrar en línea los recursos derivados de la recaudación diaria, y
 
 *ADICIONADA, G. O. 31 DE DICIEMBRE DE 2013*
 
-Los particulares legalmente autorizados, concentrarán los fondos al día hábil siguiente de recibidos, excepto en aquellos casos en que la Secretaría autorice un plazo distinto, el cual no podrá exceder de 24 horas adicionales.
+III. Los particulares legalmente autorizados, concentrarán los fondos al día hábil siguiente de recibidos, excepto en aquellos casos en que la Secretaría autorice un plazo distinto, el cual no podrá exceder de 24 horas adicionales.
 
 Las sociedades nacionales de crédito, instituciones de crédito y particulares, deberán pagar intereses, por concepto de indemnización en caso de concentración extemporánea, conforme a la tasa que para los casos de mora en el pago de créditos fiscales, señale la Ley de Ingresos, los cuales se calcularán por mes o fracción que transcurra a partir del día en que debió hacerse la concentración y hasta que la misma se efectúe.
 
@@ -10793,13 +10793,13 @@ La custodia de fondos y valores estará a cargo:
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Del personal de las oficinas recaudadoras de la Secretaría o de otras dependencias de la Administración Pública de la Ciudad de México que, por la naturaleza del puesto o por habilitación expresa, desempeñen la función y tengan caucionado su manejo;
+I. Del personal de las oficinas recaudadoras de la Secretaría o de otras dependencias de la Administración Pública de la Ciudad de México que, por la naturaleza del puesto o por habilitación expresa, desempeñen la función y tengan caucionado su manejo;
 
-De las sociedades nacionales de crédito o instituciones de crédito que recauden ingresos locales, o efectúen servicios de concentración de fondos o valores;
+II. De las sociedades nacionales de crédito o instituciones de crédito que recauden ingresos locales, o efectúen servicios de concentración de fondos o valores;
 
-Del personal de las entidades de la Administración Pública Paraestatal que administren ingresos locales, y
+III. Del personal de las entidades de la Administración Pública Paraestatal que administren ingresos locales, y
 
-De los particulares que conforme a este Código reciban fondos y valores locales.
+IV. De los particulares que conforme a este Código reciban fondos y valores locales.
 
 La custodia de fondos y valores dentro de las oficinas recaudadoras y de los auxiliares, a que se refiere este título, se realizará conforme a las reglas de carácter general que emita la Secretaría.
 
@@ -10881,9 +10881,9 @@ No se generará el cobro de los derechos de almacenaje previstos en los artícul
 
 Una vez que la autoridad encargada del almacenaje verifique la documentación comprobatoria que le entregue la autoridad que ordenó o solicitó el almacenaje, a fin de constatar que ésta notificó al interesado que el bien quedó a su disposición a partir de que surtió efectos la notificación correspondiente, los bienes abandonados a que se refiere este Capítulo podrán ser:
 
-Rematados en subasta pública, conforme a lo previsto en el Capítulo I del Título Primero del Libro Tercero de este Código.
+a) Rematados en subasta pública, conforme a lo previsto en el Capítulo I del Título Primero del Libro Tercero de este Código.
 
-Enajenados fuera de remate, conforme a lo previsto en el Capítulo I del Título Primero del Libro Tercero de este Código.
+b) Enajenados fuera de remate, conforme a lo previsto en el Capítulo I del Título Primero del Libro Tercero de este Código.
 
 Cuando no se trate de bienes chatarra, el valor base para la enajenación, podrá ser, el que se encuentra en la Lista de Valores Mínimos para Desechos de Bienes Muebles que Generen las Dependencias y Entidades de la Administración Pública Federal vigente, publicada en el Diario Oficial de la Federación, en casos de bienes no enlistados podrá realizar la enajenación por mejor precio ofertado.
 
@@ -10891,9 +10891,9 @@ El producto obtenido por la realización de los procedimientos previstos en los 
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2018*
 
-Adjudicados a favor de la Ciudad de México, para que sean destinados para su uso en un área específica del propio Gobierno de la Ciudad de México, conforme a las reglas de carácter general que dicte la Secretaría.
+c). Adjudicados a favor de la Ciudad de México, para que sean destinados para su uso en un área específica del propio Gobierno de la Ciudad de México, conforme a las reglas de carácter general que dicte la Secretaría.
 
-Destruidos cuando la utilidad de los bienes antes referidos sea nula y no exista la posibilidad de obtener provecho alguno por su venta o de sus residuos. La autoridad encargada de almacenar los bienes podrá ordenar dicha destrucción, previa resolución debidamente justificada y levantamiento de un acta administrativa, en la que participe, en su caso, la autoridad que ordenó o solicitó el almacenaje de los bienes.
+d) Destruidos cuando la utilidad de los bienes antes referidos sea nula y no exista la posibilidad de obtener provecho alguno por su venta o de sus residuos. La autoridad encargada de almacenar los bienes podrá ordenar dicha destrucción, previa resolución debidamente justificada y levantamiento de un acta administrativa, en la que participe, en su caso, la autoridad que ordenó o solicitó el almacenaje de los bienes.
 
 ###### Artículo 353.
 
@@ -10965,39 +10965,39 @@ Las garantías que deban constituirse a favor de las dependencias, órganos desc
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 31 DE DICIEMBRE DE 2018*
 
-Salvo disposición expresa, la forma de garantizar el cumplimiento de las obligaciones a favor de las dependencias, órganos desconcentrados, Alcaldías y entidades, será:
+I. Salvo disposición expresa, la forma de garantizar el cumplimiento de las obligaciones a favor de las dependencias, órganos desconcentrados, Alcaldías y entidades, será:
 
 *REFORMADO, G.O. 30 DE DICIEMBRE DE 2015*
 
-Mediante fianza otorgada por compañía autorizada en los términos de la Ley de Instituciones de Seguros y de Fianzas;
+a). Mediante fianza otorgada por compañía autorizada en los términos de la Ley de Instituciones de Seguros y de Fianzas;
 
-Mediante depósito de dinero;
+b). Mediante depósito de dinero;
 
-Cheque de caja;
+c). Cheque de caja;
 
-Cheque certificado;
+d). Cheque certificado;
 
-Billete de depósito;
+e). Billete de depósito;
 
-Carta de crédito, o
+f). Carta de crédito, o
 
-Cualquier otra forma que determine la Secretaría;
-
-*REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
-
-Cuando la fianza se otorgue por actos o contratos celebrados por las dependencias, órganos desconcentrados y Alcaldías deberá ser a favor y satisfacción de la Secretaría. En el caso de actos o contratos celebrados por las entidades, las garantías se otorgarán a favor de éstas, las cuales deberán en su caso, ejercitar directamente los derechos que les correspondan;
+g). Cualquier otra forma que determine la Secretaría;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Las dependencias, órganos desconcentrados, Alcaldías y entidades deberán cuidar que las garantías que se otorguen por los actos y contratos que celebren, satisfagan los requisitos legales establecidos, según el objeto o concepto que les dé origen y que su importe cubra suficientemente el del acto u obligación que deba garantizarse;
+II. Cuando la fianza se otorgue por actos o contratos celebrados por las dependencias, órganos desconcentrados y Alcaldías deberá ser a favor y satisfacción de la Secretaría. En el caso de actos o contratos celebrados por las entidades, las garantías se otorgarán a favor de éstas, las cuales deberán en su caso, ejercitar directamente los derechos que les correspondan;
 
-La Secretaría calificará las garantías que se otorguen a su favor. Las entidades deberán calificar las garantías que se otorguen a su favor. En cada caso, si procede, deberán aceptarlas y guardarlas;
+*REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Las garantías que se otorguen con relación a las adquisiciones y obras públicas se sujetarán a las disposiciones legales, reglamentarias y administrativas en general que sean aplicables, y
+III. Las dependencias, órganos desconcentrados, Alcaldías y entidades deberán cuidar que las garantías que se otorguen por los actos y contratos que celebren, satisfagan los requisitos legales establecidos, según el objeto o concepto que les dé origen y que su importe cubra suficientemente el del acto u obligación que deba garantizarse;
+
+IV. La Secretaría calificará las garantías que se otorguen a su favor. Las entidades deberán calificar las garantías que se otorguen a su favor. En cada caso, si procede, deberán aceptarlas y guardarlas;
+
+V. Las garantías que se otorguen con relación a las adquisiciones y obras públicas se sujetarán a las disposiciones legales, reglamentarias y administrativas en general que sean aplicables, y
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2015*
 
-En lo no previsto en las fracciones anteriores se estará supletoriamente a lo dispuesto en la Ley de Instituciones de Seguros y de Fianzas y al Código Civil para el Distrito Federal.
+VI. En lo no previsto en las fracciones anteriores se estará supletoriamente a lo dispuesto en la Ley de Instituciones de Seguros y de Fianzas y al Código Civil para el Distrito Federal.
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2018*
 
@@ -11045,11 +11045,11 @@ Las garantías que se otorguen a favor de la Ciudad de México, podrán sustitui
 
 La cancelación de las garantías a que se refiere este Capítulo será procedente en los siguientes supuestos:
 
-Realizados los actos o cumplidas las obligaciones y, en su caso, período de vigencia establecidos en contratos administrativos, concursos de obras y adquisiciones, anticipos, permisos, autorizaciones, concesiones, prórrogas y otras de naturaleza no fiscal;
+I. Realizados los actos o cumplidas las obligaciones y, en su caso, período de vigencia establecidos en contratos administrativos, concursos de obras y adquisiciones, anticipos, permisos, autorizaciones, concesiones, prórrogas y otras de naturaleza no fiscal;
 
-Si se trata de depósitos constituidos por interesados en la venta de bienes en concursos en los que no resulten beneficiados con la adjudicación de los bienes o del contrato respectivo, y
+II. Si se trata de depósitos constituidos por interesados en la venta de bienes en concursos en los que no resulten beneficiados con la adjudicación de los bienes o del contrato respectivo, y
 
-En cualquier otro caso previsto en las disposiciones legales.
+III. En cualquier otro caso previsto en las disposiciones legales.
 
 La Secretaría y los auxiliares que hayan calificado, aceptado y tengan bajo guardia y custodia las garantías, en los supuestos anteriores procederán a cancelarlas.
 
@@ -11059,13 +11059,13 @@ Cuando como consecuencia de la cancelación de las garantías deba devolverse di
 
 *REFORMADO PRIMER PÁRRAFO, G.O. 29 DE DICIEMBRE DE 2016*
 
-La garantía de depósito de dinero constituida en certificado expedido por institución autorizada, se endosará a favor del depositante, excepto cuando se trate de certificados que se hayan hecho efectivos. En este último caso, la devolución del importe lo hará la Secretaría, afectando la cuenta de depósitos de la contabilidad de la Hacienda Pública de la Ciudad de México, expidiéndose a favor del interesado el cheque respectivo.
+I. La garantía de depósito de dinero constituida en certificado expedido por institución autorizada, se endosará a favor del depositante, excepto cuando se trate de certificados que se hayan hecho efectivos. En este último caso, la devolución del importe lo hará la Secretaría, afectando la cuenta de depósitos de la contabilidad de la Hacienda Pública de la Ciudad de México, expidiéndose a favor del interesado el cheque respectivo.
 
 La devolución de cantidades en efectivo depositadas por postores que no resulten beneficiados con la adjudicación de bienes embargados por autoridades distintas de las fiscales, deberá efectuarse por el auxiliar que lleve a cabo el remate o venta.
 
 La devolución de los depósitos en efectivo efectuados ante la Secretaría, por los interesados en concursos o licitaciones públicas en las que no resulten beneficiados, deberá realizarse a solicitud de la dependencia o entidad que llevó a cabo el concurso o licitación pública, y
 
-En las garantías de prenda, hipoteca, embargo administrativo u obligación solidaria, la devolución de los bienes o valores objeto de ellas, se efectuará una vez que se haya levantado el embargo o cancelado con las formalidades de ley la prenda, la hipoteca o la obligación solidaria, previo otorgamiento del recibo por el interesado o representante legal. Concurrentemente a la entrega de dichos bienes o valores, se tramitará ante el Registro Público de la Propiedad la cancelación de la inscripción correspondiente.
+II. En las garantías de prenda, hipoteca, embargo administrativo u obligación solidaria, la devolución de los bienes o valores objeto de ellas, se efectuará una vez que se haya levantado el embargo o cancelado con las formalidades de ley la prenda, la hipoteca o la obligación solidaria, previo otorgamiento del recibo por el interesado o representante legal. Concurrentemente a la entrega de dichos bienes o valores, se tramitará ante el Registro Público de la Propiedad la cancelación de la inscripción correspondiente.
 
 #### Capítulo IV · De la Efectividad y Aplicación de las Garantías
 
@@ -11107,11 +11107,11 @@ Para la efectividad de las fianzas a que se refiere este Capítulo, la Secretar�
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2015*
 
-Procedimiento administrativo de ejecución establecido en el artículo 282 de la Ley de Instituciones de Seguros y de Fianzas;
+I. Procedimiento administrativo de ejecución establecido en el artículo 282 de la Ley de Instituciones de Seguros y de Fianzas;
 
-Procedimiento de conciliación ante la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros, conforme a lo previsto en el Capítulo I del Título Quinto de la Ley de Protección y Defensa al Usuario de Servicios Financieros, y
+II. Procedimiento de conciliación ante la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros, conforme a lo previsto en el Capítulo I del Título Quinto de la Ley de Protección y Defensa al Usuario de Servicios Financieros, y
 
-Demanda ante los Tribunales competentes.
+III. Demanda ante los Tribunales competentes.
 
 ###### Artículo 371.
 
@@ -11135,9 +11135,9 @@ Los créditos fiscales que provengan de resoluciones emitidas por autoridades di
 
 Cuando sea necesario emplear el procedimiento administrativo de ejecución para hacer efectivo un crédito fiscal, las personas físicas y las morales estarán obligadas al pago de los gastos de ejecución, que se calcularán conforme a lo siguiente:
 
-Por la notificación de requerimiento para el cumplimiento de obligaciones no satisfechas dentro de los plazos legales, de cuyo posterior cumplimiento se derive el pago extemporáneo de prestaciones fiscales, y por las diligencias de requerimiento de pago, el 2% de las contribuciones o aprovechamientos omitidos, por cada una de las diligencias, y
+I. Por la notificación de requerimiento para el cumplimiento de obligaciones no satisfechas dentro de los plazos legales, de cuyo posterior cumplimiento se derive el pago extemporáneo de prestaciones fiscales, y por las diligencias de requerimiento de pago, el 2% de las contribuciones o aprovechamientos omitidos, por cada una de las diligencias, y
 
-Por el embargo, la extracción de bienes muebles, la notificación en que se finque el remate de bienes, la enajenación fuera de remate o la adjudicación al fisco, el 2% del crédito fiscal, por cada una de dichas diligencias, con independencia de los gastos de ejecución extraordinarios que correspondan.
+II. Por el embargo, la extracción de bienes muebles, la notificación en que se finque el remate de bienes, la enajenación fuera de remate o la adjudicación al fisco, el 2% del crédito fiscal, por cada una de dichas diligencias, con independencia de los gastos de ejecución extraordinarios que correspondan.
 
 *REFORMADO EN SU CUOTA, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -11173,11 +11173,11 @@ Son aplicables al embargo precautorio a que se refiere este artículo, las dispo
 
 Las autoridades fiscales podrán decretar el aseguramiento de los bienes o la negociación del contribuyente cuando:
 
-El contribuyente se oponga u obstaculice la iniciación o desarrollo de las facultades de comprobación de las autoridades fiscales o no se pueda notificar su inicio por haber desaparecido o por ignorarse su domicilio;
+I. El contribuyente se oponga u obstaculice la iniciación o desarrollo de las facultades de comprobación de las autoridades fiscales o no se pueda notificar su inicio por haber desaparecido o por ignorarse su domicilio;
 
-Después de iniciadas las facultades de comprobación, el contribuyente desaparezca o exista riesgo inminente de que oculte, enajene o dilapide sus bienes, y
+II. Después de iniciadas las facultades de comprobación, el contribuyente desaparezca o exista riesgo inminente de que oculte, enajene o dilapide sus bienes, y
 
-El contribuyente se niegue a proporcionar la contabilidad que acredite el cumplimiento de las disposiciones fiscales, a que se está obligado.
+III. El contribuyente se niegue a proporcionar la contabilidad que acredite el cumplimiento de las disposiciones fiscales, a que se está obligado.
 
 En los casos anteriores, la autoridad que practique el aseguramiento deberá levantar acta circunstanciada en la que precise las razones para hacerlo.
 
@@ -11219,13 +11219,13 @@ Cuando haya transcurrido el plazo de seis días a que se refiere el párrafo pri
 
 Para iniciar un procedimiento de cobro en contra de un responsable solidario del crédito fiscal, será necesario hacerle notificación, en la que se expresará:
 
-El nombre del contribuyente;
+I. El nombre del contribuyente;
 
-La resolución de la que se derive el crédito fiscal en la que se desglosen las cantidades que lo integran y el monto total de éste;
+II. La resolución de la que se derive el crédito fiscal en la que se desglosen las cantidades que lo integran y el monto total de éste;
 
-Los motivos y fundamentos por lo que se le considera responsable del crédito, y
+III. Los motivos y fundamentos por lo que se le considera responsable del crédito, y
 
-El plazo para el pago que será de quince días, salvo que este Código establezca otro diverso.
+IV. El plazo para el pago que será de quince días, salvo que este Código establezca otro diverso.
 
 ###### Artículo 379.
 
@@ -11233,15 +11233,15 @@ Las autoridades fiscales, para hacer efectivo un crédito fiscal exigible y el i
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2012*
 
-A embargar frutos civiles de los inmuebles
+I. A embargar frutos civiles de los inmuebles
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2012*
 
-A embargar bienes suficientes, o
+II. A embargar bienes suficientes, o
 
 *ADICIONADA, G.O. 31 DE DICIEMBRE DE 2012*
 
-A embargar negociaciones con todo lo que de hecho y por derecho les corresponda.
+III. A embargar negociaciones con todo lo que de hecho y por derecho les corresponda.
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2012*
 
@@ -11271,15 +11271,15 @@ El deudor o, en su defecto, la persona con quien se entienda la diligencia de em
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2012*
 
-Dinero, metales preciosos, frutos civiles que generen los inmuebles y depósitos bancarios, componentes de ahorro o inversión asociados a seguros de vida que no formen parte de la prima que haya de erogarse para el pago de dicho seguro, o cualquier otro depósito en moneda nacional o extranjera que se realicen en cualquier tipo de cuenta que tenga a su nombre el contribuyente en alguna de las entidades financieras o sociedades cooperativas de ahorro y préstamo, salvo los depósitos que una persona tenga en su cuenta individual de ahorro para el retiro hasta por el monto de las aportaciones que se hayan realizado de manera obligatoria conforme a la Ley de la materia y las aportaciones voluntarias y complementarias hasta por un monto de 20 salarios mínimos elevados al año, tal como establece la Ley de los Sistemas de Ahorro para el Retiro.
+I. Dinero, metales preciosos, frutos civiles que generen los inmuebles y depósitos bancarios, componentes de ahorro o inversión asociados a seguros de vida que no formen parte de la prima que haya de erogarse para el pago de dicho seguro, o cualquier otro depósito en moneda nacional o extranjera que se realicen en cualquier tipo de cuenta que tenga a su nombre el contribuyente en alguna de las entidades financieras o sociedades cooperativas de ahorro y préstamo, salvo los depósitos que una persona tenga en su cuenta individual de ahorro para el retiro hasta por el monto de las aportaciones que se hayan realizado de manera obligatoria conforme a la Ley de la materia y las aportaciones voluntarias y complementarias hasta por un monto de 20 salarios mínimos elevados al año, tal como establece la Ley de los Sistemas de Ahorro para el Retiro.
 
-Acciones, bonos, cupones vencidos, valores mobiliarios y en general, créditos de inmediato y fácil cobro, a cargo de dependencias o entidades de la Federación, Estados y Municipios y de instituciones o empresas particulares de reconocida solvencia;
+II. Acciones, bonos, cupones vencidos, valores mobiliarios y en general, créditos de inmediato y fácil cobro, a cargo de dependencias o entidades de la Federación, Estados y Municipios y de instituciones o empresas particulares de reconocida solvencia;
 
-Bienes muebles no comprendidos en las fracciones anteriores;
+III. Bienes muebles no comprendidos en las fracciones anteriores;
 
-Bienes inmuebles, y
+IV. Bienes inmuebles, y
 
-Negociaciones comerciales, industriales, agrícolas, ganaderas, pesqueras o silvícolas.
+V. Negociaciones comerciales, industriales, agrícolas, ganaderas, pesqueras o silvícolas.
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2012*
 
@@ -11309,13 +11309,13 @@ En tanto el crédito fiscal garantizado no quede firme, el contribuyente titular
 
 Una vez que el crédito fiscal quede firme, la autoridad fiscal procederá como sigue:
 
-Si la autoridad fiscal tiene inmovilizadas cuentas en entidades financieras o sociedades cooperativas de ahorro y préstamo, o de inversiones y valores, y el contribuyente no ofreció otra forma de garantía del interés fiscal suficiente antes de que el crédito fiscal quedara firme, la autoridad fiscal ordenará a la entidad financiera o sociedad cooperativa la transferencia de los recursos hasta por el monto del crédito fiscal, o hasta por el importe en que la garantía que haya ofrecido el contribuyente no alcance a cubrir el mismo. La entidad financiera o la sociedad cooperativa de ahorro y préstamo deberán informar a la Tesorería, dentro de los tres días posteriores a la orden de transferencia, el monto transferido y acompañar el comprobante que acredite el traspaso de fondos a la cuenta de la Tesorería;
+I. Si la autoridad fiscal tiene inmovilizadas cuentas en entidades financieras o sociedades cooperativas de ahorro y préstamo, o de inversiones y valores, y el contribuyente no ofreció otra forma de garantía del interés fiscal suficiente antes de que el crédito fiscal quedara firme, la autoridad fiscal ordenará a la entidad financiera o sociedad cooperativa la transferencia de los recursos hasta por el monto del crédito fiscal, o hasta por el importe en que la garantía que haya ofrecido el contribuyente no alcance a cubrir el mismo. La entidad financiera o la sociedad cooperativa de ahorro y préstamo deberán informar a la Tesorería, dentro de los tres días posteriores a la orden de transferencia, el monto transferido y acompañar el comprobante que acredite el traspaso de fondos a la cuenta de la Tesorería;
 
-Si cuando el crédito fiscal quede firme, el interés fiscal se encuentra garantizado en alguna forma distinta a las establecidas en las fracciones I y III del artículo 30 de este Código, la autoridad fiscal procederá a requerir al contribuyente para que efectúe el pago del crédito fiscal en el plazo de cinco días. En caso de no efectuarlo, la autoridad fiscal podrá, indistintamente, hacer efectiva la garantía ofrecida, o proceder al embargo de cuentas en entidades financieras o sociedades cooperativas de ahorro y préstamo, procediendo en los términos del párrafo anterior, a la transferencia de los recursos respectivos. En este caso, una vez que la entidad financiera o la sociedad cooperativa de ahorro y préstamo informe a la Tesorería haber transferido los recursos suficientes para cubrir el crédito fiscal, la autoridad fiscal deberá proceder en un plazo máximo de tres días, a liberar la garantía otorgada por el contribuyente;
+II. Si cuando el crédito fiscal quede firme, el interés fiscal se encuentra garantizado en alguna forma distinta a las establecidas en las fracciones I y III del artículo 30 de este Código, la autoridad fiscal procederá a requerir al contribuyente para que efectúe el pago del crédito fiscal en el plazo de cinco días. En caso de no efectuarlo, la autoridad fiscal podrá, indistintamente, hacer efectiva la garantía ofrecida, o proceder al embargo de cuentas en entidades financieras o sociedades cooperativas de ahorro y préstamo, procediendo en los términos del párrafo anterior, a la transferencia de los recursos respectivos. En este caso, una vez que la entidad financiera o la sociedad cooperativa de ahorro y préstamo informe a la Tesorería haber transferido los recursos suficientes para cubrir el crédito fiscal, la autoridad fiscal deberá proceder en un plazo máximo de tres días, a liberar la garantía otorgada por el contribuyente;
 
-Si cuando el crédito fiscal quede firme, el interés fiscal se encuentra garantizado en alguna de las formas establecidas en las fracciones I y III del artículo 30 de este Código, la autoridad fiscal procederá hacer efectiva la garantía, y
+III. Si cuando el crédito fiscal quede firme, el interés fiscal se encuentra garantizado en alguna de las formas establecidas en las fracciones I y III del artículo 30 de este Código, la autoridad fiscal procederá hacer efectiva la garantía, y
 
-Si cuando el crédito fiscal quede firme, el interés fiscal no se encuentra garantizado la autoridad fiscal podrá proceder a la inmovilización de cuentas y la transferencia de recursos en los términos de la fracción I de este artículo.
+IV. Si cuando el crédito fiscal quede firme, el interés fiscal no se encuentra garantizado la autoridad fiscal podrá proceder a la inmovilización de cuentas y la transferencia de recursos en los términos de la fracción I de este artículo.
 
 En cualquiera de los casos indicados en este artículo, si al transferirse el importe a la autoridad fiscal, el contribuyente considera que éste es superior al crédito fiscal, deberá demostrar tal hecho ante la Tesorería con prueba documental suficiente, para que dicha autoridad proceda a la devolución de la cantidad transferida en exceso, en términos del artículo 49 de este Código en un plazo no mayor de veinte días. Si a juicio de la Tesorería las pruebas no son suficientes, se le notificará al interesado haciéndole saber que puede hacer valer el recurso de revocación correspondiente.
 
@@ -11323,15 +11323,15 @@ En cualquiera de los casos indicados en este artículo, si al transferirse el im
 
 La autoridad fiscal, el actuario o la persona habilitada por la misma autoridad podrán señalar bienes sobre los que se trabará el embargo sin sujetarse al orden establecido en el artículo 380, cuando el deudor o la persona con quien se entienda la diligencia:
 
-No señale bienes o los señalados no sean suficientes o idóneos a juicio del mismo actuario o de la persona habilitada por la autoridad fiscal, o no haya seguido dicho orden al hacer el señalamiento, y
+I. No señale bienes o los señalados no sean suficientes o idóneos a juicio del mismo actuario o de la persona habilitada por la autoridad fiscal, o no haya seguido dicho orden al hacer el señalamiento, y
 
-Si el deudor, teniendo otros bienes susceptibles de embargo, señalare:
+II. Si el deudor, teniendo otros bienes susceptibles de embargo, señalare:
 
-Bienes ubicados fuera de la circunscripción de la oficina recaudadora;
+a). Bienes ubicados fuera de la circunscripción de la oficina recaudadora;
 
-Bienes que ya reportaren cualquier gravamen real o cualquier embargo anterior, o
+b). Bienes que ya reportaren cualquier gravamen real o cualquier embargo anterior, o
 
-Bienes de fácil descomposición o deterioro o materias inflamables.
+c). Bienes de fácil descomposición o deterioro o materias inflamables.
 
 ###### Artículo 384.
 
@@ -11349,29 +11349,29 @@ Si los bienes señalados para la ejecución hubieren sido ya embargados por part
 
 Quedan exceptuados de embargo:
 
-El lecho cotidiano y los vestidos del deudor y de sus familiares;
+I. El lecho cotidiano y los vestidos del deudor y de sus familiares;
 
-Los muebles de uso indispensable del deudor y de sus familiares, no siendo de lujo a juicio del actuario o de la persona habilitada por la autoridad fiscal;
+II. Los muebles de uso indispensable del deudor y de sus familiares, no siendo de lujo a juicio del actuario o de la persona habilitada por la autoridad fiscal;
 
-Los libros, instrumentos, útiles y mobiliario indispensable para el ejercicio de la profesión, arte u oficio a que se dedique el deudor;
+III. Los libros, instrumentos, útiles y mobiliario indispensable para el ejercicio de la profesión, arte u oficio a que se dedique el deudor;
 
-La maquinaria, enseres y semovientes propios para las actividades de las negociaciones, en cuanto fueren necesarios para su funcionamiento;
+IV. La maquinaria, enseres y semovientes propios para las actividades de las negociaciones, en cuanto fueren necesarios para su funcionamiento;
 
-Las armas, vehículos y caballos que los militares en servicio deban usar conforme a las Leyes;
+V. Las armas, vehículos y caballos que los militares en servicio deban usar conforme a las Leyes;
 
-Los granos, mientras éstos no hayan sido cosechados, pero no los derechos sobre las siembras;
+VI. Los granos, mientras éstos no hayan sido cosechados, pero no los derechos sobre las siembras;
 
-El derecho de usufructo, pero no los frutos de éste;
+VII. El derecho de usufructo, pero no los frutos de éste;
 
-Los derechos de uso o de habitación;
+VIII. Los derechos de uso o de habitación;
 
-El patrimonio de familia en los términos que establezca el Código Civil para el Distrito Federal, desde su inscripción en el Registro Público correspondiente;
+IX. El patrimonio de familia en los términos que establezca el Código Civil para el Distrito Federal, desde su inscripción en el Registro Público correspondiente;
 
-Los sueldos y salarios;
+X. Los sueldos y salarios;
 
-Las pensiones de cualquier tipo, y
+XI. Las pensiones de cualquier tipo, y
 
-Los ejidos.
+XII. Los ejidos.
 
 Los bienes señalados en la fracción IV del presente artículo podrán ser embargados, siempre y cuando así lo señale el deudor o la persona con la que se entienda la diligencia de embargo, o bien, podrán ser objeto de embargo con la negociación en su totalidad si a ella están destinados.
 
@@ -11441,9 +11441,9 @@ Tratándose de negociaciones que no constituyan una sociedad, el interventor adm
 
 El interventor administrador tendrá las siguientes obligaciones:
 
-Rendir cuentas mensuales comprobadas a la oficina recaudadora; y
+I. Rendir cuentas mensuales comprobadas a la oficina recaudadora; y
 
-Recaudar el 10% de las ventas o ingresos diarios en la negociación intervenida, después de separar las cantidades que correspondan por concepto de salarios, honorarios y demás créditos preferentes, y entregar su importe en la caja de la oficina recaudadora a medida que se efectúe la recaudación.
+II. Recaudar el 10% de las ventas o ingresos diarios en la negociación intervenida, después de separar las cantidades que correspondan por concepto de salarios, honorarios y demás créditos preferentes, y entregar su importe en la caja de la oficina recaudadora a medida que se efectúe la recaudación.
 
 El interventor administrador no podrá enajenar los bienes del activo fijo.
 
@@ -11463,9 +11463,9 @@ La designación o cambio de interventor se hará del conocimiento a las autorida
 
 Las controversias que surjan con autoridades fiscales federales que hubiesen embargado un mismo bien o negociación, relativas al derecho de preferencia para recibir el pago de créditos fiscales se resolverán por los tribunales federales, tomando en cuenta las garantías constituidas y conforme a lo siguiente:
 
-La preferencia corresponderá al fisco que tenga en su favor créditos por impuestos sobre la propiedad raíz, tratándose de los frutos de los bienes inmuebles o del producto de la venta de éstos, y
+a). La preferencia corresponderá al fisco que tenga en su favor créditos por impuestos sobre la propiedad raíz, tratándose de los frutos de los bienes inmuebles o del producto de la venta de éstos, y
 
-En los demás casos, la preferencia corresponderá al fisco que tenga el carácter de primer embargante.
+b). En los demás casos, la preferencia corresponderá al fisco que tenga el carácter de primer embargante.
 
 *ADICIONADO, G.O. 22 DE DICIEMBRE DE 2014*
 
@@ -11487,13 +11487,13 @@ Las diligencias para la enajenación de bienes embargados se iniciarán o reanud
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2015*
 
-A partir del día siguiente a aquél en que se hubiera fijado la base del remate o de la enajenación fuera de remate en los términos de este Código;
+I. A partir del día siguiente a aquél en que se hubiera fijado la base del remate o de la enajenación fuera de remate en los términos de este Código;
 
-En los casos de embargo precautorio, cuando los créditos se hagan exigibles y no se paguen al momento del requerimiento;
+II. En los casos de embargo precautorio, cuando los créditos se hagan exigibles y no se paguen al momento del requerimiento;
 
-Cuando el embargado no proponga comprador dentro del plazo previsto para tal efecto en este Código, y
+III. Cuando el embargado no proponga comprador dentro del plazo previsto para tal efecto en este Código, y
 
-Al quedar firme la resolución o sentencia confirmatoria de la validez del acto impugnado, recaída en los medios de defensa que se hubieren hecho valer.
+IV. Al quedar firme la resolución o sentencia confirmatoria de la validez del acto impugnado, recaída en los medios de defensa que se hubieren hecho valer.
 
 ###### Artículo 396.
 
@@ -11639,23 +11639,23 @@ En este caso, será notificado el interesado que hubiese ofrecido la segunda mej
 
 El documento digital en que se hagan las posturas o propuestas según sea el caso, deberá contener los siguientes datos:
 
-Cuando se trate de personas físicas, el nombre, la nacionalidad y el domicilio del postor y, en su caso, la clave del registro federal de contribuyentes; tratándose de personas morales, el nombre o razón social, la fecha de constitución, la clave del registro federal de contribuyentes en su caso y el domicilio fiscal.
+I. Cuando se trate de personas físicas, el nombre, la nacionalidad y el domicilio del postor y, en su caso, la clave del registro federal de contribuyentes; tratándose de personas morales, el nombre o razón social, la fecha de constitución, la clave del registro federal de contribuyentes en su caso y el domicilio fiscal.
 
-La cantidad que se ofrezca.
+II. La cantidad que se ofrezca.
 
-El número de cuenta bancaria y nombre de la institución de crédito en la que se reintegrarán, en su caso, las cantidades que se hubieran dado en depósito.
+III. El número de cuenta bancaria y nombre de la institución de crédito en la que se reintegrarán, en su caso, las cantidades que se hubieran dado en depósito.
 
-La dirección de correo electrónico y el domicilio para oír y recibir notificaciones.
+IV. La dirección de correo electrónico y el domicilio para oír y recibir notificaciones.
 
-El monto y número de la transferencia electrónica de fondos que haya realizado.
+V. El monto y número de la transferencia electrónica de fondos que haya realizado.
 
 Si las posturas no cumplen los requisitos a que se refieren las fracciones anteriores y los que se señalen en la convocatoria, la Secretaría no las calificará como legales, situación que se hará del conocimiento del interesado.
 
 Una vez que se haya fincado el remate o la enajenación correspondiente, se deberá presentar ante la autoridad el original o copia certificada y copias simples para su cotejo, de los siguientes documentos:
 
-Tratándose de personas físicas, la identificación oficial vigente, el Registro Federal de Contribuyentes;
+a) Tratándose de personas físicas, la identificación oficial vigente, el Registro Federal de Contribuyentes;
 
-Tratándose de personas morales, el Registro Federal de Contribuyentes y la escritura constitutiva de la persona moral.
+b) Tratándose de personas morales, el Registro Federal de Contribuyentes y la escritura constitutiva de la persona moral.
 
 Cuando se promueva en representación de persona física o moral se deberá acompañar poder notarial debiendo especificar los alcances de dicha representación, manifestando bajo protesta de decir verdad que el mandato no le ha sido modificado, revocado, ni restringido.
 
@@ -11773,11 +11773,11 @@ Si ya se hubiesen rematado, enajenado fuera de remate o adjudicado a favor del f
 
 La Ciudad de México podrá adjudicarse en forma preferente los bienes ofrecidos en remate:
 
-Cuando la subasta se declare desierta, conforme al artículo 403 de este Código;
+I. Cuando la subasta se declare desierta, conforme al artículo 403 de este Código;
 
-En caso de posturas o pujas iguales, y
+II. En caso de posturas o pujas iguales, y
 
-En los supuestos del artículo 405 de este Código.
+III. En los supuestos del artículo 405 de este Código.
 
 Para la adjudicación a favor del fisco, se considerará que el bien fue enajenado en un 50% del valor base para el remate, para el efecto de que la autoridad pueda adjudicárselo, enajenarlo o donarlo para obras o servicios públicos o a instituciones asistenciales o de beneficencia autorizadas conforme a las leyes de la materia.
 
@@ -11803,11 +11803,11 @@ Una vez formalizada la adjudicación de los bienes de que se trate, la Secretar�
 
 Los bienes embargados podrán enajenarse fuera de remate, cuando:
 
-Se trate de bienes de fácil descomposición o deterioro, o de materiales inflamables, siempre que no se puedan guardar o depositar en lugares apropiados para su conservación;
+I. Se trate de bienes de fácil descomposición o deterioro, o de materiales inflamables, siempre que no se puedan guardar o depositar en lugares apropiados para su conservación;
 
-Se trate de bienes que habiendo salido a remate, la subasta se hubiera declarado desierta, o bien, no hayan sido adjudicados los bienes en términos de lo dispuesto por el artículo 405 de este Código, y
+II. Se trate de bienes que habiendo salido a remate, la subasta se hubiera declarado desierta, o bien, no hayan sido adjudicados los bienes en términos de lo dispuesto por el artículo 405 de este Código, y
 
-Se trate de bienes cuya guarda pueda ocasionar gastos que no estén en relación con su valor.
+III. Se trate de bienes cuya guarda pueda ocasionar gastos que no estén en relación con su valor.
 
 En los supuestos señalados en las fracciones anteriores, las autoridades fiscales podrán hacer la enajenación directamente o encomendarla a empresas o instituciones dedicadas a la compraventa o subasta de bienes.
 
@@ -11831,9 +11831,9 @@ Cuando el monto del derecho por el almacenaje sea igual o superior al monto que 
 
 Cuando existan excedentes del producto obtenido del remate o adjudicación de los bienes al fisco local, después de haberse cubierto el crédito, se entregarán al deudor, salvo que medie orden de autoridad competente, o que el propio deudor acepte por escrito que se haga la entrega total o parcial del saldo a un tercero, con las siguientes modalidades:
 
-Tratándose de bienes que la autoridad se haya adjudicado, al producto obtenido por la adjudicación se aplicará el monto del crédito fiscal actualizado más sus accesorios, así como el monto de los gastos de administración y mantenimiento en que la autoridad haya incurrido. El remanente del producto mencionado será el excedente que se devuelva al contribuyente.
+I. Tratándose de bienes que la autoridad se haya adjudicado, al producto obtenido por la adjudicación se aplicará el monto del crédito fiscal actualizado más sus accesorios, así como el monto de los gastos de administración y mantenimiento en que la autoridad haya incurrido. El remanente del producto mencionado será el excedente que se devuelva al contribuyente.
 
-Cuando se lleve a cabo la adjudicación por remate, el producto obtenido se aplicará en los términos de lo dispuesto en el artículo 413 de este Código, así como a recuperar los gastos de administración y mantenimiento. El remanente del producto mencionado será el excedente que se devolverá al contribuyente.
+II. Cuando se lleve a cabo la adjudicación por remate, el producto obtenido se aplicará en los términos de lo dispuesto en el artículo 413 de este Código, así como a recuperar los gastos de administración y mantenimiento. El remanente del producto mencionado será el excedente que se devolverá al contribuyente.
 
 En caso de conflicto, el remanente se depositará en institución de crédito autorizada en tanto resuelven las autoridades competentes.
 
@@ -11841,17 +11841,17 @@ En caso de conflicto, el remanente se depositará en institución de crédito au
 
 Podrán causar abandono en favor del fisco local los bienes embargados por las autoridades fiscales, en los siguientes casos:
 
-Cuando habiendo sido enajenados o adjudicados los bienes al adquirente no se retiren del lugar en que se encuentren, dentro de dos meses contados a partir de la fecha en que se pongan a su disposición.
+I. Cuando habiendo sido enajenados o adjudicados los bienes al adquirente no se retiren del lugar en que se encuentren, dentro de dos meses contados a partir de la fecha en que se pongan a su disposición.
 
-Cuando el embargado efectúe el pago del crédito fiscal u obtenga resolución o sentencia favorable que ordene su devolución derivada de la interposición de algún medio de defensa antes de que se hubieran rematado, enajenado o adjudicado los bienes y no los retire del lugar en que se encuentren dentro de dos meses contados a partir de la fecha en que se pongan a disposición del interesado.
+II. Cuando el embargado efectúe el pago del crédito fiscal u obtenga resolución o sentencia favorable que ordene su devolución derivada de la interposición de algún medio de defensa antes de que se hubieran rematado, enajenado o adjudicado los bienes y no los retire del lugar en que se encuentren dentro de dos meses contados a partir de la fecha en que se pongan a disposición del interesado.
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Se trate de bienes muebles que no hubieren sido rematados, enajenados o adjudicados, después de trascurridos veinticuatro meses de practicado el embargo y respecto de los cuales no se hubiere interpuesto ningún medio de defensa. La autoridad fiscal requerirá al contribuyente embargado para que se presente en la oficina recaudadora a realizar el pago del crédito fiscal y accesorios legales que se hubieren generado, en un plazo de 5 días contados a partir del día siguiente a aquél en que surtió efectos la notificación realizada para tal efecto, apercibido de que en caso de no presentarse a pagar, los bienes muebles causarán abandono a favor de la Ciudad de México.
+III. Se trate de bienes muebles que no hubieren sido rematados, enajenados o adjudicados, después de trascurridos veinticuatro meses de practicado el embargo y respecto de los cuales no se hubiere interpuesto ningún medio de defensa. La autoridad fiscal requerirá al contribuyente embargado para que se presente en la oficina recaudadora a realizar el pago del crédito fiscal y accesorios legales que se hubieren generado, en un plazo de 5 días contados a partir del día siguiente a aquél en que surtió efectos la notificación realizada para tal efecto, apercibido de que en caso de no presentarse a pagar, los bienes muebles causarán abandono a favor de la Ciudad de México.
 
 *ADICIONADA, G. O. 31 DE DICIEMBRE DE 2013*
 
-Se trate de bienes que por cualquier circunstancia se encuentren en depósito o en poder de la autoridad fiscal y los propietarios de los mismos no los retiren dentro de dos meses contados a partir de la fecha en que se pongan a su disposición.
+IV. Se trate de bienes que por cualquier circunstancia se encuentren en depósito o en poder de la autoridad fiscal y los propietarios de los mismos no los retiren dentro de dos meses contados a partir de la fecha en que se pongan a su disposición.
 
 Tratándose de las fracciones I y II, se entenderá que los bienes se encuentran a disposición del interesado o propietario, a partir del día siguiente a aquél en que se le notifique la resolución correspondiente.
 
@@ -11899,19 +11899,19 @@ La autoridad administrativa a la que corresponda la tramitación de los procedim
 
 Los procedimientos administrativos que regula este Código se regirán por los principios de legalidad, sencillez, celeridad, eficacia, publicidad, gratuidad y buena fe, en consecuencia:
 
-Se ajustarán estrictamente a las disposiciones de este Código;
+I. Se ajustarán estrictamente a las disposiciones de este Código;
 
-Sus trámites serán sencillos, evitando formulismos innecesarios;
+II. Sus trámites serán sencillos, evitando formulismos innecesarios;
 
-Deberán tramitarse y decidirse de manera pronta y expedita;
+III. Deberán tramitarse y decidirse de manera pronta y expedita;
 
-Se cuidará que alcancen sus finalidades y efectos legales;
+IV. Se cuidará que alcancen sus finalidades y efectos legales;
 
-Las actuaciones serán públicas, salvo que la moral o el interés general exija que sean secretas;
+V. Las actuaciones serán públicas, salvo que la moral o el interés general exija que sean secretas;
 
-Serán gratuitos, sin que pueda condenarse al pago de gastos y costas, y
+VI. Serán gratuitos, sin que pueda condenarse al pago de gastos y costas, y
 
-Las autoridades administrativas y las partes interesadas se conducirán, en las promociones y actuaciones, con honradez, trasparencia y respeto.
+VII. Las autoridades administrativas y las partes interesadas se conducirán, en las promociones y actuaciones, con honradez, trasparencia y respeto.
 
 ###### Artículo 423.
 
@@ -11921,11 +11921,11 @@ La autoridad que tramite el procedimiento administrativo, velará por mantener e
 
 Son correcciones disciplinarias: (sic)
 
-Apercibimiento, y
+I. Apercibimiento, y
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2017*
 
-Multa de cien hasta doscientas veces el valor diario de la Unidad de Medida y Actualización vigente.
+II. Multa de cien hasta doscientas veces el valor diario de la Unidad de Medida y Actualización vigente.
 
 *REFORMADO, G.O. 23 DE DICIEMBRE DE 2019*
 
@@ -11943,11 +11943,11 @@ Toda persona o entidad pública que tuviere conocimiento de violaciones a las di
 
 Ningún servidor público es recusable sin causa. Son causales de obligatoria excusación para los servidores públicos que tengan la facultad de decisión o que tengan a su cargo dictaminar o asesorar:
 
-Tener parentesco con el interesado por consanguinidad dentro del cuarto grado, o por afinidad hasta el segundo grado;
+I. Tener parentesco con el interesado por consanguinidad dentro del cuarto grado, o por afinidad hasta el segundo grado;
 
-Tener enemistad manifiesta o amistad estrecha con el interesado, y
+II. Tener enemistad manifiesta o amistad estrecha con el interesado, y
 
-Tener interés personal en el asunto.
+III. Tener interés personal en el asunto.
 
 ###### Artículo 427.
 
@@ -11975,31 +11975,31 @@ Las promociones deberán presentarse en las formas que al efecto apruebe la Secr
 
 Cuando no existan formas aprobadas, el documento que se formule deberá presentarse en el número de ejemplares que señalen las disposiciones legales y tener por lo menos los siguientes requisitos:
 
-Constar por escrito, en español y sin tachaduras ni enmendaduras;
+I. Constar por escrito, en español y sin tachaduras ni enmendaduras;
 
 *REFORMADA, G. O. 31 DE DICIEMBRE DE 2013*
 
-El nombre, la denominación o razón social del promovente en su caso, el Registro Federal de Contribuyentes, el domicilio fiscal a que se refiere el artículo 21 de este Código y el número telefónico;
+II. El nombre, la denominación o razón social del promovente en su caso, el Registro Federal de Contribuyentes, el domicilio fiscal a que se refiere el artículo 21 de este Código y el número telefónico;
 
-Señalar la autoridad a la que se dirige y el propósito de la promoción;
+III. Señalar la autoridad a la que se dirige y el propósito de la promoción;
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Domicilio para oír y recibir notificaciones dentro de la Ciudad de México y el nombre de la persona autorizada para recibirlas, y en su caso, correo electrónico para los mismos efectos;
+IV. Domicilio para oír y recibir notificaciones dentro de la Ciudad de México y el nombre de la persona autorizada para recibirlas, y en su caso, correo electrónico para los mismos efectos;
 
-En caso de promover a nombre de otra persona, acompañar el documento con el que se acredite la representación legal de la misma;
-
-*REFORMADA, G.O. 30 DE DICIEMBRE DE 2021*
-
-El número de cuenta, tratándose de promociones y documentos relacionados con el Impuesto Predial, Impuesto Sobre Adquisición de Inmuebles y derechos por el suministro de agua;
+V. En caso de promover a nombre de otra persona, acompañar el documento con el que se acredite la representación legal de la misma;
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2021*
 
-Anexar, en original o copia certificada la documentación en que se sustente la promoción respectiva, a excepción de los supuestos previstos en el artículo 455 del presente Código, y
+VI. El número de cuenta, tratándose de promociones y documentos relacionados con el Impuesto Predial, Impuesto Sobre Adquisición de Inmuebles y derechos por el suministro de agua;
+
+*REFORMADA, G.O. 30 DE DICIEMBRE DE 2021*
+
+VII. Anexar, en original o copia certificada la documentación en que se sustente la promoción respectiva, a excepción de los supuestos previstos en el artículo 455 del presente Código, y
 
 *ADICIONADA, G.O. 30 DE DICIEMBRE DE 2021*
 
-Identificación Oficial con fotografía de los solicitantes y/o representantes legales, en original y copia para cotejo.
+VIII. Identificación Oficial con fotografía de los solicitantes y/o representantes legales, en original y copia para cotejo.
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2021*
 
@@ -12055,7 +12055,7 @@ Las notificaciones de los actos administrativos se harán:
 
 *REFORMADA, G. O. 31 DE DICIEMBRE DE 2013*
 
-Personalmente o por correo certificado con acuse de recibo o por medios electrónicos, cuando se trate de citatorios, requerimientos, solicitudes de informes o documentos y de actos administrativos que puedan ser recurridos.
+I. Personalmente o por correo certificado con acuse de recibo o por medios electrónicos, cuando se trate de citatorios, requerimientos, solicitudes de informes o documentos y de actos administrativos que puedan ser recurridos.
 
 *REFORMADO G.O. 22 DICIEMBRE 2014*
 
@@ -12073,19 +12073,19 @@ En caso de que el contribuyente no abra el documento digital en el plazo señala
 
 La clave de seguridad será personal, intransferible y de uso confidencial, por lo que el contribuyente será responsable del uso que dé a la misma para abrir el documento digital que le hubiera sido enviado;
 
-Por correo ordinario o por telegrama, cuando se trate de actos distintos de los señalados en la fracción anterior;
+II. Por correo ordinario o por telegrama, cuando se trate de actos distintos de los señalados en la fracción anterior;
 
-Por edictos, únicamente en caso de que la persona a quien deba notificarse hubiera fallecido y no se conozca al representante de la sucesión o haya desaparecido o se ignore su domicilio o se encuentre en el extranjero sin haber dejado representante legal acreditado ante las autoridades fiscales;
+III. Por edictos, únicamente en caso de que la persona a quien deba notificarse hubiera fallecido y no se conozca al representante de la sucesión o haya desaparecido o se ignore su domicilio o se encuentre en el extranjero sin haber dejado representante legal acreditado ante las autoridades fiscales;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 31 DE DICIEMBRE DE 2017*
 
-Por estrados, cuando en una petición o instancia el promovente no hubiera señalado domicilio para oír y recibir notificaciones, o el domicilio señalado no exista, sea impreciso, incompleto para practicar la notificación o esté ubicado fuera de la circunscripción territorial de la Ciudad de México. Asimismo, cuando la persona a quien deba notificarse desaparezca después de iniciadas las facultades de comprobación, hubiera desocupado su domicilio sin haber presentado el aviso de cambio correspondiente, hubiere señalado de manera incorrecta el domicilio o se oponga a la diligencia de notificación, ya se trate del propio contribuyente o de su representante legal debiendo levantar acta circunstanciada de dicha oposición.
+IV. Por estrados, cuando en una petición o instancia el promovente no hubiera señalado domicilio para oír y recibir notificaciones, o el domicilio señalado no exista, sea impreciso, incompleto para practicar la notificación o esté ubicado fuera de la circunscripción territorial de la Ciudad de México. Asimismo, cuando la persona a quien deba notificarse desaparezca después de iniciadas las facultades de comprobación, hubiera desocupado su domicilio sin haber presentado el aviso de cambio correspondiente, hubiere señalado de manera incorrecta el domicilio o se oponga a la diligencia de notificación, ya se trate del propio contribuyente o de su representante legal debiendo levantar acta circunstanciada de dicha oposición.
 
 *REFORMADO, G.O. 30 DE DICIEMBRE DE 2021*
 
 En este caso, la notificación se hará fijando durante seis días el documento que pretenda notificar en un sitio abierto al público de las oficinas de la autoridad que efectúe la notificación y publicando el documento citado, durante el mismo plazo, en la página electrónica que al efecto establezcan las autoridades fiscales; dicho plazo se contará a partir del día siguiente a aquél en que el documento fue fijado y publicado según corresponda. La autoridad dejará constancia de ello en el expediente respectivo. Para los efectos de esta fracción, se tendrá como fecha de notificación la del séptimo día siguiente en que se hubiera fijado en el estrado o publicado el documento correspondiente;
 
-Por transmisión facsimilar o por correo electrónico, cuando el promovente que así lo desee y lo manifieste expresamente, señale su número de telefacsímil o correo electrónico, en el escrito inicial, mediante el cual se pueda practicar la notificación por dichos medios, y acuse de recibo por la misma vía.
+V. Por transmisión facsimilar o por correo electrónico, cuando el promovente que así lo desee y lo manifieste expresamente, señale su número de telefacsímil o correo electrónico, en el escrito inicial, mediante el cual se pueda practicar la notificación por dichos medios, y acuse de recibo por la misma vía.
 
 En este caso, la notificación se considerará efectuada legalmente, aun cuando la misma hubiese sido recibida por una persona distinta al promovente o su representante legal, para cuyos efectos deberá enviarse el acuse de recibo correspondiente por la misma vía.
 
@@ -12119,21 +12119,21 @@ De las diligencias en que conste la notificación o cita, el notificador tomará
 
 Las notificaciones a las que se refiere el artículo 434, para su validez deberán contener:
 
-Los fundamentos jurídicos: indicar los artículos y, en su caso, las fracciones incisos o párrafos aplicables a la notificación que se practica, y
+I. Los fundamentos jurídicos: indicar los artículos y, en su caso, las fracciones incisos o párrafos aplicables a la notificación que se practica, y
 
-Motivación:
+II. Motivación:
 
-Fecha en la que se practica la diligencia de notificación, considerando el mes, día y año;
+a). Fecha en la que se practica la diligencia de notificación, considerando el mes, día y año;
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2018*
 
-Hora y lugar o, en su caso, el domicilio en el que se practique la diligencia; para estos efectos se deberán precisar los datos referentes a la calle, número exterior e interior, colonia, Alcaldía y código postal;
+b). Hora y lugar o, en su caso, el domicilio en el que se practique la diligencia; para estos efectos se deberán precisar los datos referentes a la calle, número exterior e interior, colonia, Alcaldía y código postal;
 
-Nombre y domicilio de la persona a notificar;
+c). Nombre y domicilio de la persona a notificar;
 
-Nombre de la persona que va a realizar la notificación, y
+d). Nombre de la persona que va a realizar la notificación, y
 
-Firma del notificador, del notificado o de la persona con quien se entendió la diligencia cualquiera que ésta sea, y para el caso de que las mismas no supieran leer o escribir estamparán su huella digital.
+e). Firma del notificador, del notificado o de la persona con quien se entendió la diligencia cualquiera que ésta sea, y para el caso de que las mismas no supieran leer o escribir estamparán su huella digital.
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2012*
 
@@ -12145,15 +12145,15 @@ Tratándose de la notificación personal a que se refiere al artículo 434, frac
 
 Para efectos del citatorio a que se refiere el artículo 436 de este Código, el mismo para su validez deberá contener:
 
-Fecha en que se realiza el citatorio considerando el día, mes y año;
+I. Fecha en que se realiza el citatorio considerando el día, mes y año;
 
-Nombre de la persona a quien va dirigido el citatorio, así como la fecha en la que se le cita, indicando hora, día, mes y año;
+II. Nombre de la persona a quien va dirigido el citatorio, así como la fecha en la que se le cita, indicando hora, día, mes y año;
 
-Domicilio en que se le cita;
+III. Domicilio en que se le cita;
 
-Nombre o, en su caso, la referencia de la persona a la que se le entregó el citatorio, su firma y para el caso de que la misma no supiera leer o escribir, estampará su huella digital, salvo que se negare a ello, caso en el cual el notificador asentará esa cuestión, sin que ello afecte la validez del citatorio, y
+IV. Nombre o, en su caso, la referencia de la persona a la que se le entregó el citatorio, su firma y para el caso de que la misma no supiera leer o escribir, estampará su huella digital, salvo que se negare a ello, caso en el cual el notificador asentará esa cuestión, sin que ello afecte la validez del citatorio, y
 
-Deberá indicar el motivo para lo cual se requiere la presencia del contribuyente o su representante legal.
+V. Deberá indicar el motivo para lo cual se requiere la presencia del contribuyente o su representante legal.
 
 ###### Artículo 439.
 
@@ -12177,21 +12177,21 @@ Los actuarios y las personas habilitadas por la autoridad fiscal que realicen la
 
 Las notificaciones surtirán sus efectos:
 
-Las personales, a partir del día siguiente hábil de la fecha en que fueren practicadas;
+I. Las personales, a partir del día siguiente hábil de la fecha en que fueren practicadas;
 
-Las que se efectúen por oficio o correo certificado, desde el día siguiente hábil al en que se reciban, salvo disposición legal en contrario;
+II. Las que se efectúen por oficio o correo certificado, desde el día siguiente hábil al en que se reciban, salvo disposición legal en contrario;
 
-Las que se efectúen por transmisión facsimilar o correo electrónico desde el día siguiente hábil al que se reciban.
+III. Las que se efectúen por transmisión facsimilar o correo electrónico desde el día siguiente hábil al que se reciban.
 
 Se entiende que se reciben el día en que se envía el acuse de recibo por la misma vía, que en ningún caso podrá ser diversa a la fecha en que se practique la notificación;
 
-Las que se hagan por edictos, desde el día hábil posterior al de la publicación;
+IV. Las que se hagan por edictos, desde el día hábil posterior al de la publicación;
 
-La notificación omitida o irregular, al día siguiente hábil en que el interesado o su representante se haga sabedor de la misma, y
+V. La notificación omitida o irregular, al día siguiente hábil en que el interesado o su representante se haga sabedor de la misma, y
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2021*
 
-Las que se hacen por estrados, al día siguiente al séptimo día en que se hubiera fijado en el estrado el documento correspondiente.
+VI. Las que se hacen por estrados, al día siguiente al séptimo día en que se hubiera fijado en el estrado el documento correspondiente.
 
 La manifestación que haga el interesado o su representante legal, de conocer un acto o resolución administrativa, surtirá efectos de notificación en forma, desde la fecha en que se manifieste haber tenido tal conocimiento, si ésta es anterior a la fecha en que debiera surtir sus efectos la notificación de acuerdo con las fracciones anteriores.
 
@@ -12229,7 +12229,7 @@ La tramitación del recurso administrativo establecido en este Código, deberá 
 
 *REFORMADA, G. O. 31 DE DICIEMBRE DE 2013*
 
-Se interpondrá por el recurrente mediante escrito ante la Procuraduría Fiscal, o en línea a través del Sistema en Línea, dentro de los quince días siguientes a aquél en que haya surtido sus efectos la notificación del acto impugnado.
+I. Se interpondrá por el recurrente mediante escrito ante la Procuraduría Fiscal, o en línea a través del Sistema en Línea, dentro de los quince días siguientes a aquél en que haya surtido sus efectos la notificación del acto impugnado.
 
 Para el caso de que el recurrente no manifieste su opción al momento de presentar su recurso, se entenderá que eligió tramitar el recurso de revocación en la vía tradicional.
 
@@ -12237,15 +12237,15 @@ Para el caso de que el recurrente no manifieste su opción al momento de present
 
 El recurso de revocación deberá contener los siguientes elementos:
 
-Nombre, denominación o razón social del recurrente, así como su domicilio en la Ciudad de México para oír y recibir notificaciones y, en su caso, el número de telefacsímil o correo electrónico mediante el cual se pueda practicar la notificación por transmisión facsimilar o medio electrónico, cuando el particular que opte por ello y otorgue el acuse de recibo por la misma vía;
+a). Nombre, denominación o razón social del recurrente, así como su domicilio en la Ciudad de México para oír y recibir notificaciones y, en su caso, el número de telefacsímil o correo electrónico mediante el cual se pueda practicar la notificación por transmisión facsimilar o medio electrónico, cuando el particular que opte por ello y otorgue el acuse de recibo por la misma vía;
 
-El acto o la resolución administrativa de carácter definitivo que se impugne, así como la fecha en que fue notificado, o bien, en la que tuvo conocimiento del mismo;
+b). El acto o la resolución administrativa de carácter definitivo que se impugne, así como la fecha en que fue notificado, o bien, en la que tuvo conocimiento del mismo;
 
-Descripción de los hechos, argumentos en contra del acto impugnado y, de ser posible, los fundamentos de derecho;
+c). Descripción de los hechos, argumentos en contra del acto impugnado y, de ser posible, los fundamentos de derecho;
 
-El nombre y domicilio del tercero interesado, si lo hubiere, y
+d). El nombre y domicilio del tercero interesado, si lo hubiere, y
 
-Las pruebas que ofrezca.
+e). Las pruebas que ofrezca.
 
 *REFORMADO, G.O. 22 DE DICIEMBRE 2014) (REPUBICADO, G.O. 29 DE DICIEMBRE DE 2016*
 
@@ -12263,17 +12263,17 @@ En caso de que se ofrezca prueba pericial se precisarán los hechos sobre los qu
 
 Cuando no se cumpla con alguno de los requisitos anteriores, la autoridad requerirá al promovente para que los indique en un plazo de cinco días hábiles, contados a partir del día siguiente a aquél en que surtió efectos la notificación, apercibiéndolo de que en caso de que no lo haga en tiempo, se tendrá por no interpuesto el recurso o por no ofrecidas las pruebas, según corresponda.
 
-El promovente deberá acompañar al escrito en que se interponga el recurso, ya sea en original o copia certificada ante el notario o corredor público:
+II. El promovente deberá acompañar al escrito en que se interponga el recurso, ya sea en original o copia certificada ante el notario o corredor público:
 
-El documento en el que conste el acto o la resolución definitiva impugnada;
+a). El documento en el que conste el acto o la resolución definitiva impugnada;
 
-Constancia de notificación del acto o la resolución definitiva impugnada, excepto cuando el promovente declare bajo protesta de decir verdad que no recibió la constancia, que la notificación se haya practicado por correo certificado con acuse de recibo o por correo ordinario. Si la notificación fue por edictos, deberá señalar la fecha de la última publicación y en donde se hizo ésta, y
+b). Constancia de notificación del acto o la resolución definitiva impugnada, excepto cuando el promovente declare bajo protesta de decir verdad que no recibió la constancia, que la notificación se haya practicado por correo certificado con acuse de recibo o por correo ordinario. Si la notificación fue por edictos, deberá señalar la fecha de la última publicación y en donde se hizo ésta, y
 
-Las pruebas documentales que ofrezca y el dictamen pericial, en su caso.
+c). Las pruebas documentales que ofrezca y el dictamen pericial, en su caso.
 
 *ADICIONADO, G.O. 29 DE DICIEMBRE DE 2016*
 
-El cuestionario que debe desahogar el perito, el cual deberá ir firmado por el recurrente.
+d) El cuestionario que debe desahogar el perito, el cual deberá ir firmado por el recurrente.
 
 *REFORMADO, G.O. 29 DE DICIEMBRE DE 2016*
 
@@ -12285,43 +12285,43 @@ Cuando no se promueva en nombre propio, la representación de las personas físi
 
 Es improcedente el recurso cuando se haga valer contra actos o resoluciones administrativas definitivas:
 
-Que no sean de los previstos en el artículo 447 de este Código;
+I. Que no sean de los previstos en el artículo 447 de este Código;
 
-Que no afecten el interés jurídico del recurrente;
+II. Que no afecten el interés jurídico del recurrente;
 
-Que sean resoluciones dictadas en recursos administrativos, o en cumplimiento de éstas o de sentencias;
+III. Que sean resoluciones dictadas en recursos administrativos, o en cumplimiento de éstas o de sentencias;
 
-Que se hayan consentido expresa o tácitamente, entendiéndose por esto último aquéllos contra los que no se promovió el recurso dentro de los plazos señalados por este Código;
+IV. Que se hayan consentido expresa o tácitamente, entendiéndose por esto último aquéllos contra los que no se promovió el recurso dentro de los plazos señalados por este Código;
 
-Que haya sido revocado por la autoridad;
+V. Que haya sido revocado por la autoridad;
 
-Que se hayan consumado de manera irreparable;
+VI. Que se hayan consumado de manera irreparable;
 
-En los casos en que no se amplíe el recurso administrativo o si en la ampliación no se expresa agravio alguno tratándose de lo previsto por la fracción II del artículo 448 de este Código;
+VII. En los casos en que no se amplíe el recurso administrativo o si en la ampliación no se expresa agravio alguno tratándose de lo previsto por la fracción II del artículo 448 de este Código;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2017*
 
-Que hayan sido impugnados ante el Tribunal de Justicia Administrativa;
+VIII. Que hayan sido impugnados ante el Tribunal de Justicia Administrativa;
 
-Que sean conexos a otro que haya sido impugnado por medio de algún recurso o medio de defensa diferente;
+IX. Que sean conexos a otro que haya sido impugnado por medio de algún recurso o medio de defensa diferente;
 
-Que tengan por objeto hacer efectivas las fianzas otorgadas en garantía de obligaciones fiscales o contractuales a cargo de terceros;
+X. Que tengan por objeto hacer efectivas las fianzas otorgadas en garantía de obligaciones fiscales o contractuales a cargo de terceros;
 
-Que determinen la base para el remate de los bienes embargados, y
+XI. Que determinen la base para el remate de los bienes embargados, y
 
-En los demás casos en que la improcedencia resulte de alguna disposición de este Código.
+XII. En los demás casos en que la improcedencia resulte de alguna disposición de este Código.
 
 ###### Artículo 446.
 
 El recurso se sobreseerá, en los siguientes casos:
 
-Por desistimiento del recurrente;
+I. Por desistimiento del recurrente;
 
-Cuando durante la tramitación del recurso aparezca o sobrevenga alguna de las causas de improcedencia a que se refiere el artículo 445 de este Código;
+II. Cuando durante la tramitación del recurso aparezca o sobrevenga alguna de las causas de improcedencia a que se refiere el artículo 445 de este Código;
 
-Por muerte o extinción del recurrente, ocurrida durante la tramitación del recurso, si su pretensión es intransferible o si con tales eventos deja sin materia el medio de defensa, y
+III. Por muerte o extinción del recurrente, ocurrida durante la tramitación del recurso, si su pretensión es intransferible o si con tales eventos deja sin materia el medio de defensa, y
 
-Cuando de las constancias que obran en el expediente administrativo quede demostrado que no existe el acto o resolución recurrida.
+IV. Cuando de las constancias que obran en el expediente administrativo quede demostrado que no existe el acto o resolución recurrida.
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2018*
 
@@ -12333,31 +12333,31 @@ Cuando en cualquier momento, la autoridad se percate que ha operado alguna de la
 
 El recurso de revocación procederá contra:
 
-Las resoluciones definitivas dictadas por las autoridades fiscales a que se refiere el artículo 7 de este Código que:
+I. Las resoluciones definitivas dictadas por las autoridades fiscales a que se refiere el artículo 7 de este Código que:
 
-Determinen contribuciones o sus accesorios;
+a). Determinen contribuciones o sus accesorios;
 
-Nieguen la devolución de cantidades que procedan conforme a la Ley;
+b). Nieguen la devolución de cantidades que procedan conforme a la Ley;
 
-Determinen responsabilidades resarcitorias;
+c). Determinen responsabilidades resarcitorias;
 
-Impongan multas por infracción a las disposiciones previstas en este ordenamiento, y
+d). Impongan multas por infracción a las disposiciones previstas en este ordenamiento, y
 
-Causen agravio al particular en materia fiscal, salvo aquéllas a que se refieren los artículos 40, 53, 106 y 111 de este Código, y
+e). Causen agravio al particular en materia fiscal, salvo aquéllas a que se refieren los artículos 40, 53, 106 y 111 de este Código, y
 
-Los actos de autoridades fiscales que:
+II. Los actos de autoridades fiscales que:
 
-Exijan el pago de créditos fiscales, cuando se alegue que éstos se han extinguido o que su monto real es inferior al exigido, siempre que el cobro en exceso sea imputable a la oficina recaudadora o se refiera a recargos, gastos de ejecución o a la indemnización a que se refiere el artículo 37 de este Código;
+a). Exijan el pago de créditos fiscales, cuando se alegue que éstos se han extinguido o que su monto real es inferior al exigido, siempre que el cobro en exceso sea imputable a la oficina recaudadora o se refiera a recargos, gastos de ejecución o a la indemnización a que se refiere el artículo 37 de este Código;
 
-Se dicten en el procedimiento administrativo de ejecución, cuando se alegue que éste no se ha ajustado a la ley. En este caso, las violaciones cometidas antes del remate, sólo podrán hacerse valer ante la autoridad recaudadora hasta el momento de la publicación de la convocatoria de remate, y dentro de los diez días siguientes a la fecha de publicación de la citada convocatoria, salvo que se trate de actos de ejecución sobre bienes legalmente inembargables o de actos de imposible reparación material, casos en que el plazo para interponer el recurso se computará a partir del día hábil siguiente al en que se surta efectos la notificación del requerimiento de pago o del día hábil siguiente al de la diligencia de embargo.
+b). Se dicten en el procedimiento administrativo de ejecución, cuando se alegue que éste no se ha ajustado a la ley. En este caso, las violaciones cometidas antes del remate, sólo podrán hacerse valer ante la autoridad recaudadora hasta el momento de la publicación de la convocatoria de remate, y dentro de los diez días siguientes a la fecha de publicación de la citada convocatoria, salvo que se trate de actos de ejecución sobre bienes legalmente inembargables o de actos de imposible reparación material, casos en que el plazo para interponer el recurso se computará a partir del día hábil siguiente al en que se surta efectos la notificación del requerimiento de pago o del día hábil siguiente al de la diligencia de embargo.
 
 Si la violación se comete con posterioridad a dicho acto o se trate de venta de bienes fuera de subasta, el recurso se hará valer en contra del acto que finque el remate o que autorice la venta fuera de subasta, dentro de los quince días siguientes al en que surta efectos la notificación de los mismos o si éstos no le fueron notificados a partir de que tenga conocimiento de ellos.
 
 De ser por la oposición a que se refiere esta fracción, no podrá discutirse la validez del acto en el que se haya determinado el crédito fiscal. Tampoco en este recurso se podrá discutir la validez de la notificación realizada por las autoridades locales diferentes a las fiscales;
 
-Afecten el interés jurídico de terceros;
+c). Afecten el interés jurídico de terceros;
 
-Afecte el interés de quien afirme tener derecho a que los créditos a su favor se cubran preferentemente a los fiscales.
+d). Afecte el interés de quien afirme tener derecho a que los créditos a su favor se cubran preferentemente a los fiscales.
 
 Para los efectos del párrafo anterior, se considera que tienen preferencia, los créditos relativos al pago de las indemnizaciones de carácter laboral, así como los que se deriven de juicios en materia de alimentos, siempre que al respecto se haya dictado resolución firme.
 
@@ -12369,17 +12369,17 @@ En el caso previsto en el inciso d) de la fracción II de este artículo, el rec
 
 Cuando se alegue que un acto o resolución administrativa definitiva no fue notificado o que lo fue ilegalmente, siempre que se trate de los recurribles conforme al artículo 447, previamente se estará a lo siguiente:
 
-Si el recurrente afirma conocer el acto o resolución administrativa definitiva, la impugnación contra su notificación se hará valer mediante la interposición del recurso de revocación en contra de tales actos o resoluciones, en el que manifestará la fecha en que los haya conocido.
+I. Si el recurrente afirma conocer el acto o resolución administrativa definitiva, la impugnación contra su notificación se hará valer mediante la interposición del recurso de revocación en contra de tales actos o resoluciones, en el que manifestará la fecha en que los haya conocido.
 
 Para tal efecto, deberá impugnar tanto el acto o resolución administrativa definitiva como su notificación, de manera conjunta.
 
-Si el recurrente niega conocer el acto o resolución administrativa definitiva, bajo protesta de decir verdad, manifestará tal desconocimiento en el escrito por el que interponga el recurso administrativo; asimismo, deberá señalar la probable autoridad emisora de aquellos, por lo que en caso de omisión, la autoridad fiscal lo requerirá en términos y efectos del artículo 444, fracción I, de este Código. La Procuraduría Fiscal dará a conocer el acto o resolución administrativa junto con la notificación que del mismo se hubiera practicado, para lo cual el contribuyente señalará, en el escrito del propio recurso, el domicilio en que se le debe dar a conocer y el nombre de la persona facultada para tal efecto. Si no hace tal señalamiento, la autoridad citada dará a conocer el acto o resolución administrativa y la notificación en el domicilio que se haya señalado para oír y recibir notificaciones y a las personas que se hayan autorizado para tales efectos o, en su ausencia, lo hará por estrados.
+II. Si el recurrente niega conocer el acto o resolución administrativa definitiva, bajo protesta de decir verdad, manifestará tal desconocimiento en el escrito por el que interponga el recurso administrativo; asimismo, deberá señalar la probable autoridad emisora de aquellos, por lo que en caso de omisión, la autoridad fiscal lo requerirá en términos y efectos del artículo 444, fracción I, de este Código. La Procuraduría Fiscal dará a conocer el acto o resolución administrativa junto con la notificación que del mismo se hubiera practicado, para lo cual el contribuyente señalará, en el escrito del propio recurso, el domicilio en que se le debe dar a conocer y el nombre de la persona facultada para tal efecto. Si no hace tal señalamiento, la autoridad citada dará a conocer el acto o resolución administrativa y la notificación en el domicilio que se haya señalado para oír y recibir notificaciones y a las personas que se hayan autorizado para tales efectos o, en su ausencia, lo hará por estrados.
 
 El recurrente tendrá un plazo de 15 días, a partir del siguiente al en que la autoridad se los haya dado a conocer, para ampliar el recurso administrativo impugnando, simultáneamente, el acto o resolución administrativa definitiva y su notificación.
 
-La Procuraduría Fiscal para resolver el recurso administrativo estudiará los argumentos expresados contra la notificación, previamente al examen de la impugnación que haya hecho del acto o resolución administrativa, y
+III. La Procuraduría Fiscal para resolver el recurso administrativo estudiará los argumentos expresados contra la notificación, previamente al examen de la impugnación que haya hecho del acto o resolución administrativa, y
 
-Si se resuelve que no hubo notificación o que fue ilegal, se tendrá al recurrente como sabedor del acto impugnado desde la fecha en que manifestó conocerlo o en que se le dio a conocer en los términos de la fracción II, quedando sin efectos todo lo actuado con base en aquella, y se procederá al estudio de la impugnación en contra del acto o resolución administrativa definitiva.
+IV. Si se resuelve que no hubo notificación o que fue ilegal, se tendrá al recurrente como sabedor del acto impugnado desde la fecha en que manifestó conocerlo o en que se le dio a conocer en los términos de la fracción II, quedando sin efectos todo lo actuado con base en aquella, y se procederá al estudio de la impugnación en contra del acto o resolución administrativa definitiva.
 
 Si se resuelve que la notificación fue legalmente practicada y, como consecuencia de ello, la impugnación contra el acto o resolución administrativa se interpuso extemporáneamente, se sobreseerá el recurso al actualizarse la causal de improcedencia establecida en la fracción IV, del artículo 445 de este Código.
 
@@ -12395,69 +12395,69 @@ En el caso de actos o resoluciones administrativas regulados por leyes federales
 
 El recurso previsto en este Código, se sujetará a lo siguiente:
 
-En el recurso administrativo de revocación se admitirá todo tipo de pruebas, excepto aquéllas que no tengan relación con los hechos controvertidos, la testimonial y la de confesión de las autoridades mediante absolución de posiciones directas. Por lo tanto, no se considera comprendida en esta fracción la petición de informes a las autoridades fiscales, respecto de los hechos que consten en sus expedientes.
+I. En el recurso administrativo de revocación se admitirá todo tipo de pruebas, excepto aquéllas que no tengan relación con los hechos controvertidos, la testimonial y la de confesión de las autoridades mediante absolución de posiciones directas. Por lo tanto, no se considera comprendida en esta fracción la petición de informes a las autoridades fiscales, respecto de los hechos que consten en sus expedientes.
 
 La prueba pericial sólo será admisible cuando se requieran conocimientos especiales de la ciencia, arte, técnica, oficio o industria de que se trate.
 
 Las pruebas supervenientes podrán presentarse siempre que no se haya dictado la resolución del recurso;
 
-La autoridad acordará sobre la admisibilidad del recurso y de las pruebas ofrecidas, desechando las que no sean procedentes;
+II. La autoridad acordará sobre la admisibilidad del recurso y de las pruebas ofrecidas, desechando las que no sean procedentes;
 
-La autoridad para una mejor comprensión de los hechos, podrá acordar la exhibición de cualquier documento que tenga relación con los mismos, ordenar la práctica de cualquier diligencia o allegarse de dictámenes técnicos.
+III. La autoridad para una mejor comprensión de los hechos, podrá acordar la exhibición de cualquier documento que tenga relación con los mismos, ordenar la práctica de cualquier diligencia o allegarse de dictámenes técnicos.
 
 Para el caso de que se allegue de algún dictamen técnico, se notificará con un tanto del mismo al recurrente a efecto de que si así conviene a sus intereses, dentro de un plazo de cinco días opte por ofrecer prueba pericial de su parte, donde manifieste el nombre y domicilio de su perito, y acompañe el cuestionario que éste debe desahogar, el cual deberá ir firmado por el recurrente. Si dentro del plazo concedido no manifiesta su opción de ofrecer prueba pericial de su parte y designar a su perito, acompañando el cuestionario respectivo, se tendrá por precluído su derecho para hacerlo;
 
-La prueba pericial se sujetará a lo siguiente:
+IV. La prueba pericial se sujetará a lo siguiente:
 
-En el acuerdo de admisión que recaiga al recurso, se requerirá al recurrente para que dentro del plazo de cinco días presente a su perito, a fin de que éste acredite que reúne los requisitos correspondientes, acepte el cargo y proteste su legal desempeño, apercibiéndolo de que si no lo hacen sin justa causa, o la persona propuesta no acepta el cargo o no reúne los requisitos, se tendrá por desierta la prueba;
+a). En el acuerdo de admisión que recaiga al recurso, se requerirá al recurrente para que dentro del plazo de cinco días presente a su perito, a fin de que éste acredite que reúne los requisitos correspondientes, acepte el cargo y proteste su legal desempeño, apercibiéndolo de que si no lo hacen sin justa causa, o la persona propuesta no acepta el cargo o no reúne los requisitos, se tendrá por desierta la prueba;
 
-El perito deberá rendir su dictamen exponiendo las razones o sustentos en los que se apoya;
+b) El perito deberá rendir su dictamen exponiendo las razones o sustentos en los que se apoya;
 
-Cuando a juicio de la autoridad deba estar presente en la diligencia respectiva y lo permita la naturaleza de ésta, señalará lugar, día y hora para el desahogo de la prueba pericial, pudiendo pedir al perito todas las aclaraciones que estime conducentes, y exigirle la práctica de nuevas diligencias;
+c) Cuando a juicio de la autoridad deba estar presente en la diligencia respectiva y lo permita la naturaleza de ésta, señalará lugar, día y hora para el desahogo de la prueba pericial, pudiendo pedir al perito todas las aclaraciones que estime conducentes, y exigirle la práctica de nuevas diligencias;
 
-En el acuerdo por el que se discierna del cargo al perito, la autoridad concederá un plazo mínimo de diez días para que rinda y ratifique su dictamen, con el apercibimiento al recurrente de que no se considerará el mismo, si es que éste no es rendido y ratificado dentro del plazo concedido, y
+d) En el acuerdo por el que se discierna del cargo al perito, la autoridad concederá un plazo mínimo de diez días para que rinda y ratifique su dictamen, con el apercibimiento al recurrente de que no se considerará el mismo, si es que éste no es rendido y ratificado dentro del plazo concedido, y
 
-Por una sola vez y por causa que lo justifique, el recurrente antes de vencer los plazos concedidos en esta fracción para la presentación del perito, y para la rendición del dictamen, podrá solicitar a la autoridad la ampliación del plazo para la rendición del dictamen o la sustitución de su perito, señalando en este caso, el nombre y domicilio de la nueva persona propuesta. La autoridad acordará lo procedente, concediendo los mismos plazos para protesta del cargo y presentación del dictamen respectivo;
+e) Por una sola vez y por causa que lo justifique, el recurrente antes de vencer los plazos concedidos en esta fracción para la presentación del perito, y para la rendición del dictamen, podrá solicitar a la autoridad la ampliación del plazo para la rendición del dictamen o la sustitución de su perito, señalando en este caso, el nombre y domicilio de la nueva persona propuesta. La autoridad acordará lo procedente, concediendo los mismos plazos para protesta del cargo y presentación del dictamen respectivo;
 
-La valoración de las pruebas se hará de acuerdo con lo siguiente:
+V. La valoración de las pruebas se hará de acuerdo con lo siguiente:
 
-Harán prueba plena la confesión expresa del recurrente, las presunciones legales que no admitan prueba en contrario, así como los hechos legalmente afirmados por autoridad en documentos públicos; pero si en estos últimos se contienen declaraciones de verdad o manifestación de hechos particulares, los documentos sólo prueban plenamente que ante las autoridades que los expidió, se hicieron tales declaraciones o manifestaciones pero no prueba la verdad de lo declarado o manifestado;
+a) Harán prueba plena la confesión expresa del recurrente, las presunciones legales que no admitan prueba en contrario, así como los hechos legalmente afirmados por autoridad en documentos públicos; pero si en estos últimos se contienen declaraciones de verdad o manifestación de hechos particulares, los documentos sólo prueban plenamente que ante las autoridades que los expidió, se hicieron tales declaraciones o manifestaciones pero no prueba la verdad de lo declarado o manifestado;
 
-Tratándose de actos de comprobación de las autoridades administrativas, se entenderán como legalmente afirmados los hechos que constan en las actas respectivas, y
+b) Tratándose de actos de comprobación de las autoridades administrativas, se entenderán como legalmente afirmados los hechos que constan en las actas respectivas, y
 
-El valor de la prueba pericial y las demás pruebas queda a la prudente apreciación de la autoridad.
+c) El valor de la prueba pericial y las demás pruebas queda a la prudente apreciación de la autoridad.
 
 Cuando por el enlace de las pruebas rendidas y de las presunciones formadas, la autoridad adquiera convicción distinta acerca de los hechos materia del recurso, podrá valorar las pruebas sin sujetarse a lo dispuesto en las fracciones anteriores, debiendo fundar razonadamente esta parte de su resolución;
 
-La autoridad deberá dictar resolución y notificarla en un término que no excederá de cuatro meses contados a partir de la interposición del recurso, el cual no correrá cuando se haya formulado requerimiento al promovente, o se encuentre pendiente de desahogar alguna prueba sino hasta que sea debidamente cumplido el requerimiento o desahogada la prueba. Transcurrido dicho plazo sin que se notifique la resolución, se considera que se ha configurado la afirmativa ficta, y la consecuencia es que el acto o resolución impugnado quede sin efecto, constituyendo esta afirmativa una resolución de carácter firme.
+VI. La autoridad deberá dictar resolución y notificarla en un término que no excederá de cuatro meses contados a partir de la interposición del recurso, el cual no correrá cuando se haya formulado requerimiento al promovente, o se encuentre pendiente de desahogar alguna prueba sino hasta que sea debidamente cumplido el requerimiento o desahogada la prueba. Transcurrido dicho plazo sin que se notifique la resolución, se considera que se ha configurado la afirmativa ficta, y la consecuencia es que el acto o resolución impugnado quede sin efecto, constituyendo esta afirmativa una resolución de carácter firme.
 
-La resolución se fundará en derecho y examinará todos y cada uno de los argumentos hechos valer por el recurrente, teniendo la autoridad la facultad de invocar hechos notorios; pero cuando uno de los argumentos sea suficiente para desvirtuar la validez del acto impugnado, bastará con el examen de ese.
+VII. La resolución se fundará en derecho y examinará todos y cada uno de los argumentos hechos valer por el recurrente, teniendo la autoridad la facultad de invocar hechos notorios; pero cuando uno de los argumentos sea suficiente para desvirtuar la validez del acto impugnado, bastará con el examen de ese.
 
 Se considera que no trascienden al sentido de la resolución impugnada, entre otros, los vicios siguientes:
 
-Cuando en un citatorio no se haga mención que es para recibir una orden de visita domiciliaria, siempre que ésta se inicie con el destinatario de la orden;
+a). Cuando en un citatorio no se haga mención que es para recibir una orden de visita domiciliaria, siempre que ésta se inicie con el destinatario de la orden;
 
-Cuando en un citatorio no se haga constar en forma circunstanciada la forma en que el notificador se cercioró que se encontraba en el domicilio correcto, siempre que la diligencia se haya efectuado en el domicilio indicado en el documento que deba notificarse;
+b). Cuando en un citatorio no se haga constar en forma circunstanciada la forma en que el notificador se cercioró que se encontraba en el domicilio correcto, siempre que la diligencia se haya efectuado en el domicilio indicado en el documento que deba notificarse;
 
-Cuando en la entrega del citatorio se hayan cometido vicios de procedimiento, siempre que la diligencia prevista en dicho citatorio se haya entendido directamente con el interesado o con su representante legal;
+c). Cuando en la entrega del citatorio se hayan cometido vicios de procedimiento, siempre que la diligencia prevista en dicho citatorio se haya entendido directamente con el interesado o con su representante legal;
 
-Cuando existan irregularidades en los citatorios, en las notificaciones de requerimientos de solicitudes de datos, informes o documentos, o en los propios requerimientos, siempre y cuando el particular desahogue los mismos, exhibiendo oportunamente la información y documentación solicitados;
+d). Cuando existan irregularidades en los citatorios, en las notificaciones de requerimientos de solicitudes de datos, informes o documentos, o en los propios requerimientos, siempre y cuando el particular desahogue los mismos, exhibiendo oportunamente la información y documentación solicitados;
 
-Cuando no se dé a conocer al contribuyente visitado el resultado de una compulsa a terceros, si la resolución impugnada no se sustenta en dichos resultados, y
+e). Cuando no se dé a conocer al contribuyente visitado el resultado de una compulsa a terceros, si la resolución impugnada no se sustenta en dichos resultados, y
 
-Cuando no se valore alguna prueba para acreditar los hechos asentados en el oficio de observaciones o en la última acta parcial, siempre que dicha prueba no sea idónea para dichos efectos;
+f). Cuando no se valore alguna prueba para acreditar los hechos asentados en el oficio de observaciones o en la última acta parcial, siempre que dicha prueba no sea idónea para dichos efectos;
 
-Las resoluciones serán claras, precisas y congruentes con las cuestiones planteadas por las partes o las derivadas del expediente del procedimiento administrativo, y
+VIII. Las resoluciones serán claras, precisas y congruentes con las cuestiones planteadas por las partes o las derivadas del expediente del procedimiento administrativo, y
 
-La resolución que ponga fin al recurso podrá:
+IX. La resolución que ponga fin al recurso podrá:
 
-Sobreseerlo;
+a). Sobreseerlo;
 
-Confirmar el acto impugnado;
+b). Confirmar el acto impugnado;
 
-Mandar a reponer el procedimiento administrativo o que se emita una nueva resolución, y
+c). Mandar a reponer el procedimiento administrativo o que se emita una nueva resolución, y
 
-Revocar el acto impugnado, total o parcialmente, según corresponda, en el caso de que la revocación sea parcial, se precisará el monto del crédito fiscal que se deja sin efectos y el que subsiste.
+d). Revocar el acto impugnado, total o parcialmente, según corresponda, en el caso de que la revocación sea parcial, se precisará el monto del crédito fiscal que se deja sin efectos y el que subsiste.
 
 #### Capítulo V · Del Recurso de Revocación en Línea.
 
@@ -12507,15 +12507,15 @@ Para el caso de pruebas diversas a las documentales, los instrumentos en los que
 
 Las notificaciones que se practiquen dentro del recurso de revocación en línea, se efectuarán conforme a lo siguiente:
 
-Todas las actuaciones y resoluciones que conforme a las disposiciones de este Código deban notificarse en forma personal, por correo ordinario, telegrama, edictos o estrados, se deberán realizar a través del Sistema en Línea;
+I. Todas las actuaciones y resoluciones que conforme a las disposiciones de este Código deban notificarse en forma personal, por correo ordinario, telegrama, edictos o estrados, se deberán realizar a través del Sistema en Línea;
 
-Se enviará a la dirección de correo electrónico del recurrente, un aviso informándole que se ha emitido una actuación o resolución en el expediente electrónico, la cual está disponible en el Sistema en Línea;
+II. Se enviará a la dirección de correo electrónico del recurrente, un aviso informándole que se ha emitido una actuación o resolución en el expediente electrónico, la cual está disponible en el Sistema en Línea;
 
-El Sistema en Línea registrará la fecha y hora en que se efectúe el envío señalado en la fracción anterior;
+III. El Sistema en Línea registrará la fecha y hora en que se efectúe el envío señalado en la fracción anterior;
 
-Se tendrá como legalmente practicada la notificación, conforme a lo señalado en las fracciones anteriores, cuando el Sistema en Línea genere el acuse de recibo electrónico donde conste la fecha y hora en que la o las partes notificadas ingresaron al expediente electrónico, lo que deberá suceder dentro del plazo de tres días hábiles siguientes a la fecha de envío del aviso a la dirección de correo electrónico de la o las partes a notificar, y
+IV. Se tendrá como legalmente practicada la notificación, conforme a lo señalado en las fracciones anteriores, cuando el Sistema en Línea genere el acuse de recibo electrónico donde conste la fecha y hora en que la o las partes notificadas ingresaron al expediente electrónico, lo que deberá suceder dentro del plazo de tres días hábiles siguientes a la fecha de envío del aviso a la dirección de correo electrónico de la o las partes a notificar, y
 
-En caso de que en el plazo señalado en la fracción anterior, el Sistema en Línea no genere el acuse de recibo donde conste que la notificación fue realizada, la misma se efectuará de acuerdo a lo dispuesto en el Capítulo III, del Título Segundo, del Libro Tercero de este Código, relativo a las Notificaciones al cuarto día hábil contado a partir de la fecha de envío del correo electrónico, fecha en que se tendrá por legalmente notificado.
+V. En caso de que en el plazo señalado en la fracción anterior, el Sistema en Línea no genere el acuse de recibo donde conste que la notificación fue realizada, la misma se efectuará de acuerdo a lo dispuesto en el Capítulo III, del Título Segundo, del Libro Tercero de este Código, relativo a las Notificaciones al cuarto día hábil contado a partir de la fecha de envío del correo electrónico, fecha en que se tendrá por legalmente notificado.
 
 Para los efectos del recurso de revocación en línea son hábiles las 24 horas de los días en que se encuentre abierta al público la Oficialía de Partes de la Procuraduría Fiscal.
 
@@ -12559,49 +12559,49 @@ En la promoción y substanciación del Recurso de Revocación en Línea, la Firm
 
 El uso de la Firma Electrónica Avanzada implica:
 
-La vinculación indubitable entre el firmante y el documento digital en el que se contenga la Firma Electrónica Avanzada, bajo el control exclusivo del firmante y que expresan en medio digital su identidad;
+a) La vinculación indubitable entre el firmante y el documento digital en el que se contenga la Firma Electrónica Avanzada, bajo el control exclusivo del firmante y que expresan en medio digital su identidad;
 
-La responsabilidad de prevenir cualquier modificación o alteración en el contenido de los documentos digitales que se presenten en el Sistema en Línea, al existir un control exclusivo de los medios para insertar la referida firma, y
+b) La responsabilidad de prevenir cualquier modificación o alteración en el contenido de los documentos digitales que se presenten en el Sistema en Línea, al existir un control exclusivo de los medios para insertar la referida firma, y
 
-La integridad y autenticidad del contenido del documento firmado electrónicamente.
+c) La integridad y autenticidad del contenido del documento firmado electrónicamente.
 
 Los titulares de una Firma Electrónica Avanzada tendrán las siguientes obligaciones:
 
-Resguardar la confidencialidad de la clave privada que se requiere para signar electrónicamente los documentos;
+a) Resguardar la confidencialidad de la clave privada que se requiere para signar electrónicamente los documentos;
 
-Mantener el control físico, personal y exclusivo de su Firma Electrónica Avanzada;
+b) Mantener el control físico, personal y exclusivo de su Firma Electrónica Avanzada;
 
-Actualizar los datos proporcionados para su tramitación, e
+c) Actualizar los datos proporcionados para su tramitación, e
 
-Informar de manera inmediata al prestador de servicios de certificación, de cualquier circunstancia que ponga en riesgo su privacidad o confidencialidad en su uso, a fin de que, de ser necesario, se revoque.
+d) Informar de manera inmediata al prestador de servicios de certificación, de cualquier circunstancia que ponga en riesgo su privacidad o confidencialidad en su uso, a fin de que, de ser necesario, se revoque.
 
 Los usuarios del portal de la Secretaría y del Sistema en Línea deberán abstenerse de:
 
-Utilizar el Sistema en Línea para cargar, anunciar o enviar cualquier contenido con propósitos diversos a la promoción y substanciación del Recurso de Revocación; información ilegal, peligrosa, amenazante, abusiva, hostigadora, tortuosa, difamatoria, vulgar, obscena, calumniosa, invasiva del derecho de privacidad, discriminatoria; que sea ofensiva, dañe o perjudique a terceros;
+a) Utilizar el Sistema en Línea para cargar, anunciar o enviar cualquier contenido con propósitos diversos a la promoción y substanciación del Recurso de Revocación; información ilegal, peligrosa, amenazante, abusiva, hostigadora, tortuosa, difamatoria, vulgar, obscena, calumniosa, invasiva del derecho de privacidad, discriminatoria; que sea ofensiva, dañe o perjudique a terceros;
 
-Hacerse pasar por alguna persona o entidad diferente a la propia o a la que en términos de ley represente;
+b) Hacerse pasar por alguna persona o entidad diferente a la propia o a la que en términos de ley represente;
 
-Falsificar información o identificadores para desviar el origen de algún contenido transmitido por medio del Sistema en Línea;
+c) Falsificar información o identificadores para desviar el origen de algún contenido transmitido por medio del Sistema en Línea;
 
-Cargar, anunciar o enviar información confidencial y comercial reservada sin la diligencia necesaria prevista por el Sistema en Línea para evitar su divulgación;
+d) Cargar, anunciar o enviar información confidencial y comercial reservada sin la diligencia necesaria prevista por el Sistema en Línea para evitar su divulgación;
 
-Enviar correo spam, cargar o transmitir algún archivo electrónico que contenga virus o cualquier otro código de computadora o programas diseñados para interrumpir, destruir o perjudicar el correcto funcionamiento de equipos de cómputo de terceros del Sistema en Línea o equipos de telecomunicaciones;
+e) Enviar correo spam, cargar o transmitir algún archivo electrónico que contenga virus o cualquier otro código de computadora o programas diseñados para interrumpir, destruir o perjudicar el correcto funcionamiento de equipos de cómputo de terceros del Sistema en Línea o equipos de telecomunicaciones;
 
-Desatender cualquier requisito, procedimiento, política o regulación del Sistema en Línea, establecido por la Secretaría;
+f) Desatender cualquier requisito, procedimiento, política o regulación del Sistema en Línea, establecido por la Secretaría;
 
-Acceder a los servicios del portal de la Secretaría para realizar actividades contrarias a este artículo;
+g) Acceder a los servicios del portal de la Secretaría para realizar actividades contrarias a este artículo;
 
-Condicionar el uso total o parcial del portal de la Secretaría, así como del Sistema en Línea al pago de contraprestaciones por servicios profesionales o empresariales, e
+h) Condicionar el uso total o parcial del portal de la Secretaría, así como del Sistema en Línea al pago de contraprestaciones por servicios profesionales o empresariales, e
 
-Incumplir con los demás requisitos previstos en este artículo.
+i) Incumplir con los demás requisitos previstos en este artículo.
 
 Para registrar y enviar promociones a través del Sistema en Línea, los promoventes deberán:
 
-Verificar el correcto y completo registro de la información solicitada en el Sistema;
+a) Verificar el correcto y completo registro de la información solicitada en el Sistema;
 
-Corroborar el adecuado funcionamiento, integridad, legibilidad y formato de los archivos electrónicos, incluso los digitalizados, que adjunte al Sistema en Línea, y
+b) Corroborar el adecuado funcionamiento, integridad, legibilidad y formato de los archivos electrónicos, incluso los digitalizados, que adjunte al Sistema en Línea, y
 
-Verificar que los archivos electrónicos a remitir por el Sistema en Línea se encuentren libres de virus, y en caso contrario, aplicar los mecanismos necesarios para eliminarlos.
+c) Verificar que los archivos electrónicos a remitir por el Sistema en Línea se encuentren libres de virus, y en caso contrario, aplicar los mecanismos necesarios para eliminarlos.
 
 En caso de que no exista coincidencia entre la información registrada por el usuario en los campos de captura correspondientes y el contenido de la promoción enviada a través del Sistema en Línea, la autoridad podrá requerirlo para que, dentro del plazo de 5 días hábiles, señale la información correcta.
 
@@ -12617,33 +12617,33 @@ Cualquier documento digital que obre en el expediente electrónico deberá cumpl
 
 El Procedimiento de e-Revocación tiene por objeto promover la conciliación entre los particulares y las autoridades fiscales, así como revisar los actos que estas emiten y, en su caso, modificar la situación fiscal de los contribuyentes, actuando bajo los principios de oralidad, igualdad, no discriminación, accesibilidad, simplificación, automatización, transparencia, eficacia y eficiencia, siendo procedente en los siguientes supuestos:
 
-Resoluciones definitivas, dictadas por las autoridades fiscales a que se refiere el artículo 7 de este Código, que:
+I. Resoluciones definitivas, dictadas por las autoridades fiscales a que se refiere el artículo 7 de este Código, que:
 
-Determinen contribuciones o sus accesorios;
+a) Determinen contribuciones o sus accesorios;
 
-Nieguen la devolución de cantidades que procedan conforme a la Ley;
+b) Nieguen la devolución de cantidades que procedan conforme a la Ley;
 
-Determinen responsabilidades resarcitorias;
+c) Determinen responsabilidades resarcitorias;
 
-Impongan multas por infracción a las disposiciones previstas en este ordenamiento, y;
+d) Impongan multas por infracción a las disposiciones previstas en este ordenamiento, y;
 
-Causen agravio al particular en materia fiscal, salvo aquéllas a que se refieren los artículos 40, 53 y 106 de este Código.
+e) Causen agravio al particular en materia fiscal, salvo aquéllas a que se refieren los artículos 40, 53 y 106 de este Código.
 
-Los actos de autoridades fiscales que:
+II. Los actos de autoridades fiscales que:
 
-Requieran el pago de créditos fiscales, cuando se alegue que éstos se han extinguido o que su monto real es inferior al requerido en pago, siempre que la cantidad en exceso sea imputable a la autoridad exactora o se refiera a recargos, gastos de ejecución o a la indemnización a que se refiere el artículo 37 de este Código;
+a) Requieran el pago de créditos fiscales, cuando se alegue que éstos se han extinguido o que su monto real es inferior al requerido en pago, siempre que la cantidad en exceso sea imputable a la autoridad exactora o se refiera a recargos, gastos de ejecución o a la indemnización a que se refiere el artículo 37 de este Código;
 
-Se dicten en el procedimiento administrativo de ejecución, cuando se alegue que éste no se ha ajustado a la ley. En este caso, las violaciones cometidas desde la diligencia de embargo y hasta el inicio del procedimiento de remate, sólo podrán hacerse valer hasta el momento de la publicación de la convocatoria de remate, y dentro de los veinte días siguientes a la fecha de publicación de la citada convocatoria, salvo que se trate de actos de ejecución sobre bienes legalmente inembargables o de actos de imposible reparación material, casos en que el plazo para interponer el Procedimiento de e-Revocación se computará a partir del día hábil siguiente al en que surta efectos la notificación del requerimiento de pago o del día hábil siguiente al de la diligencia de embargo.
+b) Se dicten en el procedimiento administrativo de ejecución, cuando se alegue que éste no se ha ajustado a la ley. En este caso, las violaciones cometidas desde la diligencia de embargo y hasta el inicio del procedimiento de remate, sólo podrán hacerse valer hasta el momento de la publicación de la convocatoria de remate, y dentro de los veinte días siguientes a la fecha de publicación de la citada convocatoria, salvo que se trate de actos de ejecución sobre bienes legalmente inembargables o de actos de imposible reparación material, casos en que el plazo para interponer el Procedimiento de e-Revocación se computará a partir del día hábil siguiente al en que surta efectos la notificación del requerimiento de pago o del día hábil siguiente al de la diligencia de embargo.
 
 Si la violación se comete con posterioridad a dicho acto o se trata de venta de bienes fuera de subasta, el Procedimiento de e-Revocación se hará valer en contra del acto que finque el remate o que autorice la venta fuera de subasta, dentro de los veinte días siguientes al en que surta efectos la notificación de los mismos o si éstos no le fueron notificados a partir de que tenga conocimiento de ellos.
 
 En el Procedimiento de e-Revocación, tratándose de los supuestos previstos en los incisos a) y b) de esta fracción, no podrá discutirse la validez del acto en el que se haya determinado el crédito fiscal; tampoco se podrá discutir la validez de la notificación realizada por las autoridades locales diferentes a las fiscales;
 
-Afecten el interés jurídico de terceros;
+c) Afecten el interés jurídico de terceros;
 
-Afecten el interés de quien afirme tener derecho a que los créditos a su favor se cubran preferentemente a los fiscales. Para los efectos de este inciso, se considera que tienen preferencia los créditos relativos al pago de las indemnizaciones de carácter laboral, así como los que se deriven de juicios en materia de alimentos, siempre que al respecto se haya dictado resolución firme.
+d) Afecten el interés de quien afirme tener derecho a que los créditos a su favor se cubran preferentemente a los fiscales. Para los efectos de este inciso, se considera que tienen preferencia los créditos relativos al pago de las indemnizaciones de carácter laboral, así como los que se deriven de juicios en materia de alimentos, siempre que al respecto se haya dictado resolución firme.
 
-Cuando se trate de los requisitos contenidos en la orden de visita domiciliaria o en el oficio mediante el cual se inicie el ejercicio de facultades de comprobación fuera de una visita domiciliaria; o de los hechos, omisiones o cantidades, asentados en la última acta parcial, en el acta final, en el oficio de observaciones o en la resolución provisional, que deriven del ejercicio de las facultades de comprobación a que se refiere el artículo 73, fracciones I, X o XXI de este Código, y que puedan entrañar incumplimiento de las disposiciones fiscales, el Procedimiento de e-Revocación sólo será procedente para efectos de adoptar un convenio de conciliación fiscal.
+III. Cuando se trate de los requisitos contenidos en la orden de visita domiciliaria o en el oficio mediante el cual se inicie el ejercicio de facultades de comprobación fuera de una visita domiciliaria; o de los hechos, omisiones o cantidades, asentados en la última acta parcial, en el acta final, en el oficio de observaciones o en la resolución provisional, que deriven del ejercicio de las facultades de comprobación a que se refiere el artículo 73, fracciones I, X o XXI de este Código, y que puedan entrañar incumplimiento de las disposiciones fiscales, el Procedimiento de e-Revocación sólo será procedente para efectos de adoptar un convenio de conciliación fiscal.
 
 Los plazos a que se refieren los artículos 90, fracción VII y 95, segundo párrafo de este Código, se suspenden a partir de que el contribuyente presente la solicitud del Procedimiento de e-Revocación y hasta que se notifique, a la autoridad que emitió, ordenó o ejecutó el acto, la conclusión del procedimiento de referencia.
 
@@ -12685,25 +12685,25 @@ Respecto de los requisitos contenidos en la orden de visita domiciliaria o en el
 
 La solicitud del Procedimiento de e-Revocación deberá contener:
 
-Nombre, denominación o razón social del promovente;
+a) Nombre, denominación o razón social del promovente;
 
-Domicilio fiscal en la Ciudad de México;
+b) Domicilio fiscal en la Ciudad de México;
 
-Correo electrónico de quien promueve;
+c) Correo electrónico de quien promueve;
 
-De ser procedente, Registro Federal de Contribuyentes, CURP, número de medidor de agua o número de cuenta predial o de agua;
+d) De ser procedente, Registro Federal de Contribuyentes, CURP, número de medidor de agua o número de cuenta predial o de agua;
 
-En su caso, nombre del representante o apoderado legal; los apoderados legales deberán contar con facultades expresas para pleitos y cobranzas, actos de administración y para la celebración de convenios;
+e) En su caso, nombre del representante o apoderado legal; los apoderados legales deberán contar con facultades expresas para pleitos y cobranzas, actos de administración y para la celebración de convenios;
 
-Nombre de la persona autorizada por el promovente, la cual también podrá comparecer y asistir al promovente en las audiencias y mesas de trabajo, previstas en el Procedimiento de e-Revocación;
+f) Nombre de la persona autorizada por el promovente, la cual también podrá comparecer y asistir al promovente en las audiencias y mesas de trabajo, previstas en el Procedimiento de e-Revocación;
 
-Los datos de identificación de la autoridad emisora, ordenadora, o ejecutora;
+g) Los datos de identificación de la autoridad emisora, ordenadora, o ejecutora;
 
-La fecha de notificación de la resolución o la fecha en que se hubiese realizado el acto;
+h) La fecha de notificación de la resolución o la fecha en que se hubiese realizado el acto;
 
-El nombre y domicilio del tercero interesado, si lo hubiere, y;
+i) El nombre y domicilio del tercero interesado, si lo hubiere, y;
 
-Autorización para el uso de datos personales. En los casos en que los promoventes no autoricen el uso de datos personales, el Procedimiento de e-Revocación se llevará a cabo de forma confidencial.
+j) Autorización para el uso de datos personales. En los casos en que los promoventes no autoricen el uso de datos personales, el Procedimiento de e-Revocación se llevará a cabo de forma confidencial.
 
 ###### Artículo 449-4.
 
@@ -12711,19 +12711,19 @@ Autorización para el uso de datos personales. En los casos en que los promovent
 
 En la solicitud del Procedimiento de e-Revocación, el promovente deberá indicar:
 
-Los datos del documento en el que conste el acto o resolución por el que se solicita la aplicación del Procedimiento de e-Revocación, siendo éstos:
+a) Los datos del documento en el que conste el acto o resolución por el que se solicita la aplicación del Procedimiento de e-Revocación, siendo éstos:
 
 1.- El Mandamiento de ejecución; el documento emitido, ordenado o ejecutado dentro del procedimiento administrativo de ejecución; o, el documento que contenga la resolución administrativa de carácter definitivo, incluida la resolución que determina responsabilidades resarcitorias, a que se hace referencia en el artículo 454 de este Código.
 
 2.- El oficio que contenga la orden de visita domiciliaria; el oficio mediante el cual se inicie el ejercicio de facultades de comprobación, fuera de una visita domiciliaria; la última acta parcial, el acta final, el oficio de observaciones o la resolución provisional, que deriven del ejercicio de las facultades de comprobación a que se refiere el artículo 73, fracciones I, X o XXI de este Código;
 
-Los datos de la constancia de notificación del acto o resolución, excepto en aquellos casos en que, por disposición legal, se prescinda del acta de notificación;
+b) Los datos de la constancia de notificación del acto o resolución, excepto en aquellos casos en que, por disposición legal, se prescinda del acta de notificación;
 
-Las pruebas que ofrezca, incluida la prueba pericial;
+c) Las pruebas que ofrezca, incluida la prueba pericial;
 
-Cuando no se promueva en nombre propio, los datos del documento mediante el cual se acredite la representación de las personas físicas y morales, de conformidad con el artículo 432 de este Código, y;
+d) Cuando no se promueva en nombre propio, los datos del documento mediante el cual se acredite la representación de las personas físicas y morales, de conformidad con el artículo 432 de este Código, y;
 
-La manifestación de querer adoptar un convenio conciliatorio, en los casos que proceda.
+e) La manifestación de querer adoptar un convenio conciliatorio, en los casos que proceda.
 
 Presentada la solicitud del Procedimiento de e-Revocación, el promovente recibirá, mediante el Teso Buzón Fiscal CDMX, el acuse correspondiente y la notificación sobre la fecha de Audiencia de Fijación de la Controversia.
 
@@ -12733,33 +12733,33 @@ Presentada la solicitud del Procedimiento de e-Revocación, el promovente recibi
 
 Es improcedente el Procedimiento de e-Revocación cuando se haga valer en los siguientes casos:
 
-Que no sean de los previstos en el artículo 449-1 de este Código;
+I. Que no sean de los previstos en el artículo 449-1 de este Código;
 
-Que no afecten el interés jurídico del promovente;
+II. Que no afecten el interés jurídico del promovente;
 
-Que sean resoluciones dictadas en el Procedimiento de e-Revocación, o en cumplimiento de éstas o de sentencias;
+III. Que sean resoluciones dictadas en el Procedimiento de e-Revocación, o en cumplimiento de éstas o de sentencias;
 
-Que se hayan consentido expresa o tácitamente, entendiéndose por esto último aquéllos en los que no se promovió el Procedimiento de e-Revocación, dentro de los plazos señalados por este Código;
+IV. Que se hayan consentido expresa o tácitamente, entendiéndose por esto último aquéllos en los que no se promovió el Procedimiento de e-Revocación, dentro de los plazos señalados por este Código;
 
-Que se hayan dejado sin efectos por la autoridad;
+V. Que se hayan dejado sin efectos por la autoridad;
 
-Que se hayan consumado de manera irreparable;
+VI. Que se hayan consumado de manera irreparable;
 
-Que hayan sido impugnados ante el Tribunal de Justicia Administrativa de la Ciudad de México;
+VII. Que hayan sido impugnados ante el Tribunal de Justicia Administrativa de la Ciudad de México;
 
-Que sean conexos a otro que haya sido sometido a Procedimiento de e-Revocación, o a cualquier medio de defensa;
+VIII. Que sean conexos a otro que haya sido sometido a Procedimiento de e-Revocación, o a cualquier medio de defensa;
 
-Que hayan sido materia de sentencia pronunciada por el Tribunal de Justicia Administrativa de la Ciudad de México, siempre que hubiera identidad de partes y se trate del mismo acto impugnado, aunque las violaciones alegadas sean diversas;
+IX. Que hayan sido materia de sentencia pronunciada por el Tribunal de Justicia Administrativa de la Ciudad de México, siempre que hubiera identidad de partes y se trate del mismo acto impugnado, aunque las violaciones alegadas sean diversas;
 
-Que sean materia de un recurso o juicio que se encuentre pendiente de resolución ante la autoridad administrativa o ante el propio Tribunal de Justicia Administrativa de la Ciudad de México;
+X. Que sean materia de un recurso o juicio que se encuentre pendiente de resolución ante la autoridad administrativa o ante el propio Tribunal de Justicia Administrativa de la Ciudad de México;
 
-Conexos a otro que haya sido impugnado por medio de algún recurso o medio de defensa diferente, cuando la ley disponga que debe agotarse la misma vía;
+XI. Conexos a otro que haya sido impugnado por medio de algún recurso o medio de defensa diferente, cuando la ley disponga que debe agotarse la misma vía;
 
-Que hayan sido impugnados en un procedimiento judicial;
+XII. Que hayan sido impugnados en un procedimiento judicial;
 
-Que tengan por objeto hacer efectivas las fianzas otorgadas en garantía de obligaciones fiscales o contractuales a cargo de terceros, y;
+XIII. Que tengan por objeto hacer efectivas las fianzas otorgadas en garantía de obligaciones fiscales o contractuales a cargo de terceros, y;
 
-En los demás casos en que la improcedencia resulte de alguna disposición de este Código.
+XIV. En los demás casos en que la improcedencia resulte de alguna disposición de este Código.
 
 ###### Artículo 449-6.
 
@@ -12767,13 +12767,13 @@ En los demás casos en que la improcedencia resulte de alguna disposición de es
 
 La Procuraduría Fiscal omitirá entrar al estudio del Procedimiento de e-Revocación, en los siguientes casos:
 
-Por desistimiento del promovente;
+I. Por desistimiento del promovente;
 
-Cuando aparezca o sobrevenga alguna de las causas de improcedencia a que se refiere el artículo anterior, durante la tramitación del Procedimiento de e-Revocación;
+II. Cuando aparezca o sobrevenga alguna de las causas de improcedencia a que se refiere el artículo anterior, durante la tramitación del Procedimiento de e-Revocación;
 
-Por muerte o extinción del promovente, ocurrida durante la tramitación del Procedimiento de e-Revocación, si su pretensión es intransferible o si, con tales eventos, deja sin materia la controversia planteada, y;
+III. Por muerte o extinción del promovente, ocurrida durante la tramitación del Procedimiento de e-Revocación, si su pretensión es intransferible o si, con tales eventos, deja sin materia la controversia planteada, y;
 
-Cuando, de las constancias que obran en el expediente administrativo, quede demostrado que no existe el acto sometido a Procedimiento de e-Revocación.
+IV. Cuando, de las constancias que obran en el expediente administrativo, quede demostrado que no existe el acto sometido a Procedimiento de e-Revocación.
 
 ###### Artículo 449-7.
 
@@ -12789,7 +12789,7 @@ Cuando se manifieste que las autoridades fiscales han incumplido con lo dispuest
 
 El Procedimiento previsto en este Título, se sujetará a lo siguiente:
 
-Se admitirá todo tipo de pruebas, excepto aquéllas que no tengan relación con los hechos sujetos a Procedimiento de e-Revocación, la testimonial y la de confesión de las autoridades mediante absolución de posiciones directas.
+I. Se admitirá todo tipo de pruebas, excepto aquéllas que no tengan relación con los hechos sujetos a Procedimiento de e-Revocación, la testimonial y la de confesión de las autoridades mediante absolución de posiciones directas.
 
 No se considera comprendida en esta fracción la petición de informes a las autoridades fiscales o administrativas, federales, estatales, municipales o de la Ciudad de México.
 
@@ -12797,27 +12797,27 @@ El dictamen pericial sólo será admisible cuando se requieran conocimientos esp
 
 Las pruebas supervenientes podrán presentarse en cualquier momento, siempre que se presenten, a más tardar, en la fecha de la mesa de trabajo;
 
-La Procuraduría Fiscal de la Ciudad de México, para una mejor comprensión de los casos sometidos a Procedimiento de e-Revocación, podrá solicitar la exhibición de cualquier documento o expediente que tenga relación con los mismos, ordenar la práctica de cualquier diligencia, allegarse de dictámenes técnicos o solicitar los informes que considere necesarios;
+II. La Procuraduría Fiscal de la Ciudad de México, para una mejor comprensión de los casos sometidos a Procedimiento de e-Revocación, podrá solicitar la exhibición de cualquier documento o expediente que tenga relación con los mismos, ordenar la práctica de cualquier diligencia, allegarse de dictámenes técnicos o solicitar los informes que considere necesarios;
 
-La valoración de las pruebas se hará de acuerdo con lo siguiente:
+III. La valoración de las pruebas se hará de acuerdo con lo siguiente:
 
-Harán prueba plena la confesión expresa del promovente, las presunciones legales que no admitan prueba en contrario, así como los hechos legalmente afirmados por autoridad en documentos públicos; no obstante, si en estos últimos se contienen declaraciones de verdad o manifestación de hechos particulares, los documentos sólo prueban plenamente que se hicieron tales declaraciones o manifestaciones ante la autoridad que los expidió, pero no prueban la verdad de lo declarado o manifestado;
-
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2020*
-
-Tratándose de facultades de comprobación de las autoridades administrativas, se entenderán como legalmente afirmados los hechos que constan en las actas respectivas;
+a) Harán prueba plena la confesión expresa del promovente, las presunciones legales que no admitan prueba en contrario, así como los hechos legalmente afirmados por autoridad en documentos públicos; no obstante, si en estos últimos se contienen declaraciones de verdad o manifestación de hechos particulares, los documentos sólo prueban plenamente que se hicieron tales declaraciones o manifestaciones ante la autoridad que los expidió, pero no prueban la verdad de lo declarado o manifestado;
 
 *REFORMADO, G.O. 21 DE DICIEMBRE DE 2020*
 
-El valor del dictamen pericial y las demás pruebas queda a la prudente apreciación de la autoridad, y
+b) Tratándose de facultades de comprobación de las autoridades administrativas, se entenderán como legalmente afirmados los hechos que constan en las actas respectivas;
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2020*
+
+c) El valor del dictamen pericial y las demás pruebas queda a la prudente apreciación de la autoridad, y
 
 *ADICIONADO, G.O. 21 DE DICIEMBRE DE 2020*
 
-Tratándose de documentos digitales, la autoridad a efecto de verificar su autenticidad podrá requerir al solicitante para que, en un plazo de cinco días contados a partir del día siguiente a aquel en que surta efectos la notificación, los presente en forma física en las oficinas de la autoridad. En caso de no presentarlos en el plazo otorgado se tendrán por no ofrecidos.
+d) Tratándose de documentos digitales, la autoridad a efecto de verificar su autenticidad podrá requerir al solicitante para que, en un plazo de cinco días contados a partir del día siguiente a aquel en que surta efectos la notificación, los presente en forma física en las oficinas de la autoridad. En caso de no presentarlos en el plazo otorgado se tendrán por no ofrecidos.
 
 Cuando por el enlace de las pruebas rendidas y de las presunciones formadas, la autoridad adquiera convicción distinta acerca de los hechos materia del Procedimiento de e-Revocación, podrá valorar las pruebas sin sujetarse a lo dispuesto en las fracciones anteriores, debiendo fundar, razonadamente, esta parte de su resolución;
 
-Tratándose de los casos previstos en las fracciones I y II, del artículo 449-1, la autoridad deberá dictar resolución en la Audiencia de Resolución Definitiva; en caso de que la autoridad no emita resolución definitiva en un plazo de cuatro meses, contados a partir de la fecha de solicitud del Procedimiento de e-Revocación, operará la afirmativa ficta.
+IV. Tratándose de los casos previstos en las fracciones I y II, del artículo 449-1, la autoridad deberá dictar resolución en la Audiencia de Resolución Definitiva; en caso de que la autoridad no emita resolución definitiva en un plazo de cuatro meses, contados a partir de la fecha de solicitud del Procedimiento de e-Revocación, operará la afirmativa ficta.
 
 *ADICIONADO, G.O. 21 DE DICIEMBRE DE 2020*
 
@@ -12833,21 +12833,21 @@ Las decisiones de la autoridad serán claras, precisas y congruentes con las cue
 
 Se considera que no trascienden al sentido del acto sometido al Procedimiento de e-Revocación, entre otros, los vicios siguientes:
 
-Cuando en un citatorio no se haga mención que es para recibir una orden de visita domiciliaria, siempre que ésta se inicie con el destinatario de la orden;
+a) Cuando en un citatorio no se haga mención que es para recibir una orden de visita domiciliaria, siempre que ésta se inicie con el destinatario de la orden;
 
-Cuando en un citatorio no se haga constar en forma circunstanciada la forma en que el notificador se cercioró que se encontraba en el domicilio correcto, siempre que la diligencia se haya efectuado en el domicilio indicado en el documento que deba notificarse;
+b) Cuando en un citatorio no se haga constar en forma circunstanciada la forma en que el notificador se cercioró que se encontraba en el domicilio correcto, siempre que la diligencia se haya efectuado en el domicilio indicado en el documento que deba notificarse;
 
-Cuando en la entrega del citatorio se hayan cometido vicios de procedimiento, siempre que la diligencia prevista en dicho citatorio se haya entendido directamente con el interesado o con su representante legal;
+c) Cuando en la entrega del citatorio se hayan cometido vicios de procedimiento, siempre que la diligencia prevista en dicho citatorio se haya entendido directamente con el interesado o con su representante legal;
 
-Cuando existan irregularidades en los citatorios, en las notificaciones de requerimientos de solicitudes de datos, informes o documentos, o en los propios requerimientos, siempre y cuando el particular desahogue los mismos, exhibiendo oportunamente la información y documentación solicitados;
+d) Cuando existan irregularidades en los citatorios, en las notificaciones de requerimientos de solicitudes de datos, informes o documentos, o en los propios requerimientos, siempre y cuando el particular desahogue los mismos, exhibiendo oportunamente la información y documentación solicitados;
 
-Cuando no se dé a conocer al contribuyente visitado el resultado de una compulsa a terceros, si la resolución impugnada no se sustenta en dichos resultados;
+e) Cuando no se dé a conocer al contribuyente visitado el resultado de una compulsa a terceros, si la resolución impugnada no se sustenta en dichos resultados;
 
-Cuando no se valore alguna prueba para acreditar los hechos asentados en el oficio de observaciones o en la última acta parcial, siempre que dicha prueba no sea idónea para dichos efectos;
+f) Cuando no se valore alguna prueba para acreditar los hechos asentados en el oficio de observaciones o en la última acta parcial, siempre que dicha prueba no sea idónea para dichos efectos;
 
-Cuando el ejercicio de facultades de comprobación, determinación o sancionadoras no se lleve a cabo en el domicilio que corresponda, siempre que dichas facultades se lleven directamente con el interesado, y;
+g) Cuando el ejercicio de facultades de comprobación, determinación o sancionadoras no se lleve a cabo en el domicilio que corresponda, siempre que dichas facultades se lleven directamente con el interesado, y;
 
-Cuando la violación sea de carácter formal y no trascienda o afecte la determinación y liquidación de la contribución de que se trate o la obligación sustantiva revisada.
+h) Cuando la violación sea de carácter formal y no trascienda o afecte la determinación y liquidación de la contribución de que se trate o la obligación sustantiva revisada.
 
 ###### Artículo 449-10.
 
@@ -12855,15 +12855,15 @@ Cuando la violación sea de carácter formal y no trascienda o afecte la determi
 
 Tratándose de los supuestos contenidos en las fracciones I y II, del artículo 449-1, la resolución que ponga fin al Procedimiento podrá:
 
-Indicar que se omite entrar al estudio del Procedimiento de e-Revocación;
+a) Indicar que se omite entrar al estudio del Procedimiento de e-Revocación;
 
-Confirmar el acto o resolución sometida a Procedimiento;
+b) Confirmar el acto o resolución sometida a Procedimiento;
 
-Ordenar la reposición del procedimiento administrativo o que se emita una nueva resolución;
+c) Ordenar la reposición del procedimiento administrativo o que se emita una nueva resolución;
 
-Dejar sin efectos parcialmente, el acto o resolución sometida a Procedimiento, según corresponda;
+d) Dejar sin efectos parcialmente, el acto o resolución sometida a Procedimiento, según corresponda;
 
-Modificar la resolución. En los casos en que la resolución implique una modificación a la cuantía de la resolución administrativa sometida a Procedimiento de e-Revocación, la Procuraduría Fiscal deberá precisar el monto, el alcance y los términos de la misma, para su cumplimiento.
+e) Modificar la resolución. En los casos en que la resolución implique una modificación a la cuantía de la resolución administrativa sometida a Procedimiento de e-Revocación, la Procuraduría Fiscal deberá precisar el monto, el alcance y los términos de la misma, para su cumplimiento.
 
 Además, cuando el efecto de la resolución implique la modificación correctiva de los datos necesarios para la determinación de los créditos fiscales, las autoridades fiscales, vinculadas al acto en controversia, deberán corregir los datos que se hayan modificado. Los datos corregidos servirán para actualizar la base de datos de las autoridades fiscales y serán vinculativos para las subsecuentes determinaciones de contribuciones, en la medida que no exista modificación de los mismos.
 
@@ -12871,17 +12871,17 @@ Tratándose de sanciones, cuando la Procuraduría Fiscal de la Ciudad de México
 
 En este caso, la Procuraduría Fiscal de la Ciudad de México, deberá tomar en consideración lo siguiente:
 
-El carácter intencional o no de la acción u omisión constitutiva de la infracción;
+I. El carácter intencional o no de la acción u omisión constitutiva de la infracción;
 
-La gravedad de la infracción;
+II. La gravedad de la infracción;
 
-Los daños que se hubieren producido o puedan producirse;
+III. Los daños que se hubieren producido o puedan producirse;
 
-La capacidad económica del infractor, y;
+IV. La capacidad económica del infractor, y;
 
-La reincidencia del infractor.
+V. La reincidencia del infractor.
 
-Dejar sin efectos el acto o resolución sometido a Procedimiento de e-Revocación y, además:
+f) Dejar sin efectos el acto o resolución sometido a Procedimiento de e-Revocación y, además:
 
 1\) Reconocer al promovente la existencia de un derecho subjetivo y ordenar el cumplimiento de la obligación correlativa.
 
@@ -12989,19 +12989,19 @@ La audiencia de fijación de la controversia deberá celebrarse dentro del lapso
 
 La audiencia de fijación de la controversia tiene por objeto:
 
-El acreditamiento de la personalidad de los interesados;
+a) El acreditamiento de la personalidad de los interesados;
 
-La descripción de los hechos que den motivo a la solicitud;
+b) La descripción de los hechos que den motivo a la solicitud;
 
-La fijación de las cuestiones en controversia;
+c) La fijación de las cuestiones en controversia;
 
-La exposición de las causas o motivos de la controversia;
+d) La exposición de las causas o motivos de la controversia;
 
-Las peticiones que realicen los interesados;
+e) Las peticiones que realicen los interesados;
 
-La entrega, recepción y cotejo de las pruebas con sus originales, que el promovente hubiera ofrecido y señalado en la solicitud de aplicación del Procedimiento de e-Revocación, y;
+f) La entrega, recepción y cotejo de las pruebas con sus originales, que el promovente hubiera ofrecido y señalado en la solicitud de aplicación del Procedimiento de e-Revocación, y;
 
-De ser procedente, el establecimiento de la propuesta de los términos del convenio conciliatorio.
+g) De ser procedente, el establecimiento de la propuesta de los términos del convenio conciliatorio.
 
 ###### Artículo 449-24.
 
@@ -13017,19 +13017,19 @@ No será aplicable lo dispuesto en el párrafo anterior, cuando el promovente se
 
 La audiencia de fijación de la controversia se sustanciará bajo el siguiente procedimiento:
 
-La Procuraduría Fiscal realizará la apertura de la audiencia, cumpliendo lo dispuesto en el artículo 449-18;
+a) La Procuraduría Fiscal realizará la apertura de la audiencia, cumpliendo lo dispuesto en el artículo 449-18;
 
-Acto seguido, para efectos de fijar la controversia, la Procuraduría Fiscal dará la palabra al promovente, para que exponga los hechos que dieron motivo a la solicitud, las cuestiones en controversia y las causas o motivos de las mismas.
+b) Acto seguido, para efectos de fijar la controversia, la Procuraduría Fiscal dará la palabra al promovente, para que exponga los hechos que dieron motivo a la solicitud, las cuestiones en controversia y las causas o motivos de las mismas.
 
 En este caso, el interesado podrá ceder la palabra al asesor o persona de su confianza que hubiese autorizado en la solicitud de Procedimiento de e-Revocación;
 
-Cuando la audiencia de fijación de la controversia, sea para determinar las controversias derivadas de los casos previstos en la fracción III, del artículo 449-1, el contribuyente deberá presentar la propuesta de convenio conciliatorio que desee adoptar.
+c) Cuando la audiencia de fijación de la controversia, sea para determinar las controversias derivadas de los casos previstos en la fracción III, del artículo 449-1, el contribuyente deberá presentar la propuesta de convenio conciliatorio que desee adoptar.
 
 El convenio podrá versar sobre uno o varios de los requisitos contenidos en la orden de visita domiciliaria o en el oficio mediante el cual se inicie el ejercicio de facultades de comprobación fuera de una visita domiciliaria; o sobre los hechos, omisiones o cantidades, asentados en la última acta parcial, en el acta final, en el oficio de observaciones o en la resolución provisional, que deriven del ejercicio de las facultades de comprobación a que se refiere el artículo 73, fracciones I, X o XXI de este Código, con las que no esté de acuerdo el contribuyente. El convenio que se emita será definitivo en cuanto al requisito, hecho, omisión o cantidad sobre la que verse;
 
-Cuando la audiencia de fijación de la controversia, sea para determinar las controversias derivadas de los casos previstos en las fracciones I y II, del artículo 449-1, el interesado tendrá derecho a presentar la propuesta de convenio conciliatorio que desee adoptar, y;
+d) Cuando la audiencia de fijación de la controversia, sea para determinar las controversias derivadas de los casos previstos en las fracciones I y II, del artículo 449-1, el interesado tendrá derecho a presentar la propuesta de convenio conciliatorio que desee adoptar, y;
 
-Para efectos de la entrega, recepción y cotejo de las pruebas, el promovente deberá entregar, en un dispositivo electrónico de almacenamiento de datos, las pruebas ofrecidas y señaladas en su solicitud, digitalizadas, en formato pdf, junto con los originales de las mismas.
+e) Para efectos de la entrega, recepción y cotejo de las pruebas, el promovente deberá entregar, en un dispositivo electrónico de almacenamiento de datos, las pruebas ofrecidas y señaladas en su solicitud, digitalizadas, en formato pdf, junto con los originales de las mismas.
 
 Es responsabilidad del contribuyente que la imagen de los documentos digitalizados esté completa y sea legible.
 
@@ -13075,15 +13075,15 @@ La Mesa de Trabajo deberá celebrarse dentro del lapso de treinta y cinco a cuar
 
 La mesa de trabajo tiene por objeto:
 
-Examinar las cuestiones relativas al sobreseimiento y la improcedencia de la solicitud de aplicación del Procedimiento de e-Revocación;
+a) Examinar las cuestiones relativas al sobreseimiento y la improcedencia de la solicitud de aplicación del Procedimiento de e-Revocación;
 
-La fijación de acuerdos sobre hechos no controvertidos;
+b) La fijación de acuerdos sobre hechos no controvertidos;
 
-La fijación de acuerdos, en relación a las pruebas presentadas;
+c) La fijación de acuerdos, en relación a las pruebas presentadas;
 
-La admisión o desechamiento de pruebas, y;
+d) La admisión o desechamiento de pruebas, y;
 
-En su caso, la adopción y firma de un convenio conciliatorio.
+e) En su caso, la adopción y firma de un convenio conciliatorio.
 
 La falta de asistencia de alguno de los interesados no invalidará el procedimiento.
 
@@ -13093,25 +13093,25 @@ La falta de asistencia de alguno de los interesados no invalidará el procedimie
 
 La mesa de trabajo se sustanciará de la forma siguiente:
 
-La Procuraduría Fiscal de la Ciudad de México realizará la apertura de la mesa de trabajo, cumpliendo lo dispuesto en el artículo 449-18;
+a) La Procuraduría Fiscal de la Ciudad de México realizará la apertura de la mesa de trabajo, cumpliendo lo dispuesto en el artículo 449-18;
 
-Acto seguido, se pronunciará sobre las cuestiones de improcedencia y sobreseimiento;
+b) Acto seguido, se pronunciará sobre las cuestiones de improcedencia y sobreseimiento;
 
-De no darse los supuestos señalados en el inciso anterior, se procederá a la fijación de acuerdos sobre hechos no controvertidos;
+c) De no darse los supuestos señalados en el inciso anterior, se procederá a la fijación de acuerdos sobre hechos no controvertidos;
 
-Una vez realizados los acuerdos sobre hechos no controvertidos, se procederá a la fijación de acuerdos en relación a las pruebas presentadas.
+d) Una vez realizados los acuerdos sobre hechos no controvertidos, se procederá a la fijación de acuerdos en relación a las pruebas presentadas.
 
 La Procuraduría Fiscal podrá formular proposiciones a los interesados, para que realicen acuerdos probatorios respecto de las pruebas ofrecidas, a efecto de determinar cuáles resultan innecesarias.
 
 Cuando los interesados no lleguen a un acuerdo probatorio, la Procuraduría Fiscal decidirá las pruebas que son admisibles;
 
-En caso de que exista solicitud de adopción de convenio de conciliación, se dará la palabra al interesado, para que manifieste su aceptación o declinación del convenio conciliatorio planteado.
+e) En caso de que exista solicitud de adopción de convenio de conciliación, se dará la palabra al interesado, para que manifieste su aceptación o declinación del convenio conciliatorio planteado.
 
 En este caso, el interesado podrá ceder la palabra al asesor o persona de su confianza que hubiese autorizado en la solicitud de Procedimiento de e-Revocación;
 
-Una vez concluida la exposición del interesado o de su asesor, en su caso, la Procuraduría Fiscal dará la palabra a la autoridad, o al representante de ésta, para que exponga su aceptación o declinación del convenio conciliatorio propuesto o, en todo caso, realice una contrapropuesta, y;
+f) Una vez concluida la exposición del interesado o de su asesor, en su caso, la Procuraduría Fiscal dará la palabra a la autoridad, o al representante de ésta, para que exponga su aceptación o declinación del convenio conciliatorio propuesto o, en todo caso, realice una contrapropuesta, y;
 
-La Procuraduría Fiscal deberá concluir el procedimiento de convenio de conciliación en la mesa de trabajo, teniendo las más amplias facultades para proponer alternativas de solución.
+g) La Procuraduría Fiscal deberá concluir el procedimiento de convenio de conciliación en la mesa de trabajo, teniendo las más amplias facultades para proponer alternativas de solución.
 
 De ser el caso, la Procuraduría Fiscal manifestará que los interesados no llegaron a convenio alguno.
 
@@ -13123,13 +13123,13 @@ Para efectos de los casos previstos en la fracción III, del artículo 449-1, de
 
 Para establecer los términos del convenio de conciliación, que celebren los interesados y la autoridad correspondiente, en relación con las controversias derivadas de los supuestos contenidos en las fracciones I y II, del artículo 449-1, la Procuraduría Fiscal procederá como sigue:
 
-En la mesa de trabajo, una vez definidos los términos de la controversia, la Procuraduría Fiscal, dará la palabra al interesado, para que manifieste si es su voluntad adoptar un convenio conciliatorio y los términos que propone.
+a) En la mesa de trabajo, una vez definidos los términos de la controversia, la Procuraduría Fiscal, dará la palabra al interesado, para que manifieste si es su voluntad adoptar un convenio conciliatorio y los términos que propone.
 
 En este caso, el interesado podrá ceder la palabra al asesor o persona de su confianza que hubiese autorizado en la solicitud de Procedimiento de e-Revocación;
 
-Una vez concluida la exposición del interesado o, de ser el caso, de su asesor, la Procuraduría Fiscal dará la palabra a la autoridad, o al representante de ésta, para que exponga su aceptación o declinación del convenio conciliatorio propuesto o, en todo caso, realice una contrapropuesta, y;
+b) Una vez concluida la exposición del interesado o, de ser el caso, de su asesor, la Procuraduría Fiscal dará la palabra a la autoridad, o al representante de ésta, para que exponga su aceptación o declinación del convenio conciliatorio propuesto o, en todo caso, realice una contrapropuesta, y;
 
-La Procuraduría Fiscal tendrá las más amplias facultades para proponer alternativas de solución.
+c) La Procuraduría Fiscal tendrá las más amplias facultades para proponer alternativas de solución.
 
 En caso de no celebrarse convenio alguno, la Procuraduría Fiscal hará la manifestación correspondiente, declarando la conclusión de la mesa de trabajo, debiendo pasar a la Audiencia de Resolución Definitiva.
 
@@ -13201,9 +13201,9 @@ Los servidores públicos que en ejercicio de sus funciones conozcan de hechos u 
 
 Se libera de la obligación establecida en este artículo a los siguientes servidores públicos:
 
-Aquéllos que de conformidad con otras leyes tengan obligación de guardar reserva acerca de los datos o información que conozcan con motivo de sus funciones, y
+I. Aquéllos que de conformidad con otras leyes tengan obligación de guardar reserva acerca de los datos o información que conozcan con motivo de sus funciones, y
 
-Los que participen en las tareas de asistencia al contribuyente previstas por las disposiciones fiscales.
+II. Los que participen en las tareas de asistencia al contribuyente previstas por las disposiciones fiscales.
 
 ###### Artículo 453.
 
@@ -13211,25 +13211,25 @@ Los que participen en las tareas de asistencia al contribuyente previstas por la
 
 Para garantizar el debido respeto y protección de los derechos humanos de los contribuyentes, las autoridades para la imposición de sanciones fijadas por este Código, deberán emitir la resolución debidamente fundada y motivada, considerando:
 
-El carácter intencional o no de la acción u omisión constitutiva de la infracción;
+I. El carácter intencional o no de la acción u omisión constitutiva de la infracción;
 
-La condición económica del infractor;
+II. La condición económica del infractor;
 
-La gravedad de la infracción;
+III. La gravedad de la infracción;
 
-La reincidencia del infractor;
+IV. La reincidencia del infractor;
 
-Fundamentación, entendiéndose por tal la cita de los preceptos legales aplicables a la infracción cometida y a la sanción impuesta, precisando, en su caso, las fracciones, incisos o párrafos, y
+V. Fundamentación, entendiéndose por tal la cita de los preceptos legales aplicables a la infracción cometida y a la sanción impuesta, precisando, en su caso, las fracciones, incisos o párrafos, y
 
-Motivación, entendiéndose por ello el señalamiento de los siguientes datos:
+VI. Motivación, entendiéndose por ello el señalamiento de los siguientes datos:
 
-Tipo de infracción que se cometió;
+a). Tipo de infracción que se cometió;
 
-Fecha en que se cometiera o fuera descubierta la infracción;
+b). Fecha en que se cometiera o fuera descubierta la infracción;
 
-Nombre y domicilio del infractor, salvo que los datos del mismo sean indeterminados, y
+c). Nombre y domicilio del infractor, salvo que los datos del mismo sean indeterminados, y
 
-Autoridad que impone la sanción.
+d). Autoridad que impone la sanción.
 
 La Secretaría se abstendrá de imponer sanciones, cuando se haya incurrido en infracciones a causa de fuerza mayor o caso fortuito, o bien por hechos ajenos a la voluntad del infractor, los cuales deberá demostrar ante dicha unidad administrativa.
 
@@ -13263,7 +13263,7 @@ Las solicitudes que se presenten a la Procuraduría Fiscal, para el inicio del p
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 21 DE DICIEMBRE DE 2020*
 
-Se interpondrá mediante escrito dirigido a la persona titular de la Procuraduría Fiscal o de la Subprocuraduría de Asuntos Civiles, Penales y Resarcitorios, o en línea a través del Sistema en Línea.
+I. Se interpondrá mediante escrito dirigido a la persona titular de la Procuraduría Fiscal o de la Subprocuraduría de Asuntos Civiles, Penales y Resarcitorios, o en línea a través del Sistema en Línea.
 
 *ADICIONADO, G.O. 21 DE DICIEMBRE DE 2020*
 
@@ -13271,21 +13271,21 @@ Para el caso de que el solicitante no manifieste su opción al momento de su pre
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Expresar los hechos constitutivos de los probables daños y perjuicios a la Hacienda Pública de la Ciudad de México o al Patrimonio de las entidades, del Congreso y del Tribunal en su carácter de órganos de gobierno o de los órganos autónomos;
+II. Expresar los hechos constitutivos de los probables daños y perjuicios a la Hacienda Pública de la Ciudad de México o al Patrimonio de las entidades, del Congreso y del Tribunal en su carácter de órganos de gobierno o de los órganos autónomos;
 
-Indicar el monto histórico total de los probables daños y perjuicios a que se refiere la fracción anterior; así como el monto que se le imputa a cada uno de los servidores públicos o particulares probables responsables, señalando la fecha en que se cometieron las irregularidades a que se refiere la fracción anterior;
+III. Indicar el monto histórico total de los probables daños y perjuicios a que se refiere la fracción anterior; así como el monto que se le imputa a cada uno de los servidores públicos o particulares probables responsables, señalando la fecha en que se cometieron las irregularidades a que se refiere la fracción anterior;
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Acompañar en original o copia certificada las constancias que acrediten los probables daños y perjuicios a la Hacienda Pública de la Ciudad de México;
+IV. Acompañar en original o copia certificada las constancias que acrediten los probables daños y perjuicios a la Hacienda Pública de la Ciudad de México;
 
 *ADICIONADA, G.O. 30 DE DICIEMBRE DE 2015*
 
-Acompañar en original o copia certificada las constancias que acrediten el carácter de servidores públicos de los probables responsables de los hechos a que se refiere la fracción II, y
+V. Acompañar en original o copia certificada las constancias que acrediten el carácter de servidores públicos de los probables responsables de los hechos a que se refiere la fracción II, y
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2015*
 
-Precisar los nombres y domicilios de los servidores públicos y particulares, probables responsables de los hechos a que se refiere la fracción II que antecede; en el caso del domicilio del o los probables responsables, se deberán integrar las constancias con las que se acrediten que éste no es mayor a tres meses.
+VI. Precisar los nombres y domicilios de los servidores públicos y particulares, probables responsables de los hechos a que se refiere la fracción II que antecede; en el caso del domicilio del o los probables responsables, se deberán integrar las constancias con las que se acrediten que éste no es mayor a tres meses.
 
 *REFORMADO, G.O. 30 DE JULIO DE 2013*
 
@@ -13301,11 +13301,11 @@ Las responsabilidades a que alude el artículo anterior se fincarán de la maner
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2015*
 
-Directamente a los servidores públicos y a los proveedores, contratistas y, en general, a los particulares, personas físicas o morales, que hayan cometido las irregularidades respectivas;
+I. Directamente a los servidores públicos y a los proveedores, contratistas y, en general, a los particulares, personas físicas o morales, que hayan cometido las irregularidades respectivas;
 
-Subsidiariamente a los servidores públicos que por la índole de sus funciones hayan omitido la revisión o autorizado los actos irregulares, sea en forma dolosa o culposa o por negligencia, y
+II. Subsidiariamente a los servidores públicos que por la índole de sus funciones hayan omitido la revisión o autorizado los actos irregulares, sea en forma dolosa o culposa o por negligencia, y
 
-Solidariamente a los proveedores, contratistas, contribuyentes y, en general, a los particulares, cuando hayan participado con los servidores públicos en las irregularidades que originen la responsabilidad.
+III. Solidariamente a los proveedores, contratistas, contribuyentes y, en general, a los particulares, cuando hayan participado con los servidores públicos en las irregularidades que originen la responsabilidad.
 
 La responsabilidad solidaria prevista en la fracción III se establece únicamente entre el particular y el responsable directo. El responsable subsidiario gozará respecto del directo y del solidario, del beneficio de orden pero no de excusión.
 
@@ -13315,11 +13315,11 @@ En el supuesto de que la Procuraduría Fiscal determine la existencia de dos o m
 
 La Procuraduría Fiscal al fincar la responsabilidad resarcitoria deberá emitir resolución debidamente fundada y motivada, en la que se precisará:
 
-Los daños o perjuicios causados o los que puedan llegar a producirse;
+I. Los daños o perjuicios causados o los que puedan llegar a producirse;
 
-El tipo de responsabilidad que a cada sujeto responsable le corresponda, y
+II. El tipo de responsabilidad que a cada sujeto responsable le corresponda, y
 
-La cantidad líquida que corresponda al daño o perjuicio, según sea el caso.
+III. La cantidad líquida que corresponda al daño o perjuicio, según sea el caso.
 
 ###### Artículo 458.
 
@@ -13355,25 +13355,25 @@ El escrito mediante el cual el probable responsable emita su contestación expon
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Estar dirigido a la persona titular de la Procuraduría Fiscal o de la Subprocuraduría de Asuntos Civiles, Penales y Resarcitorios, indicando el número de expediente;
+I. Estar dirigido a la persona titular de la Procuraduría Fiscal o de la Subprocuraduría de Asuntos Civiles, Penales y Resarcitorios, indicando el número de expediente;
 
-Indicar su nombre, denominación o razón social y Registro Federal de Contribuyentes;
+II. Indicar su nombre, denominación o razón social y Registro Federal de Contribuyentes;
 
 *REFORMADA, G.O. 21 DE DICIEMBRE DE 2020*
 
-Su domicilio ubicado en la circunscripción territorial de la Ciudad de México para oír y recibir notificaciones, y en su caso, señalar su dirección de correo electrónico para los mismos efectos;
+III. Su domicilio ubicado en la circunscripción territorial de la Ciudad de México para oír y recibir notificaciones, y en su caso, señalar su dirección de correo electrónico para los mismos efectos;
 
-En su caso, designar personas autorizadas para oír y recibir notificaciones.
+IV. En su caso, designar personas autorizadas para oír y recibir notificaciones.
 
 Cuando se promueva en representación de persona física o moral se deberá acompañar poder notarial o carta poder firmada ante dos testigos y ratificadas las firmas del otorgante y los testigos ante la Procuraduría Fiscal, debiendo especificar los alcances de dicha representación;
 
-La fecha en que fue notificado o tuvo conocimiento del inicio del procedimiento resarcitorio;
+V. La fecha en que fue notificado o tuvo conocimiento del inicio del procedimiento resarcitorio;
 
-Enumerar y narrar las consideraciones de hecho y de derecho que a sus intereses convenga, relacionadas con cada una de las irregularidades que se le atribuyen;
+VI. Enumerar y narrar las consideraciones de hecho y de derecho que a sus intereses convenga, relacionadas con cada una de las irregularidades que se le atribuyen;
 
 *REFORMADO PRIMER PÁRRAFO, G.O. 29 DE DICIEMBRE DE 2016*
 
-Mencionar y acompañar las pruebas que ofrezca, que en su caso se estimen pertinentes para desvirtuar las irregularidades que se le atribuyen en los términos que indican el artículo 460 de este Código, relacionándolas con los hechos controvertidos, expresando con toda claridad cual es el hecho o hechos que se tratan de demostrar, así como las razones por las que el oferente estima que demostrarán sus afirmaciones.
+VII. Mencionar y acompañar las pruebas que ofrezca, que en su caso se estimen pertinentes para desvirtuar las irregularidades que se le atribuyen en los términos que indican el artículo 460 de este Código, relacionándolas con los hechos controvertidos, expresando con toda claridad cual es el hecho o hechos que se tratan de demostrar, así como las razones por las que el oferente estima que demostrarán sus afirmaciones.
 
 *ADICIONADO, G.O. 29 DE DICIEMBRE DE 2016*
 
@@ -13387,11 +13387,11 @@ Se entiende que el probable responsable tiene a su disposición los documentos, 
 
 En caso de que se ofrezca prueba pericial se precisarán los hechos sobre los que deban versar, señalará el nombre y domicilio del perito, y deberá acompañar el cuestionario que debe desahogar el perito, el cual deberá ir firmado por el probable responsable;
 
-Contener firma autógrafa.
+VIII. Contener firma autógrafa.
 
 *ADICIONADA, G.O. 21 DE DICIEMBRE DE 2020*
 
-En su caso, aceptar que la tramitación del procedimiento resarcitorio se realice a través del Sistema en Línea.
+IX. En su caso, aceptar que la tramitación del procedimiento resarcitorio se realice a través del Sistema en Línea.
 
 *ADICIONADO, G.O. 21 DE DICIEMBRE DE 2020*
 
@@ -13407,7 +13407,7 @@ Cuando no se cumpla con alguno de los requisitos anteriores, la Procuraduría Fi
 
 El procedimiento resarcitorio se sujetará a lo siguiente:
 
-En el procedimiento resarcitorio se admitirán todo tipo de pruebas, excepto aquéllas que no tengan relación con los hechos controvertidos, la testimonial y la confesional. Por lo tanto, no se considera comprendida la petición de informes a autoridades, respecto de los hechos que consten en sus expedientes.
+I. En el procedimiento resarcitorio se admitirán todo tipo de pruebas, excepto aquéllas que no tengan relación con los hechos controvertidos, la testimonial y la confesional. Por lo tanto, no se considera comprendida la petición de informes a autoridades, respecto de los hechos que consten en sus expedientes.
 
 La prueba pericial sólo será admisible cuando se requieran conocimientos especiales de la ciencia, arte, técnica, oficio o industria de que se trate.
 
@@ -13421,27 +13421,27 @@ Las pruebas supervenientes podrán presentarse, siempre que no se haya dictado r
 
 Cuando una prueba superveniente se presente una vez concluida la tramitación del procedimiento, el término de quince días a que se refiere el sexto párrafo del artículo 458, correrá a partir del día siguiente al desahogo de dicha prueba;
 
-La Procuraduría Fiscal para una mejor comprensión de los hechos, podrá acordar la exhibición de cualquier documento que tenga relación con los mismos, ordenar la práctica de cualquier diligencia o allegarse de dictámenes técnicos.
+II. La Procuraduría Fiscal para una mejor comprensión de los hechos, podrá acordar la exhibición de cualquier documento que tenga relación con los mismos, ordenar la práctica de cualquier diligencia o allegarse de dictámenes técnicos.
 
 Para el caso de que se allegue de algún dictamen técnico, se le notificará un tanto del mismo al presunto responsable a efecto de que si así conviene a sus intereses, dentro de un plazo de diez días opte por ofrecer prueba pericial de su parte, donde manifieste el nombre y domicilio de su perito, y acompañe el cuestionario que éste debe desahogar, el cual deberá ir firmado por el probable responsable. Si dentro del plazo concedido no manifiesta su opción de ofrecer prueba pericial de su parte y designar a su perito, acompañando el cuestionario respectivo, se tendrá por precluído su derecho para hacerlo;
 
-La prueba pericial se sujetará a lo siguiente:
+III. La prueba pericial se sujetará a lo siguiente:
 
-En el acuerdo que recaiga al escrito de contestación del probable responsable, se le requerirá para que dentro del plazo de cinco días presente a su perito, a fin de que éste acredite que reúne los requisitos correspondientes, acepte el cargo y proteste su legal desempeño, apercibiéndolo de que si no lo hacen sin justa causa, o la persona propuesta no acepta el cargo o no reúne los requisitos, se tendrá por desierta la prueba;
+a) En el acuerdo que recaiga al escrito de contestación del probable responsable, se le requerirá para que dentro del plazo de cinco días presente a su perito, a fin de que éste acredite que reúne los requisitos correspondientes, acepte el cargo y proteste su legal desempeño, apercibiéndolo de que si no lo hacen sin justa causa, o la persona propuesta no acepta el cargo o no reúne los requisitos, se tendrá por desierta la prueba;
 
-El perito deberá rendir su dictamen exponiendo las razones o sustentos en los que se apoya;
+b) El perito deberá rendir su dictamen exponiendo las razones o sustentos en los que se apoya;
 
-Cuando a juicio de la Procuraduría Fiscal deba estar presente en la diligencia respectiva y lo permita la naturaleza de ésta, señalará lugar, día y hora para el desahogo de la prueba pericial, pudiendo pedir al perito todas las aclaraciones que estime conducentes, y exigirle la práctica de nuevas diligencias;
+c) Cuando a juicio de la Procuraduría Fiscal deba estar presente en la diligencia respectiva y lo permita la naturaleza de ésta, señalará lugar, día y hora para el desahogo de la prueba pericial, pudiendo pedir al perito todas las aclaraciones que estime conducentes, y exigirle la práctica de nuevas diligencias;
 
-En el acuerdo por el que se discierna del cargo al perito, la Procuraduría Fiscal concederá un plazo mínimo de diez días para que rinda y ratifique su dictamen, con el apercibimiento al probable responsable de que no se considerará el mismo, si es que éste no es rendido y ratificado dentro del plazo concedido, y
+d) En el acuerdo por el que se discierna del cargo al perito, la Procuraduría Fiscal concederá un plazo mínimo de diez días para que rinda y ratifique su dictamen, con el apercibimiento al probable responsable de que no se considerará el mismo, si es que éste no es rendido y ratificado dentro del plazo concedido, y
 
-Por una sola vez y por causa que lo justifique, el probable responsable antes de vencer los plazos concedidos en esta fracción para la presentación del perito, y para la rendición del dictamen, podrá solicitar a la Procuraduría Fiscal la ampliación del plazo para la rendición del dictamen o la sustitución de su perito, señalando en este caso, el nombre y domicilio de la nueva persona propuesta. La Procuraduría Fiscal acordará lo procedente, concediendo los mismos plazos para protesta del cargo y presentación del dictamen respectivo, y
+e) Por una sola vez y por causa que lo justifique, el probable responsable antes de vencer los plazos concedidos en esta fracción para la presentación del perito, y para la rendición del dictamen, podrá solicitar a la Procuraduría Fiscal la ampliación del plazo para la rendición del dictamen o la sustitución de su perito, señalando en este caso, el nombre y domicilio de la nueva persona propuesta. La Procuraduría Fiscal acordará lo procedente, concediendo los mismos plazos para protesta del cargo y presentación del dictamen respectivo, y
 
-La valoración de las pruebas se hará de acuerdo con lo siguiente:
+IV. La valoración de las pruebas se hará de acuerdo con lo siguiente:
 
-Harán prueba plena la confesión expresa del probable responsable de los hechos que se le imputan, las presunciones legales que no admitan prueba en contrario, así como los hechos legalmente afirmados por autoridad en documentos públicos, pero si en estos últimos se contiene declaraciones de verdad o manifestación de hechos de particulares, los documentos sólo prueban plenamente que, ante la autoridad que los expidió, se hicieron tales declaraciones o manifestaciones, pero no prueban la verdad de lo declarado o manifestado, y
+a) Harán prueba plena la confesión expresa del probable responsable de los hechos que se le imputan, las presunciones legales que no admitan prueba en contrario, así como los hechos legalmente afirmados por autoridad en documentos públicos, pero si en estos últimos se contiene declaraciones de verdad o manifestación de hechos de particulares, los documentos sólo prueban plenamente que, ante la autoridad que los expidió, se hicieron tales declaraciones o manifestaciones, pero no prueban la verdad de lo declarado o manifestado, y
 
-El valor de la prueba pericial y las demás pruebas queda a la prudente apreciación de la autoridad.
+b) El valor de la prueba pericial y las demás pruebas queda a la prudente apreciación de la autoridad.
 
 Cuando por el enlace de las pruebas rendidas y de las presunciones formadas, la autoridad adquiera convicción distinta acerca de los hechos materia del recurso, podrá valorar las pruebas sin sujetarse a lo dispuesto en las fracciones anteriores, debiendo fundar razonadamente esta parte de su resolución.
 
@@ -13497,15 +13497,15 @@ Para el caso de pruebas diversas a las documentales, los instrumentos en los que
 
 Las notificaciones que se practiquen dentro del procedimiento resarcitorio en línea, se efectuarán conforme a lo siguiente:
 
-Todas las actuaciones y resoluciones que conforme a las disposiciones de este Código deban notificarse en forma personal, por correo ordinario, telegrama, edictos o estrados, se deberán realizar a través del Sistema en Línea;
+I. Todas las actuaciones y resoluciones que conforme a las disposiciones de este Código deban notificarse en forma personal, por correo ordinario, telegrama, edictos o estrados, se deberán realizar a través del Sistema en Línea;
 
-Se enviará a la dirección de correo electrónico del solicitante y del probable responsable, un aviso informándoles que se ha emitido una actuación o resolución en el expediente electrónico, la cual estará disponible en el Sistema en Línea;
+II. Se enviará a la dirección de correo electrónico del solicitante y del probable responsable, un aviso informándoles que se ha emitido una actuación o resolución en el expediente electrónico, la cual estará disponible en el Sistema en Línea;
 
-El Sistema en Línea registrará la fecha y hora en que se efectúe el envío señalado en la fracción anterior;
+III. El Sistema en Línea registrará la fecha y hora en que se efectúe el envío señalado en la fracción anterior;
 
-Se tendrá como legalmente practicada la notificación, conforme a lo señalado en las fracciones anteriores, cuando el Sistema en Línea genere el acuse de recibo electrónico donde conste la fecha y hora en que la o las partes notificadas ingresaron al expediente electrónico, lo que deberá suceder dentro del plazo de tres días hábiles siguientes a la fecha de envío del aviso a la dirección de correo electrónico de la o las partes a notificar, y
+IV. Se tendrá como legalmente practicada la notificación, conforme a lo señalado en las fracciones anteriores, cuando el Sistema en Línea genere el acuse de recibo electrónico donde conste la fecha y hora en que la o las partes notificadas ingresaron al expediente electrónico, lo que deberá suceder dentro del plazo de tres días hábiles siguientes a la fecha de envío del aviso a la dirección de correo electrónico de la o las partes a notificar, y
 
-En caso de que, en el plazo señalado en la fracción anterior, el Sistema en Línea no genere el acuse de recibo donde conste que la notificación fue realizada, la misma se efectuará de acuerdo a lo dispuesto en el Capítulo III, del Título Segundo, del Libro Tercero de este Código, relativo a las Notificaciones, al cuarto día hábil contado a partir de la fecha de envío del correo electrónico, fecha en que se tendrá por legalmente notificado.
+V. En caso de que, en el plazo señalado en la fracción anterior, el Sistema en Línea no genere el acuse de recibo donde conste que la notificación fue realizada, la misma se efectuará de acuerdo a lo dispuesto en el Capítulo III, del Título Segundo, del Libro Tercero de este Código, relativo a las Notificaciones, al cuarto día hábil contado a partir de la fecha de envío del correo electrónico, fecha en que se tendrá por legalmente notificado.
 
 Para los efectos del procedimiento resarcitorio en línea son hábiles las 24 horas de los días en que se encuentre abierta al público la Oficialía de Partes de la Procuraduría Fiscal.
 
@@ -13537,49 +13537,49 @@ En la promoción y substanciación del procedimiento resarcitorio en Línea, la 
 
 El uso de la Firma Electrónica Avanzada implica:
 
-La vinculación indubitable entre el firmante y el documento digital en el que se contenga la Firma Electrónica Avanzada, bajo el control exclusivo del firmante y que expresan en medio digital su identidad;
+a) La vinculación indubitable entre el firmante y el documento digital en el que se contenga la Firma Electrónica Avanzada, bajo el control exclusivo del firmante y que expresan en medio digital su identidad;
 
-La responsabilidad de prevenir cualquier modificación o alteración en el contenido de los documentos digitales que se presenten en el Sistema en Línea, al existir un control exclusivo de los medios para insertar la referida firma, y
+b) La responsabilidad de prevenir cualquier modificación o alteración en el contenido de los documentos digitales que se presenten en el Sistema en Línea, al existir un control exclusivo de los medios para insertar la referida firma, y
 
-La integridad y autenticidad del contenido del documento firmado electrónicamente.
+c) La integridad y autenticidad del contenido del documento firmado electrónicamente.
 
 Los titulares de una Firma Electrónica Avanzada tendrán las siguientes obligaciones:
 
-Resguardar la confidencialidad de la clave privada que se requiere para signar electrónicamente los documentos;
+a) Resguardar la confidencialidad de la clave privada que se requiere para signar electrónicamente los documentos;
 
-Mantener el control físico, personal y exclusivo de su Firma Electrónica Avanzada;
+b) Mantener el control físico, personal y exclusivo de su Firma Electrónica Avanzada;
 
-Actualizar los datos proporcionados para su tramitación, e
+c) Actualizar los datos proporcionados para su tramitación, e
 
-Informar de manera inmediata al prestador de servicios de certificación, de cualquier circunstancia que ponga en riesgo su privacidad o confidencialidad en su uso, a fin de que, de ser necesario, se revoque.
+d) Informar de manera inmediata al prestador de servicios de certificación, de cualquier circunstancia que ponga en riesgo su privacidad o confidencialidad en su uso, a fin de que, de ser necesario, se revoque.
 
 Los usuarios del portal de la Secretaría y del Sistema en Línea deberán abstenerse de:
 
-Utilizar el Sistema en Línea para cargar, anunciar o enviar cualquier contenido con propósitos diversos a la promoción y substanciación del procedimiento resarcitorio; información ilegal, peligrosa, amenazante, abusiva, hostigadora, tortuosa, difamatoria, vulgar, obscena, calumniosa, invasiva del derecho de privacidad, discriminatoria; que sea ofensiva, dañe o perjudique a terceros;
+a) Utilizar el Sistema en Línea para cargar, anunciar o enviar cualquier contenido con propósitos diversos a la promoción y substanciación del procedimiento resarcitorio; información ilegal, peligrosa, amenazante, abusiva, hostigadora, tortuosa, difamatoria, vulgar, obscena, calumniosa, invasiva del derecho de privacidad, discriminatoria; que sea ofensiva, dañe o perjudique a terceros;
 
-Hacerse pasar por alguna persona o entidad diferente a la propia o a la que en términos de ley represente;
+b) Hacerse pasar por alguna persona o entidad diferente a la propia o a la que en términos de ley represente;
 
-Falsificar información o identificadores para desviar el origen de algún contenido transmitido por medio del Sistema en Línea;
+c) Falsificar información o identificadores para desviar el origen de algún contenido transmitido por medio del Sistema en Línea;
 
-Cargar, anunciar o enviar información confidencial y comercial reservada sin la diligencia necesaria prevista por el Sistema en Línea para evitar su divulgación;
+d) Cargar, anunciar o enviar información confidencial y comercial reservada sin la diligencia necesaria prevista por el Sistema en Línea para evitar su divulgación;
 
-Enviar correo spam, cargar o transmitir algún archivo electrónico que contenga virus o cualquier otro código de computadora o programas diseñados para interrumpir, destruir o perjudicar el correcto funcionamiento de equipos de cómputo de terceros del Sistema en Línea o equipos de telecomunicaciones;
+e) Enviar correo spam, cargar o transmitir algún archivo electrónico que contenga virus o cualquier otro código de computadora o programas diseñados para interrumpir, destruir o perjudicar el correcto funcionamiento de equipos de cómputo de terceros del Sistema en Línea o equipos de telecomunicaciones;
 
-Desatender cualquier requisito, procedimiento, política o regulación del Sistema en Línea, establecido por la Secretaría;
+f) Desatender cualquier requisito, procedimiento, política o regulación del Sistema en Línea, establecido por la Secretaría;
 
-Acceder a los servicios del portal de la Secretaría para realizar actividades contrarias a este artículo;
+g) Acceder a los servicios del portal de la Secretaría para realizar actividades contrarias a este artículo;
 
-Condicionar el uso total o parcial del portal de la Secretaría, así como del Sistema en Línea al pago de contraprestaciones por servicios profesionales o empresariales, e
+h) Condicionar el uso total o parcial del portal de la Secretaría, así como del Sistema en Línea al pago de contraprestaciones por servicios profesionales o empresariales, e
 
-Incumplir con los demás requisitos previstos en este artículo.
+i) Incumplir con los demás requisitos previstos en este artículo.
 
 Para registrar y enviar promociones a través del Sistema en Línea, los promoventes deberán:
 
-Verificar el correcto y completo registro de la información solicitada en el Sistema;
+a) Verificar el correcto y completo registro de la información solicitada en el Sistema;
 
-Corroborar el adecuado funcionamiento, integridad, legibilidad y formato de los archivos electrónicos, incluso los digitalizados, que adjunte al Sistema en Línea, y
+b) Corroborar el adecuado funcionamiento, integridad, legibilidad y formato de los archivos electrónicos, incluso los digitalizados, que adjunte al Sistema en Línea, y
 
-Verificar que los archivos electrónicos a remitir por el Sistema en Línea se encuentren libres de virus, y en caso contrario, aplicar los mecanismos necesarios para eliminarlos.
+c) Verificar que los archivos electrónicos a remitir por el Sistema en Línea se encuentren libres de virus, y en caso contrario, aplicar los mecanismos necesarios para eliminarlos.
 
 En caso de que no exista coincidencia entre la información registrada por el usuario en los campos de captura correspondientes y el contenido de la promoción enviada a través del Sistema en Línea, la autoridad podrá requerirlo para que, dentro del plazo de 5 días hábiles, señale la información correcta.
 
@@ -13591,41 +13591,41 @@ Cualquier documento digital que obre en el expediente electrónico deberá cumpl
 
 No se impondrán multas cuando se cumpla en forma espontánea las obligaciones fiscales fuera de los plazos señalados en este Código o cuando se haya incurrido en infracción a causa de fuerza mayor o por caso fortuito, así como cuando dicho cumplimiento sea con motivo de comunicaciones de las autoridades fiscales en las que se invite a los contribuyentes a solventar sus créditos fiscales. Se considerará que el cumplimiento no es espontáneo en los casos siguientes:
 
-La omisión sea descubierta por las autoridades fiscales, y
+a). La omisión sea descubierta por las autoridades fiscales, y
 
-La omisión haya sido corregida por el contribuyente después que las autoridades fiscales hubiesen notificado una orden de visita domiciliaria, o haya mediado requerimiento o cualquier otra gestión notificada por las mismas, tendientes a la comprobación del cumplimiento de la obligación fiscal de que se trate.
+b). La omisión haya sido corregida por el contribuyente después que las autoridades fiscales hubiesen notificado una orden de visita domiciliaria, o haya mediado requerimiento o cualquier otra gestión notificada por las mismas, tendientes a la comprobación del cumplimiento de la obligación fiscal de que se trate.
 
 ###### Artículo 463.
 
 Las autoridades al imponer multas por la comisión de las infracciones señaladas en este ordenamiento, deberán fundar y motivar su resolución y tener en cuenta lo siguiente:
 
-Se considerará como agravante el hecho de que el infractor sea reincidente. Se da la reincidencia cuando:
+I. Se considerará como agravante el hecho de que el infractor sea reincidente. Se da la reincidencia cuando:
 
-Tratándose de infracciones que tengan como consecuencia la omisión del pago de contribuciones, incluyendo las retenidas o recaudadas, la segunda o posteriores veces que se sancione al infractor por la comisión de una infracción que tenga esa consecuencia, y
+a). Tratándose de infracciones que tengan como consecuencia la omisión del pago de contribuciones, incluyendo las retenidas o recaudadas, la segunda o posteriores veces que se sancione al infractor por la comisión de una infracción que tenga esa consecuencia, y
 
-Tratándose de infracciones que no impliquen omisión en el pago de contribuciones, la segunda o posteriores veces que se sancione al infractor por la comisión de una infracción establecida en el mismo artículo de este Código.
+b). Tratándose de infracciones que no impliquen omisión en el pago de contribuciones, la segunda o posteriores veces que se sancione al infractor por la comisión de una infracción establecida en el mismo artículo de este Código.
 
 En las infracciones a que hace referencia este artículo, existirá reincidencia cuando las multas hayan quedado firmes ya sea por resolución definitiva, o bien que hayan sido consentidas;
 
-También será agravante en la comisión de una infracción, cuando se dé cualquiera de los siguientes supuestos:
+II. También será agravante en la comisión de una infracción, cuando se dé cualquiera de los siguientes supuestos:
 
-Que se haga uso de documentos falsos o en los que se hagan constar operaciones inexistentes;
+a). Que se haga uso de documentos falsos o en los que se hagan constar operaciones inexistentes;
 
-Que se utilicen, sin derecho a ello, documentos expedidos a nombre de un tercero para deducir su importe al calcular las contribuciones;
+b). Que se utilicen, sin derecho a ello, documentos expedidos a nombre de un tercero para deducir su importe al calcular las contribuciones;
 
-Que se lleven dos o más sistemas de contabilidad con distinto contenido;
+c). Que se lleven dos o más sistemas de contabilidad con distinto contenido;
 
-Que se destruya, ordene o permita la destrucción total o parcial de la contabilidad, y
+d). Que se destruya, ordene o permita la destrucción total o parcial de la contabilidad, y
 
-Que se microfilmen o graben en discos ópticos o en cualquier otro medio que autorice la Secretaría, mediante reglas de carácter general, documentación o información para efectos fiscales, sin cumplir con los requisitos que establecen las disposiciones relativas. El agravante procederá sin perjuicio de que los documentos microfilmados o grabados en discos ópticos o en cualquier otro medio de los autorizados, en contravención de las disposiciones fiscales, carezcan de valor probatorio;
+e). Que se microfilmen o graben en discos ópticos o en cualquier otro medio que autorice la Secretaría, mediante reglas de carácter general, documentación o información para efectos fiscales, sin cumplir con los requisitos que establecen las disposiciones relativas. El agravante procederá sin perjuicio de que los documentos microfilmados o grabados en discos ópticos o en cualquier otro medio de los autorizados, en contravención de las disposiciones fiscales, carezcan de valor probatorio;
 
-Se considera también agravante, la omisión en el entero de contribuciones que se hayan retenido o recaudado de los contribuyentes;
+III. Se considera también agravante, la omisión en el entero de contribuciones que se hayan retenido o recaudado de los contribuyentes;
 
-Igualmente es agravante, el que la comisión de la infracción sea en forma continua, entendiendo por tal cuando su consumación se prolongue en el tiempo;
+IV. Igualmente es agravante, el que la comisión de la infracción sea en forma continua, entendiendo por tal cuando su consumación se prolongue en el tiempo;
 
-Cuando por un acto o una omisión se infrinjan diversas disposiciones a las que correspondan varias multas, sólo se aplicará la que corresponda a la infracción cuya multa sea mayor, y
+V. Cuando por un acto o una omisión se infrinjan diversas disposiciones a las que correspondan varias multas, sólo se aplicará la que corresponda a la infracción cuya multa sea mayor, y
 
-En caso de que la multa se pague dentro de los 15 días siguientes a la fecha en que se notifique al infractor la resolución por la cual se le imponga la sanción, la multa se reducirá en un 20% de su monto, sin necesidad de que la autoridad que la impuso dicte nueva resolución.
+VI. En caso de que la multa se pague dentro de los 15 días siguientes a la fecha en que se notifique al infractor la resolución por la cual se le imponga la sanción, la multa se reducirá en un 20% de su monto, sin necesidad de que la autoridad que la impuso dicte nueva resolución.
 
 #### Capítulo I · De las Infracciones y Sanciones Relacionadas con los Padrones de Contribuyentes
 
@@ -13637,15 +13637,15 @@ Las infracciones relacionadas con los padrones de contribuyentes, darán lugar a
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2021*
 
-No solicitar la inscripción o hacerlo extemporáneamente, salvo cuando la solicitud se presente de manera espontánea;
+I. No solicitar la inscripción o hacerlo extemporáneamente, salvo cuando la solicitud se presente de manera espontánea;
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2021*
 
-No presentar los avisos que establece este Código o hacerlo extemporáneamente, salvo cuando la presentación sea espontánea, y
+II. No presentar los avisos que establece este Código o hacerlo extemporáneamente, salvo cuando la presentación sea espontánea, y
 
 *ADICIONADA, G.O. 30 DE DICIEMBRE DE 2021*
 
-No obtener las placas de circulación ante las autoridades competentes, de conformidad con el párrafo primero del artículo 160, del presente Código.
+III. No obtener las placas de circulación ante las autoridades competentes, de conformidad con el párrafo primero del artículo 160, del presente Código.
 
 #### Capítulo II · De las Infracciones y Sanciones Relacionadas con la Presentación de Declaraciones e Informes en General
 
@@ -13657,11 +13657,11 @@ Cuando los contribuyentes de los Impuestos Sobre Espectáculos Públicos y Loter
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016) (REFORMADA EN SU CANTIDAD, G.O. 19 DE DICIEMBRE DE 2025*
 
-La mayor que resulte entre \$3,018.00 y el 5% del valor declarado de los espectáculos, y
+I. La mayor que resulte entre \$3,018.00 y el 5% del valor declarado de los espectáculos, y
 
 *REFORMADA, G.O. 22 DE DICIEMBRE DE 2014) (REFORMADA EN SU CANTIDAD, G.O. 19 DE DICIEMBRE DE 2025*
 
-La mayor que resulte entre \$3,018.00 y el 9% del total de las cantidades obtenidas por la venta de los billetes, boletos y demás comprobantes que permitan participar en las loterías, rifas, sorteos, juegos con apuesta, apuestas permitidas y concursos de toda clase.
+II. La mayor que resulte entre \$3,018.00 y el 9% del total de las cantidades obtenidas por la venta de los billetes, boletos y demás comprobantes que permitan participar en las loterías, rifas, sorteos, juegos con apuesta, apuestas permitidas y concursos de toda clase.
 
 La sanción prevista en este artículo también se impondrá a quienes presenten extemporáneamente los documentos a que el mismo se refiere.
 
@@ -13671,67 +13671,67 @@ A quien cometa las infracciones que a continuación se señalan, relacionadas co
 
 *REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por no presentar el aviso de no causación del Impuesto Sobre Adquisición de Inmuebles a que se refiere el artículo 121 de este Código, multa de \$4,712.00 a \$11,948.00;
+I. Por no presentar el aviso de no causación del Impuesto Sobre Adquisición de Inmuebles a que se refiere el artículo 121 de este Código, multa de \$4,712.00 a \$11,948.00;
 
 *REFORMADA EN SU CANTIDAD, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por no realizar las manifestaciones o presentar los documentos a que se refieren los artículos 141, fracciones III y IV, 152, fracciones VIII y IX de este Código, o hacerlo extemporáneamente, multa de: la mayor que resulte entre \$4,712.00 y el 5% del valor total declarado del espectáculo o del total de las cantidades obtenidas por la venta de los billetes, boletos y demás comprobantes que permitan participar en las loterías, rifas, sorteos, juegos con apuesta, apuestas permitidas y concursos de toda clase;
+II. Por no realizar las manifestaciones o presentar los documentos a que se refieren los artículos 141, fracciones III y IV, 152, fracciones VIII y IX de este Código, o hacerlo extemporáneamente, multa de: la mayor que resulte entre \$4,712.00 y el 5% del valor total declarado del espectáculo o del total de las cantidades obtenidas por la venta de los billetes, boletos y demás comprobantes que permitan participar en las loterías, rifas, sorteos, juegos con apuesta, apuestas permitidas y concursos de toda clase;
 
 *REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por no presentar el aviso a las autoridades competentes, sobre las descomposturas del medidor, en los términos del artículo 176, fracción III, de este Código, tratándose de tomas de uso no doméstico, multa de \$896.00 a \$1,568.00; en el caso de tomas de uso doméstico, la multa será en cantidad de \$449.00 a \$782.00;
+III. Por no presentar el aviso a las autoridades competentes, sobre las descomposturas del medidor, en los términos del artículo 176, fracción III, de este Código, tratándose de tomas de uso no doméstico, multa de \$896.00 a \$1,568.00; en el caso de tomas de uso doméstico, la multa será en cantidad de \$449.00 a \$782.00;
 
-Por presentar solicitudes que sin derecho den lugar a una devolución o compensación, una multa del 50% al 100% de la devolución o compensación indebida;
-
-*REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
-
-Por no presentar aviso de cambio de domicilio, una multa de \$629.00 a \$1,098.00;
+IV. Por presentar solicitudes que sin derecho den lugar a una devolución o compensación, una multa del 50% al 100% de la devolución o compensación indebida;
 
 *REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por no señalar en las declaraciones y avisos que se presenten ante la autoridad fiscal, la clave a que se refiere el artículo 56, inciso a), párrafo segundo, de este Código, señalarla con errores o por no utilizar el código de barras, multa de \$564.00 a \$1,121.00;
+V. Por no presentar aviso de cambio de domicilio, una multa de \$629.00 a \$1,098.00;
 
 *REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por no presentar el aviso de domicilio para oír y recibir notificaciones en el caso de inmuebles sin construcción o desocupados, a que se refiere el inciso b) del artículo 56, multa de \$2,359.00 a \$5,787.00;
+VI. Por no señalar en las declaraciones y avisos que se presenten ante la autoridad fiscal, la clave a que se refiere el artículo 56, inciso a), párrafo segundo, de este Código, señalarla con errores o por no utilizar el código de barras, multa de \$564.00 a \$1,121.00;
 
 *REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por no poner nombre o domicilio, o señalarlos equivocadamente en las declaraciones y avisos que se presenten ante la autoridad fiscal, multa de \$1,121.00 a \$1,875.00;
+VII. Por no presentar el aviso de domicilio para oír y recibir notificaciones en el caso de inmuebles sin construcción o desocupados, a que se refiere el inciso b) del artículo 56, multa de \$2,359.00 a \$5,787.00;
 
 *REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por cada dato no asentado o asentado incorrectamente, en las declaraciones y avisos fiscales, multa de \$185.00 a \$375.00, por cada dato;
+VIII. Por no poner nombre o domicilio, o señalarlos equivocadamente en las declaraciones y avisos que se presenten ante la autoridad fiscal, multa de \$1,121.00 a \$1,875.00;
 
 *REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
-Omitir la presentación de anexos en las declaraciones y avisos fiscales, multa de \$185.00 a \$375.00, por cada anexo;
+IX. Por cada dato no asentado o asentado incorrectamente, en las declaraciones y avisos fiscales, multa de \$185.00 a \$375.00, por cada dato;
 
 *REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por no presentar los documentos a que se refiere el artículo 132 de este Código, o hacerlo extemporáneamente, multa de \$4,439.00 a \$11,244.00, y
+X. Omitir la presentación de anexos en las declaraciones y avisos fiscales, multa de \$185.00 a \$375.00, por cada anexo;
 
 *REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por no presentar el aviso a que se refiere el artículo 156 BIS de este Código, o hacerlo extemporáneamente, multa de \$4,712.00 a \$11,948.00.
+XI. Por no presentar los documentos a que se refiere el artículo 132 de este Código, o hacerlo extemporáneamente, multa de \$4,439.00 a \$11,244.00, y
+
+*REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
+
+XII. Por no presentar el aviso a que se refiere el artículo 156 BIS de este Código, o hacerlo extemporáneamente, multa de \$4,712.00 a \$11,948.00.
 
 ###### Artículo 467.
 
 A quien cometa las infracciones relacionadas con la obligación de presentar declaraciones, por cada declaración cuya presentación omita se le impondrán las siguientes multas:
 
-Por no presentar las declaraciones que tengan el carácter de periódicas:
+I. Por no presentar las declaraciones que tengan el carácter de periódicas:
 
 *REFORMADO EN SU CANTIDAD, G.O. 19 DE DICIEMBRE DE 2025*
 
-La mayor que resulte entre \$689.00 y el 8% de la contribución que debió declararse tratándose de contribuciones relacionadas con inmuebles de uso habitacional, y
+a). La mayor que resulte entre \$689.00 y el 8% de la contribución que debió declararse tratándose de contribuciones relacionadas con inmuebles de uso habitacional, y
 
 *REFORMADO EN SU CANTIDAD, G.O. 19 DE DICIEMBRE DE 2025*
 
-La mayor que resulte entre \$1,246.00 y el 10% de la contribución que debió declararse, en los casos distintos de los previstos en el inciso anterior;
+b). La mayor que resulte entre \$1,246.00 y el 10% de la contribución que debió declararse, en los casos distintos de los previstos en el inciso anterior;
 
 *REFORMADA EN SU CANTIDAD, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por no presentar las declaraciones que tengan un carácter diverso a las de la fracción anterior, la mayor que resulte entre \$945.00 y el 8% de la contribución que debió declararse.
+II. Por no presentar las declaraciones que tengan un carácter diverso a las de la fracción anterior, la mayor que resulte entre \$945.00 y el 8% de la contribución que debió declararse.
 
 Cuando el monto de la contribución que debió declararse sea inferior a las cantidades señaladas en las fracciones anteriores, o no exista contribución a pagar, el monto máximo de la multa que se imponga será hasta el equivalente a tales cantidades, salvo que se trate de contribuciones relacionadas con inmuebles de uso habitacional en que la multa no excederá del equivalente a un tanto de la contribución omitida.
 
@@ -13767,11 +13767,11 @@ Cuando la comisión de una o varias infracciones origine la omisión total o par
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2012*
 
-Del 40% al 50% de las contribuciones o aprovechamientos omitidos, cuando el infractor las pague junto con su actualización y accesorios correspondientes, antes de la notificación de la resolución que determine el monto de la contribución o aprovechamientos que omitió, tratándose de la omisión en los derechos por el suministro de agua, se aplicará del 10% al 20% de la contribución; y
+I. Del 40% al 50% de las contribuciones o aprovechamientos omitidos, cuando el infractor las pague junto con su actualización y accesorios correspondientes, antes de la notificación de la resolución que determine el monto de la contribución o aprovechamientos que omitió, tratándose de la omisión en los derechos por el suministro de agua, se aplicará del 10% al 20% de la contribución; y
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2012*
 
-Del 60% al 90% de las contribuciones o aprovechamientos omitidos, en los demás casos; tratándose de los derechos por el suministro de agua, se aplicará del 30% al 60% de la contribución omitida.
+II. Del 60% al 90% de las contribuciones o aprovechamientos omitidos, en los demás casos; tratándose de los derechos por el suministro de agua, se aplicará del 30% al 60% de la contribución omitida.
 
 Si las autoridades fiscales determinan contribuciones o aprovechamientos omitidos mayores que las consideradas por el contribuyente para calcular la multa en los términos de la fracción I de este artículo, aplicarán el porciento que corresponda en los términos de la fracción II sobre el remanente no pagado de las contribuciones.
 
@@ -13783,21 +13783,21 @@ También se aplicarán las multas a que se refiere este precepto, cuando las inf
 
 En los casos a que se refiere el artículo anterior, las multas se aumentarán o disminuirán, conforme a las siguientes reglas:
 
-Se aumentarán:
+I. Se aumentarán:
 
-En un 20% del monto de las contribuciones omitidas o del beneficio indebido, cada vez que el infractor haya reincidido o cuando se trate del agravante señalado en el artículo 463, fracción IV, de este Código;
+a). En un 20% del monto de las contribuciones omitidas o del beneficio indebido, cada vez que el infractor haya reincidido o cuando se trate del agravante señalado en el artículo 463, fracción IV, de este Código;
 
-En un 60% del monto de las contribuciones omitidas o del beneficio indebido, cuando en la comisión de la infracción se dé alguno de los agravantes señalados en el artículo 463, fracción II, de este Código, y
+b). En un 60% del monto de las contribuciones omitidas o del beneficio indebido, cuando en la comisión de la infracción se dé alguno de los agravantes señalados en el artículo 463, fracción II, de este Código, y
 
-En una cantidad igual al 50% del importe de las contribuciones retenidas o recaudadas y no enteradas, cuando se incurra en la agravante a que se refiere el artículo 463, fracción III, de este Código.
+c). En una cantidad igual al 50% del importe de las contribuciones retenidas o recaudadas y no enteradas, cuando se incurra en la agravante a que se refiere el artículo 463, fracción III, de este Código.
 
 Tratándose de los casos comprendidos en las fracciones I y II del artículo anterior, el aumento de multas, a que se refiere esta fracción, se determinará por la autoridad fiscal correspondiente, aun después de que el infractor hubiera pagado las multas en los términos del artículo precedente.
 
-Se disminuirán:
+II. Se disminuirán:
 
-En un 25% del monto de las contribuciones omitidas que hayan sido objeto de dictamen, o del beneficio indebido, si el infractor ha hecho dictaminar por contador público autorizado el cumplimiento de sus obligaciones fiscales correspondientes al periodo en el cual incurrió en la infracción. No se aplicará lo dispuesto en este inciso cuando exista alguno de los agravantes señalados en el artículo 463, fracción II, de este Código, y
+a). En un 25% del monto de las contribuciones omitidas que hayan sido objeto de dictamen, o del beneficio indebido, si el infractor ha hecho dictaminar por contador público autorizado el cumplimiento de sus obligaciones fiscales correspondientes al periodo en el cual incurrió en la infracción. No se aplicará lo dispuesto en este inciso cuando exista alguno de los agravantes señalados en el artículo 463, fracción II, de este Código, y
 
-En un 20% del monto de las contribuciones omitidas o del beneficio indebido, en el caso de la fracción II del artículo anterior y siempre que el infractor pague o devuelva los mismos con sus accesorios, dentro de los quince días siguientes a la fecha en que surta efectos la notificación de la resolución respectiva. Para aplicar la reducción contenida en este inciso no se requiere modificar la resolución que impuso la multa.
+b). En un 20% del monto de las contribuciones omitidas o del beneficio indebido, en el caso de la fracción II del artículo anterior y siempre que el infractor pague o devuelva los mismos con sus accesorios, dentro de los quince días siguientes a la fecha en que surta efectos la notificación de la resolución respectiva. Para aplicar la reducción contenida en este inciso no se requiere modificar la resolución que impuso la multa.
 
 ###### Artículo 473.
 
@@ -13825,27 +13825,27 @@ A quien cometa las infracciones que a continuación se señalan, relacionadas co
 
 *REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
-De \$12,931.00 a \$25,870.00, por no llevar algún libro o registro especial, que establezcan las disposiciones fiscales;
+I. De \$12,931.00 a \$25,870.00, por no llevar algún libro o registro especial, que establezcan las disposiciones fiscales;
 
 *REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
-De \$3,103.00 a \$6,980.00, por no hacer los asientos correspondientes a las operaciones efectuadas; hacerlos incompletos o inexactos; o hacerlos fuera del plazo respectivo;
+II. De \$3,103.00 a \$6,980.00, por no hacer los asientos correspondientes a las operaciones efectuadas; hacerlos incompletos o inexactos; o hacerlos fuera del plazo respectivo;
 
 *REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
-De \$15,516.00 a \$41,379.00, por no conservar la contabilidad a disposición de la autoridad por el plazo que establezcan las disposiciones fiscales;
+III. De \$15,516.00 a \$41,379.00, por no conservar la contabilidad a disposición de la autoridad por el plazo que establezcan las disposiciones fiscales;
 
 *REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
-De \$6,204.00 a \$12,931.00, por microfilmar o grabar en discos ópticos o en cualquier otro medio que autorice la Secretaría, mediante disposiciones de carácter general, documentación o información para efectos fiscales sin cumplir con los requisitos establecidos en las disposiciones relativas;
+IV. De \$6,204.00 a \$12,931.00, por microfilmar o grabar en discos ópticos o en cualquier otro medio que autorice la Secretaría, mediante disposiciones de carácter general, documentación o información para efectos fiscales sin cumplir con los requisitos establecidos en las disposiciones relativas;
 
 *REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
-De \$37,312.00 a \$93,277.00, por no presentar el aviso para dictaminar el cumplimiento de las obligaciones fiscales o no presentarlo conforme lo establecen las disposiciones fiscales, estando obligado a hacerlo, y
+V. De \$37,312.00 a \$93,277.00, por no presentar el aviso para dictaminar el cumplimiento de las obligaciones fiscales o no presentarlo conforme lo establecen las disposiciones fiscales, estando obligado a hacerlo, y
 
 *REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
-De \$33,580.00 a \$83,947.00, por no dictaminar el cumplimiento de las obligaciones fiscales o no presentar el dictamen conforme lo establecen las disposiciones fiscales, habiendo formulado el aviso respectivo, en su caso.
+VI. De \$33,580.00 a \$83,947.00, por no dictaminar el cumplimiento de las obligaciones fiscales o no presentar el dictamen conforme lo establecen las disposiciones fiscales, habiendo formulado el aviso respectivo, en su caso.
 
 #### Capítulo V · De las Infracciones y Sanciones Relacionadas con Usuarios de Servicios, Fedatarios y Terceros
 
@@ -13909,21 +13909,21 @@ En el caso de que las personas a que se refiere el artículo 98 de este Código,
 
 *REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
-De \$13,343.00 a \$40,025.00 por las comprendidas en la fracción I;
+I. De \$13,343.00 a \$40,025.00 por las comprendidas en la fracción I;
 
 *REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
-De \$31,808.00 a \$95,422.00 por las comprendidas en la fracción II, y
+II. De \$31,808.00 a \$95,422.00 por las comprendidas en la fracción II, y
 
 *REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
-De \$122,491.00 a \$367,474.00 por las comprendidas en la fracción III.
+III. De \$122,491.00 a \$367,474.00 por las comprendidas en la fracción III.
 
 ###### Artículo 480.
 
 A quienes cometan las infracciones que a continuación se señalan, se les impondrán las siguientes multas:
 
-Por practicar, encubrir o consentir que se lleven a cabo instalaciones hidráulicas, así como derivaciones de agua, sin la autorización respectiva, así como realizar modificaciones o manipulaciones a los ramales de las tuberías de distribución según el diámetro de la instalación:
+I. Por practicar, encubrir o consentir que se lleven a cabo instalaciones hidráulicas, así como derivaciones de agua, sin la autorización respectiva, así como realizar modificaciones o manipulaciones a los ramales de las tuberías de distribución según el diámetro de la instalación:
 
 *REFORMADA, G.O. 21 DE DICIEMBRE DE 2020) (REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
@@ -13977,53 +13977,53 @@ DE 451 EN ADELANTE \$33,798.91 \$67,594.63
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016) (REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por comercializar el agua suministrada por la Ciudad de México a través de tomas particulares conectadas a la red pública si en la misma existe aparato medidor, de \$11,258.03 a \$22,480.65; si no existe o tratándose de tomas de uso no doméstico, la comercialización se hace sin contar con autorización, la multa será de \$22,480.65 a \$44,941.71;
+II. Por comercializar el agua suministrada por la Ciudad de México a través de tomas particulares conectadas a la red pública si en la misma existe aparato medidor, de \$11,258.03 a \$22,480.65; si no existe o tratándose de tomas de uso no doméstico, la comercialización se hace sin contar con autorización, la multa será de \$22,480.65 a \$44,941.71;
 
 *REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por emplear mecanismos para succionar agua de las tuberías de distribución, de \$7,558.37 a \$22,525.85, tratándose de tomas de uso doméstico y de \$175,674.11 a \$351,303.04, tratándose de tomas de uso no doméstico sin perjuicio del pago de la reparación del desperfecto causado, que tendrá el carácter de crédito fiscal. En el caso de aguas de uso mixto, si el consumo de agua del bimestre en que fue detectada la colocación del mecanismo succionador fuera menor o igual a 70 m3, se aplicará la multa correspondiente a la de tomas de uso doméstico, y si el consumo resultara mayor a dicho volumen, se le aplicará la multa correspondiente a la de tomas de uso no doméstico;
+III. Por emplear mecanismos para succionar agua de las tuberías de distribución, de \$7,558.37 a \$22,525.85, tratándose de tomas de uso doméstico y de \$175,674.11 a \$351,303.04, tratándose de tomas de uso no doméstico sin perjuicio del pago de la reparación del desperfecto causado, que tendrá el carácter de crédito fiscal. En el caso de aguas de uso mixto, si el consumo de agua del bimestre en que fue detectada la colocación del mecanismo succionador fuera menor o igual a 70 m3, se aplicará la multa correspondiente a la de tomas de uso doméstico, y si el consumo resultara mayor a dicho volumen, se le aplicará la multa correspondiente a la de tomas de uso no doméstico;
 
-A quien omita solicitar la instalación o renovación de su medidor en los términos del artículo 176 de este Código, destruya, altere o inutilice los aparatos medidores o sus aditamentos o viole los sellos de los mismos:
-
-*REFORMADO EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
-
-Tratándose de tomas de agua potable para uso doméstico de \$1,844.90 a \$6,766.61;
+IV. A quien omita solicitar la instalación o renovación de su medidor en los términos del artículo 176 de este Código, destruya, altere o inutilice los aparatos medidores o sus aditamentos o viole los sellos de los mismos:
 
 *REFORMADO EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
-Tratándose de tomas de agua de uso no doméstico de \$7,383.52 a \$46,163.78;
+a). Tratándose de tomas de agua potable para uso doméstico de \$1,844.90 a \$6,766.61;
 
-En el caso de inmuebles que cuenten con tomas de agua de uso doméstico y no doméstico, se aplicará la sanción correspondiente al uso del medidor que se encuentre dañado.
+*REFORMADO EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
+
+b). Tratándose de tomas de agua de uso no doméstico de \$7,383.52 a \$46,163.78;
+
+c) En el caso de inmuebles que cuenten con tomas de agua de uso doméstico y no doméstico, se aplicará la sanción correspondiente al uso del medidor que se encuentre dañado.
 
 Para los efectos de esta fracción, se considera alteración, entre otros supuestos, el hecho de que se coloque cualquier dispositivo que impida medir correctamente el consumo de agua. Se presume que la alteración es accidental cuando el contribuyente lo comunique a las autoridades fiscales en el bimestre siguiente a aquél en que ocurra, salvo prueba en contrario;
 
 *REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por no presentar los avisos a que se refiere el artículo 176, fracción VII, de este Código, la multa será de \$3,031.60 a \$6,076.97 cuando se trate de tomas con diámetro de entrada de 19 milímetros o inferiores y de \$6,076.97 a \$12,146.09 para diámetros superiores;
+V. Por no presentar los avisos a que se refiere el artículo 176, fracción VII, de este Código, la multa será de \$3,031.60 a \$6,076.97 cuando se trate de tomas con diámetro de entrada de 19 milímetros o inferiores y de \$6,076.97 a \$12,146.09 para diámetros superiores;
 
 *REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por el segundo aviso de descompostura de su medidor, que motive la práctica por las autoridades fiscales de una segunda visita, siempre que en la primera y segunda visita se verifique que el aparato medidor funciona correctamente, la multa será de \$1,119.94 a \$2,228.04;
+VI. Por el segundo aviso de descompostura de su medidor, que motive la práctica por las autoridades fiscales de una segunda visita, siempre que en la primera y segunda visita se verifique que el aparato medidor funciona correctamente, la multa será de \$1,119.94 a \$2,228.04;
 
 *REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por derramar o arrojar o depositar azolve, cascajo, concreto o cualquier desecho sólido susceptible de sedimentarse y obstruir los conductos, coladeras, pozos, lumbreras y demás accesorios de la red de drenaje en la vía pública sin la autorización correspondiente, la multa será de \$43,083.03 a \$61,555.58;
+VII. Por derramar o arrojar o depositar azolve, cascajo, concreto o cualquier desecho sólido susceptible de sedimentarse y obstruir los conductos, coladeras, pozos, lumbreras y demás accesorios de la red de drenaje en la vía pública sin la autorización correspondiente, la multa será de \$43,083.03 a \$61,555.58;
 
 *REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
-A los usuarios que practiquen, encubran o consientan que se lleven a cabo instalaciones o modificaciones de tomas tipo cuello de garza para el abastecimiento de agua potable o agua residual tratada, sin la autorización respectiva de la autoridad responsable de la operación hidráulica, se les impondrá una multa de \$74,485.61 a \$149,515.44;
+VIII. A los usuarios que practiquen, encubran o consientan que se lleven a cabo instalaciones o modificaciones de tomas tipo cuello de garza para el abastecimiento de agua potable o agua residual tratada, sin la autorización respectiva de la autoridad responsable de la operación hidráulica, se les impondrá una multa de \$74,485.61 a \$149,515.44;
 
 *REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
-Por llevar a cabo la interconexión entre la toma de agua potable y la de agua residual tratada, se sancionará con una multa de \$153,961.68 a \$307,897.82, sin perjuicio de la aplicación de sanciones previstas por la Ley de Salud de la Ciudad de México y la Ley del Derecho al Acceso, Disposición y Saneamiento del Agua de la Ciudad de México;
+IX. Por llevar a cabo la interconexión entre la toma de agua potable y la de agua residual tratada, se sancionará con una multa de \$153,961.68 a \$307,897.82, sin perjuicio de la aplicación de sanciones previstas por la Ley de Salud de la Ciudad de México y la Ley del Derecho al Acceso, Disposición y Saneamiento del Agua de la Ciudad de México;
 
 *REFORMADA EN SUS CANTIDADES, G.O. 19 DE DICIEMBRE DE 2025*
 
-Al usuario que se reconecte al servicio hidráulico y se encuentre éste restringido o suspendido, ya sea en el cuadro donde se aloja el medidor o en la tubería que se encuentra en la vía pública, retire el engomado, rompa el sello o abra la válvula del lugar donde se ejecutó la restricción o suspensión, se le aplicará una multa de \$7,526.95 a \$348,251.79. Para imponer la multa, se tomará en consideración el tipo de usuario y la reincidencia en la conducta, y
+X. Al usuario que se reconecte al servicio hidráulico y se encuentre éste restringido o suspendido, ya sea en el cuadro donde se aloja el medidor o en la tubería que se encuentra en la vía pública, retire el engomado, rompa el sello o abra la válvula del lugar donde se ejecutó la restricción o suspensión, se le aplicará una multa de \$7,526.95 a \$348,251.79. Para imponer la multa, se tomará en consideración el tipo de usuario y la reincidencia en la conducta, y
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2017*
 
-A quienes desperdicien el agua tratándose de uso doméstico de 400 a 700 veces el valor diario de la Unidad de Medida y Actualización vigente y en uso no doméstico de 2250 a 4500 veces el valor diario de la Unidad de Medida y Actualización vigente, la multa se aplicará previa verificación y levantamiento del acta correspondiente, en el recibo de pago de los derechos por el suministro de agua del bimestre inmediato.
+XI. A quienes desperdicien el agua tratándose de uso doméstico de 400 a 700 veces el valor diario de la Unidad de Medida y Actualización vigente y en uso no doméstico de 2250 a 4500 veces el valor diario de la Unidad de Medida y Actualización vigente, la multa se aplicará previa verificación y levantamiento del acta correspondiente, en el recibo de pago de los derechos por el suministro de agua del bimestre inmediato.
 
 ###### Artículo 481.
 
@@ -14039,17 +14039,17 @@ Cuando se deje sin efectos una notificación practicada ilegalmente, ya sea por 
 
 A quien cometa las infracciones que a continuación se señalan, relacionadas con las facultades de comprobación, se le impondrá una multa de \$20,016.00 a \$40,025.00.
 
-Oponerse a que se practique la visita en el domicilio fiscal;
+I. Oponerse a que se practique la visita en el domicilio fiscal;
 
 *ADICIONADA, G.O. 22 DE DICIEMBRE DE 2014*
 
-Oponerse a que se practique la visita de inspección o verificación a que se refiere el artículo 94 de este Código;
+II. Oponerse a que se practique la visita de inspección o verificación a que se refiere el artículo 94 de este Código;
 
-No suministrar los datos e informes que legalmente exijan las autoridades fiscales; no proporcionar la contabilidad o parte de ella y, en general, los elementos que se requieran para comprobar el cumplimiento de obligaciones propias o de terceros;
+III. No suministrar los datos e informes que legalmente exijan las autoridades fiscales; no proporcionar la contabilidad o parte de ella y, en general, los elementos que se requieran para comprobar el cumplimiento de obligaciones propias o de terceros;
 
-No conservar la contabilidad o parte de ella, así como la correspondencia que los visitadores les dejen en depósito, y
+IV. No conservar la contabilidad o parte de ella, así como la correspondencia que los visitadores les dejen en depósito, y
 
-Proporcionar a las autoridades fiscalizadoras documentación falsa o indebida en la que conste el cumplimiento de obligaciones fiscales.
+V. Proporcionar a las autoridades fiscalizadoras documentación falsa o indebida en la que conste el cumplimiento de obligaciones fiscales.
 
 #### Capítulo VII · Del Destino de las Sanciones Fiscales
 
@@ -14183,29 +14183,29 @@ Se impondrá sanción de dos a nueve años de prisión al servidor público que,
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Ordene o efectúe el asiento de datos falsos en la contabilidad gubernamental de la dependencia, órgano desconcentrado, Alcaldía o entidad, en la que preste sus servicios;
+I. Ordene o efectúe el asiento de datos falsos en la contabilidad gubernamental de la dependencia, órgano desconcentrado, Alcaldía o entidad, en la que preste sus servicios;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2018*
 
-Omita registrar, en los términos de las disposiciones aplicables, las operaciones y registros en la contabilidad gubernamental de la dependencia, órgano desconcentrado, Alcaldía o entidad, en la que preste sus servicios o mediante maniobras altere o elimine los registros para ocultar la verdadera naturaleza de las operaciones realizadas, afectando la composición de activos, pasivos, cuentas contingentes, resultados o base de datos fiscales;
+II. Omita registrar, en los términos de las disposiciones aplicables, las operaciones y registros en la contabilidad gubernamental de la dependencia, órgano desconcentrado, Alcaldía o entidad, en la que preste sus servicios o mediante maniobras altere o elimine los registros para ocultar la verdadera naturaleza de las operaciones realizadas, afectando la composición de activos, pasivos, cuentas contingentes, resultados o base de datos fiscales;
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Falsifique o altere documentos fiscales o cualquier otro medio de control fiscal que expida o use la Secretaría o simule actos propios de su función o a sabiendas realice operaciones, actos, contratos u otras actividades que resulten en perjuicio de la Hacienda Pública de la Ciudad de México;
+III. Falsifique o altere documentos fiscales o cualquier otro medio de control fiscal que expida o use la Secretaría o simule actos propios de su función o a sabiendas realice operaciones, actos, contratos u otras actividades que resulten en perjuicio de la Hacienda Pública de la Ciudad de México;
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2010*
 
-Ordene o practique visitas domiciliarias, requerimientos de pagos o embargos sin mandamiento escrito de autoridad fiscal competente, intimide, amenace o engañe al visitado para obtener beneficios personales;
+IV. Ordene o practique visitas domiciliarias, requerimientos de pagos o embargos sin mandamiento escrito de autoridad fiscal competente, intimide, amenace o engañe al visitado para obtener beneficios personales;
 
-Actúe con dolo en el desahogo e integración de los expedientes de las visitas domiciliarias, y/o en el levantamiento de las actas circunstanciadas con las cuales concluyó la visita domiciliaria;
+V. Actúe con dolo en el desahogo e integración de los expedientes de las visitas domiciliarias, y/o en el levantamiento de las actas circunstanciadas con las cuales concluyó la visita domiciliaria;
 
-Asesore o aconseje a los contribuyentes, un tercero interesado o a los representantes de éstos, con el propósito de que omitan total o parcialmente el pago de las contribuciones, aprovechamientos o productos, así como de los accesorios a que estén obligados, o bien, para que obtengan algún beneficio indebido;
+VI. Asesore o aconseje a los contribuyentes, un tercero interesado o a los representantes de éstos, con el propósito de que omitan total o parcialmente el pago de las contribuciones, aprovechamientos o productos, así como de los accesorios a que estén obligados, o bien, para que obtengan algún beneficio indebido;
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2010*
 
-Realice o colabore en la alteración o inscripción de cuentas, asientos o datos falsos en la contabilidad o en los documentos que se expidan o en los sistemas informáticos, o
+VII. Realice o colabore en la alteración o inscripción de cuentas, asientos o datos falsos en la contabilidad o en los documentos que se expidan o en los sistemas informáticos, o
 
-Otorgue cualquier identificación o documento en que se acredite como servidor público adscrito a una autoridad fiscal, a cualquier persona que realmente no desempeñe el empleo, cargo o comisión a que se haga referencia.
+VIII. Otorgue cualquier identificación o documento en que se acredite como servidor público adscrito a una autoridad fiscal, a cualquier persona que realmente no desempeñe el empleo, cargo o comisión a que se haga referencia.
 
 *ADICIONADO, G.O. 30 DE DICIEMBRE DE 2010*
 
@@ -14241,31 +14241,31 @@ El delito de defraudación fiscal y el delito de operaciones con recursos de pro
 
 Será sancionado con las mismas penas del delito de defraudación fiscal, quien dolosamente realice alguna de las siguientes conductas:
 
-Consigne en las declaraciones que presente para efectos fiscales valores inferiores a los que correspondan conforme a las disposiciones de este Código o erogaciones menores a las realmente realizadas;
+I. Consigne en las declaraciones que presente para efectos fiscales valores inferiores a los que correspondan conforme a las disposiciones de este Código o erogaciones menores a las realmente realizadas;
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2011*
 
-Omita enterar a las autoridades fiscales, dentro del plazo que este Código establezca, las cantidades que por concepto de contribuciones o aprovechamientos hubiera retenido o recaudado por sí o por interpósita persona;
+II. Omita enterar a las autoridades fiscales, dentro del plazo que este Código establezca, las cantidades que por concepto de contribuciones o aprovechamientos hubiera retenido o recaudado por sí o por interpósita persona;
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Se aproveche de algún beneficio otorgado por las autoridades de la Ciudad de México, sin tener derecho a ello;
+III. Se aproveche de algún beneficio otorgado por las autoridades de la Ciudad de México, sin tener derecho a ello;
 
-Reciba subsidios y les dé un uso o aplicación diferente a los fines para los cuales se otorgaron;
+IV. Reciba subsidios y les dé un uso o aplicación diferente a los fines para los cuales se otorgaron;
 
-Disponga de manera indebida para su propio beneficio o el de un tercero, de cheques o cantidades destinadas por los contribuyentes al pago de créditos fiscales;
-
-*REFORMADA, G. O. 31 DE DICIEMBRE DE 2013*
-
-Elabore avalúos vinculados con las contribuciones establecidas en este Código con datos apócrifos o altere la documentación sobre la que se basa el avalúo o no se ajusten a los procedimientos y lineamientos técnicos de valuación inmobiliaria;
+V. Disponga de manera indebida para su propio beneficio o el de un tercero, de cheques o cantidades destinadas por los contribuyentes al pago de créditos fiscales;
 
 *REFORMADA, G. O. 31 DE DICIEMBRE DE 2013*
 
-Presenten ante las autoridades fiscales avalúos vinculados con las contribuciones establecidas en este Código con datos apócrifos o alteren la documentación sobre la que se basa el avalúo, o
+VI. Elabore avalúos vinculados con las contribuciones establecidas en este Código con datos apócrifos o altere la documentación sobre la que se basa el avalúo o no se ajusten a los procedimientos y lineamientos técnicos de valuación inmobiliaria;
+
+*REFORMADA, G. O. 31 DE DICIEMBRE DE 2013*
+
+VII. Presenten ante las autoridades fiscales avalúos vinculados con las contribuciones establecidas en este Código con datos apócrifos o alteren la documentación sobre la que se basa el avalúo, o
 
 *ADICIONADA, G. O. 31 DE DICIEMBRE DE 2013*
 
-Omitir poner a la venta en taquilla al público en general, aquellos boletos con valor nominal, a que se refiere el artículo 141, fracción VIII, de este Código.
+VIII. Omitir poner a la venta en taquilla al público en general, aquellos boletos con valor nominal, a que se refiere el artículo 141, fracción VIII, de este Código.
 
 #### Capítulo IV · De los Delitos Relacionados con Inmuebles
 
@@ -14275,11 +14275,11 @@ Omitir poner a la venta en taquilla al público en general, aquellos boletos con
 
 Cometen el delito de defraudación fiscal en materia de contribuciones relacionadas con inmuebles, quienes dolosamente realicen alguna de las siguientes conductas:
 
-Declaren el impuesto a su cargo, en forma distinta a lo establecido por el artículo 127 de este Código;
+I. Declaren el impuesto a su cargo, en forma distinta a lo establecido por el artículo 127 de este Código;
 
-(DEROGADA, G.O. 30 DE DICIEMBRE DE 2010)
+II. (DEROGADA, G.O. 30 DE DICIEMBRE DE 2010)
 
-Omitan total o parcialmente el pago del Impuesto Predial, como consecuencia de la omisión o inexactitud en la manifestación de las características físicas de los inmuebles de su propiedad, el destino o uso de los mismos.
+III. Omitan total o parcialmente el pago del Impuesto Predial, como consecuencia de la omisión o inexactitud en la manifestación de las características físicas de los inmuebles de su propiedad, el destino o uso de los mismos.
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2017*
 
@@ -14297,27 +14297,27 @@ Cometen el delito de defraudación fiscal en materia de suministro de agua potab
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2010*
 
-Sin autorización de la autoridad competente o sin el pago de los derechos correspondientes, instalen u ordenen o consientan o se sorprenda en flagrancia instalando tomas de agua en inmuebles de su propiedad o posesión o aprovechen en su beneficio dichas tomas o derivaciones;
+I. Sin autorización de la autoridad competente o sin el pago de los derechos correspondientes, instalen u ordenen o consientan o se sorprenda en flagrancia instalando tomas de agua en inmuebles de su propiedad o posesión o aprovechen en su beneficio dichas tomas o derivaciones;
 
-Declaren dolosamente los derechos por el suministro, uso o aprovechamiento de agua a su cargo, bajo un régimen distinto al que corresponda en razón del uso del inmueble;
+II. Declaren dolosamente los derechos por el suministro, uso o aprovechamiento de agua a su cargo, bajo un régimen distinto al que corresponda en razón del uso del inmueble;
 
-Omitan dolosamente, el pago total o parcial de los citados derechos;
+III. Omitan dolosamente, el pago total o parcial de los citados derechos;
 
-Consignen en las declaraciones que presenten un volumen de agua inferior al realmente consumido;
+IV. Consignen en las declaraciones que presenten un volumen de agua inferior al realmente consumido;
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Alteren o destruyan dolosamente un medidor o sus aditamentos o lo retiren o sustituyan sin autorización de la autoridad competente; imposibiliten su funcionamiento o lectura o rompan los sellos correspondientes; destruyan o extraigan o compren o vendan material, así como tapas de accesorios de drenaje y agua potable de las instalaciones hidráulicas del Gobierno de la Ciudad de México;
+V. Alteren o destruyan dolosamente un medidor o sus aditamentos o lo retiren o sustituyan sin autorización de la autoridad competente; imposibiliten su funcionamiento o lectura o rompan los sellos correspondientes; destruyan o extraigan o compren o vendan material, así como tapas de accesorios de drenaje y agua potable de las instalaciones hidráulicas del Gobierno de la Ciudad de México;
 
 *REFORMADA, G.O. 22 DE DICIEMBRE DE 2014*
 
-Se reconecten al servicio de suministro de agua encontrándose suspendido o restringido éste, ya sea por el cuadro en donde se aloja el medidor o por la tubería que se encuentra en la vía pública, por cualquiera de las causas previstas en el artículo 177 de este Código;
+VI. Se reconecten al servicio de suministro de agua encontrándose suspendido o restringido éste, ya sea por el cuadro en donde se aloja el medidor o por la tubería que se encuentra en la vía pública, por cualquiera de las causas previstas en el artículo 177 de este Código;
 
 *ADICIONADA, G.O. 22 DE DICIEMBRE DE 2014*
 
-En el caso de uso no doméstico se reconecten a la red de drenaje por la tubería que se encuentre en la vía pública, encontrándose suspendido éste ya sea por banqueta o por arroyo, por cualquiera de las causas previstas en el artículo 177 de este Código, o
+VII. En el caso de uso no doméstico se reconecten a la red de drenaje por la tubería que se encuentre en la vía pública, encontrándose suspendido éste ya sea por banqueta o por arroyo, por cualquiera de las causas previstas en el artículo 177 de este Código, o
 
-Comercien sin contar con la autorización respectiva, con el agua provista por la autoridad competente, para usos no comerciales.
+VIII. Comercien sin contar con la autorización respectiva, con el agua provista por la autoridad competente, para usos no comerciales.
 
 *REFORMADO, G.O. 31 DE DICIEMBRE DE 2017*
 
@@ -14339,15 +14339,15 @@ Se impondrá sanción de tres meses a tres años de prisión a quien realice cua
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Omita solicitar su inscripción a los padrones de contribuyentes de la Ciudad de México, por más de un año contado a partir de la fecha en que debió hacerlo;
+I. Omita solicitar su inscripción a los padrones de contribuyentes de la Ciudad de México, por más de un año contado a partir de la fecha en que debió hacerlo;
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2010*
 
-No rinda los informes a que está obligado conforme a este Código, o lo haga con falsedad, o
+II. No rinda los informes a que está obligado conforme a este Código, o lo haga con falsedad, o
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2010*
 
-Desocupe el lugar donde se hubiera iniciado un procedimiento de comprobación o verificación, sin dar aviso a la autoridad fiscal encargada de llevarlo a cabo o después de la notificación de una orden de visita y antes de que transcurra un año contado a partir de dicha notificación, o bien después de que se le hubiese notificado un crédito fiscal y antes de que éste se haya garantizado o pagado o quedado sin efectos.
+III. Desocupe el lugar donde se hubiera iniciado un procedimiento de comprobación o verificación, sin dar aviso a la autoridad fiscal encargada de llevarlo a cabo o después de la notificación de una orden de visita y antes de que transcurra un año contado a partir de dicha notificación, o bien después de que se le hubiese notificado un crédito fiscal y antes de que éste se haya garantizado o pagado o quedado sin efectos.
 
 #### Capítulo VII · De los Delitos Cometidos por Depositarios e Interventores
 
@@ -14371,17 +14371,17 @@ Tratándose del ejecutado o tercero que no acredite legalmente el uso del inmueb
 
 Se impondrá de dos a nueve años de prisión a quien realice alguna de las siguientes conductas:
 
-Falsifique matrices, punzones, dados, clichés o negativos, que usa la Secretaría; o los utilice para imprimir, grabar o troquelar calcomanías, formas valoradas o numeradas, placas o tarjetones;
+I. Falsifique matrices, punzones, dados, clichés o negativos, que usa la Secretaría; o los utilice para imprimir, grabar o troquelar calcomanías, formas valoradas o numeradas, placas o tarjetones;
 
-Falsifique calcomanías, formas valoradas o numeradas, placas, tarjetones, órdenes de cobro o recibos de pago que usa la Secretaría;
+II. Falsifique calcomanías, formas valoradas o numeradas, placas, tarjetones, órdenes de cobro o recibos de pago que usa la Secretaría;
 
-Altere en su valor, en el año de emisión, en el resello, leyenda, tipo, a las calcomanías, permisos, autorizaciones, formas valoradas o numeradas, placas o tarjetones emitidos conforme a este Código, o
+III. Altere en su valor, en el año de emisión, en el resello, leyenda, tipo, a las calcomanías, permisos, autorizaciones, formas valoradas o numeradas, placas o tarjetones emitidos conforme a este Código, o
 
-Utilice máquinas registradoras de operación de caja, aparatos de control, marcas o sellos fiscales, que usa la Secretaría, para imprimir o asentar como ciertos hechos o actos falsos en documentos.
+IV. Utilice máquinas registradoras de operación de caja, aparatos de control, marcas o sellos fiscales, que usa la Secretaría, para imprimir o asentar como ciertos hechos o actos falsos en documentos.
 
 *ADICIONADA, G.O. 30 DE DICIEMBRE DE 2011*
 
-Omita expedir o entregar el boleto o comprobante de pago al usuario de productos o aprovechamientos de aplicación automática autorizados por la Secretaría, con la finalidad de evadir el entero del ingreso a la autoridad competente.
+V. Omita expedir o entregar el boleto o comprobante de pago al usuario de productos o aprovechamientos de aplicación automática autorizados por la Secretaría, con la finalidad de evadir el entero del ingreso a la autoridad competente.
 
 ###### Artículo 502.
 
@@ -14391,19 +14391,19 @@ Se impondrá sanción de dos a nueve años de prisión a quien realice alguna de
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Posea, venda, ponga en circulación, comercialice, use y/o reciba una forma valorada o numerada, calcomanía, orden de cobro, recibo de pago, placa, tarjetón o cualquier medio de control fiscal que expida o utilice la Secretaría, sea falsificado, o en su caso, lo adhiera a documentos, objetos o libros para acreditar el pago de alguna obligación fiscal a que tenga derecho recaudar la Hacienda Pública de la Ciudad de México;
+I. Posea, venda, ponga en circulación, comercialice, use y/o reciba una forma valorada o numerada, calcomanía, orden de cobro, recibo de pago, placa, tarjetón o cualquier medio de control fiscal que expida o utilice la Secretaría, sea falsificado, o en su caso, lo adhiera a documentos, objetos o libros para acreditar el pago de alguna obligación fiscal a que tenga derecho recaudar la Hacienda Pública de la Ciudad de México;
 
-Al pagar o acreditar el pago de alguna obligación fiscal prevista en este Código, utilice una forma valorada o numerada, calcomanía, orden de cobro, recibo de pago, una placa, tarjetón o cualquier otro medio de control fiscal, de que fue manufacturado con fragmentos, datos o recortes de otros o que sean falsos;
+II. Al pagar o acreditar el pago de alguna obligación fiscal prevista en este Código, utilice una forma valorada o numerada, calcomanía, orden de cobro, recibo de pago, una placa, tarjetón o cualquier otro medio de control fiscal, de que fue manufacturado con fragmentos, datos o recortes de otros o que sean falsos;
 
-Manufacture, venda o ponga en circulación o en alguna otra forma comercie con los objetos descritos en la fracción anterior;
+III. Manufacture, venda o ponga en circulación o en alguna otra forma comercie con los objetos descritos en la fracción anterior;
 
-Dolosamente altere o destruya las máquinas registradoras de operación de caja, aparatos de control, marcas o sellos fiscales, que usa la Secretaría;
+IV. Dolosamente altere o destruya las máquinas registradoras de operación de caja, aparatos de control, marcas o sellos fiscales, que usa la Secretaría;
 
-Tenga en su poder sin haberlos adquirido legalmente, marbetes, calcomanías, formas fiscales con sellos o marcas oficiales, máquinas registradoras de operación de caja, aparatos de control, marcas o sellos fiscales, que usa la Secretaría, o los enajene directa o indirectamente sin estar autorizado para ello, o
+V. Tenga en su poder sin haberlos adquirido legalmente, marbetes, calcomanías, formas fiscales con sellos o marcas oficiales, máquinas registradoras de operación de caja, aparatos de control, marcas o sellos fiscales, que usa la Secretaría, o los enajene directa o indirectamente sin estar autorizado para ello, o
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2016*
 
-Altere, destruya o asiente datos falsos en la contabilidad, documentos o sistemas informáticos o cualquier otro medio electrónico que la Secretaría utilice o autorice para recaudar, cobrar o administrar las contribuciones, aprovechamientos, productos y demás ingresos a que tenga derecho a recaudar la Ciudad de México en los términos de la normatividad aplicable.
+VI. Altere, destruya o asiente datos falsos en la contabilidad, documentos o sistemas informáticos o cualquier otro medio electrónico que la Secretaría utilice o autorice para recaudar, cobrar o administrar las contribuciones, aprovechamientos, productos y demás ingresos a que tenga derecho a recaudar la Ciudad de México en los términos de la normatividad aplicable.
 
 #### Capítulo IX · De los Delitos de Asociación Delictuosa en Materia Fiscal
 
@@ -14523,13 +14523,13 @@ Para los efectos de emisión de valores unitarios del suelo, construcciones adhe
 
 DEFINICIONES
 
-REGION: Es una circunscripción convencional del territorio del Distrito Federal determinada con fines de control catastral de los inmuebles, representada con los tres primeros dígitos del número de cuenta catastral asignado por la autoridad fiscal.
+I. REGION: Es una circunscripción convencional del territorio del Distrito Federal determinada con fines de control catastral de los inmuebles, representada con los tres primeros dígitos del número de cuenta catastral asignado por la autoridad fiscal.
 
-MANZANA: Es una parte de una región que regularmente está delimitada por tres o más calles o límites semejantes, representada por los tres siguientes dígitos del mencionado número de cuenta, la que tiene otros dos que representan el lote, que es el número asignado a cada uno de los inmuebles que integran en conjunto una manzana, y tres dígitos más en el caso de condominios, para identificar a cada una de las localidades de un condominio construido en un lote.
+II. MANZANA: Es una parte de una región que regularmente está delimitada por tres o más calles o límites semejantes, representada por los tres siguientes dígitos del mencionado número de cuenta, la que tiene otros dos que representan el lote, que es el número asignado a cada uno de los inmuebles que integran en conjunto una manzana, y tres dígitos más en el caso de condominios, para identificar a cada una de las localidades de un condominio construido en un lote.
 
-COLONIA CATASTRAL: Es una porción determinada de territorio continuo del Distrito Federal que comprende grupos de manzanas o lotes, la cual tiene asignado un valor unitario de suelo, expresado en pesos por metro cuadrado, en atención a la homogeneidad observable en cuanto a características, exclusividad y valor comercial. Existen tres tipos de colonia catastral: Área de valor, Enclave de valor y Corredor de valor.
+III. COLONIA CATASTRAL: Es una porción determinada de territorio continuo del Distrito Federal que comprende grupos de manzanas o lotes, la cual tiene asignado un valor unitario de suelo, expresado en pesos por metro cuadrado, en atención a la homogeneidad observable en cuanto a características, exclusividad y valor comercial. Existen tres tipos de colonia catastral: Área de valor, Enclave de valor y Corredor de valor.
 
-Colonia catastral tipo área de valor: Grupo de manzanas con características similares en infraestructura, equipamiento urbano, tipo de inmuebles y dinámica inmobiliaria.
+a). Colonia catastral tipo área de valor: Grupo de manzanas con características similares en infraestructura, equipamiento urbano, tipo de inmuebles y dinámica inmobiliaria.
 
 Cada área está identificada con la letra A, seguida de seis dígitos, correspondiendo los dos primeros a la delegación respectiva, los tres siguientes a un número progresivo y el último a un dígito clasificador de la colonia catastral.
 
@@ -14555,7 +14555,7 @@ Dicha clasificación es la siguiente:
 
 9: Colonia catastral que corresponde a áreas ubicadas en el suelo de conservación, con usos agrícola, forestal, pecuario, de reserva ecológica y/o explotación minera entre otros, con nulos o escasos servicios y equipamiento urbano distante.
 
-Colonia catastral tipo enclave de valor: Porción de manzanas o conjunto de lotes de edificaciones de uso habitacional, que cualitativamente se diferencian plenamente del resto de lotes o manzanas del área en que se ubica en razón de que, no obstante que comparten una infraestructura y equipamiento urbanos generales con las mencionadas áreas, cuentan con características internas que originan que tengan un mayor valor unitario de suelo que el promedio del área, como son la ubicación en áreas perfectamente delimitadas, el acceso restringido a su interior, que cuentan con vigilancia privada, mantenimiento privado de áreas comunes, vialidades internas y alumbrado público y/o privado.
+b). Colonia catastral tipo enclave de valor: Porción de manzanas o conjunto de lotes de edificaciones de uso habitacional, que cualitativamente se diferencian plenamente del resto de lotes o manzanas del área en que se ubica en razón de que, no obstante que comparten una infraestructura y equipamiento urbanos generales con las mencionadas áreas, cuentan con características internas que originan que tengan un mayor valor unitario de suelo que el promedio del área, como son la ubicación en áreas perfectamente delimitadas, el acceso restringido a su interior, que cuentan con vigilancia privada, mantenimiento privado de áreas comunes, vialidades internas y alumbrado público y/o privado.
 
 El valor por metro cuadrado de suelo del enclave se encuentra contenido en el presente Código Fiscal.
 
@@ -14563,15 +14563,15 @@ Cada enclave de valor está identificada con la letra E, seguida de dos dígitos
 
 Quedan exceptuados como colonia catastral tipo enclave de valor, los inmuebles donde se ubiquen viviendas de interés social y/o popular.
 
-Colonia catastral tipo corredor de valor: Conjunto de inmuebles colindantes con una vialidad pública del Distrito Federal que por su mayor actividad económica repercute en un mayor valor comercial del suelo respecto del predominante de la zona, independientemente de su acceso o entrada principal de los inmuebles. El valor por metro cuadrado del suelo del corredor de valor se encuentra contenido en el presente Código Fiscal.
+c). Colonia catastral tipo corredor de valor: Conjunto de inmuebles colindantes con una vialidad pública del Distrito Federal que por su mayor actividad económica repercute en un mayor valor comercial del suelo respecto del predominante de la zona, independientemente de su acceso o entrada principal de los inmuebles. El valor por metro cuadrado del suelo del corredor de valor se encuentra contenido en el presente Código Fiscal.
 
 Cuando un inmueble colinde con más de una vialidad pública considerada como corredor de valor, en términos del párrafo anterior, el valor por metro cuadrado del suelo a aplicar será el valor del corredor de valor que resulte más alto.
 
 Cada corredor está identificado con la letra "C", seguida de dos dígitos, que corresponden a la delegación, y una literal progresiva.
 
-TIPO: Corresponde a la clasificación de las construcciones, considerando el uso al que se les dedica y el rango de niveles de la construcción, de acuerdo con lo siguiente:
+IV. TIPO: Corresponde a la clasificación de las construcciones, considerando el uso al que se les dedica y el rango de niveles de la construcción, de acuerdo con lo siguiente:
 
-Uso: Corresponde al aprovechamiento genérico que tiene el inmueble y se clasifica en habitacional y no habitacional.
+a). Uso: Corresponde al aprovechamiento genérico que tiene el inmueble y se clasifica en habitacional y no habitacional.
 
 (H). Habitacional.- Se refiere a las edificaciones en donde residen individual o colectivamente las personas o familias y comprende todo tipo de vivienda, a la que se incluyen los cuartos de servicio, patios, andadores, estacionamientos, cocheras y todas las porciones de construcción asociadas a dichas edificaciones. También se incluyen orfanatos, asilos, casas cuna, conventos y similares.
 
@@ -14583,7 +14583,7 @@ En caso de inmuebles de uso habitacional sujetos al régimen de propiedad en con
 
 (NH). No Habitacional.- Se refiere a todo inmueble que no se ubique en el supuesto anterior y que para efectos de determinar su tipo se divide en:
 
-1.- Construcciones que cuentan con cubiertas o techos (completos o semicompletos).
+a). 1.- Construcciones que cuentan con cubiertas o techos (completos o semicompletos).
 
 L: Hotel. D: Deporte. C: Comercio. O: Oficina. S: Salud. Q: Cultura. E: Educación. A: Abasto. I: Industria. K: Comunicaciones.
 
@@ -14607,27 +14607,27 @@ L: Hotel. D: Deporte. C: Comercio. O: Oficina. S: Salud. Q: Cultura. E: Educaci�
 
 (K) Comunicaciones.- Se refiere a las edificaciones o instalaciones destinadas a transmitir o difundir información, hacia o entre las personas, incluye las edificaciones o instalaciones destinadas al traslado de personas o bienes, así como a los espacios reservados para el resguardo y servicio de vehículos y similares, tales como: correos, telégrafos, teléfonos, estaciones de radio, televisión, y similares, terminales de autobuses urbanos, taxis, peseros, terminales y estaciones de autobuses foráneos y de carga, estacionamientos cubiertos, ya sean públicos o privados, encierros e instalaciones de mantenimiento de vehículos, terminales aéreas, helipuertos, estaciones de ferrocarril, embarcaderos, muelles y demás edificios destinados a la actividad del transporte.
 
-2.- Construcciones que no poseen cubiertas o techos: PE: Estacionamientos, patios y plazuelas. PC: Canchas deportivas.
+a). 2.- Construcciones que no poseen cubiertas o techos: PE: Estacionamientos, patios y plazuelas. PC: Canchas deportivas.
 
 J: Jardines, P: Panteones. Se refieren a construcciones habilitadas directamente sobre el terreno o sobre estructuras y que conforman pavimentos o áreas verdes para los usos señalados.
 
-3.- Inmueble sin construcciones (W), aquél que no tenga construcciones permanentes o que teniéndolas su superficie, sea inferior a un 10% a la del terreno, a excepción de:
+a). 3.- Inmueble sin construcciones (W), aquél que no tenga construcciones permanentes o que teniéndolas su superficie, sea inferior a un 10% a la del terreno, a excepción de:
 
-Los inmuebles que se ubiquen en zonas primarias designadas para la protección o conservación ecológica, y en las zonas secundarias denominadas áreas verdes y espacios abiertos, de acuerdo con la zonificación establecida en los Programas Delegacionales o Parciales del Distrito Federal. Si un predio no se encuentra en su totalidad en dichas zonas, únicamente se aplicará la reducción a la superficie afectada a que se refieren los numerales 1 y 2 de la fracción III, del artículo 130 de este Código;
+a) Los inmuebles que se ubiquen en zonas primarias designadas para la protección o conservación ecológica, y en las zonas secundarias denominadas áreas verdes y espacios abiertos, de acuerdo con la zonificación establecida en los Programas Delegacionales o Parciales del Distrito Federal. Si un predio no se encuentra en su totalidad en dichas zonas, únicamente se aplicará la reducción a la superficie afectada a que se refieren los numerales 1 y 2 de la fracción III, del artículo 130 de este Código;
 
-Los inmuebles que pertenezcan a instituciones educativas, culturales o de asistencia privada;
+b) Los inmuebles que pertenezcan a instituciones educativas, culturales o de asistencia privada;
 
-Los campos deportivos o recreativos acondicionados y funcionando como tales;
+c) Los campos deportivos o recreativos acondicionados y funcionando como tales;
 
-Los estacionamientos públicos debidamente autorizados y en operación;
+d) Los estacionamientos públicos debidamente autorizados y en operación;
 
-Los inmuebles cuya construcción sea inferior a un 10% de la superficie del terreno y que sea utilizado exclusivamente como casa-habitación por el contribuyente y;
+e) Los inmuebles cuya construcción sea inferior a un 10% de la superficie del terreno y que sea utilizado exclusivamente como casa-habitación por el contribuyente y;
 
-Otros inmuebles que sean efectivamente utilizados conforme a la autorización que hubiese otorgado la autoridad competente, misma que deberá ser renovada para presentarse ante la autoridad por ejercicio fiscal.
+f) Otros inmuebles que sean efectivamente utilizados conforme a la autorización que hubiese otorgado la autoridad competente, misma que deberá ser renovada para presentarse ante la autoridad por ejercicio fiscal.
 
 (M). Mixto.- Cuando el inmueble se destine conjuntamente a uso habitacional y no habitacional o cuando tenga dos o más usos no habitacionales. No se considerará, para el caso habitacional, un uso mixto cuando se trate de una casa habitación que cuente con patios, jardines o estacionamientos descubiertos, siempre y cuando las áreas de estos usos no participen de actividades lucrativas para el propietario.
 
-Rango de niveles: Corresponde al número de plantas cubiertas y descubiertas de la construcción a partir del primer nivel utilizable o edificado en el predio en que se ubique.
+b). Rango de niveles: Corresponde al número de plantas cubiertas y descubiertas de la construcción a partir del primer nivel utilizable o edificado en el predio en que se ubique.
 
 En los casos que en una cuenta catastral se encuentren varios cuerpos de edificios claramente separados, el valor total de la construcción se obtendrá de la suma del valor de cada uno de ellos, los cuales se calcularán en forma independiente.
 
@@ -14655,7 +14655,7 @@ RU Se aplica a edificaciones sin una clara
 
 Rango Único distinción de niveles tales como naves industriales, bodegas galerones, centros comerciales, restaurantes y estructuras semejantes que excedan una altura de 15.00 metros.
 
-CLASE: Es el grupo al que pertenece una construcción de acuerdo con las características propias de sus espacios, servicios, estructuras y acabados, la cual tiene asignado un valor unitario de construcción.
+V. CLASE: Es el grupo al que pertenece una construcción de acuerdo con las características propias de sus espacios, servicios, estructuras y acabados, la cual tiene asignado un valor unitario de construcción.
 
 Para determinar la clase de construcción a que pertenece cada edificación, se procederá conforme a lo siguiente:
 
@@ -14673,7 +14673,7 @@ Hecho lo anterior, los puntos se anotarán en el reglón denominado "Puntos Eleg
 
 Finalmente, el total de puntos se ubicará dentro de algún rango de la "Tabla de Puntos", determinándose de esa manera la clase a la cuál pertenece la construcción del inmueble.
 
-HABITACIONAL
+a). HABITACIONAL
 
 En el caso de que el uso genérico del inmueble sea habitacional, se identifican las características de la construcción en la "Matriz de Características" para determinar clases de construcción de Uso: Habitacional y se utilizan los puntos aplicables en la "Matriz de Puntos" para determinar clases de construcción de Uso: Habitacional, conforme al procedimiento señalado en esta fracción.
 
@@ -14699,7 +14699,7 @@ HABITACIONAL
 
 ANEXO 1-A
 
-NO HABITACIONAL
+b). NO HABITACIONAL
 
 Cuando un inmueble construido originalmente para uso habitacional se destine a Oficina, Hotel, Comercio, Salud, Educación y/o Comunicaciones, se identifican las características de la construcción en la "Matriz de Características" para determinar clases de construcción de Uso: No Habitacional (Casa habitación adaptada para oficina, hotel, comercio, salud, educación y/o comunicaciones) conforme al procedimiento señalado en esta fracción.
 
@@ -15015,7 +15015,7 @@ Maderas Finas: Fresno, Roble, Cedro, Bambú.
 
 N. DE E. VÉASE ANEXOS EN LA G.O. DE 29 DE DICIEMBRE DE 2009, PÁGINAS DE LA 223 A LA 232.
 
-AVALÚO: Es el dictamen técnico practicado por persona autorizada o registrada ante la autoridad fiscal, que permite determinar el valor de mercado de un bien inmueble, con base en su uso, características físicas, además de las características urbanas de la zona donde se ubica, así como en la investigación, análisis y ponderación del mercado inmobiliario, contenido en un documento que reúna los requisitos de forma y contenido establecidos en el Manual de Procedimientos y Lineamientos Técnicos de Valuación Inmobiliaria, así como de autorización y Registro de Personas para Practicar Avalúos.
+VI. AVALÚO: Es el dictamen técnico practicado por persona autorizada o registrada ante la autoridad fiscal, que permite determinar el valor de mercado de un bien inmueble, con base en su uso, características físicas, además de las características urbanas de la zona donde se ubica, así como en la investigación, análisis y ponderación del mercado inmobiliario, contenido en un documento que reúna los requisitos de forma y contenido establecidos en el Manual de Procedimientos y Lineamientos Técnicos de Valuación Inmobiliaria, así como de autorización y Registro de Personas para Practicar Avalúos.
 
 NORMAS DE APLICACIÓN
 
@@ -15061,19 +15061,19 @@ PRIMERO.- Para los efectos de dar a conocer el nivel de desarrollo al que perten
 
 DEFINICIONES
 
-ÍNDICE DE DESARROLLO. (ID) Construcción estadística que mediante variables de tipo socioeconómico derivadas de información oficial, permite diferenciar territorialmente a la población del Distrito Federal de acuerdo a su nivel de desarrollo económico, agregando la información a nivel manzana. Las manzanas, en su conjunto, son clasificadas en cuatro distintos tipos: popular, medio, bajo, alto; de acuerdo al valor que para cada una de ellas arroja este índice.
+I. ÍNDICE DE DESARROLLO. (ID) Construcción estadística que mediante variables de tipo socioeconómico derivadas de información oficial, permite diferenciar territorialmente a la población del Distrito Federal de acuerdo a su nivel de desarrollo económico, agregando la información a nivel manzana. Las manzanas, en su conjunto, son clasificadas en cuatro distintos tipos: popular, medio, bajo, alto; de acuerdo al valor que para cada una de ellas arroja este índice.
 
-REGIÓN. Circunscripción convencional del territorio del Distrito Federal determinada con fines de control catastral de los inmuebles, representada por los tres primeros dígitos del número de cuenta catastral asignado por la autoridad fiscal.
+II. REGIÓN. Circunscripción convencional del territorio del Distrito Federal determinada con fines de control catastral de los inmuebles, representada por los tres primeros dígitos del número de cuenta catastral asignado por la autoridad fiscal.
 
-MANZANA. Es un segmento de la región que regularmente está delimitada por tres o más calles o límites semejantes, representada por los tres siguientes dígitos del mencionado número de cuenta catastral.
+III. MANZANA. Es un segmento de la región que regularmente está delimitada por tres o más calles o límites semejantes, representada por los tres siguientes dígitos del mencionado número de cuenta catastral.
 
-MANZANA CON ID POPULAR. Clasificación que engloba a las manzanas que guardan características socioeconómicas similares y que se tipifican por tener los niveles de desarrollo más bajos de la Ciudad. En esta categoría se agrupa, además, las manzana que se encuentran dentro de la zona rural del Distrito Federal.
+IV. MANZANA CON ID POPULAR. Clasificación que engloba a las manzanas que guardan características socioeconómicas similares y que se tipifican por tener los niveles de desarrollo más bajos de la Ciudad. En esta categoría se agrupa, además, las manzana que se encuentran dentro de la zona rural del Distrito Federal.
 
-MANZANA CON ID BAJO. Clasificación que engloba a las manzanas que guardan características socioeconómicas similares y que se tipifican por tener niveles de desarrollo bajo de la Ciudad.
+V. MANZANA CON ID BAJO. Clasificación que engloba a las manzanas que guardan características socioeconómicas similares y que se tipifican por tener niveles de desarrollo bajo de la Ciudad.
 
-MANZANA CON ID MEDIO. Clasificación que engloba a las manzanas que guardan características socioeconómicas similares y que se tipifican por tener niveles de desarrollo medio de la Ciudad.
+VI. MANZANA CON ID MEDIO. Clasificación que engloba a las manzanas que guardan características socioeconómicas similares y que se tipifican por tener niveles de desarrollo medio de la Ciudad.
 
-MANZANA CON ID ALTO. Clasificación que engloba a las manzanas que guardan características socioeconómicas similares y que se tipifican por tener niveles los más altos niveles de desarrollo de la Ciudad.
+VII. MANZANA CON ID ALTO. Clasificación que engloba a las manzanas que guardan características socioeconómicas similares y que se tipifican por tener niveles los más altos niveles de desarrollo de la Ciudad.
 
 NORMAS DE APLICACIÓN
 
@@ -15345,33 +15345,33 @@ El pago de derechos con descuento anteriormente descrito, se realizará mediante
 
 Para acceder a los beneficios anteriores, se requerirá:
 
-Para la solicitud por primera vez de Conexión:
+I. Para la solicitud por primera vez de Conexión:
 
-Solicitar por escrito ante el Sistema de Aguas de la Ciudad de México o la Delegación correspondiente, la Conexión de toma domiciliaria e instalación de medidor.
+a) Solicitar por escrito ante el Sistema de Aguas de la Ciudad de México o la Delegación correspondiente, la Conexión de toma domiciliaria e instalación de medidor.
 
-Comprobante de haber cubierto la primera parcialidad del monto establecido para su instalación ante la Tesorería del Distrito Federal, tomando en consideración el descuento manifestado en este artículo transitorio a lo establecido en el artículo 181, apartado A, numeral I, inciso a) y numeral III inciso a).
+b) Comprobante de haber cubierto la primera parcialidad del monto establecido para su instalación ante la Tesorería del Distrito Federal, tomando en consideración el descuento manifestado en este artículo transitorio a lo establecido en el artículo 181, apartado A, numeral I, inciso a) y numeral III inciso a).
 
-Copia simple de escritura del predio donde resida o copia de boleta predial.
+c) Copia simple de escritura del predio donde resida o copia de boleta predial.
 
-Para solicitud de Individualización de Cuenta:
+II. Para solicitud de Individualización de Cuenta:
 
-Solicitar por escrito ante el Sistema de Aguas de la Ciudad de México o la Delegación correspondiente la Individualización de la Cuenta.
+a) Solicitar por escrito ante el Sistema de Aguas de la Ciudad de México o la Delegación correspondiente la Individualización de la Cuenta.
 
-Identificación Oficial del Propietario de la Cuenta existente.
+b) Identificación Oficial del Propietario de la Cuenta existente.
 
-Boleta de Agua del año en curso pagada.
+c) Boleta de Agua del año en curso pagada.
 
-Boleta Predial del año en curso.
+d) Boleta Predial del año en curso.
 
-Carta de conformidad de los co-propietarios.
+e) Carta de conformidad de los co-propietarios.
 
-Para la solicitud de instalación de medidor:
+III. Para la solicitud de instalación de medidor:
 
-Solicitar por escrito ante el Sistema de Aguas de la Ciudad de México o la Delegación correspondiente la instalación del medidor.
+a) Solicitar por escrito ante el Sistema de Aguas de la Ciudad de México o la Delegación correspondiente la instalación del medidor.
 
-Identificación Oficial del solicitante.
+b) Identificación Oficial del solicitante.
 
-Comprobante de solicitud de Individualización de Cuenta.
+c) Comprobante de solicitud de Individualización de Cuenta.
 
 El monto de los derechos a que se refiere este artículo deberá incluir los materiales, mano de obra directa y el valor del medidor de agua.
 
@@ -15389,15 +15389,15 @@ Para iniciar dicho trámite, será necesario cubrir la primer parcialidad del mo
 
 El pago de derechos con descuento anteriormente descrito, se realizará mediante cuatro pagos parciales, los cuales serán exhibidos ante la autoridad delegacional correspondiente.
 
-Para la solicitud de conexión o reconstrucción de descarga domiciliaria se requerirá:
+I. Para la solicitud de conexión o reconstrucción de descarga domiciliaria se requerirá:
 
-Solicitar por escrito ante la Delegación correspondiente la conexión o reconstrucción de descarga domiciliaria.
+a) Solicitar por escrito ante la Delegación correspondiente la conexión o reconstrucción de descarga domiciliaria.
 
-Identificación Oficial vigente del solicitante.
+b) Identificación Oficial vigente del solicitante.
 
-Copia de la Boleta Predial.
+c) Copia de la Boleta Predial.
 
-Comprobante del pago de la primera parcialidad del costo de la conexión.
+d) Comprobante del pago de la primera parcialidad del costo de la conexión.
 
 **Artículo VIGÉSIMO.**
 
@@ -15405,11 +15405,11 @@ CUARTO.- Aquel contribuyente de uso doméstico o mixto y con medidor instalado q
 
 El Sistema de Aguas de la Ciudad de México, deberá realizar, dentro de los cinco días hábiles posteriores en que se reciba la petición, una visita de inspección para determinar la existencia o no de la fuga. Una vez identificada y reparada que sea la misma por parte del contribuyente, éste procederá a solicitar a la misma autoridad la condonación parcial del monto de la fuga, que será aplicable para el bimestre en que se haya reportado o se reporte la misma, así como a los dos bimestres inmediatos anteriores siempre y cuando sean del presente ejercicio fiscal en los porcentajes que a continuación se indican:
 
-Bimestre en que se reporte: 75%
+a) Bimestre en que se reporte: 75%
 
-Primer bimestre anterior al reporte: 55%
+b) Primer bimestre anterior al reporte: 55%
 
-Segundo bimestre anterior al reporte: 35%
+c) Segundo bimestre anterior al reporte: 35%
 
 Si de la visita realizada por la autoridad no se desprende la existencia de fuga alguna no habrá derecho a la condonación prevista. La Procuraduría Fiscal será la encargada de la emisión de los lineamientos pertinentes.
 
@@ -15447,9 +15447,9 @@ El presente decreto entrará en vigor al día siguiente de su publicación en la
 
 La autoridad fiscal implementará durante el ejercicio fiscal 2011, mecanismos administrativos para disminuir créditos fiscales derivados de derechos por el suministro de agua e impuesto predial, en términos de lo dispuesto en el artículo 106 de este Código, en los siguientes casos:
 
-Tratándose de personas físicas que tengan créditos fiscales derivados de derechos por el suministro de agua e impuesto predial en inmuebles de uso habitacional, determinados por la autoridad fiscal menores a 400 días de salario mínimo general diario vigente en el Distrito Federal.
+a) Tratándose de personas físicas que tengan créditos fiscales derivados de derechos por el suministro de agua e impuesto predial en inmuebles de uso habitacional, determinados por la autoridad fiscal menores a 400 días de salario mínimo general diario vigente en el Distrito Federal.
 
-Tratándose de personas físicas que tengan créditos fiscales derivados de derechos por el suministro de agua cuyo uso sea doméstico y no doméstico simultáneamente, determinados por la autoridad fiscal menores a 1000 días de salario mínimo general diario vigente en el Distrito Federal.
+b) Tratándose de personas físicas que tengan créditos fiscales derivados de derechos por el suministro de agua cuyo uso sea doméstico y no doméstico simultáneamente, determinados por la autoridad fiscal menores a 1000 días de salario mínimo general diario vigente en el Distrito Federal.
 
 Con el objeto de evitar requerimientos que dilaten el procedimiento, la autoridad fiscal estará obligada a proporcionar el formato de solicitud correspondiente, mismo que será presentado en la Procuraduría Fiscal debidamente requisitado, adjuntando la boleta de agua y/o predial del domicilio respecto del cual se está solicitando la disminución, la copia simple de identificación oficial del promovente y estudio socioeconómico expedido por autoridad competente.
 
@@ -15483,13 +15483,13 @@ Tratándose de usuarios que deban regularizar el servicio de suministro de agua 
 
 Para los efectos de lo mencionado en el párrafo anterior, los interesados deberán presentar la siguiente documentación:
 
-Solicitud por escrito ante el Sistema de Aguas de la Ciudad de México;
+a) Solicitud por escrito ante el Sistema de Aguas de la Ciudad de México;
 
-Comprobante de domicilio (recibo ya sea de cobro por los servicios de energía eléctrica, teléfono o cualquier otro en el que conste la dirección del predio e interesado);
+b) Comprobante de domicilio (recibo ya sea de cobro por los servicios de energía eléctrica, teléfono o cualquier otro en el que conste la dirección del predio e interesado);
 
-Carta bajo protesta de decir verdad en la cual se manifieste su domicilio, firmada por dos testigos;
+c) Carta bajo protesta de decir verdad en la cual se manifieste su domicilio, firmada por dos testigos;
 
-Identificación oficial con fotografía, tanto del solicitante como de los dos testigos; y f (sic)) Croquis de localización del predio a beneficiar, con colindantes (en caso de ser necesario).
+d) Identificación oficial con fotografía, tanto del solicitante como de los dos testigos; y f (sic)) Croquis de localización del predio a beneficiar, con colindantes (en caso de ser necesario).
 
 Reunidos los requisitos anteriores, la autoridad deberá inscribir al solicitante en el Padrón de usuarios del suministro de agua potable, siempre y cuando el predio de que se trate tenga uso de suelo habitacional.
 
@@ -15563,13 +15563,13 @@ En caso de tener adeudos por este concepto, éstos le serán reducidos en un 100
 
 Durante el ejercicio fiscal 2011, el Sistema de Aguas realizará el ajuste correspondiente a fin de que los usuarios del servicio de suministro de agua con uso doméstico, doméstico y no doméstico simultáneamente paguen la cuota fija que les correspondía cubrir, eliminándose de su historial cualquier otro cobro, siempre y cuando se encuentren en los siguientes supuestos:
 
-Que su toma se encuentre en el dictamen técnico que cataloga el servicio en su colonia como irregular, emitido anualmente por el Sistema de Aguas de la Ciudad de México y publicado en la Gaceta Oficial del Distrito Federal;
+a. Que su toma se encuentre en el dictamen técnico que cataloga el servicio en su colonia como irregular, emitido anualmente por el Sistema de Aguas de la Ciudad de México y publicado en la Gaceta Oficial del Distrito Federal;
 
-Que en cualquiera de los ejercicios fiscales de 2006 a 2010, su boleta de cobro haya sido expedida bajo el sistema de emisión para servicio medido;
+b. Que en cualquiera de los ejercicios fiscales de 2006 a 2010, su boleta de cobro haya sido expedida bajo el sistema de emisión para servicio medido;
 
-Que su cobro sea superior a la cuota fija que le correspondía, y
+c. Que su cobro sea superior a la cuota fija que le correspondía, y
 
-Que hayan realizado pagos con fundamento en el artículo 47 del Código Fiscal y tengan créditos fiscales, multas, recargos y actualizaciones pendientes de cubrir, producto de esa facturación indebida;
+d. Que hayan realizado pagos con fundamento en el artículo 47 del Código Fiscal y tengan créditos fiscales, multas, recargos y actualizaciones pendientes de cubrir, producto de esa facturación indebida;
 
 Lo mismo aplicará para aquellos usuarios que no hayan hecho pago alguno; el Sistema de Aguas ajustará su crédito fiscal respecto a la cuota fija que debieron cubrir en su oportunidad. En este caso, sí generarán multas, recargos y actualizaciones, sólo respecto al monto de cuota fija que dejaron de enterar.
 
@@ -15691,33 +15691,33 @@ El pago de derechos con descuento anteriormente descrito, se realizará mediante
 
 Para acceder a los beneficios anteriores, se requerirá:
 
-Para la solicitud por primera vez de Conexión:
+I. Para la solicitud por primera vez de Conexión:
 
-Solicitar por escrito ante el Sistema de Aguas de la Ciudad de México o la Delegación correspondiente, la Conexión de toma domiciliaria e instalación de medidor.
+a) Solicitar por escrito ante el Sistema de Aguas de la Ciudad de México o la Delegación correspondiente, la Conexión de toma domiciliaria e instalación de medidor.
 
-Comprobante de haber cubierto la primera parcialidad del monto establecido para su instalación ante el Sistema de Aguas, tomando en consideración el descuento manifestado en este artículo transitorio a lo establecido en el artículo 181, apartado A, fracción I, inciso a) y fracción III inciso a).
+b) Comprobante de haber cubierto la primera parcialidad del monto establecido para su instalación ante el Sistema de Aguas, tomando en consideración el descuento manifestado en este artículo transitorio a lo establecido en el artículo 181, apartado A, fracción I, inciso a) y fracción III inciso a).
 
-Copia simple de escritura del predio donde resida o copia de boleta predial.
+c) Copia simple de escritura del predio donde resida o copia de boleta predial.
 
-Para solicitud de Individualización de Cuenta:
+II. Para solicitud de Individualización de Cuenta:
 
-Solicitar por escrito ante el Sistema de Aguas de la Ciudad de México o la Delegación correspondiente la Individualización de la Cuenta.
+a) Solicitar por escrito ante el Sistema de Aguas de la Ciudad de México o la Delegación correspondiente la Individualización de la Cuenta.
 
-Identificación oficial del propietario de la cuenta existente.
+b) Identificación oficial del propietario de la cuenta existente.
 
-Boleta de Agua del año en curso pagada.
+c) Boleta de Agua del año en curso pagada.
 
-Boleta Predial del año en curso.
+d) Boleta Predial del año en curso.
 
-Carta de conformidad de los co-propietarios.
+e) Carta de conformidad de los co-propietarios.
 
-Para la solicitud de instalación de medidor:
+III. Para la solicitud de instalación de medidor:
 
-Solicitar por escrito ante el Sistema de Aguas de la Ciudad de México o la Delegación correspondiente la instalación del medidor.
+a) Solicitar por escrito ante el Sistema de Aguas de la Ciudad de México o la Delegación correspondiente la instalación del medidor.
 
-Identificación oficial del solicitante.
+b) Identificación oficial del solicitante.
 
-Comprobante de solicitud de Individualización de Cuenta.
+c) Comprobante de solicitud de Individualización de Cuenta.
 
 El monto de los derechos a que se refiere este artículo deberá incluir los materiales, mano de obra directa y el valor del medidor de agua.
 
@@ -15727,13 +15727,13 @@ Para los efectos de emisión de valores unitarios del suelo, construcciones adhe
 
 D E F I N I C I O N E S
 
-REGION: Es una circunscripción convencional del territorio del Distrito Federal determinada con fines de control catastral de los inmuebles, representada con los tres primeros dígitos del número de cuenta catastral asignado por la autoridad fiscal.
+I. REGION: Es una circunscripción convencional del territorio del Distrito Federal determinada con fines de control catastral de los inmuebles, representada con los tres primeros dígitos del número de cuenta catastral asignado por la autoridad fiscal.
 
-MANZANA: Es una parte de una región que regularmente está delimitada por tres o más calles o límites semejantes, representada por los tres siguientes dígitos del mencionado número de cuenta, la que tiene otros dos que representan el lote, que es el número asignado a cada uno de los inmuebles que integran en conjunto una manzana, y tres dígitos más en el caso de condominios, para identificar a cada una de las localidades de un condominio construido en un lote.
+II. MANZANA: Es una parte de una región que regularmente está delimitada por tres o más calles o límites semejantes, representada por los tres siguientes dígitos del mencionado número de cuenta, la que tiene otros dos que representan el lote, que es el número asignado a cada uno de los inmuebles que integran en conjunto una manzana, y tres dígitos más en el caso de condominios, para identificar a cada una de las localidades de un condominio construido en un lote.
 
-COLONIA CATASTRAL: Es una porción determinada de territorio continuo del Distrito Federal que comprende grupos de manzanas o lotes, la cual tiene asignado un valor unitario de suelo, expresado en pesos por metro cuadrado, en atención a la homogeneidad observable en cuanto a características, exclusividad y valor comercial. Existen tres tipos de colonia catastral: Área de valor, Enclave de valor y Corredor de valor.
+III. COLONIA CATASTRAL: Es una porción determinada de territorio continuo del Distrito Federal que comprende grupos de manzanas o lotes, la cual tiene asignado un valor unitario de suelo, expresado en pesos por metro cuadrado, en atención a la homogeneidad observable en cuanto a características, exclusividad y valor comercial. Existen tres tipos de colonia catastral: Área de valor, Enclave de valor y Corredor de valor.
 
-Colonia catastral tipo área de valor: Grupo de manzanas con características similares en infraestructura, equipamiento urbano, tipo de inmuebles y dinámica inmobiliaria.
+a). Colonia catastral tipo área de valor: Grupo de manzanas con características similares en infraestructura, equipamiento urbano, tipo de inmuebles y dinámica inmobiliaria.
 
 Cada área está identificada con la letra A, seguida de seis dígitos, correspondiendo los dos primeros a la delegación respectiva, los tres siguientes a un número progresivo y el último a un dígito clasificador de la colonia catastral.
 
@@ -15759,7 +15759,7 @@ Dicha clasificación es la siguiente:
 
 9: Colonia catastral que corresponde a áreas ubicadas en el suelo de conservación, con usos agrícola, forestal, pecuario, de reserva ecológica y/o explotación minera entre otros, con nulos o escasos servicios y equipamiento urbano distante.
 
-Colonia catastral tipo enclave de valor: Porción de manzanas o conjunto de lotes de edificaciones de uso habitacional, que cualitativamente se diferencian plenamente del resto de lotes o manzanas del área en que se ubica en razón de que, no obstante que comparten una infraestructura y equipamiento urbanos generales con las mencionadas áreas, cuentan con características internas que originan que tengan un mayor valor unitario de suelo que el promedio del área, como son la ubicación en áreas perfectamente delimitadas, el acceso restringido a su interior, que cuentan con vigilancia privada, mantenimiento privado de áreas comunes, vialidades internas y alumbrado público y/o privado.
+b). Colonia catastral tipo enclave de valor: Porción de manzanas o conjunto de lotes de edificaciones de uso habitacional, que cualitativamente se diferencian plenamente del resto de lotes o manzanas del área en que se ubica en razón de que, no obstante que comparten una infraestructura y equipamiento urbanos generales con las mencionadas áreas, cuentan con características internas que originan que tengan un mayor valor unitario de suelo que el promedio del área, como son la ubicación en áreas perfectamente delimitadas, el acceso restringido a su interior, que cuentan con vigilancia privada, mantenimiento privado de áreas comunes, vialidades internas y alumbrado público y/o privado.
 
 El valor por metro cuadrado de suelo del enclave se encuentra contenido en el presente Código Fiscal.
 
@@ -15767,15 +15767,15 @@ Cada enclave de valor está identificada con la letra E, seguida de dos dígitos
 
 Quedan exceptuados como colonia catastral tipo enclave de valor, los inmuebles donde se ubiquen viviendas de interés social y/o popular.
 
-Colonia catastral tipo corredor de valor: Conjunto de inmuebles colindantes con una vialidad pública del Distrito Federal que por su mayor actividad económica repercute en un mayor valor comercial del suelo respecto del predominante de la zona, independientemente de su acceso o entrada principal de los inmuebles. El valor por metro cuadrado del suelo del corredor de valor se encuentra contenido en el presente Código Fiscal.
+c). Colonia catastral tipo corredor de valor: Conjunto de inmuebles colindantes con una vialidad pública del Distrito Federal que por su mayor actividad económica repercute en un mayor valor comercial del suelo respecto del predominante de la zona, independientemente de su acceso o entrada principal de los inmuebles. El valor por metro cuadrado del suelo del corredor de valor se encuentra contenido en el presente Código Fiscal.
 
 Cuando un inmueble colinde con más de una vialidad pública considerada como corredor de valor, en términos del párrafo anterior, el valor por metro cuadrado del suelo a aplicar será el valor del corredor de valor que resulte más alto.
 
 Cada corredor está identificado con la letra "C", seguida de dos dígitos, que corresponden a la delegación, y una literal progresiva.
 
-TIPO: Corresponde a la clasificación de las construcciones, considerando el uso al que se les dedica y el rango de niveles de la construcción, de acuerdo con lo siguiente:
+IV. TIPO: Corresponde a la clasificación de las construcciones, considerando el uso al que se les dedica y el rango de niveles de la construcción, de acuerdo con lo siguiente:
 
-Uso: Corresponde al aprovechamiento genérico que tiene el inmueble y se clasifica en habitacional y no habitacional.
+a). Uso: Corresponde al aprovechamiento genérico que tiene el inmueble y se clasifica en habitacional y no habitacional.
 
 (H). Habitacional.- Se refiere a las edificaciones en donde residen individual o colectivamente las personas o familias y comprende todo tipo de vivienda, a la que se incluyen los cuartos de servicio, patios, andadores, estacionamientos, cocheras y todas las porciones de construcción asociadas a dichas edificaciones. También se incluyen orfanatos, asilos, casas cuna, conventos y similares.
 
@@ -15787,7 +15787,7 @@ En caso de inmuebles de uso habitacional sujetos al régimen de propiedad en con
 
 (NH). No Habitacional.- Se refiere a todo inmueble que no se ubique en el supuesto anterior y que para efectos de determinar su tipo se divide en:
 
-1.- Construcciones que cuentan con cubiertas o techos (completos o semicompletos).
+a). 1.- Construcciones que cuentan con cubiertas o techos (completos o semicompletos).
 
 L: Hotel. D: Deporte. C: Comercio. O: Oficina. S: Salud. Q: Cultura. E: Educación. A: Abasto.
 
@@ -15817,25 +15817,25 @@ También incluye las instalaciones para el almacenamiento de maquinaria, materia
 
 (K) Comunicaciones.- Se refiere a las edificaciones o instalaciones destinadas a transmitir o difundir información, hacia o entre las personas, incluye las edificaciones o instalaciones destinadas al traslado de personas o bienes, así como a los espacios reservados para el resguardo y servicio de vehículos y similares, tales como: correos, telégrafos, teléfonos, estaciones de radio, televisión, y similares, terminales de autobuses urbanos, taxis, peseros, terminales y estaciones de autobuses foráneos y de carga, estacionamientos cubiertos, ya sean públicos o privados, encierros e instalaciones de mantenimiento de vehículos, terminales aéreas, helipuertos, estaciones de ferrocarril, embarcaderos, muelles y demás edificios destinados a la actividad del transporte.
 
-2.- Construcciones que no poseen cubiertas o techos: PE: Estacionamientos, patios y plazuelas. PC: Canchas deportivas. J: Jardines, P: Panteones. Se refieren a construcciones habilitadas directamente sobre el terreno o sobre estructuras y que conforman pavimentos o áreas verdes para los usos señalados.
+a). 2.- Construcciones que no poseen cubiertas o techos: PE: Estacionamientos, patios y plazuelas. PC: Canchas deportivas. J: Jardines, P: Panteones. Se refieren a construcciones habilitadas directamente sobre el terreno o sobre estructuras y que conforman pavimentos o áreas verdes para los usos señalados.
 
-3.- Inmueble sin construcciones (W), aquel que no tenga construcciones permanentes o que teniéndolas su superficie, sea inferior a un 10% a la del terreno, a excepción de:
+a). 3.- Inmueble sin construcciones (W), aquel que no tenga construcciones permanentes o que teniéndolas su superficie, sea inferior a un 10% a la del terreno, a excepción de:
 
-Los inmuebles que se ubiquen en zonas primarias designadas para la protección o conservación ecológica, y en las zonas secundarias denominadas áreas verdes y espacios abiertos, de acuerdo con la zonificación establecida en los Programas Delegacionales o Parciales del Distrito Federal. Si un predio no se encuentra en su totalidad en dichas zonas, únicamente se aplicará la reducción a la superficie afectada a que se refieren los numerales 1 y 2 de la fracción III, del artículo 130 de este Código;
+a) Los inmuebles que se ubiquen en zonas primarias designadas para la protección o conservación ecológica, y en las zonas secundarias denominadas áreas verdes y espacios abiertos, de acuerdo con la zonificación establecida en los Programas Delegacionales o Parciales del Distrito Federal. Si un predio no se encuentra en su totalidad en dichas zonas, únicamente se aplicará la reducción a la superficie afectada a que se refieren los numerales 1 y 2 de la fracción III, del artículo 130 de este Código;
 
-Los inmuebles que pertenezcan a instituciones educativas, culturales o de asistencia privada;
+b) Los inmuebles que pertenezcan a instituciones educativas, culturales o de asistencia privada;
 
-Los campos deportivos o recreativos acondicionados y funcionando como tales;
+c) Los campos deportivos o recreativos acondicionados y funcionando como tales;
 
-Los estacionamientos públicos debidamente autorizados y en operación;
+d) Los estacionamientos públicos debidamente autorizados y en operación;
 
-Los inmuebles cuya construcción sea inferior a un 10% de la superficie del terreno y que sea utilizado exclusivamente como casa-habitación por el contribuyente y;
+e) Los inmuebles cuya construcción sea inferior a un 10% de la superficie del terreno y que sea utilizado exclusivamente como casa-habitación por el contribuyente y;
 
-Otros inmuebles que sean efectivamente utilizados conforme a la autorización que hubiese otorgado la autoridad competente, misma que deberá ser renovada para presentarse ante la autoridad por ejercicio fiscal.
+f) Otros inmuebles que sean efectivamente utilizados conforme a la autorización que hubiese otorgado la autoridad competente, misma que deberá ser renovada para presentarse ante la autoridad por ejercicio fiscal.
 
 (M). Mixto.- Cuando el inmueble se destine conjuntamente a uso habitacional y no habitacional o cuando tenga dos o más usos no habitacionales. No se considerará, para el caso habitacional, un uso mixto cuando se trate de una casa habitación que cuente con patios, jardines o estacionamientos descubiertos, siempre y cuando las áreas de estos usos no participen de actividades lucrativas para el propietario.
 
-Rango de niveles: Corresponde al número de plantas cubiertas y descubiertas de la construcción a partir del primer nivel utilizable o edificado en el predio en que se ubique.
+b). Rango de niveles: Corresponde al número de plantas cubiertas y descubiertas de la construcción a partir del primer nivel utilizable o edificado en el predio en que se ubique.
 
 En los casos que en una cuenta catastral se encuentren varios cuerpos de edificios claramente separados, el valor total de la construcción se obtendrá de la suma del valor de cada uno de ellos, los cuales se calcularán en forma independiente.
 
@@ -15865,7 +15865,7 @@ Rango Único Se aplica a edificaciones sin una clara distinción de niveles tale
 
 15.00 metros.
 
-CLASE: Es el grupo al que pertenece una construcción de acuerdo con las características propias de sus espacios, servicios, estructuras y acabados, la cual tiene asignado un valor unitario de construcción.
+V. CLASE: Es el grupo al que pertenece una construcción de acuerdo con las características propias de sus espacios, servicios, estructuras y acabados, la cual tiene asignado un valor unitario de construcción.
 
 Para determinar la clase de construcción a que pertenece cada edificación, se procederá conforme a lo siguiente:
 
@@ -15883,7 +15883,7 @@ Hecho lo anterior, los puntos se anotarán en el reglón denominado "Puntos Eleg
 
 Finalmente, el total de puntos se ubicará dentro de algún rango de la "Tabla de Puntos", determinándose de esa manera la clase a la cuál pertenece la construcción del inmueble.
 
-HABITACIONAL
+a). HABITACIONAL
 
 En el caso de que el uso genérico del inmueble sea habitacional, se identifican las características de la construcción en la "Matriz de Características" para determinar clases de construcción de Uso: Habitacional y se utilizan los puntos aplicables en la "Matriz de Puntos" para determinar clases de construcción de Uso: Habitacional, conforme al procedimiento señalado en esta fracción.
 
@@ -15897,7 +15897,7 @@ MATRIZ DE PUNTOS PARA DETERMINAR CLASES DE CONSTRUCCIONES DE USO HABITACIONAL
 
 ANEXO 1-A
 
-NO HABITACIONAL
+b). NO HABITACIONAL
 
 Cuando un inmueble construido originalmente para uso habitacional se destine a Oficina, Hotel, Comercio, Salud, Educación y/o Comunicaciones, se identifican las características de la construcción en la "Matriz de Características" para determinar clases de construcción de Uso: No Habitacional (Casa habitación adaptada para oficina, hotel, comercio, salud, educación y/o comunicaciones) conforme al procedimiento señalado en esta fracción.
 
@@ -16135,9 +16135,9 @@ N. DE E. VÉASE ANEXOS EN LA G.O. DE 30 DE DICIEMBRE DE 2011, PÁGINAS DE LA 113
 
 VI.
 
-AVALÚO: Es el dictamen técnico practicado por persona autorizada o registrada ante la autoridad fiscal, que permite determinar el valor de mercado de un bien inmueble, con base en su uso, características físicas, además de las características urbanas de la zona donde se ubica, así como en la investigación, análisis y ponderación del mercado inmobiliario, contenido en un documento que reúna los requisitos de forma y contenido establecidos en el Manual de Procedimientos y Lineamientos Técnicos de Valuación Inmobiliaria, así como de autorización y Registro de Personas para Practicar Avalúos.
+a) AVALÚO: Es el dictamen técnico practicado por persona autorizada o registrada ante la autoridad fiscal, que permite determinar el valor de mercado de un bien inmueble, con base en su uso, características físicas, además de las características urbanas de la zona donde se ubica, así como en la investigación, análisis y ponderación del mercado inmobiliario, contenido en un documento que reúna los requisitos de forma y contenido establecidos en el Manual de Procedimientos y Lineamientos Técnicos de Valuación Inmobiliaria, así como de autorización y Registro de Personas para Practicar Avalúos.
 
-AVALÚO CATASTRAL: Es el dictamen técnico practicado por persona autorizada o registrada ante la autoridad fiscal, que sirve para apoyar al contribuyente para solicitar la modificación de datos catastrales y permite determinar el valor catastral de un bien inmueble con base en sus características físicas (uso, tipo, clase, edad, instalaciones especiales, obras complementarias y elementos accesorios) aplicando los valores unitarios de suelo y construcciones, que la Asamblea emite en el Código Fiscal que aplique.
+b) AVALÚO CATASTRAL: Es el dictamen técnico practicado por persona autorizada o registrada ante la autoridad fiscal, que sirve para apoyar al contribuyente para solicitar la modificación de datos catastrales y permite determinar el valor catastral de un bien inmueble con base en sus características físicas (uso, tipo, clase, edad, instalaciones especiales, obras complementarias y elementos accesorios) aplicando los valores unitarios de suelo y construcciones, que la Asamblea emite en el Código Fiscal que aplique.
 
 NORMAS DE APLICACIÓN
 
@@ -16183,19 +16183,19 @@ Para los efectos de dar a conocer el nivel de desarrollo al que pertenecen las m
 
 D E F I N I C I O N E S
 
-ÍNDICE DE DESARROLLO. (ID) Construcción estadística que mediante variables de tipo socioeconómico derivadas de información oficial, permite diferenciar territorialmente a la población del Distrito Federal de acuerdo a su nivel de desarrollo económico, agregando la información a nivel manzana. Las manzanas, en su conjunto, son clasificadas en cuatro distintos tipos: popular, bajo, medio, alto; de acuerdo al valor que para cada una de ellas arroja este índice.
+I. ÍNDICE DE DESARROLLO. (ID) Construcción estadística que mediante variables de tipo socioeconómico derivadas de información oficial, permite diferenciar territorialmente a la población del Distrito Federal de acuerdo a su nivel de desarrollo económico, agregando la información a nivel manzana. Las manzanas, en su conjunto, son clasificadas en cuatro distintos tipos: popular, bajo, medio, alto; de acuerdo al valor que para cada una de ellas arroja este índice.
 
-REGIÓN. Circunscripción convencional del territorio del Distrito Federal determinada con fines de control catastral de los inmuebles, representada por los tres primeros dígitos del número de cuenta catastral asignado por la autoridad fiscal.
+II. REGIÓN. Circunscripción convencional del territorio del Distrito Federal determinada con fines de control catastral de los inmuebles, representada por los tres primeros dígitos del número de cuenta catastral asignado por la autoridad fiscal.
 
-MANZANA. Es un segmento de la región que regularmente está delimitada por tres o más calles o límites semejantes, representada por los tres siguientes dígitos del mencionado número de cuenta catastral.
+III. MANZANA. Es un segmento de la región que regularmente está delimitada por tres o más calles o límites semejantes, representada por los tres siguientes dígitos del mencionado número de cuenta catastral.
 
-MANZANA CON ID POPULAR. Clasificación que engloba a las manzanas que guardan características socioeconómicas similares y que se tipifican por tener los niveles de desarrollo más bajos de la Ciudad. En esta categoría se agrupa, además, las manzana que se encuentran dentro de la zona rural del Distrito Federal.
+IV. MANZANA CON ID POPULAR. Clasificación que engloba a las manzanas que guardan características socioeconómicas similares y que se tipifican por tener los niveles de desarrollo más bajos de la Ciudad. En esta categoría se agrupa, además, las manzana que se encuentran dentro de la zona rural del Distrito Federal.
 
-MANZANA CON ID BAJO. Clasificación que engloba a las manzanas que guardan características socioeconómicas similares y que se tipifican por tener niveles de desarrollo bajo de la Ciudad.
+V. MANZANA CON ID BAJO. Clasificación que engloba a las manzanas que guardan características socioeconómicas similares y que se tipifican por tener niveles de desarrollo bajo de la Ciudad.
 
-MANZANA CON ID MEDIO. Clasificación que engloba a las manzanas que guardan características socioeconómicas similares y que se tipifican por tener niveles de desarrollo medio de la Ciudad.
+VI. MANZANA CON ID MEDIO. Clasificación que engloba a las manzanas que guardan características socioeconómicas similares y que se tipifican por tener niveles de desarrollo medio de la Ciudad.
 
-MANZANA CON ID ALTO. Clasificación que engloba a las manzanas que guardan características socioeconómicas similares y que se tipifican por tener los más altos niveles de desarrollo de la Ciudad.
+VII. MANZANA CON ID ALTO. Clasificación que engloba a las manzanas que guardan características socioeconómicas similares y que se tipifican por tener los más altos niveles de desarrollo de la Ciudad.
 
 N O R M A S D E A P L I C A C I Ó N
 
@@ -16213,9 +16213,9 @@ N. DE E. VÉASE REFORMAS A LAS TABLAS EN LA G.O. DE 29 DE MARZO DE 2012, PÁGINA
 
 La autoridad fiscal implementará durante el ejercicio fiscal 2012, mecanismos administrativos para disminuir créditos fiscales derivados de derechos por el suministro de agua e impuesto predial, en términos de lo dispuesto en el artículo 106 de este Código, en los siguientes casos:
 
-Tratándose de personas físicas que tengan créditos fiscales derivados de derechos por el suministro de agua e impuesto predial en inmuebles de uso habitacional, determinados por la autoridad fiscal menores a 400 días de salario mínimo general diario vigente en el Distrito Federal.
+a) Tratándose de personas físicas que tengan créditos fiscales derivados de derechos por el suministro de agua e impuesto predial en inmuebles de uso habitacional, determinados por la autoridad fiscal menores a 400 días de salario mínimo general diario vigente en el Distrito Federal.
 
-Tratándose de personas físicas que tengan créditos fiscales derivados de derechos por el suministro de agua cuyo uso sea doméstico y no doméstico simultáneamente, determinados por la autoridad fiscal menores a 1000 días de salario mínimo general diario vigente en el Distrito Federal.
+b) Tratándose de personas físicas que tengan créditos fiscales derivados de derechos por el suministro de agua cuyo uso sea doméstico y no doméstico simultáneamente, determinados por la autoridad fiscal menores a 1000 días de salario mínimo general diario vigente en el Distrito Federal.
 
 Con el objeto de evitar requerimientos que dilaten el procedimiento, la autoridad fiscal estará obligada a proporcionar el formato de solicitud correspondiente, mismo que será presentado en la Procuraduría Fiscal debidamente requisitado, adjuntando la boleta de agua y/o predial del domicilio respecto del cual se está solicitando la disminución, la copia simple de identificación oficial del promovente y estudio socioeconómico expedido por autoridad competente.
 
@@ -16237,7 +16237,7 @@ SEGUNDO.- Durante el primer año de vigencia de la reforma al Capítulo VI, Tít
 
 TERCERO.- Los contribuyentes que de acuerdo al Capítulo VI, Título Tercero de este Código se encuentren obligados al pago del Impuesto Sobre Tenencia o Uso de Vehículos, cuyo año modelo del vehículo de que se trate sea anterior a 2002, pagarán el impuesto en la fecha y forma referida en el mencionado Capítulo y lo determinarán conforme a lo siguiente:
 
-En caso de vehículos de uso particular hasta de quince pasajeros, la determinación se hará atendiendo el cilindraje del motor, conforme a lo siguiente:
+I. En caso de vehículos de uso particular hasta de quince pasajeros, la determinación se hará atendiendo el cilindraje del motor, conforme a lo siguiente:
 
 CILINDRAJE CUOTA \$
 
@@ -16247,13 +16247,13 @@ De 6 813.26
 
 De 8 o más 1,014.24
 
-En el caso de vehículos importados al país, de año o modelo posterior a 1964, pagarán una cuota de \$1,847.19, los demás pagarán conforme a la cuota señalada en la fracción anterior;
+II. En el caso de vehículos importados al país, de año o modelo posterior a 1964, pagarán una cuota de \$1,847.19, los demás pagarán conforme a la cuota señalada en la fracción anterior;
 
-En caso de motocicletas, se pagará una cuota de \$338.77;
+III. En caso de motocicletas, se pagará una cuota de \$338.77;
 
-En el caso de vehículos destinados al transporte público de pasajeros, se pagará una cuota de \$844.34, y
+IV. En el caso de vehículos destinados al transporte público de pasajeros, se pagará una cuota de \$844.34, y
 
-En el caso de vehículos de carga con placas de carga o de servicio particular, se pagará una cuota de \$164.21 por cada tonelada o fracción de capacidad de carga o de arrastre.
+V. En el caso de vehículos de carga con placas de carga o de servicio particular, se pagará una cuota de \$164.21 por cada tonelada o fracción de capacidad de carga o de arrastre.
 
 Cuando se trámite el alta en el Distrito Federal de un vehículo matriculado en otra entidad federativa o por la Federación y ésta se realice en el segundo, tercero o cuarto trimestre del año, se cubrirá el 75%, 50% o 25% de las cuotas señaladas en este artículo, respectivamente.
 
@@ -16267,9 +16267,9 @@ Las tarifas mencionadas en este artículo se actualizarán cada ejercicio fiscal
 
 CUARTO.- A más tardar el 13 de enero de 2012, el Jefe de Gobierno deberá emitir un Acuerdo de Carácter General de Subsidio al Impuesto sobre Tenencia o Uso de Vehículos a que se refiere este Código, para los tenedeores o usuarios de vehículos siguientes:
 
-Personas físicas, o
+I. Personas físicas, o
 
-Personas morales sin fines de lucro.
+II. Personas morales sin fines de lucro.
 
 El porcentaje de subsidio a aplicar será el que corresponda de acuerdo a la siguiente:
 
@@ -16281,13 +16281,13 @@ Hasta \$350,000.00 100%
 
 Serán requisitos para la aplicación de este subsidio que el contribuyente se encuentre al corriente en el pago de:
 
-Del impuesto sobre tenencia derivado de la Ley del Impuesto sobre Tenencia o Uso de Vehículos publicada en el Diario Oficial de la Federación el treinta de diciembre de mil novecientos ochenta que le sean exigibles o bien;
+a) Del impuesto sobre tenencia derivado de la Ley del Impuesto sobre Tenencia o Uso de Vehículos publicada en el Diario Oficial de la Federación el treinta de diciembre de mil novecientos ochenta que le sean exigibles o bien;
 
-Del impuesto sobre tenencia o uso de vehículos generados por los vehículos a que se refiere el Artículo Vigésimo Tercero Transitorio y que le sean exigibles.
+b) Del impuesto sobre tenencia o uso de vehículos generados por los vehículos a que se refiere el Artículo Vigésimo Tercero Transitorio y que le sean exigibles.
 
-Que al momento de aplicar el subsidio citado, cubra los derechos de refrendo por la vigencia anual de placas de matrícula que correspondan al ejercicio y;
+c) Que al momento de aplicar el subsidio citado, cubra los derechos de refrendo por la vigencia anual de placas de matrícula que correspondan al ejercicio y;
 
-Que el valor del vehículo incluyendo el Impuesto al Valor Agregado, una vez aplicado el factor de depreciación al que hacen referencia los artículos 161 Bis 13, tratándose de vehículos particulares, 161 Bis 12 cuando se refiera a vehículos de carga o servicios públicos y 161 Bis 15 cuando se trate de motocicletas que no excedan de \$350,000.00.
+d) Que el valor del vehículo incluyendo el Impuesto al Valor Agregado, una vez aplicado el factor de depreciación al que hacen referencia los artículos 161 Bis 13, tratándose de vehículos particulares, 161 Bis 12 cuando se refiera a vehículos de carga o servicios públicos y 161 Bis 15 cuando se trate de motocicletas que no excedan de \$350,000.00.
 
 También podrán beneficiarse de este subsidio, los contribuyentes cuyos vehículos sean adquiridos después de los primeros tres meses del ejercicio fiscal, siempre y cuando reúnan los requisitos establecidos en los incisos anteriores y cubran los derechos de control vehicular en un plazo no mayor a quince días hábiles a partir de los de la fecha en que se (sic) el hecho generador del Impuesto sobre Tenencia o Uso de Vehículos.
 
@@ -16339,13 +16339,13 @@ En caso de tener adeudos por este concepto, el Sistema de Aguas los reducirá en
 
 ARTÍCULO TRIGÉSIMO SEXTO.- Durante el ejercicio fiscal 2012, el Sistema de Aguas realizará el ajuste correspondiente a fin de que los usuarios del servicio de suministro de agua con uso doméstico, doméstico y no doméstico simultáneamente (mixto) paguen la cuota fija que les correspondía cubrir, eliminándose de su historial cualquier otro cobro, siempre y cuando se encuentren en los siguientes supuestos:
 
-Que su toma se encuentre en el dictamen técnico que cataloga el servicio en su colonia como irregular, emitido anualmente por el Sistema de Aguas de la Ciudad de México y publicado en la Gaceta Oficial del Distrito Federal;
+a. Que su toma se encuentre en el dictamen técnico que cataloga el servicio en su colonia como irregular, emitido anualmente por el Sistema de Aguas de la Ciudad de México y publicado en la Gaceta Oficial del Distrito Federal;
 
-Que en cualquiera de los ejercicios fiscales de 2006 a 2010, su boleta de cobro haya sido expedida bajo el sistema de emisión para servicio medido;
+b. Que en cualquiera de los ejercicios fiscales de 2006 a 2010, su boleta de cobro haya sido expedida bajo el sistema de emisión para servicio medido;
 
-Que su cobro sea superior a la cuota fija que le correspondía, y
+c. Que su cobro sea superior a la cuota fija que le correspondía, y
 
-Que hayan realizado pagos con fundamento en el artículo 47 de este Código y tengan créditos fiscales, multas, recargos y actualizaciones pendientes de cubrir, producto de esa facturación indebida;
+d. Que hayan realizado pagos con fundamento en el artículo 47 de este Código y tengan créditos fiscales, multas, recargos y actualizaciones pendientes de cubrir, producto de esa facturación indebida;
 
 Lo mismo aplicará para aquellos usuarios que no hayan hecho pago alguno; el Sistema de Aguas ajustará su crédito fiscal respecto a la cuota fija que debieron cubrir en su oportunidad. En este caso, sí generarán multas, recargos y actualizaciones, sólo respecto al monto de cuota fija que dejaron de enterar.
 
@@ -16369,11 +16369,11 @@ ARTÍCULO CUADRAGÉSIMO SEGUNDO.- Aquel contribuyente o usuario de toma de agua 
 
 El Sistema de Aguas, deberá realizar, dentro de los cinco días hábiles posteriores al día en que reciba la petición, una visita de inspección para determinar la existencia o no de la fuga. Una vez identificada y reparada por parte del contribuyente o usuario, éste procederá a solicitar a la propia autoridad la condonación parcial del monto de la fuga, que será aplicable para el bimestre en que se haya reportado, así como a los dos bimestres inmediatos anteriores en los porcentajes que a continuación se indican:
 
-Bimestre en que se reporte: 75%
+a) Bimestre en que se reporte: 75%
 
-Primer bimestre anterior al reporte: 55%
+b) Primer bimestre anterior al reporte: 55%
 
-Segundo bimestre anterior al reporte: 35%
+c) Segundo bimestre anterior al reporte: 35%
 
 Si de la visita realizada por la autoridad no se desprende la existencia de fuga alguna, no habrá derecho a la condonación prevista. La Procuraduría Fiscal será la encargada de la emisión de los lineamientos pertinentes.
 
@@ -16397,9 +16397,9 @@ N. DE E. DEBIDO A SU IMPORTANCIA SE TRANSCRIBE EL PUNTO SEGUNDO DEL DECRETO DE R
 
 Los artículos décimo octavo y décimo noveno transitorios contenidos en la Iniciativa de Decreto que reforma, adiciona y deroga diversas disposiciones del Código Fiscal del Distrito Federal, presentada por el Jefe de Gobierno a este órgano legislativo el 30 de noviembre de 2011 no se aprueba en los términos propuestos.
 
-En el caso del artículo décimo octavo se reproduce íntegramente el artículo décimo cuarto contenido en el Decreto por el que se reforman, adicionan y derogan diversas disposiciones del Código Fiscal del Distrito Federal, publicado en la Gaceta Oficial del Distrito Federal el 30 de diciembre de 2010.
+a). En el caso del artículo décimo octavo se reproduce íntegramente el artículo décimo cuarto contenido en el Decreto por el que se reforman, adicionan y derogan diversas disposiciones del Código Fiscal del Distrito Federal, publicado en la Gaceta Oficial del Distrito Federal el 30 de diciembre de 2010.
 
-En el caso del artículo décimo noveno se reproduce el artículo décimo quinto contenido en el Decreto por el que se reforman, adicionan y derogan diversas disposiciones del Código Fiscal del Distrito Federal, publicado en la Gaceta Oficial del Distrito Federal el 30 de diciembre de 2010, salvo en el caso de CUATROCIENTAS clasificaciones de manzanas, mismas que fueron modificadas a solicitud de los Diputados Claudia Elena Águila Torres, Aleida Alavez Ruiz, Valentina Valia Batres Guadarrama y Víctor Gabriel Varela López.
+b). En el caso del artículo décimo noveno se reproduce el artículo décimo quinto contenido en el Decreto por el que se reforman, adicionan y derogan diversas disposiciones del Código Fiscal del Distrito Federal, publicado en la Gaceta Oficial del Distrito Federal el 30 de diciembre de 2010, salvo en el caso de CUATROCIENTAS clasificaciones de manzanas, mismas que fueron modificadas a solicitud de los Diputados Claudia Elena Águila Torres, Aleida Alavez Ruiz, Valentina Valia Batres Guadarrama y Víctor Gabriel Varela López.
 
 Las reclasificaciones de manzanas a que se refiere el párrafo anterior, mismas que se encuentran en el Artículo Décimo Noveno Transitorio del presente decreto, son las siguientes:
 

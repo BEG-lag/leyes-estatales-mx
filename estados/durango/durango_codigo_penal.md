@@ -89,11 +89,11 @@ Aplicación extraterritorial de la ley penal.
 
 Igualmente, el presente código se aplicará, por los delitos cometidos en alguna entidad federativa, en los casos siguientes:
 
-Por los delitos que produzcan efectos dentro del territorio del Estado;
+I. Por los delitos que produzcan efectos dentro del territorio del Estado;
 
-Por los delitos cuya ejecución se inicie fuera del territorio del Estado, si se consuman dentro del mismo; y,
+II. Por los delitos cuya ejecución se inicie fuera del territorio del Estado, si se consuman dentro del mismo; y,
 
-Por los delitos permanentes o continuados y se sigan cometiendo dentro del territorio del Estado.
+III. Por los delitos permanentes o continuados y se sigan cometiendo dentro del territorio del Estado.
 
 En los casos comprendidos en las fracciones II y III de este artículo se aplicará el código cuando el imputado se encuentre en el territorio del mismo o no se haya ejercitado en su contra acción penal en otra entidad federativa cuyos tribunales sean competentes, por disposiciones análogas a las de este código, para conocer del delito.
 
@@ -139,11 +139,11 @@ Principio de especialidad, consunción y subsidiariedad.
 
 Cuando una misma materia aparezca regulada por diversas disposiciones que resulten incompatibles entre sí:
 
-La especial prevalecerá sobre la general;
+I. La especial prevalecerá sobre la general;
 
-La de mayor protección al bien jurídico absorberá a la de menor alcance; o,
+II. La de mayor protección al bien jurídico absorberá a la de menor alcance; o,
 
-La principal excluirá a la subsidiaria.
+III. La principal excluirá a la subsidiaria.
 
 #### Capítulo V · LEYES ESPECIALES
 
@@ -171,19 +171,19 @@ Omisión impropia o comisión por omisión.
 
 En los delitos de resultado material será atribuible el resultado típico producido a quien omita impedirlo, si éste tenía el deber jurídico de evitarlo, si:
 
-Es garante del bien jurídico, por:
+I. Es garante del bien jurídico, por:
 
-Aceptar efectivamente su custodia;
+a) Aceptar efectivamente su custodia;
 
-Formar parte voluntariamente de una comunidad que afronta peligros de la naturaleza;
+b) Formar parte voluntariamente de una comunidad que afronta peligros de la naturaleza;
 
-Generar el peligro para el bien jurídico con una actividad precedente culposa; o,
+c) Generar el peligro para el bien jurídico con una actividad precedente culposa; o,
 
-Hallarse en una efectiva y concreta posición de custodia de la vida, la salud o integridad corporal de algún miembro de su familia o sobre quien se ejerza la tutela.
+d) Hallarse en una efectiva y concreta posición de custodia de la vida, la salud o integridad corporal de algún miembro de su familia o sobre quien se ejerza la tutela.
 
-De acuerdo con las circunstancias podía evitarlo; y,
+II. De acuerdo con las circunstancias podía evitarlo; y,
 
-Su inactividad es, en su eficacia, equivalente a la actividad prohibida en el tipo.
+III. Su inactividad es, en su eficacia, equivalente a la actividad prohibida en el tipo.
 
 ###### Artículo 16.
 
@@ -193,15 +193,15 @@ El delito atendiendo a su momento de consumación, puede ser:
 
 *REFORMADA, P.O. 6 DE MAYO DE 2014*
 
-Instantáneo: Cuando la consumación se agota en el mismo momento en que se han realizado todos los elementos de la descripción legal;
+I. Instantáneo: Cuando la consumación se agota en el mismo momento en que se han realizado todos los elementos de la descripción legal;
 
 *REFORMADA, P.O. 6 DE MAYO DE 2014*
 
-Permanente o continuo: Cuando se viola el mismo precepto legal, y la consumación se prolonga en el tiempo; y,
+II. Permanente o continuo: Cuando se viola el mismo precepto legal, y la consumación se prolonga en el tiempo; y,
 
 *REFORMADA, P.O. 6 DE MAYO DE 2014*
 
-Continuado: Cuando con unidad de propósito delictivo, pluralidad de conductas e identidad de sujeto pasivo, se concretan los elementos de un mismo tipo penal.
+III. Continuado: Cuando con unidad de propósito delictivo, pluralidad de conductas e identidad de sujeto pasivo, se concretan los elementos de un mismo tipo penal.
 
 ###### Artículo 17.
 
@@ -247,81 +247,81 @@ Delitos que se investigan por querella.
 
 Es necesaria la querella y sin ella no podrá procederse contra los responsables, cuando se trate de los siguientes delitos:
 
-Abandono, negación y práctica indebida del servicio médico;
+I. Abandono, negación y práctica indebida del servicio médico;
 
-Abuso de confianza;
+II. Abuso de confianza;
 
-Abuso sexual a que se refiere el artículo 178 de este Código;
+III. Abuso sexual a que se refiere el artículo 178 de este Código;
 
-(DEROGADA, P.O. 1 DE JUNIO DE 2017)
+IV. (DEROGADA, P.O. 1 DE JUNIO DE 2017)
 
-Allanamiento de morada;
+V. Allanamiento de morada;
 
-Amenazas;
+VI. Amenazas;
 
-Bigamia;
+VII. Bigamia;
 
-Cometidos en el ejercicio de la profesión, responsabilidad profesional y técnica;
+VIII. Cometidos en el ejercicio de la profesión, responsabilidad profesional y técnica;
 
-(DEROGADA, P.O. 2 DE NOVIEMBRE DE 2023)
+IX. (DEROGADA, P.O. 2 DE NOVIEMBRE DE 2023)
 
-Chantaje;
+X. Chantaje;
 
-Daños, establecidos en los artículos 206 y 208 de este Código;
+XI. Daños, establecidos en los artículos 206 y 208 de este Código;
 
-Despojo;
+XII. Despojo;
 
-Estupro;
+XIII. Estupro;
 
-Exacción Fraudulenta;
+XIV. Exacción Fraudulenta;
 
-Falsificación o alteración y uso indebido de documentos;
+XV. Falsificación o alteración y uso indebido de documentos;
 
-Fraude;
+XVI. Fraude;
 
-Hostigamiento sexual;
+XVII. Hostigamiento sexual;
 
-Intimidación;
-
-*REFORMADA, P.O. 31 DE MARZO DE 2022*
-
-Lesiones, que tardan en sanar menos de quince días; con excepción de aquéllas a que hace referencia el artículo 143 de este Código.
+XVIII. Intimidación;
 
 *REFORMADA, P.O. 31 DE MARZO DE 2022*
 
-Lesiones, que tarden en sanar más de quince días y menos de sesenta; con excepción de aquéllas a que hace referencia el artículo 143 de este Código.
+XIX. Lesiones, que tardan en sanar menos de quince días; con excepción de aquéllas a que hace referencia el artículo 143 de este Código.
 
-Negación del servicio público;
+*REFORMADA, P.O. 31 DE MARZO DE 2022*
 
-Peligro de contagio;
+XX. Lesiones, que tarden en sanar más de quince días y menos de sesenta; con excepción de aquéllas a que hace referencia el artículo 143 de este Código.
 
-Privación de libertad con fines sexuales;
+XXI. Negación del servicio público;
 
-Procreación asistida e inseminación artificial;
+XXII. Peligro de contagio;
 
-Revelación de secretos o comunicación reservada;
+XXIII. Privación de libertad con fines sexuales;
 
-Robo simple, cuando el valor de lo robado no exceda lo estipulado en la fracción I del artículo 196 de este Código;
+XXIV. Procreación asistida e inseminación artificial;
+
+XXV. Revelación de secretos o comunicación reservada;
+
+XXVI. Robo simple, cuando el valor de lo robado no exceda lo estipulado en la fracción I del artículo 196 de este Código;
 
 *REFORMADA, P.O. 1 DE JUNIO DE 2017*
 
-Simulación de pruebas;
+XXVII. Simulación de pruebas;
 
 *REFORMADA, P.O. 1 DE JUNIO DE 2017*
 
-Violación a la intimidad personal o familiar; y
+XXVIII. Violación a la intimidad personal o familiar; y
 
 *ADICIONADA, P.O. 1 DE JUNIO DE 2017*
 
-La discriminación.
+XXIX. La discriminación.
 
 *ADICIONADA, P.O. 29 DE DICIEMBRE DE 2019*
 
-Violación a la intimidad sexual
+XXX. Violación a la intimidad sexual
 
 *ADICIONADA, P.O. 23 DE NOVIEMBRE DE 2025*
 
-Acecho previsto en el artículo 175 TER y 175 TER 2.
+XXXI. Acecho previsto en el artículo 175 TER y 175 TER 2.
 
 #### Capítulo III · AUTORÍA Y PARTICIPACIÓN
 
@@ -335,17 +335,17 @@ Formas de intervención.
 
 Las personas pueden intervenir en la realización de un delito, conforme a las siguientes disposiciones:
 
-Es autor directo: quien lo realice por sí;
+I. Es autor directo: quien lo realice por sí;
 
-Es coautor: quien lo realice conjuntamente con otro u otros autores;
+II. Es coautor: quien lo realice conjuntamente con otro u otros autores;
 
-Es autor mediato: quien lo lleve a cabo sirviéndose de otro como instrumento;
+III. Es autor mediato: quien lo lleve a cabo sirviéndose de otro como instrumento;
 
-Es partícipe inductor: quien determine dolosamente al autor a cometerlo;
+IV. Es partícipe inductor: quien determine dolosamente al autor a cometerlo;
 
-Es partícipe cómplice: quien dolosamente preste ayuda o auxilio al autor para su comisión; y,
+V. Es partícipe cómplice: quien dolosamente preste ayuda o auxilio al autor para su comisión; y,
 
-Es partícipe encubridor: quien con posterioridad a su ejecución, auxilie al autor por acuerdo anterior al delito.
+VI. Es partícipe encubridor: quien con posterioridad a su ejecución, auxilie al autor por acuerdo anterior al delito.
 
 Quienes únicamente intervengan en la planeación o preparación del delito, así como quienes determinen a otro o le presten ayuda o auxilio, sólo responderán si el hecho antijurídico del autor alcanza al menos el grado de tentativa del delito que se quiso cometer.
 
@@ -389,9 +389,9 @@ Delito emergente.
 
 Si varias personas convienen en ejecutar un delito determinado y alguna o algunas de ellas cometen un delito distinto al acordado, todos serán responsables de éste, según su propia culpabilidad siempre que concurran las circunstancias siguientes:
 
-Que el nuevo delito sea una consecuencia necesaria del primeramente convenido o sirva de medio para cometerlo; y,
+I. Que el nuevo delito sea una consecuencia necesaria del primeramente convenido o sirva de medio para cometerlo; y,
 
-Que el nuevo delito debiera ser previsto racionalmente por los que convinieron en ejecutar el primero.
+II. Que el nuevo delito debiera ser previsto racionalmente por los que convinieron en ejecutar el primero.
 
 No responderán del nuevo delito quienes hubieran tratado de impedir su ejecución.
 
@@ -427,13 +427,13 @@ Las personas jurídicas serán penalmente responsables de cualquier delito comet
 
 La persona jurídica quedará excluida de responsabilidad sí se cumplen las siguientes condiciones:
 
-El órgano de administración ha implementado y ejecutado con eficacia, antes de la comisión del delito, modelos de organización, gestión y prevención que contengan medidas de vigilancia y control idóneas y adecuadas para prevenir delitos de la misma naturaleza del delito cometido o para reducir de forma significativa el riesgo de su comisión;
+a) El órgano de administración ha implementado y ejecutado con eficacia, antes de la comisión del delito, modelos de organización, gestión y prevención que contengan medidas de vigilancia y control idóneas y adecuadas para prevenir delitos de la misma naturaleza del delito cometido o para reducir de forma significativa el riesgo de su comisión;
 
-La supervisión del funcionamiento y del cumplimiento del modelo de organización, gestión y prevención implantado ha sido confiada a un oficial de cumplimiento u órgano de la persona jurídica con poderes autónomos para el adecuado control y vigilancia del programa preventivo del delito puesto en marcha por la persona jurídica o que tenga encomendada legalmente la función de supervisar la eficacia de los controles internos de la persona jurídica;
+b) La supervisión del funcionamiento y del cumplimiento del modelo de organización, gestión y prevención implantado ha sido confiada a un oficial de cumplimiento u órgano de la persona jurídica con poderes autónomos para el adecuado control y vigilancia del programa preventivo del delito puesto en marcha por la persona jurídica o que tenga encomendada legalmente la función de supervisar la eficacia de los controles internos de la persona jurídica;
 
-Los autores individuales han cometido el delito eludiendo fraudulentamente el programa preventivo del delito implementado, y
+c) Los autores individuales han cometido el delito eludiendo fraudulentamente el programa preventivo del delito implementado, y
 
-El delito ocurre a pesar del actuar diligente del oficial de cumplimiento o del órgano en relación a la supervisión, vigilancia y control de la persona jurídica.
+d) El delito ocurre a pesar del actuar diligente del oficial de cumplimiento o del órgano en relación a la supervisión, vigilancia y control de la persona jurídica.
 
 En los casos en los que las anteriores condiciones solamente puedan ser objeto de acreditación parcial, esta circunstancia será valoradas (sic) para los efectos de atenuación de la pena.
 
@@ -447,17 +447,17 @@ La existencia previa del programa de prevención del delito deberá acreditarse 
 
 Los programas de prevención del delito a que se refiere el artículo anterior, para poder ser valorados favorablemente por el órgano jurisdiccional deberán cumplir los siguientes requisitos:
 
-Identificarán las actividades en que pueden ser cometidos los delitos que deben ser prevenidos;
+I. Identificarán las actividades en que pueden ser cometidos los delitos que deben ser prevenidos;
 
-Adoptarán protocolos o procedimientos que concreten el proceso de formación de la voluntad de la persona jurídica, de adopción de decisiones y de ejecución de las mismas con relación a aquéllos, todo esto para prevenir el delito;
+II. Adoptarán protocolos o procedimientos que concreten el proceso de formación de la voluntad de la persona jurídica, de adopción de decisiones y de ejecución de las mismas con relación a aquéllos, todo esto para prevenir el delito;
 
-Dispondrán de modelos de gestión de los recursos financieros adecuados para impedir la comisión de los delitos que deben ser prevenidos, así como compromisos de los órganos directivos o de administración para destinar recursos a la prevención de delitos;
+III. Dispondrán de modelos de gestión de los recursos financieros adecuados para impedir la comisión de los delitos que deben ser prevenidos, así como compromisos de los órganos directivos o de administración para destinar recursos a la prevención de delitos;
 
-Impondrán la obligación de informar de posibles riesgos e incumplimientos al oficial de cumplimiento u organismo encargado de vigilar el funcionamiento y observancia del programa preventivo del delito e implementarán canales de denuncia idóneos para ello;
+IV. Impondrán la obligación de informar de posibles riesgos e incumplimientos al oficial de cumplimiento u organismo encargado de vigilar el funcionamiento y observancia del programa preventivo del delito e implementarán canales de denuncia idóneos para ello;
 
-Establecerán un sistema disciplinario que sancione adecuadamente el incumplimiento de las medidas de prevención que contemple el programa preventivo del delito, y
+V. Establecerán un sistema disciplinario que sancione adecuadamente el incumplimiento de las medidas de prevención que contemple el programa preventivo del delito, y
 
-Realizarán una verificación periódica del programa preventivo del delito y de su eventual adecuación cuando se pongan de manifiesto infracciones relevantes de sus disposiciones, o cuando se produzcan cambios en la organización, en la estructura de control, en la actividad desarrollada o en la legislación que los hagan necesarios.
+VI. Realizarán una verificación periódica del programa preventivo del delito y de su eventual adecuación cuando se pongan de manifiesto infracciones relevantes de sus disposiciones, o cuando se produzcan cambios en la organización, en la estructura de control, en la actividad desarrollada o en la legislación que los hagan necesarios.
 
 ###### Artículo 27 Quáter.
 
@@ -465,13 +465,13 @@ Realizarán una verificación periódica del programa preventivo del delito y de
 
 Sólo podrán considerarse circunstancias atenuantes de la responsabilidad penal de las personas jurídicas, cuando con posterioridad a la comisión del delito y a través de sus representantes legales hayan realizado las siguientes acciones:
 
-Haber procedido, antes de conocer que el procedimiento judicial se dirige contra ella, a aceptar su responsabilidad ante las autoridades investigadoras;
+I. Haber procedido, antes de conocer que el procedimiento judicial se dirige contra ella, a aceptar su responsabilidad ante las autoridades investigadoras;
 
-Haber colaborado en la investigación del hecho aportando medios de convicción, en cualquier momento del proceso, que fueran nuevas y decisivas para esclarecer la responsabilidad penal en relación a los hechos;
+II. Haber colaborado en la investigación del hecho aportando medios de convicción, en cualquier momento del proceso, que fueran nuevas y decisivas para esclarecer la responsabilidad penal en relación a los hechos;
 
-Haber procedido en cualquier momento desde la comisión del hecho y con anterioridad al dictado del auto de apertura a juicio, a reparar o disminuir el daño causado por el delito, y
+III. Haber procedido en cualquier momento desde la comisión del hecho y con anterioridad al dictado del auto de apertura a juicio, a reparar o disminuir el daño causado por el delito, y
 
-Haber establecido, antes del auto de apertura a juicio, medidas eficaces que, en beneficio de un adecuado control organizacional, tengan por objeto prevenir y descubrir los delitos que en el futuro pudieran cometerse con los medios o bajo la cobertura de la persona jurídica.
+IV. Haber establecido, antes del auto de apertura a juicio, medidas eficaces que, en beneficio de un adecuado control organizacional, tengan por objeto prevenir y descubrir los delitos que en el futuro pudieran cometerse con los medios o bajo la cobertura de la persona jurídica.
 
 Quedan exceptuados de la responsabilidad de la persona jurídica, las instituciones estatales, pero cuando aquélla utilice a éstas últimas para cometer un delito será sancionada por el delito o delitos cometidos. Lo anterior también será aplicable a los fundadores, administradores o representantes que se aprovechen de alguna institución estatal para eludir alguna responsabilidad penal.
 
@@ -481,83 +481,83 @@ Quedan exceptuados de la responsabilidad de la persona jurídica, las institucio
 
 Solo podrá procederse penalmente en contra de una persona jurídica de alguno o algunos de los siguientes delitos:
 
-Abuso de confianza, en relación a los artículos 214, 215 y 216;
+I. Abuso de confianza, en relación a los artículos 214, 215 y 216;
 
-Daños, en relación a los artículos 206 y 207;
+II. Daños, en relación a los artículos 206 y 207;
 
-Despojo, en relación a su artículo 220;
+III. Despojo, en relación a su artículo 220;
 
-Falsificación o alteración y uso indebido de documentos, en relación al Capítulo IV Falsificación o Alteración y Uso Indebido de Documentos;
+IV. Falsificación o alteración y uso indebido de documentos, en relación al Capítulo IV Falsificación o Alteración y Uso Indebido de Documentos;
 
-Fraude, en relación a los artículos 210, 211 y 212;
+V. Fraude, en relación a los artículos 210, 211 y 212;
 
-Fraude procesal, en relación al artículo 384;
+VI. Fraude procesal, en relación al artículo 384;
 
-Homicidio, en relación a los artículos 133, 134, 135, 137, 139 y 147;
+VII. Homicidio, en relación a los artículos 133, 134, 135, 137, 139 y 147;
 
-Feminicidio, en relación al artículo 147 BIS;
+VIII. Feminicidio, en relación al artículo 147 BIS;
 
-Lesiones, en relación a los artículos 140, 143 y 147;
+IX. Lesiones, en relación a los artículos 140, 143 y 147;
 
-Privación de la libertad personal, en relación a su artículo 161;
+X. Privación de la libertad personal, en relación a su artículo 161;
 
-Robo, en relación a los artículos 194, 196, 197, 199 y 201;
+XI. Robo, en relación a los artículos 194, 196, 197, 199 y 201;
 
-Tráfico de menores, en relación al artículo 159;
+XII. Tráfico de menores, en relación al artículo 159;
 
-Retención y sustracción de menores en términos de los artículos 162 y 163;
+XIII. Retención y sustracción de menores en términos de los artículos 162 y 163;
 
-Hostigamiento y Acoso Sexual, en relación al artículo 182;
+XIV. Hostigamiento y Acoso Sexual, en relación al artículo 182;
 
-Violación a la intimidad sexual, en su artículo 182 TER;
+XV. Violación a la intimidad sexual, en su artículo 182 TER;
 
-Procreación asistida e inseminación artificial, en relación a los artículos 183, 184 y 185;
+XVI. Procreación asistida e inseminación artificial, en relación a los artículos 183, 184 y 185;
 
-Trabajo infantil, en relación al artículo 190 BIS;
+XVII. Trabajo infantil, en relación al artículo 190 BIS;
 
-Extorsión, en relación al artículo 338 BIS;
+XVIII. Extorsión, en relación al artículo 338 BIS;
 
-Responsabilidad de directores, encargados, administradores o empleados de centros de salud y agencias funerarias, en relación al artículo 237;
+XIX. Responsabilidad de directores, encargados, administradores o empleados de centros de salud y agencias funerarias, en relación al artículo 237;
 
-Usura, en relación a los artículos 217 y 218;
+XX. Usura, en relación a los artículos 217 y 218;
 
-Venta clandestina de bebidas con contenido alcohólico en relación a los artículos 242 y 243;
+XXI. Venta clandestina de bebidas con contenido alcohólico en relación a los artículos 242 y 243;
 
-Ataque a las vías de comunicación; artículo 310 fracción IV;
+XXII. Ataque a las vías de comunicación; artículo 310 fracción IV;
 
-Delitos contra la seguridad de los medios informáticos, en relación a los artículos 256, 257, 258 y 259;
+XXIII. Delitos contra la seguridad de los medios informáticos, en relación a los artículos 256, 257, 258 y 259;
 
-Delitos contra la riqueza forestal del estado, en relación a los artículos 261 y 262;
+XXIV. Delitos contra la riqueza forestal del estado, en relación a los artículos 261 y 262;
 
-Delitos contra el consumo, en relación a los artículos 263, 264, 265, 265 BIS y 265 TER;
+XXV. Delitos contra el consumo, en relación a los artículos 263, 264, 265, 265 BIS y 265 TER;
 
-Delitos contra el trabajo y la previsión social, en relación a los artículos 266 y 267;
+XXVI. Delitos contra el trabajo y la previsión social, en relación a los artículos 266 y 267;
 
-Delitos contra la gestión ambiental, en relación a los artículos 268, 269, 270, 271, 272, 273, 274, 275 y 275 BIS, 275 BIS 1, 275 BIS 2, 275 BIS 3, 275 BIS 4 y 275 BIS 5;
+XXVII. Delitos contra la gestión ambiental, en relación a los artículos 268, 269, 270, 271, 272, 273, 274, 275 y 275 BIS, 275 BIS 1, 275 BIS 2, 275 BIS 3, 275 BIS 4 y 275 BIS 5;
 
-Usurpación de identidad, en relación al artículo 175 BIS;
+XXVIII. Usurpación de identidad, en relación al artículo 175 BIS;
 
-Delitos contra la economía pecuaria, en relación al Capítulo VIII BIS;
+XXIX. Delitos contra la economía pecuaria, en relación al Capítulo VIII BIS;
 
-Venta de bebidas con contenido alcohólico, en relación al Título Cuarto Capitulo X;
+XXX. Venta de bebidas con contenido alcohólico, en relación al Título Cuarto Capitulo X;
 
-Delitos que atentan contra el libre desarrollo de la personalidad derivado de la dignidad humana, en relación a los artículos 276, 276 BIS, 276 TER y 277;
+XXXI. Delitos que atentan contra el libre desarrollo de la personalidad derivado de la dignidad humana, en relación a los artículos 276, 276 BIS, 276 TER y 277;
 
-Delitos contra la formación de las personas menores de edad y protección integral de personas que no tienen la capacidad para comprender el significado del hecho, en relación a los artículos 279, 280, 281 y 283;
+XXXII. Delitos contra la formación de las personas menores de edad y protección integral de personas que no tienen la capacidad para comprender el significado del hecho, en relación a los artículos 279, 280, 281 y 283;
 
-Lenocinio, en relación a los artículos 284, 285 y 286;
+XXXIII. Lenocinio, en relación a los artículos 284, 285 y 286;
 
-Cohecho, en relación al artículo 338;
+XXXIV. Cohecho, en relación al artículo 338;
 
-Desobediencia y resistencia de particulares, en relación al Título Quinto, Subtitulo Cuarto, Capitulo II;
+XXXV. Desobediencia y resistencia de particulares, en relación al Título Quinto, Subtitulo Cuarto, Capitulo II;
 
-Quebrantamiento de sellos, en relación al Título Quinto, Subtitulo Cuarto Capitulo IV;
+XXXVI. Quebrantamiento de sellos, en relación al Título Quinto, Subtitulo Cuarto Capitulo IV;
 
-Simulación de pruebas, en relación Subtitulo Sexto, Capitulo IV, Articulo 393;
+XXXVII. Simulación de pruebas, en relación Subtitulo Sexto, Capitulo IV, Articulo 393;
 
-Discriminación, en relación al Título Cuarto, Subtitulo Décimo, Capítulo II, y
+XXXVIII. Discriminación, en relación al Título Cuarto, Subtitulo Décimo, Capítulo II, y
 
-En los demás casos que así determine la ley y los previstos en las leyes especiales.
+XXXIX. En los demás casos que así determine la ley y los previstos en las leyes especiales.
 
 #### Capítulo IV · CAUSAS QUE EXCLUYEN EL DELITO
 
@@ -577,45 +577,45 @@ Son causas de inculpabilidad: el error de prohibición invencible, el estado de 
 
 A. Causas de atipicidad:
 
-Ausencia de conducta: La actividad o la inactividad se realice sin intervención de la voluntad del sujeto activo;
+I. Ausencia de conducta: La actividad o la inactividad se realice sin intervención de la voluntad del sujeto activo;
 
-Falte alguno de los elementos que integran la descripción legal del delito de que se trate;
+II. Falte alguno de los elementos que integran la descripción legal del delito de que se trate;
 
-Consentimiento del titular: Se actúe con el consentimiento del titular del bien jurídico afectado o del legitimado legalmente para otorgarlo, siempre y cuando se cumplan los siguientes requisitos:
+III. Consentimiento del titular: Se actúe con el consentimiento del titular del bien jurídico afectado o del legitimado legalmente para otorgarlo, siempre y cuando se cumplan los siguientes requisitos:
 
-Que se trate de un bien jurídico disponible;
+a) Que se trate de un bien jurídico disponible;
 
-Que el titular del bien jurídico, o quien esté legitimado para consentir, tenga la capacidad jurídica para disponer libremente del bien; y,
+b) Que el titular del bien jurídico, o quien esté legitimado para consentir, tenga la capacidad jurídica para disponer libremente del bien; y,
 
-Que el consentimiento sea expreso o tácito y no medie algún vicio del consentimiento.
+c) Que el consentimiento sea expreso o tácito y no medie algún vicio del consentimiento.
 
-Error de tipo: Se realice la acción o la omisión bajo un error invencible, respecto de alguno de los elementos que integran la descripción legal del delito de que se trate. En caso de que el error de tipo sea vencible se estará a lo establecido en el artículo 85 de este Código.
+IV. Error de tipo: Se realice la acción o la omisión bajo un error invencible, respecto de alguno de los elementos que integran la descripción legal del delito de que se trate. En caso de que el error de tipo sea vencible se estará a lo establecido en el artículo 85 de este Código.
 
 B. Causas de justificación:
 
-Consentimiento presunto. Se presume que hay consentimiento, cuando el hecho se realiza en circunstancias tales que permitan suponer fundadamente que, de haberse consultado al titular del bien o a quien esté legitimado para consentir, éstos hubiesen otorgado el consentimiento;
+I. Consentimiento presunto. Se presume que hay consentimiento, cuando el hecho se realiza en circunstancias tales que permitan suponer fundadamente que, de haberse consultado al titular del bien o a quien esté legitimado para consentir, éstos hubiesen otorgado el consentimiento;
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2021*
 
-Legítima defensa: Se repela una agresión real, actual o inminente y sin derecho, en defensa de bienes jurídicos propios o ajenos, siempre que exista necesidad de la defensa empleada y no medie provocación dolosa suficiente e inmediata por parte del agredido o de su defensor.
+II. Legítima defensa: Se repela una agresión real, actual o inminente y sin derecho, en defensa de bienes jurídicos propios o ajenos, siempre que exista necesidad de la defensa empleada y no medie provocación dolosa suficiente e inmediata por parte del agredido o de su defensor.
 
 Se presumirá que concurren los requisitos de la legítima defensa, respecto de aquél que cause un daño, lesión o privación de la vida a quien a través de la violencia, del escalamiento o por cualquier otro medio trate de penetrar sin derecho, a su hogar o sus dependencias, a los de su familia o los de cualquier persona que tenga el mismo deber de defender o al sitio donde se encuentren bienes jurídicos propios o ajenos de los que tenga la misma obligación; o bien, cuando lo encuentre en alguno de esos lugares, en circunstancias tales que revelen la posibilidad de una agresión;
 
-Estado de necesidad justificante: Se obre por la necesidad de salvaguardar un bien jurídico propio o ajeno, de un peligro real, actual o inminente, no ocasionado dolosamente por el sujeto, lesionando otro bien de menor valor que el salvaguardado, siempre que el peligro no sea evitable por otros medios y el sujeto activo no tuviere el deber jurídico de afrontarlo;
+III. Estado de necesidad justificante: Se obre por la necesidad de salvaguardar un bien jurídico propio o ajeno, de un peligro real, actual o inminente, no ocasionado dolosamente por el sujeto, lesionando otro bien de menor valor que el salvaguardado, siempre que el peligro no sea evitable por otros medios y el sujeto activo no tuviere el deber jurídico de afrontarlo;
 
-Cumplimiento de un deber o ejercicio de un derecho: La acción o la omisión se realicen en cumplimiento de un deber jurídico o en ejercicio de un derecho, siempre que exista necesidad racional de la conducta empleada para cumplirlo o ejercerlo.
+IV. Cumplimiento de un deber o ejercicio de un derecho: La acción o la omisión se realicen en cumplimiento de un deber jurídico o en ejercicio de un derecho, siempre que exista necesidad racional de la conducta empleada para cumplirlo o ejercerlo.
 
 C. Causas de inculpabilidad:
 
-Error de prohibición invencible: Se realice la acción o la omisión bajo un error invencible, respecto de la ilicitud de la conducta, ya sea porque el sujeto desconozca la existencia de la ley o el alcance de la misma o porque crea que está justificada su conducta. En caso de que el error de prohibición sea vencible se estará a lo establecido en el artículo 85 de este Código;
+I. Error de prohibición invencible: Se realice la acción o la omisión bajo un error invencible, respecto de la ilicitud de la conducta, ya sea porque el sujeto desconozca la existencia de la ley o el alcance de la misma o porque crea que está justificada su conducta. En caso de que el error de prohibición sea vencible se estará a lo establecido en el artículo 85 de este Código;
 
-Estado de necesidad disculpante: Se obre por la necesidad de salvaguardar un bien jurídico propio o ajeno, de un peligro real, actual o inminente, no ocasionado dolosamente por el sujeto, lesionando otro bien de igual valor que el salvaguardado, siempre que el peligro no sea evitable por otros medios y el sujeto activo no tuviere el deber jurídico de afrontarlo;
+II. Estado de necesidad disculpante: Se obre por la necesidad de salvaguardar un bien jurídico propio o ajeno, de un peligro real, actual o inminente, no ocasionado dolosamente por el sujeto, lesionando otro bien de igual valor que el salvaguardado, siempre que el peligro no sea evitable por otros medios y el sujeto activo no tuviere el deber jurídico de afrontarlo;
 
-Inimputabilidad y acción libre en su causa: Al momento de realizar el hecho típico, el agente no tenga la capacidad de comprender el carácter ilícito de aquél o de conducirse de acuerdo con esa comprensión, en virtud de padecer trastorno mental o desarrollo intelectual retardado, a no ser que el sujeto hubiese provocado su trastorno mental para en ese estado cometer el hecho, en cuyo caso responderá por el resultado típico producido en tal situación. Las acciones libres en su causa culposamente cometidas se resolverán conforme a las reglas generales de los delitos culposos.
+III. Inimputabilidad y acción libre en su causa: Al momento de realizar el hecho típico, el agente no tenga la capacidad de comprender el carácter ilícito de aquél o de conducirse de acuerdo con esa comprensión, en virtud de padecer trastorno mental o desarrollo intelectual retardado, a no ser que el sujeto hubiese provocado su trastorno mental para en ese estado cometer el hecho, en cuyo caso responderá por el resultado típico producido en tal situación. Las acciones libres en su causa culposamente cometidas se resolverán conforme a las reglas generales de los delitos culposos.
 
 Cuando la capacidad a que se refiere el párrafo anterior se encuentre considerablemente disminuida, se estará a lo dispuesto en el artículo 64 de este código.
 
-Inexigibilidad de otra conducta: En atención a las circunstancias que concurren en la realización de una conducta ilícita, no sea racionalmente exigible al sujeto una conducta diversa a la que realizó, en virtud de no haberse podido conducir conforme a derecho.
+IV. Inexigibilidad de otra conducta: En atención a las circunstancias que concurren en la realización de una conducta ilícita, no sea racionalmente exigible al sujeto una conducta diversa a la que realizó, en virtud de no haberse podido conducir conforme a derecho.
 
 Las causas que excluyen el delito se resolverán de oficio, en cualquier estado del proceso.
 
@@ -637,11 +637,11 @@ No hay concurso cuando se trate de un delito continuado o permanente.
 
 Tampoco existe concurso de delitos:
 
-Si las disposiciones legales violadas por el imputado o acusado son incompatibles entre sí. En este caso se aplicará la disposición que señale pena más grave;
+I. Si las disposiciones legales violadas por el imputado o acusado son incompatibles entre sí. En este caso se aplicará la disposición que señale pena más grave;
 
-Si uno o varios delitos constituyen un grado o grados de otro, o medio de ejecución. En este caso se aplicará la disposición que castigue este último; y,
+II. Si uno o varios delitos constituyen un grado o grados de otro, o medio de ejecución. En este caso se aplicará la disposición que castigue este último; y,
 
-Si un delito constituye un elemento de otro delito o una circunstancia agravante de su penalidad. En este caso se aplicará la disposición que castigue este último delito.
+III. Si un delito constituye un elemento de otro delito o una circunstancia agravante de su penalidad. En este caso se aplicará la disposición que castigue este último delito.
 
 ### Título TERCERO · PENAS, MEDIDAS DE SEGURIDAD Y CONSECUENCIAS JURÍDICAS APLICABLES A LAS PERSONAS MORALES
 
@@ -653,27 +653,27 @@ Catálogo de penas.
 
 Las penas son:
 
-Prisión;
+I. Prisión;
 
-Tratamiento en libertad de imputables;
+II. Tratamiento en libertad de imputables;
 
-Tratamiento en semilibertad;
+III. Tratamiento en semilibertad;
 
-Sanción pecuniaria;
+IV. Sanción pecuniaria;
 
-Trabajo en favor de la comunidad;
+V. Trabajo en favor de la comunidad;
 
-Trabajo obligatorio para la reparación del daño;
+VI. Trabajo obligatorio para la reparación del daño;
 
-Relegación;
+VII. Relegación;
 
-Confinamiento;
+VIII. Confinamiento;
 
-Prohibición de ir a una circunscripción territorial determinada o de residir en ella;
+IX. Prohibición de ir a una circunscripción territorial determinada o de residir en ella;
 
-Decomiso de los instrumentos, objetos y productos del delito; y,
+X. Decomiso de los instrumentos, objetos y productos del delito; y,
 
-Suspensión, privación e inhabilitación de derechos y funciones.
+XI. Suspensión, privación e inhabilitación de derechos y funciones.
 
 ###### Artículo 31.
 
@@ -681,33 +681,33 @@ Catálogo de medidas de seguridad.
 
 Son medidas de seguridad:
 
-Vigilancia de la autoridad;
+I. Vigilancia de la autoridad;
 
 *REFORMADA, P.O. 3 DE MAYO DE 2020*
 
-Tratamiento de inimputables o imputables disminuidos;
+II. Tratamiento de inimputables o imputables disminuidos;
 
 *REFORMADA, P.O. 3 DE MAYO DE 2020*
 
-Tratamiento de deshabituación o desintoxicación; y
+III. Tratamiento de deshabituación o desintoxicación; y
 
 *ADICIONADA, P.O. 3 DE MAYO DE 2020*
 
-Tratamiento integral especializado enfocado a la erradicación de la violencia política.
+IV. Tratamiento integral especializado enfocado a la erradicación de la violencia política.
 
 ###### Artículo 32.
 
 Las consecuencias jurídicas para las personas morales son:
 
-Suspensión;
+I. Suspensión;
 
-Disolución;
+II. Disolución;
 
-Prohibición de realizar determinadas operaciones;
+III. Prohibición de realizar determinadas operaciones;
 
-Remoción; e,
+IV. Remoción; e,
 
-Intervención.
+V. Intervención.
 
 ###### Artículo 33.
 
@@ -755,11 +755,11 @@ Concepto y duración.
 
 La semilibertad implica alternación de períodos de privación de la libertad y de tratamiento en libertad, con fines laborales, educativos o de salud, que conduzcan a la resocialización del sentenciado y se aplicará según las circunstancias del caso en la forma siguiente:
 
-Externación durante la semana de trabajo o educativa con internamiento de fin de semana;
+I. Externación durante la semana de trabajo o educativa con internamiento de fin de semana;
 
-Salida de fin de semana, con internamiento durante el resto de ésta; y,
+II. Salida de fin de semana, con internamiento durante el resto de ésta; y,
 
-Salida diurna con internamiento nocturno.
+III. Salida diurna con internamiento nocturno.
 
 Podrá imponerse como pena autónoma o como sustitutiva de la pena de prisión, en cuyo caso la duración no podrá exceder de la correspondiente a la pena de prisión sustituida.
 
@@ -805,15 +805,15 @@ De la reparación del daño.
 
 La reparación del daño comprende, según la naturaleza del delito de que se trate:
 
-El restablecimiento de las cosas al estado en que se encontraban antes de cometerse el delito;
+I. El restablecimiento de las cosas al estado en que se encontraban antes de cometerse el delito;
 
-La restitución de la cosa obtenida por el delito, incluyendo sus frutos y accesorios y, si no fuese posible, el pago de su valor actualizado. Si se trata de bienes fungibles, la autoridad judicial podrá condenar a la entrega de un objeto igual al que fuese materia de delito sin necesidad de recurrir a prueba pericial;
+II. La restitución de la cosa obtenida por el delito, incluyendo sus frutos y accesorios y, si no fuese posible, el pago de su valor actualizado. Si se trata de bienes fungibles, la autoridad judicial podrá condenar a la entrega de un objeto igual al que fuese materia de delito sin necesidad de recurrir a prueba pericial;
 
-El resarcimiento de los perjuicios ocasionados;
+III. El resarcimiento de los perjuicios ocasionados;
 
-El pago de salarios o percepciones correspondientes, cuando por lesiones se cause incapacidad para trabajar en oficio, arte o profesión, en los términos de la Ley Federal del Trabajo; y,
+IV. El pago de salarios o percepciones correspondientes, cuando por lesiones se cause incapacidad para trabajar en oficio, arte o profesión, en los términos de la Ley Federal del Trabajo; y,
 
-La reparación del daño moral sufrido por la víctima o las personas con derecho a la reparación, incluyendo el pago de los tratamientos curativos que, como consecuencia del delito, sean necesarios para la recuperación de la salud psíquica y física de la víctima.
+V. La reparación del daño moral sufrido por la víctima o las personas con derecho a la reparación, incluyendo el pago de los tratamientos curativos que, como consecuencia del delito, sean necesarios para la recuperación de la salud psíquica y física de la víctima.
 
 Se entiende como daño moral el sufrimiento que el delito origine a una persona, ya sea en sus sentimientos, afectos, creencias, decoro, honor, reputación, vida privada, configuración o aspecto físico. Así como la dolencia mental de cualquier clase que requiera asistencia o terapia psicológica o psiquiátrica.
 
@@ -845,25 +845,25 @@ Derecho a la reparación del daño.
 
 En orden de preferencia tiene derecho a la reparación del daño:
 
-La víctima:
+I. La víctima:
 
-El directamente afectado por el delito;
+a) El directamente afectado por el delito;
 
-Las agrupaciones, en los delitos que afectan intereses colectivos o difusos, siempre que su objeto se vincule directamente con esos intereses; o,
+b) Las agrupaciones, en los delitos que afectan intereses colectivos o difusos, siempre que su objeto se vincule directamente con esos intereses; o,
 
-Las comunidades indígenas, en los hechos punibles que impliquen discriminación o genocidio respecto de sus miembros o generen regresión demográfica, depredación de su hábitat, contaminación ambiental, explotación económica o alienación cultural.
+c) Las comunidades indígenas, en los hechos punibles que impliquen discriminación o genocidio respecto de sus miembros o generen regresión demográfica, depredación de su hábitat, contaminación ambiental, explotación económica o alienación cultural.
 
-En caso de muerte de la víctima, los ofendidos, con el presente orden de prelación:
+II. En caso de muerte de la víctima, los ofendidos, con el presente orden de prelación:
 
-El cónyuge, concubinario o la persona que hubiere vivido de forma permanente con la víctima durante, por lo menos, dos años anteriores al hecho;
+a) El cónyuge, concubinario o la persona que hubiere vivido de forma permanente con la víctima durante, por lo menos, dos años anteriores al hecho;
 
-Los dependientes económicos;
+b) Los dependientes económicos;
 
-Los descendientes consanguíneos o civiles;
+c) Los descendientes consanguíneos o civiles;
 
-Los ascendientes consanguíneos o civiles; o,
+d) Los ascendientes consanguíneos o civiles; o,
 
-Los parientes colaterales, consanguíneos o civiles, hasta el segundo grado.
+e) Los parientes colaterales, consanguíneos o civiles, hasta el segundo grado.
 
 ###### Artículo 46.
 
@@ -871,13 +871,13 @@ Otros obligados a reparar el daño.
 
 Están obligados a reparar el daño:
 
-Los tutores, curadores o custodios, por los ilícitos cometidos por los inimputables que estén bajo su autoridad;
+I. Los tutores, curadores o custodios, por los ilícitos cometidos por los inimputables que estén bajo su autoridad;
 
-Los patrones, por los delitos que cometan sus trabajadores, con motivo y en desempeño de sus servicios;
+II. Los patrones, por los delitos que cometan sus trabajadores, con motivo y en desempeño de sus servicios;
 
-Las sociedades, asociaciones y agrupaciones, por los delitos que sus integrantes o representantes legales cometan en el ejercicio y con motivo de sus funciones y en cualquier caso, si la comisión del ilícito les hubiere significado un ingreso patrimonial, pero en este supuesto su obligación se limitará al importe del beneficio obtenido. Se exceptúa de esta regla a la sociedad conyugal; y,
+III. Las sociedades, asociaciones y agrupaciones, por los delitos que sus integrantes o representantes legales cometan en el ejercicio y con motivo de sus funciones y en cualquier caso, si la comisión del ilícito les hubiere significado un ingreso patrimonial, pero en este supuesto su obligación se limitará al importe del beneficio obtenido. Se exceptúa de esta regla a la sociedad conyugal; y,
 
-El Estado y los municipios responderán solidariamente por los delitos que cometan sus servidores públicos, con motivo del ejercicio de sus funciones.
+IV. El Estado y los municipios responderán solidariamente por los delitos que cometan sus servidores públicos, con motivo del ejercicio de sus funciones.
 
 Queda a salvo el derecho del Estado y los municipios para ejercitar las acciones correspondientes contra el servidor público responsable.
 
@@ -997,9 +997,9 @@ Concepto de éstas sanciones.
 
 La suspensión consiste en la pérdida temporal de derechos y funciones y puede ser de dos clases:
 
-La que por ministerio de ley es consecuencia necesaria de otra pena; y,
+I. La que por ministerio de ley es consecuencia necesaria de otra pena; y,
 
-La que se impone como pena independiente.
+II. La que se impone como pena independiente.
 
 En el primer caso, la suspensión comienza y concluye con la pena de que es consecuencia.
 
@@ -1033,11 +1033,11 @@ Concepto, aplicación y duración.
 
 La vigilancia de la autoridad tendrá los siguientes caracteres:
 
-La que se impone por disposición expresa de la ley;
+I. La que se impone por disposición expresa de la ley;
 
-La que se podrá imponer, discrecionalmente a los responsables de los delitos de robo, lesiones y homicidio doloso; y,
+II. La que se podrá imponer, discrecionalmente a los responsables de los delitos de robo, lesiones y homicidio doloso; y,
 
-Aquellos casos en que la autoridad judicial lo considere conveniente.
+III. Aquellos casos en que la autoridad judicial lo considere conveniente.
 
 En el primer caso la duración de la vigilancia será señalada en la sentencia; en el segundo, la vigilancia comenzará a partir del momento en que el sentenciado extinga la pena de prisión, respecto del tercer caso, se estará al criterio del órgano judicial; lo señalado por las fracciones I y II de este artículo, no podrá exceder de un lapso de cinco años.
 
@@ -1095,21 +1095,21 @@ Definición y duración.
 
 Las consecuencias jurídicas que se podrán imponer a las personas morales son las siguientes:
 
-Suspensión: Consiste en la cesación de la actividad de la persona moral durante el tiempo que determine la autoridad judicial, la cual no podrá exceder de dos años;
+I. Suspensión: Consiste en la cesación de la actividad de la persona moral durante el tiempo que determine la autoridad judicial, la cual no podrá exceder de dos años;
 
 *REFORMADA, P.O. 30 DE NOVIEMBRE DE 2025*
 
-Disolución: Consiste en la conclusión definitiva de toda actividad social de la persona moral, además de la imposibilidad de constituir una nueva sociedad con el mismo objeto social e integrantes en forma real o encubierta, perdiendo definitivamente su personalidad jurídica, así como su capacidad de actuar de cualquier modo jurídica o comercialmente.
+II. Disolución: Consiste en la conclusión definitiva de toda actividad social de la persona moral, además de la imposibilidad de constituir una nueva sociedad con el mismo objeto social e integrantes en forma real o encubierta, perdiendo definitivamente su personalidad jurídica, así como su capacidad de actuar de cualquier modo jurídica o comercialmente.
 
 *ADICIONADO, P.O. 30 DE NOVIEMBRE DE 2025*
 
 La conclusión de toda actividad social se hará sin perjuicio de la realización de los actos necesarios para la disolución y liquidación total. En el caso de la disolución el juez designará en el mismo acto un liquidador que procederá a cumplir todas las obligaciones contraídas hasta entonces por la persona jurídica, inclusive, las responsabilidades derivadas del delito cometido, observando las disposiciones de ley sobre prelación de créditos, conforme a la naturaleza de éstos y de la entidad objeto de la liquidación;
 
-Prohibición de realizar determinados negocios u operaciones: Se refiere exclusivamente a los que determine la autoridad judicial, que deberán tener relación directa con el delito cometido y podrá ser hasta por cinco años;
+III. Prohibición de realizar determinados negocios u operaciones: Se refiere exclusivamente a los que determine la autoridad judicial, que deberán tener relación directa con el delito cometido y podrá ser hasta por cinco años;
 
-Remoción: Consiste en la sustitución de los administradores por uno designado por la autoridad judicial, durante un período máximo de tres años; e,
+IV. Remoción: Consiste en la sustitución de los administradores por uno designado por la autoridad judicial, durante un período máximo de tres años; e,
 
-Intervención: Consiste en la vigilancia de las funciones que realizan los órganos de representación de la persona moral, hasta por tres años.
+V. Intervención: Consiste en la vigilancia de las funciones que realizan los órganos de representación de la persona moral, hasta por tres años.
 
 *ADICIONADO, P.O. 30 DE NOVIEMBRE DE 2025*
 
@@ -1125,19 +1125,19 @@ El o los interventores tendrán derecho a acceder a todas las instalaciones y lo
 
 *ADICIONADA, P.O. 30 DE NOVIEMBRE DE 2025*
 
-Inhabilitación para obtener subvenciones y ayudas públicas, para contratar con el sector público y para gozar de beneficios e incentivos fiscales o de la seguridad social, por un plazo que no podrá exceder de quince años;
+VI. Inhabilitación para obtener subvenciones y ayudas públicas, para contratar con el sector público y para gozar de beneficios e incentivos fiscales o de la seguridad social, por un plazo que no podrá exceder de quince años;
 
 *ADICIONADA, P.O. 30 DE NOVIEMBRE DE 2025*
 
-Multa para personas jurídicas;
+VII. Multa para personas jurídicas;
 
 *ADICIONADA, P.O. 30 DE NOVIEMBRE DE 2025*
 
-Reparación de los daños y perjuicios; y
+VIII. Reparación de los daños y perjuicios; y
 
 *ADICIONADA, P.O. 30 DE NOVIEMBRE DE 2025*
 
-Publicación de la sentencia condenatoria;
+IX. Publicación de la sentencia condenatoria;
 
 *ADICIONADO, P.O. 30 DE NOVIEMBRE DE 2025*
 
@@ -1151,9 +1151,9 @@ A las personas jurídicas con o sin personalidad jurídica propia, que hayan com
 
 Para fijar la multa, el Juez o el Tribunal podrán tomar en cuenta las siguientes circunstancias:
 
-Cuando la punibilidad del delito señale la imposición de multa, los montos de ésta se cuadruplicarán tanto en su mínimo como en su máximo, y
+I. Cuando la punibilidad del delito señale la imposición de multa, los montos de ésta se cuadruplicarán tanto en su mínimo como en su máximo, y
 
-Cuando la punibilidad del delito señale la imposición de prisión, un año de prisión equivaldrá a 1,000 Unidades de Medida y Actualización y un mes de prisión a 100 días multa.
+II. Cuando la punibilidad del delito señale la imposición de prisión, un año de prisión equivaldrá a 1,000 Unidades de Medida y Actualización y un mes de prisión a 100 días multa.
 
 ###### Artículo 67 Ter.
 
@@ -1161,21 +1161,21 @@ Cuando la punibilidad del delito señale la imposición de prisión, un año de 
 
 En todo caso al imponer la pena o medida de seguridad a la persona jurídica se tendrá en cuenta para la individualización de las sanciones, lo siguiente:
 
-Su necesidad para prevenir la continuidad de la actividad delictiva o de sus efectos;
+I. Su necesidad para prevenir la continuidad de la actividad delictiva o de sus efectos;
 
-Sus consecuencias económicas y sociales, así como especialmente los efectos para los trabajadores;
+II. Sus consecuencias económicas y sociales, así como especialmente los efectos para los trabajadores;
 
-El puesto que en la estructura de la persona jurídica ocupa la persona o personas físicas involucradas en la comisión del delito y de la persona o personas físicas u órgano que incumplió el deber de control;
+III. El puesto que en la estructura de la persona jurídica ocupa la persona o personas físicas involucradas en la comisión del delito y de la persona o personas físicas u órgano que incumplió el deber de control;
 
-La magnitud de la inobservancia del debido control en su organización y la exigibilidad de conducirse conforme a la norma;
+IV. La magnitud de la inobservancia del debido control en su organización y la exigibilidad de conducirse conforme a la norma;
 
-El monto de dinero involucrado en la comisión del hecho delictivo, en su caso;
+V. El monto de dinero involucrado en la comisión del hecho delictivo, en su caso;
 
-La naturaleza jurídica y el volumen de negocios anual de la persona jurídica;
+VI. La naturaleza jurídica y el volumen de negocios anual de la persona jurídica;
 
-El grado de sujeción y cumplimiento de las disposiciones legales y reglamentarias, y
+VII. El grado de sujeción y cumplimiento de las disposiciones legales y reglamentarias, y
 
-El interés público de las consecuencias sociales y económicas o, en su caso, los daños que pudiera causar a la sociedad, la imposición de la pena.
+VIII. El interés público de las consecuencias sociales y económicas o, en su caso, los daños que pudiera causar a la sociedad, la imposición de la pena.
 
 ### Título CUARTO · APLICACIÓN DE PENAS Y MEDIDAS DE SEGURIDAD
 
@@ -1209,21 +1209,21 @@ Criterios de individualización.
 
 La autoridad judicial, al dictar sentencia condenatoria, determinará la pena y medida de seguridad establecida para cada delito y las individualizará dentro de los límites señalados, con base en la gravedad del delito, el grado de culpabilidad del sujeto activo y el bien jurídico dañado, tomando en cuenta:
 
-La naturaleza de la acción u omisión y los medios empleados para ejecutarla;
+I. La naturaleza de la acción u omisión y los medios empleados para ejecutarla;
 
-La magnitud del daño causado al bien jurídico o del peligro en que éste fue colocado;
+II. La magnitud del daño causado al bien jurídico o del peligro en que éste fue colocado;
 
-Las circunstancias de tiempo, lugar, modo y ocasión del hecho realizado;
+III. Las circunstancias de tiempo, lugar, modo y ocasión del hecho realizado;
 
-La forma y grado de intervención del sujeto activo en la comisión del delito; los vínculos de parentesco, amistad o relación entre el activo y el pasivo, así como su calidad y la de la víctima u ofendido;
+IV. La forma y grado de intervención del sujeto activo en la comisión del delito; los vínculos de parentesco, amistad o relación entre el activo y el pasivo, así como su calidad y la de la víctima u ofendido;
 
-Las condiciones fisiológicas y psíquicas específicas en que se encontraba el activo en el momento de la comisión del delito;
+V. Las condiciones fisiológicas y psíquicas específicas en que se encontraba el activo en el momento de la comisión del delito;
 
-Las circunstancias del activo y pasivo antes y durante la comisión del delito, que sean relevantes para individualizar la sanción, así como el comportamiento posterior del acusado con relación al delito cometido;
+VI. Las circunstancias del activo y pasivo antes y durante la comisión del delito, que sean relevantes para individualizar la sanción, así como el comportamiento posterior del acusado con relación al delito cometido;
 
-Las demás circunstancias especiales del sujeto activo, que sean relevantes para determinar la posibilidad que tuvo de haber ajustado su conducta a las exigencias de la norma; y,
+VII. Las demás circunstancias especiales del sujeto activo, que sean relevantes para determinar la posibilidad que tuvo de haber ajustado su conducta a las exigencias de la norma; y,
 
-Los motivos que lo impulsaron o determinaron a delinquir.
+VIII. Los motivos que lo impulsaron o determinaron a delinquir.
 
 Para la adecuada aplicación de las penas y medidas de seguridad, la autoridad judicial deberá tomar conocimiento directo del sujeto, de la víctima y de las circunstancias del hecho y, en su caso, los dictámenes periciales tendientes a conocer la personalidad del sujeto y los demás elementos conducentes.
 
@@ -1233,33 +1233,33 @@ Otras circunstancias de individualización.
 
 Además de las circunstancias señaladas en el artículo anterior, entre otras, se tomarán en consideración:
 
-Para agravar el grado de punibilidad del sentenciado, salvo cuando estén previstas en la ley como elementos o calificativas del delito de que se trate:
+I. Para agravar el grado de punibilidad del sentenciado, salvo cuando estén previstas en la ley como elementos o calificativas del delito de que se trate:
 
-Cometer el delito con el auxilio de otras personas. Particularmente si se trata de personas menores de edad o con discapacidad;
+a) Cometer el delito con el auxilio de otras personas. Particularmente si se trata de personas menores de edad o con discapacidad;
 
-Cometer el delito con motivo de una catástrofe pública o desgracia privada que hubiera sufrido la víctima;
+b) Cometer el delito con motivo de una catástrofe pública o desgracia privada que hubiera sufrido la víctima;
 
-Haber ocasionado el delito consecuencias sociales graves o haber puesto en peligro o afectado a un grupo o sector de la población;
+c) Haber ocasionado el delito consecuencias sociales graves o haber puesto en peligro o afectado a un grupo o sector de la población;
 
-La utilización para la comisión del delito, por parte del sentenciado, de habilidades o conocimientos obtenidos por haber pertenecido a un cuerpo de seguridad pública o privada;
+d) La utilización para la comisión del delito, por parte del sentenciado, de habilidades o conocimientos obtenidos por haber pertenecido a un cuerpo de seguridad pública o privada;
 
-Para disminuir el grado de punibilidad del sentenciado, salvo cuando hayan sido consideradas como circunstancias atenuantes del delito, entre otras, se tomarán en cuenta las siguientes:
+II. Para disminuir el grado de punibilidad del sentenciado, salvo cuando hayan sido consideradas como circunstancias atenuantes del delito, entre otras, se tomarán en cuenta las siguientes:
 
-Los estudios sociológicos, económicos, psicológicos y psiquiátricos que se relacionen con la conducta del acusado y el bien jurídico dañado;
+a) Los estudios sociológicos, económicos, psicológicos y psiquiátricos que se relacionen con la conducta del acusado y el bien jurídico dañado;
 
-Haber tratado espontánea e inmediatamente después de cometido el delito, de disminuir sus consecuencias, prestar auxilio a la víctima, o reparar el daño causado;
+b) Haber tratado espontánea e inmediatamente después de cometido el delito, de disminuir sus consecuencias, prestar auxilio a la víctima, o reparar el daño causado;
 
-Presentarse espontáneamente a las autoridades para facilitar su enjuiciamiento, salvo que esta conducta revele cinismo;
+c) Presentarse espontáneamente a las autoridades para facilitar su enjuiciamiento, salvo que esta conducta revele cinismo;
 
-Haberse demostrado plenamente que se causó un resultado mayor al querido o aceptado;
+d) Haberse demostrado plenamente que se causó un resultado mayor al querido o aceptado;
 
-Facilitar el enjuiciamiento, reconociendo judicialmente su autoría o participación;
+e) Facilitar el enjuiciamiento, reconociendo judicialmente su autoría o participación;
 
-Proporcionar datos verídicos para la identificación o localización de otros autores o partícipes del delito, siempre que esto no haya sido ya demostrado con pruebas o datos previamente recabados;
+f) Proporcionar datos verídicos para la identificación o localización de otros autores o partícipes del delito, siempre que esto no haya sido ya demostrado con pruebas o datos previamente recabados;
 
-Haber reparado espontáneamente el daño hasta antes de la sentencia o haber intentado repararlo en su totalidad; y,
+g) Haber reparado espontáneamente el daño hasta antes de la sentencia o haber intentado repararlo en su totalidad; y,
 
-Ser mayor de setenta años.
+h) Ser mayor de setenta años.
 
 ###### Artículo 72.
 
@@ -1285,15 +1285,15 @@ Racionalidad de la pena.
 
 La autoridad judicial, de oficio o a petición de parte, podrá prescindir de la imposición de la pena privativa o restrictiva de la libertad o sustituirla por una menos grave o por una medida de seguridad, cuando la imposición resulte notoriamente innecesaria e irracional, en razón de que el sujeto activo:
 
-Con motivo del delito cometido, haya sufrido consecuencias graves en su persona;
+I. Con motivo del delito cometido, haya sufrido consecuencias graves en su persona;
 
-Presente senilidad avanzada;
+II. Presente senilidad avanzada;
 
-Padezca enfermedad grave e incurable avanzada o precario estado de salud. En estos casos, la autoridad judicial tomará en cuenta el resultado de los dictámenes médicos y asentará con precisión, en la sentencia, las razones de su determinación.
+III. Padezca enfermedad grave e incurable avanzada o precario estado de salud. En estos casos, la autoridad judicial tomará en cuenta el resultado de los dictámenes médicos y asentará con precisión, en la sentencia, las razones de su determinación.
 
 Se exceptúa la reparación del daño y la sanción económica, por lo que no se podrá prescindir de su imposición; o,
 
-Haya cometido el delito durante el lapso en que sufriere en su persona una prolongada violencia de género producida por la víctima, que pusiere en serio peligro la integridad física del sujeto activo.
+IV. Haya cometido el delito durante el lapso en que sufriere en su persona una prolongada violencia de género producida por la víctima, que pusiere en serio peligro la integridad física del sujeto activo.
 
 #### Capítulo II · PUNIBILIDAD DE LA TENTATIVA
 
@@ -1345,13 +1345,13 @@ En relación a estos delitos, se tendrá en cuenta lo siguiente:
 
 *REFORMADA, P.O. 17 DE OCTUBRE DE 2019*
 
-Cuando a consecuencia de la conducta culposa de quien conduzca vehículos de transporte de pasajeros, escolar o de carga, de servicio público o privado, con autorización, permiso o licencia concedida por las autoridades competentes o sin cualquiera de ellas, se cometa el delito de lesiones, la sanción será de dos a seis años de prisión y multa de ciento cuarenta y cuatro a cuatrocientos treinta y dos veces la Unidad de Medida y Actualización, destitución del empleo, cargo o comisión e inhabilitación para obtener otros de igual naturaleza.
+I. Cuando a consecuencia de la conducta culposa de quien conduzca vehículos de transporte de pasajeros, escolar o de carga, de servicio público o privado, con autorización, permiso o licencia concedida por las autoridades competentes o sin cualquiera de ellas, se cometa el delito de lesiones, la sanción será de dos a seis años de prisión y multa de ciento cuarenta y cuatro a cuatrocientos treinta y dos veces la Unidad de Medida y Actualización, destitución del empleo, cargo o comisión e inhabilitación para obtener otros de igual naturaleza.
 
 Cuando a consecuencia de la conducta culposa descrita en el párrafo anterior, se cometa el delito de homicidio, la sanción será de cinco a diez años de prisión, y multa de trescientos sesenta a setecientos veinte veces la Unidad de Medida y Actualización, destitución del empleo, cargo o comisión e inhabilitación para obtener otros de igual naturaleza.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2017*
 
-Cuando por culpa y con motivo de tránsito de vehículos se cometa el delito de lesiones y el sujeto activo conduzca en estado de ebriedad o bajo el influjo de estupefacientes, psicotrópicos u otras sustancias que impidan o perturben su adecuada conducción, se le impondrá de dos a cinco años de prisión y multa de ciento cuarenta y cuatro hasta trecientas (sic) sesenta veces la Unidad de Medida y Actualización.
+II. Cuando por culpa y con motivo de tránsito de vehículos se cometa el delito de lesiones y el sujeto activo conduzca en estado de ebriedad o bajo el influjo de estupefacientes, psicotrópicos u otras sustancias que impidan o perturben su adecuada conducción, se le impondrá de dos a cinco años de prisión y multa de ciento cuarenta y cuatro hasta trecientas (sic) sesenta veces la Unidad de Medida y Actualización.
 
 *ADICIONADO, P.O. 1 DE JUNIO DE 2017*
 
@@ -1363,27 +1363,27 @@ En el caso de homicidio por la causa de hechos suscitados con motivo de transito
 
 *REFORMADA, P.O. 1 DE JUNIO DE 2017*
 
-Cuando por culpa y con motivo de tránsito de vehículos únicamente se cometa el delito de daños y el monto de éste exceda de doscientas cincuenta veces el salario mínimo se le aplicará al culpable la pena de prisión a que se refiere el primer párrafo de este artículo o una multa de dieciocho hasta trescientas sesenta veces la Unidad de Medida y Actualización;
+III. Cuando por culpa y con motivo de tránsito de vehículos únicamente se cometa el delito de daños y el monto de éste exceda de doscientas cincuenta veces el salario mínimo se le aplicará al culpable la pena de prisión a que se refiere el primer párrafo de este artículo o una multa de dieciocho hasta trescientas sesenta veces la Unidad de Medida y Actualización;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 1 DE JUNIO DE 2017*
 
-Cuando por causa del uso durante la conducción del vehículo, de radio, teléfono celular o cualquier otro aparato de comunicación, salvo que se utilice con tecnología de manos libres u otra tecnología, que motive la distracción del conductor, se cometa el delito lesiones, se le aplicará al culpable la pena de uno a cinco años de prisión o una multa de setenta y dos hasta trecientas (sic) sesenta veces la Unidad de Medida y Actualización.
+IV. Cuando por causa del uso durante la conducción del vehículo, de radio, teléfono celular o cualquier otro aparato de comunicación, salvo que se utilice con tecnología de manos libres u otra tecnología, que motive la distracción del conductor, se cometa el delito lesiones, se le aplicará al culpable la pena de uno a cinco años de prisión o una multa de setenta y dos hasta trecientas (sic) sesenta veces la Unidad de Medida y Actualización.
 
 En el caso de homicidio por la causa descrita en el párrafo anterior la sanción será tres a seis años de prisión y multa de doscientas dieciséis hasta cuatrocientas treinta y dos veces la Unidad de Medida y Actualización; y,
 
 *REFORMADA [N. DE E. REUBICADA], P.O. 1 DE JUNIO DE 2017*
 
-La calificación de la gravedad de la culpa queda al prudente arbitrio de la autoridad judicial, quien deberá tomar en consideración los criterios de individualización de sanciones a que se refiere éste código y las especiales siguientes:
+V. La calificación de la gravedad de la culpa queda al prudente arbitrio de la autoridad judicial, quien deberá tomar en consideración los criterios de individualización de sanciones a que se refiere éste código y las especiales siguientes:
 
-La mayor o menor facilidad de prever y evitar el daño que resultó;
+a) La mayor o menor facilidad de prever y evitar el daño que resultó;
 
-Si para ello bastaban una reflexión o atención ordinaria y conocimiento comunes en algún arte o ciencia;
+b) Si para ello bastaban una reflexión o atención ordinaria y conocimiento comunes en algún arte o ciencia;
 
-Si el sentenciado ha delinquido anteriormente en circunstancias semejantes;
+c) Si el sentenciado ha delinquido anteriormente en circunstancias semejantes;
 
-Si tuvo tiempo para obrar con la reflexión y cuidado necesarios; y,
+d) Si tuvo tiempo para obrar con la reflexión y cuidado necesarios; y,
 
-El estado del equipo, vías y demás condiciones de funcionamiento mecánico; tratándose de infracciones cometidas en los servicios de empresas transportadoras y en general por conductores de vehículos.
+e) El estado del equipo, vías y demás condiciones de funcionamiento mecánico; tratándose de infracciones cometidas en los servicios de empresas transportadoras y en general por conductores de vehículos.
 
 ###### Artículo 79 Bis.
 
@@ -1459,9 +1459,9 @@ Cuando se trate de infractores primarios, que hayan observado buena conducta con
 
 Las sanciones impuestas por delitos contra el Estado podrán ser conmutadas por:
 
-La de prisión, por confinamiento, que será de igual duración que aquélla; y,
+I. La de prisión, por confinamiento, que será de igual duración que aquélla; y,
 
-La de confinamiento por multa de veinte a doscientos días de salario.
+II. La de confinamiento por multa de veinte a doscientos días de salario.
 
 Quedará sin efecto la sustitución, a que se refieren las fracciones anteriores, si el sentenciado siendo solvente no paga la multa y la reparación del daño dentro del término que se le fije, que no podrá ser mayor de un mes.
 
@@ -1485,9 +1485,9 @@ Revocación de la sustitución.
 
 La autoridad judicial podrá dejar sin efecto la sustitución y ordenar que se ejecute la pena de prisión impuesta:
 
-Cuando el sentenciado no cumpla con las condiciones que le fueran señaladas; salvo que la autoridad judicial estime conveniente apercibirlo, en cuyo caso, se fijará garantía para asegurar el cumplimiento de las condiciones; o,
+I. Cuando el sentenciado no cumpla con las condiciones que le fueran señaladas; salvo que la autoridad judicial estime conveniente apercibirlo, en cuyo caso, se fijará garantía para asegurar el cumplimiento de las condiciones; o,
 
-Cuando al sentenciado se le condene en otro proceso por delito doloso; si el nuevo delito carece de trascendencia social o es culposo, la autoridad judicial resolverá si debe aplicarse la pena sustituida.
+II. Cuando al sentenciado se le condene en otro proceso por delito doloso; si el nuevo delito carece de trascendencia social o es culposo, la autoridad judicial resolverá si debe aplicarse la pena sustituida.
 
 En caso de hacerse efectiva la pena de prisión sustituida, se tomará en cuenta el tiempo durante el cual el sentenciado hubiera cumplido la pena sustitutiva.
 
@@ -1511,15 +1511,15 @@ La suspensión condicional de la condena comprenderá la pena de prisión y la m
 
 El Juez de Control o el Tribunal Penal Oral, en su caso, al dictar sentencia condenatoria, suspenderá motivadamente la ejecución de las penas, a petición de parte o de oficio, si concurren los requisitos siguientes:
 
-Que el sentenciado haya delinquido por primera vez;
+I. Que el sentenciado haya delinquido por primera vez;
 
-Que tenga modo honesto de vivir y haya observado buena conducta con anterioridad al delito, probada por hechos positivos;
+II. Que tenga modo honesto de vivir y haya observado buena conducta con anterioridad al delito, probada por hechos positivos;
 
-Que durante el proceso no se haya sustraído a la acción de la justicia;
+III. Que durante el proceso no se haya sustraído a la acción de la justicia;
 
-Que la duración de la pena de prisión no exceda de tres años; y,
+IV. Que la duración de la pena de prisión no exceda de tres años; y,
 
-Que haya pagado o cubierto la reparación del daño.
+V. Que haya pagado o cubierto la reparación del daño.
 
 ###### Artículo 94.
 
@@ -1529,17 +1529,17 @@ El plazo de suspensión de la ejecución de la pena será de dos a cinco años q
 
 El beneficiado con la suspensión condicional, estará obligado a:
 
-Observar buena conducta durante el término de suspensión;
+I. Observar buena conducta durante el término de suspensión;
 
-Presentarse mensualmente ante las autoridades encargadas de la ejecución de penas y medidas de seguridad, las que le otorgarán el salvoconducto respectivo;
+II. Presentarse mensualmente ante las autoridades encargadas de la ejecución de penas y medidas de seguridad, las que le otorgarán el salvoconducto respectivo;
 
-Quedar sujeto a la vigilancia de la autoridad;
+III. Quedar sujeto a la vigilancia de la autoridad;
 
-Presentarse ante las autoridades judiciales o antes las encargadas de la ejecución de penas y medidas de seguridad cuantas veces sea requerido para ello;
+IV. Presentarse ante las autoridades judiciales o antes las encargadas de la ejecución de penas y medidas de seguridad cuantas veces sea requerido para ello;
 
-Comunicar a las autoridades del órgano ejecutor de penas sus cambios de domicilio; y,
+V. Comunicar a las autoridades del órgano ejecutor de penas sus cambios de domicilio; y,
 
-No ausentarse del Estado sin previo permiso de las autoridades encargadas de la ejecución de penas y medidas de seguridad.
+VI. No ausentarse del Estado sin previo permiso de las autoridades encargadas de la ejecución de penas y medidas de seguridad.
 
 ###### Artículo 96.
 
@@ -1575,29 +1575,29 @@ Causas de extinción.
 
 La pretensión punitiva y la potestad para ejecutar las penas y medidas de seguridad, se extinguen por:
 
-Cumplimiento de la pena o medida de seguridad;
+I. Cumplimiento de la pena o medida de seguridad;
 
-Muerte del imputado o sentenciado;
+II. Muerte del imputado o sentenciado;
 
-Reconocimiento de la inocencia del sentenciado;
+III. Reconocimiento de la inocencia del sentenciado;
 
-Perdón del ofendido en los delitos de querella o por cualquier otro acto equivalente;
+IV. Perdón del ofendido en los delitos de querella o por cualquier otro acto equivalente;
 
-Rehabilitación;
+V. Rehabilitación;
 
-Conclusión del tratamiento de inimputables;
+VI. Conclusión del tratamiento de inimputables;
 
-Indulto;
+VII. Indulto;
 
-Amnistía;
+VIII. Amnistía;
 
-Prescripción;
+IX. Prescripción;
 
-Supresión del tipo penal;
+X. Supresión del tipo penal;
 
-Existencia de una sentencia anterior dictada en proceso seguido por los mismos hechos; y,
+XI. Existencia de una sentencia anterior dictada en proceso seguido por los mismos hechos; y,
 
-Las demás que se establezcan en la ley.
+XII. Las demás que se establezcan en la ley.
 
 ###### Artículo 103.
 
@@ -1731,23 +1731,23 @@ Plazos para la prescripción de la pretensión punitiva.
 
 Los plazos para la prescripción de la pretensión punitiva serán continuos; en ellos se considerará el delito con sus modalidades y se contarán a partir de:
 
-El momento en que se consumó el delito, si es instantáneo;
+I. El momento en que se consumó el delito, si es instantáneo;
 
-El momento en que cesó la consumación, si el delito es permanente;
+II. El momento en que cesó la consumación, si el delito es permanente;
 
-El día en que se realizó la última conducta, si el delito es continuado;
-
-*REFORMADA, P.O. 24 DE MAYO DE 2020*
-
-El momento en que se realizó el último acto de ejecución o se omitió la conducta debida, si se trata de tentativa;
+III. El día en que se realizó la última conducta, si el delito es continuado;
 
 *REFORMADA, P.O. 24 DE MAYO DE 2020*
 
-El día en que el Ministerio Público haya recibido el oficio correspondiente, en los casos en que se hubiere librado orden de reaprehensión o presentación, respecto del procesado que se haya sustraído de la acción de la justicia; y
+IV. El momento en que se realizó el último acto de ejecución o se omitió la conducta debida, si se trata de tentativa;
+
+*REFORMADA, P.O. 24 DE MAYO DE 2020*
+
+V. El día en que el Ministerio Público haya recibido el oficio correspondiente, en los casos en que se hubiere librado orden de reaprehensión o presentación, respecto del procesado que se haya sustraído de la acción de la justicia; y
 
 *ADICIONADA, P.O. 24 DE MAYO DE 2020*
 
-En el caso de que la víctima directa del delito sea persona que no tenga la capacidad de comprender el significado del hecho, correrá a partir del momento en que el Ministerio Público tuviera conocimiento del hecho.
+VI. En el caso de que la víctima directa del delito sea persona que no tenga la capacidad de comprender el significado del hecho, correrá a partir del momento en que el Ministerio Público tuviera conocimiento del hecho.
 
 ###### Artículo 119.
 
@@ -1769,11 +1769,11 @@ Prescripción según el tipo de pena.
 
 La pretensión punitiva respecto de delitos que se investigan de oficio prescribirá:
 
-En un plazo igual al término medio aritmético de la pena privativa de la libertad, incluidas las modalidades del delito cometido, pero en ningún caso será menor de tres años; y,
+I. En un plazo igual al término medio aritmético de la pena privativa de la libertad, incluidas las modalidades del delito cometido, pero en ningún caso será menor de tres años; y,
 
 Esta regla se aplicará cuando la pena privativa de la libertad esté señalada en forma conjunta o alterna con otra diversa.
 
-En un año, si el delito se sanciona con pena no privativa de la libertad.
+II. En un año, si el delito se sanciona con pena no privativa de la libertad.
 
 ###### Artículo 122.
 
@@ -1805,13 +1805,13 @@ Suspensión de la prescripción.
 
 El cómputo de la prescripción se suspenderá:
 
-Durante el trámite de extradición internacional o con entidades federativas o el distrito federal;
+I. Durante el trámite de extradición internacional o con entidades federativas o el distrito federal;
 
-Cuando se toma un criterio de oportunidad; por la suspensión del proceso a prueba; y por formas alternativas de justicia, cuando estas medidas no extingan la acción penal;
+II. Cuando se toma un criterio de oportunidad; por la suspensión del proceso a prueba; y por formas alternativas de justicia, cuando estas medidas no extingan la acción penal;
 
-Por la declaración formal de que el imputado se ha sustraído a la acción de la justicia. En este caso, el término de la suspensión no podrá exceder de un tiempo igual al de la prescripción de la acción; sobrevenido éste, continuará corriendo ese plazo; y,
+III. Por la declaración formal de que el imputado se ha sustraído a la acción de la justicia. En este caso, el término de la suspensión no podrá exceder de un tiempo igual al de la prescripción de la acción; sobrevenido éste, continuará corriendo ese plazo; y,
 
-Cuando la realización de la audiencia de debate se suspenda por causas atribuibles a la defensa, con el propósito de obstaculizar el normal desarrollo de aquella, según declaración que efectuará la autoridad judicial en resolución fundada.
+IV. Cuando la realización de la audiencia de debate se suspenda por causas atribuibles a la defensa, con el propósito de obstaculizar el normal desarrollo de aquella, según declaración que efectuará la autoridad judicial en resolución fundada.
 
 Desaparecida la causa de la suspensión, el plazo de la prescripción continuará su curso.
 
@@ -1863,19 +1863,19 @@ Prescripción de antecedentes penales.
 
 Los antecedentes penales prescriben con todos sus efectos, conforme a las siguientes reglas:
 
-Que se haya cubierto la reparación del daño y pago de la multa, y
+I. Que se haya cubierto la reparación del daño y pago de la multa, y
 
-Que haya transcurrido a partir de la fecha de la sentencia firme sin que el sentenciado haya cometido delito doloso alguno o se encuentre bajo proceso penal:
+II. Que haya transcurrido a partir de la fecha de la sentencia firme sin que el sentenciado haya cometido delito doloso alguno o se encuentre bajo proceso penal:
 
-Un año cuando la pena no sea privativa de libertad;
+a) Un año cuando la pena no sea privativa de libertad;
 
-Dos años cuando se trate de penas por delitos culposos; o
+b) Dos años cuando se trate de penas por delitos culposos; o
 
-Tres años para las restantes penas.
+c) Tres años para las restantes penas.
 
 Quedan excluidos de la presente disposición los antecedentes penales que se deriven de delitos considerados como graves, el robo agravado y aquellos casos en que el solicitante haya sido sentenciado en forma ejecutoriada por delito doloso, en un proceso penal distinto al proceso de prescripción que solicita.
 
-Este beneficio únicamente se otorgará por un solo proceso y en una sola ocasión.
+III. Este beneficio únicamente se otorgará por un solo proceso y en una sola ocasión.
 
 Las personas que conforme a este artículo tengan derecho a obtener la prescripción de sus antecedentes penales, lo solicitaran por escrito ante el Juez de Ejecución, el cual convocará a una audiencia para decidir en forma definitiva dentro de los cinco días hábiles siguientes, citando al efecto al solicitante, a su defensor, y al titular de la Dirección de Ejecución de Penas y Medidas de Seguridad, para determinar y en su caso declarar si es procedente la prescripción del antecedente penal. El Juez de Ejecución deberá dictar la resolución respectiva sobre la prescripción de los antecedentes penales en la misma audiencia o de no ser materialmente posible, en un plazo que no exceda de cinco días hábiles a partir de la misma.
 
@@ -1901,11 +1901,11 @@ Nadie puede ser juzgado dos veces por los mismos hechos, ya sea que en el juicio
 
 Cuando existan en contra de la misma persona y por la misma conducta:
 
-Dos procedimientos distintos, se archivará o sobreseerá de oficio el que se haya iniciado en segundo término;
+I. Dos procedimientos distintos, se archivará o sobreseerá de oficio el que se haya iniciado en segundo término;
 
-Una sentencia y un procedimiento distinto, se archivará o se sobreseerá de oficio el procedimiento distinto; o,
+II. Una sentencia y un procedimiento distinto, se archivará o se sobreseerá de oficio el procedimiento distinto; o,
 
-Dos sentencias, dictadas en procesos distintos, se hará la declaratoria de nulidad de la sentencia que corresponda al proceso que se inició en segundo término y se extinguirán sus efectos.
+III. Dos sentencias, dictadas en procesos distintos, se hará la declaratoria de nulidad de la sentencia que corresponda al proceso que se inició en segundo término y se extinguirán sus efectos.
 
 ## Libro SEGUNDO · DE LOS DELITOS
 
@@ -1957,31 +1957,31 @@ A quien cause a otro un daño o alteración en su salud, se le impondrán:
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-De tres a seis meses de prisión o multa de dieciocho a treinta y seis veces la Unidad de Medida y Actualización o ambas penas, si las lesiones tardan en sanar hasta quince días;
+I. De tres a seis meses de prisión o multa de dieciocho a treinta y seis veces la Unidad de Medida y Actualización o ambas penas, si las lesiones tardan en sanar hasta quince días;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-De seis meses a dos años de prisión y multa de treinta y seis a ciento cuarenta y cuatro veces la Unidad de Medida y Actualización, cuando tarden en sanar más de quince días y menos de sesenta;
+II. De seis meses a dos años de prisión y multa de treinta y seis a ciento cuarenta y cuatro veces la Unidad de Medida y Actualización, cuando tarden en sanar más de quince días y menos de sesenta;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-De dos a tres años seis meses de prisión y multa de ciento cuarenta y cuatro a doscientas dieciséis veces la Unidad de Medida y Actualización, si tardan en sanar más de sesenta días;
+III. De dos a tres años seis meses de prisión y multa de ciento cuarenta y cuatro a doscientas dieciséis veces la Unidad de Medida y Actualización, si tardan en sanar más de sesenta días;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-De cuatro a seis años de prisión y multa de doscientos ochenta y ocho a cuatrocientas treinta y dos veces la Unidad de Medida y Actualización, cuando pongan en peligro la vida;
+IV. De cuatro a seis años de prisión y multa de doscientos ochenta y ocho a cuatrocientas treinta y dos veces la Unidad de Medida y Actualización, cuando pongan en peligro la vida;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-De dos a ocho años de prisión y multa de ciento cuarenta y cuatro a quinientas setenta y seis veces la Unidad de Medida y Actualización, cuando dejen cicatriz perpetua y notable en la cara o en un pabellón auricular;
+V. De dos a ocho años de prisión y multa de ciento cuarenta y cuatro a quinientas setenta y seis veces la Unidad de Medida y Actualización, cuando dejen cicatriz perpetua y notable en la cara o en un pabellón auricular;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-De tres a nueve años de prisión y multa de doscientas dieciséis a seiscientas cuarenta y ocho veces la Unidad de Medida y Actualización, cuando disminuyan alguna facultad o el normal funcionamiento de un órgano o de un miembro; y,
+VI. De tres a nueve años de prisión y multa de doscientas dieciséis a seiscientas cuarenta y ocho veces la Unidad de Medida y Actualización, cuando disminuyan alguna facultad o el normal funcionamiento de un órgano o de un miembro; y,
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-De tres a diez años de prisión y multa de doscientas dieciséis a setecientas veinte veces la Unidad de Medida y Actualización, si producen la pérdida de cualquier función orgánica, de un miembro, de un órgano o de una facultad o causen una enfermedad incurable o una deformidad incorregible.
+VII. De tres a diez años de prisión y multa de doscientas dieciséis a setecientas veinte veces la Unidad de Medida y Actualización, si producen la pérdida de cualquier función orgánica, de un miembro, de un órgano o de una facultad o causen una enfermedad incurable o una deformidad incorregible.
 
 ###### Artículo 141.
 
@@ -2035,39 +2035,39 @@ Existen razones de género cuando se acredite cualquiera de las siguientes circu
 
 *ADICIONADA, P.O. 11 DE DICIEMBRE DE 2011*
 
-El cuerpo de la víctima presente signos de violencia sexual de cualquier tipo;
+I. El cuerpo de la víctima presente signos de violencia sexual de cualquier tipo;
 
 *REFORMADA, P.O. 19 DE MARZO DE 2020*
 
-El cuerpo de la víctima presente lesiones infamantes o degradantes o mutilaciones, previas o posteriores a la privación de la vida o actos de necrofilia;
+II. El cuerpo de la víctima presente lesiones infamantes o degradantes o mutilaciones, previas o posteriores a la privación de la vida o actos de necrofilia;
 
 *REFORMADA, P.O. 17 DE JUNIO DE 2021*
 
-Existan antecedentes o datos de prueba que acrediten que el sujeto activo ha cometido amenazas, acoso, violencia, lesiones o cualquier tipo de violencia previstas (sic) la Ley de las Mujeres para una Vida sin Violencia vigente en el Estado, en contra de la víctima;
+III. Existan antecedentes o datos de prueba que acrediten que el sujeto activo ha cometido amenazas, acoso, violencia, lesiones o cualquier tipo de violencia previstas (sic) la Ley de las Mujeres para una Vida sin Violencia vigente en el Estado, en contra de la víctima;
 
 *REFORMADA, P.O. 17 DE JUNIO DE 2021*
 
-El cuerpo de la víctima sea expuesto, depositado, arrojado, ocultado o enterrado en un lugar público;
+IV. El cuerpo de la víctima sea expuesto, depositado, arrojado, ocultado o enterrado en un lugar público;
 
 *REFORMADA, P.O. 17 DE JUNIO DE 2021*
 
-La víctima haya sido incomunicada, cualquiera que sea el tiempo previo a su fallecimiento;
+V. La víctima haya sido incomunicada, cualquiera que sea el tiempo previo a su fallecimiento;
 
 *REFORMADA, P.O. 19 DE MARZO DE 2020*
 
-Que entre la víctima y el sujeto activo exista o haya existido una relación de parentesco por consanguinidad o afinidad, de matrimonio, concubinato, sociedad de convivencia, noviazgo o cualquier otra relación sentimental o afectiva;
+VI. Que entre la víctima y el sujeto activo exista o haya existido una relación de parentesco por consanguinidad o afinidad, de matrimonio, concubinato, sociedad de convivencia, noviazgo o cualquier otra relación sentimental o afectiva;
 
 *REFORMADA, P.O. 25 DE DICIEMBRE DE 2018*
 
-Entre el activo y la víctima hubo o haya existido una relación laboral, docente o otro que implique confianza, subordinación o superioridad; o
+VII. Entre el activo y la víctima hubo o haya existido una relación laboral, docente o otro que implique confianza, subordinación o superioridad; o
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2021*
 
-Cuando la víctima se haya encontrado en un estado de indefensión, entendiéndose esta como la situación de desprotección real o incapacidad que imposibilite su defensa o la solicitud de auxilio, incluyendo aquellos casos en los que el sujeto activo le hubiere suministrado estupefacientes o psicotrópicos para ocasionar la inconciencia a la víctima;
+VIII. Cuando la víctima se haya encontrado en un estado de indefensión, entendiéndose esta como la situación de desprotección real o incapacidad que imposibilite su defensa o la solicitud de auxilio, incluyendo aquellos casos en los que el sujeto activo le hubiere suministrado estupefacientes o psicotrópicos para ocasionar la inconciencia a la víctima;
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2021*
 
-Que el sujeto activo haya obligado a la víctima a ejercer prostitución o haya ejercido actos de trata de personas en agravio de la víctima.
+IX. Que el sujeto activo haya obligado a la víctima a ejercer prostitución o haya ejercido actos de trata de personas en agravio de la víctima.
 
 *REFORMADO, P.O. 25 DE DICIEMBRE DE 2018*
 
@@ -2093,11 +2093,11 @@ Comete el delito de aborto quien provoque la muerte del producto de la concepci�
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-De uno a cinco años de prisión y multa de setenta y dos a trescientas sesenta veces la Unidad de Medida y Actualización, si se obra con el consentimiento de la mujer embarazada; y,
+I. De uno a cinco años de prisión y multa de setenta y dos a trescientas sesenta veces la Unidad de Medida y Actualización, si se obra con el consentimiento de la mujer embarazada; y,
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-De tres a ocho años de prisión y multa (sic) doscientas ochenta y ocho a quinientas setenta y seis veces la Unidad de Medida y Actualización, si se obra sin consentimiento de la mujer embarazada.
+II. De tres a ocho años de prisión y multa (sic) doscientas ochenta y ocho a quinientas setenta y seis veces la Unidad de Medida y Actualización, si se obra sin consentimiento de la mujer embarazada.
 
 ###### Artículo 149.
 
@@ -2113,13 +2113,13 @@ Se impondrá de uno a tres años de prisión y multa de setenta y dos a doscient
 
 Son causas excluyentes de la responsabilidad penal la muerte dada al producto de la concepción:
 
-Cuando aquélla sea resultado de una conducta culposa de la mujer embarazada. En este caso deberá darse el aviso correspondiente al Ministerio Público;
+I. Cuando aquélla sea resultado de una conducta culposa de la mujer embarazada. En este caso deberá darse el aviso correspondiente al Ministerio Público;
 
 *REFORMADA [N. DE E. REPUBLICADA], P.O. 31 DE DICIEMBRE DE 2017*
 
-Cuando el embarazo sea resultado del delito de violación; y,
+II. Cuando el embarazo sea resultado del delito de violación; y,
 
-Cuando de no provocarse el aborto, la mujer embarazada corra peligro de muerte a juicio del médico que la asista, oyendo éste el dictamen de otro médico, siempre que esto fuere posible y no sea peligrosa la demora.
+III. Cuando de no provocarse el aborto, la mujer embarazada corra peligro de muerte a juicio del médico que la asista, oyendo éste el dictamen de otro médico, siempre que esto fuere posible y no sea peligrosa la demora.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2017*
 
@@ -2329,11 +2329,11 @@ Si para la comisión del delito, el sujeto activo se valió de su profesión, ca
 
 Se aplicará de uno a cinco años de prisión y multa de setenta y dos a trescientas sesenta veces la Unidad de Medida y Actualización, a quien sin consentimiento de otro y para conocer algún secreto, intimidad personal o comunicación reservada:
 
-Se apodere de documentos u objetos de cualquier clase;
+I. Se apodere de documentos u objetos de cualquier clase;
 
-Reproduzca dichos documentos u objetos; y,
+II. Reproduzca dichos documentos u objetos; y,
 
-Utilice medios técnicos para escuchar, observar, transmitir, grabar o reproducir la imagen o el sonido.
+III. Utilice medios técnicos para escuchar, observar, transmitir, grabar o reproducir la imagen o el sonido.
 
 #### Capítulo XI · CHANTAJE
 
@@ -2357,9 +2357,9 @@ Se impondrán las mismas penas y multas establecidas en el presente artículo, a
 
 Se aplicará de tres meses a un año de prisión y multa de dieciocho a setenta y dos veces la Unidad de Medida y Actualización:
 
-Al que de cualquier modo amenace a otro con causarle un mal en su persona, en sus bienes, en su honor o en sus derechos o en la persona, honor, bienes o derechos de alguien con quien esté ligado con algún vínculo; y,
+I. Al que de cualquier modo amenace a otro con causarle un mal en su persona, en sus bienes, en su honor o en sus derechos o en la persona, honor, bienes o derechos de alguien con quien esté ligado con algún vínculo; y,
 
-Al que por medio de amenazas de cualquier género trate de impedir que otro ejecute lo que tiene derecho a hacer.
+II. Al que por medio de amenazas de cualquier género trate de impedir que otro ejecute lo que tiene derecho a hacer.
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE MAYO DE 2020*
 
@@ -2375,9 +2375,9 @@ Si el sujeto activo cumple su amenaza se acumularán la sanción de ésta y la d
 
 Si el sujeto activo consigue lo que se propone, se observarán las reglas siguientes:
 
-Si lo que exigió y recibió fue dinero o algún documento o cosa estimable en dinero, se le aplicarán las penas del robo con violencia; y,
+I. Si lo que exigió y recibió fue dinero o algún documento o cosa estimable en dinero, se le aplicarán las penas del robo con violencia; y,
 
-Si exigió que el sujeto pasivo cometiera un delito, se acumulará a las penas del delito de amenazas, la que corresponda por su participación en el delito o delitos que resulten.
+II. Si exigió que el sujeto pasivo cometiera un delito, se acumulará a las penas del delito de amenazas, la que corresponda por su participación en el delito o delitos que resulten.
 
 #### Capítulo XIII · USURPACIÓN DE IDENTIDAD (REPUBLICADO, P.O. 31 DE MARZO DE 2022)
 
@@ -2393,15 +2393,15 @@ Se considerará equiparable al delito de usurpación de identidad y se impondrá
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-A quien por el uso de medio electrónico o telemático, obtenga algún lucro indebido para sí o para otro o genere un daño a otro, valiéndose de alguna manipulación informática o intercepción de datos de envío, cuyo objeto sea el empleo no autorizado de datos personales o el acceso no autorizado a base de datos automatizados para suplantar identidades.
+I. A quien por el uso de medio electrónico o telemático, obtenga algún lucro indebido para sí o para otro o genere un daño a otro, valiéndose de alguna manipulación informática o intercepción de datos de envío, cuyo objeto sea el empleo no autorizado de datos personales o el acceso no autorizado a base de datos automatizados para suplantar identidades.
 
 *REFORMADA, P.O. 28 DE JUNIO DE 2018*
 
-Al que por sí o por otra persona adquiera, transfiera, posea y utilice por cualquier medio, información personal y financiera de un tercero sin su autorización, con la intención de usurpar o suplantar su identidad, para cometer ofensas, adquirir bienes, contratar servicios; obtener créditos, documentos, recursos monetarios o beneficios financieros en perjuicio de las finanzas de un tercero.
+II. Al que por sí o por otra persona adquiera, transfiera, posea y utilice por cualquier medio, información personal y financiera de un tercero sin su autorización, con la intención de usurpar o suplantar su identidad, para cometer ofensas, adquirir bienes, contratar servicios; obtener créditos, documentos, recursos monetarios o beneficios financieros en perjuicio de las finanzas de un tercero.
 
 *REFORMADA, P.O. 31 DE MARZO DE 2022*
 
-Al que por sí o por interpósita persona, asuma, adquiera, trasfiera, posea y utilice por cualquier medio, o se apropie, o suplante de manera ilícita cualquier instrumento, o dispositivo de material de identificación del usuario, ya sea una tarjeta plástica con una banda magnética, micro chip y en un numero en relieve, sin su autorización a través de internet, o cualquier sistema informático o medio de comunicación, con la intención de usurpar o suplantar su identidad; generar un daño patrimonial u obtener un lucro indebido para sí o para otro; adquirir bienes, contratar servicios; obtener créditos, documentos, recursos monetarios, beneficios financieros en perjuicio de las finanzas de un tercero, o cometer cualquier otro delito que afecte el patrimonio o la buena reputación de la persona suplantada.
+III. Al que por sí o por interpósita persona, asuma, adquiera, trasfiera, posea y utilice por cualquier medio, o se apropie, o suplante de manera ilícita cualquier instrumento, o dispositivo de material de identificación del usuario, ya sea una tarjeta plástica con una banda magnética, micro chip y en un numero en relieve, sin su autorización a través de internet, o cualquier sistema informático o medio de comunicación, con la intención de usurpar o suplantar su identidad; generar un daño patrimonial u obtener un lucro indebido para sí o para otro; adquirir bienes, contratar servicios; obtener créditos, documentos, recursos monetarios, beneficios financieros en perjuicio de las finanzas de un tercero, o cometer cualquier otro delito que afecte el patrimonio o la buena reputación de la persona suplantada.
 
 ###### Artículo 175 Bis 2.
 
@@ -2423,17 +2423,17 @@ Se impondrá de tres a seis años de prisión y multa de hasta quinientas veces 
 
 Se incrementará en un tercio de la pena mínima y máxima en el delito de acecho, cuando:
 
-Se utilice un arma o se realice con violencia durante la comisión del delito;
+I. Se utilice un arma o se realice con violencia durante la comisión del delito;
 
-Se cometa en contra de una persona menor de edad, adulto mayor o en situación de vulnerabilidad.
+II. Se cometa en contra de una persona menor de edad, adulto mayor o en situación de vulnerabilidad.
 
-Sea cometido por más de una persona;
+III. Sea cometido por más de una persona;
 
-Sea cometido por alguna persona a la que esté o haya estado unida, por un vínculo matrimonial, de parentesco por consanguinidad, afinidad o civil, tutela o curatela, concubinato o bien, que haya tenido o tenga alguna relación afectiva o sentimental de hecho aún sin convivencia;
+IV. Sea cometido por alguna persona a la que esté o haya estado unida, por un vínculo matrimonial, de parentesco por consanguinidad, afinidad o civil, tutela o curatela, concubinato o bien, que haya tenido o tenga alguna relación afectiva o sentimental de hecho aún sin convivencia;
 
-Cuando exista una relación familiar, religiosa, laboral, comercial, docente, educativa, política o derivada de la condición de figura pública, que se aproveche de lazos afectivos, una posición de confianza, autoridad, influencia o de dependencia para cometer el delito;
+V. Cuando exista una relación familiar, religiosa, laboral, comercial, docente, educativa, política o derivada de la condición de figura pública, que se aproveche de lazos afectivos, una posición de confianza, autoridad, influencia o de dependencia para cometer el delito;
 
-Cuando un servidor público en el ejercicio de sus funciones se valga de cualquier medio o circunstancia para cometer dicha conducta, además de las penas señaladas se le destituirá del cargo y se le podrá inhabilitar para ocupar cualquier otro cargo público hasta por el tiempo de la pena de prisión impuesta, excepto cuando se encuentre estrictamente en cumplimiento de un deber.
+VI. Cuando un servidor público en el ejercicio de sus funciones se valga de cualquier medio o circunstancia para cometer dicha conducta, además de las penas señaladas se le destituirá del cargo y se le podrá inhabilitar para ocupar cualquier otro cargo público hasta por el tiempo de la pena de prisión impuesta, excepto cuando se encuentre estrictamente en cumplimiento de un deber.
 
 VIII (SIC). Cuando se viole una orden de protección o restricción judicial por parte de quien comete el delito;
 
@@ -2469,9 +2469,9 @@ Si existe suministro previo de estupefacientes o psicotrópicos que inhiban la v
 
 Se aplicarán de diez a quince años de prisión y multa de setecientas veinte a mil ochenta veces la Unidad de Medida y Actualización, a quien:
 
-Realice cópula con persona menor de catorce años de edad o con persona que no tenga la capacidad de comprender el significado del hecho o por cualquier causa no pueda resistirlo; o,
+I. Realice cópula con persona menor de catorce años de edad o con persona que no tenga la capacidad de comprender el significado del hecho o por cualquier causa no pueda resistirlo; o,
 
-Introduzca por vía anal o vaginal cualquier elemento, instrumento o cualquier parte del cuerpo humano distinto del pene en una persona menor de catorce años de edad o persona que no tenga capacidad de comprender el significado del hecho o por cualquier causa no pueda resistirlo.
+II. Introduzca por vía anal o vaginal cualquier elemento, instrumento o cualquier parte del cuerpo humano distinto del pene en una persona menor de catorce años de edad o persona que no tenga capacidad de comprender el significado del hecho o por cualquier causa no pueda resistirlo.
 
 *REFORMADO, P.O. 2 DE NOVIEMBRE DE 2023*
 
@@ -2485,27 +2485,27 @@ Comete el delito de pederastia quien ejecute, obligue, induzca o convenza a ejec
 
 La pederastia se considerará agravada si:
 
-El sujeto activo del delito tuviere una relación docente, religiosa, laboral, médica, cultural, doméstica, o derivada del engaño o influencia mediante el uso de internet, telefonía o de cualquier tecnología de la información, o desempeñare un ministerio religioso, cargo o comisión públicos o una profesión o empleo, y aprovechando la confianza, subordinación o superioridad que tiene sobre un menor de 18 años, hubiese utilizado dichos medios o circunstancias que ello le proporcionaba para cometer el delito;
+I. El sujeto activo del delito tuviere una relación docente, religiosa, laboral, médica, cultural, doméstica, o derivada del engaño o influencia mediante el uso de internet, telefonía o de cualquier tecnología de la información, o desempeñare un ministerio religioso, cargo o comisión públicos o una profesión o empleo, y aprovechando la confianza, subordinación o superioridad que tiene sobre un menor de 18 años, hubiese utilizado dichos medios o circunstancias que ello le proporcionaba para cometer el delito;
 
-El sujeto activo del delito tuviere relación de parentesco de cualquier tipo o grado con la víctima, o fuere concubina, concubinario, amasia, amasio o pareja sentimental del padre o de la madre del sujeto pasivo; o si éste se encuentra bajo la dependencia, tutela, curatela, guarda o custodia de aquél por cualquier otro motivo;
+II. El sujeto activo del delito tuviere relación de parentesco de cualquier tipo o grado con la víctima, o fuere concubina, concubinario, amasia, amasio o pareja sentimental del padre o de la madre del sujeto pasivo; o si éste se encuentra bajo la dependencia, tutela, curatela, guarda o custodia de aquél por cualquier otro motivo;
 
-Se cometiere por dos o más personas;
-
-*REFORMADA, P.O. 8 DE ABRIL DE 2021*
-
-El sujeto activo se aproveche de la confianza, ignorancia, extrema necesidad económica o alimentaria o subordinación de la víctima, o de la relación de superioridad o de cualquier índole que sobre esta tenga;
+III. Se cometiere por dos o más personas;
 
 *REFORMADA, P.O. 8 DE ABRIL DE 2021*
 
-Si el sujeto activo obliga a la víctima a consumir, o le suministra sin su consentimiento, drogas, estupefacientes, psicotrópicos o cualquier otra sustancia toxica que imposibilite su defensión de manera total, parcial, momentánea o permanente;
+IV. El sujeto activo se aproveche de la confianza, ignorancia, extrema necesidad económica o alimentaria o subordinación de la víctima, o de la relación de superioridad o de cualquier índole que sobre esta tenga;
+
+*REFORMADA, P.O. 8 DE ABRIL DE 2021*
+
+V. Si el sujeto activo obliga a la víctima a consumir, o le suministra sin su consentimiento, drogas, estupefacientes, psicotrópicos o cualquier otra sustancia toxica que imposibilite su defensión de manera total, parcial, momentánea o permanente;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 8 DE ABRIL DE 2021*
 
-Fuere cometido al encontrarse la víctima a bordo de un vehículo de servicio público; o
+VI. Fuere cometido al encontrarse la víctima a bordo de un vehículo de servicio público; o
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 8 DE ABRIL DE 2021*
 
-Fuere cometido en despoblado o en lugar solitario.
+VII. Fuere cometido en despoblado o en lugar solitario.
 
 *REFORMADO, P.O. 8 DE ABRIL DE 2021*
 
@@ -2543,17 +2543,17 @@ Igualmente al que ejecute un acto sexual, sin el propósito de llegar a la cópu
 
 Las penas previstas para los delitos de violación y de abuso sexual, se aumentarán en dos terceras partes, cuando fueren cometidos:
 
-Con intervención directa o inmediata de dos o más personas;
+I. Con intervención directa o inmediata de dos o más personas;
 
-Por ascendiente contra su descendiente, éste contra aquél, el hermano contra su colateral, el tutor contra su pupilo, el padrastro o la madrastra contra su hijastro, éste contra cualquiera de ellos, amasio de la madre o del padre contra cualquiera de los hijos de éstos o los hijos contra aquéllos. Además de las penas señaladas, el culpable perderá la patria potestad o la tutela, en los casos en que la ejerciere sobre la víctima, así como los derechos sucesorios:
+II. Por ascendiente contra su descendiente, éste contra aquél, el hermano contra su colateral, el tutor contra su pupilo, el padrastro o la madrastra contra su hijastro, éste contra cualquiera de ellos, amasio de la madre o del padre contra cualquiera de los hijos de éstos o los hijos contra aquéllos. Además de las penas señaladas, el culpable perderá la patria potestad o la tutela, en los casos en que la ejerciere sobre la víctima, así como los derechos sucesorios:
 
-Por quien desempeñe un cargo o empleo público o ejerza su profesión, utilizando los medios o circunstancia que ellos le proporcionen. Además de las penas referidas, el sentenciado será destituido del cargo o empleo o suspendido por el término de cinco años en el ejercicio de dicha profesión;
+III. Por quien desempeñe un cargo o empleo público o ejerza su profesión, utilizando los medios o circunstancia que ellos le proporcionen. Además de las penas referidas, el sentenciado será destituido del cargo o empleo o suspendido por el término de cinco años en el ejercicio de dicha profesión;
 
-Por la persona que tenga a la víctima bajo su custodia, guarda o educación o aproveche la confianza en ella depositada;
+IV. Por la persona que tenga a la víctima bajo su custodia, guarda o educación o aproveche la confianza en ella depositada;
 
-Fuere cometido al encontrarse la víctima a bordo de un vehículo de servicio público; y,
+V. Fuere cometido al encontrarse la víctima a bordo de un vehículo de servicio público; y,
 
-Fuere cometido en despoblado o en lugar solitario.
+VI. Fuere cometido en despoblado o en lugar solitario.
 
 #### Capítulo III · ESTUPRO
 
@@ -2627,39 +2627,39 @@ Las mismas penas se aumentarán hasta en una mitad cuando:
 
 *ADICIONADA, P.O. 29 DE DICIEMBRE DE 2019*
 
-El delito sea cometido por el cónyuge o por persona con la que esté, o haya estado unida a la víctima por alguna relación de afectividad, aún sin convivencia;
+I. El delito sea cometido por el cónyuge o por persona con la que esté, o haya estado unida a la víctima por alguna relación de afectividad, aún sin convivencia;
 
 *ADICIONADA, P.O. 29 DE DICIEMBRE DE 2019*
 
-Cuando el sujeto activo mantenga una relación familiar, laboral, docente o educativa, o de carácter político;
+II. Cuando el sujeto activo mantenga una relación familiar, laboral, docente o educativa, o de carácter político;
 
 *ADICIONADA, P.O. 29 DE DICIEMBRE DE 2019*
 
-Cuando aprovechando su condición de responsable o encargado de algún establecimiento de servicio público realice alguna de las conductas establecidas en el presente artículo;
+III. Cuando aprovechando su condición de responsable o encargado de algún establecimiento de servicio público realice alguna de las conductas establecidas en el presente artículo;
 
 *ADICIONADA, P.O. 29 DE DICIEMBRE DE 2019*
 
-Cuando aprovechando su condición de responsable o encargado de algún medio de comunicación impreso, grabado, digital, radiofónico o televisión en cualquiera de sus modalidades, difunda, compile, publicite, o reproduzca material intimo sin su consentimiento;
+IV. Cuando aprovechando su condición de responsable o encargado de algún medio de comunicación impreso, grabado, digital, radiofónico o televisión en cualquiera de sus modalidades, difunda, compile, publicite, o reproduzca material intimo sin su consentimiento;
 
 *REFORMADA, P.O. 19 DE MAYO DE 2022*
 
-Cuando el sujeto activo se desempeñe como servidor público o integrante de las instituciones de Seguridad Pública, o se ostente como tal;
+V. Cuando el sujeto activo se desempeñe como servidor público o integrante de las instituciones de Seguridad Pública, o se ostente como tal;
 
 *ADICIONADA, P.O. 29 DE DICIEMBRE DE 2019*
 
-Cuando se amenace con la publicación o un bloqueo de la difusión del contenido a cambio de un nuevo intercambio sexual o económico, reciba o condicione a cambio de cualquier beneficio de la publicación de este contenido;
+VI. Cuando se amenace con la publicación o un bloqueo de la difusión del contenido a cambio de un nuevo intercambio sexual o económico, reciba o condicione a cambio de cualquier beneficio de la publicación de este contenido;
 
 *ADICIONADA, P.O. 29 DE DICIEMBRE DE 2019*
 
-Se cometa en contra de una persona que debido a la desigualdad estructural enfrenta discriminación, exclusión, maltrato, abuso, violencia y mayores obstáculos para el pleno ejercicio de sus derechos y libertades fundamentales, y a aquella que esté en situación de vulnerabilidad social; por su condición cultural y/o persona indígena;
+VII. Se cometa en contra de una persona que debido a la desigualdad estructural enfrenta discriminación, exclusión, maltrato, abuso, violencia y mayores obstáculos para el pleno ejercicio de sus derechos y libertades fundamentales, y a aquella que esté en situación de vulnerabilidad social; por su condición cultural y/o persona indígena;
 
 *ADICIONADA, P.O. 29 DE DICIEMBRE DE 2019*
 
-A quien con violencia física o moral obligue a la víctima a fabricar el contenido íntimo, sexual o erótico publicado sin consentimiento, y;
+VIII. A quien con violencia física o moral obligue a la víctima a fabricar el contenido íntimo, sexual o erótico publicado sin consentimiento, y;
 
 *ADICIONADA, P.O. 29 DE DICIEMBRE DE 2019*
 
-Cuando se cometa contra persona menor de edad o persona que no tenga la capacidad de comprender el significado del hecho, en este supuesto el delito se perseguirá de oficio.
+IX. Cuando se cometa contra persona menor de edad o persona que no tenga la capacidad de comprender el significado del hecho, en este supuesto el delito se perseguirá de oficio.
 
 *ADICIONADO, P.O. 29 DE DICIEMBRE DE 2019*
 
@@ -2693,13 +2693,13 @@ Es causa de atipicidad la voluntad o consentimiento del sujeto pasivo, siempre q
 
 Constituyen agravantes del delito contemplado en el artículo inmediato anterior, las siguientes circunstancias, en las que la pena se aumentará en una mitad:
 
-Que el sujeto pasivo del delito sea un menor de dieciocho años, o bien, una persona que no tenga capacidad para comprender el significado de la terapia de conversión o de resistir la conducta.
+a) Que el sujeto pasivo del delito sea un menor de dieciocho años, o bien, una persona que no tenga capacidad para comprender el significado de la terapia de conversión o de resistir la conducta.
 
-Que exista relación laboral, docente, doméstica, médica o cualquier otra que implique una subordinación de la víctima al sujeto activo.
+b) Que exista relación laboral, docente, doméstica, médica o cualquier otra que implique una subordinación de la víctima al sujeto activo.
 
-Que se cometa por una persona que se valga de su función pública para cometer el delito; y
+c) Que se cometa por una persona que se valga de su función pública para cometer el delito; y
 
-Cuando el sujeto activo emplee violencia física, psicológica o moral en contra de la víctima.
+d) Cuando el sujeto activo emplee violencia física, psicológica o moral en contra de la víctima.
 
 En los casos de los incisos b) y c), además de las sanciones señaladas, se castigará con destitución e inhabilitación para desempeñar el empleo, cargo o comisión o cualquiera otro de carácter público o similar, de dos a seis años.
 
@@ -2749,11 +2749,11 @@ Si resultan hijos a consecuencia de la comisión de alguno de los delitos previs
 
 Se impondrán de dos a seis años de prisión y multa de ciento cuarenta y cuatro a cuatrocientas treinta y dos veces la Unidad de Medida y Actualización, suspensión e inhabilitación por igual término al de la pena de prisión impuesta para desempeñar cargo, empleo o comisión públicos, profesión u oficio, a los que:
 
-Con finalidad distinta a la eliminación o disminución de enfermedades graves o taras, manipulen genes humanos de manera que se altere el genotipo;
+I. Con finalidad distinta a la eliminación o disminución de enfermedades graves o taras, manipulen genes humanos de manera que se altere el genotipo;
 
-Fecunden óvulos humanos con cualquier fin distinto al de la procreación humana; y,
+II. Fecunden óvulos humanos con cualquier fin distinto al de la procreación humana; y,
 
-Realicen procedimientos de ingeniería genética con fines ilícitos
+III. Realicen procedimientos de ingeniería genética con fines ilícitos
 
 SUBTÍTULO QUINTO
 
@@ -2861,23 +2861,23 @@ A quien cometa el delito de robo, se le impondrán las siguientes penas:
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-De seis meses a dos años de prisión o multa de treinta y seis a ciento cuarenta y cuatro veces la Unidad de Medida y Actualización, cuando el valor de lo robado no exceda de veinticinco veces (sic) Unidad de Medida y Actualización;
+I. De seis meses a dos años de prisión o multa de treinta y seis a ciento cuarenta y cuatro veces la Unidad de Medida y Actualización, cuando el valor de lo robado no exceda de veinticinco veces (sic) Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-De uno a cuatro años de prisión o multa de setenta y dos a doscientas ochenta y ocho veces la Unidad de Medida y Actualización, cuando el valor de lo robado exceda de veinticinco pero no de noventa veces la Unidad de Medida y Actualización;
+II. De uno a cuatro años de prisión o multa de setenta y dos a doscientas ochenta y ocho veces la Unidad de Medida y Actualización, cuando el valor de lo robado exceda de veinticinco pero no de noventa veces la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-De dos a seis años de prisión y multa de ciento cuarenta y cuatro a cuatrocientas treinta y dos veces la Unidad de Medida y Actualización, cuando el valor de lo robado exceda de noventa pero no de seiscientas veces la Unidad de Medida y Actualización;
+III. De dos a seis años de prisión y multa de ciento cuarenta y cuatro a cuatrocientas treinta y dos veces la Unidad de Medida y Actualización, cuando el valor de lo robado exceda de noventa pero no de seiscientas veces la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-De cuatro a ocho años de prisión y multa de doscientos ochenta y ocho a quinientas setenta y seis veces la Unidad de Medida y Actualización, cuando el valor de lo robado exceda de seiscientas, pero no de tres mil quinientas veces la Unidad de Medida y Actualización; y,
+IV. De cuatro a ocho años de prisión y multa de doscientos ochenta y ocho a quinientas setenta y seis veces la Unidad de Medida y Actualización, cuando el valor de lo robado exceda de seiscientas, pero no de tres mil quinientas veces la Unidad de Medida y Actualización; y,
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-De seis a doce años de prisión y multa de cuatrocientos treinta y dos a ochocientas sesenta y cuatro veces la Unidad de Medida y Actualización, cuando el valor de lo robado exceda de tres mil quinientas veces la Unidad de Medida y Actualización.
+V. De seis a doce años de prisión y multa de cuatrocientos treinta y dos a ochocientas sesenta y cuatro veces la Unidad de Medida y Actualización, cuando el valor de lo robado exceda de tres mil quinientas veces la Unidad de Medida y Actualización.
 
 ###### Artículo 197.
 
@@ -2885,27 +2885,27 @@ De seis a doce años de prisión y multa de cuatrocientos treinta y dos a ochoci
 
 Las penas señaladas en el artículo anterior, se aumentarán de tres a diez años de prisión y multa de doscientas dieciséis a setecientas veinte veces la Unidad de Medida y Actualización, si el robo se realiza en las circunstancias siguientes:
 
-Con violencia contra la víctima o persona distinta que se halle en compañía de ella o cuando el sujeto activo la ejerza después de consumado el robo, para proporcionarse la fuga o defender lo robado o mediante la portación o el uso de armas;
+I. Con violencia contra la víctima o persona distinta que se halle en compañía de ella o cuando el sujeto activo la ejerza después de consumado el robo, para proporcionarse la fuga o defender lo robado o mediante la portación o el uso de armas;
 
-En lugar cerrado, en edificio, vivienda, aposento o cuartos que estén habitados o destinados para habitación, comprendiendo no sólo los que están fijos en la tierra, sino también los móviles sea cual fuere el materia (sic) del que estén construidos;
+II. En lugar cerrado, en edificio, vivienda, aposento o cuartos que estén habitados o destinados para habitación, comprendiendo no sólo los que están fijos en la tierra, sino también los móviles sea cual fuere el materia (sic) del que estén construidos;
 
-Cuando se cometa, estando la víctima en un vehículo particular o de transporte público;
+III. Cuando se cometa, estando la víctima en un vehículo particular o de transporte público;
 
-Aprovechando la consternación que una desgracia privada cause a la víctima o a su familia o las condiciones de confusión que se produzcan por catástrofe o desorden público;
+IV. Aprovechando la consternación que una desgracia privada cause a la víctima o a su familia o las condiciones de confusión que se produzcan por catástrofe o desorden público;
 
-Valiéndose de identificaciones falsas o supuestas órdenes provenientes de alguna autoridad;
+V. Valiéndose de identificaciones falsas o supuestas órdenes provenientes de alguna autoridad;
 
-En contra de una oficina bancaria, recaudatoria u otra en que se conserven caudales o en contra de las personas que los custodien, manejen o transporten o en local comercial abierto al público;
+VI. En contra de una oficina bancaria, recaudatoria u otra en que se conserven caudales o en contra de las personas que los custodien, manejen o transporten o en local comercial abierto al público;
 
-En tratándose de expedientes o de documentos de protocolo, oficina o archivos públicos; de documentos que contengan obligación o liberación o transmisión de deberes que obren en expediente judicial con afectación de alguna función pública;
+VII. En tratándose de expedientes o de documentos de protocolo, oficina o archivos públicos; de documentos que contengan obligación o liberación o transmisión de deberes que obren en expediente judicial con afectación de alguna función pública;
 
-Respecto de vehículos automotores o partes de éstos;
+VIII. Respecto de vehículos automotores o partes de éstos;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-Respecto de objetos que se encuentran en el interior de los vehículos automotores cuando el valor de lo robado exceda de noventa veces la Unidad de Medida y Actualización; y,
+IX. Respecto de objetos que se encuentran en el interior de los vehículos automotores cuando el valor de lo robado exceda de noventa veces la Unidad de Medida y Actualización; y,
 
-(DEROGADA, P.O. 19 DE JULIO DE 2018)
+X. (DEROGADA, P.O. 19 DE JULIO DE 2018)
 
 ###### Artículo 197 BIS.
 
@@ -2919,39 +2919,39 @@ Las penas señaladas en el artículo 196, se aumentarán de cuatro a diez años 
 
 Se impondrán de tres meses a tres años de prisión y multa de dieciocho a doscientas dieciséis veces la Unidad de Medida y Actualización, además de las penas que le correspondan conforme al artículo 196 de este código, en los siguientes casos:
 
-Cuando lo cometa un dependiente o un doméstico contra su patrón o algún miembro de la familia de éste en cualquier parte que lo cometa.
+I. Cuando lo cometa un dependiente o un doméstico contra su patrón o algún miembro de la familia de éste en cualquier parte que lo cometa.
 
 Por doméstico se entiende el individuo que por un salario, estipendio o emolumento, sirva a otro, viva o no en la casa de éste.
 
-Cuando un huésped o comensal o alguno de su familia o de los domésticos que lo acompañen, lo cometa en la casa donde reciban hospedaje, acogida o agasajo;
+II. Cuando un huésped o comensal o alguno de su familia o de los domésticos que lo acompañen, lo cometa en la casa donde reciban hospedaje, acogida o agasajo;
 
-Cuando lo cometa el anfitrión o alguno de sus familiares en la casa del primero, contra su huésped o domésticos o contra cualquier otro invitado o acompañante de éste;
+III. Cuando lo cometa el anfitrión o alguno de sus familiares en la casa del primero, contra su huésped o domésticos o contra cualquier otro invitado o acompañante de éste;
 
-Cuando lo cometan los trabajadores encargados de empresas o establecimientos comerciales en los lugares en que presten sus servicios al público o en los bienes de los huéspedes o clientes;
+IV. Cuando lo cometan los trabajadores encargados de empresas o establecimientos comerciales en los lugares en que presten sus servicios al público o en los bienes de los huéspedes o clientes;
 
-Cuando se cometa por los obreros, artesanos o discípulos, en la casa, taller o escuela en que habitualmente trabajen o en la habitación, oficina, bodega u otros sitios a los que tengan libre entrada por el carácter indicado;
+V. Cuando se cometa por los obreros, artesanos o discípulos, en la casa, taller o escuela en que habitualmente trabajen o en la habitación, oficina, bodega u otros sitios a los que tengan libre entrada por el carácter indicado;
 
-Cuando el robo se efectúe por dos o más personas; y,
-
-*REFORMADA, P.O. 26 DE MAYO DE 2022*
-
-Cuando en el robo se utilice a niñas, niños o adolescentes entre doce años cumplidos y menos de dieciocho años de edad;
-
-*ADICIONADA, P.O. 5 DE MARZO DE 2015*
-
-Aprovechando alguna relación de trabajo;
+VI. Cuando el robo se efectúe por dos o más personas; y,
 
 *REFORMADA, P.O. 26 DE MAYO DE 2022*
 
-En contra de niñas o niños menores de catorce años de edad o persona con discapacidad o de persona de sesenta y cinco años de edad o más, o que al momento de la comisión del delito tenga alguna limitación física;
+VII. Cuando en el robo se utilice a niñas, niños o adolescentes entre doce años cumplidos y menos de dieciocho años de edad;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2015*
 
-En contra de transeúnte, entendiéndose por éste a quien se encuentre en la vía pública o en espacios abiertos que permitan el acceso al público.
+VIII. Aprovechando alguna relación de trabajo;
+
+*REFORMADA, P.O. 26 DE MAYO DE 2022*
+
+IX. En contra de niñas o niños menores de catorce años de edad o persona con discapacidad o de persona de sesenta y cinco años de edad o más, o que al momento de la comisión del delito tenga alguna limitación física;
+
+*ADICIONADA, P.O. 5 DE MARZO DE 2015*
+
+X. En contra de transeúnte, entendiéndose por éste a quien se encuentre en la vía pública o en espacios abiertos que permitan el acceso al público.
 
 *ADICIONADA, P.O. 8 DE ABRIL DE 2021*
 
-Cuando participen trabajadores de instituciones públicas o privadas que tengan acceso a datos personales o movimientos financiero (sic) y que los utilicen a la (sic) sustraigan para sí o para terceros con el objeto de cometer el delito de robo.
+XI. Cuando participen trabajadores de instituciones públicas o privadas que tengan acceso a datos personales o movimientos financiero (sic) y que los utilicen a la (sic) sustraigan para sí o para terceros con el objeto de cometer el delito de robo.
 
 ###### Artículo 199.
 
@@ -2977,13 +2977,13 @@ Si el apoderamiento se cometió con ánimo de uso, se impondrán de tres meses a
 
 Se sancionará como robo:
 
-La sustracción, disposición o destrucción de una cosa mueble, ejecutada intencionalmente por el dueño, si ésta se haya por cualquier título legítimo o por disposición de la autoridad, en poder de otra;
+I. La sustracción, disposición o destrucción de una cosa mueble, ejecutada intencionalmente por el dueño, si ésta se haya por cualquier título legítimo o por disposición de la autoridad, en poder de otra;
 
-El aprovechamiento de energía eléctrica, algún fluido, líneas de televisión por cable y telefónicas, sin consentimiento de la persona que legalmente pueda disponer y autorizar aquéllas;
+II. El aprovechamiento de energía eléctrica, algún fluido, líneas de televisión por cable y telefónicas, sin consentimiento de la persona que legalmente pueda disponer y autorizar aquéllas;
 
-El hecho de encontrarse una cosa perdida y no entregarla a su dueño sabiendo quien es; y,
+III. El hecho de encontrarse una cosa perdida y no entregarla a su dueño sabiendo quien es; y,
 
-El apoderamiento material de los documentos que contengan datos de computadoras o el aprovechamiento o utilización de dichos datos, sin derecho y sin consentimiento de la persona que legalmente pueda disponer de los mismos.
+IV. El apoderamiento material de los documentos que contengan datos de computadoras o el aprovechamiento o utilización de dichos datos, sin derecho y sin consentimiento de la persona que legalmente pueda disponer de los mismos.
 
 ###### Artículo 201 bis.
 
@@ -3011,15 +3011,15 @@ El robo de vacas, caballos, mulas o avestruces se sancionará conforme a las sig
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-Si fuera una cabeza, se aplicará prisión de dos a cinco años y multa de ciento cuarenta y cuatro a trescientas sesenta veces la Unidad de Medida y Actualización;
+I. Si fuera una cabeza, se aplicará prisión de dos a cinco años y multa de ciento cuarenta y cuatro a trescientas sesenta veces la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-Si excediera de una pero no de diez cabezas, se aplicará prisión de cuatro a nueve años y multa de doscientas ochenta y ocho a seiscientos cuarenta y ocho veces la Unidad de Medida y Actualización; y,
+II. Si excediera de una pero no de diez cabezas, se aplicará prisión de cuatro a nueve años y multa de doscientas ochenta y ocho a seiscientos cuarenta y ocho veces la Unidad de Medida y Actualización; y,
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-Cuando el número de cabezas fuera mayor de diez, se aplicará prisión de seis a quince años y multa de cuatrocientas treinta y dos a mil ochenta veces la Unidad de Medida y Actualización.
+III. Cuando el número de cabezas fuera mayor de diez, se aplicará prisión de seis a quince años y multa de cuatrocientas treinta y dos a mil ochenta veces la Unidad de Medida y Actualización.
 
 ###### Artículo 204.
 
@@ -3027,31 +3027,31 @@ El robo de asnos, ovejas, cabras o cerdos, se sancionará conforme a las reglas 
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-Si fueran de una a diez cabezas, se aplicará prisión de uno a cinco años y multa de setenta y dos a trescientas sesenta veces la Unidad de Medida y Actualización; y,
+I. Si fueran de una a diez cabezas, se aplicará prisión de uno a cinco años y multa de setenta y dos a trescientas sesenta veces la Unidad de Medida y Actualización; y,
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-Si excedieran de diez cabezas, se aplicará prisión de tres a ocho años y multa de doscientas dieciséis a quinientas setenta y seis veces la Unidad de Medida y Actualización.
+II. Si excedieran de diez cabezas, se aplicará prisión de tres a ocho años y multa de doscientas dieciséis a quinientas setenta y seis veces la Unidad de Medida y Actualización.
 
 ###### Artículo 205.
 
 Las mismas penas a que se refieren los artículos anteriores, se aplicarán a quienes realicen conductas consistentes en:
 
-Herrar, modificar o destruir los fierros, marcas o señales, que sirvan para identificar la propiedad de semovientes, sin el consentimiento de quien deba otorgarlo;
+I. Herrar, modificar o destruir los fierros, marcas o señales, que sirvan para identificar la propiedad de semovientes, sin el consentimiento de quien deba otorgarlo;
 
-Transportar dolosamente ganado robado;
+II. Transportar dolosamente ganado robado;
 
-Expedir certificados falsos para obtener guías, simulando ventas o hacer uso de dichos certificados o haga conducir animales que no sean de su propiedad sin estar debidamente autorizado para ello o haga uso de certificados para cualquier negociación sobre ganado o pieles ajenas;
+III. Expedir certificados falsos para obtener guías, simulando ventas o hacer uso de dichos certificados o haga conducir animales que no sean de su propiedad sin estar debidamente autorizado para ello o haga uso de certificados para cualquier negociación sobre ganado o pieles ajenas;
 
-Extraer los dispositivos electrónicos de identificación; y,
+IV. Extraer los dispositivos electrónicos de identificación; y,
 
-Al que se apodere de una o más cabezas de ganado propio, que se halle en poder de otro, en virtud de una relación contractual o por mandato de autoridad.
+V. Al que se apodere de una o más cabezas de ganado propio, que se halle en poder de otro, en virtud de una relación contractual o por mandato de autoridad.
 
 Iguales penas se aplicarán:
 
-A quien sin haber tomado las medidas necesarias para cerciorarse de su procedencia legítima, compre, venda, cambie o transporte ganado robado, carne o pieles u otros derivados de igual procedencia productos del robo de ganado; y,
+I. A quien sin haber tomado las medidas necesarias para cerciorarse de su procedencia legítima, compre, venda, cambie o transporte ganado robado, carne o pieles u otros derivados de igual procedencia productos del robo de ganado; y,
 
-A las autoridades que intervengan en la indebida legalización de documentos u operaciones conociendo la ilegítima procedencia del ganado.
+II. A las autoridades que intervengan en la indebida legalización de documentos u operaciones conociendo la ilegítima procedencia del ganado.
 
 #### Capítulo III · DAÑOS
 
@@ -3061,19 +3061,19 @@ A quien destruya o deteriore una cosa ajena o una propia en perjuicio de otro, s
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-Multa de dieciocho a ciento cuarenta y cuatro veces la Unidad de Medida y Actualización, cuando el valor de los daños no exceda de cincuenta veces la Unidad de Medida y Actualización.
+I. Multa de dieciocho a ciento cuarenta y cuatro veces la Unidad de Medida y Actualización, cuando el valor de los daños no exceda de cincuenta veces la Unidad de Medida y Actualización.
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-Prisión de seis meses a tres años y multa de treinta y seis a doscientos dieciséis veces la Unidad de Medida y Actualización cuando el valor de los daños exceda de cincuenta pero no de quinientas veces la Unidad de Medida y Actualización;
+II. Prisión de seis meses a tres años y multa de treinta y seis a doscientos dieciséis veces la Unidad de Medida y Actualización cuando el valor de los daños exceda de cincuenta pero no de quinientas veces la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-Prisión de tres a seis años y multa de doscientas dieciséis a cuatrocientas treinta y dos veces la Unidad de Medida y Actualización, cuando el valor de los daños exceda de quinientas pero no de cinco mil veces la Unidad de Medida y Actualización; y,
+III. Prisión de tres a seis años y multa de doscientas dieciséis a cuatrocientas treinta y dos veces la Unidad de Medida y Actualización, cuando el valor de los daños exceda de quinientas pero no de cinco mil veces la Unidad de Medida y Actualización; y,
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-Prisión de seis a doce años y multa de cuatrocientas treinta y dos a ochocientas sesenta y cuatro veces la Unidad de Medida y Actualización, si el valor de los daños excede de cinco mil veces la Unidad de Medida y Actualización.
+IV. Prisión de seis a doce años y multa de cuatrocientas treinta y dos a ochocientas sesenta y cuatro veces la Unidad de Medida y Actualización, si el valor de los daños excede de cinco mil veces la Unidad de Medida y Actualización.
 
 *REFORMADO, P.O. 5 DE MARZO DE 2017*
 
@@ -3117,41 +3117,41 @@ Comete el delito de fraude el que engañando a otro o aprovechándose del error 
 
 Igualmente comete el delito de fraude:
 
-Quien obtenga dinero, valores o cualquier otra cosa, ofreciendo encargarse de la defensa legal o gestión a favor de un imputado o de la dirección o patrocinio en un asunto civil, laboral, administrativo o cualquier otra rama de derecho si no efectúa aquélla o no realiza éste, sea porque no se haga cargo legalmente de la misma o porque renuncie o abandone el negocio o la causa sin motivo justificado;
+I. Quien obtenga dinero, valores o cualquier otra cosa, ofreciendo encargarse de la defensa legal o gestión a favor de un imputado o de la dirección o patrocinio en un asunto civil, laboral, administrativo o cualquier otra rama de derecho si no efectúa aquélla o no realiza éste, sea porque no se haga cargo legalmente de la misma o porque renuncie o abandone el negocio o la causa sin motivo justificado;
 
-Quien por título oneroso, enajene alguna cosa ajena con conocimiento de que no tiene derecho para disponer de ella o la arriende, hipoteque, empeñe o grave de cualquier forma, si ha recibido el precio, la renta o alquiler, la cantidad en que la gravó, parte de ellos o un lucro equivalente o disponga de una cosa propia, como libre, con el conocimiento de que está gravada;
+II. Quien por título oneroso, enajene alguna cosa ajena con conocimiento de que no tiene derecho para disponer de ella o la arriende, hipoteque, empeñe o grave de cualquier forma, si ha recibido el precio, la renta o alquiler, la cantidad en que la gravó, parte de ellos o un lucro equivalente o disponga de una cosa propia, como libre, con el conocimiento de que está gravada;
 
-Quien obtenga de otro una cantidad de dinero o cualquier otro lucro, como consecuencia directa e inmediata del otorgamiento o endoso a nombre propio o de otro, de un documento nominativo, a la orden o al portador, contra una persona supuesta o que el otorgante sabe que no ha de pagarlo;
+III. Quien obtenga de otro una cantidad de dinero o cualquier otro lucro, como consecuencia directa e inmediata del otorgamiento o endoso a nombre propio o de otro, de un documento nominativo, a la orden o al portador, contra una persona supuesta o que el otorgante sabe que no ha de pagarlo;
 
-Quien se haga servir alguna cosa o admita un servicio en cualquier establecimiento comercial y no pague su importe conforme a los precios usuales o autorizados para establecimientos de su clase;
+IV. Quien se haga servir alguna cosa o admita un servicio en cualquier establecimiento comercial y no pague su importe conforme a los precios usuales o autorizados para establecimientos de su clase;
 
-Quien compre una cosa mueble ofreciendo pagar su precio de contado y rehúse después de recibirla hacer el pago o devolverla si el vendedor le exigiere lo primero dentro de quince días de haber recibido la cosa el comprador;
+V. Quien compre una cosa mueble ofreciendo pagar su precio de contado y rehúse después de recibirla hacer el pago o devolverla si el vendedor le exigiere lo primero dentro de quince días de haber recibido la cosa el comprador;
 
-Quien hubiere vendido una cosa mueble y recibido su precio, si no la entrega dentro de los quince días del plazo convenido o no devuelve su importe en el mismo término en el caso de que se le exija esto último o no entregue la cosa en la cantidad o calidad convenidas;
+VI. Quien hubiere vendido una cosa mueble y recibido su precio, si no la entrega dentro de los quince días del plazo convenido o no devuelve su importe en el mismo término en el caso de que se le exija esto último o no entregue la cosa en la cantidad o calidad convenidas;
 
-Quien venda a dos o más personas una misma cosa, sea mueble o inmueble y reciba el precio de una u otra venta o ambas o parte de él, con perjuicio del primer o siguientes compradores;
+VII. Quien venda a dos o más personas una misma cosa, sea mueble o inmueble y reciba el precio de una u otra venta o ambas o parte de él, con perjuicio del primer o siguientes compradores;
 
-Quien para obtener un lucro indebido, ponga en circulación fichas, tarjetas u otros objetos de cualquier materia, como signos convencionales en sustitución de la moneda legal;
+VIII. Quien para obtener un lucro indebido, ponga en circulación fichas, tarjetas u otros objetos de cualquier materia, como signos convencionales en sustitución de la moneda legal;
 
-Quien, por sorteos, rifas, loterías, promesas de venta o por cualquier otro medio, se quede en todo o en parte con las cantidades recibidas sin entregar la mercancía u objeto ofrecido;
+IX. Quien, por sorteos, rifas, loterías, promesas de venta o por cualquier otro medio, se quede en todo o en parte con las cantidades recibidas sin entregar la mercancía u objeto ofrecido;
 
-Quien realice o celebre un acto jurídico, convenio, contrato, acto o escrito judicial, simulados con perjuicio de otro o para obtener un beneficio indebido;
+X. Quien realice o celebre un acto jurídico, convenio, contrato, acto o escrito judicial, simulados con perjuicio de otro o para obtener un beneficio indebido;
 
-El fabricante, empresario, contratista o constructor de una obra o instalación, que emplee en la construcción de la misma, materiales de construcción de inferior calidad o cantidad de la estipulada, si ha recibido el precio convenido o parte de él o no realice las obras de trabajo que amparen la cantidad pagada;
+XI. El fabricante, empresario, contratista o constructor de una obra o instalación, que emplee en la construcción de la misma, materiales de construcción de inferior calidad o cantidad de la estipulada, si ha recibido el precio convenido o parte de él o no realice las obras de trabajo que amparen la cantidad pagada;
 
-Quien para obtener un lucro indebido explote las preocupaciones, las supersticiones o la ignorancia de las personas, por medio de supuestas evocaciones de espíritus, adivinaciones o curaciones u otros procedimientos carentes de validez técnica o científica;
+XII. Quien para obtener un lucro indebido explote las preocupaciones, las supersticiones o la ignorancia de las personas, por medio de supuestas evocaciones de espíritus, adivinaciones o curaciones u otros procedimientos carentes de validez técnica o científica;
 
-Quien altere por cualquier medio los medidores de algún fluido o las indicaciones registradas en esos aparatos para aprovecharse indebidamente de ellos en perjuicio del consumidor;
+XIII. Quien altere por cualquier medio los medidores de algún fluido o las indicaciones registradas en esos aparatos para aprovecharse indebidamente de ellos en perjuicio del consumidor;
 
-Quien para hacerse de una cantidad de dinero, dé un documento que importe una obligación, liberación o transmisión de derechos o de cualquier otra cosa ajena mueble, logre que se le entreguen por medio de maquinaciones, engaños o artificios;
+XIV. Quien para hacerse de una cantidad de dinero, dé un documento que importe una obligación, liberación o transmisión de derechos o de cualquier otra cosa ajena mueble, logre que se le entreguen por medio de maquinaciones, engaños o artificios;
 
-El vendedor de materiales de construcción de cualquiera especie, que habiendo recibido el precio de los mismos, no los entregare en su totalidad o calidad convenidas;
+XV. El vendedor de materiales de construcción de cualquiera especie, que habiendo recibido el precio de los mismos, no los entregare en su totalidad o calidad convenidas;
 
-Quien venda o traspase una negociación sin autorización de los acreedores de ella o sin que el nuevo adquiriente se comprometa a responder de los créditos, siempre que éstos últimos resulten insolutos. Cuando la enajenación sea hecha por una persona jurídica colectiva, serán culpables los que autoricen aquélla y los dirigentes, administradores o mandatarios que la efectúen;
+XVI. Quien venda o traspase una negociación sin autorización de los acreedores de ella o sin que el nuevo adquiriente se comprometa a responder de los créditos, siempre que éstos últimos resulten insolutos. Cuando la enajenación sea hecha por una persona jurídica colectiva, serán culpables los que autoricen aquélla y los dirigentes, administradores o mandatarios que la efectúen;
 
-Quien habiendo recibido mercancías como subsidio o franquicia para darles un destino determinado, las distrajere de este destino o en cualquier forma desvirtúe los fines perseguidos con el subsidio o la franquicia.
+XVII. Quien habiendo recibido mercancías como subsidio o franquicia para darles un destino determinado, las distrajere de este destino o en cualquier forma desvirtúe los fines perseguidos con el subsidio o la franquicia.
 
-Los intermediarios en operaciones de traslación de dominio de bienes inmuebles o de gravámenes reales sobre éstos, que obtengan dinero, títulos o valores por el importe de su precio, a cuenta de él o para constituir ese gravamen, si no los destinaren, en todo o en parte, al objeto de la operación concertada, por su disposición en provecho propio o de otro.
+XVIII. Los intermediarios en operaciones de traslación de dominio de bienes inmuebles o de gravámenes reales sobre éstos, que obtengan dinero, títulos o valores por el importe de su precio, a cuenta de él o para constituir ese gravamen, si no los destinaren, en todo o en parte, al objeto de la operación concertada, por su disposición en provecho propio o de otro.
 
 Para los efectos de este delito se entenderá que un intermediario no ha dado su destino o ha dispuesto, en todo o en parte, del dinero, títulos o valores obtenidos por el importe del precio o a cuenta del inmueble objeto de la traslación de dominio o del gravamen real, si no realiza su depósito en Nacional Financiera, S.A. o en cualquier institución de depósito dentro de los 30 días siguientes a su recepción a favor de su propietario o poseedor, a menos que lo hubiese entregado, dentro de ese término, al vendedor o al deudor del gravamen real o devuelto al comprador o al acreedor del mismo gravamen.
 
@@ -3161,35 +3161,35 @@ El depósito se entregará por Nacional Financiera, S.A. o la institución de de
 
 Cuando el sujeto activo del delito devuelva a los interesados las cantidades de dinero obtenidas con su actuación, la pena que se le aplicará será de tres a seis meses de prisión;
 
-Los constructores o vendedores de edificios en condominio que obtengan dinero, títulos o valores por el importe de su precio o a cuenta de él, si no los destinaren, en todo o en parte, al objeto de la operación concertada por su disposición en provecho propio o de otro.
+XIX. Los constructores o vendedores de edificios en condominio que obtengan dinero, títulos o valores por el importe de su precio o a cuenta de él, si no los destinaren, en todo o en parte, al objeto de la operación concertada por su disposición en provecho propio o de otro.
 
 Es aplicable a lo dispuesto en esta fracción, lo determinado en los párrafos segundo y quinto de la fracción anterior.
 
 Las instituciones y organismos auxiliares de crédito, las de fianzas y las de seguros, así como los organismos oficiales y descentralizados autorizados legalmente para operar con inmuebles, quedan exceptuados de la obligación de constituir el depósito a que se refiere la fracción anterior;
 
-Quien libre un cheque contra una cuenta bancaria, que sea rechazada por la institución o sociedad nacional de crédito correspondiente, en los términos de la legislación aplicable, por no tener el librador cuenta en la institución o sociedad respectiva o por carecer éste de fondos suficientes para el pago.
+XX. Quien libre un cheque contra una cuenta bancaria, que sea rechazada por la institución o sociedad nacional de crédito correspondiente, en los términos de la legislación aplicable, por no tener el librador cuenta en la institución o sociedad respectiva o por carecer éste de fondos suficientes para el pago.
 
 Se presumirá que el librador carece de cuenta o de fondos suficientes para el pago con la sola existencia de los avisos de devolución hechos en forma impresa o adherida al propio cheque, por los empleados o funcionarios del banco librado o por la cámara de compensación local.
 
 No se procederá contra el sujeto activo cuando el libramiento no hubiese tenido como fin el procurarse ilícitamente una cosa u obtener un lucro indebido;
 
-Quien por cualquier motivo teniendo a su cargo la administración o el cuidado de bienes ajenos, con ánimo de lucro perjudique al titular de éstos, alterando las cuentas o condiciones de los contratos, haciendo aparecer operaciones o gastos inexistentes o exagerando los reales, ocultando o reteniendo valores o empleándose indebidamente o a sabiendas realice operaciones perjudiciales al patrimonio del titular en beneficio propio o de un tercero;
+XXI. Quien por cualquier motivo teniendo a su cargo la administración o el cuidado de bienes ajenos, con ánimo de lucro perjudique al titular de éstos, alterando las cuentas o condiciones de los contratos, haciendo aparecer operaciones o gastos inexistentes o exagerando los reales, ocultando o reteniendo valores o empleándose indebidamente o a sabiendas realice operaciones perjudiciales al patrimonio del titular en beneficio propio o de un tercero;
 
-Quien valiéndose de la ignorancia o de las malas condiciones económicas de un trabajador a su servicio, le pague cantidades inferiores a las que legalmente le corresponda por las labores que ejecute o le haga otorgar recibos o comprobantes de pago de cualquier clase que amparen sumas de dinero superiores a las que efectivamente entrega;
+XXII. Quien valiéndose de la ignorancia o de las malas condiciones económicas de un trabajador a su servicio, le pague cantidades inferiores a las que legalmente le corresponda por las labores que ejecute o le haga otorgar recibos o comprobantes de pago de cualquier clase que amparen sumas de dinero superiores a las que efectivamente entrega;
 
-Quien para obtener algún lucro para sí o para un tercero, por cualquier medio accese, entre o se introduzca a los sistemas o programas de informática del sistema financiero e indebidamente realice operaciones, transferencias o movimientos de dinero o valores en perjuicio de persona alguna, independientemente de que los recursos no salgan de la institución;
-
-*REFORMADA, P.O. 31 DE MAYO DE 2018*
-
-Quien con ánimo de lucro por sí o por interpósita persona, cause perjuicio a otro al fraccionar y transferir o prometer transferir la propiedad, la posesión o cualquier otro derecho sobre un terreno urbano o rústico, cualquiera que sea su régimen de propiedad, con o sin construcciones sin el previo permiso de las autoridades administrativas competentes o cuando existiendo el permiso no se hallan satisfecho los requisitos en él señalados. Esta conducta se sancionará aún en el caso de falta de pago total o parcial. Para los efectos penales se entiende por fraccionar la división de terrenos en lotes;
+XXIII. Quien para obtener algún lucro para sí o para un tercero, por cualquier medio accese, entre o se introduzca a los sistemas o programas de informática del sistema financiero e indebidamente realice operaciones, transferencias o movimientos de dinero o valores en perjuicio de persona alguna, independientemente de que los recursos no salgan de la institución;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2018*
 
-Quien se coloque en estado de insolvencia, con el objeto de eludir las obligaciones a su cargo con respecto a sus acreedores; y
+XXIV. Quien con ánimo de lucro por sí o por interpósita persona, cause perjuicio a otro al fraccionar y transferir o prometer transferir la propiedad, la posesión o cualquier otro derecho sobre un terreno urbano o rústico, cualquiera que sea su régimen de propiedad, con o sin construcciones sin el previo permiso de las autoridades administrativas competentes o cuando existiendo el permiso no se hallan satisfecho los requisitos en él señalados. Esta conducta se sancionará aún en el caso de falta de pago total o parcial. Para los efectos penales se entiende por fraccionar la división de terrenos en lotes;
+
+*REFORMADA, P.O. 31 DE MAYO DE 2018*
+
+XXV. Quien se coloque en estado de insolvencia, con el objeto de eludir las obligaciones a su cargo con respecto a sus acreedores; y
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2018*
 
-Al que reciba dinero, valores o cualquier otra cosa por concepto de ahorro o inversión y ofrezca a cambio el ingreso a un sistema formal o informal de ahorro o de inversión en el que se generaría a favor del ahorrador o inversor intereses o rendimientos de lo entregado, cuando no haga entrega de los intereses o rendimientos pactados, así como de la cantidad ahorrada o invertida, en el plazo pactado.
+XXVI. Al que reciba dinero, valores o cualquier otra cosa por concepto de ahorro o inversión y ofrezca a cambio el ingreso a un sistema formal o informal de ahorro o de inversión en el que se generaría a favor del ahorrador o inversor intereses o rendimientos de lo entregado, cuando no haga entrega de los intereses o rendimientos pactados, así como de la cantidad ahorrada o invertida, en el plazo pactado.
 
 ###### Artículo 212.
 
@@ -3197,23 +3197,23 @@ A quienes cometan el delito de fraude se les impondrán las penas siguientes:
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-De seis meses a dos años de prisión o multa de treinta y seis a ciento cuarenta y cuatro veces la Unidad de Medida y Actualización, cuando el valor de lo defraudado no exceda de quince veces la Unidad de Medida y Actualización;
+I. De seis meses a dos años de prisión o multa de treinta y seis a ciento cuarenta y cuatro veces la Unidad de Medida y Actualización, cuando el valor de lo defraudado no exceda de quince veces la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-De uno a cuatro años de prisión o multa de setenta y dos a doscientas ochenta y ocho veces la Unidad de Medida y Actualización, cuando el valor de lo defraudado exceda de quince, pero no de noventa veces la Unidad de Medida y Actualización;
+II. De uno a cuatro años de prisión o multa de setenta y dos a doscientas ochenta y ocho veces la Unidad de Medida y Actualización, cuando el valor de lo defraudado exceda de quince, pero no de noventa veces la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-De dos a seis años de prisión y multa de ciento cuarenta y cuatro a cuatrocientas treinta y dos veces la Unidad de Medida y Actualización, cuando el valor de lo defraudado exceda de noventa, pero no de seiscientas veces la Unidad de Medida y Actualización;
+III. De dos a seis años de prisión y multa de ciento cuarenta y cuatro a cuatrocientas treinta y dos veces la Unidad de Medida y Actualización, cuando el valor de lo defraudado exceda de noventa, pero no de seiscientas veces la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-De cuatro a ocho años de prisión y multa de doscientas ochenta y ocho a quinientas setenta y seis, veces la Unidad de Medida y Actualización cuando el valor de lo defraudado exceda de seiscientas, pero no de tres mil quinientas veces la Unidad de Medida y Actualización; y,
+IV. De cuatro a ocho años de prisión y multa de doscientas ochenta y ocho a quinientas setenta y seis, veces la Unidad de Medida y Actualización cuando el valor de lo defraudado exceda de seiscientas, pero no de tres mil quinientas veces la Unidad de Medida y Actualización; y,
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-De seis a doce años de prisión y multa de cuatrocientos treinta (sic) dos a ochocientas sesenta y cuatro veces la Unidad de Medida y Actualización, cuando el valor de lo defraudado exceda de tres mil quinientas veces la Unidad de Medida y Actualización.
+V. De seis a doce años de prisión y multa de cuatrocientos treinta (sic) dos a ochocientas sesenta y cuatro veces la Unidad de Medida y Actualización, cuando el valor de lo defraudado exceda de tres mil quinientas veces la Unidad de Medida y Actualización.
 
 ###### Artículo 212 Bis.
 
@@ -3237,25 +3237,25 @@ Comete el delito de abuso de confianza, quien con perjuicio de alguien, disponga
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-Prisión de tres meses a un año y multa de dieciocho a setenta y dos veces la Unidad de Medida y Actualización, cuando el monto de lo dispuesto no exceda de doscientas veces la Unidad de Medida y Actualización;
+I. Prisión de tres meses a un año y multa de dieciocho a setenta y dos veces la Unidad de Medida y Actualización, cuando el monto de lo dispuesto no exceda de doscientas veces la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-Prisión de uno a seis años y multa de setenta y dos a cuatrocientas treinta y dos veces la Unidad de Medida y Actualización, si el monto excede de doscientas pero no de dos mil veces la Unidad de Medida y Actualización; y,
+II. Prisión de uno a seis años y multa de setenta y dos a cuatrocientas treinta y dos veces la Unidad de Medida y Actualización, si el monto excede de doscientas pero no de dos mil veces la Unidad de Medida y Actualización; y,
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-Prisión de seis a doce años y multa de cuatrocientas treinta y dos a ochocientas sesenta y cuatro veces la Unidad de Medida y Actualización, si el monto es mayor de dos mil veces la Unidad de Medida y Actualización.
+III. Prisión de seis a doce años y multa de cuatrocientas treinta y dos a ochocientas sesenta y cuatro veces la Unidad de Medida y Actualización, si el monto es mayor de dos mil veces la Unidad de Medida y Actualización.
 
 ###### Artículo 215.
 
 Se aplicará pena hasta con una tercera parte más de las penas previstas en el artículo anterior a quien:
 
-Disponga o sustraiga una cosa de su propiedad, si le ha sido embargada y la tiene en su poder con el carácter de depositario judicial o bien si la hubiere dado en prenda y la conserve, en su poder como depositario sujeto a un contrato celebrado con alguna persona física o moral en perjuicio de ésta;
+I. Disponga o sustraiga una cosa de su propiedad, si le ha sido embargada y la tiene en su poder con el carácter de depositario judicial o bien si la hubiere dado en prenda y la conserve, en su poder como depositario sujeto a un contrato celebrado con alguna persona física o moral en perjuicio de ésta;
 
-Teniendo el carácter de depositario judicial, disponga o sustraiga para sí o para otro, la cosa objeto del depósito; y,
+II. Teniendo el carácter de depositario judicial, disponga o sustraiga para sí o para otro, la cosa objeto del depósito; y,
 
-Se le haya dado la cosa en guarda y custodia y no la devuelve a pesar de ser requerido formalmente por quien tiene derecho o no la entregue a la autoridad para que ésta disponga de la misma conforme a la ley.
+III. Se le haya dado la cosa en guarda y custodia y no la devuelve a pesar de ser requerido formalmente por quien tiene derecho o no la entregue a la autoridad para que ésta disponga de la misma conforme a la ley.
 
 ###### Artículo 216.
 
@@ -3283,19 +3283,19 @@ Se impondrán de uno a nueve años de prisión y multa de setenta y dos hasta se
 
 Además de las penas anteriores, la prisión se aumentará de seis meses a cuatro años y multa de treinta y seis a doscientas ochenta y ocho veces la Unidad de Medida y Actualización:
 
-A quien pretenda hacer o haga efectivos los instrumentos a que se refiere el artículo anterior, alterados o no;
+I. A quien pretenda hacer o haga efectivos los instrumentos a que se refiere el artículo anterior, alterados o no;
 
-A quien realice en forma permanente o por más de tres veces cualesquiera de las transacciones descritas y omita consignarlas en registros contables; y,
+II. A quien realice en forma permanente o por más de tres veces cualesquiera de las transacciones descritas y omita consignarlas en registros contables; y,
 
-A quien disimule o encubra el interés o lucro mediante títulos de crédito o cualquier otro documento, si no media otra causa que justifique su existencia.
-
-*ADICIONADA, P.O. 3 DE MAYO DE 2020*
-
-A quien se aproveche del estado de necesidad económica de otra persona para realizar el delito.
+III. A quien disimule o encubra el interés o lucro mediante títulos de crédito o cualquier otro documento, si no media otra causa que justifique su existencia.
 
 *ADICIONADA, P.O. 3 DE MAYO DE 2020*
 
-A quien por sí o por terceros haga uso de violencia psicológica o física, intimide o de cualquier forma coaccione con la finalidad de obtener el usufructo de la actividad ilícita.
+IV. A quien se aproveche del estado de necesidad económica de otra persona para realizar el delito.
+
+*ADICIONADA, P.O. 3 DE MAYO DE 2020*
+
+V. A quien por sí o por terceros haga uso de violencia psicológica o física, intimide o de cualquier forma coaccione con la finalidad de obtener el usufructo de la actividad ilícita.
 
 *REFORMADO, P.O. 3 DE MAYO DE 2020*
 
@@ -3335,11 +3335,11 @@ Cuando el sujeto que realice alguna de las conductas señaladas en el párrafo a
 
 Se impondrá de tres meses a cinco años de prisión y multa de dieciocho a trescientas sesenta veces la Unidad de Medida y Actualización, a quien por medio de la violencia sobre las personas o sin el consentimiento de quien legalmente pueda otorgarlo o por engaño:
 
-Ocupe un inmueble ajeno o haga uso de él o de un derecho real que no le pertenezca;
+I. Ocupe un inmueble ajeno o haga uso de él o de un derecho real que no le pertenezca;
 
-Ocupe un inmueble de su propiedad, en los casos que la ley no le permita por hallarse en poder de otras personas o ejerza actos de dominio que lesionen derechos legítimos del ocupante; y,
+II. Ocupe un inmueble de su propiedad, en los casos que la ley no le permita por hallarse en poder de otras personas o ejerza actos de dominio que lesionen derechos legítimos del ocupante; y,
 
-Al que en términos de las fracciones anteriores, distraiga sin derecho el curso de las aguas.
+III. Al que en términos de las fracciones anteriores, distraiga sin derecho el curso de las aguas.
 
 *ADICIONADO, P.O. 1 DE MAYO DE 2025*
 
@@ -3435,35 +3435,35 @@ Se impondrá de seis meses a diez años de prisión y multa de treinta y seis a 
 
 Se sancionará con pena de prisión de diez a veinte años y multa de setecientas veinte a mil cuatrocientas cuarenta veces la Unidad de Medida y Actualización y baja de la corporación o institución que corresponda, al elemento que:
 
-Utilice cualquier bien, equipo o recurso humano que tenga bajo su cargo o mando a favor de cualquier miembro de la delincuencia organizada o asociación delictuosa;
+I. Utilice cualquier bien, equipo o recurso humano que tenga bajo su cargo o mando a favor de cualquier miembro de la delincuencia organizada o asociación delictuosa;
 
-Induzca al personal que tenga bajo su mando, para que preste algún servicio a cualquier miembro de la delincuencia organizada o asociación delictuosa o reclute personal con el mismo fin;
+II. Induzca al personal que tenga bajo su mando, para que preste algún servicio a cualquier miembro de la delincuencia organizada o asociación delictuosa o reclute personal con el mismo fin;
 
-Proporcione a cualquier miembro de la delincuencia organizada o asociación delictuosa, información a la que tenga acceso con motivo del ejercicio de su cargo o comisión, que pueda favorecer sus actividades o eludir las operaciones de las corporaciones de seguridad u otras autoridades que participen en su investigación y persecución;
+III. Proporcione a cualquier miembro de la delincuencia organizada o asociación delictuosa, información a la que tenga acceso con motivo del ejercicio de su cargo o comisión, que pueda favorecer sus actividades o eludir las operaciones de las corporaciones de seguridad u otras autoridades que participen en su investigación y persecución;
 
-Incumpla con sus obligaciones, respecto de los elementos a su cargo, para actuar contra cualquier miembro de la delincuencia organizada o asociación delictuosa;
+IV. Incumpla con sus obligaciones, respecto de los elementos a su cargo, para actuar contra cualquier miembro de la delincuencia organizada o asociación delictuosa;
 
-Obstaculice las acciones en contra de cualquier miembro de la delincuencia organizada o asociación delictuosa;
+V. Obstaculice las acciones en contra de cualquier miembro de la delincuencia organizada o asociación delictuosa;
 
-No ejecute una orden del servicio o la modifique de propia autoridad, en ambos casos, para favorecer a cualquier miembro de la delincuencia organizada o asociación delictuosa;
+VI. No ejecute una orden del servicio o la modifique de propia autoridad, en ambos casos, para favorecer a cualquier miembro de la delincuencia organizada o asociación delictuosa;
 
-Falsifique o altere un documento o instrumento que contenga información relativa a las operaciones de las corporaciones de seguridad pública o procuración de justicia a sabiendas de que se trata de documentos o instrumentos falsificados o alterados, haga uso de ellos, siempre que se empleen en beneficio de la delincuencia organizada o asociación delictuosa;
+VII. Falsifique o altere un documento o instrumento que contenga información relativa a las operaciones de las corporaciones de seguridad pública o procuración de justicia a sabiendas de que se trata de documentos o instrumentos falsificados o alterados, haga uso de ellos, siempre que se empleen en beneficio de la delincuencia organizada o asociación delictuosa;
 
-Proporcione a sus superiores información diferente a la que conozca acerca de las actividades que esté desarrollando en la corporación o institución en contra de cualquier miembro de la delincuencia organizada o asociación delictuosa u omita proporcionar los datos que tenga sobre dichas actividades, así como de los proyectos o movimientos de éstos;
+VIII. Proporcione a sus superiores información diferente a la que conozca acerca de las actividades que esté desarrollando en la corporación o institución en contra de cualquier miembro de la delincuencia organizada o asociación delictuosa u omita proporcionar los datos que tenga sobre dichas actividades, así como de los proyectos o movimientos de éstos;
 
-Conduzca o guíe las actividades de cualquier miembro de la delincuencia organizada o asociación delictuosa;
-
-*REFORMADA, P.O. 10 DE MARZO DE 2013*
-
-Ponga en libertad a cualquier miembro de la delincuencia organizada o asociación delictuosa o proteja o facilite su fuga;
+IX. Conduzca o guíe las actividades de cualquier miembro de la delincuencia organizada o asociación delictuosa;
 
 *REFORMADA, P.O. 10 DE MARZO DE 2013*
 
-Proporcione servicios distintos a los señalados en las fracciones anteriores a favor de cualquier miembro de la delincuencia organizada o asociación delictuosa; y,
+X. Ponga en libertad a cualquier miembro de la delincuencia organizada o asociación delictuosa o proteja o facilite su fuga;
+
+*REFORMADA, P.O. 10 DE MARZO DE 2013*
+
+XI. Proporcione servicios distintos a los señalados en las fracciones anteriores a favor de cualquier miembro de la delincuencia organizada o asociación delictuosa; y,
 
 *ADICIONADA, P.O. 10 DE MARZO DE 2013*
 
-Porte o utilice durante el servicio o comisión, uno o varios teléfonos móviles, radiofrecuencias, radiotransmisiones o cualquier aparato de comunicación que no sea de aquellos que les hubieren proporcionado por la dependencia o corporaciones correspondientes para el ejercicio de su cargo.
+XII. Porte o utilice durante el servicio o comisión, uno o varios teléfonos móviles, radiofrecuencias, radiotransmisiones o cualquier aparato de comunicación que no sea de aquellos que les hubieren proporcionado por la dependencia o corporaciones correspondientes para el ejercicio de su cargo.
 
 Las penas previstas en este capítulo se impondrán además de las que correspondan a los delitos que resulten cometidos por las actividades del individuo u organización delictiva de que se trate.
 
@@ -3493,13 +3493,13 @@ Se impondrán de tres a siete años de prisión y de veinticinco a cien veces la
 
 Se aumentará la punibilidad que corresponda hasta en una mitad de sus mínimos y máximos cuando:
 
-Sea cometido por personas servidoras públicas de Instituciones del Sistema Estatal de Seguridad Pública, Corporaciones Auxiliares de la Seguridad en el Estado u Órganos Jurisdiccionales en el Estado, Fiscalías o Unidades Especializadas.
+I. Sea cometido por personas servidoras públicas de Instituciones del Sistema Estatal de Seguridad Pública, Corporaciones Auxiliares de la Seguridad en el Estado u Órganos Jurisdiccionales en el Estado, Fiscalías o Unidades Especializadas.
 
-Se utilice a personas menores de edad o a quienes no tienen la capacidad para comprender el significado del hecho o que por cualquier causa no pueda resistirla;
+II. Se utilice a personas menores de edad o a quienes no tienen la capacidad para comprender el significado del hecho o que por cualquier causa no pueda resistirla;
 
-Se utilice para ello algún bien público, o
+III. Se utilice para ello algún bien público, o
 
-Posea o porte, uno o varios equipos o artefactos que permitan la intervención, escucha o transmisión de datos con respeto a canales de comunicación oficiales de Instituciones del Sistema Estatal de Seguridad Publica.
+IV. Posea o porte, uno o varios equipos o artefactos que permitan la intervención, escucha o transmisión de datos con respeto a canales de comunicación oficiales de Instituciones del Sistema Estatal de Seguridad Publica.
 
 #### Capítulo II · ASOCIACIÓN DELICTUOSA Y PANDILLERISMO
 
@@ -3563,9 +3563,9 @@ Los profesionistas, artistas o técnicos y sus auxiliares, serán responsables d
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-Además de las penas fijadas para los delitos que resulten consumados, según sean dolosos o culposos se les impondrá de tres meses a dos años de prisión y multa de dieciocho a ciento cuarenta y cuatro veces la Unidad de Medida y Actualización, suspensión de un mes a un año en el ejercicio de su profesión o especialidad con cuya actividad lo hubieren ocasionado, e inhabilitación; y,
+I. Además de las penas fijadas para los delitos que resulten consumados, según sean dolosos o culposos se les impondrá de tres meses a dos años de prisión y multa de dieciocho a ciento cuarenta y cuatro veces la Unidad de Medida y Actualización, suspensión de un mes a un año en el ejercicio de su profesión o especialidad con cuya actividad lo hubieren ocasionado, e inhabilitación; y,
 
-Estarán obligados a la reparación del daño, conforme a los preceptos de este código, por sus propias acciones u omisiones y por las de sus ayudantes o subordinados, cuando éstos obren con arreglo a las instrucciones de aquellos.
+II. Estarán obligados a la reparación del daño, conforme a los preceptos de este código, por sus propias acciones u omisiones y por las de sus ayudantes o subordinados, cuando éstos obren con arreglo a las instrucciones de aquellos.
 
 #### Capítulo V · ABANDONO, NEGACIÓN Y PRÁCTICA INDEBIDA DEL SERVICIO MÉDICO
 
@@ -3575,9 +3575,9 @@ Estarán obligados a la reparación del daño, conforme a los preceptos de este 
 
 Se impondrán de uno a tres años de prisión y multa de setenta y dos a doscientas dieciséis veces la Unidad de Medida y Actualización y suspensión para ejercer la profesión de un mes a un año, al médico en ejercicio que:
 
-Estando en presencia de un lesionado o habiendo sido requerido para atender a éste, no lo atienda o no solicite el auxilio a la institución adecuada; o,
+I. Estando en presencia de un lesionado o habiendo sido requerido para atender a éste, no lo atienda o no solicite el auxilio a la institución adecuada; o,
 
-Se niegue a prestar asistencia a un enfermo cuando éste corra peligro de muerte o de una enfermedad o daño más grave y, por las circunstancias y urgencia del caso, no pueda recurrir a otro médico ni a un servicio de salud.
+II. Se niegue a prestar asistencia a un enfermo cuando éste corra peligro de muerte o de una enfermedad o daño más grave y, por las circunstancias y urgencia del caso, no pueda recurrir a otro médico ni a un servicio de salud.
 
 ###### Artículo 235.
 
@@ -3591,13 +3591,13 @@ Al médico que habiéndose hecho cargo de la atención de un lesionado, deje de 
 
 Se impondrá de dos a seis años de prisión y multa de ciento cuarenta y cuatro a cuatrocientas treinta y dos veces la Unidad de Medida y Actualización y suspensión para ejercer la profesión de uno a tres años, al profesional de la medicina que:
 
-Realice una operación quirúrgica innecesaria;
+I. Realice una operación quirúrgica innecesaria;
 
-Simule la práctica de una intervención quirúrgica;
+II. Simule la práctica de una intervención quirúrgica;
 
-Sin autorización del paciente o de la persona que ante la imposibilidad o incapacidad de aquél pueda legítimamente otorgarla, salvo en casos de urgencia, realice una operación quirúrgica que por su naturaleza ponga en peligro la vida del enfermo o cause la pérdida de un miembro o afecte la integridad de una función vital; o,
+III. Sin autorización del paciente o de la persona que ante la imposibilidad o incapacidad de aquél pueda legítimamente otorgarla, salvo en casos de urgencia, realice una operación quirúrgica que por su naturaleza ponga en peligro la vida del enfermo o cause la pérdida de un miembro o afecte la integridad de una función vital; o,
 
-Practique esterilización con fines de infecundidad, sin la voluntad del paciente o ejerza presión para que éste la admita.
+IV. Practique esterilización con fines de infecundidad, sin la voluntad del paciente o ejerza presión para que éste la admita.
 
 #### Capítulo VI · RESPONSABILIDAD DE DIRECTORES, ENCARGADOS, ADMINISTRADORES O EMPLEADOS DE CENTROS DE SALUD Y AGENCIAS FUNERARIAS
 
@@ -3607,13 +3607,13 @@ Practique esterilización con fines de infecundidad, sin la voluntad del pacient
 
 Se impondrán de uno a cinco años de prisión y multa de setenta y dos a trescientas sesenta veces la Unidad de Medida y Actualización y suspensión de un mes a dos años para ejercer la profesión a los directores, encargados, administradores o empleados de cualquier lugar donde se preste atención médica que:
 
-Se niegue a prestar asistencia a un enfermo cuando éste corra peligro de muerte o de una enfermedad o daño más grave y, por las circunstancias y urgencia del caso, no pueda recurrir a otra institución de salud.
+I. Se niegue a prestar asistencia a un enfermo cuando éste corra peligro de muerte o de una enfermedad o daño más grave y, por las circunstancias y urgencia del caso, no pueda recurrir a otra institución de salud.
 
-Impidan la salida de un paciente, aduciendo adeudos de cualquier índole;
+II. Impidan la salida de un paciente, aduciendo adeudos de cualquier índole;
 
-Impidan la entrega de un recién nacido, por el mismo motivo a que se refiere la parte final de la fracción anterior; y,
+III. Impidan la entrega de un recién nacido, por el mismo motivo a que se refiere la parte final de la fracción anterior; y,
 
-Retarden o nieguen la entrega de un cadáver, excepto cuando se requiera orden de autoridad competente.
+IV. Retarden o nieguen la entrega de un cadáver, excepto cuando se requiera orden de autoridad competente.
 
 La misma pena se impondrá a los directores, encargados, administradores o empleados de agencias funerarias que retarden o nieguen indebidamente la entrega de un cadáver.
 
@@ -3659,19 +3659,19 @@ Se impondrá de seis meses a un año de prisión y multa de treinta y seis a set
 
 Se aplicará de uno a cuatro años de prisión y multa de setenta y dos a doscientas ochenta y ocho veces la Unidad de Medida y Actualización y el decomiso de los productos a que se refiere este artículo:
 
-A quien venda o distribuya bebidas con contenido alcohólico a un menor de dieciocho años de edad; y,
+I. A quien venda o distribuya bebidas con contenido alcohólico a un menor de dieciocho años de edad; y,
 
-A quien venda o distribuya bebidas con contenido alcohólico fuera de los horarios que autorice la autoridad competente.
+II. A quien venda o distribuya bebidas con contenido alcohólico fuera de los horarios que autorice la autoridad competente.
 
 ###### Artículo 243.
 
 Se impondrán las mismas penas señaladas en el artículo anterior:
 
-Al que venda bebidas con contenido alcohólico sin haber obtenido la licencia a que se refiere la Ley para el Control de Bebidas con Contenido Alcohólico del Estado de Durango;
+I. Al que venda bebidas con contenido alcohólico sin haber obtenido la licencia a que se refiere la Ley para el Control de Bebidas con Contenido Alcohólico del Estado de Durango;
 
-A quien permita, auspicie, induzca, ordene o realice la venta o distribución de bebidas con contenido alcohólico, a quienes no cuenten con la licencia a que se refiere Ley para el Control de Bebidas con Contenido Alcohólico del Estado de Durango; y,
+II. A quien permita, auspicie, induzca, ordene o realice la venta o distribución de bebidas con contenido alcohólico, a quienes no cuenten con la licencia a que se refiere Ley para el Control de Bebidas con Contenido Alcohólico del Estado de Durango; y,
 
-A quien permita, auspicie, induzca, ordenen o realice la introducción, Distribución o venta de bebidas con contenido alcohólico en los lugares destinados al cumplimiento de la pena de prisión.
+III. A quien permita, auspicie, induzca, ordenen o realice la introducción, Distribución o venta de bebidas con contenido alcohólico en los lugares destinados al cumplimiento de la pena de prisión.
 
 Para los efectos de este capítulo se entenderá por distribución la venta de bebidas con contenido alcohólico en envase cerrado a negocios, establecimientos o particulares que tengan como finalidad su venta posterior al consumidor final.
 
@@ -3761,21 +3761,21 @@ Comete el delito contra la seguridad de la comunidad, a quién sin causa justifi
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2009*
 
-Posea o porte en su persona, en su domicilio, en el automotor en el que se encuentre o se le relacione con éste, en su negocio o en el lugar dónde se le prive de su libertad personal, uno o más aparatos o equipos de comunicación de cualquier tipo y se utilicen con fines ilícitos, que hubieren sido contratados con documentación falsa, alterada o con cualquier otro medio ilícito, o de terceros sin su conocimiento o utilizados sin la autorización de éstos o que por su origen, a la autoridad le resulte imposible conocer la identidad real del usuario del aparato o equipo de comunicación;
+I. Posea o porte en su persona, en su domicilio, en el automotor en el que se encuentre o se le relacione con éste, en su negocio o en el lugar dónde se le prive de su libertad personal, uno o más aparatos o equipos de comunicación de cualquier tipo y se utilicen con fines ilícitos, que hubieren sido contratados con documentación falsa, alterada o con cualquier otro medio ilícito, o de terceros sin su conocimiento o utilizados sin la autorización de éstos o que por su origen, a la autoridad le resulte imposible conocer la identidad real del usuario del aparato o equipo de comunicación;
 
-Posea o porte en su persona, en su domicilio, en el automotor en que se encuentre o se le relacione con éste o en el lugar dónde se le prive de su libertad personal, uno o varios equipos o artefactos que permitan la intervención, escucha o transmisión de datos con respecto a canales de comunicación oficiales o de comunicaciones privadas;
+II. Posea o porte en su persona, en su domicilio, en el automotor en que se encuentre o se le relacione con éste o en el lugar dónde se le prive de su libertad personal, uno o varios equipos o artefactos que permitan la intervención, escucha o transmisión de datos con respecto a canales de comunicación oficiales o de comunicaciones privadas;
 
-Posea, se desplace o se le relacione con las anteriores actividades, en su domicilio o en el lugar dónde se le prive de su libertad personal, uno o varios automotores robados o cuya propiedad se pretenda acreditar con documentación falsa o alterada o con cualquier otro medio ilícito;
+III. Posea, se desplace o se le relacione con las anteriores actividades, en su domicilio o en el lugar dónde se le prive de su libertad personal, uno o varios automotores robados o cuya propiedad se pretenda acreditar con documentación falsa o alterada o con cualquier otro medio ilícito;
 
-Posea o porte en su persona, en su domicilio o en el automotor en que se encuentre o se le relacione con éste o en el lugar dónde se le prive de su libertad personal, una o varias identificaciones alteradas o apócrifas o verdaderas que contengan datos falsos;
+IV. Posea o porte en su persona, en su domicilio o en el automotor en que se encuentre o se le relacione con éste o en el lugar dónde se le prive de su libertad personal, una o varias identificaciones alteradas o apócrifas o verdaderas que contengan datos falsos;
 
-Adquiera, tenga calidad de arrendatario o use uno o varios inmuebles con fines ilícitos, cuando para contratarlos hubiere presentado identificación alterada o falsa o utilice la identidad de otra persona real o inexistente;
+V. Adquiera, tenga calidad de arrendatario o use uno o varios inmuebles con fines ilícitos, cuando para contratarlos hubiere presentado identificación alterada o falsa o utilice la identidad de otra persona real o inexistente;
 
-Posea o porte, en su persona o en su domicilio o en el automotor en que se encuentre o se le relacione con éste o en el lugar dónde se le prive de su libertad personal, uno o más de los siguientes objetos: Prendas de vestir, insignias, distintivos, equipos o condecoraciones correspondientes a instituciones policiales o militares de cualquier índole o que simulen la apariencia de los oficiales;
+VI. Posea o porte, en su persona o en su domicilio o en el automotor en que se encuentre o se le relacione con éste o en el lugar dónde se le prive de su libertad personal, uno o más de los siguientes objetos: Prendas de vestir, insignias, distintivos, equipos o condecoraciones correspondientes a instituciones policiales o militares de cualquier índole o que simulen la apariencia de los oficiales;
 
-Posea o porte en su persona o en su domicilio o en el automotor en que se encuentre o de cualquier manera se le vincule con éste o en el lugar donde se le prive de su libertad personal, documentos, uno o varios escritos o mensajes elaborados por cualquier medio que tenga relación con grupos o actividades delictivas; y,
+VII. Posea o porte en su persona o en su domicilio o en el automotor en que se encuentre o de cualquier manera se le vincule con éste o en el lugar donde se le prive de su libertad personal, documentos, uno o varios escritos o mensajes elaborados por cualquier medio que tenga relación con grupos o actividades delictivas; y,
 
-Posea o porte en su persona o en su domicilio o en el automotor en que se encuentre o de cualquier manera se le relacione con éste o en el lugar dónde se le prive de su libertad personal, uno o varios accesorios u objetos que porten los automotores oficiales de instituciones policiales, de tránsito, militares de cualquier índole o utilicen los colores, insignias, diseño o logotipos para igualar la apariencia de los oficiales.
+VIII. Posea o porte en su persona o en su domicilio o en el automotor en que se encuentre o de cualquier manera se le relacione con éste o en el lugar dónde se le prive de su libertad personal, uno o varios accesorios u objetos que porten los automotores oficiales de instituciones policiales, de tránsito, militares de cualquier índole o utilicen los colores, insignias, diseño o logotipos para igualar la apariencia de los oficiales.
 
 *REFORMADO, P.O. 5 DE MARZO DE 2017*
 
@@ -3795,9 +3795,9 @@ DELITOS CONTRA LA SEGURIDAD EN LOS MEDIOS INFORMÁTICOS
 
 Se aplicará prisión de tres meses a tres años y multa de dieciocho a doscientas dieciséis veces la Unidad de Medida y Actualización, a quien:
 
-Sin autorización para acceder a un sistema informático y con perjuicio de otro, conozca, copie, imprima, use, revele, transmita o se apodere de datos o información reservados, contenidos en el mismo; o,
+I. Sin autorización para acceder a un sistema informático y con perjuicio de otro, conozca, copie, imprima, use, revele, transmita o se apodere de datos o información reservados, contenidos en el mismo; o,
 
-Con autorización para acceder a un sistema informático y con perjuicio de otro, obtenga, sustraiga, divulgue o se apropie de datos o información reservados en él contenidos.
+II. Con autorización para acceder a un sistema informático y con perjuicio de otro, obtenga, sustraiga, divulgue o se apropie de datos o información reservados en él contenidos.
 
 *REFORMADO, P.O. 5 DE MARZO DE 2017*
 
@@ -3807,9 +3807,9 @@ Si la conducta que en uno u otro caso se realice es con el ánimo de alterar, da
 
 Las penas previstas en el artículo anterior, se incrementarán en una mitad más:
 
-Si el sujeto activo actuó con fines de lucro; o,
+I. Si el sujeto activo actuó con fines de lucro; o,
 
-Si el sujeto activo accedió al sistema informático valiéndose de información privilegiada que le fue confiada en razón de su empleo o cargo, o como responsable de su custodia, seguridad o mantenimiento.
+II. Si el sujeto activo accedió al sistema informático valiéndose de información privilegiada que le fue confiada en razón de su empleo o cargo, o como responsable de su custodia, seguridad o mantenimiento.
 
 ###### Artículo 258.
 
@@ -3817,9 +3817,9 @@ Si el sujeto activo accedió al sistema informático valiéndose de información
 
 Se aplicará prisión de seis meses a seis años y multa de treinta y seis a cuatrocientas treinta y dos veces la Unidad de Medida y Actualización, al que:
 
-Sin autorización, acceda, por cualquier medio a un sistema informático, de una entidad pública, para conocer, copiar, imprimir, usar, revelar, transmitir o apropiarse de sus datos o información propios o relacionados con la institución; o,
+I. Sin autorización, acceda, por cualquier medio a un sistema informático, de una entidad pública, para conocer, copiar, imprimir, usar, revelar, transmitir o apropiarse de sus datos o información propios o relacionados con la institución; o,
 
-Con autorización para acceder al sistema informático de una entidad pública indebidamente copie, transmita, imprima, obtenga, sustraiga, utilice divulgue o se apropie de datos o información propios o relacionados con la institución.
+II. Con autorización para acceder al sistema informático de una entidad pública indebidamente copie, transmita, imprima, obtenga, sustraiga, utilice divulgue o se apropie de datos o información propios o relacionados con la institución.
 
 *REFORMADO, P.O. 5 DE MARZO DE 2017*
 
@@ -3831,19 +3831,19 @@ Si el sujeto activo del delito es servidor público, se le sancionará, además,
 
 Las penas previstas en el artículo anterior se incrementarán en una mitad más:
 
-Si el sujeto activo obró valiéndose de alguna de las circunstancias agravantes a las que se refiere el artículo 257;
+I. Si el sujeto activo obró valiéndose de alguna de las circunstancias agravantes a las que se refiere el artículo 257;
 
-Si el hecho constitutivo de delito fue cometido contra un dato o sistemas informáticos concernientes al régimen financiero de las entidades públicas o por funcionarios o empleados que estén a su servicio; y,
+II. Si el hecho constitutivo de delito fue cometido contra un dato o sistemas informáticos concernientes al régimen financiero de las entidades públicas o por funcionarios o empleados que estén a su servicio; y,
 
-Si la conducta afectó un sistema o dato referente a la salud, administración de justicia, procuración de justicia, seguridad pública o a la prestación de cualquier otro servicio público.
+III. Si la conducta afectó un sistema o dato referente a la salud, administración de justicia, procuración de justicia, seguridad pública o a la prestación de cualquier otro servicio público.
 
 ###### Artículo 260.
 
 Para los fines del presente capítulo, se entiende por:
 
-Sistema informático: todo dispositivo o grupo de elementos relacionados que, conforme o no a un programa, realiza el tratamiento automatizado de datos para generar, enviar, recibir, recuperar, procesar o almacenar información de cualquier forma o por cualquier medio; y,
+I. Sistema informático: todo dispositivo o grupo de elementos relacionados que, conforme o no a un programa, realiza el tratamiento automatizado de datos para generar, enviar, recibir, recuperar, procesar o almacenar información de cualquier forma o por cualquier medio; y,
 
-Dato informático o información: toda representación de hechos, manifestaciones o conceptos, contenidos en un formato que puede ser tratado por un sistema informático.
+II. Dato informático o información: toda representación de hechos, manifestaciones o conceptos, contenidos en un formato que puede ser tratado por un sistema informático.
 
 SUBTÍTULO QUINTO
 
@@ -3859,13 +3859,13 @@ Se impondrá de dos a diez años de prisión y multa de ciento cuarenta y cuatro
 
 *REFORMADA, P.O. 19 DE NOVIEMBRE DE 2020*
 
-Al que al amparo de una autorización forestal expedida legalmente, la ejecute con violación de sus términos, excediéndose en sus alcances, variando, modificando o contrariando las disposiciones técnicas o legales del caso;
+I. Al que al amparo de una autorización forestal expedida legalmente, la ejecute con violación de sus términos, excediéndose en sus alcances, variando, modificando o contrariando las disposiciones técnicas o legales del caso;
 
 *REFORMADA, P.O. 19 DE NOVIEMBRE DE 2020*
 
-Al que obtenga una autorización de explotación forestal valiéndose de actos simulados, proporcionando datos falsos, alterados o modificados, a la autoridad respectiva u ocultando los verdaderos, así como el cedente o cesionario de esa autorización; y,
+II. Al que obtenga una autorización de explotación forestal valiéndose de actos simulados, proporcionando datos falsos, alterados o modificados, a la autoridad respectiva u ocultando los verdaderos, así como el cedente o cesionario de esa autorización; y,
 
-Al que obtenga o traspase una autorización de explotación forestal o la ejecute contraviniendo o violando las prohibiciones consignadas en la ley de la materia y los decretos de veda del Ejecutivo Federal, causando daño a la riqueza forestal de esta Entidad Federativa.
+III. Al que obtenga o traspase una autorización de explotación forestal o la ejecute contraviniendo o violando las prohibiciones consignadas en la ley de la materia y los decretos de veda del Ejecutivo Federal, causando daño a la riqueza forestal de esta Entidad Federativa.
 
 ###### Artículo 262.
 
@@ -3897,9 +3897,9 @@ Se impondrá de tres meses a tres años de prisión y multa de dieciocho a dosci
 
 Se impondrá de tres meses a tres años de prisión y multa de dieciocho a doscientas dieciséis veces la Unidad de Medida y Actualización:
 
-Al que elabore o comercie con comestibles, bebidas o medicinas de tal modo que puedan causar daños a la salud, porque los productos estén alterados, adulterados, contaminados o falsificados o que tratándose de medicinas carezcan de las propiedades curativas que se les atribuyen; y,
+I. Al que elabore o comercie con comestibles, bebidas o medicinas de tal modo que puedan causar daños a la salud, porque los productos estén alterados, adulterados, contaminados o falsificados o que tratándose de medicinas carezcan de las propiedades curativas que se les atribuyen; y,
 
-Al que oculte, sustraiga, venda o compre efectos que la autoridad competente haya mandado destruir por ser nocivos a la salud.
+II. Al que oculte, sustraiga, venda o compre efectos que la autoridad competente haya mandado destruir por ser nocivos a la salud.
 
 *ADICIONADO [N. DE E. REPUBLICADO], P.O. 28 DE DICIEMBRE DE 2014*
 
@@ -3911,11 +3911,11 @@ Se impondrá la misma pena de prisión a que se refiere el artículo, a la utili
 
 Se sancionará con una pena de cuatro a siete años de prisión, y multa de doscientos ochenta y ocho a quinientos cuatro veces la Unidad de Medida y Actualización, además del decomiso de los objetos y productos del delito; de manera oficiosa el juez decretará la prisión preventiva:
 
-A quien fabrique, almacene, distribuya o suministre bebidas alcohólicas falsificadas, entendiéndose por éstas cuya naturaleza o composición no correspondan con las que se etiquete, anuncie, expenda, suministre, o cuando no coincidan las especificaciones de su autorización o hayan sufrido tratamiento que disimule su alteración, o encubra defectos en su proceso o en la calidad sanitaria de las materia (sic) primas utilizadas;
+I. A quien fabrique, almacene, distribuya o suministre bebidas alcohólicas falsificadas, entendiéndose por éstas cuya naturaleza o composición no correspondan con las que se etiquete, anuncie, expenda, suministre, o cuando no coincidan las especificaciones de su autorización o hayan sufrido tratamiento que disimule su alteración, o encubra defectos en su proceso o en la calidad sanitaria de las materia (sic) primas utilizadas;
 
-A quien fabrique, comercialice, almacene o suministre, bebidas alcohólicas que contengan una proporción mayor al 55% de alcohol etílico en volumen; y
+II. A quien fabrique, comercialice, almacene o suministre, bebidas alcohólicas que contengan una proporción mayor al 55% de alcohol etílico en volumen; y
 
-A quien venda bebidas alcohólicas adulteradas a menores de edad, a sabiendas de que su compra será para consumo de éstos; se aumentará en una mitad más la penalidad establecida.
+III. A quien venda bebidas alcohólicas adulteradas a menores de edad, a sabiendas de que su compra será para consumo de éstos; se aumentará en una mitad más la penalidad establecida.
 
 ###### Artículo 265 Ter.
 
@@ -3927,9 +3927,9 @@ Se impondrá de uno a cinco años de prisión y multa de setenta y dos a trescie
 
 No se procederá penalmente en contra de las personas que incurran en la conducta anterior cuando:
 
-A pesar de haber ofrecido sus artículos en venta al público a los precios oficiales, no hubo compradores;
+I. A pesar de haber ofrecido sus artículos en venta al público a los precios oficiales, no hubo compradores;
 
-Las mercancías que almacena son para uso propio y en cantidades que no excedan a las necesidades normales durante dos meses.
+II. Las mercancías que almacena son para uso propio y en cantidades que no excedan a las necesidades normales durante dos meses.
 
 Se consideran artículos de consumo necesario todos los comestibles de primera necesidad, medicinas, combustibles, llantas y refacciones mecánicas destinadas para uso particular y de empresas de transportes y en general, las que sean necesarias para la economía de la región. Quien realice operaciones de venta a precios que produzcan lucro inmoderado, mercancías de las señaladas en el párrafo anterior, será castigado de tres meses a dos años de prisión y multa de dieciocho a ciento cuarenta y cuatro veces la Unidad de Medida y Actualización.
 
@@ -3955,21 +3955,21 @@ Los comerciantes, los distribuidores y los comisionistas que reincidan en cualqu
 
 Se impondrá de tres meses a un año de prisión y multa de dieciocho a setenta y dos veces la Unidad de Medida y Actualización, al patrón que habitualmente y violando la Ley Federal del Trabajo:
 
-Pague los salarios a los trabajadores en mercancías, vales, fichas, tarjetas o en moneda que no sea de curso legal;
+I. Pague los salarios a los trabajadores en mercancías, vales, fichas, tarjetas o en moneda que no sea de curso legal;
 
-Retenga, en todo o en parte, los salarios de los trabajadores en concepto de multa o por cualquier otro que no esté autorizado legalmente;
+II. Retenga, en todo o en parte, los salarios de los trabajadores en concepto de multa o por cualquier otro que no esté autorizado legalmente;
 
-Pague los salarios de los trabajadores en tabernas, cantinas, prostíbulos o en cualquier otro lugar de vicio, excepto que se trate de empleados de esos lugares;
+III. Pague los salarios de los trabajadores en tabernas, cantinas, prostíbulos o en cualquier otro lugar de vicio, excepto que se trate de empleados de esos lugares;
 
-Obligue a sus trabajadores a realizar jornadas sin descanso, que excedan de ocho horas en las labores diurnas y de siete en las nocturnas;
+IV. Obligue a sus trabajadores a realizar jornadas sin descanso, que excedan de ocho horas en las labores diurnas y de siete en las nocturnas;
 
-Imponga labores insalubres o peligrosas y trabajos nocturnos injustificados a las mujeres y a los jóvenes menores de dieciocho años;
+V. Imponga labores insalubres o peligrosas y trabajos nocturnos injustificados a las mujeres y a los jóvenes menores de dieciocho años;
 
-No pague a sus trabajadores el salario mínimo que les corresponda;
+VI. No pague a sus trabajadores el salario mínimo que les corresponda;
 
-No participe de las utilidades a sus trabajadores, una vez que éstas están legalmente comprobadas; y,
+VII. No participe de las utilidades a sus trabajadores, una vez que éstas están legalmente comprobadas; y,
 
-No proporcione a sus trabajadores la capacitación y adiestramiento, una vez agotados los requerimientos de su implementación.
+VIII. No proporcione a sus trabajadores la capacitación y adiestramiento, una vez agotados los requerimientos de su implementación.
 
 ###### Artículo 267.
 
@@ -4007,27 +4007,27 @@ Se le impondrán de tres a nueve años de prisión y multa de doscientas diecis�
 
 Se impondrán de dos a seis años de prisión y multa de ciento cuarenta y cuatro a cuatrocientas treinta y dos veces la Unidad de Medida y Actualización, al que:
 
-Genere o descargue materia o energía, en cualquier cantidad, estado físico o forma, que al incorporarse, acumularse o actuar en los seres vivos, en la atmósfera, agua, suelo, subsuelo o cualquier elemento natural, afecte negativamente su composición o condición natural;
+I. Genere o descargue materia o energía, en cualquier cantidad, estado físico o forma, que al incorporarse, acumularse o actuar en los seres vivos, en la atmósfera, agua, suelo, subsuelo o cualquier elemento natural, afecte negativamente su composición o condición natural;
 
-Contamine o destruya la calidad del suelo, áreas verdes en suelo urbano, humedales, áreas naturales protegidas, suelos de conservación o aguas en cualquier cuerpo de agua;
+II. Contamine o destruya la calidad del suelo, áreas verdes en suelo urbano, humedales, áreas naturales protegidas, suelos de conservación o aguas en cualquier cuerpo de agua;
 
-Emita gases, humos, vapores o polvos de origen antropogénico que dañen a la salud humana, fauna, flora, recursos naturales, ecosistemas o la atmósfera;
+III. Emita gases, humos, vapores o polvos de origen antropogénico que dañen a la salud humana, fauna, flora, recursos naturales, ecosistemas o la atmósfera;
 
-Descargue, deposite o infiltre aguas residuales sin su previo tratamiento, líquidos químicos o bioquímicos;
+IV. Descargue, deposite o infiltre aguas residuales sin su previo tratamiento, líquidos químicos o bioquímicos;
 
 *REFORMADA, P.O. 30 DE MAYO DE 2013*
 
-Descargue o deposite desechos u otras substancias o materiales contaminantes, residuos sólidos o industriales en los suelos de conservación, áreas naturales protegidas, barrancas, áreas verdes en suelo urbano o en cualquier cuerpo de agua, que dañen la salud humana, flora, fauna, recursos naturales o los ecosistemas.
+V. Descargue o deposite desechos u otras substancias o materiales contaminantes, residuos sólidos o industriales en los suelos de conservación, áreas naturales protegidas, barrancas, áreas verdes en suelo urbano o en cualquier cuerpo de agua, que dañen la salud humana, flora, fauna, recursos naturales o los ecosistemas.
 
-Genere emisiones de energía térmica o lumínica, olores, ruidos o vibraciones que dañen la salud pública, flora, fauna o los ecosistemas.
-
-*ADICIONADA, P.O. 30 DE MAYO DE 2013*
-
-Al que realice quemas a cielo abierto mediante la combustión de llantas, plásticos o cualquier otro material contaminante de desecho, con el propósito de general (sic) calor o energía para su uso industrial o para la extracción de alguno de sus componentes provocando degradaciones atmosféricas que puedan ocasionar daños a la salud pública, flora, fauna o los ecosistemas; y
+VI. Genere emisiones de energía térmica o lumínica, olores, ruidos o vibraciones que dañen la salud pública, flora, fauna o los ecosistemas.
 
 *ADICIONADA, P.O. 30 DE MAYO DE 2013*
 
-A quien transporte residuos sólidos sin contar con el recibo de pago de derechos respectivo o la documentación comprobatoria que acredite su disposición final o reciclaje en un lugar autorizado por las autoridades competentes.
+VII. Al que realice quemas a cielo abierto mediante la combustión de llantas, plásticos o cualquier otro material contaminante de desecho, con el propósito de general (sic) calor o energía para su uso industrial o para la extracción de alguno de sus componentes provocando degradaciones atmosféricas que puedan ocasionar daños a la salud pública, flora, fauna o los ecosistemas; y
+
+*ADICIONADA, P.O. 30 DE MAYO DE 2013*
+
+VIII. A quien transporte residuos sólidos sin contar con el recibo de pago de derechos respectivo o la documentación comprobatoria que acredite su disposición final o reciclaje en un lugar autorizado por las autoridades competentes.
 
 ###### Artículo 271.
 
@@ -4035,9 +4035,9 @@ A quien transporte residuos sólidos sin contar con el recibo de pago de derecho
 
 Se le impondrán de tres a nueve años de prisión y multa de doscientas dieciséis a seiscientas cuarenta y ocho veces la Unidad de Medida y Actualización, al que:
 
-Desmonte o destruya la vegetación natural; corte, arranque, derribe o tale árboles, realice aprovechamiento de recursos forestales o haga cambios de uso de suelo en suelos de conservación, áreas naturales protegidas o áreas verdes en suelo urbano; y,
+I. Desmonte o destruya la vegetación natural; corte, arranque, derribe o tale árboles, realice aprovechamiento de recursos forestales o haga cambios de uso de suelo en suelos de conservación, áreas naturales protegidas o áreas verdes en suelo urbano; y,
 
-Ocasione incendios en bosques, parques, áreas forestales, áreas naturales protegidas, suelos de conservación, barrancas y áreas verdes en suelo urbano;
+II. Ocasione incendios en bosques, parques, áreas forestales, áreas naturales protegidas, suelos de conservación, barrancas y áreas verdes en suelo urbano;
 
 ###### Artículo 272.
 
@@ -4045,11 +4045,11 @@ Ocasione incendios en bosques, parques, áreas forestales, áreas naturales prot
 
 Se impondrán de tres a ocho años de prisión y multa de doscientas dieciséis a quinientas setenta y seis veces la Unidad de Medida y Actualización, a los empresarios o industriales o sus administradores, que a sabiendas:
 
-Omitan el empleo de los equipos anticontaminantes en empresas, industrias o fuentes móviles, que generen contaminantes;
+I. Omitan el empleo de los equipos anticontaminantes en empresas, industrias o fuentes móviles, que generen contaminantes;
 
-No instalen o no utilicen adecuadamente las plantas de tratamiento de aguas residuales y no reutilicen las aguas tratadas; y,
+II. No instalen o no utilicen adecuadamente las plantas de tratamiento de aguas residuales y no reutilicen las aguas tratadas; y,
 
-No manejen adecuadamente los residuos producidos o residuos industriales no peligrosos.
+III. No manejen adecuadamente los residuos producidos o residuos industriales no peligrosos.
 
 Estas penas se impondrán con independencia de las que resulten aplicables a las personas jurídicas colectivas.
 
@@ -4061,23 +4061,23 @@ Se le impondrá de tres a nueve años de prisión y de doscientas dieciséis a s
 
 *REFORMADA, P.O. 30 DE MAYO DE 2013*
 
-Un área natural protegida o área de valor ambiental de competencia local de conformidad con las disposiciones jurídicas aplicables en el Estado de Durango;
+I. Un área natural protegida o área de valor ambiental de competencia local de conformidad con las disposiciones jurídicas aplicables en el Estado de Durango;
 
 *REFORMADA, P.O. 30 DE MAYO DE 2013*
 
-El suelo de conservación, en términos de lo establecido en el "Programa Estatal de Ordenamiento Ecológico", así como lo establecido en los Planes o Programas de Desarrollo Urbano aplicables;
+II. El suelo de conservación, en términos de lo establecido en el "Programa Estatal de Ordenamiento Ecológico", así como lo establecido en los Planes o Programas de Desarrollo Urbano aplicables;
 
 *REFORMADA, P.O. 30 DE MAYO DE 2013*
 
-Una barranca;
+III. Una barranca;
 
 *REFORMADA, P.O. 30 DE MAYO DE 2013*
 
-Una zona de recarga de Mantos Acuífero (sic); o
+IV. Una zona de recarga de Mantos Acuífero (sic); o
 
 *REFORMADA, P.O. 30 DE MAYO DE 2013*
 
-Un área verde en suelo urbano.
+V. Un área verde en suelo urbano.
 
 *REFORMADO, P.O. 30 DE MAYO DE 2013*
 
@@ -4097,21 +4097,21 @@ Se impondrá pena de uno a seis años de prisión y de setenta y dos a trescient
 
 *REFORMADA, P.O. 30 DE MAYO DE 2013*
 
-Adquiera, oculte, posea, custodie o reciba por cualquier motivo, madera en rollo, astillas, carbón vegetal, así como cualquier otro recurso forestal maderable, con conocimiento de que procede o representa el producto de una actividad ilícita;
+I. Adquiera, oculte, posea, custodie o reciba por cualquier motivo, madera en rollo, astillas, carbón vegetal, así como cualquier otro recurso forestal maderable, con conocimiento de que procede o representa el producto de una actividad ilícita;
 
 Se entenderá que es producto de una actividad ilícita, la madera en rollo, astillas, carbón vegetal, así como cualquier otro recurso forestal maderable, cuando existan indicios fundados o certeza de que provienen directa o indirectamente, de la comisión de algún delito y no pueda acreditarse su legitima procedencia;
 
 *REFORMADA, P.O. 30 DE MAYO DE 2013*
 
-Utilice más de una vez una remisión o reembarque forestal con el propósito de simular la legal procedencia de madera en rollo, astillas, carbón vegetal, así como cualquier otro recurso forestal maderable que se haya obtenido sin la autorización que corresponda;
+II. Utilice más de una vez una remisión o reembarque forestal con el propósito de simular la legal procedencia de madera en rollo, astillas, carbón vegetal, así como cualquier otro recurso forestal maderable que se haya obtenido sin la autorización que corresponda;
 
 *REFORMADA, P.O. 30 DE MAYO DE 2013*
 
-Altere o modifique dolosamente cualquier documento oficial para acreditar la legal procedencia de recursos forestales maderables; o
+III. Altere o modifique dolosamente cualquier documento oficial para acreditar la legal procedencia de recursos forestales maderables; o
 
 *REFORMADA, P.O. 30 DE MAYO DE 2013*
 
-Acredite recursos forestales maderables obtenidos ilícitamente con el propósito de similar su legal procedencia, con remisiones o reembarques forestales, pedimentos aduanales, comprobantes fiscales con código de identificación o cualquier otro documento oficial.
+IV. Acredite recursos forestales maderables obtenidos ilícitamente con el propósito de similar su legal procedencia, con remisiones o reembarques forestales, pedimentos aduanales, comprobantes fiscales con código de identificación o cualquier otro documento oficial.
 
 *REFORMADO, P.O. 30 DE MAYO DE 2013*
 
@@ -4155,11 +4155,11 @@ A efecto de que pueda acreditarse el supuesto de procedencia de la mencionada at
 
 Para los efectos del presente subtitulo la reparación del daño incluirá además:
 
-La realización de las acciones necesarias para restaurar las condiciones de los elementos naturales afectados al estado en que se encontraban antes de realizarse el delito, cuando ello sea posible la ejecución de acciones u obras que permitan compensar los daños ambientales que se hubiesen generado y si ninguna de ellas fuese posible el pago de una indemnización que se integrara a un fondo ambiental a fin de desarrollar programas estatales y municipales vinculados con la preservación del equilibrio ecológico y la protección del medio ambiente.
+I. La realización de las acciones necesarias para restaurar las condiciones de los elementos naturales afectados al estado en que se encontraban antes de realizarse el delito, cuando ello sea posible la ejecución de acciones u obras que permitan compensar los daños ambientales que se hubiesen generado y si ninguna de ellas fuese posible el pago de una indemnización que se integrara a un fondo ambiental a fin de desarrollar programas estatales y municipales vinculados con la preservación del equilibrio ecológico y la protección del medio ambiente.
 
 A fin de determinar el monto de la indemnización a que se refiere esta fracción se deberá considerar los daños ambientales ocasionados, en valor de los bienes afectados, el catalogo de las acciones de compensación que le envié la secretaria en términos de lo dispuesto por la ley de gestión ambiental sustentable para el estado de Durango y el derecho de toda persona de tener un ambiente sano; debiendo apoyarse en todo caso en un dictamen técnico emitido por la autoridad ambiental competente para fijar el monto de la indemnización correspondiente la cual en ninguno de los casos deberá ser inferior al valor de los bienes afectados o de los beneficios obtenidos por la conducta;
 
-La suspensión, modificación o demolición de las construcciones, obras o actividades, que hubieren dado lugar al delito ambiental respectivo.
+II. La suspensión, modificación o demolición de las construcciones, obras o actividades, que hubieren dado lugar al delito ambiental respectivo.
 
 ###### Artículo 275 bis 4.
 
@@ -4187,27 +4187,27 @@ Se consideran actos de maltrato o crueldad animal:
 
 *ADICIONADA, P.O. 11 DE DICIEMBRE DE 2016*
 
-Causar la muerte de un animal injustificadamente, sacrificar un animal empleando métodos diversos a los establecidos en las normas oficiales mexicanas, o privar de la vida a un animal utilizando cualquier medio que le provoque un sufrimiento extremo o prolongue su agonía;
+I. Causar la muerte de un animal injustificadamente, sacrificar un animal empleando métodos diversos a los establecidos en las normas oficiales mexicanas, o privar de la vida a un animal utilizando cualquier medio que le provoque un sufrimiento extremo o prolongue su agonía;
 
 *ADICIONADA, P.O. 11 DE DICIEMBRE DE 2016*
 
-La tortura, el sadismo, la zoofilia o cualquier acción análoga que le implique sufrimiento;
+II. La tortura, el sadismo, la zoofilia o cualquier acción análoga que le implique sufrimiento;
 
 *ADICIONADA, P.O. 11 DE DICIEMBRE DE 2016*
 
-Cualquier mutilación sin fines médicos;
+III. Cualquier mutilación sin fines médicos;
 
 *ADICIONADA, P.O. 11 DE DICIEMBRE DE 2016*
 
-Las lesiones que pongan en peligro la vida de un animal, que le generen una incapacidad parcial o total permanente, que disminuyan alguna de sus facultades, o que afecten el normal funcionamiento de un órgano o miembro;
+IV. Las lesiones que pongan en peligro la vida de un animal, que le generen una incapacidad parcial o total permanente, que disminuyan alguna de sus facultades, o que afecten el normal funcionamiento de un órgano o miembro;
 
 *ADICIONADA, P.O. 11 DE DICIEMBRE DE 2016*
 
-El suministro o aplicación de substancias u objetos tóxicos que pongan en peligro la vida de un animal o le provoque la muerte; y
+V. El suministro o aplicación de substancias u objetos tóxicos que pongan en peligro la vida de un animal o le provoque la muerte; y
 
 *ADICIONADA [N. DE E. ANTES PÁRRAFO TERCERO DE ESTE ARTÍCULO], P.O. 23 DE OCTUBRE DE 2022*
 
-Si las lesiones ponen en riesgo la vida del animal, la pena se incrementará en una mitad.
+VI. Si las lesiones ponen en riesgo la vida del animal, la pena se incrementará en una mitad.
 
 *ADICIONADO, P.O. 11 DE DICIEMBRE DE 2016*
 
@@ -4225,27 +4225,27 @@ Se impondrá pena de seis meses a tres años de prisión y el equivalente de dos
 
 *ADICIONADA, P.O. 23 DE OCTUBRE DE 2022*
 
-Críe o entrene a un perro con el propósito de hacerlo participar en cualquier exhibición, espectáculo o actividad que involucre una pelea entre dos o más perros para fines recreativos, de entretenimiento o de cualquier otra índole;
+I. Críe o entrene a un perro con el propósito de hacerlo participar en cualquier exhibición, espectáculo o actividad que involucre una pelea entre dos o más perros para fines recreativos, de entretenimiento o de cualquier otra índole;
 
 *ADICIONADA, P.O. 23 DE OCTUBRE DE 2022*
 
-Posea, transporte, compre o venda perros con el fin de involucrarlos en cualquier exhibición, espectáculo o actividad que implique una pelea entre dos o más perros;
+II. Posea, transporte, compre o venda perros con el fin de involucrarlos en cualquier exhibición, espectáculo o actividad que implique una pelea entre dos o más perros;
 
 *ADICIONADA, P.O. 23 DE OCTUBRE DE 2022*
 
-Organice, promueva, anuncie, patrocine o venda entradas para asistir a espectáculos que impliquen peleas de perros;
+III. Organice, promueva, anuncie, patrocine o venda entradas para asistir a espectáculos que impliquen peleas de perros;
 
 *ADICIONADA, P.O. 23 DE OCTUBRE DE 2022*
 
-Posea o administre una propiedad en la que se realicen peleas de perros con conocimiento de dicha actividad;
+IV. Posea o administre una propiedad en la que se realicen peleas de perros con conocimiento de dicha actividad;
 
 *ADICIONADA, P.O. 23 DE OCTUBRE DE 2022*
 
-Ocasione que menores de edad asistan o presencien cualquier exhibición, espectáculo o actividad que involucre una pelea entre dos o más perros, o
+V. Ocasione que menores de edad asistan o presencien cualquier exhibición, espectáculo o actividad que involucre una pelea entre dos o más perros, o
 
 *ADICIONADA, P.O. 23 DE OCTUBRE DE 2022*
 
-Realice con o sin fines de lucro cualquier acto con el objetivo de involucrar a perros en cualquier exhibición, espectáculo o actividad que implique una pelea entre dos o más perros.
+VI. Realice con o sin fines de lucro cualquier acto con el objetivo de involucrar a perros en cualquier exhibición, espectáculo o actividad que implique una pelea entre dos o más perros.
 
 ###### Artículo 275 Bis 8.
 
@@ -4337,9 +4337,9 @@ Quien por cualquier medio directo, vendiere, difundiere o exhibiere material por
 
 Se impondrán de dos a cinco años de prisión y multa de ciento cuarenta y cuatro a trescientas sesenta veces la Unidad de Medida y Actualización, a quien:
 
-Emplee directa o indirectamente los servicios de una persona menor de edad en un lugar nocivo para su sana formación psicosocial; y,
+I. Emplee directa o indirectamente los servicios de una persona menor de edad en un lugar nocivo para su sana formación psicosocial; y,
 
-Acepte que su hijo o pupilo menor de edad, preste sus servicios en lugar nocivo para su sana formación psicosocial.
+II. Acepte que su hijo o pupilo menor de edad, preste sus servicios en lugar nocivo para su sana formación psicosocial.
 
 Para efectos de este artículo, se considera como empleado al menor que por un salario, por la sola comida, por comisión de cualquier índole, por cualquier otro estipendio, gaje o emolumento o gratuitamente preste sus servicios en tales lugares.
 
@@ -4361,11 +4361,11 @@ Al que promueva, publicite, facilite o gestione, por cualquier medio, viajes al 
 
 Se sancionará de tres a ocho años de prisión y multa de doscientas dieciséis a quinientas setenta y seis veces la Unidad de Medida y Actualización, al que:
 
-Habitual u ocasionalmente explote el cuerpo de una persona u obtenga de ella un beneficio por medio del comercio sexual;
+I. Habitual u ocasionalmente explote el cuerpo de una persona u obtenga de ella un beneficio por medio del comercio sexual;
 
-Induzca a una persona para que comercie sexualmente su cuerpo con otra o le facilite los medios para que se prostituya; y,
+II. Induzca a una persona para que comercie sexualmente su cuerpo con otra o le facilite los medios para que se prostituya; y,
 
-Regentee, administre o sostenga directa o indirectamente prostíbulos, casas de cita o lugares de concurrencia dedicados a explotar la prostitución u obtenga cualquier beneficio con sus productos.
+III. Regentee, administre o sostenga directa o indirectamente prostíbulos, casas de cita o lugares de concurrencia dedicados a explotar la prostitución u obtenga cualquier beneficio con sus productos.
 
 Si el sujeto activo fuere ascendiente, tutor, curador, cónyuge, concubinario o concubina o tuviere cualquier otra autoridad sobre la persona explotada, la pena privativa de la libertad que se le impusiere se aumentara hasta en dos años más y además será privado de todo derecho sobre los bienes de aquella, en su caso, del ejercicio de la patria potestad o para ejercer la función u ocupación en virtud de las cuales ejercía aquella autoridad.
 
@@ -4387,11 +4387,11 @@ Las penas se agravarán en una mitad, si se emplea violencia o cuando la víctim
 
 Se impondrá de seis meses a cinco años de prisión y multa de treinta y seis a trescientas sesenta veces la Unidad de Medida y Actualización:
 
-Al que fabrique, produzca o publique libros, escritos, imágenes u otros objetos obscenos y al que los exponga, distribuya o haga circular públicamente;
+I. Al que fabrique, produzca o publique libros, escritos, imágenes u otros objetos obscenos y al que los exponga, distribuya o haga circular públicamente;
 
-Al que ejecute o haga ejecutar por otro, en público exhibiciones obscenas; y,
+II. Al que ejecute o haga ejecutar por otro, en público exhibiciones obscenas; y,
 
-Al que públicamente invite a otro al comercio carnal.
+III. Al que públicamente invite a otro al comercio carnal.
 
 #### Capítulo V · PROVOCACIÓN DE UN DELITO Y APOLOGÍA DE ESTE O DE ALGÚN VICIO
 
@@ -4425,25 +4425,25 @@ DELITOS CONTRA LA FILIACIÓN Y LA INSTITUCIÓN DEL MATRIMONIO
 
 Se impondrán de dos años a seis años de prisión y multa de trecientas a quinientas veces la Unidad de Medida y Actualización, al que con el fin de alterar el estado civil incurre en alguna de las conductas siguientes:
 
-Presente a registrar a una persona, asumiendo la filiación que no le corresponda;
+I. Presente a registrar a una persona, asumiendo la filiación que no le corresponda;
 
-Presente a registrar a una persona por segunda vez, con la filiación que le corresponde, con la finalidad de cambiar el nombre sin alterar los apellidos;
+II. Presente a registrar a una persona por segunda vez, con la filiación que le corresponde, con la finalidad de cambiar el nombre sin alterar los apellidos;
 
-Inscriba o haga registrar el nacimiento de una persona, sin que esto hubiese ocurrido;
+III. Inscriba o haga registrar el nacimiento de una persona, sin que esto hubiese ocurrido;
 
-Omita presentar para el registro del nacimiento a una persona, teniendo dicha obligación, con el propósito de hacerle perder los derechos derivados de su filiación;
+IV. Omita presentar para el registro del nacimiento a una persona, teniendo dicha obligación, con el propósito de hacerle perder los derechos derivados de su filiación;
 
-Declare falsamente el fallecimiento de una persona en el acta respectiva;
+V. Declare falsamente el fallecimiento de una persona en el acta respectiva;
 
 *REFORMADA, P.O. 7 DE JUNIO DE 2026*
 
-Presente a registrar a una persona, atribuyendo las obligaciones de parentesco o paternidad a un tercero que no le corresponde;
+VI. Presente a registrar a una persona, atribuyendo las obligaciones de parentesco o paternidad a un tercero que no le corresponde;
 
-Usurpe el estado civil o la filiación de otro, con el fin de adquirir derechos de familia que no le correspondan;
+VII. Usurpe el estado civil o la filiación de otro, con el fin de adquirir derechos de familia que no le correspondan;
 
-Sustituya a un menor por otro o cometa ocultación de aquél para perjudicarlo en sus derechos de familia; y,
+VIII. Sustituya a un menor por otro o cometa ocultación de aquél para perjudicarlo en sus derechos de familia; y,
 
-Inscriba o haga registrar un divorcio o nulidad de matrimonio inexistentes o que aún no hubiesen sido declarados por sentencia que haya causado ejecutoria.
+IX. Inscriba o haga registrar un divorcio o nulidad de matrimonio inexistentes o que aún no hubiesen sido declarados por sentencia que haya causado ejecutoria.
 
 La autoridad judicial podrá prescindir de la pena si el sujeto activo actúa por motivos nobles o humanitarios, en el caso a que se refiere la fracción I de este artículo.
 
@@ -4531,19 +4531,19 @@ Se impondrá la pena señalada en el artículo 298 bis a aquellas personas que o
 
 *ADICIONADO, P.O. 8 DE ABRIL DE 2021*
 
-Informe falsamente.
+a) Informe falsamente.
 
 *ADICIONADO, P.O. 8 DE ABRIL DE 2021*
 
-Informe un salario menor.
+b) Informe un salario menor.
 
 *ADICIONADO, P.O. 8 DE ABRIL DE 2021*
 
-No reporte en su totalidad las prestaciones que integran el salario
+c) No reporte en su totalidad las prestaciones que integran el salario
 
 *ADICIONADO, P.O. 8 DE ABRIL DE 2021*
 
-Omita realizar de inmediato el descuento o exceda el plazo ordenado por el Juez.
+d) Omita realizar de inmediato el descuento o exceda el plazo ordenado por el Juez.
 
 #### Capítulo II · VIOLENCIA FAMILIAR
 
@@ -4649,33 +4649,33 @@ Comete delito de discriminación quien, por razones de edad, género, embarazo, 
 
 *REFORMADA, P.O. 1 DE JUNIO DE 2017*
 
-VEJACIONES CON EFECTOS MORALES O MATERIALES. Veje o excluya a alguna de dichas personas o a un grupo de ellas, cuando esa conducta tenga por resultado un daño material o moral;
+I. VEJACIONES CON EFECTOS MORALES O MATERIALES. Veje o excluya a alguna de dichas personas o a un grupo de ellas, cuando esa conducta tenga por resultado un daño material o moral;
 
 *REFORMADA, P.O. 8 DE NOVIEMBRE DE 2022*
 
-DISCRIMINACIÓN EN LA PRESTACIÓN DE SERVICIOS. En ejercicio de sus actividades profesionales o de su oficio, mercantiles o empresariales, niegue a alguna de esas personas, un servicio o una prestación a la que tengan derecho. Para los efectos de esta fracción, se considera que toda persona tiene derecho a los servicios o prestaciones de una persona o grupo de personas;
+II. DISCRIMINACIÓN EN LA PRESTACIÓN DE SERVICIOS. En ejercicio de sus actividades profesionales o de su oficio, mercantiles o empresariales, niegue a alguna de esas personas, un servicio o una prestación a la que tengan derecho. Para los efectos de esta fracción, se considera que toda persona tiene derecho a los servicios o prestaciones de una persona o grupo de personas;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 8 DE NOVIEMBRE DE 2022*
 
-PROVOCACIONES INNOBLES. Provoque, fomente o incite a la discriminación, al odio o a la violencia en perjuicio de una persona o un grupo de personas;
+III. PROVOCACIONES INNOBLES. Provoque, fomente o incite a la discriminación, al odio o a la violencia en perjuicio de una persona o un grupo de personas;
 
 Cuando la discriminación sea en contra de cualquier personal de salud del sector público o privado, la pena aumentará hasta en una mitad de la correspondiente para este delito.
 
 *REFORMADA, P.O. 8 DE NOVIEMBRE DE 2022*
 
-LIMITACIONES LABORALES. Les niegue, retarde o restrinja sus derechos laborales adquiridos, principalmente por razones de género o embarazo, o limite un servicio de salud principalmente a la mujer en relación con el embarazo;
+IV. LIMITACIONES LABORALES. Les niegue, retarde o restrinja sus derechos laborales adquiridos, principalmente por razones de género o embarazo, o limite un servicio de salud principalmente a la mujer en relación con el embarazo;
 
 *REFORMADA, P.O. 8 DE NOVIEMBRE DE 2022*
 
-DERECHOS EDUCATIVOS O DE CAPACITACIÓN. Les niegue, retarde o restrinja sus derechos educativos o de capacitación;
+V. DERECHOS EDUCATIVOS O DE CAPACITACIÓN. Les niegue, retarde o restrinja sus derechos educativos o de capacitación;
 
 *ADICIONADA, P.O. 8 DE NOVIEMBRE DE 2022*
 
-Difunda ideas basadas en la superioridad o el odio racial; o
+VI. Difunda ideas basadas en la superioridad o el odio racial; o
 
 *ADICIONADA, P.O. 8 DE NOVIEMBRE DE 2022*
 
-Incite a la discriminación racial o a realizar actos de violencia contra cualquier raza, grupo de personas de otro color u origen étnico.
+VII. Incite a la discriminación racial o a realizar actos de violencia contra cualquier raza, grupo de personas de otro color u origen étnico.
 
 *REFORMADO, P.O. 1 DE JUNIO DE 2017*
 
@@ -4715,9 +4715,9 @@ A quien por si, o a través de terceros, por medio de cualquier acción u omisi�
 
 La pena se aumentará en una mitad cuando este delito:
 
-Se cometa en contra de mujeres: embarazadas, adultas mayores, de pueblos originarios, en condición de discapacidad, sin instrucción escolarizada básica, o por su orientación sexual, y
+I. Se cometa en contra de mujeres: embarazadas, adultas mayores, de pueblos originarios, en condición de discapacidad, sin instrucción escolarizada básica, o por su orientación sexual, y
 
-Sea perpetrado por quien está en el servicio público, por superiores jerárquicos, Integrantes de partidos políticos o por persona que esté en funciones de dirección en la organización política donde participe la víctima.
+II. Sea perpetrado por quien está en el servicio público, por superiores jerárquicos, Integrantes de partidos políticos o por persona que esté en funciones de dirección en la organización política donde participe la víctima.
 
 Además, en caso de que el sujeto activo sea servidor o servidora pública, se le Inhabilitará para el desempeño del empleo, cargo o comisión público, por un tiempo Igual al de la pena de prisión Impuesta.
 
@@ -4741,11 +4741,11 @@ La misma pena se impondrá a la persona de alguna institución, clínica, sanato
 
 Se impondrá de tres meses a tres años de prisión y multa de dieciocho a doscientas dieciséis veces la Unidad de Medida y Actualización:
 
-Al que viole un túmulo, un sepulcro, una sepultura o féretro;
+I. Al que viole un túmulo, un sepulcro, una sepultura o féretro;
 
-Al que comercie o trafique con un cadáver, restos o despojos humanos; y,
+II. Al que comercie o trafique con un cadáver, restos o despojos humanos; y,
 
-Al que profane un cadáver o restos humanos con actos de vilipendio, mutilación, brutalidad o necrofilia.
+III. Al que profane un cadáver o restos humanos con actos de vilipendio, mutilación, brutalidad o necrofilia.
 
 *REFORMADO, P.O. 5 DE MARZO DE 2017*
 
@@ -4771,13 +4771,13 @@ Al que teniendo conocimiento de las actividades de un terrorista y su identidad 
 
 Se impondrá de dos a quince años de prisión y multa de ciento cuarenta y cuatro a mil ochenta veces la Unidad de Medida y Actualización y suspensión de derechos políticos hasta por cuatro años al que con el fin de trastornar gravemente la vida económica o cultural del Estado o para alterar la capacidad de éste para asegurar el orden público, dañe, destruya o entorpezca:
 
-Servicios Públicos o centros de producción o distribución de bienes y servicios básicos;
+I. Servicios Públicos o centros de producción o distribución de bienes y servicios básicos;
 
-Elementos fundamentales de instituciones de docencia o investigación;
+II. Elementos fundamentales de instituciones de docencia o investigación;
 
-Recursos esenciales que el Estado destine para el mantenimiento del orden público: y,
+III. Recursos esenciales que el Estado destine para el mantenimiento del orden público: y,
 
-Vías de comunicación del Estado.
+IV. Vías de comunicación del Estado.
 
 *REFORMADO, P.O. 5 DE MARZO DE 2017*
 
@@ -4791,11 +4791,11 @@ Al que teniendo conocimiento de las actividades de un saboteador y su identidad 
 
 Se impondrá de dos a diez años de prisión y multa de ciento cuarenta y cuatro a setecientas veinte veces la Unidad de Medida y Actualización y la suspensión o la privación de sus derechos políticos hasta por tres años, a los que no siendo militares en ejercicio, con violencia y uso de armas, traten de:
 
-Abolir o reformar la Constitución Política del Estado o las Instituciones que de ella emanen;
+I. Abolir o reformar la Constitución Política del Estado o las Instituciones que de ella emanen;
 
-Impedir la integración y funcionamiento de estas Instituciones o su libre ejercicio; y,
+II. Impedir la integración y funcionamiento de estas Instituciones o su libre ejercicio; y,
 
-Separar de sus cargos al Gobernador del Estado, a los Secretarios de Gobierno, al Procurador General de Justicia, a los Diputados de la Legislatura Local y a los magistrados del Poder Judicial del Estado.
+III. Separar de sus cargos al Gobernador del Estado, a los Secretarios de Gobierno, al Procurador General de Justicia, a los Diputados de la Legislatura Local y a los magistrados del Poder Judicial del Estado.
 
 *REFORMADO, P.O. 5 DE MARZO DE 2017*
 
@@ -4817,13 +4817,13 @@ Se impondrá de dos a quince años de prisión y multa de ciento cuarenta y cuat
 
 Se impondrá de uno a seis años de prisión y multa de setenta y dos a cuatrocientas treinta y dos veces la Unidad de Medida y Actualización:
 
-A los que no siendo militares, en cualquier forma o por cualquier medio inciten a una rebelión;
+I. A los que no siendo militares, en cualquier forma o por cualquier medio inciten a una rebelión;
 
-A los que, estando bajo la protección y garantía del gobierno, oculten o auxilien a los espías, exploradores o a los rebeldes, sabiendo que lo son;
+II. A los que, estando bajo la protección y garantía del gobierno, oculten o auxilien a los espías, exploradores o a los rebeldes, sabiendo que lo son;
 
-Al que, rotas las hostilidades y estando en las mismas condiciones, proporcione información concerniente a las operaciones militares u otros que le sean útiles; y,
+III. Al que, rotas las hostilidades y estando en las mismas condiciones, proporcione información concerniente a las operaciones militares u otros que le sean útiles; y,
 
-Al que voluntariamente acepte un empleo, cargo o comisión, en el lugar ocupado por los rebeldes.
+IV. Al que voluntariamente acepte un empleo, cargo o comisión, en el lugar ocupado por los rebeldes.
 
 ###### Artículo 314.
 
@@ -4881,13 +4881,13 @@ FALSIFICACIÓN, COMERCIO Y USO DE UNIFORMES, INSIGNIAS, MATERIAL Y ACCESORIOS DE
 
 Se impondrá de tres a ocho años de prisión y multa de doscientas dieciséis a quinientas setenta y seis veces la Unidad de Medida y Actualización, a quien:
 
-Falsifique o comercie uniformes, insignias, distintivos o identificaciones de las instituciones o corporaciones policíacas, de procuración de justicia o militares, sin contar con la autorización legal para ello;
+I. Falsifique o comercie uniformes, insignias, distintivos o identificaciones de las instituciones o corporaciones policíacas, de procuración de justicia o militares, sin contar con la autorización legal para ello;
 
-Independientemente de las penas previstas en otras leyes, utilice indebidamente armamento, material balístico, accesorios y equipo destinado a la seguridad pública;
+II. Independientemente de las penas previstas en otras leyes, utilice indebidamente armamento, material balístico, accesorios y equipo destinado a la seguridad pública;
 
-Siendo miembro de alguna empresa, corporación o establecimiento autorizado por la ley para prestar servicios de seguridad privada utilice armamento, material balístico, uniformes, insignias, identificaciones, equipo, material y accesorios que puedan confundirse con los autorizados a los miembros de corporaciones de seguridad publica procuración de justicia; y,
+III. Siendo miembro de alguna empresa, corporación o establecimiento autorizado por la ley para prestar servicios de seguridad privada utilice armamento, material balístico, uniformes, insignias, identificaciones, equipo, material y accesorios que puedan confundirse con los autorizados a los miembros de corporaciones de seguridad publica procuración de justicia; y,
 
-Sin autorización acceda o utilice las radiofrecuencias, bases de datos o archivos o cualquier medio de comunicación, resguardo de información o sistemas codificados dependientes de o al servicio de las corporaciones de seguridad pública, procuración de justicia o de los centros de prisión preventiva o de ejecución de penas.
+IV. Sin autorización acceda o utilice las radiofrecuencias, bases de datos o archivos o cualquier medio de comunicación, resguardo de información o sistemas codificados dependientes de o al servicio de las corporaciones de seguridad pública, procuración de justicia o de los centros de prisión preventiva o de ejecución de penas.
 
 Cuando el sujeto activo tenga el carácter de servidor público la pena de prisión será aumentada en una mitad y además será separado de su cargo e inhabilitación del servicio público por el termino de diez años.
 
@@ -4907,9 +4907,9 @@ Se le impondrán de tres a doce años de prisión y multa de doscientos diecisé
 
 *REFORMADA, P.O. 16 DE JULIO DE 2017*
 
-Al servidor público que por sí o por interpósita persona, utilizando la violencia física o moral, inhiba o intimide a cualquier persona, para evitar que ésta o un tercero denuncie, formule querella o aporte información o pruebas relativas a la probable comisión de un delito o sobre la posible comisión de algún servidor público en una conducta sancionada por la legislación penal o por la Ley Estatal de Responsabilidades Administrativas; y,
+I. Al servidor público que por sí o por interpósita persona, utilizando la violencia física o moral, inhiba o intimide a cualquier persona, para evitar que ésta o un tercero denuncie, formule querella o aporte información o pruebas relativas a la probable comisión de un delito o sobre la posible comisión de algún servidor público en una conducta sancionada por la legislación penal o por la Ley Estatal de Responsabilidades Administrativas; y,
 
-Al servidor público que por sí o por interpósita persona, ejerza represalia contra persona que ha formulado denuncia o querella o aportado información o pruebas sobre la probable comisión de un delito o sobre la posible comisión de algún servidor público en una conducta sancionada por la legislación penal o por la Ley de Responsabilidades de los Servidores Públicos del Estado y de los municipios o ejerza cualquier represalia contra persona ligada por vínculo afectivo o de negocios con el denunciante, querellante o informante.
+II. Al servidor público que por sí o por interpósita persona, ejerza represalia contra persona que ha formulado denuncia o querella o aportado información o pruebas sobre la probable comisión de un delito o sobre la posible comisión de algún servidor público en una conducta sancionada por la legislación penal o por la Ley de Responsabilidades de los Servidores Públicos del Estado y de los municipios o ejerza cualquier represalia contra persona ligada por vínculo afectivo o de negocios con el denunciante, querellante o informante.
 
 #### Capítulo I BIS · DESAPARICION FORZADA DE PERSONAS
 
@@ -4935,11 +4935,11 @@ Al culpable, además del decomiso en beneficio del Estado de aquellos bienes cuy
 
 *REFORMADA, P.O. 16 DE JULIO DE 2017*
 
-Cuando el monto a que ascienda el enriquecimiento ilícito no exceda del equivalente a cinco mil veces la Unidad de Medida y Actualización vigente en el momento en que se comete el delito, se impondrá de seis meses a tres años de prisión y de treinta y seis a doscientos dieciséis veces la Unidad de Medida y Actualización; y,
+I. Cuando el monto a que ascienda el enriquecimiento ilícito no exceda del equivalente a cinco mil veces la Unidad de Medida y Actualización vigente en el momento en que se comete el delito, se impondrá de seis meses a tres años de prisión y de treinta y seis a doscientos dieciséis veces la Unidad de Medida y Actualización; y,
 
 *REFORMADA, P.O. 16 DE JULIO DE 2017*
 
-Cuando el monto a que ascienda el enriquecimiento ilícito exceda del equivalente a cinco mil veces la Unidad de Medida y Actualización vigente antes anotado, se impondrán de tres a catorce años de prisión y de doscientos dieciséis a mil ocho veces la Unidad de Medida y Actualización.
+II. Cuando el monto a que ascienda el enriquecimiento ilícito exceda del equivalente a cinco mil veces la Unidad de Medida y Actualización vigente antes anotado, se impondrán de tres a catorce años de prisión y de doscientos dieciséis a mil ocho veces la Unidad de Medida y Actualización.
 
 ###### Artículo 323.
 
@@ -4969,9 +4969,9 @@ Asimismo, las penas se aumentarán hasta en una mitad si quien realice cualquier
 
 Para efectos de lo dispuesto en este Capítulo, se entenderá que una persona tiene conocimiento de que los recursos, derechos o bienes proceden o representan el producto de una actividad ilícita cuando:
 
-Existan los medios para conocer o prever que los recursos, derechos o bienes proceden o representan el producto de una actividad ilícita o de un acto de participación en ella, basado en las circunstancias del bien, de la operación o de los sujetos involucrados y elementos objetivos acreditables en el caso concreto, y no los agota pudiendo hacerlo;
+a) Existan los medios para conocer o prever que los recursos, derechos o bienes proceden o representan el producto de una actividad ilícita o de un acto de participación en ella, basado en las circunstancias del bien, de la operación o de los sujetos involucrados y elementos objetivos acreditables en el caso concreto, y no los agota pudiendo hacerlo;
 
-Realice actos u operaciones a nombre de un tercero, sin el consentimiento de este o sin título jurídico que lo justifique, y no se actualice la gestión de negocios en términos de la legislación civil aplicable.
+b) Realice actos u operaciones a nombre de un tercero, sin el consentimiento de este o sin título jurídico que lo justifique, y no se actualice la gestión de negocios en términos de la legislación civil aplicable.
 
 Igualmente, para efectos de lo dispuesto en este Capítulo, se entenderá que son producto de una actividad ilícita, los recursos, derechos o bienes de cualquier naturaleza, cuando existan indicios fundados o certeza de que provienen directa o indirectamente, o representan las ganancias derivadas de la comisión de algún delito y no pueda acreditarse su legítima procedencia.
 
@@ -4987,11 +4987,11 @@ El delito contenido en el presente Capítulo, se considerará hecho de corrupci�
 
 Comete el delito de incumplimiento del servicio público, el servidor público que incurra en alguna de las conductas siguientes:
 
-Omitir la denuncia de alguna privación de libertad de la que tenga conocimiento o consentir en ella si está dentro de sus facultades evitarla;
+I. Omitir la denuncia de alguna privación de libertad de la que tenga conocimiento o consentir en ella si está dentro de sus facultades evitarla;
 
-Impedir el cumplimiento de una ley, decreto, reglamento, resolución judicial o administrativa; o el cobro de una contribución fiscal o utilizar el auxilio de la fuerza pública para tal objeto; y,
+II. Impedir el cumplimiento de una ley, decreto, reglamento, resolución judicial o administrativa; o el cobro de una contribución fiscal o utilizar el auxilio de la fuerza pública para tal objeto; y,
 
-El defensor público que habiendo aceptando la defensa de un imputado, acusado o sentenciado, la abandone o descuide por negligencia.
+III. El defensor público que habiendo aceptando la defensa de un imputado, acusado o sentenciado, la abandone o descuide por negligencia.
 
 *REFORMADO, P.O. 5 DE MARZO DE 2017*
 
@@ -5001,23 +5001,23 @@ Al culpable, se le impondrá de tres meses a cinco años de prisión y multa de 
 
 Comete el delito de ejercicio indebido del servicio público, el que:
 
-Ejerza las funciones de un cargo o comisión sin haber rendido protesta constitucional;
+I. Ejerza las funciones de un cargo o comisión sin haber rendido protesta constitucional;
 
-Ejerza las funciones de un cargo o comisión sin satisfacer los requisitos legales;
+II. Ejerza las funciones de un cargo o comisión sin satisfacer los requisitos legales;
 
-Ejerza las funciones de un cargo o comisión después de haber sido notificado de la suspensión, destitución o revocación de su nombramiento o después de haber renunciado, salvo que por disposición legal o reglamentaria deba continuar ejerciendo sus funciones hasta ser relevado;
+III. Ejerza las funciones de un cargo o comisión después de haber sido notificado de la suspensión, destitución o revocación de su nombramiento o después de haber renunciado, salvo que por disposición legal o reglamentaria deba continuar ejerciendo sus funciones hasta ser relevado;
 
-Se atribuya funciones o comisiones distintas a las que legalmente tenga encomendadas en perjuicio de terceros o de la función pública;
+IV. Se atribuya funciones o comisiones distintas a las que legalmente tenga encomendadas en perjuicio de terceros o de la función pública;
 
-Por sí o por interpósita persona, sustraiga, destruya, oculte, altere, utilice o inutilice, indebidamente información o documentación que se encuentre bajo su custodia o a la cual tenga acceso o de la que tenga conocimiento en virtud de su cargo o comisión;
+V. Por sí o por interpósita persona, sustraiga, destruya, oculte, altere, utilice o inutilice, indebidamente información o documentación que se encuentre bajo su custodia o a la cual tenga acceso o de la que tenga conocimiento en virtud de su cargo o comisión;
 
-Teniendo obligación por razones de cargo o comisión, de custodiar, vigilar, proteger o dar seguridad a personas, lugares, instalaciones u objetos, incumpliendo su deber, en cualquier forma propicie daño a las personas o a los lugares, instalaciones u objetos o pérdida o sustracción de objetos que se encuentren bajo su cuidado; y,
+VI. Teniendo obligación por razones de cargo o comisión, de custodiar, vigilar, proteger o dar seguridad a personas, lugares, instalaciones u objetos, incumpliendo su deber, en cualquier forma propicie daño a las personas o a los lugares, instalaciones u objetos o pérdida o sustracción de objetos que se encuentren bajo su cuidado; y,
 
-Rinda dolosamente informes en los que manifieste hechos o circunstancias falsos o niegue la verdad sobre los que le sean legalmente requeridos.
+VII. Rinda dolosamente informes en los que manifieste hechos o circunstancias falsos o niegue la verdad sobre los que le sean legalmente requeridos.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 16 DE JULIO DE 2017*
 
-Teniendo conocimiento por razón de su empleo, cargo o comisión de que pueden resultar gravemente afectados el patrimonio o los intereses de alguna dependencia o entidad de la administración pública estatal centralizada, organismos descentralizados, empresa de participación estatal mayoritaria, asociaciones y sociedades asimiladas a éstas y fideicomisos públicos, de empresas productivas del Estado, de órganos constitucionales autónomos, del Congreso del Estado o del Poder Judicial, por cualquier acto u omisión y no informe por escrito a su superior jerárquico o lo evite si está dentro de sus facultades.
+VIII. Teniendo conocimiento por razón de su empleo, cargo o comisión de que pueden resultar gravemente afectados el patrimonio o los intereses de alguna dependencia o entidad de la administración pública estatal centralizada, organismos descentralizados, empresa de participación estatal mayoritaria, asociaciones y sociedades asimiladas a éstas y fideicomisos públicos, de empresas productivas del Estado, de órganos constitucionales autónomos, del Congreso del Estado o del Poder Judicial, por cualquier acto u omisión y no informe por escrito a su superior jerárquico o lo evite si está dentro de sus facultades.
 
 *REFORMADO, P.O. 16 DE JULIO DE 2017*
 
@@ -5061,9 +5061,9 @@ Se impondrán de tres meses a cuatro años de prisión y multa de dieciocho a do
 
 Se le impondrán de tres meses a cinco años de prisión y multa de dieciocho a trescientas sesenta veces la Unidad de Medida y Actualización, al servidor público que en ejercicio de sus funciones o con motivo de ellas:
 
-Ejerza violencia a una persona sin causa legítima, la vejare o la insultare; o,
+I. Ejerza violencia a una persona sin causa legítima, la vejare o la insultare; o,
 
-Use ilegalmente la fuerza pública.
+II. Use ilegalmente la fuerza pública.
 
 ###### Artículo 332.
 
@@ -5071,31 +5071,31 @@ Use ilegalmente la fuerza pública.
 
 Cometen el delito de abuso de autoridad los servidores públicos que incurran en alguna de las conductas siguientes:
 
-Cuando para impedir la ejecución de una ley, decreto o reglamento, el cobro de un impuesto o el cumplimiento de una resolución judicial, pida auxilio a la fuerza pública o la emplee con ese objeto;
+I. Cuando para impedir la ejecución de una ley, decreto o reglamento, el cobro de un impuesto o el cumplimiento de una resolución judicial, pida auxilio a la fuerza pública o la emplee con ese objeto;
 
-Cuando indebidamente retarde o niegue a los particulares la protección o servicio que tenga obligación de otorgarles o impida la presentación o el curso de una solicitud;
+II. Cuando indebidamente retarde o niegue a los particulares la protección o servicio que tenga obligación de otorgarles o impida la presentación o el curso de una solicitud;
 
-Cuando estando encargado de administrar justicia, bajo cualquier pretexto, aunque sea el de obscuridad o silencio de la ley, se niegue injustificadamente a despachar un negocio pendiente ante él, dentro de los términos establecidos por la ley;
+III. Cuando estando encargado de administrar justicia, bajo cualquier pretexto, aunque sea el de obscuridad o silencio de la ley, se niegue injustificadamente a despachar un negocio pendiente ante él, dentro de los términos establecidos por la ley;
 
-Cuando el encargado o elemento de una fuerza pública, requerido legalmente por una autoridad competente para que le preste auxilio se niegue a dárselo o retrase el mismo injustificadamente. La misma previsión se aplicará tratándose de peritos.
+IV. Cuando el encargado o elemento de una fuerza pública, requerido legalmente por una autoridad competente para que le preste auxilio se niegue a dárselo o retrase el mismo injustificadamente. La misma previsión se aplicará tratándose de peritos.
 
-Cuando estando encargado de cualquier establecimiento destinado a la ejecución de las sanciones privativas de libertad, de instituciones de reinserción social o de custodia y rehabilitación de menores y de reclusorios preventivos o administrativos, o centros de arraigo que, sin los requisitos legales, reciba como presa, detenida, arrestada, arraigada o interna a una persona o la mantenga privada de su libertad, sin dar parte del hecho a la autoridad correspondiente; niegue que está detenida, si lo estuviere; o no cumpla la orden de libertad girada por la autoridad competente;
+V. Cuando estando encargado de cualquier establecimiento destinado a la ejecución de las sanciones privativas de libertad, de instituciones de reinserción social o de custodia y rehabilitación de menores y de reclusorios preventivos o administrativos, o centros de arraigo que, sin los requisitos legales, reciba como presa, detenida, arrestada, arraigada o interna a una persona o la mantenga privada de su libertad, sin dar parte del hecho a la autoridad correspondiente; niegue que está detenida, si lo estuviere; o no cumpla la orden de libertad girada por la autoridad competente;
 
-Cuando teniendo conocimiento de una privación ilegal de la libertad no la denunciase inmediatamente a la autoridad competente o no la haga cesar, también inmediatamente, si esto estuviere en sus atribuciones;
+VI. Cuando teniendo conocimiento de una privación ilegal de la libertad no la denunciase inmediatamente a la autoridad competente o no la haga cesar, también inmediatamente, si esto estuviere en sus atribuciones;
 
-Cuando haga que se le entreguen fondos, valores u otra cosa que no se le haya confiado a él y se los apropie o disponga de ellos indebidamente.
+VII. Cuando haga que se le entreguen fondos, valores u otra cosa que no se le haya confiado a él y se los apropie o disponga de ellos indebidamente.
 
-Obtenga, exija o solicite sin derecho alguno o causa legítima, para sí o para cualquier otra persona, parte del sueldo o remuneración de uno o más de sus subalternos, dádivas u otros bienes o servicios.
+VIII. Obtenga, exija o solicite sin derecho alguno o causa legítima, para sí o para cualquier otra persona, parte del sueldo o remuneración de uno o más de sus subalternos, dádivas u otros bienes o servicios.
 
-Cuando en el ejercicio de sus funciones o con motivo de ellas, otorgue empleo, cargo o comisión públicos, o contratos de prestación de servicios profesionales o mercantiles o de cualquier otra naturaleza, que sean remunerados, a sabiendas de que no se prestará el servicio para el que se les nombró, o no se cumplirá el contrato otorgado;
+IX. Cuando en el ejercicio de sus funciones o con motivo de ellas, otorgue empleo, cargo o comisión públicos, o contratos de prestación de servicios profesionales o mercantiles o de cualquier otra naturaleza, que sean remunerados, a sabiendas de que no se prestará el servicio para el que se les nombró, o no se cumplirá el contrato otorgado;
 
-Cuando autorice o contrate a quien se encuentre inhabilitado por resolución firme de autoridad competente para desempeñar un empleo, cargo o comisión en el servicio público, o para participar en adquisiciones, arrendamientos, servicios u obras públicas, siempre que lo haga con conocimiento de tal situación;
+X. Cuando autorice o contrate a quien se encuentre inhabilitado por resolución firme de autoridad competente para desempeñar un empleo, cargo o comisión en el servicio público, o para participar en adquisiciones, arrendamientos, servicios u obras públicas, siempre que lo haga con conocimiento de tal situación;
 
-Cuando otorgue cualquier identificación en que se acredite como servidor público a cualquier persona que realmente no desempeñe el empleo, cargo o comisión a que se haga referencia en dicha identificación;
+XI. Cuando otorgue cualquier identificación en que se acredite como servidor público a cualquier persona que realmente no desempeñe el empleo, cargo o comisión a que se haga referencia en dicha identificación;
 
-Omitir realizar el registro inmediato de la detención correspondiente, falsear el Reporte Administrativo de Detención correspondiente, omitir actualizarlo debidamente o dilatar injustificadamente poner al detenido bajo la custodia de la autoridad correspondiente; y,
+XII. Omitir realizar el registro inmediato de la detención correspondiente, falsear el Reporte Administrativo de Detención correspondiente, omitir actualizarlo debidamente o dilatar injustificadamente poner al detenido bajo la custodia de la autoridad correspondiente; y,
 
-Incumplir con la obligación de impedir la ejecución de las conductas de privación de la libertad.
+XIII. Incumplir con la obligación de impedir la ejecución de las conductas de privación de la libertad.
 
 Al que cometa el delito de abuso de autoridad en los términos previstos por las fracciones I a IV y IX a XI, se le impondrá de uno a ocho años de prisión y multa de setenta y dos a quinientos setenta y seis veces la Unidad de Medida y Actualización. Igual sanción se impondrá a las personas que acepten los nombramientos, contrataciones o identificaciones a que se refieren las fracciones IX a XI.
 
@@ -5121,29 +5121,29 @@ No cometen este delito los trabajadores que se coaliguen en ejercicio de sus der
 
 Comete el delito de uso indebido de atribuciones y facultades:
 
-El servidor público que indebidamente;
+I. El servidor público que indebidamente;
 
-Otorgue concesiones de prestación de servicio público o de explotación, aprovechamiento y uso de bienes del patrimonio del Estado;
+a) Otorgue concesiones de prestación de servicio público o de explotación, aprovechamiento y uso de bienes del patrimonio del Estado;
 
 *REFORMADO, P.O. 16 DE JULIO DE 2017*
 
-Otorgue permisos, licencias, adjudicaciones o autorizaciones de contenido económico;
+b) Otorgue permisos, licencias, adjudicaciones o autorizaciones de contenido económico;
 
-Otorgue franquicias, exenciones, deducciones o subsidios sobre impuestos, derechos, productos, aprovechamientos o aportaciones y cuotas de seguridad social, en general sobre los ingresos fiscales y sobre precios y tarifas de los bienes y servicios producidos o prestados por la administración pública del Estado; u
+c) Otorgue franquicias, exenciones, deducciones o subsidios sobre impuestos, derechos, productos, aprovechamientos o aportaciones y cuotas de seguridad social, en general sobre los ingresos fiscales y sobre precios y tarifas de los bienes y servicios producidos o prestados por la administración pública del Estado; u
 
-Otorgue, realice o contrate obras públicas, deuda, adquisiciones, arrendamientos, enajenaciones de bienes o servicios o colocaciones de fondos y valores con recursos económicos públicos.
+d) Otorgue, realice o contrate obras públicas, deuda, adquisiciones, arrendamientos, enajenaciones de bienes o servicios o colocaciones de fondos y valores con recursos económicos públicos.
 
 *REFORMADA, P.O. 16 DE JULIO DE 2017*
 
-El servidor público que a sabiendas de la ilicitud del acto, y en perjuicio del patrimonio o del servicio público o de otra persona:
+II. El servidor público que a sabiendas de la ilicitud del acto, y en perjuicio del patrimonio o del servicio público o de otra persona:
 
-Niegue el otorgamiento o contratación de las operaciones a que hacen referencia la presente fracción, existiendo todos los requisitos establecidos en la normatividad aplicable para su otorgamiento, o
+a) Niegue el otorgamiento o contratación de las operaciones a que hacen referencia la presente fracción, existiendo todos los requisitos establecidos en la normatividad aplicable para su otorgamiento, o
 
-Siendo responsable de administrar y verificar directamente el cumplimiento de los términos de una concesión, permiso, asignación o contrato, se haya abstenido de cumplir con dicha obligación.
+b) Siendo responsable de administrar y verificar directamente el cumplimiento de los términos de una concesión, permiso, asignación o contrato, se haya abstenido de cumplir con dicha obligación.
 
 *REFORMADA, P.O. 24 DE MARZO DE 2024*
 
-El servidor público que teniendo a su cargo fondos o recursos públicos, les dé una aplicación pública distinta de aquella a que estuvieren destinados o hiciere un pago ilegal.
+III. El servidor público que teniendo a su cargo fondos o recursos públicos, les dé una aplicación pública distinta de aquella a que estuvieren destinados o hiciere un pago ilegal.
 
 Al culpable se le impondrán las siguientes penas:
 
@@ -5165,9 +5165,9 @@ Cuando las conductas previstas en el artículo anterior produzcan beneficios eco
 
 Al particular que, en su carácter de contratista, permisionario, asignatario, titular de una concesión de prestación de un servicio público de explotación, aprovechamiento o uso de bienes del dominio del Estado, con la finalidad de obtener un beneficio para sí o para un tercero:
 
-Genere y utilice información falsa o alterada, respecto de los rendimientos o beneficios que obtenga, y,
+I. Genere y utilice información falsa o alterada, respecto de los rendimientos o beneficios que obtenga, y,
 
-Cuando estando legalmente obligado a entregar a una autoridad información sobre los rendimientos o beneficios que obtenga, la oculte. Al que cometa el delito a que se refiere el presente artículo, se le impondrán de tres a nueve años de prisión y multa de cien a trescientas veces la Unidad de Medida y Actualización.
+II. Cuando estando legalmente obligado a entregar a una autoridad información sobre los rendimientos o beneficios que obtenga, la oculte. Al que cometa el delito a que se refiere el presente artículo, se le impondrán de tres a nueve años de prisión y multa de cien a trescientas veces la Unidad de Medida y Actualización.
 
 #### Capítulo VII · NEGACIÓN DEL SERVICIO PÚBLICO
 
@@ -5177,9 +5177,9 @@ Cuando estando legalmente obligado a entregar a una autoridad información sobre
 
 Se impondrá de uno a cinco años de prisión y multa de setenta y dos a trescientas sesenta veces la Unidad de Medida y Actualización, al servidor público que:
 
-Niegue o retarde a los particulares la protección, el auxilio o el servicio que tenga obligación de otorgarles; o,
+I. Niegue o retarde a los particulares la protección, el auxilio o el servicio que tenga obligación de otorgarles; o,
 
-Teniendo a su cargo elementos de la fuerza pública y habiendo sido requerido legalmente por una autoridad competente para que le preste el auxilio, se niegue indebidamente a proporcionarlo.
+II. Teniendo a su cargo elementos de la fuerza pública y habiendo sido requerido legalmente por una autoridad competente para que le preste el auxilio, se niegue indebidamente a proporcionarlo.
 
 #### Capítulo VIII · TRÁFICO DE INFLUENCIA
 
@@ -5199,11 +5199,11 @@ Al servidor público que por sí o por interpósita persona, solicite o reciba p
 
 *REFORMADA, P.O. 16 DE JULIO DE 2017*
 
-Cuando la cantidad o el valor de la dádiva o promesa no exceda quinientas veces la Unidad de Medida y Actualización, en el momento de cometerse el delito o no sea valuable, se impondrán de tres meses a tres años de prisión y multa de treinta y seis a doscientos dieciséis veces la Unidad de Medida y Actualización.; (sic) y,
+I. Cuando la cantidad o el valor de la dádiva o promesa no exceda quinientas veces la Unidad de Medida y Actualización, en el momento de cometerse el delito o no sea valuable, se impondrán de tres meses a tres años de prisión y multa de treinta y seis a doscientos dieciséis veces la Unidad de Medida y Actualización.; (sic) y,
 
 *REFORMADA, P.O. 16 DE JULIO DE 2017*
 
-Cuando la cantidad o el valor de la dádiva, promesa o prestación exceda quinientas veces la Unidad de Medida y Actualización, en el momento de cometerse el delito, se impondrán de tres a catorce años de prisión y multa de doscientos dieciséis a mil ocho veces la Unidad de Medida y Actualización.
+II. Cuando la cantidad o el valor de la dádiva, promesa o prestación exceda quinientas veces la Unidad de Medida y Actualización, en el momento de cometerse el delito, se impondrán de tres a catorce años de prisión y multa de doscientos dieciséis a mil ocho veces la Unidad de Medida y Actualización.
 
 *ADICIONADO, P.O. 16 DE JULIO DE 2017*
 
@@ -5225,13 +5225,13 @@ En materia del delito de extorsión se estará a lo establecido en la Ley Genera
 
 Comete el delito de peculado:
 
-El servidor público que para su beneficio o el de una tercera persona física o moral, disponga o distraiga de su objeto, dinero, rentas, valores, rendimientos, inmuebles o cualquier otra cosa perteneciente al Estado o a un particular, si por razón de su cargo los hubiere recibido en administración, en depósito, en posesión o por otra causa;
+I. El servidor público que para su beneficio o el de una tercera persona física o moral, disponga o distraiga de su objeto, dinero, rentas, valores, rendimientos, inmuebles o cualquier otra cosa perteneciente al Estado o a un particular, si por razón de su cargo los hubiere recibido en administración, en depósito, en posesión o por otra causa;
 
-El servidor público que ilícitamente utilice fondos públicos u otorgue alguno de los actos a que se refiere el artículo de uso ilícito de atribuciones y facultades con el objeto de promover la imagen política o social de su persona, la de su superior jerárquico o la de un tercero, o a fin de denigrar a cualquier persona;
+II. El servidor público que ilícitamente utilice fondos públicos u otorgue alguno de los actos a que se refiere el artículo de uso ilícito de atribuciones y facultades con el objeto de promover la imagen política o social de su persona, la de su superior jerárquico o la de un tercero, o a fin de denigrar a cualquier persona;
 
-Cualquier persona que solicite o acepte realizar las promociones o denigraciones a que se refiere la fracción anterior, a cambio de fondos públicos o del disfrute de los beneficios derivados de los actos a que se refiere el artículo de uso ilícito de atribuciones y facultades, y
+III. Cualquier persona que solicite o acepte realizar las promociones o denigraciones a que se refiere la fracción anterior, a cambio de fondos públicos o del disfrute de los beneficios derivados de los actos a que se refiere el artículo de uso ilícito de atribuciones y facultades, y
 
-Cualquier persona que sin tener el carácter de servidor público estatal y estando obligada legalmente a la custodia, administración o aplicación de recursos públicos estatales, los distraiga de su objeto para usos propios o ajenos o les dé una aplicación distinta a la que se les destinó.
+IV. Cualquier persona que sin tener el carácter de servidor público estatal y estando obligada legalmente a la custodia, administración o aplicación de recursos públicos estatales, los distraiga de su objeto para usos propios o ajenos o les dé una aplicación distinta a la que se les destinó.
 
 Al que cometa el delito de peculado se le impondrán las siguientes sanciones: Cuando el monto de lo sustraído o de los fondos utilizados indebidamente no exceda del equivalente de quinientas veces la Unidad de Medida y Actualización en el momento de cometerse el delito, o no sea valuable, se impondrán de tres meses a seis años de prisión y multa de dieciocho a cuatrocientos treinta y dos veces la Unidad de Medida y Actualización.
 
@@ -5249,11 +5249,11 @@ Al culpable, se le impondrán las siguientes penas:
 
 *REFORMADA, P.O. 16 DE JULIO DE 2017*
 
-Cuando la cantidad o el valor de lo exigido indebidamente no exceda del equivalente de quinientas veces la Unidad de Medida y Actualización en el momento de cometerse el delito, o no sea valuable, se impondrán de dos a seis años de prisión y multa de ciento cuarenta y cuatro a cuatrocientos treinta y dos veces la Unidad de Medida y Actualización; y,
+I. Cuando la cantidad o el valor de lo exigido indebidamente no exceda del equivalente de quinientas veces la Unidad de Medida y Actualización en el momento de cometerse el delito, o no sea valuable, se impondrán de dos a seis años de prisión y multa de ciento cuarenta y cuatro a cuatrocientos treinta y dos veces la Unidad de Medida y Actualización; y,
 
 *REFORMADA, P.O. 16 DE JULIO DE 2017*
 
-Cuando la cantidad o el valor de lo exigido indebidamente exceda de quinientas veces la Unidad de Medida y Actualización en el momento de cometerse el delito, se impondrán de seis a doce años de prisión y multa de cuatrocientos treinta y dos a ochocientos sesenta y cuatro veces la Unidad de Medida y Actualización.
+II. Cuando la cantidad o el valor de lo exigido indebidamente exceda de quinientas veces la Unidad de Medida y Actualización en el momento de cometerse el delito, se impondrán de seis a doce años de prisión y multa de cuatrocientos treinta y dos a ochocientos sesenta y cuatro veces la Unidad de Medida y Actualización.
 
 #### Capítulo XII · EJERCICIO ABUSIVO DE FUNCIONES
 
@@ -5263,9 +5263,9 @@ Cuando la cantidad o el valor de lo exigido indebidamente exceda de quinientas v
 
 Comete el delito de ejercicio abusivo de funciones:
 
-El servidor público que en el desempeño de su empleo, cargo o comisión, ilícitamente otorgue por sí o por interpósita persona, contratos, concesiones, permisos, licencias, autorizaciones, franquicias, exenciones o efectúe compras o ventas o realice cualquier acto jurídico que produzca beneficios económicos al propio servidor público, a su cónyuge, descendiente o ascendiente, parientes por consanguinidad o afinidad hasta el cuarto grado, a cualquier tercero con el que tenga vínculos afectivos, económicos o de dependencia administrativa directa, socios o sociedades de las que el servidor público o las personas antes referidas formen parte; y,
+I. El servidor público que en el desempeño de su empleo, cargo o comisión, ilícitamente otorgue por sí o por interpósita persona, contratos, concesiones, permisos, licencias, autorizaciones, franquicias, exenciones o efectúe compras o ventas o realice cualquier acto jurídico que produzca beneficios económicos al propio servidor público, a su cónyuge, descendiente o ascendiente, parientes por consanguinidad o afinidad hasta el cuarto grado, a cualquier tercero con el que tenga vínculos afectivos, económicos o de dependencia administrativa directa, socios o sociedades de las que el servidor público o las personas antes referidas formen parte; y,
 
-El servidor público que valiéndose de la información que posea por razón de su empleo, cargo o comisión, sea o no materia de sus funciones, y que no sea del conocimiento público, haga por sí, o por interpósita persona, inversiones, enajenaciones o adquisiciones, o cualquier otro acto que le produzca algún beneficio económico indebido al servidor público o a alguna de las personas mencionadas en la primera fracción.
+II. El servidor público que valiéndose de la información que posea por razón de su empleo, cargo o comisión, sea o no materia de sus funciones, y que no sea del conocimiento público, haga por sí, o por interpósita persona, inversiones, enajenaciones o adquisiciones, o cualquier otro acto que le produzca algún beneficio económico indebido al servidor público o a alguna de las personas mencionadas en la primera fracción.
 
 Al que cometa el delito de ejercicio abusivo de funciones se le impondrán las siguientes sanciones:
 
@@ -5279,13 +5279,13 @@ Cuando la cuantía a que asciendan las operaciones a que hace referencia este ar
 
 Comete el delito de violencia institucional, la persona servidora pública, que:
 
-Realice cualquier acto que dé origen, propicie o tenga como fin obstaculizar, impedir o imposibilitar el acceso a los medios de justicia y el goce de las garantías judiciales de las victimas;
+I. Realice cualquier acto que dé origen, propicie o tenga como fin obstaculizar, impedir o imposibilitar el acceso a los medios de justicia y el goce de las garantías judiciales de las victimas;
 
-Omitan realizar las acciones que les competen, y que ello de origen, propicie o tenga como fin obstaculizar, impedir o imposibilitar el acceso a los medios de justicia y el goce de las garantías judiciales de las víctimas;
+II. Omitan realizar las acciones que les competen, y que ello de origen, propicie o tenga como fin obstaculizar, impedir o imposibilitar el acceso a los medios de justicia y el goce de las garantías judiciales de las víctimas;
 
-Ejecute conductas de intimidación, manipulación o realice comentarios o acciones que, perpetuando los estereotipos de género, propicien la inhibición de la voluntad de las víctimas para ejercer sus garantías judiciales o utilizar los medios y mecanismos de acceso a la justicia.
+III. Ejecute conductas de intimidación, manipulación o realice comentarios o acciones que, perpetuando los estereotipos de género, propicien la inhibición de la voluntad de las víctimas para ejercer sus garantías judiciales o utilizar los medios y mecanismos de acceso a la justicia.
 
-Realice u omita realizar las acciones o diligencias derivadas de su puesto de trabajo, con la finalidad de dilatar o inhibir el proceso de acceso y administración de justicia de las víctimas.
+IV. Realice u omita realizar las acciones o diligencias derivadas de su puesto de trabajo, con la finalidad de dilatar o inhibir el proceso de acceso y administración de justicia de las víctimas.
 
 A quien cometa este delito se le impondrán de uno a tres años de prisión y multa de setenta y dos a doscientas dieciséis veces la Unidad de Medida y Actualización.
 
@@ -5305,11 +5305,11 @@ Para la individualización de las penas, la autoridad judicial tomará en cuenta
 
 Además de las penas previstas en este subtítulo y en el subtítulo quinto, se impondrán:
 
-Destitución del empleo, cargo o comisión en el servicio público;
+I. Destitución del empleo, cargo o comisión en el servicio público;
 
-Inhabilitación de tres a diez años para obtener y desempeñar un empleo, cargo o comisión de cualquier naturaleza en el servicio público; y,
+II. Inhabilitación de tres a diez años para obtener y desempeñar un empleo, cargo o comisión de cualquier naturaleza en el servicio público; y,
 
-Decomiso de los productos del delito.
+III. Decomiso de los productos del delito.
 
 ###### Artículo 344.
 
@@ -5345,11 +5345,11 @@ Al particular que le ofrezca dinero o cualquier otra dádiva u otorgue promesa a
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-De tres meses a tres años de prisión o multa de dieciocho a doscientas dieciséis veces la Unidad de Medida y Actualización o ambas penas, cuando el beneficio obtenido o la cantidad o el valor de la dádiva o promesa, no excedan del equivalente de noventa veces la Unidad de Medida y Actualización donde se cometa el delito o no sean cuantificables; y,
+I. De tres meses a tres años de prisión o multa de dieciocho a doscientas dieciséis veces la Unidad de Medida y Actualización o ambas penas, cuando el beneficio obtenido o la cantidad o el valor de la dádiva o promesa, no excedan del equivalente de noventa veces la Unidad de Medida y Actualización donde se cometa el delito o no sean cuantificables; y,
 
 *REFORMADA, P.O. 5 DE MARZO DE 2017*
 
-De tres a ocho años de prisión y multa de doscientas dieciséis a quinientas setenta y seis veces la Unidad de Medida y Actualización, cuando el beneficio obtenido o la cantidad o el valor de la dádiva o promesa exceda de noventa veces la Unidad de Medida y Actualización donde se cometa el delito.
+II. De tres a ocho años de prisión y multa de doscientas dieciséis a quinientas setenta y seis veces la Unidad de Medida y Actualización, cuando el beneficio obtenido o la cantidad o el valor de la dádiva o promesa exceda de noventa veces la Unidad de Medida y Actualización donde se cometa el delito.
 
 La autoridad judicial podrá imponer al particular una tercera parte de las penas señaladas en el párrafo anterior o eximirlo de las mismas, cuando hubiese actuado para beneficiar a alguna persona con la que lo ligue un vínculo familiar, de dependencia o cuando haya denunciado espontáneamente el delito cometido.
 
@@ -5525,19 +5525,19 @@ Si la persona es servidora pública, que disponga, supervise, controle, maneje, 
 
 Incurre en el delito de sustracción o apropiación ilegal de agua potable quien realice las siguientes conductas:
 
-El comercializar o explotar agua potable sustraída o apropiada de manera ilegal.
+I. El comercializar o explotar agua potable sustraída o apropiada de manera ilegal.
 
-El almacenar, ocultar, poseer o resguardar agua potable sustraída o apropiada de manera ilegal, para su uso o consumo en cualquier modalidad.
+II. El almacenar, ocultar, poseer o resguardar agua potable sustraída o apropiada de manera ilegal, para su uso o consumo en cualquier modalidad.
 
-El transportar, suministrar o distribuir por cualquier medio el agua potable sustraída o apropiada de manera ilegal.
+III. El transportar, suministrar o distribuir por cualquier medio el agua potable sustraída o apropiada de manera ilegal.
 
 Las conductas señaladas en las fracciones anteriores se sancionarán de la siguiente manera:
 
-Cuando la cantidad sea mayor a cuatrocientos litros, se le impondrá de uno a tres años de prisión y de setenta y dos a doscientos dieciséis veces la unidad de medida y actualización.
+a) Cuando la cantidad sea mayor a cuatrocientos litros, se le impondrá de uno a tres años de prisión y de setenta y dos a doscientos dieciséis veces la unidad de medida y actualización.
 
-Cuando la cantidad sea mayor a diez metros cúbicos de agua, pero menor o equivalente a cuarenta metros cúbicos, se le impondrá de dos a seis años de prisión y de ciento cuarenta y cuatro a cuatrocientos treinta y dos veces la unidad de medida y actualización.
+b) Cuando la cantidad sea mayor a diez metros cúbicos de agua, pero menor o equivalente a cuarenta metros cúbicos, se le impondrá de dos a seis años de prisión y de ciento cuarenta y cuatro a cuatrocientos treinta y dos veces la unidad de medida y actualización.
 
-Cuando la cantidad sea mayor a cuarenta metros cúbicos de agua, se le impondrá de cuatro a ocho años de prisión y de doscientas ochenta y ocho a quinientos setenta y seis veces la unidad de medida y actualización.
+c) Cuando la cantidad sea mayor a cuarenta metros cúbicos de agua, se le impondrá de cuatro a ocho años de prisión y de doscientas ochenta y ocho a quinientos setenta y seis veces la unidad de medida y actualización.
 
 ###### Artículo 362 Octies.
 
@@ -5555,41 +5555,41 @@ DELITOS EN CONTRA DE LA ADECUADA IMPARTICIÓN DE JUSTICIA COMETIDOS POR SERVIDOR
 
 Son delitos de los servidores públicos cometidos contra la adecuada impartición de justicia adecuado desarrollo de la justicia:
 
-Conocer de los negocios para los cuales tengan impedimento legal o abstenerse de conocer de los que le correspondan, sin tener impedimento legal para ello, si obra dolosamente;
+I. Conocer de los negocios para los cuales tengan impedimento legal o abstenerse de conocer de los que le correspondan, sin tener impedimento legal para ello, si obra dolosamente;
 
-Litigar por sí o por interpósita persona, cuando la ley les prohíba el ejercicio de su profesión;
+II. Litigar por sí o por interpósita persona, cuando la ley les prohíba el ejercicio de su profesión;
 
-Dirigir o aconsejar a las personas que ante ellos litiguen;
+III. Dirigir o aconsejar a las personas que ante ellos litiguen;
 
-Retardar o entorpecer indebidamente la Administración de Justicia;
+IV. Retardar o entorpecer indebidamente la Administración de Justicia;
 
-Impida u obstaculice a cualquier persona mediante actos u omisiones, la presentación de peticiones, escritos o promociones;
+V. Impida u obstaculice a cualquier persona mediante actos u omisiones, la presentación de peticiones, escritos o promociones;
 
-Omitir, acordar o no resolver dentro de los términos legales sin causa justificada, los asuntos de su conocimiento, aún cuando sea con el pretexto de silencio, oscuridad de la ley o cualquier otro;
+VI. Omitir, acordar o no resolver dentro de los términos legales sin causa justificada, los asuntos de su conocimiento, aún cuando sea con el pretexto de silencio, oscuridad de la ley o cualquier otro;
 
-Sacar, en los casos en que la ley no lo autorice expresamente, los expedientes de la respectiva oficina y tratar fuera de ella los asuntos que tramiten;
+VII. Sacar, en los casos en que la ley no lo autorice expresamente, los expedientes de la respectiva oficina y tratar fuera de ella los asuntos que tramiten;
 
-Adquiera a su favor algún bien objeto de remate en cuyo juicio hubiere intervenido;
+VIII. Adquiera a su favor algún bien objeto de remate en cuyo juicio hubiere intervenido;
 
 La misma sanción se impondrá a quien, como intermediario de un servidor público, adquiera algún bien objeto del remate en cuyo juicio haya intervenido aquel.
 
-Dictar un decreto, auto o resolución, con violación de algún precepto imperativo de la ley o manifiestamente contrario a las constancias de autos o cuando se obre indebidamente y no por simple error de opinión;
+IX. Dictar un decreto, auto o resolución, con violación de algún precepto imperativo de la ley o manifiestamente contrario a las constancias de autos o cuando se obre indebidamente y no por simple error de opinión;
 
-Ejecutar actos o incurrir en omisiones que produzcan un daño o concedan a alguien una ventaja indebida;
+X. Ejecutar actos o incurrir en omisiones que produzcan un daño o concedan a alguien una ventaja indebida;
 
-Admitir recursos notoriamente improcedentes, conceder términos o prórrogas indebidos;
+XI. Admitir recursos notoriamente improcedentes, conceder términos o prórrogas indebidos;
 
-Dar por probado un hecho que legalmente no lo esté en los autos o tener como no aprobado uno que, conforme a la ley, deba reputarse debidamente justificado;
+XII. Dar por probado un hecho que legalmente no lo esté en los autos o tener como no aprobado uno que, conforme a la ley, deba reputarse debidamente justificado;
 
-Desempeñar algún otro empleo oficial o un puesto o cargo particular que la ley les prohíba;
+XIII. Desempeñar algún otro empleo oficial o un puesto o cargo particular que la ley les prohíba;
 
-Ordenar o practicar cateos o visitas domiciliarias fuera de los casos autorizados por la ley;
+XIV. Ordenar o practicar cateos o visitas domiciliarias fuera de los casos autorizados por la ley;
 
-Admitir o nombrar un depositario o entregar a éste los bienes secuestrados, sin el cumplimiento de los requisitos legales correspondientes;
+XV. Admitir o nombrar un depositario o entregar a éste los bienes secuestrados, sin el cumplimiento de los requisitos legales correspondientes;
 
-Nombre síndico o interventor en un concurso o quiebra, a una persona que sea deudor, pariente o que haya sido abogado del fallido o a persona que tenga con el funcionario relación de parentesco, estrecha amistad o esté ligada con él por negocios de interés común; y,
+XVI. Nombre síndico o interventor en un concurso o quiebra, a una persona que sea deudor, pariente o que haya sido abogado del fallido o a persona que tenga con el funcionario relación de parentesco, estrecha amistad o esté ligada con él por negocios de interés común; y,
 
-Al que en los actos propios de su cargo, atribuyere a una persona un nombre a sabiendas que no le pertenece y con perjuicio de alguien.
+XVII. Al que en los actos propios de su cargo, atribuyere a una persona un nombre a sabiendas que no le pertenece y con perjuicio de alguien.
 
 *REFORMADO, P.O. 5 DE MARZO DE 2017*
 
@@ -5607,27 +5607,27 @@ Se impondrá de seis meses a seis años de prisión y multa de treinta y seis a 
 
 Se impondrán de seis meses a seis años de prisión y multa de treinta y seis a cuatrocientas treinta y dos veces la Unidad de Medida y Actualización, al servidor público que:
 
-Detenga a un individuo durante la etapa de investigación fuera de los casos señalados por la ley o lo retenga por más tiempo del previsto en el artículo 16 de la Constitución Política de los Estados Unidos Mexicanos;
+I. Detenga a un individuo durante la etapa de investigación fuera de los casos señalados por la ley o lo retenga por más tiempo del previsto en el artículo 16 de la Constitución Política de los Estados Unidos Mexicanos;
 
-Obligue al imputado a declarar;
+II. Obligue al imputado a declarar;
 
-Ejerza la pretensión punitiva cuando no preceda denuncia o querella;
+III. Ejerza la pretensión punitiva cuando no preceda denuncia o querella;
 
-Realice una aprehensión sin poner al imputado a disposición de la autoridad judicial sin dilación alguna, en el término señalado por el párrafo tercero del artículo 16 de la Constitución Política de los Estados Unidos Mexicanos;
+IV. Realice una aprehensión sin poner al imputado a disposición de la autoridad judicial sin dilación alguna, en el término señalado por el párrafo tercero del artículo 16 de la Constitución Política de los Estados Unidos Mexicanos;
 
-Se abstenga indebidamente de ejercer la pretensión punitiva que corresponda, de una persona que se encuentre detenida a su disposición como probable autor de algún delito o de ejercitar en todo caso la acción penal, cuando sea procedente conforme a la Constitución y a las leyes de la materia;
+V. Se abstenga indebidamente de ejercer la pretensión punitiva que corresponda, de una persona que se encuentre detenida a su disposición como probable autor de algún delito o de ejercitar en todo caso la acción penal, cuando sea procedente conforme a la Constitución y a las leyes de la materia;
 
-No otorgue la libertad provisional bajo caución durante la averiguación previa, si procede legalmente o, en su caso, no fije caución al imputado detenido en flagrancia que garantice su comparecencia ante autoridad judicial, cuando no pretenda que se decreten otras medidas cautelares;
+VI. No otorgue la libertad provisional bajo caución durante la averiguación previa, si procede legalmente o, en su caso, no fije caución al imputado detenido en flagrancia que garantice su comparecencia ante autoridad judicial, cuando no pretenda que se decreten otras medidas cautelares;
 
-Practique cateos o visitas domiciliarias fuera de los casos autorizados por la ley; o,
+VII. Practique cateos o visitas domiciliarias fuera de los casos autorizados por la ley; o,
 
 *REFORMADA, P.O. 19 DE MAYO DE 2022*
 
-Fabrique, altere o simule elementos de prueba para incriminar o exculpar a otro; o,
+VIII. Fabrique, altere o simule elementos de prueba para incriminar o exculpar a otro; o,
 
 *ADICIONADA, P.O. 19 DE MAYO DE 2022*
 
-A la persona servidora pública que en ejercicio de sus funciones de forma indebida difunda, entregue, revele, publique, transmita, exponga, remita, distribuya, videograbe, audiograbe, fotografíe, filme, reproduzca, comercialice, oferte, intercambie o comparta imágenes, audios, videos, información reservada, documentos del lugar de los hechos o del hallazgo, indicios, evidencias, objetos, instrumentos relacionados con el procedimiento penal o productos con uno o varios hechos, señalados por la Ley como delitos.
+IX. A la persona servidora pública que en ejercicio de sus funciones de forma indebida difunda, entregue, revele, publique, transmita, exponga, remita, distribuya, videograbe, audiograbe, fotografíe, filme, reproduzca, comercialice, oferte, intercambie o comparta imágenes, audios, videos, información reservada, documentos del lugar de los hechos o del hallazgo, indicios, evidencias, objetos, instrumentos relacionados con el procedimiento penal o productos con uno o varios hechos, señalados por la Ley como delitos.
 
 #### Capítulo III · TORTURA
 
@@ -5637,13 +5637,13 @@ A la persona servidora pública que en ejercicio de sus funciones de forma indeb
 
 Se impondrán de dos a seis años de prisión y multa de ciento cuarenta y cuatro a cuatrocientas treinta y dos veces la Unidad de Medida y Actualización, al servidor público que, en el ejercicio de sus atribuciones o con motivo de ellas inflija intencionalmente a una persona dolores o sufrimientos graves, ya sean físicos o mentales con el fin de:
 
-Obtener de ella o de un tercero, información o una confesión;
+I. Obtener de ella o de un tercero, información o una confesión;
 
-Castigarla por un acto que haya cometido, o se sospeche que haya cometido;
+II. Castigarla por un acto que haya cometido, o se sospeche que haya cometido;
 
-Intimidar o coaccionar a esa persona o a otras o por cualquier razón basada en cualquier tipo de discriminación; o,
+III. Intimidar o coaccionar a esa persona o a otras o por cualquier razón basada en cualquier tipo de discriminación; o,
 
-Que realice o deje de realizar una conducta determinada.
+IV. Que realice o deje de realizar una conducta determinada.
 
 Las mismas penas se impondrán al servidor público que, en el ejercicio de sus atribuciones o con motivo de ellas, instigue o autorice a otro a cometer tortura o no impida a otro su comisión; así como al particular que, instigado o autorizado por un servidor público, cometa tortura.
 
@@ -5669,73 +5669,73 @@ No se considerarán como causas excluyentes de responsabilidad penal del delito 
 
 Son delitos contra la administración de justicia, cometidos por servidores públicos los siguientes:
 
-Conocer de negocios para los cuales tengan impedimento legal o abstenerse de conocer de los que les corresponda, sin tener impedimento legal para ello;
+I. Conocer de negocios para los cuales tengan impedimento legal o abstenerse de conocer de los que les corresponda, sin tener impedimento legal para ello;
 
-Desempeñar algún otro empleo oficial o un puesto o cargo particular que la ley les prohíba;
+II. Desempeñar algún otro empleo oficial o un puesto o cargo particular que la ley les prohíba;
 
-Litigar por sí o por interpósita persona, cuando la ley les prohíba el ejercicio de su profesión;
+III. Litigar por sí o por interpósita persona, cuando la ley les prohíba el ejercicio de su profesión;
 
-Dirigir o aconsejar a las personas que ante ellos litiguen;
+IV. Dirigir o aconsejar a las personas que ante ellos litiguen;
 
-No cumplir una disposición que legalmente se les comunique por su superior competente, sin causa fundada para ello;
+V. No cumplir una disposición que legalmente se les comunique por su superior competente, sin causa fundada para ello;
 
-Dictar, a sabiendas, una resolución de fondo o una sentencia definitiva que sean ilícitas por violar algún precepto terminante de la ley, o ser contrarias a las actuaciones seguidas en juicio u omitir dictar una resolución de trámite, de fondo o una sentencia definitiva lícita, dentro de los términos dispuestos en la ley;
+VI. Dictar, a sabiendas, una resolución de fondo o una sentencia definitiva que sean ilícitas por violar algún precepto terminante de la ley, o ser contrarias a las actuaciones seguidas en juicio u omitir dictar una resolución de trámite, de fondo o una sentencia definitiva lícita, dentro de los términos dispuestos en la ley;
 
-Ejecutar actos o incurrir en omisiones que produzcan un daño o concedan a alguien una ventaja indebida;
+VII. Ejecutar actos o incurrir en omisiones que produzcan un daño o concedan a alguien una ventaja indebida;
 
-Retardar o entorpecer maliciosamente o por negligencia la administración de justicia;
+VIII. Retardar o entorpecer maliciosamente o por negligencia la administración de justicia;
 
-Abstenerse injustificadamente de ejercer la acción penal que corresponda de una persona que se encuentre detenida a su disposición como imputado de algún delito, cuando esta sea procedente conforme a la Constitución y a la leyes de la materia, en los casos en que la ley les imponga esa obligación; o ejercitar la acción penal cuando no proceda denuncia, acusación o querella;
+IX. Abstenerse injustificadamente de ejercer la acción penal que corresponda de una persona que se encuentre detenida a su disposición como imputado de algún delito, cuando esta sea procedente conforme a la Constitución y a la leyes de la materia, en los casos en que la ley les imponga esa obligación; o ejercitar la acción penal cuando no proceda denuncia, acusación o querella;
 
-Detener a un individuo fuera de los casos señalados por la ley, o retenerlo por más tiempo del señalado en la Constitución;
+X. Detener a un individuo fuera de los casos señalados por la ley, o retenerlo por más tiempo del señalado en la Constitución;
 
-Ocultar al imputado el nombre de quien le acusa, salvo en los casos previstos por la ley, no darle a conocer el delito que se le atribuye o no realizar el descubrimiento probatorio conforme a lo que establece el Código Nacional de Procedimientos Penales;
+XI. Ocultar al imputado el nombre de quien le acusa, salvo en los casos previstos por la ley, no darle a conocer el delito que se le atribuye o no realizar el descubrimiento probatorio conforme a lo que establece el Código Nacional de Procedimientos Penales;
 
-Prolongar la prisión preventiva por más tiempo del que como máximo fije la ley al delito que motive el procedimiento;
+XII. Prolongar la prisión preventiva por más tiempo del que como máximo fije la ley al delito que motive el procedimiento;
 
-Imponer gabelas o contribuciones en cualesquiera lugares de detención o internamiento;
+XIII. Imponer gabelas o contribuciones en cualesquiera lugares de detención o internamiento;
 
-Demorar injustificadamente el cumplimiento de las resoluciones judiciales, en las que se ordene poner en libertad a un detenido;
+XIV. Demorar injustificadamente el cumplimiento de las resoluciones judiciales, en las que se ordene poner en libertad a un detenido;
 
-No dictar auto de vinculación al proceso o de libertad de un detenido, dentro de las setenta y dos horas siguientes a que lo pongan a su disposición, a no ser que el inculpado haya solicitado ampliación del plazo, caso en el cual se estará al nuevo plazo;
+XV. No dictar auto de vinculación al proceso o de libertad de un detenido, dentro de las setenta y dos horas siguientes a que lo pongan a su disposición, a no ser que el inculpado haya solicitado ampliación del plazo, caso en el cual se estará al nuevo plazo;
 
-Ordenar o practicar cateos o visitas domiciliarias fuera de los casos autorizados por la ley;
+XVI. Ordenar o practicar cateos o visitas domiciliarias fuera de los casos autorizados por la ley;
 
-Abrir procedimiento penal contra un servidor público, con fuero, sin habérsele retirado éste previamente, conforme a lo dispuesto por la ley;
+XVII. Abrir procedimiento penal contra un servidor público, con fuero, sin habérsele retirado éste previamente, conforme a lo dispuesto por la ley;
 
-Ordenar la aprehensión de un individuo por delito que no amerite pena privativa de libertad, o en casos en que no preceda denuncia, acusación o querella; o realizar la aprehensión sin poner al detenido a disposición del juez en el término señalado por el artículo 16 de la Constitución;
+XVIII. Ordenar la aprehensión de un individuo por delito que no amerite pena privativa de libertad, o en casos en que no preceda denuncia, acusación o querella; o realizar la aprehensión sin poner al detenido a disposición del juez en el término señalado por el artículo 16 de la Constitución;
 
-A los encargados o empleados de los centros penitenciarios que cobren cualquier cantidad a los imputados, sentenciados o a sus familiares, a cambio de proporcionarles bienes o servicios que gratuitamente brinde el Estado para otorgarles condiciones de privilegio en el alojamiento, alimentación o régimen;
+XIX. A los encargados o empleados de los centros penitenciarios que cobren cualquier cantidad a los imputados, sentenciados o a sus familiares, a cambio de proporcionarles bienes o servicios que gratuitamente brinde el Estado para otorgarles condiciones de privilegio en el alojamiento, alimentación o régimen;
 
-Rematar, en favor de ellos mismos, por sí o por interpósita persona, los bienes objeto de un remate en cuyo juicio hubieren intervenido;
+XX. Rematar, en favor de ellos mismos, por sí o por interpósita persona, los bienes objeto de un remate en cuyo juicio hubieren intervenido;
 
-Admitir o nombrar un depositario o entregar a éste los bienes secuestrados, sin el cumplimiento de los requisitos legales correspondientes;
+XXI. Admitir o nombrar un depositario o entregar a éste los bienes secuestrados, sin el cumplimiento de los requisitos legales correspondientes;
 
-Advertir al demandado, ilícitamente, respecto de la providencia de embargo decretada en su contra;
+XXII. Advertir al demandado, ilícitamente, respecto de la providencia de embargo decretada en su contra;
 
-Nombrar síndico o interventor en un concurso o quiebra, a una persona que sea deudor, pariente o que haya sido abogado del fallido, o a persona que tenga con el funcionario relación de parentesco, estrecha amistad o esté ligada con él por negocios de interés común;
+XXIII. Nombrar síndico o interventor en un concurso o quiebra, a una persona que sea deudor, pariente o que haya sido abogado del fallido, o a persona que tenga con el funcionario relación de parentesco, estrecha amistad o esté ligada con él por negocios de interés común;
 
-Permitir, fuera de los casos previstos por la ley, la salida temporal de las personas que están recluidas;
+XXIV. Permitir, fuera de los casos previstos por la ley, la salida temporal de las personas que están recluidas;
 
-No ordenar la libertad de un imputado, decretando su vinculación a proceso, cuando sea acusado por delito o modalidad que tenga señalada pena no privativa de libertad o alternativa;
+XXV. No ordenar la libertad de un imputado, decretando su vinculación a proceso, cuando sea acusado por delito o modalidad que tenga señalada pena no privativa de libertad o alternativa;
 
-Dar a conocer a quien no tenga derecho, documentos, constancias o información que obren en una carpeta de investigación o en un proceso penal y que por disposición de la ley o resolución de la autoridad judicial, sean reservados o confidenciales;
+XXVI. Dar a conocer a quien no tenga derecho, documentos, constancias o información que obren en una carpeta de investigación o en un proceso penal y que por disposición de la ley o resolución de la autoridad judicial, sean reservados o confidenciales;
 
-Retener al imputado sin cumplir con los requisitos que establece la Constitución y las leyes respectivas;
+XXVII. Retener al imputado sin cumplir con los requisitos que establece la Constitución y las leyes respectivas;
 
-Alterar, modificar, ocultar, destruir, perder o perturbar el lugar de los hechos o del hallazgo, indicios, evidencias, objetos, instrumentos o productos relacionados con un hecho delictivo o el procedimiento de cadena de custodia;
+XXVIII. Alterar, modificar, ocultar, destruir, perder o perturbar el lugar de los hechos o del hallazgo, indicios, evidencias, objetos, instrumentos o productos relacionados con un hecho delictivo o el procedimiento de cadena de custodia;
 
-Desviar u obstaculizar la investigación del hecho delictuoso de que se trate o favorecer que el imputado se sustraiga a la acción de la justicia;
+XXIX. Desviar u obstaculizar la investigación del hecho delictuoso de que se trate o favorecer que el imputado se sustraiga a la acción de la justicia;
 
-Obligue a una persona o a su representante a otorgar el perdón en los delitos que se persiguen por querella;
+XXX. Obligue a una persona o a su representante a otorgar el perdón en los delitos que se persiguen por querella;
 
-Obligue a una persona a renunciar a su cargo o empleo para evitar responder a acusaciones de acoso, hostigamiento o para ocultar violaciones a la Ley Federal del Trabajo;
+XXXI. Obligue a una persona a renunciar a su cargo o empleo para evitar responder a acusaciones de acoso, hostigamiento o para ocultar violaciones a la Ley Federal del Trabajo;
 
-A quien ejerciendo funciones de supervisor de libertad o con motivo de ellas hiciere amenazas, hostigue o ejerza violencia en contra de la persona procesada, sentenciada, su familia y posesiones;
+XXXII. A quien ejerciendo funciones de supervisor de libertad o con motivo de ellas hiciere amenazas, hostigue o ejerza violencia en contra de la persona procesada, sentenciada, su familia y posesiones;
 
-A quien ejerciendo funciones de supervisor de libertad indebidamente requiera favores, acciones o cualquier transferencia de bienes de la persona procesada, sentenciada o su familia; y,
+XXXIII. A quien ejerciendo funciones de supervisor de libertad indebidamente requiera favores, acciones o cualquier transferencia de bienes de la persona procesada, sentenciada o su familia; y,
 
-A quien ejerciendo funciones de supervisor de libertad falsee informes o reportes al Juez de Ejecución.
+XXXIV. A quien ejerciendo funciones de supervisor de libertad falsee informes o reportes al Juez de Ejecución.
 
 A quien cometa los delitos previstos en las fracciones I, II, III, VII, VIII, IX, XVIII, XXII, XXIII XXIV, XXX y XXXI, se le impondrá pena de prisión de tres a ocho años y multa de treinta a mil cien veces la Unidad de Medida y Actualización.
 
@@ -5757,29 +5757,29 @@ Se impondrán de tres meses a tres años de prisión y multa de dieciocho a dosc
 
 Se impondrá de uno a tres años de prisión y multa de setenta y dos a doscientas dieciséis veces la Unidad de Medida y Actualización, a quien habiendo prestado atención médica a un lesionado, no comunique de inmediato a la autoridad correspondiente:
 
-La identidad del lesionado;
+I. La identidad del lesionado;
 
-El lugar, estado y circunstancias en las que lo halló;
+II. El lugar, estado y circunstancias en las que lo halló;
 
-La naturaleza de las lesiones que presenta y sus causas probables;
+III. La naturaleza de las lesiones que presenta y sus causas probables;
 
-La atención médica que le proporcionó; o,
+IV. La atención médica que le proporcionó; o,
 
-El lugar preciso en que queda a disposición de la autoridad.
+V. El lugar preciso en que queda a disposición de la autoridad.
 
 ###### Artículo 372.
 
 La misma sanción establecida en el artículo anterior, se impondrá al médico que, habiendo otorgado responsiva de la atención de un lesionado, no proporcione a la autoridad correspondiente:
 
-El cambio del lugar en el que se atiende al lesionado;
+I. El cambio del lugar en el que se atiende al lesionado;
 
-El informe acerca de la agravación que hubiere sobrevenido y sus causas;
+II. El informe acerca de la agravación que hubiere sobrevenido y sus causas;
 
-La historia clínica respectiva;
+III. La historia clínica respectiva;
 
-El certificado definitivo con la indicación del tiempo que tardó la curación o de las consecuencias que dejó la lesión; o,
+IV. El certificado definitivo con la indicación del tiempo que tardó la curación o de las consecuencias que dejó la lesión; o,
 
-El certificado de defunción, en su caso.
+V. El certificado de defunción, en su caso.
 
 ###### Artículo 373.
 
@@ -5799,13 +5799,13 @@ Se impondrá de seis meses a un año de prisión y multa de treinta y seis a set
 
 Se impondrán de tres meses a seis años de prisión y multa de dieciocho a cuatrocientas treinta y dos veces la Unidad de Medida y Actualización, a quien por sí o por interpósita persona:
 
-Exija gabelas o contribuciones a los encargados o empleados de lugares de reclusión o internamiento, a los internos o a sus familiares, a cambio de proporcionarles bienes o servicios que gratuitamente brinde el Estado o para otorgarles condiciones de privilegio en el alojamiento, alimentación o régimen;
+I. Exija gabelas o contribuciones a los encargados o empleados de lugares de reclusión o internamiento, a los internos o a sus familiares, a cambio de proporcionarles bienes o servicios que gratuitamente brinde el Estado o para otorgarles condiciones de privilegio en el alojamiento, alimentación o régimen;
 
-Otorgue indebidamente privilegios a los internos;
+II. Otorgue indebidamente privilegios a los internos;
 
-Permita ilegalmente la salida de personas privadas de su libertad como procesadas o sentenciadas para que temporalmente permanezcan fuera de las prisiones; o,
+III. Permita ilegalmente la salida de personas privadas de su libertad como procesadas o sentenciadas para que temporalmente permanezcan fuera de las prisiones; o,
 
-Permita o introduzca objetos de los prohibidos en el reglamento interior de los centros de reclusión o internamiento.
+IV. Permita o introduzca objetos de los prohibidos en el reglamento interior de los centros de reclusión o internamiento.
 
 #### Capítulo VII · EVASIÓN DE PRESOS
 
@@ -5827,9 +5827,9 @@ Si el imputado, acusado o sentenciado prestara sus servicios en el establecimien
 
 Las penas previstas en los artículos anteriores se aumentarán hasta en una mitad, cuando:
 
-Para favorecer la fuga, haga uso de la violencia en las personas o de la fuerza en las cosas; o,
+I. Para favorecer la fuga, haga uso de la violencia en las personas o de la fuerza en las cosas; o,
 
-El que indebidamente ponga en libertad o favorezca la evasión, siendo un servidor público en funciones de custodia.
+II. El que indebidamente ponga en libertad o favorezca la evasión, siendo un servidor público en funciones de custodia.
 
 ###### Artículo 379.
 
@@ -5861,9 +5861,9 @@ Se impondrán de seis meses a un año de prisión y multa de treinta y seis a se
 
 Se impondrán tres meses de prisión y multa de dieciocho veces la Unidad de Medida y Actualización:
 
-Al imputado sometido a la vigilancia de la autoridad que no ministre a ésta los informes que se le pidan sobre su conducta; y,
+I. Al imputado sometido a la vigilancia de la autoridad que no ministre a ésta los informes que se le pidan sobre su conducta; y,
 
-A aquél a quien se hubiere prohibido ir a determinado lugar o residir en él, si violare la prohibición.
+II. A aquél a quien se hubiere prohibido ir a determinado lugar o residir en él, si violare la prohibición.
 
 ###### Artículo 383.
 
@@ -5941,11 +5941,11 @@ Se impondrán las penas a que se refiere el artículo 387 de este código al que
 
 Se impondrán de tres meses a un año de prisión y multa de dieciocho a setenta y dos veces la Unidad de Medida y Actualización:
 
-Al que oculte su nombre o apellido y adopte otro, al declarar ante la autoridad;
+I. Al que oculte su nombre o apellido y adopte otro, al declarar ante la autoridad;
 
-Al que para eludir la práctica de una diligencia judicial o una notificación o citación de una autoridad, oculte su domicilio o niegue de cualquier modo el verdadero; y,
+II. Al que para eludir la práctica de una diligencia judicial o una notificación o citación de una autoridad, oculte su domicilio o niegue de cualquier modo el verdadero; y,
 
-Al que ante la autoridad, diere una nacionalidad falsa o que sin derecho para ello se haga pasar como mexicano o extranjero en cualquier documento público.
+III. Al que ante la autoridad, diere una nacionalidad falsa o que sin derecho para ello se haga pasar como mexicano o extranjero en cualquier documento público.
 
 #### Capítulo IV · SIMULACIÓN DE PRUEBAS
 
@@ -5963,21 +5963,21 @@ Al que con el propósito de inculpar a alguien como responsable de un delito ant
 
 Se impondrán de uno a cinco años de prisión y multa de setenta (sic) dos a trescientas sesenta veces la Unidad de Medida y Actualización, así como suspensión para ejercer la abogacía o profesión, hasta por dos años a quien:
 
-Abandone una defensa o un negocio, sin motivo justificado y en perjuicio de quien patrocina;
+I. Abandone una defensa o un negocio, sin motivo justificado y en perjuicio de quien patrocina;
 
-Asista o ayude a dos o más contendientes o partes con intereses opuestos en un mismo negocio o negocios conexos o acepte el patrocinio de alguno y admita después el de la parte contraria en un mismo negocio;
+II. Asista o ayude a dos o más contendientes o partes con intereses opuestos en un mismo negocio o negocios conexos o acepte el patrocinio de alguno y admita después el de la parte contraria en un mismo negocio;
 
-A sabiendas, alegue hechos falsos o se apoye en leyes o criterios jurisprudenciales inexistentes;
+III. A sabiendas, alegue hechos falsos o se apoye en leyes o criterios jurisprudenciales inexistentes;
 
-Promueva cualquier incidente, recurso o medio de impugnación notoriamente improcedente, que entorpezca el juicio o motive su dilación, provocando con ello un perjuicio a las partes;
+IV. Promueva cualquier incidente, recurso o medio de impugnación notoriamente improcedente, que entorpezca el juicio o motive su dilación, provocando con ello un perjuicio a las partes;
 
-Como defensor de un imputado, se concrete a aceptar el cargo y a solicitar la libertad caucional, sin promover más pruebas ni diligencias tendientes a la defensa adecuada del imputado;
+V. Como defensor de un imputado, se concrete a aceptar el cargo y a solicitar la libertad caucional, sin promover más pruebas ni diligencias tendientes a la defensa adecuada del imputado;
 
-Como defensor de un imputado, no ofrezca ni desahogue pruebas fundamentales para la defensa dentro de los plazos previstos por la ley, teniendo la posibilidad de hacerlo;
+VI. Como defensor de un imputado, no ofrezca ni desahogue pruebas fundamentales para la defensa dentro de los plazos previstos por la ley, teniendo la posibilidad de hacerlo;
 
-Como representante de la víctima o el ofendido, se concrete a aceptar el cargo sin realizar gestiones, trámites o promociones relativas a su representación; y,
+VII. Como representante de la víctima o el ofendido, se concrete a aceptar el cargo sin realizar gestiones, trámites o promociones relativas a su representación; y,
 
-Teniendo a su cargo la custodia de documentos los extravíe por negligencia inexcusable.
+VIII. Teniendo a su cargo la custodia de documentos los extravíe por negligencia inexcusable.
 
 #### Capítulo VI · ENCUBRIMIENTO POR FAVORECIMIENTO
 
@@ -5987,17 +5987,17 @@ Teniendo a su cargo la custodia de documentos los extravíe por negligencia inex
 
 Se impondrán de tres meses a dos años de prisión y multa de dieciocho a ciento cuarenta y cuatro veces la Unidad de Medida y Actualización, a quien después de la ejecución de un delito y sin haber participado en éste:
 
-Ayude en cualquier forma al sujeto activo a eludir las investigaciones de la autoridad competente o a sustraerse a la acción de ésta;
+I. Ayude en cualquier forma al sujeto activo a eludir las investigaciones de la autoridad competente o a sustraerse a la acción de ésta;
 
-Oculte o favorezca el ocultamiento del autor del delito;
+II. Oculte o favorezca el ocultamiento del autor del delito;
 
-Oculte, altere, inutilice, destruya, remueva o haga desaparecer los indicios, instrumentos u otras pruebas del delito;
+III. Oculte, altere, inutilice, destruya, remueva o haga desaparecer los indicios, instrumentos u otras pruebas del delito;
 
-Oculte o asegure para el imputado, el instrumento, el objeto, producto o provecho del delito;
+IV. Oculte o asegure para el imputado, el instrumento, el objeto, producto o provecho del delito;
 
-Al que requerido por la autoridad, no proporcione la información de que disponga para la investigación del delito o para la detención o aprehensión del imputado; o,
+V. Al que requerido por la autoridad, no proporcione la información de que disponga para la investigación del delito o para la detención o aprehensión del imputado; o,
 
-No procure por los medios lícitos que tenga a su alcance y sin riesgo para su persona, impedir la consumación de los delitos que se sabe van a cometerse o se están cometiendo, salvo que tenga obligación de afrontar el riesgo, en cuyo caso se estará a lo previsto en este artículo o en otras normas aplicables.
+VI. No procure por los medios lícitos que tenga a su alcance y sin riesgo para su persona, impedir la consumación de los delitos que se sabe van a cometerse o se están cometiendo, salvo que tenga obligación de afrontar el riesgo, en cuyo caso se estará a lo previsto en este artículo o en otras normas aplicables.
 
 ###### Artículo 396.
 
@@ -6027,9 +6027,9 @@ DELITOS CONTRA LA FE PÚBLICA
 
 Se impondrán de dos a ocho años de prisión y multa de ciento cuarenta y cuatro a quinientas setenta y seis veces la Unidad de Medida y Actualización, al que:
 
-Falsifique o altere acciones, obligaciones u otros documentos de crédito público del Gobierno del Estado o de sus municipios, o cupones de interés o de dividendos de esos títulos; o,
+I. Falsifique o altere acciones, obligaciones u otros documentos de crédito público del Gobierno del Estado o de sus municipios, o cupones de interés o de dividendos de esos títulos; o,
 
-Introduzca al territorio del Estado o ponga en circulación en él, obligaciones u otros documentos de crédito público o cupones de interés o de dividendos de esos títulos, falsificados o alterados.
+II. Introduzca al territorio del Estado o ponga en circulación en él, obligaciones u otros documentos de crédito público o cupones de interés o de dividendos de esos títulos, falsificados o alterados.
 
 ###### Artículo 400.
 
@@ -6037,19 +6037,19 @@ Introduzca al territorio del Estado o ponga en circulación en él, obligaciones
 
 Se impondrán de tres a nueve años de prisión y multa de doscientos dieciséis a seiscientas cuarenta y ocho veces la Unidad de Medida y Actualización, impondrán de tres meses a tres años de prisión y multa de dieciocho a doscientas dieciséis veces la Unidad de Medida y Actualización, a quien con el fin de obtener un beneficio o causar un daño:
 
-Produzca, imprima, enajene, distribuya, altere o falsifique tarjetas, títulos o documentos utilizados para el pago de bienes y servicios o para disposición de efectivo;
+I. Produzca, imprima, enajene, distribuya, altere o falsifique tarjetas, títulos o documentos utilizados para el pago de bienes y servicios o para disposición de efectivo;
 
-Adquiera, utilice, posea o detente tarjetas, títulos o documentos para el pago de bienes y servicios, a sabiendas de que son alterados o falsificados;
+II. Adquiera, utilice, posea o detente tarjetas, títulos o documentos para el pago de bienes y servicios, a sabiendas de que son alterados o falsificados;
 
-Adquiera, utilice, posea o detente, tarjetas, títulos o documentos auténticos para el pago de bienes y servicios, sin consentimiento de quien esté facultado para ello;
+III. Adquiera, utilice, posea o detente, tarjetas, títulos o documentos auténticos para el pago de bienes y servicios, sin consentimiento de quien esté facultado para ello;
 
-Altere los medios de identificación electrónica de tarjetas, títulos o documentos para el pago de bienes y servicios;
+IV. Altere los medios de identificación electrónica de tarjetas, títulos o documentos para el pago de bienes y servicios;
 
-Acceda a los equipos electromagnéticos de las instituciones emisoras de tarjetas, títulos o documentos para el pago de bienes y servicios o para disposición de efectivo;
+V. Acceda a los equipos electromagnéticos de las instituciones emisoras de tarjetas, títulos o documentos para el pago de bienes y servicios o para disposición de efectivo;
 
-Adquiera, utilice o posea equipos electromagnéticos o electrónicos para sustraer la información contenida en la cinta o banda magnética de tarjetas, títulos o documentos, para el pago de bienes o servicios o para disposición de efectivo, así como a quien posea o utilice la información sustraída, de esta forma; o,
+VI. Adquiera, utilice o posea equipos electromagnéticos o electrónicos para sustraer la información contenida en la cinta o banda magnética de tarjetas, títulos o documentos, para el pago de bienes o servicios o para disposición de efectivo, así como a quien posea o utilice la información sustraída, de esta forma; o,
 
-Utilice indebidamente información confidencial o reservada de la institución o persona que legalmente esté facultada para emitir tarjetas, títulos o documentos utilizados para el pago de bienes y servicios o de los titulares de dichos instrumentos o documentos.
+VII. Utilice indebidamente información confidencial o reservada de la institución o persona que legalmente esté facultada para emitir tarjetas, títulos o documentos utilizados para el pago de bienes y servicios o de los titulares de dichos instrumentos o documentos.
 
 Si el sujeto activo es empleado o dependiente de la víctima u ofendido, las penas se aumentarán en una mitad.
 
@@ -6061,9 +6061,9 @@ Si el sujeto activo es empleado o dependiente de la víctima u ofendido, las pen
 
 Se impondrán de tres meses a tres años de prisión y multa de dieciocho a doscientas dieciséis veces la Unidad de Medida y Actualización, a quien con el fin de obtener un beneficio o causar un daño:
 
-Falsifique o altere sellos, marcas, llaves, estampillas, troqueles, cuños, matrices, planchas, contraseñas, boletos, fichas o punzones particulares; o,
+I. Falsifique o altere sellos, marcas, llaves, estampillas, troqueles, cuños, matrices, planchas, contraseñas, boletos, fichas o punzones particulares; o,
 
-Use o enajene los objetos falsificados o alterados señalados en la fracción anterior.
+II. Use o enajene los objetos falsificados o alterados señalados en la fracción anterior.
 
 Las penas se aumentarán en una mitad, cuando el objeto falsificado o alterado sea oficial.
 
@@ -6097,23 +6097,23 @@ Las penas previstas en el artículo anterior se incrementarán en una mitad, cua
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2021*
 
-El delito sea cometido por un servidor público que retarde o entorpezca maliciosamente o por negligencia la procuración o administración de justicia en ejercicio de sus funciones o con motivo de ellas, en cuyo caso se impondrá a éste, además, destitución e inhabilitación para ocupar otro empleo, cargo o comisión públicos de seis meses a tres años; o,
+I. El delito sea cometido por un servidor público que retarde o entorpezca maliciosamente o por negligencia la procuración o administración de justicia en ejercicio de sus funciones o con motivo de ellas, en cuyo caso se impondrá a éste, además, destitución e inhabilitación para ocupar otro empleo, cargo o comisión públicos de seis meses a tres años; o,
 
-La falsificación sirva como medio para el comercio de vehículos robados o de sus partes o componentes.
+II. La falsificación sirva como medio para el comercio de vehículos robados o de sus partes o componentes.
 
 ###### Artículo 405.
 
 Se impondrán las penas señaladas en el artículo 401 de este código:
 
-Al funcionario o empleado que, por engaño o por sorpresa, hiciere que alguien firme un documento público, que no habría firmado sabiendo su contenido;
+I. Al funcionario o empleado que, por engaño o por sorpresa, hiciere que alguien firme un documento público, que no habría firmado sabiendo su contenido;
 
-Al notario, fedatario o cualquier otro servidor público que en ejercicio de sus atribuciones o funciones o con motivo de ellas, expida una certificación de hechos que no sean ciertos, de fe de lo que no consta en autos, registros, protocolos o documentos;
+II. Al notario, fedatario o cualquier otro servidor público que en ejercicio de sus atribuciones o funciones o con motivo de ellas, expida una certificación de hechos que no sean ciertos, de fe de lo que no consta en autos, registros, protocolos o documentos;
 
-Al que para eximirse de un servicio debido legalmente o de una obligación impuesta por la ley, exhiba una certificación de enfermedad o impedimento que no padece;
+III. Al que para eximirse de un servicio debido legalmente o de una obligación impuesta por la ley, exhiba una certificación de enfermedad o impedimento que no padece;
 
-Al médico que certifique falsamente que una persona tiene una enfermedad u otro impedimento bastante para dispensarla de prestar un servicio que exige la ley o de cumplir una obligación que ésta impone o para adquirir algún derecho; o,
+IV. Al médico que certifique falsamente que una persona tiene una enfermedad u otro impedimento bastante para dispensarla de prestar un servicio que exige la ley o de cumplir una obligación que ésta impone o para adquirir algún derecho; o,
 
-Al perito traductor o paleógrafo que plasme hechos falsos o altere la verdad al traducir o descifrar un documento.
+V. Al perito traductor o paleógrafo que plasme hechos falsos o altere la verdad al traducir o descifrar un documento.
 
 #### Capítulo V · USO INDEBIDO DE LOS SISTEMAS DE EMERGENCIA Y DE DENUNCIA
 
@@ -6217,9 +6217,9 @@ Abrogación y Derogación.
 
 El Código Penal Para el Estado Libre y Soberano de Durango, publicado en el Periódico Oficial del Gobierno Constitucional del Estado de Durango, N° 35 del 29 de abril de 2004 y sus reformas posteriores, se abrogará en la fecha y ámbito espacial y temporal de validez en que determine la Declaratoria a que alude el artículo primero transitorio del presente decreto, conforme a las siguientes prevenciones:
 
-En el Distrito Judicial o Región, según sea el caso, que tenga como cabecera la Ciudad de Victoria de Durango, Dgo, el Código referido con antelación, seguirá rigiendo, en los procedimientos por delitos cometidos con anterioridad a la entrada en vigor del presente Código Penal para el Estado Libre y Soberano de Durango, y quedará abrogado cuando el último de los procedimientos tramitados conforme al primero, haya causado ejecutoria;
+I. En el Distrito Judicial o Región, según sea el caso, que tenga como cabecera la Ciudad de Victoria de Durango, Dgo, el Código referido con antelación, seguirá rigiendo, en los procedimientos por delitos cometidos con anterioridad a la entrada en vigor del presente Código Penal para el Estado Libre y Soberano de Durango, y quedará abrogado cuando el último de los procedimientos tramitados conforme al primero, haya causado ejecutoria;
 
-En el resto de los Distritos Judiciales o Regiones, sus disposiciones seguirán aplicándose hasta la fecha y en los términos que contengan las declaratorias respectivas que emitirán el Congreso del Estado o la Comisión Permanente a solicitud expresa del Tribunal Superior de Justicia del Estado, y que se publicarán en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
+II. En el resto de los Distritos Judiciales o Regiones, sus disposiciones seguirán aplicándose hasta la fecha y en los términos que contengan las declaratorias respectivas que emitirán el Congreso del Estado o la Comisión Permanente a solicitud expresa del Tribunal Superior de Justicia del Estado, y que se publicarán en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
 
 Se derogan todas las disposiciones que se opongan al presente decreto.
 
@@ -6309,7 +6309,7 @@ C. P. ISMAEL ALFREDO HERNÁNDEZ DERAS
 
 EL SECRETARIO GENERAL DE GOBIERNO
 
-OLIVERIO REZA CUÉLLAR
+LIC. OLIVERIO REZA CUÉLLAR
 
 *[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
 
@@ -6357,13 +6357,13 @@ En el Estado Libre y Soberano de Durango, se declara adoptado el Sistema Procesa
 
 El Sistema Procesal Penal Acusatorio se adoptará en el Primer Distrito Judicial o Región que tenga como cabecera la Ciudad de Victoria de Durango, Durango y con tal efecto entrarán en vigor en su jurisdicción territorial, a las cero horas del día 14 de Diciembre de 2009, los siguientes ordenamientos:
 
-Código Procesal Penal del Estado de Durango, aprobado mediante Decreto N° 232 del 4 de diciembre de 2008, promulgado y publicado en el Periódico Oficial del Gobierno Constitucional del Estado de Durango, N° 11 de fecha 5 de diciembre de 2008 y sus reformas posteriores;
+I. Código Procesal Penal del Estado de Durango, aprobado mediante Decreto N° 232 del 4 de diciembre de 2008, promulgado y publicado en el Periódico Oficial del Gobierno Constitucional del Estado de Durango, N° 11 de fecha 5 de diciembre de 2008 y sus reformas posteriores;
 
-Código Penal para el Estado Libre y Soberano de Durango aprobado mediante Decreto Nº 284 del 11 de junio de 2009, promulgado y publicado en el Periódico Oficial del Gobierno Constitucional del Estado de Durango, N° 48 de fecha 14 de Junio de 2009;
+II. Código Penal para el Estado Libre y Soberano de Durango aprobado mediante Decreto Nº 284 del 11 de junio de 2009, promulgado y publicado en el Periódico Oficial del Gobierno Constitucional del Estado de Durango, N° 48 de fecha 14 de Junio de 2009;
 
-Ley de Ejecución de Penas y Medidas de Seguridad del Estado de Durango aprobado mediante Decreto Nº 338 del 14 de Agosto de 2009, promulgado y publicado en el Periódico Oficial del Gobierno Constitucional del Estado de Durango, N° 31 de fecha 15 de Octubre de 2009; y
+III. Ley de Ejecución de Penas y Medidas de Seguridad del Estado de Durango aprobado mediante Decreto Nº 338 del 14 de Agosto de 2009, promulgado y publicado en el Periódico Oficial del Gobierno Constitucional del Estado de Durango, N° 31 de fecha 15 de Octubre de 2009; y
 
-Las reformas a la Ley de Seguridad Pública para el Estado de Durango relacionadas con el Sistema Procesal Penal Acusatorio, aprobadas mediante Decreto N° 259 del 18 de Febrero de 2009, promulgadas y publicadas en el Periódico Oficial del Gobierno Constitucional del Estado de Durango, No. 15 Bis de Fecha 19 de febrero de 2009 y las reformas posteriores a la citada Ley en la misma materia.
+IV. Las reformas a la Ley de Seguridad Pública para el Estado de Durango relacionadas con el Sistema Procesal Penal Acusatorio, aprobadas mediante Decreto N° 259 del 18 de Febrero de 2009, promulgadas y publicadas en el Periódico Oficial del Gobierno Constitucional del Estado de Durango, No. 15 Bis de Fecha 19 de febrero de 2009 y las reformas posteriores a la citada Ley en la misma materia.
 
 **Artículo Tercero.**
 
@@ -6373,9 +6373,9 @@ La jurisdicción territorial correspondiente al Primer Distrito Judicial o Regi�
 
 Entrarán en vigor en todo el territorio del Estado sin perjuicio de las prevenciones establecidas en sus decretos de creación y sus reformas posteriores:
 
-La Ley del Instituto de Defensoría Pública del Estado de Durango aprobada mediante el Decreto 261 del 18 de Febrero de 2009, publicada en el Periódico Oficial del Gobierno Constitucional del Estado de Durango, N° 20 de fecha 8 de marzo de 2009 y sus reformas posteriores, y;
+I. La Ley del Instituto de Defensoría Pública del Estado de Durango aprobada mediante el Decreto 261 del 18 de Febrero de 2009, publicada en el Periódico Oficial del Gobierno Constitucional del Estado de Durango, N° 20 de fecha 8 de marzo de 2009 y sus reformas posteriores, y;
 
-Ley de Justicia Penal Restaurativa del Estado de Durango aprobada mediante el Decreto Nº 257 del 18 de febrero de 2009, publicada en el Periódico Oficial del Gobierno Constitucional del Estado de Durango, N° 17 bis, de fecha 26 de febrero de 2009 y sus reformas posteriores.
+II. Ley de Justicia Penal Restaurativa del Estado de Durango aprobada mediante el Decreto Nº 257 del 18 de febrero de 2009, publicada en el Periódico Oficial del Gobierno Constitucional del Estado de Durango, N° 17 bis, de fecha 26 de febrero de 2009 y sus reformas posteriores.
 
 **Artículo Quinto.**
 
@@ -6573,11 +6573,11 @@ P.O. 6 DE MAYO DE 2014.
 
 El presente decreto entrará en vigor, conforme a las siguientes previsiones:
 
-A las 00:01 horas del día 7 de mayo del año 2014, en el Primer Distrito Judicial, el cual cuenta con Durango como residencia, y comprende el Municipio del mismo nombre y el de Mezquital así como las poblaciones de Tayoltita, San Dimas, Rafael Buelna, Guarizamey y Carboneras del Municipio de San Dimas.
+I. A las 00:01 horas del día 7 de mayo del año 2014, en el Primer Distrito Judicial, el cual cuenta con Durango como residencia, y comprende el Municipio del mismo nombre y el de Mezquital así como las poblaciones de Tayoltita, San Dimas, Rafael Buelna, Guarizamey y Carboneras del Municipio de San Dimas.
 
-A las 00:01 horas del día 10 de junio del año 2014, en el Segundo y Tercer Distritos Judiciales del Estado de Durango, integrados de la siguiente manera: Segundo distrito: Ciudad Lerdo como residencia, comprende los municipios de Lerdo y Mapimí, excepto en materia penal que corresponde al tercer distrito; Tercer distrito: Gómez Palacio como residencia; comprende el Municipio del mismo nombre y el de Tlahualilo.
+II. A las 00:01 horas del día 10 de junio del año 2014, en el Segundo y Tercer Distritos Judiciales del Estado de Durango, integrados de la siguiente manera: Segundo distrito: Ciudad Lerdo como residencia, comprende los municipios de Lerdo y Mapimí, excepto en materia penal que corresponde al tercer distrito; Tercer distrito: Gómez Palacio como residencia; comprende el Municipio del mismo nombre y el de Tlahualilo.
 
-En el resto de los Distrititos Judiciales, conforme lo establezca la Declaratoria de entrada en vigor del Código Nacional de Procedimientos Penales, que al efecto emita este Poder Legislativo.
+III. En el resto de los Distrititos Judiciales, conforme lo establezca la Declaratoria de entrada en vigor del Código Nacional de Procedimientos Penales, que al efecto emita este Poder Legislativo.
 
 **Artículo SEGUNDO.**
 
@@ -6599,9 +6599,9 @@ Se declara la entrada en vigor del Código Nacional de Procedimientos Penales, p
 
 Se adopta el Sistema Penal Acusatorio, en el Segundo y Tercer Distritos Judiciales del Estado de Durango, integrados de la siguiente manera: Segundo distrito: Ciudad Lerdo como residencia, comprende los municipios de Lerdo y Mapimí, excepto en materia penal que corresponde al tercer distrito; Tercer distrito: Gómez Palacio como residencia; comprende el Municipio del mismo nombre y el de Tlahualilo, por lo que al mismo tiempo entrarán en vigor los siguientes ordenamientos:
 
-Código Penal para el Estado Libre y Soberano de Durango, aprobado mediante Decreto número 284 de fecha 11 de junio de 2009, y publicado en el Periódico Oficial del Gobierno Constitucional del Estado de Durango, número 48 de fecha 14 de junio de 2009.
+I. Código Penal para el Estado Libre y Soberano de Durango, aprobado mediante Decreto número 284 de fecha 11 de junio de 2009, y publicado en el Periódico Oficial del Gobierno Constitucional del Estado de Durango, número 48 de fecha 14 de junio de 2009.
 
-Ley de Seguridad Pública para el Estado de Durango, relacionadas con el Sistema Procesal Penal Acusatorio, aprobadas mediante Decreto número 259 del 18 de febrero de 2009, publicadas en el Periódico Oficial del Gobierno Constitucional del Estado de Durango, número 15 Bis de fecha 19 de febrero de 2009 y las reformas posteriores a la citada Ley en la materia.
+II. Ley de Seguridad Pública para el Estado de Durango, relacionadas con el Sistema Procesal Penal Acusatorio, aprobadas mediante Decreto número 259 del 18 de febrero de 2009, publicadas en el Periódico Oficial del Gobierno Constitucional del Estado de Durango, número 15 Bis de fecha 19 de febrero de 2009 y las reformas posteriores a la citada Ley en la materia.
 
 **Artículo Tercero.**
 
@@ -6731,9 +6731,9 @@ P.O. 5 DE MARZO DE 2015.
 
 Se adopta el Sistema Penal Acusatorio, en el Cuarto, Quinto, Sexto, Séptimo, Octavo, Noveno, Décimo, Décimo Primer, Décimo Segundo y Décimo Tercer Distritos Judiciales del Estado de Durango, integrados de la siguiente manera: Cuarto Distrito: Santiago Papasquiaro como residencia; comprende los municipios de Santiago Papasquiaro, Tepehuanes, Guanaceví y Otáez; Quinto Distrito: Canatlán como residencia; comprende los municipios de Cantatlán y Nuevo Ideal; Sexto Distrito; El Salto como residencia; comprende los municipios de Pueblo Nuevo y San Dimas con excepción de las Poblaciones de Tayoltita, San Dimas, Rafael Buelna, Guarizamey y Carboneras de este último Municipio; Séptimo Distrito: Topia como residencia; comprende los municipios de Topia, Tamazula y Canelas; Octavo Distrito: Guadalupe Victoria como residencia; comprende los municipios de Guadalupe Victoria y Pánuco de Coronado; Noveno Distrito: Cuencamé como residencia; comprende los municipios de Cuencamé, Peñón Blanco, Santa Clara, San Juan de Guadalupe y Simón Bolívar; Décimo Distrito: Nazas como residencia; comprende los municipios de Nazas, San Luis de Cordero y San Pedro del Gallo; Décimo Primer Distrito: San Juan del Río como residencia; comprende los municipios de San Juan del Río, Rodeo y Coneto de Comonfort; Décimo Segundo Distrito: Santa María del Oro como residencia; comprende los municipios de El Oro, Indé, Ocampo, San Bernardo e Hidalgo, y Décimo Tercer Distrito: Nombre de Dios como residencia; comprende los municipios de Nombre de Dios, Súchil, Poanas y Vicente Guerrero, por lo que al mismo tiempo entrarán en vigor los siguientes ordenamientos:
 
-Código Penal para el Estado Libre y Soberano de Durango, aprobado mediante Decreto número 284 de fecha 11 de junio de 2009, y publicado en el Periódico Oficial del Gobierno Constitucional del Estado de Durango, número 48 de fecha 14 de junio de 2009.
+I. Código Penal para el Estado Libre y Soberano de Durango, aprobado mediante Decreto número 284 de fecha 11 de junio de 2009, y publicado en el Periódico Oficial del Gobierno Constitucional del Estado de Durango, número 48 de fecha 14 de junio de 2009.
 
-Ley de Seguridad Pública para el Estado de Durango, relacionadas con el Sistema Procesal Penal Acusatorio, aprobadas mediante Decreto número 259 del 18 de febrero de 2009, publicadas en el Periódico Oficial del Gobierno Constitucional del Estado de Durango, número 15 Bis de fecha 19 de febrero de 2009 y las reformas posteriores a la citada Ley en la materia.
+II. Ley de Seguridad Pública para el Estado de Durango, relacionadas con el Sistema Procesal Penal Acusatorio, aprobadas mediante Decreto número 259 del 18 de febrero de 2009, publicadas en el Periódico Oficial del Gobierno Constitucional del Estado de Durango, número 15 Bis de fecha 19 de febrero de 2009 y las reformas posteriores a la citada Ley en la materia.
 
 *REFORMADO, P.O. 11 DE JUNIO DE 2015*
 

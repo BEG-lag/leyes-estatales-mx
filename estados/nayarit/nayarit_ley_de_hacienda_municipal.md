@@ -30,15 +30,15 @@ La Hacienda Pública de los Municipios del Estado, para cumplir con los gastos y
 
 Son leyes fiscales del municipio:
 
-La presente Ley de Hacienda;
+I. La presente Ley de Hacienda;
 
-Las leyes de Ingresos.
+II. Las leyes de Ingresos.
 
-Las que autoricen ingresos extraordinarios;
+III. Las que autoricen ingresos extraordinarios;
 
-Las que organicen los servicios administrativos necesarios para la recaudación, distribución y control de los ingresos y egresos.
+IV. Las que organicen los servicios administrativos necesarios para la recaudación, distribución y control de los ingresos y egresos.
 
-(DEROGADA, P.O. 15 DE DICIEMBRE DE 2007)
+V. (DEROGADA, P.O. 15 DE DICIEMBRE DE 2007)
 
 ###### Artículo 3o.
 
@@ -66,11 +66,11 @@ Par (sic) efectos de esta ley se atenderán las siguientes clasificaciones y def
 
 A. Las contribuciones municipales se clasifican en impuestos, contribuciones de mejoras y derechos, las que se definen de la siguiente manera:
 
-Impuestos son las contribuciones establecidas en ley que deben pagar las personas físicas y morales que se encuentran en la situación jurídica o de hecho prevista por la misma y que sean distintas de las señaladas en las fracciones II y III de este artículo.
+I. Impuestos son las contribuciones establecidas en ley que deben pagar las personas físicas y morales que se encuentran en la situación jurídica o de hecho prevista por la misma y que sean distintas de las señaladas en las fracciones II y III de este artículo.
 
-Contribuciones de mejoras son las establecidas en ley a cargo de las personas físicas y morales que se beneficien de manera directa por obras públicas.
+II. Contribuciones de mejoras son las establecidas en ley a cargo de las personas físicas y morales que se beneficien de manera directa por obras públicas.
 
-Derechos son las contribuciones establecidas en Ley por el uso o aprovechamiento de los bienes del dominio público municipal, así como por recibir servicios que presta el municipio en sus funciones de derecho público. También son derechos las contribuciones a cargo de los organismos públicos descentralizados por prestar servicios exclusivos del municipio.
+III. Derechos son las contribuciones establecidas en Ley por el uso o aprovechamiento de los bienes del dominio público municipal, así como por recibir servicios que presta el municipio en sus funciones de derecho público. También son derechos las contribuciones a cargo de los organismos públicos descentralizados por prestar servicios exclusivos del municipio.
 
 Los recargos, las sanciones, los gastos de ejecución y en su caso las indemnizaciones son accesorios de las contribuciones y participan de la naturaleza de éstas.
 
@@ -126,13 +126,13 @@ Los Reglamentos, Circulares, Acuerdos y demás disposiciones administrativos, en
 
 Son Autoridades Fiscales en los Municipios del Estado, las siguientes:
 
-El Ayuntamiento;
+I. El Ayuntamiento;
 
-El Presidente Municipal;
+II. El Presidente Municipal;
 
-El Tesorero Municipal, y
+III. El Tesorero Municipal, y
 
-Los directores de los organismos públicos descentralizados de carácter municipal encargados de la prestación de servicios públicos de competencia exclusiva municipal.
+IV. Los directores de los organismos públicos descentralizados de carácter municipal encargados de la prestación de servicios públicos de competencia exclusiva municipal.
 
 ###### Artículo 14.
 
@@ -154,29 +154,29 @@ En el caso de los ingresos por concepto de derechos relativos a los servicios de
 
 Es objeto de este impuesto:
 
-La propiedad de predios urbanos, suburbanos y rústicos;
+I. La propiedad de predios urbanos, suburbanos y rústicos;
 
-La propiedad en condominio y la copropiedad;
+II. La propiedad en condominio y la copropiedad;
 
-La propiedad ejidal en los términos de la legislación agraria federal;
+III. La propiedad ejidal en los términos de la legislación agraria federal;
 
-Cuando se derive del usufructo;
+IV. Cuando se derive del usufructo;
 
-La propiedad de predios donde se ubiquen plantas de beneficio y establecimientos metalúrgicos, en los términos de la legislación federal sobre la Materia;
+V. La propiedad de predios donde se ubiquen plantas de beneficio y establecimientos metalúrgicos, en los términos de la legislación federal sobre la Materia;
 
-La posesión de predios urbanos y rústicos, en los siguientes casos:
+VI. La posesión de predios urbanos y rústicos, en los siguientes casos:
 
-Cuando no exista propietario;
+a) Cuando no exista propietario;
 
-Cuando se derive de cualquier tipo de contrato, certificado o título;
+b) Cuando se derive de cualquier tipo de contrato, certificado o título;
 
-Cuando por causas ajenas a la voluntad de los propietarios, éstos no se encuentren en posesión de los inmuebles;
+c) Cuando por causas ajenas a la voluntad de los propietarios, éstos no se encuentren en posesión de los inmuebles;
 
-Cuando sean propiedad de la Federación, del Estado o alguno de sus municipios, y se den en explotación por cualquier título, a personas distintas de las antes citadas;
+d) Cuando sean propiedad de la Federación, del Estado o alguno de sus municipios, y se den en explotación por cualquier título, a personas distintas de las antes citadas;
 
-Las construcciones ubicadas en fundos legales y en zonas de urbanización de los ejidos; y,
+e) Las construcciones ubicadas en fundos legales y en zonas de urbanización de los ejidos; y,
 
-La pequeña propiedad.
+f) La pequeña propiedad.
 
 ###### Artículo 16.
 
@@ -192,33 +192,33 @@ No es objeto del impuesto predial la propiedad o posesión de predios que corres
 
 Son sujetos de este impuesto:
 
-Los propietarios de predios urbanos y rústicos, los ejidatarios, los pequeños propietarios y los propietarios de plantas de beneficio y establecimientos metalúrgicos;
+I. Los propietarios de predios urbanos y rústicos, los ejidatarios, los pequeños propietarios y los propietarios de plantas de beneficio y establecimientos metalúrgicos;
 
-Los poseedores de predios urbanos y rústicos en el caso de la fracción VI del artículo 15;
+II. Los poseedores de predios urbanos y rústicos en el caso de la fracción VI del artículo 15;
 
-Los fideicomitentes mientras sean poseedores del predio objeto del fideicomiso, los fideicomisarios que estén en posesión del predio; aun cuando todavía no se les trasmita la propiedad en cumplimiento del fideicomiso y los usufructuarios;
+III. Los fideicomitentes mientras sean poseedores del predio objeto del fideicomiso, los fideicomisarios que estén en posesión del predio; aun cuando todavía no se les trasmita la propiedad en cumplimiento del fideicomiso y los usufructuarios;
 
-Los usufructuarios;
+IV. Los usufructuarios;
 
-Los poseedores o propietarios de construcciones ubicadas en fundas legales y en zonas de urbanización de los ejidos;
+V. Los poseedores o propietarios de construcciones ubicadas en fundas legales y en zonas de urbanización de los ejidos;
 
-El titular de los derechos agrarios sobre la propiedad ejidal o comunal de conformidad con la ley agraria;
+VI. El titular de los derechos agrarios sobre la propiedad ejidal o comunal de conformidad con la ley agraria;
 
-Los responsables solidarios, en los siguientes casos:
+VII. Los responsables solidarios, en los siguientes casos:
 
-Los propietarios de predios que bajo cualquier tipo de contrato, título o certificado, hubieren transmitido su posesión;
+a) Los propietarios de predios que bajo cualquier tipo de contrato, título o certificado, hubieren transmitido su posesión;
 
-Los Notarios Públicos y funcionarios municipales que autoricen indebidamente algún trámite, mediante el cual se adquiera, transmita, modifique o extinga el dominio o la posesión de bienes objeto de este impuesto, sin que esté al corriente en el pago del mismo;
+b) Los Notarios Públicos y funcionarios municipales que autoricen indebidamente algún trámite, mediante el cual se adquiera, transmita, modifique o extinga el dominio o la posesión de bienes objeto de este impuesto, sin que esté al corriente en el pago del mismo;
 
-Las instituciones fiduciarias;
+c) Las instituciones fiduciarias;
 
-Los copropietarios y los condóminos;
+d) Los copropietarios y los condóminos;
 
-El nudo propietario;
+e) El nudo propietario;
 
-El representante legal de asociaciones, sociedades y comunidades respecto de los predios que por cualquier título posean;
+f) El representante legal de asociaciones, sociedades y comunidades respecto de los predios que por cualquier título posean;
 
-El Comisariado Ejidal.
+g) El Comisariado Ejidal.
 
 ##### Sección TERCERA · DE LA BASE DEL IMPUESTO
 
@@ -228,13 +228,13 @@ El Comisariado Ejidal.
 
 Servirá de base para el pago de este impuesto:
 
-El valor catastral del predio o en su defecto.
+I. El valor catastral del predio o en su defecto.
 
-El valor en que aparezcan registrados.
+II. El valor en que aparezcan registrados.
 
-El valor de la maquinaria y equipo en caso de plantas de beneficio y establecimientos metalúrgicos.
+III. El valor de la maquinaria y equipo en caso de plantas de beneficio y establecimientos metalúrgicos.
 
-(DEROGADA, P. O. 26 DE DICIEMBRE DE 1992)
+IV. (DEROGADA, P. O. 26 DE DICIEMBRE DE 1992)
 
 ###### Artículo 19.
 
@@ -278,23 +278,23 @@ Para la actualización de los valores catastrales de predios ya valuados que no 
 
 El valor catastral podrá ser modificado antes de que transcurran tres años cuando ocurra alguna de las siguientes causas que puedan originar una revaluación o actualización del mismo.
 
-Cuando en el predio se realicen construcciones o reconstrucciones, o ampliaciones de las construcciones ya existentes.
+I. Cuando en el predio se realicen construcciones o reconstrucciones, o ampliaciones de las construcciones ya existentes.
 
-Cuando en el predio, directa o indirectamente opere un cambio físico de urbanización que afecte notoriamente su valor.
+II. Cuando en el predio, directa o indirectamente opere un cambio físico de urbanización que afecte notoriamente su valor.
 
-Cuando parte o totalidad del predio sea objeto de traslado de dominio.
+III. Cuando parte o totalidad del predio sea objeto de traslado de dominio.
 
-Cuando se obtengan elementos de catastración técnica sobre el predio y el avalúo existente haya sido únicamente con la información del manifiesto para propiedades urbanas.
+IV. Cuando se obtengan elementos de catastración técnica sobre el predio y el avalúo existente haya sido únicamente con la información del manifiesto para propiedades urbanas.
 
-Cuando los predios se fusionen o se subdividan o sea motivo de fraccionamiento.
+V. Cuando los predios se fusionen o se subdividan o sea motivo de fraccionamiento.
 
-Cuando por la ejecución de obras públicas o privadas se modifique el valor de la propiedad raíz tanto en los predios directamente afectados como en su zona de influencia, determinada ésta por la autoridad competente.
+VI. Cuando por la ejecución de obras públicas o privadas se modifique el valor de la propiedad raíz tanto en los predios directamente afectados como en su zona de influencia, determinada ésta por la autoridad competente.
 
-Cuando en las fincas urbanas o rústicas, en construcción o reedificación haya transcurrido un año de la iniciación de la construcción o reedificación sin haberse terminado.
+VII. Cuando en las fincas urbanas o rústicas, en construcción o reedificación haya transcurrido un año de la iniciación de la construcción o reedificación sin haberse terminado.
 
-Cuando se haya cancelado una exención del impuesto predial o concesión de subsidio.
+VIII. Cuando se haya cancelado una exención del impuesto predial o concesión de subsidio.
 
-Cuando las construcciones de un predio sean demolidas o hubieren quedado en ruinas parcial o totalmente por el transcurso del tiempo o por siniestro.
+IX. Cuando las construcciones de un predio sean demolidas o hubieren quedado en ruinas parcial o totalmente por el transcurso del tiempo o por siniestro.
 
 Las causas de modificación de la base del impuesto que se señalan en las fracciones I a IX del presente artículo deberán ser notificadas por el contribuyente o por el responsable solidario a la Tesorería Municipal, dentro de los quince días siguientes contados a partir de la fecha en que se haya producido la causa.
 
@@ -376,7 +376,7 @@ El impuesto predial se causará y pagará de acuerdo con las tasas, tarifas y ba
 
 Los contribuyentes y responsables solidarios del pago de este impuesto, según sea el caso tendrán las obligaciones siguientes:
 
-Presentar avisos, documentos, declaraciones que señalen la Ley de Catastro, así como las que le soliciten las autoridades fiscales para la determinación del impuesto.
+I). Presentar avisos, documentos, declaraciones que señalen la Ley de Catastro, así como las que le soliciten las autoridades fiscales para la determinación del impuesto.
 
 II). Pagar el impuesto a su cargo en la oficina recaudadora que corresponda a la ubicación de los predios por bimestres, durante los primeros quince días de los meses de enero, marzo, mayo, julio, septiembre y noviembre.
 
@@ -418,7 +418,7 @@ EL PAGO POR ANUALIDAD ANTICIPADA DEL IMPUESTO PREDIAL NO IMPIDE EL COBRO DE DIFE
 
 Los contribuyentes que cuenten con predio con certificado de edificio sustentable conforme a la Ley de Agua Potable y Alcantarillado del Estado de Nayarit, les será otorgado durante un ejercicio fiscal, una bonificación del quince por ciento, para lo cual los interesados deberán solicitar este derecho ante la Tesorería Municipal.
 
-(DEROGADA, P.O. 26 DE DICIEMBRE DE 1992)
+II. (DEROGADA, P.O. 26 DE DICIEMBRE DE 1992)
 
 ##### Sección SEPTIMA · DEFINICIONES.
 
@@ -434,11 +434,11 @@ Para los efectos de este impuesto, se tomarán en cuenta las definiciones que so
 
 Se denominarán Predios Urbanos:
 
-Las casa, los edificios, y demás construcciones existentes dentro del perímetro o fundo legal de las poblaciones, aun en el caso de que se dediquen en todo o en partes a un cultivo agrícola, quedando comprendidas las construcciones que se destinen a casa habitación aún cuando se encuentren fuera del perímetro o fundo legal.
+I. Las casa, los edificios, y demás construcciones existentes dentro del perímetro o fundo legal de las poblaciones, aun en el caso de que se dediquen en todo o en partes a un cultivo agrícola, quedando comprendidas las construcciones que se destinen a casa habitación aún cuando se encuentren fuera del perímetro o fundo legal.
 
-Los solares o sitios para edificar con construcciones o sin ellas estén o no cercados que se encuentren situados dentro del perímetro o fundo legal de las poblaciones.
+II. Los solares o sitios para edificar con construcciones o sin ellas estén o no cercados que se encuentren situados dentro del perímetro o fundo legal de las poblaciones.
 
-Los edificios dedicados en las fincas rústicas o fábricas o cualesquiera otros establecimientos industriales que no sean los destinados a la transformación de los frutos de las mismas fincas.
+III. Los edificios dedicados en las fincas rústicas o fábricas o cualesquiera otros establecimientos industriales que no sean los destinados a la transformación de los frutos de las mismas fincas.
 
 ###### Artículo 37.
 
@@ -448,11 +448,11 @@ SE DENOMINA PREDIO RUSTICO
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 1992*
 
-Todas las propiedades rurales ubicadas fuera del perímetro o fundo legal de las poblaciones, tales como haciendas, ranchos, granjas, parcelas, huertas, montes y demás predios, con o sin habitaciones, dedicadas o adecuadas para la explotación agropecuaria.
+I. Todas las propiedades rurales ubicadas fuera del perímetro o fundo legal de las poblaciones, tales como haciendas, ranchos, granjas, parcelas, huertas, montes y demás predios, con o sin habitaciones, dedicadas o adecuadas para la explotación agropecuaria.
 
-Los ejidos y comunidades cualesquiera que sea el estado de la posesión, ya sea que se disfruten en común o individualmente por parcelas.
+II. Los ejidos y comunidades cualesquiera que sea el estado de la posesión, ya sea que se disfruten en común o individualmente por parcelas.
 
-La pequeña propiedad creada a virtud de la ley relativa.
+III. La pequeña propiedad creada a virtud de la ley relativa.
 
 ###### Artículo 38.
 
@@ -460,15 +460,15 @@ La pequeña propiedad creada a virtud de la ley relativa.
 
 Otras definiciones para efectos de este impuesto son las siguientes:
 
-Predio urbano edificado es el que tenga construcciones permanentes.
+I. Predio urbano edificado es el que tenga construcciones permanentes.
 
-Predio urbano no edificado, el que no tenga construcciones o si teniéndolas son provisionales.
+II. Predio urbano no edificado, el que no tenga construcciones o si teniéndolas son provisionales.
 
-Construcciones permanentes las que tienen carácter definitivo y las posibilidades de usarse u ocuparse constantemente.
+III. Construcciones permanentes las que tienen carácter definitivo y las posibilidades de usarse u ocuparse constantemente.
 
-Construcciones provisionales las que revelan un uso transitorio: en los casos de duda: la autoridad competente, determinará si las construcciones son o no provisionales.
+IV. Construcciones provisionales las que revelan un uso transitorio: en los casos de duda: la autoridad competente, determinará si las construcciones son o no provisionales.
 
-Valor catastral es el que fije a cada predio la autoridad competente.
+V. Valor catastral es el que fije a cada predio la autoridad competente.
 
 ###### Artículo 39.
 
@@ -498,27 +498,27 @@ Para los efectos de este capítulo, se entiende por adquisición la que se deriv
 
 *REFORMADA, P. O. 29 DE JUNIO DE 1991*
 
-Todo acto por el que se transmita la propiedad, incluyendo la donación, la que ocurra por causa de muerte y la aportación a toda clase de asociaciones o sociedades, a excepción de las que realicen al constituir la copropiedad o la sociedad conyugal, siempre que sean inmuebles propiedad de los copropietarios o de los cónyuges
+I. Todo acto por el que se transmita la propiedad, incluyendo la donación, la que ocurra por causa de muerte y la aportación a toda clase de asociaciones o sociedades, a excepción de las que realicen al constituir la copropiedad o la sociedad conyugal, siempre que sean inmuebles propiedad de los copropietarios o de los cónyuges
 
-La compraventa en la que el vendedor se reserve la propiedad, aún cuando la transferencia de ésta opere con posterioridad.
+II. La compraventa en la que el vendedor se reserve la propiedad, aún cuando la transferencia de ésta opere con posterioridad.
 
-La promesa de adquirir, cuando se pacte que el futuro comprador entrará en posesión de los bienes o que el futuro vendedor recibirá el precio de la venta o parte de él, entes de que celebre el contrato prometido.
+III. La promesa de adquirir, cuando se pacte que el futuro comprador entrará en posesión de los bienes o que el futuro vendedor recibirá el precio de la venta o parte de él, entes de que celebre el contrato prometido.
 
-La cesión de derechos del comprador o del futuro comprador en los casos de las fracciones II y III que anteceden, respectivamente.
+IV. La cesión de derechos del comprador o del futuro comprador en los casos de las fracciones II y III que anteceden, respectivamente.
 
-Fusión de Sociedades.
+V. Fusión de Sociedades.
 
-La dación en pago y la liquidación, reducción de capital, pago en especie de remanentes, utilidades a dividendos de asociaciones a sociedades civiles o mercantiles.
+VI. La dación en pago y la liquidación, reducción de capital, pago en especie de remanentes, utilidades a dividendos de asociaciones a sociedades civiles o mercantiles.
 
-Constitución de usufructo, transmisión de éste o de la nuda propiedad, así como la extinción del usufructo temporal.
+VII. Constitución de usufructo, transmisión de éste o de la nuda propiedad, así como la extinción del usufructo temporal.
 
-Prescripción positiva.
+VIII. Prescripción positiva.
 
-La cesión de derechos del heredero o legatario, cuando entre los bienes de la sucesión haya inmuebles, en la parte relativa y en proporción a éstos.
+IX. La cesión de derechos del heredero o legatario, cuando entre los bienes de la sucesión haya inmuebles, en la parte relativa y en proporción a éstos.
 
-Enajenación a través del fideicomiso, en los términos del Código Fiscal de la Federación.
+X. Enajenación a través del fideicomiso, en los términos del Código Fiscal de la Federación.
 
-El arrendamiento financiero, en los términos del Código Fiscal de la Federación.
+XI. El arrendamiento financiero, en los términos del Código Fiscal de la Federación.
 
 En las permutas se considerarán que se efectúan dos adquisiciones.
 
@@ -538,21 +538,21 @@ En caso de adquisición de inmuebles por donación o sucesión entre cónyuges o
 
 El pago del impuesto deberá hacerse dentro del mes siguiente a aquel en que se actualice cualquiera de los supuestos que a continuación se señalan y su entero deberá ocurrir en las oficinas que para tal efecto constituya el ayuntamiento.
 
-Cuando se constituya o adquiera el usufructo o la nuda propiedad. En el caso de usufructo temporal, cuando se extinga.
+I. Cuando se constituya o adquiera el usufructo o la nuda propiedad. En el caso de usufructo temporal, cuando se extinga.
 
-A la adjudicación de los bienes de la sucesión a los tres años de la muerte del autor de la misma, si transcurrido dicho plazo no se hubiera llevado a cabo la adjudicación, así como al cederse los derechos hereditarios o al enajenarse bienes por la sucesión. En estos dos últimos casos el impuesto correspondiente a la adquisición por causa de muerte, se causará en el momento en que se realice la cesión o la enajenación, inmediatamente del que se cause por el cesionario o por el adquirente.
+II. A la adjudicación de los bienes de la sucesión a los tres años de la muerte del autor de la misma, si transcurrido dicho plazo no se hubiera llevado a cabo la adjudicación, así como al cederse los derechos hereditarios o al enajenarse bienes por la sucesión. En estos dos últimos casos el impuesto correspondiente a la adquisición por causa de muerte, se causará en el momento en que se realice la cesión o la enajenación, inmediatamente del que se cause por el cesionario o por el adquirente.
 
-Tratándose de adquisiciones efectuadas a través de fideicomiso, cuando se realicen los supuestos de enajenación en los términos del Código Fiscal de la Federación.
+III. Tratándose de adquisiciones efectuadas a través de fideicomiso, cuando se realicen los supuestos de enajenación en los términos del Código Fiscal de la Federación.
 
-Al protocolizarse o inscribirse el reconocimiento judicial de la prescripción positiva.
+IV. Al protocolizarse o inscribirse el reconocimiento judicial de la prescripción positiva.
 
-En los contratos de compra - venta con reserva de dominio y de arrendamiento financiero, cuando se celebre el contrato respectivo.
+V. En los contratos de compra - venta con reserva de dominio y de arrendamiento financiero, cuando se celebre el contrato respectivo.
 
-En la promesa de adquirir se presumirá celebrada el contrato prometido cuando venza el plazo fijado en el contrato respectivo, y en ese momento será exigible el impuesto correspondiente, salvo que se pruebe con instrumento público, que el futuro adquirente cedió sus derechos.
+VI. En la promesa de adquirir se presumirá celebrada el contrato prometido cuando venza el plazo fijado en el contrato respectivo, y en ese momento será exigible el impuesto correspondiente, salvo que se pruebe con instrumento público, que el futuro adquirente cedió sus derechos.
 
 *REFORMADA, P.O. 4 DE JULIO DE 2007*
 
-En los casos no previstos en las fracciones anteriores, cuando los actos de que se trate se eleven a escritura pública o se inscriban en (sic) registro público para poder surtir efectos ante terceros en los términos del derecho civil; y si no están sujetos a esta formalidad, al adquirirse el dominio conforme a las leyes.
+VII. En los casos no previstos en las fracciones anteriores, cuando los actos de que se trate se eleven a escritura pública o se inscriban en (sic) registro público para poder surtir efectos ante terceros en los términos del derecho civil; y si no están sujetos a esta formalidad, al adquirirse el dominio conforme a las leyes.
 
 ###### Artículo 45.
 
@@ -576,23 +576,23 @@ En los casos que se señalan a continuación la deducción se aplicará conforme
 
 *REFORMADA, P.O. 7 DE OCTUBRE DE 2022*
 
-La promesa de adquirir en los términos de la fracción III del artículo 42 de esta Ley, y
+I. La promesa de adquirir en los términos de la fracción III del artículo 42 de esta Ley, y
 
-El arrendamiento financiero.
+II. El arrendamiento financiero.
 
 ###### Artículo 47.
 
 La deducción a que se refieren las Leyes de Ingresos de los Municipios se realizarán conforme a lo siguiente:
 
-Se considerarán como un sólo inmueble, los bienes que sean o resulten colindantes, adquiridos por la misma persona en un período de 24 meses. De la suma de los precios o valores de los predios únicamente se tendrá derecho a hacer una sola vez la deducción, la que se calculará al momento en que se realice la primera adquisición. El adquirente deberá manifestar, bajo protesta de decir verdad, al fedatario ante quién se formalice toda adquisición, si el predio objeto de la operación colinda con otro que hubiere adquirido con anterioridad, para que ajuste el monto de la deducción y pagará en su caso, las diferencias de impuesto que corresponda.
+I. Se considerarán como un sólo inmueble, los bienes que sean o resulten colindantes, adquiridos por la misma persona en un período de 24 meses. De la suma de los precios o valores de los predios únicamente se tendrá derecho a hacer una sola vez la deducción, la que se calculará al momento en que se realice la primera adquisición. El adquirente deberá manifestar, bajo protesta de decir verdad, al fedatario ante quién se formalice toda adquisición, si el predio objeto de la operación colinda con otro que hubiere adquirido con anterioridad, para que ajuste el monto de la deducción y pagará en su caso, las diferencias de impuesto que corresponda.
 
 Lo dispuesto en esa fracción no es aplicable a las adquisiciones por causa de muerte.
 
-Cuando se adquiera parte de la propiedad de los derechos de un inmueble, a que se refiere el artículo 40 de esta Ley, la deducción se hará en la proporción que corresponda a dicha parte.
+II. Cuando se adquiera parte de la propiedad de los derechos de un inmueble, a que se refiere el artículo 40 de esta Ley, la deducción se hará en la proporción que corresponda a dicha parte.
 
-Tratándose de usufructo o de la nula propiedad, únicamente se tendrá derecho al 50 % de la deducción por cada una de ellos.
+III. Tratándose de usufructo o de la nula propiedad, únicamente se tendrá derecho al 50 % de la deducción por cada una de ellos.
 
-No se considerarán departamentos habitacionales los que, por sus características originales, se destinen a servicios domésticos, porterías o guarda de vehículos aún cuando se utilicen para otros fines.
+IV. No se considerarán departamentos habitacionales los que, por sus características originales, se destinen a servicios domésticos, porterías o guarda de vehículos aún cuando se utilicen para otros fines.
 
 ##### Sección SEGUNDA · DECLARACION Y PAGO DEL IMPUESTO
 
@@ -688,29 +688,29 @@ Los derechos se pagarán de conformidad con las tasas y cuotas que establezcan l
 
 Están obligados al pago de los derechos previstos en este capítulo, las personas físicas o morales que reciban cualquiera de los siguientes servicios:
 
-Suministro de agua potable;
+I. Suministro de agua potable;
 
-Suministro de agua en bloque proporcionada por autoridades municipales o sus descentralizadas a conjuntos urbanos y lotificaciones para condominio;
+II. Suministro de agua en bloque proporcionada por autoridades municipales o sus descentralizadas a conjuntos urbanos y lotificaciones para condominio;
 
-Drenaje y alcantarillado;
+III. Drenaje y alcantarillado;
 
-Autorización de derivaciones;
+IV. Autorización de derivaciones;
 
-Por el control para el establecimiento de los sistemas de agua potable y de alcantarillado en conjuntos urbanos y lotificaciones para condominio;
+V. Por el control para el establecimiento de los sistemas de agua potable y de alcantarillado en conjuntos urbanos y lotificaciones para condominio;
 
-Conexión de la toma para el suministro de agua en bloque proporcionada por autoridades municipales o sus descentralizadas;
+VI. Conexión de la toma para el suministro de agua en bloque proporcionada por autoridades municipales o sus descentralizadas;
 
-Recepción de los caudales de aguas residuales para su tratamiento o manejo ecológico;
+VII. Recepción de los caudales de aguas residuales para su tratamiento o manejo ecológico;
 
-Instalación y/o reparación de aparatos medidores de consumo de agua;
+VIII. Instalación y/o reparación de aparatos medidores de consumo de agua;
 
-Dictamen de factibilidad de servicios para conjuntos urbanos, subdivisiones y lotificaciones para condominios;
+IX. Dictamen de factibilidad de servicios para conjuntos urbanos, subdivisiones y lotificaciones para condominios;
 
-Reconexión o restablecimiento a los sistemas de agua potable;
+X. Reconexión o restablecimiento a los sistemas de agua potable;
 
-Conexión de agua y drenaje, y
+XI. Conexión de agua y drenaje, y
 
-Otros conceptos que expresamente se consideren procedentes en la Ley de Ingresos del Municipio a propuesta del Ayuntamiento.
+XII. Otros conceptos que expresamente se consideren procedentes en la Ley de Ingresos del Municipio a propuesta del Ayuntamiento.
 
 La junta de gobierno del organismo público descentralizado de carácter municipal para la prestación de los servicios previstos en este capítulo, podrá acordar la realización de programas de estímulos por pagos anticipados y de apoyo a la regularización en el cumplimiento de obligaciones fiscales, mediante el otorgamiento de carácter general de subsidios de recargos y condonación de multas, previo acuerdo de cabildo, que será publicado en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
 
@@ -764,9 +764,9 @@ EL PAGO SE HARÁ A TRAVÉS DE LOS DISPOSITIVOS Y MODALIDADES QUE PARA TAL FIN ES
 
 *ADICIONADA, P.O. 10 DE DICIEMBRE DE 2011*
 
-Para uso doméstico:
+I. Para uso doméstico:
 
-Con medidor, por metro cúbico.
+A). Con medidor, por metro cúbico.
 
 En caso de que el medidor se encuentre descompuesto, el usuario pagará los derechos de suministro de agua potable de conformidad al promedio de consumo de los tres últimos periodos inmediatos anteriores en que estuvo funcionando el aparato.
 
@@ -778,7 +778,7 @@ Para consumo de agua en edificios de departamentos y vecindades que tengan para 
 
 La cuota mínima a pagar en el periodo que corresponda no será menor a un consumo de 15 metros cúbicos.
 
-Si no existe aparato medidor o se encuentra en desuso, se pagarán los derechos dentro de los primeros quince días siguientes al periodo que corresponda, conforme a las tarifas que se establezcan en las leyes de ingresos de cada municipio.
+B). Si no existe aparato medidor o se encuentra en desuso, se pagarán los derechos dentro de los primeros quince días siguientes al periodo que corresponda, conforme a las tarifas que se establezcan en las leyes de ingresos de cada municipio.
 
 Para consumo de agua en edificios de departamentos, vecindades y en cualquier tipo de conjunto urbano que tenga para su servicio una sola toma de agua sin medidor o que teniéndolo éste se encuentre en desuso y que cuenten con instalaciones hidráulicas para el servicio de agua potable para cada casa habitación, departamento o viviendas existentes, se pagará por cada una de ellas la tarifa por el periodo correspondiente, sin que en ningún caso el importe a pagar sea inferior a la cuota mínima que corresponda.
 
@@ -786,15 +786,15 @@ En los edificios con consumo mixto, con una sola toma de agua sin medidor, el pa
 
 *ADICIONADA, P.O. 10 DE DICIEMBRE DE 2011*
 
-Para uso no doméstico:
+II. Para uso no doméstico:
 
-Con medidor, por metro cúbico.
+A). Con medidor, por metro cúbico.
 
 En caso de que el medidor se encuentre descompuesto, el usuario pagará los derechos de suministro de agua potable de conformidad al promedio de consumos de los tres últimos periodos inmediatos anteriores en que estuvo funcionando el aparato.
 
 La cuota mínima a pagar en el periodo que corresponda no será menor a un consumo de 15 metros cúbicos.
 
-Si no existe aparato medidor o se encuentra en desuso, se pagarán los derechos dentro de los primeros quince días siguientes al periodo que corresponda de acuerdo con las tarifas que se establezcan en las leyes de ingresos de cada municipio, considerando el diámetro de la toma.
+B). Si no existe aparato medidor o se encuentra en desuso, se pagarán los derechos dentro de los primeros quince días siguientes al periodo que corresponda de acuerdo con las tarifas que se establezcan en las leyes de ingresos de cada municipio, considerando el diámetro de la toma.
 
 Para los efectos de estos derechos, se aplicará el 50 por ciento de la tarifa correspondiente, cuando se trate de núcleos de población de zonas rurales, que cuenten con sistemas locales de agua y que reporten una población menor a mil habitantes.
 
@@ -802,15 +802,15 @@ Los propietarios o poseedores de los predios, giros o establecimientos que se su
 
 *ADICIONADA, P.O. 10 DE DICIEMBRE DE 2011*
 
-Por la reparación del aparato medidor del consumo de agua, se pagarán los siguientes derechos:
+III. Por la reparación del aparato medidor del consumo de agua, se pagarán los siguientes derechos:
 
 *REFORMADO, P.O. 7 DE OCTUBRE DE 2022*
 
-Para uso doméstico: 4.4 veces el valor diario de la Unidad de Medida y Actualización vigente, y
+A). Para uso doméstico: 4.4 veces el valor diario de la Unidad de Medida y Actualización vigente, y
 
 *REFORMADO, P.O. 7 DE OCTUBRE DE 2022*
 
-Para uso no doméstico: 8.9 veces el valor diario de la Unidad de Medida y Actualización vigente.
+B). Para uso no doméstico: 8.9 veces el valor diario de la Unidad de Medida y Actualización vigente.
 
 No se pagarán los derechos previstos en esta fracción, durante el primer año, a partir de la instalación del aparato medidor, por una sola vez, salvo los casos en que dicho aparato haya sido deteriorado por causas imputables al usuario, en los que éste deberá cubrir el 100 por ciento del costo de la reparación del aparato.
 
@@ -862,11 +862,11 @@ El usuario tendrá un plazo de diez días a partir de la notificación de la ins
 
 Proceden las derivaciones de toma de agua para uso doméstico y no doméstico:
 
-Para que surtan predios ubicados en calles que carezcan del servicio público de agua potable;
+I. Para que surtan predios ubicados en calles que carezcan del servicio público de agua potable;
 
-Para los establecimientos que independientemente forman parte de un edificio, se surtan de la toma de éste, y
+II. Para los establecimientos que independientemente forman parte de un edificio, se surtan de la toma de éste, y
 
-Para viviendas que se ubiquen en el mismo predio del de la toma principal y no cuente con división de suelo.
+III. Para viviendas que se ubiquen en el mismo predio del de la toma principal y no cuente con división de suelo.
 
 *REFORMADO, P.O. 7 DE OCTUBRE DE 2022*
 
@@ -902,9 +902,9 @@ Los adquirentes de lotes no están obligados al pago de los derechos previstos e
 
 Por la recepción de los caudales de aguas residuales, de uso doméstico y no doméstico para su tratamiento, los ayuntamientos o sus organismos prestadores de servicios, cobrarán los siguientes derechos:
 
-Una cantidad equivalente al 51 por ciento del monto de los derechos por el suministro de agua potable, cuando el ayuntamiento o los organismos prestadores de los servicios proporcionen dicho servicio, y
+I. Una cantidad equivalente al 51 por ciento del monto de los derechos por el suministro de agua potable, cuando el ayuntamiento o los organismos prestadores de los servicios proporcionen dicho servicio, y
 
-Cuando los usuarios sujetos al pago de este derecho se abastezcan de agua potable mediante fuentes distintas a la red municipal, pagarán mensual o bimestralmente los derechos conforme a las tarifas que se establezcan en las leyes de ingresos de cada municipio.
+II. Cuando los usuarios sujetos al pago de este derecho se abastezcan de agua potable mediante fuentes distintas a la red municipal, pagarán mensual o bimestralmente los derechos conforme a las tarifas que se establezcan en las leyes de ingresos de cada municipio.
 
 El usuario sujeto al pago de este derecho deberá presentar la declaración o recibo oficial del pago de los consumos de agua potable a conformidad del ayuntamiento u organismo prestador del servicio. En el documento que se presente deberá consignarse la cantidad de metros cúbicos consumidos y el importe pagado por éstos.
 
@@ -928,9 +928,9 @@ En cuanto al tipo de desarrollo se estará a las definiciones establecidas en la
 
 Por el control para el establecimiento del sistema de agua potable y alcantarillado de conjuntos urbanos y lotificaciones para condominio, se pagarán derechos conforme a las tarifas que se establezcan en las leyes de ingresos de cada municipio.
 
-Agua potable, por metro cuadrado de área a desarrollar, y
+I. Agua potable, por metro cuadrado de área a desarrollar, y
 
-Alcantarillado por metro cuadrado de área a desarrollar.
+II. Alcantarillado por metro cuadrado de área a desarrollar.
 
 En cuanto a las lotificaciones para condominios de tipo vertical, horizontal y mixto, será aplicable la tipología prevista para los conjuntos urbanos establecida en las leyes de la materia.
 
@@ -960,15 +960,15 @@ Los productos que perciba el Municipio se regularán por los contratos o conveni
 
 Quedan comprendidos dentro de esta clasificación los ingresos que obtenga el Municipio por concepto de:
 
-Recargos y Multas.
+a) Recargos y Multas.
 
-Gastos de Ejecución
+b) Gastos de Ejecución
 
-Subsidios, donaciones, herencias y legados
+c) Subsidios, donaciones, herencias y legados
 
-Anticipos a indemnizaciones
+d) Anticipos a indemnizaciones
 
-Otros ingresos no especificados.
+e) Otros ingresos no especificados.
 
 ### Título SEXTO · DE LAS PARTICIPACIONES.
 
@@ -986,11 +986,11 @@ Son participaciones las cantidades sobre determinados impuestos u otros ingresos
 
 Se consideran ingresos extraordinarios:
 
-Los que con ese carácter y excepcionalmente decrete el congreso del Estado para el pago de obras o servicios accidentales.
+I. Los que con ese carácter y excepcionalmente decrete el congreso del Estado para el pago de obras o servicios accidentales.
 
-Los que procedan de préstamos, financiamientos y obligaciones que adquiere el Ayuntamiento para fines de interés público con autorización y aprobación del congreso del Estado, conforme a la Constitución política Local.
+II. Los que procedan de préstamos, financiamientos y obligaciones que adquiere el Ayuntamiento para fines de interés público con autorización y aprobación del congreso del Estado, conforme a la Constitución política Local.
 
-Aportaciones del Gobierno Federal o Estatal.
+III. Aportaciones del Gobierno Federal o Estatal.
 
 ### Título OCTAVO · DE LAS INFRACCIONES Y SANCIONES.
 
@@ -1022,7 +1022,7 @@ Dado En la Sala de Sesiones "Benito Juárez" del H. Congreso del Estado Libre y 
 
 DIP. PRESIDENTE.
 
-JAVIER CARRILLO CASAS.
+LIC. JAVIER CARRILLO CASAS.
 
 DIP. PRIMER SECRETARIO.
 

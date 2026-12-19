@@ -52,11 +52,11 @@ La ignorancia de la Ley, Reglamentos y demás disposiciones fiscales de observan
 
 Son sujetos de esta Ley, las personas físicas o jurídicas colectivas que habitual o accidentalmente llevan a cabo los actos previstos en esta Ley, en consecuencia:
 
-Nadie podrá ostentarse como Titular de Derechos irrevocables frente a los preceptos de esta Ley;
+I. Nadie podrá ostentarse como Titular de Derechos irrevocables frente a los preceptos de esta Ley;
 
-Ninguna autoridad podrá, si no existe precepto legal que la faculte para ello, eximir de la observancia de esta Ley, ni otorgar cancelaciones, quitar o dispensar de los créditos y demás obligaciones fiscales, ni celebrar transacciones o convenios que tengan por objeto esos créditos, ni desistirse de las acciones o medios de defensa interpuestos para protección de los intereses fiscales; y
+II. Ninguna autoridad podrá, si no existe precepto legal que la faculte para ello, eximir de la observancia de esta Ley, ni otorgar cancelaciones, quitar o dispensar de los créditos y demás obligaciones fiscales, ni celebrar transacciones o convenios que tengan por objeto esos créditos, ni desistirse de las acciones o medios de defensa interpuestos para protección de los intereses fiscales; y
 
-Las Autoridades Fiscales Municipales, ejercerán las facultades discrecionales que las Leyes les otorguen de la manera más adecuada para que se alcancen las finalidades de interés público que las mismas disposiciones legales propongan, con arreglo a los principios de igualdad y equidad, sin crear privilegios o discriminaciones.
+III. Las Autoridades Fiscales Municipales, ejercerán las facultades discrecionales que las Leyes les otorguen de la manera más adecuada para que se alcancen las finalidades de interés público que las mismas disposiciones legales propongan, con arreglo a los principios de igualdad y equidad, sin crear privilegios o discriminaciones.
 
 ##### Sección TERCERA · DEL DOMICILIO
 
@@ -64,29 +64,29 @@ Las Autoridades Fiscales Municipales, ejercerán las facultades discrecionales q
 
 Para los efectos fiscales de esta Ley, se consideran domicilios de los sujetos pasivos y responsables solidarios, los siguientes:
 
-Tratándose de personas físicas:
+I. Tratándose de personas físicas:
 
-La casa en que habiten.
+A) La casa en que habiten.
 
-El lugar en que realicen actividades o tengan bienes que den lugar a obligaciones fiscales.
+B) El lugar en que realicen actividades o tengan bienes que den lugar a obligaciones fiscales.
 
-A falta de domicilio, en los términos indicados en los incisos anteriores, el lugar en que se encuentren.
+C) A falta de domicilio, en los términos indicados en los incisos anteriores, el lugar en que se encuentren.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 19 DE DICIEMBRE DE 1998*
 
-Tratándose de personas jurídicas colectivas:
+II. Tratándose de personas jurídicas colectivas:
 
-El lugar en que esté establecida la administración del negocio.
+A) El lugar en que esté establecida la administración del negocio.
 
-En caso de tener varios establecimientos, el lugar en que se encuentre el principal establecimiento.
+B) En caso de tener varios establecimientos, el lugar en que se encuentre el principal establecimiento.
 
-El lugar en el que se hubiere realizado el hecho generador de la obligación fiscal.
+C) El lugar en el que se hubiere realizado el hecho generador de la obligación fiscal.
 
-Si se trata de sucursales o agencias de negociaciones extranjeras, el lugar donde se establezcan, pero si varias son filiales de una misma negociación, deberán señalar a una de ellas para que haga las veces de casa matriz, y de no hacerlo en un plazo de quince días a partir de la fecha en que presenten su aviso de iniciación de operaciones, será cualquiera de las sucursales; y
+III. Si se trata de sucursales o agencias de negociaciones extranjeras, el lugar donde se establezcan, pero si varias son filiales de una misma negociación, deberán señalar a una de ellas para que haga las veces de casa matriz, y de no hacerlo en un plazo de quince días a partir de la fecha en que presenten su aviso de iniciación de operaciones, será cualquiera de las sucursales; y
 
 *REFORMADA, P.O. 19 DE DICIEMBRE DE 1998*
 
-Tratándose de personas físicas o jurídicas colectivas, residentes fuera del Municipio que realicen actividades gravadas en éste, a través de representantes, se considerará como su domicilio el del representante.
+IV. Tratándose de personas físicas o jurídicas colectivas, residentes fuera del Municipio que realicen actividades gravadas en éste, a través de representantes, se considerará como su domicilio el del representante.
 
 ##### Sección CUARTA · DE LAS AUTORIDADES
 
@@ -94,31 +94,31 @@ Tratándose de personas físicas o jurídicas colectivas, residentes fuera del M
 
 Son Autoridades Fiscales Municipales:
 
-El Ayuntamiento o Concejo Municipal;
+I. El Ayuntamiento o Concejo Municipal;
 
-El Presidente o Concejo Municipal;
+II. El Presidente o Concejo Municipal;
 
-El Síndico de Hacienda;
+III. El Síndico de Hacienda;
 
-El Director de Finanzas o Tesorero Municipal;
+IV. El Director de Finanzas o Tesorero Municipal;
 
-Los Recaudadores Municipales; y
+V. Los Recaudadores Municipales; y
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 1995*
 
-El jefe del Departamento de Ejecución Fiscal.
+VI. El jefe del Departamento de Ejecución Fiscal.
 
 ###### Artículo 9.
 
 Quedan facultadas las autoridades municipales, para cerciorarse del cumplimiento de las obligaciones fiscales y determinar si es el caso, los créditos fiscales omitidos, para esos fines podrá:
 
-Ordenar la inspección de predios, establecimientos y otros lugares similares cualesquiera que sean, cuando lo estime necesario, para llevar a cabo la revisión de la documentación relacionada con las operaciones gravadas por la presente Ley;
+I. Ordenar la inspección de predios, establecimientos y otros lugares similares cualesquiera que sean, cuando lo estime necesario, para llevar a cabo la revisión de la documentación relacionada con las operaciones gravadas por la presente Ley;
 
-Solicitar a los sujetos pasivos, responsables solidarios o terceros, información relacionada con el cumplimiento de las obligaciones derivadas de las operaciones gravadas por la presente Ley;
+II. Solicitar a los sujetos pasivos, responsables solidarios o terceros, información relacionada con el cumplimiento de las obligaciones derivadas de las operaciones gravadas por la presente Ley;
 
-Imponer las sanciones administrativas que correspondan por infracciones a las leyes fiscales y hacer las denuncias procedentes ante el Ministerio Público en el caso de delitos cometidos en perjuicio de la Hacienda Municipal; y
+III. Imponer las sanciones administrativas que correspondan por infracciones a las leyes fiscales y hacer las denuncias procedentes ante el Ministerio Público en el caso de delitos cometidos en perjuicio de la Hacienda Municipal; y
 
-Aplicar el procedimiento administrativo de ejecución con arreglo a la Legislación Fiscal aplicable.
+IV. Aplicar el procedimiento administrativo de ejecución con arreglo a la Legislación Fiscal aplicable.
 
 ###### Artículo 10.
 
@@ -138,13 +138,13 @@ Los funcionarios y empleados fiscales, están obligados a guardar el secreto de 
 
 Es obligación del Síndico de Hacienda:
 
-Vigilar la actuación del Director de Finanzas o Tesorero Municipal, debiendo visitar la Dirección de Finanzas o Tesorería Municipal mensualmente;
+I. Vigilar la actuación del Director de Finanzas o Tesorero Municipal, debiendo visitar la Dirección de Finanzas o Tesorería Municipal mensualmente;
 
 *REFORMADA, P.O. 19 DE DICIEMBRE DE 1998*
 
-Supervisar que el Director de Finanzas o Tesorero Municipal, en representación del Ayuntamiento o Concejo Municipal, de cumplimiento a lo ordenado por los artículos 65, fracción VI, párrafos cuarto y quinto de la Constitución Política Local y 50, fracción VI de la Ley Orgánica de los Municipios del Estado de Tabasco; y
+II. Supervisar que el Director de Finanzas o Tesorero Municipal, en representación del Ayuntamiento o Concejo Municipal, de cumplimiento a lo ordenado por los artículos 65, fracción VI, párrafos cuarto y quinto de la Constitución Política Local y 50, fracción VI de la Ley Orgánica de los Municipios del Estado de Tabasco; y
 
-Los demás que señale la Ley Orgánica Municipal y disposiciones legales inherentes.
+III. Los demás que señale la Ley Orgánica Municipal y disposiciones legales inherentes.
 
 ###### Artículo 14.
 
@@ -158,39 +158,39 @@ Para ser Director de Finanzas o Tesorero Municipal se deberá cumplir lo dispues
 
 Son atribuciones y obligaciones de los Directores de Finanzas o Tesoreros Municipales:
 
-Cumplir y hacer cumplir las Leyes Fiscales;
+I. Cumplir y hacer cumplir las Leyes Fiscales;
 
-Verificar con toda diligencia la recaudación de los ingresos decretados por las Leyes;
+II. Verificar con toda diligencia la recaudación de los ingresos decretados por las Leyes;
 
-Expedir a los contribuyentes comprobantes autorizados de los pagos que se hagan a la Dirección de Finanzas o Tesorería Municipal;
+III. Expedir a los contribuyentes comprobantes autorizados de los pagos que se hagan a la Dirección de Finanzas o Tesorería Municipal;
 
-Efectuar los pagos que les sean ordenados por el Presidente o Concejo Municipal, previa orden escrita;
+IV. Efectuar los pagos que les sean ordenados por el Presidente o Concejo Municipal, previa orden escrita;
 
-Elaborar la cuenta comprobada del movimiento de caudales habidos en sus oficinas dentro de los primeros quince días hábiles del mes inmediato posterior;
+V. Elaborar la cuenta comprobada del movimiento de caudales habidos en sus oficinas dentro de los primeros quince días hábiles del mes inmediato posterior;
 
-Implementar las tarjetas y registros que sean necesarios para la recaudación y control de los contribuyentes;
+VI. Implementar las tarjetas y registros que sean necesarios para la recaudación y control de los contribuyentes;
 
-Cumplir oportunamente con las órdenes y demás instrucciones que le gire el Presidente o Concejo Municipal;
+VII. Cumplir oportunamente con las órdenes y demás instrucciones que le gire el Presidente o Concejo Municipal;
 
 *REFORMADA, P.O. 19 DE DICIEMBRE DE 1998*
 
-En representación del Ayuntamiento o Concejo Municipal, enviar mensualmente a la Contaduría Mayor de Hacienda, dentro de los quince días del mes siguiente que corresponda, los informes que acrediten las erogaciones y el avance de las metas propuestas en el Plan Municipal y en el Programa Operativo Anual. Asimismo, remitir trimestralmente a la mencionada Contaduría, dentro de los quince días siguientes del trimestre respectivo, la cuenta pública para su revisión y calificación trimestral.
+VIII. En representación del Ayuntamiento o Concejo Municipal, enviar mensualmente a la Contaduría Mayor de Hacienda, dentro de los quince días del mes siguiente que corresponda, los informes que acrediten las erogaciones y el avance de las metas propuestas en el Plan Municipal y en el Programa Operativo Anual. Asimismo, remitir trimestralmente a la mencionada Contaduría, dentro de los quince días siguientes del trimestre respectivo, la cuenta pública para su revisión y calificación trimestral.
 
 Al presentar el informe del primer mes del ejercicio, deberá adjuntarse el presupuesto de egresos aprobado para dicho ejercicio fiscal. Los ajustes presupuestales autorizados deberán presentarse en el informe mensual correspondiente;
 
-Desempeñar las comisiones que le confiera el Ayuntamiento o Concejo Municipal en asuntos de su competencia;
+IX. Desempeñar las comisiones que le confiera el Ayuntamiento o Concejo Municipal en asuntos de su competencia;
 
-Entregar mensualmente a las Oficinas Recaudadoras del Estado, una relación de los causantes que se hubieren dado de alta o baja en la oficina a su cargo;
+X. Entregar mensualmente a las Oficinas Recaudadoras del Estado, una relación de los causantes que se hubieren dado de alta o baja en la oficina a su cargo;
 
-Tramitar los expedientes de embargo, avalúos, expedición y fijación de convocatorias de remate y todas las demás diligencias relativas al procedimiento económico coactivo, cuidando de que éstas se practiquen dentro de los plazos legales;
+XI. Tramitar los expedientes de embargo, avalúos, expedición y fijación de convocatorias de remate y todas las demás diligencias relativas al procedimiento económico coactivo, cuidando de que éstas se practiquen dentro de los plazos legales;
 
-Activar el cobro de las contribuciones, procurando amortizar en lo posible aquellos tributos que han tomado el carácter de rezagos, procediendo en todo caso, contra los contribuyentes morosos con arreglo a la facultad económico coactiva;
+XII. Activar el cobro de las contribuciones, procurando amortizar en lo posible aquellos tributos que han tomado el carácter de rezagos, procediendo en todo caso, contra los contribuyentes morosos con arreglo a la facultad económico coactiva;
 
-Rendir los informes hacendatarios que les solicite la Contaduría Mayor de Hacienda, el Ayuntamiento o Concejo Municipal o el Presidente o Concejo Municipal o las Autoridades Fiscales y Administrativas del Estado en un plazo de diez días contados desde la fecha en que reciben la solicitud respectiva;
+XIII. Rendir los informes hacendatarios que les solicite la Contaduría Mayor de Hacienda, el Ayuntamiento o Concejo Municipal o el Presidente o Concejo Municipal o las Autoridades Fiscales y Administrativas del Estado en un plazo de diez días contados desde la fecha en que reciben la solicitud respectiva;
 
-Proponer al Ayuntamiento o Concejo Municipal, las modificaciones necesarias al Presupuesto de Egresos, para lograr la debida concordancia con los ingresos que se perciban; y
+XIV. Proponer al Ayuntamiento o Concejo Municipal, las modificaciones necesarias al Presupuesto de Egresos, para lograr la debida concordancia con los ingresos que se perciban; y
 
-Presentar mensualmente al Ayuntamiento o Concejo Municipal un informe de las cantidades que queden disponibles, en cada una de las partidas de gastos globales del Presupuesto de Egresos.
+XV. Presentar mensualmente al Ayuntamiento o Concejo Municipal un informe de las cantidades que queden disponibles, en cada una de las partidas de gastos globales del Presupuesto de Egresos.
 
 ###### Artículo 17.
 
@@ -200,29 +200,29 @@ Los Directores de Finanzas o Tesoreros Municipales están obligados a exigir a l
 
 Los Sub-Directores de Finanzas o Sub-Tesoreros Municipales, deberán llenar los requisitos que señala la Ley Orgánica Municipal del Estado de Tabasco para los Directores de Finanzas o Tesoreros Municipales, con excepción de las fianzas para caucionar su manejo, tendrán mancomunada responsabilidad con los Directores de Finanzas o Tesoreros Municipales y ejercerán las atribuciones y obligaciones siguientes:
 
-Suplir a los Directores de Finanzas o Tesoreros Municipales en sus ausencias;
+I. Suplir a los Directores de Finanzas o Tesoreros Municipales en sus ausencias;
 
-Ejercer la vigilancia de la oficina y auxiliar al Director de Finanzas o Tesorero Municipal en todas sus labores;
+II. Ejercer la vigilancia de la oficina y auxiliar al Director de Finanzas o Tesorero Municipal en todas sus labores;
 
-Llevar el control diario de la recaudación;
+III. Llevar el control diario de la recaudación;
 
-Expedir los comprobantes de cobro respectivos, los cuales expresarán claramente:
+IV. Expedir los comprobantes de cobro respectivos, los cuales expresarán claramente:
 
-El valor total que se hubiere enterado, con letra y número.
+A) El valor total que se hubiere enterado, con letra y número.
 
-El período correspondiente al cobro.
+B) El período correspondiente al cobro.
 
-El número de clave bajo la cual se efectúa el ingreso.
+C) El número de clave bajo la cual se efectúa el ingreso.
 
-La impresión de la caja registradora o en su defecto la firma y sello del cajero.
+D) La impresión de la caja registradora o en su defecto la firma y sello del cajero.
 
-Registrar en las tarjetas del contribuyente y en los controles de la oficina los cobros efectuados;
+V. Registrar en las tarjetas del contribuyente y en los controles de la oficina los cobros efectuados;
 
-Efectuar el corte diario de caja y entregar al Director de Finanzas o Tesorero Municipal los fondos recaudados;
+VI. Efectuar el corte diario de caja y entregar al Director de Finanzas o Tesorero Municipal los fondos recaudados;
 
-Integrar la documentación para la cuenta pública municipal; y
+VII. Integrar la documentación para la cuenta pública municipal; y
 
-Desempeñar las comisiones que le confiere el Director de Finanzas o Tesorero Municipal.
+VIII. Desempeñar las comisiones que le confiere el Director de Finanzas o Tesorero Municipal.
 
 #### Capítulo II · DE LOS CREDITOS FISCALES
 
@@ -346,13 +346,13 @@ Quien promueva a nombre de otro deberá acreditar que la representación le fué
 
 Las promociones que se formulen deberán reunir por lo menos los siguientes requisitos:
 
-Constar por escrito;
+I. Constar por escrito;
 
-Nombre, denominación o razón social y el domicilio fiscal manifestado;
+II. Nombre, denominación o razón social y el domicilio fiscal manifestado;
 
-Señalamiento de la autoridad a la que se dirige y el propósito de la promoción; y
+III. Señalamiento de la autoridad a la que se dirige y el propósito de la promoción; y
 
-En su caso, el domicilio para oír notificaciones y el nombre de la persona autorizada para recibirla.
+IV. En su caso, el domicilio para oír notificaciones y el nombre de la persona autorizada para recibirla.
 
 #### Capítulo IV · DE LAS NOTIFICACIONES
 
@@ -402,25 +402,25 @@ La tramitación del recurso de revocación establecido en esta Ley, se sujetará
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2012*
 
-Se interpondrá por escrito en el que señalará la resolución o acto que se impugna; los agravios que cause la resolución o acto impugnado; los hechos controvertidos de que se trate; y, las pruebas que se correlacionen con los hechos controvertidos de que se trate. Si dentro del trámite que haya dado origen a la resolución o acto recurrido, el interesado tuvo oportunidad razonable de rendir pruebas sólo se admitirán en el recurso las que hubiere allegado en tal oportunidad;
+I. Se interpondrá por escrito en el que señalará la resolución o acto que se impugna; los agravios que cause la resolución o acto impugnado; los hechos controvertidos de que se trate; y, las pruebas que se correlacionen con los hechos controvertidos de que se trate. Si dentro del trámite que haya dado origen a la resolución o acto recurrido, el interesado tuvo oportunidad razonable de rendir pruebas sólo se admitirán en el recurso las que hubiere allegado en tal oportunidad;
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2012*
 
-El escrito será presentado ante la Dirección de Finanzas competente, en razón de la circunscripción territorial donde se llevó a cabo el acto de molestia o la determinación de la resolución definitiva, o ante la que emitió o ejecutó el acto impugnado, dentro de los diez días hábiles siguientes a la fecha en que surta efecto la notificación del acto que se impugna; si el recurrente tiene su domicilio en población distinta del lugar en que reside la autoridad citada, podrá enviar su escrito dentro del mismo término, por correo certificado con acuse de recibo o bien presentarlo ante la autoridad que le haya notificado la resolución. En el primero de los casos referidos, se tendrá como fecha de presentación del escrito respectivo, la del día en que se haga la entrega en la oficina del correo;
+II. El escrito será presentado ante la Dirección de Finanzas competente, en razón de la circunscripción territorial donde se llevó a cabo el acto de molestia o la determinación de la resolución definitiva, o ante la que emitió o ejecutó el acto impugnado, dentro de los diez días hábiles siguientes a la fecha en que surta efecto la notificación del acto que se impugna; si el recurrente tiene su domicilio en población distinta del lugar en que reside la autoridad citada, podrá enviar su escrito dentro del mismo término, por correo certificado con acuse de recibo o bien presentarlo ante la autoridad que le haya notificado la resolución. En el primero de los casos referidos, se tendrá como fecha de presentación del escrito respectivo, la del día en que se haga la entrega en la oficina del correo;
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2012*
 
-La Dirección de Finanzas, proveerá desde luego el desahogo de las pruebas ofrecidas; para tal efecto, señalará un término de quince días hábiles dentro del cual los interesados deberán exhibir todos los documentos que hubieren ofrecido; asimismo, deberán presentar a sus peritos y testigos. Si por la naturaleza de las pruebas ofrecidas o porque su desahogo depende de terceros, la autoridad considera insuficiente el plazo de quince días, podrá ampliarse el término hasta por quince días hábiles más;
+III. La Dirección de Finanzas, proveerá desde luego el desahogo de las pruebas ofrecidas; para tal efecto, señalará un término de quince días hábiles dentro del cual los interesados deberán exhibir todos los documentos que hubieren ofrecido; asimismo, deberán presentar a sus peritos y testigos. Si por la naturaleza de las pruebas ofrecidas o porque su desahogo depende de terceros, la autoridad considera insuficiente el plazo de quince días, podrá ampliarse el término hasta por quince días hábiles más;
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2012*
 
-Para la resolución del recurso, la autoridad fiscal o el recurrente podrán pedir que se rindan los informes que estimen pertinentes por parte de quienes hayan intervenido en la formulación de la resolución o acto reclamado;
+IV. Para la resolución del recurso, la autoridad fiscal o el recurrente podrán pedir que se rindan los informes que estimen pertinentes por parte de quienes hayan intervenido en la formulación de la resolución o acto reclamado;
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2012*
 
-Rendidas las pruebas y recibidos, en su caso, los informes, se dictará resolución dentro de un plazo que no excederá de treinta días hábiles.
+V. Rendidas las pruebas y recibidos, en su caso, los informes, se dictará resolución dentro de un plazo que no excederá de treinta días hábiles.
 
-(DEROGADA, P.O. 22 DE DICIEMBRE DE 2012)
+VI. (DEROGADA, P.O. 22 DE DICIEMBRE DE 2012)
 
 ###### Artículo 51.
 
@@ -428,9 +428,9 @@ Rendidas las pruebas y recibidos, en su caso, los informes, se dictará resoluci
 
 Al escrito, por medio del cual se interponga el recurso de revocación, aunado a los requisitos y formalidades previstas en las fracciones I y II del artículo anterior, el recurrente deberá adjuntar:
 
-Testimonio público o carta poder firmada ante dos testigos y ratificadas las firmas del otorgante y testigos ante la autoridad fiscal o fedatario público; que acredite su personalidad cuando actúe a nombre de otro o de una persona jurídica colectiva; asimismo deberá acompañar copia de la identificación del contribuyente o representante legal, previo cotejo con su original.
+I. Testimonio público o carta poder firmada ante dos testigos y ratificadas las firmas del otorgante y testigos ante la autoridad fiscal o fedatario público; que acredite su personalidad cuando actúe a nombre de otro o de una persona jurídica colectiva; asimismo deberá acompañar copia de la identificación del contribuyente o representante legal, previo cotejo con su original.
 
-Documento en que conste el acto impugnado, salvo que el promovente declare bajo protesta de decir verdad que no recibió constancia o que la notificación se haya efectuado por correo certificado con acuse de recibo. Si la notificación fue por edictos, deberá señalar la fecha de la última publicación del Periódico Oficial del Estado.
+II. Documento en que conste el acto impugnado, salvo que el promovente declare bajo protesta de decir verdad que no recibió constancia o que la notificación se haya efectuado por correo certificado con acuse de recibo. Si la notificación fue por edictos, deberá señalar la fecha de la última publicación del Periódico Oficial del Estado.
 
 ###### Artículo 52.
 
@@ -438,21 +438,21 @@ Documento en que conste el acto impugnado, salvo que el promovente declare bajo 
 
 El recurso de revocación procederá contra:
 
-Las resoluciones definitivas dictadas por las autoridades fiscales municipales que:
+I. Las resoluciones definitivas dictadas por las autoridades fiscales municipales que:
 
-Determinen contribuciones, accesorios o aprovechamientos.
+a. Determinen contribuciones, accesorios o aprovechamientos.
 
-Nieguen la devolución de cantidades que procedan conforme a la Ley.
+b. Nieguen la devolución de cantidades que procedan conforme a la Ley.
 
-Se deriven de una consulta a la autoridad fiscal o de una solicitud de condonación en términos del Código Adjetivo Municipal o, en suplencia, del Código Fiscal del Estado de Tabasco.
+c. Se deriven de una consulta a la autoridad fiscal o de una solicitud de condonación en términos del Código Adjetivo Municipal o, en suplencia, del Código Fiscal del Estado de Tabasco.
 
-Los actos de autoridades fiscales municipales que:
+II. Los actos de autoridades fiscales municipales que:
 
-Exijan el pago de créditos fiscales, cuando se alegue que éstos se han extinguido o que su monto real es inferior al exigido, siempre que el cobro en exceso sea imputable a la autoridad ejecutora o se refiera a recargos o gastos de ejecución.
+a. Exijan el pago de créditos fiscales, cuando se alegue que éstos se han extinguido o que su monto real es inferior al exigido, siempre que el cobro en exceso sea imputable a la autoridad ejecutora o se refiera a recargos o gastos de ejecución.
 
-Se dicten en el procedimiento administrativo de ejecución, siempre que este no se ajuste a Ley.
+b. Se dicten en el procedimiento administrativo de ejecución, siempre que este no se ajuste a Ley.
 
-Afecten el interés jurídico de terceros, siempre que estos afirmen ser propietario de los bienes o negociaciones, o titular de los derechos embargados, y el recurso o medio de impugnación lo haga valer antes de que se finque el remate, se enajenen fuera de remate o se adjudiquen los bienes a favor del fisco municipal. El tercero que sostenga tener derecho a que los créditos a su favor se cubran preferentemente a los fiscales municipales, lo deberá hacer valer en cualquier tiempo y hasta antes de que se haya aplicado el producto del remate.
+c. Afecten el interés jurídico de terceros, siempre que estos afirmen ser propietario de los bienes o negociaciones, o titular de los derechos embargados, y el recurso o medio de impugnación lo haga valer antes de que se finque el remate, se enajenen fuera de remate o se adjudiquen los bienes a favor del fisco municipal. El tercero que sostenga tener derecho a que los créditos a su favor se cubran preferentemente a los fiscales municipales, lo deberá hacer valer en cualquier tiempo y hasta antes de que se haya aplicado el producto del remate.
 
 ###### Artículo 53.
 
@@ -558,23 +558,23 @@ Son ingresos ordinarios los que en forma normal y permanente se autorizan para c
 
 Los Ingresos Ordinarios tienen la siguiente clasificación legal:
 
-Impuestos;
+I. Impuestos;
 
-Derechos;
+II. Derechos;
 
-Productos;
-
-*REFORMADA, P.O. 13 DE DICIEMBRE DE 2008*
-
-Aprovechamientos;
+III. Productos;
 
 *REFORMADA, P.O. 13 DE DICIEMBRE DE 2008*
 
-Participaciones; y
+IV. Aprovechamientos;
+
+*REFORMADA, P.O. 13 DE DICIEMBRE DE 2008*
+
+V. Participaciones; y
 
 *ADICIONADA, P.O. 13 DE DICIEMBRE DE 2008*
 
-Aportaciones federales que corresponden a los Municipios
+VI. Aportaciones federales que corresponden a los Municipios
 
 ###### Artículo 73.
 
@@ -614,11 +614,11 @@ Para los efectos de esta Ley se considera:
 
 *REFORMADA, P.O. 5 DE JULIO DE 2017*
 
-Vivienda de interés social: aquélla cuyo valor al término de su edificación no exceda del monto que resulte de multiplicar por trescientos, el valor diario de la Unidad de Medida y Actualización, elevado a treinta días.
+I. Vivienda de interés social: aquélla cuyo valor al término de su edificación no exceda del monto que resulte de multiplicar por trescientos, el valor diario de la Unidad de Medida y Actualización, elevado a treinta días.
 
 *REFORMADA, P.O. 5 DE JULIO DE 2017*
 
-Vivienda popular: aquélla cuyo valor al término de su edificación no exceda del monto que resulte de multiplicar por trescientos cincuenta, el valor diario de la Unidad de Medida y Actualización, elevado a treinta días.
+II. Vivienda popular: aquélla cuyo valor al término de su edificación no exceda del monto que resulte de multiplicar por trescientos cincuenta, el valor diario de la Unidad de Medida y Actualización, elevado a treinta días.
 
 ###### Artículo 79.
 
@@ -672,49 +672,49 @@ Son objeto de este impuesto los predios clasificados en la Ley de Catastro del E
 
 Son sujetos de este impuesto:
 
-Por responsabilidad directa:
+I. Por responsabilidad directa:
 
-Los propietarios de predios urbanos y rústicos y de las construcciones permanentes sobre ellos edificadas.
+A) Los propietarios de predios urbanos y rústicos y de las construcciones permanentes sobre ellos edificadas.
 
-Los fideicomitentes mientras no transmitan la propiedad.
+B) Los fideicomitentes mientras no transmitan la propiedad.
 
-Los poseedores, por cualquier título, de predios urbanos y rústicos.
+C) Los poseedores, por cualquier título, de predios urbanos y rústicos.
 
-Los propietarios o poseedores de justo título de bienes de dominio privado y de organismos descentralizados de la Federación, el Estados y los municipios.
+D) Los propietarios o poseedores de justo título de bienes de dominio privado y de organismos descentralizados de la Federación, el Estados y los municipios.
 
-Los poseedores o arrendatarios de terrenos nacionales en los términos de la Ley de Terrenos Baldíos, Nacionales y Demasías.
+E) Los poseedores o arrendatarios de terrenos nacionales en los términos de la Ley de Terrenos Baldíos, Nacionales y Demasías.
 
-Por responsabilidad solidaria:
+II. Por responsabilidad solidaria:
 
-Los copropietarios.
+A) Los copropietarios.
 
-Los coposeedores.
+B) Los coposeedores.
 
-Los fideicomisarios que estén en posesión del predio objeto del fideicomiso.
+C) Los fideicomisarios que estén en posesión del predio objeto del fideicomiso.
 
-El acreedor hipotecario y las instituciones fiduciarias.
+D) El acreedor hipotecario y las instituciones fiduciarias.
 
-Los núcleos de población que de hecho o por derecho posean predios.
+E) Los núcleos de población que de hecho o por derecho posean predios.
 
-Los propietarios de los predios cuando hayan otorgado su posesión en virtud de un contrato de promesa de venta, de compraventa con reserva de dominio y otro por el cual no se transmite el dominio.
+F) Los propietarios de los predios cuando hayan otorgado su posesión en virtud de un contrato de promesa de venta, de compraventa con reserva de dominio y otro por el cual no se transmite el dominio.
 
-Los fraccionadores cuando no transmitan el dominio.
+G) Los fraccionadores cuando no transmitan el dominio.
 
-Las empresas o sociedades de crédito que refaccionen o hagan liquidaciones con deducción de gravámenes.
+H) Las empresas o sociedades de crédito que refaccionen o hagan liquidaciones con deducción de gravámenes.
 
-Los representantes legales de sociedades, asociaciones, comunidades y particulares.
+I) Los representantes legales de sociedades, asociaciones, comunidades y particulares.
 
-Los albaceas de la sucesión.
+J) Los albaceas de la sucesión.
 
-Por responsabilidad sustituta:
+III. Por responsabilidad sustituta:
 
-Los servidores públicos fiscales municipales que dolosamente alteren los datos que sirven de base para el cobro correcto del Impuesto Predial.
+A) Los servidores públicos fiscales municipales que dolosamente alteren los datos que sirven de base para el cobro correcto del Impuesto Predial.
 
-Los notarios públicos cuando no se cercioren con el original del comprobante de pago o certificación expedida por la Dirección de Finanzas o Tesorería Municipal que los predios objeto de la escritura, están al corriente en el pago del Impuesto Predial.
+B) Los notarios públicos cuando no se cercioren con el original del comprobante de pago o certificación expedida por la Dirección de Finanzas o Tesorería Municipal que los predios objeto de la escritura, están al corriente en el pago del Impuesto Predial.
 
-Los usufructuarios o detentadores del predio.
+C) Los usufructuarios o detentadores del predio.
 
-Los funcionarios y empleados de las Direcciones de Finanzas o Tesorerías Municipales del Estado que indebidamente expidan certificados a quienes no se encuentren al corriente de los pagos del Impuesto Predial.
+D) Los funcionarios y empleados de las Direcciones de Finanzas o Tesorerías Municipales del Estado que indebidamente expidan certificados a quienes no se encuentren al corriente de los pagos del Impuesto Predial.
 
 ###### Artículo 89.
 
@@ -816,17 +816,17 @@ Los avalúos definitivos tendrán una vigencia de un año. En caso de revaluaci�
 
 En los casos de predios cuya existencia nunca se haya hecho de conocimiento de las autoridades catastrales o fiscales, en los términos de la Ley de Catastro, o de esta Ley, por causas imputables a los sujetos del impuesto, se procederá en la forma siguiente:
 
-Cuando sean manifestados en forma espontánea, dentro de los seis primeros meses de la vigencia de esta Ley, se hará el cobro del impuesto que corresponda al valor catastral que se fije, sin causar sanción alguna.
+I. Cuando sean manifestados en forma espontánea, dentro de los seis primeros meses de la vigencia de esta Ley, se hará el cobro del impuesto que corresponda al valor catastral que se fije, sin causar sanción alguna.
 
-Transcurrido el plazo de la Fracción anterior, cuando la existencia de tales predios sea descubierta y denunciada por alguna autoridad, se hará el cobro de recargos, y una multa adicional equivalente al monto del impuesto anual determinado en la fecha de la manifestación.
+II. Transcurrido el plazo de la Fracción anterior, cuando la existencia de tales predios sea descubierta y denunciada por alguna autoridad, se hará el cobro de recargos, y una multa adicional equivalente al monto del impuesto anual determinado en la fecha de la manifestación.
 
 ###### Artículo 102.
 
 Tratándose de construcciones permanentes en predios urbanos catastrados cuya existencia no se haya hecho del conocimiento de las autoridades catastrales, en los términos de la Ley de Catastro, o de las autoridades fiscales, en los términos de esta Ley, para los efectos fiscales correspondientes, por causas imputables a los sujetos del impuesto, se procederá en la forma siguiente:
 
-Cuando sean manifestados en forma espontánea dentro de los seis primeros meses de la vigencia de esta Ley, y se pudiera fijar con precisión la fecha desde la cual se omitió manifestar dichas construcciones, se hará el cobro del impuesto que corresponda al valor catastral que se le fije, sin causar sanción alguna.
+I. Cuando sean manifestados en forma espontánea dentro de los seis primeros meses de la vigencia de esta Ley, y se pudiera fijar con precisión la fecha desde la cual se omitió manifestar dichas construcciones, se hará el cobro del impuesto que corresponda al valor catastral que se le fije, sin causar sanción alguna.
 
-Transcurrido el plazo de la fracción anterior cuando la existencia de tales construcciones sea descubierta y denunciada por alguna autoridad, se hará el cobro del impuesto, que se fije al predio edificado a partir del semestre en el que se presentó la manifestación.
+II. Transcurrido el plazo de la fracción anterior cuando la existencia de tales construcciones sea descubierta y denunciada por alguna autoridad, se hará el cobro del impuesto, que se fije al predio edificado a partir del semestre en el que se presentó la manifestación.
 
 ###### Artículo 103.
 
@@ -850,37 +850,37 @@ Los beneficiarios de las exenciones deberán manifestar a la Dirección de Finan
 
 Los contribuyentes de este impuesto están obligados a:
 
-Manifestar a las autoridades fiscales cada una de sus propiedades o posesiones de predios urbanos y rústicos;
+I. Manifestar a las autoridades fiscales cada una de sus propiedades o posesiones de predios urbanos y rústicos;
 
-Manifestar la división de un predio por él o los adquirentes;
+II. Manifestar la división de un predio por él o los adquirentes;
 
-Manifestar la fusión de dos o más predios que deberá ser hecha por el adquirente;
+III. Manifestar la fusión de dos o más predios que deberá ser hecha por el adquirente;
 
-Manifestar la terminación de nuevas construcciones y de ampliaciones y modificaciones a las construcciones, así como el valor de las mismas;
+IV. Manifestar la terminación de nuevas construcciones y de ampliaciones y modificaciones a las construcciones, así como el valor de las mismas;
 
-Dar aviso cuando hubiere demolición total o parcial del inmueble;
+V. Dar aviso cuando hubiere demolición total o parcial del inmueble;
 
-Cubrir el impuesto en la Dirección de Finanzas o Tesorería Municipal que corresponda; y
+VI. Cubrir el impuesto en la Dirección de Finanzas o Tesorería Municipal que corresponda; y
 
-Señalar a la Dirección de Finanzas o Tesorería Municipal un domicilio para oír y recibir notificaciones, así como manifestar los cambios que del mismo se hicieren dentro de los quince días a aquél en que lo efectúen. Si no lo hicieren, se tendrá como domicilio para todos los efectos el que hubiere señalado, o, en su defecto el del predio mismo.
+VII. Señalar a la Dirección de Finanzas o Tesorería Municipal un domicilio para oír y recibir notificaciones, así como manifestar los cambios que del mismo se hicieren dentro de los quince días a aquél en que lo efectúen. Si no lo hicieren, se tendrá como domicilio para todos los efectos el que hubiere señalado, o, en su defecto el del predio mismo.
 
 ###### Artículo 106.
 
 Son obligaciones de terceros:
 
-Las autoridades judiciales y administrativas del Estado y de (sic) las de los municipios, que tengan conocimiento de alguna infracción al Impuesto Predial lo harán saber de inmediato a las autoridades fiscales del Municipio correspondiente;
+I. Las autoridades judiciales y administrativas del Estado y de (sic) las de los municipios, que tengan conocimiento de alguna infracción al Impuesto Predial lo harán saber de inmediato a las autoridades fiscales del Municipio correspondiente;
 
-Los notarios públicos y los particulares, tratándose de documentos privados, no podrán autorizar escrituras cuyo objeto sean predios ubicados en los municipios del Estado mientras no comprueben con el original del comprobante de pago, o certificación expedida por la Dirección de Finanzas o Tesorería Municipal correspondiente, que los predios en cuestión están al corriente en el pago del Impuesto Predial;
+II. Los notarios públicos y los particulares, tratándose de documentos privados, no podrán autorizar escrituras cuyo objeto sean predios ubicados en los municipios del Estado mientras no comprueben con el original del comprobante de pago, o certificación expedida por la Dirección de Finanzas o Tesorería Municipal correspondiente, que los predios en cuestión están al corriente en el pago del Impuesto Predial;
 
-Los notarios públicos deberán manifestar a la Dirección de Finanzas o Tesorería Municipal los actos de compraventa de bienes inmuebles;
+III. Los notarios públicos deberán manifestar a la Dirección de Finanzas o Tesorería Municipal los actos de compraventa de bienes inmuebles;
 
-El Director del Registro Público de la Propiedad y del Comercio no podrá inscribir ninguna escritura pública o privada sin comprobar que el Impuesto Predial correspondiente ha sido pagado en su totalidad, que existe una prórroga legalmente concedida o que, por disposición de esta Ley, los otorgantes están exentos del Impuesto Predial;
+IV. El Director del Registro Público de la Propiedad y del Comercio no podrá inscribir ninguna escritura pública o privada sin comprobar que el Impuesto Predial correspondiente ha sido pagado en su totalidad, que existe una prórroga legalmente concedida o que, por disposición de esta Ley, los otorgantes están exentos del Impuesto Predial;
 
-Los beneficiados de las exenciones a que se refiere el Artículo 104 de esta Ley, deberán manifestar cualquier modificación de las circunstancias que hubieren fundado las mismas;
+V. Los beneficiados de las exenciones a que se refiere el Artículo 104 de esta Ley, deberán manifestar cualquier modificación de las circunstancias que hubieren fundado las mismas;
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 19 DE DICIEMBRE DE 1998*
 
-Las autoridades federales, estatales y municipales que realicen obras públicas, tienen la obligación de comunicar a la Dirección de Finanzas o Tesorería Municipal y ésta a la Secretaría de Planeación y Finanzas, las fechas de terminación de construcciones o ampliaciones de obras y servicios.
+VI. Las autoridades federales, estatales y municipales que realicen obras públicas, tienen la obligación de comunicar a la Dirección de Finanzas o Tesorería Municipal y ésta a la Secretaría de Planeación y Finanzas, las fechas de terminación de construcciones o ampliaciones de obras y servicios.
 
 Las comunicaciones a que se refieren las Fracciones II a la VI de este artículo, se harán por escrito dentro de los 15 días naturales siguientes a la fecha en que reciban las manifestaciones de terminación o ampliaciones que se presenten.
 
@@ -900,31 +900,31 @@ Están obligados al pago del Impuesto sobre Traslación de Dominio de Bienes Inm
 
 Para el efecto de este artículo, se entiende por adquisición la que se derive de:
 
-Todo acto por el que se transmita la propiedad incluyendo la donación y el remate, aportación a toda clase de asociaciones o sociedad, excepto de las que se realicen al constituir la copropiedad o la sociedad conyugal, siempre que sean inmuebles propiedad de los copropietarios o cónyuges;
+I. Todo acto por el que se transmita la propiedad incluyendo la donación y el remate, aportación a toda clase de asociaciones o sociedad, excepto de las que se realicen al constituir la copropiedad o la sociedad conyugal, siempre que sean inmuebles propiedad de los copropietarios o cónyuges;
 
-La compraventa en la que el vendedor se reserve la propiedad, aún cuando la transferencia de ésta opere con posterioridad;
+II. La compraventa en la que el vendedor se reserve la propiedad, aún cuando la transferencia de ésta opere con posterioridad;
 
-La promesa de adquirir, cuando se pacte ante el futuro comprador entrará en posesión de los bienes o que el futuro vendedor recibirá el precio de la venta o parte de él, antes de que se celebre el contrato prometido;
+III. La promesa de adquirir, cuando se pacte ante el futuro comprador entrará en posesión de los bienes o que el futuro vendedor recibirá el precio de la venta o parte de él, antes de que se celebre el contrato prometido;
 
-La cesión de derechos del comprador o del futuro comprador en los casos de las Fracciones II y III que anteceden, respectivamente;
+IV. La cesión de derechos del comprador o del futuro comprador en los casos de las Fracciones II y III que anteceden, respectivamente;
 
-Fusión de sociedades;
+V. Fusión de sociedades;
 
-La dación en pago y la liquidación, la reducción de capital, pago en especie de remanentes, utilidades o dividendos de asociaciones o sociedades civiles o mercantiles;
+VI. La dación en pago y la liquidación, la reducción de capital, pago en especie de remanentes, utilidades o dividendos de asociaciones o sociedades civiles o mercantiles;
 
-Constitución de usufructo, transmisión de éste o de la nuda propiedad, así como la extinción del usufructo temporal;
+VII. Constitución de usufructo, transmisión de éste o de la nuda propiedad, así como la extinción del usufructo temporal;
 
 *REFORMADA, P.O. 19 DE DICIEMBRE DE 1998*
 
-Usucapión;
+VIII. Usucapión;
 
-La cesión de derechos del heredero o legatario cuando entre los bienes de la sucesión haya inmuebles, en la parte relativa y en proporción a éstos. Así como en las sesiones que se efectúen entre copropietarios;
+IX. La cesión de derechos del heredero o legatario cuando entre los bienes de la sucesión haya inmuebles, en la parte relativa y en proporción a éstos. Así como en las sesiones que se efectúen entre copropietarios;
 
-Enajenación a través de Fideicomiso en los términos del Código Fiscal de la Federación;
+X. Enajenación a través de Fideicomiso en los términos del Código Fiscal de la Federación;
 
-En las permutas se considerará que se efectúan dos adquisiciones; y
+XI. En las permutas se considerará que se efectúan dos adquisiciones; y
 
-La división de la copropiedad y la disolución de la sociedad conyugal por la parte que se adquiera en demasía del por ciento que le correspondía al copropietario o cónyuge.
+XII. La división de la copropiedad y la disolución de la sociedad conyugal por la parte que se adquiera en demasía del por ciento que le correspondía al copropietario o cónyuge.
 
 ##### Sección SEGUNDA · EXENCIONES
 
@@ -932,11 +932,11 @@ La división de la copropiedad y la disolución de la sociedad conyugal por la p
 
 No se pagará el Impuesto de Traslación de Dominio de Bienes Inmuebles, en los siguientes casos:
 
-Están exentos del pago de este impuesto los bienes inmuebles del Estado y de los municipios. Los de dominio público de la Federación, siempre que estén debidamente registrados ante el Registro Nacional de la Propiedad Federal;
+I. Están exentos del pago de este impuesto los bienes inmuebles del Estado y de los municipios. Los de dominio público de la Federación, siempre que estén debidamente registrados ante el Registro Nacional de la Propiedad Federal;
 
-En las adquisiciones que realicen los partidos políticos nacionales, siempre y cuando dichos inmuebles sean para su propio uso; y
+II. En las adquisiciones que realicen los partidos políticos nacionales, siempre y cuando dichos inmuebles sean para su propio uso; y
 
-En las adquisiciones que realicen los Estados Extranjeros en caso de reciprocidad.
+III. En las adquisiciones que realicen los Estados Extranjeros en caso de reciprocidad.
 
 ##### Sección TERCERA · BASE Y TASA
 
@@ -946,13 +946,13 @@ En las adquisiciones que realicen los Estados Extranjeros en caso de reciprocida
 
 La base gravable será:
 
-El precio o valor del inmueble señalado en el acto traslativo de dominio y sus accesorios independientemente del nombre con que se designe;
+I. El precio o valor del inmueble señalado en el acto traslativo de dominio y sus accesorios independientemente del nombre con que se designe;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2013*
 
-El valor del inmueble determinado mediante el avalúo que practique perito valuador autorizado por la Comisión del Registro Estatal de Valuadores;
+II. El valor del inmueble determinado mediante el avalúo que practique perito valuador autorizado por la Comisión del Registro Estatal de Valuadores;
 
-El Valor Catastral.
+III. El Valor Catastral.
 
 *REFORMADO, P.O. 5 DE JULIO DE 2017*
 
@@ -994,15 +994,15 @@ Para efectuar la reducción a que se refiere el Artículo 110, se aplicará el v
 
 La reducción que se señala en el párrafo que antecede, se realizará conforme a lo siguiente:
 
-Se considerarán como un solo inmueble los bienes que sean o resulten colindantes adquiridos por la misma persona en un período de 24 meses. De la suma de los precios o valores de los predios únicamente se tendrá derecho a hacer una sola vez la reducción, la que se calculará al momento en que se realice la primera adquisición. El adquirente deberá manifestar, bajo protesta de decir verdad, al fedatario ante quien se formalice toda adquisición, si el predio objeto de la operación colinda con otro que hubiere adquirido con anterioridad para que se ajuste al monto de la reducción, y pagará en su caso las diferencias de impuestos que corresponda. Lo dispuesto en esta Fracción no es aplicable a las adquisiciones por causa de muerte;
+I. Se considerarán como un solo inmueble los bienes que sean o resulten colindantes adquiridos por la misma persona en un período de 24 meses. De la suma de los precios o valores de los predios únicamente se tendrá derecho a hacer una sola vez la reducción, la que se calculará al momento en que se realice la primera adquisición. El adquirente deberá manifestar, bajo protesta de decir verdad, al fedatario ante quien se formalice toda adquisición, si el predio objeto de la operación colinda con otro que hubiere adquirido con anterioridad para que se ajuste al monto de la reducción, y pagará en su caso las diferencias de impuestos que corresponda. Lo dispuesto en esta Fracción no es aplicable a las adquisiciones por causa de muerte;
 
-Cuando se adquiera parte de la propiedad o de los derechos de un inmueble a que se refiere el Artículo 108 de esta sección, la reducción se hará en la proporción que corresponda a dicha parte;
+II. Cuando se adquiera parte de la propiedad o de los derechos de un inmueble a que se refiere el Artículo 108 de esta sección, la reducción se hará en la proporción que corresponda a dicha parte;
 
-Tratándose de usufructo o de la nuda propiedad, únicamente se tendrá derecho al 50% de la reducción por cada uno de ellos;
+III. Tratándose de usufructo o de la nuda propiedad, únicamente se tendrá derecho al 50% de la reducción por cada uno de ellos;
 
-No se considerarán departamentos habitacionales los que, por sus características originales, se destinen a servicios domésticos, portería o guarda vehículos aún cuando se utilicen para otros fines; y
+IV. No se considerarán departamentos habitacionales los que, por sus características originales, se destinen a servicios domésticos, portería o guarda vehículos aún cuando se utilicen para otros fines; y
 
-Cuando del inmueble formen parte departamentos habitacionales; la reducción se hará por cada uno de ellos. Lo dispuesto en este párrafo no es aplicable a hoteles.
+V. Cuando del inmueble formen parte departamentos habitacionales; la reducción se hará por cada uno de ellos. Lo dispuesto en este párrafo no es aplicable a hoteles.
 
 ##### Sección CUARTA · PAGO DEL IMPUESTO
 
@@ -1010,15 +1010,15 @@ Cuando del inmueble formen parte departamentos habitacionales; la reducción se 
 
 El pago del impuesto deberá hacer (sic) dentro del mes siguiente a aquél en que se realice cualquiera de los supuestos que a continuación se señalan:
 
-Cuando se constituya o adquiera el usufructo o la nuda propiedad. En el caso de usufructo temporal, cuando se extinga;
+I. Cuando se constituya o adquiera el usufructo o la nuda propiedad. En el caso de usufructo temporal, cuando se extinga;
 
-A la adjudicación de los bienes de la sucesión o a los tres años de la muerte del autor de la misma si transcurrido dicho plazo no se hubiera llevado a cabo la adjudicación, así como al cederse los derechos hereditarios o al enajenarse bienes de la sucesión. En estos dos últimos casos, el impuesto correspondiente, se causará en el momento en que se realice la cesión o la enajenación, independientemente del que se cause por el cesionario o por el adquirente;
+II. A la adjudicación de los bienes de la sucesión o a los tres años de la muerte del autor de la misma si transcurrido dicho plazo no se hubiera llevado a cabo la adjudicación, así como al cederse los derechos hereditarios o al enajenarse bienes de la sucesión. En estos dos últimos casos, el impuesto correspondiente, se causará en el momento en que se realice la cesión o la enajenación, independientemente del que se cause por el cesionario o por el adquirente;
 
-Tratándose de adquisiciones afectadas a través de fideicomisos, cuando se realicen los supuestos de enajenación en los términos del Código Fiscal de la Federación;
+III. Tratándose de adquisiciones afectadas a través de fideicomisos, cuando se realicen los supuestos de enajenación en los términos del Código Fiscal de la Federación;
 
-Al protocolizar o inscribirse el reconocimiento judicial de la prescripción positiva; y
+IV. Al protocolizar o inscribirse el reconocimiento judicial de la prescripción positiva; y
 
-En los casos no previstos en las Fracciones anteriores, cuando los actos de que se trate se eleven a escritura pública o se inscriban en el Registro Público para poder surtir efectos ante terceros en los términos del Derecho Común, y si no están sujetos a esta formalidad al adquirirse el dominio conforme las Leyes.
+V. En los casos no previstos en las Fracciones anteriores, cuando los actos de que se trate se eleven a escritura pública o se inscriban en el Registro Público para poder surtir efectos ante terceros en los términos del Derecho Común, y si no están sujetos a esta formalidad al adquirirse el dominio conforme las Leyes.
 
 El contribuyente podrá pagar el impuesto por anticipado.
 
@@ -1098,19 +1098,19 @@ El Ayuntamiento o Concejo Municipal, por conducto de la Dirección de Finanzas o
 
 Los contribuyentes de este impuesto tienen además las siguientes obligaciones:
 
-Si explotan habitualmente el espectáculo público en establecimiento fijo:
+I. Si explotan habitualmente el espectáculo público en establecimiento fijo:
 
-Registrarse en la Dirección de Finanzas o Tesorería Municipal donde se encuentre ubicado el establecimiento, haciendo uso de las formas aprobadas, por la misma Dirección de Finanzas o Tesorería Municipal, dentro de los treinta días siguientes al de iniciación de actividades, con los datos que las mismas exijan.
+A) Registrarse en la Dirección de Finanzas o Tesorería Municipal donde se encuentre ubicado el establecimiento, haciendo uso de las formas aprobadas, por la misma Dirección de Finanzas o Tesorería Municipal, dentro de los treinta días siguientes al de iniciación de actividades, con los datos que las mismas exijan.
 
-Presentar ante la misma autoridad y dentro del mismo plazo señalado en el inciso anterior, los avisos de cambio de domicilio, actividad, o suspensión de actividades, entre otros.
+B) Presentar ante la misma autoridad y dentro del mismo plazo señalado en el inciso anterior, los avisos de cambio de domicilio, actividad, o suspensión de actividades, entre otros.
 
-Si la explotación se realiza en forma temporal u ocasional, y no se cuenta con establecimiento fijo:
+II. Si la explotación se realiza en forma temporal u ocasional, y no se cuenta con establecimiento fijo:
 
-Presentar ante la Dirección de Finanzas o Tesorería Municipal donde se pretenda realizar el espectáculo, el permiso expedido por la autoridad municipal correspondiente, en el cual se indique la fecha o período de celebración del evento y lugar en que se realice, a más tardar el día anterior de su inicio.
+A) Presentar ante la Dirección de Finanzas o Tesorería Municipal donde se pretenda realizar el espectáculo, el permiso expedido por la autoridad municipal correspondiente, en el cual se indique la fecha o período de celebración del evento y lugar en que se realice, a más tardar el día anterior de su inicio.
 
-Otorgar garantía a satisfacción de la Dirección de Finanzas o Tesorería Municipal correspondiente, en las formas previstas en el Código Fiscal del Estado.
+B) Otorgar garantía a satisfacción de la Dirección de Finanzas o Tesorería Municipal correspondiente, en las formas previstas en el Código Fiscal del Estado.
 
-Dar el aviso correspondiente en los casos de ampliación del espectáculo y cambios que se hagan en los precios de entrada, cuando menos tres horas antes del principio de la función.
+C) Dar el aviso correspondiente en los casos de ampliación del espectáculo y cambios que se hagan en los precios de entrada, cuando menos tres horas antes del principio de la función.
 
 ###### Artículo 123.
 
@@ -1144,29 +1144,29 @@ Para la expedición de cualquier permiso o autorización a que se refiere este t
 
 Las licencias y permisos de construcción se otorgarán por las Direcciones de Obras Públicas de los municipios, o por las dependencias que hagan las veces de éstas, una vez cubiertos los requisitos establecidos en las Leyes y Reglamentos correspondientes y causarán los siguientes derechos:
 
-Para construcciones de loza de concreto y piso de mosaico o mármol, por metro cuadrado:
+I. Para construcciones de loza de concreto y piso de mosaico o mármol, por metro cuadrado:
 
-Habitacionales 0.05 d.s.m.g.v.
+A) Habitacionales 0.05 d.s.m.g.v.
 
-No habitacionales 0.10 d.s.m.g.v.
+B) No habitacionales 0.10 d.s.m.g.v.
 
-Para otras construcciones, por metro cuadrado:
+II. Para otras construcciones, por metro cuadrado:
 
-Habitacionales 0.03 d.s.m.g.v.
+A) Habitacionales 0.03 d.s.m.g.v.
 
-No habitacionales 0.05 d.s.m.g.v.
+B) No habitacionales 0.05 d.s.m.g.v.
 
-Por construcciones de bardas, rellenos y/o excavaciones:
+III. Por construcciones de bardas, rellenos y/o excavaciones:
 
-Por cada metro lineal de barda: 0.10 d.s.m.g.v.
+A) Por cada metro lineal de barda: 0.10 d.s.m.g.v.
 
-Por cada metro cúbico de excavaciones y/o rellenos: 0.04 d.s.m.g.v.
+B) Por cada metro cúbico de excavaciones y/o rellenos: 0.04 d.s.m.g.v.
 
-Permiso para ocupación de vía pública con material de construcción, hasta por 3 días: 3 d.s.m.g.v.
+IV. Permiso para ocupación de vía pública con material de construcción, hasta por 3 días: 3 d.s.m.g.v.
 
-Permiso para ocupación de vía pública con tapial y/o protección por metro cuadrado por día: 0.02 d.s.m.g.v.
+V. Permiso para ocupación de vía pública con tapial y/o protección por metro cuadrado por día: 0.02 d.s.m.g.v.
 
-Permisos de demolición, por metro cuadrado: 0.05 d.s.m.g.v.
+VI. Permisos de demolición, por metro cuadrado: 0.05 d.s.m.g.v.
 
 La falta de permiso de demolición se sancionará con multa igual a los derechos correspondientes dándose un plazo para presentar su documentación, de no hacerlo así, se duplicará la multa y procederá al paro inmediato de la obra.
 
@@ -1182,21 +1182,21 @@ Por la revalidación de licencia, permiso y alineamientos, se pagarán en cada c
 
 Las licencias y permisos para fraccionamientos, condominios, lotificaciones, relotificaciones, divisiones y subdivisiones, que serán expedidos por la Dirección de Obras Públicas Municipal, cumpliendo con la normatividad establecida por el Gobierno del Estado de Tabasco, por conducto de la Secretaría de Desarrollo Social y Protección Ambiental, causarán los derechos siguientes:
 
-Fraccionamientos:
+I. Fraccionamientos:
 
-Por el área total del fraccionamiento, por metro cuadrado: 0.03 d.s.m.g.v.
+a) Por el área total del fraccionamiento, por metro cuadrado: 0.03 d.s.m.g.v.
 
-Condominios, por metro cuadrado del terreno: 0.10 d.s.m.g.v.
+II. Condominios, por metro cuadrado del terreno: 0.10 d.s.m.g.v.
 
-Lotificaciones, por metro cuadrado del área total: 0.10 d.s.m.g.v.
+III. Lotificaciones, por metro cuadrado del área total: 0.10 d.s.m.g.v.
 
-Relotificaciones, por metro cuadrado del área vendible: 0.05 d.s.m.g.v.
+IV. Relotificaciones, por metro cuadrado del área vendible: 0.05 d.s.m.g.v.
 
-Divisiones, por metro cuadrado del área vendible: 0.08 d.s.m.g.v.
+V. Divisiones, por metro cuadrado del área vendible: 0.08 d.s.m.g.v.
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2012*
 
-Subdivisiones, por metro cuadrado del área enajenable
+VI. Subdivisiones, por metro cuadrado del área enajenable
 
 Predio urbano 0.05 dsmgv
 
@@ -1214,19 +1214,19 @@ En el caso de los predios urbanos, cuando la subdivisión sea con la finalidad d
 
 El otorgamiento de concesiones y cesión de derechos de propiedad de lotes y bóvedas de panteones y guarda restos, deberá solicitarse y obtenerse en los términos de la Ley correspondiente y causará los siguientes derechos:
 
-De terrenos a perpetuidad en los cementerios, por cada lote de dos metros de longitud por uno de ancho, pagarán:
+I. De terrenos a perpetuidad en los cementerios, por cada lote de dos metros de longitud por uno de ancho, pagarán:
 
-En las cabeceras municipales: de 10 a 20 d.s.m.g.v.
+A) En las cabeceras municipales: de 10 a 20 d.s.m.g.v.
 
-En los demás cementerios municipales: de 5 a 10 d.s.m.g.v.
+B) En los demás cementerios municipales: de 5 a 10 d.s.m.g.v.
 
-Por la cesión de derechos de propiedad, y bóvedas entre particulares, pagarán:
+II. Por la cesión de derechos de propiedad, y bóvedas entre particulares, pagarán:
 
-En las cabeceras municipales: 10 d.s.m.g.v.
+A) En las cabeceras municipales: 10 d.s.m.g.v.
 
-En los demás cementerios municipales: 5 d.s.m.g.v.
+B) En los demás cementerios municipales: 5 d.s.m.g.v.
 
-Por reposición de títulos de propiedad, pagarán: 5 d.s.m.g.v.
+III. Por reposición de títulos de propiedad, pagarán: 5 d.s.m.g.v.
 
 #### Capítulo V · DE LOS SERVICIOS MUNICIPALES DE OBRAS
 
@@ -1238,9 +1238,9 @@ Los servicios municipales de obras se sujetarán a la tarifa siguiente:
 
 Por arrimo o entronque de caños particulares a la red de drenaje público, se pagarán:
 
-En las calles pavimentadas o asfaltadas, por metro lineal: 4 d.s.m.g.v.
+I. En las calles pavimentadas o asfaltadas, por metro lineal: 4 d.s.m.g.v.
 
-En las calles sin pavimento o asfalto, por metro lineal: 2 d.s.m.g.v.
+II. En las calles sin pavimento o asfalto, por metro lineal: 2 d.s.m.g.v.
 
 Cuando los interesados deseen hacer los trabajos de entronque por su cuenta, están obligados a recabar el permiso que otorgue la Dirección de Obras Públicas del Municipio que corresponda, quedando obligados a reparar por su cuenta, los desperfectos que sufran las banquetas y el pavimento o asfalto de las calles, previa supervisión. Se pagará por este Derecho de entronque 2 v.s.m.g.v.
 
@@ -1248,21 +1248,21 @@ Cuando los interesados deseen hacer los trabajos de entronque por su cuenta, est
 
 2.- Por lo que respecta a los derechos de interconexión a la red de agua potable y alcantarillado, se pagará lo siguiente:
 
-Por cada vivienda de interés social: Agua Potable 15 d.s.m.g.v
+a) Por cada vivienda de interés social: Agua Potable 15 d.s.m.g.v
 
 Alcantarillado 10 d.s.m.g.v.
 
-Por cada vivienda popular: Agua Potable 25 d.s.m.g.v.
+b) Por cada vivienda popular: Agua Potable 25 d.s.m.g.v.
 
 Alcantarillado 15 d.s.m.g.v.
 
-Por cada vivienda residencial: Agua Potable 45 d.s.m.g.v
+c) Por cada vivienda residencial: Agua Potable 45 d.s.m.g.v
 
 Alcantarillado 21 d.s.m.g.v
 
-Por reconexión a la red de agua 8 d.s.m.g.v potable (en caso de suspensión)
+d) Por reconexión a la red de agua 8 d.s.m.g.v potable (en caso de suspensión)
 
-Por gastos de supervisión 5% del costo total de la inversión para la normativa para las obras que deban infraestructura hidráulica y sanitaria.
+e) Por gastos de supervisión 5% del costo total de la inversión para la normativa para las obras que deban infraestructura hidráulica y sanitaria.
 
 desarrollar:
 
@@ -1276,35 +1276,35 @@ La Dirección de Obras Públicas del Municipio otorgará el uso del suelo y núm
 
 Se pagarán por estos servicios los siguientes derechos en la Dirección de Finanzas o Tesorería Municipal:
 
-Uso del suelo.
+I. Uso del suelo.
 
 Por la autorización de la factibilidad del uso del suelo: 4 d.s.m.g.v.
 
-Número oficial (incluyendo la placa): 4 d.s.m.g.v.
+II. Número oficial (incluyendo la placa): 4 d.s.m.g.v.
 
-Alineamiento.
+III. Alineamiento.
 
-Hasta de 10 metros lineales de frente pagarán: 5 d.s.m.g.v.
+A) Hasta de 10 metros lineales de frente pagarán: 5 d.s.m.g.v.
 
-Por cada metro excedente después de 10 metros: 0.50 d.s.m.g.v.
+B) Por cada metro excedente después de 10 metros: 0.50 d.s.m.g.v.
 
-Rectificación de Mensuras.
+IV. Rectificación de Mensuras.
 
 Cuando el interesado lo solicite:
 
-Hasta 200 metros cuadrados: 5 d.s.m.g.v.
+A) Hasta 200 metros cuadrados: 5 d.s.m.g.v.
 
-Por cada metro cuadrado adicional: 0.02 d.s.m.g.v.
+B) Por cada metro cuadrado adicional: 0.02 d.s.m.g.v.
 
 4.- Aprobación de planos de construcción.
 
-Construcciones hasta de 50 metros cuadrados, por metro cuadrado: 0.04 d.s.m.g.v.
+I. Construcciones hasta de 50 metros cuadrados, por metro cuadrado: 0.04 d.s.m.g.v.
 
-Construcciones de más de 50 hasta 100 metros cuadrados, por metro cuadrado: 0.06 d.s.m.g.v.
+II. Construcciones de más de 50 hasta 100 metros cuadrados, por metro cuadrado: 0.06 d.s.m.g.v.
 
-Construcciones de más de 100 hasta 200 metros cuadrados, por metro cuadrado: 0.08 d.s.m.g.v.
+III. Construcciones de más de 100 hasta 200 metros cuadrados, por metro cuadrado: 0.08 d.s.m.g.v.
 
-Construcciones de más de 200 metros cuadrados, por metro cuadrado: 0.10 d.s.m.g.v.
+IV. Construcciones de más de 200 metros cuadrados, por metro cuadrado: 0.10 d.s.m.g.v.
 
 Las construcciones y reconstrucciones requieren antes de iniciar la obra las licencias de construcción, factibilidad del uso del suelo, el alineamiento, el número oficial, la revisión y aprobación de los planos de construcción, que otorgue la Dirección de Obras Públicas Municipales, a excepción de la Fracción I de este número que no requiere la firma del perito responsable de obra. La falta de dichos permisos se sancionará con una multa igual a los derechos correspondientes, dándose un plazo de 5 días hábiles para presentar su documentación, de no hacerlo así se duplicará la multa y se procederá al paro inmediato de la obra.
 
@@ -1324,77 +1324,77 @@ Las personas físicas o jurídicas colectivas que lleven a cabo los actos enumer
 
 *REFORMADA, P.O. 5 DE JULIO DE 2017*
 
-Búsqueda de cualquier documento en los Archivos Municipales: 2 v.d.u.m.a.
+I. Búsqueda de cualquier documento en los Archivos Municipales: 2 v.d.u.m.a.
 
-Certificados y Copias Certificadas:
-
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
-
-Por certificación de registro de fierros y señales para marcar ganado y madera: 3 v.d.u.m.a.
+II. Certificados y Copias Certificadas:
 
 *REFORMADO, P.O. 5 DE JULIO DE 2017*
 
-Certificación del número oficial y alineamiento: 2 v.d.u.m.a.
+A) Por certificación de registro de fierros y señales para marcar ganado y madera: 3 v.d.u.m.a.
 
 *REFORMADO, P.O. 5 DE JULIO DE 2017*
 
-Por certificación de acta de nacimiento: 1 v.d.u.m.a.
+B) Certificación del número oficial y alineamiento: 2 v.d.u.m.a.
 
 *REFORMADO, P.O. 5 DE JULIO DE 2017*
 
-Por certificación de acta de defunción, supervivencia, matrimonio, firmas y constancias de actos positivos o negativos, en cada caso se pagará: 2 v.d.u.m.a.
+C) Por certificación de acta de nacimiento: 1 v.d.u.m.a.
 
 *REFORMADO, P.O. 5 DE JULIO DE 2017*
 
-Por certificación de acta de divorcio: 5 v.d.u.m.a.
+D) Por certificación de acta de defunción, supervivencia, matrimonio, firmas y constancias de actos positivos o negativos, en cada caso se pagará: 2 v.d.u.m.a.
 
 *REFORMADO, P.O. 5 DE JULIO DE 2017*
 
-Por certificación de tipo de predio: 8 v.d.u.m.a.
+E) Por certificación de acta de divorcio: 5 v.d.u.m.a.
+
+*REFORMADO, P.O. 5 DE JULIO DE 2017*
+
+F) Por certificación de tipo de predio: 8 v.d.u.m.a.
 
 No causarán derechos, las copias certificadas y certificados que se expidan por mandato judicial o en los que esté interesado el Municipio, el Estado o la Federación.
 
 Las Copias de Actas registradas, deberán contener la anotación de que fueron cubiertos los derechos correspondientes a la expedición y búsqueda.
 
-Actos e Inscripciones en el Registro Civil:
+III. Actos e Inscripciones en el Registro Civil:
 
 *REFORMADO, P.O. 5 DE JULIO DE 2017*
 
-Por cada acto de asentamiento o exposición, reconocimiento, designación, y supervivencia celebrado a domicilio: 10 v.d.u.m.a.
+A) Por cada acto de asentamiento o exposición, reconocimiento, designación, y supervivencia celebrado a domicilio: 10 v.d.u.m.a.
 
 *REFORMADO, P.O. 5 DE JULIO DE 2017*
 
-Por cada acto de reconocimiento celebrado en las oficinas del Registro Civil: 1 v.d.u.m.a.
+B) Por cada acto de reconocimiento celebrado en las oficinas del Registro Civil: 1 v.d.u.m.a.
 
 *REFORMADO, P.O. 5 DE JULIO DE 2017*
 
-Por cada acto de reconocimiento, de supervivencia, por emancipación, cuando el incapacitado tenga bienes y entra a administrarlos, y por acta de tutela, cuando el interesado tenga bienes: 5 v.d.u.m.a.
+C) Por cada acto de reconocimiento, de supervivencia, por emancipación, cuando el incapacitado tenga bienes y entra a administrarlos, y por acta de tutela, cuando el interesado tenga bienes: 5 v.d.u.m.a.
 
 *REFORMADO, P.O. 5 DE JULIO DE 2017*
 
-Por celebración de matrimonio efectuado a domicilio en horas hábiles: 30 v.d.u.m.a.
+D) Por celebración de matrimonio efectuado a domicilio en horas hábiles: 30 v.d.u.m.a.
 
 *REFORMADO, P.O. 5 DE JULIO DE 2017*
 
-Por celebración de matrimonio efectuado a domicilio en horas extraordinarias: 50 v.d.u.m.a.
+E) Por celebración de matrimonio efectuado a domicilio en horas extraordinarias: 50 v.d.u.m.a.
 
 *REFORMADO, P.O. 5 DE JULIO DE 2017*
 
-Por celebración de matrimonio efectuado en el Registro Civil en horas hábiles: 4 v.d.u.m.a.
+F) Por celebración de matrimonio efectuado en el Registro Civil en horas hábiles: 4 v.d.u.m.a.
 
 *REFORMADO, P.O. 5 DE JULIO DE 2017*
 
-Por celebración de matrimonio efectuado en el
+G) Por celebración de matrimonio efectuado en el
 
 Registro Civil en. horas extraordinarias: 10 v.d.u.m.a.
 
 *REFORMADO, P.O. 5 DE JULIO DE 2017*
 
-Por acto de divorcio administrativo: 50 v.d.u.m.a.
+H) Por acto de divorcio administrativo: 50 v.d.u.m.a.
 
 *REFORMADO, P.O. 5 DE JULIO DE 2017*
 
-Por disolución de sociedad conyugal, aceptando el régimen de separación de bienes: 60 v.d.u.m.a.
+I) Por disolución de sociedad conyugal, aceptando el régimen de separación de bienes: 60 v.d.u.m.a.
 
 *REFORMADO, P.O. 5 DE JULIO DE 2017*
 
@@ -1500,11 +1500,11 @@ UBICACIÓN TIPO BASE CUOTA
 
 D. S.M.G.V.
 
-MURO O PINTADO
+I. MURO O PINTADO
 
 MARQUESINA O ADOSADO M2. POR DÍA 0.008
 
-AZOTEA Y NO LUMINOSOS M.2 POR DIA 0.008
+II. AZOTEA Y NO LUMINOSOS M.2 POR DIA 0.008
 
 TERRENOS ELÉCTRICOS M.2 POR DIA 0.008
 
@@ -1514,7 +1514,7 @@ FLUORESCENTE M.2 POR DIA 0.01
 
 ELECTRÓNICO M.2 POR DÍA 0.03
 
-MOVILES NO
+III. MOVILES NO
 
 SONOROS M.2 POR DÍA 0.008
 
@@ -1534,19 +1534,19 @@ El arrendamiento o explotación de bienes muebles e inmuebles municipales, sólo
 
 Por publicaciones en el Boletín Municipal se pagarán las siguientes cuotas:
 
-Por denuncias de terrenos, tres publicaciones a: 2 d.s.m.g.v.
+I. Por denuncias de terrenos, tres publicaciones a: 2 d.s.m.g.v.
 
-Por aviso de clausura de giros mercantiles o industriales, tres publicaciones: 3 d.s.m.g.v.
+II. Por aviso de clausura de giros mercantiles o industriales, tres publicaciones: 3 d.s.m.g.v.
 
-Por aviso de traslado, cancelación, etc.,: 2 d.s.m.g.v.
+III. Por aviso de traslado, cancelación, etc.,: 2 d.s.m.g.v.
 
-Por edictos citando para la formación de inventarios, cinco publicaciones: 5 d.s.m.g.v.
+IV. Por edictos citando para la formación de inventarios, cinco publicaciones: 5 d.s.m.g.v.
 
-Por edictos de ratificación de juicios hereditarios, tres publicaciones: 7 d.s.m.g.v.
+V. Por edictos de ratificación de juicios hereditarios, tres publicaciones: 7 d.s.m.g.v.
 
-Por sentencias de Juicios Civiles, Cédulas Hipotecarias y anuncios de remates comerciales, por cada inserción: 5 d.s.m.g.v.
+VI. Por sentencias de Juicios Civiles, Cédulas Hipotecarias y anuncios de remates comerciales, por cada inserción: 5 d.s.m.g.v.
 
-Por cualquier otra publicación no especificada, por cada inserción: 7 d.s.m.g.v.
+VII. Por cualquier otra publicación no especificada, por cada inserción: 7 d.s.m.g.v.
 
 #### Capítulo III · DE LOS PRODUCTOS FINANCIEROS
 
@@ -1638,9 +1638,9 @@ Por tanto mando se imprima, publique, circule y se le dé el debido cumplimiento
 
 Expedido en el Palacio del Poder Ejecutivo, en la Ciudad de Villahermosa, Capital del Estado de Tabasco, a los treinta días del mes de diciembre del año de mil novecientos noventa y dos.
 
-MANUEL GURRIA ORDOÑEZ.
+LIC. MANUEL GURRIA ORDOÑEZ.
 
-ENRIQUE PRIEGO OROPEZA,
+LIC. ENRIQUE PRIEGO OROPEZA,
 
 SECRETARIO DE GOBIERNO.
 

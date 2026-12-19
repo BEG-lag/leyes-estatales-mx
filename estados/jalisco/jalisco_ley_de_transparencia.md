@@ -45,35 +45,35 @@ congress_last_reform: '2023-08-03'
 
 1\. Esta ley tiene por objeto:
 
-Reconocer el derecho a la información como un derecho humano y fundamental;
+I. Reconocer el derecho a la información como un derecho humano y fundamental;
 
-Transparentar el ejercicio de la función pública, la rendición de cuentas, así como el proceso de la toma de decisiones en los asuntos de interés público;
+II. Transparentar el ejercicio de la función pública, la rendición de cuentas, así como el proceso de la toma de decisiones en los asuntos de interés público;
 
-Garantizar y hacer efectivo el derecho a toda persona de solicitar, acceder, consultar, recibir, difundir, reproducir y publicar información pública, de conformidad con la presente ley;
+III. Garantizar y hacer efectivo el derecho a toda persona de solicitar, acceder, consultar, recibir, difundir, reproducir y publicar información pública, de conformidad con la presente ley;
 
-Clasificar la información pública en posesión de los sujetos obligados y mejorar la organización de archivos;
+IV. Clasificar la información pública en posesión de los sujetos obligados y mejorar la organización de archivos;
 
-(DEROGADA, P.O. 26 DE JULIO DE 2017)
+V. (DEROGADA, P.O. 26 DE JULIO DE 2017)
 
 *REFORMADA, P.O. 11 DE JULIO DE 2019*
 
-Regular la organización y funcionamiento del Instituto de Transparencia, Información Pública y Protección de Datos Personales del Estado de Jalisco;
+VI. Regular la organización y funcionamiento del Instituto de Transparencia, Información Pública y Protección de Datos Personales del Estado de Jalisco;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Establecer las bases y la información de interés público que se debe difundir proactivamente;
+VII. Establecer las bases y la información de interés público que se debe difundir proactivamente;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Promover, fomentar y difundir la cultura de la transparencia en el ejercicio de la función pública, el acceso a la información, la participación ciudadana, así como la rendición de cuentas, a través del establecimiento de políticas públicas y mecanismos que garanticen la publicidad de información oportuna, verificable, comprensible, actualizada y completa, que se difunda en los formatos más adecuados y accesibles para todo el público y atendiendo en todo momento las condiciones sociales, económicas y culturales de cada región;
+VIII. Promover, fomentar y difundir la cultura de la transparencia en el ejercicio de la función pública, el acceso a la información, la participación ciudadana, así como la rendición de cuentas, a través del establecimiento de políticas públicas y mecanismos que garanticen la publicidad de información oportuna, verificable, comprensible, actualizada y completa, que se difunda en los formatos más adecuados y accesibles para todo el público y atendiendo en todo momento las condiciones sociales, económicas y culturales de cada región;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Propiciar la participación ciudadana en la toma de decisiones públicas a fin de contribuir a la consolidación de la democracia; y
+IX. Propiciar la participación ciudadana en la toma de decisiones públicas a fin de contribuir a la consolidación de la democracia; y
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Establecer los mecanismos para garantizar el cumplimiento y la efectiva aplicación de las medidas de apremio y las sanciones que correspondan.
+X. Establecer los mecanismos para garantizar el cumplimiento y la efectiva aplicación de las medidas de apremio y las sanciones que correspondan.
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 26 DE JULIO DE 2017*
 
@@ -87,35 +87,35 @@ Establecer los mecanismos para garantizar el cumplimiento y la efectiva aplicaci
 
 2\. La información pública se clasifica en:
 
-Información pública de libre acceso, que es la no considerada como protegida, cuyo acceso al público es permanente, libre, fácil, gratuito y expedito, y se divide en:
+I. Información pública de libre acceso, que es la no considerada como protegida, cuyo acceso al público es permanente, libre, fácil, gratuito y expedito, y se divide en:
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Información pública fundamental, que es la información pública de libre acceso que debe publicarse y difundirse de manera universal, permanente, actualizada y, en el caso de la información electrónica, a través de formatos abiertos y accesibles para el ciudadano, por ministerio de ley, sin que se requiera solicitud de parte interesada.
+a) Información pública fundamental, que es la información pública de libre acceso que debe publicarse y difundirse de manera universal, permanente, actualizada y, en el caso de la información electrónica, a través de formatos abiertos y accesibles para el ciudadano, por ministerio de ley, sin que se requiera solicitud de parte interesada.
 
 Los sujetos obligados buscarán, en todo momento, que la información generada tenga un lenguaje sencillo para cualquier persona y se procurará, en la medida de lo posible y de acuerdo a la disponibilidad presupuestal, su accesibilidad y traducción a lenguas indígenas; e
 
-Información pública ordinaria, que es la información pública de libre acceso no considerada como fundamental.
+b) Información pública ordinaria, que es la información pública de libre acceso no considerada como fundamental.
 
 *REFORMADO, P.O. 19 DE NOVIEMBRE DE 2019*
 
 La información pública que obra en documentos históricos será considerada como información pública ordinaria y, en este caso, los solicitantes deberán acatar las disposiciones que establezcan los sujetos obligados con relación al manejo y cuidado de ésta, de acuerdo a las disposiciones de la Ley de Archivos del Estado de Jalisco y sus Municipios; e
 
-Información pública protegida, cuyo acceso es restringido y se divide en:
+II. Información pública protegida, cuyo acceso es restringido y se divide en:
 
 *REFORMADO, P.O. 26 DE JULIO DE 2017*
 
-Información pública confidencial, que es la información pública protegida, intransferible e indelegable, relativa a los particulares, que por disposición legal queda prohibido su acceso, distribución, comercialización, publicación y difusión generales de forma permanente, con excepción de las autoridades competentes que, conforme a esta ley o la legislación estatal en materia de protección de datos personales en posesión de sujetos obligados, tengan acceso a ella, y de los particulares titulares de dicha información;
+a) Información pública confidencial, que es la información pública protegida, intransferible e indelegable, relativa a los particulares, que por disposición legal queda prohibido su acceso, distribución, comercialización, publicación y difusión generales de forma permanente, con excepción de las autoridades competentes que, conforme a esta ley o la legislación estatal en materia de protección de datos personales en posesión de sujetos obligados, tengan acceso a ella, y de los particulares titulares de dicha información;
 
-Información pública reservada, que es la información pública protegida, relativa a la función pública, que por disposición legal temporalmente queda prohibido su manejo, distribución, publicación y difusión generales, con excepción de las autoridades competentes que, de conformidad con la ley, tengan acceso a ella.
-
-*REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
-
-Información proactiva, que es la información específica relativa a casos de especial interés público, en los términos de los lineamientos generales definidos para ello por el Sistema Nacional, diseñadas para incentivar a los sujetos obligados a publicar información adicional a la que establece como mínimo esta Ley; e
+b) Información pública reservada, que es la información pública protegida, relativa a la función pública, que por disposición legal temporalmente queda prohibido su manejo, distribución, publicación y difusión generales, con excepción de las autoridades competentes que, de conformidad con la ley, tengan acceso a ella.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Información focalizada, que es la información de interés público sobre un tema específico, susceptible de ser cuantificada, analizada y comparada; en la que se apoyen los sujetos obligados en la toma de decisiones o criterios que permitan evaluar el impacto de las políticas públicas y que, asimismo, faciliten la sistematización de la información y la publicidad de sus aspectos más relevantes, de conformidad con los lineamientos del Instituto.
+III. Información proactiva, que es la información específica relativa a casos de especial interés público, en los términos de los lineamientos generales definidos para ello por el Sistema Nacional, diseñadas para incentivar a los sujetos obligados a publicar información adicional a la que establece como mínimo esta Ley; e
+
+*REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
+
+IV. Información focalizada, que es la información de interés público sobre un tema específico, susceptible de ser cuantificada, analizada y comparada; en la que se apoyen los sujetos obligados en la toma de decisiones o criterios que permitan evaluar el impacto de las políticas públicas y que, asimismo, faciliten la sistematización de la información y la publicidad de sus aspectos más relevantes, de conformidad con los lineamientos del Instituto.
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE NOVIEMBRE DE 2015*
 
@@ -129,75 +129,75 @@ Ley-Glosario
 
 1\. Para efectos de esta ley se entiende por:
 
-Comisionado: cada uno de los integrantes del Pleno del Instituto Estatal;
+I. Comisionado: cada uno de los integrantes del Pleno del Instituto Estatal;
 
-Comité de Transparencia: el Comité de Transparencia de los sujetos obligados;
+II. Comité de Transparencia: el Comité de Transparencia de los sujetos obligados;
 
-Consejo Consultivo: órgano colegiado y plural, integrado por varios sectores de la sociedad civil que tiene como propósito proponer, analizar y opinar al Congreso del Estado y al Instituto, en materia de transparencia y acceso a la información;
+III. Consejo Consultivo: órgano colegiado y plural, integrado por varios sectores de la sociedad civil que tiene como propósito proponer, analizar y opinar al Congreso del Estado y al Instituto, en materia de transparencia y acceso a la información;
 
-Datos abiertos: Los datos digitales de carácter público que son accesibles en línea que pueden ser usados, reutilizados y redistribuidos por cualquier interesado y que tienen las siguientes características:
+IV. Datos abiertos: Los datos digitales de carácter público que son accesibles en línea que pueden ser usados, reutilizados y redistribuidos por cualquier interesado y que tienen las siguientes características:
 
-Accesibles: los datos están disponibles para la gama más amplia de usuarios, para cualquier propósito;
+a) Accesibles: los datos están disponibles para la gama más amplia de usuarios, para cualquier propósito;
 
-Integrales: contienen el tema que describen a detalle y con los metadatos necesarios;
+b) Integrales: contienen el tema que describen a detalle y con los metadatos necesarios;
 
-Gratuitos: se obtienen sin entregar a cambio contraprestación alguna;
+c) Gratuitos: se obtienen sin entregar a cambio contraprestación alguna;
 
-No discriminatorios: los datos están disponibles para cualquier persona, sin necesidad de registro;
+d) No discriminatorios: los datos están disponibles para cualquier persona, sin necesidad de registro;
 
-Oportunos: son actualizados, periódicamente, conforme se generen;
+e) Oportunos: son actualizados, periódicamente, conforme se generen;
 
-Permanentes: se conservan en el tiempo, para lo cual, las versiones históricas relevantes para uso público se mantendrán disponibles con identificadores adecuados al efecto;
+f) Permanentes: se conservan en el tiempo, para lo cual, las versiones históricas relevantes para uso público se mantendrán disponibles con identificadores adecuados al efecto;
 
-Primarios: provienen de la fuente de origen con el máximo nivel de desagregación posible;
+g) Primarios: provienen de la fuente de origen con el máximo nivel de desagregación posible;
 
-Legibles por máquinas: deberán estar estructurados, total o parcialmente, para ser procesados e interpretados por equipos electrónicos de manera automática;
+h) Legibles por máquinas: deberán estar estructurados, total o parcialmente, para ser procesados e interpretados por equipos electrónicos de manera automática;
 
-En formatos abiertos: los datos estarán disponibles con el conjunto de características técnicas y de presentación que corresponden a la estructura lógica usada para almacenar datos en un archivo digital, cuyas especificaciones técnicas están disponibles públicamente, que no suponen una dificultad de acceso y que su aplicación y reproducción no estén condicionadas a contraprestación alguna; y
+i) En formatos abiertos: los datos estarán disponibles con el conjunto de características técnicas y de presentación que corresponden a la estructura lógica usada para almacenar datos en un archivo digital, cuyas especificaciones técnicas están disponibles públicamente, que no suponen una dificultad de acceso y que su aplicación y reproducción no estén condicionadas a contraprestación alguna; y
 
-De libre uso: citan la fuente de origen como único requerimiento para ser utilizados libremente;
+j) De libre uso: citan la fuente de origen como único requerimiento para ser utilizados libremente;
 
 *REFORMADA, P.O. 26 DE JULIO DE 2017*
 
-Datos personales: Cualquier información concerniente a una persona física identificada o identificable. Se considera que una persona es identificable cuando su identidad pueda determinarse directa o indirectamente a través de cualquier información;
+V. Datos personales: Cualquier información concerniente a una persona física identificada o identificable. Se considera que una persona es identificable cuando su identidad pueda determinarse directa o indirectamente a través de cualquier información;
 
-Datos personales sensibles: aquellos datos personales que afecten a la esfera más íntima de su titular, o cuya utilización indebida pueda dar origen a discriminación o conlleve un riesgo grave para éste. En particular, se consideran sensibles aquellos que puedan revelar aspectos como origen racial o étnico, estado de salud presente y futuro, información genética, creencias religiosas, filosóficas y morales, afiliación sindical, opiniones políticas, preferencia sexual;
+VI. Datos personales sensibles: aquellos datos personales que afecten a la esfera más íntima de su titular, o cuya utilización indebida pueda dar origen a discriminación o conlleve un riesgo grave para éste. En particular, se consideran sensibles aquellos que puedan revelar aspectos como origen racial o étnico, estado de salud presente y futuro, información genética, creencias religiosas, filosóficas y morales, afiliación sindical, opiniones políticas, preferencia sexual;
 
 *REFORMADA, P.O. 19 DE NOVIEMBRE DE 2019*
 
-Documentos: los expedientes, reportes, estudios, actas, dictámenes, resoluciones, oficios, correspondencia, acuerdos, directivas, directrices, circulares, contratos, convenios, instructivos, datos, notas, memorandos, estadísticas, instrumentos de medición o bien, cualquier otro registro que documente el ejercicio de las facultades, funciones, actividad y competencias de los sujetos obligados, sus servidores públicos e integrantes, sin importar su fuente o fecha de elaboración, así como aquellos señalados por la Ley de Archivos del Estado de Jalisco y sus Municipios, los cuales podrán estar en cualquier medio, sea escrito, impreso, sonoro, visual, electrónico, informático u holográfico;
+VII. Documentos: los expedientes, reportes, estudios, actas, dictámenes, resoluciones, oficios, correspondencia, acuerdos, directivas, directrices, circulares, contratos, convenios, instructivos, datos, notas, memorandos, estadísticas, instrumentos de medición o bien, cualquier otro registro que documente el ejercicio de las facultades, funciones, actividad y competencias de los sujetos obligados, sus servidores públicos e integrantes, sin importar su fuente o fecha de elaboración, así como aquellos señalados por la Ley de Archivos del Estado de Jalisco y sus Municipios, los cuales podrán estar en cualquier medio, sea escrito, impreso, sonoro, visual, electrónico, informático u holográfico;
 
-Expediente: unidad documental constituida por uno o varios documentos de archivo, ordenados y relacionados por un mismo asunto, actividad o trámite de los sujetos obligados;
+VIII. Expediente: unidad documental constituida por uno o varios documentos de archivo, ordenados y relacionados por un mismo asunto, actividad o trámite de los sujetos obligados;
 
-Formatos Abiertos: conjunto de características técnicas y de presentación de la información que corresponden a la estructura lógica usada para almacenar datos de forma integral y facilitan su procesamiento digital, cuyas especificaciones están disponibles públicamente y que permiten el acceso sin restricción de uso por parte de los usuarios;
+IX. Formatos Abiertos: conjunto de características técnicas y de presentación de la información que corresponden a la estructura lógica usada para almacenar datos de forma integral y facilitan su procesamiento digital, cuyas especificaciones están disponibles públicamente y que permiten el acceso sin restricción de uso por parte de los usuarios;
 
-Formatos Accesibles: cualquier manera o forma alternativa que dé acceso a los solicitantes de información, en forma tan viable y cómoda como la de las personas sin discapacidad ni otras dificultades para acceder a cualquier texto impreso o cualquier otro formato convencional en el que la información pueda encontrarse;
+X. Formatos Accesibles: cualquier manera o forma alternativa que dé acceso a los solicitantes de información, en forma tan viable y cómoda como la de las personas sin discapacidad ni otras dificultades para acceder a cualquier texto impreso o cualquier otro formato convencional en el que la información pueda encontrarse;
 
-Fuente de acceso público: aquellas bases de datos cuya consulta puede ser realizada por cualquier persona, sin más requisito que, en su caso, el pago de una contraprestación de conformidad con las leyes de ingresos correspondientes;
+XI. Fuente de acceso público: aquellas bases de datos cuya consulta puede ser realizada por cualquier persona, sin más requisito que, en su caso, el pago de una contraprestación de conformidad con las leyes de ingresos correspondientes;
 
-Gobierno abierto: el Instituto de Transparencia, Información Pública y Protección de Datos Personales del Estado de Jalisco, en el ámbito de sus atribuciones, coadyuvará con los sujetos obligados y representantes de la sociedad civil en la implementación de mecanismos de colaboración para la promoción e implementación de políticas y mecanismos de apertura gubernamental;
+XII. Gobierno abierto: el Instituto de Transparencia, Información Pública y Protección de Datos Personales del Estado de Jalisco, en el ámbito de sus atribuciones, coadyuvará con los sujetos obligados y representantes de la sociedad civil en la implementación de mecanismos de colaboración para la promoción e implementación de políticas y mecanismos de apertura gubernamental;
 
-Información de interés público: la información que resulta relevante o beneficiosa para la sociedad y no simplemente de interés individual, cuya divulgación resulta útil para que el público comprenda las actividades que llevan a cabo los sujetos obligados;
+XIII. Información de interés público: la información que resulta relevante o beneficiosa para la sociedad y no simplemente de interés individual, cuya divulgación resulta útil para que el público comprenda las actividades que llevan a cabo los sujetos obligados;
 
-Instituto: el Instituto de Transparencia, Información Públicay (sic) Protección de Datos Personales del Estado de Jalisco;
+XIV. Instituto: el Instituto de Transparencia, Información Públicay (sic) Protección de Datos Personales del Estado de Jalisco;
 
-Instituto Nacional: el Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales;
+XV. Instituto Nacional: el Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales;
 
-Ley: la Ley de Transparencia y Acceso a la Información Pública del Estado de Jalisco y sus Municipios;
+XVI. Ley: la Ley de Transparencia y Acceso a la Información Pública del Estado de Jalisco y sus Municipios;
 
-Ley General: la Ley General de Transparencia y Acceso a la Información Pública;
+XVII. Ley General: la Ley General de Transparencia y Acceso a la Información Pública;
 
-Reglamento: el Reglamento de la Ley de Transparencia y Acceso a la Información Pública del Estado de Jalisco y sus Municipios;
+XVIII. Reglamento: el Reglamento de la Ley de Transparencia y Acceso a la Información Pública del Estado de Jalisco y sus Municipios;
 
-Sistema Nacional: Sistema Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales;
+XIX. Sistema Nacional: Sistema Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales;
 
-Sujeto obligado: los señalados en el artículo 24 de la presente ley;
+XX. Sujeto obligado: los señalados en el artículo 24 de la presente ley;
 
-Transparencia: conjunto de disposiciones y actos mediante los cuales los sujetos obligados tienen el deber de poner a disposición de cualquier persona la información pública que poseen y dan a conocer, en su caso, el proceso y la toma de decisiones de acuerdo a su competencia, así como las acciones en el ejercicio de sus funciones;
+XXI. Transparencia: conjunto de disposiciones y actos mediante los cuales los sujetos obligados tienen el deber de poner a disposición de cualquier persona la información pública que poseen y dan a conocer, en su caso, el proceso y la toma de decisiones de acuerdo a su competencia, así como las acciones en el ejercicio de sus funciones;
 
-Unidad: la Unidad de Transparencia de los sujetos obligados; y
+XXII. Unidad: la Unidad de Transparencia de los sujetos obligados; y
 
-Versión pública: documento o expediente en el que se da acceso a información eliminando u omitiendo las partes o secciones clasificadas, de conformidad con la Ley General.
+XXIII. Versión pública: documento o expediente en el que se da acceso a información eliminando u omitiendo las partes o secciones clasificadas, de conformidad con la Ley General.
 
 ###### Artículo 5.
 
@@ -207,67 +207,67 @@ Versión pública: documento o expediente en el que se da acceso a información 
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Certeza: principio que otorga seguridad y certidumbre jurídica a los particulares, en virtud de que permite conocer si las acciones del Instituto son apegadas a derecho y garantiza que los procedimientos sean completamente verificables, fidedignos y confiables:
+I. Certeza: principio que otorga seguridad y certidumbre jurídica a los particulares, en virtud de que permite conocer si las acciones del Instituto son apegadas a derecho y garantiza que los procedimientos sean completamente verificables, fidedignos y confiables:
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Eficacia: obligación del Instituto para tutelar, de manera efectiva, el derecho de acceso a la información;
+II. Eficacia: obligación del Instituto para tutelar, de manera efectiva, el derecho de acceso a la información;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Gratuidad: la búsqueda y acceso a la información pública es gratuita;
+III. Gratuidad: la búsqueda y acceso a la información pública es gratuita;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Imparcialidad: cualidad que debe tener el Instituto respecto de sus actuaciones para que éstas sean ajenas a los intereses de las partes en controversia y resolver sin favorecer indebidamente a ninguna de ellas;
+IV. Imparcialidad: cualidad que debe tener el Instituto respecto de sus actuaciones para que éstas sean ajenas a los intereses de las partes en controversia y resolver sin favorecer indebidamente a ninguna de ellas;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Independencia: cualidad que debe tener el Instituto para actuar sin supeditarse a interés, autoridad o persona alguna;
+V. Independencia: cualidad que debe tener el Instituto para actuar sin supeditarse a interés, autoridad o persona alguna;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Interés general: el derecho a la información pública es de interés general, por lo que no es necesario acreditar ningún interés jurídico particular en el acceso a la información pública, con excepción de la clasificada como confidencial;
+VI. Interés general: el derecho a la información pública es de interés general, por lo que no es necesario acreditar ningún interés jurídico particular en el acceso a la información pública, con excepción de la clasificada como confidencial;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Legalidad: obligación del Instituto de ajustar su actuación, que funde y motive sus resoluciones y actos en las normas aplicables;
+VII. Legalidad: obligación del Instituto de ajustar su actuación, que funde y motive sus resoluciones y actos en las normas aplicables;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Libre acceso: en principio toda información pública es considerada de libre acceso, salvo la clasificada expresamente como reservada o confidencial;
+VIII. Libre acceso: en principio toda información pública es considerada de libre acceso, salvo la clasificada expresamente como reservada o confidencial;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Máxima publicidad: en caso de duda sobre la justificación de las razones de interés público que motiven la reserva temporal de la información pública, prevalecerá la interpretación que garantice la máxima publicidad de dicha información;
+IX. Máxima publicidad: en caso de duda sobre la justificación de las razones de interés público que motiven la reserva temporal de la información pública, prevalecerá la interpretación que garantice la máxima publicidad de dicha información;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Mínima formalidad: en caso de duda sobre las formalidades que deben revestir los actos jurídicos y acciones realizadas con motivo de la aplicación de esta ley, prevalecerá la interpretación que considere la menor formalidad de aquellos;
+X. Mínima formalidad: en caso de duda sobre las formalidades que deben revestir los actos jurídicos y acciones realizadas con motivo de la aplicación de esta ley, prevalecerá la interpretación que considere la menor formalidad de aquellos;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Objetividad: obligación del Instituto de ajustar su actuación a los presupuestos de ley que deben ser aplicados al analizar el caso en concreto y resolver todos los hechos, prescindiendo de las consideraciones y criterios personales;
+XI. Objetividad: obligación del Instituto de ajustar su actuación a los presupuestos de ley que deben ser aplicados al analizar el caso en concreto y resolver todos los hechos, prescindiendo de las consideraciones y criterios personales;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Presunción de existencia: se presume que la información debe existir si se refiere a las facultades, competencias y funciones que los ordenamientos jurídicos aplicables otorgan a los sujetos obligados;
+XII. Presunción de existencia: se presume que la información debe existir si se refiere a las facultades, competencias y funciones que los ordenamientos jurídicos aplicables otorgan a los sujetos obligados;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Profesionalismo: los servidores públicos que laboren en el Instituto deberán sujetar su actuación a conocimientos técnicos, teóricos y metodológicos que garanticen un desempeño eficiente y eficaz en el ejercicio de la función pública que tienen encomendada;
+XIII. Profesionalismo: los servidores públicos que laboren en el Instituto deberán sujetar su actuación a conocimientos técnicos, teóricos y metodológicos que garanticen un desempeño eficiente y eficaz en el ejercicio de la función pública que tienen encomendada;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Sencillez y celeridad: en los procedimientos y trámites relativos al acceso a la información pública, así como la difusión de los mismos, se optará por lo más sencillo o expedito;
+XIV. Sencillez y celeridad: en los procedimientos y trámites relativos al acceso a la información pública, así como la difusión de los mismos, se optará por lo más sencillo o expedito;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Suplencia de la deficiencia: no puede negarse información por deficiencias formales de las solicitudes. Los sujetos obligados y el Instituto deben suplir cualquier deficiencia formal, así como orientar y asesorar para corregir cualquier deficiencia sustancial de las solicitudes de los particulares en materia de información pública; y
+XV. Suplencia de la deficiencia: no puede negarse información por deficiencias formales de las solicitudes. Los sujetos obligados y el Instituto deben suplir cualquier deficiencia formal, así como orientar y asesorar para corregir cualquier deficiencia sustancial de las solicitudes de los particulares en materia de información pública; y
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Transparencia: se debe buscar la máxima revelación de información, mediante la ampliación unilateral del catálogo de información fundamental de libre acceso.
+XVI. Transparencia: se debe buscar la máxima revelación de información, mediante la ampliación unilateral del catálogo de información fundamental de libre acceso.
 
 2\. La interpretación de la Ley y de su reglamento, debe orientarse preferentemente a favorecer los principios de máxima publicidad y disponibilidad de la información en posesión de los sujetos obligados.
 
@@ -287,19 +287,19 @@ Ley-Supletoriedad
 
 1\. Son de aplicación supletoria para esta ley:
 
-La Ley General;
+I. La Ley General;
 
 *ADICIONADA, P.O. 11 DE JULIO DE 2019*
 
-La Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Jalisco y sus Municipios;
+II. La Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Jalisco y sus Municipios;
 
 *ADICIONADA, P.O. 11 DE JULIO DE 2019*
 
-La Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados;
+III. La Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados;
 
-La ley del Procedimiento Administrativo del Estado de Jalisco; y
+IV. La ley del Procedimiento Administrativo del Estado de Jalisco; y
 
-Código de Procedimientos Civiles del Estado de Jalisco.
+V. Código de Procedimientos Civiles del Estado de Jalisco.
 
 ### Título Segundo · De la Información Pública
 
@@ -311,163 +311,163 @@ Información Fundamental - General
 
 1\. Es información fundamental, obligatoria para todos los sujetos obligados, la siguiente:
 
-La necesaria para el ejercicio del derecho a la información pública, que comprende:
+I. La necesaria para el ejercicio del derecho a la información pública, que comprende:
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-La Ley General, la presente Ley y su Reglamento;
+a) La Ley General, la presente Ley y su Reglamento;
 
-El reglamento interno para el manejo de la información pública del sujeto obligado;
-
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
-
-Los lineamientos estatales de clasificación de información pública, emitidos por el Instituto;
+b) El reglamento interno para el manejo de la información pública del sujeto obligado;
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los lineamientos estatales de publicación y actualización de información fundamental, emitidos por el Instituto;
+c) Los lineamientos estatales de clasificación de información pública, emitidos por el Instituto;
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los lineamientos estatales de protección de información confidencial y reservada, emitidos por el Instituto;
+d) Los lineamientos estatales de publicación y actualización de información fundamental, emitidos por el Instituto;
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los lineamientos generales que emita el Sistema Nacional;
+e) Los lineamientos estatales de protección de información confidencial y reservada, emitidos por el Instituto;
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las actas y resoluciones del Comité de Transparencia;
+f) Los lineamientos generales que emita el Sistema Nacional;
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Dirección electrónica donde podrán recibirse las solicitudes de acceso a la información;
+g) Las actas y resoluciones del Comité de Transparencia;
 
-La denominación, domicilio, teléfonos, faxes, dirección electrónica y correo electrónico oficiales del sujeto obligado;
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
+
+h) Dirección electrónica donde podrán recibirse las solicitudes de acceso a la información;
+
+i) La denominación, domicilio, teléfonos, faxes, dirección electrónica y correo electrónico oficiales del sujeto obligado;
 
 *REFORMADO, P.O. 27 DE OCTUBRE DE 2020*
 
-El directorio de todos los servidores públicos del sujeto obligado, a partir del nivel de jefe de departamento o su equivalente, o de menor nivel, cuando se brinde atención al público; manejen o apliquen recursos públicos; realicen actos de autoridad o presten servicios profesionales bajo el régimen de confianza u honorarios y personal de base. El directorio deberá incluir, al menos, el nombre, cargo o nombramiento asignado, nivel del puesto en la estructura orgánica, fecha de alta en el cargo, número telefónico, domicilio para recibir correspondencia y dirección de correo electrónico oficiales (sic); el directorio a que se refiere este inciso deberá contener, además, el nombre de todas las cuentas oficiales de redes sociales digitales que administren los sujetos obligados, así como aquellas de los servidores públicos que voluntariamente decidan incorporarse a dicho directorio en los términos establecidos por el Sistema Nacional de Transparencia;
+j) El directorio de todos los servidores públicos del sujeto obligado, a partir del nivel de jefe de departamento o su equivalente, o de menor nivel, cuando se brinde atención al público; manejen o apliquen recursos públicos; realicen actos de autoridad o presten servicios profesionales bajo el régimen de confianza u honorarios y personal de base. El directorio deberá incluir, al menos, el nombre, cargo o nombramiento asignado, nivel del puesto en la estructura orgánica, fecha de alta en el cargo, número telefónico, domicilio para recibir correspondencia y dirección de correo electrónico oficiales (sic); el directorio a que se refiere este inciso deberá contener, además, el nombre de todas las cuentas oficiales de redes sociales digitales que administren los sujetos obligados, así como aquellas de los servidores públicos que voluntariamente decidan incorporarse a dicho directorio en los términos establecidos por el Sistema Nacional de Transparencia;
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El nombre del encargado y de los integrantes, teléfono, fax y correo electrónico del Comité de Transparencia;
+k) El nombre del encargado y de los integrantes, teléfono, fax y correo electrónico del Comité de Transparencia;
 
-El nombre del encargado, teléfono, fax y correo electrónico de la Unidad;
+l) El nombre del encargado, teléfono, fax y correo electrónico de la Unidad;
 
-El manual y formato de solicitud de información pública;
-
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
-
-Índice de los expedientes clasificados como reservados, por área responsable de la información y tema; y
+m) El manual y formato de solicitud de información pública;
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-La estadística de las solicitudes de información pública atendidas, precisando las procedentes, parcialmente procedentes e improcedentes; así como la estadística de visitas a su sistema de consulta electrónica;
-
-La información sobre el marco jurídico aplicable al y por el sujeto obligado, que comprende:
-
-Las disposiciones de las Constituciones Políticas Federal y Estatal;
-
-Los tratados y convenciones internacionales suscritas por México;
-
-Las leyes federales y estatales;
-
-Los reglamentos federales, estatales y municipales, y
+n) Índice de los expedientes clasificados como reservados, por área responsable de la información y tema; y
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los decretos, acuerdos, criterios, políticas, reglas de operación y demás normas jurídicas generales;
+ñ) La estadística de las solicitudes de información pública atendidas, precisando las procedentes, parcialmente procedentes e improcedentes; así como la estadística de visitas a su sistema de consulta electrónica;
 
-La información sobre la planeación del desarrollo, aplicable al y por el sujeto obligado, que comprende:
+II. La información sobre el marco jurídico aplicable al y por el sujeto obligado, que comprende:
 
-Los apartados del Plan Nacional de Desarrollo que sirve de marco general a la planeación de las áreas relativas a las funciones del sujeto obligado;
+a) Las disposiciones de las Constituciones Políticas Federal y Estatal;
 
-Los apartados de los programas federales;
+b) Los tratados y convenciones internacionales suscritas por México;
 
-Los apartados del Plan Estatal de Desarrollo;
+c) Las leyes federales y estatales;
 
-Los programas estatales;
-
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
-
-Los programas regionales;
+d) Los reglamentos federales, estatales y municipales, y
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las evaluaciones y encuestas que hagan los sujetos obligados a programas financiados con recursos públicos; y
+e) Los decretos, acuerdos, criterios, políticas, reglas de operación y demás normas jurídicas generales;
+
+III. La información sobre la planeación del desarrollo, aplicable al y por el sujeto obligado, que comprende:
+
+a) Los apartados del Plan Nacional de Desarrollo que sirve de marco general a la planeación de las áreas relativas a las funciones del sujeto obligado;
+
+b) Los apartados de los programas federales;
+
+c) Los apartados del Plan Estatal de Desarrollo;
+
+d) Los programas estatales;
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
+
+e) Los programas regionales;
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
+
+f) Las evaluaciones y encuestas que hagan los sujetos obligados a programas financiados con recursos públicos; y
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los demás instrumentos de planeación no comprendidos en los incisos anteriores;
+g) Los demás instrumentos de planeación no comprendidos en los incisos anteriores;
 
-La información sobre la planeación estratégica gubernamental aplicable al y por el sujeto obligado, que comprende:
+IV. La información sobre la planeación estratégica gubernamental aplicable al y por el sujeto obligado, que comprende:
 
-El Plan General Institucional del poder, organismo o municipio correspondiente, con las modificaciones de cuando menos los últimos tres años;
+a) El Plan General Institucional del poder, organismo o municipio correspondiente, con las modificaciones de cuando menos los últimos tres años;
 
-Los programas operativos anuales, de cuando menos los últimos tres años;
+b) Los programas operativos anuales, de cuando menos los últimos tres años;
 
-Los manuales de organización;
+c) Los manuales de organización;
 
-Los manuales de operación;
+d) Los manuales de operación;
 
-Los manuales de procedimientos;
+e) Los manuales de procedimientos;
 
-Los manuales de servicios;
-
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
-
-Los protocolos;
+f) Los manuales de servicios;
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los indicadores que permitan rendir cuenta de sus objetivos y resultados; y
+g) Los protocolos;
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
+
+h) Los indicadores que permitan rendir cuenta de sus objetivos y resultados; y
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los demás instrumentos normativos internos aplicables;
+i) Los demás instrumentos normativos internos aplicables;
 
-La información financiera, patrimonial y administrativa, que comprende:
-
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
-
-Las partidas del Presupuesto de Egresos de la Federación y del Presupuesto de Egresos del Estado, así como los conceptos del clasificador por objeto del gasto, aplicables al y por el sujeto obligado, de cuando menos los últimos tres años;
+V. La información financiera, patrimonial y administrativa, que comprende:
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los ingresos extraordinarios recibidos por cualquier concepto, señalando el origen de los recursos, el nombre de los responsables de recibirlos, administrarlos y ejercerlos, así como el proyecto o programa donde serán aplicados;
-
-El presupuesto de egresos anual y, en su caso, el clasificador por objeto del gasto del sujeto obligado, de cuando menos los últimos tres años;
+a) Las partidas del Presupuesto de Egresos de la Federación y del Presupuesto de Egresos del Estado, así como los conceptos del clasificador por objeto del gasto, aplicables al y por el sujeto obligado, de cuando menos los últimos tres años;
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las convocatorias a concursos para ocupar cargos públicos y los resultados de los mismos;
+b) Los ingresos extraordinarios recibidos por cualquier concepto, señalando el origen de los recursos, el nombre de los responsables de recibirlos, administrarlos y ejercerlos, así como el proyecto o programa donde serán aplicados;
+
+c) El presupuesto de egresos anual y, en su caso, el clasificador por objeto del gasto del sujeto obligado, de cuando menos los últimos tres años;
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El organigrama del sujeto obligado, con las modificaciones de cuando menos los últimos tres años, así como la plantilla del personal del sujeto obligado, con las modificaciones de cuando menos los últimos tres años, en la que se incluya el número total de plazas del personal de base, del personal de confianza y las vacantes;
-
-Las remuneraciones mensuales por puesto, incluidas todas las prestaciones, estímulos o compensaciones;
+d) Las convocatorias a concursos para ocupar cargos públicos y los resultados de los mismos;
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las nóminas completas del sujeto obligado en las que se incluya las gratificaciones, primas, comisiones, dietas y estímulos, de cuando menos los últimos tres años, y en su caso, con sistema de búsqueda;
+e) El organigrama del sujeto obligado, con las modificaciones de cuando menos los últimos tres años, así como la plantilla del personal del sujeto obligado, con las modificaciones de cuando menos los últimos tres años, en la que se incluya el número total de plazas del personal de base, del personal de confianza y las vacantes;
+
+f) Las remuneraciones mensuales por puesto, incluidas todas las prestaciones, estímulos o compensaciones;
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
+
+g) Las nóminas completas del sujeto obligado en las que se incluya las gratificaciones, primas, comisiones, dietas y estímulos, de cuando menos los últimos tres años, y en su caso, con sistema de búsqueda;
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE NOVIEMBRE DE 2015*
 
-El listado de jubilados y pensionados y el monto que reciben;
+h) El listado de jubilados y pensionados y el monto que reciben;
 
-Los estados financieros mensuales, de cuando menos los últimos tres años;
+i) Los estados financieros mensuales, de cuando menos los últimos tres años;
 
-Los gastos de comunicación social, de cuando menos los últimos tres años, donde se señale cuando menos la fecha, monto y partida de la erogación, responsable directo de la autorización de la contratación, denominación del medio de comunicación contratado, descripción del servicio contratado, justificación y relación con alguna función o servicio públicos;
-
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
-
-El contrato de prestación de servicios o por honorarios, y el gasto realizado por concepto de pago de asesorías al sujeto obligado, donde se señale nombre de la empresa, institución o individuos, el concepto de cada una de las asesorías, así como el trabajo realizado;
+j) Los gastos de comunicación social, de cuando menos los últimos tres años, donde se señale cuando menos la fecha, monto y partida de la erogación, responsable directo de la autorización de la contratación, denominación del medio de comunicación contratado, descripción del servicio contratado, justificación y relación con alguna función o servicio públicos;
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los subsidios, en especie o en numerario, recibidos por el sujeto obligado, así como los otorgados por el sujeto obligado, en los que se señale lo siguiente:
+k) El contrato de prestación de servicios o por honorarios, y el gasto realizado por concepto de pago de asesorías al sujeto obligado, donde se señale nombre de la empresa, institución o individuos, el concepto de cada una de las asesorías, así como el trabajo realizado;
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
+
+l) Los subsidios, en especie o en numerario, recibidos por el sujeto obligado, así como los otorgados por el sujeto obligado, en los que se señale lo siguiente:
 
 1\. Área;
 
@@ -507,17 +507,17 @@ Los subsidios, en especie o en numerario, recibidos por el sujeto obligado, así
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El listado de personas físicas o jurídicas a quienes, por cualquier motivo, se les asigne o permita usar recursos públicos o, en los términos de las disposiciones aplicables, realicen actos de autoridad, así como los informes que dichas personas les entreguen sobre el uso y destino de dichos recursos;
+m) El listado de personas físicas o jurídicas a quienes, por cualquier motivo, se les asigne o permita usar recursos públicos o, en los términos de las disposiciones aplicables, realicen actos de autoridad, así como los informes que dichas personas les entreguen sobre el uso y destino de dichos recursos;
 
-Las cuentas públicas, las auditorías internas y externas, así como los demás informes de gestión financiera del sujeto obligado, de cuando menos los últimos tres años;
-
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
-
-Los padrones de proveedores o contratistas, de cuando menos los últimos tres años;
+n) Las cuentas públicas, las auditorías internas y externas, así como los demás informes de gestión financiera del sujeto obligado, de cuando menos los últimos tres años;
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-La información sobre adjudicaciones directas en materia de adquisiciones, obra pública, proyectos de inversión y prestación de servicios, de cuando menos los últimos tres años, que deberá contener, por lo menos, lo siguiente:
+ñ) Los padrones de proveedores o contratistas, de cuando menos los últimos tres años;
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
+
+o) La información sobre adjudicaciones directas en materia de adquisiciones, obra pública, proyectos de inversión y prestación de servicios, de cuando menos los últimos tres años, que deberá contener, por lo menos, lo siguiente:
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 9 DE SEPTIEMBRE DE 2021*
 
@@ -597,7 +597,7 @@ La información sobre adjudicaciones directas en materia de adquisiciones, obra 
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-La información sobre concursos por invitación y licitaciones públicas en materia de adquisiciones, obra pública, proyectos de inversión y prestación de servicios, de cuando menos los últimos tres años, que deberá contener, por lo menos, lo siguiente:
+p) La información sobre concursos por invitación y licitaciones públicas en materia de adquisiciones, obra pública, proyectos de inversión y prestación de servicios, de cuando menos los últimos tres años, que deberá contener, por lo menos, lo siguiente:
 
 1\. La convocatoria o invitación emitida, así como los fundamentos legales aplicados para llevarla a cabo;
 
@@ -629,107 +629,107 @@ La información sobre concursos por invitación y licitaciones públicas en mate
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El nombre, denominación o razón social y clave del Registro Federal de Contribuyentes de quienes se les hubiera cancelado o condonado algún crédito fiscal, los montos respectivos, así como la información estadística sobre las exenciones previstas en las disposiciones fiscales;
+q) El nombre, denominación o razón social y clave del Registro Federal de Contribuyentes de quienes se les hubiera cancelado o condonado algún crédito fiscal, los montos respectivos, así como la información estadística sobre las exenciones previstas en las disposiciones fiscales;
 
-Los inventarios de bienes muebles e inmuebles del sujeto obligado, de cuando menos los últimos tres años, donde se señale cuando menos la descripción, el valor, el régimen jurídico, y el uso o afectación del bien;
-
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
-
-Los gastos de representación, viáticos y viajes oficiales, su costo, itinerario, agenda y resultados;
-
-Las concesiones, licencias, permisos o autorizaciones otorgadas de los últimos tres años;
-
-Los decretos y expedientes relativos a las expropiaciones que realicen por utilidad pública;
+r) Los inventarios de bienes muebles e inmuebles del sujeto obligado, de cuando menos los últimos tres años, donde se señale cuando menos la descripción, el valor, el régimen jurídico, y el uso o afectación del bien;
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las pólizas de los cheques expedidos, con identificación del número de cheque o transferencia, monto y nombre del beneficiario, indicando el motivo de la erogación, en el que de manera detallada y completa se indique para qué se erogó el recurso público, o en su caso la descripción que aparezca en la factura correspondiente; siempre y cuando con ello se aporten los elementos cualitativos y cuantitativos de la finalidad del cheque o transferencia;
+s) Los gastos de representación, viáticos y viajes oficiales, su costo, itinerario, agenda y resultados;
 
-El estado de la deuda pública del sujeto obligado, donde se señale cuando menos responsable de la autorización, fecha de contratación, monto del crédito, tasa de interés, monto total amortizable, plazo de vencimiento, institución crediticia, objeto de aplicación y avance de aplicación de cada deuda contratada;
+t) Las concesiones, licencias, permisos o autorizaciones otorgadas de los últimos tres años;
 
-Los estados de cuenta bancarios que expiden las instituciones financieras, número de cuentas bancarias, estados financieros, cuentas de fideicomisos e inversiones, de cuando menos los últimos seis meses;
-
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
-
-La información en versión pública de las declaraciones patrimoniales de los servidores públicos que así lo determinen, en los sistemas habilitados para ello, de acuerdo a la normatividad aplicable; y
+u) Los decretos y expedientes relativos a las expropiaciones que realicen por utilidad pública;
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El registro de los procedimientos de responsabilidad administrativa, con indicación del número de expediente, fecha de ingreso, nombre del denunciante, nombre y cargo del denunciado, causa del procedimiento, estado procesal y, en su caso, la sanción impuesta;
+v) Las pólizas de los cheques expedidos, con identificación del número de cheque o transferencia, monto y nombre del beneficiario, indicando el motivo de la erogación, en el que de manera detallada y completa se indique para qué se erogó el recurso público, o en su caso la descripción que aparezca en la factura correspondiente; siempre y cuando con ello se aporten los elementos cualitativos y cuantitativos de la finalidad del cheque o transferencia;
 
-La información sobre la gestión pública, que comprende:
+w) El estado de la deuda pública del sujeto obligado, donde se señale cuando menos responsable de la autorización, fecha de contratación, monto del crédito, tasa de interés, monto total amortizable, plazo de vencimiento, institución crediticia, objeto de aplicación y avance de aplicación de cada deuda contratada;
 
-Las funciones públicas que realiza el sujeto obligado, donde se señale cuando menos el fundamento legal, la descripción de la función pública, así como los recursos materiales, humanos y financieros asignados para la realización de la función pública;
-
-Los servicios públicos que presta el sujeto obligado, donde se señale cuando menos la descripción y cobertura del servicio público; los recursos materiales, humanos y financieros asignados para la prestación del servicio público, y el número y tipo de beneficiarios directos e indirectos del servicio público;
-
-Las obras públicas que realiza el sujeto obligado, de cuando menos los últimos tres años, donde se señale cuando menos la descripción y ubicación de la obra; el ejecutor y supervisor de la obra; el costo inicial y final; la superficie construida por metros cuadrados; costo por metro cuadrado; su relación con los instrumentos de planeación del desarrollo, y el número y tipo de beneficiarios directos e indirectos de la obra;
-
-Los programas sociales que aplica el sujeto obligado, de cuando menos los últimos tres años, donde se señale cuando menos los objetivos, metas, presupuesto y reglas de operación del programa; los requisitos, trámites y formatos para ser beneficiario; la entidad pública ejecutora, el responsable directo, número de personal que lo aplica y el costo de operación del programa; el padrón de beneficiarios del programa, y la medición de avances de la ejecución del gasto, y el cumplimiento de metas y objetivos del programa, incluida la metodología empleada;
-
-Las políticas públicas que elabora y aplica el sujeto obligado, de cuando menos los últimos tres años;
-
-Los convenios, contratos y demás instrumentos jurídicos suscritos por el sujeto obligado, de cuando menos los últimos tres años;
+x) Los estados de cuenta bancarios que expiden las instituciones financieras, número de cuentas bancarias, estados financieros, cuentas de fideicomisos e inversiones, de cuando menos los últimos seis meses;
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las concesiones, licencias, permisos, autorizaciones y demás actos administrativos otorgados por el sujeto obligado, de cuando menos los últimos tres años, en el que se incluyan los requisitos para acceder a ellos y, en su caso, los formatos correspondientes;
-
-La agenda diaria de actividades del sujeto obligado, de cuando menos el último mes;
-
-El lugar, día y hora de las todas (sic) las reuniones o sesiones de sus órganos colegiados, junto con el orden del día y una relación detallada de los asuntos a tratar, así como la indicación del lugar y forma en que se puedan consultar los documentos públicos relativos, con cuando menos veinticuatro horas anteriores a la celebración de dicha reunión o sesión;
+y) La información en versión pública de las declaraciones patrimoniales de los servidores públicos que así lo determinen, en los sistemas habilitados para ello, de acuerdo a la normatividad aplicable; y
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las versiones estenográficas, así como las actas o minutas de las reuniones o sesiones de sus órganos colegiados;
+z) El registro de los procedimientos de responsabilidad administrativa, con indicación del número de expediente, fecha de ingreso, nombre del denunciante, nombre y cargo del denunciado, causa del procedimiento, estado procesal y, en su caso, la sanción impuesta;
+
+VI. La información sobre la gestión pública, que comprende:
+
+a) Las funciones públicas que realiza el sujeto obligado, donde se señale cuando menos el fundamento legal, la descripción de la función pública, así como los recursos materiales, humanos y financieros asignados para la realización de la función pública;
+
+b) Los servicios públicos que presta el sujeto obligado, donde se señale cuando menos la descripción y cobertura del servicio público; los recursos materiales, humanos y financieros asignados para la prestación del servicio público, y el número y tipo de beneficiarios directos e indirectos del servicio público;
+
+c) Las obras públicas que realiza el sujeto obligado, de cuando menos los últimos tres años, donde se señale cuando menos la descripción y ubicación de la obra; el ejecutor y supervisor de la obra; el costo inicial y final; la superficie construida por metros cuadrados; costo por metro cuadrado; su relación con los instrumentos de planeación del desarrollo, y el número y tipo de beneficiarios directos e indirectos de la obra;
+
+d) Los programas sociales que aplica el sujeto obligado, de cuando menos los últimos tres años, donde se señale cuando menos los objetivos, metas, presupuesto y reglas de operación del programa; los requisitos, trámites y formatos para ser beneficiario; la entidad pública ejecutora, el responsable directo, número de personal que lo aplica y el costo de operación del programa; el padrón de beneficiarios del programa, y la medición de avances de la ejecución del gasto, y el cumplimiento de metas y objetivos del programa, incluida la metodología empleada;
+
+e) Las políticas públicas que elabora y aplica el sujeto obligado, de cuando menos los últimos tres años;
+
+f) Los convenios, contratos y demás instrumentos jurídicos suscritos por el sujeto obligado, de cuando menos los últimos tres años;
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-La integración, la regulación básica y las actas de las reuniones de los consejos ciudadanos reconocidos oficialmente por el sujeto obligado con el propósito de que la ciudadanía participe o vigile la actividad de sus órganos y dependencias;
+g) Las concesiones, licencias, permisos, autorizaciones y demás actos administrativos otorgados por el sujeto obligado, de cuando menos los últimos tres años, en el que se incluyan los requisitos para acceder a ellos y, en su caso, los formatos correspondientes;
+
+h) La agenda diaria de actividades del sujeto obligado, de cuando menos el último mes;
+
+i) El lugar, día y hora de las todas (sic) las reuniones o sesiones de sus órganos colegiados, junto con el orden del día y una relación detallada de los asuntos a tratar, así como la indicación del lugar y forma en que se puedan consultar los documentos públicos relativos, con cuando menos veinticuatro horas anteriores a la celebración de dicha reunión o sesión;
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los informes trimestrales y anuales de actividades del sujeto obligado, de cuando menos los últimos tres años;
+j) Las versiones estenográficas, así como las actas o minutas de las reuniones o sesiones de sus órganos colegiados;
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
+
+k) La integración, la regulación básica y las actas de las reuniones de los consejos ciudadanos reconocidos oficialmente por el sujeto obligado con el propósito de que la ciudadanía participe o vigile la actividad de sus órganos y dependencias;
+
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
+
+l) Los informes trimestrales y anuales de actividades del sujeto obligado, de cuando menos los últimos tres años;
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las recomendaciones emitidas por los órganos públicos del Estado mexicano u organismos internacionales garantes de los derechos humanos, así como las acciones que han llevado a cabo para su atención; y
+m) Las recomendaciones emitidas por los órganos públicos del Estado mexicano u organismos internacionales garantes de los derechos humanos, así como las acciones que han llevado a cabo para su atención; y
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las estadísticas que generen en cumplimiento de sus facultades, competencias o funciones con la mayor desagregación posible;
+n) Las estadísticas que generen en cumplimiento de sus facultades, competencias o funciones con la mayor desagregación posible;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las versiones públicas de las resoluciones y laudos que emitan los sujetos obligados, en procesos o procedimientos seguidos en forma de juicio y que hayan causado estado;
+VII. Las versiones públicas de las resoluciones y laudos que emitan los sujetos obligados, en procesos o procedimientos seguidos en forma de juicio y que hayan causado estado;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los mecanismos e instrumentos de participación ciudadana que puedan acceder o ejercer ante el sujeto obligado;
+VIII. Los mecanismos e instrumentos de participación ciudadana que puedan acceder o ejercer ante el sujeto obligado;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-La información pública ordinaria, proactiva o focalizada que considere el sujeto obligado, por sí o a propuesta del Instituto;
+IX. La información pública ordinaria, proactiva o focalizada que considere el sujeto obligado, por sí o a propuesta del Instituto;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las condiciones generales de trabajo, contratos o convenios que regulen las relaciones laborales del personal de base o de confianza, así como los recursos públicos económicos, en especie o donativos, que sean entregados a los sindicatos y ejerzan como recursos públicos;
+X. Las condiciones generales de trabajo, contratos o convenios que regulen las relaciones laborales del personal de base o de confianza, así como los recursos públicos económicos, en especie o donativos, que sean entregados a los sindicatos y ejerzan como recursos públicos;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los estudios financiados con recursos públicos;
+XI. Los estudios financiados con recursos públicos;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los ingresos recibidos por cualquier concepto señalando el nombre de los responsables de recibirlos, administrarlos y ejercerlos, así como su destino, indicando el destino de cada uno de ellos;
+XII. Los ingresos recibidos por cualquier concepto señalando el nombre de los responsables de recibirlos, administrarlos y ejercerlos, así como su destino, indicando el destino de cada uno de ellos;
 
 *REFORMADA, P.O. 19 DE NOVIEMBRE DE 2019*
 
-El catálogo de disposición y guía de archivo documental; los dictámenes de baja y actas de baja documental y transferencia secundaria, programa e informe anual de desarrollo archivístico y actas de documentación siniestrada; así como, los resultados de las auditorías archivísticas, las determinaciones y resoluciones del Consejo Estatal de Archivos; y
+XIII. El catálogo de disposición y guía de archivo documental; los dictámenes de baja y actas de baja documental y transferencia secundaria, programa e informe anual de desarrollo archivístico y actas de documentación siniestrada; así como, los resultados de las auditorías archivísticas, las determinaciones y resoluciones del Consejo Estatal de Archivos; y
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-La demás información pública a que obliguen las disposiciones federales y la Ley General de Contabilidad Gubernamental, así como aquella que se genere por la ejecución del gasto público con recursos federales.
+XIV. La demás información pública a que obliguen las disposiciones federales y la Ley General de Contabilidad Gubernamental, así como aquella que se genere por la ejecución del gasto público con recursos federales.
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
@@ -743,97 +743,97 @@ Información Fundamental - Poder Legislativo y la Auditoría Superior del Estado
 
 1\. Es información pública fundamental del Poder Legislativo:
 
-La obligatoria para todos los sujetos obligados;
+I. La obligatoria para todos los sujetos obligados;
 
-La integración de la Asamblea, los órganos directivos, las comisiones y los comités;
+II. La integración de la Asamblea, los órganos directivos, las comisiones y los comités;
 
-La agenda legislativa de la Legislatura;
+III. La agenda legislativa de la Legislatura;
 
-Los programas anuales de trabajo de las comisiones y los comités;
+IV. Los programas anuales de trabajo de las comisiones y los comités;
 
-La legislación vigente del Estado;
+V. La legislación vigente del Estado;
 
-Las exposiciones de motivos de las leyes vigentes del Estado y sus reformas;
+VI. Las exposiciones de motivos de las leyes vigentes del Estado y sus reformas;
 
-Los decretos expedidos por el Congreso del Estado;
+VII. Los decretos expedidos por el Congreso del Estado;
 
-Los acuerdos aprobados por el Congreso del Estado;
+VIII. Los acuerdos aprobados por el Congreso del Estado;
 
-Los órdenes del día de las sesiones de la Asamblea y de las reuniones de trabajo de los órganos directivos, las comisiones y los comités;
+IX. Los órdenes del día de las sesiones de la Asamblea y de las reuniones de trabajo de los órganos directivos, las comisiones y los comités;
 
-Las actas de las sesiones de la Asamblea y de las reuniones de trabajo de los órganos directivos, las comisiones y los comités;
+X. Las actas de las sesiones de la Asamblea y de las reuniones de trabajo de los órganos directivos, las comisiones y los comités;
 
-La gaceta parlamentaria y el diario de los debates;
+XI. La gaceta parlamentaria y el diario de los debates;
 
-Los archivos electrónicos de video y audio de las sesiones de la Asamblea;
+XII. Los archivos electrónicos de video y audio de las sesiones de la Asamblea;
 
-Las iniciativas de ley, decreto o acuerdo legislativo presentadas, y el estado que guardan;
-
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
-
-La estadística de asistencias de las sesiones de la Asamblea, Junta de Coordinación Política, los órganos directivos y administrativos, las comisiones y los comités, que contenga el nombre de los diputados;
+XIII. Las iniciativas de ley, decreto o acuerdo legislativo presentadas, y el estado que guardan;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-La estadística de intervenciones y tiempo en tribuna de los diputados participantes, así como el sentido de su voto en las votaciones nominales en la Asamblea, Junta de Coordinación Política, comisiones y comités;
+XIV. La estadística de asistencias de las sesiones de la Asamblea, Junta de Coordinación Política, los órganos directivos y administrativos, las comisiones y los comités, que contenga el nombre de los diputados;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los recursos materiales, humanos y financieros asignados a las fracciones parlamentarías, diputados independientes, los órganos directivos, las comisiones, los comités, los órganos administrativos y los órganos técnicos;
-
-La lista de los beneméritos del Estado declarados por decreto del Congreso;
+XV. La estadística de intervenciones y tiempo en tribuna de los diputados participantes, así como el sentido de su voto en las votaciones nominales en la Asamblea, Junta de Coordinación Política, comisiones y comités;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-En materia de fiscalización superior:
+XVI. Los recursos materiales, humanos y financieros asignados a las fracciones parlamentarías, diputados independientes, los órganos directivos, las comisiones, los comités, los órganos administrativos y los órganos técnicos;
 
-El Programa Anual de Actividades de la Unidad de Vigilancia;
+XVII. La lista de los beneméritos del Estado declarados por decreto del Congreso;
 
-Las normas del sistema de evaluación del desempeño; y
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El registro de los créditos fiscales aprobados con motivo del rechazo de cuentas públicas;
+XVIII. En materia de fiscalización superior:
 
-Los dictámenes de cuenta pública, una vez aprobados por el Congreso del Estado;
+a) El Programa Anual de Actividades de la Unidad de Vigilancia;
 
-En materia de responsabilidades de los servidores públicos:
+b) Las normas del sistema de evaluación del desempeño; y
 
-El registro de los juicios políticos, con indicación del número de expediente, fecha de ingreso, nombre del denunciante, nombre y cargo del denunciado y estado procesal;
+c) El registro de los créditos fiscales aprobados con motivo del rechazo de cuentas públicas;
+
+d) Los dictámenes de cuenta pública, una vez aprobados por el Congreso del Estado;
+
+XIX. En materia de responsabilidades de los servidores públicos:
+
+a) El registro de los juicios políticos, con indicación del número de expediente, fecha de ingreso, nombre del denunciante, nombre y cargo del denunciado y estado procesal;
 
 (NOTA: EL 24 DE SEPTIEMBRE DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS SUBAPARTADOS VIII.2., VIII.3. Y VIII.4., ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 99/2016, DECLARÓ LA INVALIDEZ DE LA DEROGACIÓN DEL INCISO B), DE LA FRACCIÓN XIX, DEL NUMERAL 1 DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS EL 25 DE SEPTIEMBRE DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).
 
-(DEROGADO, P.O. 20 DE AGOSTO DE 2016)
+b) (DEROGADO, P.O. 20 DE AGOSTO DE 2016)
 
-Las resoluciones finales de los juicios de procedencia penal, juicios políticos y de responsabilidad administrativa, y
+c) Las resoluciones finales de los juicios de procedencia penal, juicios políticos y de responsabilidad administrativa, y
 
-La lista de los servidores públicos que no hayan presentado su declaración de situación patrimonial, conforme a la ley, y
+d) La lista de los servidores públicos que no hayan presentado su declaración de situación patrimonial, conforme a la ley, y
 
-La que establezca el Reglamento Interno de Información Pública del Poder Legislativo.
+XX. La que establezca el Reglamento Interno de Información Pública del Poder Legislativo.
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE NOVIEMBRE DE 2015*
 
 2\. Es información pública fundamental de la Auditoría Superior del Estado de Jalisco:
 
-Las normas, manuales, procedimientos, métodos y sistemas de contabilidad que utilice de acuerdo a la Ley General de Contabilidad Gubernamental;
+I. Las normas, manuales, procedimientos, métodos y sistemas de contabilidad que utilice de acuerdo a la Ley General de Contabilidad Gubernamental;
 
-Las normas del sistema de entrega de cuentas públicas y estados financieros que utilice de acuerdo a la Ley General de Contabilidad Gubernamental;
+II. Las normas del sistema de entrega de cuentas públicas y estados financieros que utilice de acuerdo a la Ley General de Contabilidad Gubernamental;
 
-Las normas y criterios para las auditorías que utilice de acuerdo a la Ley General de Contabilidad Gubernamental;
+III. Las normas y criterios para las auditorías que utilice de acuerdo a la Ley General de Contabilidad Gubernamental;
 
-Las normas del sistema de archivo de libros y documentos justificativos y comprobatorios del ingreso y gasto público que utilice de acuerdo a la Ley General de Contabilidad Gubernamental;
+IV. Las normas del sistema de archivo de libros y documentos justificativos y comprobatorios del ingreso y gasto público que utilice de acuerdo a la Ley General de Contabilidad Gubernamental;
 
-Las bases para la entrega recepción de la documentación comprobatoria y justificativa de las cuentas públicas que utilice de acuerdo a la Ley General de Contabilidad Gubernamental;
+V. Las bases para la entrega recepción de la documentación comprobatoria y justificativa de las cuentas públicas que utilice de acuerdo a la Ley General de Contabilidad Gubernamental;
 
-Los lineamientos de estandarización de formatos electrónicos e impresos;
+VI. Los lineamientos de estandarización de formatos electrónicos e impresos;
 
-El Programa Anual de Actividades de la Auditoría Superior del Estado;
+VII. El Programa Anual de Actividades de la Auditoría Superior del Estado;
 
-El registro de cuentas públicas e informes de gestión financiera entregados por las entidades fiscalizadas con indicación del estado procedimental que guardan;
+VIII. El registro de cuentas públicas e informes de gestión financiera entregados por las entidades fiscalizadas con indicación del estado procedimental que guardan;
 
-Los expedientes con motivo de la fiscalización de las cuentas públicas y de la evaluación del desempeño gubernamental, una vez que exista resolución final;
+IX. Los expedientes con motivo de la fiscalización de las cuentas públicas y de la evaluación del desempeño gubernamental, una vez que exista resolución final;
 
-Las versiones públicas de los informes de las auditorías al ejercicio presupuestal de cada sujeto obligado que se realicen y, en su caso, las aclaraciones que correspondan, una vez presentados a la Comisión de Vigilancia; y
+X. Las versiones públicas de los informes de las auditorías al ejercicio presupuestal de cada sujeto obligado que se realicen y, en su caso, las aclaraciones que correspondan, una vez presentados a la Comisión de Vigilancia; y
 
-La demás que establezcan otras disposiciones aplicables.
+XI. La demás que establezcan otras disposiciones aplicables.
 
 ###### Artículo 10.
 
@@ -841,43 +841,43 @@ Información fundamental - Poder Ejecutivo
 
 1\. Es información pública fundamental del Poder Ejecutivo del Estado:
 
-La obligatoria para todos los sujetos obligados;
+I. La obligatoria para todos los sujetos obligados;
 
-Los reglamentos, decretos, acuerdos y demás disposiciones jurídicas expedidas por el Gobernador del Estado;
+II. Los reglamentos, decretos, acuerdos y demás disposiciones jurídicas expedidas por el Gobernador del Estado;
 
-Los instrumentos de planeación del desarrollo del Estado y los regionales vigentes y sus modificaciones de cuando menos los últimos tres años;
+III. Los instrumentos de planeación del desarrollo del Estado y los regionales vigentes y sus modificaciones de cuando menos los últimos tres años;
 
-Los reglamentos internos, manuales y programas operativos anuales de toda dependencia o entidad pública estatal vigentes y de cuando menos los tres años anteriores;
+IV. Los reglamentos internos, manuales y programas operativos anuales de toda dependencia o entidad pública estatal vigentes y de cuando menos los tres años anteriores;
 
-Las observaciones presentadas a las leyes o decretos del Congreso, una vez que son turnadas por la Asamblea a las comisiones correspondientes;
+V. Las observaciones presentadas a las leyes o decretos del Congreso, una vez que son turnadas por la Asamblea a las comisiones correspondientes;
 
-El periódico oficial El Estado de Jalisco;
+VI. El periódico oficial El Estado de Jalisco;
 
-La información de los registros públicos que opere, sin afectar la información confidencial contenida;
+VII. La información de los registros públicos que opere, sin afectar la información confidencial contenida;
 
-Las transferencias presupuestales autorizadas por el Gobernador del Estado, donde se señale como mínimo, las partidas de origen y destino, el monto, la fecha y la justificación de la transferencia;
+VIII. Las transferencias presupuestales autorizadas por el Gobernador del Estado, donde se señale como mínimo, las partidas de origen y destino, el monto, la fecha y la justificación de la transferencia;
 
-Los recursos materiales, humanos y financieros asignados a cada dependencia y entidad de la administración pública estatal, detallando los correspondientes a cada unidad administrativa al interior de las mismas;
+IX. Los recursos materiales, humanos y financieros asignados a cada dependencia y entidad de la administración pública estatal, detallando los correspondientes a cada unidad administrativa al interior de las mismas;
 
-La lista de los servidores públicos del Poder Ejecutivo que no hayan presentado su declaración de situación patrimonial, conforme a la ley;
+X. La lista de los servidores públicos del Poder Ejecutivo que no hayan presentado su declaración de situación patrimonial, conforme a la ley;
 
-Las estadísticas e indicadores relativos a la procuración de justicia;
+XI. Las estadísticas e indicadores relativos a la procuración de justicia;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El informe de los procedimientos administrativos de responsabilidad de los notarios en los que participe, una vez que hayan sido publicados en el Periódico Oficial "El Estado de Jalisco";
+XII. El informe de los procedimientos administrativos de responsabilidad de los notarios en los que participe, una vez que hayan sido publicados en el Periódico Oficial "El Estado de Jalisco";
 
 *REFORMADA, P.O. 2 DE MARZO DE 2017*
 
-El procedimiento para el otorgamiento de becas e incorporación de estudios en el ámbito estatal, así como el listado de resultados;
+XIII. El procedimiento para el otorgamiento de becas e incorporación de estudios en el ámbito estatal, así como el listado de resultados;
 
 *REFORMADA, P.O. 2 DE MARZO DE 2017*
 
-La información relativa a la implementación del Presupuesto Participativo desde su planeación hasta su ejecución; y
+XIV. La información relativa a la implementación del Presupuesto Participativo desde su planeación hasta su ejecución; y
 
 *ADICIONADA, P.O. 2 DE MARZO DE 2017*
 
-La que establezca el Reglamento Interno de Información Pública del Poder Ejecutivo y la Administración Pública Estatal.
+XV. La que establezca el Reglamento Interno de Información Pública del Poder Ejecutivo y la Administración Pública Estatal.
 
 ###### Artículo 10-Bis.
 
@@ -887,15 +887,15 @@ Información Fundamental - Colegio de Notarios del Estado de Jalisco.
 
 1\. Es información fundamental del Colegio de Notarios del Estado de Jalisco:
 
-El domicilio, teléfono y correo electrónico de los notarios públicos que actúen en cada región notarial;
+I. El domicilio, teléfono y correo electrónico de los notarios públicos que actúen en cada región notarial;
 
-Los días y horarios de atención al público por cada sede notarial;
+II. Los días y horarios de atención al público por cada sede notarial;
 
-Los notarios públicos que presten sus servicios en virtud de convenio de asociación notarial;
+III. Los notarios públicos que presten sus servicios en virtud de convenio de asociación notarial;
 
-El arancel que corresponda a cada acto notarial; y
+IV. El arancel que corresponda a cada acto notarial; y
 
-Aquella que a juicio del Colegio de Notarios del Estado de Jalisco, sea de utilidad para el público y el mejor desempeño de la función notarial.
+V. Aquella que a juicio del Colegio de Notarios del Estado de Jalisco, sea de utilidad para el público y el mejor desempeño de la función notarial.
 
 ###### Artículo 11.
 
@@ -905,73 +905,73 @@ Información fundamental - Poder Judicial
 
 1\. Es información pública fundamental del Poder Judicial del Estado:
 
-La obligatoria para todos los sujetos obligados;
+I. La obligatoria para todos los sujetos obligados;
 
-El calendario anual de días hábiles para el Poder Judicial;
+II. El calendario anual de días hábiles para el Poder Judicial;
 
-Los nombramientos de magistrados, jueces y secretarios del Poder Judicial;
-
-*REFORMADA, P.O. 5 DE DICIEMBRE DE 2018*
-
-El orden del día de las sesiones del Supremo Tribunal de Justicia, del Instituto de Justicia Alternativa y del Consejo de la Judicatura del Poder Judicial;
+III. Los nombramientos de magistrados, jueces y secretarios del Poder Judicial;
 
 *REFORMADA, P.O. 5 DE DICIEMBRE DE 2018*
 
-Los acuerdos de asuntos no jurisdiccionales, aprobados por el pleno y las Salas del Supremo Tribunal de Justicia, el Instituto de Justicia Alternativa y del Consejo de la Judicatura del Poder Judicial;
+IV. El orden del día de las sesiones del Supremo Tribunal de Justicia, del Instituto de Justicia Alternativa y del Consejo de la Judicatura del Poder Judicial;
 
 *REFORMADA, P.O. 5 DE DICIEMBRE DE 2018*
 
-Las versiones estenográficas de las sesiones públicas y las actas de las sesiones del pleno del Supremo Tribunal de Justicia, del Instituto de Justicia Alternativa y del Consejo de la Judicatura del Poder Judicial;
+V. Los acuerdos de asuntos no jurisdiccionales, aprobados por el pleno y las Salas del Supremo Tribunal de Justicia, el Instituto de Justicia Alternativa y del Consejo de la Judicatura del Poder Judicial;
 
-Los libros de registro de los asuntos jurisdiccionales llevados ante los órganos judiciales;
+*REFORMADA, P.O. 5 DE DICIEMBRE DE 2018*
 
-El Boletín Judicial y demás órganos de difusión y publicación oficial del Poder Judicial;
+VI. Las versiones estenográficas de las sesiones públicas y las actas de las sesiones del pleno del Supremo Tribunal de Justicia, del Instituto de Justicia Alternativa y del Consejo de la Judicatura del Poder Judicial;
 
-Los acuerdos de trámite llevados ante los órganos judiciales;
+VII. Los libros de registro de los asuntos jurisdiccionales llevados ante los órganos judiciales;
+
+VIII. El Boletín Judicial y demás órganos de difusión y publicación oficial del Poder Judicial;
+
+IX. Los acuerdos de trámite llevados ante los órganos judiciales;
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2020*
 
-Las versiones públicas de las sentencias emitidas por cualquier órgano judicial y los convenios del Instituto de Justicia Alternativa.
+X. Las versiones públicas de las sentencias emitidas por cualquier órgano judicial y los convenios del Instituto de Justicia Alternativa.
 
 *REFORMADA, P.O. 5 DE DICIEMBRE DE 2018*
 
-La jurisprudencia que emita el Supremo Tribunal de Justicia;
+XI. La jurisprudencia que emita el Supremo Tribunal de Justicia;
 
-Los montos recibidos por concepto de fianzas y depósitos judiciales y el responsable del resguardo;
-
-*REFORMADA, P.O. 5 DE DICIEMBRE DE 2018*
-
-Las estadísticas del Supremo Tribunal de Justicia y juzgados, así como del Instituto de Justicia Alternativa, de cuando menos los últimos tres años, donde se señale cuando menos el número de asuntos ingresados y resueltos, así como los porcentajes de asuntos en trámite según las clasificaciones por tipo de asunto y las que determine el Poder Judicial;
+XII. Los montos recibidos por concepto de fianzas y depósitos judiciales y el responsable del resguardo;
 
 *REFORMADA, P.O. 5 DE DICIEMBRE DE 2018*
 
-Los recursos materiales, humanos y financieros asignados al Supremo Tribunal de Justicia, a cada sala, juzgado, órgano y unidad administrativa no jurisdiccional;
+XIII. Las estadísticas del Supremo Tribunal de Justicia y juzgados, así como del Instituto de Justicia Alternativa, de cuando menos los últimos tres años, donde se señale cuando menos el número de asuntos ingresados y resueltos, así como los porcentajes de asuntos en trámite según las clasificaciones por tipo de asunto y las que determine el Poder Judicial;
 
-La lista de los servidores públicos del Poder Judicial que no hayan presentado su declaración de situación patrimonial, conforme a la ley;
+*REFORMADA, P.O. 5 DE DICIEMBRE DE 2018*
 
-Los dictámenes técnicos sobre la actuación y desempeño de los magistrados del Poder Judicial;
+XIV. Los recursos materiales, humanos y financieros asignados al Supremo Tribunal de Justicia, a cada sala, juzgado, órgano y unidad administrativa no jurisdiccional;
 
-(DEROGADA, P.O. 5 DE DICIEMBRE DE 2018)
+XV. La lista de los servidores públicos del Poder Judicial que no hayan presentado su declaración de situación patrimonial, conforme a la ley;
 
-(DEROGADA, P.O. 5 DE DICIEMBRE DE 2018)
+XVI. Los dictámenes técnicos sobre la actuación y desempeño de los magistrados del Poder Judicial;
 
-(DEROGADA, P.O. 5 DE DICIEMBRE DE 2018)
+XVII. (DEROGADA, P.O. 5 DE DICIEMBRE DE 2018)
 
-Las actas de las visitas de inspección a los juzgados del Poder Judicial;
+XVIII. (DEROGADA, P.O. 5 DE DICIEMBRE DE 2018)
 
-Las convocatorias del sistema de carrera judicial;
+XIX. (DEROGADA, P.O. 5 DE DICIEMBRE DE 2018)
+
+XX. Las actas de las visitas de inspección a los juzgados del Poder Judicial;
+
+XXI. Las convocatorias del sistema de carrera judicial;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-La relacionada con los procesos por medio de los cuales fueron designados los jueces y magistrados;
+XXII. La relacionada con los procesos por medio de los cuales fueron designados los jueces y magistrados;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-La lista de las personas acreditadas como auxiliares de la administración de justicia; y
+XXIII. La lista de las personas acreditadas como auxiliares de la administración de justicia; y
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-La que establezca el Reglamento Interno de Información Pública del Poder Judicial del Estado.
+XXIV. La que establezca el Reglamento Interno de Información Pública del Poder Judicial del Estado.
 
 ###### Artículo 11-Bis.
 
@@ -985,43 +985,43 @@ Información fundamental- Tribunal Electoral del Estado de Jalisco.
 
 *ADICIONADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-La obligatoria para todos los sujetos obligados;
+I. La obligatoria para todos los sujetos obligados;
 
 *ADICIONADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El orden del día de sus sesiones;
+II. El orden del día de sus sesiones;
 
 *ADICIONADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Sus acuerdos emitidos;
+III. Sus acuerdos emitidos;
 
 *ADICIONADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las versiones estenográficas de sus sesiones públicas y las actas de sesiones;
+IV. Las versiones estenográficas de sus sesiones públicas y las actas de sesiones;
 
 *ADICIONADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El calendario anual de días hábiles;
+V. El calendario anual de días hábiles;
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2020*
 
-Las versiones públicas de las sentencias emitidas;
+VI. Las versiones públicas de las sentencias emitidas;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 5 DE DICIEMBRE DE 2018*
 
-El Programa Anual de Investigación y Capacitación Electoral;
+VII. El Programa Anual de Investigación y Capacitación Electoral;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 5 DE DICIEMBRE DE 2018*
 
-El registro de investigadores adscritos al Instituto de Investigaciones y Capacitación Electoral;
+VIII. El registro de investigadores adscritos al Instituto de Investigaciones y Capacitación Electoral;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 5 DE DICIEMBRE DE 2018*
 
-El informe anual de actividades del Instituto de Investigaciones y Capacitación Electoral; y
+IX. El informe anual de actividades del Instituto de Investigaciones y Capacitación Electoral; y
 
 *REFORMADA [N. DE E. REUBICADA], P.O. 5 DE DICIEMBRE DE 2018*
 
-La demás que acuerde su Pleno.
+X. La demás que acuerde su Pleno.
 
 ###### Artículo 11-Ter.
 
@@ -1035,31 +1035,31 @@ Información fundamental-Tribunal de Justicia Administrativa del Estado de Jalis
 
 *ADICIONADA, P.O. 5 DE DICIEMBRE DE 2018*
 
-La obligatoria para todos los sujetos obligados;
+I. La obligatoria para todos los sujetos obligados;
 
 *ADICIONADA, P.O. 5 DE DICIEMBRE DE 2018*
 
-El orden del día de sus sesiones;
+II. El orden del día de sus sesiones;
 
 *ADICIONADA, P.O. 5 DE DICIEMBRE DE 2018*
 
-Sus acuerdos emitidos;
+III. Sus acuerdos emitidos;
 
 *ADICIONADA, P.O. 5 DE DICIEMBRE DE 2018*
 
-Las versiones estenográficas de sus sesiones públicas y las actas de sesiones;
+IV. Las versiones estenográficas de sus sesiones públicas y las actas de sesiones;
 
 *ADICIONADA, P.O. 5 DE DICIEMBRE DE 2018*
 
-El calendario anual de días hábiles;
+V. El calendario anual de días hábiles;
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2020*
 
-Las versiones públicas de las sentencias emitidas; y
+VI. Las versiones públicas de las sentencias emitidas; y
 
 *ADICIONADA, P.O. 5 DE DICIEMBRE DE 2018*
 
-La demás que acuerde su Pleno.
+VII. La demás que acuerde su Pleno.
 
 ###### Artículo 12.
 
@@ -1067,73 +1067,73 @@ Información fundamental - Instituto
 
 1\. Es información pública fundamental del Instituto:
 
-La obligatoria para todos los sujetos obligados;
+I. La obligatoria para todos los sujetos obligados;
 
-Los instrumentos internacionales, la legislación nacional, la legislación de las entidades federativas, y las disposiciones reglamentarias y administrativas del Estado y municipales, en materia de información pública, vigentes;
+II. Los instrumentos internacionales, la legislación nacional, la legislación de las entidades federativas, y las disposiciones reglamentarias y administrativas del Estado y municipales, en materia de información pública, vigentes;
 
-El reglamento marco de información pública para sujetos obligados;
+III. El reglamento marco de información pública para sujetos obligados;
 
-El manual general de acceso a la información pública, para uso general;
-
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
-
-Los lineamientos estatales que esta ley le obliga a emitir;
+IV. El manual general de acceso a la información pública, para uso general;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El catálogo de sujetos obligados, especificando el nombre y página de internet;
-
-Los formatos guía que elabore para uso de la población;
-
-El registro de validación de los sistemas electrónicos de publicación de información pública fundamental y recepción de solicitudes de información pública de libre acceso, de los sujetos obligados;
+V. Los lineamientos estatales que esta ley le obliga a emitir;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los acuerdos y resultados de las evaluaciones de los sujetos obligados sobre el cumplimiento de la Ley;
+VI. El catálogo de sujetos obligados, especificando el nombre y página de internet;
 
-Los estudios, investigaciones y publicaciones sobre información pública, que realice o patrocine;
+VII. Los formatos guía que elabore para uso de la población;
 
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
-
-Las resoluciones definitivas de los procedimientos y recursos que conozca, incluyendo la relación de observaciones, acuerdos y puntos resolutivos, su seguimiento y las respuestas entregadas por los sujetos obligados a los solicitantes en cumplimiento de las resoluciones;
-
-La relación de las investigaciones y auditorías realizadas y las recomendaciones públicas emitidas;
-
-La relación de las sanciones firmes impuestas;
-
-Los acuerdos que emita sobre la interpretación de la ley en el orden administrativo;
-
-Los convenios celebrados con sujetos obligados y autoridades en materia de información pública;
-
-Los informes anuales de actividades y de evaluación general de acceso a la información pública en el Estado;
+VIII. El registro de validación de los sistemas electrónicos de publicación de información pública fundamental y recepción de solicitudes de información pública de libre acceso, de los sujetos obligados;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las sentencias, ejecutorias o suspensiones judiciales que existan en contra de sus resoluciones;
+IX. Los acuerdos y resultados de las evaluaciones de los sujetos obligados sobre el cumplimiento de la Ley;
+
+X. Los estudios, investigaciones y publicaciones sobre información pública, que realice o patrocine;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los criterios de interpretación derivadas de las resoluciones del Pleno del Instituto;
+XI. Las resoluciones definitivas de los procedimientos y recursos que conozca, incluyendo la relación de observaciones, acuerdos y puntos resolutivos, su seguimiento y las respuestas entregadas por los sujetos obligados a los solicitantes en cumplimiento de las resoluciones;
+
+XII. La relación de las investigaciones y auditorías realizadas y las recomendaciones públicas emitidas;
+
+XIII. La relación de las sanciones firmes impuestas;
+
+XIV. Los acuerdos que emita sobre la interpretación de la ley en el orden administrativo;
+
+XV. Los convenios celebrados con sujetos obligados y autoridades en materia de información pública;
+
+XVI. Los informes anuales de actividades y de evaluación general de acceso a la información pública en el Estado;
+
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
+
+XVII. Las sentencias, ejecutorias o suspensiones judiciales que existan en contra de sus resoluciones;
+
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
+
+XVIII. Los criterios de interpretación derivadas de las resoluciones del Pleno del Instituto;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-El número de denuncias penales presentadas por el Instituto, que contenga al menos el nombre del denunciado, causa de la denuncia y sujeto obligado de adscripción;
+XIX. El número de denuncias penales presentadas por el Instituto, que contenga al menos el nombre del denunciado, causa de la denuncia y sujeto obligado de adscripción;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-El número de arrestos administrativos ordenados por el Pleno del Instituto, que contenga al menos el nombre del arrestado, causa del arresto y sujeto obligado de adscripción;
+XX. El número de arrestos administrativos ordenados por el Pleno del Instituto, que contenga al menos el nombre del arrestado, causa del arresto y sujeto obligado de adscripción;
 
 *REFORMADA, P.O. 27 DE OCTUBRE DE 2020*
 
-La estadística general del Estado y por sujeto obligado actualizada sobre solicitudes de acceso a la información y recursos en materia de información pública;
+XXI. La estadística general del Estado y por sujeto obligado actualizada sobre solicitudes de acceso a la información y recursos en materia de información pública;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 27 DE OCTUBRE DE 2020*
 
-El padrón estatal que concentre todos los directorios de las páginas oficiales, así como las cuentas de redes sociales que manejen los sujetos obligados; y
+XXII. El padrón estatal que concentre todos los directorios de las páginas oficiales, así como las cuentas de redes sociales que manejen los sujetos obligados; y
 
 *REFORMADA [N. DE E. REUBICADA], P.O. 27 DE OCTUBRE DE 2020*
 
-La que acuerde el Pleno del Instituto.
+XXIII. La que acuerde el Pleno del Instituto.
 
 ###### Artículo 13.
 
@@ -1141,73 +1141,73 @@ Información fundamental - Comisión Estatal de Derechos Humanos
 
 1\. Es información pública fundamental de la Comisión Estatal de Derechos Humanos:
 
-La obligatoria para todos los sujetos obligados;
+I. La obligatoria para todos los sujetos obligados;
 
-Los instrumentos internacionales y la legislación nacional y estatal en materia de derechos humanos;
+II. Los instrumentos internacionales y la legislación nacional y estatal en materia de derechos humanos;
 
-El registro de las denuncias y quejas sobre violaciones de derechos humanos, que indique el número de expediente, fecha de inicio del procedimiento, denunciante o quejoso cuando lo autorice expresamente, autoridad señalada, derechos humanos violados, hechos o actos constitutivos de la violación, estado procesal y resolución íntegra;
+III. El registro de las denuncias y quejas sobre violaciones de derechos humanos, que indique el número de expediente, fecha de inicio del procedimiento, denunciante o quejoso cuando lo autorice expresamente, autoridad señalada, derechos humanos violados, hechos o actos constitutivos de la violación, estado procesal y resolución íntegra;
 
-El listado general y texto íntegro de las recomendaciones públicas emitidas, de las propuestas, denuncias y quejas presentadas, así como el seguimiento de las recomendaciones realizadas;
+IV. El listado general y texto íntegro de las recomendaciones públicas emitidas, de las propuestas, denuncias y quejas presentadas, así como el seguimiento de las recomendaciones realizadas;
 
-Los informes sobre las visitas periódicas realizadas;
+V. Los informes sobre las visitas periódicas realizadas;
 
-Los informes especiales emitidos;
+VI. Los informes especiales emitidos;
 
-Los criterios generales aprobados por el Consejo Ciudadano de la Comisión Estatal de Derechos Humanos;
+VII. Los criterios generales aprobados por el Consejo Ciudadano de la Comisión Estatal de Derechos Humanos;
 
-Los informes mensuales del Presidente y anuales de la Comisión Estatal de Derechos Humanos;
-
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
-
-Los manuales o material informativo sobre derechos humanos y presentación de quejas y denuncias que produzca la Comisión Estatal de Derechos Humanos;
+VIII. Los informes mensuales del Presidente y anuales de la Comisión Estatal de Derechos Humanos;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El teléfono, fax, correo electrónico o procedimiento para la presentación de quejas y denuncias de carácter urgente;
+IX. Los manuales o material informativo sobre derechos humanos y presentación de quejas y denuncias que produzca la Comisión Estatal de Derechos Humanos;
+
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
+
+X. El teléfono, fax, correo electrónico o procedimiento para la presentación de quejas y denuncias de carácter urgente;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los lineamientos generales de la actuación de la Comisión Estatal de Derechos Humanos y las recomendaciones emitidas por su Consejo Ciudadano;
+XI. Los lineamientos generales de la actuación de la Comisión Estatal de Derechos Humanos y las recomendaciones emitidas por su Consejo Ciudadano;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las actas y versiones estenográficas de las sesiones del Consejo Ciudadano de la Comisión Estatal de Derechos Humanos;
+XII. Las actas y versiones estenográficas de las sesiones del Consejo Ciudadano de la Comisión Estatal de Derechos Humanos;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las versiones públicas de los acuerdos de conciliación, previo consentimiento del quejoso;
+XIII. Las versiones públicas de los acuerdos de conciliación, previo consentimiento del quejoso;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Listado de medidas precautorias, cautelares o equivalentes giradas, una vez concluido el expediente;
+XIV. Listado de medidas precautorias, cautelares o equivalentes giradas, una vez concluido el expediente;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-La información relacionada con hechos constitutivos de violaciones graves de derechos humanos o delitos de lesa humanidad, una vez determinados así por la autoridad competente, incluyendo, en su caso, las acciones de reparación del daño, atención a víctimas y de no repetición;
+XV. La información relacionada con hechos constitutivos de violaciones graves de derechos humanos o delitos de lesa humanidad, una vez determinados así por la autoridad competente, incluyendo, en su caso, las acciones de reparación del daño, atención a víctimas y de no repetición;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los resultados de los estudios, publicaciones o investigaciones que realice;
+XVI. Los resultados de los estudios, publicaciones o investigaciones que realice;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los programas de prevención, promoción y protección en materia de derechos humanos;
+XVII. Los programas de prevención, promoción y protección en materia de derechos humanos;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-El estado que guardan los derechos humanos en el sistema penitenciario y de reinserción social del Estado;
+XVIII. El estado que guardan los derechos humanos en el sistema penitenciario y de reinserción social del Estado;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-El seguimiento, evaluación y monitoreo, en materia de igualdad entre mujeres y hombres;
+XIX. El seguimiento, evaluación y monitoreo, en materia de igualdad entre mujeres y hombres;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los programas y las acciones de coordinación con las dependencias competentes para impulsar el cumplimiento de tratados de los que el Estado mexicano sea parte, en materia de derechos humanos;
+XX. Los programas y las acciones de coordinación con las dependencias competentes para impulsar el cumplimiento de tratados de los que el Estado mexicano sea parte, en materia de derechos humanos;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-La demás que acuerde el Consejo Ciudadano de la Comisión Estatal de Derechos Humanos.
+XXI. La demás que acuerde el Consejo Ciudadano de la Comisión Estatal de Derechos Humanos.
 
 ###### Artículo 14.
 
@@ -1215,139 +1215,139 @@ Información fundamental - Instituto Electoral
 
 1\. Es información pública fundamental del Instituto Electoral y de Participación Ciudadana del Estado:
 
-La obligatoria para todos los sujetos obligados;
+I. La obligatoria para todos los sujetos obligados;
 
-El registro de partidos políticos y agrupaciones políticas nacionales acreditadas en el Estado, que contenga:
+II. El registro de partidos políticos y agrupaciones políticas nacionales acreditadas en el Estado, que contenga:
 
-La acreditación del Instituto Federal Electoral;
+a) La acreditación del Instituto Federal Electoral;
 
-La declaración de principios, el programa de acción y los estatutos;
+b) La declaración de principios, el programa de acción y los estatutos;
 
-Los nombres de quienes integren la dirigencia estatal;
+c) Los nombres de quienes integren la dirigencia estatal;
 
-El padrón de sus afiliados, y
-
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
-
-El currículum de los candidatos a cargos de elección popular estatales, distritales y municipales;
-
-El registro de partidos políticos y agrupaciones políticas estatales, que contengan:
-
-La declaración de principios, el programa de acción y los estatutos;
-
-Los nombres de quienes integren la dirigencia estatal;
-
-El padrón de sus afiliados, y
+d) El padrón de sus afiliados, y
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El currículum de los candidatos a cargos de elección popular estatales, distritales y municipales;
+e) El currículum de los candidatos a cargos de elección popular estatales, distritales y municipales;
 
-Los convenios de los frentes, coaliciones y fusiones de partidos políticos;
+III. El registro de partidos políticos y agrupaciones políticas estatales, que contengan:
 
-Los acuerdos de participación de las agrupaciones políticas con los partidos políticos;
+a) La declaración de principios, el programa de acción y los estatutos;
 
-Los acuerdos y resoluciones sobre la asignación de tiempo de radio y televisión a los partidos políticos;
+b) Los nombres de quienes integren la dirigencia estatal;
 
-Los acuerdos y resoluciones sobre la asignación de financiamiento público a los partidos políticos y su calendario oficial;
+c) El padrón de sus afiliados, y
 
-Las normas para el registro contable, las características de la documentación comprobatoria del manejo de recursos y requisitos de informes financieros y demás operaciones para la fiscalización de los recursos de los partidos políticos;
+*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El acuerdo sobre la división territorial del Estado en distritos uninominales y secciones electorales;
+d) El currículum de los candidatos a cargos de elección popular estatales, distritales y municipales;
 
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
+IV. Los convenios de los frentes, coaliciones y fusiones de partidos políticos;
 
-Las resoluciones sobre el registro y acreditación de partidos políticos y agrupaciones políticas, así como la pérdida de los mismos en el que se incluya la liquidación del patrimonio;
+V. Los acuerdos de participación de las agrupaciones políticas con los partidos políticos;
 
-El calendario integral de los procesos electorales;
+VI. Los acuerdos y resoluciones sobre la asignación de tiempo de radio y televisión a los partidos políticos;
 
-Los informes de la Unidad de Fiscalización los (sic) Recursos de los Partidos Políticos;
+VII. Los acuerdos y resoluciones sobre la asignación de financiamiento público a los partidos políticos y su calendario oficial;
 
-Las resoluciones sobre topes máximos de gastos de precampaña y campaña;
+VIII. Las normas para el registro contable, las características de la documentación comprobatoria del manejo de recursos y requisitos de informes financieros y demás operaciones para la fiscalización de los recursos de los partidos políticos;
 
-Las plataformas electorales registradas por los partidos políticos para cada elección;
-
-Las candidaturas registradas para las elecciones de gobernador, diputados y munícipes;
-
-Las resoluciones sobre los cómputos electorales estatales, distritales y municipales;
-
-Las resoluciones sobre la calificación de las elecciones estatales, distritales y municipales;
-
-La lista de las constancias de mayoría otorgados a los ganadores de las elecciones estatales, distritales y municipales;
-
-Las resoluciones sobre la asignación de diputados y munícipes de representación proporcional;
-
-Las constancias y las declaratorias de gobernador, diputados y munícipes electos;
-
-Las resoluciones de los recursos y medios de impugnación resueltos por el Instituto Electoral;
-
-Las resoluciones sobre la imposición de sanciones, con fundamento en la legislación electoral;
-
-El directorio y organigrama del Consejo General, los consejos distritales y los consejos municipales del Instituto Electoral, estos últimos en proceso electoral;
-
-El registro de representantes de los partidos políticos ante el Instituto Electoral;
-
-El registro de observadores electorales;
-
-Los acuerdos de los partidos políticos que regulen los procesos internos de selección de candidatos a cargos de elección;
-
-La convocatoria para elecciones constitucionales;
-
-La integración de las comisiones del Instituto Electoral;
-
-Los resultados mensuales de los muestreos de la cobertura de los medios de comunicación sobre las campañas políticas;
-
-Las resoluciones sobre la implementación de sistemas electrónicos para recepción del voto;
+IX. El acuerdo sobre la división territorial del Estado en distritos uninominales y secciones electorales;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los archivos de video y audio de los debates organizados entre candidatos a gobernador, diputados y munícipes;
+X. Las resoluciones sobre el registro y acreditación de partidos políticos y agrupaciones políticas, así como la pérdida de los mismos en el que se incluya la liquidación del patrimonio;
 
-El registro de organizaciones y empresas que realicen estudios de opinión, encuestas, sondeos y estudios similares;
+XI. El calendario integral de los procesos electorales;
 
-Los lineamientos generales y los resultados del programa de resultados electorales preliminares;
+XII. Los informes de la Unidad de Fiscalización los (sic) Recursos de los Partidos Políticos;
 
-Los convenios celebrados con organismos e instituciones públicas y privadas sobre el cumplimiento de los fines del Instituto Electoral;
+XIII. Las resoluciones sobre topes máximos de gastos de precampaña y campaña;
 
-Las resoluciones sobre el número y ubicación de las casillas electorales;
+XIV. Las plataformas electorales registradas por los partidos políticos para cada elección;
 
-Las listas de los funcionarios de las mesas directivas de casilla;
+XV. Las candidaturas registradas para las elecciones de gobernador, diputados y munícipes;
 
-Las resoluciones sobre los cómputos parciales distritales;
+XVI. Las resoluciones sobre los cómputos electorales estatales, distritales y municipales;
 
-Las actas de los cómputos municipales;
+XVII. Las resoluciones sobre la calificación de las elecciones estatales, distritales y municipales;
 
-Las solicitudes de referéndum y plebiscito, y las resoluciones sobre su procedencia y realización;
+XVIII. La lista de las constancias de mayoría otorgados a los ganadores de las elecciones estatales, distritales y municipales;
 
-Las convocatorias para procesos de referéndum y plebiscito, así como las resoluciones de su validez;
+XIX. Las resoluciones sobre la asignación de diputados y munícipes de representación proporcional;
 
-Las campañas de difusión del Instituto Electoral para los procesos de referéndum y plebiscito;
+XX. Las constancias y las declaratorias de gobernador, diputados y munícipes electos;
 
-Los resultados de los procesos de referéndum y plebiscito;
+XXI. Las resoluciones de los recursos y medios de impugnación resueltos por el Instituto Electoral;
 
-Las solicitudes de iniciativa popular y las resoluciones sobre la procedencia formal de las iniciativas populares presentadas;
+XXII. Las resoluciones sobre la imposición de sanciones, con fundamento en la legislación electoral;
 
-Las iniciativas populares enviadas al Congreso del Estado;
+XXIII. El directorio y organigrama del Consejo General, los consejos distritales y los consejos municipales del Instituto Electoral, estos últimos en proceso electoral;
 
-Las resoluciones de los medios de impugnación que conozca;
+XXIV. El registro de representantes de los partidos políticos ante el Instituto Electoral;
 
-Los archivos electrónicos de video y audio de las sesiones del Consejo General;
+XXV. El registro de observadores electorales;
+
+XXVI. Los acuerdos de los partidos políticos que regulen los procesos internos de selección de candidatos a cargos de elección;
+
+XXVII. La convocatoria para elecciones constitucionales;
+
+XXVIII. La integración de las comisiones del Instituto Electoral;
+
+XXIX. Los resultados mensuales de los muestreos de la cobertura de los medios de comunicación sobre las campañas políticas;
+
+XXX. Las resoluciones sobre la implementación de sistemas electrónicos para recepción del voto;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los informes que presenten los partidos políticos, asociaciones y agrupaciones políticas o de ciudadanos;
+XXXI. Los archivos de video y audio de los debates organizados entre candidatos a gobernador, diputados y munícipes;
+
+XXXII. El registro de organizaciones y empresas que realicen estudios de opinión, encuestas, sondeos y estudios similares;
+
+XXXIII. Los lineamientos generales y los resultados del programa de resultados electorales preliminares;
+
+XXXIV. Los convenios celebrados con organismos e instituciones públicas y privadas sobre el cumplimiento de los fines del Instituto Electoral;
+
+XXXV. Las resoluciones sobre el número y ubicación de las casillas electorales;
+
+XXXVI. Las listas de los funcionarios de las mesas directivas de casilla;
+
+XXXVII. Las resoluciones sobre los cómputos parciales distritales;
+
+XXXVIII. Las actas de los cómputos municipales;
+
+XXXIX. Las solicitudes de referéndum y plebiscito, y las resoluciones sobre su procedencia y realización;
+
+XL. Las convocatorias para procesos de referéndum y plebiscito, así como las resoluciones de su validez;
+
+XLI. Las campañas de difusión del Instituto Electoral para los procesos de referéndum y plebiscito;
+
+XLII. Los resultados de los procesos de referéndum y plebiscito;
+
+XLIII. Las solicitudes de iniciativa popular y las resoluciones sobre la procedencia formal de las iniciativas populares presentadas;
+
+XLIV. Las iniciativas populares enviadas al Congreso del Estado;
+
+XLV. Las resoluciones de los medios de impugnación que conozca;
+
+XLVI. Los archivos electrónicos de video y audio de las sesiones del Consejo General;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las franquicias postales y telegráficas asignadas al partido político para el cumplimiento de sus funciones;
+XLVII. Los informes que presenten los partidos políticos, asociaciones y agrupaciones políticas o de ciudadanos;
+
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
+
+XLVIII. Las franquicias postales y telegráficas asignadas al partido político para el cumplimiento de sus funciones;
 
 *REFORMADA (N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los cursos de capacitación, difusión y educación cívica, así como todas sus actividades en periodo no electoral; y
+XLIX. Los cursos de capacitación, difusión y educación cívica, así como todas sus actividades en periodo no electoral; y
 
 *REFORMADA (N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-La demás que acuerde el Consejo General del Instituto.
+L. La demás que acuerde el Consejo General del Instituto.
 
 ###### Artículo 14-Bis.
 
@@ -1357,27 +1357,27 @@ Información fundamental - Universidades públicas con autonomía.
 
 1\. Es información pública fundamental de las universidades públicas con autonomía:
 
-La obligatoria para todos los sujetos obligados;
+I. La obligatoria para todos los sujetos obligados;
 
-Los planes y programas de estudio con las áreas de conocimiento, el perfil profesional de quien cursa el plan de estudios, la duración del programa con las asignaturas y su valor en créditos;
+II. Los planes y programas de estudio con las áreas de conocimiento, el perfil profesional de quien cursa el plan de estudios, la duración del programa con las asignaturas y su valor en créditos;
 
-Toda la información relacionada con sus procedimientos administrativos;
+III. Toda la información relacionada con sus procedimientos administrativos;
 
-La remuneración de los profesores, incluyendo los estímulos al desempeño, nivel y monto;
+IV. La remuneración de los profesores, incluyendo los estímulos al desempeño, nivel y monto;
 
-La lista con los profesores con licencia o en año sabático;
+V. La lista con los profesores con licencia o en año sabático;
 
-El listado de las becas y apoyos que otorgan, así como los procedimientos y requisitos para obtenerlos;
+VI. El listado de las becas y apoyos que otorgan, así como los procedimientos y requisitos para obtenerlos;
 
-Las convocatorias de los concursos de oposición;
+VII. Las convocatorias de los concursos de oposición;
 
-La información relativa a los procesos de selección de los consejos;
+VIII. La información relativa a los procesos de selección de los consejos;
 
-Resultado de las evaluaciones del cuerpo docente;
+IX. Resultado de las evaluaciones del cuerpo docente;
 
-El listado de instituciones incorporadas y requisitos de incorporación; y
+X. El listado de instituciones incorporadas y requisitos de incorporación; y
 
-La información respecto a las empresas u organismos parauniversitarios (sic).
+XI. La información respecto a las empresas u organismos parauniversitarios (sic).
 
 ###### Artículo 15.
 
@@ -1387,73 +1387,73 @@ Información fundamental - Ayuntamientos
 
 1\. Es información pública fundamental de los ayuntamientos:
 
-La obligatoria para todos los sujetos obligados;
+I. La obligatoria para todos los sujetos obligados;
 
-La integración del ayuntamiento, las comisiones edilicias y demás órganos que establezca su organigrama;
+II. La integración del ayuntamiento, las comisiones edilicias y demás órganos que establezca su organigrama;
 
-Los bandos de policía y gobierno, reglamentos, decretos, acuerdos, circulares y demás disposiciones jurídicas expedidas por el ayuntamiento respectivo;
+III. Los bandos de policía y gobierno, reglamentos, decretos, acuerdos, circulares y demás disposiciones jurídicas expedidas por el ayuntamiento respectivo;
 
-Las iniciativas presentadas y las exposiciones de motivos de los reglamentos vigentes en el municipio;
+IV. Las iniciativas presentadas y las exposiciones de motivos de los reglamentos vigentes en el municipio;
 
-Los instrumentos de planeación del desarrollo del municipio y sus modificaciones, de cuando menos los últimos tres años;
+V. Los instrumentos de planeación del desarrollo del municipio y sus modificaciones, de cuando menos los últimos tres años;
 
-Los reglamentos internos, manuales y programas operativos anuales de toda dependencia o entidad pública municipal vigentes y de cuando menos los tres años anteriores;
+VI. Los reglamentos internos, manuales y programas operativos anuales de toda dependencia o entidad pública municipal vigentes y de cuando menos los tres años anteriores;
 
-Los programas de trabajo de las comisiones edilicias;
+VII. Los programas de trabajo de las comisiones edilicias;
 
-El orden del día de las sesiones del ayuntamiento, de las comisiones edilicias y de los Consejos Ciudadanos Municipales, con excepción de las reservadas;
+VIII. El orden del día de las sesiones del ayuntamiento, de las comisiones edilicias y de los Consejos Ciudadanos Municipales, con excepción de las reservadas;
 
-El libro de actas de las sesiones del ayuntamiento, las actas de las comisiones edilicias, así como las actas de los Consejos Ciudadanos Municipales, con excepción de las reservadas;
+IX. El libro de actas de las sesiones del ayuntamiento, las actas de las comisiones edilicias, así como las actas de los Consejos Ciudadanos Municipales, con excepción de las reservadas;
 
-La gaceta municipal y demás órganos de difusión y publicación oficial municipal;
+X. La gaceta municipal y demás órganos de difusión y publicación oficial municipal;
 
-La información de los registros públicos que opere, sin afectar la información confidencial contenida;
+XI. La información de los registros públicos que opere, sin afectar la información confidencial contenida;
 
-Los recursos materiales, humanos y financieros asignados a cada dependencia y entidad de la administración pública municipal, detallando los correspondientes a cada unidad administrativa al interior de las mismas;
+XII. Los recursos materiales, humanos y financieros asignados a cada dependencia y entidad de la administración pública municipal, detallando los correspondientes a cada unidad administrativa al interior de las mismas;
 
-Los convenios y contratos celebrados para la realización de obra pública;
+XIII. Los convenios y contratos celebrados para la realización de obra pública;
 
-Los convenios de coordinación o asociación municipal;
+XIV. Los convenios de coordinación o asociación municipal;
 
-Los convenios para la prestación de servicios públicos coordinados o concesionados;
+XV. Los convenios para la prestación de servicios públicos coordinados o concesionados;
 
-El registro de los consejos consultivos ciudadanos, con indicación de la fecha de su creación, funciones que realizan, así como nombre y cargo de los integrantes;
+XVI. El registro de los consejos consultivos ciudadanos, con indicación de la fecha de su creación, funciones que realizan, así como nombre y cargo de los integrantes;
 
-El registro de las asociaciones de vecinos en el municipio, con indicación de la fecha de creación, nombre de las mismas, delimitación territorial que representan y datos generales de los miembros de sus directivas, así como de las uniones o federaciones en que se agrupen;
+XVII. El registro de las asociaciones de vecinos en el municipio, con indicación de la fecha de creación, nombre de las mismas, delimitación territorial que representan y datos generales de los miembros de sus directivas, así como de las uniones o federaciones en que se agrupen;
 
-El registro público de bienes del patrimonio municipal;
+XVIII. El registro público de bienes del patrimonio municipal;
 
-La relación del personal y los inventarios de bienes afectos a cada uno de los servicios públicos municipales, con excepción del servicio de seguridad pública y policía preventiva;
+XIX. La relación del personal y los inventarios de bienes afectos a cada uno de los servicios públicos municipales, con excepción del servicio de seguridad pública y policía preventiva;
 
-El Programa Municipal de Desarrollo Urbano, los planes de desarrollo urbano de centros de población, y los planes parciales de desarrollo urbano;
+XX. El Programa Municipal de Desarrollo Urbano, los planes de desarrollo urbano de centros de población, y los planes parciales de desarrollo urbano;
 
-La integración, las actas de las reuniones y los acuerdos del Consejo Municipal de Desarrollo Urbano;
-
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
-
-Las autorizaciones de nuevos fraccionamientos y los cambios de uso de suelo junto con las consultas públicas realizadas con los colonos y la integración del expediente respectivo, en los términos del Código Urbano para el Estado de Jalisco;
-
-Los indicadores de evaluación del desempeño;
+XXI. La integración, las actas de las reuniones y los acuerdos del Consejo Municipal de Desarrollo Urbano;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-La estadística de asistencias y registro de votación de las sesiones del ayuntamiento, de las comisiones edilicias y de los consejos ciudadanos municipales, que contenga el nombre de los regidores y funcionarios que participan, el sentido del voto y, en su caso, los votos particulares;
+XXII. Las autorizaciones de nuevos fraccionamientos y los cambios de uso de suelo junto con las consultas públicas realizadas con los colonos y la integración del expediente respectivo, en los términos del Código Urbano para el Estado de Jalisco;
+
+XXIII. Los indicadores de evaluación del desempeño;
+
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
+
+XXIV. La estadística de asistencias y registro de votación de las sesiones del ayuntamiento, de las comisiones edilicias y de los consejos ciudadanos municipales, que contenga el nombre de los regidores y funcionarios que participan, el sentido del voto y, en su caso, los votos particulares;
 
 *REFORMADA, P.O. 2 DE MARZO DE 2017*
 
-Los ingresos municipales por concepto de participaciones federales y estatales, así como por ingresos propios, que integre la hacienda pública;
+XXV. Los ingresos municipales por concepto de participaciones federales y estatales, así como por ingresos propios, que integre la hacienda pública;
 
 *REFORMADA, P.O. 21 DE ABRIL DE 2020*
 
-En su caso la información relativa a la implementación del Presupuesto Participativo desde su planeación hasta su ejecución;
+XXVI. En su caso la información relativa a la implementación del Presupuesto Participativo desde su planeación hasta su ejecución;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 21 DE ABRIL DE 2020*
 
-Los archivos electrónicos de video y audio de las sesiones del Ayuntamiento; y
+XXVII. Los archivos electrónicos de video y audio de las sesiones del Ayuntamiento; y
 
 *REFORMADA [N. DE E. REUBICADA], P.O. 21 DE ABRIL DE 2020*
 
-La que establezca el Reglamento Interno de Información Pública del Municipio correspondiente.
+XXVIII. La que establezca el Reglamento Interno de Información Pública del Municipio correspondiente.
 
 ###### Artículo 16.
 
@@ -1465,139 +1465,139 @@ Información fundamental - Partidos políticos y candidatos independientes
 
 1\. Es información fundamental de los partidos políticos y agrupaciones políticas nacionales acreditadas, de los partidos políticos y las agrupaciones políticas estatales registrados, ambos en el Instituto Electoral y de Participación Ciudadana, así como de las personas jurídicas constituidas en asociación civil creadas por los ciudadanos que pretendan postular su candidatura independiente, según corresponda, la siguiente:
 
-La obligatoria para todos los sujetos obligados;
+I. La obligatoria para todos los sujetos obligados;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El padrón de afiliados o militantes de los partidos políticos, que contendrá, exclusivamente: apellidos, nombre o nombres, fecha de afiliación y entidad de residencia;
+II. El padrón de afiliados o militantes de los partidos políticos, que contendrá, exclusivamente: apellidos, nombre o nombres, fecha de afiliación y entidad de residencia;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los acuerdos y resoluciones de los órganos de dirección de los partidos políticos;
+III. Los acuerdos y resoluciones de los órganos de dirección de los partidos políticos;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los convenios de participación entre partidos políticos y organizaciones de la sociedad civil;
+IV. Los convenios de participación entre partidos políticos y organizaciones de la sociedad civil;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Contratos y convenios para la adquisición o arrendamiento de bienes y servicios;
+V. Contratos y convenios para la adquisición o arrendamiento de bienes y servicios;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las minutas de las sesiones de los partidos políticos;
+VI. Las minutas de las sesiones de los partidos políticos;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los responsables de los órganos internos de finanzas de los partidos políticos;
+VII. Los responsables de los órganos internos de finanzas de los partidos políticos;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las organizaciones sociales adherentes o similares a algún partido político;
+VIII. Las organizaciones sociales adherentes o similares a algún partido político;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los montos de las cuotas ordinarias y extraordinarias aportadas por sus militantes;
+IX. Los montos de las cuotas ordinarias y extraordinarias aportadas por sus militantes;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los montos autorizados de financiamiento privado, así como una relación de los nombres de los aportantes vinculados con los montos aportados;
+X. Los montos autorizados de financiamiento privado, así como una relación de los nombres de los aportantes vinculados con los montos aportados;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-El listado de aportantes a las precampañas y campañas políticas:
+XI. El listado de aportantes a las precampañas y campañas políticas:
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-El acta de la asamblea constitutiva;
+XII. El acta de la asamblea constitutiva;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las demarcaciones electorales en las que participen;
+XIII. Las demarcaciones electorales en las que participen;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los tiempos que les corresponden en canales de radio y televisión;
+XIV. Los tiempos que les corresponden en canales de radio y televisión;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Sus documentos básicos, plataformas electorales y programas de gobierno y los mecanismos de designación de los órganos de dirección en sus respectivos ámbitos;
+XV. Sus documentos básicos, plataformas electorales y programas de gobierno y los mecanismos de designación de los órganos de dirección en sus respectivos ámbitos;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-El directorio de sus órganos de dirección nacional, estatal, municipal y, en su caso, regional, delegacional y distrital;
+XVI. El directorio de sus órganos de dirección nacional, estatal, municipal y, en su caso, regional, delegacional y distrital;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-El tabulador de remuneraciones que perciben los integrantes de los órganos a que se refiere la fracción anterior y de los demás funcionarios partidistas, que deberá vincularse con el directorio y estructura orgánica; así como cualquier persona que reciba ingresos por parte del partido político, independientemente de la función que desempeñe dentro o fuera del partido;
+XVII. El tabulador de remuneraciones que perciben los integrantes de los órganos a que se refiere la fracción anterior y de los demás funcionarios partidistas, que deberá vincularse con el directorio y estructura orgánica; así como cualquier persona que reciba ingresos por parte del partido político, independientemente de la función que desempeñe dentro o fuera del partido;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-El currículo con fotografía reciente de todos los precandidatos y candidatos a cargos de elección popular, con el cargo al que se postula, el distrito electoral y la entidad federativa; así como las versiones públicas de las declaraciones patrimonial y de intereses;
+XVIII. El currículo con fotografía reciente de todos los precandidatos y candidatos a cargos de elección popular, con el cargo al que se postula, el distrito electoral y la entidad federativa; así como las versiones públicas de las declaraciones patrimonial y de intereses;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-El currículo de los dirigentes a nivel nacional, estatal y municipal;
+XIX. El currículo de los dirigentes a nivel nacional, estatal y municipal;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los convenios de frente, coalición o fusión que celebren o de participación electoral que realicen con agrupaciones políticas nacionales;
+XX. Los convenios de frente, coalición o fusión que celebren o de participación electoral que realicen con agrupaciones políticas nacionales;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las convocatorias que emitan para la elección de sus dirigentes o la postulación de sus candidatos a cargos de elección popular y, en su caso, el registro correspondiente;
+XXI. Las convocatorias que emitan para la elección de sus dirigentes o la postulación de sus candidatos a cargos de elección popular y, en su caso, el registro correspondiente;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los responsables de los procesos internos de evaluación y selección de candidatos a cargos de elección popular, conforme a su normatividad interna;
+XXII. Los responsables de los procesos internos de evaluación y selección de candidatos a cargos de elección popular, conforme a su normatividad interna;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Informes sobre el gasto del financiamiento público ordinario recibido para la capacitación, promoción y desarrollo del liderazgo político de las mujeres;
+XXIII. Informes sobre el gasto del financiamiento público ordinario recibido para la capacitación, promoción y desarrollo del liderazgo político de las mujeres;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las resoluciones dictadas por los órganos de control;
+XXIV. Las resoluciones dictadas por los órganos de control;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los montos de financiamiento público otorgados mensualmente, en cualquier modalidad, a sus órganos nacionales, estatales y municipales, así como los descuentos correspondientes a sanciones;
+XXV. Los montos de financiamiento público otorgados mensualmente, en cualquier modalidad, a sus órganos nacionales, estatales y municipales, así como los descuentos correspondientes a sanciones;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-El estado de situación financiera y patrimonial, el inventario de los bienes inmuebles de los que sean propietarios, así como los anexos que formen parte integrante de los documentos anteriores;
+XXVI. El estado de situación financiera y patrimonial, el inventario de los bienes inmuebles de los que sean propietarios, así como los anexos que formen parte integrante de los documentos anteriores;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las resoluciones que emitan sus órganos disciplinarios de cualquier nivel, una vez que hayan causado estado;
+XXVII. Las resoluciones que emitan sus órganos disciplinarios de cualquier nivel, una vez que hayan causado estado;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los nombres de sus representantes ante la autoridad electoral;
+XXVIII. Los nombres de sus representantes ante la autoridad electoral;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los mecanismos de control y supervisión aplicados a los procesos internos de selección de candidatos;
+XXIX. Los mecanismos de control y supervisión aplicados a los procesos internos de selección de candidatos;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-El listado de fundaciones, asociaciones, centros o institutos de investigación o capacitación o cualquier otro que reciba apoyo económico de los partidos políticos, así como los montos destinados para tal efecto;
+XXX. El listado de fundaciones, asociaciones, centros o institutos de investigación o capacitación o cualquier otro que reciba apoyo económico de los partidos políticos, así como los montos destinados para tal efecto;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las resoluciones que dicte la autoridad electoral competente respecto de los informes de ingresos y gastos;
+XXXI. Las resoluciones que dicte la autoridad electoral competente respecto de los informes de ingresos y gastos;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los gastos de comunicación social;
+XXXII. Los gastos de comunicación social;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los informes trimestrales, anuales, de precampaña y de campaña sobre financiamiento; y
+XXXIII. Los informes trimestrales, anuales, de precampaña y de campaña sobre financiamiento; y
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-La que acuerde su dirigencia estatal.
+XXXIV. La que acuerde su dirigencia estatal.
 
 ###### Artículo 16-Bis.
 
@@ -1607,23 +1607,23 @@ Información fundamental- Fideicomisos públicos
 
 1\. Es información fundamental de los fideicomisos públicos, en lo que resulte aplicable a cada contrato, la siguiente:
 
-La obligatoria para todos los sujetos obligados;
+I. La obligatoria para todos los sujetos obligados;
 
-El nombre del servidor público y de la persona física o jurídica que represente al fideicomitente, al fiduciario y al fideicomisario;
+II. El nombre del servidor público y de la persona física o jurídica que represente al fideicomitente, al fiduciario y al fideicomisario;
 
-La unidad administrativa responsable del fideicomiso;
+III. La unidad administrativa responsable del fideicomiso;
 
-El monto total, el uso y destino del patrimonio fideicomitido, distinguiendo las aportaciones públicas y fuente de los recursos, los subsidios, donaciones, transferencias, excedentes, inversiones realizadas y aportaciones o subvenciones que reciban;
+IV. El monto total, el uso y destino del patrimonio fideicomitido, distinguiendo las aportaciones públicas y fuente de los recursos, los subsidios, donaciones, transferencias, excedentes, inversiones realizadas y aportaciones o subvenciones que reciban;
 
-El saldo total al cierre del ejercicio fiscal, sin perjuicio de los demás informes que deban presentarse en los términos de las disposiciones aplicables;
+V. El saldo total al cierre del ejercicio fiscal, sin perjuicio de los demás informes que deban presentarse en los términos de las disposiciones aplicables;
 
-Las modificaciones que, en su caso, sufran los contratos o decretos de constitución del fideicomiso o del fondo público;
+VI. Las modificaciones que, en su caso, sufran los contratos o decretos de constitución del fideicomiso o del fondo público;
 
-El padrón de beneficiarios, en su caso;
+VII. El padrón de beneficiarios, en su caso;
 
-Causas por las que, en su caso, se inicie el proceso de constitución o extinción del fideicomiso o fondo público, especificando, de manera detallada, los recursos financieros destinados para tal efecto; y
+VIII. Causas por las que, en su caso, se inicie el proceso de constitución o extinción del fideicomiso o fondo público, especificando, de manera detallada, los recursos financieros destinados para tal efecto; y
 
-Los contratos de obras, adquisiciones y servicios que involucren recursos públicos del fideicomiso, así como los honorarios derivados de los servicios y operaciones que realice la institución de crédito o la fiduciaria.
+IX. Los contratos de obras, adquisiciones y servicios que involucren recursos públicos del fideicomiso, así como los honorarios derivados de los servicios y operaciones que realice la institución de crédito o la fiduciaria.
 
 2\. En el caso de los fideicomisos públicos que no cuenten con estructura orgánica y, por lo tanto, no sean considerados una entidad paraestatal, cumplirán con las obligaciones de esta Ley a través de la unidad administrativa responsable de coordinar su operación.
 
@@ -1635,41 +1635,41 @@ Información fundamental- Autoridades laborales
 
 1\. Es información fundamental del Tribunal de Arbitraje y Escalafón y de la Junta Local de Conciliación y Arbitraje:
 
-La obligatoria para todos los sujetos obligados;
+I. La obligatoria para todos los sujetos obligados;
 
-Los documentos del registro de los sindicatos, que deberán contener, entre otros:
+II. Los documentos del registro de los sindicatos, que deberán contener, entre otros:
 
-El domicilio;
+a) El domicilio;
 
-Número de registro;
+b) Número de registro;
 
-Nombre del sindicato;
+c) Nombre del sindicato;
 
-Nombre de los integrantes del comité ejecutivo y comisiones que ejerzan funciones de vigilancia;
+d) Nombre de los integrantes del comité ejecutivo y comisiones que ejerzan funciones de vigilancia;
 
-Fecha de vigencia del comité ejecutivo;
+e) Fecha de vigencia del comité ejecutivo;
 
-Número de socios;
+f) Número de socios;
 
-Centro de trabajo al que pertenezcan; y
+g) Centro de trabajo al que pertenezcan; y
 
-Central a la que pertenezcan, en su caso;
+h) Central a la que pertenezcan, en su caso;
 
-Las tomas de nota;
+III. Las tomas de nota;
 
-El estatuto;
+IV. El estatuto;
 
-El padrón de socios;
+V. El padrón de socios;
 
-Las actas de asamblea;
+VI. Las actas de asamblea;
 
-Los reglamentos interiores de trabajo;
+VII. Los reglamentos interiores de trabajo;
 
-Los contratos colectivos, incluyendo el tabulador, convenios y lascondiciones (sic) generales de trabajo;
+VIII. Los contratos colectivos, incluyendo el tabulador, convenios y lascondiciones (sic) generales de trabajo;
 
-Los datos estadísticos relativos a las Juntas Local y Especiales de Conciliación y Arbitraje, y del Tribunal de Arbitraje y Escalafón; y
+IX. Los datos estadísticos relativos a las Juntas Local y Especiales de Conciliación y Arbitraje, y del Tribunal de Arbitraje y Escalafón; y
 
-Todos los documentos contenidos en el expediente de registro sindical y de contratos colectivos de trabajo.
+X. Todos los documentos contenidos en el expediente de registro sindical y de contratos colectivos de trabajo.
 
 ###### Artículo 16-Quáter.
 
@@ -1679,13 +1679,13 @@ Información fundamental- Sindicatos
 
 1\. Los sindicatos que reciban y ejerzan recursos públicos deberán mantener actualizada y accesible, de forma impresa para consulta directa y en los respectivos sitios de Internet, la información obligatoria para todos los sujetos obligados, la señalada en el artículo anterior y la siguiente:
 
-Contratos y convenios entre sindicatos y autoridades, así como las condiciones generales de trabajo;
+I. Contratos y convenios entre sindicatos y autoridades, así como las condiciones generales de trabajo;
 
-El directorio del Comité Ejecutivo;
+II. El directorio del Comité Ejecutivo;
 
-El padrón de socios; y
+III. El padrón de socios; y
 
-La relación detallada de los recursos públicos económicos, en especie, bienes o donativos que reciban y el informe detallado del ejercicio y destino final de los recursos públicos que ejerzan.
+IV. La relación detallada de los recursos públicos económicos, en especie, bienes o donativos que reciban y el informe detallado del ejercicio y destino final de los recursos públicos que ejerzan.
 
 2 Por lo que se refiere a los documentos que obran en el expediente de registro de las asociaciones, únicamente estará clasificada como información confidencial, los domicilios de los trabajadores señalados en los padrones de socios.
 
@@ -1701,41 +1701,41 @@ Información reservada- Catálogo
 
 1\. Es información reservada:
 
-Aquella información pública, cuya difusión:
+I. Aquella información pública, cuya difusión:
 
-Comprometa la seguridad del Estado o del municipio, la seguridad pública estatal o municipal, o la seguridad e integridad de quienes laboran o hubieren laborado en estas áreas, con excepción de las remuneraciones de dichos servidores públicos;
+a) Comprometa la seguridad del Estado o del municipio, la seguridad pública estatal o municipal, o la seguridad e integridad de quienes laboran o hubieren laborado en estas áreas, con excepción de las remuneraciones de dichos servidores públicos;
 
-Dañe la estabilidad financiera o económica del Estado o de los municipios;
+b) Dañe la estabilidad financiera o económica del Estado o de los municipios;
 
-Ponga en riesgo la vida, seguridad o salud de cualquier persona;
+c) Ponga en riesgo la vida, seguridad o salud de cualquier persona;
 
-Cause perjuicio grave a las actividades de verificación, inspección y auditoría, relativas al cumplimiento de las leyes y reglamentos;
+d) Cause perjuicio grave a las actividades de verificación, inspección y auditoría, relativas al cumplimiento de las leyes y reglamentos;
 
-Cause perjuicio grave a la recaudación de las contribuciones;
+e) Cause perjuicio grave a la recaudación de las contribuciones;
 
-Cause perjuicio grave a las actividades de prevención y persecución de los delitos, o de impartición de la justicia; o
+f) Cause perjuicio grave a las actividades de prevención y persecución de los delitos, o de impartición de la justicia; o
 
-Cause perjuicio grave a las estrategias procesales en procesos judiciales o procedimientos administrativos cuyas resoluciones no hayan causado estado;
+g) Cause perjuicio grave a las estrategias procesales en procesos judiciales o procedimientos administrativos cuyas resoluciones no hayan causado estado;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las carpetas de investigación, excepto cuando se trate de violaciones graves de derechos humanos o delitos de lesa humanidad, o se trate de información relacionada con actos de corrupción de acuerdo con las leyes aplicables;
+II. Las carpetas de investigación, excepto cuando se trate de violaciones graves de derechos humanos o delitos de lesa humanidad, o se trate de información relacionada con actos de corrupción de acuerdo con las leyes aplicables;
 
-Los expedientes judiciales en tanto no causen estado;
+III. Los expedientes judiciales en tanto no causen estado;
 
-Los expedientes de los procedimientos administrativos seguidos en forma de juicio en tanto no causen estado;
+IV. Los expedientes de los procedimientos administrativos seguidos en forma de juicio en tanto no causen estado;
 
-Los procedimientos de responsabilidad de los servidores públicos, en tanto no se dicte la resolución administrativa o la jurisdiccional definitiva;
+V. Los procedimientos de responsabilidad de los servidores públicos, en tanto no se dicte la resolución administrativa o la jurisdiccional definitiva;
 
-(DEROGADA, P.O. 10 DE NOVIEMBRE DE 2015)
+VI. (DEROGADA, P.O. 10 DE NOVIEMBRE DE 2015)
 
-La entregada con carácter reservada o confidencial por autoridades federales o de otros estados, o por organismos internacionales;
+VII. La entregada con carácter reservada o confidencial por autoridades federales o de otros estados, o por organismos internacionales;
 
-(DEROGADA, P.O. 26 DE JULIO DE 2017)
+VIII. (DEROGADA, P.O. 26 DE JULIO DE 2017)
 
-Las bases de datos, preguntas o reactivos para la aplicación de exámenes de admisión académica, evaluación psicológica, concursos de oposición o equivalentes, y
+IX. Las bases de datos, preguntas o reactivos para la aplicación de exámenes de admisión académica, evaluación psicológica, concursos de oposición o equivalentes, y
 
-La considerada como reservada por disposición legal expresa.
+X. La considerada como reservada por disposición legal expresa.
 
 ###### Artículo 17-Bis.
 
@@ -1757,13 +1757,13 @@ Información reservada- Negación
 
 1\. Para negar el acceso o entrega de información reservada, los sujetos obligados deben justificar lo siguiente:
 
-La información solicitada se encuentra prevista en alguna de las hipótesis de reserva que establece la ley;
+I. La información solicitada se encuentra prevista en alguna de las hipótesis de reserva que establece la ley;
 
-La divulgación de dicha información atente efectivamente el interés público protegido por la ley, representando un riesgo real, demostrable e identificable de perjuicio significativo al interés público o a la seguridad estatal;
+II. La divulgación de dicha información atente efectivamente el interés público protegido por la ley, representando un riesgo real, demostrable e identificable de perjuicio significativo al interés público o a la seguridad estatal;
 
-El daño o el riesgo de perjuicio que se produciría con la revelación de la información supera el interés público general de conocer la información de referencia; y
+III. El daño o el riesgo de perjuicio que se produciría con la revelación de la información supera el interés público general de conocer la información de referencia; y
 
-La limitación se adecua al principio de proporcionalidad y representa el medio menos restrictivo disponible para evitar el perjuicio.
+IV. La limitación se adecua al principio de proporcionalidad y representa el medio menos restrictivo disponible para evitar el perjuicio.
 
 2\. Esta justificación se llevará a cabo a través de la prueba de daño, mediante el cual el Comité de Transparencia del sujeto obligado someterá los casos concretos de información solicitada a este ejercicio, debiéndose acreditar los cuatro elementos antes indicados, y cuyo resultado asentarán en un acta.
 
@@ -1803,23 +1803,23 @@ Información confidencial - Catálogo
 
 *REFORMADA, P.O. 26 DE JULIO DE 2017*
 
-Los datos personales de una persona física identificada o identificable, en los términos de la legislación estatal en materia de protección de datos personales en posesión de sujetos obligados;
+I. Los datos personales de una persona física identificada o identificable, en los términos de la legislación estatal en materia de protección de datos personales en posesión de sujetos obligados;
 
-La entregada con tal carácter por los particulares, siempre que:
+II. La entregada con tal carácter por los particulares, siempre que:
 
-Se precisen los medios en que se contiene, y
+a) Se precisen los medios en que se contiene, y
 
 *REFORMADO, P.O. 26 DE JULIO DE 2017*
 
-No se lesionen derechos de terceros o se contravengan disposiciones de orden público;
+b) No se lesionen derechos de terceros o se contravengan disposiciones de orden público;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 26 DE JULIO DE 2017*
 
-La considerada como secreto comercial, industrial, fiscal, bancario, fiduciario, bursátil, postal o cualquier otro, por disposición legal expresa, cuya titularidad corresponda a particulares, sujetos de derecho internacional o a sujetos obligados cuando no involucren el ejercicio de recursos públicos; y
+III. La considerada como secreto comercial, industrial, fiscal, bancario, fiduciario, bursátil, postal o cualquier otro, por disposición legal expresa, cuya titularidad corresponda a particulares, sujetos de derecho internacional o a sujetos obligados cuando no involucren el ejercicio de recursos públicos; y
 
 *REFORMADA [N. DE E. REUBICADA], P.O. 26 DE JULIO DE 2017*
 
-La considerada como confidencial por disposición legal expresa.
+IV. La considerada como confidencial por disposición legal expresa.
 
 ###### Artículo 21-Bis.
 
@@ -1831,37 +1831,37 @@ Información confidencial - Transferencia
 
 1\. No se requiere autorización del titular de la información confidencial para proporcionarla a terceros cuando:
 
-Se encuentra en registros públicos o en fuentes de acceso público;
+I. Se encuentra en registros públicos o en fuentes de acceso público;
 
-Esté sujeta a una orden judicial;
+II. Esté sujeta a una orden judicial;
 
-Cuente con el consentimiento expreso de no confidencialidad, por escrito o medio de autentificación similar, de las personas referidas en la información que contenga datos personales;
+III. Cuente con el consentimiento expreso de no confidencialidad, por escrito o medio de autentificación similar, de las personas referidas en la información que contenga datos personales;
 
-Sea necesaria para fines estadísticos, científicos o de interés general por ley, y no pueda asociarse con personas en particular;
+IV. Sea necesaria para fines estadísticos, científicos o de interés general por ley, y no pueda asociarse con personas en particular;
 
-Sea necesaria para la prevención, diagnóstico o atención médicos del propio titular de dicha información;
+V. Sea necesaria para la prevención, diagnóstico o atención médicos del propio titular de dicha información;
 
-Se transmita entre las autoridades estatales y municipales, siempre que los datos se utilicen para el ejercicio de sus atribuciones;
+VI. Se transmita entre las autoridades estatales y municipales, siempre que los datos se utilicen para el ejercicio de sus atribuciones;
 
-Se transmita de autoridades estatales y municipales a terceros, para fines públicos específicos, sin que pueda utilizarse para otros distintos;
+VII. Se transmita de autoridades estatales y municipales a terceros, para fines públicos específicos, sin que pueda utilizarse para otros distintos;
 
-Esté relacionada con el otorgamiento de estímulos, apoyos, subsidios y recursos públicos;
-
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
-
-Sea necesaria para el otorgamiento de concesiones, autorizaciones, licencias o permisos;
+VIII. Esté relacionada con el otorgamiento de estímulos, apoyos, subsidios y recursos públicos;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Se trate de las versiones públicas de las declaraciones patrimoniales, de interés y fiscal de los servidores públicos;
+IX. Sea necesaria para el otorgamiento de concesiones, autorizaciones, licencias o permisos;
+
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
+
+X. Se trate de las versiones públicas de las declaraciones patrimoniales, de interés y fiscal de los servidores públicos;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Sea necesaria por razones de seguridad estatal y salubridad general de competencia local, o para proteger los derechos de terceros, se requiera su publicación; y
+XI. Sea necesaria por razones de seguridad estatal y salubridad general de competencia local, o para proteger los derechos de terceros, se requiera su publicación; y
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Sea considerada como no confidencial por disposición legal expresa.
+XII. Sea considerada como no confidencial por disposición legal expresa.
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE NOVIEMBRE DE 2015*
 
@@ -1873,15 +1873,15 @@ Titulares de información confidencial - Derechos
 
 1\. Los titulares de información confidencial tienen los derechos siguientes:
 
-Tener libre acceso a su información confidencial que posean los sujetos obligados;
+I. Tener libre acceso a su información confidencial que posean los sujetos obligados;
 
-Conocer la utilización, procesos, modificaciones y transmisiones de que sea objeto su información confidencial en posesión de los sujetos obligados;
+II. Conocer la utilización, procesos, modificaciones y transmisiones de que sea objeto su información confidencial en posesión de los sujetos obligados;
 
-Solicitar la rectificación, modificación, corrección, sustitución, oposición, supresión o ampliación de datos de la información confidencial que posean los sujetos obligados;
+III. Solicitar la rectificación, modificación, corrección, sustitución, oposición, supresión o ampliación de datos de la información confidencial que posean los sujetos obligados;
 
-Autorizar por escrito ante dos testigos o mediante escritura pública, la difusión, distribución, publicación, transferencia o comercialización de su información confidencial en poder de los sujetos obligados, y
+IV. Autorizar por escrito ante dos testigos o mediante escritura pública, la difusión, distribución, publicación, transferencia o comercialización de su información confidencial en poder de los sujetos obligados, y
 
-Los demás que establezcan las disposiciones legales aplicables.
+V. Los demás que establezcan las disposiciones legales aplicables.
 
 2\. Cuando el titular de la información confidencial fallezca o sea declarada judicialmente su presunción de muerte, los derechos reconocidos en esta ley respecto a su información confidencial pasarán sin ningún trámite a sus familiares más cercanos, primero en línea recta sin limitación de grado y, en su caso, a los colaterales hasta el cuarto grado.
 
@@ -1957,87 +1957,87 @@ Sujetos Obligados - Catálogo
 
 1\. Son sujetos obligados de la ley:
 
-El Poder Legislativo del Estado de Jalisco;
+I. El Poder Legislativo del Estado de Jalisco;
 
-El Poder Ejecutivo del Estado de Jalisco;
+II. El Poder Ejecutivo del Estado de Jalisco;
 
-El Poder Judicial del Estado de Jalisco;
-
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
-
-La Auditoría Superior del Estado de Jalisco;
+III. El Poder Judicial del Estado de Jalisco;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los organismos públicos descentralizados estatales y municipales;
+IV. La Auditoría Superior del Estado de Jalisco;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las empresas de participación estatal y municipal;
+V. Los organismos públicos descentralizados estatales y municipales;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los fideicomisos públicos estatales, municipales y de organismos públicos descentralizados;
+VI. Las empresas de participación estatal y municipal;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las universidades públicas con autonomía;
+VII. Los fideicomisos públicos estatales, municipales y de organismos públicos descentralizados;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los órganos jurisdiccionales dependientes del Poder Ejecutivo;
+VIII. Las universidades públicas con autonomía;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El Tribunal Electoral del Estado de Jalisco;
+IX. Los órganos jurisdiccionales dependientes del Poder Ejecutivo;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El Instituto Electoral y de Participación Ciudadana del Estado;
+X. El Tribunal Electoral del Estado de Jalisco;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-La Comisión Estatal de Derechos Humanos;
+XI. El Instituto Electoral y de Participación Ciudadana del Estado;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El Instituto;
+XII. La Comisión Estatal de Derechos Humanos;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El Consejo Estatal Económico y Social del Estado de Jalisco para el Desarrollo y la Competitividad;
+XIII. El Instituto;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los ayuntamientos;
+XIV. El Consejo Estatal Económico y Social del Estado de Jalisco para el Desarrollo y la Competitividad;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los sindicatos, en los términos de la Ley General;
+XV. Los ayuntamientos;
+
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
+
+XVI. Los sindicatos, en los términos de la Ley General;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los partidos políticos y las agrupaciones políticas nacionales, acreditados en el Instituto Electoral y de Participación Ciudadana del Estado;
+XVII. Los partidos políticos y las agrupaciones políticas nacionales, acreditados en el Instituto Electoral y de Participación Ciudadana del Estado;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los partidos políticos y las agrupaciones políticas estatales, con registro en el Instituto Electoral y de Participación Ciudadana del Estado;
+XVIII. Los partidos políticos y las agrupaciones políticas estatales, con registro en el Instituto Electoral y de Participación Ciudadana del Estado;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los candidatos independientes;
+XIX. Los candidatos independientes;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-El Colegio de Notarios del Estado de Jalisco;
+XX. El Colegio de Notarios del Estado de Jalisco;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Los demás órganos y entes públicos que generen, posean o administren información pública; y
+XXI. Los demás órganos y entes públicos que generen, posean o administren información pública; y
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las personas físicas o jurídicas privadas que recauden, reciban, administren o apliquen recursos públicos estatales o municipales, o realicen actos de autoridad, sólo respecto de la información pública relativa a dichos recursos. Para efectos de esta Ley tendrán calidad de autoridad las personas físicas o jurídicas que realicen actos equivalentes a los de la autoridad que afecten derechos de particulares y cuyas funciones estén determinadas por una ley o reglamento.
+XXII. Las personas físicas o jurídicas privadas que recauden, reciban, administren o apliquen recursos públicos estatales o municipales, o realicen actos de autoridad, sólo respecto de la información pública relativa a dichos recursos. Para efectos de esta Ley tendrán calidad de autoridad las personas físicas o jurídicas que realicen actos equivalentes a los de la autoridad que afecten derechos de particulares y cuyas funciones estén determinadas por una ley o reglamento.
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE NOVIEMBRE DE 2015*
 
@@ -2051,117 +2051,117 @@ Sujetos obligados - Obligaciones
 
 1\. Los sujetos obligados tienen las siguientes obligaciones:
 
-Promover la cultura de transparencia y el derecho a la información, en coordinación con el Instituto;
+I. Promover la cultura de transparencia y el derecho a la información, en coordinación con el Instituto;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Constituir su Comité y su Unidad, así como vigilar su correcto funcionamiento, con excepción de los sujetos obligados señalados en la fracción XIX del artículo anterior;
+II. Constituir su Comité y su Unidad, así como vigilar su correcto funcionamiento, con excepción de los sujetos obligados señalados en la fracción XIX del artículo anterior;
 
-Establecer puntos desconcentrados de su Unidad para la recepción de solicitudes y entrega de información, cuando sea necesario;
+III. Establecer puntos desconcentrados de su Unidad para la recepción de solicitudes y entrega de información, cuando sea necesario;
 
-Publicar los datos de identificación y ubicación de su Unidad, su Comité, y el procedimiento de consulta y acceso a la información pública;
+IV. Publicar los datos de identificación y ubicación de su Unidad, su Comité, y el procedimiento de consulta y acceso a la información pública;
 
-Orientar y facilitar al público la consulta y acceso a la información pública, incluidas las fuentes directas cuando sea posible; para lo cual, de acuerdo a su presupuesto, procurarán tener terminales informáticas en las Unidades para facilitar la consulta de información;
+V. Orientar y facilitar al público la consulta y acceso a la información pública, incluidas las fuentes directas cuando sea posible; para lo cual, de acuerdo a su presupuesto, procurarán tener terminales informáticas en las Unidades para facilitar la consulta de información;
 
-Publicar permanentemente en internet o en otros medios de fácil acceso y comprensión para la población, así como actualizar al menos una vez al mes, la información fundamental que le corresponda;
-
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
-
-Recibir las solicitudes de información pública dirigidas a él, remitir al Instituto las que no le corresponda atender, así como tramitar y dar respuesta a las que sí sean de su competencia;
-
-Implementar un sistema de recepción de solicitudes y entrega de información pública vía electrónica, que garantice el seguimiento de las solicitudes y genere los comprobantes de la recepción de la solicitud y de la información;
-
-(DEROGADA, P.O. 10 DE NOVIEMBRE DE 2015)
+VI. Publicar permanentemente en internet o en otros medios de fácil acceso y comprensión para la población, así como actualizar al menos una vez al mes, la información fundamental que le corresponda;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Analizar y clasificar la información pública en su poder, de acuerdo con los lineamientos estatales de clasificación;
+VII. Recibir las solicitudes de información pública dirigidas a él, remitir al Instituto las que no le corresponda atender, así como tramitar y dar respuesta a las que sí sean de su competencia;
 
-Informar al Instituto de los sistemas de información reservada y confidencial que posean;
+VIII. Implementar un sistema de recepción de solicitudes y entrega de información pública vía electrónica, que garantice el seguimiento de las solicitudes y genere los comprobantes de la recepción de la solicitud y de la información;
 
-Capacitar al personal encargado de su Unidad;
-
-Digitalizar la información pública en su poder;
-
-Proteger la información pública que tenga en su poder, contra riesgos naturales, accidentes y contingencias, los documentos y demás medios que contengan información pública;
-
-Proteger la información pública reservada y confidencial que tenga en su poder, contra acceso, utilización, sustracción, modificación, destrucción y eliminación no autorizados;
+IX. (DEROGADA, P.O. 10 DE NOVIEMBRE DE 2015)
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Documentar los actos que deriven del ejercicio de sus facultades, competencias o funciones y acordado en reuniones de órganos colegiados que formen parte del mismo, y publicar dichas actas o minutas, así como el listado de acuerdos o resoluciones; salvo las consideradas como reuniones reservadas por disposición legal expresa;
+X. Analizar y clasificar la información pública en su poder, de acuerdo con los lineamientos estatales de clasificación;
 
-Utilizar adecuada y responsablemente la información pública reservada y confidencial en su poder;
+XI. Informar al Instituto de los sistemas de información reservada y confidencial que posean;
 
-Revisar que los datos de la información confidencial que reciba sean exactos y actualizados;
+XII. Capacitar al personal encargado de su Unidad;
 
-(DEROGADA, P.O. 26 DE JULIO DE 2017)
+XIII. Digitalizar la información pública en su poder;
 
-Registrar y controlar la transmisión a terceros, de información reservada o confidencial en su poder;
+XIV. Proteger la información pública que tenga en su poder, contra riesgos naturales, accidentes y contingencias, los documentos y demás medios que contengan información pública;
 
-Vigilar que sus oficinas y servidores públicos en posesión de información pública atiendan los requerimientos de su Unidad para dar contestación a las solicitudes presentadas;
-
-Revisar de oficio y periódicamente la clasificación de la información pública en su poder y modificar dicha clasificación en su caso;
-
-Proporcionar la información pública de libre acceso que le soliciten otros sujetos obligados;
+XV. Proteger la información pública reservada y confidencial que tenga en su poder, contra acceso, utilización, sustracción, modificación, destrucción y eliminación no autorizados;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Elaborar, publicar y enviar al Instituto, de forma electrónica, un informe mensual de las solicitudes de información, de dicho periodo, recibidas, atendidas y resueltas, así como el sentido de la respuesta, el cual deberá presentarse dentro de los diez días hábiles siguientes al mes que se informa;
+XVI. Documentar los actos que deriven del ejercicio de sus facultades, competencias o funciones y acordado en reuniones de órganos colegiados que formen parte del mismo, y publicar dichas actas o minutas, así como el listado de acuerdos o resoluciones; salvo las consideradas como reuniones reservadas por disposición legal expresa;
 
-Anunciar previamente el día en que se llevarán a cabo las reuniones públicas, cualquiera que sea su denominación, así como los asuntos públicos a discutir en éstas, con el propósito de que las personas puedan presenciar las mismas;
+XVII. Utilizar adecuada y responsablemente la información pública reservada y confidencial en su poder;
 
-Aprobar su reglamento en materia de transparencia y acceso a la información pública;
+XVIII. Revisar que los datos de la información confidencial que reciba sean exactos y actualizados;
 
-Desarrollar, en coordinación con el Instituto y de acuerdo a su disponibilidad presupuestal, los sistemas y esquemas necesarios para la realización de notificaciones a través de medios electrónicos e informáticos expeditos y seguros, entre el Instituto y el propio sujeto obligado;
+XIX. (DEROGADA, P.O. 26 DE JULIO DE 2017)
+
+XX. Registrar y controlar la transmisión a terceros, de información reservada o confidencial en su poder;
+
+XXI. Vigilar que sus oficinas y servidores públicos en posesión de información pública atiendan los requerimientos de su Unidad para dar contestación a las solicitudes presentadas;
+
+XXII. Revisar de oficio y periódicamente la clasificación de la información pública en su poder y modificar dicha clasificación en su caso;
+
+XXIII. Proporcionar la información pública de libre acceso que le soliciten otros sujetos obligados;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Certificar, por sí o a través del servidor público que señale su Reglamento Interior, sólo copias de documentos cuando puedan cotejarse directamente con el original o, en su caso, con copia debidamente certificada del mismo, en cuyo caso deberá hacerse constar dicha circunstancia;
+XXIV. Elaborar, publicar y enviar al Instituto, de forma electrónica, un informe mensual de las solicitudes de información, de dicho periodo, recibidas, atendidas y resueltas, así como el sentido de la respuesta, el cual deberá presentarse dentro de los diez días hábiles siguientes al mes que se informa;
+
+XXV. Anunciar previamente el día en que se llevarán a cabo las reuniones públicas, cualquiera que sea su denominación, así como los asuntos públicos a discutir en éstas, con el propósito de que las personas puedan presenciar las mismas;
+
+XXVI. Aprobar su reglamento en materia de transparencia y acceso a la información pública;
+
+XXVII. Desarrollar, en coordinación con el Instituto y de acuerdo a su disponibilidad presupuestal, los sistemas y esquemas necesarios para la realización de notificaciones a través de medios electrónicos e informáticos expeditos y seguros, entre el Instituto y el propio sujeto obligado;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Notificar al solicitante por correo electrónico si así lo requirió, correo postal con acuse de recibo o por estrados cuando no haya señalado datos para ser notificado;
+XXVIII. Certificar, por sí o a través del servidor público que señale su Reglamento Interior, sólo copias de documentos cuando puedan cotejarse directamente con el original o, en su caso, con copia debidamente certificada del mismo, en cuyo caso deberá hacerse constar dicha circunstancia;
+
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
+
+XXIX. Notificar al solicitante por correo electrónico si así lo requirió, correo postal con acuse de recibo o por estrados cuando no haya señalado datos para ser notificado;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Expedir en forma gratuita las primeras veinte copias simples relativas a la información solicitada;
+XXX. Expedir en forma gratuita las primeras veinte copias simples relativas a la información solicitada;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Poner a disposición de las personas interesadas equipos de cómputo con acceso a Internet, que permita consultar la información o utilizar el sistema de solicitudes de acceso a la información en las oficinas de las Unidades de Transparencia. Lo anterior, sin perjuicio de que adicionalmente se utilicen medios alternativos de difusión de la información, cuando en determinadas poblaciones éstos resulten de más fácil acceso y comprensión;
+XXXI. Poner a disposición de las personas interesadas equipos de cómputo con acceso a Internet, que permita consultar la información o utilizar el sistema de solicitudes de acceso a la información en las oficinas de las Unidades de Transparencia. Lo anterior, sin perjuicio de que adicionalmente se utilicen medios alternativos de difusión de la información, cuando en determinadas poblaciones éstos resulten de más fácil acceso y comprensión;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Recibir las solicitudes de información vía telefónica, fax, correo, correo electrónico, telegrama, mensajería o por escrito o comparecencia;
+XXXII. Recibir las solicitudes de información vía telefónica, fax, correo, correo electrónico, telegrama, mensajería o por escrito o comparecencia;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Constituir y mantener actualizados sus sistemas de archivo y gestión documental, conforme a la normatividad aplicable;
+XXXIII. Constituir y mantener actualizados sus sistemas de archivo y gestión documental, conforme a la normatividad aplicable;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Promover la generación, documentación y publicación de la información en formatos abiertos y accesibles;
+XXXIV. Promover la generación, documentación y publicación de la información en formatos abiertos y accesibles;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Atender los requerimientos, observaciones, recomendaciones y criterios que, en materia de transparencia y acceso a la información, realicen el Instituto y el Sistema Nacional;
+XXXV. Atender los requerimientos, observaciones, recomendaciones y criterios que, en materia de transparencia y acceso a la información, realicen el Instituto y el Sistema Nacional;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Cumplir con las resoluciones emitidas por el Instituto;
+XXXVI. Cumplir con las resoluciones emitidas por el Instituto;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Difundir proactivamente información de interés público;
+XXXVII. Difundir proactivamente información de interés público;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Promover acuerdos con instituciones públicas especializadas que pudieran auxiliarles a entregar las repuestas a solicitudes de información, en la lengua indígena, braille o cualquier formato accesible correspondiente, en forma más eficiente; y
+XXXVIII. Promover acuerdos con instituciones públicas especializadas que pudieran auxiliarles a entregar las repuestas a solicitudes de información, en la lengua indígena, braille o cualquier formato accesible correspondiente, en forma más eficiente; y
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las demás que establezcan otras disposiciones legales y reglamentarias aplicables.
+XXXIX. Las demás que establezcan otras disposiciones legales y reglamentarias aplicables.
 
 2\. La lista de las obligaciones de los sujetos obligados deberá publicarse en las oficinas de las Unidades y en las oficinas de atención al público de los sujetos obligados.
 
@@ -2173,13 +2173,13 @@ Sujetos Obligados - Mejores Prácticas
 
 1\. Para el cumplimiento de las obligaciones previstas en la presente Ley, los sujetos obligados podrán desarrollar o adoptar, en lo individual o en acuerdo con otros sujetos obligados, esquemas de mejores prácticas que tengan por objeto:
 
-Elevar el nivel de cumplimiento de las disposiciones previstas en la presente Ley;
+I. Elevar el nivel de cumplimiento de las disposiciones previstas en la presente Ley;
 
-Armonizar el acceso a la información por sectores;
+II. Armonizar el acceso a la información por sectores;
 
-Facilitar el ejercicio del derecho de acceso a la información a las personas; y
+III. Facilitar el ejercicio del derecho de acceso a la información a las personas; y
 
-Procurar la accesibilidad de la información.
+IV. Procurar la accesibilidad de la información.
 
 2\. La lista de las obligaciones de los sujetos obligados deberá publicarse en las oficinas de las Unidades y en las oficinas de atención al público de los sujetos obligados.
 
@@ -2189,33 +2189,33 @@ Sujetos obligados - Prohibiciones
 
 1\. Los sujetos obligados tienen prohibido:
 
-Condicionar la recepción de una solicitud de información pública a que se funde, motive, demuestre interés jurídico o se señale el uso que se dará a la información pública;
+I. Condicionar la recepción de una solicitud de información pública a que se funde, motive, demuestre interés jurídico o se señale el uso que se dará a la información pública;
 
-Pedir a los solicitantes, directa o indirectamente, datos adicionales a los requisitos de la solicitud de información pública;
+II. Pedir a los solicitantes, directa o indirectamente, datos adicionales a los requisitos de la solicitud de información pública;
 
-Cobrar por cualquier trámite dentro del procedimiento de acceso a la información pública, o por la búsqueda y entrega de información pública, salvo lo previsto en Ley de Ingresos por concepto de:
+III. Cobrar por cualquier trámite dentro del procedimiento de acceso a la información pública, o por la búsqueda y entrega de información pública, salvo lo previsto en Ley de Ingresos por concepto de:
 
-El costo de recuperación del material que contenga la información entregada; o
+a) El costo de recuperación del material que contenga la información entregada; o
 
-Por otros conceptos previstos en las leyes aplicables;
+b) Por otros conceptos previstos en las leyes aplicables;
 
-Difundir, distribuir, transferir, publicar o comercializar información confidencial sin autorización de su titular;
-
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
-
-Difundir, distribuir, transferir, publicar o comercializar información reservada, o permitir el acceso de personas no autorizadas por la Ley;
+IV. Difundir, distribuir, transferir, publicar o comercializar información confidencial sin autorización de su titular;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Emitir acuerdos de carácter general ni particular que clasifiquen documentos o información como reservada. La clasificación podrá establecerse de manera parcial o total de acuerdo al contenido de la información del documento y deberá estar acorde con la actualización de los supuestos definidos en la Ley y en la Ley General. En ningún caso se podrán clasificar documentos antes de que se genere la información. La clasificación de información reservada se realizará conforme a un análisis caso por caso, mediante la aplicación de la prueba de daño;
+V. Difundir, distribuir, transferir, publicar o comercializar información reservada, o permitir el acceso de personas no autorizadas por la Ley;
+
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
+
+VI. Emitir acuerdos de carácter general ni particular que clasifiquen documentos o información como reservada. La clasificación podrá establecerse de manera parcial o total de acuerdo al contenido de la información del documento y deberá estar acorde con la actualización de los supuestos definidos en la Ley y en la Ley General. En ningún caso se podrán clasificar documentos antes de que se genere la información. La clasificación de información reservada se realizará conforme a un análisis caso por caso, mediante la aplicación de la prueba de daño;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Negar o retardar el acceso a la información en razón del origen étnico o nacional, el género, la edad, las discapacidades, la condición social, las condiciones de salud, la religión, las opiniones, las preferencias sexuales, el estado civil o cualquier otra que atente contra la dignidad del solicitante; y
+VII. Negar o retardar el acceso a la información en razón del origen étnico o nacional, el género, la edad, las discapacidades, la condición social, las condiciones de salud, la religión, las opiniones, las preferencias sexuales, el estado civil o cualquier otra que atente contra la dignidad del solicitante; y
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Lo demás que establezcan otras disposiciones legales aplicables.
+VIII. Lo demás que establezcan otras disposiciones legales aplicables.
 
 2\. La lista de las prohibiciones de los sujetos obligados deberá publicarse en las oficinas de las unidades y en las oficinas de atención al público de los sujetos obligados.
 
@@ -2239,11 +2239,11 @@ Comité de Transparencia - Integración.
 
 1\. El Comité de Transparencia se integra por:
 
-El titular del sujeto obligado cuando sea unipersonal o el representante oficial del mismo cuando sea un órgano colegiado, quien lo presidirá;
+I. El titular del sujeto obligado cuando sea unipersonal o el representante oficial del mismo cuando sea un órgano colegiado, quien lo presidirá;
 
-El titular de la Unidad, quien fungirá como Secretario, y
+II. El titular de la Unidad, quien fungirá como Secretario, y
 
-El titular del órgano con funciones de control interno del sujeto obligado cuando sea unipersonal o el representante oficial del mismo cuando sea un órgano colegiado.
+III. El titular del órgano con funciones de control interno del sujeto obligado cuando sea unipersonal o el representante oficial del mismo cuando sea un órgano colegiado.
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
@@ -2269,15 +2269,15 @@ Comité de Transparencia - Funcionamiento.
 
 2\. En los casos en que no sea posible la presencia física de los integrantes del Comité en un mismo lugar, las sesiones podrán celebrarse a distancia, mediante el uso de herramientas tecnológicas, que cumplan con lo siguiente:
 
-La identificación visual plena de los integrantes del Comité;
+I. La identificación visual plena de los integrantes del Comité;
 
-La interacción e intercomunicación en tiempo real, para propiciar la correcta deliberación de las ideas y asuntos;
+II. La interacción e intercomunicación en tiempo real, para propiciar la correcta deliberación de las ideas y asuntos;
 
-Se debe garantizar la conexión permanente de todos los miembros del Comité, así como el apoyo, asesoría y soporte informático que les permita su plena participación en la misma;
+III. Se debe garantizar la conexión permanente de todos los miembros del Comité, así como el apoyo, asesoría y soporte informático que les permita su plena participación en la misma;
 
-El desahogo de este tipo de sesiones debe transmitirse en vivo para el público en general, debiendo contar con un soporte de grabación de audio y video que garantice el testimonio de las participaciones de todos los integrantes; y
+IV. El desahogo de este tipo de sesiones debe transmitirse en vivo para el público en general, debiendo contar con un soporte de grabación de audio y video que garantice el testimonio de las participaciones de todos los integrantes; y
 
-Dejar registro audiovisual de la sesión, votaciones y sus acuerdos.
+V. Dejar registro audiovisual de la sesión, votaciones y sus acuerdos.
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 13 DE ABRIL DE 2021*
 
@@ -2307,31 +2307,31 @@ Comité de Transparencia - Atribuciones.
 
 1\. El Comité de Transparencia tiene las siguientes atribuciones:
 
-Instituir, coordinar y supervisar, en términos de las disposiciones aplicables, las acciones y los procedimientos para asegurar la mayor eficacia en la gestión de las solicitudes en materia de acceso a la información;
+I. Instituir, coordinar y supervisar, en términos de las disposiciones aplicables, las acciones y los procedimientos para asegurar la mayor eficacia en la gestión de las solicitudes en materia de acceso a la información;
 
-Confirmar, modificar o revocar las determinaciones que en materia de ampliación del plazo de respuesta, clasificación de la información y declaración de inexistencia o de incompetencia realicen los titulares de las áreas del sujeto obligado;
+II. Confirmar, modificar o revocar las determinaciones que en materia de ampliación del plazo de respuesta, clasificación de la información y declaración de inexistencia o de incompetencia realicen los titulares de las áreas del sujeto obligado;
 
-Ordenar, en su caso, a las áreas competentes, que generen la información que derivado de sus facultades, competencias y funciones deban tener en posesión o que, previa acreditación de la imposibilidad de su generación, exponga, de forma fundada y motivada, las razones por las cuales no ejercieron dichas facultades, competencias o funciones, lo anterior de conformidad con su normativa interna;
+III. Ordenar, en su caso, a las áreas competentes, que generen la información que derivado de sus facultades, competencias y funciones deban tener en posesión o que, previa acreditación de la imposibilidad de su generación, exponga, de forma fundada y motivada, las razones por las cuales no ejercieron dichas facultades, competencias o funciones, lo anterior de conformidad con su normativa interna;
 
-Establecer políticas para facilitar la obtención de información y el ejercicio del derecho de acceso a la información;
+IV. Establecer políticas para facilitar la obtención de información y el ejercicio del derecho de acceso a la información;
 
-Promover la capacitación y actualización de los servidores públicos y de los integrantes adscritos a la Unidad;
+V. Promover la capacitación y actualización de los servidores públicos y de los integrantes adscritos a la Unidad;
 
-Establecer programas de capacitación en materia de transparencia, acceso a la información, accesibilidad y protección de datos personales, para todos los servidores públicos o integrantes del sujeto obligado;
+VI. Establecer programas de capacitación en materia de transparencia, acceso a la información, accesibilidad y protección de datos personales, para todos los servidores públicos o integrantes del sujeto obligado;
 
-Recabar y enviar al Instituto, de conformidad con los lineamientos que éste expida, los datos necesarios para la elaboración del informe anual;
+VII. Recabar y enviar al Instituto, de conformidad con los lineamientos que éste expida, los datos necesarios para la elaboración del informe anual;
 
-Solicitar y autorizar la ampliación del plazo de reserva de la información, de conformidad con las disposiciones aplicables en la materia;
+VIII. Solicitar y autorizar la ampliación del plazo de reserva de la información, de conformidad con las disposiciones aplicables en la materia;
 
-Revisar que los datos de la información confidencial que reciba sean exactos y actualizados;
+IX. Revisar que los datos de la información confidencial que reciba sean exactos y actualizados;
 
-(DEROGADA, P.O. 26 DE JULIO DE 2017)
+X. (DEROGADA, P.O. 26 DE JULIO DE 2017)
 
-Registrar y controlar la transmisión a terceros, de información reservada o confidencial en su poder;
+XI. Registrar y controlar la transmisión a terceros, de información reservada o confidencial en su poder;
 
-Establecer un índice de la información clasificada como confidencial o reservada; y
+XII. Establecer un índice de la información clasificada como confidencial o reservada; y
 
-Las demás que establezcan otras disposiciones legales y reglamentarias aplicables.
+XIII. Las demás que establezcan otras disposiciones legales y reglamentarias aplicables.
 
 #### Capítulo III · De la Unidad de Transparencia
 
@@ -2363,51 +2363,51 @@ Unidad - Atribuciones
 
 1\. La Unidad tiene las siguientes atribuciones:
 
-Administrar el sistema del sujeto obligado que opere la información fundamental;
+I. Administrar el sistema del sujeto obligado que opere la información fundamental;
 
-Actualizar mensualmente la información fundamental del sujeto obligado;
-
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
-
-Recibir y dar respuesta a las solicitudes de información pública, para lo cual debe integrar el expediente, realizar los trámites internos y desahogar el procedimiento respectivo;
-
-Tener a disposición del público formatos para presentar solicitudes de información pública:
-
-Por escrito;
-
-Para imprimir y presentar en la Unidad, y
-
-Vía internet;
-
-Llevar el registro y estadística de las solicitudes de información pública, de acuerdo al Reglamento;
-
-Asesorar gratuitamente a los solicitantes en los trámites para acceder a la información pública;
-
-Asistir gratuitamente a los solicitantes que lo requieran para elaborar una solicitud de información pública;
+II. Actualizar mensualmente la información fundamental del sujeto obligado;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Requerir y recabar de las oficinas correspondientes o, en su caso, de las personas físicas o jurídicas que hubieren recibido recursos públicos o realizado actos de autoridad, la información pública de las solicitudes procedentes;
+III. Recibir y dar respuesta a las solicitudes de información pública, para lo cual debe integrar el expediente, realizar los trámites internos y desahogar el procedimiento respectivo;
+
+IV. Tener a disposición del público formatos para presentar solicitudes de información pública:
+
+a) Por escrito;
+
+b) Para imprimir y presentar en la Unidad, y
+
+c) Vía internet;
+
+V. Llevar el registro y estadística de las solicitudes de información pública, de acuerdo al Reglamento;
+
+VI. Asesorar gratuitamente a los solicitantes en los trámites para acceder a la información pública;
+
+VII. Asistir gratuitamente a los solicitantes que lo requieran para elaborar una solicitud de información pública;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Solicitar al Comité de Transparencia interpretación o modificación de la clasificación de información pública solicitada;
-
-Capacitar al personal de las oficinas del sujeto obligado, para eficientar la respuesta de solicitudes de información;
-
-Informar al titular del sujeto obligado y al Instituto sobre la negativa de los encargados de las oficinas del sujeto obligado para entregar información pública de libre acceso;
+VIII. Requerir y recabar de las oficinas correspondientes o, en su caso, de las personas físicas o jurídicas que hubieren recibido recursos públicos o realizado actos de autoridad, la información pública de las solicitudes procedentes;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Proponer al Comité de Transparencia procedimientos internos que aseguren la mayor eficiencia en la gestión de las solicitudes de acceso a la información;
+IX. Solicitar al Comité de Transparencia interpretación o modificación de la clasificación de información pública solicitada;
+
+X. Capacitar al personal de las oficinas del sujeto obligado, para eficientar la respuesta de solicitudes de información;
+
+XI. Informar al titular del sujeto obligado y al Instituto sobre la negativa de los encargados de las oficinas del sujeto obligado para entregar información pública de libre acceso;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Coadyuvar con el sujeto obligado en la promoción de la cultura de la transparencia y el acceso a la información pública; y
+XII. Proponer al Comité de Transparencia procedimientos internos que aseguren la mayor eficiencia en la gestión de las solicitudes de acceso a la información;
+
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
+
+XIII. Coadyuvar con el sujeto obligado en la promoción de la cultura de la transparencia y el acceso a la información pública; y
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las demás que establezcan otras disposiciones legales o reglamentarias aplicables.
+XIV. Las demás que establezcan otras disposiciones legales o reglamentarias aplicables.
 
 ### Título Cuarto · Del Instituto de Transparencia, Información Pública y Protección de Datos Personales
 
@@ -2429,13 +2429,13 @@ Instituto - Integración
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El Pleno del Instituto, que es el órgano máximo de gobierno;
+I. El Pleno del Instituto, que es el órgano máximo de gobierno;
 
-La Secretaría Ejecutiva;
+II. La Secretaría Ejecutiva;
 
-Las unidades administrativas que establezca su Reglamento Interno, y
+III. Las unidades administrativas que establezca su Reglamento Interno, y
 
-Las unidades desconcentradas que apruebe el Consejo.
+IV. Las unidades desconcentradas que apruebe el Consejo.
 
 2\. El Instituto contará además con un Consejo Consultivo, el cual se regirá por las disposiciones de la presente ley.
 
@@ -2447,131 +2447,131 @@ Instituto - Atribuciones
 
 1\. El Instituto tiene las siguientes atribuciones:
 
-Promover la cultura de la transparencia mediante la promoción de que en el sistema educativo estatal y de educación superior se incluyan temas o asignaturas que fomenten entre los alumnos la importancia de la transparencia y el derecho a la información, así como las obligaciones de las autoridades y de las propias personas al respecto, y promover con las universidades del Estado u otros organismos o agrupaciones que gocen de reconocimiento, la elaboración e implementación de diplomados, postgrados, maestrías, entre otros, sobre estos temas;
+I. Promover la cultura de la transparencia mediante la promoción de que en el sistema educativo estatal y de educación superior se incluyan temas o asignaturas que fomenten entre los alumnos la importancia de la transparencia y el derecho a la información, así como las obligaciones de las autoridades y de las propias personas al respecto, y promover con las universidades del Estado u otros organismos o agrupaciones que gocen de reconocimiento, la elaboración e implementación de diplomados, postgrados, maestrías, entre otros, sobre estos temas;
 
-Promover la impartición y coadyuvar con el desarrollo de diplomados y posgrados, así como de actividades académicas relativas al derecho a la información en todos los niveles educativos, entre las instituciones educativas en el Estado;
+II. Promover la impartición y coadyuvar con el desarrollo de diplomados y posgrados, así como de actividades académicas relativas al derecho a la información en todos los niveles educativos, entre las instituciones educativas en el Estado;
 
-Promover la impartición del tema de la transparencia y el acceso a la información pública, a través de clases, talleres, pláticas y foros en educación preescolar, primaria, secundaria y media superior;
+III. Promover la impartición del tema de la transparencia y el acceso a la información pública, a través de clases, talleres, pláticas y foros en educación preescolar, primaria, secundaria y media superior;
 
-Elaborar un manual de acceso a la información pública, claro y sencillo, para el público en general;
+IV. Elaborar un manual de acceso a la información pública, claro y sencillo, para el público en general;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Asesorar a la población sobre la forma de consultar y solicitar información pública, sobre los procedimientos de protección de datos personales, sobre la presentación de los recursos que prevé la Ley así como ante cual sujeto obligado deben presentar sus solicitudes de acceso a la información;
+V. Asesorar a la población sobre la forma de consultar y solicitar información pública, sobre los procedimientos de protección de datos personales, sobre la presentación de los recursos que prevé la Ley así como ante cual sujeto obligado deben presentar sus solicitudes de acceso a la información;
 
-Promover la digitalización de la información pública en posesión de los sujetos obligados, el uso de las tecnologías de la información, así como la homogeneización del diseño, actualización, presentación, acceso, formatos de archivos y consulta de las páginas de internet de los sujetos obligados en la que publiquen la información fundamental;
+VI. Promover la digitalización de la información pública en posesión de los sujetos obligados, el uso de las tecnologías de la información, así como la homogeneización del diseño, actualización, presentación, acceso, formatos de archivos y consulta de las páginas de internet de los sujetos obligados en la que publiquen la información fundamental;
 
-Capacitar al personal y brindar apoyo técnico a los sujetos obligados en materia de administración de información pública;
+VII. Capacitar al personal y brindar apoyo técnico a los sujetos obligados en materia de administración de información pública;
 
-Elaborar y remitir al titular del Poder Ejecutivo del Estado, el proyecto del Reglamento, para su aprobación y publicación, así como proponer modificaciones al mismo;
+VIII. Elaborar y remitir al titular del Poder Ejecutivo del Estado, el proyecto del Reglamento, para su aprobación y publicación, así como proponer modificaciones al mismo;
 
-Promover la expedición de los reglamentos internos de información pública de los sujetos obligados;
+IX. Promover la expedición de los reglamentos internos de información pública de los sujetos obligados;
 
-Emitir y publicar en el periódico oficial El Estado de Jalisco, como información fundamental, un reglamento marco de información pública para sujetos obligados, de aplicación obligatoria para los que no expiden el propio;
+X. Emitir y publicar en el periódico oficial El Estado de Jalisco, como información fundamental, un reglamento marco de información pública para sujetos obligados, de aplicación obligatoria para los que no expiden el propio;
 
-Promover y desarrollar los sistemas y esquemas necesarios para la realización de notificaciones entre el Instituto y los sujetos obligados, a través de medios electrónicos e informáticos expeditos y seguros;
+XI. Promover y desarrollar los sistemas y esquemas necesarios para la realización de notificaciones entre el Instituto y los sujetos obligados, a través de medios electrónicos e informáticos expeditos y seguros;
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Emitir de acuerdo a estándares nacionales e internacionales, y publicar en el periódico oficial "El Estado de Jalisco", los lineamientos estatales de:
+XII. Emitir de acuerdo a estándares nacionales e internacionales, y publicar en el periódico oficial "El Estado de Jalisco", los lineamientos estatales de:
 
-Clasificación de información pública;
+a) Clasificación de información pública;
 
-Publicación y actualización de información fundamental;
+b) Publicación y actualización de información fundamental;
 
-Protección de información confidencial y reservada;
+c) Protección de información confidencial y reservada;
 
-Notificaciones electrónicas, que deberán desarrollar los sistemas y esquemas necesarios para realizarlas a través de medios electrónicos e informáticos expeditos, fehacientes y seguros;
+d) Notificaciones electrónicas, que deberán desarrollar los sistemas y esquemas necesarios para realizarlas a través de medios electrónicos e informáticos expeditos, fehacientes y seguros;
 
-Transparencia en las ramas del sector público de seguridad pública, educación, salud y protección civil, y
+e) Transparencia en las ramas del sector público de seguridad pública, educación, salud y protección civil, y
 
-Procedimiento y audiencias de conciliación;
-
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
-
-Establecer políticas de transparencia proactiva;
-
-Elaborar y distribuir entre los sujetos obligados, para uso de la población, formatos guía para:
-
-Solicitar información pública de libre acceso;
-
-Denunciar falta de transparencia de la información fundamental;
-
-Acceder a información confidencial;
-
-Solicitar protección de información confidencial;
-
-Solicitar corrección de información confidencial;
-
-Presentar recursos de revisión;
-
-Presentar recursos de transparencia, y
-
-Los demás que considere necesarios y convenientes;
-
-(DEROGADA, P.O. 10 DE NOVIEMBRE DE 2015);
-
-Evaluar la transparencia de los sujetos obligados, según el cumplimiento de la publicación de la información fundamental correspondiente;
-
-Llevar un registro de los sistemas de información reservada y confidencial de los sujetos obligados;
-
-Realizar estudios e investigaciones científicas sobre transparencia y el derecho a la información;
-
-Realizar investigaciones e inspecciones sobre el cumplimiento de la Ley por parte de los sujetos obligados y emitir recomendaciones públicas al respecto, de conformidad con la Ley del Procedimiento Administrativo del Estado de Jalisco y demás disposiciones legales aplicables;
-
-Acceder en todo momento a la información pública de los sujetos obligados, revisar su correcta clasificación y proponer los cambios de clasificación, de acuerdo a esta ley, los lineamientos generales y los criterios generales de clasificación del propio sujeto obligado;
-
-Resolver sobre la clasificación de la información pública reservada o confidencial;
+f) Procedimiento y audiencias de conciliación;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Conocer y resolver el recurso de revisión, el recurso de protección de datos personales y el recurso de transparencia, con excepción del recurso de revisión en el que el Instituto es el recurrido;
+XIII. Establecer políticas de transparencia proactiva;
 
-Imponer las medidas de apremio y las sanciones correspondientes;
+XIV. Elaborar y distribuir entre los sujetos obligados, para uso de la población, formatos guía para:
 
-Interpretar en el orden administrativo la ley y su reglamento;
+a) Solicitar información pública de libre acceso;
 
-Vigilar el cumplimiento de la Ley y su Reglamento;
+b) Denunciar falta de transparencia de la información fundamental;
 
-Emitir recomendaciones para mejorar el cumplimiento de la ley;
+c) Acceder a información confidencial;
 
-Coadyuvar con las autoridades encargadas de los archivos y registros oficiales, en su catalogación, organización y conservación;
+d) Solicitar protección de información confidencial;
 
-Solicitar informes a los sujetos obligados sobre el cumplimiento de sus obligaciones en materia de acceso a la información pública;
+e) Solicitar corrección de información confidencial;
 
-Celebrar convenios con los sujetos obligados, autoridades federales, estatales y municipales, así como con particulares para el cumplimiento de la Ley;
+f) Presentar recursos de revisión;
 
-Gestionar y recibir fondos de organismos estatales, nacionales e internacionales para el cumplimiento de la ley;
+g) Presentar recursos de transparencia, y
 
-Apoyar a los sujetos obligados municipales que no cuenten con los recursos y la capacidad para publicar su información fundamental vía internet de acuerdo a la disponibilidad presupuestaria;
+h) Los demás que considere necesarios y convenientes;
+
+XV. (DEROGADA, P.O. 10 DE NOVIEMBRE DE 2015);
+
+XVI. Evaluar la transparencia de los sujetos obligados, según el cumplimiento de la publicación de la información fundamental correspondiente;
+
+XVII. Llevar un registro de los sistemas de información reservada y confidencial de los sujetos obligados;
+
+XVIII. Realizar estudios e investigaciones científicas sobre transparencia y el derecho a la información;
+
+XIX. Realizar investigaciones e inspecciones sobre el cumplimiento de la Ley por parte de los sujetos obligados y emitir recomendaciones públicas al respecto, de conformidad con la Ley del Procedimiento Administrativo del Estado de Jalisco y demás disposiciones legales aplicables;
+
+XX. Acceder en todo momento a la información pública de los sujetos obligados, revisar su correcta clasificación y proponer los cambios de clasificación, de acuerdo a esta ley, los lineamientos generales y los criterios generales de clasificación del propio sujeto obligado;
+
+XXI. Resolver sobre la clasificación de la información pública reservada o confidencial;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Promover la igualdad para el ejercicio del derecho de acceso a la información;
+XXII. Conocer y resolver el recurso de revisión, el recurso de protección de datos personales y el recurso de transparencia, con excepción del recurso de revisión en el que el Instituto es el recurrido;
+
+XXIII. Imponer las medidas de apremio y las sanciones correspondientes;
+
+XXIV. Interpretar en el orden administrativo la ley y su reglamento;
+
+XXV. Vigilar el cumplimiento de la Ley y su Reglamento;
+
+XXVI. Emitir recomendaciones para mejorar el cumplimiento de la ley;
+
+XXVII. Coadyuvar con las autoridades encargadas de los archivos y registros oficiales, en su catalogación, organización y conservación;
+
+XXVIII. Solicitar informes a los sujetos obligados sobre el cumplimiento de sus obligaciones en materia de acceso a la información pública;
+
+XXIX. Celebrar convenios con los sujetos obligados, autoridades federales, estatales y municipales, así como con particulares para el cumplimiento de la Ley;
+
+XXX. Gestionar y recibir fondos de organismos estatales, nacionales e internacionales para el cumplimiento de la ley;
+
+XXXI. Apoyar a los sujetos obligados municipales que no cuenten con los recursos y la capacidad para publicar su información fundamental vía internet de acuerdo a la disponibilidad presupuestaria;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Garantizar condiciones de accesibilidad para que los grupos vulnerables puedan ejercer, en igualdad de circunstancias, su derecho de acceso a la información;
+XXXII. Promover la igualdad para el ejercicio del derecho de acceso a la información;
+
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
+
+XXXIII. Garantizar condiciones de accesibilidad para que los grupos vulnerables puedan ejercer, en igualdad de circunstancias, su derecho de acceso a la información;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Interponer acciones de inconstitucionalidad en contra de leyes expedidas por el Congreso del Estado que vulneren el derecho de acceso a la información pública y la protección de datos personales, previa aprobación del Pleno;
+XXXIV. Interponer acciones de inconstitucionalidad en contra de leyes expedidas por el Congreso del Estado que vulneren el derecho de acceso a la información pública y la protección de datos personales, previa aprobación del Pleno;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Determinar y ejecutar, según corresponda, las sanciones, de conformidad con lo señalado en la presente Ley;
+XXXV. Determinar y ejecutar, según corresponda, las sanciones, de conformidad con lo señalado en la presente Ley;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Fomentar los principios de gobierno abierto, transparencia, rendición de cuentas, participación ciudadana, accesibilidad e innovación tecnológica;
+XXXVI. Fomentar los principios de gobierno abierto, transparencia, rendición de cuentas, participación ciudadana, accesibilidad e innovación tecnológica;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Elaborar y presentar un informe anual de actividades y de la evaluación general en materia de acceso a la información pública en el Estado, ante el Congreso del Estado, dentro de la segunda quincena del mes de enero, dicho informe deberá incluir todo el ejercicio presupuestal; y
+XXXVII. Elaborar y presentar un informe anual de actividades y de la evaluación general en materia de acceso a la información pública en el Estado, ante el Congreso del Estado, dentro de la segunda quincena del mes de enero, dicho informe deberá incluir todo el ejercicio presupuestal; y
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las demás que establezcan otras disposiciones legales y reglamentarias aplicables.
+XXXVIII. Las demás que establezcan otras disposiciones legales y reglamentarias aplicables.
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE NOVIEMBRE DE 2015*
 
@@ -2591,13 +2591,13 @@ Instituto - Patrimonio
 
 1\. El patrimonio del Instituto se integra por:
 
-Los bienes muebles e inmuebles, recursos materiales y humanos que le asigne el Gobierno del Estado, o los bienes que le sean donados por instituciones públicas o privadas, y por personas físicas o jurídicas;
+I. Los bienes muebles e inmuebles, recursos materiales y humanos que le asigne el Gobierno del Estado, o los bienes que le sean donados por instituciones públicas o privadas, y por personas físicas o jurídicas;
 
-Los recursos financieros que le correspondan conforme al Presupuesto de Egresos del Estado;
+II. Los recursos financieros que le correspondan conforme al Presupuesto de Egresos del Estado;
 
-Los recursos financieros que recaude por los conceptos que la ley autorice, y
+III. Los recursos financieros que recaude por los conceptos que la ley autorice, y
 
-Los demás bienes que adquiera u obtenga de conformidad con la ley.
+IV. Los demás bienes que adquiera u obtenga de conformidad con la ley.
 
 ###### Artículo 37.
 
@@ -2649,11 +2649,11 @@ Pleno-Funcionamiento
 
 4\. En casos fortuitos o de fuerza mayor, que impidan o hagan inconveniente la presencia física de los integrantes del Pleno en un mismo lugar, las sesiones podrán celebrarse a distancia, empleando medios telemáticos, electrónicos, ópticos o cualquier otra tecnología, que permita por lo menos:
 
-La identificación visual plena de los integrantes del Pleno, aunque deberá privilegiarse, en caso de que exista la posibilidad, el uso de herramientas que permita la identificación mediante el uso de la firma electrónica avanzada;
+I. La identificación visual plena de los integrantes del Pleno, aunque deberá privilegiarse, en caso de que exista la posibilidad, el uso de herramientas que permita la identificación mediante el uso de la firma electrónica avanzada;
 
-La interacción e intercomunicación, en tiempo real, para propiciar la correcta deliberación de la (sic) ideas y asuntos; y
+II. La interacción e intercomunicación, en tiempo real, para propiciar la correcta deliberación de la (sic) ideas y asuntos; y
 
-Dejar registro audiovisual de la sesión y sus acuerdos.
+III. Dejar registro audiovisual de la sesión y sus acuerdos.
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE ABRIL DE 2020*
 
@@ -2667,13 +2667,13 @@ En este caso, deberá citarse de manera indubitable a los integrantes con al men
 
 En las sesiones a que se refiere este párrafo no podrán desahogarse los siguientes asuntos:
 
-Aprobación del proyecto de Presupuesto de Egresos anual y sus modificaciones;
+I. Aprobación del proyecto de Presupuesto de Egresos anual y sus modificaciones;
 
-Designación o remoción de los servidores públicos del Instituto;
+II. Designación o remoción de los servidores públicos del Instituto;
 
-Aprobación del informe anual de actividades y su normativa interna; y
+III. Aprobación del informe anual de actividades y su normativa interna; y
 
-Adquisición o enajenación de su patrimonio inmobiliario.
+IV. Adquisición o enajenación de su patrimonio inmobiliario.
 
 ###### Artículo 41.
 
@@ -2685,73 +2685,73 @@ Pleno - Atribuciones
 
 1\. El Pleno del Instituto tiene las siguientes atribuciones:
 
-Aprobar el Reglamento Interno del Instituto;
+I. Aprobar el Reglamento Interno del Instituto;
 
-Aprobar los planes y programas del Instituto;
+II. Aprobar los planes y programas del Instituto;
 
-Autorizar el proyecto de Presupuesto de Egresos anual y enviarlo para su inclusión en el Presupuesto de Egresos del Estado;
+III. Autorizar el proyecto de Presupuesto de Egresos anual y enviarlo para su inclusión en el Presupuesto de Egresos del Estado;
 
-Aprobar el Presupuesto de Egresos del Instituto, dentro del mes de enero del año fiscal correspondiente;
+IV. Aprobar el Presupuesto de Egresos del Instituto, dentro del mes de enero del año fiscal correspondiente;
 
-Designar y remover a los servidores públicos del Instituto;
+V. Designar y remover a los servidores públicos del Instituto;
 
-Aprobar el Reglamento Marco de Información Pública para Sujetos Obligados;
+VI. Aprobar el Reglamento Marco de Información Pública para Sujetos Obligados;
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Aprobar los lineamientos estatales en materia de:
+VII. Aprobar los lineamientos estatales en materia de:
 
-Clasificación de información pública;
+a) Clasificación de información pública;
 
-Publicación y actualización de información fundamental, y
+b) Publicación y actualización de información fundamental, y
 
-Protección de información confidencial y reservada;
+c) Protección de información confidencial y reservada;
 
-Aprobar la validación de los sistemas electrónicos de publicación de información pública fundamental y recepción de solicitudes de información pública de libre acceso, de los sujetos obligados;
+VIII. Aprobar la validación de los sistemas electrónicos de publicación de información pública fundamental y recepción de solicitudes de información pública de libre acceso, de los sujetos obligados;
 
-Aprobar los convenios que celebre el Instituto con los sujetos obligados, autoridades o particulares;
+IX. Aprobar los convenios que celebre el Instituto con los sujetos obligados, autoridades o particulares;
 
 *REFORMADA, P.O. 26 DE JULIO DE 2017*
 
-Aprobar las resoluciones de los recursos de revisión, de los recursos de transparencia así como la imposición de sanciones correspondientes;
+X. Aprobar las resoluciones de los recursos de revisión, de los recursos de transparencia así como la imposición de sanciones correspondientes;
 
-Aprobar las interpretaciones administrativas de la ley que corresponden al Instituto;
+XI. Aprobar las interpretaciones administrativas de la ley que corresponden al Instituto;
 
-Aprobar las recomendaciones que emita el Instituto;
-
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
-
-Autorizar cualquier acto jurídico que celebre el Instituto, cuyos efectos trasciendan el periodo de los comisionados;
-
-Enajenar su patrimonio inmobiliario, previa autorización del Congreso del Estado;
+XII. Aprobar las recomendaciones que emita el Instituto;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Dar constancia con estricto orden alfabético, del orden de rotación de la Presidencia de entre los comisionados;
+XIII. Autorizar cualquier acto jurídico que celebre el Instituto, cuyos efectos trasciendan el periodo de los comisionados;
+
+XIV. Enajenar su patrimonio inmobiliario, previa autorización del Congreso del Estado;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Formar parte del Sistema Nacional, según la normatividad aplicable;
+XV. Dar constancia con estricto orden alfabético, del orden de rotación de la Presidencia de entre los comisionados;
+
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
+
+XVI. Formar parte del Sistema Nacional, según la normatividad aplicable;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Presentar petición fundada al Instituto Nacional para que conozca de los recursos de revisión que por su interés y trascendencia así lo ameriten;
+XVII. Presentar petición fundada al Instituto Nacional para que conozca de los recursos de revisión que por su interés y trascendencia así lo ameriten;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Coordinarse con las autoridades competentes para que en los procedimientos de acceso a la información, así como en los medios de impugnación, se contemple contar con la información necesaria en lenguas indígenas y formatos accesibles, para que sean sustanciados y atendidos en la misma lengua y, en su caso, se promuevan los ajustes razonables necesarios si se tratara de personas con discapacidad;
+XVIII. Coordinarse con las autoridades competentes para que en los procedimientos de acceso a la información, así como en los medios de impugnación, se contemple contar con la información necesaria en lenguas indígenas y formatos accesibles, para que sean sustanciados y atendidos en la misma lengua y, en su caso, se promuevan los ajustes razonables necesarios si se tratara de personas con discapacidad;
 
 *REFORMADA, P.O. 7 DE NOVIEMBRE DE 2020*
 
-Instruir al Presidente a interponer acciones de inconstitucionalidad, cuando así lo estime pertinente;
+XIX. Instruir al Presidente a interponer acciones de inconstitucionalidad, cuando así lo estime pertinente;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 7 DE NOVIEMBRE DE 2020*
 
-Atender y responder de manera fundada y motivada, en un plazo no mayor a quince días hábiles, las propuestas y recomendaciones que le presente el Consejo Consultivo en ejercicio de sus atribuciones; y
+XX. Atender y responder de manera fundada y motivada, en un plazo no mayor a quince días hábiles, las propuestas y recomendaciones que le presente el Consejo Consultivo en ejercicio de sus atribuciones; y
 
 *REFORMADA [N. DE E. REUBICADA ANTES FRACCIÓN XX], P.O. 7 DE NOVIEMBRE DE 2020*
 
-Las demás que establezcan la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado de Jalisco, la Ley General y otras disposiciones legales y reglamentarias aplicables.
+XXI. Las demás que establezcan la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado de Jalisco, la Ley General y otras disposiciones legales y reglamentarias aplicables.
 
 ###### Artículo 42.
 
@@ -2763,47 +2763,47 @@ Presidente del Pleno-Atribuciones
 
 1\. El Presidente del Pleno del Instituto tiene las siguientes atribuciones:
 
-Representar formal y legalmente al Instituto;
+I. Representar formal y legalmente al Instituto;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Convocar y conducir las sesiones del Pleno del Instituto;
+II. Convocar y conducir las sesiones del Pleno del Instituto;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Elaborar y proponer el orden del día de las sesiones del Pleno del Instituto;
+III. Elaborar y proponer el orden del día de las sesiones del Pleno del Instituto;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Proponer al Pleno del Instituto el nombramiento del Secretario Ejecutivo y los titulares de las unidades administrativas y desconcentradas del Instituto;
+IV. Proponer al Pleno del Instituto el nombramiento del Secretario Ejecutivo y los titulares de las unidades administrativas y desconcentradas del Instituto;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Vigilar y dar seguimiento al cumplimiento de los acuerdos del Pleno del Instituto;
+V. Vigilar y dar seguimiento al cumplimiento de los acuerdos del Pleno del Instituto;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Elaborar y proponer al Pleno del Instituto el anteproyecto de presupuesto de egresos del Instituto;
+VI. Elaborar y proponer al Pleno del Instituto el anteproyecto de presupuesto de egresos del Instituto;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Presentar un informe de su gestión anual ante el Pleno del Instituto el último día hábil del mes de enero;
+VII. Presentar un informe de su gestión anual ante el Pleno del Instituto el último día hábil del mes de enero;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Realizar la entrega-recepción formalmente al Presidente que lo sustituya;
+VIII. Realizar la entrega-recepción formalmente al Presidente que lo sustituya;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Representar al Instituto ante el Sistema Nacional;
+IX. Representar al Instituto ante el Sistema Nacional;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Interponer las acciones de inconstitucionalidad cuando así lo instruya el Pleno del Instituto; y
+X. Interponer las acciones de inconstitucionalidad cuando así lo instruya el Pleno del Instituto; y
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las demás que establezcan otras disposiciones legales o reglamentarias aplicables.
+XI. Las demás que establezcan otras disposiciones legales o reglamentarias aplicables.
 
 #### Capítulo III · De los Comisionados del Instituto
 
@@ -2817,39 +2817,39 @@ Comisionados - Requisitos
 
 1\. Para ser comisionado presidente o comisionado ciudadano del Pleno del Instituto se requiere:
 
-Ser ciudadano mexicano, en pleno ejercicio de sus derechos;
+I. Ser ciudadano mexicano, en pleno ejercicio de sus derechos;
 
-Ser originario del Estado o residente en el mismo por lo menos cinco años antes al día de su nombramiento;
+II. Ser originario del Estado o residente en el mismo por lo menos cinco años antes al día de su nombramiento;
 
-Tener título profesional registrado en la dependencia estatal en materia de profesiones;
+III. Tener título profesional registrado en la dependencia estatal en materia de profesiones;
 
-Haber desempeñado tareas sociales, profesionales, académicas, empresariales o culturales, que denoten compromiso y conocimiento en materia de acceso a la información pública;
-
-*REFORMADA, P.O. 7 DE NOVIEMBRE DE 2020*
-
-Acreditar un examen de conocimientos en la forma y término que señale esta ley, mismo que versará en las materias de transparencia, acceso a la información, protección de datos personales, archivos, gobierno abierto y Sistema Anticorrupción.
+IV. Haber desempeñado tareas sociales, profesionales, académicas, empresariales o culturales, que denoten compromiso y conocimiento en materia de acceso a la información pública;
 
 *REFORMADA, P.O. 7 DE NOVIEMBRE DE 2020*
 
-Presentar al menos dos cartas de recomendación expedidas por instituciones u organismos con prestigio reconocido en materia de transparencia;
+V. Acreditar un examen de conocimientos en la forma y término que señale esta ley, mismo que versará en las materias de transparencia, acceso a la información, protección de datos personales, archivos, gobierno abierto y Sistema Anticorrupción.
 
-No haber sido condenado por delito doloso;
+*REFORMADA, P.O. 7 DE NOVIEMBRE DE 2020*
 
-No haber ejercido cargo de dirigencia partidista nacional, estatal o municipal, durante los cinco años anteriores al día de su nombramiento;
+VI. Presentar al menos dos cartas de recomendación expedidas por instituciones u organismos con prestigio reconocido en materia de transparencia;
 
-No haber contendido para un cargo de elección popular, o ejercido alguno, durante los cinco años anteriores al día de su nombramiento;
+VII. No haber sido condenado por delito doloso;
 
-No haber sido titular de alguna dependencia o entidad pública federal, estatal o municipal, magistrado o juez federales o estatales, durante los cinco años anteriores al día de su nombramiento;
+VIII. No haber ejercido cargo de dirigencia partidista nacional, estatal o municipal, durante los cinco años anteriores al día de su nombramiento;
+
+IX. No haber contendido para un cargo de elección popular, o ejercido alguno, durante los cinco años anteriores al día de su nombramiento;
+
+X. No haber sido titular de alguna dependencia o entidad pública federal, estatal o municipal, magistrado o juez federales o estatales, durante los cinco años anteriores al día de su nombramiento;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-No haber sido miembro de los órganos de gobierno de algún ente público, durante los cinco años anteriores al día de su nombramiento, con excepción de los miembros honoríficos; y
+XI. No haber sido miembro de los órganos de gobierno de algún ente público, durante los cinco años anteriores al día de su nombramiento, con excepción de los miembros honoríficos; y
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-No haber sido directivo, asociado, socio, fundador, o cualquier otro cargo de primer nivel de los organismos que conforman el Consejo Consultivo, durante los tres años anteriores al día de su nombramiento.
+XII. No haber sido directivo, asociado, socio, fundador, o cualquier otro cargo de primer nivel de los organismos que conforman el Consejo Consultivo, durante los tres años anteriores al día de su nombramiento.
 
-No haber sido titular de la Unidad de algún sujeto obligado durante los seis meses anteriores al día de su nombramiento.
+XIII. No haber sido titular de la Unidad de algún sujeto obligado durante los seis meses anteriores al día de su nombramiento.
 
 2\. Los aspirantes deben presentar solicitud de conformidad con la convocatoria respectiva en la que el interesado autorice publicar el resultado de sus calificaciones y evaluación de su perfil.
 
@@ -2863,25 +2863,25 @@ Comisionados-Atribuciones
 
 1\. Los comisionados del Instituto tienen las siguientes atribuciones:
 
-Proponer modificaciones al Reglamento Interno;
+I. Proponer modificaciones al Reglamento Interno;
 
-Proponer proyectos de recomendación o consultas jurídicas;
+II. Proponer proyectos de recomendación o consultas jurídicas;
 
-Solicitar al Presidente la celebración de sesiones extraordinaria (sic);
+III. Solicitar al Presidente la celebración de sesiones extraordinaria (sic);
 
-Proponer la implementación o modificación de manuales u ordenamientos de carácter administrativo en el Instituto;
-
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
-
-Proponer la celebración de convenios de colaboración con autoridades o particulares;
+IV. Proponer la implementación o modificación de manuales u ordenamientos de carácter administrativo en el Instituto;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Representar al Instituto ante el Sistema Nacional, en los términos del artículo 32 de la Ley General; y
+V. Proponer la celebración de convenios de colaboración con autoridades o particulares;
+
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
+
+VI. Representar al Instituto ante el Sistema Nacional, en los términos del artículo 32 de la Ley General; y
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Las demás que establezca el reglamento interno.
+VII. Las demás que establezca el reglamento interno.
 
 ###### Artículo 45.
 
@@ -2959,37 +2959,37 @@ Secretaría Ejecutiva - Atribuciones
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Dar cuenta al Presidente del Instituto y a los comisionados de todas las comunicaciones que reciba el Instituto, así como de los antecedentes necesarios para la emisión de los acuerdos correspondientes;
+I. Dar cuenta al Presidente del Instituto y a los comisionados de todas las comunicaciones que reciba el Instituto, así como de los antecedentes necesarios para la emisión de los acuerdos correspondientes;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Proponer el proyecto de acta de las sesiones ordinarias y extraordinarias que celebre el Pleno del Instituto;
+II. Proponer el proyecto de acta de las sesiones ordinarias y extraordinarias que celebre el Pleno del Instituto;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Remitir oportunamente a los comisionados, los citatorios, órdenes del día y material indispensable para las sesiones ordinarias y extraordinarias del Pleno del Instituto;
+III. Remitir oportunamente a los comisionados, los citatorios, órdenes del día y material indispensable para las sesiones ordinarias y extraordinarias del Pleno del Instituto;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Llevar el control del libro de actas y firmarlo en compañía del Pleno del Instituto;
+IV. Llevar el control del libro de actas y firmarlo en compañía del Pleno del Instituto;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Certificar y dar fe de los actos y acuerdos que emita el Pleno del Instituto y de todos aquellos documentos que obren en poder del Instituto, así como de todos aquellos actos que éste efectúe en el ámbito de su competencia;
+V. Certificar y dar fe de los actos y acuerdos que emita el Pleno del Instituto y de todos aquellos documentos que obren en poder del Instituto, así como de todos aquellos actos que éste efectúe en el ámbito de su competencia;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Ejecutar y dar seguimiento a los acuerdos aprobados por el Pleno del Instituto;
+VI. Ejecutar y dar seguimiento a los acuerdos aprobados por el Pleno del Instituto;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Auxiliar a los comisionados en el cumplimiento de sus atribuciones;
+VII. Auxiliar a los comisionados en el cumplimiento de sus atribuciones;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Iniciar el procedimiento de responsabilidad administrativa que prevé la ley y formular el proyecto de respuesta para, en su caso, aprobación definitiva por parte del Pleno del Instituto; y
+VIII. Iniciar el procedimiento de responsabilidad administrativa que prevé la ley y formular el proyecto de respuesta para, en su caso, aprobación definitiva por parte del Pleno del Instituto; y
 
-Las demás que establezca el Reglamento Interno del Instituto.
+IX. Las demás que establezca el Reglamento Interno del Instituto.
 
 #### Capítulo V · Del Consejo Consultivo
 
@@ -3001,25 +3001,25 @@ Consejo Consultivo - Integración
 
 I Un representante de la Confederación Patronal de la República Mexicana, Jalisco;
 
-Un representante de la Cámara Nacional de Comercio de Guadalajara;
+II. Un representante de la Cámara Nacional de Comercio de Guadalajara;
 
-Un representante del Consejo de Cámaras Industriales de Jalisco;
+III. Un representante del Consejo de Cámaras Industriales de Jalisco;
 
-Un representante de la Universidad de Guadalajara;
+IV. Un representante de la Universidad de Guadalajara;
 
-Un representante del Instituto Tecnológico y de Estudios Superiores de Occidente;
+V. Un representante del Instituto Tecnológico y de Estudios Superiores de Occidente;
 
-Un representante de la Universidad Autónoma de Guadalajara;
+VI. Un representante de la Universidad Autónoma de Guadalajara;
 
-Un representante de la Universidad del Valle de Atemajac;
+VII. Un representante de la Universidad del Valle de Atemajac;
 
-Un representante de la Universidad Panamericana, sede Guadalajara;
+VIII. Un representante de la Universidad Panamericana, sede Guadalajara;
 
-Un representante del Instituto Tecnológico de Monterrey, sede Guadalajara;
+IX. Un representante del Instituto Tecnológico de Monterrey, sede Guadalajara;
 
-Dos ciudadanos con reconocimiento moral y experiencia en transparencia, y
+X. Dos ciudadanos con reconocimiento moral y experiencia en transparencia, y
 
-Tres representantes de la sociedad civil.
+XI. Tres representantes de la sociedad civil.
 
 2\. El cargo como integrante del Consejo Consultivo es honorífico y no remunerado.
 
@@ -3053,15 +3053,15 @@ Consejo Consultivo - Funcionamiento
 
 2\. En los casos en que no sea posible la presencia física de los integrantes del Consejo en un mismo lugar, las sesiones podrán celebrarse a distancia, mediante el uso de herramientas tecnológicas, que cumplan con lo siguiente:
 
-La identificación visual plena de los integrantes del Consejo;
+I. La identificación visual plena de los integrantes del Consejo;
 
-La interacción e intercomunicación en tiempo real, para propiciar la correcta deliberación de las ideas y asuntos;
+II. La interacción e intercomunicación en tiempo real, para propiciar la correcta deliberación de las ideas y asuntos;
 
-Se debe garantizar la conexión permanente de todos los miembros del Consejo, así como el apoyo, asesoría y soporte informático que les permita su plena participación en la misma;
+III. Se debe garantizar la conexión permanente de todos los miembros del Consejo, así como el apoyo, asesoría y soporte informático que les permita su plena participación en la misma;
 
-El desahogo de este tipo de sesiones debe transmitirse en vivo para el público en general, debiendo contar con un soporte de grabación de audio y video que garantice el testimonio de las participaciones de todos los integrantes; y
+IV. El desahogo de este tipo de sesiones debe transmitirse en vivo para el público en general, debiendo contar con un soporte de grabación de audio y video que garantice el testimonio de las participaciones de todos los integrantes; y
 
-Dejar registro audiovisual de la sesión, votaciones y sus acuerdos.
+V. Dejar registro audiovisual de la sesión, votaciones y sus acuerdos.
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 13 DE ABRIL DE 2021*
 
@@ -3091,53 +3091,53 @@ Consejo Consultivo-Atribuciones
 
 1\. El Consejo Consultivo tendrá las siguientes atribuciones:
 
-Fungir como órgano de consulta y asesoría en la planeación, orientación, sistematización y promoción de las actividades relacionadas con la transparencia y acceso a la información pública;
+I. Fungir como órgano de consulta y asesoría en la planeación, orientación, sistematización y promoción de las actividades relacionadas con la transparencia y acceso a la información pública;
 
-Invitar, por conducto de su Presidente, a representantes de los sectores público, social y privado, para que expongan sus experiencias y realicen propuestas que coadyuven al cumplimiento de los fines del Instituto;
+II. Invitar, por conducto de su Presidente, a representantes de los sectores público, social y privado, para que expongan sus experiencias y realicen propuestas que coadyuven al cumplimiento de los fines del Instituto;
 
-Analizar los distintos problemas que se presenten según su importancia y, en su caso, procurar propuestas en grado de especialización proponiendo alternativas de solución al Instituto;
+III. Analizar los distintos problemas que se presenten según su importancia y, en su caso, procurar propuestas en grado de especialización proponiendo alternativas de solución al Instituto;
 
-Promover la más amplia concertación entre los organismos públicos y privados, así como personas físicas y jurídicas, sin menoscabo de su respectiva autonomía, para fomentar el desarrollo de las áreas comunes y los programas interdisciplinarios en materia de transparencia y acceso a la información, incluyendo aspectos de capacitación y programas educativos;
-
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
-
-Proponer al Pleno del Instituto los mecanismos de evaluación y calificación del desempeño del Instituto;
+IV. Promover la más amplia concertación entre los organismos públicos y privados, así como personas físicas y jurídicas, sin menoscabo de su respectiva autonomía, para fomentar el desarrollo de las áreas comunes y los programas interdisciplinarios en materia de transparencia y acceso a la información, incluyendo aspectos de capacitación y programas educativos;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Remitir al Congreso del Estado la lista de aspirantes que hubieren acreditado el examen correspondiente con una calificación de al menos ochenta puntos sobre cien, para ocupar las vacantes de comisionados del Instituto, con la aprobación de cuando menos diez votos;
+V. Proponer al Pleno del Instituto los mecanismos de evaluación y calificación del desempeño del Instituto;
+
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
+
+VI. Remitir al Congreso del Estado la lista de aspirantes que hubieren acreditado el examen correspondiente con una calificación de al menos ochenta puntos sobre cien, para ocupar las vacantes de comisionados del Instituto, con la aprobación de cuando menos diez votos;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Aprobar el reglamento interno del Consejo Consultivo, a propuesta del Presidente.
+VII. Aprobar el reglamento interno del Consejo Consultivo, a propuesta del Presidente.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Opinar sobre el programa anual de trabajo del Instituto y su cumplimiento;
+VIII. Opinar sobre el programa anual de trabajo del Instituto y su cumplimiento;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Opinar sobre el proyecto de presupuesto para el ejercicio fiscal del año siguiente;
+IX. Opinar sobre el proyecto de presupuesto para el ejercicio fiscal del año siguiente;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Conocer el informe del Instituto sobre el presupuesto asignado a programas y su ejercicio presupuestal y emitir las observaciones correspondientes;
+X. Conocer el informe del Instituto sobre el presupuesto asignado a programas y su ejercicio presupuestal y emitir las observaciones correspondientes;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Emitir opiniones no vinculantes, a petición del Instituto o por iniciativa propia, sobre temas relevantes en las materias de transparencia, acceso a la información, accesibilidad y protección de datos personales;
+XI. Emitir opiniones no vinculantes, a petición del Instituto o por iniciativa propia, sobre temas relevantes en las materias de transparencia, acceso a la información, accesibilidad y protección de datos personales;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Emitir opiniones técnicas para la mejora continua en el ejercicio de las funciones sustantivas del Instituto;
+XII. Emitir opiniones técnicas para la mejora continua en el ejercicio de las funciones sustantivas del Instituto;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Opinar sobre la adopción de criterios generales en materia sustantiva; y
+XIII. Opinar sobre la adopción de criterios generales en materia sustantiva; y
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Analizar y proponer la ejecución de programas, proyectos y acciones relacionadas con la materia de transparencia y acceso a la información y su accesibilidad.
+XIV. Analizar y proponer la ejecución de programas, proyectos y acciones relacionadas con la materia de transparencia y acceso a la información y su accesibilidad.
 
 ###### Artículo 55.
 
@@ -3145,17 +3145,17 @@ Consejo Consultivo - Presidente
 
 1\. El Presidente del Consejo tiene las siguientes atribuciones:
 
-Representar formal y legalmente al Consejo Consultivo;
+I. Representar formal y legalmente al Consejo Consultivo;
 
-Convocar y conducir a las sesiones del Consejo Consultivo;
+II. Convocar y conducir a las sesiones del Consejo Consultivo;
 
-Elaborar y proponer el orden del día de las sesiones del Consejo Consultivo;
+III. Elaborar y proponer el orden del día de las sesiones del Consejo Consultivo;
 
-Vigilar y dar seguimiento al cumplimiento de los acuerdos del Consejo Consultivo;
+IV. Vigilar y dar seguimiento al cumplimiento de los acuerdos del Consejo Consultivo;
 
-Presentar un informe de su gestión anual y realizar la entrega recepción formalmente al Presidente que lo sustituya, y
+V. Presentar un informe de su gestión anual y realizar la entrega recepción formalmente al Presidente que lo sustituya, y
 
-Las demás que establezca el Reglamento Interno.
+VI. Las demás que establezca el Reglamento Interno.
 
 ###### Artículo 56.
 
@@ -3163,19 +3163,19 @@ Consejo Consultivo - Requisitos
 
 1\. Para ser integrante del Consejo Consultivo se requiere:
 
-Ser ciudadano mexicano, en pleno ejercicio de sus derechos;
+I. Ser ciudadano mexicano, en pleno ejercicio de sus derechos;
 
-Ser originario del estado o residente en el mismo, por lo menos un año antes al día de su nombramiento;
+II. Ser originario del estado o residente en el mismo, por lo menos un año antes al día de su nombramiento;
 
-Haber desempeñado tareas sociales, profesionales, académicas, empresariales o culturales, que denoten compromiso y conocimiento en materia de transparencia y acceso a la información pública;
+III. Haber desempeñado tareas sociales, profesionales, académicas, empresariales o culturales, que denoten compromiso y conocimiento en materia de transparencia y acceso a la información pública;
 
-No haber ejercido cargo de dirigencia partidista nacional, estatal o municipal, durante los tres años anteriores al día de su nombramiento;
+IV. No haber ejercido cargo de dirigencia partidista nacional, estatal o municipal, durante los tres años anteriores al día de su nombramiento;
 
-No haber contendido para un cargo de elección popular, o ejercido alguno, durante los tres años anteriores al día de su nombramiento;
+V. No haber contendido para un cargo de elección popular, o ejercido alguno, durante los tres años anteriores al día de su nombramiento;
 
-No haber sido titular de alguna dependencia o entidad pública federal, estatal o municipal, magistrado o juez federales o estatales, durante los tres años anteriores al día de su nombramiento, y
+VI. No haber sido titular de alguna dependencia o entidad pública federal, estatal o municipal, magistrado o juez federales o estatales, durante los tres años anteriores al día de su nombramiento, y
 
-No haber sido miembro de los órganos de gobierno de algún ente público, durante los tres años anteriores al día de su nombramiento.
+VII. No haber sido miembro de los órganos de gobierno de algún ente público, durante los tres años anteriores al día de su nombramiento.
 
 ###### Artículo 57.
 
@@ -3197,59 +3197,59 @@ Consejo Consultivo - Propuesta de aspirantes
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El Congreso del Estado emitirá una convocatoria pública para que el Consejo Consultivo reciba propuestas de aspirantes, cuando menos con dos meses de anticipación a la fecha de la renovación de los comisionados, la cual deberá contener como mínimo:
+I. El Congreso del Estado emitirá una convocatoria pública para que el Consejo Consultivo reciba propuestas de aspirantes, cuando menos con dos meses de anticipación a la fecha de la renovación de los comisionados, la cual deberá contener como mínimo:
 
-Los cargos vacantes, con la duración del periodo;
+a) Los cargos vacantes, con la duración del periodo;
 
-Los requisitos de elegibilidad y los documentos o medios de acreditación de cada uno de ellos;
+b) Los requisitos de elegibilidad y los documentos o medios de acreditación de cada uno de ellos;
 
-El periodo de registro de aspirantes, que no podrá ser inferior a tres días hábiles;
+c) El periodo de registro de aspirantes, que no podrá ser inferior a tres días hábiles;
 
 *REFORMADO, P.O. 7 DE NOVIEMBRE DE 2020*
 
-El procedimiento, los criterios para la evaluación de conocimientos en materia de transparencia, acceso a la información pública, protección de datos personales, archivos, gobierno abierto y Sistema Anticorrupción, de los candidatos;
+d) El procedimiento, los criterios para la evaluación de conocimientos en materia de transparencia, acceso a la información pública, protección de datos personales, archivos, gobierno abierto y Sistema Anticorrupción, de los candidatos;
 
-La fecha límite para la revisión de los requisitos de elegibilidad;
+e) La fecha límite para la revisión de los requisitos de elegibilidad;
 
-La fecha límite para la votación de los candidatos elegibles;
+f) La fecha límite para la votación de los candidatos elegibles;
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-La aceptación por los aspirantes de la publicación de la calificación obtenida en la evaluación de conocimientos, incluidos el nombre y la clave que le sea asignada;
+g) La aceptación por los aspirantes de la publicación de la calificación obtenida en la evaluación de conocimientos, incluidos el nombre y la clave que le sea asignada;
 
 *REFORMADO, P.O. 7 DE NOVIEMBRE DE 2020*
 
-El procedimiento para el registro y acreditación de observadores ciudadanos; y
+h) El procedimiento para el registro y acreditación de observadores ciudadanos; y
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 7 DE NOVIEMBRE DE 2020*
 
-La fecha, horario y lugar en que los aspirantes reciban la retroalimentación o aclaraciones que soliciten sobre el examen aplicado.
+i) La fecha, horario y lugar en que los aspirantes reciban la retroalimentación o aclaraciones que soliciten sobre el examen aplicado.
 
 *REFORMADO [REPUBLICADO ESTE PÁRRAFO], P.O. 7 DE NOVIEMBRE DE 2020*
 
-El Consejo Consultivo en el procedimiento para la elaboración, calificación y publicación del resultado de los exámenes, se sujetará a lo siguiente:
+II. El Consejo Consultivo en el procedimiento para la elaboración, calificación y publicación del resultado de los exámenes, se sujetará a lo siguiente:
 
-Convocará al menos a cinco especialistas y académicos reconocidos en materia de transparencia para la elaboración, calificación y elaboración del examen, los cuales deben aceptar participar de manera honorífica;
+a) Convocará al menos a cinco especialistas y académicos reconocidos en materia de transparencia para la elaboración, calificación y elaboración del examen, los cuales deben aceptar participar de manera honorífica;
 
-La aplicación del examen se realizará en un lugar que permita el acceso a los observadores ciudadanos, sin que puedan interferir en el procedimiento, y
+b) La aplicación del examen se realizará en un lugar que permita el acceso a los observadores ciudadanos, sin que puedan interferir en el procedimiento, y
 
-Se otorgará a los aspirantes una clave para la presentación del examen correspondiente con la finalidad de mantener el anonimato de la calificación del mismo, publicándose sólo la clave y el resultado del examen;
-
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
-
-Una vez calificado el examen de conocimientos, el Consejo Consultivo deberá revisar que los aspirantes reúnan los requisitos de elegibilidad, y remitirá al Congreso del Estado, con veinte días naturales de anticipación a la renovación de los comisionados, la lista de los aspirantes que hubieren obtenido una calificación igual o mayor a ochenta sobre cien, y publicará la lista total de los resultados en los estrados del Instituto y en su página de Internet;
+c) Se otorgará a los aspirantes una clave para la presentación del examen correspondiente con la finalidad de mantener el anonimato de la calificación del mismo, publicándose sólo la clave y el resultado del examen;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El Congreso del Estado, tomando en consideración lo establecido en el artículo 38 de la Ley General, dentro de los siguientes diez días naturales a la recepción de la lista de aspirantes, en votación por cédula, depositada en urna transparente, y por el voto de cuando menos las dos terceras partes de los diputados que integran la Asamblea, debe elegir a quienes deban cubrir las vacantes de comisionados presidente y ciudadanos, propietarios y suplentes;
+III. Una vez calificado el examen de conocimientos, el Consejo Consultivo deberá revisar que los aspirantes reúnan los requisitos de elegibilidad, y remitirá al Congreso del Estado, con veinte días naturales de anticipación a la renovación de los comisionados, la lista de los aspirantes que hubieren obtenido una calificación igual o mayor a ochenta sobre cien, y publicará la lista total de los resultados en los estrados del Instituto y en su página de Internet;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-En caso de que no se alcance la mayoría requerida, se realizará una segunda votación; si vuelve a no alcanzarse la mayoría requerida podrá suspenderse la votación hasta por un día hábil o realizarse una tercera votación enseguida; si vuelve a no alcanzarse la mayoría requerida se procederá a elegir a los comisionados mediante insaculación con urna transparente de entre los candidatos; y
+IV. El Congreso del Estado, tomando en consideración lo establecido en el artículo 38 de la Ley General, dentro de los siguientes diez días naturales a la recepción de la lista de aspirantes, en votación por cédula, depositada en urna transparente, y por el voto de cuando menos las dos terceras partes de los diputados que integran la Asamblea, debe elegir a quienes deban cubrir las vacantes de comisionados presidente y ciudadanos, propietarios y suplentes;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-En caso de que el Consejo Consultivo no remita la lista de aspirantes en el plazo a que se refiere la fracción III de este artículo, el Congreso del Estado realizará el procedimiento de elección de conformidad con el presente numeral, ajustando los tiempos para el debido cumplimiento del procedimiento, y nombrar a los comisionados previo al vencimiento de la fecha en la que deban ser renovados.
+V. En caso de que no se alcance la mayoría requerida, se realizará una segunda votación; si vuelve a no alcanzarse la mayoría requerida podrá suspenderse la votación hasta por un día hábil o realizarse una tercera votación enseguida; si vuelve a no alcanzarse la mayoría requerida se procederá a elegir a los comisionados mediante insaculación con urna transparente de entre los candidatos; y
+
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
+
+VI. En caso de que el Consejo Consultivo no remita la lista de aspirantes en el plazo a que se refiere la fracción III de este artículo, el Congreso del Estado realizará el procedimiento de elección de conformidad con el presente numeral, ajustando los tiempos para el debido cumplimiento del procedimiento, y nombrar a los comisionados previo al vencimiento de la fecha en la que deban ser renovados.
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE NOVIEMBRE DE 2015*
 
@@ -3273,9 +3273,9 @@ Procedimiento de clasificación - Tipos
 
 1\. La clasificación de la información pública se realizará conforme a lo establecido en el artículo 109 de la Ley General y, en su caso, bajo los siguientes procedimientos:
 
-Procedimiento de clasificación inicial, y
+I. Procedimiento de clasificación inicial, y
 
-Procedimiento de modificación de clasificación.
+II. Procedimiento de modificación de clasificación.
 
 ###### Artículo 61.
 
@@ -3293,17 +3293,17 @@ Procedimiento de modificación-Causas
 
 1\. El procedimiento de modificación de clasificación puede iniciarse:
 
-De oficio por el propio sujeto obligado;
+I. De oficio por el propio sujeto obligado;
 
-Por la recepción de una solicitud de acceso a la información;
+II. Por la recepción de una solicitud de acceso a la información;
 
-Por respuesta del Instituto, con motivo de:
+III. Por respuesta del Instituto, con motivo de:
 
-Una revisión de clasificación; o
+a) Una revisión de clasificación; o
 
-Un recurso de revisión;
+b) Un recurso de revisión;
 
-Por generarse versiones públicas para dar cumplimiento a las obligaciones de transparencia previstas en esta Ley.
+IV. Por generarse versiones públicas para dar cumplimiento a las obligaciones de transparencia previstas en esta Ley.
 
 2\. Toda modificación de clasificación debe tener como sustento la Ley, los lineamientos estatales de clasificación del Instituto y los que emita el Sistema Nacional.
 
@@ -3315,23 +3315,23 @@ Procedimiento de modificación - De oficio
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El sujeto obligado debe realizar revisiones de la clasificación de la información pública en su poder, de conformidad al Título Sexto de la Ley General, con la periodicidad que determine su reglamento interno de información pública, que en ningún caso será menor a una revisión por año;
+I. El sujeto obligado debe realizar revisiones de la clasificación de la información pública en su poder, de conformidad al Título Sexto de la Ley General, con la periodicidad que determine su reglamento interno de información pública, que en ningún caso será menor a una revisión por año;
 
-La revisión tendrá por objeto:
+II. La revisión tendrá por objeto:
 
-(DEROGADO, P.O. 10 DE NOVIEMBRE DE 2015)
+a) (DEROGADO, P.O. 10 DE NOVIEMBRE DE 2015)
 
-Clasificar aquella información que se genere u obtenga durante el periodo entre la revisión anterior y la que se realiza;
+b) Clasificar aquella información que se genere u obtenga durante el periodo entre la revisión anterior y la que se realiza;
 
-Revisar el vencimiento de los periodos de reserva de la información protegida con esta modalidad y, en su caso, ampliarlo de acuerdo a esta ley o clasificar como de libre acceso la información correspondiente, y
+c) Revisar el vencimiento de los periodos de reserva de la información protegida con esta modalidad y, en su caso, ampliarlo de acuerdo a esta ley o clasificar como de libre acceso la información correspondiente, y
 
-Revisar y actualizar los registros que administre;
+d) Revisar y actualizar los registros que administre;
 
-La revisión deberá realizarse en un periodo no mayor a treinta días naturales, contados a partir de su inicio;
+III. La revisión deberá realizarse en un periodo no mayor a treinta días naturales, contados a partir de su inicio;
 
-Del proceso de revisión se deberá elaborar un informe detallado, que se publicará como información fundamental del sujeto obligado, dentro de los diez días naturales siguientes a la terminación de dicho proceso, y
+IV. Del proceso de revisión se deberá elaborar un informe detallado, que se publicará como información fundamental del sujeto obligado, dentro de los diez días naturales siguientes a la terminación de dicho proceso, y
 
-(DEROGADA, P.O. 10 DE NOVIEMBRE DE 2015)
+V. (DEROGADA, P.O. 10 DE NOVIEMBRE DE 2015)
 
 ###### Artículo 63-Bis.
 
@@ -3341,17 +3341,17 @@ Procedimiento de modificación-Por presentación de solicitud de acceso a la inf
 
 1\. En caso de que los sujetos obligados consideren que la información deba ser clasificada derivado de la presentación de una solicitud de acceso a la información, se sujetará a lo siguiente:
 
-El área correspondiente deberá remitir la solicitud, así como un escrito en el que funde y motive la clasificación al Comité de Transparencia, mismo que deberá resolver para:
+I. El área correspondiente deberá remitir la solicitud, así como un escrito en el que funde y motive la clasificación al Comité de Transparencia, mismo que deberá resolver para:
 
-Confirmar la clasificación;
+a) Confirmar la clasificación;
 
-Modificar la clasificación y otorgar total o parcialmente el acceso a la información; o
+b) Modificar la clasificación y otorgar total o parcialmente el acceso a la información; o
 
-Revocar la clasificación y conceder el acceso a la información.
+c) Revocar la clasificación y conceder el acceso a la información.
 
-El Comité de Transparencia podrá tener acceso a la información que esté en poder del área correspondiente, de la cual se haya solicitado su clasificación; y
+II. El Comité de Transparencia podrá tener acceso a la información que esté en poder del área correspondiente, de la cual se haya solicitado su clasificación; y
 
-La resolución del Comité de Transparencia será notificada al interesado dentro del plazo de respuesta a la solicitud que establece la presente Ley.
+III. La resolución del Comité de Transparencia será notificada al interesado dentro del plazo de respuesta a la solicitud que establece la presente Ley.
 
 ###### Artículo 64.
 
@@ -3359,23 +3359,23 @@ Procedimiento de modificación - Revisión del Instituto
 
 1\. El procedimiento de revisión de clasificación de información por el Instituto se rige por lo siguiente:
 
-El Instituto puede realizar visitas e inspecciones a los sujetos obligados para constatar y revisar el cumplimiento de esta ley y demás disposiciones aplicables en la materia, en cualquier tiempo, previo aviso de cuando menos setenta y dos horas a los sujetos obligados;
+I. El Instituto puede realizar visitas e inspecciones a los sujetos obligados para constatar y revisar el cumplimiento de esta ley y demás disposiciones aplicables en la materia, en cualquier tiempo, previo aviso de cuando menos setenta y dos horas a los sujetos obligados;
 
-Las visitas e inspecciones deben autorizarse por el Consejo y realizarse por personal del Instituto facultado para ello;
+II. Las visitas e inspecciones deben autorizarse por el Consejo y realizarse por personal del Instituto facultado para ello;
 
-Las visitas e inspecciones deben realizarse en días y horas hábiles del sujeto obligado;
+III. Las visitas e inspecciones deben realizarse en días y horas hábiles del sujeto obligado;
 
-De todo lo actuado en las visitas e inspecciones debe levantarse un acta circunstanciada, que deberá firmar el personal del Instituto que las realice y del sujeto obligado con quien se entienda, y en caso de negarse el personal del sujeto obligado así se asentará, firmando dos testigos para constancia;
+IV. De todo lo actuado en las visitas e inspecciones debe levantarse un acta circunstanciada, que deberá firmar el personal del Instituto que las realice y del sujeto obligado con quien se entienda, y en caso de negarse el personal del sujeto obligado así se asentará, firmando dos testigos para constancia;
 
-El Instituto puede enviar al sujeto obligado observaciones sobre la clasificación de la información pública, dentro de los diez días hábiles siguientes a la terminación de la visita e inspección;
+V. El Instituto puede enviar al sujeto obligado observaciones sobre la clasificación de la información pública, dentro de los diez días hábiles siguientes a la terminación de la visita e inspección;
 
-El sujeto obligado debe contestar al Instituto sobre la aceptación o no de las observaciones planteadas, y en todo caso fundar y motivar la negativa, dentro de los diez días hábiles siguientes a la recepción de dichas observaciones;
+VI. El sujeto obligado debe contestar al Instituto sobre la aceptación o no de las observaciones planteadas, y en todo caso fundar y motivar la negativa, dentro de los diez días hábiles siguientes a la recepción de dichas observaciones;
 
-El Instituto debe emitir y notificar al sujeto obligado la resolución sobre la clasificación de la información pública sujeta a revisión, a partir de las observaciones hechas al sujeto obligado, su aceptación y, en su caso, los motivos de la negativa, dentro de los diez días hábiles siguientes a la conclusión del plazo para que el sujeto obligado conteste;
+VII. El Instituto debe emitir y notificar al sujeto obligado la resolución sobre la clasificación de la información pública sujeta a revisión, a partir de las observaciones hechas al sujeto obligado, su aceptación y, en su caso, los motivos de la negativa, dentro de los diez días hábiles siguientes a la conclusión del plazo para que el sujeto obligado conteste;
 
-El sujeto obligado tiene un plazo de cinco días hábiles, contados a partir de la notificación, para acatar la resolución definitiva del Instituto y notificar al mismo su cumplimiento, y
+VIII. El sujeto obligado tiene un plazo de cinco días hábiles, contados a partir de la notificación, para acatar la resolución definitiva del Instituto y notificar al mismo su cumplimiento, y
 
-(DEROGADA, P.O. 10 DE NOVIEMBRE DE 2015)
+IX. (DEROGADA, P.O. 10 DE NOVIEMBRE DE 2015)
 
 ###### Artículo 65.
 
@@ -3385,9 +3385,9 @@ Procedimiento de modificación - Recurso de revisión
 
 1\. El procedimiento de modificación de clasificación por respuesta de recurso de revisión se rige por lo siguiente:
 
-El Instituto debe notificar la respuesta definitiva derivada de un recurso de revisión que origina la modificación de clasificación, dentro de los tres días hábiles siguientes a su emisión; y
+I. El Instituto debe notificar la respuesta definitiva derivada de un recurso de revisión que origina la modificación de clasificación, dentro de los tres días hábiles siguientes a su emisión; y
 
-El sujeto obligado tiene un plazo de cinco días hábiles para acatar la respuesta definitiva del Instituto y notificar al mismo su cumplimiento.
+II. El sujeto obligado tiene un plazo de cinco días hábiles para acatar la respuesta definitiva del Instituto y notificar al mismo su cumplimiento.
 
 #### Capítulo II · Del Procedimiento de Protección de Información Confidencial
 
@@ -3413,11 +3413,11 @@ Información confidencial - Procedimiento de protección
 
 1\. El procedimiento de protección de información confidencial se integra por las siguientes etapas:
 
-Presentación y admisión de solicitud del particular o su representante legal, e
+I. Presentación y admisión de solicitud del particular o su representante legal, e
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Integración del expediente y respuesta de la solicitud.
+II. Integración del expediente y respuesta de la solicitud.
 
 ##### Sección Segunda · De la Solicitud de Protección
 
@@ -3427,13 +3427,13 @@ Solicitud de Protección - Requisitos
 
 1\. La solicitud de protección de información confidencial debe hacerse en términos respetuosos y contener cuando menos:
 
-Nombre del sujeto obligado a quien se dirige;
+I. Nombre del sujeto obligado a quien se dirige;
 
-Nombre del solicitante titular de la información y del representante legal, en su caso;
+II. Nombre del solicitante titular de la información y del representante legal, en su caso;
 
-Domicilio, número de fax o correo electrónico para recibir notificaciones, y
+III. Domicilio, número de fax o correo electrónico para recibir notificaciones, y
 
-Planteamiento concreto sobre el acceso, clasificación, rectificación, oposición, modificación, corrección, sustitución, cancelación o ampliación de datos que solicita.
+IV. Planteamiento concreto sobre el acceso, clasificación, rectificación, oposición, modificación, corrección, sustitución, cancelación o ampliación de datos que solicita.
 
 2\. A la solicitud puede acompañarse copia simple de los documentos en los que apoye su solicitud.
 
@@ -3443,11 +3443,11 @@ Solicitud de Protección - Forma de presentación
 
 1\. La solicitud de protección de información confidencial debe presentarse:
 
-Por escrito y con acuse de recibo;
+I. Por escrito y con acuse de recibo;
 
-Por comparecencia personal ante el Comité, donde debe llenar la solicitud que al efecto proveerá dicho Comité, o
+II. Por comparecencia personal ante el Comité, donde debe llenar la solicitud que al efecto proveerá dicho Comité, o
 
-En forma electrónica, cuando el sujeto obligado cuente con el sistema de recepción de solicitudes por esta vía, que genere el comprobante respectivo.
+III. En forma electrónica, cuando el sujeto obligado cuente con el sistema de recepción de solicitudes por esta vía, que genere el comprobante respectivo.
 
 ###### Artículo 70.
 
@@ -3499,15 +3499,15 @@ Solicitud de Protección - Integración del expediente
 
 2\. El expediente debe contener:
 
-El original de la solicitud, con sus anexos, en su caso;
+I. El original de la solicitud, con sus anexos, en su caso;
 
-Las actuaciones de los trámites realizados en cada caso;
+II. Las actuaciones de los trámites realizados en cada caso;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El original de la respuesta; y
+III. El original de la respuesta; y
 
-Los demás documentos que señalen otras disposiciones aplicables.
+IV. Los demás documentos que señalen otras disposiciones aplicables.
 
 ###### Artículo 74.
 
@@ -3531,19 +3531,19 @@ Respuesta de Protección - Contenido
 
 1\. La respuesta de una solicitud de protección de información confidencial debe contener:
 
-Nombre del sujeto obligado correspondiente;
+I. Nombre del sujeto obligado correspondiente;
 
-Número de expediente de la solicitud;
+II. Número de expediente de la solicitud;
 
-Datos de la solicitud;
+III. Datos de la solicitud;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Motivación y fundamentación sobre el sentido de la respuesta;
+IV. Motivación y fundamentación sobre el sentido de la respuesta;
 
-Puntos resolutivos sobre la procedencia de la solicitud, y
+V. Puntos resolutivos sobre la procedencia de la solicitud, y
 
-Lugar, fecha, nombre y firma de quien resuelve.
+VI. Lugar, fecha, nombre y firma de quien resuelve.
 
 ###### Artículo 76.
 
@@ -3563,13 +3563,13 @@ Procedimiento de Acceso - Etapas
 
 1\. El procedimiento de acceso a la información se integra por las siguientes etapas:
 
-Presentación de la solicitud de información;
+I. Presentación de la solicitud de información;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Integración del expediente y respuesta sobre la procedencia de la solicitud de información; y
+II. Integración del expediente y respuesta sobre la procedencia de la solicitud de información; y
 
-Acceso a la información pública solicitada, en su caso.
+III. Acceso a la información pública solicitada, en su caso.
 
 ##### Sección Segunda · De la Solicitud de Acceso a la Información
 
@@ -3595,15 +3595,15 @@ Solicitud de Acceso a la Información - Requisitos
 
 1\. La solicitud de acceso a la información pública debe hacerse en términos respetuosos y contener cuando menos:
 
-Nombre del sujeto obligado a quien se dirige;
+I. Nombre del sujeto obligado a quien se dirige;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Nombre del solicitante o seudónimo y autorizados para recibir la información, en su caso;
+II. Nombre del solicitante o seudónimo y autorizados para recibir la información, en su caso;
 
-Domicilio, número de fax, correo electrónico o los estrados de la Unidad, para recibir notificaciones, e
+III. Domicilio, número de fax, correo electrónico o los estrados de la Unidad, para recibir notificaciones, e
 
-Información solicitada, incluida la forma y medio de acceso de la misma, la cual estará sujeta a la posibilidad y disponibilidad que resuelva el sujeto obligado.
+IV. Información solicitada, incluida la forma y medio de acceso de la misma, la cual estará sujeta a la posibilidad y disponibilidad que resuelva el sujeto obligado.
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE NOVIEMBRE DE 2015*
 
@@ -3621,11 +3621,11 @@ Solicitud de Acceso a la Información - Forma de presentación
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Vía telefónica, fax, correo, correo electrónico, telegrama, mensajería o por escrito;
+I. Vía telefónica, fax, correo, correo electrónico, telegrama, mensajería o por escrito;
 
-Por comparecencia personal ante la Unidad, donde debe llenar la solicitud que al efecto proveerá dicha Unidad, o
+II. Por comparecencia personal ante la Unidad, donde debe llenar la solicitud que al efecto proveerá dicha Unidad, o
 
-En forma electrónica, cuando el sujeto obligado cuente con el sistema de recepción de solicitudes por esta vía, que genere el comprobante respectivo.
+III. En forma electrónica, cuando el sujeto obligado cuente con el sistema de recepción de solicitudes por esta vía, que genere el comprobante respectivo.
 
 ###### Artículo 81.
 
@@ -3683,19 +3683,19 @@ Solicitud de Acceso a la Información - Integración del expediente
 
 2\. El expediente debe contener:
 
-El original de la solicitud;
+I. El original de la solicitud;
 
-Las comunicaciones internas entre la Unidad y las oficinas del sujeto obligado a las que se requirió información, así como de los demás documentos relativos a los trámites realizados en cada caso;
-
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
-
-El original de la respuesta;
+II. Las comunicaciones internas entre la Unidad y las oficinas del sujeto obligado a las que se requirió información, así como de los demás documentos relativos a los trámites realizados en cada caso;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Constancia del cumplimiento de la respuesta y entrega de la información, en su caso; y
+III. El original de la respuesta;
 
-Los demás documentos que señalen otras disposiciones aplicables.
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
+
+IV. Constancia del cumplimiento de la respuesta y entrega de la información, en su caso; y
+
+V. Los demás documentos que señalen otras disposiciones aplicables.
 
 ###### Artículo 84.
 
@@ -3721,17 +3721,17 @@ Respuesta de Acceso a la Información - Contenido
 
 1\. La respuesta de una solicitud de acceso a la información pública debe contener:
 
-Nombre del sujeto obligado correspondiente;
+I. Nombre del sujeto obligado correspondiente;
 
-Número de expediente de la solicitud;
+II. Número de expediente de la solicitud;
 
-Datos de la solicitud;
+III. Datos de la solicitud;
 
-Motivación y fundamentación sobre el sentido de la resolución;
+IV. Motivación y fundamentación sobre el sentido de la resolución;
 
-Puntos resolutivos sobre la procedencia de la solicitud, incluidas las condiciones para el acceso o entrega de la información, en su caso, y
+V. Puntos resolutivos sobre la procedencia de la solicitud, incluidas las condiciones para el acceso o entrega de la información, en su caso, y
 
-Lugar, fecha, nombre y firma de quien resuelve.
+VI. Lugar, fecha, nombre y firma de quien resuelve.
 
 ###### Artículo 86.
 
@@ -3741,11 +3741,11 @@ Respuesta de Acceso a la Información - Sentido
 
 1\. La Unidad puede dar respuesta a una solicitud de acceso a la información pública en sentido:
 
-Afirmativo, cuando la totalidad de la información solicitada sí pueda ser entregada, sin importar los medios, formatos o procesamiento en que se solicitó;
+I. Afirmativo, cuando la totalidad de la información solicitada sí pueda ser entregada, sin importar los medios, formatos o procesamiento en que se solicitó;
 
-Afirmativo parcialmente, cuando parte de la información solicitada no pueda otorgarse por ser reservada o confidencial, o sea inexistente; o
+II. Afirmativo parcialmente, cuando parte de la información solicitada no pueda otorgarse por ser reservada o confidencial, o sea inexistente; o
 
-Negativo, cuando la información solicitada no pueda otorgarse por ser reservada, confidencial o inexistente.
+III. Negativo, cuando la información solicitada no pueda otorgarse por ser reservada, confidencial o inexistente.
 
 ###### Artículo 86-Bis.
 
@@ -3759,13 +3759,13 @@ Respuesta de Acceso a la Información – Procedimiento para Declarar Inexistent
 
 3\. Cuando la información no se encuentre en los archivos del sujeto obligado, el Comité de Transparencia:
 
-Analizará el caso y tomará las medidas necesarias para localizar la información;
+I. Analizará el caso y tomará las medidas necesarias para localizar la información;
 
-Expedirá una resolución que confirme la inexistencia del documento;
+II. Expedirá una resolución que confirme la inexistencia del documento;
 
-Ordenará, siempre que sea materialmente posible, que se genere o se reponga la información en caso de que ésta tuviera que existir en la medida que deriva del ejercicio de sus facultades, competencias o funciones, o que previa acreditación de la imposibilidad de su generación, exponga de forma fundada y motivada, las razones por las cuales en el caso particular el sujeto obligado no ejerció dichas facultades, competencias o funciones, lo cual notificará al solicitante a través de la Unidad de Transparencia; y
+III. Ordenará, siempre que sea materialmente posible, que se genere o se reponga la información en caso de que ésta tuviera que existir en la medida que deriva del ejercicio de sus facultades, competencias o funciones, o que previa acreditación de la imposibilidad de su generación, exponga de forma fundada y motivada, las razones por las cuales en el caso particular el sujeto obligado no ejerció dichas facultades, competencias o funciones, lo cual notificará al solicitante a través de la Unidad de Transparencia; y
 
-Notificará al órgano interno de control o equivalente del sujeto obligado quien, en su caso, deberá iniciar el procedimiento de responsabilidad administrativa que corresponda.
+IV. Notificará al órgano interno de control o equivalente del sujeto obligado quien, en su caso, deberá iniciar el procedimiento de responsabilidad administrativa que corresponda.
 
 4\. La resolución del Comité de Transparencia que confirme la inexistencia de la información solicitada contendrá los elementos mínimos que permitan al solicitante tener la certeza de que se utilizó un criterio de búsqueda exhaustivo, además de señalar las circunstancias de tiempo, modo y lugar que generaron la inexistencia en cuestión y señalará al servidor público responsable de contar con la misma.
 
@@ -3777,13 +3777,13 @@ Acceso a Información - Medios
 
 1\. El acceso a la información pública puede hacerse mediante:
 
-Consulta directa de documentos;
+I. Consulta directa de documentos;
 
-Reproducción de documentos;
+II. Reproducción de documentos;
 
-Elaboración de informes específicos; o
+III. Elaboración de informes específicos; o
 
-Una combinación de las anteriores.
+IV. Una combinación de las anteriores.
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
@@ -3797,21 +3797,21 @@ Acceso a Información - Consulta directa
 
 1\. El acceso a la información pública mediante la consulta directa de documentos se rige por lo siguiente:
 
-Restricciones: la consulta directa de documentos no puede aprobarse cuando con ello se permita el acceso a información pública protegida contenida en los mismos;
+I. Restricciones: la consulta directa de documentos no puede aprobarse cuando con ello se permita el acceso a información pública protegida contenida en los mismos;
 
-Imposiciones: la consulta directa de documentos no puede imponerse al solicitante, salvo que el sujeto obligado determine que no es viable entregar la información mediante otro formato y que existan restricciones legales para reproducir los documentos;
+II. Imposiciones: la consulta directa de documentos no puede imponerse al solicitante, salvo que el sujeto obligado determine que no es viable entregar la información mediante otro formato y que existan restricciones legales para reproducir los documentos;
 
-Costo: la consulta directa de documentos, así como tomar anotaciones, fotografiar o videograbar, no tiene costo;
+III. Costo: la consulta directa de documentos, así como tomar anotaciones, fotografiar o videograbar, no tiene costo;
 
-Lugar: la consulta directa de documentos se hará en el lugar donde se encuentren los mismos, a quien presente el acuse o comprobante de solicitud de la información, junto con una identificación oficial, al servidor público responsable, y
-
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
-
-Tiempo: la consulta directa de documentos podrá realizarse en cualquier día y hora hábil a elección del solicitante, a partir de la notificación de la respuesta de la solicitud que lo autorice; y
+IV. Lugar: la consulta directa de documentos se hará en el lugar donde se encuentren los mismos, a quien presente el acuse o comprobante de solicitud de la información, junto con una identificación oficial, al servidor público responsable, y
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Caducidad: la autorización de consulta directa de documentos caducará sin responsabilidad para el sujeto obligado, a los treinta días naturales siguientes a la notificación de la respuesta respectiva.
+V. Tiempo: la consulta directa de documentos podrá realizarse en cualquier día y hora hábil a elección del solicitante, a partir de la notificación de la respuesta de la solicitud que lo autorice; y
+
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
+
+VI. Caducidad: la autorización de consulta directa de documentos caducará sin responsabilidad para el sujeto obligado, a los treinta días naturales siguientes a la notificación de la respuesta respectiva.
 
 ###### Artículo 89.
 
@@ -3819,29 +3819,29 @@ Acceso a Información - Reproducción de documentos
 
 1\. El acceso a la información pública mediante la reproducción de documentos se rige por lo siguiente:
 
-Restricciones:
+I. Restricciones:
 
-La reproducción de documentos no puede aprobarse cuando existan restricciones legales para ello, y
+a) La reproducción de documentos no puede aprobarse cuando existan restricciones legales para ello, y
 
-En la reproducción de documentos debe testarse u ocultarse la información pública reservada y confidencial que debe mantenerse protegida;
+b) En la reproducción de documentos debe testarse u ocultarse la información pública reservada y confidencial que debe mantenerse protegida;
 
-Imposiciones: la reproducción de documentos no puede imponerse al solicitante, salvo que el sujeto obligado determine que no es viable entregar la información mediante otro formato y no pueda permitirse la consulta directa de documentos por contener información pública protegida;
-
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
-
-Costo: el sujeto obligado deberá determinarlo y notificarlo al solicitante dentro de los tres días hábiles siguientes a la respuesta de procedencia de la solicitud a que se refiere el artículo 84; la reproducción de documentos deberá cobrarse previo a la entrega de la información, por el monto del costo previsto en las leyes de ingresos correspondientes de los sujetos obligados o los costos de recuperación de los materiales o medios en que se realice por los demás sujetos, expidiendo en forma gratuita las primeras veinte copias relativas a la información solicitada;
-
-Lugar: la reproducción de documentos se entrega en el domicilio de la Unidad a quien presente el acuse o comprobante de solicitud de la información, salvo que se trate de información contenida en medios físicos, el solicitante señale un domicilio para su remisión y haya cubierto el importe del servicio de mensajería o paquetería correspondiente; o, se trate de información en formato electrónico y el solicitante señale un correo electrónico para su remisión;
+II. Imposiciones: la reproducción de documentos no puede imponerse al solicitante, salvo que el sujeto obligado determine que no es viable entregar la información mediante otro formato y no pueda permitirse la consulta directa de documentos por contener información pública protegida;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Tiempo: la reproducción de documentos debe estar a disposición del solicitante dentro de los cinco días hábiles siguientes a la exhibición del pago realizado por el solicitante por concepto del costo de recuperación de los materiales, una vez notificada la respuesta respectiva, y cuando por la cantidad de información, el procesamiento o tipo de reproducción requiera mayor tiempo, el sujeto obligado puede autorizar una prórroga de hasta cinco días hábiles adicionales, lo cual debe notificarse al solicitante dentro del plazo ordinario;
+III. Costo: el sujeto obligado deberá determinarlo y notificarlo al solicitante dentro de los tres días hábiles siguientes a la respuesta de procedencia de la solicitud a que se refiere el artículo 84; la reproducción de documentos deberá cobrarse previo a la entrega de la información, por el monto del costo previsto en las leyes de ingresos correspondientes de los sujetos obligados o los costos de recuperación de los materiales o medios en que se realice por los demás sujetos, expidiendo en forma gratuita las primeras veinte copias relativas a la información solicitada;
 
-Formato: la reproducción de documentos en un formato distinto al en que se encuentra la información, ya sea impreso, magnético, electrónico u otro similar, se podrá hacer a petición expresa del solicitante y sólo cuando lo autorice el sujeto obligado, y
+IV. Lugar: la reproducción de documentos se entrega en el domicilio de la Unidad a quien presente el acuse o comprobante de solicitud de la información, salvo que se trate de información contenida en medios físicos, el solicitante señale un domicilio para su remisión y haya cubierto el importe del servicio de mensajería o paquetería correspondiente; o, se trate de información en formato electrónico y el solicitante señale un correo electrónico para su remisión;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Caducidad: la autorización de la reproducción de documentos para que el solicitante haga el pago correspondiente al costo de recuperación, caducará sin responsabilidad para el sujeto obligado, a los treinta días naturales siguientes a la notificación de la respuesta respectiva, y la obligación de conservar las copias de los documentos reproducidos, una vez realizado, el pago del costo de recuperación, caducará sin responsabilidad para el sujeto obligado, a los sesenta días naturales siguientes a la fecha del pago correspondiente.
+V. Tiempo: la reproducción de documentos debe estar a disposición del solicitante dentro de los cinco días hábiles siguientes a la exhibición del pago realizado por el solicitante por concepto del costo de recuperación de los materiales, una vez notificada la respuesta respectiva, y cuando por la cantidad de información, el procesamiento o tipo de reproducción requiera mayor tiempo, el sujeto obligado puede autorizar una prórroga de hasta cinco días hábiles adicionales, lo cual debe notificarse al solicitante dentro del plazo ordinario;
+
+VI. Formato: la reproducción de documentos en un formato distinto al en que se encuentra la información, ya sea impreso, magnético, electrónico u otro similar, se podrá hacer a petición expresa del solicitante y sólo cuando lo autorice el sujeto obligado, y
+
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
+
+VII. Caducidad: la autorización de la reproducción de documentos para que el solicitante haga el pago correspondiente al costo de recuperación, caducará sin responsabilidad para el sujeto obligado, a los treinta días naturales siguientes a la notificación de la respuesta respectiva, y la obligación de conservar las copias de los documentos reproducidos, una vez realizado, el pago del costo de recuperación, caducará sin responsabilidad para el sujeto obligado, a los sesenta días naturales siguientes a la fecha del pago correspondiente.
 
 2\. El solicitante que no acuda a recoger los documentos reproducidos dentro del plazo del párrafo anterior, no tendrá derecho a pedir la devolución del pago realizado, ni a exigir la entrega posterior de dichos documentos.
 
@@ -3851,27 +3851,27 @@ Acceso a Información - Informes específicos
 
 1\. El acceso a la información pública mediante la elaboración de informes específicos se rige por lo siguiente:
 
-Restricciones: la elaboración de informes específicos no puede imponerse al solicitante, salvo cuando existan restricciones legales para reproducir los documentos que contenga la información y no pueda permitirse la consulta directa de documentos por contener información pública protegida;
+I. Restricciones: la elaboración de informes específicos no puede imponerse al solicitante, salvo cuando existan restricciones legales para reproducir los documentos que contenga la información y no pueda permitirse la consulta directa de documentos por contener información pública protegida;
 
-Imposiciones: el sujeto obligado determinará unilateralmente la procedencia de este formato para el acceso y entrega de la información pública solicitada, contra esta determinación no procede recurso alguno;
+II. Imposiciones: el sujeto obligado determinará unilateralmente la procedencia de este formato para el acceso y entrega de la información pública solicitada, contra esta determinación no procede recurso alguno;
 
-Costo: la elaboración de informes específicos no tiene costo;
+III. Costo: la elaboración de informes específicos no tiene costo;
 
-Lugar: los informes específicos se entregan en el domicilio de la Unidad al solicitante o a quien éste autorice y con acuse de recibo, salvo que el mismo señale un correo electrónico para su remisión en formato electrónico;
+IV. Lugar: los informes específicos se entregan en el domicilio de la Unidad al solicitante o a quien éste autorice y con acuse de recibo, salvo que el mismo señale un correo electrónico para su remisión en formato electrónico;
 
-Tiempo: los informes específicos deben estar a disposición del solicitante dentro de los tres días hábiles siguientes a la emisión de la resolución respectiva, y cuando por la cantidad de información o el procesamiento requiera mayor tiempo, el sujeto obligado puede autorizar una prórroga de hasta tres días hábiles adicionales, lo cual debe notificarse al solicitante dentro del plazo ordinario;
-
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
-
-Tiempo (sic): los informes específicos deben estar a disposición del solicitante dentro de los tres días hábiles siguientes a la emisión de la respuesta respectiva, y cuando por la cantidad de información o el procesamiento requiera mayor tiempo, el sujeto obligado puede autorizar una prórroga de hasta tres días hábiles adicionales, lo cual debe notificarse al solicitante dentro del plazo ordinario;
+V. Tiempo: los informes específicos deben estar a disposición del solicitante dentro de los tres días hábiles siguientes a la emisión de la resolución respectiva, y cuando por la cantidad de información o el procesamiento requiera mayor tiempo, el sujeto obligado puede autorizar una prórroga de hasta tres días hábiles adicionales, lo cual debe notificarse al solicitante dentro del plazo ordinario;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Formato: los informes específicos deben contener de forma clara, precisa y completa la información declarada como procedente en la respuesta respectiva, sin remitir a otras fuentes, salvo que se acompañen como anexos a dichos informes; y
+VI. Tiempo (sic): los informes específicos deben estar a disposición del solicitante dentro de los tres días hábiles siguientes a la emisión de la respuesta respectiva, y cuando por la cantidad de información o el procesamiento requiera mayor tiempo, el sujeto obligado puede autorizar una prórroga de hasta tres días hábiles adicionales, lo cual debe notificarse al solicitante dentro del plazo ordinario;
+
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
+
+VII. Formato: los informes específicos deben contener de forma clara, precisa y completa la información declarada como procedente en la respuesta respectiva, sin remitir a otras fuentes, salvo que se acompañen como anexos a dichos informes; y
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Caducidad: la obligación de conservar los informes específicos solicitados para su entrega física al solicitante, caducará sin responsabilidad para el sujeto obligado, a los treinta días naturales siguientes a la notificación de la respuesta respectiva.
+VIII. Caducidad: la obligación de conservar los informes específicos solicitados para su entrega física al solicitante, caducará sin responsabilidad para el sujeto obligado, a los treinta días naturales siguientes a la notificación de la respuesta respectiva.
 
 ### Título Sexto · De los Recursos y de la Facultad de Atracción
 
@@ -3883,9 +3883,9 @@ Recurso de Revisión - Sujetos
 
 1\. Son sujetos del recurso de revisión:
 
-Las partes, que son el solicitante de información pública como promotor, el sujeto obligado como responsable y, en su caso, el tercero afectado, y
+I. Las partes, que son el solicitante de información pública como promotor, el sujeto obligado como responsable y, en su caso, el tercero afectado, y
 
-El Instituto, quien conoce y resuelve.
+II. El Instituto, quien conoce y resuelve.
 
 ###### Artículo 92.
 
@@ -3901,47 +3901,47 @@ Recurso de Revisión - Procedencia
 
 1\. El recurso de revisión procede cuando con motivo de la presentación de una solicitud de información pública, el sujeto obligado:
 
-No resuelve una solicitud en el plazo que establece la Ley;
+I. No resuelve una solicitud en el plazo que establece la Ley;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-No notifica la respuesta de una solicitud en el plazo que establece la ley;
+II. No notifica la respuesta de una solicitud en el plazo que establece la ley;
 
-Niega total o parcialmente el acceso a información pública no clasificada como confidencial o reservada;
+III. Niega total o parcialmente el acceso a información pública no clasificada como confidencial o reservada;
 
-Niega total o parcialmente el acceso a información pública clasificada indebidamente como confidencial o reservada;
+IV. Niega total o parcialmente el acceso a información pública clasificada indebidamente como confidencial o reservada;
 
-Niega total o parcialmente el acceso a información pública declarada indebidamente inexistente y el solicitante anexe elementos indubitables de prueba de su existencia;
+V. Niega total o parcialmente el acceso a información pública declarada indebidamente inexistente y el solicitante anexe elementos indubitables de prueba de su existencia;
 
-Condiciona el acceso a información pública de libre acceso a situaciones contrarias o adicionales a las establecidas en la ley;
-
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
-
-No permite el acceso completo o entrega de forma incompleta la información pública de libre acceso considerada en su respuesta;
+VI. Condiciona el acceso a información pública de libre acceso a situaciones contrarias o adicionales a las establecidas en la ley;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Pretende un cobro adicional al establecido por la ley;
+VII. No permite el acceso completo o entrega de forma incompleta la información pública de libre acceso considerada en su respuesta;
+
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
+
+VIII. Pretende un cobro adicional al establecido por la ley;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Se declare parcialmente procedente o improcedente la solicitud de protección de información confidencial;
+IX. Se declare parcialmente procedente o improcedente la solicitud de protección de información confidencial;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-La entrega de información que no corresponda con lo solicitado;
+X. La entrega de información que no corresponda con lo solicitado;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-La declaración de incompetencia por el sujeto obligado;
+XI. La declaración de incompetencia por el sujeto obligado;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-La entrega o puesta a disposición de información en un formato incomprensible o no accesible para el solicitante; o
+XII. La entrega o puesta a disposición de información en un formato incomprensible o no accesible para el solicitante; o
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-La negativa a permitir la consulta directa de la información.
+XIII. La negativa a permitir la consulta directa de la información.
 
 ###### Artículo 94.
 
@@ -3949,15 +3949,15 @@ Recurso de Revisión - Procedimiento
 
 1\. El procedimiento del recurso de revisión se integra por las siguientes etapas:
 
-Presentación y admisión del recurso;
+I. Presentación y admisión del recurso;
 
-Informe del sujeto obligado;
+II. Informe del sujeto obligado;
 
-Instrucción del recurso;
+III. Instrucción del recurso;
 
-Resolución del recurso, y
+IV. Resolución del recurso, y
 
-Ejecución de la resolución.
+V. Ejecución de la resolución.
 
 ###### Artículo 95.
 
@@ -3969,13 +3969,13 @@ Recurso de Revisión - Presentación
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-La notificación de la respuesta impugnada;
+I. La notificación de la respuesta impugnada;
 
-El acceso o la entrega de la información, o
+II. El acceso o la entrega de la información, o
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El término para notificar la respuesta de una solicitud de información, o para permitir el acceso o entregar la información, sin que se hayan realizado.
+III. El término para notificar la respuesta de una solicitud de información, o para permitir el acceso o entregar la información, sin que se hayan realizado.
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE NOVIEMBRE DE 2015*
 
@@ -3987,33 +3987,33 @@ Recurso de Revisión - Escrito inicial
 
 1\. El escrito de presentación del recurso de revisión debe contener:
 
-Autoridad ante quien se impugna, que es el Instituto;
+I. Autoridad ante quien se impugna, que es el Instituto;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Nombre o seudónimo de quien lo promueve;
+II. Nombre o seudónimo de quien lo promueve;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Sujeto obligado que conoció de la solicitud de acceso a la información pública o emitió la respuesta que se impugna;
+III. Sujeto obligado que conoció de la solicitud de acceso a la información pública o emitió la respuesta que se impugna;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Número y fecha de la respuesta que se impugna;
+IV. Número y fecha de la respuesta que se impugna;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Argumentos sobre las omisiones del sujeto obligado o la improcedencia de la respuesta, si lo desea;
+V. Argumentos sobre las omisiones del sujeto obligado o la improcedencia de la respuesta, si lo desea;
 
-Nombre y domicilio del tercero afectado, en su caso, así como razón de la afectación, y
+VI. Nombre y domicilio del tercero afectado, en su caso, así como razón de la afectación, y
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Lugar y fecha de presentación; y
+VII. Lugar y fecha de presentación; y
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Correo electrónico o domicilio para recibir notificaciones.
+VIII. Correo electrónico o domicilio para recibir notificaciones.
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
@@ -4049,33 +4049,33 @@ Recurso de Revisión - Causales de improcedencia
 
 1\. Son causales de improcedencia del recurso de revisión:
 
-Que se presente de forma extemporánea;
+I. Que se presente de forma extemporánea;
 
-Que exista resolución definitiva del Instituto sobre el fondo del asunto planteado;
-
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
-
-Que se impugnen actos o hechos distintos a los señalados en el artículo 93;
+II. Que exista resolución definitiva del Instituto sobre el fondo del asunto planteado;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Que la improcedencia resulte del incumplimiento de alguna otra disposición de la ley;
+III. Que se impugnen actos o hechos distintos a los señalados en el artículo 93;
+
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
+
+IV. Que la improcedencia resulte del incumplimiento de alguna otra disposición de la ley;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Se esté tramitando ante el Poder Judicial algún recurso o medio de defensa interpuesto por el recurrente;
+V. Se esté tramitando ante el Poder Judicial algún recurso o medio de defensa interpuesto por el recurrente;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-No se haya desahogado la prevención en los términos establecidos en el artículo 97 párrafo 2 de la presente Ley;
+VI. No se haya desahogado la prevención en los términos establecidos en el artículo 97 párrafo 2 de la presente Ley;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Se trate de una consulta; o
+VII. Se trate de una consulta; o
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-El recurrente amplié su solicitud en el recurso de revisión, únicamente respecto de los nuevos contenidos.
+VIII. El recurrente amplié su solicitud en el recurso de revisión, únicamente respecto de los nuevos contenidos.
 
 ###### Artículo 99.
 
@@ -4085,21 +4085,21 @@ Recurso de Revisión - Sobreseimiento
 
 1\. El recurso será sobreseído, en todo o en parte, por las siguientes causales:
 
-El desistimiento expreso del promotor;
+I. El desistimiento expreso del promotor;
 
-La muerte del promotor;
-
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
-
-Que sobrevenga una causal de improcedencia después de admitido;
+II. La muerte del promotor;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Que el sujeto obligado modifique la respuesta impugnada o realice actos positivos, de forma que quede sin efecto o materia el recurso. Cuando se trate de entrega de información el recurrente deberá manifestar su conformidad;
+III. Que sobrevenga una causal de improcedencia después de admitido;
+
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
+
+IV. Que el sujeto obligado modifique la respuesta impugnada o realice actos positivos, de forma que quede sin efecto o materia el recurso. Cuando se trate de entrega de información el recurrente deberá manifestar su conformidad;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Cuando a consideración del Pleno del Instituto haya dejado de existir el objeto o la materia del recurso;
+V. Cuando a consideración del Pleno del Instituto haya dejado de existir el objeto o la materia del recurso;
 
 ###### Artículo 100.
 
@@ -4131,11 +4131,11 @@ Recurso de Revisión - Resolución
 
 1\. El Instituto debe resolver el recurso de revisión dentro de los diez días hábiles siguientes al vencimiento del término para que el sujeto obligado presente su informe inicial. La resolución del Instituto podrá:
 
-Desechar o sobreseer el recurso;
+I. Desechar o sobreseer el recurso;
 
-Confirmar la respuesta del sujeto obligado; o
+II. Confirmar la respuesta del sujeto obligado; o
 
-Revocar o modificar la respuesta del sujeto obligado.
+III. Revocar o modificar la respuesta del sujeto obligado.
 
 2\. La resolución debe ser fundada y motivada e invariablemente debe pronunciarse sobre la procedencia de los puntos controvertidos de la solicitud de información original.
 
@@ -4201,13 +4201,13 @@ Recurso de transparencia - Procedimiento
 
 1\. El procedimiento del recurso de transparencia se integra por las siguientes etapas:
 
-Presentación de la denuncia de falta de transparencia ante el Instituto;
+I. Presentación de la denuncia de falta de transparencia ante el Instituto;
 
-Informe del sujeto obligado;
+II. Informe del sujeto obligado;
 
-Resolución del recurso, y
+III. Resolución del recurso, y
 
-Ejecución de la resolución del recurso.
+IV. Ejecución de la resolución del recurso.
 
 ###### Artículo 111.
 
@@ -4215,13 +4215,13 @@ Recurso de transparencia - Presentación
 
 1\. La denuncia debe presentarse:
 
-Por escrito y con acuse de recibo;
+I. Por escrito y con acuse de recibo;
 
-Por comparecencia personal ante el Instituto, donde debe llenar la solicitud que al efecto proveerá el mismo, o
+II. Por comparecencia personal ante el Instituto, donde debe llenar la solicitud que al efecto proveerá el mismo, o
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-En forma electrónica, mediante el sistema de recepción de recursos por esta vía, que genere el comprobante respectivo, o a través de la Plataforma Nacional.
+III. En forma electrónica, mediante el sistema de recepción de recursos por esta vía, que genere el comprobante respectivo, o a través de la Plataforma Nacional.
 
 ###### Artículo 112.
 
@@ -4231,23 +4231,23 @@ Recurso de transparencia - Requisitos
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Nombre o seudónimo de quien la promueve;
+I. Nombre o seudónimo de quien la promueve;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Correo electrónico para recibir notificaciones. En caso de no presentarlo las notificaciones se harán mediante estrados electrónicos;
+II. Correo electrónico para recibir notificaciones. En caso de no presentarlo las notificaciones se harán mediante estrados electrónicos;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Sujeto obligado que incumple con la publicación de información fundamental;
+III. Sujeto obligado que incumple con la publicación de información fundamental;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Datos precisos sobre los apartados específicos y medios consultados de publicación de la información fundamental, en los que es omiso el sujeto obligado, así como los medios de convicción que considere pertinente; y
+IV. Datos precisos sobre los apartados específicos y medios consultados de publicación de la información fundamental, en los que es omiso el sujeto obligado, así como los medios de convicción que considere pertinente; y
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Lugar y fecha de presentación.
+V. Lugar y fecha de presentación.
 
 ###### Artículo 113.
 
@@ -4345,41 +4345,41 @@ Infracciones - Titulares de sujetos obligados
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-No constituir su Comité de Transparencia o su Unidad, conforme a la Ley;
+I. No constituir su Comité de Transparencia o su Unidad, conforme a la Ley;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-No publicar los datos de identificación y ubicación de su Unidad, su Comité de Transparencia o el procedimiento de consulta y acceso a la información pública;
+II. No publicar los datos de identificación y ubicación de su Unidad, su Comité de Transparencia o el procedimiento de consulta y acceso a la información pública;
 
-No publicar de forma completa la información fundamental que le corresponda;
+III. No publicar de forma completa la información fundamental que le corresponda;
 
-No actualizar en tiempo la información fundamental que le corresponda;
+IV. No actualizar en tiempo la información fundamental que le corresponda;
 
-No implementar en tiempo un sistema de recepción de solicitudes y entrega de información pública vía electrónica, conforme a la Ley;
+V. No implementar en tiempo un sistema de recepción de solicitudes y entrega de información pública vía electrónica, conforme a la Ley;
 
-No tomar las medidas adecuadas para la protección de la información pública en su poder, contra riesgos naturales, accidentes, y contingencias;
+VI. No tomar las medidas adecuadas para la protección de la información pública en su poder, contra riesgos naturales, accidentes, y contingencias;
 
-No tomar las medidas adecuadas para la protección de la información pública en su poder, contra acceso, utilización, sustracción, modificación, destrucción o eliminación no autorizados;
+VII. No tomar las medidas adecuadas para la protección de la información pública en su poder, contra acceso, utilización, sustracción, modificación, destrucción o eliminación no autorizados;
 
-No publicar las actas de lo discutido y acordado en las reuniones de sus órganos colegiados;
+VIII. No publicar las actas de lo discutido y acordado en las reuniones de sus órganos colegiados;
 
-Utilizar de manera inadecuada e irresponsable la información pública reservada o confidencial en su poder;
+IX. Utilizar de manera inadecuada e irresponsable la información pública reservada o confidencial en su poder;
 
-No proporcionar en tiempo a su Unidad, la información pública de libre acceso que le solicite;
+X. No proporcionar en tiempo a su Unidad, la información pública de libre acceso que le solicite;
 
-Difundir, distribuir, transferir, publicar, comercializar o permitir el acceso a la información confidencial, sin autorización de su titular;
-
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
-
-Difundir, distribuir, transferir, publicar o comercializar información reservada, o permitir el acceso a personas no autorizadas por la ley, salvo los casos de violación a los derechos humanos, delitos de lesa humanidad o casos de corrupción;
+XI. Difundir, distribuir, transferir, publicar, comercializar o permitir el acceso a la información confidencial, sin autorización de su titular;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Realizar actos para intimidar a los solicitantes de información o inhibir el ejercicio del derecho; e
+XII. Difundir, distribuir, transferir, publicar o comercializar información reservada, o permitir el acceso a personas no autorizadas por la ley, salvo los casos de violación a los derechos humanos, delitos de lesa humanidad o casos de corrupción;
+
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
+
+XIII. Realizar actos para intimidar a los solicitantes de información o inhibir el ejercicio del derecho; e
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Incumplir las resoluciones del Instituto que les corresponda atender.
+XIV. Incumplir las resoluciones del Instituto que les corresponda atender.
 
 ###### Artículo 120.
 
@@ -4393,35 +4393,35 @@ Infracciones - Titulares de Comités de Transparencia
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Declarar con dolo o negligencia la inexistencia de información cuando el sujeto obligado deba generarla, derivado del ejercicio de sus facultades, competencias o funciones;
+I. Declarar con dolo o negligencia la inexistencia de información cuando el sujeto obligado deba generarla, derivado del ejercicio de sus facultades, competencias o funciones;
 
-No informar al Instituto de las operaciones realizadas de los sistemas de información reservada y confidencial que posean;
+II. No informar al Instituto de las operaciones realizadas de los sistemas de información reservada y confidencial que posean;
 
-(DEROGADA, P.O. 26 DE JULIO DE 2017)
+III. (DEROGADA, P.O. 26 DE JULIO DE 2017)
 
-(DEROGADA, P.O. 26 DE JULIO DE 2017)
+IV. (DEROGADA, P.O. 26 DE JULIO DE 2017)
 
-No llevar un registro de la transmisión a terceros de información reservada o confidencial en su poder;
-
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
-
-Clasificar como reservada, de manera dolosa, información que no cumple con las características;
+V. No llevar un registro de la transmisión a terceros de información reservada o confidencial en su poder;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-No documentar con dolo o negligencia, el ejercicio de sus facultades, competencias, funciones o actos de autoridad, de conformidad con la normatividad aplicable;
+VI. Clasificar como reservada, de manera dolosa, información que no cumple con las características;
+
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
+
+VII. No documentar con dolo o negligencia, el ejercicio de sus facultades, competencias, funciones o actos de autoridad, de conformidad con la normatividad aplicable;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-No desclasificar la información como reservada cuando los motivos que le dieron origen ya no existan o haya fenecido el plazo, cuando el Instituto determine que existe una causa de interés público que persiste;
+VIII. No desclasificar la información como reservada cuando los motivos que le dieron origen ya no existan o haya fenecido el plazo, cuando el Instituto determine que existe una causa de interés público que persiste;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Realizar actos para intimidar a los solicitantes de información o inhibir el ejercicio del derecho; e
+IX. Realizar actos para intimidar a los solicitantes de información o inhibir el ejercicio del derecho; e
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Incumplir las resoluciones del Instituto que les corresponda atender.
+X. Incumplir las resoluciones del Instituto que les corresponda atender.
 
 ###### Artículo 121.
 
@@ -4429,39 +4429,39 @@ Infracciones - Titulares de Unidades
 
 1\. Son infracciones administrativas de los titulares de las Unidades:
 
-Negar orientación al público sobre la consulta y acceso a la información pública;
+I. Negar orientación al público sobre la consulta y acceso a la información pública;
 
-Negarse a recibir solicitudes de información pública dirigidas al sujeto obligado al que pertenecen;
+II. Negarse a recibir solicitudes de información pública dirigidas al sujeto obligado al que pertenecen;
 
-No remitir en tiempo al Instituto las solicitudes de información pública que no le corresponda atender;
-
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
-
-No dar respuesta en tiempo las (sic) solicitudes de información pública que le corresponda atender;
-
-Condicionar la recepción de una solicitud de información pública a que se funde, motive, demuestre interés jurídico o se señale el uso que se daré (sic) a la información pública;
-
-Pedir a los solicitantes, directa o indirectamente, datos adicionales a los requisitos de la solicitud de información pública;
-
-Cobrar por cualquier trámite dentro del procedimiento de acceso a la información pública no contemplado en la ley de ingresos correspondiente o del costo comercial, según corresponda;
-
-Actuar con negligencia, dolo o mala fe en la sustanciación de las solicitudes de información;
-
-Negar información de libre acceso;
+III. No remitir en tiempo al Instituto las solicitudes de información pública que no le corresponda atender;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Entregar intencionalmente información incomprensible, incompleta, errónea o falsa, o en un formato no accesible;
+IV. No dar respuesta en tiempo las (sic) solicitudes de información pública que le corresponda atender;
 
-No remitir en tiempo al Instituto las negativas totales o parciales a las solicitudes de información, y
+V. Condicionar la recepción de una solicitud de información pública a que se funde, motive, demuestre interés jurídico o se señale el uso que se daré (sic) a la información pública;
+
+VI. Pedir a los solicitantes, directa o indirectamente, datos adicionales a los requisitos de la solicitud de información pública;
+
+VII. Cobrar por cualquier trámite dentro del procedimiento de acceso a la información pública no contemplado en la ley de ingresos correspondiente o del costo comercial, según corresponda;
+
+VIII. Actuar con negligencia, dolo o mala fe en la sustanciación de las solicitudes de información;
+
+IX. Negar información de libre acceso;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
 
-Realizar actos para intimidar a los solicitantes de información o inhibir el ejercicio del derecho; e
+X. Entregar intencionalmente información incomprensible, incompleta, errónea o falsa, o en un formato no accesible;
+
+XI. No remitir en tiempo al Instituto las negativas totales o parciales a las solicitudes de información, y
+
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2015*
+
+XII. Realizar actos para intimidar a los solicitantes de información o inhibir el ejercicio del derecho; e
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2015*
 
-Incumplir las resoluciones del Instituto que les corresponda atender.
+XIII. Incumplir las resoluciones del Instituto que les corresponda atender.
 
 2\. Cuando el titular de la Unidad demuestre que realizó las gestiones ante las unidades administrativas del sujeto obligado, necesarias para cumplir con sus atribuciones, y a pesar de ello y por causas ajenas al mismo, incurre en alguna de las infracciones anteriores, no será sujeto de responsabilidad alguna.
 
@@ -4475,15 +4475,15 @@ Infracciones - Personas físicas y jurídicas
 
 1\. Son infracciones administrativas de las personas físicas y jurídicas que tengan en su poder o manejen información pública:
 
-Sustraer, ocultar o inutilizar información pública;
+I. Sustraer, ocultar o inutilizar información pública;
 
-Destruir o eliminar información pública, sin la autorización correspondiente;
+II. Destruir o eliminar información pública, sin la autorización correspondiente;
 
-Modificar información pública, de manera dolosa;
+III. Modificar información pública, de manera dolosa;
 
-Negar o entregar de forma incompleta o fuera de tiempo información pública, e
+IV. Negar o entregar de forma incompleta o fuera de tiempo información pública, e
 
-Incumplir las resoluciones del Instituto que les corresponda atender.
+V. Incumplir las resoluciones del Instituto que les corresponda atender.
 
 ###### Artículo 123.
 
@@ -4495,45 +4495,45 @@ Infracciones - Sanciones
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 16 DE FEBRERO DE 2017*
 
-Multa de cien a setecientas cincuenta veces el valor diario de la Unidad de Medida y Actualización a quien cometa alguna de las infracciones señaladas en:
+l. Multa de cien a setecientas cincuenta veces el valor diario de la Unidad de Medida y Actualización a quien cometa alguna de las infracciones señaladas en:
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El artículo 119 párrafo 1 fracciones V a VIII, y XIII;
+a) El artículo 119 párrafo 1 fracciones V a VIII, y XIII;
 
 *REFORMADO, P.O. 26 DE JULIO DE 2017*
 
-El artículo 120 párrafo 1 fracciones I, II, V, y IX;
+b) El artículo 120 párrafo 1 fracciones I, II, V, y IX;
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El artículo 121 párrafo 1 fracciones I, VI y XII; o
+c) El artículo 121 párrafo 1 fracciones I, VI y XII; o
 
-El artículo 122 párrafo 1 fracción IV.
+d) El artículo 122 párrafo 1 fracción IV.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 16 DE FEBRERO DE 2017*
 
-Multa de ciento cincuenta a mil veces el valor diario de la Unidad de Medida y Actualización a quien cometa alguna de las infracciones señaladas en:
+II. Multa de ciento cincuenta a mil veces el valor diario de la Unidad de Medida y Actualización a quien cometa alguna de las infracciones señaladas en:
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El artículo 119 párrafo 1 fracciones II, III, IV, IX y X;
+a) El artículo 119 párrafo 1 fracciones II, III, IV, IX y X;
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El artículo 120 párrafo 1 fracciones VI a VIII y X; o
+b) El artículo 120 párrafo 1 fracciones VI a VIII y X; o
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El artículo 121 párrafo 1 fracciones II, III, IV, V, VII, VIII, IX, X, XI y XIII.
+c) El artículo 121 párrafo 1 fracciones II, III, IV, V, VII, VIII, IX, X, XI y XIII.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 16 DE FEBRERO DE 2017*
 
-Multa de doscientos a mil quinientas veces el valor diario de la Unidad de Medida y Actualización a quienes cometan alguna de las infracciones señaladas en:
+III. Multa de doscientos a mil quinientas veces el valor diario de la Unidad de Medida y Actualización a quienes cometan alguna de las infracciones señaladas en:
 
 *REFORMADO, P.O. 10 DE NOVIEMBRE DE 2015*
 
-El artículo 119 párrafo 1 fracciones I, XI, XII y XIV.
+a) El artículo 119 párrafo 1 fracciones I, XI, XII y XIV.
 
 ###### Artículo 124.
 

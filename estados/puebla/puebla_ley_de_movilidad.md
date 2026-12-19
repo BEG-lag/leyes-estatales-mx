@@ -24,19 +24,19 @@ audit_date: '2026-12-19'
 
 La presente Ley es de orden público e interés social, sus disposiciones son de observancia obligatoria en todo el territorio del Estado de Puebla, en materia de movilidad y seguridad vial y tiene por objeto:
 
-Establecer las bases y principios para garantizar el derecho de toda persona a la movilidad asequible, en condiciones de seguridad vial, accesibilidad, eficiencia, sostenibilidad, calidad, inclusión, igualdad, modernidad e innovación tecnológica, priorizando el desplazamiento de las personas peatonas, conductoras de vehículos no motorizados y con discapacidad, bajo el enfoque de sistemas seguros;
+I. Establecer las bases y principios para garantizar el derecho de toda persona a la movilidad asequible, en condiciones de seguridad vial, accesibilidad, eficiencia, sostenibilidad, calidad, inclusión, igualdad, modernidad e innovación tecnológica, priorizando el desplazamiento de las personas peatonas, conductoras de vehículos no motorizados y con discapacidad, bajo el enfoque de sistemas seguros;
 
-Regir la seguridad vial en el Estado de Puebla para establecer el orden y el control de la circulación vehicular y peatonal en las vías públicas;
+II. Regir la seguridad vial en el Estado de Puebla para establecer el orden y el control de la circulación vehicular y peatonal en las vías públicas;
 
-Determinar los mecanismos de coordinación entre el Sistema Nacional de Movilidad y Seguridad Vial y el Sistema Estatal de Movilidad y Seguridad Vial, así como con los diferentes órdenes de gobierno, enfocados a reducir las muertes y lesiones ocasionadas por siniestros de tránsito y garantizar la integridad y el respeto de las personas, a través de un ordenamiento y regulación de la vialidad;
+III. Determinar los mecanismos de coordinación entre el Sistema Nacional de Movilidad y Seguridad Vial y el Sistema Estatal de Movilidad y Seguridad Vial, así como con los diferentes órdenes de gobierno, enfocados a reducir las muertes y lesiones ocasionadas por siniestros de tránsito y garantizar la integridad y el respeto de las personas, a través de un ordenamiento y regulación de la vialidad;
 
-Establecer las bases para programar, organizar, administrar y controlar la infraestructura vial, la infraestructura carretera y el equipamiento vial;
+IV. Establecer las bases para programar, organizar, administrar y controlar la infraestructura vial, la infraestructura carretera y el equipamiento vial;
 
-Establecer las directrices de coordinación entre el Sistema Nacional de Movilidad y Seguridad Vial y el Sistema Estatal de Movilidad y Seguridad Vial, para la planeación, organización, regulación, gestión, control y evaluación de la movilidad de las personas y bienes;
+V. Establecer las directrices de coordinación entre el Sistema Nacional de Movilidad y Seguridad Vial y el Sistema Estatal de Movilidad y Seguridad Vial, para la planeación, organización, regulación, gestión, control y evaluación de la movilidad de las personas y bienes;
 
-Definir los mecanismos de participación de los sectores público, social, privado y de la población en general en las decisiones relacionadas con la política de movilidad y seguridad vial, y
+VI. Definir los mecanismos de participación de los sectores público, social, privado y de la población en general en las decisiones relacionadas con la política de movilidad y seguridad vial, y
 
-Promover la toma de decisiones con base en evidencia científica y territorial en materia de movilidad y seguridad vial.
+VII. Promover la toma de decisiones con base en evidencia científica y territorial en materia de movilidad y seguridad vial.
 
 ###### Artículo 2.
 
@@ -46,17 +46,17 @@ El derecho a la movilidad permite que las personas puedan elegir libremente la f
 
 Las finalidades del derecho a la movilidad son las siguientes:
 
-La integridad física y la prevención de las lesiones de las personas usuarias de las calles, brindando protección especial a las personas en situación de vulnerabilidad;
+I. La integridad física y la prevención de las lesiones de las personas usuarias de las calles, brindando protección especial a las personas en situación de vulnerabilidad;
 
-La accesibilidad de las personas a las calles y a los sistemas de transporte;
+II. La accesibilidad de las personas a las calles y a los sistemas de transporte;
 
-La movilidad eficiente de personas y bienes;
+III. La movilidad eficiente de personas y bienes;
 
-La adaptación y mitigación ante los efectos del cambio climático;
+IV. La adaptación y mitigación ante los efectos del cambio climático;
 
-La calidad de la infraestructura vial, y
+V. La calidad de la infraestructura vial, y
 
-La eliminación de mecanismos de exclusión o diferenciaciones desventajosas al usar los sistemas de movilidad, para que todas las personas gocen y ejerzan sus derechos en igualdad.
+VI. La eliminación de mecanismos de exclusión o diferenciaciones desventajosas al usar los sistemas de movilidad, para que todas las personas gocen y ejerzan sus derechos en igualdad.
 
 El Sistema Estatal de Movilidad y Seguridad Vial en coordinación con el Sistema Nacional de Movilidad y Seguridad Vial, el Estado y los Municipios deben garantizar en el marco de la presente Ley, el cumplimiento efectivo del derecho a la movilidad, buscando en todo momento la consecución de los fines previstos en el presente artículo y favoreciendo en todo tiempo la protección más amplia de los derechos de las personas.
 
@@ -64,261 +64,261 @@ El Sistema Estatal de Movilidad y Seguridad Vial en coordinación con el Sistema
 
 La seguridad vial es el conjunto de medidas, normas, políticas y acciones adoptadas para prevenir los siniestros de tránsito y reducir el riesgo de lesiones y muertes a causa de éstos. Para ello, las autoridades, en el marco de sus respectivas competencias, observarán las siguientes directrices:
 
-Infraestructura segura: Espacios viales predecibles y que reducen o minimizan los errores de las personas usuarias y sus efectos, que se explican por sí mismos, en el sentido de que su diseño fomenta velocidades de viaje seguras y ayuda a evitar errores;
+I. Infraestructura segura: Espacios viales predecibles y que reducen o minimizan los errores de las personas usuarias y sus efectos, que se explican por sí mismos, en el sentido de que su diseño fomenta velocidades de viaje seguras y ayuda a evitar errores;
 
-Velocidades seguras: Velocidades de desplazamiento que se adaptan a la función, nivel de seguridad y condición de cada vía. Las personas conductoras comprenden y cumplen los límites de velocidad y conducen según las condiciones;
+II. Velocidades seguras: Velocidades de desplazamiento que se adaptan a la función, nivel de seguridad y condición de cada vía. Las personas conductoras comprenden y cumplen los límites de velocidad y conducen según las condiciones;
 
-Vehículos seguros: los que, con sus características, cuentan con aditamentos o dispositivos, que tienen por objeto prevenir colisiones y proteger a las personas usuarias, incluidos pasajeros, personas peatonas, ciclistas y usuarias de vehículos no motorizados, en caso de ocurrir una colisión;
+III. Vehículos seguros: los que, con sus características, cuentan con aditamentos o dispositivos, que tienen por objeto prevenir colisiones y proteger a las personas usuarias, incluidos pasajeros, personas peatonas, ciclistas y usuarias de vehículos no motorizados, en caso de ocurrir una colisión;
 
-Personas usuarias seguras: Personas usuarias que, cumplen con las normas viales, toman medidas para mejorar la seguridad vial y exigen y esperan mejoras en la misma;
+IV. Personas usuarias seguras: Personas usuarias que, cumplen con las normas viales, toman medidas para mejorar la seguridad vial y exigen y esperan mejoras en la misma;
 
-Atención Médica Prehospitalaria: Establecimiento de un sistema de atención médica prehospitalaria y la aplicación de normas vigentes en la materia para la atención efectiva y oportuna de las personas lesionadas en los siniestros viales, en términos de las leyes aplicables, y
+V. Atención Médica Prehospitalaria: Establecimiento de un sistema de atención médica prehospitalaria y la aplicación de normas vigentes en la materia para la atención efectiva y oportuna de las personas lesionadas en los siniestros viales, en términos de las leyes aplicables, y
 
-Seguimiento, gestión y coordinación: Las autoridades competentes establecerán las estrategias necesarias para el fortalecimiento de la seguridad vial, dándoles seguimiento y evaluación. Asimismo, se coordinarán entre ellas para gestionar de manera eficaz las acciones de prevención, atención durante y posterior a los siniestros viales.
+VI. Seguimiento, gestión y coordinación: Las autoridades competentes establecerán las estrategias necesarias para el fortalecimiento de la seguridad vial, dándoles seguimiento y evaluación. Asimismo, se coordinarán entre ellas para gestionar de manera eficaz las acciones de prevención, atención durante y posterior a los siniestros viales.
 
 ###### Artículo 5.
 
 Las finalidades del derecho a la seguridad vial son las siguientes:
 
-La utilización más segura del espacio público y de la vialidad;
+I. La utilización más segura del espacio público y de la vialidad;
 
-La preservación y la salvaguarda del orden público en la vialidad, y
+II. La preservación y la salvaguarda del orden público en la vialidad, y
 
-El establecimiento de limitaciones y restricciones al tránsito de vehículos, con el objeto de mejorar la circulación y salvaguardar la seguridad de las personas con movilidad limitada, personas peatonas y personas usuarias.
+III. El establecimiento de limitaciones y restricciones al tránsito de vehículos, con el objeto de mejorar la circulación y salvaguardar la seguridad de las personas con movilidad limitada, personas peatonas y personas usuarias.
 
 ###### Artículo 6.
 
 En la planeación, diseño e implementación de las políticas públicas, programas y acciones en materia de movilidad, las autoridades estatales y municipales en el ámbito de sus respectivas competencias y, en coordinación con el Sistema Nacional de Movilidad y Seguridad Vial y el Sistema Estatal de Movilidad y Seguridad vial, se regirán por los siguientes principios:
 
-Accesibilidad. Garantizar el acceso pleno en igualdad de condiciones, con dignidad, comodidad, seguridad y autonomía a todas las personas al espacio público, infraestructura, servicios, vehículos, transporte público, así como los sistemas de movilidad tanto en zonas urbanas como rurales, privilegiando las de más alta marginación, mediante la identificación, eliminación de obstáculos, barreras de acceso, discriminación, exclusiones, restricciones físicas, culturales, económicas; así como establecer acciones afirmativas, uso de ayudas técnicas, con especial atención a personas con discapacidad, movilidad limitada, grupos en situación de vulnerabilidad y las demás personas beneficiadas por la accesibilidad;
+I. Accesibilidad. Garantizar el acceso pleno en igualdad de condiciones, con dignidad, comodidad, seguridad y autonomía a todas las personas al espacio público, infraestructura, servicios, vehículos, transporte público, así como los sistemas de movilidad tanto en zonas urbanas como rurales, privilegiando las de más alta marginación, mediante la identificación, eliminación de obstáculos, barreras de acceso, discriminación, exclusiones, restricciones físicas, culturales, económicas; así como establecer acciones afirmativas, uso de ayudas técnicas, con especial atención a personas con discapacidad, movilidad limitada, grupos en situación de vulnerabilidad y las demás personas beneficiadas por la accesibilidad;
 
-Calidad. Garantizar que los sistemas de movilidad, infraestructura, servicios, vehículos y transporte cuenten con los requerimientos y las condiciones para su óptimo funcionamiento, con propiedades aceptables para satisfacer las necesidades de las personas;
+II. Calidad. Garantizar que los sistemas de movilidad, infraestructura, servicios, vehículos y transporte cuenten con los requerimientos y las condiciones para su óptimo funcionamiento, con propiedades aceptables para satisfacer las necesidades de las personas;
 
-Confiabilidad. Las personas usuarias de los servicios de transporte deben tener la certeza de que los tiempos de recorrido, los horarios de operación, los puntos de ascenso y descenso son definidos y seguros, de manera que se puedan planear los recorridos de mejor forma;
+III. Confiabilidad. Las personas usuarias de los servicios de transporte deben tener la certeza de que los tiempos de recorrido, los horarios de operación, los puntos de ascenso y descenso son definidos y seguros, de manera que se puedan planear los recorridos de mejor forma;
 
-Corresponsabilidad social. Diseñar esquemas de movilidad basados en soluciones colectivas, que resuelvan los desplazamientos de toda la población y que promuevan nuevos hábitos de movilidad, a través de la participación de los diversos actores sociales;
+IV. Corresponsabilidad social. Diseñar esquemas de movilidad basados en soluciones colectivas, que resuelvan los desplazamientos de toda la población y que promuevan nuevos hábitos de movilidad, a través de la participación de los diversos actores sociales;
 
-Eficiencia. Maximizar los desplazamientos ágiles y asequibles optimizando los recursos disponibles, sin que su diseño y operación produzcan efectos negativos desproporcionados a sus beneficios;
+V. Eficiencia. Maximizar los desplazamientos ágiles y asequibles optimizando los recursos disponibles, sin que su diseño y operación produzcan efectos negativos desproporcionados a sus beneficios;
 
-Equidad. Reconocer condiciones y aspiraciones diferenciadas para lograr progresivamente la movilidad en igualdad de derechos y oportunidades de las personas, así como de los grupos en situación de vulnerabilidad;
+VI. Equidad. Reconocer condiciones y aspiraciones diferenciadas para lograr progresivamente la movilidad en igualdad de derechos y oportunidades de las personas, así como de los grupos en situación de vulnerabilidad;
 
-Habitabilidad. Generar condiciones para que las vías cumplan con las funciones de movilidad y creación de espacio público de calidad, a través de la interacción social, la diversidad de actividades, la articulación de servicios, equipamientos e infraestructura;
+VII. Habitabilidad. Generar condiciones para que las vías cumplan con las funciones de movilidad y creación de espacio público de calidad, a través de la interacción social, la diversidad de actividades, la articulación de servicios, equipamientos e infraestructura;
 
-Inclusión e igualdad. Atender de forma incluyente, igualitaria y sin discriminación a todas las personas en sus desplazamientos en el espacio público, infraestructura, servicios, vehículos, transporte público y los sistemas de movilidad;
+VIII. Inclusión e igualdad. Atender de forma incluyente, igualitaria y sin discriminación a todas las personas en sus desplazamientos en el espacio público, infraestructura, servicios, vehículos, transporte público y los sistemas de movilidad;
 
-Modernidad. Impulsar sistemas tecnológicos que permitan un desarrollo eficiente de la movilidad, en el desplazamiento de personas y bienes;
+IX. Modernidad. Impulsar sistemas tecnológicos que permitan un desarrollo eficiente de la movilidad, en el desplazamiento de personas y bienes;
 
-Multimodalidad. Ofrecer múltiples modos de movilidad y servicios de transporte para las personas usuarias, los cuales deben articularse e integrarse entre sí, con la estructura urbana, para reducir la dependencia del vehículo particular motorizado;
+X. Multimodalidad. Ofrecer múltiples modos de movilidad y servicios de transporte para las personas usuarias, los cuales deben articularse e integrarse entre sí, con la estructura urbana, para reducir la dependencia del vehículo particular motorizado;
 
-Participación. Establecer mecanismos para que la sociedad se involucre activamente en cada etapa del ciclo de la política pública, en un esquema basado en la implementación de metodologías de co - creación enfocadas en resolver las necesidades de las personas;
+XI. Participación. Establecer mecanismos para que la sociedad se involucre activamente en cada etapa del ciclo de la política pública, en un esquema basado en la implementación de metodologías de co - creación enfocadas en resolver las necesidades de las personas;
 
-Perspectiva de género. Visión científica, analítica y política que busca eliminar las causas de la desigualdad, la injusticia, la jerarquización de las personas basada en el género, que promueve la igualdad entre mujeres y hombres. El Sistema de Movilidad debe tener condiciones adecuadas, considerar estrategias de diseño que mejoren y faciliten el acceso e inclusión de las mujeres en un marco de seguridad, conforme a sus necesidades, con el fin de garantizar la igualdad de género;
+XII. Perspectiva de género. Visión científica, analítica y política que busca eliminar las causas de la desigualdad, la injusticia, la jerarquización de las personas basada en el género, que promueve la igualdad entre mujeres y hombres. El Sistema de Movilidad debe tener condiciones adecuadas, considerar estrategias de diseño que mejoren y faciliten el acceso e inclusión de las mujeres en un marco de seguridad, conforme a sus necesidades, con el fin de garantizar la igualdad de género;
 
-Progresividad. Garantizar que el derecho a la movilidad, y el ejercicio de otros derechos relacionados con éste, se hallen en constante evolución, promoviéndolos de manera progresiva y gradual, incrementando constantemente el grado de su tutela, respeto, protección y garantía;
+XIII. Progresividad. Garantizar que el derecho a la movilidad, y el ejercicio de otros derechos relacionados con éste, se hallen en constante evolución, promoviéndolos de manera progresiva y gradual, incrementando constantemente el grado de su tutela, respeto, protección y garantía;
 
-Resiliencia. Fortalecer la capacidad de adaptación de la movilidad y el transporte ante situaciones fortuitas o de fuerza mayor, incentivando una recuperación de bajo costo e impacto para la sociedad y el medio ambiente;
+XIV. Resiliencia. Fortalecer la capacidad de adaptación de la movilidad y el transporte ante situaciones fortuitas o de fuerza mayor, incentivando una recuperación de bajo costo e impacto para la sociedad y el medio ambiente;
 
-Seguridad. Implementar acciones de prevención de siniestros de tránsito durante los desplazamientos de la población, desde el enfoque de sistema seguro, con el fin de proteger la integridad física de las personas, evitando la afectación a los bienes públicos y privados;
+XV. Seguridad. Implementar acciones de prevención de siniestros de tránsito durante los desplazamientos de la población, desde el enfoque de sistema seguro, con el fin de proteger la integridad física de las personas, evitando la afectación a los bienes públicos y privados;
 
-Sostenibilidad. Satisfacer las necesidades de movilidad procurando los menores impactos negativos en el medio ambiente, así como la calidad de vida de las personas, garantizando un beneficio continuo para las generaciones actuales y futuras;
+XVI. Sostenibilidad. Satisfacer las necesidades de movilidad procurando los menores impactos negativos en el medio ambiente, así como la calidad de vida de las personas, garantizando un beneficio continuo para las generaciones actuales y futuras;
 
-Transparencia y rendición de cuentas. Garantizar el principio de máxima publicidad y el derecho humano de acceso a la información pública relacionada con la movilidad, la seguridad vial, el ejercicio presupuestal y el cumplimiento de la normatividad en materia de Transparencia;
+XVII. Transparencia y rendición de cuentas. Garantizar el principio de máxima publicidad y el derecho humano de acceso a la información pública relacionada con la movilidad, la seguridad vial, el ejercicio presupuestal y el cumplimiento de la normatividad en materia de Transparencia;
 
-Transversalidad. Instrumentar e integrar las políticas, programas, acciones en materia de movilidad y seguridad vial, desarrollados por las distintas Dependencias y Entidades de la Administración Pública, que proveen bienes y/o servicios a la población, poniendo especial atención a los grupos en situación de vulnerabilidad, y
+XVIII. Transversalidad. Instrumentar e integrar las políticas, programas, acciones en materia de movilidad y seguridad vial, desarrollados por las distintas Dependencias y Entidades de la Administración Pública, que proveen bienes y/o servicios a la población, poniendo especial atención a los grupos en situación de vulnerabilidad, y
 
-Uso prioritario de la vía o del servicio. Concientizar a personas usuarias de la vía pública y del transporte sobre los derechos que tienen las personas con discapacidad, con movilidad limitada y quien les acompaña y del uso en determinadas circunstancias de la vialidad de manera preferencial con el fin de garantizar su seguridad.
+XIX. Uso prioritario de la vía o del servicio. Concientizar a personas usuarias de la vía pública y del transporte sobre los derechos que tienen las personas con discapacidad, con movilidad limitada y quien les acompaña y del uso en determinadas circunstancias de la vialidad de manera preferencial con el fin de garantizar su seguridad.
 
 ###### Artículo 7.
 
 Se considera de utilidad pública:
 
-El servicio de tránsito enfocado a prevenir muertes y lesiones ocasionadas por siniestros de tránsito;
+I. El servicio de tránsito enfocado a prevenir muertes y lesiones ocasionadas por siniestros de tránsito;
 
-El uso de los sistemas de movilidad por las personas en condiciones de igualdad;
+II. El uso de los sistemas de movilidad por las personas en condiciones de igualdad;
 
-Establecer y mejorar el uso adecuado de las áreas de tránsito peatonal y vehicular, conforme a la jerarquía de la movilidad, prevista en la presente Ley;
+III. Establecer y mejorar el uso adecuado de las áreas de tránsito peatonal y vehicular, conforme a la jerarquía de la movilidad, prevista en la presente Ley;
 
-Las señales viales y la nomenclatura;
+IV. Las señales viales y la nomenclatura;
 
-La infraestructura para la movilidad;
+V. La infraestructura para la movilidad;
 
-La utilización de infraestructura de movilidad, servicios y demás elementos inherentes o incorporados a la vialidad;
+VI. La utilización de infraestructura de movilidad, servicios y demás elementos inherentes o incorporados a la vialidad;
 
-El acceso de mujeres, adolescentes y niñas al transporte de calidad, seguro, eficiente, fomentando acciones para eliminar la violencia basada en estereotipos de género y el acoso sexual;
+VII. El acceso de mujeres, adolescentes y niñas al transporte de calidad, seguro, eficiente, fomentando acciones para eliminar la violencia basada en estereotipos de género y el acoso sexual;
 
-El acceso de personas usuarias pertenecientes a grupos en situación de vulnerabilidad al transporte de calidad, seguro, eficiente, fomentando acciones para eliminar la discriminación, y
+VIII. El acceso de personas usuarias pertenecientes a grupos en situación de vulnerabilidad al transporte de calidad, seguro, eficiente, fomentando acciones para eliminar la discriminación, y
 
-Las demás que señalen las disposiciones jurídicas aplicables.
+IX. Las demás que señalen las disposiciones jurídicas aplicables.
 
 ###### Artículo 8.
 
 Para efectos de la aplicación e interpretación de esta Ley, se entenderá por:
 
-Atención médica prehospitalaria: Es la otorgada a las personas cuya condición clínica se considera que pone en peligro la vida, un órgano o su función, con el fin de lograr la limitación del daño y su estabilización orgánico-funcional; desde los primeros auxilios que se le brindan hasta la llegada y entrega a un establecimiento para la atención médica con servicio de urgencias, así como durante el traslado entre diferentes establecimientos a bordo de una ambulancia;
+I. Atención médica prehospitalaria: Es la otorgada a las personas cuya condición clínica se considera que pone en peligro la vida, un órgano o su función, con el fin de lograr la limitación del daño y su estabilización orgánico-funcional; desde los primeros auxilios que se le brindan hasta la llegada y entrega a un establecimiento para la atención médica con servicio de urgencias, así como durante el traslado entre diferentes establecimientos a bordo de una ambulancia;
 
-Acciones afirmativas: Programas, medidas o acciones dirigidas a favorecer a personas o grupos en situación de vulnerabilidad, con el fin de eliminar o reducir las desigualdades y barreras de tipo actitudinal, social, cultural o económico que los afectan;
+II. Acciones afirmativas: Programas, medidas o acciones dirigidas a favorecer a personas o grupos en situación de vulnerabilidad, con el fin de eliminar o reducir las desigualdades y barreras de tipo actitudinal, social, cultural o económico que los afectan;
 
-Auditoría de movilidad y seguridad vial: Metodología aplicable a cualquier infraestructura vial para identificar, reconocer y corregir las deficiencias antes de que ocurran siniestros viales o cuando éstos ya están sucediendo. Las auditorías de seguridad vial buscan identificar riesgos de la vía pública con el fin de emitir recomendaciones que, al materializarse, contribuyan a la reducción de los riesgos;
+III. Auditoría de movilidad y seguridad vial: Metodología aplicable a cualquier infraestructura vial para identificar, reconocer y corregir las deficiencias antes de que ocurran siniestros viales o cuando éstos ya están sucediendo. Las auditorías de seguridad vial buscan identificar riesgos de la vía pública con el fin de emitir recomendaciones que, al materializarse, contribuyan a la reducción de los riesgos;
 
-Ayudas Técnicas: Dispositivos tecnológicos y materiales que permiten habilitar, rehabilitar o compensar una o más limitaciones funcionales, motrices, sensoriales o intelectuales de las personas con discapacidad;
+IV. Ayudas Técnicas: Dispositivos tecnológicos y materiales que permiten habilitar, rehabilitar o compensar una o más limitaciones funcionales, motrices, sensoriales o intelectuales de las personas con discapacidad;
 
-Banqueta: Área pavimentada entre las edificaciones y las calles o avenidas, destinadas a la circulación de personas peatonas, con o sin desnivel respecto al de la vialidad de tránsito vehicular;
+V. Banqueta: Área pavimentada entre las edificaciones y las calles o avenidas, destinadas a la circulación de personas peatonas, con o sin desnivel respecto al de la vialidad de tránsito vehicular;
 
-Bases de Datos: Las bases de datos sobre movilidad y seguridad vial a las que se refiere la presente Ley;
+VI. Bases de Datos: Las bases de datos sobre movilidad y seguridad vial a las que se refiere la presente Ley;
 
-Bloqueo: Al cierre temporal o indefinido de las vías;
+VII. Bloqueo: Al cierre temporal o indefinido de las vías;
 
-Boleta de infracción: Documento por el cual se hace constar alguna violación a la presente Ley o a su Reglamento;
+VIII. Boleta de infracción: Documento por el cual se hace constar alguna violación a la presente Ley o a su Reglamento;
 
-Calle: Vía pública habitualmente asfaltada o empedrada, entre edificios o solares;
+IX. Calle: Vía pública habitualmente asfaltada o empedrada, entre edificios o solares;
 
-Calle completa: Aquella diseñada para facilitar el tránsito seguro de las personas usuarias de las vías, de conformidad con la jerarquía de la movilidad, que propician la convivencia y los desplazamientos accesibles y eficientes. Consideran criterios de diseño universal, la ampliación de banquetas o espacios compartidos de circulación peatonal y vehicular libres de obstáculos, el redimensionamiento de carriles para promover velocidades seguras, carriles exclusivos para el transporte público, infraestructura ciclista y señalética adecuada y visible en todo momento;
+X. Calle completa: Aquella diseñada para facilitar el tránsito seguro de las personas usuarias de las vías, de conformidad con la jerarquía de la movilidad, que propician la convivencia y los desplazamientos accesibles y eficientes. Consideran criterios de diseño universal, la ampliación de banquetas o espacios compartidos de circulación peatonal y vehicular libres de obstáculos, el redimensionamiento de carriles para promover velocidades seguras, carriles exclusivos para el transporte público, infraestructura ciclista y señalética adecuada y visible en todo momento;
 
-Ciclista: A la persona que conduce un vehículo de tracción humana a través de pedales, así como aquella persona que conduce bicicleta asistida por motor eléctrico, siempre y cuando ésta desarrolle velocidades de hasta 25 kilómetros por hora;
+XI. Ciclista: A la persona que conduce un vehículo de tracción humana a través de pedales, así como aquella persona que conduce bicicleta asistida por motor eléctrico, siempre y cuando ésta desarrolle velocidades de hasta 25 kilómetros por hora;
 
-Ciclovía: Carril confinado exclusivo para la circulación ciclista físicamente segregado del tránsito automotor. En ningún caso un ciclo carril podrá considerarse ciclovía;
+XII. Ciclovía: Carril confinado exclusivo para la circulación ciclista físicamente segregado del tránsito automotor. En ningún caso un ciclo carril podrá considerarse ciclovía;
 
-Conductor: A toda persona que maneje un vehículo de propulsión humana o mecánica en cualquiera de sus modalidades;
+XIII. Conductor: A toda persona que maneje un vehículo de propulsión humana o mecánica en cualquiera de sus modalidades;
 
-Congestión: La condición de un flujo vehicular que se ve saturado debido al exceso de demanda de las vías públicas, comúnmente en las horas de máxima demanda, produciendo incrementos en los tiempos de viaje, recorridos y mayor consumo de combustible;
+XIV. Congestión: La condición de un flujo vehicular que se ve saturado debido al exceso de demanda de las vías públicas, comúnmente en las horas de máxima demanda, produciendo incrementos en los tiempos de viaje, recorridos y mayor consumo de combustible;
 
-Conurbación: Continuidad física y demográfica que forman dos o más centros de población;
+XV. Conurbación: Continuidad física y demográfica que forman dos o más centros de población;
 
-Crucero o intersección: Lugar donde se unen dos o más vías;
+XVI. Crucero o intersección: Lugar donde se unen dos o más vías;
 
-Desplazamientos: Recorrido de una persona asociado a un origen y un destino preestablecidos con un propósito determinado en cualquier modo de movilidad;
+XVII. Desplazamientos: Recorrido de una persona asociado a un origen y un destino preestablecidos con un propósito determinado en cualquier modo de movilidad;
 
 *REFORMADA, P.O. 28 DE FEBRERO DE 2025*
 
-Dirección: Dirección de Proximidad Vial de la Secretaría de Movilidad y Transporte;
+XVIII. Dirección: Dirección de Proximidad Vial de la Secretaría de Movilidad y Transporte;
 
-Dispositivos de control del tránsito: Conjunto de señales, marcas y demás elementos que se colocan en las vías con el objeto de regular la circulación de personas peatonas y vehículos que cumplan con el criterio de diseño universal, garantizando su adecuada visibilidad en todo momento;
+XIX. Dispositivos de control del tránsito: Conjunto de señales, marcas y demás elementos que se colocan en las vías con el objeto de regular la circulación de personas peatonas y vehículos que cumplan con el criterio de diseño universal, garantizando su adecuada visibilidad en todo momento;
 
-Dispositivos de seguridad: Aditamento, sistema o mecanismo dispuesto para las personas en favor de la seguridad, la salud y la integridad;
+XX. Dispositivos de seguridad: Aditamento, sistema o mecanismo dispuesto para las personas en favor de la seguridad, la salud y la integridad;
 
-Dispositivos o medios tecnológicos: Equipo electromecánico, eléctrico, análogo, digital u óptico, incluyendo radares, cinemómetros u otros instrumentos de innovación tecnológica que permitan la detección e identificación de infracciones y conductas en el tránsito de vehículos automotores;
+XXI. Dispositivos o medios tecnológicos: Equipo electromecánico, eléctrico, análogo, digital u óptico, incluyendo radares, cinemómetros u otros instrumentos de innovación tecnológica que permitan la detección e identificación de infracciones y conductas en el tránsito de vehículos automotores;
 
-Especificaciones técnicas: Parámetros a los que se encuentra sujeto el diseño, funcionalidad y uso tanto de las vías públicas como de los modos de transporte, con el objeto de garantizar la seguridad e integridad de las personas usuarias y la disminución de los riesgos;
+XXII. Especificaciones técnicas: Parámetros a los que se encuentra sujeto el diseño, funcionalidad y uso tanto de las vías públicas como de los modos de transporte, con el objeto de garantizar la seguridad e integridad de las personas usuarias y la disminución de los riesgos;
 
-Estacionamiento: Espacio físico de propiedad pública o privada, que se destina a la estancia transitoria o permanente de vehículos motorizados y no motorizados;
+XXIII. Estacionamiento: Espacio físico de propiedad pública o privada, que se destina a la estancia transitoria o permanente de vehículos motorizados y no motorizados;
 
-Evaluación de factibilidad en Materia de Movilidad: Documento expedido por la Secretaría que determina el cumplimiento de los objetivos y principios de la presente Ley y que es de carácter obligatorio para toda construcción de una calle nueva, rehabilitación, ampliación u otra modificación de una existente, de jurisdicción estatal y demás supuestos señalados en el ARTÍCULO 86 de la presente Ley;
+XXIV. Evaluación de factibilidad en Materia de Movilidad: Documento expedido por la Secretaría que determina el cumplimiento de los objetivos y principios de la presente Ley y que es de carácter obligatorio para toda construcción de una calle nueva, rehabilitación, ampliación u otra modificación de una existente, de jurisdicción estatal y demás supuestos señalados en el ARTÍCULO 86 de la presente Ley;
 
-Estudio de impacto de Movilidad: Documento a través del cual, la autoridad estatal o municipal en el ámbito de sus competencias, y/o a través de un tercero emite un análisis de investigación significativo y potencial con el fin de evitar o reducir los efectos negativos sobre la calidad de vida de la ciudadanía en materia de movilidad y seguridad vial;
+XXV. Estudio de impacto de Movilidad: Documento a través del cual, la autoridad estatal o municipal en el ámbito de sus competencias, y/o a través de un tercero emite un análisis de investigación significativo y potencial con el fin de evitar o reducir los efectos negativos sobre la calidad de vida de la ciudadanía en materia de movilidad y seguridad vial;
 
-Externalidad: Los impactos positivos o negativos que genera la provisión de un bien o servicio, que afectan o que pudieran afectar a una tercera persona. Las externalidades ocurren cuando el costo pagado por un bien o servicio es diferente del costo total de los daños y beneficios en términos económicos, sociales, ambientales, sanitarios, involucrando su producción, consumo y disposición;
+XXVI. Externalidad: Los impactos positivos o negativos que genera la provisión de un bien o servicio, que afectan o que pudieran afectar a una tercera persona. Las externalidades ocurren cuando el costo pagado por un bien o servicio es diferente del costo total de los daños y beneficios en términos económicos, sociales, ambientales, sanitarios, involucrando su producción, consumo y disposición;
 
-Gestión de la demanda de movilidad: Conjunto de políticas, estrategias y planes que influyen en los patrones de viaje para reducir o redistribuir su demanda con el fin de promover la disminución de la intensidad de uso o de los modos de transporte, de mayor costo social, a la par que se fomentan incentivos para el cambio a modos sustentables y seguros;
+XXVII. Gestión de la demanda de movilidad: Conjunto de políticas, estrategias y planes que influyen en los patrones de viaje para reducir o redistribuir su demanda con el fin de promover la disminución de la intensidad de uso o de los modos de transporte, de mayor costo social, a la par que se fomentan incentivos para el cambio a modos sustentables y seguros;
 
-Grupos en situación de vulnerabilidad: Población que enfrenta barreras para ejercer el derecho a la movilidad con seguridad vial como resultado de la desigualdad histórica, como las personas con menores ingresos, indígenas, con discapacidad, en estado de gestación, adultas mayores, comunidad LGBTTTIQ, así como mujeres, niñas, niños, adolescentes y demás personas que por su condición particular sean considerados como sujetos de protección;
+XXVIII. Grupos en situación de vulnerabilidad: Población que enfrenta barreras para ejercer el derecho a la movilidad con seguridad vial como resultado de la desigualdad histórica, como las personas con menores ingresos, indígenas, con discapacidad, en estado de gestación, adultas mayores, comunidad LGBTTTIQ, así como mujeres, niñas, niños, adolescentes y demás personas que por su condición particular sean considerados como sujetos de protección;
 
-Impacto de movilidad: Influencia o alteración en los desplazamientos de personas y bienes que causa una obra en el entorno en el que se ubica;
+XXIX. Impacto de movilidad: Influencia o alteración en los desplazamientos de personas y bienes que causa una obra en el entorno en el que se ubica;
 
-Infracción: La conducta que transgrede alguna disposición establecida en la presente Ley y en su Reglamento, y que tiene como consecuencia una sanción administrativa;
+XXX. Infracción: La conducta que transgrede alguna disposición establecida en la presente Ley y en su Reglamento, y que tiene como consecuencia una sanción administrativa;
 
-Infraestructura: A la vía de comunicación para la conducción de todas las personas usuarias que está integrada por calles, avenidas, pasos a desnivel o entronques, caminos, carreteras, autopistas, puentes, ciclovías y ciclo carriles, así como los servicios auxiliares de todos éstos;
+XXXI. Infraestructura: A la vía de comunicación para la conducción de todas las personas usuarias que está integrada por calles, avenidas, pasos a desnivel o entronques, caminos, carreteras, autopistas, puentes, ciclovías y ciclo carriles, así como los servicios auxiliares de todos éstos;
 
-Infraestructura vial: Conjunto de elementos físicos interrelacionados entre sí, existentes en las vías públicas que tienen una finalidad de beneficio general, al permitir su mejor funcionamiento e imagen urbana;
+XXXII. Infraestructura vial: Conjunto de elementos físicos interrelacionados entre sí, existentes en las vías públicas que tienen una finalidad de beneficio general, al permitir su mejor funcionamiento e imagen urbana;
 
-Interseccionalidad: Conjunto de desigualdades múltiples que coinciden o confluyen en una persona o grupo en forma transversal, aumentando su situación desfavorecida, riesgo, exposición o vulnerabilidad al hacer uso de la vía pública;
+XXXIII. Interseccionalidad: Conjunto de desigualdades múltiples que coinciden o confluyen en una persona o grupo en forma transversal, aumentando su situación desfavorecida, riesgo, exposición o vulnerabilidad al hacer uso de la vía pública;
 
-Jerarquía de la Movilidad: Política pública que considera el nivel de vulnerabilidad de las y los usuarios, los beneficios que genera cada modo de transporte y su contribución a la productividad, otorgando la prioridad en la utilización del espacio vial;
+XXXIV. Jerarquía de la Movilidad: Política pública que considera el nivel de vulnerabilidad de las y los usuarios, los beneficios que genera cada modo de transporte y su contribución a la productividad, otorgando la prioridad en la utilización del espacio vial;
 
-Ley: Ley de Movilidad y Seguridad Vial del Estado de Puebla;
+XXXV. Ley: Ley de Movilidad y Seguridad Vial del Estado de Puebla;
 
-Licencia: Al documento expedido por autoridad competente, personal e intransferible, en sus diversas modalidades, que autoriza a personas mayores de edad, previo cumplimiento de determinados requisitos, a conducir un vehículo motorizado;
+XXXVI. Licencia: Al documento expedido por autoridad competente, personal e intransferible, en sus diversas modalidades, que autoriza a personas mayores de edad, previo cumplimiento de determinados requisitos, a conducir un vehículo motorizado;
 
-Manifestación: A la concentración humana generalmente al aire libre, incluyéndose en esta la marcha y plantón;
+XXXVII. Manifestación: A la concentración humana generalmente al aire libre, incluyéndose en esta la marcha y plantón;
 
-Marcha: A cualquier desplazamiento de un conjunto de individuos por la vialidad hacia un lugar determinado;
+XXXVIII. Marcha: A cualquier desplazamiento de un conjunto de individuos por la vialidad hacia un lugar determinado;
 
-Motociclista: A las personas conductoras de motonetas y motocicletas de dos, tres o cuatro ruedas con transmisión de cadena o de flecha y bicicletas con motor de combustión interna o eléctrica que proporcione una velocidad superior a los 25 kilómetros por hora;
+XXXIX. Motociclista: A las personas conductoras de motonetas y motocicletas de dos, tres o cuatro ruedas con transmisión de cadena o de flecha y bicicletas con motor de combustión interna o eléctrica que proporcione una velocidad superior a los 25 kilómetros por hora;
 
-Movilidad: Conjunto de desplazamientos de personas y bienes, a través de diversos modos, orientados a satisfacer las necesidades de las personas para alcanzar su pleno desarrollo;
+XL. Movilidad: Conjunto de desplazamientos de personas y bienes, a través de diversos modos, orientados a satisfacer las necesidades de las personas para alcanzar su pleno desarrollo;
 
-Movilidad activa: Desplazamiento de una persona a través de la actividad física;
+XLI. Movilidad activa: Desplazamiento de una persona a través de la actividad física;
 
-Movilidad del cuidado: Desplazamientos asociados con el acompañamiento, cuidado a dependientes, mantenimiento del hogar, el cual no es remunerado;
+XLII. Movilidad del cuidado: Desplazamientos asociados con el acompañamiento, cuidado a dependientes, mantenimiento del hogar, el cual no es remunerado;
 
-Nivel de servicio: Medida de desempeño que representa la calidad del servicio de cada uno de los modos de movilidad;
+XLIII. Nivel de servicio: Medida de desempeño que representa la calidad del servicio de cada uno de los modos de movilidad;
 
-Nomenclatura: Al conjunto de elementos y objetos visuales que se colocan en la vialidad para indicar los nombres de las colonias, pueblos, barrios, vías y espacios públicos del Estado, con el propósito de su identificación y rápida ubicación;
+XLIV. Nomenclatura: Al conjunto de elementos y objetos visuales que se colocan en la vialidad para indicar los nombres de las colonias, pueblos, barrios, vías y espacios públicos del Estado, con el propósito de su identificación y rápida ubicación;
 
-Persona con movilidad limitada: Aquella cuya movilidad se ha reducido por motivos de edad, embarazo y alguna otra situación que, sin ser una discapacidad, requiere una atención adecuada y/o la adaptación a sus necesidades particulares en el servicio;
+XLV. Persona con movilidad limitada: Aquella cuya movilidad se ha reducido por motivos de edad, embarazo y alguna otra situación que, sin ser una discapacidad, requiere una atención adecuada y/o la adaptación a sus necesidades particulares en el servicio;
 
-Persona peatona: La que transita por la vía pública a pie o que por su condición de discapacidad o de movilidad limitada utiliza ayudas técnicas para desplazarse, incluye menores de doce años a bordo de un vehículo no motorizado;
+XLVI. Persona peatona: La que transita por la vía pública a pie o que por su condición de discapacidad o de movilidad limitada utiliza ayudas técnicas para desplazarse, incluye menores de doce años a bordo de un vehículo no motorizado;
 
-Persona usuaria: Las que realizan desplazamientos haciendo uso del Sistema de Movilidad;
+XLVII. Persona usuaria: Las que realizan desplazamientos haciendo uso del Sistema de Movilidad;
 
-Personas usuarias vulnerables de la vía pública: Niñas y niños menores de doce años, personas adultas mayores y personas con movilidad limitada usuarias de vehículos de dos y tres ruedas;
+XLVIII. Personas usuarias vulnerables de la vía pública: Niñas y niños menores de doce años, personas adultas mayores y personas con movilidad limitada usuarias de vehículos de dos y tres ruedas;
 
-Proximidad: Circunstancia espacial y/o temporal que facilita a las personas desplazarse con facilidad a sus destinos;
+XLIX. Proximidad: Circunstancia espacial y/o temporal que facilita a las personas desplazarse con facilidad a sus destinos;
 
-Reglamento de Movilidad: Reglamento de la Ley de Movilidad y Seguridad Vial del Estado de Puebla en materia de movilidad;
+L. Reglamento de Movilidad: Reglamento de la Ley de Movilidad y Seguridad Vial del Estado de Puebla en materia de movilidad;
 
-Reglamento de Vialidad: Reglamento de la Ley de Movilidad y Seguridad Vial del Estado de Puebla en materia de tránsito y vialidad;
+LI. Reglamento de Vialidad: Reglamento de la Ley de Movilidad y Seguridad Vial del Estado de Puebla en materia de tránsito y vialidad;
 
-Secretaría: Secretaría de Movilidad y Transporte del Gobierno del Estado;
+LII. Secretaría: Secretaría de Movilidad y Transporte del Gobierno del Estado;
 
-(DEROGADA, P.O. 28 DE FEBRERO DE 2025)
+LIII. (DEROGADA, P.O. 28 DE FEBRERO DE 2025)
 
-Seguridad vehicular: Medidas enfocadas en el desempeño de protección que brinda un vehículo de motor a las personas en calidad de pasajeras y usuarias de la vía pública contra el riesgo de muerte o lesiones en caso de un siniestro de tránsito;
+LIV. Seguridad vehicular: Medidas enfocadas en el desempeño de protección que brinda un vehículo de motor a las personas en calidad de pasajeras y usuarias de la vía pública contra el riesgo de muerte o lesiones en caso de un siniestro de tránsito;
 
-Seguridad vial: Conjunto de políticas y sistemas orientados a controlar los factores de riesgo, con el fin de prevenir y reducir las muertes y lesiones ocasionadas por siniestros de tránsito;
+LV. Seguridad vial: Conjunto de políticas y sistemas orientados a controlar los factores de riesgo, con el fin de prevenir y reducir las muertes y lesiones ocasionadas por siniestros de tránsito;
 
-Señalización Vial: Al conjunto de elementos y objetos visuales de contenido informativo, indicativo, restrictivo, preventivo, prohibitivo o de cualquier otro carácter que se colocan en la vialidad;
+LVI. Señalización Vial: Al conjunto de elementos y objetos visuales de contenido informativo, indicativo, restrictivo, preventivo, prohibitivo o de cualquier otro carácter que se colocan en la vialidad;
 
-Servicio de transporte: el que se presta para satisfacer las necesidades de movilidad de las personas y bienes;
+LVII. Servicio de transporte: el que se presta para satisfacer las necesidades de movilidad de las personas y bienes;
 
-Siniestro de tránsito: Cualquier suceso, hecho, accidente o evento en la vía pública derivado del tránsito vehicular, en el que interviene por lo menos un vehículo, a través del cual se causa la muerte, lesiones, incluidas aquellas por las que se adquiere alguna discapacidad o daños materiales, que puede prevenirse, así como sus efectos adversos atenuarse;
+LVIII. Siniestro de tránsito: Cualquier suceso, hecho, accidente o evento en la vía pública derivado del tránsito vehicular, en el que interviene por lo menos un vehículo, a través del cual se causa la muerte, lesiones, incluidas aquellas por las que se adquiere alguna discapacidad o daños materiales, que puede prevenirse, así como sus efectos adversos atenuarse;
 
-Sistemas de detección automática: Dispositivos de medición de velocidades, flujos vehiculares, de personas a través de radares de velocidad, cámaras de foto detección, así como otras tecnologías, preferentemente conectados a un centro de procesamiento y análisis;
+LIX. Sistemas de detección automática: Dispositivos de medición de velocidades, flujos vehiculares, de personas a través de radares de velocidad, cámaras de foto detección, así como otras tecnologías, preferentemente conectados a un centro de procesamiento y análisis;
 
-Sistema de Movilidad: Conjunto de elementos y recursos relacionados, cuya estructura e interacción permiten el desplazamiento de personas, bienes, así como, aquellos que se relacionen directa o indirectamente con la movilidad;
+LX. Sistema de Movilidad: Conjunto de elementos y recursos relacionados, cuya estructura e interacción permiten el desplazamiento de personas, bienes, así como, aquellos que se relacionen directa o indirectamente con la movilidad;
 
-Sistemas de retención infantil: Dispositivos de seguridad para limitar la movilidad del cuerpo para personas menores de doce años, a fin de disminuir el riesgo de lesiones en caso de colisión o desaceleración brusca del vehículo;
+LXI. Sistemas de retención infantil: Dispositivos de seguridad para limitar la movilidad del cuerpo para personas menores de doce años, a fin de disminuir el riesgo de lesiones en caso de colisión o desaceleración brusca del vehículo;
 
-Sistema Estatal: Sistema Estatal de Movilidad y Seguridad Vial;
+LXII. Sistema Estatal: Sistema Estatal de Movilidad y Seguridad Vial;
 
-Sistema Nacional: Sistema Nacional de Movilidad y Seguridad Vial;
+LXIII. Sistema Nacional: Sistema Nacional de Movilidad y Seguridad Vial;
 
-Soluciones basadas en la naturaleza: Acciones para proteger, gestionar de forma sostenible, restaurar los ecosistemas naturales o modificados, que abordan los desafíos sociales de manera efectiva y adaptativa, proporcionando simultáneamente beneficios para el bienestar humano y la biodiversidad;
+LXIV. Soluciones basadas en la naturaleza: Acciones para proteger, gestionar de forma sostenible, restaurar los ecosistemas naturales o modificados, que abordan los desafíos sociales de manera efectiva y adaptativa, proporcionando simultáneamente beneficios para el bienestar humano y la biodiversidad;
 
-Tránsito: Circulación de personas peatonas, con discapacidad o personas con movilidad limitada y en vehículos por cualquier vía pública;
+LXV. Tránsito: Circulación de personas peatonas, con discapacidad o personas con movilidad limitada y en vehículos por cualquier vía pública;
 
-UMA: Unidad de Medida y Actualización;
+LXVI. UMA: Unidad de Medida y Actualización;
 
-Vehículo: Todo medio autopropulsado que se usa para transportar personas o bienes;
+LXVII. Vehículo: Todo medio autopropulsado que se usa para transportar personas o bienes;
 
-Vehículo motorizado: Vehículo de transporte terrestre de pasajeros o de carga, que para su tracción dependen (sic) de un motor de combustión interna, eléctrica o de cualquier otra tecnología que le proporciona velocidad superior a los 25 kilómetros por hora;
+LXVIII. Vehículo motorizado: Vehículo de transporte terrestre de pasajeros o de carga, que para su tracción dependen (sic) de un motor de combustión interna, eléctrica o de cualquier otra tecnología que le proporciona velocidad superior a los 25 kilómetros por hora;
 
-Vehículo no motorizado: Aquellos que utilizan tracción humana para su desplazamiento, incluyen bicicletas y monopatines eléctricos cuyo motor genere impulso a una velocidad máxima de 25 kilómetros por hora;
+LXIX. Vehículo no motorizado: Aquellos que utilizan tracción humana para su desplazamiento, incluyen bicicletas y monopatines eléctricos cuyo motor genere impulso a una velocidad máxima de 25 kilómetros por hora;
 
-Vía: Aquella que se integra de un conjunto de elementos cuya función es permitir el tránsito de vehículos y personas peatonas, así como facilitar la comunicación entre las diferentes áreas o zonas de actividad;
+LXX. Vía: Aquella que se integra de un conjunto de elementos cuya función es permitir el tránsito de vehículos y personas peatonas, así como facilitar la comunicación entre las diferentes áreas o zonas de actividad;
 
-Vía pública: Espacio de dominio público, de uso común destinado al tránsito de personas peatonas, vehículos, a la prestación de servicios públicos, así como la instalación de infraestructura y mobiliario en beneficio de la movilidad;
+LXXI. Vía pública: Espacio de dominio público, de uso común destinado al tránsito de personas peatonas, vehículos, a la prestación de servicios públicos, así como la instalación de infraestructura y mobiliario en beneficio de la movilidad;
 
-Vía de jurisdicción estatal: Aquella vía que:
+LXXII. Vía de jurisdicción estatal: Aquella vía que:
 
-Une dos o más Municipios del Estado de Puebla;
+a) Une dos o más Municipios del Estado de Puebla;
 
-Haya sido construida en su totalidad o mayor parte por el Gobierno, o
+b) Haya sido construida en su totalidad o mayor parte por el Gobierno, o
 
-Esté concesionada por parte del Gobierno del Estado a un particular.
+c) Esté concesionada por parte del Gobierno del Estado a un particular.
 
 La Secretaría competente emitirá el listado de vías de jurisdicción estatal, el cual deberá ser actualizado anualmente y publicado en el Periódico Oficial del Estado.
 
-Vía municipal: Aquellas que no sean consideradas de jurisdicción estatal en sus respectivas demarcaciones territoriales;
+LXXIII. Vía municipal: Aquellas que no sean consideradas de jurisdicción estatal en sus respectivas demarcaciones territoriales;
 
-Vía recreativa: Vía pública con acceso temporalmente restringido a la circulación de vehículos motorizados para formar una red de vías libres y seguras, donde personas peatonas y ciclistas realicen actividad física, deporte o participen en actividades recreativas y/o culturales;
+LXXIV. Vía recreativa: Vía pública con acceso temporalmente restringido a la circulación de vehículos motorizados para formar una red de vías libres y seguras, donde personas peatonas y ciclistas realicen actividad física, deporte o participen en actividades recreativas y/o culturales;
 
-Vialidad: Conjunto integrado de vías públicas que conforma la traza urbana de una ciudad;
+LXXV. Vialidad: Conjunto integrado de vías públicas que conforma la traza urbana de una ciudad;
 
-Víctimas de siniestro de tránsito: Personas físicas que hayan sufrido algún daño físico, mental o emocional, como consecuencia de un siniestro de tránsito. Se considerarán víctimas indirectas a los familiares o aquellas personas físicas a cargo de la víctima directa o que tengan una relación inmediata con ésta;
+LXXVI. Víctimas de siniestro de tránsito: Personas físicas que hayan sufrido algún daño físico, mental o emocional, como consecuencia de un siniestro de tránsito. Se considerarán víctimas indirectas a los familiares o aquellas personas físicas a cargo de la víctima directa o que tengan una relación inmediata con ésta;
 
-Zonas de gestión de la demanda: Polígono en el que se limita el flujo de vehículos motorizados en función de sus emisiones contaminantes y/o tamaño, el uso de sistemas de control vial y regulación del tránsito; a fin de disminuir el uso, el impacto social y ambiental negativo que implica su circulación, y
+LXXVII. Zonas de gestión de la demanda: Polígono en el que se limita el flujo de vehículos motorizados en función de sus emisiones contaminantes y/o tamaño, el uso de sistemas de control vial y regulación del tránsito; a fin de disminuir el uso, el impacto social y ambiental negativo que implica su circulación, y
 
-Zona Metropolitana: Centros de Población o conurbaciones que, por su complejidad, interacciones, relevancia social y económica, conforman una unidad territorial de influencia dominante, al revestir de importancia estratégica para el desarrollo nacional.
+LXXVIII. Zona Metropolitana: Centros de Población o conurbaciones que, por su complejidad, interacciones, relevancia social y económica, conforman una unidad territorial de influencia dominante, al revestir de importancia estratégica para el desarrollo nacional.
 
 ###### Artículo 9.
 
@@ -332,17 +332,17 @@ La prioridad en la planeación, diseño e implementación de las políticas púb
 
 Las autoridades estatales y municipales en el ámbito de sus competencias deberán garantizar el derecho a la movilidad y a la seguridad vial, reconociendo el respeto a la siguiente jerarquía de la movilidad:
 
-Personas peatonas, con un enfoque equitativo y diferenciado en razón de género, personas con discapacidad, con movilidad limitada;
+I. Personas peatonas, con un enfoque equitativo y diferenciado en razón de género, personas con discapacidad, con movilidad limitada;
 
-Personas en calidad de ciclistas y usuarias de vehículos no motorizados;
+II. Personas en calidad de ciclistas y usuarias de vehículos no motorizados;
 
-Personas usuarias y prestadoras del servicio de transporte de pasajeros, con un enfoque equitativo pero diferenciado;
+III. Personas usuarias y prestadoras del servicio de transporte de pasajeros, con un enfoque equitativo pero diferenciado;
 
-Personas prestadoras de servicios de transporte, de distribución de bienes y mercancías, y
+IV. Personas prestadoras de servicios de transporte, de distribución de bienes y mercancías, y
 
 *REFORMADA, P.O. 18 DE JUNIO DE 2025*
 
-Personas usuarias de vehículos motorizados particulares, con un enfoque diferenciado atendiendo las características del vehículo y la protección que brinda a sus ocupantes.
+V. Personas usuarias de vehículos motorizados particulares, con un enfoque diferenciado atendiendo las características del vehículo y la protección que brinda a sus ocupantes.
 
 Las autoridades estatales y municipales, en el ámbito de sus competencias considerarán esta jerarquía en sus estrategias, planes, programas, proyectos, políticas fiscales, presupuestos relativos al diseño, construcción, operación, uso de la infraestructura vial, servicios de transporte, así como las normas de circulación y controles vehiculares.
 
@@ -354,35 +354,35 @@ Las autoridades estatales y municipales aplicarán medidas para controlar la red
 
 Las medidas que deriven de la presente Ley tendrán como objetivo prioritario la protección de la vida y la integridad física de las personas en sus desplazamientos, uso o disfrute en las vías públicas, por medio de un enfoque de prevención que disminuyan los factores de riesgo y eliminen la incidencia de lesiones, a través de la generación de sistemas de movilidad seguros, los cuales deben seguir los siguientes criterios:
 
-Las lesiones o la muerte de las personas usuarias de los sistemas de movilidad ocasionadas por siniestros de tránsito son prevenibles;
+I. Las lesiones o la muerte de las personas usuarias de los sistemas de movilidad ocasionadas por siniestros de tránsito son prevenibles;
 
-Los sistemas de movilidad y la infraestructura vial deben ser diseñados para tolerar el error humano sin que esto conlleve lesiones o muerte;
+II. Los sistemas de movilidad y la infraestructura vial deben ser diseñados para tolerar el error humano sin que esto conlleve lesiones o muerte;
 
-Mantener las velocidades vehiculares por debajo de los límites establecidos en la presente Ley es indispensable para reducir la gravedad de las lesiones;
+III. Mantener las velocidades vehiculares por debajo de los límites establecidos en la presente Ley es indispensable para reducir la gravedad de las lesiones;
 
-El resguardo de la integridad física de las personas es responsabilidad compartida de los encargados del diseño, la operación de calles y servicios; de los gestores del control y vigilancia vial, de los responsables del diseño, comercialización y control de vehículos y de las personas usuarias;
+IV. El resguardo de la integridad física de las personas es responsabilidad compartida de los encargados del diseño, la operación de calles y servicios; de los gestores del control y vigilancia vial, de los responsables del diseño, comercialización y control de vehículos y de las personas usuarias;
 
-Se deben reconocer y garantizar los derechos de las víctimas de siniestros de tránsito, en especial cuando se trate de víctimas que utilicen vehículos no motorizados, el derecho a la asistencia, protección, atención, verdad, justicia, reparación integral, debida diligencia y todos los demás derechos reconocidos en la Ley de Víctimas del Estado de Puebla y demás disposiciones legales aplicables;
+V. Se deben reconocer y garantizar los derechos de las víctimas de siniestros de tránsito, en especial cuando se trate de víctimas que utilicen vehículos no motorizados, el derecho a la asistencia, protección, atención, verdad, justicia, reparación integral, debida diligencia y todos los demás derechos reconocidos en la Ley de Víctimas del Estado de Puebla y demás disposiciones legales aplicables;
 
-Las decisiones deben ser tomadas con base en evidencias y conocimiento local, nacional o bien internacional, para lo cual se debe establecer sistemas de seguimiento, información, documentación y control de lo relativo a la seguridad de los sistemas de movilidad;
+VI. Las decisiones deben ser tomadas con base en evidencias y conocimiento local, nacional o bien internacional, para lo cual se debe establecer sistemas de seguimiento, información, documentación y control de lo relativo a la seguridad de los sistemas de movilidad;
 
-Son necesarias acciones de concertación entre los sectores público, privado y social con enfoque multisectorial, a través de mecanismos transparentes de participación;
+VII. Son necesarias acciones de concertación entre los sectores público, privado y social con enfoque multisectorial, a través de mecanismos transparentes de participación;
 
-Todo diseño vial debe ser modificado o adaptado, sin que se imponga una carga desproporcionada o indebida, a fin de que se garantice la seguridad y accesibilidad de las personas en situación de vulnerabilidad y de movilidad limitada, y
+VIII. Todo diseño vial debe ser modificado o adaptado, sin que se imponga una carga desproporcionada o indebida, a fin de que se garantice la seguridad y accesibilidad de las personas en situación de vulnerabilidad y de movilidad limitada, y
 
-Las soluciones, cuando se produzca un siniestro de tránsito, deben buscarse en todo el sistema, en lugar de responsabilizar a alguna de las personas usuarias de la vía pública.
+IX. Las soluciones, cuando se produzca un siniestro de tránsito, deben buscarse en todo el sistema, en lugar de responsabilizar a alguna de las personas usuarias de la vía pública.
 
 ###### Artículo 13.
 
 La presente Ley y sus Reglamentos garantizarán, al menos, lo siguiente:
 
-Que los servicios de transporte prevean vehículos y entornos con diseño universal y en su caso, con ayudas técnicas para la accesibilidad de personas con discapacidad y movilidad limitada, con las acciones afirmativas y los ajustes razonables que se requieran para ello;
+I. Que los servicios de transporte prevean vehículos y entornos con diseño universal y en su caso, con ayudas técnicas para la accesibilidad de personas con discapacidad y movilidad limitada, con las acciones afirmativas y los ajustes razonables que se requieran para ello;
 
-Que las vías y el espacio público se diseñen contemplando infraestructura que permita que las personas con discapacidad y movilidad limitada se desplacen de manera segura, tales como rutas accesibles, señales auditivas, visuales, táctiles, rampas, entre otras;
+II. Que las vías y el espacio público se diseñen contemplando infraestructura que permita que las personas con discapacidad y movilidad limitada se desplacen de manera segura, tales como rutas accesibles, señales auditivas, visuales, táctiles, rampas, entre otras;
 
-Que se contribuya a la accesibilidad de las personas con discapacidad y movilidad limitada, aportando especificaciones de diseño universal que permitan construir un entorno incluyente, y
+III. Que se contribuya a la accesibilidad de las personas con discapacidad y movilidad limitada, aportando especificaciones de diseño universal que permitan construir un entorno incluyente, y
 
-Que las modalidades de transporte en las zonas remotas y de difícil acceso contemplen las rutas y los servicios más seguros, incluyentes, accesibles y asequibles para las personas.
+IV. Que las modalidades de transporte en las zonas remotas y de difícil acceso contemplen las rutas y los servicios más seguros, incluyentes, accesibles y asequibles para las personas.
 
 ###### Artículo 14.
 
@@ -424,23 +424,23 @@ Las autoridades competentes en el ámbito de sus atribuciones deberán garantiza
 
 Para cumplir con lo anterior, las autoridades, en el ámbito de su competencia, deberán diseñar y operar el sistema de movilidad respetando los siguientes criterios:
 
-Ajustes razonables: Para garantizar la igualdad e inclusión de los grupos en situación de vulnerabilidad, las autoridades competentes vigilarán que el sistema de movilidad se modifique y adapte en la medida necesaria y adecuada, sin que se impongan cargas desproporcionadas, cuando se requiera, para asegurar que las personas gocen o ejerzan sus derechos en igualdad de condiciones, con dignidad y autonomía;
+I. Ajustes razonables: Para garantizar la igualdad e inclusión de los grupos en situación de vulnerabilidad, las autoridades competentes vigilarán que el sistema de movilidad se modifique y adapte en la medida necesaria y adecuada, sin que se impongan cargas desproporcionadas, cuando se requiera, para asegurar que las personas gocen o ejerzan sus derechos en igualdad de condiciones, con dignidad y autonomía;
 
-Diseño universal: Todos los componentes de los sistemas de movilidad deben seguir criterios de diseño que incluyan a todas las personas, independientemente de su situación o condición y equiparando oportunidades;
+II. Diseño universal: Todos los componentes de los sistemas de movilidad deben seguir criterios de diseño que incluyan a todas las personas, independientemente de su situación o condición y equiparando oportunidades;
 
-Perspectiva de género: El sistema de movilidad debe tener las condiciones adecuadas y diseñarse considerando estrategias que mejoren y faciliten el acceso e inclusión de las mujeres en un marco de seguridad y conforme a sus necesidades, con el fin de garantizar la igualdad de género;
+III. Perspectiva de género: El sistema de movilidad debe tener las condiciones adecuadas y diseñarse considerando estrategias que mejoren y faciliten el acceso e inclusión de las mujeres en un marco de seguridad y conforme a sus necesidades, con el fin de garantizar la igualdad de género;
 
-Pluriculturalidad y multilingüismo: El espacio público y el sistema de transporte deben garantizar el respeto por la pluriculturalidad y deben contemplar mecanismos que garanticen la accesibilidad de las personas indígenas, afromexicanas, con discapacidad en materia lingüística, y
+IV. Pluriculturalidad y multilingüismo: El espacio público y el sistema de transporte deben garantizar el respeto por la pluriculturalidad y deben contemplar mecanismos que garanticen la accesibilidad de las personas indígenas, afromexicanas, con discapacidad en materia lingüística, y
 
-Prioridad en el uso de la vía: El sistema de movilidad debe garantizar el uso equitativo del espacio público por parte de todas las personas usuarias, de acuerdo con la jerarquía de la movilidad y las necesidades territoriales de los centros de población.
+V. Prioridad en el uso de la vía: El sistema de movilidad debe garantizar el uso equitativo del espacio público por parte de todas las personas usuarias, de acuerdo con la jerarquía de la movilidad y las necesidades territoriales de los centros de población.
 
 ###### Artículo 22.
 
 Las autoridades estatales y municipales deberán fomentar, así como garantizar la participación de las mujeres, niñas y adolescentes, desde una perspectiva de género, en la planeación y diseño de los sistemas de movilidad, reconociendo su interseccionalidad, a través de las siguientes acciones:
 
-Facilitar la información disponible y los diagnósticos que promuevan la implementación de acciones afirmativas, con perspectiva de género que mejoren y hagan segura, incluyente y eficiente la experiencia de la movilidad de las mujeres, niñas y adolescentes, y
+I. Facilitar la información disponible y los diagnósticos que promuevan la implementación de acciones afirmativas, con perspectiva de género que mejoren y hagan segura, incluyente y eficiente la experiencia de la movilidad de las mujeres, niñas y adolescentes, y
 
-Incluir en la planeación de la movilidad y seguridad vial, acciones afirmativas, con perspectiva de género para prevenir y erradicar las violencias de género; incluyendo la capacitación en la materia, sensibilización de género de las personas responsables de diseñar, operar y evaluar los sistemas de movilidad.
+II. Incluir en la planeación de la movilidad y seguridad vial, acciones afirmativas, con perspectiva de género para prevenir y erradicar las violencias de género; incluyendo la capacitación en la materia, sensibilización de género de las personas responsables de diseñar, operar y evaluar los sistemas de movilidad.
 
 #### Capítulo III · DE LAS PERSONAS USUARIAS DE LA VÍA PÚBLICA
 
@@ -450,19 +450,19 @@ Incluir en la planeación de la movilidad y seguridad vial, acciones afirmativas
 
 Las personas usuarias de las vías públicas en el Estado deberán observar lo siguiente:
 
-Hacer uso de las vías en los términos de la presente Ley, sus reglamentos y demás disposiciones aplicables;
+I. Hacer uso de las vías en los términos de la presente Ley, sus reglamentos y demás disposiciones aplicables;
 
-Derecho a convenir en caso de siniestro de tránsito, en los casos permitidos por la Ley;
+II. Derecho a convenir en caso de siniestro de tránsito, en los casos permitidos por la Ley;
 
 *REFORMADA, P.O. 28 DE FEBRERO DE 2025*
 
-Atender las indicaciones de las y los Agentes de Proximidad Vial encargadas de la seguridad vial en el Estado de Puebla, promotores voluntarios de seguridad vial y la señalización vial;
+III. Atender las indicaciones de las y los Agentes de Proximidad Vial encargadas de la seguridad vial en el Estado de Puebla, promotores voluntarios de seguridad vial y la señalización vial;
 
-Abstenerse de colocar obstáculos que impidan el tránsito peatonal, el desplazamiento o acceso de personas con discapacidad o que imposibilite el estacionamiento o circulación de vehículos en la vía pública;
+IV. Abstenerse de colocar obstáculos que impidan el tránsito peatonal, el desplazamiento o acceso de personas con discapacidad o que imposibilite el estacionamiento o circulación de vehículos en la vía pública;
 
-Denunciar ante la autoridad competente alguna irregularidad alusiva al uso de la vialidad, y
+V. Denunciar ante la autoridad competente alguna irregularidad alusiva al uso de la vialidad, y
 
-Abstenerse de entorpecer la marcha de columnas militares, escolares, cívicas y otro tipo de eventos similares.
+VI. Abstenerse de entorpecer la marcha de columnas militares, escolares, cívicas y otro tipo de eventos similares.
 
 ##### Sección SEGUNDA · DE LAS PERSONAS PEATONAS
 
@@ -470,17 +470,17 @@ Abstenerse de entorpecer la marcha de columnas militares, escolares, cívicas y 
 
 Las personas peatonas tienen los siguientes derechos:
 
-Transitar en una movilidad efectiva, así como en zonas seguras designadas para la misma; y a la disposición de áreas de aparcamiento que no afecten su fluidez;
+I. Transitar en una movilidad efectiva, así como en zonas seguras designadas para la misma; y a la disposición de áreas de aparcamiento que no afecten su fluidez;
 
-Preferencia de paso en el cruce de vías públicas de acuerdo con el diseño y funcionalidad de éstas de conformidad con la jerarquía de la movilidad;
+II. Preferencia de paso en el cruce de vías públicas de acuerdo con el diseño y funcionalidad de éstas de conformidad con la jerarquía de la movilidad;
 
-Transitar por las banquetas de las vías públicas;
+III. Transitar por las banquetas de las vías públicas;
 
-Cruzar las vías por las esquinas, zonas marcadas y pasos peatonales para tal efecto, salvo lo dispuesto en el artículo 124 fracción II de la presente Ley;
+IV. Cruzar las vías por las esquinas, zonas marcadas y pasos peatonales para tal efecto, salvo lo dispuesto en el artículo 124 fracción II de la presente Ley;
 
-Atender los semáforos, dispositivos tecnológicos y las señales utilizadas para regular el tránsito vehicular, salvo lo dispuesto en el artículo 124 de la presente Ley, y
+V. Atender los semáforos, dispositivos tecnológicos y las señales utilizadas para regular el tránsito vehicular, salvo lo dispuesto en el artículo 124 de la presente Ley, y
 
-Gozar de infraestructura vial segura, de calidad y accesible.
+VI. Gozar de infraestructura vial segura, de calidad y accesible.
 
 Adicionalmente a los derechos que corresponden a las personas peatonas en general, las personas con discapacidad tendrán preferencia de paso en todos los cruceros o zonas de paso peatonal; asimismo se les deberá brindar las facilidades necesarias para que puedan abordar las unidades de transporte público.
 
@@ -490,37 +490,37 @@ Adicionalmente a los derechos que corresponden a las personas peatonas en genera
 
 Las personas ciclistas tienen los siguientes derechos:
 
-Contar con una movilidad segura y preferencial en términos de la jerarquía de movilidad prevista en la presente Ley;
+I. Contar con una movilidad segura y preferencial en términos de la jerarquía de movilidad prevista en la presente Ley;
 
-Contar con áreas de estacionamiento seguro en vía pública, así como en inmuebles públicos y privados;
+II. Contar con áreas de estacionamiento seguro en vía pública, así como en inmuebles públicos y privados;
 
-Preferencia sobre el tránsito vehicular que de manera enunciativa más no limitativa será en los siguientes supuestos:
+III. Preferencia sobre el tránsito vehicular que de manera enunciativa más no limitativa será en los siguientes supuestos:
 
-Habiéndoles correspondido el paso de acuerdo con el ciclo del semáforo no alcancen a cruzar la vía;
+a) Habiéndoles correspondido el paso de acuerdo con el ciclo del semáforo no alcancen a cruzar la vía;
 
-Se encuentren cruzando una vía en la que los vehículos deban dar vuelta a la derecha para entrar a otra vía;
+b) Se encuentren cruzando una vía en la que los vehículos deban dar vuelta a la derecha para entrar a otra vía;
 
-Los vehículos deban circular o cruzar una ciclovía y en ésta haya ciclistas circulando, y
+c) Los vehículos deban circular o cruzar una ciclovía y en ésta haya ciclistas circulando, y
 
-Las demás que se determinen en la normatividad aplicable.
+d) Las demás que se determinen en la normatividad aplicable.
 
-Circular con precaución y utilizar preferentemente los espacios designados para tal efecto, atender las indicaciones de la autoridad correspondiente, así como los señalamientos y dispositivos que regulen la circulación vial compartida o la exclusiva; así como respetar los espacios de circulación o accesibilidad peatonal y dar preferencia a las personas con discapacidad y al peatón;
+IV. Circular con precaución y utilizar preferentemente los espacios designados para tal efecto, atender las indicaciones de la autoridad correspondiente, así como los señalamientos y dispositivos que regulen la circulación vial compartida o la exclusiva; así como respetar los espacios de circulación o accesibilidad peatonal y dar preferencia a las personas con discapacidad y al peatón;
 
-Circular de modo de evitar los carriles centrales de las vías de acceso vehicular controlado;
+V. Circular de modo de evitar los carriles centrales de las vías de acceso vehicular controlado;
 
-Transitar en el sentido de la circulación vehicular y utilizar preferentemente el carril de extrema derecha de circulación;
+VI. Transitar en el sentido de la circulación vehicular y utilizar preferentemente el carril de extrema derecha de circulación;
 
-Rebasar por el carril izquierdo siempre y cuando el tránsito esté detenido, circular entre carriles, pudiendo colocarse en un lugar visible para poder reiniciar su marcha;
+VII. Rebasar por el carril izquierdo siempre y cuando el tránsito esté detenido, circular entre carriles, pudiendo colocarse en un lugar visible para poder reiniciar su marcha;
 
-Contar con aditamentos luminosos o bandas fluorescentes en su persona que les permitan ser visibles para los otros usuarios de la vía, cuando circulen en horario nocturno o existan condiciones meteorológicas o ambientales que disminuyan sensiblemente la visibilidad;
+VIII. Contar con aditamentos luminosos o bandas fluorescentes en su persona que les permitan ser visibles para los otros usuarios de la vía, cuando circulen en horario nocturno o existan condiciones meteorológicas o ambientales que disminuyan sensiblemente la visibilidad;
 
-Indicar la dirección de su giro o cambio de carril, mediante señales con el brazo y la mano;
+IX. Indicar la dirección de su giro o cambio de carril, mediante señales con el brazo y la mano;
 
-Conducir con responsabilidad absteniéndose de hacerlo bajo los efectos del alcohol, enervantes, estupefacientes, psicoactivos o cualquier otro que produzca efectos similares;
+X. Conducir con responsabilidad absteniéndose de hacerlo bajo los efectos del alcohol, enervantes, estupefacientes, psicoactivos o cualquier otro que produzca efectos similares;
 
-Gozar de las distancias adecuadas entre vehículos procurando no sujetarse a otros vehículos en movimiento, y
+XI. Gozar de las distancias adecuadas entre vehículos procurando no sujetarse a otros vehículos en movimiento, y
 
-Cruzar en cuya intersección la luz del semáforo se encuentre en rojo o en la que exista un señalamiento restrictivo de “alto” o “ceda el paso” independientemente del sentido de la vía, pero siempre y cuando disminuyan su velocidad, volteen a ambos lados y se aseguren que no existen peatones o vehículos aproximándose a la intersección. En caso de que existan peatones o vehículos aproximándose, o no existan las condiciones de visibilidad que les permita cerciorarse de que es seguro continuar su camino, los ciclistas deberán hacer alto total, dar el paso o verificar que no se aproxima ningún otro usuario de la vía y continuar con la debida precaución.
+XII. Cruzar en cuya intersección la luz del semáforo se encuentre en rojo o en la que exista un señalamiento restrictivo de “alto” o “ceda el paso” independientemente del sentido de la vía, pero siempre y cuando disminuyan su velocidad, volteen a ambos lados y se aseguren que no existen peatones o vehículos aproximándose a la intersección. En caso de que existan peatones o vehículos aproximándose, o no existan las condiciones de visibilidad que les permita cerciorarse de que es seguro continuar su camino, los ciclistas deberán hacer alto total, dar el paso o verificar que no se aproxima ningún otro usuario de la vía y continuar con la debida precaución.
 
 ##### Sección CUARTA · DE LAS PERSONAS CONDUCTORAS
 
@@ -528,85 +528,85 @@ Cruzar en cuya intersección la luz del semáforo se encuentre en rojo o en la q
 
 Las personas que conducen vehículos motorizados no podrán:
 
-Circular sobre banquetas, camellones, andadores, ciclovías y demás vía pública destinada para personas peatonas y ciclistas;
+I. Circular sobre banquetas, camellones, andadores, ciclovías y demás vía pública destinada para personas peatonas y ciclistas;
 
-Circular en sentido contrario y en carriles de uso exclusivo en términos de la presente Ley y su Reglamento;
+II. Circular en sentido contrario y en carriles de uso exclusivo en términos de la presente Ley y su Reglamento;
 
-Invadir los pasos peatonales señalizados para cruces de las vías públicas, así como respetar en las intersecciones de las mismas, un espacio mínimo para el cruce de las personas;
+III. Invadir los pasos peatonales señalizados para cruces de las vías públicas, así como respetar en las intersecciones de las mismas, un espacio mínimo para el cruce de las personas;
 
-Circular en reversa más de diez metros, salvo que no sea posible circular hacia adelante;
+IV. Circular en reversa más de diez metros, salvo que no sea posible circular hacia adelante;
 
-Circular en reversa en intersecciones, accesos controlados y curvas;
+V. Circular en reversa en intersecciones, accesos controlados y curvas;
 
-Circular por el carril izquierdo impidiendo que los vehículos puedan rebasar;
+VI. Circular por el carril izquierdo impidiendo que los vehículos puedan rebasar;
 
-Rebasar por el carril de tránsito opuesto en los siguientes casos:
+VII. Rebasar por el carril de tránsito opuesto en los siguientes casos:
 
-Que sea posible rebasarlo en el mismo sentido de su circulación;
+a) Que sea posible rebasarlo en el mismo sentido de su circulación;
 
-Que el carril de circulación contrario no ofrezca una clara visibilidad;
+b) Que el carril de circulación contrario no ofrezca una clara visibilidad;
 
-Que la vía no esté libre de tránsito en una distancia suficiente para permitir efectuar la maniobra sin riesgo;
+c) Que la vía no esté libre de tránsito en una distancia suficiente para permitir efectuar la maniobra sin riesgo;
 
-Que se acerque a la cima de una pendiente o se aproxime una curva, y
+d) Que se acerque a la cima de una pendiente o se aproxime una curva, y
 
-Que se encuentre a treinta metros o menos de distancia de un crucero o de un paso de ferrocarril;
+e) Que se encuentre a treinta metros o menos de distancia de un crucero o de un paso de ferrocarril;
 
-Rebasar por la derecha a otro vehículo que transite en el mismo sentido, a excepción de que el vehículo al cual pretenda rebasar disminuya su velocidad para dar vuelta a la izquierda;
+VIII. Rebasar por la derecha a otro vehículo que transite en el mismo sentido, a excepción de que el vehículo al cual pretenda rebasar disminuya su velocidad para dar vuelta a la izquierda;
 
-Dar vuelta en "U" en lugares con señal prohibitiva;
+IX. Dar vuelta en "U" en lugares con señal prohibitiva;
 
-Realizar maniobras de ascenso o descenso de personas en carriles centrales de las vías; tratándose de conductores de servicio público se prohíbe el ascenso y descenso en lugares no determinados como paradas autorizadas;
+X. Realizar maniobras de ascenso o descenso de personas en carriles centrales de las vías; tratándose de conductores de servicio público se prohíbe el ascenso y descenso en lugares no determinados como paradas autorizadas;
 
-Transportar un mayor número de pasajeros para el cual se diseñó el vehículo;
+XI. Transportar un mayor número de pasajeros para el cual se diseñó el vehículo;
 
-Transportar menores de doce años en los asientos delanteros o sin los sistemas de retención infantil o asientos de seguridad que cumplan con los requisitos establecidos en la Norma Oficial Mexicana aplicable;
+XII. Transportar menores de doce años en los asientos delanteros o sin los sistemas de retención infantil o asientos de seguridad que cumplan con los requisitos establecidos en la Norma Oficial Mexicana aplicable;
 
-Transportar personas en la parte exterior de la carrocería o en lugares no especificados para ello. Excepto si se trata de vehículos de emergencia o cuando la finalidad del transporte requiera de ello, en número y en condiciones tales que garanticen su integridad física;
+XIII. Transportar personas en la parte exterior de la carrocería o en lugares no especificados para ello. Excepto si se trata de vehículos de emergencia o cuando la finalidad del transporte requiera de ello, en número y en condiciones tales que garanticen su integridad física;
 
-Transportar bicicletas, motocicletas o similares en el exterior del vehículo, sin los dispositivos de seguridad necesarios;
+XIV. Transportar bicicletas, motocicletas o similares en el exterior del vehículo, sin los dispositivos de seguridad necesarios;
 
-Circular con el parabrisas roto o estrellado, en caso de que distorsione la visibilidad al interior o exterior del vehículo;
+XV. Circular con el parabrisas roto o estrellado, en caso de que distorsione la visibilidad al interior o exterior del vehículo;
 
-Permitir que los pasajeros dejen abiertas las puertas del vehículo por el lado de la circulación o abrirlas sin cerciorarse de que no existe peligro para otros usuarios de la vía. Los conductores sólo podrán abrir la que les corresponde con la debida precaución, sin entorpecer la circulación y por el tiempo estrictamente necesario para su ascenso o descenso;
+XVI. Permitir que los pasajeros dejen abiertas las puertas del vehículo por el lado de la circulación o abrirlas sin cerciorarse de que no existe peligro para otros usuarios de la vía. Los conductores sólo podrán abrir la que les corresponde con la debida precaución, sin entorpecer la circulación y por el tiempo estrictamente necesario para su ascenso o descenso;
 
-Entorpecer la marcha de columnas militares, escolares, desfiles cívicos y otro tipo de eventos similares;
+XVII. Entorpecer la marcha de columnas militares, escolares, desfiles cívicos y otro tipo de eventos similares;
 
-Producir ruido excesivo o molesto con el estéreo, radio, el claxon, el motor, escape del vehículo o aparatos resonantes, que rebasen los límites de decibeles permitidos;
+XVIII. Producir ruido excesivo o molesto con el estéreo, radio, el claxon, el motor, escape del vehículo o aparatos resonantes, que rebasen los límites de decibeles permitidos;
 
-Instalar o utilizar antirradares o detector de radares en los vehículos;
+XIX. Instalar o utilizar antirradares o detector de radares en los vehículos;
 
-Tirar basura o cualquier otro material que pueda dañar a las personas o vehículos que hacen uso de la vía pública;
+XX. Tirar basura o cualquier otro material que pueda dañar a las personas o vehículos que hacen uso de la vía pública;
 
-Permitir intromisiones sobre el control de la dirección llevando entre las manos alguna persona, objeto o animal;
+XXI. Permitir intromisiones sobre el control de la dirección llevando entre las manos alguna persona, objeto o animal;
 
-Transportar animales, bultos, paquetes y otros objetos en los lugares destinados para los pasajeros, cuando por su condición y volumen impidan la visibilidad del conductor o afecten la seguridad de los pasajeros;
+XXII. Transportar animales, bultos, paquetes y otros objetos en los lugares destinados para los pasajeros, cuando por su condición y volumen impidan la visibilidad del conductor o afecten la seguridad de los pasajeros;
 
-Tener abierto el escape y utilizar el freno de motor en las vías de la ciudad, así como en las entradas y salidas de la misma;
+XXIII. Tener abierto el escape y utilizar el freno de motor en las vías de la ciudad, así como en las entradas y salidas de la misma;
 
-Avanzar sobre una intersección cuando adelante no haya espacio suficiente para que el vehículo no interfiera la circulación, aunque el semáforo lo permita;
+XXIV. Avanzar sobre una intersección cuando adelante no haya espacio suficiente para que el vehículo no interfiera la circulación, aunque el semáforo lo permita;
 
-Circular por la vía pública maquinaria pesada u objetos sin ruedas de cualquier género que puedan dañar el piso, suelo o pavimento;
+XXV. Circular por la vía pública maquinaria pesada u objetos sin ruedas de cualquier género que puedan dañar el piso, suelo o pavimento;
 
-Invadir las zonas delimitadas por líneas paralelas o diagonales que separan o canalizan el flujo vehicular en los carriles de circulación;
+XXVI. Invadir las zonas delimitadas por líneas paralelas o diagonales que separan o canalizan el flujo vehicular en los carriles de circulación;
 
-Agredir verbal o físicamente a las autoridades competentes en la materia, en el desempeño de sus funciones, así como a las personas peatonas y otros conductores;
+XXVII. Agredir verbal o físicamente a las autoridades competentes en la materia, en el desempeño de sus funciones, así como a las personas peatonas y otros conductores;
 
-Igualar o seguir en velocidad a un vehículo destinado a la prestación de servicios de emergencia, cuando lleve la torreta encendida y la sirena abierta;
+XXVIII. Igualar o seguir en velocidad a un vehículo destinado a la prestación de servicios de emergencia, cuando lleve la torreta encendida y la sirena abierta;
 
-Circular sobre los corredores de transporte público de pasajeros o de uso exclusivo del sistema de transporte público;
+XXIX. Circular sobre los corredores de transporte público de pasajeros o de uso exclusivo del sistema de transporte público;
 
 *REFORMADA, P.O. 18 DE JUNIO DE 2025*
 
-Circular sin licencia de conducir, o sin placas, o sin seguro de responsabilidad civil por daños a terceros, o sin tarjeta de circulación, o sin calcomanías, hologramas o distintivos, según corresponda, autorizados por la autoridad competente, o con placas, tarjeta de circulación, calcomanías y hologramas que correspondan a otros vehículos, o con placas alteradas u ocultas total o parcialmente;
+XXX. Circular sin licencia de conducir, o sin placas, o sin seguro de responsabilidad civil por daños a terceros, o sin tarjeta de circulación, o sin calcomanías, hologramas o distintivos, según corresponda, autorizados por la autoridad competente, o con placas, tarjeta de circulación, calcomanías y hologramas que correspondan a otros vehículos, o con placas alteradas u ocultas total o parcialmente;
 
-Hacer uso del perifoneo y propaganda sin la autorización correspondiente;
+XXXI. Hacer uso del perifoneo y propaganda sin la autorización correspondiente;
 
-Entablar cualquier tipo de competencia de velocidad;
+XXXII. Entablar cualquier tipo de competencia de velocidad;
 
-Exceder los límites de velocidad, y
+XXXIII. Exceder los límites de velocidad, y
 
-Las demás que determine la presente Ley, el o los Reglamentos de la presente Ley y los demás ordenamientos aplicables.
+XXXIV. Las demás que determine la presente Ley, el o los Reglamentos de la presente Ley y los demás ordenamientos aplicables.
 
 ### Título SEGUNDO · AUTORIDADES COMPETENTES
 
@@ -620,147 +620,147 @@ El Estado y los Ayuntamientos serán responsables, en el ámbito de sus competen
 
 Son autoridades en materia de movilidad y seguridad vial:
 
-La persona Titular del Ejecutivo del Estado;
+I. La persona Titular del Ejecutivo del Estado;
 
-La Secretaría de Planeación y Finanzas;
+II. La Secretaría de Planeación y Finanzas;
 
-La Secretaría de Infraestructura;
+III. La Secretaría de Infraestructura;
 
-La Secretaría de Movilidad y Transporte;
+IV. La Secretaría de Movilidad y Transporte;
 
-(DEROGADA, P.O. 28 DE FEBRERO DE 2025)
+VI. (DEROGADA, P.O. 28 DE FEBRERO DE 2025)
 
-La Secretaría de Seguridad y su Dirección de Operaciones Policiales;
+VI. La Secretaría de Seguridad y su Dirección de Operaciones Policiales;
 
-La Secretaría de Medio Ambiente, Desarrollo Sustentable y Ordenamiento Territorial;
+VII. La Secretaría de Medio Ambiente, Desarrollo Sustentable y Ordenamiento Territorial;
 
-Los Ayuntamientos, y
+VIII. Los Ayuntamientos, y
 
-Las demás autoridades que se señalen en esta Ley y disposiciones aplicables.
+IX. Las demás autoridades que se señalen en esta Ley y disposiciones aplicables.
 
 ###### Artículo 29.
 
 Corresponde a la Persona Titular del Poder Ejecutivo del Estado el ejercicio de las siguientes atribuciones:
 
-Expedir, por conducto de la Secretaría correspondiente, las disposiciones en materia de movilidad y seguridad vial relativas a las características para la movilidad segura dentro de la infraestructura vial;
+I. Expedir, por conducto de la Secretaría correspondiente, las disposiciones en materia de movilidad y seguridad vial relativas a las características para la movilidad segura dentro de la infraestructura vial;
 
-Suscribir acuerdos y convenios, con autoridades federales y municipales, para la realización de acciones en las materias objeto de esta Ley;
+II. Suscribir acuerdos y convenios, con autoridades federales y municipales, para la realización de acciones en las materias objeto de esta Ley;
 
-Proponer las partidas necesarias en el Presupuesto de Egresos del Estado para el cumplimiento del objeto previsto en la presente Ley;
+III. Proponer las partidas necesarias en el Presupuesto de Egresos del Estado para el cumplimiento del objeto previsto en la presente Ley;
 
-Fomentar la participación del sector social en la materia;
+IV. Fomentar la participación del sector social en la materia;
 
-Designar a la persona servidora pública que representará al Estado de Puebla en el Sistema Nacional y a la persona que participará como su suplente en el Sistema Estatal de Movilidad y Seguridad Vial, conforme a lo establecido en el artículo 44 fracción I;
+V. Designar a la persona servidora pública que representará al Estado de Puebla en el Sistema Nacional y a la persona que participará como su suplente en el Sistema Estatal de Movilidad y Seguridad Vial, conforme a lo establecido en el artículo 44 fracción I;
 
-Participar en la planeación, diseño, instrumentación e implementación de la Estrategia Nacional de Movilidad y Seguridad Vial y de la Política y Programa Estatal de Movilidad, Transporte y Seguridad Vial, y
+VI. Participar en la planeación, diseño, instrumentación e implementación de la Estrategia Nacional de Movilidad y Seguridad Vial y de la Política y Programa Estatal de Movilidad, Transporte y Seguridad Vial, y
 
-Las demás que le confieran la Constitución Política de los Estados Unidos Mexicanos, la particular del Estado, esta Ley y otras disposiciones jurídicas aplicables.
+VII. Las demás que le confieran la Constitución Política de los Estados Unidos Mexicanos, la particular del Estado, esta Ley y otras disposiciones jurídicas aplicables.
 
 ###### Artículo 30.
 
 Corresponde a la Secretaría el ejercicio de las siguientes atribuciones:
 
-Dictar y aplicar las medidas necesarias para el cumplimiento de esta Ley;
+I. Dictar y aplicar las medidas necesarias para el cumplimiento de esta Ley;
 
-Vigilar, en el ámbito de su competencia, el cumplimiento de las Normas Oficiales Mexicanas expedidas por la Federación, en materia de movilidad y seguridad vial;
+II. Vigilar, en el ámbito de su competencia, el cumplimiento de las Normas Oficiales Mexicanas expedidas por la Federación, en materia de movilidad y seguridad vial;
 
-Gestionar y celebrar convenios de coordinación con autoridades a nivel Federal, Estatal o Municipal para la implementación de acciones que garanticen el derecho a la movilidad de las personas en el ámbito estatal;
+III. Gestionar y celebrar convenios de coordinación con autoridades a nivel Federal, Estatal o Municipal para la implementación de acciones que garanticen el derecho a la movilidad de las personas en el ámbito estatal;
 
-Formular y conducir la política estatal en materia de movilidad y seguridad vial en concordancia con lo previsto en esta Ley, en el Plan Estatal de Desarrollo y conforme a las políticas en materia de planeación, desarrollo y ordenamiento territorial que se emitan en el ámbito estatal;
+IV. Formular y conducir la política estatal en materia de movilidad y seguridad vial en concordancia con lo previsto en esta Ley, en el Plan Estatal de Desarrollo y conforme a las políticas en materia de planeación, desarrollo y ordenamiento territorial que se emitan en el ámbito estatal;
 
-Instrumentar la utilización de elementos aportados por la ciencia y la tecnología, para la implementación y uso de nuevos sistemas que permitan:
+V. Instrumentar la utilización de elementos aportados por la ciencia y la tecnología, para la implementación y uso de nuevos sistemas que permitan:
 
-La determinación de infracciones y aplicación de sanciones, y
+a) La determinación de infracciones y aplicación de sanciones, y
 
-Mejorar las condiciones de accesibilidad para las personas con discapacidad y con movilidad limitada.
+b) Mejorar las condiciones de accesibilidad para las personas con discapacidad y con movilidad limitada.
 
-Proponer a la persona Titular del Poder Ejecutivo del Estado, iniciativas en materia de movilidad y seguridad vial;
+VI. Proponer a la persona Titular del Poder Ejecutivo del Estado, iniciativas en materia de movilidad y seguridad vial;
 
-Formular y proponer a la persona Titular del Poder Ejecutivo del Estado, las políticas en materia de movilidad y seguridad vial, así como implementar, vigilar y evaluar su aplicación;
+VII. Formular y proponer a la persona Titular del Poder Ejecutivo del Estado, las políticas en materia de movilidad y seguridad vial, así como implementar, vigilar y evaluar su aplicación;
 
-Remitir en el marco de los convenios de coordinación respectivos, celebrados con autoridades a nivel Federal, Entidades Federativas y Ayuntamientos, la información generada en materia de movilidad y seguridad vial, para el seguimiento, evaluación y control de la política, planes, programas y proyectos en la materia;
+VIII. Remitir en el marco de los convenios de coordinación respectivos, celebrados con autoridades a nivel Federal, Entidades Federativas y Ayuntamientos, la información generada en materia de movilidad y seguridad vial, para el seguimiento, evaluación y control de la política, planes, programas y proyectos en la materia;
 
-Brindar opinión respecto a la congruencia de los programas municipales de movilidad con relación al Programa Estatal de Movilidad, Transporte y Seguridad Vial, cuando así lo solicite el Ayuntamiento de un Municipio;
+IX. Brindar opinión respecto a la congruencia de los programas municipales de movilidad con relación al Programa Estatal de Movilidad, Transporte y Seguridad Vial, cuando así lo solicite el Ayuntamiento de un Municipio;
 
-Coordinar comisiones de trabajo con los diferentes sectores, con el objeto de proponer acciones, programas o proyectos relacionados con la competencia de la Secretaría;
+X. Coordinar comisiones de trabajo con los diferentes sectores, con el objeto de proponer acciones, programas o proyectos relacionados con la competencia de la Secretaría;
 
-Fomentar el uso del transporte no motorizado y los desplazamientos a pie, así como mecanismos que garanticen la accesibilidad de las personas con discapacidad o movilidad limitada;
+XI. Fomentar el uso del transporte no motorizado y los desplazamientos a pie, así como mecanismos que garanticen la accesibilidad de las personas con discapacidad o movilidad limitada;
 
-Gestionar y celebrar de manera individual o conjunta con las autoridades de los tres órdenes de gobierno, convenios de colaboración, documentos previos a los contratos y demás instrumentos jurídicos con Dependencias y Entidades de la Administración Pública, en el ámbito federal, estatal y municipal, así como con instituciones del sector público, privado y social, para el cumplimiento de esta Ley;
+XII. Gestionar y celebrar de manera individual o conjunta con las autoridades de los tres órdenes de gobierno, convenios de colaboración, documentos previos a los contratos y demás instrumentos jurídicos con Dependencias y Entidades de la Administración Pública, en el ámbito federal, estatal y municipal, así como con instituciones del sector público, privado y social, para el cumplimiento de esta Ley;
 
-Coadyuvar con las autoridades competentes, en la promoción de cursos de capacitación para las personas que atiendan a víctimas de siniestros de tránsito;
+XIII. Coadyuvar con las autoridades competentes, en la promoción de cursos de capacitación para las personas que atiendan a víctimas de siniestros de tránsito;
 
-Promover la realización de los estudios necesarios para la creación, redistribución, modificación y adecuación de las vías, en coordinación con las autoridades federales, estatales y municipales, de acuerdo con las necesidades, así como las condiciones impuestas por el Programa Estatal de Movilidad, Transporte y Seguridad Vial, dando prioridad en todo momento al tránsito peatonal, ciclista y del servicio de transporte;
+XIV. Promover la realización de los estudios necesarios para la creación, redistribución, modificación y adecuación de las vías, en coordinación con las autoridades federales, estatales y municipales, de acuerdo con las necesidades, así como las condiciones impuestas por el Programa Estatal de Movilidad, Transporte y Seguridad Vial, dando prioridad en todo momento al tránsito peatonal, ciclista y del servicio de transporte;
 
-Fomentar que las vías de los nuevos desarrollos urbanos cuenten con accesibilidad peatonal, para las personas con discapacidad o movilidad limitada, ciclistas, además de estacionamientos para bicicletas, basadas en los estudios y planes de movilidad correspondientes que para tal efecto se realicen;
+XV. Fomentar que las vías de los nuevos desarrollos urbanos cuenten con accesibilidad peatonal, para las personas con discapacidad o movilidad limitada, ciclistas, además de estacionamientos para bicicletas, basadas en los estudios y planes de movilidad correspondientes que para tal efecto se realicen;
 
-Promover y proteger la libre concurrencia y competencia, de conformidad con la normatividad aplicable;
+XVI. Promover y proteger la libre concurrencia y competencia, de conformidad con la normatividad aplicable;
 
-Utilizar cualquier instrumento tecnológico que sea necesario para verificar el cumplimiento de las disposiciones de la presente Ley, así como las conductas contrarias a la misma;
+XVII. Utilizar cualquier instrumento tecnológico que sea necesario para verificar el cumplimiento de las disposiciones de la presente Ley, así como las conductas contrarias a la misma;
 
-Tramitar y resolver los recursos administrativos que le competan;
+XVIII. Tramitar y resolver los recursos administrativos que le competan;
 
-Instrumentar en coordinación con otras autoridades competentes, programas y campañas de educación, encaminados a la prevención de siniestros de tránsito, la sana convivencia vial, a través de la formación de una conciencia social de los problemas peatonales y viales, así como la promoción de la cultura de la movilidad en la población;
+XIX. Instrumentar en coordinación con otras autoridades competentes, programas y campañas de educación, encaminados a la prevención de siniestros de tránsito, la sana convivencia vial, a través de la formación de una conciencia social de los problemas peatonales y viales, así como la promoción de la cultura de la movilidad en la población;
 
-Incentivar la formación de especialistas, para la investigación y el desarrollo tecnológico en materia de movilidad;
+XX. Incentivar la formación de especialistas, para la investigación y el desarrollo tecnológico en materia de movilidad;
 
-Formular recomendaciones públicas no vinculatorias y proponer estrategias a los entes públicos y privados respecto al incumplimiento de las obligaciones contempladas en la presente Ley;
+XXI. Formular recomendaciones públicas no vinculatorias y proponer estrategias a los entes públicos y privados respecto al incumplimiento de las obligaciones contempladas en la presente Ley;
 
-Ejecutar los acuerdos emitidos por la persona Titular del Ejecutivo del Estado en todo lo que se refiere a la materia objeto de esta Ley y sus Reglamentos;
+XXII. Ejecutar los acuerdos emitidos por la persona Titular del Ejecutivo del Estado en todo lo que se refiere a la materia objeto de esta Ley y sus Reglamentos;
 
-Crear el Observatorio Estatal de Movilidad y Seguridad Vial;
+XXIII. Crear el Observatorio Estatal de Movilidad y Seguridad Vial;
 
-Emitir la Evaluación de Factibilidad en Materia de Movilidad al que se refiere el artículo 95 de la presente Ley;
+XXIV. Emitir la Evaluación de Factibilidad en Materia de Movilidad al que se refiere el artículo 95 de la presente Ley;
 
-Emitir el Estudio de Impacto de Movilidad, en el ámbito de su competencia, al que se refiere el artículo 114 de la presente Ley;
+XXV. Emitir el Estudio de Impacto de Movilidad, en el ámbito de su competencia, al que se refiere el artículo 114 de la presente Ley;
 
-Brindar asesoría técnica a las autoridades municipales que lo soliciten, en la elaboración e implementación de programas de movilidad y seguridad vial, así como en el diseño e instrumentación de programas para habilitar espacios para el desplazamiento peatonal, la construcción y mantenimiento de infraestructura ciclista, y
+XXVI. Brindar asesoría técnica a las autoridades municipales que lo soliciten, en la elaboración e implementación de programas de movilidad y seguridad vial, así como en el diseño e instrumentación de programas para habilitar espacios para el desplazamiento peatonal, la construcción y mantenimiento de infraestructura ciclista, y
 
-Las demás que les otorguen la presente Ley y sus Reglamentos, así como las y (sic) demás disposiciones administrativas aplicables.
+XXVII. Las demás que les otorguen la presente Ley y sus Reglamentos, así como las y (sic) demás disposiciones administrativas aplicables.
 
 ###### Artículo 31.
 
 Corresponde a la Secretaría de Infraestructura el ejercicio de las siguientes atribuciones:
 
-Diseñar, construir y rehabilitar las vías de jurisdicción estatal, así como las que deriven de los convenios de coordinación con las autoridades federales, estatales o municipales que al efecto se celebren;
+I. Diseñar, construir y rehabilitar las vías de jurisdicción estatal, así como las que deriven de los convenios de coordinación con las autoridades federales, estatales o municipales que al efecto se celebren;
 
-Garantizar que las vías públicas de su jurisdicción proporcionen un nivel de servicio adecuado para todas las personas, atendiendo la jerarquía de la movilidad prevista en la presente Ley;
+II. Garantizar que las vías públicas de su jurisdicción proporcionen un nivel de servicio adecuado para todas las personas, atendiendo la jerarquía de la movilidad prevista en la presente Ley;
 
-Elaborar e integrar el programa anual de las obras públicas y servicios relacionados con las mismas en materia de infraestructura vial, carreteras, caminos rurales, vías urbanas y puentes estatales, en apego a los principios y criterios establecidos en la presente Ley;
+III. Elaborar e integrar el programa anual de las obras públicas y servicios relacionados con las mismas en materia de infraestructura vial, carreteras, caminos rurales, vías urbanas y puentes estatales, en apego a los principios y criterios establecidos en la presente Ley;
 
-Fomentar en conjunto con la Secretaría y la Secretaría de Medio Ambiente, Desarrollo Sustentable y Ordenamiento Territorial, el uso de modos alternativos de movilidad que prioricen la calidad de vida, contribuyan en la disminución de los índices de contaminación ambiental, respetando en todo momento los principios rectores de la presente Ley;
+IV. Fomentar en conjunto con la Secretaría y la Secretaría de Medio Ambiente, Desarrollo Sustentable y Ordenamiento Territorial, el uso de modos alternativos de movilidad que prioricen la calidad de vida, contribuyan en la disminución de los índices de contaminación ambiental, respetando en todo momento los principios rectores de la presente Ley;
 
-Promover, en coordinación con las autoridades competentes, la elaboración de estudios, investigaciones y proyectos para la implementación de acciones, políticas, normas, tecnologías y cualquier otro mecanismo que permita la mejora de los desplazamientos en las vías, el transporte público y la seguridad vial, y
+V. Promover, en coordinación con las autoridades competentes, la elaboración de estudios, investigaciones y proyectos para la implementación de acciones, políticas, normas, tecnologías y cualquier otro mecanismo que permita la mejora de los desplazamientos en las vías, el transporte público y la seguridad vial, y
 
-Las demás previstas para el cumplimiento de la presente Ley.
+VI. Las demás previstas para el cumplimiento de la presente Ley.
 
 ###### Artículo 32.
 
 Corresponde a la Secretaría de Salud el ejercicio de las siguientes atribuciones:
 
-Proporcionar a las autoridades estatales y municipales competentes, los datos que coadyuven en la consecución de los principios previstos en la presente Ley;
+I. Proporcionar a las autoridades estatales y municipales competentes, los datos que coadyuven en la consecución de los principios previstos en la presente Ley;
 
-Elaborar e implementar guías de práctica clínica y protocolos que permitan mejorar la calidad de la atención médica prehospitalaria por siniestros de tránsito;
+II. Elaborar e implementar guías de práctica clínica y protocolos que permitan mejorar la calidad de la atención médica prehospitalaria por siniestros de tránsito;
 
-Elaborar e implementar programas de capacitación para el personal de salud responsable de la atención médica prehospitalaria por siniestros de tránsito;
+III. Elaborar e implementar programas de capacitación para el personal de salud responsable de la atención médica prehospitalaria por siniestros de tránsito;
 
-Proponer esquemas que permitan facilitar el financiamiento de la atención, rehabilitación e integración de las víctimas derivadas de siniestros de tránsito;
+IV. Proponer esquemas que permitan facilitar el financiamiento de la atención, rehabilitación e integración de las víctimas derivadas de siniestros de tránsito;
 
-Realizar campañas de prevención de la salud, dirigida a las personas usuarias de la vía pública en materia de siniestros de tránsito, que incluya la concientización del respeto a las señalizaciones viales, y
+V. Realizar campañas de prevención de la salud, dirigida a las personas usuarias de la vía pública en materia de siniestros de tránsito, que incluya la concientización del respeto a las señalizaciones viales, y
 
-Las demás previstas para el cumplimiento de la presente Ley.
+VI. Las demás previstas para el cumplimiento de la presente Ley.
 
 ###### Artículo 33.
 
 Corresponde a la Secretaría de Medio Ambiente, Desarrollo Sustentable y Ordenamiento Territorial el ejercicio de las siguientes atribuciones:
 
-Promover, fomentar e impulsar, en coordinación con la Secretaría, en el ámbito de sus respectivas competencias, el uso de vehículos no motorizados y/o de bajas emisiones contaminantes, sistemas con tecnologías sustentables, el uso de otros medios de transporte de pasajeros, así como de carga, de manera sostenible, utilizando los avances científicos y tecnológicos;
+I. Promover, fomentar e impulsar, en coordinación con la Secretaría, en el ámbito de sus respectivas competencias, el uso de vehículos no motorizados y/o de bajas emisiones contaminantes, sistemas con tecnologías sustentables, el uso de otros medios de transporte de pasajeros, así como de carga, de manera sostenible, utilizando los avances científicos y tecnológicos;
 
-Incluir en las disposiciones, conforme a las cuales se efectuará la evaluación del impacto ambiental de las obras o proyectos que generen efectos significativos en el territorio del Estado, criterios de movilidad y seguridad vial necesarios para cumplir con el objeto de la presente Ley;
+II. Incluir en las disposiciones, conforme a las cuales se efectuará la evaluación del impacto ambiental de las obras o proyectos que generen efectos significativos en el territorio del Estado, criterios de movilidad y seguridad vial necesarios para cumplir con el objeto de la presente Ley;
 
-Promover e impulsar en coordinación con la Secretaría y las demás autoridades competentes el uso del transporte escolar, y
+III. Promover e impulsar en coordinación con la Secretaría y las demás autoridades competentes el uso del transporte escolar, y
 
-Las demás previstas para el cumplimiento de la presente Ley.
+IV. Las demás previstas para el cumplimiento de la presente Ley.
 
 ###### Artículo 34.
 
@@ -768,37 +768,37 @@ Las demás previstas para el cumplimiento de la presente Ley.
 
 Además de las atribuciones previstas en el artículo 30 del presente ordenamiento, le corresponde a la Secretaría, dentro de las vías de jurisdicción estatal, las siguientes:
 
-Supervisar en el ámbito de su competencia que la vialidad estatal, su infraestructura, servicios y elementos inherentes o incorporados a ellos, se utilicen en forma adecuada conforme a su naturaleza, con base en las políticas de movilidad que emita la Secretaría, coordinándose, en su caso, con las áreas correspondientes para lograr este objetivo;
+I. Supervisar en el ámbito de su competencia que la vialidad estatal, su infraestructura, servicios y elementos inherentes o incorporados a ellos, se utilicen en forma adecuada conforme a su naturaleza, con base en las políticas de movilidad que emita la Secretaría, coordinándose, en su caso, con las áreas correspondientes para lograr este objetivo;
 
-Ejecutar las medidas dictadas por la persona Titular del Poder Ejecutivo en todo lo que se refiere al tránsito de vehículos y de personas, de conformidad a la presente Ley y su Reglamento;
+II. Ejecutar las medidas dictadas por la persona Titular del Poder Ejecutivo en todo lo que se refiere al tránsito de vehículos y de personas, de conformidad a la presente Ley y su Reglamento;
 
-Aplicar acciones tendientes a un mejor aprovechamiento de la vialidad, así como para hacer eficiente el tránsito de personas peatonas y vehículos las vías de jurisdicción estatal;
+III. Aplicar acciones tendientes a un mejor aprovechamiento de la vialidad, así como para hacer eficiente el tránsito de personas peatonas y vehículos las vías de jurisdicción estatal;
 
-Orientar, participar y colaborar con la población en general, en materia de prevención de siniestros de tránsito, así como de infracciones a las normas de tránsito;
+IV. Orientar, participar y colaborar con la población en general, en materia de prevención de siniestros de tránsito, así como de infracciones a las normas de tránsito;
 
-Retirar de la vialidad a los vehículos y objetos que ilícitamente obstaculicen, limiten o impidan el uso adecuado de la vialidad o pongan en peligro el tránsito de personas o vehículos, siempre y cuando se trate de las vías de jurisdicción estatal;
+V. Retirar de la vialidad a los vehículos y objetos que ilícitamente obstaculicen, limiten o impidan el uso adecuado de la vialidad o pongan en peligro el tránsito de personas o vehículos, siempre y cuando se trate de las vías de jurisdicción estatal;
 
-Planear, aprobar, coordinar y evaluar las políticas y programas en materia de vialidad estatal, dentro de las disposiciones legales y previo acuerdo con la persona Titular del Poder Ejecutivo;
+VI. Planear, aprobar, coordinar y evaluar las políticas y programas en materia de vialidad estatal, dentro de las disposiciones legales y previo acuerdo con la persona Titular del Poder Ejecutivo;
 
-Cuidar de la seguridad e integridad de las personas usuarias vulnerables en la vía pública, garantizando siempre su preferencia, sobre los vehículos motorizados estableciendo límites y restricciones, en el ámbito de su competencia;
+VII. Cuidar de la seguridad e integridad de las personas usuarias vulnerables en la vía pública, garantizando siempre su preferencia, sobre los vehículos motorizados estableciendo límites y restricciones, en el ámbito de su competencia;
 
-Autorizar el uso de vehículos de paso preferencial o de emergencia cuando éstos cumplan funciones de seguridad o de asistencia social, de conformidad con las legislaciones aplicables;
+VIII. Autorizar el uso de vehículos de paso preferencial o de emergencia cuando éstos cumplan funciones de seguridad o de asistencia social, de conformidad con las legislaciones aplicables;
 
-Difundir la adopción de la movilidad urbana sustentable y la prevención de accidentes encaminados a mejorar las condiciones en que se realizan los desplazamientos de la población, lograr una sana convivencia en las calles, respetar el desplazamiento del peatón y su preferencia; asimismo, prevenir conflictos de tránsito, desmotivar el uso del automóvil particular, promover el uso intensivo del transporte público y no motorizado y el reconocimiento y respeto a la jerarquía de la movilidad;
+IX. Difundir la adopción de la movilidad urbana sustentable y la prevención de accidentes encaminados a mejorar las condiciones en que se realizan los desplazamientos de la población, lograr una sana convivencia en las calles, respetar el desplazamiento del peatón y su preferencia; asimismo, prevenir conflictos de tránsito, desmotivar el uso del automóvil particular, promover el uso intensivo del transporte público y no motorizado y el reconocimiento y respeto a la jerarquía de la movilidad;
 
-Garantizar en el ámbito de su competencia que, vías, infraestructura ciclista, banquetas y accesos destinados a las personas con discapacidad, permanezcan libres de obstáculos, elementos que impidan, dificulten u obstruyan el tránsito vehicular y peatonal, salvo en los casos debidamente justificados;
+X. Garantizar en el ámbito de su competencia que, vías, infraestructura ciclista, banquetas y accesos destinados a las personas con discapacidad, permanezcan libres de obstáculos, elementos que impidan, dificulten u obstruyan el tránsito vehicular y peatonal, salvo en los casos debidamente justificados;
 
-Realizar operativos de alcoholimetría;
+XI. Realizar operativos de alcoholimetría;
 
-Aplicar en el ámbito de sus competencias las sanciones previstas en el presente ordenamiento, así como las demás disposiciones aplicables en materia de tránsito y vialidad;
+XII. Aplicar en el ámbito de sus competencias las sanciones previstas en el presente ordenamiento, así como las demás disposiciones aplicables en materia de tránsito y vialidad;
 
 *REFORMADA, P.O. 28 DE FEBRERO DE 2025*
 
-Proponer a la persona Titular del Ejecutivo del Estado a la persona que habrá de fungir como Titular de la Dirección de Proximidad Vial;
+XIII. Proponer a la persona Titular del Ejecutivo del Estado a la persona que habrá de fungir como Titular de la Dirección de Proximidad Vial;
 
-Aplicar las sanciones procedentes a los conductores de vehículos en todas sus modalidades, por violaciones a las normas de tránsito, y
+XIV. Aplicar las sanciones procedentes a los conductores de vehículos en todas sus modalidades, por violaciones a las normas de tránsito, y
 
-Las demás previstas para el cumplimiento de la presente Ley.
+XV. Las demás previstas para el cumplimiento de la presente Ley.
 
 *REFORMADO, P.O. 28 DE FEBRERO DE 2025*
 
@@ -810,61 +810,61 @@ Tratándose de las y los Agentes de Proximidad Vial, sus atribuciones se estable
 
 Las facultades de las y los Agentes de Proximidad Vial que atienden la seguridad vial en el Estado de Puebla, adscritos a la Dirección, serán las siguientes:
 
-Las que les delegue por acuerdo de la persona titular del Ejecutivo del Estado, de la Secretaría o la persona Titular de la Dirección;
+I. Las que les delegue por acuerdo de la persona titular del Ejecutivo del Estado, de la Secretaría o la persona Titular de la Dirección;
 
-Las que establezca la presente Ley, su Reglamento y demás ordenamientos aplicables, y
+II. Las que establezca la presente Ley, su Reglamento y demás ordenamientos aplicables, y
 
-Las que se establezcan en los convenios que suscriba el Estado con autoridades federales y/o municipales. Las facultades establecidas en esta Ley, su Reglamento y demás ordenamientos aplicables, así como los instrumentos jurídicos que se suscriban al respecto deberán ser realizadas bajo los principios de legalidad, eficiencia, profesionalismo, honradez, objetividad y respeto a los derechos humanos.
+III. Las que se establezcan en los convenios que suscriba el Estado con autoridades federales y/o municipales. Las facultades establecidas en esta Ley, su Reglamento y demás ordenamientos aplicables, así como los instrumentos jurídicos que se suscriban al respecto deberán ser realizadas bajo los principios de legalidad, eficiencia, profesionalismo, honradez, objetividad y respeto a los derechos humanos.
 
 ###### Artículo 36.
 
 Corresponde a los Ayuntamientos, el ejercicio de las siguientes atribuciones:
 
-Participar en el Sistema Nacional, de conformidad con lo establecido en la Ley General de Movilidad y Seguridad Vial y los lineamientos que establezca el Sistema Nacional;
+I. Participar en el Sistema Nacional, de conformidad con lo establecido en la Ley General de Movilidad y Seguridad Vial y los lineamientos que establezca el Sistema Nacional;
 
-Formular, aprobar, administrar y ejecutar los programas municipales en materia de movilidad y seguridad vial, conforme a lo establecido en el Plan Nacional de Desarrollo, la Estrategia Nacional, los programas y los Convenios de Coordinación Metropolitanos; así como conducir, evaluar y vigilar la política conforme a lo establecido por esta Ley, sus principios y jerarquía de la movilidad;
+II. Formular, aprobar, administrar y ejecutar los programas municipales en materia de movilidad y seguridad vial, conforme a lo establecido en el Plan Nacional de Desarrollo, la Estrategia Nacional, los programas y los Convenios de Coordinación Metropolitanos; así como conducir, evaluar y vigilar la política conforme a lo establecido por esta Ley, sus principios y jerarquía de la movilidad;
 
-Vigilar el cumplimiento de las Normas Oficiales Mexicanas expedidas por la Federación, en materia de movilidad y seguridad vial;
+III. Vigilar el cumplimiento de las Normas Oficiales Mexicanas expedidas por la Federación, en materia de movilidad y seguridad vial;
 
-Participar con las autoridades federales, de las entidades federativas y de otros municipios en la planeación, regulación, instrumentación e implementación de los Convenios de Coordinación Metropolitanos;
+IV. Participar con las autoridades federales, de las entidades federativas y de otros municipios en la planeación, regulación, instrumentación e implementación de los Convenios de Coordinación Metropolitanos;
 
-Constituir las instancias locales y de coordinación metropolitana para la implementación de acciones integrales, acciones afirmativas transversales en materia de movilidad, en apego a esta Ley y demás disposiciones legales;
+V. Constituir las instancias locales y de coordinación metropolitana para la implementación de acciones integrales, acciones afirmativas transversales en materia de movilidad, en apego a esta Ley y demás disposiciones legales;
 
-Celebrar convenios de coordinación con la Federación, otras entidades federativas, municipios y demarcaciones territoriales de la Ciudad de México para la implementación de acciones específicas, obras e inversiones en la materia, así como aquellas que prioricen la movilidad de los grupos en situación de vulnerabilidad;
+VI. Celebrar convenios de coordinación con la Federación, otras entidades federativas, municipios y demarcaciones territoriales de la Ciudad de México para la implementación de acciones específicas, obras e inversiones en la materia, así como aquellas que prioricen la movilidad de los grupos en situación de vulnerabilidad;
 
-Facilitar y participar en los sistemas de movilidad de las entidades federativas, en los términos que establece la Ley General y esta Ley, garantizando que las vías proporcionen un nivel de servicio adecuado para todas las personas, considerando su interseccionalidad, sin importar el modo de transporte que utilicen;
+VII. Facilitar y participar en los sistemas de movilidad de las entidades federativas, en los términos que establece la Ley General y esta Ley, garantizando que las vías proporcionen un nivel de servicio adecuado para todas las personas, considerando su interseccionalidad, sin importar el modo de transporte que utilicen;
 
-Desarrollar estrategias, programas y proyectos para la movilidad, fomentando y priorizando el uso del transporte público y los modos no motorizados;
+VIII. Desarrollar estrategias, programas y proyectos para la movilidad, fomentando y priorizando el uso del transporte público y los modos no motorizados;
 
-Asignar, gestionar y administrar recursos para apoyar e implementar acciones y proyectos en materia de movilidad, su infraestructura, servicios auxiliares, operación y capacitación de las personas operadoras, transporte y seguridad vial, promoviendo una mejor utilización de las vías conforme a la jerarquía de la movilidad;
+IX. Asignar, gestionar y administrar recursos para apoyar e implementar acciones y proyectos en materia de movilidad, su infraestructura, servicios auxiliares, operación y capacitación de las personas operadoras, transporte y seguridad vial, promoviendo una mejor utilización de las vías conforme a la jerarquía de la movilidad;
 
-Establecer los mecanismos necesarios para mejorar la seguridad vial, de conformidad con la jerarquía de la movilidad y sus necesidades;
+X. Establecer los mecanismos necesarios para mejorar la seguridad vial, de conformidad con la jerarquía de la movilidad y sus necesidades;
 
-Realizar estudios para el diseño, modificación y adecuación de las vías en los centros de población, de conformidad con lo establecido en la Ley y las necesidades territoriales;
+XI. Realizar estudios para el diseño, modificación y adecuación de las vías en los centros de población, de conformidad con lo establecido en la Ley y las necesidades territoriales;
 
-Implementar dispositivos para el control del tránsito que deban ser utilizados en los centros de población de su competencia;
+XII. Implementar dispositivos para el control del tránsito que deban ser utilizados en los centros de población de su competencia;
 
-Establecer la categoría, sentidos de circulación, señalética y demás características de las vías en su territorio;
+XIII. Establecer la categoría, sentidos de circulación, señalética y demás características de las vías en su territorio;
 
-Expedir las autorizaciones, licencias o permisos para la realización de obras de infraestructura para la movilidad, con estricto apego a las normas jurídicas locales, planes o programas;
+XIV. Expedir las autorizaciones, licencias o permisos para la realización de obras de infraestructura para la movilidad, con estricto apego a las normas jurídicas locales, planes o programas;
 
-Realizar estudios de impacto de movilidad en el ámbito de su competencia, incluyendo criterios de sustentabilidad, perspectiva de género, entre otros que se consideren relevantes;
+XV. Realizar estudios de impacto de movilidad en el ámbito de su competencia, incluyendo criterios de sustentabilidad, perspectiva de género, entre otros que se consideren relevantes;
 
-Autorizar las áreas de transferencia para el transporte en su territorio;
+XVI. Autorizar las áreas de transferencia para el transporte en su territorio;
 
-Regular el servicio del estacionamiento en vía pública;
+XVII. Regular el servicio del estacionamiento en vía pública;
 
-Impulsar la accesibilidad e inclusión de personas con discapacidad y personas con movilidad limitada a los servicios públicos de transporte de pasajeros, así como su desplazamiento seguro y efectivo en las vías a través de infraestructura adecuada;
+XVIII. Impulsar la accesibilidad e inclusión de personas con discapacidad y personas con movilidad limitada a los servicios públicos de transporte de pasajeros, así como su desplazamiento seguro y efectivo en las vías a través de infraestructura adecuada;
 
-Mantener, en el ámbito de sus atribuciones, las vías libres de obstáculos y elementos que impidan, dificulten, generen un riesgo u obstaculicen el tránsito peatonal y vehicular, excepto en aquellos casos debidamente autorizados y respetando la jerarquía de la movilidad;
+XIX. Mantener, en el ámbito de sus atribuciones, las vías libres de obstáculos y elementos que impidan, dificulten, generen un riesgo u obstaculicen el tránsito peatonal y vehicular, excepto en aquellos casos debidamente autorizados y respetando la jerarquía de la movilidad;
 
-Instrumentar programas y campañas de cultura de la movilidad, que fomenten la prevención de los siniestros de tránsito;
+XX. Instrumentar programas y campañas de cultura de la movilidad, que fomenten la prevención de los siniestros de tránsito;
 
-Implementar programas especiales de seguridad vial en los entornos escolares y puntos de alta afluencia de personas;
+XXI. Implementar programas especiales de seguridad vial en los entornos escolares y puntos de alta afluencia de personas;
 
-Prever en su legislación aplicable, que los desarrollos inmobiliarios cuenten con el criterio de calle completa, y
+XXII. Prever en su legislación aplicable, que los desarrollos inmobiliarios cuenten con el criterio de calle completa, y
 
-Las demás previstas para el cumplimiento de la presente Ley.
+XXIII. Las demás previstas para el cumplimiento de la presente Ley.
 
 ###### Artículo 37.
 
@@ -906,23 +906,23 @@ El Sistema Estatal será el mecanismo de coordinación entre las autoridades com
 
 El Sistema Estatal estará integrado por la persona Titular de:
 
-El Poder Ejecutivo del Estado;
+I. El Poder Ejecutivo del Estado;
 
-La Secretaría de Planeación y Finanzas;
+II. La Secretaría de Planeación y Finanzas;
 
-La Secretaría de Infraestructura;
+III. La Secretaría de Infraestructura;
 
-La Secretaría de Movilidad y Transporte;
+IV. La Secretaría de Movilidad y Transporte;
 
-La Secretaría de Salud;
+V. La Secretaría de Salud;
 
-(DEROGADA, P.O. 28 DE FEBRERO DE 2025)
+VI. (DEROGADA, P.O. 28 DE FEBRERO DE 2025)
 
-La Secretaría de Medio Ambiente, Desarrollo Sustentable y Ordenamiento Territorial;
+VII. La Secretaría de Medio Ambiente, Desarrollo Sustentable y Ordenamiento Territorial;
 
-Los Ayuntamientos representativos de cada una de las regiones que conforman el Estado de Puebla, en términos del Plan Estatal de Desarrollo, y
+VIII. Los Ayuntamientos representativos de cada una de las regiones que conforman el Estado de Puebla, en términos del Plan Estatal de Desarrollo, y
 
-La persona Titular de la Presidencia del Observatorio Estatal de Movilidad y Seguridad Vial, con derecho a voz, pero sin voto.
+IX. La persona Titular de la Presidencia del Observatorio Estatal de Movilidad y Seguridad Vial, con derecho a voz, pero sin voto.
 
 Las presidencias de las Comisiones de Transportes y Movilidad, Seguridad Pública y de Desarrollo Urbano del Honorable Congreso del Estado, participarán con derecho a voz, pero sin voto.
 
@@ -936,21 +936,21 @@ Las y los integrantes del Sistema ejercerán sus funciones de manera honorífica
 
 El Sistema Estatal tendrá las atribuciones siguientes:
 
-Emitir los lineamientos y reglamentos necesarios para su organización y operación;
+I. Emitir los lineamientos y reglamentos necesarios para su organización y operación;
 
-Establecer las bases de planeación, operación, funcionamiento y evaluación de las políticas en materia de movilidad y seguridad vial en el Estado;
+II. Establecer las bases de planeación, operación, funcionamiento y evaluación de las políticas en materia de movilidad y seguridad vial en el Estado;
 
-Monitorear, evaluar y publicar las acciones que se realicen en materia de movilidad y seguridad vial;
+III. Monitorear, evaluar y publicar las acciones que se realicen en materia de movilidad y seguridad vial;
 
-Participar en la elaboración de normas técnicas en materia de movilidad y seguridad vial, así como en su vigilancia y cumplimiento;
+IV. Participar en la elaboración de normas técnicas en materia de movilidad y seguridad vial, así como en su vigilancia y cumplimiento;
 
-Formular y aprobar el Programa Estatal que constituye el instrumento rector de las autoridades competentes para la conducción de la Política Estatal de Movilidad, Transporte y Seguridad Vial, mismo que será la base para el diseño de políticas, planes y acciones en los términos de la presente Ley, así como aprobar los criterios y procedimientos propuestos por la Secretaría, para evaluar y vigilar el cumplimiento del Programa Estatal de Movilidad, Transporte y Seguridad Vial, así como las metas, indicadores de efectividad, e impacto de las acciones en materia de movilidad y seguridad vial que se propongan;
+V. Formular y aprobar el Programa Estatal que constituye el instrumento rector de las autoridades competentes para la conducción de la Política Estatal de Movilidad, Transporte y Seguridad Vial, mismo que será la base para el diseño de políticas, planes y acciones en los términos de la presente Ley, así como aprobar los criterios y procedimientos propuestos por la Secretaría, para evaluar y vigilar el cumplimiento del Programa Estatal de Movilidad, Transporte y Seguridad Vial, así como las metas, indicadores de efectividad, e impacto de las acciones en materia de movilidad y seguridad vial que se propongan;
 
-Diseñar estrategias financieras que generen recursos al Estado, a través de los mecanismos económicos previstos en los instrumentos estatales, nacionales e internacionales en materia de movilidad y seguridad vial;
+VI. Diseñar estrategias financieras que generen recursos al Estado, a través de los mecanismos económicos previstos en los instrumentos estatales, nacionales e internacionales en materia de movilidad y seguridad vial;
 
-Promover la incorporación de estrategias de movilidad y seguridad vial, y
+VII. Promover la incorporación de estrategias de movilidad y seguridad vial, y
 
-Las demás que señale esta Ley y otras disposiciones jurídicas aplicables.
+VIII. Las demás que señale esta Ley y otras disposiciones jurídicas aplicables.
 
 ###### Artículo 46.
 
@@ -972,11 +972,11 @@ Asimismo, podrá convocar a una reunión extraordinaria cuando la naturaleza de 
 
 Son instrumentos de planeación de la política estatal en materia de movilidad y seguridad vial, los siguientes:
 
-Programa Estatal de Movilidad, Transporte y Seguridad Vial;
+I. Programa Estatal de Movilidad, Transporte y Seguridad Vial;
 
-Programas Integrales de Movilidad Urbana Sustentable en el caso de zonas metropolitanas, localidades urbanas y conurbaciones que incluyan varios Municipios, y
+II. Programas Integrales de Movilidad Urbana Sustentable en el caso de zonas metropolitanas, localidades urbanas y conurbaciones que incluyan varios Municipios, y
 
-Programas municipales y/o metropolitanos de movilidad y seguridad vial.
+III. Programas municipales y/o metropolitanos de movilidad y seguridad vial.
 
 Los programas y sus modificaciones serán formulados con base en los resultados que arrojen los sistemas de información, de seguimiento de movilidad y de seguridad vial, a fin de verificar su congruencia con otros instrumentos de planeación, para determinar si los factores de aprobación de un programa persisten y, en su caso, modificarlo o formular uno nuevo.
 
@@ -1012,65 +1012,65 @@ Los Ayuntamientos podrán expedir sus respectivos Programas de Movilidad y Segur
 
 Los Programas de Movilidad y Seguridad Vial deberán contener como mínimo:
 
-Diagnóstico de oferta, demanda de movilidad y de externalidades;
+I. Diagnóstico de oferta, demanda de movilidad y de externalidades;
 
-Visión, metas y objetivos específicos en materia de movilidad y seguridad vial;
+II. Visión, metas y objetivos específicos en materia de movilidad y seguridad vial;
 
-Líneas programáticas y acciones que especifiquen la forma en que contribuirán a la conducción del desarrollo sustentable de la zona metropolitana, localidad o Municipio; como mínimo debe incluir la planeación, control, ordenamiento, regulación, integración y gestión de los siguientes temas:
+III. Líneas programáticas y acciones que especifiquen la forma en que contribuirán a la conducción del desarrollo sustentable de la zona metropolitana, localidad o Municipio; como mínimo debe incluir la planeación, control, ordenamiento, regulación, integración y gestión de los siguientes temas:
 
-Ordenamiento y control del tránsito de vehículos;
+a) Ordenamiento y control del tránsito de vehículos;
 
-Planeación e integración de servicios de transporte previstos en la Ley de Transporte;
+b) Planeación e integración de servicios de transporte previstos en la Ley de Transporte;
 
-Fomento y promoción de la movilidad peatonal y ciclista;
+c) Fomento y promoción de la movilidad peatonal y ciclista;
 
-Accesibilidad peatonal;
+d) Accesibilidad peatonal;
 
-Planeación y regulación de la infraestructura vial y los elementos incorporados a las vías públicas;
+e) Planeación y regulación de la infraestructura vial y los elementos incorporados a las vías públicas;
 
-Gestión, control y regulación del estacionamiento;
+f) Gestión, control y regulación del estacionamiento;
 
-Transporte, distribución, carga y descarga de mercancías, y
+g) Transporte, distribución, carga y descarga de mercancías, y
 
-Prevención y reducción de muertes y lesiones permanentes ocasionadas por siniestros de tránsito.
+h) Prevención y reducción de muertes y lesiones permanentes ocasionadas por siniestros de tránsito.
 
-Relaciones con otros instrumentos de planeación;
+IV. Relaciones con otros instrumentos de planeación;
 
-Responsabilidades que rigen el desempeño de su ejecución;
+V. Responsabilidades que rigen el desempeño de su ejecución;
 
-Acciones de coordinación con Dependencias Federales, Entidades Federativas y Municipios, y
+VI. Acciones de coordinación con Dependencias Federales, Entidades Federativas y Municipios, y
 
-Indicadores y mecanismos específicos para la evaluación, actualización y, en su caso, modificación del programa.
+VII. Indicadores y mecanismos específicos para la evaluación, actualización y, en su caso, modificación del programa.
 
 ###### Artículo 55.
 
 Los programas deberán en todo momento seguir los principios y respetar la jerarquía de movilidad establecida en esta Ley, tendrán como objetivo principal la garantía efectiva del derecho a la movilidad, a la protección de la vida, salud e integridad física de todas las personas, la consolidación de un sistema seguro de movilidad eficiente y accesible para todos. Además, los programas establecerán acciones, medidas, indicadores y metas destinadas a implementar las siguientes estrategias:
 
-Prevenir todo tipo de violencia que atente contra la dignidad e integridad de las personas que pertenecen a los grupos en situación de vulnerabilidad;
+I. Prevenir todo tipo de violencia que atente contra la dignidad e integridad de las personas que pertenecen a los grupos en situación de vulnerabilidad;
 
-Reducir los tiempos de recorrido, fomentar la proximidad, así como facilitar el acceso a viviendas, empleos y servicios;
+II. Reducir los tiempos de recorrido, fomentar la proximidad, así como facilitar el acceso a viviendas, empleos y servicios;
 
-Priorizar y promover el uso del transporte público, la movilidad activa y reducir el uso del automóvil;
+III. Priorizar y promover el uso del transporte público, la movilidad activa y reducir el uso del automóvil;
 
-Aumentar la integración física, operativa, informativa, de imagen y de modo de pago de los sistemas de movilidad;
+IV. Aumentar la integración física, operativa, informativa, de imagen y de modo de pago de los sistemas de movilidad;
 
-Aumentar la accesibilidad en los sistemas de movilidad y en las calles, a través de acciones afirmativas y ajustes razonables de diseño universal;
+V. Aumentar la accesibilidad en los sistemas de movilidad y en las calles, a través de acciones afirmativas y ajustes razonables de diseño universal;
 
-Mejorar la eficiencia de la distribución de bienes y mercancías, incentivando, así como eliminando barreras de acceso a servicios que reduzcan sus externalidades negativas en emisiones, ruido, congestión y seguridad vial, estableciendo controles regulatorios a los servicios con altos impactos ambientales y sociales;
+VI. Mejorar la eficiencia de la distribución de bienes y mercancías, incentivando, así como eliminando barreras de acceso a servicios que reduzcan sus externalidades negativas en emisiones, ruido, congestión y seguridad vial, estableciendo controles regulatorios a los servicios con altos impactos ambientales y sociales;
 
-Cumplir con las metas, estándares y criterios internacionales de emisiones de ruido, de contaminantes a la atmósfera y de gases de efecto invernadero;
-
-*REFORMADA, P.O. 18 DE JUNIO DE 2025*
-
-Promover la participación ciudadana en la toma de decisiones en materia de movilidad dentro de los procesos de planeación;
+VII. Cumplir con las metas, estándares y criterios internacionales de emisiones de ruido, de contaminantes a la atmósfera y de gases de efecto invernadero;
 
 *REFORMADA, P.O. 18 DE JUNIO DE 2025*
 
-Priorizar las necesidades de seguridad en materia de movilidad de las mujeres, así como de quienes realizan trabajo de cuidado, en la planeación de servicios de transporte y de infraestructura vial, a fin de garantizar el diseño de soluciones con el objetivo de reducir las desigualdades sociales y erradicar las violencias de género. Lo anterior, debe tomar en consideración la interseccionalidad de las mujeres y los principios de equidad y transversalidad, y
+VIII. Promover la participación ciudadana en la toma de decisiones en materia de movilidad dentro de los procesos de planeación;
+
+*REFORMADA, P.O. 18 DE JUNIO DE 2025*
+
+IX. Priorizar las necesidades de seguridad en materia de movilidad de las mujeres, así como de quienes realizan trabajo de cuidado, en la planeación de servicios de transporte y de infraestructura vial, a fin de garantizar el diseño de soluciones con el objetivo de reducir las desigualdades sociales y erradicar las violencias de género. Lo anterior, debe tomar en consideración la interseccionalidad de las mujeres y los principios de equidad y transversalidad, y
 
 *ADICIONADA, P.O. 18 DE JUNIO DE 2025*
 
-Contribuir al fortalecimiento de la seguridad vial en el ámbito de su competencia, estableciendo criterios de movilidad que ordenen el tránsito y faciliten la identificación de las personas conductoras de vehículos, incluyendo estrategias y mecanismos de detección y seguimiento tecnológico.
+X. Contribuir al fortalecimiento de la seguridad vial en el ámbito de su competencia, estableciendo criterios de movilidad que ordenen el tránsito y faciliten la identificación de las personas conductoras de vehículos, incluyendo estrategias y mecanismos de detección y seguimiento tecnológico.
 
 ###### Artículo 56.
 
@@ -1108,19 +1108,19 @@ En la evaluación del retorno social de la inversión, se considerarán los impa
 
 Los programas, acciones y proyectos de infraestructura relacionados con la movilidad y la seguridad vial se enfocarán prioritariamente en lo siguiente:
 
-Implementar mejoras a la infraestructura para la movilidad no motorizada y peatonal, así como efectuar acciones para la integración y fortalecimiento del servicio de transporte público de los municipios con el fin de promover su uso y cumplir con el objeto de esta Ley;
+I. Implementar mejoras a la infraestructura para la movilidad no motorizada y peatonal, así como efectuar acciones para la integración y fortalecimiento del servicio de transporte público de los municipios con el fin de promover su uso y cumplir con el objeto de esta Ley;
 
-La mejora de la infraestructura para la movilidad, servicios auxiliares y el transporte que promuevan el diseño universal y la seguridad vial;
+II. La mejora de la infraestructura para la movilidad, servicios auxiliares y el transporte que promuevan el diseño universal y la seguridad vial;
 
-Desarrollar políticas para reducir siniestros de tránsito, así como proyectos estratégicos de infraestructura para la movilidad y seguridad vial, priorizando aquellos enfocados en proteger la vida e integridad de las personas usuarias de las vías, donde se considere los factores de riesgo;
+III. Desarrollar políticas para reducir siniestros de tránsito, así como proyectos estratégicos de infraestructura para la movilidad y seguridad vial, priorizando aquellos enfocados en proteger la vida e integridad de las personas usuarias de las vías, donde se considere los factores de riesgo;
 
-Impulsar la planeación de la movilidad y la seguridad vial orientada al fortalecimiento y a mejorar las condiciones del transporte público, su integración con el territorio, así como la distribución eficiente de bienes y mercancías;
+IV. Impulsar la planeación de la movilidad y la seguridad vial orientada al fortalecimiento y a mejorar las condiciones del transporte público, su integración con el territorio, así como la distribución eficiente de bienes y mercancías;
 
-Realizar estudios para la innovación, el desarrollo tecnológico e informático, así como para promover la movilidad no motorizada y el transporte público en los centros de población con menores ingresos;
+V. Realizar estudios para la innovación, el desarrollo tecnológico e informático, así como para promover la movilidad no motorizada y el transporte público en los centros de población con menores ingresos;
 
-Desarrollar programas de información, educación e investigación en materia de sensibilización, educación y formación sobre movilidad y seguridad vial, y
+VI. Desarrollar programas de información, educación e investigación en materia de sensibilización, educación y formación sobre movilidad y seguridad vial, y
 
-Los demás que permitan el cumplimiento de esta Ley, sus principios y objetivos conforme a la jerarquía de la movilidad.
+VII. Los demás que permitan el cumplimiento de esta Ley, sus principios y objetivos conforme a la jerarquía de la movilidad.
 
 ###### Artículo 62.
 
@@ -1138,13 +1138,13 @@ Las autoridades estatales y municipales en materia de movilidad y seguridad vial
 
 Para dar cumplimiento al artículo anterior, la Secretaría deberá:
 
-Convocar a las organizaciones de los sectores social y productivo, a que manifiesten sus opiniones y propuestas en materia de movilidad y seguridad vial, en el proceso de integración del Programa Estatal de Movilidad, Transporte y Seguridad Vial, de conformidad con lo previsto en el presente ordenamiento;
+I. Convocar a las organizaciones de los sectores social y productivo, a que manifiesten sus opiniones y propuestas en materia de movilidad y seguridad vial, en el proceso de integración del Programa Estatal de Movilidad, Transporte y Seguridad Vial, de conformidad con lo previsto en el presente ordenamiento;
 
-Suscribir convenios con los Ayuntamientos, a través de la o el Presidente Municipal, con el objetivo de coordinar la prestación del servicio de seguridad vial en el territorio del Estado, sin menoscabo de lo dispuesto por el artículo 115 de la Constitución Política de los Estados Unidos Mexicanos;
+II. Suscribir convenios con los Ayuntamientos, a través de la o el Presidente Municipal, con el objetivo de coordinar la prestación del servicio de seguridad vial en el territorio del Estado, sin menoscabo de lo dispuesto por el artículo 115 de la Constitución Política de los Estados Unidos Mexicanos;
 
-Celebrar convenios con organizaciones sociales y privadas, especialistas en materia de movilidad y seguridad vial, con la finalidad de que brinden asesoría en proyectos e infraestructura, así como en acciones de gestión de la seguridad vial, en la realización de estudios e investigaciones en la materia para emprender acciones conjuntas, y
+III. Celebrar convenios con organizaciones sociales y privadas, especialistas en materia de movilidad y seguridad vial, con la finalidad de que brinden asesoría en proyectos e infraestructura, así como en acciones de gestión de la seguridad vial, en la realización de estudios e investigaciones en la materia para emprender acciones conjuntas, y
 
-Difundir, publicar y mantener actualizada toda la información generada por el Programa Estatal de Movilidad, Transporte y Seguridad Vial.
+IV. Difundir, publicar y mantener actualizada toda la información generada por el Programa Estatal de Movilidad, Transporte y Seguridad Vial.
 
 ##### Sección SEGUNDA · DEL OBSERVATORIO ESTATAL DE MOVILIDAD Y SEGURIDAD VIAL
 
@@ -1206,29 +1206,29 @@ La Secretaría conformará la Base de Datos, que tendrá por objeto integrar, re
 
 La Base de Datos deberá contar con información sobre los siguientes rubros:
 
-Registro de infracciones cometidas en el Estado de Puebla, cumplimiento de sanciones y reincidencia, así como responsabilidad de siniestros de tránsito cometidos bajo el influjo de bebidas alcohólicas, psicotrópicos o drogas enervantes;
+I. Registro de infracciones cometidas en el Estado de Puebla, cumplimiento de sanciones y reincidencia, así como responsabilidad de siniestros de tránsito cometidos bajo el influjo de bebidas alcohólicas, psicotrópicos o drogas enervantes;
 
-Registro de siniestros de tránsito con datos que permitan, cuando menos, geolocalizar el lugar del siniestro a nivel de sitio, conocer el tipo de vehículo involucrado, la existencia de personas lesionadas, de víctimas fatales, por tipo de persona usuaria y sus características sociodemográficas;
+II. Registro de siniestros de tránsito con datos que permitan, cuando menos, geolocalizar el lugar del siniestro a nivel de sitio, conocer el tipo de vehículo involucrado, la existencia de personas lesionadas, de víctimas fatales, por tipo de persona usuaria y sus características sociodemográficas;
 
-Información sobre encuestas de movilidad, incluyendo estudios de oferta y demanda, origen-destino, calidad del servicio y atención a la movilidad del cuidado;
+III. Información sobre encuestas de movilidad, incluyendo estudios de oferta y demanda, origen-destino, calidad del servicio y atención a la movilidad del cuidado;
 
-Información sobre proyectos y adecuaciones de diseño y rediseño de la infraestructura vial y auditorías e inspecciones de seguridad vial;
+IV. Información sobre proyectos y adecuaciones de diseño y rediseño de la infraestructura vial y auditorías e inspecciones de seguridad vial;
 
-La información contenida en el Registro Público Vehicular en términos de la Ley del Registro Público Vehicular es (sic) estricto apego a las Leyes de Transparencia y Acceso a la Información Pública y Protección de Datos Personales en Posesión de Sujetos Obligados, y demás legislación aplicable;
+V. La información contenida en el Registro Público Vehicular en términos de la Ley del Registro Público Vehicular es (sic) estricto apego a las Leyes de Transparencia y Acceso a la Información Pública y Protección de Datos Personales en Posesión de Sujetos Obligados, y demás legislación aplicable;
 
-Licencias de conducir, incluyendo el tipo de licencia y seguros registrados por vehículo;
+VI. Licencias de conducir, incluyendo el tipo de licencia y seguros registrados por vehículo;
 
-Operadores de servicios de transporte;
+VII. Operadores de servicios de transporte;
 
-Conductores de vehículos de servicios de transporte;
+VIII. Conductores de vehículos de servicios de transporte;
 
-Información sobre encuestas de calidad en el servicio de transporte público o de uso particular, cuando existan y así se prevea en las disposiciones aplicables;
+IX. Información sobre encuestas de calidad en el servicio de transporte público o de uso particular, cuando existan y así se prevea en las disposiciones aplicables;
 
-Número de unidades, capacidad y rutas de transporte público o privado;
+X. Número de unidades, capacidad y rutas de transporte público o privado;
 
-Alta y baja de placas de vehículos nuevos o usados, y
+XI. Alta y baja de placas de vehículos nuevos o usados, y
 
-Las demás que determine la Secretaría y el Sistema Estatal.
+XII. Las demás que determine la Secretaría y el Sistema Estatal.
 
 Para el caso de vehículos no motorizados, específicamente bicicletas, monopatines y otros vehículos de combustión interna, cuya velocidad máxima no supere veinticinco kilómetros por hora y peso menor a treinta y cinco kilogramos, no aplica el registro de vehículos salvo que la persona usuaria del vehículo necesite registrarlo por motivo de robo o extravío.
 
@@ -1236,19 +1236,19 @@ Para el caso de vehículos no motorizados, específicamente bicicletas, monopati
 
 La Secretaría, a través de convenios de coordinación con las autoridades de los tres órdenes de gobierno, así como con particulares, implementará una Base de Datos estadísticos relativos a los siniestros de tránsito, los cuales deberán estar homologados bajo los lineamientos que establezca, y contendrán los siguientes elementos:
 
-Día, hora, ubicación y coordenadas de localización del siniestro;
+I. Día, hora, ubicación y coordenadas de localización del siniestro;
 
-Datos de las personas lesionadas o fallecidas, incluyendo su modo de movilidad;
+II. Datos de las personas lesionadas o fallecidas, incluyendo su modo de movilidad;
 
-Datos de las personas responsables, incluyendo su modo de movilidad, descripción de su vehículo y en su caso si se fugó del lugar del siniestro;
+III. Datos de las personas responsables, incluyendo su modo de movilidad, descripción de su vehículo y en su caso si se fugó del lugar del siniestro;
 
-Mecánica estimada del siniestro, así como la existencia de factores de riesgo: velocidad, alcohol, casco, cinturón y sistema de retención infantil;
+IV. Mecánica estimada del siniestro, así como la existencia de factores de riesgo: velocidad, alcohol, casco, cinturón y sistema de retención infantil;
 
-Datos del primer respondiente y en su caso del responsable de la atención prehospitalaria;
+V. Datos del primer respondiente y en su caso del responsable de la atención prehospitalaria;
 
-Identificación única de las personas lesionadas hospitalizadas para su seguimiento posterior, y
+VI. Identificación única de las personas lesionadas hospitalizadas para su seguimiento posterior, y
 
-Las demás que determine la Secretaría y las autoridades competentes.
+VII. Las demás que determine la Secretaría y las autoridades competentes.
 
 ###### Artículo 75.
 
@@ -1278,9 +1278,9 @@ Para efectos de lo establecido en el párrafo anterior, previa consulta en el ma
 
 Las autoridades competentes del diseño de calles deberán considerar la aptitud de la calle como un espacio público que responda a una doble función de movilidad y de habitabilidad, siendo las siguientes:
 
-La función de movilidad comprende el tránsito de personas peatonas y vehículos, y
+I. La función de movilidad comprende el tránsito de personas peatonas y vehículos, y
 
-La función de habitabilidad comprende la recreación, el consumo, la socialización y el disfrute.
+II. La función de habitabilidad comprende la recreación, el consumo, la socialización y el disfrute.
 
 La gestión pública sobre las calles deberá fortalecer ambas funciones, a través de criterios diferenciados en función de la jerarquización vial. Asimismo, la prioridad en el diseño y operación de las calles estará definida en función de la jerarquía de movilidad prevista en la presente Ley.
 
@@ -1288,25 +1288,25 @@ La gestión pública sobre las calles deberá fortalecer ambas funciones, a trav
 
 El sistema vial se compone de la infraestructura de las vías públicas y su operación. Comprende la construcción, mantenimiento y operación de las calles, así como sus elementos inherentes e incorporados siguientes:
 
-Elementos inherentes: banquetas y espacios de circulación peatonal, así como los carriles de circulación vehicular motorizada y no motorizada, y
+I. Elementos inherentes: banquetas y espacios de circulación peatonal, así como los carriles de circulación vehicular motorizada y no motorizada, y
 
-Elementos incorporados: mobiliario, áreas verdes, señalización e infraestructura tecnológica y eléctrica.
+II. Elementos incorporados: mobiliario, áreas verdes, señalización e infraestructura tecnológica y eléctrica.
 
 ###### Artículo 81.
 
 Las vías se clasificarán en relación con el grado de urbanización del entorno y su función en la red vial de cada centro de población, conurbación o zona metropolitana:
 
-Carreteras y caminos estatales: vías no urbanas que comunican poblaciones dentro del Estado, y que están a cargo del Gobierno del Estado;
+I. Carreteras y caminos estatales: vías no urbanas que comunican poblaciones dentro del Estado, y que están a cargo del Gobierno del Estado;
 
-Carreteras rurales: vías que conectan centros de población y zonas rurales, y
+II. Carreteras rurales: vías que conectan centros de población y zonas rurales, y
 
-Vías urbanas: calles o vías en centros de población y conurbaciones. Pueden ser de jurisdicción estatal o municipal y se clasifican en:
+III. Vías urbanas: calles o vías en centros de población y conurbaciones. Pueden ser de jurisdicción estatal o municipal y se clasifican en:
 
-Primarias. Son vías públicas de alta capacidad que permiten el flujo del tránsito vehicular continuo o controlado, entre las distintas áreas de la ciudad. Pueden ser carreteras o autopistas federales, vías de acceso controlado, avenidas continuas y avenidas con cruces a nivel de calle;
+a) Primarias. Son vías públicas de alta capacidad que permiten el flujo del tránsito vehicular continuo o controlado, entre las distintas áreas de la ciudad. Pueden ser carreteras o autopistas federales, vías de acceso controlado, avenidas continuas y avenidas con cruces a nivel de calle;
 
-Secundarias o avenidas colectoras. Su función es conectar las vías públicas locales con las primarias. Aunque tienen generalmente una sección más reducida que las calles primarias, son las calles principales dentro de los barrios y colonias por su capacidad vial, pero presentan una dinámica distinta al tener mayor movimiento de vueltas, estacionamientos, así como carga y descarga de mercancías, y
+b) Secundarias o avenidas colectoras. Su función es conectar las vías públicas locales con las primarias. Aunque tienen generalmente una sección más reducida que las calles primarias, son las calles principales dentro de los barrios y colonias por su capacidad vial, pero presentan una dinámica distinta al tener mayor movimiento de vueltas, estacionamientos, así como carga y descarga de mercancías, y
 
-Terciarias o calles locales. Con un carácter estrictamente local, su función primordial es brindar acceso a los predios dentro de los barrios y las colonias. Facilitan el tránsito entre la red primaria y colectora. Los volúmenes, velocidades y capacidad vial son los más reducidos dentro de la red vial y generalmente las intersecciones no están semaforizadas.
+c) Terciarias o calles locales. Con un carácter estrictamente local, su función primordial es brindar acceso a los predios dentro de los barrios y las colonias. Facilitan el tránsito entre la red primaria y colectora. Los volúmenes, velocidades y capacidad vial son los más reducidos dentro de la red vial y generalmente las intersecciones no están semaforizadas.
 
 ##### Sección SEGUNDA · EJES RECTORES Y PRINCIPIOS DEL DISEÑO VIAL
 
@@ -1322,13 +1322,13 @@ El diseño vial de las vías públicas deberá atender a la reducción máxima d
 
 Los proyectos de infraestructura vial urbana deberán incluir:
 
-El establecimiento de espacios para personas peatonas y vehículos no motorizados, de calidad, cómodos, accesibles, seguros, directos, coherentes y atractivos;
+I. El establecimiento de espacios para personas peatonas y vehículos no motorizados, de calidad, cómodos, accesibles, seguros, directos, coherentes y atractivos;
 
-Criterios que garanticen dimensiones, conexiones y espacios confortables que contribuyan al bienestar de las personas. Se procurará en lo posible la disposición de sombra, arbolado urbano y el amortiguamiento de inclemencias ambientales como lluvia, sol, ruido y humo;
+II. Criterios que garanticen dimensiones, conexiones y espacios confortables que contribuyan al bienestar de las personas. Se procurará en lo posible la disposición de sombra, arbolado urbano y el amortiguamiento de inclemencias ambientales como lluvia, sol, ruido y humo;
 
-El diseño del espacio público contribuirá a una percepción de proximidad y de escala caminable, y
+III. El diseño del espacio público contribuirá a una percepción de proximidad y de escala caminable, y
 
-Infraestructura con criterios de redes peatonales, ciclistas y de transporte público, continua e interconectada, sin obstáculos, con las dimensiones especificadas en los manuales de diseño y operación vial que al efecto expidan las autoridades competentes. Estas redes deben de contar con instalaciones que soporten su función, como paradas de transporte público, estacionamiento de bicicletas y espacios públicos para pausar.
+IV. Infraestructura con criterios de redes peatonales, ciclistas y de transporte público, continua e interconectada, sin obstáculos, con las dimensiones especificadas en los manuales de diseño y operación vial que al efecto expidan las autoridades competentes. Estas redes deben de contar con instalaciones que soporten su función, como paradas de transporte público, estacionamiento de bicicletas y espacios públicos para pausar.
 
 ###### Artículo 85.
 
@@ -1338,37 +1338,37 @@ En el diseño y planeación de los sistemas de movilidad, las autoridades compet
 
 En el diseño, construcción y operación de las calles, tanto en sus elementos inherentes como en los incorporados, se deberá garantizar en todo momento el derecho a la movilidad de todas las personas, bajo los siguientes criterios:
 
-Inclusión:
+I. Inclusión:
 
-Diseño universal: El proyecto debe garantizar que las circulaciones, materiales, geometrías, señalamientos y elementos complementarios sean diseñados para la usabilidad de todas las personas, sin exclusión por motivo de género, identidad, edad, discapacidad y/o movilidad limitada, sin necesidad de adaptación ni diseño especializado, y
+a) Diseño universal: El proyecto debe garantizar que las circulaciones, materiales, geometrías, señalamientos y elementos complementarios sean diseñados para la usabilidad de todas las personas, sin exclusión por motivo de género, identidad, edad, discapacidad y/o movilidad limitada, sin necesidad de adaptación ni diseño especializado, y
 
-Prioridad a personas usuarias vulnerables de la vía pública: El proyecto debe garantizar que los factores como la velocidad, circulación cercana a vehículos motorizados y ausencia de infraestructura de calidad, no pongan en riesgo a personas peatonas y ciclistas, en particular a la niñez, personas adultas mayores, con discapacidad o con movilidad limitada.
+b) Prioridad a personas usuarias vulnerables de la vía pública: El proyecto debe garantizar que los factores como la velocidad, circulación cercana a vehículos motorizados y ausencia de infraestructura de calidad, no pongan en riesgo a personas peatonas y ciclistas, en particular a la niñez, personas adultas mayores, con discapacidad o con movilidad limitada.
 
-Seguridad:
+II. Seguridad:
 
-Diversidad de usos de suelo: Promover a través de reglamentos y normativas una equilibrada combinación entre usos residenciales y no residenciales dentro de la misma cuadra o cuadras adyacentes;
+a) Diversidad de usos de suelo: Promover a través de reglamentos y normativas una equilibrada combinación entre usos residenciales y no residenciales dentro de la misma cuadra o cuadras adyacentes;
 
-La uniformidad y el orden en el diseño deben permitir que las vías sean entendidas con facilidad, así también, más seguras y fáciles de usar por todas las personas usuarias, incluidas personas peatonas, ciclistas y conductores, sin que les requiera grandes esfuerzos;
+b) La uniformidad y el orden en el diseño deben permitir que las vías sean entendidas con facilidad, así también, más seguras y fáciles de usar por todas las personas usuarias, incluidas personas peatonas, ciclistas y conductores, sin que les requiera grandes esfuerzos;
 
-Participación social: Desde la etapa de diagnóstico, de diseño conceptual, los detalles arquitectónicos y hasta la implementación, se debe considerar a personas residentes y personas usuarias de la calle, a fin de garantizar su derecho a la movilidad y seguridad vial, así como el cumplimiento de los fines de la presente Ley, y
+c) Participación social: Desde la etapa de diagnóstico, de diseño conceptual, los detalles arquitectónicos y hasta la implementación, se debe considerar a personas residentes y personas usuarias de la calle, a fin de garantizar su derecho a la movilidad y seguridad vial, así como el cumplimiento de los fines de la presente Ley, y
 
-Velocidades seguras: Las vías desde su diseño deben contar con las características necesarias para que sus velocidades de operación sean compatibles con el servicio y las personas usuarias que en ella convivan.
+d) Velocidades seguras: Las vías desde su diseño deben contar con las características necesarias para que sus velocidades de operación sean compatibles con el servicio y las personas usuarias que en ella convivan.
 
-Sustentabilidad:
+III. Sustentabilidad:
 
-Conectividad: La calle debe formar parte de una red que conecte de manera eficiente orígenes y destinos mediante la transferencia directa entre modos de transporte; en ese sentido las rutas peatonales deben ser cortas, directas y variadas;
+a) Conectividad: La calle debe formar parte de una red que conecte de manera eficiente orígenes y destinos mediante la transferencia directa entre modos de transporte; en ese sentido las rutas peatonales deben ser cortas, directas y variadas;
 
-Flexibilidad: Es la capacidad del diseño para adaptarse a cambios en los requerimientos de su funcionamiento. Se deben evaluar los proyectos en su ciclo completo para establecer su costo y beneficio. Además, tener un diseño flexible que facilite adecuaciones futuras a un bajo costo, y
+b) Flexibilidad: Es la capacidad del diseño para adaptarse a cambios en los requerimientos de su funcionamiento. Se deben evaluar los proyectos en su ciclo completo para establecer su costo y beneficio. Además, tener un diseño flexible que facilite adecuaciones futuras a un bajo costo, y
 
-Prioridad a la Movilidad Urbana Sustentable: Las geometrías, operación, materiales, elementos complementarios deben reforzar la jerarquía basada en los principios de diseño de calles, la vulnerabilidad, los beneficios sociales y ambientales. Incluso en proyectos enfocados en un tipo de persona usuaria, se deben abrir a opciones para las demás.
+c) Prioridad a la Movilidad Urbana Sustentable: Las geometrías, operación, materiales, elementos complementarios deben reforzar la jerarquía basada en los principios de diseño de calles, la vulnerabilidad, los beneficios sociales y ambientales. Incluso en proyectos enfocados en un tipo de persona usuaria, se deben abrir a opciones para las demás.
 
-Resiliencia:
+IV. Resiliencia:
 
-Calidad: La calle debe contar con materiales de larga duración, buen diseño y acabados, así como mantenimiento adecuado para ser funcional, atractiva estéticamente y permanecer en el tiempo;
+a) Calidad: La calle debe contar con materiales de larga duración, buen diseño y acabados, así como mantenimiento adecuado para ser funcional, atractiva estéticamente y permanecer en el tiempo;
 
-Permeabilidad: La calle debe permitir el desplazamiento libre de personas peatonas, ciclistas y vehículos de emergencia. Deben considerarse elementos que contribuyan a esta vocación, y
+b) Permeabilidad: La calle debe permitir el desplazamiento libre de personas peatonas, ciclistas y vehículos de emergencia. Deben considerarse elementos que contribuyan a esta vocación, y
 
-Tratamiento de condiciones climáticas: El proyecto debe incorporar un diseño que permita la recolección e infiltración de agua pluvial, su reutilización en la medida que el suelo y el contexto hídrico de la ciudad lo requiera.
+c) Tratamiento de condiciones climáticas: El proyecto debe incorporar un diseño que permita la recolección e infiltración de agua pluvial, su reutilización en la medida que el suelo y el contexto hídrico de la ciudad lo requiera.
 
 ##### Sección TERCERA · CRITERIOS DE DISEÑO VIAL
 
@@ -1376,81 +1376,81 @@ Tratamiento de condiciones climáticas: El proyecto debe incorporar un diseño q
 
 El diseño y la operación vial de calles nuevas, así como de vías públicas existentes, deberá cumplir con los criterios técnicos previstos en los manuales de diseño y operación vial que al efecto expidan las autoridades estatales y municipales en el ámbito de su competencia, con base en los principios establecidos en esta Ley y con la garantía efectiva del derecho a la movilidad, atendiendo a los siguientes:
 
-Control de velocidad en vías primarias. El diseño geométrico, de escenarios, de secciones de carriles, textura y color de pavimentos, iluminación, así como demarcación y señales deberán incidir en generar velocidades adecuadas a la tolerancia humana a las colisiones. Las vías primarias de acceso controlado y circulación continua tendrán una velocidad de operación máxima de 80 km/h. Aquellas que no cuenten con acceso controlado, tengan o no circulación continua, tendrán una velocidad de operación máxima de 50 km/h. El diseño vial deberá estar acompañado de políticas, estrategias de gestión de la velocidad, incluyendo campañas de sensibilización, sistemas de control y sanciones;
+I. Control de velocidad en vías primarias. El diseño geométrico, de escenarios, de secciones de carriles, textura y color de pavimentos, iluminación, así como demarcación y señales deberán incidir en generar velocidades adecuadas a la tolerancia humana a las colisiones. Las vías primarias de acceso controlado y circulación continua tendrán una velocidad de operación máxima de 80 km/h. Aquellas que no cuenten con acceso controlado, tengan o no circulación continua, tendrán una velocidad de operación máxima de 50 km/h. El diseño vial deberá estar acompañado de políticas, estrategias de gestión de la velocidad, incluyendo campañas de sensibilización, sistemas de control y sanciones;
 
-Pacificación del tránsito. Los diseños en infraestructura vial, sentidos y operación vial, deberán priorizar la reducción de flujos, así como velocidades vehiculares, para dar lugar al transporte público y modos activos de movilidad. El diseño geométrico, de secciones de carriles, pavimentos y señales deberán considerar una velocidad de diseño de 30 km/h máxima para calles secundarias, de 20 km/h máxima para calles locales, entornos escolares y hospitales, para lo cual se podrán ampliar las banquetas, reducir secciones de carriles, utilizar árboles y mobiliario, pavimentos especiales, desviar el eje de la trayectoria e instalar dispositivos de reducción de velocidad;
+II. Pacificación del tránsito. Los diseños en infraestructura vial, sentidos y operación vial, deberán priorizar la reducción de flujos, así como velocidades vehiculares, para dar lugar al transporte público y modos activos de movilidad. El diseño geométrico, de secciones de carriles, pavimentos y señales deberán considerar una velocidad de diseño de 30 km/h máxima para calles secundarias, de 20 km/h máxima para calles locales, entornos escolares y hospitales, para lo cual se podrán ampliar las banquetas, reducir secciones de carriles, utilizar árboles y mobiliario, pavimentos especiales, desviar el eje de la trayectoria e instalar dispositivos de reducción de velocidad;
 
-Diseño universal. Todo nuevo proyecto para la construcción de calles deberá considerar espacios de calidad, accesibles para todas las personas. Por tal motivo se deberán proveer franjas peatonales y ciclistas con dimensiones adecuadas, continuas, libres de obstáculos y con superficies a nivel; tiempos de cruce adecuados, secciones, señales horizontales y verticales, diseños geométricos, infraestructura de soporte, todos los elementos de las vías públicas deben estar diseñados para todas las personas usuarias, sin discriminación alguna. Se deberá evitar la construcción de pasos elevados o subterráneos cuando haya la posibilidad de adecuar el diseño para hacer el cruce peatonal y ciclista a nivel de calle o de banqueta;
+III. Diseño universal. Todo nuevo proyecto para la construcción de calles deberá considerar espacios de calidad, accesibles para todas las personas. Por tal motivo se deberán proveer franjas peatonales y ciclistas con dimensiones adecuadas, continuas, libres de obstáculos y con superficies a nivel; tiempos de cruce adecuados, secciones, señales horizontales y verticales, diseños geométricos, infraestructura de soporte, todos los elementos de las vías públicas deben estar diseñados para todas las personas usuarias, sin discriminación alguna. Se deberá evitar la construcción de pasos elevados o subterráneos cuando haya la posibilidad de adecuar el diseño para hacer el cruce peatonal y ciclista a nivel de calle o de banqueta;
 
-Calles completas. La construcción de infraestructura vial, deberá tomar en cuenta y ofrecer la infraestructura necesaria para proteger la multiplicidad de las personas usuarias de la vía pública, con especial énfasis en la jerarquía establecida en esta Ley. Los proyectos de nuevas calles o de rediseño de las existentes considerarán el criterio de calle completa, asignando secciones adecuadas a personas peatonas; carriles exclusivos para bicicletas y para el transporte público, cuando se trate de un corredor de alta demanda;
+IV. Calles completas. La construcción de infraestructura vial, deberá tomar en cuenta y ofrecer la infraestructura necesaria para proteger la multiplicidad de las personas usuarias de la vía pública, con especial énfasis en la jerarquía establecida en esta Ley. Los proyectos de nuevas calles o de rediseño de las existentes considerarán el criterio de calle completa, asignando secciones adecuadas a personas peatonas; carriles exclusivos para bicicletas y para el transporte público, cuando se trate de un corredor de alta demanda;
 
-Intersecciones seguras. Las intersecciones deberán estar diseñadas para garantizar la seguridad de todas las personas usuarias, especialmente las peatonas, por lo que es necesario reducir velocidades vehiculares en las mismas, establecer cruces a nivel de calle o de banqueta y diseñar fases cortas de semáforo para los vehículos automotores, y
+V. Intersecciones seguras. Las intersecciones deberán estar diseñadas para garantizar la seguridad de todas las personas usuarias, especialmente las peatonas, por lo que es necesario reducir velocidades vehiculares en las mismas, establecer cruces a nivel de calle o de banqueta y diseñar fases cortas de semáforo para los vehículos automotores, y
 
-Vías saludables. La salud como un derecho universal deberá reflejarse como parte integral de las vías. Los proyectos de vialidad deberán contemplar la inclusión de componentes que aporten a la salud de las personas con soluciones basadas en la naturaleza, que pueden ser superficies infiltrantes, masa vegetal, barreras que regulen el ruido y la contaminación.
+VI. Vías saludables. La salud como un derecho universal deberá reflejarse como parte integral de las vías. Los proyectos de vialidad deberán contemplar la inclusión de componentes que aporten a la salud de las personas con soluciones basadas en la naturaleza, que pueden ser superficies infiltrantes, masa vegetal, barreras que regulen el ruido y la contaminación.
 
 ###### Artículo 88.
 
 Las calles deben ser incluyentes y seguras para los ciclistas, por lo que la Secretaría, la Secretaría de Infraestructura y los Ayuntamientos, deberán cumplir en sus proyectos de diseño, rediseño, operación y mantenimiento con los siguientes criterios de ciclo inclusión:
 
-Seguridad:
+I. Seguridad:
 
-Bajo riesgo de colisiones con otros vehículos u objetos fijos;
+a) Bajo riesgo de colisiones con otros vehículos u objetos fijos;
 
-Respeto a la preferencia de paso del ciclista;
+b) Respeto a la preferencia de paso del ciclista;
 
-Separación con tránsito pesado o rápido;
+c) Separación con tránsito pesado o rápido;
 
-Baja velocidad y volumen de tránsito donde ciclistas comparten la calle, y
+d) Baja velocidad y volumen de tránsito donde ciclistas comparten la calle, y
 
-Iluminación, actividad en la calle y zonas no aisladas.
+e) Iluminación, actividad en la calle y zonas no aisladas.
 
-Continuidad:
+II. Continuidad:
 
-Las trayectorias deben seguir la ruta más directa;
+a) Las trayectorias deben seguir la ruta más directa;
 
-Tiempos reducidos en cruces e intersecciones, y
+b) Tiempos reducidos en cruces e intersecciones, y
 
-Viajes en bicicleta puerta a puerta más rápidos que en automóvil.
+c) Viajes en bicicleta puerta a puerta más rápidos que en automóvil.
 
-Coherencia:
+III. Coherencia:
 
-Facilidad y seguridad para entrar y salir de la ruta;
+a) Facilidad y seguridad para entrar y salir de la ruta;
 
-Alta densidad de infraestructura ciclista, y
+b) Alta densidad de infraestructura ciclista, y
 
-Orientación, señalamientos adecuados y suficientes.
+c) Orientación, señalamientos adecuados y suficientes.
 
-Confort:
+IV. Confort:
 
-Ancho efectivo exclusivo o compartido suficiente;
+a) Ancho efectivo exclusivo o compartido suficiente;
 
-Pavimentos suaves y continuos;
+b) Pavimentos suaves y continuos;
 
-Superficies limpias de materiales y sin registros o rejillas riesgosas;
+c) Superficies limpias de materiales y sin registros o rejillas riesgosas;
 
-Pendientes lo menos pronunciadas posible, y
+d) Pendientes lo menos pronunciadas posible, y
 
-Sin cruces a desnivel innecesarios.
+e) Sin cruces a desnivel innecesarios.
 
-Atractivo:
+V. Atractivo:
 
-Los ciclistas no reducen el nivel de confort de las personas peatonas;
+a) Los ciclistas no reducen el nivel de confort de las personas peatonas;
 
-Infraestructura verde, materiales sustentables y suelo permeable;
+b) Infraestructura verde, materiales sustentables y suelo permeable;
 
-(SIC) Árboles y sombras;
+a) (SIC) Árboles y sombras;
 
-Bajos niveles de ruido y concentración de contaminantes atmosféricos, y
+d) Bajos niveles de ruido y concentración de contaminantes atmosféricos, y
 
-Acceso a estacionamiento seguro para bicicletas.
+e) Acceso a estacionamiento seguro para bicicletas.
 
-Adaptabilidad:
+VI. Adaptabilidad:
 
-Integración con los servicios de transporte público;
+a) Integración con los servicios de transporte público;
 
-(SIC) Flexibilidad en el diseño y factibilidad de ampliación, y
+c) (SIC) Flexibilidad en el diseño y factibilidad de ampliación, y
 
-Dimensionamiento adecuado para cubrir demanda futura.
+c) Dimensionamiento adecuado para cubrir demanda futura.
 
 ##### Sección CUARTA · INSTRUMENTOS DE DISEÑO VIAL
 
@@ -1466,13 +1466,13 @@ En todos los proyectos de infraestructura vial, así como los que ya estén en o
 
 La nomenclatura, señalización, infraestructura, servicios y demás elementos inherentes o incorporados a la vialidad, deberán ser instalados en la forma que mejor garanticen su uso adecuado y la seguridad de las personas usuarias de la vía, sujetándose a las siguientes prioridades:
 
-Los necesarios para proporcionar servicios públicos a la población;
+I. Los necesarios para proporcionar servicios públicos a la población;
 
-Los relacionados con la señalización vial y la nomenclatura;
+II. Los relacionados con la señalización vial y la nomenclatura;
 
-Los que menos afecten, obstaculicen u obstruyan su uso adecuado, y
+III. Los que menos afecten, obstaculicen u obstruyan su uso adecuado, y
 
-Los demás elementos susceptibles legal y materialmente de incorporación.
+IV. Los demás elementos susceptibles legal y materialmente de incorporación.
 
 ###### Artículo 92.
 
@@ -1502,13 +1502,13 @@ La presente Evaluación de Factibilidad en Materia de Movilidad, será obligator
 
 Las autoridades estatales y municipales realizarán auditorías en las etapas de planeación, proyecto y construcción, así como inspecciones durante la operación de las vías públicas, conforme a los lineamientos y disposiciones administrativas que al efecto se emitan, con el fin de determinar los riesgos para la seguridad, así como las siguientes acciones:
 
-Identificar los factores de riesgo en función de las características y requerimientos de las personas usuarias, a fin de realizar las acciones necesarias para reducir la velocidad, mejorar la visibilidad e iluminación, facilitar movimientos de personas usuarias y en general, toda intervención que permitan evitar siniestros;
+I. Identificar los factores de riesgo en función de las características y requerimientos de las personas usuarias, a fin de realizar las acciones necesarias para reducir la velocidad, mejorar la visibilidad e iluminación, facilitar movimientos de personas usuarias y en general, toda intervención que permitan evitar siniestros;
 
-Considerar la actualización de las normas, manuales y regulaciones aplicables a partir de los hallazgos y las recomendaciones emitidas;
+II. Considerar la actualización de las normas, manuales y regulaciones aplicables a partir de los hallazgos y las recomendaciones emitidas;
 
-Implementar los mecanismos de contención y los dispositivos de seguridad más eficaces y eficientes, que prevengan o amortigüen las salidas de camino y las colisiones contra obstáculos adyacentes al arroyo vial o contra el mobiliario urbano, conforme a las normas oficiales mexicanas aplicables, y
+III. Implementar los mecanismos de contención y los dispositivos de seguridad más eficaces y eficientes, que prevengan o amortigüen las salidas de camino y las colisiones contra obstáculos adyacentes al arroyo vial o contra el mobiliario urbano, conforme a las normas oficiales mexicanas aplicables, y
 
-Los resultados de las auditorías de movilidad y seguridad vial deberán ser atendidas por las instancias correspondientes.
+IV. Los resultados de las auditorías de movilidad y seguridad vial deberán ser atendidas por las instancias correspondientes.
 
 ##### Sección QUINTA · GESTIÓN DE LA DEMANDA
 
@@ -1548,11 +1548,11 @@ Las autoridades en materia de transporte definirán las categorías de servicios
 
 Para una adecuada operación de los servicios de transporte, las autoridades, en el ámbito de sus competencias deberán definir los instrumentos que se usen en los siguientes procesos:
 
-Protocolos de prevención y atención de discriminación y violencia contra las personas usuarias de la vía;
+I. Protocolos de prevención y atención de discriminación y violencia contra las personas usuarias de la vía;
 
-Control y registro vehicular y revisión físico-mecánica y de emisiones, y
+II. Control y registro vehicular y revisión físico-mecánica y de emisiones, y
 
-Control y registro de conductores.
+III. Control y registro de conductores.
 
 ##### Sección SEXTA · ESTACIONAMIENTOS
 
@@ -1578,15 +1578,15 @@ Los Municipios deberán establecer topes máximos de estacionamiento para obras 
 
 Los lineamientos técnicos de diseño vial y señalamientos para delimitar estos espacios se establecerán de manera congruente, en los manuales de la Secretaría y reglamentos municipales correspondientes, debiéndose sujetar de manera enunciativa más no limitativa, a la siguiente clasificación:
 
-Estacionamientos públicos: Corresponde al servicio de estacionamiento fuera de la vía pública, prestado por una autoridad o un particular, que tiene por finalidad la recepción, guarda y devolución de vehículos motorizados y no motorizados en los lugares debidamente autorizados mediante el pago de una tarifa;
+I. Estacionamientos públicos: Corresponde al servicio de estacionamiento fuera de la vía pública, prestado por una autoridad o un particular, que tiene por finalidad la recepción, guarda y devolución de vehículos motorizados y no motorizados en los lugares debidamente autorizados mediante el pago de una tarifa;
 
-Estacionamientos vehiculares: Corresponde al espacio físico fuera de la vía pública, establecido para satisfacer las necesidades de individuos, instituciones o empresas para el resguardo de vehículos, pudiendo ser el servicio gratuito o no;
+II. Estacionamientos vehiculares: Corresponde al espacio físico fuera de la vía pública, establecido para satisfacer las necesidades de individuos, instituciones o empresas para el resguardo de vehículos, pudiendo ser el servicio gratuito o no;
 
-Estacionamientos en vía pública: Corresponde al espacio físico establecido en la vialidad, para detener y desocupar los vehículos; solo cuando así lo disponga la autoridad competente se podrá exigir el pago de una tarifa;
+III. Estacionamientos en vía pública: Corresponde al espacio físico establecido en la vialidad, para detener y desocupar los vehículos; solo cuando así lo disponga la autoridad competente se podrá exigir el pago de una tarifa;
 
-Estacionamientos para bicicletas: Corresponde al espacio físico y/o mobiliario urbano utilizado para sujetar, resguardar y/o custodiar bicicletas por tiempo determinado, y
+IV. Estacionamientos para bicicletas: Corresponde al espacio físico y/o mobiliario urbano utilizado para sujetar, resguardar y/o custodiar bicicletas por tiempo determinado, y
 
-Estacionamientos masivos para bicicletas: Corresponde al equipamiento urbano de acceso restringido, acondicionado con la capacidad para sujetar, resguardar y/o custodiar al menos cincuenta bicicletas por periodos de hasta veinticuatro horas o más.
+V. Estacionamientos masivos para bicicletas: Corresponde al equipamiento urbano de acceso restringido, acondicionado con la capacidad para sujetar, resguardar y/o custodiar al menos cincuenta bicicletas por periodos de hasta veinticuatro horas o más.
 
 ###### Artículo 106.
 
@@ -1656,33 +1656,33 @@ El Estudio de Impacto de Movilidad es un requisito necesario para la autorizaci�
 
 Estarán sujetos a la obtención del Estudio de Impacto de Movilidad, las siguientes obras y actividades:
 
-Ampliaciones viales, nuevas vías y pasos vehiculares a desnivel;
+I. Ampliaciones viales, nuevas vías y pasos vehiculares a desnivel;
 
-Zonas y parques industriales estatales y municipales;
+II. Zonas y parques industriales estatales y municipales;
 
-Fraccionamientos, unidades habitacionales y nuevos centros de población;
+III. Fraccionamientos, unidades habitacionales y nuevos centros de población;
 
-Lugares destinados a la concurrencia masiva de personas, tales como centros comerciales, estadios, cines, escuelas, centros deportivos, hospitales, clínicas, centros de salud y laboratorios clínicos, públicos o privados de superficie mayor a 5,000 m2;
+IV. Lugares destinados a la concurrencia masiva de personas, tales como centros comerciales, estadios, cines, escuelas, centros deportivos, hospitales, clínicas, centros de salud y laboratorios clínicos, públicos o privados de superficie mayor a 5,000 m2;
 
-Centrales de abasto, mercados, industria refresquera, alimentaria, maquiladora, textil, ensambladora, autopartes, metalmecánica, hoteles y moteles de superficie mayor a 5,000 m2, y
+V. Centrales de abasto, mercados, industria refresquera, alimentaria, maquiladora, textil, ensambladora, autopartes, metalmecánica, hoteles y moteles de superficie mayor a 5,000 m2, y
 
-Edificaciones para vivienda mayores a 10,000 m2.
+VI. Edificaciones para vivienda mayores a 10,000 m2.
 
 ###### Artículo 116.
 
 Derivado del Estudio de Impacto de Movilidad, las medidas deben estar dirigidas a reducir y compensar el impacto generado, bajo los siguientes criterios:
 
-Todo proyecto debe contemplar un plan de gestión de la movilidad, enfocado a reducir el uso del automóvil entre los empleados y usuarios del establecimiento proyectado, que incluyan planes de vehículos compartidos, transporte colectivo, conectividad al transporte masivo, bicicletas compartidas, reducción de estacionamientos y evitar subsidiar vehículos o cajones;
+I. Todo proyecto debe contemplar un plan de gestión de la movilidad, enfocado a reducir el uso del automóvil entre los empleados y usuarios del establecimiento proyectado, que incluyan planes de vehículos compartidos, transporte colectivo, conectividad al transporte masivo, bicicletas compartidas, reducción de estacionamientos y evitar subsidiar vehículos o cajones;
 
-En los impactos de escala mayor, se deberán aportar recursos en obra al fondo de mitigación y compensación para financiar corredores de transporte masivo, ciclovías, sistemas de bicicletas públicas e inversión en espacios públicos, calles e intersecciones o programas de control y tarificación del estacionamiento, y
+II. En los impactos de escala mayor, se deberán aportar recursos en obra al fondo de mitigación y compensación para financiar corredores de transporte masivo, ciclovías, sistemas de bicicletas públicas e inversión en espacios públicos, calles e intersecciones o programas de control y tarificación del estacionamiento, y
 
-En los impactos a escala barrial, las medidas propuestas deben ser dirigidas a:
+III. En los impactos a escala barrial, las medidas propuestas deben ser dirigidas a:
 
-Mejorar la permeabilidad y accesibilidad al desarrollo a través de fachadas activas, plantas bajas comerciales, calles permeables al cruce peatonal, manzanas pequeñas;
+a) Mejorar la permeabilidad y accesibilidad al desarrollo a través de fachadas activas, plantas bajas comerciales, calles permeables al cruce peatonal, manzanas pequeñas;
 
-Mejorar la movilidad peatonal, la accesibilidad en espacios públicos, intersecciones seguras, calidad, pavimentos de banquetas, secciones peatonales, conectividad peatonal con transporte masivo, mobiliario y arbolado, y
+b) Mejorar la movilidad peatonal, la accesibilidad en espacios públicos, intersecciones seguras, calidad, pavimentos de banquetas, secciones peatonales, conectividad peatonal con transporte masivo, mobiliario y arbolado, y
 
-Coadyuvar a la mejora de la movilidad en bicicleta, a través de infraestructura ciclista en vías, estaciones, operación de sistemas de bicicletas públicas y estacionamiento para bicicletas.
+c) Coadyuvar a la mejora de la movilidad en bicicleta, a través de infraestructura ciclista en vías, estaciones, operación de sistemas de bicicletas públicas y estacionamiento para bicicletas.
 
 ###### Artículo 117.
 
@@ -1714,13 +1714,13 @@ En el tránsito, las personas conductoras de vehículos, en especial los motoriz
 
 Para garantizar una movilidad segura y reducir los siniestros de tránsito, se considerará que existe una responsabilidad compartida entre:
 
-Quienes operan vehículos motorizados, que tienen la obligación de observar el cuidado y la precaución que se requiere con respecto a las circunstancias imperantes;
+I. Quienes operan vehículos motorizados, que tienen la obligación de observar el cuidado y la precaución que se requiere con respecto a las circunstancias imperantes;
 
-Las personas responsables de la infraestructura vial, que están obligadas a garantizar un diseño vial seguro;
+II. Las personas responsables de la infraestructura vial, que están obligadas a garantizar un diseño vial seguro;
 
-Los proveedores de vehículos, equipos, materiales y dispositivos, que deben cumplir con estándares de calidad y seguridad progresivos a los avances tecnológicos, y
+III. Los proveedores de vehículos, equipos, materiales y dispositivos, que deben cumplir con estándares de calidad y seguridad progresivos a los avances tecnológicos, y
 
-Las autoridades responsables de la aplicación de las normas de tránsito.
+IV. Las autoridades responsables de la aplicación de las normas de tránsito.
 
 Quienes elaboren las evaluaciones, peritajes y auditorías respecto de siniestros de tránsito, considerarán esta responsabilidad compartida en sus análisis y conclusiones.
 
@@ -1734,35 +1734,35 @@ Si con motivo de la circulación de un vehículo motorizado se ocasiona la muert
 
 Las normas de tránsito que al efecto expidan las autoridades estatales y municipales competentes, deberán partir del principio de que toda muerte o lesión por siniestros de tránsito es prevenible, y contendrán al menos las siguientes disposiciones:
 
-Uso de cinturón de seguridad de acuerdo con los requisitos establecidos en la Norma Oficial Mexicana aplicable, de forma obligatoria para todas las personas conductoras y pasajeras de vehículos motorizados, exceptuando a motocicletas y vehículos de transporte colectivo;
+I. Uso de cinturón de seguridad de acuerdo con los requisitos establecidos en la Norma Oficial Mexicana aplicable, de forma obligatoria para todas las personas conductoras y pasajeras de vehículos motorizados, exceptuando a motocicletas y vehículos de transporte colectivo;
 
-Cualquier persona menor de doce años o que por su constitución física lo requiera, viaje en los asientos traseros con un sistema de retención infantil o en un asiento de seguridad que cumpla con los requisitos establecidos en la Norma Oficial Mexicana aplicable;
-
-*REFORMADA, P.O. 18 DE JUNIO DE 2025*
-
-En vehículos motorizados el número de pasajeros no debe rebasar la capacidad máxima especificada en la tarjeta de circulación, para lo cual se tornará en cuenta el diseño del fabricante y lo dispuesto por las Normas Oficiales Mexicanas respectivas;
+II. Cualquier persona menor de doce años o que por su constitución física lo requiera, viaje en los asientos traseros con un sistema de retención infantil o en un asiento de seguridad que cumpla con los requisitos establecidos en la Norma Oficial Mexicana aplicable;
 
 *REFORMADA, P.O. 18 DE JUNIO DE 2025*
 
-El uso adecuado y de su talla del casco de seguridad estandarizado, el cual deberá cumplir con lo establecido en la Norma Oficial Mexicana aplicable en la materia y ser obligatorio para las personas conductoras y pasajeras de motocicletas, de monopatín o bicicleta eléctrica cuyo motor genere impulso a una velocidad mayor a 25 kilómetros por hora.
+III. En vehículos motorizados el número de pasajeros no debe rebasar la capacidad máxima especificada en la tarjeta de circulación, para lo cual se tornará en cuenta el diseño del fabricante y lo dispuesto por las Normas Oficiales Mexicanas respectivas;
+
+*REFORMADA, P.O. 18 DE JUNIO DE 2025*
+
+IV. El uso adecuado y de su talla del casco de seguridad estandarizado, el cual deberá cumplir con lo establecido en la Norma Oficial Mexicana aplicable en la materia y ser obligatorio para las personas conductoras y pasajeras de motocicletas, de monopatín o bicicleta eléctrica cuyo motor genere impulso a una velocidad mayor a 25 kilómetros por hora.
 
 El casco de seguridad de las personas conductoras de motocicletas deberá tener adherido un distintivo que contenga el código y/o secuencia alfanumérica, o cualquier otra que determine la autoridad competente, que permita la identificación de aquellas a través del sistema implementado por la Secretaría de Movilidad y Transporte. Para efectos de lo anterior, el distintivo de referencia se diseñará con materiales que permitan la conservación de la calidad y la certificación de los cascos, y se colocará atendiendo la normatividad aplicable.
 
 *REFORMADA, P.O. 18 DE JUNIO DE 2025*
 
-La prohibición de manipular teléfonos celulares o cualquier otro dispositivo electrónico o de comunicación, así como hablar, leer y/o enviar mensajes de texto por medio de cualquier tipo de dispositivo electrónico, salvo que se realice con tecnología de manos libres, mediante un sujetador que facilite su uso y que no obstaculice la visibilidad al conducir;
+V. La prohibición de manipular teléfonos celulares o cualquier otro dispositivo electrónico o de comunicación, así como hablar, leer y/o enviar mensajes de texto por medio de cualquier tipo de dispositivo electrónico, salvo que se realice con tecnología de manos libres, mediante un sujetador que facilite su uso y que no obstaculice la visibilidad al conducir;
 
 *REFORMADA [N. DE E. REPUBLICADA CON SUS INCISOS], P.O. 18 DE JUNIO DE 2025*
 
-La prohibición de conducir vehículos habiendo consumido sustancias psicotrópicas, estupefacientes, incluyendo medicamentos con este efecto y de todos aquellos fármacos cuyo uso afecte su capacidad para conducir, así como rebasando los niveles de alcohol en la sangre. Para tal efecto queda prohibido conducir con una alcoholemia superior a 0.25 mg/L en aire espirado o 0.05g/dL en sangre, salvo las siguientes consideraciones:
+VI. La prohibición de conducir vehículos habiendo consumido sustancias psicotrópicas, estupefacientes, incluyendo medicamentos con este efecto y de todos aquellos fármacos cuyo uso afecte su capacidad para conducir, así como rebasando los niveles de alcohol en la sangre. Para tal efecto queda prohibido conducir con una alcoholemia superior a 0.25 mg/L en aire espirado o 0.05g/dL en sangre, salvo las siguientes consideraciones:
 
-Para las personas que conduzcan motocicletas queda prohibido hacerlo con una alcoholemia superior a 0.1 mg/L en aire espirado o 0.02 g/dL en sangre, y
+a) Para las personas que conduzcan motocicletas queda prohibido hacerlo con una alcoholemia superior a 0.1 mg/L en aire espirado o 0.02 g/dL en sangre, y
 
-Para vehículos destinados al transporte de pasajeros y de carga, queda prohibido conducir con cualquier concentración de alcohol por espiración o litro de sangre.
+b) Para vehículos destinados al transporte de pasajeros y de carga, queda prohibido conducir con cualquier concentración de alcohol por espiración o litro de sangre.
 
 *ADICIONADA, P.O. 18 DE JUNIO DE 2025*
 
-Las bicicletas eléctricas, monopatines eléctricos y otros dispositivos de tracción asistida que sean capaces de superar los 25 kilómetros por hora, no podrán circular por vías primarias, de acceso controlado o de alta velocidad, salvo en los casos en que exista infraestructura segregada y segura destinada para su tránsito.
+VII. Las bicicletas eléctricas, monopatines eléctricos y otros dispositivos de tracción asistida que sean capaces de superar los 25 kilómetros por hora, no podrán circular por vías primarias, de acceso controlado o de alta velocidad, salvo en los casos en que exista infraestructura segregada y segura destinada para su tránsito.
 
 ###### Artículo 123 Bis.
 
@@ -1770,53 +1770,53 @@ Las bicicletas eléctricas, monopatines eléctricos y otros dispositivos de trac
 
 Además de las disposiciones contenidas dentro de la presente Ley y otros ordenamientos aplicables, corresponde a las personas usuarias de las motocicletas lo siguiente:
 
-El uso de chaleco o chaqueta que cuando menos tenga el veinte por ciento de material reflejante será obligatorio en cualquier horario para las motocicletas utilizadas para el servicio de mensajería y paquetería, cuando estén prestando aquel servicio.
+I. El uso de chaleco o chaqueta que cuando menos tenga el veinte por ciento de material reflejante será obligatorio en cualquier horario para las motocicletas utilizadas para el servicio de mensajería y paquetería, cuando estén prestando aquel servicio.
 
 Las autoridades competentes deberán realizar campañas de concientización para promover el uso generalizado de la prenda reflejante, principalmente en horario nocturno y cuando las condiciones ambientales dificulten la visibilidad.
 
-Todas las motocicletas, sin excepción, deberán circular en todo momento con las luces encendidas;
+II. Todas las motocicletas, sin excepción, deberán circular en todo momento con las luces encendidas;
 
-No podrán tripular las motocicletas menores de doce años de edad. Adicionalmente y sin perjuicio de lo anterior, queda prohibido transportar en motocicleta personas que no puedan sostenerse por sí mismas;
+III. No podrán tripular las motocicletas menores de doce años de edad. Adicionalmente y sin perjuicio de lo anterior, queda prohibido transportar en motocicleta personas que no puedan sostenerse por sí mismas;
 
-En relación con el contenido de la fracción III del artículo anterior, solo podrá tripular la motocicleta el conductor y, en su caso, el número de acompañantes determinados en la tarjeta de circulación. Para efectos del presente párrafo, queda prohibida la alteración de motocicletas para la ampliación de asientos.
+IV. En relación con el contenido de la fracción III del artículo anterior, solo podrá tripular la motocicleta el conductor y, en su caso, el número de acompañantes determinados en la tarjeta de circulación. Para efectos del presente párrafo, queda prohibida la alteración de motocicletas para la ampliación de asientos.
 
 Para el caso de motocicletas destinadas al servicio de mensajería y paquetería en activo, solo podrá circular la persona conductora.
 
-Las motocicletas que presten servicio de mensajería y paquetería deberán adaptar el dispositivo de reparto de manera que no obstruya la visibilidad de la placa ni de los espejos laterales durante la conducción;
+V. Las motocicletas que presten servicio de mensajería y paquetería deberán adaptar el dispositivo de reparto de manera que no obstruya la visibilidad de la placa ni de los espejos laterales durante la conducción;
 
-Estarán impedidos para realizar maniobras peligrosas, cortes y cambios de circulación abruptos;
+VI. Estarán impedidos para realizar maniobras peligrosas, cortes y cambios de circulación abruptos;
 
-No podrán portar el casco de seguridad cuando desciendan de la motocicleta;
+VII. No podrán portar el casco de seguridad cuando desciendan de la motocicleta;
 
-Deberán circular en medio del carril y no podrán circular dos o más motocicletas en el mismo carril, y
+VIII. Deberán circular en medio del carril y no podrán circular dos o más motocicletas en el mismo carril, y
 
-Reportar de manera inmediata el extravío o robo del distintivo del casco de seguridad otorgado por la autoridad, a través de los mecanismos o sistemas que para el efecto se pongan a su disposición.
+IX. Reportar de manera inmediata el extravío o robo del distintivo del casco de seguridad otorgado por la autoridad, a través de los mecanismos o sistemas que para el efecto se pongan a su disposición.
 
 ###### Artículo 124.
 
 Las normas de circulación que expidan las autoridades estatales y municipales competentes deberán considerar por lo menos los principios generales de circulación siguientes:
 
-La preferencia del paso en el cruce de vías públicas es de personas peatonas, excepto en cruces semaforizados donde el semáforo explícitamente otorgue la preferencia de paso a quienes conducen vehículos; sin perjuicio de que, a las personas en calidad de peatonas en caso de no haber tránsito vehicular, se les permita el cruce. Asimismo, tendrán preferencia peatonal en el caso de vueltas e incorporaciones para vehículos;
+I. La preferencia del paso en el cruce de vías públicas es de personas peatonas, excepto en cruces semaforizados donde el semáforo explícitamente otorgue la preferencia de paso a quienes conducen vehículos; sin perjuicio de que, a las personas en calidad de peatonas en caso de no haber tránsito vehicular, se les permita el cruce. Asimismo, tendrán preferencia peatonal en el caso de vueltas e incorporaciones para vehículos;
 
-El derecho de las personas peatonas a cruzar calles, en puntos no necesariamente señalizados como cruces peatonales en los cuales quienes conduzcan un vehículo deben circular con bajas velocidades y atención al camino, en los siguientes casos:
+II. El derecho de las personas peatonas a cruzar calles, en puntos no necesariamente señalizados como cruces peatonales en los cuales quienes conduzcan un vehículo deben circular con bajas velocidades y atención al camino, en los siguientes casos:
 
-En calles con un carril de circulación;
+a) En calles con un carril de circulación;
 
-En puntos de alta demanda y cruce sistemático de personas peatonas;
+b) En puntos de alta demanda y cruce sistemático de personas peatonas;
 
-En puntos en los que no haya ninguna alternativa mejor de cruce, y
+c) En puntos en los que no haya ninguna alternativa mejor de cruce, y
 
-En entornos escolares, hospitalarios y calles locales.
+d) En entornos escolares, hospitalarios y calles locales.
 
-Las normas de preferencia de paso de vehículos en intersecciones deben ser claras y legibles para todas las personas. A falta de dispositivos y señales de preferencia explicita en el lugar, deben estar en función de la jerarquía de la movilidad, las características de las vías, o el orden de llegada en calles con características semejantes;
+III. Las normas de preferencia de paso de vehículos en intersecciones deben ser claras y legibles para todas las personas. A falta de dispositivos y señales de preferencia explicita en el lugar, deben estar en función de la jerarquía de la movilidad, las características de las vías, o el orden de llegada en calles con características semejantes;
 
-Rebasar otro vehículo sólo por el lado izquierdo; en el caso de vehículos motorizados que adelanten a ciclistas o motociclistas deben otorgar al menos la distancia de 1.50 metros de separación lateral;
+IV. Rebasar otro vehículo sólo por el lado izquierdo; en el caso de vehículos motorizados que adelanten a ciclistas o motociclistas deben otorgar al menos la distancia de 1.50 metros de separación lateral;
 
-Otorgar a ciclistas la condición de conductores de vehículos, para quienes no pueden imponerse restricciones especiales, y podrán circular en los carriles vehiculares ocupando el carril completo, con excepción de su circulación en carriles centrales de vías de acceso controlado cuando existan laterales como opción práctica de circulación;
+V. Otorgar a ciclistas la condición de conductores de vehículos, para quienes no pueden imponerse restricciones especiales, y podrán circular en los carriles vehiculares ocupando el carril completo, con excepción de su circulación en carriles centrales de vías de acceso controlado cuando existan laterales como opción práctica de circulación;
 
-Todos los cruces peatonales sobre vías públicas urbanas serán a nivel de calle o banqueta, excepto en el caso de vías de acceso controlado, y
+VI. Todos los cruces peatonales sobre vías públicas urbanas serán a nivel de calle o banqueta, excepto en el caso de vías de acceso controlado, y
 
-El establecimiento del uso prioritario de la vía a vehículos que presten servicios de emergencia o de seguridad, cuando la situación así lo requiera y sean estos de instituciones públicas o privadas, por lo que deberán estar identificados como tales, y en su caso, contar con la autorización que para tal efecto establecen los ordenamientos legales correspondientes.
+VII. El establecimiento del uso prioritario de la vía a vehículos que presten servicios de emergencia o de seguridad, cuando la situación así lo requiera y sean estos de instituciones públicas o privadas, por lo que deberán estar identificados como tales, y en su caso, contar con la autorización que para tal efecto establecen los ordenamientos legales correspondientes.
 
 Los vehículos de emergencia deben circular con las señales de sonido y luminosas funcionando.
 
@@ -1834,19 +1834,19 @@ Las personas peatonas, ciclistas y usuarias de vehículos no motorizados, que no
 
 En caso de no existir señalamiento, los límites de velocidad en las vías deben mantenerse por debajo de un umbral de seguridad indispensable, para salvaguardar la vida y la integridad de las personas usuarias, por lo que las velocidades máximas en las señales viales y los reglamentos de tránsito no deberán rebasar las siguientes:
 
-20 kilómetros por hora en calles locales, entornos escolares, hospitales, asilos, albergues y casas hogar;
+I. 20 kilómetros por hora en calles locales, entornos escolares, hospitales, asilos, albergues y casas hogar;
 
-30 kilómetros por hora en calles secundarias y calles terciarias;
+II. 30 kilómetros por hora en calles secundarias y calles terciarias;
 
-50 kilómetros por hora en avenidas primarias sin acceso controlado;
+III. 50 kilómetros por hora en avenidas primarias sin acceso controlado;
 
-80 kilómetros por hora en carriles centrales de avenidas de acceso controlado;
+IV. 80 kilómetros por hora en carriles centrales de avenidas de acceso controlado;
 
-80 kilómetros por hora en carreteras estatales fuera de zonas urbanas, 50 km/h dentro de zonas urbanas;
+V. 80 kilómetros por hora en carreteras estatales fuera de zonas urbanas, 50 km/h dentro de zonas urbanas;
 
-110 km/h para automóviles, 95 km/h para autobuses y 80 km/h para transporte de bienes y mercancías en carreteras y autopistas de jurisdicción estatal, y
+VI. 110 km/h para automóviles, 95 km/h para autobuses y 80 km/h para transporte de bienes y mercancías en carreteras y autopistas de jurisdicción estatal, y
 
-Ninguna intersección, independientemente de la naturaleza de la vía, podrá tener una velocidad de operación mayor a 50 km/h en cualquiera de sus accesos.
+VII. Ninguna intersección, independientemente de la naturaleza de la vía, podrá tener una velocidad de operación mayor a 50 km/h en cualquiera de sus accesos.
 
 Son exceptuados los vehículos de emergencia, siempre y cuando cumplan con las señales luminosas y acústicas establecidas en las disposiciones aplicables.
 
@@ -1858,21 +1858,21 @@ Las autoridades estatales y municipales, en el ámbito de sus competencias, esta
 
 Los dispositivos o medios tecnológicos de detección automática pueden ser utilizadas (sic) para cualquier infracción de tránsito que pueda ser identificada a través de una imagen o video, tales como:
 
-Exceso de velocidad;
+a) Exceso de velocidad;
 
-Paso de luz roja;
+b) Paso de luz roja;
 
-Invasión a paso peatonal, a ciclovía y a carril exclusivo para transporte público;
+c) Invasión a paso peatonal, a ciclovía y a carril exclusivo para transporte público;
 
-Vuelta prohibida;
+d) Vuelta prohibida;
 
-Circulación en sentido contrario;
+e) Circulación en sentido contrario;
 
-Uso de distractores al volante;
+f) Uso de distractores al volante;
 
-No uso de cinturón de seguridad, y
+g) No uso de cinturón de seguridad, y
 
-Estacionamiento en lugar prohibido.
+h) Estacionamiento en lugar prohibido.
 
 ###### Artículo 127.
 
@@ -1894,13 +1894,13 @@ A las personas que sean sorprendidas manejando bajo el influjo del alcohol o cua
 
 Para la emisión de acreditación y obtención de licencias y permisos de conducir, las autoridades competentes deberán regular lo siguiente:
 
-Contenidos de los exámenes de valoración integral teórico y práctico de conocimientos y habilidades necesarias, atendiendo a los diferentes tipos de licencias y permisos, así como los requisitos de emisión y renovación;
+I. Contenidos de los exámenes de valoración integral teórico y práctico de conocimientos y habilidades necesarias, atendiendo a los diferentes tipos de licencias y permisos, así como los requisitos de emisión y renovación;
 
-Protocolos para realizar los exámenes, así como para su evaluación;
+II. Protocolos para realizar los exámenes, así como para su evaluación;
 
-Un apartado específico con los requisitos que garantizan que las personas con discapacidad pueden obtener su licencia en igualdad de condiciones, y
+III. Un apartado específico con los requisitos que garantizan que las personas con discapacidad pueden obtener su licencia en igualdad de condiciones, y
 
-Las licencias que expidan las autoridades competentes podrán ser impresas en material plástico o de forma digital, mediante aplicaciones tecnológicas, mismas que permitirán la acreditación de las habilidades y requisitos correspondientes para la conducción del tipo de vehículo de que se trate y tendrán plena validez de conformidad con lo establecido en la Ley General de la materia.
+IV. Las licencias que expidan las autoridades competentes podrán ser impresas en material plástico o de forma digital, mediante aplicaciones tecnológicas, mismas que permitirán la acreditación de las habilidades y requisitos correspondientes para la conducción del tipo de vehículo de que se trate y tendrán plena validez de conformidad con lo establecido en la Ley General de la materia.
 
 ##### Sección TERCERA · VERIFICACIÓN E INSPECCIÓN VEHICULAR
 
@@ -1936,23 +1936,23 @@ La sensibilización en materia de movilidad y seguridad vial tiene como objetivo
 
 Las políticas, programas, campañas y acciones de sensibilización sobre movilidad y seguridad vial deberán observar los siguientes criterios:
 
-Mensajes sustentados en evidencia científica y territorial;
+I. Mensajes sustentados en evidencia científica y territorial;
 
-Explicación de las causas y consecuencias en materia de movilidad y seguridad vial;
+II. Explicación de las causas y consecuencias en materia de movilidad y seguridad vial;
 
-Adopción de prácticas que propicien un ambiente seguro para la movilidad activa y no motorizada;
-
-*REFORMADA, P.O. 18 DE JUNIO DE 2025*
-
-Respeto entre las personas usuarias de la vía y hacia las Autoridades Competentes que atienden la seguridad vial en el Estado y en los municipios y prestadores de servicio de transporte público de pasajeros;
+III. Adopción de prácticas que propicien un ambiente seguro para la movilidad activa y no motorizada;
 
 *REFORMADA, P.O. 18 DE JUNIO DE 2025*
 
-La importancia de contar con vehículos regulares y ejercer una movilidad ordenada que se ajuste a lo dispuesto dentro de la presente ley y demás disposiciones aplicables, así como de denunciar en caso de robo de unidades o aditamentos viales para evitar el suplanto de identidad y la comisión de delitos, y
+IV. Respeto entre las personas usuarias de la vía y hacia las Autoridades Competentes que atienden la seguridad vial en el Estado y en los municipios y prestadores de servicio de transporte público de pasajeros;
+
+*REFORMADA, P.O. 18 DE JUNIO DE 2025*
+
+V. La importancia de contar con vehículos regulares y ejercer una movilidad ordenada que se ajuste a lo dispuesto dentro de la presente ley y demás disposiciones aplicables, así como de denunciar en caso de robo de unidades o aditamentos viales para evitar el suplanto de identidad y la comisión de delitos, y
 
 *ADICIONADA, P.O. 18 DE JUNIO DE 2025*
 
-Importancia de la incorporación de la perspectiva de género, así como del trato digno y no discriminación hacia grupos en situación de vulnerabilidad.
+VI. Importancia de la incorporación de la perspectiva de género, así como del trato digno y no discriminación hacia grupos en situación de vulnerabilidad.
 
 ###### Artículo 135.
 
@@ -1960,21 +1960,21 @@ La educación en materia de movilidad y seguridad vial tiene como objetivo trans
 
 Las políticas, programas, campañas y acciones de educación en materia de movilidad y seguridad vial deberán observar los siguientes criterios:
 
-Desarrollar contenidos sobre los factores de riesgo en la movilidad y seguridad vial;
+I. Desarrollar contenidos sobre los factores de riesgo en la movilidad y seguridad vial;
 
-Concientizar, especialmente a los conductores de vehículos motorizados, del conocimiento y respeto por las normas de tránsito y dispositivos para el control del tránsito vial por parte de todas las personas usuarias de la vía;
+II. Concientizar, especialmente a los conductores de vehículos motorizados, del conocimiento y respeto por las normas de tránsito y dispositivos para el control del tránsito vial por parte de todas las personas usuarias de la vía;
 
-Priorizar el uso de la infraestructura para la movilidad conforme a la jerarquía de la movilidad establecida en esta Ley;
+III. Priorizar el uso de la infraestructura para la movilidad conforme a la jerarquía de la movilidad establecida en esta Ley;
 
-Informar y fomentar el respeto irrestricto de la ciudadanía, personas operadoras de los sistemas de movilidad y autoridades a las niñas, adolescentes y mujeres en la vía pública, con el fin de prevenir y erradicar las violencias de género en sus desplazamientos por las vías;
+IV. Informar y fomentar el respeto irrestricto de la ciudadanía, personas operadoras de los sistemas de movilidad y autoridades a las niñas, adolescentes y mujeres en la vía pública, con el fin de prevenir y erradicar las violencias de género en sus desplazamientos por las vías;
 
-Informar y fomentar el respeto irrestricto de la ciudadanía, personas operadoras de los sistemas de movilidad y autoridades a las personas con discapacidad y con movilidad limitada;
+V. Informar y fomentar el respeto irrestricto de la ciudadanía, personas operadoras de los sistemas de movilidad y autoridades a las personas con discapacidad y con movilidad limitada;
 
-Adoptar desplazamientos sustentables promoviendo la movilidad activa y no motorizada;
+VI. Adoptar desplazamientos sustentables promoviendo la movilidad activa y no motorizada;
 
-Fomentar el cumplimiento de los programas de verificación y protección al medio ambiente, y
+VII. Fomentar el cumplimiento de los programas de verificación y protección al medio ambiente, y
 
-Promover la participación ciudadana de manera igualitaria e incluyente, involucrando activamente a la población en el mejoramiento de su entorno social.
+VIII. Promover la participación ciudadana de manera igualitaria e incluyente, involucrando activamente a la población en el mejoramiento de su entorno social.
 
 ##### Sección QUINTA · DEL USO EXTRAORDINARIO DE LA VIALIDAD
 
@@ -2036,9 +2036,9 @@ En caso de circulación de vehículos que representen un peligro, se deberán ob
 
 Además de las contempladas en los reglamentos correspondientes, las autoridades en materia de vialidad están obligadas a lo siguiente:
 
-Dar aviso oportuno a los usuarios, sobre el bloqueo o uso extraordinario de la vialidad, utilizando cualquier medio de comunicación, y
+I. Dar aviso oportuno a los usuarios, sobre el bloqueo o uso extraordinario de la vialidad, utilizando cualquier medio de comunicación, y
 
-Tomar las medidas necesarias para dar a conocer de manera oportuna las rutas alternativas de las vías de comunicación cuando existan obras públicas que no permitan el acceso a estas, o se esté dando uso extraordinario a la vialidad.
+II. Tomar las medidas necesarias para dar a conocer de manera oportuna las rutas alternativas de las vías de comunicación cuando existan obras públicas que no permitan el acceso a estas, o se esté dando uso extraordinario a la vialidad.
 
 #### Capítulo II · ATENCIÓN DE LOS SINIESTROS DE TRÁNSITO
 
@@ -2100,19 +2100,19 @@ La información y registros generados en relación con la atención médica preh
 
 Sin perjuicio de lo establecido en la Ley de Víctimas del Estado de Puebla, en todo proceso de carácter penal o civil que se lleve a cabo como consecuencia de un siniestro de tránsito, las autoridades competentes deberán garantizar a las víctimas los siguientes derechos:
 
-Recibir la información, orientación y asesoría para su eficaz atención y protección, a fin de que puedan tomar decisiones informadas y ejercer de manera efectiva todos sus derechos;
+I. Recibir la información, orientación y asesoría para su eficaz atención y protección, a fin de que puedan tomar decisiones informadas y ejercer de manera efectiva todos sus derechos;
 
-Recibir gratuitamente la asistencia de un intérprete o traductor de su lengua, en caso de que no comprendan el idioma español o tenga discapacidad auditiva, verbal o visual;
+II. Recibir gratuitamente la asistencia de un intérprete o traductor de su lengua, en caso de que no comprendan el idioma español o tenga discapacidad auditiva, verbal o visual;
 
-Recibir un trato de respeto a su dignidad, evitando su revictimización y cualquier elemento o situación que impida o dificulte el ejercicio de sus derechos;
+III. Recibir un trato de respeto a su dignidad, evitando su revictimización y cualquier elemento o situación que impida o dificulte el ejercicio de sus derechos;
 
-Respetar su privacidad e intimidad, evitando la divulgación de la información contenida en los procesos administrativos, civiles y penales que puedan violentarla;
+IV. Respetar su privacidad e intimidad, evitando la divulgación de la información contenida en los procesos administrativos, civiles y penales que puedan violentarla;
 
-Recibir atención médica y psicológica;
+V. Recibir atención médica y psicológica;
 
-A la reparación del daño que se le haya causado, para lo cual los procedimientos deben considerar las condiciones de vulnerabilidad que les afecten, y
+VI. A la reparación del daño que se le haya causado, para lo cual los procedimientos deben considerar las condiciones de vulnerabilidad que les afecten, y
 
-A la exención total del pago de las cuotas por los conceptos de arrastre, salvamento y depósito de vehículos no motorizados, que en su caso pudieran causarse.
+VII. A la exención total del pago de las cuotas por los conceptos de arrastre, salvamento y depósito de vehículos no motorizados, que en su caso pudieran causarse.
 
 Para tal efecto, las autoridades emitirán protocolos de actuación obligatoria dirigida a sus servidores públicos encaminados a garantizar estos derechos.
 
@@ -2172,17 +2172,17 @@ La Secretaría y las autoridades municipales, en el ámbito de su competencia co
 
 *REFORMADA, P.O. 28 DE FEBRERO DE 2025*
 
-Apercibimientos: Medida preventiva, mediante el cual se señala a la persona infractora la omisión o falta en el cumplimiento de sus obligaciones, conminándola a corregirlas, con la advertencia de que en caso contrario se hará acreedora a una sanción;
+I. Apercibimientos: Medida preventiva, mediante el cual se señala a la persona infractora la omisión o falta en el cumplimiento de sus obligaciones, conminándola a corregirlas, con la advertencia de que en caso contrario se hará acreedora a una sanción;
 
 *REFORMADA, P.O. 28 DE FEBRERO DE 2025*
 
-Multa: Imposición de una sanción económica a la persona infractora o a la persona propietaria de la unidad vehicular con la cual se comete la infracción. Tratándose de unidades destinadas al transporte público en sus distintas modalidades, la sanción podrá aplicarse a la persona concesionaria o a la persona permisionaria, la cual podrá ser de hasta mil Unidades de Medida y Actualización;
+II. Multa: Imposición de una sanción económica a la persona infractora o a la persona propietaria de la unidad vehicular con la cual se comete la infracción. Tratándose de unidades destinadas al transporte público en sus distintas modalidades, la sanción podrá aplicarse a la persona concesionaria o a la persona permisionaria, la cual podrá ser de hasta mil Unidades de Medida y Actualización;
 
 *REFORMADA, P.O. 28 DE FEBRERO DE 2025*
 
-Jornadas de trabajo en favor de la comunidad: Imposición de una sanción que consiste en la prestación de servicios no remunerados, en instituciones públicas, educativas, de asistencia y/o de servicio social; o en actividades provechosas de diversa índole que beneficien a la población, Las jornadas de trabajo a favor de la comunidad se realizarán en periodos distintos al horario de las labores que represente la fuente de ingresos para la subsistencia de la persona sancionada y la de su familia, y
+III. Jornadas de trabajo en favor de la comunidad: Imposición de una sanción que consiste en la prestación de servicios no remunerados, en instituciones públicas, educativas, de asistencia y/o de servicio social; o en actividades provechosas de diversa índole que beneficien a la población, Las jornadas de trabajo a favor de la comunidad se realizarán en periodos distintos al horario de las labores que represente la fuente de ingresos para la subsistencia de la persona sancionada y la de su familia, y
 
-Cancelación de la licencia en los supuestos previstos por las leyes. La cancelación de la licencia podrá ser definitiva o por tiempo determinado.
+IV. Cancelación de la licencia en los supuestos previstos por las leyes. La cancelación de la licencia podrá ser definitiva o por tiempo determinado.
 
 *REFORMADO, P.O. 28 DE FEBRERO DE 2025*
 
@@ -2216,11 +2216,11 @@ El procedimiento a través del cual se impondrán las sanciones por conductas qu
 
 *REFORMADA, P.O. 28 DE FEBRERO DE 2025*
 
-Las boletas de infracción contendrán el nombre y domicilio del propietario del vehículo de conformidad con el Registro Vehicular correspondiente; placa, marca y modelo del vehículo; lugar, fecha y hora en que fue cometida la infracción; descripción y calificación de la misma, y la especificación de las disposiciones violadas, así como nombre y firma de las Autoridades Competentes que intervengan;
+I. Las boletas de infracción contendrán el nombre y domicilio del propietario del vehículo de conformidad con el Registro Vehicular correspondiente; placa, marca y modelo del vehículo; lugar, fecha y hora en que fue cometida la infracción; descripción y calificación de la misma, y la especificación de las disposiciones violadas, así como nombre y firma de las Autoridades Competentes que intervengan;
 
-La prueba física que arroje el dispositivo tecnológico en la cual conste la conducta infractora se contendrá en la boleta de infracción, y
+II. La prueba física que arroje el dispositivo tecnológico en la cual conste la conducta infractora se contendrá en la boleta de infracción, y
 
-Se notificará dicha boleta de infracción en el domicilio de la persona que aparezca como propietario del vehículo.
+III. Se notificará dicha boleta de infracción en el domicilio de la persona que aparezca como propietario del vehículo.
 
 *REFORMADO, P.O. 28 DE FEBRERO DE 2025*
 
@@ -2244,13 +2244,13 @@ La presentación del recurso de inconformidad suspenderá el plazo para el pago 
 
 La suspensión mencionada en el artículo anterior dejará de surtir efectos cuando el recurso:
 
-Se deseche o se tenga por no interpuesto;
+I. Se deseche o se tenga por no interpuesto;
 
-Se declare improcedente;
+II. Se declare improcedente;
 
-Se sobresea, o
+III. Se sobresea, o
 
-Se confirme la validez del acto impugnado.
+IV. Se confirme la validez del acto impugnado.
 
 ## TRANSITORIOS
 

@@ -28,19 +28,19 @@ audit_date: '2026-12-19'
 
 Este Código rige en el orden municipal del Estado de Veracruz de Ignacio de la Llave, y tiene por objeto reglamentar:
 
-La planeación, programación y presupuestación del gasto público;
+I. La planeación, programación y presupuestación del gasto público;
 
-La administración financiera y tributaria de la Hacienda Municipal;
+II. La administración financiera y tributaria de la Hacienda Municipal;
 
-Las normas que regulan las contribuciones, aprovechamientos y productos;
+III. Las normas que regulan las contribuciones, aprovechamientos y productos;
 
-La administración de los recursos humanos, financieros y materiales;
+IV. La administración de los recursos humanos, financieros y materiales;
 
-La integración de la cuenta pública municipal;
+V. La integración de la cuenta pública municipal;
 
-La administración y contratación de su deuda pública; y
+VI. La administración y contratación de su deuda pública; y
 
-El dominio y la administración de sus bienes.
+VII. El dominio y la administración de sus bienes.
 
 *REFORMADO [N. DE E. ADICIONADO], G.O. 9 DE ENERO DE 2007*
 
@@ -58,73 +58,73 @@ Este Código fija las bases administrativas que observarán los ayuntamientos qu
 
 Para los efectos de este Código se entenderá por:
 
-Administración Pública Municipal: El conjunto de instituciones gubernamentales que aplican políticas, normas, técnicas, sistemas y procedimientos, a través de los cuales se prestan servicios que demanda la sociedad, en cumplimiento a las atribuciones que las Constituciones Federal y Estatal confieren al Ayuntamiento;
+I. Administración Pública Municipal: El conjunto de instituciones gubernamentales que aplican políticas, normas, técnicas, sistemas y procedimientos, a través de los cuales se prestan servicios que demanda la sociedad, en cumplimiento a las atribuciones que las Constituciones Federal y Estatal confieren al Ayuntamiento;
 
-Autoridades fiscales: Aquellas a las que se refiere el artículo 14 de este Código;
+II. Autoridades fiscales: Aquellas a las que se refiere el artículo 14 de este Código;
 
-Ayuntamiento: El Cuerpo Colegiado integrado por el Presidente Municipal, Síndico y Regidores, elegidos en términos de la legislación aplicable.
+III. Ayuntamiento: El Cuerpo Colegiado integrado por el Presidente Municipal, Síndico y Regidores, elegidos en términos de la legislación aplicable.
 
 En los casos en que el órgano de gobierno sea un Concejo Municipal, le serán aplicables las disposiciones de este Código referidas al Ayuntamiento.
 
-Cabildo: El órgano deliberativo del Ayuntamiento de cada uno de los Municipios del Estado, conformado por la reunión de Ediles y del Secretario que da fe, y que resuelve, de manera colegiada, los asuntos relativos al ejercicio de sus atribuciones de gobierno, políticas y administrativas;
+IV. Cabildo: El órgano deliberativo del Ayuntamiento de cada uno de los Municipios del Estado, conformado por la reunión de Ediles y del Secretario que da fe, y que resuelve, de manera colegiada, los asuntos relativos al ejercicio de sus atribuciones de gobierno, políticas y administrativas;
 
 *REFORMADA POR ARTÍCULOS TERCERO Y CUARTO TRANSITORIOS DEL DECRETO CONSTITUCIONAL NÚMERO 547, G.O. 18 DE MARZO DE 2003*
 
-Código de Procedimientos Administrativos: El Código de Procedimientos Administrativos para el Estado de Veracruz de Ignacio de la Llave;
+V. Código de Procedimientos Administrativos: El Código de Procedimientos Administrativos para el Estado de Veracruz de Ignacio de la Llave;
 
-Comisión de Hacienda: La Comisión de Hacienda y Patrimonio Municipal del Ayuntamiento;
-
-*REFORMADA POR ARTÍCULOS TERCERO Y CUARTO TRANSITORIOS DEL DECRETO CONSTITUCIONAL NÚMERO 547, G.O. 18 DE MARZO DE 2003*
-
-Congreso: El Congreso del Estado de Veracruz de Ignacio de la Llave;
-
-Contribuyente: Persona física o moral obligada al pago de las contribuciones municipales, al haber actualizado el supuesto previsto por las leyes fiscales;
-
-Dependencias: Los órganos de la Administración Pública Centralizada del Ayuntamiento;
-
-Entidades: Los organismos públicos descentralizados, los fideicomisos públicos municipales y las empresas de participación municipal mayoritaria, de la administración pública paramunicipal;
-
-Erario: Conjunto de recursos monetarios y medios de pago que tiene el Municipio, para el cumplimiento de sus fines;
-
-Fisco: La autoridad fiscal u organismo encargado de recaudar o realizar el cobro coactivo de los ingresos del Municipio;
+VI. Comisión de Hacienda: La Comisión de Hacienda y Patrimonio Municipal del Ayuntamiento;
 
 *REFORMADA POR ARTÍCULOS TERCERO Y CUARTO TRANSITORIOS DEL DECRETO CONSTITUCIONAL NÚMERO 547, G.O. 18 DE MARZO DE 2003*
 
-Gaceta Oficial: El órgano informativo oficial del Gobierno del Estado de Veracruz de Ignacio de la Llave;
+VII. Congreso: El Congreso del Estado de Veracruz de Ignacio de la Llave;
+
+VIII. Contribuyente: Persona física o moral obligada al pago de las contribuciones municipales, al haber actualizado el supuesto previsto por las leyes fiscales;
+
+IX. Dependencias: Los órganos de la Administración Pública Centralizada del Ayuntamiento;
+
+X. Entidades: Los organismos públicos descentralizados, los fideicomisos públicos municipales y las empresas de participación municipal mayoritaria, de la administración pública paramunicipal;
+
+XI. Erario: Conjunto de recursos monetarios y medios de pago que tiene el Municipio, para el cumplimiento de sus fines;
+
+XII. Fisco: La autoridad fiscal u organismo encargado de recaudar o realizar el cobro coactivo de los ingresos del Municipio;
 
 *REFORMADA POR ARTÍCULOS TERCERO Y CUARTO TRANSITORIOS DEL DECRETO CONSTITUCIONAL NÚMERO 547, G.O. 18 DE MARZO DE 2003*
 
-Gobierno del Estado: El Gobierno del Estado de Veracruz de Ignacio de la Llave;
+XIII. Gaceta Oficial: El órgano informativo oficial del Gobierno del Estado de Veracruz de Ignacio de la Llave;
 
 *REFORMADA POR ARTÍCULOS TERCERO Y CUARTO TRANSITORIOS DEL DECRETO CONSTITUCIONAL NÚMERO 547, G.O. 18 DE MARZO DE 2003*
 
-Ley de Catastro: La Ley de Catastro del Estado de Veracruz de Ignacio de la Llave;
-
-Ley de Coordinación Fiscal: La Ley de Coordinación Fiscal en el ámbito federal;
+XIV. Gobierno del Estado: El Gobierno del Estado de Veracruz de Ignacio de la Llave;
 
 *REFORMADA POR ARTÍCULOS TERCERO Y CUARTO TRANSITORIOS DEL DECRETO CONSTITUCIONAL NÚMERO 547, G.O. 18 DE MARZO DE 2003*
 
-Municipio: Cualquiera de los Municipios del Estado de Veracruz de Ignacio de la Llave;
+XV. Ley de Catastro: La Ley de Catastro del Estado de Veracruz de Ignacio de la Llave;
 
-Oficina Ejecutora: La oficina de Ejecución Fiscal de la Tesorería o su equivalente, encargada del cobro coactivo de un crédito fiscal;
+XVI. Ley de Coordinación Fiscal: La Ley de Coordinación Fiscal en el ámbito federal;
 
-Presidente: El Presidente Municipal del Ayuntamiento;
+*REFORMADA POR ARTÍCULOS TERCERO Y CUARTO TRANSITORIOS DEL DECRETO CONSTITUCIONAL NÚMERO 547, G.O. 18 DE MARZO DE 2003*
 
-Reglas, normas o disposiciones de carácter general: Aquellas que el Cabildo apruebe y publique, de conformidad por lo establecido por este Código, para conceder derechos o imponer obligaciones a los sujetos pasivos de la relación tributaria;
+XVII. Municipio: Cualquiera de los Municipios del Estado de Veracruz de Ignacio de la Llave;
 
-Síndico: El Síndico del Ayuntamiento;
+XVIII. Oficina Ejecutora: La oficina de Ejecución Fiscal de la Tesorería o su equivalente, encargada del cobro coactivo de un crédito fiscal;
+
+XIX. Presidente: El Presidente Municipal del Ayuntamiento;
+
+XX. Reglas, normas o disposiciones de carácter general: Aquellas que el Cabildo apruebe y publique, de conformidad por lo establecido por este Código, para conceder derechos o imponer obligaciones a los sujetos pasivos de la relación tributaria;
+
+XXI. Síndico: El Síndico del Ayuntamiento;
 
 *REFORMADA, G.O. 15 DE MARZO DE 2017*
 
-Tesorería: La Tesorería del Ayuntamiento:
+XXII. Tesorería: La Tesorería del Ayuntamiento:
 
 *REFORMADA, G.O. 15 DE MARZO DE 2017*
 
-Tesorero: El Titular de la Tesorería del Ayuntamiento; y
+XXIII. Tesorero: El Titular de la Tesorería del Ayuntamiento; y
 
 *ADICIONADA, G.O. 15 DE MARZO DE 2017*
 
-Zona Económica Especial: Al área geográfica del territorio nacional, determinada en forma unitaria o por secciones, sujeta al régimen especial previsto en la Ley Federal de Zonas Económicas Especiales, en la cual se podrán realizar Actividades Económicas Productivas.
+XXIV. Zona Económica Especial: Al área geográfica del territorio nacional, determinada en forma unitaria o por secciones, sujeta al régimen especial previsto en la Ley Federal de Zonas Económicas Especiales, en la cual se podrán realizar Actividades Económicas Productivas.
 
 ###### Artículo 3.
 
@@ -176,11 +176,11 @@ La aplicación de las disposiciones de este Libro corresponde al Ayuntamiento, p
 
 Para los efectos de este Código se consideran leyes fiscales municipales:
 
-El presente Código;
+I. El presente Código;
 
-La Ley de Ingresos del Municipio; y
+II. La Ley de Ingresos del Municipio; y
 
-Los demás ordenamientos de naturaleza fiscal, que aplique el Municipio, por prever disposiciones de su competencia, o las que deba ejercer como consecuencia de la suscripción de convenios.
+III. Los demás ordenamientos de naturaleza fiscal, que aplique el Municipio, por prever disposiciones de su competencia, o las que deba ejercer como consecuencia de la suscripción de convenios.
 
 La aplicación de los ordenamientos a que se refiere este artículo corresponde a las autoridades fiscales.
 
@@ -198,19 +198,19 @@ Cuando las leyes fiscales establezcan que las contribuciones se calcularán por 
 
 En el Municipio son autoridades fiscales:
 
-El Ayuntamiento;
+I. El Ayuntamiento;
 
-El Presidente;
+II. El Presidente;
 
-El Tesorero y, en su caso, quien ejerza la función de ejecución fiscal;
+III. El Tesorero y, en su caso, quien ejerza la función de ejecución fiscal;
 
-Los titulares de organismos públicos descentralizados o de empresas de participación municipal, que tengan bajo su responsabilidad la prestación de servicios públicos, cuando realicen funciones de recaudación de ingresos municipales;
+IV. Los titulares de organismos públicos descentralizados o de empresas de participación municipal, que tengan bajo su responsabilidad la prestación de servicios públicos, cuando realicen funciones de recaudación de ingresos municipales;
 
-Los demás servidores públicos que auxilien a la Tesorería en el ejercicio de sus atribuciones, a los que las leyes y convenios confieren facultades específicas en materia de hacienda municipal o las reciban por delegación expresa de las autoridades señaladas en este artículo; y
+V. Los demás servidores públicos que auxilien a la Tesorería en el ejercicio de sus atribuciones, a los que las leyes y convenios confieren facultades específicas en materia de hacienda municipal o las reciban por delegación expresa de las autoridades señaladas en este artículo; y
 
 *REFORMADA POR ARTÍCULOS TERCERO Y CUARTO TRANSITORIOS DEL DECRETO CONSTITUCIONAL NÚMERO 547, G.O. 18 DE MARZO DE 2003*
 
-Las que así considera el Código Financiero para el Estado de Veracruz de Ignacio de la Llave, cuando actúen en términos de los convenios que, al efecto, celebren el Gobierno del Estado y el Municipio.
+VI. Las que así considera el Código Financiero para el Estado de Veracruz de Ignacio de la Llave, cuando actúen en términos de los convenios que, al efecto, celebren el Gobierno del Estado y el Municipio.
 
 Las autoridades fiscales ejercerán sus facultades en la forma y los términos señalados en las disposiciones legales y reglamentarias, decretos o acuerdos delegatorios específicos.
 
@@ -234,13 +234,13 @@ Los ingresos del Municipio son las percepciones en dinero, especie, crédito, se
 
 La Hacienda Municipal percibirá en cada ejercicio fiscal los ingresos provenientes de:
 
-La recaudación de contribuciones municipales;
+I. La recaudación de contribuciones municipales;
 
-Los productos y aprovechamientos;
+II. Los productos y aprovechamientos;
 
-Las transferencias de recursos por concepto de participaciones y aportaciones federales; y
+III. Las transferencias de recursos por concepto de participaciones y aportaciones federales; y
 
-Los demás que establezca el presente Código, las leyes aplicables y los convenios celebrados con la Federación, el Estado, otras Entidades Federativas, Municipios y los particulares.
+IV. Los demás que establezca el presente Código, las leyes aplicables y los convenios celebrados con la Federación, el Estado, otras Entidades Federativas, Municipios y los particulares.
 
 La Ley de Ingresos estimará, en lo procedente, el monto global de los ingresos que, por cada uno de estos conceptos, obtendrá el Municipio durante el ejercicio fiscal de que se trate.
 
@@ -248,19 +248,19 @@ La Ley de Ingresos estimará, en lo procedente, el monto global de los ingresos 
 
 Los ingresos públicos del Municipio se dividen en:
 
-Ordinarios: los previstos en la Ley de Ingresos; y
+I. Ordinarios: los previstos en la Ley de Ingresos; y
 
-Extraordinarios: los aprobados por el Congreso o los derivados de disposiciones administrativas, para atender erogaciones imprevistas o por derivarse de normas o actos posteriores al inicio de un ejercicio fiscal.
+II. Extraordinarios: los aprobados por el Congreso o los derivados de disposiciones administrativas, para atender erogaciones imprevistas o por derivarse de normas o actos posteriores al inicio de un ejercicio fiscal.
 
 ###### Artículo 20.
 
 Las contribuciones se clasifican en:
 
-Impuestos: Son las contribuciones establecidas en ley que deben pagar las personas físicas o morales que se encuentren en la situación jurídica o de hecho prevista por la misma, y que sean distintas de las señaladas en las fracciones II y III de este artículo;
+I. Impuestos: Son las contribuciones establecidas en ley que deben pagar las personas físicas o morales que se encuentren en la situación jurídica o de hecho prevista por la misma, y que sean distintas de las señaladas en las fracciones II y III de este artículo;
 
-Derechos: Son las contribuciones establecidas en ley por recibir servicios que prestan las dependencias y entidades de la Administración Pública Municipal, en sus funciones de derecho público, así como por el uso o disfrute de los bienes del dominio público del Municipio, salvo en los casos que dichos bienes o servicios se encuentren concesionados a particulares para su explotación; y
+II. Derechos: Son las contribuciones establecidas en ley por recibir servicios que prestan las dependencias y entidades de la Administración Pública Municipal, en sus funciones de derecho público, así como por el uso o disfrute de los bienes del dominio público del Municipio, salvo en los casos que dichos bienes o servicios se encuentren concesionados a particulares para su explotación; y
 
-Contribuciones por mejoras: Son las establecidas en este Código, a cargo de las personas físicas o morales que, con independencia de la utilidad general, obtengan un beneficio diferencial particular derivado de la realización de obras públicas.
+III. Contribuciones por mejoras: Son las establecidas en este Código, a cargo de las personas físicas o morales que, con independencia de la utilidad general, obtengan un beneficio diferencial particular derivado de la realización de obras públicas.
 
 ###### Artículo 21.
 
@@ -330,15 +330,15 @@ En los plazos establecidos por períodos se computarán todos los días. Cuando 
 
 Las autoridades fiscales municipales tendrán las atribuciones que establece el Código de Procedimientos Administrativos en materia de:
 
-Requisitos de los actos y procedimientos administrativos;
+I. Requisitos de los actos y procedimientos administrativos;
 
-Procedimiento administrativo ordinario;
+II. Procedimiento administrativo ordinario;
 
-Procedimientos administrativos especiales de visitas de verificación, visitas domiciliarias, control de obligaciones y determinación presuntiva;
+III. Procedimientos administrativos especiales de visitas de verificación, visitas domiciliarias, control de obligaciones y determinación presuntiva;
 
-Procedimiento administrativo de ejecución; y
+IV. Procedimiento administrativo de ejecución; y
 
-Recurso de revocación y demás medios de impugnación.
+V. Recurso de revocación y demás medios de impugnación.
 
 ### Título SEGUNDO · DE LOS CRÉDITOS FISCALES
 
@@ -354,49 +354,49 @@ Es tercero, en una relación jurídico tributaria, toda persona que no intervien
 
 Son responsables solidarios con los sujetos pasivos:
 
-Quienes manifiesten su voluntad de asumir responsabilidad solidaria;
+I. Quienes manifiesten su voluntad de asumir responsabilidad solidaria;
 
-Los copropietarios, coposeedores o los participantes en derechos mancomunados, respecto de los créditos fiscales, derivados del bien o derecho en común y hasta por el monto del valor de éste. Se exceptúa de esta responsabilidad a los condóminos.
+II. Los copropietarios, coposeedores o los participantes en derechos mancomunados, respecto de los créditos fiscales, derivados del bien o derecho en común y hasta por el monto del valor de éste. Se exceptúa de esta responsabilidad a los condóminos.
 
 Por el excedente de los créditos fiscales, cada uno quedará obligado en la proporción que le corresponda en el bien o derecho mancomunado;
 
-Las personas a quienes se imponga la obligación de retener o recaudar créditos fiscales a cargo de contribuyentes, hasta por el monto total de las contribuciones;
+III. Las personas a quienes se imponga la obligación de retener o recaudar créditos fiscales a cargo de contribuyentes, hasta por el monto total de las contribuciones;
 
-Los legatarios, donatarios y herederos a título particular, respecto de los créditos fiscales causados en relación con los bienes o negociaciones que se les hubieren transferido, hasta por el monto de éstos;
+IV. Los legatarios, donatarios y herederos a título particular, respecto de los créditos fiscales causados en relación con los bienes o negociaciones que se les hubieren transferido, hasta por el monto de éstos;
 
-Los terceros que, para garantizar créditos fiscales a cargo de los contribuyentes, constituyan depósito, prenda o hipoteca o permitan el embargo de bienes de su propiedad, hasta por el valor de los otorgados en garantía;
+V. Los terceros que, para garantizar créditos fiscales a cargo de los contribuyentes, constituyan depósito, prenda o hipoteca o permitan el embargo de bienes de su propiedad, hasta por el valor de los otorgados en garantía;
 
-Las personas físicas o morales que adquieran bienes o negociaciones que reporten créditos exigibles a favor del erario municipal y que correspondan a períodos anteriores a la fecha de adquisición, hasta por el valor de la negociación;
+VI. Las personas físicas o morales que adquieran bienes o negociaciones que reporten créditos exigibles a favor del erario municipal y que correspondan a períodos anteriores a la fecha de adquisición, hasta por el valor de la negociación;
 
-Los servidores públicos, Notarios, Corredores y demás fedatarios públicos que autoricen algún acto jurídico, expidan testimonios o den trámite a algún documento generador de obligaciones fiscales de pago, si no se cercioran de que se han cubierto los impuestos, derechos y productos respectivos, o no den cumplimiento a las disposiciones correspondientes que regulan el pago de la contribución respectiva;
+VII. Los servidores públicos, Notarios, Corredores y demás fedatarios públicos que autoricen algún acto jurídico, expidan testimonios o den trámite a algún documento generador de obligaciones fiscales de pago, si no se cercioran de que se han cubierto los impuestos, derechos y productos respectivos, o no den cumplimiento a las disposiciones correspondientes que regulan el pago de la contribución respectiva;
 
-Las instituciones de crédito autorizadas para llevar a cabo operaciones fiduciarias, respecto de los créditos fiscales que se hubieran causado, derivados de la actividad objeto del contrato de fideicomiso, hasta donde alcance el patrimonio fideicomitido, así como por los avisos y declaraciones que deban presentar los contribuyentes con quienes operen, en relación con dicho patrimonio;
+VIII. Las instituciones de crédito autorizadas para llevar a cabo operaciones fiduciarias, respecto de los créditos fiscales que se hubieran causado, derivados de la actividad objeto del contrato de fideicomiso, hasta donde alcance el patrimonio fideicomitido, así como por los avisos y declaraciones que deban presentar los contribuyentes con quienes operen, en relación con dicho patrimonio;
 
-Los representantes de los contribuyentes que, para cubrir créditos fiscales, hayan librado cheques sin tener fondos disponibles o que, teniéndolos, dispongan de ellos antes de que venza el plazo de su presentación;
+IX. Los representantes de los contribuyentes que, para cubrir créditos fiscales, hayan librado cheques sin tener fondos disponibles o que, teniéndolos, dispongan de ellos antes de que venza el plazo de su presentación;
 
-Los servidores públicos municipales que acepten cheques en pago de créditos fiscales que no cumplan los requisitos a que se refiere el artículo 43 de este ordenamiento;
+X. Los servidores públicos municipales que acepten cheques en pago de créditos fiscales que no cumplan los requisitos a que se refiere el artículo 43 de este ordenamiento;
 
-La persona o personas que tengan conferida la dirección general, la gerencia general o la administración única, o cualquiera que sea el nombre con que se le designe, de las personas morales, por las contribuciones causadas o no retenidas por las mismas durante su gestión, así como por las que debieron pagarse o enterarse durante ésta, en la parte del interés fiscal que no alcance a ser garantizada con los bienes de la persona moral que dirigen.
+XI. La persona o personas que tengan conferida la dirección general, la gerencia general o la administración única, o cualquiera que sea el nombre con que se le designe, de las personas morales, por las contribuciones causadas o no retenidas por las mismas durante su gestión, así como por las que debieron pagarse o enterarse durante ésta, en la parte del interés fiscal que no alcance a ser garantizada con los bienes de la persona moral que dirigen.
 
 Los representantes de personas físicas serán responsables solidarios en los mismos términos a que se refiere esta fracción;
 
-Los socios o accionistas, respecto de las contribuciones que se hubieran causado en relación con las actividades realizadas por la persona moral, cuando tenían tal calidad, en la parte del interés fiscal que no alcance a ser garantizada con los bienes de la misma, sin que la responsabilidad exceda de la participación que tenían en el capital o patrimonio de la persona moral durante el período o a la fecha de que se trate;
+XII. Los socios o accionistas, respecto de las contribuciones que se hubieran causado en relación con las actividades realizadas por la persona moral, cuando tenían tal calidad, en la parte del interés fiscal que no alcance a ser garantizada con los bienes de la misma, sin que la responsabilidad exceda de la participación que tenían en el capital o patrimonio de la persona moral durante el período o a la fecha de que se trate;
 
-Los liquidadores o síndicos, por las contribuciones que debieron pagar a cargo de la sociedad en liquidación o quiebra, así como de aquellas que se causaron durante su gestión;
+XIII. Los liquidadores o síndicos, por las contribuciones que debieron pagar a cargo de la sociedad en liquidación o quiebra, así como de aquellas que se causaron durante su gestión;
 
-Los representantes, sea cual fuere el nombre con el que se les designe, de personas no residentes en el país, con cuya intervención éstas efectúen actividades por las que deban pagarse contribuciones, hasta por el monto de éstas;
+XIV. Los representantes, sea cual fuere el nombre con el que se les designe, de personas no residentes en el país, con cuya intervención éstas efectúen actividades por las que deban pagarse contribuciones, hasta por el monto de éstas;
 
-Quienes ejerzan la patria potestad o tutela, por las contribuciones a cargo de sus representados;
+XV. Quienes ejerzan la patria potestad o tutela, por las contribuciones a cargo de sus representados;
 
-Los propietarios o poseedores de bienes inmuebles, por el importe de los créditos fiscales a cargo del propietario o poseedor anterior, así como los propietarios de bienes inmuebles que hubieren vendido con reserva de dominio;
+XVI. Los propietarios o poseedores de bienes inmuebles, por el importe de los créditos fiscales a cargo del propietario o poseedor anterior, así como los propietarios de bienes inmuebles que hubieren vendido con reserva de dominio;
 
-Las personas morales o físicas que administren o sean propietarios de bienes inmuebles afectos al servicio turístico de tiempo compartido;
+XVII. Las personas morales o físicas que administren o sean propietarios de bienes inmuebles afectos al servicio turístico de tiempo compartido;
 
-El personal de la Tesorería que formule constancias de no adeudo con datos falsos;
+XVIII. El personal de la Tesorería que formule constancias de no adeudo con datos falsos;
 
-Las instituciones bancarias que, sin culpa del librador, no cubran el importe de un cheque girado a favor del fisco municipal, hasta por el importe del cheque con sus accesorios; y
+XIX. Las instituciones bancarias que, sin culpa del librador, no cubran el importe de un cheque girado a favor del fisco municipal, hasta por el importe del cheque con sus accesorios; y
 
-Las demás personas que señalen las leyes fiscales.
+XX. Las demás personas que señalen las leyes fiscales.
 
 La responsabilidad solidaria comprenderá la totalidad de los créditos fiscales, con excepción de las multas, por tanto, el fisco podrá exigir de cualquiera de ellos, simultánea o separadamente, el cumplimiento de las obligaciones fiscales. Lo dispuesto en este párrafo no impedirá que los responsables solidarios sean sancionados por actos u omisiones propios.
 
@@ -404,31 +404,31 @@ La responsabilidad solidaria comprenderá la totalidad de los créditos fiscales
 
 Para efectos fiscales se considera domicilio fiscal:
 
-Tratándose de personas físicas:
+I. Tratándose de personas físicas:
 
-El que declaren a la autoridad fiscal.
+a) El que declaren a la autoridad fiscal.
 
-El lugar en que se realicen los actos o actividades gravadas o se generen obligaciones fiscales.
+b) El lugar en que se realicen los actos o actividades gravadas o se generen obligaciones fiscales.
 
-Cuando realicen actividades comerciales, industriales, de prestación de servicios, agrícolas, ganaderas o silvícolas, el local en que se encuentre el principal asiento de sus negocios o aquel que hubiesen señalado en el padrón municipal de contribuyentes que les corresponda.
+c) Cuando realicen actividades comerciales, industriales, de prestación de servicios, agrícolas, ganaderas o silvícolas, el local en que se encuentre el principal asiento de sus negocios o aquel que hubiesen señalado en el padrón municipal de contribuyentes que les corresponda.
 
-Cuando presten servicios personales independientes, el local que utilicen como base fija para el desempeño de sus actividades.
+d) Cuando presten servicios personales independientes, el local que utilicen como base fija para el desempeño de sus actividades.
 
-A falta de domicilio en los términos indicados en los incisos anteriores, el lugar en que se hubiere realizado el hecho generador de la obligación fiscal.
+e) A falta de domicilio en los términos indicados en los incisos anteriores, el lugar en que se hubiere realizado el hecho generador de la obligación fiscal.
 
 II Tratándose de personas morales:
 
-El manifestado a la autoridad fiscal.
+a) El manifestado a la autoridad fiscal.
 
-El lugar en que esté ubicado el negocio o donde se encuentre establecida la administración del mismo.
+b) El lugar en que esté ubicado el negocio o donde se encuentre establecida la administración del mismo.
 
-Si existen varios establecimientos, aquel en donde se encuentre la administración principal del negocio.
+c) Si existen varios establecimientos, aquel en donde se encuentre la administración principal del negocio.
 
-A falta de los anteriores, el lugar en que se hubiere realizado el hecho generador de la obligación fiscal.
+d) A falta de los anteriores, el lugar en que se hubiere realizado el hecho generador de la obligación fiscal.
 
-Tratándose de personas físicas o morales residentes fuera del territorio del Municipio y que realicen actividades gravadas en el mismo, el de su representante, y a falta de éste, el lugar en que se haya realizado el hecho generador de la obligación fiscal; y
+III. Tratándose de personas físicas o morales residentes fuera del territorio del Municipio y que realicen actividades gravadas en el mismo, el de su representante, y a falta de éste, el lugar en que se haya realizado el hecho generador de la obligación fiscal; y
 
-Tratándose de personas físicas o morales sujetas al pago de contribuciones sobre la propiedad inmobiliaria y sólo en caso de que no señalen su domicilio fiscal, se considerará como tal el de la ubicación del inmueble que origine la obligación fiscal.
+IV. Tratándose de personas físicas o morales sujetas al pago de contribuciones sobre la propiedad inmobiliaria y sólo en caso de que no señalen su domicilio fiscal, se considerará como tal el de la ubicación del inmueble que origine la obligación fiscal.
 
 Las personas domiciliadas fuera del Municipio, que generen créditos fiscales a favor del Erario Municipal, cumplirán con las obligaciones establecidas en las leyes fiscales municipales.
 
@@ -460,15 +460,15 @@ Son créditos fiscales los que tenga derecho a percibir el Municipio o sus entid
 
 A falta de señalamiento expreso, el pago se hará:
 
-Si es a los sujetos pasivos o responsables solidarios a quienes corresponde determinar en cantidad líquida la prestación, dentro de los quince días siguientes a la fecha del nacimiento de la obligación fiscal;
+I. Si es a los sujetos pasivos o responsables solidarios a quienes corresponde determinar en cantidad líquida la prestación, dentro de los quince días siguientes a la fecha del nacimiento de la obligación fiscal;
 
-Si es a las autoridades a las que corresponde formular la liquidación, dentro de los quince días siguientes a la fecha en que haya surtido efecto la notificación de la misma;
+II. Si es a las autoridades a las que corresponde formular la liquidación, dentro de los quince días siguientes a la fecha en que haya surtido efecto la notificación de la misma;
 
-Si se trata de obligaciones derivadas de contratos o concesiones que no señalen fecha de pago, éste se hará dentro de los quince días siguientes a la fecha de su celebración u otorgamiento;
+III. Si se trata de obligaciones derivadas de contratos o concesiones que no señalen fecha de pago, éste se hará dentro de los quince días siguientes a la fecha de su celebración u otorgamiento;
 
-Si el crédito se determina mediante un convenio, en la fecha que éste señale; y
+IV. Si el crédito se determina mediante un convenio, en la fecha que éste señale; y
 
-Tratándose de actos de fiscalización, dentro de los quince días siguientes a la fecha en que surta efectos la notificación de la liquidación correspondiente.
+V. Tratándose de actos de fiscalización, dentro de los quince días siguientes a la fecha en que surta efectos la notificación de la liquidación correspondiente.
 
 ###### Artículo 37.
 
@@ -508,11 +508,11 @@ La primera parcialidad a pagar será el resultado de dividir el saldo del adeudo
 
 El saldo del adeudo inicial a la fecha de autorización se integrará por la suma de:
 
-El monto de las contribuciones omitidas;
+a) El monto de las contribuciones omitidas;
 
-Las multas; y
+b) Las multas; y
 
-Los accesorios distintos de las multas que tenga a su cargo el contribuyente.
+c) Los accesorios distintos de las multas que tenga a su cargo el contribuyente.
 
 Durante los plazos concedidos se causarán recargos por prórroga sobre el saldo insoluto, incluyendo los accesorios a la tasa que fije anualmente la Ley de Ingresos del Municipio.
 
@@ -522,13 +522,13 @@ El Tesorero, al autorizar el pago a plazos, ya sea en una sola exhibición o en 
 
 Cesará la prórroga o la autorización para pagar a plazos y el crédito fiscal será inmediatamente exigible cuando el deudor:
 
-No otorgue en el plazo establecido en este Código, desaparezca o resulte insuficiente la garantía del interés fiscal;
+I. No otorgue en el plazo establecido en este Código, desaparezca o resulte insuficiente la garantía del interés fiscal;
 
-Sea declarado en quiebra o solicite su liquidación judicial;
+II. Sea declarado en quiebra o solicite su liquidación judicial;
 
-Deje de cubrir tres parcialidades sucesivas; o
+III. Deje de cubrir tres parcialidades sucesivas; o
 
-Cambie de domicilio sin dar aviso de dicho cambio a la autoridad fiscal, dentro del plazo de treinta días.
+IV. Cambie de domicilio sin dar aviso de dicho cambio a la autoridad fiscal, dentro del plazo de treinta días.
 
 Los contribuyentes que se encuentren en cualquiera de los supuestos mencionados no podrán solicitar nuevamente autorización por los mismos conceptos que fueron objeto del cese de prórroga.
 
@@ -568,13 +568,13 @@ Si el cheque no se paga por responsabilidad del librado se estará a lo dispuest
 
 Los pagos que se hagan se aplicarán a los créditos más antiguos, siempre que se trate de la misma contribución y antes del adeudo principal a los accesorios, en el orden siguiente:
 
-Gastos de ejecución;
+I. Gastos de ejecución;
 
-Recargos;
+II. Recargos;
 
-Multas; y
+III. Multas; y
 
-La indemnización y la comisión bancaria, relativas a cheques recibidos por la autoridad fiscal, no pagados y devueltos por instituciones bancarias.
+IV. La indemnización y la comisión bancaria, relativas a cheques recibidos por la autoridad fiscal, no pagados y devueltos por instituciones bancarias.
 
 Cuando el contribuyente interponga algún medio de defensa que impugne alguno de los conceptos previstos en las fracciones anteriores, el orden señalado no será aplicable respecto del concepto impugnado y garantizado.
 
@@ -628,11 +628,11 @@ El derecho de los particulares a la compensación o devolución de las cantidade
 
 La cancelación de créditos fiscales en las cuentas públicas, por incosteabilidad en el cobro o por insolvencia del sujeto pasivo o de los responsables solidarios, no libera, mientras no prescriba el crédito fiscal, a uno y a otros de su obligación. Procederá la cancelación de los créditos fiscales cuando:
 
-Resulte imposible localizar al contribuyente o responsables solidarios y ni uno, ni los otros, cuenten con bienes sobre los cuales se pueda trabar embargo;
+I. Resulte imposible localizar al contribuyente o responsables solidarios y ni uno, ni los otros, cuenten con bienes sobre los cuales se pueda trabar embargo;
 
-Por insolvencia de los deudores; y
+II. Por insolvencia de los deudores; y
 
-Por incosteabilidad en el cobro.
+III. Por incosteabilidad en el cobro.
 
 Las disposiciones reglamentarias que expida el Ayuntamiento deberán indicar los requisitos que habrá de observar la autoridad fiscal para la cancelación de créditos fiscales a que se refiere este artículo.
 
@@ -640,11 +640,11 @@ Las disposiciones reglamentarias que expida el Ayuntamiento deberán indicar los
 
 Las facultades de las autoridades para determinar la existencia de obligaciones fiscales, señalar las bases de su liquidación o fijarlas en cantidad líquida, para imponer sanciones por infracciones a las disposiciones fiscales, así como las facultades para verificar el cumplimiento o incumplimiento de dichas disposiciones, se extinguen por caducidad en el término de cinco años, no sujeta a interrupción ni suspensión. Dicho término empezará a correr a partir:
 
-Del día siguiente a aquél en que hubiere vencido el plazo establecido por las disposiciones fiscales para presentar declaraciones, manifestaciones o avisos;
+I. Del día siguiente a aquél en que hubiere vencido el plazo establecido por las disposiciones fiscales para presentar declaraciones, manifestaciones o avisos;
 
-Del día siguiente a aquél en que se produjo el hecho generador del crédito fiscal, si no existiera obligación de presentar declaraciones, manifestaciones o avisos; y
+II. Del día siguiente a aquél en que se produjo el hecho generador del crédito fiscal, si no existiera obligación de presentar declaraciones, manifestaciones o avisos; y
 
-Del día siguiente a aquél en que se hubiere cometido la infracción a las disposiciones fiscales municipales, pero si la infracción fuere de carácter continuo, el término correrá a partir del día siguiente al en que hubiere cesado la continuidad.
+III. Del día siguiente a aquél en que se hubiere cometido la infracción a las disposiciones fiscales municipales, pero si la infracción fuere de carácter continuo, el término correrá a partir del día siguiente al en que hubiere cesado la continuidad.
 
 ###### Artículo 52.
 
@@ -662,15 +662,15 @@ Los obligados podrán solicitar a la autoridad fiscal, con las formalidades a qu
 
 Los contribuyentes podrán garantizar el interés fiscal mediante alguna de las formas siguientes:
 
-Depósito en efectivo en la Tesorería;
+I. Depósito en efectivo en la Tesorería;
 
-Prenda o hipoteca;
+II. Prenda o hipoteca;
 
-Fianza otorgada por institución afianzadora autorizada, la que no gozará de los beneficios de orden y excusión;
+III. Fianza otorgada por institución afianzadora autorizada, la que no gozará de los beneficios de orden y excusión;
 
-Obligación solidaria asumida por tercero, que compruebe su idoneidad y solvencia suficiente a juicio de la autoridad fiscal; o
+IV. Obligación solidaria asumida por tercero, que compruebe su idoneidad y solvencia suficiente a juicio de la autoridad fiscal; o
 
-Embargo en la vía administrativa.
+V. Embargo en la vía administrativa.
 
 La garantía comprenderá, además de las contribuciones adeudadas, los accesorios causados, así como los que se causen en los doce meses siguientes a su otorgamiento. Al terminar este período y en tanto no se cubra el crédito, deberá renovarse y ampliarse la garantía que cubra el crédito garantizado y el importe de los recargos correspondientes a los doce meses siguientes.
 
@@ -682,11 +682,11 @@ Se podrá dispensar el otorgamiento de la garantía del interés fiscal, mediant
 
 Procede garantizar el interés fiscal, cuando:
 
-Se solicite la suspensión del procedimiento administrativo de ejecución, en términos del Código de la materia;
+I. Se solicite la suspensión del procedimiento administrativo de ejecución, en términos del Código de la materia;
 
-Se solicite prórroga para el pago de los créditos fiscales o para que los mismos sean cubiertos en parcialidades, si dichas facilidades se conceden individualmente; o
+II. Se solicite prórroga para el pago de los créditos fiscales o para que los mismos sean cubiertos en parcialidades, si dichas facilidades se conceden individualmente; o
 
-En los demás casos que señalen este ordenamiento.
+III. En los demás casos que señalen este ordenamiento.
 
 No se otorgará garantía respecto de gastos de ejecución, salvo que el interés fiscal esté constituido únicamente por éstos.
 
@@ -702,11 +702,11 @@ Tratándose de fianza a favor de la Tesorería, esta dependencia ejercerá los p
 
 Las pólizas de fianza que se otorguen ante la Tesorería para garantizar obligaciones fiscales a cargo de terceros deberán expedirse por institución nacional autorizada, en favor del Municipio, y establecerán, en su texto, lo siguiente:
 
-El nombre completo de la persona física o moral afianzada, el importe de la póliza y su vigencia, la mención expresa de que se garantiza el debido cumplimiento de las obligaciones fiscales que correspondan al fiado, así como todos y cada uno de sus accesorios legales;
+I. El nombre completo de la persona física o moral afianzada, el importe de la póliza y su vigencia, la mención expresa de que se garantiza el debido cumplimiento de las obligaciones fiscales que correspondan al fiado, así como todos y cada uno de sus accesorios legales;
 
-La anuencia de la compañía afianzadora para pagar hasta el importe total de la suma afianzada, en caso de que se actualice el incumplimiento de su afianzado a las obligaciones fiscales adquiridas ante la Tesorería, sin reservarse los beneficios de orden y excusión; y
+II. La anuencia de la compañía afianzadora para pagar hasta el importe total de la suma afianzada, en caso de que se actualice el incumplimiento de su afianzado a las obligaciones fiscales adquiridas ante la Tesorería, sin reservarse los beneficios de orden y excusión; y
 
-La aceptación expresa de la afianzadora de someterse a los procedimientos de ejecución reservados para fianzas que garantizan obligaciones fiscales, así como la aceptación de la afianzadora para seguir garantizando las obligaciones adquiridas por su afianzado, aun cuando la Tesorería le otorgue prórrogas o esperas, sin necesidad de aviso por escrito.
+III. La aceptación expresa de la afianzadora de someterse a los procedimientos de ejecución reservados para fianzas que garantizan obligaciones fiscales, así como la aceptación de la afianzadora para seguir garantizando las obligaciones adquiridas por su afianzado, aun cuando la Tesorería le otorgue prórrogas o esperas, sin necesidad de aviso por escrito.
 
 La fianza solamente podrá cancelarse mediante autorización escrita de la Tesorería.
 
@@ -728,11 +728,11 @@ La autoridad fiscal no exigirá garantía adicional si en el procedimiento admin
 
 La cancelación de las garantías otorgadas a favor del Fisco Municipal en los términos de este Código, procederá cuando:
 
-Se otorgue una nueva garantía que sustituya a otra, previa su calificación por parte de las autoridades fiscales;
+I. Se otorgue una nueva garantía que sustituya a otra, previa su calificación por parte de las autoridades fiscales;
 
-Se cubra la totalidad del crédito fiscal garantizado, a satisfacción de la autoridad fiscal y se emita el comprobante de pago correspondiente; o
+II. Se cubra la totalidad del crédito fiscal garantizado, a satisfacción de la autoridad fiscal y se emita el comprobante de pago correspondiente; o
 
-En definitiva, quede sin efecto la resolución que dio origen al otorgamiento de la garantía.
+III. En definitiva, quede sin efecto la resolución que dio origen al otorgamiento de la garantía.
 
 Para que proceda la cancelación de la garantía, el interesado presentará solicitud por escrito ante la Tesorería, acompañando los documentos que demuestren la procedencia de la cancelación, de conformidad con lo previsto en el presente Código.
 
@@ -748,31 +748,31 @@ Cuando con motivo de la garantía otorgada se haya procedido a su inscripción e
 
 Son obligaciones de los contribuyentes:
 
-Inscribirse en el padrón municipal que les corresponda, dentro de los treinta días siguientes a aquél en que se realice la situación jurídica o de hecho de la cual se deriven obligaciones fiscales municipales y durante el mes de enero de cada ejercicio para los refrendos ante la Tesorería;
+I. Inscribirse en el padrón municipal que les corresponda, dentro de los treinta días siguientes a aquél en que se realice la situación jurídica o de hecho de la cual se deriven obligaciones fiscales municipales y durante el mes de enero de cada ejercicio para los refrendos ante la Tesorería;
 
-Señalar domicilio fiscal en el Municipio que les corresponda y, en su caso, domicilio para recibir notificaciones;
+II. Señalar domicilio fiscal en el Municipio que les corresponda y, en su caso, domicilio para recibir notificaciones;
 
-Pagar los créditos fiscales en los términos que dispongan las leyes fiscales municipales;
+III. Pagar los créditos fiscales en los términos que dispongan las leyes fiscales municipales;
 
-Presentar los avisos, declaraciones y cualquier otro documento de naturaleza análoga que dispongan las leyes, en las formas oficiales autorizadas por la Tesorería, o bien, previa autorización de la misma dependencia, cumpliendo con los requisitos legales;
+IV. Presentar los avisos, declaraciones y cualquier otro documento de naturaleza análoga que dispongan las leyes, en las formas oficiales autorizadas por la Tesorería, o bien, previa autorización de la misma dependencia, cumpliendo con los requisitos legales;
 
-Firmar todos los documentos dirigidos a las autoridades fiscales municipales;
+V. Firmar todos los documentos dirigidos a las autoridades fiscales municipales;
 
-Mantener actualizados los documentos de control y cumplimiento de sus obligaciones fiscales, que deberán ser proporcionados, en copia fotostática, a la autoridad fiscal cuando sean requeridos;
+VI. Mantener actualizados los documentos de control y cumplimiento de sus obligaciones fiscales, que deberán ser proporcionados, en copia fotostática, a la autoridad fiscal cuando sean requeridos;
 
-Conservar toda la documentación fiscal o la relacionada con ésta, así como los elementos contables y comprobatorios del cumplimiento de las obligaciones en dicha materia, en el domicilio fiscal ubicado en el Municipio, durante un término no menor de cinco años;
+VII. Conservar toda la documentación fiscal o la relacionada con ésta, así como los elementos contables y comprobatorios del cumplimiento de las obligaciones en dicha materia, en el domicilio fiscal ubicado en el Municipio, durante un término no menor de cinco años;
 
-Proporcionar a las autoridades fiscales los datos o informes que les soliciten, dentro del plazo fijado para ello;
+VIII. Proporcionar a las autoridades fiscales los datos o informes que les soliciten, dentro del plazo fijado para ello;
 
-Mostrar, a solicitud de la autoridad municipal, la cédula de empadronamiento, las licencias, permisos o autorizaciones originales, así como otros documentos diversos de la misma naturaleza de los anteriores que les sean requeridos;
+IX. Mostrar, a solicitud de la autoridad municipal, la cédula de empadronamiento, las licencias, permisos o autorizaciones originales, así como otros documentos diversos de la misma naturaleza de los anteriores que les sean requeridos;
 
-Devolver para su cancelación la cédula o documento de empadronamiento en caso de clausura, cese de actividades, cambio de giro, de nombre o razón social, de domicilio o traspaso, en el momento en que dichas circunstancias sean comunicadas a la autoridad municipal;
+X. Devolver para su cancelación la cédula o documento de empadronamiento en caso de clausura, cese de actividades, cambio de giro, de nombre o razón social, de domicilio o traspaso, en el momento en que dichas circunstancias sean comunicadas a la autoridad municipal;
 
-Dar aviso a la Tesorería, en el término de treinta días hábiles posteriores, respecto del cese de actividades o de funcionamiento definitivo de su negociación, para su anotación correspondiente en el padrón fiscal del Municipio;
+XI. Dar aviso a la Tesorería, en el término de treinta días hábiles posteriores, respecto del cese de actividades o de funcionamiento definitivo de su negociación, para su anotación correspondiente en el padrón fiscal del Municipio;
 
-Liquidar, retener y enterar ingresos municipales, en los casos previstos en las leyes fiscales; y
+XII. Liquidar, retener y enterar ingresos municipales, en los casos previstos en las leyes fiscales; y
 
-Las demás que dispongan este Código, las leyes, reglamentos y ordenamientos aplicables.
+XIII. Las demás que dispongan este Código, las leyes, reglamentos y ordenamientos aplicables.
 
 ###### Artículo 62.
 
@@ -804,15 +804,15 @@ Las autoridades fiscales están obligadas a contestar las consultas que sobre si
 
 Los sujetos pasivos y los retenedores darán aviso a la Tesorería de cualquiera de los siguientes cambios:
 
-De domicilio;
+I. De domicilio;
 
-De razón o denominación social, a la que acompañarán copia de la escritura correspondiente;
+II. De razón o denominación social, a la que acompañarán copia de la escritura correspondiente;
 
-De sus actividades, cuando aumenten o disminuyan sus obligaciones fiscales;
+III. De sus actividades, cuando aumenten o disminuyan sus obligaciones fiscales;
 
-De traspaso de la negociación, clausura definitiva, cese definitivo de actividades o suspensión de operaciones; o
+IV. De traspaso de la negociación, clausura definitiva, cese definitivo de actividades o suspensión de operaciones; o
 
-En los casos de fusión o escisión.
+V. En los casos de fusión o escisión.
 
 Los sujetos pasivos y los retenedores a que se refiere este artículo citarán el número de registro que les sea asignado por la Tesorería en las declaraciones, manifestaciones, promociones, solicitudes o gestión que realicen ante la autoridad fiscal competente. Cuando la autoridad fiscal ordene su verificación, exhibirán el documento que acredite su inscripción al citado registro.
 
@@ -822,27 +822,27 @@ Los sujetos pasivos y los retenedores a que se refiere este artículo citarán e
 
 Son atribuciones de las autoridades fiscales, además de las previstas en el Código de Procedimientos Administrativos, las siguientes:
 
-Proporcionar orientación y asistencia gratuita a los contribuyentes, con respecto a las disposiciones fiscales de su competencia;
+I. Proporcionar orientación y asistencia gratuita a los contribuyentes, con respecto a las disposiciones fiscales de su competencia;
 
-Contestar las consultas que sobre situaciones reales y concretas le hagan los interesados individualmente. De su resolución favorable se derivarán derechos para el particular, en los casos en que la consulta se haya referido a circunstancias reales y concretas y la resolución se haya emitido mediante escrito de la autoridad competente para ello;
+II. Contestar las consultas que sobre situaciones reales y concretas le hagan los interesados individualmente. De su resolución favorable se derivarán derechos para el particular, en los casos en que la consulta se haya referido a circunstancias reales y concretas y la resolución se haya emitido mediante escrito de la autoridad competente para ello;
 
-Expedir circulares para dar a conocer a las diversas dependencias o unidades administrativas el criterio que deberán seguir en cuanto a la aplicación de las normas tributarias. De dichas circulares no nacerán obligaciones ni derechos para los particulares. Únicamente se derivarán derechos de las mismas cuando sean publicadas en la Gaceta Oficial y en la Tabla de Avisos del Ayuntamiento;
+III. Expedir circulares para dar a conocer a las diversas dependencias o unidades administrativas el criterio que deberán seguir en cuanto a la aplicación de las normas tributarias. De dichas circulares no nacerán obligaciones ni derechos para los particulares. Únicamente se derivarán derechos de las mismas cuando sean publicadas en la Gaceta Oficial y en la Tabla de Avisos del Ayuntamiento;
 
-Solicitar el auxilio de la fuerza pública cuando los contribuyentes, responsables solidarios o terceros con ellos relacionados, se opongan u obstaculicen el ejercicio de las facultades de las autoridades fiscales, así como imponer sanciones que señalen este Código y los demás ordenamientos fiscales;
+IV. Solicitar el auxilio de la fuerza pública cuando los contribuyentes, responsables solidarios o terceros con ellos relacionados, se opongan u obstaculicen el ejercicio de las facultades de las autoridades fiscales, así como imponer sanciones que señalen este Código y los demás ordenamientos fiscales;
 
-Expedir los oficios de designación, credenciales o constancias de identificación del personal que se autorice para la práctica de notificaciones, visitas domiciliarias, auditorías, inspecciones, vigilancia, verificaciones, requerimientos y demás actos que se deriven de las disposiciones fiscales municipales;
+V. Expedir los oficios de designación, credenciales o constancias de identificación del personal que se autorice para la práctica de notificaciones, visitas domiciliarias, auditorías, inspecciones, vigilancia, verificaciones, requerimientos y demás actos que se deriven de las disposiciones fiscales municipales;
 
-Reconocer la anulabilidad, declarar la nulidad o revocar de oficio los actos administrativos que sean emitidos en contravención a las disposiciones legales aplicables;
+VI. Reconocer la anulabilidad, declarar la nulidad o revocar de oficio los actos administrativos que sean emitidos en contravención a las disposiciones legales aplicables;
 
-Contestar las demandas e intervenir como parte en los juicios que se susciten con motivo del ejercicio de las facultades conferidas en este ordenamiento al Ayuntamiento;
+VII. Contestar las demandas e intervenir como parte en los juicios que se susciten con motivo del ejercicio de las facultades conferidas en este ordenamiento al Ayuntamiento;
 
-Designar abogados con el carácter de delegados o autorizados para oír y recibir notificaciones en su nombre y representación en los juicios en que intervenga;
+VIII. Designar abogados con el carácter de delegados o autorizados para oír y recibir notificaciones en su nombre y representación en los juicios en que intervenga;
 
-Emitir o, en su caso, ordenar la publicación de los edictos que procedan en los asuntos de su competencia;
+IX. Emitir o, en su caso, ordenar la publicación de los edictos que procedan en los asuntos de su competencia;
 
-Elaborar, integrar y mantener actualizados los padrones de contribuyentes, así como los demás registros que establezcan las leyes fiscales; y
+X. Elaborar, integrar y mantener actualizados los padrones de contribuyentes, así como los demás registros que establezcan las leyes fiscales; y
 
-Determinar, mediante resolución, la responsabilidad solidaria.
+XI. Determinar, mediante resolución, la responsabilidad solidaria.
 
 ###### Artículo 67.
 
@@ -862,49 +862,49 @@ Cuando la situación económica de los contribuyentes sea insuficiente para cubr
 
 Las autoridades fiscales, a fin de determinar la existencia del crédito fiscal, dar las bases de su liquidación, fijarlo en cantidad líquida, cerciorarse del cumplimiento a las disposiciones fiscales o comprobar la comisión de infracciones a dichas disposiciones, estarán facultadas para realizar conjunta o separadamente, los siguientes actos:
 
-Revisar las bases de datos y los padrones fiscales;
+I. Revisar las bases de datos y los padrones fiscales;
 
-Autorizar la verificación o comprobación del cumplimiento de las obligaciones fiscales de los contribuyentes, responsables solidarios y terceros relacionados con ellos, conforme a las disposiciones fiscales;
+II. Autorizar la verificación o comprobación del cumplimiento de las obligaciones fiscales de los contribuyentes, responsables solidarios y terceros relacionados con ellos, conforme a las disposiciones fiscales;
 
-Revisar las declaraciones de los contribuyentes, responsables solidarios y demás obligados, así como comprobar el cumplimiento de sus obligaciones, de conformidad con las disposiciones fiscales municipales;
+III. Revisar las declaraciones de los contribuyentes, responsables solidarios y demás obligados, así como comprobar el cumplimiento de sus obligaciones, de conformidad con las disposiciones fiscales municipales;
 
-Determinar y ordenar el cobro a los contribuyentes, responsables solidarios y demás obligados, de las diferencias por errores aritméticos en las declaraciones y por el pago en parcialidades de las contribuciones, tanto de las derivadas de la aplicación de disposiciones fiscales previstas en este ordenamiento, como las de naturaleza federal cuando actúen en los términos de los convenios de coordinación fiscal federal;
+IV. Determinar y ordenar el cobro a los contribuyentes, responsables solidarios y demás obligados, de las diferencias por errores aritméticos en las declaraciones y por el pago en parcialidades de las contribuciones, tanto de las derivadas de la aplicación de disposiciones fiscales previstas en este ordenamiento, como las de naturaleza federal cuando actúen en los términos de los convenios de coordinación fiscal federal;
 
-Calificar, para su aceptación, las garantías del interés fiscal que deban ser otorgadas en favor del Ayuntamiento; hacerlas efectivas y resolver sobre la dispensa o el otorgamiento de las mismas; vigilar que sean suficientes y exigir su ampliación, así como ordenar el secuestro de otros bienes;
+V. Calificar, para su aceptación, las garantías del interés fiscal que deban ser otorgadas en favor del Ayuntamiento; hacerlas efectivas y resolver sobre la dispensa o el otorgamiento de las mismas; vigilar que sean suficientes y exigir su ampliación, así como ordenar el secuestro de otros bienes;
 
-Practicar, de conformidad con el procedimiento previsto en Código de la materia, visitas en el domicilio fiscal o negociaciones de los sujetos pasivos, de los responsables solidarios o de los terceros relacionados con ellos, con el fin de verificar el cumplimiento de obligaciones fiscales derivadas de disposiciones legales y reglamentarias, así como de la presentación de documentos e informes relacionados con el cumplimiento de las obligaciones fiscales; revisar sus bienes, mercancías y, en general, la documentación que tenga relación con las obligaciones fiscales y, en su caso, asegurarlos, dejando en calidad de depositario al visitado, previo inventario que al efecto se formule;
+VI. Practicar, de conformidad con el procedimiento previsto en Código de la materia, visitas en el domicilio fiscal o negociaciones de los sujetos pasivos, de los responsables solidarios o de los terceros relacionados con ellos, con el fin de verificar el cumplimiento de obligaciones fiscales derivadas de disposiciones legales y reglamentarias, así como de la presentación de documentos e informes relacionados con el cumplimiento de las obligaciones fiscales; revisar sus bienes, mercancías y, en general, la documentación que tenga relación con las obligaciones fiscales y, en su caso, asegurarlos, dejando en calidad de depositario al visitado, previo inventario que al efecto se formule;
 
-Proceder a la inspección, verificación física, clasificación, valuación o comprobación de toda clase de bienes;
+VII. Proceder a la inspección, verificación física, clasificación, valuación o comprobación de toda clase de bienes;
 
-Solicitar de los sujetos pasivos, responsables solidarios o terceros con ellos relacionados, toda clase de datos, documentos e informes relacionados con el cumplimiento de las disposiciones fiscales;
+VIII. Solicitar de los sujetos pasivos, responsables solidarios o terceros con ellos relacionados, toda clase de datos, documentos e informes relacionados con el cumplimiento de las disposiciones fiscales;
 
-Practicar las inspecciones y verificaciones de los lugares, inmuebles, bienes o mercancías, en la forma que para el control de las obligaciones fiscales determine la Tesorería, de conformidad con el Código de Procedimientos Administrativos;
+IX. Practicar las inspecciones y verificaciones de los lugares, inmuebles, bienes o mercancías, en la forma que para el control de las obligaciones fiscales determine la Tesorería, de conformidad con el Código de Procedimientos Administrativos;
 
-Ordenar la clausura provisional o definitiva de establecimientos comerciales por incumplimiento o infracción a las disposiciones fiscales;
+X. Ordenar la clausura provisional o definitiva de establecimientos comerciales por incumplimiento o infracción a las disposiciones fiscales;
 
-Practicar avalúos de bienes inmuebles, de acuerdo a la legislación aplicable;
+XI. Practicar avalúos de bienes inmuebles, de acuerdo a la legislación aplicable;
 
-Designar personal que supervise y verifique el número de personas que ingresen a los espectáculos públicos, así como los ingresos que perciban;
+XII. Designar personal que supervise y verifique el número de personas que ingresen a los espectáculos públicos, así como los ingresos que perciban;
 
-Autorizar y verificar el manejo de los boletos o documentos que otorguen el derecho de admisión a una diversión o espectáculo público;
+XIII. Autorizar y verificar el manejo de los boletos o documentos que otorguen el derecho de admisión a una diversión o espectáculo público;
 
-Designar personal para presenciar la celebración de loterías, rifas, sorteos, concursos, juegos con apuestas y apuestas permitidas de toda clase y verificar los ingresos que se perciban;
+XIV. Designar personal para presenciar la celebración de loterías, rifas, sorteos, concursos, juegos con apuestas y apuestas permitidas de toda clase y verificar los ingresos que se perciban;
 
-Ordenar la práctica de la notificación de los actos relacionados con el ejercicio de las facultades de comprobación, así como las resoluciones que determinen créditos fiscales, citatorios, requerimientos, solicitud de informes y los demás actos administrativos que se generen con motivo de sus facultades de comprobación del cumplimiento de las disposiciones fiscales municipales;
+XV. Ordenar la práctica de la notificación de los actos relacionados con el ejercicio de las facultades de comprobación, así como las resoluciones que determinen créditos fiscales, citatorios, requerimientos, solicitud de informes y los demás actos administrativos que se generen con motivo de sus facultades de comprobación del cumplimiento de las disposiciones fiscales municipales;
 
-Rectificar los errores aritméticos que aparezcan en las declaraciones, manifestaciones o avalúos;
+XVI. Rectificar los errores aritméticos que aparezcan en las declaraciones, manifestaciones o avalúos;
 
-Ordenar la práctica de embargo precautorio para asegurar el interés fiscal, cuando el crédito fiscal no sea exigible pero haya sido determinado por el contribuyente o por la autoridad en el ejercicio de sus facultades de comprobación, si, a juicio de ésta, hubiera peligro de que el obligado se ausente o realice la enajenación de bienes o cualquier maniobra tendiente a evadir el cumplimiento de las obligaciones fiscales, así como levantarlo cuando proceda;
+XVII. Ordenar la práctica de embargo precautorio para asegurar el interés fiscal, cuando el crédito fiscal no sea exigible pero haya sido determinado por el contribuyente o por la autoridad en el ejercicio de sus facultades de comprobación, si, a juicio de ésta, hubiera peligro de que el obligado se ausente o realice la enajenación de bienes o cualquier maniobra tendiente a evadir el cumplimiento de las obligaciones fiscales, así como levantarlo cuando proceda;
 
-Allegarse las pruebas necesarias para presentar denuncia ante el Ministerio Público, sobre la posible comisión de delitos fiscales o, en su caso, para formular la querella respectiva; y
+XVIII. Allegarse las pruebas necesarias para presentar denuncia ante el Ministerio Público, sobre la posible comisión de delitos fiscales o, en su caso, para formular la querella respectiva; y
 
-Cuando los sujetos pasivos, los responsables solidarios o terceros con ellos relacionados, se opongan u obstaculicen el ejercicio de las facultades de comprobación de las autoridades fiscales, éstas podrán indistintamente:
+XIX. Cuando los sujetos pasivos, los responsables solidarios o terceros con ellos relacionados, se opongan u obstaculicen el ejercicio de las facultades de comprobación de las autoridades fiscales, éstas podrán indistintamente:
 
-Imponer la multa que corresponda en los términos de este Código;
+a) Imponer la multa que corresponda en los términos de este Código;
 
-Solicitar el auxilio de la fuerza pública; o
+b) Solicitar el auxilio de la fuerza pública; o
 
-Solicitar a la autoridad correspondiente que se proceda por desobediencia a un mandato legítimo de autoridad competente.
+c) Solicitar a la autoridad correspondiente que se proceda por desobediencia a un mandato legítimo de autoridad competente.
 
 Las facultades señaladas en las fracciones VI, VII, IX, XII, XIII y XIV de este artículo, se podrán llevar a cabo en los lugares donde se encuentren los inmuebles, tratándose de contribuciones relacionadas con los mismos, o en el lugar donde se presenten las diversiones o espectáculos públicos o se celebren loterías, rifas, sorteos, concursos, juegos con apuestas y apuestas permitidas de toda clase.
 
@@ -916,33 +916,33 @@ Las visitas domiciliarias deberán cumplir con las formalidades que señala el C
 
 Las autoridades fiscales podrán determinar presuntivamente la base gravable de las contribuciones a cargo de los sujetos pasivos, cuando:
 
-Se resistan u obstaculicen por cualquier medio, la iniciación o desarrollo de las visitas domiciliarias, o se nieguen a recibir la orden respectiva;
+I. Se resistan u obstaculicen por cualquier medio, la iniciación o desarrollo de las visitas domiciliarias, o se nieguen a recibir la orden respectiva;
 
-No proporcionen la documentación, informes o datos que les soliciten, o los presenten alterados, falsificados o existan vicios o irregularidades en los mismos;
+II. No proporcionen la documentación, informes o datos que les soliciten, o los presenten alterados, falsificados o existan vicios o irregularidades en los mismos;
 
-No tengan la documentación a que estén obligados;
+III. No tengan la documentación a que estén obligados;
 
-La información que se obtenga de terceros ponga de manifiesto discrepancias con sus datos o informes manifestados o declarados;
+IV. La información que se obtenga de terceros ponga de manifiesto discrepancias con sus datos o informes manifestados o declarados;
 
-No manifiesten a la autoridad fiscal, en las formas y plazos establecidos, que se ha modificado el valor de un inmueble, se transmitió la propiedad o posesión del mismo, variaron sus características físicas, o se realizó cualquier otro hecho que sea relevante para la determinación de las contribuciones relacionadas con éstos;
+V. No manifiesten a la autoridad fiscal, en las formas y plazos establecidos, que se ha modificado el valor de un inmueble, se transmitió la propiedad o posesión del mismo, variaron sus características físicas, o se realizó cualquier otro hecho que sea relevante para la determinación de las contribuciones relacionadas con éstos;
 
-Nieguen u obstaculicen, por cualquier medio, el acceso a los lugares en donde se presenten los espectáculos públicos o se celebren loterías, rifas, sorteos, concursos, juegos con apuestas y apuestas permitidas de toda clase, al personal designado por las autoridades fiscales para verificar el cumplimiento de las obligaciones del contribuyente;
+VI. Nieguen u obstaculicen, por cualquier medio, el acceso a los lugares en donde se presenten los espectáculos públicos o se celebren loterías, rifas, sorteos, concursos, juegos con apuestas y apuestas permitidas de toda clase, al personal designado por las autoridades fiscales para verificar el cumplimiento de las obligaciones del contribuyente;
 
-Nieguen u obstaculicen el acceso a los predios, inmuebles e instalaciones al personal designado por las autoridades fiscales para la práctica de avalúos de los mismos. Se considerará que hay negativa u obstaculización, cuando habiéndose avisado al propietario o poseedor la fecha y hora de la diligencia por medio de citatorio entregado por lo menos con tres días de anticipación, ésta no pueda realizarse por causas imputables a dicho propietario o poseedor;
+VII. Nieguen u obstaculicen el acceso a los predios, inmuebles e instalaciones al personal designado por las autoridades fiscales para la práctica de avalúos de los mismos. Se considerará que hay negativa u obstaculización, cuando habiéndose avisado al propietario o poseedor la fecha y hora de la diligencia por medio de citatorio entregado por lo menos con tres días de anticipación, ésta no pueda realizarse por causas imputables a dicho propietario o poseedor;
 
-No obstante tener la obligación de contar con el permiso o autorización de la autoridad municipal competente, realicen u organicen actos o eventos con omisión de los requisitos legales establecidos; y
+VIII. No obstante tener la obligación de contar con el permiso o autorización de la autoridad municipal competente, realicen u organicen actos o eventos con omisión de los requisitos legales establecidos; y
 
-Incurran en cualquier otro supuesto que señale el Código de Procedimientos Administrativos.
+IX. Incurran en cualquier otro supuesto que señale el Código de Procedimientos Administrativos.
 
 ###### Artículo 73.
 
 Para los efectos de la determinación presuntiva a que se refiere el artículo anterior, las autoridades fiscales procederán de la manera siguiente:
 
-Tratándose de diversiones o espectáculos públicos, el número total de localidades, asientos, lugares o aforo con que cuente el local en donde se desarrolló el espectáculo público, se multiplicará por el precio de la localidad más alta que para dicho espectáculo se hubiere dado, y el resultado obtenido será considerado como base gravable, la cual no será objeto de deducción o reducción alguna;
+I. Tratándose de diversiones o espectáculos públicos, el número total de localidades, asientos, lugares o aforo con que cuente el local en donde se desarrolló el espectáculo público, se multiplicará por el precio de la localidad más alta que para dicho espectáculo se hubiere dado, y el resultado obtenido será considerado como base gravable, la cual no será objeto de deducción o reducción alguna;
 
-Con relación a loterías, rifas, sorteos, concursos, juegos con apuestas y apuestas permitidas de toda clase, el número total de boletos o billetes de participación emitidos se multiplicará por el precio de venta de los mismos y el resultado obtenido será considerado como base gravable, la cual no será objeto de deducción o reducción alguna; si no se contare con los elementos suficientes para realizar el procedimiento antes descrito, se considerará como base gravable el triple del valor que en la publicidad o boletos correspondientes se le haya asignado al o a los premios a otorgar; y
+II. Con relación a loterías, rifas, sorteos, concursos, juegos con apuestas y apuestas permitidas de toda clase, el número total de boletos o billetes de participación emitidos se multiplicará por el precio de venta de los mismos y el resultado obtenido será considerado como base gravable, la cual no será objeto de deducción o reducción alguna; si no se contare con los elementos suficientes para realizar el procedimiento antes descrito, se considerará como base gravable el triple del valor que en la publicidad o boletos correspondientes se le haya asignado al o a los premios a otorgar; y
 
-Para el caso de oposición de los propietarios, poseedores o detentadores de predios, a la práctica de las operaciones catastrales de valuación, tratándose de contribuciones relacionadas con bienes inmuebles, la autoridad fiscal procederá a determinar el valor de dichos bienes, de acuerdo con lo previsto en la Ley de Catastro.
+III. Para el caso de oposición de los propietarios, poseedores o detentadores de predios, a la práctica de las operaciones catastrales de valuación, tratándose de contribuciones relacionadas con bienes inmuebles, la autoridad fiscal procederá a determinar el valor de dichos bienes, de acuerdo con lo previsto en la Ley de Catastro.
 
 Todo esto sin perjuicio de las formalidades y facultades de las autoridades fiscales que señala el Código de Procedimientos Administrativos.
 
@@ -982,9 +982,9 @@ Son responsables en la comisión de las infracciones previstas en este Código, 
 
 Se libera de la obligación establecida en el artículo 75 a los siguientes servidores públicos:
 
-Aquellos que, de conformidad con otras leyes, tengan obligación de guardar reserva acerca de los datos o información que conozcan con motivo de sus funciones; y
+I. Aquellos que, de conformidad con otras leyes, tengan obligación de guardar reserva acerca de los datos o información que conozcan con motivo de sus funciones; y
 
-Los que participen en tareas de asistencia al contribuyente previstas por las disposiciones fiscales.
+II. Los que participen en tareas de asistencia al contribuyente previstas por las disposiciones fiscales.
 
 ###### Artículo 82.
 
@@ -992,9 +992,9 @@ No se impondrán multas cuando se cumplan en forma espontánea las obligaciones 
 
 Se considerará que el cumplimiento no es espontáneo en el caso de que:
 
-La omisión sea descubierta y notificada por las autoridades fiscales; y
+I. La omisión sea descubierta y notificada por las autoridades fiscales; y
 
-La omisión haya sido corregida por el contribuyente después de que las autoridades fiscales hubieren notificado una orden de visita domiciliaria, o haya mediado requerimiento o cualquier otra gestión notificada por las mismas, tendientes a la comprobación del cumplimiento de disposiciones fiscales.
+II. La omisión haya sido corregida por el contribuyente después de que las autoridades fiscales hubieren notificado una orden de visita domiciliaria, o haya mediado requerimiento o cualquier otra gestión notificada por las mismas, tendientes a la comprobación del cumplimiento de disposiciones fiscales.
 
 ###### Artículo 83.
 
@@ -1004,23 +1004,23 @@ Siempre que se omita el pago de una contribución cuya determinación correspond
 
 Las autoridades fiscales, al imponer multas por la comisión de infracciones señaladas en este Código y demás disposiciones fiscales, deberán:
 
-Fundar y motivar debidamente su resolución;
+I. Fundar y motivar debidamente su resolución;
 
-Tomar en cuenta la importancia de la infracción, las condiciones del infractor y la conveniencia de combatir prácticas tendientes a evadir la prestación fiscal o a infringir en cualquier otra forma las disposiciones legales o reglamentarias;
+II. Tomar en cuenta la importancia de la infracción, las condiciones del infractor y la conveniencia de combatir prácticas tendientes a evadir la prestación fiscal o a infringir en cualquier otra forma las disposiciones legales o reglamentarias;
 
-Considerar como agravante a la infracción fiscal, el hecho de que el infractor sea reincidente. Se da la reincidencia:
+III. Considerar como agravante a la infracción fiscal, el hecho de que el infractor sea reincidente. Se da la reincidencia:
 
-Tratándose de infracciones que tengan como consecuencia la omisión en el pago de contribuciones, la segunda o posteriores veces que se sancione al infractor por la comisión de una infracción que tenga esa consecuencia.
+a) Tratándose de infracciones que tengan como consecuencia la omisión en el pago de contribuciones, la segunda o posteriores veces que se sancione al infractor por la comisión de una infracción que tenga esa consecuencia.
 
-Tratándose de infracciones que no impliquen omisión en el pago de contribuciones, la segunda o posteriores veces que se sancione al infractor por la comisión de una infracción establecida en el mismo artículo y fracción de este Código.
+b) Tratándose de infracciones que no impliquen omisión en el pago de contribuciones, la segunda o posteriores veces que se sancione al infractor por la comisión de una infracción establecida en el mismo artículo y fracción de este Código.
 
 Para determinar la reincidencia, se considerarán únicamente las infracciones cometidas dentro de los últimos tres años.
 
-Considerar como agravante en la comisión de una infracción fiscal, cuando se dé cualquiera de los siguientes supuestos:
+IV. Considerar como agravante en la comisión de una infracción fiscal, cuando se dé cualquiera de los siguientes supuestos:
 
-Que la infracción sea en forma continua.
+a) Que la infracción sea en forma continua.
 
-Cuando por un acto o una omisión se infrinjan diversas disposiciones fiscales a las que correspondan varias multas.
+b) Cuando por un acto o una omisión se infrinjan diversas disposiciones fiscales a las que correspondan varias multas.
 
 Cuando los responsables de una infracción sean varios, se les aplicará en forma individual la sanción que le corresponda, independientemente de la que se imponga a los demás infractores.
 
@@ -1040,127 +1040,127 @@ Tratándose de la omisión parcial de contribuciones por error aritmético en la
 
 Son infracciones cuya responsabilidad recae sobre los sujetos pasivos de una prestación fiscal:
 
-No inscribirse en el padrón municipal o hacerlo fuera de los plazos legales, salvo cuando la solicitud se presente de manera espontánea;
+I. No inscribirse en el padrón municipal o hacerlo fuera de los plazos legales, salvo cuando la solicitud se presente de manera espontánea;
 
-No incluir, en las manifestaciones para su inscripción, las actividades por las que sea contribuyente habitual;
+II. No incluir, en las manifestaciones para su inscripción, las actividades por las que sea contribuyente habitual;
 
-Falsear datos o información a las autoridades fiscales;
+III. Falsear datos o información a las autoridades fiscales;
 
-No refrendar su inscripción o registro en el padrón municipal o hacerlo fuera de los plazos legales establecidos;
+IV. No refrendar su inscripción o registro en el padrón municipal o hacerlo fuera de los plazos legales establecidos;
 
-Obtener o usar más de una clave de registro que corresponda para el cumplimiento de las obligaciones fiscales municipales;
+V. Obtener o usar más de una clave de registro que corresponda para el cumplimiento de las obligaciones fiscales municipales;
 
-Manifestar negociaciones propias o realizar actividades gravables a través de terceros, sin pagar las contribuciones correspondientes;
+VI. Manifestar negociaciones propias o realizar actividades gravables a través de terceros, sin pagar las contribuciones correspondientes;
 
-No tener los permisos, cédulas, boletas de registro o cualquier otro documento exigido por las disposiciones fiscales, en los lugares que para el efecto se señalen; no citar su clave de registro o cuenta, según el caso, en las declaraciones, manifestaciones, solicitudes y gestiones que hagan ante cualquier dependencia;
+VII. No tener los permisos, cédulas, boletas de registro o cualquier otro documento exigido por las disposiciones fiscales, en los lugares que para el efecto se señalen; no citar su clave de registro o cuenta, según el caso, en las declaraciones, manifestaciones, solicitudes y gestiones que hagan ante cualquier dependencia;
 
-Abrir una negociación o establecimiento comercial, industrial o de prestación de servicios sin solicitar previamente la cédula de empadronamiento y, en su caso, la licencia correspondiente o sin llenar los requisitos exigidos por los ordenamientos fiscales;
+VIII. Abrir una negociación o establecimiento comercial, industrial o de prestación de servicios sin solicitar previamente la cédula de empadronamiento y, en su caso, la licencia correspondiente o sin llenar los requisitos exigidos por los ordenamientos fiscales;
 
-Tener en las negociaciones o establecimientos comerciales, industriales o de prestación de servicios, instalaciones diversas de las aprobadas por el Ayuntamiento, cuando las disposiciones legales exijan tal aprobación, o modificarlas sin el correspondiente aviso o permiso;
+IX. Tener en las negociaciones o establecimientos comerciales, industriales o de prestación de servicios, instalaciones diversas de las aprobadas por el Ayuntamiento, cuando las disposiciones legales exijan tal aprobación, o modificarlas sin el correspondiente aviso o permiso;
 
-No entregar oportunamente a las autoridades fiscales los comprobantes de pago de las prestaciones fiscales, cuando lo exijan las disposiciones relativas;
+X. No entregar oportunamente a las autoridades fiscales los comprobantes de pago de las prestaciones fiscales, cuando lo exijan las disposiciones relativas;
 
-Faltar a la obligación de extender comprobantes, facturas o cualesquiera otros documentos que señalen las leyes fiscales; no exigirlos cuando tengan obligación de hacerlo; o no consignar por escrito los actos, convenios o contratos que, de acuerdo con las disposiciones fiscales, deben constar en esa forma;
+XI. Faltar a la obligación de extender comprobantes, facturas o cualesquiera otros documentos que señalen las leyes fiscales; no exigirlos cuando tengan obligación de hacerlo; o no consignar por escrito los actos, convenios o contratos que, de acuerdo con las disposiciones fiscales, deben constar en esa forma;
 
-No presentar, no proporcionar o hacerlo extemporáneamente los avisos, declaraciones, solicitudes, datos, informes, copias o documentos que exijan las disposiciones fiscales; no comprobarlos o no aclararlos, cuando las autoridades fiscales lo soliciten;
+XII. No presentar, no proporcionar o hacerlo extemporáneamente los avisos, declaraciones, solicitudes, datos, informes, copias o documentos que exijan las disposiciones fiscales; no comprobarlos o no aclararlos, cuando las autoridades fiscales lo soliciten;
 
-Presentar los avisos, declaraciones, solicitudes, datos, informes, copias o documentos a que se refiere la fracción anterior, incompletos, inexactos o con errores que traigan consigo la evasión de una prestación fiscal;
+XIII. Presentar los avisos, declaraciones, solicitudes, datos, informes, copias o documentos a que se refiere la fracción anterior, incompletos, inexactos o con errores que traigan consigo la evasión de una prestación fiscal;
 
-Presentar los avisos, declaraciones, solicitudes, datos, informes, copias y documentos a que se refieren las dos fracciones anteriores, alterados o falsificados;
+XIV. Presentar los avisos, declaraciones, solicitudes, datos, informes, copias y documentos a que se refieren las dos fracciones anteriores, alterados o falsificados;
 
-No pagar, en forma total o parcial, las contribuciones y productos dentro de los plazos señalados por las leyes fiscales;
+XV. No pagar, en forma total o parcial, las contribuciones y productos dentro de los plazos señalados por las leyes fiscales;
 
-Evadir el pago de las prestaciones fiscales como consecuencia de inexactitudes, simulaciones, falsificaciones u otras maniobras similares;
+XVI. Evadir el pago de las prestaciones fiscales como consecuencia de inexactitudes, simulaciones, falsificaciones u otras maniobras similares;
 
-Ostentar en forma no idónea o diversa de lo que señalen las disposiciones fiscales la comprobación del pago de una prestación fiscal;
+XVII. Ostentar en forma no idónea o diversa de lo que señalen las disposiciones fiscales la comprobación del pago de una prestación fiscal;
 
-Traficar con los documentos o comprobantes del pago de prestaciones fiscales o hacer uso ilegal de ellos;
+XVIII. Traficar con los documentos o comprobantes del pago de prestaciones fiscales o hacer uso ilegal de ellos;
 
-Resistirse por cualquier medio no jurídico al desarrollo de cualquier acto relativo al procedimiento administrativo de ejecución o de las visitas domiciliarias practicadas por las autoridades fiscales; no suministrar los datos e informes que legalmente puedan exigir los visitadores; no mostrar los documentos, registros o impedir el acceso a los almacenes, depósitos, bodegas o cualquier otra instalación y, en general, negarse a proporcionar los elementos que se requieran para comprobar la situación fiscal del visitado en relación con el objeto de la visita;
+XIX. Resistirse por cualquier medio no jurídico al desarrollo de cualquier acto relativo al procedimiento administrativo de ejecución o de las visitas domiciliarias practicadas por las autoridades fiscales; no suministrar los datos e informes que legalmente puedan exigir los visitadores; no mostrar los documentos, registros o impedir el acceso a los almacenes, depósitos, bodegas o cualquier otra instalación y, en general, negarse a proporcionar los elementos que se requieran para comprobar la situación fiscal del visitado en relación con el objeto de la visita;
 
-No conservar la documentación comprobatoria durante el plazo que establece la fracción VII del artículo 61 de este Código. Asimismo, no conservar la documentación o bienes que les sean dejados en depósito en virtud de una visita domiciliaria o de la aplicación del procedimiento administrativo de ejecución;
+XX. No conservar la documentación comprobatoria durante el plazo que establece la fracción VII del artículo 61 de este Código. Asimismo, no conservar la documentación o bienes que les sean dejados en depósito en virtud de una visita domiciliaria o de la aplicación del procedimiento administrativo de ejecución;
 
-Omitir total o parcialmente el pago de contribuciones o créditos fiscales de cualquier tipo y que sea descubierta por las autoridades fiscales mediante el ejercicio de sus facultades de comprobación;
+XXI. Omitir total o parcialmente el pago de contribuciones o créditos fiscales de cualquier tipo y que sea descubierta por las autoridades fiscales mediante el ejercicio de sus facultades de comprobación;
 
-No dar aviso a la Tesorería, o hacerlo extemporáneamente respecto del cese de actividades definitivo; y
+XXII. No dar aviso a la Tesorería, o hacerlo extemporáneamente respecto del cese de actividades definitivo; y
 
-Incurrir en cualquier otro acto u omisión distinto de los enumerados en las fracciones anteriores que, en alguna forma, infrinja las disposiciones fiscales.
+XXIII. Incurrir en cualquier otro acto u omisión distinto de los enumerados en las fracciones anteriores que, en alguna forma, infrinja las disposiciones fiscales.
 
 ###### Artículo 89.
 
 Son infracciones cuya responsabilidad corresponde a los encargados del Registro Público de la Propiedad, Notarios Públicos, Corredores Públicos, autoridades judiciales y, en general, de los fedatarios públicos:
 
-No proporcionar los avisos, datos, informes o documentos que establecen las disposiciones legales o incurrir, al hacerlo, en falsedad o error;
+I. No proporcionar los avisos, datos, informes o documentos que establecen las disposiciones legales o incurrir, al hacerlo, en falsedad o error;
 
-Autorizar actos o contratos, cualesquiera que sean, relacionados con fuentes de ingresos establecidos en la legislación municipal, sin cerciorarse previamente de que los contratantes están al corriente en el cumplimiento de sus obligaciones fiscales y en el pago de los impuestos o derechos a su cargo;
+II. Autorizar actos o contratos, cualesquiera que sean, relacionados con fuentes de ingresos establecidos en la legislación municipal, sin cerciorarse previamente de que los contratantes están al corriente en el cumplimiento de sus obligaciones fiscales y en el pago de los impuestos o derechos a su cargo;
 
-No proporcionar los avisos, informes o datos, o no exhibir los documentos en el plazo que fijen las disposiciones legales aplicables, o cuando lo pidan las autoridades competentes, presentarlos incompletos o inexactos y, en su caso, no aclararlos cuando las mismas autoridades lo soliciten;
+III. No proporcionar los avisos, informes o datos, o no exhibir los documentos en el plazo que fijen las disposiciones legales aplicables, o cuando lo pidan las autoridades competentes, presentarlos incompletos o inexactos y, en su caso, no aclararlos cuando las mismas autoridades lo soliciten;
 
-Proporcionar los informes o documentos a que se refiere la fracción anterior alterados o falsificados;
+IV. Proporcionar los informes o documentos a que se refiere la fracción anterior alterados o falsificados;
 
-No declarar o enterar las contribuciones municipales a la Tesorería en los términos que establecen las leyes fiscales, cuando les corresponda hacerlo por cuenta de los sujetos pasivos, de obligaciones fiscales que requieran de sus servicios; y
+V. No declarar o enterar las contribuciones municipales a la Tesorería en los términos que establecen las leyes fiscales, cuando les corresponda hacerlo por cuenta de los sujetos pasivos, de obligaciones fiscales que requieran de sus servicios; y
 
-Coadyuvar con los infractores, en cualquier forma, en la evasión total o parcial del pago de las contribuciones, mediante alteraciones, simulaciones, ocultación u otras acciones u omisiones.
+VI. Coadyuvar con los infractores, en cualquier forma, en la evasión total o parcial del pago de las contribuciones, mediante alteraciones, simulaciones, ocultación u otras acciones u omisiones.
 
 ###### Artículo 90.
 
 Son infracciones cuya responsabilidad recae en los servidores públicos, las siguientes:
 
-Extender actas, expedir certificados, legalizar firmas, autorizar documentos, inscribirlos o registrarlos, sin que exista constancia de que se pagó la contribución correspondiente;
+I. Extender actas, expedir certificados, legalizar firmas, autorizar documentos, inscribirlos o registrarlos, sin que exista constancia de que se pagó la contribución correspondiente;
 
-Recibir el pago de una prestación fiscal y no enterar su importe de inmediato;
+II. Recibir el pago de una prestación fiscal y no enterar su importe de inmediato;
 
-No exigir el pago total de las prestaciones fiscales o recaudar, permitir u ordenar que se recaude alguna prestación fiscal, sin cumplir con los requisitos establecidos por las disposiciones aplicables y en perjuicio del control e interés fiscal;
+III. No exigir el pago total de las prestaciones fiscales o recaudar, permitir u ordenar que se recaude alguna prestación fiscal, sin cumplir con los requisitos establecidos por las disposiciones aplicables y en perjuicio del control e interés fiscal;
 
-No presentar ni proporcionar o hacerlo extemporáneamente, los informes, avisos, datos o documentos que exijan las disposiciones fiscales o presentarlos incompletos o inexactos; o no prestar auxilio a las autoridades fiscales para la determinación y cobro de las prestaciones tributarias;
+IV. No presentar ni proporcionar o hacerlo extemporáneamente, los informes, avisos, datos o documentos que exijan las disposiciones fiscales o presentarlos incompletos o inexactos; o no prestar auxilio a las autoridades fiscales para la determinación y cobro de las prestaciones tributarias;
 
-Presentar los informes, avisos, datos o documentos a que se refiere la fracción anterior, alterados o falsificados;
+V. Presentar los informes, avisos, datos o documentos a que se refiere la fracción anterior, alterados o falsificados;
 
-Asentar falsamente que se ha dado cumplimiento a las disposiciones legales o que se practicaron visitas domiciliarias o incluir datos falsos en las actas relativas;
+VI. Asentar falsamente que se ha dado cumplimiento a las disposiciones legales o que se practicaron visitas domiciliarias o incluir datos falsos en las actas relativas;
 
-No practicar las inspecciones, verificaciones o avalúos cuando tengan obligación de hacerlo;
+VII. No practicar las inspecciones, verificaciones o avalúos cuando tengan obligación de hacerlo;
 
-Intervenir, durante el ejercicio de sus funciones, en la tramitación o resolución de algún asunto en el que el servidor público tenga interés y del que se derive algún beneficio personal o de terceros con los que tenga relación familiar, laboral o de negocios, cuando estuviere impedido para hacerlo de acuerdo a las disposiciones legales;
+VIII. Intervenir, durante el ejercicio de sus funciones, en la tramitación o resolución de algún asunto en el que el servidor público tenga interés y del que se derive algún beneficio personal o de terceros con los que tenga relación familiar, laboral o de negocios, cuando estuviere impedido para hacerlo de acuerdo a las disposiciones legales;
 
-Faltar a la obligación de guardar absoluta reserva respecto de los asuntos que conozcan, revelar los datos declarados por los contribuyentes o aprovecharse de ellos. Para los efectos de esta fracción, los representantes de los contribuyentes que intervengan en las juntas o reuniones que califiquen, tabulen o aprueben, en su caso, determinaciones para efectos fiscales, se asimilan a los servidores públicos;
+IX. Faltar a la obligación de guardar absoluta reserva respecto de los asuntos que conozcan, revelar los datos declarados por los contribuyentes o aprovecharse de ellos. Para los efectos de esta fracción, los representantes de los contribuyentes que intervengan en las juntas o reuniones que califiquen, tabulen o aprueben, en su caso, determinaciones para efectos fiscales, se asimilan a los servidores públicos;
 
-Facilitar o permitir la alteración de declaraciones, avisos o cualquier otro documento o coadyuvar en cualquier forma para que se evadan las prestaciones fiscales;
+X. Facilitar o permitir la alteración de declaraciones, avisos o cualquier otro documento o coadyuvar en cualquier forma para que se evadan las prestaciones fiscales;
 
-Traficar con los documentos o comprobantes de pago de prestaciones fiscales o hacer uso indebido de ellos;
+XI. Traficar con los documentos o comprobantes de pago de prestaciones fiscales o hacer uso indebido de ellos;
 
-Exigir cualquier prestación que no esté expresamente prevista en la ley, aun cuando se aplique a la realización de las funciones propias de su cargo; y
+XII. Exigir cualquier prestación que no esté expresamente prevista en la ley, aun cuando se aplique a la realización de las funciones propias de su cargo; y
 
-Infringir disposiciones fiscales en forma distinta de las previstas en las fracciones precedentes.
+XIII. Infringir disposiciones fiscales en forma distinta de las previstas en las fracciones precedentes.
 
 ###### Artículo 91.
 
 Son infracciones cuya responsabilidad recae sobre terceros:
 
-Consentir o tolerar que se inscriban a su nombre en el padrón municipal negociaciones o establecimientos ajenos, así como realizar a nombre propio actividades gravables que correspondan a otra persona, cuando esto último traiga como consecuencia la omisión en el pago de contribuciones;
+I. Consentir o tolerar que se inscriban a su nombre en el padrón municipal negociaciones o establecimientos ajenos, así como realizar a nombre propio actividades gravables que correspondan a otra persona, cuando esto último traiga como consecuencia la omisión en el pago de contribuciones;
 
-No proporcionar avisos, informes, datos, documentos o no exhibirlos en el plazo fijado por las disposiciones fiscales o cuando las autoridades lo exijan con apoyo en sus facultades legales y, en su caso, no aclararlos cuando las mismas autoridades lo soliciten;
+II. No proporcionar avisos, informes, datos, documentos o no exhibirlos en el plazo fijado por las disposiciones fiscales o cuando las autoridades lo exijan con apoyo en sus facultades legales y, en su caso, no aclararlos cuando las mismas autoridades lo soliciten;
 
-Presentar los avisos, informes, datos o documentos a que se refiere la fracción anterior incompletos, inexactos, alterados o falsificados;
+III. Presentar los avisos, informes, datos o documentos a que se refiere la fracción anterior incompletos, inexactos, alterados o falsificados;
 
-Autorizar o hacer constar documentos, inventarios, balances, asientos, valores o datos falsos o inexactos cuando actúen como contadores, peritos, valuadores o testigos;
+IV. Autorizar o hacer constar documentos, inventarios, balances, asientos, valores o datos falsos o inexactos cuando actúen como contadores, peritos, valuadores o testigos;
 
-Asesorar o aconsejar a los contribuyentes para evadir el pago de una prestación fiscal o para infringir las disposiciones fiscales;
+V. Asesorar o aconsejar a los contribuyentes para evadir el pago de una prestación fiscal o para infringir las disposiciones fiscales;
 
-Ser cómplice, en cualquier forma, en la comisión de infracciones fiscales;
+VI. Ser cómplice, en cualquier forma, en la comisión de infracciones fiscales;
 
-No enterar total o parcialmente, dentro de los plazos que establezcan las disposiciones fiscales, el importe de las prestaciones fiscales retenidas, recaudadas o que debieron retener o recaudar;
+VII. No enterar total o parcialmente, dentro de los plazos que establezcan las disposiciones fiscales, el importe de las prestaciones fiscales retenidas, recaudadas o que debieron retener o recaudar;
 
-Presentar los documentos relativos al pago de las prestaciones retenidas, alterados, falsificados, incompletos o con errores que traigan consigo la evasión parcial o total de las mismas prestaciones;
+VIII. Presentar los documentos relativos al pago de las prestaciones retenidas, alterados, falsificados, incompletos o con errores que traigan consigo la evasión parcial o total de las mismas prestaciones;
 
-Adquirir, ocultar, retener o enajenar productos, mercancías, artículos y, en general, toda clase de bienes, a sabiendas de que no se cubrieron las contribuciones que en relación con aquellos se hubieran debido pagar;
+IX. Adquirir, ocultar, retener o enajenar productos, mercancías, artículos y, en general, toda clase de bienes, a sabiendas de que no se cubrieron las contribuciones que en relación con aquellos se hubieran debido pagar;
 
-Aceptar documentos con los que pretenda comprobarse el cumplimiento de las obligaciones de las disposiciones fiscales, cuando no se haya cumplido con el pago de la prestación fiscal o no se acredite su cumplimiento de acuerdo con las disposiciones fiscales;
+X. Aceptar documentos con los que pretenda comprobarse el cumplimiento de las obligaciones de las disposiciones fiscales, cuando no se haya cumplido con el pago de la prestación fiscal o no se acredite su cumplimiento de acuerdo con las disposiciones fiscales;
 
-No prestar a las autoridades fiscales el auxilio necesario para la determinación y cobro de una prestación fiscal, en los casos en que tengan obligación de hacerlo, de acuerdo con las disposiciones fiscales;
+XI. No prestar a las autoridades fiscales el auxilio necesario para la determinación y cobro de una prestación fiscal, en los casos en que tengan obligación de hacerlo, de acuerdo con las disposiciones fiscales;
 
-Traficar con los documentos o comprobantes de pago de prestaciones fiscales o hacer uso indebido de ellos; y
+XII. Traficar con los documentos o comprobantes de pago de prestaciones fiscales o hacer uso indebido de ellos; y
 
-Infringir disposiciones fiscales en forma distinta de las previstas en las fracciones precedentes.
+XIII. Infringir disposiciones fiscales en forma distinta de las previstas en las fracciones precedentes.
 
 #### Capítulo II · DE LAS SANCIONES
 
@@ -1168,33 +1168,33 @@ Infringir disposiciones fiscales en forma distinta de las previstas en las fracc
 
 Las autoridades fiscales impondrán las sanciones administrativas por infracción a las disposiciones de este Capítulo, de acuerdo a lo siguiente:
 
-Las infracciones que establece el artículo 88 de este Código serán sancionadas con multa equivalente a los montos que a continuación se señalan:
+I. Las infracciones que establece el artículo 88 de este Código serán sancionadas con multa equivalente a los montos que a continuación se señalan:
 
 *REFORMADO, G.O. 11 DE SEPTIEMBRE DE 2018*
 
-De 5.483 a 16.444 UMA, por infracción a las fracciones I, IV, VII, VIII, X, XII y XV.
+a) De 5.483 a 16.444 UMA, por infracción a las fracciones I, IV, VII, VIII, X, XII y XV.
 
 *REFORMADO, G.O. 11 DE SEPTIEMBRE DE 2018*
 
-De 16.444 a 32.888 UMA, por infracción a las fracciones XX, XXII y XXIII.
+b) De 16.444 a 32.888 UMA, por infracción a las fracciones XX, XXII y XXIII.
 
 *REFORMADO, G.O. 11 DE SEPTIEMBRE DE 2018*
 
-De 32.888 a 54.813 UMA, por infracción a las fracciones II, III, V, VI, IX, XI, XIII, XIV, XVI, XVII, XVIII y XIX;
+c) De 32.888 a 54.813 UMA, por infracción a las fracciones II, III, V, VI, IX, XI, XIII, XIV, XVI, XVII, XVIII y XIX;
 
-La infracción que establece la fracción XXI del artículo 88 de este Código, se sancionará con multa de cien a ciento cincuenta por ciento del crédito omitido;
-
-*REFORMADA, G.O. 11 DE SEPTIEMBRE DE 2018*
-
-Las infracciones comprendidas en el artículo 89 de este Código, se sancionarán con multa de 54.813 a 109.627 UMA;
+II. La infracción que establece la fracción XXI del artículo 88 de este Código, se sancionará con multa de cien a ciento cincuenta por ciento del crédito omitido;
 
 *REFORMADA, G.O. 11 DE SEPTIEMBRE DE 2018*
 
-Las infracciones comprendidas en el artículo 90 de este Código, se sancionarán con multa de 82.220 a 109.627 UMA; y
+III. Las infracciones comprendidas en el artículo 89 de este Código, se sancionarán con multa de 54.813 a 109.627 UMA;
 
 *REFORMADA, G.O. 11 DE SEPTIEMBRE DE 2018*
 
-Las infracciones comprendidas en el artículo 91 de este Código, se sancionarán con multa de 49.330 a 98.660 UMA.
+IV. Las infracciones comprendidas en el artículo 90 de este Código, se sancionarán con multa de 82.220 a 109.627 UMA; y
+
+*REFORMADA, G.O. 11 DE SEPTIEMBRE DE 2018*
+
+V. Las infracciones comprendidas en el artículo 91 de este Código, se sancionarán con multa de 49.330 a 98.660 UMA.
 
 Cuando por un acto o una omisión se incurra en varias infracciones a las que correspondan diversas multas, sólo se impondrá la multa mayor.
 
@@ -1228,17 +1228,17 @@ El que tenga conocimiento de un delito procederá a comunicarlo por escrito a la
 
 Serán responsables de la comisión de delitos fiscales, quienes:
 
-Realicen la conducta o hecho, tipificado y legalmente descrito en el Código;
+I. Realicen la conducta o hecho, tipificado y legalmente descrito en el Código;
 
-Concierten, maquinen o asesoren en su ejecución;
+II. Concierten, maquinen o asesoren en su ejecución;
 
-Concreten su realización;
+III. Concreten su realización;
 
-Lo realicen conjuntamente;
+IV. Lo realicen conjuntamente;
 
-Presten dolosamente ayuda en su realización; o
+V. Presten dolosamente ayuda en su realización; o
 
-Encubran su ejecución.
+VI. Encubran su ejecución.
 
 Cuando el delito se cometa por medio de persona moral, el responsable será el representante legal de ésta, independientemente de la responsabilidad que los socios tengan en la comisión del ilícito.
 
@@ -1246,9 +1246,9 @@ Cuando el delito se cometa por medio de persona moral, el responsable será el r
 
 Serán responsables de encubrimiento en los delitos fiscales quienes, sin previo acuerdo y sin haber participado en ellos, después de su ejecución:
 
-Con ánimo de dominio, lucro o uso, adquieran, trasladen, reciban u oculten el producto u objeto del delito, a sabiendas de que provenía de éste, o sin tomar las debidas precauciones para cerciorarse de su legítima procedencia o que, de acuerdo a las circunstancias, debían presumir su ilegitimidad o ayuden a otro para los mismos fines; o
+I. Con ánimo de dominio, lucro o uso, adquieran, trasladen, reciban u oculten el producto u objeto del delito, a sabiendas de que provenía de éste, o sin tomar las debidas precauciones para cerciorarse de su legítima procedencia o que, de acuerdo a las circunstancias, debían presumir su ilegitimidad o ayuden a otro para los mismos fines; o
 
-Ayuden en cualquier forma al inculpado a eludir las investigaciones de la autoridad con el propósito de evadirse de la acción de la justicia, o bien oculten, alteren, destruyan o hagan desaparecer las huellas, vestigios, pruebas o instrumentos del delito o aseguren para el inculpado el objeto o provecho del mismo.
+II. Ayuden en cualquier forma al inculpado a eludir las investigaciones de la autoridad con el propósito de evadirse de la acción de la justicia, o bien oculten, alteren, destruyan o hagan desaparecer las huellas, vestigios, pruebas o instrumentos del delito o aseguren para el inculpado el objeto o provecho del mismo.
 
 En los casos previstos por la fracción I de este artículo, si el delito se comete con ánimo de dominio o uso se sancionará a los responsables con prisión de tres meses a dos años; si es con ánimo de lucro, con prisión de un año a cuatro años.
 
@@ -1258,11 +1258,11 @@ En los supuestos de la fracción II, se impondrá sanción de seis meses a tres 
 
 En los procesos penales instaurados por la comisión de delitos fiscales, la acción penal se extinguirá cuando el perdón judicial se otorgue:
 
-Expresamente por el Síndico;
+I. Expresamente por el Síndico;
 
-Una vez que el inculpado haya pagado el crédito fiscal y todos sus accesorios legales, originados por la comisión del ilícito de que se trate o, en su caso, que a juicio de la autoridad fiscal quede debidamente garantizado el interés del erario municipal; y
+II. Una vez que el inculpado haya pagado el crédito fiscal y todos sus accesorios legales, originados por la comisión del ilícito de que se trate o, en su caso, que a juicio de la autoridad fiscal quede debidamente garantizado el interés del erario municipal; y
 
-Antes de que se dicte sentencia definitiva.
+III. Antes de que se dicte sentencia definitiva.
 
 El perdón judicial que se otorgue a uno de los inculpados beneficiará a los demás copartícipes o encubridores.
 
@@ -1280,9 +1280,9 @@ Cuando en la comisión de delitos fiscales intervengan o participen auditores, n
 
 Los servidores públicos a quienes se impute la comisión de un delito fiscal y estén sujetos a proceso, serán suspendidos en sus derechos laborales, a partir del momento en que se les dicte auto de formal prisión. Emitida la resolución del proceso penal y que haya causado estado, el superior jerárquico del inculpado procederá a:
 
-Si resultare inocente, ordenar la restitución de sus derechos; o
+I. Si resultare inocente, ordenar la restitución de sus derechos; o
 
-Si resultare culpable, ordenar el cese definitivo y turnar el expediente a la autoridad competente para que determine su inhabilitación.
+II. Si resultare culpable, ordenar el cese definitivo y turnar el expediente a la autoridad competente para que determine su inhabilitación.
 
 ###### Artículo 103.
 
@@ -1312,11 +1312,11 @@ Para los delitos señalados en este Título se aplicarán supletoriamente las di
 
 Las actas administrativas harán prueba plena en materia fiscal municipal, siempre que:
 
-Sean elaboradas por autoridad fiscal competente;
+I. Sean elaboradas por autoridad fiscal competente;
 
-Intervengan, por lo menos, dos testigos de asistencia; y
+II. Intervengan, por lo menos, dos testigos de asistencia; y
 
-Se asiente la firma del interesado o se haga constar el motivo o la causa de su negativa a firmar; pero cuando resulte imposible localizar al interesado, se asentarán las razones y circunstancias que justifiquen la ausencia.
+III. Se asiente la firma del interesado o se haga constar el motivo o la causa de su negativa a firmar; pero cuando resulte imposible localizar al interesado, se asentarán las razones y circunstancias que justifiquen la ausencia.
 
 ###### Artículo 108.
 
@@ -1326,41 +1326,41 @@ Los bienes muebles asegurados por la comisión de un delito fiscal, cuyo proceso
 
 Comete el delito de falsificación fiscal quien, con el fin de obtener un lucro o provecho, o para causar daño o perjuicio al erario municipal, falsifique o altere documentación oficial; en este caso, se le impondrán las sanciones siguientes:
 
-De nueve meses a cuatro años de prisión, a quien falsifique sellos, contraseñas o marcas oficiales, firmas, rúbricas en forma total o parcial, grabe o manufacture, sin autorización de la autoridad fiscal, matrices, punzones, dados, clichés o negativos, semejantes a los que la propia autoridad usa para imprimir, grabar o troquelar comprobantes de pago de prestaciones fiscales u objetos que se utilicen oficialmente como medios de control fiscal;
+I. De nueve meses a cuatro años de prisión, a quien falsifique sellos, contraseñas o marcas oficiales, firmas, rúbricas en forma total o parcial, grabe o manufacture, sin autorización de la autoridad fiscal, matrices, punzones, dados, clichés o negativos, semejantes a los que la propia autoridad usa para imprimir, grabar o troquelar comprobantes de pago de prestaciones fiscales u objetos que se utilicen oficialmente como medios de control fiscal;
 
-De nueve meses a cuatro años de prisión, al que imprima, grabe o troquele, sin autorización de la autoridad fiscal, cédulas, licencias o comprobantes de pago de prestaciones fiscales u objetos que se utilicen como medios de control fiscal;
+II. De nueve meses a cuatro años de prisión, al que imprima, grabe o troquele, sin autorización de la autoridad fiscal, cédulas, licencias o comprobantes de pago de prestaciones fiscales u objetos que se utilicen como medios de control fiscal;
 
-De nueve meses a tres años de prisión, al que altere en sus características las cédulas, licencias o comprobantes de pago de prestaciones fiscales u objetos que se utilicen oficialmente como medio de control fiscal; y
+III. De nueve meses a tres años de prisión, al que altere en sus características las cédulas, licencias o comprobantes de pago de prestaciones fiscales u objetos que se utilicen oficialmente como medio de control fiscal; y
 
 *REFORMADA [N. DE E. Y REUBICADA ANTES ÚLTIMO PÁRRAFO], G.O. 11 DE SEPTIEMBRE DE 2018*
 
-De seis meses a dos años de prisión y una multa de 32.888 a 548.135 UMA, a quien forme las cosas y objetos señalados en los incisos anteriores con los fragmentos de otros recortados o mutilados.
+IV. De seis meses a dos años de prisión y una multa de 32.888 a 548.135 UMA, a quien forme las cosas y objetos señalados en los incisos anteriores con los fragmentos de otros recortados o mutilados.
 
 ###### Artículo 110.
 
 Comete el delito de defraudación fiscal quien, mediante engaños o aprovechamiento de errores, omita total o parcialmente el pago de alguna contribución u obtenga o contribuya a obtener un beneficio indebido, en perjuicio del erario municipal, por alguno de los supuestos siguientes:
 
-Realizar actos simulados que tengan por objeto defraudar a la Hacienda Pública Municipal;
+I. Realizar actos simulados que tengan por objeto defraudar a la Hacienda Pública Municipal;
 
-Consignar en las declaraciones ingresos o utilidades menores que los realmente obtenidos, o aplicar deducciones falsas;
+II. Consignar en las declaraciones ingresos o utilidades menores que los realmente obtenidos, o aplicar deducciones falsas;
 
-Proporcionar con falsedad a las autoridades fiscales, los datos que obren en su poder y que sean necesarios para determinar la producción, el ingreso gravable o las contribuciones que cause;
+III. Proporcionar con falsedad a las autoridades fiscales, los datos que obren en su poder y que sean necesarios para determinar la producción, el ingreso gravable o las contribuciones que cause;
 
-Ocultar a las autoridades fiscales, total o parcialmente, la producción sujeta a impuestos o el monto de las ventas;
+IV. Ocultar a las autoridades fiscales, total o parcialmente, la producción sujeta a impuestos o el monto de las ventas;
 
-No expedir los documentos o comprobantes fiscales con los requisitos establecidos por las disposiciones aplicables para acreditar el pago de una contribución de esa naturaleza;
+V. No expedir los documentos o comprobantes fiscales con los requisitos establecidos por las disposiciones aplicables para acreditar el pago de una contribución de esa naturaleza;
 
-No enterar en tiempo y forma a las autoridades fiscales, las cantidades que hubiere retenido o recaudado de los contribuyentes, por concepto de contribuciones;
+VI. No enterar en tiempo y forma a las autoridades fiscales, las cantidades que hubiere retenido o recaudado de los contribuyentes, por concepto de contribuciones;
 
-No mantener los registros de las operaciones contables, fiscales o sociales, conforme a las disposiciones legales aplicables;
+VII. No mantener los registros de las operaciones contables, fiscales o sociales, conforme a las disposiciones legales aplicables;
 
-Destruir, ordenar o permitir la destrucción total o parcial de los registros contables que prevengan las leyes aplicables; y
+VIII. Destruir, ordenar o permitir la destrucción total o parcial de los registros contables que prevengan las leyes aplicables; y
 
-Certificar hechos falsos o participar en cualquier forma en actos, manifestaciones o simulaciones que tengan por objeto engañar al Fisco Municipal.
+IX. Certificar hechos falsos o participar en cualquier forma en actos, manifestaciones o simulaciones que tengan por objeto engañar al Fisco Municipal.
 
-Utilizar sellos, documentación u otro medio de control fiscal falsificados o alterados; y
+X. Utilizar sellos, documentación u otro medio de control fiscal falsificados o alterados; y
 
-Permitir el uso de su nombre para manifestar negociaciones ajenas.
+XI. Permitir el uso de su nombre para manifestar negociaciones ajenas.
 
 *[N. DE E. VÉASE LITERALIDAD DEL DECRETO 706 DE FECHA 11 DE SEPTIEMBRE DE 2018, PÁGINA 10.]*
 
@@ -1378,19 +1378,19 @@ Para la aplicación de sanciones se tomará en cuenta el monto de las contribuci
 
 Comete el delito de ejercicio indebido de la función pública en materia fiscal, el servidor público que ordene o realice cualquier acto ilegal o deje de cumplir con los deberes de su encargo o función, en perjuicio del erario municipal, de los derechos de una persona física o moral o en beneficio propio o ajeno. Se impondrá prisión de:
 
-De tres meses a dos años, a quien:
+I. De tres meses a dos años, a quien:
 
-Practique visitas domiciliarias o embargos sin mandamiento escrito de autoridad fiscal competente.
+a) Practique visitas domiciliarias o embargos sin mandamiento escrito de autoridad fiscal competente.
 
-Al que proporcione información confidencial, o documentación que se encuentre bajo su custodia o a la cual tenga acceso, o de la que tenga conocimiento en virtud de su empleo, cargo o comisión en perjuicio del erario municipal, con el propósito de obtener un lucro indebido en beneficio propio o ajeno.
+b) Al que proporcione información confidencial, o documentación que se encuentre bajo su custodia o a la cual tenga acceso, o de la que tenga conocimiento en virtud de su empleo, cargo o comisión en perjuicio del erario municipal, con el propósito de obtener un lucro indebido en beneficio propio o ajeno.
 
-De dos años a seis años, a quien:
+II. De dos años a seis años, a quien:
 
-Acepte como legales, documentos que presenten evidentes indicios de falsificación, con el propósito de realizar cualquier tipo de trámite del orden fiscal, incluso el de ostentar el pago de alguna prestación de ese carácter, sin que sea cierto.
+a) Acepte como legales, documentos que presenten evidentes indicios de falsificación, con el propósito de realizar cualquier tipo de trámite del orden fiscal, incluso el de ostentar el pago de alguna prestación de ese carácter, sin que sea cierto.
 
-Reciba dádivas, exija gratificaciones, extorsione a los contribuyentes u obtenga otros lucros indebidos, con objeto de realizar algún trámite de carácter fiscal, en razón de su encargo o comisión.
+b) Reciba dádivas, exija gratificaciones, extorsione a los contribuyentes u obtenga otros lucros indebidos, con objeto de realizar algún trámite de carácter fiscal, en razón de su encargo o comisión.
 
-Imprima u ordene imprimir formas de control fiscal o emita u ordene la emisión de sellos o grabados, sin la debida autorización; o bien los posea, proporcione, utilice o comercie con ellos.
+c) Imprima u ordene imprimir formas de control fiscal o emita u ordene la emisión de sellos o grabados, sin la debida autorización; o bien los posea, proporcione, utilice o comercie con ellos.
 
 Altere documentación oficial o expida una falsa en cualquier tipo de trámite del orden fiscal.
 
@@ -1410,11 +1410,11 @@ Se impondrá prisión de seis meses a tres años y se impondrá multa de 32.888 
 
 Es objeto del Impuesto Predial:
 
-La propiedad de predios urbanos, suburbanos o rurales ubicados en el Municipio;
+I. La propiedad de predios urbanos, suburbanos o rurales ubicados en el Municipio;
 
-La posesión de predios urbanos, suburbanos o rurales ubicados en el Municipio, en términos del derecho común, la Ley de Catastro y su Reglamento; y
+II. La posesión de predios urbanos, suburbanos o rurales ubicados en el Municipio, en términos del derecho común, la Ley de Catastro y su Reglamento; y
 
-La propiedad o posesión ejidal o comunal.
+III. La propiedad o posesión ejidal o comunal.
 
 El objeto del impuesto a que se refiere este artículo incluye la propiedad o posesión de las construcciones permanentes edificadas sobre los predios; tratándose de predios rurales, el objeto del impuesto incluye solamente la propiedad o posesión de las construcciones permanentes que no sean utilizadas directamente con fines agrícolas, ganaderos o forestales.
 
@@ -1422,13 +1422,13 @@ El objeto del impuesto a que se refiere este artículo incluye la propiedad o po
 
 Son sujetos del Impuesto Predial:
 
-Los propietarios o poseedores de predios urbanos, suburbanos o rurales;
+I. Los propietarios o poseedores de predios urbanos, suburbanos o rurales;
 
-Los propietarios o poseedores de predios ejidales o comunales;
+II. Los propietarios o poseedores de predios ejidales o comunales;
 
-Los copropietarios y los coposeedores;
+III. Los copropietarios y los coposeedores;
 
-Los nudopropietarios, los titulares de certificados de vivienda y de participación inmobiliaria; y
+IV. Los nudopropietarios, los titulares de certificados de vivienda y de participación inmobiliaria; y
 
 El fideicomitente y, en su caso, el fiduciario, en tanto no le transmitan la propiedad del predio al fideicomisario o a otras personas, en cumplimiento al contrato de fideicomiso.
 
@@ -1436,21 +1436,21 @@ El fideicomitente y, en su caso, el fiduciario, en tanto no le transmitan la pro
 
 Son sujetos con responsabilidad solidaria los siguientes:
 
-La persona o personas, cualquiera que sea el nombre con que se les designe, que tengan conferida la dirección general, la gerencia general, o la administración única, interventor o liquidador de una persona moral;
+I. La persona o personas, cualquiera que sea el nombre con que se les designe, que tengan conferida la dirección general, la gerencia general, o la administración única, interventor o liquidador de una persona moral;
 
-Los integrantes de los órganos de representación ejidal o comunal;
+II. Los integrantes de los órganos de representación ejidal o comunal;
 
-Tratándose de copropietarios, coposeedores y nudopropietarios, cualquiera de ellos responderá del monto total del adeudo del crédito fiscal y sus accesorios.
+III. Tratándose de copropietarios, coposeedores y nudopropietarios, cualquiera de ellos responderá del monto total del adeudo del crédito fiscal y sus accesorios.
 
 Lo dispuesto en esta fracción no es aplicable a los condóminos ni a los usuarios de tiempos compartidos;
 
-Los representantes legales de sociedades, asociaciones civiles y comunidades, respecto de los impuestos a cargo de sus representadas, cuando tengan facultades para actos de administración;
+IV. Los representantes legales de sociedades, asociaciones civiles y comunidades, respecto de los impuestos a cargo de sus representadas, cuando tengan facultades para actos de administración;
 
-Los albaceas de la sucesión, hasta en tanto no se adjudiquen los bienes a los herederos;
+V. Los albaceas de la sucesión, hasta en tanto no se adjudiquen los bienes a los herederos;
 
-Las instituciones fiduciarias, en los casos de la fracción V del artículo anterior de este Código; y
+VI. Las instituciones fiduciarias, en los casos de la fracción V del artículo anterior de este Código; y
 
-Los usufructuarios.
+VII. Los usufructuarios.
 
 ###### Artículo 116.
 
@@ -1556,49 +1556,49 @@ Es objeto de este Impuesto, la adquisición de bienes inmuebles, que consistan e
 
 Para los efectos de este capítulo se entiende por adquisición de bienes inmuebles, la que se derive de:
 
-Todo acto por el que se transmita la propiedad de bienes inmuebles, la que ocurra por causa de fallecimiento y la aportación a toda clase de asociaciones o sociedades, a excepción de las que se realicen al constituir la copropiedad o la sociedad conyugal, así como al cambiar las capitulaciones matrimoniales, siempre que sean inmuebles de los copropietarios o de los cónyuges;
+I. Todo acto por el que se transmita la propiedad de bienes inmuebles, la que ocurra por causa de fallecimiento y la aportación a toda clase de asociaciones o sociedades, a excepción de las que se realicen al constituir la copropiedad o la sociedad conyugal, así como al cambiar las capitulaciones matrimoniales, siempre que sean inmuebles de los copropietarios o de los cónyuges;
 
-La compraventa de bienes inmuebles, incluso, hecha con reserva de dominio o sujeta a condición;
+II. La compraventa de bienes inmuebles, incluso, hecha con reserva de dominio o sujeta a condición;
 
-La cesión de derechos de bienes inmuebles;
+III. La cesión de derechos de bienes inmuebles;
 
-La constitución, fusión y escisión de las sociedades, cuando a través de ellas se realice la transmisión de dominio de bienes inmuebles, incluso en los casos siguientes:
+IV. La constitución, fusión y escisión de las sociedades, cuando a través de ellas se realice la transmisión de dominio de bienes inmuebles, incluso en los casos siguientes:
 
-En escisión aun cuando los accionistas propietarios de las acciones con derecho a voto, de la sociedad escindente y de las escindidas, sean los mismos.
+a) En escisión aun cuando los accionistas propietarios de las acciones con derecho a voto, de la sociedad escindente y de las escindidas, sean los mismos.
 
-En fusión aun cuando los accionistas propietarios de las acciones con derecho a voto de la sociedad que surge con motivo de la misma, no las enajenen.
+b) En fusión aun cuando los accionistas propietarios de las acciones con derecho a voto de la sociedad que surge con motivo de la misma, no las enajenen.
 
 Para los efectos de esta fracción no se considerarán como acciones con derecho a voto, aquellas que lo tengan limitado y las que en los términos de la legislación mercantil se denominen como acciones de goce; tratándose de sociedades que no sean por acciones, se considerarán las partes sociales en vez de las acciones con derecho a voto, siempre que lo tengan limitado;
 
-Las aportaciones en especie para la constitución, aumento o disminución de capital, pago en especie de remanentes, utilidades o dividendos y la adjudicación por liquidación de asociaciones o sociedades civiles o mercantiles, cuando a través de ellas se realice transmisión de dominio de bienes inmuebles y sobre el valor de éstos;
+V. Las aportaciones en especie para la constitución, aumento o disminución de capital, pago en especie de remanentes, utilidades o dividendos y la adjudicación por liquidación de asociaciones o sociedades civiles o mercantiles, cuando a través de ellas se realice transmisión de dominio de bienes inmuebles y sobre el valor de éstos;
 
-La constitución de usufructo, transmisión de éste o de la nuda propiedad, así como la extinción de usufructo temporal;
+VI. La constitución de usufructo, transmisión de éste o de la nuda propiedad, así como la extinción de usufructo temporal;
 
-La prescripción positiva y la información ad perpetuam, en los términos que establecen los Códigos Civil y de Procedimientos Civiles para el Estado de Veracruz;
+VII. La prescripción positiva y la información ad perpetuam, en los términos que establecen los Códigos Civil y de Procedimientos Civiles para el Estado de Veracruz;
 
-La adjudicación de bienes inmuebles, derivada de remate judicial o administrativo, excepto la adjudicación en materia laboral;
+VIII. La adjudicación de bienes inmuebles, derivada de remate judicial o administrativo, excepto la adjudicación en materia laboral;
 
-La readquisición de la propiedad de bienes inmuebles, a consecuencia de la extinción o la rescisión voluntaria del contrato;
+IX. La readquisición de la propiedad de bienes inmuebles, a consecuencia de la extinción o la rescisión voluntaria del contrato;
 
-La adjudicación por cesión, aportación o cualesquiera otra forma de transmisión de derechos hereditarios sobre bienes inmuebles;
+X. La adjudicación por cesión, aportación o cualesquiera otra forma de transmisión de derechos hereditarios sobre bienes inmuebles;
 
-La permuta de bienes inmuebles;
+XI. La permuta de bienes inmuebles;
 
-La donación de bienes inmuebles;
+XII. La donación de bienes inmuebles;
 
-La transmisión de la propiedad a través de fideicomiso.
+XIII. La transmisión de la propiedad a través de fideicomiso.
 
 Para los efectos de este impuesto, se considera que existe transmisión de la propiedad de bienes inmuebles a través de fideicomiso:
 
-En el acto de la constitución del fideicomiso si se designa fideicomisario diverso del fideicomitente y siempre que éste no tenga derecho a readquirir del fiduciario los bienes;
+a) En el acto de la constitución del fideicomiso si se designa fideicomisario diverso del fideicomitente y siempre que éste no tenga derecho a readquirir del fiduciario los bienes;
 
-En el acto en que el fideicomitente pierda el derecho a readquirir los bienes del fiduciario, si al constituirse el fideicomiso, se hubiera establecido tal derecho; y
+b) En el acto en que el fideicomitente pierda el derecho a readquirir los bienes del fiduciario, si al constituirse el fideicomiso, se hubiera establecido tal derecho; y
 
-En el acto de designar fideicomisario, si éste no se designó al constituirse el fideicomiso, siempre que dicha designación no recaiga en el propio fideicomitente;
+c) En el acto de designar fideicomisario, si éste no se designó al constituirse el fideicomiso, siempre que dicha designación no recaiga en el propio fideicomitente;
 
-La cesión de derechos de fideicomitentes o fideicomisarios cuando se hayan afectado bienes inmuebles. Se considera que existe ésta cuando haya substitución de un fideicomitente o de un fideicomisario, por cualquier motivo; y
+XIV. La cesión de derechos de fideicomitentes o fideicomisarios cuando se hayan afectado bienes inmuebles. Se considera que existe ésta cuando haya substitución de un fideicomitente o de un fideicomisario, por cualquier motivo; y
 
-La división de la copropiedad y la disolución de la sociedad conyugal, por la parte que se adquiera en demasía de la porción que correspondía al copropietario o cónyuge.
+XV. La división de la copropiedad y la disolución de la sociedad conyugal, por la parte que se adquiera en demasía de la porción que correspondía al copropietario o cónyuge.
 
 El Impuesto Sobre Traslación de Dominio de Bienes Inmuebles, se causará en toda operación traslativa de dominio, aun cuando ésta no se inscriba en el Registro Público de la Propiedad.
 
@@ -1648,9 +1648,9 @@ Se presentará declaración por todas las operaciones, aun cuando no proceda el 
 
 Con la forma oficial de declaración deberán acompañarse:
 
-Certificado de Valor Catastral o Catastral Provisional; y
+I. Certificado de Valor Catastral o Catastral Provisional; y
 
-Copia de la constancia de no adeudo y de la boleta de pago del impuesto predial correspondiente al ejercicio en que se realice la operación.
+II. Copia de la constancia de no adeudo y de la boleta de pago del impuesto predial correspondiente al ejercicio en que se realice la operación.
 
 ###### Artículo 138.
 
@@ -1674,19 +1674,19 @@ No se causará este impuesto, en las adquisiciones de bienes inmuebles que reali
 
 No causarán este impuesto las adquisiciones de inmuebles que se realicen en los siguientes casos:
 
-Por los Partidos Políticos nacionales, siempre y cuando dichos inmuebles sean para el cumplimiento de sus fines;
+I. Por los Partidos Políticos nacionales, siempre y cuando dichos inmuebles sean para el cumplimiento de sus fines;
 
-La constitución, disolución o liquidación de la sociedad conyugal;
+II. La constitución, disolución o liquidación de la sociedad conyugal;
 
-La devolución de los bienes inmuebles del enajenante, por la revocación, rescisión o anulación del contrato respectivo que consten en resolución judicial;
+III. La devolución de los bienes inmuebles del enajenante, por la revocación, rescisión o anulación del contrato respectivo que consten en resolución judicial;
 
-La división de la cosa común entre los copropietarios siempre que los valores de las partes adjudicadas a los partícipes no excedan de los valores de sus respectivas porciones y que no existan compensaciones en efectivo entre ellos;
+IV. La división de la cosa común entre los copropietarios siempre que los valores de las partes adjudicadas a los partícipes no excedan de los valores de sus respectivas porciones y que no existan compensaciones en efectivo entre ellos;
 
-Los actos constitutivos de fideicomiso de garantía, salvo que se realicen en cumplimiento de los fines de estos fideicomisos. Asimismo, no causarán este impuesto los actos constitutivos de fideicomisos estatales y bursátiles, así como las operaciones que los fideicomisos estatales realicen, cuando precisen la traslación del dominio de bienes inmuebles, con el fin de cumplir con su objeto público o de incorporarlos al dominio público;
+V. Los actos constitutivos de fideicomiso de garantía, salvo que se realicen en cumplimiento de los fines de estos fideicomisos. Asimismo, no causarán este impuesto los actos constitutivos de fideicomisos estatales y bursátiles, así como las operaciones que los fideicomisos estatales realicen, cuando precisen la traslación del dominio de bienes inmuebles, con el fin de cumplir con su objeto público o de incorporarlos al dominio público;
 
-Por los arrendatarios financieros al ejercer la opción de compra en los términos del contrato de arrendamiento financiero; y
+VI. Por los arrendatarios financieros al ejercer la opción de compra en los términos del contrato de arrendamiento financiero; y
 
-Por las asociaciones religiosas constituidas en los términos de la ley de la materia, siempre que en este último caso, la adquisición se realice dentro de los seis meses siguientes a su constitución.
+VII. Por las asociaciones religiosas constituidas en los términos de la ley de la materia, siempre que en este último caso, la adquisición se realice dentro de los seis meses siguientes a su constitución.
 
 *REFORMADO, G.O. 11 DE SEPTIEMBRE DE 2018*
 
@@ -1696,13 +1696,13 @@ En la enajenación de predios derivada de programas de regularización de la ten
 
 Los fedatarios son responsables solidarios con el contribuyente por el incumplimiento de las obligaciones que les imponen los artículos 129 y 137 de este Código. Además, deberán:
 
-Comprobar que el inmueble motivo de la operación se encuentre al corriente en el pago del Impuesto Predial;
+I. Comprobar que el inmueble motivo de la operación se encuentre al corriente en el pago del Impuesto Predial;
 
-Hacer constar en la declaración a que se refiere el artículo 137 los datos solicitados para la identificación de los predios que permitan su regularización fiscal;
+II. Hacer constar en la declaración a que se refiere el artículo 137 los datos solicitados para la identificación de los predios que permitan su regularización fiscal;
 
-Insertar en las escrituras o documentos que otorguen, los datos relativos al pago de este impuesto; y
+III. Insertar en las escrituras o documentos que otorguen, los datos relativos al pago de este impuesto; y
 
-Abstenerse de autorizar escritura pública alguna, en la que hagan constar operaciones de traslado de dominio de bienes inmuebles, así como la constitución o transmisión de derechos reales sobre los mismos, si no han obtenido la constancia de no adeudo.
+IV. Abstenerse de autorizar escritura pública alguna, en la que hagan constar operaciones de traslado de dominio de bienes inmuebles, así como la constitución o transmisión de derechos reales sobre los mismos, si no han obtenido la constancia de no adeudo.
 
 #### Capítulo III · DEL IMPUESTO SOBRE ESPECTÁCULOS PÚBLICOS
 
@@ -1732,27 +1732,27 @@ Cuando en un mismo local, se celebren diversos espectáculos explotados por una 
 
 El impuesto al que se refiere este Capítulo se causará, liquidará y pagará sobre la base que corresponda, por la celebración de los espectáculos públicos siguientes:
 
-Carpas de representaciones teatrales, de fantoches, títeres, fenómenos animales, bufos y otros similares;
+I. Carpas de representaciones teatrales, de fantoches, títeres, fenómenos animales, bufos y otros similares;
 
-Circos;
+II. Circos;
 
-Espectáculos deportivos:
+III. Espectáculos deportivos:
 
-Box, lucha libre y otros similares;
+a) Box, lucha libre y otros similares;
 
-Carreras de automóviles, caballos, perros, bicicletas y motocicletas;
+b) Carreras de automóviles, caballos, perros, bicicletas y motocicletas;
 
-Beisbol, futbol, basquetbol, tenis, pelota vasca y otros juegos de pelota.
+c) Beisbol, futbol, basquetbol, tenis, pelota vasca y otros juegos de pelota.
 
-Corridas de toros, becerradas, novilladas, jaripeos, peleas de gallos y otros espectáculos similares;
+IV. Corridas de toros, becerradas, novilladas, jaripeos, peleas de gallos y otros espectáculos similares;
 
-Representaciones teatrales de comedias, drama, ópera, opereta, zarzuela, revista, vodevil, variedades, ballet o revistas sobre hielo o acuáticas, conciertos y conferencias;
+V. Representaciones teatrales de comedias, drama, ópera, opereta, zarzuela, revista, vodevil, variedades, ballet o revistas sobre hielo o acuáticas, conciertos y conferencias;
 
-Exhibiciones y concursos;
+VI. Exhibiciones y concursos;
 
-Espectáculos nocturnos diferentes a los anteriores; y
+VII. Espectáculos nocturnos diferentes a los anteriores; y
 
-Los no previstos en las fracciones anteriores.
+VIII. Los no previstos en las fracciones anteriores.
 
 En los casos señalados en las fracciones I, II, III, IV y VII de este artículo, las tasas o tarifas correspondientes consistirán en un porcentaje sobre las entradas brutas y en los descritos en las fracciones V, VI y VIII los porcentajes se aplicarán respecto del precio de cada boleto, ficha o pase de cualquier tipo que permita el ingreso al espectáculo correspondiente.
 
@@ -1764,19 +1764,19 @@ Las tasas o tarifas aplicables a este impuesto se fijarán anualmente en la Ley 
 
 El pago del Impuesto Sobre Espectáculos Públicos, se realizará en la forma siguiente:
 
-Previo a la realización de la diversión o espectáculo público, en el caso de que se pueda determinar anticipadamente el monto del mismo. En este caso el pago es requisito para que se pueda celebrar el evento;
+I. Previo a la realización de la diversión o espectáculo público, en el caso de que se pueda determinar anticipadamente el monto del mismo. En este caso el pago es requisito para que se pueda celebrar el evento;
 
-Cuando el monto del Impuesto no pueda determinarse anticipadamente o cuando se cause sobre el importe, de los boletos vendidos o cuotas de admisión recaudadas, diariamente, al finalizar el espectáculo, los interventores fiscales, designados por la autoridad municipal para vigilar la entrada a los mismos, harán la liquidación correspondiente y levantarán acta por duplicado, en la que se hará constar dicha liquidación. Un ejemplar del acta lo entregarán al causante y otro a la Tesorería. Con base en dicha liquidación, el contribuyente pagará el impuesto en la Tesorería que corresponda a los interventores fiscales;
+II. Cuando el monto del Impuesto no pueda determinarse anticipadamente o cuando se cause sobre el importe, de los boletos vendidos o cuotas de admisión recaudadas, diariamente, al finalizar el espectáculo, los interventores fiscales, designados por la autoridad municipal para vigilar la entrada a los mismos, harán la liquidación correspondiente y levantarán acta por duplicado, en la que se hará constar dicha liquidación. Un ejemplar del acta lo entregarán al causante y otro a la Tesorería. Con base en dicha liquidación, el contribuyente pagará el impuesto en la Tesorería que corresponda a los interventores fiscales;
 
-Si en la liquidación del impuesto hubiere error, la Tesorería determinará el impuesto causado, procediendo al cobro de la diferencia o a la devolución. En caso de que se hubiese pagado de menos, el contribuyente cubrirá la diferencia dentro de las veinticuatro horas siguientes a la notificación de la liquidación respectiva;
+III. Si en la liquidación del impuesto hubiere error, la Tesorería determinará el impuesto causado, procediendo al cobro de la diferencia o a la devolución. En caso de que se hubiese pagado de menos, el contribuyente cubrirá la diferencia dentro de las veinticuatro horas siguientes a la notificación de la liquidación respectiva;
 
-Si el impuesto se causa conforme a cuotas correspondientes a períodos determinados, deberán pagarse:
+IV. Si el impuesto se causa conforme a cuotas correspondientes a períodos determinados, deberán pagarse:
 
-Si es mensual, dentro de los primeros diez días de cada mes; o
+a) Si es mensual, dentro de los primeros diez días de cada mes; o
 
-Si es bimestral o por un período mayor, dentro de los quince primeros días del término; y
+b) Si es bimestral o por un período mayor, dentro de los quince primeros días del término; y
 
-Si el espectáculo se clausura antes de la conclusión del término por el que se hubiere cubierto la cuota respectiva, quien haya hecho el pago tendrá derecho a que se le devuelva la parte proporcional que, de la cuota pagada, corresponda al tiempo comprendido entre la fecha de terminación de sus actividades gravables y la de la conclusión del plazo que haya cubierto con dicha cuota.
+V. Si el espectáculo se clausura antes de la conclusión del término por el que se hubiere cubierto la cuota respectiva, quien haya hecho el pago tendrá derecho a que se le devuelva la parte proporcional que, de la cuota pagada, corresponda al tiempo comprendido entre la fecha de terminación de sus actividades gravables y la de la conclusión del plazo que haya cubierto con dicha cuota.
 
 ###### Artículo 148.
 
@@ -1786,35 +1786,35 @@ Son solidariamente responsables del pago del Impuesto Sobre Espectáculos Públi
 
 Los sujetos del Impuesto Sobre Espectáculos Públicos tendrán las obligaciones siguientes:
 
-Al solicitar la autorización, lo harán cuando menos siete días antes de la celebración o inicio del espectáculo, indicando en las formas aprobadas oficialmente:
+I. Al solicitar la autorización, lo harán cuando menos siete días antes de la celebración o inicio del espectáculo, indicando en las formas aprobadas oficialmente:
 
-Su nombre y domicilio;
+a) Su nombre y domicilio;
 
-El tipo de evento a celebrarse;
+b) El tipo de evento a celebrarse;
 
-La ubicación del local en que vaya a celebrarse;
+c) La ubicación del local en que vaya a celebrarse;
 
-El día o días en que se celebrarán las funciones y la fecha y hora en que deberán dar inicio; y
+d) El día o días en que se celebrarán las funciones y la fecha y hora en que deberán dar inicio; y
 
-El número de cada clase de localidades de que conste el local donde vaya a celebrarse el espectáculo.
+e) El número de cada clase de localidades de que conste el local donde vaya a celebrarse el espectáculo.
 
-Al serles concedida la autorización:
+II. Al serles concedida la autorización:
 
-Presentar a la Tesorería la emisión total del boletaje de entrada a la diversión o espectáculo público, cuando menos cuatro días hábiles anteriores a aquél en que dé comienzo la función, con el propósito de que sean autorizados con el sello correspondiente;
+a) Presentar a la Tesorería la emisión total del boletaje de entrada a la diversión o espectáculo público, cuando menos cuatro días hábiles anteriores a aquél en que dé comienzo la función, con el propósito de que sean autorizados con el sello correspondiente;
 
-Cada boleto deberá estar numerado progresivamente y contener el nombre de la empresa o persona que realice la función, precio de entrada o admisión, la identificación de la localidad a que de derecho, lugar, fecha y hora de la función;
+b) Cada boleto deberá estar numerado progresivamente y contener el nombre de la empresa o persona que realice la función, precio de entrada o admisión, la identificación de la localidad a que de derecho, lugar, fecha y hora de la función;
 
-Entregar a la Tesorería por duplicado y dentro del término a que se refiere la fracción anterior, el programa de la diversión o espectáculo público, los precios y horarios correspondientes, los cuales una vez autorizados, no podrán ser modificados;
+c) Entregar a la Tesorería por duplicado y dentro del término a que se refiere la fracción anterior, el programa de la diversión o espectáculo público, los precios y horarios correspondientes, los cuales una vez autorizados, no podrán ser modificados;
 
-Dar aviso del cambio en los datos proporcionados en la fracción I de este artículo;
+d) Dar aviso del cambio en los datos proporcionados en la fracción I de este artículo;
 
-Dar aviso de la terminación o clausura de los espectáculos, cuando éstos se celebren por un periodo indefinido, por lo menos tres días antes de la terminación, que en su momento deberá comprobar a la Tesorería;
+e) Dar aviso de la terminación o clausura de los espectáculos, cuando éstos se celebren por un periodo indefinido, por lo menos tres días antes de la terminación, que en su momento deberá comprobar a la Tesorería;
 
-Los sujetos al pago de este impuesto, deberán otorgar toda clase de facilidades a los inspectores o interventores comisionados por la Tesorería, para que desempeñen su cometido proporcionándoles los documentos, datos e informes que se requieran para la determinación de este impuesto, la cual se efectuará al terminar cada función, elaborándose el acta respectiva por duplicado, cuya copia conservará el contribuyente;
+f) Los sujetos al pago de este impuesto, deberán otorgar toda clase de facilidades a los inspectores o interventores comisionados por la Tesorería, para que desempeñen su cometido proporcionándoles los documentos, datos e informes que se requieran para la determinación de este impuesto, la cual se efectuará al terminar cada función, elaborándose el acta respectiva por duplicado, cuya copia conservará el contribuyente;
 
-Otorgar garantía suficiente en términos del presente Código; y
+g) Otorgar garantía suficiente en términos del presente Código; y
 
-Pagar los derechos por servicio de limpia, en caso necesario.
+h) Pagar los derechos por servicio de limpia, en caso necesario.
 
 El pago de este impuesto no libera a las personas físicas o morales que exploten o realicen diversiones o espectáculos públicos, de la obligación de tramitar y obtener cuando otros ordenamientos jurídicos lo determinen, las licencias o autorizaciones que se requieran para el desarrollo de las actividades a que se refiere este capítulo o para la prestación de servicios de otra naturaleza dentro del mismo local.
 
@@ -1828,9 +1828,9 @@ El Cabildo podrá autorizar el pago de cuotas fijas como impuesto, cuando no sea
 
 Quedan preferentemente afectos en garantía de este impuesto:
 
-Los bienes inmuebles en los que se exploten o realicen diversiones o espectáculos públicos, cuando sean propiedad del sujeto obligado al pago de este impuesto; y
+I. Los bienes inmuebles en los que se exploten o realicen diversiones o espectáculos públicos, cuando sean propiedad del sujeto obligado al pago de este impuesto; y
 
-El equipo y las instalaciones que se utilicen en la diversión o espectáculo público.
+II. El equipo y las instalaciones que se utilicen en la diversión o espectáculo público.
 
 #### Capítulo IV · DEL IMPUESTO SOBRE LOTERÍAS, RIFAS, SORTEOS Y CONCURSOS
 
@@ -1846,11 +1846,11 @@ Son sujetos de este impuesto, las personas físicas o morales, que promuevan u o
 
 Es base gravable de este impuesto:
 
-El importe total de los boletos o billetes de participación vendidos;
+I. El importe total de los boletos o billetes de participación vendidos;
 
-El importe total de los premios ofrecidos, en rifas o sorteos en que no se emitan billetes o que no tengan valor nominal; y
+II. El importe total de los premios ofrecidos, en rifas o sorteos en que no se emitan billetes o que no tengan valor nominal; y
 
-El importe total del premio obtenido, si éste consiste en una cantidad determinada de dinero.
+III. El importe total del premio obtenido, si éste consiste en una cantidad determinada de dinero.
 
 Si los premios consisten en bienes distintos al dinero, se tendrá como base del impuesto, el valor que señalen a dichos bienes los organizadores.
 
@@ -1878,21 +1878,21 @@ Son responsables solidarios del pago de este impuesto, las personas físicas o m
 
 Las personas a quienes se conceda autorización para celebrar los eventos a que se refiere este capítulo, tendrán las siguientes obligaciones:
 
-Presentar a la Tesorería la emisión total del boletaje o billetes de participación, cuando menos quince días hábiles anteriores a aquél en que se realizará el evento de que se trate, con el propósito de que sean autorizados con el sello correspondiente;
+I. Presentar a la Tesorería la emisión total del boletaje o billetes de participación, cuando menos quince días hábiles anteriores a aquél en que se realizará el evento de que se trate, con el propósito de que sean autorizados con el sello correspondiente;
 
-Numerar progresivamente cada boleto o billete, que contendrá el nombre de la persona o institución que organice el evento, el importe del boleto, la identificación del o los números claves de participación, lugar y fecha de celebración del evento, así como la descripción de los premios a ganar;
+II. Numerar progresivamente cada boleto o billete, que contendrá el nombre de la persona o institución que organice el evento, el importe del boleto, la identificación del o los números claves de participación, lugar y fecha de celebración del evento, así como la descripción de los premios a ganar;
 
-Presentar a favor de la Tesorería dentro del plazo señalado en la fracción anterior alguna de las siguientes garantías: Depósito en efectivo, fianza de institución afianzadora autorizada u obligación solidaria asumida por tercero que compruebe su solvencia.
+III. Presentar a favor de la Tesorería dentro del plazo señalado en la fracción anterior alguna de las siguientes garantías: Depósito en efectivo, fianza de institución afianzadora autorizada u obligación solidaria asumida por tercero que compruebe su solvencia.
 
 Dicha garantía deberá ser al menos, por un importe igual al total de la emisión de boletos o billetes de participación;
 
-Dar aviso a la Tesorería por escrito, a más tardar dos días hábiles anteriores a aquél señalado para efectuar los eventos de referencia, de cualquier modificación que se haga a los términos establecidos para la realización de los mismos;
+IV. Dar aviso a la Tesorería por escrito, a más tardar dos días hábiles anteriores a aquél señalado para efectuar los eventos de referencia, de cualquier modificación que se haga a los términos establecidos para la realización de los mismos;
 
-Otorgar toda clase de facilidades a los inspectores o interventores comisionados por la Tesorería para que desempeñen adecuadamente su cometido, proporcionándoles los documentos, datos e informes que se requieran para la determinación de este impuesto;
+V. Otorgar toda clase de facilidades a los inspectores o interventores comisionados por la Tesorería para que desempeñen adecuadamente su cometido, proporcionándoles los documentos, datos e informes que se requieran para la determinación de este impuesto;
 
-Retener y enterar el impuesto que corresponda, conforme a los artículos 154 y 156 de este Código, el día hábil siguiente al de la entrega de los premios, entretanto no se cancelarán las garantías otorgadas; y
+VI. Retener y enterar el impuesto que corresponda, conforme a los artículos 154 y 156 de este Código, el día hábil siguiente al de la entrega de los premios, entretanto no se cancelarán las garantías otorgadas; y
 
-Proporcionar constancia de retención de impuestos a la persona que obtenga el premio.
+VII. Proporcionar constancia de retención de impuestos a la persona que obtenga el premio.
 
 ###### Artículo 159.
 
@@ -1934,13 +1934,13 @@ Este impuesto se pagará en la Tesorería, los primeros cinco días de cada mes.
 
 Las personas a quienes se conceda autorización para celebrar los eventos a que se refiere este capítulo, tendrán las siguientes obligaciones:
 
-Solicitar previamente la licencia para celebrar los juegos a la autoridad competente;
+I. Solicitar previamente la licencia para celebrar los juegos a la autoridad competente;
 
-Dar aviso a la Tesorería de la iniciación de sus actividades, con cinco días de antelación cuando menos, indicando el número y fecha de oficio en que conste la licencia que se le haya concedido y la autoridad que la haya otorgado;
+II. Dar aviso a la Tesorería de la iniciación de sus actividades, con cinco días de antelación cuando menos, indicando el número y fecha de oficio en que conste la licencia que se le haya concedido y la autoridad que la haya otorgado;
 
-Dar aviso a la Tesorería del traspaso o traslado del negocio y de la terminación de las actividades gravadas, antes de que estos hechos ocurran; y
+III. Dar aviso a la Tesorería del traspaso o traslado del negocio y de la terminación de las actividades gravadas, antes de que estos hechos ocurran; y
 
-Otorgar toda clase de facilidades a los inspectores o interventores comisionados por la Tesorería para que desempeñen adecuadamente su cometido.
+IV. Otorgar toda clase de facilidades a los inspectores o interventores comisionados por la Tesorería para que desempeñen adecuadamente su cometido.
 
 ###### Artículo 167.
 
@@ -1972,11 +1972,11 @@ Es base de esta contribución el importe de los pagos por concepto de los impues
 
 Esta contribución se causará y pagará aplicando las tarifas o tasas establecidas en la Ley de Ingresos del Municipio del ejercicio fiscal respectivo, que consistirán en un porcentaje respecto de las bases gravables siguientes:
 
-El importe del pago por concepto del impuesto predial;
+I. El importe del pago por concepto del impuesto predial;
 
-El importe del pago por concepto de los impuestos sobre espectáculos públicos; sobre juegos permitidos y sobre fraccionamientos; y
+II. El importe del pago por concepto de los impuestos sobre espectáculos públicos; sobre juegos permitidos y sobre fraccionamientos; y
 
-El importe del pago por concepto de los derechos y productos que establece el presente Código.
+III. El importe del pago por concepto de los derechos y productos que establece el presente Código.
 
 ###### Artículo 173.
 
@@ -2026,13 +2026,13 @@ Lo previsto en este Capitulo se aplicará sin perjuicio de las obligaciones que 
 
 Para los efectos de este impuesto se entenderá por:
 
-Fraccionador: la persona física o moral que realice un fraccionamiento con fines de lucro;
+I. Fraccionador: la persona física o moral que realice un fraccionamiento con fines de lucro;
 
-Fraccionamiento: división, aprobada por la autoridad competente, de un terreno en lotes, con servicios de infraestructura y equipamiento;
+II. Fraccionamiento: división, aprobada por la autoridad competente, de un terreno en lotes, con servicios de infraestructura y equipamiento;
 
-Valor Catastral: valor de un bien inmueble, que se obtiene al aplicar las técnicas de valuación establecidas en el Capitulo IV de la Ley de Catastro; y
+III. Valor Catastral: valor de un bien inmueble, que se obtiene al aplicar las técnicas de valuación establecidas en el Capitulo IV de la Ley de Catastro; y
 
-Enajenación: toda transmisión de propiedad, aun en la que el enajenante se reserve el dominio del bien enajenado.
+IV. Enajenación: toda transmisión de propiedad, aun en la que el enajenante se reserve el dominio del bien enajenado.
 
 ### Título SEGUNDO · DE LOS DERECHOS POR SERVICIOS PRESTADOS POR LAS DEPENDENCIAS Y ENTIDADES MUNICIPALES
 
@@ -2084,11 +2084,11 @@ Los administradores de bienes o servicios concesionados serán solidariamente re
 
 Son facultades de las autoridades fiscales, en materia de derechos:
 
-Verificar su pago, así como la obtención oportuna por parte de los contribuyentes de la cédula de empadronamiento y la autorización, en su caso;
+I. Verificar su pago, así como la obtención oportuna por parte de los contribuyentes de la cédula de empadronamiento y la autorización, en su caso;
 
-Auxiliar a los concesionarios de servicios en el cobro de tarifas; y
+II. Auxiliar a los concesionarios de servicios en el cobro de tarifas; y
 
-Las demás que prevén este ordenamiento, la legislación aplicable y los reglamentos administrativos.
+III. Las demás que prevén este ordenamiento, la legislación aplicable y los reglamentos administrativos.
 
 ###### Artículo 194.
 
@@ -2152,51 +2152,51 @@ La expedición de licencias, permisos o autorizaciones para el funcionamiento de
 
 Las cuotas o tarifas por la expedición de esas licencias se fijarán en Unidades de Medida y Actualización, respecto de los giros siguientes:
 
-Abarrotes con venta de cerveza;
+I. Abarrotes con venta de cerveza;
 
-Abarrotes con venta de cerveza, vinos y licores;
+II. Abarrotes con venta de cerveza, vinos y licores;
 
-Agencias;
+III. Agencias;
 
-Almacenes o Distribuidores;
+IV. Almacenes o Distribuidores;
 
-Billares;
+V. Billares;
 
-Cantinas o bares;
+VI. Cantinas o bares;
 
-Centros de eventos sociales;
+VII. Centros de eventos sociales;
 
-Centros deportivos o recreativos;
+VIII. Centros deportivos o recreativos;
 
-Centros nocturnos y cabarets;
+IX. Centros nocturnos y cabarets;
 
-Cervecerías;
+X. Cervecerías;
 
-Clubes sociales;
+XI. Clubes sociales;
 
-Depósitos;
+XII. Depósitos;
 
-Discotecas;
+XIII. Discotecas;
 
-Hoteles y moteles;
+XIV. Hoteles y moteles;
 
-Kermeses, ferias y bailes públicos;
+XV. Kermeses, ferias y bailes públicos;
 
-Licorerías;
+XVI. Licorerías;
 
-Loncherías, taquerías, marisquerías, fondas, coctelerías, torterías, pizzerías y similares;
+XVII. Loncherías, taquerías, marisquerías, fondas, coctelerías, torterías, pizzerías y similares;
 
-Minisúper;
+XVIII. Minisúper;
 
-Peñas, canta bar, café bar, video bar y café cantante;
+XIX. Peñas, canta bar, café bar, video bar y café cantante;
 
-Restaurante;
+XX. Restaurante;
 
-Restaurante-bar;
+XXI. Restaurante-bar;
 
-Servicar; y
+XXII. Servicar; y
 
-Supermercados.
+XXIII. Supermercados.
 
 Los derechos por refrendos anuales se calcularán a razón de un porcentaje del costo de la licencia.
 
@@ -2226,13 +2226,13 @@ Las autoridades municipales establecerán en sus reglamentos respectivos, o medi
 
 Los derechos a que se refiere esta Sección se cobrarán por la autorización respectiva de los conceptos siguientes:
 
-Por la colocación de anuncios comerciales en la vía pública o que tengan efectos sobre ésta, repercutiendo en la imagen urbana, anualmente;
+I. Por la colocación de anuncios comerciales en la vía pública o que tengan efectos sobre ésta, repercutiendo en la imagen urbana, anualmente;
 
-Por la colocación eventual de anuncios comerciales en la vía pública o que tengan efectos sobre ésta, repercutiendo en la imagen urbana, por evento;
+II. Por la colocación eventual de anuncios comerciales en la vía pública o que tengan efectos sobre ésta, repercutiendo en la imagen urbana, por evento;
 
-Por el anuncio de eventos en altavoz móvil, por evento; y
+III. Por el anuncio de eventos en altavoz móvil, por evento; y
 
-Por la colocación de anuncios comerciales en el interior o exterior de vehículos en los que se preste el servicio de transporte público de pasajeros, anualmente.
+IV. Por la colocación de anuncios comerciales en el interior o exterior de vehículos en los que se preste el servicio de transporte público de pasajeros, anualmente.
 
 No causarán los derechos previstos en esta Sección la colocación de anuncios, o cualquier acto publicitario, realizado con fines de asistencia o beneficencia pública; la publicidad de partidos políticos y de asociaciones religiosas; la publicidad de la Federación, del Estado o del Municipio; y la publicidad que se realice con fines nominativos para la identificación de la negociación, siempre y cuando se realice en el propio establecimiento.
 
@@ -2242,35 +2242,35 @@ No causarán los derechos previstos en esta Sección la colocación de anuncios,
 
 Son objeto de este derecho los servicios que el Ayuntamiento preste, a solicitud o en rebeldía del usuario, por los conceptos siguientes:
 
-Alineamiento de predios, en términos de la Ley de Desarrollo Regional y Urbano y sus Reglamentos;
+I. Alineamiento de predios, en términos de la Ley de Desarrollo Regional y Urbano y sus Reglamentos;
 
-Por asignación de número oficial e inspección de predios;
+II. Por asignación de número oficial e inspección de predios;
 
-Por licencias:
+III. Por licencias:
 
-De construcción de bardas, con excepción de las colindantes con la vía pública;
+a) De construcción de bardas, con excepción de las colindantes con la vía pública;
 
-De construcción o ampliación;
+b) De construcción o ampliación;
 
-Para fusionar, subdividir o relotificar, en términos de la Ley de Desarrollo Regional y Urbano y el Reglamento de la materia;
+c) Para fusionar, subdividir o relotificar, en términos de la Ley de Desarrollo Regional y Urbano y el Reglamento de la materia;
 
-Para fraccionamientos, en términos de la Ley de Desarrollo Regional y Urbano y sus Reglamentos;
+d) Para fraccionamientos, en términos de la Ley de Desarrollo Regional y Urbano y sus Reglamentos;
 
-Por demoliciones;
+e) Por demoliciones;
 
-Por la construcción de albercas y depósitos de agua;
+f) Por la construcción de albercas y depósitos de agua;
 
-Por la construcción de tanques subterráneos para almacenamiento de material peligroso;
+g) Por la construcción de tanques subterráneos para almacenamiento de material peligroso;
 
-Para la conversión al régimen de propiedad en condominio;
+h) Para la conversión al régimen de propiedad en condominio;
 
-De uso de suelo; y
+i) De uso de suelo; y
 
-De cambio de uso de suelo, en caso de que el Municipio contare con un Programa de Ordenamiento Urbano, en términos de la normatividad aplicable
+j) De cambio de uso de suelo, en caso de que el Municipio contare con un Programa de Ordenamiento Urbano, en términos de la normatividad aplicable
 
-Por deslinde de predios; y
+IV. Por deslinde de predios; y
 
-Por registro, estudio y aprobación de planos y proyectos de construcción, remodelación o ampliación;
+V. Por registro, estudio y aprobación de planos y proyectos de construcción, remodelación o ampliación;
 
 ###### Artículo 207.
 
@@ -2298,37 +2298,37 @@ Los servicios de deslinde de predios tendrán como base la superficie del predio
 
 Los derechos por obras materiales se causarán y pagarán, en Unidades de Medida y Actualización, por los servicios siguientes:
 
-Por derechos de alineamiento de predios, calculados sobre el total de metros lineales que tenga el terreno frente a la vía pública, en términos de la normatividad aplicable, conforme a los usos de los terrenos y en todos los casos con rangos de 1 a 10 metros lineales, de más de 10 a 50, y de más de 50: habitacional, con categorías residencial, media, de interés social y popular; o comercial, industrial, agropecuario o de servicio;
+I. Por derechos de alineamiento de predios, calculados sobre el total de metros lineales que tenga el terreno frente a la vía pública, en términos de la normatividad aplicable, conforme a los usos de los terrenos y en todos los casos con rangos de 1 a 10 metros lineales, de más de 10 a 50, y de más de 50: habitacional, con categorías residencial, media, de interés social y popular; o comercial, industrial, agropecuario o de servicio;
 
-Por asignación de número oficial e inspección de predios, cada uno, conforme a los usos de los terrenos: habitacional, con categorías residencial, media, interés social y popular; o comercial, industrial, agropecuario o de servicio;
+II. Por asignación de número oficial e inspección de predios, cada uno, conforme a los usos de los terrenos: habitacional, con categorías residencial, media, interés social y popular; o comercial, industrial, agropecuario o de servicio;
 
-Por licencias:
+III. Por licencias:
 
-De construcción de bardas, con excepción de las colindantes con la vía pública, por metro lineal o fracción, conforme a los usos de los terrenos y en todos los casos con rangos de 1 a 20 metros lineales, de más de 20 a 50, de más de 50 a 100, de más de 100 a 200, de más de 200 a 500 y de más de 500: habitacional, con categorías residencial, media, interés social y popular; o comercial, industrial, agropecuario o de servicio;
+a) De construcción de bardas, con excepción de las colindantes con la vía pública, por metro lineal o fracción, conforme a los usos de los terrenos y en todos los casos con rangos de 1 a 20 metros lineales, de más de 20 a 50, de más de 50 a 100, de más de 100 a 200, de más de 200 a 500 y de más de 500: habitacional, con categorías residencial, media, interés social y popular; o comercial, industrial, agropecuario o de servicio;
 
-De construcción o ampliación, por metro cuadrado o fracción, conforme a los usos de los terrenos y en todos los casos con rangos de 1 a 40 metros cuadrados, de más de 40 a 60, de más de 60 a 80, de más de 80 a 100, de más de 100 a 150, de más de 150 a 200, de más de 200 a 300, de más de 300 a 500, de más de 500 a 1000 y de más de 1000: habitacional, con categorías residencial, media, interés social y popular; o comercial, industrial, agropecuario o de servicio;
+b) De construcción o ampliación, por metro cuadrado o fracción, conforme a los usos de los terrenos y en todos los casos con rangos de 1 a 40 metros cuadrados, de más de 40 a 60, de más de 60 a 80, de más de 80 a 100, de más de 100 a 150, de más de 150 a 200, de más de 200 a 300, de más de 300 a 500, de más de 500 a 1000 y de más de 1000: habitacional, con categorías residencial, media, interés social y popular; o comercial, industrial, agropecuario o de servicio;
 
-Para fusionar, subdividir o relotificar, en términos de la normatividad aplicable, por metro cuadrado o fracción sobre el total de la superficie, conforme a los usos de los terrenos y en todos los casos con rangos de 1 a 500 metros cuadrados, de más de 500 a 1000, de más de 1000 a 3000, de más de 3000 a 5000, de más de 5000 a 10,000 y de más de 10,000: habitacional, con categorías residencial, media, interés social y popular; o comercial, industrial, agropecuario o de servicio;
+c) Para fusionar, subdividir o relotificar, en términos de la normatividad aplicable, por metro cuadrado o fracción sobre el total de la superficie, conforme a los usos de los terrenos y en todos los casos con rangos de 1 a 500 metros cuadrados, de más de 500 a 1000, de más de 1000 a 3000, de más de 3000 a 5000, de más de 5000 a 10,000 y de más de 10,000: habitacional, con categorías residencial, media, interés social y popular; o comercial, industrial, agropecuario o de servicio;
 
-Para fraccionamientos de terrenos, en términos de la normatividad aplicable, sobre el área total a fraccionar o lotificar, por metro cuadrado o fracción, conforme a los usos de los terrenos y en todos los casos con rangos de 1 a 500 metros cuadrados, de más de 500 a 1000, de más de 1000 a 3000, de más de 3000 a 5000, de más de 5000 a 10,000 y de más de 10,000: habitacional, con categorías residencial, media, interés social y popular; o comercial, industrial, agropecuario o de servicio;
+d) Para fraccionamientos de terrenos, en términos de la normatividad aplicable, sobre el área total a fraccionar o lotificar, por metro cuadrado o fracción, conforme a los usos de los terrenos y en todos los casos con rangos de 1 a 500 metros cuadrados, de más de 500 a 1000, de más de 1000 a 3000, de más de 3000 a 5000, de más de 5000 a 10,000 y de más de 10,000: habitacional, con categorías residencial, media, interés social y popular; o comercial, industrial, agropecuario o de servicio;
 
-Por demoliciones, por metro cuadrado, conforme a los usos de los terrenos y en todos los casos con rangos de 1 a 50 metros cuadrados, de más de 50 a 100, de más de 100 a 200 y de más de 200: habitacional, con categorías residencial, media, interés social y popular; o comercial, industrial, agropecuario o de servicio;
+e) Por demoliciones, por metro cuadrado, conforme a los usos de los terrenos y en todos los casos con rangos de 1 a 50 metros cuadrados, de más de 50 a 100, de más de 100 a 200 y de más de 200: habitacional, con categorías residencial, media, interés social y popular; o comercial, industrial, agropecuario o de servicio;
 
-Por la construcción de albercas y depósitos de agua, por metro cúbico o fracción;
+f) Por la construcción de albercas y depósitos de agua, por metro cúbico o fracción;
 
-Por la construcción de tanques subterráneos para almacenamiento de material peligroso, por metro cúbico o fracción;
+g) Por la construcción de tanques subterráneos para almacenamiento de material peligroso, por metro cúbico o fracción;
 
-Para la conversión al régimen de propiedad en condominio, por metro cuadrado, conforme a los usos de los terrenos y en todos los casos con rangos de 1 a 100 metros cuadrados, de más de 100 a 200, de más de 200 a 300, de más de 300 a 400, de más de 400 a 500, de más de 500 a 1000 y de más de 1000: habitacional, con categorías residencial, media, interés social y popular; o comercial, industrial, agropecuario o de servicio;
+h) Para la conversión al régimen de propiedad en condominio, por metro cuadrado, conforme a los usos de los terrenos y en todos los casos con rangos de 1 a 100 metros cuadrados, de más de 100 a 200, de más de 200 a 300, de más de 300 a 400, de más de 400 a 500, de más de 500 a 1000 y de más de 1000: habitacional, con categorías residencial, media, interés social y popular; o comercial, industrial, agropecuario o de servicio;
 
-De uso de suelo, para vivienda, industria, comercio y servicios, por metro cuadrado o fracción;
+i) De uso de suelo, para vivienda, industria, comercio y servicios, por metro cuadrado o fracción;
 
-De cambio de uso de suelo, cuando el Municipio contare con un Programa de Ordenamiento Urbano, en términos de la normatividad aplicable, se pagará un porcentaje de la cuota establecida para una licencia de uso de suelo; y
+j) De cambio de uso de suelo, cuando el Municipio contare con un Programa de Ordenamiento Urbano, en términos de la normatividad aplicable, se pagará un porcentaje de la cuota establecida para una licencia de uso de suelo; y
 
-De uso de suelo de tipo agropecuario, por la totalidad de la construcción, debidamente acreditado.
+k) De uso de suelo de tipo agropecuario, por la totalidad de la construcción, debidamente acreditado.
 
-Por deslinde de predios, por metro cuadrado o fracción, conforme a los usos de los terrenos y en todos los casos con rangos de 1 a 200 metros cuadrados, de más de 200 a 300, de más de 300 a 500, de más de 500 a 1000, de más de 1000 a 3000, de más de 3000 a 5000, de más de 5000 a 10,000 y de más de 10,000: habitacional, con categorías residencial, media, interés social y popular; o comercial, industrial, agropecuario o de servicio; y
+IV. Por deslinde de predios, por metro cuadrado o fracción, conforme a los usos de los terrenos y en todos los casos con rangos de 1 a 200 metros cuadrados, de más de 200 a 300, de más de 300 a 500, de más de 500 a 1000, de más de 1000 a 3000, de más de 3000 a 5000, de más de 5000 a 10,000 y de más de 10,000: habitacional, con categorías residencial, media, interés social y popular; o comercial, industrial, agropecuario o de servicio; y
 
-Por registro, estudio y aprobación de planos y proyectos de construcción, remodelación o ampliación, conforme a los usos de los terrenos: habitacional, con categorías residencial, media, interés social y popular; o comercial, industrial, agropecuario y de servicio. La modificación de proyectos también causará derechos, a razón de un porcentaje sobre las cuotas que correspondan.
+V. Por registro, estudio y aprobación de planos y proyectos de construcción, remodelación o ampliación, conforme a los usos de los terrenos: habitacional, con categorías residencial, media, interés social y popular; o comercial, industrial, agropecuario y de servicio. La modificación de proyectos también causará derechos, a razón de un porcentaje sobre las cuotas que correspondan.
 
 #### Capítulo IV · DE LOS DERECHOS POR EL SERVICIO PUBLICO DE SUMINISTRO DE AGUA POTABLE, DRENAJE Y ALCANTARILLADO
 
@@ -2382,13 +2382,13 @@ Las autoridades municipales no autorizarán el traspaso o traslado de un giro me
 
 Son objeto de estos derechos:
 
-La expedición de certificados, constancias y copias certificadas de documentos que obren en los archivos municipales; y
+I. La expedición de certificados, constancias y copias certificadas de documentos que obren en los archivos municipales; y
 
-La evaluación de impacto ambiental;
+II. La evaluación de impacto ambiental;
 
 *ADICIONADA, G.O. 8 DE AGOSTO DE 2008*
 
-La expedición de copias simples o certificadas, o por hoja impresa por medio de dispositivo informático, disco de 3.5 pulgadas o disco compacto, por solicitudes de información conforme a la Ley de Transparencia y Acceso a la Información Pública para el Estado.
+III. La expedición de copias simples o certificadas, o por hoja impresa por medio de dispositivo informático, disco de 3.5 pulgadas o disco compacto, por solicitudes de información conforme a la Ley de Transparencia y Acceso a la Información Pública para el Estado.
 
 ###### Artículo 223.
 
@@ -2404,39 +2404,39 @@ Los derechos a que se refiere este artículo se causarán y pagarán por la expe
 
 *REFORMADA, G.O. 15 DE FEBRERO DE 2012*
 
-Certificado o certificaciones expedidos por funcionarios o empleados municipales, incluyendo la búsqueda de datos para expedirlos, por cada certificado;
+I. Certificado o certificaciones expedidos por funcionarios o empleados municipales, incluyendo la búsqueda de datos para expedirlos, por cada certificado;
 
 *REFORMADA, G.O. 15 DE FEBRERO DE 2012*
 
-Copias de documentos que obren en los archivos de oficinas municipales:
+II. Copias de documentos que obren en los archivos de oficinas municipales:
 
-Por hoja escrita a doble espacio, en ambas caras;
+a) Por hoja escrita a doble espacio, en ambas caras;
 
-Por hoja escrita a un espacio, por ambas caras;
+b) Por hoja escrita a un espacio, por ambas caras;
 
-En los casos a que se refieren los incisos anteriores, cuando se escriba por una sola cara de la hoja.
+c) En los casos a que se refieren los incisos anteriores, cuando se escriba por una sola cara de la hoja.
 
 Además de los derechos que establecen los incisos que anteceden, se cobrará por la búsqueda de los documentos de los que deba sacarse copia, cuando el interesado no proporcione los datos exactos para su localización, por cada año que comprenda la búsqueda;
 
 *REFORMADA, G.O. 15 DE FEBRERO DE 2012*
 
-Evaluación de impacto ambiental; y
+III. Evaluación de impacto ambiental; y
 
 *ADICIONADA, G.O. 8 DE AGOSTO DE 2008*
 
-Por solicitudes de información conforme a la Ley de Transparencia y Acceso a la Información Pública para el Estado:
+IV. Por solicitudes de información conforme a la Ley de Transparencia y Acceso a la Información Pública para el Estado:
 
 *REFORMADO, G.O. 11 DE SEPTIEMBRE DE 2018*
 
-Por copias simples o impresos por medio de dispositivo informático, por cada hoja tamaño carta u oficio: 0.0219 UMA;
+a) Por copias simples o impresos por medio de dispositivo informático, por cada hoja tamaño carta u oficio: 0.0219 UMA;
 
 *REFORMADO, G.O. 11 DE SEPTIEMBRE DE 2018*
 
-Por copias certificadas distintas a las señaladas en las fracciones anteriores, por cada hoja o fracción: 0.0219 UMA;
+b) Por copias certificadas distintas a las señaladas en las fracciones anteriores, por cada hoja o fracción: 0.0219 UMA;
 
 *REFORMADO, G.O. 11 DE SEPTIEMBRE DE 2018*
 
-Por información grabada en disco de 3.5 pulgadas o disco compacto, por copia: 0.0328 UMA.
+c) Por información grabada en disco de 3.5 pulgadas o disco compacto, por copia: 0.0328 UMA.
 
 El costo del envío de información corresponderá a las tarifas que apliquen las empresas de servicios de mensajería contratadas, así como a las determinadas por el Servicio Postal Mexicano, para el caso de envíos por correo certificado.
 
@@ -2464,13 +2464,13 @@ El pago de este derecho, con excepción de lo previsto en el último párrafo de
 
 Por la prestación de servicios que se proporcionan en los rastros públicos municipales se causarán derechos, por cada animal, según sea:
 
-Bovino;
+I. Bovino;
 
-Porcino y equino;
+II. Porcino y equino;
 
-Ovino y caprino;
+III. Ovino y caprino;
 
-Aves y otras especies menores.
+IV. Aves y otras especies menores.
 
 También causará derechos, conforme a un porcentaje de las cantidades que correspondan a lo señalado en las fracciones anteriores, el uso de corrales después de transcurridas cuarenta y ocho horas del ingreso del animal, y de frigoríficos, después de transcurridas veinticuatro horas del ingreso respectivo, en ambos casos por día o fracción.
 
@@ -2486,23 +2486,23 @@ Son objeto de estos derechos, los servicios de inhumación, cremación y exhumac
 
 Son sujetos de estos derechos las personas físicas o morales que soliciten la prestación de los servicios siguientes:
 
-Inhumaciones por siete años y refrendo de fosas;
+I. Inhumaciones por siete años y refrendo de fosas;
 
-Inhumaciones en fosas a perpetuidad;
+II. Inhumaciones en fosas a perpetuidad;
 
-Depósito de restos en osario por una temporalidad de 7 años;
+III. Depósito de restos en osario por una temporalidad de 7 años;
 
-Depósito de restos en el osario a perpetuidad;
+IV. Depósito de restos en el osario a perpetuidad;
 
-Construcción, reconstrucción, ampliación o modificación de monumentos, criptas o fosas;
+V. Construcción, reconstrucción, ampliación o modificación de monumentos, criptas o fosas;
 
-Inhumación de restos, apertura o cierre de gavetas y demás operaciones semejantes;
+VI. Inhumación de restos, apertura o cierre de gavetas y demás operaciones semejantes;
 
-Exhumaciones;
+VII. Exhumaciones;
 
-Reinhumaciones; y
+VIII. Reinhumaciones; y
 
-Cremaciones.
+IX. Cremaciones.
 
 *ADICIONADO, G.O. 15 DE OCTUBRE DE 2019*
 
@@ -2524,9 +2524,9 @@ El Ayuntamiento o los concesionarios podrán rechazar el manejo de residuos cuya
 
 La base gravable se determinará de la siguiente manera:
 
-Por el servicio prestado a los propietarios, poseedores o usufructuarios de inmuebles destinados a uso habitacional, se aplicará una cuota mensual, en términos del presente Capítulo; y
+I. Por el servicio prestado a los propietarios, poseedores o usufructuarios de inmuebles destinados a uso habitacional, se aplicará una cuota mensual, en términos del presente Capítulo; y
 
-En los casos de establecimientos comerciales, industriales, prestadores de servicios y empresas de espectáculos públicos, se fijará una cuota por kilogramo o por metro cúbico, en razón del peso del volumen de los desechos.
+II. En los casos de establecimientos comerciales, industriales, prestadores de servicios y empresas de espectáculos públicos, se fijará una cuota por kilogramo o por metro cúbico, en razón del peso del volumen de los desechos.
 
 En caso de que se concesione el servicio, las tarifas que cobren los concesionarios, se establecerán en el título de concesión respectivo.
 
@@ -2534,11 +2534,11 @@ En caso de que se concesione el servicio, las tarifas que cobren los concesionar
 
 El pago de derechos a que este Capítulo se refiere, deberá efectuarse:
 
-Tratándose de los sujetos señalados en la fracción I del artículo anterior, durante los primeros diez días de cada mes, pudiéndose optar por efectuar el pago de manera anual, durante los primeros dos meses del ejercicio fiscal;
+I. Tratándose de los sujetos señalados en la fracción I del artículo anterior, durante los primeros diez días de cada mes, pudiéndose optar por efectuar el pago de manera anual, durante los primeros dos meses del ejercicio fiscal;
 
-Tratándose de establecimientos comerciales, industriales o prestadores de servicios, el pago deberá realizarse dentro de los primeros quince días del mes siguiente a aquél en que se prestó el servicio; y
+II. Tratándose de establecimientos comerciales, industriales o prestadores de servicios, el pago deberá realizarse dentro de los primeros quince días del mes siguiente a aquél en que se prestó el servicio; y
 
-Tratándose de empresas de espectáculos públicos, el pago se hará conforme a lo dispuesto por el artículo 149, fracción II, inciso h).
+III. Tratándose de empresas de espectáculos públicos, el pago se hará conforme a lo dispuesto por el artículo 149, fracción II, inciso h).
 
 ###### Artículo 235.
 
@@ -2546,17 +2546,17 @@ Tratándose de empresas de espectáculos públicos, el pago se hará conforme a 
 
 Los derechos a que este Capítulo se refiere se causarán y pagarán mensualmente, de conformidad con la clasificación siguiente:
 
-Por cada inmueble destinado a uso habitacional, de tipo:
+I. Por cada inmueble destinado a uso habitacional, de tipo:
 
-Residencial;
+a. Residencial;
 
-Medio;
+b. Medio;
 
-Interés social; y
+c. Interés social; y
 
-Popular.
+d. Popular.
 
-Por cada industria o comercio, así como empresas que presenten espectáculos públicos, por kilogramo o por metro cúbico, sin que en ningún caso la cuota resulte menor a la establecida para inmuebles de uso habitacional de tipo residencial.
+II. Por cada industria o comercio, así como empresas que presenten espectáculos públicos, por kilogramo o por metro cúbico, sin que en ningún caso la cuota resulte menor a la establecida para inmuebles de uso habitacional de tipo residencial.
 
 Aquellos contribuyentes que opten por el pago anual recibirán un descuento del veinte por ciento.
 
@@ -2592,15 +2592,15 @@ Los propietarios o poseedores de predios están obligados a realizar la limpieza
 
 Son obligaciones de los propietarios o poseedores de predios o bienes inmuebles en uso, desuso o ruinosos:
 
-Sanearlos, limpiarlos y mantenerlos en condiciones óptimas de salud e higiene, tanto al interior como al exterior del inmueble, por cada uno de los lados que colinden con la vía pública, así como con predios particulares o de utilidad pública, debiendo estar permanentemente libres de maleza, basura o cualquier contaminante para evitar que se propaguen infecciones o se conviertan en peligro o molestia para los vecinos;
+I. Sanearlos, limpiarlos y mantenerlos en condiciones óptimas de salud e higiene, tanto al interior como al exterior del inmueble, por cada uno de los lados que colinden con la vía pública, así como con predios particulares o de utilidad pública, debiendo estar permanentemente libres de maleza, basura o cualquier contaminante para evitar que se propaguen infecciones o se conviertan en peligro o molestia para los vecinos;
 
-Cercar, o en su caso, bardear los lados que colinden con la vía pública e instalar una puerta de acceso;
+II. Cercar, o en su caso, bardear los lados que colinden con la vía pública e instalar una puerta de acceso;
 
-Podar periódicamente las ramas de los árboles que invadan la vía pública y predios colindantes que se encuentren dentro de su propiedad;
+III. Podar periódicamente las ramas de los árboles que invadan la vía pública y predios colindantes que se encuentren dentro de su propiedad;
 
-En aquellos que por algún motivo tengan que almacenar materiales de construcción como arena, piedra, grava u otros, deberán estar separados al menos 1.50 metros de los muros colindantes; y
+IV. En aquellos que por algún motivo tengan que almacenar materiales de construcción como arena, piedra, grava u otros, deberán estar separados al menos 1.50 metros de los muros colindantes; y
 
-Mantenerlos en buen estado físico, con la finalidad de evitar deterioros al patrimonio o contingencias dañosas a terceros.
+V. Mantenerlos en buen estado físico, con la finalidad de evitar deterioros al patrimonio o contingencias dañosas a terceros.
 
 ###### Artículo 238 Ter.
 
@@ -2614,21 +2614,21 @@ Cualquier persona podrá presentar denuncia ciudadana ante el Ayuntamiento por a
 
 Son facultades de las autoridades municipales en materia de limpieza y saneamiento de predios en estado ruinoso, en desuso o en uso, edificados o no, las siguientes:
 
-Implementar programas que motiven a los propietarios y poseedores a tener en óptimas condiciones de limpieza, seguridad y sanidad, sus predios y bienes inmuebles, apoyándolos en la medida de sus posibilidades para el cumplimiento del presente Capítulo.
+I. Implementar programas que motiven a los propietarios y poseedores a tener en óptimas condiciones de limpieza, seguridad y sanidad, sus predios y bienes inmuebles, apoyándolos en la medida de sus posibilidades para el cumplimiento del presente Capítulo.
 
-Llevar a cabo inspecciones en los predios y bienes inmuebles en desuso para efecto de verificar las condiciones de limpieza y sanidad y conservación que se exige.
+II. Llevar a cabo inspecciones en los predios y bienes inmuebles en desuso para efecto de verificar las condiciones de limpieza y sanidad y conservación que se exige.
 
-Emitir las resoluciones administrativas que obliguen a los propietarios o poseedores a cumplir con estas disposiciones.
+III. Emitir las resoluciones administrativas que obliguen a los propietarios o poseedores a cumplir con estas disposiciones.
 
-Sancionar el incumplimiento de lo dispuesto en el presente Capítulo.
+IV. Sancionar el incumplimiento de lo dispuesto en el presente Capítulo.
 
-Coordinarse con las autoridades competentes para la identificación de predios y bienes inmuebles que no cumplan con las exigencias de este capítulo, así como ubicar a los propietarios para que pueda cumplirse lo dispuesto en el presente Ordenamiento.
+V. Coordinarse con las autoridades competentes para la identificación de predios y bienes inmuebles que no cumplan con las exigencias de este capítulo, así como ubicar a los propietarios para que pueda cumplirse lo dispuesto en el presente Ordenamiento.
 
-Celebrar Convenios de Colaboración con los propietarios de predios para la limpieza y saneamiento de los mismos.
+VI. Celebrar Convenios de Colaboración con los propietarios de predios para la limpieza y saneamiento de los mismos.
 
-Emitir el reglamento respectivo, dentro de los márgenes que establecen este Código y las demás disposiciones legales aplicables.
+VII. Emitir el reglamento respectivo, dentro de los márgenes que establecen este Código y las demás disposiciones legales aplicables.
 
-Las demás que les confieran otras disposiciones legales.
+VIII. Las demás que les confieran otras disposiciones legales.
 
 ###### Artículo 238 Quinquies.
 
@@ -2642,15 +2642,15 @@ Para el caso de que el infractor admita su responsabilidad respecto a la limpiez
 
 Los Convenios que celebre la autoridad municipal con los propietarios de los predios deberán contener como mínimo lo siguiente:
 
-Lugar y fecha;
+I. Lugar y fecha;
 
-Nombre del propietario o poseedor;
+II. Nombre del propietario o poseedor;
 
-Dimensiones del predio;
+III. Dimensiones del predio;
 
-Ubicación; y
+IV. Ubicación; y
 
-Los demás que sean necesarios para la celebración del Convenio siempre y cuando esté permitido por las leyes vigentes.
+V. Los demás que sean necesarios para la celebración del Convenio siempre y cuando esté permitido por las leyes vigentes.
 
 ###### Artículo 238 Septies.
 
@@ -2700,31 +2700,31 @@ En el caso de que no sea posible determinar el volumen de material extraído, es
 
 Son objeto de estos derechos los servicios siguientes, que se causarán y pagarán de conformidad con las cuotas que en cada caso se señalen:
 
-Rectificación o cancelación de los datos asentados en la declaración inicial de traslado de dominio, a solicitud del interesado;
+I. Rectificación o cancelación de los datos asentados en la declaración inicial de traslado de dominio, a solicitud del interesado;
 
-Expedición de una Cédula Catastral;
+II. Expedición de una Cédula Catastral;
 
-Expedición de un Certificado de Valor Catastral o Catastral Provisional;
+III. Expedición de un Certificado de Valor Catastral o Catastral Provisional;
 
-Expedición de una constancia de datos catastrales;
+IV. Expedición de una constancia de datos catastrales;
 
-Expedición de cartografía catastral propiedad del Municipio:
+V. Expedición de cartografía catastral propiedad del Municipio:
 
-Copias en papel heliográfico o bond por plano general de localidad, con curvas de nivel al metro y cuotas de crucero, en escala 1:2,000, por hoja;
+a. Copias en papel heliográfico o bond por plano general de localidad, con curvas de nivel al metro y cuotas de crucero, en escala 1:2,000, por hoja;
 
-Copias en papel heliográfico o bond por plano general de localidad, en escalas aproximadas 1:4,000, 1:5,000, 1:7,500 y 1:10,000;
+b. Copias en papel heliográfico o bond por plano general de localidad, en escalas aproximadas 1:4,000, 1:5,000, 1:7,500 y 1:10,000;
 
-Copias en papel heliográfico o bond por plano manzanero de localidades catastradas, en escala 1:500 ó 1:1,000:
+c. Copias en papel heliográfico o bond por plano manzanero de localidades catastradas, en escala 1:500 ó 1:1,000:
 
 1\. De 1 hasta 100 planos, por plano; y
 
 2\. De 101 planos en adelante, por plano.
 
-Copias del plano de región catastral, sin escala, con nomenclatura y valores catastrales del suelo urbano, por hoja;
+d. Copias del plano de región catastral, sin escala, con nomenclatura y valores catastrales del suelo urbano, por hoja;
 
-Copias del plano perimetral tamaño carta de un predio registrado en la cartografía catastral urbana, en escala 1:500, por plano;
+e. Copias del plano perimetral tamaño carta de un predio registrado en la cartografía catastral urbana, en escala 1:500, por plano;
 
-Cartografía digital en escala 1:1,000 en formatos DXF., DWG. y ARC/INFO., por km2:
+f. Cartografía digital en escala 1:1,000 en formatos DXF., DWG. y ARC/INFO., por km2:
 
 1\. Cobertura de manzanas.
 
@@ -2734,7 +2734,7 @@ Cartografía digital en escala 1:1,000 en formatos DXF., DWG. y ARC/INFO., por k
 
 4\. Cobertura de curvas de nivel a cada metro.
 
-Copias de contacto de fotografías aéreas, en escalas 1:4,500 1:10,000 y 1:20,000:
+g. Copias de contacto de fotografías aéreas, en escalas 1:4,500 1:10,000 y 1:20,000:
 
 1\. En papel bond, imagen blanco y negro, en formato 23 x 23 cm, por copia.
 
@@ -2744,9 +2744,9 @@ Copias de contacto de fotografías aéreas, en escalas 1:4,500 1:10,000 y 1:20,0
 
 Se exceptúan del pago de derechos por la expedición de cartografía catastral y copias de contacto de fotografías aéreas, las dependencias y organismos Federales, Estatales y Municipales, en los términos de los convenios de colaboración que se suscriban, previo cumplimiento de las disposiciones legales aplicables.
 
-Por la certificación de cada plano catastral propiedad del Municipio; y
+VI. Por la certificación de cada plano catastral propiedad del Municipio; y
 
-La certificación de documentos públicos que obren en el archivo de la tesorería.
+VII. La certificación de documentos públicos que obren en el archivo de la tesorería.
 
 ###### Artículo 243.
 
@@ -2770,25 +2770,25 @@ Los derechos a que se refiere este Capítulo se causarán y pagarán, en Unidade
 
 *REFORMADA, G.O. 13 DE MARZO DE 2015*
 
-Por la expedición de copias de actas del Registro Civil, incluyendo el papel sellado, con excepción de la primera copia certificada del acta de registro de nacimiento de una persona y, en su caso, del acta de adopción;
+I. Por la expedición de copias de actas del Registro Civil, incluyendo el papel sellado, con excepción de la primera copia certificada del acta de registro de nacimiento de una persona y, en su caso, del acta de adopción;
 
 *ADICIONADO, G.O. 10 DE MARZO DE 2021*
 
 El ayuntamiento, por acuerdo del Cabildo, podrá exentar del pago del derecho por la prestación del servicio a que se refiere esta fracción, a aquellas personas que, siendo víctimas indirectas de los delitos de desaparición forzada de personas y desaparición cometida por particulares, soliciten la expedición de copias certificadas de su acta de registro de nacimiento o de la perteneciente a la víctima directa de la cual sean familiar.
 
-Registro de nacimientos ordinarios y extemporáneos;
+II. Registro de nacimientos ordinarios y extemporáneos;
 
-Reconocimiento de hijos;
+III. Reconocimiento de hijos;
 
-Adopciones;
+IV. Adopciones;
 
-Celebración de matrimonios en oficina;
+V. Celebración de matrimonios en oficina;
 
-Celebración de matrimonios a domicilio;
+VI. Celebración de matrimonios a domicilio;
 
-Inscripción de sentencias; y
+VII. Inscripción de sentencias; y
 
-Divorcios.
+VIII. Divorcios.
 
 #### Capítulo XIII · DE LOS DERECHOS POR OCUPACIÓN DE INMUEBLES DEL DOMINIO PÚBLICO
 
@@ -2806,21 +2806,21 @@ Los derechos por la ocupación de espacios se calcularán y pagarán por los con
 
 *REFORMADO PÁRRAFO, G.O. 15 DE FEBRERO DE 2012*
 
-La ocupación de espacios en mercados municipales se pagará diariamente por metro cuadrado;
+I. La ocupación de espacios en mercados municipales se pagará diariamente por metro cuadrado;
 
 Las altas, traspasos, cambios, ampliaciones de giro y arreglo o modificaciones de locales o áreas que ocupen, se efectuarán de conformidad con la normatividad aplicable, previa autorización del Ayuntamiento;
 
 *REFORMADA, G.O. 15 DE FEBRERO DE 2012*
 
-La ocupación de espacios en vía pública o áreas municipales, exceptuando las áreas verdes, se pagará diariamente, por metro cuadrado o fracción, previa autorización correspondiente;
+II. La ocupación de espacios en vía pública o áreas municipales, exceptuando las áreas verdes, se pagará diariamente, por metro cuadrado o fracción, previa autorización correspondiente;
 
 *REFORMADA, G.O. 15 DE FEBRERO DE 2012*
 
-La ocupación temporal de la vía pública o áreas municipales, exceptuando las áreas verdes, por vehículos, aparatos mecánicos o electromecánicos, por tianguis, ferias o similares, se pagará diariamente, por metro cuadrado o fracción; y
+III. La ocupación temporal de la vía pública o áreas municipales, exceptuando las áreas verdes, por vehículos, aparatos mecánicos o electromecánicos, por tianguis, ferias o similares, se pagará diariamente, por metro cuadrado o fracción; y
 
 *REFORMADA, G.O. 15 DE FEBRERO DE 2012*
 
-El estacionamiento en la vía pública se pagará, mediante utilización de parquímetros, por hora o fracción.
+IV. El estacionamiento en la vía pública se pagará, mediante utilización de parquímetros, por hora o fracción.
 
 ### Título TERCERO · DE LAS CONTRIBUCIONES POR MEJORAS
 
@@ -2830,19 +2830,19 @@ El estacionamiento en la vía pública se pagará, mediante utilización de parq
 
 Es objeto de estas contribuciones la mejora o beneficio particular que tengan los bienes inmuebles, por la realización de las obras públicas de urbanización siguientes:
 
-Las de captación de agua;
+I. Las de captación de agua;
 
-Las de instalación de tuberías de distribución de agua;
+II. Las de instalación de tuberías de distribución de agua;
 
-Las de construcción o reconstrucción de alcantarillado, drenaje, desagüe, entubamiento de aguas de ríos, arroyos y canales;
+III. Las de construcción o reconstrucción de alcantarillado, drenaje, desagüe, entubamiento de aguas de ríos, arroyos y canales;
 
-Las de pavimentación de calles y avenidas;
+IV. Las de pavimentación de calles y avenidas;
 
-Las de apertura, ampliación y prolongación de calles y avenidas;
+V. Las de apertura, ampliación y prolongación de calles y avenidas;
 
-Las de construcción y reconstrucción de banquetas; y
+VI. Las de construcción y reconstrucción de banquetas; y
 
-Las de instalación de alumbrado público.
+VII. Las de instalación de alumbrado público.
 
 ###### Artículo 250.
 
@@ -2856,35 +2856,35 @@ El beneficio o mejora particular es el resultado de aplicar los porcentajes sigu
 
 Tratándose de las obras señaladas en el artículo 249 sobre el costo neto:
 
-Las comprendidas en la fracción I, cincuenta por ciento;
+I. Las comprendidas en la fracción I, cincuenta por ciento;
 
-Las comprendidas en la fracción II, ochenta y cinco por ciento; y
+II. Las comprendidas en la fracción II, ochenta y cinco por ciento; y
 
-Las comprendidas en las fracciones III a VII:
+III. Las comprendidas en las fracciones III a VII:
 
-Si las obras son realizadas en avenidas o calles de circulación intensa de vehículos o personas, cincuenta por ciento;
+a) Si las obras son realizadas en avenidas o calles de circulación intensa de vehículos o personas, cincuenta por ciento;
 
-Si las obras son realizadas en avenidas o calles de zonas residenciales de menor circulación de vehículos o personas setenta y cinco por ciento;
+b) Si las obras son realizadas en avenidas o calles de zonas residenciales de menor circulación de vehículos o personas setenta y cinco por ciento;
 
-Si las obras son realizadas en calles que sean utilizadas preponderantemente por quienes habiten los predios ochenta y cinco por ciento;
+c) Si las obras son realizadas en calles que sean utilizadas preponderantemente por quienes habiten los predios ochenta y cinco por ciento;
 
 ###### Artículo 252.
 
 Para la determinación de las contribuciones por mejoras que se hará a través del sistema de derrama del beneficio particular, se atenderá a las siguientes reglas.
 
-Se obtendrá una cuota unitaria dividiendo el beneficio o mejora particular entre la suma de los metros cuadrados de superficie de los bienes inmuebles beneficiados;
+I. Se obtendrá una cuota unitaria dividiendo el beneficio o mejora particular entre la suma de los metros cuadrados de superficie de los bienes inmuebles beneficiados;
 
-Tratándose de los casos comprendidos en el artículo 249, excepto las fracciones I y V, serán bienes inmuebles beneficiados:
+II. Tratándose de los casos comprendidos en el artículo 249, excepto las fracciones I y V, serán bienes inmuebles beneficiados:
 
-En materia de redes de distribución de agua, drenaje y alcantarillado, los de ambas aceras si se trata de una o más tuberías instaladas en la calle, pero que presten servicio a las dos;
+a) En materia de redes de distribución de agua, drenaje y alcantarillado, los de ambas aceras si se trata de una o más tuberías instaladas en la calle, pero que presten servicio a las dos;
 
-Si la tubería queda instalada en uno de los lados de la calle y sólo presta servicio a los de la acera más cercana, son beneficiados los de ésta;
+b) Si la tubería queda instalada en uno de los lados de la calle y sólo presta servicio a los de la acera más cercana, son beneficiados los de ésta;
 
-En los casos de banquetas, los adyacentes a las banquetas construidas en cada acera;
+c) En los casos de banquetas, los adyacentes a las banquetas construidas en cada acera;
 
-En los casos de alumbrado público los de ambas aceras, independientemente de donde se coloquen los postes y lámparas;
+d) En los casos de alumbrado público los de ambas aceras, independientemente de donde se coloquen los postes y lámparas;
 
-En los casos de pavimentación de calles y avenidas:
+e) En los casos de pavimentación de calles y avenidas:
 
 1.- Los de ambas aceras cuando la pavimentación cubra la totalidad del arroyo;
 
@@ -2892,19 +2892,19 @@ En los casos de pavimentación de calles y avenidas:
 
 3.- Los de ambas aceras cuando la obra de pavimentación cubra ambos lados del eje del arroyo en función al número de metros cuadrados de pavimento que cubra cada mitad del arroyo.
 
-Tratándose de los casos comprendidos en las fracciones I y V del artículo 249 serán bienes inmuebles beneficiados los que se señalen en la relación a que se refiere la fracción VI del artículo 254.
+III. Tratándose de los casos comprendidos en las fracciones I y V del artículo 249 serán bienes inmuebles beneficiados los que se señalen en la relación a que se refiere la fracción VI del artículo 254.
 
 ###### Artículo 253.
 
 Las contribuciones por mejoras se causarán al terminarse y ponerse en servicio las obras; y se liquidarán y pagarán de acuerdo a lo siguiente:
 
-Se multiplicará la cuota unitaria por el número de metros cuadrados de superficie de cada inmueble beneficiado y el resultado será el importe de la contribución. Cuando se trate de inmuebles sujetos al régimen de propiedad en condominio divididos en pisos, de departamentos, viviendas o locales, se considerará que la totalidad del predio se beneficia con la obra de construcción o reconstrucción. La parte de los derechos a cargo de cada condómino se determinará dividiendo el monto que corresponda a todo el inmueble entre la superficie de construcción del mismo, exceptuando las áreas de uso común y multiplicando ese cociente por el número de metros que corresponda, al piso, departamento, vivienda o local de que se trate;
+I. Se multiplicará la cuota unitaria por el número de metros cuadrados de superficie de cada inmueble beneficiado y el resultado será el importe de la contribución. Cuando se trate de inmuebles sujetos al régimen de propiedad en condominio divididos en pisos, de departamentos, viviendas o locales, se considerará que la totalidad del predio se beneficia con la obra de construcción o reconstrucción. La parte de los derechos a cargo de cada condómino se determinará dividiendo el monto que corresponda a todo el inmueble entre la superficie de construcción del mismo, exceptuando las áreas de uso común y multiplicando ese cociente por el número de metros que corresponda, al piso, departamento, vivienda o local de que se trate;
 
-Se pagarán:
+II. Se pagarán:
 
-Cuando las obras se realicen con recursos provenientes de créditos, en los plazos máximos de los créditos recibidos para tal fin; y
+a) Cuando las obras se realicen con recursos provenientes de créditos, en los plazos máximos de los créditos recibidos para tal fin; y
 
-Cuando las obras se realicen con recursos propios, en un plazo máximo de tres años.
+b) Cuando las obras se realicen con recursos propios, en un plazo máximo de tres años.
 
 El importe de la contribución que resulte, se dividirá entre el número de bimestres que comprenda el plazo que corresponda, cubriéndose en los meses de febrero, abril, junio, agosto, octubre y diciembre, debiéndose hacer el primer pago en el bimestre siguiente al en que se haya notificado dicho importe.
 
@@ -2912,37 +2912,37 @@ El importe de la contribución que resulte, se dividirá entre el número de bim
 
 Los planes o proyectos, aprobados por el Ayuntamiento, referentes a la realización de cualquiera de las obras mencionadas en el artículo 249, deberán notificarse a los particulares de acuerdo a la Ley Orgánica del Municipio Libre y ser publicados por lo menos quince días antes de su inicio, para que los contribuyentes hagan las observaciones pertinentes, en un periódico de circulación local y en la tabla de avisos, conteniendo los datos siguientes:
 
-Naturaleza de la obra, especificando si se trata de construcción o reconstrucción de la existente;
+I. Naturaleza de la obra, especificando si se trata de construcción o reconstrucción de la existente;
 
-Determinación de la zona que se beneficia o mejora con la obra, así como de las afectaciones en su caso;
+II. Determinación de la zona que se beneficia o mejora con la obra, así como de las afectaciones en su caso;
 
-Costo total de la obra que incluirá los siguientes conceptos:
+III. Costo total de la obra que incluirá los siguientes conceptos:
 
-Importe del anteproyecto y del proyecto;
+a) Importe del anteproyecto y del proyecto;
 
-Importe de materiales, mano de obra e indirectos a erogar con motivo de la ejecución material de la obra;
+b) Importe de materiales, mano de obra e indirectos a erogar con motivo de la ejecución material de la obra;
 
-Gastos por financiamiento, en su caso;
+c) Gastos por financiamiento, en su caso;
 
-Gastos por pago de indemnizaciones que deban cubrirse, en su caso;
+d) Gastos por pago de indemnizaciones que deban cubrirse, en su caso;
 
-Deducciones en su caso, por:
+IV. Deducciones en su caso, por:
 
-Aportaciones de los Gobiernos Federal, Estatal y Municipal;
+a) Aportaciones de los Gobiernos Federal, Estatal y Municipal;
 
-Donativos de los particulares;
+b) Donativos de los particulares;
 
-Recuperaciones por venta de excedentes de bienes inmuebles expropiados;
+c) Recuperaciones por venta de excedentes de bienes inmuebles expropiados;
 
-Costo neto;
+V. Costo neto;
 
-Relación de bienes inmuebles afectados o beneficiados, señalando su propietario o poseedor, así como la fuente de información;
+VI. Relación de bienes inmuebles afectados o beneficiados, señalando su propietario o poseedor, así como la fuente de información;
 
-Relación de metros cuadrados de superficie por predio y su fuente de información;
+VII. Relación de metros cuadrados de superficie por predio y su fuente de información;
 
-Cuota unitaria por metro cuadrado determinada en términos del artículo 252 fracción I; y
+VIII. Cuota unitaria por metro cuadrado determinada en términos del artículo 252 fracción I; y
 
-Plazo para el pago.
+IX. Plazo para el pago.
 
 La documentación que sustenta la realización de los proyectos de obra estará a disposición de las personas obligadas a pagar las contribuciones durante los quince días siguientes a la fecha de la publicación a que se refiere este artículo, pudiendo impugnar el acto durante los treinta días posteriores a la mencionada publicación.
 
@@ -2976,21 +2976,21 @@ Los productos de su patrimonio, que obtenga el Ayuntamiento, en funciones de der
 
 Quedan comprendidos como productos, los ingresos que obtiene el Municipio por concepto de:
 
-Venta de bienes de dominio privado, en términos del Libro Sexto de este Código.
+I. Venta de bienes de dominio privado, en términos del Libro Sexto de este Código.
 
-De arrendamiento de bienes muebles o inmuebles, considerados como bienes de dominio privado, en términos del Libro Sexto del presente Código;
+II. De arrendamiento de bienes muebles o inmuebles, considerados como bienes de dominio privado, en términos del Libro Sexto del presente Código;
 
-Explotación o enajenación de cualquier naturaleza de los bienes de propiedad municipal no destinados a servicio público;
+III. Explotación o enajenación de cualquier naturaleza de los bienes de propiedad municipal no destinados a servicio público;
 
-Venta de impresos y papel especial que no causen derechos;
+IV. Venta de impresos y papel especial que no causen derechos;
 
-Rendimientos financieros provenientes de capitales o valores a favor de los Municipios;
+V. Rendimientos financieros provenientes de capitales o valores a favor de los Municipios;
 
-Actividades de empresas o establecimientos en los que participe el Municipio;
+VI. Actividades de empresas o establecimientos en los que participe el Municipio;
 
-Almacenaje o guarda de bienes; y
+VII. Almacenaje o guarda de bienes; y
 
-Diversos.
+VIII. Diversos.
 
 Los productos por conceptos diversos se cobrarán en términos de los contratos o de las concesiones correspondientes y de conformidad con las disposiciones legales aplicables.
 
@@ -3004,11 +3004,11 @@ Los bienes embargados por las autoridades municipales que se depositen en almace
 
 *REFORMADA, G.O. 11 DE SEPTIEMBRE DE 2018*
 
-Por metro cuadrado o fracción, que ocupen los bienes almacenados, hasta una altura de dos metros, por día, 0.0219 UMA; y
+I. Por metro cuadrado o fracción, que ocupen los bienes almacenados, hasta una altura de dos metros, por día, 0.0219 UMA; y
 
 *REFORMADA, G.O. 11 DE SEPTIEMBRE DE 2018*
 
-Los semovientes depositados en predios propiedad del Municipio, diariamente por cabeza, 0.0438 UMA.
+II. Los semovientes depositados en predios propiedad del Municipio, diariamente por cabeza, 0.0438 UMA.
 
 Además de las cuotas que señala esta fracción, se cobrará el importe de la manutención y el gasto del cuidado de los animales depositados.
 
@@ -3022,15 +3022,15 @@ Para el aseguramiento de las obligaciones respecto al uso o aprovechamiento de b
 
 El Ayuntamiento tendrá los siguientes aprovechamientos:
 
-Multas administrativas: Todas las que no sean consideradas como multas fiscales en el presente Código;
+I. Multas administrativas: Todas las que no sean consideradas como multas fiscales en el presente Código;
 
-Reintegros e Indemnizaciones: Para el pago de reintegros e indemnizaciones se estará al dictamen de la autoridad correspondiente.
+II. Reintegros e Indemnizaciones: Para el pago de reintegros e indemnizaciones se estará al dictamen de la autoridad correspondiente.
 
 En el caso de que se cause un daño imprudencial o intencional a los bienes municipales, la autoridad determinará el monto de la indemnización atendiendo al valor comercial de los bienes dañados o al de su reparación;
 
-Legados y Donaciones recibidos; y
+III. Legados y Donaciones recibidos; y
 
-Aprovechamientos diversos.
+IV. Aprovechamientos diversos.
 
 ###### Artículo 265.
 
@@ -3070,35 +3070,35 @@ Los ingresos extraordinarios se causarán y recaudarán de conformidad con los o
 
 Son atribuciones de la Tesorería, en materia de administración financiera, las siguientes:
 
-Recaudar, administrar, concentrar, custodiar, vigilar y situar los fondos municipales, así como los conceptos que deba percibir el Ayuntamiento, de conformidad con las disposiciones legales aplicables en materia de ingresos;
+I. Recaudar, administrar, concentrar, custodiar, vigilar y situar los fondos municipales, así como los conceptos que deba percibir el Ayuntamiento, de conformidad con las disposiciones legales aplicables en materia de ingresos;
 
-La recepción de fondos ajenos en calidad de depósito;
+II. La recepción de fondos ajenos en calidad de depósito;
 
-La guarda, custodia y control de fondos y valores de propiedad municipal;
+III. La guarda, custodia y control de fondos y valores de propiedad municipal;
 
-La emisión, guarda, custodia, control, distribución y destrucción de formas valoradas;
+IV. La emisión, guarda, custodia, control, distribución y destrucción de formas valoradas;
 
-La programación y realización de pagos a terceros con cargo al presupuesto del Municipio;
+V. La programación y realización de pagos a terceros con cargo al presupuesto del Municipio;
 
-La contratación de servicios bancarios o de seguros y fianzas que requiera el Ayuntamiento;
+VI. La contratación de servicios bancarios o de seguros y fianzas que requiera el Ayuntamiento;
 
-La constitución de garantías a favor o a cargo del Municipio, así como su guarda y custodia;
+VII. La constitución de garantías a favor o a cargo del Municipio, así como su guarda y custodia;
 
-Participar con voz en la formación y discusión de los presupuestos;
+VIII. Participar con voz en la formación y discusión de los presupuestos;
 
-Informar al Ayuntamiento de los derechos que tenga a su favor el fisco municipal, para que sean ejercitados o deducidos por el Síndico;
+IX. Informar al Ayuntamiento de los derechos que tenga a su favor el fisco municipal, para que sean ejercitados o deducidos por el Síndico;
 
-Supervisar, el primer día de cada mes, con la intervención de la Comisión de Hacienda, el corte de caja del movimiento de caudales del mes anterior. De este documento remitirán una copia al Congreso, así como a los Ediles que lo soliciten y, en su caso, contestar a éstos, por escrito y en el término de diez días hábiles, las dudas que tuvieren;
+X. Supervisar, el primer día de cada mes, con la intervención de la Comisión de Hacienda, el corte de caja del movimiento de caudales del mes anterior. De este documento remitirán una copia al Congreso, así como a los Ediles que lo soliciten y, en su caso, contestar a éstos, por escrito y en el término de diez días hábiles, las dudas que tuvieren;
 
-Presentar al Ayuntamiento, dentro de los primeros quince días de cada mes, la cuenta del anterior para su glosa preventiva, debiendo aquél remitirla al Congreso dentro de los diez días siguientes;
+XI. Presentar al Ayuntamiento, dentro de los primeros quince días de cada mes, la cuenta del anterior para su glosa preventiva, debiendo aquél remitirla al Congreso dentro de los diez días siguientes;
 
-Proporcionar todos los informes que el Ayuntamiento o alguno de los ediles le solicite;
+XII. Proporcionar todos los informes que el Ayuntamiento o alguno de los ediles le solicite;
 
-Proponer al Presidente el nombramiento o remoción de los servidores públicos y empleados de la Tesorería;
+XIII. Proponer al Presidente el nombramiento o remoción de los servidores públicos y empleados de la Tesorería;
 
-Proponer al Cabildo, para su aprobación, el Reglamento Interior de la Tesorería; y
+XIV. Proponer al Cabildo, para su aprobación, el Reglamento Interior de la Tesorería; y
 
-Las demás que expresamente le otorguen este Código, la Ley Orgánica del Municipio Libre y demás leyes del Estado.
+XV. Las demás que expresamente le otorguen este Código, la Ley Orgánica del Municipio Libre y demás leyes del Estado.
 
 ###### Artículo 271.
 
@@ -3108,15 +3108,15 @@ La Tesorería emitirá los lineamientos bajo los cuales se brindarán los servic
 
 Son obligaciones de los servidores públicos que recauden, manejen, custodien o administren fondos o valores de la propiedad municipal o al cuidado del Ayuntamiento que establece este Código, las siguientes:
 
-Dar o presentar los avisos, datos informes, libros, registros, padrones y demás documentos que se les exijan;
+I. Dar o presentar los avisos, datos informes, libros, registros, padrones y demás documentos que se les exijan;
 
-Abstenerse de asentar hechos falsos o alterar los libros y documentos a que se refiere la fracción anterior; o coludirse con otras personas, aun cuando no estén sujetas a la vigilancia, con la mira de obtener algún beneficio para sí o para terceros;
+II. Abstenerse de asentar hechos falsos o alterar los libros y documentos a que se refiere la fracción anterior; o coludirse con otras personas, aun cuando no estén sujetas a la vigilancia, con la mira de obtener algún beneficio para sí o para terceros;
 
-Abstenerse de faltar en cualquier otro caso a las obligaciones que le impongan este Código y las disposiciones reglamentarias; y
+III. Abstenerse de faltar en cualquier otro caso a las obligaciones que le impongan este Código y las disposiciones reglamentarias; y
 
 *REFORMADA, G.O. 15 DE FEBRERO DE 2012*
 
-Garantizar el pago de las responsabilidades en que pudiere incurrir en el desempeño de su encargo. Para tal efecto, el Municipio cubrirá el pago de las primas relativas a las fianzas correspondientes.
+IV. Garantizar el pago de las responsabilidades en que pudiere incurrir en el desempeño de su encargo. Para tal efecto, el Municipio cubrirá el pago de las primas relativas a las fianzas correspondientes.
 
 ###### Artículo 273.
 
@@ -3222,13 +3222,13 @@ En ambos casos, la contabilidad y la emisión de información financiera se suje
 
 La contabilidad de fondos municipales a cargo de la Tesorería deberá:
 
-Registrar diariamente la información del ingreso y del egreso efectuados;
+I. Registrar diariamente la información del ingreso y del egreso efectuados;
 
-Conciliar la contabilidad con la información que registren las instituciones bancarias del movimiento de fondos de las cuentas municipales y la cuenta concentradora de la Tesorería;
+II. Conciliar la contabilidad con la información que registren las instituciones bancarias del movimiento de fondos de las cuentas municipales y la cuenta concentradora de la Tesorería;
 
-Establecer y mantener los registros necesarios que provean la información para el análisis económico, financiero y de toma de decisiones; y
+III. Establecer y mantener los registros necesarios que provean la información para el análisis económico, financiero y de toma de decisiones; y
 
-Aportar los elementos que permitan determinar la responsabilidad de los servidores públicos en materia de manejo de fondos y valores mediante controles contables y administrativos.
+IV. Aportar los elementos que permitan determinar la responsabilidad de los servidores públicos en materia de manejo de fondos y valores mediante controles contables y administrativos.
 
 ###### Artículo 288.
 
@@ -3256,17 +3256,17 @@ En las entidades paramunicipales creadas por dos o más ayuntamientos los crédi
 
 En caso de que el Ayuntamiento cuente con varias cajas receptoras, la Tesorería vigilará y comprobará el funcionamiento adecuado de las oficinas que recauden, manejen, administren o custodien fondos o valores de la propiedad o al cuidado del Ayuntamiento y el cumplimiento de las obligaciones que, a este respecto, incumben a los servidores públicos, a efecto de que se ajusten a las disposiciones legales respectivas. Para ello, tendrá las facultades siguientes:
 
-Efectuar visitas, inspecciones y auditorías que tengan por objeto la revisión de operaciones de los ingresos y los egresos, examinando los aspectos contables y legales correspondientes;
+I. Efectuar visitas, inspecciones y auditorías que tengan por objeto la revisión de operaciones de los ingresos y los egresos, examinando los aspectos contables y legales correspondientes;
 
-Examinar si los remanentes presupuestarios, ingresos propios, disponibilidades financieras, contratación de servicios bancarios, cuentas bancarias y sus rendimientos, se ajustan a lo establecido en el presupuesto del Municipio y demás disposiciones que para el efecto expidan la Tesorería y la Contraloría en el ámbito de su competencia;
+II. Examinar si los remanentes presupuestarios, ingresos propios, disponibilidades financieras, contratación de servicios bancarios, cuentas bancarias y sus rendimientos, se ajustan a lo establecido en el presupuesto del Municipio y demás disposiciones que para el efecto expidan la Tesorería y la Contraloría en el ámbito de su competencia;
 
-Comprobar la existencia de los fondos y valores que obren en poder de las oficinas del Municipio;
+III. Comprobar la existencia de los fondos y valores que obren en poder de las oficinas del Municipio;
 
-Participar, con carácter obligatorio, en los actos relacionados con la instalación, entrega y clausura de oficinas del Municipio que administren fondos y valores, en la destrucción de valores que realicen las autoridades administrativas del Municipio y los demás que fije la Tesorería;
+IV. Participar, con carácter obligatorio, en los actos relacionados con la instalación, entrega y clausura de oficinas del Municipio que administren fondos y valores, en la destrucción de valores que realicen las autoridades administrativas del Municipio y los demás que fije la Tesorería;
 
-Informar a las autoridades competentes acerca de las anomalías o deficiencias que se observen y recomendar las medidas preventivas y correctivas necesarias; y
+V. Informar a las autoridades competentes acerca de las anomalías o deficiencias que se observen y recomendar las medidas preventivas y correctivas necesarias; y
 
-Las demás que de manera expresa determinen este Código u otras leyes.
+VI. Las demás que de manera expresa determinen este Código u otras leyes.
 
 ###### Artículo 293.
 
@@ -3276,9 +3276,9 @@ Los actos u omisiones de que tenga conocimiento la Tesorería, que impliquen inc
 
 Cuando con motivo del ejercicio de la facultad de vigilancia, la Tesorería determine fondos o valores sobrantes o faltantes, procederá como sigue:
 
-Si es sobrante, ordenará su registro en la contabilidad, haciéndolo del conocimiento de la dependencia para que lo concentre de inmediato; y
+I. Si es sobrante, ordenará su registro en la contabilidad, haciéndolo del conocimiento de la dependencia para que lo concentre de inmediato; y
 
-Cuando sea faltante, requerirá al responsable para que efectúe el reintegro en el acto; si el responsable justifica satisfactoriamente la razón del mismo, únicamente dará cuenta pormenorizada a la Tesorería. Si no lo justifica debidamente o no lo restituye, independientemente de cuidar que en el primer supuesto se dé entrada a las cantidades o valores faltantes, informará a la Contraloría o su equivalente, para los efectos que procedan conforme a la ley.
+II. Cuando sea faltante, requerirá al responsable para que efectúe el reintegro en el acto; si el responsable justifica satisfactoriamente la razón del mismo, únicamente dará cuenta pormenorizada a la Tesorería. Si no lo justifica debidamente o no lo restituye, independientemente de cuidar que en el primer supuesto se dé entrada a las cantidades o valores faltantes, informará a la Contraloría o su equivalente, para los efectos que procedan conforme a la ley.
 
 #### Capítulo VI · DE LA COLABORACIÓN ADMINISTRATIVA
 
@@ -3348,27 +3348,27 @@ La Comisión de Hacienda, en coordinación con la Tesorería, queda facultada pa
 
 El proyecto de Presupuesto de Egresos del Municipio se integrará con los documentos que se refieran a:
 
-Descripción clara de los programas que sean la base del proyecto, en los que se señalen objetivos, metas y dependencias y entidades responsables de su ejecución, así como su costo estimado por programa;
+I. Descripción clara de los programas que sean la base del proyecto, en los que se señalen objetivos, metas y dependencias y entidades responsables de su ejecución, así como su costo estimado por programa;
 
-Explicación y comentarios de los principales programas y, en especial, de aquellos que abarquen dos o más ejercicios fiscales;
+II. Explicación y comentarios de los principales programas y, en especial, de aquellos que abarquen dos o más ejercicios fiscales;
 
-Estimación de ingresos por cada concepto de contribuciones municipales, aprovechamientos, productos, participaciones y aportaciones federales, y demás ingresos; contenida en el presupuesto respectivo y propuesta de gastos del ejercicio fiscal para el que se propone;
+III. Estimación de ingresos por cada concepto de contribuciones municipales, aprovechamientos, productos, participaciones y aportaciones federales, y demás ingresos; contenida en el presupuesto respectivo y propuesta de gastos del ejercicio fiscal para el que se propone;
 
-Ingresos y gastos reales del último ejercicio fiscal;
+IV. Ingresos y gastos reales del último ejercicio fiscal;
 
-Tabulador de sueldos de los ediles, empleados de confianza y trabajadores de base, así como todos aquellos, cualquiera que sea su denominación, que presten servicios de manera subordinada permanentemente o de forma eventual al Ayuntamiento;
+V. Tabulador de sueldos de los ediles, empleados de confianza y trabajadores de base, así como todos aquellos, cualquiera que sea su denominación, que presten servicios de manera subordinada permanentemente o de forma eventual al Ayuntamiento;
 
-Estimación de los ingresos y gastos del ejercicio fiscal en curso, de acuerdo a su clasificación económica, administrativa y funcional;
+VI. Estimación de los ingresos y gastos del ejercicio fiscal en curso, de acuerdo a su clasificación económica, administrativa y funcional;
 
-Situación de la deuda pública al fin del último ejercicio fiscal y estimación de la que se tendrá al fin de los ejercicios fiscales en curso e inmediatos siguientes;
+VII. Situación de la deuda pública al fin del último ejercicio fiscal y estimación de la que se tendrá al fin de los ejercicios fiscales en curso e inmediatos siguientes;
 
-La contratación de operaciones de financiamiento que se someterán a la consideración del Congreso;
+VIII. La contratación de operaciones de financiamiento que se someterán a la consideración del Congreso;
 
-Situación de la Tesorería al fin del último ejercicio fiscal y estimación de la que se tendrá al fin de los ejercicios fiscales en curso e inmediato siguiente;
+IX. Situación de la Tesorería al fin del último ejercicio fiscal y estimación de la que se tendrá al fin de los ejercicios fiscales en curso e inmediato siguiente;
 
-Comentarios sobre las condiciones económicas, financieras y hacendarías actuales y las que se prevén para el futuro; y
+X. Comentarios sobre las condiciones económicas, financieras y hacendarías actuales y las que se prevén para el futuro; y
 
-En general, toda la información que se considere útil para mostrar la proposición en forma clara y completa.
+XI. En general, toda la información que se considere útil para mostrar la proposición en forma clara y completa.
 
 ###### Artículo 307.
 
@@ -3422,13 +3422,13 @@ La formulación de los programas institucionales se sujetará a la estructura pr
 
 El gasto público municipal comprende las erogaciones por concepto de gasto corriente, gasto de capital y servicio de la deuda pública que se realicen con recursos aprobados en la Ley de Ingresos del Municipio para la ejecución de programas a cargo de:
 
-Las dependencias;
+I. Las dependencias;
 
-Los organismos;
+II. Los organismos;
 
-Las empresas de participación municipal mayoritaria; y
+III. Las empresas de participación municipal mayoritaria; y
 
-Los fideicomisos en que el fideicomitente sea el Ayuntamiento o alguna de las entidades mencionadas en las fracciones II y III.
+IV. Los fideicomisos en que el fideicomitente sea el Ayuntamiento o alguna de las entidades mencionadas en las fracciones II y III.
 
 ###### Artículo 316.
 
@@ -3572,13 +3572,13 @@ Las ministraciones de fondos a las dependencias y entidades serán autorizadas p
 
 La Tesorería, previo acuerdo del Presidente y de la Comisión de Hacienda, autorizará las transferencias de un área administrativa a otra o entre conceptos y partidas de gasto, para lo cual verificará previamente:
 
-Que se justifique la aplicación de los recursos solicitados, en función de la disponibilidad y el cumplimiento de las metas;
+I. Que se justifique la aplicación de los recursos solicitados, en función de la disponibilidad y el cumplimiento de las metas;
 
-Que no se cuenten con recursos ociosos o aplicados en operaciones que originen rendimientos de cualquier clase;
+II. Que no se cuenten con recursos ociosos o aplicados en operaciones que originen rendimientos de cualquier clase;
 
-El avance programático presupuestal de los programas, subprogramas y proyectos, con el propósito de regular el ritmo de su ejecución con base en lo programado; y
+III. El avance programático presupuestal de los programas, subprogramas y proyectos, con el propósito de regular el ritmo de su ejecución con base en lo programado; y
 
-Que la transferencia se efectúe de una partida no prioritaria a otra que sí lo sea.
+IV. Que la transferencia se efectúe de una partida no prioritaria a otra que sí lo sea.
 
 ###### Artículo 344.
 
@@ -3592,13 +3592,13 @@ Los ajustes y reducciones que se efectúen en observancia de lo anterior, se rea
 
 Los montos de ingresos excedentes a los previstos en la Ley de Ingresos del Municipio podrán generarse a partir de:
 
-Excedentes a las estimaciones en la recaudación de contribuciones municipales y rendimientos financieros;
+I. Excedentes a las estimaciones en la recaudación de contribuciones municipales y rendimientos financieros;
 
-Remanentes que tengan las entidades entre sus ingresos y gastos netos que se consignen como erogaciones recuperables dentro de sus presupuestos;
+II. Remanentes que tengan las entidades entre sus ingresos y gastos netos que se consignen como erogaciones recuperables dentro de sus presupuestos;
 
-Ingresos que obtenga el Municipio como consecuencia de la enajenación de bienes muebles o inmuebles no prioritarios; así como de los provenientes de la recuperación de seguros y fianzas; y
+III. Ingresos que obtenga el Municipio como consecuencia de la enajenación de bienes muebles o inmuebles no prioritarios; así como de los provenientes de la recuperación de seguros y fianzas; y
 
-Ingresos provenientes de apoyos adicionales del Gobierno Federal o Estatal.
+IV. Ingresos provenientes de apoyos adicionales del Gobierno Federal o Estatal.
 
 El Cabildo podrá asignar los recursos excedentes a los programas que considere convenientes. La Tesorería queda facultada para la ministración de los mismos.
 
@@ -3624,19 +3624,19 @@ Para la contratación de personal deberá mediar opinión de la Tesorería, resp
 
 Los Municipios y sus entidades, en el ejercicio del presupuesto, en el capítulo de servicios personales deberán:
 
-Apegarse estrictamente a los niveles establecidos en los tabuladores de sueldos aprobados por el Cabildo;
+I. Apegarse estrictamente a los niveles establecidos en los tabuladores de sueldos aprobados por el Cabildo;
 
-Reducir el pago de horas extras y de compensaciones, a fin de optimizar los resultados del personal en horas normales de trabajo;
+II. Reducir el pago de horas extras y de compensaciones, a fin de optimizar los resultados del personal en horas normales de trabajo;
 
-Tratándose de remuneraciones adicionales por jornadas y horas extraordinarias, así como de otras prestaciones del personal que labore en las entidades con asignación presupuestal que se rijan por contratos colectivos de trabajo, los pagos se efectuarán de acuerdo con las estipulaciones contractuales que se mantengan vigentes a esa fecha;
+III. Tratándose de remuneraciones adicionales por jornadas y horas extraordinarias, así como de otras prestaciones del personal que labore en las entidades con asignación presupuestal que se rijan por contratos colectivos de trabajo, los pagos se efectuarán de acuerdo con las estipulaciones contractuales que se mantengan vigentes a esa fecha;
 
-Vigilar permanentemente que no se realicen pagos por concepto de compensaciones de cualquier naturaleza, a título de representación en Juntas Directivas, Consejos, Comités Técnicos y otros;
+IV. Vigilar permanentemente que no se realicen pagos por concepto de compensaciones de cualquier naturaleza, a título de representación en Juntas Directivas, Consejos, Comités Técnicos y otros;
 
-Sujetarse a los lineamientos existentes para realizar las erogaciones necesarias para el desempeño de comisiones oficiales;
+V. Sujetarse a los lineamientos existentes para realizar las erogaciones necesarias para el desempeño de comisiones oficiales;
 
-Vigilar que no se realicen pagos de servicios personales por medio de fondos revolventes; y
+VI. Vigilar que no se realicen pagos de servicios personales por medio de fondos revolventes; y
 
-Vigilar que los servidores públicos, en el desempeño de su actividad, no incurran en duplicidad de funciones.
+VII. Vigilar que los servidores públicos, en el desempeño de su actividad, no incurran en duplicidad de funciones.
 
 ###### Artículo 350.
 
@@ -3700,23 +3700,23 @@ Los estados financieros y demás información contable, presupuestal y programá
 
 *REFORMADA, G.O. 21 DE JULIO DE 2010*
 
-Formular la cuenta anual de la Hacienda Pública Municipal, en términos de lo dispuesto por la Ley de Fiscalización Superior para el Estado de Veracruz de Ignacio de la Llave;
+I. Formular la cuenta anual de la Hacienda Pública Municipal, en términos de lo dispuesto por la Ley de Fiscalización Superior para el Estado de Veracruz de Ignacio de la Llave;
 
-Proporcionar al Presidente y a la Comisión de Hacienda la información que el Órgano de Fiscalización Superior del Estado requiera en el ejercicio de sus funciones;
+II. Proporcionar al Presidente y a la Comisión de Hacienda la información que el Órgano de Fiscalización Superior del Estado requiera en el ejercicio de sus funciones;
 
 *REFORMADA, G.O. 21 DE JULIO DE 2010*
 
-Coadyuvar con el Presidente y la Comisión de Hacienda en la solventación de las observaciones del Órgano de Fiscalización Superior del Estado; así como solventar las observaciones que se le notifiquen por su propio desempeño o responsabilidad.
+III. Coadyuvar con el Presidente y la Comisión de Hacienda en la solventación de las observaciones del Órgano de Fiscalización Superior del Estado; así como solventar las observaciones que se le notifiquen por su propio desempeño o responsabilidad.
 
-Administrar y conservar la documentación que contenga la información necesaria para la comprobación, origen y aplicación del gasto público, por el plazo que señale la ley de la materia;
+IV. Administrar y conservar la documentación que contenga la información necesaria para la comprobación, origen y aplicación del gasto público, por el plazo que señale la ley de la materia;
 
-Proporcionar al Presidente y a la Comisión de Hacienda la información necesaria para Justificar ante las autoridades competentes, la aplicación de recursos transferidos al Municipio de fondos estatales o federales, en los términos de los ordenamientos aplicables;
+V. Proporcionar al Presidente y a la Comisión de Hacienda la información necesaria para Justificar ante las autoridades competentes, la aplicación de recursos transferidos al Municipio de fondos estatales o federales, en los términos de los ordenamientos aplicables;
 
-Efectuar el registro contable del patrimonio de bienes muebles e inmuebles del Municipio;
+VI. Efectuar el registro contable del patrimonio de bienes muebles e inmuebles del Municipio;
 
-Participar en la depuración de cuentas de balance; y
+VII. Participar en la depuración de cuentas de balance; y
 
-Las demás que le indique el Presidente y las que se deriven de otros ordenamientos.
+VIII. Las demás que le indique el Presidente y las que se deriven de otros ordenamientos.
 
 ###### Artículo 360.
 
@@ -3732,35 +3732,35 @@ El registro de las operaciones y la preparación de informes financieros de las 
 
 El Congreso, para efectos de la revisión de las cuentas públicas, emitirá los catálogos de cuentas y clasificadores por rubros de ingresos y por objeto del gasto a que se sujetarán las dependencias y entidades para el registro de sus operaciones financieras y presupuestales. Los catálogos y clasificadores se sujetarán a lo establecido en la Ley General de Contabilidad Gubernamental, este Código y demás disposiciones aplicables. Los catálogos contables se integran por los siguientes grupos de cuentas:
 
-Activo;
+I. Activo;
 
-Pasivo;
-
-*REFORMADA, G.O. 21 DE JULIO DE 2010*
-
-Hacienda Pública/patrimonio;
-
-Ingresos;
+II. Pasivo;
 
 *REFORMADA, G.O. 21 DE JULIO DE 2010*
 
-Gastos y otras pérdidas;
+III. Hacienda Pública/patrimonio;
+
+IV. Ingresos;
 
 *REFORMADA, G.O. 21 DE JULIO DE 2010*
 
-Cuentas de cierre o corte contable;
+V. Gastos y otras pérdidas;
 
 *REFORMADA, G.O. 21 DE JULIO DE 2010*
 
-Cuentas de orden contables;
+VI. Cuentas de cierre o corte contable;
+
+*REFORMADA, G.O. 21 DE JULIO DE 2010*
+
+VII. Cuentas de orden contables;
 
 *ADICIONADA, G.O. 21 DE JULIO DE 2010*
 
-Cuentas presupuestarias; y
+VIII. Cuentas presupuestarias; y
 
 *ADICIONADA, G.O. 21 DE JULIO DE 2010*
 
-Cuentas de liquidación y cierre presupuestario.
+IX. Cuentas de liquidación y cierre presupuestario.
 
 ###### Artículo 362.
 
@@ -3876,53 +3876,53 @@ El control y la evaluación del gasto público municipal comprenden:
 
 *REFORMADA, G.O. 21 DE JULIO DE 2010*
 
-La supervisión permanente de los activos, pasivos, ingresos y egresos;
+I. La supervisión permanente de los activos, pasivos, ingresos y egresos;
 
-El seguimiento a las acciones durante el desarrollo de la ejecución de los programas aprobados; y
+II. El seguimiento a las acciones durante el desarrollo de la ejecución de los programas aprobados; y
 
 *REFORMADA, G.O. 21 DE JULIO DE 2010*
 
-El establecimiento de indicadores para la medición de la eficiencia y eficacia en la consecución de los objetivos y metas de los programas.
+III. El establecimiento de indicadores para la medición de la eficiencia y eficacia en la consecución de los objetivos y metas de los programas.
 
 ###### Artículo 383.
 
 El control y la evaluación del gasto público municipal se basarán en la información siguiente:
 
-La contabilidad de las dependencias y entidades;
+I. La contabilidad de las dependencias y entidades;
 
-Los análisis de las evaluaciones que en materia de presupuesto y gasto público se realicen a las dependencias y entidades conforme a los criterios que fije la Tesorería para tal efecto;
+II. Los análisis de las evaluaciones que en materia de presupuesto y gasto público se realicen a las dependencias y entidades conforme a los criterios que fije la Tesorería para tal efecto;
 
-Las conclusiones y recomendaciones y, en general, los informes y resultados de las auditorías y visitas practicadas; y
+III. Las conclusiones y recomendaciones y, en general, los informes y resultados de las auditorías y visitas practicadas; y
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADA, G.O. 21 DE JULIO DE 2010*
 
-Los indicadores de resultados; y
+IV. Los indicadores de resultados; y
 
-Las demás fuentes y medios que se juzguen convenientes.
+V. Las demás fuentes y medios que se juzguen convenientes.
 
 ###### Artículo 384.
 
 El seguimiento y medición del ejercicio del gasto público se realizará en la forma siguiente:
 
-En reuniones entre la Tesorería y las dependencias y entidades en plazos que no sean mayores a un bimestre;
+I. En reuniones entre la Tesorería y las dependencias y entidades en plazos que no sean mayores a un bimestre;
 
-Mediante visitas y auditorías, y
+II. Mediante visitas y auditorías, y
 
-Por medio de los sistemas de seguimiento de realizaciones financieras y de metas que determinen la Tesorería y la Contraloría en su caso.
+III. Por medio de los sistemas de seguimiento de realizaciones financieras y de metas que determinen la Tesorería y la Contraloría en su caso.
 
 ###### Artículo 385.
 
 Con base en las conclusiones, informes y dictámenes que se deriven de las acciones comprendidas en el artículo anterior, la Tesorería, la Contraloría en su caso, y las dependencias y entidades, de conformidad con lo dispuesto por el presente Código y otros ordenamientos en la materia, efectuarán, según el caso, las siguientes actividades:
 
-Aplicación de medidas correctivas a las normas, lineamientos, sistemas y demás instrumentos utilizados en el manejo del gasto público municipal;
+I. Aplicación de medidas correctivas a las normas, lineamientos, sistemas y demás instrumentos utilizados en el manejo del gasto público municipal;
 
-Adecuaciones presupuestarias;
+II. Adecuaciones presupuestarias;
 
-Fincamiento de las responsabilidades que procedan, y
+III. Fincamiento de las responsabilidades que procedan, y
 
-Determinación de las previsiones que constituyan una de las bases para la programación - presupuestación del ejercicio siguiente.
+IV. Determinación de las previsiones que constituyan una de las bases para la programación - presupuestación del ejercicio siguiente.
 
 ##### Sección II · DE LA CONTRALORÍA
 
@@ -3936,11 +3936,11 @@ Corresponde a la Contraloría coordinar los sistemas de auditoría interna, así
 
 Los sistemas de auditoría interna permitirán:
 
-Verificar el cumplimiento de normas, objetivos, políticas y lineamientos;
+I. Verificar el cumplimiento de normas, objetivos, políticas y lineamientos;
 
-Promover la eficiencia y eficacia operativa; y
+II. Promover la eficiencia y eficacia operativa; y
 
-La protección de los activos y la comprobación de la exactitud y confiabilidad de la información financiera y presupuestal.
+III. La protección de los activos y la comprobación de la exactitud y confiabilidad de la información financiera y presupuestal.
 
 ###### Artículo 388.
 
@@ -3964,37 +3964,37 @@ Las actividades propias de la auditoría no obstaculizarán las labores operativ
 
 La Contraloría, con base en sus programas anuales de auditoría y sin perjuicio de lo establecido en otras disposiciones legales, realizará las actividades siguientes:
 
-Evaluar los sistemas y procedimientos de las dependencias y entidades;
+I. Evaluar los sistemas y procedimientos de las dependencias y entidades;
 
-Revisar las operaciones, transacciones, registros, informes y estados financieros;
+II. Revisar las operaciones, transacciones, registros, informes y estados financieros;
 
-Comprobar el cumplimiento de las normas, disposiciones legales y políticas aplicables a la entidad, en el desarrollo de sus actividades;
+III. Comprobar el cumplimiento de las normas, disposiciones legales y políticas aplicables a la entidad, en el desarrollo de sus actividades;
 
-Examinar la asignación y utilización de los recursos financieros, humanos y materiales;
+IV. Examinar la asignación y utilización de los recursos financieros, humanos y materiales;
 
-Revisar el cumplimiento de los objetivos y metas fijados en los programas a cargo de la dependencia o entidad;
+V. Revisar el cumplimiento de los objetivos y metas fijados en los programas a cargo de la dependencia o entidad;
 
-Participar en la determinación de indicadores para la realización de auditorías operacionales y de resultados de los programas;
+VI. Participar en la determinación de indicadores para la realización de auditorías operacionales y de resultados de los programas;
 
-Analizar y opinar sobre la información que produzca la dependencia o entidad para efectos de evaluación;
+VII. Analizar y opinar sobre la información que produzca la dependencia o entidad para efectos de evaluación;
 
-Promover la capacitación del personal de auditoría;
+VIII. Promover la capacitación del personal de auditoría;
 
-Vigilar el cumplimiento de las medidas correctivas; y
+IX. Vigilar el cumplimiento de las medidas correctivas; y
 
-Las demás que determine el Cabildo.
+X. Las demás que determine el Cabildo.
 
 ###### Artículo 393.
 
 La Contraloría elaborará un programa anual de auditoría, el cual contendrá:
 
-Los tipos de auditoría a practicar;
+I. Los tipos de auditoría a practicar;
 
-Las dependencias y entidades, programas y actividades a examinar;
+II. Las dependencias y entidades, programas y actividades a examinar;
 
-Los períodos estimados de realización; y
+III. Los períodos estimados de realización; y
 
-Los días - hombre a utilizar.
+IV. Los días - hombre a utilizar.
 
 ###### Artículo 394.
 
@@ -4016,11 +4016,11 @@ La Contraloría tendrá a su cargo un control de las observaciones y recomendaci
 
 Las dependencias y entidades enviarán a la Contraloría, en la forma y términos que ésta indique, los siguientes documentos:
 
-Informe sobre el avance del cumplimiento de los programas anuales de las dependencias y entidades;
+I. Informe sobre el avance del cumplimiento de los programas anuales de las dependencias y entidades;
 
-Informes de las observaciones derivadas de las auditorías, y
+II. Informes de las observaciones derivadas de las auditorías, y
 
-Informes sobre el seguimiento de las medidas correctivas aprobadas por el titular de la dependencia o entidad.
+III. Informes sobre el seguimiento de las medidas correctivas aprobadas por el titular de la dependencia o entidad.
 
 ###### Artículo 398.
 
@@ -4046,25 +4046,25 @@ Las operaciones de financiamiento que se otorguen con garantía del Estado, se r
 
 La deuda pública municipal, para efectos de este ordenamiento, está constituida por las obligaciones de pasivo, directas o contingentes, derivadas de financiamientos y a cargo del patrimonio de:
 
-El Municipio;
+I. El Municipio;
 
-Los organismos descentralizados;
+II. Los organismos descentralizados;
 
-Las empresas de participación municipal mayoritaria; y
+III. Las empresas de participación municipal mayoritaria; y
 
-Los fideicomisos en los que el fideicomitente sea el Municipio o alguna de las entidades mencionadas en las fracciones II y III de este artículo.
+IV. Los fideicomisos en los que el fideicomitente sea el Municipio o alguna de las entidades mencionadas en las fracciones II y III de este artículo.
 
 ###### Artículo 401.
 
 Para los efectos de este ordenamiento, se entiende por financiamiento la contratación de créditos, empréstitos o préstamos derivados de:
 
-La suscripción o emisión de títulos de crédito o cualquier otro documento pagadero a plazo;
+I. La suscripción o emisión de títulos de crédito o cualquier otro documento pagadero a plazo;
 
-La adquisición de bienes, así como la contratación de obras o servicios cuyo pago se pacte en plazos que excedan de un ejercicio presupuestal;
+II. La adquisición de bienes, así como la contratación de obras o servicios cuyo pago se pacte en plazos que excedan de un ejercicio presupuestal;
 
-Los pasivos contingentes relacionados con los actos mencionados; y
+III. Los pasivos contingentes relacionados con los actos mencionados; y
 
-La celebración de actos jurídicos análogos a los anteriores.
+IV. La celebración de actos jurídicos análogos a los anteriores.
 
 El Congreso sólo autorizará la contratación de operaciones de financiamiento, directas o contingentes, cuando se trate de inversiones públicas productivas.
 
@@ -4100,29 +4100,29 @@ También se considera deuda extraordinaria la que autorice el H. Congreso del Es
 
 Corresponde al Cabildo, por conducto de la Tesorería y, en su caso, del Presidente y del Síndico.
 
-Elaborar el programa anual de financiamiento con base en el cual se contratará y manejará la deuda pública;
+I. Elaborar el programa anual de financiamiento con base en el cual se contratará y manejará la deuda pública;
 
-Emitir opinión sobre la procedencia del otorgamiento de garantía municipal, para la contratación de financiamientos a cargo de las entidades a que se refieren las fracciones II a IV del artículo 400 de este ordenamiento;
+II. Emitir opinión sobre la procedencia del otorgamiento de garantía municipal, para la contratación de financiamientos a cargo de las entidades a que se refieren las fracciones II a IV del artículo 400 de este ordenamiento;
 
-Cuidar que los recursos procedentes de financiamientos constitutivos de la deuda pública se destinen a los fines para los que fueron contratados;
+III. Cuidar que los recursos procedentes de financiamientos constitutivos de la deuda pública se destinen a los fines para los que fueron contratados;
 
 *REFORMADA, G.O. 13 DE FEBRERO DE 2008*
 
-Contratar y manejar la deuda pública del Municipio; afectar los ingresos, el derecho, o ambos, a las aportaciones federales que les correspondan, susceptibles de destinarse, como fuente de pago, garantía, o ambos, para el cumplimiento de sus obligaciones; o en su caso, otorgar la garantía del Municipio para la realización de operaciones crediticias;
+IV. Contratar y manejar la deuda pública del Municipio; afectar los ingresos, el derecho, o ambos, a las aportaciones federales que les correspondan, susceptibles de destinarse, como fuente de pago, garantía, o ambos, para el cumplimiento de sus obligaciones; o en su caso, otorgar la garantía del Municipio para la realización de operaciones crediticias;
 
-Vigilar que la capacidad de pago del Municipio sea suficiente para cubrir puntualmente los compromisos que contraigan. Para tal efecto, deberá supervisar en forma permanente el desarrollo del programa de financiamiento aprobado, así como la adecuada estructura financiera del propio Municipio;
+V. Vigilar que la capacidad de pago del Municipio sea suficiente para cubrir puntualmente los compromisos que contraigan. Para tal efecto, deberá supervisar en forma permanente el desarrollo del programa de financiamiento aprobado, así como la adecuada estructura financiera del propio Municipio;
 
-Vigilar que se hagan oportunamente los pagos de capital e intereses de los créditos contratados por el Municipio, y que las partidas destinadas a su amortización sean fijadas en el presupuesto de egresos respectivo;
+VI. Vigilar que se hagan oportunamente los pagos de capital e intereses de los créditos contratados por el Municipio, y que las partidas destinadas a su amortización sean fijadas en el presupuesto de egresos respectivo;
 
-Participar en las negociaciones y suscribir los convenios que tengan por objeto, la reestructuración, conversión o consolidación de la deuda pública, a fin de reducir las cargas financieras del Municipio;
+VII. Participar en las negociaciones y suscribir los convenios que tengan por objeto, la reestructuración, conversión o consolidación de la deuda pública, a fin de reducir las cargas financieras del Municipio;
 
-Llevar el registro de la deuda del sector público municipal, conforme a la normatividad respectiva e inscribirse y proporcionar la información que le sea requerida para efectos del Registro de Deuda Municipal que tiene a su cargo el Congreso, o en su caso, para efectos del Registro de Deuda Estatal que controla la Secretaría de Finanzas y Planeación del Gobierno del Estado;
+VIII. Llevar el registro de la deuda del sector público municipal, conforme a la normatividad respectiva e inscribirse y proporcionar la información que le sea requerida para efectos del Registro de Deuda Municipal que tiene a su cargo el Congreso, o en su caso, para efectos del Registro de Deuda Estatal que controla la Secretaría de Finanzas y Planeación del Gobierno del Estado;
 
-Sustituir su calidad de deudor directo al transferir total o parcialmente su obligación, cuando sus organismos descentralizados, empresas de participación municipal y fideicomisos se subroguen en los compromisos financieros contraídos originalmente por el Ayuntamiento; pudiendo también asumir la calidad de avalista;
+IX. Sustituir su calidad de deudor directo al transferir total o parcialmente su obligación, cuando sus organismos descentralizados, empresas de participación municipal y fideicomisos se subroguen en los compromisos financieros contraídos originalmente por el Ayuntamiento; pudiendo también asumir la calidad de avalista;
 
-Informar trimestralmente al Congreso sobre el estado que guarda la deuda pública, así como proporcionar la información que éste y el Ejecutivo del Estado le requieran; y
+X. Informar trimestralmente al Congreso sobre el estado que guarda la deuda pública, así como proporcionar la información que éste y el Ejecutivo del Estado le requieran; y
 
-Las demás que le atribuya este ordenamiento, las que le sean delegadas conforme a la ley, y las que establezcan las normas aplicables.
+XI. Las demás que le atribuya este ordenamiento, las que le sean delegadas conforme a la ley, y las que establezcan las normas aplicables.
 
 Los titulares de las entidades a que se refieren las fracciones II a IV del artículo 400 de este Código, ejercerán en el ámbito de su competencia y en lo conducente, las atribuciones enumeradas, y, adicionalmente, se encontrarán obligados a informar a la Tesorería, del estado que guarda la deuda que contraten, para los efectos de la fracción VIII de este artículo.
 
@@ -4130,43 +4130,43 @@ Los titulares de las entidades a que se refieren las fracciones II a IV del art�
 
 Corresponde al Congreso:
 
-Aprobar anualmente en la Ley de Ingresos los programas anuales de financiamiento del Ayuntamiento para cada ejercicio fiscal;
+I. Aprobar anualmente en la Ley de Ingresos los programas anuales de financiamiento del Ayuntamiento para cada ejercicio fiscal;
 
 *REFORMADA, G.O. 13 DE FEBRERO DE 2008*
 
-Autorizar a los Municipios la contratación de deuda pública extraordinaria, cuando a su juicio las circunstancias lo ameriten o éstos cuenten con recursos suficientes para pagar los financiamientos correspondientes;
+II. Autorizar a los Municipios la contratación de deuda pública extraordinaria, cuando a su juicio las circunstancias lo ameriten o éstos cuenten con recursos suficientes para pagar los financiamientos correspondientes;
 
-Autorizar de manera expresa la contratación de endeudamiento por los Ayuntamientos, cuando los plazos de amortización de los créditos rebasen el término del periodo constitucional para el que fueron elegidos;
+III. Autorizar de manera expresa la contratación de endeudamiento por los Ayuntamientos, cuando los plazos de amortización de los créditos rebasen el término del periodo constitucional para el que fueron elegidos;
 
-Autorizar a las entidades de la administración pública paramunicipal la contratación de endeudamiento.
+IV. Autorizar a las entidades de la administración pública paramunicipal la contratación de endeudamiento.
 
 *REFORMADA, G.O. 13 DE FEBRERO DE 2008*
 
-Autorizar la afectación en garantía de las participaciones federales que le correspondan al Municipio, informando al Ejecutivo; así como autorizar la afectación de los ingresos, el derecho, o ambos, a las aportaciones federales que le correspondan y que sean susceptibles de destinarse, como fuente de pago, garantía, o ambas, para el cumplimiento de sus obligaciones, en los términos de la legislación vigente;
+V. Autorizar la afectación en garantía de las participaciones federales que le correspondan al Municipio, informando al Ejecutivo; así como autorizar la afectación de los ingresos, el derecho, o ambos, a las aportaciones federales que le correspondan y que sean susceptibles de destinarse, como fuente de pago, garantía, o ambas, para el cumplimiento de sus obligaciones, en los términos de la legislación vigente;
 
-Verificar que todas las operaciones de deuda que realicen el Ayuntamiento y sus entidades, se apeguen a las disposiciones legales;
+VI. Verificar que todas las operaciones de deuda que realicen el Ayuntamiento y sus entidades, se apeguen a las disposiciones legales;
 
-Informar al Ejecutivo del Estado, con propósitos de registro, así como al Ayuntamiento, de cualquier observación que surja de la verificación a que se refiere la fracción anterior, sin perjuicio de las responsabilidades que originen;
+VII. Informar al Ejecutivo del Estado, con propósitos de registro, así como al Ayuntamiento, de cualquier observación que surja de la verificación a que se refiere la fracción anterior, sin perjuicio de las responsabilidades que originen;
 
-Operar el Registro de Deuda Pública Municipal; y
+VIII. Operar el Registro de Deuda Pública Municipal; y
 
-Las demás que le confieran este Código y otras leyes.
+IX. Las demás que le confieran este Código y otras leyes.
 
 ###### Artículo 408.
 
 Corresponde al Ejecutivo del Estado, por conducto de la Secretaría de Finanzas y Planeación:
 
-A solicitud expresa del Ayuntamiento, proporcionar los informes, datos y cooperación técnica que requiera para la elaboración de programas financieros;
+I. A solicitud expresa del Ayuntamiento, proporcionar los informes, datos y cooperación técnica que requiera para la elaboración de programas financieros;
 
-Asesorar técnicamente y apoyar al Municipio y a las entidades a que se refiere el artículo 400 de este Código en la gestión, concertación y contratación de sus operaciones de deuda pública;
+II. Asesorar técnicamente y apoyar al Municipio y a las entidades a que se refiere el artículo 400 de este Código en la gestión, concertación y contratación de sus operaciones de deuda pública;
 
-Promover y apoyar la operación de instrumentos y modalidades de financiamiento municipal, incluyendo adquisiciones consolidadas de bienes, pagaderas a plazo, constitución de fondos y otros que autoricen las leyes respectivas;
+III. Promover y apoyar la operación de instrumentos y modalidades de financiamiento municipal, incluyendo adquisiciones consolidadas de bienes, pagaderas a plazo, constitución de fondos y otros que autoricen las leyes respectivas;
 
-Expedir los certificados de afectación a los ingresos municipales en participaciones federales, cuando el Ayuntamiento los otorgue como garantía de financiamiento;
+IV. Expedir los certificados de afectación a los ingresos municipales en participaciones federales, cuando el Ayuntamiento los otorgue como garantía de financiamiento;
 
-Cuando el Estado sea avalista del Municipio, solicitar al Ayuntamiento la información sobre sus operaciones de financiamiento y sobre los saldos y circunstancias de su deuda pública; y
+V. Cuando el Estado sea avalista del Municipio, solicitar al Ayuntamiento la información sobre sus operaciones de financiamiento y sobre los saldos y circunstancias de su deuda pública; y
 
-Las demás que le confieran este Código y otras leyes.
+VI. Las demás que le confieran este Código y otras leyes.
 
 ###### Artículo 409.
 
@@ -4178,29 +4178,29 @@ A fin de que las entidades a que refieren las fracciones II a IV del artículo 4
 
 El Ayuntamiento y las entidades, al solicitar autorización del Congreso para contratar financiamientos, indicarán:
 
-El monto de la deuda que se solicita contratar;
+I. El monto de la deuda que se solicita contratar;
 
-Las tasas de interés a pactar;
+II. Las tasas de interés a pactar;
 
-Las instituciones que podrán fungir como acreditantes;
+III. Las instituciones que podrán fungir como acreditantes;
 
-Los plazos de amortización;
+IV. Los plazos de amortización;
 
-La denominación en que podrá contratarse;
+V. La denominación en que podrá contratarse;
 
-El destino de los recursos;
+VI. El destino de los recursos;
 
-Las condiciones suspensivas o resolutorias que rijan la vigencia de las obligaciones;
+VII. Las condiciones suspensivas o resolutorias que rijan la vigencia de las obligaciones;
 
-La forma y tiempos de disposición de los recursos;
+VIII. La forma y tiempos de disposición de los recursos;
 
-Los períodos de inversión;
+IX. Los períodos de inversión;
 
-En su caso, las normas que resulten aplicables para la contratación de obras o servicios;
+X. En su caso, las normas que resulten aplicables para la contratación de obras o servicios;
 
-Las garantías que podrán otorgarse; y
+XI. Las garantías que podrán otorgarse; y
 
-Los demás requisitos que fije el Congreso.
+XII. Los demás requisitos que fije el Congreso.
 
 ###### Artículo 411.
 
@@ -4246,13 +4246,13 @@ De la misma forma se documentarán las operaciones por las que se substituyan co
 
 Los montos derivados de la contratación de obligaciones directas a corto plazo se computarán como deuda pública municipal extraordinaria, requerirán la autorización previa del Congreso y reunirán los requisitos siguientes:
 
-Que el saldo total acumulado de estos créditos no exceda al cinco por ciento de los ingresos ordinarios del ejercicio fiscal correspondiente;
+I. Que el saldo total acumulado de estos créditos no exceda al cinco por ciento de los ingresos ordinarios del ejercicio fiscal correspondiente;
 
-Que el plazo de su vencimiento no rebase los cuarenta y cinco días;
+II. Que el plazo de su vencimiento no rebase los cuarenta y cinco días;
 
-Que su pago se realice al término del vencimiento y no rebase el periodo constitucional; y
+III. Que su pago se realice al término del vencimiento y no rebase el periodo constitucional; y
 
-Que la operación no se contrate en el último trimestre de la gestión municipal para la que fueron electos
+IV. Que la operación no se contrate en el último trimestre de la gestión municipal para la que fueron electos
 
 El Municipio y las entidades podrán contratar montos adicionales de financiamiento en obligaciones directas a corto plazo, cuando a juicio del Cabildo o del órgano de gobierno, según sea el caso, se presenten circunstancias económicas extraordinarias que así lo exijan.
 
@@ -4298,17 +4298,17 @@ En los casos en que se requiera el aval del Gobierno del Estado respecto de obli
 
 Cuando los Municipios soliciten el aval del Gobierno del Estado, deberán cumplir con los siguientes requisitos:
 
-Que el importe a contratar se encuentre dentro del programa anual de financiamiento que haya sido aprobado por el Congreso en la Ley de Ingresos para el ejercicio correspondiente;
+I. Que el importe a contratar se encuentre dentro del programa anual de financiamiento que haya sido aprobado por el Congreso en la Ley de Ingresos para el ejercicio correspondiente;
 
-Que medie autorización del Congreso;
+II. Que medie autorización del Congreso;
 
-Que cuando se trate de operaciones a corto plazo, éstas reúnan los requisitos establecidos en el artículo 418 del presente ordenamiento;
+III. Que cuando se trate de operaciones a corto plazo, éstas reúnan los requisitos establecidos en el artículo 418 del presente ordenamiento;
 
-Que el monto acumulado de los avales otorgados por el Gobierno del Estado no excedan del porcentaje a que se refiere el artículo 422 de este ordenamiento y la previsión contenida en la Ley de Ingresos del Estado, del ejercicio presupuestal correspondiente, en la partida expresa de asignación fiscal al Ayuntamiento;
+IV. Que el monto acumulado de los avales otorgados por el Gobierno del Estado no excedan del porcentaje a que se refiere el artículo 422 de este ordenamiento y la previsión contenida en la Ley de Ingresos del Estado, del ejercicio presupuestal correspondiente, en la partida expresa de asignación fiscal al Ayuntamiento;
 
-Que el Ayuntamiento haya acreditado que cuenta con elementos económicos suficientes para hacer frente a la obligación en los montos y plazos, conforme a su programación financiera; y
+V. Que el Ayuntamiento haya acreditado que cuenta con elementos económicos suficientes para hacer frente a la obligación en los montos y plazos, conforme a su programación financiera; y
 
-Que el Ayuntamiento esté al corriente en el cumplimiento de sus obligaciones de información al Registro de Deuda Pública Municipal y, en su caso, Estatal.
+VI. Que el Ayuntamiento esté al corriente en el cumplimiento de sus obligaciones de información al Registro de Deuda Pública Municipal y, en su caso, Estatal.
 
 Todo esto sin perjuicio de los requisitos que para tal efecto señale el Código Financiero para el Estado.
 
@@ -4338,15 +4338,15 @@ En todo caso, la Tesorería o los titulares de las entidades rendirán los infor
 
 El Ayuntamiento, al solicitar la inscripción en el Registro de la Deuda Estatal, anexará a su petición lo siguiente:
 
-El instrumento jurídico en que se haga constar la obligación cuyo registro solicita;
+I. El instrumento jurídico en que se haga constar la obligación cuyo registro solicita;
 
-El acta de Cabildo en la que se autorice contratar y afectar, en garantía de pago de las obligaciones contraídas, los ingresos municipales propios y participaciones federales;
+II. El acta de Cabildo en la que se autorice contratar y afectar, en garantía de pago de las obligaciones contraídas, los ingresos municipales propios y participaciones federales;
 
-El acta de Cabildo en la que se autorice a afectar otras garantías distintas a las señaladas en la fracción anterior;
+III. El acta de Cabildo en la que se autorice a afectar otras garantías distintas a las señaladas en la fracción anterior;
 
-La autorización del Congreso; y
+IV. La autorización del Congreso; y
 
-Información sobre el destino del crédito.
+V. Información sobre el destino del crédito.
 
 ###### Artículo 429.
 
@@ -4356,19 +4356,19 @@ Todas las obligaciones que contraigan el Municipio y las entidades se inscribir�
 
 En el Registro de Deuda Pública Municipal se anotarán los datos siguientes:
 
-El número progresivo y fecha de inscripción;
+I. El número progresivo y fecha de inscripción;
 
-Las características del acto jurídico, con identificación de las obligaciones contraídas, su objeto, plazo y monto;
+II. Las características del acto jurídico, con identificación de las obligaciones contraídas, su objeto, plazo y monto;
 
-La fecha del acta de Cabildo donde se autoriza al Ayuntamiento a asumir obligaciones y en su caso a afectar garantías;
+III. La fecha del acta de Cabildo donde se autoriza al Ayuntamiento a asumir obligaciones y en su caso a afectar garantías;
 
-La autorización del Congreso;
+IV. La autorización del Congreso;
 
-Las garantías afectadas;
+V. Las garantías afectadas;
 
-Las cancelaciones de las inscripciones, cuando se acredite el cumplimiento de las obligaciones que las generaron; y
+VI. Las cancelaciones de las inscripciones, cuando se acredite el cumplimiento de las obligaciones que las generaron; y
 
-Las variaciones de los endeudamientos.
+VII. Las variaciones de los endeudamientos.
 
 ###### Artículo 431.
 
@@ -4384,11 +4384,11 @@ El Congreso, por conducto de la dependencia encargada del Registro, expedirá a 
 
 El Municipio y las entidades tendrán las obligaciones siguientes:
 
-Llevar registro de las operaciones a que se refiere este Libro;
+I. Llevar registro de las operaciones a que se refiere este Libro;
 
-Comunicar al Ejecutivo del Estado, cuando éste actúe como aval, todos los datos relacionados con la contratación y reestructuración de créditos, así como los derivados de obligaciones contingentes, en un plazo no mayor de diez días hábiles, contado a partir de la celebración del acto; y
+II. Comunicar al Ejecutivo del Estado, cuando éste actúe como aval, todos los datos relacionados con la contratación y reestructuración de créditos, así como los derivados de obligaciones contingentes, en un plazo no mayor de diez días hábiles, contado a partir de la celebración del acto; y
 
-Comunicar al Congreso el pago total o parcial de las obligaciones, para efectos de su inscripción en el Registro de Deuda Pública Municipal.
+III. Comunicar al Congreso el pago total o parcial de las obligaciones, para efectos de su inscripción en el Registro de Deuda Pública Municipal.
 
 ###### Artículo 434.
 
@@ -4428,53 +4428,53 @@ El presente libro tiene por objeto definir y regular el dominio, uso, usufructo,
 
 El patrimonio de los Municipios se compone de:
 
-Bienes de dominio público; y
+I. Bienes de dominio público; y
 
-Bienes de dominio privado.
+II. Bienes de dominio privado.
 
 ###### Artículo 440.
 
 Son bienes de dominio público:
 
-Los de uso común;
+I. Los de uso común;
 
-Los destinados por el Municipio a un servicio público, y los equiparados a éstos conforme a la ley;
+II. Los destinados por el Municipio a un servicio público, y los equiparados a éstos conforme a la ley;
 
-Los monumentos históricos y artísticos, muebles e inmuebles, de propiedad municipal;
+III. Los monumentos históricos y artísticos, muebles e inmuebles, de propiedad municipal;
 
-Los muebles de propiedad municipal que, por su naturaleza no sean normalmente substituibles, como los documentos y expedientes de las oficinas: los manuscritos, incunables, ediciones, libros, documentos, publicaciones, periódicos, mapas, folletos y grabados importantes o raros, así como las colecciones de esos bienes; los archivos; las fonograbaciones, películas, archivos fotográficos, cintas magnetofónicas y cualquier otro objeto que contenga imágenes y sonidos;
+IV. Los muebles de propiedad municipal que, por su naturaleza no sean normalmente substituibles, como los documentos y expedientes de las oficinas: los manuscritos, incunables, ediciones, libros, documentos, publicaciones, periódicos, mapas, folletos y grabados importantes o raros, así como las colecciones de esos bienes; los archivos; las fonograbaciones, películas, archivos fotográficos, cintas magnetofónicas y cualquier otro objeto que contenga imágenes y sonidos;
 
-Las pinturas murales, las esculturas y cualquier obra artística incorporada o adherida permanentemente a los inmuebles del Municipio o del patrimonio de las Entidades;
+V. Las pinturas murales, las esculturas y cualquier obra artística incorporada o adherida permanentemente a los inmuebles del Municipio o del patrimonio de las Entidades;
 
-Los puentes y carreteras del dominio municipal;
+VI. Los puentes y carreteras del dominio municipal;
 
-Los inmuebles adquiridos para destinarse a fines de utilidad pública;
+VII. Los inmuebles adquiridos para destinarse a fines de utilidad pública;
 
-Los montes y bosques propiedad del dominio del gobierno municipal, que se destinen a fines de interés públicos, y
+VIII. Los montes y bosques propiedad del dominio del gobierno municipal, que se destinen a fines de interés públicos, y
 
-Los demás bienes del dominio municipal no considerados en las fracciones anteriores, que proporcionen un servicio público.
+IX. Los demás bienes del dominio municipal no considerados en las fracciones anteriores, que proporcionen un servicio público.
 
 ###### Artículo 441.
 
 Son bienes de dominio privado:
 
-Los no comprendidos en el artículo anterior;
+I. Los no comprendidos en el artículo anterior;
 
-Los inmuebles que formen parte del fundo legal no enajenados a particulares;
+II. Los inmuebles que formen parte del fundo legal no enajenados a particulares;
 
-Los excesos o demasías en inmuebles del fundo legal enajenados a particulares, si fueren mayores al diez por ciento de la superficie declarada en el título de propiedad;
+III. Los excesos o demasías en inmuebles del fundo legal enajenados a particulares, si fueren mayores al diez por ciento de la superficie declarada en el título de propiedad;
 
-Los que hayan formado parte del patrimonio de las Entidades que se extingan o liquiden, en la proporción que corresponda al Municipio;
+IV. Los que hayan formado parte del patrimonio de las Entidades que se extingan o liquiden, en la proporción que corresponda al Municipio;
 
-La totalidad o la parcialidad de los bienes del dominio público, que sean desafectados o desincorporados del mismo;
+V. La totalidad o la parcialidad de los bienes del dominio público, que sean desafectados o desincorporados del mismo;
 
-Los bienes que adquiera el Municipio o que ingresen por vía de derecho público y tengan por objeto la constitución de reservas territoriales, el desarrollo urbano, ecológico y habitacional o la regularización de la tenencia de la tierra;
+VI. Los bienes que adquiera el Municipio o que ingresen por vía de derecho público y tengan por objeto la constitución de reservas territoriales, el desarrollo urbano, ecológico y habitacional o la regularización de la tenencia de la tierra;
 
 *REFORMADA, G.O. 13 DE ABRIL DE 2011*
 
-Los materiales y suministros adquiridos por el Municipio no afectos a la prestación de servicios públicos; y
+VII. Los materiales y suministros adquiridos por el Municipio no afectos a la prestación de servicios públicos; y
 
-Los que el municipio adquiera legalmente, por vía de derecho común, a título de propios.
+VIII. Los que el municipio adquiera legalmente, por vía de derecho común, a título de propios.
 
 ###### Artículo 442.
 
@@ -4512,29 +4512,29 @@ Los actos de planeación, programación, adquisición, almacenaje, control, dest
 
 Son atribuciones de los Ayuntamientos, respecto a sus bienes, las siguientes:
 
-Vigilar la observancia del presente Código;
+I. Vigilar la observancia del presente Código;
 
-Programar la adquisición, uso, aprovechamiento, usufructo, destino, enajenación y arrendamiento de los bienes municipales;
+II. Programar la adquisición, uso, aprovechamiento, usufructo, destino, enajenación y arrendamiento de los bienes municipales;
 
-Promover la titulación y registro de todos los bienes y derechos que formen parte de su patrimonio y, si procediere, de aquellos que se presuman de su propiedad, mediante escritura pública o título supletorio de dominio;
+III. Promover la titulación y registro de todos los bienes y derechos que formen parte de su patrimonio y, si procediere, de aquellos que se presuman de su propiedad, mediante escritura pública o título supletorio de dominio;
 
-Realizar o promover, en su caso, los deslindes sobre sus bienes patrimoniales;
+IV. Realizar o promover, en su caso, los deslindes sobre sus bienes patrimoniales;
 
-Ejecutar todas las acciones jurídicas y materiales tendientes a la reivindicación o recuperación de sus bienes;
+V. Ejecutar todas las acciones jurídicas y materiales tendientes a la reivindicación o recuperación de sus bienes;
 
-Suscribir, por conducto del Presidente Municipal y del Síndico, los contratos que el Congreso o la Diputación Permanente autorice;
+VI. Suscribir, por conducto del Presidente Municipal y del Síndico, los contratos que el Congreso o la Diputación Permanente autorice;
 
-Intervenir, conforme a las leyes de la materia, en la regularización de la tenencia de la tierra en el Municipio;
+VII. Intervenir, conforme a las leyes de la materia, en la regularización de la tenencia de la tierra en el Municipio;
 
-Formular un inventario de todos los bienes y derechos municipales;
+VIII. Formular un inventario de todos los bienes y derechos municipales;
 
-Establecer y mantener actualizado un registro de solicitudes y enajenaciones relativas a sus bienes;
+IX. Establecer y mantener actualizado un registro de solicitudes y enajenaciones relativas a sus bienes;
 
-Ejercitar las acciones de rescisión administrativa respecto a los bienes municipales que establece este Código;
+X. Ejercitar las acciones de rescisión administrativa respecto a los bienes municipales que establece este Código;
 
-Determinar el valor de los lotes de su propiedad susceptibles de enajenación, considerando su ubicación y calidad. En ningún caso su valor será inferior al valor catastral o fiscal; y
+XI. Determinar el valor de los lotes de su propiedad susceptibles de enajenación, considerando su ubicación y calidad. En ningún caso su valor será inferior al valor catastral o fiscal; y
 
-Las demás que les señalen la Constitución, el presente Código y demás leyes aplicables.
+XII. Las demás que les señalen la Constitución, el presente Código y demás leyes aplicables.
 
 #### Capítulo III · DEL INVENTARIO
 
@@ -4550,17 +4550,17 @@ El inventario y el avalúo se extenderán por triplicado, y quedará un ejemplar
 
 Los bienes se clasificarán en el inventario agrupándolos de la siguiente manera:
 
-Muebles;
+I. Muebles;
 
-Inmuebles;
+II. Inmuebles;
 
-Derechos;
+III. Derechos;
 
-Valores mobiliarios, inmobiliarios, financieros y bursátiles;
+IV. Valores mobiliarios, inmobiliarios, financieros y bursátiles;
 
-Créditos; y
+V. Créditos; y
 
-Semovientes;
+VI. Semovientes;
 
 Los documentos que por su naturaleza tengan incorporados valores o derechos estarán a cargo de la Tesorería para su custodia.
 
@@ -4620,9 +4620,9 @@ El Presidente, con la asesoría de la dependencia responsable de Obras Públicas
 
 En las distintas operaciones inmobiliarias en las que la Administración Pública Municipal sea parte, corresponderá a la Comisión de Hacienda:
 
-Validar los avalúos de los inmuebles objeto de la operación de adquisición, enajenación o permuta o de cualquier otra autorizada por la ley cuando se requiera; y
+I. Validar los avalúos de los inmuebles objeto de la operación de adquisición, enajenación o permuta o de cualquier otra autorizada por la ley cuando se requiera; y
 
-Validar la justipreciación de las rentas que el Municipio deba recaudar o pagar cuando tenga el carácter de arrendador o arrendatario.
+II. Validar la justipreciación de las rentas que el Municipio deba recaudar o pagar cuando tenga el carácter de arrendador o arrendatario.
 
 ##### Sección PRIMERA · DEL DOMINIO DE LOS BIENES
 
@@ -4644,15 +4644,15 @@ Los permisos o autorizaciones se otorgarán a título personal y serán intransf
 
 Serán nulos los permisos o autorizaciones que se otorguen en contravención a las disposiciones anteriores, además, serán revocados por las causas siguientes:
 
-Dar un fin distinto al permiso o autorización o no usar el bien de acuerdo con lo dispuesto en éste Código, los reglamentos y permisos o autorizaciones;
+I. Dar un fin distinto al permiso o autorización o no usar el bien de acuerdo con lo dispuesto en éste Código, los reglamentos y permisos o autorizaciones;
 
-Dejar de pagar en forma oportuna los derechos que se hayan fijado en el permiso o autorización;
+II. Dejar de pagar en forma oportuna los derechos que se hayan fijado en el permiso o autorización;
 
-Realizar obras no autorizadas por escrito;
+III. Realizar obras no autorizadas por escrito;
 
-Dañar en forma reiterada ecosistemas como consecuencia del uso o aprovechamiento; o
+IV. Dañar en forma reiterada ecosistemas como consecuencia del uso o aprovechamiento; o
 
-Las demás previstas en éste ordenamiento.
+V. Las demás previstas en éste ordenamiento.
 
 ###### Artículo 463.
 
@@ -4662,11 +4662,11 @@ Los inmuebles considerados, en términos de este Código, como bienes de dominio
 
 Los inmuebles que no sean adecuados para destinarlos a los fines a que se refiere el artículo anterior podrán ser objeto de los siguientes actos de dominio y administración, sin perjuicio de lo dispuesto por la Ley Orgánica del Municipio Libre:
 
-Enajenación a título oneroso; para adquirir o permutar otros inmuebles que se requieran para la prestación de los servicios a cargo de las dependencias de la Administración Pública Municipal; para el pago de indemnizaciones o adeudos en los que el municipio tenga el carácter de deudor; para la instalación de empresas particulares que contribuyan, a través de la generación de empleos, a elevar el nivel económico de la localidad; a particulares para la construcción de viviendas de interés social; y, en general, para promover el bienestar colectivo;
+I. Enajenación a título oneroso; para adquirir o permutar otros inmuebles que se requieran para la prestación de los servicios a cargo de las dependencias de la Administración Pública Municipal; para el pago de indemnizaciones o adeudos en los que el municipio tenga el carácter de deudor; para la instalación de empresas particulares que contribuyan, a través de la generación de empleos, a elevar el nivel económico de la localidad; a particulares para la construcción de viviendas de interés social; y, en general, para promover el bienestar colectivo;
 
-Enajenación a título gratuito, a favor de los Gobiernos Federal, de los Estados o de los Municipios, para la prestación de servicios públicos, de personas físicas o morales de carácter privado, que realicen actividades de interés social y no persigan fines de lucro; y
+II. Enajenación a título gratuito, a favor de los Gobiernos Federal, de los Estados o de los Municipios, para la prestación de servicios públicos, de personas físicas o morales de carácter privado, que realicen actividades de interés social y no persigan fines de lucro; y
 
-Arrendamiento o comodato, según convengan al interés público, a favor de personas físicas o morales, públicas o privadas, de conformidad con la legislación aplicable.
+III. Arrendamiento o comodato, según convengan al interés público, a favor de personas físicas o morales, públicas o privadas, de conformidad con la legislación aplicable.
 
 ###### Artículo 465.
 
@@ -4722,17 +4722,17 @@ No podrán enajenarse los bienes de dominio privado a título gratuito u oneroso
 
 Serán requisitos para la enajenación a particulares con fines habitacionales, los siguientes:
 
-Presentar ante el Ayuntamiento solicitud escrita en la que, bajo protesta de decir verdad, se proporcionen los datos requeridos por el mismo;
+I. Presentar ante el Ayuntamiento solicitud escrita en la que, bajo protesta de decir verdad, se proporcionen los datos requeridos por el mismo;
 
-Tener modo honesto de vivir, ser mayor de edad y preferentemente jefe de familia;
+II. Tener modo honesto de vivir, ser mayor de edad y preferentemente jefe de familia;
 
-Ser vecino del lugar de la ubicación del inmueble por lo menos desde un año antes de la solicitud;
+III. Ser vecino del lugar de la ubicación del inmueble por lo menos desde un año antes de la solicitud;
 
-Acreditar, mediante constancia del Registro Público de la Propiedad, no ser propietario de bienes inmuebles;
+IV. Acreditar, mediante constancia del Registro Público de la Propiedad, no ser propietario de bienes inmuebles;
 
-Acreditar, mediante constancia expedida por fedatario público, si se encuentra en posesión del predio cuya compra pretende, o ha construido en el mismo; y
+V. Acreditar, mediante constancia expedida por fedatario público, si se encuentra en posesión del predio cuya compra pretende, o ha construido en el mismo; y
 
-Acompañar el plano del predio con la indicación de sus linderos, superficie y ubicación, si está en el supuesto de la fracción anterior.
+VI. Acompañar el plano del predio con la indicación de sus linderos, superficie y ubicación, si está en el supuesto de la fracción anterior.
 
 ###### Artículo 474.
 
@@ -4758,23 +4758,23 @@ La escrituración se efectuará ante el Notario Público que elija el adquirente
 
 Serán limitaciones para la enajenación a particulares, las siguientes:
 
-No podrán adquirir en propiedad por si ni por interpósita persona más de un inmueble;
+I. No podrán adquirir en propiedad por si ni por interpósita persona más de un inmueble;
 
-La extensión superficial no excederá de doscientos metros cuadrados, salvo las situaciones que el Ayuntamiento, el Congreso del Estado o la Diputación Permanente en su caso, consideren excepcionales;
+II. La extensión superficial no excederá de doscientos metros cuadrados, salvo las situaciones que el Ayuntamiento, el Congreso del Estado o la Diputación Permanente en su caso, consideren excepcionales;
 
-En caso de que el precio se pague a plazos, estos no excederán de tres años, constituyéndose en garantía real el propio bien inmueble; y
+III. En caso de que el precio se pague a plazos, estos no excederán de tres años, constituyéndose en garantía real el propio bien inmueble; y
 
-En ningún caso podrán enajenarse a particulares, áreas de equipamiento urbano de las unidades habitacionales.
+IV. En ningún caso podrán enajenarse a particulares, áreas de equipamiento urbano de las unidades habitacionales.
 
 ###### Artículo 478.
 
 La enajenación a particulares se sujetará a las condiciones siguientes:
 
-Obligarse a construir y habitar su vivienda, en un plazo de dos años a partir de la fecha de notificada la autorización de enajenación por el Congreso;
+I. Obligarse a construir y habitar su vivienda, en un plazo de dos años a partir de la fecha de notificada la autorización de enajenación por el Congreso;
 
-No gravar, ni arrendar o dar en uso, aprovechamiento o en usufructo el bien inmueble adquirido dentro de los dos años siguientes a la fecha de escrituración; se exceptúa de esta disposición el gravamen que se constituya para edificar su casa habitación, siempre que medie autorización expresa del Ayuntamiento; y
+II. No gravar, ni arrendar o dar en uso, aprovechamiento o en usufructo el bien inmueble adquirido dentro de los dos años siguientes a la fecha de escrituración; se exceptúa de esta disposición el gravamen que se constituya para edificar su casa habitación, siempre que medie autorización expresa del Ayuntamiento; y
 
-Si en el término de dos años, el adquirente no concluye el proceso de escrituración una vez obtenido el acuerdo para su enajenación, se procederá a la rescisión administrativa del mismo.
+III. Si en el término de dos años, el adquirente no concluye el proceso de escrituración una vez obtenido el acuerdo para su enajenación, se procederá a la rescisión administrativa del mismo.
 
 ###### Artículo 479.
 
@@ -4800,15 +4800,15 @@ El Ayuntamiento, para preservar el interés general, podrá adjudicarse los terr
 
 El Ayuntamiento, para efectuar la adjudicación de los terrenos baldíos, se sujetará al procedimiento siguiente:
 
-Informes de la oficina de catastro municipal de la existencia de un terreno baldío, y del Registro Público de la Propiedad y de Comercio, de la demarcación registral correspondiente, que hagan constar que el bien o bienes baldíos no se encuentran inscritos a favor de persona alguna;
+I. Informes de la oficina de catastro municipal de la existencia de un terreno baldío, y del Registro Público de la Propiedad y de Comercio, de la demarcación registral correspondiente, que hagan constar que el bien o bienes baldíos no se encuentran inscritos a favor de persona alguna;
 
-Recibidos los informes a que se refiere la fracción anterior, en sesión del Cabildo, se tomará el acuerdo para proceder a la adjudicación y se ordenará publicar dicho acuerdo, por una sola vez, en la tabla de avisos del palacio municipal, que contendrá la ubicación, superficie, medidas y colindancias; concediéndose el término de treinta días naturales, contados a partir del día siguiente a su publicación, para que comparezcan los interesados a deducir sus derechos en caso de que se consideren afectados;
+II. Recibidos los informes a que se refiere la fracción anterior, en sesión del Cabildo, se tomará el acuerdo para proceder a la adjudicación y se ordenará publicar dicho acuerdo, por una sola vez, en la tabla de avisos del palacio municipal, que contendrá la ubicación, superficie, medidas y colindancias; concediéndose el término de treinta días naturales, contados a partir del día siguiente a su publicación, para que comparezcan los interesados a deducir sus derechos en caso de que se consideren afectados;
 
-Dicho acuerdo será notificado de manera personal a los colindantes;
+III. Dicho acuerdo será notificado de manera personal a los colindantes;
 
-Transcurrido el término señalado en la fracción II, y no existiendo oposición legítima de terceros, el Ayuntamiento emitirá el acuerdo declarando que el bien sujeto al procedimiento pasa a ser propiedad del Municipio; y
+IV. Transcurrido el término señalado en la fracción II, y no existiendo oposición legítima de terceros, el Ayuntamiento emitirá el acuerdo declarando que el bien sujeto al procedimiento pasa a ser propiedad del Municipio; y
 
-El acuerdo declarativo será publicado por única vez en la tabla de avisos del Palacio Municipal y en la Gaceta Oficial del Estado, remitiéndose copia certificada del acuerdo de adquisición al Registro Público de la Propiedad y del Comercio que corresponda, para que se inscriba por primera vez como título de propiedad a favor del Municipio.
+V. El acuerdo declarativo será publicado por única vez en la tabla de avisos del Palacio Municipal y en la Gaceta Oficial del Estado, remitiéndose copia certificada del acuerdo de adquisición al Registro Público de la Propiedad y del Comercio que corresponda, para que se inscriba por primera vez como título de propiedad a favor del Municipio.
 
 ### Título TERCERO · Título TERCERO
 
@@ -4818,29 +4818,29 @@ El acuerdo declarativo será publicado por única vez en la tabla de avisos del 
 
 Son causas de rescisión administrativa:
 
-La falsedad de los datos proporcionados por el adquirente en su solicitud;
+I. La falsedad de los datos proporcionados por el adquirente en su solicitud;
 
-El incumplimiento de las disposiciones de este Libro o de alguna de las cláusulas del contrato; o
+II. El incumplimiento de las disposiciones de este Libro o de alguna de las cláusulas del contrato; o
 
-Mantener el lote baldío por más de dos años, contándose este término a partir de la fecha de notificada la autorización por el Congreso.
+III. Mantener el lote baldío por más de dos años, contándose este término a partir de la fecha de notificada la autorización por el Congreso.
 
 ###### Artículo 481.
 
 Cuando el Ayuntamiento tenga conocimiento de alguna causa de rescisión administrativa de un contrato, a solicitud de parte o de oficio, sin mayor trámite el Síndico del Ayuntamiento procederá de la forma siguiente:
 
-Integrará un expediente con el nombre del beneficiario del inmueble, anotando el domicilio particular donde pueda ser notificado, la ubicación del lote, superficie y estado en que se encuentra, señalando la causal de que se trate, agregando copia certificada del contrato de compraventa, expedida por el Registro Público de la Propiedad;
+I. Integrará un expediente con el nombre del beneficiario del inmueble, anotando el domicilio particular donde pueda ser notificado, la ubicación del lote, superficie y estado en que se encuentra, señalando la causal de que se trate, agregando copia certificada del contrato de compraventa, expedida por el Registro Público de la Propiedad;
 
-Integrado el expediente, dictará acuerdo de inicio del procedimiento administrativo de rescisión;
+II. Integrado el expediente, dictará acuerdo de inicio del procedimiento administrativo de rescisión;
 
-El acuerdo recaído se notificará al propietario en su domicilio mediante instructivo de notificación o por edicto si se desconociere, publicándolo en la Gaceta Oficial del Estado y en el periódico de mayor circulación en el lugar de ubicación del lote motivo del contrato, para que surta efectos de notificación personal;
+III. El acuerdo recaído se notificará al propietario en su domicilio mediante instructivo de notificación o por edicto si se desconociere, publicándolo en la Gaceta Oficial del Estado y en el periódico de mayor circulación en el lugar de ubicación del lote motivo del contrato, para que surta efectos de notificación personal;
 
-El propietario del inmueble dispondrá del término de nueve días hábiles, contado a partir del en que surta efectos la notificación, para que por escrito manifieste lo que a su derecho convenga y para ofrecer pruebas, señalando domicilio para recibir notificaciones; de no hacerlo, las subsecuentes se harán en la tabla de avisos del Ayuntamiento;
+IV. El propietario del inmueble dispondrá del término de nueve días hábiles, contado a partir del en que surta efectos la notificación, para que por escrito manifieste lo que a su derecho convenga y para ofrecer pruebas, señalando domicilio para recibir notificaciones; de no hacerlo, las subsecuentes se harán en la tabla de avisos del Ayuntamiento;
 
-Hechas las manifestaciones y ofrecidas las pruebas, dentro de los tres días hábiles siguientes se señalará día y hora para su recepción. Las pruebas que sean admitidas serán recibidas y desahogadas en la misma audiencia, comparezca o no el oferente;
+V. Hechas las manifestaciones y ofrecidas las pruebas, dentro de los tres días hábiles siguientes se señalará día y hora para su recepción. Las pruebas que sean admitidas serán recibidas y desahogadas en la misma audiencia, comparezca o no el oferente;
 
-Si transcurrido el término a que se refiere la fracción IV de este artículo, el propietario no hiciere manifestación alguna, se practicará certificación de dicha circunstancia, turnándose el expediente al Cabildo, para resolver dentro de los tres días hábiles siguientes; y
+VI. Si transcurrido el término a que se refiere la fracción IV de este artículo, el propietario no hiciere manifestación alguna, se practicará certificación de dicha circunstancia, turnándose el expediente al Cabildo, para resolver dentro de los tres días hábiles siguientes; y
 
-Celebrada la audiencia, dentro de los tres días hábiles siguientes, el Cabildo dictará resolución conforme a derecho. Esta se notificará al interesado como se prevé en la fracción III de este artículo.
+VII. Celebrada la audiencia, dentro de los tres días hábiles siguientes, el Cabildo dictará resolución conforme a derecho. Esta se notificará al interesado como se prevé en la fracción III de este artículo.
 
 ###### Artículo 482.
 

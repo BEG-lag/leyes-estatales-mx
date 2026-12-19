@@ -213,21 +213,21 @@ Son objeto del Impuesto sobre Actividades Mercantiles e Industriales, los ingres
 
 *REFORMADA, P.O. 2 DE ABRIL DE 2004*
 
-Enajenación, promesa de venta y opción de venta de bienes muebles.
+I. Enajenación, promesa de venta y opción de venta de bienes muebles.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1981*
 
-Arrendamiento de bienes muebles.
+II. Arrendamiento de bienes muebles.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1981*
 
-Prestación de servicios.
+III. Prestación de servicios.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1981*
 
-Comisiones y mediaciones mercantiles.
+IV. Comisiones y mediaciones mercantiles.
 
-(DEROGADA, P.O. 2 DE ABRIL DE 2004)
+V. (DEROGADA, P.O. 2 DE ABRIL DE 2004)
 
 *REFORMADO, P.O. 10 DE MAYO DE 1992*
 
@@ -243,21 +243,21 @@ Es ingreso para los efectos de este Impuesto, toda percepción en efectivo, en b
 
 El impuesto se causa sobre el ingreso total de las operaciones señaladas en el Artículo 42, en el momento en que se realicen aún cuando sean a plazos, a crédito o con reserva de dominio, de acuerdo con lo siguiente:
 
-El pago inicial o anticipos se considerarán para los efectos del impuesto, como ingreso percibido, aún cuando se cubran con documentos o mediante crédito en libros.
+I. El pago inicial o anticipos se considerarán para los efectos del impuesto, como ingreso percibido, aún cuando se cubran con documentos o mediante crédito en libros.
 
-Cuando la actividad del causante consista en la venta de inmuebles y realice operaciones en abonos, difiriéndose el pago del precio en un plazo de 5 años o mayor, declarará sus ingresos tomando en cuenta los abonos recibidos, incluyendo además del capital amortizado, los intereses devengados y cobrados.
+II. Cuando la actividad del causante consista en la venta de inmuebles y realice operaciones en abonos, difiriéndose el pago del precio en un plazo de 5 años o mayor, declarará sus ingresos tomando en cuenta los abonos recibidos, incluyendo además del capital amortizado, los intereses devengados y cobrados.
 
-Son ingresos gravables:
+III. Son ingresos gravables:
 
-\- El sobreprecio, los intereses o cualquier otra prestación que aumente el ingreso gravado.
+a). - El sobreprecio, los intereses o cualquier otra prestación que aumente el ingreso gravado.
 
-\- El ingreso determinado por la autoridad fiscal, en uso de sus facultades.
+b). - El ingreso determinado por la autoridad fiscal, en uso de sus facultades.
 
-\- (DEROGADO, P.O. 31 DE DICIEMBRE DE 1988)
+c). - (DEROGADO, P.O. 31 DE DICIEMBRE DE 1988)
 
-\- (DEROGADO, P.O. 31 DE DICIEMBRE DE 1988)
+d). - (DEROGADO, P.O. 31 DE DICIEMBRE DE 1988)
 
-\- Los ingresos estimados provenientes de compras o adquisiciones no declaradas.
+e). - Los ingresos estimados provenientes de compras o adquisiciones no declaradas.
 
 ###### Artículo 45.
 
@@ -281,11 +281,11 @@ Quedan comprendidos en este precepto entre otras, las actividades que desarrolla
 
 El ingreso de los comisionistas estará formado por la cantidad que perciban por concepto de remuneración por la comisión desempeñada, siempre que se satisfagan los requisitos siguientes:
 
-Que exista contrato o comprobación escrita en el que se estipule la comisión, ya sea una cantidad fija o en un porcentaje sobre el precio de la operación.
+I. Que exista contrato o comprobación escrita en el que se estipule la comisión, ya sea una cantidad fija o en un porcentaje sobre el precio de la operación.
 
-Que el comisionista se encuentre registrado como tal en la Recaudación de Rentas correspondiente.
+II. Que el comisionista se encuentre registrado como tal en la Recaudación de Rentas correspondiente.
 
-Que el comisionista ponga a disposición de las autoridades fiscales, cuando éstas lo soliciten, los comprobantes de las cuentas rendidas a su comitente, y de las comisiones percibidas.
+III. Que el comisionista ponga a disposición de las autoridades fiscales, cuando éstas lo soliciten, los comprobantes de las cuentas rendidas a su comitente, y de las comisiones percibidas.
 
 De no satisfacer los requisitos anteriores, se estimará que el comisionista ha operado en su nombre y por cuenta propia y el Impuesto se causará sobre el ingreso total de la operación.
 
@@ -303,23 +303,23 @@ Para los efectos de este Impuesto, se considera percibido el ingreso en el lugar
 
 Se considera que el ingreso se ha percibido en el Territorio del Estado:
 
-Cuando se obtengan ingresos, objeto de este Impuesto, de bienes que en el momento de efectuarse la operación se encuentren dentro del Territorio del Estado, cualquiera que sea el domicilio de las partes y el destino de la mercancía.
+I. Cuando se obtengan ingresos, objeto de este Impuesto, de bienes que en el momento de efectuarse la operación se encuentren dentro del Territorio del Estado, cualquiera que sea el domicilio de las partes y el destino de la mercancía.
 
-Cuando se obtengan ingresos, objeto de este Impuesto, de bienes que en el momento de efectuarse la operación se encuentren dentro del Territorio del Estado, aún cuando el domicilio de alguna de las partes se encuentre fuera del mismo.
+II. Cuando se obtengan ingresos, objeto de este Impuesto, de bienes que en el momento de efectuarse la operación se encuentren dentro del Territorio del Estado, aún cuando el domicilio de alguna de las partes se encuentre fuera del mismo.
 
-Cuando el ingreso se obtenga como resultado de operaciones mencionadas en el Artículo 42 fracción I de esta Ley y celebradas con la intervención directa o indirecta de sucursales, agencias, dependencias o comisionistas, establecidos en el Estado de Baja California, de negocios cuya matriz o sucursal proveedora esté radicada fuera del Estado. En este caso, se considera gravable el monto total de los ingresos resultantes de todas las operaciones en que haya intervenido la sucursal, agencia, dependencia o comisionista, aún cuando las mercancías se encuentren fuera del Estado y se remitan directamente al comprador.
+III. Cuando el ingreso se obtenga como resultado de operaciones mencionadas en el Artículo 42 fracción I de esta Ley y celebradas con la intervención directa o indirecta de sucursales, agencias, dependencias o comisionistas, establecidos en el Estado de Baja California, de negocios cuya matriz o sucursal proveedora esté radicada fuera del Estado. En este caso, se considera gravable el monto total de los ingresos resultantes de todas las operaciones en que haya intervenido la sucursal, agencia, dependencia o comisionista, aún cuando las mercancías se encuentren fuera del Estado y se remitan directamente al comprador.
 
-Cuando el ingreso se obtenga por servicios prestados, comisiones devengadas o intereses causados en el Estado, cualquiera que sea el domicilio de la persona que preste el servicio o el de aquella que lo reciba.
+IV. Cuando el ingreso se obtenga por servicios prestados, comisiones devengadas o intereses causados en el Estado, cualquiera que sea el domicilio de la persona que preste el servicio o el de aquella que lo reciba.
 
 ###### Artículo 52.
 
 Los contribuyentes que tengan sucursales, despachos, bodegas, o dependencias que operen en lugares distintos al de la ubicación de la casa matriz, están obligados a efectuar el pago en la oficina Recaudadora de su jurisdicción conforme a las reglas siguientes:
 
-La matriz declarará y pagará el Impuesto exclusivamente respecto de los ingresos que perciba directamente, es decir, sin mediación de ninguna de sus sucursales, despachos, bodegas o dependencias obligadas a pagar el gravamen.
+I. La matriz declarará y pagará el Impuesto exclusivamente respecto de los ingresos que perciba directamente, es decir, sin mediación de ninguna de sus sucursales, despachos, bodegas o dependencias obligadas a pagar el gravamen.
 
-Las sucursales, despachos, bodegas o dependencias que perciban ingresos, cubrirán el Impuesto que se cause sobre esos ingresos, en la oficina en que estén empadronados.
+II. Las sucursales, despachos, bodegas o dependencias que perciban ingresos, cubrirán el Impuesto que se cause sobre esos ingresos, en la oficina en que estén empadronados.
 
-Los almacenes o bodegas que no perciban ingresos, presentarán por una sola vez una declaración manifestando que no obtienen ingresos gravables, al momento de su registro en la Oficina Recaudadora correspondiente.
+III. Los almacenes o bodegas que no perciban ingresos, presentarán por una sola vez una declaración manifestando que no obtienen ingresos gravables, al momento de su registro en la Oficina Recaudadora correspondiente.
 
 ###### Artículo 53.
 
@@ -345,31 +345,31 @@ Para los efectos del pago de este impuesto, regirán las tasas que señala la Le
 
 Están exentos del pago del Impuesto Sobre Actividades Mercantiles e Industriales:
 
-Los ingresos obtenidos por las Sociedades Cooperativas de Consumo, únicamente con motivo de las ventas hechas a sus socios.
+I. Los ingresos obtenidos por las Sociedades Cooperativas de Consumo, únicamente con motivo de las ventas hechas a sus socios.
 
-Los ingresos obtenidos por establecimientos penitenciarios, de beneficencia y los de enseñanza pública o privada, reconocidos por la autoridad competente.
+II. Los ingresos obtenidos por establecimientos penitenciarios, de beneficencia y los de enseñanza pública o privada, reconocidos por la autoridad competente.
 
-Los ingresos que procedan de la prestación de servicios profesionales. No favorece esta exención a las empresas formadas por socios profesionistas que se encuentren organizados en forma mercantil.
+III. Los ingresos que procedan de la prestación de servicios profesionales. No favorece esta exención a las empresas formadas por socios profesionistas que se encuentren organizados en forma mercantil.
 
 *REFORMADA P.O. 10 DE FEBRERO DE 1977*
 
-Los ingresos por ventas de productos alimenticios para el género humano, excepto los que se obtengan en restaurantes y demás establecimientos donde se sirvan comidas.
+IV. Los ingresos por ventas de productos alimenticios para el género humano, excepto los que se obtengan en restaurantes y demás establecimientos donde se sirvan comidas.
 
 *ADICIONADA [N. DE E. REFORMADA], P.O. 30 DE JUNIO DE 1973*
 
-Los ingresos que procedan de la venta de bienes que representen inversiones en activo fijo, salvo cuando esos bienes pertenezcan al género de artículos propios del giro; de aportaciones de capital, de la enajenación de partes sociales en las sociedades de personas y de la distribución entre los socios del haber social en los casos de disolución de sociedades.
+V. Los ingresos que procedan de la venta de bienes que representen inversiones en activo fijo, salvo cuando esos bienes pertenezcan al género de artículos propios del giro; de aportaciones de capital, de la enajenación de partes sociales en las sociedades de personas y de la distribución entre los socios del haber social en los casos de disolución de sociedades.
 
-Los ingresos provenientes de las operaciones de segunda o ulteriores manos de varilla corrugada.
+VI. Los ingresos provenientes de las operaciones de segunda o ulteriores manos de varilla corrugada.
 
-Los ingresos que obtengan por venta de cemento, los productores y distribuidores de cemento debidamente establecidos y registrados en el Estado.
+VII. Los ingresos que obtengan por venta de cemento, los productores y distribuidores de cemento debidamente establecidos y registrados en el Estado.
 
 *REFORMADA P.O. 10 DE FEBRERO DE 1977*
 
-Enajenación de títulos de crédito.
+VIII. Enajenación de títulos de crédito.
 
 *ADICIONADA, P.O. 31 DE MAYO DE 1977*
 
-Las percepciones obtenidas por las Editoras, exclusivamente en lo concerniente a la producción, distribución y venta de periódicos.
+IX. Las percepciones obtenidas por las Editoras, exclusivamente en lo concerniente a la producción, distribución y venta de periódicos.
 
 ###### Artículo 57.
 
@@ -383,13 +383,13 @@ Los causantes que gocen de exención total o parcial del Impuesto Sobre Activida
 
 Para los efectos de este Capítulo, no se consideran ingresos gravables, en los términos de la Fracción I del Artículo 42:
 
-Los reembolsos de pagos hechos a terceros por concepto de gastos por seguros, acarreos, fletes, empaques, envolturas, envases exteriores, impuestos, derechos y otros semejantes que haga el vendedor con motivo del envío de las mercancías, siempre que éstos se carguen al comprador, sin que se altere su monto y siempre que los importes se expresen específicamente en las facturas o notas de ventas que se expidan. No se aplicará lo dispuesto en esta Fracción cuando el precio se pacte libre de gastos para el comprador.
+I. Los reembolsos de pagos hechos a terceros por concepto de gastos por seguros, acarreos, fletes, empaques, envolturas, envases exteriores, impuestos, derechos y otros semejantes que haga el vendedor con motivo del envío de las mercancías, siempre que éstos se carguen al comprador, sin que se altere su monto y siempre que los importes se expresen específicamente en las facturas o notas de ventas que se expidan. No se aplicará lo dispuesto en esta Fracción cuando el precio se pacte libre de gastos para el comprador.
 
 Se considerarán ingresos gravables los derivados de la enajenación de empaques, envolturas y envases que sean necesarios para la venta de mercancías al detalle.
 
-Los descuentos y bonificaciones hechos por el vendedor al comprador, y
+II. Los descuentos y bonificaciones hechos por el vendedor al comprador, y
 
-Los que se reintegren con motivo de la devolución de mercancías, en los casos en que las enajenaciones se rescindan total o parcialmente.
+III. Los que se reintegren con motivo de la devolución de mercancías, en los casos en que las enajenaciones se rescindan total o parcialmente.
 
 ###### Artículo 60.
 
@@ -425,15 +425,15 @@ Los causantes presentarán sus solicitudes de empadronamiento dentro de los diez
 
 Los causantes de este Impuesto deberán manifestar por escrito a la Recaudación de Rentas correspondiente dentro de los diez días posteriores al en que ocurran los siguientes hechos:
 
-Cambio de nombre o razón social.
+I. Cambio de nombre o razón social.
 
-Modificación del Capital.
+II. Modificación del Capital.
 
-Cambio de domicilio.
+III. Cambio de domicilio.
 
-Cambio de giros de la negociación o establecimiento.
+IV. Cambio de giros de la negociación o establecimiento.
 
-Clausura.
+V. Clausura.
 
 En caso de traspaso, la manifestación deberá hacerse con diez días de anticipación. No podrá efectuarse éste sin que previamente se compruebe que el establecimiento o negociación está al corriente en el pago de sus obligaciones fiscales.
 
@@ -457,11 +457,11 @@ Las declaraciones deberán hacerse en las formas aprobadas por la Secretaría de
 
 Las declaraciones deberán ser firmadas:
 
-Por el propietario o su apoderado y por el Contador si lo hubiere, cuando se trate de negociaciones propiedad de personas físicas.
+I. Por el propietario o su apoderado y por el Contador si lo hubiere, cuando se trate de negociaciones propiedad de personas físicas.
 
-Por el contador de la empresa y por el gerente, o por el director o administrador, y a falta de éstos, por el funcionario de la empresa autorizado por el Consejo de Administración, o si no existe Consejo por el Administrador Unico, cuando se trate de sociedades, y
+II. Por el contador de la empresa y por el gerente, o por el director o administrador, y a falta de éstos, por el funcionario de la empresa autorizado por el Consejo de Administración, o si no existe Consejo por el Administrador Unico, cuando se trate de sociedades, y
 
-Por el gerente o encargado de la sucursal y por el contador si lo hubiere, cuando se trate de sucursales ubicadas en jurisdicción fiscal distinta a la de la matriz. Si la sucursal se encuentra en la misma jurisdicción fiscal de la matriz, las declaraciones serán firmadas, en su caso, por las personas a que se refieren las dos Fracciones anteriores.
+III. Por el gerente o encargado de la sucursal y por el contador si lo hubiere, cuando se trate de sucursales ubicadas en jurisdicción fiscal distinta a la de la matriz. Si la sucursal se encuentra en la misma jurisdicción fiscal de la matriz, las declaraciones serán firmadas, en su caso, por las personas a que se refieren las dos Fracciones anteriores.
 
 ###### Artículo 71.
 
@@ -475,53 +475,53 @@ Los causantes del Impuesto sobre Actividades Mercantiles e Industriales en el Es
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 10 DE FEBRERO DE 1977*
 
-Expedir diariamente facturas, notas de venta o cintas de máquina registradora que comprueben la totalidad de sus ingresos provenientes de sus operaciones. El documento fuente de contabilización deberá llenar los siguientes requisitos:
+I. Expedir diariamente facturas, notas de venta o cintas de máquina registradora que comprueben la totalidad de sus ingresos provenientes de sus operaciones. El documento fuente de contabilización deberá llenar los siguientes requisitos:
 
 *REFORMADO, P.O. 31 DE ENERO DE 1976*
 
-\- Nombre y razón social del causante.
+a). - Nombre y razón social del causante.
 
 *REFORMADO, P.O. 31 DE ENERO DE 1976*
 
-\- Domicilio y fecha.
+b). - Domicilio y fecha.
 
 *REFORMADO, P.O. 31 DE ENERO DE 1976*
 
-\- Número de cuenta estatal.
+c). - Número de cuenta estatal.
 
 *REFORMADO, P.O. 31 DE ENERO DE 1976*
 
-\- Registro Federal de Causantes.
+d). - Registro Federal de Causantes.
 
 *REFORMADO, P.O. 31 DE ENERO DE 1976*
 
-\- Número progresivo prenumerado.
+e). - Número progresivo prenumerado.
 
 *ADICIONADO, P.O. 10 DE FEBRERO DE 1977*
 
-\- Valor de la operación especificado en Moneda Nacional.
+f). - Valor de la operación especificado en Moneda Nacional.
 
 *REFORMADA, P.O. 31 DE ENERO DE 1976*
 
-Cuando se utilice únicamente máquina registradora y que expida comprobante al cliente, éste deberá llenar los mismos requisitos anteriores.
+II. Cuando se utilice únicamente máquina registradora y que expida comprobante al cliente, éste deberá llenar los mismos requisitos anteriores.
 
 *REFORMADA, P.O. 31 DE ENERO DE 1976*
 
-Cuando no se utilice máquina registradora, o ésta no expida comprobante al cliente y el monto de la operación sea superior a \$50.00 la expedición de facturas o notas de venta con los requisitos mencionados en la Fracción I será obligatoria.
+III. Cuando no se utilice máquina registradora, o ésta no expida comprobante al cliente y el monto de la operación sea superior a \$50.00 la expedición de facturas o notas de venta con los requisitos mencionados en la Fracción I será obligatoria.
 
 Por las operaciones de \$50.00 que no hayan sido facturadas deberá formularse una nota de venta o factura global al final de cada día.
 
 *REFORMADA, P.O. 31 DE ENERO DE 1976*
 
-Las facturas o notas de venta deberán expedirse cuando menos por duplicado y deberán conservarse las copias en orden numérico sin interrupción.
+IV. Las facturas o notas de venta deberán expedirse cuando menos por duplicado y deberán conservarse las copias en orden numérico sin interrupción.
 
 *REFORMADA, P.O. 31 DE ENERO DE 1976*
 
-Podrán usarse una o varias series de facturas, las cuales deberán identificarse por medio de letras y prenumerarse progresivamente. Si no se usa la totalidad, o alguna se cancela, se incluirán los originales con la anotación '"NO SE USARAN" o "CANCELADAS" en su caso.
+V. Podrán usarse una o varias series de facturas, las cuales deberán identificarse por medio de letras y prenumerarse progresivamente. Si no se usa la totalidad, o alguna se cancela, se incluirán los originales con la anotación '"NO SE USARAN" o "CANCELADAS" en su caso.
 
 *REFORMADA, P.O. 31 DE ENERO DE 1976*
 
-Las sucursales o dependencias de empresas del interior del país que realicen operaciones en el Estado de Baja California, deberán cumplir con los requisitos mencionados anteriormente y conservar en el domicilio de la sucursal o dependencia, las copias de las facturas o notas de venta expedidas, las cuales deberán contener folio progresivo independiente del que se lleve en la matriz u otros establecimientos de la misma negociación.
+VI. Las sucursales o dependencias de empresas del interior del país que realicen operaciones en el Estado de Baja California, deberán cumplir con los requisitos mencionados anteriormente y conservar en el domicilio de la sucursal o dependencia, las copias de las facturas o notas de venta expedidas, las cuales deberán contener folio progresivo independiente del que se lleve en la matriz u otros establecimientos de la misma negociación.
 
 *REFORMADO, P.O. 31 DE ENERO DE 1976*
 
@@ -541,41 +541,41 @@ En los casos en que no se recabe la documentación de referencia, el comprador d
 
 Los causantes a que se refiere la Fracción Segunda del Artículo 44, tendrán además de las obligaciones señaladas en otros preceptos de esta Ley, las siguientes:
 
-Presentar para su autorización, ante la Recaudación de Rentas del Estado, los contratos debidamente prenumerados.
+I. Presentar para su autorización, ante la Recaudación de Rentas del Estado, los contratos debidamente prenumerados.
 
-Conservar copia de los contratos, facturas y recibos de cobranzas que originan las ventas.
+II. Conservar copia de los contratos, facturas y recibos de cobranzas que originan las ventas.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 10 DE FEBRERO DE 1977*
 
-Llevar un registro por cada operación, que consigne como mínimo los siguientes datos:
+III. Llevar un registro por cada operación, que consigne como mínimo los siguientes datos:
 
-\- Nombre del comprador.
+a). - Nombre del comprador.
 
-\- Domicilio.
+b). - Domicilio.
 
-\- Número de contrato.
+c). - Número de contrato.
 
-\- Manzana y lote.
+d). - Manzana y lote.
 
 *REFORMADO, P.O. 10 DE FEBRERO DE 1977*
 
-\- Monto de la operación e importe de las mensualidades en moneda nacional. En caso de operaciones pactadas en moneda extranjera, se deberá consignar además la utilidad o pérdida en cambios obtenidos al recibir cada abono.
+e). - Monto de la operación e importe de las mensualidades en moneda nacional. En caso de operaciones pactadas en moneda extranjera, se deberá consignar además la utilidad o pérdida en cambios obtenidos al recibir cada abono.
 
-\- Fecha y número del recibo de abono.
+f). - Fecha y número del recibo de abono.
 
-\- Saldo por amortizar, incluyendo capital e intereses, determinado mensualmente.
+g). - Saldo por amortizar, incluyendo capital e intereses, determinado mensualmente.
 
 ###### Artículo 74.
 
 Los causantes que obtengan ingresos exentos y gravados, deberán llevar en su contabilidad registro por separado de los ingresos sujetos a cada tipo de tratamiento fiscal y en sus declaraciones mensuales:
 
-Manifestarán el total de sus ingresos.
+I. Manifestarán el total de sus ingresos.
 
-Deducirán del total de sus ingresos:
+II. Deducirán del total de sus ingresos:
 
-\- Los descuentos, devoluciones y bonificaciones, y
+a). - Los descuentos, devoluciones y bonificaciones, y
 
-\- Los ingresos exentos.
+b). - Los ingresos exentos.
 
 ###### Artículo 75.
 
@@ -591,11 +591,11 @@ Las actividades mercantiles e industriales que requieran licencia o permiso del 
 
 Son retenedores y solidariamente responsables del pago del Impuesto:
 
-Las personas físicas, morales o unidades económicas sobre las remuneraciones que cubran a sus comisionistas, agentes, consignatarios, representantes, corredores o distribuidores.
+I. Las personas físicas, morales o unidades económicas sobre las remuneraciones que cubran a sus comisionistas, agentes, consignatarios, representantes, corredores o distribuidores.
 
-Los comisionistas, agentes, consignatarios, representantes, corredores o distribuidores; del pago del Impuesto que causa el propietario de las mercancías a que se refiere el Artículo 45 de esta Ley, en el caso de que el enajenante tenga el domicilio fuera del Estado de Baja California.
+II. Los comisionistas, agentes, consignatarios, representantes, corredores o distribuidores; del pago del Impuesto que causa el propietario de las mercancías a que se refiere el Artículo 45 de esta Ley, en el caso de que el enajenante tenga el domicilio fuera del Estado de Baja California.
 
-Los usuarios de servicios técnicos, cuando los ingresos se perciban por causantes radicados fuera del Territorio del Estado y dichos ingresos provengan de operaciones realizadas o que surtan sus efectos dentro del mismo.
+III. Los usuarios de servicios técnicos, cuando los ingresos se perciban por causantes radicados fuera del Territorio del Estado y dichos ingresos provengan de operaciones realizadas o que surtan sus efectos dentro del mismo.
 
 Los retenedores enterarán el Impuesto mediante una declaración adicional, en la que manifestarán los datos correspondientes a la operación y al causante directo del Impuesto.
 
@@ -639,19 +639,19 @@ Son actividades mercantiles o industriales eventuales, aquellas que se realizan 
 
 Para el ejercicio eventual de actividades que generan ingresos gravados por este impuesto se requerirá:
 
-Dar aviso con 24 horas de anticipación a las autoridades fiscales correspondientes, indicando:
+I. Dar aviso con 24 horas de anticipación a las autoridades fiscales correspondientes, indicando:
 
-\- Nombre y domicilio del causante.
+a). - Nombre y domicilio del causante.
 
-\- Naturaleza de la operación.
+b). - Naturaleza de la operación.
 
-\- Monto probable de los ingresos que se deriven de ella.
+c). - Monto probable de los ingresos que se deriven de ella.
 
-Garantizar el interés fiscal.
+II. Garantizar el interés fiscal.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1974*
 
-Obtener licencia previa del Gobernador del Estado cuando se trate de bebidas con graduación alcohólica en envase abierto o cerrado, para consumo dentro del establecimiento.
+III. Obtener licencia previa del Gobernador del Estado cuando se trate de bebidas con graduación alcohólica en envase abierto o cerrado, para consumo dentro del establecimiento.
 
 ###### Artículo 87.
 
@@ -729,13 +729,13 @@ N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 11, SE SUSPENDE 
 
 Los causantes de este Impuesto deberán cubrir su importe de la siguiente manera:
 
-En la oficina Recaudadora de su jurisdicción antes de la salida del producto de su lugar de origen.
+I. En la oficina Recaudadora de su jurisdicción antes de la salida del producto de su lugar de origen.
 
-Ante la primera autoridad fiscal competente que requiera su pago.
+II. Ante la primera autoridad fiscal competente que requiera su pago.
 
 *REFORMADA, P.O. 10 DE MARZO DE 1974*
 
-Tratándose de producción avícola, deberá efectuarse el pago en forma mensual presentando su declaración en las formas autorizadas por la Secretaría de Finanzas.
+III. Tratándose de producción avícola, deberá efectuarse el pago en forma mensual presentando su declaración en las formas autorizadas por la Secretaría de Finanzas.
 
 ###### Artículo 101.
 
@@ -767,17 +767,17 @@ N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 11, SE SUSPENDE 
 
 Son obligaciones de los causantes:
 
-Empadronarse en la oficina Recaudadora correspondiente.
+I. Empadronarse en la oficina Recaudadora correspondiente.
 
 *REFORMADA, P.O. 31 DE ENERO DE 1976*
 
-Tratándose de producción avícola, efectuar el pago mensualmente dentro de los días del primero al veinte de cada mes presentando su declaración en las formas autorizadas por la Secretaría de Finanzas.
+II. Tratándose de producción avícola, efectuar el pago mensualmente dentro de los días del primero al veinte de cada mes presentando su declaración en las formas autorizadas por la Secretaría de Finanzas.
 
 *ADICIONADA, P.O. 31 DE ENERO DE 1976*
 
-Tratándose de producción ganadera presentar declaración mensual de movimiento de ganado y efectuar el pago del impuesto al momento de su sacrificio, del traslado de su dominio o de su transportación fuera del Estado.
+III. Tratándose de producción ganadera presentar declaración mensual de movimiento de ganado y efectuar el pago del impuesto al momento de su sacrificio, del traslado de su dominio o de su transportación fuera del Estado.
 
-Cumplir las que señale esta Ley y demás disposiciones fiscales relativas.
+IV. Cumplir las que señale esta Ley y demás disposiciones fiscales relativas.
 
 ###### Artículo 105.
 
@@ -787,11 +787,11 @@ N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 11, SE SUSPENDE 
 
 Las personas físicas o morales que adquieran, operen, manejen o refaccionen productos agropecuarios, o los reciban para su guarda, están obligados a:
 
-Cerciorarse al recibir el producto, de que se ha pagado el impuesto o a retenerlo y enterarlo en la oficina recaudadora de su jurisdicción.
+I. Cerciorarse al recibir el producto, de que se ha pagado el impuesto o a retenerlo y enterarlo en la oficina recaudadora de su jurisdicción.
 
 Tratándose de productos agrícolas de procedencia ejidal, que se produzcan en el Estado, deberá cerciorarse de que los productores sean ejidatarios.
 
-A presentar a la Recaudación de Rentas de su jurisdicción, dentro de los días comprendidos del primero al veinte de cada mes, una declaración de los productos adquiridos o recibidos durante el mes anterior, enterando el importe del impuesto retenido en las formas autorizadas por la Secretaría de Finanzas.
+II. A presentar a la Recaudación de Rentas de su jurisdicción, dentro de los días comprendidos del primero al veinte de cada mes, una declaración de los productos adquiridos o recibidos durante el mes anterior, enterando el importe del impuesto retenido en las formas autorizadas por la Secretaría de Finanzas.
 
 ###### Artículo 106.
 
@@ -827,13 +827,13 @@ N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 11, SE SUSPENDE 
 
 Los sujetos de este impuesto, deberán cubrir su importe en la forma siguiente:
 
-En la oficina Recaudadora correspondiente.
+I. En la oficina Recaudadora correspondiente.
 
-Ante la primera autoridad fiscal que requiera de pago.
+II. Ante la primera autoridad fiscal que requiera de pago.
 
 *ADICIONADA, P.O. 10 DE FEBRERO DE 1977*
 
-Mediante declaración mensual presentada los días comprendidos del 1o. al 10 de cada mes.
+III. Mediante declaración mensual presentada los días comprendidos del 1o. al 10 de cada mes.
 
 ###### Artículo 111.
 
@@ -865,19 +865,19 @@ N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 11, SE SUSPENDE 
 
 Son obligaciones de los causantes de este impuesto:
 
-Empadronarse en la oficina recaudadora correspondiente.
+I. Empadronarse en la oficina recaudadora correspondiente.
 
 *REFORMADA, P.O. 10 DE FEBRERO DE 1977) (F. DE E., P.O. 20 DE MARZO DE 1977*
 
-Obtener el permiso del Ejecutivo del Estado para operar con productos agropecuarios y presentarlo cuando sea requerido para ello.
+II. Obtener el permiso del Ejecutivo del Estado para operar con productos agropecuarios y presentarlo cuando sea requerido para ello.
 
-Pagar el impuesto conforme lo señale la Ley de Ingresos del Estado.
+III. Pagar el impuesto conforme lo señale la Ley de Ingresos del Estado.
 
 *REFORMADA, P.O. 10 DE FEBRERO DE 1977*
 
-Presentar una declaración mensual de movimiento de productos agropecuarios dentro de los días comprendidos del primero al veinte de cada mes.
+IV. Presentar una declaración mensual de movimiento de productos agropecuarios dentro de los días comprendidos del primero al veinte de cada mes.
 
-Cumplir las demás que señalen esta Ley y demás disposiciones fiscales relativas.
+V. Cumplir las demás que señalen esta Ley y demás disposiciones fiscales relativas.
 
 ###### Artículo 114-1.
 
@@ -1021,15 +1021,15 @@ Las personas que presten los servicios de hospedaje, serán responsables solidar
 
 *REFORMADA, P.O. 19 DE ENERO DE 2018*
 
-Estar inscritos en el Registro Estatal de Causantes, mediante la forma oficial correspondiente, y proporcionar la información relacionada con su identidad, su domicilio y aquella que le sea solicitada;
+I. Estar inscritos en el Registro Estatal de Causantes, mediante la forma oficial correspondiente, y proporcionar la información relacionada con su identidad, su domicilio y aquella que le sea solicitada;
 
 *REFORMADA, P.O. 19 DE ENERO DE 2018*
 
-Retener y enterar el impuesto, aún cuando no hubieren hecho la retención o no hayan recibido el pago de las contraprestaciones del servicio prestado.
+II. Retener y enterar el impuesto, aún cuando no hubieren hecho la retención o no hayan recibido el pago de las contraprestaciones del servicio prestado.
 
 *REFORMADA, P.O. 19 DE ENERO DE 2018*
 
-Llevar los controles contables necesarios que acrediten en forma fehaciente cada uno de los actos y operaciones objeto de este impuesto.
+III. Llevar los controles contables necesarios que acrediten en forma fehaciente cada uno de los actos y operaciones objeto de este impuesto.
 
 *REFORMADO, P.O. 19 DE ENERO DE 2018*
 
@@ -1133,13 +1133,13 @@ El impuesto se causa en el momento de la entrega material del bien o producto co
 
 Los contribuyentes de este impuesto tienen, además de las obligaciones señaladas en este capítulo y en las demás disposiciones fiscales, las siguientes:
 
-Llevar la contabilidad de conformidad con el Código Fiscal del Estado, y conforme a las Reglas de Carácter General que en su caso emita la Secretaría de Hacienda. Asimismo, se deberán identificar las operaciones por las que deba pagarse este impuesto.
+I. Llevar la contabilidad de conformidad con el Código Fiscal del Estado, y conforme a las Reglas de Carácter General que en su caso emita la Secretaría de Hacienda. Asimismo, se deberán identificar las operaciones por las que deba pagarse este impuesto.
 
-Presentar las declaraciones relativas al impuesto previsto en el presente capítulo. Si un contribuyente tuviera varios establecimientos en el Estado, presentará una declaración por cada establecimiento, o bien una concentrada por todo el Estado.
+II. Presentar las declaraciones relativas al impuesto previsto en el presente capítulo. Si un contribuyente tuviera varios establecimientos en el Estado, presentará una declaración por cada establecimiento, o bien una concentrada por todo el Estado.
 
-Proporcionar la información que en relación con este impuesto se les solicite en las declaraciones respectivas.
+III. Proporcionar la información que en relación con este impuesto se les solicite en las declaraciones respectivas.
 
-Registrar la obligación de pago del presente impuesto y los establecimientos en los que se realicen las actividades gravadas, ante la Recaudación de Rentas del Estado respectiva, dentro de los 15 días siguientes a que inicie operaciones o a que empiece a enajenar los bienes referidos en este capítulo.
+IV. Registrar la obligación de pago del presente impuesto y los establecimientos en los que se realicen las actividades gravadas, ante la Recaudación de Rentas del Estado respectiva, dentro de los 15 días siguientes a que inicie operaciones o a que empiece a enajenar los bienes referidos en este capítulo.
 
 ###### Artículo 136-6.
 
@@ -1269,15 +1269,15 @@ Son objeto del Impuesto sobre Compraventa y Operaciones Similares, los actos civ
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1979*
 
-Compra de vehículos automotores usados.
+I. Compra de vehículos automotores usados.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1979*
 
-Venta de bienes muebles usados.
+II. Venta de bienes muebles usados.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 31 DE DICIEMBRE DE 1988*
 
-Operaciones Similares.
+III. Operaciones Similares.
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 31 DE DICIEMBRE DE 1988*
 
@@ -1297,9 +1297,9 @@ Para los efectos de este impuesto la base gravable será:
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2023*
 
-Tratándose de vehículos automotores, los valores que señale al Tabulador Oficial de Valores mínimos que expida la Secretaría de Hacienda;
+I. Tratándose de vehículos automotores, los valores que señale al Tabulador Oficial de Valores mínimos que expida la Secretaría de Hacienda;
 
-En los demás casos, el valor de la operación.
+II. En los demás casos, el valor de la operación.
 
 *REFORMADO, P.O. 22 DE DICIEMBRE DE 2023*
 
@@ -1381,15 +1381,15 @@ N. DE E. ES DE OBSERVARSE QUE EL LEGISLADOR FUE OMISO AL SEÑALAR EL TEXTO DEL P
 
 *REFORMADA [N. DE E. ESTE PÁRRAFO], P.O. 22 DE DICIEMBRE DE 2023*
 
-Empadronarse en la Secretaría de Hacienda, por conducto de la Oficina Recaudadora correspondiente, dentro de los quince días siguientes a aquel en que celebre su primer contrato de arrendamiento, haciendo uso de las formas aprobadas.
+I. Empadronarse en la Secretaría de Hacienda, por conducto de la Oficina Recaudadora correspondiente, dentro de los quince días siguientes a aquel en que celebre su primer contrato de arrendamiento, haciendo uso de las formas aprobadas.
 
 Cuando... (Sic)
 
-... (Sic)
+II. ... (Sic)
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2023*
 
-Adoptar las medidas de control que para el correcto pago del impuesto establezca la Secretaría de Hacienda.
+III. Adoptar las medidas de control que para el correcto pago del impuesto establezca la Secretaría de Hacienda.
 
 ###### Artículo 151-10.
 
@@ -1423,11 +1423,11 @@ La base del impuesto es el monto total de los pagos que se efectúen bajo las co
 
 *REFORMADA P.O. 20 DE FEBRERO DE 1998*
 
-Para los contribuyentes personas físicas o contribuyentes personas morales que en el ejercicio inmediato anterior les hayan prestado servicios subordinados hasta veinticinco trabajadores como promedio mensual, comprenderá el monto total de los pagos efectuados trimestralmente. La misma periodicidad aplicará para el primer ejercicio de operaciones independientemente del número de trabajadores que tengan a su servicio.
+I. Para los contribuyentes personas físicas o contribuyentes personas morales que en el ejercicio inmediato anterior les hayan prestado servicios subordinados hasta veinticinco trabajadores como promedio mensual, comprenderá el monto total de los pagos efectuados trimestralmente. La misma periodicidad aplicará para el primer ejercicio de operaciones independientemente del número de trabajadores que tengan a su servicio.
 
 *REFORMADA P.O. 20 DE FEBRERO DE 1998*
 
-Para los demás contribuyentes, comprenderá el monto total de los pagos efectuados mensualmente.
+II. Para los demás contribuyentes, comprenderá el monto total de los pagos efectuados mensualmente.
 
 *REFORMADO, P.O. 2 DE ABRIL DE 2004*
 
@@ -1483,15 +1483,15 @@ Son obligaciones a cargo de los sujetos que realizan los pagos gravados por este
 
 *REFORMADA, P.O. 2 DE ABRIL DE 2004*
 
-Empadronarse en la oficina de Recaudación de Rentas del Estado de su jurisdicción, dentro de los diez días siguientes a la fecha en que se efectúen las operaciones gravadas por este impuesto, tratándose de los responsables solidarios.
+I. Empadronarse en la oficina de Recaudación de Rentas del Estado de su jurisdicción, dentro de los diez días siguientes a la fecha en que se efectúen las operaciones gravadas por este impuesto, tratándose de los responsables solidarios.
 
 *REFORMADA, P.O. 20 DE FEBRERO DE 1998*
 
-Presentar la declaración mensual o trimestral según corresponda, para el pago del Impuesto; y
+II. Presentar la declaración mensual o trimestral según corresponda, para el pago del Impuesto; y
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1978*
 
-Las demás que impongan otras disposiciones fiscales.
+III. Las demás que impongan otras disposiciones fiscales.
 
 ##### Sección SEGUNDA · Impuestos Sobre Profesiones y Ejercicios Lucrativos
 
@@ -1501,13 +1501,13 @@ Las demás que impongan otras disposiciones fiscales.
 
 Son objeto del Impuesto sobre Profesiones y Ejercicios Lucrativos, los ingresos que se perciban con motivo del libre ejercicio de las profesiones y oficios derivados de los siguientes servicios.
 
-El transporte público de personas.
+I. El transporte público de personas.
 
-Los de carácter profesional, cuando su prestación requiera título conforme a la Ley de Profesiones del Estado y su Reglamento.
+II. Los de carácter profesional, cuando su prestación requiera título conforme a la Ley de Profesiones del Estado y su Reglamento.
 
-Los prestados por artistas, locutores, toreros, o deportistas, cuando realicen actividades cinematográficas, teatrales, de radiodifusión, de variedades, taurinas o deportivas, y
+III. Los prestados por artistas, locutores, toreros, o deportistas, cuando realicen actividades cinematográficas, teatrales, de radiodifusión, de variedades, taurinas o deportivas, y
 
-Otros que no paguen el Impuesto al Valor Agregado.
+IV. Otros que no paguen el Impuesto al Valor Agregado.
 
 Igualmente lo serán los ingresos que obtengan quienes posean título de escuela superior, técnica o universitaria, derivados de su trabajo personal prestado bajo la dirección y dependencia de un tercero dentro del territorio del Estado, cuando quien realice los pagos no cause el Impuesto Sobre Remuneraciones al Trabajo Personal.
 
@@ -1545,15 +1545,15 @@ Los sujetos de este Impuesto que habitualmente ejerzan las actividades a que se 
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2023*
 
-Empadronarse en la Secretaría de Hacienda por conducto de la Oficina Recaudadora de su jurisdicción, dentro de los diez días hábiles siguientes a aquél en que inicien sus actividades, utilizando las formas aprobadas por la misma Secretaría;
+I. Empadronarse en la Secretaría de Hacienda por conducto de la Oficina Recaudadora de su jurisdicción, dentro de los diez días hábiles siguientes a aquél en que inicien sus actividades, utilizando las formas aprobadas por la misma Secretaría;
 
-Dar aviso a la Oficina Recaudadora correspondiente, en los casos de cambio de domicilio, así como en los de suspensión o cambio de actividades dentro de los diez días hábiles siguientes contados a partir de la fecha en que ocurra el cambio.
+II. Dar aviso a la Oficina Recaudadora correspondiente, en los casos de cambio de domicilio, así como en los de suspensión o cambio de actividades dentro de los diez días hábiles siguientes contados a partir de la fecha en que ocurra el cambio.
 
-Proporcionar a las Autoridades Fiscales los datos e informes que les sean solicitados dentro del plazo que para ello se les fije.
+III. Proporcionar a las Autoridades Fiscales los datos e informes que les sean solicitados dentro del plazo que para ello se les fije.
 
-Recibir las visitas de inspección y proporcionar a las Autoridades Fiscales comisionadas para el efecto, todos los informes y documentos que soliciten para el desempeño de sus funciones.
+IV. Recibir las visitas de inspección y proporcionar a las Autoridades Fiscales comisionadas para el efecto, todos los informes y documentos que soliciten para el desempeño de sus funciones.
 
-Expedir la documentación comprobatoria de sus ingresos, que deberá ser prenumerada, señalando como mínimo, nombre, dirección, actividad y número de registro.
+V. Expedir la documentación comprobatoria de sus ingresos, que deberá ser prenumerada, señalando como mínimo, nombre, dirección, actividad y número de registro.
 
 ###### Artículo 151-27.
 
@@ -1575,11 +1575,11 @@ La Secretaría de Hacienda podrá estimar los ingresos de los sujetos de este Im
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 1978*
 
-Cuando no presenten sus declaraciones, o no expidan la documentación comprobatoria a que están obligados, y
+I. Cuando no presenten sus declaraciones, o no expidan la documentación comprobatoria a que están obligados, y
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 1978*
 
-Cuando por las pruebas que se obtengan, se ponga de manifiesto la percepción de un ingreso superior, cuando menos en un tres por ciento, al declarado por el causante, en cualquiera de los bimestres del período de revisión.
+II. Cuando por las pruebas que se obtengan, se ponga de manifiesto la percepción de un ingreso superior, cuando menos en un tres por ciento, al declarado por el causante, en cualquiera de los bimestres del período de revisión.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 1978*
 
@@ -1759,13 +1759,13 @@ Los operadores de los establecimientos en los que se realicen los juegos con apu
 
 Serán responsables solidarios del impuesto, en adición al operador del establecimiento en el que se realicen los juegos y concursos o en los que se instalen las máquinas de juegos, cualquiera de las siguientes personas físicas o morales, cuando no sean ellas quienes reciban los pagos del contribuyente:
 
-Las que organicen, administren, exploten o patrocinen los juegos referidos en el artículo 156-8;
+I. Las que organicen, administren, exploten o patrocinen los juegos referidos en el artículo 156-8;
 
-Los arrendatarios de los establecimientos en los que se realicen los juegos o concursos a que se refiere el artículo 156-8;
+II. Los arrendatarios de los establecimientos en los que se realicen los juegos o concursos a que se refiere el artículo 156-8;
 
-Las que reciban cantidades a fin de permitir a terceros la participación en los juegos objeto del presente impuesto, y
+III. Las que reciban cantidades a fin de permitir a terceros la participación en los juegos objeto del presente impuesto, y
 
-Los propietarios o legítimos poseedores de las máquinas de juegos a que se refiere esta Sección.
+IV. Los propietarios o legítimos poseedores de las máquinas de juegos a que se refiere esta Sección.
 
 ##### Sección SEGUNDA · DEL IMPUESTO POR LA REALIZACIÓN DE JUEGOS CON APUESTAS Y SORTEOS
 
@@ -1801,9 +1801,9 @@ Cuando además de adquirir un bien o contratar un servicio, se pague una cantida
 
 Los valores a que se refiere este artículo se podrán disminuir con el monto de los siguientes conceptos:
 
-Los premios efectivamente pagados o entregados conforme a las disposiciones aplicables. Tratándose de premios diversos al efectivo, el monto que se podrá disminuir será el que corresponda al valor estipulado en el permiso otorgado por la autoridad competente o, en su defecto, el valor de mercado.
+I. Los premios efectivamente pagados o entregados conforme a las disposiciones aplicables. Tratándose de premios diversos al efectivo, el monto que se podrá disminuir será el que corresponda al valor estipulado en el permiso otorgado por la autoridad competente o, en su defecto, el valor de mercado.
 
-Las cantidades efectivamente devueltas a los participantes, siempre que las devoluciones se efectúen previo a la realización del evento y éstas se encuentren debidamente registradas en contabilidad y, tratándose de juegos o sorteos en los que se apueste, también se registren en el sistema central de apuestas. Cuando el premio incluya la devolución de la cantidad efectivamente percibida del participante, dicho concepto se disminuirá únicamente como premio.
+II. Las cantidades efectivamente devueltas a los participantes, siempre que las devoluciones se efectúen previo a la realización del evento y éstas se encuentren debidamente registradas en contabilidad y, tratándose de juegos o sorteos en los que se apueste, también se registren en el sistema central de apuestas. Cuando el premio incluya la devolución de la cantidad efectivamente percibida del participante, dicho concepto se disminuirá únicamente como premio.
 
 Cuando el monto de los conceptos mencionados en las fracciones anteriores sea superior a los valores de las actividades a que se refiere el artículo 156-10 de esta Ley, correspondientes al mes de que se trate, la diferencia se podrá disminuir en los meses siguientes hasta agotarse.
 
@@ -1821,15 +1821,15 @@ El impuesto se calculará mensualmente y se pagará a más tardar el día 25 del
 
 No se pagará el impuesto a que se refiere el artículo 156-10, en los siguientes supuestos:
 
-Cuando se lleven a cabo por personas morales sin fines de lucro autorizadas para recibir donativos deducibles para los efectos de la Ley del Impuesto sobre la Renta, a que se refiere el artículo 79, fracciones VI, X y XVII de dicha Ley, siempre que destinen la totalidad de sus ingresos, una vez descontados los premios efectivamente pagados, a los fines para los cuales fueron constituidas;
+I. Cuando se lleven a cabo por personas morales sin fines de lucro autorizadas para recibir donativos deducibles para los efectos de la Ley del Impuesto sobre la Renta, a que se refiere el artículo 79, fracciones VI, X y XVII de dicha Ley, siempre que destinen la totalidad de sus ingresos, una vez descontados los premios efectivamente pagados, a los fines para los cuales fueron constituidas;
 
-Tratándose de sorteos, cuando todos los participantes obtengan dicha calidad sin sujetarse a pago, a la adquisición de un bien o a la contratación de un servicio, y
+II. Tratándose de sorteos, cuando todos los participantes obtengan dicha calidad sin sujetarse a pago, a la adquisición de un bien o a la contratación de un servicio, y
 
-Tratándose de sorteos, cuando todos los participantes obtengan dicha calidad a título gratuito por el solo hecho de adquirir un bien o contratar un servicio, siempre que el realizador cumpla los requisitos siguientes:
+III. Tratándose de sorteos, cuando todos los participantes obtengan dicha calidad a título gratuito por el solo hecho de adquirir un bien o contratar un servicio, siempre que el realizador cumpla los requisitos siguientes:
 
-No obtenga más de diez permisos para celebrar sorteos en un año de calendario.
+a) No obtenga más de diez permisos para celebrar sorteos en un año de calendario.
 
-El monto total de los premios ofrecidos en un año de calendario no exceda el 3% de los ingresos obtenidos en el año inmediato anterior.
+b) El monto total de los premios ofrecidos en un año de calendario no exceda el 3% de los ingresos obtenidos en el año inmediato anterior.
 
 Quienes realicen sorteos en el ejercicio de inicio de actividades, podrán estimar sus ingresos en dicho ejercicio para los efectos de lo dispuesto en este inciso. En el supuesto de que el monto de los premios ofrecidos exceda el por ciento a que se refiere el párrafo anterior, se pagará el impuesto que corresponda de conformidad con lo dispuesto en este capítulo con la actualización y los recargos respectivos.
 
@@ -1879,11 +1879,11 @@ Los Organismos Públicos Descentralizados de la Administración Pública Federal
 
 Quienes entreguen los premios a que se refiere este capítulo, además de efectuar las retenciones de este impuesto, tendrán las siguientes obligaciones:
 
-Solicitar su inscripción en el Registro Estatal de Contribuyentes de la Secretaría de Hacienda del Estado, en su carácter de retenedores, utilizando para tales efectos las formas aprobadas. Las personas morales estarán obligadas a entregar una copia del acta o documento constitutivo;
+I. Solicitar su inscripción en el Registro Estatal de Contribuyentes de la Secretaría de Hacienda del Estado, en su carácter de retenedores, utilizando para tales efectos las formas aprobadas. Las personas morales estarán obligadas a entregar una copia del acta o documento constitutivo;
 
-Proporcionar, cuando así lo solicite el interesado, constancia de retención del impuesto a la persona que obtenga el premio, y
+II. Proporcionar, cuando así lo solicite el interesado, constancia de retención del impuesto a la persona que obtenga el premio, y
 
-Conservar la documentación relacionada con las constancias y las retenciones de este impuesto, por plazo de cinco años, a disposición de la Secretaría de Hacienda del Estado.
+III. Conservar la documentación relacionada con las constancias y las retenciones de este impuesto, por plazo de cinco años, a disposición de la Secretaría de Hacienda del Estado.
 
 #### Capítulo XX · Del Impuesto Estatal sobre Tenencia o Uso de Vehículos
 
@@ -1893,9 +1893,9 @@ Conservar la documentación relacionada con las constancias y las retenciones de
 
 Es objeto de este impuesto la tenencia o uso de los siguientes vehículos en territorio del Estado de Baja California que correspondan al año y a los últimos nueve años modelo anteriores al de aplicación de la presente Ley:
 
-\- Vehículos de personas físicas y morales tenedoras o usuarias, que estén afectos a una actividad empresarial, como lo es la comercial, industrial y/o de servicios.
+a). - Vehículos de personas físicas y morales tenedoras o usuarias, que estén afectos a una actividad empresarial, como lo es la comercial, industrial y/o de servicios.
 
-\- Vehículos de personas físicas y morales tenedoras o usuarias, considerados caros o de lujo conforme a lo establecido en este Capítulo.
+b). - Vehículos de personas físicas y morales tenedoras o usuarias, considerados caros o de lujo conforme a lo establecido en este Capítulo.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2011*
 
@@ -1903,11 +1903,11 @@ Para efectos de este impuesto, se considerarán vehículos caros o de lujo, aque
 
 Para efectos de esta Ley, se presume que el propietario de un vehículo es tenedor o usuario del mismo, cuando:
 
-\- Se inscriba en el registro estatal vehicular de Baja California.
+a). - Se inscriba en el registro estatal vehicular de Baja California.
 
-\- El tenedor o usuario del vehículo tenga domicilio en el Estado, y
+b). - El tenedor o usuario del vehículo tenga domicilio en el Estado, y
 
-\- El domicilio fiscal o algún establecimiento del tenedor o usuario del vehículo se encuentre en el Estado, respecto de los vehículos utilizados en dicho domicilio o establecimiento y de los que se inscriban en el registro estatal vehicular de Baja California.
+c). - El domicilio fiscal o algún establecimiento del tenedor o usuario del vehículo se encuentre en el Estado, respecto de los vehículos utilizados en dicho domicilio o establecimiento y de los que se inscriban en el registro estatal vehicular de Baja California.
 
 ###### Artículo 156-16.
 
@@ -1931,29 +1931,29 @@ Cualquier persona física o moral que encuadre en los supuestos de causación de
 
 Para efectos de este impuesto, se entiende por:
 
-Vehículo: los automóviles, omnibuses, minibuses, autobuses integrales, camiones y tractores no agrícolas tipo quinta rueda, las embarcaciones, veleros, esquís acuáticos motorizados, motocicleta acuática, tabla de oleaje con motor, motocicletas y aeronaves.
+I. Vehículo: los automóviles, omnibuses, minibuses, autobuses integrales, camiones y tractores no agrícolas tipo quinta rueda, las embarcaciones, veleros, esquís acuáticos motorizados, motocicleta acuática, tabla de oleaje con motor, motocicletas y aeronaves.
 
-Vehículo nuevo:
+II. Vehículo nuevo:
 
-\- El que se enajena por primera vez al consumidor por el fabricante, ensamblador o distribuidor que corresponda al año modelo siguiente al de aplicación de este Capítulo o al año de aplicación del mismo.
+a). - El que se enajena por primera vez al consumidor por el fabricante, ensamblador o distribuidor que corresponda al año modelo siguiente al de aplicación de este Capítulo o al año de aplicación del mismo.
 
-\- El que sea importado definitivamente por primera vez al país que corresponda al año modelo siguiente al de aplicación de este Capítulo o al año de aplicación del mismo.
+b). - El que sea importado definitivamente por primera vez al país que corresponda al año modelo siguiente al de aplicación de este Capítulo o al año de aplicación del mismo.
 
-Vehículo usado: Aquel que no se encuentre comprendido en la fracción anterior, y cuya antigüedad sea de hasta nueve años modelo anteriores al de aplicación de la presente Ley.
+III. Vehículo usado: Aquel que no se encuentre comprendido en la fracción anterior, y cuya antigüedad sea de hasta nueve años modelo anteriores al de aplicación de la presente Ley.
 
-Valor total del vehículo: El precio de origen de enajenación por parte del fabricante, ensamblador o distribuidor autorizado, incluyendo el equipo que provenga de fábrica o el que el enajenante le adicione a solicitud del consumidor, sin incluir el impuesto al valor agregado.
+IV. Valor total del vehículo: El precio de origen de enajenación por parte del fabricante, ensamblador o distribuidor autorizado, incluyendo el equipo que provenga de fábrica o el que el enajenante le adicione a solicitud del consumidor, sin incluir el impuesto al valor agregado.
 
 En el valor total del vehículo a que hace referencia el párrafo anterior, no se incluirán los intereses derivados de créditos otorgados para la adquisición del mismo.
 
-Marca: Las denominaciones y distintivos que los fabricantes dan a sus vehículos para diferenciarlos de los demás.
+V. Marca: Las denominaciones y distintivos que los fabricantes dan a sus vehículos para diferenciarlos de los demás.
 
-Año Modelo: El año de fabricación o el que le asigne el fabricante o ensamblador de conformidad con las normas aplicables.
+VI. Año Modelo: El año de fabricación o el que le asigne el fabricante o ensamblador de conformidad con las normas aplicables.
 
-Modelo: Todas aquellas versiones de la carrocería básica con dos, tres, cuatro o cinco puertas que se deriven de una misma línea. Por carrocería básica se entenderá, el conjunto de piezas metálicas o de plástico, que configuran externamente a un vehículo y de la que derivan los diversos modelos.
+VII. Modelo: Todas aquellas versiones de la carrocería básica con dos, tres, cuatro o cinco puertas que se deriven de una misma línea. Por carrocería básica se entenderá, el conjunto de piezas metálicas o de plástico, que configuran externamente a un vehículo y de la que derivan los diversos modelos.
 
-Versión: Cada una de las distintas presentaciones comerciales que tiene un modelo.
+VIII. Versión: Cada una de las distintas presentaciones comerciales que tiene un modelo.
 
-Peso Bruto Vehicular: Es el peso del vehículo totalmente equipado incluyendo chasis, cabina, carrocería, unidad de arrastre con el equipo y carga transportable.
+IX. Peso Bruto Vehicular: Es el peso del vehículo totalmente equipado incluyendo chasis, cabina, carrocería, unidad de arrastre con el equipo y carga transportable.
 
 ###### Artículo 156-19.
 
@@ -1983,15 +1983,15 @@ En la enajenación o importación de vehículos nuevos de año modelo posterior 
 
 Son solidariamente responsables del pago del impuesto establecido en este Capítulo:
 
-Quienes por cualquier título, adquieran la propiedad del vehículo, por el adeudo del impuesto que en su caso existiera por el mismo, aún cuando se trate de personas que no están obligadas al pago de este impuesto.
+I. Quienes por cualquier título, adquieran la propiedad del vehículo, por el adeudo del impuesto que en su caso existiera por el mismo, aún cuando se trate de personas que no están obligadas al pago de este impuesto.
 
-Quienes reciban en consignación o comisión para su enajenación vehículos, por el adeudo del impuesto que en su caso existiera.
+II. Quienes reciban en consignación o comisión para su enajenación vehículos, por el adeudo del impuesto que en su caso existiera.
 
-Las autoridades y funcionarios que autoricen el registro de vehículos, permisos provisionales para circulación en traslado, altas, cambios o bajas de placas o efectúen la renovación de los mismos, sin haberse cerciorado que no existan adeudos por este impuesto correspondiente a los últimos cinco años, salvo en los casos en que el contribuyente acredite que se encuentra liberado de esta obligación.
+III. Las autoridades y funcionarios que autoricen el registro de vehículos, permisos provisionales para circulación en traslado, altas, cambios o bajas de placas o efectúen la renovación de los mismos, sin haberse cerciorado que no existan adeudos por este impuesto correspondiente a los últimos cinco años, salvo en los casos en que el contribuyente acredite que se encuentra liberado de esta obligación.
 
-Las autoridades competentes para expedir los certificados de aeronavegabilidad o de inspección de seguridad a embarcaciones y de certificados de matrícula para las aeronaves, cuando al expedirlos el propietario, tenedor o usuario del vehículo no compruebe el pago del impuesto estatal sobre tenencia o uso de vehículos a que se refiere este Capítulo, a excepción de los casos en que se encuentre liberado de este pago. De no comprobarse que se ha cumplido con la obligación de pago, dichas oficinas lo harán del conocimiento de las autoridades fiscales correspondientes.
+IV. Las autoridades competentes para expedir los certificados de aeronavegabilidad o de inspección de seguridad a embarcaciones y de certificados de matrícula para las aeronaves, cuando al expedirlos el propietario, tenedor o usuario del vehículo no compruebe el pago del impuesto estatal sobre tenencia o uso de vehículos a que se refiere este Capítulo, a excepción de los casos en que se encuentre liberado de este pago. De no comprobarse que se ha cumplido con la obligación de pago, dichas oficinas lo harán del conocimiento de las autoridades fiscales correspondientes.
 
-Las empresas que otorguen el servicio de alojamiento o albergue temporal de embarcaciones en los sitios denominados "marinas turísticas" o en cualquier otro establecimiento destinado a la prestación de este tipo de servicio, cuando omitan informar a la autoridad fiscal que el propietario, tenedor o usuario del vehículo no comprobó el pago del impuesto estatal sobre tenencia o uso de vehículos a que se refiere este capítulo, a excepción de los casos en que se encuentre liberado de ese pago.
+V. Las empresas que otorguen el servicio de alojamiento o albergue temporal de embarcaciones en los sitios denominados "marinas turísticas" o en cualquier otro establecimiento destinado a la prestación de este tipo de servicio, cuando omitan informar a la autoridad fiscal que el propietario, tenedor o usuario del vehículo no comprobó el pago del impuesto estatal sobre tenencia o uso de vehículos a que se refiere este capítulo, a excepción de los casos en que se encuentre liberado de ese pago.
 
 ###### Artículo 156-21.
 
@@ -1999,7 +1999,7 @@ Las empresas que otorguen el servicio de alojamiento o albergue temporal de emba
 
 Tratándose de vehículos nuevos el impuesto estatal sobre tenencia o uso de vehículos se pagará de la siguiente manera:
 
-En el caso de automóviles destinados al transporte hasta de 15 pasajeros, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo, la siguiente:
+I. En el caso de automóviles destinados al transporte hasta de 15 pasajeros, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo, la siguiente:
 
 TARIFA
 
@@ -2035,15 +2035,15 @@ Para la aplicación de la citada tarifa se deberá seguir el siguiente procedimi
 
 Tratándose de automóviles blindados, excepto camiones, la tarifa a que se refiere esta fracción, se aplicará sobre el valor total del vehículo, sin incluir el valor del material utilizado para el blindaje. En ningún caso, el impuesto que se tenga que pagar por dichos vehículos, será mayor al que tendrían que pagarse por la versión de mayor precio de enajenación de un automóvil sin blindaje del mismo modelo y año. Cuando no exista vehículo sin blindar que corresponda al mismo modelo, año o versión del automóvil blindado, el impuesto para este último, será la cantidad que resulte de aplicar al valor total del vehículo, la tarifa establecida en esta fracción, multiplicando el resultado por el factor de 0.80.
 
-Para vehículos destinados al transporte de más de 15 pasajeros o de carga cuyo peso bruto vehicular sea menor a 15 toneladas y para automóviles nuevos que cuenten con placas de servicio público de transporte de pasajeros y los denominados "taxis" el impuesto será la cantidad que resulte de aplicar al valor total del vehículo, la tasa del 0.245%.
+II. Para vehículos destinados al transporte de más de 15 pasajeros o de carga cuyo peso bruto vehicular sea menor a 15 toneladas y para automóviles nuevos que cuenten con placas de servicio público de transporte de pasajeros y los denominados "taxis" el impuesto será la cantidad que resulte de aplicar al valor total del vehículo, la tasa del 0.245%.
 
 Para efectos de este artículo se entenderá por vehículos destinados al transporte de más de 15 pasajeros, los camiones, tractores no agrícolas tipo quinta rueda, así como minibuses, omnibuses, microbuses y autobuses integrales, cualquiera que sea su tipo y peso bruto vehicular, sin incluir a los denominados Pick Up's.
 
 Para vehículos cuyo peso bruto vehicular sea de 15 a 35 toneladas, el impuesto se calculará multiplicando la cantidad que resulte de aplicar el 0.50% al valor total del vehículo, por el factor fiscal que resulte de dividir el peso bruto máximo vehicular expresado en toneladas, entre 30. En el caso de que (sic) peso sea mayor a 35 toneladas se tomará como peso bruto máximo vehicular esta cantidad.
 
-Tratándose de embarcaciones, veleros, esquís acuáticos motorizados, motocicletas acuáticas y tablas de oleaje con motor, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo de que se trate el 1.5%.
+III. Tratándose de embarcaciones, veleros, esquís acuáticos motorizados, motocicletas acuáticas y tablas de oleaje con motor, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo de que se trate el 1.5%.
 
-Tratándose de aeronaves el impuesto será la cantidad que resulte de aplicar al valor total del vehículo el 1%.
+IV. Tratándose de aeronaves el impuesto será la cantidad que resulte de aplicar al valor total del vehículo el 1%.
 
 ###### Artículo 156-22.
 
@@ -2051,9 +2051,9 @@ Tratándose de aeronaves el impuesto será la cantidad que resulte de aplicar al
 
 Tratándose de vehículos usados el impuesto a que hace referencia el presente Capítulo se pagará de la siguiente manera:
 
-Tratándose de automóviles de fabricación nacional o importados, destinados al transporte hasta de 15 pasajeros, el impuesto será el que resulte de aplicar el procedimiento siguiente:
+I. Tratándose de automóviles de fabricación nacional o importados, destinados al transporte hasta de 15 pasajeros, el impuesto será el que resulte de aplicar el procedimiento siguiente:
 
-\- El valor total del vehículo se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la siguiente:
+a). - El valor total del vehículo se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la siguiente:
 
 TABLA
 
@@ -2079,11 +2079,11 @@ Antigüedad Depreciación
 
 9 0.075
 
-\- La cantidad obtenida, conforme al inciso anterior, se multiplicará por el factor de actualización a que se refiere esta fracción, y al resultado se le aplicará la tarifa a que hace referencia la fracción I, del artículo 156-21 de esta Ley.
+b). - La cantidad obtenida, conforme al inciso anterior, se multiplicará por el factor de actualización a que se refiere esta fracción, y al resultado se le aplicará la tarifa a que hace referencia la fracción I, del artículo 156-21 de esta Ley.
 
 El factor de actualización a que se refiere el párrafo anterior, será el correspondiente al período comprendido desde el último mes del año inmediato anterior a aquel en que se adquirió el automóvil de que se trate, hasta el último mes del año inmediato anterior a aquel por el que se debe efectuar el pago, mismo que se obtendrá de conformidad con el artículo 17-A del Código Fiscal de la Federación.
 
-Para vehículos de fabricación nacional o importados de más de 15 pasajeros o de carga cuyo peso bruto vehicular sea menor a 15 toneladas, así como aeronaves, el impuesto será el que resulte de multiplicar el importe del impuesto causado en el ejercicio fiscal inmediato anterior por el factor de ajuste.
+II. Para vehículos de fabricación nacional o importados de más de 15 pasajeros o de carga cuyo peso bruto vehicular sea menor a 15 toneladas, así como aeronaves, el impuesto será el que resulte de multiplicar el importe del impuesto causado en el ejercicio fiscal inmediato anterior por el factor de ajuste.
 
 El factor de ajuste será el que resulte de multiplicar el factor de actualización por el factor que le corresponda conforme a los años de antigüedad del vehículo, de acuerdo con la siguiente:
 
@@ -2113,13 +2113,13 @@ Antigüedad
 
 El factor de actualización a que se refiere esta fracción, será el correspondiente al período comprendido desde el mes de diciembre del penúltimo año hasta el mes de diciembre inmediato anterior a aquél por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el artículo 17-A del Código Fiscal de la Federación.
 
-Tratándose de vehículos de servicio particular que pasen a ser de servicio público para transporte de pasajeros y los denominados "taxis", el impuesto estatal sobre tenencia o uso de vehículos se calculará, para el ejercicio fiscal siguiente a aquél en que se dé esta circunstancia conforme al siguiente procedimiento:
+III. Tratándose de vehículos de servicio particular que pasen a ser de servicio público para transporte de pasajeros y los denominados "taxis", el impuesto estatal sobre tenencia o uso de vehículos se calculará, para el ejercicio fiscal siguiente a aquél en que se dé esta circunstancia conforme al siguiente procedimiento:
 
-\- El valor total del vehículo se multiplicará por el factor de depreciación de acuerdo al año modelo del vehículo, de conformidad con la tabla establecida en la fracción I de este artículo, y
+a). - El valor total del vehículo se multiplicará por el factor de depreciación de acuerdo al año modelo del vehículo, de conformidad con la tabla establecida en la fracción I de este artículo, y
 
-\- La cantidad obtenida, conforme al inciso anterior, se actualizará de conformidad con lo dispuesto en la fracción I de este artículo; y el resultado obtenido se multiplicará por el 0.245%.
+b). - La cantidad obtenida, conforme al inciso anterior, se actualizará de conformidad con lo dispuesto en la fracción I de este artículo; y el resultado obtenido se multiplicará por el 0.245%.
 
-Tratándose de embarcaciones, veleros, esquís acuáticos motorizados, motocicletas acuáticas y tablas de oleaje con motor, el impuesto será el que resulte de multiplicar el importe del impuesto causado en el ejercicio fiscal inmediato anterior por el factor de ajuste.
+IV. Tratándose de embarcaciones, veleros, esquís acuáticos motorizados, motocicletas acuáticas y tablas de oleaje con motor, el impuesto será el que resulte de multiplicar el importe del impuesto causado en el ejercicio fiscal inmediato anterior por el factor de ajuste.
 
 El factor de ajuste será el que resulte de multiplicar el factor de actualización por el factor que le corresponda conforme a los años de antigüedad del vehículo, de acuerdo con la siguiente:
 
@@ -2157,15 +2157,15 @@ Para los efectos de este Capítulo, los años de antigüedad se calcularán con 
 
 Para determinar el impuesto estatal sobre tenencia o uso de vehículos del año en que los vehículos usados sean importados por primera vez al país, se aplicará el siguiente procedimiento:
 
-Tratándose de vehículos destinados al transporte hasta de 15 pasajeros, es decir de los comprendidos en la fracción I, del artículo 156-22, el impuesto será el que resulte de aplicar al valor total del vehículo, el factor de depreciación y actualización de la citada fracción, y al resultado se aplica la tarifa establecida en la fracción I del artículo 156-21 de esta Ley.
+I. Tratándose de vehículos destinados al transporte hasta de 15 pasajeros, es decir de los comprendidos en la fracción I, del artículo 156-22, el impuesto será el que resulte de aplicar al valor total del vehículo, el factor de depreciación y actualización de la citada fracción, y al resultado se aplica la tarifa establecida en la fracción I del artículo 156-21 de esta Ley.
 
-Tratándose de los vehículos a que hace referencia la fracción II y IV, del artículo 156- 22 de esta Ley, el impuesto será el que resulte de aplicar el siguiente procedimiento:
+II. Tratándose de los vehículos a que hace referencia la fracción II y IV, del artículo 156- 22 de esta Ley, el impuesto será el que resulte de aplicar el siguiente procedimiento:
 
-\- El valor total del vehículo se depreciará de conformidad con la tabla que corresponda para cada tipo de vehículo según lo establecido en la fracciones II y IV, del artículo 156-22.
+a). - El valor total del vehículo se depreciará de conformidad con la tabla que corresponda para cada tipo de vehículo según lo establecido en la fracciones II y IV, del artículo 156-22.
 
-\- El resultado se actualizará de conformidad con la fracción I, del artículo 156-22.
+b). - El resultado se actualizará de conformidad con la fracción I, del artículo 156-22.
 
-\- A la cantidad obtenida conforme al inciso anterior, se le aplicará la tasa o tarifa que corresponda según el tipo de vehículo de que se trate, de conformidad con el artículo 156-21 del presente Capítulo.
+c). - A la cantidad obtenida conforme al inciso anterior, se le aplicará la tasa o tarifa que corresponda según el tipo de vehículo de que se trate, de conformidad con el artículo 156-21 del presente Capítulo.
 
 ###### Artículo 156-24.
 
@@ -2223,31 +2223,31 @@ En caso de que no puedan comprobarse los años de antigüedad del vehículo, el 
 
 No se pagará el impuesto que se establece en el presente Capítulo respecto de los siguientes vehículos:
 
-Los importados temporalmente en los términos de la legislación aduanera.
+I. Los importados temporalmente en los términos de la legislación aduanera.
 
-Los vehículos de los gobiernos centrales de la Federación, Estado o Municipios y aquellos que sean utilizados para la prestación de los servicios públicos de rescate, patrullas, transportes de limpia, pipas de agua, servicios funerarios, y las ambulancias dependientes de entidades públicas o de instituciones de beneficencia autorizadas por las leyes de la materia y los destinados a los cuerpos de bomberos.
+II. Los vehículos de los gobiernos centrales de la Federación, Estado o Municipios y aquellos que sean utilizados para la prestación de los servicios públicos de rescate, patrullas, transportes de limpia, pipas de agua, servicios funerarios, y las ambulancias dependientes de entidades públicas o de instituciones de beneficencia autorizadas por las leyes de la materia y los destinados a los cuerpos de bomberos.
 
-Los automóviles al servicio de misiones Diplomáticas y Consulares de carrera extranjeras y de sus agentes diplomáticos y consulares de carrera, excluyendo a los cónsules generales honorarios, cónsules y vicecónsules honorarios, siempre que sea exclusivamente para uso oficial y exista reciprocidad.
+III. Los automóviles al servicio de misiones Diplomáticas y Consulares de carrera extranjeras y de sus agentes diplomáticos y consulares de carrera, excluyendo a los cónsules generales honorarios, cónsules y vicecónsules honorarios, siempre que sea exclusivamente para uso oficial y exista reciprocidad.
 
-Las embarcaciones dedicadas al transporte mercante o a la pesca comercial.
+IV. Las embarcaciones dedicadas al transporte mercante o a la pesca comercial.
 
-Las aeronaves monomotoras de una plaza, fabricadas o adaptadas para fumigar, rociar o esparcir líquidos o sólidos, con tolva de carga.
+V. Las aeronaves monomotoras de una plaza, fabricadas o adaptadas para fumigar, rociar o esparcir líquidos o sólidos, con tolva de carga.
 
-Las aeronaves con capacidad de más de 20 pasajeros, destinadas al aerotransporte al público en general.
+VI. Las aeronaves con capacidad de más de 20 pasajeros, destinadas al aerotransporte al público en general.
 
-Los que tengan para su venta los fabricantes, las plantas ensambladoras, sus distribuidores y los comerciantes en el ramo de vehículos, siempre que carezcan de placas de circulación.
+VII. Los que tengan para su venta los fabricantes, las plantas ensambladoras, sus distribuidores y los comerciantes en el ramo de vehículos, siempre que carezcan de placas de circulación.
 
-Los automóviles eléctricos nuevos y usados, así como aquellos que además cuenten con motor de combustión interna o con motor accionado por hidrógeno.
+VIII. Los automóviles eléctricos nuevos y usados, así como aquellos que además cuenten con motor de combustión interna o con motor accionado por hidrógeno.
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2023*
 
-Los automóviles propiedad de personas con discapacidad debidamente acreditada en los términos que establezca la Secretaría de Hacienda. Un vehículo por persona.
+IX. Los automóviles propiedad de personas con discapacidad debidamente acreditada en los términos que establezca la Secretaría de Hacienda. Un vehículo por persona.
 
-Los Automóviles propiedad de asociaciones civiles que no persigan fines de lucro y de asociaciones religiosas constituidas en los términos de la Ley respectiva, con domicilio en Baja California.
+X. Los Automóviles propiedad de asociaciones civiles que no persigan fines de lucro y de asociaciones religiosas constituidas en los términos de la Ley respectiva, con domicilio en Baja California.
 
-Las motocicletas.
+XI. Las motocicletas.
 
-Los automóviles propiedad de partidos políticos debidamente registrados conforme a las leyes respectivas.
+XII. Los automóviles propiedad de partidos políticos debidamente registrados conforme a las leyes respectivas.
 
 Cuando por cualquier motivo un vehículo deje de estar comprendido en los supuestos a que se refieren las fracciones anteriores, el propietario del mismo deberá pagar el impuesto correspondiente dentro de los 10 días hábiles siguientes a aquel en que tenga lugar el hecho de que se trate.
 
@@ -2369,13 +2369,13 @@ Los contribuyentes de este impuesto tienen, además de las obligaciones señalad
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 22 DE DICIEMBRE DE 2023*
 
-Llevar contabilidad de conformidad con el Código Fiscal del Estado, y conforme a las Reglas de Carácter General que en su caso emita la Secretaría de Hacienda. Asimismo, se deberán identificar las operaciones por las que deba pagarse este impuesto.
+I. Llevar contabilidad de conformidad con el Código Fiscal del Estado, y conforme a las Reglas de Carácter General que en su caso emita la Secretaría de Hacienda. Asimismo, se deberán identificar las operaciones por las que deba pagarse este impuesto.
 
-Presentar las declaraciones relativas al impuesto previsto en el presente capítulo. Si un contribuyente tuviera varios establecimientos en el Estado, presentará una declaración por cada establecimiento, o bien una concentrada por todo el Estado.
+II. Presentar las declaraciones relativas al impuesto previsto en el presente capítulo. Si un contribuyente tuviera varios establecimientos en el Estado, presentará una declaración por cada establecimiento, o bien una concentrada por todo el Estado.
 
-Proporcionar la información que en relación con este impuesto se les solicite en las declaraciones respectivas.
+III. Proporcionar la información que en relación con este impuesto se les solicite en las declaraciones respectivas.
 
-Registrar la obligación de pago del presente impuesto y los establecimientos en los que se realicen las actividades gravadas, ante la Recaudación de Rentas del Estado respectiva, dentro de los 15 días siguientes a que inicie operaciones o a que empiece a enajenar las bebidas señaladas en el artículo 156-33.
+IV. Registrar la obligación de pago del presente impuesto y los establecimientos en los que se realicen las actividades gravadas, ante la Recaudación de Rentas del Estado respectiva, dentro de los 15 días siguientes a que inicie operaciones o a que empiece a enajenar las bebidas señaladas en el artículo 156-33.
 
 ###### Artículo 156-43.
 
@@ -2431,9 +2431,9 @@ El pago de este impuesto se efectuará mediante declaración mensual definitiva 
 
 Son obligaciones de los sujetos del impuesto:
 
-Llevar y conservar los registros contables y administrativos de conformidad con las leyes y demás disposiciones aplicables.
+I. Llevar y conservar los registros contables y administrativos de conformidad con las leyes y demás disposiciones aplicables.
 
-Mantener en los establecimientos o sucursales en los cuales se realicen las operaciones o contrataciones materia de este impuesto, las boletas o billetes de empeño y contratos, o cualquier otro documento que sustenten tales operaciones o contrataciones y permitan la plena identificación del deudor prendario incluyendo su domicilio y número telefónico, así como exhibirlos cuando las autoridades competentes lo requieran.
+II. Mantener en los establecimientos o sucursales en los cuales se realicen las operaciones o contrataciones materia de este impuesto, las boletas o billetes de empeño y contratos, o cualquier otro documento que sustenten tales operaciones o contrataciones y permitan la plena identificación del deudor prendario incluyendo su domicilio y número telefónico, así como exhibirlos cuando las autoridades competentes lo requieran.
 
 #### Capítulo XXIII · IMPUESTO A EMPRESAS DE REDES DE TRANSPORTE
 
@@ -2473,11 +2473,11 @@ Los causantes, deberán presentar declaración mensual en las formas aprobadas p
 
 Quienes se encuentren dentro de los supuestos del presente Capítulo, además de efectuar el cálculo y entero de este impuesto, tendrán las siguientes obligaciones:
 
-Solicitar su inscripción ante el Registro Estatal de Causantes de la Secretaría de Hacienda del Estado como causante o retenedor, utilizando para tales efectos las formas o medios aprobados por la Secretaría.
+I. Solicitar su inscripción ante el Registro Estatal de Causantes de la Secretaría de Hacienda del Estado como causante o retenedor, utilizando para tales efectos las formas o medios aprobados por la Secretaría.
 
-Entregar una copia del acta o documento constitutivo, así como los datos de identificación y acreditación de la personalidad del representante o representantes legales designados para oír y recibir notificaciones en el estado de Baja California contando en todo momento con un domicilio fiscal y físico.
+II. Entregar una copia del acta o documento constitutivo, así como los datos de identificación y acreditación de la personalidad del representante o representantes legales designados para oír y recibir notificaciones en el estado de Baja California contando en todo momento con un domicilio fiscal y físico.
 
-Conservar la documentación relacionada con las cantidades calculadas de las tarifas efectivamente cobradas de este impuesto, por un plazo no menor a cinco años.
+III. Conservar la documentación relacionada con las cantidades calculadas de las tarifas efectivamente cobradas de este impuesto, por un plazo no menor a cinco años.
 
 #### Capítulo XXIV · IMPUESTO AMBIENTAL SOBRE LA EXTRACCIÓN Y APROVECHAMIENTO DE MATERIALES PETREOS
 
@@ -2519,15 +2519,15 @@ El impuesto se pagará mensualmente ante las oficinas de la Recaudación de Rent
 
 Son obligaciones a cargo de los sujetos de este impuesto, además de las señaladas en los ordenamientos fiscales estatales, las siguientes:
 
-Registrarse como sujeto de este impuesto ante la Recaudación de Rentas del Estado cuya jurisdicción corresponda a su domicilio fiscal.
+a) Registrarse como sujeto de este impuesto ante la Recaudación de Rentas del Estado cuya jurisdicción corresponda a su domicilio fiscal.
 
-Contar con la autorización en materia de impacto ambiental otorgada por la Secretaría de Medio Ambiente y Desarrollo Sustentable, para la explotación y aprovechamiento de materiales pétreos, en términos de las disposiciones legales aplicables.
+b) Contar con la autorización en materia de impacto ambiental otorgada por la Secretaría de Medio Ambiente y Desarrollo Sustentable, para la explotación y aprovechamiento de materiales pétreos, en términos de las disposiciones legales aplicables.
 
 Para efectos del presente capítulo, se presume que la persona física o moral que cuenta con la autorización referida en este inciso es quien realiza la extracción y aprovechamiento de materiales pétreos.
 
-Llevar un registro diario de los volúmenes extraídos en el formato que para tal efecto autorice y expida la Secretaría de Medio Ambiente y Desarrollo Sustentable, el cual deberá conservarse en los términos que ésta determine mediante disposiciones de carácter general.
+c) Llevar un registro diario de los volúmenes extraídos en el formato que para tal efecto autorice y expida la Secretaría de Medio Ambiente y Desarrollo Sustentable, el cual deberá conservarse en los términos que ésta determine mediante disposiciones de carácter general.
 
-Presentar declaración mensual de pago en los términos del presente artículo anexando para tal efecto, el registro a que se refiere el inciso c).
+d) Presentar declaración mensual de pago en los términos del presente artículo anexando para tal efecto, el registro a que se refiere el inciso c).
 
 ### Título III · DERECHOS
 
@@ -2623,15 +2623,15 @@ Los ingresos extraordinarios se regirán por las leyes que los establezcan o en 
 
 Los ingresos a que se refiere el Artículo anterior, podrán ser los siguientes:
 
-Empréstitos.
+I. Empréstitos.
 
-Impuestos Extraordinarios.
+II. Impuestos Extraordinarios.
 
-Derechos extraordinarios por la prestación de servicios.
+III. Derechos extraordinarios por la prestación de servicios.
 
-Expropiaciones.
+IV. Expropiaciones.
 
-Aportaciones extraordinarias de los Entes Públicos.
+V. Aportaciones extraordinarias de los Entes Públicos.
 
 ### Título NOVENO · DE LOS ESTIMULOS Y LAS EXENCIONES DE PAGO
 
@@ -2645,33 +2645,33 @@ Los jubilados, pensionados e indigentes mayores de sesenta años, personas viuda
 
 Para efectos de esta Ley se consideran:
 
-Jubilados o Pensionados: aquellas personas que acreditan la calidad correspondiente a través de la documentación oficial expedida por las Instituciones Públicas de Seguridad Social que a continuación se señalan:
+I. Jubilados o Pensionados: aquellas personas que acreditan la calidad correspondiente a través de la documentación oficial expedida por las Instituciones Públicas de Seguridad Social que a continuación se señalan:
 
-\- Instituto de Seguridad y Servicios Sociales de los Trabajadores del Gobierno y Municipios del Estado de Baja California.
+a). - Instituto de Seguridad y Servicios Sociales de los Trabajadores del Gobierno y Municipios del Estado de Baja California.
 
-\- Instituto Mexicano del Seguro Social.
+b). - Instituto Mexicano del Seguro Social.
 
-\- Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+c). - Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
 
-\- Institutos de Seguridad y Servicios Sociales de las Fuerzas Armadas Mexicanas, de Petróleos Mexicanos, de la Comisión Federal de Electricidad y de Ferrocarriles Nacionales de México.
+d). - Institutos de Seguridad y Servicios Sociales de las Fuerzas Armadas Mexicanas, de Petróleos Mexicanos, de la Comisión Federal de Electricidad y de Ferrocarriles Nacionales de México.
 
-\- Otras instituciones de seguridad social que presten estos servicios en las diversas entidades federativas del país, o a diversas agrupaciones sindicales.
+e). - Otras instituciones de seguridad social que presten estos servicios en las diversas entidades federativas del país, o a diversas agrupaciones sindicales.
 
-Indigentes mayores de 60 años y personas viudas en situación de indigencia mayores de 50 años: las que comprueben su edad con acta de nacimiento, o bien que se identifiquen con credencial expedida por el Instituto Nacional de las Personas Adultas Mayores; la viudez con el acta de defunción del cónyuge, y la indigencia, previo estudio socioeconómico con vigencia anual que realice el Sistema Estatal para el Desarrollo Integral de la Familia.
+II. Indigentes mayores de 60 años y personas viudas en situación de indigencia mayores de 50 años: las que comprueben su edad con acta de nacimiento, o bien que se identifiquen con credencial expedida por el Instituto Nacional de las Personas Adultas Mayores; la viudez con el acta de defunción del cónyuge, y la indigencia, previo estudio socioeconómico con vigencia anual que realice el Sistema Estatal para el Desarrollo Integral de la Familia.
 
 *REFORMADA, P.O. 28 DE OCTUBRE DE 2011*
 
-Personas con discapacidad: Las personas que acrediten su discapacidad mediante certificado médico, expedido por cualquier institución pública de salud con domicilio en el Estado. El Sistema Estatal para el Desarrollo Integral de la Familia, expedirá la constancia para acreditar que no son económicamente activas o que siéndolo, sus ingresos no rebasan el equivalente a 5 veces el salario mínimo diario general vigente en el Estado.
+III. Personas con discapacidad: Las personas que acrediten su discapacidad mediante certificado médico, expedido por cualquier institución pública de salud con domicilio en el Estado. El Sistema Estatal para el Desarrollo Integral de la Familia, expedirá la constancia para acreditar que no son económicamente activas o que siéndolo, sus ingresos no rebasan el equivalente a 5 veces el salario mínimo diario general vigente en el Estado.
 
-Empresa: La definida como tal en la Ley de Fomento a la Competitividad y Desarrollo Económico para el Estado de Baja California.
+IV. Empresa: La definida como tal en la Ley de Fomento a la Competitividad y Desarrollo Económico para el Estado de Baja California.
 
 *ADICIONADA, P.O. 28 DE OCTUBRE DE 2011*
 
-Personas que tengan a su cargo un familiar con alguna discapacidad: Las personas que acrediten tener a su cargo y sostenimiento económico a un familiar discapacitado en los términos de la fracción III, residan en el mismo domicilio y se encuentren registradas como responsables en la credencial o constancia oficial con la que se acredite la discapacidad; además que su parentesco sea consanguíneo hasta el cuarto grado; por afinidad hasta el segundo grado ó civil, debidamente acreditados. El Sistema Estatal para el Desarrollo Integral de la Familia, expedirá la constancia de estudio socioeconómico para acreditar que sus ingresos no rebasan el equivalente a 5 veces el salario mínimo diario general vigente en el Estado.
+V. Personas que tengan a su cargo un familiar con alguna discapacidad: Las personas que acrediten tener a su cargo y sostenimiento económico a un familiar discapacitado en los términos de la fracción III, residan en el mismo domicilio y se encuentren registradas como responsables en la credencial o constancia oficial con la que se acredite la discapacidad; además que su parentesco sea consanguíneo hasta el cuarto grado; por afinidad hasta el segundo grado ó civil, debidamente acreditados. El Sistema Estatal para el Desarrollo Integral de la Familia, expedirá la constancia de estudio socioeconómico para acreditar que sus ingresos no rebasan el equivalente a 5 veces el salario mínimo diario general vigente en el Estado.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 30 DE DICIEMBRE DE 2011*
 
-Madres Jefas de Familia: Madres de familia, sin cónyuge o pareja en aptitud de trabajar, que son el único sostén del hogar, con hijo o hijos menores de edad y cuyos ingresos no excedan de 5 veces el salario mínimo diario general vigente en el Estado. Para acreditar esta condición el Sistema Estatal para el Desarrollo Integral de la Familia, expedirá la constancia correspondiente previo estudio socioeconómico.
+VI. Madres Jefas de Familia: Madres de familia, sin cónyuge o pareja en aptitud de trabajar, que son el único sostén del hogar, con hijo o hijos menores de edad y cuyos ingresos no excedan de 5 veces el salario mínimo diario general vigente en el Estado. Para acreditar esta condición el Sistema Estatal para el Desarrollo Integral de la Familia, expedirá la constancia correspondiente previo estudio socioeconómico.
 
 ###### Artículo 173.
 
@@ -2681,15 +2681,15 @@ Las exenciones que este Título otorga a los jubilados y pensionados, así como 
 
 *REFORMADA, P.O. 30 DE NOVIEMBRE DE 2018*
 
-impuesto sobre compra venta y operaciones similares que excedan del valor anual de la Unidad de Medida y Actualización vigente;
+I. impuesto sobre compra venta y operaciones similares que excedan del valor anual de la Unidad de Medida y Actualización vigente;
 
-(DEROGADA, P.O. 9 DE NOVIEMBRE DE 2001)
+II. (DEROGADA, P.O. 9 DE NOVIEMBRE DE 2001)
 
-(DEROGADA, P.O. 9 DE NOVIEMBRE DE 2001)
+III. (DEROGADA, P.O. 9 DE NOVIEMBRE DE 2001)
 
 *ADICIONADA, P.O. 31 DE OCTUBRE DE 1991*
 
-DERECHOS POR SERVICIOS DE CONTROL VEHICULAR:
+IV. DERECHOS POR SERVICIOS DE CONTROL VEHICULAR:
 
 A.- LICENCIAS PARA CONDUCIR.
 
@@ -2701,15 +2701,15 @@ N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE A
 
 *REFORMADA, P.O. 29 DE MAYO DE 2015*
 
-DERECHOS POR SERVICIOS DE LA DIRECCIÓN DEL REGISTRO PUBLICO DE LA PROPIEDAD Y DEL COMERCIO; únicamente a los servicios que preste el Registro Público de la Propiedad.
+V. DERECHOS POR SERVICIOS DE LA DIRECCIÓN DEL REGISTRO PUBLICO DE LA PROPIEDAD Y DEL COMERCIO; únicamente a los servicios que preste el Registro Público de la Propiedad.
 
 *ADICIONADA, P.O. 31 DE OCTUBRE DE 1991*
 
-DERECHOS POR LA LEGALIZACION DE FIRMAS, EXPEDICION DE CERTIFICADOS Y CERTIFICACIONES.
+VI. DERECHOS POR LA LEGALIZACION DE FIRMAS, EXPEDICION DE CERTIFICADOS Y CERTIFICACIONES.
 
 *ADICIONADA, 31 DE DICIEMBRE DE 1996*
 
-IMPUESTO SOBRE SERVICIOS DE HOSPEDAJE.
+VII. IMPUESTO SOBRE SERVICIOS DE HOSPEDAJE.
 
 ###### Artículo 174.
 
@@ -2735,11 +2735,11 @@ Las Empresas que con motivo de la realización de un proyecto de inversión, y e
 
 *REFORMADA, P.O. 24 DE FEBRERO DE 2006*
 
-Impuesto sobre remuneraciones al trabajo personal:
+I. Impuesto sobre remuneraciones al trabajo personal:
 
-\- De 28 a 29 puntos, en un 100% respecto del impuesto que le corresponda cubrir durante el primer año del estímulo fiscal, por los empleos nuevos que se generen con motivo del proyecto de inversión.
+a). - De 28 a 29 puntos, en un 100% respecto del impuesto que le corresponda cubrir durante el primer año del estímulo fiscal, por los empleos nuevos que se generen con motivo del proyecto de inversión.
 
-\- De 30 a 31 puntos:
+b). - De 30 a 31 puntos:
 
 1\. En un 100%, respecto del impuesto que le corresponda cubrir periódicamente, durante el primer año del estímulo fiscal por los empleos nuevos que se generen con motivo del proyecto de inversión, y
 
@@ -2747,7 +2747,7 @@ Impuesto sobre remuneraciones al trabajo personal:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 22 DE DICIEMBRE DE 2023*
 
-De 32 a 44 puntos, o más:
+c) De 32 a 44 puntos, o más:
 
 *REFORMADO, P.O. 22 DE DICIEMBRE DE 2023*
 
@@ -2761,9 +2761,9 @@ De 32 a 44 puntos, o más:
 
 3\. En un 50% respecto del impuesto que le corresponda cubrir durante el tercer año del estímulo fiscal por los empleos nuevos que se generen con motivo del proyecto de inversión.
 
-(DEROGADO, P.O. 22 DE DICIEMBRE DE 2023)
+d) (DEROGADO, P.O. 22 DE DICIEMBRE DE 2023)
 
-(DEROGADO, P.O. 22 DE DICIEMBRE DE 2023)
+e) (DEROGADO, P.O. 22 DE DICIEMBRE DE 2023)
 
 *REFORMADO [N. DE E. REPUBLICADO], P.O. 22 DE DICIEMBRE DE 2023*
 
@@ -2773,7 +2773,7 @@ Los empleos nuevos, se determinarán de acuerdo a los trabajadores que contrate 
 
 Para calcular el importe de los pagos por remuneraciones al trabajo personal subordinado que corresponde a los empleos nuevos, se considerará el salario promedio manifestado por la Empresa para su proyecto de inversión, sin perjuicio de las facultades de la autoridad fiscal para verificar y comprobar la veracidad de dicha manifestación.
 
-(DEROGADA, P.O. 22 DE DICIEMBRE DE 2023)
+II. (DEROGADA, P.O. 22 DE DICIEMBRE DE 2023)
 
 *REFORMADO, P.O. 22 DE DICIEMBRE DE 2023*
 
@@ -2815,11 +2815,11 @@ Para determinar la exención se considerará el importe que represente el porcen
 
 Para efectos de esta Ley, se entiende por:
 
-Cuerpo Receptor.- La corriente o depósito natural de agua, presas, cauces, zonas marinas o bienes nacionales donde se descargan aguas residuales, así como los terrenos en donde se infiltran o inyectan dichas aguas.
+I. Cuerpo Receptor.- La corriente o depósito natural de agua, presas, cauces, zonas marinas o bienes nacionales donde se descargan aguas residuales, así como los terrenos en donde se infiltran o inyectan dichas aguas.
 
-Aguas Residuales.- Las aguas de composición variada provenientes de las descargas de usos comerciales, de servicios, agrícolas, pecuarios, domésticos y en general cualquier otro uso, así como la mezcla de ellas.
+II. Aguas Residuales.- Las aguas de composición variada provenientes de las descargas de usos comerciales, de servicios, agrícolas, pecuarios, domésticos y en general cualquier otro uso, así como la mezcla de ellas.
 
-Aguas Residuales Tratadas.- Son aquellas que mediante procesos industriales o combinados de tipo fisicoquímicos, químicos, biológicos u otros, se han adecuado para hacerlas aptas para su reutilización.
+III. Aguas Residuales Tratadas.- Son aquellas que mediante procesos industriales o combinados de tipo fisicoquímicos, químicos, biológicos u otros, se han adecuado para hacerlas aptas para su reutilización.
 
 Las Comisiones Estatales de Servicios Público (sic) del Estado, tendrán facultades para verificar, inspeccionar y dictaminar, el cumplimiento de las condiciones establecidas en este artículo, así como determinar la base sobre la cual se aplicará la exención citada.
 
@@ -2857,7 +2857,7 @@ Se derogan, la Ley de Hacienda vigente publicada en el Periódico Oficial del 31
 
 DADA en el Salón de Sesiones del H. Poder Legislativo, en la ciudad de Mexicali, Baja California, a los veintiocho días del mes de diciembre de mil novecientos setenta y dos.
 
-ROMAN CARDENAS GONZALEZ,
+LIC. ROMAN CARDENAS GONZALEZ,
 
 Diputado Presidente.
 

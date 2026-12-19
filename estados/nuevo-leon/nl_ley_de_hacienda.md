@@ -121,11 +121,11 @@ En la realización de juegos o sorteos en los que vaya implícita una apuesta, e
 
 Por lo anterior, tratándose de juegos o sorteos en los que se apueste, se tendrán las siguientes obligaciones:
 
-Incluir como valor para calcular el impuesto, cualquier otra cantidad que se otorgue a los participantes con independencia de la denominación que se le dé (promociones, membresías, acceso a las instalaciones, entre otros);
+I. Incluir como valor para calcular el impuesto, cualquier otra cantidad que se otorgue a los participantes con independencia de la denominación que se le dé (promociones, membresías, acceso a las instalaciones, entre otros);
 
-No disminuir de las erogaciones para participar en juegos con apuestas, las promociones, membresías, acceso a las instalaciones, entre otros, por corresponder a la retribución que obtiene el ganador de un juego con apuestas y sorteos, y
+II. No disminuir de las erogaciones para participar en juegos con apuestas, las promociones, membresías, acceso a las instalaciones, entre otros, por corresponder a la retribución que obtiene el ganador de un juego con apuestas y sorteos, y
 
-No disminuir de la base del impuesto ninguno de los conceptos o importes que deban integrarla conforme a la presente ley.
+III. No disminuir de la base del impuesto ninguno de los conceptos o importes que deban integrarla conforme a la presente ley.
 
 ###### Artículo 11.
 
@@ -169,13 +169,13 @@ Los operadores de los establecimientos en los que se realicen los juegos con apu
 
 Serán responsables solidarios del impuesto, en adición al operador del establecimiento en el que se realicen los juegos y concursos o en los que se instalen las máquinas de juegos, cualquiera de las siguientes personas físicas o morales, cuando no sean ellas quienes reciban los pagos del contribuyente:
 
-Las que organicen, administren, exploten o patrocinen los juegos referidos en el artículo 10;
+I. Las que organicen, administren, exploten o patrocinen los juegos referidos en el artículo 10;
 
-Los arrendatarios de los establecimientos en los que se realicen los juegos o concursos a que se refiere el artículo 10;
+II. Los arrendatarios de los establecimientos en los que se realicen los juegos o concursos a que se refiere el artículo 10;
 
-Las que reciban cantidades a fin de permitir a terceros la participación en los juegos objeto del presente impuesto, y
+III. Las que reciban cantidades a fin de permitir a terceros la participación en los juegos objeto del presente impuesto, y
 
-Los propietarios o legítimos poseedores de las máquinas de juegos a que se refiere esta Sección.
+IV. Los propietarios o legítimos poseedores de las máquinas de juegos a que se refiere esta Sección.
 
 ##### Sección SEGUNDA · Del Impuesto por la Realización de Juegos con Apuestas y Sorteos
 
@@ -203,11 +203,11 @@ El impuesto se calculará aplicando la tasa del 6% al valor de los actos o activ
 
 Se considerará como valor, el total de las cantidades efectivamente percibidas de los participantes por dichas actividades. En los juegos o sorteos en los que se apueste, se considerará como valor el monto total de las apuestas, incluyendo efectivo y cualquier otra cantidad que se otorgue a los participantes con independencia de la denominación que se le dé (promociones, membresías, acceso a las instalaciones, entre otros), en virtud de que dichos conceptos también pueden ser apostados por los participantes. Por lo anterior, tratándose de juegos o sorteos en los que se apueste, se tendrán las siguientes obligaciones:
 
-Incluir como valor para calcular el impuesto, cualquier otra cantidad que se otorgue a los participantes con independencia de la denominación que se le dé (promociones, membresías, acceso a las instalaciones, entre otros);
+I. Incluir como valor para calcular el impuesto, cualquier otra cantidad que se otorgue a los participantes con independencia de la denominación que se le dé (promociones, membresías, acceso a las instalaciones, entre otros);
 
-No disminuir de las erogaciones para participar en juegos con apuestas, las promociones, membresías, acceso a las instalaciones, entre otros, por corresponder a la retribución que obtiene el ganador de un juego con apuestas y sorteos;
+II. No disminuir de las erogaciones para participar en juegos con apuestas, las promociones, membresías, acceso a las instalaciones, entre otros, por corresponder a la retribución que obtiene el ganador de un juego con apuestas y sorteos;
 
-No disminuir de la base del impuesto ninguno de los conceptos o importes que deban integrarla conforme a la presente Ley.
+III. No disminuir de la base del impuesto ninguno de los conceptos o importes que deban integrarla conforme a la presente Ley.
 
 Tratándose de los juegos o sorteos en los que la apuesta se realice mediante fichas, tarjetas, contraseñas o cualquier otro comprobante, así como a través de bandas magnéticas, dispositivos electrónicos u objetos similares, que se utilicen para apostar en sustitución de cantidades de dinero y sean aceptadas para esos fines por la persona que realice el juego a (sic) sorteo de que se trate, se considerará como valor el total de las cantidades equivalentes en moneda nacional que amparen dichos medios.
 
@@ -219,9 +219,9 @@ Cuando además de adquirir un bien o contratar un servicio, se pague una cantida
 
 Los valores a que se refiere este artículo se podrán disminuir con el monto de los siguientes conceptos:
 
-Los premios efectivamente pagados o entregados conforme a las disposiciones aplicables. Tratándose de premios diversos al efectivo, el monto que se podrá disminuir será el que corresponda al valor estipulado en el permiso otorgado por la autoridad competente o, en su defecto, el valor de mercado.
+I. Los premios efectivamente pagados o entregados conforme a las disposiciones aplicables. Tratándose de premios diversos al efectivo, el monto que se podrá disminuir será el que corresponda al valor estipulado en el permiso otorgado por la autoridad competente o, en su defecto, el valor de mercado.
 
-Las cantidades efectivamente devueltas a los participantes, siempre que las devoluciones se efectúen previo a la realización del evento y éstas se encuentren debidamente registradas en contabilidad y, tratándose de juegos o sorteos en los que se apueste, también se registren en el sistema central de apuestas. Cuando el premio incluya la devolución de la cantidad efectivamente percibida del participante, dicho concepto se disminuirá únicamente como premio.
+II. Las cantidades efectivamente devueltas a los participantes, siempre que las devoluciones se efectúen previo a la realización del evento y éstas se encuentren debidamente registradas en contabilidad y, tratándose de juegos o sorteos en los que se apueste, también se registren en el sistema central de apuestas. Cuando el premio incluya la devolución de la cantidad efectivamente percibida del participante, dicho concepto se disminuirá únicamente como premio.
 
 Cuando el monto de los conceptos mencionados en las fracciones anteriores sea superior a los valores de las actividades a que se refiere el artículo 17 de esta Ley, correspondientes al mes de que se trate, la diferencia se podrá disminuir en los meses siguientes hasta agotarse.
 
@@ -239,15 +239,15 @@ El impuesto se calculará mensualmente y se pagará a más tardar el día 17 del
 
 No se pagará el impuesto a que se refiere el artículo 17, en los siguientes supuestos:
 
-Cuando se lleven a cabo por personas morales sin fines de lucro autorizadas para recibir donativos deducibles para los efectos de la Ley del Impuesto sobre la Renta, a que se refiere el artículo 79, fracciones VI, X y XVII de dicha Ley, siempre que destinen la totalidad de sus ingresos, una vez descontados los premios efectivamente pagados, a los fines para los cuales fueron constituidas.
+I. Cuando se lleven a cabo por personas morales sin fines de lucro autorizadas para recibir donativos deducibles para los efectos de la Ley del Impuesto sobre la Renta, a que se refiere el artículo 79, fracciones VI, X y XVII de dicha Ley, siempre que destinen la totalidad de sus ingresos, una vez descontados los premios efectivamente pagados, a los fines para los cuales fueron constituidas.
 
-Tratándose de sorteos, cuando todos los participantes obtengan dicha calidad sin sujetarse a pago, a la adquisición de un bien o a la contratación de un servicio.
+II. Tratándose de sorteos, cuando todos los participantes obtengan dicha calidad sin sujetarse a pago, a la adquisición de un bien o a la contratación de un servicio.
 
-Tratándose de sorteos, cuando todos los participantes obtengan dicha calidad a título gratuito por el solo hecho de adquirir un bien o contratar un servicio, siempre que el realizador cumpla los requisitos siguientes:
+III. Tratándose de sorteos, cuando todos los participantes obtengan dicha calidad a título gratuito por el solo hecho de adquirir un bien o contratar un servicio, siempre que el realizador cumpla los requisitos siguientes:
 
-No obtenga más de diez permisos para celebrar sorteos en un año de calendario.
+a) No obtenga más de diez permisos para celebrar sorteos en un año de calendario.
 
-El monto total de los premios ofrecidos en un año de calendario no exceda el 3% de los ingresos obtenidos en el año inmediato anterior.
+b) El monto total de los premios ofrecidos en un año de calendario no exceda el 3% de los ingresos obtenidos en el año inmediato anterior.
 
 Quienes realicen sorteos en el ejercicio de inicio de actividades, podrán estimar sus ingresos en dicho ejercicio para los efectos de lo dispuesto en este inciso. En el supuesto de que el monto de los premios ofrecidos exceda el por ciento a que se refiere el párrafo anterior, se pagará el impuesto que corresponda de conformidad con lo dispuesto en este capítulo con la actualización y los recargos respectivos.
 
@@ -299,13 +299,13 @@ Quienes realicen sorteos en el ejercicio de inicio de actividades, podrán estim
 
 El impuesto sobre ingresos mercantiles grava en los términos de los artículos siguientes, los ingresos que se obtengan:
 
-Por enajenación de bienes
+I. Por enajenación de bienes
 
-Por arrendamiento de bienes
+II. Por arrendamiento de bienes
 
-Por prestación de servicios
+III. Por prestación de servicios
 
-Por comisiones y mediaciones mercantiles
+IV. Por comisiones y mediaciones mercantiles
 
 ###### Artículo 33.
 
@@ -335,9 +335,9 @@ Las prestaciones de servicios, objeto del impuesto, son las de índole mercantil
 
 El ingreso gravable de los comisionistas estará formado por la cantidad que perciban por concepto de remuneración por la comisión desempeñada, siempre que se satisfagan los requisitos siguientes:
 
-Que exista contrato escrito en el que se estipule la comisión ya sea en una cantidad fija o en un porcentaje sobre el precio de la operación;
+I. Que exista contrato escrito en el que se estipule la comisión ya sea en una cantidad fija o en un porcentaje sobre el precio de la operación;
 
-Que el comisionista, ponga a disposición de las autoridades fiscales, cuando éstas lo soliciten, los comprobantes de las cuentas rendidas a su comitente y de las comisiones percibidas.
+II. Que el comisionista, ponga a disposición de las autoridades fiscales, cuando éstas lo soliciten, los comprobantes de las cuentas rendidas a su comitente y de las comisiones percibidas.
 
 De no satisfacer los requisitos anteriores se estimará que el comisionista ha obrado en su nombre y por cuenta propia, y el impuesto se causará sobre el ingreso total de la operación.
 
@@ -347,19 +347,19 @@ El ingreso gravable del propietario de las mercancías estará formado por el to
 
 El impuesto se causa sobre la diferencia entre el precio de compra y el de venta cuando se perciban ingresos por:
 
-La venta de cigarros hecha por comerciantes que los compren directamente a las fábricas para su venta al mayoreo.
+I. La venta de cigarros hecha por comerciantes que los compren directamente a las fábricas para su venta al mayoreo.
 
-La enajenación de billetes de la Lotería Nacional.
+II. La enajenación de billetes de la Lotería Nacional.
 
-La venta de medicinas a farmacias, boticas, droguerías y otros establecimientos autorizados para venderlas, cuando sea efectuada por representantes o distribuidores, que las adquieran directamente de los fabricantes o importadores, siempre que no repercutan el impuesto y cumplan los requisitos que posteriormente se mencionarán. Se aplicará la misma norma por lo que toca a los ingresos derivados de la venta de productos distintos de las medicinas, siempre que no excedan del 10% de los que perciban en total; en caso contrario cubrirán el impuesto sobre la totalidad de dichos ingresos.
+III. La venta de medicinas a farmacias, boticas, droguerías y otros establecimientos autorizados para venderlas, cuando sea efectuada por representantes o distribuidores, que las adquieran directamente de los fabricantes o importadores, siempre que no repercutan el impuesto y cumplan los requisitos que posteriormente se mencionarán. Se aplicará la misma norma por lo que toca a los ingresos derivados de la venta de productos distintos de las medicinas, siempre que no excedan del 10% de los que perciban en total; en caso contrario cubrirán el impuesto sobre la totalidad de dichos ingresos.
 
 Los requisitos que deberán cumplir los causantes a que se refiere la presente fracción, son los siguientes:
 
-Que exista contrato escrito que los acredite como representantes o distribuidores de los fabricantes, laboratorios o importadores;
+a) Que exista contrato escrito que los acredite como representantes o distribuidores de los fabricantes, laboratorios o importadores;
 
-Que no realicen ventas al público; y
+b) Que no realicen ventas al público; y
 
-Que sus precios en la enajenación a boticas, farmacias, droguerías o cualesquier otro establecimiento autorizado para vender medicamentos, no excedan de los precios oficiales fijados para el efecto.
+c) Que sus precios en la enajenación a boticas, farmacias, droguerías o cualesquier otro establecimiento autorizado para vender medicamentos, no excedan de los precios oficiales fijados para el efecto.
 
 Los causantes a que la presente Fracción se refiere, para cubrir el impuesto en sus declaraciones mensuales, aplicarán a sus ingresos gravables el coeficiente de utilidad bruta o sea el porcentaje que representa la diferencia entre el precio de compra y el precio de venta, coeficiente o porcentaje que resulte del último estado de pérdidas y ganancias. La Tesorería General podrá revisar dicho estado de pérdidas y ganancias, para el efecto de fijar el coeficiente correcto. El coeficiente o porcentaje será aplicable tanto a la matriz como a las sucursales del causante.
 
@@ -383,9 +383,9 @@ La expedición de facturas será obligatoria en las operaciones celebradas entre
 
 Asimismo se considera que los ingresos derivados de las operaciones a las que se refiere el artículo 32, quedan gravados por esta Ley:
 
-Cuando una persona domiciliada dentro del territorio del Estado, los perciba por operaciones realizadas fuera del mismo, aún cuando sea por conducto de sus sucursales, despachos, bodegas, agencias, agentes o dependencias domiciliados fuera del territorio citado.
+I. Cuando una persona domiciliada dentro del territorio del Estado, los perciba por operaciones realizadas fuera del mismo, aún cuando sea por conducto de sus sucursales, despachos, bodegas, agencias, agentes o dependencias domiciliados fuera del territorio citado.
 
-Cuando los obtenga alguna persona domiciliada fuera del territorio del Estado que tenga dentro del mismo sucursales, agencias, despachos, bodegas o dependencias, por pagos efectuados por personas domiciliadas dentro del territorio del mismo.
+II. Cuando los obtenga alguna persona domiciliada fuera del territorio del Estado que tenga dentro del mismo sucursales, agencias, despachos, bodegas o dependencias, por pagos efectuados por personas domiciliadas dentro del territorio del mismo.
 
 En este caso las sucursales, agencias, despachos, bodegas o dependencias quedan obligadas al pago íntegro del impuesto causado.
 
@@ -413,177 +413,177 @@ El impuesto se causará a razón del 12 al millar sobre el monto total de los in
 
 No causan impuesto:
 
-Los ingresos obtenidos en los establecimientos que limitativamente se enumeran a continuación, y que en forma exclusiva operen con los artículos propios de su ramo:
+I. Los ingresos obtenidos en los establecimientos que limitativamente se enumeran a continuación, y que en forma exclusiva operen con los artículos propios de su ramo:
 
-Tortillerías, expendios de masa de maíz, molinos maquileros de nixtamal, molinos productores de masa de nixtamal, y molinos productores de harina de trigo o de maíz;
+a) Tortillerías, expendios de masa de maíz, molinos maquileros de nixtamal, molinos productores de masa de nixtamal, y molinos productores de harina de trigo o de maíz;
 
-Panaderías o fábricas de pan. Cuando estos establecimientos tengan venta de pasteles, deberán llevar la separación de ingresos prevista en el artículo 77 o de lo contrario causarán el impuesto sobre sus ingresos totales. No quedarán comprendidos en esta exención los ingresos provenientes de la enajenación de galletas y pastas de cualquier clase o denominación;
+b) Panaderías o fábricas de pan. Cuando estos establecimientos tengan venta de pasteles, deberán llevar la separación de ingresos prevista en el artículo 77 o de lo contrario causarán el impuesto sobre sus ingresos totales. No quedarán comprendidos en esta exención los ingresos provenientes de la enajenación de galletas y pastas de cualquier clase o denominación;
 
-Carnicerías;
+c) Carnicerías;
 
-Pescaderías y expendios de mariscos, cuando sus productos no se consuman en el mismo establecimiento;
+d) Pescaderías y expendios de mariscos, cuando sus productos no se consuman en el mismo establecimiento;
 
-Verdulerías y fruterías;
+e) Verdulerías y fruterías;
 
-Lecherías y plantas pasteurizadoras de leche;
+f) Lecherías y plantas pasteurizadoras de leche;
 
-Carbonerías;
+g) Carbonerías;
 
-Los establecimientos a que se refieren las fracciones II y III de este artículo;
+h) Los establecimientos a que se refieren las fracciones II y III de este artículo;
 
-Los ingresos obtenidos en puestos ubicados en la vía pública y en los mercados públicos, que reúnan los siguientes requisitos:
+II. Los ingresos obtenidos en puestos ubicados en la vía pública y en los mercados públicos, que reúnan los siguientes requisitos:
 
-Que causen los derechos municipales de mercados;
+a) Que causen los derechos municipales de mercados;
 
-Que no enajene bebidas que contengan alcohol, excepto cerveza en envase cerrado;
+b) Que no enajene bebidas que contengan alcohol, excepto cerveza en envase cerrado;
 
-Que su activo en mercancía no exceda de \$10,000 00 teniendo en cuenta las existencias en el puesto y las guardadas en el domicilio del propietario o en la bodega o en cualquier otro local.
+c) Que su activo en mercancía no exceda de \$10,000 00 teniendo en cuenta las existencias en el puesto y las guardadas en el domicilio del propietario o en la bodega o en cualquier otro local.
 
 No gozarán de esta exención los causantes establecidos en accesorias o locales en el interior o exterior de los mercados o en las calles adyacentes a los mismos;
 
-Los talleres de manufacturas, reposición o compostura, ubicados en puestos semifijos o fijos en el interior de los mercados públicos, siempre que reúnan los siguientes requisitos:
+III. Los talleres de manufacturas, reposición o compostura, ubicados en puestos semifijos o fijos en el interior de los mercados públicos, siempre que reúnan los siguientes requisitos:
 
-Que la herramienta y maquinaria que usen así como el valor de las materias primas o materiales accesorios que empleen, sean de su propiedad y no excedan de \$10,000 00;
+a) Que la herramienta y maquinaria que usen así como el valor de las materias primas o materiales accesorios que empleen, sean de su propiedad y no excedan de \$10,000 00;
 
-Que no ocupen personas que estén sujetas a contrato de trabajo, y que los mismos sean atendidos personalmente por el propietario Quedan incluidas dentro de esta franquicia las personas que exploten talleres familiares en locales que también usen como habitación, siempre que satisfagan los requisitos a que se refieren los inicios a) y b) de esta fracción;
+b) Que no ocupen personas que estén sujetas a contrato de trabajo, y que los mismos sean atendidos personalmente por el propietario Quedan incluidas dentro de esta franquicia las personas que exploten talleres familiares en locales que también usen como habitación, siempre que satisfagan los requisitos a que se refieren los inicios a) y b) de esta fracción;
 
-Los ingresos que procedan de la enajenación de los artículos siguientes:
+IV. Los ingresos que procedan de la enajenación de los artículos siguientes:
 
-Aguas purificadas, destiladas o potables, no gaseosas ni compuestas, así como el hielo y las aguas detinadas (sic) al riego;
+a) Aguas purificadas, destiladas o potables, no gaseosas ni compuestas, así como el hielo y las aguas detinadas (sic) al riego;
 
-Maíz, frijol, arroz y trigo, así como otras semillas que se utilicen en la alimentación humana, siempre que no se modifique su forma estado o composición;
+b) Maíz, frijol, arroz y trigo, así como otras semillas que se utilicen en la alimentación humana, siempre que no se modifique su forma estado o composición;
 
-Azúcar, mascabado, piloncillo y sal;
+c) Azúcar, mascabado, piloncillo y sal;
 
-Carbón vegetal, petróleo diáfano y tractolina;
+d) Carbón vegetal, petróleo diáfano y tractolina;
 
-Ganado porcino, cabrío, lanar y vacuno, con excepción de los toros y novillos de lidia;
+e) Ganado porcino, cabrío, lanar y vacuno, con excepción de los toros y novillos de lidia;
 
-Carnes en estado natural, frescas, refrigeradas o congeladas;
+f) Carnes en estado natural, frescas, refrigeradas o congeladas;
 
-Pescados y mariscos en estado natural, frescos, refrigerados o congelados;
+g) Pescados y mariscos en estado natural, frescos, refrigerados o congelados;
 
-Aves de corral y huevos;
+h) Aves de corral y huevos;
 
-Legumbres, verduras y frutas en estado natural, siempre que no se modifique su forma, estado o composición;
+i) Legumbres, verduras y frutas en estado natural, siempre que no se modifique su forma, estado o composición;
 
-Tortillas, masa de nixtamal, harina de maíz y pan, excepto pastel;
+j) Tortillas, masa de nixtamal, harina de maíz y pan, excepto pastel;
 
-Leche natural, condensada, evaporada, deshidratada, rehidratada o enlatada;
+k) Leche natural, condensada, evaporada, deshidratada, rehidratada o enlatada;
 
-Tabaco en rama;
+l) Tabaco en rama;
 
-Energía eléctrica;
+m) Energía eléctrica;
 
-Gas destinado a uso doméstico y gas industrial, siempre que por su enajenación el estado perciba alguna participación federal en el impuesto correspondiente.
+n) Gas destinado a uso doméstico y gas industrial, siempre que por su enajenación el estado perciba alguna participación federal en el impuesto correspondiente.
 
 Se entiende por gas industrial el derivado del petróleo conteniendo metano, etano propano y butano ciclo-propano, siempre que sea suministrado mediante tubería desde una población distinta a la de consumo.
 
 Los gases licuados como anhídrido carbónico, acetileno, argón, freón, (refirgerante) (sic), helio hidrógeno, nitrógeno, oxígeno, etc., pagarán el impuesto íntegro.
 
-Sombreros de palma y huaraches, excepto cuando estos artículos sean vendidos por establecimientos especializados en el comercio para el turismo nacional o extranjero;
+ñ) Sombreros de palma y huaraches, excepto cuando estos artículos sean vendidos por establecimientos especializados en el comercio para el turismo nacional o extranjero;
 
-Los ingresos que obtengan los vendedores ambulantes, siemper (sic) que satisfagan los requisitos siguiente (sic):
+V. Los ingresos que obtengan los vendedores ambulantes, siemper (sic) que satisfagan los requisitos siguiente (sic):
 
-Que las mercancías que enajenen sean de su propiedad;
+a) Que las mercancías que enajenen sean de su propiedad;
 
-Que efectúen las ventas directamente al consumidor;
+b) Que efectúen las ventas directamente al consumidor;
 
-Que su activo, formado por el valor de las mercancías, muebles o enseres, no exceda de \$5,000.00;
+c) Que su activo, formado por el valor de las mercancías, muebles o enseres, no exceda de \$5,000.00;
 
-Que no utilicen para sus operaciones vehículos de motor;
+d) Que no utilicen para sus operaciones vehículos de motor;
 
-Los ingresos que procedan de la venta de bienes que representen inversiones de capital fijo; de aportaciones de capital; de la enajenación de porciones en las sociedades de personas, y de la distribución entre los socios del haber social, en los casos de disolución de sociedades;
+VI. Los ingresos que procedan de la venta de bienes que representen inversiones de capital fijo; de aportaciones de capital; de la enajenación de porciones en las sociedades de personas, y de la distribución entre los socios del haber social, en los casos de disolución de sociedades;
 
-Los ingresos que obtengan los agricultores y los ganaderos de la venta de primera mano de los productos no industrializados de sus ranchos, granjas o fincas agrícolas o ganderas (sic), con excepción de la enajenación de algodón, de flores cultivadas y de toros y novillos de lidia que pagarán el impuesto íntegro;
+VII. Los ingresos que obtengan los agricultores y los ganaderos de la venta de primera mano de los productos no industrializados de sus ranchos, granjas o fincas agrícolas o ganderas (sic), con excepción de la enajenación de algodón, de flores cultivadas y de toros y novillos de lidia que pagarán el impuesto íntegro;
 
-Los ingresos obtenidos por la primera enajenación de mercancías gravadas por impuestos especiales sobre la producción, explotación o venta de primera mano, decretados por el Estado de Nuevo León o por la Federación, siempre que en este último caso el Estado perciba participación sobre los mismos.
+VIII. Los ingresos obtenidos por la primera enajenación de mercancías gravadas por impuestos especiales sobre la producción, explotación o venta de primera mano, decretados por el Estado de Nuevo León o por la Federación, siempre que en este último caso el Estado perciba participación sobre los mismos.
 
 Esta exención no se aplicará en los siguientes casos:
 
-Cuando las mercancías al ser enajenadas hayan sido sometidas a nuevos procedimientos de elaboración, transformación o adaptación, o no conserven el mismo estado y condiciones en que fueron gravadas por los impuestos especiales citados.
+a) Cuando las mercancías al ser enajenadas hayan sido sometidas a nuevos procedimientos de elaboración, transformación o adaptación, o no conserven el mismo estado y condiciones en que fueron gravadas por los impuestos especiales citados.
 
-Cuando los impuestos especiales recaigan sobre cualquier hecho generador distinto de la producción, explotación o venta de primera mano.
+b) Cuando los impuestos especiales recaigan sobre cualquier hecho generador distinto de la producción, explotación o venta de primera mano.
 
-A las enajenaciones de mercancías gravadas sólo con algún derecho.
+c) A las enajenaciones de mercancías gravadas sólo con algún derecho.
 
-A las enajenaciones de automóviles y camiones ensamblados en el país, efectuadas directamente al público en el local de la planta, en salas de exhibición o por conducto de algún concesionario.
+d) A las enajenaciones de automóviles y camiones ensamblados en el país, efectuadas directamente al público en el local de la planta, en salas de exhibición o por conducto de algún concesionario.
 
-A los ingresos percibidos por la industrialización y venta de minerales no metálicos. Se entiende por industrialización que sean molidos o triturados, calcinados, empacados y en general, que sean sometidos a cualquier proceso posterior al beneficio definido por el Reglamento de la Ley de Impuestos a la Minería.
+e) A los ingresos percibidos por la industrialización y venta de minerales no metálicos. Se entiende por industrialización que sean molidos o triturados, calcinados, empacados y en general, que sean sometidos a cualquier proceso posterior al beneficio definido por el Reglamento de la Ley de Impuestos a la Minería.
 
-A los ingresos que se obtengan en los cabarets, pulquerías, cantinas, piqueras y demás lugares en que se expendan bebidas embriagantes;
+f) A los ingresos que se obtengan en los cabarets, pulquerías, cantinas, piqueras y demás lugares en que se expendan bebidas embriagantes;
 
-Los sujetos que se dediquen a la edición, impresión, venta o alquiler de libros, periódicos, revistas o de láminas geográficas, anatómicas o artísticas, de música impresa que no sea en discos o cintas, únicamente por los ingresos provenientes de la producción, distribución y venta de las publicaciones;
+IX. Los sujetos que se dediquen a la edición, impresión, venta o alquiler de libros, periódicos, revistas o de láminas geográficas, anatómicas o artísticas, de música impresa que no sea en discos o cintas, únicamente por los ingresos provenientes de la producción, distribución y venta de las publicaciones;
 
-Los ingresos procedentes de la venta o del arrendamiento de bienes inmuebles y los derivados del arrendamiento de negociaciones comerciales, industriales o agrícolas.
+X. Los ingresos procedentes de la venta o del arrendamiento de bienes inmuebles y los derivados del arrendamiento de negociaciones comerciales, industriales o agrícolas.
 
 No quedan comprendidos en esta franquicia:
 
-Los ingresos provenientes del arrendamiento de casas o apartamientos amueblados, así como los destinados al hospedaje, ni aun cuando tales percepciones las obtengan las instituciones a que se refiere la Fracción XII de este Artículo:
+a) Los ingresos provenientes del arrendamiento de casas o apartamientos amueblados, así como los destinados al hospedaje, ni aun cuando tales percepciones las obtengan las instituciones a que se refiere la Fracción XII de este Artículo:
 
-Las ventas de lotes de terreno a los particulares en los panteones, verificadas por las personas dedicadas a dicha actividad;
+b) Las ventas de lotes de terreno a los particulares en los panteones, verificadas por las personas dedicadas a dicha actividad;
 
-Los negocios destinados al estacionamiento de autos y vehículos en general, y que operen con propósito de especulación mercantil o lucrativa;
+c) Los negocios destinados al estacionamiento de autos y vehículos en general, y que operen con propósito de especulación mercantil o lucrativa;
 
-Los ingresos procedentes de la enajenación de valores y de títulos de crédito;
+XI. Los ingresos procedentes de la enajenación de valores y de títulos de crédito;
 
-Los ingresos que provengan de operaciones efectuadas por Instituciones de Crédito y Organizaciones Auxiliares, de seguros y de fianzas, que sean propias de su objeto directo;
+XII. Los ingresos que provengan de operaciones efectuadas por Instituciones de Crédito y Organizaciones Auxiliares, de seguros y de fianzas, que sean propias de su objeto directo;
 
-Los ingresos obtenidos por los agentes de bolsa, agentes y corredores de valores, agentes y corresponsales de bancos, agentes de seguros, de fianzas y capitalización, siempre que dichas percepciones procedan de actividades propias de sus funciones;
+XIII. Los ingresos obtenidos por los agentes de bolsa, agentes y corredores de valores, agentes y corresponsales de bancos, agentes de seguros, de fianzas y capitalización, siempre que dichas percepciones procedan de actividades propias de sus funciones;
 
-Los ingresos obtenidos por las sociedades cooperativas de consumo, únicamente con motivo de las ventas hechas a sus socios;
+XIV. Los ingresos obtenidos por las sociedades cooperativas de consumo, únicamente con motivo de las ventas hechas a sus socios;
 
-Los ingreso (sic) por ventas de primera mano de petróleo y sus derivados efectuadas directamente por Pertóleos (sic) Mexicanos, por sus agencias o por los expendedores, siempre que cubran el impuesto especial establecido por la Ley de Hacienda del Estado;
+XV. Los ingreso (sic) por ventas de primera mano de petróleo y sus derivados efectuadas directamente por Pertóleos (sic) Mexicanos, por sus agencias o por los expendedores, siempre que cubran el impuesto especial establecido por la Ley de Hacienda del Estado;
 
-Los ingresos que perciban las empresa (sic) que hayan sido objeto de franquicias de acuerdo con la Ley de Fomento Industrial y Desarrollo Económico en vigor, en los términos de las declaratorias de exención dictadas por la Autoridad competente;
+XVI. Los ingresos que perciban las empresa (sic) que hayan sido objeto de franquicias de acuerdo con la Ley de Fomento Industrial y Desarrollo Económico en vigor, en los términos de las declaratorias de exención dictadas por la Autoridad competente;
 
-Los ingresos percibidos por los constructores de inmuebles para obras públicas, derivados de contratos celebrados con la Federación, Estados, Distrito Federal, Municipio y Organismos Descentralizados.
+XVII. Los ingresos percibidos por los constructores de inmuebles para obras públicas, derivados de contratos celebrados con la Federación, Estados, Distrito Federal, Municipio y Organismos Descentralizados.
 
 Esta exención no es aplicable a los ingresos obtenidos por el suministro, enajenación de bienes y prestación de servicios a las entidades y organismos mencionados, aún cuando se relacionen con la ejecución de obras públicas y se elaboren o adapten con sujeción a determinadas especificaciones. La exención tampoco ampara a los subcontratistas;
 
-Los ingresos obtenidos por establecimientos penitenciarios, de beneficencia y los de enseñanza pública o privada reconocidos por la Autoridad competente;
+XVIII. Los ingresos obtenidos por establecimientos penitenciarios, de beneficencia y los de enseñanza pública o privada reconocidos por la Autoridad competente;
 
-Los que procedan de cuotas de los miembros de las asocia- (sic);
+XIX. Los que procedan de cuotas de los miembros de las asocia- (sic);
 
-Los ingresos que obtengan las empresas de espectáculos y diversiones públicas, exclusivamente por la venta de boletos, comprobantes o contraseñas que permitan al público la entrada o el acceso al espectáculo o diversión, así como los que provengan de juegos permitidos con apuestas, loterías, rifas o sorteos, siempre que por estas actividades se cubran los gravámenes especiales establecidos por esta Ley o las Municipales correspondientes;
+XX. Los ingresos que obtengan las empresas de espectáculos y diversiones públicas, exclusivamente por la venta de boletos, comprobantes o contraseñas que permitan al público la entrada o el acceso al espectáculo o diversión, así como los que provengan de juegos permitidos con apuestas, loterías, rifas o sorteos, siempre que por estas actividades se cubran los gravámenes especiales establecidos por esta Ley o las Municipales correspondientes;
 
-Los ingresos que obtengan las empresas porteadoras por el transporte de personas o cosas;
+XXI. Los ingresos que obtengan las empresas porteadoras por el transporte de personas o cosas;
 
-Los ingresos percibidos por el alquiler o uso de aparatos fonoelectromecánicos;
+XXII. Los ingresos percibidos por el alquiler o uso de aparatos fonoelectromecánicos;
 
-Los ingresos que procedan de la prestación de servicios profesionales. No favorece esta excención (sic) a las empresas formadas por socios profesionistas que se encuentren organizada (sic) en forma mercantil, ni a lo (sic) profesionistas que actúen como empresarios;
+XXIII. Los ingresos que procedan de la prestación de servicios profesionales. No favorece esta excención (sic) a las empresas formadas por socios profesionistas que se encuentren organizada (sic) en forma mercantil, ni a lo (sic) profesionistas que actúen como empresarios;
 
-Los ingresos percibidos por las personas que cobren comisiones o corretajes, que constituyan formas de fijar sueldos y sobresueldos, cuando por éstos se pague el Impuesto sobre Nóminas;
+XXIV. Los ingresos percibidos por las personas que cobren comisiones o corretajes, que constituyan formas de fijar sueldos y sobresueldos, cuando por éstos se pague el Impuesto sobre Nóminas;
 
-Las empresas y sindicatos que perciban ingresos por la venta de artículos de consumo necesarios, siempre que satisfagan los requisitos siguientes:
+XXV. Las empresas y sindicatos que perciban ingresos por la venta de artículos de consumo necesarios, siempre que satisfagan los requisitos siguientes:
 
-Que operen exclusivamente con sus trabajadores, si se trata de empresas, o con sus agremiados, en el caso de sindicatos;
+a) Que operen exclusivamente con sus trabajadores, si se trata de empresas, o con sus agremiados, en el caso de sindicatos;
 
-Que las ventas no se efectúen a precio mayor del costo;
+b) Que las ventas no se efectúen a precio mayor del costo;
 
-Que el volumen de las ventas de mercancías no exceptuadas del pago del gravamen por este artículo, no exceda del 25% del importe total de los sueldos o salarios mensuales que se les paguen a los trabajadores de la empresa, o a los agremiados al sindicato de que se trate;
+c) Que el volumen de las ventas de mercancías no exceptuadas del pago del gravamen por este artículo, no exceda del 25% del importe total de los sueldos o salarios mensuales que se les paguen a los trabajadores de la empresa, o a los agremiados al sindicato de que se trate;
 
-Que presenten solicitud, acompañada de una relación de los artículos que pretenden vender, a la Tesorería General, y que el Ejecutivo declare la exención correspondiente;
+d) Que presenten solicitud, acompañada de una relación de los artículos que pretenden vender, a la Tesorería General, y que el Ejecutivo declare la exención correspondiente;
 
-Los ingrsos (sic) obtenidos en los establecimientos comúnmente denominados tendajones, estanquillos o misceláneas, que reúnan los requisito (sic) ssiguientes (sic):
+XXVI. Los ingrsos (sic) obtenidos en los establecimientos comúnmente denominados tendajones, estanquillos o misceláneas, que reúnan los requisito (sic) ssiguientes (sic):
 
-Que estén atendidos directamente por el propietario.
+a) Que estén atendidos directamente por el propietario.
 
-Que su activo no exceda de \$10,000.00, ni sus ventas anuales de \$30,000.00.
+b) Que su activo no exceda de \$10,000.00, ni sus ventas anuales de \$30,000.00.
 
-Que preferentemente enajenen productos alimenticios.
+c) Que preferentemente enajenen productos alimenticios.
 
-Que las ventas se efectúen directamente al consumidor.
+d) Que las ventas se efectúen directamente al consumidor.
 
-Que no expendan bebidas alcohólicas, excepto cerveza.
+e) Que no expendan bebidas alcohólicas, excepto cerveza.
 
-Los ingresos obtenidos en los cafés, fondas, loncherías y cocinas económicas, que reúnan los siguientes requisitos:
+XXVII. Los ingresos obtenidos en los cafés, fondas, loncherías y cocinas económicas, que reúnan los siguientes requisitos:
 
-Que su activo no exceda de \$10,000.00 ni sus ventas anuales de \$30,000.00;
+a) Que su activo no exceda de \$10,000.00 ni sus ventas anuales de \$30,000.00;
 
-Que no expendan bebidas alcohólicas, excepto cerveza;
+b) Que no expendan bebidas alcohólicas, excepto cerveza;
 
-Los productos agrícolas y los subproductos industriales, que se empleen como materia prima en la elaboración de alimentos para animales.
+XXVIII. Los productos agrícolas y los subproductos industriales, que se empleen como materia prima en la elaboración de alimentos para animales.
 
 ###### Artículo 48.
 
@@ -601,19 +601,19 @@ Los establecimientos comprendidos en este artículo podrán ser gravados, ademá
 
 Para los efectos de esta Ley no se consideran ingresos gravables, en los términos de la fracción I del Artículo 32:
 
-Los gastos por seguros, acarreos, fletes, empaques, envolturas, envases exteriores, impuestos, derechos y otros semejantes que haga el vendedor con motivo del envío de las mercancías, siempre que éstos se carguen al comprador, sin que se altere el importe de dichos gastos complementarios. No se aplicará lo dispuesto en esta fracción cuando el precio se pacte libre de gastos para el comprador;
+I. Los gastos por seguros, acarreos, fletes, empaques, envolturas, envases exteriores, impuestos, derechos y otros semejantes que haga el vendedor con motivo del envío de las mercancías, siempre que éstos se carguen al comprador, sin que se altere el importe de dichos gastos complementarios. No se aplicará lo dispuesto en esta fracción cuando el precio se pacte libre de gastos para el comprador;
 
-Los descuentos y bonificaciones hechos por el vendedor al comprador;
+II. Los descuentos y bonificaciones hechos por el vendedor al comprador;
 
-Los que se reintegren con motivo de la devolución de mercancías, en los casos en que las enajenaciones se rescindan total o parcialmente.
+III. Los que se reintegren con motivo de la devolución de mercancías, en los casos en que las enajenaciones se rescindan total o parcialmente.
 
 ###### Artículo 51.
 
 No se consideran ingresos gravables los que provengan del reintegro o del anticipo que haga la persona que reciba el servicio a quien los presta, de los gastos, que sean ocasionados por servicios complementarios del principal, siempre que se haga por cuenta del cliente y reúnan los siguientes requisitos:
 
-Que el prestador del servicio principal no pueda proporcionar directamente los servicios complementarios;
+I. Que el prestador del servicio principal no pueda proporcionar directamente los servicios complementarios;
 
-Que el prestador del servicio principal no altere los precios de los servicios complementarios al cargarlos en cuenta al cliente.
+II. Que el prestador del servicio principal no altere los precios de los servicios complementarios al cargarlos en cuenta al cliente.
 
 ###### Artículo 52.
 
@@ -649,9 +649,9 @@ Los contribuyentes por iniciativa propia no podrán hacer las rectificaciones a 
 
 Para los efectos de este impuesto se consideran oficinas recaudadoras:
 
-La Tesorería General del Estado, en el Municipio de Monterrey, y
+I. La Tesorería General del Estado, en el Municipio de Monterrey, y
 
-Las Oficinas Recaudadoras del Estado dentro de sus respectivas jurisdicciones, en los demás Municipios del mismo.
+II. Las Oficinas Recaudadoras del Estado dentro de sus respectivas jurisdicciones, en los demás Municipios del mismo.
 
 ###### Artículo 58.
 
@@ -725,11 +725,11 @@ Las declaraciones deberán hacerse de acuerdo con las formas aprobadas por la Te
 
 La (sic) declaraciones deberán ser firmadas:
 
-Por el propietario o su apoderado y por el contador si lo hubiere, cuando se trate de negociaciones propiedad de personas físicas;
+I. Por el propietario o su apoderado y por el contador si lo hubiere, cuando se trate de negociaciones propiedad de personas físicas;
 
-Por el contador de la empresa y por el gerente, o por el director o administrador, y en defecto de éstos, por el funcionario de la empresa autorizado por el consejo de administración; o si no existe consejo, por el administrador único cuando se trate de sociedades;
+II. Por el contador de la empresa y por el gerente, o por el director o administrador, y en defecto de éstos, por el funcionario de la empresa autorizado por el consejo de administración; o si no existe consejo, por el administrador único cuando se trate de sociedades;
 
-Por el gerente o encargado de la sucursal y por el contador si lo hubiere, cuando se trate de sucursales ubicadas en jurisdicción fiscal distinta a la de matriz. Si la sucursal se encuentra en la misa jurisdicción fiscal de la matriz, las declaraciones serán firmadas, en su caso, por las personas a que se refieren las dos fracciones anteriores.
+III. Por el gerente o encargado de la sucursal y por el contador si lo hubiere, cuando se trate de sucursales ubicadas en jurisdicción fiscal distinta a la de matriz. Si la sucursal se encuentra en la misa jurisdicción fiscal de la matriz, las declaraciones serán firmadas, en su caso, por las personas a que se refieren las dos fracciones anteriores.
 
 ###### Artículo 74.
 
@@ -745,31 +745,31 @@ Las diferencias de impuesto y de recargos descubiertas por la Autoridad, con mot
 
 Son obligaciones de los Causantes:
 
-Empadronarse, declarar y pagar el impuesto, en los términos de los capítulos anteriores;
+I. Empadronarse, declarar y pagar el impuesto, en los términos de los capítulos anteriores;
 
-Firmar todos los documentos previstos por esta Ley, bajo protesta de decir verdad;
+II. Firmar todos los documentos previstos por esta Ley, bajo protesta de decir verdad;
 
-Cuando sus ingresos anuales excedan de \$150,000.00, deberán llevar los siguientes libros autorizados de contabilidad: libro de inventarios y balances, libro general de diario y libro mayor o de cuentas corrientes;
+III. Cuando sus ingresos anuales excedan de \$150,000.00, deberán llevar los siguientes libros autorizados de contabilidad: libro de inventarios y balances, libro general de diario y libro mayor o de cuentas corrientes;
 
-Cuando los ingresos anuales sean hasta de \$150,000.00 los causantes deberán llevar solamente un libro de ingresos y egresos autorizado.
+IV. Cuando los ingresos anuales sean hasta de \$150,000.00 los causantes deberán llevar solamente un libro de ingresos y egresos autorizado.
 
 Los causantes que disfruten de reducciones o exenciones del impuesto que establece este capítulo y al mismo tiempo gocen de exenciones sobre el impuesto federal correspondiente en condiciones distintas, deberán llevar un libro autorizado por la Tesorería General, en el cual se separen las ventas gravadas o exentas por lo que se refiere al impuesto estatal;
 
-Los causantes comprendidos en la fracción IV del artículo 32 de esta Ley, deberán llevar únicamente el libro de ingresos y egresos, cualquiera que sea el monto de sus percepciones;
+V. Los causantes comprendidos en la fracción IV del artículo 32 de esta Ley, deberán llevar únicamente el libro de ingresos y egresos, cualquiera que sea el monto de sus percepciones;
 
-Los asientos correspondientes a las operaciones efectuadas deberán registrarse en los libros autorizados, dentro de los 60 días siguientes a la fecha en que hayan sido realizadas, indicando las circunstancias y carácter de cada operación y el resultado que produzca a su cargo o descargo.
+VI. Los asientos correspondientes a las operaciones efectuadas deberán registrarse en los libros autorizados, dentro de los 60 días siguientes a la fecha en que hayan sido realizadas, indicando las circunstancias y carácter de cada operación y el resultado que produzca a su cargo o descargo.
 
 Los ingresos obtenidos de las operaciones antes mencionadas deberán ser registrados dentro de los días 1o al 20 del mes siguiente al en que se hayan percibido; esta última obligación podrá ser cumplida potestativamente por los contribuyentes en un libro auxiliar que se denominará "Libro Especial de Ingresos" y que deberá ser autorizado gratuitamente por la oficina recaudadora de la jurisdicción del causante.
 
 En las sucursales, dependencias o agencias de los contribuyentes deberá llevarse el "Libro Especial de Ingresos", salvo que en los auxiliares que lleven se cumpla con la obligación de registrar los ingresos dentro del plazo señalado;
 
-Conservar los libros que están obligados a llevar de acuerdo con esta Ley y la documentación relativa, en el domicilio señalado en la solicitud de cédula de empadronamiento;
+VII. Conservar los libros que están obligados a llevar de acuerdo con esta Ley y la documentación relativa, en el domicilio señalado en la solicitud de cédula de empadronamiento;
 
-Proporcionar a las Autoridades fiscales los datos o informaciones que se les soliciten, dentro del plazo que las mismas señalen;
+VIII. Proporcionar a las Autoridades fiscales los datos o informaciones que se les soliciten, dentro del plazo que las mismas señalen;
 
-Recibir las visitas de investigación y proporcionar a los auditores o a los investigadores, los datos, informes y documentos que soliciten para el deempeño (sic) de sus funciones;
+IX. Recibir las visitas de investigación y proporcionar a los auditores o a los investigadores, los datos, informes y documentos que soliciten para el deempeño (sic) de sus funciones;
 
-Conservar cinco años los libros de contabilidad, libros especiales fiscales y demás documentos probatorios relativos a las operaciones efectuadas.
+X. Conservar cinco años los libros de contabilidad, libros especiales fiscales y demás documentos probatorios relativos a las operaciones efectuadas.
 
 ###### Artículo 76.
 
@@ -779,15 +779,15 @@ En toda promoción, gestión, o solicitud que ante las oficinas públicas hagan 
 
 Los contribuyentes que obtengan ingresos exentos y gravados, deberán llevar en sus libros autorizados, cuenta por separado de dichos ingresos y en sus declaraciones mensuales:
 
-Manifestarán el total de sus ingresos;
+I. Manifestarán el total de sus ingresos;
 
-Deducirán del total de sus ingresos:
+II. Deducirán del total de sus ingresos:
 
-Los descuentos, devoluciones y bonificaciones;
+a) Los descuentos, devoluciones y bonificaciones;
 
-Los ingresos exentos;
+b) Los ingresos exentos;
 
-Aplicarán al remanente las tasas del artículo 46.
+III. Aplicarán al remanente las tasas del artículo 46.
 
 ###### Artículo 78.
 
@@ -809,11 +809,11 @@ Con los datos y documentos a que se refiere el párrafo anterior, se ordenarán 
 
 Están obligados a retener y enterar el impuesto en los términos del artículo 67;
 
-Los usuarios de servicios técnicos, los arrendatarios de carros de ferrocarril y quienes paguen regalías, cuando los ingresos se perciban por causantes residentes fuera del Estado y provengan de operaciones realizadas o que surtan sus efectos en el territorio del Estado. Para este efecto, los retenedores enterarán el impuesto mediante una declaración adicional con su mismo número de cuenta, en la que manifestarán los pagos realizados, el monto del impuesto retenido, el nombre o razón social y el domicilio del causante;
+I. Los usuarios de servicios técnicos, los arrendatarios de carros de ferrocarril y quienes paguen regalías, cuando los ingresos se perciban por causantes residentes fuera del Estado y provengan de operaciones realizadas o que surtan sus efectos en el territorio del Estado. Para este efecto, los retenedores enterarán el impuesto mediante una declaración adicional con su mismo número de cuenta, en la que manifestarán los pagos realizados, el monto del impuesto retenido, el nombre o razón social y el domicilio del causante;
 
-La Lotería Nacional, por el impuesto correspondiente a las comisiones pagadas, por ventas de billetes de lotería;
+II. La Lotería Nacional, por el impuesto correspondiente a las comisiones pagadas, por ventas de billetes de lotería;
 
-Las personas residentes en el Estado, que paguen comisiones o remuneraciones por servicios dentro del Estado, por comisionistas, agentes o representantes radicados fuera del Estado. La retención se hará sobre el monto total de los ingresos que perciban los comisionistas, agentes o representantes.
+III. Las personas residentes en el Estado, que paguen comisiones o remuneraciones por servicios dentro del Estado, por comisionistas, agentes o representantes radicados fuera del Estado. La retención se hará sobre el monto total de los ingresos que perciban los comisionistas, agentes o representantes.
 
 ###### Artículo 82.
 
@@ -875,11 +875,11 @@ Los causantes que no soliciten su empadronamiento dentro del término establecid
 
 En caso de falta de presentación de las declaraciones mensuales de ingresos, dentro del plazo establecido en el artículo 67, se estará a lo siguiente:
 
-A partir del día 21 de cada mes, la oficina recaudadora requerirá al causante moroso para que presente en un plazo de tres días la declaración o declaraciones omitidas;
+I. A partir del día 21 de cada mes, la oficina recaudadora requerirá al causante moroso para que presente en un plazo de tres días la declaración o declaraciones omitidas;
 
-Tratándose de declaración o declaraciones omitidas que impliquen impuesto, si el causante las presenta de manera espontánea, pagará recargos del 2% por cada mes o fracción que haya transcurrido sin haberse hecho el pago correspondiente y sin que en ningún caso, el recargo pueda exceder del valor del impuesto que resulte omitido;
+II. Tratándose de declaración o declaraciones omitidas que impliquen impuesto, si el causante las presenta de manera espontánea, pagará recargos del 2% por cada mes o fracción que haya transcurrido sin haberse hecho el pago correspondiente y sin que en ningún caso, el recargo pueda exceder del valor del impuesto que resulte omitido;
 
-Cuando la declaración o declaraciones omitidas no impliquen ingresos, el causante será sancionado, en todos los casos, con multa de \$25.00 (veinticinco pesos) a \$1,000 00 (un mil pesos).
+III. Cuando la declaración o declaraciones omitidas no impliquen ingresos, el causante será sancionado, en todos los casos, con multa de \$25.00 (veinticinco pesos) a \$1,000 00 (un mil pesos).
 
 ###### Artículo 94.
 
@@ -911,13 +911,13 @@ Cuando se presuma que algún causante ha incurrido en defraudación fiscal, la o
 
 La Tesorería General revisará el informe de que habla el artículo anterior y lo notificará al contribuyente dándole un plazo de quince días para que presente la contestación, pruebas, y alegatos, los que serán examinados y si a su juicio está comprobada la defraudación, procederá a dictar resolución sobre:
 
-La imposición de multas que proceda;
+I. La imposición de multas que proceda;
 
-La cancelación del empadronamiento del causante presunto culpable y de la cédula respectiva;
+II. La cancelación del empadronamiento del causante presunto culpable y de la cédula respectiva;
 
-La clausura definitiva del negocio o empresa;
+III. La clausura definitiva del negocio o empresa;
 
-La denuncia, en su caso, de los hechos al Procurador General de Justicia del Estado para los efectos de que se ejercite la acción penal que corresponda.
+IV. La denuncia, en su caso, de los hechos al Procurador General de Justicia del Estado para los efectos de que se ejercite la acción penal que corresponda.
 
 Las resoluciones a que se refieren las tres primeras fracciones de este artículo, se ejecutarán después de los quince días de la fecha en que hayan sido notificadas al causante.
 
@@ -993,19 +993,19 @@ Para la recaudación de este impuesto se observarán las siguientes reglas:
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1999*
 
-Los enajenantes, comisionistas o cualquier persona que lleve a cabo las operaciones objeto de este impuesto deberán presentar un aviso dentro de los 15 días naturales siguientes de celebrada la operación, en las formas oficialmente aprobadas, ante las Oficinas Recaudadoras correspondientes. También podrá presentarse ante las instituciones bancarias autorizadas cuando se vaya a enterar el impuesto respectivo conjuntamente con el aviso. El aviso deberá ser firmado tanto por el vendedor, como por el comprador y contener los requisitos que establezca la Secretaría de Finanzas y Tesorería General del Estado.
+I. Los enajenantes, comisionistas o cualquier persona que lleve a cabo las operaciones objeto de este impuesto deberán presentar un aviso dentro de los 15 días naturales siguientes de celebrada la operación, en las formas oficialmente aprobadas, ante las Oficinas Recaudadoras correspondientes. También podrá presentarse ante las instituciones bancarias autorizadas cuando se vaya a enterar el impuesto respectivo conjuntamente con el aviso. El aviso deberá ser firmado tanto por el vendedor, como por el comprador y contener los requisitos que establezca la Secretaría de Finanzas y Tesorería General del Estado.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1999*
 
-La Autoridad Recaudadora, al tener conocimiento de operaciones objeto de este impuesto, se cerciorará de que se haya cubierto el impuesto respectivo dentro del plazo de los 30 días naturales siguientes de celebrada la operación, transcurrido dicho plazo sin que se hubiese efectuado el pago, la Autoridad procederá al cobro del importe del impuesto, a través del procedimiento administrativo de ejecución.
+II. La Autoridad Recaudadora, al tener conocimiento de operaciones objeto de este impuesto, se cerciorará de que se haya cubierto el impuesto respectivo dentro del plazo de los 30 días naturales siguientes de celebrada la operación, transcurrido dicho plazo sin que se hubiese efectuado el pago, la Autoridad procederá al cobro del importe del impuesto, a través del procedimiento administrativo de ejecución.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1999*
 
-Tratándose de vehículos por los cuales deba pagarse el Impuesto Sobre Tenencia o Uso de Vehículos y derechos de control vehicular, no se aceptará el aviso a que se refiere la fracción I, de este artículo, si no se hubiere cubierto previamente el impuesto y los derechos mencionados.
+III. Tratándose de vehículos por los cuales deba pagarse el Impuesto Sobre Tenencia o Uso de Vehículos y derechos de control vehicular, no se aceptará el aviso a que se refiere la fracción I, de este artículo, si no se hubiere cubierto previamente el impuesto y los derechos mencionados.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1999*
 
-Las personas físicas o morales que realicen actividades empresariales, dedicadas a la compraventa de vehículos usados, deberán presentar el aviso a que se refiere la fracción I de este artículo, dentro del término señalado, no obstante que la operación correspondiente no genere el pago del impuesto.
+IV. Las personas físicas o morales que realicen actividades empresariales, dedicadas a la compraventa de vehículos usados, deberán presentar el aviso a que se refiere la fracción I de este artículo, dentro del término señalado, no obstante que la operación correspondiente no genere el pago del impuesto.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 1999*
 
@@ -1017,11 +1017,11 @@ El Estado podrá celebrar Convenios de Colaboración con los Municipios, a fin d
 
 Son solidariamente responsables del pago de este Impuesto, hasta por el valor comercial del vehículo:
 
-Los enajenantes, cuando no se dé el aviso oportunamente, resulten falsos los datos proporcionados y no se localice al comprador.
+I. Los enajenantes, cuando no se dé el aviso oportunamente, resulten falsos los datos proporcionados y no se localice al comprador.
 
-Los comisionistas, o cualquier otra persona que intervenga en las operaciones, salvo que demuestre fehacientemente que presentaron el aviso y anexos respectivos en las formas oficiales aprobadas, ante la Oficina Recaudadora correspondiente.
+II. Los comisionistas, o cualquier otra persona que intervenga en las operaciones, salvo que demuestre fehacientemente que presentaron el aviso y anexos respectivos en las formas oficiales aprobadas, ante la Oficina Recaudadora correspondiente.
 
-Los empleados o Funcionarios Públicos que autoricen cualquier trámite definitivo, de los referidos en éste Capítulo, sin haberse cerciorado del pago de este impuesto.
+III. Los empleados o Funcionarios Públicos que autoricen cualquier trámite definitivo, de los referidos en éste Capítulo, sin haberse cerciorado del pago de este impuesto.
 
 #### Capítulo CUARTO · Del Impuesto por Obtención de Premios
 
@@ -1087,11 +1087,11 @@ Los organismos públicos descentralizados de la Administración Pública Federal
 
 Quienes entreguen los premios a que se refiere este capítulo, además de efectuar las retenciones de este impuesto, tendrán las siguiente (sic) obligaciones:
 
-Solicitar su inscripción en el Registro Estatal de Contribuyentes de la Secretaría de Finanzas y Tesorería General del Estado, en su carácter de retenedores, utilizando para tales efectos las formas aprobadas. Las personas morales estarán obligadas a entregar una copia del acta o documento constitutivo.
+I. Solicitar su inscripción en el Registro Estatal de Contribuyentes de la Secretaría de Finanzas y Tesorería General del Estado, en su carácter de retenedores, utilizando para tales efectos las formas aprobadas. Las personas morales estarán obligadas a entregar una copia del acta o documento constitutivo.
 
-Proporcionar, cuando así lo solicite el interesado, constancia de retención del impuesto a la persona que obtenga el premio.
+II. Proporcionar, cuando así lo solicite el interesado, constancia de retención del impuesto a la persona que obtenga el premio.
 
-Conservar la documentación relacionada con las constancias y las retenciones de este impuesto, por plazo de cinco años, a disposición de la Secretaría de Finanzas y Tesorería General del Estado.
+III. Conservar la documentación relacionada con las constancias y las retenciones de este impuesto, por plazo de cinco años, a disposición de la Secretaría de Finanzas y Tesorería General del Estado.
 
 #### Capítulo QUINTO · De los Impuestos Ecológicos
 
@@ -1141,19 +1141,19 @@ El pago de este impuesto deberá efectuarse mediante declaración mensual, a má
 
 Son obligaciones de los contribuyentes de este impuesto las siguientes:
 
-Inscribirse en el Registro Estatal de Contribuyentes y presentar la autorización de impacto ambiental expedida por la autoridad competente;
+I. Inscribirse en el Registro Estatal de Contribuyentes y presentar la autorización de impacto ambiental expedida por la autoridad competente;
 
-Las personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades objeto del impuesto, deberán registrar domicilio dentro del Estado;
+II. Las personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades objeto del impuesto, deberán registrar domicilio dentro del Estado;
 
-Llevar un registro de extracción en el que se hará constar diariamente la cantidad en metros cúbicos de material que se extraiga;
+III. Llevar un registro de extracción en el que se hará constar diariamente la cantidad en metros cúbicos de material que se extraiga;
 
-Presentar las declaraciones del impuesto, enterar y pagar el impuesto correspondiente en la forma y los términos previstos en esta Sección;
+IV. Presentar las declaraciones del impuesto, enterar y pagar el impuesto correspondiente en la forma y los términos previstos en esta Sección;
 
-Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto;
+V. Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto;
 
-Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, los informes, documentos, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto, así como del resto de las obligaciones a su cargo en términos de la presente Sección; y
+VI. Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, los informes, documentos, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto, así como del resto de las obligaciones a su cargo en términos de la presente Sección; y
 
-Las demás que se señalen en esta ley y los demás ordenamientos aplicables.
+VII. Las demás que se señalen en esta ley y los demás ordenamientos aplicables.
 
 ##### Sección II · Del Impuesto por la Emisión de Contaminantes a la Atmósfera
 
@@ -1165,15 +1165,15 @@ Son objeto de este impuesto las emisiones a la atmósfera de contaminantes gener
 
 Se considera emisión a la atmósfera, la expulsión directa de los siguientes contaminantes que afecten la calidad del aire:
 
-Partículas Menores a 10 micrómetros (PM10);
+I. Partículas Menores a 10 micrómetros (PM10);
 
-Partículas Menores a 2.5 micrómetros (PM2.5);
+II. Partículas Menores a 2.5 micrómetros (PM2.5);
 
-Partículas Suspendidas Totales (PST);
+III. Partículas Suspendidas Totales (PST);
 
-Óxidos de Nitrógeno; y
+IV. Óxidos de Nitrógeno; y
 
-Dióxido de Azufre.
+V. Dióxido de Azufre.
 
 ###### Artículo 125.
 
@@ -1213,25 +1213,25 @@ El pago de este impuesto deberá efectuarse mediante declaración mensual, a má
 
 Son obligaciones de los contribuyentes de este impuesto las siguientes:
 
-Inscribirse en el Registro Estatal de Contribuyentes;
+I. Inscribirse en el Registro Estatal de Contribuyentes;
 
-Las personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades objeto del impuesto, deberán registrar domicilio dentro del Estado;
+II. Las personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades objeto del impuesto, deberán registrar domicilio dentro del Estado;
 
-Llevar un Registro de Emisiones Contaminantes, en el cual deberán consignar lo siguiente:
+III. Llevar un Registro de Emisiones Contaminantes, en el cual deberán consignar lo siguiente:
 
-Cálculo de las emisiones a la atmósfera realizado en cumplimiento de lo dispuesto en la presente Ley;
+a) Cálculo de las emisiones a la atmósfera realizado en cumplimiento de lo dispuesto en la presente Ley;
 
-En su caso, datos de concentración resultantes de los monitoreos o equipos de medición instalados; y
+b) En su caso, datos de concentración resultantes de los monitoreos o equipos de medición instalados; y
 
-Cualquier otro que se establezca mediante publicación reglamentaria por parte de la Secretaría de Finanzas y Tesorería General del Estado o de la Secretaría de Medio Ambiente.
+c) Cualquier otro que se establezca mediante publicación reglamentaria por parte de la Secretaría de Finanzas y Tesorería General del Estado o de la Secretaría de Medio Ambiente.
 
-Presentar las declaraciones del impuesto, enterar y pagar el impuesto correspondiente en la forma y los términos previstos en esta Sección;
+IV. Presentar las declaraciones del impuesto, enterar y pagar el impuesto correspondiente en la forma y los términos previstos en esta Sección;
 
-Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto;
+V. Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto;
 
-Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, los informes, documentos, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto, así como del resto de las obligaciones a su cargo en términos de la presente Sección; y
+VI. Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, los informes, documentos, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto, así como del resto de las obligaciones a su cargo en términos de la presente Sección; y
 
-Las demás que se señalen en esta ley y los demás ordenamientos aplicables.
+VII. Las demás que se señalen en esta ley y los demás ordenamientos aplicables.
 
 ##### Sección III · Del Impuesto por la Emisión de Contaminantes en el Agua
 
@@ -1259,7 +1259,7 @@ Es base de este impuesto la cantidad en metros cúbicos de agua afectados, expre
 
 Se toma como base lo dispuesto en la NOM-001-SEMARNAT-1996, la cual establece los niveles máximos permisibles de contaminantes en las descargas en aguas y bienes nacionales.
 
-Contaminantes básicos:
+a) Contaminantes básicos:
 
 Contaminante Cantidad de miligramos por litro por metro cúbico
 
@@ -1273,7 +1273,7 @@ Nitrógeno total 25
 
 Fósforo total 10
 
-Contaminantes por metales pesados y cianuros:
+b) Contaminantes por metales pesados y cianuros:
 
 Contaminante Cantidad de miligramos por litro por metro cúbico
 
@@ -1319,19 +1319,19 @@ El pago de este impuesto deberá efectuarse mediante declaración mensual, a má
 
 Son obligaciones de los sujetos del impuesto las siguientes:
 
-Inscribirse en el Registro Estatal de Contribuyentes;
+I. Inscribirse en el Registro Estatal de Contribuyentes;
 
-Las personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades objeto del impuesto, deberán registrar domicilio dentro del Estado;
+II. Las personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades objeto del impuesto, deberán registrar domicilio dentro del Estado;
 
-Llevar un registro específico de las sustancias contaminantes mencionadas en esta Sección, que sean adquiridas y utilizadas en los procesos de producción, su uso y destino, así como las cantidades que en estado físico sólido, semisólido o líquido se vertieron en el agua;
+III. Llevar un registro específico de las sustancias contaminantes mencionadas en esta Sección, que sean adquiridas y utilizadas en los procesos de producción, su uso y destino, así como las cantidades que en estado físico sólido, semisólido o líquido se vertieron en el agua;
 
-Presentar las declaraciones del impuesto, enterar y pagar el impuesto correspondiente en la forma y los términos previstos en esta Sección;
+IV. Presentar las declaraciones del impuesto, enterar y pagar el impuesto correspondiente en la forma y los términos previstos en esta Sección;
 
-Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto;
+V. Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto;
 
-Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, los informes, documentos, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto, así como del resto de las obligaciones a su cargo en términos de la presente Sección; y
+VI. Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, los informes, documentos, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto, así como del resto de las obligaciones a su cargo en términos de la presente Sección; y
 
-Las demás que se señalen en esta ley y los demás ordenamientos aplicables.
+VII. Las demás que se señalen en esta ley y los demás ordenamientos aplicables.
 
 ##### Sección IV · Del Impuesto por la Emisión de Contaminantes en el Subsuelo y/o Suelo
 
@@ -1355,9 +1355,9 @@ La Federación, el Estado y los Municipios, los organismos descentralizados fede
 
 Son base de este impuesto:
 
-Los contaminantes vertidos al subsuelo y/o suelo afectados, de miligramos por kilogramo, base seca, obtenidos de muestras que se realicen conforme a las Normas Oficiales Mexicanas en cada cien metros cuadrados de terreno, de acuerdo con lo siguiente:
+I. Los contaminantes vertidos al subsuelo y/o suelo afectados, de miligramos por kilogramo, base seca, obtenidos de muestras que se realicen conforme a las Normas Oficiales Mexicanas en cada cien metros cuadrados de terreno, de acuerdo con lo siguiente:
 
-Subsuelos o suelos contaminados por hidrocarburos:
+a) Subsuelos o suelos contaminados por hidrocarburos:
 
 Las muestras para determinar la cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno, se obtendrán conforme a la Norma Oficial Mexicana NOM-138-SEMARNAT/SSA1-2012: "Límites máximos permisibles de hidrocarburos en suelos y lineamientos para el muestreo en la caracterización y especificaciones para la remediación".
 
@@ -1383,7 +1383,7 @@ Benzo[k]fluoranteno 8
 
 Indeno (1, 2, 3-cd) pireno 2
 
-Subsuelos y/o suelos contaminados por: arsénico, bario, berilio, cadmio, cromo hexavalente, mercurio, níquel, plata, plomo, selenio, talio y vanadio.
+b) Subsuelos y/o suelos contaminados por: arsénico, bario, berilio, cadmio, cromo hexavalente, mercurio, níquel, plata, plomo, selenio, talio y vanadio.
 
 Las muestras para determinar la cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno, se obtendrán conforme a la Norma Oficial Mexicana NOM-147-SEMARNAT/SSA1-2004: "Que establece criterios para determinar las concentraciones de remediación de suelos contaminados por arsénico, bario, berilio, cadmio, cromo hexavalente, mercurio, níquel, plata, plomo, selenio, talio y vanadio".
 
@@ -1413,7 +1413,7 @@ Talio 5.2
 
 Vanadio 78
 
-Los desechos orgánicos o inorgánicos vertidos en el suelo por kilogramo en cada cien metros cuadrados de terreno afectado.
+II. Los desechos orgánicos o inorgánicos vertidos en el suelo por kilogramo en cada cien metros cuadrados de terreno afectado.
 
 Si el subsuelo y/o suelo fueren contaminados con dos o más sustancias de las mencionadas en este artículo, la cuota se pagará por cada contaminante.
 
@@ -1437,19 +1437,19 @@ El pago de este impuesto deberá efectuarse mediante declaración mensual, a má
 
 Son obligaciones de los sujetos del impuesto las siguientes:
 
-Inscribirse en el Registro Estatal de Contribuyentes;
+I. Inscribirse en el Registro Estatal de Contribuyentes;
 
-Las personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades objeto del impuesto, deberán registrar domicilio dentro del Estado;
+II. Las personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades objeto del impuesto, deberán registrar domicilio dentro del Estado;
 
-Llevar un registro específico de las sustancias contaminantes mencionadas en esta Sección, que sean adquiridas y utilizadas en los procesos de producción, su uso y destino;
+III. Llevar un registro específico de las sustancias contaminantes mencionadas en esta Sección, que sean adquiridas y utilizadas en los procesos de producción, su uso y destino;
 
-Presentar las declaraciones del impuesto, enterar y pagar el impuesto correspondiente en la forma y los términos previstos en esta Sección;
+IV. Presentar las declaraciones del impuesto, enterar y pagar el impuesto correspondiente en la forma y los términos previstos en esta Sección;
 
-Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto;
+V. Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto;
 
-Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, los informes, documentos, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto, así como del resto de las obligaciones a su cargo en términos de la presente Sección; y
+VI. Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, los informes, documentos, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto, así como del resto de las obligaciones a su cargo en términos de la presente Sección; y
 
-Las demás que se señalen en esta ley y los demás ordenamientos aplicables.
+VII. Las demás que se señalen en esta ley y los demás ordenamientos aplicables.
 
 ##### Sección V · Supletoriedad, Facultades y Responsabilidades
 
@@ -1469,9 +1469,9 @@ Las disposiciones a que se refiere este Capítulo se establecen sin perjuicio de
 
 Para efectos del presente Capítulo, para determinar la base gravable las autoridades fiscales podrán considerar:
 
-Los libros y registros sean cual fuera su denominación, que los sujetos obligados al pago de los impuestos establecidos en este Capítulo deban llevar conforme a las disposiciones legales sean de carácter fiscal, mercantil o para dar cumplimiento a las Normas Oficiales Mexicanas en materia de ecología y medio ambiente; y
+I. Los libros y registros sean cual fuera su denominación, que los sujetos obligados al pago de los impuestos establecidos en este Capítulo deban llevar conforme a las disposiciones legales sean de carácter fiscal, mercantil o para dar cumplimiento a las Normas Oficiales Mexicanas en materia de ecología y medio ambiente; y
 
-Cuando no sea posible determinar la base gravable en los términos de la fracción anterior, las autoridades fiscales podrán estimar los impuestos establecidos en este Capítulo, a partir de las Manifestaciones de Impacto Ambiental, Cédulas de Operación Anual y demás documentos de carácter ambiental que los contribuyentes se encuentren obligados a generar.
+II. Cuando no sea posible determinar la base gravable en los términos de la fracción anterior, las autoridades fiscales podrán estimar los impuestos establecidos en este Capítulo, a partir de las Manifestaciones de Impacto Ambiental, Cédulas de Operación Anual y demás documentos de carácter ambiental que los contribuyentes se encuentren obligados a generar.
 
 ###### Artículo 138.
 
@@ -1511,11 +1511,11 @@ El impuesto que resulte de aplicar la tasa indicada en el artículo precedente, 
 
 Quienes se encuentren dentro de los supuestos del presente Capítulo, además de efectuar las retenciones de este impuesto, tendrán las siguientes obligaciones:
 
-Solicitar su inscripción en el Registro Estatal de Contribuyentes de la Secretaría de Finanzas y Tesorería General del Estado, en su carácter de retenedores, utilizando para tales efectos las formas aprobadas.
+I. Solicitar su inscripción en el Registro Estatal de Contribuyentes de la Secretaría de Finanzas y Tesorería General del Estado, en su carácter de retenedores, utilizando para tales efectos las formas aprobadas.
 
-Entregar una copia del acta o documento constitutivo.
+II. Entregar una copia del acta o documento constitutivo.
 
-Conservar la documentación relacionada con las retenciones de este impuesto, por un plazo no menor a cinco años, a disposición de la Secretaría de Finanzas y Tesorería General del Estado.
+III. Conservar la documentación relacionada con las retenciones de este impuesto, por un plazo no menor a cinco años, a disposición de la Secretaría de Finanzas y Tesorería General del Estado.
 
 ###### Artículo 139.
 
@@ -1537,19 +1537,19 @@ T A R I F A:
 
 Concepto: Cuota por cabe a:
 
-Sementales vacunos pura sangre. \$200.00
+I. Sementales vacunos pura sangre. \$200.00
 
-Hembras, igual clase que la anterior. \$100.00
+II. Hembras, igual clase que la anterior. \$100.00
 
-Vacunos en general. \$30.00
+III. Vacunos en general. \$30.00
 
-Equinos pura sangre. \$500.00
+IV. Equinos pura sangre. \$500.00
 
-Equinos en general. \$30.00
+V. Equinos en general. \$30.00
 
-Caprino. \$10.00
+VI. Caprino. \$10.00
 
-Porcino. \$60.00
+VII. Porcino. \$60.00
 
 ###### Artículo 143.
 
@@ -1573,25 +1573,25 @@ Los funcionarios encargados de llevar la fe pública, así como las Autoridades 
 
 Son obligaciones de los sujetos de este impuesto:
 
-Empadronarse en la Tesorería General, por conducto de la Oficina Recaudadora de su jurisdicción, dentro de los diez días siguientes al de iniciación de sus actividades, haciendo uso de las formas oficialmente aprobadas;
+I. Empadronarse en la Tesorería General, por conducto de la Oficina Recaudadora de su jurisdicción, dentro de los diez días siguientes al de iniciación de sus actividades, haciendo uso de las formas oficialmente aprobadas;
 
-Presentar ante las mismas Autoridades y dentro del término que se señala en la fracción anterior, los avisos de suspensión de actividades, traspaso o modificaciones al empadronamiento;
+II. Presentar ante las mismas Autoridades y dentro del término que se señala en la fracción anterior, los avisos de suspensión de actividades, traspaso o modificaciones al empadronamiento;
 
-Presentar dentro del mes de enero de cada año una manifestación en las formas oficialmente aprobadas, que contendrá cuando menos los siguientes datos:
+III. Presentar dentro del mes de enero de cada año una manifestación en las formas oficialmente aprobadas, que contendrá cuando menos los siguientes datos:
 
-\- Cantidad y clase de ganado al principiar el año a que se refiere la manifestación;
+a). - Cantidad y clase de ganado al principiar el año a que se refiere la manifestación;
 
-\- Número y clase de cabezas de ganado al finalizar el año;
+b). - Número y clase de cabezas de ganado al finalizar el año;
 
-\- Adquisiciones y número de nacimientos;
+c). - Adquisiciones y número de nacimientos;
 
-\- Cantidad de cabezas de ganado vendidas durante el año e importe de las mismas;
+d). - Cantidad de cabezas de ganado vendidas durante el año e importe de las mismas;
 
-\- Monto del impuesto pagado
+e). - Monto del impuesto pagado
 
-Pagar el impuesto en la forma que se señala en el presente Capítulo, y;
+IV. Pagar el impuesto en la forma que se señala en el presente Capítulo, y;
 
-Adoptar las medidas de control y someterse a los actos de vigilancia que para el pago de este impuesto establezca la Tesorería General.
+V. Adoptar las medidas de control y someterse a los actos de vigilancia que para el pago de este impuesto establezca la Tesorería General.
 
 #### Capítulo SEPTIMO · Del Impuesto sobre Venta de Gasolina y demás Derivados del Petróleo
 
@@ -1709,21 +1709,21 @@ Son obligaciones de los causantes de este impuesto:
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 1987*
 
-Presentar su aviso de inscripción ante la Secretaría de Finanzas y Tesorería General del Estado, dentro del mes siguiente al día en que inicien actividades por las cuales deban efectuar los pagos a que se refiere el artículo 154.
+I. Presentar su aviso de inscripción ante la Secretaría de Finanzas y Tesorería General del Estado, dentro del mes siguiente al día en que inicien actividades por las cuales deban efectuar los pagos a que se refiere el artículo 154.
 
 Tratándose de personas morales con residencia en el Estado, el aviso de inscripción deberá presentarse dentro del mes siguiente al día en que se firme su acta constitutiva;
 
 *REFORMADA, P.O. 23 DE DICIEMBRE DE 2021*
 
-Presentar ante las mismas autoridades y dentro del plazo que señala la fracción anterior, los avisos a que se refiere el artículo 28 del Código Fiscal del Estado.
+II. Presentar ante las mismas autoridades y dentro del plazo que señala la fracción anterior, los avisos a que se refiere el artículo 28 del Código Fiscal del Estado.
 
-Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señaldos (sic) al eefcto (sic);
+III. Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señaldos (sic) al eefcto (sic);
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2003*
 
-Los contribuyentes deberán presentar aviso de apertura o cierre de sucursales, bodegas, agencias u otras dependencias de la matriz, en la forma que al efecto apruebe la Secretaría de Finanzas y Tesorería General del Estado y pagarán el impuesto correspondiente en la declaración que presenta la matriz. Cuando la misma se encuentre fuera del territorio del Estado, deberá inscribirse una de las sucursales, para efectos del pago del impuesto correspondiente al territorio del Estado.
+IV. Los contribuyentes deberán presentar aviso de apertura o cierre de sucursales, bodegas, agencias u otras dependencias de la matriz, en la forma que al efecto apruebe la Secretaría de Finanzas y Tesorería General del Estado y pagarán el impuesto correspondiente en la declaración que presenta la matriz. Cuando la misma se encuentre fuera del territorio del Estado, deberá inscribirse una de las sucursales, para efectos del pago del impuesto correspondiente al territorio del Estado.
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 1999)
+V. (DEROGADA, P.O. 31 DE DICIEMBRE DE 1999)
 
 ###### Artículo 159 Bis.
 
@@ -1763,57 +1763,57 @@ La Secretaría de Finanzas y Tesorería General del Estado deberá intervenir en
 
 Están exentos del pago de este impuesto:
 
-Las erogaciones que se cubran por concepto de:
+I. Las erogaciones que se cubran por concepto de:
 
-\- Participación de los trabajadores en las utilidades de las empresas;
+a). - Participación de los trabajadores en las utilidades de las empresas;
 
-\- Indemnizaciones por riesgos o enfermedades profesionales, que se concedan de acuerdo con las leyes o contratos respectivos;
+b). - Indemnizaciones por riesgos o enfermedades profesionales, que se concedan de acuerdo con las leyes o contratos respectivos;
 
-\- Pensiones y jubilaciones en los casos de invalidez, vejez, cesantía y muerte;
+c). - Pensiones y jubilaciones en los casos de invalidez, vejez, cesantía y muerte;
 
-\- Indemnizaciones por rescición (sic) o terminación, que tengan su origen en la prestación de servicios personales subordinados;
+d). - Indemnizaciones por rescición (sic) o terminación, que tengan su origen en la prestación de servicios personales subordinados;
 
-\- Pagos por gastos funerarios;
+e). - Pagos por gastos funerarios;
 
 *REFORMADO, P.O. 26 DE DICIEMBRE DE 2003*
 
-\- Viáticos efectivamente erogados por cuenta del patrón y debidamente comprobados, en los mismos términos que para su deducibilidad requiere la ley del impuesto sobre la renta;
+f). - Viáticos efectivamente erogados por cuenta del patrón y debidamente comprobados, en los mismos términos que para su deducibilidad requiere la ley del impuesto sobre la renta;
 
 *REFORMADO, P.O. 17 DE FEBRERO DE 2004*
 
-\- Fondo de ahorro, despensas y alimentación;
+g). - Fondo de ahorro, despensas y alimentación;
 
 *REFORMADO, P.O. 10 DE OCTUBRE DE 2007*
 
-\- Las remuneraciones a personas discapacitadas.
+h). - Las remuneraciones a personas discapacitadas.
 
 Para efectos de esta Ley se entiende por persona discapacitada, la que tenga una deficiencia física, mental o sensorial, ya sea de naturaleza permanente o temporal, que limita la capacidad de ejercer una o más actividades esenciales de la vida diaria.
 
 El Centro de Evaluación de Habilidades y Actitudes Laborales del Sistema Estatal para el Desarrollo Integral de la Familia, es el organismo certificador de las habilidades laborales de las personas discapacitadas.
 
-Las erogaciones que efectúen:
+II. Las erogaciones que efectúen:
 
-\- (DEROGADO, P.O. 17 DE DICIEMBRE DE 2010)
+a). - (DEROGADO, P.O. 17 DE DICIEMBRE DE 2010)
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-\- Instituciones sin fines de lucro que realicen o promuevan asistencia social en cualquiera de sus formas, debidamente reconocidas como instituciones de beneficencia privada en los términos de la Ley de Beneficencia Privada para el Estado de Nuevo León.
+b). - Instituciones sin fines de lucro que realicen o promuevan asistencia social en cualquiera de sus formas, debidamente reconocidas como instituciones de beneficencia privada en los términos de la Ley de Beneficencia Privada para el Estado de Nuevo León.
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 1989*
 
-\- Cámaras de comercio, industria, agricultura, ganadería, pesca o propietarios de bienes raíces, sindicatos obreros, asociaciones patronales y colegios profesionales, así como los organismos que los agrupen;
+c). - Cámaras de comercio, industria, agricultura, ganadería, pesca o propietarios de bienes raíces, sindicatos obreros, asociaciones patronales y colegios profesionales, así como los organismos que los agrupen;
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
 
-\- Las Instituciones educativas con autorización o reconocimiento de validez oficial de estudios.
+d). - Las Instituciones educativas con autorización o reconocimiento de validez oficial de estudios.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-\- Asociaciones de servicio a la comunidad, sin fines de lucro, debidamente reconocidas como instituciones de beneficencia privada en los términos de la Ley de la Beneficencia Privada para el Estado de Nuevo León.
+e). - Asociaciones de servicio a la comunidad, sin fines de lucro, debidamente reconocidas como instituciones de beneficencia privada en los términos de la Ley de la Beneficencia Privada para el Estado de Nuevo León.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 1993*
 
-\- Las asociaciones religiosas.
+f). - Las asociaciones religiosas.
 
 ###### Artículo 160 Bis.
 
@@ -1821,21 +1821,21 @@ Las erogaciones que efectúen:
 
 La Tesorería General podrá estimar las erogaciones de los sujetos de este impuesto en los siguientes casos:
 
-Cuando no presenten sus declaraciones, no lleven los libros o registros que legalmente están obligados.
+I. Cuando no presenten sus declaraciones, no lleven los libros o registros que legalmente están obligados.
 
-Cuando por los informes que se obtengan se ponga de manifiesto que se han efectuado erogaciones gravadas que exceden del 3% de las declaradas por el causante.
+II. Cuando por los informes que se obtengan se ponga de manifiesto que se han efectuado erogaciones gravadas que exceden del 3% de las declaradas por el causante.
 
 Para practicar las estimaciones a que se refiere este Artículo, se tendrán en cuenta:
 
-Las erogaciones realizadas, declaradas en los últimos doce meses.
+a) Las erogaciones realizadas, declaradas en los últimos doce meses.
 
 *REFORMADO, P.O. 23 DE DICIEMBRE DE 2021*
 
-Las manifestaciones presentadas por concepto de Impuesto sobre la Renta, en el rubro de Sueldos y Salarios en la Declaración Anual.
+b) Las manifestaciones presentadas por concepto de Impuesto sobre la Renta, en el rubro de Sueldos y Salarios en la Declaración Anual.
 
 *REFORMADO, P.O. DE 26 DE DICIEMBRE DE 2001*
 
-Las actividades realizadas por el causante y otros datos que puedan utilizarse, obtenidos a través de las facultades de comprobación de la autoridad fiscal.
+c) Las actividades realizadas por el causante y otros datos que puedan utilizarse, obtenidos a través de las facultades de comprobación de la autoridad fiscal.
 
 ###### Artículo 160 Bis-1.
 
@@ -1867,9 +1867,9 @@ La constancia de la autorización al Contador Público para dictaminar estados f
 
 El dictamen que practique el contador público registrado, deberá reunir los requisitos del Artículo 52 del Código Fiscal del Estado y su revisión se sujetará a las siguientes formalidades del procedimiento:
 
-La autoridad fiscal en el ejercicio de sus facultades de comprobación, requerirá indistintamente al contador público registrado que elaboró el dictamen, al contribuyente revisado, o a los terceros relacionados con el contribuyente o responsable solidario.
+I. La autoridad fiscal en el ejercicio de sus facultades de comprobación, requerirá indistintamente al contador público registrado que elaboró el dictamen, al contribuyente revisado, o a los terceros relacionados con el contribuyente o responsable solidario.
 
-Tratándose del contador público registrado, la autoridad fiscal podrá solicitarle, por escrito con copia al contribuyente, lo siguiente:
+a) Tratándose del contador público registrado, la autoridad fiscal podrá solicitarle, por escrito con copia al contribuyente, lo siguiente:
 
 1.- Cualquier información que, conforme al Código deberá de estar incluida en los estados financieros dictaminados para efectos fiscales.
 
@@ -1879,11 +1879,11 @@ Tratándose del contador público registrado, la autoridad fiscal podrá solicit
 
 4.- La exhibición de los sistemas y registros contables y documentación original.
 
-Por lo que se refiere al contribuyente, la autoridad fiscalizadora estará facultada para requerir por escrito, con copia al contador público registrado, la información que se considere pertinente para cerciorarse del cumplimiento de sus obligaciones fiscales, así como la exhibición de sus sistemas y registros contables y documentación original correspondiente.
+b) Por lo que se refiere al contribuyente, la autoridad fiscalizadora estará facultada para requerir por escrito, con copia al contador público registrado, la información que se considere pertinente para cerciorarse del cumplimiento de sus obligaciones fiscales, así como la exhibición de sus sistemas y registros contables y documentación original correspondiente.
 
-Por lo que respecta a los terceros relacionados con los contribuyentes o responsables solidarios en los términos del Artículo 27 del Código Fiscal del Estado, la información y documentación que consideren necesaria para verificar si son ciertos los datos consignados en el dictamen.
+c) Por lo que respecta a los terceros relacionados con los contribuyentes o responsables solidarios en los términos del Artículo 27 del Código Fiscal del Estado, la información y documentación que consideren necesaria para verificar si son ciertos los datos consignados en el dictamen.
 
-En los términos del último párrafo del artículo 44 del Código Fiscal del Estado, se considera que se inicia el ejercicio de facultades de comprobación en relación con los contribuyentes que hayan presentado sus estados financieros dictaminados, cuando la autoridad fiscal competente lleve a cabo alguno de los actos señalados en los incisos b) y c) de la fracción anterior.
+II. En los términos del último párrafo del artículo 44 del Código Fiscal del Estado, se considera que se inicia el ejercicio de facultades de comprobación en relación con los contribuyentes que hayan presentado sus estados financieros dictaminados, cuando la autoridad fiscal competente lleve a cabo alguno de los actos señalados en los incisos b) y c) de la fracción anterior.
 
 ###### Artículo 160 Bis-5.
 
@@ -1977,13 +1977,13 @@ Se causará el impuesto en el momento en que ocurra el primero de cualquiera de 
 
 *REFORMADA, P. O. 30 DE DICIEMBRE DE 1998*
 
-Se efectúen las erogaciones por la prestación de los servicios gravados;
+I. Se efectúen las erogaciones por la prestación de los servicios gravados;
 
 *REFORMADA, P. O. 30 DE DICIEMBRE DE 1998*
 
-Se hagan exigibles las erogaciones por la prestación de los servicios gravados; o
+II. Se hagan exigibles las erogaciones por la prestación de los servicios gravados; o
 
-Se expida el comprobante de pago correspondiente.
+III. Se expida el comprobante de pago correspondiente.
 
 ###### Artículo 176.
 
@@ -2003,31 +2003,31 @@ Los sujetos de este impuesto tendrán las siguientes obligaciones:
 
 *REFORMADA, P. O. 30 DE DICIEMBRE DE 1998*
 
-Cubrir el impuesto y los accesorios a su cargo y enterarlo en los términos previstos en el artículo 176, utilizando las formas oficiales aprobadas por la Secretaría de Finanzas y Tesorería General del Estado;
+I. Cubrir el impuesto y los accesorios a su cargo y enterarlo en los términos previstos en el artículo 176, utilizando las formas oficiales aprobadas por la Secretaría de Finanzas y Tesorería General del Estado;
 
 *REFORMADA, P. O. 30 DE DICIEMBRE DE 1998*
 
-Trasladar dicho impuesto a las personas que reciban los servicios objeto del mismo. Se entenderá por traslado del impuesto, el cobro o cargo que el contribuyente debe hacer a dichas personas de un monto equivalente al impuesto establecido en este Capítulo;
+II. Trasladar dicho impuesto a las personas que reciban los servicios objeto del mismo. Se entenderá por traslado del impuesto, el cobro o cargo que el contribuyente debe hacer a dichas personas de un monto equivalente al impuesto establecido en este Capítulo;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-Llevar un registro contable de los servicios que presten, de las contraprestaciones que perciban o se hagan exigibles y de los comprobantes de pago que expidan, mencionados en este Capítulo;
+III. Llevar un registro contable de los servicios que presten, de las contraprestaciones que perciban o se hagan exigibles y de los comprobantes de pago que expidan, mencionados en este Capítulo;
 
 *REFORMADA, P. O. 30 DE DICIEMBRE DE 1998*
 
-Presentar ante la Secretaría de Finanzas y Tesorería General del Estado su aviso de inscripción, dentro del mes siguiente al día que inicien actividades por las cuales deban efectuar el pago del impuesto. Este aviso se presentará por cada uno de los establecimientos en donde se preste el servicio de hospedaje.
+IV. Presentar ante la Secretaría de Finanzas y Tesorería General del Estado su aviso de inscripción, dentro del mes siguiente al día que inicien actividades por las cuales deban efectuar el pago del impuesto. Este aviso se presentará por cada uno de los establecimientos en donde se preste el servicio de hospedaje.
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-Presentar ante las mismas autoridades y dentro del plazo que señala la fracción anterior, los avisos de cambio de nombre, denominación o razón social, cambio de domicilio, traslado, traspaso o suspensión de actividades;
+V. Presentar ante las mismas autoridades y dentro del plazo que señala la fracción anterior, los avisos de cambio de nombre, denominación o razón social, cambio de domicilio, traslado, traspaso o suspensión de actividades;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto;
+VI. Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto;
 
 *REFORMADA, P. O. 30 DE DICIEMBRE DE 1998*
 
-Presentar declaración mensual de los pagos que les corresponda efectuar. Esta obligación subsistirá aun cuando no se hayan realizado actividades gravadas o no hubiese cantidad alguna a enterar o cubrir, excepto cuando el contribuyente presente el aviso de suspensión respectivo.
+VII. Presentar declaración mensual de los pagos que les corresponda efectuar. Esta obligación subsistirá aun cuando no se hayan realizado actividades gravadas o no hubiese cantidad alguna a enterar o cubrir, excepto cuando el contribuyente presente el aviso de suspensión respectivo.
 
 ###### Artículo 178.
 
@@ -2169,17 +2169,17 @@ Están obligados a retener el impuesto que se cause, los productores o fabricant
 
 Para los efectos de esta Ley se consideran:
 
-Productores o fabricantes, las personas que elaboren bebidas alcohólicas o las mezclen, rectifiquen o amplíen.
+I. Productores o fabricantes, las personas que elaboren bebidas alcohólicas o las mezclen, rectifiquen o amplíen.
 
-Importadores, las personas que reciban del extranjero bebidas alcohólicas, ya sea en propiedad o en comisión, depósito, representación o por cualquier otro título.
+II. Importadores, las personas que reciban del extranjero bebidas alcohólicas, ya sea en propiedad o en comisión, depósito, representación o por cualquier otro título.
 
-Embotelladores, las personas que embasen (sic) bebidas alcohólicas por cuenta de terceros.
+III. Embotelladores, las personas que embasen (sic) bebidas alcohólicas por cuenta de terceros.
 
-Almacenistas, comisionistas o distribuidores, las personas que se dediquen a la venta de bebidas alcohólicas, cualquiera que sea su procedencia y operen con ellos al mayoreo, por cuenta propia o ajena.
+IV. Almacenistas, comisionistas o distribuidores, las personas que se dediquen a la venta de bebidas alcohólicas, cualquiera que sea su procedencia y operen con ellos al mayoreo, por cuenta propia o ajena.
 
-Porteadores, las personas que, habitual o accidentalmente transporten más de dieciocho litros de alcohol o de bebidas alcohólicas, cualquiera que sea el vehículo o medio que utilicen. Son aplicables los artículos 225 y 226 de esta Ley a estos causantes, y
+V. Porteadores, las personas que, habitual o accidentalmente transporten más de dieciocho litros de alcohol o de bebidas alcohólicas, cualquiera que sea el vehículo o medio que utilicen. Son aplicables los artículos 225 y 226 de esta Ley a estos causantes, y
 
-No se consideran como Almacenistas a los productores, fabricantes, rectificadores, mezcladores en frío y envasadores, por el almacenamiento que hagan de los productos que elaboren o manejen mientras conserven la propiedad de los mismos y el almacenamiento se haga dentro del recinto de la fábrica o la planta en que fueron elaborados.
+VI. No se consideran como Almacenistas a los productores, fabricantes, rectificadores, mezcladores en frío y envasadores, por el almacenamiento que hagan de los productos que elaboren o manejen mientras conserven la propiedad de los mismos y el almacenamiento se haga dentro del recinto de la fábrica o la planta en que fueron elaborados.
 
 ###### Artículo 211.
 
@@ -2219,13 +2219,13 @@ Unidad Fiscal hasta 1000 cc. \$ 3.50
 
 Están exentos del pago de este impuesto:
 
-Los productos medicinales con graduación alcohólica, cualquiera que ésta sea, que estén reconocidos como tales por la Secretaría de Salubridad y Asistencia.
+I. Los productos medicinales con graduación alcohólica, cualquiera que ésta sea, que estén reconocidos como tales por la Secretaría de Salubridad y Asistencia.
 
-La cerveza.
+II. La cerveza.
 
-El aguamiel y los productos elaborados de su fermentación.
+III. El aguamiel y los productos elaborados de su fermentación.
 
-El rompope elaborado con leche, huevo, azúcar y aguardiente o ron.
+IV. El rompope elaborado con leche, huevo, azúcar y aguardiente o ron.
 
 ###### Artículo 217.
 
@@ -2255,15 +2255,15 @@ Cuando el retenedor o el causante adhiera sobre los envases de bebidas alcohóli
 
 Tienen obligación de empadronarse en la Tesorería General o en las Oficinas Recaudadoras respectivas, dentro del plazo establecido por el Artículo 225 de esta Ley, las personas siguientes:
 
-Los retenedores del impuesto a que se refiere el Artículo 209.
+I. Los retenedores del impuesto a que se refiere el Artículo 209.
 
-Los expendedores de bebidas alcohólicas.
+II. Los expendedores de bebidas alcohólicas.
 
-Los expendedores de pulque, propietarios o poseedores de casillas o de pulquerías, así como los introductores o distribuidores de pulque.
+III. Los expendedores de pulque, propietarios o poseedores de casillas o de pulquerías, así como los introductores o distribuidores de pulque.
 
-Las sociedades constituídas por las personas a que se refieren las fracciones anteriores; y
+IV. Las sociedades constituídas por las personas a que se refieren las fracciones anteriores; y
 
-Los porteadores de alcohol o de bebidas alcohólicas, aún cuando tengan al mismo tiempo el carácter de sujetos o retenedores del impuesto. El empadronamiento se solicitará por separado para cada vehículo repartidor.
+V. Los porteadores de alcohol o de bebidas alcohólicas, aún cuando tengan al mismo tiempo el carácter de sujetos o retenedores del impuesto. El empadronamiento se solicitará por separado para cada vehículo repartidor.
 
 Las personas citadas en las diferentes fracciones de este Artículo, estarán obligadas a solicitar y obtener de la Tesorería General o de las Oficinas Recaudadoras respectivas, refrendo anual del empadronamiento correspondiente, durante el mes de enero de cada año.
 
@@ -2323,13 +2323,13 @@ El pago de los derechos de refrendo de empadronamiento se realizará por trimest
 
 La Tesorería General y las Oficinas Recaudadoras, negarán el empadronamiento en los casos siguientes:
 
-Cuando la solicitud no se formule en las formas aprobadas.
+I. Cuando la solicitud no se formule en las formas aprobadas.
 
-Cuando en las solicitudes no se expresen los datos que las formas requieran o no se acompañen los documentos que las mismas exijan.
+II. Cuando en las solicitudes no se expresen los datos que las formas requieran o no se acompañen los documentos que las mismas exijan.
 
-Cuando no se acompañe a la solicitud inicial de empadronamiento, o a la de cambio de objeto o de giro, el comprobante de pago de los derechos correspondientes; y
+III. Cuando no se acompañe a la solicitud inicial de empadronamiento, o a la de cambio de objeto o de giro, el comprobante de pago de los derechos correspondientes; y
 
-En los demás casos que esta Ley establece.
+IV. En los demás casos que esta Ley establece.
 
 ###### Artículo 235.
 
@@ -2423,23 +2423,23 @@ Este impuesto se causa en el momento en que se realice el sacrificio.
 
 TASA: El impuesto se pagará conforme a las siguientes tasas:
 
-Ganado vacuno en pie: \$200.00 por cabeza.
+I. Ganado vacuno en pie: \$200.00 por cabeza.
 
-Ganado porcino con peso menor de 80 kilogramos, en pie; \$80.00 por cabeza.
+II. Ganado porcino con peso menor de 80 kilogramos, en pie; \$80.00 por cabeza.
 
-Ganado porcino con peso mayor de 80 kilogramos, en pie \$140.00 por cabeza.
+III. Ganado porcino con peso mayor de 80 kilogramos, en pie \$140.00 por cabeza.
 
-Ganado Ovi-caprino, \$40.00 por cabeza.
+IV. Ganado Ovi-caprino, \$40.00 por cabeza.
 
-Cabrito, \$16.00 cada uno.
+V. Cabrito, \$16.00 cada uno.
 
-Ganado mayor no especificado, \$120.00 por cabeza.
+VI. Ganado mayor no especificado, \$120.00 por cabeza.
 
-Aves, \$0.80 cada una.
+VII. Aves, \$0.80 cada una.
 
-Guajolotes, \$2.00 cada uno.
+VIII. Guajolotes, \$2.00 cada uno.
 
-Pollo de engorda: \$1.50 cada uno.
+IX. Pollo de engorda: \$1.50 cada uno.
 
 Los encargados de los rastros no permitirán la matanza de ganado o aves, si no se les demuestra previamente el pago del impuesto.
 
@@ -2563,11 +2563,11 @@ Por los servicios prestados en la Secretaría General de Gobierno, se causarán 
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-Por el examen para el otorgamiento de la patente de Notario Público, ya sea titular o suplente 204.5 cuotas
+I. Por el examen para el otorgamiento de la patente de Notario Público, ya sea titular o suplente 204.5 cuotas
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 27 DE DICIEMBRE DE 1996*
 
-Por servicios de vigilancia y verificación a cargo de Notarios Públicos, en funciones, anualmente 82 cuotas
+II. Por servicios de vigilancia y verificación a cargo de Notarios Públicos, en funciones, anualmente 82 cuotas
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 1993*
 
@@ -2575,7 +2575,7 @@ Este derecho deberá ser cubierto durante los meses de Enero y Febrero de cada a
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 1998*
 
-Por inscripción y revalidación de fierros y señales de ganado, por cada uno…...53 cuotas
+III. Por inscripción y revalidación de fierros y señales de ganado, por cada uno…...53 cuotas
 
 ###### Artículo 270.
 
@@ -2589,43 +2589,43 @@ Concepto:
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2001*
 
-Inscripción de actas de nacimiento, reconocimiento de hijos, adopción, tutela y defunción 1 cuota
+I. Inscripción de actas de nacimiento, reconocimiento de hijos, adopción, tutela y defunción 1 cuota
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2001*
 
-Inscripción de actas de matrimonio 3.5 cuotas
+II. Inscripción de actas de matrimonio 3.5 cuotas
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2001*
 
-Inscripción de sentencias de divorcio 7 cuotas
+III. Inscripción de sentencias de divorcio 7 cuotas
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2001*
 
-Expedición de copias certificadas de las actas del estado civil, cada una 0.60 cuotas
+IV. Expedición de copias certificadas de las actas del estado civil, cada una 0.60 cuotas
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1999*
 
-Cuando los servicios del oficial se presten a solicitud del interesado en horas o días inhábiles, o en lugar distinto a la sede de la Oficialía, se causarán dos tantos más de la suma fijada en las fracciones anteriores. En los casos de que el servicio se preste en horas o días inhábiles o en lugar distinto al de la Oficialía, se cobrará en favor del Oficial del Registro Civil, por concepto de reposición de gastos, una cantidad de hasta 6.8 cuotas
+V. Cuando los servicios del oficial se presten a solicitud del interesado en horas o días inhábiles, o en lugar distinto a la sede de la Oficialía, se causarán dos tantos más de la suma fijada en las fracciones anteriores. En los casos de que el servicio se preste en horas o días inhábiles o en lugar distinto al de la Oficialía, se cobrará en favor del Oficial del Registro Civil, por concepto de reposición de gastos, una cantidad de hasta 6.8 cuotas
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1999*
 
-Las anotaciones marginales 1.84 cuotas
+VI. Las anotaciones marginales 1.84 cuotas
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1999*
 
-Por la inscripción de actos o hechos realizados en el extranjero 6.32 cuotas
+VII. Por la inscripción de actos o hechos realizados en el extranjero 6.32 cuotas
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1999*
 
-Por la tramitación del procedimiento de aclaración o rectificación de actas 1.92 cuotas
+VIII. Por la tramitación del procedimiento de aclaración o rectificación de actas 1.92 cuotas
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1999*
 
-Por servicio de información de inscripciones de de (sic) Registro Civil, obtenidos mediante sistemas de comunicación, proporcionada por Oficialías ubicadas fuera del área metropolitana o del Estado, por acta 2.87 cuotas
+IX. Por servicio de información de inscripciones de de (sic) Registro Civil, obtenidos mediante sistemas de comunicación, proporcionada por Oficialías ubicadas fuera del área metropolitana o del Estado, por acta 2.87 cuotas
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1999*
 
-Por otros servicios no especificados 1.23 cuotas
+X. Por otros servicios no especificados 1.23 cuotas
 
 *ADICIONADO, P.O. 29 DE DICIEMBRE DE 2014*
 
@@ -2649,23 +2649,23 @@ Concepto: Tasa:
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2012*
 
-Por inscripción o registro de Títulos ya se trate de documentos públicos o privados, de resoluciones judiciales, administrativas o de cualquier otra clase, por virtud de las cuales se adquiera, transmita, grave, modifique o extinga el dominio o la posesión de bienes inmuebles, así como el de bienes muebles que deban registrarse conforme a las leyes, por el valor mayor, legal o convencional que en ellos se especifique; por cada millar o fracción …… \$ 5.00
+I. Por inscripción o registro de Títulos ya se trate de documentos públicos o privados, de resoluciones judiciales, administrativas o de cualquier otra clase, por virtud de las cuales se adquiera, transmita, grave, modifique o extinga el dominio o la posesión de bienes inmuebles, así como el de bienes muebles que deban registrarse conforme a las leyes, por el valor mayor, legal o convencional que en ellos se especifique; por cada millar o fracción …… \$ 5.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2012*
 
-Si no se consigna valor alguno o éste es indeterminado, se pagará por hoja ….. 1 cuota
+a) Si no se consigna valor alguno o éste es indeterminado, se pagará por hoja ….. 1 cuota
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2012*
 
-Por cancelación de inscripciones se pagará por el valor mayor, legal o convencional, que se especifique en el documento, cuya inscripción se cancela, por cada millar o fracción ….. \$ 0.50
+b) Por cancelación de inscripciones se pagará por el valor mayor, legal o convencional, que se especifique en el documento, cuya inscripción se cancela, por cada millar o fracción ….. \$ 0.50
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2012*
 
-En ningún caso la cantidad a pagar será menor a ….. 5 cuotas ni mayor a ….. 570 cuotas
+c) En ningún caso la cantidad a pagar será menor a ….. 5 cuotas ni mayor a ….. 570 cuotas
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 1996*
 
-En ningún caso la cantidad a pagar será menor a ….. 3 cuotas
+d) En ningún caso la cantidad a pagar será menor a ….. 3 cuotas
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2010*
 
@@ -2675,13 +2675,13 @@ ni mayor a....................................................................36
 
 Cuando una parte del valor sea determinada y la otra no, se cubrirán por la determinada conforme a la fracción I y por la indeterminada la cuota que señala el inciso a). En los casos de donación sin valor se procederá a practicar avalúo por la Secretaría de Finanzas y Tesorería General del Estado y, según el valor resultante, se aplicará la tarifa correspondiente.
 
-(DEROGADO, P.O. 29 DE DICIEMBRE DE 1989)
+e) (DEROGADO, P.O. 29 DE DICIEMBRE DE 1989)
 
-(DEROGADO, P.O. 30 DE DICIEMBRE DE 1988)
+f) (DEROGADO, P.O. 30 DE DICIEMBRE DE 1988)
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 1986)
+g) (DEROGADO, P.O. 31 DE DICIEMBRE DE 1986)
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 1986)
+h) (DEROGADO, P.O. 31 DE DICIEMBRE DE 1986)
 
 Las cuotas señaladas en esta fracción serán aplicables, por el valor que consignen, a todo documento o acto jurídico que sea motivo de inscripción en el Registro Público.
 
@@ -2689,37 +2689,37 @@ Tratándose de documentos o contratos que consignen prestaciones periódicas, si
 
 Por lo que hace a operaciones sobre bienes muebles o inmuebles, en que medie condición suspensiva, resolutoria, reserva de dominio o cualquier otra que haya de dar lugar a una inscripción complementaria para su perfeccionamiento, se pagará el 75% de la tasa correspondiente y el 25 % restante, al practicarse la inscripción complementaria.
 
-(DEROGADA, P.O. 26 DE DICIEMBRE DE 2003)
+II. (DEROGADA, P.O. 26 DE DICIEMBRE DE 2003)
 
-(DEROGADA, P.O. 26 DE DICIEMBRE DE 2003)
+III. (DEROGADA, P.O. 26 DE DICIEMBRE DE 2003)
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2012)
+IV. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2012)
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Por cualquier rectificación de inscripciones..... 5 cuotas
+V. Por cualquier rectificación de inscripciones..... 5 cuotas
 
 *REFORMADA, P.O. 23 DE DICIEMBRE DE 2021*
 
-Por ratificación de firmas ante el Registrador en los casos a que se refiere el Artículo 55 de la Ley Reglamentaria del Registro Público de la Propiedad y del Comercio para el Estado …… 10 cuotas
+VI. Por ratificación de firmas ante el Registrador en los casos a que se refiere el Artículo 55 de la Ley Reglamentaria del Registro Público de la Propiedad y del Comercio para el Estado …… 10 cuotas
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Por el registro de subdivisiones de predios por cada lote resultante ….. 1 cuota
+VII. Por el registro de subdivisiones de predios por cada lote resultante ….. 1 cuota
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-Por el registro de planos de fraccionamientos, por cada lote vendible:
+VIII. Por el registro de planos de fraccionamientos, por cada lote vendible:
 
 A.- Fraccionamientos habitacionales:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2012*
 
-Con lotes cuya superficie promedio sea mayor de 250 metros cuadrados ….. 0.75 cuotas
+a) Con lotes cuya superficie promedio sea mayor de 250 metros cuadrados ….. 0.75 cuotas
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2012*
 
-Con lotes cuya superficie promedio sea hasta 250 metros cuadrados ….. 0.5 cuotas
+b) Con lotes cuya superficie promedio sea hasta 250 metros cuadrados ….. 0.5 cuotas
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2012*
 
@@ -2735,17 +2735,17 @@ En ningún caso la cantidad a pagar será inferior a ….. 4 cuotas
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Por certificado de no inscripción de inmuebles ….. 1 cuota
+IX. Por certificado de no inscripción de inmuebles ….. 1 cuota
 
 Por certificado de inscripción de inmuebles, por cada inmueble o lote ….. 2 cuotas
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Por certificado de gravámenes o de libertad de gravámenes, por cada inmueble o lote ….. 3 cuota
+X. Por certificado de gravámenes o de libertad de gravámenes, por cada inmueble o lote ….. 3 cuota
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-Por acreditación o rectificación de medidas, según el valor de la superficie adicional, determinado por la Dirección de Catastro, por cada millar o Fracción ….. N\$5.00
+XI. Por acreditación o rectificación de medidas, según el valor de la superficie adicional, determinado por la Dirección de Catastro, por cada millar o Fracción ….. N\$5.00
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 1996*
 
@@ -2753,59 +2753,59 @@ En ningún caso la cantidad a pagar será menor a ….. 6 cuotas
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Por inscripción de avisos pre-preventivos y preventivos, por cada lote o inmueble ….. 4 cuotas
+XII. Por inscripción de avisos pre-preventivos y preventivos, por cada lote o inmueble ….. 4 cuotas
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Por la búsqueda de antecedentes registrales ….. 1 cuota
+XIII. Por la búsqueda de antecedentes registrales ….. 1 cuota
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-Por expedición de constancias registrales de delegaciones ubicadas fuera del Area Metropolitana de la Ciudad de Monterrey, por hoja ….. 3 cuotas
+XIV. Por expedición de constancias registrales de delegaciones ubicadas fuera del Area Metropolitana de la Ciudad de Monterrey, por hoja ….. 3 cuotas
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-Por la utilización de sistemas digitalizados:
+XV. Por la utilización de sistemas digitalizados:
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 1996*
 
-Por búsqueda de antecedentes registrales respecto de condominios, fraccionamientos o programas de regularización …… 8 cuotas
+a) Por búsqueda de antecedentes registrales respecto de condominios, fraccionamientos o programas de regularización …… 8 cuotas
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2012*
 
-Expedición de copias de registro de antecedentes, por cada una ….. 0.10 cuotas
+b) Expedición de copias de registro de antecedentes, por cada una ….. 0.10 cuotas
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2012*
 
-Información de datos de antecedentes registrales ….. 1 cuota
+c) Información de datos de antecedentes registrales ….. 1 cuota
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Por consulta remota en línea, por cada imagen digital ….. 1 cuota
+d) Por consulta remota en línea, por cada imagen digital ….. 1 cuota
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Por expedición de constancias no incluidas en las fracciones anteriores ….. 4 cuotas
+XVI. Por expedición de constancias no incluidas en las fracciones anteriores ….. 4 cuotas
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Por la presentación de aviso testamentario ….. 4 cuotas
+XVII. Por la presentación de aviso testamentario ….. 4 cuotas
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Por la expedición de informes sobre la existencia o inexistencia de testamentos ….. 4 cuotas
+XVIII. Por la expedición de informes sobre la existencia o inexistencia de testamentos ….. 4 cuotas
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Por la expedición de copias simples de las inscripciones y asientos registrales, por página ….. 0.018 cuotas
+XIX. Por la expedición de copias simples de las inscripciones y asientos registrales, por página ….. 0.018 cuotas
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Por la certificación de copias de las inscripciones y asientos registrales, sin perjuicio de la fracción anterior ….. 2 cuotas
+XX. Por la certificación de copias de las inscripciones y asientos registrales, sin perjuicio de la fracción anterior ….. 2 cuotas
 
 *ADICIONADA, P.O. 13 DE ENERO DE 2023*
 
-Por la revisión de un trámite que fue previamente declarado como improcedente, habiéndose demostrado la existencia del rechazo atribuible al interesado ….. 1 cuota
+XXI. Por la revisión de un trámite que fue previamente declarado como improcedente, habiéndose demostrado la existencia del rechazo atribuible al interesado ….. 1 cuota
 
 *ADICIONADO, P.O. 29 DE DICIEMBRE DE 1997*
 
@@ -2819,31 +2819,31 @@ Por autorización de:
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1982*
 
-Protocolos:
+I. Protocolos:
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2000*
 
-Para notarías públicas con demarcación notarial en el primer Distrito Registral del Estado, por cada folio autorizado ….. 0.16 cuotas
+a) Para notarías públicas con demarcación notarial en el primer Distrito Registral del Estado, por cada folio autorizado ….. 0.16 cuotas
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2000*
 
-Para notarías públicas con demarcación notarial en los demás Distritos Registrales del Estado, por cada folio autorizado ….. 0.080 cuotas
+b) Para notarías públicas con demarcación notarial en los demás Distritos Registrales del Estado, por cada folio autorizado ….. 0.080 cuotas
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1982*
 
-Libros de Actas Fuera de Protocolo:
+II. Libros de Actas Fuera de Protocolo:
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2000*
 
-Para notarías públicas con demarcación notarial en el primer Distrito Registral del Estado, por cada libro autorizado ….. 17.5 cuotas
+a) Para notarías públicas con demarcación notarial en el primer Distrito Registral del Estado, por cada libro autorizado ….. 17.5 cuotas
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2000*
 
-Para notarías públicas con demarcación notarial en los demás Distritos Registrales del Estado, por cada libro autorizado ….. 5.5 cuotas
+b) Para notarías públicas con demarcación notarial en los demás Distritos Registrales del Estado, por cada libro autorizado ….. 5.5 cuotas
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-Por cada libro de Registro de Corredores Públicos 27 cuotas.
+III. Por cada libro de Registro de Corredores Públicos 27 cuotas.
 
 ###### Artículo 272 Bis.
 
@@ -2851,29 +2851,29 @@ Por cada libro de Registro de Corredores Públicos 27 cuotas.
 
 Por autorización de cierre de:
 
-Protocolos:
+I. Protocolos:
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2000*
 
-Para notarías públicas con demarcación notarial en el primer Distrito Registral del Estado, por cada folio autorizado ….. 0.10 cuotas
+a) Para notarías públicas con demarcación notarial en el primer Distrito Registral del Estado, por cada folio autorizado ….. 0.10 cuotas
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2000*
 
-Para notarías públicas con demarcación notarial en los demás Distritos Registrales del Estado, por cada folio autorizado ….. 0.065 cuotas
+b) Para notarías públicas con demarcación notarial en los demás Distritos Registrales del Estado, por cada folio autorizado ….. 0.065 cuotas
 
-Libros de Actas Fuera de Protocolo:
-
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2000*
-
-Para notarías públicas con demarcación notarial en el primer Distrito Registral del Estado, por cada libro autorizado ….. 8.5 cuotas
+II. Libros de Actas Fuera de Protocolo:
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2000*
 
-Para notarías públicas con demarcación notarial en los demás Distritos Registrales del Estado, por cada libro autorizado ….. 3.5 cuotas
+a) Para notarías públicas con demarcación notarial en el primer Distrito Registral del Estado, por cada libro autorizado ….. 8.5 cuotas
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2000*
+
+b) Para notarías públicas con demarcación notarial en los demás Distritos Registrales del Estado, por cada libro autorizado ….. 3.5 cuotas
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-Por cada Libro de Registro de Corredores Públicos ….. 17.5 cuotas
+III. Por cada Libro de Registro de Corredores Públicos ….. 17.5 cuotas
 
 ###### Artículo 273.
 
@@ -2881,57 +2881,57 @@ Por cada Libro de Registro de Corredores Públicos ….. 17.5 cuotas
 
 Por legalización de firmas:
 
-Documentos escolares:
+I. Documentos escolares:
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 1996*
 
-Certificados de estudios de educación media superior 2 cuotas
+a) Certificados de estudios de educación media superior 2 cuotas
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 1996*
 
-Actas de examen profesional 10.5 cuotas
+b) Actas de examen profesional 10.5 cuotas
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 1996*
 
-Constancias de titulación 10.5 cuotas
+c) Constancias de titulación 10.5 cuotas
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 1996*
 
-Cartas de pasante 10.5 cuotas
+d) Cartas de pasante 10.5 cuotas
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 1996*
 
-Certificados de estudios superiores 10.5 cuotas
+e) Certificados de estudios superiores 10.5 cuotas
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 1996*
 
-Títulos profesionales 15.5 cuotas
+f) Títulos profesionales 15.5 cuotas
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 1996*
 
-Títulos de técnicos medios 5 cuotas
+g) Títulos de técnicos medios 5 cuotas
 
-Documentos judiciales:
-
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 1996*
-
-Exhortos 4 cuotas
+II. Documentos judiciales:
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 1996*
 
-Cartas de no antecedentes penales 2 cuotas
+a) Exhortos 4 cuotas
+
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 1996*
+
+b) Cartas de no antecedentes penales 2 cuotas
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2001*
 
-Actas del Registro Civil 1 cuotas
+III. Actas del Registro Civil 1 cuotas
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-Notariales 5 cuotas
+IV. Notariales 5 cuotas
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-Otros 1 cuota
+V. Otros 1 cuota
 
 En caso de que se hayan cubierto los derechos previstos en el artículo 275 bis, fracción I, de esta Ley, no se pagarán los derechos establecidos en la fracción I de este artículo, correspondientes al mismo trámite.
 
@@ -2941,9 +2941,9 @@ En caso de que se hayan cubierto los derechos previstos en el artículo 275 bis,
 
 Por los derechos de publicación en el Periódico Oficial del Estado, por cada renglón:
 
-Edictos, Avisos y Convocatorias 0.20 cuotas.
+I. Edictos, Avisos y Convocatorias 0.20 cuotas.
 
-Balances de Empresas 7.50 cuotas.
+II. Balances de Empresas 7.50 cuotas.
 
 La publicación de Leyes, Decretos, Reglamentos, Acuerdos, Resoluciones y Circulares de carácter general y demás disposiciones a que se refiere el Artículo 10 de la Ley del Periódico Oficial del Estado, emitidos por las autoridades, estará exenta de los derechos previstos en este Artículo.
 
@@ -2959,39 +2959,39 @@ Por los siguientes servicios prestados por la Dirección de Archivo General de N
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 13 DE ENERO DE 2023*
 
-Por la expedición de copias simples de los instrumentos públicos notariales, sus anexos y demás documentación por página.018 cuotas
+I. Por la expedición de copias simples de los instrumentos públicos notariales, sus anexos y demás documentación por página.018 cuotas
 
 *REFORMADA, P.O. 13 DE ENERO DE 2023*
 
-Por certificación de copias de los instrumentos públicos notariales y sus anexos, sin perjuicio de la fracción anterior 2.5 cuotas
+II. Por certificación de copias de los instrumentos públicos notariales y sus anexos, sin perjuicio de la fracción anterior 2.5 cuotas
 
 *REFORMADA, P.O. 13 DE ENERO DE 2023*
 
-Por expedición de testimonios:
+III. Por expedición de testimonios:
 
-Certificación de constancias 2.5 cuotas
+a) Certificación de constancias 2.5 cuotas
 
-Costo por hoja de testimonio 1 cuota
+b) Costo por hoja de testimonio 1 cuota
 
 *REFORMADA [N. DE E. REUBICADA], P.O. 13 DE ENERO DE 2023*
 
-Por presentación de aviso testamentario 3 cuotas
+IV. Por presentación de aviso testamentario 3 cuotas
 
 *ADICIONADA, P.O. 13 DE ENERO DE 2023*
 
-Rectificación de aviso testamentario 6 cuotas
+V. Rectificación de aviso testamentario 6 cuotas
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 13 DE ENERO DE 2023*
 
-Por la expedición de informes sobre la existencia o inexistencia de testamento 2.5 cuotas
+VI. Por la expedición de informes sobre la existencia o inexistencia de testamento 2.5 cuotas
 
 *ADICIONADA, P.O. 13 DE ENERO DE 2023*
 
-Por expedición de constancias no incluidas en las fracciones anteriores 1 cuota
+VII. Por expedición de constancias no incluidas en las fracciones anteriores 1 cuota
 
 *ADICIONADA, P.O. 13 DE ENERO DE 2023*
 
-Búsqueda y localización de libros, escrituras, actas, documentos, archivos expedientes y demás información solicitada 1 cuota
+VIII. Búsqueda y localización de libros, escrituras, actas, documentos, archivos expedientes y demás información solicitada 1 cuota
 
 #### Capítulo CUARTO · De los Derechos por Servicios Prestados por la Secretaría de Educación
 
@@ -3003,163 +3003,163 @@ Por los servicios prestados por la Secretaría de Educación.
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2000*
 
-Constancias de Estudios:
+I. Constancias de Estudios:
 
 1\. Educación Básica:
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2001*
 
-Constancias, Certificaciones o Revalidaciones de Estudios de Primaria y Secundaria, por cada una 0.50 cuotas
+a) Constancias, Certificaciones o Revalidaciones de Estudios de Primaria y Secundaria, por cada una 0.50 cuotas
 
 2\. Escuelas Técnicas y Comerciales:
 
-Certificación de escuelas técnicas y comerciales, así como de escuelas técnicas de capacitación para el trabajo, con estudios no mayores de dos años con diploma... 1 cuota
+a) Certificación de escuelas técnicas y comerciales, así como de escuelas técnicas de capacitación para el trabajo, con estudios no mayores de dos años con diploma... 1 cuota
 
-Certificado terminal de escuelas técnicas comerciales con estudios de tres años... 2 cuotas
+b) Certificado terminal de escuelas técnicas comerciales con estudios de tres años... 2 cuotas
 
 3\. Nivel Medio Superior:
 
-Legalización de certificados de preparatoria, así como por Registro y legalización de certificaciones de nivel medio superior... 2 cuotas
+a) Legalización de certificados de preparatoria, así como por Registro y legalización de certificaciones de nivel medio superior... 2 cuotas
 
-Equivalencias de estudios, por materia... 0.5 cuotas
+b) Equivalencias de estudios, por materia... 0.5 cuotas
 
 En ningún caso la cantidad a pagar será menor a.. 2.5 cuotas
 
-Revalidación de estudios... 2.5 cuotas
+c) Revalidación de estudios... 2.5 cuotas
 
-Registro y legalización de actas de examen profesional... 5 cuotas
+d) Registro y legalización de actas de examen profesional... 5 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2019*
 
-Registro y legalización de títulos de técnicos medios y profesionales... 3.25 cuotas
+e) Registro y legalización de títulos de técnicos medios y profesionales... 3.25 cuotas
 
-Certificación de estudios de escuelas desaparecidas, así como, por la legalización de certificaciones de escuelas desaparecidas... 2 cuotas
+f) Certificación de estudios de escuelas desaparecidas, así como, por la legalización de certificaciones de escuelas desaparecidas... 2 cuotas
 
-Constancias sobre liberación de servicio social de escuelas desaparecidas... 1 cuota
-
-*ADICIONADO, P.O. 13 DE ENERO DE 2023*
-
-Validación de certificados de estudios... 1.5 cuotas
+g) Constancias sobre liberación de servicio social de escuelas desaparecidas... 1 cuota
 
 *ADICIONADO, P.O. 13 DE ENERO DE 2023*
 
-Constancia de ingreso a la base de datos del Sistema de Preparatoria Abierta... 1.5 cuotas
+h) Validación de certificados de estudios... 1.5 cuotas
 
 *ADICIONADO, P.O. 13 DE ENERO DE 2023*
 
-Historial académico del alumno de Preparatoria Abierta... 1 cuota
+i) Constancia de ingreso a la base de datos del Sistema de Preparatoria Abierta... 1.5 cuotas
 
 *ADICIONADO, P.O. 13 DE ENERO DE 2023*
 
-Constancia de estudios... 1.5 cuotas
+j) Historial académico del alumno de Preparatoria Abierta... 1 cuota
 
 *ADICIONADO, P.O. 13 DE ENERO DE 2023*
 
-Validación de exámenes para expedición de certificado de estudios... 5 cuotas
+k) Constancia de estudios... 1.5 cuotas
+
+*ADICIONADO, P.O. 13 DE ENERO DE 2023*
+
+l) Validación de exámenes para expedición de certificado de estudios... 5 cuotas
 
 4\. Educación Superior:
 
-Legalización de certificados, así como el registro y legalización de certificados y registro y legalización de actas de examen profesional, de nivel superior, por cada trámite... 10.5 cuotas
+a) Legalización de certificados, así como el registro y legalización de certificados y registro y legalización de actas de examen profesional, de nivel superior, por cada trámite... 10.5 cuotas
 
-Equivalencias de estudios, por materia... 0.5 cuotas
+b) Equivalencias de estudios, por materia... 0.5 cuotas
 
 En ningún caso la cantidad a pagar será menor a... 2.5 cuotas
 
-Revalidación de estudios, por materia... 0.5 cuotas
+c) Revalidación de estudios, por materia... 0.5 cuotas
 
 En ningún caso la cantidad a pagar será menor a... 2.5 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2019*
 
-Registro y legalización de títulos profesionales y de técnico superior Profesional... 6.75 cuotas
+d) Registro y legalización de títulos profesionales y de técnico superior Profesional... 6.75 cuotas
 
-Registro y legalización de actas de examen profesional, así como de certificados, de técnico superior profesional, por trámite... 10.5 cuotas
+e) Registro y legalización de actas de examen profesional, así como de certificados, de técnico superior profesional, por trámite... 10.5 cuotas
 
-Certificados de estudios, de actas de examen profesional y transcripciones de títulos profesionales, de escuelas desaparecidas, por cada trámite... 3 cuotas
+f) Certificados de estudios, de actas de examen profesional y transcripciones de títulos profesionales, de escuelas desaparecidas, por cada trámite... 3 cuotas
 
-Constancias de Servicio Social de escuelas desaparecidas... 1.5 cuotas
+g) Constancias de Servicio Social de escuelas desaparecidas... 1.5 cuotas
 
 *ADICIONADO, P.O. 13 DE ENERO DE 2023*
 
-Validación de certificados de estudios... 1.5 cuotas
+h) Validación de certificados de estudios... 1.5 cuotas
 
 5\. (DEROGADO, P.O. 30 DE DICIEMBRE DE 2019)
 
 N. DE E. EN RELACIÓN CON LA VIGENCIA DE LOS DERECHOS CONTENIDOS EN LA PRESENTE FRACCIÓN, VER ARTÍCULO CUARTO TRANSITORIO DE LA LEY DE INGRESOS DEL ESTADO DE NUEVO LEÓN, P.O. 13 DE ENERO DE 2007.
 
-Instituciones Educativas:
+II. Instituciones Educativas:
 
 1.- Por el inicio de trámite de incorporación, entrega de folleto-instructivo, por nivel específico y de paquete de formularios para el trámite N\$80.00
 
 2.- Por los estudios y análisis de los siguientes programas oficiales:
 
-Educación inicial y preescolar N\$100.00
+a) Educación inicial y preescolar N\$100.00
 
-Primaria N\$200.00
+b) Primaria N\$200.00
 
-Secundaria N\$400.00
+c) Secundaria N\$400.00
 
-Capacitación para el trabajo N\$500.00
+d) Capacitación para el trabajo N\$500.00
 
-Preparatoria general y técnica N\$1,000.00
+e) Preparatoria general y técnica N\$1,000.00
 
-Técnico Profesionista N\$2,000.00
+f) Técnico Profesionista N\$2,000.00
 
-Educación superior y especialización N\$2,000.00
+g) Educación superior y especialización N\$2,000.00
 
-Maestrías y doctorados N\$5,000.00
+h) Maestrías y doctorados N\$5,000.00
 
-Modificación de programa N\$1,000.00
+i) Modificación de programa N\$1,000.00
 
 3.- Por incorporación:
 
-Educación inicial y preescolar N\$1,000.00
+a) Educación inicial y preescolar N\$1,000.00
 
-Primaria N\$2,000.00
+b) Primaria N\$2,000.00
 
-Secundaria N\$4,000.00
+c) Secundaria N\$4,000.00
 
-Capacitación para el trabajo N\$3,000.00
+d) Capacitación para el trabajo N\$3,000.00
 
-Preparatoria general y técnica N\$5,000.00
+e) Preparatoria general y técnica N\$5,000.00
 
-Técnico profesional N\$7,000.00
+f) Técnico profesional N\$7,000.00
 
-Educación superior y especialización N\$8,000.00
+g) Educación superior y especialización N\$8,000.00
 
-Maestrías y doctorados N\$10,000.00
+h) Maestrías y doctorados N\$10,000.00
 
 4.- Por el refrendo anual:
 
-Educación inicial y preescolar N\$1,000.00
+a) Educación inicial y preescolar N\$1,000.00
 
-Primaria N\$2.000.00
+b) Primaria N\$2.000.00
 
-Secundaria N\$4,000.00
+c) Secundaria N\$4,000.00
 
-Capacitación para el trabajo N\$3,000.00
+d) Capacitación para el trabajo N\$3,000.00
 
-Preparatoria general y técnica N\$5,000.00
+e) Preparatoria general y técnica N\$5,000.00
 
-Técnica profesional N\$7,000.00
+f) Técnica profesional N\$7,000.00
 
-Educación superior y especialización N\$8,000.00
+g) Educación superior y especialización N\$8,000.00
 
-Maestrías y doctorados N\$10,000.00
+h) Maestrías y doctorados N\$10,000.00
 
 5.- Por la actualización de datos:
 
-Cambio de nombre N\$400.00
+a) Cambio de nombre N\$400.00
 
-Cambio de domicilio N\$400.00
+b) Cambio de domicilio N\$400.00
 
-Cambio de director N\$400.00
+c) Cambio de director N\$400.00
 
-Cambio de representante legal N\$400.00
+d) Cambio de representante legal N\$400.00
 
-Cambio de personal docente N\$400.00
+e) Cambio de personal docente N\$400.00
 
-Cambio de persona física a personal moral N\$1,000.00
+f) Cambio de persona física a personal moral N\$1,000.00
 
 Los derechos de refrendo anual a que se refiere este artículo deberán cubrirse durante el mes de Marzo de cada año.
 
@@ -3173,7 +3173,7 @@ Se establecen los derechos por los servicios prestados por la Secretaría de Fin
 
 Por los servicios prestados por la Secretaría de Finanzas y Tesorería General del Estado, se causarán los siguientes derechos:
 
-Por la expedición o en su caso refrendo anual de licencias, por expedición del permiso especial, así como por autorización de cambio de giro, domicilio o titular, en los términos de la Ley para la Prevención y Combate al Abuso del Alcohol y de Regulación para su Venta y Consumo del Estado de Nuevo León, respecto de establecimientos ubicados en los municipios de Apodaca, Cadereyta Jiménez, General Escobedo, García, Guadalupe, Juárez, Monterrey, San Nicolás de los Garza, San Pedro Garza García, Santa Catarina y Santiago, se cubrirán las siguientes cuotas:
+I. Por la expedición o en su caso refrendo anual de licencias, por expedición del permiso especial, así como por autorización de cambio de giro, domicilio o titular, en los términos de la Ley para la Prevención y Combate al Abuso del Alcohol y de Regulación para su Venta y Consumo del Estado de Nuevo León, respecto de establecimientos ubicados en los municipios de Apodaca, Cadereyta Jiménez, General Escobedo, García, Guadalupe, Juárez, Monterrey, San Nicolás de los Garza, San Pedro Garza García, Santa Catarina y Santiago, se cubrirán las siguientes cuotas:
 
 A. Licencias y autorizaciones de cambio de giro o domicilio y en su caso el refrendo anual de licencias:
 
@@ -3181,37 +3181,37 @@ A. Licencias y autorizaciones de cambio de giro o domicilio y en su caso el refr
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Con capacidad de hasta 15,000 personas 1,500 cuotas
+a) Con capacidad de hasta 15,000 personas 1,500 cuotas
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Con capacidad de más de 15,000 personas y hasta
+b) Con capacidad de más de 15,000 personas y hasta
 
 25,000 personas 2,700 cuotas
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Con capacidad de más de 25,000 personas 3,500 cuotas
+c) Con capacidad de más de 25,000 personas 3,500 cuotas
 
 2.- Cabarets, centros nocturnos, discotecas, casas y establecimientos de apuestas, lugares públicos de reunión con variedad artística y similares:
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Con un área de atención al público no mayor de 120 metros cuadrados 2,392 cuotas
+a) Con un área de atención al público no mayor de 120 metros cuadrados 2,392 cuotas
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Con superficie de atención al público mayor a 120 metros cuadrados 2,828 cuotas
+b) Con superficie de atención al público mayor a 120 metros cuadrados 2,828 cuotas
 
 3.- Rodeos:
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Con capacidad de hasta 1,500 personas 1,884 cuotas
+a) Con capacidad de hasta 1,500 personas 1,884 cuotas
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Con capacidad mayor de 1,500 personas 2,500 cuotas
+b) Con capacidad mayor de 1,500 personas 2,500 cuotas
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
@@ -3221,75 +3221,75 @@ Con capacidad mayor de 1,500 personas 2,500 cuotas
 
 5.- Establecimientos que expendan bebidas alcohólicas en botella cerrada:
 
-Abarrotes con venta de cerveza, con un área de exposición al público, no mayor de 50 metros cuadrados 16 cuotas
+a) Abarrotes con venta de cerveza, con un área de exposición al público, no mayor de 50 metros cuadrados 16 cuotas
 
-Abarrotes con venta de cerveza, vinos y licores con un área de exposición al público no mayor de 50 metros cuadrados 32 cuotas
+b) Abarrotes con venta de cerveza, vinos y licores con un área de exposición al público no mayor de 50 metros cuadrados 32 cuotas
 
-Depósitos con venta de cerveza, incluyendo los que tienen servicio de auto 40 cuotas
+c) Depósitos con venta de cerveza, incluyendo los que tienen servicio de auto 40 cuotas
 
-Depósitos con venta de cerveza, vinos y licores, incluyendo los que tienen servicio de auto 80 cuotas
+d) Depósitos con venta de cerveza, vinos y licores, incluyendo los que tienen servicio de auto 80 cuotas
 
-Licorerías 80 cuotas
+e) Licorerías 80 cuotas
 
-Minisuper y tiendas de conveniencia con un área de exposición al público no mayor a 120 metros cuadrados 60 cuotas
+f) Minisuper y tiendas de conveniencia con un área de exposición al público no mayor a 120 metros cuadrados 60 cuotas
 
-Minisuper y tiendas de conveniencia con un área de exposición al público mayor a 120 metros cuadrados 136 cuotas
+g) Minisuper y tiendas de conveniencia con un área de exposición al público mayor a 120 metros cuadrados 136 cuotas
 
-Tiendas de autoservicio con un área de exposición al público mayor a 120 metros cuadrados 192 cuotas
+h) Tiendas de autoservicio con un área de exposición al público mayor a 120 metros cuadrados 192 cuotas
 
-Tiendas de autoservicio departamentales con un área de exposición al público mayor a 120 metros cuadrados 380 cuotas
+i) Tiendas de autoservicio departamentales con un área de exposición al público mayor a 120 metros cuadrados 380 cuotas
 
-Establecimientos que expendan al mayoreo y con servicio de distribución, cerveza o bebidas alcohólicas en botella cerrada 340 cuotas
+j) Establecimientos que expendan al mayoreo y con servicio de distribución, cerveza o bebidas alcohólicas en botella cerrada 340 cuotas
 
 6.- Establecimientos que expendan o en los que se consuman bebidas alcohólicas en botella abierta o al copeo:
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Cervecerías con expendio de cerveza 88 cuotas
+a) Cervecerías con expendio de cerveza 88 cuotas
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Restaurantes, loncherías, fondas y similares, con expendio de cerveza 88 cuotas
+b) Restaurantes, loncherías, fondas y similares, con expendio de cerveza 88 cuotas
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Billares con expendio de cerveza 88 cuotas
+c) Billares con expendio de cerveza 88 cuotas
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Billares con expendio de cerveza, vinos y licores 128 cuotas
+d) Billares con expendio de cerveza, vinos y licores 128 cuotas
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Cantinas o bares, con expendio de cerveza, vinos y licores 252 cuotas
+e) Cantinas o bares, con expendio de cerveza, vinos y licores 252 cuotas
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Restaurantes-bar, con expendio de cerveza, vinos y licores, con un área de atención al público de hasta
+f) Restaurantes-bar, con expendio de cerveza, vinos y licores, con un área de atención al público de hasta
 
 120 metros cuadrados 144 cuotas
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Restaurantes-bar, con expendio de cerveza, vinos y licores, con un área de atención al público mayor a
+g) Restaurantes-bar, con expendio de cerveza, vinos y licores, con un área de atención al público mayor a
 
 120 metros cuadrados 252 cuotas
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Centros o Clubes Sociales o Deportivos con expendio y consumo de cerveza, vinos y licores, por metro cuadrado de superficie de expendio o consumo, pagarán 1 cuotas
+h) Centros o Clubes Sociales o Deportivos con expendio y consumo de cerveza, vinos y licores, por metro cuadrado de superficie de expendio o consumo, pagarán 1 cuotas
 
 En ningún caso la cantidad a pagar será inferior a 100 cuotas
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Centros o Clubes Sociales o Deportivos con consumo de cerveza, vinos y licores, por metro cuadrado de superficie de consumo pagarán 0.28 cuotas
+i) Centros o Clubes Sociales o Deportivos con consumo de cerveza, vinos y licores, por metro cuadrado de superficie de consumo pagarán 0.28 cuotas
 
 En ningún caso la cantidad a pagar será inferior a 52 cuotas
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Hoteles en los que se expendan o consuman cervezas, vinos o licores, pagarán:
+j) Hoteles en los que se expendan o consuman cervezas, vinos o licores, pagarán:
 
 Hasta 150 metros cuadrados de expendio o consumo abierto al público 152 cuotas
 
@@ -3311,7 +3311,7 @@ En los casos señalados en los dos incisos anteriores, en ningún caso la cantid
 
 C. Autorizaciones de cambio de titular de licencia 72 cuotas
 
-Por la expedición o en su caso refrendo anual de licencias, por expedición del permiso especial, así como por autorización de cambio de giro, domicilio o titular, en los términos de la Ley para la Prevención y Combate al Abuso del Alcohol y de Regulación para su Venta y Consumo del Estado de Nuevo León, se cubrirán las siguientes cuotas, excepto en los municipios señalados en la fracción I de este artículo:
+II. Por la expedición o en su caso refrendo anual de licencias, por expedición del permiso especial, así como por autorización de cambio de giro, domicilio o titular, en los términos de la Ley para la Prevención y Combate al Abuso del Alcohol y de Regulación para su Venta y Consumo del Estado de Nuevo León, se cubrirán las siguientes cuotas, excepto en los municipios señalados en la fracción I de este artículo:
 
 A. Por la expedición o en su caso refrendo anual de licencias, así como por autorización de cambio de giro o domicilio:
 
@@ -3319,19 +3319,19 @@ A. Por la expedición o en su caso refrendo anual de licencias, así como por au
 
 1.- Estadios de futbol y béisbol, arenas de box, lucha libre, plazas de toros y en general todo lugar donde se realicen actividades deportivas:
 
-Con capacidad de hasta 15 mil personas 1,000 cuotas
+a) Con capacidad de hasta 15 mil personas 1,000 cuotas
 
-Con capacidad de más de 15 mil personas 1,800 cuotas
+b) Con capacidad de más de 15 mil personas 1,800 cuotas
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
 2.- Cabarets, centros nocturnos, discotecas, casas y establecimientos de apuestas, lugares públicos de reunión con variedad artística y similares:
 
-Con un área de atención al público no mayor de
+a) Con un área de atención al público no mayor de
 
 120 metros cuadrados 772 cuotas
 
-Con superficie de atención al público mayor a
+b) Con superficie de atención al público mayor a
 
 120 metros cuadrado (sic) 872 cuotas
 
@@ -3339,9 +3339,9 @@ Con superficie de atención al público mayor a
 
 3.- Rodeos:
 
-Con capacidad de hasta 1,500 personas 872 cuotas
+a) Con capacidad de hasta 1,500 personas 872 cuotas
 
-Con capacidad mayor de 1,500 personas 1,500 cuotas
+b) Con capacidad mayor de 1,500 personas 1,500 cuotas
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
@@ -3351,23 +3351,23 @@ Con capacidad mayor de 1,500 personas 1,500 cuotas
 
 5.- Establecimientos que expendan bebidas alcohólicas en botella cerrada:
 
-Abarrotes con venta de cerveza, con un área de exposición al público, no mayor de 50 metros cuadrados 12 cuotas
+a) Abarrotes con venta de cerveza, con un área de exposición al público, no mayor de 50 metros cuadrados 12 cuotas
 
-Abarrotes con venta de cerveza, vinos y licores con un área de exposición al público no mayor de 50 metros cuadrados 20 cuotas
+b) Abarrotes con venta de cerveza, vinos y licores con un área de exposición al público no mayor de 50 metros cuadrados 20 cuotas
 
-Depósitos con venta de cerveza, incluyendo los que tienen servicio de auto 28 cuotas
+c) Depósitos con venta de cerveza, incluyendo los que tienen servicio de auto 28 cuotas
 
-Depósitos con venta de cerveza, vinos y licores, incluyendo los que tienen servicio de auto 56 cuotas
+d) Depósitos con venta de cerveza, vinos y licores, incluyendo los que tienen servicio de auto 56 cuotas
 
-Licorerías 56 cuotas
+e) Licorerías 56 cuotas
 
-Minisuper y tiendas de conveniencia con un área de exposición al público no mayor a 120 metros cuadrados 32 cuotas
+f) Minisuper y tiendas de conveniencia con un área de exposición al público no mayor a 120 metros cuadrados 32 cuotas
 
-Minisuper y tiendas de conveniencia con un área de exposición al público mayor a 120 metros cuadrados 68 cuotas
+g) Minisuper y tiendas de conveniencia con un área de exposición al público mayor a 120 metros cuadrados 68 cuotas
 
-Tiendas de autoservicio con un área de exposición al público mayor de 120 metros cuadrados 120 cuotas
+h) Tiendas de autoservicio con un área de exposición al público mayor de 120 metros cuadrados 120 cuotas
 
-Tiendas de autoservicio departamentales con un área de exposición al público mayor a 120 metros cuadrados 276 cuotas
+i) Tiendas de autoservicio departamentales con un área de exposición al público mayor a 120 metros cuadrados 276 cuotas
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
@@ -3377,25 +3377,25 @@ Tiendas de autoservicio departamentales con un área de exposición al público 
 
 7.- Establecimientos que expendan o en los que se consuman bebidas alcohólicas en botella abierta o al copeo:
 
-Cervecerías con expendio de cerveza 60 cuotas
+a) Cervecerías con expendio de cerveza 60 cuotas
 
-Restaurantes, loncherías, fondas y similares, con expendio de cerveza 56 cuotas
+b) Restaurantes, loncherías, fondas y similares, con expendio de cerveza 56 cuotas
 
-Billares con expendio de cerveza 60 cuotas
+c) Billares con expendio de cerveza 60 cuotas
 
-Billares con expendio de cerveza, vinos y licores 100 cuotas
+d) Billares con expendio de cerveza, vinos y licores 100 cuotas
 
-Cantinas o bares, con expendio de cerveza, vinos y licores 172 cuotas
+e) Cantinas o bares, con expendio de cerveza, vinos y licores 172 cuotas
 
-Restaurantes-bar, con expendio de cerveza, vinos y licores, con un área de atención al público de hasta 120 metros cuadrados 40 cuotas
+f) Restaurantes-bar, con expendio de cerveza, vinos y licores, con un área de atención al público de hasta 120 metros cuadrados 40 cuotas
 
-Restaurantes-bar, con expendio de cerveza, vinos y licores, con un área de atención al público mayor a 120 metros cuadrados 64 cuotas
+g) Restaurantes-bar, con expendio de cerveza, vinos y licores, con un área de atención al público mayor a 120 metros cuadrados 64 cuotas
 
-Centros o Clubes Sociales o Deportivos, con expendio o consumo de cerveza, vinos y licores, por metro cuadrado de superficie de expendio o consumo, pagarán 0.80 cuotas
+h) Centros o Clubes Sociales o Deportivos, con expendio o consumo de cerveza, vinos y licores, por metro cuadrado de superficie de expendio o consumo, pagarán 0.80 cuotas
 
 En ningún caso la cantidad a pagar será inferior a 80 cuotas
 
-Hoteles en los que se expendan o consuman cervezas, vinos o licores, pagarán:
+i) Hoteles en los que se expendan o consuman cervezas, vinos o licores, pagarán:
 
 Hasta 150 metros cuadrados de expendio o consumo abierto al público 40 cuotas
 
@@ -3427,29 +3427,29 @@ Los derechos previstos en las fracciones I y II anteriores, serán aplicables ú
 
 Por los servicios prestados por el Instituto de Control Vehicular, se causarán los siguientes derechos:
 
-Por servicios de control vehicular, que se prestan:
+I. Por servicios de control vehicular, que se prestan:
 
-Por ingreso o refrendo anual en el padrón de vehículos de motor y remolques 35 cuotas
+a) Por ingreso o refrendo anual en el padrón de vehículos de motor y remolques 35 cuotas
 
-Por expedición o reposición de constancia de registro vehicular 5 cuotas
+b) Por expedición o reposición de constancia de registro vehicular 5 cuotas
 
-Por autorización y refrendo anual de placas de
+II. Por autorización y refrendo anual de placas de
 
 Demostración 60 cuotas
 
-Por expedición, reposición o canje de placas de vehículos de motor y remolques 10 cuotas
+III. Por expedición, reposición o canje de placas de vehículos de motor y remolques 10 cuotas
 
-Por reposición de tarjeta de circulación 3 cuotas
+IV. Por reposición de tarjeta de circulación 3 cuotas
 
-Por inscripción o cancelación de gravámenes y modificaciones al padrón vehicular 5 cuotas
+V. Por inscripción o cancelación de gravámenes y modificaciones al padrón vehicular 5 cuotas
 
-Por el servicio de validación, ratificación de firmas o certificación sobre enajenación de vehículos 8 cuotas
+VI. Por el servicio de validación, ratificación de firmas o certificación sobre enajenación de vehículos 8 cuotas
 
-Por expedición, renovación o reposición de licencia para conducir 8 cuotas
+VII. Por expedición, renovación o reposición de licencia para conducir 8 cuotas
 
-Por el servicio de información requerido a otras autoridades 4 cuotas
+VIII. Por el servicio de información requerido a otras autoridades 4 cuotas
 
-Por expedición de constancias y certificaciones 3 cuotas
+IX. Por expedición de constancias y certificaciones 3 cuotas
 
 Los derechos a que se refieren las fracciones I a IX anteriores, pasarán a ser patrimonio del Instituto de Control Vehicular, por lo que serán recaudados y administrados por dicho instituto en cumplimiento de sus fines y de acuerdo con sus facultades legales.
 
@@ -3457,103 +3457,103 @@ En el caso de las fracciones I a VII anteriores, no se expedirán los medios de 
 
 Por los servicios prestados por el Instituto Registral y Catastral del Estado a través de la Dirección de Catastro, se causarán los siguientes derechos:
 
-Por Expedición en Archivo Electrónico en línea de documentos existentes en el expediente catastral:
+I. Por Expedición en Archivo Electrónico en línea de documentos existentes en el expediente catastral:
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Impresión de imagen simple por hoja 0.036 cuotas
+a) Impresión de imagen simple por hoja 0.036 cuotas
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Impresión de imagen certificada por cada documento, sin perjuicio de lo dispuesto en el inciso anterior 3 cuotas
+b) Impresión de imagen certificada por cada documento, sin perjuicio de lo dispuesto en el inciso anterior 3 cuotas
 
-Por expedición de Archivo Electrónico en línea de Informe y Cédula Catastrales:
+II. Por expedición de Archivo Electrónico en línea de Informe y Cédula Catastrales:
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Informativo de Valor Catastral de trasmisión de propiedad de Bienes Raíces en el Estado con formato autorizado y aviso de enajenación mediante el uso de la Plataforma de Notarios por medios electrónicos y/o cualquier otro medio establecido por el Instituto
+a) Informativo de Valor Catastral de trasmisión de propiedad de Bienes Raíces en el Estado con formato autorizado y aviso de enajenación mediante el uso de la Plataforma de Notarios por medios electrónicos y/o cualquier otro medio establecido por el Instituto
 
 Registral y Catastral del Estado 6 cuotas
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Cédula Única Catastral 5 cuotas
+b) Cédula Única Catastral 5 cuotas
 
-Por Expedición de Archivo Electrónico en línea de Constancias de inscripción Catastral:
-
-*REFORMADO, P.O. 13 DE ENERO DE 2023*
-
-Constancia de no Inscripción 3 cuotas
+III. Por Expedición de Archivo Electrónico en línea de Constancias de inscripción Catastral:
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Constancia de inscripción, por predio 3 cuotas
-
-Constancia de comprobante domiciliario catastral, por cada predio 1 cuota
-
-Por Expedición de Archivo Electrónico en línea de Certificaciones Catastrales:
+a) Constancia de no Inscripción 3 cuotas
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Certificación de Información Catastral, actual o histórica, por lote o inmueble 6 cuotas
+b) Constancia de inscripción, por predio 3 cuotas
+
+c) Constancia de comprobante domiciliario catastral, por cada predio 1 cuota
+
+IV. Por Expedición de Archivo Electrónico en línea de Certificaciones Catastrales:
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Certificación de Inscripción Catastral, identificación cartográfica y/o alfanumérica de existencia o inexistencia de un lote o inmueble 6 cuotas
-
-Por actualización y validación, con entregable de Archivo Electrónico en línea y/o cualquier otro medio señalado por el Instituto Registral y Catastral del Estado:
+a) Certificación de Información Catastral, actual o histórica, por lote o inmueble 6 cuotas
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Modificación cartográfica y alfanumérica resultado de acreditación y/o rectificación de medidas, por lote 3 cuotas
+b) Certificación de Inscripción Catastral, identificación cartográfica y/o alfanumérica de existencia o inexistencia de un lote o inmueble 6 cuotas
+
+V. Por actualización y validación, con entregable de Archivo Electrónico en línea y/o cualquier otro medio señalado por el Instituto Registral y Catastral del Estado:
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Validación cartográfica, por predio 60 cuotas
+a) Modificación cartográfica y alfanumérica resultado de acreditación y/o rectificación de medidas, por lote 3 cuotas
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Validación cartográfica y asignación de numeración por proyecto inmobiliario 60 cuotas
-
-Por diversos servicios catastrales, con entregable de Archivo Electrónico en línea y/o cualquier otro medio señalado por el Instituto Registral y Catastral del Estado:
+b) Validación cartográfica, por predio 60 cuotas
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Inscripción de fraccionamientos, relotificaciones y/o condominios, por cada lote o unidad resultante 3 cuotas
+c) Validación cartográfica y asignación de numeración por proyecto inmobiliario 60 cuotas
+
+VI. Por diversos servicios catastrales, con entregable de Archivo Electrónico en línea y/o cualquier otro medio señalado por el Instituto Registral y Catastral del Estado:
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Actualización cartográfica y alfanumérica por lote resultante producto de: Subdivisión y/o fusión, o desglose 3 cuotas
-
-Incorporación de predio omiso, por cada lote 4 cuotas
-
-Validación de actualización de datos catastrales, por cada predio 1 cuota
+a) Inscripción de fraccionamientos, relotificaciones y/o condominios, por cada lote o unidad resultante 3 cuotas
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Ingreso de aclaraciones, por cada trámite a corregir 2 cuotas
+b) Actualización cartográfica y alfanumérica por lote resultante producto de: Subdivisión y/o fusión, o desglose 3 cuotas
 
-Por información y ubicación de predios, con entregable de Archivo Electrónico en línea y/o cualquier otro medio señalado por el Instituto Registral y Catastral del Estado, por cada uno:
+c) Incorporación de predio omiso, por cada lote 4 cuotas
 
-*REFORMADO, P.O. 13 DE ENERO DE 2023*
-
-Urbanos 4 cuotas
+d) Validación de actualización de datos catastrales, por cada predio 1 cuota
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Rústicos 6 cuotas
+e) Ingreso de aclaraciones, por cada trámite a corregir 2 cuotas
+
+VII. Por información y ubicación de predios, con entregable de Archivo Electrónico en línea y/o cualquier otro medio señalado por el Instituto Registral y Catastral del Estado, por cada uno:
+
+*REFORMADO, P.O. 13 DE ENERO DE 2023*
+
+a) Urbanos 4 cuotas
+
+*REFORMADO, P.O. 13 DE ENERO DE 2023*
+
+b) Rústicos 6 cuotas
 
 *REFORMADA, P.O. 13 DE ENERO DE 2023*
 
-Por baja de construcción por demolición u otras causas; con entregable de Archivo Electrónico en línea y/o cualquier otro medio señalado por el Instituto Registral y Catastral del Estado, por cada uno 6 cuotas
+VIII. Por baja de construcción por demolición u otras causas; con entregable de Archivo Electrónico en línea y/o cualquier otro medio señalado por el Instituto Registral y Catastral del Estado, por cada uno 6 cuotas
 
 *REFORMADA, P.O. 13 DE ENERO DE 2023*
 
-Resello de planos de construcción; con entregable de Archivo Electrónico en línea y/o cualquier otro medio señalado por el Instituto Registral y Catastral del Estado, por cada uno 5 cuotas
+IX. Resello de planos de construcción; con entregable de Archivo Electrónico en línea y/o cualquier otro medio señalado por el Instituto Registral y Catastral del Estado, por cada uno 5 cuotas
 
-Por Expedición de Archivo Electrónico en línea de planos de terreno y construcción existentes en el archivo digital en el Sistema de Gestión Catastral:
+X. Por Expedición de Archivo Electrónico en línea de planos de terreno y construcción existentes en el archivo digital en el Sistema de Gestión Catastral:
 
-Impresión de imagen simple de planos: Manzaneros, fraccionamientos, condominios, subdivisiones, construcciones y otros, según las siguientes medidas:
+a) Impresión de imagen simple de planos: Manzaneros, fraccionamientos, condominios, subdivisiones, construcciones y otros, según las siguientes medidas:
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
@@ -3571,7 +3571,7 @@ Impresión de imagen simple de planos: Manzaneros, fraccionamientos, condominios
 
 4\. Mayor a 61 cm x 91 cm 7 cuotas
 
-Impresión de imagen certificada de planos: Manzaneros, fraccionamientos, condominios, subdivisiones y otros, según las siguientes medidas:
+b) Impresión de imagen certificada de planos: Manzaneros, fraccionamientos, condominios, subdivisiones y otros, según las siguientes medidas:
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
@@ -3589,9 +3589,9 @@ Impresión de imagen certificada de planos: Manzaneros, fraccionamientos, condom
 
 4\. Mayor a 61 cm x 91 cm 11 cuotas
 
-Expedición de Archivo Electrónico en línea de plano de terreno de cartografía digital:
+XI. Expedición de Archivo Electrónico en línea de plano de terreno de cartografía digital:
 
-Impresión de imagen de plano simple de cartografía digital de lote de terreno, indicando medidas y ubicación, según las siguientes medidas:
+a) Impresión de imagen de plano simple de cartografía digital de lote de terreno, indicando medidas y ubicación, según las siguientes medidas:
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
@@ -3601,7 +3601,7 @@ Impresión de imagen de plano simple de cartografía digital de lote de terreno,
 
 2\. Mayor a doble carta 7 cuotas
 
-Impresión de imagen de plano certificado de cartografía digital de lote de terreno, indicando medidas y ubicación, según las siguientes medidas:
+b) Impresión de imagen de plano certificado de cartografía digital de lote de terreno, indicando medidas y ubicación, según las siguientes medidas:
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
@@ -3613,13 +3613,13 @@ Impresión de imagen de plano certificado de cartografía digital de lote de ter
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Impresión de imagen de duplicado de validación cartográfica doble carta 9 cuotas
+c) Impresión de imagen de duplicado de validación cartográfica doble carta 9 cuotas
 
 *ADICIONADA, P.O. 13 DE ENERO DE 2023*
 
-Por cualquier otro documento, no contemplado en las fracciones anteriores, que sea obtenido de las bases de datos de la Dirección de Catastro o que cuente con información catastral:
+XII. Por cualquier otro documento, no contemplado en las fracciones anteriores, que sea obtenido de las bases de datos de la Dirección de Catastro o que cuente con información catastral:
 
-Impresión de imagen simple, por cada lote:
+a) Impresión de imagen simple, por cada lote:
 
 1\. Carta u oficio 2 cuotas
 
@@ -3629,7 +3629,7 @@ Impresión de imagen simple, por cada lote:
 
 4\. Mayor a 61 cm x 91 cm 7 cuotas
 
-Impresión de imagen certificada, por cada lote:
+b) Impresión de imagen certificada, por cada lote:
 
 1\. Carta u oficio 5 cuotas
 
@@ -3639,7 +3639,7 @@ Impresión de imagen certificada, por cada lote:
 
 4\. Mayor a 61 cm x 91 cm 11 cuotas
 
-Expedición de archivo electrónico, por cada lote:
+c) Expedición de archivo electrónico, por cada lote:
 
 1\. Archivo simple 5 cuotas
 
@@ -3657,177 +3657,177 @@ Concepto TARIFA
 
 *ADICIONADA, P.O. 17 DE DICIEMBRE DE 2010*
 
-En el rubro de prestadores de servicios ambientales
+I. En el rubro de prestadores de servicios ambientales
 
-Constancia de ingreso a la base de datos de prestadores de servicio en materia ambiental y su renovación anual 68.5 cuotas
-
-*ADICIONADA, P.O. 17 DE DICIEMBRE DE 2010*
-
-En el rubro de impacto ambiental:
-
-Evaluación de informe preventivo 187.5 cuotas
-
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
-
-Evaluación de manifestaciones de impacto ambiental, en la modalidad general e industrial 500 cuotas
-
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
-
-Evaluación de estudio de riesgo 500 cuotas
+a) Constancia de ingreso a la base de datos de prestadores de servicio en materia ambiental y su renovación anual 68.5 cuotas
 
 *ADICIONADA, P.O. 17 DE DICIEMBRE DE 2010*
 
-En el rubro de residuos:
+II. En el rubro de impacto ambiental:
+
+a) Evaluación de informe preventivo 187.5 cuotas
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
+
+b) Evaluación de manifestaciones de impacto ambiental, en la modalidad general e industrial 500 cuotas
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
+
+c) Evaluación de estudio de riesgo 500 cuotas
+
+*ADICIONADA, P.O. 17 DE DICIEMBRE DE 2010*
+
+III. En el rubro de residuos:
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Evaluación de la factibilidad de ingreso al registro como generador de residuos de manejo especial 90 cuotas
+a) Evaluación de la factibilidad de ingreso al registro como generador de residuos de manejo especial 90 cuotas
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Evaluación de la factibilidad para realizar la recolección y transporte, reciclaje y reúso de residuos de manejo especial 150 cuotas
+b) Evaluación de la factibilidad para realizar la recolección y transporte, reciclaje y reúso de residuos de manejo especial 150 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-Evaluación de factibilidad de operación y manejo integral de relleno sanitario 1,500 cuotas
+c) Evaluación de factibilidad de operación y manejo integral de relleno sanitario 1,500 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-Evaluación de factibilidad de operación de escombreras o sitios de disposición final de residuos provenientes de la construcción y estaciones de transferencia 150 cuotas
+d) Evaluación de factibilidad de operación de escombreras o sitios de disposición final de residuos provenientes de la construcción y estaciones de transferencia 150 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-Evaluación de factibilidad de instalación de plantas de tratamiento térmico de residuos 150 cuotas
+e) Evaluación de factibilidad de instalación de plantas de tratamiento térmico de residuos 150 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-Evaluación de factibilidad para la prestación del servicio de manejo integral de los residuos sólidos urbanos, en caso que se preste en más de dos municipios 75 cuotas
+f) Evaluación de factibilidad para la prestación del servicio de manejo integral de los residuos sólidos urbanos, en caso que se preste en más de dos municipios 75 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-Evaluación de factibilidad para empresas dedicadas a la compra y venta de materiales reciclables de residuos especiales 75 cuotas
+g) Evaluación de factibilidad para empresas dedicadas a la compra y venta de materiales reciclables de residuos especiales 75 cuotas
 
-Evaluación de factibilidad para la operación y manejo integral de los centros de composteo 34 cuotas
+h) Evaluación de factibilidad para la operación y manejo integral de los centros de composteo 34 cuotas
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2018*
 
-Evaluación de factibilidad de instalación y viabilidad para el Almacenamiento y/o Acopio de residuos de Manejo Especial. 150 cuotas
+i) Evaluación de factibilidad de instalación y viabilidad para el Almacenamiento y/o Acopio de residuos de Manejo Especial. 150 cuotas
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Evaluación de factibilidad para realizar recolección, transporte, y disposición final de Aguas Residuales provenientes del desazolve de fosas impermeables y/o limpieza de baños portátiles 90 cuotas
+j) Evaluación de factibilidad para realizar recolección, transporte, y disposición final de Aguas Residuales provenientes del desazolve de fosas impermeables y/o limpieza de baños portátiles 90 cuotas
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2018*
 
-Validación al registro de los Planes de Manejo de
+k) Validación al registro de los Planes de Manejo de
 
 Residuos de Manejo Especial 75 cuotas
 
 *ADICIONADA, P.O. 17 DE DICIEMBRE DE 2010*
 
-En el rubro de aguas residuales:
+IV. En el rubro de aguas residuales:
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Evaluación de la factibilidad de descargas de aguas residuales al (sic) fosas impermeables y su respectiva constancia de ingreso a la base de datos de generadores de descargas a fosas impermeables 46 cuotas
+a) Evaluación de la factibilidad de descargas de aguas residuales al (sic) fosas impermeables y su respectiva constancia de ingreso a la base de datos de generadores de descargas a fosas impermeables 46 cuotas
 
 *REFORMADO, P.O. 13 DE ENERO DE 2023*
 
-Evaluación de la factibilidad de descargas de aguas residuales al sistema de drenaje y alcantarillado sanitario y su respectiva constancia de ingreso a la base de datos de generadores de descargas de aguas residuales 46 cuotas
+b) Evaluación de la factibilidad de descargas de aguas residuales al sistema de drenaje y alcantarillado sanitario y su respectiva constancia de ingreso a la base de datos de generadores de descargas de aguas residuales 46 cuotas
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 13 DE ENERO DE 2023*
 
-Evaluación de la factibilidad del establecimiento de sistema de tratamiento de aguas residuales y su respectiva constancia de ingreso a la base de datos de usuarios con sistemas de tratamiento de aguas residuales 46 cuotas
+c) Evaluación de la factibilidad del establecimiento de sistema de tratamiento de aguas residuales y su respectiva constancia de ingreso a la base de datos de usuarios con sistemas de tratamiento de aguas residuales 46 cuotas
 
 *ADICIONADO [N. DE E. REFORMADO], P.O. 13 DE ENERO DE 2023*
 
-Evaluación de informes semestrales de descargas de aguas residuales 25 cuotas
+d) Evaluación de informes semestrales de descargas de aguas residuales 25 cuotas
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 31 DE DICIEMBRE DE 2018) (F. DE E., P.O. 14 DE ENERO DE 2019*
 
-En el rubro de Emisiones a la Atmósfera:
+V. En el rubro de Emisiones a la Atmósfera:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-Evaluación de factibilidad de actividad de quema a cielo abierto autorizada por la dependencia competente en materia ambiental o práctica de extinguidores 25 cuotas
+a) Evaluación de factibilidad de actividad de quema a cielo abierto autorizada por la dependencia competente en materia ambiental o práctica de extinguidores 25 cuotas
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2018) (F. DE E., P.O. 14 DE ENERO DE 2019*
 
-Evaluación de factibilidad de operaciones de fuentes fijas de emisión de competencia estatal 134 cuotas
+b) Evaluación de factibilidad de operaciones de fuentes fijas de emisión de competencia estatal 134 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-Validación de Cédula de Operación anual 95 cuotas
+c) Validación de Cédula de Operación anual 95 cuotas
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2018) (F. DE E., P.O. 14 DE ENERO DE 2019)
+d) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2018) (F. DE E., P.O. 14 DE ENERO DE 2019)
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2016*
 
-Certificación estatal de cumplimiento ambiental 25 cuotas
+VI. Certificación estatal de cumplimiento ambiental 25 cuotas
 
 *REFORMADA, P.O. 23 DE DICIEMBRE DE 2021*
 
-Evaluación y elaboración de la cédula de ingreso al registro estatal:
+VII. Evaluación y elaboración de la cédula de ingreso al registro estatal:
 
-De asociaciones protectoras de animales y organizaciones no gubernamentales dedicadas a la protección y bienestar animal 20 cuotas
+a) De asociaciones protectoras de animales y organizaciones no gubernamentales dedicadas a la protección y bienestar animal 20 cuotas
 
-De individuos y/o profesionales dedicados a la protección y bienestar animal 15 cuotas
-
-*REFORMADA, P.O. 23 DE DICIEMBRE DE 2021*
-
-Evaluación y elaboración de la cédula de ingreso al registro estatal de establecimientos que se dediquen a la crianza y/o venta de animales 150 cuotas
+b) De individuos y/o profesionales dedicados a la protección y bienestar animal 15 cuotas
 
 *REFORMADA, P.O. 23 DE DICIEMBRE DE 2021*
 
-Análisis del registro de las personas físicas y morales que se dediquen o realicen actividades de exhibición, trabajo, deportivas, competencias y/o adiestramiento de animales 40 cuotas
+VIII. Evaluación y elaboración de la cédula de ingreso al registro estatal de establecimientos que se dediquen a la crianza y/o venta de animales 150 cuotas
 
 *REFORMADA, P.O. 23 DE DICIEMBRE DE 2021*
 
-Evaluación y elaboración de la cédula de ingreso al registro estatal de las personas físicas y morales que se dediquen o realicen actividades de atención médica y/o centros de atención veterinaria 35 cuotas
+IX. Análisis del registro de las personas físicas y morales que se dediquen o realicen actividades de exhibición, trabajo, deportivas, competencias y/o adiestramiento de animales 40 cuotas
 
 *REFORMADA, P.O. 23 DE DICIEMBRE DE 2021*
 
-Evaluación y elaboración de la cédula de ingreso al registro estatal de establecimientos físicos o móviles que proporcionen un servicio de limpieza, cuidado y/o resguardo de animales 40 cuotas
+X. Evaluación y elaboración de la cédula de ingreso al registro estatal de las personas físicas y morales que se dediquen o realicen actividades de atención médica y/o centros de atención veterinaria 35 cuotas
 
 *REFORMADA, P.O. 23 DE DICIEMBRE DE 2021*
 
-Evaluación, elaboración y análisis relativo al certificado de procedencia, respecto de animales destinados a la venta, por cada animal 6 cuotas
+XI. Evaluación y elaboración de la cédula de ingreso al registro estatal de establecimientos físicos o móviles que proporcionen un servicio de limpieza, cuidado y/o resguardo de animales 40 cuotas
 
 *REFORMADA, P.O. 23 DE DICIEMBRE DE 2021*
 
-Evaluación de la factibilidad de aprovechamiento de recursos minerales no reservados a la Federación 150 cuotas
+XII. Evaluación, elaboración y análisis relativo al certificado de procedencia, respecto de animales destinados a la venta, por cada animal 6 cuotas
+
+*REFORMADA, P.O. 23 DE DICIEMBRE DE 2021*
+
+XIII. Evaluación de la factibilidad de aprovechamiento de recursos minerales no reservados a la Federación 150 cuotas
 
 *ADICIONADA, P.O. 23 DE DICIEMBRE DE 2021*
 
-Verificación Vehicular 0 cuotas
+XIV. Verificación Vehicular 0 cuotas
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
+XV. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
+XVI. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
+XVII. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
+XVIII. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
+XIX. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
 
-(DEROGADA, P.O. 23 DE DICIEMBRE DE 2021)
+XX. (DEROGADA, P.O. 23 DE DICIEMBRE DE 2021)
 
-(DEROGADA, P.O. 23 DE DICIEMBRE DE 2021)
+XXI. (DEROGADA, P.O. 23 DE DICIEMBRE DE 2021)
 
-(DEROGADA, P.O. 23 DE DICIEMBRE DE 2021)
+XXII. (DEROGADA, P.O. 23 DE DICIEMBRE DE 2021)
 
-(DEROGADA, P.O. 23 DE DICIEMBRE DE 2021)
+XXIII. (DEROGADA, P.O. 23 DE DICIEMBRE DE 2021)
 
-(DEROGADA, P.O. 23 DE DICIEMBRE DE 2021)
+XXIV. (DEROGADA, P.O. 23 DE DICIEMBRE DE 2021)
 
-(DEROGADA, P.O. 23 DE DICIEMBRE DE 2021)
+XXV. (DEROGADA, P.O. 23 DE DICIEMBRE DE 2021)
 
-(DEROGADA, P.O. 23 DE DICIEMBRE DE 2021)
+XXVI. (DEROGADA, P.O. 23 DE DICIEMBRE DE 2021)
 
-(DEROGADA, P.O. 23 DE DICIEMBRE DE 2021)
+XXVII. (DEROGADA, P.O. 23 DE DICIEMBRE DE 2021)
 
-(DEROGADA, P.O. 23 DE DICIEMBRE DE 2021)
+XXVIII. (DEROGADA, P.O. 23 DE DICIEMBRE DE 2021)
 
 #### Capítulo SEPTIMO · De los Derechos por Servicios Prestados por la Secretaría de Movilidad y Planeación Urbana
 
@@ -3837,23 +3837,23 @@ Verificación Vehicular 0 cuotas
 
 Por los servicios prestados por la Secretaría de Movilidad y Planeación Urbana, se causarán los siguientes derechos:
 
-Evaluación de Impacto Urbano Regional 500 cuotas
+I. Evaluación de Impacto Urbano Regional 500 cuotas
 
-Evaluación de Congruencia en planes o programas municipales de desarrollo urbano, de planes o programas de desarrollo urbano de centros de población o su modificación total o parcial:
+II. Evaluación de Congruencia en planes o programas municipales de desarrollo urbano, de planes o programas de desarrollo urbano de centros de población o su modificación total o parcial:
 
-De municipios con una población mayor a 500,000 habitantes conforme a información oficial más reciente que hubiera dado a conocer el Instituto Nacional de Estadística y Geografía 500 cuotas
+a) De municipios con una población mayor a 500,000 habitantes conforme a información oficial más reciente que hubiera dado a conocer el Instituto Nacional de Estadística y Geografía 500 cuotas
 
-De municipios con una población mayor a 200,000 hasta
+b) De municipios con una población mayor a 200,000 hasta
 
 500,000 habitantes conforme a la información oficial más reciente que hubiera dado a conocer el Instituto Nacional de Estadística y Geografía 300 cuotas
 
-De municipios con una población hasta 200,000 habitantes conforme a la información oficial más reciente que hubiera dado a conocer el Instituto Nacional de Estadística y Geografía 200 cuotas
+c) De municipios con una población hasta 200,000 habitantes conforme a la información oficial más reciente que hubiera dado a conocer el Instituto Nacional de Estadística y Geografía 200 cuotas
 
-Evaluación de Congruencia en planes o programas parciales de desarrollo urbano 375 cuotas
+III. Evaluación de Congruencia en planes o programas parciales de desarrollo urbano 375 cuotas
 
-Evaluación de Medidas de Mitigación en zonas de riesgo:
+IV. Evaluación de Medidas de Mitigación en zonas de riesgo:
 
-Para fraccionamientos o conjuntos urbanos, edificaciones u obras en predios ubicados en área urbanizable:
+a) Para fraccionamientos o conjuntos urbanos, edificaciones u obras en predios ubicados en área urbanizable:
 
 1\. Inmuebles con superficie de hasta 499 metros cuadrados 75 cuotas
 
@@ -3861,7 +3861,7 @@ Para fraccionamientos o conjuntos urbanos, edificaciones u obras en predios ubic
 
 3\. Inmuebles con superficie mayor a 999 metros cuadrados 500 cuotas
 
-Para construcciones en inmuebles ubicados en áreas urbanizadas:
+b) Para construcciones en inmuebles ubicados en áreas urbanizadas:
 
 1\. Inmuebles con superficie de hasta 499 metros cuadrados 30 cuotas
 
@@ -3869,23 +3869,23 @@ Para construcciones en inmuebles ubicados en áreas urbanizadas:
 
 3\. Inmuebles con superficie mayor a 999 metros cuadrados 100 cuotas
 
-Asistencia Técnica del Centro de Colaboración Geoespacial 187.50 cuotas
+V. Asistencia Técnica del Centro de Colaboración Geoespacial 187.50 cuotas
 
-Procedimiento de análisis y evaluación para la emisión de Certificado de
+VI. Procedimiento de análisis y evaluación para la emisión de Certificado de
 
 Laboratorios en materia de pavimentos:
 
-Por primera vez 87 cuotas
+a) Por primera vez 87 cuotas
 
-Renovación de Certificado 87 cuotas
+b) Renovación de Certificado 87 cuotas
 
-Procedimiento de análisis y evaluación para la emisión de
+VII. Procedimiento de análisis y evaluación para la emisión de
 
 Certificado de Profesionales Responsables en materia de pavimentos:
 
-Por primera vez 46 cuotas
+a) Por primera vez 46 cuotas
 
-Renovación de Certificado 31 cuotas
+b) Renovación de Certificado 31 cuotas
 
 #### Capítulo OCTAVO · De los Derechos por Servicios Prestados por Diversas Dependencias y Entidades de los Poderes Legislativo, Ejecutivo y Judicial
 
@@ -3899,23 +3899,23 @@ Concepto: Tasa:
 
 *REFORMADA PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 1994*
 
-Por inscripción de títulos profesionales:
+I. Por inscripción de títulos profesionales:
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 1996*
 
-De maestros 1 cuota
+a) De maestros 1 cuota
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 1996*
 
-De Corredor Público o de las Patentes de Notario Público 56.5 cuotas
+b) De Corredor Público o de las Patentes de Notario Público 56.5 cuotas
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 1996*
 
-De los demás profesionistas 2.5 cuotas
+c) De los demás profesionistas 2.5 cuotas
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 1987*
 
-En materia de salud local, por examen médico, análisis sanguíneo, catastro torácico y expedición de certificado de salud, si los servicios son prestados a personas dedicadas a una actividad independiente o a trabajadores que laboren en empresas de no más de 5 empleados, los servicios serán gratuitos.
+II. En materia de salud local, por examen médico, análisis sanguíneo, catastro torácico y expedición de certificado de salud, si los servicios son prestados a personas dedicadas a una actividad independiente o a trabajadores que laboren en empresas de no más de 5 empleados, los servicios serán gratuitos.
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 1995*
 
@@ -3925,59 +3925,59 @@ El examen médico, el análisis sanguíneo y el catastro torácico podrán ser p
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-Por verificación semestral del cumplimiento de las disposiciones en materia de seguridad, ecología, salud e higiene, por metro cuadrado de área de trabajo, de servicios y de atención al público, N\$0.50, sin que la cantidad a pagar por establecimiento sea inferior a N\$50.00, ni mayor a N\$850.00.
+III. Por verificación semestral del cumplimiento de las disposiciones en materia de seguridad, ecología, salud e higiene, por metro cuadrado de área de trabajo, de servicios y de atención al público, N\$0.50, sin que la cantidad a pagar por establecimiento sea inferior a N\$50.00, ni mayor a N\$850.00.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-Por registro y refrendo anual del padrón del Gobierno del Estado, anualmente:
+IV. Por registro y refrendo anual del padrón del Gobierno del Estado, anualmente:
 
-Contratistas N\$440.00
+a) Contratistas N\$440.00
 
-Proveedores N\$220.00
+b) Proveedores N\$220.00
 
 *REFORMADA, P.O. 13 DE ENERO DE 2023*
 
-Por la revisión de planos que se practique por concepto de ingeniería sanitaria, sobre el valor de las edificaciones que se pretendan construir, determinado por el Instituto Registral y Catastral del Estado, con base en los planos y proyectos que presente el interesado y en los demás datos que proporcionen las oficinas competentes se pagará por cada millar o fracción ….. \$ 7.00
+V. Por la revisión de planos que se practique por concepto de ingeniería sanitaria, sobre el valor de las edificaciones que se pretendan construir, determinado por el Instituto Registral y Catastral del Estado, con base en los planos y proyectos que presente el interesado y en los demás datos que proporcionen las oficinas competentes se pagará por cada millar o fracción ….. \$ 7.00
 
 En ningún caso la cantidad a cubrir será menor a ….. 6 cuotas
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-Por la expedición de constancias y certificados, que expidan las dependencias del Gobierno del Estado, no mencionadas en las disposiciones de este Título 1 cuota
+VI. Por la expedición de constancias y certificados, que expidan las dependencias del Gobierno del Estado, no mencionadas en las disposiciones de este Título 1 cuota
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-Por incorporación a las redes de agua y drenaje, por metro cuadrado del área vendible:
+VII. Por incorporación a las redes de agua y drenaje, por metro cuadrado del área vendible:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 1998*
 
-Fraccionamientos habitacionales cuyos lotes tengan una superficie promedio mayor de 250 metros cuadrados.107 cuotas
+a) Fraccionamientos habitacionales cuyos lotes tengan una superficie promedio mayor de 250 metros cuadrados.107 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 1998*
 
-Fraccionamientos habitacionales cuyos lotes tengan una superficie promedio entre 150 y 250 metros cuadrados.075 cuotas
+b) Fraccionamientos habitacionales cuyos lotes tengan una superficie promedio entre 150 y 250 metros cuadrados.075 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 1998*
 
-Fraccionamientos habitacionales cuyos lotes tengan una superficie promedio menor de 150 metros cuadrados.048 cuotas
+c) Fraccionamientos habitacionales cuyos lotes tengan una superficie promedio menor de 150 metros cuadrados.048 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 1998*
 
-Fraccionamientos comerciales, por metro cuadrado.110 cuotas
+d) Fraccionamientos comerciales, por metro cuadrado.110 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 1998*
 
-Fraccionamientos industriales.121 cuotas
+e) Fraccionamientos industriales.121 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 1998*
 
-Fraccionamientos campestres.107 cuotas
+f) Fraccionamientos campestres.107 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 1998*
 
-Fraccionamientos funerarios.133 cuotas
+g) Fraccionamientos funerarios.133 cuotas
 
-Predios que no formen parte de un fraccionamiento autorizado por las autoridades competentes, por metro cuadrado:
+h) Predios que no formen parte de un fraccionamiento autorizado por las autoridades competentes, por metro cuadrado:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 1998*
 
@@ -3999,43 +3999,43 @@ N. DE E. EN RELACIÓN CON LA VIGENCIA DE LOS DERECHOS CONTENIDOS EN LA PRESENTE 
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-Por clasificación de carne de res, por canal N\$3.80
+VIII. Por clasificación de carne de res, por canal N\$3.80
 
 N. DE E. EN RELACIÓN CON LA VIGENCIA DE LOS DERECHOS CONTENIDOS EN LA PRESENTE FRACCIÓN, VER ARTÍCULO CUARTO TRANSITORIO DE LA LEY DE INGRESOS DEL ESTADO DE NUEVO LEÓN, P.O. 13 DE ENERO DE 2007.
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-Por expedición de certificados a establecimientos para expender carne clasificada:
+IX. Por expedición de certificados a establecimientos para expender carne clasificada:
 
-Carnicerías N\$200.00
+a) Carnicerías N\$200.00
 
-Tiendas de autoservicio N\$400.00
+b) Tiendas de autoservicio N\$400.00
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-Por expedición de certificaciones relativas a los derechos patrimoniales del Estado sobre un inmueble 5 cuotas
+X. Por expedición de certificaciones relativas a los derechos patrimoniales del Estado sobre un inmueble 5 cuotas
 
 *ADICIONADA, P.O. 27 DE DICIEMBRE DE 2005*
 
-Por servicios en materia de transporte público:
+XI. Por servicios en materia de transporte público:
 
-Por expedición o refrendo de la concesión. 10 cuotas
+a) Por expedición o refrendo de la concesión. 10 cuotas
 
-Por trámite de cesión de derechos de la concesión. 25 cuotas
+b) Por trámite de cesión de derechos de la concesión. 25 cuotas
 
-Por reposición del documento en el que consta la concesión. 10 cuotas
+c) Por reposición del documento en el que consta la concesión. 10 cuotas
 
-Por cambio de vehículo objeto de la concesión. 10 cuotas
+d) Por cambio de vehículo objeto de la concesión. 10 cuotas
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2012*
 
-Por constancias de no infracciones, en materia de transporte público 0.25 cuotas
+e) Por constancias de no infracciones, en materia de transporte público 0.25 cuotas
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Por servicios prestados por la Secretaría de Seguridad Pública:
+XII. Por servicios prestados por la Secretaría de Seguridad Pública:
 
-Por la evaluación de factibilidad para la prestación de servicios:
+a) Por la evaluación de factibilidad para la prestación de servicios:
 
 1\. De seguridad privada de bienes ….. 207 cuotas
 
@@ -4049,33 +4049,33 @@ Por la evaluación de factibilidad para la prestación de servicios:
 
 En caso de revalidación se pagarán los mismos derechos, establecidos en este inciso.
 
-Por la constancia de ingreso a la base de datos de cada persona que preste los servicios a que se refiere esta fracción, en el Registro Estatal de Empresa, Personal y Equipo de Seguridad Privada ….. 3 cuotas
+b) Por la constancia de ingreso a la base de datos de cada persona que preste los servicios a que se refiere esta fracción, en el Registro Estatal de Empresa, Personal y Equipo de Seguridad Privada ….. 3 cuotas
 
-Por la constancia de ingreso a la base de datos de cada arma de fuego o equipo utilizado por las personas físicas o morales a que se refiere esta fracción, en el Registro Estatal de Empresas, Personal y Equipo de Seguridad Privada ….. 1 cuota
+c) Por la constancia de ingreso a la base de datos de cada arma de fuego o equipo utilizado por las personas físicas o morales a que se refiere esta fracción, en el Registro Estatal de Empresas, Personal y Equipo de Seguridad Privada ….. 1 cuota
 
-Por consulta de antecedentes policiales para cada integrante, en el Registro Nacional del Personal de Seguridad Pública y Registro Estatal de Seguridad Pública, respecto del personal con que cuentan las instituciones que presten los servicios de seguridad privada ….. 2 cuotas
+d) Por consulta de antecedentes policiales para cada integrante, en el Registro Nacional del Personal de Seguridad Pública y Registro Estatal de Seguridad Pública, respecto del personal con que cuentan las instituciones que presten los servicios de seguridad privada ….. 2 cuotas
 
-Por la modificación de una autorización, o en su caso, de la revalidación anual, a que se refiere esta fracción ….. 37 cuotas
+e) Por la modificación de una autorización, o en su caso, de la revalidación anual, a que se refiere esta fracción ….. 37 cuotas
 
-Por la expedición de cada cédula de identificación del personal, con el registro asignado en su inscripción ….. 2 cuotas
+f) Por la expedición de cada cédula de identificación del personal, con el registro asignado en su inscripción ….. 2 cuotas
 
-Por la constancia de ingreso a la base de datos de cada animal utilizado por las personas físicas o morales a que se refiere este Artículo, en el Registro Estatal de Empresas, Personal y Equipo de Seguridad Privada ….. 1 cuota
+g) Por la constancia de ingreso a la base de datos de cada animal utilizado por las personas físicas o morales a que se refiere este Artículo, en el Registro Estatal de Empresas, Personal y Equipo de Seguridad Privada ….. 1 cuota
 
-Por la evaluación de factibilidad de Capacitadores Privados o por la revalidación anual ….. 25 cuotas
+h) Por la evaluación de factibilidad de Capacitadores Privados o por la revalidación anual ….. 25 cuotas
 
-Compulsa de documento, por hoja ….. 0.15 cuotas
+i) Compulsa de documento, por hoja ….. 0.15 cuotas
 
-Reposición de constancias o duplicados de las mismas, así como de calcomanías ….. 2 cuotas
+j) Reposición de constancias o duplicados de las mismas, así como de calcomanías ….. 2 cuotas
 
-Copia simple, por hoja ….. 0.018 cuotas
+k) Copia simple, por hoja ….. 0.018 cuotas
 
-Copias certificadas por cada documento, sin perjuicio de lo dispuesto en el inciso anterior ….. 2 cuotas
+l) Copias certificadas por cada documento, sin perjuicio de lo dispuesto en el inciso anterior ….. 2 cuotas
 
-Por cualquier otra certificación o expedición de constancias distintas de las señaladas en las fracciones que anteceden ….. 3 cuotas
+m) Por cualquier otra certificación o expedición de constancias distintas de las señaladas en las fracciones que anteceden ….. 3 cuotas
 
 *ADICIONADO, P.O. 13 DE ENERO DE 2023*
 
-Por la evaluación de factibilidad de la solicitud inicial para la prestación de servicios ….. 50 cuotas
+n) Por la evaluación de factibilidad de la solicitud inicial para la prestación de servicios ….. 50 cuotas
 
 ###### Artículo 277 Bis.
 
@@ -4085,31 +4085,31 @@ Por la expedición de copias, certificaciones y reproducciones diversas, que exp
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Copia simple, tamaño carta u oficio, por hoja ….. 0.018 cuotas
+I. Copia simple, tamaño carta u oficio, por hoja ….. 0.018 cuotas
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Copia a color, tamaño carta u oficio, por hoja ….. 0.20 cuotas
+II. Copia a color, tamaño carta u oficio, por hoja ….. 0.20 cuotas
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Copias certificadas por cada documento, sin perjuicio de lo dispuesto en las fracciones anteriores ….. 2 cuotas
+III. Copias certificadas por cada documento, sin perjuicio de lo dispuesto en las fracciones anteriores ….. 2 cuotas
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2003*
 
-Copias simples de planos 0.43 cuotas
+IV. Copias simples de planos 0.43 cuotas
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2003*
 
-Copias simples de planos a color 2 cuotas
+V. Copias simples de planos a color 2 cuotas
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2003*
 
-Copias certificadas de planos 3 cuotas
+VI. Copias certificadas de planos 3 cuotas
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2003*
 
-Copias certificadas de planos a color 5 cuotas
+VII. Copias certificadas de planos a color 5 cuotas
 
 *REFORMADO, P.O. 25 DE ENERO DE 2006*
 
@@ -4165,11 +4165,11 @@ Los sujetos obligados al pago del derecho previsto en este Capítulo deberán ob
 
 Los contribuyentes a que se refiere este Capítulo estarán obligados, en adición a lo dispuesto por el artículo 277 Bis-4, a lo siguiente:
 
-A cumplir con las disposiciones aplicables en materia de establecimientos mercantiles;
+I. A cumplir con las disposiciones aplicables en materia de establecimientos mercantiles;
 
-A presentar un aviso ante las oficinas autorizadas de la Secretaría de Finanzas y Tesorería General del Estado, en el que informe de cada máquina que enajene, ceda, deje de utilizar, así como de las que adquiera o instale en el establecimiento mercantil que corresponda. Este aviso se deberá presentar con antelación a la instalación en el establecimiento de la máquina de juegos correspondiente. En los demás casos se presentará dentro de los tres días siguientes en que ocurra cualquiera de los supuestos señalados, y
+II. A presentar un aviso ante las oficinas autorizadas de la Secretaría de Finanzas y Tesorería General del Estado, en el que informe de cada máquina que enajene, ceda, deje de utilizar, así como de las que adquiera o instale en el establecimiento mercantil que corresponda. Este aviso se deberá presentar con antelación a la instalación en el establecimiento de la máquina de juegos correspondiente. En los demás casos se presentará dentro de los tres días siguientes en que ocurra cualquiera de los supuestos señalados, y
 
-Presentar a las autoridades fiscales la información que se les requiera mediante reglas de carácter general, a fin de que pueda integrarse la base de datos a que se refiere el segundo párrafo del 277 Bis-2.
+III. Presentar a las autoridades fiscales la información que se les requiera mediante reglas de carácter general, a fin de que pueda integrarse la base de datos a que se refiere el segundo párrafo del 277 Bis-2.
 
 ### Título CUARTO · De los Productos
 
@@ -4183,31 +4183,31 @@ El Estado recibirá los siguientes Productos:
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2001*
 
-Enajenación de bienes muebles o inmuebles;
+I. Enajenación de bienes muebles o inmuebles;
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2001*
 
-Arrendamiento o explotación de bienes muebles o inmuebles del dominio privado;
+II. Arrendamiento o explotación de bienes muebles o inmuebles del dominio privado;
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2001*
 
-Los procedentes de los medios de comunicación social del Estado;
+III. Los procedentes de los medios de comunicación social del Estado;
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2001*
 
-Intereses;
+IV. Intereses;
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2001*
 
-Venta de impresos y papel especial;
+V. Venta de impresos y papel especial;
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2001*
 
-Ingresos de organismos desconcentrados y diversas entidades; y,
+VI. Ingresos de organismos desconcentrados y diversas entidades; y,
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2001*
 
-No especificados.
+VII. No especificados.
 
 ###### Artículo 279.
 
@@ -4227,63 +4227,63 @@ El Estado recibirá los siguientes Aprovechamientos.
 
 *REFORMADO, P.O. 26 DE DICIEMBRE DE 2001*
 
-Participaciones Federales;
+I. Participaciones Federales;
 
 *REFORMADO, P.O. 26 DE DICIEMBRE DE 2001*
 
-Aportaciones Federales;
+II. Aportaciones Federales;
 
 *REFORMADO, P.O. 26 DE DICIEMBRE DE 2001*
 
-Recargos;
+III. Recargos;
 
 *REFORMADO, P.O. 26 DE DICIEMBRE DE 2001*
 
-Donativos;
+IV. Donativos;
 
 *REFORMADO, P.O. 26 DE DICIEMBRE DE 2001*
 
-Multas;
+V. Multas;
 
 *REFORMADO, P.O. 26 DE DICIEMBRE DE 2001*
 
-Aportaciones de entidades paraestatales;
+VI. Aportaciones de entidades paraestatales;
 
 *REFORMADO, P.O. 26 DE DICIEMBRE DE 2001*
 
-Administración de ingresos municipales;
+VII. Administración de ingresos municipales;
 
 *REFORMADO, P.O. 26 DE DICIEMBRE DE 2001*
 
-Financiamiento a través del crédito público;
+VIII. Financiamiento a través del crédito público;
 
 *REFORMADO, P.O. 26 DE DICIEMBRE DE 2001*
 
-Expropiaciones;
+IX. Expropiaciones;
 
 *REFORMADO, P.O. 26 DE DICIEMBRE DE 2001*
 
-Aportaciones extraordinarias de los entes públicos;
+X. Aportaciones extraordinarias de los entes públicos;
 
 *REFORMADO, P.O. 26 DE DICIEMBRE DE 2001*
 
-Cauciones cuya pérdida se declare a favor del Estado;
+XI. Cauciones cuya pérdida se declare a favor del Estado;
 
 *REFORMADO, P.O. 26 DE DICIEMBRE DE 2001*
 
-Reintegros e indemnizaciones;
+XII. Reintegros e indemnizaciones;
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2001*
 
-Bienes vacantes, herencias, tesoros ocultos y legados;
+XIII. Bienes vacantes, herencias, tesoros ocultos y legados;
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2001*
 
-Accesorios y rezagos de contribuciones y aprovechamientos; y,
+XIV. Accesorios y rezagos de contribuciones y aprovechamientos; y,
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2001*
 
-Diversos.
+XV. Diversos.
 
 ### Título SEXTO · Facultades del Ejecutivo (N. DE E., CON FUNDAMENTO EN EL ARTÍCULO ÚNICO DEL DECRETO 120, PUBLICADO EN EL P.O. DE 26 DE DICIEMBRE DE 2001, EL CONTENIDO DEL TÍTULO OCTAVO PASA A SER EL CONTENIDO DEL PRESENTE TÍTULO)
 
@@ -4295,13 +4295,13 @@ Diversos.
 
 El Ejecutivo del Estado queda facultado para:
 
-Dictar las disposiciones reglamentarias para la aplicación de la presente Ley y demás disposiciones fiscales.
+a) Dictar las disposiciones reglamentarias para la aplicación de la presente Ley y demás disposiciones fiscales.
 
-Suprimir, modificar o adicionar en las leyes tributarias, a través de disposiciones generales, los preceptos relativos a la administración, control y forma de pago, sin variar los relativos a los procedimientos, sujetos, objeto, cuota, tasas o tarifa, del gravamen, infracciones o sanciones.
+b) Suprimir, modificar o adicionar en las leyes tributarias, a través de disposiciones generales, los preceptos relativos a la administración, control y forma de pago, sin variar los relativos a los procedimientos, sujetos, objeto, cuota, tasas o tarifa, del gravamen, infracciones o sanciones.
 
-Otorgar concesiones y celebrar contratos en los que se establezcan cuotas, tasas o tarifas de los productos que, por tales actos, debe recibir el Estado.
+c) Otorgar concesiones y celebrar contratos en los que se establezcan cuotas, tasas o tarifas de los productos que, por tales actos, debe recibir el Estado.
 
-Celebrar los actos necesarios para obtener los ingresos denominados aprovechamientos.
+d) Celebrar los actos necesarios para obtener los ingresos denominados aprovechamientos.
 
 ###### Artículo 282.
 
@@ -4383,19 +4383,19 @@ Se autoriza al Ejecutivo del Estado para constituir un fideicomiso con los recur
 
 El fideicomiso tendrá como objeto los siguientes:
 
-Financiar proyectos e iniciativas sociales, para el beneficio del Estado Libre y Soberano de Nuevo León, que permitan:
+I. Financiar proyectos e iniciativas sociales, para el beneficio del Estado Libre y Soberano de Nuevo León, que permitan:
 
-Mejorar las oportunidades y calidad de vida de la población del Estado;
+a. Mejorar las oportunidades y calidad de vida de la población del Estado;
 
-Resolver las causas estructurales de inseguridad y de violencia en el Estado;
+b. Resolver las causas estructurales de inseguridad y de violencia en el Estado;
 
-Fortalecer la movilidad social con iniciativas para el mejoramiento de la salud, educación, juventud, empleo, asistencia social, derechos humanos, participación ciudadana, familia, deporte, medio ambiente, ciencia y tecnología, desarrollo urbano, cultura y turismo;
+c. Fortalecer la movilidad social con iniciativas para el mejoramiento de la salud, educación, juventud, empleo, asistencia social, derechos humanos, participación ciudadana, familia, deporte, medio ambiente, ciencia y tecnología, desarrollo urbano, cultura y turismo;
 
-Fortalecer las capacidades y desempeño de las organizaciones de la sociedad civil para la mejor instrumentación de los objetivos del fideicomiso; y
+d. Fortalecer las capacidades y desempeño de las organizaciones de la sociedad civil para la mejor instrumentación de los objetivos del fideicomiso; y
 
-Mejorar las condiciones de seguridad, paz y justicia en el Estado.
+e. Mejorar las condiciones de seguridad, paz y justicia en el Estado.
 
-Los demás que, acorde con los anteriores, se pacten en el contrato de fideicomiso que se celebre.
+II. Los demás que, acorde con los anteriores, se pacten en el contrato de fideicomiso que se celebre.
 
 **Artículo 2.**
 
@@ -4419,17 +4419,17 @@ La fiduciaria será la institución que más convenga para la realización de lo
 
 El patrimonio del fideicomiso se integrará con:
 
-Las aportaciones realizadas por el fideicomitente;
+I. Las aportaciones realizadas por el fideicomitente;
 
-Las aportaciones voluntarias realizadas por cualquier persona física, moral, pública, privada, nacional o extranjera;
+II. Las aportaciones voluntarias realizadas por cualquier persona física, moral, pública, privada, nacional o extranjera;
 
-Las inversiones, los frutos y rendimientos obtenidos del patrimonio fideicomitido;
+III. Las inversiones, los frutos y rendimientos obtenidos del patrimonio fideicomitido;
 
-Los bienes adquiridos con recursos fideicomitidos;
+IV. Los bienes adquiridos con recursos fideicomitidos;
 
-Las cantidades obtenidas de la venta de bienes fideicomitidos; y
+V. Las cantidades obtenidas de la venta de bienes fideicomitidos; y
 
-Los bienes adquiridos por cualquier título legal.
+VI. Los bienes adquiridos por cualquier título legal.
 
 **Artículo 7.**
 
@@ -4443,11 +4443,11 @@ El gobierno del fideicomiso está a cargo de un Comité Técnico.
 
 El Comité Técnico estará integrado por 21 integrantes, los cuales tendrán derecho a voz y voto. El Comité Técnico se integra de la siguiente manera:
 
-Cuatro representantes de las Secretarías del Estado;
+I. Cuatro representantes de las Secretarías del Estado;
 
-Tres Diputados representantes de la Legislatura local; y
+II. Tres Diputados representantes de la Legislatura local; y
 
-Catorce representantes del sector empresarial del Estado.
+III. Catorce representantes del sector empresarial del Estado.
 
 Cada integrante del Comité Técnico asignará su suplente, quien en caso de ausencia del titular tendrá las mismas facultades. El suplente no podrá delegar a un tercero sus funciones.
 
@@ -4497,41 +4497,41 @@ El Comité Técnico sesionará con la periodicidad que considere necesario, sin 
 
 Las facultades del Comité Técnico son los (sic) siguientes:
 
-Gestionar ante el fideicomitente la transferencia de los recursos que se comprometió a transferir para el cumplimiento de los objetos y fines del fideicomiso;
+I. Gestionar ante el fideicomitente la transferencia de los recursos que se comprometió a transferir para el cumplimiento de los objetos y fines del fideicomiso;
 
-Gestionar ante terceros aportación de recursos para el cumplimiento de los objetos y fines del fideicomiso;
+II. Gestionar ante terceros aportación de recursos para el cumplimiento de los objetos y fines del fideicomiso;
 
-Seleccionar los proyectos sociales que serán financiados. El gobierno, las personas, asociaciones, grupos y colectivos propondrán los programas, acciones, planes y proyectos, conforme a los respectivos lineamientos, para ser seleccionados y aprobados por el Comité Técnico del fideicomiso, y serán instrumentados por quienes el Comité Técnico designe;
+III. Seleccionar los proyectos sociales que serán financiados. El gobierno, las personas, asociaciones, grupos y colectivos propondrán los programas, acciones, planes y proyectos, conforme a los respectivos lineamientos, para ser seleccionados y aprobados por el Comité Técnico del fideicomiso, y serán instrumentados por quienes el Comité Técnico designe;
 
-Instruir a la fiduciaria sobre la distribución de los recursos fideicomitidos;
+IV. Instruir a la fiduciaria sobre la distribución de los recursos fideicomitidos;
 
-Instruir a la fiduciaria sobre la inversión de los bienes fideicomitidos;
+V. Instruir a la fiduciaria sobre la inversión de los bienes fideicomitidos;
 
-Vigilar a la fiduciaria respecto a la administración del patrimonio del fideicomiso;
+VI. Vigilar a la fiduciaria respecto a la administración del patrimonio del fideicomiso;
 
-Aprobar los estados financieros realizados por la fiduciaria;
+VII. Aprobar los estados financieros realizados por la fiduciaria;
 
-Realizar un informe semestral a la Secretaría de Finanzas y Tesorería del Estado sobre el uso de los recursos del fideicomiso;
+VIII. Realizar un informe semestral a la Secretaría de Finanzas y Tesorería del Estado sobre el uso de los recursos del fideicomiso;
 
-Monitorear el uso de los recursos del fideicomiso y la realización de los proyectos financiados con recursos del fideicomiso.
+IX. Monitorear el uso de los recursos del fideicomiso y la realización de los proyectos financiados con recursos del fideicomiso.
 
-Crear anualmente un plan de trabajo. Dicho plan deberá aprobarse a más tardar en el mes de diciembre.
+X. Crear anualmente un plan de trabajo. Dicho plan deberá aprobarse a más tardar en el mes de diciembre.
 
-Crear una asociación civil y otorgar los recursos necesarios para operar los recursos fideicomitidos.
+XI. Crear una asociación civil y otorgar los recursos necesarios para operar los recursos fideicomitidos.
 
-Crear subcomités, comisiones o cuerpos de trabajo para el cumplimiento de las finalidades del fideicomiso.
+XII. Crear subcomités, comisiones o cuerpos de trabajo para el cumplimiento de las finalidades del fideicomiso.
 
-Todas las necesarias para cumplir con los objetos y finalidades del fideicomiso.
+XIII. Todas las necesarias para cumplir con los objetos y finalidades del fideicomiso.
 
 **Artículo 20.**
 
 El fideicomiso tendrá la duración necesaria para el cumplimiento de sus objetos y fines. En caso de extinguirse el fideicomiso y aún haya recursos se seguirán las siguientes reglas:
 
-Los recursos transferidos por el fideicomitente le serán devueltos;
+I. Los recursos transferidos por el fideicomitente le serán devueltos;
 
-Los recursos transferidos por cualquier otra autoridad pública les serán devueltos; y
+II. Los recursos transferidos por cualquier otra autoridad pública les serán devueltos; y
 
-Los recursos transferidos por particulares serán transferidos a asociaciones civiles que realizan proyectos afines a los objetos y fines del fideicomiso.
+III. Los recursos transferidos por particulares serán transferidos a asociaciones civiles que realizan proyectos afines a los objetos y fines del fideicomiso.
 
 *ADICIONADO, P.O. 13 DE ENERO DE 2023*
 
@@ -4555,7 +4555,7 @@ EL GOBERNADOR DEL ESTADO
 
 PEDRO G. ZORRILLA MARTINEZ
 
-CESAR SANTOS SANTOS
+LIC. CESAR SANTOS SANTOS
 
 EL SECRETARIO GENERAL DE GOBIERNO
 
@@ -4731,27 +4731,27 @@ N. DE E. POR CONSIDERARLO IMPORTANTE SE TRANSCRIBE EL ARTÍCULO QUINTO DEL DECRE
 
 Mientras esté en vigor la coordinación en derechos entre la Federación y el Estado, en los términos previstos por la Ley de Coordinación Fiscal, no se mantendrán en vigor derechos estatales y municipales por:
 
-Licencias, anuencias previas al otorgamiento de las mismas, en general concesiones, permisos o autorizaciones, o bien obligaciones y requisitos que condicionen el ejercicio de actividades comerciales o industriales y de prestación de servicios. Así mismo, los que resulten como consecuencia de permitir o tolerar excepciones a una disposición administrativa tales como la ampliación de horario, con excepción de las siguientes:
+I. Licencias, anuencias previas al otorgamiento de las mismas, en general concesiones, permisos o autorizaciones, o bien obligaciones y requisitos que condicionen el ejercicio de actividades comerciales o industriales y de prestación de servicios. Así mismo, los que resulten como consecuencia de permitir o tolerar excepciones a una disposición administrativa tales como la ampliación de horario, con excepción de las siguientes:
 
-Licencias de construcción.
+a) Licencias de construcción.
 
-Licencias o permisos para efectuar conexiones a las redes públicas de agua y alcantarillado.
+b) Licencias o permisos para efectuar conexiones a las redes públicas de agua y alcantarillado.
 
-Licencias para fraccionar o lotificar terrenos.
+c) Licencias para fraccionar o lotificar terrenos.
 
-Licencias para conducir vehículos.
+d) Licencias para conducir vehículos.
 
-Expedición de placas y tarjetas para la circulación de vehículos.
+e) Expedición de placas y tarjetas para la circulación de vehículos.
 
-Registros o cualquier acto relacionado con los mismos, a excepción de los siguientes:
+II. Registros o cualquier acto relacionado con los mismos, a excepción de los siguientes:
 
-Registro Civil.
+a) Registro Civil.
 
-Registro de la Propiedad y del Comercio.
+b) Registro de la Propiedad y del Comercio.
 
-Uso de las vías públicas o la tenencia de bienes sobre las mismas, incluyendo cualquier tipo de derechos por el uso o tenencia de anuncios. No se considerarán comprendidos dentro de lo dispuesto en esta fracción, los derechos de estacionamiento de vehículos ni de uso de la vía pública por comerciantes ambulantes o con puestos fijos o semifijos en la vía pública.
+III. Uso de las vías públicas o la tenencia de bienes sobre las mismas, incluyendo cualquier tipo de derechos por el uso o tenencia de anuncios. No se considerarán comprendidos dentro de lo dispuesto en esta fracción, los derechos de estacionamiento de vehículos ni de uso de la vía pública por comerciantes ambulantes o con puestos fijos o semifijos en la vía pública.
 
-Actos de inspección y vigilancia.
+IV. Actos de inspección y vigilancia.
 
 Los derechos estatales o municipales no podrán ser diferenciales considerando el tipo de actividad a que se dedique el contribuyente, excepto tratándose de derechos diferenciales por los conceptos a los que se refieren los incisos del a) al e) de la Fracción I y la Fracción III de este artículo.
 
@@ -5169,9 +5169,9 @@ El presente Decreto entrara en vigor el día 1° de enero del año 2017.
 
 En relación con las modificaciones a que se refiere el presente Decreto, y tratándose de las actividades a que se refiere el artículo 17 de la Ley de Hacienda del Estado, que se realicen con posterioridad a la fecha de la entrada en vigor del presente Decreto, solo quedaran afectas al pago del impuesto las cantidades efectivamente percibidas a partir de su entrada en vigor, las cuales sólo se podrán disminuir con el monto de los siguiente conceptos:
 
-Los premios efectivamente pagados o entregados conforme a las disposiciones aplicables a partir de la fecha de la entrada en vigor del presente Decreto, en la proporción que representen las cantidades efectivamente percibidas a partir de dicha fecha respecto de la totalidad de las cantidades efectivamente percibidas por el juego o sorteo de que se trate.
+I. Los premios efectivamente pagados o entregados conforme a las disposiciones aplicables a partir de la fecha de la entrada en vigor del presente Decreto, en la proporción que representen las cantidades efectivamente percibidas a partir de dicha fecha respecto de la totalidad de las cantidades efectivamente percibidas por el juego o sorteo de que se trate.
 
-Las cantidades efectivamente devueltas a los participantes a partir de la fecha de la entrada en vigor del presente Decreto, cuando se identifiquen con las cantidades efectivamente percibidas a partir de dicha fecha. Si las cantidades primeramente mencionadas no fuesen identificables de conformidad con lo anterior, se podrán disminuir en la proporción que representen las cantidades efectivamente percibidas a partir de la entrada en vigor del presente Decreto respecto de la totalidad de las cantidades efectivamente percibidas por el juego o sorteo de que se trate.
+II. Las cantidades efectivamente devueltas a los participantes a partir de la fecha de la entrada en vigor del presente Decreto, cuando se identifiquen con las cantidades efectivamente percibidas a partir de dicha fecha. Si las cantidades primeramente mencionadas no fuesen identificables de conformidad con lo anterior, se podrán disminuir en la proporción que representen las cantidades efectivamente percibidas a partir de la entrada en vigor del presente Decreto respecto de la totalidad de las cantidades efectivamente percibidas por el juego o sorteo de que se trate.
 
 La disminución de las cantidades mencionadas en este inciso solo se podrá (sic) realizar cuando se cumplan los requisitos a que se refiere la fracción II del artículo 19 de la Ley de Hacienda del Estado.
 

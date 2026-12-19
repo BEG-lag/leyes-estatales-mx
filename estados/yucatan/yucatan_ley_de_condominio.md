@@ -31,43 +31,43 @@ Definiciones
 
 Para los efectos de esta ley, se entenderá por:
 
-Acta constitutiva: el instrumento jurídico otorgado ante notario público en el que se constituye el régimen de propiedad en condominio.
+I. Acta constitutiva: el instrumento jurídico otorgado ante notario público en el que se constituye el régimen de propiedad en condominio.
 
-Administrador: la persona física o moral designada por la asamblea para desempeñar las funciones de administración del condominio.
-
-*REFORMADA, D.O. 3 DE ENERO DE 2024*
-
-Áreas y bienes de uso común: las áreas y los bienes que pertenecen en forma proindiviso a los condóminos y que se utilizan y comparten para satisfacer sus necesidades de acuerdo al destino y uso de los inmuebles, incluyendo las destinadas a infraestructura y equipamiento urbano; su uso estará regulado por esta ley, así como por el acta constitutiva, estatutos y reglamentos interiores que correspondan.
+II. Administrador: la persona física o moral designada por la asamblea para desempeñar las funciones de administración del condominio.
 
 *REFORMADA, D.O. 3 DE ENERO DE 2024*
 
-Asamblea: el órgano supremo de decisión del condominio, que constituye la máxima instancia encargada de regir la organización y funcionamiento de los mecanismos para la discusión y toma de acuerdos respecto de asuntos de interés para los condóminos, en términos de esta ley.
+III. Áreas y bienes de uso común: las áreas y los bienes que pertenecen en forma proindiviso a los condóminos y que se utilizan y comparten para satisfacer sus necesidades de acuerdo al destino y uso de los inmuebles, incluyendo las destinadas a infraestructura y equipamiento urbano; su uso estará regulado por esta ley, así como por el acta constitutiva, estatutos y reglamentos interiores que correspondan.
 
-Condominio: el inmueble sujeto al régimen de propiedad en condominio, en los términos de esta ley.
+*REFORMADA, D.O. 3 DE ENERO DE 2024*
 
-Condómino: la persona física o moral propietaria de una o varias unidades de propiedad exclusiva de un condominio y copropietaria, en el porcentaje que señale su cuota de participación, de las áreas y bienes de uso común.
+IV. Asamblea: el órgano supremo de decisión del condominio, que constituye la máxima instancia encargada de regir la organización y funcionamiento de los mecanismos para la discusión y toma de acuerdos respecto de asuntos de interés para los condóminos, en términos de esta ley.
 
-Cuota de administración: la que se determina anualmente para cada condómino y sirve para integrar los fondos de administración, reserva y los demás que se hayan establecido en los estatutos.
+V. Condominio: el inmueble sujeto al régimen de propiedad en condominio, en los términos de esta ley.
 
-Cuota de participación: la que determina el porcentaje que le corresponde a cada condómino con respecto al total del inmueble y que sirve de base para determinar la participación en las cargas y beneficios del condominio.
+VI. Condómino: la persona física o moral propietaria de una o varias unidades de propiedad exclusiva de un condominio y copropietaria, en el porcentaje que señale su cuota de participación, de las áreas y bienes de uso común.
 
-*ADICIONADA, D.O. 3 DE ENERO DE 2024*
+VII. Cuota de administración: la que se determina anualmente para cada condómino y sirve para integrar los fondos de administración, reserva y los demás que se hayan establecido en los estatutos.
 
-Equipamiento urbano: el conjunto de inmuebles, instalaciones, construcciones y mobiliario utilizado para prestar a la población los servicios urbanos para desarrollar actividades económicas, sociales, culturales, deportivas, educativas, de traslado y de abasto.
-
-Estatutos: el documento normativo que regula aspectos referentes al gobierno del condominio y a su régimen jurídico real.
+VIII. Cuota de participación: la que determina el porcentaje que le corresponde a cada condómino con respecto al total del inmueble y que sirve de base para determinar la participación en las cargas y beneficios del condominio.
 
 *ADICIONADA, D.O. 3 DE ENERO DE 2024*
 
-Infraestructura urbana: los sistemas, redes e instalaciones para la organización y distribución de bienes y servicios en los centros de población.
+IX. Equipamiento urbano: el conjunto de inmuebles, instalaciones, construcciones y mobiliario utilizado para prestar a la población los servicios urbanos para desarrollar actividades económicas, sociales, culturales, deportivas, educativas, de traslado y de abasto.
+
+X. Estatutos: el documento normativo que regula aspectos referentes al gobierno del condominio y a su régimen jurídico real.
 
 *ADICIONADA, D.O. 3 DE ENERO DE 2024*
 
-Poseedor: la persona que tiene el uso, goce y disfrute de una unidad de propiedad exclusiva, a través de un hecho o acto jurídico, y no tiene la calidad de condómino.
+XI. Infraestructura urbana: los sistemas, redes e instalaciones para la organización y distribución de bienes y servicios en los centros de población.
 
-Subcondominio: el régimen de propiedad en el cual un condominio es constituido al interior de otro condominio.
+*ADICIONADA, D.O. 3 DE ENERO DE 2024*
 
-Unidades de propiedad exclusiva: los lotes de terreno, departamentos, viviendas, casas, locales o naves que integran el condominio, susceptibles de aprovechamiento independiente por tener salida propia a un elemento común de aquel, y que pertenecen de manera exclusiva a determinados condóminos.
+XII. Poseedor: la persona que tiene el uso, goce y disfrute de una unidad de propiedad exclusiva, a través de un hecho o acto jurídico, y no tiene la calidad de condómino.
+
+XIII. Subcondominio: el régimen de propiedad en el cual un condominio es constituido al interior de otro condominio.
+
+XIV. Unidades de propiedad exclusiva: los lotes de terreno, departamentos, viviendas, casas, locales o naves que integran el condominio, susceptibles de aprovechamiento independiente por tener salida propia a un elemento común de aquel, y que pertenecen de manera exclusiva a determinados condóminos.
 
 ###### Artículo 3.
 
@@ -101,21 +101,21 @@ Constitución del régimen de propiedad en condominio
 
 Para constituir el régimen de propiedad en condominio, los propietarios del inmueble de que se trate deberán otorgar un acta constitutiva ante notario público, en la que se haga constar, al menos:
 
-La manifestación de voluntad de los propietarios de establecer el régimen de propiedad en condominio.
+I. La manifestación de voluntad de los propietarios de establecer el régimen de propiedad en condominio.
 
-Los antecedentes de propiedad del bien inmueble de que se trate.
+II. Los antecedentes de propiedad del bien inmueble de que se trate.
 
-La descripción de cada unidad de propiedad exclusiva que incluya su uso, número, ubicación, medidas y colindancias, así como de los anexos, en su caso, y la cuota de participación que le corresponda.
+III. La descripción de cada unidad de propiedad exclusiva que incluya su uso, número, ubicación, medidas y colindancias, así como de los anexos, en su caso, y la cuota de participación que le corresponda.
 
-La descripción de las áreas y bienes de uso común que incluya su destino, ubicación y medidas.
+IV. La descripción de las áreas y bienes de uso común que incluya su destino, ubicación y medidas.
 
-Los estatutos del condominio.
+V. Los estatutos del condominio.
 
-La previsión, si procede, sobre la formación presente o futura de subcondominios.
+VI. La previsión, si procede, sobre la formación presente o futura de subcondominios.
 
 *ADICIONADA, D.O. 3 DE ENERO DE 2024*
 
-Copia del plano general del condominio.
+VII. Copia del plano general del condominio.
 
 *REFORMADO, D.O. 3 DE ENERO DE 2024*
 
@@ -163,29 +163,29 @@ Los estatutos del condominio no podrán contravenir lo dispuesto en el acta cons
 
 Los estatutos podrán regular, entre otros, los siguientes aspectos:
 
-Los derechos y obligaciones de los condóminos respecto de la unidad de propiedad exclusiva y las áreas y bienes de uso común, así como las limitaciones a que quedan sujetos por el uso y goce de tales bienes.
+I. Los derechos y obligaciones de los condóminos respecto de la unidad de propiedad exclusiva y las áreas y bienes de uso común, así como las limitaciones a que quedan sujetos por el uso y goce de tales bienes.
 
-Los órganos de administración del condominio, así como sus atribuciones, cuando sean diferentes a las establecidas en esta ley.
+II. Los órganos de administración del condominio, así como sus atribuciones, cuando sean diferentes a las establecidas en esta ley.
 
-Los procedimientos para la elección de las personas que ocuparán los cargos de administración del condominio y su duración.
+III. Los procedimientos para la elección de las personas que ocuparán los cargos de administración del condominio y su duración.
 
-Los mecanismos para llevar a cabo la convocatoria y el desarrollo de las sesiones de la asamblea.
+IV. Los mecanismos para llevar a cabo la convocatoria y el desarrollo de las sesiones de la asamblea.
 
-La forma de integrar y remover al comité de vigilancia, así como las atribuciones que se le confieran.
+V. La forma de integrar y remover al comité de vigilancia, así como las atribuciones que se le confieran.
 
-Las reglas especiales para la determinación de las cuotas de administración que deberán ser aportadas por los condóminos.
+VI. Las reglas especiales para la determinación de las cuotas de administración que deberán ser aportadas por los condóminos.
 
-Los procedimientos para el cobro de las cuotas de administración, así como la forma en la que habrá de operar el fondo de administración.
+VII. Los procedimientos para el cobro de las cuotas de administración, así como la forma en la que habrá de operar el fondo de administración.
 
-El porcentaje del presupuesto que deberá ser destinado al fondo de reserva.
+VIII. El porcentaje del presupuesto que deberá ser destinado al fondo de reserva.
 
-El funcionamiento e integración de fondos diferentes a los regulados en esta ley.
+IX. El funcionamiento e integración de fondos diferentes a los regulados en esta ley.
 
-La tasa moratoria que se aplicará a los adeudos de los condóminos.
+X. La tasa moratoria que se aplicará a los adeudos de los condóminos.
 
-Las reglas mediante las cuales se suspenderá, en su caso, el derecho a voto de los condóminos.
+XI. Las reglas mediante las cuales se suspenderá, en su caso, el derecho a voto de los condóminos.
 
-Las sanciones que podrán aplicarse a los condóminos que no cumplan con sus obligaciones.
+XII. Las sanciones que podrán aplicarse a los condóminos que no cumplan con sus obligaciones.
 
 Esta ley será de aplicación supletoria para las disposiciones no establecidas en los estatutos.
 
@@ -199,17 +199,17 @@ La asamblea podrá expedir uno o más reglamentos interiores, los cuales contend
 
 Los reglamentos interiores podrán contener disposiciones relativas a:
 
-La adecuada administración, mantenimiento y operación del condominio.
+I. La adecuada administración, mantenimiento y operación del condominio.
 
-Los instrumentos necesarios que propicien la integración, organización y desarrollo de la comunidad.
+II. Los instrumentos necesarios que propicien la integración, organización y desarrollo de la comunidad.
 
-Los horarios para realizar determinadas actividades dentro de las unidades de propiedad exclusiva y para el uso y aprovechamiento de las áreas y bienes de uso común.
+III. Los horarios para realizar determinadas actividades dentro de las unidades de propiedad exclusiva y para el uso y aprovechamiento de las áreas y bienes de uso común.
 
-Los criterios para el uso y disfrute de los bienes de uso común.
+IV. Los criterios para el uso y disfrute de los bienes de uso común.
 
-La tenencia de animales en las unidades de propiedad exclusiva, así como en las áreas y bienes de uso común.
+V. La tenencia de animales en las unidades de propiedad exclusiva, así como en las áreas y bienes de uso común.
 
-Los demás aspectos que los condóminos consideren necesarias (sic) para el desarrollo armónico de la vida en común.
+VI. Los demás aspectos que los condóminos consideren necesarias (sic) para el desarrollo armónico de la vida en común.
 
 #### Capítulo IV · Condóminos
 
@@ -219,33 +219,33 @@ Derechos y obligaciones de los condóminos
 
 Los condóminos tendrán los siguientes derechos y obligaciones:
 
-Usar las unidades de propiedad exclusiva que le pertenezcan de conformidad con su uso y destino, y en los términos de lo dispuesto en el acta constitutiva, los estatutos, los reglamentos interiores del condominio, esta ley y demás disposiciones legales y normativas aplicables.
+I. Usar las unidades de propiedad exclusiva que le pertenezcan de conformidad con su uso y destino, y en los términos de lo dispuesto en el acta constitutiva, los estatutos, los reglamentos interiores del condominio, esta ley y demás disposiciones legales y normativas aplicables.
 
-Usar las áreas y bienes de uso común y gozar de los servicios e instalaciones generales, de conformidad con su naturaleza y destino, en los términos de lo dispuesto en esta ley, el acta constitutiva, los estatutos, los reglamentos interiores del condominio y demás disposiciones legales y normativas aplicables, así como abstenerse de realizar señalamientos o delimitaciones de exclusividad sobre dichas áreas y bienes muebles que se ubiquen dentro de ellas.
+II. Usar las áreas y bienes de uso común y gozar de los servicios e instalaciones generales, de conformidad con su naturaleza y destino, en los términos de lo dispuesto en esta ley, el acta constitutiva, los estatutos, los reglamentos interiores del condominio y demás disposiciones legales y normativas aplicables, así como abstenerse de realizar señalamientos o delimitaciones de exclusividad sobre dichas áreas y bienes muebles que se ubiquen dentro de ellas.
 
-Participar con voz y voto en las sesiones de la asamblea.
+III. Participar con voz y voto en las sesiones de la asamblea.
 
-Someter a consideración de la asamblea los asuntos que considere deban tratarse en las sesiones.
+IV. Someter a consideración de la asamblea los asuntos que considere deban tratarse en las sesiones.
 
-Enajenar, arrendar o gravar las unidades de propiedad exclusiva que le pertenezcan junto con su cuota de participación, en los términos de lo dispuesto en el acta constitutiva, los estatutos y en las disposiciones legales y normativas aplicables.
+V. Enajenar, arrendar o gravar las unidades de propiedad exclusiva que le pertenezcan junto con su cuota de participación, en los términos de lo dispuesto en el acta constitutiva, los estatutos y en las disposiciones legales y normativas aplicables.
 
-Cubrir las cuotas de administración del condominio conforme al presupuesto aprobado por la asamblea, así como las extraordinarias que se determinen.
+VI. Cubrir las cuotas de administración del condominio conforme al presupuesto aprobado por la asamblea, así como las extraordinarias que se determinen.
 
-Realizar las obras que requieran los entrepisos, suelos, pavimentos u otras divisiones que colinden con su unidad de propiedad exclusiva, en corresponsabilidad con los condóminos propietarios de las demás unidades de propiedad exclusiva que compartan dichas divisiones.
+VII. Realizar las obras que requieran los entrepisos, suelos, pavimentos u otras divisiones que colinden con su unidad de propiedad exclusiva, en corresponsabilidad con los condóminos propietarios de las demás unidades de propiedad exclusiva que compartan dichas divisiones.
 
-Realizar obras y reparaciones en su unidad de propiedad exclusiva, siempre y cuando estas no afecten la imagen arquitectónica, estabilidad, seguridad, salubridad o comodidad del condominio, y no se lleven a cabo fuera de los horarios que, en su caso, se establezcan en los reglamentos respectivos.
+VIII. Realizar obras y reparaciones en su unidad de propiedad exclusiva, siempre y cuando estas no afecten la imagen arquitectónica, estabilidad, seguridad, salubridad o comodidad del condominio, y no se lleven a cabo fuera de los horarios que, en su caso, se establezcan en los reglamentos respectivos.
 
-Abstenerse de realizar cualquier acción u omisión que afecte los derechos, la gobernabilidad, sustentabilidad, tranquilidad, comodidad, estabilidad, seguridad o salubridad de los condóminos y ocupantes, o del condominio.
+IX. Abstenerse de realizar cualquier acción u omisión que afecte los derechos, la gobernabilidad, sustentabilidad, tranquilidad, comodidad, estabilidad, seguridad o salubridad de los condóminos y ocupantes, o del condominio.
 
-Cumplir y respetar las disposiciones establecidas en esta ley, el acta constitutiva, los estatutos y los reglamentos interiores del condominio.
+X. Cumplir y respetar las disposiciones establecidas en esta ley, el acta constitutiva, los estatutos y los reglamentos interiores del condominio.
 
-Ejercer los cargos a los que sean designados por la asamblea.
+XI. Ejercer los cargos a los que sean designados por la asamblea.
 
-Tener acceso a la información sobre los fondos del condominio y su manejo.
+XII. Tener acceso a la información sobre los fondos del condominio y su manejo.
 
-Pagar las contribuciones municipales, estatales y federales que correspondan a sus unidades de propiedad exclusiva así como, de manera proporcional, a las áreas y bienes de uso común.
+XIII. Pagar las contribuciones municipales, estatales y federales que correspondan a sus unidades de propiedad exclusiva así como, de manera proporcional, a las áreas y bienes de uso común.
 
-Los demás que se establezcan en esta ley, el Código Civil del Estado de Yucatán, el acta constitutiva, los estatutos y reglamentos interiores del condominio, y demás disposiciones legales y normativas aplicables.
+XIV. Los demás que se establezcan en esta ley, el Código Civil del Estado de Yucatán, el acta constitutiva, los estatutos y reglamentos interiores del condominio, y demás disposiciones legales y normativas aplicables.
 
 ###### Artículo 13.
 
@@ -307,15 +307,15 @@ El derecho de copropiedad de cada condómino sobre las áreas y bienes de uso co
 
 Se presumirán como áreas y bienes de uso común:
 
-El terreno, los cimientos, sótanos, techos y azoteas de uso general, puertas de entrada, fachada, vestíbulos, galerías, bardas perimetrales, corredores, escaleras, elevadores, patios, jardines, plazas, senderos, circulaciones interiores, calzadas, andadores, instalaciones deportivas, de recreo, de recepción o reunión social y los espacios señalados para cajones de estacionamiento de vehículos distintos a los correspondientes a las unidades de propiedad exclusiva en los términos del acta constitutiva correspondiente.
+I. El terreno, los cimientos, sótanos, techos y azoteas de uso general, puertas de entrada, fachada, vestíbulos, galerías, bardas perimetrales, corredores, escaleras, elevadores, patios, jardines, plazas, senderos, circulaciones interiores, calzadas, andadores, instalaciones deportivas, de recreo, de recepción o reunión social y los espacios señalados para cajones de estacionamiento de vehículos distintos a los correspondientes a las unidades de propiedad exclusiva en los términos del acta constitutiva correspondiente.
 
-Los locales e instalaciones destinados a la administración, portería y alojamiento del portero y los vigilantes, así como los aparatos e infraestructura correspondientes a los servicios generales del condominio.
+II. Los locales e instalaciones destinados a la administración, portería y alojamiento del portero y los vigilantes, así como los aparatos e infraestructura correspondientes a los servicios generales del condominio.
 
-Los equipos, aparatos, accesorios, y demás complementos que conforman las redes, ramales o sistemas de alimentación y distribución, almacenamiento, desalojo, descargas, tratamiento, acometidas y tableros de medición de las instalaciones e infraestructura de los bienes y servicios públicos y de sistemas de emergencia y protección civil, aun cuando se encuentren instalados en los espacios de las unidades de propiedad exclusiva.
+III. Los equipos, aparatos, accesorios, y demás complementos que conforman las redes, ramales o sistemas de alimentación y distribución, almacenamiento, desalojo, descargas, tratamiento, acometidas y tableros de medición de las instalaciones e infraestructura de los bienes y servicios públicos y de sistemas de emergencia y protección civil, aun cuando se encuentren instalados en los espacios de las unidades de propiedad exclusiva.
 
-Los bienes muebles instalados o ubicados dentro de las áreas y bienes de uso común que sean de utilidad para el aprovechamiento de estos.
+IV. Los bienes muebles instalados o ubicados dentro de las áreas y bienes de uso común que sean de utilidad para el aprovechamiento de estos.
 
-Las demás áreas y bienes del inmueble que se designen con tal carácter en el acta constitutiva.
+V. Las demás áreas y bienes del inmueble que se designen con tal carácter en el acta constitutiva.
 
 ###### Artículo 21.
 
@@ -405,29 +405,29 @@ Atribuciones de la asamblea
 
 La asamblea es el órgano supremo del condominio y la máxima instancia para la discusión y toma de acuerdos, la cual contará con las siguientes atribuciones:
 
-Modificar el acta constitutiva y expedir o reformar los estatutos y los reglamentos interiores que considere.
+I. Modificar el acta constitutiva y expedir o reformar los estatutos y los reglamentos interiores que considere.
 
-Extinguir el régimen de propiedad en condominio.
+II. Extinguir el régimen de propiedad en condominio.
 
-Nombrar y remover libremente a las personas que ocuparán los cargos que establezcan los estatutos o, en su defecto, esta ley.
+III. Nombrar y remover libremente a las personas que ocuparán los cargos que establezcan los estatutos o, en su defecto, esta ley.
 
-Designar a un apoderado general para administrar bienes y para pleitos y cobranzas.
+IV. Designar a un apoderado general para administrar bienes y para pleitos y cobranzas.
 
-Crear, modificar o extinguir los comités de condóminos que considere.
+V. Crear, modificar o extinguir los comités de condóminos que considere.
 
-Aprobar la realización de obras en las áreas y bienes de uso común.
+VI. Aprobar la realización de obras en las áreas y bienes de uso común.
 
-Discutir y, en su caso, aprobar el presupuesto de gastos para el año siguiente.
+VII. Discutir y, en su caso, aprobar el presupuesto de gastos para el año siguiente.
 
-Examinar y, en su caso, aprobar los estados de cuenta que someta el administrador a su consideración, así como los informes anuales de actividades que rindan el administrador, el comité de vigilancia y los demás comités de condóminos, en su caso.
+VIII. Examinar y, en su caso, aprobar los estados de cuenta que someta el administrador a su consideración, así como los informes anuales de actividades que rindan el administrador, el comité de vigilancia y los demás comités de condóminos, en su caso.
 
-Determinar el monto de la garantía que deba otorgar el administrador respecto al desempeño de su cargo, y al manejo de los fondos bajo su administración.
+IX. Determinar el monto de la garantía que deba otorgar el administrador respecto al desempeño de su cargo, y al manejo de los fondos bajo su administración.
 
-Instruir a quien la propia asamblea designe para proceder ante las autoridades competentes cuando el administrador infrinja esta ley, el acta constitutiva, los estatutos y las demás disposiciones legales y normativas aplicables.
+X. Instruir a quien la propia asamblea designe para proceder ante las autoridades competentes cuando el administrador infrinja esta ley, el acta constitutiva, los estatutos y las demás disposiciones legales y normativas aplicables.
 
-Adoptar las medidas conducentes sobre los asuntos de interés común que no se encuentren comprendidos dentro de las funciones conferidas al administrador.
+XI. Adoptar las medidas conducentes sobre los asuntos de interés común que no se encuentren comprendidos dentro de las funciones conferidas al administrador.
 
-Las demás que le confiera esta ley, el acta constitutiva, los estatutos del condominio y demás disposiciones legales y normativas aplicables, así como todas aquellas que no estén conferidas de forma particular a otro órgano.
+XII. Las demás que le confiera esta ley, el acta constitutiva, los estatutos del condominio y demás disposiciones legales y normativas aplicables, así como todas aquellas que no estén conferidas de forma particular a otro órgano.
 
 ###### Artículo 31.
 
@@ -479,13 +479,13 @@ Mayoría calificada
 
 Los estatutos podrán establecer mayorías calificadas para la adopción de determinados acuerdos de la asamblea; no obstante, no podrán establecer mayorías calificadas para la aprobación de:
 
-La ejecución de obras o el establecimiento de servicios con el objeto de mejorar la accesibilidad universal para las personas con discapacidad.
+I. La ejecución de obras o el establecimiento de servicios con el objeto de mejorar la accesibilidad universal para las personas con discapacidad.
 
-La ejecución de obras para el acceso a los servicios de radiodifusión sonora, teléfono, Internet y televisión analógica, digital, satelital o por cable.
+II. La ejecución de obras para el acceso a los servicios de radiodifusión sonora, teléfono, Internet y televisión analógica, digital, satelital o por cable.
 
-La instalación de sistemas de aprovechamiento de la energía solar, o bien de aquellos que tengan por objeto mejorar la eficiencia energética o hídrica.
+III. La instalación de sistemas de aprovechamiento de la energía solar, o bien de aquellos que tengan por objeto mejorar la eficiencia energética o hídrica.
 
-La instalación de infraestructura que fortalezca la seguridad del condominio.
+IV. La instalación de infraestructura que fortalezca la seguridad del condominio.
 
 ###### Artículo 36.
 
@@ -495,17 +495,17 @@ El secretario, una vez agotados los temas del orden del día, leerá los acuerdo
 
 El acta de la sesión será firmada por el presidente y el secretario, quien la redactará, y deberá contener:
 
-La fecha y lugar de celebración de la sesión.
+I. La fecha y lugar de celebración de la sesión.
 
-El carácter ordinario o extraordinario de la sesión.
+II. El carácter ordinario o extraordinario de la sesión.
 
-La circunstancia de que la sesión se haya realizado en primera o segunda convocatoria.
+III. La circunstancia de que la sesión se haya realizado en primera o segunda convocatoria.
 
-El orden del día.
+IV. El orden del día.
 
-La relación de personas que hayan asistido, el carácter en que lo hayan hecho y el porcentaje de votación que cada una de ellas represente.
+V. La relación de personas que hayan asistido, el carácter en que lo hayan hecho y el porcentaje de votación que cada una de ellas represente.
 
-Los acuerdos adoptados con la indicación del resultado de las votaciones.
+VI. Los acuerdos adoptados con la indicación del resultado de las votaciones.
 
 El acta deberá constar en un libro, cuya elaboración, actualización y custodia, estará a cargo del administrador.
 
@@ -519,13 +519,13 @@ Facultades y obligaciones del presidente
 
 El presidente de la asamblea tendrá las siguientes facultades y obligaciones:
 
-Presidir las sesiones de la asamblea.
+I. Presidir las sesiones de la asamblea.
 
-Participar con voz y voto en las sesiones de la asamblea.
+II. Participar con voz y voto en las sesiones de la asamblea.
 
-Someter las propuestas de acuerdos a la consideración y votación de los integrantes de la asamblea.
+III. Someter las propuestas de acuerdos a la consideración y votación de los integrantes de la asamblea.
 
-Las demás que le confiera esta ley, el acta constitutiva, los estatutos del condominio, en su caso, sus reglamentos interiores, y demás disposiciones legales y normativas aplicables.
+IV. Las demás que le confiera esta ley, el acta constitutiva, los estatutos del condominio, en su caso, sus reglamentos interiores, y demás disposiciones legales y normativas aplicables.
 
 ###### Artículo 38.
 
@@ -533,17 +533,17 @@ Facultades y obligaciones del secretario
 
 El secretario de la asamblea tendrá las siguientes facultades y obligaciones:
 
-Participar con voz y voto en las sesiones de la asamblea. En caso de que no sea condómino, participará únicamente con derecho a voz.
+I. Participar con voz y voto en las sesiones de la asamblea. En caso de que no sea condómino, participará únicamente con derecho a voz.
 
-Verificar la asistencia a las sesiones de la asamblea y la suscripción de la lista respectiva por parte de los condóminos.
+II. Verificar la asistencia a las sesiones de la asamblea y la suscripción de la lista respectiva por parte de los condóminos.
 
-Verificar la votación de las sesiones de la asamblea.
+III. Verificar la votación de las sesiones de la asamblea.
 
-Auxiliar al presidente en las sesiones de la asamblea.
+IV. Auxiliar al presidente en las sesiones de la asamblea.
 
-Requerir en su caso la documentación que sea necesaria para anexar al acta de la sesión.
+V. Requerir en su caso la documentación que sea necesaria para anexar al acta de la sesión.
 
-Las demás que le confiera esta ley, el acta constitutiva, los estatutos del condominio y demás disposiciones legales y normativas aplicables.
+VI. Las demás que le confiera esta ley, el acta constitutiva, los estatutos del condominio y demás disposiciones legales y normativas aplicables.
 
 ##### Sección tercera · Administrador
 
@@ -571,51 +571,51 @@ Facultades y obligaciones del administrador
 
 El administrador tendrá las siguientes facultades y obligaciones:
 
-Elaborar las convocatorias y el orden del día de las sesiones de la asamblea.
+I. Elaborar las convocatorias y el orden del día de las sesiones de la asamblea.
 
-Notificar las convocatorias a los integrantes de la asamblea.
+II. Notificar las convocatorias a los integrantes de la asamblea.
 
-Tener la representación legal de la asamblea.
+III. Tener la representación legal de la asamblea.
 
-Difundir los acuerdos adoptados en sesiones y vigilar su cumplimiento, de conformidad con los plazos establecidos y las responsabilidades asignadas.
+IV. Difundir los acuerdos adoptados en sesiones y vigilar su cumplimiento, de conformidad con los plazos establecidos y las responsabilidades asignadas.
 
-Determinar la celebración de sesiones extraordinarias.
+V. Determinar la celebración de sesiones extraordinarias.
 
-Ejecutar y verificar el cumplimiento de los acuerdos de la asamblea, e informarle respecto a ello.
+VI. Ejecutar y verificar el cumplimiento de los acuerdos de la asamblea, e informarle respecto a ello.
 
-Levantar y resguardar las actas de las sesiones de la asamblea, así como la demás documentación relativa a estas.
+VII. Levantar y resguardar las actas de las sesiones de la asamblea, así como la demás documentación relativa a estas.
 
-Certificar los documentos de la asamblea.
+VIII. Certificar los documentos de la asamblea.
 
-Cuidar y vigilar los exteriores de las unidades de propiedad exclusiva y las áreas y bienes de uso común, así como el adecuado funcionamiento, operación y mantenimiento, reparación y reposición de las instalaciones, servicios y bienes de uso común, conforme a lo establecido en esta ley, el acta constitutiva, los estatutos del condominio y demás disposiciones legales y normativas aplicables.
+IX. Cuidar y vigilar los exteriores de las unidades de propiedad exclusiva y las áreas y bienes de uso común, así como el adecuado funcionamiento, operación y mantenimiento, reparación y reposición de las instalaciones, servicios y bienes de uso común, conforme a lo establecido en esta ley, el acta constitutiva, los estatutos del condominio y demás disposiciones legales y normativas aplicables.
 
-Presentar a la asamblea un informe anual de actividades y el estado de cuentas del ejercicio anual precedente.
+X. Presentar a la asamblea un informe anual de actividades y el estado de cuentas del ejercicio anual precedente.
 
-Elaborar la prepuesta de presupuesto para el año inmediato siguiente.
+XI. Elaborar la prepuesta de presupuesto para el año inmediato siguiente.
 
-Recabar y conservar la documentación relacionada con el condominio, así como ponerla a disposición de cualquier condómino que así lo solicite, salvo la que de acuerdo a los estatutos o esta ley deban ser conservados por otra persona.
+XII. Recabar y conservar la documentación relacionada con el condominio, así como ponerla a disposición de cualquier condómino que así lo solicite, salvo la que de acuerdo a los estatutos o esta ley deban ser conservados por otra persona.
 
-Gestionar la realización de las obras de conservación y reparación de carácter urgente o conveniente en las áreas y bienes de uso común, con cargo al fondo de reserva.
+XIII. Gestionar la realización de las obras de conservación y reparación de carácter urgente o conveniente en las áreas y bienes de uso común, con cargo al fondo de reserva.
 
-Representar legalmente al condominio y los condóminos, en todos los asuntos comunes relacionados con el condominio, sea que se promuevan a nombre o en contra de ellos, con las facultades de representación de un apoderado general para administrar bienes y para pleitos y cobranzas, pero no las especiales que requieran cláusula especial, salvo que se le confieran por los estatutos o por la asamblea.
+XIV. Representar legalmente al condominio y los condóminos, en todos los asuntos comunes relacionados con el condominio, sea que se promuevan a nombre o en contra de ellos, con las facultades de representación de un apoderado general para administrar bienes y para pleitos y cobranzas, pero no las especiales que requieran cláusula especial, salvo que se le confieran por los estatutos o por la asamblea.
 
-Ejecutar los acuerdos de la asamblea de condóminos, con excepción de los casos en que esta designe a otras personas para tal efecto.
+XV. Ejecutar los acuerdos de la asamblea de condóminos, con excepción de los casos en que esta designe a otras personas para tal efecto.
 
-Recaudar, de cada uno de los condóminos, las aportaciones correspondientes a las cuotas de administración ordinarias, extraordinarias o a cualquier otro tipo de contribución destinada a la integración del fondo de administración o al mantenimiento, reparación, reposición y conservación del condominio, y otorgar recibo a cada condómino por dichas aportaciones.
+XVI. Recaudar, de cada uno de los condóminos, las aportaciones correspondientes a las cuotas de administración ordinarias, extraordinarias o a cualquier otro tipo de contribución destinada a la integración del fondo de administración o al mantenimiento, reparación, reposición y conservación del condominio, y otorgar recibo a cada condómino por dichas aportaciones.
 
-Efectuar los gastos necesarios para el mantenimiento, reparación, reposición, operación y administración del condominio, con cargo al fondo de administración, y según lo establecido por la ley, el acta constitutiva y los estatutos del condominio.
+XVII. Efectuar los gastos necesarios para el mantenimiento, reparación, reposición, operación y administración del condominio, con cargo al fondo de administración, y según lo establecido por la ley, el acta constitutiva y los estatutos del condominio.
 
-Entregar, con la periodicidad que señalen los estatutos, o mensualmente en su defecto, a cada condómino, el estado de cuenta que contenga la relación pormenorizada de ingresos y egresos del período correspondiente; los montos de las cuotas de administración pendientes de cubrirse; el saldo resultante de los fondos y fines a los que se destinarán los recursos en el período siguiente; las altas y bajas del inventario respecto de los bienes muebles ubicados en las áreas de uso común; y el señalamiento del plazo para formular observaciones y objeciones; en los términos del artículo 43 de esta ley.
+XVIII. Entregar, con la periodicidad que señalen los estatutos, o mensualmente en su defecto, a cada condómino, el estado de cuenta que contenga la relación pormenorizada de ingresos y egresos del período correspondiente; los montos de las cuotas de administración pendientes de cubrirse; el saldo resultante de los fondos y fines a los que se destinarán los recursos en el período siguiente; las altas y bajas del inventario respecto de los bienes muebles ubicados en las áreas de uso común; y el señalamiento del plazo para formular observaciones y objeciones; en los términos del artículo 43 de esta ley.
 
-Acudir ante notario público, o verificar que la persona designada para ello, lo haga, para obtener la protocolización del acta de asamblea en la que se aprueben modificaciones al acta constitutiva o a los estatutos, y verificar que se inscriba en el Registro Público de la Propiedad y del Comercio del Instituto de Seguridad Jurídica Patrimonial de Yucatán.
+XIX. Acudir ante notario público, o verificar que la persona designada para ello, lo haga, para obtener la protocolización del acta de asamblea en la que se aprueben modificaciones al acta constitutiva o a los estatutos, y verificar que se inscriba en el Registro Público de la Propiedad y del Comercio del Instituto de Seguridad Jurídica Patrimonial de Yucatán.
 
-Vigilar la observancia y el cumplimiento de las disposiciones contenidas en esta ley, el acta constitutiva y los estatutos del condominio, así como hacer las advertencias que correspondan.
+XX. Vigilar la observancia y el cumplimiento de las disposiciones contenidas en esta ley, el acta constitutiva y los estatutos del condominio, así como hacer las advertencias que correspondan.
 
-Llevar el inventario de bienes muebles.
+XXI. Llevar el inventario de bienes muebles.
 
-Gestionar con las autoridades competentes las licencias y permisos que sean necesarios para la realización de obras en las áreas y bienes de uso común del condominio.
+XXII. Gestionar con las autoridades competentes las licencias y permisos que sean necesarios para la realización de obras en las áreas y bienes de uso común del condominio.
 
-Las demás que fueran necesarias para el adecuado funcionamiento y mantenimiento del condominio, de conformidad con esta ley, el acta constitutiva, los estatutos del condominio y demás disposiciones legales y normativas aplicables.
+XXIII. Las demás que fueran necesarias para el adecuado funcionamiento y mantenimiento del condominio, de conformidad con esta ley, el acta constitutiva, los estatutos del condominio y demás disposiciones legales y normativas aplicables.
 
 ###### Artículo 43.
 
@@ -657,17 +657,17 @@ Atribuciones del comité de vigilancia
 
 El comité de vigilancia tendrá, aun cuando no lo señalen los estatutos, las siguientes atribuciones:
 
-Supervisar el adecuado desempeño de las funciones del administrador y procurar el cumplimiento de lo establecido en esta ley, el acta constitutiva, los estatutos del condominio, los acuerdos de la asamblea, y demás disposiciones legales y normativas aplicables.
+I. Supervisar el adecuado desempeño de las funciones del administrador y procurar el cumplimiento de lo establecido en esta ley, el acta constitutiva, los estatutos del condominio, los acuerdos de la asamblea, y demás disposiciones legales y normativas aplicables.
 
-Revisar y emitir dictámenes de los estados de cuenta, comprobantes, libros de actas y demás información relacionada con el condominio que rinda el administrador.
+II. Revisar y emitir dictámenes de los estados de cuenta, comprobantes, libros de actas y demás información relacionada con el condominio que rinda el administrador.
 
-Vigilar el adecuado manejo de los fondos del condominio.
+III. Vigilar el adecuado manejo de los fondos del condominio.
 
-Rendir un informe a la asamblea sobre las evaluaciones realizadas al administrador.
+IV. Rendir un informe a la asamblea sobre las evaluaciones realizadas al administrador.
 
-Coadyuvar con el administrador para velar por el adecuado cumplimiento de las obligaciones de los condóminos.
+V. Coadyuvar con el administrador para velar por el adecuado cumplimiento de las obligaciones de los condóminos.
 
-Las demás que le confieran esta ley, el acta constitutiva, los estatutos del condominio y demás disposiciones legales y normativas aplicables.
+VI. Las demás que le confieran esta ley, el acta constitutiva, los estatutos del condominio y demás disposiciones legales y normativas aplicables.
 
 #### Capítulo VIII · Presupuesto del condominio
 
@@ -677,17 +677,17 @@ Presupuesto
 
 La asamblea deberá aprobar, preferentemente, en los dos últimos meses del año, el presupuesto del condominio para el año siguiente, que contendrá, al menos, los siguientes rubros:
 
-Los honorados del administrador, en su caso.
+I. Los honorados del administrador, en su caso.
 
-El pago de la prima del seguro a que se refiere el artículo 60 de esta ley.
+II. El pago de la prima del seguro a que se refiere el artículo 60 de esta ley.
 
-Los costos ordinarios de mantenimiento, reparación o reposición de los bienes y áreas comunes.
+III. Los costos ordinarios de mantenimiento, reparación o reposición de los bienes y áreas comunes.
 
-La cantidad requerida para integrar el fondo de reserva, así como cualquier otro que se establezca en los estatutos.
+IV. La cantidad requerida para integrar el fondo de reserva, así como cualquier otro que se establezca en los estatutos.
 
-Los salarios y prestaciones del personal que labore en el condominio, en su caso.
+V. Los salarios y prestaciones del personal que labore en el condominio, en su caso.
 
-Los demás que establezcan los estatutos.
+VI. Los demás que establezcan los estatutos.
 
 Los gastos que sean acordados o autorizados por la asamblea a cargo de determinados condóminos o los referentes a los subcondominios no integrarán el presupuesto, salvo que los estatutos determinen lo contrario.
 

@@ -26,11 +26,11 @@ audit_date: '2026-12-19'
 
 Es objeto del impuesto predial:
 
-La propiedad y posesión de predios urbanos y rústicos; y sus construcciones.
+I. La propiedad y posesión de predios urbanos y rústicos; y sus construcciones.
 
-La propiedad y posesión ejidal y comunal en los términos de la legislación agraria.
+II. La propiedad y posesión ejidal y comunal en los términos de la legislación agraria.
 
-La propiedad o posesión de plantas de beneficio y establecimientos metalúrgicos, sobre el valor de las construcciones.
+III. La propiedad o posesión de plantas de beneficio y establecimientos metalúrgicos, sobre el valor de las construcciones.
 
 ##### Sección SEGUNDA · DEL SUJETO
 
@@ -38,27 +38,27 @@ La propiedad o posesión de plantas de beneficio y establecimientos metalúrgico
 
 Son sujetos del impuesto predial:
 
-Los propietarios, copropietarios, poseedores y coposeedores de predios urbanos o rústicos y sus construcciones.
+I. Los propietarios, copropietarios, poseedores y coposeedores de predios urbanos o rústicos y sus construcciones.
 
-Los núcleos de población Ejidal o Comunal.
+II. Los núcleos de población Ejidal o Comunal.
 
-Los dueños o concesionarios de plantas de beneficio y establecimientos metalúrgicos.
+III. Los dueños o concesionarios de plantas de beneficio y establecimientos metalúrgicos.
 
-Los arrendatarios, poseedores u usufructuarios de predios federales, del Estado o de los Municipios.
+IV. Los arrendatarios, poseedores u usufructuarios de predios federales, del Estado o de los Municipios.
 
 ###### Artículo 3.
 
 Son sujetos con responsabilidad solidaria.
 
-Los propietarios de predios que hubieren prometido en venta o hubieren vendido con reserva de dominio.
+I. Los propietarios de predios que hubieren prometido en venta o hubieren vendido con reserva de dominio.
 
-Los empleados de las Tesorerías Municipales que dolosamente formulen certificaciones de no adeudo.
+II. Los empleados de las Tesorerías Municipales que dolosamente formulen certificaciones de no adeudo.
 
-Los representantes de los Ejidatarios, comuneros, colonos y de sociedades de créditos agrícola y ganadero.
+III. Los representantes de los Ejidatarios, comuneros, colonos y de sociedades de créditos agrícola y ganadero.
 
-Las instituciones bancarias que otorguen créditos con garantía hipotecaria, sin haber exigido a los beneficiarios el certificado de no adeudo del impuesto predial.
+IV. Las instituciones bancarias que otorguen créditos con garantía hipotecaria, sin haber exigido a los beneficiarios el certificado de no adeudo del impuesto predial.
 
-Los Funcionarios y Notarios Públicos que autoricen algún acto o contrato que modifique la propiedad inmobiliaria, sin que se haya cubierto el pago de este impuesto.
+V. Los Funcionarios y Notarios Públicos que autoricen algún acto o contrato que modifique la propiedad inmobiliaria, sin que se haya cubierto el pago de este impuesto.
 
 ##### Sección TERCERA · DE LA BASE
 
@@ -134,13 +134,13 @@ Las infracciones a las disposiciones de este título, serán sancionadas de conf
 
 Los sujetos de este impuesto incurrirán en infracción.
 
-Por no presentar las manifestaciones o avisos.
+I. Por no presentar las manifestaciones o avisos.
 
-Por simular la celebración de contratos traslativos de dominio, cuando la simulación afecte o pueda afectar en alguna forma el impuesto predial.
+II. Por simular la celebración de contratos traslativos de dominio, cuando la simulación afecte o pueda afectar en alguna forma el impuesto predial.
 
-Por obstaculizar la práctica de trabajos catastrales, como deslindes, rectificaciones de deslindes, levantamiento de planos, o cualquier otro relacionado con este impuesto y ordenados por las autoridades fiscales.
+III. Por obstaculizar la práctica de trabajos catastrales, como deslindes, rectificaciones de deslindes, levantamiento de planos, o cualquier otro relacionado con este impuesto y ordenados por las autoridades fiscales.
 
-Los Notarios Públicos, por autorizar escrituras en forma definitiva, en los casos prohibidos en este título.
+IV. Los Notarios Públicos, por autorizar escrituras en forma definitiva, en los casos prohibidos en este título.
 
 ###### Artículo 16.
 
@@ -204,35 +204,35 @@ Es objeto de este impuesto la adquisición de inmuebles que consista en el suelo
 
 Para los efectos del artículo anterior se entiende por adquisición, la que se derive de:
 
-Todo acto por el que se trasmita la propiedad, incluyendo la donación, la que ocurra por causa de muerte y la aportación a toda clase de Asociaciones o Sociedades, a excepción de las que se realicen al constituir la copropiedad o la Sociedad Conyugal.
+I. Todo acto por el que se trasmita la propiedad, incluyendo la donación, la que ocurra por causa de muerte y la aportación a toda clase de Asociaciones o Sociedades, a excepción de las que se realicen al constituir la copropiedad o la Sociedad Conyugal.
 
-La compra-venta en la que el vendedor se reserve la propiedad, aún cuando la transferencia de ésta opere con posterioridad.
+II. La compra-venta en la que el vendedor se reserve la propiedad, aún cuando la transferencia de ésta opere con posterioridad.
 
-La promesa de adquirir, cuando se pacte que el futuro comprador entrará en posesión de los bienes o que el futuro vendedor recibirá el precio de la venta o parte de él, antes de que se celebre el contrato prometido.
+III. La promesa de adquirir, cuando se pacte que el futuro comprador entrará en posesión de los bienes o que el futuro vendedor recibirá el precio de la venta o parte de él, antes de que se celebre el contrato prometido.
 
-La cesión de derechos del comprador o del futuro comprador en los casos de las fracciones II y III que anteceden, respectivamente.
+IV. La cesión de derechos del comprador o del futuro comprador en los casos de las fracciones II y III que anteceden, respectivamente.
 
-Fusión de Sociedades.
+V. Fusión de Sociedades.
 
-La dación de pago y la liquidación, reducción de capital, pago en especie de remanentes, utilidades o dividendos de Asociaciones o Sociedades Civiles o Mercantiles.
+VI. La dación de pago y la liquidación, reducción de capital, pago en especie de remanentes, utilidades o dividendos de Asociaciones o Sociedades Civiles o Mercantiles.
 
-Constitución de usufructo, transmisión de esto o de la nuda propiedad, así como la extinción del usufructo temporal.
+VII. Constitución de usufructo, transmisión de esto o de la nuda propiedad, así como la extinción del usufructo temporal.
 
-Prescripción adquisitiva.
+VIII. Prescripción adquisitiva.
 
-La cesión de derechos del heredero, legatario o copropietario, en la parte relativa y en proporción a los inmuebles.
+IX. La cesión de derechos del heredero, legatario o copropietario, en la parte relativa y en proporción a los inmuebles.
 
 Se entenderá como cesión de derechos la renuncia de la herencia o legado efectuada después de la declaratoria de herederos o legatarios.
 
-Enajenación a través del fideicomiso.
+X. Enajenación a través del fideicomiso.
 
-La división de la copropiedad y la disolución de la sociedad conyugal, por la parte que se adquiera en demasía del porciento que le correspondía al copropietario o cónyuge.
+XI. La división de la copropiedad y la disolución de la sociedad conyugal, por la parte que se adquiera en demasía del porciento que le correspondía al copropietario o cónyuge.
 
-La celebración de contratos de arrendamiento financiero y la cesión de derechos del arrendatario financiero.
+XII. La celebración de contratos de arrendamiento financiero y la cesión de derechos del arrendatario financiero.
 
-La adjudicación de la propiedad de bienes inmuebles en virtud de remate judicial o administrativo.
+XIII. La adjudicación de la propiedad de bienes inmuebles en virtud de remate judicial o administrativo.
 
-La readquisición de la propiedad de bienes inmuebles o consecuencia de revocación o rescisión voluntaria de contrato.
+XIV. La readquisición de la propiedad de bienes inmuebles o consecuencia de revocación o rescisión voluntaria de contrato.
 
 En la permuta se considerará que se efectúa doble adquisición.
 
@@ -248,13 +248,13 @@ Son sujetos de este impuesto las personas físicas o morales que realicen alguno
 
 Será base gravable de este impuesto el valor que resulta más alto entre los siguientes:
 
-El declarado por las partes.
+I. El declarado por las partes.
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2013*
 
-El valor que arroje el avalúo catastral del bien inmueble emitido por la Dirección de Catastro y Registro Público.
+II. El valor que arroje el avalúo catastral del bien inmueble emitido por la Dirección de Catastro y Registro Público.
 
-El consignado en avalúo bancario practicado por instituciones de crédito autorizadas por la Ley, o bien por corredores públicos, y será a costa del contribuyente. Este avalúo no podrá tener antigüedad mayor de 3 meses inmediatamente anteriores a la fecha en que se presente.
+III. El consignado en avalúo bancario practicado por instituciones de crédito autorizadas por la Ley, o bien por corredores públicos, y será a costa del contribuyente. Este avalúo no podrá tener antigüedad mayor de 3 meses inmediatamente anteriores a la fecha en que se presente.
 
 Si la Tesorería Municipal advierte que los avalúos bancarios o los emitidos por corredores públicos son notoriamente inferiores a los precios que rijan en el mercado, lo harán saber así a los interesados y practicará un nuevo avalúo o lo solicitará de la autoridad catastral, que deberá rendirse en un plazo no mayor de cinco días a partir de la fecha de la notificación de la decisión tomada o de la solicitud que se hubiere hecho a falta del primer avalúo. En todo caso los trabajos se harán a cargo del contribuyente.
 
@@ -280,15 +280,15 @@ Tratándose de operaciones que tengan por objeto la adquisición de unidades hab
 
 El pago de este impuesto deberá hacerse dentro de los quince días naturales siguientes a la fecha de la celebración del acto por el que se adquirió la propiedad o de aquel en que se realice cualquiera de los supuestos que a continuación se señalan:
 
-Cuando se constituya o adquiera el usufructo o la nuda propiedad. En el caso de usufructo temporal, cuando se extinga.
+I. Cuando se constituya o adquiera el usufructo o la nuda propiedad. En el caso de usufructo temporal, cuando se extinga.
 
-A la adjudicación de los bienes de la sucesión.
+II. A la adjudicación de los bienes de la sucesión.
 
-Al cederse los derechos hereditarios o al enajenarse bienes por la sucesión. En estos casos, el impuesto correspondiente a la adquisición por acusa de muerte, se causará en el momento en que se realice la cesión o la enajenación independientemente del que se cause por el cesionario o por el adquiriente.
+III. Al cederse los derechos hereditarios o al enajenarse bienes por la sucesión. En estos casos, el impuesto correspondiente a la adquisición por acusa de muerte, se causará en el momento en que se realice la cesión o la enajenación independientemente del que se cause por el cesionario o por el adquiriente.
 
-Al protocolizarse o inscribirse el reconocimiento judicial de la prescripción adquisitiva.
+IV. Al protocolizarse o inscribirse el reconocimiento judicial de la prescripción adquisitiva.
 
-En los casos no previstos en las fracciones anteriores, cuando los actos de que se trate se eleven a escritura pública o se inscriban en el registro público, para poder surtir efectos contra terceros en los términos del derecho común; y si no están sujetos a esta formalidad, al adquirirse el dominio conforme a las leyes.
+V. En los casos no previstos en las fracciones anteriores, cuando los actos de que se trate se eleven a escritura pública o se inscriban en el registro público, para poder surtir efectos contra terceros en los términos del derecho común; y si no están sujetos a esta formalidad, al adquirirse el dominio conforme a las leyes.
 
 ###### Artículo 35.
 
@@ -298,15 +298,15 @@ Tratándose de adquisiciones efectuadas a través de fideicomiso, cuando se real
 
 Se considera que existe enajenación de bienes a través de fideicomiso, en los siguientes casos:
 
-En el acto en el que el fideicomitente designa o se obliga a designar fideicomisario diverso de él y siempre que no tenga derecho a readquirir del fiduciario los bienes.
+I. En el acto en el que el fideicomitente designa o se obliga a designar fideicomisario diverso de él y siempre que no tenga derecho a readquirir del fiduciario los bienes.
 
-En el acto en el que el fideicomitente pierda el derecho a readquirir los bienes del fiduciario, si se hubiere reservado tal derecho.
+II. En el acto en el que el fideicomitente pierda el derecho a readquirir los bienes del fiduciario, si se hubiere reservado tal derecho.
 
-La cesión de los derechos que se tengan sobre los bienes afectos al fideicomiso, en cualquiera de los siguientes momentos:
+III. La cesión de los derechos que se tengan sobre los bienes afectos al fideicomiso, en cualquiera de los siguientes momentos:
 
-En el caso en el que el fideicomisario designado ceda sus derechos o dé instrucciones al fiduciario para que transmita la propiedad de los bienes a un tercero. En estos casos se considerará que el fideicomisario adquiere los bienes en el acto de su designación y que los enajena en el momento de ceder sus derechos o de dar dichas instrucciones.
+A) En el caso en el que el fideicomisario designado ceda sus derechos o dé instrucciones al fiduciario para que transmita la propiedad de los bienes a un tercero. En estos casos se considerará que el fideicomisario adquiere los bienes en el acto de su designación y que los enajena en el momento de ceder sus derechos o de dar dichas instrucciones.
 
-En el caso en que el fideicomitente ceda sus derechos si entre éstos se incluye el de que los bienes se transmitan a su favor.
+B) En el caso en que el fideicomitente ceda sus derechos si entre éstos se incluye el de que los bienes se transmitan a su favor.
 
 ###### Artículo 37.
 
@@ -334,15 +334,15 @@ Los bienes inmuebles o derechos relacionados con los mismos, con los que se real
 
 Para el pago de este impuesto, tratándose de escrituras públicas, los Notarios, Jueces, Corredores Públicos y demás fedatarios que por disposición legal tengan funciones notariales, deberán presentar un aviso ante la Oficina Recaudadora correspondiente, de los actos o contratos en que intervengan, gravados por este impuesto, aún cuando no haya impuesto por enterar. Este aviso contendrá:
 
-Nombre y domicilio de los contratantes.
+I. Nombre y domicilio de los contratantes.
 
-Naturaleza del Contrato.
+II. Naturaleza del Contrato.
 
-Descripción del inmueble objeto del mismo.
+III. Descripción del inmueble objeto del mismo.
 
-Valor de la operación, valor catastral del inmueble materia de la misma.
+IV. Valor de la operación, valor catastral del inmueble materia de la misma.
 
-Avalúo Bancario.
+V. Avalúo Bancario.
 
 Tratándose de escrituras privadas, el interesado está obligado a presentar original y tres copias del contrato en que se haya hecho constar la operación.
 
@@ -352,9 +352,9 @@ Tratándose de escrituras privadas, el interesado está obligado a presentar ori
 
 Son responsables solidarios:
 
-Quienes transmitan o adquieran según el caso, los bienes y derechos a que se refiera el artículo 29 de este título.
+I. Quienes transmitan o adquieran según el caso, los bienes y derechos a que se refiera el artículo 29 de este título.
 
-Los funcionarios y empleados públicos, Notarios y corredores que expidan testimonio o den trámite a algún documento en que se consignen actos, convenios, contratos u operaciones objeto de este impuesto sin que éste se encuentre cubierto, independientemente de las sanciones por las infracciones en que hubiere incurrido.
+II. Los funcionarios y empleados públicos, Notarios y corredores que expidan testimonio o den trámite a algún documento en que se consignen actos, convenios, contratos u operaciones objeto de este impuesto sin que éste se encuentre cubierto, independientemente de las sanciones por las infracciones en que hubiere incurrido.
 
 Previamente al otorgamiento de las escrituras, los notarios deberán solicitar por escrito a los recaudadores de rentas, se les informe si el predio materia de operación se encuentra registrado fiscalmente a nombre del vendedor y si está al corriente en el pago de sus impuestos prediales; en la inteligencia de que la contestación deberá insertarse en cada testimonio que al efecto expidan. Igualmente solicitarán informes al Registro Público de la propiedad si el inmueble a que se refiere la operación se encuentra a nombre del vendedor.
 
@@ -394,9 +394,9 @@ Son sujetos de este impuesto las personas físicas o morales que ordenen o que d
 
 Es base de este impuesto:
 
-En anuncios fijos, el M2.
+I. En anuncios fijos, el M2.
 
-En carteleras, volantes y equipos electrónicos, por evento.
+II. En carteleras, volantes y equipos electrónicos, por evento.
 
 ##### Sección CUARTA · DEL PAGO
 
@@ -420,11 +420,11 @@ Son responsables solidarios en el pago de este impuesto los propietarios o posee
 
 Están exentos del pago de este impuesto:
 
-(DEROGADA, P.O. 28 DE DICIEMBRE DE 2013)
+I. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2013)
 
-Los de eventos cuyos ingresos se destinen a obras de beneficio social.
+II. Los de eventos cuyos ingresos se destinen a obras de beneficio social.
 
-Los Partidos Políticos en los términos de la Ley Federal de Organizaciones políticas y procesos electorales.
+III. Los Partidos Políticos en los términos de la Ley Federal de Organizaciones políticas y procesos electorales.
 
 #### Capítulo CUARTO · DEL IMPUESTO SOBRE JUEGOS PERMITIDOS
 
@@ -506,9 +506,9 @@ El impuesto se calculará aplicando a la base determinada, la tasa conforme a la
 
 El pago de este impuesto deberá cubrirse en la Tesorería Municipal correspondiente al lugar donde el espectáculo se realice, dentro de los siguientes términos:
 
-Tratándose de contribuyentes establecidos, mensualmente dentro de los primeros 20 días del mes siguiente a aquel en que se hubiese causado; y
+I. Tratándose de contribuyentes establecidos, mensualmente dentro de los primeros 20 días del mes siguiente a aquel en que se hubiese causado; y
 
-Tratándose de contribuyentes eventuales, el mismo día que se cause el impuesto.
+II. Tratándose de contribuyentes eventuales, el mismo día que se cause el impuesto.
 
 ##### Sección SEXTA · DE LAS OBLIGACIONES
 
@@ -518,13 +518,13 @@ Tratándose de contribuyentes eventuales, el mismo día que se cause el impuesto
 
 Los sujetos de este impuesto están obligados a:
 
-Presentar en la Tesorería Municipal, para su resello, el boletaje y el programa que corresponda a cada función, cuando menos un día antes de que se verifiquen los espectáculos:
+I. Presentar en la Tesorería Municipal, para su resello, el boletaje y el programa que corresponda a cada función, cuando menos un día antes de que se verifiquen los espectáculos:
 
-No vender boletos en tanto no estén resellados por las autoridades fiscales;
+II. No vender boletos en tanto no estén resellados por las autoridades fiscales;
 
-Permitir a los interventores que designe la Tesorería Municipal, la verificación y determinación de pago del impuesto, dando las facilidades que requieran para su cumplimiento;
+III. Permitir a los interventores que designe la Tesorería Municipal, la verificación y determinación de pago del impuesto, dando las facilidades que requieran para su cumplimiento;
 
-En general adoptar la (sic) medidas de control que para la correcta determinación de este impuesto, establezca la Tesorería Municipal.
+IV. En general adoptar la (sic) medidas de control que para la correcta determinación de este impuesto, establezca la Tesorería Municipal.
 
 ###### Artículo 64.
 
@@ -532,9 +532,9 @@ En general adoptar la (sic) medidas de control que para la correcta determinaci�
 
 Los contribuyentes establecidos además están obligados a:
 
-Empadronarse ante la Tesorería Municipal, dentro de los 20 días siguientes a la fecha de iniciación de sus operaciones, haciendo uso de las formas oficialmente aprobadas, con los datos que en las mismas exijan;
+I. Empadronarse ante la Tesorería Municipal, dentro de los 20 días siguientes a la fecha de iniciación de sus operaciones, haciendo uso de las formas oficialmente aprobadas, con los datos que en las mismas exijan;
 
-Presentar ante la Tesorería Municipal el aviso respectivo en los casos de cambio de nombre, de domicilio o clausura, dentro del mismo plazo establecido en la fracción anterior.
+II. Presentar ante la Tesorería Municipal el aviso respectivo en los casos de cambio de nombre, de domicilio o clausura, dentro del mismo plazo establecido en la fracción anterior.
 
 ###### Artículo 65.
 
@@ -542,9 +542,9 @@ Presentar ante la Tesorería Municipal el aviso respectivo en los casos de cambi
 
 Los contribuyentes eventuales además están obligados a:
 
-Dar aviso de iniciación y terminación de actividades a la Tesorería Municipal cuando menos un día antes del inicio de las mismas;
+I. Dar aviso de iniciación y terminación de actividades a la Tesorería Municipal cuando menos un día antes del inicio de las mismas;
 
-Previamente a la iniciación de actividades, otorgar garantía a satisfacción de la Tesorería Municipal en los términos del Código Fiscal Municipal.
+II. Previamente a la iniciación de actividades, otorgar garantía a satisfacción de la Tesorería Municipal en los términos del Código Fiscal Municipal.
 
 ###### Artículo 66.
 
@@ -560,7 +560,7 @@ A los contribuyentes que no garanticen el impuesto conforme a lo estipulado en l
 
 Son sujetos responsables solidariamente del pago de este impuesto:
 
-Los propietarios o poseedores de inmuebles en los que habitualmente o en forma ocasional y por cualquier acto o contrato, se realicen espectáculos de los señalados en el artículo 8, si no se da aviso de la celebración del contrato.
+I. Los propietarios o poseedores de inmuebles en los que habitualmente o en forma ocasional y por cualquier acto o contrato, se realicen espectáculos de los señalados en el artículo 8, si no se da aviso de la celebración del contrato.
 
 ##### Sección OCTAVA · DE LAS EXENCIONES
 
@@ -570,13 +570,13 @@ Los propietarios o poseedores de inmuebles en los que habitualmente o en forma o
 
 Están exentas de este impuesto las personas morales o unidades económicas que se dediquen a obras de beneficio social y que celebren espectáculos gravados por este impuesto y cuyos ingresos se destinen a obras de beneficio social, mediante acuerdo expreso de la Tesorería Municipal siempre y cuando cumpla con los siguientes requisitos:
 
-Solicitar por escrito a la Tesorería Municipal, el otorgamiento de dicha exención; y
+I. Solicitar por escrito a la Tesorería Municipal, el otorgamiento de dicha exención; y
 
-Acreditar que la institución realizará directamente el espectáculo o diversión pública por la que se solicita la exención, acreditándolo con:
+II. Acreditar que la institución realizará directamente el espectáculo o diversión pública por la que se solicita la exención, acreditándolo con:
 
-El contrato de arrendamiento del local en el cual se presentará el espectáculo o diversión pública; y
+a) El contrato de arrendamiento del local en el cual se presentará el espectáculo o diversión pública; y
 
-El contrato de prestación de servicios que celebre la institución con el grupo, conjunto o artistas para la presentación del espectáculo o diversión pública.
+b) El contrato de prestación de servicios que celebre la institución con el grupo, conjunto o artistas para la presentación del espectáculo o diversión pública.
 
 Y los partidos políticos en los términos de la legislación electoral federal y local.
 
@@ -630,15 +630,15 @@ Las certificaciones que soliciten las Autoridades para surtir efectos probatorio
 
 Son productos los ingresos que obtiene el Municipio por las actividades que desarrolle en sus funciones de derecho privado, así como por el uso, explotación o aprovechamientos de los bienes que constituyen su patrimonio, tales como:
 
-Arrendamiento o enajenación de bienes Muebles e Inmuebles.
+I. Arrendamiento o enajenación de bienes Muebles e Inmuebles.
 
-Formas valoradas.
+II. Formas valoradas.
 
-Capitales, valores del municipio y sus rendimientos.
+III. Capitales, valores del municipio y sus rendimientos.
 
-Fianzas.
+IV. Fianzas.
 
-Los demás que señale la Ley de Ingresos.
+V. Los demás que señale la Ley de Ingresos.
 
 ###### Artículo 76.
 
@@ -656,33 +656,33 @@ Los ingresos por productos se determinarán en los actos, convenios, contratos o
 
 Son aprovechamientos los ingresos que obtenga el Municipio por los siguientes conceptos:
 
-Multas,
+I. Multas,
 
-Recargos,
+II. Recargos,
 
-Rezagos,
+III. Rezagos,
 
-Gastos de Ejecución,
+IV. Gastos de Ejecución,
 
-Donativos, herencias y legados en favor del municipio,
+V. Donativos, herencias y legados en favor del municipio,
 
-Bienes vacantes,
+VI. Bienes vacantes,
 
-Tesoros ocultos,
+VII. Tesoros ocultos,
 
-Indemnizaciones,
+VIII. Indemnizaciones,
 
-Reintegros por responsabilidades, administrativas,
+IX. Reintegros por responsabilidades, administrativas,
 
-Concesiones, fianzas o depósitos,
+X. Concesiones, fianzas o depósitos,
 
-Subsidios Federales,
+XI. Subsidios Federales,
 
-Empréstitos y financiamientos,
+XII. Empréstitos y financiamientos,
 
-Aportaciones para obras y servicios públicos,
+XIII. Aportaciones para obras y servicios públicos,
 
-Otros no especificados.
+XIV. Otros no especificados.
 
 ### Título QUINTO · DE LAS PARTICIPACIONES
 
@@ -714,11 +714,11 @@ Dado en el Despacho del Poder Ejecutivo del Estado a los veintiséis días del m
 
 EL GOBERNADOR CONSTITUCIONAL DEL ESTADO
 
-JOSE GUADALUPE CERVANTES CORONA
+LIC. JOSE GUADALUPE CERVANTES CORONA
 
 EL DIRECTOR GENERAL DE GOBIERNO
 
-RAUL RODRIGUEZ SANTOYO.
+LIC. RAUL RODRIGUEZ SANTOYO.
 
 N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
 

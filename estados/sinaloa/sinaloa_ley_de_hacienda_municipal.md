@@ -122,11 +122,11 @@ En todo momento las autoridades municipales, están facultadas para nombrar los 
 
 Son objeto de este impuesto:
 
-Los remates no judiciales y subastas públicas siempre y cuando la enajenación resultante de estos actos no sean objeto del Impuesto al Valor Agregado;
+I. Los remates no judiciales y subastas públicas siempre y cuando la enajenación resultante de estos actos no sean objeto del Impuesto al Valor Agregado;
 
-(DEROGADA, P.O. 13 DE DICIEMBRE DE 2016)
+II. (DEROGADA, P.O. 13 DE DICIEMBRE DE 2016)
 
-(DEROGADA, P.O. 13 DE DICIEMBRE DE 2016)
+III. (DEROGADA, P.O. 13 DE DICIEMBRE DE 2016)
 
 ###### Artículo 16.
 
@@ -134,11 +134,11 @@ Los remates no judiciales y subastas públicas siempre y cuando la enajenación 
 
 Son sujetos de este impuesto:
 
-En el caso de la fracción I del artículo anterior, los responsables de dichos eventos;
+I. En el caso de la fracción I del artículo anterior, los responsables de dichos eventos;
 
-(DEROGADA, P.O. 13 DE DICIEMBRE DE 2016)
+II. (DEROGADA, P.O. 13 DE DICIEMBRE DE 2016)
 
-(DEROGADA, P.O. 13 DE DICIEMBRE DE 2016)
+III. (DEROGADA, P.O. 13 DE DICIEMBRE DE 2016)
 
 *REFORMADO, P.O. 13 DE DICIEMBRE DE 2016*
 
@@ -150,13 +150,13 @@ Estarán obligadas a la retención de este impuesto las personas físicas o mora
 
 Será base para el pago de este impuesto:
 
-En caso de remates no judiciales y subasta pública, el valor total de los bienes.
+I. En caso de remates no judiciales y subasta pública, el valor total de los bienes.
 
 El valor de los bienes para efectos de esta fracción será igual al que tengan en el mercado. A falta de éste, lo será el que se fije por los peritos designados, uno por la Tesorería Municipal y otro por el propio causante. En caso de que los peritos no llegaren a un acuerdo sobre el valor de los bienes sujetos a peritaje, el Tesorero Municipal designará un perito tercero en discordia, cuyo dictamen servirá de base para el pago de este impuesto;
 
-(DEROGADA, P.O. 13 DE DICIEMBRE DE 2016)
+II. (DEROGADA, P.O. 13 DE DICIEMBRE DE 2016)
 
-(DEROGADA, P.O. 13 DE DICIEMBRE DE 2016)
+III. (DEROGADA, P.O. 13 DE DICIEMBRE DE 2016)
 
 ###### Artículo 18.
 
@@ -304,15 +304,15 @@ Para que puedan colocarse, distribuirse o exhibirse anuncios de publicidad comer
 
 Quedan exentos del pago del impuesto previsto en este Capítulo.
 
-Los avisos o manifestaciones en materia electoral;
+I. Los avisos o manifestaciones en materia electoral;
 
-Los avisos relativos a materia religiosa;
+II. Los avisos relativos a materia religiosa;
 
-Las indicaciones o avisos fijados en el interior de los despachos, la razón social, la denominación de las sociedades mercantiles, los nombres comerciales, industriales y agrícolas, así como las placas de los profesionistas;
+III. Las indicaciones o avisos fijados en el interior de los despachos, la razón social, la denominación de las sociedades mercantiles, los nombres comerciales, industriales y agrícolas, así como las placas de los profesionistas;
 
-Los periódicos o sumarios de ellos expuestos en el interior de sus oficinas; y,
+IV. Los periódicos o sumarios de ellos expuestos en el interior de sus oficinas; y,
 
-Los anuncios cuando éstos constituyan un ornato y orientación civil para la población y se conserven en servicio las horas necesarias a juicio del H. Ayuntamiento.
+V. Los anuncios cuando éstos constituyan un ornato y orientación civil para la población y se conserven en servicio las horas necesarias a juicio del H. Ayuntamiento.
 
 #### Capítulo IV · SEÑALAMIENTO DE LOTES
 
@@ -370,17 +370,17 @@ DE MEDIDA Y ACTUALIZACIÓN
 
 Es objeto de este impuesto:
 
-La propiedad de predios urbanos y rústicos;
+I. La propiedad de predios urbanos y rústicos;
 
-La propiedad en condominio;
+II. La propiedad en condominio;
 
-La posesión de los predios urbanos y rústicos, cuando no exista o no pueda determinarse el propietario, cuando se derive ésta de otras disposiciones tales como la Ley Agraria, la legislación minera y otras disposiciones que permitan y autoricen el uso y goce de los bienes inmuebles;
+III. La posesión de los predios urbanos y rústicos, cuando no exista o no pueda determinarse el propietario, cuando se derive ésta de otras disposiciones tales como la Ley Agraria, la legislación minera y otras disposiciones que permitan y autoricen el uso y goce de los bienes inmuebles;
 
-Cuando se derive del usufructo;
+IV. Cuando se derive del usufructo;
 
-La posesión de predios que por cualquier título concedan la Federación, el Estado o los Municipios; y,
+V. La posesión de predios que por cualquier título concedan la Federación, el Estado o los Municipios; y,
 
-La detentación de predios de la Federación, el Estado y de sus Municipios.
+VI. La detentación de predios de la Federación, el Estado y de sus Municipios.
 
 El objeto del impuesto a que se refiere este artículo incluye la propiedad o posesión de las construcciones permanentes edificadas sobre los predios.
 
@@ -390,29 +390,29 @@ El objeto del impuesto a que se refiere este artículo incluye la propiedad o po
 
 Son sujetos del Impuesto Predial:
 
-Los propietarios, copropietarios, condóminos y usufructuarios de predios rústicos o urbanos;
+I. Los propietarios, copropietarios, condóminos y usufructuarios de predios rústicos o urbanos;
 
-Los poseedores, coposeedores o detentadores de predios rústicos y urbanos en los casos siguientes:
+II. Los poseedores, coposeedores o detentadores de predios rústicos y urbanos en los casos siguientes:
 
-\- Cuando no exista o no pueda determinarse el propietario
+a). - Cuando no exista o no pueda determinarse el propietario
 
-\- Quien tenga la posesión a título de dueño de predios rústicos o urbanos
+b). - Quien tenga la posesión a título de dueño de predios rústicos o urbanos
 
-\- Cuando la posesión derive de contrato de compraventa con reserva de dominio o de promesa de venta
+c). - Cuando la posesión derive de contrato de compraventa con reserva de dominio o de promesa de venta
 
-\- Cuando por cualquier causa tenga la posesión, uso o goce de predios del dominio de la Federación, Estados y Municipios.
+d). - Cuando por cualquier causa tenga la posesión, uso o goce de predios del dominio de la Federación, Estados y Municipios.
 
-\- Cuando el poseedor haya edificado en terreno del que no es propietario tendrá responsabilidad directa del pago del impuesto que gravita sobre la construcción y solidaria al pago del impuesto que corresponda al terreno
+e). - Cuando el poseedor haya edificado en terreno del que no es propietario tendrá responsabilidad directa del pago del impuesto que gravita sobre la construcción y solidaria al pago del impuesto que corresponda al terreno
 
-El titular de los derechos agrarios sobre la propiedad ejidal o comunal de conformidad con la Ley Federal de la materia;
+III. El titular de los derechos agrarios sobre la propiedad ejidal o comunal de conformidad con la Ley Federal de la materia;
 
-El titular de certificados de participación inmobiliaria de vivienda, de simple uso o de cualquier otro título similar que autorice la ocupación material del inmueble u origine algún derecho posesorio, aún cuando los mencionados certificados o títulos se hayan celebrado u obtenido con motivo de fideicomiso;
+IV. El titular de certificados de participación inmobiliaria de vivienda, de simple uso o de cualquier otro título similar que autorice la ocupación material del inmueble u origine algún derecho posesorio, aún cuando los mencionados certificados o títulos se hayan celebrado u obtenido con motivo de fideicomiso;
 
-Los fideicomitentes, mientras que el fiduciario no traslade la propiedad o posesión del inmueble en cumplimiento del fideicomiso; asimismo, el fideicomisario en caso de que se le otorgue la posesión del bien fideicomitido;
+V. Los fideicomitentes, mientras que el fiduciario no traslade la propiedad o posesión del inmueble en cumplimiento del fideicomiso; asimismo, el fideicomisario en caso de que se le otorgue la posesión del bien fideicomitido;
 
-Propietarios de plantas de beneficio o establecimientos mineros y metalúrgicos en los términos de la legislación federal de la materia; y,
+VI. Propietarios de plantas de beneficio o establecimientos mineros y metalúrgicos en los términos de la legislación federal de la materia; y,
 
-El que por simple detentación obtenga algún provecho o beneficio de predios del dominio de la Federación, el Estado o de sus Municipios, aún cuando la causa que lo origine no se apoye en título alguno; sin que con ello se legitime al detentador, que en todo caso tendrá que dirimir sus derechos ante los Tribunales competentes.
+VII. El que por simple detentación obtenga algún provecho o beneficio de predios del dominio de la Federación, el Estado o de sus Municipios, aún cuando la causa que lo origine no se apoye en título alguno; sin que con ello se legitime al detentador, que en todo caso tendrá que dirimir sus derechos ante los Tribunales competentes.
 
 ###### Artículo 31 BIS.
 
@@ -428,23 +428,23 @@ La obligación de pago del productor subsiste cuando la persona obligada a reten
 
 Son responsables solidarios en el pago de este impuesto, sin perjuicio de lo dispuesto por el inciso e) de la Fracción II del artículo que precede; los siguientes:
 
-Cuando la posesión o la tenencia derive de contrato de Compraventa con reserva de dominio o de contrato de promesa de venta, en estos casos el vendedor que se reservó el dominio o el promitente de la venta responden solidariamente al pago del impuesto;
+I. Cuando la posesión o la tenencia derive de contrato de Compraventa con reserva de dominio o de contrato de promesa de venta, en estos casos el vendedor que se reservó el dominio o el promitente de la venta responden solidariamente al pago del impuesto;
 
-El nudo propietario cuando se trate de un bien dado en usufructo;
+II. El nudo propietario cuando se trate de un bien dado en usufructo;
 
-El representante legal de asociaciones, sociedades y comunidades, respecto de los predios que por cualquier título posean;
-
-*REFORMADA, P.O. 1 DE JUNIO DE 2023*
-
-Tratándose de predios rústicos destinados a la agricultura, acuicultura, ganadería, porcicultura y avicultura, responderán solidariamente del pago del impuesto predial los adquirentes de productos que se generen en las actividades señaladas anteriormente, así como las personas físicas o morales que por cualquier título funjan como intermediarios o mediadores entre productores o adquirentes, cuando omitan cumplir con la obligación de retener y enterar el impuesto, o solo su entero, ante la Oficina Recaudadora;
+III. El representante legal de asociaciones, sociedades y comunidades, respecto de los predios que por cualquier título posean;
 
 *REFORMADA, P.O. 1 DE JUNIO DE 2023*
 
-El comisariado o representante ejidal, en los términos de la legislación agraria federal, tratándose de la fracción III del artículo 30 de esta Ley; y,
+IV. Tratándose de predios rústicos destinados a la agricultura, acuicultura, ganadería, porcicultura y avicultura, responderán solidariamente del pago del impuesto predial los adquirentes de productos que se generen en las actividades señaladas anteriormente, así como las personas físicas o morales que por cualquier título funjan como intermediarios o mediadores entre productores o adquirentes, cuando omitan cumplir con la obligación de retener y enterar el impuesto, o solo su entero, ante la Oficina Recaudadora;
+
+*REFORMADA, P.O. 1 DE JUNIO DE 2023*
+
+V. El comisariado o representante ejidal, en los términos de la legislación agraria federal, tratándose de la fracción III del artículo 30 de esta Ley; y,
 
 *ADICIONADA, P.O. 1 DE JUNIO DE 2023*
 
-Los retenedores y las personas a quienes esta ley les imponga la obligación de recaudar el impuesto a cargo de los contribuyentes, hasta por el monto de dichas contribuciones.
+VI. Los retenedores y las personas a quienes esta ley les imponga la obligación de recaudar el impuesto a cargo de los contribuyentes, hasta por el monto de dichas contribuciones.
 
 ###### Artículo 33.
 
@@ -458,15 +458,15 @@ Responderán subsidiariamente del pago de este impuesto; los funcionarios, emple
 
 Las bases para la determinación del Impuesto Predial serán las siguientes:
 
-Tratándose de predios rústicos o fincas urbanas, el contribuyente podrá determinar o declarar el valor de los inmuebles mediante avalúo directo practicado por perito debidamente registrado ante el Instituto Catastral del Estado de Sinaloa, o mediante el valor catastral determinado conforme a la Ley de Catastro; y,
+I. Tratándose de predios rústicos o fincas urbanas, el contribuyente podrá determinar o declarar el valor de los inmuebles mediante avalúo directo practicado por perito debidamente registrado ante el Instituto Catastral del Estado de Sinaloa, o mediante el valor catastral determinado conforme a la Ley de Catastro; y,
 
-Tratándose de predios rústicos:
+II. Tratándose de predios rústicos:
 
-\- Los destinados a la agricultura, acuicultura, ganadería, porcicultura y avicultura, conforme al valor de su producción anual comercializada
+a). - Los destinados a la agricultura, acuicultura, ganadería, porcicultura y avicultura, conforme al valor de su producción anual comercializada
 
 Para efectos del valor de la producción anual comercializada en tratándose de predios destinados a la agricultura, se tomará como base el precio medio rural por tonelada
 
-\- Los demás, en los términos establecidos por la fracción I de este precepto; incluyendo aquéllos que estando destinados a las actividades a que se refiere el inciso anterior que por algún motivo no obtengan producción en un año determinado.
+b). - Los demás, en los términos establecidos por la fracción I de este precepto; incluyendo aquéllos que estando destinados a las actividades a que se refiere el inciso anterior que por algún motivo no obtengan producción en un año determinado.
 
 ###### Artículo 35.
 
@@ -476,7 +476,7 @@ El Impuesto Predial se causará y pagará de acuerdo a lo que resulte de aplicar
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 24 DE DICIEMBRE DE 1997*
 
-Predios o fincas urbanas:
+I. Predios o fincas urbanas:
 
 (VÉASE TABLA ANEXA)
 
@@ -490,11 +490,11 @@ Asimismo se equipara a los predios sin construcción:
 
 *REFORMADO, P.O. 24 DE DICIEMBRE DE 1997*
 
-Los que teniéndola sea inhabitable por abandono o ruina.
+a) Los que teniéndola sea inhabitable por abandono o ruina.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2008*
 
-Los que estando ubicados dentro del área urbana, tengan construcciones permanentes en un área inferior al 25% de la superficie total del predio y que al practicar avalúo de las edificaciones, resulten con valor inferior al 50% del valor del terreno. Se exceptúa de dicha clasificación, aquellos predios que aún cuando cumplan las especificaciones técnicas mencionadas, sus titulares lo acrediten como única propiedad inmobiliaria en la municipalidad y se encuentre habitada al momento de la determinación de la contribución.
+b) Los que estando ubicados dentro del área urbana, tengan construcciones permanentes en un área inferior al 25% de la superficie total del predio y que al practicar avalúo de las edificaciones, resulten con valor inferior al 50% del valor del terreno. Se exceptúa de dicha clasificación, aquellos predios que aún cuando cumplan las especificaciones técnicas mencionadas, sus titulares lo acrediten como única propiedad inmobiliaria en la municipalidad y se encuentre habitada al momento de la determinación de la contribución.
 
 *REFORMADO, P.O. 24 DE DICIEMBRE DE 1997*
 
@@ -506,17 +506,17 @@ Para el cálculo de este impuesto, a la base gravable se le disminuirá el lími
 
 *REFORMADA, P.O. 24 DE DICIEMBRE DE 1997*
 
-De los predios rústicos destinados a:
+II. De los predios rústicos destinados a:
 
-\- Agricultura 1.0% del valor total de su producción anual comercializada, tomando como base el precio medio rural.
+a). - Agricultura 1.0% del valor total de su producción anual comercializada, tomando como base el precio medio rural.
 
-\- Acuicultura 1.0% del valor de su producción anual comercializada.
+b). - Acuicultura 1.0% del valor de su producción anual comercializada.
 
-\- Ganadería 1.0% del valor de su producción anual comercializada.
+c). - Ganadería 1.0% del valor de su producción anual comercializada.
 
-\- Porcicultura 0.5% del valor de su producción anual comercializada.
+d). - Porcicultura 0.5% del valor de su producción anual comercializada.
 
-\- Avicultura 0.5% del valor de su producción anual comercializada.
+e). - Avicultura 0.5% del valor de su producción anual comercializada.
 
 Para la aplicación de la tarifa a que se refiere este precepto, donde la base gravable se constituye por el valor de la producción anual comercializada, ésta se podrá determinar conjuntamente entre la autoridad fiscal encargada de la administración del impuesto y los organismos estatales representantes de los sectores agrícola, acuícola, avícola y ganadera.
 
@@ -526,9 +526,9 @@ Lo que se recaude por los conceptos a que se refiere esta fracción, serán dest
 
 *REFORMADA, P.O. 24 DE DICIEMBRE DE 1997*
 
-En los demás casos de predios rurales, se aplicará la tarifa contenida en la fracción I de este artículo.
+III. En los demás casos de predios rurales, se aplicará la tarifa contenida en la fracción I de este artículo.
 
-(DEROGADA, P.O. 28 DE ENERO DE 2022)
+IV. (DEROGADA, P.O. 28 DE ENERO DE 2022)
 
 ###### Artículo 36.
 
@@ -544,83 +544,83 @@ El ente catastral facultado para realizar las valuaciones catastrales deberá re
 
 Para la valuación de las construcciones, estas se clasifican por sus elementos constructivos y por sus tipos, de conformidad con lo siguiente:
 
-Según sus elementos constructivos se clasifican en:
+I. Según sus elementos constructivos se clasifican en:
 
-Antiguas: aquellas que, por su edad, diseño, instalaciones y materiales, han llegado a ser completamente inadecuadas para la época actual, comprende en sus varias calidades de construcción los palacios, residencias, viviendas y vecindades, edificaciones hechas a principios del siglo XIX;
+a) Antiguas: aquellas que, por su edad, diseño, instalaciones y materiales, han llegado a ser completamente inadecuadas para la época actual, comprende en sus varias calidades de construcción los palacios, residencias, viviendas y vecindades, edificaciones hechas a principios del siglo XIX;
 
-Modernas: aquellas que aparte de ser recientes, emplean junto con los materiales tradicionales como las piedras y el ladrillo, el tabique rojo y el concreto armado, ya sea como refuerzo simple las dalas, castillos, o similares; y, como estructura o revestimiento de estructuras de acero los cimientos, contratrabes, columnas, techos, paredes, o similares; y,
+b) Modernas: aquellas que aparte de ser recientes, emplean junto con los materiales tradicionales como las piedras y el ladrillo, el tabique rojo y el concreto armado, ya sea como refuerzo simple las dalas, castillos, o similares; y, como estructura o revestimiento de estructuras de acero los cimientos, contratrabes, columnas, techos, paredes, o similares; y,
 
-Especiales: aquellas que por sus características son usadas para comercios, industrias y/o prestación de servicios;
+c) Especiales: aquellas que por sus características son usadas para comercios, industrias y/o prestación de servicios;
 
-Según su tipo las construcciones se clasifican en:
+II. Según su tipo las construcciones se clasifican en:
 
-Antigua 1 "A1";
+a) Antigua 1 "A1";
 
-Antigua 2 "A2";
+b) Antigua 2 "A2";
 
-Moderna 1 "M1";
+c) Moderna 1 "M1";
 
-Moderna 2 "M2";
+d) Moderna 2 "M2";
 
-Moderna 3 "M3";
+e) Moderna 3 "M3";
 
-Moderna 4 "M4";
+f) Moderna 4 "M4";
 
-Moderna 5 "M5";
+g) Moderna 5 "M5";
 
-Moderna 6 "M6";
+h) Moderna 6 "M6";
 
-Moderna 7 "M7";
+i) Moderna 7 "M7";
 
-Especial 1 "E1";
+j) Especial 1 "E1";
 
-Especial 2 "E2";
+k) Especial 2 "E2";
 
-Especial 3 "E3";
+l) Especial 3 "E3";
 
-Especial 4 "E4";
+m) Especial 4 "E4";
 
-Especial 5 "E5";
+n) Especial 5 "E5";
 
-Alberca 1 "ALB 1"; y,
+o) Alberca 1 "ALB 1"; y,
 
-Alberca 2 "ALB 2".
+p) Alberca 2 "ALB 2".
 
 Los elementos de construcción a considerar son: estructura integrada por los cimientos, muros y techos; recubrimientos pudiendo ser aplanados, pisos y lambrines; instalaciones siendo eléctrica, hidráulica y sanitaria; complementos de carpintería, herrería, vidriería y cerrajería; acabados de pintura y motivos decorativos; y del proyecto, la fachada y la distribución de espacios.
 
 Las especificaciones para cada tipo de construcción son las siguientes:
 
-Antigua 1 (A1).- construcción en la que sus cimientos son de mampostería de piedra o ladrillo; sus muros y estructura son de adobe, ladrillo doble, postes o columnas de piedra o madera dura, trabes de acero o madera dura; el techo es de tejas y/o ladrillo sobre vigas de madera; recubrimiento de aplanados de mortero cal y arena o sin enjarre; pisos de ladrillo, cemento o sin piso; lambrines de pasta de cemento, pintura de aceite o sin ellos; instalación eléctrica visible, centros y apagadores; instalación hidráulica y sanitaria de albañales, bajadas, tuberías de fierro galvanizado o cobre; fachada generalmente de dos aguas o inclinadas, algunas con porche y columnas; carpintería de madera de cedro y/o pino o madera dura; herrería de canceles de fierro forjado o estructural; no tiene vidriería; cerrajería de segunda clase; acabados sin pintura o con pintura de cal; y, motivos decorativos con maceteros;
+a) Antigua 1 (A1).- construcción en la que sus cimientos son de mampostería de piedra o ladrillo; sus muros y estructura son de adobe, ladrillo doble, postes o columnas de piedra o madera dura, trabes de acero o madera dura; el techo es de tejas y/o ladrillo sobre vigas de madera; recubrimiento de aplanados de mortero cal y arena o sin enjarre; pisos de ladrillo, cemento o sin piso; lambrines de pasta de cemento, pintura de aceite o sin ellos; instalación eléctrica visible, centros y apagadores; instalación hidráulica y sanitaria de albañales, bajadas, tuberías de fierro galvanizado o cobre; fachada generalmente de dos aguas o inclinadas, algunas con porche y columnas; carpintería de madera de cedro y/o pino o madera dura; herrería de canceles de fierro forjado o estructural; no tiene vidriería; cerrajería de segunda clase; acabados sin pintura o con pintura de cal; y, motivos decorativos con maceteros;
 
-Antigua 2 (A2).- construcción en la que los cimientos son de mampostería de piedra cantera o piedra bola del río con mortero de cal y cemento; muros y estructura de adobe, ladrillo doble, cerramientos de piedra o ladrillo, postes o columnas de piedra o madera dura, trabes de acero o madera dura; techo de ladrillos sobre vigas de madera dura, concreto sobre viga de fierro, concreto con vigas de fierro y ladrillo especial, bóveda escarzana sobre vigas de fierro y ladrillo común; recubrimientos aplanados interiores y exteriores de cal y arena o de yeso a regla y plomo; pisos de mosaico fino u otro material especial; lambrines de azulejo de segunda; instalación eléctrica semi oculta, centros y contactos; instalación hidráulica y sanitaria de tubo de cemento, pvc, o tubería de cobre; fachada con altura de 3 a 5 metros, ladrillo aparente o cantera labrada; carpintería de madera fina; herrería de fierro estructural forjado en rejas, barandales, pasamanos y ventanería; vidriería de sencillo doble; cerrajería de primera; pintura de vinílica en muros y plafones, de aceite en herrería; y, motivos decorativos con cornisas en fachadas sobre puertas y ventanas, jardinerías, ventanales amplios y/o pasillos con arcos;
+b) Antigua 2 (A2).- construcción en la que los cimientos son de mampostería de piedra cantera o piedra bola del río con mortero de cal y cemento; muros y estructura de adobe, ladrillo doble, cerramientos de piedra o ladrillo, postes o columnas de piedra o madera dura, trabes de acero o madera dura; techo de ladrillos sobre vigas de madera dura, concreto sobre viga de fierro, concreto con vigas de fierro y ladrillo especial, bóveda escarzana sobre vigas de fierro y ladrillo común; recubrimientos aplanados interiores y exteriores de cal y arena o de yeso a regla y plomo; pisos de mosaico fino u otro material especial; lambrines de azulejo de segunda; instalación eléctrica semi oculta, centros y contactos; instalación hidráulica y sanitaria de tubo de cemento, pvc, o tubería de cobre; fachada con altura de 3 a 5 metros, ladrillo aparente o cantera labrada; carpintería de madera fina; herrería de fierro estructural forjado en rejas, barandales, pasamanos y ventanería; vidriería de sencillo doble; cerrajería de primera; pintura de vinílica en muros y plafones, de aceite en herrería; y, motivos decorativos con cornisas en fachadas sobre puertas y ventanas, jardinerías, ventanales amplios y/o pasillos con arcos;
 
-Moderna 1 (M1).- construcción con cimientos de mampostería de piedra, ladrillo o block; muros y estructuras de ladrillo, block u otro material, cerramientos y castillos de concreto armado; techo de ladrillos con vigas y polines de madera, ladrillo con venas de concreto, láminas de cartón o zinc; recubrimientos aplanado de interiores y exteriores de mezcla de cal-arena-cemento, a veces sin enjarres; pisos de ladrillo punteado, firme de concreto, acabado pulido o rayado; sin lambrines o si tienen son de tipo económico; instalación visible con salidas mínimas; instalación hidráulica y sanitaria.de albañales de tubería pvc o sin drenaje, tubo de cobre visible; fachada sencilla y plana de características de colonias populares de reciente creación; carpintería de madera económica; herrería de fierro estructural; vidriería sencilla, transparente o goteada; cerrajería de línea económica; y, pintura escasa, si existe es de tipo económica;
+c) Moderna 1 (M1).- construcción con cimientos de mampostería de piedra, ladrillo o block; muros y estructuras de ladrillo, block u otro material, cerramientos y castillos de concreto armado; techo de ladrillos con vigas y polines de madera, ladrillo con venas de concreto, láminas de cartón o zinc; recubrimientos aplanado de interiores y exteriores de mezcla de cal-arena-cemento, a veces sin enjarres; pisos de ladrillo punteado, firme de concreto, acabado pulido o rayado; sin lambrines o si tienen son de tipo económico; instalación visible con salidas mínimas; instalación hidráulica y sanitaria.de albañales de tubería pvc o sin drenaje, tubo de cobre visible; fachada sencilla y plana de características de colonias populares de reciente creación; carpintería de madera económica; herrería de fierro estructural; vidriería sencilla, transparente o goteada; cerrajería de línea económica; y, pintura escasa, si existe es de tipo económica;
 
-Moderna 2 (M2).- construcción con cimientos de zapatas corridas o aisladas; muros y estructuras de block o tabique, dalas, y castillos de concreto armado; techo de losa sólida o aligerada de concreto armado con espesores de 10 a 20 centímetros; recubrimientos aplanados de interiores y exteriores, mezcla de cal, cemento, arena planeados; piso de pasta de cemento pulido y rayado, mosaico, de cerámica económico; lambrines de azulejo economico; instalación eléctrica oculta en tubo de poliducto, un centro de carga, contactos y apagadores de línea económica; instalación hidráuilica y sanitaria oculta de tubería de cobre para agua y gas, pvc en drenajes; fachada sencilla y plana sin resaltes, con marquesina, algunas con molduras, características de colonias populares consolidadas; carpintería de madera económica, triplay o panel de fibra; vidriería sencilla; cerrajería de línea económica; pintura vinílica económica en muros y techos, esmalte común en. herrería; y motivos decorativos de molduras en marquesinas, puertas y ventanas;
+d) Moderna 2 (M2).- construcción con cimientos de zapatas corridas o aisladas; muros y estructuras de block o tabique, dalas, y castillos de concreto armado; techo de losa sólida o aligerada de concreto armado con espesores de 10 a 20 centímetros; recubrimientos aplanados de interiores y exteriores, mezcla de cal, cemento, arena planeados; piso de pasta de cemento pulido y rayado, mosaico, de cerámica económico; lambrines de azulejo economico; instalación eléctrica oculta en tubo de poliducto, un centro de carga, contactos y apagadores de línea económica; instalación hidráuilica y sanitaria oculta de tubería de cobre para agua y gas, pvc en drenajes; fachada sencilla y plana sin resaltes, con marquesina, algunas con molduras, características de colonias populares consolidadas; carpintería de madera económica, triplay o panel de fibra; vidriería sencilla; cerrajería de línea económica; pintura vinílica económica en muros y techos, esmalte común en. herrería; y motivos decorativos de molduras en marquesinas, puertas y ventanas;
 
-Moderna 3 (M3).- construcción con cimientos de zapatas de concreto armado, losas de cimentación coladas en el lugar o prefabricadas; muros y estructuras de tabique, block, concreto armado tipo mecano o tridipanel, dalas y castillos de concreto armado; techo de losa sólida, aligerada o prefabricado con espesores de hasta 20 centímetros con pendientes naturales o a dos aguas; recubrimientos aplanados de mezcla de cal y arena planeados o de yeso al talochazo, en algunos casos sin ellos; pisos de mosaico fino, vitropiso económico; lambrines de azulejo económico mínimo en cocina y baño; instalación eléctrica oculta en tubo de poliducto, un centro de carga, contactos y apagadores de línea económica; instalación hidráulica y sanitaria con drenaje de tubería pvc, agua y gas de tubería de cobre, muebles de baño económico, fregadero sencillo de fierro esmaltado o acero inoxidable; fachada sencilla de trazos rectos, mínimas molduras y resaltes, características en fraccionamiento de interés social bajo; carpintería escasa o de madera económica; herrería de fierro estructural y aluminio sencillo en ventanas; vidriería de cristal semidoble económico; cerrajería de línea económica; pintura vinílica económica en muros, aceite en herrería; y como motivos decorativos jardín en algunos casos con césped al frente, teja decorativa en porches o marquesinas, y/o molduras sencillas en fachadas;
+e) Moderna 3 (M3).- construcción con cimientos de zapatas de concreto armado, losas de cimentación coladas en el lugar o prefabricadas; muros y estructuras de tabique, block, concreto armado tipo mecano o tridipanel, dalas y castillos de concreto armado; techo de losa sólida, aligerada o prefabricado con espesores de hasta 20 centímetros con pendientes naturales o a dos aguas; recubrimientos aplanados de mezcla de cal y arena planeados o de yeso al talochazo, en algunos casos sin ellos; pisos de mosaico fino, vitropiso económico; lambrines de azulejo económico mínimo en cocina y baño; instalación eléctrica oculta en tubo de poliducto, un centro de carga, contactos y apagadores de línea económica; instalación hidráulica y sanitaria con drenaje de tubería pvc, agua y gas de tubería de cobre, muebles de baño económico, fregadero sencillo de fierro esmaltado o acero inoxidable; fachada sencilla de trazos rectos, mínimas molduras y resaltes, características en fraccionamiento de interés social bajo; carpintería escasa o de madera económica; herrería de fierro estructural y aluminio sencillo en ventanas; vidriería de cristal semidoble económico; cerrajería de línea económica; pintura vinílica económica en muros, aceite en herrería; y como motivos decorativos jardín en algunos casos con césped al frente, teja decorativa en porches o marquesinas, y/o molduras sencillas en fachadas;
 
-Moderna 4 (M4).- construcción con cimientos de zapatas corridas o aisladas de concreto armado; muros y estructuras con muros de tabique o block, dalas y castillos de concreto armado; techo de losa aligerada con concreto armado de más de 20 centímetros de espesor; recubrimientos de aplanados de mortero de cemento, cal y arena afinados, yeso de calidad o texturizado; pisos de vitropiso de cerámica de buena calidad, granito o terrazo; lambrines de vitromuro y azulejo de mediana calidad; instalación eléctrica oculta, apagadores y contactos de buena calidad, suficientes salidas; instalación hidráulica y sanitaria con tubería de pvc para drenaje, tubería de cobre o pvc para agua y gas, muebles de baño de buena calidad; fachada recta o curva con claros grandes, cochera para más de un automóvil, características en fraccionamientos de nivel medio alto; carpintería de madera fina; herrería de aluminio de buena calidad o fierro estructural; vidriería de cristal semidoble de más de 4 milímetros; cerrajería de buena calidad; pintura vinílica de buena calidad, esmalte en herrería; motivos decorativos como alguna terraza, balcones, jardín, ventanales amplios, teja y molduras en marquesinas y resaltes;
+f) Moderna 4 (M4).- construcción con cimientos de zapatas corridas o aisladas de concreto armado; muros y estructuras con muros de tabique o block, dalas y castillos de concreto armado; techo de losa aligerada con concreto armado de más de 20 centímetros de espesor; recubrimientos de aplanados de mortero de cemento, cal y arena afinados, yeso de calidad o texturizado; pisos de vitropiso de cerámica de buena calidad, granito o terrazo; lambrines de vitromuro y azulejo de mediana calidad; instalación eléctrica oculta, apagadores y contactos de buena calidad, suficientes salidas; instalación hidráulica y sanitaria con tubería de pvc para drenaje, tubería de cobre o pvc para agua y gas, muebles de baño de buena calidad; fachada recta o curva con claros grandes, cochera para más de un automóvil, características en fraccionamientos de nivel medio alto; carpintería de madera fina; herrería de aluminio de buena calidad o fierro estructural; vidriería de cristal semidoble de más de 4 milímetros; cerrajería de buena calidad; pintura vinílica de buena calidad, esmalte en herrería; motivos decorativos como alguna terraza, balcones, jardín, ventanales amplios, teja y molduras en marquesinas y resaltes;
 
-Moderna 5 (M5).- construcción con estructura de cimientos de zapatas corridas o aisladas de concreto armado; muros y estructura con muros de block o tabique común, dalas, castillos y trabes de concreto armado; techos de losa aligerada de casetón o bovedilla con concreto armado de más de 20 centímetros de espesor; recubrimiento de aplanados de mortero cemento-cal- arena en exteriores, yeso de buena calidad en interiores; fachada recta o curva, de una o dos aguas o combinadas; pisos de vitropiso de buena calidad o terrazo; lambrines de azulejo de buena calidad en baños y cocina, vitromuro en exteriores; instalación eléctrica oculta en tubo poliducto de centro de carga de más de 4 interruptores, contacto y apagadores de buena calidad; instalación hidráulica y sanitaria de tubería de cobre para conducción de aguas y gas, tubería de pvc para albañales y bajadas pluviales, muebles de baño de buena calidad; carpintería de madera fina; herrería de fierro estructural, aluminio de mediana calidad; vidriería semidoble en general de más de 4 milímetros; cerrajería con chapas y pasadores de buena calidad; pintura de vinílica en muros y plafones, esmalte en herrería de buena calidad; motivos decorativos con molduras en algunos casos y figuras moldeadas con acabados finos, teja decorativa, terrazas, balcones y jardineras de claros grandes; y, buen proyecto en fraccionamientos o sectores residenciales del nivel medio alto, de uno a dos niveles con espacios suficientes de más de 3 recamaras y cocheras para tres o más autos;
+g) Moderna 5 (M5).- construcción con estructura de cimientos de zapatas corridas o aisladas de concreto armado; muros y estructura con muros de block o tabique común, dalas, castillos y trabes de concreto armado; techos de losa aligerada de casetón o bovedilla con concreto armado de más de 20 centímetros de espesor; recubrimiento de aplanados de mortero cemento-cal- arena en exteriores, yeso de buena calidad en interiores; fachada recta o curva, de una o dos aguas o combinadas; pisos de vitropiso de buena calidad o terrazo; lambrines de azulejo de buena calidad en baños y cocina, vitromuro en exteriores; instalación eléctrica oculta en tubo poliducto de centro de carga de más de 4 interruptores, contacto y apagadores de buena calidad; instalación hidráulica y sanitaria de tubería de cobre para conducción de aguas y gas, tubería de pvc para albañales y bajadas pluviales, muebles de baño de buena calidad; carpintería de madera fina; herrería de fierro estructural, aluminio de mediana calidad; vidriería semidoble en general de más de 4 milímetros; cerrajería con chapas y pasadores de buena calidad; pintura de vinílica en muros y plafones, esmalte en herrería de buena calidad; motivos decorativos con molduras en algunos casos y figuras moldeadas con acabados finos, teja decorativa, terrazas, balcones y jardineras de claros grandes; y, buen proyecto en fraccionamientos o sectores residenciales del nivel medio alto, de uno a dos niveles con espacios suficientes de más de 3 recamaras y cocheras para tres o más autos;
 
-Moderna 6 (M6).- construcción con estructura de cimientos de zapatas corridas o aisladas de concreto armado; muros y estructuras con muros de block o tabique común, dalas, castillos y trabes de concreto armado; techos de losa aligerada de casetón o bovedilla con concreto armado de más de 30 centímetros de espesor; recubrimientos de aplanados con mortero cemento-cal-arena, en exteriores, yeso de buena calidad en interiores; fachadas rectas o curvas, de una o dos aguas o combinadas; pisos de vitropiso de muy buena calidad, terrazo o mármol; lambrines de azulejo, marmoleta y/o vitromuro de muy buena calidad; instalación eléctrica oculta en tubo de poliducto, centro de carga de más de 4 interrruptores, contactos y apagadores de muy buena calidad; instalación hidráulica y sanitaria con tubería de cobre para conducción de agua y gas, tuberías de pvc para albañales y bajadas pluviales, muebles de baño de muy buena calidad; carpintería todo en madera fina; herrería de fierro forjado o fierro estructural, aluminio de buena calidad en ventanas; vidriería semidoble en general de más de 4 milímetros y canceles de baño de buena calidad; cerrajería con chapas y pasadores de muy buena calidad; pintura vinílica en muros y plafones, esmalte en herrería de muy buena calidad; motivos decorativos como con algunas molduras y figuras moldeadas con acabados finos, teja decorativa, terrazas, balcones y jaridneras de claros grandes; y, muy buen proyecto en fraccionamientos o sectores residenciales de nivel alto, con espacios amplios de 4 o más recámaras y cochera para 4 o más autos;
+h) Moderna 6 (M6).- construcción con estructura de cimientos de zapatas corridas o aisladas de concreto armado; muros y estructuras con muros de block o tabique común, dalas, castillos y trabes de concreto armado; techos de losa aligerada de casetón o bovedilla con concreto armado de más de 30 centímetros de espesor; recubrimientos de aplanados con mortero cemento-cal-arena, en exteriores, yeso de buena calidad en interiores; fachadas rectas o curvas, de una o dos aguas o combinadas; pisos de vitropiso de muy buena calidad, terrazo o mármol; lambrines de azulejo, marmoleta y/o vitromuro de muy buena calidad; instalación eléctrica oculta en tubo de poliducto, centro de carga de más de 4 interrruptores, contactos y apagadores de muy buena calidad; instalación hidráulica y sanitaria con tubería de cobre para conducción de agua y gas, tuberías de pvc para albañales y bajadas pluviales, muebles de baño de muy buena calidad; carpintería todo en madera fina; herrería de fierro forjado o fierro estructural, aluminio de buena calidad en ventanas; vidriería semidoble en general de más de 4 milímetros y canceles de baño de buena calidad; cerrajería con chapas y pasadores de muy buena calidad; pintura vinílica en muros y plafones, esmalte en herrería de muy buena calidad; motivos decorativos como con algunas molduras y figuras moldeadas con acabados finos, teja decorativa, terrazas, balcones y jaridneras de claros grandes; y, muy buen proyecto en fraccionamientos o sectores residenciales de nivel alto, con espacios amplios de 4 o más recámaras y cochera para 4 o más autos;
 
-Moderna 7 (M7).- construcción con cimientos de zapatas corridas o aisladas de concreto armado o cimentación especial; muros y estructuras con muros de block o tabique común, dalas, castillos y trabes de concreto armado; techos de losa aligerada de casetón o bovedilla con concreto armado de más de 40 centímetros de espesor; recubrimientos aplanados de mortero cemento-cal-arena, en exteriores, yeso de buena calidad en interiores con recubrimientos especiales; fachas rectas o curvas, de una o dos aguas o combinadas; pisos de vitropiso de excelente calidad rectificado, terrazo o mármol; lambrines de azulejo, mármol, vitromuro o en algún otro recubrimiento especial de excelente calidad; instalación eléctrica oculta en tubo de poliducto, centro de carga de más de 4 interruptores, contactos y apagadores de excelente calidad; instalación hidráulica y sanitaria con tubería de cobre para conducción de agua y gas, tuberías de pvc para albañales y bajadas pluviales, muebles de baño de excelente calidad; carpintería de madera fina; herrería de fierro forjado o fierro estructural, aluminio de excelente calidad; vidriería doble en general de más de 4 milímettros, canceles de baño de excelente calidad; cerrajería de chapas y pasadores de excelente calidad; pintura vinílica en muros y plafones, esmalte en herrería de excelente calidad; motivos decorativos con algunas molduras y figuras moldeadas con acabados finos, teja decorativa, terrazas, balcones y jardineras de claros grandes; y, excelente proyecto en fraccionamientos o sectores exclusivos de nivel alto con sobrados espacios amplios, de 4 o más recámaras y cochera para 4 o más autos;
+i) Moderna 7 (M7).- construcción con cimientos de zapatas corridas o aisladas de concreto armado o cimentación especial; muros y estructuras con muros de block o tabique común, dalas, castillos y trabes de concreto armado; techos de losa aligerada de casetón o bovedilla con concreto armado de más de 40 centímetros de espesor; recubrimientos aplanados de mortero cemento-cal-arena, en exteriores, yeso de buena calidad en interiores con recubrimientos especiales; fachas rectas o curvas, de una o dos aguas o combinadas; pisos de vitropiso de excelente calidad rectificado, terrazo o mármol; lambrines de azulejo, mármol, vitromuro o en algún otro recubrimiento especial de excelente calidad; instalación eléctrica oculta en tubo de poliducto, centro de carga de más de 4 interruptores, contactos y apagadores de excelente calidad; instalación hidráulica y sanitaria con tubería de cobre para conducción de agua y gas, tuberías de pvc para albañales y bajadas pluviales, muebles de baño de excelente calidad; carpintería de madera fina; herrería de fierro forjado o fierro estructural, aluminio de excelente calidad; vidriería doble en general de más de 4 milímettros, canceles de baño de excelente calidad; cerrajería de chapas y pasadores de excelente calidad; pintura vinílica en muros y plafones, esmalte en herrería de excelente calidad; motivos decorativos con algunas molduras y figuras moldeadas con acabados finos, teja decorativa, terrazas, balcones y jardineras de claros grandes; y, excelente proyecto en fraccionamientos o sectores exclusivos de nivel alto con sobrados espacios amplios, de 4 o más recámaras y cochera para 4 o más autos;
 
-Especial 1 (E1).- construcción con cimientos de desechos de mampostería, ladrillo, piedra braza o concreto ciclópeo; muros y estructuras de ladrillo, block, lámina y algunas columnas de concreto o fierro estructural; techos de lámina de cartón, asbesto, zinc u otro tipo, vigas de madera y ladrillo, vigas de acero; recubrimientos aplanados escasos, de mezcla cal-arena; pisos de ladrillo punteado, firme de concreto en ocasiones pulido; instalación eléctrica visible con centros y contactos mínimos; instalación hidráulica y sanitaria de tubería de concreto pvc y cobre; fachada a dos aguas o inclinadas, características de talleres y naves industriales con espacios abiertos; carpintería escasa de pino y ocote; herrería de rejas o canceles estructurales, alambradas en divisiones; sin vidriería; cerrajería tipo económico, regularmente candados; y, pintura de aceite económica;
+j) Especial 1 (E1).- construcción con cimientos de desechos de mampostería, ladrillo, piedra braza o concreto ciclópeo; muros y estructuras de ladrillo, block, lámina y algunas columnas de concreto o fierro estructural; techos de lámina de cartón, asbesto, zinc u otro tipo, vigas de madera y ladrillo, vigas de acero; recubrimientos aplanados escasos, de mezcla cal-arena; pisos de ladrillo punteado, firme de concreto en ocasiones pulido; instalación eléctrica visible con centros y contactos mínimos; instalación hidráulica y sanitaria de tubería de concreto pvc y cobre; fachada a dos aguas o inclinadas, características de talleres y naves industriales con espacios abiertos; carpintería escasa de pino y ocote; herrería de rejas o canceles estructurales, alambradas en divisiones; sin vidriería; cerrajería tipo económico, regularmente candados; y, pintura de aceite económica;
 
-Especial 2 (E2).- construcción con estructura de cimientos de concreto ciclópeo, zapatas aisladas o corridas de concreto armado; muros y estructuras de ladrillo, block, lámina de acero o madera tratada, columnas de concreto armado o fierro estructural; techos de concreto en todos los tipos, lámina de aluminio o de otro tipo especial; recubrimientos aplanados de mezcla de cal, planeado de yeso al talochazo o de cemento pulido; pisos firmes de concreto pulido, cemento o mosaico; lambrines de azulejo económico; instalación eléctrica visible oculta en tuvo conduit, varias salidas; instalación hidráulica y sanitaria de tubería de concreto, pvc o cobre; fachada a dos aguas o tipo bóveda, de doble altura o normal, características de bodegas cerradas con espacios amplios; carpintería de madera económica; herrería de fierro estructural y/o alambrados; vidriería sencilla o semidoble; cerrajería de línea económica; y, pintura vinílica y esmalte tipo comercial de mediana calidad;
+k) Especial 2 (E2).- construcción con estructura de cimientos de concreto ciclópeo, zapatas aisladas o corridas de concreto armado; muros y estructuras de ladrillo, block, lámina de acero o madera tratada, columnas de concreto armado o fierro estructural; techos de concreto en todos los tipos, lámina de aluminio o de otro tipo especial; recubrimientos aplanados de mezcla de cal, planeado de yeso al talochazo o de cemento pulido; pisos firmes de concreto pulido, cemento o mosaico; lambrines de azulejo económico; instalación eléctrica visible oculta en tuvo conduit, varias salidas; instalación hidráulica y sanitaria de tubería de concreto, pvc o cobre; fachada a dos aguas o tipo bóveda, de doble altura o normal, características de bodegas cerradas con espacios amplios; carpintería de madera económica; herrería de fierro estructural y/o alambrados; vidriería sencilla o semidoble; cerrajería de línea económica; y, pintura vinílica y esmalte tipo comercial de mediana calidad;
 
-Especial 3 (E3).- construcción de estructura con cimientos de zapatas aisladas o corridas de concreto armado; muros y estructuras de tabique o block, castillos, dalas, columnas y trabes de concreto armado o fierro estructural; techos de losas sólidas o aligeradas de concreto armado o tipo cascarón, armaduras con viguetas de acero y lámina especial, falsos plafones; recubrimientos aplanados de mortero de cemento, cal y arena, o yeso de primera; fachada moderna típica de centros comerciales, acabados de buena calidad, con algunos resaltes y recubrimientos especiales; pisos firmes especiales de concreto, mosaico linóleum o vitropisos de mediana calidad; lambrines de azulejo de mediana calidad, algunos casos madera fina o algún recubrimiento especial; instalación eléctrica oculta, en algunos casos con sonido interior, reflectores, apagadores y contactos de buena calidad; instalación hidráulica y sanitaria de tuberías pvc en albañales y bajadas de cobre para conducción de agua, muebles de buena calidad en baños, aire acondicionado integral; carpintería escasa, de existir es de madera fina; herrería de aluminio de mediana calidad, fierro estructural; vidriería de doble en claros grandes de más de 4 milímetros; cerrajería de mediana calidad; pintura vinílica en muros y plafones y esmalte en herrería de mediana calidad; motivos decorativos en algunos casos moldura, figuras especiales, jardineras, maceteras, cascadas o fuentes; y, proyecto adecuado para centros comerciales o salones de eventos de uno a dos niveles, doble altura, mesanines y escaleras amplias;
+l) Especial 3 (E3).- construcción de estructura con cimientos de zapatas aisladas o corridas de concreto armado; muros y estructuras de tabique o block, castillos, dalas, columnas y trabes de concreto armado o fierro estructural; techos de losas sólidas o aligeradas de concreto armado o tipo cascarón, armaduras con viguetas de acero y lámina especial, falsos plafones; recubrimientos aplanados de mortero de cemento, cal y arena, o yeso de primera; fachada moderna típica de centros comerciales, acabados de buena calidad, con algunos resaltes y recubrimientos especiales; pisos firmes especiales de concreto, mosaico linóleum o vitropisos de mediana calidad; lambrines de azulejo de mediana calidad, algunos casos madera fina o algún recubrimiento especial; instalación eléctrica oculta, en algunos casos con sonido interior, reflectores, apagadores y contactos de buena calidad; instalación hidráulica y sanitaria de tuberías pvc en albañales y bajadas de cobre para conducción de agua, muebles de buena calidad en baños, aire acondicionado integral; carpintería escasa, de existir es de madera fina; herrería de aluminio de mediana calidad, fierro estructural; vidriería de doble en claros grandes de más de 4 milímetros; cerrajería de mediana calidad; pintura vinílica en muros y plafones y esmalte en herrería de mediana calidad; motivos decorativos en algunos casos moldura, figuras especiales, jardineras, maceteras, cascadas o fuentes; y, proyecto adecuado para centros comerciales o salones de eventos de uno a dos niveles, doble altura, mesanines y escaleras amplias;
 
-Especial 4 (E4).- construcción con estructura de cimientos de zapatas aisladas o corridas de concreto armado o cimentación especial para claro grandes; muros de tabique, block o material especial, castillos, dalas, columnas y trabes de concreto armado o fierro estructural; techos de losas especiales para claros grandes de concreto armado tipo bovedilla reticular, armaduras con viguetas de acero y lámina especia (sic), falsos plafones; recubrimientos aplanados de mortero cemento-cal-arena, o yeso de primera; fachada moderna, típica de grandes centros comerciales, acabados de muy buena calidad, con grandes pretiles y resaltes; pisos firmes especiales de concreto, mosaico fino, vitropiso de muy buena calidad, terrazo, o mármol; lambrines de azulejo y/o vitromuro de muy buena calidad, madera fina o algún recubrimiento especial; instalación eléctrica semioculta en plafones, con sonido interior, centros de carga e interruptores especiales para centros comerciales de muy buena calidad; instalación hidráulica y sanitaria de tuberías pvc en albañales y bajadas, de cobre o especial para conducción de agua, muebles de muy buena calidad en baños, para usuarios y privados, aire acondicionado integral; carpintería de madera fina en algunos acabados; aluminio de muy buena calidad y fierro estructural; vidriería doble en claros grandes de mínimo 6 milímetros de espesor; cerrajería de muy buena calidad en ocasiones puertas automatizadas en accesos principales; pintura vinílica en muros y plafones y esmalte en herrería de muy buena calidad; motivos decorativos con molduras figuras especiales, jardineras, maceteras, con espacios de descanso, cascadas o fuentes; y, proyecto muy bueno, adecuado para centros comerciales o salones de eventos, con doble altura, mesanines, escaleras amplias y/o eléctricas;
+m) Especial 4 (E4).- construcción con estructura de cimientos de zapatas aisladas o corridas de concreto armado o cimentación especial para claro grandes; muros de tabique, block o material especial, castillos, dalas, columnas y trabes de concreto armado o fierro estructural; techos de losas especiales para claros grandes de concreto armado tipo bovedilla reticular, armaduras con viguetas de acero y lámina especia (sic), falsos plafones; recubrimientos aplanados de mortero cemento-cal-arena, o yeso de primera; fachada moderna, típica de grandes centros comerciales, acabados de muy buena calidad, con grandes pretiles y resaltes; pisos firmes especiales de concreto, mosaico fino, vitropiso de muy buena calidad, terrazo, o mármol; lambrines de azulejo y/o vitromuro de muy buena calidad, madera fina o algún recubrimiento especial; instalación eléctrica semioculta en plafones, con sonido interior, centros de carga e interruptores especiales para centros comerciales de muy buena calidad; instalación hidráulica y sanitaria de tuberías pvc en albañales y bajadas, de cobre o especial para conducción de agua, muebles de muy buena calidad en baños, para usuarios y privados, aire acondicionado integral; carpintería de madera fina en algunos acabados; aluminio de muy buena calidad y fierro estructural; vidriería doble en claros grandes de mínimo 6 milímetros de espesor; cerrajería de muy buena calidad en ocasiones puertas automatizadas en accesos principales; pintura vinílica en muros y plafones y esmalte en herrería de muy buena calidad; motivos decorativos con molduras figuras especiales, jardineras, maceteras, con espacios de descanso, cascadas o fuentes; y, proyecto muy bueno, adecuado para centros comerciales o salones de eventos, con doble altura, mesanines, escaleras amplias y/o eléctricas;
 
-Especial 5 (E5).- construcción con estructura de cimientos de zapatas aisladas o corridas de concreto armado o cimentación especial profunda para claros excesivamente grandes; muros y estructuras con muros de tabique, block o material especial, castillos, dalas, columnas y trabes de concreto armado o fierro estructural; techos de losas especiales para claros excesivamente grandes de concreto armado tipo bovedilla reticular, armaduras con viguetas de acero y lámina especial, falsos plafones decorados o con resaltes; recubrimientos aplanados con mortero cemento-cal- arena, o yeso de primera; fachada moderna, típica de centros comerciales, excesivamente grande, acabados de excelente calidad, con grandes pretiles y resalte; pisos firmes especiales de concreto, mosaico fino, mármol, enduelados de madera fina u otro material especial; lambrines de azulejo y/o vitromuro de excelente calidad, madera y/o alfombra fina, algún otro recubrimiento especial; lambrines de azulejo y/o vitromuro de excelente calidad, madera y/o alfombra fina, algún otro recubrimiento especial; instalación eléctrica oculta en plafones, con sonido interior, centros de carga e interruptores especiales de excelente calidad; instalación hidráulica y sanitaria con instalaciones especiales con tuberías de pvc en albañales y bajadas, de cobre o especial para conducción de agua, aire acondicionado integral; carpintería de madera fina en algunos acabados; herrería de aluminio de excelente calidad y fierro estructural; vidriería de doble de más de 6 milímetros en claros grandes; cerrajería de excelente calidad del país o importada, puertas automatizadas en accesos; pintura vinílica en muros y plafones y esmaltes en herrería de excelente calidad; motivos decorativos como molduras figuras especiales, jardinerías, maceteras, con espacios de descanso, cascadas o fuentes; y, proyecto excelente adecuado para grandes centros comerciales o salones de eventos de dos niveles o más, con doble altura, grandes mesanines, escaleras amplias y/o eléctricas, y/o elevador;
+n) Especial 5 (E5).- construcción con estructura de cimientos de zapatas aisladas o corridas de concreto armado o cimentación especial profunda para claros excesivamente grandes; muros y estructuras con muros de tabique, block o material especial, castillos, dalas, columnas y trabes de concreto armado o fierro estructural; techos de losas especiales para claros excesivamente grandes de concreto armado tipo bovedilla reticular, armaduras con viguetas de acero y lámina especial, falsos plafones decorados o con resaltes; recubrimientos aplanados con mortero cemento-cal- arena, o yeso de primera; fachada moderna, típica de centros comerciales, excesivamente grande, acabados de excelente calidad, con grandes pretiles y resalte; pisos firmes especiales de concreto, mosaico fino, mármol, enduelados de madera fina u otro material especial; lambrines de azulejo y/o vitromuro de excelente calidad, madera y/o alfombra fina, algún otro recubrimiento especial; lambrines de azulejo y/o vitromuro de excelente calidad, madera y/o alfombra fina, algún otro recubrimiento especial; instalación eléctrica oculta en plafones, con sonido interior, centros de carga e interruptores especiales de excelente calidad; instalación hidráulica y sanitaria con instalaciones especiales con tuberías de pvc en albañales y bajadas, de cobre o especial para conducción de agua, aire acondicionado integral; carpintería de madera fina en algunos acabados; herrería de aluminio de excelente calidad y fierro estructural; vidriería de doble de más de 6 milímetros en claros grandes; cerrajería de excelente calidad del país o importada, puertas automatizadas en accesos; pintura vinílica en muros y plafones y esmaltes en herrería de excelente calidad; motivos decorativos como molduras figuras especiales, jardinerías, maceteras, con espacios de descanso, cascadas o fuentes; y, proyecto excelente adecuado para grandes centros comerciales o salones de eventos de dos niveles o más, con doble altura, grandes mesanines, escaleras amplias y/o eléctricas, y/o elevador;
 
-Alberca 1 (ALB1).- construcción con estructura de cimientos con capa de materia inerte en desplante y plantilla de 5 centímetros de espesor; muros y estructuras de concreto armado, tabique con estructura de concreto; recubrimientos aplanados con mortero pulido de cemento-arena; pisos de losa de concreto armado simple de 10 centímetros de espesor; lambrines de pasta de color o azulejo económico; instalación eléctrica oculta con focos y/o reflectores; instalación hidráulica y sanitaria con rebosadero forjado de concreto armado con alambrón, desagüe por gravedad o bombas; acabados con pintura vinílica de primera calidad en muros; sin motivos decorativos; y,
+o) Alberca 1 (ALB1).- construcción con estructura de cimientos con capa de materia inerte en desplante y plantilla de 5 centímetros de espesor; muros y estructuras de concreto armado, tabique con estructura de concreto; recubrimientos aplanados con mortero pulido de cemento-arena; pisos de losa de concreto armado simple de 10 centímetros de espesor; lambrines de pasta de color o azulejo económico; instalación eléctrica oculta con focos y/o reflectores; instalación hidráulica y sanitaria con rebosadero forjado de concreto armado con alambrón, desagüe por gravedad o bombas; acabados con pintura vinílica de primera calidad en muros; sin motivos decorativos; y,
 
-Alberca 2 (ALB2).- construcción con estructura de cimientos de capa de material inerte en desplante y plantilla de 5 centímetros; muros y estructuras de concreto armado; recubrimientos aplanados con mortero de cemento-arena; pisos de losa de concreto armado con varilla de 1/2 a 1 pulgada de espesor; lambrines de azulejo de buena calidad y algún otro recubrimiento especial; instalación eléctrica oculta con reflectores especiales; instalación hidráulica y sanitaria con desagüe por gravedad o bombas, boquillas de retorno y de vacío, desnatadores, rebosadero forjado; acabados de pintura ahulada especial; motivos decorativos con algunas figuras especiales, puentes, toboganes y cascadas.
+p) Alberca 2 (ALB2).- construcción con estructura de cimientos de capa de material inerte en desplante y plantilla de 5 centímetros; muros y estructuras de concreto armado; recubrimientos aplanados con mortero de cemento-arena; pisos de losa de concreto armado con varilla de 1/2 a 1 pulgada de espesor; lambrines de azulejo de buena calidad y algún otro recubrimiento especial; instalación eléctrica oculta con reflectores especiales; instalación hidráulica y sanitaria con desagüe por gravedad o bombas, boquillas de retorno y de vacío, desnatadores, rebosadero forjado; acabados de pintura ahulada especial; motivos decorativos con algunas figuras especiales, puentes, toboganes y cascadas.
 
 Para la determinación del valor unitario por metro cuadrado de construcción, el Instituto Catastral del Estado de Sinaloa, elaborará presupuestos de cada una de las clasificaciones existentes, tomando en cuenta la cantidad, calidad y valor de los materiales utilizados en su estructura, acabados y la mano de obra aplicada en ellos.
 
@@ -636,19 +636,19 @@ Los terrenos están sujetos a deméritos en su valor, que serán aplicados segú
 
 Los contribuyentes y responsables solidarios del pago de este impuesto, según sea el caso tendrán las siguientes obligaciones:
 
-Para los que les resulte aplicable la tarifa contenida en la fracción I del artículo 35:
+I. Para los que les resulte aplicable la tarifa contenida en la fracción I del artículo 35:
 
-\- A presentar los avisos, documentos y declaraciones que señalen la Ley de Catastro y su Reglamento, así como las que le soliciten las autoridades fiscales para la determinación del impuesto.
+a). - A presentar los avisos, documentos y declaraciones que señalen la Ley de Catastro y su Reglamento, así como las que le soliciten las autoridades fiscales para la determinación del impuesto.
 
-\- A pagar el impuesto a su cargo en la Oficina Recaudadora que corresponda a la ubicación de los predios por trimestres naturales adelantados, a más tardar el último día de los meses de febrero, mayo, agosto y noviembre.
+b). - A pagar el impuesto a su cargo en la Oficina Recaudadora que corresponda a la ubicación de los predios por trimestres naturales adelantados, a más tardar el último día de los meses de febrero, mayo, agosto y noviembre.
 
-\- Quienes opten por determinar el valor de sus inmuebles mediante avalúo directo practicado por perito debidamente registrado ante el Instituto Catastral, deberá presentar por cada predio, declaración de pago junto con el avalúo del inmueble, usando para ello el formulario autorizado que apruebe la Tesorería Municipal.
+c). - Quienes opten por determinar el valor de sus inmuebles mediante avalúo directo practicado por perito debidamente registrado ante el Instituto Catastral, deberá presentar por cada predio, declaración de pago junto con el avalúo del inmueble, usando para ello el formulario autorizado que apruebe la Tesorería Municipal.
 
-\- En los casos en que el contribuyente no ejerza la opción de pago señalada en el inciso anterior, la Tesorería Municipal le emitirá un informe con las características físicas del predio, el valor catastral determinado conforme a las Tablas de Valores Catastrales y el impuesto a pagar.
+d). - En los casos en que el contribuyente no ejerza la opción de pago señalada en el inciso anterior, la Tesorería Municipal le emitirá un informe con las características físicas del predio, el valor catastral determinado conforme a las Tablas de Valores Catastrales y el impuesto a pagar.
 
-Para los que les resulte aplicable la tarifa contenida en la fracción II del Artículo 35:
+II. Para los que les resulte aplicable la tarifa contenida en la fracción II del Artículo 35:
 
-\- Pagar el impuesto en la Oficina Recaudadora a cuya jurisdicción corresponda el lugar de procedencia de los productos agrícolas, acuícolas, ganaderos, porcícolas y avícolas.
+a). - Pagar el impuesto en la Oficina Recaudadora a cuya jurisdicción corresponda el lugar de procedencia de los productos agrícolas, acuícolas, ganaderos, porcícolas y avícolas.
 
 *REFORMADO, P.O. 1 DE JUNIO DE 2023*
 
@@ -656,9 +656,9 @@ El impuesto deberá pagarse al salir los productos del predio rústico de origen
 
 *REFORMADO, P.O. 1 DE JUNIO DE 2023*
 
-\- Los productores deberán recabar y conservar por el término de 5 años, los recibos o documentos mediante los cuales se compruebe que los impuestos causados fueron debidamente cubiertos o retenidos de conformidad con las demás disposiciones que se establecen en el presente capítulo.
+b). - Los productores deberán recabar y conservar por el término de 5 años, los recibos o documentos mediante los cuales se compruebe que los impuestos causados fueron debidamente cubiertos o retenidos de conformidad con las demás disposiciones que se establecen en el presente capítulo.
 
-\- Los adquirentes de la producción agrícola, acuícola, ganadera, porcícola y avícola, así como los intermediarios o mediadores entre estos y los productores, adicionalmente se sujetarán a lo siguiente:
+c). - Los adquirentes de la producción agrícola, acuícola, ganadera, porcícola y avícola, así como los intermediarios o mediadores entre estos y los productores, adicionalmente se sujetarán a lo siguiente:
 
 *REFORMADO, P.O. 1 DE JUNIO DE 2023*
 
@@ -674,7 +674,7 @@ El impuesto deberá pagarse al salir los productos del predio rústico de origen
 
 5.- Podrán realizar en una sola exhibición el pago del impuesto correspondiente al producto obtenido de varios productores previa autorización de la autoridad fiscal competente, cuando se siga este procedimiento estarán obligados a proporcionar a cada uno de los productores constancia escrita del pago del impuesto. En dicha constancia deberá indicarse el número y la fecha del recibo de pago, así como el mes a que corresponda la declaración en que se certifica por la Oficina Recaudadora la presentación del mencionado recibo.
 
-Para aquellos contribuyentes que se ubican en el caso del inciso b) de la fracción II del Artículo 34 deberán cubrir el impuesto anual a más tardar dentro del cuarto trimestre del ejercicio de que se trate.
+III. Para aquellos contribuyentes que se ubican en el caso del inciso b) de la fracción II del Artículo 34 deberán cubrir el impuesto anual a más tardar dentro del cuarto trimestre del ejercicio de que se trate.
 
 ###### Artículo 37 BIS.
 
@@ -782,29 +782,29 @@ No se pagara el impuesto establecido en este Capítulo en las adquisiciones de b
 
 Para los efectos de este capítulo, se entiende por adquisición la que se derive de:
 
-Todo acto por el que se trasmita la propiedad incluyendo la donación, la que ocurra por causa de muerte y la aportación a toda clase de Asociaciones o Sociedades a excepción de las que se realicen al constituir la copropiedad o la Sociedad Conyugal, siempre que sean inmuebles propiedad de los copropietarios o de los cónyuges;
+I. Todo acto por el que se trasmita la propiedad incluyendo la donación, la que ocurra por causa de muerte y la aportación a toda clase de Asociaciones o Sociedades a excepción de las que se realicen al constituir la copropiedad o la Sociedad Conyugal, siempre que sean inmuebles propiedad de los copropietarios o de los cónyuges;
 
 Para los efectos de este impuesto, se entiende que la adquisición de inmuebles por causa de muerte se realiza al momento de la adjudicación de los mismos, al heredero o legatario;
 
-La compraventa en la que el vendedor se reserve la propiedad, aún cuando la transferencia de éste opere con posterioridad;
+II. La compraventa en la que el vendedor se reserve la propiedad, aún cuando la transferencia de éste opere con posterioridad;
 
-La promesa de adquirir, cuando el futuro comprador entre en posesión de los bienes, o el futuro vendedor reciba el precio de la venta o parte de él, antes de que celebre el contrato prometido o cuando se pacte alguna de estas circunstancias;
+III. La promesa de adquirir, cuando el futuro comprador entre en posesión de los bienes, o el futuro vendedor reciba el precio de la venta o parte de él, antes de que celebre el contrato prometido o cuando se pacte alguna de estas circunstancias;
 
-La cesión de derechos al comprador, o del futuro comprador, en los casos de las fracciones II y III que anteceden, respectivamente;
+IV. La cesión de derechos al comprador, o del futuro comprador, en los casos de las fracciones II y III que anteceden, respectivamente;
 
-Fusión y escisión de sociedades, incluso en los casos del artículo 14-A del Código Fiscal de la Federación;
+V. Fusión y escisión de sociedades, incluso en los casos del artículo 14-A del Código Fiscal de la Federación;
 
-La dación en pago y la liquidación o deducción de capital, pago en especie de remanente, utilidades o dividendos de asociaciones o sociedades civiles o mercantiles;
+VI. La dación en pago y la liquidación o deducción de capital, pago en especie de remanente, utilidades o dividendos de asociaciones o sociedades civiles o mercantiles;
 
-La cesión de derechos del heredero, legatario o copropietario en la parte relativa y en proporción de los inmuebles;
+VII. La cesión de derechos del heredero, legatario o copropietario en la parte relativa y en proporción de los inmuebles;
 
 Se entenderá como cesión de derechos la renuncia de la herencia o legado efectuada después de la declaratoria de herederos o legatarios;
 
-Enajenación a través de fideicomiso o de cesión de derechos de fideicomiso, en los términos del Código Fiscal de la Federación;
+VIII. Enajenación a través de fideicomiso o de cesión de derechos de fideicomiso, en los términos del Código Fiscal de la Federación;
 
-La división de la copropiedad y la disolución de la sociedad conyugal por la parte que se adquiera en demasía del porciento que le corresponda al copropietario o cónyuge; y,
+IX. La división de la copropiedad y la disolución de la sociedad conyugal por la parte que se adquiera en demasía del porciento que le corresponda al copropietario o cónyuge; y,
 
-La prescripción positiva.
+X. La prescripción positiva.
 
 ###### Artículo 48.
 
@@ -834,17 +834,17 @@ El Instituto Catastral del Estado como Oficina Técnica deberá revisar y aproba
 
 El pago del impuesto deberá hacerse dentro de los 30 días naturales siguientes a aquél en que se realice cualquiera de los supuestos que a continuación se señalan:
 
-La adjudicación de los bienes de la sucesión así como al cederse los derechos hereditarios o al enajenarse bienes por la sucesión;
+I. La adjudicación de los bienes de la sucesión así como al cederse los derechos hereditarios o al enajenarse bienes por la sucesión;
 
 En este caso, el impuesto correspondiente a la adquisición por causa de muerte, se causará en el momento en que se realice la cesión o la enajenación, independientemente del que se cause por el cesionario o por el adquirente;
 
-Tratándose de adquisiciones efectuadas a través de fideicomiso, cuando se realicen los supuestos de enajenación o de cesión de derechos, en los términos del Código Fiscal de la Federación;
+II. Tratándose de adquisiciones efectuadas a través de fideicomiso, cuando se realicen los supuestos de enajenación o de cesión de derechos, en los términos del Código Fiscal de la Federación;
 
-Al protocolizarse o inscribirse la resolución, de la autoridad judicial o administrativa, en los casos de prescripción positiva, o adjudicación por remate;
+III. Al protocolizarse o inscribirse la resolución, de la autoridad judicial o administrativa, en los casos de prescripción positiva, o adjudicación por remate;
 
-Tratándose de contratos de compraventa con reserva de dominio o de promesa de venta, así como en los casos de cesión de derechos relacionados con dichos contratos, cuando se celebre el contrato respectivo; y,
+IV. Tratándose de contratos de compraventa con reserva de dominio o de promesa de venta, así como en los casos de cesión de derechos relacionados con dichos contratos, cuando se celebre el contrato respectivo; y,
 
-En los casos no previstos en las fracciones anteriores el plazo correrá a partir de la fecha de celebración del acto que cause el impuesto.
+V. En los casos no previstos en las fracciones anteriores el plazo correrá a partir de la fecha de celebración del acto que cause el impuesto.
 
 ###### Artículo 51.
 
@@ -852,17 +852,17 @@ En los casos no previstos en las fracciones anteriores el plazo correrá a parti
 
 En las adquisiciones que se hagan constar en escritura pública, los notarios, jueces, corredores y demás fedatarios que por disposición legal tengan funciones notariales, calcularán el impuesto bajo su responsabilidad, y lo enterarán mediante declaración ante la Oficina Recaudadora que corresponda. Esta declaración deberá presentarse aún en el caso de que no haya impuesto a enterar. Dicha declaración será firmada por el notario y se presentará acompañada de tres copias de la escritura y del avalúo comercial respectivo, manifestando los siguientes datos:
 
-Número y fecha de la escritura;
+I. Número y fecha de la escritura;
 
-Naturaleza del acto o concepto de operación;
+II. Naturaleza del acto o concepto de operación;
 
-Nombre y carácter de los otorgantes;
+III. Nombre y carácter de los otorgantes;
 
-Características y ubicación de los bienes objeto de la operación;
+IV. Características y ubicación de los bienes objeto de la operación;
 
-Valor gravable; y,
+V. Valor gravable; y,
 
-La liquidación del impuesto.
+VI. La liquidación del impuesto.
 
 Previamente al pago de este impuesto, el adquirente y/o el fedatario ante quien se haga constar el acto jurídico, deberá comprobar que el inmueble materia de la operación se encuentra al corriente en el pago de impuestos municipales, mediante la presentación del certificado de solvencia fiscal expedido por la Oficina Recaudadora correspondiente. El Notario dará fe de haber tenido a la vista dicho certificado, cuyo texto deberá transcribirse en la escritura correspondiente.
 
@@ -988,17 +988,17 @@ Unidad de Medida y Actualización.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
 
-Expedición de licencias para construcción con valor de hasta 5,500 veces el valor diario de la Unidad de Medida y Actualización. 0.1%
+a) Expedición de licencias para construcción con valor de hasta 5,500 veces el valor diario de la Unidad de Medida y Actualización. 0.1%
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
 
-Expedición de licencias para construcción con valor de 5,501 hasta 9,500 veces el valor diario de la Unidad de Medida y Actualización
+b) Expedición de licencias para construcción con valor de 5,501 hasta 9,500 veces el valor diario de la Unidad de Medida y Actualización
 
 (% sobre el equivalente en valor). 0.5%
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
 
-Expedición de licencias para construcción con valor de más de
+c) Expedición de licencias para construcción con valor de más de
 
 9,501 veces el valor diario de la
 
@@ -1006,19 +1006,19 @@ Unidad de Medida y Actualización
 
 (% sobre el equivalente en valor). 1.0%
 
-Prórroga de licencia (% adicional sobre el costo de licencia). 15% El porcentaje a que se refiere este inciso, se aplicará sobre el costo del derecho de licencias originales cuando ésta no tenga más de 3 años de antigüedad, de otra manera se cobrará dicho porcentaje sobre el costo de los derechos actuales
+d) Prórroga de licencia (% adicional sobre el costo de licencia). 15% El porcentaje a que se refiere este inciso, se aplicará sobre el costo del derecho de licencias originales cuando ésta no tenga más de 3 años de antigüedad, de otra manera se cobrará dicho porcentaje sobre el costo de los derechos actuales
 
 6.2. Reconstrucción, remodelación o ampliación de fincas, (% sobre el valor de reconstrucción, remodelación o ampliación).
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
 
-\- Con valor hasta de 500 veces el valor diario de la
+a). - Con valor hasta de 500 veces el valor diario de la
 
 Unidad de Medida y Actualización. 0.1%
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
 
-\- Con valor mayor de 501 veces el valor diario de la
+b). - Con valor mayor de 501 veces el valor diario de la
 
 Unidad de Medida y Actualización. 1.0%
 
@@ -1056,11 +1056,11 @@ El valor del costo total de la obra a que se refiere el primer párrafo de este 
 
 Los fraccionadores obligados al pago del derecho a que se refiere el punto número 1 de la tarifa anterior, deberán:
 
-Presentar a la Tesorería Municipal, antes de iniciar las obras, presupuesto del costo de la inversión para el efecto del anticipo;
+I. Presentar a la Tesorería Municipal, antes de iniciar las obras, presupuesto del costo de la inversión para el efecto del anticipo;
 
-Entregar anualmente a la Tesorería Municipal, dentro de los cuatro meses siguientes a la clausura de su ejercicio contable, una copia de los costos analíticos anexados a la declaración anual del impuesto sobre la renta; y,
+II. Entregar anualmente a la Tesorería Municipal, dentro de los cuatro meses siguientes a la clausura de su ejercicio contable, una copia de los costos analíticos anexados a la declaración anual del impuesto sobre la renta; y,
 
-Una vez concluidos los trabajos de urbanización, formular una liquidación de la inversión efectuada, para determinar los saldos que hayan resultado a favor de la Tesorería o del Contribuyente.
+III. Una vez concluidos los trabajos de urbanización, formular una liquidación de la inversión efectuada, para determinar los saldos que hayan resultado a favor de la Tesorería o del Contribuyente.
 
 #### Capítulo II · POR LA PRESTACION DE SERVICIOS SANITARIOS PARA EL CONTROL DE ENFERMEDADES TRANSMISIBLES.
 
@@ -1506,15 +1506,15 @@ Los derechos de cooperación para obras públicas se cubrirán en la forma y té
 
 Son elementos de esta contribución:
 
-Es objeto de este derecho el otorgamiento de la revalidación anual de licencias, de funcionamiento de establecimientos y locales en los que se vendan y/o consuman bebidas alcohólicas, siempre que dicha venta se efectúe al público en general, así como la autorización de horario extraordinario para el funcionamiento de establecimientos con venta y/o consumo de bebidas alcohólicas y la expedición de permisos eventuales para la venta y/o consumo de bebidas alcohólicas por día.
+I. Es objeto de este derecho el otorgamiento de la revalidación anual de licencias, de funcionamiento de establecimientos y locales en los que se vendan y/o consuman bebidas alcohólicas, siempre que dicha venta se efectúe al público en general, así como la autorización de horario extraordinario para el funcionamiento de establecimientos con venta y/o consumo de bebidas alcohólicas y la expedición de permisos eventuales para la venta y/o consumo de bebidas alcohólicas por día.
 
-Son sujetos de este derecho las personas físicas o morales que soliciten y obtengan la revalidación anual de su licencia de funcionamiento, autorización de horarios extraordinarios o permisos eventuales para el funcionamiento de establecimientos y locales en los términos de la fracción anterior.
+II. Son sujetos de este derecho las personas físicas o morales que soliciten y obtengan la revalidación anual de su licencia de funcionamiento, autorización de horarios extraordinarios o permisos eventuales para el funcionamiento de establecimientos y locales en los términos de la fracción anterior.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 28 DE DICIEMBRE DE 2016*
 
-La base de este derecho es el tipo de giro, licencia, autorización o permiso, que se otorgue en la materia, ya sea en número de días u horas cuando se trate de permisos eventuales o de funcionamiento en horas extraordinarias, en los términos de la Ley Sobre Operación y Funcionamiento de Establecimientos Destinados a la Producción, Distribución, Venta y Consumo de Bebidas Alcohólicas del Estado de Sinaloa, debiendo cubrirse estos derechos por el equivalente al número de veces el valor diario de la Unidad de Medida y Actualización, en los siguientes términos:
+III. La base de este derecho es el tipo de giro, licencia, autorización o permiso, que se otorgue en la materia, ya sea en número de días u horas cuando se trate de permisos eventuales o de funcionamiento en horas extraordinarias, en los términos de la Ley Sobre Operación y Funcionamiento de Establecimientos Destinados a la Producción, Distribución, Venta y Consumo de Bebidas Alcohólicas del Estado de Sinaloa, debiendo cubrirse estos derechos por el equivalente al número de veces el valor diario de la Unidad de Medida y Actualización, en los siguientes términos:
 
-\- Por la revalidación anual de licencias de funcionamiento de establecimientos para la venta al menudeo y/o consumo de bebidas alcohólicas, se causarán derechos conforme a la siguiente:
+a). - Por la revalidación anual de licencias de funcionamiento de establecimientos para la venta al menudeo y/o consumo de bebidas alcohólicas, se causarán derechos conforme a la siguiente:
 
 TARIFA
 
@@ -1574,7 +1574,7 @@ Microcervecería de cerveza artesanal 100 100 100
 
 Sala de degustación para la venta exclusiva de cerveza artesanal 100 100 100
 
-\- Por la autorización de horario extraordinario para el funcionamiento de establecimientos con venta y/o consumo de bebidas alcohólicas, por cada hora se causarán derechos conforme a la siguiente:
+b). - Por la autorización de horario extraordinario para el funcionamiento de establecimientos con venta y/o consumo de bebidas alcohólicas, por cada hora se causarán derechos conforme a la siguiente:
 
 TARIFA
 
@@ -1632,7 +1632,7 @@ Microcervecería de cerveza artesanal 0.50 0.50 0.50
 
 Sala de degustación para la venta exclusiva de cerveza artesanal 0.40 0.40 0.40
 
-\- Por el otorgamiento de permisos eventuales para el funcionamiento de establecimientos para la venta y/o consumo de bebidas alcohólicas por día, se causarán derechos conforme a la siguiente:
+c). - Por el otorgamiento de permisos eventuales para el funcionamiento de establecimientos para la venta y/o consumo de bebidas alcohólicas por día, se causarán derechos conforme a la siguiente:
 
 TARIFA
 
@@ -1686,15 +1686,15 @@ DE MEDIDA Y ACTUALIZACIÓN
 
 *REFORMADO, P.O. 9 DE DICIEMBRE DE 2015*
 
-\- Por hoja impresa, después de las primeras veinte copias que serán gratuitas, en sistemas de copiado en proceso fotomecánico o impresión en hoja de tira continua: 0.005
+a). - Por hoja impresa, después de las primeras veinte copias que serán gratuitas, en sistemas de copiado en proceso fotomecánico o impresión en hoja de tira continua: 0.005
 
 *REFORMADO, P.O. 9 DE DICIEMBRE DE 2015*
 
-\- Por hoja impresa, después de las primeras veinte copias que serán gratuitas, en impresora láser o inyección de tinta: 0.015
+b). - Por hoja impresa, después de las primeras veinte copias que serán gratuitas, en impresora láser o inyección de tinta: 0.015
 
-\- Por copia heliográfica o fotográfica de planos tamaño oficio: 0.25
+c). - Por copia heliográfica o fotográfica de planos tamaño oficio: 0.25
 
-\- Por copia heliográfica de planos
+d). - Por copia heliográfica de planos
 
 Tamaño 54x35 centímetros 0.20
 
@@ -1704,13 +1704,13 @@ Tamaño 103x35 centímetros 0.30
 
 Tamaño 103x68 centímetros 0.60
 
-\- Por calca de planos a tinta:
+e). - Por calca de planos a tinta:
 
 Por cada decímetro cuadrado o fracción 0.15
 
 El mismo trabajo a lápiz, por cada decímetro cuadrado o fracción 0.10
 
-\- Por dibujo:
+f). - Por dibujo:
 
 En hoja hasta tamaño carta 0.65
 
@@ -1718,11 +1718,11 @@ Por decímetro cuadrado o fracción excedente 0.10
 
 2.- Reproducción o captura de archivos en dispositivos magnéticos o discos compactos, por cada unidad de:
 
-\- (DEROGADO, P.O. 9 DE DICIEMBRE DE 2015)
+a). - (DEROGADO, P.O. 9 DE DICIEMBRE DE 2015)
 
 *REFORMADO, P.O. 9 DE DICIEMBRE DE 2015*
 
-\- Disco compacto grabado 0.125
+b). - Disco compacto grabado 0.125
 
 ###### Artículo 90-E.
 
@@ -1872,9 +1872,9 @@ Se dará entrada a la Tesorería Municipal de todas las cantidades que se genere
 
 Los gastos de ejecución comprenderán:
 
-\- Los honorarios de los ejecutores, de los depositarios y de los peritos.
+a). - Los honorarios de los ejecutores, de los depositarios y de los peritos.
 
-\- Los demás gastos extraordinarios que efectúen las oficinas ejecutoras con motivo del procedimiento administrativo de ejecución tales como: Transporte del personal ejecutor; de los bienes embargados, impresión y publicación de convocatorias, inscripción en el Registro Público de la Propiedad.
+b). - Los demás gastos extraordinarios que efectúen las oficinas ejecutoras con motivo del procedimiento administrativo de ejecución tales como: Transporte del personal ejecutor; de los bienes embargados, impresión y publicación de convocatorias, inscripción en el Registro Público de la Propiedad.
 
 Los honorarios de ejecución a que se refiere el inciso a) de este artículo, se causarán sobre el importe total del crédito, por cada diligencia el 2.0%.
 
@@ -1896,11 +1896,11 @@ Ingresarán al erario municipal como otros aprovechamientos diversas donaciones 
 
 También ingresarán por esta causa, aprovechamientos a la Tesorería Municipal, como sigue:
 
-Venta de bienes muebles e inmuebles, vendidos fuera de almoneda, por concepto de adeudo al Fisco;
+I. Venta de bienes muebles e inmuebles, vendidos fuera de almoneda, por concepto de adeudo al Fisco;
 
-Las multas federales no fiscales; y
+II. Las multas federales no fiscales; y
 
-Cualquier otro ingreso que no pueda clasificarse como impuesto, derecho, producto, participación o ingresos extraordinarios.
+III. Cualquier otro ingreso que no pueda clasificarse como impuesto, derecho, producto, participación o ingresos extraordinarios.
 
 ### Título SEXTO · DE LAS PARTICIPACIONES
 
@@ -1932,17 +1932,17 @@ DIARIO VIGENTE
 
 1.- Adicionales (% sobre impuestos y derechos)
 
-Pro-Alfabetización. 5.0%
+a) Pro-Alfabetización. 5.0%
 
-Pro-Centro de Salud y/o Pro-Hospital Civil. 5.0%
+b) Pro-Centro de Salud y/o Pro-Hospital Civil. 5.0%
 
-Pro-Mejoras materiales. 15.0%
+c) Pro-Mejoras materiales. 15.0%
 
-Pro-Servicios Asistenciales a indigentes. 10.0%
+d) Pro-Servicios Asistenciales a indigentes. 10.0%
 
-Pro-Comité de Promoción y Desarrollo Turístico. 5.0%
+e) Pro-Comité de Promoción y Desarrollo Turístico. 5.0%
 
-Pro-Turismo. 6.5%
+f) Pro-Turismo. 6.5%
 
 *REFORMADO, P.O. 1 DE NOVIEMBRE DE 2017*
 
@@ -2470,15 +2470,15 @@ Durante 1993 en aquellas poblaciones en que las revaluaciones catastrales hayan 
 
 *REFORMADO, P.O. 20 DE FEBRERO DE 1991*
 
-El 65% del monto que resulte para los inmuebles cuyo valor catastral establecen los incisos a), b), c), d), e), f) y g).
+I. El 65% del monto que resulte para los inmuebles cuyo valor catastral establecen los incisos a), b), c), d), e), f) y g).
 
 *REFORMADO, P.O. 20 DE FEBRERO DE 1991*
 
-El 60% para el inciso h); y
+II. El 60% para el inciso h); y
 
 *REFORMADO, P.O. 20 DE FEBRERO DE 1991*
 
-El 50% para el inciso i).
+III. El 50% para el inciso i).
 
 Al hacer efectivas las reducciones a que se refiere el párrafo que precede en ningún caso el impuesto total a pagar será menor al que resulte mayor de la Fracción que le antecede.
 
@@ -2520,13 +2520,13 @@ EN Número de Días de Salarios sobre el excedente veces el Salario Mínimos del
 
 Mínimo Diario de la Zona.
 
-Hasta 10,000 3 -
+a). Hasta 10,000 3 -
 
-Más de 10,000 a 15,000 3 4
+b). Más de 10,000 a 15,000 3 4
 
-Más de 15,000 a 40,000 48 10
+c). Más de 15,000 a 40,000 48 10
 
-Más de 40,000 348 16
+d) Más de 40,000 348 16
 
 *ADICIONADO, P.O. 31 DE ENERO DE 1992) (F. DE E., P.O. 5 DE FEBRERO DE 1992*
 
@@ -2616,15 +2616,15 @@ Es dado en el Palacio del Poder Ejecutivo en la ciudad de Culiacán Rosales, Sin
 
 EL GOBERNADOR CONSTITUCIONAL DEL ESTADO,
 
-FRANCISCO LABASTIDA OCHOA.
+LIC. FRANCISCO LABASTIDA OCHOA.
 
 EL SECRETARIO GENERAL DE GOBIERNO
 
-JUAN BURGOS PINTO
+LIC. JUAN BURGOS PINTO
 
 EL SECRETARIO DE HACIENDA PUBLICA Y TESORERIA
 
-RENATO MORESCHI OVIEDO.
+LIC. RENATO MORESCHI OVIEDO.
 
 N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.
 
@@ -2678,9 +2678,9 @@ El presente Decreto entrará en vigor el día siguiente al de su publicación en
 
 Para la aplicación de los artículos que se reforman conforme a este Decreto, se estará a las siguientes disposiciones transitorias:
 
-Durante los años de 1991 y 1992 se aplicarán las tasas del 6% y 4%, respectivamente en lugar de la tasa establecida en el Artículo 58 de esta Ley.
+I. Durante los años de 1991 y 1992 se aplicarán las tasas del 6% y 4%, respectivamente en lugar de la tasa establecida en el Artículo 58 de esta Ley.
 
-Durante 1991, 1992 y 1993, el impuesto que resulte a cargo del contribuyente en dichos años, en ningún caso será mayor a aquél que se hubiere determinado en los términos de las disposiciones vigentes al 30 de Junio de 1991.
+II. Durante 1991, 1992 y 1993, el impuesto que resulte a cargo del contribuyente en dichos años, en ningún caso será mayor a aquél que se hubiere determinado en los términos de las disposiciones vigentes al 30 de Junio de 1991.
 
 P.O. 31 DE ENERO DE 1992.
 
@@ -2726,15 +2726,15 @@ Durante 1994 la casa habitación de pensionados o jubilados, o de sus cónyuges,
 
 En el ejercicio fiscal de 1994 los Ayuntamientos podrán acordar un descuento de hasta el 50% en el monto total anual del Impuesto Predial que resulte de la aplicación de la tarifa de la Fracción I del Artículo 52 de la presente Ley, a los contribuyentes que cumplan con la siguiente hipótesis y requisitos:
 
-Ocupar en forma permanente la casa habitación de su propiedad, destinándola exclusivamente a uso habitacional, siempre que el valor catastral no exceda del monto del límite superior del rango ocho de la tarifa de la Fracción I del Artículo 52 de la presente Ley.
+I. Ocupar en forma permanente la casa habitación de su propiedad, destinándola exclusivamente a uso habitacional, siempre que el valor catastral no exceda del monto del límite superior del rango ocho de la tarifa de la Fracción I del Artículo 52 de la presente Ley.
 
-Comprobar en forma fehaciente ante la Tesorería del Municipio en que se ubique la casa habitación tener derecho al descuento otorgado por la Fracción anterior, para lo cual deberá presentar, al menos, los siguientes documentos:
+II. Comprobar en forma fehaciente ante la Tesorería del Municipio en que se ubique la casa habitación tener derecho al descuento otorgado por la Fracción anterior, para lo cual deberá presentar, al menos, los siguientes documentos:
 
-\- Escritura debidamente inscrita en el Registro Público de la Propiedad.
+a). - Escritura debidamente inscrita en el Registro Público de la Propiedad.
 
-\- Comprobante de residencia de la casa habitación, para lo cual se aceptará en ese carácter la credencial para votar con fotografía expedida por el Registro Federal de Electores ó, en su caso, documental pública en los términos del Código de Procedimientos Civiles del Estado.
+b). - Comprobante de residencia de la casa habitación, para lo cual se aceptará en ese carácter la credencial para votar con fotografía expedida por el Registro Federal de Electores ó, en su caso, documental pública en los términos del Código de Procedimientos Civiles del Estado.
 
-Presentar solicitud de descuento ante la Tesorería Municipal en las formas autorizadas por el instituto Catastral del Estado y dentro de los plazos que cada Ayuntamiento determine en disposiciones de carácter general.
+III. Presentar solicitud de descuento ante la Tesorería Municipal en las formas autorizadas por el instituto Catastral del Estado y dentro de los plazos que cada Ayuntamiento determine en disposiciones de carácter general.
 
 Los propietarios de casa habitación que en 1993 recibieron el descuento establecido en el último párrafo de la Fracción III del Artículo Cuarto Transitorio vigente en este mismo año, tendrán un plazo de 90 días, contados a partir del 3 de enero de 1994, para refrendar su derecho, previa satisfacción de los requisitos establecidos por el presente Artículo.
 
@@ -2780,13 +2780,13 @@ Durante el año 1995 el Impuesto Predial que resulte a cargo del contribuyente j
 
 Para el ejercicio fiscal de 1995, atendiendo las fechas en que entraron en vigor las revaluaciones de poblaciones, el Impuesto Predial sobre fincas urbanas se calculará aplicando las tasas señaladas en la tarifa contenida en la Fracción I del Artículo 52 de la presente Ley, de conformidad con los siguientes incisos:
 
-\- En las poblaciones en que hayan entrado en vigor las revaluaciones en 1990, sobre un 80% del valor catastral que se determine para el año de 1995.
+a). - En las poblaciones en que hayan entrado en vigor las revaluaciones en 1990, sobre un 80% del valor catastral que se determine para el año de 1995.
 
-\- En las poblaciones en que hayan entrado en vigor las revaluaciones en 1991, sobre un 85% del valor catastral que se determine para el año de 1995.
+b). - En las poblaciones en que hayan entrado en vigor las revaluaciones en 1991, sobre un 85% del valor catastral que se determine para el año de 1995.
 
-\- En las poblaciones en que hayan entrado en vigor las revaluaciones en 1992, sobre un 90% del valor catastral que se determine para el año de 1995.
+c). - En las poblaciones en que hayan entrado en vigor las revaluaciones en 1992, sobre un 90% del valor catastral que se determine para el año de 1995.
 
-\- En las poblaciones en que hayan entrado en vigor las revaluaciones en 1993, sobre un 95% del valor catastral que se determine para el año de 1995.
+d). - En las poblaciones en que hayan entrado en vigor las revaluaciones en 1993, sobre un 95% del valor catastral que se determine para el año de 1995.
 
 **Artículo CUARTO.**
 
@@ -2818,53 +2818,53 @@ El presente Decreto entrará en vigor a partir del día primero de enero de 1997
 
 En tanto el Estado se mantenga adherido al Sistema Nacional de Coordinación Fiscal en los términos del Convenio de Adhesión continuarán suspendidas las contribuciones estatales siguientes:
 
-IMPUESTOS
+I. IMPUESTOS
 
-\- Impuesto Sobre Ingresos Mercantiles.
+a). - Impuesto Sobre Ingresos Mercantiles.
 
-\- Impuesto Sobre Productos de Capitales.
+b). - Impuesto Sobre Productos de Capitales.
 
-\- Impuesto Sobre Producción de Alcohol.
+c). - Impuesto Sobre Producción de Alcohol.
 
-\- Impuesto Sobre Producción de Azúcar y Mascabado.
+d). - Impuesto Sobre Producción de Azúcar y Mascabado.
 
-\- Impuesto Sobre Producción de Mieles Incristalizables.
+e). - Impuesto Sobre Producción de Mieles Incristalizables.
 
-\- Impuesto Sobre Producción Agrícola.
+f). - Impuesto Sobre Producción Agrícola.
 
-\- Impuesto Sobre Plantas de Beneficio y Establecimientos Metalúrgicos.
+g). - Impuesto Sobre Plantas de Beneficio y Establecimientos Metalúrgicos.
 
-\- Impuesto Sobre Adquisición de Alcohol.
+h). - Impuesto Sobre Adquisición de Alcohol.
 
-\- Impuesto Sobre Enajenación de Alcohol.
+i). - Impuesto Sobre Enajenación de Alcohol.
 
-\- Impuesto Sobre Elaboración y Adquisición de Bebidas Alcohólicas.
+j). - Impuesto Sobre Elaboración y Adquisición de Bebidas Alcohólicas.
 
-\- Impuesto Sobre Almacenes y Expendios de Bebidas Alcohólicas.
+k). - Impuesto Sobre Almacenes y Expendios de Bebidas Alcohólicas.
 
-\- Impuesto Sobre Juegos Permitidos.
+l). - Impuesto Sobre Juegos Permitidos.
 
 ll).- Impuesto Sobre Primera Venta de Gasolina, Grasas Lubricantes y demás derivados del petróleo.
 
-\- Impuesto a la Industria Congeladora de Mariscos.
+m). - Impuesto a la Industria Congeladora de Mariscos.
 
-\- Impuesto a la Industria Harinera.
+n). - Impuesto a la Industria Harinera.
 
-\- Impuesto a la Industria Algodonera.
+ñ). - Impuesto a la Industria Algodonera.
 
-\- Impuesto a la Industria Arrocera.
+o). - Impuesto a la Industria Arrocera.
 
-\- Impuesto Sobre Producción y Sacrificio de Ganado.
+p). - Impuesto Sobre Producción y Sacrificio de Ganado.
 
-\- Impuesto Sobre Primera Venta de Productos Avícolas.
+q). - Impuesto Sobre Primera Venta de Productos Avícolas.
 
-\- Impuesto Pro-Caminos Vecinales.
+r). - Impuesto Pro-Caminos Vecinales.
 
-DERECHOS
+II. DERECHOS
 
-\- Registro de Títulos Profesionales.
+a). - Registro de Títulos Profesionales.
 
-\- Registro de Fierros, Marcas, Tatuajes, Aretes y Señales de los Ganaderos.
+b). - Registro de Fierros, Marcas, Tatuajes, Aretes y Señales de los Ganaderos.
 
 **Artículo TERCERO.**
 
@@ -2878,11 +2878,11 @@ Durante el ejercicio fiscal de 1997, el Impuesto Predial Sobre Fincas Urbanas qu
 
 Durante el año de 1997, el cálculo del Impuesto Predial Sobre Fincas Urbanas se efectuará considerándose el porcentaje de la base gravable sobre la cual en el año de 1996 se aplicó la tarifa contenida en la fracción segunda del Artículo 52 de la presente Ley, de acuerdo a lo siguiente:
 
-\- En las poblaciones en que la base gravable para el cálculo del Impuesto Predial en 1996 fue del 80%, para el presente ejercicio fiscal será de un 90%;
+A). - En las poblaciones en que la base gravable para el cálculo del Impuesto Predial en 1996 fue del 80%, para el presente ejercicio fiscal será de un 90%;
 
-\- En las poblaciones en que la base gravable para el cálculo del Impuesto Predial en 1996 fue del 85%, para el presente ejercicio fiscal será de un 95%; y,
+B). - En las poblaciones en que la base gravable para el cálculo del Impuesto Predial en 1996 fue del 85%, para el presente ejercicio fiscal será de un 95%; y,
 
-\- En las poblaciones en que la base gravable para el cálculo del Impuesto Predial en 1996 fue del 90 y 95%, para el presente ejercicio fiscal será de un 100%.
+C). - En las poblaciones en que la base gravable para el cálculo del Impuesto Predial en 1996 fue del 90 y 95%, para el presente ejercicio fiscal será de un 100%.
 
 P.O. 24 DE DICIEMBRE DE 1997.
 
@@ -2894,27 +2894,27 @@ El presente Decreto entrará en vigor al día siguiente de su publicación en el
 
 En tanto se mantenga en vigor la coordinación fiscal con la Secretaría de Hacienda y Crédito Público en materia de derechos, continúan suspendidas las contribuciones municipales siguientes.
 
-IMPUESTOS.
+I. IMPUESTOS.
 
-\- Por funcionamiento en horas extraordinarias.
+A). - Por funcionamiento en horas extraordinarias.
 
-DERECHOS.
+II. DERECHOS.
 
-\- Tarjeta de control por la prestación de servicios sanitarios para el control de enfermedades transmisibles.
+A). - Tarjeta de control por la prestación de servicios sanitarios para el control de enfermedades transmisibles.
 
-\- Empadronamiento y refrendo anual.
+B). - Empadronamiento y refrendo anual.
 
-\- De registro y licencia para el funcionamiento de aparatos fonoeléctricos y licencia para espectáculos y diversiones públicas y supervisión.
+C). - De registro y licencia para el funcionamiento de aparatos fonoeléctricos y licencia para espectáculos y diversiones públicas y supervisión.
 
-\- Colocación o construcción de monumentos y lápidas en panteones, inhumación, reinhumación y exhumación de cadáveres.
+D). - Colocación o construcción de monumentos y lápidas en panteones, inhumación, reinhumación y exhumación de cadáveres.
 
-\- Expedición de placas y registro para quienes se dedican a la actividad de locatarios de mercados y actividades similares
+E). - Expedición de placas y registro para quienes se dedican a la actividad de locatarios de mercados y actividades similares
 
-\- Expedición de placas y registro para quienes se dedican a la actividad de constructores en general.
+F). - Expedición de placas y registro para quienes se dedican a la actividad de constructores en general.
 
-\- Por registro en el Padrón de Introductores de Ganado y Aves a los rastros del municipio.
+G). - Por registro en el Padrón de Introductores de Ganado y Aves a los rastros del municipio.
 
-\- Registro de vehículos que circulen en la vía pública con exclusión de los de motor.
+H). - Registro de vehículos que circulen en la vía pública con exclusión de los de motor.
 
 **Artículo Tercero.**
 

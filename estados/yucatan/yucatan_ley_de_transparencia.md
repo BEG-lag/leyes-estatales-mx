@@ -37,25 +37,25 @@ Definiciones
 
 Para los efectos de esta ley, además de los conceptos previstos en el artículo 3 de la Ley General de Transparencia y Acceso a la Información Pública, se entenderá por:
 
-Áreas: las instancias que disponen o pueden disponer de la información pública. Para el caso del sector público, se consideran áreas las unidades administrativas previstas en los reglamentos, reglamentos interiores, estatutos orgánicos, manuales de organización o disposiciones normativas equivalentes.
+I. Áreas: las instancias que disponen o pueden disponer de la información pública. Para el caso del sector público, se consideran áreas las unidades administrativas previstas en los reglamentos, reglamentos interiores, estatutos orgánicos, manuales de organización o disposiciones normativas equivalentes.
 
-Autoridad garante local: Transparencia para el Pueblo de Yucatán, órgano desconcentrado de la Secretaría Anticorrupción y Buen Gobierno previsto en la Constitución Política del Estado de Yucatán, que conocerá de los asuntos en materia de transparencia en términos de la fracción IV del artículo 3 de la Ley General de Transparencia y Acceso a la Información Pública.
+II. Autoridad garante local: Transparencia para el Pueblo de Yucatán, órgano desconcentrado de la Secretaría Anticorrupción y Buen Gobierno previsto en la Constitución Política del Estado de Yucatán, que conocerá de los asuntos en materia de transparencia en términos de la fracción IV del artículo 3 de la Ley General de Transparencia y Acceso a la Información Pública.
 
 *NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 194/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LA PORCIÓN NORMATIVA DE LA FRACCIÓN III DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 22 DE ABRIL DE 2026 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
 
-Autoridades garantes estatales: la autoridad garante local; el órgano de control y disciplina del Poder Judicial; los órganos de control interno de los organismos constitucionales autónomos; la Contraloría Interna del Poder Legislativo del Estado; EL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DE YUCATÁN, EN CUANTO A LA INFORMACIÓN PÚBLICA DE LOS PARTIDOS POLÍTICOS; EL CENTRO DE CONCILIACIÓN LABORAL DEL ESTADO DE YUCATÁN Y LOS TRIBUNALES LABORALES DEL PODER JUDICIAL DEL ESTADO, ESTOS DOS ÚLTIMOS EN CUANTO AL ACCESO A LA INFORMACIÓN PÚBLICA DE LOS SINDICATOS.
+III. Autoridades garantes estatales: la autoridad garante local; el órgano de control y disciplina del Poder Judicial; los órganos de control interno de los organismos constitucionales autónomos; la Contraloría Interna del Poder Legislativo del Estado; EL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DE YUCATÁN, EN CUANTO A LA INFORMACIÓN PÚBLICA DE LOS PARTIDOS POLÍTICOS; EL CENTRO DE CONCILIACIÓN LABORAL DEL ESTADO DE YUCATÁN Y LOS TRIBUNALES LABORALES DEL PODER JUDICIAL DEL ESTADO, ESTOS DOS ÚLTIMOS EN CUANTO AL ACCESO A LA INFORMACIÓN PÚBLICA DE LOS SINDICATOS.
 
-Comités de transparencia: los comités de transparencia de los sujetos obligados.
+IV. Comités de transparencia: los comités de transparencia de los sujetos obligados.
 
-Ley general: la Ley General de Transparencia y Acceso a la Información Pública.
+V. Ley general: la Ley General de Transparencia y Acceso a la Información Pública.
 
-Personas servidoras públicas: las citadas en el artículo 97 de la Constitución Política del Estado de Yucatán.
+VI. Personas servidoras públicas: las citadas en el artículo 97 de la Constitución Política del Estado de Yucatán.
 
 *NOTA: EL 13 DE BARIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 194/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LAS PORCIONES NORMATIVAS DE LA FRACCIÓN VII DE ESTE ARTÍCULO INDICADAS CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 22 DE ABRIL DE 2026 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
 
-Sujetos obligados: las dependencias, organismos públicos descentralizados y empresas de participación estatal mayoritaria del Poder Ejecutivo; el Poder Legislativo y la Auditoría Superior del Estado de Yucatán; el Tribunal Superior de Justicia del Estado de Yucatán, el Tribunal de Disciplina Judicial, el Tribunal de los Trabajadores al Servicio del Estado y de los Municipios, los tribunales y juzgados de primera instancia, los Tribunales Laborales, los juzgados de paz y el Órgano de Administración Judicial del Poder Judicial; los ayuntamientos; los organismos constitucionales autónomos; LOS PARTIDOS POLÍTICOS Y AGRUPACIONES POLÍTICAS ESTATALES Y NACIONALES CON REGISTRO EN EL ESTADO; los fideicomisos y fondos públicos; las personas físicas y morales O SINDICATOS que reciban y ejerzan recursos públicos o realicen actos de autoridad en el ámbito estatal y municipal; y la Universidad Autónoma de Yucatán.
+VII. Sujetos obligados: las dependencias, organismos públicos descentralizados y empresas de participación estatal mayoritaria del Poder Ejecutivo; el Poder Legislativo y la Auditoría Superior del Estado de Yucatán; el Tribunal Superior de Justicia del Estado de Yucatán, el Tribunal de Disciplina Judicial, el Tribunal de los Trabajadores al Servicio del Estado y de los Municipios, los tribunales y juzgados de primera instancia, los Tribunales Laborales, los juzgados de paz y el Órgano de Administración Judicial del Poder Judicial; los ayuntamientos; los organismos constitucionales autónomos; LOS PARTIDOS POLÍTICOS Y AGRUPACIONES POLÍTICAS ESTATALES Y NACIONALES CON REGISTRO EN EL ESTADO; los fideicomisos y fondos públicos; las personas físicas y morales O SINDICATOS que reciban y ejerzan recursos públicos o realicen actos de autoridad en el ámbito estatal y municipal; y la Universidad Autónoma de Yucatán.
 
-Unidad de transparencia: el órgano interno del sujeto obligado encargado de la atención al público en materia de acceso a la información pública, y el vínculo entre el sujeto obligado y las personas solicitantes, además tendrá la responsabilidad de recibir y dar trámite a las solicitudes de acceso a la información y realizar las gestiones necesarias a fin de cumplir con las obligaciones de transparencia establecidas en esta ley.
+VIII. Unidad de transparencia: el órgano interno del sujeto obligado encargado de la atención al público en materia de acceso a la información pública, y el vínculo entre el sujeto obligado y las personas solicitantes, además tendrá la responsabilidad de recibir y dar trámite a las solicitudes de acceso a la información y realizar las gestiones necesarias a fin de cumplir con las obligaciones de transparencia establecidas en esta ley.
 
 ###### Artículo 3.
 
@@ -163,13 +163,13 @@ Negativa o inexistencia de la información
 
 Los sujetos obligados únicamente podrán negar la información solicitada, previa demostración o motivación de que esta encuadra en alguna de las siguientes causales:
 
-Se trate de información clasificada como confidencial o reservada.
+I. Se trate de información clasificada como confidencial o reservada.
 
-No corresponde a alguna de sus facultades, competencias o funciones.
+II. No corresponde a alguna de sus facultades, competencias o funciones.
 
-No existe la obligación jurídica de documentarla.
+III. No existe la obligación jurídica de documentarla.
 
-Se refiere a alguna de sus facultades, competencias o funciones; cuando estas no hayan sido ejercidas. En este caso, la respuesta deberá motivarse, además, en función de las causas que originaron la falta de ejercicio de las facultades, competencias o funciones de su cargo.
+IV. Se refiere a alguna de sus facultades, competencias o funciones; cuando estas no hayan sido ejercidas. En este caso, la respuesta deberá motivarse, además, en función de las causas que originaron la falta de ejercicio de las facultades, competencias o funciones de su cargo.
 
 ###### Artículo 18.
 
@@ -177,9 +177,9 @@ Procedimientos en materia de acceso a la información
 
 Los procedimientos en materia del derecho de acceso, entrega y publicación de la información deberán:
 
-Sustanciarse de manera sencilla, clara y expedita, conforme a las disposiciones establecidas en la ley general y esta ley.
+I. Sustanciarse de manera sencilla, clara y expedita, conforme a las disposiciones establecidas en la ley general y esta ley.
 
-Propiciar las condiciones necesarias para garantizar que sea accesible a cualquier persona, de conformidad con el artículo 1º de la Constitución Política de los Estados Unidos Mexicanos.
+II. Propiciar las condiciones necesarias para garantizar que sea accesible a cualquier persona, de conformidad con el artículo 1º de la Constitución Política de los Estados Unidos Mexicanos.
 
 #### Capítulo II · Subsistema de Transparencia del Estado de Yucatán
 
@@ -201,13 +201,13 @@ Integración del comité del subsistema
 
 El Comité del Subsistema de Transparencia del Estado de Yucatán se integrará con una persona representante de los órganos encargados de la contraloría u homólogos en el estado de los siguientes:
 
-El Poder Ejecutivo, quien lo presidirá.
+I. El Poder Ejecutivo, quien lo presidirá.
 
-El Poder Legislativo.
+II. El Poder Legislativo.
 
-El Poder Judicial.
+III. El Poder Judicial.
 
-Cada uno de los organismos constitucionales autónomos en el Estado.
+IV. Cada uno de los organismos constitucionales autónomos en el Estado.
 
 El Comité del Subsistema de Transparencia del Estado de Yucatán también tendrá como integrantes a los representantes de los municipios cabecera de acuerdo a las comisiones regionales a que alude el artículo 25 del Reglamento de la Ley de Planeación para el Desarrollo del Estado de Yucatán.
 
@@ -247,21 +247,21 @@ Su organización, funcionamiento, competencia, estructura y atribuciones de sus 
 
 Sin perjuicio de lo anterior, su órgano de gobierno se integrará por:
 
-La persona titular del Poder Ejecutivo del Estado, que tendrá el carácter de presidenta o presidente o, por la persona que para tal efecto designe;
+I. La persona titular del Poder Ejecutivo del Estado, que tendrá el carácter de presidenta o presidente o, por la persona que para tal efecto designe;
 
-La persona titular de la Secretaría General de Gobierno;
+II. La persona titular de la Secretaría General de Gobierno;
 
-La persona titular de la Secretaría Anticorrupción y Buen Gobierno;
+III. La persona titular de la Secretaría Anticorrupción y Buen Gobierno;
 
-La persona titular de la Secretaría de Administración y Finanzas;
+IV. La persona titular de la Secretaría de Administración y Finanzas;
 
-La persona titular de la Consejería Jurídica;
+V. La persona titular de la Consejería Jurídica;
 
-La persona titular de la Secretaría Ejecutiva del Sistema Estatal Anticorrupción;
+VI. La persona titular de la Secretaría Ejecutiva del Sistema Estatal Anticorrupción;
 
-La persona titular de la Auditoría Superior del Estado y;
+VII. La persona titular de la Auditoría Superior del Estado y;
 
-Una o un diputado del Congreso del Estado designado por la mayoría del Pleno de la Legislatura.
+VIII. Una o un diputado del Congreso del Estado designado por la mayoría del Pleno de la Legislatura.
 
 Las y los integrantes del órgano de gobierno deberán contar con un suplente para el caso de sus ausencias, a excepción de la persona titular del Poder Ejecutivo en términos de la fracción I de este artículo.
 
@@ -301,23 +301,23 @@ La persona titular del organismo desconcentrado será nombrada y removida por la
 
 Para ser nombrado deberá reunir los siguientes requisitos:
 
-Ser ciudadano mexicano en pleno ejercicio de sus derechos y tener la calidad de ciudadano yucateco;
+I. Ser ciudadano mexicano en pleno ejercicio de sus derechos y tener la calidad de ciudadano yucateco;
 
-Tener cuando menos treinta años cumplidos el día de su designación;
+II. Tener cuando menos treinta años cumplidos el día de su designación;
 
-Contar con estudios profesionales, preferentemente de maestría o posgrado, afines a la transparencia, acceso a la información pública o protección de datos personales y acreditar experiencia de al menos 1 año en alguna de dichas áreas.
+III. Contar con estudios profesionales, preferentemente de maestría o posgrado, afines a la transparencia, acceso a la información pública o protección de datos personales y acreditar experiencia de al menos 1 año en alguna de dichas áreas.
 
-No encontrarse compurgando sentencia firme por la comisión de uno o más delitos dolosos que ameriten pena privativa de la libertad.
+IV. No encontrarse compurgando sentencia firme por la comisión de uno o más delitos dolosos que ameriten pena privativa de la libertad.
 
-No encontrarse inhabilitado, en el ámbito estatal o federal, para desempeñar un empleo, cargo o comisión, en el servicio público.
+V. No encontrarse inhabilitado, en el ámbito estatal o federal, para desempeñar un empleo, cargo o comisión, en el servicio público.
 
-Gozar de buena reputación;
+VI. Gozar de buena reputación;
 
-No tener antecedentes penales por violencia familiar, delitos contra la intimidad personal, contra la imagen personal, violencia laboral contra las mujeres, violencia obstétrica, violencia por parentesco, violencia institucional, hostigamiento sexual, acoso sexual, abuso sexual, estupro, violación o feminicidio, y
+VII. No tener antecedentes penales por violencia familiar, delitos contra la intimidad personal, contra la imagen personal, violencia laboral contra las mujeres, violencia obstétrica, violencia por parentesco, violencia institucional, hostigamiento sexual, acoso sexual, abuso sexual, estupro, violación o feminicidio, y
 
-No ser deudor alimentario moroso.
+VIII. No ser deudor alimentario moroso.
 
-No desempeñar, durante el periodo de su encargo ningún otro empleo remunerado dentro de la Federación, Estados, Municipios, organismos descentralizados o empresas de participación estatal, excepto los cargos o empleos de carácter docente o los honoríficos.
+IX. No desempeñar, durante el periodo de su encargo ningún otro empleo remunerado dentro de la Federación, Estados, Municipios, organismos descentralizados o empresas de participación estatal, excepto los cargos o empleos de carácter docente o los honoríficos.
 
 #### Capítulo VI · Comités de transparencia
 
@@ -361,9 +361,9 @@ Atribuciones
 
 Las unidades de transparencia, tendrán, además de las atribuciones establecidas en el artículo 41 de la ley general, las siguientes:
 
-Elaborar el manual de procedimientos para asegurar la adecuada atención a las solicitudes de acceso a la información pública.
+I. Elaborar el manual de procedimientos para asegurar la adecuada atención a las solicitudes de acceso a la información pública.
 
-Informar semestralmente a la persona titular del sujeto obligado o en cualquier momento a requerimiento de este, sobre las solicitudes de acceso a la información pública recibidas.
+II. Informar semestralmente a la persona titular del sujeto obligado o en cualquier momento a requerimiento de este, sobre las solicitudes de acceso a la información pública recibidas.
 
 ###### Artículo 38.
 
@@ -407,23 +407,23 @@ Atribuciones de las autoridades garantes estatales en materia de cultura de la t
 
 Las autoridades garantes estatales, en el ámbito de sus respectivas competencias o a través de los mecanismos de coordinación que al efecto establezcan, podrán:
 
-Proponer, a las autoridades educativas competentes que incluyan contenidos sobre la importancia social del derecho de acceso a la información en los planes y programas de estudio de preescolar, primaria, secundaria, normal y para la formación de maestros de educación básica en sus respectivas jurisdicciones.
+I. Proponer, a las autoridades educativas competentes que incluyan contenidos sobre la importancia social del derecho de acceso a la información en los planes y programas de estudio de preescolar, primaria, secundaria, normal y para la formación de maestros de educación básica en sus respectivas jurisdicciones.
 
-Promover, entre las instituciones públicas y privadas de educación media superior y superior, la inclusión, dentro de sus programas de estudio, actividades académicas curriculares y extracurriculares, de temas que ponderen la importancia social del derecho de acceso a la información y rendición de cuentas.
+II. Promover, entre las instituciones públicas y privadas de educación media superior y superior, la inclusión, dentro de sus programas de estudio, actividades académicas curriculares y extracurriculares, de temas que ponderen la importancia social del derecho de acceso a la información y rendición de cuentas.
 
-Promover, que en las bibliotecas y entidades especializadas en materia de archivos se prevea la instalación de módulos de información pública, que faciliten el ejercicio del derecho de acceso a la información y la consulta de la información derivada de las obligaciones de transparencia a que se refiere esta ley.
+III. Promover, que en las bibliotecas y entidades especializadas en materia de archivos se prevea la instalación de módulos de información pública, que faciliten el ejercicio del derecho de acceso a la información y la consulta de la información derivada de las obligaciones de transparencia a que se refiere esta ley.
 
-Proponer, entre las instituciones públicas y privadas de educación superior, la creación de centros de investigación, difusión y docencia sobre transparencia, derecho de acceso a la información y rendición de cuentas.
+IV. Proponer, entre las instituciones públicas y privadas de educación superior, la creación de centros de investigación, difusión y docencia sobre transparencia, derecho de acceso a la información y rendición de cuentas.
 
-Establecer, entre las instituciones públicas de educación, acuerdos para la elaboración y publicación de materiales que fomenten la cultura del derecho de acceso a la información y rendición de cuentas.
+V. Establecer, entre las instituciones públicas de educación, acuerdos para la elaboración y publicación de materiales que fomenten la cultura del derecho de acceso a la información y rendición de cuentas.
 
-Promover en coordinación con autoridades federales, estatales y municipales, la participación ciudadana y de organizaciones sociales en talleres, seminarios y actividades que tengan por objeto la difusión de los temas de transparencia y derecho de acceso a la información.
+VI. Promover en coordinación con autoridades federales, estatales y municipales, la participación ciudadana y de organizaciones sociales en talleres, seminarios y actividades que tengan por objeto la difusión de los temas de transparencia y derecho de acceso a la información.
 
-Desarrollar, programas de formación de personas usuarias de este derecho para incrementar su ejercicio y aprovechamiento, privilegiando a integrantes de grupos de atención prioritaria.
+VII. Desarrollar, programas de formación de personas usuarias de este derecho para incrementar su ejercicio y aprovechamiento, privilegiando a integrantes de grupos de atención prioritaria.
 
-Impulsar, estrategias que pongan al alcance de los diversos sectores de la sociedad los medios para el ejercicio del derecho de acceso a la información, acordes a su contexto sociocultural.
+VIII. Impulsar, estrategias que pongan al alcance de los diversos sectores de la sociedad los medios para el ejercicio del derecho de acceso a la información, acordes a su contexto sociocultural.
 
-Desarrollar, con el concurso de centros comunitarios digitales y bibliotecas públicas, universitarias, gubernamentales y especializadas, programas para la asesoría y orientación de sus personas usuarias en el ejercicio y aprovechamiento del derecho de acceso a la información.
+IX. Desarrollar, con el concurso de centros comunitarios digitales y bibliotecas públicas, universitarias, gubernamentales y especializadas, programas para la asesoría y orientación de sus personas usuarias en el ejercicio y aprovechamiento del derecho de acceso a la información.
 
 ###### Artículo 43.
 
@@ -431,13 +431,13 @@ Mejores prácticas
 
 Para el cumplimiento de las obligaciones previstas en esta ley, los sujetos obligados podrán desarrollar o adoptar, en lo individual o en acuerdo con otros sujetos obligados, esquemas de mejores prácticas que tengan por objeto:
 
-Elevar el nivel del cumplimiento de las disposiciones previstas en esta ley.
+I. Elevar el nivel del cumplimiento de las disposiciones previstas en esta ley.
 
-Armonizar el acceso a la información por sectores.
+II. Armonizar el acceso a la información por sectores.
 
-Facilitar el ejercicio del derecho de acceso a la información de las personas.
+III. Facilitar el ejercicio del derecho de acceso a la información de las personas.
 
-Procurar la accesibilidad de la información.
+IV. Procurar la accesibilidad de la información.
 
 #### Capítulo II · Transparencia con sentido social
 
@@ -477,11 +477,11 @@ Obligaciones en materia de apertura institucional
 
 Los sujetos obligados en el ámbito estatal, en materia de apertura institucional, deben:
 
-Garantizar el ejercicio y cumplimiento de los principios de transparencia con sentido social, la participación ciudadana, la rendición de cuentas, la innovación y el aprovechamiento de la tecnología que privilegie su diseño centrado en la persona usuaria.
+I. Garantizar el ejercicio y cumplimiento de los principios de transparencia con sentido social, la participación ciudadana, la rendición de cuentas, la innovación y el aprovechamiento de la tecnología que privilegie su diseño centrado en la persona usuaria.
 
-Implementar tecnología y datos abiertos incluyendo, en la digitalización de información relativa a servicios públicos, trámites y demás componentes del actuar gubernamental, la publicidad de datos de interés para la población, principalmente de manera automática y sin incremento de la carga administrativa, de conformidad con su disponibilidad presupuestaria.
+II. Implementar tecnología y datos abiertos incluyendo, en la digitalización de información relativa a servicios públicos, trámites y demás componentes del actuar gubernamental, la publicidad de datos de interés para la población, principalmente de manera automática y sin incremento de la carga administrativa, de conformidad con su disponibilidad presupuestaria.
 
-Procurar mecanismos que fortalezcan la participación y la colaboración de las personas particulares en asuntos económicos, sociales, culturales y políticos del estado.
+III. Procurar mecanismos que fortalezcan la participación y la colaboración de las personas particulares en asuntos económicos, sociales, culturales y políticos del estado.
 
 ### Título cuarto · Obligaciones en Materia de Transparencia
 
@@ -493,9 +493,9 @@ Obligaciones de transparencia de los sujetos obligados
 
 Los sujetos obligados de acuerdo con sus facultades, atribuciones, funciones u objeto social, según corresponda, respecto a los temas, documentos y políticas e información señalados en este título, deberán:
 
-Cumplir con las obligaciones de transparencia.
+I. Cumplir con las obligaciones de transparencia.
 
-Poner a disposición del público y mantener actualizada la información, en los respectivos medios electrónicos.
+II. Poner a disposición del público y mantener actualizada la información, en los respectivos medios electrónicos.
 
 Cuando se trate de información particular que encuadre en los supuestos de clasificación señalados en los artículos 110 y 113 de la ley general, no será objeto de la publicación a que se refiere este mismo artículo, a excepción de que pueda ser elaborada una versión pública. En todo caso se aplicará la prueba de daño a que se refiere el artículo 107 de la ley general.
 
@@ -583,11 +583,11 @@ Procedimiento
 
 Para determinar la información que deberán hacer pública las personas físicas o morales que reciben y ejercen recursos públicos o realizan actos de autoridad, las autoridades garantes estatales deberán:
 
-Solicitar a las personas físicas o morales que, atendiendo a los lineamientos emitidos por el sistema nacional, remitan el listado de información que consideren de interés público.
+I. Solicitar a las personas físicas o morales que, atendiendo a los lineamientos emitidos por el sistema nacional, remitan el listado de información que consideren de interés público.
 
-Revisar el listado que remitió la persona física o moral en la medida en que reciban y ejerzan recursos o realicen actos de autoridad que la normativa aplicable le otorgue.
+II. Revisar el listado que remitió la persona física o moral en la medida en que reciban y ejerzan recursos o realicen actos de autoridad que la normativa aplicable le otorgue.
 
-Determinar las obligaciones de transparencia que deben cumplir y los plazos para ello.
+III. Determinar las obligaciones de transparencia que deben cumplir y los plazos para ello.
 
 ###### Artículo 60.
 
@@ -703,9 +703,9 @@ Medidas de apremio
 
 Las autoridades garantes estatales, en sus respectivos ámbitos de competencia, podrán imponer a las personas servidoras públicas, A LAS O LOS MIEMBROS DE LOS SINDICATOS O PARTIDOS POLÍTICOS o a las personas físicas o morales, para asegurar el cumplimiento de sus determinaciones, las siguientes medidas de apremio:
 
-Amonestación pública.
+I. Amonestación pública.
 
-Multa de ciento cincuenta hasta mil quinientas veces la Unidad de Medida y Actualización vigente al momento en que se cometa el incumplimiento.
+II. Multa de ciento cincuenta hasta mil quinientas veces la Unidad de Medida y Actualización vigente al momento en que se cometa el incumplimiento.
 
 La medida de apremio establecida en la fracción II de este artículo y la prevista en el artículo 75 de esta ley no podrán ser cubiertas con recursos públicos.
 
@@ -715,11 +715,11 @@ Criterios de calificación de medidas de apremio
 
 Las medidas de apremio se impondrán por las autoridades garantes estatales, de acuerdo con los siguientes criterios de calificación:
 
-La gravedad de la falta del sujeto obligado, determinada por elementos tales como el daño causado, los indicios de intencionalidad, la duración del incumplimiento de las determinaciones de las autoridades garantes y la afectación al ejercicio de sus atribuciones.
+I. La gravedad de la falta del sujeto obligado, determinada por elementos tales como el daño causado, los indicios de intencionalidad, la duración del incumplimiento de las determinaciones de las autoridades garantes y la afectación al ejercicio de sus atribuciones.
 
-La condición económica de la persona infractora.
+II. La condición económica de la persona infractora.
 
-La reincidencia.
+III. La reincidencia.
 
 ###### Artículo 74.
 
@@ -773,35 +773,35 @@ Sanciones
 
 Constituyen causas de sanción, por incumplimiento de las obligaciones establecidas en la ley, las siguientes conductas:
 
-La falta de respuesta a las solicitudes de información en los plazos señalados en la normativa aplicable.
+I. La falta de respuesta a las solicitudes de información en los plazos señalados en la normativa aplicable.
 
-Actuar con negligencia, dolo o mala fe durante la sustanciación de las solicitudes de información o bien, al no difundir la información relativa a las obligaciones de transparencia previstas en la ley.
+II. Actuar con negligencia, dolo o mala fe durante la sustanciación de las solicitudes de información o bien, al no difundir la información relativa a las obligaciones de transparencia previstas en la ley.
 
-Incumplir los plazos de atención previstos en la ley.
+III. Incumplir los plazos de atención previstos en la ley.
 
-Usar, sustraer, divulgar, ocultar, alterar, mutilar, destruir o inutilizar, total o parcialmente, sin causa legítima, conforme a las facultades correspondientes, la información que se encuentre bajo la custodia de los sujetos obligados y de sus personas servidoras públicas o a la cual tengan acceso o conocimiento con motivo de su empleo, cargo o comisión.
+IV. Usar, sustraer, divulgar, ocultar, alterar, mutilar, destruir o inutilizar, total o parcialmente, sin causa legítima, conforme a las facultades correspondientes, la información que se encuentre bajo la custodia de los sujetos obligados y de sus personas servidoras públicas o a la cual tengan acceso o conocimiento con motivo de su empleo, cargo o comisión.
 
-Entregar información incomprensible, incompleta, en un formato no accesible, una modalidad de envío o de entrega diferente a la solicitada previamente por la persona usuaria en su solicitud de acceso a la información, al responder sin la debida motivación y fundamentación establecidas en la ley.
+V. Entregar información incomprensible, incompleta, en un formato no accesible, una modalidad de envío o de entrega diferente a la solicitada previamente por la persona usuaria en su solicitud de acceso a la información, al responder sin la debida motivación y fundamentación establecidas en la ley.
 
-No actualizar la información correspondiente a las obligaciones de transparencia en los plazos previstos.
+VI. No actualizar la información correspondiente a las obligaciones de transparencia en los plazos previstos.
 
-Declarar con dolo o negligencia la inexistencia de información cuando el sujeto obligado deba generarla, derivado del ejercicio de sus facultades, competencias o funciones.
+VII. Declarar con dolo o negligencia la inexistencia de información cuando el sujeto obligado deba generarla, derivado del ejercicio de sus facultades, competencias o funciones.
 
-Declarar la inexistencia de la información cuando exista total o parcialmente en sus archivos.
+VIII. Declarar la inexistencia de la información cuando exista total o parcialmente en sus archivos.
 
-No documentar con dolo o negligencia, el ejercicio de sus facultades, competencias, funciones o actos de autoridad, de conformidad con la normativa aplicable.
+IX. No documentar con dolo o negligencia, el ejercicio de sus facultades, competencias, funciones o actos de autoridad, de conformidad con la normativa aplicable.
 
-Realizar actos para intimidar a las personas solicitantes de información o inhibir el ejercicio del derecho.
+X. Realizar actos para intimidar a las personas solicitantes de información o inhibir el ejercicio del derecho.
 
-Denegar intencionalmente información que no se encuentre clasificada como reservada o confidencial.
+XI. Denegar intencionalmente información que no se encuentre clasificada como reservada o confidencial.
 
-Clasificar como reservada, con dolo o negligencia, la información sin que se cumplan las características señaladas en la ley. La sanción procederá cuando exista una resolución previa de las autoridades garantes estatales, que haya quedado firme.
+XII. Clasificar como reservada, con dolo o negligencia, la información sin que se cumplan las características señaladas en la ley. La sanción procederá cuando exista una resolución previa de las autoridades garantes estatales, que haya quedado firme.
 
-No desclasificar la información como reservada cuando los motivos que le dieron origen ya no existan o haya fenecido el plazo, cuando las autoridades garantes estatales determinen que existe una causa de interés público que persiste o no se solicite la prórroga al comité de transparencia.
+XIII. No desclasificar la información como reservada cuando los motivos que le dieron origen ya no existan o haya fenecido el plazo, cuando las autoridades garantes estatales determinen que existe una causa de interés público que persiste o no se solicite la prórroga al comité de transparencia.
 
-No atender los requerimientos establecidos en la ley, emitidos por las autoridades garantes estatales.
+XIV. No atender los requerimientos establecidos en la ley, emitidos por las autoridades garantes estatales.
 
-No acatar las resoluciones emitidas por las autoridades garantes estatales, en ejercicio de sus funciones.
+XV. No acatar las resoluciones emitidas por las autoridades garantes estatales, en ejercicio de sus funciones.
 
 ###### Artículo 81.
 
@@ -809,13 +809,13 @@ Criterios de calificación de sanciones
 
 Para determinar el monto de las multas y calificar las sanciones establecidas en el presente capítulo, las autoridades garantes estatales, deberán considerar:
 
-La gravedad de la falta del sujeto obligado, determinada por elementos tales como el daño causado, los indicios de intencionalidad, la duración del incumplimiento de las determinaciones de las autoridades garantes estatales, y la afectación al ejercicio de sus atribuciones.
+I. La gravedad de la falta del sujeto obligado, determinada por elementos tales como el daño causado, los indicios de intencionalidad, la duración del incumplimiento de las determinaciones de las autoridades garantes estatales, y la afectación al ejercicio de sus atribuciones.
 
-La condición económica de la persona infractora.
+II. La condición económica de la persona infractora.
 
-La reincidencia.
+III. La reincidencia.
 
-En su caso, el cumplimiento espontáneo de las obligaciones que dieron origen al procedimiento sancionatorio, el cual podrá considerarse como atenuante de la sanción a imponerse.
+IV. En su caso, el cumplimiento espontáneo de las obligaciones que dieron origen al procedimiento sancionatorio, el cual podrá considerarse como atenuante de la sanción a imponerse.
 
 ###### Artículo 82.
 
@@ -911,13 +911,13 @@ Contenido de la resolución
 
 La resolución que emita la autoridad garante estatal deberá estar fundada y motivada, y contener, como mínimo, los siguientes elementos:
 
-La fecha en que se tuvo conocimiento de los hechos.
+I. La fecha en que se tuvo conocimiento de los hechos.
 
-El análisis y argumentos de la totalidad de los hechos.
+II. El análisis y argumentos de la totalidad de los hechos.
 
-La determinación sobre la existencia o no de elementos constitutivos de responsabilidad.
+III. La determinación sobre la existencia o no de elementos constitutivos de responsabilidad.
 
-La sanción impuesta y el mecanismo para su ejecución.
+IV. La sanción impuesta y el mecanismo para su ejecución.
 
 ###### Artículo 93.
 
@@ -925,13 +925,13 @@ Sanciones
 
 Las infracciones a lo previsto en esta ley por parte de sujetos obligados que no cuenten con la calidad de persona servidora pública, serán sancionadas con:
 
-Apercibimiento, por única ocasión, para que el sujeto obligado cumpla su obligación de manera inmediata, en los términos previstos en esta ley, tratándose de los supuestos previstos en las fracciones I, III, V, VI y X del artículo 80 de esta ley.
+I. Apercibimiento, por única ocasión, para que el sujeto obligado cumpla su obligación de manera inmediata, en los términos previstos en esta ley, tratándose de los supuestos previstos en las fracciones I, III, V, VI y X del artículo 80 de esta ley.
 
 Si una vez hecho el apercibimiento no se cumple de manera inmediata con la obligación en los términos previstos en esta ley, tratándose de los supuestos mencionados en esta fracción, se aplicará multa de ciento cincuenta a doscientos cincuenta veces el valor diario de la Unidad de Medida y Actualización.
 
-Multa de doscientos cincuenta a ochocientas veces el valor diario de la Unidad de Medida y Actualización, en los casos previstos en las fracciones II y IV del artículo 80 de esta ley.
+II. Multa de doscientos cincuenta a ochocientas veces el valor diario de la Unidad de Medida y Actualización, en los casos previstos en las fracciones II y IV del artículo 80 de esta ley.
 
-Multa de ochocientos a mil quinientas veces el valor diario de la Unidad de Medida y Actualización, en los casos previstos en las fracciones VII, VIII, IX, XI, XII, XIII, XIV y XV del artículo 80 de esta ley.
+III. Multa de ochocientos a mil quinientas veces el valor diario de la Unidad de Medida y Actualización, en los casos previstos en las fracciones VII, VIII, IX, XI, XII, XIII, XIV y XV del artículo 80 de esta ley.
 
 Se aplicará multa adicional de hasta cincuenta veces el valor diario de la Unidad de Medida y Actualización, por día, a quien persista en las infracciones citadas en las fracciones anteriores.
 

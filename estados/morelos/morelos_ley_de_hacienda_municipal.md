@@ -534,15 +534,15 @@ Cuando el Avalúo Catastral resulte inferior al Avalúo Bancario o al precio de 
 
 TARIFA
 
-Predios Urbanos
+I. Predios Urbanos
 
-\- Hasta 70,000 2/millar
+a). - Hasta 70,000 2/millar
 
-\- Sobre el excedente a 70,000 3/millar
+b). - Sobre el excedente a 70,000 3/millar
 
-Predios Rústicos 2/millar
+II. Predios Rústicos 2/millar
 
-Cuando se trate de predios ejidales y comunales, se estará a lo dispuesto por los artículos del 106 al 108 inclusive, de la Ley Federal de la Reforma Agraria.
+III. Cuando se trate de predios ejidales y comunales, se estará a lo dispuesto por los artículos del 106 al 108 inclusive, de la Ley Federal de la Reforma Agraria.
 
 ###### Artículo 93 TER-6.
 
@@ -586,11 +586,11 @@ Los recibos de pago por concepto del impuesto predial, no prejuzgan la propiedad
 
 Para que la autoridad hacendaria Municipal pueda expedir certificados de no adeudo del impuesto predial se requiere:
 
-Que el predio esté al corriente en el pago del impuesto;
+a) Que el predio esté al corriente en el pago del impuesto;
 
-Que el valor catastral no tenga una antigüedad de más de dos años, y
+b) Que el valor catastral no tenga una antigüedad de más de dos años, y
 
-Que no exista inconformidad alguna pendiente de resolver en relación con avalúos y, en general, con las bases del impuesto predial.
+c) Que no exista inconformidad alguna pendiente de resolver en relación con avalúos y, en general, con las bases del impuesto predial.
 
 ###### Artículo 93 TER-10.
 
@@ -684,47 +684,47 @@ Son sujetos obligados al pago del Impuesto Sobre Adquisición de Bienes Inmueble
 
 Para los efectos de esta Sección, se entiende por adquisición la que se derive de:
 
-Todos los actos por los que se trasmita la propiedad, incluyendo la donación, la que ocurra por causa de muerte, la aportación a toda clase de asociaciones o sociedades, las que se realicen al constituir la copropiedad o la sociedad conyugal;
+I. Todos los actos por los que se trasmita la propiedad, incluyendo la donación, la que ocurra por causa de muerte, la aportación a toda clase de asociaciones o sociedades, las que se realicen al constituir la copropiedad o la sociedad conyugal;
 
-La compraventa en la que el comprador se reserve la nuda propiedad, aun cuando la trasferencia de ésta opere con posterioridad;
+II. La compraventa en la que el comprador se reserve la nuda propiedad, aun cuando la trasferencia de ésta opere con posterioridad;
 
-La promesa de adquirir, cuando el futuro comprador entre en posesión de los bienes o el futuro vendedor reciba el precio de la venta o parte de él, antes de que celebre el contrato prometido o cuando se pacte alguna de estas circunstancias;
+III. La promesa de adquirir, cuando el futuro comprador entre en posesión de los bienes o el futuro vendedor reciba el precio de la venta o parte de él, antes de que celebre el contrato prometido o cuando se pacte alguna de estas circunstancias;
 
-La cesión de derechos del comprador o del futuro comprador en los casos de las fracciones II y III que anteceden, respectivamente;
+IV. La cesión de derechos del comprador o del futuro comprador en los casos de las fracciones II y III que anteceden, respectivamente;
 
-Fusión de sociedades;
+V. Fusión de sociedades;
 
-La dación en pago y la liquidación, reducción de capital, pago en especie, remates, utilidades o dividendos de asociaciones o sociedades civiles o mercantiles;
+VI. La dación en pago y la liquidación, reducción de capital, pago en especie, remates, utilidades o dividendos de asociaciones o sociedades civiles o mercantiles;
 
-Transmitir la nuda propiedad;
+VII. Transmitir la nuda propiedad;
 
-La que se derive de toda resolución judicial o administrativa de adjudicación de inmuebles;
+VIII. La que se derive de toda resolución judicial o administrativa de adjudicación de inmuebles;
 
-La cesión de derechos del heredero, legatario o copropietario, así como la renuncia de la herencia o legado efectuada después de la declaratoria de herederos o legatarios;
+IX. La cesión de derechos del heredero, legatario o copropietario, así como la renuncia de la herencia o legado efectuada después de la declaratoria de herederos o legatarios;
 
 *REFORMADA, P.O. 10 DE FEBRERO DE 2016*
 
-Las que se realizan a través del Fideicomiso, en los siguientes casos:
+X. Las que se realizan a través del Fideicomiso, en los siguientes casos:
 
-\- En el acto en el que el fideicomitente designa o se obliga a designar fideicomisario diverso de él y siempre que no tenga derecho a readquirir del fiduciario los bienes.
+a). - En el acto en el que el fideicomitente designa o se obliga a designar fideicomisario diverso de él y siempre que no tenga derecho a readquirir del fiduciario los bienes.
 
-\- En el acto en el que el fideicomitente pierde el derecho a readquirir los bienes del fiduciario, si se hubiera reservado tal derecho.
+b). - En el acto en el que el fideicomitente pierde el derecho a readquirir los bienes del fiduciario, si se hubiera reservado tal derecho.
 
 Cuando el fideicomitente reciba certificados de participación por los bienes que afecte en fideicomiso, se considerarán enajenados esos bienes al momento en que el fideicomitente reciba los certificados, salvo que se trate de acciones.
 
 La cesión de los derechos que se tengan sobre los bienes afectos al fideicomiso, en cualquiera de los siguientes momentos:
 
-\- En el acto en que el fideicomisario designado ceda sus derechos o dé instrucciones al fiduciario para que transmita la propiedad de los bienes a un tercero. En estos casos se considerará que el fideicomisario adquiere los bienes en el acto de su designación y que los enajena en el momento de ceder sus derechos o de dar dichas instrucciones.
+a). - En el acto en que el fideicomisario designado ceda sus derechos o dé instrucciones al fiduciario para que transmita la propiedad de los bienes a un tercero. En estos casos se considerará que el fideicomisario adquiere los bienes en el acto de su designación y que los enajena en el momento de ceder sus derechos o de dar dichas instrucciones.
 
-\- En el acto en que el fideicomitente ceda sus derechos aún si entre éstos se incluye el de que los bienes se transmitan a su favor.
+b). - En el acto en que el fideicomitente ceda sus derechos aún si entre éstos se incluye el de que los bienes se transmitan a su favor.
 
 Cuando se emitan certificados de participación por los bienes afectos al fideicomiso y se coloquen entre el gran público inversionista, no se considerarán enajenados dichos bienes al enajenarse esos certificados, salvo que estos les den a sus tenedores derechos de aprovechamiento directo de esos bienes, o se trate de acciones. La enajenación de los certificados de participación se considerará como una enajenación de títulos de crédito que no representan la propiedad de bienes y tendrán las consecuencias fiscales que establecen las Leyes fiscales para la enajenación de tales títulos.
 
-Toda adquisición por arrendamiento financiero;
+XI. Toda adquisición por arrendamiento financiero;
 
-La extinción de la copropiedad y la disolución de la sociedad conyugal por la parte que se adquiere en demasía del por ciento que le correspondía al copropietario o cónyuge; y
+XII. La extinción de la copropiedad y la disolución de la sociedad conyugal por la parte que se adquiere en demasía del por ciento que le correspondía al copropietario o cónyuge; y
 
-La celebración del contrato de permuta, en cuyo caso se considerará que se efectúan dos Adquisiciónes.
+XIII. La celebración del contrato de permuta, en cuyo caso se considerará que se efectúan dos Adquisiciónes.
 
 ###### Artículo 94 TER-2.
 
@@ -744,9 +744,9 @@ Las Tesorerías Municipales, establecerán las reglas de carácter general para 
 
 Los Municipios, por conducto de las autoridades fiscales, se reservan el derecho de revisar los avalúos que se emitan por la celebración de los actos que grava esta Ley. En consecuencia las autoridades fiscales quedan facultadas para practicar u ordenar se practique avalúo sobre el o los inmuebles materia de los actos debiendo referirlo a la fecha de celebración; este nuevo avalúo deberá ser tomado en cuenta por la autoridad fiscal y prevalecerá sobre los avalúos anteriores y aun sobre el precio pactado en los siguientes casos:
 
-\- Cuando el valor resultante de dicho acto de fiscalización exceda en más de un diez por ciento de aquel o aquellos que hayan servido originalmente para determinar la base gravable de este impuesto, la autoridad fiscal con base en el nuevo avalúo procederá a determinar las diferencias del impuesto que resulten.
+A). - Cuando el valor resultante de dicho acto de fiscalización exceda en más de un diez por ciento de aquel o aquellos que hayan servido originalmente para determinar la base gravable de este impuesto, la autoridad fiscal con base en el nuevo avalúo procederá a determinar las diferencias del impuesto que resulten.
 
-\- Cuando por el avalúo practicado, ordenado o tomado en consideración por las Autoridades Fiscales, resulten diferencias de impuesto, los fedatarios no serán responsables solidarios por las mismas, siempre y cuando el avalúo original no hubiere sido tramitado por dichos fedatarios.
+B). - Cuando por el avalúo practicado, ordenado o tomado en consideración por las Autoridades Fiscales, resulten diferencias de impuesto, los fedatarios no serán responsables solidarios por las mismas, siempre y cuando el avalúo original no hubiere sido tramitado por dichos fedatarios.
 
 ###### Artículo 94 TER-4.
 
@@ -754,17 +754,17 @@ Los Municipios, por conducto de las autoridades fiscales, se reservan el derecho
 
 El pago de este impuesto se deberá hacer mediante declaración, en las formas que para el efecto apruebe la Tesorería Municipal de la demarcación correspondiente, las cuales se presentarán dentro de los quince días hábiles siguientes a aquél en que se realice cualquiera de los supuestos que a continuación se señalan:
 
-Cuando se adquiera la nuda propiedad;
+I. Cuando se adquiera la nuda propiedad;
 
-A la adjudicación de los bienes de la sucesión o a los tres años de la muerte del autor de la misma, si transcurrido dicho plazo no se hubiera llevado a cabo la adjudicación, así como al cederse los derechos hereditarios o el enajenarse bienes de la sucesión. En estos últimos casos el impuesto correspondiente a la adquisición por causa de muerte, se causará en el momento en que se realice la cesión o la enajenación, independientemente de que se cause por el cesionario o por el adquiriente;
+II. A la adjudicación de los bienes de la sucesión o a los tres años de la muerte del autor de la misma, si transcurrido dicho plazo no se hubiera llevado a cabo la adjudicación, así como al cederse los derechos hereditarios o el enajenarse bienes de la sucesión. En estos últimos casos el impuesto correspondiente a la adquisición por causa de muerte, se causará en el momento en que se realice la cesión o la enajenación, independientemente de que se cause por el cesionario o por el adquiriente;
 
-Cuando se afecten inmuebles en fideicomiso;
+III. Cuando se afecten inmuebles en fideicomiso;
 
-Cuando se elija la opción terminal en el contrato de arrendamiento financiero;
+IV. Cuando se elija la opción terminal en el contrato de arrendamiento financiero;
 
-Tratándose de resoluciones judiciales o administrativas de adjudicación de inmuebles, a partir de la orden de inscripción o de la protocolización de escritura; y
+V. Tratándose de resoluciones judiciales o administrativas de adjudicación de inmuebles, a partir de la orden de inscripción o de la protocolización de escritura; y
 
-En los contratos de compraventa, a partir de la celebración.
+VI. En los contratos de compraventa, a partir de la celebración.
 
 ###### Artículo 94 TER-5.
 
@@ -802,13 +802,13 @@ Cuando dicha adquisición opere en virtud de actos y contratos celebrados fuera 
 
 No causarán este impuesto:
 
-Las Adquisiciónes de inmuebles que haga la Federación, el Distrito Federal, los Estados y los Municipios, para formar parte de los bienes del dominio público;
+I. Las Adquisiciónes de inmuebles que haga la Federación, el Distrito Federal, los Estados y los Municipios, para formar parte de los bienes del dominio público;
 
-La adjudicación de bienes por disolución de la sociedad conyugal, siempre que no crezca el por ciento que originalmente le correspondía a los cónyuges y que se acredite que estos bienes fueron adquiridos bajo este régimen;
+II. La adjudicación de bienes por disolución de la sociedad conyugal, siempre que no crezca el por ciento que originalmente le correspondía a los cónyuges y que se acredite que estos bienes fueron adquiridos bajo este régimen;
 
-La extinción de la copropiedad, siempre que los copropietarios extinguidos no excedan de las porciones que proindiviso correspondían a cada uno de los copropietarios; y
+III. La extinción de la copropiedad, siempre que los copropietarios extinguidos no excedan de las porciones que proindiviso correspondían a cada uno de los copropietarios; y
 
-Los actos o contratos traslativos de dominio en los que intervenga una institución u organismo creado por el Estado para promover la vivienda como adquirente por lo que a ellas se refiere.
+IV. Los actos o contratos traslativos de dominio en los que intervenga una institución u organismo creado por el Estado para promover la vivienda como adquirente por lo que a ellas se refiere.
 
 ###### Artículo 94 TER-10.
 
@@ -984,37 +984,37 @@ Por la promesa de enajenación de bienes que establecen las Fracciones II y XIII
 
 Los propietarios o poseedores de predios, en su caso, pagarán las cuotas de cooperación que establece este título, por la ejecución de las obras públicas de urbanización siguientes:
 
-Tubería de distribución de agua potable;
+I. Tubería de distribución de agua potable;
 
-Drenaje sanitario;
+II. Drenaje sanitario;
 
-Gas;
+III. Gas;
 
-Pavimento o rehabilitación de pavimento;
+IV. Pavimento o rehabilitación de pavimento;
 
-Guarniciones;
+V. Guarniciones;
 
-Banquetas;
+VI. Banquetas;
 
-Alumbrado público;
+VII. Alumbrado público;
 
-Tomas domiciliarias de servicio de agua potable; drenaje sanitario y de gas.
+VIII. Tomas domiciliarias de servicio de agua potable; drenaje sanitario y de gas.
 
 Para que causen las cuotas de cooperación indicadas, será necesario que los predios se encuentren en las siguientes circunstancias:
 
-Si son exteriores, tener frente a la calle donde se ejecuten las obras;
+I. Si son exteriores, tener frente a la calle donde se ejecuten las obras;
 
-Sin son interiores, tener acceso mediante servidumbre de paso a la calle donde se ejecuten las obras.
+II. Sin son interiores, tener acceso mediante servidumbre de paso a la calle donde se ejecuten las obras.
 
 ###### Artículo 127.
 
 Sujetos: están obligados a cubrir cuotas de cooperación:
 
-Los propietarios de predios beneficiados;
+I. Los propietarios de predios beneficiados;
 
-Los poseedores de predios beneficiados, cuando no exista propietario;
+II. Los poseedores de predios beneficiados, cuando no exista propietario;
 
-Cuando la propiedad o la posesión estén en litigio, quien resulte propietario.
+III. Cuando la propiedad o la posesión estén en litigio, quien resulte propietario.
 
 Cuando se trate de edificios sujetos al régimen de propiedad en condominio, divididos en pisos, departamentos, viviendas o locales, se considerará que la totalidad del predio se beneficia con la obra de construcción o reconstrucción; la parte de la construcción a cargo de cada propietario se determinará dividiendo el monto que corresponde a todo el inmueble, entre la superficie cubierta de construcción que resulte de sumar la de todos los pisos, exceptuando la que se destine a servicios de uso común, multiplicando ese cociente por el número de metros que corresponda al piso, departamento, vivienda o local de que se trate.
 
@@ -1026,31 +1026,31 @@ A.- Por metro lineal de frente cuando se trate de las siguientes:
 
 OBRAS:
 
-\- Instalación de tubería de distribución de agua potable;
+a). - Instalación de tubería de distribución de agua potable;
 
-\- Instalación de tubería para drenaje sanitario;
+b). - Instalación de tubería para drenaje sanitario;
 
-\- Instalación de tubería para gas;
+c). - Instalación de tubería para gas;
 
-\- Construcción de guarnición de concreto hidráulico;
+d). - Construcción de guarnición de concreto hidráulico;
 
-\- Instalación de Alumbrado Público.
+e). - Instalación de Alumbrado Público.
 
 Cuando se trate de predios ubicados en esquinas, sólo se cobrará en proporción a los metros lineales del frente mayor tratándose de las obras requeridas en los incisos a), b), y c).
 
 B.- Por metros cuadrados, en función del frente o frentes de los predios beneficiados, cuando se trate de las siguientes obras:
 
-\- Pavimentos o rehabilitación de pavimentos;
+a). - Pavimentos o rehabilitación de pavimentos;
 
-\- Construcción o reconstrucción de banquetas y guarniciones.
+b). - Construcción o reconstrucción de banquetas y guarniciones.
 
 C. Por unidad, cuando se trate de las siguientes obras:
 
-\- Tomas domiciliarias de agua;
+a). - Tomas domiciliarias de agua;
 
-\- Tomas domiciliarias de drenaje sanitario;
+b). - Tomas domiciliarias de drenaje sanitario;
 
-\- Tomas domiciliarias de gas.
+c). - Tomas domiciliarias de gas.
 
 El monto de las cuotas, en cada caso concreto deben pagarse, distribuyendo el costo de la obra y estará sujeto a las reglamentaciones respectivas. Para los efectos de este título cuando se trate de obras de pavimentación o repavimentación, su duración mínima será de diez años, y en consecuencia, no se podrá acordar un nuevo cobro por el mismo concepto antes de este plazo.
 
@@ -1112,11 +1112,11 @@ Son contribuyentes de este derecho los propietarios o poseedores de predios urba
 
 Los derechos por este servicio público se causarán de acuerdo con la siguiente tarifa:
 
-\- Por metro lineal de frente a la vía pública o por el derecho de paso en los casos de predios interiores no fraccionados, por cada nivel de construcción: \$10.00.
+a). - Por metro lineal de frente a la vía pública o por el derecho de paso en los casos de predios interiores no fraccionados, por cada nivel de construcción: \$10.00.
 
-\- En los casos de condominios horizontales se considerará como frente a la vía pública, los frentes de cada unidad habitacional a las vías de acceso comunes de acuerdo con la subdivisión aprobada, por cada nivel de construcción: \$10.00.
+b). - En los casos de condominios horizontales se considerará como frente a la vía pública, los frentes de cada unidad habitacional a las vías de acceso comunes de acuerdo con la subdivisión aprobada, por cada nivel de construcción: \$10.00.
 
-\- En los casos de condominios verticales, se considerará como frente el total de la colindancia del predio a la vía pública y se cubrirá el derecho por cada nivel de construcción a razón de: \$10.00.
+c). - En los casos de condominios verticales, se considerará como frente el total de la colindancia del predio a la vía pública y se cubrirá el derecho por cada nivel de construcción a razón de: \$10.00.
 
 ###### Artículo 140.
 
@@ -1184,7 +1184,7 @@ Los servicios prestados en los panteones de propiedad municipal causarán derech
 
 A.- INHUMACIONES:
 
-\- Por cada cadáver en fosa rentada por 7 años.
+a). - Por cada cadáver en fosa rentada por 7 años.
 
 Primera clase de \$2,000.00 a \$10,000.00.
 
@@ -1196,7 +1196,7 @@ Cuarta clase de 500.00 a 2,500.00.
 
 Indigentes: Exentos.
 
-\- Por cada cadáver en fosa a perpetuidad.
+b). - Por cada cadáver en fosa a perpetuidad.
 
 Primera clase de \$5,000.00 a \$20,000.00.
 
@@ -1206,7 +1206,7 @@ Tercera clase de 3,000.00 a 10,000.00.
 
 Cuarta clase de 2,000.00 a 7,500.00.
 
-\- Refrendos.
+c). - Refrendos.
 
 Por derechos de refrendos se pagarán cada 7 años la cuota vigente al momento del refrendo en la categoría correspondiente.
 
@@ -1220,7 +1220,7 @@ B.- EXHUMACIONES:
 
 3.- Por orden judicial dictada de oficio. Exenta.
 
-\- Traslado de cadáveres o restos:
+a). - Traslado de cadáveres o restos:
 
 1.- (DEROGADO, P.O. 25 DE ENERO DE 1989)
 
@@ -1230,13 +1230,13 @@ B.- EXHUMACIONES:
 
 4.- Derechos de internación de un cadáver al Municipio. \$500.00 a \$2,000.00.
 
-\- Nichos u osarios:
+b). - Nichos u osarios:
 
 1.- La adquisición a perpetuidad de un nicho para la conservación de los restos \$1,000.00 a \$3,000.00.
 
 2.- Conservación de los restos en un osario común \$200.00 a \$500.00.
 
-SERVICIOS DIVERSOS:
+C) SERVICIOS DIVERSOS:
 
 1.- Inhumaciones después de las 18:00 horas, además de la tarifa señalada \$2,000.00 a \$4,000.00.
 
@@ -1244,7 +1244,7 @@ SERVICIOS DIVERSOS:
 
 3.- Uso del depósito de cadáveres por 24 horas o fracción: \$200.00 a \$500.00.
 
-OTROS SERVICIOS:
+D) OTROS SERVICIOS:
 
 1.- Limpieza y cuidado de monumentos sepulcrales por año o fracción:
 
@@ -1256,15 +1256,15 @@ Tercera clase: 300.00 a 1,500.00.
 
 2.- Por autorización de construcción de monumentos de:
 
-\- Tabique o cemento \$1,000.00 a \$3,000.00.
+a). - Tabique o cemento \$1,000.00 a \$3,000.00.
 
-\- Granito 2,000.00 a 4,000.00.
+b). - Granito 2,000.00 a 4,000.00.
 
-\- Mármol 5,000.00 a 8,000.00.
+c). - Mármol 5,000.00 a 8,000.00.
 
-\- De material no especificado 8,500.00 a 10,000.00.
+d). - De material no especificado 8,500.00 a 10,000.00.
 
-\- Construcción de capillas 10,000.00 a 15,000.00.
+e). - Construcción de capillas 10,000.00 a 15,000.00.
 
 3.- Derechos de limpieza y mantenimiento por fosa individual, anualmente \$500.00 a \$2,000.00.
 
@@ -1276,61 +1276,61 @@ Por servicios del registro civil, se causarán conforme a la siguiente:
 
 TARIFA
 
-EXPEDICION DE COPIAS DE ACTAS DEL REGISTRO CIVIL, INCLUYENDO PAPEL SELLADO, POR CADA HOJA:
+I. EXPEDICION DE COPIAS DE ACTAS DEL REGISTRO CIVIL, INCLUYENDO PAPEL SELLADO, POR CADA HOJA:
 
-\- Ordinarias: \$200.00
+a). - Ordinarias: \$200.00
 
-\- Urgentes: 300.00
+b). - Urgentes: 300.00
 
-REGISTRO DE NACIMIENTOS:
+II. REGISTRO DE NACIMIENTOS:
 
-\- Dentro de la Oficina del Registro Civil: \$250.00
+a). - Dentro de la Oficina del Registro Civil: \$250.00
 
-\- Fuera de la Oficina del Registro Civil: 600.00
+b). - Fuera de la Oficina del Registro Civil: 600.00
 
-\- Por cada año de extemporaneidad, a partir de la fecha de ocurrido el mismo: 50.00
+c). - Por cada año de extemporaneidad, a partir de la fecha de ocurrido el mismo: 50.00
 
-\- Registro de reconocimiento de hijos: 1,000.00
+d). - Registro de reconocimiento de hijos: 1,000.00
 
-\- Registro de adopciones: 2,000.00
+e). - Registro de adopciones: 2,000.00
 
-MATRIMONIOS:
+III. MATRIMONIOS:
 
-\- En la Oficina del Registro Civil: 1,500.00
+a). - En la Oficina del Registro Civil: 1,500.00
 
-\- En la Oficina del Registro Civil, en horas extraordinarias, en días hábiles: 2,000.00
+b). - En la Oficina del Registro Civil, en horas extraordinarias, en días hábiles: 2,000.00
 
-\- En domicilios particulares:
+c). - En domicilios particulares:
 
 1).- En días hábiles: 3,000.00
 
 2).- Sábados, domingos y días festivos: 3,500.00
 
-DIVORCIOS:
+IV. DIVORCIOS:
 
-\- Si se trata de casos comprendidos en el
+a). - Si se trata de casos comprendidos en el
 
 Artículo No. 207 del Código Civil: 2,500.00
 
 *ADICIONADO, P.O. 16 DE JUNIO DE 2010*
 
-\- Trámite y resolución de Divorcio Administrativo: 50 SMV
+b). - Trámite y resolución de Divorcio Administrativo: 50 SMV
 
-Si los actos del Registro Civil se efectúan fuera de horas hábiles, tendrán los Oficiales del Registro Civil de la Municipalidad la percepción del 20% de los derechos causados.
+V. Si los actos del Registro Civil se efectúan fuera de horas hábiles, tendrán los Oficiales del Registro Civil de la Municipalidad la percepción del 20% de los derechos causados.
 
-Habilitación de edad: 1,000.00
+VI. Habilitación de edad: 1,000.00
 
 El Presidente Municipal, podrá exceptuar el pago de la habilitación de edad, en los casos que estime justificados.
 
-Anotaciones marginales por orden administrativa de la Dirección del Registro
+VII. Anotaciones marginales por orden administrativa de la Dirección del Registro
 
 Civil del Estado: 1,000.00
 
-Anotaciones marginales a actas del Registro
+VIII. Anotaciones marginales a actas del Registro
 
 Civil por orden judicial: 1,500.00
 
-Expedición de certificados de inexistencia: 1,000.00.
+IX. Expedición de certificados de inexistencia: 1,000.00.
 
 ###### Artículo 148 BIS.
 
@@ -1344,7 +1344,7 @@ No se causará este derecho, cuando se realicen anotaciones marginales por orden
 
 Los servicios de sacrificio y de inspección sanitaria que se proporcionen en el Rastro Municipal, así como la autorización de mataderos particulares, estarán sujetos a las siguientes tarifas para el pago de los derechos correspondientes:
 
-SACRIFICIO
+I. SACRIFICIO
 
 1.- Bovino de 50 kgs. en adelante \$450.00
 
@@ -1360,7 +1360,7 @@ SACRIFICIO
 
 7.- Aves sacrificadas. 10.00
 
-(DEROGADA, P.O. 25 DE ENERO DE 1989)
+II. (DEROGADA, P.O. 25 DE ENERO DE 1989)
 
 ###### Artículo 150.
 
@@ -1372,21 +1372,21 @@ SACRIFICIO
 
 Los derechos por servicios de uso de básculas pesadas de pieles, desplumes de aves, estancia de ganado y la venta de sub-productos, se pagará de la manera siguiente:
 
-USO DE BASCULAS:
+I. USO DE BASCULAS:
 
 1.- Ganado bovino, por cabeza \$50.00
 
 2.- Terneras, porcinos, ovicaprinos 30.00
 
-PESADA DE PIELES:
+II. PESADA DE PIELES:
 
 1.- Por piel 50.00
 
-POR DESPLUME DE AVES:
+III. POR DESPLUME DE AVES:
 
 1.- Cada una 2.00
 
-DE PISO, PASADAS 24 HORAS DEL DESEMBARCO, DIARIAMENTE POR CABEZA:
+IV. DE PISO, PASADAS 24 HORAS DEL DESEMBARCO, DIARIAMENTE POR CABEZA:
 
 1.- Ganado vacuno \$120.00
 
@@ -1396,7 +1396,7 @@ DE PISO, PASADAS 24 HORAS DEL DESEMBARCO, DIARIAMENTE POR CABEZA:
 
 Cuando cualquier animal permanezca más de tres días sin ser sacrificado, pagará por cada día adicional de estancia en las corraletas, el 100% de las tarifas anteriores.
 
-VENTA DE SUB-PRODUCTOS:
+V. VENTA DE SUB-PRODUCTOS:
 
 1.- Harina de sangre, por kilogramo \$20.00
 
@@ -1422,15 +1422,15 @@ VENTA DE SUB-PRODUCTOS:
 
 Se causarán derechos por el uso del corral municipal, consistente en la conducción, transportación, depósito de semovientes o de bienes abonados en la vía pública, o cuyo depósito sea ordenado por autoridad competente a la siguiente tarifa:
 
-Por conducción de semovientes, según la especie y la distancia hasta el corral, de: \$100.00 a \$2,000.00
+I. Por conducción de semovientes, según la especie y la distancia hasta el corral, de: \$100.00 a \$2,000.00
 
-Por estancia diaria de cada animal: 100.00 a 200.00
+II. Por estancia diaria de cada animal: 100.00 a 200.00
 
-Alimentación diaria por cada animal: 100.00 a 200.00
+III. Alimentación diaria por cada animal: 100.00 a 200.00
 
-Por transporte de semovientes y otros bienes, según su clase, peso y distancia de: 100.00 a 2,000.00
+IV. Por transporte de semovientes y otros bienes, según su clase, peso y distancia de: 100.00 a 2,000.00
 
-Por depósito diario, por cada metro cuadrado que se ocupe: 15.00 a 40.00
+V. Por depósito diario, por cada metro cuadrado que se ocupe: 15.00 a 40.00
 
 Independientemente de los derechos anteriores, los propietarios o poseedores de los semovientes, pagarán los gastos especiales de conservación o protección que estos requieran y las sanciones procedentes.
 
@@ -2618,11 +2618,11 @@ El Presidente Municipal realizará a través de la dependencia que le correspond
 
 El pago de los derechos establecidos en este capítulo deberá liquidarse de acuerdo con lo siguiente:
 
-\- El importe del registro inicial de operaciones dentro de los diez días posteriores a la autorización.
+a). - El importe del registro inicial de operaciones dentro de los diez días posteriores a la autorización.
 
-\- La revalidación anual del registro, dentro del mes de enero de cada año.
+b). - La revalidación anual del registro, dentro del mes de enero de cada año.
 
-\- La reposición del registro, al presentar su solicitud de reposición.
+c). - La reposición del registro, al presentar su solicitud de reposición.
 
 ###### Artículo 158.
 
@@ -2658,29 +2658,29 @@ Los derechos por concepto de legalización de firmas, certificaciones y expedici
 
 TARIFA:
 
-Legalización de firmas: \$400.00
+I. Legalización de firmas: \$400.00
 
-Certificaciones de firmas en actas constitutivas de sociedades cooperativas: 400.00
+II. Certificaciones de firmas en actas constitutivas de sociedades cooperativas: 400.00
 
-Certificaciones de estado regular: 400.00
+III. Certificaciones de estado regular: 400.00
 
-Certificados a Ministros de las distintas sectas religiosas: 400.00
+IV. Certificados a Ministros de las distintas sectas religiosas: 400.00
 
 Si los Ministros no estuviesen autorizados para oficiar, se negará la certificación solicitada, pero se pagará por gastos administrativos la misma cuota.
 
-Certificados del estado de la cuenta del contribuyente por cada impuesto, derecho o contribución que comprenda: 400.00
+V. Certificados del estado de la cuenta del contribuyente por cada impuesto, derecho o contribución que comprenda: 400.00
 
-Certificado de "NO ADEUDO" por cada impuesto, derecho o contribución que comprenda: 400.00
+VI. Certificado de "NO ADEUDO" por cada impuesto, derecho o contribución que comprenda: 400.00
 
-Certificado de "NO ADEUDO" por concepto de multas: 400.00
+VII. Certificado de "NO ADEUDO" por concepto de multas: 400.00
 
-Certificado sobre productos de la propiedad raíz:
+VIII. Certificado sobre productos de la propiedad raíz:
 
 A.- Por un período no mayor de cinco años: 400.00
 
 B.- Por un período que no exceda de cinco años, por cada año excedente: 100.00
 
-Certificados de valor fiscal de predios:
+IX. Certificados de valor fiscal de predios:
 
 A.- Los expedidos por las oficinas rentísticas o catastrales: 500.00
 
@@ -2688,25 +2688,25 @@ B.- Los expedidos por las mismas oficinas para acreditar valores o antecedentes 
 
 En los casos comprendidos en este inciso se pagará además, por la búsqueda de datos para la expedición del certificado un derecho de: \$400.00.
 
-Certificados de fechas de pago de créditos fiscales: \$400.00
+X. Certificados de fechas de pago de créditos fiscales: \$400.00
 
-Copias certificadas de documentos en tamaño que no exceda de 35 centímetros de ancho, por plana:
+XI. Copias certificadas de documentos en tamaño que no exceda de 35 centímetros de ancho, por plana:
 
 A.- A dos espacios: \$400.00
 
 B.- A un espacio: 400.00
 
-Copias certificadas de documentos que excedan del tamaño indicado en la fracción anterior, por plana:
+XII. Copias certificadas de documentos que excedan del tamaño indicado en la fracción anterior, por plana:
 
 A.- A dos espacios: \$400.00
 
 B.- A un espacio: 500.00
 
-Duplicados autógrafos, al carbón de los documentos mencionados, en las Fracciones XI y XII, el 50% de las cuotas respectivas.
+XIII. Duplicados autógrafos, al carbón de los documentos mencionados, en las Fracciones XI y XII, el 50% de las cuotas respectivas.
 
 XV (SIC).- Copias certificadas de sentencias de divorcios: \$1,000.00.
 
-Cualquiera otra certificación que se expida, distinta de las expresadas: \$500.00.
+XVI. Cualquiera otra certificación que se expida, distinta de las expresadas: \$500.00.
 
 Para la legalización de firmas y expedición de certificaciones, certificados y copias de documentos comprendidos en las fracciones anteriores, deberán cubrirse previamente los derechos respectivos.
 
@@ -2736,15 +2736,15 @@ La celebración de cualquier tipo de evento de acuerdo con la legislación fisca
 
 Para otorgar la autorización a que se refiere el Artículo 166, la persona física o moral o unidad económica que pretenda desarrollarlos, estará obligada a cubrir los derechos correspondientes de acuerdo con la siguiente tarifa:
 
-Serenatas o similares, por evento: \$150.00
+I. Serenatas o similares, por evento: \$150.00
 
-Para el ejercicio de oficios que requieran licencia o permiso de acuerdo con los reglamentos municipales, como aseadores de calzado, fotógrafos, estibadores, billeteros y similares, mensualmente de: \$100.00 a 300.00
+II. Para el ejercicio de oficios que requieran licencia o permiso de acuerdo con los reglamentos municipales, como aseadores de calzado, fotógrafos, estibadores, billeteros y similares, mensualmente de: \$100.00 a 300.00
 
-Grupos de mariachis o conjuntos musicales, mensual de: 1,500.00 a 3,000.00
+III. Grupos de mariachis o conjuntos musicales, mensual de: 1,500.00 a 3,000.00
 
-Por la celebración en el Municipio de loterías, rifas o sorteos de cualquier clase, ya sea de dinero o de otros bienes, por cada evento de: \$200.00 a 8,000.00
+IV. Por la celebración en el Municipio de loterías, rifas o sorteos de cualquier clase, ya sea de dinero o de otros bienes, por cada evento de: \$200.00 a 8,000.00
 
-Para el expendio de bebidas alcohólicas en bailes, espectáculos, ferias y otros eventos ocasionales, diariamente de: \$2,000.00 a 10,000.00
+V. Para el expendio de bebidas alcohólicas en bailes, espectáculos, ferias y otros eventos ocasionales, diariamente de: \$2,000.00 a 10,000.00
 
 En aquellos casos en que el evento de que se trate propicie el establecimiento de comercios en los que sea natural una generación especial de basura, se cobrará una cuota del 25% sobre el valor de la licencia.
 
@@ -2756,9 +2756,9 @@ En aquellos casos en que el evento de que se trate propicie el establecimiento d
 
 Los causantes de estos derechos deberán enterarlos en la Tesorería Municipal, de acuerdo con las siguientes disposiciones:
 
-\- A los indicados en las fracciones I, IV y V del Artículo anterior al recibir la licencia o autorización para desarrollar el evento; y
+a). - A los indicados en las fracciones I, IV y V del Artículo anterior al recibir la licencia o autorización para desarrollar el evento; y
 
-\- Los indicados en las Fracciones II y III, dentro de los primeros diez días de cada mes, en forma anticipada.
+b). - Los indicados en las Fracciones II y III, dentro de los primeros diez días de cada mes, en forma anticipada.
 
 #### Capítulo DECIMO SEPTIMO · POR LICENCIAS, INSPECCIONES, REVISIONES Y SUPERVISIONES OTORGADAS Y EJECUTADAS POR EL DEPARTAMENTO DE LICENCIAS DE CONSTRUCCION
 
@@ -2776,19 +2776,19 @@ Los derechos por aprobación, autorización y supervisión de fraccionamientos, 
 
 TARIFA
 
-Por la revisión general del proyecto el 1% sobre el presupuesto de las obras de urbanización autorizado por las autoridades de Fraccionamientos, Condominios y Conjuntos Habitacionales.
+I. Por la revisión general del proyecto el 1% sobre el presupuesto de las obras de urbanización autorizado por las autoridades de Fraccionamientos, Condominios y Conjuntos Habitacionales.
 
-Por tramitación, análisis, estudios y aprobación de proyectos:
-
-*REFORMADO, P.O. 1 DE MARZO DE 2017*
-
-\- De planos de condominios por cada unidad o terreno: 10 veces el valor diario de la Unidad de Medida y Actualización,
-
-\- DE planos de fraccionamientos de terreno con calle, sobre el importe del presupuesto de obras a ejecutar que aprueben las autoridades de Fraccionamientos, Condominios y Conjuntos Habitacionales 3%,
+II. Por tramitación, análisis, estudios y aprobación de proyectos:
 
 *REFORMADO, P.O. 1 DE MARZO DE 2017*
 
-\- De planos de conjuntos habitaciones (sic) por cada unidad: 2 veces el valor diario de la Unidad de Medida y Actualización.
+A). - De planos de condominios por cada unidad o terreno: 10 veces el valor diario de la Unidad de Medida y Actualización,
+
+B). - DE planos de fraccionamientos de terreno con calle, sobre el importe del presupuesto de obras a ejecutar que aprueben las autoridades de Fraccionamientos, Condominios y Conjuntos Habitacionales 3%,
+
+*REFORMADO, P.O. 1 DE MARZO DE 2017*
+
+C). - De planos de conjuntos habitaciones (sic) por cada unidad: 2 veces el valor diario de la Unidad de Medida y Actualización.
 
 3 lotes 10 veces el valor diario de la Unidad de Medida y Actualización.
 
@@ -2796,13 +2796,13 @@ Por tramitación, análisis, estudios y aprobación de proyectos:
 
 5 lotes o más 30 veces el valor diario de la Unidad de Medida y Actualización.
 
-\- De condominios sobre el importe del presupuesto de las obras a realizar que aprueben las Autoridades de Fraccionamientos, Condominios y Conjuntos Habitacionales 3%,
+D). - De condominios sobre el importe del presupuesto de las obras a realizar que aprueben las Autoridades de Fraccionamientos, Condominios y Conjuntos Habitacionales 3%,
 
 (F. DE E., P.O. 1 DE DICIEMBRE DE 1999)
 
-\- Por apertura de calles, de manzanas de la zona urbana de las poblaciones o en fraccionamientos, sobre el importe de la obra de urbanización 5%,
+E). - Por apertura de calles, de manzanas de la zona urbana de las poblaciones o en fraccionamientos, sobre el importe de la obra de urbanización 5%,
 
-\- Por la ampliación del plazo para la terminación de obras de urbanización y construcciones:
+F). - Por la ampliación del plazo para la terminación de obras de urbanización y construcciones:
 
 Hasta 6 meses 10%
 
@@ -2810,23 +2810,23 @@ De más de 6 meses hasta 1 año 20%
 
 De más de 1 año hasta 2 años 40%
 
-Por licencias:
+III. Por licencias:
 
 *REFORMADO, P.O. 1 DE MARZO DE 2017*
 
-\- De división de predio por cada fracción, en zona urbana 5 veces el valor diario de la Unidad de Medida y Actualización, en zona rural 50% de la cuota anterior.
+A). - De división de predio por cada fracción, en zona urbana 5 veces el valor diario de la Unidad de Medida y Actualización, en zona rural 50% de la cuota anterior.
 
-\- De la relotificación de fraccionamientos 3% sobre el importe de las obras de urbanización que al efecto determinen las Autoridades de Fraccionamientos, Condominios y Conjuntos Habitacionales,
+B). - De la relotificación de fraccionamientos 3% sobre el importe de las obras de urbanización que al efecto determinen las Autoridades de Fraccionamientos, Condominios y Conjuntos Habitacionales,
 
 *REFORMADO, P.O. 1 DE MARZO DE 2017*
 
-\- De fusión de lotes, por cada predio: 5 veces el valor diario de la Unidad de Medida y Actualización.
+C). - De fusión de lotes, por cada predio: 5 veces el valor diario de la Unidad de Medida y Actualización.
 
-Por regularización se cobrará de acuerdo con las tarifas establecidas por cada concepto incrementándose en un 50% la cuota correspondiente.
+IV. Por regularización se cobrará de acuerdo con las tarifas establecidas por cada concepto incrementándose en un 50% la cuota correspondiente.
 
-Construcción de casas en serie dentro de fraccionamientos sobre el importe del presupuesto de obras por ejecutar 2%.
+V. Construcción de casas en serie dentro de fraccionamientos sobre el importe del presupuesto de obras por ejecutar 2%.
 
-Por supervisión sobre el importe del presupuesto de obras por ejecutar 1%.
+VI. Por supervisión sobre el importe del presupuesto de obras por ejecutar 1%.
 
 ###### Artículo 169 BIS-1.
 
@@ -2848,7 +2848,7 @@ Cuando la resolución sea en sentido negativo, respecto de la aprobación de ant
 
 Los causantes de este derecho, lo liquidarán en la Tesorería Municipal, de acuerdo con la calificación emitida por el departamento de licencias de construcción en apego a las siguientes tarifas:
 
-Construcciones nuevas, reconstrucciones, ampliaciones o cualquiera otra obra de interés particular que no exceda de 40 M2. de superficie, ya sea interior o exterior según el tipo de construcción, conforme las siguientes estimaciones y porcentajes sobre el valor total de las obras:
+I. Construcciones nuevas, reconstrucciones, ampliaciones o cualquiera otra obra de interés particular que no exceda de 40 M2. de superficie, ya sea interior o exterior según el tipo de construcción, conforme las siguientes estimaciones y porcentajes sobre el valor total de las obras:
 
 Construcción popular \$8,000.00/M2 1%
 
@@ -2858,125 +2858,125 @@ Construcción residencial 25,000.00/M2 2%
 
 Construcción de lujo: según estimación 3%
 
-Construcciones nuevas, reconstrucciones y modificaciones de diversas clases de edificación de acuerdo con lo siguiente:
+II. Construcciones nuevas, reconstrucciones y modificaciones de diversas clases de edificación de acuerdo con lo siguiente:
 
-\- Destinadas a espectáculos como teatros, cines, plazas de toros y similares, sobre el valor de la obra: 3%.
+a). - Destinadas a espectáculos como teatros, cines, plazas de toros y similares, sobre el valor de la obra: 3%.
 
-\- Realizaciones en los mercados municipales dependiendo de sus características se aplicará una cuota de: \$5,000.00 a \$10,000.00.
+b). - Realizaciones en los mercados municipales dependiendo de sus características se aplicará una cuota de: \$5,000.00 a \$10,000.00.
 
-Construcciones nuevas, reconstrucciones y remodelaciones de diversas clases de casa habitación con superficie mayor de 40 M2 considerando la superficie total, misma que se determinará sumando las superficies parciales cubiertas de cada uno de los pisos de que consta, por metro cuadrado o fracciones conforme a lo siguiente:
+III. Construcciones nuevas, reconstrucciones y remodelaciones de diversas clases de casa habitación con superficie mayor de 40 M2 considerando la superficie total, misma que se determinará sumando las superficies parciales cubiertas de cada uno de los pisos de que consta, por metro cuadrado o fracciones conforme a lo siguiente:
 
-\- Con estructura metálica: \$35.00/M2
+a). - Con estructura metálica: \$35.00/M2
 
-\- Con estructura de concreto: 30.00/M2
+b). - Con estructura de concreto: 30.00/M2
 
-\- Otro tipo de estructura: 19.00/M2
+c). - Otro tipo de estructura: 19.00/M2
 
-\- Reconstrucción: 15.00/M2
+d). - Reconstrucción: 15.00/M2
 
-(DEROGADA, P.O. 25 DE ENERO DE 1989)
+IV. (DEROGADA, P.O. 25 DE ENERO DE 1989)
 
-Demoliciones parciales por M2. de construcción \$15.00 a \$20.00/M2
+V. Demoliciones parciales por M2. de construcción \$15.00 a \$20.00/M2
 
-Construcción de:
+VI. Construcción de:
 
-\- Fosa séptica \$1,500.00
+a). - Fosa séptica \$1,500.00
 
-\- Pozo de absorción hasta 10M3. 1,500.00
+b). - Pozo de absorción hasta 10M3. 1,500.00
 
-\- Cisterna hasta de 10M3. 1,300.00
+c). - Cisterna hasta de 10M3. 1,300.00
 
-\- Cisterna por cada M3. que exceda de 10M3. 130.00
+d). - Cisterna por cada M3. que exceda de 10M3. 130.00
 
-\- Pisos de estacionamientos o piezas de acceso por M2. 20.00
+e). - Pisos de estacionamientos o piezas de acceso por M2. 20.00
 
-\- Pisos de canchas deportivas cualquiera que sea su material por M2. 80.00
+f). - Pisos de canchas deportivas cualquiera que sea su material por M2. 80.00
 
-Nivelación de terracería por metro cuadrado 10.00
+VII. Nivelación de terracería por metro cuadrado 10.00
 
-Excavaciones de terracería para disminuir el nivel, por metro cúbico: \$10.00
+VIII. Excavaciones de terracería para disminuir el nivel, por metro cúbico: \$10.00
 
-Construcción de albercas por metro cúbico: 150.00
+IX. Construcción de albercas por metro cúbico: 150.00
 
 La licencia será valida por el tiempo que en ella se establezca, en caso de prórroga el pago de derechos se hará con base en el tiempo adicional requerido y en el originalmente autorizado. En ningún caso el resultado podrá ser menor de \$50.00 diarios, sin perjuicio de la aplicación de sanciones cuando la prórroga no haya sido solicitada en tiempo.
 
 Si al hacer la inspección final resultan especificaciones diversas a las propuestas, se negará el permiso de ocupación hasta que se cubran las diferencias correspondientes.
 
-Uso de explosivos por M3. \$300.00
+X. Uso de explosivos por M3. \$300.00
 
-(DEROGADA, P.O. 25 DE ENERO DE 1989)
+XI. (DEROGADA, P.O. 25 DE ENERO DE 1989)
 
-Por aprobación de planos para construcción por M2. de superficie cubierta: 25.00
+XII. Por aprobación de planos para construcción por M2. de superficie cubierta: 25.00
 
-Por alineamiento oficial por metro lineal de frente a la vía pública:
+XIII. Por alineamiento oficial por metro lineal de frente a la vía pública:
 
-\- De 1M. a 10M. 25.00
+a). - De 1M. a 10M. 25.00
 
-\- De 10.01M. a 20M. 30.00
+b). - De 10.01M. a 20M. 30.00
 
-\- De 20.01M. a 50M. 35.00
+c). - De 20.01M. a 50M. 35.00
 
-\- De 50.01M. en adelante 25.00
+d). - De 50.01M. en adelante 25.00
 
-\- Números oficiales en el alineamiento por cada número: 200.00
+e). - Números oficiales en el alineamiento por cada número: 200.00
 
-\- Constancia de número oficial cada una 350.00
+f). - Constancia de número oficial cada una 350.00
 
-\- Cualquier otro tipo de constancia 350.00
+g). - Cualquier otro tipo de constancia 350.00
 
 Las licencias de alineamiento de predios expedidas por el Municipio, tendrán vigencia de un año.
 
-Aprobación de proyectos a fraccionamientos o sub-división de predios por M2. \$12.00 a \$17.00
+XIV. Aprobación de proyectos a fraccionamientos o sub-división de predios por M2. \$12.00 a \$17.00
 
-Aprobación a modificaciones de proyectos de fraccionamientos o sub-divisiones original por M2. \$5.00.
+XV. Aprobación a modificaciones de proyectos de fraccionamientos o sub-divisiones original por M2. \$5.00.
 
-Fusión de predios por M2. \$3.00.
+XVI. Fusión de predios por M2. \$3.00.
 
-Condominios horizontales y verticales por aprobación del régimen por M2. \$12.00 a \$17.00.
+XVII. Condominios horizontales y verticales por aprobación del régimen por M2. \$12.00 a \$17.00.
 
-Por supervisión de proyectos a obras de urbanización sobre el costo del 2% al 4%.
+XVIII. Por supervisión de proyectos a obras de urbanización sobre el costo del 2% al 4%.
 
-. Licencias para colocar tapiales, derribo de árboles, demolición de guarniciones y de camellón, causarán derechos como sigue:
+XIX. . Licencias para colocar tapiales, derribo de árboles, demolición de guarniciones y de camellón, causarán derechos como sigue:
 
-\- Colocar tapiales en vía pública por metro lineal por semana de \$10.00 a \$15.00.
+a). - Colocar tapiales en vía pública por metro lineal por semana de \$10.00 a \$15.00.
 
-\- Derribo de árboles en la vía pública de 5 a 15 cms. de diámetro \$330.00.
+b). - Derribo de árboles en la vía pública de 5 a 15 cms. de diámetro \$330.00.
 
 De 16 a 40 cms. en adelante \$850.00.
 
 De 40 cms. en adelante \$1,100.00.
 
-\- Demolición de guarnición para acceso de vehículos por metro lineal \$500.00.
+c). - Demolición de guarnición para acceso de vehículos por metro lineal \$500.00.
 
-\- Demolición de camellón para acceso y retorno de vehículos por metro lineal de frente a la vía pública \$2,500.00.
+d). - Demolición de camellón para acceso y retorno de vehículos por metro lineal de frente a la vía pública \$2,500.00.
 
-Servicios de señalamiento oficial de predios por cada ocasión: \$500.00.
+XX. Servicios de señalamiento oficial de predios por cada ocasión: \$500.00.
 
-Inspección final a la construcción para otorgar el oficio de ocupación por M2. \$10.00 a \$15.00.
+XXI. Inspección final a la construcción para otorgar el oficio de ocupación por M2. \$10.00 a \$15.00.
 
-Apertura de banquetas, reconstrucciones de las mismas u otros trabajos similares a la vía pública por M2. diariamente \$25.00.
+XXII. Apertura de banquetas, reconstrucciones de las mismas u otros trabajos similares a la vía pública por M2. diariamente \$25.00.
 
-Instalación de tuberías ocultas en la vía pública para los servicios de agua potable o de drenaje conductos para la instalación telefónica, de luz, o cualquier otra clase de servicio, por metro lineal, por el número de días que dure la obra y con la obligación de reparar de inmediato el pavimento, diariamente de \$14.00 a \$20.00
+XXIII. Instalación de tuberías ocultas en la vía pública para los servicios de agua potable o de drenaje conductos para la instalación telefónica, de luz, o cualquier otra clase de servicio, por metro lineal, por el número de días que dure la obra y con la obligación de reparar de inmediato el pavimento, diariamente de \$14.00 a \$20.00
 
 Si el causante no hace las reparaciones inmediatas o si las hace y no están acordes a las especificaciones que señala el Municipio, este se hará cargo de ellas por cuenta del solicitante.
 
 Por perforación de pozos previa autorización de la S.A.R.H., se pagará por cada uno:
 
-\- Para fraccionamiento: \$40,000.00.
+a). - Para fraccionamiento: \$40,000.00.
 
-\- Para uso particular: \$30,000.00.
+b). - Para uso particular: \$30,000.00.
 
-\- Por cada litro por segundo de aforo previa verificación de la presidencia Municipal, exclusivamente para fraccionamientos, por una sola vez: \$30,000.00.
+c). - Por cada litro por segundo de aforo previa verificación de la presidencia Municipal, exclusivamente para fraccionamientos, por una sola vez: \$30,000.00.
 
-(DEROGADA, P.O. 25 DE ENERO DE 1989)
+XXIV. (DEROGADA, P.O. 25 DE ENERO DE 1989)
 
-Instalación de calderas de vapor por una sola vez: \$1,000.00.
+XXV. Instalación de calderas de vapor por una sola vez: \$1,000.00.
 
-Instalación de elevadores una sola vez: \$2,500.00.
+XXVI. Instalación de elevadores una sola vez: \$2,500.00.
 
 Inspección semestral: \$1,250.00.
 
-Conexiones de albañal y excavaciones en la vía pública para conectar drenaje o agua potable será aplicable a la siguiente tarifa:
+XXVII. Conexiones de albañal y excavaciones en la vía pública para conectar drenaje o agua potable será aplicable a la siguiente tarifa:
 
 A.- Conexiones del albañal domiciliario al colector general.
 
@@ -3006,7 +3006,7 @@ F.- En terracería: 70.00Ml. 100.00Ml.
 
 G.- Conexión de agua potable sobre la superficie del predio, por M2. o fracción, una sola vez: \$20.00.
 
-Otras actividades de la construcción no especificadas:
+XXVIII. Otras actividades de la construcción no especificadas:
 
 Tarifa convencional que fije la autoridad fiscal municipal correspondiente.
 
@@ -3016,13 +3016,13 @@ Tarifa convencional que fije la autoridad fiscal municipal correspondiente.
 
 Por el acotamiento de predios ubicados en el área territorial del Municipio, se causarán derechos de acuerdo con la siguiente tarifa:
 
-De 0 a 500M2. por M2. \$4.00
+I. De 0 a 500M2. por M2. \$4.00
 
-De 0 a 5,000M2. por M2. 3.00
+II. De 0 a 5,000M2. por M2. 3.00
 
-De 0 a 10,000M2. por M2. 2.00
+III. De 0 a 10,000M2. por M2. 2.00
 
-De 0 a más de 10,000M2. por M2. 1.00
+IV. De 0 a más de 10,000M2. por M2. 1.00
 
 ###### Artículo 172.
 
@@ -3048,13 +3048,13 @@ Las bardas deben ser construidas con cualquier tipo de material distinto a mader
 
 Los derechos que se originen por la construcción de bardas se calcularán de acuerdo con la siguiente tarifa:
 
-\- Hasta una altura de 2.00M. x Ml. \$20.00
+a). - Hasta una altura de 2.00M. x Ml. \$20.00
 
-\- Hasta una altura de 2.50M. x Ml. 45.00
+b). - Hasta una altura de 2.50M. x Ml. 45.00
 
-\- Hasta una altura de 5.00M. x Ml. 70.00
+c). - Hasta una altura de 5.00M. x Ml. 70.00
 
-\- Por la demolición de bardas x Ml. 10.00
+d). - Por la demolición de bardas x Ml. 10.00
 
 ###### Artículo 176.
 
@@ -3108,15 +3108,15 @@ Quedan exentos del pago de estos derechos las denominaciones sociales pintadas e
 
 La expedición de la licencia para colocar o instalar anuncios en la vía pública tendrá las siguientes limitaciones:
 
-No se podrá autorizar la instalación de ningún anuncio dentro de un radio de 150 metros en entronque de carreteras, monumentos, glorietas o vías de ferrocarril.
+I. No se podrá autorizar la instalación de ningún anuncio dentro de un radio de 150 metros en entronque de carreteras, monumentos, glorietas o vías de ferrocarril.
 
-No se permitirán anuncios en forma de bandera.
+II. No se permitirán anuncios en forma de bandera.
 
-No se permitirá la instalación de anuncios sobre azoteas cuando estos excedan de 2.00 metros de altura sobre las mismas.
+III. No se permitirá la instalación de anuncios sobre azoteas cuando estos excedan de 2.00 metros de altura sobre las mismas.
 
-Queda prohibida la colocación de mantas, pasacalles y la distribución de volantes y folletines en el primer cuadro de la ciudad, salvo autorización expresa del Presidente Municipal.
+IV. Queda prohibida la colocación de mantas, pasacalles y la distribución de volantes y folletines en el primer cuadro de la ciudad, salvo autorización expresa del Presidente Municipal.
 
-Se prohibe la publicidad por medio de carteles, cartulinas, afiches, etc., pegados en las paredes, bardas, postes y lugares similares.
+V. Se prohibe la publicidad por medio de carteles, cartulinas, afiches, etc., pegados en las paredes, bardas, postes y lugares similares.
 
 ###### Artículo 183.
 
@@ -3126,17 +3126,17 @@ Se prohibe la publicidad por medio de carteles, cartulinas, afiches, etc., pegad
 
 Los derechos que se causarán por la expedición de la licencia para la instalación de anuncios en la vía pública, se regirán por la siguiente tarifa:
 
-Anuncios pintados sobre muros, fachadas, o vehículos bimestralmente, por metro cuadrado o fracción: de \$10.00 a \$20.00.
+I. Anuncios pintados sobre muros, fachadas, o vehículos bimestralmente, por metro cuadrado o fracción: de \$10.00 a \$20.00.
 
-Propaganda mural sobre carteleras, bimestralmente por metro cuadrado o fracción: de \$15.00 a \$35.00.
+II. Propaganda mural sobre carteleras, bimestralmente por metro cuadrado o fracción: de \$15.00 a \$35.00.
 
-Anuncios luminosos de cualquier material o instalación, colocados sobre muros, fachadas o azoteas, bimestralmente por metro cuadrado o fracción: \$320.00.
+III. Anuncios luminosos de cualquier material o instalación, colocados sobre muros, fachadas o azoteas, bimestralmente por metro cuadrado o fracción: \$320.00.
 
-Anuncios no luminosos de cualquier material instalados sobre edificios, bimestralmente por metro cuadrado o fracción: \$ 40.00.
+IV. Anuncios no luminosos de cualquier material instalados sobre edificios, bimestralmente por metro cuadrado o fracción: \$ 40.00.
 
-Anuncios luminosos donde sólo se mencione la razón social o denominación, bimestralmente: \$60.00.
+V. Anuncios luminosos donde sólo se mencione la razón social o denominación, bimestralmente: \$60.00.
 
-Anuncios no luminosos, empotrados a muros, fachadas, bardas, etc., de cualquier material bimestralmente: \$60.00.
+VI. Anuncios no luminosos, empotrados a muros, fachadas, bardas, etc., de cualquier material bimestralmente: \$60.00.
 
 ###### Artículo 184.
 
@@ -3228,9 +3228,9 @@ ZONA 4 20.00.
 
 Son causantes de los derechos por servicio de agua:
 
-Los propietarios o los poseedores de los predios o de los departamentos o lotes en régimen de condominio en los que estén instaladas las tomas de agua; y
+I. Los propietarios o los poseedores de los predios o de los departamentos o lotes en régimen de condominio en los que estén instaladas las tomas de agua; y
 
-Los arrendatarios de inmuebles que se destinen al establecimiento de giros comerciales o industriales o de otros negocios en los que, por su naturaleza o de acuerdo con las Leyes y Reglamentos, estén obligados al uso del agua potable, por las tomas correspondientes.
+II. Los arrendatarios de inmuebles que se destinen al establecimiento de giros comerciales o industriales o de otros negocios en los que, por su naturaleza o de acuerdo con las Leyes y Reglamentos, estén obligados al uso del agua potable, por las tomas correspondientes.
 
 ###### Artículo 198.
 
@@ -3296,11 +3296,11 @@ ACTUALIZACIÓN
 
 1\. En medios informáticos por unidad
 
-Disco magnético de tres y media pulgada 0.0705
+a) Disco magnético de tres y media pulgada 0.0705
 
-Disco Compacto (CD) 0.1411
+b) Disco Compacto (CD) 0.1411
 
-Disco Versátil Digital (DVD) 0.1940
+c) Disco Versátil Digital (DVD) 0.1940
 
 2\. En medios holográficos por unidad
 
@@ -3362,9 +3362,9 @@ La autoridad municipal para imponer la sanción, tomará en cuenta la importanci
 
 La multa se hará de tres tantos del importe que corresponda al impuesto, derecho o aprovechamiento omitido y serán susceptibles, de ser sancionados conforme a lo siguiente:
 
-\- Las infracciones leves se sancionarán de \$1,000.00 a \$10,000.00, de acuerdo a la circunstancia del caso.
+a). - Las infracciones leves se sancionarán de \$1,000.00 a \$10,000.00, de acuerdo a la circunstancia del caso.
 
-\- Las infracciones graves se sancionarán de \$10,001.00 en adelante de acuerdo a la gravedad de la infracción.
+b). - Las infracciones graves se sancionarán de \$10,001.00 en adelante de acuerdo a la gravedad de la infracción.
 
 #### Capítulo CUARTO · REINGRESOS
 
@@ -3372,11 +3372,11 @@ La multa se hará de tres tantos del importe que corresponda al impuesto, derech
 
 La Tesorería Municipal exigirá y percibirá los ingresos que a continuación se enumeran:
 
-Cuando por error de liquidación u otros motivos, los causantes de impuestos, derechos, productos, aprovechamientos u otros ingresos municipales no hayan satisfecho el valor total de aquellos, ya fueren con arreglo a los gravámenes que fija la tarifa respectiva o según acuerdo o contrato de que celebre dicha tesorería municipal;
+I. Cuando por error de liquidación u otros motivos, los causantes de impuestos, derechos, productos, aprovechamientos u otros ingresos municipales no hayan satisfecho el valor total de aquellos, ya fueren con arreglo a los gravámenes que fija la tarifa respectiva o según acuerdo o contrato de que celebre dicha tesorería municipal;
 
-Cuando por improcedencia del pago de cualquier naturaleza deba exigirlo como incumplido;
+II. Cuando por improcedencia del pago de cualquier naturaleza deba exigirlo como incumplido;
 
-Devoluciones por faltantes en el manejo de fondos.
+III. Devoluciones por faltantes en el manejo de fondos.
 
 #### Capítulo QUINTO · GASTOS DE NOTIFICACION, EJECUCION E INSPECCION FISCAL
 
@@ -3392,13 +3392,13 @@ La intervención de inspectores, en los casos en que se determinen violaciones a
 
 Cuando se presente el hecho generado correspondiente, la Tesorería Municipal percibirá en calidad de otros ingresos, los siguientes:
 
-El precio de la venta de bienes mostrencos;
+I. El precio de la venta de bienes mostrencos;
 
-Los donativos, legados y subsidios hechos al Municipio;
+II. Los donativos, legados y subsidios hechos al Municipio;
 
-Las indemnizaciones de cualquier tipo que deban hacerse al Municipio; y
+III. Las indemnizaciones de cualquier tipo que deban hacerse al Municipio; y
 
-El reintegro de gastos efectuados por el H. Ayuntamiento por cuenta de terceros.
+IV. El reintegro de gastos efectuados por el H. Ayuntamiento por cuenta de terceros.
 
 ###### Artículo 216.
 
@@ -3406,9 +3406,9 @@ De conformidad con lo que establece el Artículo 19 Fracciones I a la VIII, incl
 
 También deben otorgar una fianza por el 20% de los costos que tengan sus obras de urbanización por un año para garantizar la conservación de las obras de urbanización después de que éstas sean entregadas al H. Ayuntamiento. Los Fraccionadores que no den cumplimiento a lo anterior pagarán mensualmente las siguientes sanciones:
 
-\- Por no conservar en buen estado las obras de: \$20,000.00 a \$150,000.00.
+a). - Por no conservar en buen estado las obras de: \$20,000.00 a \$150,000.00.
 
-\- Por no otorgar la fianza establecida de: \$10,000.00 a \$50,000.00.
+b). - Por no otorgar la fianza establecida de: \$10,000.00 a \$50,000.00.
 
 La sanción podrá aumentarse progresivamente en tanto no se realice la conducta omitida.
 
@@ -3422,11 +3422,11 @@ Quedan comprendidos dentro de esta clasificación de ingresos los que obtengan e
 
 *REFORMADA, P.O. 16 DE JULIO DE 2008*
 
-Empréstitos que le sean otorgados para inversiones públicas productivas, previa autorización del Congreso del Estado.
+I. Empréstitos que le sean otorgados para inversiones públicas productivas, previa autorización del Congreso del Estado.
 
-Aportaciones extraordinarias de organismos públicos.
+II. Aportaciones extraordinarias de organismos públicos.
 
-(DEROGADA, P.O. 16 DE JULIO DE 2008)
+III. (DEROGADA, P.O. 16 DE JULIO DE 2008)
 
 ###### Artículo 218.
 
@@ -3512,13 +3512,13 @@ Con las salvedades que se indican en el artículo siguiente, quedan abrogadas la
 
 Respecto a la tramitación de los recursos administrativos pendientes, se observarán las siguientes prevenciones:
 
-Tendrán plena validez y efecto los actos y resoluciones dictados durante la tramitación, conforme a las leyes abrogadas y derogadas.
+I. Tendrán plena validez y efecto los actos y resoluciones dictados durante la tramitación, conforme a las leyes abrogadas y derogadas.
 
-Los asuntos contenciosos administrativos se sujetarán a las disposiciones anteriores, conforme a las leyes abrogadas o derogadas.
+II. Los asuntos contenciosos administrativos se sujetarán a las disposiciones anteriores, conforme a las leyes abrogadas o derogadas.
 
-Si para la interposición de un recurso o para el ejercicio de algún otro derecho en la tramitación de los asuntos pendientes al iniciar su vigencia este Código, estuviere corriendo algún término y el señalado en él fuere menor que fijado en las disposiciones anteriores, se observará lo dispuesto en este ordenamiento.
+III. Si para la interposición de un recurso o para el ejercicio de algún otro derecho en la tramitación de los asuntos pendientes al iniciar su vigencia este Código, estuviere corriendo algún término y el señalado en él fuere menor que fijado en las disposiciones anteriores, se observará lo dispuesto en este ordenamiento.
 
-Todos los recursos, consultas y demás actos de los particulares, de las autoridades fiscales o de entre ambos, que se inicien a partir del día en que entre en vigor esté Código, se regularán plenamente por el mismo.
+IV. Todos los recursos, consultas y demás actos de los particulares, de las autoridades fiscales o de entre ambos, que se inicien a partir del día en que entre en vigor esté Código, se regularán plenamente por el mismo.
 
 **Transitorio CUARTO.**
 

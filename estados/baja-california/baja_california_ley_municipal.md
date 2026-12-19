@@ -35,25 +35,25 @@ De la Autonomía Municipal.- Los Municipios de Baja California gozan de autonom�
 
 Los Ayuntamientos, en ejercicio de esta atribución, están facultados para aprobar y expedir los reglamentos, bandos de policía y gobierno, disposiciones administrativas y circulares de observancia general dentro de su jurisdicción territorial, así como para:
 
-Regular su funcionamiento, el de la administración pública municipal, y el de sus órganos de gobierno interno;
+I. Regular su funcionamiento, el de la administración pública municipal, y el de sus órganos de gobierno interno;
 
 *REFORMADA, P.O. 7 DE MAYO DE 2024*
 
-Establecer los procedimientos para el nombramiento y remoción de personas funcionarias, comisionadas y demás personas servidoras públicas;
+II. Establecer los procedimientos para el nombramiento y remoción de personas funcionarias, comisionadas y demás personas servidoras públicas;
 
-Regular las materias, procedimientos, funciones y servicios públicos de su competencia;
-
-*REFORMADA, P.O. 7 DE MAYO DE 2024*
-
-Regular el uso y aprovechamiento de los bienes municipales;
+III. Regular las materias, procedimientos, funciones y servicios públicos de su competencia;
 
 *REFORMADA, P.O. 7 DE MAYO DE 2024*
 
-Emitir el estatuto que establezca las demarcaciones administrativas interiores del territorio municipal; y,
+IV. Regular el uso y aprovechamiento de los bienes municipales;
 
 *REFORMADA, P.O. 7 DE MAYO DE 2024*
 
-Establecer los procedimientos para el nombramiento y remoción de personas Comisarias Sociales Honorarias.
+V. Emitir el estatuto que establezca las demarcaciones administrativas interiores del territorio municipal; y,
+
+*REFORMADA, P.O. 7 DE MAYO DE 2024*
+
+VI. Establecer los procedimientos para el nombramiento y remoción de personas Comisarias Sociales Honorarias.
 
 ###### Artículo 4.
 
@@ -81,11 +81,11 @@ De las Sesiones de Cabildo.- El Ayuntamiento funciona de manera colegiada, en r�
 
 *REFORMADA, P.O. 7 DE MAYO DE 2024*
 
-En las sesiones de Cabildo, todas las personas integrantes del Ayuntamiento tienen derecho a voz y voto.
+I. En las sesiones de Cabildo, todas las personas integrantes del Ayuntamiento tienen derecho a voz y voto.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 7 DE MAYO DE 2024*
 
-Las sesiones de Cabildo se desarrollarán conforme lo disponga el reglamento correspondiente, debiendo ser públicas por regla general y se deberán transmitir en vivo a través de su portal de internet conforme a las disposiciones de esta ley; y reservadas cuando así lo proponga la persona titular de la Presidencia Municipal, o en su caso, lo soliciten por escrito la mayoría de las personas integrantes del Ayuntamiento y que la naturaleza de los asuntos a tratar así lo amerite. En dichas sesiones deberán tomarse las medidas necesarias para la protección de los datos personales y demás información cuya difusión sea restringida por la ley de la materia. Los acuerdos que se adopten deberán hacerse públicos.
+II. Las sesiones de Cabildo se desarrollarán conforme lo disponga el reglamento correspondiente, debiendo ser públicas por regla general y se deberán transmitir en vivo a través de su portal de internet conforme a las disposiciones de esta ley; y reservadas cuando así lo proponga la persona titular de la Presidencia Municipal, o en su caso, lo soliciten por escrito la mayoría de las personas integrantes del Ayuntamiento y que la naturaleza de los asuntos a tratar así lo amerite. En dichas sesiones deberán tomarse las medidas necesarias para la protección de los datos personales y demás información cuya difusión sea restringida por la ley de la materia. Los acuerdos que se adopten deberán hacerse públicos.
 
 *REFORMADO, P.O. 13 DE ABRIL DE 2020*
 
@@ -93,11 +93,11 @@ Cuando por caso fortuito o causas de fuerza mayor, sea imposible que los integra
 
 *REFORMADA, P.O. 7 DE MAYO DE 2024*
 
-Para levantar las actas de las reuniones de Cabildo, llevar su adecuado registro, darle publicidad a los acuerdos adoptados, y ejercer la fé pública del órgano de gobierno, en cada Ayuntamiento fungirá una persona como secretario fedatario, quien no será integrante del Ayuntamiento y se designará por mayoría a propuesta de la persona titular de la Presidencia Municipal.
+III. Para levantar las actas de las reuniones de Cabildo, llevar su adecuado registro, darle publicidad a los acuerdos adoptados, y ejercer la fé pública del órgano de gobierno, en cada Ayuntamiento fungirá una persona como secretario fedatario, quien no será integrante del Ayuntamiento y se designará por mayoría a propuesta de la persona titular de la Presidencia Municipal.
 
 *REFORMADA, P.O. 30 DE ENERO DE 2026*
 
-Cada Ayuntamiento establecerá las comisiones de personas titulares de Regidurías para analizar y dictaminar los asuntos que sean sometidos a la consideración del Ayuntamiento en las materias de legislación, hacienda y administración, seguridad pública, desarrollo urbano, servicios públicos, equidad de género, derechos de la niñez, juventudes, personas con discapacidad, personas adultas mayores y las demás que, conforme a las características económicas, políticas y sociales, resulten necesarias y se acuerde establecer.
+IV. Cada Ayuntamiento establecerá las comisiones de personas titulares de Regidurías para analizar y dictaminar los asuntos que sean sometidos a la consideración del Ayuntamiento en las materias de legislación, hacienda y administración, seguridad pública, desarrollo urbano, servicios públicos, equidad de género, derechos de la niñez, juventudes, personas con discapacidad, personas adultas mayores y las demás que, conforme a las características económicas, políticas y sociales, resulten necesarias y se acuerde establecer.
 
 *REFORMADO, P.O. 7 DE MAYO DE 2024*
 
@@ -115,47 +115,47 @@ El reglamento mediante el cual se otorguen facultades de representación legal y
 
 Del órgano Ejecutivo del Ayuntamiento.- La persona titular de la Presidencia Municipal, en su calidad de Alcaldesa o Alcalde de la comuna, es el órgano Ejecutivo del Ayuntamiento y ostenta, en todo caso, las siguientes atribuciones:
 
-Dirigir el gobierno y la administración pública municipal, centralizada y paramunicipal;
+I. Dirigir el gobierno y la administración pública municipal, centralizada y paramunicipal;
 
 *REFORMADA, P.O. 5 DE ABRIL DE 2024*
 
-Desempeñar la jefatura superior y de mando de la policía municipal, así como de todo el personal adscrito al Municipio. Para el ejercicio de sus facultades, la persona titular de la Presidencia Municipal se auxiliará de los órganos administrativos que establezca el reglamento correspondiente y tendrá la facultad de nombrar en Observancia del Principio de Paridad de Género y remover a las personas titulares, al personal administrativo y demás servidoras y servidores públicos, salvo las excepciones que marque esta Ley;
+II. Desempeñar la jefatura superior y de mando de la policía municipal, así como de todo el personal adscrito al Municipio. Para el ejercicio de sus facultades, la persona titular de la Presidencia Municipal se auxiliará de los órganos administrativos que establezca el reglamento correspondiente y tendrá la facultad de nombrar en Observancia del Principio de Paridad de Género y remover a las personas titulares, al personal administrativo y demás servidoras y servidores públicos, salvo las excepciones que marque esta Ley;
 
-Convocar y presidir las sesiones de Cabildo, ejerciendo el voto de calidad en los casos que determine su reglamentación interior;
+III. Convocar y presidir las sesiones de Cabildo, ejerciendo el voto de calidad en los casos que determine su reglamentación interior;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2017*
 
-Ejercer la representación política, legal y social del Municipio conforme lo disponga el reglamento respectivo. La representación legal podrá delegarla mediante acuerdo expreso del Ayuntamiento;
+IV. Ejercer la representación política, legal y social del Municipio conforme lo disponga el reglamento respectivo. La representación legal podrá delegarla mediante acuerdo expreso del Ayuntamiento;
 
-Cumplir y hacer cumplir las disposiciones normativas relativas a la recaudación, custodia y administración de los impuestos, derechos, productos, aprovechamientos y demás ingresos del Municipio, ejerciendo la facultad económico-coactiva en favor de los créditos fiscales;
+V. Cumplir y hacer cumplir las disposiciones normativas relativas a la recaudación, custodia y administración de los impuestos, derechos, productos, aprovechamientos y demás ingresos del Municipio, ejerciendo la facultad económico-coactiva en favor de los créditos fiscales;
 
-Ejercer el derecho de previa observación de los acuerdos que se pretendan someter a consideración del Ayuntamiento, a efecto de solicitar la votación calificada para su aprobación en los términos de su reglamentación interna;
+VI. Ejercer el derecho de previa observación de los acuerdos que se pretendan someter a consideración del Ayuntamiento, a efecto de solicitar la votación calificada para su aprobación en los términos de su reglamentación interna;
 
-Cumplir y hacer cumplir las disposiciones normativas derivadas de las leyes y reglamentos federales, estatales y municipales, dentro del ámbito de su competencia;
+VII. Cumplir y hacer cumplir las disposiciones normativas derivadas de las leyes y reglamentos federales, estatales y municipales, dentro del ámbito de su competencia;
 
 *REFORMADA, P.O. 27 DE FEBRERO DE 2026*
 
-Promover entre los habitantes del municipio la cultura de la paz, el conocimiento, respeto y defensa de los derechos humanos; la igualdad de trato y oportunidades entre mujeres y hombres y la protección de los derechos de los pueblos indígenas;
+VIII. Promover entre los habitantes del municipio la cultura de la paz, el conocimiento, respeto y defensa de los derechos humanos; la igualdad de trato y oportunidades entre mujeres y hombres y la protección de los derechos de los pueblos indígenas;
 
 *REFORMADA, P.O. 7 DE MAYO DE 2024*
 
-Promover la capacitación continua de las personas servidoras públicas de la administración pública municipal, y el desarrollo de trabajo conjunto entre autoridades municipales y sociedad civil, en materia de igualdad de trato y oportunidades entre mujeres y hombres, así como su difusión;
+IX. Promover la capacitación continua de las personas servidoras públicas de la administración pública municipal, y el desarrollo de trabajo conjunto entre autoridades municipales y sociedad civil, en materia de igualdad de trato y oportunidades entre mujeres y hombres, así como su difusión;
 
 *REFORMADA [N. DE E. REUBICADA], P.O. 18 DE ENERO DE 2019*
 
-Ejecutar los planes y programas municipales, implementando los controles presupuestales correspondientes a fin de formular la cuenta pública que será sometida al Congreso del Estado;
+X. Ejecutar los planes y programas municipales, implementando los controles presupuestales correspondientes a fin de formular la cuenta pública que será sometida al Congreso del Estado;
 
 *REFORMADA, P.O. 18 DE ENERO DE 2019*
 
-Garantizar y cumplir con el principio de interés superior de la niñez, así como impulsar e implementar conforme a las normas y las bases competenciales concurrentes en materia federal y estatal, el Sistema de Protección a Menores;
+XI. Garantizar y cumplir con el principio de interés superior de la niñez, así como impulsar e implementar conforme a las normas y las bases competenciales concurrentes en materia federal y estatal, el Sistema de Protección a Menores;
 
 *REFORMADA, P.O. 18 DE ENERO DE 2019*
 
-Rendir anualmente durante la primera semana del mes de octubre un informe público sobre el estado que guarda la Administración Pública Municipal; el informe correspondiente al último año de gestión municipal deberá rendirse dentro de la primera semana del mes de agosto, y
+XII. Rendir anualmente durante la primera semana del mes de octubre un informe público sobre el estado que guarda la Administración Pública Municipal; el informe correspondiente al último año de gestión municipal deberá rendirse dentro de la primera semana del mes de agosto, y
 
 *REFORMADA [N. DE E. REUBICADA], P.O. 18 DE ENERO DE 2019*
 
-Todas aquellas que el Ayuntamiento le confiera en su reglamentación interior o de gobierno, o en los acuerdos específicos que adopte.
+XIII. Todas aquellas que el Ayuntamiento le confiera en su reglamentación interior o de gobierno, o en los acuerdos específicos que adopte.
 
 ###### Artículo 8.
 
@@ -165,75 +165,75 @@ De la persona titular de la Sindicatura Procuradora.- La persona titular de la S
 
 *REFORMADA, P.O. 7 DE MAYO DE 2024*
 
-Ejercer la representación jurídica del Ayuntamiento en los litigios jurisdiccionales, así como en las negociaciones relativas a la hacienda municipal, pudiendo otorgar poder legal y delegar sus facultades, con arreglo a las que específicamente el Ayuntamiento le delegue.
+I. Ejercer la representación jurídica del Ayuntamiento en los litigios jurisdiccionales, así como en las negociaciones relativas a la hacienda municipal, pudiendo otorgar poder legal y delegar sus facultades, con arreglo a las que específicamente el Ayuntamiento le delegue.
 
 En caso de que la persona titular de la Sindicatura Procuradora, por cualquiera de las causas o supuestos enunciados en las normas técnicas o reglamentos que para tal efecto establezcan los propios Ayuntamientos, se encuentre imposibilitada para ejercer la representación jurídica del Ayuntamiento, la podrá ejercer la persona titular de la Presidencia Municipal por acuerdo del Ayuntamiento, estando obligado a dar cuenta de su actuación ante el órgano de gobierno municipal.
 
-Nombrar y remover al personal a su cargo;
+II. Nombrar y remover al personal a su cargo;
 
 *REFORMADA, P.O. 7 DE MAYO DE 2024*
 
-Vigilar que la administración de los bienes del Municipio, la recaudación fiscal, los procedimientos administrativos, la ejecución de obras y el ejercicio de los recursos, se realicen conforme a las disposiciones normativas aplicables en la materia, dictando las medidas preventivas correspondientes e imponiendo las sanciones que resulten procedentes, de conformidad con lo dispuesto por la Ley de la materia y la reglamentación municipal,
+III. Vigilar que la administración de los bienes del Municipio, la recaudación fiscal, los procedimientos administrativos, la ejecución de obras y el ejercicio de los recursos, se realicen conforme a las disposiciones normativas aplicables en la materia, dictando las medidas preventivas correspondientes e imponiendo las sanciones que resulten procedentes, de conformidad con lo dispuesto por la Ley de la materia y la reglamentación municipal,
 
 *REFORMADA, P.O. 8 DE JUNIO DE 2018*
 
-Investigar, substanciar el procedimiento administrativo y en su caso, determinar la existencia de responsabilidades administrativas graves y no graves; para el caso de faltas administrativas no graves impondrá las sanciones administrativas correspondientes en términos de los establecido en la Ley de Responsabilidades Administrativas del Estado de Baja California, ya sea que el procedimiento se haya seguido por denuncia, de oficio o derivado de las auditorías practicadas por las autoridades competentes;
+IV. Investigar, substanciar el procedimiento administrativo y en su caso, determinar la existencia de responsabilidades administrativas graves y no graves; para el caso de faltas administrativas no graves impondrá las sanciones administrativas correspondientes en términos de los establecido en la Ley de Responsabilidades Administrativas del Estado de Baja California, ya sea que el procedimiento se haya seguido por denuncia, de oficio o derivado de las auditorías practicadas por las autoridades competentes;
 
 *REFORMADA, P.O. 26 DE OCTUBRE DE 2012*
 
-En caso de presumirse la comisión de ilícitos sancionados por el Código Penal del Estado o de la Federación, presentar las denuncias o querellas ante las autoridades competentes;
+V. En caso de presumirse la comisión de ilícitos sancionados por el Código Penal del Estado o de la Federación, presentar las denuncias o querellas ante las autoridades competentes;
 
 *REFORMADA, P.O. 23 DE AGOSTO DE 2013*
 
-Dictar las medidas preventivas correspondientes;
+VI. Dictar las medidas preventivas correspondientes;
 
 *REFORMADA, P.O. 7 DE MAYO DE 2024*
 
-Si con motivo del resultado de la investigación que se inicie, ya sea derivada de una Auditoria Interna, de una denuncia o de oficio se llegaren a encontrar faltas administrativas graves, deberá elaborar el Informe de presunta responsabilidad administrativa y promover las responsabilidades que sean procedentes ante el Tribunal Estatal de Justicia Administrativa, así como presentar la denuncia de hechos ante la Fiscalía Especializada en combate a la corrupción del Estado o demás autoridades competentes, para la imposición de las sanciones que correspondan a las personas servidoras públicas o a particulares en los términos de las disposiciones legales aplicables; debiendo además cuando corresponda, informar de ello al Congreso del Estado y a la Auditoria Superior del Estado una vez concluidas las diligencias de investigación y dentro de un plazo de cinco días hábiles contados a partir del momento en que haya sido calificada como grave la falta administrativa;
+VII. Si con motivo del resultado de la investigación que se inicie, ya sea derivada de una Auditoria Interna, de una denuncia o de oficio se llegaren a encontrar faltas administrativas graves, deberá elaborar el Informe de presunta responsabilidad administrativa y promover las responsabilidades que sean procedentes ante el Tribunal Estatal de Justicia Administrativa, así como presentar la denuncia de hechos ante la Fiscalía Especializada en combate a la corrupción del Estado o demás autoridades competentes, para la imposición de las sanciones que correspondan a las personas servidoras públicas o a particulares en los términos de las disposiciones legales aplicables; debiendo además cuando corresponda, informar de ello al Congreso del Estado y a la Auditoria Superior del Estado una vez concluidas las diligencias de investigación y dentro de un plazo de cinco días hábiles contados a partir del momento en que haya sido calificada como grave la falta administrativa;
 
 *REFORMADA, P.O. 8 DE JUNIO DE 2018*
 
-Recibir de la Auditoría Superior del Estado de Baja California, las acciones y recomendaciones resultantes de la fiscalización de las cuentas públicas y proceder de conformidad a lo establecido en la Ley de la materia;
+VIII. Recibir de la Auditoría Superior del Estado de Baja California, las acciones y recomendaciones resultantes de la fiscalización de las cuentas públicas y proceder de conformidad a lo establecido en la Ley de la materia;
 
 *REFORMADA, P.O. 8 DE JUNIO DE 2018*
 
-Recibir y dar debido cumplimiento a los dictámenes emitidos por el Congreso del Estado, derivados de la fiscalización de las cuentas públicas correspondientes, según lo establecido en la Ley de Fiscalización y Rendición de Cuentas del Estado de Baja California y sus Municipios;
+IX. Recibir y dar debido cumplimiento a los dictámenes emitidos por el Congreso del Estado, derivados de la fiscalización de las cuentas públicas correspondientes, según lo establecido en la Ley de Fiscalización y Rendición de Cuentas del Estado de Baja California y sus Municipios;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2016*
 
-Participar en la formulación y vigilancia de la ejecución de los programas municipales de desarrollo social;
+X. Participar en la formulación y vigilancia de la ejecución de los programas municipales de desarrollo social;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 30 DE DICIEMBRE DE 2016*
 
-Participar en los programas y políticas públicas en materia de desarrollo social que se realicen en el ámbito de su competencia y vigilar que se hagan públicos sus resultados;
+XI. Participar en los programas y políticas públicas en materia de desarrollo social que se realicen en el ámbito de su competencia y vigilar que se hagan públicos sus resultados;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 30 DE DICIEMBRE DE 2016*
 
-Proponer mecanismos de inclusión de participación social en los programas y acciones de desarrollo social;
+XII. Proponer mecanismos de inclusión de participación social en los programas y acciones de desarrollo social;
 
 *REFORMADA, P.O. 7 DE MAYO DE 2024*
 
-Recibir y dar trámite a las quejas contra personas servidoras públicas o con relación a los servicios prestados por el ayuntamiento;
+XIII. Recibir y dar trámite a las quejas contra personas servidoras públicas o con relación a los servicios prestados por el ayuntamiento;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 30 DE DICIEMBRE DE 2016*
 
-Instrumentar y operar un sistema de comunicación con la población en general, con relación a la prestación de servicios municipales;
+XIV. Instrumentar y operar un sistema de comunicación con la población en general, con relación a la prestación de servicios municipales;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 30 DE DICIEMBRE DE 2016*
 
-Instrumentar mecanismos para que la ciudadanía participe en la vigilancia de obras públicas y programas estratégicos del Ayuntamiento;
+XV. Instrumentar mecanismos para que la ciudadanía participe en la vigilancia de obras públicas y programas estratégicos del Ayuntamiento;
 
 *REFORMADA, P.O. 7 DE MAYO DE 2024*
 
-Convocar, capacitar, evaluar, seleccionar, nombrar, remover, coordinar y supervisar a las personas Comisarias Sociales Honorarias conforme al procedimiento establecido en ésta Ley y en la normatividad técnica de cada Ayuntamiento;
+XVI. Convocar, capacitar, evaluar, seleccionar, nombrar, remover, coordinar y supervisar a las personas Comisarias Sociales Honorarias conforme al procedimiento establecido en ésta Ley y en la normatividad técnica de cada Ayuntamiento;
 
 *REFORMADA, P.O. 7 DE MAYO DE 2024*
 
-Presidir las reuniones de las personas Comisarias Sociales Honorarias;
+XVII. Presidir las reuniones de las personas Comisarias Sociales Honorarias;
 
 *REFORMADA [N. DE E, ADICIONADA], P.O. 10 DE NOVIEMBRE DE 2017*
 
-Las demás que el Ayuntamiento le confiera en su reglamentación interior o de gobierno, o en los acuerdos específicos que adopte.
+XVIII. Las demás que el Ayuntamiento le confiera en su reglamentación interior o de gobierno, o en los acuerdos específicos que adopte.
 
 *REFORMADO, P.O. 7 DE MAYO DE 2024*
 
@@ -251,15 +251,15 @@ Las personas titulares de las Regidurías, en conjunto con las personas titulare
 
 *REFORMADA, P.O. 9 DE MARZO DE 2018*
 
-Participar en las sesiones de cabildo y en la gestión de los intereses del Municipio en general y de las demarcaciones territoriales interiores en su caso, así como tener a su cargo, la atención de la gestión comunitaria, de conformidad con lo que al efecto establezca la reglamentación interna de cada Ayuntamiento;
+I. Participar en las sesiones de cabildo y en la gestión de los intereses del Municipio en general y de las demarcaciones territoriales interiores en su caso, así como tener a su cargo, la atención de la gestión comunitaria, de conformidad con lo que al efecto establezca la reglamentación interna de cada Ayuntamiento;
 
-Integrarse y formar parte de las comisiones ordinarias y extraordinarias que establezca el Ayuntamiento, ejerciendo las facultades de inspección y vigilancia de los ramos de la administración pública a su cargo;
+II. Integrarse y formar parte de las comisiones ordinarias y extraordinarias que establezca el Ayuntamiento, ejerciendo las facultades de inspección y vigilancia de los ramos de la administración pública a su cargo;
 
 *REFORMADA, P.O. 7 DE MAYO DE 2024*
 
-Obtener de la persona titular de la Presidencia Municipal, información, datos o antecedentes relativos a los servicios de las diferentes dependencias del órgano ejecutivo, que resulten necesarios para el desarrollo de su función; y,
+III. Obtener de la persona titular de la Presidencia Municipal, información, datos o antecedentes relativos a los servicios de las diferentes dependencias del órgano ejecutivo, que resulten necesarios para el desarrollo de su función; y,
 
-Las demás relativas a su función, que el propio Ayuntamiento establezca en su reglamentación interna o de gobierno o por virtud de los acuerdos respectivos.
+IV. Las demás relativas a su función, que el propio Ayuntamiento establezca en su reglamentación interna o de gobierno o por virtud de los acuerdos respectivos.
 
 *REFORMADO, P.O. 7 DE MAYO DE 2024*
 
@@ -315,31 +315,31 @@ De la inspección de la Hacienda Pública Municipal.- La inspección de la hacie
 
 Del Patrimonio de los Municipios.- El patrimonio de los Municipios lo constituye el conjunto de derechos y obligaciones a su cargo, asi como sus bienes del dominio público, destinados al uso común o a la prestación de un servicio público de carácter municipal y sus bienes propios, bajo la siguiente clasificación:
 
-Son bienes de dominio público municipal enunciativamente:
+I. Son bienes de dominio público municipal enunciativamente:
 
-Los que se destinen para equipamiento público municipal o de uso común, dentro de los centros de población;
+a) Los que se destinen para equipamiento público municipal o de uso común, dentro de los centros de población;
 
-Los destinados por el Ayuntamiento a un servicio público y los propios que de hecho utilice para dichos fines;
+b) Los destinados por el Ayuntamiento a un servicio público y los propios que de hecho utilice para dichos fines;
 
-Los monumentos históricos, arqueológicos, artísticos, de naturaleza mueble e inmueble, de propiedad municipal;
+c) Los monumentos históricos, arqueológicos, artísticos, de naturaleza mueble e inmueble, de propiedad municipal;
 
-Los muebles municipales que por su naturaleza normalmente no sean sustituibles, y
+d) Los muebles municipales que por su naturaleza normalmente no sean sustituibles, y
 
-Las servidumbres, cuando el predio dominante sea uno de los indicados en este artículo.
+e) Las servidumbres, cuando el predio dominante sea uno de los indicados en este artículo.
 
 *REFORMADO, P.O. 7 DE MAYO DE 2024*
 
 La incorporación patrimonial de un bien al régimen del dominio público municipal se hará por la persona titular de la Presidencia Municipal, de conformidad con lo que para el caso determine la reglamentación que adopte el Ayuntamiento.
 
-Son bienes propios municipales, enunciativamente:
+II. Son bienes propios municipales, enunciativamente:
 
-Los abandonados, adjudicados al Municipio por la autoridad judicial;
+a) Los abandonados, adjudicados al Municipio por la autoridad judicial;
 
-Los que resulten de la liquidación o extinción de organismos de derecho municipal;
+b) Los que resulten de la liquidación o extinción de organismos de derecho municipal;
 
-Los muebles no comprendidos en el inciso d), de la fracción I, de este artículo, y
+c) Los muebles no comprendidos en el inciso d), de la fracción I, de este artículo, y
 
-Los inmuebles o muebles que adquiera el Municipio, hasta en tanto no se destinen al uso común, a la prestación de un servicio público, o alguna de las actividades que se equiparen a éstas.
+d) Los inmuebles o muebles que adquiera el Municipio, hasta en tanto no se destinen al uso común, a la prestación de un servicio público, o alguna de las actividades que se equiparen a éstas.
 
 Con excepción del Comodato para fines particulares, los Ayuntamientos pueden ejecutar sobre sus bienes propios, todos los actos de administración y de dominio que regula el derecho común.
 
@@ -353,15 +353,15 @@ De la Protección de Bienes del Dominio Público.- Los Ayuntamientos poseen la p
 
 De la Disposición del Patrimonio Municipal.- Para disponer del patrimonio municipal, se requiere de la votación favorable de las dos terceras partes de las personas integrantes del Ayuntamiento, para autorizar los siguientes actos:
 
-La desincorporación del régimen del dominio público y su incorporación al régimen de bienes propios del Municipio, de toda clase de bienes inmuebles que ostenten esta naturaleza conforme a las normas aplicables;
+I. La desincorporación del régimen del dominio público y su incorporación al régimen de bienes propios del Municipio, de toda clase de bienes inmuebles que ostenten esta naturaleza conforme a las normas aplicables;
 
-La enajenación, gravamen o afectación de cualquier índole, respecto de un bien propio de naturaleza inmueble del Municipio, o que sea sujeto de desincorporación de su régimen de dominio público;
+II. La enajenación, gravamen o afectación de cualquier índole, respecto de un bien propio de naturaleza inmueble del Municipio, o que sea sujeto de desincorporación de su régimen de dominio público;
 
-La adquisición del dominio de un bien inmueble, cuando vaya a ser destinado al uso común, a equipamiento público o a la prestación de un servicio de naturaleza municipal;
+III. La adquisición del dominio de un bien inmueble, cuando vaya a ser destinado al uso común, a equipamiento público o a la prestación de un servicio de naturaleza municipal;
 
-El otorgamiento de concesiones respecto de la prestación de un servicio público, ya sea de carácter municipal o supramunicipal a su cargo, o del uso y disfrute de un bien inmueble municipal que sea sujeto de aprovechamiento particular, conforme al reglamento respectivo, cuando la concesión exceda el término de gestión constitucional del Ayuntamiento que se trate; y
+IV. El otorgamiento de concesiones respecto de la prestación de un servicio público, ya sea de carácter municipal o supramunicipal a su cargo, o del uso y disfrute de un bien inmueble municipal que sea sujeto de aprovechamiento particular, conforme al reglamento respectivo, cuando la concesión exceda el término de gestión constitucional del Ayuntamiento que se trate; y
 
-La autorización de actos cuyos efectos jurídicos establezcan obligaciones que trasciendan el período de gestión constitucional del Ayuntamiento.
+V. La autorización de actos cuyos efectos jurídicos establezcan obligaciones que trasciendan el período de gestión constitucional del Ayuntamiento.
 
 Los demás casos se regirán conforme a las disposiciones, condiciones y requisitos que se establezcan en la reglamentación municipal de la materia.
 
@@ -369,21 +369,21 @@ Los demás casos se regirán conforme a las disposiciones, condiciones y requisi
 
 De la Desincorporación de Bienes Municipales.- Los bienes que se encuentren integrados dentro del régimen de dominio público municipal, podrán ser desincorporados bajo la responsabilidad del ayuntamiento, cuando por algún motivo dejen de ser útiles para la prestación de un servicio público o algún otro aprovechamiento en beneficio de la comunidad. Para proceder a su desincorporación, se deberán cumplir los siguientes requisitos:
 
-Se formulará un dictamen técnico en el que se determine que dicho bien no es apto de ser utilizado para la prestación de un servicio público y que no es susceptible de aprovechamiento en beneficio de la comunidad, y
+I. Se formulará un dictamen técnico en el que se determine que dicho bien no es apto de ser utilizado para la prestación de un servicio público y que no es susceptible de aprovechamiento en beneficio de la comunidad, y
 
-Se integrará un expediente en el cual se establezcan las características generales del bien, sus dimensiones, ubicación, valor comercial determinado por perito autorizado y las razones de su desincorporación, así como el destino final del bien o de los recursos que se obtengan en caso de que se pretendan gravar o enajenar.
+II. Se integrará un expediente en el cual se establezcan las características generales del bien, sus dimensiones, ubicación, valor comercial determinado por perito autorizado y las razones de su desincorporación, así como el destino final del bien o de los recursos que se obtengan en caso de que se pretendan gravar o enajenar.
 
 ###### Artículo 17.
 
 Del Otorgamiento de Concesiones.- De conformidad con las previsiones y procedimientos que establezca el reglamento respectivo y con excepción de los servicios relativos a seguridad pública y tránsito, los Ayuntamientos podrán concesionar bienes o la prestación de los servicios públicos a su cargo, a personas físicas o morales, bajo las siguientes bases:
 
-El Ayuntamiento deberá adoptar acuerdo en el cual declare la imposibilidad de prestar directamente el servicio de que se trate, emitiendo convocatoria para sujetar al régimen de concesión, el bien o la prestación del servicio público, incluyendo los términos, condiciones y caducidad bajo los cuales habrá de otorgar y el procedimiento al que se sujetará;
+I. El Ayuntamiento deberá adoptar acuerdo en el cual declare la imposibilidad de prestar directamente el servicio de que se trate, emitiendo convocatoria para sujetar al régimen de concesión, el bien o la prestación del servicio público, incluyendo los términos, condiciones y caducidad bajo los cuales habrá de otorgar y el procedimiento al que se sujetará;
 
-Los solicitantes deberán establecer las garantías de seguridad, calidad, suficiencia y regularidad en la prestación del servicio público sujeto a régimen de concesión;
+II. Los solicitantes deberán establecer las garantías de seguridad, calidad, suficiencia y regularidad en la prestación del servicio público sujeto a régimen de concesión;
 
-Las personas físicas vecinas del municipio y las morales radicadas en él, tendrán preferencia en igualdad de circunstancias sobre los demás solicitantes y siempre que sea posible, se otorgará a varios concesionarios sobre uno solo, y
+III. Las personas físicas vecinas del municipio y las morales radicadas en él, tendrán preferencia en igualdad de circunstancias sobre los demás solicitantes y siempre que sea posible, se otorgará a varios concesionarios sobre uno solo, y
 
-Los Ayuntamientos no podrán otorgar concesiones sobre bienes, o para la prestación de servicios públicos municipales a miembros del Ayuntamiento, funcionarios, comisionados o empleados públicos, sus cónyuges, parientes consanguíneos en línea recta sin limitación de grado, colaterales hasta el segundo grado y parientes por afinidad o a empresas en las cuales sean representantes o tengan intereses económicos las personas mencionadas con anterioridad.
+IV. Los Ayuntamientos no podrán otorgar concesiones sobre bienes, o para la prestación de servicios públicos municipales a miembros del Ayuntamiento, funcionarios, comisionados o empleados públicos, sus cónyuges, parientes consanguíneos en línea recta sin limitación de grado, colaterales hasta el segundo grado y parientes por afinidad o a empresas en las cuales sean representantes o tengan intereses económicos las personas mencionadas con anterioridad.
 
 ### Título SEGUNDO · DEL RÉGIMEN JURÍDICO MUNICIPAL
 
@@ -467,7 +467,7 @@ De la Creación o Supresión de Municipios.- Para la creación o supresión de u
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE SEPTIEMBRE DE 2025*
 
-El procedimiento se iniciará mediante solicitud expresa, por escrito de las y los ciudadanos vecinos de la demarcación territorial que se proponga para conformar o suprimir un Municipio, o bien por las y los Diputados, la persona Titular del Ejecutivo o los Ayuntamientos.
+I. El procedimiento se iniciará mediante solicitud expresa, por escrito de las y los ciudadanos vecinos de la demarcación territorial que se proponga para conformar o suprimir un Municipio, o bien por las y los Diputados, la persona Titular del Ejecutivo o los Ayuntamientos.
 
 En caso de que la solicitud provenga de la ciudadanía, ésta deberá cubrir el porcentaje requerido por la Ley de la materia para la procedencia del plebiscito.
 
@@ -475,33 +475,33 @@ Cuando la solicitud para conformar o suprimir un Municipio sea realizada por las
 
 *REFORMADA, P.O. 5 DE SEPTIEMBRE DE 2025*
 
-En todos los casos, el Congreso del Estado conformará una Comisión Especial encargada de revisar la autenticidad y los contenidos de la documentación presentada, solicitará los dictámenes de viabilidad correspondientes y con base en los mismos, aprobará o desechará la solicitud planteada, debiendo en todo caso fundar y motivar su resolución;
+II. En todos los casos, el Congreso del Estado conformará una Comisión Especial encargada de revisar la autenticidad y los contenidos de la documentación presentada, solicitará los dictámenes de viabilidad correspondientes y con base en los mismos, aprobará o desechará la solicitud planteada, debiendo en todo caso fundar y motivar su resolución;
 
 En cuanto a la creación de Municipios, la Comisión Especial observará lo establecido en el artículo 76 de la Constitución Local, y además, que la documentación presentada y los dictámenes de viabilidad correspondientes contengan:
 
-La descripción, análisis exhaustivo y estudio técnico-científico de factibilidad, tomando en cuenta los factores geográficos, demográficos, históricos, socioculturales, políticos y socioeconómicos del territorio respectivo;
+a) La descripción, análisis exhaustivo y estudio técnico-científico de factibilidad, tomando en cuenta los factores geográficos, demográficos, históricos, socioculturales, políticos y socioeconómicos del territorio respectivo;
 
-La justificación de la creación del Municipio en función del desarrollo integral sustentable, así como la necesidad de la prestación de los servicios públicos de su competencia;
+b) La justificación de la creación del Municipio en función del desarrollo integral sustentable, así como la necesidad de la prestación de los servicios públicos de su competencia;
 
-La disposición de los recursos económicos suficientes para cubrir las erogaciones que requiera para operar la administración pública municipal;
+c) La disposición de los recursos económicos suficientes para cubrir las erogaciones que requiera para operar la administración pública municipal;
 
-La disposición de bienes inmuebles e instalaciones necesarios para el funcionamiento de los servicios públicos municipales, señalados en la Ley de la materia; y,
+d) La disposición de bienes inmuebles e instalaciones necesarios para el funcionamiento de los servicios públicos municipales, señalados en la Ley de la materia; y,
 
-Lo demás que determinen las leyes correspondientes.
+e) Lo demás que determinen las leyes correspondientes.
 
 En el proceso de creación de un Municipio, se observará que no se quebrante la unidad social, cultural o geográfica de la población de los Municipios afectados o se disminuyan los ingresos de éstos en forma tal que sean insuficientes para cubrir las erogaciones de su administración pública.
 
 *REFORMADA, P.O. 10 DE ENERO DE 2020*
 
-De resultar procedente la petición, se procederá a realizar el plebiscito correspondiente dentro de la demarcación territorial que se proponga para conformar o suprimir un Municipio, conforme a la Ley de la materia;
+III. De resultar procedente la petición, se procederá a realizar el plebiscito correspondiente dentro de la demarcación territorial que se proponga para conformar o suprimir un Municipio, conforme a la Ley de la materia;
 
-Una vez obtenidos los resultados del plebiscito, si éste resulta aprobatorio, se deberá solicitar la opinión fundada de los Ayuntamientos afectados, respecto de la conveniencia de la creación o supresión que se propone, la cual deberán remitir dentro de los treinta días hábiles siguientes a la fecha en que se les comunique la solicitud. De no hacerlo, se entenderá como opinión favorable;
+IV. Una vez obtenidos los resultados del plebiscito, si éste resulta aprobatorio, se deberá solicitar la opinión fundada de los Ayuntamientos afectados, respecto de la conveniencia de la creación o supresión que se propone, la cual deberán remitir dentro de los treinta días hábiles siguientes a la fecha en que se les comunique la solicitud. De no hacerlo, se entenderá como opinión favorable;
 
-Agotado el procedimiento anterior, la petición será sometida a la aprobación del Congreso del Estado; y
+V. Agotado el procedimiento anterior, la petición será sometida a la aprobación del Congreso del Estado; y
 
 *REFORMADA, P.O. 7 DE MAYO DE 2024*
 
-De resultar procedente la creación de un Municipio, el Congreso del Estado designará, a propuesta de la persona titular del Poder Ejecutivo, el Concejo Municipal Fundacional, que fungirá hasta en tanto se realicen las elecciones ordinarias correspondientes, decretando las provisiones necesarias para la transferencia del patrimonio correspondiente.
+VI. De resultar procedente la creación de un Municipio, el Congreso del Estado designará, a propuesta de la persona titular del Poder Ejecutivo, el Concejo Municipal Fundacional, que fungirá hasta en tanto se realicen las elecciones ordinarias correspondientes, decretando las provisiones necesarias para la transferencia del patrimonio correspondiente.
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 5 DE SEPTIEMBRE DE 2025*
 
@@ -537,13 +537,13 @@ De las personas con vecindad en el Municipio.- Son personas con vecindad en el M
 
 De la Adquisición de la Vecindad.- La vecindad en un Municipio se adquiere por:
 
-El establecimiento del domicilio de las personas, conforme lo dispone el Código Civil del Estado;
+I. El establecimiento del domicilio de las personas, conforme lo dispone el Código Civil del Estado;
 
-La residencia efectiva y comprobable, por más de seis meses; y
+II. La residencia efectiva y comprobable, por más de seis meses; y
 
 *REFORMADA, P.O. 7 DE MAYO DE 2024*
 
-En caso de personas extranjeras, deberán acreditar su legal estancia en el país, con residencia en el territorio municipal.
+III. En caso de personas extranjeras, deberán acreditar su legal estancia en el país, con residencia en el territorio municipal.
 
 ###### Artículo 31 BIS.
 
@@ -561,9 +561,9 @@ En los casos que no existan en los expedientes de la autoridad, documentos o dat
 
 De la Pérdida de la Calidad de Vecino.- La calidad de vecino de un Municipio se pierde por:
 
-Ausencia legal resuelta por autoridad judicial, y
+I. Ausencia legal resuelta por autoridad judicial, y
 
-Ausencia por más de dos años del territorio municipal.
+II. Ausencia por más de dos años del territorio municipal.
 
 La vecindad no se pierde por ausencia física originada por el desempeño de un empleo, comisión o cargo de elección popular, o con motivos de estudios o negocios. En este último caso, será necesario que la persona manifieste expresamente su intención de retener la residencia en el Municipio de que se trate.
 
@@ -603,15 +603,15 @@ La sesión solemne de toma de protesta se desarrollará de conformidad con la si
 
 *REFORMADA, P.O. 7 DE MAYO DE 2024*
 
-Toma de lista de presentes de Munícipes entrantes por parte de la persona titular de la secretaria fedataria del Ayuntamiento;
+I. Toma de lista de presentes de Munícipes entrantes por parte de la persona titular de la secretaria fedataria del Ayuntamiento;
 
 *REFORMADA, P.O. 7 DE MAYO DE 2024*
 
-La rendición de la protesta legal de las personas integrantes del Ayuntamiento entrante, ante el representante del Congreso del Estado y la comunidad;
+II. La rendición de la protesta legal de las personas integrantes del Ayuntamiento entrante, ante el representante del Congreso del Estado y la comunidad;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 7 DE MAYO DE 2024*
 
-La declaratoria de instalación del Ayuntamiento que hará la nueva persona titular de la Presidencia Municipal, en los siguientes términos:
+III. La declaratoria de instalación del Ayuntamiento que hará la nueva persona titular de la Presidencia Municipal, en los siguientes términos:
 
 "Queda legítimamente instalado el Ayuntamiento del Municipio de... que deberá funcionar durante el período que comprende del uno de octubre del año de... al treinta de septiembre del año..."
 
@@ -657,19 +657,19 @@ De la Revocación del Mandato de Munícipes.- Sólo por causa grave, el Congreso
 
 *REFORMADA, P.O. 7 DE MAYO DE 2024*
 
-Cuando una persona Munícipe se encuentre afectada en su estado de salud, de tal forma que le sea imposible o inconveniente el continuar en el desempeño de su cargo o el desarrollo de sus funciones;
+I. Cuando una persona Munícipe se encuentre afectada en su estado de salud, de tal forma que le sea imposible o inconveniente el continuar en el desempeño de su cargo o el desarrollo de sus funciones;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 7 DE MAYO DE 2024*
 
-Cuando un Ayuntamiento, de conformidad con su reglamento interno, adopte resolución de responsabilidad en contra de una persona Munícipe, por los siguientes motivos:
+II. Cuando un Ayuntamiento, de conformidad con su reglamento interno, adopte resolución de responsabilidad en contra de una persona Munícipe, por los siguientes motivos:
 
-Realizar actos que impliquen la violación a las Leyes y Reglamentos vigentes en el Estado;
+a) Realizar actos que impliquen la violación a las Leyes y Reglamentos vigentes en el Estado;
 
-Ejecutar planes o programas o disponer de recursos públicos de manera distinta a la aprobada por el Ayuntamiento, y
+b) Ejecutar planes o programas o disponer de recursos públicos de manera distinta a la aprobada por el Ayuntamiento, y
 
 *REFORMADO, P.O. 7 DE MAYO DE 2024*
 
-\- Cuando una persona Munícipe dejare de asistir a las sesiones de Cabildo o de las comisiones instituidas por el Ayuntamiento, o sea omiso en el desempeño de sus funciones y con ello se cause perjuicio grave a las instituciones municipales o a la comunidad.
+c). - Cuando una persona Munícipe dejare de asistir a las sesiones de Cabildo o de las comisiones instituidas por el Ayuntamiento, o sea omiso en el desempeño de sus funciones y con ello se cause perjuicio grave a las instituciones municipales o a la comunidad.
 
 *REFORMADO, P.O. 7 DE MAYO DE 2024*
 
@@ -693,7 +693,7 @@ Ante la ausencia de Munícipes, se observarán las bases siguientes:
 
 *REFORMADA, P.O. 23 DE JUNIO DE 2023*
 
-Las ausencias que no excedan de quince días, se harán del conocimiento del Ayuntamiento sin que se requiera acuerdo de Cabildo para autorizarlas. No será necesario suplirlas a menos que afecte la integración de Cabildo necesario para el quórum legal, en ese caso se llamará a la persona suplente para que cubra su ausencia.
+I. Las ausencias que no excedan de quince días, se harán del conocimiento del Ayuntamiento sin que se requiera acuerdo de Cabildo para autorizarlas. No será necesario suplirlas a menos que afecte la integración de Cabildo necesario para el quórum legal, en ese caso se llamará a la persona suplente para que cubra su ausencia.
 
 *REFORMADO, P.O. 7 DE MAYO DE 2024*
 
@@ -701,13 +701,13 @@ Tratándose de la persona titular de la Presidencia Municipal, las ausencias que
 
 *REFORMADA, P.O. 7 DE MAYO DE 2024*
 
-Las ausencias de munícipes que excedan de quince días, requerirán de licencia para ausentarse del ejercicio de sus funciones y deberá contar con la autorización del Cabildo, el cual deberá pronunciarse y resolver sobre la misma en un plazo no mayor a 48 horas a partir de la solicitud, en el entendido que de no resolverse en dicho periodo se considerará autorizada por afirmativa ficta. El Cabildo resolverá tomando en cuenta las causas de justificación para ausentarse del cargo. Dicha ausencia deberá ser cubierta por su suplente.
+II. Las ausencias de munícipes que excedan de quince días, requerirán de licencia para ausentarse del ejercicio de sus funciones y deberá contar con la autorización del Cabildo, el cual deberá pronunciarse y resolver sobre la misma en un plazo no mayor a 48 horas a partir de la solicitud, en el entendido que de no resolverse en dicho periodo se considerará autorizada por afirmativa ficta. El Cabildo resolverá tomando en cuenta las causas de justificación para ausentarse del cargo. Dicha ausencia deberá ser cubierta por su suplente.
 
 Para la reincorporación de munícipes, bastará que presente escrito firmado dirigido a la Presidencia Municipal, señalando la fecha de su regreso al menos con 24 horas de anticipación a la fecha pretendida. La Presidencia Municipal deberá comunicar de inmediato a la persona edil suplente en funciones, así como a las demás personas integrantes del Cabildo el escrito de regreso, ya sea por medio de comunicación oficial o bien, en sesión de Cabildo, lo que suceda primero.
 
 *REFORMADA, P.O. 7 DE MAYO DE 2024*
 
-Serán consideradas causas de justificación de ausencias de integrantes del Ayuntamiento, el cumplimiento de comisiones de trabajo acordadas por el Cabildo, solicitud de licencias, incapacidad médica probada y causas de fuerza mayor calificadas por el Cabildo o reconocidas en su reglamentación interna.
+III. Serán consideradas causas de justificación de ausencias de integrantes del Ayuntamiento, el cumplimiento de comisiones de trabajo acordadas por el Cabildo, solicitud de licencias, incapacidad médica probada y causas de fuerza mayor calificadas por el Cabildo o reconocidas en su reglamentación interna.
 
 ### Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO Y MEDIOS DE DEFENSA
 
@@ -727,21 +727,21 @@ Bases que Rigen el Procedimiento Administrativo.- Las actuaciones administrativa
 
 *REFORMADA, P.O. 7 DE MAYO DE 2024*
 
-El procedimiento administrativo podrá iniciarse de oficio o a petición de parte interesada. Las manifestaciones, informes o declaraciones rendidas por las personas interesadas ante la Autoridad competente se presumirán ciertas, salvo prueba en contrario, aun cuando estén sujetas al control y verificación de la propia Autoridad. Si los informes o declaraciones proporcionados por las personas interesadas resultan falsos, se aplicarán las sanciones administrativas correspondientes, sin perjuicio de las penas en que incurren aquellas personas que se conducen con falsedad, de acuerdo con los ordenamientos legales aplicables. La actuación administrativa de la autoridad y la de las personas interesadas se sujetará al principio de buena fe;
+I. El procedimiento administrativo podrá iniciarse de oficio o a petición de parte interesada. Las manifestaciones, informes o declaraciones rendidas por las personas interesadas ante la Autoridad competente se presumirán ciertas, salvo prueba en contrario, aun cuando estén sujetas al control y verificación de la propia Autoridad. Si los informes o declaraciones proporcionados por las personas interesadas resultan falsos, se aplicarán las sanciones administrativas correspondientes, sin perjuicio de las penas en que incurren aquellas personas que se conducen con falsedad, de acuerdo con los ordenamientos legales aplicables. La actuación administrativa de la autoridad y la de las personas interesadas se sujetará al principio de buena fe;
 
 *REFORMADA, P.O. 7 DE MAYO DE 2024*
 
-En los procedimientos administrativos no procederá la gestión oficiosa. Quien promueva a nombre y en representación legal de otra persona deberá acreditar su personalidad en los términos de Ley;
+II. En los procedimientos administrativos no procederá la gestión oficiosa. Quien promueva a nombre y en representación legal de otra persona deberá acreditar su personalidad en los términos de Ley;
 
 *REFORMADA, P.O. 7 DE MAYO DE 2024*
 
-En los procedimientos y trámites respectivos, no se podrán exigir mayores formalidades y requisitos que los expresamente establecidos en los ordenamientos reglamentarios de cada materia. Las personas interesadas tendrán en todo momento el derecho de obtener información sobre los procedimientos y el estado en que se encuentran, así como el acceso a los expedientes que, con motivo de sus solicitudes, o por mandato legal, formen las Autoridades Municipales;
+III. En los procedimientos y trámites respectivos, no se podrán exigir mayores formalidades y requisitos que los expresamente establecidos en los ordenamientos reglamentarios de cada materia. Las personas interesadas tendrán en todo momento el derecho de obtener información sobre los procedimientos y el estado en que se encuentran, así como el acceso a los expedientes que, con motivo de sus solicitudes, o por mandato legal, formen las Autoridades Municipales;
 
 *REFORMADA, P.O. 7 DE MAYO DE 2024*
 
-Sólo podrá negarse la información o el acceso a los expedientes, cuando esté protegida dicha información por el secreto industrial, comercial o por disposición legal; o porque la persona solicitante no sea la titular o causahabiente, o no acredite su interés legítimo en el procedimiento administrativo; o se involucren cuestiones relativas a menores de edad o de defensa y seguridad nacional; y,
+IV. Sólo podrá negarse la información o el acceso a los expedientes, cuando esté protegida dicha información por el secreto industrial, comercial o por disposición legal; o porque la persona solicitante no sea la titular o causahabiente, o no acredite su interés legítimo en el procedimiento administrativo; o se involucren cuestiones relativas a menores de edad o de defensa y seguridad nacional; y,
 
-Las actuaciones se verificarán en las oficinas de las dependencias o entidades competentes. En los casos en que la naturaleza de la diligencia así lo requiera y sea necesario o conveniente para agilizar el procedimiento, el desahogo de la diligencia podrá trasladarse a otro sitio, previa constancia debidamente fundada y motivada de esta circunstancia.
+V. Las actuaciones se verificarán en las oficinas de las dependencias o entidades competentes. En los casos en que la naturaleza de la diligencia así lo requiera y sea necesario o conveniente para agilizar el procedimiento, el desahogo de la diligencia podrá trasladarse a otro sitio, previa constancia debidamente fundada y motivada de esta circunstancia.
 
 #### Capítulo SEGUNDO · DE LOS MEDIOS DE DEFENSA
 
@@ -765,11 +765,11 @@ Procedimiento de Lesividad.- Los Municipios, por conducto de las dependencias qu
 
 De la Asociación entre Municipios.- Los Municipios, previo acuerdo de sus Ayuntamientos, podrán asociarse entre sí para la prestación de un servicio o el ejercicio de una función pública de su competencia, bajo las siguientes bases:
 
-El objeto del acto deberá versar sobre la mejora en la prestación de un servicio público, o el ejercicio de una función pública;
+I. El objeto del acto deberá versar sobre la mejora en la prestación de un servicio público, o el ejercicio de una función pública;
 
-El convenio de asociación o coordinación deberá constar por escrito, estar firmado por los representantes legales de las partes y publicarse en el Periódico Oficial del Gobierno del Estado y en la Gaceta de los Municipios de que se trate; y
+II. El convenio de asociación o coordinación deberá constar por escrito, estar firmado por los representantes legales de las partes y publicarse en el Periódico Oficial del Gobierno del Estado y en la Gaceta de los Municipios de que se trate; y
 
-El acto deberá prever causas de rescisión, terminación anticipada y efectos derivados del incumplimiento de las partes.
+III. El acto deberá prever causas de rescisión, terminación anticipada y efectos derivados del incumplimiento de las partes.
 
 En estos mismos términos, los Ayuntamientos podrán asociarse con el Ejecutivo del Estado, cuando se actualicen los propósitos y requisitos a que se refiere él párrafo anterior, incluyendo el caso en que el Estado pretenda trasladar, a favor de un Ayuntamiento, la facultad de prestar un servicio o el ejercicio de una atribución de carácter supramunicipal propia, o transferida por la Federación en los términos del Artículo 116 fracción VII de la Constitución Política de los Estados Unidos Mexicanos.
 
@@ -777,11 +777,11 @@ En estos mismos términos, los Ayuntamientos podrán asociarse con el Ejecutivo 
 
 De los Tipos de Convenios.- Para los efectos del artículo anterior, los Municipios podrán suscribir los siguientes tipos de convenio:
 
-Convenio de Coordinación.- Aquél que tenga por objeto la colaboración interinstitucional para mejorar la prestación de un servicio público o el ejercicio de una función, sin que ninguna de las partes ceda a la otra la atribución, en todo o parte, respecto de la materia correspondiente;
+I. Convenio de Coordinación.- Aquél que tenga por objeto la colaboración interinstitucional para mejorar la prestación de un servicio público o el ejercicio de una función, sin que ninguna de las partes ceda a la otra la atribución, en todo o parte, respecto de la materia correspondiente;
 
-Convenio de Asociación por Mandato Específico.- Aquél en el que una parte encarga a la otra, la prestación de un servicio público o el ejercicio de una función a su cargo, cediéndole en consecuencia todo o parte de las atribuciones y facultades relativas a la materia de que se trate; y
+II. Convenio de Asociación por Mandato Específico.- Aquél en el que una parte encarga a la otra, la prestación de un servicio público o el ejercicio de una función a su cargo, cediéndole en consecuencia todo o parte de las atribuciones y facultades relativas a la materia de que se trate; y
 
-Convenio de Asociación con Objeto Común.- Aquél en el cual las partes se propongan prestar un servicio público o ejercer alguna de sus funciones de manera conjunta, creando para tal efecto un organismo descentralizado en el cual las partes depositen la totalidad de las atribuciones que les correspondan, en los términos del acuerdo que al efecto adopten. Los organismos que conforme a esta figura se generen, tendrán personalidad jurídica y patrimonio propio, por lo que las reglas para su rescisión, terminación, desaparición y liquidación deberán quedar establecidas en el convenio respectivo.
+III. Convenio de Asociación con Objeto Común.- Aquél en el cual las partes se propongan prestar un servicio público o ejercer alguna de sus funciones de manera conjunta, creando para tal efecto un organismo descentralizado en el cual las partes depositen la totalidad de las atribuciones que les correspondan, en los términos del acuerdo que al efecto adopten. Los organismos que conforme a esta figura se generen, tendrán personalidad jurídica y patrimonio propio, por lo que las reglas para su rescisión, terminación, desaparición y liquidación deberán quedar establecidas en el convenio respectivo.
 
 ###### Artículo 50.
 
@@ -849,23 +849,23 @@ Los Comisarios Sociales Honorarios estarán sujetos al régimen de Responsabilid
 
 Los Comisarios Sociales Honorarios serán nombrados conforme al siguiente procedimiento:
 
-El Síndico Procurador:
+I. El Síndico Procurador:
 
-Convocará a todos aquellos ciudadanos que deseen ser Comisario Social Honorario, mediante publicación en el periódico de mayor circulación del municipio, por medios electrónicos, sitios oficiales en las redes sociales y en los estrados de las oficinas del Síndico procurador de que se trate;
+A) Convocará a todos aquellos ciudadanos que deseen ser Comisario Social Honorario, mediante publicación en el periódico de mayor circulación del municipio, por medios electrónicos, sitios oficiales en las redes sociales y en los estrados de las oficinas del Síndico procurador de que se trate;
 
-Dentro de los quince días hábiles siguientes al en que concluya la recepción de solicitudes, deberá seleccionar a los ciudadanos que hayan cumplido con el perfil y requisitos para desempeñarse como Comisario Social Honorario para que acudan al curso de capacitación respecto a las atribuciones, derechos, obligaciones y prohibiciones del Comisario Social Honorario;
+B) Dentro de los quince días hábiles siguientes al en que concluya la recepción de solicitudes, deberá seleccionar a los ciudadanos que hayan cumplido con el perfil y requisitos para desempeñarse como Comisario Social Honorario para que acudan al curso de capacitación respecto a las atribuciones, derechos, obligaciones y prohibiciones del Comisario Social Honorario;
 
-Deberá publicar en las instalaciones de la Sindicatura Municipal, en el periódico de mayor circulación del municipio, así como en los sitios oficiales de redes sociales la lista que contendrá los nombres de los aspirantes a Comisario Social Honorario a que se refiere el inciso anterior;
+C) Deberá publicar en las instalaciones de la Sindicatura Municipal, en el periódico de mayor circulación del municipio, así como en los sitios oficiales de redes sociales la lista que contendrá los nombres de los aspirantes a Comisario Social Honorario a que se refiere el inciso anterior;
 
-Aplicará y calificará el examen de conocimientos y demás evaluaciones que se enuncien en la norma técnica o reglamentos que los Ayuntamientos establezcan a aquellos ciudadanos que hayan tomado el curso de capacitación a que se refiere el inciso B); y,
+D) Aplicará y calificará el examen de conocimientos y demás evaluaciones que se enuncien en la norma técnica o reglamentos que los Ayuntamientos establezcan a aquellos ciudadanos que hayan tomado el curso de capacitación a que se refiere el inciso B); y,
 
-Otorgará en compañía del Presidente Municipal y un regidor los nombramientos como Comisario Social Honorario a los ciudadanos que hayan sido aprobados para ejercer el cargo.
+E) Otorgará en compañía del Presidente Municipal y un regidor los nombramientos como Comisario Social Honorario a los ciudadanos que hayan sido aprobados para ejercer el cargo.
 
-Una vez emitida la convocatoria por el Síndico Procurador, el aspirante a Comisario Social Honorario deberá entregar en la fecha señalada para tal efecto, en la Sindicatura Municipal que corresponda, solicitud por escrito anexando la documentación a que se hace referencia en esta Ley y en la norma técnica o reglamento que para tal efecto establezcan los Ayuntamientos.
+II. Una vez emitida la convocatoria por el Síndico Procurador, el aspirante a Comisario Social Honorario deberá entregar en la fecha señalada para tal efecto, en la Sindicatura Municipal que corresponda, solicitud por escrito anexando la documentación a que se hace referencia en esta Ley y en la norma técnica o reglamento que para tal efecto establezcan los Ayuntamientos.
 
-La presente Ley, la norma técnica y/o reglamentos de los Ayuntamientos definirán cuáles serán los requisitos que deberán cubrir los aspirantes para ser Comisario Social Honorario.
+III. La presente Ley, la norma técnica y/o reglamentos de los Ayuntamientos definirán cuáles serán los requisitos que deberán cubrir los aspirantes para ser Comisario Social Honorario.
 
-En caso de que se generen vacantes imprevistas, el proceso de selección del nuevo Comisario Social Honorario no podrá exceder el límite de noventa días naturales, y el ciudadano que resulte electo desempeñará el encargo el tiempo restante de la vacante a ocupar.
+IV. En caso de que se generen vacantes imprevistas, el proceso de selección del nuevo Comisario Social Honorario no podrá exceder el límite de noventa días naturales, y el ciudadano que resulte electo desempeñará el encargo el tiempo restante de la vacante a ocupar.
 
 En el nombramiento de los Comisarios Sociales Honorarios se procurará prevalezca la equidad de género.
 
@@ -875,11 +875,11 @@ En el nombramiento de los Comisarios Sociales Honorarios se procurará prevalezc
 
 El nombramiento de Comisario Social Honorario se perderá por las siguientes razones:
 
-Por separación voluntaria;
+I. Por separación voluntaria;
 
-Por incumplimiento a las atribuciones, obligaciones o prohibiciones establecidas en este capítulo para el desempeño de su encargo;
+II. Por incumplimiento a las atribuciones, obligaciones o prohibiciones establecidas en este capítulo para el desempeño de su encargo;
 
-Por violación a las obligaciones de confidencialidad, secrecía, y resguardo de documentos y/o información que tenga el carácter de reservado y confidencial; y,
+III. Por violación a las obligaciones de confidencialidad, secrecía, y resguardo de documentos y/o información que tenga el carácter de reservado y confidencial; y,
 
 V (SIC).- Por fallecimiento.
 
@@ -891,19 +891,19 @@ V (SIC).- Por fallecimiento.
 
 Son atribuciones del Comisario Social Honorario:
 
-Dar aviso a la Sindicatura Municipal de los actos u omisiones cometidos por los servidores públicos municipales en el desempeño de sus funciones que consideren irregulares;
+I. Dar aviso a la Sindicatura Municipal de los actos u omisiones cometidos por los servidores públicos municipales en el desempeño de sus funciones que consideren irregulares;
 
-Proporcionar orientación a la ciudadanía respecto de los procedimientos y servicios que lleva a cabo la Sindicatura Municipal;
+II. Proporcionar orientación a la ciudadanía respecto de los procedimientos y servicios que lleva a cabo la Sindicatura Municipal;
 
-Canalizar de manera inmediata a la Sindicatura Municipal las quejas que la ciudadanía presente en contra de servidores públicos con relación a los servicios prestados por el Ayuntamiento; así como los reconocimientos al desempeño de los servidores públicos que la ciudadanía presente, en los supuestos establecidos en las normas técnicas y o reglamentos que establezcan los Ayuntamientos.
+III. Canalizar de manera inmediata a la Sindicatura Municipal las quejas que la ciudadanía presente en contra de servidores públicos con relación a los servicios prestados por el Ayuntamiento; así como los reconocimientos al desempeño de los servidores públicos que la ciudadanía presente, en los supuestos establecidos en las normas técnicas y o reglamentos que establezcan los Ayuntamientos.
 
-Opinar y realizar propuestas, sobre las políticas públicas municipales en materia de desarrollo social;
+IV. Opinar y realizar propuestas, sobre las políticas públicas municipales en materia de desarrollo social;
 
-Coadyuvar con la Sindicatura Municipal en la vigilancia y orientación de los programas municipales de desarrollo social;
+V. Coadyuvar con la Sindicatura Municipal en la vigilancia y orientación de los programas municipales de desarrollo social;
 
-Coadyuvar con la Sindicatura Municipal en la vigilancia de obras públicas y programas estratégicos del Ayuntamiento.
+VI. Coadyuvar con la Sindicatura Municipal en la vigilancia de obras públicas y programas estratégicos del Ayuntamiento.
 
-Proponer mecanismos para que la sociedad participe en la prevención de faltas administrativas y hechos de corrupción; y,
+VII. Proponer mecanismos para que la sociedad participe en la prevención de faltas administrativas y hechos de corrupción; y,
 
 ###### Artículo 61.
 
@@ -911,13 +911,13 @@ Proponer mecanismos para que la sociedad participe en la prevención de faltas a
 
 Los Comisarios Sociales Honorarios tienen derecho a:
 
-Que se les proporcione nombramiento por escrito, así como gafete de identificación;
+I. Que se les proporcione nombramiento por escrito, así como gafete de identificación;
 
-Presentar quejas, denuncia, observaciones por parte de la Sindicatura y se les informe de su seguimiento;
+II. Presentar quejas, denuncia, observaciones por parte de la Sindicatura y se les informe de su seguimiento;
 
-Ser convocado a los cursos de capacitación que imparta el Ayuntamiento para el mejor desempeño de su encargo; y,
+III. Ser convocado a los cursos de capacitación que imparta el Ayuntamiento para el mejor desempeño de su encargo; y,
 
-Se les proporcione la información y documentación necesaria para el desempeño de su encargo.
+IV. Se les proporcione la información y documentación necesaria para el desempeño de su encargo.
 
 ###### Artículo 62.
 
@@ -925,25 +925,25 @@ Se les proporcione la información y documentación necesaria para el desempeño
 
 El Comisario Social Honorario tendrá las siguientes obligaciones:
 
-Cumplir con la normatividad establecida en la presente Ley, el reglamento, las normas técnicas y demás disposiciones legales aplicables para el desempeño de su encargo;
+I. Cumplir con la normatividad establecida en la presente Ley, el reglamento, las normas técnicas y demás disposiciones legales aplicables para el desempeño de su encargo;
 
-Abstenerse de interferir en cualquier forma en el desempeño de las funciones de los servidores públicos del Ayuntamiento, así como de las Entidades de la Administración Pública Municipal, limitándose únicamente a tomar los datos que juzgue necesarios para notificar lo correspondiente a la Sindicatura Municipal;
+II. Abstenerse de interferir en cualquier forma en el desempeño de las funciones de los servidores públicos del Ayuntamiento, así como de las Entidades de la Administración Pública Municipal, limitándose únicamente a tomar los datos que juzgue necesarios para notificar lo correspondiente a la Sindicatura Municipal;
 
-Abstenerse de llevar a cabo cualquier tipo de gestión a título propio o a favor de terceros ante dependencias de la administración pública federal, estatal o municipal, ostentándose como Comisario Social Honorario;
+III. Abstenerse de llevar a cabo cualquier tipo de gestión a título propio o a favor de terceros ante dependencias de la administración pública federal, estatal o municipal, ostentándose como Comisario Social Honorario;
 
-Abstenerse de divulgar a institución o persona ajena a la Sindicatura Municipal en cualquier forma el contenido de las observaciones que detecte o reciba;
+IV. Abstenerse de divulgar a institución o persona ajena a la Sindicatura Municipal en cualquier forma el contenido de las observaciones que detecte o reciba;
 
-Abstenerse de inhibir en cualquier forma al ciudadano para que ejercite su derecho a presentar una queja, denuncia o reconocimiento ante la Sindicatura Municipal;
+V. Abstenerse de inhibir en cualquier forma al ciudadano para que ejercite su derecho a presentar una queja, denuncia o reconocimiento ante la Sindicatura Municipal;
 
-Rendir un informe mensual a la Sindicatura Municipal sobre las tareas que se le hayan encomendado;
+VI. Rendir un informe mensual a la Sindicatura Municipal sobre las tareas que se le hayan encomendado;
 
-Acudir puntualmente a las reuniones para las que sea convocado por el Síndico Procurador;
+VII. Acudir puntualmente a las reuniones para las que sea convocado por el Síndico Procurador;
 
-Participar en las capacitaciones que le sean proporcionadas por el Ayuntamiento;
+VIII. Participar en las capacitaciones que le sean proporcionadas por el Ayuntamiento;
 
-Contribuir y participar en la difusión de los programas institucionales de participación ciudadana a cargo de la Sindicatura; y,
+IX. Contribuir y participar en la difusión de los programas institucionales de participación ciudadana a cargo de la Sindicatura; y,
 
-Las demás que establezca la presente Ley, los reglamentos y las normatividades técnicas aplicables.
+X. Las demás que establezca la presente Ley, los reglamentos y las normatividades técnicas aplicables.
 
 #### Capítulo CUARTO · DEL CURSO DE CAPACITACION Y EL EXAMEN DE CONOCIMIENTOS
 
@@ -959,11 +959,11 @@ El Síndico Procurador, en la lista a que se refiere el Artículo 58 inciso C), 
 
 El Síndico Procurador impartirá a los aspirantes a Comisario Social Honorario el curso de capacitación, el cual versará sobre los siguientes temas:
 
-Definición de Comisario Social Honorario;
+A) Definición de Comisario Social Honorario;
 
-Fundamento legal; y,
+B) Fundamento legal; y,
 
-Atribuciones, derechos, obligaciones y prohibiciones del Comisario Social Honorario.
+C) Atribuciones, derechos, obligaciones y prohibiciones del Comisario Social Honorario.
 
 ###### Artículo 65.
 
@@ -1041,7 +1041,7 @@ MEXICALI, BAJA CALIFORNIA, A LOS VEINTICINCO DIAS DEL MES DE SEPTIEMBRE DEL AÑO
 
 EL GOBERNADOR CONSTITUCIONAL DEL ESTADO DE BAJA CALIFORNIA
 
-ALEJANDRO GONZALEZ ALCOCER
+LIC. ALEJANDRO GONZALEZ ALCOCER
 
 EL SECRETARIO GENERAL DE GOBIERNO
 

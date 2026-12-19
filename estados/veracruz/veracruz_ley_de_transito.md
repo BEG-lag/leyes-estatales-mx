@@ -35,101 +35,101 @@ Cuando el servicio se transfiera por convenio al Gobierno del Estado, la aplicac
 
 Para los efectos de esta Ley, se entenderá por:
 
-Alcoholímetro: El Instrumento de medición, equipado con una impresora térmica ligera para hacer constar el resultado, que permite determinar cuantitativamente si el conductor se encuentra bajo el influjo de bebidas alcohólicas, así como el grado de toxicidad;
+I. Alcoholímetro: El Instrumento de medición, equipado con una impresora térmica ligera para hacer constar el resultado, que permite determinar cuantitativamente si el conductor se encuentra bajo el influjo de bebidas alcohólicas, así como el grado de toxicidad;
 
-Amonestación verbal: La advertencia al infractor sobre una sanción mayor en caso de reincidencia;
+II. Amonestación verbal: La advertencia al infractor sobre una sanción mayor en caso de reincidencia;
 
-Base de Servicio o Parada: Los espacios físicos permisionados a los prestadores del servicio público de transporte de pasajeros o carga, para el ascenso, descenso, transferencia de usuarios, carga y descarga de mercancía y, en su caso, contratación del servicio;
+III. Base de Servicio o Parada: Los espacios físicos permisionados a los prestadores del servicio público de transporte de pasajeros o carga, para el ascenso, descenso, transferencia de usuarios, carga y descarga de mercancía y, en su caso, contratación del servicio;
 
-Boleta de Infracción: El documento en el que se describe una infracción a esta Ley o su Reglamento, el precepto legal violado y la sanción a la que se hace acreedor el infractor, y que especificará las circunstancias de modo, lugar y tiempo en que se cometió la infracción;
+IV. Boleta de Infracción: El documento en el que se describe una infracción a esta Ley o su Reglamento, el precepto legal violado y la sanción a la que se hace acreedor el infractor, y que especificará las circunstancias de modo, lugar y tiempo en que se cometió la infracción;
 
-Conductor: La persona que guía un vehículo o que tiene control físico sobre él cuando éste se encuentra en movimiento;
+V. Conductor: La persona que guía un vehículo o que tiene control físico sobre él cuando éste se encuentra en movimiento;
 
-Congestionamiento vial: La afectación de la vialidad por un volumen excesivo de vehículos o por alguna causa humana o natural, que impide la circulación normal en un espacio determinado;
+VI. Congestionamiento vial: La afectación de la vialidad por un volumen excesivo de vehículos o por alguna causa humana o natural, que impide la circulación normal en un espacio determinado;
 
-Depósito de Vehículos: El lugar en donde se resguardan todo tipo de vehículos remitidos y asegurados por la autoridad vial, ya sea por la comisión de un probable delito o de una infracción a la presente Ley o su Reglamento;
+VII. Depósito de Vehículos: El lugar en donde se resguardan todo tipo de vehículos remitidos y asegurados por la autoridad vial, ya sea por la comisión de un probable delito o de una infracción a la presente Ley o su Reglamento;
 
-Dirección: La Dirección General de Tránsito y Seguridad Vial, dependiente de la Secretaría de Seguridad Pública del Estado;
+VIII. Dirección: La Dirección General de Tránsito y Seguridad Vial, dependiente de la Secretaría de Seguridad Pública del Estado;
 
-Dirección de Transporte: La Dirección General de Transporte del Estado, dependiente de la Secretaría de Seguridad Pública del Estado;
+IX. Dirección de Transporte: La Dirección General de Transporte del Estado, dependiente de la Secretaría de Seguridad Pública del Estado;
 
-Director: El Director General de Tránsito y Seguridad Vial;
+X. Director: El Director General de Tránsito y Seguridad Vial;
 
-Director de Transporte: El Director General de Transporte del Estado;
+XI. Director de Transporte: El Director General de Transporte del Estado;
 
-Dispositivos para el control de la seguridad vial: Los medios físicos empleados para regular y guiar el tránsito de vehículos, peatones y semovientes, tales como semáforos, señalamientos, marcas, reductores de velocidad, inmovilizadores de vehículos, medios electrónicos, instrumentos tecnológicos, programas y otros similares;
+XII. Dispositivos para el control de la seguridad vial: Los medios físicos empleados para regular y guiar el tránsito de vehículos, peatones y semovientes, tales como semáforos, señalamientos, marcas, reductores de velocidad, inmovilizadores de vehículos, medios electrónicos, instrumentos tecnológicos, programas y otros similares;
 
-Estacionamientos: Los espacios públicos o privados con acceso al público destinados al aparcamiento o guarda de vehículos, ya sean gratuitos, de tarifa, o controlados en la vía pública por parquímetros;
+XIII. Estacionamientos: Los espacios públicos o privados con acceso al público destinados al aparcamiento o guarda de vehículos, ya sean gratuitos, de tarifa, o controlados en la vía pública por parquímetros;
 
-Estado: El Estado de Veracruz de Ignacio de la Llave;
+XIV. Estado: El Estado de Veracruz de Ignacio de la Llave;
 
-Infracción: La transgresión de lo dispuesto en la presente Ley o su Reglamento, o en las disposiciones normativas en materia de seguridad vial del ámbito municipal;
+XV. Infracción: La transgresión de lo dispuesto en la presente Ley o su Reglamento, o en las disposiciones normativas en materia de seguridad vial del ámbito municipal;
 
-Infraestructura vial: El conjunto de elementos que integran la vialidad, que tienen una finalidad de beneficio general y permiten su mejor funcionamiento o imagen visual;
+XVI. Infraestructura vial: El conjunto de elementos que integran la vialidad, que tienen una finalidad de beneficio general y permiten su mejor funcionamiento o imagen visual;
 
-Instituciones policiales: Las corporaciones policiales y fuerzas de seguridad estatales, y demás órganos auxiliares de la función de seguridad pública del Estado, incluyendo tránsito y seguridad vial, seguridad penitenciaria, custodia y traslado tanto a los centros de reinserción social como de internamiento para adolescentes y de vigilancia de audiencias judiciales; así como las corporaciones policiales de los municipios, comprendiendo en ese caso tránsito y seguridad vial;
+XVII. Instituciones policiales: Las corporaciones policiales y fuerzas de seguridad estatales, y demás órganos auxiliares de la función de seguridad pública del Estado, incluyendo tránsito y seguridad vial, seguridad penitenciaria, custodia y traslado tanto a los centros de reinserción social como de internamiento para adolescentes y de vigilancia de audiencias judiciales; así como las corporaciones policiales de los municipios, comprendiendo en ese caso tránsito y seguridad vial;
 
-Ley: La Ley de Tránsito y Seguridad Vial para el Estado de Veracruz de Ignacio de la Llave;
+XVIII. Ley: La Ley de Tránsito y Seguridad Vial para el Estado de Veracruz de Ignacio de la Llave;
 
-Nomenclatura vial: El conjunto de elementos y objetos visuales que se colocan en la vialidad para indicar los nombres de las calles, colonias, pueblos, barrios, vías y espacios públicos de las ciudades, así como su numeración, con el propósito de su identificación y ubicación por parte de los usuarios;
+XIX. Nomenclatura vial: El conjunto de elementos y objetos visuales que se colocan en la vialidad para indicar los nombres de las calles, colonias, pueblos, barrios, vías y espacios públicos de las ciudades, así como su numeración, con el propósito de su identificación y ubicación por parte de los usuarios;
 
-Operador: La persona contratada por el concesionario o permisionario para conducir las unidades con las que se preste alguno de los servicios de transporte público;
+XX. Operador: La persona contratada por el concesionario o permisionario para conducir las unidades con las que se preste alguno de los servicios de transporte público;
 
-Parquímetro: La máquina destinada a regular el tiempo de estacionamiento de los vehículos en la vía pública, mediante el pago de una cuota;
+XXI. Parquímetro: La máquina destinada a regular el tiempo de estacionamiento de los vehículos en la vía pública, mediante el pago de una cuota;
 
-Peatón o transeúnte: La persona que transita por las vías públicas, mediante sus propios medios naturales de locomoción, o en su caso valiéndose de una silla de ruedas o auxiliado por cualquier prótesis, aparato, artefacto o dispositivo ortopédico manejado por ellos o por otra persona;
+XXII. Peatón o transeúnte: La persona que transita por las vías públicas, mediante sus propios medios naturales de locomoción, o en su caso valiéndose de una silla de ruedas o auxiliado por cualquier prótesis, aparato, artefacto o dispositivo ortopédico manejado por ellos o por otra persona;
 
-Persona con discapacidad: Aquella con capacidad disminuida o limitada temporal o permanentemente en sus facultades físicas, intelectuales o sensoriales, que la imposibilita a realizar por sí misma las actividades necesarias para su normal desempeño físico, mental, social, ocupacional y económico;
+XXIII. Persona con discapacidad: Aquella con capacidad disminuida o limitada temporal o permanentemente en sus facultades físicas, intelectuales o sensoriales, que la imposibilita a realizar por sí misma las actividades necesarias para su normal desempeño físico, mental, social, ocupacional y económico;
 
-Poder Ejecutivo: El Poder Ejecutivo del Estado;
+XXIV. Poder Ejecutivo: El Poder Ejecutivo del Estado;
 
-Policía Vial: El personal operativo, integrante de las instituciones policiales, adscritos a la Secretaría de Seguridad Pública, y su equivalente en los Ayuntamientos del Estado, que se regirá por los principios de legalidad, objetividad, eficiencia, profesionalismo, honradez y respeto a los derechos humanos, facultado para realizar las funciones de control, supervisión y vigilancia ciudadana, mantener la seguridad y brindar el apoyo vial, así como prevenir la comisión de delitos por parte de conductores, operadores del servicio de transporte público, peatones propietarios de semovientes, y para aplicar las sanciones previstas por infracciones a esta Ley, su Reglamento y demás disposiciones aplicables y, en su caso, poner a disposición de la autoridad competente a quienes detengan en flagrancia;
+XXV. Policía Vial: El personal operativo, integrante de las instituciones policiales, adscritos a la Secretaría de Seguridad Pública, y su equivalente en los Ayuntamientos del Estado, que se regirá por los principios de legalidad, objetividad, eficiencia, profesionalismo, honradez y respeto a los derechos humanos, facultado para realizar las funciones de control, supervisión y vigilancia ciudadana, mantener la seguridad y brindar el apoyo vial, así como prevenir la comisión de delitos por parte de conductores, operadores del servicio de transporte público, peatones propietarios de semovientes, y para aplicar las sanciones previstas por infracciones a esta Ley, su Reglamento y demás disposiciones aplicables y, en su caso, poner a disposición de la autoridad competente a quienes detengan en flagrancia;
 
-Reglamento: El Reglamento de esta Ley;
+XXVI. Reglamento: El Reglamento de esta Ley;
 
-Ruta: La delimitación del recorrido autorizado para la prestación del servicio de transporte público;
+XXVII. Ruta: La delimitación del recorrido autorizado para la prestación del servicio de transporte público;
 
-(DEROGADA, G.O. 26 DE JUNIO DE 2017)
+XXVIII. (DEROGADA, G.O. 26 DE JUNIO DE 2017)
 
-Secretario: El Secretario de Seguridad Pública del Estado;
+XXIX. Secretario: El Secretario de Seguridad Pública del Estado;
 
-Secretaría: La Secretaría de Seguridad Pública del Estado;
+XXX. Secretaría: La Secretaría de Seguridad Pública del Estado;
 
-Sefiplan: La Secretaría de Finanzas y Planeación del Estado;
+XXXI. Sefiplan: La Secretaría de Finanzas y Planeación del Estado;
 
-Seguridad vial: El objetivo de la coordinación para la prevención y vigilancia de las vialidades competencia del Estado, con la finalidad de evitar accidentes viales o la minimización de sus efectos, especialmente para la vida, la salud y bienes de las personas, fomentando la responsabilidad de los usuarios de la vía pública conforme a las normas reguladoras del tránsito, lo que incluye el uso de tecnologías apropiadas para dicho fin, así como la prevención de delitos en las vialidades;
+XXXII. Seguridad vial: El objetivo de la coordinación para la prevención y vigilancia de las vialidades competencia del Estado, con la finalidad de evitar accidentes viales o la minimización de sus efectos, especialmente para la vida, la salud y bienes de las personas, fomentando la responsabilidad de los usuarios de la vía pública conforme a las normas reguladoras del tránsito, lo que incluye el uso de tecnologías apropiadas para dicho fin, así como la prevención de delitos en las vialidades;
 
-Semovientes: Los animales que se desplazan en las vías públicas;
+XXXIII. Semovientes: Los animales que se desplazan en las vías públicas;
 
-Señalización vial: El conjunto de elementos y objetos visuales de contenido informativo, indicativo, restrictivo, preventivo, prohibitivo o de cualquier otro carácter, colocados por las autoridades competentes en la vialidad y que forman parte de la infraestructura vial;
+XXXIV. Señalización vial: El conjunto de elementos y objetos visuales de contenido informativo, indicativo, restrictivo, preventivo, prohibitivo o de cualquier otro carácter, colocados por las autoridades competentes en la vialidad y que forman parte de la infraestructura vial;
 
-Servicio de transporte público: El que, por concesión o permiso del Estado, se brinda para satisfacer necesidades colectivas, prestado al público mediante el pago de una tarifa;
+XXXV. Servicio de transporte público: El que, por concesión o permiso del Estado, se brinda para satisfacer necesidades colectivas, prestado al público mediante el pago de una tarifa;
 
-Tarifa: La cantidad en numerario que pagará el usuario como contraprestación por el servicio de transporte público;
+XXXVI. Tarifa: La cantidad en numerario que pagará el usuario como contraprestación por el servicio de transporte público;
 
-Terminal: El punto de salida y retorno de las unidades del servicio de transporte público;
+XXXVII. Terminal: El punto de salida y retorno de las unidades del servicio de transporte público;
 
-Tránsito: El desplazamiento de personas, vehículos y semovientes por las vialidades públicas o privadas;
+XXXVIII. Tránsito: El desplazamiento de personas, vehículos y semovientes por las vialidades públicas o privadas;
 
-Usuario: La persona que utiliza las vías públicas, ya sea como conductor, peatón o pasajero;
+XXXIX. Usuario: La persona que utiliza las vías públicas, ya sea como conductor, peatón o pasajero;
 
-Vehículo particular: El medio de transporte no público que pertenece en propiedad a personas físicas o morales, quienes son responsables de su cuidado, mantenimiento y uso;
+XL. Vehículo particular: El medio de transporte no público que pertenece en propiedad a personas físicas o morales, quienes son responsables de su cuidado, mantenimiento y uso;
 
-Vehículo de transporte público de pasajeros: El medio de transporte de tracción mecánica, a través del cual el Estado satisface la necesidad del traslado de pasajeros, por sí o a través de concesionarios, que debe ofrecerse con seguridad, en forma continua, uniforme, regular, permanente e ininterrumpida a una persona o grupo de personas determinado, o al público en general. Puede ser urbano, suburbano, foráneo, taxi, turismo, recreativo, escolar y de empresas;
+XLI. Vehículo de transporte público de pasajeros: El medio de transporte de tracción mecánica, a través del cual el Estado satisface la necesidad del traslado de pasajeros, por sí o a través de concesionarios, que debe ofrecerse con seguridad, en forma continua, uniforme, regular, permanente e ininterrumpida a una persona o grupo de personas determinado, o al público en general. Puede ser urbano, suburbano, foráneo, taxi, turismo, recreativo, escolar y de empresas;
 
-Vehículo de transporte de carga: El medio de transporte a motor o de cualquier otra forma de propulsión que sirve para el traslado de bienes muebles en general. Esta categoría comprende grúas, pipas, vehículos adaptados con equipo de refrigeración, góndolas y vehículos paletizados, entre otros, así como la maquinaria que requiere conducción o traslado por las vialidades y especialización en su conducción y operación;
+XLII. Vehículo de transporte de carga: El medio de transporte a motor o de cualquier otra forma de propulsión que sirve para el traslado de bienes muebles en general. Esta categoría comprende grúas, pipas, vehículos adaptados con equipo de refrigeración, góndolas y vehículos paletizados, entre otros, así como la maquinaria que requiere conducción o traslado por las vialidades y especialización en su conducción y operación;
 
-Vehículos de emergencia: Los destinados a la prestación de servicios de emergencia médica, los de protección civil que presten auxilio en caso de emergencia, siniestro o desastre, las motocicletas de apoyo vial, los vehículos de bomberos y los de la policía cuando estén atendiendo alguna emergencia, en cuyo caso circularán con las luces encendidas y la sirena abierta;
+XLIII. Vehículos de emergencia: Los destinados a la prestación de servicios de emergencia médica, los de protección civil que presten auxilio en caso de emergencia, siniestro o desastre, las motocicletas de apoyo vial, los vehículos de bomberos y los de la policía cuando estén atendiendo alguna emergencia, en cuyo caso circularán con las luces encendidas y la sirena abierta;
 
-Vía pública: Las carreteras, puentes, brechas y caminos vecinales, las avenidas, bulevares, calles, callejones, calzadas y banquetas, plazas, paseos, zonas peatonales, pasos a desnivel y andadores comprendidos dentro de los límites del Estado;
+XLIV. Vía pública: Las carreteras, puentes, brechas y caminos vecinales, las avenidas, bulevares, calles, callejones, calzadas y banquetas, plazas, paseos, zonas peatonales, pasos a desnivel y andadores comprendidos dentro de los límites del Estado;
 
-Vía pública de competencia estatal: Las vialidades comprendidas dentro del territorio del Estado que no sean de competencia federal y las que en su totalidad o en su mayor parte sean construidas por el Estado, con fondos estatales o por particulares mediante concesión estatal, excepto aquellas que se encuentren dentro de las áreas urbanas de los municipios cuando el mando y operación de tránsito y seguridad vial de los mismos no recaiga en la Secretaría;
+XLV. Vía pública de competencia estatal: Las vialidades comprendidas dentro del territorio del Estado que no sean de competencia federal y las que en su totalidad o en su mayor parte sean construidas por el Estado, con fondos estatales o por particulares mediante concesión estatal, excepto aquellas que se encuentren dentro de las áreas urbanas de los municipios cuando el mando y operación de tránsito y seguridad vial de los mismos no recaiga en la Secretaría;
 
-Vialidad: El conjunto integrado de vías de uso común que conforman la traza que comunica por transporte terrestre al Estado con otras entidades y al interior con sus municipios, permitiendo el traslado en vehículos de personas, todo tipo de carga comercial o industrial y semovientes;
+XLVI. Vialidad: El conjunto integrado de vías de uso común que conforman la traza que comunica por transporte terrestre al Estado con otras entidades y al interior con sus municipios, permitiendo el traslado en vehículos de personas, todo tipo de carga comercial o industrial y semovientes;
 
-Vialidad urbana: En las zonas urbanas y suburbanas, las carreteras, puentes, bulevares, avenidas, calles, caminos, callejones, calzadas, banquetas, plazas, paseos, zonas peatonales, pasos a desnivel, andadores y toda su infraestructura vial, cuya función es facilitar el tránsito eficiente y seguro de personas y vehículos; y
+XLVII. Vialidad urbana: En las zonas urbanas y suburbanas, las carreteras, puentes, bulevares, avenidas, calles, caminos, callejones, calzadas, banquetas, plazas, paseos, zonas peatonales, pasos a desnivel, andadores y toda su infraestructura vial, cuya función es facilitar el tránsito eficiente y seguro de personas y vehículos; y
 
-Zona privada con acceso al público: El área especial de naturaleza jurídica privada, en donde se preste el servicio de estacionamiento público o privado, así como todo lugar privado en donde se realice el tránsito de personas o vehículos.
+XLVIII. Zona privada con acceso al público: El área especial de naturaleza jurídica privada, en donde se preste el servicio de estacionamiento público o privado, así como todo lugar privado en donde se realice el tránsito de personas o vehículos.
 
 ###### Artículo 4.
 
@@ -151,17 +151,17 @@ La policía vial coadyuvará con las demás áreas operativas de las institucion
 
 Son autoridades estatales en materia de tránsito y seguridad vial:
 
-El Gobernador del Estado;
+I. El Gobernador del Estado;
 
-El Secretario;
+II. El Secretario;
 
-El Titular de Sefiplan;
+III. El Titular de Sefiplan;
 
-El Director;
+IV. El Director;
 
-El Director de Transporte; y
+V. El Director de Transporte; y
 
-Los servidores públicos dependientes de la Secretaría, que ordenen o ejecuten actos administrativos con el fin de conservar el orden, preservar la tranquilidad pública y cuidar que se cumplan las disposiciones de esta Ley y su Reglamento.
+VI. Los servidores públicos dependientes de la Secretaría, que ordenen o ejecuten actos administrativos con el fin de conservar el orden, preservar la tranquilidad pública y cuidar que se cumplan las disposiciones de esta Ley y su Reglamento.
 
 #### Capítulo II · DE LA DISTRIBUCIÓN DE COMPETENCIAS
 
@@ -169,93 +169,93 @@ Los servidores públicos dependientes de la Secretaría, que ordenen o ejecuten 
 
 El Secretario, además de las que le confiere la Ley Orgánica del Poder Ejecutivo del Estado, tendrá en materia de tránsito y seguridad vial las atribuciones siguientes:
 
-De carácter delegable:
+I. De carácter delegable:
 
-Ejecutar los acuerdos que el Gobernador del Estado dicte en materia de tránsito y seguridad vial;
+a) Ejecutar los acuerdos que el Gobernador del Estado dicte en materia de tránsito y seguridad vial;
 
 *ADICIONADO, G.O. 29 DE NOVIEMBRE DE 2018*
 
 Coordinarse con la Secretaría de Educación de Veracruz para otorgar y hacer efectivas las becas de transporte para personas con discapacidad transitoria y definitiva que se encuentren inscritos en cualquier nivel educativo tanto oficial como particular, que cuenten con la autorización de estudios y/o reconocimiento de validez oficial de estudios.
 
-Ejercer los recursos financieros que se aporten para la operación y funcionamiento de la Dirección;
+b) Ejercer los recursos financieros que se aporten para la operación y funcionamiento de la Dirección;
 
-Promover, ante la autoridad competente, la construcción de ciclovías y el cierre de vialidades para destinarlas al uso peatonal;
+c) Promover, ante la autoridad competente, la construcción de ciclovías y el cierre de vialidades para destinarlas al uso peatonal;
 
-Establecer programas, así como llevar a cabo todas las acciones necesarias, destinadas a niños, niñas y adolescentes, escolares, personas con discapacidad, adultos mayores y mujeres embarazadas, para que les sea fácil, seguro y cómodo el acceso al transporte público de pasajeros y el desplazamiento en las vialidades, a través de rampas, elevadores, exclusividad de espacios, y cualquier adecuación que resulte idónea, coordinando la instalación de infraestructura, equipamiento y señalamientos que se requieran para cumplir con lo anterior;
+d) Establecer programas, así como llevar a cabo todas las acciones necesarias, destinadas a niños, niñas y adolescentes, escolares, personas con discapacidad, adultos mayores y mujeres embarazadas, para que les sea fácil, seguro y cómodo el acceso al transporte público de pasajeros y el desplazamiento en las vialidades, a través de rampas, elevadores, exclusividad de espacios, y cualquier adecuación que resulte idónea, coordinando la instalación de infraestructura, equipamiento y señalamientos que se requieran para cumplir con lo anterior;
 
-Instrumentar de manera permanente, en coordinación con otras dependencias, programas y campañas de educación vial y cortesía urbana, que ayuden a mejorar la cultura vial, así como las condiciones en que se presta el servicio de transporte en todas sus modalidades en el Estado, fomentar la prevención de accidentes a través de la concientización y cultura urbana en los veracruzanos; y expedir los acuerdos, manuales y lineamientos para los programas en materia de educación vial;
+e) Instrumentar de manera permanente, en coordinación con otras dependencias, programas y campañas de educación vial y cortesía urbana, que ayuden a mejorar la cultura vial, así como las condiciones en que se presta el servicio de transporte en todas sus modalidades en el Estado, fomentar la prevención de accidentes a través de la concientización y cultura urbana en los veracruzanos; y expedir los acuerdos, manuales y lineamientos para los programas en materia de educación vial;
 
-Mantener un registro actualizado de peritos acreditados en materia de tránsito y seguridad vial;
+f) Mantener un registro actualizado de peritos acreditados en materia de tránsito y seguridad vial;
 
-Prestar los servicios públicos de seguridad vial, peritaje, arrastre, depósito de vehículos y auxilio vial, en los casos y términos que establezca el Reglamento;
+g) Prestar los servicios públicos de seguridad vial, peritaje, arrastre, depósito de vehículos y auxilio vial, en los casos y términos que establezca el Reglamento;
 
-Mantener actualizados y en número suficiente los equipos de transmisión y de señalización; así como uniformes, armamento, vehículos terrestres, aeronaves y en general los medios materiales necesarios para el cumplimiento de las funciones regulares, especiales y de urgencia;
+h) Mantener actualizados y en número suficiente los equipos de transmisión y de señalización; así como uniformes, armamento, vehículos terrestres, aeronaves y en general los medios materiales necesarios para el cumplimiento de las funciones regulares, especiales y de urgencia;
 
-Tramitar, por conducto de la Dirección, los recursos administrativos que le competan; y
+i) Tramitar, por conducto de la Dirección, los recursos administrativos que le competan; y
 
-Las demás que establezcan esta Ley, su Reglamento y normativa aplicable.
+j) Las demás que establezcan esta Ley, su Reglamento y normativa aplicable.
 
-De carácter no delegable:
+II. De carácter no delegable:
 
-Asignar los recursos humanos y materiales necesarios para garantizar la seguridad vial, distribuyéndolos a las distintas unidades que integren la Dirección;
+a) Asignar los recursos humanos y materiales necesarios para garantizar la seguridad vial, distribuyéndolos a las distintas unidades que integren la Dirección;
 
 (NOTA: EL 17 DE SEPTIEMBRE DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SÉPTIMO, APARTADO C.1, ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 32/2015, DECLARÓ LA INVALIDEZ DEL INCISO b) DE LA FRACCIÓN II DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 18 DE SEPTIEMBRE DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).
 
-PROPONER, AL GOBERNADOR DEL ESTADO, LAS TARIFAS DE LOS ESTACIONAMIENTOS PÚBLICOS, TOMANDO EN CUENTA EL SALARIO MÍNIMO VIGENTE EN LA ZONA DE QUE SE TRATE, ASÍ COMO LA OFERTA Y DEMANDA DEL SERVICIO;
+b) PROPONER, AL GOBERNADOR DEL ESTADO, LAS TARIFAS DE LOS ESTACIONAMIENTOS PÚBLICOS, TOMANDO EN CUENTA EL SALARIO MÍNIMO VIGENTE EN LA ZONA DE QUE SE TRATE, ASÍ COMO LA OFERTA Y DEMANDA DEL SERVICIO;
 
-En caso de una emergencia o contingencia, disponer del uso de todos los-vehículos de transporte público de pasajeros y de carga, en beneficio de la población, coordinándose para este fin con la Secretaría de Protección Civil, y coadyuvar con las autoridades federales, civiles y militares;
+c) En caso de una emergencia o contingencia, disponer del uso de todos los-vehículos de transporte público de pasajeros y de carga, en beneficio de la población, coordinándose para este fin con la Secretaría de Protección Civil, y coadyuvar con las autoridades federales, civiles y militares;
 
-Establecer medidas tendientes a prevenir accidentes viales;
+d) Establecer medidas tendientes a prevenir accidentes viales;
 
-Supervisar que la calificación de infracciones, sanciones o amonestaciones que imponga la policía vial sean inhibitorias y se ajusten a los términos de la Ley y su Reglamento;
+e) Supervisar que la calificación de infracciones, sanciones o amonestaciones que imponga la policía vial sean inhibitorias y se ajusten a los términos de la Ley y su Reglamento;
 
-Designar y remover libremente al titular de la Dirección;
+f) Designar y remover libremente al titular de la Dirección;
 
-Cumplir y hacer cumplir, en la esfera de su competencia, los ordenamientos estatales y federales sobre protección al ambiente, equilibrio ecológico y control de la contaminación generada por vehículos automotores;
+g) Cumplir y hacer cumplir, en la esfera de su competencia, los ordenamientos estatales y federales sobre protección al ambiente, equilibrio ecológico y control de la contaminación generada por vehículos automotores;
 
-Autorizar el uso de torretas con los colores destinados para tal fin, exclusivamente en los vehículos de emergencia, auxilio vial, los destinados a la conservación y mantenimiento de la vía pública e infraestructura urbana y demás servicios auxiliares, en los términos de la Ley y el Reglamento;
+h) Autorizar el uso de torretas con los colores destinados para tal fin, exclusivamente en los vehículos de emergencia, auxilio vial, los destinados a la conservación y mantenimiento de la vía pública e infraestructura urbana y demás servicios auxiliares, en los términos de la Ley y el Reglamento;
 
-Celebrar acuerdos y convenios en materia de tránsito y seguridad vial, por acuerdo del Gobernador del Estado, con dependencias y organismos de los sectores público, privado y social, así como con los ayuntamientos, en los términos que establezcan las leyes;
+i) Celebrar acuerdos y convenios en materia de tránsito y seguridad vial, por acuerdo del Gobernador del Estado, con dependencias y organismos de los sectores público, privado y social, así como con los ayuntamientos, en los términos que establezcan las leyes;
 
-Designar a los titulares de subdirecciones y delegaciones de tránsito y seguridad vial, conforme a las disposiciones reglamentarias;
+j) Designar a los titulares de subdirecciones y delegaciones de tránsito y seguridad vial, conforme a las disposiciones reglamentarias;
 
-Otorgar, modificar, suspender y revocar autorizaciones para la prestación de servicios auxiliares de seguridad vial, en los términos previstos por esta Ley, su Reglamento y demás disposiciones en la materia; y
+k) Otorgar, modificar, suspender y revocar autorizaciones para la prestación de servicios auxiliares de seguridad vial, en los términos previstos por esta Ley, su Reglamento y demás disposiciones en la materia; y
 
-Las demás que establezcan esta Ley, su Reglamento y las normas aplicables.
+l) Las demás que establezcan esta Ley, su Reglamento y las normas aplicables.
 
 ###### Artículo 9.
 
 El Titular de Sefiplan, además de las que le confiere la Ley Orgánica del Poder Ejecutivo del Estado, tendrá las atribuciones siguientes:
 
-Proveer, de conformidad con la normativa aplicable, la expedición y entrega de los instrumentos y valores referentes al control vehicular, así como expedir calcomanías, placas de circulación, hologramas, localizadores satelitales u otros dispositivos tecnológicos, de acuerdo con las normas oficiales mexicanas y demás aplicables, así como con los programas que en su caso emitan las autoridades competentes;
+I. Proveer, de conformidad con la normativa aplicable, la expedición y entrega de los instrumentos y valores referentes al control vehicular, así como expedir calcomanías, placas de circulación, hologramas, localizadores satelitales u otros dispositivos tecnológicos, de acuerdo con las normas oficiales mexicanas y demás aplicables, así como con los programas que en su caso emitan las autoridades competentes;
 
-En coordinación con la Secretaría, mantener actualizado el padrón vehicular estatal, registros, archivos y controles relativos a la expedición de placas metálicas, tarjetas de circulación y demás datos sobre vehículos y conductores, a la conclusión de cada ejercicio mensual, en los términos que dispongan la normativa aplicable;
+II. En coordinación con la Secretaría, mantener actualizado el padrón vehicular estatal, registros, archivos y controles relativos a la expedición de placas metálicas, tarjetas de circulación y demás datos sobre vehículos y conductores, a la conclusión de cada ejercicio mensual, en los términos que dispongan la normativa aplicable;
 
-Recaudar los ingresos que para la Hacienda del Estado se generen por la aplicación de la presente Ley, su Reglamento y demás disposiciones atinentes;
+III. Recaudar los ingresos que para la Hacienda del Estado se generen por la aplicación de la presente Ley, su Reglamento y demás disposiciones atinentes;
 
-Recaudar los conceptos que por sanciones pecuniarias en materia de tránsito y seguridad vial se generen; y
+IV. Recaudar los conceptos que por sanciones pecuniarias en materia de tránsito y seguridad vial se generen; y
 
-Las demás que establezcan esta Ley y su Reglamento.
+V. Las demás que establezcan esta Ley y su Reglamento.
 
 ###### Artículo 10.
 
 Son atribuciones de la Dirección las siguientes:
 
-Aplicar esta Ley y su Reglamento en las vías públicas de competencia estatal, así como sancionar o amonestar por las infracciones a las normas de tránsito y seguridad vial que se cometan en las mismas;
+I. Aplicar esta Ley y su Reglamento en las vías públicas de competencia estatal, así como sancionar o amonestar por las infracciones a las normas de tránsito y seguridad vial que se cometan en las mismas;
 
-Garantizar el adecuado uso de los recursos humanos, financieros y materiales, en materia de tránsito y seguridad vial;
+II. Garantizar el adecuado uso de los recursos humanos, financieros y materiales, en materia de tránsito y seguridad vial;
 
-Preservar el orden público y la seguridad vial;
+III. Preservar el orden público y la seguridad vial;
 
-Prevenir la comisión de delitos en las vialidades de competencia estatal, estableciendo la coordinación necesaria entre la policía vial y las demás áreas operativas de las policías;
+IV. Prevenir la comisión de delitos en las vialidades de competencia estatal, estableciendo la coordinación necesaria entre la policía vial y las demás áreas operativas de las policías;
 
-Mantener las vialidades libres de obstáculos, objetos o vehículos abandonados, que impidan, dificulten u obstaculicen el tránsito vehicular y peatonal, excepto en aquellos casos autorizados previamente por escrito;
+V. Mantener las vialidades libres de obstáculos, objetos o vehículos abandonados, que impidan, dificulten u obstaculicen el tránsito vehicular y peatonal, excepto en aquellos casos autorizados previamente por escrito;
 
-Garantizar la seguridad de los usuarios de los servicios del transporte público de pasajeros;
+VI. Garantizar la seguridad de los usuarios de los servicios del transporte público de pasajeros;
 
-Avisar oportunamente a los usuarios, sobre cualquier obstrucción o uso extraordinario de la vialidad, así como las rutas alternativas; y
+VII. Avisar oportunamente a los usuarios, sobre cualquier obstrucción o uso extraordinario de la vialidad, así como las rutas alternativas; y
 
-Aplicar, en el ámbito de su competencia, la presente Ley, su Reglamento y todas las disposiciones en materia de seguridad pública en general y de tránsito y seguridad vial en específico.
+VIII. Aplicar, en el ámbito de su competencia, la presente Ley, su Reglamento y todas las disposiciones en materia de seguridad pública en general y de tránsito y seguridad vial en específico.
 
 ###### Artículo 11.
 
@@ -265,67 +265,67 @@ La policía vial procederá a la detención, por flagrancia, de aquellas persona
 
 Son atribuciones del Director:
 
-Controlar y supervisar las actividades en materia de tránsito y seguridad vial;
+I. Controlar y supervisar las actividades en materia de tránsito y seguridad vial;
 
-Ejecutar los programas de tránsito y seguridad vial, en términos de ley y de los acuerdos que para tal fin emita el Secretario;
+II. Ejecutar los programas de tránsito y seguridad vial, en términos de ley y de los acuerdos que para tal fin emita el Secretario;
 
-Proponer al Secretario programas en materia de tránsito y seguridad vial relativos a los peatones, conductores, operarios y pasajeros del transporte particular y público, y al resto de los usuarios de las vías públicas;
+III. Proponer al Secretario programas en materia de tránsito y seguridad vial relativos a los peatones, conductores, operarios y pasajeros del transporte particular y público, y al resto de los usuarios de las vías públicas;
 
-Proponer al Secretario las medidas que considere necesarias para optimizar los servicios de tránsito y seguridad vial a que se refieren la presente Ley y su Reglamento;
+IV. Proponer al Secretario las medidas que considere necesarias para optimizar los servicios de tránsito y seguridad vial a que se refieren la presente Ley y su Reglamento;
 
-Sugerir al Secretario la actualización, especialización y mejora de los programas de capacitación y adiestramiento, dirigidos al personal de la Dirección;
+V. Sugerir al Secretario la actualización, especialización y mejora de los programas de capacitación y adiestramiento, dirigidos al personal de la Dirección;
 
-Elaborar estadísticas sobre infracciones y accidentes automovilísticos que sucedan en la vía pública de competencia estatal o en zonas privadas con acceso al público;
+VI. Elaborar estadísticas sobre infracciones y accidentes automovilísticos que sucedan en la vía pública de competencia estatal o en zonas privadas con acceso al público;
 
-Mantener, actualizar y vigilar, en coordinación con Sefiplan, los registros, archivos y controles del área a su cargo, relativos a la expedición de las placas de circulación, tarjetas de circulación y demás datos sobre los vehículos y conductores;
+VII. Mantener, actualizar y vigilar, en coordinación con Sefiplan, los registros, archivos y controles del área a su cargo, relativos a la expedición de las placas de circulación, tarjetas de circulación y demás datos sobre los vehículos y conductores;
 
-Proponer al Secretario la modificación, suspensión, revocación y ejercicio de autorizaciones para la prestación de servicios auxiliares de seguridad vial, en los términos previstos por esta Ley, su Reglamento y demás disposiciones en la materia;
+VIII. Proponer al Secretario la modificación, suspensión, revocación y ejercicio de autorizaciones para la prestación de servicios auxiliares de seguridad vial, en los términos previstos por esta Ley, su Reglamento y demás disposiciones en la materia;
 
-Vigilar el cumplimiento de las disposiciones contenidas en la presente Ley y su Reglamento;
+IX. Vigilar el cumplimiento de las disposiciones contenidas en la presente Ley y su Reglamento;
 
-Imponer las sanciones aplicables por infracciones a esta Ley o su Reglamento;
+X. Imponer las sanciones aplicables por infracciones a esta Ley o su Reglamento;
 
-Resolver, de conformidad con lo establecido en el Código de Procedimientos Administrativos para el Estado, los recursos que se interpongan en contra de la aplicación de las disposiciones contenidas en esta Ley y su Reglamento;
+XI. Resolver, de conformidad con lo establecido en el Código de Procedimientos Administrativos para el Estado, los recursos que se interpongan en contra de la aplicación de las disposiciones contenidas en esta Ley y su Reglamento;
 
-Vigilar el cumplimiento de las disposiciones contenidas en la ley de la materia y demás normativa aplicable, cuando los vehículos que prestan el servicio público de transporte, en todas sus modalidades, circulen en vialidades competencia del Estado;
+XII. Vigilar el cumplimiento de las disposiciones contenidas en la ley de la materia y demás normativa aplicable, cuando los vehículos que prestan el servicio público de transporte, en todas sus modalidades, circulen en vialidades competencia del Estado;
 
-Ejecutar los mandamientos de autoridades judiciales y administrativas, cuando éstas así lo soliciten, de conformidad con la normativa aplicable;
+XIII. Ejecutar los mandamientos de autoridades judiciales y administrativas, cuando éstas así lo soliciten, de conformidad con la normativa aplicable;
 
-Proponer al Secretario la designación o remoción de los servidores públicos que integren la plantilla del personal de la Dirección; y
+XIV. Proponer al Secretario la designación o remoción de los servidores públicos que integren la plantilla del personal de la Dirección; y
 
-Las demás que le confieran esta Ley, su Reglamento y otros ordenamientos.
+XV. Las demás que le confieran esta Ley, su Reglamento y otros ordenamientos.
 
 ###### Artículo 13.
 
 El personal de la Dirección que desempeñe funciones o actividades en la materia que regulan esta Ley y su Reglamento será dependiente de la Secretaría y se regirá por lo señalado en las disposiciones siguientes:
 
-El personal operativo y administrativo tendrá el carácter de auxiliar de la función de seguridad pública del Estado y, para todos los efectos laborales y administrativos, será considerado de confianza;
+I. El personal operativo y administrativo tendrá el carácter de auxiliar de la función de seguridad pública del Estado y, para todos los efectos laborales y administrativos, será considerado de confianza;
 
-El personal operativo se sujetará a los exámenes de evaluación y control de confianza, previstos en la Ley del Sistema Estatal de Seguridad Pública para los integrantes de las instituciones de seguridad pública, sin perjuicio de lo que establezcan otros ordenamientos legales;
+II. El personal operativo se sujetará a los exámenes de evaluación y control de confianza, previstos en la Ley del Sistema Estatal de Seguridad Pública para los integrantes de las instituciones de seguridad pública, sin perjuicio de lo que establezcan otros ordenamientos legales;
 
-El personal operativo podrá realizar funciones administrativas de acuerdo con las necesidades del servicio; para estos efectos, se entenderá por personal operativo el policía vial nombrado para prestar sus servicios en las vías públicas y ejercer actos de autoridad, y por personal operativo administrativo, el policía vial que, por necesidades del servicio, tenga que readscribirse para realizar trabajos propios del manejo interno y trámites de las oficinas;
+III. El personal operativo podrá realizar funciones administrativas de acuerdo con las necesidades del servicio; para estos efectos, se entenderá por personal operativo el policía vial nombrado para prestar sus servicios en las vías públicas y ejercer actos de autoridad, y por personal operativo administrativo, el policía vial que, por necesidades del servicio, tenga que readscribirse para realizar trabajos propios del manejo interno y trámites de las oficinas;
 
-El personal administrativo está integrado por aquellos servidores públicos de confianza que prestan sus servicios para el manejo interno, trámites y actividades propias de oficina;
+IV. El personal administrativo está integrado por aquellos servidores públicos de confianza que prestan sus servicios para el manejo interno, trámites y actividades propias de oficina;
 
-El personal operativo tiene la obligación de asistir a los cursos de capacitación, adiestramiento, actualización y especialización; estos cursos los organizará la Academia Estatal de Policía, adscrita a la Secretaría;
+V. El personal operativo tiene la obligación de asistir a los cursos de capacitación, adiestramiento, actualización y especialización; estos cursos los organizará la Academia Estatal de Policía, adscrita a la Secretaría;
 
-El salario del personal será fijado en el presupuesto de egresos que corresponda. Quien ascienda de grado o jerarquía tendrá un incremento a su sueldo;
+VI. El salario del personal será fijado en el presupuesto de egresos que corresponda. Quien ascienda de grado o jerarquía tendrá un incremento a su sueldo;
 
-La jornada de trabajo del personal operativo se establecerá de conformidad con el apartado B, fracción I, del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos y en atención a las necesidades del servicio y a su adscripción;
+VII. La jornada de trabajo del personal operativo se establecerá de conformidad con el apartado B, fracción I, del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos y en atención a las necesidades del servicio y a su adscripción;
 
-La jornada de trabajo del personal administrativo se ajustará de conformidad con el apartado B, fracción I del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, así como a los horarios de los trabajadores de confianza del Gobierno del Estado; y
+VIII. La jornada de trabajo del personal administrativo se ajustará de conformidad con el apartado B, fracción I del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, así como a los horarios de los trabajadores de confianza del Gobierno del Estado; y
 
-La conducta del personal operativo se basará en los principios de legalidad, objetividad, eficiencia, profesionalismo, honradez y respeto a los derechos humanos, reconocidos en la Constitución Política de los Estados Unidos Mexicanos, en el Reglamento del Régimen Disciplinario para los Integrantes de las Instituciones Policiales de la Secretaría de Seguridad Pública; así como los Lineamientos de Conducta Profesional y de Valores Institucionales de la Secretaría de Seguridad Pública; dichas normas de conducta deberán contener disposiciones relativas a:
+IX. La conducta del personal operativo se basará en los principios de legalidad, objetividad, eficiencia, profesionalismo, honradez y respeto a los derechos humanos, reconocidos en la Constitución Política de los Estados Unidos Mexicanos, en el Reglamento del Régimen Disciplinario para los Integrantes de las Instituciones Policiales de la Secretaría de Seguridad Pública; así como los Lineamientos de Conducta Profesional y de Valores Institucionales de la Secretaría de Seguridad Pública; dichas normas de conducta deberán contener disposiciones relativas a:
 
-Grados jerárquicos;
+a) Grados jerárquicos;
 
-Reconocimientos y estímulos;
+b) Reconocimientos y estímulos;
 
-Evaluación;
+c) Evaluación;
 
-Faltas; y
+d) Faltas; y
 
-Sanciones.
+e) Sanciones.
 
 ###### Artículo 14.
 
@@ -355,37 +355,37 @@ Conforme a lo dispuesto por la Constitución Federal y la del Estado, así como 
 
 Son autoridades municipales en materia de tránsito y seguridad vial:
 
-El Presidente Municipal;
+I. El Presidente Municipal;
 
-Los ediles de la Comisión del ramo;
+II. Los ediles de la Comisión del ramo;
 
-El Titular de la Unidad Administrativa de Tránsito y Seguridad Vial o su equivalente; y
+III. El Titular de la Unidad Administrativa de Tránsito y Seguridad Vial o su equivalente; y
 
-Los servidores públicos dependientes del Ayuntamiento, que ordenen o ejecuten actos administrativos con el fin de conservar el orden, preservar la tranquilidad pública y cuidar que se cumplan las disposiciones de esta Ley y el reglamento correspondiente;.
+IV. Los servidores públicos dependientes del Ayuntamiento, que ordenen o ejecuten actos administrativos con el fin de conservar el orden, preservar la tranquilidad pública y cuidar que se cumplan las disposiciones de esta Ley y el reglamento correspondiente;.
 
 ###### Artículo 19.
 
 Los ayuntamientos, en el ámbito de su competencia, tendrán las siguientes atribuciones en materia de tránsito y seguridad vial:
 
-Celebrar convenios en materia de tránsito y seguridad vial, conforme a lo dispuesto en esta Ley;
+I. Celebrar convenios en materia de tránsito y seguridad vial, conforme a lo dispuesto en esta Ley;
 
-Disponer reglamentariamente, en el ámbito de su competencia, lo necesario para la observancia de esta Ley;
+II. Disponer reglamentariamente, en el ámbito de su competencia, lo necesario para la observancia de esta Ley;
 
-Realizar actos administrativos en materia de tránsito y seguridad vial municipal, con base a las disposiciones de esta Ley y su reglamentación;
+III. Realizar actos administrativos en materia de tránsito y seguridad vial municipal, con base a las disposiciones de esta Ley y su reglamentación;
 
-Ordenar la elaboración de los estudios técnicos necesarios que requieran los servicios viales, dentro de su jurisdicción y competencia;
+IV. Ordenar la elaboración de los estudios técnicos necesarios que requieran los servicios viales, dentro de su jurisdicción y competencia;
 
-Cumplir y hacer cumplir esta Ley y la reglamentación de la materia, para lo cual podrán solicitar la colaboración de otras autoridades, en la forma prevista en esta Ley, su Reglamento y demás disposiciones legales aplicables;
+V. Cumplir y hacer cumplir esta Ley y la reglamentación de la materia, para lo cual podrán solicitar la colaboración de otras autoridades, en la forma prevista en esta Ley, su Reglamento y demás disposiciones legales aplicables;
 
-Ordenar la implementación de programas de educación vial que garanticen la seguridad de las personas y de su patrimonio, en las vías públicas o zonas privadas con acceso al público, que sean de su competencia;
+VI. Ordenar la implementación de programas de educación vial que garanticen la seguridad de las personas y de su patrimonio, en las vías públicas o zonas privadas con acceso al público, que sean de su competencia;
 
-Establecer medidas tendientes a evitar contravenciones a esta Ley y a la reglamentación de la materia y prevenir accidentes en las vías públicas de su competencia;
+VII. Establecer medidas tendientes a evitar contravenciones a esta Ley y a la reglamentación de la materia y prevenir accidentes en las vías públicas de su competencia;
 
-Ejercer el mando directo de la unidad administrativa encargada del control y operación del servicio de tránsito y seguridad vial o su equivalente en el municipio, con la finalidad de que actúen de manera coordinada y desarrollen sus funciones con eficacia y eficiencia;
+VIII. Ejercer el mando directo de la unidad administrativa encargada del control y operación del servicio de tránsito y seguridad vial o su equivalente en el municipio, con la finalidad de que actúen de manera coordinada y desarrollen sus funciones con eficacia y eficiencia;
 
-Expedir, por conducto de la unidad administrativa encargada del control y operación del servicio de tránsito y seguridad vial en el municipio, las boletas de infracciones a conductores y vehículos; y
+IX. Expedir, por conducto de la unidad administrativa encargada del control y operación del servicio de tránsito y seguridad vial en el municipio, las boletas de infracciones a conductores y vehículos; y
 
-Las demás que les confieran esta Ley, su Reglamento y otras disposiciones aplicables.
+X. Las demás que les confieran esta Ley, su Reglamento y otras disposiciones aplicables.
 
 ### Título TERCERO · DE LA SEGURIDAD VIAL
 
@@ -407,23 +407,23 @@ El Gobierno del Estado, a través de la Secretaría, y en su caso los ayuntamien
 
 En la vía pública se prohíbe:
 
-La exhibición de vehículos para su venta, con las excepciones establecidas en el Reglamento;
+I. La exhibición de vehículos para su venta, con las excepciones establecidas en el Reglamento;
 
-Depositar objetos, materiales de construcción o de cualquier otra índole, que dificulten o impidan el tránsito vehicular y peatonal, excepto en casos previamente autorizados por escrito;
+II. Depositar objetos, materiales de construcción o de cualquier otra índole, que dificulten o impidan el tránsito vehicular y peatonal, excepto en casos previamente autorizados por escrito;
 
-Abandonar vehículos o remolques deteriorados, inservibles, con fallas mecánicas o indicios de no rodamiento por más de setenta y dos horas. Para el retiro de los mismos se procederá conforme lo establece el artículo 154, fracción II, de esta Ley;
+III. Abandonar vehículos o remolques deteriorados, inservibles, con fallas mecánicas o indicios de no rodamiento por más de setenta y dos horas. Para el retiro de los mismos se procederá conforme lo establece el artículo 154, fracción II, de esta Ley;
 
-Fijar cualquier tipo de propaganda en los dispositivos para el control de la seguridad vial, en el equipamiento urbano o que impida la visibilidad de los mismos;
+IV. Fijar cualquier tipo de propaganda en los dispositivos para el control de la seguridad vial, en el equipamiento urbano o que impida la visibilidad de los mismos;
 
-Establecer puestos ambulantes, casetas telefónicas, bases de servicio o parada, casetas de vigilancia o de seguridad privada, plumas, cadenas o maceteros que impidan el paso, anuncios, espectaculares, señalamientos no oficiales, jardineras, portones, máquinas expendedoras de productos o servicios u otros objetos que obstaculicen el libre tránsito, sin autorización y permiso por escrito de la autoridad competente; con excepción de los buzones oficiales de correspondencia y las tomas de agua para bomberos;
+V. Establecer puestos ambulantes, casetas telefónicas, bases de servicio o parada, casetas de vigilancia o de seguridad privada, plumas, cadenas o maceteros que impidan el paso, anuncios, espectaculares, señalamientos no oficiales, jardineras, portones, máquinas expendedoras de productos o servicios u otros objetos que obstaculicen el libre tránsito, sin autorización y permiso por escrito de la autoridad competente; con excepción de los buzones oficiales de correspondencia y las tomas de agua para bomberos;
 
-Reparar vehículos cuando esta actividad se realice de manera habitual o permanente;
+VI. Reparar vehículos cuando esta actividad se realice de manera habitual o permanente;
 
 *REFORMADA, G.O. 27 DE FEBRERO DE 2020*
 
-Instalar boyas, topes, piedras, o cualquier objeto, sin permiso de autoridad competente, así como colocar publicidad o fijar objetos para apartar áreas de estacionamiento o invadir la arteria vial o banqueta ubicada afuera de lotes, viviendas, comercios u oficinas, con excepción de lo dispuesto en el artículo 95 de esta Ley; y
+VII. Instalar boyas, topes, piedras, o cualquier objeto, sin permiso de autoridad competente, así como colocar publicidad o fijar objetos para apartar áreas de estacionamiento o invadir la arteria vial o banqueta ubicada afuera de lotes, viviendas, comercios u oficinas, con excepción de lo dispuesto en el artículo 95 de esta Ley; y
 
-Las demás actividades que determinen esta Ley u otras disposiciones legales aplicables.
+VIII. Las demás actividades que determinen esta Ley u otras disposiciones legales aplicables.
 
 #### Capítulo II · DE LAS SEÑALES PARA EL CONTROL DE LA SEGURIDAD VIAL
 
@@ -473,25 +473,25 @@ Los peatones y las personas con discapacidad, tienen derecho de preferencia al t
 
 Los peatones tendrán preferencia de paso sobre el tránsito vehicular cuando:
 
-Hayan iniciado su movimiento para atravesar la vía pública, siempre que se trate de cruceros o zonas señaladas para ese efecto, de acuerdo con lo que disponga el Reglamento;
+I. Hayan iniciado su movimiento para atravesar la vía pública, siempre que se trate de cruceros o zonas señaladas para ese efecto, de acuerdo con lo que disponga el Reglamento;
 
-Hagan uso de los pasos peatonales, excepto cuando se trate de vehículos de emergencia y seguridad pública en servicios de urgencia;
+II. Hagan uso de los pasos peatonales, excepto cuando se trate de vehículos de emergencia y seguridad pública en servicios de urgencia;
 
-Los señalamientos o dispositivos viales permitan el paso simultáneo de vehículos y peatones;
+III. Los señalamientos o dispositivos viales permitan el paso simultáneo de vehículos y peatones;
 
-Exista un semáforo u otro dispositivo para el control del tránsito que les permita hacerlo;
+IV. Exista un semáforo u otro dispositivo para el control del tránsito que les permita hacerlo;
 
-Hagan uso de la señal favorable del semáforo y no alcancen a cruzar la totalidad de la vía pública;
+V. Hagan uso de la señal favorable del semáforo y no alcancen a cruzar la totalidad de la vía pública;
 
-Los vehículos deban dar vuelta para entrar a otra vía pública y existan peatones cruzando ésta;
+VI. Los vehículos deban dar vuelta para entrar a otra vía pública y existan peatones cruzando ésta;
 
-Transiten sobre el acotamiento, porque no exista zona peatonal;
+VII. Transiten sobre el acotamiento, porque no exista zona peatonal;
 
-Transiten en tropas en formación, comitivas organizadas o filas escolares;
+VIII. Transiten en tropas en formación, comitivas organizadas o filas escolares;
 
-Transiten por la acera o banqueta y algún conductor deba cruzarla para entrar o salir de una cochera, estacionamiento o calle privada; y
+IX. Transiten por la acera o banqueta y algún conductor deba cruzarla para entrar o salir de una cochera, estacionamiento o calle privada; y
 
-En los demás casos que establezca el Reglamento y otras disposiciones legales aplicables.
+X. En los demás casos que establezca el Reglamento y otras disposiciones legales aplicables.
 
 La policía vial a cargo del control de la circulación deberá prestar todas las facilidades y seguridad necesaria para atender y facilitar el cruce a las personas con discapacidad, deteniendo a los vehículos para cederles el paso.
 
@@ -501,49 +501,49 @@ Los conductores tendrán la obligación de ceder el paso a los peatones en todo 
 
 El peatón deberá:
 
-Desplazarse sobre la acera o banqueta y, en caso de que ésta no exista, por un extremo lateral del área de rodamiento, procurando hacerlo en sentido contrario a la circulación de vehículos;
+I. Desplazarse sobre la acera o banqueta y, en caso de que ésta no exista, por un extremo lateral del área de rodamiento, procurando hacerlo en sentido contrario a la circulación de vehículos;
 
-Obedecer las indicaciones de la policía vial o los dispositivos para el control de la seguridad vial para atravesar el arroyo vehicular;
+II. Obedecer las indicaciones de la policía vial o los dispositivos para el control de la seguridad vial para atravesar el arroyo vehicular;
 
-Cruzar las intersecciones que no estén controladas por semáforos o policía vial, con las medidas precautorias para su seguridad;
+III. Cruzar las intersecciones que no estén controladas por semáforos o policía vial, con las medidas precautorias para su seguridad;
 
-En áreas rurales, ceder el paso a los vehículos que se le aproximen;
+IV. En áreas rurales, ceder el paso a los vehículos que se le aproximen;
 
-Transitar a su lado derecho en las aceras para no entorpecer la circulación de los demás peatones;
+V. Transitar a su lado derecho en las aceras para no entorpecer la circulación de los demás peatones;
 
-Utilizar obligatoriamente los puentes y pasos peatonales que existan en las vías públicas;
+VI. Utilizar obligatoriamente los puentes y pasos peatonales que existan en las vías públicas;
 
-Abordar o descender de los vehículos sin invadir la superficie de rodamiento;
+VII. Abordar o descender de los vehículos sin invadir la superficie de rodamiento;
 
-Abordar o descender de los vehículos del servicio público de transporte de pasajeros únicamente por la derecha, cuando el vehículo se haya detenido y, en su caso, sólo en la base de servicio o parada establecida;
+VIII. Abordar o descender de los vehículos del servicio público de transporte de pasajeros únicamente por la derecha, cuando el vehículo se haya detenido y, en su caso, sólo en la base de servicio o parada establecida;
 
-Cruzar las vías públicas de manera rápida, si le es posible, y en las esquinas o pasos peatonales; y
+IX. Cruzar las vías públicas de manera rápida, si le es posible, y en las esquinas o pasos peatonales; y
 
-Cumplir con las obligaciones que establezcan el Reglamento y otras disposiciones legales aplicables.
+X. Cumplir con las obligaciones que establezcan el Reglamento y otras disposiciones legales aplicables.
 
 ###### Artículo 31.
 
 El peatón tiene prohibido:
 
-Pretender abordar un vehículo que se encuentre en movimiento o en circulación;
+I. Pretender abordar un vehículo que se encuentre en movimiento o en circulación;
 
-Lanzar o arrojar objetos a los vehículos;
+II. Lanzar o arrojar objetos a los vehículos;
 
-Obstaculizar las labores de los cuerpos de seguridad o de rescate en un área de siniestro;
+III. Obstaculizar las labores de los cuerpos de seguridad o de rescate en un área de siniestro;
 
-Abordar en estado de ebriedad, o bajo la influencia de estupefacientes o psicotrópicos, vehículos del servicio de transporte público de pasajeros;
+IV. Abordar en estado de ebriedad, o bajo la influencia de estupefacientes o psicotrópicos, vehículos del servicio de transporte público de pasajeros;
 
-Interferir o impedir que la policía vial realice su función o trabajo;
+V. Interferir o impedir que la policía vial realice su función o trabajo;
 
-Abordar o descender de un vehículo a mitad de la calle o avenida, lejos de la acera o banqueta, o cuando se encuentre en más de una fila;
+VI. Abordar o descender de un vehículo a mitad de la calle o avenida, lejos de la acera o banqueta, o cuando se encuentre en más de una fila;
 
-Cruzar o invadir intempestivamente la vía pública;
+VII. Cruzar o invadir intempestivamente la vía pública;
 
-Alterar el orden o la seguridad vial;
+VIII. Alterar el orden o la seguridad vial;
 
-Atravesar diagonalmente los cruceros; y
+IX. Atravesar diagonalmente los cruceros; y
 
-Arrojar, depositar o abandonar desperdicios o cualquier otro objeto fuera de los depósitos o contenedores establecidos para tal fin.
+X. Arrojar, depositar o abandonar desperdicios o cualquier otro objeto fuera de los depósitos o contenedores establecidos para tal fin.
 
 ###### Artículo 32.
 
@@ -575,13 +575,13 @@ Los menores de doce años viajarán en los asientos traseros de los vehículos y
 
 Los vehículos se clasificarán, según su capacidad para desplazar carga, de la manera siguiente:
 
-Ligeros: Aquellos que tienen capacidad para desplazar hasta 3.5 toneladas de carga. Dentro de esta categoría se encuentran los siguientes:
+I. Ligeros: Aquellos que tienen capacidad para desplazar hasta 3.5 toneladas de carga. Dentro de esta categoría se encuentran los siguientes:
 
-Vehículos de tracción animal, los cuales son únicamente para usos agrícolas, turísticos y de paseo, siempre y cuando no se contravengan disposiciones en contra del maltrato animal que la ley de la materia señale. En la prestación de servicios públicos, está prohibido utilizar animales para tracción de vehículos de carga.
+a) Vehículos de tracción animal, los cuales son únicamente para usos agrícolas, turísticos y de paseo, siempre y cuando no se contravengan disposiciones en contra del maltrato animal que la ley de la materia señale. En la prestación de servicios públicos, está prohibido utilizar animales para tracción de vehículos de carga.
 
-Bicicletas y triciclos.
+b) Bicicletas y triciclos.
 
-Motocicletas:
+c) Motocicletas:
 
 1\. Motocicleta;
 
@@ -591,7 +591,7 @@ Motocicletas:
 
 4\. Otros similares, cuyo cilindraje de motor los distinga, y se encuentren clasificados en el Reglamento.
 
-Automóviles:
+d) Automóviles:
 
 1\. Sedán;
 
@@ -603,7 +603,7 @@ Automóviles:
 
 5\. Otros, que se encuentren clasificados en el Reglamento.
 
-Camionetas:
+e) Camionetas:
 
 1\. Tipo pick up;
 
@@ -613,9 +613,9 @@ Camionetas:
 
 4\. Otros, que se encuentren clasificados en el Reglamento.
 
-Pesados: Aquellos que tienen capacidad para desplazar más de 3.5 toneladas de carga. Dentro de esta categoría se encuentran los siguientes:
+II. Pesados: Aquellos que tienen capacidad para desplazar más de 3.5 toneladas de carga. Dentro de esta categoría se encuentran los siguientes:
 
-Camiones:
+a) Camiones:
 
 1\. Autobús;
 
@@ -637,7 +637,7 @@ Camiones:
 
 10\. Similares, que se encuentren clasificados en el Reglamento y otras leyes en la materia.
 
-Maquinaria especializada:
+b) Maquinaria especializada:
 
 1\. Revolvedora;
 
@@ -659,51 +659,51 @@ Si los vehículos clasificados como ligeros son modificados en sus característi
 
 Todo vehículo que transite en las vías públicas del Estado se encontrará en condiciones de funcionamiento mecánicas y técnicas satisfactorias, y estará provisto de los dispositivos siguientes:
 
-Vehículos automotores:
+I. Vehículos automotores:
 
-Un espejo retrovisor interior y dos espejos retrovisores laterales;
+a) Un espejo retrovisor interior y dos espejos retrovisores laterales;
 
-Faros o luces que expresamente señale esta Ley o su Reglamento;
+b) Faros o luces que expresamente señale esta Ley o su Reglamento;
 
-Cinturones de seguridad para el conductor y los pasajeros;
+c) Cinturones de seguridad para el conductor y los pasajeros;
 
-Claxon con una amplitud de sonido que no cause molestias a terceros;
+d) Claxon con una amplitud de sonido que no cause molestias a terceros;
 
-Silenciador en el sistema de escape;
+e) Silenciador en el sistema de escape;
 
-Velocímetro con iluminación para uso nocturno;
+f) Velocímetro con iluminación para uso nocturno;
 
-Parabrisas y dos limpiaparabrisas;
+g) Parabrisas y dos limpiaparabrisas;
 
-Llanta de refacción y herramientas indispensables para efectuar el cambio de ésta;
+h) Llanta de refacción y herramientas indispensables para efectuar el cambio de ésta;
 
-Equipo de señalización para los casos de emergencia, así como un extintor de fuego;
+i) Equipo de señalización para los casos de emergencia, así como un extintor de fuego;
 
-Silla portainfante, en caso de transportar a niños menores de cinco años; y
+j) Silla portainfante, en caso de transportar a niños menores de cinco años; y
 
-Los demás que establezcan esta Ley, su Reglamento y otras disposiciones legales aplicables.
+k) Los demás que establezcan esta Ley, su Reglamento y otras disposiciones legales aplicables.
 
-Bicicletas, triciclos y vehículos de tracción animal:
+II. Bicicletas, triciclos y vehículos de tracción animal:
 
-Frenos en buen estado de funcionamiento;
+a) Frenos en buen estado de funcionamiento;
 
-Un faro delantero que emita luz blanca, para circulación nocturna;
+b) Un faro delantero que emita luz blanca, para circulación nocturna;
 
-Un reflejante de color rojo en la parte posterior; y
+c) Un reflejante de color rojo en la parte posterior; y
 
-Los demás que establezcan esta Ley, su Reglamento y otras disposiciones legales aplicables.
+d) Los demás que establezcan esta Ley, su Reglamento y otras disposiciones legales aplicables.
 
-Bicimotos, motocicletas, triciclos y cuatrimotos:
+III. Bicimotos, motocicletas, triciclos y cuatrimotos:
 
-Un faro en la parte delantera con mecanismo para el cambio de luz baja a la de alta intensidad y viceversa;
+a) Un faro en la parte delantera con mecanismo para el cambio de luz baja a la de alta intensidad y viceversa;
 
-Dos espejos retrovisores laterales;
+b) Dos espejos retrovisores laterales;
 
-Una lámpara indicadora de frenado de luz roja reflejante, luces direccionales e intermitentes en la parte trasera;
+c) Una lámpara indicadora de frenado de luz roja reflejante, luces direccionales e intermitentes en la parte trasera;
 
-Silenciador en el sistema de escape; y
+d) Silenciador en el sistema de escape; y
 
-Los demás que establezcan esta Ley, su Reglamento y otras disposiciones legales aplicables.
+e) Los demás que establezcan esta Ley, su Reglamento y otras disposiciones legales aplicables.
 
 Los usuarios de motocicletas, triciclos automotores, bicimotos y cuatrimotos portarán casco protector. De igual forma, los usuarios de bicicletas y triciclos procurarán utilizarlo.
 
@@ -713,19 +713,19 @@ Los usuarios de bicicletas, triciclos y motocicletas que se dediquen al reparto 
 
 Los vehículos automotores estarán provistos de lo siguiente:
 
-Dos faros principales frontales que proyecten luz blanca y de un mecanismo para el cambio de luz baja a la de alta intensidad y viceversa;
+I. Dos faros principales frontales que proyecten luz blanca y de un mecanismo para el cambio de luz baja a la de alta intensidad y viceversa;
 
-Dos luces indicadoras de frenado en la parte trasera, cubiertas con micas de color rojo, o una sola tratándose de motocicletas, visibles a una distancia de, al menos, doscientos metros;
+II. Dos luces indicadoras de frenado en la parte trasera, cubiertas con micas de color rojo, o una sola tratándose de motocicletas, visibles a una distancia de, al menos, doscientos metros;
 
-Dos luces direccionales de color ámbar o rojo en la parte frontal y en la parte trasera con proyección de luces intermitentes;
+III. Dos luces direccionales de color ámbar o rojo en la parte frontal y en la parte trasera con proyección de luces intermitentes;
 
-Luces de destello intermitente para emergencias;
+IV. Luces de destello intermitente para emergencias;
 
-Dos cuartos frontales de luz amarilla y dos traseros de luz roja;
+V. Dos cuartos frontales de luz amarilla y dos traseros de luz roja;
 
-Luz blanca que ilumine la placa posterior; y
+VI. Luz blanca que ilumine la placa posterior; y
 
-Luz blanca de reversa.
+VII. Luz blanca de reversa.
 
 Los conductores estarán obligados a accionar los faros o luces indicados en este artículo, de acuerdo con las condiciones de visibilidad o medidas de advertencia a terceros, conforme a lo señalado por otras disposiciones aplicables. Se prohíbe utilizar en los vehículos faros o luces que afecten la visibilidad de los demás conductores.
 
@@ -747,31 +747,31 @@ La instalación de “topes” o “tumbaburros” en los parachoques o defensas
 
 Según el origen y finalidad del transporte, los vehículos podrán ser de:
 
-Servicio de transporte particular;
+I. Servicio de transporte particular;
 
-Servicio de transporte público;
+II. Servicio de transporte público;
 
-Servicio social;
+III. Servicio social;
 
-Servicio oficial; y
+IV. Servicio oficial; y
 
-Emergencia.
+V. Emergencia.
 
 ###### Artículo 42.
 
 Para efectos del artículo anterior, se entenderá por:
 
-Vehículos de servicio de transporte particular: los destinados a satisfacer las necesidades de traslado de sus propietarios o legales poseedores, ya sean éstos personas físicas o morales; su circulación será libre por las vías públicas, sin más limitación que el cumplimiento, por parte de sus propietarios, conductores u operadores, de todas las normas establecidas por esta Ley, su Reglamento y demás normativa aplicable.
+I. Vehículos de servicio de transporte particular: los destinados a satisfacer las necesidades de traslado de sus propietarios o legales poseedores, ya sean éstos personas físicas o morales; su circulación será libre por las vías públicas, sin más limitación que el cumplimiento, por parte de sus propietarios, conductores u operadores, de todas las normas establecidas por esta Ley, su Reglamento y demás normativa aplicable.
 
 En los vehículos de servicio de transporte particular, en caso de que sus conductores sean personas con discapacidad, se incluirán las especificaciones y modificaciones técnicas necesarias derivadas de las limitantes físicas de dichos conductores, así como placas o calcomanías expedidas por la autoridad competente, para que sus usuarios tengan derecho a los beneficios señalados en los reglamentos correspondientes;
 
-Vehículos del servicio de transporte público: los destinados a la prestación de dicho servicio por concesión o permiso del Estado, en las diversas modalidades que establezca la ley de la materia;
+II. Vehículos del servicio de transporte público: los destinados a la prestación de dicho servicio por concesión o permiso del Estado, en las diversas modalidades que establezca la ley de la materia;
 
-Vehículos de servicio social: los que cumplen funciones de seguridad y asistencia que no dependen de instituciones gubernamentales;
+III. Vehículos de servicio social: los que cumplen funciones de seguridad y asistencia que no dependen de instituciones gubernamentales;
 
-Vehículos de servicio oficial: los que están asignados a instituciones gubernamentales; y
+IV. Vehículos de servicio oficial: los que están asignados a instituciones gubernamentales; y
 
-Vehículos de emergencia: los destinados a la prestación de servicios de urgencia médica, de protección civil, que presten auxilio en caso de emergencia, siniestro o desastre; las patrullas y motocicletas de apoyo vial, los vehículos de bomberos y los de las policías.
+V. Vehículos de emergencia: los destinados a la prestación de servicios de urgencia médica, de protección civil, que presten auxilio en caso de emergencia, siniestro o desastre; las patrullas y motocicletas de apoyo vial, los vehículos de bomberos y los de las policías.
 
 ###### Artículo 43.
 
@@ -827,19 +827,19 @@ Todos los vehículos que transiten por el territorio del Estado llevarán a la v
 
 Las placas de circulación se clasificarán, según el vehículo al que se destinen, para:
 
-Particulares;
+I. Particulares;
 
-Particulares conducidos por discapacitados o que los transportan;
+II. Particulares conducidos por discapacitados o que los transportan;
 
-En venta o demostración;
+III. En venta o demostración;
 
-De servicio público de transporte;
+IV. De servicio público de transporte;
 
-Clásicos o de colección;
+V. Clásicos o de colección;
 
-Remolques; y
+VI. Remolques; y
 
-Motocicletas, bicimotos, trimotos, cuatrimotos y de ruedas motorizadas para personas con discapacidad.
+VII. Motocicletas, bicimotos, trimotos, cuatrimotos y de ruedas motorizadas para personas con discapacidad.
 
 Se exceptúan de lo anterior los vehículos de tracción humana y animal.
 
@@ -853,17 +853,17 @@ La vigencia de las placas de circulación podrá ser permanente o provisional.
 
 Para transitar en el Estado, todo vehículo contará con lo siguiente:
 
-Tarjeta de circulación vigente;
+I. Tarjeta de circulación vigente;
 
-Placas de circulación o permiso provisional vigentes;
+II. Placas de circulación o permiso provisional vigentes;
 
-El engomado correspondiente a la placa de circulación actual;
+III. El engomado correspondiente a la placa de circulación actual;
 
-Hologramas o engomados con localizador satelital o chip de seguridad e identificación de vehículos, en su caso;
+IV. Hologramas o engomados con localizador satelital o chip de seguridad e identificación de vehículos, en su caso;
 
-Holograma de verificación vehicular de contaminantes vigente; y
+V. Holograma de verificación vehicular de contaminantes vigente; y
 
-Póliza de garantía de pago de daños vigente.
+VI. Póliza de garantía de pago de daños vigente.
 
 La falta de cualquiera de los requerimientos citados deberá notificarse a la Dirección, así como a Sefiplan, para los efectos a que haya lugar. Para su reposición, previo pago de los derechos correspondientes, el interesado deberá presentar constancia expedida por autoridad competente, que acredite su robo, pérdida o destrucción.
 
@@ -917,45 +917,45 @@ Cuando el titular de una licencia, por prescripción médica, deba usar lentes, 
 
 Son causas para retener una licencia y remitirla a la Dirección de Transporte, para su cancelación definitiva, las siguientes:
 
-Cuando el titular sea sancionado por segunda vez en un año, por conducir un vehículo en estado de ebriedad o bajo la influencia de estupefacientes, psicotrópicos u otras sustancias tóxicas;
+I. Cuando el titular sea sancionado por segunda vez en un año, por conducir un vehículo en estado de ebriedad o bajo la influencia de estupefacientes, psicotrópicos u otras sustancias tóxicas;
 
-Cuando se compruebe que la información otorgada por el titular de la licencia o permiso para conducir es falsa, o que alguno de los documentos presentados para su obtención es apócrifo; se dará vista al Ministerio Público para la responsabilidad que le resulte;
+II. Cuando se compruebe que la información otorgada por el titular de la licencia o permiso para conducir es falsa, o que alguno de los documentos presentados para su obtención es apócrifo; se dará vista al Ministerio Público para la responsabilidad que le resulte;
 
-Cuando por motivo de su negligencia, impericia, irresponsabilidad o falta de cuidado, el titular cause lesiones que pongan en peligro la vida de los usuarios;
+III. Cuando por motivo de su negligencia, impericia, irresponsabilidad o falta de cuidado, el titular cause lesiones que pongan en peligro la vida de los usuarios;
 
-Cuando se cause la muerte de una persona, imprudencial o intencionalmente, con motivo de la conducción de un vehículo;
+IV. Cuando se cause la muerte de una persona, imprudencial o intencionalmente, con motivo de la conducción de un vehículo;
 
-Cuando se ha dejado de tener la aptitud física o mental necesaria para conducir vehículos de motor;
+V. Cuando se ha dejado de tener la aptitud física o mental necesaria para conducir vehículos de motor;
 
-Cuando se haya suspendido la licencia dos o más veces en el periodo de dos años;
+VI. Cuando se haya suspendido la licencia dos o más veces en el periodo de dos años;
 
-Por actualizar alguna hipótesis prevista en el Código Penal para el Estado, durante la prestación del servicio público de transporte. En caso de que se demuestre la participación del operario de la concesión, en la comisión de delitos contra la salud o delincuencia organizada, ya sea de carácter intencional o por encubrimiento, además de cancelársele la licencia, no volverá a otorgársele otra en la categoría de chofer;
+VII. Por actualizar alguna hipótesis prevista en el Código Penal para el Estado, durante la prestación del servicio público de transporte. En caso de que se demuestre la participación del operario de la concesión, en la comisión de delitos contra la salud o delincuencia organizada, ya sea de carácter intencional o por encubrimiento, además de cancelársele la licencia, no volverá a otorgársele otra en la categoría de chofer;
 
-Por ser el responsable, en segunda ocasión, de accidentes con saldos de lesionados;
+VIII. Por ser el responsable, en segunda ocasión, de accidentes con saldos de lesionados;
 
-Por alterar los datos contenidos en la licencia;
+IX. Por alterar los datos contenidos en la licencia;
 
-Por resolución judicial que cause ejecutoria; y
+X. Por resolución judicial que cause ejecutoria; y
 
-Cuando el titular sea operario del transporte público de pasajeros en cualquiera de sus modalidades y conduzca en estado de ebriedad, bajo el influjo de estupefacientes u otras sustancias tóxicas.
+XI. Cuando el titular sea operario del transporte público de pasajeros en cualquiera de sus modalidades y conduzca en estado de ebriedad, bajo el influjo de estupefacientes u otras sustancias tóxicas.
 
 ###### Artículo 62.
 
 Son causas para retener una licencia o permiso para conducir y remitirla a la Dirección de Transporte para suspender en forma temporal de su uso a un conductor, por un término de seis a doce meses, las siguientes:
 
-Acumular tres infracciones a la presente Ley o su Reglamento en el transcurso de un año;
+I. Acumular tres infracciones a la presente Ley o su Reglamento en el transcurso de un año;
 
-Incumplir la reparación del daño causado por un vehículo conducido por él;
+II. Incumplir la reparación del daño causado por un vehículo conducido por él;
 
-Abandonar el lugar de un accidente que él ocasionó, excepto si resultó lesionado y fue trasladado para su atención médica;
+III. Abandonar el lugar de un accidente que él ocasionó, excepto si resultó lesionado y fue trasladado para su atención médica;
 
-Consentir que otra persona utilice su licencia o permiso para conducir;
+IV. Consentir que otra persona utilice su licencia o permiso para conducir;
 
-Alterar la tarifa de transporte público o negar injustificadamente la prestación del servicio;
+V. Alterar la tarifa de transporte público o negar injustificadamente la prestación del servicio;
 
-Por resolución judicial que cause ejecutoria; y
+VI. Por resolución judicial que cause ejecutoria; y
 
-Las demás previstas en la normativa aplicable.
+VII. Las demás previstas en la normativa aplicable.
 
 ###### Artículo 63.
 
@@ -975,15 +975,15 @@ Estos permisos no autorizarán a sus titulares a conducir vehículos de servicio
 
 Las personas que conduzcan un vehículo en la vía pública deberán portar:
 
-Su licencia o permiso para conducir vigente, que deberá corresponder a la categoría y tipo de vehículo que conduce;
+I. Su licencia o permiso para conducir vigente, que deberá corresponder a la categoría y tipo de vehículo que conduce;
 
-La tarjeta de circulación que acredite el registro del vehículo ante la autoridad competente;
+II. La tarjeta de circulación que acredite el registro del vehículo ante la autoridad competente;
 
-La póliza de responsabilidad civil o seguro de daños a terceros;
+III. La póliza de responsabilidad civil o seguro de daños a terceros;
 
-En los vehículos, las placas de circulación expedidas por la autoridad competente, los engomados, calcomanías y hologramas correspondientes o, en su caso, el permiso temporal para circular sin ellos, colocados en los lugares que determine el Reglamento de esta Ley; y
+IV. En los vehículos, las placas de circulación expedidas por la autoridad competente, los engomados, calcomanías y hologramas correspondientes o, en su caso, el permiso temporal para circular sin ellos, colocados en los lugares que determine el Reglamento de esta Ley; y
 
-Cuando se trate de conductores de vehículos del servicio de transporte público de pasajeros, además de los requisitos anteriores, también portarán la tarjeta de identificación que expedirá la Secretaría a quienes hayan aprobado la evaluación respectiva.
+V. Cuando se trate de conductores de vehículos del servicio de transporte público de pasajeros, además de los requisitos anteriores, también portarán la tarjeta de identificación que expedirá la Secretaría a quienes hayan aprobado la evaluación respectiva.
 
 ###### Artículo 66.
 
@@ -1043,35 +1043,35 @@ Los conductores y los propietarios de vehículos, en términos de lo dispuesto p
 
 Los conductores, además de las obligaciones señaladas en los artículos anteriores, deberán:
 
-Mostrar a las autoridades de tránsito y seguridad vial, cuando se les solicite, la licencia o permiso para conducir, así como la documentación requerida para la circulación del vehículo;
+I. Mostrar a las autoridades de tránsito y seguridad vial, cuando se les solicite, la licencia o permiso para conducir, así como la documentación requerida para la circulación del vehículo;
 
-Abstenerse de conducir cuando estén impedidos para hacerlo por circunstancias de salud o de cualquier otra causa que implique disminución de sus facultades físicas o mentales;
+II. Abstenerse de conducir cuando estén impedidos para hacerlo por circunstancias de salud o de cualquier otra causa que implique disminución de sus facultades físicas o mentales;
 
-Transportar en la unidad sólo el número de personas especificadas en la tarjeta de circulación correspondiente;
+III. Transportar en la unidad sólo el número de personas especificadas en la tarjeta de circulación correspondiente;
 
-No llevar entre o sobre las piernas personas, mascotas u objetos que obstruyan su visibilidad;
+IV. No llevar entre o sobre las piernas personas, mascotas u objetos que obstruyan su visibilidad;
 
-No ofender a las autoridades ni causar molestias a otros usuarios con ruidos, señas u otras actitudes y acatar estrictamente las normas sobre uso de bocinas, silbatos, escapes, cambios de luces y accesorios del vehículo, señaladas en el Reglamento;
+V. No ofender a las autoridades ni causar molestias a otros usuarios con ruidos, señas u otras actitudes y acatar estrictamente las normas sobre uso de bocinas, silbatos, escapes, cambios de luces y accesorios del vehículo, señaladas en el Reglamento;
 
-Conservar una distancia prudente respecto del vehículo que les preceda;
+VI. Conservar una distancia prudente respecto del vehículo que les preceda;
 
-No entorpecer la marcha de columnas militares, escolares, desfiles cívicos, cortejos fúnebres y manifestaciones públicas;
+VII. No entorpecer la marcha de columnas militares, escolares, desfiles cívicos, cortejos fúnebres y manifestaciones públicas;
 
-Disminuir la velocidad y, de ser preciso, detener la marcha del vehículo, así como tomar las precauciones necesarias ante la concentración de peatones o vehículos en puestos de revisión;
+VIII. Disminuir la velocidad y, de ser preciso, detener la marcha del vehículo, así como tomar las precauciones necesarias ante la concentración de peatones o vehículos en puestos de revisión;
 
-Respetar las reglas de circulación, especialmente las que se refieren a preferencias de paso, velocidad y uso restringido de las vías públicas;
+IX. Respetar las reglas de circulación, especialmente las que se refieren a preferencias de paso, velocidad y uso restringido de las vías públicas;
 
-Someterse a los exámenes médicos, teóricos y prácticos exigidos por esta Ley, su Reglamento y demás disposiciones aplicables;
+X. Someterse a los exámenes médicos, teóricos y prácticos exigidos por esta Ley, su Reglamento y demás disposiciones aplicables;
 
 *REFORMADA, G.O. 27 DE FEBRERO DE 2020*
 
-No obstruir la circulación de otros vehículos y de las personas, así como abstenerse de invadir las áreas de rodamiento o las zonas reservadas para el paso peatonal o las entradas y salidas de cocheras;
+XI. No obstruir la circulación de otros vehículos y de las personas, así como abstenerse de invadir las áreas de rodamiento o las zonas reservadas para el paso peatonal o las entradas y salidas de cocheras;
 
-Evitar que personas carentes de licencia o permiso para manejar o sin capacidad física o mental conduzcan los vehículos a su cargo;
+XII. Evitar que personas carentes de licencia o permiso para manejar o sin capacidad física o mental conduzcan los vehículos a su cargo;
 
-Detenerse en retenes y puestos de revisión instalados por la autoridad competente y autorizar la inspección de su vehículo; y
+XIII. Detenerse en retenes y puestos de revisión instalados por la autoridad competente y autorizar la inspección de su vehículo; y
 
-En general, acatar las disposiciones de esta Ley y de su Reglamento.
+XIV. En general, acatar las disposiciones de esta Ley y de su Reglamento.
 
 ###### Artículo 78.
 
@@ -1085,55 +1085,55 @@ Todo conductor tendrá la obligación de detenerse cuando así se lo indique un 
 
 Los conductores tendrán prohibido:
 
-Circular sobre banquetas, camellones, andadores, ciclovías y demás rutas peatonales;
+I. Circular sobre banquetas, camellones, andadores, ciclovías y demás rutas peatonales;
 
-Circular en carriles de contraflujo y de uso exclusivo, en términos de la presente Ley y su Reglamento;
+II. Circular en carriles de contraflujo y de uso exclusivo, en términos de la presente Ley y su Reglamento;
 
-Circular en reversa más de diez metros, salvo que no sea posible circular hacia adelante;
+III. Circular en reversa más de diez metros, salvo que no sea posible circular hacia adelante;
 
-Circular en reversa en intersecciones, accesos controlados y curvas;
+IV. Circular en reversa en intersecciones, accesos controlados y curvas;
 
-Circular por el carril izquierdo, impidiendo con ello que los vehículos puedan rebasar;
+V. Circular por el carril izquierdo, impidiendo con ello que los vehículos puedan rebasar;
 
-Rebasar por el carril de tránsito opuesto en los siguientes casos:
+VI. Rebasar por el carril de tránsito opuesto en los siguientes casos:
 
-Que sea posible rebasarlo en el mismo sentido de su circulación;
+a) Que sea posible rebasarlo en el mismo sentido de su circulación;
 
-Que el carril de circulación contrario no ofrezca una clara visibilidad;
+b) Que el carril de circulación contrario no ofrezca una clara visibilidad;
 
-Que la vía no esté libre de tránsito en una distancia suficiente para permitir efectuar la maniobra sin riesgo;
+c) Que la vía no esté libre de tránsito en una distancia suficiente para permitir efectuar la maniobra sin riesgo;
 
-Que se acerque a la cima de una pendiente o a una curva; o
+d) Que se acerque a la cima de una pendiente o a una curva; o
 
-Que se encuentre a treinta metros o menos de distancia de un crucero o de un paso de ferrocarril.
+e) Que se encuentre a treinta metros o menos de distancia de un crucero o de un paso de ferrocarril.
 
-Rebasar por la derecha a otro vehículo que transite en el mismo sentido, a excepción de que el vehículo al cual pretenda rebasar disminuya su velocidad para dar vuelta a la izquierda o entorpezca indebidamente la circulación;
+VII. Rebasar por la derecha a otro vehículo que transite en el mismo sentido, a excepción de que el vehículo al cual pretenda rebasar disminuya su velocidad para dar vuelta a la izquierda o entorpezca indebidamente la circulación;
 
-Dar vuelta en "U" en lugares con señal prohibitiva;
+VIII. Dar vuelta en "U" en lugares con señal prohibitiva;
 
-Transportar personas en la parte exterior de la carrocería o en lugares no especificados para ello, excepto si se trata de vehículos de emergencia o cuando la finalidad del transporte requiera de ello, en número y en condiciones tales que garanticen su integridad física;
+IX. Transportar personas en la parte exterior de la carrocería o en lugares no especificados para ello, excepto si se trata de vehículos de emergencia o cuando la finalidad del transporte requiera de ello, en número y en condiciones tales que garanticen su integridad física;
 
-Circular con el parabrisas roto o estrellado, en caso que distorsione la visibilidad al interior o exterior del vehículo;
+X. Circular con el parabrisas roto o estrellado, en caso que distorsione la visibilidad al interior o exterior del vehículo;
 
-Permitir que los pasajeros dejen abiertas las puertas del vehículo por el lado de la circulación o abrirlas sin cerciorarse de que no existe peligro para otros usuarios de la vía. Los conductores sólo podrán abrir la que les corresponde con la debida precaución, sin entorpecer la circulación y por el tiempo estrictamente necesario para su ascenso o descenso;
+XI. Permitir que los pasajeros dejen abiertas las puertas del vehículo por el lado de la circulación o abrirlas sin cerciorarse de que no existe peligro para otros usuarios de la vía. Los conductores sólo podrán abrir la que les corresponde con la debida precaución, sin entorpecer la circulación y por el tiempo estrictamente necesario para su ascenso o descenso;
 
-Exceder los límites de velocidad legalmente establecidos;
+XII. Exceder los límites de velocidad legalmente establecidos;
 
-Instalar o utilizar antirradares o detectores de radares en los vehículos;
+XIII. Instalar o utilizar antirradares o detectores de radares en los vehículos;
 
-Generar, de manera constante, ruido con el sistema de escape del vehículo que supere los setenta y cinco decibeles en las vialidades;
+XIV. Generar, de manera constante, ruido con el sistema de escape del vehículo que supere los setenta y cinco decibeles en las vialidades;
 
-Avanzar sobre una intersección cuando adelante no haya espacio suficiente para que el vehículo no interfiera la circulación, aunque el semáforo lo permita;
+XV. Avanzar sobre una intersección cuando adelante no haya espacio suficiente para que el vehículo no interfiera la circulación, aunque el semáforo lo permita;
 
-Circular por la vía pública maquinaria pesada u objetos sin ruedas de cualquier género que puedan dañar el piso, suelo o pavimento;
+XVI. Circular por la vía pública maquinaria pesada u objetos sin ruedas de cualquier género que puedan dañar el piso, suelo o pavimento;
 
-Invadir las zonas delimitadas por líneas paralelas o diagonales que separen o canalicen el flujo vehicular en los carriles de circulación;
+XVII. Invadir las zonas delimitadas por líneas paralelas o diagonales que separen o canalicen el flujo vehicular en los carriles de circulación;
 
-Circular con placas y tarjeta de circulación que correspondan a otros vehículos;
+XVIII. Circular con placas y tarjeta de circulación que correspondan a otros vehículos;
 
-Hacer uso del perifoneo y propaganda sin la autorización correspondiente; y
+XIX. Hacer uso del perifoneo y propaganda sin la autorización correspondiente; y
 
-Participar en competencias de velocidad no autorizadas en las vías públicas.
+XX. Participar en competencias de velocidad no autorizadas en las vías públicas.
 
 #### Capítulo VIII · DE LA CIRCULACIÓN DE LOS VEHÍCULOS
 
@@ -1293,35 +1293,35 @@ Las condiciones que hicieron posible obtener la autorización para la prestació
 
 Los prestadores del servicio de estacionamiento tendrán las obligaciones siguientes:
 
-Sujetarse a las tarifas establecidas;
+I. Sujetarse a las tarifas establecidas;
 
-Marcar los espacios que garanticen el adecuado estacionamiento de cada vehículo, conforme a las especificaciones reglamentarias;
+II. Marcar los espacios que garanticen el adecuado estacionamiento de cada vehículo, conforme a las especificaciones reglamentarias;
 
-No rebasar la capacidad de vehículos que contenga la autorización correspondiente, de acuerdo con las especificaciones a que se refiere la fracción anterior;
+III. No rebasar la capacidad de vehículos que contenga la autorización correspondiente, de acuerdo con las especificaciones a que se refiere la fracción anterior;
 
 *NOTA: EL 17 DE SEPTIEMBRE DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SÉPTIMO, APARTADO C.1, ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 32/2015, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN IV DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 18 DE SEPTIEMBRE DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-RESERVAR, COMO MÍNIMO, EL VEINTE POR CIENTO DEL CUPO DEL ESTACIONAMIENTO A VEHÍCULOS PENSIONADOS POR MES;
+IV. RESERVAR, COMO MÍNIMO, EL VEINTE POR CIENTO DEL CUPO DEL ESTACIONAMIENTO A VEHÍCULOS PENSIONADOS POR MES;
 
-Reservar, como mínimo, el diez por ciento de la capacidad total del estacionamiento a vehículos conducidos o que transporten personas con discapacidad o mujeres embarazadas;
+V. Reservar, como mínimo, el diez por ciento de la capacidad total del estacionamiento a vehículos conducidos o que transporten personas con discapacidad o mujeres embarazadas;
 
 *NOTA: EL 17 DE SEPTIEMBRE DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SÉPTIMO, APARTADO C.1, ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 32/2015, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN VI DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 18 DE SEPTIEMBRE DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-CONTAR CON SEGURO DE COBERTURA AMPLIA PARA GARANTIZAR A LOS USUARIOS EL PAGO DE LOS DAÑOS PARCIALES, PÉRDIDA TOTAL O ROBO DEL VEHÍCULO;
+VI. CONTAR CON SEGURO DE COBERTURA AMPLIA PARA GARANTIZAR A LOS USUARIOS EL PAGO DE LOS DAÑOS PARCIALES, PÉRDIDA TOTAL O ROBO DEL VEHÍCULO;
 
 *NOTA: EL 17 DE SEPTIEMBRE DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SÉPTIMO, APARTADO C.1, ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 32/2015, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN VII DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 18 DE SEPTIEMBRE DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-ENTREGAR A LOS USUARIOS EL RECIBO QUE ACREDITE EL INGRESO DE SU VEHÍCULO, EN EL QUE SE SEÑALE, CON RELOJ MARCADOR, LA HORA DE ENTRADA Y SALIDA, EL NÚMERO DE PLACAS DE CIRCULACIÓN Y LOS DATOS DEL SEGURO A QUE SE REFIERE LA FRACCIÓN ANTERIOR;
+VII. ENTREGAR A LOS USUARIOS EL RECIBO QUE ACREDITE EL INGRESO DE SU VEHÍCULO, EN EL QUE SE SEÑALE, CON RELOJ MARCADOR, LA HORA DE ENTRADA Y SALIDA, EL NÚMERO DE PLACAS DE CIRCULACIÓN Y LOS DATOS DEL SEGURO A QUE SE REFIERE LA FRACCIÓN ANTERIOR;
 
-Colocar en lugar visible las tarifas y el horario a que está sujeto el estacionamiento, el nombre del responsable y sus datos de localización, así como el número telefónico de la Dirección para que presenten sus quejas;
+VIII. Colocar en lugar visible las tarifas y el horario a que está sujeto el estacionamiento, el nombre del responsable y sus datos de localización, así como el número telefónico de la Dirección para que presenten sus quejas;
 
-Contar con señales informativas, restrictivas y preventivas externas e internas, correspondientes al estacionamiento;
+IX. Contar con señales informativas, restrictivas y preventivas externas e internas, correspondientes al estacionamiento;
 
-Colocar un aviso suficientemente visible y en lugar estratégico, para informar al público cuando el inmueble se encuentre a su máxima capacidad;
+X. Colocar un aviso suficientemente visible y en lugar estratégico, para informar al público cuando el inmueble se encuentre a su máxima capacidad;
 
-Permitir la entrada y colaborar con el personal autorizado para verificar el cumplimiento de la presente Ley y su Reglamento; y
+XI. Permitir la entrada y colaborar con el personal autorizado para verificar el cumplimiento de la presente Ley y su Reglamento; y
 
-Las demás que establezcan la presente Ley, su Reglamento y otras disposiciones aplicables.
+XII. Las demás que establezcan la presente Ley, su Reglamento y otras disposiciones aplicables.
 
 ###### Artículo 107.
 
@@ -1341,11 +1341,11 @@ Los ayuntamientos y la Dirección, en el ámbito de su competencia, supervisará
 
 Son servicios auxiliares de la seguridad vial los siguientes:
 
-Vehículos de carga especializada para el arrastre y salvamento de vehículos;
+I. Vehículos de carga especializada para el arrastre y salvamento de vehículos;
 
-Depósito de vehículos; y
+II. Depósito de vehículos; y
 
-En general, los que auxilien y complementen la seguridad vial
+III. En general, los que auxilien y complementen la seguridad vial
 
 ###### Artículo 111.
 
@@ -1387,9 +1387,9 @@ Los permisos a que se refiere este artículo no otorgarán más derechos que aqu
 
 El Secretario, previo acuerdo del Ejecutivo del Estado, podrá ordenar la requisa de los bienes destinados a la prestación de los servicios auxiliares de la seguridad vial, de manera fundada y motivada, de conformidad con lo que al efecto establece la Ley de Expropiación, Ocupación Temporal y Limitación de Dominio de Bienes de Propiedad Privada para el Estado, en todo o parte del territorio estatal, a fin de garantizar la prestación de los mismos y satisfacer las necesidades de la población en general, en los casos siguientes:
 
-Cuando se presente un desastre natural, alteración del orden público o se prevea algún peligro inminente para la paz y la seguridad interior del Estado; o
+I. Cuando se presente un desastre natural, alteración del orden público o se prevea algún peligro inminente para la paz y la seguridad interior del Estado; o
 
-Cuando prevalezca un deterioro generalizado de la calidad, seguridad, oportunidad, permanencia o continuidad en la prestación de los servicios auxiliares de la seguridad vial.
+II. Cuando prevalezca un deterioro generalizado de la calidad, seguridad, oportunidad, permanencia o continuidad en la prestación de los servicios auxiliares de la seguridad vial.
 
 ###### Artículo 116.
 
@@ -1441,17 +1441,17 @@ La Secretaría otorgará las autorizaciones para el establecimiento de escuelas 
 
 Las personas físicas o las personas morales constituidas conforme a las leyes del país, que obtengan la autorización a que se refiere el artículo anterior, tendrán las obligaciones siguientes:
 
-Contar con vehículos apropiados para la enseñanza de conducir, que tengan los dispositivos de seguridad descritos en esta Ley y su Reglamento;
+I. Contar con vehículos apropiados para la enseñanza de conducir, que tengan los dispositivos de seguridad descritos en esta Ley y su Reglamento;
 
-Contar con póliza de seguro de cobertura amplia, que garantice la reparación de los daños que se pudieren ocasionar a terceros, de conformidad con lo establecido en esta Ley;
+II. Contar con póliza de seguro de cobertura amplia, que garantice la reparación de los daños que se pudieren ocasionar a terceros, de conformidad con lo establecido en esta Ley;
 
-Supervisar que los responsables de impartir la enseñanza de manejo, además de contar con la licencia de conducir, asistan a los cursos de capacitación que imparta la Dirección y aprueben los exámenes que para tal fin señale el Reglamento de esta Ley;
+III. Supervisar que los responsables de impartir la enseñanza de manejo, además de contar con la licencia de conducir, asistan a los cursos de capacitación que imparta la Dirección y aprueben los exámenes que para tal fin señale el Reglamento de esta Ley;
 
-Sujetarse a las tarifas, horarios, zonas y demás condiciones de carácter técnico que señalen las autoridades de seguridad vial;
+IV. Sujetarse a las tarifas, horarios, zonas y demás condiciones de carácter técnico que señalen las autoridades de seguridad vial;
 
-Otorgar a quien apruebe sus cursos una constancia de acreditación que tendrá validez para obtener la licencia o permiso para conducir en la modalidad que proceda; y
+V. Otorgar a quien apruebe sus cursos una constancia de acreditación que tendrá validez para obtener la licencia o permiso para conducir en la modalidad que proceda; y
 
-Cumplir con las demás obligaciones que establezcan la presente Ley y su Reglamento.
+VI. Cumplir con las demás obligaciones que establezcan la presente Ley y su Reglamento.
 
 ###### Artículo 125.
 
@@ -1527,21 +1527,21 @@ La Dirección pondrá a disposición del fiscal competente a la persona que al c
 
 En caso de que, en un accidente vial a que se refiere el artículo anterior, se causaren lesiones de las previstas en las fracciones I y II del artículo 137 del Código Penal para el Estado y el valor de los daños se estimare inferior a quinientos días de salario, se podrá formular un acuerdo reparatorio que contenga:
 
-Los datos de identificación de las partes, su firma o huella, así como los de los ajustadores o representantes de sus respectivas aseguradoras;
+I. Los datos de identificación de las partes, su firma o huella, así como los de los ajustadores o representantes de sus respectivas aseguradoras;
 
-Descripción de los vehículos que participaron en el accidente;
+II. Descripción de los vehículos que participaron en el accidente;
 
-Descripción de los daños que resultaron;
+III. Descripción de los daños que resultaron;
 
-El certificado médico de lesiones, si las hubiere;
+IV. El certificado médico de lesiones, si las hubiere;
 
-Las posibles causas de los hechos y su descripción;
+V. Las posibles causas de los hechos y su descripción;
 
-Aceptación de la responsabilidad de quien se comprometa a hacer el pago;
+VI. Aceptación de la responsabilidad de quien se comprometa a hacer el pago;
 
-La forma de pago a satisfacción del afectado; y
+VII. La forma de pago a satisfacción del afectado; y
 
-Firma y sello de la autoridad que intervenga.
+VIII. Firma y sello de la autoridad que intervenga.
 
 Formulados el acuerdo reparatorio y la infracción correspondiente, las partes podrán retirarse con sus vehículos y se entregará, a cada una, copia del acuerdo como garantía para el cumplimiento del mismo y su respectiva infracción. El acuerdo que se realice tendrá efectos de título ejecutivo.
 
@@ -1593,27 +1593,27 @@ Por cuanto hace a su operación y al servicio que prestan a los usuarios, a la D
 
 La Dirección verificará y vigilará, que en la prestación del servicio, los concesionarios y permisionarios cumplan con lo siguiente:
 
-Que el servicio se preste en los términos y condiciones señalados en la concesión o permiso concedido de conformidad con esta Ley y su Reglamento, así como la Ley de Transporte y la demás normativa aplicable;
+I. Que el servicio se preste en los términos y condiciones señalados en la concesión o permiso concedido de conformidad con esta Ley y su Reglamento, así como la Ley de Transporte y la demás normativa aplicable;
 
-Que los vehículos se encuentren en óptimas condiciones de seguridad, calidad, equipamiento e higiene para el servicio;
+II. Que los vehículos se encuentren en óptimas condiciones de seguridad, calidad, equipamiento e higiene para el servicio;
 
-Que los vehículos del servicio de transporte público de pasajeros urbano y suburbano, viajen con las luces interiores encendidas;
+III. Que los vehículos del servicio de transporte público de pasajeros urbano y suburbano, viajen con las luces interiores encendidas;
 
-Que cuentan con la póliza prevista en el artículo 46 de esta Ley para garantizar a los usuarios y a terceros los daños que se les pudieren ocasionar con motivo del servicio;
+IV. Que cuentan con la póliza prevista en el artículo 46 de esta Ley para garantizar a los usuarios y a terceros los daños que se les pudieren ocasionar con motivo del servicio;
 
-Que los operadores den un trato correcto a los usuarios, lo que no limita a la policía vial de verificar y exigir dicho cumplimiento cuando se detecte un mal servicio o un trato inadecuado a los usuarios;
+V. Que los operadores den un trato correcto a los usuarios, lo que no limita a la policía vial de verificar y exigir dicho cumplimiento cuando se detecte un mal servicio o un trato inadecuado a los usuarios;
 
-Que muestren a la policía vial los documentos que éstos les requieran durante la prestación del servicio;
+VI. Que muestren a la policía vial los documentos que éstos les requieran durante la prestación del servicio;
 
-Que se cumpla con las disposiciones aplicables en materia de protección al ambiente;
+VII. Que se cumpla con las disposiciones aplicables en materia de protección al ambiente;
 
-Que presten el servicio de manera gratuita, cuando así lo ordene la Secretaría, por causas de fuerza mayor, caso fortuito, desastres naturales, contingencias o causas análogas;
+VIII. Que presten el servicio de manera gratuita, cuando así lo ordene la Secretaría, por causas de fuerza mayor, caso fortuito, desastres naturales, contingencias o causas análogas;
 
-Que todo conductor de una unidad de servicio de transporte público cuente con licencia para conducir tipo “A”; asimismo, constatar que los conductores de las unidades del servicio público de transporte hayan recibido y cursado debidamente la capacitación que en materia vial imparta la Secretaría;
+IX. Que todo conductor de una unidad de servicio de transporte público cuente con licencia para conducir tipo “A”; asimismo, constatar que los conductores de las unidades del servicio público de transporte hayan recibido y cursado debidamente la capacitación que en materia vial imparta la Secretaría;
 
-Que todo conductor u operador de unidades de servicio de transporte público, porte la tarjeta de identificación señalada en el artículo 65, fracción V de la presente Ley; y
+X. Que todo conductor u operador de unidades de servicio de transporte público, porte la tarjeta de identificación señalada en el artículo 65, fracción V de la presente Ley; y
 
-Las demás condiciones que establezcan esta Ley, su Reglamento, la Ley de Transporte y todas las disposiciones aplicables en la materia.
+XI. Las demás condiciones que establezcan esta Ley, su Reglamento, la Ley de Transporte y todas las disposiciones aplicables en la materia.
 
 ### Título SÉPTIMO · DE LA OBSERVANCIA DE LA LEY
 
@@ -1647,13 +1647,13 @@ La persona que viole diversas disposiciones de esta Ley y demás reglamentarias,
 
 Las sanciones que se aplicarán por contravenir las disposiciones a esta Ley, su Reglamento y las demás disposiciones aplicables, serán las siguientes:
 
-Amonestación verbal;
+I. Amonestación verbal;
 
-Multa;
+II. Multa;
 
-Retiro y retención de vehículos; y
+III. Retiro y retención de vehículos; y
 
-Arresto administrativo inconmutable hasta por treinta y seis horas.
+IV. Arresto administrativo inconmutable hasta por treinta y seis horas.
 
 El Reglamento de esta Ley determinará las conductas que ameriten las sanciones previstas en las fracciones anteriores.
 
@@ -1663,13 +1663,13 @@ La Dirección podrá recomendar a la Dirección de Transporte, cuando así lo am
 
 Las Infracciones se clasificarán en las categorías siguientes:
 
-Leves;
+I. Leves;
 
-Graves;
+II. Graves;
 
-Muy Graves; y
+III. Muy Graves; y
 
-Especiales.
+IV. Especiales.
 
 ###### Artículo 153.
 
@@ -1677,25 +1677,25 @@ Especiales.
 
 El acto por medio del cual se impongan multas, deberá estar fundado y motivado y se aplicará en Unidades de Medidas y Actualización (UMA), graduándose conforme a lo siguiente:
 
-Leves, cuando no se pone en riesgo la vida o el patrimonio de personas: de cinco a quince;
+I. Leves, cuando no se pone en riesgo la vida o el patrimonio de personas: de cinco a quince;
 
-Graves, cuando sin poner en riesgo la vida, se afecten la integridad física, el patrimonio de las personas o el interés colectivo: de dieciséis a treinta;
+II. Graves, cuando sin poner en riesgo la vida, se afecten la integridad física, el patrimonio de las personas o el interés colectivo: de dieciséis a treinta;
 
-Muy graves, cuando se actualice cualquiera de los siguientes supuestos:
-
-*REFORMADO, G.O. 2 DE MARZO DE 2020*
-
-Cuando además de poner en peligro la vida o la integridad física, se ocasionen daños a más de una persona, o se afecte la vía pública o la infraestructura urbana, de treinta y uno a cuarenta; y
+III. Muy graves, cuando se actualice cualquiera de los siguientes supuestos:
 
 *REFORMADO, G.O. 2 DE MARZO DE 2020*
 
-Cuando se conduzca en estado de ebriedad, de ochenta a ciento quince; y
+a) Cuando además de poner en peligro la vida o la integridad física, se ocasionen daños a más de una persona, o se afecte la vía pública o la infraestructura urbana, de treinta y uno a cuarenta; y
 
-Especiales, cuando se actualice cualquiera de los siguientes supuestos:
+*REFORMADO, G.O. 2 DE MARZO DE 2020*
 
-Cuando con motivo de la conducción de un vehículo se ocasionaren lesiones, produciendo al ofendido la pérdida de cualquier extremidad, órgano o disfunción, se cause una deformidad incorregible, se ocasione incapacidad permanente para trabajar: de cuarenta y uno a cien; y
+b) Cuando se conduzca en estado de ebriedad, de ochenta a ciento quince; y
 
-Cuando se cause la muerte, de ciento uno a doscientos.
+IV. Especiales, cuando se actualice cualquiera de los siguientes supuestos:
+
+a) Cuando con motivo de la conducción de un vehículo se ocasionaren lesiones, produciendo al ofendido la pérdida de cualquier extremidad, órgano o disfunción, se cause una deformidad incorregible, se ocasione incapacidad permanente para trabajar: de cuarenta y uno a cien; y
+
+b) Cuando se cause la muerte, de ciento uno a doscientos.
 
 Cuando con una misma conducta se infrinjan dos o más disposiciones de esta Ley o de su Reglamento, se anotarán en la boleta de infracción los folios correspondientes.
 
@@ -1709,27 +1709,27 @@ Las multas impuestas a los conductores con motivo de las infracciones a la Ley, 
 
 Las siguientes medidas preventivas podrán ser impuestas con el carácter de sanción, en los términos siguientes:
 
-La detención del vehículo, por consecuencia del incumplimiento de los preceptos de esta Ley y su Reglamento, se realizará cuando pueda derivarse un riesgo grave para la circulación, las personas o sus bienes, en los casos en que:
+I. La detención del vehículo, por consecuencia del incumplimiento de los preceptos de esta Ley y su Reglamento, se realizará cuando pueda derivarse un riesgo grave para la circulación, las personas o sus bienes, en los casos en que:
 
 *REFORMADO, G.O. 8 DE AGOSTO DE 2019*
 
-El conductor se niegue a someterse a las pruebas que se establezcan para la detección de posibles intoxicaciones por alcohol, drogas, psicotrópicos y demás sustancias similares;
+a) El conductor se niegue a someterse a las pruebas que se establezcan para la detección de posibles intoxicaciones por alcohol, drogas, psicotrópicos y demás sustancias similares;
 
 *REFORMADO, G.O. 8 DE AGOSTO DE 2019*
 
-El vehículo no cuente con la póliza de seguro a que se refiere esta Ley; o
+b) El vehículo no cuente con la póliza de seguro a que se refiere esta Ley; o
 
 *ADICIONADO, G.O. 8 DE AGOSTO DE 2019*
 
-El conductor se estacione en un lugar exclusivo para personas con discapacidad o mujeres embarazadas, sin acreditar fehacientemente que el conductor o alguno de sus ocupantes se encuentra en ese supuesto, además será acreedor a la sanción económica que se establece en el Reglamento de esta Ley, sanción que no podrá ser condonada ni reducida; y
+c) El conductor se estacione en un lugar exclusivo para personas con discapacidad o mujeres embarazadas, sin acreditar fehacientemente que el conductor o alguno de sus ocupantes se encuentra en ese supuesto, además será acreedor a la sanción económica que se establece en el Reglamento de esta Ley, sanción que no podrá ser condonada ni reducida; y
 
-El retiro del vehículo de la vía pública, siempre que éste constituya un peligro, cause graves perturbaciones a la circulación de vehículos, peatones o al funcionamiento de algún servicio público o pueda presumirse racionalmente su abandono; en este último caso, deberá mediar queja vecinal, de acuerdo al procedimiento siguiente:
+II. El retiro del vehículo de la vía pública, siempre que éste constituya un peligro, cause graves perturbaciones a la circulación de vehículos, peatones o al funcionamiento de algún servicio público o pueda presumirse racionalmente su abandono; en este último caso, deberá mediar queja vecinal, de acuerdo al procedimiento siguiente:
 
-Conforme a los datos existentes en el padrón vehicular, la autoridad ejecutora notificará a los propietarios el lugar en donde se encuentre depositada la unidad; de ser imposible la localización del propietario, la notificación se realizará por estrados y en ambos casos en la página electrónica de la autoridad que corresponda.
+a) Conforme a los datos existentes en el padrón vehicular, la autoridad ejecutora notificará a los propietarios el lugar en donde se encuentre depositada la unidad; de ser imposible la localización del propietario, la notificación se realizará por estrados y en ambos casos en la página electrónica de la autoridad que corresponda.
 
-Los vehículos retirados permanecerán en el depósito en tanto los propietarios se presenten y acrediten su propiedad; y
+b) Los vehículos retirados permanecerán en el depósito en tanto los propietarios se presenten y acrediten su propiedad; y
 
-En el caso de los vehículos abandonados que hayan sido instrumento, objeto o producto de un delito, se procederá conforme a lo dispuesto en la Ley de Extinción de Dominio para el Estado.
+c) En el caso de los vehículos abandonados que hayan sido instrumento, objeto o producto de un delito, se procederá conforme a lo dispuesto en la Ley de Extinción de Dominio para el Estado.
 
 ###### Artículo 155.
 
@@ -1767,23 +1767,23 @@ Se exceptúan de lo anterior, aquellos conductores que no resulten responsables 
 
 Para la aplicación de las multas, el policía vial que conozca de la infracción correspondiente procederá como sigue:
 
-Se identificará plenamente, indicando su nombre y cargo, y mostrará su placa y credencial que lo acredita como elemento activo de la Secretaría;
+I. Se identificará plenamente, indicando su nombre y cargo, y mostrará su placa y credencial que lo acredita como elemento activo de la Secretaría;
 
-Comunicará al infractor o propietario del vehículo la infracción cometida;
+II. Comunicará al infractor o propietario del vehículo la infracción cometida;
 
-Solicitará la entrega de los siguientes documentos: licencia vigente, tarjeta de circulación y póliza de responsabilidad civil o seguro contra daños a terceros vigente, para su revisión;
+III. Solicitará la entrega de los siguientes documentos: licencia vigente, tarjeta de circulación y póliza de responsabilidad civil o seguro contra daños a terceros vigente, para su revisión;
 
-Formulará la boleta de infracción correspondiente, donde se asentarán la o las infracciones cometidas a la presente Ley o su Reglamento, señalando el o los artículos contravenidos. Asimismo, asentará su cargo, nombre y firma, la fecha de elaboración, la hora, un breve relato de la falta y la categoría de la multa que corresponda; además, recabará la firma al infractor y ante la negativa a firmar, procederá a consignarlo dentro de la misma boleta de infracción;
+IV. Formulará la boleta de infracción correspondiente, donde se asentarán la o las infracciones cometidas a la presente Ley o su Reglamento, señalando el o los artículos contravenidos. Asimismo, asentará su cargo, nombre y firma, la fecha de elaboración, la hora, un breve relato de la falta y la categoría de la multa que corresponda; además, recabará la firma al infractor y ante la negativa a firmar, procederá a consignarlo dentro de la misma boleta de infracción;
 
-En el caso de negativa a firmar la boleta de infracción por parte del conductor, ésta se hará llegar a su domicilio a través de correo certificado o correo electrónico, según la información que se tenga en la base de datos de la Secretaría; en el caso de de (sic) vehículos de otra entidad federativa o país, para garantizar el cumplimiento por parte del infractor, se procederá de conformidad con la fracción VII del presente artículo;
+V. En el caso de negativa a firmar la boleta de infracción por parte del conductor, ésta se hará llegar a su domicilio a través de correo certificado o correo electrónico, según la información que se tenga en la base de datos de la Secretaría; en el caso de de (sic) vehículos de otra entidad federativa o país, para garantizar el cumplimiento por parte del infractor, se procederá de conformidad con la fracción VII del presente artículo;
 
-Si el policía vial cuenta con terminal electrónica que le permita emitir la boleta de infracción correspondiente y realizar el cobro de la multa en el lugar de los hechos, no conservará en garantía ningún documento del conductor, sólo le hará el cobro con tarjeta de débito o crédito, según sea el caso, nunca en efectivo y solicitará se le firme el comprobante bancario respectivo, así como la boleta de infracción;
+VI. Si el policía vial cuenta con terminal electrónica que le permita emitir la boleta de infracción correspondiente y realizar el cobro de la multa en el lugar de los hechos, no conservará en garantía ningún documento del conductor, sólo le hará el cobro con tarjeta de débito o crédito, según sea el caso, nunca en efectivo y solicitará se le firme el comprobante bancario respectivo, así como la boleta de infracción;
 
-Cometida una infracción, formulada la boleta de infracción, firmada por ambas partes de ser el caso y entregada en original al infractor, ante la flagrancia conservará como garantía de pago de la multa uno de los siguientes documentos: la licencia, el permiso para conducir o la tarjeta de circulación. A falta de lo anterior, se procederá en términos de lo previsto en esta Ley o su Reglamento;
+VII. Cometida una infracción, formulada la boleta de infracción, firmada por ambas partes de ser el caso y entregada en original al infractor, ante la flagrancia conservará como garantía de pago de la multa uno de los siguientes documentos: la licencia, el permiso para conducir o la tarjeta de circulación. A falta de lo anterior, se procederá en términos de lo previsto en esta Ley o su Reglamento;
 
-La boleta de infracción contendrá la leyenda impresa relativa a que el infractor o el responsable solidario descrito en esta Ley tendrá derecho de interponer el recurso de revocación, así como el plazo en el cual deberá interponerse y ante qué autoridad; y
+VIII. La boleta de infracción contendrá la leyenda impresa relativa a que el infractor o el responsable solidario descrito en esta Ley tendrá derecho de interponer el recurso de revocación, así como el plazo en el cual deberá interponerse y ante qué autoridad; y
 
-En caso de que el infractor se diere a la fuga, se asentará este hecho en la boleta de infracción, dejando la infracción a su disposición en la Dirección para los efectos a que haya lugar; transcurrido el tiempo previsto en esta Ley, se procederá de acuerdo a lo señalado en la misma y su Reglamento.
+IX. En caso de que el infractor se diere a la fuga, se asentará este hecho en la boleta de infracción, dejando la infracción a su disposición en la Dirección para los efectos a que haya lugar; transcurrido el tiempo previsto en esta Ley, se procederá de acuerdo a lo señalado en la misma y su Reglamento.
 
 ###### Artículo 161.
 
@@ -1795,11 +1795,11 @@ Dentro del término de quince días hábiles, contado a partir de la recepción 
 
 El procedimiento a través del cual se impondrán las sanciones por conductas que violen disposiciones de la presente Ley y su Reglamento, captadas por cualquier dispositivo o medio tecnológico, será el siguiente:
 
-Las actas contendrán el nombre y domicilio del propietario del vehículo, de conformidad con el Registro Vehicular correspondiente; placa, marca y modelo del vehículo; lugar, fecha y hora en que fue cometida la infracción; descripción de la infracción cometida y la especificación de las disposiciones violadas, así como nombre y firma de la autoridad facultada para imponer la sanción.
+I. Las actas contendrán el nombre y domicilio del propietario del vehículo, de conformidad con el Registro Vehicular correspondiente; placa, marca y modelo del vehículo; lugar, fecha y hora en que fue cometida la infracción; descripción de la infracción cometida y la especificación de las disposiciones violadas, así como nombre y firma de la autoridad facultada para imponer la sanción.
 
-La prueba física que arroje el dispositivo tecnológico, en la cual conste la conducta infractora, se contendrá en el acta de infracción, y
+II. La prueba física que arroje el dispositivo tecnológico, en la cual conste la conducta infractora, se contendrá en el acta de infracción, y
 
-Se notificará dicha acta de infracción en el domicilio de la persona que aparezca como propietario del vehículo.
+III. Se notificará dicha acta de infracción en el domicilio de la persona que aparezca como propietario del vehículo.
 
 #### Capítulo II · DE LAS VISITAS DE INSPECCIÓN
 
@@ -1821,17 +1821,17 @@ De toda visita de inspección se levantará acta circunstanciada, en presencia d
 
 En el acta que se levante con motivo de una visita de inspección se hará constar lo siguiente:
 
-Lugar, fecha y hora en que se practicó;
+I. Lugar, fecha y hora en que se practicó;
 
-Objeto de la visita;
+II. Objeto de la visita;
 
-Fecha de la orden respectiva, así como los datos de identificación y la firma del servidor público que la practicó;
+III. Fecha de la orden respectiva, así como los datos de identificación y la firma del servidor público que la practicó;
 
-Nombre y carácter o personalidad jurídica de la persona que atendió la visita de inspección, así como su declaración o negativa a permitirla;
+IV. Nombre y carácter o personalidad jurídica de la persona que atendió la visita de inspección, así como su declaración o negativa a permitirla;
 
-Nombre, domicilio y firma de las personas designadas como testigos; y
+V. Nombre, domicilio y firma de las personas designadas como testigos; y
 
-Descripción de los hechos, datos y omisiones derivados del objeto de la visita.
+VI. Descripción de los hechos, datos y omisiones derivados del objeto de la visita.
 
 Una vez elaborada el acta, el policía vial que la hubiese levantado proporcionará una copia de la misma a la persona que atendió la visita, aun en el caso de que ésta se hubiera negado a firmarla, hecho que no afectará su validez.
 

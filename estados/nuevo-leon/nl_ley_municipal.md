@@ -73,11 +73,11 @@ Son habitantes del Municipio las personas que residan dentro de su territorio.
 
 La vecindad en los municipios se adquiere por la residencia habitual y constante en su territorio durante un año y bajo los siguientes supuestos:
 
-El establecimiento del domicilio de las personas en el Municipio que corresponda;
+I. El establecimiento del domicilio de las personas en el Municipio que corresponda;
 
-La residencia efectiva y comprobable; y
+II. La residencia efectiva y comprobable; y
 
-En caso de extranjeros, deberán acreditar su legal estancia en el País, con residencia en el territorio municipal.
+III. En caso de extranjeros, deberán acreditar su legal estancia en el País, con residencia en el territorio municipal.
 
 ###### Artículo 12.
 
@@ -87,19 +87,19 @@ La vecindad en un Municipio no se perderá cuando el vecino se traslade a otro l
 
 Son derechos de los vecinos del Municipio:
 
-Intervenir en los procedimientos de participación ciudadana, de consulta o decisión, que disponga el Municipio; y
+I. Intervenir en los procedimientos de participación ciudadana, de consulta o decisión, que disponga el Municipio; y
 
-Los demás que señalen la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado, la presente Ley, y las disposiciones internacionales reconocidas por el orden jurídico mexicano, y demás leyes aplicables.
+II. Los demás que señalen la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado, la presente Ley, y las disposiciones internacionales reconocidas por el orden jurídico mexicano, y demás leyes aplicables.
 
 ###### Artículo 14.
 
 Son obligaciones de los habitantes del Municipio:
 
-Contribuir para los gastos públicos del Municipio conforme a las leyes respectivas;
+I. Contribuir para los gastos públicos del Municipio conforme a las leyes respectivas;
 
-Desempeñar los cargos en los organismos que tengan por objeto la colaboración con las Autoridades Municipales; y
+II. Desempeñar los cargos en los organismos que tengan por objeto la colaboración con las Autoridades Municipales; y
 
-Las demás que determinen la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado, las leyes, los reglamentos municipales y demás leyes aplicables.
+III. Las demás que determinen la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado, las leyes, los reglamentos municipales y demás leyes aplicables.
 
 ### Título SEGUNDO · DEL AYUNTAMIENTO Y SU FUNCIONAMIENTO
 
@@ -121,11 +121,11 @@ Los miembros del Ayuntamiento se eligen por sufragio universal, directo, libre y
 
 El Ayuntamiento se integra con los siguientes miembros:
 
-Un Presidente Municipal: Responsable directo de la Administración Pública Municipal y encargado de velar por la correcta ejecución de los Programas de Obras y Servicios y demás programas municipales;
+I. Un Presidente Municipal: Responsable directo de la Administración Pública Municipal y encargado de velar por la correcta ejecución de los Programas de Obras y Servicios y demás programas municipales;
 
-Un cuerpo de Regidores: representantes de la comunidad con la misión de participar en la atención de los asuntos del Municipio y velar para que el ejercicio de la Administración Pública Municipal se desarrolle conforme a las disposiciones legales y reglamentarias aplicables; y
+II. Un cuerpo de Regidores: representantes de la comunidad con la misión de participar en la atención de los asuntos del Municipio y velar para que el ejercicio de la Administración Pública Municipal se desarrolle conforme a las disposiciones legales y reglamentarias aplicables; y
 
-El o los Síndicos: representantes de la comunidad, responsables de vigilar la debida administración del erario público, la legalidad de los actos del Ayuntamiento, la correcta recaudación y aplicación de los fondos públicos y la vigilancia del Patrimonio Municipal.
+III. El o los Síndicos: representantes de la comunidad, responsables de vigilar la debida administración del erario público, la legalidad de los actos del Ayuntamiento, la correcta recaudación y aplicación de los fondos públicos y la vigilancia del Patrimonio Municipal.
 
 ###### Artículo 18.
 
@@ -135,11 +135,11 @@ Por cada miembro propietario del Ayuntamiento, habrá el respectivo suplente. El
 
 Para determinar el total de miembros del Ayuntamiento se estará a lo dispuesto por la Constitución Política del Estado, tomando como base el número de habitantes del último censo de población, de acuerdo a lo siguiente:
 
-En los Municipios cuya población no exceda de doce mil habitantes, habrá un Presidente Municipal, el Síndico Municipal, cuatro Regidores de mayoría relativa y los Regidores de representación proporcional que correspondan;
+I. En los Municipios cuya población no exceda de doce mil habitantes, habrá un Presidente Municipal, el Síndico Municipal, cuatro Regidores de mayoría relativa y los Regidores de representación proporcional que correspondan;
 
-En los Municipios cuya población exceda de doce mil habitantes pero que sea inferior a cincuenta mil, habrá un Presidente Municipal, dos Síndicos, seis Regidores de mayoría relativa y los Regidores de representación proporcional que correspondan; y
+II. En los Municipios cuya población exceda de doce mil habitantes pero que sea inferior a cincuenta mil, habrá un Presidente Municipal, dos Síndicos, seis Regidores de mayoría relativa y los Regidores de representación proporcional que correspondan; y
 
-En los Municipios cuya población sea superior a cincuenta mil habitantes, habrá un Presidente Municipal, dos Síndicos y los siguientes Regidores: en el caso de mayoría relativa, seis Regidores más uno por cada cien mil habitantes o fracción que exceda de dicha cifra; y en el caso de los Regidores por representación proporcional, los que correspondan.
+III. En los Municipios cuya población sea superior a cincuenta mil habitantes, habrá un Presidente Municipal, dos Síndicos y los siguientes Regidores: en el caso de mayoría relativa, seis Regidores más uno por cada cien mil habitantes o fracción que exceda de dicha cifra; y en el caso de los Regidores por representación proporcional, los que correspondan.
 
 ###### Artículo 20.
 
@@ -149,9 +149,9 @@ El Ayuntamiento se encargará de revisar, evaluar y aprobar las remuneraciones p
 
 Los Regidores y Síndicos recibirán por concepto de remuneraciones hasta un 40% y 48% respectivamente, de lo que se estipule para los Presidentes Municipales; además de las que correspondan por Ley, el Ayuntamiento podrá acordar las siguientes prestaciones para sus miembros:
 
-Las percepciones por concepto de aguinaldo y prima vacacional de los miembros del Ayuntamiento; y
+I. Las percepciones por concepto de aguinaldo y prima vacacional de los miembros del Ayuntamiento; y
 
-Los gastos por servicios médicos para los integrantes del Ayuntamiento, así como para el cónyuge e hijos que dependan económicamente de los mismos.
+II. Los gastos por servicios médicos para los integrantes del Ayuntamiento, así como para el cónyuge e hijos que dependan económicamente de los mismos.
 
 ###### Artículo 21.
 
@@ -173,11 +173,11 @@ La omisión del Ayuntamiento saliente de realizar la convocatoria señalada en e
 
 Para la instalación del Ayuntamiento entrante, se observará al menos lo siguiente:
 
-Protesta de Ley del Presidente Municipal entrante;
+I. Protesta de Ley del Presidente Municipal entrante;
 
-Toma de protesta a los demás integrantes del Ayuntamiento, por el Presidente Municipal Entrante; y
+II. Toma de protesta a los demás integrantes del Ayuntamiento, por el Presidente Municipal Entrante; y
 
-Declaración de Instalación formal del Ayuntamiento por el Presidente Municipal entrante.
+III. Declaración de Instalación formal del Ayuntamiento por el Presidente Municipal entrante.
 
 El Presidente Municipal entrante rendirá la protesta de Ley en los siguientes términos: "PROTESTO GUARDAR Y HACER GUARDAR LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, LA CONSTITUCION POLITICA DEL ESTADO LIBRE Y SOBERANO DE NUEVO LEON Y LAS LEYES QUE DE ELLAS EMANEN, Y DESEMPEÑAR LEAL Y PATRIÓTICAMENTE EL CARGO DE PRESIDENTE MUNICIPAL QUE EL PUEBLO ME HA CONFERIDO, SI NO LO HICIERE ASÍ, QUE LA NACION Y EL ESTADO ME LO DEMANDE".
 
@@ -203,9 +203,9 @@ Cuando así lo acuerden, el Ejecutivo del Estado, a través de la dependencia en
 
 Dentro de las veinticuatro horas siguientes, al término de la sesión de instalación, o en su caso, con la mayor inmediatez posible, el Ayuntamiento entrante procederá en sesión ordinaria a:
 
-Nombrar al Secretario del Ayuntamiento, al Tesorero Municipal, y al Contralor Municipal en los Municipios que corresponda; y
+I. Nombrar al Secretario del Ayuntamiento, al Tesorero Municipal, y al Contralor Municipal en los Municipios que corresponda; y
 
-Designar una comisión que se encargue de revisar y analizar el acta de entrega-recepción para dar cuenta de la situación que guarda la Administración Pública Municipal, en los términos que se establecen en la presente Ley.
+II. Designar una comisión que se encargue de revisar y analizar el acta de entrega-recepción para dar cuenta de la situación que guarda la Administración Pública Municipal, en los términos que se establecen en la presente Ley.
 
 #### Capítulo IV · DE LA ENTREGA - RECEPCIÓN
 
@@ -217,31 +217,31 @@ En la sesión solemne de Instalación del Ayuntamiento, el Ayuntamiento saliente
 
 Del proceso de entrega-recepción, se elaborará el documento correspondiente, el cual deberá contener, por lo menos, los siguientes anexos:
 
-Libros de Actas de las sesiones del Ayuntamiento y la mención del lugar en donde se encuentran los libros de actas de Ayuntamientos anteriores;
+I. Libros de Actas de las sesiones del Ayuntamiento y la mención del lugar en donde se encuentran los libros de actas de Ayuntamientos anteriores;
 
-Informe detallado sobre la situación financiera del Gobierno Municipal saliente, el cual deberá contener los estados contables, los libros de contabilidad, registros auxiliares, cuentas de cheques, inversiones, acta de arqueo de caja o fondos revolventes, presupuesto y demás documentación comprobatoria;
+II. Informe detallado sobre la situación financiera del Gobierno Municipal saliente, el cual deberá contener los estados contables, los libros de contabilidad, registros auxiliares, cuentas de cheques, inversiones, acta de arqueo de caja o fondos revolventes, presupuesto y demás documentación comprobatoria;
 
-Informe del estado que guarda la cuenta pública del Municipio, y las observaciones o requerimientos que en su caso la Auditoría Superior del Estado le haya hecho al Municipio;
+III. Informe del estado que guarda la cuenta pública del Municipio, y las observaciones o requerimientos que en su caso la Auditoría Superior del Estado le haya hecho al Municipio;
 
-Informe de la situación que guarda la deuda pública del Municipio, de corto y largo plazo, en términos de lo establecido en la Ley General de Contabilidad Gubernamental, incluyendo la deuda con proveedores así como la documentación relativa a las mismas;
+IV. Informe de la situación que guarda la deuda pública del Municipio, de corto y largo plazo, en términos de lo establecido en la Ley General de Contabilidad Gubernamental, incluyendo la deuda con proveedores así como la documentación relativa a las mismas;
 
-Informe circunstanciado relativo a la obra pública ejecutada por el Municipio durante el período que concluye, así como de las obras que se encuentran en proceso, anexando los expedientes técnicos y unitarios relativos a las mismas;
+V. Informe circunstanciado relativo a la obra pública ejecutada por el Municipio durante el período que concluye, así como de las obras que se encuentran en proceso, anexando los expedientes técnicos y unitarios relativos a las mismas;
 
-Informe de la situación que guarda la aplicación del gasto público de los recursos federales y estatales transferidos o convenidos;
+VI. Informe de la situación que guarda la aplicación del gasto público de los recursos federales y estatales transferidos o convenidos;
 
-Organigrama y plantilla del personal al servicio del Municipio, con especificaciones de sus funciones generales, sus actividades, sus expedientes; la información relacionada al mismo, como catálogo de puestos, prestaciones, antigüedad, personal por nivel, por honorarios y con licencia o permiso, así como la relación del personal jubilado y pensionado;
+VII. Organigrama y plantilla del personal al servicio del Municipio, con especificaciones de sus funciones generales, sus actividades, sus expedientes; la información relacionada al mismo, como catálogo de puestos, prestaciones, antigüedad, personal por nivel, por honorarios y con licencia o permiso, así como la relación del personal jubilado y pensionado;
 
-Informe de los convenios, contratos y acuerdos que el Municipio tenga celebrado con otros Municipios, con el Gobierno del Estado, el Gobierno Federal o con particulares, así como la documentación respectiva;
+VIII. Informe de los convenios, contratos y acuerdos que el Municipio tenga celebrado con otros Municipios, con el Gobierno del Estado, el Gobierno Federal o con particulares, así como la documentación respectiva;
 
-Informe de los programas y proyectos aprobados y ejecutados por el Municipio y de aquellos que se encuentren en proceso de ejecución, con su documentación respectiva;
+IX. Informe de los programas y proyectos aprobados y ejecutados por el Municipio y de aquellos que se encuentren en proceso de ejecución, con su documentación respectiva;
 
-Informe de los recursos materiales, que estará conformado por la relación e inventario de bienes que sean propiedad o estén en uso del Municipio. Dicho informe debe dividirse en dos rubros: bienes muebles y bienes inmuebles;
+X. Informe de los recursos materiales, que estará conformado por la relación e inventario de bienes que sean propiedad o estén en uso del Municipio. Dicho informe debe dividirse en dos rubros: bienes muebles y bienes inmuebles;
 
-Informe y documentación relativa a los asuntos en trámite en las comisiones del Ayuntamiento;
+XI. Informe y documentación relativa a los asuntos en trámite en las comisiones del Ayuntamiento;
 
-Informe de los asuntos jurídicos en los que intervenga el Municipio, tales como amparos, juicios fiscales y contencioso-administrativos, asuntos penales, civiles, laborales, acuerdos, contratos y convenios administrativos vigentes, concejos, comités, fideicomisos, patronatos, asociaciones, hermanamientos vigentes, relación de beneficiarios de los programas federales y estatales, relación de bienes embargados y decomisados por el Municipio, relación de inmuebles desafectados y relación de regularización de colonias; y
+XII. Informe de los asuntos jurídicos en los que intervenga el Municipio, tales como amparos, juicios fiscales y contencioso-administrativos, asuntos penales, civiles, laborales, acuerdos, contratos y convenios administrativos vigentes, concejos, comités, fideicomisos, patronatos, asociaciones, hermanamientos vigentes, relación de beneficiarios de los programas federales y estatales, relación de bienes embargados y decomisados por el Municipio, relación de inmuebles desafectados y relación de regularización de colonias; y
 
-La demás información que se estime conveniente para garantizar la continuidad del Gobierno y la Administración Pública Municipal.
+XIII. La demás información que se estime conveniente para garantizar la continuidad del Gobierno y la Administración Pública Municipal.
 
 ###### Artículo 29.
 
@@ -283,237 +283,237 @@ Si del análisis del proceso de la entrega recepción se estima la comisión de 
 
 El Ayuntamiento tendrá las siguientes facultades y obligaciones:
 
-En materia de Gobierno y Régimen Interior:
+I. En materia de Gobierno y Régimen Interior:
 
 *REFORMADO, P.O. 22 DE ENERO DE 2018*
 
-Rendir a la población, en el mes de septiembre de cada año, en sesión pública y solemne, un informe, por conducto del Presidente Municipal, del estado que guarda el Gobierno y la Administración Pública Municipal. Dicho informe deberá ser resumido, breve, conciso y entendible para la población en general, teniendo como referencia los avances del Plan Municipal de Desarrollo;
+a) Rendir a la población, en el mes de septiembre de cada año, en sesión pública y solemne, un informe, por conducto del Presidente Municipal, del estado que guarda el Gobierno y la Administración Pública Municipal. Dicho informe deberá ser resumido, breve, conciso y entendible para la población en general, teniendo como referencia los avances del Plan Municipal de Desarrollo;
 
-Aprobar reglamentos, circulares y disposiciones administrativas de carácter general dentro de su respectivo ámbito de competencia territorial, con sujeción a lo dispuesto por la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado Libre y Soberano de Nuevo León y la presente Ley;
+b) Aprobar reglamentos, circulares y disposiciones administrativas de carácter general dentro de su respectivo ámbito de competencia territorial, con sujeción a lo dispuesto por la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado Libre y Soberano de Nuevo León y la presente Ley;
 
-Designar de entre sus Regidores y Síndicos a los integrantes de las comisiones del Ayuntamiento;
+c) Designar de entre sus Regidores y Síndicos a los integrantes de las comisiones del Ayuntamiento;
 
-A propuesta del Presidente Municipal, aprobar, nombrar o remover al Secretario de Ayuntamiento, al Tesorero Municipal, y en su caso al Contralor Municipal y al Titular de la Seguridad Pública Municipal;
+d) A propuesta del Presidente Municipal, aprobar, nombrar o remover al Secretario de Ayuntamiento, al Tesorero Municipal, y en su caso al Contralor Municipal y al Titular de la Seguridad Pública Municipal;
 
 *REFORMADO, P.O. 22 DE ENERO DE 2018*
 
-Resolver sobre el otorgamiento de licencias sin goce de sueldo, a integrantes del Ayuntamiento, así como al Secretario del Ayuntamiento, al Tesorero Municipal, y en su caso, al Titular del área de Seguridad Pública y al Contralor Municipal, para que estos puedan separarse temporalmente del ejercicio de sus funciones para atender los asuntos de su interés, por más de quince días naturales consecutivos y hasta por un plazo que no exceda de cien días naturales;
+e) Resolver sobre el otorgamiento de licencias sin goce de sueldo, a integrantes del Ayuntamiento, así como al Secretario del Ayuntamiento, al Tesorero Municipal, y en su caso, al Titular del área de Seguridad Pública y al Contralor Municipal, para que estos puedan separarse temporalmente del ejercicio de sus funciones para atender los asuntos de su interés, por más de quince días naturales consecutivos y hasta por un plazo que no exceda de cien días naturales;
 
-Sujetar los servicios de seguridad pública a las disposiciones que sobre la materia se especifican en la Constitución Política de los Estados Unidos Mexicanos, en la Constitución Política del Estado Libre y Soberano de Nuevo León y en sus leyes reglamentarias;
+f) Sujetar los servicios de seguridad pública a las disposiciones que sobre la materia se especifican en la Constitución Política de los Estados Unidos Mexicanos, en la Constitución Política del Estado Libre y Soberano de Nuevo León y en sus leyes reglamentarias;
 
-Ordenar la comparecencia de cualquier servidor público de la Administración Pública Municipal, para el efecto de que informe sobre asuntos de su competencia;
+g) Ordenar la comparecencia de cualquier servidor público de la Administración Pública Municipal, para el efecto de que informe sobre asuntos de su competencia;
 
 (NOTA: EL 19 DE SEPTIEMBRE DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 168/2017, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DEL INCISO h) DE LA FRACCIÓN I DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 19 DE SEPTIEMBRE DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
 
 [En cuanto a los efectos de esta declaración de invalidez ver la tesis jurisprudencial que lleva por rubro y datos de identificación: “CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES.” (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249), y “CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA.” (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
 
-Aprobar la constitución, transformación o extinción de órganos desconcentrados o descentralizados de la Administración Pública Municipal. EN EL CASO DE LOS ORGANISMOS DESCENTRALIZADOS SERÁ NECESARIA LA APROBACIÓN DEL CONGRESO DEL ESTADO, PARA SU CONSTITUCIÓN;
+h) Aprobar la constitución, transformación o extinción de órganos desconcentrados o descentralizados de la Administración Pública Municipal. EN EL CASO DE LOS ORGANISMOS DESCENTRALIZADOS SERÁ NECESARIA LA APROBACIÓN DEL CONGRESO DEL ESTADO, PARA SU CONSTITUCIÓN;
 
-Aprobar la celebración de los actos jurídicos necesarios para la constitución, transformación o extinción de fideicomisos públicos, para el cumplimiento eficaz de los programas de obras y servicios públicos municipales;
+i) Aprobar la celebración de los actos jurídicos necesarios para la constitución, transformación o extinción de fideicomisos públicos, para el cumplimiento eficaz de los programas de obras y servicios públicos municipales;
 
-Elaborar, aprobar y publicar, en los términos de la presente Ley, dentro de los tres primeros meses, a partir de la fecha de la instalación del Ayuntamiento, el Plan Municipal de Desarrollo correspondiente al período constitucional de Gobierno y derivados de éste, los programas de obras y servicios públicos de su competencia, enfocados principalmente a aspectos relacionados con el desarrollo institucional para un buen gobierno, el desarrollo social incluyente, el desarrollo económico sostenible y el desarrollo ambiental sustentable;
+j) Elaborar, aprobar y publicar, en los términos de la presente Ley, dentro de los tres primeros meses, a partir de la fecha de la instalación del Ayuntamiento, el Plan Municipal de Desarrollo correspondiente al período constitucional de Gobierno y derivados de éste, los programas de obras y servicios públicos de su competencia, enfocados principalmente a aspectos relacionados con el desarrollo institucional para un buen gobierno, el desarrollo social incluyente, el desarrollo económico sostenible y el desarrollo ambiental sustentable;
 
 *ADICIONADO, P.O. 22 DE ENERO DE 2018*
 
 Garantizar mediante las disposiciones reglamentarias y administrativas necesarias, todos aquellos lineamientos encaminados a establecer y preservar, de manera permanente y definitiva, el uso respectivo de su escudo de armas, sus colores y elementos de composición como imagen única para fines de comunicación social e imagen institucional del gobierno y la administración pública municipal, así como para su uso único y exclusivo en la decoración, identificación, distintivo y diseño de imagen en todos los bienes muebles e inmuebles del patrimonio municipal, formatos, papelería y documentación oficial.
 
-Establecer y aplicar los sistemas de vigilancia, evaluación y actualización del Plan Municipal de Desarrollo, así como el cumplimiento de los objetivos conforme a los indicadores de desempeño, para cuyo fin se auxiliará del Contralor Municipal, o quien haga las funciones de este;
+k) Establecer y aplicar los sistemas de vigilancia, evaluación y actualización del Plan Municipal de Desarrollo, así como el cumplimiento de los objetivos conforme a los indicadores de desempeño, para cuyo fin se auxiliará del Contralor Municipal, o quien haga las funciones de este;
 
-Solicitar al Ejecutivo del Estado o al Ejecutivo Federal, en su caso, la expropiación de bienes por causa de utilidad pública;
+l) Solicitar al Ejecutivo del Estado o al Ejecutivo Federal, en su caso, la expropiación de bienes por causa de utilidad pública;
 
-Aprobar el reglamento de la Administración Pública Municipal que establezca la estructura administrativa de la misma;
+m) Aprobar el reglamento de la Administración Pública Municipal que establezca la estructura administrativa de la misma;
 
-Vigilar la formulación y entregar al Ayuntamiento entrante los documentos establecidos en la presente Ley;
+n) Vigilar la formulación y entregar al Ayuntamiento entrante los documentos establecidos en la presente Ley;
 
-Aprobar la celebración de convenios o contratos que comprometan al Municipio o a sus finanzas por un plazo mayor al período del Ayuntamiento;
+ñ) Aprobar la celebración de convenios o contratos que comprometan al Municipio o a sus finanzas por un plazo mayor al período del Ayuntamiento;
 
-Coordinarse con otros Municipios y con el Poder Ejecutivo Estatal, para la prestación de servicios públicos, planeación urbana y del desarrollo;
+o) Coordinarse con otros Municipios y con el Poder Ejecutivo Estatal, para la prestación de servicios públicos, planeación urbana y del desarrollo;
 
-Expedir los reglamentos que regulen los instrumentos y procedimientos de control de la Administración Pública Municipal, para lo cual podrá requerir de las dependencias competentes, la expedición de manuales complementarios para el ejercicio del control administrativo;
+p) Expedir los reglamentos que regulen los instrumentos y procedimientos de control de la Administración Pública Municipal, para lo cual podrá requerir de las dependencias competentes, la expedición de manuales complementarios para el ejercicio del control administrativo;
 
-Podrá aprobar, la creación de un Tribunal de Justicia Administrativa Municipal para dirimir las controversias que se susciten entre la administración pública municipal y los gobernados, cumpliendo con los principios de independencia, igualdad, publicidad, audiencia y legalidad;
-
-*REFORMADO, P.O. 28 DE MARZO DE 2022*
-
-Podrá expedir en su caso, el reglamento que regule la Gaceta Municipal, como medio de difusión Municipal, conforme a las bases establecidas en la presente Ley;
+q) Podrá aprobar, la creación de un Tribunal de Justicia Administrativa Municipal para dirimir las controversias que se susciten entre la administración pública municipal y los gobernados, cumpliendo con los principios de independencia, igualdad, publicidad, audiencia y legalidad;
 
 *REFORMADO, P.O. 28 DE MARZO DE 2022*
 
-Expedir el Reglamento que garantice el acceso a la información o documentación pública, y la protección de datos personales de particulares en posesión de la autoridad municipal; y
+r) Podrá expedir en su caso, el reglamento que regule la Gaceta Municipal, como medio de difusión Municipal, conforme a las bases establecidas en la presente Ley;
+
+*REFORMADO, P.O. 28 DE MARZO DE 2022*
+
+s) Expedir el Reglamento que garantice el acceso a la información o documentación pública, y la protección de datos personales de particulares en posesión de la autoridad municipal; y
 
 *ADICIONADO, P.O. 28 DE MARZO DE 2022*
 
-Podrá aprobar, la creación de un Órgano de Justicia Cívica Municipal para dirimir los conflictos que se susciten entre vecinos, cumpliendo con los principios de independencia, igualdad, oralidad, economía procesal, inmediación, publicidad, audiencia y legalidad.
+t) Podrá aprobar, la creación de un Órgano de Justicia Cívica Municipal para dirimir los conflictos que se susciten entre vecinos, cumpliendo con los principios de independencia, igualdad, oralidad, economía procesal, inmediación, publicidad, audiencia y legalidad.
 
-En materia de servicios públicos:
+II. En materia de servicios públicos:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 7 DE NOVIEMBRE DE 2025*
 
-Establecer los criterios y lineamientos para la prestación, en su circunscripción territorial, en los términos de la Constitución Política de los Estados Unidos Mexicanos, de la Constitución Política del Estado y de la presente Ley, los servicios públicos de agua potable, drenaje y alcantarillado; tratamiento y disposición de sus aguas residuales; alumbrado público; limpia, recolección, traslado, tratamiento disposición (sic) residuos; centrales final mercados de y de y (sic) abastos; panteones; rastro; calles, parques, jardines y su equipamiento; Protección Civil; Seguridad Pública Municipal, en los términos del artículo 21 de la Constitución Política de los Estados Unidos Mexicanos, y Tránsito Municipal; así como los demás que se determinen conforme a los ordenamientos señalados. Para tal efecto, en los casos en que los Municipios no cuenten con los reglamentos correspondientes, se estará a lo dispuesto por la presente Ley y por las demás disposiciones aplicables estando obligado en todo momento a observar los tratados internacionales en materia de derechos humanos; y
+a) Establecer los criterios y lineamientos para la prestación, en su circunscripción territorial, en los términos de la Constitución Política de los Estados Unidos Mexicanos, de la Constitución Política del Estado y de la presente Ley, los servicios públicos de agua potable, drenaje y alcantarillado; tratamiento y disposición de sus aguas residuales; alumbrado público; limpia, recolección, traslado, tratamiento disposición (sic) residuos; centrales final mercados de y de y (sic) abastos; panteones; rastro; calles, parques, jardines y su equipamiento; Protección Civil; Seguridad Pública Municipal, en los términos del artículo 21 de la Constitución Política de los Estados Unidos Mexicanos, y Tránsito Municipal; así como los demás que se determinen conforme a los ordenamientos señalados. Para tal efecto, en los casos en que los Municipios no cuenten con los reglamentos correspondientes, se estará a lo dispuesto por la presente Ley y por las demás disposiciones aplicables estando obligado en todo momento a observar los tratados internacionales en materia de derechos humanos; y
 
 *ADICIONADO, P.O. 7 DE NOVIEMBRE DE 2025*
 
 Tratándose del servicio de alumbrado público los ayuntamientos podrán promover la implementación de sistemas o dispositivos de alta eficiencia energética en las obras públicas de infraestructura y equipamiento urbano, así como la utilización de energías renovables.
 
-Aprobar el otorgamiento de la concesión de los servicios públicos, con excepción de los de Seguridad Pública, Transporte Colectivo y Tránsito Municipal.
+b) Aprobar el otorgamiento de la concesión de los servicios públicos, con excepción de los de Seguridad Pública, Transporte Colectivo y Tránsito Municipal.
 
-En materia de Hacienda Pública Municipal:
+III. En materia de Hacienda Pública Municipal:
 
-Vigilar el ejercicio de los recursos que integran la Hacienda Pública;
+a) Vigilar el ejercicio de los recursos que integran la Hacienda Pública;
 
 *REFORMADO, P.O. 22 DE ENERO DE 2018*
 
-Aprobar el proyecto de presupuesto de ingresos que deberá regir durante el ejercicio fiscal del año siguiente y enviarlo para su revisión y aprobación al Congreso del Estado, a más tardar el 30 de noviembre del año anterior al que se pretenda surta efectos;
+b) Aprobar el proyecto de presupuesto de ingresos que deberá regir durante el ejercicio fiscal del año siguiente y enviarlo para su revisión y aprobación al Congreso del Estado, a más tardar el 30 de noviembre del año anterior al que se pretenda surta efectos;
 
-Presentar con oportunidad, y en su caso aprobar el presupuesto anual de egresos, que deberá establecer las partidas anuales y plurianuales, consideradas en relación con el Plan Municipal de Desarrollo, y la difusión de estos a más tardar, el 31 de diciembre de cada año;
+c) Presentar con oportunidad, y en su caso aprobar el presupuesto anual de egresos, que deberá establecer las partidas anuales y plurianuales, consideradas en relación con el Plan Municipal de Desarrollo, y la difusión de estos a más tardar, el 31 de diciembre de cada año;
 
-Establecer los criterios para la administración de la Hacienda Pública Municipal y vigilar la aplicación del presupuesto de egresos del Municipio;
+d) Establecer los criterios para la administración de la Hacienda Pública Municipal y vigilar la aplicación del presupuesto de egresos del Municipio;
 
-Enviar cada trimestre al Congreso del Estado los Informes de Avance de Gestión Financiera de conformidad con la Ley;
+e) Enviar cada trimestre al Congreso del Estado los Informes de Avance de Gestión Financiera de conformidad con la Ley;
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2021*
 
-Someter anualmente para fiscalización y revisión, al Congreso del Estado, por conducto del Tesorero Municipal, a más tardar el 31 de marzo del año siguiente, la cuenta pública municipal correspondiente al año anterior.
+f) Someter anualmente para fiscalización y revisión, al Congreso del Estado, por conducto del Tesorero Municipal, a más tardar el 31 de marzo del año siguiente, la cuenta pública municipal correspondiente al año anterior.
 
-Determinar la forma y los casos en que se deba caucionar el manejo de los fondos públicos;
+g) Determinar la forma y los casos en que se deba caucionar el manejo de los fondos públicos;
 
-Presentar al Congreso del Estado, en un plazo de noventa días naturales, contados a partir de la fecha de instalación del Ayuntamiento en funciones, la glosa de las cuentas del Ayuntamiento anterior, derivado de los documentos de la entrega-recepción, en los términos de Ley;
+h) Presentar al Congreso del Estado, en un plazo de noventa días naturales, contados a partir de la fecha de instalación del Ayuntamiento en funciones, la glosa de las cuentas del Ayuntamiento anterior, derivado de los documentos de la entrega-recepción, en los términos de Ley;
 
-Conocer los informes contables y financieros rendidos mensualmente por el Tesorero Municipal;
+i) Conocer los informes contables y financieros rendidos mensualmente por el Tesorero Municipal;
 
-Publicar trimestralmente el estado de origen y aplicación de los recursos, además de atender las disposiciones en materia de transparencia conforme a la Ley de la materia;
+j) Publicar trimestralmente el estado de origen y aplicación de los recursos, además de atender las disposiciones en materia de transparencia conforme a la Ley de la materia;
 
-Aprobar la contratación de financiamientos para inversiones públicas productivas;
+k) Aprobar la contratación de financiamientos para inversiones públicas productivas;
 
-Autorizar los Contratos de Asociación Público Privada en términos de la Ley de la materia, y los reglamentos tratándose de construcción de obras de infraestructura y servicios relacionados con las mismas;
+l) Autorizar los Contratos de Asociación Público Privada en términos de la Ley de la materia, y los reglamentos tratándose de construcción de obras de infraestructura y servicios relacionados con las mismas;
 
-Aprobar las partidas del Presupuesto de Egresos que correspondan, para cubrir el pago de las obligaciones derivadas de los contratos de Asociación Público Privada, tratándose de construcción de obras de infraestructura y servicios relacionados con las mismas; y
+m) Aprobar las partidas del Presupuesto de Egresos que correspondan, para cubrir el pago de las obligaciones derivadas de los contratos de Asociación Público Privada, tratándose de construcción de obras de infraestructura y servicios relacionados con las mismas; y
 
-Afectar, previa la aprobación del Congreso del Estado, los ingresos y derechos que de conformidad con la legislación pueda disponer para tal fin, que sean fuente o garantía de pago de contratos de Asociación Público Privada, tratándose de construcción de obras de infraestructura y servicios relacionados con las mismas.
+n) Afectar, previa la aprobación del Congreso del Estado, los ingresos y derechos que de conformidad con la legislación pueda disponer para tal fin, que sean fuente o garantía de pago de contratos de Asociación Público Privada, tratándose de construcción de obras de infraestructura y servicios relacionados con las mismas.
 
-En materia de Patrimonio Municipal:
+IV. En materia de Patrimonio Municipal:
 
-Establecer normas, políticas y lineamientos en materia de adquisiciones, arrendamientos, desincorporación de activos, servicios y obras públicas de la Administración Pública Municipal, de acuerdo con las leyes correspondientes;
+a) Establecer normas, políticas y lineamientos en materia de adquisiciones, arrendamientos, desincorporación de activos, servicios y obras públicas de la Administración Pública Municipal, de acuerdo con las leyes correspondientes;
 
-Programar la formulación y actualización de los inventarios de bienes del Municipio, estableciendo los registros administrativos necesarios para su control;
+b) Programar la formulación y actualización de los inventarios de bienes del Municipio, estableciendo los registros administrativos necesarios para su control;
 
-Otorgar la concesión de bienes del dominio público o privado municipales, cuando la vigencia de los contratos de concesión respectivos se extiendan del período constitucional del Ayuntamiento;
+c) Otorgar la concesión de bienes del dominio público o privado municipales, cuando la vigencia de los contratos de concesión respectivos se extiendan del período constitucional del Ayuntamiento;
 
-Aprobar la desafectación, mediante la declaratoria correspondiente, publicada en la Gaceta Municipal o en defecto de ella, en el Periódico Oficial del Estado, de bienes del dominio público municipal, en la forma y términos que determine la Ley;
+d) Aprobar la desafectación, mediante la declaratoria correspondiente, publicada en la Gaceta Municipal o en defecto de ella, en el Periódico Oficial del Estado, de bienes del dominio público municipal, en la forma y términos que determine la Ley;
 
-Aprobar la incorporación de bienes de dominio público al patrimonio municipal, expidiendo la declaratoria de incorporación correspondiente, la cual deberá publicarse en el Periódico Oficial del Estado y en la Gaceta Municipal;
+e) Aprobar la incorporación de bienes de dominio público al patrimonio municipal, expidiendo la declaratoria de incorporación correspondiente, la cual deberá publicarse en el Periódico Oficial del Estado y en la Gaceta Municipal;
 
-Aprobar la realización de actos de dominio y la creación de gravámenes cuando su término exceda del período constitucional, sobre bienes inmuebles de dominio privado municipal;
+f) Aprobar la realización de actos de dominio y la creación de gravámenes cuando su término exceda del período constitucional, sobre bienes inmuebles de dominio privado municipal;
 
-Aprobar previo el cumplimiento de los requisitos establecidos en la Ley, la enajenación de inmuebles, para satisfacer necesidades del Municipio;
+g) Aprobar previo el cumplimiento de los requisitos establecidos en la Ley, la enajenación de inmuebles, para satisfacer necesidades del Municipio;
 
-Constituir y procurar la preservación de los archivos históricos municipales;
+h) Constituir y procurar la preservación de los archivos históricos municipales;
 
-Elaborar y publicar, en coordinación con las autoridades competentes, el catálogo del patrimonio histórico y cultural del Municipio, vigilando su preservación y determinando cuáles construcciones y edificios no podrán modificarse; y
+i) Elaborar y publicar, en coordinación con las autoridades competentes, el catálogo del patrimonio histórico y cultural del Municipio, vigilando su preservación y determinando cuáles construcciones y edificios no podrán modificarse; y
 
-Proveer la conservación de los edificios públicos municipales y procurar aumentar el patrimonio municipal.
+j) Proveer la conservación de los edificios públicos municipales y procurar aumentar el patrimonio municipal.
 
-En materia de Trabajo y Previsión Social:
+V. En materia de Trabajo y Previsión Social:
 
-Promover y apoyar los programas federales y estatales de capacitación y organización para el trabajo;
+a) Promover y apoyar los programas federales y estatales de capacitación y organización para el trabajo;
 
-Procurar la prestación gratuita de servicios de colocación laboral o profesional, con el fin de promover el mayor número de empleos para los habitantes de su circunscripción territorial;
+b) Procurar la prestación gratuita de servicios de colocación laboral o profesional, con el fin de promover el mayor número de empleos para los habitantes de su circunscripción territorial;
 
-Resolver la manera en que se proporcionarán servicios de seguridad social a los servidores públicos municipales; y
+c) Resolver la manera en que se proporcionarán servicios de seguridad social a los servidores públicos municipales; y
 
-Las demás que establezcan las leyes y reglamentos.
+d) Las demás que establezcan las leyes y reglamentos.
 
-En materia de Desarrollo Económico y Social:
+VI. En materia de Desarrollo Económico y Social:
 
-Promover el desarrollo económico, social, educativo, deportivo y recreativo del Municipio;
+a) Promover el desarrollo económico, social, educativo, deportivo y recreativo del Municipio;
 
-Coadyuvar al desarrollo de las actividades económicas que repercutan en el beneficio de la comunidad de su circunscripción;
+b) Coadyuvar al desarrollo de las actividades económicas que repercutan en el beneficio de la comunidad de su circunscripción;
 
-Promover la instrucción cívica de los habitantes;
+c) Promover la instrucción cívica de los habitantes;
 
-Establecer criterios para apoyar, en la medida de las posibilidades, a las instituciones que prestan servicios de beneficencia, así como a los programas de asistencia social;
-
-*REFORMADO, P.O. 7 DE NOVIEMBRE DE 2025*
-
-Establecer normas de carácter general, para prevenir las emergencias y contingencias, así como dar respuesta a las situaciones de riesgo que pudieran presentarse en el ámbito de su competencia;
+d) Establecer criterios para apoyar, en la medida de las posibilidades, a las instituciones que prestan servicios de beneficencia, así como a los programas de asistencia social;
 
 *REFORMADO, P.O. 7 DE NOVIEMBRE DE 2025*
 
-Promover los medios de transporte que fomenten la movilidad sustentable, procurando reducir la congestión vial y el consumo de combustibles contaminantes, mediante el impulso al uso de vehículos de propulsión humana o alternativa, tales como la bicicleta, el patinete, el ciclomotor eléctrico, los automóviles híbridos y eléctricos, entre otros; y
+e) Establecer normas de carácter general, para prevenir las emergencias y contingencias, así como dar respuesta a las situaciones de riesgo que pudieran presentarse en el ámbito de su competencia;
+
+*REFORMADO, P.O. 7 DE NOVIEMBRE DE 2025*
+
+f) Promover los medios de transporte que fomenten la movilidad sustentable, procurando reducir la congestión vial y el consumo de combustibles contaminantes, mediante el impulso al uso de vehículos de propulsión humana o alternativa, tales como la bicicleta, el patinete, el ciclomotor eléctrico, los automóviles híbridos y eléctricos, entre otros; y
 
 *ADICIONADO, P.O. 7 DE NOVIEMBRE DE 2025*
 
-Promover el interés por la ciencia, la tecnología y las actitudes que estimulen la investigación, la innovación científica y tecnológica en niñas, niños y adolescentes.
+g) Promover el interés por la ciencia, la tecnología y las actitudes que estimulen la investigación, la innovación científica y tecnológica en niñas, niños y adolescentes.
 
-En materia de Participación Ciudadana:
+VII. En materia de Participación Ciudadana:
 
-Emitir las convocatorias y las normas para los mecanismos de participación ciudadana;
+a) Emitir las convocatorias y las normas para los mecanismos de participación ciudadana;
 
-Fomentar la participación social y comunitaria en la toma de decisiones de gobierno, estableciendo medios institucionales de consulta;
-
-*REFORMADO, P.O. 22 DE MAYO DE 2019*
-
-Fomentar la participación de la comunidad en los programas de obras y servicios públicos, así como en los de desarrollo municipal;
+b) Fomentar la participación social y comunitaria en la toma de decisiones de gobierno, estableciendo medios institucionales de consulta;
 
 *REFORMADO, P.O. 22 DE MAYO DE 2019*
 
-Formular programas de organización y participación social; y
+c) Fomentar la participación de la comunidad en los programas de obras y servicios públicos, así como en los de desarrollo municipal;
+
+*REFORMADO, P.O. 22 DE MAYO DE 2019*
+
+d) Formular programas de organización y participación social; y
 
 *ADICIONADO, P.O. 22 DE MAYO DE 2019*
 
-Fomentar la vinculación de la participación ciudadana para la solución de conflictos vecinales o comunitarios por medio de los Centros de Mediación Municipal que al efecto establezca el Ayuntamiento.
+e) Fomentar la vinculación de la participación ciudadana para la solución de conflictos vecinales o comunitarios por medio de los Centros de Mediación Municipal que al efecto establezca el Ayuntamiento.
 
-En materia de Cultura Municipal:
+VIII. En materia de Cultura Municipal:
 
-Promover y difundir la cultura y la identidad de la comunidad en el ámbito municipal;
+a) Promover y difundir la cultura y la identidad de la comunidad en el ámbito municipal;
 
 *REFORMADO, P.O. 7 DE NOVIEMBRE DE 2025*
 
-Organizar la educación artística en el ámbito municipal, fortalecer, rehabilitar, equipar y modernizar las instalaciones y actualizar el acervo cultural, documental, bibliográfico, hemerográfico, auditivo, visual de las bibliotecas públicas y apoyar los museos municipales, exposiciones artísticas y otros eventos de interés cultural.
+b) Organizar la educación artística en el ámbito municipal, fortalecer, rehabilitar, equipar y modernizar las instalaciones y actualizar el acervo cultural, documental, bibliográfico, hemerográfico, auditivo, visual de las bibliotecas públicas y apoyar los museos municipales, exposiciones artísticas y otros eventos de interés cultural.
 
-Fomentar las relaciones de orden cultural a nivel nacional e internacional, pudiendo coordinarse con la autoridad federal competente;
+c) Fomentar las relaciones de orden cultural a nivel nacional e internacional, pudiendo coordinarse con la autoridad federal competente;
 
-Establecer políticas públicas que promuevan la cultura y las artes en el ámbito municipal;
+d) Establecer políticas públicas que promuevan la cultura y las artes en el ámbito municipal;
 
-Proteger y preservar el patrimonio cultural; y
+e) Proteger y preservar el patrimonio cultural; y
 
-Nombrar al Cronista Municipal.
+f) Nombrar al Cronista Municipal.
 
-En materia de Derechos Humanos:
+IX. En materia de Derechos Humanos:
 
-Fomentar el derecho que toda persona tiene a la libertad de pensamiento, conciencia y religión;
+a) Fomentar el derecho que toda persona tiene a la libertad de pensamiento, conciencia y religión;
 
-Garantizar el derecho a la igualdad, a la integridad personal y a la vida;
+b) Garantizar el derecho a la igualdad, a la integridad personal y a la vida;
 
-Garantizar el derecho al honor, a la vida privada y a la dignidad;
-
-*REFORMADO, P.O. 20 DE MAYO DE 2022*
-
-Procurar la integridad física, emocional y de salud de los gobernados;
+c) Garantizar el derecho al honor, a la vida privada y a la dignidad;
 
 *REFORMADO, P.O. 20 DE MAYO DE 2022*
 
-Garantizar los derechos del niño; procurando el derecho a las medidas de protección que su condición de menor requieren por parte de su familia, de la sociedad y del Municipio; y
+d) Procurar la integridad física, emocional y de salud de los gobernados;
+
+*REFORMADO, P.O. 20 DE MAYO DE 2022*
+
+e) Garantizar los derechos del niño; procurando el derecho a las medidas de protección que su condición de menor requieren por parte de su familia, de la sociedad y del Municipio; y
 
 *ADICIONADO, P.O. 20 DE MAYO DE 2022*
 
-Promover espacios físicos dentro de los centros de población dedicados al establecimiento de huertos urbanos a fin de impulsar la transición hacia el desarrollo sustentable.
+f) Promover espacios físicos dentro de los centros de población dedicados al establecimiento de huertos urbanos a fin de impulsar la transición hacia el desarrollo sustentable.
 
-En materia de Transparencia, Fiscalización y Contabilidad Gubernamental:
+X. En materia de Transparencia, Fiscalización y Contabilidad Gubernamental:
 
-Proveer lo necesario para que toda persona pueda tener acceso a la información pública que genera el Municipio mediante procedimientos sencillos y expeditos, conforme a la Ley de la materia;
+a) Proveer lo necesario para que toda persona pueda tener acceso a la información pública que genera el Municipio mediante procedimientos sencillos y expeditos, conforme a la Ley de la materia;
 
-Para los Municipios con poblaciones mayores a 20 mil habitantes, establecer un órgano municipal de Transparencia en el que se incluya a organismos ciudadanos y representantes de la sociedad civil, teniendo por objetivo principal el de facilitarle al ciudadano el acceso al derecho a la información pública municipal, así como garantizar la protección de los datos personales en propiedad de la autoridad municipal;
+b) Para los Municipios con poblaciones mayores a 20 mil habitantes, establecer un órgano municipal de Transparencia en el que se incluya a organismos ciudadanos y representantes de la sociedad civil, teniendo por objetivo principal el de facilitarle al ciudadano el acceso al derecho a la información pública municipal, así como garantizar la protección de los datos personales en propiedad de la autoridad municipal;
 
-Con respecto a la fiscalización de la Cuenta Pública Municipal, coadyuvar con la Auditoría Superior del Estado, para la solventación de las observaciones que le resulten, facilitando toda la documentación que este en su poder y le sea requerida por dicho órgano;
+c) Con respecto a la fiscalización de la Cuenta Pública Municipal, coadyuvar con la Auditoría Superior del Estado, para la solventación de las observaciones que le resulten, facilitando toda la documentación que este en su poder y le sea requerida por dicho órgano;
 
-Revisar y evaluar la correcta aplicación, uso y destino de los recursos públicos observando el cumplimiento de la normativa en la materia;
+d) Revisar y evaluar la correcta aplicación, uso y destino de los recursos públicos observando el cumplimiento de la normativa en la materia;
 
-Estar en Coordinación con el Consejo Estatal de Armonización Contable del Estado, participando, en su caso, dentro del mismo con el fin de mejorar la implantación dentro del Municipio de las mejores prácticas en materia de Contabilidad Gubernamental;
+e) Estar en Coordinación con el Consejo Estatal de Armonización Contable del Estado, participando, en su caso, dentro del mismo con el fin de mejorar la implantación dentro del Municipio de las mejores prácticas en materia de Contabilidad Gubernamental;
 
-En materia de registros contables y emisión de información financiera, establecer las medidas necesarias para que se dé estricto cumplimiento a lo establecido en la Ley General de Contabilidad Gubernamental y en las normas emitidas por el Consejo Nacional de Armonización Contable; y
+f) En materia de registros contables y emisión de información financiera, establecer las medidas necesarias para que se dé estricto cumplimiento a lo establecido en la Ley General de Contabilidad Gubernamental y en las normas emitidas por el Consejo Nacional de Armonización Contable; y
 
-Dar cumplimiento a lo establecido en la Ley General de Contabilidad Gubernamental y demás normativa aplicable en materia de valuación y registro del patrimonio.
+g) Dar cumplimiento a lo establecido en la Ley General de Contabilidad Gubernamental y demás normativa aplicable en materia de valuación y registro del patrimonio.
 
 Además de las facultades y obligaciones establecidas en este artículo, el Ayuntamiento tendrá todas aquellas que les confieran la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado y demás ordenamientos jurídicos aplicables.
 
@@ -521,11 +521,11 @@ Además de las facultades y obligaciones establecidas en este artículo, el Ayun
 
 Para el ejercicio de la personalidad jurídica del Municipio, se atenderá a los siguientes supuestos:
 
-Representación del Ayuntamiento: Será ejercida de manera mancomunada por el Presidente Municipal y el Síndico o Síndico Segundo según corresponda; y podrá delegarse esta representación en favor de cualquier integrante del Ayuntamiento, en cuyo caso, se requiere acuerdo del propio Ayuntamiento;
+I. Representación del Ayuntamiento: Será ejercida de manera mancomunada por el Presidente Municipal y el Síndico o Síndico Segundo según corresponda; y podrá delegarse esta representación en favor de cualquier integrante del Ayuntamiento, en cuyo caso, se requiere acuerdo del propio Ayuntamiento;
 
-Representación de la Administración Pública Municipal: La representación legal en general, la ejercerá el Presidente Municipal, y esta podrá ser delegable a propuesta del Presidente Municipal en el servidor público que corresponda, previo acuerdo del Ayuntamiento; y
+II. Representación de la Administración Pública Municipal: La representación legal en general, la ejercerá el Presidente Municipal, y esta podrá ser delegable a propuesta del Presidente Municipal en el servidor público que corresponda, previo acuerdo del Ayuntamiento; y
 
-Si la personalidad jurídica es delegada, en cualquiera de ambos casos, deberá rendirse cuenta trimestral al Ayuntamiento, sin cesar la responsabilidad del Titular original sobre su competencia.
+III. Si la personalidad jurídica es delegada, en cualquiera de ambos casos, deberá rendirse cuenta trimestral al Ayuntamiento, sin cesar la responsabilidad del Titular original sobre su competencia.
 
 #### Capítulo VI · DE LAS FACULTADES Y OBLIGACIONES DEL PRESIDENTE MUNICIPAL
 
@@ -535,45 +535,45 @@ Las facultades y obligaciones del Presidente Municipal, son las siguientes:
 
 A. Son Indelegables:
 
-Encabezar la Administración Pública Municipal;
+I. Encabezar la Administración Pública Municipal;
 
-Iniciar y realizar propuestas sobre los asuntos que son competencia del Ayuntamiento;
+II. Iniciar y realizar propuestas sobre los asuntos que son competencia del Ayuntamiento;
 
-Presidir las sesiones del Ayuntamiento;
+III. Presidir las sesiones del Ayuntamiento;
 
-Informar durante las sesiones del Ayuntamiento el estado que guarde la Administración Pública Municipal;
+IV. Informar durante las sesiones del Ayuntamiento el estado que guarde la Administración Pública Municipal;
 
-Conducir las relaciones del Municipio con la Federación, los Estados u otros Municipios;
+V. Conducir las relaciones del Municipio con la Federación, los Estados u otros Municipios;
 
 *REFORMADA, P.O. 22 DE ENERO DE 2018*
 
-Rendir el informe anual del Ayuntamiento en el mes de septiembre de cada año;
+VI. Rendir el informe anual del Ayuntamiento en el mes de septiembre de cada año;
 
-Proponer al Ayuntamiento las comisiones en que deben organizarse los Regidores y los Síndicos municipales;
+VII. Proponer al Ayuntamiento las comisiones en que deben organizarse los Regidores y los Síndicos municipales;
 
-Proponer al Ayuntamiento los nombramientos o remociones del Secretario del Ayuntamiento, del Tesorero Municipal, Titular del Área de Seguridad Pública Municipal y del Contralor Municipal o quienes hagan las veces de estos;
+VIII. Proponer al Ayuntamiento los nombramientos o remociones del Secretario del Ayuntamiento, del Tesorero Municipal, Titular del Área de Seguridad Pública Municipal y del Contralor Municipal o quienes hagan las veces de estos;
 
-Informar al Ayuntamiento de los resultados obtenidos en los viajes oficiales que haya realizado en el Estado, País o al extranjero, a más tardar en la siguiente sesión ordinaria de la conclusión de su viaje;
+IX. Informar al Ayuntamiento de los resultados obtenidos en los viajes oficiales que haya realizado en el Estado, País o al extranjero, a más tardar en la siguiente sesión ordinaria de la conclusión de su viaje;
 
-Turnar para su estudio y dictamen, a las respectivas Comisiones, los asuntos que sean atribución del Ayuntamiento;
+X. Turnar para su estudio y dictamen, a las respectivas Comisiones, los asuntos que sean atribución del Ayuntamiento;
 
-Designar los enlaces de información y transparencia;
+XI. Designar los enlaces de información y transparencia;
 
-Ordenar la publicación en el Periódico Oficial del Estado, los Reglamentos y Acuerdos expedidos por los Ayuntamientos, así como los demás documentos que conforme a la Ley deban ser publicados, o cuando se tenga interés en hacerlo; sin menoscabo de que el Ayuntamiento decida publicarlo en la Gaceta Municipal; y
+XII. Ordenar la publicación en el Periódico Oficial del Estado, los Reglamentos y Acuerdos expedidos por los Ayuntamientos, así como los demás documentos que conforme a la Ley deban ser publicados, o cuando se tenga interés en hacerlo; sin menoscabo de que el Ayuntamiento decida publicarlo en la Gaceta Municipal; y
 
-Disponer el nombramiento de los funcionarios del Municipio que le correspondan de conformidad a las disposiciones reglamentarias que emita el Ayuntamiento.
+XIII. Disponer el nombramiento de los funcionarios del Municipio que le correspondan de conformidad a las disposiciones reglamentarias que emita el Ayuntamiento.
 
 B. Son Delegables:
 
-Ejecutar, por si, o a través de la dependencia que corresponda, las resoluciones del Ayuntamiento;
+I. Ejecutar, por si, o a través de la dependencia que corresponda, las resoluciones del Ayuntamiento;
 
-Proponer y ejecutar planes, programas, normas y criterios para el ejercicio de la función administrativa municipal y la prestación de los servicios públicos;
+II. Proponer y ejecutar planes, programas, normas y criterios para el ejercicio de la función administrativa municipal y la prestación de los servicios públicos;
 
-Celebrar todos los actos, convenios y contratos necesarios para el despacho de los asuntos administrativos y la atención de los servicios públicos municipales;
+III. Celebrar todos los actos, convenios y contratos necesarios para el despacho de los asuntos administrativos y la atención de los servicios públicos municipales;
 
-Convocar por sí o por conducto del Secretario de Ayuntamiento, a las sesiones del Ayuntamiento; y
+IV. Convocar por sí o por conducto del Secretario de Ayuntamiento, a las sesiones del Ayuntamiento; y
 
-Las demás que le confieren esta Ley y demás Leyes aplicables.
+V. Las demás que le confieren esta Ley y demás Leyes aplicables.
 
 #### Capítulo VII · DE LAS FACULTADES Y OBLIGACIONES DE LOS REGIDORES
 
@@ -581,27 +581,27 @@ Las demás que le confieren esta Ley y demás Leyes aplicables.
 
 Son facultades y obligaciones de los Regidores del Ayuntamiento:
 
-Cumplir las disposiciones generales del orden Municipal, Estatal y Federal;
+I. Cumplir las disposiciones generales del orden Municipal, Estatal y Federal;
 
-Asistir cuando así lo hayan acordado, antes de tomar posesión del cargo, a los cursos de profesionalización, capacitación y formación que instrumente la Dependencia Estatal que corresponda o el Municipio;
+II. Asistir cuando así lo hayan acordado, antes de tomar posesión del cargo, a los cursos de profesionalización, capacitación y formación que instrumente la Dependencia Estatal que corresponda o el Municipio;
 
-Iniciar o realizar propuestas sobre los asuntos que son competencia del Ayuntamiento;
+III. Iniciar o realizar propuestas sobre los asuntos que son competencia del Ayuntamiento;
 
-Participar en las sesiones del Ayuntamiento, teniendo voz en las deliberaciones y voto en las resoluciones; además de vigilar el cumplimiento de sus acuerdos;
+IV. Participar en las sesiones del Ayuntamiento, teniendo voz en las deliberaciones y voto en las resoluciones; además de vigilar el cumplimiento de sus acuerdos;
 
-Desempeñar las comisiones que le encomiende el Ayuntamiento e informar sobre las gestiones realizadas con la periodicidad que se le señale;
+V. Desempeñar las comisiones que le encomiende el Ayuntamiento e informar sobre las gestiones realizadas con la periodicidad que se le señale;
 
-Vigilar que el Ayuntamiento cumpla con las disposiciones que establecen las leyes, con los planes y programas establecidos, así como del Plan Municipal de Desarrollo;
+VI. Vigilar que el Ayuntamiento cumpla con las disposiciones que establecen las leyes, con los planes y programas establecidos, así como del Plan Municipal de Desarrollo;
 
-Proponer la formulación, expedición, modificación o reforma de los reglamentos municipales y de disposiciones administrativas, circulares y acuerdos del Ayuntamiento y vigilar su debido cumplimiento;
+VII. Proponer la formulación, expedición, modificación o reforma de los reglamentos municipales y de disposiciones administrativas, circulares y acuerdos del Ayuntamiento y vigilar su debido cumplimiento;
 
-Sujetarse a los acuerdos que tome el Ayuntamiento de conformidad con las disposiciones legales, y vigilar su debido cumplimiento;
+VIII. Sujetarse a los acuerdos que tome el Ayuntamiento de conformidad con las disposiciones legales, y vigilar su debido cumplimiento;
 
-Participar en las ceremonias cívicas que se lleven a cabo en el Ayuntamiento, y las que sean convocadas y se lleven a cabo en el Municipio;
+IX. Participar en las ceremonias cívicas que se lleven a cabo en el Ayuntamiento, y las que sean convocadas y se lleven a cabo en el Municipio;
 
-Estar informados del estado financiero y patrimonial del Municipio y de la situación en general del Ayuntamiento y de la Administración Pública Municipal, teniendo acceso a la información a detalle del origen y aplicación de los recursos públicos municipales, pudiendo acceder a manera de consulta al sistema de contabilidad, incluyendo el libro auxiliar de mayor, del cual se puedan obtener reportes de las diversas operaciones que lleve a cabo la administración municipal; así como a los registros de bienes muebles e inmuebles del Municipio;
+X. Estar informados del estado financiero y patrimonial del Municipio y de la situación en general del Ayuntamiento y de la Administración Pública Municipal, teniendo acceso a la información a detalle del origen y aplicación de los recursos públicos municipales, pudiendo acceder a manera de consulta al sistema de contabilidad, incluyendo el libro auxiliar de mayor, del cual se puedan obtener reportes de las diversas operaciones que lleve a cabo la administración municipal; así como a los registros de bienes muebles e inmuebles del Municipio;
 
-Las demás que le confiere esta Ley, los reglamentos municipales y los acuerdos del Ayuntamiento.
+XI. Las demás que le confiere esta Ley, los reglamentos municipales y los acuerdos del Ayuntamiento.
 
 #### Capítulo VIII · DE LAS FACULTADES Y OBLIGACIONES DE LOS SÍNDICOS
 
@@ -609,49 +609,49 @@ Las demás que le confiere esta Ley, los reglamentos municipales y los acuerdos 
 
 En el Municipio donde haya más de un Síndico, las facultades y obligaciones se distribuirán de la siguiente manera; de lo contrario, todas se ejercerán por el Síndico Municipal:
 
-Corresponde al Síndico Primero:
+I. Corresponde al Síndico Primero:
 
-Coordinar y presidir la Comisión de Hacienda Municipal del Ayuntamiento y vigilar la correcta recaudación y aplicación de los fondos públicos, teniendo para ello acceso a la información a detalle del origen y aplicación de los recursos públicos municipales, pudiendo acceder a manera de consulta al sistema de contabilidad, incluyendo el libro auxiliar de mayor, del cual se puedan obtener reportes de las diversas operaciones que lleve a cabo la Administración Municipal, así como a los registros de bienes muebles e inmuebles del Municipio;
+a) Coordinar y presidir la Comisión de Hacienda Municipal del Ayuntamiento y vigilar la correcta recaudación y aplicación de los fondos públicos, teniendo para ello acceso a la información a detalle del origen y aplicación de los recursos públicos municipales, pudiendo acceder a manera de consulta al sistema de contabilidad, incluyendo el libro auxiliar de mayor, del cual se puedan obtener reportes de las diversas operaciones que lleve a cabo la Administración Municipal, así como a los registros de bienes muebles e inmuebles del Municipio;
 
-Asistir a los remates, subastas y licitaciones públicas en los que tenga interés el Municipio, para que se adjudiquen al mejor postor o licitante y se cumplan las disposiciones previstas por las normas respectivas;
+b) Asistir a los remates, subastas y licitaciones públicas en los que tenga interés el Municipio, para que se adjudiquen al mejor postor o licitante y se cumplan las disposiciones previstas por las normas respectivas;
 
-Obtener la información correspondiente al patrimonio Municipal y al ejercicio presupuestario, con facultades para revisar y analizar los estados de origen y aplicación de fondos, la cuenta pública municipal y los estados financieros, suscribiéndolos y en su caso, haciendo las observaciones que haya lugar;
+c) Obtener la información correspondiente al patrimonio Municipal y al ejercicio presupuestario, con facultades para revisar y analizar los estados de origen y aplicación de fondos, la cuenta pública municipal y los estados financieros, suscribiéndolos y en su caso, haciendo las observaciones que haya lugar;
 
-Revisar y presentar al Ayuntamiento, el informe mensual elaborado por el Tesorero Municipal;
+d) Revisar y presentar al Ayuntamiento, el informe mensual elaborado por el Tesorero Municipal;
 
-Coordinarse con la Comisión de Seguimiento del Plan Municipal de Desarrollo y con el Contralor Municipal en su caso, para evaluar las políticas y los actos de gobierno, así como su armonización con el Plan Municipal de Desarrollo;
+e) Coordinarse con la Comisión de Seguimiento del Plan Municipal de Desarrollo y con el Contralor Municipal en su caso, para evaluar las políticas y los actos de gobierno, así como su armonización con el Plan Municipal de Desarrollo;
 
-Vigilar que la cuenta pública municipal se remita al Congreso del Estado, en la forma y términos previstos legalmente;
+f) Vigilar que la cuenta pública municipal se remita al Congreso del Estado, en la forma y términos previstos legalmente;
 
-Intervenir en la formulación y actualización de los inventarios de bienes del Municipio, proponiendo que se establezcan los registros administrativos necesarios para su control; y
+g) Intervenir en la formulación y actualización de los inventarios de bienes del Municipio, proponiendo que se establezcan los registros administrativos necesarios para su control; y
 
-Vigilar que los registros contables y la emisión de información financiera, así como el registro y valuación del Patrimonio, sea de acuerdo a lo dispuesto en la Ley General de Contabilidad Gubernamental y demás normativa aplicable.
+h) Vigilar que los registros contables y la emisión de información financiera, así como el registro y valuación del Patrimonio, sea de acuerdo a lo dispuesto en la Ley General de Contabilidad Gubernamental y demás normativa aplicable.
 
-Corresponde al Síndico Segundo:
+II. Corresponde al Síndico Segundo:
 
-Vigilar que todos los servidores públicos municipales de elección popular y los de la Administración Pública Municipal, de nivel directivo o superior presenten oportunamente las declaraciones de su situación patrimonial en términos de la Ley;
+a) Vigilar que todos los servidores públicos municipales de elección popular y los de la Administración Pública Municipal, de nivel directivo o superior presenten oportunamente las declaraciones de su situación patrimonial en términos de la Ley;
 
-Asumir las funciones de Ministerio Público, en los términos de la Ley Orgánica de la Procuraduría General de Justicia; y
+b) Asumir las funciones de Ministerio Público, en los términos de la Ley Orgánica de la Procuraduría General de Justicia; y
 
-Estar informado del estado financiero y patrimonial del Municipio y de la situación en general del Ayuntamiento, teniendo acceso a la información a detalle del origen y aplicación de los recursos públicos municipales, pudiendo acceder a manera de consulta al sistema de contabilidad, incluyendo el libro auxiliar de mayor, del cual se puedan obtener reportes de las diversas operaciones que lleva a cabo la administración municipal, así como a los registros de bienes muebles e inmuebles del Municipio.
+c) Estar informado del estado financiero y patrimonial del Municipio y de la situación en general del Ayuntamiento, teniendo acceso a la información a detalle del origen y aplicación de los recursos públicos municipales, pudiendo acceder a manera de consulta al sistema de contabilidad, incluyendo el libro auxiliar de mayor, del cual se puedan obtener reportes de las diversas operaciones que lleva a cabo la administración municipal, así como a los registros de bienes muebles e inmuebles del Municipio.
 
-Son atribuciones y obligaciones comunes:
+III. Son atribuciones y obligaciones comunes:
 
-Asistir cuando así lo hayan acordado, antes de tomar posesión del cargo, a los cursos de profesionalización, capacitación y formación que instrumente la Dependencia Estatal que corresponda o el Municipio;
+a) Asistir cuando así lo hayan acordado, antes de tomar posesión del cargo, a los cursos de profesionalización, capacitación y formación que instrumente la Dependencia Estatal que corresponda o el Municipio;
 
-Iniciar o realizar propuestas sobre los asuntos que son competencia del Ayuntamiento;
+b) Iniciar o realizar propuestas sobre los asuntos que son competencia del Ayuntamiento;
 
-Proponer la formulación, expedición, modificación o reforma, de los reglamentos municipales, disposiciones administrativas, circulares y acuerdos del Ayuntamiento, y vigilar su debido cumplimiento;
+c) Proponer la formulación, expedición, modificación o reforma, de los reglamentos municipales, disposiciones administrativas, circulares y acuerdos del Ayuntamiento, y vigilar su debido cumplimiento;
 
-Participar en las sesiones del Ayuntamiento, teniendo voz en las deliberaciones y voto en las resoluciones;
+d) Participar en las sesiones del Ayuntamiento, teniendo voz en las deliberaciones y voto en las resoluciones;
 
-Examinar la documentación relativa al patrimonio municipal, al ejercicio presupuestario y en general, a la Administración Pública Municipal, para proponer planes, programas, normas y criterios para el ejercicio de la función administrativa municipal y la prestación de los servicios públicos municipales y vigilar y evaluar el ejercicio de la función referida y la prestación de los servicios mencionados;
+e) Examinar la documentación relativa al patrimonio municipal, al ejercicio presupuestario y en general, a la Administración Pública Municipal, para proponer planes, programas, normas y criterios para el ejercicio de la función administrativa municipal y la prestación de los servicios públicos municipales y vigilar y evaluar el ejercicio de la función referida y la prestación de los servicios mencionados;
 
-Dar cuenta al Ayuntamiento de los resultados obtenidos en los viajes oficiales que hayan realizado dentro del Estado, del país o al extranjero, a más tardar en la siguiente sesión ordinaria de la conclusión de su viaje;
+f) Dar cuenta al Ayuntamiento de los resultados obtenidos en los viajes oficiales que hayan realizado dentro del Estado, del país o al extranjero, a más tardar en la siguiente sesión ordinaria de la conclusión de su viaje;
 
-Participar en las ceremonias cívicas que se lleven a cabo en el Ayuntamiento; y
+g) Participar en las ceremonias cívicas que se lleven a cabo en el Ayuntamiento; y
 
-Las demás que les confiere esta Ley, los reglamentos municipales y los acuerdos del Ayuntamiento.
+h) Las demás que les confiere esta Ley, los reglamentos municipales y los acuerdos del Ayuntamiento.
 
 #### Capítulo IX · DE LAS COMISIONES Y SESIONES DEL AYUNTAMIENTO
 
@@ -671,33 +671,33 @@ El Ayuntamiento podrá determinar las comisiones de acuerdo con sus necesidades.
 
 El Ayuntamiento establecerá, cuando menos, las siguientes comisiones:
 
-De Gobierno y Reglamentación;
+I. De Gobierno y Reglamentación;
 
-De Hacienda Municipal;
+II. De Hacienda Municipal;
 
-De Seguridad Pública Municipal;
+III. De Seguridad Pública Municipal;
 
-De Seguimiento del Plan Municipal de Desarrollo;
+IV. De Seguimiento del Plan Municipal de Desarrollo;
 
-De Salud Pública y Asistencia Social;
+V. De Salud Pública y Asistencia Social;
 
-De Desarrollo Urbano y Obras Públicas;
+VI. De Desarrollo Urbano y Obras Públicas;
 
 *REFORMADA, P.O. 4 DE OCTUBRE DE 2019*
 
-De Servicios Públicos Municipales;
+VII. De Servicios Públicos Municipales;
 
 *REFORMADA, P.O. 20 DE NOVIEMBRE DE 2020*
 
-De Derechos Humanos;
+VIII. De Derechos Humanos;
 
 *REFORMADA, P.O. 20 DE NOVIEMBRE DE 2020*
 
-Anticorrupción; y
+IX. Anticorrupción; y
 
 *ADICIONADA, P.O. 20 DE NOVIEMBRE DE 2020*
 
-De Igualdad de Género.
+X. De Igualdad de Género.
 
 La integración de las comisiones podrá ser renovada cada año, o bien, dentro del plazo que, al efecto, señalen los ordenamientos municipales correspondientes.
 
@@ -717,21 +717,21 @@ Las Comisiones serán coordinadas por un miembro del Ayuntamiento. En los casos 
 
 Para resolver los asuntos que le corresponden, el Ayuntamiento deberá decidir de manera colegiada y celebrará sesiones, que podrán ser:
 
-Ordinarias: Las que obligatoriamente deben llevarse a cabo, cuando menos, dos veces al mes, para atender los asuntos de Gobierno y de la Administración Pública Municipal;
+I. Ordinarias: Las que obligatoriamente deben llevarse a cabo, cuando menos, dos veces al mes, para atender los asuntos de Gobierno y de la Administración Pública Municipal;
 
-Extraordinarias: Las que se realizarán cuantas veces sean necesarias, para resolver situaciones de urgencia. En cada sesión extraordinaria sólo se tratarán los asuntos para los cuales fue convocada; y
+II. Extraordinarias: Las que se realizarán cuantas veces sean necesarias, para resolver situaciones de urgencia. En cada sesión extraordinaria sólo se tratarán los asuntos para los cuales fue convocada; y
 
-Solemnes: Las que se revisten de un ceremonial especial, que serán cuando menos, las siguientes:
+III. Solemnes: Las que se revisten de un ceremonial especial, que serán cuando menos, las siguientes:
 
-La toma de protesta del Ayuntamiento entrante;
+a) La toma de protesta del Ayuntamiento entrante;
 
-El informe anual del estado que guarda la administración y los programas de obras y servicios conforme al Plan Municipal de Desarrollo;
+b) El informe anual del estado que guarda la administración y los programas de obras y servicios conforme al Plan Municipal de Desarrollo;
 
-La de conmemoración de aniversarios históricos;
+c) La de conmemoración de aniversarios históricos;
 
-La de otorgar reconocimientos; y
+d) La de otorgar reconocimientos; y
 
-Aquellas en las que concurran representantes de los Poderes de la Federación, del Estado o personalidades distinguidas.
+e) Aquellas en las que concurran representantes de los Poderes de la Federación, del Estado o personalidades distinguidas.
 
 ###### Artículo 45.
 
@@ -741,11 +741,11 @@ Las sesiones ordinarias y extraordinarias deben celebrarse en el recinto oficial
 
 Las Sesiones de Ayuntamiento serán públicas salvo en los siguientes casos:
 
-Cuando se traten cuestiones de responsabilidad de los miembros del Ayuntamiento o de los servidores públicos municipales;
+I. Cuando se traten cuestiones de responsabilidad de los miembros del Ayuntamiento o de los servidores públicos municipales;
 
-Cuando los asistentes no guarden el orden debido, por lo cual la sesión continuará únicamente con los miembros del Ayuntamiento; y
+II. Cuando los asistentes no guarden el orden debido, por lo cual la sesión continuará únicamente con los miembros del Ayuntamiento; y
 
-Las que el Ayuntamiento considere justificadamente que deban ser privadas, entre otras, en materia de seguridad, las cuales serán calificadas por el propio Ayuntamiento.
+III. Las que el Ayuntamiento considere justificadamente que deban ser privadas, entre otras, en materia de seguridad, las cuales serán calificadas por el propio Ayuntamiento.
 
 *ADICIONADO, P.O. 7 DE NOVIEMBRE DE 2025*
 
@@ -805,43 +805,43 @@ El Presidente Municipal tendrá voto individual en las resoluciones del Ayuntami
 
 Para su aprobación, se requiere de la votación de las dos terceras partes de los integrantes del Ayuntamiento, en los siguientes asuntos:
 
-Para cambiar el lugar de la cabecera municipal del Ayuntamiento;
+I. Para cambiar el lugar de la cabecera municipal del Ayuntamiento;
 
-Aprobar la constitución, transformación o extinción, de órganos desconcentrados o descentralizados de la Administración Pública Municipal;
+II. Aprobar la constitución, transformación o extinción, de órganos desconcentrados o descentralizados de la Administración Pública Municipal;
 
-Aprobar la celebración de los actos jurídicos necesarios para la constitución, transformación o extinción de fideicomisos públicos;
+III. Aprobar la celebración de los actos jurídicos necesarios para la constitución, transformación o extinción de fideicomisos públicos;
 
-Aprobar la celebración de convenios o contratos que comprometan al Municipio o a sus finanzas por un plazo mayor al de la Administración;
+IV. Aprobar la celebración de convenios o contratos que comprometan al Municipio o a sus finanzas por un plazo mayor al de la Administración;
 
-Otorgar la concesión de los servicios públicos;
+V. Otorgar la concesión de los servicios públicos;
 
-Aprobar la contratación de financiamientos para inversiones públicas productivas;
+VI. Aprobar la contratación de financiamientos para inversiones públicas productivas;
 
-Autorizar los Contratos de Asociación Público Privada en términos de la Ley de la materia y los reglamentos tratándose de construcción de obras de infraestructura y servicios relacionados con las mismas;
+VII. Autorizar los Contratos de Asociación Público Privada en términos de la Ley de la materia y los reglamentos tratándose de construcción de obras de infraestructura y servicios relacionados con las mismas;
 
-Aprobar la desafectación o desincorporación de bienes del dominio público municipal, en la forma y términos que determine la Ley;
+VIII. Aprobar la desafectación o desincorporación de bienes del dominio público municipal, en la forma y términos que determine la Ley;
 
-Aprobar creación de gravámenes sobre bienes inmuebles de dominio privado municipal cuando su término exceda del período constitucional, así como aprobar la enajenación de los mismos;
+IX. Aprobar creación de gravámenes sobre bienes inmuebles de dominio privado municipal cuando su término exceda del período constitucional, así como aprobar la enajenación de los mismos;
 
-Aprobar la enajenación de inmuebles, para satisfacer necesidades del Municipio;
+X. Aprobar la enajenación de inmuebles, para satisfacer necesidades del Municipio;
 
-Aprobar la creación de un Tribunal de Justicia Administrativa Municipal;
+XI. Aprobar la creación de un Tribunal de Justicia Administrativa Municipal;
 
-Otorgar la concesión de bienes del dominio público o privado municipales, cuando la vigencia de los contratos de concesión respectivos se extiendan del período constitucional del Ayuntamiento;
+XII. Otorgar la concesión de bienes del dominio público o privado municipales, cuando la vigencia de los contratos de concesión respectivos se extiendan del período constitucional del Ayuntamiento;
 
-Para la celebración de convenios de prestación de servicios entre el Municipio y el Estado;
-
-*REFORMADA, P.O. 28 DE MARZO DE 2022*
-
-Para la celebración de los convenios a que se refiere el artículo 115 fracciones III y IV de la Constitución Política de los Estados Unidos Mexicanos;
+XIII. Para la celebración de convenios de prestación de servicios entre el Municipio y el Estado;
 
 *REFORMADA, P.O. 28 DE MARZO DE 2022*
 
-La solicitud al Congreso del Estado, y la contratación de créditos que constituyen la deuda pública; y
+XIV. Para la celebración de los convenios a que se refiere el artículo 115 fracciones III y IV de la Constitución Política de los Estados Unidos Mexicanos;
+
+*REFORMADA, P.O. 28 DE MARZO DE 2022*
+
+XV. La solicitud al Congreso del Estado, y la contratación de créditos que constituyen la deuda pública; y
 
 *ADICIONADA, P.O. 28 DE MARZO DE 2022*
 
-Aprobar la creación de un Órgano de Justicia Cívica Municipal.
+XVI. Aprobar la creación de un Órgano de Justicia Cívica Municipal.
 
 ###### Artículo 57.
 
@@ -861,13 +861,13 @@ De la licencia o renuncia de los miembros del Ayuntamiento, conocerá este, la c
 
 Se considera causa justificada, entre otras:
 
-Sea llamado para ejercer un empleo, cargo o comisión de la administración pública municipal, estatal o federal o en organismos autónomos, desconcentrados o descentralizados de cualquiera de los tres órdenes de gobierno;
+I. Sea llamado para ejercer un empleo, cargo o comisión de la administración pública municipal, estatal o federal o en organismos autónomos, desconcentrados o descentralizados de cualquiera de los tres órdenes de gobierno;
 
-Para enfrentar un proceso penal;
+II. Para enfrentar un proceso penal;
 
-Por imposibilidad física o mental; o
+III. Por imposibilidad física o mental; o
 
-Aquellas que sean consideradas por el Ayuntamiento como incompatibles al cargo.
+IV. Aquellas que sean consideradas por el Ayuntamiento como incompatibles al cargo.
 
 Una vez aprobada la licencia o renuncia del integrante el (sic) Ayuntamiento deberá llamarse de inmediato a su suplente para que rinda la protesta de Ley y se incorpore a los trabajos y comisiones de las que formaba parte el propietario.
 
@@ -883,11 +883,11 @@ El Presidente Municipal podrá ausentarse del Municipio, sujetándose a las sigu
 
 (REPUBLICADA, P.O. 22 DE ENERO DE 2018)
 
-Si la ausencia no excede de quince días naturales, los asuntos de mero trámite y aquellos que no admiten demora serán atendidos por el Secretario del Ayuntamiento, cumpliendo con las instrucciones del Presidente Municipal, pero no tendrá derecho de voto en las sesiones del Ayuntamiento; y
+I. Si la ausencia no excede de quince días naturales, los asuntos de mero trámite y aquellos que no admiten demora serán atendidos por el Secretario del Ayuntamiento, cumpliendo con las instrucciones del Presidente Municipal, pero no tendrá derecho de voto en las sesiones del Ayuntamiento; y
 
 *REFORMADA, P.O. 22 DE ENERO DE 2018*
 
-Si la ausencia es mayor de quince días naturales, sin exceder de treinta, el Presidente Municipal debe recabar previamente el permiso del Ayuntamiento y será suplido por algún funcionario de los mencionados en el artículo 92 de esta ley o un integrante del Ayuntamiento.
+II. Si la ausencia es mayor de quince días naturales, sin exceder de treinta, el Presidente Municipal debe recabar previamente el permiso del Ayuntamiento y será suplido por algún funcionario de los mencionados en el artículo 92 de esta ley o un integrante del Ayuntamiento.
 
 (REPUBLICADA, P.O. 22 DE ENERO DE 2018)
 
@@ -943,33 +943,33 @@ Se publicarán en el Periódico Oficial del Estado, los actos del Ayuntamiento q
 
 Requieren de Publicación en la Gaceta Municipal o en el Periódico Oficial del Estado, los siguientes actos:
 
-El Plan Municipal de Desarrollo correspondiente al período constitucional de Gobierno;
+I. El Plan Municipal de Desarrollo correspondiente al período constitucional de Gobierno;
 
-Las disposiciones administrativas y circulares de carácter general;
+II. Las disposiciones administrativas y circulares de carácter general;
 
-La publicación trimestral correspondiente al estado de origen y aplicación de los recursos;
+III. La publicación trimestral correspondiente al estado de origen y aplicación de los recursos;
 
-La aprobación de los presupuestos anuales de egresos, los que deberán establecer sus partidas anuales y plurianuales, consideradas en relación con el Plan Municipal de Desarrollo, así como las modificaciones a este;
+IV. La aprobación de los presupuestos anuales de egresos, los que deberán establecer sus partidas anuales y plurianuales, consideradas en relación con el Plan Municipal de Desarrollo, así como las modificaciones a este;
 
-La publicación trimestral del estado de origen y aplicación de los recursos;
+V. La publicación trimestral del estado de origen y aplicación de los recursos;
 
-La aprobación de la desafectación, de bienes del dominio público municipal, en la forma y términos que determine la Ley;
+VI. La aprobación de la desafectación, de bienes del dominio público municipal, en la forma y términos que determine la Ley;
 
-La convocatoria para concesionar los servicios públicos establecidos en esta Ley;
+VII. La convocatoria para concesionar los servicios públicos establecidos en esta Ley;
 
-La resolución que conceda la concesión de servicios públicos;
+VIII. La resolución que conceda la concesión de servicios públicos;
 
-La resolución que declare la extinción de organismos descentralizados;
+IX. La resolución que declare la extinción de organismos descentralizados;
 
-Las modificaciones al Plan Municipal de Desarrollo;
+X. Las modificaciones al Plan Municipal de Desarrollo;
 
-La declaratoria de incorporación al dominio público de bien inmueble propiedad del Municipio, en los casos que sea procedente;
+XI. La declaratoria de incorporación al dominio público de bien inmueble propiedad del Municipio, en los casos que sea procedente;
 
-La enajenación o gravamen de los bienes muebles del dominio privado del Municipio;
+XII. La enajenación o gravamen de los bienes muebles del dominio privado del Municipio;
 
-La convocatoria a subasta pública para la enajenación onerosa de bienes muebles e inmuebles propiedad del Municipio; y
+XIII. La convocatoria a subasta pública para la enajenación onerosa de bienes muebles e inmuebles propiedad del Municipio; y
 
-Un resumen del presupuesto de egresos.
+XIV. Un resumen del presupuesto de egresos.
 
 Se publicaran en la Tabla de avisos los actos que dispongan las leyes y los reglamentos municipales.
 
@@ -985,77 +985,77 @@ Corresponde al Congreso del Estado, por acuerdo de las dos terceras partes de su
 
 Procede la suspensión de un Ayuntamiento, por las siguientes cusas (sic):
 
-Faltar al cumplimiento de las funciones encomendadas por la Ley, que afecten gravemente la gobernabilidad municipal y generando una afectación severa en la Administración Pública del Municipio. Las causas deberán encontrase (sic) plenamente acreditadas con los elementos de prueba conducentes y de acuerdo con las reglas generales que rigen su valoración;
+I. Faltar al cumplimiento de las funciones encomendadas por la Ley, que afecten gravemente la gobernabilidad municipal y generando una afectación severa en la Administración Pública del Municipio. Las causas deberán encontrase (sic) plenamente acreditadas con los elementos de prueba conducentes y de acuerdo con las reglas generales que rigen su valoración;
 
-Ejercer atribuciones que las leyes no le confieren o rehúse a cumplir obligaciones que la Ley le impone;
+II. Ejercer atribuciones que las leyes no le confieren o rehúse a cumplir obligaciones que la Ley le impone;
 
-Cuando el Congreso del Estado, en uso de sus atribuciones, determine el inicio del procedimiento para desaparecer a un Ayuntamiento, hasta el momento en que se tome la resolución que corresponda;
+III. Cuando el Congreso del Estado, en uso de sus atribuciones, determine el inicio del procedimiento para desaparecer a un Ayuntamiento, hasta el momento en que se tome la resolución que corresponda;
 
-Cuando el Ayuntamiento promueva formas de gobierno o bases de organización política distintas de las señaladas en el artículo 115 de la Constitución Política de los Estados Unidos Mexicanos; y
+IV. Cuando el Ayuntamiento promueva formas de gobierno o bases de organización política distintas de las señaladas en el artículo 115 de la Constitución Política de los Estados Unidos Mexicanos; y
 
-Cuando se susciten entre los integrantes de un Ayuntamiento o entre éste y la comunidad algún conflicto que imposibilite el cumplimiento de los fines del mismo, o el ejercicio de las funciones que tiene encomendadas.
+V. Cuando se susciten entre los integrantes de un Ayuntamiento o entre éste y la comunidad algún conflicto que imposibilite el cumplimiento de los fines del mismo, o el ejercicio de las funciones que tiene encomendadas.
 
 ###### Artículo 69.
 
 Son causas que motiven la desaparición de un Ayuntamiento:
 
-Violar la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado Libre y Soberano de Nuevo León o las leyes locales, causando con ello un perjuicio grave al Estado, al Municipio o a la Sociedad que haga imposible la gobernabilidad municipal y genere una afectación severa a la estructura del Municipio; debiendo encontrase (sic) plenamente acreditado con los elementos de prueba conducentes y al tenor de las reglas generales que rigen su valoración;
+I. Violar la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado Libre y Soberano de Nuevo León o las leyes locales, causando con ello un perjuicio grave al Estado, al Municipio o a la Sociedad que haga imposible la gobernabilidad municipal y genere una afectación severa a la estructura del Municipio; debiendo encontrase (sic) plenamente acreditado con los elementos de prueba conducentes y al tenor de las reglas generales que rigen su valoración;
 
-Se susciten entre los integrantes de un Ayuntamiento o entre éste y la comunidad, conflictos reiterados que imposibiliten el cumplimiento de los fines del mismo, o el ejercicio de las funciones que tiene encomendadas;
+II. Se susciten entre los integrantes de un Ayuntamiento o entre éste y la comunidad, conflictos reiterados que imposibiliten el cumplimiento de los fines del mismo, o el ejercicio de las funciones que tiene encomendadas;
 
-Realizar cualquier acto u omisión que altere seriamente el orden público, la tranquilidad y la paz social de los habitantes del Municipio, que imposibilite la gobernabilidad y genere una afectación severa a la estructura del Municipio debiendo encontrase (sic) plenamente acreditado con los elementos de prueba conducentes y al tenor de las reglas generales que rigen su valoración;
+III. Realizar cualquier acto u omisión que altere seriamente el orden público, la tranquilidad y la paz social de los habitantes del Municipio, que imposibilite la gobernabilidad y genere una afectación severa a la estructura del Municipio debiendo encontrase (sic) plenamente acreditado con los elementos de prueba conducentes y al tenor de las reglas generales que rigen su valoración;
 
-El Ayuntamiento disponga de bienes del patrimonio municipal, sin sujetarse a los procedimientos previstos en la presente Ley;
+IV. El Ayuntamiento disponga de bienes del patrimonio municipal, sin sujetarse a los procedimientos previstos en la presente Ley;
 
-El Ayuntamiento rehusé cumplir con una orden de suspensión emitida por el Congreso conforme lo dispone este ordenamiento;
+V. El Ayuntamiento rehusé cumplir con una orden de suspensión emitida por el Congreso conforme lo dispone este ordenamiento;
 
-Habiendo sido suspendido conforme lo dispone el artículo anterior, el Ayuntamiento incurra nuevamente en dichos supuestos;
+VI. Habiendo sido suspendido conforme lo dispone el artículo anterior, el Ayuntamiento incurra nuevamente en dichos supuestos;
 
-Se imposibilite el funcionamiento del Ayuntamiento, por falta absoluta de la mayoría de la totalidad de los integrantes, si conforme a la Ley no haya suplentes que puedan integrarlo, cualesquiera que fueren las causas que motiven dicha falta;
+VII. Se imposibilite el funcionamiento del Ayuntamiento, por falta absoluta de la mayoría de la totalidad de los integrantes, si conforme a la Ley no haya suplentes que puedan integrarlo, cualesquiera que fueren las causas que motiven dicha falta;
 
-Cuando el Ayuntamiento viole reiteradamente los derechos humanos y sus garantías consagrados en la Constitución Política de los Estados Unidos Mexicanos y en la Constitución Local;
+VIII. Cuando el Ayuntamiento viole reiteradamente los derechos humanos y sus garantías consagrados en la Constitución Política de los Estados Unidos Mexicanos y en la Constitución Local;
 
-Cuando el Ayuntamiento promueva o adopte formas de Gobierno o de organización política distintas a las establecidas en la Constitución Política de los Estados Unidos Mexicanos;
+IX. Cuando el Ayuntamiento promueva o adopte formas de Gobierno o de organización política distintas a las establecidas en la Constitución Política de los Estados Unidos Mexicanos;
 
-Cuando el Ayuntamiento incurra en violaciones graves a las normas jurídicas que rigen los procesos electorales;
+X. Cuando el Ayuntamiento incurra en violaciones graves a las normas jurídicas que rigen los procesos electorales;
 
-Cuando el Ayuntamiento realice reiteradamente actos que alteren los presupuestos de egresos, planes y programas de desarrollo municipal; y
+XI. Cuando el Ayuntamiento realice reiteradamente actos que alteren los presupuestos de egresos, planes y programas de desarrollo municipal; y
 
-Cuando el Ayuntamiento permita que extranjeros se inmiscuyan en asuntos internos del Estado o de los Municipios.
+XII. Cuando el Ayuntamiento permita que extranjeros se inmiscuyan en asuntos internos del Estado o de los Municipios.
 
 ###### Artículo 70.
 
 A los miembros del Ayuntamiento se les podrá suspender su mandato por las causas siguientes:
 
-Por faltar sin causa justificada a tres sesiones ordinarias del Ayuntamiento, en forma consecutiva;
+I. Por faltar sin causa justificada a tres sesiones ordinarias del Ayuntamiento, en forma consecutiva;
 
 *REFORMADA, P.O. 6 DE AGOSTO DE 2021*
 
-Por incapacidad física o mental debidamente diagnosticada y certificada por institución de salud, que les impida desempeñar temporalmente su función;
+II. Por incapacidad física o mental debidamente diagnosticada y certificada por institución de salud, que les impida desempeñar temporalmente su función;
 
-Infrinjan la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado o demás ordenamientos legales locales o municipales, causando perjuicio grave al Estado, al Municipio o a la colectividad;
+III. Infrinjan la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado o demás ordenamientos legales locales o municipales, causando perjuicio grave al Estado, al Municipio o a la colectividad;
 
-Por abuso de autoridad o realización de actos que alteren el orden, la tranquilidad o la seguridad de la comunidad; o
+IV. Por abuso de autoridad o realización de actos que alteren el orden, la tranquilidad o la seguridad de la comunidad; o
 
-Faltar al cumplimiento de las funciones encomendadas en la Ley ocasionando graves daños y perjuicios a la Hacienda Pública Municipal.
+V. Faltar al cumplimiento de las funciones encomendadas en la Ley ocasionando graves daños y perjuicios a la Hacienda Pública Municipal.
 
 ###### Artículo 71.
 
 A los miembros del Ayuntamiento se les podrá revocar su mandato, por alguna de las siguientes causas:
 
-Faltar, sin causa justificada, a cinco sesiones ordinarias y consecutivas;
+I. Faltar, sin causa justificada, a cinco sesiones ordinarias y consecutivas;
 
-Por incapacidad permanente, física o mental debidamente diagnosticada y certificada por Institución de salud, que le impida el ejercicio de sus funciones;
+II. Por incapacidad permanente, física o mental debidamente diagnosticada y certificada por Institución de salud, que le impida el ejercicio de sus funciones;
 
-Existir en su contra sentencia de condena ejecutoriada por delito intencional;
+III. Existir en su contra sentencia de condena ejecutoriada por delito intencional;
 
-Por incurrir en abuso de autoridad, actos que alteren el orden, la tranquilidad o la seguridad de la comunidad o de alguno de los habitantes del Municipio;
+IV. Por incurrir en abuso de autoridad, actos que alteren el orden, la tranquilidad o la seguridad de la comunidad o de alguno de los habitantes del Municipio;
 
-Por disponer indebidamente, para beneficio personal o de terceros, de caudales públicos o bienes del patrimonio municipal;
+V. Por disponer indebidamente, para beneficio personal o de terceros, de caudales públicos o bienes del patrimonio municipal;
 
-Por reincidir en lo personal, cualquiera de los actos a que se refiere el artículo 70 fracciones I, III, IV y V de la presente Ley; o
+VI. Por reincidir en lo personal, cualquiera de los actos a que se refiere el artículo 70 fracciones I, III, IV y V de la presente Ley; o
 
-Por faltar, sin causa justificada, a siete sesiones ordinarias en un plazo de un año.
+VII. Por faltar, sin causa justificada, a siete sesiones ordinarias en un plazo de un año.
 
 #### Capítulo II · DEL PROCEDIMIENTO DE SUSPENSIÓN Y DE DESAPARICIÓN DE AYUNTAMIENTOS Y SUSPENSIÓN Y REVOCACIÓN DEL MANDATO DE ALGUNO DE SUS MIEMBROS
 
@@ -1063,11 +1063,11 @@ Por faltar, sin causa justificada, a siete sesiones ordinarias en un plazo de un
 
 La petición de suspensión o de desaparición de un Ayuntamiento, o de suspensión o revocación del mandato de alguno de sus miembros, podrá ser formulada por:
 
-Un grupo representativo de ciudadanos en pleno ejercicio de sus derechos, vecino del Municipio respectivo;
+I. Un grupo representativo de ciudadanos en pleno ejercicio de sus derechos, vecino del Municipio respectivo;
 
-El Ejecutivo del Estado; y
+II. El Ejecutivo del Estado; y
 
-Cualquier integrante del Congreso del Estado.
+III. Cualquier integrante del Congreso del Estado.
 
 ###### Artículo 73.
 
@@ -1173,43 +1173,43 @@ Los actos administrativos y jurídicos celebrados por cada Dependencia de la Adm
 
 Para el estudio, la planeación y el despacho de los diversos asuntos de la Administración Pública Municipal Centralizada, el Ayuntamiento se auxiliará, por lo menos, con las siguientes dependencias:
 
-La Secretaría del Ayuntamiento;
+I. La Secretaría del Ayuntamiento;
 
-La Tesorería Municipal;
+II. La Tesorería Municipal;
 
 *REFORMADA, P.O. 24 DE MAYO DE 2019*
 
-La Contraloría Municipal, en los Municipios con población superior a veinte mil habitantes;
+III. La Contraloría Municipal, en los Municipios con población superior a veinte mil habitantes;
 
 *REFORMADA, P.O. 22 DE ENERO DE 2020*
 
-Un área encargada de Seguridad Pública Municipal;
+IV. Un área encargada de Seguridad Pública Municipal;
 
 *REFORMADA, P.O. 16 DE OCTUBRE DE 2020*
 
-Un área encargada de la Protección al Medio Ambiente;
+V. Un área encargada de la Protección al Medio Ambiente;
 
 *REFORMADA, P.O. 28 DE FEBRERO DE 2022*
 
-Un área encargada de la Protección al Adulto Mayor;
+VI. Un área encargada de la Protección al Adulto Mayor;
 
 *REFORMADA, P.O. 28 DE FEBRERO DE 2022*
 
-Un área encargada del cuidado y protección de parques y jardines municipales; y
+VII. Un área encargada del cuidado y protección de parques y jardines municipales; y
 
 *ADICIONADA, P.O. 28 DE FEBRERO DE 2022*
 
-Un área encargada de la Promoción y Protección de la Mujer.
+VIII. Un área encargada de la Promoción y Protección de la Mujer.
 
 ###### Artículo 93.
 
 Para ser Secretario del Ayuntamiento, Tesorero Municipal, Contralor Municipal o Titular del Área de Seguridad Pública Municipal, se deben reunir los siguientes requisitos:
 
-Ser ciudadano mexicano, en ejercicio de sus derechos civiles y políticos y no haber sido condenado por sentencia ejecutoriada por delito grave o doloso del orden común o federal;
+I. Ser ciudadano mexicano, en ejercicio de sus derechos civiles y políticos y no haber sido condenado por sentencia ejecutoriada por delito grave o doloso del orden común o federal;
 
-Ser de reconocida honradez; y
+II. Ser de reconocida honradez; y
 
-No haber sido inhabilitado para desempeñar empleo, comisión o cargo público.
+III. No haber sido inhabilitado para desempeñar empleo, comisión o cargo público.
 
 ###### Artículo 94.
 
@@ -1235,55 +1235,55 @@ La Secretaría del Ayuntamiento es la dependencia para el despacho de los asunto
 
 Son facultades y obligaciones del Secretario del Ayuntamiento, las siguientes:
 
-Asistir a las sesiones del Ayuntamiento con voz informativa, pero sin voto; y formular las actas correspondientes;
+I. Asistir a las sesiones del Ayuntamiento con voz informativa, pero sin voto; y formular las actas correspondientes;
 
-Acordar directamente con el Presidente Municipal;
+II. Acordar directamente con el Presidente Municipal;
 
-Tener a su cargo la unidad administrativa encargada de los asuntos jurídicos del Municipio;
+III. Tener a su cargo la unidad administrativa encargada de los asuntos jurídicos del Municipio;
 
-Fomentar la participación ciudadana en los Programas de Obras y Servicios Públicos por cooperación;
+IV. Fomentar la participación ciudadana en los Programas de Obras y Servicios Públicos por cooperación;
 
-Coordinar las acciones de inspección y vigilancia que lleve a cabo la Administración Pública Municipal;
+V. Coordinar las acciones de inspección y vigilancia que lleve a cabo la Administración Pública Municipal;
 
-Auxiliar al Presidente Municipal en la conducción de la política interior del Municipio y en la atención de la audiencia del mismo, previo su acuerdo;
+VI. Auxiliar al Presidente Municipal en la conducción de la política interior del Municipio y en la atención de la audiencia del mismo, previo su acuerdo;
 
-Ejecutar los programas que le correspondan en el contexto del Plan Municipal de Desarrollo y las disposiciones de carácter general municipal;
+VII. Ejecutar los programas que le correspondan en el contexto del Plan Municipal de Desarrollo y las disposiciones de carácter general municipal;
 
-Citar oportunamente por escrito, a sesiones de Ayuntamiento a los integrantes, por si mismo o por instrucciones del Presidente Municipal;
+VIII. Citar oportunamente por escrito, a sesiones de Ayuntamiento a los integrantes, por si mismo o por instrucciones del Presidente Municipal;
 
-Coordinar la elaboración de los informes anuales del Ayuntamiento, de común acuerdo con el Presidente Municipal;
+IX. Coordinar la elaboración de los informes anuales del Ayuntamiento, de común acuerdo con el Presidente Municipal;
 
-Dar cuenta, en la primera sesión de cada mes, del número y contenido de los asuntos turnados a comisiones, con mención de los pendientes;
+X. Dar cuenta, en la primera sesión de cada mes, del número y contenido de los asuntos turnados a comisiones, con mención de los pendientes;
 
-Informar en las sesiones del Ayuntamiento el avance y cumplimiento de los acuerdos tomados en sesiones anteriores;
+XI. Informar en las sesiones del Ayuntamiento el avance y cumplimiento de los acuerdos tomados en sesiones anteriores;
 
-Llevar y conservar los libros de actas, obteniendo las firmas de los asistentes a las sesiones;
+XII. Llevar y conservar los libros de actas, obteniendo las firmas de los asistentes a las sesiones;
 
-Certificar con su firma los documentos oficiales emanados o que oficialmente se encuentren en poder del Ayuntamiento o de cualquiera de las dependencias de la Administración Pública Municipal; esta función la podrá delegar en cualquier otro funcionario;
+XIII. Certificar con su firma los documentos oficiales emanados o que oficialmente se encuentren en poder del Ayuntamiento o de cualquiera de las dependencias de la Administración Pública Municipal; esta función la podrá delegar en cualquier otro funcionario;
 
-Tener a su cargo el Archivo Histórico y Administrativo Municipal;
+XIV. Tener a su cargo el Archivo Histórico y Administrativo Municipal;
 
-Certificar, con la intervención del Tesorero Municipal y del Síndico Primero o el Síndico Municipal, en su caso, el inventario general de bienes muebles e inmuebles que integren el patrimonio del Municipio;
+XV. Certificar, con la intervención del Tesorero Municipal y del Síndico Primero o el Síndico Municipal, en su caso, el inventario general de bienes muebles e inmuebles que integren el patrimonio del Municipio;
 
-Expedir copias certificadas de documentos y constancias del archivo y las actas que obren en los libros correspondientes;
+XVI. Expedir copias certificadas de documentos y constancias del archivo y las actas que obren en los libros correspondientes;
 
-Coordinar las funciones de los titulares de las unidades administrativas de la Secretaría del Ayuntamiento;
+XVII. Coordinar las funciones de los titulares de las unidades administrativas de la Secretaría del Ayuntamiento;
 
-Proporcionar la información que le soliciten los integrantes del Ayuntamiento, en los términos que se señalan en esta Ley;
+XVIII. Proporcionar la información que le soliciten los integrantes del Ayuntamiento, en los términos que se señalan en esta Ley;
 
-Coordinar la edición, publicación y difusión de la Gaceta Municipal;
+XIX. Coordinar la edición, publicación y difusión de la Gaceta Municipal;
 
 *REFORMADA, P.O. 27 DE ABRIL DE 2018*
 
-Auxiliar al Cronista Municipal en sus actividades y proporcionar los insumos necesarios para el desarrollo de su gestión;
+XX. Auxiliar al Cronista Municipal en sus actividades y proporcionar los insumos necesarios para el desarrollo de su gestión;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 27 DE ABRIL DE 2018*
 
-Elaborar con el apoyo y auxilio de las demás dependencias y entidades de la Administración Pública Municipal, un padrón de los lotes baldíos y casas desocupadas que representen un riesgo latente ya sea de inseguridad o insalubridad para los habitantes del Municipio, mismo que tendrá en su resguardo; y
+XXI. Elaborar con el apoyo y auxilio de las demás dependencias y entidades de la Administración Pública Municipal, un padrón de los lotes baldíos y casas desocupadas que representen un riesgo latente ya sea de inseguridad o insalubridad para los habitantes del Municipio, mismo que tendrá en su resguardo; y
 
 *REFORMADA [N. DE E. REUBICADA], P.O. 27 DE ABRIL DE 2018*
 
-Las que se señalen en esta Ley, las demás disposiciones legales y los reglamentos del Municipio.
+XXII. Las que se señalen en esta Ley, las demás disposiciones legales y los reglamentos del Municipio.
 
 ##### Sección II · DE LA TESORERÍA MUNICIPAL
 
@@ -1297,57 +1297,57 @@ La titularidad de la misma estará a cargo de un Tesorero Municipal que será no
 
 Son facultades y obligaciones del Tesorero Municipal las siguientes:
 
-Asistir a las sesiones del Ayuntamiento con voz informativa, pero sin voto;
+I. Asistir a las sesiones del Ayuntamiento con voz informativa, pero sin voto;
 
-Acordar directamente con el Presidente Municipal;
+II. Acordar directamente con el Presidente Municipal;
 
-Administrar la Hacienda Pública Municipal, de conformidad con el Plan Municipal de Desarrollo y las bases que establezca el Ayuntamiento, con sujeción a las disposiciones legales aplicables;
+III. Administrar la Hacienda Pública Municipal, de conformidad con el Plan Municipal de Desarrollo y las bases que establezca el Ayuntamiento, con sujeción a las disposiciones legales aplicables;
 
-Determinar, liquidar, recaudar, fiscalizar y administrar las contribuciones, en los términos de los ordenamientos jurídicos relativos y en su caso, aplicar el procedimiento administrativo de ejecución;
+IV. Determinar, liquidar, recaudar, fiscalizar y administrar las contribuciones, en los términos de los ordenamientos jurídicos relativos y en su caso, aplicar el procedimiento administrativo de ejecución;
 
-Dar cumplimiento a los convenios de coordinación fiscal;
+V. Dar cumplimiento a los convenios de coordinación fiscal;
 
-Vigilar la administración de fondos, para obras por cooperación;
+VI. Vigilar la administración de fondos, para obras por cooperación;
 
-Proporcionar, en tiempo y forma, al Ayuntamiento, los proyectos de presupuestos de egresos y de ingresos;
+VII. Proporcionar, en tiempo y forma, al Ayuntamiento, los proyectos de presupuestos de egresos y de ingresos;
 
-Elaborar y someter a la aprobación del Ayuntamiento, el programa financiero para el manejo y administración de la deuda pública municipal;
+VIII. Elaborar y someter a la aprobación del Ayuntamiento, el programa financiero para el manejo y administración de la deuda pública municipal;
 
-Remitir al Congreso del Estado, previa aprobación del Ayuntamiento, los Informes de Avance de Gestión Financiera y de Cuenta Pública en los términos de la Ley de Fiscalización Superior del Estado de Nuevo León, los cuales deberán estar firmados por el Tesorero Municipal, el Presidente Municipal y el Síndico Primero o Síndico Municipal, en su caso;
+IX. Remitir al Congreso del Estado, previa aprobación del Ayuntamiento, los Informes de Avance de Gestión Financiera y de Cuenta Pública en los términos de la Ley de Fiscalización Superior del Estado de Nuevo León, los cuales deberán estar firmados por el Tesorero Municipal, el Presidente Municipal y el Síndico Primero o Síndico Municipal, en su caso;
 
-Tomar las medidas necesarias para optimizar la administración de los recursos financieros, que constituyen la Hacienda Pública Municipal;
+X. Tomar las medidas necesarias para optimizar la administración de los recursos financieros, que constituyen la Hacienda Pública Municipal;
 
-Ejercer los recursos financieros, de acuerdo con el presupuesto de egresos aprobado por el Ayuntamiento;
+XI. Ejercer los recursos financieros, de acuerdo con el presupuesto de egresos aprobado por el Ayuntamiento;
 
-Llevar la contabilidad general, en los términos establecidos en la Ley General de Contabilidad Gubernamental y normativa aplicable, así como el control del ejercicio presupuestal;
+XII. Llevar la contabilidad general, en los términos establecidos en la Ley General de Contabilidad Gubernamental y normativa aplicable, así como el control del ejercicio presupuestal;
 
-Administrar, registrar y controlar el Patrimonio Municipal dándole cumplimiento a lo establecido en la Ley General de Contabilidad Gubernamental y normativa aplicable, en lo relativo al registro y valuación del patrimonio;
+XIII. Administrar, registrar y controlar el Patrimonio Municipal dándole cumplimiento a lo establecido en la Ley General de Contabilidad Gubernamental y normativa aplicable, en lo relativo al registro y valuación del patrimonio;
 
-Formar y actualizar el Catastro Municipal;
+XIV. Formar y actualizar el Catastro Municipal;
 
-Establecer un sistema de información y orientación fiscal, para los contribuyentes municipales;
+XV. Establecer un sistema de información y orientación fiscal, para los contribuyentes municipales;
 
-Revisar los anteproyectos de presupuestos de egresos de las entidades que integran la Administración Pública Paramunicipal, para los efectos de su consideración en el presupuesto de egresos municipal;
+XVI. Revisar los anteproyectos de presupuestos de egresos de las entidades que integran la Administración Pública Paramunicipal, para los efectos de su consideración en el presupuesto de egresos municipal;
 
-Integrar la documentación relativa de la Administración Pública Municipal, en su ámbito competencial, para anexarla al Acta de entrega del Gobierno y la Administración Pública Municipal, al término del período constitucional;
+XVII. Integrar la documentación relativa de la Administración Pública Municipal, en su ámbito competencial, para anexarla al Acta de entrega del Gobierno y la Administración Pública Municipal, al término del período constitucional;
 
-Proporcionar a los Regidores y Síndicos, por conducto del Secretario del Ayuntamiento, la información a detalle, sobre las percepciones económicas que recibe el personal de la Administración Pública Municipal;
+XVIII. Proporcionar a los Regidores y Síndicos, por conducto del Secretario del Ayuntamiento, la información a detalle, sobre las percepciones económicas que recibe el personal de la Administración Pública Municipal;
 
-Presentar mensualmente un informe contable y financiero al Ayuntamiento;
+XIX. Presentar mensualmente un informe contable y financiero al Ayuntamiento;
 
-Proponer la partida contingente, para hacer frente a la responsabilidad patrimonial del Municipio cuando con su actividad irregular se causen daños a los particulares;
+XX. Proponer la partida contingente, para hacer frente a la responsabilidad patrimonial del Municipio cuando con su actividad irregular se causen daños a los particulares;
 
 *REFORMADA, P.O. 27 DE ABRIL DE 2018*
 
-Poner a disposición de los integrantes del Ayuntamiento, Regidores y Síndicos, el sistema de contabilidad para su consulta, incluyendo el libro auxiliar de mayor, en el que puedan obtener reportes de las diversas operaciones que lleva a cabo la Administración Municipal, así como a los registros de bienes muebles e inmuebles del Municipio;
+XXI. Poner a disposición de los integrantes del Ayuntamiento, Regidores y Síndicos, el sistema de contabilidad para su consulta, incluyendo el libro auxiliar de mayor, en el que puedan obtener reportes de las diversas operaciones que lleva a cabo la Administración Municipal, así como a los registros de bienes muebles e inmuebles del Municipio;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 27 DE ABRIL DE 2018*
 
-Requerir a los propietarios o poseedores de algún lote baldío o casa desocupada, que lleven a cabo la limpieza, desmonte o deshierbe de dichas propiedades e informarles en su caso de las sanciones establecidas en la ley a las que pueden ser acreedores; y
+XXII. Requerir a los propietarios o poseedores de algún lote baldío o casa desocupada, que lleven a cabo la limpieza, desmonte o deshierbe de dichas propiedades e informarles en su caso de las sanciones establecidas en la ley a las que pueden ser acreedores; y
 
 *REFORMADA [N. DE E. REUBICADA], P.O. 27 DE ABRIL DE 2018*
 
-Las demás que le confiere la presente Ley y otros ordenamientos de carácter general.
+XXIII. Las demás que le confiere la presente Ley y otros ordenamientos de carácter general.
 
 ##### Sección III · DE LA CONTRALORÍA MUNICIPAL
 
@@ -1369,55 +1369,55 @@ En los Municipios que no establezcan la Contraloría Municipal, el Ayuntamiento 
 
 Son facultades y obligaciones del Contralor Municipal:
 
-Auditar los ingresos, los egresos financieros municipales, las operaciones que afecten el erario público, según los (sic) normas establecidas en la Ley en materia de fiscalización superior y otras leyes relativas a la materia, los reglamentos municipales y el Plan Municipal de Desarrollo para asegurarse de que se apegan a Derecho y que se administren con eficiencia, eficacia y honradez;
+I. Auditar los ingresos, los egresos financieros municipales, las operaciones que afecten el erario público, según los (sic) normas establecidas en la Ley en materia de fiscalización superior y otras leyes relativas a la materia, los reglamentos municipales y el Plan Municipal de Desarrollo para asegurarse de que se apegan a Derecho y que se administren con eficiencia, eficacia y honradez;
 
-Auditar los recursos públicos municipales que hayan sido destinados o ejercidos por cualquier entidad, persona física o moral, pública o privada, y los transferidos bajo cualquier título a fideicomisos, mandatos, fondos o cualquier otra figura análoga;
+II. Auditar los recursos públicos municipales que hayan sido destinados o ejercidos por cualquier entidad, persona física o moral, pública o privada, y los transferidos bajo cualquier título a fideicomisos, mandatos, fondos o cualquier otra figura análoga;
 
-Auditar y vigilar el cumplimiento de las disposiciones en materia de planeación, presupuesto, ingresos, contabilidad gubernamental, financiamiento, inversión, deuda, patrimonio, fondos, valores y exenciones o deducciones de impuestos o derechos municipales, por parte de la Administración Pública Municipal;
+III. Auditar y vigilar el cumplimiento de las disposiciones en materia de planeación, presupuesto, ingresos, contabilidad gubernamental, financiamiento, inversión, deuda, patrimonio, fondos, valores y exenciones o deducciones de impuestos o derechos municipales, por parte de la Administración Pública Municipal;
 
-Expedir manuales para la Administración Pública Municipal y sus entidades, a fin de que en el ejercicio de sus funciones apliquen con eficacia y eficiencia los recursos humanos y patrimoniales, estableciendo controles, métodos, procedimientos y sistemas;
+IV. Expedir manuales para la Administración Pública Municipal y sus entidades, a fin de que en el ejercicio de sus funciones apliquen con eficacia y eficiencia los recursos humanos y patrimoniales, estableciendo controles, métodos, procedimientos y sistemas;
 
-Aplicar el sistema de control y evaluación al desempeño de las distintas dependencias de la Administración Pública Municipal, de acuerdo con los indicadores establecidos en las leyes, reglamentos, el Plan Municipal de Desarrollo y el Programa Operativo Anual con la finalidad de realizar las observaciones correspondientes para el cumplimiento de sus objetivos. Así mismo Informar el resultado de la evaluación al titular de la dependencia correspondiente y al Ayuntamiento;
+V. Aplicar el sistema de control y evaluación al desempeño de las distintas dependencias de la Administración Pública Municipal, de acuerdo con los indicadores establecidos en las leyes, reglamentos, el Plan Municipal de Desarrollo y el Programa Operativo Anual con la finalidad de realizar las observaciones correspondientes para el cumplimiento de sus objetivos. Así mismo Informar el resultado de la evaluación al titular de la dependencia correspondiente y al Ayuntamiento;
 
-Dictar las acciones que deban desarrollarse para corregir las irregularidades detectadas en la evaluación al desempeño y verificar su cumplimiento;
+VI. Dictar las acciones que deban desarrollarse para corregir las irregularidades detectadas en la evaluación al desempeño y verificar su cumplimiento;
 
-Fiscalizar el ejercicio del gasto público municipal, para asegurarse de su congruencia con el presupuesto de egresos, con la legislación, reglamentación y normatividad aplicable y con el Plan Municipal de Desarrollo;
+VII. Fiscalizar el ejercicio del gasto público municipal, para asegurarse de su congruencia con el presupuesto de egresos, con la legislación, reglamentación y normatividad aplicable y con el Plan Municipal de Desarrollo;
 
-Fiscalizar la correcta administración de los bienes muebles e inmuebles del Municipio;
+VIII. Fiscalizar la correcta administración de los bienes muebles e inmuebles del Municipio;
 
-Inspeccionar y vigilar que las dependencias y entidades de la Administración Pública Municipal cumplan con las normas y disposiciones en materia de: sistemas de registro y contabilidad gubernamental, contratación y remuneración de personal, contratación de adquisiciones, arrendamientos, servicios, ejecución y entrega de obra pública, conservación, uso, destino, afectación, enajenación y baja de bienes muebles e inmuebles, registro y valuación del patrimonio, almacenes y demás activos y recursos materiales de la Administración Pública Municipal;
+IX. Inspeccionar y vigilar que las dependencias y entidades de la Administración Pública Municipal cumplan con las normas y disposiciones en materia de: sistemas de registro y contabilidad gubernamental, contratación y remuneración de personal, contratación de adquisiciones, arrendamientos, servicios, ejecución y entrega de obra pública, conservación, uso, destino, afectación, enajenación y baja de bienes muebles e inmuebles, registro y valuación del patrimonio, almacenes y demás activos y recursos materiales de la Administración Pública Municipal;
 
-Vigilar que los recursos federales y estatales asignados transferidos o convenidos con el Municipio se apliquen en los términos estipulados en las leyes, los reglamentos, los convenios respectivos y en congruencia con el Plan Municipal de Desarrollo;
+X. Vigilar que los recursos federales y estatales asignados transferidos o convenidos con el Municipio se apliquen en los términos estipulados en las leyes, los reglamentos, los convenios respectivos y en congruencia con el Plan Municipal de Desarrollo;
 
-Establecer las bases generales para la realización de auditorías en las dependencias y entidades de la Administración Pública Municipal, así como realizar las auditorías que se requieran a las dependencias y entidades en la sustitución o apoyo de sus propios órganos de control interno;
+XI. Establecer las bases generales para la realización de auditorías en las dependencias y entidades de la Administración Pública Municipal, así como realizar las auditorías que se requieran a las dependencias y entidades en la sustitución o apoyo de sus propios órganos de control interno;
 
-Designar a los auditores externos cuando sea necesaria la colaboración de estos, así como normar su desempeño;
+XII. Designar a los auditores externos cuando sea necesaria la colaboración de estos, así como normar su desempeño;
 
-Conocer e investigar las conductas de los servidores públicos, que puedan constituir responsabilidades administrativas y aplicar las sanciones administrativas que correspondan en los términos de la Ley de la materia y los reglamentos municipales;
+XIII. Conocer e investigar las conductas de los servidores públicos, que puedan constituir responsabilidades administrativas y aplicar las sanciones administrativas que correspondan en los términos de la Ley de la materia y los reglamentos municipales;
 
-Poner en conocimiento del Ayuntamiento, del Presidente Municipal y del Síndico Municipal o Síndico Segundo, en su caso, la posible configuración de delitos contra la Administración Pública Municipal, para que inicien las acciones penales correspondientes;
+XIV. Poner en conocimiento del Ayuntamiento, del Presidente Municipal y del Síndico Municipal o Síndico Segundo, en su caso, la posible configuración de delitos contra la Administración Pública Municipal, para que inicien las acciones penales correspondientes;
 
-Coordinar la entrega-recepción del Ayuntamiento y de la Administración Pública Municipal y paramunicipal cuando cambie de titular una dependencia o entidad;
+XV. Coordinar la entrega-recepción del Ayuntamiento y de la Administración Pública Municipal y paramunicipal cuando cambie de titular una dependencia o entidad;
 
-Vigilar que los ingresos municipales se ingresen a la Tesorería Municipal conforme a los procedimientos contables y disposiciones legales aplicables;
+XVI. Vigilar que los ingresos municipales se ingresen a la Tesorería Municipal conforme a los procedimientos contables y disposiciones legales aplicables;
 
-Verificar en coordinación con el Síndico Municipal o Síndico Segundo, en su caso, que los servidores públicos cumplan con la obligación de presentar oportunamente la manifestación de bienes, en términos de la Ley que regule las responsabilidades de los servidores públicos;
+XVII. Verificar en coordinación con el Síndico Municipal o Síndico Segundo, en su caso, que los servidores públicos cumplan con la obligación de presentar oportunamente la manifestación de bienes, en términos de la Ley que regule las responsabilidades de los servidores públicos;
 
-Mantener una coordinación permanente con el Síndico Municipal o el Síndico Primero, en su caso, al respecto de las actividades desarrolladas o a desarrollar;
+XVIII. Mantener una coordinación permanente con el Síndico Municipal o el Síndico Primero, en su caso, al respecto de las actividades desarrolladas o a desarrollar;
 
-Participar como comisario en los organismos descentralizados en las que le designe el Ayuntamiento;
+XIX. Participar como comisario en los organismos descentralizados en las que le designe el Ayuntamiento;
 
-Designar y remover, en su caso, a los titulares de los órganos internos de control de los organismos descentralizados de la Administración Pública Municipal, así como a los de las áreas de auditoría, evaluación, quejas y responsabilidades de tales órganos, quienes dependerán jerárquica y funcionalmente de la Contraloría Municipal;
+XX. Designar y remover, en su caso, a los titulares de los órganos internos de control de los organismos descentralizados de la Administración Pública Municipal, así como a los de las áreas de auditoría, evaluación, quejas y responsabilidades de tales órganos, quienes dependerán jerárquica y funcionalmente de la Contraloría Municipal;
 
-Formular en coordinación con el Ayuntamiento, los planes de capacitación, previo al ingreso, y de actualización, durante el desarrollo laboral, para los servidores públicos de las distintas áreas de la Administración Pública Municipal;
+XXI. Formular en coordinación con el Ayuntamiento, los planes de capacitación, previo al ingreso, y de actualización, durante el desarrollo laboral, para los servidores públicos de las distintas áreas de la Administración Pública Municipal;
 
-Levantar el acta circunstanciada de la entrega del Gobierno y la Administración Pública Municipal, por la conclusión del período constitucional correspondiente, al terminar su gestión;
+XXII. Levantar el acta circunstanciada de la entrega del Gobierno y la Administración Pública Municipal, por la conclusión del período constitucional correspondiente, al terminar su gestión;
 
-Vigilar en el ámbito de competencia municipal el cumplimiento de la legislación y reglamentación correspondiente en materia de transparencia y acceso a la información pública;
+XXIII. Vigilar en el ámbito de competencia municipal el cumplimiento de la legislación y reglamentación correspondiente en materia de transparencia y acceso a la información pública;
 
-Comparecer e informar de su gestión ante las comisiones o al Pleno de Ayuntamiento, cuando sea requerido; y
+XXIV. Comparecer e informar de su gestión ante las comisiones o al Pleno de Ayuntamiento, cuando sea requerido; y
 
-Las que le confieren esta Ley, las demás disposiciones legales y los reglamentos del Municipio correspondiente.
+XXV. Las que le confieren esta Ley, las demás disposiciones legales y los reglamentos del Municipio correspondiente.
 
 Los indicadores de desempeño y sus parámetros de medición, así como el comportamiento de los mismos se integraran en los informes de Avance de Gestión Financiera y de Cuenta Pública que se remitan al Congreso del Estado.
 
@@ -1435,25 +1435,25 @@ El Órgano estará a cargo de un Titular quien cumplirá con la certificación o
 
 El Titular del Área de Seguridad Pública Municipal desempeñará las siguientes funciones:
 
-Vigilar y conservar la seguridad, el orden y la tranquilidad pública;
+I. Vigilar y conservar la seguridad, el orden y la tranquilidad pública;
 
-Servir y auxiliar a la comunidad de manera eficaz, honesta y con apego a la Ley;
+II. Servir y auxiliar a la comunidad de manera eficaz, honesta y con apego a la Ley;
 
-Respetar y hacer respetar la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado, las leyes, el Reglamento de Policía y Buen Gobierno correspondiente y los reglamentos relativos a su función;
+III. Respetar y hacer respetar la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado, las leyes, el Reglamento de Policía y Buen Gobierno correspondiente y los reglamentos relativos a su función;
 
-Rendir diariamente al Presidente Municipal un parte informativo de los acontecimientos que, en materia de seguridad pública, ocurran en el Municipio;
+IV. Rendir diariamente al Presidente Municipal un parte informativo de los acontecimientos que, en materia de seguridad pública, ocurran en el Municipio;
 
-Aplicar y supervisar los procedimientos relativos a la Carrera Policial, Profesionalización y Régimen Disciplinario;
+V. Aplicar y supervisar los procedimientos relativos a la Carrera Policial, Profesionalización y Régimen Disciplinario;
 
-Asegurar su integración a las bases de datos criminalísticos y de personal;
+VI. Asegurar su integración a las bases de datos criminalísticos y de personal;
 
-Proporcionar la información necesaria para el desarrollo de la base de datos en materia de estadística delictiva, así como información acerca de la situación que guarda la seguridad pública en su Municipio, con el objetivo de formular y dar coherencia a las políticas estatales en esta materia;
+VII. Proporcionar la información necesaria para el desarrollo de la base de datos en materia de estadística delictiva, así como información acerca de la situación que guarda la seguridad pública en su Municipio, con el objetivo de formular y dar coherencia a las políticas estatales en esta materia;
 
-Coordinarse con los Gobiernos Estatal y Federal en los ámbitos de su competencia;
+VIII. Coordinarse con los Gobiernos Estatal y Federal en los ámbitos de su competencia;
 
-Respetar y hacer respetar los derechos humanos; y
+IX. Respetar y hacer respetar los derechos humanos; y
 
-Las que le confieren esta Ley y demás leyes, reglamentos y normas aplicables.
+X. Las que le confieren esta Ley y demás leyes, reglamentos y normas aplicables.
 
 ###### Artículo 108.
 
@@ -1513,27 +1513,27 @@ El titular del área será designado por el Ayuntamiento a propuesta del Preside
 
 Son facultades del área de la Atención al Adulto Mayor:
 
-Determinar las políticas, directrices, estrategias, programas, proyectos y acciones hacia las personas adultas mayores, así como ejecutar, dar seguimiento y evaluar sus programas y acciones, de acuerdo con lo previsto en las leyes de la materia;
+I. Determinar las políticas, directrices, estrategias, programas, proyectos y acciones hacia las personas adultas mayores, así como ejecutar, dar seguimiento y evaluar sus programas y acciones, de acuerdo con lo previsto en las leyes de la materia;
 
-Desarrollar los lineamientos, mecanismos e instrumentos para la vigilancia de las instituciones de atención a las personas adultas mayores, en términos de lo señalado en las leyes federales y locales;
+II. Desarrollar los lineamientos, mecanismos e instrumentos para la vigilancia de las instituciones de atención a las personas adultas mayores, en términos de lo señalado en las leyes federales y locales;
 
-Promover la creación de centros de atención geriátrica y gerontológica.
+III. Promover la creación de centros de atención geriátrica y gerontológica.
 
-Reconocer los derechos de las personas adultas mayores y los medios para su ejercicio;
+IV. Reconocer los derechos de las personas adultas mayores y los medios para su ejercicio;
 
-Promover acciones de salud, recreación y participación socioeconómica, con el fin de lograr una mejor calidad de vida en los adultos mayores;
+V. Promover acciones de salud, recreación y participación socioeconómica, con el fin de lograr una mejor calidad de vida en los adultos mayores;
 
-Propiciar en la sociedad en general, una cultura de conocimiento, respeto y aprecio por las personas Adultas Mayores;
+VI. Propiciar en la sociedad en general, una cultura de conocimiento, respeto y aprecio por las personas Adultas Mayores;
 
-Propiciar la igualdad de oportunidades frente al resto de la sociedad;
+VII. Propiciar la igualdad de oportunidades frente al resto de la sociedad;
 
-Celebrar convenios con asilos a fin de brindar atención a personas de la tercera edad, que así lo requieran por carecer de recursos económicos;
+VIII. Celebrar convenios con asilos a fin de brindar atención a personas de la tercera edad, que así lo requieran por carecer de recursos económicos;
 
-Llevar a cabo cursos, capacitaciones, programas para el cuidado de las personas adultas mayores; dirigidos principalmente al personal que trabaje en asilos y los servidores públicos municipales;
+IX. Llevar a cabo cursos, capacitaciones, programas para el cuidado de las personas adultas mayores; dirigidos principalmente al personal que trabaje en asilos y los servidores públicos municipales;
 
-Realizar programas de prevención y protección para aquellos que se encuentren en situación de riesgo o desamparo, para incorporarlos al núcleo familiar o albergarlos en instituciones de buena calidad para su debida atención, procurando que la prestación de los servicios asistenciales respondan a parámetros que aseguren una operación integral más eficaz, que contribuya a brindar una atención digna a personas adultas mayores en situación de riesgo y vulnerabilidad;
+X. Realizar programas de prevención y protección para aquellos que se encuentren en situación de riesgo o desamparo, para incorporarlos al núcleo familiar o albergarlos en instituciones de buena calidad para su debida atención, procurando que la prestación de los servicios asistenciales respondan a parámetros que aseguren una operación integral más eficaz, que contribuya a brindar una atención digna a personas adultas mayores en situación de riesgo y vulnerabilidad;
 
-Coordinarse con las dependencias estatales o federales para celebrar conjuntamente programas de prevención y protección, en materia de defensa o atención al Adulto Mayor.
+XI. Coordinarse con las dependencias estatales o federales para celebrar conjuntamente programas de prevención y protección, en materia de defensa o atención al Adulto Mayor.
 
 ##### Sección VII · DEL CUIDADO Y PROTECCIÓN DE PARQUES Y JARDINES MUNICIPALES
 
@@ -1573,35 +1573,35 @@ El titular del área será designado por el Ayuntamiento a propuesta del Preside
 
 Son atribuciones del área de la Promoción y Protección de la Mujer:
 
-Elaborar, actualizar, coordinar e instrumentar con perspectiva de igualdad sustantiva entre mujeres y hombres y de derechos humanos, previo diagnóstico de las necesidades y requerimientos sobre la materia en el Municipio, programas municipales en materia de atención y participación de las mujeres, con apego a las políticas nacional y estatal en la materia, y proponerlos al Ayuntamiento para su inclusión en los instrumentos de planeación municipal;
+I. Elaborar, actualizar, coordinar e instrumentar con perspectiva de igualdad sustantiva entre mujeres y hombres y de derechos humanos, previo diagnóstico de las necesidades y requerimientos sobre la materia en el Municipio, programas municipales en materia de atención y participación de las mujeres, con apego a las políticas nacional y estatal en la materia, y proponerlos al Ayuntamiento para su inclusión en los instrumentos de planeación municipal;
 
-Implementar políticas, programas, lineamientos, estrategias y criterios para la ejecución, seguimiento, supervisión y evaluación del cumplimiento de los programas municipales en materia de atención y participación de las mujeres y de igualdad sustantiva entre mujeres y hombres;
+II. Implementar políticas, programas, lineamientos, estrategias y criterios para la ejecución, seguimiento, supervisión y evaluación del cumplimiento de los programas municipales en materia de atención y participación de las mujeres y de igualdad sustantiva entre mujeres y hombres;
 
-Establecer vínculos de coordinación o colaboración, a fin de conformar un sistema municipal para la igualdad sustantiva entre mujeres y hombres, con las dependencias o entidades públicas, federales, estatales o municipales, o con el sector social o privado para promover, fomentar y ejecutar las políticas, programas y acciones contenidos en los programas municipales; así como para promover, proteger y garantizar el respeto y ejercicio pleno de los derechos humanos de las mujeres reconocidos en el marco jurídico que regula la materia;
+III. Establecer vínculos de coordinación o colaboración, a fin de conformar un sistema municipal para la igualdad sustantiva entre mujeres y hombres, con las dependencias o entidades públicas, federales, estatales o municipales, o con el sector social o privado para promover, fomentar y ejecutar las políticas, programas y acciones contenidos en los programas municipales; así como para promover, proteger y garantizar el respeto y ejercicio pleno de los derechos humanos de las mujeres reconocidos en el marco jurídico que regula la materia;
 
-Ejecutar los convenios o cualquier acto jurídico que el Ayuntamiento haya celebrado con instituciones públicas o privadas, nacionales e internacionales, para llevar a cabo programas o proyectos que propicien el desarrollo integral de las mujeres, así como para lograr el cumplimiento del objeto del área;
+IV. Ejecutar los convenios o cualquier acto jurídico que el Ayuntamiento haya celebrado con instituciones públicas o privadas, nacionales e internacionales, para llevar a cabo programas o proyectos que propicien el desarrollo integral de las mujeres, así como para lograr el cumplimiento del objeto del área;
 
-Diseñar y evaluar políticas públicas con perspectiva de igualdad sustantiva entre mujeres y hombres;
+V. Diseñar y evaluar políticas públicas con perspectiva de igualdad sustantiva entre mujeres y hombres;
 
-Impulsar la incorporación de la perspectiva de igualdad sustantiva entre mujeres y hombres, los derechos humanos de las mujeres, así como la no discriminación (sic) contra de las mujeres en la planeación municipal del desarrollo, programación y presupuestación de los egresos del Municipio;
+VI. Impulsar la incorporación de la perspectiva de igualdad sustantiva entre mujeres y hombres, los derechos humanos de las mujeres, así como la no discriminación (sic) contra de las mujeres en la planeación municipal del desarrollo, programación y presupuestación de los egresos del Municipio;
 
-Promover y realizar capacitaciones y campañas para la difusión, concientización y sensibilización acerca de la igualdad sustantiva entre mujeres y hombres, derechos humanos de las mujeres y el desarrollo e integridad de las mismas, dirigidos al personal que atienda víctimas de violencia tanto en el ámbito público como privado, a integrantes del servicio público y a la ciudadanía en general;
+VII. Promover y realizar capacitaciones y campañas para la difusión, concientización y sensibilización acerca de la igualdad sustantiva entre mujeres y hombres, derechos humanos de las mujeres y el desarrollo e integridad de las mismas, dirigidos al personal que atienda víctimas de violencia tanto en el ámbito público como privado, a integrantes del servicio público y a la ciudadanía en general;
 
-Actuar como órgano de consulta, capacitación o asesoría de las dependencias y entidades de la administración pública municipal, así como de las autoridades que así lo requieran y de los sectores social y privado, en materia de políticas públicas de igualdad sustantiva entre mujeres y hombres, derechos humanos de las mujeres, inclusión social y desarrollo para las mujeres, cuando así lo soliciten;
+VIII. Actuar como órgano de consulta, capacitación o asesoría de las dependencias y entidades de la administración pública municipal, así como de las autoridades que así lo requieran y de los sectores social y privado, en materia de políticas públicas de igualdad sustantiva entre mujeres y hombres, derechos humanos de las mujeres, inclusión social y desarrollo para las mujeres, cuando así lo soliciten;
 
-Coordinarse con las autoridades responsables de la procuración e impartición de justicia y de la seguridad pública de la Federación, del Estado y del Municipio, para proponer medidas de prevención del delito, atención y sanción contra cualquier forma de violación de los derechos de las mujeres; protocolos, mecanismos, programas y estrategias en el municipio para prevenir, atender, sancionar y erradicar cualquier tipo de violencia contra las mujeres, sujetándose para ello a los ordenamientos jurídicos internacionales, federales o estatales aplicables en la materia;
+IX. Coordinarse con las autoridades responsables de la procuración e impartición de justicia y de la seguridad pública de la Federación, del Estado y del Municipio, para proponer medidas de prevención del delito, atención y sanción contra cualquier forma de violación de los derechos de las mujeres; protocolos, mecanismos, programas y estrategias en el municipio para prevenir, atender, sancionar y erradicar cualquier tipo de violencia contra las mujeres, sujetándose para ello a los ordenamientos jurídicos internacionales, federales o estatales aplicables en la materia;
 
-Formular e impulsar la integración y participación plena y efectiva de las mujeres en la vida económica, laboral, política, cultural, científica y social del Municipio, en condiciones de igualdad con los hombres;
+X. Formular e impulsar la integración y participación plena y efectiva de las mujeres en la vida económica, laboral, política, cultural, científica y social del Municipio, en condiciones de igualdad con los hombres;
 
-Coordinarse con las dependencias y entidades de la administración pública municipal, para evitar que las campañas de información institucionales incurran en estereotipos de género, lenguaje discriminatorio o violación a los derechos humanos de las mujeres;
+XI. Coordinarse con las dependencias y entidades de la administración pública municipal, para evitar que las campañas de información institucionales incurran en estereotipos de género, lenguaje discriminatorio o violación a los derechos humanos de las mujeres;
 
-Asesorar y orientar en aspectos jurídicos, psicológicos y de capacitación para el empleo a las mujeres que lo soliciten, o bien, canalizar sus peticiones a las instituciones competentes;
+XII. Asesorar y orientar en aspectos jurídicos, psicológicos y de capacitación para el empleo a las mujeres que lo soliciten, o bien, canalizar sus peticiones a las instituciones competentes;
 
-Promover, coordinar, impulsar, efectuar y difundir estudios, investigaciones y publicaciones, acerca de las condiciones de las mujeres en los diversos ámbitos de la sociedad;
+XIII. Promover, coordinar, impulsar, efectuar y difundir estudios, investigaciones y publicaciones, acerca de las condiciones de las mujeres en los diversos ámbitos de la sociedad;
 
-Proponer al Ayuntamiento las reformas a la legislación estatal o a la reglamentación municipal en materia de atención a las mujeres y de igualdad de género, con el fin de apegarse a lo establecido en el marco legal que regule los derechos humanos de las mujeres; y
+XIV. Proponer al Ayuntamiento las reformas a la legislación estatal o a la reglamentación municipal en materia de atención a las mujeres y de igualdad de género, con el fin de apegarse a lo establecido en el marco legal que regule los derechos humanos de las mujeres; y
 
-Las demás previstas en otras leyes y reglamentos.
+XV. Las demás previstas en otras leyes y reglamentos.
 
 #### Capítulo III · DE LA ADMINISTRACIÓN PÚBLICA PARAMUNICIPAL
 
@@ -1623,17 +1623,17 @@ Para los efectos de esta Ley, los organismos descentralizados, cualquiera que se
 
 El Ayuntamiento, con objeto de llevar a cabo una oportuna toma de decisiones y una más eficaz prestación de los servicios públicos, podrá SOLICITAR DEL CONGRESO SU APROBACIÓN PARA crear organismos descentralizados, con personalidad jurídica y patrimonio propios atendiendo al menos a los siguientes aspectos:
 
-Estructura jurídico-administrativa;
+I. Estructura jurídico-administrativa;
 
-Órganos de fiscalización, vigilancia, control y evaluación;
+II. Órganos de fiscalización, vigilancia, control y evaluación;
 
-Descripción clara de los programas y servicios que estarán a cargo del organismo, incluyendo objetivos y metas concretas que se pretendan alcanzar;
+III. Descripción clara de los programas y servicios que estarán a cargo del organismo, incluyendo objetivos y metas concretas que se pretendan alcanzar;
 
-Monto de los recursos que se destinarán a dichos organismos y destino de las utilidades en su caso;
+IV. Monto de los recursos que se destinarán a dichos organismos y destino de las utilidades en su caso;
 
-Efectos económicos y sociales que se pretenden lograr; y
+V. Efectos económicos y sociales que se pretenden lograr; y
 
-Las demás que se regulen en el reglamento que se expida al efecto y sean inherentes a su función.
+VI. Las demás que se regulen en el reglamento que se expida al efecto y sean inherentes a su función.
 
 ###### Artículo 114.
 
@@ -1655,35 +1655,35 @@ Previo estudio que así lo justifique, a efecto de que el Ayuntamiento realice l
 
 La creación de los fideicomisos públicos se sujetará a las siguientes bases:
 
-Contarán con un Director General, un Comité Técnico que fungirá como órgano de gobierno;
+I. Contarán con un Director General, un Comité Técnico que fungirá como órgano de gobierno;
 
-El Ayuntamiento podrá autorizar el incremento del patrimonio de los fideicomisos públicos, previa opinión de los fideicomitentes de los mismos y sus comités técnicos;
+II. El Ayuntamiento podrá autorizar el incremento del patrimonio de los fideicomisos públicos, previa opinión de los fideicomitentes de los mismos y sus comités técnicos;
 
-En los contratos constitutivos de fideicomisos de la Administración Pública Municipal, se deberá reservar a favor del Ayuntamiento la facultad expresa de revocarlos, sin perjuicio de los derechos que correspondan a los fideicomisarios o a terceros, salvo que se trate de fideicomisos constituidos con los gobiernos estatal o federal, por mandato de la Ley o que la naturaleza de sus fines no lo permita;
+III. En los contratos constitutivos de fideicomisos de la Administración Pública Municipal, se deberá reservar a favor del Ayuntamiento la facultad expresa de revocarlos, sin perjuicio de los derechos que correspondan a los fideicomisarios o a terceros, salvo que se trate de fideicomisos constituidos con los gobiernos estatal o federal, por mandato de la Ley o que la naturaleza de sus fines no lo permita;
 
-La modificación o extinción de los fideicomisos públicos, que convenga al interés general, corresponderá al Ayuntamiento, cuando esto suceda se deberá establecer el destino de los bienes fideicomitidos dentro del objeto de creación del fideicomiso;
-
-(F. DE E., P.O. 19 DE JUNIO DE 2015)
-
-Los fideicomisos públicos, a través de su Comité Técnico, deberán rendir al Ayuntamiento un informe trimestral sobre la administración y aplicación de sus recursos; y
+IV. La modificación o extinción de los fideicomisos públicos, que convenga al interés general, corresponderá al Ayuntamiento, cuando esto suceda se deberá establecer el destino de los bienes fideicomitidos dentro del objeto de creación del fideicomiso;
 
 (F. DE E., P.O. 19 DE JUNIO DE 2015)
 
-En los contratos constitutivos de fideicomisos se establecerá la obligación de observar los requisitos y formalidades señalados en esta Ley, para la enajenación de los bienes de propiedad municipal.
+V. Los fideicomisos públicos, a través de su Comité Técnico, deberán rendir al Ayuntamiento un informe trimestral sobre la administración y aplicación de sus recursos; y
+
+(F. DE E., P.O. 19 DE JUNIO DE 2015)
+
+VI. En los contratos constitutivos de fideicomisos se establecerá la obligación de observar los requisitos y formalidades señalados en esta Ley, para la enajenación de los bienes de propiedad municipal.
 
 ###### Artículo 118.
 
 El Comité Técnico deberá estar integrado, por lo menos, con los siguientes propietarios:
 
-El Síndico Municipal o Síndico Segundo, en su caso;
+I. El Síndico Municipal o Síndico Segundo, en su caso;
 
-Un representante de las dependencias o entidades de la Administración Pública Municipal que, de acuerdo con los fines del fideicomiso, deban intervenir;
+II. Un representante de las dependencias o entidades de la Administración Pública Municipal que, de acuerdo con los fines del fideicomiso, deban intervenir;
 
-Un representante de la Tesorería Municipal;
+III. Un representante de la Tesorería Municipal;
 
-Un representante de la Contraloría Municipal, en su caso; y
+IV. Un representante de la Contraloría Municipal, en su caso; y
 
-Un representante del fiduciario.
+V. Un representante del fiduciario.
 
 Por cada miembro propietario del Comité Técnico, habrá un suplente que lo cubrirá en sus ausencias.
 
@@ -1719,43 +1719,43 @@ Dos o más Municipios vecinos podrán convenir en la designación de un Cronista
 
 Son funciones y atribuciones del Cronista Municipal, las siguientes:
 
-Registrar literaria y documentalmente los personajes y acontecimientos relevantes de la comunidad;
+I. Registrar literaria y documentalmente los personajes y acontecimientos relevantes de la comunidad;
 
-Elaborar escritos referentes a la vida e historia de la comunidad;
+II. Elaborar escritos referentes a la vida e historia de la comunidad;
 
-Colaborar en la sistematización y difusión del acervo documental del Archivo Histórico del Ayuntamiento;
+III. Colaborar en la sistematización y difusión del acervo documental del Archivo Histórico del Ayuntamiento;
 
-Fungir como investigador, asesor, promotor y expositor de la cultura de la comunidad municipal;
+IV. Fungir como investigador, asesor, promotor y expositor de la cultura de la comunidad municipal;
 
-Elaborar monografías de la vida institucional del Municipio, para crear conciencia cívica, fortalecer la identidad y el arraigo local de los ciudadanos;
+V. Elaborar monografías de la vida institucional del Municipio, para crear conciencia cívica, fortalecer la identidad y el arraigo local de los ciudadanos;
 
 *REFORMADA, P.O. 22 DE ENERO DE 2018*
 
-Proponer la creación, modificación o cambio de himnos y lemas del Municipio;
+VI. Proponer la creación, modificación o cambio de himnos y lemas del Municipio;
 
-Coadyuvar en el fomento y difusión de eventos culturales, tradiciones y costumbres locales o regionales;
+VII. Coadyuvar en el fomento y difusión de eventos culturales, tradiciones y costumbres locales o regionales;
 
-Promover la inserción en los medios de comunicación de noticias, boletines y reportajes sobre el Municipio y sus instituciones;
+VIII. Promover la inserción en los medios de comunicación de noticias, boletines y reportajes sobre el Municipio y sus instituciones;
 
 *REFORMADA, P.O. 7 DE NOVIEMBRE DE 2025*
 
-Emitir opiniones cuando las autoridades así lo requieran sobre acontecimientos históricos del Municipio;
+IX. Emitir opiniones cuando las autoridades así lo requieran sobre acontecimientos históricos del Municipio;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 7 DE NOVIEMBRE DE 2025*
 
-Elaborar el inventario de monumentos arqueológicos, históricos y artísticos localizados en el municipio;
+X. Elaborar el inventario de monumentos arqueológicos, históricos y artísticos localizados en el municipio;
 
 *ADICIONADA, P.O. 7 DE NOVIEMBRE DE 2025*
 
-Opinar sobre la preservación, restauración y modificación de monumentos históricos, edificios, jardines, calles o plazas, con objeto de que conserven su valor histórico y cultural;
+XI. Opinar sobre la preservación, restauración y modificación de monumentos históricos, edificios, jardines, calles o plazas, con objeto de que conserven su valor histórico y cultural;
 
 *ADICIONADA, P.O. 7 DE NOVIEMBRE DE 2025*
 
-Presentar anualmente a la Secretaria del Ayuntamiento, un Plan de Trabajo para el desarrollo de sus funciones; y
+XII. Presentar anualmente a la Secretaria del Ayuntamiento, un Plan de Trabajo para el desarrollo de sus funciones; y
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 7 DE NOVIEMBRE DE 2025*
 
-Las demás que el Ayuntamiento le asigne.
+XIII. Las demás que el Ayuntamiento le asigne.
 
 ###### Artículo 123 BIS.
 
@@ -1779,15 +1779,15 @@ Siempre que se concesione un servicio deberá garantizarse su pago por el térmi
 
 Son modalidades para la prestación de los servicios públicos municipales, las siguientes:
 
-Centralizada: Cuando la Administración Pública Municipal es la única responsable de la prestación del servicio público;
+I. Centralizada: Cuando la Administración Pública Municipal es la única responsable de la prestación del servicio público;
 
-Descentralizada: Cuando la prestación del servicio público se hace a través de una entidad paramunicipal perteneciente a la Administración Pública;
+II. Descentralizada: Cuando la prestación del servicio público se hace a través de una entidad paramunicipal perteneciente a la Administración Pública;
 
-Subrogada: Cuando el Municipio y el Estado celebren un convenio, a fin de que éste último, de manera directa o a través del organismo correspondiente, se haga cargo en forma temporal de uno o algunos servicios públicos municipales, o bien, cuando el Estado celebre convenios con los Municipios para la prestación de servicios públicos de competencia estatal;
+III. Subrogada: Cuando el Municipio y el Estado celebren un convenio, a fin de que éste último, de manera directa o a través del organismo correspondiente, se haga cargo en forma temporal de uno o algunos servicios públicos municipales, o bien, cuando el Estado celebre convenios con los Municipios para la prestación de servicios públicos de competencia estatal;
 
-Concesión: Cuando el Municipio concede a los particulares el derecho para la prestación de un servicio público, en los términos de la presente Ley; y
+IV. Concesión: Cuando el Municipio concede a los particulares el derecho para la prestación de un servicio público, en los términos de la presente Ley; y
 
-Convenios Intermunicipales: Cuando los Municipios, previo acuerdo del Ayuntamiento y con sujeción a la Ley, se coordinan y asocian para la más eficaz prestación de los servicios públicos que les correspondan. Tratándose de la asociación de municipios de dos o más Estados, se deberá contar previamente con la aprobación del Congreso del Estado.
+V. Convenios Intermunicipales: Cuando los Municipios, previo acuerdo del Ayuntamiento y con sujeción a la Ley, se coordinan y asocian para la más eficaz prestación de los servicios públicos que les correspondan. Tratándose de la asociación de municipios de dos o más Estados, se deberá contar previamente con la aprobación del Congreso del Estado.
 
 #### Capítulo II · DE LOS CONVENIOS DE PRESTACIÓN DE SERVICIOS ENTRE EL MUNICIPIO Y EL ESTADO
 
@@ -1797,33 +1797,33 @@ El Municipio previa aprobación del Ayuntamiento, podrá celebrar convenios con 
 
 El Congreso del Estado resolverá cuando el Gobierno Estatal asuma una función o servicio municipal en el caso de que no exista convenio entre el Ejecutivo del Estado y el Municipio respectivo, por considerar que el mismo está imposibilitado para ejercer o prestar la función o servicio municipal en detrimento de su comunidad. En este caso, el procedimiento se sujetará a las bases siguientes:
 
-Será necesaria solicitud aprobada por el Ayuntamiento;
+I. Será necesaria solicitud aprobada por el Ayuntamiento;
 
-Una vez recibida, la Legislatura la turnará a la Comisión respectiva en la que se oirá al Ejecutivo del Estado y al Municipio de que se trate
+II. Una vez recibida, la Legislatura la turnará a la Comisión respectiva en la que se oirá al Ejecutivo del Estado y al Municipio de que se trate
 
-La Comisión respectiva presentará dictamen al Pleno, requiriéndose para su aprobación, la votación de las dos terceras partes de los integrantes de la Legislatura; y
+III. La Comisión respectiva presentará dictamen al Pleno, requiriéndose para su aprobación, la votación de las dos terceras partes de los integrantes de la Legislatura; y
 
-La resolución del Congreso del Estado, se basará en el interés público de garantizar el ejercicio o prestación continua y eficiente de la función o servicio público de que se trate. Para tal efecto, las partes deberán ofrecer todas las pruebas necesarias para determinar la situación real que guarda la prestación del servicio o el ejercicio de la función, sin perjuicio del derecho que a la Comisión dictaminadora le corresponda para recabar todas las pruebas necesarias que estime a fin de normar su criterio.
+IV. La resolución del Congreso del Estado, se basará en el interés público de garantizar el ejercicio o prestación continua y eficiente de la función o servicio público de que se trate. Para tal efecto, las partes deberán ofrecer todas las pruebas necesarias para determinar la situación real que guarda la prestación del servicio o el ejercicio de la función, sin perjuicio del derecho que a la Comisión dictaminadora le corresponda para recabar todas las pruebas necesarias que estime a fin de normar su criterio.
 
 ###### Artículo 127.
 
 Los convenios que el Municipio celebre con el Ejecutivo del Estado a efecto de que éste preste en forma temporal alguno de los servicios públicos municipales, o para que se presten coordinadamente entre el Estado y el Municipio, contendrán, por lo menos, lo siguiente:
 
-La especificación del servicio público, así como las áreas o el territorio del Municipio donde se prestará;
+I. La especificación del servicio público, así como las áreas o el territorio del Municipio donde se prestará;
 
-Las acciones e inversiones a las que se comprometan las partes para la prestación del servicio público;
+II. Las acciones e inversiones a las que se comprometan las partes para la prestación del servicio público;
 
-La forma y condiciones en que se prestará el servicio público;
+III. La forma y condiciones en que se prestará el servicio público;
 
-La dependencia o entidad de la Administración Pública Estatal que tendrá a su cargo la prestación del servicio público objeto del convenio;
+IV. La dependencia o entidad de la Administración Pública Estatal que tendrá a su cargo la prestación del servicio público objeto del convenio;
 
-La forma en que se determinarán las tarifas por la prestación del servicio público, las cuales se destinarán exclusivamente para realizar todas aquellas acciones tendientes al mejoramiento, eficiencia, eficacia y ampliación del mismo;
+V. La forma en que se determinarán las tarifas por la prestación del servicio público, las cuales se destinarán exclusivamente para realizar todas aquellas acciones tendientes al mejoramiento, eficiencia, eficacia y ampliación del mismo;
 
-La observancia de esta Ley y demás disposiciones legales y reglamentarias aplicables, así como a los programas establecidos relativos al servicio público, en cuya formulación deberán participar las partes;
+VI. La observancia de esta Ley y demás disposiciones legales y reglamentarias aplicables, así como a los programas establecidos relativos al servicio público, en cuya formulación deberán participar las partes;
 
-Los medios no jurisdiccionales de resolución de controversias; y
+VII. Los medios no jurisdiccionales de resolución de controversias; y
 
-La vigencia del convenio y las formas de extinción del mismo; las sanciones por el incumplimiento de las obligaciones pactadas por alguna de las partes; así como el Tribunal competente para el caso de controversias en su vigencia, interpretación y aplicación.
+VIII. La vigencia del convenio y las formas de extinción del mismo; las sanciones por el incumplimiento de las obligaciones pactadas por alguna de las partes; así como el Tribunal competente para el caso de controversias en su vigencia, interpretación y aplicación.
 
 #### Capítulo III · DE LA CONCESIÓN DE SERVICIOS PÚBLICOS
 
@@ -1843,13 +1843,13 @@ De conformidad con el acuerdo del Ayuntamiento a que se refiere el artículo ant
 
 La convocatoria debe contener, cuando menos:
 
-La referencia del acuerdo correspondiente del Ayuntamiento;
+I. La referencia del acuerdo correspondiente del Ayuntamiento;
 
-El señalamiento del centro de población o de la región donde se requiera el servicio público;
+II. El señalamiento del centro de población o de la región donde se requiera el servicio público;
 
-La fecha límite para la presentación de la solicitud y documentos necesarios; y
+III. La fecha límite para la presentación de la solicitud y documentos necesarios; y
 
-Los requisitos que deben cumplir los interesados.
+IV. Los requisitos que deben cumplir los interesados.
 
 ###### Artículo 132.
 
@@ -1859,15 +1859,15 @@ No tienen derecho a solicitar la concesión de servicios públicos, las personas
 
 Para los efectos de la presente Ley, el Ayuntamiento exigirá a los solicitantes de las concesiones el cumplimiento de los siguientes requisitos enunciativos, no limitativos:
 
-Testimonio notariado del Acta Constitutiva;
+I. Testimonio notariado del Acta Constitutiva;
 
-Balance general y estados financieros;
+II. Balance general y estados financieros;
 
-Exhibición del poder general de quien represente al solicitante de la concesión, mandato que deberá ser suficiente, general y con facultades para actos de administración y de dominio;
+III. Exhibición del poder general de quien represente al solicitante de la concesión, mandato que deberá ser suficiente, general y con facultades para actos de administración y de dominio;
 
-Organización de la empresa, recursos humanos debidamente capacitados, capacidad técnica y materiales idóneos; y
+IV. Organización de la empresa, recursos humanos debidamente capacitados, capacidad técnica y materiales idóneos; y
 
-Declaración escrita y bajo protesta de decir verdad, de no estar en los supuestos del artículo 132 de la presente Ley.
+V. Declaración escrita y bajo protesta de decir verdad, de no estar en los supuestos del artículo 132 de la presente Ley.
 
 ###### Artículo 134.
 
@@ -1877,23 +1877,23 @@ El Ayuntamiento proporcionará a los interesados, previo el pago de los derechos
 
 La información que proporcionará el Ayuntamiento para el efecto de que los interesados presenten sus solicitudes, deberá comprender, los siguientes aspectos:
 
-Efectos económicos y sociales que se pretendan lograr;
+I. Efectos económicos y sociales que se pretendan lograr;
 
-Objetivos y metas que se persiguen con la prestación del servicio público;
+II. Objetivos y metas que se persiguen con la prestación del servicio público;
 
-Fecha probable de inicio de la prestación del servicio público concesionado;
+III. Fecha probable de inicio de la prestación del servicio público concesionado;
 
-Monto de las tarifas iniciales de operación;
+IV. Monto de las tarifas iniciales de operación;
 
-Descripción de instalación y equipo con que debe iniciarse la prestación del servicio;
+V. Descripción de instalación y equipo con que debe iniciarse la prestación del servicio;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2024*
 
-Lugar de ubicación y periodo de la concesión la cual no debe exceder a siete años y con posibilidad de renovarse por el mismo periodo;
+VI. Lugar de ubicación y periodo de la concesión la cual no debe exceder a siete años y con posibilidad de renovarse por el mismo periodo;
 
-Causas de rescisión; y
+VII. Causas de rescisión; y
 
-Los demás aspectos que el Ayuntamiento considere necesarios.
+VIII. Los demás aspectos que el Ayuntamiento considere necesarios.
 
 ###### Artículo 136.
 
@@ -1903,23 +1903,23 @@ Concluido el período de recepción de solicitudes, el Ayuntamiento, en base a d
 
 Emitida la resolución a que se refiere el artículo anterior, el Ayuntamiento por conducto del Presidente Municipal y el Síndico Municipal o Síndico Segundo en su caso, suscribirán el contrato que acredite la concesión, el cual deberá especificar:
 
-Nombre, razón social y domicilio del concesionario;
+I. Nombre, razón social y domicilio del concesionario;
 
-Identificación del servicio público concesionado;
+II. Identificación del servicio público concesionado;
 
-Identificación del centro de población o región donde se prestará el servicio concesionado;
+III. Identificación del centro de población o región donde se prestará el servicio concesionado;
 
-Tarifa y fórmula matemática para su actualización;
+IV. Tarifa y fórmula matemática para su actualización;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2024*
 
-Vigencia de la concesión, la cual no debe exceder a siete años;
+V. Vigencia de la concesión, la cual no debe exceder a siete años;
 
-Causales de terminación y rescisión de la misma;
+VI. Causales de terminación y rescisión de la misma;
 
-Los medios no jurisdiccionales de resolución de controversias; y
+VII. Los medios no jurisdiccionales de resolución de controversias; y
 
-Las demás disposiciones que el Ayuntamiento considere necesarias.
+VIII. Las demás disposiciones que el Ayuntamiento considere necesarias.
 
 ###### Artículo 138.
 
@@ -1937,29 +1937,29 @@ El concesionario, previamente a la prestación del servicio público, debe trami
 
 Son obligaciones de los concesionarios:
 
-En su caso, cubrir anualmente a la Tesorería Municipal la participación que, sobre las concesiones, le corresponda al Municipio, así como los derechos determinados por las leyes fiscales;
+I. En su caso, cubrir anualmente a la Tesorería Municipal la participación que, sobre las concesiones, le corresponda al Municipio, así como los derechos determinados por las leyes fiscales;
 
-Prestar el servicio público concesionado, atendiendo a las políticas y prioridades del Plan Municipal de Desarrollo y sus programas, con sujeción a las disposiciones legales que correspondan;
+II. Prestar el servicio público concesionado, atendiendo a las políticas y prioridades del Plan Municipal de Desarrollo y sus programas, con sujeción a las disposiciones legales que correspondan;
 
-Prestar el servicio público, sujetándose estrictamente a los términos del contrato de la concesión y disponer del equipo, del personal y de las instalaciones suficientes, para atender adecuadamente las demandas del servicio;
+III. Prestar el servicio público, sujetándose estrictamente a los términos del contrato de la concesión y disponer del equipo, del personal y de las instalaciones suficientes, para atender adecuadamente las demandas del servicio;
 
-Conservar en óptimas condiciones las obras, instalaciones y el equipo, destinados al servicio concesionado, así como hacer las renovaciones y modernizaciones para su prestación conforme a los adelantos técnicos y científicos;
+IV. Conservar en óptimas condiciones las obras, instalaciones y el equipo, destinados al servicio concesionado, así como hacer las renovaciones y modernizaciones para su prestación conforme a los adelantos técnicos y científicos;
 
-Contratar y mantener vigentes seguros contra riesgos, accidentes y siniestros en general, sobre personal, usuarios, equipo e instalaciones;
+V. Contratar y mantener vigentes seguros contra riesgos, accidentes y siniestros en general, sobre personal, usuarios, equipo e instalaciones;
 
-Cumplir con los horarios establecidos por el Ayuntamiento para la prestación del servicio público;
+VI. Cumplir con los horarios establecidos por el Ayuntamiento para la prestación del servicio público;
 
-En su caso, exhibir en lugar visible, en forma permanente, las tarifas autorizadas por el Ayuntamiento y sujetarse a las mismas para el cobro del servicio concesionado;
+VII. En su caso, exhibir en lugar visible, en forma permanente, las tarifas autorizadas por el Ayuntamiento y sujetarse a las mismas para el cobro del servicio concesionado;
 
-Otorgar garantías a favor del Municipio a efecto de asegurar el cumplimiento de sus obligaciones. La clase, el monto y las condiciones de la garantía serán fijados por el Ayuntamiento, atendiendo a la naturaleza del servicio público concesionado;
+VIII. Otorgar garantías a favor del Municipio a efecto de asegurar el cumplimiento de sus obligaciones. La clase, el monto y las condiciones de la garantía serán fijados por el Ayuntamiento, atendiendo a la naturaleza del servicio público concesionado;
 
-Realizar las obras e instalaciones que se requieran para prestar el servicio público, previa la autorización del Ayuntamiento de los estudios y proyectos respectivos. La ejecución de dichas obras e instalaciones, así como la reconstrucción de los mismos, se llevarán a cabo bajo la supervisión técnica del Ayuntamiento;
+IX. Realizar las obras e instalaciones que se requieran para prestar el servicio público, previa la autorización del Ayuntamiento de los estudios y proyectos respectivos. La ejecución de dichas obras e instalaciones, así como la reconstrucción de los mismos, se llevarán a cabo bajo la supervisión técnica del Ayuntamiento;
 
-Custodiar adecuadamente los bienes destinados al servicio público, cuando se extinga la concesión, hasta que el Ayuntamiento tome posesión de las mismas;
+X. Custodiar adecuadamente los bienes destinados al servicio público, cuando se extinga la concesión, hasta que el Ayuntamiento tome posesión de las mismas;
 
-Rendir un informe anual al Ayuntamiento, en el que se señale los alcances y logros realizados con la prestación del servicio, que contenga, además, una síntesis de las quejas recibidas y las acciones realizadas para solventarlas, el estatus en que se encuentran los bienes utilizados para tal fin, cuando proceda, y un balance de la capacidad económica, material y humana para seguir prestando el servicio; y
+XI. Rendir un informe anual al Ayuntamiento, en el que se señale los alcances y logros realizados con la prestación del servicio, que contenga, además, una síntesis de las quejas recibidas y las acciones realizadas para solventarlas, el estatus en que se encuentran los bienes utilizados para tal fin, cuando proceda, y un balance de la capacidad económica, material y humana para seguir prestando el servicio; y
 
-Las demás que establezca el Ayuntamiento.
+XII. Las demás que establezca el Ayuntamiento.
 
 ###### Artículo 141.
 
@@ -1973,61 +1973,61 @@ El concesionario está obligado a iniciar la prestación del servicio público d
 
 Son facultades del Ayuntamiento, respecto de las concesiones de servicios públicos:
 
-Vigilar el cumplimiento de las obligaciones del concesionario y realizar, respecto de las concesiones, las modificaciones que estime convenientes;
+I. Vigilar el cumplimiento de las obligaciones del concesionario y realizar, respecto de las concesiones, las modificaciones que estime convenientes;
 
-Dictar la resolución de terminación de la concesión; y
+II. Dictar la resolución de terminación de la concesión; y
 
-Ocupar temporalmente el servicio público e intervenir en su administración, en los casos en que el concesionario no lo preste eficazmente o se niegue a seguir prestándolo, utilizando la fuerza pública, cuando proceda.
+III. Ocupar temporalmente el servicio público e intervenir en su administración, en los casos en que el concesionario no lo preste eficazmente o se niegue a seguir prestándolo, utilizando la fuerza pública, cuando proceda.
 
 ###### Artículo 144.
 
 Las concesiones de los servicios públicos terminan por cualquiera de las siguientes causas:
 
-Rescisión;
+I. Rescisión;
 
-Revocación;
+II. Revocación;
 
-Cumplimiento del plazo; y
+III. Cumplimiento del plazo; y
 
-Cualquier otra causa prevista en la concesión.
+IV. Cualquier otra causa prevista en la concesión.
 
 ###### Artículo 145.
 
 Las concesiones de servicios públicos pueden ser revocadas por cualquiera de las siguientes causas:
 
-Cuando sin causa justificada a juicio del Ayuntamiento o sin previa autorización por escrito del mismo, se interrumpa, en todo o en parte, el servicio público concesionado;
+I. Cuando sin causa justificada a juicio del Ayuntamiento o sin previa autorización por escrito del mismo, se interrumpa, en todo o en parte, el servicio público concesionado;
 
-Porque se ceda, hipoteque, enajene o de cualquier manera se grave la concesión o alguno de los derechos en ella establecidos, o los bienes afectos o destinados a los servicios públicos, sin la previa autorización por escrito del Ayuntamiento;
+II. Porque se ceda, hipoteque, enajene o de cualquier manera se grave la concesión o alguno de los derechos en ella establecidos, o los bienes afectos o destinados a los servicios públicos, sin la previa autorización por escrito del Ayuntamiento;
 
-Porque se modifique o se altere sustancialmente la naturaleza o condición en que se preste el servicio, las instalaciones o su ubicación, sin previa autorización por escrito del Ayuntamiento;
+III. Porque se modifique o se altere sustancialmente la naturaleza o condición en que se preste el servicio, las instalaciones o su ubicación, sin previa autorización por escrito del Ayuntamiento;
 
-Por dejar de pagar oportunamente las participaciones o los derechos que se hayan fijado en favor del Ayuntamiento, por el otorgamiento de la concesión y refrendo anual de la misma;
+IV. Por dejar de pagar oportunamente las participaciones o los derechos que se hayan fijado en favor del Ayuntamiento, por el otorgamiento de la concesión y refrendo anual de la misma;
 
-Porque no se otorgue la garantía prevista en esta Ley;
+V. Porque no se otorgue la garantía prevista en esta Ley;
 
-Por no iniciar la prestación del servicio público una vez otorgada la concesión, dentro del plazo requerido;
+VI. Por no iniciar la prestación del servicio público una vez otorgada la concesión, dentro del plazo requerido;
 
-Por violaciones a las tarifas o por incumplimiento de alguna de las obligaciones del concesionario; o
+VII. Por violaciones a las tarifas o por incumplimiento de alguna de las obligaciones del concesionario; o
 
-Ser declarado en concurso o quiebra Mercantil.
+VIII. Ser declarado en concurso o quiebra Mercantil.
 
 ###### Artículo 146.
 
 El procedimiento de revocación de las concesiones de servicios públicos se sustanciará y resolverá por el Ayuntamiento, con sujeción a la siguiente norma y al Código Fiscal del Estado de manera supletoria:
 
-Se iniciará de oficio a propuesta del Presidente Municipal o alguno de los Integrantes del Ayuntamiento o a petición de parte;
+I. Se iniciará de oficio a propuesta del Presidente Municipal o alguno de los Integrantes del Ayuntamiento o a petición de parte;
 
-Se notificará la iniciación del procedimiento al concesionario en forma personal, para que manifieste lo que su derecho convenga y ofrezca las pruebas correspondientes, dentro del plazo de diez días hábiles;
+II. Se notificará la iniciación del procedimiento al concesionario en forma personal, para que manifieste lo que su derecho convenga y ofrezca las pruebas correspondientes, dentro del plazo de diez días hábiles;
 
-Vencido el término de la fracción anterior, se abrirá un período probatorio por el plazo de diez días hábiles;
+III. Vencido el término de la fracción anterior, se abrirá un período probatorio por el plazo de diez días hábiles;
 
-Se desahogarán las pruebas ofrecidas en el lugar, día y hora que fije la autoridad municipal;
+IV. Se desahogarán las pruebas ofrecidas en el lugar, día y hora que fije la autoridad municipal;
 
-Se recibirán los alegatos del concesionario, en un término común de tres días;
+V. Se recibirán los alegatos del concesionario, en un término común de tres días;
 
-Se dictará la resolución, por la mayoría de los integrantes del Ayuntamiento, dentro de los diez días hábiles siguientes al vencimiento del plazo para la presentación de alegatos; y
+VI. Se dictará la resolución, por la mayoría de los integrantes del Ayuntamiento, dentro de los diez días hábiles siguientes al vencimiento del plazo para la presentación de alegatos; y
 
-Se notificará personalmente al concesionario la resolución que se emita, la cual deberá estar debidamente fundada y motivada.
+VII. Se notificará personalmente al concesionario la resolución que se emita, la cual deberá estar debidamente fundada y motivada.
 
 ###### Artículo 147.
 
@@ -2059,33 +2059,33 @@ Aprobado y publicado el Plan Municipal de Desarrollo por el Ayuntamiento, éste 
 
 El Plan Municipal de Desarrollo es el instrumento que permite ordenar las políticas mediante la definición de objetivos, estrategias, metas y acciones concretas, que debe contener, como mínimo, los siguientes criterios:
 
-Diagnóstico: Manifestación de un análisis social, económico, político, urbano y regional del entorno del Municipio, con la finalidad de conocer la situación actual para determinar sus fortalezas y debilidades;
+I. Diagnóstico: Manifestación de un análisis social, económico, político, urbano y regional del entorno del Municipio, con la finalidad de conocer la situación actual para determinar sus fortalezas y debilidades;
 
-Visión: Representar lo que el Ayuntamiento pretende que el Municipio llegue a ser en el futuro. Debe ser congruente con el diagnóstico que se realizó, reflejando las fortalezas detectadas y considerando los cambios que se desean realizar;
+II. Visión: Representar lo que el Ayuntamiento pretende que el Municipio llegue a ser en el futuro. Debe ser congruente con el diagnóstico que se realizó, reflejando las fortalezas detectadas y considerando los cambios que se desean realizar;
 
-Misión: Expresar el compromiso que asume el Ayuntamiento para llevar por buen camino su gestión. Debe expresar sus rasgos distintivos como institución, encauzar esfuerzos y motivar al personal para el logro de los objetivos;
+III. Misión: Expresar el compromiso que asume el Ayuntamiento para llevar por buen camino su gestión. Debe expresar sus rasgos distintivos como institución, encauzar esfuerzos y motivar al personal para el logro de los objetivos;
 
-Objetivos estratégicos: Incorporar los medios o procesos a seguir para dar cumplimiento a los objetivos planteados;
+IV. Objetivos estratégicos: Incorporar los medios o procesos a seguir para dar cumplimiento a los objetivos planteados;
 
-Indicadores: Medir el nivel de cumplimiento de los objetivos estratégicos. Cada indicador debe estar ligado a la naturaleza del objetivo y expresarse en términos cuantitativos;
+V. Indicadores: Medir el nivel de cumplimiento de los objetivos estratégicos. Cada indicador debe estar ligado a la naturaleza del objetivo y expresarse en términos cuantitativos;
 
-Metas: Consideraciones de lo que se quiere alcanzar y el tiempo para lograrlo. Se debe establecer una meta cuantitativa, el plazo para lograrla, determinar la frecuencia de medición del avance del indicador, realizar el monitoreo y aplicar, en caso de desviaciones, las medidas correctivas oportunas; y
+VI. Metas: Consideraciones de lo que se quiere alcanzar y el tiempo para lograrlo. Se debe establecer una meta cuantitativa, el plazo para lograrla, determinar la frecuencia de medición del avance del indicador, realizar el monitoreo y aplicar, en caso de desviaciones, las medidas correctivas oportunas; y
 
-Proyectos estratégicos: Establecer las acciones concretas a realizar para poder cumplir con los objetivos programados, que deben indicar fecha de inicio y de terminación, límites definidos en cuanto a componentes y asignación de recursos humanos, materiales y financieros.
+VII. Proyectos estratégicos: Establecer las acciones concretas a realizar para poder cumplir con los objetivos programados, que deben indicar fecha de inicio y de terminación, límites definidos en cuanto a componentes y asignación de recursos humanos, materiales y financieros.
 
 ###### Artículo 153.
 
 El Plan Municipal de Desarrollo debe considerar, como mínimo, los siguientes apartados:
 
-Desarrollo Institucional: Debe contener aspectos relacionados con la administración del patrimonio municipal, vinculación y asociación del Municipio con los actores sociales, profesionalización de los servidores públicos, sistemas innovadores administrativos, marco normativo básico y actualizado, sistema eficiente de transparencia, acciones de fortalecimiento de la seguridad pública, entre otros;
+I. Desarrollo Institucional: Debe contener aspectos relacionados con la administración del patrimonio municipal, vinculación y asociación del Municipio con los actores sociales, profesionalización de los servidores públicos, sistemas innovadores administrativos, marco normativo básico y actualizado, sistema eficiente de transparencia, acciones de fortalecimiento de la seguridad pública, entre otros;
 
-Desarrollo Económico: Debe contener aspectos como la innovación económica, promoción de las vocaciones productivas, promoción de la capacitación para el empleo, promoción del turismo y actividades agropecuarias, industria, comercio y servicios;
+II. Desarrollo Económico: Debe contener aspectos como la innovación económica, promoción de las vocaciones productivas, promoción de la capacitación para el empleo, promoción del turismo y actividades agropecuarias, industria, comercio y servicios;
 
-Desarrollo Social: Debe contener aspectos como la prestación de los servicios públicos, el deporte y la recreación; promoción de la equidad de género y protección de grupos vulnerables; fomento a la salud pública, calidad educativa, vivienda digna, formación ciudadana, promoción de la cultura, preservación del patrimonio arqueológico y combate a la pobreza en el ámbito de su respectiva competencia, protección de los derechos humanos;
+III. Desarrollo Social: Debe contener aspectos como la prestación de los servicios públicos, el deporte y la recreación; promoción de la equidad de género y protección de grupos vulnerables; fomento a la salud pública, calidad educativa, vivienda digna, formación ciudadana, promoción de la cultura, preservación del patrimonio arqueológico y combate a la pobreza en el ámbito de su respectiva competencia, protección de los derechos humanos;
 
-Desarrollo Ambiental Sustentable: Debe contener aspectos como protección de los recursos naturales en el ámbito de sus competencias; promoción de la educación ambiental; uso, disposición y tratamiento final de residuos; uso, disposición y tratamiento del agua en el ámbito de sus competencias; cuidado y responsabilidad del otorgamiento y uso del suelo; y
+IV. Desarrollo Ambiental Sustentable: Debe contener aspectos como protección de los recursos naturales en el ámbito de sus competencias; promoción de la educación ambiental; uso, disposición y tratamiento final de residuos; uso, disposición y tratamiento del agua en el ámbito de sus competencias; cuidado y responsabilidad del otorgamiento y uso del suelo; y
 
-Obras Públicas Proyectadas: Debe contener en catálogo la descripción de las obras a ejecutar, los aspectos financieros y el cronograma de realización de dichas obras durante todo el tiempo de gestión del Ayuntamiento.
+V. Obras Públicas Proyectadas: Debe contener en catálogo la descripción de las obras a ejecutar, los aspectos financieros y el cronograma de realización de dichas obras durante todo el tiempo de gestión del Ayuntamiento.
 
 Las dependencias encargadas de su ejecución elaborarán los programas operativos anuales para actualizarlo a las necesidades y realidades del Municipio.
 
@@ -2119,65 +2119,65 @@ El Municipio, previa aprobación de su Ayuntamiento, podrá convenir y acordar c
 
 El Municipio podrá celebrar convenios de coordinación o colaboración administrativa con otro o varios Municipios, con los Gobiernos Federal y Estatal, para los siguientes fines:
 
-La coordinación en conjunto con el Ejecutivo del Estado o con el Ejecutivo Federal;
+I. La coordinación en conjunto con el Ejecutivo del Estado o con el Ejecutivo Federal;
 
-La constitución y el funcionamiento de Concejos Intermunicipales de Colaboración para la planeación y ejecución de programas y acciones de interés mutuo;
+II. La constitución y el funcionamiento de Concejos Intermunicipales de Colaboración para la planeación y ejecución de programas y acciones de interés mutuo;
 
-La adquisición en común de materiales, equipo e instalaciones para los servicios municipales;
+III. La adquisición en común de materiales, equipo e instalaciones para los servicios municipales;
 
-La adquisición de bienes y servicios por medio de convenios marco o compras consolidadas que le representen mejores condiciones de compra;
+IV. La adquisición de bienes y servicios por medio de convenios marco o compras consolidadas que le representen mejores condiciones de compra;
 
-El uso de sistemas electrónicos de Compras Públicas;
+V. El uso de sistemas electrónicos de Compras Públicas;
 
-La contratación en común de servicios de información, servicios de mantenimiento o de asesoría técnica especializada;
+VI. La contratación en común de servicios de información, servicios de mantenimiento o de asesoría técnica especializada;
 
-La ejecución y el mantenimiento de obra pública;
+VII. La ejecución y el mantenimiento de obra pública;
 
-La promoción de las actividades turísticas y económicas; y
+VIII. La promoción de las actividades turísticas y económicas; y
 
-Los demás que consideren convenientes, en cumplimiento de las disposiciones de la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado, la presente Ley y los reglamentos respectivos.
+IX. Los demás que consideren convenientes, en cumplimiento de las disposiciones de la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado, la presente Ley y los reglamentos respectivos.
 
 ###### Artículo 159.
 
 Para los efectos de este Capítulo, los Municipios podrán suscribir los siguientes tipos de convenio:
 
-Convenio de Coordinación: Aquel que tenga por objeto la colaboración interinstitucional para mejorar la prestación de un servicio público o el ejercicio de una función, sin que ninguna de las partes ceda a la otra la atribución, en todo o en parte, respecto de la materia correspondiente; y
+I. Convenio de Coordinación: Aquel que tenga por objeto la colaboración interinstitucional para mejorar la prestación de un servicio público o el ejercicio de una función, sin que ninguna de las partes ceda a la otra la atribución, en todo o en parte, respecto de la materia correspondiente; y
 
-Convenio de Asociación con Objeto Común: Aquel en el cual las partes se propongan prestar un servicio público o ejercer alguna de sus funciones de manera conjunta, creando, para tal efecto, un organismo paramunicipal en el cual las partes depositen la totalidad de las atribuciones que les correspondan, en los términos del acuerdo que al efecto adopten.
+II. Convenio de Asociación con Objeto Común: Aquel en el cual las partes se propongan prestar un servicio público o ejercer alguna de sus funciones de manera conjunta, creando, para tal efecto, un organismo paramunicipal en el cual las partes depositen la totalidad de las atribuciones que les correspondan, en los términos del acuerdo que al efecto adopten.
 
 ###### Artículo 160.
 
 Los Municipios, a través de sus Ayuntamientos, podrán celebrar los convenios a que se refiere el artículo 115 fracciones III y IV de la Constitución Política de los Estados Unidos Mexicanos, de conformidad con las bases y los requisitos siguientes:
 
-La comisión correspondiente presentará ante el Ayuntamiento el proyecto del convenio a celebrar, acompañado de la documentación técnica y financiera que acredite la necesidad del mismo y que establezca, entre otros, los métodos de operación y aplicación, el programa de costos y la forma de solventar éstos, así como las causas de terminación, rescisión y suspensión;
+I. La comisión correspondiente presentará ante el Ayuntamiento el proyecto del convenio a celebrar, acompañado de la documentación técnica y financiera que acredite la necesidad del mismo y que establezca, entre otros, los métodos de operación y aplicación, el programa de costos y la forma de solventar éstos, así como las causas de terminación, rescisión y suspensión;
 
-El convenio será aprobado por el Ayuntamiento, en la forma señalada en esta Ley;
+II. El convenio será aprobado por el Ayuntamiento, en la forma señalada en esta Ley;
 
-De ser aprobado el convenio propuesto, en la misma sesión, se nombrará, dentro de las comisiones que intervengan, una comisión de vigilancia, misma que tendrá a su cargo la obligación de dar seguimiento a su ejecución, así como rendir un informe trimestral al Ayuntamiento sobre el funcionamiento de los servicios o funciones objeto del acuerdo. La comisión de vigilancia que para cada convenio sea formada, deberá ser integrada por al menos un Regidor de representación proporcional;
+III. De ser aprobado el convenio propuesto, en la misma sesión, se nombrará, dentro de las comisiones que intervengan, una comisión de vigilancia, misma que tendrá a su cargo la obligación de dar seguimiento a su ejecución, así como rendir un informe trimestral al Ayuntamiento sobre el funcionamiento de los servicios o funciones objeto del acuerdo. La comisión de vigilancia que para cada convenio sea formada, deberá ser integrada por al menos un Regidor de representación proporcional;
 
-Los convenios que se celebren con municipios de otros Estados, deberán ser remitidos al Congreso para su aprobación; y
+IV. Los convenios que se celebren con municipios de otros Estados, deberán ser remitidos al Congreso para su aprobación; y
 
-Los convenios se harán del conocimiento del Ejecutivo del Estado, con el propósito de que sean considerados en los programas de carácter regional y estatal que emprenda éste.
+V. Los convenios se harán del conocimiento del Ejecutivo del Estado, con el propósito de que sean considerados en los programas de carácter regional y estatal que emprenda éste.
 
 ###### Artículo 161.
 
 Los convenios que se celebren entre Municipios y entre éstos y el Ejecutivo Estatal contendrán, por lo menos, lo siguiente:
 
-Las declaraciones y cláusulas que se consideren convenientes, con apego a lo establecido por esta Ley y demás disposiciones aplicables;
+I. Las declaraciones y cláusulas que se consideren convenientes, con apego a lo establecido por esta Ley y demás disposiciones aplicables;
 
-Los instrumentos de cumplimiento del programa y sus fuentes de financiamiento;
+II. Los instrumentos de cumplimiento del programa y sus fuentes de financiamiento;
 
-La figura u organismo que se adopte para la prestación de los servicios públicos, así como su objeto, naturaleza, estructura administrativa y de gobierno;
+III. La figura u organismo que se adopte para la prestación de los servicios públicos, así como su objeto, naturaleza, estructura administrativa y de gobierno;
 
-La forma en que se determinarán las tarifas por la prestación del servicio público, las cuales deberán destinarse exclusivamente a realizar todas aquellas acciones tendientes al mejoramiento, eficiencia, eficacia y ampliación del mismo;
+IV. La forma en que se determinarán las tarifas por la prestación del servicio público, las cuales deberán destinarse exclusivamente a realizar todas aquellas acciones tendientes al mejoramiento, eficiencia, eficacia y ampliación del mismo;
 
-Los sistemas de información e indicadores de desempeño;
+V. Los sistemas de información e indicadores de desempeño;
 
-Los mecanismos de fiscalización, seguimiento, control y evaluación;
+VI. Los mecanismos de fiscalización, seguimiento, control y evaluación;
 
-Sanciones por el incumplimiento, por alguna de las partes, de las obligaciones del convenio; y
+VII. Sanciones por el incumplimiento, por alguna de las partes, de las obligaciones del convenio; y
 
-Medios no jurisdiccionales de resolución de conflictos.
+VIII. Medios no jurisdiccionales de resolución de conflictos.
 
 ### Título OCTAVO · DE LA PARTICIPACIÓN CIUDADANA
 
@@ -2213,17 +2213,17 @@ Las (sic) Contraloría Social no podrá responder a intereses políticos, religi
 
 El Ayuntamiento podrá establecer el reglamento que permita que la Contraloría Social tenga, como mínimo, las siguientes funciones:
 
-Vigilar preventiva y posteriormente la utilización de los recursos públicos;
+I. Vigilar preventiva y posteriormente la utilización de los recursos públicos;
 
-Contribuir a la evaluación de las políticas públicas;
+II. Contribuir a la evaluación de las políticas públicas;
 
-Emitir su opinión para mejorar la eficiencia y la actuación de servidores públicos;
+III. Emitir su opinión para mejorar la eficiencia y la actuación de servidores públicos;
 
-Denunciar ante las autoridades competentes las conductas que consideren que puedan derivar en responsabilidades administrativas, civiles o penales,
+IV. Denunciar ante las autoridades competentes las conductas que consideren que puedan derivar en responsabilidades administrativas, civiles o penales,
 
-Participar en el diseño de políticas que faciliten la participación ciudadana en el fomento de la denuncia de ilícitos para contribuir a combatir la corrupción; y
+V. Participar en el diseño de políticas que faciliten la participación ciudadana en el fomento de la denuncia de ilícitos para contribuir a combatir la corrupción; y
 
-Coordinarse, en su caso, con la Contraloría Municipal y con el Síndico Municipal o Síndico Primero según sea el caso, en las funciones de fiscalización.
+VI. Coordinarse, en su caso, con la Contraloría Municipal y con el Síndico Municipal o Síndico Primero según sea el caso, en las funciones de fiscalización.
 
 El Ayuntamiento y la Administración Pública Municipal deberán facilitar la información necesaria, para el cumplimiento de sus funciones.
 
@@ -2245,11 +2245,11 @@ La Consulta Ciudadana es la institución a través de la cual el Ayuntamiento so
 
 La Audiencia Pública es un instrumento de participación ciudadana por medio del cual cualquier vecino del Municipio podrá:
 
-Proponer al Ayuntamiento y a la Administración Pública Municipal la adopción de determinados acuerdos o la realización de ciertos actos;
+I. Proponer al Ayuntamiento y a la Administración Pública Municipal la adopción de determinados acuerdos o la realización de ciertos actos;
 
-Recibir información de los órganos que integran la Administración Pública Municipal sobre sus actuaciones; y
+II. Recibir información de los órganos que integran la Administración Pública Municipal sobre sus actuaciones; y
 
-Entregar al Ayuntamiento y a la Administración Pública Municipal las peticiones, propuestas o quejas de los habitantes del Municipio en todo lo relacionado con la Administración Pública Municipal.
+III. Entregar al Ayuntamiento y a la Administración Pública Municipal las peticiones, propuestas o quejas de los habitantes del Municipio en todo lo relacionado con la Administración Pública Municipal.
 
 #### Capítulo VI · DE LOS ORGANISMOS DE COLABORACIÓN
 
@@ -2285,13 +2285,13 @@ Los Ayuntamientos podrán expedir las demás normas que deberán observarse en e
 
 El Patrimonio Municipal se constituye por:
 
-Los ingresos que conforman su Hacienda Pública Municipal;
+I. Los ingresos que conforman su Hacienda Pública Municipal;
 
-Los bienes de dominio público y de dominio privado que le correspondan;
+II. Los bienes de dominio público y de dominio privado que le correspondan;
 
-Los derechos y obligaciones creados legítimamente en su favor; y
+III. Los derechos y obligaciones creados legítimamente en su favor; y
 
-Los demás bienes, derechos o aprovechamientos que señalen las leyes y otros ordenamientos legales.
+IV. Los demás bienes, derechos o aprovechamientos que señalen las leyes y otros ordenamientos legales.
 
 ###### Artículo 172.
 
@@ -2303,13 +2303,13 @@ El Patrimonio Municipal es inalienables, imprescriptibles e inembargables, y no 
 
 La Hacienda Pública Municipal se constituirá por los ingresos que se señalan en:
 
-La Ley de Hacienda para los Municipios;
+I. La Ley de Hacienda para los Municipios;
 
-La Ley de Ingresos para los Municipios del Estado;
+II. La Ley de Ingresos para los Municipios del Estado;
 
-Los presupuestos aprobados por el Congreso del Estado; y
+III. Los presupuestos aprobados por el Congreso del Estado; y
 
-Los que así determinen las leyes y decretos federales, estatales y convenios respectivos.
+IV. Los que así determinen las leyes y decretos federales, estatales y convenios respectivos.
 
 ###### Artículo 174.
 
@@ -2393,11 +2393,11 @@ La responsabilidad del Municipio por los daños que con motivo de su actividad a
 
 La Deuda Pública de los Municipios, para los efectos de este Capítulo, está constituida por las obligaciones de pago directas o contingentes, derivadas de financiamiento y a cargo de las dependencias y entidades que conforman la Administración Pública Municipal. Se entiende por financiamiento la contratación de créditos, préstamos o empréstitos derivados de:
 
-La suscripción de títulos de crédito o cualquier otro documento pagadero a plazos;
+I. La suscripción de títulos de crédito o cualquier otro documento pagadero a plazos;
 
-La adquisición de bienes de cualquier tipo, así como la contratación de obras o servicios cuyo pago se pacte a plazos; y
+II. La adquisición de bienes de cualquier tipo, así como la contratación de obras o servicios cuyo pago se pacte a plazos; y
 
-La celebración de actos jurídicos análogos a los anteriores
+III. La celebración de actos jurídicos análogos a los anteriores
 
 ###### Artículo 189.
 
@@ -2427,9 +2427,9 @@ Los financiamientos contratados deberán cumplir con la legislación aplicable y
 
 El Programa de Financiamiento contendrá:
 
-La estimación del financiamiento que requieran las entidades para el ejercicio fiscal de que se trate; y
+I. La estimación del financiamiento que requieran las entidades para el ejercicio fiscal de que se trate; y
 
-Todos los elementos de juicio y datos técnicos que justifiquen que el programa se ajuste a lo establecido en el artículo 117 fracción VIII de la Constitución Política de los Estados Unidos Mexicanos.
+II. Todos los elementos de juicio y datos técnicos que justifiquen que el programa se ajuste a lo establecido en el artículo 117 fracción VIII de la Constitución Política de los Estados Unidos Mexicanos.
 
 Los montos de financiamiento que se contraten se sujetarán a lo aprobado por la Legislatura en el Programa de Financiamiento para el ejercicio fiscal correspondiente.
 
@@ -2445,13 +2445,13 @@ Tratándose de las solicitudes de endeudamiento de los Municipios y de sus organ
 
 La solicitud que los Ayuntamientos presenten al Congreso del Estado, para la autorización de un empréstito contendrá:
 
-Acuerdo del Ayuntamiento con la votación correspondiente;
+I. Acuerdo del Ayuntamiento con la votación correspondiente;
 
-El monto, destino, condiciones y programa de pago del empréstito;
+II. El monto, destino, condiciones y programa de pago del empréstito;
 
-La previsión del empréstito en el programa de financiamiento anual correspondiente; y
+III. La previsión del empréstito en el programa de financiamiento anual correspondiente; y
 
-El aval, garantía solidaria o sustituta, cuando se requiera en los términos de esta Ley.
+IV. El aval, garantía solidaria o sustituta, cuando se requiera en los términos de esta Ley.
 
 ###### Artículo 199.
 
@@ -2469,9 +2469,9 @@ Los Ayuntamientos estarán obligados a llevar un control interno de sus operacio
 
 Los Ayuntamientos deberán solicitar la inscripción de su financiamiento dentro de los 20 días posteriores a la suscripción, para lo cual deberán presentar lo siguiente:
 
-Los datos relacionados con la operación o emisión correspondiente, anexando el instrumento jurídico en el que se haga constar la obligación cuya inscripción se solicita; y
+I. Los datos relacionados con la operación o emisión correspondiente, anexando el instrumento jurídico en el que se haga constar la obligación cuya inscripción se solicita; y
 
-El Decreto mediante el cual la Legislatura hubiese autorizado la contratación del financiamiento y en su caso, la garantía.
+II. El Decreto mediante el cual la Legislatura hubiese autorizado la contratación del financiamiento y en su caso, la garantía.
 
 #### Capítulo VI · DE LOS BIENES MUNICIPALES
 
@@ -2479,15 +2479,15 @@ El Decreto mediante el cual la Legislatura hubiese autorizado la contratación d
 
 Son bienes de dominio público municipal, enunciativamente:
 
-Los de uso común;
+I. Los de uso común;
 
-Los destinados por el Ayuntamiento a un servicio público y los propios que, de hecho, utilice para dichos fines;
+II. Los destinados por el Ayuntamiento a un servicio público y los propios que, de hecho, utilice para dichos fines;
 
-Los muebles municipales que por su naturaleza normalmente no sean sustituibles;
+III. Los muebles municipales que por su naturaleza normalmente no sean sustituibles;
 
-Los monumentos históricos, arqueológicos y artísticos, sean muebles o inmuebles, de propiedad municipal; y
+IV. Los monumentos históricos, arqueológicos y artísticos, sean muebles o inmuebles, de propiedad municipal; y
 
-Las servidumbres, cuando el predio dominante sea uno de los indicados en este artículo.
+V. Las servidumbres, cuando el predio dominante sea uno de los indicados en este artículo.
 
 ###### Artículo 204.
 
@@ -2513,11 +2513,11 @@ El Municipio deberá contar con un registro de los bienes de dominio público el
 
 Los bienes de dominio público del Municipio, podrán ser desincorporados, por acuerdo de las dos terceras partes de los integrantes del Ayuntamiento, cuando por algún motivo dejen de ser útiles para fines de servicio público. Para tales efectos, deberá acompañarse:
 
-Un dictamen técnico que justifique la desincorporación;
+I. Un dictamen técnico que justifique la desincorporación;
 
-Tratándose de inmuebles, un plano de localización de los mismos, en el que se señale la superficie total del inmueble y sus medidas y colindancias; y
+II. Tratándose de inmuebles, un plano de localización de los mismos, en el que se señale la superficie total del inmueble y sus medidas y colindancias; y
 
-La especificación del aprovechamiento que se pretenda dar al bien. Tratándose de inmuebles, dicho aprovechamiento deberá ser compatible con las correspondientes declaratorias de previsiones, reservas, usos y destinos que señalen los planes y programas de Desarrollo Urbano Municipales.
+III. La especificación del aprovechamiento que se pretenda dar al bien. Tratándose de inmuebles, dicho aprovechamiento deberá ser compatible con las correspondientes declaratorias de previsiones, reservas, usos y destinos que señalen los planes y programas de Desarrollo Urbano Municipales.
 
 Cuando la desincorporación tenga como finalidad la enajenación o la constitución del gravamen de los bienes a que se refiere este precepto, cumpliéndose con los requisitos que señala esta Ley, podrán llevarse a cabo en forma simultánea.
 
@@ -2525,13 +2525,13 @@ Cuando la desincorporación tenga como finalidad la enajenación o la constituci
 
 Son bienes de dominio privado municipal, enunciativamente:
 
-Los abandonados, adjudicados al Municipio por la autoridad judicial;
+I. Los abandonados, adjudicados al Municipio por la autoridad judicial;
 
-Los que resulten de la liquidación o extinción de organismos de derecho público municipal;
+II. Los que resulten de la liquidación o extinción de organismos de derecho público municipal;
 
-Los muebles no comprendidos en la fracción III del artículo 203 de esta Ley; y
+III. Los muebles no comprendidos en la fracción III del artículo 203 de esta Ley; y
 
-Los inmuebles o muebles que adquiera el Municipio hasta en tanto no se destinen al uso común, a la prestación de un servicio público, o a alguna de las actividades que se equiparen a ésta, o de hecho se utilicen en estos fines.
+IV. Los inmuebles o muebles que adquiera el Municipio hasta en tanto no se destinen al uso común, a la prestación de un servicio público, o a alguna de las actividades que se equiparen a ésta, o de hecho se utilicen en estos fines.
 
 ###### Artículo 210.
 
@@ -2549,13 +2549,13 @@ Tratándose de la enajenación de bienes inmuebles, así como del gravamen de lo
 
 Para tales efectos, se requerirá que se reúnan los siguientes requisitos.
 
-Que la necesidad de las enajenaciones responda a la ejecución de un programa, cuyo objetivo sea la satisfacción de suelo urbano para vivienda, atendiendo preferentemente a la población urbana y rural de bajos ingresos, o bien, al impulso o fomento de las actividades productivas o de desarrollo social, cívico, deportivo o cultural de sus comunidades;
+I. Que la necesidad de las enajenaciones responda a la ejecución de un programa, cuyo objetivo sea la satisfacción de suelo urbano para vivienda, atendiendo preferentemente a la población urbana y rural de bajos ingresos, o bien, al impulso o fomento de las actividades productivas o de desarrollo social, cívico, deportivo o cultural de sus comunidades;
 
-Que en la solicitud respectiva se especifique el destino que se proyecte dar al producto que se obtenga con la enajenación o gravamen;
+II. Que en la solicitud respectiva se especifique el destino que se proyecte dar al producto que se obtenga con la enajenación o gravamen;
 
-Que se anexe un avalúo expedido por el Departamento Fiduciario de una Institución de Crédito, por la dependencia municipal que corresponda o por Catastro; y
+III. Que se anexe un avalúo expedido por el Departamento Fiduciario de una Institución de Crédito, por la dependencia municipal que corresponda o por Catastro; y
 
-A fin de garantizar las mejores condiciones posibles en cuanto al precio de la venta, ésta se realizará al valor más alto que resulte de los avalúos emitidos por Catastro y por alguna institución financiera que opere en la entidad.
+IV. A fin de garantizar las mejores condiciones posibles en cuanto al precio de la venta, ésta se realizará al valor más alto que resulte de los avalúos emitidos por Catastro y por alguna institución financiera que opere en la entidad.
 
 ###### Artículo 213.
 
@@ -2565,13 +2565,13 @@ El Ayuntamiento puede otorgar en arrendamiento los bienes que integran su patrim
 
 La enajenación onerosa de bienes muebles e inmuebles del Municipio, deberá ser en numerario o especie y se efectuará en subasta pública que garantice al Municipio las mejores condiciones posibles en cuanto a precio de venta, conforme a las siguientes bases:
 
-La convocatoria que deberá contener el precio fijado por el Ayuntamiento y la identificación de los bienes a subastarse, se publicará por una sola vez y con quince días de anticipación, por lo menos, a la fecha señalada para la diligencia de remate, en uno de los periódicos de mayor circulación en el Municipio, en la tabla de avisos del Ayuntamiento y en la Gaceta Municipal;
+I. La convocatoria que deberá contener el precio fijado por el Ayuntamiento y la identificación de los bienes a subastarse, se publicará por una sola vez y con quince días de anticipación, por lo menos, a la fecha señalada para la diligencia de remate, en uno de los periódicos de mayor circulación en el Municipio, en la tabla de avisos del Ayuntamiento y en la Gaceta Municipal;
 
-Será postura legal la que cubra la totalidad del precio fijado y los postores deberán depositar, previamente a la celebración de la diligencia, por lo menos, el veinte por ciento de dicho precio en la Tesorería Municipal; el postor que resulte ganador, perderá la cantidad previamente depositada, en favor del Municipio, si no efectúa el pago total del bien subastado;
+II. Será postura legal la que cubra la totalidad del precio fijado y los postores deberán depositar, previamente a la celebración de la diligencia, por lo menos, el veinte por ciento de dicho precio en la Tesorería Municipal; el postor que resulte ganador, perderá la cantidad previamente depositada, en favor del Municipio, si no efectúa el pago total del bien subastado;
 
-El Síndico Municipal o Síndico Primero, en su caso, declarará fincado el remate y el Ayuntamiento determinará si procede o no aprobarlo. De aprobarse, el mismo acuerdo ordenará que se emita el documento que acredite la propiedad, en caso de inmuebles, que tendrá el carácter de escritura pública, la cual debe inscribirse en el Instituto Registral y Catastral, según sea el caso, a quien haya presentado la postura más alta o la oferta más provechosa a los intereses del Municipio; y
+III. El Síndico Municipal o Síndico Primero, en su caso, declarará fincado el remate y el Ayuntamiento determinará si procede o no aprobarlo. De aprobarse, el mismo acuerdo ordenará que se emita el documento que acredite la propiedad, en caso de inmuebles, que tendrá el carácter de escritura pública, la cual debe inscribirse en el Instituto Registral y Catastral, según sea el caso, a quien haya presentado la postura más alta o la oferta más provechosa a los intereses del Municipio; y
 
-En la diligencia de remate, y en cualquier otra formalidad, se aplicará supletoriamente el Código de Procedimientos Civiles del Estado, sin poder disminuir el valor del bien.
+IV. En la diligencia de remate, y en cualquier otra formalidad, se aplicará supletoriamente el Código de Procedimientos Civiles del Estado, sin poder disminuir el valor del bien.
 
 ###### Artículo 215.
 
@@ -2581,23 +2581,23 @@ El Ayuntamiento, previo el cumplimiento de los requisitos que señala esta Ley, 
 
 Cuando se trate de satisfacer necesidades de suelo para vivienda, el Ayuntamiento se reservará el dominio de los bienes, hasta que se cumplan las siguientes condiciones:
 
-Que se edifique en el inmueble, casa suficientemente apta para habitarse; y
+I. Que se edifique en el inmueble, casa suficientemente apta para habitarse; y
 
-Que se cubra totalmente el precio fijado.
+II. Que se cubra totalmente el precio fijado.
 
 ###### Artículo 217.
 
 En todas las enajenaciones que realice el Ayuntamiento para satisfacer necesidades de suelo para vivienda, quedará constituido de pleno derecho el patrimonio familiar sobre los inmuebles objeto de la enajenación. Para estos efectos, el particular que desee adquirir dichos bienes, deberá acreditar ante las autoridades municipales:
 
-Que es mayor de edad o que está emancipado;
+I. Que es mayor de edad o que está emancipado;
 
-Que es vecino del Municipio;
+II. Que es vecino del Municipio;
 
-La existencia de la familia a cuyo favor se va constituir el patrimonio. La comprobación de los vínculos familiares se hará con las copias certificadas de las Actas del Registro Civil;
+III. La existencia de la familia a cuyo favor se va constituir el patrimonio. La comprobación de los vínculos familiares se hará con las copias certificadas de las Actas del Registro Civil;
 
-El promedio de sus ingresos, para los efectos del plazo de pagos en el contrato de compra-venta correspondiente; y
+IV. El promedio de sus ingresos, para los efectos del plazo de pagos en el contrato de compra-venta correspondiente; y
 
-Que carece de bienes inmuebles.
+V. Que carece de bienes inmuebles.
 
 En todos los casos, el valor de los inmuebles que se enajenan a cada particular para satisfacer necesidades de suelo para vivienda, no deberá exceder del valor máximo que para la constitución del patrimonio familiar señala el Código Civil para el Estado.
 
@@ -2651,31 +2651,31 @@ Las disposiciones administrativas y las circulares surtirán sus efectos a parti
 
 La Gaceta Municipal deberá contener impresos por lo menos los siguientes datos:
 
-La leyenda impresa del "Gobierno Municipal de que se trate”;
+I. La leyenda impresa del "Gobierno Municipal de que se trate”;
 
-El nombre de Gaceta Municipal Oficial;
+II. El nombre de Gaceta Municipal Oficial;
 
-Fecha y número de publicación; y
+III. Fecha y número de publicación; y
 
-Un sumario de su contenido.
+IV. Un sumario de su contenido.
 
 ###### Artículo 224.
 
 Los Reglamentos Municipales tendrán los siguientes propósitos generales:
 
-Establecer la normatividad para los debates al interior del Ayuntamiento y sus resoluciones, reglamentando, como mínimo, las formas, el tiempo y los turnos de la participación de sus integrantes, las medidas disciplinarias y todas las resoluciones emitidas por el Ayuntamiento;
+I. Establecer la normatividad para los debates al interior del Ayuntamiento y sus resoluciones, reglamentando, como mínimo, las formas, el tiempo y los turnos de la participación de sus integrantes, las medidas disciplinarias y todas las resoluciones emitidas por el Ayuntamiento;
 
-Establecer la normatividad para la debida distribución de competencias de las dependencias de la Administración Pública Municipal;
+II. Establecer la normatividad para la debida distribución de competencias de las dependencias de la Administración Pública Municipal;
 
-Establecer los ordenamientos para la más idónea división administrativa y territorial del Municipio;
+III. Establecer los ordenamientos para la más idónea división administrativa y territorial del Municipio;
 
-Crear las disposiciones para preservar el orden público como requerimiento prioritario de la sociedad, en los aspectos de seguridad personal y patrimonial de los habitantes del Municipio, salud pública, preservación del medio ambiente, vialidad, esparcimiento, cultura y demás aspectos fundamentales de la vida comunitaria;
+IV. Crear las disposiciones para preservar el orden público como requerimiento prioritario de la sociedad, en los aspectos de seguridad personal y patrimonial de los habitantes del Municipio, salud pública, preservación del medio ambiente, vialidad, esparcimiento, cultura y demás aspectos fundamentales de la vida comunitaria;
 
-Establecer las bases para garantizar, en beneficio de la sociedad, la más adecuada prestación de los servicios públicos municipales directamente del Ayuntamiento o a través de concesionarios;
+V. Establecer las bases para garantizar, en beneficio de la sociedad, la más adecuada prestación de los servicios públicos municipales directamente del Ayuntamiento o a través de concesionarios;
 
-Estimular la participación de la comunidad en la gestión municipal; y
+VI. Estimular la participación de la comunidad en la gestión municipal; y
 
-Determinar las sanciones que procedan por las infracciones a los reglamentos.
+VII. Determinar las sanciones que procedan por las infracciones a los reglamentos.
 
 ###### Artículo 225.
 
@@ -2693,29 +2693,29 @@ Corresponde al Ayuntamiento regular lo referente a la administración, organizac
 
 Para la aprobación y expedición de los reglamentos municipales, el Ayuntamiento debe sujetarse a las disposiciones del presente Título y a las siguientes bases generales:
 
-Que los ordenamientos respeten los derechos humanos y sus garantías, consagradas en la Constitución Política de los Estados Unidos Mexicanos y en la Constitución Política del Estado, así como los derechos humanos;
+I. Que los ordenamientos respeten los derechos humanos y sus garantías, consagradas en la Constitución Política de los Estados Unidos Mexicanos y en la Constitución Política del Estado, así como los derechos humanos;
 
-Que los ordenamientos sean congruentes y no contravengan o invadan disposiciones o competencias federales o estatales;
+II. Que los ordenamientos sean congruentes y no contravengan o invadan disposiciones o competencias federales o estatales;
 
-Que tengan como propósito fundamental la seguridad, el bienestar y la tranquilidad de la población;
+III. Que tengan como propósito fundamental la seguridad, el bienestar y la tranquilidad de la población;
 
-Que su aplicación fortalezca al Gobierno Municipal;
+IV. Que su aplicación fortalezca al Gobierno Municipal;
 
 *REFORMADA, P.O. 22 DE ENERO DE 2018*
 
-Informar a la comunidad del inicio del proceso de la consulta pública especificando los principales cambios del Reglamento Municipal o la iniciativa del Reglamento. El aviso deberá ser publicado el Periódico Oficial, así mismo en dos de los diarios de mayor circulación en la entidad, durante 2-dos días consecutivos y deberá cumplir con un tamaño mínimo de un octavo de página.
+V. Informar a la comunidad del inicio del proceso de la consulta pública especificando los principales cambios del Reglamento Municipal o la iniciativa del Reglamento. El aviso deberá ser publicado el Periódico Oficial, así mismo en dos de los diarios de mayor circulación en la entidad, durante 2-dos días consecutivos y deberá cumplir con un tamaño mínimo de un octavo de página.
 
 El aviso del inicio de la consulta pública también podrá hacerse en los medios electrónicos y redes sociales.
 
 Las iniciativas o reformas a los Reglamentos estarán disponibles para la consulta pública durante un plazo de 15-quince días hábiles como mínimo, en las oficinas de la autoridad municipal, así como en sus respectivos portales de internet, durante dicho plazo los interesados podrán presentar por escrito a las autoridades competentes, los planteamientos que consideren respecto de la iniciativa del Reglamento Municipal o reformas, los planteamientos deberán estar fundamentados y consignar domicilio para oír y recibir notificaciones.
 
-Que en su articulado se incluya la formación y funcionamiento de unidades administrativas municipales, responsables de la inspección y vigilancia del cumplimiento de los reglamentos, así como de la aplicación de sanciones cuando proceda;
+VI. Que en su articulado se incluya la formación y funcionamiento de unidades administrativas municipales, responsables de la inspección y vigilancia del cumplimiento de los reglamentos, así como de la aplicación de sanciones cuando proceda;
 
-Que la normatividad de la administración y de los servicios públicos municipales tengan como propósito primordial la eficiencia de los mismos y el mejoramiento general de la población del Municipio;
+VII. Que la normatividad de la administración y de los servicios públicos municipales tengan como propósito primordial la eficiencia de los mismos y el mejoramiento general de la población del Municipio;
 
-Que esté prevista la más idónea difusión de sus principales ordenamientos; y
+VIII. Que esté prevista la más idónea difusión de sus principales ordenamientos; y
 
-Que incluyan un Capítulo sobre Recurso de Inconformidad, que permita a los particulares fundamentar sus impugnaciones contra actos de la autoridad.
+IX. Que incluyan un Capítulo sobre Recurso de Inconformidad, que permita a los particulares fundamentar sus impugnaciones contra actos de la autoridad.
 
 Los particulares o las autoridades podrán, independientemente de los recursos administrativos o judiciales que procedan, acudir a denunciar la violación de las bases antes señaladas en la expedición de algún reglamento, al Congreso del Estado, quien podrá, en su caso, solicitar al Ayuntamiento la modificación o derogación de los ordenamientos correspondientes.
 

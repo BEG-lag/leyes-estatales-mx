@@ -84,19 +84,19 @@ Son solidariamente responsables del pago de este Impuesto los enajenantes y las 
 
 Están exentas del pago de este impuesto:
 
-Las operaciones de compra-venta de vehículos usados por cuya enajenación deba pagarse el Impuesto al Valor Agregado;
+I. Las operaciones de compra-venta de vehículos usados por cuya enajenación deba pagarse el Impuesto al Valor Agregado;
 
 *REFORMADA, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-Las adquisiciones entre cónyuges o entre ascendientes o descendientes en línea recta en primer grado;
+II. Las adquisiciones entre cónyuges o entre ascendientes o descendientes en línea recta en primer grado;
 
 *REFORMADA, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-Las adquisiciones que realicen la Federación, el Estado o sus Municipios, a menos que su actividad no corresponda a funciones de servicio público; y,
+III. Las adquisiciones que realicen la Federación, el Estado o sus Municipios, a menos que su actividad no corresponda a funciones de servicio público; y,
 
 *ADICIONADA, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-Las adquisiciones que realicen las agencias distribuidoras de vehículos nuevos, siempre y cuando, reciban a cuenta el vehículo de motor usado por parte del propietario, para que éste adquiera a su nombre un vehículo nuevo en la propia agencia de que se trate.
+IV. Las adquisiciones que realicen las agencias distribuidoras de vehículos nuevos, siempre y cuando, reciban a cuenta el vehículo de motor usado por parte del propietario, para que éste adquiera a su nombre un vehículo nuevo en la propia agencia de que se trate.
 
 #### Capítulo II · IMPUESTO SOBRE TENENCIA O USO DE VEHÍCULOS
 
@@ -278,15 +278,15 @@ Son obligaciones de los contribuyentes de este impuesto además de las señalada
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2017*
 
-Solicitar la inscripción en el Padrón de Contribuyentes del Estado ante el Servicio de Administración Tributaria del Estado de Sinaloa;
+I. Solicitar la inscripción en el Padrón de Contribuyentes del Estado ante el Servicio de Administración Tributaria del Estado de Sinaloa;
 
-Presentar las declaraciones correspondientes aun cuando no se hubieren efectuado erogaciones gravadas.
+II. Presentar las declaraciones correspondientes aun cuando no se hubieren efectuado erogaciones gravadas.
 
 *ADICIONADO, P.O. 25 DE DICIEMBRE DE 2019*
 
 Los contribuyentes deberán proporcionar anexo a la declaración, la información que se precisará en las Reglas de Carácter General que emita para tal efecto el Servicio de Administración Tributaria del Estado de Sinaloa.
 
-Proporcionar los documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto.
+III. Proporcionar los documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto.
 
 ###### Artículo 22.
 
@@ -294,49 +294,49 @@ Proporcionar los documentos e informes que les soliciten las autoridades fiscale
 
 Se exceptúan del pago de este impuesto:
 
-Las erogaciones que se cubran por concepto de:
+I. Las erogaciones que se cubran por concepto de:
 
-\- Participación de los trabajadores en las utilidades de las empresas.
+a). - Participación de los trabajadores en las utilidades de las empresas.
 
-\- Prima vacacional.
+b). - Prima vacacional.
 
-\- Indemnización por riesgo de trabajo que se conceda de acuerdo con las leyes o contratos respectivos;
+c). - Indemnización por riesgo de trabajo que se conceda de acuerdo con las leyes o contratos respectivos;
 
-\- Pensión y jubilación en los casos de invalidez, vejez, cesantía y muerte;
+d). - Pensión y jubilación en los casos de invalidez, vejez, cesantía y muerte;
 
-\- Indemnización por rescisión o terminación de las relaciones de trabajo;
+e). - Indemnización por rescisión o terminación de las relaciones de trabajo;
 
-\- Pago por gastos funerarios;
+f). - Pago por gastos funerarios;
 
-\- Gastos de representación y viáticos efectivamente erogados por cuenta del patrón y debidamente comprobados, en los mismos términos que para deducibilidad requiere la Ley del Impuesto sobre la Renta;
+g). - Gastos de representación y viáticos efectivamente erogados por cuenta del patrón y debidamente comprobados, en los mismos términos que para deducibilidad requiere la Ley del Impuesto sobre la Renta;
 
-\- Pagos a trabajadores domésticos;
+h). - Pagos a trabajadores domésticos;
 
 *REFORMADO, P.O. 13 DE DICIEMBRE DE 2016*
 
-\- Aguinaldo y gratificaciones que perciban los trabajadores de sus patrones durante el año de calendario, hasta el equivalente a una vez el valor diario de la unidad de medida y actualización elevado a 30 días, cuando dichas gratificaciones se otorguen en forma general; y,
+i). - Aguinaldo y gratificaciones que perciban los trabajadores de sus patrones durante el año de calendario, hasta el equivalente a una vez el valor diario de la unidad de medida y actualización elevado a 30 días, cuando dichas gratificaciones se otorguen en forma general; y,
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
 
-Gastos de previsión social hasta por el monto que sean considerados exentos o no gravables, para efectos del Impuesto sobre la Renta.
+j) Gastos de previsión social hasta por el monto que sean considerados exentos o no gravables, para efectos del Impuesto sobre la Renta.
 
-Las erogaciones que efectúen:
+II. Las erogaciones que efectúen:
 
-(DEROGADO, P.O. 28 DE DICIEMBRE DE 2007)
-
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
-
-Instituciones sin fines de lucro que realicen actividades deportivas, culturales o sociales o en cualquiera de sus formas, así como las que promuevan asistencia social en términos de la Ley de Instituciones de Asistencia Privada.
+a) (DEROGADO, P.O. 28 DE DICIEMBRE DE 2007)
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
 
-Agrupaciones de trabajadores, de profesionales y de empresarios;
+b) Instituciones sin fines de lucro que realicen actividades deportivas, culturales o sociales o en cualquiera de sus formas, así como las que promuevan asistencia social en términos de la Ley de Instituciones de Asistencia Privada.
 
-(DEROGADO, P.O. 28 DE DICIEMBRE DE 2007)
+*REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
+
+c) Agrupaciones de trabajadores, de profesionales y de empresarios;
+
+d) (DEROGADO, P.O. 28 DE DICIEMBRE DE 2007)
 
 *REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-\- Partidos, Asociaciones Políticas y Asociaciones Religiosas.
+e). - Partidos, Asociaciones Políticas y Asociaciones Religiosas.
 
 ###### Artículo 23.
 
@@ -364,11 +364,11 @@ Para efecto de este impuesto se entiende por prestación de servicios de hospeda
 
 *REFORMADA, P.O. 13 DE AGOSTO DE 1997*
 
-La prestación de servicios bajo el sistema de tiempo compartido o de cualquier otra denominación mediante el que se conceda el uso, goce y demás derechos que se convengan sobre un bien o parte del mismo, ya sea una unidad cierta, considerada en lo individual o una unidad variable dentro de una clase determinada, durante un período específico, a intervalos previamente establecidos, determinados o determinables, que no sea adquirido en propiedad;
+I. La prestación de servicios bajo el sistema de tiempo compartido o de cualquier otra denominación mediante el que se conceda el uso, goce y demás derechos que se convengan sobre un bien o parte del mismo, ya sea una unidad cierta, considerada en lo individual o una unidad variable dentro de una clase determinada, durante un período específico, a intervalos previamente establecidos, determinados o determinables, que no sea adquirido en propiedad;
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 1996*
 
-La prestación de servicios de paraderos de casa rodantes, móviles o autotransportables, mediante los que se otorga el espacio e instalaciones para estacionamiento temporal de éstas; así como los servicios de campamento a través de los que se otorgan espacio para acampar.
+II. La prestación de servicios de paraderos de casa rodantes, móviles o autotransportables, mediante los que se otorga el espacio e instalaciones para estacionamiento temporal de éstas; así como los servicios de campamento a través de los que se otorgan espacio para acampar.
 
 *REFORMADO, P.O. 13 DE DICIEMBRE DE 2016*
 
@@ -382,11 +382,11 @@ Son sujetos de este impuesto las personas físicas o morales que dentro del Esta
 
 Los sujetos de este impuesto trasladarán su importe en forma expresa y por separado a las personas que reciban los servicios objeto de este impuesto y se causarán en el momento en que ocurra el primero de cualquiera de los siguientes supuestos:
 
-Se efectúen el pago por la prestación de los servicios gravados;
+I. Se efectúen el pago por la prestación de los servicios gravados;
 
-Se hagan exigibles los pagos por la prestación de los servicios gravados; o,
+II. Se hagan exigibles los pagos por la prestación de los servicios gravados; o,
 
-Se expida el comprobante de pago correspondiente.
+III. Se expida el comprobante de pago correspondiente.
 
 Estos incluyen depósitos, anticipos, gastos de toda clase, bienes convencionales y cualquier otro concepto de la misma naturaleza.
 
@@ -446,15 +446,15 @@ Para efectos de este impuesto se entiende que los servicios de hospedaje, se pre
 
 Las personas físicas y morales que presten los servicios de hospedaje señalados, así como las que tengan a su cargo la administración de sistemas de tiempo compartido, su mantenimiento u operación del establecimiento estarán obligados a lo siguiente:
 
-Solicitar su inscripción en el registro estatal de contribuyentes ante la autoridad fiscal que le corresponda dentro de los 15 días siguientes al inicio de sus operaciones, mediante la forma oficial autorizada para tal efecto y proporcionando la información relacionada con su identidad, su domicilio y aquella que le sea solicitada;
+I. Solicitar su inscripción en el registro estatal de contribuyentes ante la autoridad fiscal que le corresponda dentro de los 15 días siguientes al inicio de sus operaciones, mediante la forma oficial autorizada para tal efecto y proporcionando la información relacionada con su identidad, su domicilio y aquella que le sea solicitada;
 
-Trasladar a los usuarios de sus servicios el impuesto correspondiente y enterarlo a las oficinas autorizadas por los períodos y en las fechas a que se refiere el articulo 29;
+II. Trasladar a los usuarios de sus servicios el impuesto correspondiente y enterarlo a las oficinas autorizadas por los períodos y en las fechas a que se refiere el articulo 29;
 
 *REFORMADA, P.O. 13 DE DICIEMBRE DE 2016*
 
-Llevar un registro acorde con sus sistemas de contabilidad en el cual se consigne el monto correspondiente al valor de la contraprestación por los servicios de hospedaje que perciban o se hagan exigibles, donde además se desglosen los servicios accesorios que en su caso se presten;
+III. Llevar un registro acorde con sus sistemas de contabilidad en el cual se consigne el monto correspondiente al valor de la contraprestación por los servicios de hospedaje que perciban o se hagan exigibles, donde además se desglosen los servicios accesorios que en su caso se presten;
 
-Presentar ante las oficinas autorizadas para ello en los términos del Código Fiscal del Estado los avisos respectivos en los casos de cambio de nombre, denominación o razón social, domicilio, traslado, traspaso, clausura, fusión, escisión, liquidación, o transformación de personas morales; suspensión o reanudación de actividades u obligaciones o cualquier otra circunstancia que modifique los datos aportados por el contribuyente contenidos en el documento de inscripción en los plazos señalados por el citado Código Fiscal.
+IV. Presentar ante las oficinas autorizadas para ello en los términos del Código Fiscal del Estado los avisos respectivos en los casos de cambio de nombre, denominación o razón social, domicilio, traslado, traspaso, clausura, fusión, escisión, liquidación, o transformación de personas morales; suspensión o reanudación de actividades u obligaciones o cualquier otra circunstancia que modifique los datos aportados por el contribuyente contenidos en el documento de inscripción en los plazos señalados por el citado Código Fiscal.
 
 *ADICIONADO, P.O. 1 DE NOVIEMBRE DE 2017*
 
@@ -466,11 +466,11 @@ Las personas físicas o morales que en su carácter de intermediarias, promotora
 
 Las autoridades fiscales estatales podrán estimar presuntivamente este impuesto además de los casos señalados en el Código Fiscal del Estado de Sinaloa cuando:
 
-El sujeto de este impuesto, no registre en la contabilidad que deba llevar para efecto de impuestos federales cada uno de los servicios que preste gravados por esta Ley;
+I. El sujeto de este impuesto, no registre en la contabilidad que deba llevar para efecto de impuestos federales cada uno de los servicios que preste gravados por esta Ley;
 
-No proporcione la información que la autoridad fiscal le solicite, su contabilidad, comprobantes, registros y demás documentos que la integren; y,
+II. No proporcione la información que la autoridad fiscal le solicite, su contabilidad, comprobantes, registros y demás documentos que la integren; y,
 
-Se imposibilite, por cualquier medio, el conocimiento de las operaciones de los servicios objeto de este impuesto.
+III. Se imposibilite, por cualquier medio, el conocimiento de las operaciones de los servicios objeto de este impuesto.
 
 ###### Artículo 33.
 
@@ -520,13 +520,13 @@ De igual forma, quedan comprendidos en los juegos con apuestas, aquellos estable
 
 Para los efectos de esta Ley se entiende por:
 
-Concurso, todo evento en el cual sean necesarias habilidades, aptitudes, características literarias, musicales, artísticas, académicas, deportivas o de cualquier otra índole que resulten indispensables para participar en dicho evento y acordes al objetivo del mismo, y de cuya participación tenga como objetivo la obtención de un premio.
+I. Concurso, todo evento en el cual sean necesarias habilidades, aptitudes, características literarias, musicales, artísticas, académicas, deportivas o de cualquier otra índole que resulten indispensables para participar en dicho evento y acordes al objetivo del mismo, y de cuya participación tenga como objetivo la obtención de un premio.
 
-Rifa, lotería o sorteo, todo evento en el cual se participe mediante un boleto, billete, contraseña o cualquier otro comprobante en alguna actividad organizada por persona física, moral o unidades económicas en las que intervenga para la obtención del premio, la suerte.
+II. Rifa, lotería o sorteo, todo evento en el cual se participe mediante un boleto, billete, contraseña o cualquier otro comprobante en alguna actividad organizada por persona física, moral o unidades económicas en las que intervenga para la obtención del premio, la suerte.
 
 No se considerará como premio el reintegro correspondiente al billete que permitió participar en loterías.
 
-Para los efectos de este impuesto, se considera apuesta el monto susceptible de apreciarse en moneda nacional que se arriesga en un juego de los que requieran permiso de conformidad con lo dispuesto en la Ley Federal de Juegos y Sorteos, y su Reglamento, con la posibilidad de obtener o ganar un premio, cuyo monto sumado a la cantidad arriesgada deberá ser superior a ésta.
+III. Para los efectos de este impuesto, se considera apuesta el monto susceptible de apreciarse en moneda nacional que se arriesga en un juego de los que requieran permiso de conformidad con lo dispuesto en la Ley Federal de Juegos y Sorteos, y su Reglamento, con la posibilidad de obtener o ganar un premio, cuyo monto sumado a la cantidad arriesgada deberá ser superior a ésta.
 
 ###### Artículo 34 BIS-2.
 
@@ -536,11 +536,11 @@ Son sujetos de este Impuesto:
 
 *REFORMADA, P.O. 29 DE MARZO DE 2017*
 
-Las personas físicas y las morales que obtengan ingresos por concepto del cobro de premios derivados de rifas, loterías, sorteos, concursos de toda clase y juegos con apuestas, en los términos del Artículo 34 bis de esta Ley.
+I. Las personas físicas y las morales que obtengan ingresos por concepto del cobro de premios derivados de rifas, loterías, sorteos, concursos de toda clase y juegos con apuestas, en los términos del Artículo 34 bis de esta Ley.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MARZO DE 2017*
 
-Las unidades económicas sin personalidad jurídica, que obtengan ingresos derivados del cobro de premios de rifas, loterías, sorteos, concursos de toda clase y juegos con apuestas, en términos del artículo 34 bis de esta Ley.
+II. Las unidades económicas sin personalidad jurídica, que obtengan ingresos derivados del cobro de premios de rifas, loterías, sorteos, concursos de toda clase y juegos con apuestas, en términos del artículo 34 bis de esta Ley.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 29 DE MARZO DE 2017*
 
@@ -548,13 +548,13 @@ Se consideran sujetos de este impuesto, las personas a que alude este artículo,
 
 *REFORMADO, P.O. 29 DE MARZO DE 2017*
 
-Que el evento se desarrolle fuera del Estado y el premio se cobre o entregue en esta entidad federativa.
+a) Que el evento se desarrolle fuera del Estado y el premio se cobre o entregue en esta entidad federativa.
 
 *REFORMADO, P.O. 29 DE MARZO DE 2017*
 
-Que el organizador resida en otra entidad federativa y el billete, boleto, contraseña o cualquier otro comprobante que permita participar en el evento, con independencia de la entidad donde se haya enajenado o distribuido el premio se haga efectivo en el Estado.
+b) Que el organizador resida en otra entidad federativa y el billete, boleto, contraseña o cualquier otro comprobante que permita participar en el evento, con independencia de la entidad donde se haya enajenado o distribuido el premio se haga efectivo en el Estado.
 
-(DEROGADO, P.O. 29 DE MARZO DE 2017)
+c) (DEROGADO, P.O. 29 DE MARZO DE 2017)
 
 ###### Artículo 34 BIS-3.
 
@@ -562,13 +562,13 @@ Que el organizador resida en otra entidad federativa y el billete, boleto, contr
 
 Es base de este Impuesto:
 
-Tratándose de premios en efectivo, el monto total del ingreso por los premios obtenidos.
+I. Tratándose de premios en efectivo, el monto total del ingreso por los premios obtenidos.
 
-Tratándose de premios en especie, el valor con que se promocione cada uno de los premios o en su defecto:
+II. Tratándose de premios en especie, el valor con que se promocione cada uno de los premios o en su defecto:
 
-El valor de la facturación de compra tratándose de bienes muebles.
+a) El valor de la facturación de compra tratándose de bienes muebles.
 
-El valor comercial vigente en el momento de su entrega tratándose de bienes inmuebles.
+b) El valor comercial vigente en el momento de su entrega tratándose de bienes inmuebles.
 
 ###### Artículo 34 BIS-4.
 
@@ -604,11 +604,11 @@ Los retenedores a que se refiere el artículo 34 bis-5 de esta Ley, efectuarán 
 
 Las personas o instituciones que organicen, celebren los eventos o entreguen los premios a que se refiere esta Ley, además de efectuar las retenciones y entero de este impuesto, tendrán las siguientes obligaciones:
 
-Proporcionar al contribuyente que obtenga el premio constancia de retención del impuesto.
+I. Proporcionar al contribuyente que obtenga el premio constancia de retención del impuesto.
 
-Proporcionar cuando se lo solicite el contribuyente constancia de los ingresos por los premios, por los que no se esté obligado al pago del impuesto en los términos de esta Ley.
+II. Proporcionar cuando se lo solicite el contribuyente constancia de los ingresos por los premios, por los que no se esté obligado al pago del impuesto en los términos de esta Ley.
 
-Conservar la documentación comprobatoria relativa a las constancias y retenciones de este impuesto.
+III. Conservar la documentación comprobatoria relativa a las constancias y retenciones de este impuesto.
 
 Se exceptúa de la obligación de retener el impuesto al ganador del premio cuando el mismo se otorgue en bienes muebles distintos al dinero, o inmuebles, en cuyo caso, las personas o instituciones que organicen, celebren los eventos o entreguen los premios, deberán solicitar al ganador constancia de pago del impuesto o en su defecto de haber comparecido ante la autoridad fiscal y celebrado convenio para el pago del impuesto en parcialidades.
 
@@ -640,11 +640,11 @@ Son sujetos de este impuesto las personas físicas, morales o unidades económic
 
 Será base de este Impuesto:
 
-En los de juegos con apuestas, el monto total de las apuestas, una vez disminuido el valor de los premios efectivamente pagados o entregados conforme a las disposiciones aplicables.
+I. En los de juegos con apuestas, el monto total de las apuestas, una vez disminuido el valor de los premios efectivamente pagados o entregados conforme a las disposiciones aplicables.
 
-En los juegos en los que la apuesta se realice mediante fichas, tarjetas, contraseñas, bandas magnéticas, dispositivos electrónicos u objetos similares, que se utilicen para apostar en sustitución de cantidades de dinero y sean aceptadas para esos fines por la persona que realice el juego, el valor total de las cantidades equivalentes en moneda nacional que amparen dichos medios, una vez disminuido el valor de los premios efectivamente pagados o entregados conforme a las disposiciones aplicables.
+II. En los juegos en los que la apuesta se realice mediante fichas, tarjetas, contraseñas, bandas magnéticas, dispositivos electrónicos u objetos similares, que se utilicen para apostar en sustitución de cantidades de dinero y sean aceptadas para esos fines por la persona que realice el juego, el valor total de las cantidades equivalentes en moneda nacional que amparen dichos medios, una vez disminuido el valor de los premios efectivamente pagados o entregados conforme a las disposiciones aplicables.
 
-En el caso de concursos, el monto total de los ingresos obtenidos por las inscripciones que permitan participar en el evento, una vez disminuido el valor de los premios efectivamente pagados o entregados conforme a las disposiciones aplicables.
+III. En el caso de concursos, el monto total de los ingresos obtenidos por las inscripciones que permitan participar en el evento, una vez disminuido el valor de los premios efectivamente pagados o entregados conforme a las disposiciones aplicables.
 
 Tratándose de premios en especie, en los eventos a que se refieren las fracciones anteriores de este artículo el monto que se podrá disminuir será el que corresponda al valor con el que se promocione el premio, en su defecto, el valor de facturación, y en ausencia de ambos, el valor que tenga el premio en el mercado, así como las cantidades efectivamente devueltas a los participantes, siempre que las devoluciones se efectúen previo a la realización del evento y éstas se encuentren debidamente registradas en la contabilidad del contribuyente.
 
@@ -680,11 +680,11 @@ Los sujetos obligados al pago del impuesto a que se refiere esta Sección, reali
 
 Las personas físicas, morales o unidades económicas sin personalidad jurídica, que organicen, celebren, enajenen o vendan directamente o a través de terceras personas, billetes, boletos, contraseñas o cualquier otro comprobante que permita participar en los eventos a que se refiere el objeto de los impuestos a que se refiere esta sección, tendrán las siguientes obligaciones:
 
-Solicitar su inscripción en el registro estatal de contribuyentes, utilizando para tales efectos las formas aprobadas.
+I. Solicitar su inscripción en el registro estatal de contribuyentes, utilizando para tales efectos las formas aprobadas.
 
-Presentar ante las autoridades fiscales las declaraciones y pagos correspondientes, los avisos e informes dentro de los plazos y en los lugares señalados para tales efectos.
+II. Presentar ante las autoridades fiscales las declaraciones y pagos correspondientes, los avisos e informes dentro de los plazos y en los lugares señalados para tales efectos.
 
-Conservar a disposición de las autoridades fiscales y exhibir cuando se les solicite, la documentación comprobatoria del pago del impuesto que corresponda.
+III. Conservar a disposición de las autoridades fiscales y exhibir cuando se les solicite, la documentación comprobatoria del pago del impuesto que corresponda.
 
 ###### Artículo 34 BIS-18.
 
@@ -752,13 +752,13 @@ Los operadores de los establecimientos en los que se realicen los juegos con apu
 
 Serán responsables solidarios del impuesto, además del operador del establecimiento en el que se realicen los juegos y concursos o en los que se instalen las máquinas de juegos, cualquiera de las siguientes personas físicas o morales, cuando no sean ellas quienes reciban los pagos del contribuyente:
 
-Las que organicen, administren, exploten o patrocinen los juegos referidos en el artículo 34 TER;
+I. Las que organicen, administren, exploten o patrocinen los juegos referidos en el artículo 34 TER;
 
-Los arrendatarios de los establecimientos en los que se realicen los juegos o concursos a que se refiere el artículo 34 TER;
+II. Los arrendatarios de los establecimientos en los que se realicen los juegos o concursos a que se refiere el artículo 34 TER;
 
-Las que reciban cantidades a fin de permitir a terceros la participación en los juegos objeto del presente impuesto, y
+III. Las que reciban cantidades a fin de permitir a terceros la participación en los juegos objeto del presente impuesto, y
 
-Los propietarios o legítimos poseedores de las máquinas de juegos a que se refiere esta Sección.
+IV. Los propietarios o legítimos poseedores de las máquinas de juegos a que se refiere esta Sección.
 
 #### Capítulo VI · DEL IMPUESTO A CASAS DE EMPEÑO
 
@@ -794,9 +794,9 @@ El pago de este impuesto se efectuará mediante declaración mensual definitiva 
 
 Son obligaciones de los sujetos del impuesto:
 
-Llevar y conservar los registros contables y administrativos de conformidad con las leyes y demás disposiciones aplicables.
+I. Llevar y conservar los registros contables y administrativos de conformidad con las leyes y demás disposiciones aplicables.
 
-Mantener en los establecimientos o sucursales en los cuales se realicen las operaciones o contrataciones materia de este impuesto, las boletas o billetes de empeño y contratos, o cualquier otro documento que sustenten tales operaciones o contrataciones y permitan la plena identificación del deudor prendario incluyendo su domicilio y número telefónico, así como exhibirlos cuando las autoridades competentes lo requieran.
+II. Mantener en los establecimientos o sucursales en los cuales se realicen las operaciones o contrataciones materia de este impuesto, las boletas o billetes de empeño y contratos, o cualquier otro documento que sustenten tales operaciones o contrataciones y permitan la plena identificación del deudor prendario incluyendo su domicilio y número telefónico, así como exhibirlos cuando las autoridades competentes lo requieran.
 
 ### Título SEGUNDO · DE LOS DERECHOS
 
@@ -820,65 +820,65 @@ ACTUALIZACIÓN
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-Legalización de firmas: 1.00
+I. Legalización de firmas: 1.00
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-Certificaciones de firmas en actas constitutivas de Sociedades Cooperativas 0.80
+II. Certificaciones de firmas en actas constitutivas de Sociedades Cooperativas 0.80
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-Certificados de "No adeudo" por concepto de créditos fiscales 0.25
+III. Certificados de "No adeudo" por concepto de créditos fiscales 0.25
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-Certificados de "No adeudo" por concepto de multas 0.25
+IV. Certificados de "No adeudo" por concepto de multas 0.25
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-Certificados del valor fiscal de predios 0.25
+V. Certificados del valor fiscal de predios 0.25
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-Certificados de fechas de pagos de créditos fiscales 0.25
+VI. Certificados de fechas de pagos de créditos fiscales 0.25
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-Copias certificadas de documentos por hoja 0.25
+VII. Copias certificadas de documentos por hoja 0.25
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-Copias simples de los documentos a que se refiere la fracción VI anterior
+VIII. Copias simples de los documentos a que se refiere la fracción VI anterior
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-Duplicados autógrafos al carbón de los mismos documentos a que se refiere la fracción VI anterior 0.05
+IX. Duplicados autógrafos al carbón de los mismos documentos a que se refiere la fracción VI anterior 0.05
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-Copias simples de los documentos a que se refiere la fracción VII anterior, por hoja 0.05
+X. Copias simples de los documentos a que se refiere la fracción VII anterior, por hoja 0.05
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-Duplicados autógrafos al carbón de los mismos documentos a que se refiere la fracción VII anterior, por hoja 0.25
+XI. Duplicados autógrafos al carbón de los mismos documentos a que se refiere la fracción VII anterior, por hoja 0.25
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-Testimonios notariales por hoja 3.00
+XII. Testimonios notariales por hoja 3.00
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-Autorización libros Protocolo
+XIII. Autorización libros Protocolo
 
 Notariales 5.00
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2017*
 
-Certificado de Validación de Pedimento de Importación Definitiva. 1.0
+XIV. Certificado de Validación de Pedimento de Importación Definitiva. 1.0
 
 *ADICIONADA, P.O. 22 DE DICIEMBRE DE 2017*
 
-Cualquiera otra constancia que se expida. 1.0
+XV. Cualquiera otra constancia que se expida. 1.0
 
 *REFORMADO, P.O. 22 DE DICIEMBRE DE 2017*
 
@@ -890,19 +890,19 @@ Para la legalización de firmas, expedición de certificados, de copias de docum
 
 No se causan los derechos a que se refiere este Capítulo:
 
-Los certificados, copias certificadas o copias simples al carbón que estén gravadas expresamente en otros Capítulos de esta Ley;
+I. Los certificados, copias certificadas o copias simples al carbón que estén gravadas expresamente en otros Capítulos de esta Ley;
 
 *REFORMADA, P.O. 18 DE AGOSTO DE 2003*
 
-Las certificaciones que hagan y las copias certificadas o copias simples que expidan las autoridades judiciales, con excepción de la información proporcionada en los términos señalados en el Capítulo XIII del Título Segundo de esta Ley;
+II. Las certificaciones que hagan y las copias certificadas o copias simples que expidan las autoridades judiciales, con excepción de la información proporcionada en los términos señalados en el Capítulo XIII del Título Segundo de esta Ley;
 
-Las copias certificadas que se expidan a quejosos para ser exhibidas en juicios de amparo promovidos contra actos de las autoridades del Estado.
+III. Las copias certificadas que se expidan a quejosos para ser exhibidas en juicios de amparo promovidos contra actos de las autoridades del Estado.
 
 En la copia certificada deberá expresarse que su expedición se hace para ser presentada como prueba en el juicio de amparo respectivo; y
 
 *REFORMADA, P.O. 18 DE AGOSTO DE 2003*
 
-Los certificados de insolvencia.
+IV. Los certificados de insolvencia.
 
 #### Capítulo II · DERECHOS POR LOS SERVICIOS QUE PRESTA EL INSTITUTO CATASTRAL DEL ESTADO DE SINALOA
 
@@ -924,73 +924,73 @@ ACTUALIZACIÓN
 
 CONCEPTO
 
-Por la certificación:
+I. Por la certificación:
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
 
-\- Del nombre del propietario o poseedor de un predio 0.40
+a). - Del nombre del propietario o poseedor de un predio 0.40
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
 
-\- Del valor catastral de un predio 0.40
+b). - Del valor catastral de un predio 0.40
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
 
-\- De un predio en que se señalen colindancias y medidas 0.65
+c). - De un predio en que se señalen colindancias y medidas 0.65
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
 
-\- En la que se señale la superficie catastral de un predio 0.40
+d). - En la que se señale la superficie catastral de un predio 0.40
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
 
-\- En que se indiquen antecedentes de propiedad 0.85
+e). - En que se indiquen antecedentes de propiedad 0.85
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
 
-\- De un predio en que se señalen nombre del propietario o poseedor, ubicación, valor catastral, medidas, colindancias y superficie 1.00
+f). - De un predio en que se señalen nombre del propietario o poseedor, ubicación, valor catastral, medidas, colindancias y superficie 1.00
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
 
-\- De un predio en que se señalen nombre del propietario o poseedor, ubicación, valor catastral, medidas y colindancias, superficie y antecedentes de propiedad 1.40
+g). - De un predio en que se señalen nombre del propietario o poseedor, ubicación, valor catastral, medidas y colindancias, superficie y antecedentes de propiedad 1.40
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
 
-\- De predios cancelados 0.35
+h). - De predios cancelados 0.35
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
 
-\- De no propiedad 0.50
+i). - De no propiedad 0.50
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
 
-\- De documentos catastrales por hoja 0.50
+j). - De documentos catastrales por hoja 0.50
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
 
-\- Del valor catastral proporcional de una fracción de predio 0.35
+k). - Del valor catastral proporcional de una fracción de predio 0.35
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
 
-\- De ubicación del predio 0.35
+l). - De ubicación del predio 0.35
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
 
 II).- De planos catastrales 3.00
 
-Por la expedición:
+II. Por la expedición:
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
 
-\- De copias fotostáticas de documentos catastrales, por hoja 0.50
+a). - De copias fotostáticas de documentos catastrales, por hoja 0.50
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
 
-\- De copias mecanografiadas de documentos catastrales, por hoja 0.35
+b). - De copias mecanografiadas de documentos catastrales, por hoja 0.35
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
 
-\- De copias heliográficas o fotográficas de planos del Estado y Municipios:
+c). - De copias heliográficas o fotográficas de planos del Estado y Municipios:
 
 1.- A escala de 1:500,000 3.00
 
@@ -998,7 +998,7 @@ Por la expedición:
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
 
-\- De copias heliográficas de planos de manzana:
+d). - De copias heliográficas de planos de manzana:
 
 1.- Tamaño 54x35 Cms. 1.50
 
@@ -1010,11 +1010,11 @@ Por la expedición:
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
 
-\- De copias heliográficas o fotostáticas de planos para los municipios o poblaciones, por cada decímetro cuadrado o fracción 0.30
+e). - De copias heliográficas o fotostáticas de planos para los municipios o poblaciones, por cada decímetro cuadrado o fracción 0.30
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
 
-\- De calcas de planos a tinta con señalamientos de linderos, medidas y superficie:
+f). - De calcas de planos a tinta con señalamientos de linderos, medidas y superficie:
 
 1.- Por cada decímetro cuadrado o fracción. 0.45
 
@@ -1022,15 +1022,15 @@ Por la expedición:
 
 *ADICIONADO, P.O. 28 DE DICIEMBRE DE 2007*
 
-\- De copias heliográficas de planos de zonas catastrales, por cada decímetro cuadrado o fracción 0.20
+g). - De copias heliográficas de planos de zonas catastrales, por cada decímetro cuadrado o fracción 0.20
 
 *ADICIONADO, P.O. 28 DE DICIEMBRE DE 2007*
 
-\- De informaciones catastrales 2.50
+h). - De informaciones catastrales 2.50
 
 *ADICIONADO, P.O. 28 DE DICIEMBRE DE 2007*
 
-\- Por el otorgamiento de productos aerofotogramétricos:
+i). - Por el otorgamiento de productos aerofotogramétricos:
 
 1.- Por la expedición de copias:
 
@@ -1090,9 +1090,9 @@ En original impreso (altimetría, banquetas, manzanas, construcciones aisladas, 
 
 \- Por copia heliográfica (altimetría, banquetas, manzanas, construcciones aisladas, nomenclatura, hidrografía, carreteras, brechas y veredas) 4.50
 
-Por el señalamiento de linderos, levantamiento, cálculo y dibujo que se soliciten de predios urbanos en poblaciones del Estado, así como de predios en zonas rústicas, se cobrarán los derechos en cada caso, de acuerdo con lo siguiente:
+III. Por el señalamiento de linderos, levantamiento, cálculo y dibujo que se soliciten de predios urbanos en poblaciones del Estado, así como de predios en zonas rústicas, se cobrarán los derechos en cada caso, de acuerdo con lo siguiente:
 
-\- Por predios urbanos:
+a). - Por predios urbanos:
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
 
@@ -1112,7 +1112,7 @@ Catastro, se cobrará, además de la tarifa anterior, una cuota de 1.00
 
 2.- (DEROGADO, P.O. 28 DE DICIEMBRE DE 2007)
 
-\- Por predios rústicos:
+b). - Por predios rústicos:
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
 
@@ -1138,7 +1138,7 @@ Catastro, se cobrará, además de la tarifa anterior, una cuota de 1.00
 
 *ADICIONADO, P.O. 28 DE DICIEMBRE DE 2007*
 
-\- Por predios urbanos en breña:
+c). - Por predios urbanos en breña:
 
 1.- Por levantamiento, cálculo y dibujo:
 
@@ -1148,35 +1148,35 @@ Catastro, se cobrará, además de la tarifa anterior, una cuota de 1.00
 
 \- De 10-00-01 Has. en adelante además de la cuota anterior, se cobrará por hectárea excedente. 5.00
 
-(DEROGADA, P.O. 28 DE DICIEMBRE DE 2007)
+IV. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2007)
 
 *ADICIONADA, P.O. 28 DE DICIEMBRE DE 2007*
 
-Por aviso de cambio al padrón:
+V. Por aviso de cambio al padrón:
 
-\- Por traslado de dominio 2.00
+a). - Por traslado de dominio 2.00
 
-\- Por corrección de datos generales 2.00
-
-*ADICIONADA, P.O. 28 DE DICIEMBRE DE 2007*
-
-Por incorporaciones al sistema:
-
-\- Por incorporación de fraccionamientos se cobrará por lote 2.00
-
-\- Por primeros registros catastrales 2.00
+b). - Por corrección de datos generales 2.00
 
 *ADICIONADA, P.O. 28 DE DICIEMBRE DE 2007*
 
-Por consulta de:
+VI. Por incorporaciones al sistema:
 
-\- Resultado del vuelo aerofotográfico 0.40
+a). - Por incorporación de fraccionamientos se cobrará por lote 2.00
 
-\- De los expedientes de cada predio y/o bases de datos de los mismos 0.40
+b). - Por primeros registros catastrales 2.00
 
-\- Expedientes de planos de cuarteles, manzanas, o de un predio en particular 0.40
+*ADICIONADA, P.O. 28 DE DICIEMBRE DE 2007*
 
-\- Cualquier expediente o información que se realice, respecto de la que guarda el Instituto 0.40
+VII. Por consulta de:
+
+a). - Resultado del vuelo aerofotográfico 0.40
+
+b). - De los expedientes de cada predio y/o bases de datos de los mismos 0.40
+
+c). - Expedientes de planos de cuarteles, manzanas, o de un predio en particular 0.40
+
+d). - Cualquier expediente o información que se realice, respecto de la que guarda el Instituto 0.40
 
 *ADICIONADO, P.O. 22 DE DICIEMBRE DE 2017*
 
@@ -1210,23 +1210,23 @@ CONCEPTO
 
 *REFORMADA, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-Por la expedición de copias certificadas de actas del Registro Civil
+I. Por la expedición de copias certificadas de actas del Registro Civil
 
-\- Por cada hoja de papel autorizado: 1.00
+a). - Por cada hoja de papel autorizado: 1.00
 
-\- Si es inherente a una persona mayor de 60 años se causará sólo el 50% de lo señalado en el inciso anterior.
+b). - Si es inherente a una persona mayor de 60 años se causará sólo el 50% de lo señalado en el inciso anterior.
 
-\- Si son los referidos en la fracción II de este artículo y se solicitan en el mismo acto del registro, se causará el 50% de lo señalado en el inciso a) de esta fracción.
+c). - Si son los referidos en la fracción II de este artículo y se solicitan en el mismo acto del registro, se causará el 50% de lo señalado en el inciso a) de esta fracción.
 
-\- Si se refiere a la misma persona y se solicita en un mismo acto, se descontará a lo señalado en el inciso a) de esta fracción, en función a la cantidad solicitada: el 15% por dos; 20% por tres; 25% por cuatro y 30% por cinco.
+d). - Si se refiere a la misma persona y se solicita en un mismo acto, se descontará a lo señalado en el inciso a) de esta fracción, en función a la cantidad solicitada: el 15% por dos; 20% por tres; 25% por cuatro y 30% por cinco.
 
-Por el registro:
+II. Por el registro:
 
-\- (DEROGADO, P.O. 18 DE MAYO DE 2015)
+a). - (DEROGADO, P.O. 18 DE MAYO DE 2015)
 
-\- (DEROGADO, P.O. 18 DE MAYO DE 2015)
+b). - (DEROGADO, P.O. 18 DE MAYO DE 2015)
 
-\- De matrimonio:
+c). - De matrimonio:
 
 1.- En la Oficina del
 
@@ -1234,7 +1234,7 @@ Registro Civil 3.00
 
 2.- Fuera de la Oficina del Registro Civil 15.00
 
-\- De reconocimiento de Hijos:
+d). - De reconocimiento de Hijos:
 
 1.- En la Oficina del
 
@@ -1242,37 +1242,37 @@ Registro Civil 2.00
 
 2.- Fuera de la Oficina del Registro Civil 4.00
 
-\- De adopción 2.00
+e). - De adopción 2.00
 
-\- De tutela 2.00
+f). - De tutela 2.00
 
-Por la anotación de emancipación. 2.00
+III. Por la anotación de emancipación. 2.00
 
-Por la inscripción:
+IV. Por la inscripción:
 
-\- De ejecutorias que declaren la incapacidad legal para administrar bienes, la ausencia, o la presunción de muerte 3.00
+a). - De ejecutorias que declaren la incapacidad legal para administrar bienes, la ausencia, o la presunción de muerte 3.00
 
-\- Por la cancelación de la inscripción a que se refiere el inciso anterior 3.00
+b). - Por la cancelación de la inscripción a que se refiere el inciso anterior 3.00
 
-\- De rectificaciones de las actas del estado civil 3.00
+c). - De rectificaciones de las actas del estado civil 3.00
 
-\- De resoluciones judiciales que decreten el divorcio 2.00
+d). - De resoluciones judiciales que decreten el divorcio 2.00
 
-\- De actas sobre el estado civil expedidas por autoridades extranjeras 5.00
+e). - De actas sobre el estado civil expedidas por autoridades extranjeras 5.00
 
-Por la certificación de la falta o de la ilegibilidad de actas o libros del Registro Civil 0.50
-
-*ADICIONADA, P.O. 19 DE SEPTIEMBRE DE 2001*
-
-Por la certificación de cada copia fotostática: 1.00
+V. Por la certificación de la falta o de la ilegibilidad de actas o libros del Registro Civil 0.50
 
 *ADICIONADA, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-Por la búsqueda de actas:
+VI. Por la certificación de cada copia fotostática: 1.00
 
-\- Si la solicitud se realiza en las propias oficinas: 1.00
+*ADICIONADA, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-\- Si la solicitud se realiza por conducto de terceros, desde fuera de las oficinas: 3.00
+VII. Por la búsqueda de actas:
+
+a). - Si la solicitud se realiza en las propias oficinas: 1.00
+
+b). - Si la solicitud se realiza por conducto de terceros, desde fuera de las oficinas: 3.00
 
 ###### Artículo 40.
 
@@ -1282,23 +1282,23 @@ No causan los derechos a que se refiere este Capítulo:
 
 *REFORMADA, P.O. 18 DE MAYO DE 2015*
 
-El registro de nacimiento y la expedición de la primera copia certificada del acta que lo constate;
+I. El registro de nacimiento y la expedición de la primera copia certificada del acta que lo constate;
 
-Los certificados de supervivencia que se expidan a los pensionistas o jubilados del Estado, de la Federación o de los Municipios;
+II. Los certificados de supervivencia que se expidan a los pensionistas o jubilados del Estado, de la Federación o de los Municipios;
 
-Los certificados de actas de nacimiento cuando se trate de comprobar la minoría de edad de procesados por delito del orden común;
-
-*REFORMADA, P.O. 19 DE SEPTIEMBRE DE 2001*
-
-Los certificados de actas que soliciten las autoridades judiciales o administrativas, cuando la sociedad o la Hacienda Pública se encuentren interesados en la recabación de tales datos;
+III. Los certificados de actas de nacimiento cuando se trate de comprobar la minoría de edad de procesados por delito del orden común;
 
 *REFORMADA, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-La búsqueda de actas del Registro Civil, siempre que se proporcionen datos precisos que coincidan con los índices respectivos, con los mismos asientos, o bien que la búsqueda se haga por los propios interesados; y,
+IV. Los certificados de actas que soliciten las autoridades judiciales o administrativas, cuando la sociedad o la Hacienda Pública se encuentren interesados en la recabación de tales datos;
+
+*REFORMADA, P.O. 19 DE SEPTIEMBRE DE 2001*
+
+V. La búsqueda de actas del Registro Civil, siempre que se proporcionen datos precisos que coincidan con los índices respectivos, con los mismos asientos, o bien que la búsqueda se haga por los propios interesados; y,
 
 *REFORMADA, P.O. 18 DE MAYO DE 2015*
 
-La certificación de la falta o ilegibilidad de actas o libros del Registro Civil, siempre que el servicio que se solicite sea inherente a una persona mayor de 60 años.
+VI. La certificación de la falta o ilegibilidad de actas o libros del Registro Civil, siempre que el servicio que se solicite sea inherente a una persona mayor de 60 años.
 
 ###### Artículo 41.
 
@@ -1344,43 +1344,43 @@ ACTUALIZACIÓN
 
 CONCEPTO
 
-Por la publicación:
+I. Por la publicación:
 
-\- De edictos, avisos, solicitud de ruta, modificación o ampliación de ésta, aumento de unidades de cualquier otra similar de interés particular, por palabra y por cada publicación 0.05
+a). - De edictos, avisos, solicitud de ruta, modificación o ampliación de ésta, aumento de unidades de cualquier otra similar de interés particular, por palabra y por cada publicación 0.05
 
-\- De convocatorias, balances, liquidaciones y similares, por plana 15.00
+b). - De convocatorias, balances, liquidaciones y similares, por plana 15.00
 
-\- De edictos de remate provenientes de la subsecretaría de Ingresos y de las Oficinas Recaudadoras, por plana 2.50
+c). - De edictos de remate provenientes de la subsecretaría de Ingresos y de las Oficinas Recaudadoras, por plana 2.50
 
-\- Por la plana de Decretos
+d). - Por la plana de Decretos
 
 Municipales 2.00
 
-Por la suscripción:
+II. Por la suscripción:
 
-\- De un año, en el país 20.00
+a). - De un año, en el país 20.00
 
-\- De un año, en el extranjero 40.00
+b). - De un año, en el extranjero 40.00
 
-Por la venta de cada número del
+III. Por la venta de cada número del
 
 Periódico Oficial:
 
-\- Del día 0.20
+a). - Del día 0.20
 
-\- Atrasado, del año corriente 0.30
+b). - Atrasado, del año corriente 0.30
 
-\- Atrasado, de años anteriores 0.40
+c). - Atrasado, de años anteriores 0.40
 
-\- De dos o más secciones, independientemente, de la cuota que proceda conforme a los tres incisos anteriores 0.60
+d). - De dos o más secciones, independientemente, de la cuota que proceda conforme a los tres incisos anteriores 0.60
 
-\- En fotocopia de ediciones agotadas, por páginas 0.20
+e). - En fotocopia de ediciones agotadas, por páginas 0.20
 
-\- De edición especial que contenga leyes encuadernadas, como suplemento 1.00
+f). - De edición especial que contenga leyes encuadernadas, como suplemento 1.00
 
-\- Que contenga la Ley de Ingresos de los Municipios 0.50
+g). - Que contenga la Ley de Ingresos de los Municipios 0.50
 
-Por la venta de cada ejemplar de la
+IV. Por la venta de cada ejemplar de la
 
 Ley de Ingresos y Presupuesto de
 
@@ -1438,9 +1438,9 @@ ACTUALIZACIÓN
 
 CONCEPTO
 
-Por expedición de licencias de manejo, con vigencia de:
+I. Por expedición de licencias de manejo, con vigencia de:
 
-\- Dos años
+a). - Dos años
 
 1.- Chofer 5.50
 
@@ -1450,7 +1450,7 @@ Por expedición de licencias de manejo, con vigencia de:
 
 4.- Aprendiz 5.30
 
-\- Cuatro años
+b). - Cuatro años
 
 1.- Chofer 11.00
 
@@ -1458,19 +1458,19 @@ Por expedición de licencias de manejo, con vigencia de:
 
 3.- Motociclista 10.00
 
-\- (DEROGADO, P.O. 19 DE SEPTIEMBRE DE 2001)
+c). - (DEROGADO, P.O. 19 DE SEPTIEMBRE DE 2001)
 
 *ADICIONADO [N. DE E. CON SUS NUMERALES], P.O. 18 DE FEBRERO DE 2026*
 
-\- Permanente
+d). - Permanente
 
 1.- Automovilista 18.00
 
 2.- Motociclista 18.00
 
-Reposición de licencia por pérdida o deterioro con vigencia de:
+II. Reposición de licencia por pérdida o deterioro con vigencia de:
 
-\- Dos años
+a). - Dos años
 
 1.- Chofer 5.50
 
@@ -1480,7 +1480,7 @@ Reposición de licencia por pérdida o deterioro con vigencia de:
 
 4.- Aprendiz 5.30
 
-\- Cuatro años
+b). - Cuatro años
 
 1.- Chofer 11.00
 
@@ -1488,13 +1488,13 @@ Reposición de licencia por pérdida o deterioro con vigencia de:
 
 3.- Motociclista 10.00
 
-\- (DEROGADO, P.O. 19 DE SEPTIEMBRE DE 2001)
+c). - (DEROGADO, P.O. 19 DE SEPTIEMBRE DE 2001)
 
-Por control vehicular:
+III. Por control vehicular:
 
 *REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 20 DE DICIEMBRE DE 2017*
 
-\- Por la expedición de placas, tarjeta de circulación y calcomanía de refrendo:
+a). - Por la expedición de placas, tarjeta de circulación y calcomanía de refrendo:
 
 1.- Para vehículos de servicio particular 25.00
 
@@ -1516,7 +1516,7 @@ Por control vehicular:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 25 DE DICIEMBRE DE 2019*
 
-\- Por reposición de juegos de placas que impidan la visibilidad de su contenido, robo, extravío o destrucción:
+b). - Por reposición de juegos de placas que impidan la visibilidad de su contenido, robo, extravío o destrucción:
 
 *REFORMADO, P.O. 25 DE DICIEMBRE DE 2002*
 
@@ -1548,11 +1548,11 @@ Estatal 17.00
 
 7.- Para vehículos utilitarios 15.00 todo terreno
 
-\- Por reposición de tarjeta de circulación por pérdida, deterioro o cualquier otra causa: 4.00
+c). - Por reposición de tarjeta de circulación por pérdida, deterioro o cualquier otra causa: 4.00
 
 *REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 20 DE DICIEMBRE DE 2017*
 
-\- Por revalidación anual de tarjeta de circulación y calcomanía de refrendo:
+d). - Por revalidación anual de tarjeta de circulación y calcomanía de refrendo:
 
 1.- Para vehículos de servicio particular 16.00
 
@@ -1570,13 +1570,13 @@ Estatal 17.00
 
 7.- Para vehículos utilitarios 16.00 todo terreno
 
-\- Por la baja de placas 1.00
+e). - Por la baja de placas 1.00
 
-\- Por la expedición de cada permiso para circular sin placas en vehículos de servicio particular, por día: 0.50
+f). - Por la expedición de cada permiso para circular sin placas en vehículos de servicio particular, por día: 0.50
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 25 DE DICIEMBRE DE 2019*
 
-\- Por la baja definitiva del
+g). - Por la baja definitiva del
 
 Registro del Vehículo, de conformidad con el artículo 354 de la Ley de Movilidad
 
@@ -1598,29 +1598,29 @@ Sustentable del Estado de Sinaloa, cuando opere:
 
 4.- Por requerirse para el registro en otra entidad federativa donde vaya a radicar el propietario del vehículo 16.00
 
-Por cada concesión de servicio público de transporte de pasaje y/o carga de ruta o zona 40.00
+IV. Por cada concesión de servicio público de transporte de pasaje y/o carga de ruta o zona 40.00
 
-Por cada cesión o transmisión de concesión y/o permiso de servicio público de transporte de pasaje y/o carga de ruta o zona determinada:
+V. Por cada cesión o transmisión de concesión y/o permiso de servicio público de transporte de pasaje y/o carga de ruta o zona determinada:
 
-\- Por cada cesión de concesión y/o permiso 40.00
+a). - Por cada cesión de concesión y/o permiso 40.00
 
-\- Por cada cesión de concesión y/o permiso entre cónyuges y ascendientes o descendientes en línea recta en primer grado. EXENTO
+b). - Por cada cesión de concesión y/o permiso entre cónyuges y ascendientes o descendientes en línea recta en primer grado. EXENTO
 
-\- Por cada transmisión de concesión y/o permiso. 40.00
+c). - Por cada transmisión de concesión y/o permiso. 40.00
 
-\- por cada trasmisión de concesión y/o permiso entre cónyuges y ascendientes o descendientes en línea recta en primer grado EXENTO
+d). - por cada trasmisión de concesión y/o permiso entre cónyuges y ascendientes o descendientes en línea recta en primer grado EXENTO
 
-Por el refrendo anual de cada concesión de servicio público de transporte de pasaje y/o carga de ruta o zona determinada:
+VI. Por el refrendo anual de cada concesión de servicio público de transporte de pasaje y/o carga de ruta o zona determinada:
 
-\- Por cada unidad de servicio público de transporte de pasaje y/o carga de ruta o zona
+a). - Por cada unidad de servicio público de transporte de pasaje y/o carga de ruta o zona
 
 1.- Si el pago se hace en el mes de diciembre del año inmediato anterior a aquel a que corresponda la revalidación
 
-\- Servicio de taxi 6.00
+a). - Servicio de taxi 6.00
 
-\- Transporte de carga 7.00
+b). - Transporte de carga 7.00
 
-\- Transporte de pasaje urbano y foráneo 10.00
+c). - Transporte de pasaje urbano y foráneo 10.00
 
 2.- Si el pago se hace en los meses de enero o febrero 20.00
 
@@ -1630,7 +1630,7 @@ Si el pago se hace a partir del mes de marzo, se cubrirá la cuota a que se refi
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE OCTUBRE DE 2018*
 
-Por cada permiso eventual de servicio público, por semana:
+VII. Por cada permiso eventual de servicio público, por semana:
 
 1.- Para el transporte de pasajeros 1.00
 
@@ -1642,17 +1642,17 @@ Por cada permiso eventual de servicio público, por semana:
 
 *REFORMADA, P.O. 25 DE DICIEMBRE DE 2019*
 
-Por cada estudio socio- económico que se efectúe de acuerdo a lo previsto por la
+VIII. Por cada estudio socio- económico que se efectúe de acuerdo a lo previsto por la
 
 Ley de Movilidad Sustentable del Estado de Sinaloa 35.00
 
-Por cada examen o certificado médico para justificar el estado del conductor cuando sea necesario 5.00
+IX. Por cada examen o certificado médico para justificar el estado del conductor cuando sea necesario 5.00
 
-Por cada copia certificada de documentos registrados en los archivos de la Dirección
+X. Por cada copia certificada de documentos registrados en los archivos de la Dirección
 
 General de Tránsito, por hoja 0.50
 
-Por la guarda de vehículos en la pensión de Tránsito, por día:
+XI. Por la guarda de vehículos en la pensión de Tránsito, por día:
 
 1.- Camiones y Omnibuses 1.00
 
@@ -1660,9 +1660,9 @@ Por la guarda de vehículos en la pensión de Tránsito, por día:
 
 3.- Motocicletas 0.35
 
-Por el traslado de vehículos automotores con grúa:
+XII. Por el traslado de vehículos automotores con grúa:
 
-\- En zona urbana
+a). - En zona urbana
 
 1.- Automóviles y camionetas 8.00
 
@@ -1672,11 +1672,11 @@ Por el traslado de vehículos automotores con grúa:
 
 Fuera de la zona urbana, además de la cuota señalada se pagará 0.50 veces el valor diario de la Unidad de Medida y Actualización por cada kilómetro de arrastre.
 
-Por revisión de las condiciones físicas de los vehículos de servicio público 2.00
+XIII. Por revisión de las condiciones físicas de los vehículos de servicio público 2.00
 
 *ADICIONADA, P.O. 20 DE DICIEMBRE DE 2017*
 
-Por la búsqueda de información ante autoridades fuera del Estado 1.00
+XIV. Por la búsqueda de información ante autoridades fuera del Estado 1.00
 
 *ADICIONADO, P.O. 25 DE DICIEMBRE DE 2019*
 
@@ -1718,21 +1718,21 @@ ACTUALIZACIÓN
 
 CONCEPTO
 
-Cuando se rehuse la inscripción de un documento, por la inscripción preventiva que establece el Código Civil del Estado, se causará 10.00
+I. Cuando se rehuse la inscripción de un documento, por la inscripción preventiva que establece el Código Civil del Estado, se causará 10.00
 
 En caso de resolución judicial que ordene la inscripción definitiva se compensará el pago efectuado de la inscripción preventiva al pago de la definitiva;
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-Por la inscripción o registro de documentos públicos o privados, de resoluciones judiciales, administrativas o de cualquier otra clase, por medio de las cuales se adquiera, transmita o extinga el dominio o la posesión de bienes inmuebles u otros derechos reales sobre los mismos, se aplicará la tasa de 0.75% sobre la base del valor que resulte mayor entre el declarado en la operación, el avalúo que se utilizó ante las autoridades municipales, estatales y federales para cubrir los impuestos que se hayan causado o el valor catastral, salvo en los siguientes casos:
+II. Por la inscripción o registro de documentos públicos o privados, de resoluciones judiciales, administrativas o de cualquier otra clase, por medio de las cuales se adquiera, transmita o extinga el dominio o la posesión de bienes inmuebles u otros derechos reales sobre los mismos, se aplicará la tasa de 0.75% sobre la base del valor que resulte mayor entre el declarado en la operación, el avalúo que se utilizó ante las autoridades municipales, estatales y federales para cubrir los impuestos que se hayan causado o el valor catastral, salvo en los siguientes casos:
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
 
-\- Tratándose de adquisición de casa habitación cuyo valor catastral en la fecha de la operación no exceda de 7,500 veces el valor diario de la Unidad de Medida y Actualización, los derechos correspondientes se causarán aplicándose la tasa del 0.75% señalada en el párrafo anterior sobre la base del 50% del valor a que se refiere dicho párrafo.
+a). - Tratándose de adquisición de casa habitación cuyo valor catastral en la fecha de la operación no exceda de 7,500 veces el valor diario de la Unidad de Medida y Actualización, los derechos correspondientes se causarán aplicándose la tasa del 0.75% señalada en el párrafo anterior sobre la base del 50% del valor a que se refiere dicho párrafo.
 
 *REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-\- El registro de documentos públicos o privados, de resoluciones judiciales, administrativas o de cualquier otra clase por medio de los cuales se adquiera la propiedad de bienes inmuebles o derechos reales sobre los mismos, por herencia, legado o donación, entre cónyuges y entre ascendientes y descendientes en línea recta, en cualquier grado, por cada uno de los inmuebles, se causarán: 10.00
+b). - El registro de documentos públicos o privados, de resoluciones judiciales, administrativas o de cualquier otra clase por medio de los cuales se adquiera la propiedad de bienes inmuebles o derechos reales sobre los mismos, por herencia, legado o donación, entre cónyuges y entre ascendientes y descendientes en línea recta, en cualquier grado, por cada uno de los inmuebles, se causarán: 10.00
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
 
@@ -1744,7 +1744,7 @@ No son sujetos del pago las solicitudes de registro efectuadas por instituciones
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2016*
 
-Por la inscripción de convenios o contratos de mutuo o crédito y ampliaciones de los mismos que no sean de naturaleza mercantil, con o sin otorgamiento de garantías hipotecarias, prendarias o fiduciarias, se aplicará la tasa del 0.25% sobre el importe del crédito, sin contar para ello los intereses normales, moratorios o refinanciamientos para el pago de los mismos; en ningún caso los derechos serán superiores a 250 veces el valor diario de la Unidad de Medida y Actualización.
+III. Por la inscripción de convenios o contratos de mutuo o crédito y ampliaciones de los mismos que no sean de naturaleza mercantil, con o sin otorgamiento de garantías hipotecarias, prendarias o fiduciarias, se aplicará la tasa del 0.25% sobre el importe del crédito, sin contar para ello los intereses normales, moratorios o refinanciamientos para el pago de los mismos; en ningún caso los derechos serán superiores a 250 veces el valor diario de la Unidad de Medida y Actualización.
 
 *ADICIONADA, P.O. 19 DE SEPTIEMBRE DE 2001*
 
@@ -1756,43 +1756,43 @@ III bis-1.- Por los convenios o contratos de cesión o subrogación de derechos 
 
 *REFORMADA, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-Por la inscripción de contratos o convenios de reconocimiento de adeudo, derivados de contratos de mutuo o crédito ya inscritos con anterioridad, que contengan o no garantías, se causarán: 10.00
+IV. Por la inscripción de contratos o convenios de reconocimiento de adeudo, derivados de contratos de mutuo o crédito ya inscritos con anterioridad, que contengan o no garantías, se causarán: 10.00
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2016*
 
 IV bis.- Por la inscripción de contratos o convenios de reconocimiento de adeudo, que no deriven de contratos de mutuo o créditos ya inscritos con anterioridad, que contengan garantías de cualquier tipo o naturaleza que sean registrables, se causará un derecho del 0.25% del importe del reconocimiento de adeudo sin que los derechos excedan de 250 veces el valor diario de la Unidad de Medida y Actualización.
 
-Por la inscripción de contratos de compra de esperanza se causará 10.00
+V. Por la inscripción de contratos de compra de esperanza se causará 10.00
 
 *REFORMADA, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-Por la inscripción de los contratos en que se pacte o medie condición suspensiva o resolutoria, reserva de propiedad o cualquier otra modalidad que dé lugar a una inscripción complementaria o adicional para el perfeccionamiento del contrato o en su caso cancelación de la reserva de propiedad, se pagará al hacer la primera inscripción con arreglo a la fracción II de este artículo, y al practicarse la inscripción complementaria si ésta se hace dentro de los seis meses siguientes a que se hizo la primera, se causarán:
+VI. Por la inscripción de los contratos en que se pacte o medie condición suspensiva o resolutoria, reserva de propiedad o cualquier otra modalidad que dé lugar a una inscripción complementaria o adicional para el perfeccionamiento del contrato o en su caso cancelación de la reserva de propiedad, se pagará al hacer la primera inscripción con arreglo a la fracción II de este artículo, y al practicarse la inscripción complementaria si ésta se hace dentro de los seis meses siguientes a que se hizo la primera, se causarán:
 
 Si la inscripción complementaria se hace después del término precisado en el párrafo anterior, se pagará el 25% de los derechos que se hubiesen pagado en la primera inscripción.
 
 *REFORMADA, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-Por la inscripción de contratos o convenios que no sean de mutuo o de crédito por virtud de los cuales se constituya garantía hipotecaria o se impongan gravámenes a inmuebles o cualquiera otra limitación de dominio, inclusive que provengan de resolución judicial, administrativa, otorgamiento de fianza, por disposición testamentaria, o cualquier otro acto jurídico, se causarán derechos aplicando la tasa y el límite a que se refiere la fracción IV bis de este artículo, tomando como base la cantidad pactada por las partes, en su defecto el valor catastral de los inmuebles y en defecto de este valor, el que arroje el avalúo que se formule por peritos;
+VII. Por la inscripción de contratos o convenios que no sean de mutuo o de crédito por virtud de los cuales se constituya garantía hipotecaria o se impongan gravámenes a inmuebles o cualquiera otra limitación de dominio, inclusive que provengan de resolución judicial, administrativa, otorgamiento de fianza, por disposición testamentaria, o cualquier otro acto jurídico, se causarán derechos aplicando la tasa y el límite a que se refiere la fracción IV bis de este artículo, tomando como base la cantidad pactada por las partes, en su defecto el valor catastral de los inmuebles y en defecto de este valor, el que arroje el avalúo que se formule por peritos;
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2016*
 
-Por la inscripción de las cédulas hipotecarias se pagará conforme a la tasa de 0.375%, sirviendo como base el monto del crédito hipotecario, sin que el importe de los derechos deba exceder de 750 veces el valor diario de la Unidad de Medida y Actualización;
+VIII. Por la inscripción de las cédulas hipotecarias se pagará conforme a la tasa de 0.375%, sirviendo como base el monto del crédito hipotecario, sin que el importe de los derechos deba exceder de 750 veces el valor diario de la Unidad de Medida y Actualización;
 
-Por la inscripción de las demandas a que se refiere el Reglamento del Registro Público se causará 3.00
+IX. Por la inscripción de las demandas a que se refiere el Reglamento del Registro Público se causará 3.00
 
-Las cancelaciones en los casos a que se refieren las fracciones VII, VIII, XIII y XIV de este Artículo, causarán 2.00
+X. Las cancelaciones en los casos a que se refieren las fracciones VII, VIII, XIII y XIV de este Artículo, causarán 2.00
 
-Por la inscripción de contratos de aparcería, se causará 3.00
+XI. Por la inscripción de contratos de aparcería, se causará 3.00
 
 *REFORMADA, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-Por la inscripción de actos jurídicos que impliquen la modificación en los porcentajes de la copropiedad de bienes inmuebles, que no provenga de cesión o de venta de derechos de copropiedad, por cada inmueble que surja con motivo de la división de la copropiedad o desmancomunación de inmuebles, se causarán 10.00
+XII. Por la inscripción de actos jurídicos que impliquen la modificación en los porcentajes de la copropiedad de bienes inmuebles, que no provenga de cesión o de venta de derechos de copropiedad, por cada inmueble que surja con motivo de la división de la copropiedad o desmancomunación de inmuebles, se causarán 10.00
 
-Por la inscripción de embargos derivados de juicios por alimentos, laborales y fiscales se causará 2.00
+XIII. Por la inscripción de embargos derivados de juicios por alimentos, laborales y fiscales se causará 2.00
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2016*
 
-Tratándose de la inscripción de contratos que contengan créditos con o sin garantía, destinados a la adquisición, ampliación o remodelación de casa habitación cuyo valor catastral en la fecha del contrato no exceda de 7,500 veces el valor diario de la Unidad de Medida y Actualización, los derechos correspondientes se causarán aplicando la tasa del 0.25% sobre el 50% del importe del crédito principal sin contar intereses, sin que el monto de los derechos exceda de 250 veces el valor diario de la Unidad de Medida y Actualización.
+XIV. Tratándose de la inscripción de contratos que contengan créditos con o sin garantía, destinados a la adquisición, ampliación o remodelación de casa habitación cuyo valor catastral en la fecha del contrato no exceda de 7,500 veces el valor diario de la Unidad de Medida y Actualización, los derechos correspondientes se causarán aplicando la tasa del 0.25% sobre el 50% del importe del crédito principal sin contar intereses, sin que el monto de los derechos exceda de 250 veces el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2016*
 
@@ -1800,13 +1800,13 @@ XIV bis.- Tratándose de la inscripción de contratos que contengan créditos co
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2016*
 
-Tratándose de la inscripción de contratos o convenios sobre bienes muebles, en donde se pacte condición resolutoria, reserva de dominio o propiedad, limitaciones al dominio, prenda, incluyendo la de frutos pendientes de bienes raíces causarán un derecho del 0.40% sobre el valor o contraprestación pactada sin que el cobro de derechos exceda de 250 veces el valor diario de la Unidad de Medida y Actualización.
+XV. Tratándose de la inscripción de contratos o convenios sobre bienes muebles, en donde se pacte condición resolutoria, reserva de dominio o propiedad, limitaciones al dominio, prenda, incluyendo la de frutos pendientes de bienes raíces causarán un derecho del 0.40% sobre el valor o contraprestación pactada sin que el cobro de derechos exceda de 250 veces el valor diario de la Unidad de Medida y Actualización.
 
-Por el registro de testamento, de autos de declaración de herederos y nombramientos de albacea definitivo, independientemente de los derechos por depósito y por la inscripción de las transmisiones a que haya lugar, se causará 10.00
+XVI. Por el registro de testamento, de autos de declaración de herederos y nombramientos de albacea definitivo, independientemente de los derechos por depósito y por la inscripción de las transmisiones a que haya lugar, se causará 10.00
 
 *REFORMADA, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-Tratándose de inscripciones de actas constitutivas o estatutos de asociaciones civiles previstas en el
+XVII. Tratándose de inscripciones de actas constitutivas o estatutos de asociaciones civiles previstas en el
 
 Código Civil o en leyes especiales, así como la modificación de sus estatutos, liquidación, fusión o extinción de las mismas se causarán: 3.00
 
@@ -1816,99 +1816,99 @@ XVII bis.- Si en la liquidación, fusión o extinción de las asociaciones a que
 
 *REFORMADA, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-Tratándose de inscripción de sociedades civiles, se causará:
+XVIII. Tratándose de inscripción de sociedades civiles, se causará:
 
-\- Si en el acta constitutiva o estatutos no se fija capital, los derechos serán equivalentes a: 10.00
+a). - Si en el acta constitutiva o estatutos no se fija capital, los derechos serán equivalentes a: 10.00
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
 
-\- Por la inscripción del acta constitutiva o estatutos que contengan capital social, así como de los aumentos de capital, se aplicará la tasa del 0.75% sobre el importe del capital social o de los aumentos, según sea el caso sin que el cobro de los derechos deba exceder de 250 veces el valor diario de la Unidad de Medida y Actualización.
+b). - Por la inscripción del acta constitutiva o estatutos que contengan capital social, así como de los aumentos de capital, se aplicará la tasa del 0.75% sobre el importe del capital social o de los aumentos, según sea el caso sin que el cobro de los derechos deba exceder de 250 veces el valor diario de la Unidad de Medida y Actualización.
 
-\- La inscripción de actas de sociedades civiles con capital variable, por los aumentos o disminuciones de este capital: 5.00
+c). - La inscripción de actas de sociedades civiles con capital variable, por los aumentos o disminuciones de este capital: 5.00
 
-\- Por la inscripción de actos jurídicos que contengan modificación a los estatutos (salvo los aumentos de capital), fusión, escisión, liquidación, extinción o cualquier otro acto y salvo a lo que se dispone en el inciso siguiente: 5.00
+d). - Por la inscripción de actos jurídicos que contengan modificación a los estatutos (salvo los aumentos de capital), fusión, escisión, liquidación, extinción o cualquier otro acto y salvo a lo que se dispone en el inciso siguiente: 5.00
 
-\- Cuando se trate de la inscripción de actos jurídicos que contengan la liquidación de sociedades a que se refiere esta fracción y que se adjudiquen o transmitan la propiedad de bienes inmuebles a personas o socios distintos de quienes los hayan aportado al patrimonio de la misma, adicionalmente a lo que se señala en el inciso anterior se causarán derechos conforme a las bases y límites a que se refiere la fracción II de este artículo.
+e). - Cuando se trate de la inscripción de actos jurídicos que contengan la liquidación de sociedades a que se refiere esta fracción y que se adjudiquen o transmitan la propiedad de bienes inmuebles a personas o socios distintos de quienes los hayan aportado al patrimonio de la misma, adicionalmente a lo que se señala en el inciso anterior se causarán derechos conforme a las bases y límites a que se refiere la fracción II de este artículo.
 
 *REFORMADA, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-Por la inscripción de actas que contengan la constitución, modificación de estatutos, liquidación o extinción de sociedades y asociaciones distintas a las contempladas en las fracciones XVII,
+XIX. Por la inscripción de actas que contengan la constitución, modificación de estatutos, liquidación o extinción de sociedades y asociaciones distintas a las contempladas en las fracciones XVII,
 
 XVII bis y XVIII que anteceden, se causarán: 5.00
 
 *REFORMADA, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-Por las constancias y ratificaciones de documentos privados a que se refiere el Reglamento del Registro Público, se causará 3.00
+XX. Por las constancias y ratificaciones de documentos privados a que se refiere el Reglamento del Registro Público, se causará 3.00
 
-Por el depósito de un testamento ológrafo:
+XXI. Por el depósito de un testamento ológrafo:
 
-\- Si el depósito se hace en la Oficina del Registro
+a). - Si el depósito se hace en la Oficina del Registro
 
 Público, se causará 3.00
 
-\- Si el depósito se hace fuera de la Oficina del
+b). - Si el depósito se hace fuera de la Oficina del
 
 Registro Público, se causará 6.00
 
-Por informes relativos al otorgamiento de testamentos ológrafos, incluyendo la búsqueda, se causará 2.00
+XXII. Por informes relativos al otorgamiento de testamentos ológrafos, incluyendo la búsqueda, se causará 2.00
 
-Por la expedición de copia certificada de cualquier documento que se encuentre inscrito, se pagará por hoja 0.25
+XXIII. Por la expedición de copia certificada de cualquier documento que se encuentre inscrito, se pagará por hoja 0.25
 
-Por la expedición de certificados de:
+XXIV. Por la expedición de certificados de:
 
-\- No propiedad 2.00
+a). - No propiedad 2.00
 
 *REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-\- Libertad o existencia de gravámenes, por cada fracción o lote que resulte en caso de fraccionamientos causarán: 4.00
+b). - Libertad o existencia de gravámenes, por cada fracción o lote que resulte en caso de fraccionamientos causarán: 4.00
 
-\- Historia registral de los últimos
+c). - Historia registral de los últimos
 
 20 años 10.00
 
-Por las informaciones ad-perpetuam se causarán 10.00
+XXV. Por las informaciones ad-perpetuam se causarán 10.00
 
-Por la inscripción de rescisión de contrato, cualquiera que sea su naturaleza, se causará 3.00
+XXVI. Por la inscripción de rescisión de contrato, cualquiera que sea su naturaleza, se causará 3.00
 
-Por la inscripción de la Constitución del
+XXVII. Por la inscripción de la Constitución del
 
 Régimen de Propiedad en Condominio causará 10.00
 
-\- Por la inscripción de las actas de asamblea de condóminos y modificación del régimen de propiedad en condominio 5.00
+a). - Por la inscripción de las actas de asamblea de condóminos y modificación del régimen de propiedad en condominio 5.00
 
-Por el registro de la constitución del patrimonio familiar, se causará 10.00
+XXVIII. Por el registro de la constitución del patrimonio familiar, se causará 10.00
 
-Por la inscripción o modificación a las capitulaciones matrimoniales, y liquidación de la sociedad conyugal, se causará 10.00
+XXIX. Por la inscripción o modificación a las capitulaciones matrimoniales, y liquidación de la sociedad conyugal, se causará 10.00
 
 *REFORMADA, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-Por la inscripción de contratos o convenios de fideicomiso, se causarán:
+XXX. Por la inscripción de contratos o convenios de fideicomiso, se causarán:
 
-\- En los contratos de fideicomiso de cualquier tipo o naturaleza en los que se fideicomitan bienes muebles e inmuebles que el fideicomitente tenga derecho a readquirirlos o a la reversión de los mismos: 10.00
+a). - En los contratos de fideicomiso de cualquier tipo o naturaleza en los que se fideicomitan bienes muebles e inmuebles que el fideicomitente tenga derecho a readquirirlos o a la reversión de los mismos: 10.00
 
-\- Por los actos jurídicos por virtud de los cuales el fideicomitente pierda el derecho a la reversión o readquisición de los bienes muebles o que se transmitan a fideicomisario distinto a él: 10.00
+b). - Por los actos jurídicos por virtud de los cuales el fideicomitente pierda el derecho a la reversión o readquisición de los bienes muebles o que se transmitan a fideicomisario distinto a él: 10.00
 
-\- En la fecha que se registren actos jurídicos por virtud de los cuales el fideicomitente pierda el derecho a readquirir o a la reversión de los bienes inmuebles, o bien se transmita a fideicomisario distinto a él o a cualquiera otra persona que no sea su cónyuge, ascendientes o descendientes en línea recta sin limitación de grado, se causarán derechos conforme a las bases y límites a que se refiere la fracción II de este artículo.
+c). - En la fecha que se registren actos jurídicos por virtud de los cuales el fideicomitente pierda el derecho a readquirir o a la reversión de los bienes inmuebles, o bien se transmita a fideicomisario distinto a él o a cualquiera otra persona que no sea su cónyuge, ascendientes o descendientes en línea recta sin limitación de grado, se causarán derechos conforme a las bases y límites a que se refiere la fracción II de este artículo.
 
-\- Por actos jurídicos por virtud de los cuales se extinga el fideicomiso y se readquiera o reviertan los bienes al fideicomitente que los haya fideicomitido, o a su cónyuge, ascendientes o descendientes en línea recta sin limitación de grado, por cada inmueble: 10.00
+d). - Por actos jurídicos por virtud de los cuales se extinga el fideicomiso y se readquiera o reviertan los bienes al fideicomitente que los haya fideicomitido, o a su cónyuge, ascendientes o descendientes en línea recta sin limitación de grado, por cada inmueble: 10.00
 
-\- Por actos jurídicos por virtud de los cuales se sustituye al fideicomitente o fideicomisario si es el propio fideicomitente quien tiene ambos caracteres y por ello pierde el derecho a readquirir o a la reversión de los bienes inmuebles, si no se trata de su cónyuge, ascendientes o descendientes en línea recta y sin limitación de grado, se causarán derechos conforme a las bases y límites a que se refiere la fracción II de este artículo.
+e). - Por actos jurídicos por virtud de los cuales se sustituye al fideicomitente o fideicomisario si es el propio fideicomitente quien tiene ambos caracteres y por ello pierde el derecho a readquirir o a la reversión de los bienes inmuebles, si no se trata de su cónyuge, ascendientes o descendientes en línea recta y sin limitación de grado, se causarán derechos conforme a las bases y límites a que se refiere la fracción II de este artículo.
 
-\- Por actos jurídicos por virtud de los cuales se sustituye al fideicomitente o al fideicomisario, si es el propio fideicomitente, en quien recae ambas figuras y es sustituido por su cónyuge, ascendientes o descendientes en línea recta sin limitación de grado: 10.00
+f). - Por actos jurídicos por virtud de los cuales se sustituye al fideicomitente o al fideicomisario, si es el propio fideicomitente, en quien recae ambas figuras y es sustituido por su cónyuge, ascendientes o descendientes en línea recta sin limitación de grado: 10.00
 
-\- Por cualquier otro acto jurídico distinto a los regulados en los incisos que anteceden: 10.00
-
-*ADICIONADA, P.O. 19 DE SEPTIEMBRE DE 2001*
-
-Por la inscripción de otorgamiento de poderes y sustitución de los mismos otorgados por no comerciantes, se causarán: 3.00
+g). - Por cualquier otro acto jurídico distinto a los regulados en los incisos que anteceden: 10.00
 
 *ADICIONADA, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-Por la inscripción de revocación de poderes a que se refiere la fracción anterior, se causarán: 2.00
+XXXI. Por la inscripción de otorgamiento de poderes y sustitución de los mismos otorgados por no comerciantes, se causarán: 3.00
+
+*ADICIONADA, P.O. 19 DE SEPTIEMBRE DE 2001*
+
+XXXII. Por la inscripción de revocación de poderes a que se refiere la fracción anterior, se causarán: 2.00
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2016*
 
-El registro de contratos de arrendamiento de bienes inmuebles entre no comerciantes, causarán derechos equivalentes al 0.25% de la renta de un año, sin que los derechos puedan ser inferiores al importe de tres veces el valor diario de la Unidad de Medida y Actualización, ni exceder de 250.
+XXXIII. El registro de contratos de arrendamiento de bienes inmuebles entre no comerciantes, causarán derechos equivalentes al 0.25% de la renta de un año, sin que los derechos puedan ser inferiores al importe de tres veces el valor diario de la Unidad de Medida y Actualización, ni exceder de 250.
 
 ###### Artículo 51.
 
@@ -1916,31 +1916,31 @@ El registro de contratos de arrendamiento de bienes inmuebles entre no comercian
 
 Para el cobro de los derechos que establece el Artículo anterior, se observarán las reglas siguientes:
 
-Cuando se trate de tasas aplicables sobre el valor, se tendrá por valor en sus respectivos casos:
+I. Cuando se trate de tasas aplicables sobre el valor, se tendrá por valor en sus respectivos casos:
 
-\- En los casos de arrendamiento de inmuebles por más de seis años o con anticipo de rentas por más de tres, el importe total de las rentas estipuladas que deban causarse por el término del contrato, o el monto de las rentas anticipadas;
+a). - En los casos de arrendamiento de inmuebles por más de seis años o con anticipo de rentas por más de tres, el importe total de las rentas estipuladas que deban causarse por el término del contrato, o el monto de las rentas anticipadas;
 
 *REFORMADO, P. O. 19 DE SEPTIEMBRE DE 2001*
 
-\- Cuando se trate de actos, contratos o resoluciones por los que se transmita el dominio o la posesión de inmuebles o derechos reales, el que resulte mayor entre el declarado por las partes, el del avalúo comercial o el del valor catastral vigente en la fecha de celebración del acto jurídico; la vigencia del avalúo comercial será de seis meses a partir de su celebración;
+b). - Cuando se trate de actos, contratos o resoluciones por los que se transmita el dominio o la posesión de inmuebles o derechos reales, el que resulte mayor entre el declarado por las partes, el del avalúo comercial o el del valor catastral vigente en la fecha de celebración del acto jurídico; la vigencia del avalúo comercial será de seis meses a partir de su celebración;
 
-\- En los contratos de garantía, en los embargos y otros gravámenes el valor de las obligaciones garantizadas, y en su defecto el valor determinado conforme al inciso anterior;
+c). - En los contratos de garantía, en los embargos y otros gravámenes el valor de las obligaciones garantizadas, y en su defecto el valor determinado conforme al inciso anterior;
 
-\- La consideración hecha en el inciso a) de la fracción II del Artículo anterior, se entenderá en favor de quienes vayan a habitar el inmueble.
+d). - La consideración hecha en el inciso a) de la fracción II del Artículo anterior, se entenderá en favor de quienes vayan a habitar el inmueble.
 
-(DEROGADA, P. O. 19 DE SEPTIEMBRE DE 2001)
+II. (DEROGADA, P. O. 19 DE SEPTIEMBRE DE 2001)
 
 *REFORMADA, P. O. 19 DE SEPTIEMBRE DE 2001*
 
-Cuando en un mismo instrumento conste la transmisión de dos o más bienes o derechos reales, se pagará sobre el valor de cada uno de ellos. Si la transmisión se realiza por una suma alzada y los interesados no determinan el valor que corresponda a cada uno de dichos bienes, se tomará como base el que resulte mayor de entre el valor catastral y el valor comercial de los mismos. El cobro por cada uno de los inmuebles, no podrá exceder el límite establecido en el último párrafo de la fracción II del Artículo 50 de esta ley.
+III. Cuando en un mismo instrumento conste la transmisión de dos o más bienes o derechos reales, se pagará sobre el valor de cada uno de ellos. Si la transmisión se realiza por una suma alzada y los interesados no determinan el valor que corresponda a cada uno de dichos bienes, se tomará como base el que resulte mayor de entre el valor catastral y el valor comercial de los mismos. El cobro por cada uno de los inmuebles, no podrá exceder el límite establecido en el último párrafo de la fracción II del Artículo 50 de esta ley.
 
-Para la aplicación de las tasas de la fracción II del Artículo anterior, en su caso, la nuda propiedad se valuarán en 75% del precio del inmueble y el usufructo en el 25% del mismo.
+IV. Para la aplicación de las tasas de la fracción II del Artículo anterior, en su caso, la nuda propiedad se valuarán en 75% del precio del inmueble y el usufructo en el 25% del mismo.
 
-(DEROGADA, P. O. 19 DE SEPTIEMBRE DE 2001)
+V. (DEROGADA, P. O. 19 DE SEPTIEMBRE DE 2001)
 
-Cuando se trate de contratos, demandas o resoluciones que se refieran a prestaciones periódicas, el valor se determinará en la suma de éstos si se puede determinar exactamente su cuantía; en caso contrario, se tomará como base la cantidad que resulte, haciendo el cómputo por un año.
+VI. Cuando se trate de contratos, demandas o resoluciones que se refieran a prestaciones periódicas, el valor se determinará en la suma de éstos si se puede determinar exactamente su cuantía; en caso contrario, se tomará como base la cantidad que resulte, haciendo el cómputo por un año.
 
-Los créditos con garantía hipotecaria, que deban inscribirse en distintos municipios, en virtud de la ubicación de los bienes, los derechos correspondientes, se causarán tomándose como base la porción del crédito por la que responda cada una de las garantías, si se determina; en caso contrario el pago se efectuará en porcentajes iguales en cada municipio que se registre.
+VII. Los créditos con garantía hipotecaria, que deban inscribirse en distintos municipios, en virtud de la ubicación de los bienes, los derechos correspondientes, se causarán tomándose como base la porción del crédito por la que responda cada una de las garantías, si se determina; en caso contrario el pago se efectuará en porcentajes iguales en cada municipio que se registre.
 
 Cuando una resolución de embargo de bienes o un Contrato de Fideicomiso deba inscribirse en distintos municipios en virtud de la ubicación de los mismos, el monto total de los derechos causados se dividirá entre el número de municipios en que corresponda inscribir, pagándose en cada uno de ellos la proporción que resulte.
 
@@ -1950,27 +1950,27 @@ Cuando una resolución de embargo de bienes o un Contrato de Fideicomiso deba in
 
 No causarán los derechos a que se refiere este capítulo:
 
-\- Cuando se trata de inscripción relativa a bienes inmuebles del dominio público o derechos reales pertenecientes a la Federación, al Estado de Sinaloa y sus Municipios;
+a). - Cuando se trata de inscripción relativa a bienes inmuebles del dominio público o derechos reales pertenecientes a la Federación, al Estado de Sinaloa y sus Municipios;
 
-\- Por los informes o certificaciones que soliciten el Gobierno Federal, las autoridades del Estado de Sinaloa o de sus Municipios;
+b). - Por los informes o certificaciones que soliciten el Gobierno Federal, las autoridades del Estado de Sinaloa o de sus Municipios;
 
-\- Por los informes que soliciten las autoridades administrativas y judiciales para asuntos penales o juicios de amparo;
+c). - Por los informes que soliciten las autoridades administrativas y judiciales para asuntos penales o juicios de amparo;
 
-\- En los casos de las inscripciones preventivas a que se refiere el Artículo 2899 del Código Civil;
+d). - En los casos de las inscripciones preventivas a que se refiere el Artículo 2899 del Código Civil;
 
-\- Cuando se trate de reinscripciones relativas a bienes inmuebles y derechos reales, si la misma se efectúa en una nueva oficina del registro público;
+e). - Cuando se trate de reinscripciones relativas a bienes inmuebles y derechos reales, si la misma se efectúa en una nueva oficina del registro público;
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
 
-\- La búsqueda y expedición de certificados de no propiedad para la adquisición de casa habitación, cuyo valor catastral en la fecha de la operación no exceda de 7,500 veces el valor diario de la Unidad de Medida y Actualización;
+f). - La búsqueda y expedición de certificados de no propiedad para la adquisición de casa habitación, cuyo valor catastral en la fecha de la operación no exceda de 7,500 veces el valor diario de la Unidad de Medida y Actualización;
 
 *ADICIONADA, P. O. 19 DE SEPTIEMBRE DE 2001*
 
-\- El depósito de un testamento ológrafo si éste se hace en las oficinas del Registro Público, siempre que el acto del servicio solicitado sea inherente a una persona mayor de 60 años; y,
+g). - El depósito de un testamento ológrafo si éste se hace en las oficinas del Registro Público, siempre que el acto del servicio solicitado sea inherente a una persona mayor de 60 años; y,
 
 *ADICIONADA, P. O. 19 DE SEPTIEMBRE DE 2001*
 
-\- Cuando se trate de fundaciones de beneficencia privada, por la inscripción o modificación de la escritura constitutiva, así como la extinción de aquélla.
+h). - Cuando se trate de fundaciones de beneficencia privada, por la inscripción o modificación de la escritura constitutiva, así como la extinción de aquélla.
 
 ###### Artículo 53.
 
@@ -1990,145 +1990,145 @@ ACTUALIZACIÓN
 
 CONCEPTO
 
-Por la inscripción de contratos de arrendamiento financiero en cualquiera de sus modalidades, se causará 50.00
+I. Por la inscripción de contratos de arrendamiento financiero en cualquiera de sus modalidades, se causará 50.00
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-Por la inscripción de actas constitutivas de sociedades cooperativas, solidaridad social y producción rural u otras que no sean de naturaleza mercantil, civil o reguladas por leyes especiales, se causarán:
+II. Por la inscripción de actas constitutivas de sociedades cooperativas, solidaridad social y producción rural u otras que no sean de naturaleza mercantil, civil o reguladas por leyes especiales, se causarán:
 
 *ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-\- Si no se fija capital mínimo: 5.00
+a). - Si no se fija capital mínimo: 5.00
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
 
-\- Si hubiere capital fijo o mínimo se aplicará la tasa del 0.25% sobre el mismo, sin que el monto de los derechos exceda de 350 veces el valor diario de la Unidad de Medida y Actualización.
+b). - Si hubiere capital fijo o mínimo se aplicará la tasa del 0.25% sobre el mismo, sin que el monto de los derechos exceda de 350 veces el valor diario de la Unidad de Medida y Actualización.
 
 *ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-\- Los aumentos del capital fijo causarán los mismos derechos a que se refiere el inciso anterior.
+c). - Los aumentos del capital fijo causarán los mismos derechos a que se refiere el inciso anterior.
 
 *ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-\- Los aumentos y disminuciones del capital variable o en su caso, la disminución del capital fijo: 3.00
+d). - Los aumentos y disminuciones del capital variable o en su caso, la disminución del capital fijo: 3.00
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-Por la inscripción de contratos de:
+III. Por la inscripción de contratos de:
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
 
-\- Factoraje, contengan o no garantía, se aplicará la tasa del 0.25% sobre el monto de la operación, sin que el monto de los derechos deba exceder de 750 veces el valor diario de la Unidad de Medida y Actualización.
+a). - Factoraje, contengan o no garantía, se aplicará la tasa del 0.25% sobre el monto de la operación, sin que el monto de los derechos deba exceder de 750 veces el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
 
-\- Asociación en participación se aplicará la tasa del 0.25% sobre el monto de las aportaciones, sin que el importe de los derechos exceda de 500 veces el valor diario de la Unidad de Medida y Actualización. Cuando no se determine el monto de las aportaciones causará: (sic)
+b). - Asociación en participación se aplicará la tasa del 0.25% sobre el monto de las aportaciones, sin que el importe de los derechos exceda de 500 veces el valor diario de la Unidad de Medida y Actualización. Cuando no se determine el monto de las aportaciones causará: (sic)
 
 *ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-\- De arrendamiento o comodato de bienes muebles e inmuebles celebrados entre comerciantes se causarán: 20.00
+c). - De arrendamiento o comodato de bienes muebles e inmuebles celebrados entre comerciantes se causarán: 20.00
 
-Por la inscripción de la matrícula de cada comerciante individual, los derechos se pagarán con arreglo a lo dispuesto en la fracción II del artículo 50, sobre la base del capital declarado.
+IV. Por la inscripción de la matrícula de cada comerciante individual, los derechos se pagarán con arreglo a lo dispuesto en la fracción II del artículo 50, sobre la base del capital declarado.
 
-Tratándose de sociedades mercantiles, los derechos correspondientes se causarán en los términos siguientes:
+V. Tratándose de sociedades mercantiles, los derechos correspondientes se causarán en los términos siguientes:
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
 
-\- Por la inscripción de la escritura constitutiva, donde se señale capital fijo, sobre su importe o monto se causará un derecho equivalente al 0.75% del importe de dicho capital, sin que el cobro pueda exceder de 750 veces el valor diario de la Unidad de Medida y Actualización.
+a). - Por la inscripción de la escritura constitutiva, donde se señale capital fijo, sobre su importe o monto se causará un derecho equivalente al 0.75% del importe de dicho capital, sin que el cobro pueda exceder de 750 veces el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-\- Por la inscripción de las actas o documentos que contengan aumentos del capital fijo se pagará la misma tarifa y con el límite a que se refiere el inciso que antecede.
+b). - Por la inscripción de las actas o documentos que contengan aumentos del capital fijo se pagará la misma tarifa y con el límite a que se refiere el inciso que antecede.
 
 *REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-\- Por la inscripción de actas o documentos donde consten aumentos o disminuciones del capital variable o disminución del capital fijo se causarán: 5.00
+c). - Por la inscripción de actas o documentos donde consten aumentos o disminuciones del capital variable o disminución del capital fijo se causarán: 5.00
 
 *REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-\- Por la inscripción de documentos o actas en donde consten aumentos de capital fijo o variable que se pague mediante la aportación de bienes inmuebles, se causarán los mismos derechos y con los mismos límites que se menciona en el inciso a) de esta misma fracción.
+d). - Por la inscripción de documentos o actas en donde consten aumentos de capital fijo o variable que se pague mediante la aportación de bienes inmuebles, se causarán los mismos derechos y con los mismos límites que se menciona en el inciso a) de esta misma fracción.
 
 *REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-\- Por la inscripción de documentos o actas de disolución o liquidación de sociedades mercantiles, si no se adjudican bienes inmuebles se causarán: 5.00
+e). - Por la inscripción de documentos o actas de disolución o liquidación de sociedades mercantiles, si no se adjudican bienes inmuebles se causarán: 5.00
 
 *REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-\- Por la inscripción de documentos o actas de disolución o liquidación de sociedades mercantiles donde se adjudiquen bienes inmuebles a socios distintos de quienes los hayan aportado o a no socios, se causarán derechos en los términos y con los límites a que se refiere el inciso a) de esta fracción.
+f). - Por la inscripción de documentos o actas de disolución o liquidación de sociedades mercantiles donde se adjudiquen bienes inmuebles a socios distintos de quienes los hayan aportado o a no socios, se causarán derechos en los términos y con los límites a que se refiere el inciso a) de esta fracción.
 
 *REFORMADO [N. DE E. REPUBLICADO], P.O. 25 DE DICIEMBRE DE 2019*
 
-\- Por la inscripción de documentos o actas donde conste la fusión o escisión de sociedades, se causará un derecho equivalente a 10 veces el valor diario de la Unidad de Medida y Actualización por cada sociedad que se fusione o por cada sociedad que nazca con motivo de la escisión.
+g). - Por la inscripción de documentos o actas donde conste la fusión o escisión de sociedades, se causará un derecho equivalente a 10 veces el valor diario de la Unidad de Medida y Actualización por cada sociedad que se fusione o por cada sociedad que nazca con motivo de la escisión.
 
 *ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-\- Por la inscripción de cualquier otro documento o actas que contenga actos jurídicos distintos a los señalados en los incisos que anteceden se causarán: 5.00
+h). - Por la inscripción de cualquier otro documento o actas que contenga actos jurídicos distintos a los señalados en los incisos que anteceden se causarán: 5.00
 
 *ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-\- Por el depósito del programa a que se refiere el artículo 92 de la
+i). - Por el depósito del programa a que se refiere el artículo 92 de la
 
 Ley de Sociedades Mercantiles, se causarán: 10.00
 
 *REFORMADA, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-Por la inscripción de acta de emisión de bonos u obligaciones, convertibles o no en acciones, así como la transmisión de acciones o partes sociales de sociedades mercantiles, se causarán: 10.00
+VI. Por la inscripción de acta de emisión de bonos u obligaciones, convertibles o no en acciones, así como la transmisión de acciones o partes sociales de sociedades mercantiles, se causarán: 10.00
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2016*
 
-Por la inscripción de contratos de créditos refaccionarios, de habilitación o avío, en cuenta corriente o cualquier otro contrato de crédito de naturaleza mercantil, con o sin garantías prendarias, hipotecarias o fiduciarias causarán derechos aplicando la tasa del 0.25% del importe del crédito sin tomar en cuenta los intereses o créditos adicionales para el refinanciamiento de los mismos, sin que el monto de los derechos exceda de 250 veces el valor diario de la Unidad de Medida y Actualización.
+VII. Por la inscripción de contratos de créditos refaccionarios, de habilitación o avío, en cuenta corriente o cualquier otro contrato de crédito de naturaleza mercantil, con o sin garantías prendarias, hipotecarias o fiduciarias causarán derechos aplicando la tasa del 0.25% del importe del crédito sin tomar en cuenta los intereses o créditos adicionales para el refinanciamiento de los mismos, sin que el monto de los derechos exceda de 250 veces el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-Tratándose de la inscripción de todo tipo de poderes otorgados por sociedades mercantiles, de producción rural o de cualquier otra naturaleza distinta a las sociedades y a las asociaciones civiles, así como los otorgados por los comerciantes personas físicas, así como las sustituciones y revocaciones de los mismos, se causarán:
+VIII. Tratándose de la inscripción de todo tipo de poderes otorgados por sociedades mercantiles, de producción rural o de cualquier otra naturaleza distinta a las sociedades y a las asociaciones civiles, así como los otorgados por los comerciantes personas físicas, así como las sustituciones y revocaciones de los mismos, se causarán:
 
 *REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-\- Por la inscripción de documentos donde conste el otorgamiento de poderes o sustitución: 3.00
+a). - Por la inscripción de documentos donde conste el otorgamiento de poderes o sustitución: 3.00
 
 *REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-\- Por la inscripción de revocación: 2.00
+b). - Por la inscripción de revocación: 2.00
 
-La habilitación de edad, licencia y emancipación para ejercer el comercio, las revocaciones de unos y otros y las escrituras a que se refieren las fracciones
+IX. La habilitación de edad, licencia y emancipación para ejercer el comercio, las revocaciones de unos y otros y las escrituras a que se refieren las fracciones
 
 X y XI del artículo 21 del Código de
 
 Comercio causarán 2.00
 
-Por la inscripción de las resoluciones judiciales en las que se declare suspensión de pagos, quiebra o se admita liquidación judicial, se causará 2.00
+X. Por la inscripción de las resoluciones judiciales en las que se declare suspensión de pagos, quiebra o se admita liquidación judicial, se causará 2.00
 
-Las anotaciones referentes a inscripciones principales, causará 1.00
+XI. Las anotaciones referentes a inscripciones principales, causará 1.00
 
-Por la expedición de copia certificada de cualquier documento que se encuentre inscrito, se pagará independientemente de la búsqueda, por cada hoja 0.25
-
-*REFORMADA, P.O. 19 DE SEPTIEMBRE DE 2001*
-
-Por la expedición de certificados de inscripción, se causará 3.00
+XII. Por la expedición de copia certificada de cualquier documento que se encuentre inscrito, se pagará independientemente de la búsqueda, por cada hoja 0.25
 
 *REFORMADA, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-Por el depósito de guarda de documentos, se causará 3.00
+XIII. Por la expedición de certificados de inscripción, se causará 3.00
 
 *REFORMADA, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-Por las ratificaciones de documentos y firmas ante el
+XIV. Por el depósito de guarda de documentos, se causará 3.00
+
+*REFORMADA, P.O. 19 DE SEPTIEMBRE DE 2001*
+
+XV. Por las ratificaciones de documentos y firmas ante el
 
 Oficial Registrador, se causará 5.00
 
-Por la inscripción de contratos de fideicomiso, se causará:
+XVI. Por la inscripción de contratos de fideicomiso, se causará:
 
 *REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2001*
 
-\- En los que el fideicomitente no tenga derecho a readquirir los bienes se pagará con arreglo a la fracción II de este artículo;
+a). - En los que el fideicomitente no tenga derecho a readquirir los bienes se pagará con arreglo a la fracción II de este artículo;
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
 
-\- Por los de garantía, de administración, en los que el fideicomitente tenga derecho a la reversión, el 0.25%, sobre el monto de la obligación garantizada, sin que el cobro de los derechos deba exceder de 250 veces el valor diario de la Unidad de Medida y Actualización.
+b). - Por los de garantía, de administración, en los que el fideicomitente tenga derecho a la reversión, el 0.25%, sobre el monto de la obligación garantizada, sin que el cobro de los derechos deba exceder de 250 veces el valor diario de la Unidad de Medida y Actualización.
 
-\- Por la sustitución de fiduciario o fideicomisario 3.00
+c). - Por la sustitución de fiduciario o fideicomisario 3.00
 
-\- Por la reversión de cada uno de los bienes 2.00
+d). - Por la reversión de cada uno de los bienes 2.00
 
 ###### Artículo 54.
 
@@ -2200,7 +2200,7 @@ La base de este derecho es el tipo de licencia o permiso provisional que se otor
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 28 DE DICIEMBRE DE 2016*
 
-Por el otorgamiento de licencias de funcionamiento de establecimientos para la venta al menudeo y/o consumo de bebidas alcohólicas, deberá cubrirse el equivalente al número de veces el valor diario de la Unidad de Medida y Actualización de acuerdo a la siguiente:
+I. Por el otorgamiento de licencias de funcionamiento de establecimientos para la venta al menudeo y/o consumo de bebidas alcohólicas, deberá cubrirse el equivalente al número de veces el valor diario de la Unidad de Medida y Actualización de acuerdo a la siguiente:
 
 T A R I F A
 
@@ -2282,7 +2282,7 @@ Sala de degustación para la venta exclusiva de cerveza artesanal 200 200 200
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 22 DE DICIEMBRE DE 2017*
 
-Por el otorgamiento de permisos provisionales de funcionamiento de establecimientos para la venta al menudeo y/o consumo de bebidas alcohólicas, y, en su caso, sus prórrogas, deberá cubrirse el equivalente al número de veces el valor diario de la Unidad de Medida y Actualización de acuerdo a la siguiente:
+II. Por el otorgamiento de permisos provisionales de funcionamiento de establecimientos para la venta al menudeo y/o consumo de bebidas alcohólicas, y, en su caso, sus prórrogas, deberá cubrirse el equivalente al número de veces el valor diario de la Unidad de Medida y Actualización de acuerdo a la siguiente:
 
 TARIFA
 
@@ -2324,7 +2324,7 @@ Sala de degustación 150 150 150 para la venta exclusiva de cerveza artesanal
 
 *ADICIONADA, P.O. 17 DE JUNIO DE 2024*
 
-Por el otorgamiento de modificación de la licencia de funcionamiento de establecimiento para la venta y/o consumo de cerveza artesanal, deberá cubrirse el equivalente al número de veces el valor diario de la Unidad de medida y Actualización por cada trámite, de acuerdo a la siguiente:
+III. Por el otorgamiento de modificación de la licencia de funcionamiento de establecimiento para la venta y/o consumo de cerveza artesanal, deberá cubrirse el equivalente al número de veces el valor diario de la Unidad de medida y Actualización por cada trámite, de acuerdo a la siguiente:
 
 Cambio de giro 50% del costo de la licencia
 
@@ -2332,7 +2332,7 @@ Cambio de domicilio 50% del costo de licencia
 
 Cambio de titularidad 24 (sic)
 
-(DEROGADA, P.O. 17 DE MARZO DE 1999)
+IV. (DEROGADA, P.O. 17 DE MARZO DE 1999)
 
 ###### Artículo 63.
 
@@ -2362,41 +2362,41 @@ TARIFA
 
 CLASE DE VEHÍCULO PESOS POR CADA KM.
 
-Motocicletas \$0.33
+I. Motocicletas \$0.33
 
-Automóviles y Camionetas tipo píck-up y panel, de hasta 10 pasajeros.
+II. Automóviles y Camionetas tipo píck-up y panel, de hasta 10 pasajeros.
 
-\- Sin remolque \$ 0.76
+a). - Sin remolque \$ 0.76
 
-\- Con remolque \$ 1.17
+b). - Con remolque \$ 1.17
 
-Autobuses de pasajeros
+III. Autobuses de pasajeros
 
-\- De 2 ejes \$ 1.08
+a). - De 2 ejes \$ 1.08
 
-\- De 3 ejes \$ 1.43
+b). - De 3 ejes \$ 1.43
 
-\- De 4 ejes \$ 2.10
+c). - De 4 ejes \$ 2.10
 
-Camiones de carga de 2 ejes \$ 1.08
+IV. Camiones de carga de 2 ejes \$ 1.08
 
-Camiones de carga o tractores con semiremolque:
+V. Camiones de carga o tractores con semiremolque:
 
-De 3 ejes \$ 1.43
+a). De 3 ejes \$ 1.43
 
-De 4 ejes \$ 2.10
+b). De 4 ejes \$ 2.10
 
-De 5 ejes \$ 2.81
+c). De 5 ejes \$ 2.81
 
-De 6 ejes \$ 3.00
+d). De 6 ejes \$ 3.00
 
-De 7 ejes \$ 3.60
+e). De 7 ejes \$ 3.60
 
-De 8 ejes \$ 4.19
+f). De 8 ejes \$ 4.19
 
-De 9 ejes \$ 4.84
+g). De 9 ejes \$ 4.84
 
-Por eje excedente a que se refiere el inciso anterior. \$ 0.59
+h). Por eje excedente a que se refiere el inciso anterior. \$ 0.59
 
 *REFORMADO, P.O. 25 DE DICIEMBRE DE 2019*
 
@@ -2420,19 +2420,19 @@ ACTUALIZACIÓN
 
 CONCEPTO
 
-Por el derecho de paso o acceso 1 por c/metro de negocios o establecimientos a lineal o fracción.
+I. Por el derecho de paso o acceso 1 por c/metro de negocios o establecimientos a lineal o fracción.
 
 la autopista.
 
-Por la introducción de instalación 40 por c/km de fibra óptica en el derecho de vía. o fracción.
+II. Por la introducción de instalación 40 por c/km de fibra óptica en el derecho de vía. o fracción.
 
-Por la introducción de instalaciones para la conducción 40 por c/km de gas natural en el derecho de vía. o fracción.
+III. Por la introducción de instalaciones para la conducción 40 por c/km de gas natural en el derecho de vía. o fracción.
 
-Por el cruzamiento subterráneo 10 por c/metro de la autopista para la introducción lineal o fracción.
+IV. Por el cruzamiento subterráneo 10 por c/metro de la autopista para la introducción lineal o fracción.
 
 o instalación de fibra óptica, gas natural o cualquier otro concepto.
 
-Por instalaciones adozadas a 1 por c/metro puentes. lineal o fracción.
+V. Por instalaciones adozadas a 1 por c/metro puentes. lineal o fracción.
 
 Se entenderá que el pago que corresponda por los conceptos establecidos en este artículo, será previo a la prestación del servicio correspondiente y se realizará por bimestres, ante la Oficina Recaudadora del domicilio o ubicación del establecimiento, a más tardar el día 17 de cada mes de cumplimiento, debiendo enterarse, el de Enero y Febrero, en Marzo, el de los meses de Marzo y Abril, en Mayo, el de los meses de Mayo y Junio, en Julio, el de los meses de Julio y Agosto, en Septiembre, el de los meses de Septiembre y Octubre, en Noviembre y el de los meses de Noviembre y Diciembre, en Enero del año siguiente.
 
@@ -2482,19 +2482,19 @@ Por la recepción, evaluación y dictamen de estudios de manifestación de impac
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2016*
 
-Informe preventivo. 40.00 veces el valor diario de la Unidad de Medida y Actualización.
+I. Informe preventivo. 40.00 veces el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2016*
 
-Manifestación de impacto ambiental modalidad general. 80.00 veces el valor diario de la Unidad de Medida y Actualización.
+II. Manifestación de impacto ambiental modalidad general. 80.00 veces el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2016*
 
-Manifestación de impacto ambiental modalidad intermedia 120.00 veces el valor diario de la Unidad de Medida y Actualización.
+III. Manifestación de impacto ambiental modalidad intermedia 120.00 veces el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2016*
 
-Manifestación de impacto ambiental modalidad específica. 160.00 veces el valor diario de la Unidad de Medida y Actualización.
+IV. Manifestación de impacto ambiental modalidad específica. 160.00 veces el valor diario de la Unidad de Medida y Actualización.
 
 El proponente de la obra o proyecto, pagará los derechos por publicación de los avisos de presentación, de manifestación de impacto ambiental, en el Periódico Oficial "El Estado de Sinaloa".
 
@@ -2512,15 +2512,15 @@ Por la recepción evaluación y dictamen de estudios de riesgos ambiental, se pa
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2016*
 
-Informe preliminar de riesgo 40.00 veces el valor diario de la Unidad de Medida y Actualización.
+I. Informe preliminar de riesgo 40.00 veces el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2016*
 
-Estudios de riesgo modalidad análisis de riesgo 80.00 veces el valor diario de la Unidad de Medida y Actualización.
+II. Estudios de riesgo modalidad análisis de riesgo 80.00 veces el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2016*
 
-Por verificación del cumplimiento de las medidas de prevención y mitigación se pagará 35.00 veces el valor diario de la Unidad de Medida y Actualización.
+III. Por verificación del cumplimiento de las medidas de prevención y mitigación se pagará 35.00 veces el valor diario de la Unidad de Medida y Actualización.
 
 ###### Artículo 74.
 
@@ -2528,11 +2528,11 @@ Por el funcionamiento de las fuentes fijas de jurisdicción estatal que emitan o
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2016*
 
-Por la recepción, evaluación y resolución de funcionamiento 80.00 veces el valor diario de la Unidad de Medida y Actualización.
+I. Por la recepción, evaluación y resolución de funcionamiento 80.00 veces el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2016*
 
-Por la verificación de cumplimiento de las condiciones derivadas de la resolución 35.00 veces el valor diario de la Unidad de Medida y Actualización.
+II. Por la verificación de cumplimiento de las condiciones derivadas de la resolución 35.00 veces el valor diario de la Unidad de Medida y Actualización.
 
 ###### Artículo 75.
 
@@ -2592,49 +2592,49 @@ ACTUALIZACIÓN
 
 CONCEPTO
 
-Por el estudio y trámite de la solicitud para la autorización o para su revalidación:
+I. Por el estudio y trámite de la solicitud para la autorización o para su revalidación:
 
-\- Para prestar los servicios de vigilancia en inmuebles 30.00
+a). - Para prestar los servicios de vigilancia en inmuebles 30.00
 
-\- Protección de personas 60.00
+b). - Protección de personas 60.00
 
-\- Investigaciones privadas 50.00
+c). - Investigaciones privadas 50.00
 
-\- Para traslado y custodia de bienes muebles, fondos y valores 50.00
+d). - Para traslado y custodia de bienes muebles, fondos y valores 50.00
 
-Por la expedición de la autorización o su revalidación:
+II. Por la expedición de la autorización o su revalidación:
 
-\- Para prestar los servicios de vigilancia en inmuebles 30.00
+a). - Para prestar los servicios de vigilancia en inmuebles 30.00
 
-\- Para protección de personas 30.00
+b). - Para protección de personas 30.00
 
-\- Para investigaciones privadas 30.00
+c). - Para investigaciones privadas 30.00
 
-\- Para traslado y custodia de bienes muebles, fondos y valores 30.00
+d). - Para traslado y custodia de bienes muebles, fondos y valores 30.00
 
-Por la inscripción de la empresa, organismo o institución en el Registro de Prestadores de Servicios Privados de
+III. Por la inscripción de la empresa, organismo o institución en el Registro de Prestadores de Servicios Privados de
 
 Seguridad:
 
-\- Para prestar los servicios de vigilancia en inmuebles 10.00
+a). - Para prestar los servicios de vigilancia en inmuebles 10.00
 
-\- Para la protección de personas 10.00
+b). - Para la protección de personas 10.00
 
-\- Para investigaciones privadas 10.00
+c). - Para investigaciones privadas 10.00
 
-\- Para traslado y custodia de bienes muebles, fondos y valores 10.00
+d). - Para traslado y custodia de bienes muebles, fondos y valores 10.00
 
-Por la inscripción de cada miembro del personal de la empresa, organismo o institución en el Registro de Prestadores de Servicios Privados de Seguridad independientemente de su modalidad: 0.50
+IV. Por la inscripción de cada miembro del personal de la empresa, organismo o institución en el Registro de Prestadores de Servicios Privados de Seguridad independientemente de su modalidad: 0.50
 
-Por la supervisión de las empresas, organismos e instituciones en la modalidad de:
+V. Por la supervisión de las empresas, organismos e instituciones en la modalidad de:
 
-\- Para prestar los servicios de vigilancia en inmuebles 15.00
+a). - Para prestar los servicios de vigilancia en inmuebles 15.00
 
-\- Para la protección de personas 25.00
+b). - Para la protección de personas 25.00
 
-\- Para investigaciones privadas 20.00
+c). - Para investigaciones privadas 20.00
 
-\- Para traslado y custodia de bienes muebles, fondos y valores 25.00
+d). - Para traslado y custodia de bienes muebles, fondos y valores 25.00
 
 #### Capítulo XIII · DERECHOS POR BUSQUEDA DE INFORMACION PUBLICA NO DISPONIBLE, POR REPRODUCCION Y ENVÍO DE MATERIALES QUE CONTENGAN INFORMACION PUBLICA DEL GOBIERNO DEL ESTADO DE SINALOA O DE SUS ENTIDADES PUBLICAS
 
@@ -2660,17 +2660,17 @@ CONCEPTO
 
 *REFORMADO, P.O. 9 DE DICIEMBRE DE 2015*
 
-\- Por hoja impresa después de las primeras veinte copias que serán gratuitas, en sistemas de copiado en proceso fotomecánico o impresión en hoja de tira continua: 0.005
+a). - Por hoja impresa después de las primeras veinte copias que serán gratuitas, en sistemas de copiado en proceso fotomecánico o impresión en hoja de tira continua: 0.005
 
 *REFORMADO, P.O. 9 DE DICIEMBRE DE 2015*
 
-\- Por hoja impresa, después de las primeras veinte copias que serán gratuitas, en impresora láser o inyección de tinta: 0.015
+b). - Por hoja impresa, después de las primeras veinte copias que serán gratuitas, en impresora láser o inyección de tinta: 0.015
 
-\- Por copia heliográfica o fotográfica de planos:
+c). - Por copia heliográfica o fotográfica de planos:
 
 Tamaño oficio: 0.25
 
-\- Por copia heliográfica de planos:
+d). - Por copia heliográfica de planos:
 
 Tamaño 54 x 35 centímetros: 0.20
 
@@ -2680,13 +2680,13 @@ Tamaño 103 x 35 centímetros: 0.30
 
 Tamaño 103 x 68 centímetros: 0.60
 
-\- Por calca de planos a tinta:
+e). - Por calca de planos a tinta:
 
 Por cada decímetro cuadrado o fracción: 0.15
 
 El mismo trabajo a lápiz, por cada decímetro cuadrado o fracción: 0.10
 
-\- Por dibujo:
+f). - Por dibujo:
 
 En hoja hasta tamaño carta: 0.65
 
@@ -2694,11 +2694,11 @@ Por decímetro cuadrado o fracción excedente: 0.10
 
 2.- Reproducción o captura de archivos en dispositivos magnéticos o discos compactos, por cada unidad de:
 
-\- (DEROGADO, P.O. 9 DE DICIEMBRE DE 2015)
+a). - (DEROGADO, P.O. 9 DE DICIEMBRE DE 2015)
 
 *REFORMADO, P.O. 9 DE DICIEMBRE DE 2015*
 
-\- Disco compacto grabado: 0.125
+b). - Disco compacto grabado: 0.125
 
 ###### Artículo 78 BIS-4.
 
@@ -2742,15 +2742,15 @@ DE LA UNIDAD DE
 
 MEDIDA Y ACTUALIZACIÓN.
 
-Por el estudio de cumplimiento 111.11 de requisitos para permitir la instalación y operación de casas de empeño, la expedición del permiso correspondiente y por su inscripción en el registro estatal de casas de empeño.
+I. Por el estudio de cumplimiento 111.11 de requisitos para permitir la instalación y operación de casas de empeño, la expedición del permiso correspondiente y por su inscripción en el registro estatal de casas de empeño.
 
-Por la revalidación anual del estudio 55.56 de cumplimiento y del permiso.
+II. Por la revalidación anual del estudio 55.56 de cumplimiento y del permiso.
 
-Por cada modificación que se 16.67 solicite del permiso, debido a cambios en la información proporcionada al expedirse el permiso original.
+III. Por cada modificación que se 16.67 solicite del permiso, debido a cambios en la información proporcionada al expedirse el permiso original.
 
-Por la reposición del permiso otorgado 6.95 o de la revalidación, en caso de extravío, robo o deterioro revalidación, en caso de extravío, robo o deterioro grave, a petición del interesado.
+IV. Por la reposición del permiso otorgado 6.95 o de la revalidación, en caso de extravío, robo o deterioro revalidación, en caso de extravío, robo o deterioro grave, a petición del interesado.
 
-Por la revalidación extemporánea del 83.34 estudio de cumplimiento y del permiso
+V. Por la revalidación extemporánea del 83.34 estudio de cumplimiento y del permiso
 
 Los derechos se pagarán ante las oficinas autorizadas previamente al inicio del trámite de las solicitudes de permiso, revalidación, modificación o reposición antes descritas.
 
@@ -2792,9 +2792,9 @@ UNIDAD DE MEDIDA Y
 
 ACTUALIZACION
 
-Por inscripción en el Registro Estatal de Agentes inmobiliarios y expedición de licencia como asesor inmobiliario. 30.00
+a) Por inscripción en el Registro Estatal de Agentes inmobiliarios y expedición de licencia como asesor inmobiliario. 30.00
 
-Por revalidación de licencia como asesor inmobiliario. 30.00
+b) Por revalidación de licencia como asesor inmobiliario. 30.00
 
 ### Título TERCERO · DE LOS PRODUCTOS
 
@@ -2964,11 +2964,11 @@ No tendrán derecho a participación como denunciantes los empleados públicos d
 
 Ingresará al erario del Estado por concepto de los bienes mostrencos, de los vacantes, tesoros y declaratorias de abandono:
 
-La porción que corresponda al mismo, del producto de la venta de los bienes mostrencos y los vacantes;
+I. La porción que corresponda al mismo, del producto de la venta de los bienes mostrencos y los vacantes;
 
-La porción de los tesoros ocultos que corresponde al Estado en el caso previsto por el artículo 875 del Código Civil; y,
+II. La porción de los tesoros ocultos que corresponde al Estado en el caso previsto por el artículo 875 del Código Civil; y,
 
-El producto de la enajenación del desecho ferroso o chatarra de los vehículos, accesorios o componentes declarados abandonados conforme a las disposiciones de la Ley que Regula el Aseguramiento, Administración, Enajenación y Disposición Final de Vehículos Automotores, Accesorios o Componentes Abandonados del Estado de Sinaloa.
+III. El producto de la enajenación del desecho ferroso o chatarra de los vehículos, accesorios o componentes declarados abandonados conforme a las disposiciones de la Ley que Regula el Aseguramiento, Administración, Enajenación y Disposición Final de Vehículos Automotores, Accesorios o Componentes Abandonados del Estado de Sinaloa.
 
 ###### Artículo 105.
 
@@ -2982,9 +2982,9 @@ Las oficinas fiscales comprobarán los ingresos que se obtengan por los concepto
 
 Las cauciones de excarcelación constituidas a favor del Estado serán aplicables, a favor del erario, en los casos siguientes:
 
-Cuando el inculpado desobedezca sin causa justificada la orden de presentarse al juez o tribunal que conozca el proceso; y,
+I. Cuando el inculpado desobedezca sin causa justificada la orden de presentarse al juez o tribunal que conozca el proceso; y,
 
-En los demás gastos previstos a los artículos 398 y 401 del Código de Procedimientos Penales.
+II. En los demás gastos previstos a los artículos 398 y 401 del Código de Procedimientos Penales.
 
 ###### Artículo 107.
 
@@ -3024,23 +3024,23 @@ La percepción de las participaciones se regirá por las Leyes y convenios que l
 
 Sobre el monto de los impuestos y derechos que a continuación se indican, se causarán una tasa adicional del 10%, cuyo producto se destinará a apoyar la educación superior en el Estado:
 
-Impuestos:
+I. Impuestos:
 
-\- Sobre adquisición de vehículos de motor usado;
+a). - Sobre adquisición de vehículos de motor usado;
 
-\- (DEROGADO, P.O. 19 DE SEPTIEMBRE DE 2001)
+b). - (DEROGADO, P.O. 19 DE SEPTIEMBRE DE 2001)
 
-Derechos:
+II. Derechos:
 
-\- Actos del Registros (sic) Civil;
+a). - Actos del Registros (sic) Civil;
 
-\- Legalización de títulos profesionales;
+b). - Legalización de títulos profesionales;
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2007*
 
-\- Licencias y Servicios de Tránsito.
+c). - Licencias y Servicios de Tránsito.
 
-\- Registro público de la propiedad y del comercio, con excepción de los derechos por este concepto aplicables a créditos de habilitación o avío, refaccionarios o hipotecarios, otorgados por instituciones de crédito.
+d). - Registro público de la propiedad y del comercio, con excepción de los derechos por este concepto aplicables a créditos de habilitación o avío, refaccionarios o hipotecarios, otorgados por instituciones de crédito.
 
 ###### Artículo 112.
 
@@ -3060,9 +3060,9 @@ El gravamen a que se refiere este capítulo se pagará al cubrirse el impuesto o
 
 Sobre el monto de los impuestos que a continuación se indican, se causará una tasa adicional del 20%, destinada a la Hacienda Pública Municipal.
 
-Impuesto sobre adquisición de vehículos de motor usado.
+I. Impuesto sobre adquisición de vehículos de motor usado.
 
-(DEROGADA, P.O. 28 DE DICIEMBRE DE 2007)
+II. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2007)
 
 ###### Artículo 115.
 
@@ -3098,17 +3098,17 @@ A partir de la fecha indicada en el artículo anterior se derogan:
 
 3.- Las siguientes leyes:
 
-\- Ley del Impuesto Especial a la Industria algodonera, decreto número 46, publicado en el Periódico Oficial Número 34 del 19 de Marzo de 1966;
+a). - Ley del Impuesto Especial a la Industria algodonera, decreto número 46, publicado en el Periódico Oficial Número 34 del 19 de Marzo de 1966;
 
-\- Ley del Impuesto Especial a las Industrias Congeladoras de Mariscos, decreto Número 171 publicado en el Periódico Oficial Número 122 del 12 de Octubre de 1967;
+b). - Ley del Impuesto Especial a las Industrias Congeladoras de Mariscos, decreto Número 171 publicado en el Periódico Oficial Número 122 del 12 de Octubre de 1967;
 
-\- Ley del Impuesto Especial a la Industria Harinera, decreto Número 111 publicado en el Periódico Oficial Número 41, del 4 de Abril de 1970;
+c). - Ley del Impuesto Especial a la Industria Harinera, decreto Número 111 publicado en el Periódico Oficial Número 41, del 4 de Abril de 1970;
 
-\- Ley del Impuesto Especial a la Industria Arrocera, decreto Número 298, publicado en el Periódico Oficial Número 143, del 28 de Noviembre de 1968;
+d). - Ley del Impuesto Especial a la Industria Arrocera, decreto Número 298, publicado en el Periódico Oficial Número 143, del 28 de Noviembre de 1968;
 
-\- Ley del impuesto Especial sobre Ingresos por Venta de Primera Mano de Hortalizas y Fruta, decreto Número 140 publicado en el Periódico Oficial Número 107, del 6 de septiembre de 1973;
+e). - Ley del impuesto Especial sobre Ingresos por Venta de Primera Mano de Hortalizas y Fruta, decreto Número 140 publicado en el Periódico Oficial Número 107, del 6 de septiembre de 1973;
 
-\- Ley del Impuesto sobre la Producción o Sacrificio de Ganado, decreto número 60, publicado en el Periódico Oficial Número 61, del 21 de Mayo de 1966.
+f). - Ley del Impuesto sobre la Producción o Sacrificio de Ganado, decreto número 60, publicado en el Periódico Oficial Número 61, del 21 de Mayo de 1966.
 
 4.- Decreto Número 204 publicado en el Periódico Oficial Número 125 del 17 de Octubre de 1970, que establece la Cuota Cooperación Pro-Caminos Vecinales.
 
@@ -3456,53 +3456,53 @@ El presente Decreto entrará en vigor a partir del día primero de enero de 1997
 
 En tanto el Estado se mantenga adherido al Sistema Nacional de Coordinación Fiscal en los términos del Convenio de Adhesión continuarán suspendidas las contribuciones estatales siguientes:
 
-IMPUESTOS
+I. IMPUESTOS
 
-\- Impuesto Sobre Ingresos Mercantiles.
+a). - Impuesto Sobre Ingresos Mercantiles.
 
-\- Impuesto Sobre Productos de Capitales.
+b). - Impuesto Sobre Productos de Capitales.
 
-\- Impuesto Sobre Producción de Alcohol.
+c). - Impuesto Sobre Producción de Alcohol.
 
-\- Impuesto Sobre Producción de Azúcar y Mascabado.
+d). - Impuesto Sobre Producción de Azúcar y Mascabado.
 
-\- Impuesto Sobre Producción de Mieles Incristalizables.
+e). - Impuesto Sobre Producción de Mieles Incristalizables.
 
-\- Impuesto Sobre Producción Agrícola.
+f). - Impuesto Sobre Producción Agrícola.
 
-\- Impuesto Sobre Plantas de Beneficio y Establecimientos Metalúrgicos.
+g). - Impuesto Sobre Plantas de Beneficio y Establecimientos Metalúrgicos.
 
-\- Impuesto Sobre Adquisición de Alcohol.
+h). - Impuesto Sobre Adquisición de Alcohol.
 
-\- Impuesto Sobre Enajenación de Alcohol.
+i). - Impuesto Sobre Enajenación de Alcohol.
 
-\- Impuesto Sobre Elaboración y Adquisición de Bebidas Alcohólicas.
+j). - Impuesto Sobre Elaboración y Adquisición de Bebidas Alcohólicas.
 
-\- Impuesto Sobre Almacenes y Expendios de Bebidas Alcohólicas.
+k). - Impuesto Sobre Almacenes y Expendios de Bebidas Alcohólicas.
 
-\- Impuesto Sobre Juegos Permitidos.
+l). - Impuesto Sobre Juegos Permitidos.
 
 ll).- Impuesto Sobre Primera Venta de Gasolina, Grasas Lubricantes y demás derivados del petróleo.
 
-\- Impuesto a la Industria Congeladora de Mariscos.
+m). - Impuesto a la Industria Congeladora de Mariscos.
 
-\- Impuesto a la Industria Harinera.
+n). - Impuesto a la Industria Harinera.
 
-\- Impuesto a la Industria Algodonera.
+ñ). - Impuesto a la Industria Algodonera.
 
-\- Impuesto a la Industria Arrocera.
+o). - Impuesto a la Industria Arrocera.
 
-\- Impuesto Sobre Producción y Sacrificio de Ganado.
+p). - Impuesto Sobre Producción y Sacrificio de Ganado.
 
-\- Impuesto Sobre Primera Venta de Productos Avícolas.
+q). - Impuesto Sobre Primera Venta de Productos Avícolas.
 
-\- Impuesto Pro-Caminos Vecinales.
+r). - Impuesto Pro-Caminos Vecinales.
 
-DERECHOS
+II. DERECHOS
 
-\- Registro de Títulos Profesionales.
+a). - Registro de Títulos Profesionales.
 
-\- Registro de Fierros, Marcas, Tatuajes, Aretes y Señales de los Ganaderos.
+b). - Registro de Fierros, Marcas, Tatuajes, Aretes y Señales de los Ganaderos.
 
 **Artículo TERCERO.**
 
@@ -3516,11 +3516,11 @@ Durante el ejercicio fiscal de 1997, el Impuesto Predial Sobre Fincas Urbanas qu
 
 Durante el año de 1997, el cálculo del Impuesto Predial Sobre Fincas Urbanas se efectuará considerándose el porcentaje de la base gravable sobre la cual en el año de 1996 se aplicó la tarifa contenida en la fracción segunda del Artículo 52 de la presente Ley, de acuerdo a lo siguiente:
 
-\- En las poblaciones en que la base gravable para el cálculo del Impuesto Predial en 1996 fue del 80%, para el presente ejercicio fiscal será de un 90%;
+A). - En las poblaciones en que la base gravable para el cálculo del Impuesto Predial en 1996 fue del 80%, para el presente ejercicio fiscal será de un 90%;
 
-\- En las poblaciones en que la base gravable para el cálculo del Impuesto Predial en 1996 fue del 85%, para el presente ejercicio fiscal será de un 95%; y,
+B). - En las poblaciones en que la base gravable para el cálculo del Impuesto Predial en 1996 fue del 85%, para el presente ejercicio fiscal será de un 95%; y,
 
-\- En las poblaciones en que la base gravable para el cálculo del Impuesto Predial en 1996 fue del 90 y 95%, para el presente ejercicio fiscal será de un 100%.
+C). - En las poblaciones en que la base gravable para el cálculo del Impuesto Predial en 1996 fue del 90 y 95%, para el presente ejercicio fiscal será de un 100%.
 
 P.O. 13 DE AGOSTO DE 1997.
 
@@ -3554,9 +3554,9 @@ P.O. 19 DE SEPTIEMBRE DE 2001.
 
 El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa", con excepción del Artículo Sexto, relativo a la Ley de Coordinación Fiscal del Estado de Sinaloa, cuya vigencia será a partir del 1° de enero de 2002, en el entendido de que para el ejercicio fiscal de 2002 los factores provisionales que entrarán en vigor el 1 de enero de ese año se calcularán conforme lo establecido en el artículo 4 de la Ley, con las siguientes bases:
 
-Para los efectos de la Fracción II se tomarán en cuenta el factor definitivo de distribución de participaciones de 2001, calculado en base al anterior procedimiento y los ingresos municipales propios y por captación de cuotas por el servicio de agua potable de 1999 y 2000.
+a) Para los efectos de la Fracción II se tomarán en cuenta el factor definitivo de distribución de participaciones de 2001, calculado en base al anterior procedimiento y los ingresos municipales propios y por captación de cuotas por el servicio de agua potable de 1999 y 2000.
 
-El factor provisional resultante estará en vigor hasta que se calcule el factor definitivo de 2002 con base en el factor definitivo de distribución de participaciones de 2001, calculado con la anterior metodología así como en los ingresos propios de 2001, consignados en las cuentas públicas municipales aprobadas de 2001 y los informes sobre ingresos por cuotas de agua potable de las Juntas Municipales de Agua Potable y Alcantarillado correspondientes a 2001.
+b) El factor provisional resultante estará en vigor hasta que se calcule el factor definitivo de 2002 con base en el factor definitivo de distribución de participaciones de 2001, calculado con la anterior metodología así como en los ingresos propios de 2001, consignados en las cuentas públicas municipales aprobadas de 2001 y los informes sobre ingresos por cuotas de agua potable de las Juntas Municipales de Agua Potable y Alcantarillado correspondientes a 2001.
 
 **Artículo Segundo.**
 
@@ -3976,9 +3976,9 @@ Los amparos contra actos o resoluciones de las unidades administrativas adscrita
 
 Las unidades administrativas que con la emisión de la Ley del Servicio de Administración Tributaria del Estado de Sinaloa resulten competentes, notificarán por escrito a los contribuyentes de la sustitución de autoridad, para tal efecto se estará a lo siguiente:
 
-Tratándose del ejercicio de las facultades de comprobación, la autoridad que resulte competente notificará por escrito al contribuyente del cambio de autoridad, así como del aumento o sustitución de auditores, antes de continuar con el desahogo de los procedimientos inherentes al acto de fiscalización.
+a) Tratándose del ejercicio de las facultades de comprobación, la autoridad que resulte competente notificará por escrito al contribuyente del cambio de autoridad, así como del aumento o sustitución de auditores, antes de continuar con el desahogo de los procedimientos inherentes al acto de fiscalización.
 
-Tratándose de actos distintos a los actos de fiscalización, dicha notificación se entenderá hecha con el primer acuerdo, aviso o respuesta que recaiga al trámite de que se trate, sin que sea necesario emitir un escrito ex profeso para tal efecto.
+b) Tratándose de actos distintos a los actos de fiscalización, dicha notificación se entenderá hecha con el primer acuerdo, aviso o respuesta que recaiga al trámite de que se trate, sin que sea necesario emitir un escrito ex profeso para tal efecto.
 
 En todo caso, los actos y resoluciones deberán estar debidamente fundados y motivados conforme al texto de la Ley del Servicio de Administración Tributaria del Estado de Sinaloa.
 

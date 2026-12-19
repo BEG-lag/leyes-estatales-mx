@@ -26,33 +26,33 @@ Cuando los diferentes departamentos, viviendas, casas o locales de un inmueble, 
 
 El régimen de propiedad en condominio de inmuebles puede originarse:
 
-Cuando los diferentes departamentos, viviendas, casas o locales de que conste un edificio o que hubieran sido construidos sobre un inmueble con partes de uso común pertenezcan a distintos propietarios;
+I. Cuando los diferentes departamentos, viviendas, casas o locales de que conste un edificio o que hubieran sido construidos sobre un inmueble con partes de uso común pertenezcan a distintos propietarios;
 
-Cuando los diferentes departamentos, viviendas, casas o locales, que se construyan dentro de un inmueble, pero contando éste con partes comunes e indivisibles, cuya propiedad privada se reserve en los términos del artículo anterior, se destinen a la enajenación a personas distintas; y,
+II. Cuando los diferentes departamentos, viviendas, casas o locales, que se construyan dentro de un inmueble, pero contando éste con partes comunes e indivisibles, cuya propiedad privada se reserve en los términos del artículo anterior, se destinen a la enajenación a personas distintas; y,
 
-Cuando el propietario o propietarios de un inmueble lo dividan en diferentes departamentos, viviendas, casas o locales para enajenarlos a distintas personas, siempre que exista un lugar común de propiedad privada, que sea indivisible.
+III. Cuando el propietario o propietarios de un inmueble lo dividan en diferentes departamentos, viviendas, casas o locales para enajenarlos a distintas personas, siempre que exista un lugar común de propiedad privada, que sea indivisible.
 
 ###### Artículo 3o.
 
 Para la constitución del régimen de la propiedad en condominio, el propietario o propietarios deberán declarar su voluntad en escritura pública, la cual deberá contener:
 
-La constancia de haber obtenido declaración de la Dirección de Obras Públicas Municipales, en el sentido de ser realizable el proyecto del condominio, en virtud de ajustarse a las disposiciones legales sobre desarrollo y planificación urbanos y prestación de servicios públicos, así como de los permisos de construcción y salubridad, que requiérase este tipo de obras;
+I. La constancia de haber obtenido declaración de la Dirección de Obras Públicas Municipales, en el sentido de ser realizable el proyecto del condominio, en virtud de ajustarse a las disposiciones legales sobre desarrollo y planificación urbanos y prestación de servicios públicos, así como de los permisos de construcción y salubridad, que requiérase este tipo de obras;
 
-La situación, dimensiones y linderos del terreno que corresponda al condominio de que se trate, con especificación precisa de su separación del resto del área, si está ubicado dentro de un conjunto o unidad habitacional. Asimismo, cuando se trate de construcciones vastas (sic), los límites de los edificios o de las alas o secciones que de por sí deban constituir condominios independientes, en virtud de que la ubicación y número de co-propiedades origine la separación de los condominios en grupos distintos;
+II. La situación, dimensiones y linderos del terreno que corresponda al condominio de que se trate, con especificación precisa de su separación del resto del área, si está ubicado dentro de un conjunto o unidad habitacional. Asimismo, cuando se trate de construcciones vastas (sic), los límites de los edificios o de las alas o secciones que de por sí deban constituir condominios independientes, en virtud de que la ubicación y número de co-propiedades origine la separación de los condominios en grupos distintos;
 
-La descripción general de las construcciones y de la calidad de los materiales empleados o que vayan a emplearse;
+III. La descripción general de las construcciones y de la calidad de los materiales empleados o que vayan a emplearse;
 
-La descripción de cada departamento, vivienda, casa o local, su número, situación, medidas, piezas de que conste, espacio para estacionamiento de vehículos si lo hubiere, y demás datos necesarios para identificarlo;
+IV. La descripción de cada departamento, vivienda, casa o local, su número, situación, medidas, piezas de que conste, espacio para estacionamiento de vehículos si lo hubiere, y demás datos necesarios para identificarlo;
 
-El valor nominal que para los efectos de esta Ley se asigne a cada departamento, vivienda, casa o local, así como el porcentaje que le corresponda sobre el valor total, también nominal, de las partes en condominio;
+V. El valor nominal que para los efectos de esta Ley se asigne a cada departamento, vivienda, casa o local, así como el porcentaje que le corresponda sobre el valor total, también nominal, de las partes en condominio;
 
-El destino general del condominio y en especial de cada departamento, vivienda, casa o local;
+VI. El destino general del condominio y en especial de cada departamento, vivienda, casa o local;
 
-Los bienes de propiedad común y su destino, con la especificación y detalles necesarios y, en su caso, su situación, medidas, partes de que se compongan, características y demás datos necesarios para su identificación;
+VII. Los bienes de propiedad común y su destino, con la especificación y detalles necesarios y, en su caso, su situación, medidas, partes de que se compongan, características y demás datos necesarios para su identificación;
 
-Las características de la póliza de fianza que deben exhibir los obligados, para responder de la construcción de la obra, así como de sus vicios. El monto de la fianza y su término serán fijados por las autoridades que expidan las licencias o permisos de construcción; y,
+VIII. Las características de la póliza de fianza que deben exhibir los obligados, para responder de la construcción de la obra, así como de sus vicios. El monto de la fianza y su término serán fijados por las autoridades que expidan las licencias o permisos de construcción; y,
 
-Los casos y condiciones en que pueda ser modificada la propia escritura.
+IX. Los casos y condiciones en que pueda ser modificada la propia escritura.
 
 Al Apéndice de la escritura se agregarán, debidamente certificados por el Notario, el plano general, los planos de cada uno de los departamentos, viviendas, casas o locales y lugares comunes, así como el Reglamento del propio condominio.
 
@@ -118,19 +118,19 @@ Igualmente tendrán la obligación de organizar asociaciones de vecinos que cola
 
 Presentado el proyecto definitivo de un desarrollo urbano o turístico en condominio y una vez aprobado por la autoridad competente, el acuerdo respectivo deberá contener:
 
-La determinación de la clase, modo, tipo y magnitud del desarrollo.
+I. La determinación de la clase, modo, tipo y magnitud del desarrollo.
 
-La distribución de las áreas del fraccionamiento, según el uso previsto para éstas.
+II. La distribución de las áreas del fraccionamiento, según el uso previsto para éstas.
 
-Las obras e instalaciones de servicios públicos que deben realizarse y las especificaciones a que éstos deben ajustarse.
+III. Las obras e instalaciones de servicios públicos que deben realizarse y las especificaciones a que éstos deben ajustarse.
 
-La fecha o plazo para la iniciación de las obras y su programa de ejecución.
+IV. La fecha o plazo para la iniciación de las obras y su programa de ejecución.
 
-La persona o personas a quienes corresponda el cumplimiento de las obligaciones referentes a la realización de las obras de urbanización e instalaciones de servicios públicos.
+V. La persona o personas a quienes corresponda el cumplimiento de las obligaciones referentes a la realización de las obras de urbanización e instalaciones de servicios públicos.
 
-La autorización para iniciar las obras e instalaciones de servicios, dentro del desarrollo condominial.
+VI. La autorización para iniciar las obras e instalaciones de servicios, dentro del desarrollo condominial.
 
-La autorización para iniciar la venta de los lotes resultantes del desarrollo a terceras personas, y la forma de garantizar la ejecución de las obras y servicios correspondientes.
+VII. La autorización para iniciar la venta de los lotes resultantes del desarrollo a terceras personas, y la forma de garantizar la ejecución de las obras y servicios correspondientes.
 
 ###### Artículo 6o. Bis-G.
 
@@ -162,15 +162,15 @@ El derecho de cada condómino sobre los bienes comunes, será proporcional al va
 
 Son objeto de propiedad común:
 
-El terreno, sótanos, pórticos, puertas de entrada, vestíbulos, galerías, corredores, escaleras, patios, jardines, senderos y calles interiores y espacios que se hayan señalado en los permisos de construcción como suficientes para estacionamiento de vehículos, siempre que sean de uso común;
+I. El terreno, sótanos, pórticos, puertas de entrada, vestíbulos, galerías, corredores, escaleras, patios, jardines, senderos y calles interiores y espacios que se hayan señalado en los permisos de construcción como suficientes para estacionamiento de vehículos, siempre que sean de uso común;
 
-Los locales dedicados a la administración, alojamiento del portero y los destinados a las instalaciones generales y servicios comunes;
+II. Los locales dedicados a la administración, alojamiento del portero y los destinados a las instalaciones generales y servicios comunes;
 
-Las instalaciones, aparatos y demás objetos que sirvan al uso o disfrute común, tales como fosas, pozos, cisternas, tinacos, ascensores, montacargas, incineradores, estufas, hornos, bomba y motores; albañales, canales, conductos de distribución de agua, drenaje, calefacción, electricidad y gas; obras de seguridad y locales deportivos, de recreo, de ornato, de reunión social y otros semejantes, con excepción de los que sirvan exclusivamente a cada departamento, vivienda, casa o local;
+III. Las instalaciones, aparatos y demás objetos que sirvan al uso o disfrute común, tales como fosas, pozos, cisternas, tinacos, ascensores, montacargas, incineradores, estufas, hornos, bomba y motores; albañales, canales, conductos de distribución de agua, drenaje, calefacción, electricidad y gas; obras de seguridad y locales deportivos, de recreo, de ornato, de reunión social y otros semejantes, con excepción de los que sirvan exclusivamente a cada departamento, vivienda, casa o local;
 
-Los cimientos, estructuras, muros de carga y los techos de uso general; y,
+IV. Los cimientos, estructuras, muros de carga y los techos de uso general; y,
 
-Cualesquiera otras partes del inmueble, locales, obras, aparatos o instalaciones que se resuelva, por unanimidad de los condóminos, usar o disfrutar en común o que se establezcan con ese carácter en la escritura constitutiva o en el Reglamento del Condominio.
+V. Cualesquiera otras partes del inmueble, locales, obras, aparatos o instalaciones que se resuelva, por unanimidad de los condóminos, usar o disfrutar en común o que se establezcan con ese carácter en la escritura constitutiva o en el Reglamento del Condominio.
 
 ###### Artículo 10.
 
@@ -224,13 +224,13 @@ En los condominios de construcción vertical, las obras que requieran los techos
 
 Para la realización de obras en los bienes comunes e instalaciones generales, se observarán las siguientes reglas:
 
-Las obras necesarias para mantener el condominio en buen estado de seguridad, estabilidad y conservación, así como para que los servicios funcionen normal y eficazmente, se efectuarán por el Administrador previa licencia, en su caso, de la Dirección de Obras Públicas Municipales, bastando la conformidad del Comité de Vigilancia y sin necesidad de acuerdo de los condóminos, con cargo al fondo de gastos de mantenimiento y administración. Cuando dicho fondo no baste o sea preciso efectuar obras no previstas, el Administrador convocará a asamblea de condóminos, a fin de que, conforme lo prevenga el Reglamento del Condominio, resuelvan lo conducente;
+I. Las obras necesarias para mantener el condominio en buen estado de seguridad, estabilidad y conservación, así como para que los servicios funcionen normal y eficazmente, se efectuarán por el Administrador previa licencia, en su caso, de la Dirección de Obras Públicas Municipales, bastando la conformidad del Comité de Vigilancia y sin necesidad de acuerdo de los condóminos, con cargo al fondo de gastos de mantenimiento y administración. Cuando dicho fondo no baste o sea preciso efectuar obras no previstas, el Administrador convocará a asamblea de condóminos, a fin de que, conforme lo prevenga el Reglamento del Condominio, resuelvan lo conducente;
 
-Los condóminos podrán proceder a reparar los vicios de construcción de los bienes comunes e instalaciones generales, en la proporción que cada uno represente sobre el valor total del condominio, sin perjuicio de hacer exigible la responsabilidad del enajenante, o hacer efectiva la fianza a que refiere el artículo 3o., fracción VIII;
+II. Los condóminos podrán proceder a reparar los vicios de construcción de los bienes comunes e instalaciones generales, en la proporción que cada uno represente sobre el valor total del condominio, sin perjuicio de hacer exigible la responsabilidad del enajenante, o hacer efectiva la fianza a que refiere el artículo 3o., fracción VIII;
 
-Para realizar obras puramente voluntarias que aunque se traduzcan en mejor aspecto o mayor comodidad, no aumenten el valor del condominio, u obras que sin ser necesarias si lo aumenten, se requerirá el voto aprobatorio del 75% de los condóminos, reunidos en Asamblea; y,
+III. Para realizar obras puramente voluntarias que aunque se traduzcan en mejor aspecto o mayor comodidad, no aumenten el valor del condominio, u obras que sin ser necesarias si lo aumenten, se requerirá el voto aprobatorio del 75% de los condóminos, reunidos en Asamblea; y,
 
-Las reparaciones urgentes en los bienes comunes e instalaciones generales, podrán ser efectuadas por los condóminos en caso de faltar el Administrador.
+IV. Las reparaciones urgentes en los bienes comunes e instalaciones generales, podrán ser efectuadas por los condóminos en caso de faltar el Administrador.
 
 En ningún caso se realizarán obras que puedan poner en peligro la estabilidad y conservación o que afecten la seguridad o comodidad del condominio, así como que impidan permanentemente el uso de una parte o servicio común, aunque sea a un solo dueño, ni que demeriten cualquier departamento, vivienda, casa o local. En los dos últimos casos, las obras podrán llevarse a cabo, sin embargo, si existe acuerdo unánime entre los condóminos y en el último, además, si se indemniza al afectado a su plena satisfacción.
 
@@ -256,11 +256,11 @@ Las partes en los contratos para la adquisición de departamentos, viviendas, ca
 
 En todo caso, la enajenación de departamentos, viviendas, casas o locales en los condominios a que se refiere este Capítulo se regirá por las siguientes reglas:
 
-El derecho al tanto se establece exclusivamente, en primer lugar, a favor del inquilino al corriente en el cumplimiento de sus obligaciones y que con tal carácter haya venido ocupando el departamento, vivienda, casa o local y, en segundo lugar, a favor de los organismos públicos que hayan financiado o construido el condominio;
+I. El derecho al tanto se establece exclusivamente, en primer lugar, a favor del inquilino al corriente en el cumplimiento de sus obligaciones y que con tal carácter haya venido ocupando el departamento, vivienda, casa o local y, en segundo lugar, a favor de los organismos públicos que hayan financiado o construido el condominio;
 
-La notificación de enajenación al inquilino, o en su caso, a los organismos públicos, lo hará el condómino por medio del Administrador del inmueble, Notario Público o judicialmente, con expresión del precio ofrecido y demás condiciones de la operación, a efecto de que, dentro de los diez días siguientes, manifieste si hace uso del derecho del tanto; y
+II. La notificación de enajenación al inquilino, o en su caso, a los organismos públicos, lo hará el condómino por medio del Administrador del inmueble, Notario Público o judicialmente, con expresión del precio ofrecido y demás condiciones de la operación, a efecto de que, dentro de los diez días siguientes, manifieste si hace uso del derecho del tanto; y
 
-Si el departamento, vivienda, casa o local, se enajenare con infracción a lo dispuesto en las fracciones anteriores, el inquilino o los organismos públicos podrán subrogarse en los derechos del adquirente, con las mismas condiciones estipuladas en el contrato de compra-venta, siempre que hagan uso del derecho de retracto, con exhibición del precio, dentro de los quince días siguientes al en que hayan tenido conocimiento de la enajenación. Los Notarios o quienes hagan sus veces, se abstendrán de autorizar una escritura de compra-venta si antes no se cercioran de que el vendedor ha respetado el derecho del tanto. En caso de que la notificación se haya hecho por el Administrador del condominio, él mismo deberá comprobar ante el Notario o funcionario autorizado para dar fe, en forma indubitable, el día y hora en que hizo la notificación a que se refiere la fracción anterior.
+III. Si el departamento, vivienda, casa o local, se enajenare con infracción a lo dispuesto en las fracciones anteriores, el inquilino o los organismos públicos podrán subrogarse en los derechos del adquirente, con las mismas condiciones estipuladas en el contrato de compra-venta, siempre que hagan uso del derecho de retracto, con exhibición del precio, dentro de los quince días siguientes al en que hayan tenido conocimiento de la enajenación. Los Notarios o quienes hagan sus veces, se abstendrán de autorizar una escritura de compra-venta si antes no se cercioran de que el vendedor ha respetado el derecho del tanto. En caso de que la notificación se haya hecho por el Administrador del condominio, él mismo deberá comprobar ante el Notario o funcionario autorizado para dar fe, en forma indubitable, el día y hora en que hizo la notificación a que se refiere la fracción anterior.
 
 #### Capítulo CUARTO · De las Asambleas
 
@@ -268,25 +268,25 @@ Si el departamento, vivienda, casa o local, se enajenare con infracción a lo di
 
 La Asamblea de Condóminos es el órgano supremo del condominio. Las Asambleas podrán ser de grupo de condóminos o generales. Serán de grupo de condóminos las convocadas para resolver casos como los previstos en el Artículo 33, las demás serán generales. Para unas y otras rigen las siguientes prevenciones:
 
-Las generales deberán celebrarse cuando menos una vez por año y las de grupo cuantas veces sea necesario, de acuerdo con esta Ley y el Reglamento del Condominio;
+I. Las generales deberán celebrarse cuando menos una vez por año y las de grupo cuantas veces sea necesario, de acuerdo con esta Ley y el Reglamento del Condominio;
 
-Cada condómino gozará de un número de votos igual al porcentaje del valor que su departamento, vivienda, casa o local, represente en el total del condominio;
+II. Cada condómino gozará de un número de votos igual al porcentaje del valor que su departamento, vivienda, casa o local, represente en el total del condominio;
 
-En el caso de condóminos que hayan celebrado contrato con garantía hipotecaria o compra-venta con reserva de dominio en virtud del cual de cumplirse en sus términos lleguen a ser propietarios, gozarán de un número de votos proporcional al precio que hubieren pagado y corresponderá al acreedor la otra proporción del porcentaje. Esta prevención sólo regirá si los acreedores asisten a la Asamblea;
+III. En el caso de condóminos que hayan celebrado contrato con garantía hipotecaria o compra-venta con reserva de dominio en virtud del cual de cumplirse en sus términos lleguen a ser propietarios, gozarán de un número de votos proporcional al precio que hubieren pagado y corresponderá al acreedor la otra proporción del porcentaje. Esta prevención sólo regirá si los acreedores asisten a la Asamblea;
 
-La votación será personal, nominal y directa, pudiéndose delegar la representación y determinar otras formas y procedimientos, si el Reglamento del Condominio lo permite;
+IV. La votación será personal, nominal y directa, pudiéndose delegar la representación y determinar otras formas y procedimientos, si el Reglamento del Condominio lo permite;
 
-Las resoluciones de la Asamblea se tomarán por mayoría simple de votos, excepto en los casos en que esta Ley y el Reglamento del Condominio prescriba una mayoría especial;
+V. Las resoluciones de la Asamblea se tomarán por mayoría simple de votos, excepto en los casos en que esta Ley y el Reglamento del Condominio prescriba una mayoría especial;
 
 (F. DE E., P.O. 27 DE SEPTIEMBRE DE 1973)
 
-Cuando un solo condómino represente más del 50% de los votos, se requerirá, además, el 50% de los votos restantes, para que sean válidos los acuerdos;
+VI. Cuando un solo condómino represente más del 50% de los votos, se requerirá, además, el 50% de los votos restantes, para que sean válidos los acuerdos;
 
-Las Asambleas serán presididas por quien designe el Reglamento del Condominio. El Administrador fungirá como Secretario si es persona física y en caso de ser persona moral, por un representante de ésta;
+VII. Las Asambleas serán presididas por quien designe el Reglamento del Condominio. El Administrador fungirá como Secretario si es persona física y en caso de ser persona moral, por un representante de ésta;
 
-Los condóminos y acreedores registrados podrán convocar a Asamblea sin intervención del Administrador y del Comité de Vigilancia, cuando acrediten ante Notario Público o Juez competente, que representan como mínimo la cuarta parte del valor del condominio; y,
+VIII. Los condóminos y acreedores registrados podrán convocar a Asamblea sin intervención del Administrador y del Comité de Vigilancia, cuando acrediten ante Notario Público o Juez competente, que representan como mínimo la cuarta parte del valor del condominio; y,
 
-Las actas de la Asamblea serán autorizadas por Notario Público, así como por los Presidentes de la Asamblea y del Comité de Vigilancia.
+IX. Las actas de la Asamblea serán autorizadas por Notario Público, así como por los Presidentes de la Asamblea y del Comité de Vigilancia.
 
 ###### Artículo 26.
 
@@ -298,27 +298,27 @@ Las determinaciones adoptadas por la Asamblea en los términos de esta Ley, el R
 
 La Asamblea tendrá las siguientes facultades y obligaciones:
 
-Nombrar y remover libremente al Administrador, en los términos del Reglamento del Condominio, excepto a los que funjan por el primer año, que serán designados por quienes otorguen la escritura constitutiva del condominio. El Administrador podrá ser alguno de los condóminos y la Asamblea fijará la remuneración correspondiente, que será renunciable, si éste acepta servir gratuitamente el cargo;
+I. Nombrar y remover libremente al Administrador, en los términos del Reglamento del Condominio, excepto a los que funjan por el primer año, que serán designados por quienes otorguen la escritura constitutiva del condominio. El Administrador podrá ser alguno de los condóminos y la Asamblea fijará la remuneración correspondiente, que será renunciable, si éste acepta servir gratuitamente el cargo;
 
-Precisar las responsabilidades del Administrador frente a terceros y las que corran a cargo de los condóminos, por actos de aquél, ejecutados en el desempeño de su cargo;
+II. Precisar las responsabilidades del Administrador frente a terceros y las que corran a cargo de los condóminos, por actos de aquél, ejecutados en el desempeño de su cargo;
 
-Nombrar y remover libremente al Comité de Vigilancia;
+III. Nombrar y remover libremente al Comité de Vigilancia;
 
-Resolver sobre la clase y monto de garantía que deba otorgar el Administrador, respecto del fiel desempeño de su encargo y el manejo de los fondos a su cuidado, tanto para el mantenimiento y administración del condominio, como el de reserva para la reposición de implementos;
+IV. Resolver sobre la clase y monto de garantía que deba otorgar el Administrador, respecto del fiel desempeño de su encargo y el manejo de los fondos a su cuidado, tanto para el mantenimiento y administración del condominio, como el de reserva para la reposición de implementos;
 
-Examinar y aprobar el estado de cuenta anual que presente el Administrador;
+V. Examinar y aprobar el estado de cuenta anual que presente el Administrador;
 
-Discutir y aprobar el presupuesto de gastos para cada año;
+VI. Discutir y aprobar el presupuesto de gastos para cada año;
 
-Establecer las cuotas a cargo de los condóminos para constituir un fondo destinado a los gastos de mantenimiento y administración, y otro fondo de reserva, para la adquisición o reparación de implementes (sic) y maquinaria con que deba contar el condominio. El pago podrá dividirse en mensualidades, que deberán cubrirse por adelantado. El monto de estos fondos se integrará en proporción al valor de cada departamento, vivienda, casa o local, de acuerdo con lo dispuesto por el Artículo 3o., Fracción V de esta Ley. Las primeras aportaciones para la constitución de ambos fondos, serán determinadas en el Reglamento del Condominio. El fondo de mantenimiento y administración deberá ser suficiente para contar anticipadamente con el numerario que cubra los gastos de tres meses. El fondo de reserva, mientras no se aplique, deberá invertirse en valores de renta fija, redimibles a la vista;
+VII. Establecer las cuotas a cargo de los condóminos para constituir un fondo destinado a los gastos de mantenimiento y administración, y otro fondo de reserva, para la adquisición o reparación de implementes (sic) y maquinaria con que deba contar el condominio. El pago podrá dividirse en mensualidades, que deberán cubrirse por adelantado. El monto de estos fondos se integrará en proporción al valor de cada departamento, vivienda, casa o local, de acuerdo con lo dispuesto por el Artículo 3o., Fracción V de esta Ley. Las primeras aportaciones para la constitución de ambos fondos, serán determinadas en el Reglamento del Condominio. El fondo de mantenimiento y administración deberá ser suficiente para contar anticipadamente con el numerario que cubra los gastos de tres meses. El fondo de reserva, mientras no se aplique, deberá invertirse en valores de renta fija, redimibles a la vista;
 
-Promover lo procedente ante las autoridades competentes, cuando el Administrador infrinja esta Ley, la escritura constitutiva, el Reglamento del Condominio, así como cualquier disposición legal aplicable;
+VIII. Promover lo procedente ante las autoridades competentes, cuando el Administrador infrinja esta Ley, la escritura constitutiva, el Reglamento del Condominio, así como cualquier disposición legal aplicable;
 
-Adoptar las medidas conducentes sobre los asuntos de interés común que no se encuentren comprendidos dentro de las atribuciones del Administrador;
+IX. Adoptar las medidas conducentes sobre los asuntos de interés común que no se encuentren comprendidos dentro de las atribuciones del Administrador;
 
-Modificar la escritura constitutiva y el Reglamento del Condominio, en los casos y condiciones que ambos prevean, de acuerdo con las disposiciones legales aplicables; y
+X. Modificar la escritura constitutiva y el Reglamento del Condominio, en los casos y condiciones que ambos prevean, de acuerdo con las disposiciones legales aplicables; y
 
-Las demás que le confiera esta Ley, la escritura constitutiva, el Reglamento del Condominio y demás preceptos legales aplicables.
+XI. Las demás que le confiera esta Ley, la escritura constitutiva, el Reglamento del Condominio y demás preceptos legales aplicables.
 
 #### Capítulo QUINTO · Del Administrador
 
@@ -330,43 +330,43 @@ Los condominios serán administrados por la persona física o moral que designe 
 
 El Administrador del condominio tendrá las siguientes facultades y obligaciones:
 
-Llevar debidamente autorizados por la Secretaría del Ayuntamiento del Municipio donde se encuentre ubicado el condominio, un libro de actas de las Asambleas y un libro de registro de los acreedores que manifiesten, dentro del primer mes de constituidos los créditos, o en el de enero de cada año, su decisión de concurrir a las Asambleas. En este registro se anotarán la conformidad de acreedor y deudor, sobre los saldos pendientes de cubrirse y en caso de discrepancia o de renuncia del deudor a expresar su voluntad se asentarán los saldos que determine el Comité de Vigilancia, indicándose la proporción correspondiente al acreedor y al deudor, respecto de los votos atribuidos al departamento, vivienda, casa o local de que se trate. Para los efectos de votación previstos en esta fracción, estas inscripciones sólo tendrán validez por el trimestre en que se practiquen, de los cuales el Administrador expedirá constancia al acreedor interesado;
+I. Llevar debidamente autorizados por la Secretaría del Ayuntamiento del Municipio donde se encuentre ubicado el condominio, un libro de actas de las Asambleas y un libro de registro de los acreedores que manifiesten, dentro del primer mes de constituidos los créditos, o en el de enero de cada año, su decisión de concurrir a las Asambleas. En este registro se anotarán la conformidad de acreedor y deudor, sobre los saldos pendientes de cubrirse y en caso de discrepancia o de renuncia del deudor a expresar su voluntad se asentarán los saldos que determine el Comité de Vigilancia, indicándose la proporción correspondiente al acreedor y al deudor, respecto de los votos atribuidos al departamento, vivienda, casa o local de que se trate. Para los efectos de votación previstos en esta fracción, estas inscripciones sólo tendrán validez por el trimestre en que se practiquen, de los cuales el Administrador expedirá constancia al acreedor interesado;
 
-Cuidar y vigilar los bienes del condominio y los servicios comunes, promoviendo la integración, organización y desarrollo de la comunidad. Entre los servicios comunes están comprendidos los que a su vez sean comunes con otros condóminos o con vecinos de casas unifamiliares, cuando estén ubicados dentro de un conjunto o unidad urbana habitacional, o constituyan edificios, alas o secciones de una construcción vasta (sic);
+II. Cuidar y vigilar los bienes del condominio y los servicios comunes, promoviendo la integración, organización y desarrollo de la comunidad. Entre los servicios comunes están comprendidos los que a su vez sean comunes con otros condóminos o con vecinos de casas unifamiliares, cuando estén ubicados dentro de un conjunto o unidad urbana habitacional, o constituyan edificios, alas o secciones de una construcción vasta (sic);
 
-Llevar y conservar los libros y documentación relacionados con el condominio, los cuales en todo tiempo deberán estar a disposición de los condóminos y acreedores registrados, para su consulta;
+III. Llevar y conservar los libros y documentación relacionados con el condominio, los cuales en todo tiempo deberán estar a disposición de los condóminos y acreedores registrados, para su consulta;
 
-Realizar todos los actos de administración y conservación del condominio;
+IV. Realizar todos los actos de administración y conservación del condominio;
 
-Atender la operación y mantenimiento de las instalaciones y servicios generales;
+V. Atender la operación y mantenimiento de las instalaciones y servicios generales;
 
-Ejecutar los acuerdos de la Asamblea;
+VI. Ejecutar los acuerdos de la Asamblea;
 
-Recaudar de los condóminos la cuota que a cada uno corresponda aportar para los fondos de mantenimiento y administración, y de reserva;
+VII. Recaudar de los condóminos la cuota que a cada uno corresponda aportar para los fondos de mantenimiento y administración, y de reserva;
 
-Efectuar los gastos de mantenimiento y administración del condominio con cargo al fondo correspondiente, en los términos del Reglamento del Condominio;
+VIII. Efectuar los gastos de mantenimiento y administración del condominio con cargo al fondo correspondiente, en los términos del Reglamento del Condominio;
 
-Otorgar recibo a cada uno de los condóminos por las cantidades que hayan aportado en el mes anterior para los fondos de mantenimiento y administración, y de reserva. Dichos recibos expresarán en su caso, los saldos a cargo de cada condómino;
+IX. Otorgar recibo a cada uno de los condóminos por las cantidades que hayan aportado en el mes anterior para los fondos de mantenimiento y administración, y de reserva. Dichos recibos expresarán en su caso, los saldos a cargo de cada condómino;
 
-Entregar mensualmente a cada condómino, recabando constancia de quien lo reciba, un estado de cuenta que comprenda:
+X. Entregar mensualmente a cada condómino, recabando constancia de quien lo reciba, un estado de cuenta que comprenda:
 
-\- Relación pormenorizada de los gastos del mes anterior, efectuados con cargo al fondo de mantenimiento y administración;
+a). - Relación pormenorizada de los gastos del mes anterior, efectuados con cargo al fondo de mantenimiento y administración;
 
-\- Estado consolidado que muestre los montos de las aportaciones y cuotas pendientes de cubrirse. El Administrador tendrá a disposición de los condóminos que quieran consultarlo, una relación del mismo en que consten las cantidades que cada uno aportó para los fondos de mantenimiento y administración, y de reserva, con expresión de saldos de cuotas pendientes de cubrirse; y,
+b). - Estado consolidado que muestre los montos de las aportaciones y cuotas pendientes de cubrirse. El Administrador tendrá a disposición de los condóminos que quieran consultarlo, una relación del mismo en que consten las cantidades que cada uno aportó para los fondos de mantenimiento y administración, y de reserva, con expresión de saldos de cuotas pendientes de cubrirse; y,
 
-\- Saldo del fondo de mantenimiento y administración y fines para el que se destinará en el mes subsiguiente o, en su caso, monto y relación de adeudos por cubrirse.
+c). - Saldo del fondo de mantenimiento y administración y fines para el que se destinará en el mes subsiguiente o, en su caso, monto y relación de adeudos por cubrirse.
 
 El condómino tendrá un plazo de cinco días contados a partir de la fecha de entrega de dicha documentación, para formular las observaciones u objeciones que considere pertinentes. Transcurrido dicho plazo, se considerará que está de acuerdo con la misma, a reserva de la aprobación por parte de la Asamblea;
 
-Convocar a Asamblea, cuando menos con diez días de anticipación a la fecha en que pretenda celebrarse, indicando lugar dentro del condominio o el que se haya fijado en el Reglamento del Condominio, así como la hora en que deba verificarse, con inclusión de la orden del día. Los condóminos y acreedores registrados o sus representantes serán notificados en el lugar que para tal efecto hayan señalado, mediante nota por escrito;
+XI. Convocar a Asamblea, cuando menos con diez días de anticipación a la fecha en que pretenda celebrarse, indicando lugar dentro del condominio o el que se haya fijado en el Reglamento del Condominio, así como la hora en que deba verificarse, con inclusión de la orden del día. Los condóminos y acreedores registrados o sus representantes serán notificados en el lugar que para tal efecto hayan señalado, mediante nota por escrito;
 
 Además del envío de la nota anterior, el Administrador colocará la convocatoria en uno o más lugares visibles del condominio.
 
 En caso de urgencia se convocará a Asamblea con la anticipación que las circunstancias determinen;
 
-Exigir la responsabilidad en que incurran los condóminos, por infracción a lo dispuesto en el Artículo 17 de esta Ley; y,
+XII. Exigir la responsabilidad en que incurran los condóminos, por infracción a lo dispuesto en el Artículo 17 de esta Ley; y,
 
-Desempeñar las demás funciones y cumplir con las obligaciones inherentes a su cargo y vigilar la debida observancia de esta Ley, la escritura constitutiva, el Reglamento del Condominio, los acuerdos de la Asamblea, del Comité de Vigilancia y demás disposiciones legales aplicables.
+XIII. Desempeñar las demás funciones y cumplir con las obligaciones inherentes a su cargo y vigilar la debida observancia de esta Ley, la escritura constitutiva, el Reglamento del Condominio, los acuerdos de la Asamblea, del Comité de Vigilancia y demás disposiciones legales aplicables.
 
 ###### Artículo 30.
 
@@ -380,21 +380,21 @@ Las medidas que adopte y disposiciones que dicte el Administrador dentro de sus 
 
 El Comité de Vigilancia se integrará con tres miembros y tendrá las siguientes facultades y obligaciones:
 
-Cerciorarse de que el Administrador cumpla con los acuerdos de la Asamblea General, así como los demás deberes que le impone esta Ley, la escritura constitutiva y el Reglamento del Condominio;
+I. Cerciorarse de que el Administrador cumpla con los acuerdos de la Asamblea General, así como los demás deberes que le impone esta Ley, la escritura constitutiva y el Reglamento del Condominio;
 
-Verificar los estados de cuenta que debe rendir el Administrador ante la Asamblea;
+II. Verificar los estados de cuenta que debe rendir el Administrador ante la Asamblea;
 
-Constatar las inversiones de los fondos de mantenimiento y administración, y de reserva;
+III. Constatar las inversiones de los fondos de mantenimiento y administración, y de reserva;
 
-Dar cuenta a la Asamblea de sus observaciones sobre la Administración del condominio;
+IV. Dar cuenta a la Asamblea de sus observaciones sobre la Administración del condominio;
 
-Informar a la Asamblea sobre el incumplimiento de las obligaciones de los condóminos con que dé cuenta el Administrador;
+V. Informar a la Asamblea sobre el incumplimiento de las obligaciones de los condóminos con que dé cuenta el Administrador;
 
-Coadyuvar con el Administrador en observaciones a los condóminos sobre el cumplimiento de sus obligaciones;
+VI. Coadyuvar con el Administrador en observaciones a los condóminos sobre el cumplimiento de sus obligaciones;
 
-Convocar a Asamblea de condóminos cuando a su requerimiento al Administrador no lo haga dentro de los tres días siguientes. Asimismo, cuando a su juicio sea necesario informar a la Asamblea de las irregularidades en que haya incurrido el Administrador, con notificación a éste para que comparezca ante la Asamblea; y,
+VII. Convocar a Asamblea de condóminos cuando a su requerimiento al Administrador no lo haga dentro de los tres días siguientes. Asimismo, cuando a su juicio sea necesario informar a la Asamblea de las irregularidades en que haya incurrido el Administrador, con notificación a éste para que comparezca ante la Asamblea; y,
 
-Las demás que deriven de esta Ley, la escritura constitutiva y el Reglamento del Condominio.
+VIII. Las demás que deriven de esta Ley, la escritura constitutiva y el Reglamento del Condominio.
 
 #### Capítulo SEPTIMO · Del Reglamento del Condominio
 
@@ -402,19 +402,19 @@ Las demás que deriven de esta Ley, la escritura constitutiva y el Reglamento de
 
 El Reglamento del Condominio contendrá, cuando menos, lo siguiente:
 
-Los derechos y obligaciones de los condóminos, respecto de los bienes de uso común, especificando las limitaciones a que queda sujeto el ejercicio del derecho de usar tales bienes, así como los propios;
+I. Los derechos y obligaciones de los condóminos, respecto de los bienes de uso común, especificando las limitaciones a que queda sujeto el ejercicio del derecho de usar tales bienes, así como los propios;
 
-Las medidas que deban tomarse para la mejor administración, mantenimiento y operación del condominio;
+II. Las medidas que deban tomarse para la mejor administración, mantenimiento y operación del condominio;
 
-Las disposiciones necesarias que propicien la integración, organización y desarrollo de la comunidad de condóminos;
+III. Las disposiciones necesarias que propicien la integración, organización y desarrollo de la comunidad de condóminos;
 
-Forma de convocar a Asamblea de condóminos y quien debe presidirla;
+IV. Forma de convocar a Asamblea de condóminos y quien debe presidirla;
 
-Forma de designar al Administrador, los requisitos que debe reunir, así como su remuneración, reproduciendo además, las facultades y obligaciones que le confieren esta Ley, la escritura constitutiva y los casos en que proceda su remoción;
+V. Forma de designar al Administrador, los requisitos que debe reunir, así como su remuneración, reproduciendo además, las facultades y obligaciones que le confieren esta Ley, la escritura constitutiva y los casos en que proceda su remoción;
 
-Forma de designar el Comité de Vigilancia, los requisitos que deban reunir sus miembros, su remuneración y los casos en que proceda su remoción; y,
+VI. Forma de designar el Comité de Vigilancia, los requisitos que deban reunir sus miembros, su remuneración y los casos en que proceda su remoción; y,
 
-Las materias que le reserven la escritura constitutiva y la presente Ley.
+VII. Las materias que le reserven la escritura constitutiva y la presente Ley.
 
 #### Capítulo OCTAVO · De los Gastos, Obligaciones Fiscales y Controversias
 

@@ -77,15 +77,15 @@ Son autoridades estatales en materia de tránsito: El Gobernador del Estado en l
 
 Son autoridades municipales en materia de tránsito:
 
-Los Ayuntamientos;
+I. Los Ayuntamientos;
 
-Los Presidentes Municipales;
+II. Los Presidentes Municipales;
 
-Los Directores o Titulares de Seguridad Pública y Tránsito Municipal; y
+III. Los Directores o Titulares de Seguridad Pública y Tránsito Municipal; y
 
-Los Delegados y Subdelegados de Gobierno;
+IV. Los Delegados y Subdelegados de Gobierno;
 
-Policías de Tránsito.
+V. Policías de Tránsito.
 
 #### Capítulo II · De las atribuciones de las autoridades
 
@@ -93,145 +93,145 @@ Policías de Tránsito.
 
 Corresponde al Titular del Poder Ejecutivo del Estado en materia de tránsito:
 
-Dictar lo necesario para la exacta observancia de la presente Ley;
+I. Dictar lo necesario para la exacta observancia de la presente Ley;
 
-Celebrar conforme a lo dispuesto en la Constitución Política de los Estados Unidos Mexicanos convenios con los Ayuntamientos, a solicitud de éstos, los que deberán ser aprobados por cuando menos las dos terceras partes de los miembros del Cabildo de que se trate, para ejercer en forma concurrente o total la función pública de tránsito y vialidad en su respectiva circunscripción; en igual forma celebrar los convenios respectivos para que los ayuntamientos presten el servicio en materia de tránsito terrestre en vías de jurisdicción estatal, cuando exista imposibilidad manifiesta del Gobierno del estado a prestar dicho servicio;
+II. Celebrar conforme a lo dispuesto en la Constitución Política de los Estados Unidos Mexicanos convenios con los Ayuntamientos, a solicitud de éstos, los que deberán ser aprobados por cuando menos las dos terceras partes de los miembros del Cabildo de que se trate, para ejercer en forma concurrente o total la función pública de tránsito y vialidad en su respectiva circunscripción; en igual forma celebrar los convenios respectivos para que los ayuntamientos presten el servicio en materia de tránsito terrestre en vías de jurisdicción estatal, cuando exista imposibilidad manifiesta del Gobierno del estado a prestar dicho servicio;
 
-Acordar con los Ayuntamientos las especificaciones para la coordinación intermunicipal del tránsito y vialidad;
+III. Acordar con los Ayuntamientos las especificaciones para la coordinación intermunicipal del tránsito y vialidad;
 
-Coordinar la planeación, operación, regulación, seguridad y vigilancia del sistema de tránsito y vialidad en las vías de jurisdicción estatal;
+IV. Coordinar la planeación, operación, regulación, seguridad y vigilancia del sistema de tránsito y vialidad en las vías de jurisdicción estatal;
 
-Las demás que le otorgue la Constitución General de la República, la Constitución Política del Estado de Baja California Sur, y la presente Ley.
+V. Las demás que le otorgue la Constitución General de la República, la Constitución Política del Estado de Baja California Sur, y la presente Ley.
 
 ###### Artículo 13.
 
 Corresponde a los Ayuntamientos:
 
-Celebrar convenios conforme lo dispuesto en la presente Ley;
+I. Celebrar convenios conforme lo dispuesto en la presente Ley;
 
-Disponer lo necesario para la debida observancia y aplicación de la presente Ley;
+II. Disponer lo necesario para la debida observancia y aplicación de la presente Ley;
 
-Establecer políticas públicas que involucren a los particulares en la creación de una cultura que facilite a los discapacitados al acceso a todo tipo de negocios comerciales, y transporte y zonas peatonales, evitando los obstáculos y todo tipo de barreras arquitectónicas de conformidad a la Norma Oficial Mexicana respectiva;
+III. Establecer políticas públicas que involucren a los particulares en la creación de una cultura que facilite a los discapacitados al acceso a todo tipo de negocios comerciales, y transporte y zonas peatonales, evitando los obstáculos y todo tipo de barreras arquitectónicas de conformidad a la Norma Oficial Mexicana respectiva;
 
 *ADICIONADA [N. DE E. REFORMADA], B.O. 30 DE NOVIEMBRE DE 2013*
 
-Impulsar programas encaminados al fomento del uso de la bicicleta como medio de transporte y la recreación ciudadana;
+IV. Impulsar programas encaminados al fomento del uso de la bicicleta como medio de transporte y la recreación ciudadana;
 
 *ADICIONADA, B.O. 30 DE NOVIEMBRE DE 2013*
 
-Incluir dentro de su presupuesto y realizar adecuaciones arquitectónicas en sus calles y avenidas para la seguridad de las personas ciclistas; y
+V. Incluir dentro de su presupuesto y realizar adecuaciones arquitectónicas en sus calles y avenidas para la seguridad de las personas ciclistas; y
 
 *REFORMADA [N. DE E. ADICIONADA], B.O. 30 DE NOVIEMBRE DE 2013*
 
-Las demás que le otorgue la presente Ley y el Reglamento respectivo que al efecto expida.
+VI. Las demás que le otorgue la presente Ley y el Reglamento respectivo que al efecto expida.
 
 ###### Artículo 14.
 
 Corresponde a los Presidentes Municipales:
 
-Dictar medidas necesarias para la observancia y cumplimiento de las disposiciones legales relativas al tránsito y vialidad;
+I. Dictar medidas necesarias para la observancia y cumplimiento de las disposiciones legales relativas al tránsito y vialidad;
 
-Vigilar el fiel desempeño de las funciones encomendadas a la policía de tránsito municipal;
+II. Vigilar el fiel desempeño de las funciones encomendadas a la policía de tránsito municipal;
 
-Proponer al Ayuntamiento los convenios en materia de tránsito que pretendan celebrarse con el Ejecutivo Estatal o con otros Ayuntamientos;
+III. Proponer al Ayuntamiento los convenios en materia de tránsito que pretendan celebrarse con el Ejecutivo Estatal o con otros Ayuntamientos;
 
-Ejecutar los acuerdos del Ayuntamiento relacionados con el tránsito, en la esfera de su competencia;
+IV. Ejecutar los acuerdos del Ayuntamiento relacionados con el tránsito, en la esfera de su competencia;
 
-Suscribir cuando sea necesario, convenios con particulares a efecto de que se realicen las verificaciones vehiculares;
+V. Suscribir cuando sea necesario, convenios con particulares a efecto de que se realicen las verificaciones vehiculares;
 
-Vigilar que se lleven a cabo programas de educación vial que garanticen la seguridad en las vías públicas, de las personas y su patrimonio, estableciendo los centros de instrucción que sean necesarios para tal efecto;
+VI. Vigilar que se lleven a cabo programas de educación vial que garanticen la seguridad en las vías públicas, de las personas y su patrimonio, estableciendo los centros de instrucción que sean necesarios para tal efecto;
 
-Tramitar los recursos legales promovidos por los particulares, de conformidad con la presente Ley;
+VII. Tramitar los recursos legales promovidos por los particulares, de conformidad con la presente Ley;
 
-Promover la realización de estudios técnicos requeridos para satisfacer las necesidades en materia de Tránsito y vialidad; y
+VIII. Promover la realización de estudios técnicos requeridos para satisfacer las necesidades en materia de Tránsito y vialidad; y
 
-Las demás que le otorguen las disposiciones jurídicas y administrativas aplicables, la presente Ley y el Reglamento respectivo.
+IX. Las demás que le otorguen las disposiciones jurídicas y administrativas aplicables, la presente Ley y el Reglamento respectivo.
 
 ###### Artículo 15.
 
 Le corresponde dentro de su jurisdicción territorial al Director o Titular de Seguridad Pública y Tránsito Municipal:
 
-Establecer las medidas tendientes a evitar infracciones y accidentes de tránsito en las vías públicas;
+I. Establecer las medidas tendientes a evitar infracciones y accidentes de tránsito en las vías públicas;
 
-Auxiliar cuando así lo soliciten las autoridades competentes, en la prevención de la comisión de delitos;
+II. Auxiliar cuando así lo soliciten las autoridades competentes, en la prevención de la comisión de delitos;
 
-Auxiliar al Ministerio Público y a las autoridades judiciales y administrativas cuando sea requerido para ello;
+III. Auxiliar al Ministerio Público y a las autoridades judiciales y administrativas cuando sea requerido para ello;
 
-Elaborar y mantener permanentemente actualizadas las estadísticas para la eficaz prestación del servicio público de tránsito;
+IV. Elaborar y mantener permanentemente actualizadas las estadísticas para la eficaz prestación del servicio público de tránsito;
 
-Ejercer el mando directo de la policía de tránsito, coordinando sus actuaciones de manera que desarrolle sus funciones bajo los principios de legalidad, eficiencia, profesionalismo y honradez;
+V. Ejercer el mando directo de la policía de tránsito, coordinando sus actuaciones de manera que desarrolle sus funciones bajo los principios de legalidad, eficiencia, profesionalismo y honradez;
 
-Imponer correcciones disciplinarias a los elementos que integren la policía de tránsito a su cargo;
+VI. Imponer correcciones disciplinarias a los elementos que integren la policía de tránsito a su cargo;
 
-Presentar al Ayuntamiento, informe semestral de las actividades realizadas por la policía de tránsito a su cargo, así como un inventario de los recursos humanos y materiales con que se presta el servicio;
+VII. Presentar al Ayuntamiento, informe semestral de las actividades realizadas por la policía de tránsito a su cargo, así como un inventario de los recursos humanos y materiales con que se presta el servicio;
 
-Impartir los cursos de educación vial y aplicar los exámenes correspondientes;
+VIII. Impartir los cursos de educación vial y aplicar los exámenes correspondientes;
 
-Expedir licencias y permisos para conducir;
+IX. Expedir licencias y permisos para conducir;
 
-Expedir y entregar a los propietarios o legítimos poseedores de vehículos, las placas metálicas, tarjetas de circulación, calcomanías u hologramas y demás signos de identificación que por la naturaleza de los vehículos y condiciones de prestación de los servicios se requieran, una vez que hayan cumplido con los requisitos que para tal efecto establecen las disposiciones aplicables;
+X. Expedir y entregar a los propietarios o legítimos poseedores de vehículos, las placas metálicas, tarjetas de circulación, calcomanías u hologramas y demás signos de identificación que por la naturaleza de los vehículos y condiciones de prestación de los servicios se requieran, una vez que hayan cumplido con los requisitos que para tal efecto establecen las disposiciones aplicables;
 
-Observar que se realicen verificaciones periódicas, de las condiciones físicas y electromecánica de los vehículos;
+XI. Observar que se realicen verificaciones periódicas, de las condiciones físicas y electromecánica de los vehículos;
 
 *ADICIONADA [N. DE E. REFORMADA], B.O. 30 DE NOVIEMBRE DE 2013*
 
-Realizar campañas encaminadas a crear una cultura de respeto hacia las personas que utilizan la bicicleta y transitan por las ciclovías.
+XII. Realizar campañas encaminadas a crear una cultura de respeto hacia las personas que utilizan la bicicleta y transitan por las ciclovías.
 
 *REFORMADA, B.O. 30 DE NOVIEMBRE DE 2013*
 
-Planear y ejecutar programas encaminados al fomento del uso de la bicicleta como medio de transporte y la recreación ciudadana y para extremar medidas de seguridad de las y los ciclistas se incluyen disposiciones reglamentarias y el señalamiento necesario en las vialidades;
+XIII. Planear y ejecutar programas encaminados al fomento del uso de la bicicleta como medio de transporte y la recreación ciudadana y para extremar medidas de seguridad de las y los ciclistas se incluyen disposiciones reglamentarias y el señalamiento necesario en las vialidades;
 
 Las medidas de seguridad para las y los ciclistas deberán basarse en el derecho de utilizar la vía pública al igual que quienes utilizan otro tipo de vehículo y a que se les respete su espacio tal como si viajaran en un automotor y no deberán ser rebasados cuando no se den las condiciones de seguridad.
 
 *ADICIONADA, B.O. 30 DE NOVIEMBRE DE 2013*
 
-Cuidar que en las vialidades se realicen adecuaciones para la seguridad de las y los ciclistas;
+XIV. Cuidar que en las vialidades se realicen adecuaciones para la seguridad de las y los ciclistas;
 
 *ADICIONADA, B.O. 30 DE NOVIEMBRE DE 2013*
 
-Las que esta Ley y las demás disposiciones legales le señalen.
+XV. Las que esta Ley y las demás disposiciones legales le señalen.
 
 ###### Artículo 16.
 
 A los Delegados, Subdelegados de Gobierno y Policías de Tránsito Municipal les corresponde:
 
-De los Delegados y subdelegados:
+I. De los Delegados y subdelegados:
 
-Vigilar el cumplimiento de la presente Ley y sus reglamentos;
+a). Vigilar el cumplimiento de la presente Ley y sus reglamentos;
 
-Proporcionar a las personas que lo soliciten los informes inherentes al tránsito de vehículos terrestres en las vías públicas;
+b). Proporcionar a las personas que lo soliciten los informes inherentes al tránsito de vehículos terrestres en las vías públicas;
 
-Remitir de manera mensual a la Dirección de Seguridad y Tránsito Municipal de que se trate, un informe detallado de las infracciones aplicadas, de los permisos de circulación expedidos, y de cualquier necesidad que se registre en materia de tránsito;
+c). Remitir de manera mensual a la Dirección de Seguridad y Tránsito Municipal de que se trate, un informe detallado de las infracciones aplicadas, de los permisos de circulación expedidos, y de cualquier necesidad que se registre en materia de tránsito;
 
-Establecer la coordinación y acuerdos necesarios para que se cumpla con las disposiciones de la presente ley;
+d). Establecer la coordinación y acuerdos necesarios para que se cumpla con las disposiciones de la presente ley;
 
-Las demás que estas y otras leyes aplicables le impongan.
+e). Las demás que estas y otras leyes aplicables le impongan.
 
-De los Policías de Tránsito Municipal:
+II. De los Policías de Tránsito Municipal:
 
-Vigilar el cumplimiento de la presente Ley y sus reglamentos, interviniendo en la prevención y conocimiento de las infracciones a los mismos;
+a). Vigilar el cumplimiento de la presente Ley y sus reglamentos, interviniendo en la prevención y conocimiento de las infracciones a los mismos;
 
-Hacer constar las infracciones a la presente Ley y sus reglamentos, levantando las boletas correspondientes;
+b). Hacer constar las infracciones a la presente Ley y sus reglamentos, levantando las boletas correspondientes;
 
-Dirigir el tránsito en las vías públicas;
+c). Dirigir el tránsito en las vías públicas;
 
-Dar oportuna asistencia a las personas que resulten lesionadas en accidentes de tránsito;
+d). Dar oportuna asistencia a las personas que resulten lesionadas en accidentes de tránsito;
 
-Proporcionar a las personas que lo soliciten toda clase de facilidades e informes inherentes al tránsito en las vías públicas;
+e). Proporcionar a las personas que lo soliciten toda clase de facilidades e informes inherentes al tránsito en las vías públicas;
 
-Observar estricta disciplina y buen trato en el desempeño de sus funciones;
+f). Observar estricta disciplina y buen trato en el desempeño de sus funciones;
 
-Las demás que le otorguen las autoridades estatales y municipales en el cumplimiento de las disposiciones jurídicas y administrativas aplicables.
+g). Las demás que le otorguen las autoridades estatales y municipales en el cumplimiento de las disposiciones jurídicas y administrativas aplicables.
 
 ###### Artículo 17.
 
 Queda prohibido a las autoridades estatales o municipales en materia de tránsito:
 
-Actuar con prepotencia, dolo, venganza y bajo consigna de autoridades o mandos superiores en la configuración de una infracción no cometida o en el desempeño de su empleo, cargo o comisión;
+I. Actuar con prepotencia, dolo, venganza y bajo consigna de autoridades o mandos superiores en la configuración de una infracción no cometida o en el desempeño de su empleo, cargo o comisión;
 
-Solicitar a los conductores supuestos infractores regalías en especie o en lo económico a cambio de no levantar una infracción o modificarla;
+II. Solicitar a los conductores supuestos infractores regalías en especie o en lo económico a cambio de no levantar una infracción o modificarla;
 
-Modificar los partes informativos que hayan sido levantados bajo croquis en el lugar de los hechos y bajo la presencia de los testigos.
+III. Modificar los partes informativos que hayan sido levantados bajo croquis en el lugar de los hechos y bajo la presencia de los testigos.
 
 ### Título TERCERO · DE LAS VÍAS PÚBLICAS
 
@@ -257,23 +257,23 @@ Para la realización en cualquier vía pública de mítines políticos, desfiles
 
 Para los efectos de esta Ley los vehículos se clasifican:
 
-Por el servicio a que estén destinados:
+I. Por el servicio a que estén destinados:
 
-Particular.- Para uso privado de sus propietarios, así como del transporte de sus empleados o la carga de sus negocios, sin percibir ingresos derivados de este uso;
+a) Particular.- Para uso privado de sus propietarios, así como del transporte de sus empleados o la carga de sus negocios, sin percibir ingresos derivados de este uso;
 
-Público.- Para la prestación del servicio público de transporte de pasajeros y carga, mediante concesión otorgada en los términos de la ley respectiva;
+b) Público.- Para la prestación del servicio público de transporte de pasajeros y carga, mediante concesión otorgada en los términos de la ley respectiva;
 
-Oficiales.- Para uso de dependencias públicas federales, estatales o municipales;
+c) Oficiales.- Para uso de dependencias públicas federales, estatales o municipales;
 
-De Emergencia.- Destinados exclusivamente al servicio de bomberos, hospitales, unidades de asistencia médica, protección civil y de Policía Federal, Estatal y Municipal;
+d) De Emergencia.- Destinados exclusivamente al servicio de bomberos, hospitales, unidades de asistencia médica, protección civil y de Policía Federal, Estatal y Municipal;
 
-De demostración.- Los que acrediten lo dispuesto por el Artículo 28 de la presente Ley;
+e) De demostración.- Los que acrediten lo dispuesto por el Artículo 28 de la presente Ley;
 
-De servicios fúnebres.- Aquellos que prestan servicios funerarios;
+f) De servicios fúnebres.- Aquellos que prestan servicios funerarios;
 
-Por su peso:
+II. Por su peso:
 
-Ligero hasta 3,500 Kilogramos:
+a) Ligero hasta 3,500 Kilogramos:
 
 1\. Bicicletas;
 
@@ -285,7 +285,7 @@ Ligero hasta 3,500 Kilogramos:
 
 5\. Remolques.
 
-Pesados con más de 3,500 Kilogramos:
+b) Pesados con más de 3,500 Kilogramos:
 
 1\. Autobuses;
 
@@ -307,19 +307,19 @@ Todo vehículo que transite por la vía pública deberá encontrarse en condicio
 
 Los vehículos que circulen en la vía pública deberán contar con:
 
-Faros principales delanteros que emitan luz blanca en alta y baja intensidad;
+I. Faros principales delanteros que emitan luz blanca en alta y baja intensidad;
 
-Lámparas posteriores que emitan luz roja claramente visible a una distancia mínima de 300 metros en el dispositivo de frenado y de 200 metros con las luces (sic) funcionamiento;
+II. Lámparas posteriores que emitan luz roja claramente visible a una distancia mínima de 300 metros en el dispositivo de frenado y de 200 metros con las luces (sic) funcionamiento;
 
-Lámparas direccionales en el frente y parte posterior con proyección de luces intermitentes;
+III. Lámparas direccionales en el frente y parte posterior con proyección de luces intermitentes;
 
-Cinturones de seguridad;
+IV. Cinturones de seguridad;
 
-Bocina;
+V. Bocina;
 
-Silenciador en el sistema de escape; y
+VI. Silenciador en el sistema de escape; y
 
-Parabrisas y limpiaparabrisas.
+VII. Parabrisas y limpiaparabrisas.
 
 Los vehículos oficiales y de emergencia deberán ostentar, en lugar visible, leyendas que identifiquen la dependencia pública a que pertenezcan, en su caso número de control.
 
@@ -379,19 +379,19 @@ Las leyes fiscales respectivas, determinarán la vigencia y cuantía de los dere
 
 Para obtener las placas y tarjeta de circulación se requiere:
 
-Hacer la solicitud en las formas oficiales que al efecto proporcione la dependencia correspondiente;
+I. Hacer la solicitud en las formas oficiales que al efecto proporcione la dependencia correspondiente;
 
-Acreditar la propiedad o posesión del vehículo, en términos establecidos en la Ley;
+II. Acreditar la propiedad o posesión del vehículo, en términos establecidos en la Ley;
 
-Exhibir comprobante de domicilio;
+III. Exhibir comprobante de domicilio;
 
-Exhibir constancia donde se acredite que el vehículo aprobó el examen de verificación electromecánica y de emisión de contaminantes;
+IV. Exhibir constancia donde se acredite que el vehículo aprobó el examen de verificación electromecánica y de emisión de contaminantes;
 
-Acreditar el pago de los impuestos y derechos que establezcan las disposiciones fiscales y hacendarias aplicables;
+V. Acreditar el pago de los impuestos y derechos que establezcan las disposiciones fiscales y hacendarias aplicables;
 
-Tratándose de vehículos destinados a la prestación del servicio público de transporte, exhibir el documento donde conste la concesión o el permiso correspondiente, en los términos de la Ley respectiva, y
+VI. Tratándose de vehículos destinados a la prestación del servicio público de transporte, exhibir el documento donde conste la concesión o el permiso correspondiente, en los términos de la Ley respectiva, y
 
-Las demás que disponga esta Ley y sus Reglamentos.
+VII. Las demás que disponga esta Ley y sus Reglamentos.
 
 ###### Artículo 28.
 
@@ -437,19 +437,19 @@ Si se trata de una persona mayor de 18 años, en los formatos que se requieren p
 
 Las licencias para conducir que expidan los Ayuntamientos del Estado deberán contener las siguientes características:
 
-La leyenda "Estados Unidos Mexicanos";
+I. La leyenda "Estados Unidos Mexicanos";
 
-La leyenda "Estado de Baja California Sur";
+II. La leyenda "Estado de Baja California Sur";
 
-El nombre del Municipio que la expida;
+III. El nombre del Municipio que la expida;
 
-El escudo nacional, del estado y del municipio que la expida;
+IV. El escudo nacional, del estado y del municipio que la expida;
 
 *REFORMADA, B.O. 20 DE JULIO DE 2013*
 
-La fotografía del conductor, su nombre, domicilio, tipo sanguíneo y la leyenda que indique la voluntad del titular de ser donador de órganos y tejidos de conformidad a lo establecido en el artículo anterior.
+V. La fotografía del conductor, su nombre, domicilio, tipo sanguíneo y la leyenda que indique la voluntad del titular de ser donador de órganos y tejidos de conformidad a lo establecido en el artículo anterior.
 
-El número de folio o control de barras.
+VI. El número de folio o control de barras.
 
 Los Ayuntamientos podrán convenir con el Gobernador del Estado, la posibilidad de que las licencias que expidan pudieran ser rubricadas por este, mediante el uso del facsímil correspondiente, pudiendo el ejecutivo estatal llevar un padrón de las licencias que bajo esta forma fueran expedidas.
 
@@ -457,11 +457,11 @@ Los Ayuntamientos podrán convenir con el Gobernador del Estado, la posibilidad 
 
 Para los efectos de este Capítulo, se expedirán las siguientes licencias:
 
-De Automovilista;
+I. De Automovilista;
 
-De chofer, y
+II. De chofer, y
 
-De motociclista.
+III. De motociclista.
 
 ###### Artículo 36.
 
@@ -479,17 +479,17 @@ La licencia de motociclista autoriza al portador a conducir vehículos de esta n
 
 Para obtener licencia para conducir vehículos se requiere:
 
-Ser mexicano o acreditar legal estancia en el país en el caso de extranjeros, y domicilio en el Estado;
+I. Ser mexicano o acreditar legal estancia en el país en el caso de extranjeros, y domicilio en el Estado;
 
-Haber cumplido la mayoría de edad;
+II. Haber cumplido la mayoría de edad;
 
-Presentar certificado de salud que lo faculte apto para conducir;
+III. Presentar certificado de salud que lo faculte apto para conducir;
 
-Aprobar el curso de educación vial y el examen respectivo;
+IV. Aprobar el curso de educación vial y el examen respectivo;
 
-No estar imposibilitado para conducir vehículos por resolución judicial o administrativa; y
+V. No estar imposibilitado para conducir vehículos por resolución judicial o administrativa; y
 
-Pagar los derechos correspondientes.
+VI. Pagar los derechos correspondientes.
 
 ###### Artículo 40.
 
@@ -497,11 +497,11 @@ Las personas mayores de dieciséis años y menores de dieciocho podrán solicita
 
 Para obtener el permiso deberán satisfacerse los siguientes requisitos:
 
-Presentar solicitud en las formas impresas al efecto firmadas por el menor de edad y por el padre o tutor, quien se hará solidario de la responsabilidad civil en que pueda incurrir aquél;
+I. Presentar solicitud en las formas impresas al efecto firmadas por el menor de edad y por el padre o tutor, quien se hará solidario de la responsabilidad civil en que pueda incurrir aquél;
 
-Cubrir los derechos correspondientes; y
+II. Cubrir los derechos correspondientes; y
 
-Acreditar el curso de educación vial y aprobar el examen respectivo que determine el Reglamento de Tránsito de cada Municipio, en caso de no ser aprobado, podrá con la misma solicitud y pago, presentarlo en dos ocasiones dentro de un plazo máximo de seis meses.
+III. Acreditar el curso de educación vial y aprobar el examen respectivo que determine el Reglamento de Tránsito de cada Municipio, en caso de no ser aprobado, podrá con la misma solicitud y pago, presentarlo en dos ocasiones dentro de un plazo máximo de seis meses.
 
 ###### Artículo 41.
 
@@ -515,9 +515,9 @@ Para conducir vehículos de tracción mecánica no automotriz no se requiere tar
 
 A ninguna persona se le reexpedirá la licencia en los siguientes casos:
 
-Cuando el titular de una licencia expedida por autoridad competente del Estado o de otra entidad federativa no haya efectuado el pago de alguna multa por infracción a esta Ley o al Reglamento Municipal; o cuando subsistan las condiciones que originaron la suspensión o cancelación de la licencia; y
+I. Cuando el titular de una licencia expedida por autoridad competente del Estado o de otra entidad federativa no haya efectuado el pago de alguna multa por infracción a esta Ley o al Reglamento Municipal; o cuando subsistan las condiciones que originaron la suspensión o cancelación de la licencia; y
 
-Cuando se compruebe que el solicitante no ha dado cumplimiento a alguna medida de seguridad, dictada por autoridad judicial competente.
+II. Cuando se compruebe que el solicitante no ha dado cumplimiento a alguna medida de seguridad, dictada por autoridad judicial competente.
 
 ###### Artículo 44.
 
@@ -533,27 +533,27 @@ Los policías de tránsito sólo podrán detener al conductor de un vehículo y 
 
 Las licencias de conducir que hubiere expedido los Ayuntamientos, así como las que en términos de esta Ley se extiendan, podrán recogerse, suspenderse y cancelarse en los siguientes casos:
 
-Procede recoger la licencia:
+I. Procede recoger la licencia:
 
-En la comisión de algún delito, siempre y cuando éste se configure o mantenga estrecho vínculo con el hecho de tránsito de que se trate;
+a) En la comisión de algún delito, siempre y cuando éste se configure o mantenga estrecho vínculo con el hecho de tránsito de que se trate;
 
-Al operador de servicio público de transporte, por las causas y en los términos que señala la Ley de Transporte; y
+b) Al operador de servicio público de transporte, por las causas y en los términos que señala la Ley de Transporte; y
 
-Cuando el conductor siendo procedente de otro Estado o País, no garantice el cumplimiento del pago de las infracciones en que incurra.
+c) Cuando el conductor siendo procedente de otro Estado o País, no garantice el cumplimiento del pago de las infracciones en que incurra.
 
-Procede la suspensión:
+II. Procede la suspensión:
 
-Por haber sido el titular de la licencia, infraccionado en más de 5 ocasiones en el periodo de seis meses, por conducir vehículos con exceso de velocidad, estado de ebriedad o bajo la influencia de estupefacientes, aun cuando no constituya delito;
+a) Por haber sido el titular de la licencia, infraccionado en más de 5 ocasiones en el periodo de seis meses, por conducir vehículos con exceso de velocidad, estado de ebriedad o bajo la influencia de estupefacientes, aun cuando no constituya delito;
 
-Por habérsele recogido al encargado de conducir una unidad destinada al servicio público de transporte en más de tres ocasiones la licencia, en un periodo de un año; y
+b) Por habérsele recogido al encargado de conducir una unidad destinada al servicio público de transporte en más de tres ocasiones la licencia, en un periodo de un año; y
 
-Por haber infraccionado al encargado de conducir una unidad destinada al servicio público de transporte por conducir en estado de ebriedad;
+c) Por haber infraccionado al encargado de conducir una unidad destinada al servicio público de transporte por conducir en estado de ebriedad;
 
-Por abandonar un vehículo de motor o semoviente en una vía estatal o municipal, de modo que pueda causar daño;
+d) Por abandonar un vehículo de motor o semoviente en una vía estatal o municipal, de modo que pueda causar daño;
 
-Procede la cancelación:
+III. Procede la cancelación:
 
-Por resolución administrativa o judicial que cause ejecutoria que así lo ordene.
+a) Por resolución administrativa o judicial que cause ejecutoria que así lo ordene.
 
 ###### Artículo 47.
 
@@ -623,65 +623,65 @@ Los sitios de taxi, tendrán como máximo 20 metros lineales.
 
 Queda prohibido a conductores y pasajeros de los vehículos:
 
-Queda prohibido a los conductores:
+a) Queda prohibido a los conductores:
 
-Ingerir bebidas embriagantes o manejar en estado de ebriedad;
+I. Ingerir bebidas embriagantes o manejar en estado de ebriedad;
 
-Arrojar basura u objetos desde el interior del vehículo hacia el exterior;
+II. Arrojar basura u objetos desde el interior del vehículo hacia el exterior;
 
-Transportar un número de personas superior al número de plazas o asientos cuya capacidad posea el vehículo;
+III. Transportar un número de personas superior al número de plazas o asientos cuya capacidad posea el vehículo;
 
-Cargar en sus piernas niños, mascotas u objetos al conducir;
+IV. Cargar en sus piernas niños, mascotas u objetos al conducir;
 
-Los menores de 3 años viajen en el asiento delantero;
+V. Los menores de 3 años viajen en el asiento delantero;
 
-Operar o accionar teléfonos celulares o cualquier otro aparato mecánico o electrónico mientras los vehículos se encuentren en movimiento, con excepción de los conductores y pasajeros de vehículos de paso preferencial o emergencia;
+VI. Operar o accionar teléfonos celulares o cualquier otro aparato mecánico o electrónico mientras los vehículos se encuentren en movimiento, con excepción de los conductores y pasajeros de vehículos de paso preferencial o emergencia;
 
-Invadir la zona peatonal;
+VII. Invadir la zona peatonal;
 
-Rebasar vehículos en transito por la derecha y;
+VIII. Rebasar vehículos en transito por la derecha y;
 
-Operar los radios, estéreos o cualquier otro aparato electrónico en un margen de volumen tal, que le impida escuchar los sonidos emitidos por los vehículos de paso preferencial o emergencia;
+IX. Operar los radios, estéreos o cualquier otro aparato electrónico en un margen de volumen tal, que le impida escuchar los sonidos emitidos por los vehículos de paso preferencial o emergencia;
 
-Las demás que establezcan la presente Ley y sus Reglamentos;
+X. Las demás que establezcan la presente Ley y sus Reglamentos;
 
-Queda prohibido a los pasajeros:
+b). Queda prohibido a los pasajeros:
 
-Viajar en las salpicaderas, estribos o defensas de los vehículos;
+I. Viajar en las salpicaderas, estribos o defensas de los vehículos;
 
-Arrojar basura u objetos desde el interior del vehículo hacia el exterior.
+II. Arrojar basura u objetos desde el interior del vehículo hacia el exterior.
 
 ###### Artículo 60.
 
 Son obligaciones de los conductores:
 
-Utilizar los cinturones de seguridad del vehículo. Esta disposición es extensiva también a los pasajeros del asiento delantero;
+I. Utilizar los cinturones de seguridad del vehículo. Esta disposición es extensiva también a los pasajeros del asiento delantero;
 
-Hacer o realizar el alto total de los vehículos en los cruceros o lugares en que la autoridad de tránsito haya establecido la correspondiente señal de alto o pare;
+II. Hacer o realizar el alto total de los vehículos en los cruceros o lugares en que la autoridad de tránsito haya establecido la correspondiente señal de alto o pare;
 
-Disminuir su velocidad o detenerse, dando preferencia peatonal en los casos que determinen los reglamentos aplicables;
+III. Disminuir su velocidad o detenerse, dando preferencia peatonal en los casos que determinen los reglamentos aplicables;
 
-Conducir dentro de los límites de velocidad establecidos en la presente Ley y sus reglamentos;
+IV. Conducir dentro de los límites de velocidad establecidos en la presente Ley y sus reglamentos;
 
-Obedecer las luces de los semáforos y todos los señalamientos viales existentes en las vías públicas;
+V. Obedecer las luces de los semáforos y todos los señalamientos viales existentes en las vías públicas;
 
-Obedecer las señales manuales y atender las medidas de seguridad que hagan los policías de tránsito;
+VI. Obedecer las señales manuales y atender las medidas de seguridad que hagan los policías de tránsito;
 
-Utilizar correctamente los carriles de circulación en los bulevares y avenidas rápidas o de doble circulación en un solo sentido.
+VII. Utilizar correctamente los carriles de circulación en los bulevares y avenidas rápidas o de doble circulación en un solo sentido.
 
-Utilizar la bocina únicamente cuando se haga necesario;
+VIII. Utilizar la bocina únicamente cuando se haga necesario;
 
-Portar la licencia para conducir vigente que le haya sido otorgada para la clase de vehículo que conduzca;
+IX. Portar la licencia para conducir vigente que le haya sido otorgada para la clase de vehículo que conduzca;
 
-Obedecer las señales manuales que en los términos de los reglamentos respectivos, realicen las personas autorizadas por los centros escolares, frente a los mismos;
+X. Obedecer las señales manuales que en los términos de los reglamentos respectivos, realicen las personas autorizadas por los centros escolares, frente a los mismos;
 
-Presentarse ante las autoridades de tránsito, cuando sea requerido;
+XI. Presentarse ante las autoridades de tránsito, cuando sea requerido;
 
-Exhibir a los policías de tránsito, la documentación inherente a la conducción y tránsito de vehículos, cuando le sea solicitada en los términos del artículo 45 de esta ley;
+XII. Exhibir a los policías de tránsito, la documentación inherente a la conducción y tránsito de vehículos, cuando le sea solicitada en los términos del artículo 45 de esta ley;
 
-Utilizar casco protector, tanto el conductor como sus acompañantes, en el caso que los vehículos fuesen motocicletas o bicicletas; y
+XIII. Utilizar casco protector, tanto el conductor como sus acompañantes, en el caso que los vehículos fuesen motocicletas o bicicletas; y
 
-Las demás que establezcan la presente Ley y sus reglamentos.
+XIV. Las demás que establezcan la presente Ley y sus reglamentos.
 
 #### Capítulo IV · De los peatones y personas con discapacidad
 
@@ -695,21 +695,21 @@ Todo conductor que tenga que cruzar la acera para entrar o salir de una cochera,
 
 Son obligaciones de los peatones y de las personas con discapacidad:
 
-Respetar las indicaciones de los policías de tránsito;
+I. Respetar las indicaciones de los policías de tránsito;
 
-Obedecer los dispositivos y señales para el tránsito peatonal;
+II. Obedecer los dispositivos y señales para el tránsito peatonal;
 
-Transitar por las banquetas y las áreas destinadas para el tránsito y paso de peatones y de personas con discapacidad;
+III. Transitar por las banquetas y las áreas destinadas para el tránsito y paso de peatones y de personas con discapacidad;
 
-Cruzar las vías de paso de las calles, avenidas, calzadas y caminos, por las esquinas y accesos a desnivel ascendientes o descendientes destinados o señalados para tal efecto;
+IV. Cruzar las vías de paso de las calles, avenidas, calzadas y caminos, por las esquinas y accesos a desnivel ascendientes o descendientes destinados o señalados para tal efecto;
 
-Abstenerse de cruzar las calles, avenidas, calzadas y caminos por las esquinas cuando el semáforo les marque el alto o el policía de tránsito les dé vía libre a los vehículos que circulen en ese sentido;
+V. Abstenerse de cruzar las calles, avenidas, calzadas y caminos por las esquinas cuando el semáforo les marque el alto o el policía de tránsito les dé vía libre a los vehículos que circulen en ese sentido;
 
-No descender o ascender a la vía de rodamiento de vehículos;
+VI. No descender o ascender a la vía de rodamiento de vehículos;
 
-No transitar diagonalmente por los cruceros, excepto cuando así se permita; No transitar diagonalmente por los cruceros, excepto cuando así se permita; (SIC) y
+VII. No transitar diagonalmente por los cruceros, excepto cuando así se permita; No transitar diagonalmente por los cruceros, excepto cuando así se permita; (SIC) y
 
-Las demás que se deriven de esta Ley y el Reglamento Municipal aplicable.
+VIII. Las demás que se deriven de esta Ley y el Reglamento Municipal aplicable.
 
 ###### Artículo 63.
 
@@ -719,9 +719,9 @@ En los cruceros o zonas marcadas para el paso de peatones y de personas con disc
 
 Los escolares tendrán derecho de paso en todas las intersecciones y zonas señaladas para su paso, por lo que:
 
-El ascenso y descenso de escolares de los vehículos que utilicen para trasladarse, se realizarán en las inmediaciones del plantel en lugares previamente autorizados; y
+I. El ascenso y descenso de escolares de los vehículos que utilicen para trasladarse, se realizarán en las inmediaciones del plantel en lugares previamente autorizados; y
 
-Los policías deberán proteger mediante los dispositivos e indicaciones convenientes, el tránsito de los escolares en los horarios establecidos.
+II. Los policías deberán proteger mediante los dispositivos e indicaciones convenientes, el tránsito de los escolares en los horarios establecidos.
 
 ### Título SÉPTIMO · DE LOS ACCIDENTES
 
@@ -753,13 +753,13 @@ Es obligación de la Dirección de Tránsito Municipal en sus respectivas jurisd
 
 Para la prevención de accidentes, los programas señalados en el párrafo anterior, contendrán como mínimo:
 
-El conocimiento de las señales y dispositivos de control de tránsito;
+I. El conocimiento de las señales y dispositivos de control de tránsito;
 
-El manejo a la defensiva;
+II. El manejo a la defensiva;
 
-La normatividad de los peatones, pasajeros y conductores en la vía pública y en los medios de transporte; y
+III. La normatividad de los peatones, pasajeros y conductores en la vía pública y en los medios de transporte; y
 
-Cualquier otra disciplina auxiliar en el logro de los objetivos de las anteriores.
+IV. Cualquier otra disciplina auxiliar en el logro de los objetivos de las anteriores.
 
 ### Título OCTAVO · DE LAS MEDIDAS PARA LA PROTECCIÓN DE LA ECOLOGÍA
 
@@ -769,11 +769,11 @@ Cualquier otra disciplina auxiliar en el logro de los objetivos de las anteriore
 
 Para el cuidado del medio ambiente es estrictamente obligatorio en zonas urbanas y suburbanas que:
 
-Todo vehículo de motor esté previsto permanentemente de un silenciador de escape, en buen estado de funcionamiento, para evitar ruidos excesivos, quedando prohibido utilizar válvulas de escape, freno de motor, derivaciones y otros dispositivos similares;
+I. Todo vehículo de motor esté previsto permanentemente de un silenciador de escape, en buen estado de funcionamiento, para evitar ruidos excesivos, quedando prohibido utilizar válvulas de escape, freno de motor, derivaciones y otros dispositivos similares;
 
-Se evite el uso de aparatos de sonido que produzcan ruidos excesivos; y
+II. Se evite el uso de aparatos de sonido que produzcan ruidos excesivos; y
 
-El motor de los vehículos no emita humo contaminante que rebase los estándares establecidos para la emisión de contaminantes en vehículos automotores, por lo que deberá portarse la constancia de verificación en los términos del artículo precedente.
+III. El motor de los vehículos no emita humo contaminante que rebase los estándares establecidos para la emisión de contaminantes en vehículos automotores, por lo que deberá portarse la constancia de verificación en los términos del artículo precedente.
 
 ###### Artículo 71.
 
@@ -805,13 +805,13 @@ Serán sancionadas las personas que cometan actos u omisiones que violen la pres
 
 Para la aplicación de las sanciones a que se refiere el artículo anterior se tomarán en cuenta las siguientes circunstancias:
 
-El carácter primario del infractor o su reincidencia;
+I. El carácter primario del infractor o su reincidencia;
 
-La edad;
+II. La edad;
 
-Las condiciones económicas del infractor, en apego a sus garantías individuales establecidas en la Constitución Política de los Estados Unidos Mexicanos; y
+III. Las condiciones económicas del infractor, en apego a sus garantías individuales establecidas en la Constitución Política de los Estados Unidos Mexicanos; y
 
-Si hubo oposición a los policías de tránsito, la magnitud del riesgo o peligro y el grado en que se haya efectuado la infracción.
+IV. Si hubo oposición a los policías de tránsito, la magnitud del riesgo o peligro y el grado en que se haya efectuado la infracción.
 
 ###### Artículo 77.
 
@@ -821,17 +821,17 @@ Si el conductor no se encuentra en el vehículo en que se cometió la infracció
 
 Las sanciones que se pueden imponer a los infractores de esta Ley y sus Reglamentos son:
 
-Multa; y
+I. Multa; y
 
-Suspensión temporal o cancelación de los derechos derivados de las licencias o permisos especiales para conducir vehículos de motor.
+II. Suspensión temporal o cancelación de los derechos derivados de las licencias o permisos especiales para conducir vehículos de motor.
 
 ###### Artículo 79.
 
 Los responsables por la comisión de las infracciones y, por tanto, acreedores a las sanciones a que se refiere este Capítulo son:
 
-Los conductores; y
+I. Los conductores; y
 
-Los propietarios de vehículos.
+II. Los propietarios de vehículos.
 
 ###### Artículo 80.
 

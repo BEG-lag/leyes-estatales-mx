@@ -32,57 +32,57 @@ Para efectos de esta Ley se entenderá como:
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2018*
 
-Aprovechamientos: los señalados y definidos como tal en el Código;
+I. Aprovechamientos: los señalados y definidos como tal en el Código;
 
-Base gravable: es el monto gravable sobre el cual se determina el pago del impuesto;
+II. Base gravable: es el monto gravable sobre el cual se determina el pago del impuesto;
 
-Base seca: al terreno sin agua o líquidos, que se hubieran añadido ya sea por medios naturales o artificiales;
+III. Base seca: al terreno sin agua o líquidos, que se hubieran añadido ya sea por medios naturales o artificiales;
 
-Código: al Código Fiscal del Estado de Zacatecas y sus Municipios;
+IV. Código: al Código Fiscal del Estado de Zacatecas y sus Municipios;
 
-Contribuciones: aquellas señaladas y definidas conforme a la clasificación a que hace referencia el Código;
+V. Contribuciones: aquellas señaladas y definidas conforme a la clasificación a que hace referencia el Código;
 
-Cuota: cantidad de dinero que se pagará para cubrir una contribución;
+VI. Cuota: cantidad de dinero que se pagará para cubrir una contribución;
 
-Estado: al Estado de Zacatecas y su delimitación territorial en términos del artículo 8 de la Constitución Política del Estado Libre y Soberano de Zacatecas;
+VII. Estado: al Estado de Zacatecas y su delimitación territorial en términos del artículo 8 de la Constitución Política del Estado Libre y Soberano de Zacatecas;
 
-Estímulo: beneficio económico que se otorga a aquellos contribuyentes que se ubiquen en los supuestos previstos en esta Ley;
+VIII. Estímulo: beneficio económico que se otorga a aquellos contribuyentes que se ubiquen en los supuestos previstos en esta Ley;
 
-Fuentes fijas: son las fuentes industriales estacionarias que generan emisiones desde puntos estacionarios (por ejemplo, chimeneas o respiraderos).
+IX. Fuentes fijas: son las fuentes industriales estacionarias que generan emisiones desde puntos estacionarios (por ejemplo, chimeneas o respiraderos).
 
-Ley de Hacienda: Ley de Hacienda del Estado de Zacatecas;
+X. Ley de Hacienda: Ley de Hacienda del Estado de Zacatecas;
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 2020*
 
-BIS. Norma Oficial Mexicana: a la regulación técnica de observancia obligatoria expedida por las Autoridades Normalizadoras competentes cuyo fin esencial es el fomento de la calidad para el desarrollo económico y la protección de los objetivos legítimos de interés público previstos en la Ley de Infraestructura de la Calidad, mediante el establecimiento de reglas, denominación, especificaciones o características aplicables a un bien, producto, proceso o servicio, así como aquéllas relativas a terminología, marcado o etiquetado y de información. Las Normas Oficiales Mexicanas se considerarán como Reglamentos Técnicos o Medidas Sanitarias o Fitosanitarias, según encuadren en las definiciones correspondientes previstas en los tratados internacionales de los que el Estado Mexicano es Parte.
+X. BIS. Norma Oficial Mexicana: a la regulación técnica de observancia obligatoria expedida por las Autoridades Normalizadoras competentes cuyo fin esencial es el fomento de la calidad para el desarrollo económico y la protección de los objetivos legítimos de interés público previstos en la Ley de Infraestructura de la Calidad, mediante el establecimiento de reglas, denominación, especificaciones o características aplicables a un bien, producto, proceso o servicio, así como aquéllas relativas a terminología, marcado o etiquetado y de información. Las Normas Oficiales Mexicanas se considerarán como Reglamentos Técnicos o Medidas Sanitarias o Fitosanitarias, según encuadren en las definiciones correspondientes previstas en los tratados internacionales de los que el Estado Mexicano es Parte.
 
-Objeto: es la actividad o cosa que la Ley señala como el motivo del gravamen, de tal manera que se considera como el hecho generador del impuesto;
+XI. Objeto: es la actividad o cosa que la Ley señala como el motivo del gravamen, de tal manera que se considera como el hecho generador del impuesto;
 
-Productos: los señalados y definidos como tal en el Código;
+XII. Productos: los señalados y definidos como tal en el Código;
 
-Secretaría: la Secretaría de Finanzas del Gobierno del Estado de Zacatecas;
+XIII. Secretaría: la Secretaría de Finanzas del Gobierno del Estado de Zacatecas;
 
-Sujeto o sujetos: personas físicas, personas morales y cualquier entidad económica que conforme a la ley se encuentren ubicadas en las hipótesis de ley como obligadas al pago de contribuciones;
+XIV. Sujeto o sujetos: personas físicas, personas morales y cualquier entidad económica que conforme a la ley se encuentren ubicadas en las hipótesis de ley como obligadas al pago de contribuciones;
 
-Tasa o Tarifa: es la cantidad de dinero que se deberá de pagar por concepto de un impuesto en específico a cargo del sujeto; y
+XV. Tasa o Tarifa: es la cantidad de dinero que se deberá de pagar por concepto de un impuesto en específico a cargo del sujeto; y
 
-Unidades Económicas: las empresas, las sucesiones, los fideicomisos y las asociaciones en participación a que se refiere la Ley General de Sociedades Mercantiles o cualquiera otra forma de asociación, que realicen los actos y actividades previstos como supuestos causa de los impuestos establecidos en esta Ley, que no se encuentre reconocida como persona jurídica conforme a la legislación civil del estado.
+XVI. Unidades Económicas: las empresas, las sucesiones, los fideicomisos y las asociaciones en participación a que se refiere la Ley General de Sociedades Mercantiles o cualquiera otra forma de asociación, que realicen los actos y actividades previstos como supuestos causa de los impuestos establecidos en esta Ley, que no se encuentre reconocida como persona jurídica conforme a la legislación civil del estado.
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2024*
 
-Anfitrión: Nombre que se le asigna a la persona física o moral que brinda servicios de hospedaje en inmuebles de propiedad, posesión, administración, en forma total o parcial, a través de una plataforma digital;
+XVII. Anfitrión: Nombre que se le asigna a la persona física o moral que brinda servicios de hospedaje en inmuebles de propiedad, posesión, administración, en forma total o parcial, a través de una plataforma digital;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Plataforma Digital: Programas descargables en teléfonos móviles o instrumentos electrónicos a través de las cuales se descargan o reciben datos o comunicaciones de voz y que para efectos de la presente Ley, permite a la persona física o moral propietaria o usuaria de la misma, administrar y operar en su carácter de gestor, promotor, intermediario, facilitados (sic) o cualquier otro carácter análogo, permitiendo contratar servicios ofrecidos;
+XVIII. Plataforma Digital: Programas descargables en teléfonos móviles o instrumentos electrónicos a través de las cuales se descargan o reciben datos o comunicaciones de voz y que para efectos de la presente Ley, permite a la persona física o moral propietaria o usuaria de la misma, administrar y operar en su carácter de gestor, promotor, intermediario, facilitados (sic) o cualquier otro carácter análogo, permitiendo contratar servicios ofrecidos;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Vehículos: se entiende los terrestres y marítimos o fluviales, entre otros, los automóviles, ómnibus, camionetas pick up, camiones, minibuses, microbuses, autobuses integrales, tractores no agrícolas tipo quinta rueda, motocicletas, bicimotos, cuatrimotos, motonetas y triciclos automotores, embarcaciones, veleros, esquís acuáticos motorizados, motocicletas acuáticas, tablas de oleaje con motor, vehículos con motor de combustión interna o con motor accionado por hidrógeno, eléctricos, mixtos o híbridos y automotores blindados, y
+XIX. Vehículos: se entiende los terrestres y marítimos o fluviales, entre otros, los automóviles, ómnibus, camionetas pick up, camiones, minibuses, microbuses, autobuses integrales, tractores no agrícolas tipo quinta rueda, motocicletas, bicimotos, cuatrimotos, motonetas y triciclos automotores, embarcaciones, veleros, esquís acuáticos motorizados, motocicletas acuáticas, tablas de oleaje con motor, vehículos con motor de combustión interna o con motor accionado por hidrógeno, eléctricos, mixtos o híbridos y automotores blindados, y
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-RECURSOS PÚBLICOS ESTATALES Y/O LOCALES: Son los recursos presupuestarios percibidos por impuestos, contribuciones de mejoras, derechos, productos y aprovechamientos, incluidos los recibidos por venta de bienes y prestación de servicios, los demás previstos en términos de las disposiciones aplicables, previstos en la Ley de Ingresos y en el Presupuesto de Egresos, así como los ingresos de libre disposición, tales como las participaciones que señala la Ley de Coordinación Fiscal y que serán administrados y ejercidos conforme a las leyes del Estado.
+XX. RECURSOS PÚBLICOS ESTATALES Y/O LOCALES: Son los recursos presupuestarios percibidos por impuestos, contribuciones de mejoras, derechos, productos y aprovechamientos, incluidos los recibidos por venta de bienes y prestación de servicios, los demás previstos en términos de las disposiciones aplicables, previstos en la Ley de Ingresos y en el Presupuesto de Egresos, así como los ingresos de libre disposición, tales como las participaciones que señala la Ley de Coordinación Fiscal y que serán administrados y ejercidos conforme a las leyes del Estado.
 
 ###### Artículo 3.
 
@@ -128,9 +128,9 @@ En ningún momento se considerarán objeto de este impuesto los minerales o sust
 
 Para efectos de este artículo se entiende como:
 
-Agregados Pétreos: los materiales granulares sólidos inertes que se emplean en los firmes de las carreteras con o sin adición de elementos activos y con granulometrías adecuadas; se utilizan para la fabricación de productos artificiales resistentes, mediante su mezcla con materiales aglomerantes de activación hidráulica (cementos, cales, entre otros) o con ligantes asfálticos; y
+I. Agregados Pétreos: los materiales granulares sólidos inertes que se emplean en los firmes de las carreteras con o sin adición de elementos activos y con granulometrías adecuadas; se utilizan para la fabricación de productos artificiales resistentes, mediante su mezcla con materiales aglomerantes de activación hidráulica (cementos, cales, entre otros) o con ligantes asfálticos; y
 
-Rocas: el granito, la roca volcánica, el mármol, el ónix, roca travertino, rocas sedimentarias y demás rocas para la construcción.
+II. Rocas: el granito, la roca volcánica, el mármol, el ónix, roca travertino, rocas sedimentarias y demás rocas para la construcción.
 
 DE LOS SUJETOS
 
@@ -188,19 +188,19 @@ DE LAS OBLIGACIONES
 
 Son obligaciones de los contribuyentes de este impuesto, además de las establecidas en el Código, las siguientes:
 
-Las personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades a que se refiere este capítulo, deberán registrar como domicilio fiscal estatal, el lugar en donde se originen sus actos;
+I. Las personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades a que se refiere este capítulo, deberán registrar como domicilio fiscal estatal, el lugar en donde se originen sus actos;
 
-Presentar las declaraciones del impuesto y enterar y pagar el impuesto correspondiente en la forma y los términos previstos en esta sección;
+II. Presentar las declaraciones del impuesto y enterar y pagar el impuesto correspondiente en la forma y los términos previstos en esta sección;
 
-Registrarse o empadronarse en la oficina recaudadora que corresponda al lugar de la ubicación de los terrenos explotados;
+III. Registrarse o empadronarse en la oficina recaudadora que corresponda al lugar de la ubicación de los terrenos explotados;
 
-Llevar un libro de registros de extracción en el que se hará constar diariamente la cantidad en metros cúbicos de material que se extraiga del suelo y subsuelo;
+IV. Llevar un libro de registros de extracción en el que se hará constar diariamente la cantidad en metros cúbicos de material que se extraiga del suelo y subsuelo;
 
-Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto;
+V. Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto;
 
-Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, los informes, documentos, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto, así como del resto de las obligaciones a su cargo en términos del presente Capítulo; y
+VI. Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, los informes, documentos, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto, así como del resto de las obligaciones a su cargo en términos del presente Capítulo; y
 
-Las demás que señale la ley y los ordenamientos fiscales aplicables.
+VII. Las demás que señale la ley y los ordenamientos fiscales aplicables.
 
 ##### Sección III · De la Emisión de Gases a la Atmósfera DEL OBJETO
 
@@ -254,15 +254,15 @@ Los contribuyentes estarán obligados a presentar aviso de inscripción ante la 
 
 En el Libro (sic) Registro de Emisiones Contaminantes se consignarán los datos siguientes:
 
-Volumen y tipología del combustible, así como materias primas consumidas y/o producidas;
+I. Volumen y tipología del combustible, así como materias primas consumidas y/o producidas;
 
-Composición química básica del combustible consumido y/o producido;
+II. Composición química básica del combustible consumido y/o producido;
 
-Cálculo de las emisiones a la atmósfera realizado en cumplimiento de lo dispuesto en la presente Ley;
+III. Cálculo de las emisiones a la atmósfera realizado en cumplimiento de lo dispuesto en la presente Ley;
 
-En su caso, datos de concentración resultantes de los monitores o mecanismos de control o de medición instalados; y
+IV. En su caso, datos de concentración resultantes de los monitores o mecanismos de control o de medición instalados; y
 
-Cualquier otro que se establezca mediante publicación reglamentaria por parte de la Secretaría o de la Secretaría del Agua y Medio Ambiente.
+V. Cualquier otro que se establezca mediante publicación reglamentaria por parte de la Secretaría o de la Secretaría del Agua y Medio Ambiente.
 
 ##### Sección IV · De la Emisión de Contaminantes al Suelo, Subsuelo y Agua DEL OBJETO
 
@@ -282,9 +282,9 @@ DE LA BASE GRAVABLE
 
 Es base de este impuesto la cantidad en metros cuadrados de terreno o metros cúbicos de agua afectados, según corresponda, con sustancias contaminantes que se emitan o se viertan desde la o las instalaciones o fuentes fijas, expresadas en:
 
-Para suelo y subsuelo, en la cantidad de miligramos por kilogramo, base seca, obtenidos de muestras que se realicen conforme a las Normas Oficiales Mexicanas en cada cien metros cuadrados de terreno, de acuerdo con lo siguiente:
+I. Para suelo y subsuelo, en la cantidad de miligramos por kilogramo, base seca, obtenidos de muestras que se realicen conforme a las Normas Oficiales Mexicanas en cada cien metros cuadrados de terreno, de acuerdo con lo siguiente:
 
-Suelos contaminados por hidrocarburos:
+a) Suelos contaminados por hidrocarburos:
 
 Las muestras para determinar la cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno, se obtendrán conforme a la Norma Oficial Mexicana NOM-138-SEMARNAT/SSA1-2012: "Límites máximos permisibles de hidrocarburos en suelos y lineamientos para el muestreo en la caracterización y especificaciones para la remediación".
 
@@ -310,7 +310,7 @@ Benzo[k]fluoranteno 8
 
 Indeno (1,2,3-cd)pireno 2
 
-Suelos contaminados por: arsénico, bario, berilio, cadmio, cromo hexavalente, mercurio, níquel, plata, plomo, selenio, talio y vanadio.
+b) Suelos contaminados por: arsénico, bario, berilio, cadmio, cromo hexavalente, mercurio, níquel, plata, plomo, selenio, talio y vanadio.
 
 Las muestras para determinar la cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno, se obtendrán conforme a la Norma Oficial Mexicana NOM-147-SEMARNAT/SSA1-2004: "Que establece criterios para determinar las concentraciones de remediación de suelos contaminados por arsénico, bario, berilio, cadmio, cromo hexavalente, mercurio, níquel, plata, plomo, selenio, talio y vanadio".
 
@@ -340,11 +340,11 @@ Talio 5,2
 
 Vanadio 78
 
-Para agua en miligramos en litros, que se presenten por cada metro cúbico, con base en lo siguiente:
+II. Para agua en miligramos en litros, que se presenten por cada metro cúbico, con base en lo siguiente:
 
 Las muestras para determinar la cantidad de miligramos por litro por cada metro cubico de agua, se obtendrán conforme a la Norma Oficial Mexicana NOM-001-SEMARNAT-1996: "Que establece los límites máximos permisibles de contaminantes en las descargas residuales en aguas y bienes nacionales"
 
-Contaminantes en aguas residuales básicos:
+a) Contaminantes en aguas residuales básicos:
 
 Contaminante Cantidad de miligramos por litro, por metro cúbico
 
@@ -358,7 +358,7 @@ Nitrógeno Total 25
 
 Fósforo Total 10
 
-Contaminantes en aguas residuales, ocasionado por metales pesados y cianuros:
+b) Contaminantes en aguas residuales, ocasionado por metales pesados y cianuros:
 
 Contaminante Cantidad de miligramos por litro, por metro cúbico
 
@@ -388,9 +388,9 @@ DE LA CUOTA
 
 El impuesto se causará aplicando los equivalentes y cuotas siguientes:
 
-Suelo y subsuelo: una cuota impositiva por el equivalente a 25 pesos por cada cien metros cuadrados afectados con las sustancias contaminantes señaladas en el artículo 22 fracción I de esta Ley; y
+I. Suelo y subsuelo: una cuota impositiva por el equivalente a 25 pesos por cada cien metros cuadrados afectados con las sustancias contaminantes señaladas en el artículo 22 fracción I de esta Ley; y
 
-Agua: Contaminantes en aguas residuales básicos y en aguas residuales, ocasionado por metales pesados y cianuros, una cuota impositiva por el equivalente a 100 pesos por cada metro cúbico afectado con las sustancias contaminantes señaladas en el artículo 22 fracción II de esta Ley.
+II. Agua: Contaminantes en aguas residuales básicos y en aguas residuales, ocasionado por metales pesados y cianuros, una cuota impositiva por el equivalente a 100 pesos por cada metro cúbico afectado con las sustancias contaminantes señaladas en el artículo 22 fracción II de esta Ley.
 
 ###### Artículo 24.
 
@@ -412,19 +412,19 @@ DE LAS OBLIGACIONES
 
 Los contribuyentes sujetos al pago del Impuesto por la Emisión de Contaminantes al Suelo, Subsuelo y Agua a que se refiere esta Sección, deberán cumplir con las siguientes obligaciones:
 
-Presentar aviso de inscripción ante la Secretaría;
+I. Presentar aviso de inscripción ante la Secretaría;
 
-Llevar un registro específico de las sustancias contaminantes mencionadas en esta Sección, que sean adquiridas y utilizadas en los procesos de producción, su uso y destino, así como las cantidades que en estado físico sólido, semisólido o líquido se emitieron al suelo, subsuelo o agua; y
+II. Llevar un registro específico de las sustancias contaminantes mencionadas en esta Sección, que sean adquiridas y utilizadas en los procesos de producción, su uso y destino, así como las cantidades que en estado físico sólido, semisólido o líquido se emitieron al suelo, subsuelo o agua; y
 
-Realizar las pruebas mensuales de muestreo previstas en las Normas Oficiales Mexicanas establecidas en el artículo 22 de esta Ley.
+III. Realizar las pruebas mensuales de muestreo previstas en las Normas Oficiales Mexicanas establecidas en el artículo 22 de esta Ley.
 
 ###### Artículo 27.
 
 Para determinar la base gravable las autoridades fiscales podrán considerar:
 
-Los libros y registros sea cual fuera su denominación, que los sujetos obligados al pago del impuesto deban llevar conforme a las disposiciones legales sean de carácter fiscal, mercantil o para dar cumplimiento a las Normas Oficiales Mexicanas en materia de ecología y medio ambiente; y
+I. Los libros y registros sea cual fuera su denominación, que los sujetos obligados al pago del impuesto deban llevar conforme a las disposiciones legales sean de carácter fiscal, mercantil o para dar cumplimiento a las Normas Oficiales Mexicanas en materia de ecología y medio ambiente; y
 
-Cuando no sea posible determinar la base gravable en los términos de la fracción anterior, las autoridades fiscales podrán estimar el Impuesto por la Emisión de Contaminantes al Suelo, Subsuelo y Agua, a partir de las Manifestaciones de Impacto Ambiental, Cédulas de Operación Anual y demás documentos de carácter ambiental que los contribuyentes se encuentren obligados a presentar ante la Secretaría del Medio Ambiente y Recursos Naturales, así como ante la Secretaría de Agua y Medio Ambiente del Estado, correspondiente al último ejercicio fiscal que se hubieran presentado.
+II. Cuando no sea posible determinar la base gravable en los términos de la fracción anterior, las autoridades fiscales podrán estimar el Impuesto por la Emisión de Contaminantes al Suelo, Subsuelo y Agua, a partir de las Manifestaciones de Impacto Ambiental, Cédulas de Operación Anual y demás documentos de carácter ambiental que los contribuyentes se encuentren obligados a presentar ante la Secretaría del Medio Ambiente y Recursos Naturales, así como ante la Secretaría de Agua y Medio Ambiente del Estado, correspondiente al último ejercicio fiscal que se hubieran presentado.
 
 ##### Sección V · Del Impuesto al Depósito o Almacenamiento de Residuos DEL OBJETO
 
@@ -444,27 +444,27 @@ Para identificar que el residuo genera los efectos establecidos en el párrafo a
 
 Para efectos de esta Sección se considera lo siguiente:
 
-Co-procesamiento.- Integración ambientalmente segura de los residuos generados por una industria o fuente conocida, como insumo a otro proceso productivo.
+I. Co-procesamiento.- Integración ambientalmente segura de los residuos generados por una industria o fuente conocida, como insumo a otro proceso productivo.
 
-Disposición Final.- Acción de depositar o confinar permanentemente residuos en sitios e instalaciones cuyas características permitan prevenir su liberación al ambiente y las consecuentes afectaciones a la salud de la población y a los ecosistemas y sus elementos.
+II. Disposición Final.- Acción de depositar o confinar permanentemente residuos en sitios e instalaciones cuyas características permitan prevenir su liberación al ambiente y las consecuentes afectaciones a la salud de la población y a los ecosistemas y sus elementos.
 
-Evaluación del Riesgo Ambiental.- Proceso metodológico para determinar la probabilidad o posibilidad de que se produzcan efectos adversos, como consecuencia de la exposición de los seres vivos a las sustancias contenidas en los residuos peligrosos o agentes infecciosos que los forman.
+III. Evaluación del Riesgo Ambiental.- Proceso metodológico para determinar la probabilidad o posibilidad de que se produzcan efectos adversos, como consecuencia de la exposición de los seres vivos a las sustancias contenidas en los residuos peligrosos o agentes infecciosos que los forman.
 
-Inventario de Residuos Depositados o Almacenados.- Base de datos en la cual se asientan con orden y clasificación los volúmenes de generación de los diferentes residuos, que se integra a partir de la información proporcionada por los generadores en los formatos establecidos para tal fin, de conformidad con lo dispuesto (sic) Ley General para la Prevención y Gestión Integral de los Residuos.
+IV. Inventario de Residuos Depositados o Almacenados.- Base de datos en la cual se asientan con orden y clasificación los volúmenes de generación de los diferentes residuos, que se integra a partir de la información proporcionada por los generadores en los formatos establecidos para tal fin, de conformidad con lo dispuesto (sic) Ley General para la Prevención y Gestión Integral de los Residuos.
 
-Reciclado.- Transformación de los residuos a través de distintos procesos que permiten restituir su valor económico, evitando así su disposición final, siempre y cuando ésta restitución favorezca un ahorro de energía y materias primas sin perjuicio para la salud, los ecosistemas o sus elementos.
+V. Reciclado.- Transformación de los residuos a través de distintos procesos que permiten restituir su valor económico, evitando así su disposición final, siempre y cuando ésta restitución favorezca un ahorro de energía y materias primas sin perjuicio para la salud, los ecosistemas o sus elementos.
 
-Residuo.- Cualquier material o producto generado en los procesos de extracción, beneficio, transformación, producción, consumo, utilización, control o tratamiento cuya calidad no permita usarlo nuevamente en el proceso que lo generó, o que por sus características no pueda ser susceptible de ser valorizado o requiere sujetarse a tratamiento o disposición final conforme a lo dispuesto en la Ley General para la Prevención y Gestión Integral de los Residuos y demás ordenamientos que de ella deriven.
+VI. Residuo.- Cualquier material o producto generado en los procesos de extracción, beneficio, transformación, producción, consumo, utilización, control o tratamiento cuya calidad no permita usarlo nuevamente en el proceso que lo generó, o que por sus características no pueda ser susceptible de ser valorizado o requiere sujetarse a tratamiento o disposición final conforme a lo dispuesto en la Ley General para la Prevención y Gestión Integral de los Residuos y demás ordenamientos que de ella deriven.
 
-Tóxico.- Que la propiedad de una sustancia o mezcla de sustancias pueden provocar efectos adversos en la salud o en los ecosistemas.
+VII. Tóxico.- Que la propiedad de una sustancia o mezcla de sustancias pueden provocar efectos adversos en la salud o en los ecosistemas.
 
-Valorización.- Principio y conjunto de acciones asociadas cuyo objetivo es recuperar el valor remanente o el poder calorífico de los materiales que componen los residuos, mediante su reincorporación en procesos productivos, bajo criterios de responsabilidad compartida, manejo integral y eficiencia ambiental, tecnológica y económica.
+VIII. Valorización.- Principio y conjunto de acciones asociadas cuyo objetivo es recuperar el valor remanente o el poder calorífico de los materiales que componen los residuos, mediante su reincorporación en procesos productivos, bajo criterios de responsabilidad compartida, manejo integral y eficiencia ambiental, tecnológica y económica.
 
-Residuos Peligrosos.- Son aquellos que posean alguna de las características de corrosividad, reactividad, explosividad, toxicidad, inflamabilidad, o que contengan agentes infecciosos que les confieran peligrosidad, así como envases, recipientes, embalajes y suelos que hayan sido contaminados cuando se transfieran a otro sitio, de conformidad con lo que se establece en la Ley General para la Prevención y Gestión Integral de los Residuos.
+IX. Residuos Peligrosos.- Son aquellos que posean alguna de las características de corrosividad, reactividad, explosividad, toxicidad, inflamabilidad, o que contengan agentes infecciosos que les confieran peligrosidad, así como envases, recipientes, embalajes y suelos que hayan sido contaminados cuando se transfieran a otro sitio, de conformidad con lo que se establece en la Ley General para la Prevención y Gestión Integral de los Residuos.
 
-Reutilización.- El empleo de un material o residuo previamente usado, sin que medie un proceso de transformación.
+X. Reutilización.- El empleo de un material o residuo previamente usado, sin que medie un proceso de transformación.
 
-Riesgo.- Probabilidad o posibilidad de que el manejo, la liberación al ambiente y la exposición a un material o residuo, ocasionen efectos adversos en la salud humana, en los demás organismos vivos, en el agua, aire, suelo, en los ecosistemas, o en los bienes y propiedades pertenecientes a los sujetos obligados del impuesto establecido en esta sección.
+XI. Riesgo.- Probabilidad o posibilidad de que el manejo, la liberación al ambiente y la exposición a un material o residuo, ocasionen efectos adversos en la salud humana, en los demás organismos vivos, en el agua, aire, suelo, en los ecosistemas, o en los bienes y propiedades pertenecientes a los sujetos obligados del impuesto establecido en esta sección.
 
 DE LOS SUJETOS
 
@@ -484,9 +484,9 @@ Es base gravable para este impuesto la cantidad en tonelada de residuos deposita
 
 No constituirá base del impuesto, la proporción del residuo depositado o almacenado, destinado a la reutilización, reciclado, co-procesamiento o valorización con excepción de lo siguiente:
 
-Cuando el residuo permanezca un año o más, depositado o almacenado, sin llevar a cabo el proceso de reutilización, de reciclado, de co-procesamiento o de valorización.
+I. Cuando el residuo permanezca un año o más, depositado o almacenado, sin llevar a cabo el proceso de reutilización, de reciclado, de co-procesamiento o de valorización.
 
-Cuando el residuo sea peligroso y permanezca seis meses o más, depositado o almacenado, sin llevar a cabo el proceso de reutilización, de reciclado, de co-procesamiento o de valorización.
+II. Cuando el residuo sea peligroso y permanezca seis meses o más, depositado o almacenado, sin llevar a cabo el proceso de reutilización, de reciclado, de co-procesamiento o de valorización.
 
 No existirá base del impuesto, cuando el residuo depositado o almacenado tenga las características técnicas de disposición final, con base en la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley General para la Prevención y Gestión Integral de los Residuos, o alguna de las Normas Oficiales Mexicanas establecidas en el Artículo 28 de esta Ley.
 
@@ -514,23 +514,23 @@ DE LAS OBLIGACIONES
 
 Los contribuyentes sujetos al pago del Impuesto originado por el depósito o el almacenamiento de residuos en vertederos públicos o privados a que se refiere esta Sección, deberán cumplir con las siguientes obligaciones:
 
-Presentar aviso de inscripción ante la Secretaría, así como demás avisos y declaraciones que se establezcan en el Código;
+I. Presentar aviso de inscripción ante la Secretaría, así como demás avisos y declaraciones que se establezcan en el Código;
 
-Llevar un Inventario de Residuos Depositados o Almacenados, en el que se identifique la cantidad en toneladas y el lugar de depósito o almacenamiento, fecha de depósito o almacenamiento, así como el señalamiento de si fue depositado o almacenado en un vertedero público o privado y su ubicación;
+II. Llevar un Inventario de Residuos Depositados o Almacenados, en el que se identifique la cantidad en toneladas y el lugar de depósito o almacenamiento, fecha de depósito o almacenamiento, así como el señalamiento de si fue depositado o almacenado en un vertedero público o privado y su ubicación;
 
-Llevar un registro específico de los residuos destinados a un proceso de reutilización, de reciclado, de co-procesamiento o de valorización, desde el día que inició el depósito o almacenaje, las fechas que se destinaron a esos procesos, y los residuos que tuviesen el retorno para depósito o almacenaje;
+III. Llevar un registro específico de los residuos destinados a un proceso de reutilización, de reciclado, de co-procesamiento o de valorización, desde el día que inició el depósito o almacenaje, las fechas que se destinaron a esos procesos, y los residuos que tuviesen el retorno para depósito o almacenaje;
 
-Llevar un inventario de los residuos de disposición final; y
+IV. Llevar un inventario de los residuos de disposición final; y
 
-Presentar un informe anual del inventario establecido en la fracción II de este artículo, a través del portal tributario, con base en los lineamientos que para ello expida y publique la Secretaría mediante reglas de carácter general.
+V. Presentar un informe anual del inventario establecido en la fracción II de este artículo, a través del portal tributario, con base en los lineamientos que para ello expida y publique la Secretaría mediante reglas de carácter general.
 
 ###### Artículo 34.
 
 Para determinar la base gravable las autoridades fiscales podrán considerar:
 
-Los libros y registro sea cual fuera su denominación, que los sujetos obligados al pago del impuesto deban llevar conforme a las disposiciones legales sean de carácter fiscal, mercantil o para dar cumplimiento a las normas en materia de ecología y medio ambiente; y
+I. Los libros y registro sea cual fuera su denominación, que los sujetos obligados al pago del impuesto deban llevar conforme a las disposiciones legales sean de carácter fiscal, mercantil o para dar cumplimiento a las normas en materia de ecología y medio ambiente; y
 
-Cuando no sea posible determinar la base gravable en los términos de la fracción anterior las autoridades fiscales podrán estimar la cantidad de los residuos depositados o almacenados las cantidades de los mismos conforme a la información que se obtenga de otras autoridades, terceros, estudios científicos o tecnológicos, considerando el tipo de actividades realizadas por el contribuyente y la producción o venta del periodo en el que se causó la contribución.
+II. Cuando no sea posible determinar la base gravable en los términos de la fracción anterior las autoridades fiscales podrán estimar la cantidad de los residuos depositados o almacenados las cantidades de los mismos conforme a la información que se obtenga de otras autoridades, terceros, estudios científicos o tecnológicos, considerando el tipo de actividades realizadas por el contribuyente y la producción o venta del periodo en el que se causó la contribución.
 
 ##### Sección VI · Estímulos y Destino de los Impuestos
 
@@ -544,19 +544,19 @@ Para la procedencia del estímulo, los contribuyentes deberán acreditar ante la
 
 Los ingresos que se obtengan de la recaudación de los Impuestos establecidos en este Capítulo, se destinarán prioritariamente, a las áreas de mayor afectación ambiental y de rezago económico e incluirán las de coinversión con el Gobierno Federal o algún otro mecanismo financiero que permita potenciar estos recursos, en los rubros siguientes:
 
-Obras, infraestructura y operación de los servicios de salud;
+I. Obras, infraestructura y operación de los servicios de salud;
 
-Obras, infraestructura, mejoramiento, restauración o remediación del equilibrio ecológico;
+II. Obras, infraestructura, mejoramiento, restauración o remediación del equilibrio ecológico;
 
-Acciones estatales de inspección y vigilancia de fuentes fijas de contaminantes y de cumplimiento de las disposiciones ambientales aplicables;
+III. Acciones estatales de inspección y vigilancia de fuentes fijas de contaminantes y de cumplimiento de las disposiciones ambientales aplicables;
 
-Desastres Naturales, contingencias ambientales, sequías, ciclones, sismos, entre otros;
+IV. Desastres Naturales, contingencias ambientales, sequías, ciclones, sismos, entre otros;
 
-Generación de proyectos para desarrollo sustentable y sostenible;
+V. Generación de proyectos para desarrollo sustentable y sostenible;
 
-Vivienda, para reubicación de los habitantes de zonas de riesgo; y
+VI. Vivienda, para reubicación de los habitantes de zonas de riesgo; y
 
-Así como a las materias a que hace referencia la fracción II del artículo 8 de la Ley General de Cambio Climático.
+VII. Así como a las materias a que hace referencia la fracción II del artículo 8 de la Ley General de Cambio Climático.
 
 #### Capítulo SEGUNDO · Del Impuesto Sobre Nóminas DEL OBJETO
 
@@ -578,17 +578,17 @@ DEL SUJETO
 
 Son sujetos y están obligados al pago de este impuesto, las personas físicas, las personas morales, las unidades económicas, los Municipios, el Estado, la Federación y sus organismos descentralizados o desconcentrados, así como toda aquella persona que se beneficie del trabajo personal subordinado de otro, que realicen las erogaciones o pagos a que se refiere el artículo anterior, conforme a lo siguiente:
 
-Los residentes en el Estado respecto de todas las erogaciones que habitual o accidentalmente realicen en el Estado; y
+I. Los residentes en el Estado respecto de todas las erogaciones que habitual o accidentalmente realicen en el Estado; y
 
-Los residentes fuera del Estado, respecto de todas las erogaciones que habitual o accidentalmente realicen en el Estado.
+II. Los residentes fuera del Estado, respecto de todas las erogaciones que habitual o accidentalmente realicen en el Estado.
 
 Se consideran residentes en el Estado, las personas físicas, las personas morales, las unidades económicas y los demás sujetos a que se refiere el presente capítulo, que realicen las erogaciones o pagos a que se refiere el artículo 37 de esta Ley y que respectivamente se ubiquen en los siguientes supuestos:
 
-Que tengan su domicilio principal, la administración principal de su negocio o su casa habitación en el Estado;
+a) Que tengan su domicilio principal, la administración principal de su negocio o su casa habitación en el Estado;
 
-Que tenga una o más sucursales, agencias, oficinas, bodegas o instalaciones, establecimientos o locales en el Estado; y
+b) Que tenga una o más sucursales, agencias, oficinas, bodegas o instalaciones, establecimientos o locales en el Estado; y
 
-Que realicen los actos o actividades gravados conforme al impuesto establecido en este capítulo.
+c) Que realicen los actos o actividades gravados conforme al impuesto establecido en este capítulo.
 
 Están obligados a retener y enterar este impuesto, las personas físicas, las personas morales y las unidades económicas, que contraten la prestación de servicios objeto de este impuesto con personas físicas, personas morales o unidades económicas residentes fuera del Estado.
 
@@ -630,45 +630,45 @@ DE LAS OBLIGACIONES
 
 Los contribuyentes de este impuesto, tendrán las siguientes obligaciones, además de las señaladas en este capítulo:
 
-Presentar aviso de inscripción en la oficina recaudadora de rentas del Estado más cercana a su domicilio, dentro de los 20 días naturales siguientes a la fecha en que inicie las actividades por las cuales deba efectuar el pago de este impuesto, en las formas autorizadas para tal efecto;
+I. Presentar aviso de inscripción en la oficina recaudadora de rentas del Estado más cercana a su domicilio, dentro de los 20 días naturales siguientes a la fecha en que inicie las actividades por las cuales deba efectuar el pago de este impuesto, en las formas autorizadas para tal efecto;
 
-Presentar ante las mismas autoridades y dentro de los 15 días naturales siguientes, los avisos de cambio de nombre o razón social, domicilio, actividad, suspensión de actividades o clausura, fusión, escisión, liquidación; así como suspensión, disminución de obligaciones, cancelación o reanudación de actividades u obligaciones, así como la apertura o cierre de un local, oficina, establecimiento, agencia, sucursal o instalaciones dentro de los cuales se realicen los actos o actividades objeto de este impuesto o cualquiera otra circunstancia que modifique los datos aportados por el contribuyente, contenidos en el documento de inscripción, en los plazos señalados por el citado Código;
+II. Presentar ante las mismas autoridades y dentro de los 15 días naturales siguientes, los avisos de cambio de nombre o razón social, domicilio, actividad, suspensión de actividades o clausura, fusión, escisión, liquidación; así como suspensión, disminución de obligaciones, cancelación o reanudación de actividades u obligaciones, así como la apertura o cierre de un local, oficina, establecimiento, agencia, sucursal o instalaciones dentro de los cuales se realicen los actos o actividades objeto de este impuesto o cualquiera otra circunstancia que modifique los datos aportados por el contribuyente, contenidos en el documento de inscripción, en los plazos señalados por el citado Código;
 
-Presentar las declaraciones correspondientes aun cuando no exista cantidad a pagar;
+III. Presentar las declaraciones correspondientes aun cuando no exista cantidad a pagar;
 
-Proporcionar los documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al respecto;
+IV. Proporcionar los documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al respecto;
 
-Los sujetos señalados en el artículo 38 de esta Ley, que para efectos de impuestos federales tengan su domicilio fiscal en otra entidad federativa, pero que efectúen pagos en el Estado por remuneraciones al trabajo personal subordinado, deberán registrar como domicilio fiscal estatal el lugar donde se origine dicha contraprestación, cumpliendo con las obligaciones señaladas en este capítulo. En el caso de que tenga más de una sucursal en el Estado, el domicilio fiscal de todas las sucursales ubicadas en el Estado será en donde se ubique la sucursal que tenga mayor erogación por concepto de contraprestación laboral;
+V. Los sujetos señalados en el artículo 38 de esta Ley, que para efectos de impuestos federales tengan su domicilio fiscal en otra entidad federativa, pero que efectúen pagos en el Estado por remuneraciones al trabajo personal subordinado, deberán registrar como domicilio fiscal estatal el lugar donde se origine dicha contraprestación, cumpliendo con las obligaciones señaladas en este capítulo. En el caso de que tenga más de una sucursal en el Estado, el domicilio fiscal de todas las sucursales ubicadas en el Estado será en donde se ubique la sucursal que tenga mayor erogación por concepto de contraprestación laboral;
 
-Registrar en contabilidad y conservar la documentación comprobatoria, nóminas, listas de raya o cualquier otro medio de captura de información relacionado con este impuesto por un período de cinco años, a partir de la fecha en que se presentaron o debieron haberse presentado las declaraciones con ellas relacionadas;
+VI. Registrar en contabilidad y conservar la documentación comprobatoria, nóminas, listas de raya o cualquier otro medio de captura de información relacionado con este impuesto por un período de cinco años, a partir de la fecha en que se presentaron o debieron haberse presentado las declaraciones con ellas relacionadas;
 
-Cuando los contribuyentes detecten diferencias en sus pagos, deberán presentar declaraciones complementarias para corregir las diferencias; y
+VII. Cuando los contribuyentes detecten diferencias en sus pagos, deberán presentar declaraciones complementarias para corregir las diferencias; y
 
-Los sujetos de este impuesto que tengan una o más sucursales dentro del Estado, presentarán una sola declaración en la que concentrarán la totalidad de las erogaciones gravadas.
+VIII. Los sujetos de este impuesto que tengan una o más sucursales dentro del Estado, presentarán una sola declaración en la que concentrarán la totalidad de las erogaciones gravadas.
 
 ###### Artículo 43.
 
 Los retenedores de este impuesto tendrán, además de las obligaciones señaladas en el artículo anterior las siguientes:
 
-Presentar aviso de alta o aumento de obligaciones por el inicio de retención del impuesto, dentro de los quince días siguientes a la fecha de la primera retención que efectúen, adjuntando copia del contrato celebrado con el prestador del servicio;
+I. Presentar aviso de alta o aumento de obligaciones por el inicio de retención del impuesto, dentro de los quince días siguientes a la fecha de la primera retención que efectúen, adjuntando copia del contrato celebrado con el prestador del servicio;
 
-Presentar declaraciones mensuales definitivas del impuesto retenido y hacer el pago o el entero del mismo, a más tardar el día 17 del mes siguiente a aquél en que se efectúe la retención; Las declaraciones a que se refiere el párrafo anterior, se presentarán aun cuando no exista impuesto a pagar, mientras no se presente el aviso de disminución de obligaciones como retenedor; y
+II. Presentar declaraciones mensuales definitivas del impuesto retenido y hacer el pago o el entero del mismo, a más tardar el día 17 del mes siguiente a aquél en que se efectúe la retención; Las declaraciones a que se refiere el párrafo anterior, se presentarán aun cuando no exista impuesto a pagar, mientras no se presente el aviso de disminución de obligaciones como retenedor; y
 
-Llevar y conservar en los términos del Código, los registros contables que permitan identificar los importes de las retenciones que de conformidad con este capítulo estén obligados a efectuar.
+III. Llevar y conservar en los términos del Código, los registros contables que permitan identificar los importes de las retenciones que de conformidad con este capítulo estén obligados a efectuar.
 
 ###### Artículo 44.
 
 Los contribuyentes que contraten la prestación de servicios subordinados a través de un intermediario laboral, deberán informar semestralmente dentro de los primeros 17 días de los meses de febrero y agosto ante las oficinas recaudadoras de la Dirección de Ingresos de la Secretaría que correspondan a su domicilio lo siguiente:
 
-De las partes en el contrato:
+I. De las partes en el contrato:
 
 Nombre, denominación o razón social; clase de persona moral de que se trate, en su caso; objeto social; domicilio social, fiscal y, en su caso, convencional para efectos del contrato; número del Registro Federal de Contribuyentes y de Registro Patronal ante el IMSS; datos de su acta constitutiva, tales como número de escritura pública, fecha, nombre del notario público que da fe de la misma, número de la notaría y ciudad a la que corresponde la inscripción en el Registro Público de la Propiedad y el Comercio, sección, partida, volumen, foja o folio mercantil, en su caso, y fecha; nombre de los representantes legales de las partes que suscribieron el contrato.
 
-Del contrato:
+II. Del contrato:
 
 Objeto; periodo de vigencia; perfiles, puestos o categorías indicando en este caso si se trata de personal operativo, administrativo o profesional y el número estimado mensual de trabajadores u otros sujetos de aseguramiento que se pondrán a disposición del beneficiario de los servicios o trabajos contratados.
 
-De los servicios prestados:
+III. De los servicios prestados:
 
 Nombre de los trabajadores, periodo en el que prestaron el servicio y monto de las percepciones pagadas.
 
@@ -766,17 +766,17 @@ DE LAS OBLIGACIONES
 
 Las personas físicas y morales, así como las unidades económicas que presten los servicios de hospedaje objeto de este impuesto tienen, además de las obligaciones que le señalen esta y otras leyes, las siguientes:
 
-Solicitar su inscripción al padrón estatal de contribuyentes ante la autoridad fiscal del lugar donde se preste el servicio, dentro de los 15 días siguientes al inicio de sus operaciones, mediante la forma oficial autorizada para tal efecto, y proporcionar la información relacionada con su identidad, su domicilio y aquella que le sea solicitada;
+I. Solicitar su inscripción al padrón estatal de contribuyentes ante la autoridad fiscal del lugar donde se preste el servicio, dentro de los 15 días siguientes al inicio de sus operaciones, mediante la forma oficial autorizada para tal efecto, y proporcionar la información relacionada con su identidad, su domicilio y aquella que le sea solicitada;
 
-Presentar ante la oficina recaudadora que corresponda a su domicilio fiscal en los términos del Código, los avisos respectivos de cambio de nombre, domicilio, denominación o razón social, domicilio fiscal, traspaso, clausura, fusión, escisión, liquidación; así como suspensión o reanudación de actividades u obligaciones, así como cuando se abra o cierre un local, establecimiento, sucursal u otras instalaciones dentro de los cuales se presten los servicios objeto de este impuesto o cualquiera otra circunstancia que modifique los datos aportados por el contribuyente, contenidos en el documento de inscripción, en los plazos señalados por el Código;
+II. Presentar ante la oficina recaudadora que corresponda a su domicilio fiscal en los términos del Código, los avisos respectivos de cambio de nombre, domicilio, denominación o razón social, domicilio fiscal, traspaso, clausura, fusión, escisión, liquidación; así como suspensión o reanudación de actividades u obligaciones, así como cuando se abra o cierre un local, establecimiento, sucursal u otras instalaciones dentro de los cuales se presten los servicios objeto de este impuesto o cualquiera otra circunstancia que modifique los datos aportados por el contribuyente, contenidos en el documento de inscripción, en los plazos señalados por el Código;
 
-Llevar la contabilidad de sus operaciones en los mismos términos y características fijados por las disposiciones fiscales federales;
+III. Llevar la contabilidad de sus operaciones en los mismos términos y características fijados por las disposiciones fiscales federales;
 
-Expedir los comprobantes fiscales que establecen las disposiciones fiscales en las que se deberá efectuar la separación de los actos y actividades de las operaciones por las que deba pagarse el impuesto;
+IV. Expedir los comprobantes fiscales que establecen las disposiciones fiscales en las que se deberá efectuar la separación de los actos y actividades de las operaciones por las que deba pagarse el impuesto;
 
-Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto; y
+V. Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto; y
 
-Presentar las declaraciones del impuesto y enterar y pagar el impuesto en la forma y términos establecidos en este capítulo.
+VI. Presentar las declaraciones del impuesto y enterar y pagar el impuesto en la forma y términos establecidos en este capítulo.
 
 #### Capítulo CUARTO · Del Impuesto Sobre Tenencia o Uso de Vehículos DEL OBJETO
 
@@ -788,11 +788,11 @@ Para efectos de este impuesto se entiende por vehículos, los terrestres y marí
 
 Así mismo, para efectos de este impuesto, se considera que la tenencia o uso de los vehículos señalados en el párrafo anterior se efectúan dentro de la circunscripción territorial del Estado, en los siguientes casos:
 
-Cuando se inscriba en el Registro Vehicular del Estado;
+a) Cuando se inscriba en el Registro Vehicular del Estado;
 
-Cuando el domicilio fiscal en materia federal del tenedor o usuario del vehículo se localice en el Estado; o
+b) Cuando el domicilio fiscal en materia federal del tenedor o usuario del vehículo se localice en el Estado; o
 
-En su defecto, cuando el domicilio del contribuyente se encuentre en el Estado.
+c) En su defecto, cuando el domicilio del contribuyente se encuentre en el Estado.
 
 Para los efectos de esta Ley se presume que el propietario es el tenedor o usuario del vehículo.
 
@@ -810,51 +810,51 @@ Para los efectos de este impuesto, la Federación, la Ciudad de México, los Est
 
 Para efectos de este Capítulo, se considera por:
 
-Vehículo nuevo:
+I. Vehículo nuevo:
 
-El que se enajena por primera vez al consumidor por el fabricante, ensamblador, distribuidor o comerciante en el ramo de vehículos; y
+a) El que se enajena por primera vez al consumidor por el fabricante, ensamblador, distribuidor o comerciante en el ramo de vehículos; y
 
-El importado definitivamente al país que corresponda al año modelo posterior al de aplicación de este capítulo, al año modelo en que se efectúe la importación, o a los nueve años modelos inmediatos anteriores al año de la importación definitiva;
+b) El importado definitivamente al país que corresponda al año modelo posterior al de aplicación de este capítulo, al año modelo en que se efectúe la importación, o a los nueve años modelos inmediatos anteriores al año de la importación definitiva;
 
-Valor total del vehículo: el precio de enajenación del fabricante, ensamblador, distribuidor autorizado, importador, empresas comerciales con registro ante la Autoridad competente como empresa para importar autos usados o comerciante en el ramo de vehículos, según sea el caso, al consumidor, incluyendo el equipo que provenga de fábrica o el que el enajenante le adicione a solicitud del consumidor, incluyendo las contribuciones que se deban pagar con motivo de la importación, a excepción del impuesto al valor agregado;
+II. Valor total del vehículo: el precio de enajenación del fabricante, ensamblador, distribuidor autorizado, importador, empresas comerciales con registro ante la Autoridad competente como empresa para importar autos usados o comerciante en el ramo de vehículos, según sea el caso, al consumidor, incluyendo el equipo que provenga de fábrica o el que el enajenante le adicione a solicitud del consumidor, incluyendo las contribuciones que se deban pagar con motivo de la importación, a excepción del impuesto al valor agregado;
 
-En el valor total del vehículo a que hace referencia el párrafo anterior, no se incluirán los intereses derivados de créditos otorgados para la adquisición del mismo;
+III. En el valor total del vehículo a que hace referencia el párrafo anterior, no se incluirán los intereses derivados de créditos otorgados para la adquisición del mismo;
 
-Marca: las denominaciones y distintivos que los fabricantes de automóviles y camiones dan a sus vehículos para diferenciarlos de los demás;
+IV. Marca: las denominaciones y distintivos que los fabricantes de automóviles y camiones dan a sus vehículos para diferenciarlos de los demás;
 
-Año Modelo: el año modelo de fabricación o ejercicio automotriz, comprendido por el periodo entre el primero de octubre del año anterior al 30 de septiembre del año que transcurre;
+V. Año Modelo: el año modelo de fabricación o ejercicio automotriz, comprendido por el periodo entre el primero de octubre del año anterior al 30 de septiembre del año que transcurre;
 
-Modelo: Todas aquellas versiones de la carrocería básica con dos, tres, cuatro o cinco puertas que se deriven de una misma línea. Por carrocería básica se entenderá, el conjunto de piezas metálicas, o de plástico que configuran externamente a un vehículo y de las que derivan los diversos modelos;
+VI. Modelo: Todas aquellas versiones de la carrocería básica con dos, tres, cuatro o cinco puertas que se deriven de una misma línea. Por carrocería básica se entenderá, el conjunto de piezas metálicas, o de plástico que configuran externamente a un vehículo y de las que derivan los diversos modelos;
 
-Versión: Cada una de las distintas presentaciones comerciales que tiene un modelo;
+VII. Versión: Cada una de las distintas presentaciones comerciales que tiene un modelo;
 
-Línea:
+VIII. Línea:
 
-Automóviles con motor de gasolina o gas hasta de 4 cilindros.
+a) Automóviles con motor de gasolina o gas hasta de 4 cilindros.
 
-Automóviles con motor de gasolina o gas de 6 u 8 cilindros.
+b) Automóviles con motor de gasolina o gas de 6 u 8 cilindros.
 
-Automóviles con motor de diésel.
+c) Automóviles con motor de diésel.
 
-Camiones con motor de gasolina, gas o diésel.
+d) Camiones con motor de gasolina, gas o diésel.
 
-Tractores no agrícolas tipo quinta rueda.
+e) Tractores no agrícolas tipo quinta rueda.
 
-Autobuses integrales.
+f) Autobuses integrales.
 
-Automóviles eléctricos e híbridos.
+g) Automóviles eléctricos e híbridos.
 
-Automóviles con motor de uso de biocombustibles.
+h) Automóviles con motor de uso de biocombustibles.
 
 *DEROGADO ÚLTIMO PÁRRAFO [N. DE E. DE LA FRACCIÓN VIII], P.O. 28 DE DICIEMBRE DE 2024*
 
-Comerciantes en el ramo de vehículos: A las personas físicas y morales, así como las unidades económicas cuya actividad sea la importación y venta de vehículos nuevos o usados;
+IX. Comerciantes en el ramo de vehículos: A las personas físicas y morales, así como las unidades económicas cuya actividad sea la importación y venta de vehículos nuevos o usados;
 
-Vehículo: A los automóviles como ómnibus, camiones y tractores no agrícolas tipo quinta rueda, las aeronaves, embarcaciones, veleros, esquís acuáticos motorizados, motocicletas acuáticas, tabla de oleaje con motor, automóviles eléctricos, automóviles híbridos y motocicletas;
+X. Vehículo: A los automóviles como ómnibus, camiones y tractores no agrícolas tipo quinta rueda, las aeronaves, embarcaciones, veleros, esquís acuáticos motorizados, motocicletas acuáticas, tabla de oleaje con motor, automóviles eléctricos, automóviles híbridos y motocicletas;
 
-Índice Nacional de Precios al Consumidor, que aplicará para efectos de este impuesto, el publicado por el Instituto Nacional de Estadística y Geografía en los términos de los artículos 20 segundo párrafo y 20 Bis del Código Fiscal de la Federación; y
+XI. Índice Nacional de Precios al Consumidor, que aplicará para efectos de este impuesto, el publicado por el Instituto Nacional de Estadística y Geografía en los términos de los artículos 20 segundo párrafo y 20 Bis del Código Fiscal de la Federación; y
 
-Factores de actualización, los que determine la Secretaría de conformidad con las disposiciones fiscales aplicables.
+XII. Factores de actualización, los que determine la Secretaría de conformidad con las disposiciones fiscales aplicables.
 
 DEL CÁLCULO, BASE, TASA, TABLA O TARIFA
 
@@ -862,25 +862,25 @@ DEL CÁLCULO, BASE, TASA, TABLA O TARIFA
 
 En el caso de vehículos nuevos el impuesto se calculará conforme a lo siguiente:
 
-Tratándose de aeronaves nuevas, el impuesto será la cantidad que resulte de multiplicar el peso máximo, incluyendo la carga de la aeronave expresada en toneladas, por la cantidad de \$7,313.00, para aeronaves de pistón, turbohélice y helicópteros, y por la cantidad de \$7,877.00, para aeronaves de reacción;
+I. Tratándose de aeronaves nuevas, el impuesto será la cantidad que resulte de multiplicar el peso máximo, incluyendo la carga de la aeronave expresada en toneladas, por la cantidad de \$7,313.00, para aeronaves de pistón, turbohélice y helicópteros, y por la cantidad de \$7,877.00, para aeronaves de reacción;
 
-Para los vehículos destinados al transporte de hasta 15 pasajeros y automóviles blindados, así como los vehículos de carga de los denominados pick up, el impuesto se determinará aplicando al valor total del vehículo la siguiente:
+II. Para los vehículos destinados al transporte de hasta 15 pasajeros y automóviles blindados, así como los vehículos de carga de los denominados pick up, el impuesto se determinará aplicando al valor total del vehículo la siguiente:
 
 *[N. DE E. VÉASE TABLA EN EL SUPLEMENTO DEL P.O. DE 31 DE DICIEMBRE DE 2016, PÁGINA 84.]*
 
-Tratándose de vehículos nuevos destinados al transporte de más de quince pasajeros o de carga cuyo peso bruto vehicular sea de 1.5 toneladas o más, el impuesto se calculará multiplicando la cantidad que resulte de aplicar el 0.50% al valor total del automóvil.
+III. Tratándose de vehículos nuevos destinados al transporte de más de quince pasajeros o de carga cuyo peso bruto vehicular sea de 1.5 toneladas o más, el impuesto se calculará multiplicando la cantidad que resulte de aplicar el 0.50% al valor total del automóvil.
 
 Para los efectos de esta fracción, peso bruto vehicular es el peso del vehículo totalmente equipado incluyendo chasis, cabina, carrocería, unidad de arrastre con el equipo y carga útil transportable;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2018*
 
-Tratándose de vehículos marítimos o fluviales con motor nuevo, entre otras embarcaciones, veleros, esquís acuáticos motorizados, motocicletas acuáticas y tablas de oleaje con motor, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo de que se trate el 1.5%;
+IV. Tratándose de vehículos marítimos o fluviales con motor nuevo, entre otras embarcaciones, veleros, esquís acuáticos motorizados, motocicletas acuáticas y tablas de oleaje con motor, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo de que se trate el 1.5%;
 
-En la enajenación o importación de vehículos nuevos de año modelo posterior al de aplicación de este capítulo, se pagará el impuesto correspondiente al año de calendario correspondiente en el que se enajene o importe, según corresponda. El impuesto para dichos vehículos se determinará en el siguiente año de calendario de acuerdo con el procedimiento que corresponda al tipo de vehículo de que se trate, bajo el criterio de vehículo nuevo;
+V. En la enajenación o importación de vehículos nuevos de año modelo posterior al de aplicación de este capítulo, se pagará el impuesto correspondiente al año de calendario correspondiente en el que se enajene o importe, según corresponda. El impuesto para dichos vehículos se determinará en el siguiente año de calendario de acuerdo con el procedimiento que corresponda al tipo de vehículo de que se trate, bajo el criterio de vehículo nuevo;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 31 DE DICIEMBRE DE 2018*
 
-Tratándose de motocicletas nuevas, el impuesto se calculará aplicando al valor total de la motocicleta, la siguiente tarifa:
+VI. Tratándose de motocicletas nuevas, el impuesto se calculará aplicando al valor total de la motocicleta, la siguiente tarifa:
 
 *[N. DE E. VÉASE TABLA EN EL SUPLEMENTO DEL P.O. DE 31 DE DICIEMBRE DE 2016, PÁGINA 85.]*
 
@@ -898,7 +898,7 @@ DE LOS VEHÍCULOS USADOS
 
 Tratándose de vehículos de fabricación nacional o importada de hasta nueve años de antigüedad, el impuesto se determinará conforme a lo siguiente:
 
-Tratándose de vehículos usados de fabricación nacional o importados, a que se refieren las fracciones I, III, IV y V del artículo 56 de esta Ley, el impuesto será el que resulte de multiplicar el importe del impuesto causado en el ejercicio fiscal inmediato anterior por el factor que corresponda conforme a los años de antigüedad del vehículo, de acuerdo con la siguiente:
+I. Tratándose de vehículos usados de fabricación nacional o importados, a que se refieren las fracciones I, III, IV y V del artículo 56 de esta Ley, el impuesto será el que resulte de multiplicar el importe del impuesto causado en el ejercicio fiscal inmediato anterior por el factor que corresponda conforme a los años de antigüedad del vehículo, de acuerdo con la siguiente:
 
 TABLA
 
@@ -928,9 +928,9 @@ El resultado obtenido conforme al párrafo anterior, se actualizará de acuerdo 
 
 En el caso de que un vehículo provenga de otra entidad federativa en donde no se encuentre sujeto o esté exento del pago de este impuesto, se considerará el impuesto causado en el ejercicio fiscal inmediato anterior de un vehículo con iguales o similares características y, en su defecto, el valor consignado en la Guía Autoprecios, S.A. de C.V. a la fecha de la operación.
 
-Tratándose de vehículos de fabricación nacional o importados, de hasta nueve años modelo (sic) anteriores al de este Capítulo, destinados al transporte de hasta quince pasajeros y automóviles blindados, así como los vehículos de carga de los denominados pick up, el impuesto será el que resulte de aplicar el procedimiento siguiente:
+II. Tratándose de vehículos de fabricación nacional o importados, de hasta nueve años modelo (sic) anteriores al de este Capítulo, destinados al transporte de hasta quince pasajeros y automóviles blindados, así como los vehículos de carga de los denominados pick up, el impuesto será el que resulte de aplicar el procedimiento siguiente:
 
-El valor total del vehículo se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la siguiente:
+a) El valor total del vehículo se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la siguiente:
 
 TABLA
 
@@ -954,13 +954,13 @@ Años de Antigüedad Factor de Depreciación
 
 9 0.075
 
-La cantidad obtenida conforme al inciso anterior, se multiplicará por el factor de actualización a que se refiere el artículo 56 de esta Ley, y al resultado se le aplicará la tarifa a que hace referencia la fracción II, del artículo 56, de esta Ley.
+b) La cantidad obtenida conforme al inciso anterior, se multiplicará por el factor de actualización a que se refiere el artículo 56 de esta Ley, y al resultado se le aplicará la tarifa a que hace referencia la fracción II, del artículo 56, de esta Ley.
 
 Para efectos de la depreciación y actualización a que se refiere este artículo, los años de antigüedad se calcularán con base en el número de años transcurridos a partir del año modelo al que corresponda el vehículo.
 
-Tratándose de embarcaciones, veleros, esquís acuáticos motorizados, motocicletas acuáticas y tablas de oleaje con motor, el impuesto será el que resulte de aplicar el procedimiento siguiente:
+III. Tratándose de embarcaciones, veleros, esquís acuáticos motorizados, motocicletas acuáticas y tablas de oleaje con motor, el impuesto será el que resulte de aplicar el procedimiento siguiente:
 
-El valor total del vehículo de que se trate se multiplicará por el factor de depreciación de acuerdo al año modelo, de conformidad con la siguiente:
+a) El valor total del vehículo de que se trate se multiplicará por el factor de depreciación de acuerdo al año modelo, de conformidad con la siguiente:
 
 TABLA
 
@@ -1004,9 +1004,9 @@ Años de Antigüedad Factor de Depreciación
 
 19 y siguientes 0.0375
 
-La cantidad obtenida conforme al inciso anterior, se multiplicará por el factor de actualización a que se refiere el artículo 56 de esta Ley; al resultado se le aplicará la tasa a que hace referencia la fracción IV, del artículo 56 de esta Ley.
+b) La cantidad obtenida conforme al inciso anterior, se multiplicará por el factor de actualización a que se refiere el artículo 56 de esta Ley; al resultado se le aplicará la tasa a que hace referencia la fracción IV, del artículo 56 de esta Ley.
 
-Tratándose de aeronaves y helicópteros de más de diez años de fabricación anteriores al de aplicación de este Capítulo, el impuesto se pagará conforme a la siguiente:
+IV. Tratándose de aeronaves y helicópteros de más de diez años de fabricación anteriores al de aplicación de este Capítulo, el impuesto se pagará conforme a la siguiente:
 
 Tipo de Vehículos Importe
 
@@ -1020,7 +1020,7 @@ Reacción \$4,050.00
 
 HELICÓPTEROS: \$624.00
 
-Tratándose de motocicletas usadas de fabricación nacional o importadas, el impuesto será el que resulte de aplicar el procedimiento siguiente:
+V. Tratándose de motocicletas usadas de fabricación nacional o importadas, el impuesto será el que resulte de aplicar el procedimiento siguiente:
 
 El valor total de la motocicleta se multiplicará por el factor de depreciación de acuerdo al año modelo de la motocicleta, de conformidad con la siguiente:
 
@@ -1046,21 +1046,21 @@ Años de Antigüedad Factor
 
 La cantidad obtenida conforme al inciso anterior, se multiplicará por el factor de actualización a que se refiere el artículo 56 de esta Ley; y al resultado se le aplicará la tarifa a que hace referencia la fracción II, del artículo 56 de esta Ley.
 
-El factor de actualización a que se refiere este artículo se determinará aplicando el factor que se obtenga de dividir el Índice Nacional de Precios al Consumidor del mes de noviembre del año inmediato anterior a aquél en que se va aplicar la tarifa entre el mes de noviembre inmediato anterior al año de adquisición del vehículo.
+VI. El factor de actualización a que se refiere este artículo se determinará aplicando el factor que se obtenga de dividir el Índice Nacional de Precios al Consumidor del mes de noviembre del año inmediato anterior a aquél en que se va aplicar la tarifa entre el mes de noviembre inmediato anterior al año de adquisición del vehículo.
 
 ###### Artículo 59.
 
 Son solidariamente responsables del pago del impuesto sobre tenencia o uso de vehículos establecidos en este Capítulo:
 
-Quienes por cualquier título adquieran la propiedad, tenencia o uso del vehículo, por el adeudo del impuesto que en su caso existiera, aun cuando se trate de personas que no están obligadas al pago de este impuesto;
+I. Quienes por cualquier título adquieran la propiedad, tenencia o uso del vehículo, por el adeudo del impuesto que en su caso existiera, aun cuando se trate de personas que no están obligadas al pago de este impuesto;
 
-Quienes reciban en consignación o comisión para su enajenación vehículos, por el adeudo del impuesto que en su caso existiera;
+II. Quienes reciban en consignación o comisión para su enajenación vehículos, por el adeudo del impuesto que en su caso existiera;
 
-Las autoridades estatales, que autoricen el registro de vehículos, permisos provisionales para circulación en traslado, matrículas, altas, cambios o bajas de placas o efectúen la renovación de los mismos, sin haberse cerciorado que no existan adeudos por este impuesto, correspondiente a los últimos cinco años, salvo en los casos en que el contribuyente acredite que se encuentra liberado de esta obligación.
+III. Las autoridades estatales, que autoricen el registro de vehículos, permisos provisionales para circulación en traslado, matrículas, altas, cambios o bajas de placas o efectúen la renovación de los mismos, sin haberse cerciorado que no existan adeudos por este impuesto, correspondiente a los últimos cinco años, salvo en los casos en que el contribuyente acredite que se encuentra liberado de esta obligación.
 
 Los contribuyentes comprobarán el pago del impuesto con la forma o recibo oficial original, por medio de la cual lo hayan efectuado; y
 
-Las autoridades competentes que expidan los certificados de aeronavegabilidad o de inspección de seguridad a embarcaciones y los certificados de matrícula para las aeronaves, cuando al expedirlos el tenedor o usuario del vehículo no compruebe el pago del impuesto sobre tenencia o uso de vehículos a que se refiere este Capítulo, a excepción de los casos en que se encuentre liberado de ese pago.
+IV. Las autoridades competentes que expidan los certificados de aeronavegabilidad o de inspección de seguridad a embarcaciones y los certificados de matrícula para las aeronaves, cuando al expedirlos el tenedor o usuario del vehículo no compruebe el pago del impuesto sobre tenencia o uso de vehículos a que se refiere este Capítulo, a excepción de los casos en que se encuentre liberado de ese pago.
 
 De no comprobarse que se ha cumplido con la obligación de pago, dichas oficinas lo harán del conocimiento de la Secretaría.
 
@@ -1148,11 +1148,11 @@ DE LAS OBLIGACIONES
 
 Los sujetos al pago de este impuesto tendrán las siguientes obligaciones:
 
-Solicitar ante las autoridades fiscales competentes el Registro Estatal Vehicular que corresponda dentro de los plazos y los lugares señalados para tal efecto;
+I. Solicitar ante las autoridades fiscales competentes el Registro Estatal Vehicular que corresponda dentro de los plazos y los lugares señalados para tal efecto;
 
-Conservar a disposición de las autoridades fiscales, acreditar y exhibir cuando lo soliciten la documentación comprobatoria del pago del impuesto que corresponda; y
+II. Conservar a disposición de las autoridades fiscales, acreditar y exhibir cuando lo soliciten la documentación comprobatoria del pago del impuesto que corresponda; y
 
-Conservar la documentación comprobatoria relacionada con el objeto de este impuesto durante el plazo a que se refiere el Código.
+III. Conservar la documentación comprobatoria relacionada con el objeto de este impuesto durante el plazo a que se refiere el Código.
 
 ###### Artículo 62 Bis.
 
@@ -1172,15 +1172,15 @@ Cuando no se consigne en la factura el valor de mercado de los bienes, para el c
 
 Para efectos de este capítulo se considera que la adquisición de los bienes muebles se realiza en el Estado cuando:
 
-La operación de adquisición se realice en el Estado;
+I. La operación de adquisición se realice en el Estado;
 
-Así conste en el documento emitido por autoridad competente que acredite la transmisión de propiedad o en el endoso que aparece en el documento que ampare la adquisición del bien mueble de que se trate;
+II. Así conste en el documento emitido por autoridad competente que acredite la transmisión de propiedad o en el endoso que aparece en el documento que ampare la adquisición del bien mueble de que se trate;
 
-En el documento o endoso a que se refiere el inciso anterior, no contenga lugar de operación;
+III. En el documento o endoso a que se refiere el inciso anterior, no contenga lugar de operación;
 
-Que, tratándose de vehículos se le asignen o hayan asignado placas del Estado, esto, aun y cuando el endoso haya sido fechado en otra entidad; y
+IV. Que, tratándose de vehículos se le asignen o hayan asignado placas del Estado, esto, aun y cuando el endoso haya sido fechado en otra entidad; y
 
-Que la documentación comprobatoria de pago de otros impuestos o derechos a que esté afecto el propietario del bien mueble de que se trate, haya sido expedida por fedatarios o autoridades estatales.
+V. Que la documentación comprobatoria de pago de otros impuestos o derechos a que esté afecto el propietario del bien mueble de que se trate, haya sido expedida por fedatarios o autoridades estatales.
 
 DEL SUJETO
 
@@ -1192,9 +1192,9 @@ Son sujetos de este impuesto las personas físicas, las personas morales, así c
 
 Son solidariamente responsables del pago de este impuesto:
 
-Los adquirentes de vehículos de motor y de bienes muebles por los endosos anteriores, si no comprueba el pago de este impuesto; y
+I. Los adquirentes de vehículos de motor y de bienes muebles por los endosos anteriores, si no comprueba el pago de este impuesto; y
 
-Los servidores públicos que autoricen cualquier trámite de registro y control de vehículos y de bienes muebles, sin haberse cerciorado del pago correspondiente.
+II. Los servidores públicos que autoricen cualquier trámite de registro y control de vehículos y de bienes muebles, sin haberse cerciorado del pago correspondiente.
 
 DE LA BASE
 
@@ -1204,23 +1204,23 @@ La base de este impuesto será determinada conforme a las siguientes disposicion
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2018*
 
-Tratándose de vehículos automotrices cuyos modelos sean del año en curso y del año modelo siguiente, el valor total consignado en la factura original expedida por el distribuidor deduciéndose el 10% por demérito;
+I. Tratándose de vehículos automotrices cuyos modelos sean del año en curso y del año modelo siguiente, el valor total consignado en la factura original expedida por el distribuidor deduciéndose el 10% por demérito;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2018*
 
-Tratándose de vehículos automotrices cuyo modelo sea anterior al año en curso, conforme a los supuestos siguientes:
+II. Tratándose de vehículos automotrices cuyo modelo sea anterior al año en curso, conforme a los supuestos siguientes:
 
-El valor que se encuentre determinado para unidades usadas según modelo y año, por la Guía Autoprecios, S.A. de C.V., a la fecha de operación, y
+a) El valor que se encuentre determinado para unidades usadas según modelo y año, por la Guía Autoprecios, S.A. de C.V., a la fecha de operación, y
 
-Cuando el valor para unidades usadas no se encuentre consignado en la Guía Autoprecios, S.A. de C.V., se determinará conforme el valor de la factura primigenia, deduciéndose un 10% por depreciación anual;
+b) Cuando el valor para unidades usadas no se encuentre consignado en la Guía Autoprecios, S.A. de C.V., se determinará conforme el valor de la factura primigenia, deduciéndose un 10% por depreciación anual;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2018*
 
-Tratándose de vehículos automotrices cuyos modelos y valores no estén especificados por la Guía Autoprecios, S.A. de C.V., ni se cuente con la referencia de valor consignado en la factura primigenia, éste se determinará mediante avalúo, presentado por parte interesada en los términos del artículo 258 del Código cuyo valor será el que sirva de base para el pago del impuesto;
+III. Tratándose de vehículos automotrices cuyos modelos y valores no estén especificados por la Guía Autoprecios, S.A. de C.V., ni se cuente con la referencia de valor consignado en la factura primigenia, éste se determinará mediante avalúo, presentado por parte interesada en los términos del artículo 258 del Código cuyo valor será el que sirva de base para el pago del impuesto;
 
-Tratándose de motocicletas, motonetas y similares, el valor de la factura o documento respectivo, deduciéndose un 10% por depreciación anual. En caso de no consignarse cantidad alguna, se practicará un avalúo por la Secretaría para determinar el valor que sirva de base al pago del impuesto; y
+IV. Tratándose de motocicletas, motonetas y similares, el valor de la factura o documento respectivo, deduciéndose un 10% por depreciación anual. En caso de no consignarse cantidad alguna, se practicará un avalúo por la Secretaría para determinar el valor que sirva de base al pago del impuesto; y
 
-Tratándose de otros bienes muebles distintos a los señalados en las fracciones anteriores, el valor de la operación.
+V. Tratándose de otros bienes muebles distintos a los señalados en las fracciones anteriores, el valor de la operación.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2018*
 
@@ -1238,9 +1238,9 @@ Este impuesto se determinará aplicando a la base gravable, la tasa del 1.40 %.
 
 Tratándose de vehículos automotrices a los cuales se haya aplicado la totalidad de depreciación anual a que se refiere el artículo 67 de esta Ley en diez años, pagarán de la manera siguiente:
 
-De once a veinte años modelo, pagarán la cantidad de: \$676.00, y
+a) De once a veinte años modelo, pagarán la cantidad de: \$676.00, y
 
-De más de veinte años modelo, pagarán la cantidad de: \$338.00
+b) De más de veinte años modelo, pagarán la cantidad de: \$338.00
 
 DEL PAGO
 
@@ -1258,11 +1258,11 @@ DE LAS OBLIGACIONES
 
 Las personas físicas y morales, así como las unidades económicas tendrán las obligaciones siguientes:
 
-Efectuar el pago de este impuesto dentro de los 30 días siguientes a la fecha en que se celebre la adquisición, y en su caso enterar los accesorios a que se haga acreedor por el pago extemporáneo de este impuesto;
+I. Efectuar el pago de este impuesto dentro de los 30 días siguientes a la fecha en que se celebre la adquisición, y en su caso enterar los accesorios a que se haga acreedor por el pago extemporáneo de este impuesto;
 
-Solicitar al enajenante el documento original que acredite la adquisición de los bienes muebles; y
+II. Solicitar al enajenante el documento original que acredite la adquisición de los bienes muebles; y
 
-Conservar y presentar el documento original que acredite la adquisición de los bienes muebles cuando les sea requerido por las autoridades fiscales.
+III. Conservar y presentar el documento original que acredite la adquisición de los bienes muebles cuando les sea requerido por las autoridades fiscales.
 
 #### Capítulo SEXTO · Del Impuesto Sobre Loterías, Rifas, Sorteos, Apuestas, Juegos Permitidos y Concursos DEL OBJETO
 
@@ -1270,13 +1270,13 @@ Conservar y presentar el documento original que acredite la adquisición de los 
 
 Son objeto de este impuesto:
 
-Los ingresos que se obtengan sobre el total de billetes o boletos enajenados para participar en juegos con loterías, rifas, sorteos, apuestas, juegos permitidos con máquinas de sistemas, programas automatizados o computarizados y concursos de toda clase autorizados legalmente, sea cual fuere la denominación que pretenda dársele a la enajenación, inclusive cooperación o donativos, realizados en territorio estatal.
+I. Los ingresos que se obtengan sobre el total de billetes o boletos enajenados para participar en juegos con loterías, rifas, sorteos, apuestas, juegos permitidos con máquinas de sistemas, programas automatizados o computarizados y concursos de toda clase autorizados legalmente, sea cual fuere la denominación que pretenda dársele a la enajenación, inclusive cooperación o donativos, realizados en territorio estatal.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
 No se encuentran comprendidos en este capítulo, los ingresos por enajenación de billetes y demás comprobantes que permitan participar en loterías, rifas, sorteos y concursos de toda clase, organizados por organismos públicos descentralizados de la Administración Pública Federal, cuyo objeto social sea la obtención de recursos para ser destinados a la asistencia pública; y
 
-Los ingresos percibidos por la obtención de premios en efectivo o en especie derivados de juegos con loterías, rifas, sorteos, apuestas, juegos permitidos con máquinas de sistemas, programas automatizados o computarizados y concursos de toda clase autorizados legalmente que se cobren en el Estado.
+II. Los ingresos percibidos por la obtención de premios en efectivo o en especie derivados de juegos con loterías, rifas, sorteos, apuestas, juegos permitidos con máquinas de sistemas, programas automatizados o computarizados y concursos de toda clase autorizados legalmente que se cobren en el Estado.
 
 DEL SUJETO
 
@@ -1284,11 +1284,11 @@ DEL SUJETO
 
 Son sujetos de este impuesto:
 
-Las personas físicas, morales o unidades económicas, cuando enajenen boletos, billetes y demás comprobantes que permitan participar en loterías, rifas, sorteos, apuestas, juegos permitidos con máquinas de sistemas, programas automatizados o computarizados y concursos de toda clase autorizados legalmente;
+I. Las personas físicas, morales o unidades económicas, cuando enajenen boletos, billetes y demás comprobantes que permitan participar en loterías, rifas, sorteos, apuestas, juegos permitidos con máquinas de sistemas, programas automatizados o computarizados y concursos de toda clase autorizados legalmente;
 
-Las personas físicas, morales o unidades económicas que reciban o registren apuestas dentro del Estado, independientemente de que el organizador del evento esté fuera del Estado y/o el desarrollo del evento sea fuera del mismo Estado;
+II. Las personas físicas, morales o unidades económicas que reciban o registren apuestas dentro del Estado, independientemente de que el organizador del evento esté fuera del Estado y/o el desarrollo del evento sea fuera del mismo Estado;
 
-Las personas físicas o morales, así como las unidades económicas que resulten beneficiadas con los premios de las loterías, rifas, sorteos, apuestas, juegos permitidos con máquinas de sistemas, programas automatizados o computarizados y concursos de toda clase autorizados legalmente.
+III. Las personas físicas o morales, así como las unidades económicas que resulten beneficiadas con los premios de las loterías, rifas, sorteos, apuestas, juegos permitidos con máquinas de sistemas, programas automatizados o computarizados y concursos de toda clase autorizados legalmente.
 
 No se considerará como premio el reintegro correspondiente al billete que permitió participar en loterías, rifas, sorteos, apuestas, juegos permitidos con máquinas de sistemas, programas automatizados o computarizados y concursos de toda clase autorizados legalmente.
 
@@ -1298,11 +1298,11 @@ DE LA BASE GRAVABLE
 
 La base de este impuesto será:
 
-El ingreso total obtenido por los sujetos de este impuesto, por la enajenación de boletos, billetes o cualquier comprobante que permita participar en loterías, rifas, sorteos, apuestas, juegos permitidos con máquinas de sistemas, programas automatizados o computarizados y concursos de toda clase autorizados legalmente.
+I. El ingreso total obtenido por los sujetos de este impuesto, por la enajenación de boletos, billetes o cualquier comprobante que permita participar en loterías, rifas, sorteos, apuestas, juegos permitidos con máquinas de sistemas, programas automatizados o computarizados y concursos de toda clase autorizados legalmente.
 
 En el caso de sorteos que se organicen y celebren fuera del territorio del Estado se considerará la cantidad de boletos, billetes o cualquier comprobante que permita participar en loterías, rifas, sorteos, apuestas, juegos permitidos con máquinas de sistemas, programas automatizados o computarizados y concursos de toda clase autorizados legalmente, efectivamente enajenados en el territorio del Estado; y
 
-El ingreso total del premio en efectivo o el valor del bien en que consista el premio que obtengan los sujetos derivado de loterías, rifas, sorteos, apuestas, juegos permitidos con máquinas de sistemas, programas automatizados o computarizados y concursos de toda clase autorizados legalmente, cobrados en el territorio del Estado, sin deducción alguna.
+II. El ingreso total del premio en efectivo o el valor del bien en que consista el premio que obtengan los sujetos derivado de loterías, rifas, sorteos, apuestas, juegos permitidos con máquinas de sistemas, programas automatizados o computarizados y concursos de toda clase autorizados legalmente, cobrados en el territorio del Estado, sin deducción alguna.
 
 Tratándose de premios en especie, la base del impuesto es el valor con el que se promocione cada uno de los premios; en su defecto, el valor de facturación y en ausencia de ambos, el valor de mercado vigente.
 
@@ -1312,9 +1312,9 @@ DE LA TASA
 
 Los contribuyentes del impuesto sobre loterías, rifas, sorteos, apuestas y juegos permitidos con máquinas de sistemas, programas automatizados o computarizados y concursos de toda clase autorizados legalmente pagarán conforme a la siguiente tasa:
 
-El 6% sobre los ingresos que se obtengan por la enajenación de boletos, billetes y demás comprobantes que permitan participar en loterías, rifas, sorteos, apuestas, juegos permitidos con máquinas de sistemas, programas automatizados o computarizados y concursos de toda clase autorizados legalmente.
+a) El 6% sobre los ingresos que se obtengan por la enajenación de boletos, billetes y demás comprobantes que permitan participar en loterías, rifas, sorteos, apuestas, juegos permitidos con máquinas de sistemas, programas automatizados o computarizados y concursos de toda clase autorizados legalmente.
 
-El 1.5% sobre el valor de los premios que obtengan los beneficiarios derivados de loterías, rifas, sorteos, apuestas, juegos permitidos con máquinas de sistemas, programas automatizados o computarizados y concursos de toda clase autorizados legalmente, sin deducción alguna.
+b) El 1.5% sobre el valor de los premios que obtengan los beneficiarios derivados de loterías, rifas, sorteos, apuestas, juegos permitidos con máquinas de sistemas, programas automatizados o computarizados y concursos de toda clase autorizados legalmente, sin deducción alguna.
 
 Quienes otorguen los premios a que se refiere este inciso, tendrán la obligación de efectuar la retención de este impuesto, así como de proporcionar, cuando así lo solicite el interesado, constancia de retención de dicho impuesto.
 
@@ -1324,11 +1324,11 @@ DEL PAGO
 
 El pago de este impuesto se realizará de la siguiente manera:
 
-Quienes enajenen boletos para participar en juegos con loterías, rifas, sorteos, apuestas, juegos permitidos con máquinas de sistemas, programas automatizados o computarizados y concursos de toda clase autorizados legalmente que se celebren dentro o fuera del Estado, pagarán el impuesto a través del formato que para estos efectos autorice la Secretaría y se presentará ante la oficina de recaudación de rentas del Estado correspondiente, mediante la presentación de declaraciones mensuales definitivas, dentro de los 17 días naturales del mes inmediato posterior a aquel que corresponda el pago;
+I. Quienes enajenen boletos para participar en juegos con loterías, rifas, sorteos, apuestas, juegos permitidos con máquinas de sistemas, programas automatizados o computarizados y concursos de toda clase autorizados legalmente que se celebren dentro o fuera del Estado, pagarán el impuesto a través del formato que para estos efectos autorice la Secretaría y se presentará ante la oficina de recaudación de rentas del Estado correspondiente, mediante la presentación de declaraciones mensuales definitivas, dentro de los 17 días naturales del mes inmediato posterior a aquel que corresponda el pago;
 
-Quienes otorguen premios como resultados de las loterías, rifas, sorteos, apuestas, juegos permitidos con máquinas de sistemas, programas automatizados o computarizados y concursos de toda clase autorizados legalmente que se celebren dentro o fuera del Estado, estarán obligados a retener el pago del impuesto y se enterará a través del formato que para esos efectos autorice la Secretaría ante la oficina correspondiente de recaudación de rentas del Estado, dentro de los 17 días del mes siguiente a la entrega del premio; y
+II. Quienes otorguen premios como resultados de las loterías, rifas, sorteos, apuestas, juegos permitidos con máquinas de sistemas, programas automatizados o computarizados y concursos de toda clase autorizados legalmente que se celebren dentro o fuera del Estado, estarán obligados a retener el pago del impuesto y se enterará a través del formato que para esos efectos autorice la Secretaría ante la oficina correspondiente de recaudación de rentas del Estado, dentro de los 17 días del mes siguiente a la entrega del premio; y
 
-Son solidarios responsables del pago de este impuesto, los organizadores del evento de cuyo resultado dependa el pago del premio aún y cuando su domicilio fiscal se encuentre fuera del territorio del Estado.
+III. Son solidarios responsables del pago de este impuesto, los organizadores del evento de cuyo resultado dependa el pago del premio aún y cuando su domicilio fiscal se encuentre fuera del territorio del Estado.
 
 DE LAS OBLIGACIONES
 
@@ -1336,21 +1336,21 @@ DE LAS OBLIGACIONES
 
 Los sujetos de este impuesto tendrán las siguientes obligaciones:
 
-Tratándose de personas que habitualmente organicen loterías, rifas, sorteos, apuestas, juegos permitidos con máquinas de sistemas, programas automatizados o computarizados y concursos de toda clase autorizados legalmente, deberán solicitar la inscripción en el registro de contribuyentes del Estado, utilizando para tales efectos las formas aprobadas por la Secretaría;
+I. Tratándose de personas que habitualmente organicen loterías, rifas, sorteos, apuestas, juegos permitidos con máquinas de sistemas, programas automatizados o computarizados y concursos de toda clase autorizados legalmente, deberán solicitar la inscripción en el registro de contribuyentes del Estado, utilizando para tales efectos las formas aprobadas por la Secretaría;
 
-Presentar, ante las autoridades fiscales, los avisos y declaraciones que correspondan, dentro de los plazos y en los lugares señalados por esta ley;
+II. Presentar, ante las autoridades fiscales, los avisos y declaraciones que correspondan, dentro de los plazos y en los lugares señalados por esta ley;
 
-Proporcionar, a las personas a quienes les efectúen pagos por los conceptos a que se refiere este Capítulo, comprobante fiscal en el que conste el monto de la operación, y el impuesto retenido que fue enterado;
+III. Proporcionar, a las personas a quienes les efectúen pagos por los conceptos a que se refiere este Capítulo, comprobante fiscal en el que conste el monto de la operación, y el impuesto retenido que fue enterado;
 
-Conservar, de conformidad con lo previsto en el Código, la documentación relacionada con las constancias, comprobantes fiscales y las retenciones de este impuesto;
+IV. Conservar, de conformidad con lo previsto en el Código, la documentación relacionada con las constancias, comprobantes fiscales y las retenciones de este impuesto;
 
-Retener y enterar, en su caso, el impuesto que se cause conforme a estas disposiciones;
+V. Retener y enterar, en su caso, el impuesto que se cause conforme a estas disposiciones;
 
-Conservar a disposición de las autoridades fiscales y exhibir, cuando se les solicite, la documentación comprobatoria de los eventos realizados y del pago del impuesto que corresponda;
+VI. Conservar a disposición de las autoridades fiscales y exhibir, cuando se les solicite, la documentación comprobatoria de los eventos realizados y del pago del impuesto que corresponda;
 
-Cuando los sujetos realicen eventos en varios establecimientos, acumularán la información de todos ellos en la declaración que corresponda a su domicilio fiscal en el Estado; y
+VII. Cuando los sujetos realicen eventos en varios establecimientos, acumularán la información de todos ellos en la declaración que corresponda a su domicilio fiscal en el Estado; y
 
-Tratándose de aquellos contribuyentes obligados a este impuesto, en el que su domicilio fiscal se ubique fuera de la Entidad, se considerará como domicilio de los sujetos afectos a este tributo el del lugar en que se hubiere realizado el hecho generador de la obligación fiscal.
+VIII. Tratándose de aquellos contribuyentes obligados a este impuesto, en el que su domicilio fiscal se ubique fuera de la Entidad, se considerará como domicilio de los sujetos afectos a este tributo el del lugar en que se hubiere realizado el hecho generador de la obligación fiscal.
 
 #### Capítulo SÉPTIMO · Otros Impuestos
 
@@ -1474,7 +1474,7 @@ Los servicios que presten la Secretaría General de Gobierno por concepto de:
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2018*
 
-Por la Coordinación Estatal de Protección Civil por concepto de:
+I. Por la Coordinación Estatal de Protección Civil por concepto de:
 
 *[N. DE E. VÉASE TABLA EN EL SUPLEMENTO DEL P.O. DE 31 DE DICIEMBRE DE 2016, PÁGINAS DE LA 98 A LA 100.]*
 
@@ -1482,63 +1482,63 @@ Por la Coordinación Estatal de Protección Civil por concepto de:
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 31 DE DICIEMBRE DE 2018*
 
-Por el Instituto de Formación Profesional:
+II. Por el Instituto de Formación Profesional:
 
 Seguridad Privada Importe
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
-Evaluaciones CONCIPER. \$1,540.00
+a) Evaluaciones CONCIPER. \$1,540.00
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
-Conducción de presuntos responsables y radiocomunicación. \$3,300.00
+b) Conducción de presuntos responsables y radiocomunicación. \$3,300.00
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
-Si tiene portación de arma: armamento y práctica de tiro, vigilancia y patrullaje, manejo de emociones, preservación del lugar de los hechos. \$5,500.00
+c) Si tiene portación de arma: armamento y práctica de tiro, vigilancia y patrullaje, manejo de emociones, preservación del lugar de los hechos. \$5,500.00
 
 *ADICIONADA [N. DE E. CON SUS IMPORTES], P.O. 31 DE DICIEMBRE DE 2018*
 
-Capacitación de Personal de Seguridad Pública Municipal:
+III. Capacitación de Personal de Seguridad Pública Municipal:
 
 Curso de Capacitación Importe
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2019*
 
-Curso 40 horas \$ 3,500.00
+a) Curso 40 horas \$ 3,500.00
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2019*
 
-Curso 80 horas \$ 6,000.00
+b) Curso 80 horas \$ 6,000.00
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2019*
 
-Evaluación de habilidades y destrezas por elementos \$ 1,500.00
+c) Evaluación de habilidades y destrezas por elementos \$ 1,500.00
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2019*
 
-Cursos de Formación Inicial Equivalente, 972 horas \$ 40,000.00
+d) Cursos de Formación Inicial Equivalente, 972 horas \$ 40,000.00
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2019*
 
-Cursos de Formación Inicial Equivalente, 486 horas \$ 20,000.00
+e) Cursos de Formación Inicial Equivalente, 486 horas \$ 20,000.00
 
 ###### Artículo 96.
 
 Los servicios que preste la Coordinación General Jurídica a través de:
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
+I. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
 
-La Dirección del Registro Civil:
-
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2024*
-
-Expedición y entrega de acta impresa en papel seguridad. \$130.00
+II. La Dirección del Registro Civil:
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2024*
 
-Expedición y entrega de constancia de inexistencia de:
+a) Expedición y entrega de acta impresa en papel seguridad. \$130.00
+
+*REFORMADO, P.O. 28 DE DICIEMBRE DE 2024*
+
+b) Expedición y entrega de constancia de inexistencia de:
 
 *ADICIONADO, P.O. 28 DE DICIEMBRE DE 2024*
 
@@ -1562,7 +1562,7 @@ Expedición y entrega de constancia de inexistencia de:
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2024*
 
-Aclaración de acta de registro civil:
+c) Aclaración de acta de registro civil:
 
 *ADICIONADO, P.O. 28 DE DICIEMBRE DE 2024*
 
@@ -1574,17 +1574,17 @@ Aclaración de acta de registro civil:
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2024*
 
-Substanciación de trámite administrativo de aclaración de acta de registro civil (cotejo, solicitud de aclaración de acta y anotación marginal en la Dirección del Registro Civil), solicitada desde el Extranjero o de otra Entidad Federativa.
+d) Substanciación de trámite administrativo de aclaración de acta de registro civil (cotejo, solicitud de aclaración de acta y anotación marginal en la Dirección del Registro Civil), solicitada desde el Extranjero o de otra Entidad Federativa.
 
 \$500.00
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2024*
 
-Autorización de inscripción de acta extranjera. \$520.00
+e) Autorización de inscripción de acta extranjera. \$520.00
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2024*
 
-Servicio de Expedición de Actas Interestatales:
+f) Servicio de Expedición de Actas Interestatales:
 
 *ADICIONADO, P.O. 28 DE DICIEMBRE DE 2024*
 
@@ -1596,7 +1596,7 @@ Servicio de Expedición de Actas Interestatales:
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2024*
 
-Expedición y entrega de acta en línea impresa en papel bond:
+g) Expedición y entrega de acta en línea impresa en papel bond:
 
 *ADICIONADO, P.O. 28 DE DICIEMBRE DE 2024*
 
@@ -1608,7 +1608,7 @@ Expedición y entrega de acta en línea impresa en papel bond:
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2024*
 
-Certificación de copia fiel del libro de acta registral:
+h) Certificación de copia fiel del libro de acta registral:
 
 *ADICIONADO, P.O. 28 DE DICIEMBRE DE 2024*
 
@@ -1620,99 +1620,99 @@ Certificación de copia fiel del libro de acta registral:
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2024*
 
-Anotación marginal en los libros de actos registrales: \$130.00
+i) Anotación marginal en los libros de actos registrales: \$130.00
 
 *ADICIONADO, P.O. 28 DE DICIEMBRE DE 2024*
 
-Trámite y envío por paquetería de actas del registro civil o constancias a otras Entidades de la República Mexicana. \$750.00
+j) Trámite y envío por paquetería de actas del registro civil o constancias a otras Entidades de la República Mexicana. \$750.00
 
 *ADICIONADO, P.O. 28 DE DICIEMBRE DE 2024*
 
-Trámite y envío por paquetería de constancia \$2,000.00 de identidad al Extranjero.
+k) Trámite y envío por paquetería de constancia \$2,000.00 de identidad al Extranjero.
 
 *ADICIONADO, P.O. 28 DE DICIEMBRE DE 2024*
 
-Anotación marginal de reserva de acta de registro civil. \$130.00
+l) Anotación marginal de reserva de acta de registro civil. \$130.00
 
-La Dirección de Notarías:
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
-Expedición de segundo testimonio por hoja. \$123.00
+III. La Dirección de Notarías:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Autorización de protocolo notarial ordinario o abierto. \$452.00
+a) Expedición de segundo testimonio por hoja. \$123.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Expedición de copia certificada por hoja. \$83.00
+b) Autorización de protocolo notarial ordinario o abierto. \$452.00
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2022)
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2022)
+c) Expedición de copia certificada por hoja. \$83.00
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2022)
+d) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2022)
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2022)
+e) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2022)
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2022)
+f) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2022)
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2022)
+g) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2022)
 
-La unidad de legalización de firmas adscritas a la Coordinación General Jurídica:
+h) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2022)
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
+i) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2022)
 
-Certificado de estudio. \$182.00
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
-
-Título profesional. \$182.00
+IV. La unidad de legalización de firmas adscritas a la Coordinación General Jurídica:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-De cualquier materia. \$182.00
+a) Certificado de estudio. \$182.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Notarios públicos. \$182.00
+b) Título profesional. \$182.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Apostilla de documentos. \$455.00
+c) De cualquier materia. \$182.00
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
+
+d) Notarios públicos. \$182.00
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
+
+e) Apostilla de documentos. \$455.00
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2018*
 
-La Dirección de Estudios Legislativos y Consultoría Legal:
+V. La Dirección de Estudios Legislativos y Consultoría Legal:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
 Por revisión de documentos que integran el expediente técnico para la elaboración de iniciativas con proyecto de Decreto que se presentarán a la Legislatura del Estado, para desincorporación o enajenación de bienes de patrimonio estatal, paraestatal, municipal y paramunicipal, así como toda documentación de cualquier ente público que remita para su debida revisión y emisión de un dictamen de valoración. \$1,650.00
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2022)
+VI. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2022)
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2022)
+VII. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2022)
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Por servicios de publicación, por palabra de Aviso judicial, administrativo, edicto, notificación y otros actos que se publiquen conforme a las disposiciones legales, causarán la siguiente cuota de inserción. \$2.20
+VIII. Por servicios de publicación, por palabra de Aviso judicial, administrativo, edicto, notificación y otros actos que se publiquen conforme a las disposiciones legales, causarán la siguiente cuota de inserción. \$2.20
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2020*
 
-Por certificación de copias de ejemplares:
+IX. Por certificación de copias de ejemplares:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
-Fecha menor a diez años. \$ 550.00
+a) Fecha menor a diez años. \$ 550.00
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
-Fecha mayor de diez años. \$660.00
+b) Fecha mayor de diez años. \$660.00
 
 *ADICIONADA, P.O. 28 DE DICIEMBRE DE 2019*
 
-Por servicio de fotocopia simple \$1.00.
+X. Por servicio de fotocopia simple \$1.00.
 
 ###### Artículo 96-BIS.
 
@@ -1720,25 +1720,25 @@ Por servicio de fotocopia simple \$1.00.
 
 Los servicios que preste la Subsecretaría de Transporte Público a través de:
 
-La Dirección de Análisis y Capacitación de Transporte:
+I. La Dirección de Análisis y Capacitación de Transporte:
 
-Curso para operadores del Servicio Público. \$ 200.00
+a) Curso para operadores del Servicio Público. \$ 200.00
 
-Gafete para operadores del Servicio Público. \$ 500.00
-
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2019*
-
-Reposición de Gafetes \$250.00;
+b) Gafete para operadores del Servicio Público. \$ 500.00
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2019*
 
-Certificación de documentos de una a cinco fojas. \$203.00, y por cada foja excedente \$4.00.
+c) Reposición de Gafetes \$250.00;
 
-La Dirección de Concesiones, Inspección y Vigilancia de Transporte:
+*REFORMADO, P.O. 28 DE DICIEMBRE DE 2019*
+
+d) Certificación de documentos de una a cinco fojas. \$203.00, y por cada foja excedente \$4.00.
+
+II. La Dirección de Concesiones, Inspección y Vigilancia de Transporte:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2020*
 
-Expedición de concesiones del Servicio Público de Transporte por unidad, en la modalidad de:
+a) Expedición de concesiones del Servicio Público de Transporte por unidad, en la modalidad de:
 
 1\. Colectivo urbano y suburbano. \$ 90,000.00
 
@@ -1776,7 +1776,7 @@ Por cada unidad excedente de las 10 primeras. \$ 5,000.00
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2020*
 
-Refrendo anual de concesión:
+b) Refrendo anual de concesión:
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 2020*
 
@@ -1786,15 +1786,15 @@ Refrendo anual de concesión:
 
 2\. Personas Morales. \$ 950.00
 
-Reposición de concesión. \$ 2,500.00
+c) Reposición de concesión. \$ 2,500.00
 
-Transferencia de derechos de concesión por:
+d) Transferencia de derechos de concesión por:
 
 *REFORMADO [N. DE E. CON SUS FRACCIONES], P.O. 28 DE DICIEMBRE DE 2019*
 
 1\. Cesión de derechos:
 
-En las modalidades de colectivo urbano y suburbano. \$20,000.00 ii. En las modalidades de arrendamiento hasta por 10 unidades, servicio de ambulancias, de personas con discapacidad, agencia funeraria, carga de materiales, y de carga liviana \$30,000.00 iii. En las modalidades de colectivo foráneo, taxi, turístico, escolar, de personal de empresas, y grúa \$75,000.00
+i. En las modalidades de colectivo urbano y suburbano. \$20,000.00 ii. En las modalidades de arrendamiento hasta por 10 unidades, servicio de ambulancias, de personas con discapacidad, agencia funeraria, carga de materiales, y de carga liviana \$30,000.00 iii. En las modalidades de colectivo foráneo, taxi, turístico, escolar, de personal de empresas, y grúa \$75,000.00
 
 2\. Incapacidad física o mental. \$ 5,000.00
 
@@ -1802,23 +1802,23 @@ En las modalidades de colectivo urbano y suburbano. \$20,000.00 ii. En las modal
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2019*
 
-Designación de beneficiario en la concesión \$1,000.00
+e) Designación de beneficiario en la concesión \$1,000.00
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2019*
 
-Substitución de beneficiario en la concesión \$1,500.00
+f) Substitución de beneficiario en la concesión \$1,500.00
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2019*
 
-Expedición de permiso experimental \$5,000.00
+g) Expedición de permiso experimental \$5,000.00
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2019*
 
-Renovación mensual de permisos experimentales \$1,500.00;
+h) Renovación mensual de permisos experimentales \$1,500.00;
 
 *REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 28 DE DICIEMBRE DE 2019*
 
-Revisión operativa de:
+i) Revisión operativa de:
 
 1\. Cambio provisional de vehículo \$100.00;
 
@@ -1830,13 +1830,13 @@ Revisión operativa de:
 
 5\. Anual \$300.00.
 
-Permisos temporales para portar publicidad en vehículos de transporte público de pasajeros o de carga por unidad, por un año. \$ 2, 500.00
+j) Permisos temporales para portar publicidad en vehículos de transporte público de pasajeros o de carga por unidad, por un año. \$ 2, 500.00
 
-Permisos temporales para portar publicidad en vehículos de transporte público de taxi por unidad, por un año. \$ 1, 000.00
+k) Permisos temporales para portar publicidad en vehículos de transporte público de taxi por unidad, por un año. \$ 1, 000.00
 
 *ADICIONADO [N. DE E. CON SUS NUMERALES], P.O. 28 DE DICIEMBRE DE 2019*
 
-Expedición de permiso para cambio provisional del vehículo:
+l) Expedición de permiso para cambio provisional del vehículo:
 
 1\. Por cinco días \$400.00;
 
@@ -1854,23 +1854,23 @@ Expedición de permiso para cambio provisional del vehículo:
 
 Para el pago de los derechos que se originen con la aplicación de la Ley sobre Bebidas Alcohólicas para el Estado, se estará a lo siguiente:
 
-(DEROGADA, P.O. 28 DE DICIEMBRE DE 2024)
+I. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2024)
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2024*
 
-Los propietarios de los establecimientos pagarán por la verificación del establecimiento \$6,000.00
+II. Los propietarios de los establecimientos pagarán por la verificación del establecimiento \$6,000.00
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2024*
 
-Los propietarios de los establecimientos pagarán por la anuencia que expide el Estado \$5,000.00
+III. Los propietarios de los establecimientos pagarán por la anuencia que expide el Estado \$5,000.00
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2022)
+IV. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2022)
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2022)
+V. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2022)
 
 *REFORMADA [N. DE E. CON SU TABLA], P.O. 31 DE DICIEMBRE DE 2022*
 
-De los permisos eventuales en el marco de la celebración de la Feria Nacional de Zacatecas, a que se refiere el artículo 30 de la Ley sobre Bebidas Alcohólicas para el Estado, tendrá el costo siguiente:
+VI. De los permisos eventuales en el marco de la celebración de la Feria Nacional de Zacatecas, a que se refiere el artículo 30 de la Ley sobre Bebidas Alcohólicas para el Estado, tendrá el costo siguiente:
 
 Cantina o bar \$ 16,411.00
 
@@ -1900,19 +1900,19 @@ Licorería \$ 16,411.00
 
 Los servicios que se presten por concepto de:
 
-Expedición de placas:
+I. Expedición de placas:
 
-En los casos de registro de vehículos nuevos, este deberá efectuarse a más tardar el mes siguiente de su adquisición.
+a) En los casos de registro de vehículos nuevos, este deberá efectuarse a más tardar el mes siguiente de su adquisición.
 
-Aquellos vehículos provenientes de otra entidad federativa que se den de alta por primera vez en la entidad, podrán registrarse en cualquier momento.
+b) Aquellos vehículos provenientes de otra entidad federativa que se den de alta por primera vez en la entidad, podrán registrarse en cualquier momento.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2024*
 
-Para los vehículos que se encuentren en el Registro Vehicular del Estado y cuando se lleve a cabo el canje de placas obligatorio, deberá efectuarse durante los primeros tres meses del año al que corresponda el pago.
+c) Para los vehículos que se encuentren en el Registro Vehicular del Estado y cuando se lleve a cabo el canje de placas obligatorio, deberá efectuarse durante los primeros tres meses del año al que corresponda el pago.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 28 DE DICIEMBRE DE 2024*
 
-Los vehículos eléctricos e híbridos registrados, recibirán una placa que los identifique como automóviles ecológicos.
+d) Los vehículos eléctricos e híbridos registrados, recibirán una placa que los identifique como automóviles ecológicos.
 
 *DEROGADO SEGUNDO PÁRRAFO, P.O. 28 DE DICIEMBRE DE 2024*
 
@@ -1920,39 +1920,39 @@ Para los efectos de esta fracción, se cubrirán los derechos siguientes
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2021*
 
-Vehículo de servicio público y particular \$1,250.00
+a) Vehículo de servicio público y particular \$1,250.00
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
+b) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
+c) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
+d) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
 
-Motocicletas y similares. \$550.00
+e) Motocicletas y similares. \$550.00
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2018) según se refiera:
+f) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2018) según se refiera:
 
 *ADICIONADO, P.O. 28 DE DICIEMBRE DE 2019*
 
-Remolque \$800.00
+g) Remolque \$800.00
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Vehículo de Demostración de Agencia Autorizada \$1,250.00
+h) Vehículo de Demostración de Agencia Autorizada \$1,250.00
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2024*
 
-Reposición de tarjeta de circulación: \$180.00
+II. Reposición de tarjeta de circulación: \$180.00
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2024*
 
-La verificación que se realice de documentación, respecto de vehículos que soliciten su alta en el Registro Vehicular del Estado y de los vehículos ya registrados en este que no hayan cubierto sus contribuciones vehiculares correspondientes a los últimos seis años, con una expedición de vigencia de cinco días hábiles.
+III. La verificación que se realice de documentación, respecto de vehículos que soliciten su alta en el Registro Vehicular del Estado y de los vehículos ya registrados en este que no hayan cubierto sus contribuciones vehiculares correspondientes a los últimos seis años, con una expedición de vigencia de cinco días hábiles.
 
 \$400.00
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 28 DE DICIEMBRE DE 2024*
 
-Baja de Placa: \$180.00
+IV. Baja de Placa: \$180.00
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2023*
 
@@ -1970,7 +1970,7 @@ Para aquellas unidades que no se encuentren al corriente en el pago de control v
 
 Para ambos casos se deben de entregar las placas vehiculares correspondientes.
 
-(DEROGADA, P.O. 28 DE DICIEMBRE DE 2024)
+V. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2024)
 
 Cuando no se cubra la contribución dentro del plazo señalado, deberán pagarse actualización y recargos por concepto de indemnización a la Hacienda Pública Estatal por falta de pago oportuno, de conformidad con la Ley de Ingresos del Estado.
 
@@ -1986,39 +1986,39 @@ CONCEPTO IMPORTE
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE DEROGA ESTE INCISO, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-(DEROGADO, P.O. 20 DE DICIEMBRE DE 2017)
+a) (DEROGADO, P.O. 20 DE DICIEMBRE DE 2017)
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE DEROGA ESTE INCISO, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-(DEROGADO, P.O. 20 DE DICIEMBRE DE 2017)
+b) (DEROGADO, P.O. 20 DE DICIEMBRE DE 2017)
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE DEROGA ESTE INCISO, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-(DEROGADO, P.O. 20 DE DICIEMBRE DE 2017)
+c) (DEROGADO, P.O. 20 DE DICIEMBRE DE 2017)
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE DEROGA ESTE INCISO, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-(DEROGADO, P.O. 20 DE DICIEMBRE DE 2017)
+d) (DEROGADO, P.O. 20 DE DICIEMBRE DE 2017)
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE DEROGA ESTE INCISO, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-(DEROGADO, P.O. 20 DE DICIEMBRE DE 2017)
+e) (DEROGADO, P.O. 20 DE DICIEMBRE DE 2017)
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE DEROGA ESTE INCISO, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-(DEROGADO, P.O. 20 DE DICIEMBRE DE 2017)
+f) (DEROGADO, P.O. 20 DE DICIEMBRE DE 2017)
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE DEROGA ESTA FRACCIÓN, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-(DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
+I. (DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE DEROGA ESTA FRACCIÓN, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-(DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
+II. (DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE DEROGA ESTA FRACCIÓN, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-(DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
+III. (DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
 
 Cuando no se cubra la contribución dentro del plazo señalado, deberán pagarse recargos y actualización por concepto de indemnización a la Hacienda Pública Estatal por falta de pago oportuno, de conformidad con la Ley de Ingresos del Estado.
 
@@ -2038,27 +2038,27 @@ Los servicios que presten por concepto de:
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2021*
 
-Para avalúos se aplicará la tarifa de 0.006 sobre el valor catastral del predio, el cual deberá ser equiparado al valor de mercado, y éste tendrá una vigencia de 6 meses a partir de la fecha de elaboración:
+I. Para avalúos se aplicará la tarifa de 0.006 sobre el valor catastral del predio, el cual deberá ser equiparado al valor de mercado, y éste tendrá una vigencia de 6 meses a partir de la fecha de elaboración:
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
+a) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
+b) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
+c) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
+d) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
+e) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
+f) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
+g) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
 
 *DEROGADO SEGUNDO PÁRRAFO [N. DE E. REPUBLICADA SU DEROGACIÓN], P.O. 31 DE DICIEMBRE DE 2025*
 
 *REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 31 DE DICIEMBRE DE 2018*
 
-Prórroga o extensión de vigencia:
+h) Prórroga o extensión de vigencia:
 
 Para el caso de expedición de avalúos cuya vigencia haya caducado, podrá ser extendida, atendiendo a lo siguiente:
 
@@ -2072,15 +2072,15 @@ A partir del inicio del quinto mes posterior a la caducidad se considerará como
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2023*
 
-Para deslinde o levantamiento topográfico de predios urbanos por cada metro cuadrado(m2) se aplicará la cuota de: \$6.00
+II. Para deslinde o levantamiento topográfico de predios urbanos por cada metro cuadrado(m2) se aplicará la cuota de: \$6.00
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
+a) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
+b) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
+c) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
+d) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
 
 *DEROGADO, P.O. 31 DE DICIEMBRE DE 2018*
 
@@ -2090,11 +2090,11 @@ Para efectos de esta fracción, cuando el levantamiento topográfico que se soli
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Elaboración del plano que tenga por objeto el servicio a que se refiere la fracción anterior: \$574.00
+III. Elaboración del plano que tenga por objeto el servicio a que se refiere la fracción anterior: \$574.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2018*
 
-Para deslinde o levantamiento topográfico de predios rústicos por cada hectárea se aplicará la cuota siguiente:
+IV. Para deslinde o levantamiento topográfico de predios rústicos por cada hectárea se aplicará la cuota siguiente:
 
 *[N. DE E. VÉASE TABLA EN EL SUPLEMENTO DEL P.O. DE 31 DE DICIEMBRE DE 2016, PÁGINAS DE LA 107 A LA 108.]*
 
@@ -2104,127 +2104,127 @@ Para deslinde o levantamiento topográfico de predios rústicos por cada hectár
 
 Cuando el levantamiento topográfico que se solicite deba realizarse a una distancia mayor a un radio de 30 kilómetros de la ciudad de Zacatecas, se cobrará por cada kilómetro adicional. \$6.00
 
-Elaboración del plano que tenga por objeto el servicio a que se refiere la fracción anterior:
+V. Elaboración del plano que tenga por objeto el servicio a que se refiere la fracción anterior:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-1:100 a 1:5,000. \$2.379.00
+a) 1:100 a 1:5,000. \$2.379.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-1:5,001 a 1:10,000. \$1,396.00
+b) 1:5,001 a 1:10,000. \$1,396.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-1:10,001 en adelante. \$574.00
+c) 1:10,001 en adelante. \$574.00
 
-Certificación de acta de:
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
-Deslinde de predios. \$329.00
+VI. Certificación de acta de:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Ficha catastral. \$329.00
-
-Certificación de plano en:
+a) Deslinde de predios. \$329.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Urbano. \$329.00
+b) Ficha catastral. \$329.00
+
+VII. Certificación de plano en:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Rústico. \$329.00
-
-Copia de plano:
+a) Urbano. \$329.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Plano impreso de la zona conurbada Zacatecas-Guadalupe, edición 1995. \$410.00
+b) Rústico. \$329.00
+
+VIII. Copia de plano:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Plano manzanero de zonas urbanas de las cabeceras municipales de: Zacatecas, Guadalupe, Fresnillo, Jerez, Río Grande, Sombrerete, Ojocaliente, Calera, Jalpa, Loreto, Tlaltenango, Valparaíso y Villanueva. \$2,379.00
+a) Plano impreso de la zona conurbada Zacatecas-Guadalupe, edición 1995. \$410.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Plano manzanero de zonas urbanas de las cabeceras municipales de: Morelos, Villa de Cos, Pinos, Juchipila, Juan Aldama, Luis Moya, Miguel Auza, Monte Escobedo, Nochistlán de Mejía, Saín Alto, Tabasco, Tepetongo, Villa García, Cañitas de Felipe Pescador, Téul de González Ortega, Chalchihuites, Fco. R. Murguía, Concepción del Oro, Cuauhtémoc, Tepechitlán, Trancoso y Santa María de la Paz. \$1,970.00
+b) Plano manzanero de zonas urbanas de las cabeceras municipales de: Zacatecas, Guadalupe, Fresnillo, Jerez, Río Grande, Sombrerete, Ojocaliente, Calera, Jalpa, Loreto, Tlaltenango, Valparaíso y Villanueva. \$2,379.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Plano manzanero de zonas urbanas de las cabeceras municipales de: Apozol, Apulco, Atolinga, Benito Juárez, Jiménez del Téul, García de la Cadena, Genaro Codina, Gral. Enrique Estrada, Gral. Joaquín Amaro, Gral. Pánfilo Natera, Huanusco, Momax, Moyahua de Estrada, Mazapil, Melchor Ocampo, Mezquital del Oro, Noria de Angeles, Pánuco, El Salvador, Susticacán, Vetagrande, Villa Hidalgo y Villa González Ortega. \$1,150.00
+c) Plano manzanero de zonas urbanas de las cabeceras municipales de: Morelos, Villa de Cos, Pinos, Juchipila, Juan Aldama, Luis Moya, Miguel Auza, Monte Escobedo, Nochistlán de Mejía, Saín Alto, Tabasco, Tepetongo, Villa García, Cañitas de Felipe Pescador, Téul de González Ortega, Chalchihuites, Fco. R. Murguía, Concepción del Oro, Cuauhtémoc, Tepechitlán, Trancoso y Santa María de la Paz. \$1,970.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Plano del Estado de Zacatecas con la división política de los Municipios, vías de comunicación y localización de poblaciones. \$2,544.00
-
-Expedición de planos manzaneros con impresión digital, con predios, manzanero, curvas a nivel, cuotas de crucero y nombres de calles con alcance de 1 km2:
+d) Plano manzanero de zonas urbanas de las cabeceras municipales de: Apozol, Apulco, Atolinga, Benito Juárez, Jiménez del Téul, García de la Cadena, Genaro Codina, Gral. Enrique Estrada, Gral. Joaquín Amaro, Gral. Pánfilo Natera, Huanusco, Momax, Moyahua de Estrada, Mazapil, Melchor Ocampo, Mezquital del Oro, Noria de Angeles, Pánuco, El Salvador, Susticacán, Vetagrande, Villa Hidalgo y Villa González Ortega. \$1,150.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Escala 1:1000. \$2,544.00
+e) Plano del Estado de Zacatecas con la división política de los Municipios, vías de comunicación y localización de poblaciones. \$2,544.00
+
+IX. Expedición de planos manzaneros con impresión digital, con predios, manzanero, curvas a nivel, cuotas de crucero y nombres de calles con alcance de 1 km2:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Escala 1:2000. \$1,313.00
+a) Escala 1:1000. \$2,544.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Escala 1:5000. \$739.00
-
-Expedición de planos manzaneros con impresión digital, con predios y nombres de calles de alcance de 1 km2:
+b) Escala 1:2000. \$1,313.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Escala 1:1000. \$1,232.00
+c) Escala 1:5000. \$739.00
+
+X. Expedición de planos manzaneros con impresión digital, con predios y nombres de calles de alcance de 1 km2:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Escala 1:2000. \$903.00
+a) Escala 1:1000. \$1,232.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Escala 1:5000. \$739.00
-
-Expedición de copia de título de propiedad o de otro existente en los archivos de catastro:
+b) Escala 1:2000. \$903.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Certificadas hasta cinco fojas: \$329.00
+c) Escala 1:5000. \$739.00
+
+XI. Expedición de copia de título de propiedad o de otro existente en los archivos de catastro:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Por cada foja excedente. \$19.00
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
-Simples, hasta 5 fojas: \$83.00
+a) Certificadas hasta cinco fojas: \$329.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
 Por cada foja excedente. \$19.00
 
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Verificación física de inmueble. \$739.00
+b) Simples, hasta 5 fojas: \$83.00
 
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Expedición de constancias de propiedad o no propiedad. \$329.00
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
-
-Por los servicios que se soliciten cuando los antecedentes a que se refiera se encuentren fuera del distrito judicial al que se dirija la petición, se cobrará una tarifa adicional por documento equivalente a: \$410.00
+Por cada foja excedente. \$19.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Solicitud de particulares de elaboración de planos. \$400.00
+XII. Verificación física de inmueble. \$739.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-El concepto de solicitud de búsqueda de documentos. \$164.00
+XIII. Expedición de constancias de propiedad o no propiedad. \$329.00
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
+
+XIV. Por los servicios que se soliciten cuando los antecedentes a que se refiera se encuentren fuera del distrito judicial al que se dirija la petición, se cobrará una tarifa adicional por documento equivalente a: \$410.00
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
+
+XV. Solicitud de particulares de elaboración de planos. \$400.00
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
+
+XVI. El concepto de solicitud de búsqueda de documentos. \$164.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
@@ -2238,13 +2238,13 @@ Los servicios que presten por concepto de:
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Calificación Registral, por testimonio o documento. \$74.00
+I. Calificación Registral, por testimonio o documento. \$74.00
 
-Inscripción de documentos relativos a bienes inmuebles:
+II. Inscripción de documentos relativos a bienes inmuebles:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 31 DE DICIEMBRE DE 2022*
 
-Tratándose de inmuebles con valor de:
+a) Tratándose de inmuebles con valor de:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
@@ -2258,7 +2258,7 @@ Tratándose de inmuebles con valor de:
 
 Cuando el valor del inmueble sea superior al valor de referencia establecido en el numeral anterior, se cubrirá la cantidad de \$4,200.00 por inmueble. Para efectos del valor establecido en el párrafo anterior, éste será el mayor entre el avalúo practicado por la Dirección de Catastro y Registro Público y el documento sujeto de inscripción.
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
+b) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
 
 *DEROGADO SEGUNDO PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2018*
 
@@ -2270,7 +2270,7 @@ Cuando el valor del inmueble sea superior al valor de referencia establecido en 
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
-Para los efectos de este capítulo se equiparan a la compraventa los siguientes actos o contratos:
+c) Para los efectos de este capítulo se equiparan a la compraventa los siguientes actos o contratos:
 
 1\. Inscripción de diligencias para acreditar construcción, o manifestación de obra nueva;
 
@@ -2312,91 +2312,91 @@ Para los efectos de este capítulo se equiparan a la compraventa los siguientes 
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Diligencias de apeo y deslinde: \$444.00
+III. Diligencias de apeo y deslinde: \$444.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Capitulaciones matrimoniales: \$444.00
+IV. Capitulaciones matrimoniales: \$444.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-En la inscripción del régimen de propiedad en condominio, por cada departamento, despacho, vivienda, local, cajón de estacionamiento o cualquier otro tipo de unidades privativas: \$444.00
+V. En la inscripción del régimen de propiedad en condominio, por cada departamento, despacho, vivienda, local, cajón de estacionamiento o cualquier otro tipo de unidades privativas: \$444.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Fusión de predios, por cada uno de los predios fusionados: \$148.00
+VI. Fusión de predios, por cada uno de los predios fusionados: \$148.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Actos, contratos, convenios o autorizaciones por los que se fraccione, lotifique o subdivida un predio, por cada lote o fracción: \$148.00
+VII. Actos, contratos, convenios o autorizaciones por los que se fraccione, lotifique o subdivida un predio, por cada lote o fracción: \$148.00
 
-Por la inscripción y anotación relativa a la limitación o gravamen de la propiedad y posesión de inmuebles, se tasará al 0.35% sobre el valor de limitación o gravamen, cuando no se determine o no se inserte éste, se tasarán, tratándose de actos o contratos de la forma siguiente:
+VIII. Por la inscripción y anotación relativa a la limitación o gravamen de la propiedad y posesión de inmuebles, se tasará al 0.35% sobre el valor de limitación o gravamen, cuando no se determine o no se inserte éste, se tasarán, tratándose de actos o contratos de la forma siguiente:
 
-(DEROGADO, P.O. 28 DE DICIEMBRE DE 2019)
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
-
-Constitución o sustitución de garantías reales, cesión de garantías u obligaciones reales. \$1,367.00
+a) (DEROGADO, P.O. 28 DE DICIEMBRE DE 2019)
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Subrogación de garantía, cesión de garantías u obligaciones reales. \$1,367.00
+b) Constitución o sustitución de garantías reales, cesión de garantías u obligaciones reales. \$1,367.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Comodato o convenios judiciales \$1,367.00
+c) Subrogación de garantía, cesión de garantías u obligaciones reales. \$1,367.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Demandas o resoluciones que limiten el derecho de propiedad o posesión. \$1,367.00
+d) Comodato o convenios judiciales \$1,367.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Fideicomiso de afectación o administración en garantía y en el que el o los fideicomitentes, se reserven expresamente la propiedad. \$1,367.00
+e) Demandas o resoluciones que limiten el derecho de propiedad o posesión. \$1,367.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-El cumplimiento de condiciones suspensivas a que se haya sujetado la transmisión de la propiedad. \$1,367.00
+f) Fideicomiso de afectación o administración en garantía y en el que el o los fideicomitentes, se reserven expresamente la propiedad. \$1,367.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Fianzas. \$1,367.00
+g) El cumplimiento de condiciones suspensivas a que se haya sujetado la transmisión de la propiedad. \$1,367.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Prenda sobre crédito inscrito. \$1,367.00
+h) Fianzas. \$1,367.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Prenda de frutos pendientes. \$1,367.00
+i) Prenda sobre crédito inscrito. \$1,367.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Uso, usufructo, servidumbre y contratos de crédito refaccionario, de habilitación y avío celebrado entre particulares. \$1,367.00
+j) Prenda de frutos pendientes. \$1,367.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-División de copropiedad por cada uno de los predios resultantes. \$1,367.00
+k) Uso, usufructo, servidumbre y contratos de crédito refaccionario, de habilitación y avío celebrado entre particulares. \$1,367.00
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
+
+l) División de copropiedad por cada uno de los predios resultantes. \$1,367.00
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 2023*
 
-Constitución de Créditos Agrícolas se tasará al 0.10% sobre el valor del crédito.
+m) Constitución de Créditos Agrícolas se tasará al 0.10% sobre el valor del crédito.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Por el registro de cédula hipotecaria, embargo judicial o administrativo, cuando el monto total de lo reclamado sea hasta por la cantidad de \$250,000.00, se cubrirá la cantidad de: \$1,575.00
+IX. Por el registro de cédula hipotecaria, embargo judicial o administrativo, cuando el monto total de lo reclamado sea hasta por la cantidad de \$250,000.00, se cubrirá la cantidad de: \$1,575.00
 
 Para inscripciones cuyo monto rebase el rango de valor establecido en el párrafo anterior, se aplicará la tarifa adicional del 1.0% al monto excedente.
 
-Contrato de promesa de venta, se tasará al 0.4 % sobre el valor que se manifieste en el documento.
+X. Contrato de promesa de venta, se tasará al 0.4 % sobre el valor que se manifieste en el documento.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Contrato de apertura de crédito: \$1,050.00
+XI. Contrato de apertura de crédito: \$1,050.00
 
 *REFORMADA [N. DE E. ESTE PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2020*
 
-Créditos hipotecarios, refaccionarios, de habilitación y avío otorgados por las instituciones de crédito, 0.20 % sobre el importe de la operación que se consigne en el documento.
+XII. Créditos hipotecarios, refaccionarios, de habilitación y avío otorgados por las instituciones de crédito, 0.20 % sobre el importe de la operación que se consigne en el documento.
 
 *DEROGADO, P.O. 31 DE DICIEMBRE DE 2018*
 
@@ -2420,49 +2420,49 @@ En materia de crédito para adquisición de vivienda, por el registro del contra
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Inscripción de documentos que contengan los siguientes actos: \$1,119.00
+XIII. Inscripción de documentos que contengan los siguientes actos: \$1,119.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
-Testamento.
+a) Testamento.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
-Auto de designación, aceptación, discernimiento o sustitución del cargo de albacea; declaración y reconocimiento de herederos, si consta en el mismo documento; y repudio de la herencia;
+b) Auto de designación, aceptación, discernimiento o sustitución del cargo de albacea; declaración y reconocimiento de herederos, si consta en el mismo documento; y repudio de la herencia;
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
-Autorización para vender o gravar bienes de menores;
+c) Autorización para vender o gravar bienes de menores;
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
-Poder, su modificación o revocación;
+d) Poder, su modificación o revocación;
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
-Actuaciones judiciales;
+e) Actuaciones judiciales;
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
-Depósito de testamento ológrafo;
+f) Depósito de testamento ológrafo;
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
-Modificación al contrato inicial por error material.
+g) Modificación al contrato inicial por error material.
 
-Inscripción de actos relativos a bienes muebles, 0.35% por los conceptos siguientes:
+XIV. Inscripción de actos relativos a bienes muebles, 0.35% por los conceptos siguientes:
 
-Operaciones traslativas de dominio sujetas a condición resolutoria;
+a) Operaciones traslativas de dominio sujetas a condición resolutoria;
 
-Adjudicaciones de cualquier clase;
+b) Adjudicaciones de cualquier clase;
 
-Compraventa;
+c) Compraventa;
 
-Compraventa con reserva de dominio se tasará sobre el valor o en el documento; a falta de éste sobre el avalúo que practique la Secretaria de Finanzas.
+d) Compraventa con reserva de dominio se tasará sobre el valor o en el documento; a falta de éste sobre el avalúo que practique la Secretaria de Finanzas.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Registro de personas morales o aumento de su capital social, siempre y cuando el capital no exceda de \$392,800.00 se pagará la cantidad de: \$1,581.00
+XV. Registro de personas morales o aumento de su capital social, siempre y cuando el capital no exceda de \$392,800.00 se pagará la cantidad de: \$1,581.00
 
 (REFORMAD0, P.O. 29 DE DICIEMBRE DE 2021)
 
@@ -2470,43 +2470,43 @@ Para Inscripciones cuyo monto rebase el rango del valor establecido en esta frac
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Registro de documentos que contengan los siguientes actos: \$1,111.00
+XVI. Registro de documentos que contengan los siguientes actos: \$1,111.00
 
-Disolución de personas morales;
+a) Disolución de personas morales;
 
-Nombramiento de liquidadores o liquidación de personas morales;
+b) Nombramiento de liquidadores o liquidación de personas morales;
 
-Acta de asamblea de socios o junta de administradores;
+c) Acta de asamblea de socios o junta de administradores;
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
-Modificación al pacto social constitutivo;
+d) Modificación al pacto social constitutivo;
 
-Registro de emisiones de acciones, cédulas, obligaciones o certificados de participación, depósito o de copias autorizadas por balance, transformación de sociedades y en general otros actos inscribibles;
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
-
-Cancelación de inscripción o anotación: \$315.00
+e) Registro de emisiones de acciones, cédulas, obligaciones o certificados de participación, depósito o de copias autorizadas por balance, transformación de sociedades y en general otros actos inscribibles;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Registro de instrumentos notariales celebrados ante fedatarios públicos de otras Entidades Federativas, con consecuencias jurídicas en el Estado, adicionalmente al monto de derechos que cause el acto: \$4,200.00
+XVII. Cancelación de inscripción o anotación: \$315.00
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
+
+XVIII. Registro de instrumentos notariales celebrados ante fedatarios públicos de otras Entidades Federativas, con consecuencias jurídicas en el Estado, adicionalmente al monto de derechos que cause el acto: \$4,200.00
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 31 DE DICIEMBRE DE 2022*
 
-Por la inscripción de documentos, expedición de certificados o de copias certificadas, solicitadas para entrega urgente, y que se expedirán en dos días hábiles; adicionalmente al pago de los derechos que corresponden, se cobrará:
+XIX. Por la inscripción de documentos, expedición de certificados o de copias certificadas, solicitadas para entrega urgente, y que se expedirán en dos días hábiles; adicionalmente al pago de los derechos que corresponden, se cobrará:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Inscripción de documentos a excepción de fraccionamientos urbanos. \$1,906.00
+a) Inscripción de documentos a excepción de fraccionamientos urbanos. \$1,906.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Expedición de copias y certificados. \$553.00
+b) Expedición de copias y certificados. \$553.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Por el registro del contrato de arrendamiento, subarrendamiento o cesión de arrendamiento, se tasará al 0.35% la cantidad que dé como resultado el multiplicar la renta mensual por los años de duración de dicho contrato, en caso de que no se determine el monto del contrato, se cubrirá la cuota de: \$1,433.00
+XX. Por el registro del contrato de arrendamiento, subarrendamiento o cesión de arrendamiento, se tasará al 0.35% la cantidad que dé como resultado el multiplicar la renta mensual por los años de duración de dicho contrato, en caso de que no se determine el monto del contrato, se cubrirá la cuota de: \$1,433.00
 
 ###### Artículo 103.
 
@@ -2520,45 +2520,45 @@ Expedición de certificado de:
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-No propiedad: \$385.00
+I. No propiedad: \$385.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Inscripción o no inscripción: \$385.00
+II. Inscripción o no inscripción: \$385.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Libertad de gravamen: \$273.00
+III. Libertad de gravamen: \$273.00
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Existencia de un gravamen: \$273.00
+IV. Existencia de un gravamen: \$273.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Por cada gravamen excedente: \$68.00
+a) Por cada gravamen excedente: \$68.00
 
-Certificado de Historial registral:
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
-
-Hasta 5 fojas. \$374.00
+V. Certificado de Historial registral:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Por cada foja excedente. \$23.00
+a) Hasta 5 fojas. \$374.00
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
+
+b) Por cada foja excedente. \$23.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Certificado de Limitación o de Anotación. \$374.00
+VI. Certificado de Limitación o de Anotación. \$374.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Expedición de Certificado con Aviso Pre-preventivo y/o Preventivo. \$588.00
+VII. Expedición de Certificado con Aviso Pre-preventivo y/o Preventivo. \$588.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Expedición de Certificado de única propiedad. \$385.00
+VIII. Expedición de Certificado de única propiedad. \$385.00
 
 ###### Artículo 105.
 
@@ -2568,9 +2568,9 @@ Expedición de copia de título de propiedad o de cualquier otro documento
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2018*
 
-Existente en libros:
+I. Existente en libros:
 
-Certificadas
+a) Certificadas
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
@@ -2580,7 +2580,7 @@ Certificadas
 
 2\. Por cada foja excedente: \$23.00
 
-Simples
+b) Simples
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
@@ -2592,9 +2592,9 @@ Simples
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2018*
 
-En el archivo del apéndice:
+II. En el archivo del apéndice:
 
-Certificadas
+a) Certificadas
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
@@ -2604,7 +2604,7 @@ Certificadas
 
 2\. Por cada foja excedente: \$22.00
 
-Simples
+b) Simples
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
@@ -2616,9 +2616,9 @@ Simples
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2018*
 
-Expedidas del sistema electrónico:
+III. Expedidas del sistema electrónico:
 
-Certificadas
+a) Certificadas
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
@@ -2628,7 +2628,7 @@ Certificadas
 
 2\. Por cada foja excedente: \$21.00
 
-Simples
+b) Simples
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
@@ -2686,9 +2686,9 @@ Consulta en la base de datos electrónica, realizada vía remota, por cada inscr
 
 Los servicios que presten por concepto de:
 
-Otorgamiento de licencia con vigencia de un año para fraccionar, lotificar o subdividir terrenos, tipo:
+I. Otorgamiento de licencia con vigencia de un año para fraccionar, lotificar o subdividir terrenos, tipo:
 
-De interés social:
+a) De interés social:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
@@ -2698,7 +2698,7 @@ De interés social:
 
 2\. De 5-00-01 has, en adelante por m2 vendible. \$ 0.69
 
-Habitaciones de tipo medio:
+b) Habitaciones de tipo medio:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
@@ -2706,127 +2706,127 @@ Habitaciones de tipo medio:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
-Habitacional residencial, por m2 vendible. \$1.725
+c) Habitacional residencial, por m2 vendible. \$1.725
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
-Habitacional campestre, por m2 vendible. \$1.725
+d) Habitacional campestre, por m2 vendible. \$1.725
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
-Comercial y zonas destinadas al comercio en los fraccionamientos habitacionales, por m2 vendible. \$2.40
+e) Comercial y zonas destinadas al comercio en los fraccionamientos habitacionales, por m2 vendible. \$2.40
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
-Granja de explotación agropecuaria, por m2 vendible. \$2.40
+f) Granja de explotación agropecuaria, por m2 vendible. \$2.40
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
-Funerario o cementerio, por m3 del volumen de las fosas o gavetas. \$7.60
+g) Funerario o cementerio, por m3 del volumen de las fosas o gavetas. \$7.60
 
 Cuando las obras autorizadas no se ejecuten dentro de la vigencia de la autorización, se deberá solicitar el refrendo de la misma debiendo cubrirse los derechos en términos de este artículo como si se trataren de una inicial;
 
-Expedición de dictamen para diligencia de información Ad-Perpetuam;
+II. Expedición de dictamen para diligencia de información Ad-Perpetuam;
 
 *REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 31 DE DICIEMBRE DE 2018*
 
-Rústicos
+a) Rústicos
 
 1\. Hasta 1-00-00 Has. \$858.00
 
 2\. De 1-00-01 Has en adelante, se aumentará por hectárea o fracción. \$ 398.00
 
-Urbano, por m2. \$3.00
+b) Urbano, por m2. \$3.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2018*
 
-Expedición de constancia estatal de compatibilidad urbanística. \$1,194.00
+III. Expedición de constancia estatal de compatibilidad urbanística. \$1,194.00
 
-Registro de director responsable de obra, con vigencia de un año: \$1,194.00
+IV. Registro de director responsable de obra, con vigencia de un año: \$1,194.00
 
-Revalidación anual de registro de director responsable de obra: \$597.00
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2018*
-
-Por cada copia de expediente de documentos de Programas y Esquemas de Desarrollo Urbano o de Fraccionamientos Urbanos Autorizados. \$ 86.25
+V. Revalidación anual de registro de director responsable de obra: \$597.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2018*
 
-Por cada copia heliográfica de planos de Programas y Esquemas de Desarrollo Urbano o de Fraccionamientos Urbanos autorizados. \$ 428.95
+VI. Por cada copia de expediente de documentos de Programas y Esquemas de Desarrollo Urbano o de Fraccionamientos Urbanos Autorizados. \$ 86.25
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2018*
 
-Expedición de dictamen en materia de planeación y desarrollo urbano. \$ 896.00
+VII. Por cada copia heliográfica de planos de Programas y Esquemas de Desarrollo Urbano o de Fraccionamientos Urbanos autorizados. \$ 428.95
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2018*
+
+VIII. Expedición de dictamen en materia de planeación y desarrollo urbano. \$ 896.00
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2019*
 
-Evaluación y Dictamen de Manifiesto de Impacto Urbano \$7,500.00
+IX. Evaluación y Dictamen de Manifiesto de Impacto Urbano \$7,500.00
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2019*
 
-Evaluación y Resolución del Impacto Vial \$7,500.00
+X. Evaluación y Resolución del Impacto Vial \$7,500.00
 
 *REFORMADA [N. DE E. CON SUS INCISOS], P.O. 31 DE DICIEMBRE DE 2018*
 
-La Dirección de Fraccionamientos:
+XI. La Dirección de Fraccionamientos:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Expedición de Título. \$697.00
+a) Expedición de Título. \$697.00
 
-Constancias para el Programa de Apoyos Directos al Campo. \$ 75.00
+b) Constancias para el Programa de Apoyos Directos al Campo. \$ 75.00
 
-Otras constancias. \$ 75.00
+c) Otras constancias. \$ 75.00
 
-Autorización para créditos con bancos. \$112.00
+d) Autorización para créditos con bancos. \$112.00
 
-Adjudicaciones. \$ 3% avalúo catastral
+e) Adjudicaciones. \$ 3% avalúo catastral
 
-Copia certificada del título. \$ 373.00
+f) Copia certificada del título. \$ 373.00
 
-Copia simple de título. \$ 149.00
+g) Copia simple de título. \$ 149.00
 
-Trámite por cambio de uso de suelo (No incluye derechos por la adjudicación correspondiente al incremento en el valor de la superficie que modifique su uso). \$ 112.00
+h) Trámite por cambio de uso de suelo (No incluye derechos por la adjudicación correspondiente al incremento en el valor de la superficie que modifique su uso). \$ 112.00
 
-Copia certificada de documentos distintos a títulos (de una a cinco fojas). \$ 149.00
+i) Copia certificada de documentos distintos a títulos (de una a cinco fojas). \$ 149.00
 
-Inspección física u ocular. \$ 746.00
+j) Inspección física u ocular. \$ 746.00
 
-Trámite relativo a la reproducción en copia heliográfica de plano general y/o fraccionamiento. \$ 1,343.00
+k) Trámite relativo a la reproducción en copia heliográfica de plano general y/o fraccionamiento. \$ 1,343.00
 
-Diligencias de apeo y deslinde, levantamientos topográficos en general e inspección ocular:
+l) Diligencias de apeo y deslinde, levantamientos topográficos en general e inspección ocular:
 
 *[N. DE E. VÉASE TABLA EN EL SUPLEMENTO DEL P.O. DE 20 DE DICIEMBRE DE 2017, PÁGINA 43.]*
 
 *[N. DE E. VÉASE REFORMAS A LA TABLA EN EL SUPLEMENTO DEL P.O. DE 31 DE DICIEMBRE DE 2018, PÁGINA 31.]*
 
-Por registro de disposición testamentaria. \$ 448.00
+m) Por registro de disposición testamentaria. \$ 448.00
 
-Trámite por cambio de régimen de propiedad. \$ 1,493.00
+n) Trámite por cambio de régimen de propiedad. \$ 1,493.00
 
-Escrito de desistimiento y/o adjudicación. \$ 224.00
+o) Escrito de desistimiento y/o adjudicación. \$ 224.00
 
-Escrito de denuncia de juicio sucesorio. \$ 224.00
+p) Escrito de denuncia de juicio sucesorio. \$ 224.00
 
-Escrito de adjudicación previa declaración de vacancia. \$ 224.00
+q) Escrito de adjudicación previa declaración de vacancia. \$ 224.00
 
-Elaboración de planos. \$ 149.00
+r) Elaboración de planos. \$ 149.00
 
-Solicitudes varias. \$ 224.00
+s) Solicitudes varias. \$ 224.00
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 31 DE DICIEMBRE DE 2022*
 
-La Dirección de Geodesia y Topografía:
+XII. La Dirección de Geodesia y Topografía:
 
-Plano Individual (en formato Carta, Oficio, Tabloide). \$250.00
+a) Plano Individual (en formato Carta, Oficio, Tabloide). \$250.00
 
-Plano General (90x60 cms). \$320.00
+b) Plano General (90x60 cms). \$320.00
 
-Expedición de documento oficial. \$150.00
+c) Expedición de documento oficial. \$150.00
 
-Inspección física, ocular o digital. \$500.00
+d) Inspección física, ocular o digital. \$500.00
 
-Diligencias de levantamiento topográfico conforme a superficie:
+e) Diligencias de levantamiento topográfico conforme a superficie:
 
 *[N. DE E. VÉASE TABLA EN EL SUPLEMENTO DEL P.O. DE 31 DE DICIEMBRE DE 2022, PÁGINA 18.]*
 
@@ -2842,31 +2842,31 @@ Los servicios prestados por concepto de inscripción a concurso. \$2,791.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Costo por cada disco magnético de 3.5 pulgadas que se proporcionen a los concursantes: \$13.00
+I. Costo por cada disco magnético de 3.5 pulgadas que se proporcionen a los concursantes: \$13.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Costo por cada disco compacto "CD" que se proporcione a los concursantes: \$83.00
+II. Costo por cada disco compacto "CD" que se proporcione a los concursantes: \$83.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Por cada foja de las bases y demás documentos que se proporcionen a los concursantes. \$6.00
+III. Por cada foja de las bases y demás documentos que se proporcionen a los concursantes. \$6.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Por cada copia heliográfica que se proporcione: \$140.00
+IV. Por cada copia heliográfica que se proporcione: \$140.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Sobre tamaño legal por cada paquete de concurso: \$7.00
+V. Sobre tamaño legal por cada paquete de concurso: \$7.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Costo por inscripción a cada licitación obra: \$3,694.00
+VI. Costo por inscripción a cada licitación obra: \$3,694.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Costo por inscripción a licitaciones de suministros, servicios y arrendamientos: \$2,626.00
+VII. Costo por inscripción a licitaciones de suministros, servicios y arrendamientos: \$2,626.00
 
 ###### Artículo 110.
 
@@ -2878,23 +2878,23 @@ Los servicios prestados por concepto de:
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Elaboración de oficio de cancelación de garantía hipotecaria, reserva de dominio o límites establecidos en los contratos privados emitidos en su momento por el Instituto Zacatecano de la Vivienda Social. \$1,045.00
+I. Elaboración de oficio de cancelación de garantía hipotecaria, reserva de dominio o límites establecidos en los contratos privados emitidos en su momento por el Instituto Zacatecano de la Vivienda Social. \$1,045.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Elaboración de convenio de subsanación de escritura; con relación a los contratos privados emitidos por el entonces Instituto Zacatecano de la Vivienda Social. \$1,150.00
+II. Elaboración de convenio de subsanación de escritura; con relación a los contratos privados emitidos por el entonces Instituto Zacatecano de la Vivienda Social. \$1,150.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Expedición de títulos y escrituras públicas, respecto a los programas de vivienda y programas de regularización que ejecuta la Secretaría de Desarrollo Urbano, Vivienda y Ordenamiento Territorial \$3,775.00
+III. Expedición de títulos y escrituras públicas, respecto a los programas de vivienda y programas de regularización que ejecuta la Secretaría de Desarrollo Urbano, Vivienda y Ordenamiento Territorial \$3,775.00
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Elaboración de constancia de trámite de escritura. \$96.00
+IV. Elaboración de constancia de trámite de escritura. \$96.00
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Certificación de documentos, por cada foja que se proporcionen a los solicitantes. \$5.00
+V. Certificación de documentos, por cada foja que se proporcionen a los solicitantes. \$5.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
@@ -2908,23 +2908,23 @@ En lo que se refiere a dichos programas el Ejecutivo del Estado podrá establece
 
 Los servicios que presten por concepto de:
 
-(DEROGADA, P.O. 28 DE DICIEMBRE DE 2019)
+I. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2019)
 
-(DEROGADA, P.O. 28 DE DICIEMBRE DE 2019)
+II. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2019)
 
-(DEROGADA, P.O. 28 DE DICIEMBRE DE 2019)
+III. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2019)
 
-(DEROGADA, P.O. 28 DE DICIEMBRE DE 2019)
+IV. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2019)
 
-(DEROGADA, P.O. 28 DE DICIEMBRE DE 2019)
-
-*REFORMADA, P.O. 28 DE DICIEMBRE DE 2019*
-
-Costo por inscripción a cada licitación obra \$3,500.00
+V. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2019)
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2019*
 
-Costo por inscripción a licitaciones de suministros, servicios y arrendamientos \$2,500.00
+VI. Costo por inscripción a cada licitación obra \$3,500.00
+
+*REFORMADA, P.O. 28 DE DICIEMBRE DE 2019*
+
+VII. Costo por inscripción a licitaciones de suministros, servicios y arrendamientos \$2,500.00
 
 ###### Artículo 111 TER.
 
@@ -2934,19 +2934,19 @@ Por los servicios relacionados con el otorgamiento de permisos para la construcc
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2023*
 
-Por la autorización de cruces superficiales, subterráneos o aéreos en carreteras y puentes de jurisdicción estatal. \$2,886.00
+I. Por la autorización de cruces superficiales, subterráneos o aéreos en carreteras y puentes de jurisdicción estatal. \$2,886.00
 
-Por la autorización de instalaciones marginales dentro del derecho de vía de carreteras y puentes de jurisdicción estatal, por cada 100 metros o fracción que exceda de dicha longitud \$2,624.00
+II. Por la autorización de instalaciones marginales dentro del derecho de vía de carreteras y puentes de jurisdicción estatal, por cada 100 metros o fracción que exceda de dicha longitud \$2,624.00
 
-Por la autorización para construcción de accesos que afecten el derecho de vía de carreteras estatales, incluyendo la supervisión de la obra, será del 14 % sobre el costo de la misma.
+III. Por la autorización para construcción de accesos que afecten el derecho de vía de carreteras estatales, incluyendo la supervisión de la obra, será del 14 % sobre el costo de la misma.
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Por expedición de la constancia de no afectación al Derecho de Vía Estatal. \$700.00
+IV. Por expedición de la constancia de no afectación al Derecho de Vía Estatal. \$700.00
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 2023*
 
-Por la autorización de instalaciones marginales aéreas y subterráneas, para cables de redes de telecomunicaciones que se realicen dentro del derecho de vía de carreteras y puentes de jurisdicción estatal, por kilómetro o fracción. \$10,000.00
+V. Por la autorización de instalaciones marginales aéreas y subterráneas, para cables de redes de telecomunicaciones que se realicen dentro del derecho de vía de carreteras y puentes de jurisdicción estatal, por kilómetro o fracción. \$10,000.00
 
 #### Capítulo SÉPTIMO · Servicios de la Secretaría de la Función Pública
 
@@ -2954,25 +2954,25 @@ Por la autorización de instalaciones marginales aéreas y subterráneas, para c
 
 Los servicios que presten por concepto de:
 
-Por registro con vigencia de un año en el padrón:
+I. Por registro con vigencia de un año en el padrón:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-De proveedores. \$752.00
+a) De proveedores. \$752.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-De contratistas. \$1,066.00
+b) De contratistas. \$1,066.00
 
-Por revalidación del registro con vigencia de un año:
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
-
-De proveedores. \$533.00
+II. Por revalidación del registro con vigencia de un año:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-De contratistas. \$752.00
+a) De proveedores. \$533.00
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
+
+b) De contratistas. \$752.00
 
 ###### Artículo 113.
 
@@ -2996,423 +2996,423 @@ Los servicios prestados por concepto de:
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Expedición y/o validación de certificado, título profesional, diploma de especialidad o grado académico de egresados de instituciones educativas estatales o incorporadas de nivel superior:
+I. Expedición y/o validación de certificado, título profesional, diploma de especialidad o grado académico de egresados de instituciones educativas estatales o incorporadas de nivel superior:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Certificado. \$83.00
+a) Certificado. \$83.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-b) (sic) Título Profesional. \$83.00
+b) b) (sic) Título Profesional. \$83.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-c) (sic) Diploma de Especialidad. \$83.00
+c) c) (sic) Diploma de Especialidad. \$83.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Grado Académico. \$83.00
+d) Grado Académico. \$83.00
 
-Expedición de diplomas a egresados de:
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
-Academias y Centros de Capacitación para el Trabajo. \$83.00
-
-Expedición de duplicados de certificados de estudios de:
+II. Expedición de diplomas a egresados de:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Primaria o secundaria. \$32.00
+a) Academias y Centros de Capacitación para el Trabajo. \$83.00
+
+III. Expedición de duplicados de certificados de estudios de:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Academias y Centros de capacitación para el Trabajo. \$83.00
+a) Primaria o secundaria. \$32.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Nivel medio superior. \$43.00
+b) Academias y Centros de capacitación para el Trabajo. \$83.00
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
+
+c) Nivel medio superior. \$43.00
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE DEROGA ESTE INCISO, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-(DEROGADO, P.O. 20 DE DICIEMBRE DE 2017)
+d) (DEROGADO, P.O. 20 DE DICIEMBRE DE 2017)
 
-Práctica de examen extraordinario de regularización.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
-De educación secundaria. \$13.00
+IV. Práctica de examen extraordinario de regularización.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-De nivel medio superior, academias y Centros de Capacitación para el Trabajo. \$22.00
+a) De educación secundaria. \$13.00
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
+
+b) De nivel medio superior, academias y Centros de Capacitación para el Trabajo. \$22.00
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE DEROGA ESTE INCISO, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-(DEROGADO, P.O. 20 DE DICIEMBRE DE 2017)
+c) (DEROGADO, P.O. 20 DE DICIEMBRE DE 2017)
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE DEROGA ESTA FRACCIÓN, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-(DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
+V. (DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
 
-Exámenes profesionales que sustenten los egresados de escuelas del Estado:
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
-De centros de capacitación para el trabajo o academias. \$83.00
+VI. Exámenes profesionales que sustenten los egresados de escuelas del Estado:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-De idiomas. \$83.00
+a) De centros de capacitación para el trabajo o academias. \$83.00
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
+
+b) De idiomas. \$83.00
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE DEROGA ESTE INCISO, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-(DEROGADO, P.O. 20 DE DICIEMBRE DE 2017)
+c) (DEROGADO, P.O. 20 DE DICIEMBRE DE 2017)
 
-Revalidación de estudios de:
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
-Primaria. \$19.00
+VII. Revalidación de estudios de:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Secundaria. \$39.00
+a) Primaria. \$19.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Tipo Medio Superior. \$329.00
+b) Secundaria. \$39.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Tipo superior. \$1,150.00
+c) Tipo Medio Superior. \$329.00
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2022)
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
+
+d) Tipo superior. \$1,150.00
+
+e) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2022)
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE DEROGA ESTA FRACCIÓN, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-(DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
+VIII. (DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE DEROGA ESTA FRACCIÓN, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-(DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
+IX. (DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE REFORMA ESTE PÁRRAFO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 20 DE DICIEMBRE DE 2017*
 
-CORRECCIÓN DE CERTIFICADO:
+X. CORRECCIÓN DE CERTIFICADO:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-De primaria o secundaria. \$44.00
+a) De primaria o secundaria. \$44.00
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE DEROGA ESTE INCISO, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-(DEROGADO, P.O. 20 DE DICIEMBRE DE 2017)
+b) (DEROGADO, P.O. 20 DE DICIEMBRE DE 2017)
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE DEROGA ESTE INCISO, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-(DEROGADO, P.O. 20 DE DICIEMBRE DE 2017)
+c) (DEROGADO, P.O. 20 DE DICIEMBRE DE 2017)
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Compulsa de documentos, por foja: \$17.00
+XI. Compulsa de documentos, por foja: \$17.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Por cualquier otra certificación o expedición de constancia distintas a las señaladas en las fracciones anteriores: \$39.00
+XII. Por cualquier otra certificación o expedición de constancia distintas a las señaladas en las fracciones anteriores: \$39.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Por solicitud, estudios y resolución del trámite de reconocimiento de validez oficial de estudios de tipo superior. \$13,637.00
+XIII. Por solicitud, estudios y resolución del trámite de reconocimiento de validez oficial de estudios de tipo superior. \$13,637.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Por solicitud, estudio y resolución de trámite de reconocimiento de validez oficial de estudio del nivel medio superior y de centros de capacitación para el trabajo, sea cual fuere la modalidad. \$1,232.00
+XIV. Por solicitud, estudio y resolución de trámite de reconocimiento de validez oficial de estudio del nivel medio superior y de centros de capacitación para el trabajo, sea cual fuere la modalidad. \$1,232.00
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE DEROGA ESTA FRACCIÓN, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-(DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
+XV. (DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE DEROGA ESTA FRACCIÓN, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-(DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
+XVI. (DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE DEROGA ESTA FRACCIÓN, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-(DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
+XVII. (DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
 
-Equivalencia de estudios:
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
-Secundaria, por grado. \$39.00
+XVIII. Equivalencia de estudios:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Tipo medio superior. \$329.00
+a) Secundaria, por grado. \$39.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Tipo superior. \$1,150.00
-
-Inspección y vigilancia de establecimientos educativos particulares, por alumno inscrito en cada ejercicio escolar:
+b) Tipo medio superior. \$329.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-De tipo inicial. \$13.00
+c) Tipo superior. \$1,150.00
+
+XIX. Inspección y vigilancia de establecimientos educativos particulares, por alumno inscrito en cada ejercicio escolar:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-De tipo básico. \$14.00
+a) De tipo inicial. \$13.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-De tipo medio superior, academias, centros de capacitación para el trabajo, Normales y demás para la formación de maestros de educación básica \$22.00
+b) De tipo básico. \$14.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-De tipo superior. \$26.00
+c) De tipo medio superior, academias, centros de capacitación para el trabajo, Normales y demás para la formación de maestros de educación básica \$22.00
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
+
+d) De tipo superior. \$26.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Registro de colegio de profesionistas. \$4,253.00
+XX. Registro de colegio de profesionistas. \$4,253.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Registro de socios a un colegio de profesionistas \$33.00
+XXI. Registro de socios a un colegio de profesionistas \$33.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Registro de Título Profesional. \$25.00
+XXII. Registro de Título Profesional. \$25.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Certificación o constancia de registro de título profesional, diploma de especialidad o grado académico. \$246.00
+XXIII. Certificación o constancia de registro de título profesional, diploma de especialidad o grado académico. \$246.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Autorización provisional para ejercer como pasante. \$451.00
+XXIV. Autorización provisional para ejercer como pasante. \$451.00
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE DEROGA ESTA FRACCIÓN, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-(DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
+XXV. (DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE DEROGA ESTA FRACCIÓN, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-(DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
+XXVI. (DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
 
-Autenticación de certificados:
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
-Secundaria. \$39.00
+XXVII. Autenticación de certificados:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Medio Superior. \$51.00
+a) Secundaria. \$39.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Centros de Capacitación para el Trabajo \$ 55.00
+b) Medio Superior. \$51.00
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
+
+c) Centros de Capacitación para el Trabajo \$ 55.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Por solicitud, estudio y resolución del trámite de autorización para impartir educación preescolar, primaria, secundaria, normal y demás para la formación de maestros, sea cual fuere la modalidad. \$1,889.00
+XXVIII. Por solicitud, estudio y resolución del trámite de autorización para impartir educación preescolar, primaria, secundaria, normal y demás para la formación de maestros, sea cual fuere la modalidad. \$1,889.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Por solicitud, estudio y resolución del trámite de cambio a planes y programas de estudio de tipo superior con reconocimiento de validez oficial de estudios. \$5,170.00
+XXIX. Por solicitud, estudio y resolución del trámite de cambio a planes y programas de estudio de tipo superior con reconocimiento de validez oficial de estudios. \$5,170.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Registro de Federación de Colegios de Profesionistas: \$7,714.00
+XXX. Registro de Federación de Colegios de Profesionistas: \$7,714.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Solicitud de alta de nuevos Colegios a una Federación de Colegios de Profesionistas: \$739.00
+XXXI. Solicitud de alta de nuevos Colegios a una Federación de Colegios de Profesionistas: \$739.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Solicitud de cambio de Consejo Directivo de un Colegio de Profesionistas o Federación de Colegios de Profesionistas: \$739.00
+XXXII. Solicitud de cambio de Consejo Directivo de un Colegio de Profesionistas o Federación de Colegios de Profesionistas: \$739.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Solicitud de cambio de denominación de un Colegio de Profesionistas o una Federación de Colegios de Profesionistas: \$657.00
+XXXIII. Solicitud de cambio de denominación de un Colegio de Profesionistas o una Federación de Colegios de Profesionistas: \$657.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Solicitud de cambio de estatutos de un Colegio de Profesionistas o una Federación de Colegios de Profesionistas: \$657.00
+XXXIV. Solicitud de cambio de estatutos de un Colegio de Profesionistas o una Federación de Colegios de Profesionistas: \$657.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Por solicitud, estudio y resolución de trámite por cambio de domicilio y/o de titular de nivel superior con reconocimiento de validez oficial de estudios: \$5,745.00
+XXXV. Por solicitud, estudio y resolución de trámite por cambio de domicilio y/o de titular de nivel superior con reconocimiento de validez oficial de estudios: \$5,745.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Por solicitud, estudio y resolución de trámite por cambio de domicilio y/o de titular de educación preescolar, primaria, secundaria, normal y demás para la formación de maestros, sea cual fuera la modalidad: \$1,819.00
+XXXVI. Por solicitud, estudio y resolución de trámite por cambio de domicilio y/o de titular de educación preescolar, primaria, secundaria, normal y demás para la formación de maestros, sea cual fuera la modalidad: \$1,819.00
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2024*
 
-Por solicitud, estudio y resolución de trámite por cambio de domicilio de plan y programas de estudios, cambio del titular del reconocimiento de validez oficial de estudios o por cambio de actualización de plan y programas de estudio del nivel medio superior y de los centros de capacitación para el trabajo, sea cual fuera la modalidad: \$1,819.00
+XXXVII. Por solicitud, estudio y resolución de trámite por cambio de domicilio de plan y programas de estudios, cambio del titular del reconocimiento de validez oficial de estudios o por cambio de actualización de plan y programas de estudio del nivel medio superior y de los centros de capacitación para el trabajo, sea cual fuera la modalidad: \$1,819.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Por solicitud, estudio y resolución de trámite de Registro para impartir Educación Inicial. \$2,000.00
+XXXVIII. Por solicitud, estudio y resolución de trámite de Registro para impartir Educación Inicial. \$2,000.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Por solicitud, estudio y resolución de trámite de cambio de titular y/o domicilio de Educación Inicial con Registro. \$1,819.00
+XXXIX. Por solicitud, estudio y resolución de trámite de cambio de titular y/o domicilio de Educación Inicial con Registro. \$1,819.00
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE DEROGA ESTA FRACCIÓN, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-(DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
+XL. (DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE DEROGA ESTA FRACCIÓN, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-(DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
+XLI. (DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Registro de peritos profesionales. \$910.00
+XLII. Registro de peritos profesionales. \$910.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Refrendo anual de registro de peritos. \$455.00
+XLIII. Refrendo anual de registro de peritos. \$455.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Registro de Institución Educativa. \$3,637.00
+XLIV. Registro de Institución Educativa. \$3,637.00
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE DEROGA ESTA FRACCIÓN, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-(DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
+XLV. (DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE DEROGA ESTA FRACCIÓN, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-(DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
+XLVI. (DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE DEROGA ESTA FRACCIÓN, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-(DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
+XLVII. (DEROGADA, P.O. 20 DE DICIEMBRE DE 2017)
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Consulta de archivo al Departamento de Certificaciones (cuando la solicitud de consulta se derive de un acto de carácter judicial no será sujeto de cobro) \$121.00
+XLVIII. Consulta de archivo al Departamento de Certificaciones (cuando la solicitud de consulta se derive de un acto de carácter judicial no será sujeto de cobro) \$121.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Creación de Título Profesional, Grado Académico de Maestría y Doctorado o Diploma de Especialidad en formato electrónico \$132.00
+XLIX. Creación de Título Profesional, Grado Académico de Maestría y Doctorado o Diploma de Especialidad en formato electrónico \$132.00
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE ADICIONA ESTA FRACCIÓN INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 20 DE DICIEMBRE DE 2017*
 
-DUPLICADO DE REVALIDACIÓN DE ESTUDIOS DE:
+L. DUPLICADO DE REVALIDACIÓN DE ESTUDIOS DE:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Primaria. \$11.00
+a) Primaria. \$11.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Secundaria. \$17.00
+b) Secundaria. \$17.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Tipo Medio Superior. \$55.00
+c) Tipo Medio Superior. \$55.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Tipo Superior. \$72.00
+d) Tipo Superior. \$72.00
 
 *NOTA: EL 4 DE DICIEMBRE DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 12/2018, DECLARÓ LA INVALIDEZ DEL DECRETO 273 QUE ADICIONA ESTA FRACCIÓN INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 4 DE MARZO DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 20 DE DICIEMBRE DE 2017*
 
-DUPLICADO DE EQUIVALENCIA DE ESTUDIOS DE:
+LI. DUPLICADO DE EQUIVALENCIA DE ESTUDIOS DE:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
-Secundaria. \$17.00
+a) Secundaria. \$17.00
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
-Tipo Medio Superior. \$55.00
+b) Tipo Medio Superior. \$55.00
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
-Tipo Superior. \$72.00
+c) Tipo Superior. \$72.00
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 31 DE DICIEMBRE DE 2018*
 
-Evaluación General de Conocimientos (EGC)
+LII. Evaluación General de Conocimientos (EGC)
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Educación Primaria. \$32.00
+a) Educación Primaria. \$32.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Educación Secundaria (por grados). \$32.00
+b) Educación Secundaria (por grados). \$32.00
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2023*
 
-Expedición de copias certificadas de documentos, por cada foja tamaño carta u oficio. \$15.00
+LIII. Expedición de copias certificadas de documentos, por cada foja tamaño carta u oficio. \$15.00
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2023*
 
-Certificación a punto y raya de título y acta de examen profesionales. \$83.00
+LIV. Certificación a punto y raya de título y acta de examen profesionales. \$83.00
 
 *ADICIONADA, P.O. 28 DE DICIEMBRE DE 2019*
 
-Práctica de examen a título de suficiencia de Nivel Medio Superior, Academias, Centros de Capacitación para el Trabajo y de Nivel Superior \$45.00, y
+LV. Práctica de examen a título de suficiencia de Nivel Medio Superior, Academias, Centros de Capacitación para el Trabajo y de Nivel Superior \$45.00, y
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 28 DE DICIEMBRE DE 2019*
 
-Servicios complementarios de los Subsistemas de Preparatoria Abierta y Bachillerato a Distancia:
+LVI. Servicios complementarios de los Subsistemas de Preparatoria Abierta y Bachillerato a Distancia:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Por la emisión de Duplicado de Credencial. \$57.00
+a) Por la emisión de Duplicado de Credencial. \$57.00
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
-Por expedición de Historial Académico. \$11.00
+b) Por expedición de Historial Académico. \$11.00
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
-Por expedición de Constancias. \$40.00
+c) Por expedición de Constancias. \$40.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Por Solicitud de Examen. \$98.00
+d) Por Solicitud de Examen. \$98.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Por expedición de Duplicado de certificado de terminación de estudios. \$73.00
+e) Por expedición de Duplicado de certificado de terminación de estudios. \$73.00
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Por Autentificación de certificado. \$51.00
+f) Por Autentificación de certificado. \$51.00
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 2020*
 
-Corrección de certificados de estudios de los Centros de Capacitación para el Trabajo. \$ 50.00
+LVII. Corrección de certificados de estudios de los Centros de Capacitación para el Trabajo. \$ 50.00
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Por solicitud de cambio de actualización de Plan y programas de Estudios de Nivel Superior \$3,500.00
+LVIII. Por solicitud de cambio de actualización de Plan y programas de Estudios de Nivel Superior \$3,500.00
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 31 DE DICIEMBRE DE 2025*
 
-Expedición de certificado parcial de estudios de:
+LIX. Expedición de certificado parcial de estudios de:
 
-Secundaria. \$32.00
+a) Secundaria. \$32.00
 
-Nivel Medio Superior. \$43.00
+b) Nivel Medio Superior. \$43.00
 
 #### Capítulo NOVENO · Servicios de la Secretaría de Administración
 
@@ -3420,25 +3420,25 @@ Nivel Medio Superior. \$43.00
 
 Los servicios que presten por concepto de:
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
+I. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
 
-Costo por concepto de pago de bases para participar en los procedimientos de Licitación Pública:
+II. Costo por concepto de pago de bases para participar en los procedimientos de Licitación Pública:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
-Adquisiciones, arrendamiento de bienes y prestación de servicios. \$ 2,200.00
+a) Adquisiciones, arrendamiento de bienes y prestación de servicios. \$ 2,200.00
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
+b) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
 
 *REFORMADA [N. DE E. CON SU INCISO], P.O. 31 DE DICIEMBRE DE 2018*
 
-Costo por concepto de pago de bases para participar en los procedimientos de concurso por invitación:
+III. Costo por concepto de pago de bases para participar en los procedimientos de concurso por invitación:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
-Adquisiciones, arrendamientos de bienes y prestación de servicios. \$1,760.00
+a) Adquisiciones, arrendamientos de bienes y prestación de servicios. \$1,760.00
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
+IV. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
 
 #### Capítulo DÉCIMO · Servicios de la Secretaría de Seguridad Pública
 
@@ -3446,77 +3446,77 @@ Adquisiciones, arrendamientos de bienes y prestación de servicios. \$1,760.00
 
 Los servicios que presten por concepto de:
 
-Expedición de autorización, para prestar servicios de seguridad privada en el Estado en la modalidad:
+I. Expedición de autorización, para prestar servicios de seguridad privada en el Estado en la modalidad:
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2021) (F. DE E., P.O. 8 DE ENERO DE 2022*
 
-De vigilancia de inmuebles: \$21,447.00
+a) De vigilancia de inmuebles: \$21,447.00
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2021) (F. DE E., P.O. 8 DE ENERO DE 2022*
 
-Protección y vigilancia de personas y bienes: \$21,447.00
+b) Protección y vigilancia de personas y bienes: \$21,447.00
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2021) (F. DE E., P.O. 8 DE ENERO DE 2022*
 
-Instalación, mantenimiento y operación de sistemas y equipos de seguridad con monitoreo: \$25,736.00
+c) Instalación, mantenimiento y operación de sistemas y equipos de seguridad con monitoreo: \$25,736.00
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2021) (F. DE E., P.O. 8 DE ENERO DE 2022*
 
-Instalación, mantenimiento y operación de sistemas y equipos de seguridad sin monitoreo: \$12,870.00
+d) Instalación, mantenimiento y operación de sistemas y equipos de seguridad sin monitoreo: \$12,870.00
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2021) (F. DE E., P.O. 8 DE ENERO DE 2022*
 
-Traslado y custodia de bienes, fondos y valores: \$42,893.00
+e) Traslado y custodia de bienes, fondos y valores: \$42,893.00
 
-Expedición de revalidación, para prestar servicios de seguridad privada en el Estado en la modalidad:
-
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2021) (F. DE E., P.O. 8 DE ENERO DE 2022*
-
-De vigilancia de inmuebles: \$19,731.00
+II. Expedición de revalidación, para prestar servicios de seguridad privada en el Estado en la modalidad:
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2021) (F. DE E., P.O. 8 DE ENERO DE 2022*
 
-Protección y vigilancia de personas y bienes: \$19,731.00
+a) De vigilancia de inmuebles: \$19,731.00
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2021) (F. DE E., P.O. 8 DE ENERO DE 2022*
 
-Instalación, mantenimiento y operación de sistemas y equipos de seguridad con monitoreo: \$24,021.00
+b) Protección y vigilancia de personas y bienes: \$19,731.00
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2021) (F. DE E., P.O. 8 DE ENERO DE 2022*
 
-Instalación, mantenimiento y operación de sistemas y equipos de seguridad sin monitoreo: \$11,153.00
+c) Instalación, mantenimiento y operación de sistemas y equipos de seguridad con monitoreo: \$24,021.00
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2021) (F. DE E., P.O. 8 DE ENERO DE 2022*
 
-Traslado y custodia de bienes, fondos y valores: \$41,179.00
+d) Instalación, mantenimiento y operación de sistemas y equipos de seguridad sin monitoreo: \$11,153.00
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2021) (F. DE E., P.O. 8 DE ENERO DE 2022*
+
+e) Traslado y custodia de bienes, fondos y valores: \$41,179.00
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2021) (F. DE E., P.O. 8 DE ENERO DE 2022*
 
-Modificación de la autorización para prestar servicios de seguridad privada que realizan los particulares en el Estado: \$8,581.00, y
+III. Modificación de la autorización para prestar servicios de seguridad privada que realizan los particulares en el Estado: \$8,581.00, y
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2021) (F. DE E., P.O. 8 DE ENERO DE 2022*
 
-Por cambio de representante legal de las empresas prestadoras de servicios de seguridad privada: \$4,291.00
+IV. Por cambio de representante legal de las empresas prestadoras de servicios de seguridad privada: \$4,291.00
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2024*
 
-Expedición de constancias que solicite el prestador de servicios de seguridad privada por:
+V. Expedición de constancias que solicite el prestador de servicios de seguridad privada por:
 
 *ADICIONADO, P.O. 28 DE DICIEMBRE DE 2024*
 
-Haber concluido el proceso de trámite a que se refieren los incisos de la fracción I y II del presente Artículo. \$ 520.00
+a) Haber concluido el proceso de trámite a que se refieren los incisos de la fracción I y II del presente Artículo. \$ 520.00
 
 *ADICIONADO, P.O. 28 DE DICIEMBRE DE 2024*
 
-No tener sanciones administrativas (amonestación, multa, suspensión, clausura, revocación de su autorización). \$520.00
+b) No tener sanciones administrativas (amonestación, multa, suspensión, clausura, revocación de su autorización). \$520.00
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2024*
 
-Expedición de autorización por la prestación de otros servicios relacionados con prestadores de servicios de la seguridad privada, en sus modalidades de capacitación a personal operativo, venta y/o fabricación de equipo táctico, venta y/o fabricación de equipo y uso de las tecnologías: \$21,500.00
+VI. Expedición de autorización por la prestación de otros servicios relacionados con prestadores de servicios de la seguridad privada, en sus modalidades de capacitación a personal operativo, venta y/o fabricación de equipo táctico, venta y/o fabricación de equipo y uso de las tecnologías: \$21,500.00
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 2023*
 
-Revalidación de los permisos señalados en fracción VI de este artículo: \$19,750.00
+VII. Revalidación de los permisos señalados en fracción VI de este artículo: \$19,750.00
 
 La autorización y revalidación que refieren las fracciones I y II del presente artículo, serán vigentes por el ejercicio fiscal en que se expidan.
 
@@ -3526,7 +3526,7 @@ La autorización y revalidación que refieren las fracciones I y II del presente
 
 Por los servicios que preste la Secretaría de Seguridad Pública por concepto de Evaluaciones de Control de Confianza, a través del Centro Estatal de Evaluación y Control de Confianza del Secretariado Ejecutivo del Sistema Estatal de Seguridad Pública a las Instituciones de Seguridad Pública, así como a las empresas prestadoras de servicios de seguridad privada.
 
-Por la aplicación de cada evaluación. \$6,500.00
+I. Por la aplicación de cada evaluación. \$6,500.00
 
 ###### Artículo 117.
 
@@ -3534,37 +3534,37 @@ Por la aplicación de cada evaluación. \$6,500.00
 
 Por los servicios que preste el Poder Judicial del Estado o la Secretaría de Seguridad Pública de Gobierno del Estado, en el ámbito de sus respectivas competencias, derivadas del Sistema Penitenciario y de Ejecución de Sanciones, en los términos de lo dispuesto en la Ley del Sistema Penitenciario y de Ejecución de Sanciones del Estado de Zacatecas, por concepto de:
 
-Expedición de certificados de:
+I. Expedición de certificados de:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Remisión parcial de la pena. \$329.00;
+a) Remisión parcial de la pena. \$329.00;
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Libertad condicional. \$493.00;
+b) Libertad condicional. \$493.00;
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Indulto. \$986.00;
+c) Indulto. \$986.00;
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Pre-liberación. \$246.00;
+d) Pre-liberación. \$246.00;
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Constancia de reinserción social y certificaciones. \$83.00; y
+e) Constancia de reinserción social y certificaciones. \$83.00; y
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Prelibertad. \$164.00
+f) Prelibertad. \$164.00
 
 ###### Artículo 118.
 
 Los servicios prestados en materia de Transporte y Tránsito, por concepto de:
 
-Por expedición de licencia de manejo, incluido el examen médico para tal efecto:
+I. Por expedición de licencia de manejo, incluido el examen médico para tal efecto:
 
 *[N. DE E. VÉASE TABLA EN EL SUPLEMENTO DEL P.O. DE 31 DE DICIEMBRE DE 2016, PÁGINA 122.]*
 
@@ -3572,51 +3572,51 @@ Por expedición de licencia de manejo, incluido el examen médico para tal efect
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 31 DE DICIEMBRE DE 2022*
 
-Reposición de la licencia de conducir. \$183.00
+II. Reposición de la licencia de conducir. \$183.00
 
 Cuando se solicite la reposición de la licencia de conducir, se expedirá una nueva del mismo tipo, con la misma fecha de emisión y vencimiento que hubiere tenido la licencia original.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 31 DE DICIEMBRE DE 2022*
 
-Examen médico a conductores de vehículos que participen o no, en un hecho de tránsito, aplicándose:
+III. Examen médico a conductores de vehículos que participen o no, en un hecho de tránsito, aplicándose:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Etílico. \$246.00
+a) Etílico. \$246.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Toxicológico. \$493.00
+b) Toxicológico. \$493.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Expedición de permiso provisional de manejo para mayores de 16 años y menores de 18 años incluido certificado médico, hasta por 90 días: \$164.00
+IV. Expedición de permiso provisional de manejo para mayores de 16 años y menores de 18 años incluido certificado médico, hasta por 90 días: \$164.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Vehículo depositado en los recintos de tránsito, por día: \$42.00
+V. Vehículo depositado en los recintos de tránsito, por día: \$42.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Gafetes para operadores del servicio público: \$493.00
+VI. Gafetes para operadores del servicio público: \$493.00
 
-Por servicio de grúa:
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
-Arrastre. \$410.00
+VII. Por servicio de grúa:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Alcoholímetro. \$686.00
+a) Arrastre. \$410.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Arrastre resto del Estado. \$440.00
+b) Alcoholímetro. \$686.00
 
-Expedición de permiso para circular sin placas:
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Por 5 días:
+c) Arrastre resto del Estado. \$440.00
+
+VIII. Expedición de permiso para circular sin placas:
+
+a) Por 5 días:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
@@ -3624,7 +3624,7 @@ Por 5 días:
 
 2\. (DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
 
-Por 10 días:
+b) Por 10 días:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
@@ -3632,7 +3632,7 @@ Por 10 días:
 
 2\. (DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
 
-Por 15 días:
+c) Por 15 días:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
@@ -3640,7 +3640,7 @@ Por 15 días:
 
 2\. (DEROGADO, P.O. 31 DE DICIEMBRE DE 2018)
 
-Por treinta días:
+d) Por treinta días:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
@@ -3650,33 +3650,33 @@ Por treinta días:
 
 Los permisos expedidos no podrán otorgarse por más de 30 días naturales.
 
-Permiso para carga y descarga:
+IX. Permiso para carga y descarga:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Por un día: \$246.00
+a) Por un día: \$246.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Por treinta días: \$903.00
+b) Por treinta días: \$903.00
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 31 DE DICIEMBRE DE 2018*
 
-Permiso por el uso de cristales polarizados con una luminosidad al 75% en vehículos de uso particular:
+X. Permiso por el uso de cristales polarizados con una luminosidad al 75% en vehículos de uso particular:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
-Por noventa días: \$440.00
+a) Por noventa días: \$440.00
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
-Por ciento ochenta días: \$880.00
+b) Por ciento ochenta días: \$880.00
 
 Quedan exentos del pago establecido en la fracción inmediata anterior, los conductores que por razones médicas o de seguridad requieran de utilizar un polarizado en mayor grado al señalado anteriormente.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2023*
 
-Constancia de vigencia o de existencia de licencia de conducir. \$330.00
+XI. Constancia de vigencia o de existencia de licencia de conducir. \$330.00
 
 ###### Artículo 119.
 
@@ -3690,65 +3690,65 @@ Por la evaluación y emisión del dictamen de impacto ambiental:
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Informe preventivo. \$6,720.00
+I. Informe preventivo. \$6,720.00
 
-Estudio de Impacto Ambiental tipo General:
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
-
-Con nivel de impacto bajo. \$8,820.00
+II. Estudio de Impacto Ambiental tipo General:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Con nivel de impacto medio. \$9,030.00
+a) Con nivel de impacto bajo. \$8,820.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Con nivel de impacto alto. \$10,290.00
-
-Estudio de Impacto Ambiental tipo Intermedio:
+b) Con nivel de impacto medio. \$9,030.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Con nivel de impacto bajo. \$11,445.00
+c) Con nivel de impacto alto. \$10,290.00
+
+III. Estudio de Impacto Ambiental tipo Intermedio:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Con nivel de impacto medio. \$14,595.00
+a) Con nivel de impacto bajo. \$11,445.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Con nivel de impacto alto. \$20,370.00
-
-Estudio de Impacto Ambiental Específico:
+b) Con nivel de impacto medio. \$14,595.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Con nivel de impacto bajo. \$22,050.00
+c) Con nivel de impacto alto. \$20,370.00
+
+IV. Estudio de Impacto Ambiental Específico:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Con nivel de impacto medio. \$27,510.00
+a) Con nivel de impacto bajo. \$22,050.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Con nivel de impacto alto. \$33,285.00
+b) Con nivel de impacto medio. \$27,510.00
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
+
+c) Con nivel de impacto alto. \$33,285.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Exención de trámite de impacto ambiental. \$5,355.00
+V. Exención de trámite de impacto ambiental. \$5,355.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Ratificación y ampliación de resolución de impacto ambiental. \$3,255.00
+VI. Ratificación y ampliación de resolución de impacto ambiental. \$3,255.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Estudio de riesgo ambiental. \$15,120.00
+VII. Estudio de riesgo ambiental. \$15,120.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Evaluación y resolución de la solicitud de modificación de proyectos autorizados en materia de impacto ambiental. \$6,825.00
+VIII. Evaluación y resolución de la solicitud de modificación de proyectos autorizados en materia de impacto ambiental. \$6,825.00
 
 ###### Artículo 121.
 
@@ -3756,85 +3756,85 @@ Por la prestación de los siguientes servicios:
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Reproducción de material didáctico, ecológico y ambiental. \$21.00 por foja.
+I. Reproducción de material didáctico, ecológico y ambiental. \$21.00 por foja.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Reproducción de material informativo ecológico y ambiental en medio de almacenamiento (USB,
+II. Reproducción de material informativo ecológico y ambiental en medio de almacenamiento (USB,
 
 Disco Compacto o cualquier otro). \$242.00 c/u.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Reproducción de material con información ecológico-ambiental disponible en archivos digitalizados o en medio de almacenamiento
+III. Reproducción de material con información ecológico-ambiental disponible en archivos digitalizados o en medio de almacenamiento
 
 (USB, CD y otros) \$504.00 c/u.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Información de Planos con información ecológico-ambiental. \$2,174.00 c/u.
+IV. Información de Planos con información ecológico-ambiental. \$2,174.00 c/u.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Reproducción de planos con información ecológico-ambiental. \$1,339.00 c/u.
+V. Reproducción de planos con información ecológico-ambiental. \$1,339.00 c/u.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Asesoría, capacitación y materiales sobre ecología y medio ambiente, por cada hora. \$1,838.00
+VI. Asesoría, capacitación y materiales sobre ecología y medio ambiente, por cada hora. \$1,838.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Registro en el Padrón de Prestadores de
+VII. Registro en el Padrón de Prestadores de
 
 Servicio Ecológico y Ambiental \$3,014.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Reproducción en plotter. \$1,428.00
+VIII. Reproducción en plotter. \$1,428.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Autorización por simulacro de incendio. \$1,428.00
+IX. Autorización por simulacro de incendio. \$1,428.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Registro de generadores de residuos de manejo especial. \$5,145.00
+X. Registro de generadores de residuos de manejo especial. \$5,145.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Trámite de certificación ambiental. \$4,200.00
+XI. Trámite de certificación ambiental. \$4,200.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Renovación de Registro de Generadores de Residuos de Manejo Especial \$ 4,095.00
+XII. Renovación de Registro de Generadores de Residuos de Manejo Especial \$ 4,095.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Opinión técnica. \$2,835.00
+XIII. Opinión técnica. \$2,835.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Licencia Ambiental de Operación. \$3,045.00
+XIV. Licencia Ambiental de Operación. \$3,045.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Expedición de copias certificadas de documentos tamaño carta, por cada foja. \$17.00
+XV. Expedición de copias certificadas de documentos tamaño carta, por cada foja. \$17.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Evaluación y Resolución de Plan de Manejo de Residuos de Manejo Especial de Pequeño
+XVI. Evaluación y Resolución de Plan de Manejo de Residuos de Manejo Especial de Pequeño
 
 Generador (dos años) \$2,048.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Evaluación y Resolución de Plan de Manejo de Residuos de Manejo Especial de Gran
+XVII. Evaluación y Resolución de Plan de Manejo de Residuos de Manejo Especial de Gran
 
 Generador (dos años). \$5,880.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Modificación de Categoría para los
+XVIII. Modificación de Categoría para los
 
 Generadores de Residuos de Manejo
 
@@ -3842,11 +3842,11 @@ Especial (dos años). \$525.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Modificación del Plan de Manejo de Gran Generador. \$399.00
+XIX. Modificación del Plan de Manejo de Gran Generador. \$399.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Certificación de material con información
+XX. Certificación de material con información
 
 Ecológico-Ambiental disponible en archivos digitalizados o en medio de almacenamiento
 
@@ -3854,23 +3854,23 @@ Ecológico-Ambiental disponible en archivos digitalizados o en medio de almacena
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Constancia de liberación de condicionantes por cumplimiento del resolutivo de impacto ambiental. \$2,625.00
+XXI. Constancia de liberación de condicionantes por cumplimiento del resolutivo de impacto ambiental. \$2,625.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Oficio designación de procedimiento al que debe someterse la obra \$210.00
+XXII. Oficio designación de procedimiento al que debe someterse la obra \$210.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Oficio de autorización por el proceso de exploración para un banco de materiales \$1,050.00
+XXIII. Oficio de autorización por el proceso de exploración para un banco de materiales \$1,050.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Oficio de autorización provisional de tres meses, para la extracción de minerales no metálicos. \$2,100.00
+XXIV. Oficio de autorización provisional de tres meses, para la extracción de minerales no metálicos. \$2,100.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Listado de bancos de materiales por Municipio y Estado. \$1,050.00
+XXV. Listado de bancos de materiales por Municipio y Estado. \$1,050.00
 
 ###### Artículo 121 BIS.
 
@@ -3880,23 +3880,23 @@ Por uso o goce temporal de las salas audiovisuales del Ecoparque Centenario Toma
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Sala de Centro de Educación Ambiental: \$3,465.00
+a) Sala de Centro de Educación Ambiental: \$3,465.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Sala de uso múltiple: \$2,782.00
+b) Sala de uso múltiple: \$2,782.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Sala de Juntas: \$1,113.00
+c) Sala de Juntas: \$1,113.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Plaza Cívica: \$630.00
+d) Plaza Cívica: \$630.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Plaza del lago: \$630.00
+e) Plaza del lago: \$630.00
 
 ###### Artículo 121 TER.
 
@@ -3906,11 +3906,11 @@ Por recorrido a casa de la tierra.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Presentaciones casa de la tierra por persona. \$22.00
+a) Presentaciones casa de la tierra por persona. \$22.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Presentaciones casa de la tierra por personas con discapacidad y adultos mayores \$12.00
+b) Presentaciones casa de la tierra por personas con discapacidad y adultos mayores \$12.00
 
 ###### Artículo 122.
 
@@ -3944,73 +3944,73 @@ Ratificación o certificación de firmas de contratos o actos jurídicos privado
 
 Las copias certificadas, constancias y certificaciones de cualquier naturaleza que expidan las autoridades judiciales o administrativas, se recaudarán conforme a las cuotas siguientes:
 
-La primera foja relativa a asuntos correspondientes:
+I. La primera foja relativa a asuntos correspondientes:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Al año en curso. \$83.00
+a) Al año en curso. \$83.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Al año anterior. \$164.00
+b) Al año anterior. \$164.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-A más de dos años anteriores. \$246.00
+c) A más de dos años anteriores. \$246.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Por cada foja excedente correspondiente a asuntos de cualquier año. \$13.00
+d) Por cada foja excedente correspondiente a asuntos de cualquier año. \$13.00
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2023*
 
-Constancia de registro de mandamientos judiciales. \$169.00
+II. Constancia de registro de mandamientos judiciales. \$169.00
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2023*
 
-Actas que se expidan en los kioscos de servicios electrónicos de Gobierno del Estado, su costo será el que corresponda al considerado en el inciso g) fracción II del artículo 96 de esta Ley.
+III. Actas que se expidan en los kioscos de servicios electrónicos de Gobierno del Estado, su costo será el que corresponda al considerado en el inciso g) fracción II del artículo 96 de esta Ley.
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2018*
 
-Servicio de Expedición de Impresos Oficiales en formas valoradas y papel especial para:
+IV. Servicio de Expedición de Impresos Oficiales en formas valoradas y papel especial para:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
-Formato de actas de registro civil. \$11.00
+a) Formato de actas de registro civil. \$11.00
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
-Asentamiento de actos de registro civil, cada juego. \$22.00
+b) Asentamiento de actos de registro civil, cada juego. \$22.00
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
-Asentamiento de escritura pública. \$4.50
+c) Asentamiento de escritura pública. \$4.50
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
-Otras formas impresas, cada una. \$4.50
+d) Otras formas impresas, cada una. \$4.50
 
-(DEROGADO, P.O. 28 DE DICIEMBRE DE 2019)
-
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
-
-Servicio y expedición de juego de 150 fojas de protocolo notarial abierto. \$821.00
+e) (DEROGADO, P.O. 28 DE DICIEMBRE DE 2019)
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
-Servicio y expedición de formas de solicitud para inicio, renovación, cambio de domicilio, cambio de giro o transferencia del derecho de licencia, de establecimientos con venta de bebidas alcohólicas. \$11.00
+f) Servicio y expedición de juego de 150 fojas de protocolo notarial abierto. \$821.00
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
-Servicio de impresión de formas para permisos provisionales para circular sin placas. \$83.00
+g) Servicio y expedición de formas de solicitud para inicio, renovación, cambio de domicilio, cambio de giro o transferencia del derecho de licencia, de establecimientos con venta de bebidas alcohólicas. \$11.00
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
-Servicio y expedición de hologramas y certificados para Centros de Verificación. \$109.00
+h) Servicio de impresión de formas para permisos provisionales para circular sin placas. \$83.00
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
 
-Servicio y expedición de hoja de rechazo para Centros de Verificación. \$42.00
+i) Servicio y expedición de hologramas y certificados para Centros de Verificación. \$109.00
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2023*
+
+j) Servicio y expedición de hoja de rechazo para Centros de Verificación. \$42.00
 
 ###### Artículo 128.
 
@@ -4022,49 +4022,49 @@ Los servicios que prestan las dependencias y entidades de la Administración Pú
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Por la expedición de copia simple por hoja. \$1.30
+I. Por la expedición de copia simple por hoja. \$1.30
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Por la expedición de copia certificada por hoja. \$2.10
+II. Por la expedición de copia certificada por hoja. \$2.10
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Por la expedición de copia a color por hoja. \$2.10
+III. Por la expedición de copia a color por hoja. \$2.10
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Por cada hoja enviada por internet que contenga la información requerida. \$2.10
+IV. Por cada hoja enviada por internet que contenga la información requerida. \$2.10
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Por cada hoja transferida a un medio de almacenamiento (USB, Disco Compacto o cualquier otro), que contenga la información requerida. \$2.10
+V. Por cada hoja transferida a un medio de almacenamiento (USB, Disco Compacto o cualquier otro), que contenga la información requerida. \$2.10
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Por expedición de copia simple de planos por metro de papel cuadrado. \$75.00
+VI. Por expedición de copia simple de planos por metro de papel cuadrado. \$75.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Por expedición de copia certificada de planos por metro cuadrado de papel. \$100.00.
+VII. Por expedición de copia certificada de planos por metro cuadrado de papel. \$100.00.
 
-Cuando se requiera el envío de información a través del Servicio Postal Mexicano o empresas privadas de mensajería, además del costo que se cause por la expedición de las copias que refiere el presente artículo, dicho envío tendrá un costo de:
+VIII. Cuando se requiera el envío de información a través del Servicio Postal Mexicano o empresas privadas de mensajería, además del costo que se cause por la expedición de las copias que refiere el presente artículo, dicho envío tendrá un costo de:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Por conducto del Servicio Postal Mexicano. \$83.00
+a) Por conducto del Servicio Postal Mexicano. \$83.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-A través de empresas privadas de mensajería para envío estatal. \$246.00
+b) A través de empresas privadas de mensajería para envío estatal. \$246.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-A través de empresas privadas de mensajería para envío nacional. \$574.00
+c) A través de empresas privadas de mensajería para envío nacional. \$574.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-A través de empresas privadas de mensajería para envío al extranjero. \$821.00
+d) A través de empresas privadas de mensajería para envío al extranjero. \$821.00
 
 Los mismos importes y tarifas serán aplicables por la expedición de los documentos físicos o que en medio magnético u óptico realicen los Poderes Legislativo y Judicial y que le sean solicitados en materia de acceso a la información pública. Lo anterior sin perjuicio de las exenciones o no causación de derechos que por estos conceptos se encuentren previstas en otras leyes.
 
@@ -4080,11 +4080,11 @@ Por los servicios que presta el Organismo Regularizador de la Tenencia de la Tie
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Expedición de títulos y escrituras privadas de propiedad, respecto del Programa Estatal de regularización de la Tenencia de la Tierra Urbana. \$3,775.00, y
+I. Expedición de títulos y escrituras privadas de propiedad, respecto del Programa Estatal de regularización de la Tenencia de la Tierra Urbana. \$3,775.00, y
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Expedición de documentos privados individuales para la obtención del dominio pleno de los inmuebles sujetos al régimen de fraccionamientos rurales. \$3,775.00
+II. Expedición de documentos privados individuales para la obtención del dominio pleno de los inmuebles sujetos al régimen de fraccionamientos rurales. \$3,775.00
 
 #### Capítulo DÉCIMO CUARTO · Servicios Otorgados por Organismos Descentralizados Integrantes de la Administración Pública
 
@@ -4110,17 +4110,17 @@ Los Derechos pagados a Organismos Descentralizado (sic) Integrantes de la Admini
 
 Son productos los ingresos que obtiene el Estado por las actividades que desarrolle en sus funciones de derecho privado, así como por el uso, explotación o aprovechamiento de los bienes que constituyen su patrimonio, tales como:
 
-Arrendamientos, adjudicaciones, enajenaciones, explotación, uso y aprovechamiento de bienes muebles e inmuebles propiedad del Estado, conforme a lo estipulado en las concesiones, contratos, convenios y disposiciones legales relativas;
+I. Arrendamientos, adjudicaciones, enajenaciones, explotación, uso y aprovechamiento de bienes muebles e inmuebles propiedad del Estado, conforme a lo estipulado en las concesiones, contratos, convenios y disposiciones legales relativas;
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
+II. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
 
-De capitales y valores del Estado, sus rendimientos;
+III. De capitales y valores del Estado, sus rendimientos;
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
+IV. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
+V. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
+VI. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
 
 ###### Artículo 136.
 
@@ -4174,11 +4174,11 @@ Los contribuyentes sujetos al pago del Impuesto Adicional para la Infraestructur
 
 Los ingresos que se obtengan de la recaudación del Impuesto establecido en el Capítulo Séptimo Sección I del Título Segundo de esta Ley, se destinarán prioritariamente a:
 
-La inversión en infraestructura física, incluyendo la construcción, reconstrucción, ampliación, mantenimiento y conservación de infraestructura; así como la adquisición de bienes para el equipamiento de las obras generadas o adquiridas; infraestructura hidroagrícola, y hasta un 3 por ciento del costo del programa o proyecto programado en el ejercicio fiscal correspondiente, para gastos indirectos por concepto de realización de estudios, elaboración y evaluación de proyectos, supervisión y control de estas obras de infraestructura; entendiéndose como tal la establecida en el artículo 2 fracción XXI de la Ley de Obligaciones y Empréstitos y Deuda Pública;
+I. La inversión en infraestructura física, incluyendo la construcción, reconstrucción, ampliación, mantenimiento y conservación de infraestructura; así como la adquisición de bienes para el equipamiento de las obras generadas o adquiridas; infraestructura hidroagrícola, y hasta un 3 por ciento del costo del programa o proyecto programado en el ejercicio fiscal correspondiente, para gastos indirectos por concepto de realización de estudios, elaboración y evaluación de proyectos, supervisión y control de estas obras de infraestructura; entendiéndose como tal la establecida en el artículo 2 fracción XXI de la Ley de Obligaciones y Empréstitos y Deuda Pública;
 
-Como fuente de financiamiento para su aportación en convenios de coordinación, reasignación o pari passu con el Gobierno Federal, siempre y cuando su destino sea lo establecido en la fracción anterior;
+II. Como fuente de financiamiento para su aportación en convenios de coordinación, reasignación o pari passu con el Gobierno Federal, siempre y cuando su destino sea lo establecido en la fracción anterior;
 
-Al saneamiento financiero, a través de la amortización de la deuda pública, expresada como una reducción al saldo registrado al 31 de diciembre del año inmediato anterior, siempre y cuando su contratación provenga de conceptos establecidos en la fracción I de este artículo.
+III. Al saneamiento financiero, a través de la amortización de la deuda pública, expresada como una reducción al saldo registrado al 31 de diciembre del año inmediato anterior, siempre y cuando su contratación provenga de conceptos establecidos en la fracción I de este artículo.
 
 **Transitorio QUINTO.**
 
@@ -4198,9 +4198,9 @@ Los recursos obtenidos por el importe que represente el incremento en la recauda
 
 Para los efectos del presente artículo, se entenderá lo siguiente:
 
-Incremento de la recaudación será la diferencia de los ingresos observados del ejercicio 2017 con relación a 2016, del citado impuesto.
+I. Incremento de la recaudación será la diferencia de los ingresos observados del ejercicio 2017 con relación a 2016, del citado impuesto.
 
-Saneamiento Financiero serán los recursos que se destinen a la disminución de pasivos, considerándose entre otros los establecidos en el artículo 90 de esta Ley, los de carácter fiscal, instituciones de seguridad social, proveedores, entre otros, expresada como una reducción al saldo registrado al 31 de diciembre del año inmediato anterior, asimismo, podrán realizarse otras acciones de saneamiento financiero, siempre y cuando se acredite un impacto favorable en la fortaleza de las finanzas de la Universidad Autónoma de Zacatecas.
+II. Saneamiento Financiero serán los recursos que se destinen a la disminución de pasivos, considerándose entre otros los establecidos en el artículo 90 de esta Ley, los de carácter fiscal, instituciones de seguridad social, proveedores, entre otros, expresada como una reducción al saldo registrado al 31 de diciembre del año inmediato anterior, asimismo, podrán realizarse otras acciones de saneamiento financiero, siempre y cuando se acredite un impacto favorable en la fortaleza de las finanzas de la Universidad Autónoma de Zacatecas.
 
 COMUNÍQUESE AL EJECUTIVO DEL ESTADO PARA SU PROMULGACIÓN Y PUBLICACIÓN.
 
@@ -4302,9 +4302,9 @@ Para efectos del artículo 101-Bis del Código Fiscal del Estado de Zacatecas y 
 
 Las personas físicas, morales o unidades económicas, que se encuentren en los supuestos establecidos en los artículos 101-Bis y 101-Ter, del Código Fiscal del Estado de Zacatecas y sus Municipios, tendrán la opción de presentar el dictamen correspondiente al ejercicio fiscal 2019, con base en los plazos siguientes:
 
-Presentar aviso a través de los medios y formas que establezca la Secretaría, mediante las reglas de carácter general, a más tardar el último día del mes de mayo.
+I. Presentar aviso a través de los medios y formas que establezca la Secretaría, mediante las reglas de carácter general, a más tardar el último día del mes de mayo.
 
-El dictamen a que se refiere el artículo 101 Bis de este Código y la documentación que se señala en el artículo 101 Nonies del mismo, se deberá presentar a través de los medios y formas que establezca la Secretaría, mediante reglas de carácter general, a más tardar el día 30 del mes de septiembre del ejercicio siguiente al cierre del periodo a dictaminar, por los contribuyentes obligados a dictaminar y aquellos que hayan optado por dictaminar el cumplimiento de sus obligaciones.
+II. El dictamen a que se refiere el artículo 101 Bis de este Código y la documentación que se señala en el artículo 101 Nonies del mismo, se deberá presentar a través de los medios y formas que establezca la Secretaría, mediante reglas de carácter general, a más tardar el día 30 del mes de septiembre del ejercicio siguiente al cierre del periodo a dictaminar, por los contribuyentes obligados a dictaminar y aquellos que hayan optado por dictaminar el cumplimiento de sus obligaciones.
 
 **Artículo QUINTO.**
 

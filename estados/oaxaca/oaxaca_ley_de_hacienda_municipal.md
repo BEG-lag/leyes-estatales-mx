@@ -81,19 +81,19 @@ III La posesión de predios ejidales y comunales y sus construcciones adheridas.
 
 IV La posesión de predios urbanos y rústicos en los casos siguientes:
 
-Cuando no exista propietario.
+a) Cuando no exista propietario.
 
 *REFORMADO, P.O. 9 DE MAYO DE 2015*
 
-Cuando el propietario no esté definido o el derecho de propiedad sea controvertible;
+b) Cuando el propietario no esté definido o el derecho de propiedad sea controvertible;
 
-Cuando el predio estuviera substraído a la posesión del propietario, por causa ajena a su voluntad.
+c) Cuando el predio estuviera substraído a la posesión del propietario, por causa ajena a su voluntad.
 
-Cuando se deriva de contratos de promesa de venta, con reserva de dominio, y de promesa de venta o venta de certificados de participación inmobiliaria, de vivienda de simple uso o de cualquier otro título similar que autorice la ocupación material del inmueble y que origine algún derecho posesorio, aún cuando los mencionados contratos, certificados o títulos, se hayan celebrado u obtenido con motivo de operaciones de fideicomiso.
+d) Cuando se deriva de contratos de promesa de venta, con reserva de dominio, y de promesa de venta o venta de certificados de participación inmobiliaria, de vivienda de simple uso o de cualquier otro título similar que autorice la ocupación material del inmueble y que origine algún derecho posesorio, aún cuando los mencionados contratos, certificados o títulos, se hayan celebrado u obtenido con motivo de operaciones de fideicomiso.
 
-Cuando exista desmembración de la propiedad, de manera que una persona tenga la nuda propiedad y otras el usufructo.
+e) Cuando exista desmembración de la propiedad, de manera que una persona tenga la nuda propiedad y otras el usufructo.
 
-Cuando la ejerzan los particulares sobre inmuebles propiedad de la federación, estado, municipios y organismos descentralizados y sujetos a exención.
+f) Cuando la ejerzan los particulares sobre inmuebles propiedad de la federación, estado, municipios y organismos descentralizados y sujetos a exención.
 
 *REFORMADA, P.O. 24 DE SEPTIEMBRE DE 1994*
 
@@ -133,7 +133,7 @@ VII Las personas físicas y morales que por cualquier título se encuentren en p
 
 La base para fijar el impuesto predial será el mayor de los siguientes valores:
 
-\- El valor catastral.
+I). - El valor catastral.
 
 II).- El valor declarado por el contribuyente.
 
@@ -159,9 +159,9 @@ La tasa inicial del impuesto que corresponda pagar a los propietarios o poseedor
 
 Los efectos de este artículo no serán aplicables:
 
-(DEROGADO, P.O. 9 DE MAYO DE 2015)
+a) (DEROGADO, P.O. 9 DE MAYO DE 2015)
 
-A los predios no edificados que formen parte de una unidad comercial o industrial.
+b) A los predios no edificados que formen parte de una unidad comercial o industrial.
 
 ###### Artículo 10.
 
@@ -217,7 +217,7 @@ VIII Los albaceas de la sucesión hasta en tanto no se adjudiquen los bienes a l
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 2000*
 
-La Federación, Estado y Municipios que por cualquier título hayan concedido la posesión a entidades paraestatales o personas físicas y morales de los bienes del dominio público, para fines administrativos o propósitos distintos a los de su objeto.
+IX. La Federación, Estado y Municipios que por cualquier título hayan concedido la posesión a entidades paraestatales o personas físicas y morales de los bienes del dominio público, para fines administrativos o propósitos distintos a los de su objeto.
 
 ###### Artículo 15.
 
@@ -527,9 +527,9 @@ Para efectos del párrafo anterior, deberán proporcionar, cuando lo solicite el
 
 Además tendrán las siguientes obligaciones:
 
-Deberán presentar a la autoridad municipal correspondiente, para su sello y antes del inicio de la venta, los comprobantes que permitan participar en los eventos los cuales deberán estar enumerados progresivamente y contendrán el nombre de la persona física o moral o institución que organice el evento, el importe del boleto, la identificación del o los números claves de participación, lugar y fecha de celebración del evento, así como la descripción de los premios a ganar.
+I. Deberán presentar a la autoridad municipal correspondiente, para su sello y antes del inicio de la venta, los comprobantes que permitan participar en los eventos los cuales deberán estar enumerados progresivamente y contendrán el nombre de la persona física o moral o institución que organice el evento, el importe del boleto, la identificación del o los números claves de participación, lugar y fecha de celebración del evento, así como la descripción de los premios a ganar.
 
-Una vez celebrado el evento de que se trate, entregarán a la autoridad municipal correspondiente los comprobantes no vendidos.
+II. Una vez celebrado el evento de que se trate, entregarán a la autoridad municipal correspondiente los comprobantes no vendidos.
 
 La autoridad municipal estará facultada para intervenir durante el desarrollo de la rifa, lotería, sorteo o concurso atendiendo a las formalidades señaladas en el Código Fiscal Municipal del Estado de Oaxaca.
 
@@ -585,27 +585,27 @@ El impuesto sobre diversiones y espectáculos públicos se causará y pagará ap
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2000*
 
-Tratándose de teatros y circos, el 4% por cada función sobre los ingresos brutos originados por el espectáculo, en todas las localidades, la cual invariablemente no deberá de exceder del 8% conjuntamente con el Estado conforme al Anexo 5 al Convenio de Adhesión al Sistema Nacional de Coordinación Fiscal.
+I. Tratándose de teatros y circos, el 4% por cada función sobre los ingresos brutos originados por el espectáculo, en todas las localidades, la cual invariablemente no deberá de exceder del 8% conjuntamente con el Estado conforme al Anexo 5 al Convenio de Adhesión al Sistema Nacional de Coordinación Fiscal.
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 1999*
 
-Para el caso de ferias y demás espectáculos públicos análogos, el 6% sobre los ingresos brutos;
+II. Para el caso de ferias y demás espectáculos públicos análogos, el 6% sobre los ingresos brutos;
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 1999*
 
-Tratándose de box, lucha libre y super libre, así como otros eventos deportivos similares, 6% sobre los ingresos brutos;
+III. Tratándose de box, lucha libre y super libre, así como otros eventos deportivos similares, 6% sobre los ingresos brutos;
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 1999*
 
-Para el caso de bailes, presentaciones de artistas, kermesses y otras distracciones de esta naturaleza, 6% sobre los ingresos brutos originados por los espectadores o concurrentes a esta clase de eventos;
+IV. Para el caso de bailes, presentaciones de artistas, kermesses y otras distracciones de esta naturaleza, 6% sobre los ingresos brutos originados por los espectadores o concurrentes a esta clase de eventos;
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 1999*
 
-Tratándose de ferias populares, regionales, agrícolas ganaderas e industriales, por lo que se refiere a los espectáculos que se establezcan en ellas, 6% sobre los ingresos brutos; y,
+V. Tratándose de ferias populares, regionales, agrícolas ganaderas e industriales, por lo que se refiere a los espectáculos que se establezcan en ellas, 6% sobre los ingresos brutos; y,
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 1999*
 
-En cualquier otra diversión o evento similar no especificados en las fracciones anteriores, 6% sobre los ingresos brutos.
+VI. En cualquier otra diversión o evento similar no especificados en las fracciones anteriores, 6% sobre los ingresos brutos.
 
 *ADICIONADO CON EL ARTICULO QUE LO INTEGRA, P.O. 30 DE DICIEMBRE DE 1999*
 
@@ -619,9 +619,9 @@ Tratándose de eventos esporádicos, el impuesto deberá ser pagado inmediatamen
 
 En los casos de eventos de permanencia, el pago del impuesto deberá realizarse en forma semanal. Para estos efectos, se consideran:
 
-Eventos esporádicos, aquellos cuya duración sea inferior a 24 horas.
+I. Eventos esporádicos, aquellos cuya duración sea inferior a 24 horas.
 
-Eventos de permanencia, aquellos cuya duración sea superior a 24 horas.
+II. Eventos de permanencia, aquellos cuya duración sea superior a 24 horas.
 
 El entero del impuesto causado con motivo de la celebración de eventos calificados como esporádicos, se hará en efectivo que se entregará al o a los interventores que al efecto designe la Tesorería Municipal.
 
@@ -637,29 +637,29 @@ DE LAS OBLIGACIONES
 
 Los sujetos obligados al pago de este impuesto, tendrán a su cargo, además de las que específicamente se consignan en este Ordenamiento, las siguientes obligaciones:
 
-Previa la realización del evento, solicitar por escrito, con diez días hábiles de anticipación a la celebración del evento, la autorización de la Tesorería Municipal debiendo proporcionar los siguientes datos:
+I. Previa la realización del evento, solicitar por escrito, con diez días hábiles de anticipación a la celebración del evento, la autorización de la Tesorería Municipal debiendo proporcionar los siguientes datos:
 
-\- Nombre, domicilio y en su caso, número de Registro en el Padrón Estatal de Contribuyentes o el número de Clave del Registro Federal de Contribuyentes, de quien promueva, organice o explote la diversión o espectáculo público, para cuya realización se solicita la autorización;
+a). - Nombre, domicilio y en su caso, número de Registro en el Padrón Estatal de Contribuyentes o el número de Clave del Registro Federal de Contribuyentes, de quien promueva, organice o explote la diversión o espectáculo público, para cuya realización se solicita la autorización;
 
-\- Clase o naturaleza de la diversión o espectáculo;
+b). - Clase o naturaleza de la diversión o espectáculo;
 
-\- Ubicación del inmueble o predio en que se va a efectuar, y nombre del propietario o poseedor del mismo. En su defecto, los datos y documentos suficientes que permiten identificar con toda precisión, el lugar en que se llevará a cabo la diversión o espectáculos;
+c). - Ubicación del inmueble o predio en que se va a efectuar, y nombre del propietario o poseedor del mismo. En su defecto, los datos y documentos suficientes que permiten identificar con toda precisión, el lugar en que se llevará a cabo la diversión o espectáculos;
 
-\- Hora señalada para que principie el evento; y,
+d). - Hora señalada para que principie el evento; y,
 
-\- Número de localidades de cada clase que haya en el local destinado al evento y su precio unitario al público.
+e). - Número de localidades de cada clase que haya en el local destinado al evento y su precio unitario al público.
 
 Cualquier modificación a los datos señalados en la fracción anterior e incisos que anteceden, deberá comunicarse por escrito a la Tesorería Municipal dentro de los tres días hábiles anteriores a la fecha de la celebración del evento, si la causa que originare dicha modificación se presentare.
 
-Una vez concedida la autorización, los sujetos obligados deberán forzosamente:
+II. Una vez concedida la autorización, los sujetos obligados deberán forzosamente:
 
-\- Presentar a la Tesorería Municipal que corresponda, la emisión total de los boletos de entrada, a más tardar un día hábil anterior al de la realización del evento autorizado, a fin de que sean sellados por dicha autoridad.
+a). - Presentar a la Tesorería Municipal que corresponda, la emisión total de los boletos de entrada, a más tardar un día hábil anterior al de la realización del evento autorizado, a fin de que sean sellados por dicha autoridad.
 
-\- Entregar a la Tesorería Municipal, dentro del término a que se refiere el inciso anterior, los programas del espectáculo.
+b). - Entregar a la Tesorería Municipal, dentro del término a que se refiere el inciso anterior, los programas del espectáculo.
 
-\- Respetar los programas y precios dados a conocer al público, los que no podrán ser modificados, a menos que se dé aviso a la Tesorería Municipal y se recabe nueva autorización antes de la realización del evento; y,
+c). - Respetar los programas y precios dados a conocer al público, los que no podrán ser modificados, a menos que se dé aviso a la Tesorería Municipal y se recabe nueva autorización antes de la realización del evento; y,
 
-\- Previo la realización del evento, garantizar el interés fiscal, en los términos que al efecto dispone el Código Fiscal Municipal.
+d). - Previo la realización del evento, garantizar el interés fiscal, en los términos que al efecto dispone el Código Fiscal Municipal.
 
 *ADICIONADO CON EL ARTICULO QUE LO INTEGRA, P.O. 30 DE DICIEMBRE DE 1999*
 
@@ -673,23 +673,23 @@ A fin de constatar los ingresos base de este impuesto, la Tesorería Municipal d
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 1999*
 
-La orden de intervención se notificará al sujeto de la contribución en el domicilio en donde se realice el espectáculo sujetándose a las formalidades previstas para las visitas en el Código Fiscal Municipal del Estado de Oaxaca.
+I. La orden de intervención se notificará al sujeto de la contribución en el domicilio en donde se realice el espectáculo sujetándose a las formalidades previstas para las visitas en el Código Fiscal Municipal del Estado de Oaxaca.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2000*
 
-El sujeto obligado, su representante legal o apoderado legal, estará presente durante la celebración del evento y en caso de no hacerlo, el interventor o interventores practicarán la diligencia con quien se encuentre; levantando acta circunstanciada en la que se asentarán los hechos u omisiones conocidos por el interventor, en presencia de dos testigos designados por la persona con quien se entienda la diligencia o en su ausencia o ante su negativa, se nombrarán por el interventor o interventores mencionados.
+II. El sujeto obligado, su representante legal o apoderado legal, estará presente durante la celebración del evento y en caso de no hacerlo, el interventor o interventores practicarán la diligencia con quien se encuentre; levantando acta circunstanciada en la que se asentarán los hechos u omisiones conocidos por el interventor, en presencia de dos testigos designados por la persona con quien se entienda la diligencia o en su ausencia o ante su negativa, se nombrarán por el interventor o interventores mencionados.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2000*
 
-El interventor procederá a contabilizar los ingresos que por boletos vendidos obtenga el sujeto obligado, así como los ingresos por expendio de bebidas alcohólicas que se realicen durante el evento; procediendo a emitir la liquidación de impuesto correspondiente, cuyo importe deberá ser cubierto al término del evento al interventor quien expedirá el recibo oficial que ampare el pago.
+III. El interventor procederá a contabilizar los ingresos que por boletos vendidos obtenga el sujeto obligado, así como los ingresos por expendio de bebidas alcohólicas que se realicen durante el evento; procediendo a emitir la liquidación de impuesto correspondiente, cuyo importe deberá ser cubierto al término del evento al interventor quien expedirá el recibo oficial que ampare el pago.
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 1999*
 
-En caso que no se cubra el impuesto que se haya liquidado en términos del inciso anterior, el interventor estará facultado para proceder a embargar precautoriamente bienes suficientes del sujeto de la contribución que garanticen el crédito, sujetándose para tal efecto a las formalidades que establece el Código Fiscal Municipal del Estado de Oaxaca.
+IV. En caso que no se cubra el impuesto que se haya liquidado en términos del inciso anterior, el interventor estará facultado para proceder a embargar precautoriamente bienes suficientes del sujeto de la contribución que garanticen el crédito, sujetándose para tal efecto a las formalidades que establece el Código Fiscal Municipal del Estado de Oaxaca.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2000*
 
-Los organizadores, promotores o representantes de las empresas de diversiones y espectáculos públicos, están obligados a permitir que el personal comisionado por la Tesorería Municipal, desempeñe adecuadamente sus funciones; así como a proporcionarles cualquier documentación o datos que requieran para el desempeño de las mismas.
+V. Los organizadores, promotores o representantes de las empresas de diversiones y espectáculos públicos, están obligados a permitir que el personal comisionado por la Tesorería Municipal, desempeñe adecuadamente sus funciones; así como a proporcionarles cualquier documentación o datos que requieran para el desempeño de las mismas.
 
 Las autoridades fiscales del Municipio podrán suspender cualquier diversión o espectáculo, cuando quienes lo organicen o exploten se nieguen a permitir que los interventores vigilen la entrada, liquiden o recauden el impuesto, o cuando no se haya cumplido con las obligaciones a que se refiere el artículo 38 N de esta Ley.
 
@@ -785,13 +785,13 @@ V En el caso de usuarios industriales o prestadores de servicios, la periodicida
 
 El pago de este derecho se efectuará:
 
-En los casos de la fracción I del artículo anterior en forma bimestral conforme a las cuotas aplicables que establezcan por metro lineal de frente, las Leyes de Ingresos Municipales respectivas que al efecto propongan los Ayuntamientos a la Legislatura del Estado;
+I. En los casos de la fracción I del artículo anterior en forma bimestral conforme a las cuotas aplicables que establezcan por metro lineal de frente, las Leyes de Ingresos Municipales respectivas que al efecto propongan los Ayuntamientos a la Legislatura del Estado;
 
-En los casos a que se refiere la fracción II del artículo anterior, dentro de los quince días siguientes a la fecha en que el Ayuntamiento concluya la limpieza del predio, conforme a las cuotas aplicables establecidas por metro cuadrado de superficie, en las Leyes de Ingresos Municipales respectivas que al efecto propongan los Ayuntamientos a la Legislatura del Estado;
+II. En los casos a que se refiere la fracción II del artículo anterior, dentro de los quince días siguientes a la fecha en que el Ayuntamiento concluya la limpieza del predio, conforme a las cuotas aplicables establecidas por metro cuadrado de superficie, en las Leyes de Ingresos Municipales respectivas que al efecto propongan los Ayuntamientos a la Legislatura del Estado;
 
-En los casos a que se refiere la fracción III del artículo anterior, el pago se hará bimestralmente conforme a los contratos celebrados entre el ayuntamiento y los particulares para tal efecto y de acuerdo a las cuotas aplicables establecidas en las Leyes de Ingresos Municipales respectivas que al efecto propongan los Ayuntamientos a la Legislatura del Estado;
+III. En los casos a que se refiere la fracción III del artículo anterior, el pago se hará bimestralmente conforme a los contratos celebrados entre el ayuntamiento y los particulares para tal efecto y de acuerdo a las cuotas aplicables establecidas en las Leyes de Ingresos Municipales respectivas que al efecto propongan los Ayuntamientos a la Legislatura del Estado;
 
-En el supuesto previsto en las fracciones IV y V del artículo anterior, en forma bimestral de conformidad con las tarifas aplicables que se establezcan en las Leyes de Ingresos Municipales respectivas que al efecto propongan los Ayuntamientos a la Legislatura del Estado.
+IV. En el supuesto previsto en las fracciones IV y V del artículo anterior, en forma bimestral de conformidad con las tarifas aplicables que se establezcan en las Leyes de Ingresos Municipales respectivas que al efecto propongan los Ayuntamientos a la Legislatura del Estado.
 
 #### Capítulo III · MERCADOS
 
@@ -1027,7 +1027,7 @@ III Las certificaciones y constancias relacionadas con los procesos de índole p
 
 Son objetos de estos derechos:
 
-Los permisos de: Construcción, reconstrucción, ampliación, demolición de inmuebles, de fraccionamientos, construcción de albercas y ruptura de banquetas, empedrados o pavimento, demolición, reparación, excavaciones y rrellenos (sic), remodelación de fachadas de fincas urbanas y bardas en superficies horizontales o verticales.
+I. Los permisos de: Construcción, reconstrucción, ampliación, demolición de inmuebles, de fraccionamientos, construcción de albercas y ruptura de banquetas, empedrados o pavimento, demolición, reparación, excavaciones y rrellenos (sic), remodelación de fachadas de fincas urbanas y bardas en superficies horizontales o verticales.
 
 II La aprobación o revisión de planos de las obras señaladas en la fracción anterior.
 
@@ -1041,13 +1041,13 @@ Son sujetos de estos derechos las personas físicas o morales que soliciten el s
 
 Por los planos de nuevas construcciones y modificaciones se cobrará por cada metro cuadrado de acuerdo con las siguientes categorías:
 
-Primera categoría: Edificios destinados a hoteles, salas de reunión, oficinas, negocios comerciales y residencias que tengan dos o más de las siguientes características: Estructura de concreto reforzado o de acero, muros de ladrillo o similares, lambrín de azulejos, muros interiores aplanados de yeso, pintura de recubrimiento, pisos de granito, mármol o calidad similar y preparación para clima artificial.
+a) Primera categoría: Edificios destinados a hoteles, salas de reunión, oficinas, negocios comerciales y residencias que tengan dos o más de las siguientes características: Estructura de concreto reforzado o de acero, muros de ladrillo o similares, lambrín de azulejos, muros interiores aplanados de yeso, pintura de recubrimiento, pisos de granito, mármol o calidad similar y preparación para clima artificial.
 
-Segunda categoría: Las construcciones de casas-habitación con estructura de concreto reforzado, muros de ladrillo o bloque de concreto, pisos de mosaico de pasta o de granito, estucado interior, lambrín, así como construcciones industriales o bodegas con estructura de concreto reforzado.
+b) Segunda categoría: Las construcciones de casas-habitación con estructura de concreto reforzado, muros de ladrillo o bloque de concreto, pisos de mosaico de pasta o de granito, estucado interior, lambrín, así como construcciones industriales o bodegas con estructura de concreto reforzado.
 
-Tercera categoría: Casas habitación, de tipo económico como edificios o conjuntos multifamiliares, considerados dentro de la categoría denominada de interés social, así como los edificios industriales con estructura de acero o madera y techos de lámina, igualmente las construcciones con cubierta de concreto tipo cascarón.
+c) Tercera categoría: Casas habitación, de tipo económico como edificios o conjuntos multifamiliares, considerados dentro de la categoría denominada de interés social, así como los edificios industriales con estructura de acero o madera y techos de lámina, igualmente las construcciones con cubierta de concreto tipo cascarón.
 
-Cuarta categoría: Construcciones de viviendas o cobertizos de madera tipo provisional.
+d) Cuarta categoría: Construcciones de viviendas o cobertizos de madera tipo provisional.
 
 ###### Artículo 85.
 
@@ -1081,21 +1081,21 @@ Por la aprobación de planos para construcciones, se cobrará un porcentaje sobr
 
 Para la fijación de los derechos, que se causen por la expedición de licencias para la demolición de construcciones, se cobrará por cada metro cuadrado de construcción de acuerdo con las siguientes categorías:
 
-Tipo A.- Construcciones con estructura de concreto y muros de ladrillo.
+a) Tipo A.- Construcciones con estructura de concreto y muros de ladrillo.
 
-Tipo B.- Construcciones con techo de terrado en muros de adobe.
+b) Tipo B.- Construcciones con techo de terrado en muros de adobe.
 
-Tipo C.- Construcciones de techo de lámina, madera o cualquier otro material.
+c) Tipo C.- Construcciones de techo de lámina, madera o cualquier otro material.
 
 ###### Artículo 90.
 
 Por las licencias para construir superficies horizontales o descubierto, patio recubiertos de pisos, pavimentos, plazas, Etc., se cobrará por cada metro cuadrado y de acuerdo con las siguientes categorías:
 
-Primera categoría.- Construcciones de piso de mármol, mosaico, pasta, terrazo o similares.
+a) Primera categoría.- Construcciones de piso de mármol, mosaico, pasta, terrazo o similares.
 
-Segunda categorías (sic).- Construcciones de concreto pulido con planilla, construcciones de lozas de concreto o aislados o similares.
+b) Segunda categorías (sic).- Construcciones de concreto pulido con planilla, construcciones de lozas de concreto o aislados o similares.
 
-Tercera categoría.- Construcciones de tipo provisional.
+c) Tercera categoría.- Construcciones de tipo provisional.
 
 ###### Artículo 91.
 
@@ -1197,31 +1197,31 @@ Número el valor diario de la Unidad de Medida y Actualización (UMA).
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 1999*
 
-Introducción de agua potable, varios (red de distribución). 10.00
+I. Introducción de agua potable, varios (red de distribución). 10.00
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 1999*
 
-Introducción de red de drenaje, varios. 10.00
+II. Introducción de red de drenaje, varios. 10.00
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 1999*
 
-Electrificación 10.00
+III. Electrificación 10.00
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 1999*
 
-Revestimiento de las calles m2 1.00
+IV. Revestimiento de las calles m2 1.00
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 1999*
 
-Pavimentación de calles m2 2.50
+V. Pavimentación de calles m2 2.50
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 1999*
 
-Banquetas m2 3.00
+VI. Banquetas m2 3.00
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 1999*
 
-Guarniciones metro lineal 3.50
+VII. Guarniciones metro lineal 3.50
 
 ###### Artículo 94 B.
 

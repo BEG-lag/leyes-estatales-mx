@@ -29,27 +29,27 @@ Las disposiciones contenidas por esta Ley son de orden público, de interés soc
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2023*
 
-Garantizar los derechos que esta Ley reconoce a la familia en cualquiera de sus formas, como primera institución social y civil en el Estado de Baja California;
+I. Garantizar los derechos que esta Ley reconoce a la familia en cualquiera de sus formas, como primera institución social y civil en el Estado de Baja California;
 
 *REFORMADA, P.O. 11 DE FEBRERO DE 2022*
 
-Precisar sus principales derechos y la corresponsabilidad que derivan de la familia, así como los elementos coadyuvantes para su desarrollo y consolidación;
+II. Precisar sus principales derechos y la corresponsabilidad que derivan de la familia, así como los elementos coadyuvantes para su desarrollo y consolidación;
 
 *REFORMADA, P.O. 11 DE FEBRERO DE 2022*
 
-Definir los principios e instrumentos para su protección, promoción y desarrollo integral en los ámbitos público, social y privado;
+III. Definir los principios e instrumentos para su protección, promoción y desarrollo integral en los ámbitos público, social y privado;
 
 *REFORMADA, P.O. 11 DE FEBRERO DE 2022*
 
-Establecer los lineamientos generales para el diseño y la implementación de programas y políticas públicas que fortalezcan y que promuevan a la familia como institución básica de la sociedad;
+IV. Establecer los lineamientos generales para el diseño y la implementación de programas y políticas públicas que fortalezcan y que promuevan a la familia como institución básica de la sociedad;
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2023*
 
-Promover el derecho a la igualdad entre la pareja en el reparto equilibrado de las responsabilidades familiares; y,
+V. Promover el derecho a la igualdad entre la pareja en el reparto equilibrado de las responsabilidades familiares; y,
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2023*
 
-Asegurarse que las niñas, niños adolescentes se desarrollen en una (sic) ambiente seguro y respetuoso de sus derechos humanos.
+VI. Asegurarse que las niñas, niños adolescentes se desarrollen en una (sic) ambiente seguro y respetuoso de sus derechos humanos.
 
 ###### Artículo 2.
 
@@ -253,21 +253,21 @@ Las dependencias de la Administración Pública Estatal colaboraran con el Insti
 
 El Instituto Estatal de la Familia tendrá los siguientes objetivos específicos:
 
-Apoyar en el diseño, implementación y evaluación de políticas públicas con perspectiva de familia a través de programas y actividades que ejerzan las dependencias del Estado y Municipios con un enfoque transversal, tanto a nivel público como en la sociedad en general;
+I. Apoyar en el diseño, implementación y evaluación de políticas públicas con perspectiva de familia a través de programas y actividades que ejerzan las dependencias del Estado y Municipios con un enfoque transversal, tanto a nivel público como en la sociedad en general;
 
-En el ámbito de su competencia, emitir recomendaciones a las dependencias del Estado y Municipios tendientes a promover y proteger los derechos, y obligaciones fundamentales de la familia y de cada uno de sus integrantes;
+II. En el ámbito de su competencia, emitir recomendaciones a las dependencias del Estado y Municipios tendientes a promover y proteger los derechos, y obligaciones fundamentales de la familia y de cada uno de sus integrantes;
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2023*
 
-Promover la orientación de los programas actuales del Estado hacia una perspectiva de familia;
+III. Promover la orientación de los programas actuales del Estado hacia una perspectiva de familia;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 6 DE NOVIEMBRE DE 2023*
 
-Promover la orientación de los programas actuales del estado en materia de igualdad y corresponsabilidad familiar entre quienes integran la familia; y,
+IV. Promover la orientación de los programas actuales del estado en materia de igualdad y corresponsabilidad familiar entre quienes integran la familia; y,
 
 *REFORMADA [N. DE E. REUBICADA], P.O. 6 DE NOVIEMBRE DE 2023*
 
-Emitir recomendaciones dirigidas a las autoridades Estatales y Municipales, Organismos Constitucionalmente Autónomos, así como a todo tipo de organizaciones de la sociedad civil y sectores económicos, sociales y productivos, en relación con el proceso de implementación de las políticas públicas en materia de familia.
+V. Emitir recomendaciones dirigidas a las autoridades Estatales y Municipales, Organismos Constitucionalmente Autónomos, así como a todo tipo de organizaciones de la sociedad civil y sectores económicos, sociales y productivos, en relación con el proceso de implementación de las políticas públicas en materia de familia.
 
 ###### Artículo 35.
 
@@ -275,93 +275,93 @@ Emitir recomendaciones dirigidas a las autoridades Estatales y Municipales, Orga
 
 Para el eficiente y eficaz cumplimiento de sus objetivos, el Instituto tendrá en el ámbito de su competencia las siguientes atribuciones y responsabilidades:
 
-Formular, vigilar y evaluar un Programa Estatal de Política Familiar integrado al Plan Estatal de Desarrollo;
+I. Formular, vigilar y evaluar un Programa Estatal de Política Familiar integrado al Plan Estatal de Desarrollo;
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2023*
 
-Promover, proteger y difundir los derechos, obligaciones, principios y valores de la familia, reconociendo la importancia de la corresponsabilidad entre los miembros de esta y, en particular, la fortaleza de cada uno de sus integrantes;
+II. Promover, proteger y difundir los derechos, obligaciones, principios y valores de la familia, reconociendo la importancia de la corresponsabilidad entre los miembros de esta y, en particular, la fortaleza de cada uno de sus integrantes;
 
-Diseñar la metodología necesaria para analizar la eficacia de las políticas, acciones y decisiones de la Administración Pública Estatal a favor de la familia, con especial atención en lo que corresponde a la aplicación y optimización de los recursos, así como recomendar e informar las adecuaciones necesarias para el mejor funcionamiento de las mismas;
+III. Diseñar la metodología necesaria para analizar la eficacia de las políticas, acciones y decisiones de la Administración Pública Estatal a favor de la familia, con especial atención en lo que corresponde a la aplicación y optimización de los recursos, así como recomendar e informar las adecuaciones necesarias para el mejor funcionamiento de las mismas;
 
-Presentar a la consideración del Congreso del Estado la formulación, diseño y análisis de proyectos de carácter legislativo relacionados con la familia y sus integrantes, a fin de asegurar el marco jurídico que garantice el desarrollo y fortalecimiento de la familia;
+IV. Presentar a la consideración del Congreso del Estado la formulación, diseño y análisis de proyectos de carácter legislativo relacionados con la familia y sus integrantes, a fin de asegurar el marco jurídico que garantice el desarrollo y fortalecimiento de la familia;
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2023*
 
-Elaborar programas de capacitación para el funcionariado y personas servidoras públicas que tengan a su cargo la elaboración de políticas, acciones y planes en materia de política familiar o que de alguna forma incidan en la familia;
+V. Elaborar programas de capacitación para el funcionariado y personas servidoras públicas que tengan a su cargo la elaboración de políticas, acciones y planes en materia de política familiar o que de alguna forma incidan en la familia;
 
-Actuar como órgano de consulta del Congreso del Estado, del Gobernador del Estado, de dependencias de la Administración Pública Estatal, Municipal y de Organizaciones de la Sociedad Civil cuyos objetivos se relacionen con la política pública para la familia;
+VI. Actuar como órgano de consulta del Congreso del Estado, del Gobernador del Estado, de dependencias de la Administración Pública Estatal, Municipal y de Organizaciones de la Sociedad Civil cuyos objetivos se relacionen con la política pública para la familia;
 
-Proponer a las dependencias de la Administración Pública Estatal y Municipales programas de comunicación social para difundir ampliamente los valores, principios, derechos y obligaciones de la familia y de sus integrantes, en aras de promover una auténtica cultura de la familia;
+VII. Proponer a las dependencias de la Administración Pública Estatal y Municipales programas de comunicación social para difundir ampliamente los valores, principios, derechos y obligaciones de la familia y de sus integrantes, en aras de promover una auténtica cultura de la familia;
 
-Fomentar la realización de eventos académicos y programas educativos como instrumentos que faciliten la discusión, reflexión, análisis y propuestas sobre temas vinculados con el diseño de políticas públicas a favor de la familia;
+VIII. Fomentar la realización de eventos académicos y programas educativos como instrumentos que faciliten la discusión, reflexión, análisis y propuestas sobre temas vinculados con el diseño de políticas públicas a favor de la familia;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 23 DE FEBRERO DE 2018*
 
-Diseñar, proponer y promover a la sociedad, a los Municipios y a las dependencias de (sic) Administración Pública Estatal, programas que, desde una perspectiva de familia, contribuyan a:
+IX. Diseñar, proponer y promover a la sociedad, a los Municipios y a las dependencias de (sic) Administración Pública Estatal, programas que, desde una perspectiva de familia, contribuyan a:
 
 *REFORMADO, P.O. 6 DE NOVIEMBRE DE 2023*
 
-La Educación y la formación integral de los hijos e hijas, libre de estereotipos de género y cualquier tipo de discriminación, que promueva y fomente los valores y principios fundamentales de la familia;
+a) La Educación y la formación integral de los hijos e hijas, libre de estereotipos de género y cualquier tipo de discriminación, que promueva y fomente los valores y principios fundamentales de la familia;
 
 *REFORMADO, P.O. 6 DE NOVIEMBRE DE 2023*
 
-La formación de las madres y los padres de familia para la educación de sus hijos e hijas;
+b) La formación de las madres y los padres de familia para la educación de sus hijos e hijas;
 
-Propiciar las condiciones de salud de la familia que impulsen el sano desarrollo físico, afectivo, mental y social;
+c) Propiciar las condiciones de salud de la familia que impulsen el sano desarrollo físico, afectivo, mental y social;
 
 *REFORMADO, P.O. 6 DE NOVIEMBRE DE 2023*
 
-La formación integral de las y los jóvenes, proyectando estrategias que permitan mayores oportunidades de estudio y de empleo, capacitación y asesoría para el trabajo, cuidado de la salud y lucha en contra del vandalismo, las adicciones y el alcoholismo, desde una perspectiva de juventudes;
+d) La formación integral de las y los jóvenes, proyectando estrategias que permitan mayores oportunidades de estudio y de empleo, capacitación y asesoría para el trabajo, cuidado de la salud y lucha en contra del vandalismo, las adicciones y el alcoholismo, desde una perspectiva de juventudes;
 
-Impulsar programas para promover el desarrollo y protección integral de la mujer, particularmente en su condición de Mujer Jefa de Familia;
+e) Impulsar programas para promover el desarrollo y protección integral de la mujer, particularmente en su condición de Mujer Jefa de Familia;
 
-Incentivar acciones y programas para promover la conciliación entre la vida familiar y laboral;
+f) Incentivar acciones y programas para promover la conciliación entre la vida familiar y laboral;
 
 *REFORMADO, P.O. 11 DE FEBRERO DE 2022*
 
-Propiciar la igualdad de derechos, oportunidades y responsabilidades para mujeres y hombres dentro y fuera de la familia;
+g) Propiciar la igualdad de derechos, oportunidades y responsabilidades para mujeres y hombres dentro y fuera de la familia;
 
 *REFORMADO, P.O. 6 DE NOVIEMBRE DE 2023*
 
-Integrar a las personas adultas mayores y a las personas con discapacidad a su familia y a la sociedad;
+h) Integrar a las personas adultas mayores y a las personas con discapacidad a su familia y a la sociedad;
 
-Prevenir y erradicar conductas delictivas y adictivas en el ámbito familiar;
+i) Prevenir y erradicar conductas delictivas y adictivas en el ámbito familiar;
 
 *REFORMADO, P.O. 11 DE FEBRERO DE 2022*
 
-Promover los medios alternos de resolución de conflictos familiares, para propiciar la familia como base de la sociedad, con excepción de los relacionados con violencia familiar;
+j) Promover los medios alternos de resolución de conflictos familiares, para propiciar la familia como base de la sociedad, con excepción de los relacionados con violencia familiar;
 
 *REFORMADO, P.O. 6 DE NOVIEMBRE DE 2023*
 
-Dar a conocer la responsabilidad y alcances del matrimonio, el concubinato y las uniones de hecho;
+k) Dar a conocer la responsabilidad y alcances del matrimonio, el concubinato y las uniones de hecho;
 
 *REFORMADO, P.O. 6 DE NOVIEMBRE DE 2023*
 
-Motivar a las y los empresarios a ser, con actividades concretas, instrumentos positivos para el fortalecimiento de la familia y su bienestar común;
+l) Motivar a las y los empresarios a ser, con actividades concretas, instrumentos positivos para el fortalecimiento de la familia y su bienestar común;
 
 *REFORMADO, P.O. 6 DE NOVIEMBRE DE 2023*
 
-Difundir difusión de prácticas exitosas que beneficien a la diversidad de las familias.
+m) Difundir difusión de prácticas exitosas que beneficien a la diversidad de las familias.
 
-Apoyar y asesorar a las dependencias de la Administración Pública Estatal y Municipal respecto a los trabajos, acciones y programas que podrán implementarse en forma conjunta por el Estado y los Municipios a favor de la mejora de las condiciones de vida de la familia;
+X. Apoyar y asesorar a las dependencias de la Administración Pública Estatal y Municipal respecto a los trabajos, acciones y programas que podrán implementarse en forma conjunta por el Estado y los Municipios a favor de la mejora de las condiciones de vida de la familia;
 
-Celebrar y suscribir convenios o acuerdos de apoyo y colaboración con organismos públicos, sociales y privados, Estatales, Nacionales e Internacionales para unir y compartir esfuerzos en el desarrollo de programas y proyectos acordes a los objetivos específicos del Instituto;
+XI. Celebrar y suscribir convenios o acuerdos de apoyo y colaboración con organismos públicos, sociales y privados, Estatales, Nacionales e Internacionales para unir y compartir esfuerzos en el desarrollo de programas y proyectos acordes a los objetivos específicos del Instituto;
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2023*
 
-Realizar y promover el análisis y la investigación de la situación de la familia para el diseño de políticas públicas en favor de los diversos tipos de familias;
+XII. Realizar y promover el análisis y la investigación de la situación de la familia para el diseño de políticas públicas en favor de los diversos tipos de familias;
 
-Crear y mantener un sistema de información que permita obtener, procesar, intercambiar y difundir información actualizada en relación con la situación de la familia en el Estado, generando un banco de datos de consulta impresa y electrónica;
+XIII. Crear y mantener un sistema de información que permita obtener, procesar, intercambiar y difundir información actualizada en relación con la situación de la familia en el Estado, generando un banco de datos de consulta impresa y electrónica;
 
-Producir y promover obras y materiales impresos o electrónicos que contengan estudios e investigaciones sobre aspectos de interés para la familia, sobre su problemática y sobre las estrategias para solucionar, desde el seno familiar, la multiplicidad de problemáticas que enfrentan y que ponen en riesgo su integración y cohesión como núcleo de la sociedad;
+XIV. Producir y promover obras y materiales impresos o electrónicos que contengan estudios e investigaciones sobre aspectos de interés para la familia, sobre su problemática y sobre las estrategias para solucionar, desde el seno familiar, la multiplicidad de problemáticas que enfrentan y que ponen en riesgo su integración y cohesión como núcleo de la sociedad;
 
-Facilitar el acceso documental y por medios electrónicos de acervos bibliográficos en materia familiar que coadyuven al fortalecimiento de la familia;
+XV. Facilitar el acceso documental y por medios electrónicos de acervos bibliográficos en materia familiar que coadyuven al fortalecimiento de la familia;
 
-Promover y gestionar la aportación de recursos económicos y en especie, provenientes de Dependencias e instituciones públicas, de organizaciones privadas y sociales, de empresas y particulares interesados en apoyar la integración familiar y colaborar con los fines, objetivos y atribuciones del Instituto;
+XVI. Promover y gestionar la aportación de recursos económicos y en especie, provenientes de Dependencias e instituciones públicas, de organizaciones privadas y sociales, de empresas y particulares interesados en apoyar la integración familiar y colaborar con los fines, objetivos y atribuciones del Instituto;
 
-La realización de todos aquellos proyectos, programas y acciones que estén encaminados al cumplimiento de sus objetivos;
+XVII. La realización de todos aquellos proyectos, programas y acciones que estén encaminados al cumplimiento de sus objetivos;
 
-Formular y aprobar el reglamento de esta Ley.
+XVIII. Formular y aprobar el reglamento de esta Ley.
 
 #### Capítulo II · DE LA INTEGRACIÓN DEL INSTITUTO ESTATAL DE LA FAMILIA
 
@@ -371,39 +371,39 @@ El Instituto Estatal de la Familia se integrará por:
 
 *REFORMADA, P.O. 11 DE FEBRERO DE 2022*
 
-La persona titular de la Gubernatura del Estado.
+I. La persona titular de la Gubernatura del Estado.
 
 *REFORMADA, P.O. 11 DE FEBRERO DE 2022*
 
-Las personas integrantes del Patronato del DIF Estatal.
+II. Las personas integrantes del Patronato del DIF Estatal.
 
 *REFORMADA, P.O. 11 DE FEBRERO DE 2022*
 
-La persona a cargo del DIF Estatal.
+III. La persona a cargo del DIF Estatal.
 
 *REFORMADA, P.O. 11 DE FEBRERO DE 2022*
 
-La persona a cargo de la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado.
+IV. La persona a cargo de la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 11 DE FEBRERO DE 2022*
 
-La persona que ocupe el Instituto Estatal de la Mujer.
+V. La persona que ocupe el Instituto Estatal de la Mujer.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 11 DE FEBRERO DE 2022*
 
-La persona titular del Instituto de la Juventud.
+VI. La persona titular del Instituto de la Juventud.
 
 *REFORMADA, P.O. 11 DE FEBRERO DE 2022*
 
-Una persona representante por cada uno de los Ayuntamientos del Estado.
+VII. Una persona representante por cada uno de los Ayuntamientos del Estado.
 
 *REFORMADA, P.O. 11 DE FEBRERO DE 2022*
 
-Las personas representantes de las asociaciones u organizaciones ciudadanas constituidas, cuyo objetivo sea la promoción y defensa de la familia y sus valores característicos, determinadas conforme al Reglamento de esta Ley, y
+VIII. Las personas representantes de las asociaciones u organizaciones ciudadanas constituidas, cuyo objetivo sea la promoción y defensa de la familia y sus valores característicos, determinadas conforme al Reglamento de esta Ley, y
 
 *REFORMADA [N. DE E. REUBICADA], P.O. 11 DE FEBRERO DE 2022*
 
-Las demás que determine el reglamento de esta Ley.
+IX. Las demás que determine el reglamento de esta Ley.
 
 ###### Artículo 37.
 
@@ -435,7 +435,7 @@ Los Municipios en el ámbito de sus respectivas competencias, podrán instituir 
 
 DADO en el Salón de Sesiones "Lic. Benito Juárez García" del H. Poder Legislativo del Estado de Baja California, en la Ciudad de Mexicali, B.C., a los trece días del mes de diciembre del año dos mil once.
 
-, MÁXIMO GARCÍA LÓPEZ
+LIC. , MÁXIMO GARCÍA LÓPEZ
 
 DIPUTADO PRESIDENTE
 

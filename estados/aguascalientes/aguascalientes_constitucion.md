@@ -355,19 +355,19 @@ Son derechos de la ciudadanía del Estado:
 
 *REFORMADA, P.O. 8 DE JULIO DE 1973*
 
-Votar en las elecciones populares, si son ciudadanos mexicanos en ejercicio de sus derechos y tienen una residencia en el Estado no menor de seis meses;
+I. Votar en las elecciones populares, si son ciudadanos mexicanos en ejercicio de sus derechos y tienen una residencia en el Estado no menor de seis meses;
 
 *REFORMADA, P.O. 2 DE JULIO DE 2026*
 
-Ser votada en condiciones de paridad para todos los cargos de elección popular teniendo las calidades que establezca la ley.
+II. Ser votada en condiciones de paridad para todos los cargos de elección popular teniendo las calidades que establezca la ley.
 
 Para el ejercicio de este derecho, las personas candidatas deberán cumplir con los requisitos previstos en la Constitución Política de los Estados Unidos Mexicanos, en esta Constitución y en la legislación electoral aplicable.
 
 En ningún caso podrá ser registrada como candidata una persona que:
 
-Haya ejercido el cargo para el que se postula en el periodo inmediato anterior, en los casos en que la Constitución Política de los Estados Unidos Mexicanos prohíba la reelección consecutiva; o
+a) Haya ejercido el cargo para el que se postula en el periodo inmediato anterior, en los casos en que la Constitución Política de los Estados Unidos Mexicanos prohíba la reelección consecutiva; o
 
-Tenga o haya tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio, concubinato, unión de hecho, o parentesco por consanguinidad o civil en línea recta sin limitación de grado, en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que esté ejerciendo la titularidad del cargo para el que se postula.
+b) Tenga o haya tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio, concubinato, unión de hecho, o parentesco por consanguinidad o civil en línea recta sin limitación de grado, en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que esté ejerciendo la titularidad del cargo para el que se postula.
 
 El derecho de solicitar el registro de candidatos y candidatas ante la autoridad electoral corresponde a los partidos políticos, así como a los ciudadanos y las ciudadanas que soliciten su registro de manera independiente y cumplan con los requisitos, condiciones y términos que determine la legislación;
 
@@ -377,15 +377,15 @@ Los ciudadanos que residan en el extranjero, podrán ejercer su derecho al voto 
 
 *REFORMADA, P.O. 10 DE MARZO DE 2025*
 
-Asociarse libremente y de forma pacífica para constituir partidos políticos locales o asociaciones políticas locales;
+III. Asociarse libremente y de forma pacífica para constituir partidos políticos locales o asociaciones políticas locales;
 
 *REFORMADA, P.O. 10 DE MARZO DE 2025*
 
-Hacer uso de los instrumentos de participación ciudadana, previstos en la ley de la materia; y
+IV. Hacer uso de los instrumentos de participación ciudadana, previstos en la ley de la materia; y
 
 *ADICIONADA, P.O. 10 DE MARZO DE 2025*
 
-Poder ser nombrada para cualquier empleo o comisión de la Administración Pública Estatal y Municipal, teniendo las calidades que establezca la ley.
+V. Poder ser nombrada para cualquier empleo o comisión de la Administración Pública Estatal y Municipal, teniendo las calidades que establezca la ley.
 
 ###### Artículo 13.
 
@@ -393,11 +393,11 @@ Poder ser nombrada para cualquier empleo o comisión de la Administración Públ
 
 Son obligaciones de los habitantes del Estado:
 
-Si son mexicanos, las que se detallan en el artículo 31 de la Constitución Federal.
+I. Si son mexicanos, las que se detallan en el artículo 31 de la Constitución Federal.
 
-Si son ciudadanos, las contenidas en el artículo 36 de la misma Constitución; y
+II. Si son ciudadanos, las contenidas en el artículo 36 de la misma Constitución; y
 
-Si son extranjeros, contribuir para los gastos públicos de la manera que dispongan las leyes, obedecer y respetar las Instituciones, Leyes y Autoridades del Estado; sujetarse a los fallos y sentencias de los Tribunales, sin poder intentar otros recursos que los que se conceden a los mexicanos.
+III. Si son extranjeros, contribuir para los gastos públicos de la manera que dispongan las leyes, obedecer y respetar las Instituciones, Leyes y Autoridades del Estado; sujetarse a los fallos y sentencias de los Tribunales, sin poder intentar otros recursos que los que se conceden a los mexicanos.
 
 #### Capítulo QUINTO · De la División de los Poderes.
 
@@ -449,15 +449,15 @@ La asignación de los Diputados según el principio de representación proporcio
 
 *REFORMADA, P.O. 17 DE NOVIEMBRE DE 2008*
 
-El partido político deberá acreditar que tiene su registro nacional e inscribir candidatos a Diputados por mayoría relativa, en por lo menos catorce de los dieciocho distritos uninominales;
+I. El partido político deberá acreditar que tiene su registro nacional e inscribir candidatos a Diputados por mayoría relativa, en por lo menos catorce de los dieciocho distritos uninominales;
 
 *REFORMADA, P.O. 28 DE JULIO DE 2014*
 
-Las diputaciones por el principio de representación proporcional, se otorgarán a todo partido político que obtenga por lo menos el tres por ciento de la votación válida emitida; y
+II. Las diputaciones por el principio de representación proporcional, se otorgarán a todo partido político que obtenga por lo menos el tres por ciento de la votación válida emitida; y
 
 *REFORMADA, P.O. 17 DE NOVIEMBRE DE 2008*
 
-La Ley de la materia determinará la fórmula y el procedimiento que se observará en dicha asignación.
+III. La Ley de la materia determinará la fórmula y el procedimiento que se observará en dicha asignación.
 
 *REFORMADO, P.O. 17 DE NOVIEMBRE DE 2008*
 
@@ -529,29 +529,29 @@ El ejercicio de los recursos públicos de las autoridades electorales locales se
 
 C. En el Estado se reconoce la democracia directa y participativa, entendida como el derecho de las personas a incidir en las decisiones públicas y el control de la función pública, a través de los siguientes instrumentos de participación ciudadana:
 
-Plebiscito;
+a) Plebiscito;
 
-Referéndum;
+b) Referéndum;
 
-Iniciativa Ciudadana;
+c) Iniciativa Ciudadana;
 
-Consulta de Revocación de Mandato;
+d) Consulta de Revocación de Mandato;
 
-Presupuesto Participativo;
+e) Presupuesto Participativo;
 
-Cabildo Abierto;
-
-*REFORMADO, P.O. 11 DE JUNIO DE 2018*
-
-Consulta Ciudadana;
+f) Cabildo Abierto;
 
 *REFORMADO, P.O. 11 DE JUNIO DE 2018*
 
-Comités Ciudadanos; y
+g) Consulta Ciudadana;
+
+*REFORMADO, P.O. 11 DE JUNIO DE 2018*
+
+h) Comités Ciudadanos; y
 
 *ADICIONADO, P.O. 11 DE JUNIO DE 2018*
 
-Parlamento Abierto.
+i) Parlamento Abierto.
 
 *[N. DE E. PERTENECE AL APARTADO C, P.O. 29 DE ENERO DE 2018]*
 
@@ -583,15 +583,15 @@ Para ser Diputado se requiere:
 
 *REFORMADA, P.O. 13 DE AGOSTO DE 1950*
 
-Ser ciudadano mexicano, por nacimiento, en ejercicio de sus derechos.
+I. Ser ciudadano mexicano, por nacimiento, en ejercicio de sus derechos.
 
 *REFORMADA, P.O. 18 DE JULIO DE 2022*
 
-Tener dieciocho años cumplidos el día de la elección;
+II. Tener dieciocho años cumplidos el día de la elección;
 
 *REFORMADA, P.O. 24 DE JULIO DE 1994*
 
-Haber nacido en el Estado o tener una residencia efectiva en él, no menor de cuatro años inmediatamente anteriores al día de la elección.
+III. Haber nacido en el Estado o tener una residencia efectiva en él, no menor de cuatro años inmediatamente anteriores al día de la elección.
 
 ###### Artículo 20.
 
@@ -599,27 +599,27 @@ Haber nacido en el Estado o tener una residencia efectiva en él, no menor de cu
 
 No pueden ser electos Diputados:
 
-Las personas que desempeñen cargos públicos de elección popular, sean de la Federación, del Estado o Municipales.
+I. Las personas que desempeñen cargos públicos de elección popular, sean de la Federación, del Estado o Municipales.
 
 *REFORMADA, P.O. 14 DE ABRIL DE 2025*
 
-Las personas Magistradas, tanto del Supremo Tribunal de Justicia y del Tribunal de Disciplina Judicial de Aguascalientes, así como del Tribunal de Justicia Administrativa, del Tribunal Electoral, y las Personas Juzgadoras; las personas Secretarias de los diversos ramos del Poder Ejecutivo y de los Ayuntamientos del Estado; la persona Titular de la Fiscalía General del Estado; las personas Consejeras Electorales del Consejo General del Instituto Estatal Electoral, la persona Titular de la Presidencia de la Comisión Estatal de Derechos Humanos de Aguascalientes y las personas delegadas de las dependencias federales en el Estado.
+II. Las personas Magistradas, tanto del Supremo Tribunal de Justicia y del Tribunal de Disciplina Judicial de Aguascalientes, así como del Tribunal de Justicia Administrativa, del Tribunal Electoral, y las Personas Juzgadoras; las personas Secretarias de los diversos ramos del Poder Ejecutivo y de los Ayuntamientos del Estado; la persona Titular de la Fiscalía General del Estado; las personas Consejeras Electorales del Consejo General del Instituto Estatal Electoral, la persona Titular de la Presidencia de la Comisión Estatal de Derechos Humanos de Aguascalientes y las personas delegadas de las dependencias federales en el Estado.
 
 *REFORMADA, P.O. 5 DE JUNIO DE 2023*
 
-Las personas a quienes por sentencia ejecutoria se les haya impuesto como pena la suspensión de los derechos o prerrogativas de los ciudadanos, o hayan sido condenadas mediante sentencia ejecutoria por delito doloso de acoso, abuso sexual, violencia de género y/o violencia familiar, por delitos de hechos de corrupción o de los previstos como tipos penales protectores de la administración pública, por el delito o infracción a la normatividad electoral consistente en violencia política contra las mujeres en razón de género, o por sentencia que haya causado estado por Faltas Administrativas Graves en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia;
+III. Las personas a quienes por sentencia ejecutoria se les haya impuesto como pena la suspensión de los derechos o prerrogativas de los ciudadanos, o hayan sido condenadas mediante sentencia ejecutoria por delito doloso de acoso, abuso sexual, violencia de género y/o violencia familiar, por delitos de hechos de corrupción o de los previstos como tipos penales protectores de la administración pública, por el delito o infracción a la normatividad electoral consistente en violencia política contra las mujeres en razón de género, o por sentencia que haya causado estado por Faltas Administrativas Graves en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia;
 
 *REFORMADA, P.O. 2 DE JULIO DE 2026*
 
-Los que pertenezcan al estado eclesiástico o sean ministros de cualquier culto;
+IV. Los que pertenezcan al estado eclesiástico o sean ministros de cualquier culto;
 
 *REFORMADA, P.O. 2 DE JULIO DE 2026*
 
-La deudora o deudor alimentario moroso, salvo que acredite estar al corriente del pago o salde esa deuda; y
+V. La deudora o deudor alimentario moroso, salvo que acredite estar al corriente del pago o salde esa deuda; y
 
 *ADICIONADA, P.O. 2 DE JULIO DE 2026*
 
-Las personas que tengan o hayan tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio, concubinato, unión de hecho, o parentesco por consanguinidad o civil en línea recta sin limitación de grado, en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que esté ejerciendo la titularidad del cargo de diputación.
+VI. Las personas que tengan o hayan tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio, concubinato, unión de hecho, o parentesco por consanguinidad o civil en línea recta sin limitación de grado, en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que esté ejerciendo la titularidad del cargo de diputación.
 
 *REFORMADO, P.O. 28 DE JULIO DE 2014*
 
@@ -681,9 +681,9 @@ En el caso de vacantes de diputados por el principio de mayoría relativa el Con
 
 Son facultades del Congreso:
 
-Legislar para el Estado, sobre todas las materias que no sean de la competencia exclusiva de la Federación.
+I. Legislar para el Estado, sobre todas las materias que no sean de la competencia exclusiva de la Federación.
 
-Decretar las contribuciones necesarias para cubrir los gastos del Estado y de los Municipios.
+II. Decretar las contribuciones necesarias para cubrir los gastos del Estado y de los Municipios.
 
 *ADICIONADO, P.O. 17 DE ENERO DE 2011*
 
@@ -695,7 +695,7 @@ El Congreso tomará en cuenta las propuestas que hagan los Ayuntamientos relativ
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 8 DE DICIEMBRE DE 2008*
 
-Examinar, discutir y aprobar anualmente el Presupuesto de Egresos del Estado, en el que no podrá haber partidas secretas, tomando en cuenta la Iniciativa enviada por el titular del Poder Ejecutivo, a la cual el Congreso, en su caso, podrá hacer modificaciones.
+III. Examinar, discutir y aprobar anualmente el Presupuesto de Egresos del Estado, en el que no podrá haber partidas secretas, tomando en cuenta la Iniciativa enviada por el titular del Poder Ejecutivo, a la cual el Congreso, en su caso, podrá hacer modificaciones.
 
 *REFORMADO, P.O. 2 DE JUNIO DE 2025*
 
@@ -711,13 +711,13 @@ Los Poderes Estatales Legislativo, Ejecutivo y Judicial, incluyendo las entidade
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2008*
 
-Autorizar al Ejecutivo y a los Ayuntamientos para contraer empréstitos, fijando las bases sobre las cuales deben celebrarse.
+IV. Autorizar al Ejecutivo y a los Ayuntamientos para contraer empréstitos, fijando las bases sobre las cuales deben celebrarse.
 
 Los empréstitos que solicite el Estado y los municipios sólo se autorizarán cuando se destinen a inversiones públicas productivas inclusive las que contraigan organismos descentralizados y empresas públicas, conforme a las bases que establezca la Ley que para el efecto expedirá el Congreso del Estado y por los conceptos y hasta por los montos que las mismas fijen anualmente en los respectivos presupuestos. El Ejecutivo del Estado y los Ayuntamientos informarán su ejercicio al rendir la Cuenta Pública.
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2008*
 
-Revisar la Cuenta Pública del año anterior, que deberán presentarle a más tardar el 28 de febrero de cada año los titulares de los Poderes del Estado, los Ayuntamientos de la Entidad, las dependencias definidas como tales en la Ley Orgánica de la Administración Pública y en la Ley Municipal, los organismos paraestatales o paramunicipales, organismos autónomos, empresas de participación mayoritaria y fideicomisos pertenecientes a la Administración Pública Descentralizada de Gobierno del Estado y de los Ayuntamientos.
+V. Revisar la Cuenta Pública del año anterior, que deberán presentarle a más tardar el 28 de febrero de cada año los titulares de los Poderes del Estado, los Ayuntamientos de la Entidad, las dependencias definidas como tales en la Ley Orgánica de la Administración Pública y en la Ley Municipal, los organismos paraestatales o paramunicipales, organismos autónomos, empresas de participación mayoritaria y fideicomisos pertenecientes a la Administración Pública Descentralizada de Gobierno del Estado y de los Ayuntamientos.
 
 La revisión de la Cuenta Pública la realizará el Congreso a través de la Entidad de Fiscalización Superior del Estado, denominada Órgano Superior de Fiscalización del Estado de Aguascalientes, para tal efecto, la Cuenta Pública se turnará al Órgano Superior de Fiscalización, por conducto de la Comisión de Vigilancia, a fin de que fiscalice los resultados de la gestión financiera, compruebe que los ingresos estén de acuerdo a la Ley de Ingresos del Estado, que las partidas gastadas estén justificadas y que son conforme con las normas de ejecución de los presupuestos de egresos y el cumplimiento de los objetivos contenidos en los programas.
 
@@ -731,61 +731,61 @@ Asimismo, los Poderes del Estado, los Municipios y los entes públicos estatales
 
 *REFORMADA, P.O. 13 DE ENERO DE 2020*
 
-Autorizar al Ejecutivo para ejercer actos de dominio sobre los bienes inmuebles pertenecientes al Estado, en los términos de la ley en la materia.
+VI. Autorizar al Ejecutivo para ejercer actos de dominio sobre los bienes inmuebles pertenecientes al Estado, en los términos de la ley en la materia.
 
-Conocer de los convenios que el Gobernador celebre con los Estados vecinos respecto a las cuestiones de límites, y en caso de aprobarlos, someterlos a la aprobación del Congreso de la Unión.
+VII. Conocer de los convenios que el Gobernador celebre con los Estados vecinos respecto a las cuestiones de límites, y en caso de aprobarlos, someterlos a la aprobación del Congreso de la Unión.
 
-Fijar la división territorial y política, administrativa y judicial del Estado.
+VIII. Fijar la división territorial y política, administrativa y judicial del Estado.
 
-Crear y suprimir cargos públicos.
+IX. Crear y suprimir cargos públicos.
 
-Convocar a elecciones conforme a la Ley.
+X. Convocar a elecciones conforme a la Ley.
 
-Para erigirse en Colegio Electoral en términos de lo dispuesto por los Artículos 42 y 44 de esta Constitución.
-
-*REFORMADA, P.O. 28 DE DICIEMBRE DE 2010*
-
-Designar en los términos que prevé esta Constitución, al ciudadano que deba suplir al Gobernador en sus faltas absolutas, así como conceder licencia al Gobernador para salir del territorio del Estado por más de veinte días, así como para separarse del cargo hasta por noventa días;
+XI. Para erigirse en Colegio Electoral en términos de lo dispuesto por los Artículos 42 y 44 de esta Constitución.
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2010*
 
-Decidir sobre la renuncia del cargo de Gobernador;
+XII. Designar en los términos que prevé esta Constitución, al ciudadano que deba suplir al Gobernador en sus faltas absolutas, así como conceder licencia al Gobernador para salir del territorio del Estado por más de veinte días, así como para separarse del cargo hasta por noventa días;
 
-(DEROGADA, P.O. 17 DE AGOSTO DE 2015)
+*REFORMADA, P.O. 28 DE DICIEMBRE DE 2010*
+
+XIII. Decidir sobre la renuncia del cargo de Gobernador;
+
+XIV. (DEROGADA, P.O. 17 DE AGOSTO DE 2015)
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Designar a las personas titulares de las Magistraturas del Tribunal de Justicia Administrativa del Estado, de las ternas correspondientes propuestas por la persona titular del Poder Ejecutivo del Estado.
+XV. Designar a las personas titulares de las Magistraturas del Tribunal de Justicia Administrativa del Estado, de las ternas correspondientes propuestas por la persona titular del Poder Ejecutivo del Estado.
 
 Los nombramientos de las personas titulares de las Magistraturas del Tribunal de Justicia Administrativa deberán recaer preferentemente entre aquellas que hayan servido con eficiencia, capacidad y probidad en la impartición de justicia o que se hayan distinguido por su honorabilidad, competencia y antecedentes profesionales en el ejercicio de la actividad jurídica.
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Conocer de las renuncias que de sus cargos presenten las personas titulares de las Magistraturas del Supremo Tribunal de Justicia del Estado y del Tribunal de Disciplina Judicial de Aguascalientes, así como del Tribunal de Justicia Administrativa, comunicándose su aceptación a la autoridad competente, para que proceda conforme a sus facultades;
+XVI. Conocer de las renuncias que de sus cargos presenten las personas titulares de las Magistraturas del Supremo Tribunal de Justicia del Estado y del Tribunal de Disciplina Judicial de Aguascalientes, así como del Tribunal de Justicia Administrativa, comunicándose su aceptación a la autoridad competente, para que proceda conforme a sus facultades;
 
-Conceder licencia a los Diputados para separarse de sus cargos, llamando inmediatamente a los respectivos suplentes.
+XVII. Conceder licencia a los Diputados para separarse de sus cargos, llamando inmediatamente a los respectivos suplentes.
 
-Intervenir, erigido en Gran Jurado y de acuerdo con las prevenciones de esta Constitución, en los procedimientos relativos a ilícitos oficiales o del orden común en contra de los servidores públicos que gocen de fuero.
+XVIII. Intervenir, erigido en Gran Jurado y de acuerdo con las prevenciones de esta Constitución, en los procedimientos relativos a ilícitos oficiales o del orden común en contra de los servidores públicos que gocen de fuero.
 
-Cambiar provisionalmente la residencia de los Poderes del Estado.
+XIX. Cambiar provisionalmente la residencia de los Poderes del Estado.
 
-Fijar y modificar la extensión del territorio que corresponda a los Municipios, por voto de las dos terceras partes de sus integrantes. Con esa misma mayoría crear nuevos Municipios con la intervención de los Municipios afectados.
+XX. Fijar y modificar la extensión del territorio que corresponda a los Municipios, por voto de las dos terceras partes de sus integrantes. Con esa misma mayoría crear nuevos Municipios con la intervención de los Municipios afectados.
 
-Dirimir las controversias que no siendo de carácter judicial, ni sean de las previstas en el último párrafo de la fracción II del Artículo 115 de la Constitución Política de los Estados Unidos Mexicanos se susciten entre los Ayuntamientos.
+XXI. Dirimir las controversias que no siendo de carácter judicial, ni sean de las previstas en el último párrafo de la fracción II del Artículo 115 de la Constitución Política de los Estados Unidos Mexicanos se susciten entre los Ayuntamientos.
 
-Conceder amnistía con aprobación de las dos terceras partes de los Diputados presentes.
+XXII. Conceder amnistía con aprobación de las dos terceras partes de los Diputados presentes.
 
-Reclamar ante la Suprema Corte de Justicia de la Nación cuando alguna Ley o acto de Gobierno Federal constituya un ataque a la soberanía del Estado, o a la Constitución General, por el que resulte afectado éste.
+XXIII. Reclamar ante la Suprema Corte de Justicia de la Nación cuando alguna Ley o acto de Gobierno Federal constituya un ataque a la soberanía del Estado, o a la Constitución General, por el que resulte afectado éste.
 
-Investir al Gobernador de facultades extraordinarias en caso de calamidad pública.
+XXIV. Investir al Gobernador de facultades extraordinarias en caso de calamidad pública.
 
 *REFORMADA, P.O. 29 DE JULIO DE 2013*
 
-Premiar a las personas que hayan prestado eminentes servicios públicos al Estado; o a los hijos de éste que los hayan prestado a la Patria o a la humanidad y recompensar a los buenos servidores de la Administración Pública, sin perjuicio de lo que dispone la parte final de la Fracción XIII del Artículo 46 de esta Constitución.
+XXV. Premiar a las personas que hayan prestado eminentes servicios públicos al Estado; o a los hijos de éste que los hayan prestado a la Patria o a la humanidad y recompensar a los buenos servidores de la Administración Pública, sin perjuicio de lo que dispone la parte final de la Fracción XIII del Artículo 46 de esta Constitución.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 8 DE DICIEMBRE DE 2008*
 
-Expedir la Ley que regulará su estructura y funcionamiento interno, así como la Ley que regule la organización del Órgano Superior de Fiscalización del Estado, las cuales serán aprobadas por las dos terceras partes de sus integrantes.
+XXVI. Expedir la Ley que regulará su estructura y funcionamiento interno, así como la Ley que regule la organización del Órgano Superior de Fiscalización del Estado, las cuales serán aprobadas por las dos terceras partes de sus integrantes.
 
 La Ley determinará las formas y procedimientos para la agrupación de los Diputados, según su afiliación de partido, a efecto de garantizar la libre expresión de las corrientes ideológicas representadas en el Congreso.
 
@@ -795,19 +795,19 @@ Estas Leyes no podrán ser vetadas ni necesitarán de promulgación del Ejecutiv
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2008*
 
-Nombrar y remover a los servidores públicos de sus dependencias, así como al Auditor Superior del Estado.
+XXVII. Nombrar y remover a los servidores públicos de sus dependencias, así como al Auditor Superior del Estado.
 
 *REFORMADA, P.O. 16 DE FEBRERO DE 2026*
 
-Legislar en materia de responsabilidades administrativas de los servidores públicos.
+XXVIII. Legislar en materia de responsabilidades administrativas de los servidores públicos.
 
 *REFORMADA, P.O. 16 DE FEBRERO DE 2026*
 
-Expedir las leyes que regulen las relaciones de los Poderes Ejecutivo, Legislativo y Judicial, los Municipios, así como de los Órganos Constitucionales Autónomos con sus trabajadores, precisando para estos últimos, dichas disposiciones serán aplicables de manera supletoria, respetando en todo momento su autonomía constitucional, funcional y administrativa.
+XXIX. Expedir las leyes que regulen las relaciones de los Poderes Ejecutivo, Legislativo y Judicial, los Municipios, así como de los Órganos Constitucionales Autónomos con sus trabajadores, precisando para estos últimos, dichas disposiciones serán aplicables de manera supletoria, respetando en todo momento su autonomía constitucional, funcional y administrativa.
 
 *REFORMADA, P.O. 29 DE NOVIEMBRE DE 2010*
 
-Citar a solicitud de las dos terceras partes de sus miembros, al Gobernador del Estado, a los titulares de las Secretarías que dependen del Poder Ejecutivo, así como de sus Organismos Descentralizados del Estado o de Empresas de Participación Estatal, cuantas veces fuere necesario para que informen sobre el estado que guardan los asuntos a su cargo y demás aspectos relacionados con el cumplimiento de sus atribuciones, cuando se discuta una ley que sea de su incumbencia, se estudie un negocio relativo a sus actividades o, cuando así lo consideren los legisladores para tratar asuntos de interés público.
+XXX. Citar a solicitud de las dos terceras partes de sus miembros, al Gobernador del Estado, a los titulares de las Secretarías que dependen del Poder Ejecutivo, así como de sus Organismos Descentralizados del Estado o de Empresas de Participación Estatal, cuantas veces fuere necesario para que informen sobre el estado que guardan los asuntos a su cargo y demás aspectos relacionados con el cumplimiento de sus atribuciones, cuando se discuta una ley que sea de su incumbencia, se estudie un negocio relativo a sus actividades o, cuando así lo consideren los legisladores para tratar asuntos de interés público.
 
 *ADICIONADO, P.O. 31 DE OCTUBRE DE 2011*
 
@@ -815,45 +815,45 @@ Citar, a solicitud de la Comisión Estatal de Derechos Humanos, a las autoridade
 
 *REFORMADA, P.O. 28 DE JULIO DE 2014*
 
-Aprobar, mediante el voto de la mayoría de los diputados presentes, el convenio y el programa de gobierno de coalición que, en su caso, celebre el Gobernador con uno o varios partidos políticos representados en el Congreso del Estado;
+XXXI. Aprobar, mediante el voto de la mayoría de los diputados presentes, el convenio y el programa de gobierno de coalición que, en su caso, celebre el Gobernador con uno o varios partidos políticos representados en el Congreso del Estado;
 
 *REFORMADA, P.O. 28 DE JULIO DE 2014*
 
-Elegir y nombrar al Fiscal General del Estado, y formular objeción a la remoción que del mismo haga el Ejecutivo Estatal, de conformidad con lo establecido en el Artículo 59 de esta Constitución;
+XXXII. Elegir y nombrar al Fiscal General del Estado, y formular objeción a la remoción que del mismo haga el Ejecutivo Estatal, de conformidad con lo establecido en el Artículo 59 de esta Constitución;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Designar a una persona integrante del Órgano de Administración Judicial del Poder Judicial del Estado en los términos de esta Constitución y legislar en materia del Servicio Profesional de Carrera Judicial, y demás legislación necesaria para el ejercicio de la función jurisdiccional en el Estado;
+XXXIII. Designar a una persona integrante del Órgano de Administración Judicial del Poder Judicial del Estado en los términos de esta Constitución y legislar en materia del Servicio Profesional de Carrera Judicial, y demás legislación necesaria para el ejercicio de la función jurisdiccional en el Estado;
 
 *REFORMADA, P.O. 2 DE JUNIO DE 2025*
 
-Autorizar al Estado, los Municipios y sus entidades públicas, previo análisis de sus capacidades de pago, la contratación y los montos máximos que se destinarán para Obras Públicas Financiadas, Proyectos de Prestación de Servicios o Asociaciones Público-Privadas, así como de las partidas plurianuales que se deriven de dichos esquemas para ser incluidos en el Presupuesto de Egresos con cargo a las cuales se harán los pagos plurianuales, las cantidades máximas a pagar anualmente, el plazo de duración del proyecto, en su caso la afectación patrimonial, y el otorgamiento de garantías requeridas. De igual manera se requerirá de dicha autorización respecto a las modificaciones por el aumento en el plazo y monto de los pagos plurianuales y la garantía de pago, en los términos que prevé esta Constitución y las disposiciones de la Ley de la materia;
+XXXIV. Autorizar al Estado, los Municipios y sus entidades públicas, previo análisis de sus capacidades de pago, la contratación y los montos máximos que se destinarán para Obras Públicas Financiadas, Proyectos de Prestación de Servicios o Asociaciones Público-Privadas, así como de las partidas plurianuales que se deriven de dichos esquemas para ser incluidos en el Presupuesto de Egresos con cargo a las cuales se harán los pagos plurianuales, las cantidades máximas a pagar anualmente, el plazo de duración del proyecto, en su caso la afectación patrimonial, y el otorgamiento de garantías requeridas. De igual manera se requerirá de dicha autorización respecto a las modificaciones por el aumento en el plazo y monto de los pagos plurianuales y la garantía de pago, en los términos que prevé esta Constitución y las disposiciones de la Ley de la materia;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2008*
 
-Coordinar y evaluar por medio de la Comisión de Vigilancia, sin perjuicio de su autonomía técnica y de gestión, el desempeño de las funciones del Órgano Superior de Fiscalización del Estado, en los términos que disponga la Ley; y
+XXXV. Coordinar y evaluar por medio de la Comisión de Vigilancia, sin perjuicio de su autonomía técnica y de gestión, el desempeño de las funciones del Órgano Superior de Fiscalización del Estado, en los términos que disponga la Ley; y
 
 *REFORMADA, P.O. 8 DE AGOSTO DE 2023*
 
-Expedir, modificar o abrogar, la Ley Orgánica del Tribunal de Justicia Administrativa y las leyes relativas en la materia, para su organización, funcionamiento y regulación, respetando los preceptos establecidos por esta Constitución;
+XXXVI. Expedir, modificar o abrogar, la Ley Orgánica del Tribunal de Justicia Administrativa y las leyes relativas en la materia, para su organización, funcionamiento y regulación, respetando los preceptos establecidos por esta Constitución;
 
-(DEROGADA, P.O. 14 DE ABRIL DE 2025)
+XXXVII. (DEROGADA, P.O. 14 DE ABRIL DE 2025)
 
 *REFORMADA, P.O. 9 DE MAYO DE 2022*
 
-Designar, por el voto de las dos terceras partes de sus miembros presentes, a los titulares de los órganos internos de control de los organismos con autonomía reconocida en ésta Constitución que ejerzan recursos del Presupuesto de Egresos del Estado previa convocatoria que emita la Junta de Coordinación Política a fin de realizar una consulta a la sociedad para recibir propuestas de candidatos, lo anterior con excepción del Titular del Órgano Interno de Control del Tribunal Electoral; y
+XXXVIII. Designar, por el voto de las dos terceras partes de sus miembros presentes, a los titulares de los órganos internos de control de los organismos con autonomía reconocida en ésta Constitución que ejerzan recursos del Presupuesto de Egresos del Estado previa convocatoria que emita la Junta de Coordinación Política a fin de realizar una consulta a la sociedad para recibir propuestas de candidatos, lo anterior con excepción del Titular del Órgano Interno de Control del Tribunal Electoral; y
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Postular el número de personas aspirantes que le corresponda para cada uno de los cargos de elección popular del Poder Judicial del Estado, en los términos que determina esta Constitución y las leyes aplicables.
+XXXIX. Postular el número de personas aspirantes que le corresponda para cada uno de los cargos de elección popular del Poder Judicial del Estado, en los términos que determina esta Constitución y las leyes aplicables.
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Emitir, en los términos de esta Constitución, la convocatoria para la integración del listado de candidaturas para los cargos de Titular de una Magistratura del Supremo Tribunal de Justicia y del Tribunal de Disciplina Judicial de Aguascalientes, así como de personas Juzgadoras del Poder Judicial del Estado;
+XL. Emitir, en los términos de esta Constitución, la convocatoria para la integración del listado de candidaturas para los cargos de Titular de una Magistratura del Supremo Tribunal de Justicia y del Tribunal de Disciplina Judicial de Aguascalientes, así como de personas Juzgadoras del Poder Judicial del Estado;
 
 *REUBICADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Las demás que le concede esta Constitución y la Constitución Política de los Estados Unidos Mexicanos.
+XLI. Las demás que le concede esta Constitución y la Constitución Política de los Estados Unidos Mexicanos.
 
 ##### Sección UNICA · Del Órgano Superior de Fiscalización del Estado.
 
@@ -883,27 +883,27 @@ El Auditor Superior de Fiscalización deberá de reunir los siguientes requisito
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 14 DE AGOSTO DE 2023*
 
-Ser persona ciudadana mexicana, originaria del Estado de Aguascalientes o con residencia mínima de tres años al momento de su designación.
+I. Ser persona ciudadana mexicana, originaria del Estado de Aguascalientes o con residencia mínima de tres años al momento de su designación.
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2023*
 
-Contar el día de su designación, con antigüedad mínima de 10 años, con título profesional de contador público, licenciado en derecho o abogado, licenciado en economía o cualquier otro título profesional relacionado con las actividades de fiscalización, auditoría o de control interno, expedido por autoridad o institución legalmente facultada para ello.
+II. Contar el día de su designación, con antigüedad mínima de 10 años, con título profesional de contador público, licenciado en derecho o abogado, licenciado en economía o cualquier otro título profesional relacionado con las actividades de fiscalización, auditoría o de control interno, expedido por autoridad o institución legalmente facultada para ello.
 
 *REFORMADA, P.O. 14 DE AGOSTO DE 2023*
 
-Contar con experiencia de cinco años en materia de control interno y administración de riesgos, auditoría para la revisión y fiscalización de cuentas públicas, y/o en responsabilidades administrativas.
+III. Contar con experiencia de cinco años en materia de control interno y administración de riesgos, auditoría para la revisión y fiscalización de cuentas públicas, y/o en responsabilidades administrativas.
 
 *REFORMADA, P.O. 14 DE AGOSTO DE 2023*
 
-No haber sido condenado por delito de ejercicio indebido del servicio público, abuso de autoridad, coalición de servidores públicos, concusión, cohecho, peculado, tráfico de influencias, encubrimiento o enriquecimiento ilícito; salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia.
+IV. No haber sido condenado por delito de ejercicio indebido del servicio público, abuso de autoridad, coalición de servidores públicos, concusión, cohecho, peculado, tráfico de influencias, encubrimiento o enriquecimiento ilícito; salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia.
 
 *REFORMADA, P.O. 26 DE FEBRERO DE 2026*
 
-No estar en funciones· de Secretario o su equivalente en el Poder Ejecutivo del Estado, Fiscal General del Estado, Contralor del Estado o de Municipio, Presidente Municipal, Senador, Diputado Federal o local, Síndico o Regidor de algún Ayuntamiento o dirigente de Partido Político, el día que inicie el proceso para designar a la persona titular del Órgano.
+V. No estar en funciones· de Secretario o su equivalente en el Poder Ejecutivo del Estado, Fiscal General del Estado, Contralor del Estado o de Municipio, Presidente Municipal, Senador, Diputado Federal o local, Síndico o Regidor de algún Ayuntamiento o dirigente de Partido Político, el día que inicie el proceso para designar a la persona titular del Órgano.
 
 *ADICIONADA, P.O. 26 DE FEBRERO DE 2026*
 
-No pertenecer al estado eclesiástico ni ser ministro de ningún culto.
+VI. No pertenecer al estado eclesiástico ni ser ministro de ningún culto.
 
 *ADICIONADO, P.O. 8 DE DICIEMBRE DE 2008*
 
@@ -919,7 +919,7 @@ Durante el ejercicio de su encargo no podrá formar parte de la dirigencia de ni
 
 El Órgano Superior de Fiscalización del Estado tendrá las siguientes facultades:
 
-Fiscalizar en forma posterior los ingresos y egresos; la recaudación, administración, el manejo, la custodia y la aplicación de los fondos y recursos públicos, estatales y municipales, incluyendo los recursos de origen federal en términos de los Convenios suscritos conforme a la Ley de Coordinación Fiscal, que manejen los Poderes del Estado, los Ayuntamientos del Estado, las dependencias definidas como tales en la Ley Orgánica de la Administración Pública, así como en la Ley Municipal y sus ordenamientos municipales, los organismos paraestatales o paramunicipales, organismos autónomos, empresas de participación mayoritaria y fideicomisos pertenecientes a la Administración Pública Descentralizada del Gobierno del Estado y de los Ayuntamientos y, en general, de cualquier entidad, persona física o moral, pública o privada, que haya tenido o tenga a su cargo la gestión de recursos públicos estatales o municipales, así como realizar auditorías sobre el desempeño en el cumplimiento de los objetivos contenidos en los programas federales, estatales y municipales, a través de los informes de avance de gestión financiera que se rendirán en los términos que disponga la Ley.
+I. Fiscalizar en forma posterior los ingresos y egresos; la recaudación, administración, el manejo, la custodia y la aplicación de los fondos y recursos públicos, estatales y municipales, incluyendo los recursos de origen federal en términos de los Convenios suscritos conforme a la Ley de Coordinación Fiscal, que manejen los Poderes del Estado, los Ayuntamientos del Estado, las dependencias definidas como tales en la Ley Orgánica de la Administración Pública, así como en la Ley Municipal y sus ordenamientos municipales, los organismos paraestatales o paramunicipales, organismos autónomos, empresas de participación mayoritaria y fideicomisos pertenecientes a la Administración Pública Descentralizada del Gobierno del Estado y de los Ayuntamientos y, en general, de cualquier entidad, persona física o moral, pública o privada, que haya tenido o tenga a su cargo la gestión de recursos públicos estatales o municipales, así como realizar auditorías sobre el desempeño en el cumplimiento de los objetivos contenidos en los programas federales, estatales y municipales, a través de los informes de avance de gestión financiera que se rendirán en los términos que disponga la Ley.
 
 También fiscalizará directamente los recursos estatales y municipales que se destinen y se ejerzan por cualquier entidad, persona física o moral, pública o privada, y los transferidos a fideicomisos, mandatos, fondos o cualquier otra figura jurídica, de conformidad con los procedimientos establecidos en las leyes y sin perjuicio de la competencia de otras autoridades y de los derechos de los usuarios del sistema financiero.
 
@@ -931,7 +931,7 @@ Asimismo, sin perjuicio del principio de posterioridad, en las situaciones excep
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 31 DE OCTUBRE DE 2011*
 
-Entregar el informe del resultado de la revisión de las cuentas públicas al Congreso del Estado por conducto de la Comisión de Vigilancia, en los términos que establezca la Ley, el cual se someterá al Pleno del Congreso y tendrá carácter de público. Dicho informe contendrá al menos, las auditorías practicadas, los dictámenes de su revisión, el apartado correspondiente a la fiscalización del manejo de los recursos estatales o municipales, así como de las participaciones federales o estatales en su caso, por parte de las entidades fiscalizadas y verificación del desempeño en el cumplimiento de los objetivos de los programas estatales o municipales, el cumplimiento de las normas de información financiera para el sector público, los resultados de la gestión financiera, la comprobación de que las entidades se ajustaron a la Ley de Ingresos de la Entidad, según corresponda, y al Presupuesto de Egresos, el análisis de las desviaciones presupuestarias en su caso, así como también un apartado específico con las observaciones del Órgano Superior de Fiscalización del Estado que incluya las justificaciones y aclaraciones que, en su caso, las entidades fiscalizadas hayan presentado sobre las mismas.
+II. Entregar el informe del resultado de la revisión de las cuentas públicas al Congreso del Estado por conducto de la Comisión de Vigilancia, en los términos que establezca la Ley, el cual se someterá al Pleno del Congreso y tendrá carácter de público. Dicho informe contendrá al menos, las auditorías practicadas, los dictámenes de su revisión, el apartado correspondiente a la fiscalización del manejo de los recursos estatales o municipales, así como de las participaciones federales o estatales en su caso, por parte de las entidades fiscalizadas y verificación del desempeño en el cumplimiento de los objetivos de los programas estatales o municipales, el cumplimiento de las normas de información financiera para el sector público, los resultados de la gestión financiera, la comprobación de que las entidades se ajustaron a la Ley de Ingresos de la Entidad, según corresponda, y al Presupuesto de Egresos, el análisis de las desviaciones presupuestarias en su caso, así como también un apartado específico con las observaciones del Órgano Superior de Fiscalización del Estado que incluya las justificaciones y aclaraciones que, en su caso, las entidades fiscalizadas hayan presentado sobre las mismas.
 
 Para tal efecto, de manera previa a la presentación del informe del resultado, se darán a conocer a las entidades fiscalizadas la parte que les corresponda de los resultados de su revisión, a efecto de que éstas presenten las justificaciones y aclaraciones que correspondan, las cuales deberán ser valoradas por el Órgano Superior de Fiscalización del Estado para la elaboración del informe del resultado de la revisión de la Cuenta Pública.
 
@@ -951,11 +951,11 @@ El Órgano Superior de Fiscalización del Estado deberá guardar reserva de sus 
 
 *REFORMADA, P.O. 31 DE OCTUBRE DE 2011*
 
-Investigar los actos u omisiones que impliquen alguna irregularidad o conducta ilícita en el ingreso, egreso, recaudación, administración, manejo, custodia y aplicación de fondos y recursos federales, estatales o municipales y efectuar visitas domiciliarias para exigir la exhibición de libros, documentos y demás información indispensables para la realización de sus investigaciones, sujetándose a la Ley de Fiscalización Superior del Estado, así como a la demás legislación aplicable; y
+III. Investigar los actos u omisiones que impliquen alguna irregularidad o conducta ilícita en el ingreso, egreso, recaudación, administración, manejo, custodia y aplicación de fondos y recursos federales, estatales o municipales y efectuar visitas domiciliarias para exigir la exhibición de libros, documentos y demás información indispensables para la realización de sus investigaciones, sujetándose a la Ley de Fiscalización Superior del Estado, así como a la demás legislación aplicable; y
 
 *REFORMADA, P.O. 11 DE MARZO DE 2024*
 
-Derivado de sus investigaciones y sin perjuicio de la competencia de la Auditoría Superior de la Federación, promover las responsabilidades que sean procedentes ante el Tribunal de Justicia Administrativa y la Fiscalía Estatal Especializada en Combate a la Corrupción para la imposición de las sanciones que correspondan a los servidores públicos y a los particulares.
+IV. Derivado de sus investigaciones y sin perjuicio de la competencia de la Auditoría Superior de la Federación, promover las responsabilidades que sean procedentes ante el Tribunal de Justicia Administrativa y la Fiscalía Estatal Especializada en Combate a la Corrupción para la imposición de las sanciones que correspondan a los servidores públicos y a los particulares.
 
 *[N. DE E. ESTE PÁRRAFO PERTENECE A LA FRACCIÓN IV, P.O. 11 DE MARZO DE 2024.]*
 
@@ -975,23 +975,23 @@ Durante el receso del Congreso funcionará una Diputación Permanente, integrada
 
 La Diputación Permanente, tendrá las siguientes facultades:
 
-Admitir las iniciativas de Ley o de Decreto que se le presenten para que el Congreso les dé curso en el período ordinario de sesiones correspondiente.
+I. Admitir las iniciativas de Ley o de Decreto que se le presenten para que el Congreso les dé curso en el período ordinario de sesiones correspondiente.
 
-Despachar los asuntos de mero trámite.
+II. Despachar los asuntos de mero trámite.
 
-Convocar al Congreso a sesiones extraordinarias, cuando lo juzgue necesario o el Poder Ejecutivo lo solicite.
+III. Convocar al Congreso a sesiones extraordinarias, cuando lo juzgue necesario o el Poder Ejecutivo lo solicite.
 
-Cambiar temporalmente la residencia de los Poderes del Estado, en casos de suma urgencia, mediante la aprobación del Ejecutivo.
+IV. Cambiar temporalmente la residencia de los Poderes del Estado, en casos de suma urgencia, mediante la aprobación del Ejecutivo.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 3 DE MARZO DE 2003*
 
-Recibir durante el receso del Congreso del Estado las iniciativas de Ley o proposiciones y turnarlas para dictamen a las comisiones del Congreso que por razón de su competencia les corresponda, a fin de que se despachen en el inmediato periodo de sesiones.
+V. Recibir durante el receso del Congreso del Estado las iniciativas de Ley o proposiciones y turnarlas para dictamen a las comisiones del Congreso que por razón de su competencia les corresponda, a fin de que se despachen en el inmediato periodo de sesiones.
 
 *REFORMADA, P.O. 31 DE OCTUBRE DE 2011*
 
-Ejercer las mismas funciones que el Congreso en los casos de las Fracciones XIV, XVI, XVII, XVIII y XXX párrafo segundo, del Artículo 27 de esta Constitución; y
+VI. Ejercer las mismas funciones que el Congreso en los casos de las Fracciones XIV, XVI, XVII, XVIII y XXX párrafo segundo, del Artículo 27 de esta Constitución; y
 
-Las demás que le confiere esta Constitución.
+VII. Las demás que le confiere esta Constitución.
 
 #### Capítulo NOVENO · De la Iniciativa y Formación de las Leyes.
 
@@ -1003,23 +1003,23 @@ La iniciativa de las leyes corresponde:
 
 *REFORMADA, P.O. 29 DE ENERO DE 2018*
 
-A los Diputados al Congreso del Estado;
+I. A los Diputados al Congreso del Estado;
 
 *REFORMADA, P.O. 29 DE ENERO DE 2018*
 
-Al Gobernador del Estado;
+II. Al Gobernador del Estado;
 
 *REFORMADA, P.O. 29 DE ENERO DE 2018*
 
-Al Supremo Tribunal de Justicia, en asuntos de su ramo;
+III. Al Supremo Tribunal de Justicia, en asuntos de su ramo;
 
 *REFORMADA, P.O. 29 DE ENERO DE 2018*
 
-A los Ayuntamientos, en los asuntos de su competencia; y
+IV. A los Ayuntamientos, en los asuntos de su competencia; y
 
 *ADICIONADA, P.O. 29 DE ENERO DE 2018*
 
-A los ciudadanos que en términos de esta Constitución y la ley de la materia, presenten una Iniciativa Ciudadana.
+V. A los ciudadanos que en términos de esta Constitución y la ley de la materia, presenten una Iniciativa Ciudadana.
 
 ###### Artículo 31.
 
@@ -1087,15 +1087,15 @@ Para ser Gobernador del Estado, se requiere:
 
 *REFORMADA, P.O. 5 DE JUNIO DE 2023*
 
-Ser ciudadano mexicano por nacimiento, nativo del Estado o con residencia efectiva en él no menor de diez años inmediatamente anteriores al día de la elección;
+I. Ser ciudadano mexicano por nacimiento, nativo del Estado o con residencia efectiva en él no menor de diez años inmediatamente anteriores al día de la elección;
 
 *REFORMADA, P.O. 5 DE JUNIO DE 2023*
 
-Estar en pleno goce y ejercicio de sus derechos; y
+II. Estar en pleno goce y ejercicio de sus derechos; y
 
 *REFORMADA, P.O. 26 DE ENERO DE 2009*
 
-Tener cuando menos treinta años cumplidos al día de la elección.
+III. Tener cuando menos treinta años cumplidos al día de la elección.
 
 ###### Artículo 38.
 
@@ -1105,27 +1105,27 @@ No puede ser Gobernador:
 
 *REFORMADA, P.O. 5 DE JUNIO DE 2023*
 
-El ministro de culto religioso, salvo que dejare de ser ministro de culto con la anticipación y en la forma que establece la Ley Reglamentaria del Artículo 130 de la Constitución Política de los Estados Unidos Mexicanos;
+I. El ministro de culto religioso, salvo que dejare de ser ministro de culto con la anticipación y en la forma que establece la Ley Reglamentaria del Artículo 130 de la Constitución Política de los Estados Unidos Mexicanos;
 
 *REFORMADA, P.O. 5 DE JUNIO DE 2023*
 
-La persona a quien por sentencia ejecutoria se le haya impuesto como pena la suspensión de los derechos o prerrogativas de los ciudadanos, o haya sido condenada mediante sentencia ejecutoria por delito doloso de acoso, abuso sexual, violencia de género y/o violencia familiar, por delitos de hechos de corrupción o de los previstos como tipos penales protectores de la administración pública, por el delito o infracción a la normatividad electoral consistente en violencia política contra las mujeres en razón de género o por sentencia que haya causado estado por Faltas Administrativas Graves en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia;
+II. La persona a quien por sentencia ejecutoria se le haya impuesto como pena la suspensión de los derechos o prerrogativas de los ciudadanos, o haya sido condenada mediante sentencia ejecutoria por delito doloso de acoso, abuso sexual, violencia de género y/o violencia familiar, por delitos de hechos de corrupción o de los previstos como tipos penales protectores de la administración pública, por el delito o infracción a la normatividad electoral consistente en violencia política contra las mujeres en razón de género o por sentencia que haya causado estado por Faltas Administrativas Graves en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia;
 
 *REFORMADA, P.O. 5 DE JUNIO DE 2023*
 
-La deudora o deudor alimentario moroso, salvo que acredite estar al corriente del pago o salde esa deuda;
+III. La deudora o deudor alimentario moroso, salvo que acredite estar al corriente del pago o salde esa deuda;
 
 *REFORMADA, P.O. 2 DE JULIO DE 2026*
 
-El que haya desempeñado con anterioridad ese cargo por elección popular;
+IV. El que haya desempeñado con anterioridad ese cargo por elección popular;
 
 *REFORMADA, P.O. 2 DE JULIO DE 2026*
 
-El servidor público sea cual fuere el origen de su designación a menos que se separe de su cargo 90 días antes de la elección; y
+V. El servidor público sea cual fuere el origen de su designación a menos que se separe de su cargo 90 días antes de la elección; y
 
 *ADICIONADA, P.O. 2 DE JULIO DE 2026*
 
-La persona que tenga o haya tenido en los tres años anteriores al día de la elección vínculo de matrimonio, concubinato, unión de hecho o parentesco por consanguinidad en línea recta sin limitación de grado, en línea colateral hasta el cuarto grado, de afinidad hasta el segundo grado o civil, con la persona titular de la Gubernatura del Estado en funciones.
+VI. La persona que tenga o haya tenido en los tres años anteriores al día de la elección vínculo de matrimonio, concubinato, unión de hecho o parentesco por consanguinidad en línea recta sin limitación de grado, en línea colateral hasta el cuarto grado, de afinidad hasta el segundo grado o civil, con la persona titular de la Gubernatura del Estado en funciones.
 
 ###### Artículo 39.
 
@@ -1181,95 +1181,95 @@ En los casos en que el Gobernador se ausente legalmente del territorio del Estad
 
 Son facultades y obligaciones del Gobernador:
 
-Promulgar y ejecutar las Leyes que expida el Congreso del Estado, proveyendo en la esfera administrativa a su exacta observancia.
+I. Promulgar y ejecutar las Leyes que expida el Congreso del Estado, proveyendo en la esfera administrativa a su exacta observancia.
 
 *REFORMADA, P.O. 28 DE JULIO DE 2014*
 
-Presentar cada año al Congreso del Estado a más tardar el 31 de octubre los proyectos de Ley de Ingresos y Presupuesto de Egresos para el Ejercicio Fiscal siguiente, excepto cuando el Gobernador inicie su encargo en la fecha prevista en el Artículo 41, en cuyo caso el Gobernador entrante entregará los proyectos a más tardar el 15 de noviembre, mismos que deberán incluir: los ingresos que de sus actividades generen las dependencias definidas como tales en la Ley Orgánica de la Administración Pública del Estado, los organismos paraestatales, organismos autónomos, empresas de participación mayoritaria y fideicomisos pertenecientes a la Administración Pública Descentralizada del Gobierno del Estado; los presupuestos de egresos de cada uno de éstos y sus programas, debiendo comparecer el Secretario de Finanzas ante el Pleno y Comisiones a dar cuenta del mismo, y si lo considera conveniente la Comisión de Vigilancia, también deberán comparecer ante ésta, los responsables del gasto de los Poderes del Estado, así como de los organismos y dependencias;
+II. Presentar cada año al Congreso del Estado a más tardar el 31 de octubre los proyectos de Ley de Ingresos y Presupuesto de Egresos para el Ejercicio Fiscal siguiente, excepto cuando el Gobernador inicie su encargo en la fecha prevista en el Artículo 41, en cuyo caso el Gobernador entrante entregará los proyectos a más tardar el 15 de noviembre, mismos que deberán incluir: los ingresos que de sus actividades generen las dependencias definidas como tales en la Ley Orgánica de la Administración Pública del Estado, los organismos paraestatales, organismos autónomos, empresas de participación mayoritaria y fideicomisos pertenecientes a la Administración Pública Descentralizada del Gobierno del Estado; los presupuestos de egresos de cada uno de éstos y sus programas, debiendo comparecer el Secretario de Finanzas ante el Pleno y Comisiones a dar cuenta del mismo, y si lo considera conveniente la Comisión de Vigilancia, también deberán comparecer ante ésta, los responsables del gasto de los Poderes del Estado, así como de los organismos y dependencias;
 
 *REFORMADA, P.O. 2 DE JUNIO DE 2025*
 
-Solicitar al Congreso la autorización para celebrar Proyectos de Prestación de Servicios o Asociaciones Público-Privadas, Obra Pública Financiada así como de las partidas plurianuales que se deriven de dichos esquemas para ser incluidos en el Presupuesto de Egresos con cargo a las cuales se harán los pagos plurianuales, las cantidades máximas a pagar anualmente, el plazo de duración del proyecto, en su caso la afectación patrimonial, y el otorgamiento de garantías requeridas para cubrir los gastos correspondientes a las obligaciones contraídas, de conformidad a lo establecido en las Fracciones III y XXXIV del Artículo 27 de esta Constitución y las disposiciones de la Ley de la materia.
+III. Solicitar al Congreso la autorización para celebrar Proyectos de Prestación de Servicios o Asociaciones Público-Privadas, Obra Pública Financiada así como de las partidas plurianuales que se deriven de dichos esquemas para ser incluidos en el Presupuesto de Egresos con cargo a las cuales se harán los pagos plurianuales, las cantidades máximas a pagar anualmente, el plazo de duración del proyecto, en su caso la afectación patrimonial, y el otorgamiento de garantías requeridas para cubrir los gastos correspondientes a las obligaciones contraídas, de conformidad a lo establecido en las Fracciones III y XXXIV del Artículo 27 de esta Constitución y las disposiciones de la Ley de la materia.
 
 *REFORMADA, P.O. 20 DE ABRIL DE 2015*
 
-Informar anualmente y por escrito al Congreso del Estado, dentro del período comprendido entre el 15 y el 30 de septiembre, sobre el estado general que guarde la administración pública estatal.
+IV. Informar anualmente y por escrito al Congreso del Estado, dentro del período comprendido entre el 15 y el 30 de septiembre, sobre el estado general que guarde la administración pública estatal.
 
-Pedir y dar informes al Congreso sobre cualquier ramo de la Administración, y al Supremo Tribunal sobre el de Justicia.
+V. Pedir y dar informes al Congreso sobre cualquier ramo de la Administración, y al Supremo Tribunal sobre el de Justicia.
 
-Reconocer, cuando después de una elección se instale más de un Cuerpo Legislativo, cuál es el que representa la legalidad; y cuando estuviere dividido el Congreso en varios grupos, al que tenga quórum legal.
+VI. Reconocer, cuando después de una elección se instale más de un Cuerpo Legislativo, cuál es el que representa la legalidad; y cuando estuviere dividido el Congreso en varios grupos, al que tenga quórum legal.
 
-Celebrar convenios:
+VII. Celebrar convenios:
 
-\- De coordinación con las Secretarías de Estado y con los Municipios.
+a). - De coordinación con las Secretarías de Estado y con los Municipios.
 
-\- Sobre límites con los Estados vecinos previa aprobación del Congreso.
+b). - Sobre límites con los Estados vecinos previa aprobación del Congreso.
 
-\- Respecto de cualquier otra materia de su competencia, con los demás Estados de la República; y
+c). - Respecto de cualquier otra materia de su competencia, con los demás Estados de la República; y
 
-\- En general, con las personas de derecho privado.
+d). - En general, con las personas de derecho privado.
 
-Concertar empréstitos en los términos de la fracción IV del Artículo 27 de esta Constitución.
+VIII. Concertar empréstitos en los términos de la fracción IV del Artículo 27 de esta Constitución.
 
 *REFORMADA, P.O. 13 DE ENERO DE 2020*
 
-Ejercer actos de dominio sobre los bienes de la propiedad del Estado, con autorización del Congreso, en los términos de la ley en la materia.
+IX. Ejercer actos de dominio sobre los bienes de la propiedad del Estado, con autorización del Congreso, en los términos de la ley en la materia.
 
 *REFORMADA, P.O. 17 DE AGOSTO DE 2015*
 
-Nombrar y remover al Secretario General de Gobierno, al Secretario de Finanzas y a los demás servidores públicos del Poder Ejecutivo Estatal; así como ejercer las facultades en la designación y remoción del Fiscal General del Estado en términos de lo establecido en el Artículo 59 de esta Constitución;
+X. Nombrar y remover al Secretario General de Gobierno, al Secretario de Finanzas y a los demás servidores públicos del Poder Ejecutivo Estatal; así como ejercer las facultades en la designación y remoción del Fiscal General del Estado en términos de lo establecido en el Artículo 59 de esta Constitución;
 
-Facilitar al Poder Judicial el auxilio que necesite para el ejercicio de sus funciones y hacer que se cumplan las sentencias de los Tribunales.
+XI. Facilitar al Poder Judicial el auxilio que necesite para el ejercicio de sus funciones y hacer que se cumplan las sentencias de los Tribunales.
 
-Solicitar de la Diputación Permanente que convoque al Congreso a sesiones extraordinarias cuando fuere necesario.
+XII. Solicitar de la Diputación Permanente que convoque al Congreso a sesiones extraordinarias cuando fuere necesario.
 
 *REFORMADA, P.O. 29 DE JULIO DE 2013*
 
-Expedir títulos profesionales respecto de estudios realizados en instituciones dependientes del Estado, así como otorgar el premio Aguascalientes conforme al decreto que el propio ejecutivo emita.
+XIII. Expedir títulos profesionales respecto de estudios realizados en instituciones dependientes del Estado, así como otorgar el premio Aguascalientes conforme al decreto que el propio ejecutivo emita.
 
-Conceder, conforme a la Ley, indulto, reducción y conmutación de penas.
+XIV. Conceder, conforme a la Ley, indulto, reducción y conmutación de penas.
 
-Decretar la expropiación, por causa de utilidad pública, con los requisitos y formalidades que establezca la Ley de la materia.
+XV. Decretar la expropiación, por causa de utilidad pública, con los requisitos y formalidades que establezca la Ley de la materia.
 
-Disponer de la Policía Preventiva Municipal en los casos que juzgue como de fuerza mayor o alteración grave del orden público.
+XVI. Disponer de la Policía Preventiva Municipal en los casos que juzgue como de fuerza mayor o alteración grave del orden público.
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Postular el número de personas aspirantes que le corresponda para cada uno de los cargos de elección popular del Poder Judicial del Estado, en los términos que determina esta Constitución y las leyes aplicables.
+XVII. Postular el número de personas aspirantes que le corresponda para cada uno de los cargos de elección popular del Poder Judicial del Estado, en los términos que determina esta Constitución y las leyes aplicables.
 
 *REFORMADA, P.O. 28 DE JULIO DE 2014*
 
-Ejercer las facultades que en materia de Vialidad Estatal le asignen las Leyes;
+XVIII. Ejercer las facultades que en materia de Vialidad Estatal le asignen las Leyes;
 
 *REFORMADA, P.O. 28 DE JULIO DE 2014*
 
-En cualquier momento, optar por un gobierno de coalición con uno o varios de los partidos políticos representados en el Congreso del Estado.
+XIX. En cualquier momento, optar por un gobierno de coalición con uno o varios de los partidos políticos representados en el Congreso del Estado.
 
 *REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
 
 El gobierno de coalición se regulará por el convenio y el programa respectivos, los cuales deberán ser aprobados por la mayoría de los miembros presentes del Congreso del Estado. El convenio establecerá las causas de la disolución del gobierno de coalición;
 
-(DEROGADA, P.O. 14 DE ABRIL DE 2025)
+XX. (DEROGADA, P.O. 14 DE ABRIL DE 2025)
 
 *REFORMADA, P.O. 11 DE NOVIEMBRE DE 2019*
 
-Promover el desarrollo rural integral sostenible del Estado, en los términos que le asignen las Leyes;
+XXI. Promover el desarrollo rural integral sostenible del Estado, en los términos que le asignen las Leyes;
 
 *REFORMADA, P.O. 4 DE SEPTIEMBRE DE 2023*
 
-Fomentar, promover e impulsar valores sociales y políticas públicas destinadas a fortalecer el desarrollo armónico de la familia como núcleo de la sociedad.
+XXII. Fomentar, promover e impulsar valores sociales y políticas públicas destinadas a fortalecer el desarrollo armónico de la familia como núcleo de la sociedad.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 4 DE SEPTIEMBRE DE 2023*
 
-Regir al Poder Ejecutivo bajo el principio de gobierno abierto, lo cual involucra un ejercicio gubernamental orientado en los principios de transparencia, rendición de cuentas, participación ciudadana, accesibilidad e innovación tecnológica; y
+XXIII. Regir al Poder Ejecutivo bajo el principio de gobierno abierto, lo cual involucra un ejercicio gubernamental orientado en los principios de transparencia, rendición de cuentas, participación ciudadana, accesibilidad e innovación tecnológica; y
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Designar a una persona integrante del Órgano de Administración Judicial del Poder Judicial del Estado, conforme lo dispuesto (sic) esta Constitución.
+XXIV. Designar a una persona integrante del Órgano de Administración Judicial del Poder Judicial del Estado, conforme lo dispuesto (sic) esta Constitución.
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 18 DE DICIEMBRE DE 2024*
 
-Las demás que esta Constitución, la Constitución Política de los Estados Unidos Mexicanos, los tratados internacionales de los que el Estado Mexicano sea parte y otras disposiciones jurídicas le confieran.
+XXV. Las demás que esta Constitución, la Constitución Política de los Estados Unidos Mexicanos, los tratados internacionales de los que el Estado Mexicano sea parte y otras disposiciones jurídicas le confieran.
 
 ###### Artículo 47.
 
@@ -1285,23 +1285,23 @@ El cargo de Gobernador solo es renunciable por causa grave que calificará el Co
 
 Para el Despacho de los negocios de la Administración Pública del Estado, habrá un Secretario General de Gobierno, quien deberá reunir los siguientes requisitos:
 
-Ser ciudadano mexicano por nacimiento, nativo del Estado o con residencia efectiva en él, no menor de cinco años inmediatamente anteriores al día de la designación;
+I. Ser ciudadano mexicano por nacimiento, nativo del Estado o con residencia efectiva en él, no menor de cinco años inmediatamente anteriores al día de la designación;
 
 *REFORMADA, P.O. 5 DE JUNIO DE 2023*
 
-Estar en pleno goce y ejercicio de sus derechos;
+II. Estar en pleno goce y ejercicio de sus derechos;
 
 *REFORMADA P.O. 5 DE JUNIO DE 2023*
 
-Ser mayor de 30 años;
+III. Ser mayor de 30 años;
 
 *ADICIONADA, P.O. 5 DE JUNIO DE 2023*
 
-No ser deudora o deudor alimentario moroso, salvo que acredite estar al corriente del pago o salde esa deuda; y
+IV. No ser deudora o deudor alimentario moroso, salvo que acredite estar al corriente del pago o salde esa deuda; y
 
 *ADICIONADA, P.O. 5 DE JUNIO DE 2023*
 
-No haber sido condenado mediante sentencia ejecutoria por delito doloso de acoso, abuso sexual, violencia de género y/o violencia familiar, por delitos de hechos de corrupción o de los previstos como tipos penales protectores de la administración pública, por el delito o infracción a la normatividad electoral consistente en violencia política contra las mujeres en razón de género o por sentencia que haya causado estado por Faltas Administrativas Graves en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia.
+V. No haber sido condenado mediante sentencia ejecutoria por delito doloso de acoso, abuso sexual, violencia de género y/o violencia familiar, por delitos de hechos de corrupción o de los previstos como tipos penales protectores de la administración pública, por el delito o infracción a la normatividad electoral consistente en violencia política contra las mujeres en razón de género o por sentencia que haya causado estado por Faltas Administrativas Graves en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia.
 
 ###### Artículo 49.
 
@@ -1485,33 +1485,33 @@ Para ser titular de una Magistratura del Supremo Tribunal de Justicia y del Trib
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Contar con ciudadanía mexicana por nacimiento, ser originaria del Estado o con residencia en él no menor de un año inmediatamente anteriores a la fecha de la publicación de la convocatoria a elección;
+I. Contar con ciudadanía mexicana por nacimiento, ser originaria del Estado o con residencia en él no menor de un año inmediatamente anteriores a la fecha de la publicación de la convocatoria a elección;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Poseer Título de Licenciatura en Derecho o equivalente, expedido legalmente, contar con un promedio general no menor a ocho puntos o su equivalente, y de nueve puntos o su equivalente en las materias relacionadas con el cargo al que se postula en la licenciatura, especialidad, maestría o doctorado; además, deberá acreditar que cuenta con experiencia práctica en el ejercicio de la actividad jurídica afín a su candidatura por una antigüedad mínima de tres años anteriores al día de la publicación de la convocatoria respectiva a la elección del cargo por el que se postule, conforme al proceso de evaluación establecido, con base en esta Constitución, en la Convocatoria del Congreso;
+II. Poseer Título de Licenciatura en Derecho o equivalente, expedido legalmente, contar con un promedio general no menor a ocho puntos o su equivalente, y de nueve puntos o su equivalente en las materias relacionadas con el cargo al que se postula en la licenciatura, especialidad, maestría o doctorado; además, deberá acreditar que cuenta con experiencia práctica en el ejercicio de la actividad jurídica afín a su candidatura por una antigüedad mínima de tres años anteriores al día de la publicación de la convocatoria respectiva a la elección del cargo por el que se postule, conforme al proceso de evaluación establecido, con base en esta Constitución, en la Convocatoria del Congreso;
 
-(DEROGADA, P.O. 18 DE DICIEMBRE DE 2024)
+III. (DEROGADA, P.O. 18 DE DICIEMBRE DE 2024)
 
 *REFORMADA, P.O. 5 DE JUNIO DE 2023*
 
-No pertenecer al estado eclesiástico ni ser ministro de ningún culto;
+IV. No pertenecer al estado eclesiástico ni ser ministro de ningún culto;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-No haber sido titular de una Secretaría o su equivalente en el Poder Ejecutivo del Estado, de la Fiscalía General del Estado, Senador o Senadora, o Diputado o Diputada Federal o Local, o dirigente de Partido Político durante el año previo al día de la publicación de la convocatoria señalada en la facción I del artículo 54 de esta Constitución;
+V. No haber sido titular de una Secretaría o su equivalente en el Poder Ejecutivo del Estado, de la Fiscalía General del Estado, Senador o Senadora, o Diputado o Diputada Federal o Local, o dirigente de Partido Político durante el año previo al día de la publicación de la convocatoria señalada en la facción I del artículo 54 de esta Constitución;
 
 *ADICIONADA, P.O. 5 DE JUNIO DE 2023*
 
-No ser deudora o deudor alimentario moroso, salvo que acredite estar al corriente del pago o salde esa deuda; y
+VI. No ser deudora o deudor alimentario moroso, salvo que acredite estar al corriente del pago o salde esa deuda; y
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Gozar de buena reputación y no haber sido condenada por delito doloso con sanción privativa de la libertad o por sentencia que haya causado estado por faltas administrativas graves en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia;
+VII. Gozar de buena reputación y no haber sido condenada por delito doloso con sanción privativa de la libertad o por sentencia que haya causado estado por faltas administrativas graves en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia;
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Aprobar las evaluaciones que prevé esta Constitución.
+VIII. Aprobar las evaluaciones que prevé esta Constitución.
 
 ###### Artículo 54.
 
@@ -1521,59 +1521,59 @@ Las personas titulares de las Magistraturas del Supremo Tribunal de Justicia del
 
 La elección se desarrollará conforme el siguiente procedimiento:
 
-En el año anterior al día de la elección ordinaria, el Órgano de Administración Judicial del Poder Judicial del Estado, notificará al Congreso y al Poder Ejecutivo, los cargos que deban someterse a elección, la especialización por materia en caso de personas juzgadoras, y demás información que resulte necesaria a ese efecto.
+I. En el año anterior al día de la elección ordinaria, el Órgano de Administración Judicial del Poder Judicial del Estado, notificará al Congreso y al Poder Ejecutivo, los cargos que deban someterse a elección, la especialización por materia en caso de personas juzgadoras, y demás información que resulte necesaria a ese efecto.
 
-El Congreso, dentro de los cinco días naturales contados a partir del inicio del proceso electoral respectivo, publicará la convocatoria a la elección correspondiente, que contendrá el listado de los cargos a elegir, requisitos, las etapas completas del procedimiento, las fechas y plazos, los cuales serán improrrogables y los que se determinen en ley;
+II. El Congreso, dentro de los cinco días naturales contados a partir del inicio del proceso electoral respectivo, publicará la convocatoria a la elección correspondiente, que contendrá el listado de los cargos a elegir, requisitos, las etapas completas del procedimiento, las fechas y plazos, los cuales serán improrrogables y los que se determinen en ley;
 
-Dentro de los tres días posteriores a la emisión de la Convocatoria, cada Poder integrará un Comité de Evaluación conformado por tres personas reconocidas en la actividad jurídica, responsable, en una primera fase, de:
+III. Dentro de los tres días posteriores a la emisión de la Convocatoria, cada Poder integrará un Comité de Evaluación conformado por tres personas reconocidas en la actividad jurídica, responsable, en una primera fase, de:
 
-Recibir los expedientes de las personas aspirantes y evaluar el cumplimiento de los requisitos constitucionales y legales;
+a) Recibir los expedientes de las personas aspirantes y evaluar el cumplimiento de los requisitos constitucionales y legales;
 
-Identificar a las personas que cumplan con todos los requisitos constitucionales y legales;
+b) Identificar a las personas que cumplan con todos los requisitos constitucionales y legales;
 
-Remitir la lista de esas personas para la evaluación técnica jurídica correspondiente conforme al cargo al que se aspire;
+c) Remitir la lista de esas personas para la evaluación técnica jurídica correspondiente conforme al cargo al que se aspire;
 
 Para solicitar su registro ante cualquiera de los Comités, los interesados deberán presentar un ensayo sucinto donde justifiquen los motivos de su postulación, su experiencia, su capacidad profesional, formación jurídica e idoneidad para desempeñar el cargo para el cual se postulan, y se precise el cumplimiento de los demás requisitos, además de entregar cinco cartas de referencia de sus vecinos, colegas o personas que respalden su idoneidad para desempeñar el cargo;
 
 Las personas aspirantes podrán registrarse para diversos cargos, pero sólo podrán ser postulados en la boleta para uno sólo. No podrán ser postulados en la boleta quienes lo sean en la elección de integrantes del Poder Judicial de la Federación.
 
-Quienes cumplan con los requisitos constitucionales se someterán a una evaluación técnica-jurídica, elaborada con parámetros objetivos, razonables y acordes a la especialidad de las funciones a desempeñar, con base a lo establecido en la ley y en la convocatoria, que será aplicada por el Órgano de Administración Judicial del Poder Judicial del Estado, auxiliado por sus órganos especializados.
+IV. Quienes cumplan con los requisitos constitucionales se someterán a una evaluación técnica-jurídica, elaborada con parámetros objetivos, razonables y acordes a la especialidad de las funciones a desempeñar, con base a lo establecido en la ley y en la convocatoria, que será aplicada por el Órgano de Administración Judicial del Poder Judicial del Estado, auxiliado por sus órganos especializados.
 
 Una vez que el Órgano de Administración Judicial del Poder Judicial del Estado obtenga los resultados de la evaluación técnica-jurídica, integrará una lista de hasta seis personas por género que la hayan acreditado y resulten mejor evaluadas, en orden decreciente, por cada uno de los cargos a elegir y la enviará a cada Poder. El resultado de esta evaluación será inatacable.
 
-En los términos de la Convocatoria, las personas que integran la lista a que se refiere el inciso anterior pasarán a la segunda fase de la evaluación ante el Comité de Evaluación que corresponda. Cada Comité evaluará, conforme a los parámetros establecidos en ley, la idoneidad del aspirante para el cargo, así como su honestidad, buena fama pública, antecedentes académicos y profesionales en el ejercicio de la actividad jurídica. Los resultados de estas evaluaciones serán inatacables.
+V. En los términos de la Convocatoria, las personas que integran la lista a que se refiere el inciso anterior pasarán a la segunda fase de la evaluación ante el Comité de Evaluación que corresponda. Cada Comité evaluará, conforme a los parámetros establecidos en ley, la idoneidad del aspirante para el cargo, así como su honestidad, buena fama pública, antecedentes académicos y profesionales en el ejercicio de la actividad jurídica. Los resultados de estas evaluaciones serán inatacables.
 
-Al concluir la segunda fase, los Comités de Evaluación, conformarán un listado de hasta cuatro personas, por género, que la hayan acreditado y resulten mejor evaluadas para cada cargo, respecto de la elección de integrantes del Supremo Tribunal de Justicia del Estado y del Tribunal de Disciplina Judicial de Aguascalientes, y un listado de hasta cuatro personas por género, mejor evaluadas para ocupar la titularidad de cada juzgado. Los Comités remitirán los listados a la autoridad que represente a cada Poder del Estado para que realicen la postulación correspondiente. La decisión del Comité será inatacable.
+VI. Al concluir la segunda fase, los Comités de Evaluación, conformarán un listado de hasta cuatro personas, por género, que la hayan acreditado y resulten mejor evaluadas para cada cargo, respecto de la elección de integrantes del Supremo Tribunal de Justicia del Estado y del Tribunal de Disciplina Judicial de Aguascalientes, y un listado de hasta cuatro personas por género, mejor evaluadas para ocupar la titularidad de cada juzgado. Los Comités remitirán los listados a la autoridad que represente a cada Poder del Estado para que realicen la postulación correspondiente. La decisión del Comité será inatacable.
 
 Cada uno de los Poderes Ejecutivo, Legislativo y Judicial podrán postular hasta dos candidaturas por cargo, de manera paritaria.
 
-Cada Poder integrará el expediente definitivo de la persona postulada, con los documentos que acrediten el cumplimiento de todos los requisitos y lo remitirá al Instituto Estatal Electoral en el plazo definido en la convocatoria;
+VII. Cada Poder integrará el expediente definitivo de la persona postulada, con los documentos que acrediten el cumplimiento de todos los requisitos y lo remitirá al Instituto Estatal Electoral en el plazo definido en la convocatoria;
 
-El Órgano de Administración Judicial del Poder Judicial del Estado, remitirá al Instituto Estatal Electoral el listado de las personas que se encuentren en funciones al cierre de la convocatoria respectiva cuando manifiesten su intención de participar en la elección en el plazo definido en la Convocatoria;
+VIII. El Órgano de Administración Judicial del Poder Judicial del Estado, remitirá al Instituto Estatal Electoral el listado de las personas que se encuentren en funciones al cierre de la convocatoria respectiva cuando manifiesten su intención de participar en la elección en el plazo definido en la Convocatoria;
 
-Los Poderes podrán postular a la misma persona para el cargo a elegir. Los Poderes que no remitan sus postulaciones al término del plazo previsto en la convocatoria no podrán hacerlo posteriormente.
+IX. Los Poderes podrán postular a la misma persona para el cargo a elegir. Los Poderes que no remitan sus postulaciones al término del plazo previsto en la convocatoria no podrán hacerlo posteriormente.
 
-Las personas magistradas y juzgadoras que ocupen un cargo de los que hayan de someterse a elección popular, deberán manifestar su deseo de participar en la elección, antes del cierre de registros previsto en la convocatoria.
+X. Las personas magistradas y juzgadoras que ocupen un cargo de los que hayan de someterse a elección popular, deberán manifestar su deseo de participar en la elección, antes del cierre de registros previsto en la convocatoria.
 
-El Instituto Estatal Electoral será el responsable de todas las etapas del proceso electivo.
+XI. El Instituto Estatal Electoral será el responsable de todas las etapas del proceso electivo.
 
-La etapa de preparación de la elección de cargos de personas juzgadoras será declarada en la misma sesión en la que se dé inicio al proceso electoral local ordinario por el Instituto Estatal Electoral. El Instituto Estatal Electoral podrá suscribir los convenios de colaboración que sean necesarios para el cumplimiento de sus funciones.
+XII. La etapa de preparación de la elección de cargos de personas juzgadoras será declarada en la misma sesión en la que se dé inicio al proceso electoral local ordinario por el Instituto Estatal Electoral. El Instituto Estatal Electoral podrá suscribir los convenios de colaboración que sean necesarios para el cumplimiento de sus funciones.
 
-Las personas que resulten candidatas tendrán derecho a acceder a tiempos de radio y televisión de manera igualitaria, conforme a la distribución del tiempo que señale la ley, podrán, además, participar en foros de debate organizados por el Instituto Estatal Electoral o en aquellos organizados gratuitamente por el sector público, privado o social en condiciones de equidad.
+XIII. Las personas que resulten candidatas tendrán derecho a acceder a tiempos de radio y televisión de manera igualitaria, conforme a la distribución del tiempo que señale la ley, podrán, además, participar en foros de debate organizados por el Instituto Estatal Electoral o en aquellos organizados gratuitamente por el sector público, privado o social en condiciones de equidad.
 
-Queda prohibido cualquier tipo de financiamiento público o privado para las campañas de todos los cargos sometidos a elección del Poder Judicial del Estado, de igual forma está prohibido que las personas candidatas adquirir por sí o por interpósita persona, espacios en radio y televisión o en cualquier otro medio de comunicación para promocionarse.
+XIV. Queda prohibido cualquier tipo de financiamiento público o privado para las campañas de todos los cargos sometidos a elección del Poder Judicial del Estado, de igual forma está prohibido que las personas candidatas adquirir por sí o por interpósita persona, espacios en radio y televisión o en cualquier otro medio de comunicación para promocionarse.
 
-Los partidos políticos y las personas servidoras públicas tendrán prohibido realizar actos de proselitismo, promoción o manifestarse a favor o en contra de cualquier candidatura.
+XV. Los partidos políticos y las personas servidoras públicas tendrán prohibido realizar actos de proselitismo, promoción o manifestarse a favor o en contra de cualquier candidatura.
 
-La ley establecerá la forma en la que se desarrollarán las campañas, así como las restricciones y sanciones aplicables a las personas candidatas y servidoras públicas cuyas acciones, manifestaciones o propuestas excedan o contravengan los parámetros constitucionales y legales alterando los principios de equidad y neutralidad en la contienda.
+XVI. La ley establecerá la forma en la que se desarrollarán las campañas, así como las restricciones y sanciones aplicables a las personas candidatas y servidoras públicas cuyas acciones, manifestaciones o propuestas excedan o contravengan los parámetros constitucionales y legales alterando los principios de equidad y neutralidad en la contienda.
 
-La ley secundaria determinará las características de las boletas, en los términos de esta Constitución.
+XVII. La ley secundaria determinará las características de las boletas, en los términos de esta Constitución.
 
-En la etapa de resultados, el Instituto Estatal Electoral debe realizar los cómputos de la elección, publicar los resultados, entregar las constancias de mayoría y asignar los cargos, observando el principio de paridad de género. Tendrá la facultad de declarar la validez de la elección;
+XVIII. En la etapa de resultados, el Instituto Estatal Electoral debe realizar los cómputos de la elección, publicar los resultados, entregar las constancias de mayoría y asignar los cargos, observando el principio de paridad de género. Tendrá la facultad de declarar la validez de la elección;
 
-La ley establecerá los medios de impugnación con los que puedan controvertirse actos u omisiones de todas las autoridades involucradas en el proceso;
+XIX. La ley establecerá los medios de impugnación con los que puedan controvertirse actos u omisiones de todas las autoridades involucradas en el proceso;
 
-El Tribunal Electoral del Estado, deberá resolver la totalidad de las impugnaciones que se hubieren presentado antes de la instalación del Primer Periodo Ordinario de Sesiones, fecha en que las personas electas tomarán protesta ante el Congreso Local.
+XX. El Tribunal Electoral del Estado, deberá resolver la totalidad de las impugnaciones que se hubieren presentado antes de la instalación del Primer Periodo Ordinario de Sesiones, fecha en que las personas electas tomarán protesta ante el Congreso Local.
 
 ###### Artículo 54 A.
 
@@ -1589,39 +1589,39 @@ El Instituto Estatal Electoral emitirá las constancias de mayoría de manera pa
 
 Los Juzgados estarán a cargo de las personas que hayan obtenido la mayor votación en la elección correspondiente al Partido Judicial, conforme al procedimiento previsto en el artículo 54, y las siguientes disposiciones:
 
-Para los cargos de jurisdicción en todo territorio del Estado, la elección será estatal mediante una boleta que contendrá todas las candidaturas contendientes, divididos por jurisdicción y por materia; solo se podrá votar hasta por el número de candidaturas a elegir; para lo cual el voto será válido siempre que se emita hasta por el número total de candidaturas contendientes. Dentro de los límites que establece esta Constitución, la ley determinará las características particulares de la boleta que, en todo caso, llevarán impresos los nombres completos y numerados de las personas candidatas distribuidos por orden alfabético y progresivo iniciando por el apellido paterno, e indicando la especialización por materia cuando corresponda;
+I. Para los cargos de jurisdicción en todo territorio del Estado, la elección será estatal mediante una boleta que contendrá todas las candidaturas contendientes, divididos por jurisdicción y por materia; solo se podrá votar hasta por el número de candidaturas a elegir; para lo cual el voto será válido siempre que se emita hasta por el número total de candidaturas contendientes. Dentro de los límites que establece esta Constitución, la ley determinará las características particulares de la boleta que, en todo caso, llevarán impresos los nombres completos y numerados de las personas candidatas distribuidos por orden alfabético y progresivo iniciando por el apellido paterno, e indicando la especialización por materia cuando corresponda;
 
-Los juzgados mixtos de primera instancia, serán electos por la ciudadanía de esos partidos, para el efecto de que puedan tener jurisdicción en cualquiera de ellos. Dentro de los límites que establece esta Constitución, la ley determinará las características de las boletas y la forma de ejercer el voto, de realizar los cómputos y de hacer las declaratorias de validez y otorgar las constancias de mayoría que corresponda;
+II. Los juzgados mixtos de primera instancia, serán electos por la ciudadanía de esos partidos, para el efecto de que puedan tener jurisdicción en cualquiera de ellos. Dentro de los límites que establece esta Constitución, la ley determinará las características de las boletas y la forma de ejercer el voto, de realizar los cómputos y de hacer las declaratorias de validez y otorgar las constancias de mayoría que corresponda;
 
-El Instituto Estatal Electoral emitirá las constancias de mayoría de manera paritaria conforme al número de cargos a elegir, iniciando con las mujeres más votadas.
+III. El Instituto Estatal Electoral emitirá las constancias de mayoría de manera paritaria conforme al número de cargos a elegir, iniciando con las mujeres más votadas.
 
 Las personas que resulten electas durarán en su encargo nueve años y podrán ser reelectos de forma consecutiva, por una sola vez. En todo caso, concluirán su encargo en la fecha límite de su último periodo.
 
 Para ser electo como persona Juzgadora se requiere:
 
-Contar con ciudadanía mexicana por nacimiento, originaria del Estado o con residencia en él no menor de un año inmediatamente anteriores a la fecha de la publicación de la convocatoria a elección.
+I. Contar con ciudadanía mexicana por nacimiento, originaria del Estado o con residencia en él no menor de un año inmediatamente anteriores a la fecha de la publicación de la convocatoria a elección.
 
-Poseer Título de Licenciatura en Derecho expedido legalmente, contar con un promedio general no menor a ocho puntos o su equivalente, y de nueve puntos o su equivalente en las materias relacionadas con el cargo al que se postula en licenciatura, especialidad, maestría o doctorado; además, deberá acreditar que cuenta con experiencia práctica en el ejercicio de la actividad jurídica afín a su candidatura de cuando menos tres años anteriores al día de la publicación de la convocatoria respectiva a la elección del cargo por el que se postule, conforme al proceso de evaluación establecido, con base en esta Constitución y en la Convocatoria del Congreso;
+II. Poseer Título de Licenciatura en Derecho expedido legalmente, contar con un promedio general no menor a ocho puntos o su equivalente, y de nueve puntos o su equivalente en las materias relacionadas con el cargo al que se postula en licenciatura, especialidad, maestría o doctorado; además, deberá acreditar que cuenta con experiencia práctica en el ejercicio de la actividad jurídica afín a su candidatura de cuando menos tres años anteriores al día de la publicación de la convocatoria respectiva a la elección del cargo por el que se postule, conforme al proceso de evaluación establecido, con base en esta Constitución y en la Convocatoria del Congreso;
 
-No pertenecer al estado eclesiástico ni ser ministro de ningún culto;
+III. No pertenecer al estado eclesiástico ni ser ministro de ningún culto;
 
-No ser persona titular de una Secretaría o su equivalente en el Poder Ejecutivo del Estado, de la Fiscalía General del Estado, personas Senadora, persona Diputada Federal o Local, o persona dirigente de Partido Político durante el año previo al día de la publicación de la convocatoria a elección;
+IV. No ser persona titular de una Secretaría o su equivalente en el Poder Ejecutivo del Estado, de la Fiscalía General del Estado, personas Senadora, persona Diputada Federal o Local, o persona dirigente de Partido Político durante el año previo al día de la publicación de la convocatoria a elección;
 
-No ser persona o deudor alimentario moroso, salvo que acredite estar al corriente del pago o salde esa deuda;
+V. No ser persona o deudor alimentario moroso, salvo que acredite estar al corriente del pago o salde esa deuda;
 
-Gozar de buena reputación y no haber sido condenada por delito doloso con sanción privativa de la libertad o por sentencia que haya causado estado por faltas administrativas graves en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia; y
+VI. Gozar de buena reputación y no haber sido condenada por delito doloso con sanción privativa de la libertad o por sentencia que haya causado estado por faltas administrativas graves en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia; y
 
-Aprobar las evaluaciones que prevé esta Constitución.
+VII. Aprobar las evaluaciones que prevé esta Constitución.
 
 Su número, categoría y especialidad se determinarán con base en, al menos, los siguientes parámetros:
 
-Conforme a las necesidades y la disponibilidad presupuestal, podrá haber, por lo menos, cinco partidos judiciales en el Estado. La ley establecerá los mecanismos para la creación de nuevos partidos judiciales. En los municipios que no sean sede de partido habrá una Unidad de Justicia que funcionará, al menos, como oficialía de partes, sede de audiencias, auxiliar de actuaría y recinto de auxilio en acceso a tecnologías de la información y comunicaciones.
+I. Conforme a las necesidades y la disponibilidad presupuestal, podrá haber, por lo menos, cinco partidos judiciales en el Estado. La ley establecerá los mecanismos para la creación de nuevos partidos judiciales. En los municipios que no sean sede de partido habrá una Unidad de Justicia que funcionará, al menos, como oficialía de partes, sede de audiencias, auxiliar de actuaría y recinto de auxilio en acceso a tecnologías de la información y comunicaciones.
 
-Solo podrá haber rotación entre partidos judiciales, en el caso de las personas electas para los juzgados mixtos de primera instancia. No se entenderá como rotación el cambio de sede o partido para las personas juzgadoras electas en jurisdicción estatal.
+II. Solo podrá haber rotación entre partidos judiciales, en el caso de las personas electas para los juzgados mixtos de primera instancia. No se entenderá como rotación el cambio de sede o partido para las personas juzgadoras electas en jurisdicción estatal.
 
-Conforme a las necesidades y la disponibilidad presupuestal, podrá haber cuando menos tres personas Juzgadoras en cada partido judicial, excepto en la capital del Estado en la que habrá al menos siete personas Juzgadoras mercantiles, cinco personas Juzgadoras civiles, ocho personas Juzgadoras familiares, doce personas Juzgadoras de oralidad penal, tres personas Juzgadoras laborales, y dos personas Juzgadoras de ejecución penal.
+III. Conforme a las necesidades y la disponibilidad presupuestal, podrá haber cuando menos tres personas Juzgadoras en cada partido judicial, excepto en la capital del Estado en la que habrá al menos siete personas Juzgadoras mercantiles, cinco personas Juzgadoras civiles, ocho personas Juzgadoras familiares, doce personas Juzgadoras de oralidad penal, tres personas Juzgadoras laborales, y dos personas Juzgadoras de ejecución penal.
 
-Se podrán habilitar juzgados auxiliares a efecto de evitar o disminuir rezago judicial en su caso, conforme a las reglas establecidas en la legislación secundaria. Las personas juzgadoras de estos juzgados serán las que hubieran obtenido el siguiente lugar en número de votos en las elecciones para personas Juzgadoras de primera instancia y que no hubieran accedido al cargo; en caso de declinación o imposibilidad, seguirán en orden de prelación las personas que haya obtenido mayor votación.
+IV. Se podrán habilitar juzgados auxiliares a efecto de evitar o disminuir rezago judicial en su caso, conforme a las reglas establecidas en la legislación secundaria. Las personas juzgadoras de estos juzgados serán las que hubieran obtenido el siguiente lugar en número de votos en las elecciones para personas Juzgadoras de primera instancia y que no hubieran accedido al cargo; en caso de declinación o imposibilidad, seguirán en orden de prelación las personas que haya obtenido mayor votación.
 
 Si por necesidades del servicio se requiere la creación de juzgados y no estuviere cercano un proceso electoral ordinario para elegir personas juzgadoras, se seguirá el mismo procedimiento, en tanto se pueda convocar a elección para ese cargo. En ambas hipótesis, en caso de agotarse la lista de personas votadas sin que haya sido ocupado el cargo, una persona secretaria de Acuerdos en funciones, designada por el Órgano de Administración Judicial del Poder Judicial del Estado,, (sic) asumirá el cargo hasta en tanto se celebre la elección subsecuente. La legislación secundaria preverá el mecanismo de designación.
 
@@ -1655,9 +1655,9 @@ Las sanciones que emita el Tribunal podrán incluir la amonestación, suspensió
 
 Cuando, a raíz de los resultados de los procesos de evaluación y seguimiento de resultados, el Órgano de Administración Judicial del Poder Judicial del Estado, se lo solicite, el Tribunal podrá aplicar las medidas correctivas o sancionadoras siguientes:
 
-Medidas de fortalecimiento, consistentes en actividades de capacitación y otras tendientes a reforzar los conocimientos o competencias de la persona evaluada, a cuyo término se aplicará una nueva evaluación, y
+a) Medidas de fortalecimiento, consistentes en actividades de capacitación y otras tendientes a reforzar los conocimientos o competencias de la persona evaluada, a cuyo término se aplicará una nueva evaluación, y
 
-Cuando la persona servidora pública no acredite favorablemente la evaluación que derive de las medidas correctivas ordenadas o se niegue a acatarlas, el Tribunal podrá ordenar su suspensión de hasta un año y determinar las acciones y condiciones para su restitución. Transcurrido el año de suspensión sin acreditar satisfactoriamente la evaluación, el Tribunal resolverá de manera fundada y motivada la destitución de la persona servidora pública, sin responsabilidad para el Poder Judicial.
+b) Cuando la persona servidora pública no acredite favorablemente la evaluación que derive de las medidas correctivas ordenadas o se niegue a acatarlas, el Tribunal podrá ordenar su suspensión de hasta un año y determinar las acciones y condiciones para su restitución. Transcurrido el año de suspensión sin acreditar satisfactoriamente la evaluación, el Tribunal resolverá de manera fundada y motivada la destitución de la persona servidora pública, sin responsabilidad para el Poder Judicial.
 
 Las personas titulares de las Magistraturas ejercerán su función con independencia e imparcialidad.
 
@@ -1665,13 +1665,13 @@ Durante su encargo, sólo podrán ser removidas en los términos que establece e
 
 B. El Órgano de Administración Judicial de Aguascalientes tendrá independencia técnica y de gestión, será integrado por personas que no desempeñen funciones jurisdiccionales y tendrá las siguientes responsabilidades y funciones:
 
-La responsabilidad de la Administración y el Servicio de Carrera del Poder Judicial del Estado; y del ingreso, permanencia y separación del personal de carrera judicial y administrativo, así como su formación, promoción y evaluación de desempeño conforme a las leyes aplicables.
+I. La responsabilidad de la Administración y el Servicio de Carrera del Poder Judicial del Estado; y del ingreso, permanencia y separación del personal de carrera judicial y administrativo, así como su formación, promoción y evaluación de desempeño conforme a las leyes aplicables.
 
-Evaluar el desempeño de las personas Titulares de las Magistraturas del Supremo Tribunal de Justicia y de los Juzgados que corresponda, durante su primer año de ejercicio para que, en su caso, el Tribunal de Disciplina Judicial de Aguascalientes adopta las medidas a que se refieren los incisos a) y b) del párrafo décimo del apartado A de este artículo. La ley establecerá los métodos, criterios e indicadores aplicables a dicha evaluación.
+II. Evaluar el desempeño de las personas Titulares de las Magistraturas del Supremo Tribunal de Justicia y de los Juzgados que corresponda, durante su primer año de ejercicio para que, en su caso, el Tribunal de Disciplina Judicial de Aguascalientes adopta las medidas a que se refieren los incisos a) y b) del párrafo décimo del apartado A de este artículo. La ley establecerá los métodos, criterios e indicadores aplicables a dicha evaluación.
 
-Será el encargado de determinar la división y conformación de los partidos judiciales, especialización por materia de los Juzgados locales.
+III. Será el encargado de determinar la división y conformación de los partidos judiciales, especialización por materia de los Juzgados locales.
 
-La inspección del cumplimiento de las normas de funcionamiento administrativo del Poder Judicial; y las demás que le confieran las leyes.
+IV. La inspección del cumplimiento de las normas de funcionamiento administrativo del Poder Judicial; y las demás que le confieran las leyes.
 
 El Pleno del Órgano de Administración Judicial del Poder Judicial del Estado, estará conformado por cinco personas consejeras que ejercerán su cargo por un periodo de seis años sin posibilidad de ser designadas para otro periodo, de las cuales una será designada por el Titular del Poder Ejecutivo, una designada por el Congreso del Estado mediante la votación calificada de las dos terceras partes de los legisladores presentes, y tres serán designadas por el Pleno del Supremo Tribunal de Justicia del Estado por mayoría.
 
@@ -1679,13 +1679,13 @@ Las Consejerías no podrán recaer en personas titulares de magistraturas ni en 
 
 Las personas que integren el Pleno del Órgano de Administración Judicial del Poder Judicial del Estado, deberán:
 
-Ser mexicanos por nacimiento, en pleno ejercicio de sus derechos civiles y políticos;
+I. Ser mexicanos por nacimiento, en pleno ejercicio de sus derechos civiles y políticos;
 
-Contar con experiencia profesional mínima de cinco años; y contar con título de licenciatura en derecho, economía, actuaría, administración, contabilidad o cualquier título profesional relacionado con las actividades del Órgano, con antigüedad mínima de cinco años;
+II. Contar con experiencia profesional mínima de cinco años; y contar con título de licenciatura en derecho, economía, actuaría, administración, contabilidad o cualquier título profesional relacionado con las actividades del Órgano, con antigüedad mínima de cinco años;
 
-No estar inhabilitados para desempeñar un empleo, cargo o comisión en el servicio público, ni haber sido condenados por delito doloso con sanción privativa de la libertad; y
+III. No estar inhabilitados para desempeñar un empleo, cargo o comisión en el servicio público, ni haber sido condenados por delito doloso con sanción privativa de la libertad; y
 
-Distinguirse por su capacidad profesional y administrativa honestidad y honorabilidad en el ejercicio de sus actividades.
+IV. Distinguirse por su capacidad profesional y administrativa honestidad y honorabilidad en el ejercicio de sus actividades.
 
 El Órgano de Administración Judicial del Poder Judicial del Estado, funcionará en Pleno o en comisiones.
 
@@ -1729,23 +1729,23 @@ La controversia constitucional estatal es el mecanismo de control judicial que t
 
 La Controversia Constitucional procede dentro del plazo de 30 días naturales, contra los actos y disposiciones generales que violen esta Constitución, entre los siguientes poderes y órganos de la entidad federativa:
 
-El Poder Ejecutivo y el Congreso del Estado o en su caso, la Diputación Permanente;
+I. El Poder Ejecutivo y el Congreso del Estado o en su caso, la Diputación Permanente;
 
-El Poder Ejecutivo y un Municipio;
+II. El Poder Ejecutivo y un Municipio;
 
-El Congreso del Estado y un Municipio;
+III. El Congreso del Estado y un Municipio;
 
-Un Municipio y otro;
+IV. Un Municipio y otro;
 
-Un órgano constitucional local autónomo y el Poder Ejecutivo;
+V. Un órgano constitucional local autónomo y el Poder Ejecutivo;
 
-Un órgano constitucional local autónomo y el Congreso;
+VI. Un órgano constitucional local autónomo y el Congreso;
 
-Un órgano constitucional local autónomo y otro;
+VII. Un órgano constitucional local autónomo y otro;
 
-Un órgano constitucional autónomo local y un Municipio; y
+VIII. Un órgano constitucional autónomo local y un Municipio; y
 
-El equivalente al treinta y tres por ciento o más de las y los integrantes del Cabildo y el propio Ayuntamiento.
+IX. El equivalente al treinta y tres por ciento o más de las y los integrantes del Cabildo y el propio Ayuntamiento.
 
 ###### Artículo 56 C.
 
@@ -1759,15 +1759,15 @@ La Acción de Inconstitucionalidad Estatal es la garantía judicial que tiene po
 
 La Acción de Inconstitucionalidad procede, dentro de los treinta días naturales siguientes a la publicación de la norma impugnada, por:
 
-El equivalente al treinta y tres por ciento de las y los integrantes del Congreso del Estado, en contra de las leyes estatales;
+I. El equivalente al treinta y tres por ciento de las y los integrantes del Congreso del Estado, en contra de las leyes estatales;
 
-La persona titular del Poder Ejecutivo del Estado en contra de normas estatales o municipales;
+II. La persona titular del Poder Ejecutivo del Estado en contra de normas estatales o municipales;
 
-La persona titular de la Fiscalía General del Estado, en contra de leyes estatales en materia sustantiva penal, así como las relacionadas en el ámbito de sus funciones que no se encuentren regulados por el Código Nacional de Procedimientos Penales;
+III. La persona titular de la Fiscalía General del Estado, en contra de leyes estatales en materia sustantiva penal, así como las relacionadas en el ámbito de sus funciones que no se encuentren regulados por el Código Nacional de Procedimientos Penales;
 
-El Municipio, por mayoría de las y los integrantes de su Ayuntamiento, en contra de leyes estatales o normas generales de otros municipios; y
+IV. El Municipio, por mayoría de las y los integrantes de su Ayuntamiento, en contra de leyes estatales o normas generales de otros municipios; y
 
-Los órganos constitucionales autónomos, en contra de leyes o normas de carácter general del Congreso del Estado, del Poder Ejecutivo, otros poderes u órganos, así como de los municipios que vulneren esta Constitución.
+V. Los órganos constitucionales autónomos, en contra de leyes o normas de carácter general del Congreso del Estado, del Poder Ejecutivo, otros poderes u órganos, así como de los municipios que vulneren esta Constitución.
 
 ###### Artículo 56 E.
 
@@ -1775,9 +1775,9 @@ Los órganos constitucionales autónomos, en contra de leyes o normas de caráct
 
 El juicio para la protección de los derechos humanos de carácter local es procedente:
 
-Por leyes y normas generales, actos del Congreso del Estado, del Poder Ejecutivo y, en general, de cualquiera de las autoridades estatales, en sus respectivos casos, en ejercicio de las competencias atribuidas por la Constitución y leyes del Estado, que incidan en los derechos humanos reconocidos por esta Constitución; y
+I. Por leyes y normas generales, actos del Congreso del Estado, del Poder Ejecutivo y, en general, de cualquiera de las autoridades estatales, en sus respectivos casos, en ejercicio de las competencias atribuidas por la Constitución y leyes del Estado, que incidan en los derechos humanos reconocidos por esta Constitución; y
 
-Por normas generales, actos u omisiones, de la autoridad municipal, que incidan en los derechos humanos reconocidos por esta Constitución; a excepción de actos relacionados con la resolución de conflictos jurisdiccionales y, en general, del Poder Judicial del Estado, así como en materia electoral.
+II. Por normas generales, actos u omisiones, de la autoridad municipal, que incidan en los derechos humanos reconocidos por esta Constitución; a excepción de actos relacionados con la resolución de conflictos jurisdiccionales y, en general, del Poder Judicial del Estado, así como en materia electoral.
 
 Los jueces locales del orden común en cualquier materia tienen facultades y deberes dirigidos a aplicar e interpretar directamente los derechos humanos reconocidos en esta Constitución.
 
@@ -1787,33 +1787,33 @@ Los jueces locales del orden común en cualquier materia tienen facultades y deb
 
 Corresponde al Supremo Tribunal de Justicia del Estado:
 
-Conocer en los juicios civiles y penales de las instancias y recursos que sean de su competencia, conforme a las leyes secundarias.
+I. Conocer en los juicios civiles y penales de las instancias y recursos que sean de su competencia, conforme a las leyes secundarias.
 
 *REFORMADA, P.O. 17 DE AGOSTO DE 2015*
 
-Conocer, en los términos de esta Constitución de los procesos que por ilícitos se sigan en contra del Gobernador, de los Diputados, del Secretario General de Gobierno, del Fiscal General del Estado, el Presidente Municipal, Regidores y Síndicos de los Ayuntamientos.
+II. Conocer, en los términos de esta Constitución de los procesos que por ilícitos se sigan en contra del Gobernador, de los Diputados, del Secretario General de Gobierno, del Fiscal General del Estado, el Presidente Municipal, Regidores y Síndicos de los Ayuntamientos.
 
-(DEROGADA, P.O. 18 DE DICIEMBRE DE 2024)
+III. (DEROGADA, P.O. 18 DE DICIEMBRE DE 2024)
 
 *REFORMADA, P.O. 8 DE AGOSTO DE 2023*
 
-Resolver los medios de control de la constitucionalidad local, a través de su Sala Constitucional;
+IV. Resolver los medios de control de la constitucionalidad local, a través de su Sala Constitucional;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Conceder licencia a sus personas Magistradas en funciones para separarse de sus cargos, cuando no excedan de un mes.
+V. Conceder licencia a sus personas Magistradas en funciones para separarse de sus cargos, cuando no excedan de un mes.
 
-(DEROGADA, P.O. 8 DE AGOSTO DE 2023)
+VI. (DEROGADA, P.O. 8 DE AGOSTO DE 2023)
 
-(DEROGADA, P.O. 8 DE AGOSTO DE 2023)
+VII. (DEROGADA, P.O. 8 DE AGOSTO DE 2023)
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Expedir acuerdos generales, a fin de lograr una adecuada distribución de los asuntos de su competencia, así como para mayor prontitud en el despacho de éstos;
+VIII. Expedir acuerdos generales, a fin de lograr una adecuada distribución de los asuntos de su competencia, así como para mayor prontitud en el despacho de éstos;
 
 *ADICIONADA [REUBICADA], P.O. 18 DE DICIEMBRE DE 2024*
 
-Las demás facultades que le concede esta Constitución y las que establezca la ley que regule su estructura y funcionamiento, así como las que le confieran otros ordenamientos legales aplicables.
+IX. Las demás facultades que le concede esta Constitución y las que establezca la ley que regule su estructura y funcionamiento, así como las que le confieran otros ordenamientos legales aplicables.
 
 ###### Artículo 58.
 
@@ -1833,13 +1833,13 @@ Dichos órganos tienen como propósito atender funciones estatales coyunturales.
 
 Los órganos constitucionales autónomos del Estado de Aguascalientes, son:
 
-El Instituto Estatal Electoral y el Tribunal Electoral, previstos en el Artículo 17, Apartado B de esta Constitución;
+I. El Instituto Estatal Electoral y el Tribunal Electoral, previstos en el Artículo 17, Apartado B de esta Constitución;
 
-La Fiscalía General del Estado, prevista en el Artículo 59 de esta Constitución;
+II. La Fiscalía General del Estado, prevista en el Artículo 59 de esta Constitución;
 
-La Comisión Estatal de Derechos Humanos, prevista en el Artículo 62 de esta Constitución; y
+III. La Comisión Estatal de Derechos Humanos, prevista en el Artículo 62 de esta Constitución; y
 
-(DEROGADA, P.O. 14 DE ABRIL DE 2025)
+IV. (DEROGADA, P.O. 14 DE ABRIL DE 2025)
 
 #### Capítulo DECIMOCUARTO · Del Sistema de Justicia Penal Acusatorio, el Ministerio Público, el Sistema de Seguridad Pública y los Derechos Humanos.
 
@@ -1863,31 +1863,31 @@ No podrá aplicarse pena alguna si la acción u omisión no han sido realizadas 
 
 El proceso penal será acusatorio y oral, y se regirá por los siguientes principios:
 
-El proceso penal tendrá por objeto el esclarecimiento de los hechos, proteger al inocente, procurar que el culpable no quede impune y que los daños causados por el delito se reparen;
+I. El proceso penal tendrá por objeto el esclarecimiento de los hechos, proteger al inocente, procurar que el culpable no quede impune y que los daños causados por el delito se reparen;
 
-El proceso penal fomentará la aplicación de los criterios de oportunidad y evitará el ejercicio compulsivo de la acción penal;
+II. El proceso penal fomentará la aplicación de los criterios de oportunidad y evitará el ejercicio compulsivo de la acción penal;
 
-Toda audiencia se desarrollará en presencia del juez, sin que pueda delegar en ninguna persona la producción o desahogo y la valoración de las pruebas, la cual deberá realizarse de manera libre y lógica;
+III. Toda audiencia se desarrollará en presencia del juez, sin que pueda delegar en ninguna persona la producción o desahogo y la valoración de las pruebas, la cual deberá realizarse de manera libre y lógica;
 
-Para los efectos de la sentencia sólo se considerarán como prueba aquellas que hayan sido producidas o desahogadas en la audiencia de juicio. La ley establecerá las excepciones y los requisitos para admitir en juicio la prueba anticipada, que por su naturaleza requiera desahogo previo. Los jueces tomarán conocimiento personal del material probatorio introducido en la audiencia y escucharán directamente los argumentos de las partes con la presencia interrumpida de los sujetos procesales que deben participar en ella conforme a la ley;
+IV. Para los efectos de la sentencia sólo se considerarán como prueba aquellas que hayan sido producidas o desahogadas en la audiencia de juicio. La ley establecerá las excepciones y los requisitos para admitir en juicio la prueba anticipada, que por su naturaleza requiera desahogo previo. Los jueces tomarán conocimiento personal del material probatorio introducido en la audiencia y escucharán directamente los argumentos de las partes con la presencia interrumpida de los sujetos procesales que deben participar en ella conforme a la ley;
 
-El juicio se celebrará ante un juez que no haya conocido del caso previamente. La presentación de los argumentos y los elementos probatorios se desarrollará de manera pública, contradictoria y oral;
+V. El juicio se celebrará ante un juez que no haya conocido del caso previamente. La presentación de los argumentos y los elementos probatorios se desarrollará de manera pública, contradictoria y oral;
 
-La producción de las pruebas, el debate y la emisión de la resolución, se desarrollarán ante el juez y las partes en audiencia que será continua, sucesiva y secuencial, salvo casos excepcionales previstos en la ley;
+VI. La producción de las pruebas, el debate y la emisión de la resolución, se desarrollarán ante el juez y las partes en audiencia que será continua, sucesiva y secuencial, salvo casos excepcionales previstos en la ley;
 
-La carga de la prueba para demostrar la culpabilidad corresponde a la parte acusadora. Las partes tendrán igualdad procesal para sostener la acusación o la defensa, respectivamente;
+VII. La carga de la prueba para demostrar la culpabilidad corresponde a la parte acusadora. Las partes tendrán igualdad procesal para sostener la acusación o la defensa, respectivamente;
 
-Ningún juzgador podrá tratar asuntos que estén sujetos a proceso con cualquiera de las partes sin que esté presente la otra, respetando en todo momento el principio de contradicción. Todo acto jurisdiccional debe ser público, salvo las excepciones fundadas que establezca la Constitución Política de los Estados Unidos Mexicanos;
+VIII. Ningún juzgador podrá tratar asuntos que estén sujetos a proceso con cualquiera de las partes sin que esté presente la otra, respetando en todo momento el principio de contradicción. Todo acto jurisdiccional debe ser público, salvo las excepciones fundadas que establezca la Constitución Política de los Estados Unidos Mexicanos;
 
-Las partes podrán debatir los hechos y argumentos de la contraparte, y controvertir cualquier medio de prueba durante el juicio;
+IX. Las partes podrán debatir los hechos y argumentos de la contraparte, y controvertir cualquier medio de prueba durante el juicio;
 
-El Ministerio Público y el Juez garantizarán la asistencia, acompañamiento, protección e intervención de las víctimas del delito;
+X. El Ministerio Público y el Juez garantizarán la asistencia, acompañamiento, protección e intervención de las víctimas del delito;
 
-Una vez iniciado el proceso penal, siempre y cuando no exista oposición del imputado, se podrá decretar su terminación anticipada en los supuestos y bajo las modalidades que determine la ley. Si el imputado reconoce ante la autoridad judicial, voluntariamente y con conocimiento de las consecuencias, su participación en el hecho punible y existen medios de convicción suficientes para corroborar la imputación, el juez citará a audiencia donde emitirá sentencia. La ley establecerá los beneficios que se podrán otorgar al imputado cuando acepte su responsabilidad;
+XI. Una vez iniciado el proceso penal, siempre y cuando no exista oposición del imputado, se podrá decretar su terminación anticipada en los supuestos y bajo las modalidades que determine la ley. Si el imputado reconoce ante la autoridad judicial, voluntariamente y con conocimiento de las consecuencias, su participación en el hecho punible y existen medios de convicción suficientes para corroborar la imputación, el juez citará a audiencia donde emitirá sentencia. La ley establecerá los beneficios que se podrán otorgar al imputado cuando acepte su responsabilidad;
 
-El juez sólo condenará cuando exista convicción fundada y motivada de la existencia del delito y la culpabilidad del procesado; y
+XII. El juez sólo condenará cuando exista convicción fundada y motivada de la existencia del delito y la culpabilidad del procesado; y
 
-El proceso penal se realizará respetando los derechos humanos, fundamentales y garantías de las personas, previstas en la Constitución Política de los Estados Unidos Mexicanos, en el Derecho Internacional de los Derechos Humanos del que el Estado Mexicano sea parte, ésta Constitución y toda normatividad que derive de ellos, para garantizar el respeto de la dignidad del ser humano. Cualquier prueba, audiencia o actuación procesal realizada, obtenida, incorporada o producida con violación de derechos humanos serán nulas. La ley sancionará la simulación o alteración de pruebas por las partes en el proceso.
+XIII. El proceso penal se realizará respetando los derechos humanos, fundamentales y garantías de las personas, previstas en la Constitución Política de los Estados Unidos Mexicanos, en el Derecho Internacional de los Derechos Humanos del que el Estado Mexicano sea parte, ésta Constitución y toda normatividad que derive de ellos, para garantizar el respeto de la dignidad del ser humano. Cualquier prueba, audiencia o actuación procesal realizada, obtenida, incorporada o producida con violación de derechos humanos serán nulas. La ley sancionará la simulación o alteración de pruebas por las partes en el proceso.
 
 Estos principios se observarán también en las audiencias preliminares al juicio.
 
@@ -1945,23 +1945,23 @@ Para ser titular de la Fiscalía General del Estado se requiere:
 
 *REFORMADA, P.O. 4 DE DICIEMBRE DE 2025*
 
-Ser ciudadano mexicano por nacimiento, originario del Estado o con residencia en él no menor de cinco años inmediatamente anteriores a la fecha de la designación;
+I. Ser ciudadano mexicano por nacimiento, originario del Estado o con residencia en él no menor de cinco años inmediatamente anteriores a la fecha de la designación;
 
 *REFORMADA, P.O. 4 DE DICIEMBRE DE 2025*
 
-Poseer Título de Licenciado en Derecho con una antigüedad mínima de diez años el día de la designación;
+II. Poseer Título de Licenciado en Derecho con una antigüedad mínima de diez años el día de la designación;
 
 *REFORMADA, P.O. 4 DE DICIEMBRE DE 2025*
 
-Tener cuando menos 35 años cumplidos el día de la designación;
+III. Tener cuando menos 35 años cumplidos el día de la designación;
 
 *REFORMADA, P.O. 4 DE DICIEMBRE DE 2025*
 
-No pertenecer al estado eclesiástico ni ser ministro de ningún culto; y
+IV. No pertenecer al estado eclesiástico ni ser ministro de ningún culto; y
 
 *REFORMADA [N. DE E. REPUBLICADA], P.O. 4 DE DICIEMBRE DE 2025*
 
-No haber tenido el cargo de Senador, Diputado Federal o Local o dirigente de Partido Político durante el año previo al día de su designación, ni haber sido titular de la Fiscalía General del estado de Aguascalientes o su equivalente.
+V. No haber tenido el cargo de Senador, Diputado Federal o Local o dirigente de Partido Político durante el año previo al día de su designación, ni haber sido titular de la Fiscalía General del estado de Aguascalientes o su equivalente.
 
 ###### Artículo 59 A.
 
@@ -1981,23 +1981,23 @@ El Ministerio Público se organizará en una Fiscalía General del Estado como �
 
 El Fiscal General del Estado durará en su cargo nueve años y será designado y removido conforme a lo siguiente:
 
-Treinta días antes de concluir el período para el cual fue designado el Fiscal General del Estado, o en su caso, a partir de su ausencia definitiva, el Congreso del Estado tendrá quince días naturales para integrar una lista de cinco candidatos aprobada por las dos terceras partes de los diputados que integran el Congreso del Estado, misma que enviará al Poder Ejecutivo;
+I. Treinta días antes de concluir el período para el cual fue designado el Fiscal General del Estado, o en su caso, a partir de su ausencia definitiva, el Congreso del Estado tendrá quince días naturales para integrar una lista de cinco candidatos aprobada por las dos terceras partes de los diputados que integran el Congreso del Estado, misma que enviará al Poder Ejecutivo;
 
-Recibida la lista a que se refiere la Fracción anterior, el Poder Ejecutivo formulará una terna y la remitirá al Congreso del Estado en un plazo no mayor a cinco días naturales contados a partir de que haya recibido la lista de candidatos.
+II. Recibida la lista a que se refiere la Fracción anterior, el Poder Ejecutivo formulará una terna y la remitirá al Congreso del Estado en un plazo no mayor a cinco días naturales contados a partir de que haya recibido la lista de candidatos.
 
 Si el Poder Ejecutivo no recibe la lista en el plazo señalado en la Fracción I, enviará libremente al Congreso del Estado una terna;
 
-Recibida la terna por el Congreso del Estado, se turnará a la Comisión de Justicia para que, previa comparecencia de las personas propuestas, rinda el informe respectivo y el Pleno designe al Fiscal General del Estado con el voto de las dos terceras partes de los diputados que integran el Congreso. La designación deberá realizarse dentro del plazo de ocho días naturales contados a partir de que el Congreso reciba la terna.
+III. Recibida la terna por el Congreso del Estado, se turnará a la Comisión de Justicia para que, previa comparecencia de las personas propuestas, rinda el informe respectivo y el Pleno designe al Fiscal General del Estado con el voto de las dos terceras partes de los diputados que integran el Congreso. La designación deberá realizarse dentro del plazo de ocho días naturales contados a partir de que el Congreso reciba la terna.
 
 En caso de que el Poder Ejecutivo no envíe la terna al Congreso del Estado, éste tendrá cinco días para designar al Fiscal General del Estado de entre los candidatos de la lista que señala la Fracción I.
 
 Si el Congreso del Estado no hace la designación en el plazo establecido, el Poder Ejecutivo, en un término no mayor a cinco días naturales, designará al Fiscal General del Estado de entre los candidatos que integren la lista referida en la Fracción I, o en su caso de la terna respectiva;
 
-El Fiscal General del Estado podrá ser removido por el Ejecutivo Estatal por las causas graves que establezcan las Leyes. La remoción podrá ser objetada por el voto de la mayoría calificada de los miembros que integran el Congreso del Estado dentro de un plazo de diez días naturales, previo informe que para el efecto emita la Comisión de Justicia, en cuyo caso el Fiscal General del Estado será restituido en el ejercicio de sus funciones. Si el Congreso del Estado no se pronuncia al respecto, se entenderá que no existe objeción a la remoción;
+IV. El Fiscal General del Estado podrá ser removido por el Ejecutivo Estatal por las causas graves que establezcan las Leyes. La remoción podrá ser objetada por el voto de la mayoría calificada de los miembros que integran el Congreso del Estado dentro de un plazo de diez días naturales, previo informe que para el efecto emita la Comisión de Justicia, en cuyo caso el Fiscal General del Estado será restituido en el ejercicio de sus funciones. Si el Congreso del Estado no se pronuncia al respecto, se entenderá que no existe objeción a la remoción;
 
-En los recesos del Congreso del Estado, la Diputación Permanente lo convocará de inmediato a período extraordinario para la designación o formulación de objeción a la remoción del Fiscal General del Estado; y
+V. En los recesos del Congreso del Estado, la Diputación Permanente lo convocará de inmediato a período extraordinario para la designación o formulación de objeción a la remoción del Fiscal General del Estado; y
 
-Las ausencias temporales del Fiscal General del Estado serán suplidas en los términos que determiné la ley. En caso de renuncia, esta deberá ser presentada al Congreso del Estado para su aprobación.
+VI. Las ausencias temporales del Fiscal General del Estado serán suplidas en los términos que determiné la ley. En caso de renuncia, esta deberá ser presentada al Congreso del Estado para su aprobación.
 
 Si la renuncia o ausencia definitiva ocurre dentro de los primeros cinco años del nombramiento, será designado un sustituto para concluir el periodo. Si ocurre durante los últimos dos años, el Congreso nombrará al sustituto por un periodo de siete años.
 
@@ -2009,21 +2009,21 @@ Quien se haya desempeñado como Fiscal General del Estado, no podrá ser reelect
 
 El Ministerio Público estará sujeto a lo siguiente:
 
-La investigación de los delitos corresponde al Ministerio Público y a las policías, las cuáles actuarán bajo la conducción y mando de aquél en el ejercicio de esta función;
+I. La investigación de los delitos corresponde al Ministerio Público y a las policías, las cuáles actuarán bajo la conducción y mando de aquél en el ejercicio de esta función;
 
 *REFORMADA, P.O. 28 DE JULIO DE 2014*
 
-El ejercicio de la acción penal ante los tribunales corresponde al Ministerio Público. La ley determinará los casos en que los particulares podrán ejercer la acción penal ante la autoridad judicial. El Ministerio Público podrá considerar criterios de oportunidad para el ejercicio de la acción penal, en los supuestos y condiciones que fije la ley;
+II. El ejercicio de la acción penal ante los tribunales corresponde al Ministerio Público. La ley determinará los casos en que los particulares podrán ejercer la acción penal ante la autoridad judicial. El Ministerio Público podrá considerar criterios de oportunidad para el ejercicio de la acción penal, en los supuestos y condiciones que fije la ley;
 
-El Ministerio Público procurará que los juicios se sigan con toda regularidad para que la administración de justicia sea pronta y expedita, pedir la aplicación de las penas e intervenir en todos los negocios que la Ley determine;
+III. El Ministerio Público procurará que los juicios se sigan con toda regularidad para que la administración de justicia sea pronta y expedita, pedir la aplicación de las penas e intervenir en todos los negocios que la Ley determine;
 
-El Ministerio Público deberá garantizar la protección de las víctimas, ofendidos, testigos y en general de todos los sujetos que intervengan en el proceso. Los jueces deberán vigilar el cumplimiento de esta obligación;
+IV. El Ministerio Público deberá garantizar la protección de las víctimas, ofendidos, testigos y en general de todos los sujetos que intervengan en el proceso. Los jueces deberán vigilar el cumplimiento de esta obligación;
 
-La Ley establecerá los casos en que proceda la impugnación de las resoluciones del Ministerio Público del Estado, así como las sanciones aplicables a aquellas personas que las interpongan de manera dolosa; y
+V. La Ley establecerá los casos en que proceda la impugnación de las resoluciones del Ministerio Público del Estado, así como las sanciones aplicables a aquellas personas que las interpongan de manera dolosa; y
 
 *REFORMADA, P.O. 8 DE AGOSTO DE 2023*
 
-Las condiciones para el ingreso, formación y permanencia, exámenes, sanciones y bajas de los agentes del Ministerio Público y del resto del personal que conforma la Fiscalía General se regirán por lo dispuesto en las leyes que emita el Congreso del Estado en materia del Servicio Profesional de Carrera Ministerial para el Estado de Aguascalientes, observando lo establecido en la legislación federal.
+VI. Las condiciones para el ingreso, formación y permanencia, exámenes, sanciones y bajas de los agentes del Ministerio Público y del resto del personal que conforma la Fiscalía General se regirán por lo dispuesto en las leyes que emita el Congreso del Estado en materia del Servicio Profesional de Carrera Ministerial para el Estado de Aguascalientes, observando lo establecido en la legislación federal.
 
 ###### Artículo 60 A.
 
@@ -2039,23 +2039,23 @@ Las instituciones de seguridad pública serán de carácter civil, disciplinado 
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2010*
 
-Sus integrantes deberán coordinarse con las instituciones policiales federales, en los términos de la legislación aplicable;
+I. Sus integrantes deberán coordinarse con las instituciones policiales federales, en los términos de la legislación aplicable;
 
 *REFORMADA, P.O. 8 DE AGOSTO DE 2023*
 
-Los integrantes de las instituciones de seguridad pública estatal estarán sujetos a un sistema de desarrollo policial que comprenderá los esquemas de servicio de carrera, profesionalización, certificación y su régimen disciplinario en los términos de la Ley de la materia. La ley establecerá un organismo de servicios periciales, dotado de autonomía técnica y de presupuesto para la prestación de servicios periciales.
+II. Los integrantes de las instituciones de seguridad pública estatal estarán sujetos a un sistema de desarrollo policial que comprenderá los esquemas de servicio de carrera, profesionalización, certificación y su régimen disciplinario en los términos de la Ley de la materia. La ley establecerá un organismo de servicios periciales, dotado de autonomía técnica y de presupuesto para la prestación de servicios periciales.
 
 *REFORMADA, P.O. 12 DE AGOSTO DE 2024*
 
-Se deberán integrar y mantener actualizadas permanentemente las bases de datos criminalísticos y del personal de las instituciones de seguridad pública;
+III. Se deberán integrar y mantener actualizadas permanentemente las bases de datos criminalísticos y del personal de las instituciones de seguridad pública;
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2010*
 
-Se garantizará la formulación y ejecución de políticas públicas tendientes a prevenir la comisión de delitos, así como la participación social en los procesos de evaluación de dichas políticas de prevención del delito; y
+IV. Se garantizará la formulación y ejecución de políticas públicas tendientes a prevenir la comisión de delitos, así como la participación social en los procesos de evaluación de dichas políticas de prevención del delito; y
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2010*
 
-Los agentes del Ministerio Público, los peritos y los miembros de las instituciones policiales del Estado y los Municipios, podrán ser separados de sus cargos si no cumplen con los requisitos que las leyes vigentes en el momento del acto señalen para permanecer en dichas instituciones, o removidos por incurrir en responsabilidad en el desempeño de sus funciones. Si la autoridad jurisdiccional resolviere que la separación, remoción, baja, cese o cualquier otra forma de terminación del servicio fue injustificada, el Estado sólo estará obligado a pagar la indemnización y demás prestaciones a que tenga derecho, sin que en ningún caso proceda su reincorporación al servicio, cualquiera que sea el resultado del juicio o medio de defensa que se hubiere promovido.
+V. Los agentes del Ministerio Público, los peritos y los miembros de las instituciones policiales del Estado y los Municipios, podrán ser separados de sus cargos si no cumplen con los requisitos que las leyes vigentes en el momento del acto señalen para permanecer en dichas instituciones, o removidos por incurrir en responsabilidad en el desempeño de sus funciones. Si la autoridad jurisdiccional resolviere que la separación, remoción, baja, cese o cualquier otra forma de terminación del servicio fue injustificada, el Estado sólo estará obligado a pagar la indemnización y demás prestaciones a que tenga derecho, sin que en ningún caso proceda su reincorporación al servicio, cualquiera que sea el resultado del juicio o medio de defensa que se hubiere promovido.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2010*
 
@@ -2101,19 +2101,19 @@ La elección del titular de la Comisión Estatal de Derechos Humanos, así como 
 
 *REFORMADA, P.O. 20 DE ABRIL DE 2015*
 
-El Congreso del Estado expedirá la convocatoria respectiva y recibirá las propuestas de aspirantes que formulen asociaciones civiles que estén legalmente constituidas y cuyo objeto esté vinculado con la difusión y protección de los derechos humanos, así como colegios de profesionistas e instituciones de educación superior en el Estado, en la forma y términos que señale la ley;
+I. El Congreso del Estado expedirá la convocatoria respectiva y recibirá las propuestas de aspirantes que formulen asociaciones civiles que estén legalmente constituidas y cuyo objeto esté vinculado con la difusión y protección de los derechos humanos, así como colegios de profesionistas e instituciones de educación superior en el Estado, en la forma y términos que señale la ley;
 
 *REFORMADA, P.O. 20 DE ABRIL DE 2015*
 
-El Congreso del Estado verificará cuáles aspirantes cumplen con los requisitos constitucionales y legales y formulará una lista de candidatos para ocupar la presidencia y otra de candidatos para integrar el Consejo Consultivo. Si el titular del organismo al concluir su primer periodo hace valer su expectativa de derecho a ser reelecto, formará parte de la lista correspondiente;
+II. El Congreso del Estado verificará cuáles aspirantes cumplen con los requisitos constitucionales y legales y formulará una lista de candidatos para ocupar la presidencia y otra de candidatos para integrar el Consejo Consultivo. Si el titular del organismo al concluir su primer periodo hace valer su expectativa de derecho a ser reelecto, formará parte de la lista correspondiente;
 
-El Congreso del Estado someterá las listas formuladas a una consulta pública, en la forma y términos que determine la ley;
+III. El Congreso del Estado someterá las listas formuladas a una consulta pública, en la forma y términos que determine la ley;
 
 *REFORMADA, P.O. 20 DE ABRIL DE 2015*
 
-El Pleno del Congreso del Estado elegirá al titular de este organismo con el voto de las dos terceras partes de los Diputados presentes; y a los miembros del Consejo Consultivo con el voto de la mayoría de los Diputados que integran el Congreso del Estado;
+IV. El Pleno del Congreso del Estado elegirá al titular de este organismo con el voto de las dos terceras partes de los Diputados presentes; y a los miembros del Consejo Consultivo con el voto de la mayoría de los Diputados que integran el Congreso del Estado;
 
-El Congreso del Estado llamará a los electos para que rindan la protesta de ley.
+V. El Congreso del Estado llamará a los electos para que rindan la protesta de ley.
 
 La Ley establecerá las bases del servicio profesional en el organismo.
 
@@ -2157,17 +2157,17 @@ Los servidores públicos del Estado de Aguascalientes y de los Municipios, de su
 
 Dicha remuneración será determinada anual y equitativamente en los presupuestos de egresos correspondientes, bajo las siguientes bases:
 
-Se considera remuneración o retribución toda percepción en efectivo o en especie, incluyendo dietas, aguinaldos, gratificaciones, premios, recompensas, bonos, estímulos, comisiones, compensaciones y cualquier otra, con excepción de los apoyos y los gastos sujetos a comprobación que sean propios del desarrollo del trabajo y los gastos de viaje en actividades oficiales.
+I. Se considera remuneración o retribución toda percepción en efectivo o en especie, incluyendo dietas, aguinaldos, gratificaciones, premios, recompensas, bonos, estímulos, comisiones, compensaciones y cualquier otra, con excepción de los apoyos y los gastos sujetos a comprobación que sean propios del desarrollo del trabajo y los gastos de viaje en actividades oficiales.
 
-Ningún servidor público podrá recibir remuneración, en términos de la fracción anterior, por el desempeño de su función, empleo, cargo o comisión, mayor a la establecida para el Gobernador del Estado en el presupuesto correspondiente y este a su vez no podrá percibir un ingreso mayor al del Presidente de la República en términos de lo establecido en el Artículo 127 de la Constitución Política de los Estados Unidos Mexicanos.
+II. Ningún servidor público podrá recibir remuneración, en términos de la fracción anterior, por el desempeño de su función, empleo, cargo o comisión, mayor a la establecida para el Gobernador del Estado en el presupuesto correspondiente y este a su vez no podrá percibir un ingreso mayor al del Presidente de la República en términos de lo establecido en el Artículo 127 de la Constitución Política de los Estados Unidos Mexicanos.
 
 *REFORMADA, P.O. 12 DE AGOSTO DE 2024*
 
-No se concederán ni cubrirán jubilaciones, pensiones o haberes de retiro, ni liquidaciones por servicios prestados, como tampoco préstamos o créditos, sin que éstas se encuentren asignadas por la ley, decreto legislativo, contrato colectivo o condiciones generales de trabajo. Estos conceptos no formarán parte de la remuneración. Quedan excluidos los servicios de seguridad que requieran los servidores públicos por razón del cargo desempeñado que así lo requieran.
+III. No se concederán ni cubrirán jubilaciones, pensiones o haberes de retiro, ni liquidaciones por servicios prestados, como tampoco préstamos o créditos, sin que éstas se encuentren asignadas por la ley, decreto legislativo, contrato colectivo o condiciones generales de trabajo. Estos conceptos no formarán parte de la remuneración. Quedan excluidos los servicios de seguridad que requieran los servidores públicos por razón del cargo desempeñado que así lo requieran.
 
-Las remuneraciones y sus tabuladores serán públicos, y deberán especificar y diferenciar la totalidad de sus elementos fijos y variables tanto en efectivo como en especie.
+IV. Las remuneraciones y sus tabuladores serán públicos, y deberán especificar y diferenciar la totalidad de sus elementos fijos y variables tanto en efectivo como en especie.
 
-El Congreso del Estado expedirá las leyes para hacer efectivo el contenido del presente artículo y las disposiciones constitucionales relativas, y para sancionar penal y administrativamente las conductas que impliquen el incumplimiento o la elusión por simulación de lo establecido en este Artículo.
+V. El Congreso del Estado expedirá las leyes para hacer efectivo el contenido del presente artículo y las disposiciones constitucionales relativas, y para sancionar penal y administrativamente las conductas que impliquen el incumplimiento o la elusión por simulación de lo establecido en este Artículo.
 
 #### Capítulo DECIMOSEXTO · Del Municipio.
 
@@ -2191,25 +2191,25 @@ Los Regidores de mayoría relativa y los de representación proporcional tendrá
 
 Cada Municipio será gobernado por un Ayuntamiento integrado por representantes electos por los principios de mayoría relativa y de representación proporcional, de la siguiente manera:
 
-Se elegirán bajo el principio de mayoría relativa:
+I. Se elegirán bajo el principio de mayoría relativa:
 
-Un Presidente Municipal;
+a) Un Presidente Municipal;
 
 *REFORMADO, P.O. 3 DE JULIO DE 2026*
 
-Ocho regidores y un síndico para el Municipio de Aguascalientes;
+b) Ocho regidores y un síndico para el Municipio de Aguascalientes;
 
-Cuatro regidores y un Síndico para los municipios que tengan más de treinta mil habitantes, un año antes del día de la elección; y
+c) Cuatro regidores y un Síndico para los municipios que tengan más de treinta mil habitantes, un año antes del día de la elección; y
 
-Tres regidores y un síndico para cada uno de los demás municipios.
+d) Tres regidores y un síndico para cada uno de los demás municipios.
 
-Se elegirán por el principio de representación proporcional:
+II. Se elegirán por el principio de representación proporcional:
 
-Siete regidores para el Municipio de Aguascalientes;
+a) Siete regidores para el Municipio de Aguascalientes;
 
-Cuatro regidores para los municipios que tengan más de treinta mil habitantes, un año antes del día de la elección; y
+b) Cuatro regidores para los municipios que tengan más de treinta mil habitantes, un año antes del día de la elección; y
 
-Tres regidores para cada uno de los demás municipios.
+c) Tres regidores para cada uno de los demás municipios.
 
 *REFORMADO, P.O. 2 DE JULIO DE 2026*
 
@@ -2223,23 +2223,23 @@ Para ser Presidente Municipal, Regidor o Síndico de un Ayuntamiento se requiere
 
 *REFORMADA, P.O. 10 DE JUNIO DE 2024*
 
-Ser ciudadano mexicano, en goce y ejercicio de sus derechos;
+I. Ser ciudadano mexicano, en goce y ejercicio de sus derechos;
 
 *REFORMADA, P.O. 5 DE JUNIO DE 2023*
 
-Tener 18 años cumplidos el día de la elección;
+II. Tener 18 años cumplidos el día de la elección;
 
 *REFORMADA, P.O. 5 DE JUNIO DE 2023*
 
-Ser originario del Municipio o tener una residencia en él no menor de dos años, inmediatamente anteriores al día de la elección;
+III. Ser originario del Municipio o tener una residencia en él no menor de dos años, inmediatamente anteriores al día de la elección;
 
 *ADICIONADA, P.O. 5 DE JUNIO DE 2023*
 
-No ser deudora o deudor alimentario moroso, salvo que acredite estar al corriente del pago o salde esa deuda; y
+IV. No ser deudora o deudor alimentario moroso, salvo que acredite estar al corriente del pago o salde esa deuda; y
 
 *ADICIONADA, P.O. 5 DE JUNIO DE 2023*
 
-No haber sido condenado mediante sentencia ejecutoria por delito doloso de acoso, abuso sexual violencia de género y/o violencia familiar, por delitos de hechos de corrupción o de los previstos como tipos penales protectores de la administración pública, por el delito o infracción a la normatividad electoral consistente en violencia política contra las mujeres en razón de género o por sentencia que haya causado estado por Faltas Administrativas Graves en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia.
+V. No haber sido condenado mediante sentencia ejecutoria por delito doloso de acoso, abuso sexual violencia de género y/o violencia familiar, por delitos de hechos de corrupción o de los previstos como tipos penales protectores de la administración pública, por el delito o infracción a la normatividad electoral consistente en violencia política contra las mujeres en razón de género o por sentencia que haya causado estado por Faltas Administrativas Graves en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia.
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
 
@@ -2247,31 +2247,31 @@ No pueden ser electos persona Titular de la Presidencia Municipal, persona Regid
 
 *REFORMADA, P.O. 28 DE JULIO DE 2014*
 
-Las personas que desempeñen cargos públicos de elección popular, sean de la Federación o del Estado;
+I. Las personas que desempeñen cargos públicos de elección popular, sean de la Federación o del Estado;
 
 *REFORMADA, P.O. 14 DE ABRIL DE 2025*
 
-Las personas Magistradas, tanto del Supremo Tribunal de Justicia, como del Tribunal de Justicia Administrativa, del Tribunal de Disciplina Judicial de Aguascalientes, del Tribunal Electoral y las personas Juzgadoras; personas Titulares de una Secretaría de los diversos ramos del Poder Ejecutivo y de los Ayuntamientos del Estado; la persona titular de la Fiscalía General del Estado; las personas Consejeras Electorales del Consejo General del Instituto Estatal Electoral, a la persona Titular de la Presidencia de la Comisión Estatal de Derechos Humanos de Aguascalientes y las personas delegadas de las dependencias federales en el Estado;
+II. Las personas Magistradas, tanto del Supremo Tribunal de Justicia, como del Tribunal de Justicia Administrativa, del Tribunal de Disciplina Judicial de Aguascalientes, del Tribunal Electoral y las personas Juzgadoras; personas Titulares de una Secretaría de los diversos ramos del Poder Ejecutivo y de los Ayuntamientos del Estado; la persona titular de la Fiscalía General del Estado; las personas Consejeras Electorales del Consejo General del Instituto Estatal Electoral, a la persona Titular de la Presidencia de la Comisión Estatal de Derechos Humanos de Aguascalientes y las personas delegadas de las dependencias federales en el Estado;
 
 *REFORMADA, P.O. 2 DE JULIO DE 2026*
 
-Los individuos que hayan sido condenados por delito intencional a sufrir pena privativa de la libertad o que tengan una sentencia que haya causado estado por Faltas Administrativas Graves en términos de la Ley de Responsabilidades Administrativas del Estado;
+III. Los individuos que hayan sido condenados por delito intencional a sufrir pena privativa de la libertad o que tengan una sentencia que haya causado estado por Faltas Administrativas Graves en términos de la Ley de Responsabilidades Administrativas del Estado;
 
 *REFORMADA, P.O. 2 DE JULIO DE 2026*
 
-Los que pertenezcan al estado eclesiástico o sean ministros de cualquier culto;
+IV. Los que pertenezcan al estado eclesiástico o sean ministros de cualquier culto;
 
 *ADICIONADA, P.O. 2 DE JULIO DE 2026*
 
-Las personas que tengan o hayan tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio, concubinato, unión de hecho, o parentesco por consanguinidad o civil en línea recta sin limitación de grado, en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que esté ejerciendo la titularidad del cargo para el que se postula;
+V. Las personas que tengan o hayan tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio, concubinato, unión de hecho, o parentesco por consanguinidad o civil en línea recta sin limitación de grado, en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que esté ejerciendo la titularidad del cargo para el que se postula;
 
 *ADICIONADA, P.O. 2 DE JULIO DE 2026*
 
-Las personas que hayan ejercido el cargo de Presidenta o Presidente Municipal, Regidora o Regidor, o Síndica o Síndico, con el carácter de propietarias o suplentes, en el periodo inmediato anterior; y
+VI. Las personas que hayan ejercido el cargo de Presidenta o Presidente Municipal, Regidora o Regidor, o Síndica o Síndico, con el carácter de propietarias o suplentes, en el periodo inmediato anterior; y
 
 *ADICIONADA, P.O. 2 DE JULIO DE 2026*
 
-Las personas que hayan sido registradas como suplentes podrán ser electas para el periodo inmediato posterior con el carácter de propietarias, siempre que no hubieren ejercido el cargo.
+VII. Las personas que hayan sido registradas como suplentes podrán ser electas para el periodo inmediato posterior con el carácter de propietarias, siempre que no hubieren ejercido el cargo.
 
 *ADICIONADO, P.O. 28 DE JULIO DE 2014*
 
@@ -2303,15 +2303,15 @@ Para cualquier tipo de concesión de los servicios públicos municipales conside
 
 El objeto de las Leyes de competencia municipal, será establecer:
 
-Las bases generales de la administración pública municipal y del procedimiento administrativo, incluyendo los medios de impugnación y los órganos para dirimir las controversias entre dicha administración y los particulares, con sujeción a los principios de igualdad, publicidad, audiencia y legalidad.
+I. Las bases generales de la administración pública municipal y del procedimiento administrativo, incluyendo los medios de impugnación y los órganos para dirimir las controversias entre dicha administración y los particulares, con sujeción a los principios de igualdad, publicidad, audiencia y legalidad.
 
-Los casos en que se requiera el acuerdo de las dos terceras partes de los miembros de los Ayuntamientos para dictar resoluciones que afecten el patrimonio inmobiliario municipal o para celebrar actos o convenios que comprometan al Municipio por un plazo mayor al periodo del Ayuntamiento.
+II. Los casos en que se requiera el acuerdo de las dos terceras partes de los miembros de los Ayuntamientos para dictar resoluciones que afecten el patrimonio inmobiliario municipal o para celebrar actos o convenios que comprometan al Municipio por un plazo mayor al periodo del Ayuntamiento.
 
-Las normas de aplicación general para celebrar los convenios a que se refieren tanto las fracciones III y IV del Artículo 115, como el segundo párrafo de la fracción VII del Artículo 116, de la Constitución Política de los Estados Unidos Mexicanos.
+III. Las normas de aplicación general para celebrar los convenios a que se refieren tanto las fracciones III y IV del Artículo 115, como el segundo párrafo de la fracción VII del Artículo 116, de la Constitución Política de los Estados Unidos Mexicanos.
 
-El procedimiento y condiciones para que el Gobierno Estatal asuma una función o servicio municipal cuando, al no existir el convenio correspondiente, la Legislatura Estatal considere que el Municipio de que se trate esté imposibilitado para ejercerlo o prestarlo; en este caso, será necesaria solicitud previa del Ayuntamiento respectivo, aprobada por cuando menos las dos terceras partes de sus integrantes; y
+IV. El procedimiento y condiciones para que el Gobierno Estatal asuma una función o servicio municipal cuando, al no existir el convenio correspondiente, la Legislatura Estatal considere que el Municipio de que se trate esté imposibilitado para ejercerlo o prestarlo; en este caso, será necesaria solicitud previa del Ayuntamiento respectivo, aprobada por cuando menos las dos terceras partes de sus integrantes; y
 
-Las disposiciones aplicables en los Municipios que no cuenten con los Bandos o Reglamentos correspondientes.
+V. Las disposiciones aplicables en los Municipios que no cuenten con los Bandos o Reglamentos correspondientes.
 
 ###### Artículo 69.
 
@@ -2319,23 +2319,23 @@ Las disposiciones aplicables en los Municipios que no cuenten con los Bandos o R
 
 Los Municipios tendrán a su cargo las funciones y servicios públicos siguientes:
 
-Agua potable, drenaje, alcantarillado, tratamiento y disposición de sus aguas residuales.
+I. Agua potable, drenaje, alcantarillado, tratamiento y disposición de sus aguas residuales.
 
-Alumbrado público.
+II. Alumbrado público.
 
-Limpia, recolección, traslado, tratamiento y disposición final de residuos.
+III. Limpia, recolección, traslado, tratamiento y disposición final de residuos.
 
-Mercados y centrales de abasto.
+IV. Mercados y centrales de abasto.
 
-Panteones.
+V. Panteones.
 
-Rastro.
+VI. Rastro.
 
-Calles, parques, jardines y su equipamiento.
+VII. Calles, parques, jardines y su equipamiento.
 
-Seguridad pública, en los términos del Artículo 21 de la Constitución Federal, policía preventiva municipal y tránsito; y
+VIII. Seguridad pública, en los términos del Artículo 21 de la Constitución Federal, policía preventiva municipal y tránsito; y
 
-Los demás que el Congreso del Estado determine, según las condiciones territoriales y socioeconómicas de cada Municipio, así como su capacidad administrativa y financiera.
+IX. Los demás que el Congreso del Estado determine, según las condiciones territoriales y socioeconómicas de cada Municipio, así como su capacidad administrativa y financiera.
 
 Sin perjuicio de su competencia constitucional, en el desempeño de las funciones o la prestación de los servicios a su cargo, los Municipios observarán lo dispuesto por las Leyes Federales y Estatales.
 
@@ -2353,13 +2353,13 @@ Los Municipios se regirán por el principio de Gobierno Abierto, por lo cual tie
 
 Los Municipios administrarán libremente su Hacienda, la cual se formará de los rendimientos de los bienes que les pertenezcan, así como de las contribuciones y otros ingresos que el Congreso del Estado establezca a su favor, y en todo caso:
 
-Percibirán las contribuciones, incluyendo tasas adicionales, que establezca el estado sobre la propiedad inmobiliaria, de su fraccionamiento, división, consolidación, traslación y mejora, así como las que tengan por base el cambio de valor de los inmuebles.
+I. Percibirán las contribuciones, incluyendo tasas adicionales, que establezca el estado sobre la propiedad inmobiliaria, de su fraccionamiento, división, consolidación, traslación y mejora, así como las que tengan por base el cambio de valor de los inmuebles.
 
 Los Municipios podrán celebrar convenios con el Estado para que éste se haga cargo de algunas de las funciones relacionadas con la administración de esas contribuciones.
 
-Las participaciones federales que serán cubiertas por la Federación a los Municipios con arreglo a las bases, montos y plazos que anualmente se determinen por el Congreso del Estado.
+II. Las participaciones federales que serán cubiertas por la Federación a los Municipios con arreglo a las bases, montos y plazos que anualmente se determinen por el Congreso del Estado.
 
-Los ingresos derivados de la prestación de servicios públicos a su cargo.
+III. Los ingresos derivados de la prestación de servicios públicos a su cargo.
 
 *REFORMADO, P.O. 10 DE DICIEMBRE DE 2018*
 
@@ -2381,37 +2381,37 @@ Los Municipios, en los términos de las Leyes Federales y Estatales relativas, e
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2021*
 
-Formular, aprobar y administrar la zonificación y planes de desarrollo urbano municipal, así como los planes en materia de movilidad y seguridad vial.
+I. Formular, aprobar y administrar la zonificación y planes de desarrollo urbano municipal, así como los planes en materia de movilidad y seguridad vial.
 
-Participar en la creación y administración de sus reservas territoriales.
+II. Participar en la creación y administración de sus reservas territoriales.
 
-Participar en la formulación de planes de desarrollo regional, los cuales deberán estar en concordancia con los planes generales de la materia. Cuando la Federación o el Estado elaboren proyectos de desarrollo regional deberán asegurar la participación de los Municipios.
+III. Participar en la formulación de planes de desarrollo regional, los cuales deberán estar en concordancia con los planes generales de la materia. Cuando la Federación o el Estado elaboren proyectos de desarrollo regional deberán asegurar la participación de los Municipios.
 
-Autorizar, controlar y vigilar la utilización del suelo, en el ámbito de su competencia, en sus jurisdicciones territoriales.
+IV. Autorizar, controlar y vigilar la utilización del suelo, en el ámbito de su competencia, en sus jurisdicciones territoriales.
 
-Intervenir en la regularización de la tenencia de la tierra urbana.
+V. Intervenir en la regularización de la tenencia de la tierra urbana.
 
-Otorgar licencias y permisos para construcciones.
+VI. Otorgar licencias y permisos para construcciones.
 
-Participar en la creación y administración de zonas de reservas ecológicas, y en la elaboración y aplicación de programas de ordenamiento en esta materia.
+VII. Participar en la creación y administración de zonas de reservas ecológicas, y en la elaboración y aplicación de programas de ordenamiento en esta materia.
 
-Intervenir en la formulación y aplicación de programas de transporte público de pasajeros cuando aquellos afecten su ámbito territorial.
+VIII. Intervenir en la formulación y aplicación de programas de transporte público de pasajeros cuando aquellos afecten su ámbito territorial.
 
-Celebrar convenios para la administración y custodia de las zonas federales.
+IX. Celebrar convenios para la administración y custodia de las zonas federales.
 
 En lo conducente y de conformidad a los fines señalados en el párrafo tercero del Artículo 27 de la Constitución Política de los Estados Unidos Mexicanos, se expedirán los reglamentos y disposiciones administrativas que fueren necesarios.
 
 *REFORMADA, P.O. 24 DE JULIO DE 2023*
 
-Elaborar las tablas de valores unitarios de suelo y construcciones, y someterlas a la aprobación del Congreso, para que sirvan de base para el cobro de contribuciones sobre la propiedad inmobiliaria;
+X. Elaborar las tablas de valores unitarios de suelo y construcciones, y someterlas a la aprobación del Congreso, para que sirvan de base para el cobro de contribuciones sobre la propiedad inmobiliaria;
 
 *REFORMADA, P.O. 4 DE DICIEMBRE DE 2025*
 
-La Policía Preventiva Municipal estará al mando del Presidente Municipal, en los términos de la Ley del Sistema Estatal de Seguridad Pública del Estado. Aquélla acatará las órdenes que el Gobernador del Estado le transmita en los casos en que éste juzgue como de fuerza mayor o alteración grave del orden público y cuando así se disponga en los convenios o en las normas correspondientes.
+XI. La Policía Preventiva Municipal estará al mando del Presidente Municipal, en los términos de la Ley del Sistema Estatal de Seguridad Pública del Estado. Aquélla acatará las órdenes que el Gobernador del Estado le transmita en los casos en que éste juzgue como de fuerza mayor o alteración grave del orden público y cuando así se disponga en los convenios o en las normas correspondientes.
 
 *ADICIONADA, P.O. 24 DE JULIO DE 2023*
 
-Prevenir y erradicar la violencia contra las mujeres, así como la aplicación de los principios y modalidades para garantizar su acceso a una vida libre de violencia que favorezcan su desarrollo integral y bienestar conforme a los principios de igualdad y de no discriminación, el respeto a la dignidad humana, la libertad y su empoderamiento.
+XII. Prevenir y erradicar la violencia contra las mujeres, así como la aplicación de los principios y modalidades para garantizar su acceso a una vida libre de violencia que favorezcan su desarrollo integral y bienestar conforme a los principios de igualdad y de no discriminación, el respeto a la dignidad humana, la libertad y su empoderamiento.
 
 *ADICIONADO, P.O. 24 DE JULIO DE 2023*
 
@@ -2423,7 +2423,7 @@ Para el cumplimiento de esta fracción, las instancias municipales de la mujer d
 
 *ADICIONADA, P.O. 4 DE DICIEMBRE DE 2025*
 
-Resguardar temporalmente para salvaguardar el interés público, en los términos de las leyes aplicables en la materia, los bienes inmuebles privados abandonados que pongan en riesgo la vida de las personas, sus bienes, la salud pública, la seguridad pública, o que generen afectaciones a la colectividad o al orden público.
+XIII. Resguardar temporalmente para salvaguardar el interés público, en los términos de las leyes aplicables en la materia, los bienes inmuebles privados abandonados que pongan en riesgo la vida de las personas, sus bienes, la salud pública, la seguridad pública, o que generen afectaciones a la colectividad o al orden público.
 
 *ADICIONADO, P.O. 4 DE DICIEMBRE DE 2025*
 
@@ -2581,49 +2581,49 @@ En el cumplimiento de sus atribuciones, a los órganos responsables de la invest
 
 El Sistema Estatal Anticorrupción es la instancia de coordinación entre las autoridades de los tres Poderes, las dependencias, entidades y organismos constitucionales autónomos del Estado y sus Municipios, competentes en la prevención, detección y sanción de responsabilidades administrativas y hechos de corrupción. Para el cumplimiento de su objeto se sujetará a las siguientes bases mínimas:
 
-La ley creará un Comité Coordinador del Sistema Estatal Anticorrupción, que estará integrado por los titulares de los organismos siguientes:
+I. La ley creará un Comité Coordinador del Sistema Estatal Anticorrupción, que estará integrado por los titulares de los organismos siguientes:
 
-Un representante del Comité de Participación Ciudadana del propio Sistema, quien lo presidirá;
+a) Un representante del Comité de Participación Ciudadana del propio Sistema, quien lo presidirá;
 
-El titular del Órgano Superior de Fiscalización del Estado;
+b) El titular del Órgano Superior de Fiscalización del Estado;
 
-El titular de la Fiscalía Estatal Especializada en Combate a la Corrupción;
+c) El titular de la Fiscalía Estatal Especializada en Combate a la Corrupción;
 
-El titular de la secretaría del Ejecutivo del Estado, responsable del control interno;
-
-*REFORMADO, P.O. 14 DE ABRIL DE 2025*
-
-La persona titular de la Presidencia del Tribunal de Justicia Administrativa, y
+d) El titular de la secretaría del Ejecutivo del Estado, responsable del control interno;
 
 *REFORMADO, P.O. 14 DE ABRIL DE 2025*
 
-Una persona representante del Tribunal de Disciplina Judicial de Aguascalientes.
+e) La persona titular de la Presidencia del Tribunal de Justicia Administrativa, y
 
-(DEROGADO, P.O. 14 DE ABRIL DE 2025)
+*REFORMADO, P.O. 14 DE ABRIL DE 2025*
 
-Corresponderá al Comité Coordinador del Sistema Estatal Anticorrupción, en los términos que determine la Ley:
+f) Una persona representante del Tribunal de Disciplina Judicial de Aguascalientes.
 
-El establecimiento y adopción de mecanismos de coordinación con el Sistema Nacional Anticorrupción;
+g) (DEROGADO, P.O. 14 DE ABRIL DE 2025)
 
-El diseño y promoción de políticas integrales en materia de fiscalización y control de recursos públicos, de prevención, control y disuasión de faltas administrativas y hechos de corrupción, en especial sobre las causas que los generan;
+II. Corresponderá al Comité Coordinador del Sistema Estatal Anticorrupción, en los términos que determine la Ley:
 
-La determinación de los mecanismos de suministro, intercambio, sistematización y actualización de la información que sobre estas materias generen las instituciones competentes del Estado y los municipios;
+a) El establecimiento y adopción de mecanismos de coordinación con el Sistema Nacional Anticorrupción;
 
-El establecimiento de bases y principios para la efectiva coordinación de las autoridades del Estado y sus municipios en materia de fiscalización y control de los recursos públicos;
+b) El diseño y promoción de políticas integrales en materia de fiscalización y control de recursos públicos, de prevención, control y disuasión de faltas administrativas y hechos de corrupción, en especial sobre las causas que los generan;
 
-La elaboración de un informe anual que contenga los avances y resultados del ejercicio de sus funciones y de la aplicación de políticas y programas en la materia en el que se dé cuenta de las acciones anticorrupción, los riesgos identificados, los costos potenciales generados y los resultados de sus recomendaciones. Para este efecto deberán seguir las metodologías que emita el Sistema Nacional Anticorrupción; este informe será público y deberá remitirse al Sistema Nacional de referencia.
+c) La determinación de los mecanismos de suministro, intercambio, sistematización y actualización de la información que sobre estas materias generen las instituciones competentes del Estado y los municipios;
+
+d) El establecimiento de bases y principios para la efectiva coordinación de las autoridades del Estado y sus municipios en materia de fiscalización y control de los recursos públicos;
+
+e) La elaboración de un informe anual que contenga los avances y resultados del ejercicio de sus funciones y de la aplicación de políticas y programas en la materia en el que se dé cuenta de las acciones anticorrupción, los riesgos identificados, los costos potenciales generados y los resultados de sus recomendaciones. Para este efecto deberán seguir las metodologías que emita el Sistema Nacional Anticorrupción; este informe será público y deberá remitirse al Sistema Nacional de referencia.
 
 Derivado de este informe, podrá emitir recomendaciones no vinculantes a las autoridades, con el objeto de que adopten medidas dirigidas al fortalecimiento institucional para la prevención de faltas administrativas y hechos de corrupción, así como al mejoramiento de su desempeño y del control interno. Las autoridades destinatarias de las recomendaciones informarán al Comité Coordinador del Sistema Estatal Anticorrupción sobre la atención que brinden a las mismas; y
 
-Tendrán acceso a la información pública necesaria, adecuada y oportuna para el mejor desempeño de sus funciones.
+f) Tendrán acceso a la información pública necesaria, adecuada y oportuna para el mejor desempeño de sus funciones.
 
-La ley creará el Comité de Participación Ciudadana del Sistema Estatal Anticorrupción, el cual se integrará por cinco ciudadanos que se hayan destacado por su contribución a la transparencia, la rendición de cuentas o el combate a la corrupción y serán designados en los términos que establezca la misma ley;
+III. La ley creará el Comité de Participación Ciudadana del Sistema Estatal Anticorrupción, el cual se integrará por cinco ciudadanos que se hayan destacado por su contribución a la transparencia, la rendición de cuentas o el combate a la corrupción y serán designados en los términos que establezca la misma ley;
 
-Se creará una Fiscalía Especializada en Combate a la Corrupción, dependiente de la Fiscalía General del Estado, la cual será competente para investigar y perseguir las conductas consideradas como hechos de corrupción que sancione la normatividad local, cuando no sea competencia de la Federación.
+IV. Se creará una Fiscalía Especializada en Combate a la Corrupción, dependiente de la Fiscalía General del Estado, la cual será competente para investigar y perseguir las conductas consideradas como hechos de corrupción que sancione la normatividad local, cuando no sea competencia de la Federación.
 
 La comisión de delitos por parte de cualquier servidor público o particulares que incurran en hechos de corrupción, será sancionada en los términos de la legislación penal aplicable.
 
-El Órgano Superior de Fiscalización o los órganos de control interno respectivos, cuando detecten alguna irregularidad provocada por hechos de corrupción de acuerdo a la normatividad, deberá presentar la denuncia correspondiente ante la Fiscalía Especializada en Combate a la Corrupción.
+V. El Órgano Superior de Fiscalización o los órganos de control interno respectivos, cuando detecten alguna irregularidad provocada por hechos de corrupción de acuerdo a la normatividad, deberá presentar la denuncia correspondiente ante la Fiscalía Especializada en Combate a la Corrupción.
 
 #### Capítulo DECIMOCTAVO · Prevenciones Generales.
 
@@ -2723,11 +2723,11 @@ El Gobernador Provisional a que se refieren los dos artículos anteriores, ejerc
 
 La presente Constitución puede ser adicionada o reformada con los requisitos siguientes:
 
-Iniciada la reforma y aprobada por los votos de las dos terceras partes del número total de Diputados, se pasará a los Ayuntamientos con los debates que hubiere provocado, para su discusión; si la mayoría de los Ayuntamientos aprobaren la reforma o adición, ésta será declarada parte de la Constitución;
+I. Iniciada la reforma y aprobada por los votos de las dos terceras partes del número total de Diputados, se pasará a los Ayuntamientos con los debates que hubiere provocado, para su discusión; si la mayoría de los Ayuntamientos aprobaren la reforma o adición, ésta será declarada parte de la Constitución;
 
 *REFORMADA, P.O. 10 DE JUNIO DE 2024*
 
-Si transcurrieren quince días hábiles desde la fecha en que los Ayuntamientos hayan recibido el proyecto de reforma, sin que se hubiere recibido en el Congreso el resultado de la votación, se entenderá que aceptan la reforma o adición.
+II. Si transcurrieren quince días hábiles desde la fecha en que los Ayuntamientos hayan recibido el proyecto de reforma, sin que se hubiere recibido en el Congreso el resultado de la votación, se entenderá que aceptan la reforma o adición.
 
 #### Capítulo VIGÉSIMO · De la Inviolabilidad de esta Constitución.
 
@@ -2747,11 +2747,11 @@ P.O. 2 DE MAYO DE 1926.
 
 N. DE E. POR ANTICONSTITUCIONAL, SE DEROGA EL DECRETO No. 126, EXPEDIDO EL 26 DE ABRIL Y PUBLICADO EL 2 DE MAYO DE 1926, POR LO QUE LOS PRESENTES ARTÍCULOS QUEDAN SIN EFECTO ALGUNO P.O. 24 DE MARZO DE 1929.
 
-(DEROGADA, P.O. 22 DE JULIO DE 1926)
+I. (DEROGADA, P.O. 22 DE JULIO DE 1926)
 
 *REFORMADA, P.O. 17 DE JUNIO DE 1928*
 
-En el año de 1928 se renovarán totalmente los miembros del H. Congreso, en las elecciones ordinarias que se verifiquen de conformidad con la Ley debiendo comenzar sus funciones los Diputados electos, el 16 de septiembre del propio año y durarán en su cargo, los de número impar dos años y los de número par cuatro años.
+II. En el año de 1928 se renovarán totalmente los miembros del H. Congreso, en las elecciones ordinarias que se verifiquen de conformidad con la Ley debiendo comenzar sus funciones los Diputados electos, el 16 de septiembre del propio año y durarán en su cargo, los de número impar dos años y los de número par cuatro años.
 
 P.O. 22 DE JULIO DE 1926.
 
@@ -3359,9 +3359,9 @@ El Estado y los Municipios contarán con el período comprendido entre la public
 
 La aprobación de la reforma constitucional implicará necesariamente la adecuación a las disposiciones jurídicas secundarias estatales, conforme a los criterios siguientes:
 
-El pago de la indemnización se efectuaría después de seguir los procedimientos para determinar que al particular efectivamente le corresponde dicha indemnización; y
+a) El pago de la indemnización se efectuaría después de seguir los procedimientos para determinar que al particular efectivamente le corresponde dicha indemnización; y
 
-El pago de la indemnización estará sujeto a la disponibilidad presupuestal.
+b) El pago de la indemnización estará sujeto a la disponibilidad presupuestal.
 
 P.O. 21 DE JULIO DE 2003.
 
@@ -3441,19 +3441,19 @@ Para tales efectos, el Contador Mayor de Hacienda será el titular del Órgano S
 
 Las fechas aplicables para la presentación de las cuentas públicas, informes de avances de gestión financiera e informes del resultado sobre su revisión, se sujetarán a lo siguiente:
 
-Los Ejercicios Fiscales 2007 y 2008, serán revisados en los términos de las disposiciones aplicables en la materia antes de la entrada en vigencia de este Decreto. De igual forma se procederá con el Ejercicio Fiscal 2009, salvo disposición expresa que se establezca en la Ley Superior de Fiscalización del Estado de Aguascalientes.
+I. Los Ejercicios Fiscales 2007 y 2008, serán revisados en los términos de las disposiciones aplicables en la materia antes de la entrada en vigencia de este Decreto. De igual forma se procederá con el Ejercicio Fiscal 2009, salvo disposición expresa que se establezca en la Ley Superior de Fiscalización del Estado de Aguascalientes.
 
-Las cuentas públicas del 2010 se revisarán a más tardar el 30 de diciembre del año de su presentación tratándose del primer semestre y el 30 de junio del año siguiente respecto del segundo semestre.
+II. Las cuentas públicas del 2010 se revisarán a más tardar el 30 de diciembre del año de su presentación tratándose del primer semestre y el 30 de junio del año siguiente respecto del segundo semestre.
 
 Para tales efectos, se aplicarán los lineamientos de este Decreto, con excepción de lo relativo a la periodicidad y conforme a los plazos y términos siguientes:
 
-Las cuentas públicas se presentarán semestralmente el 31 de julio y 31 de enero del año siguiente, según se trate del primer o segundo semestre. La prórroga que señala el párrafo segundo de la Fracción V del Artículo 27 de este Decreto, solo podrá ser hasta por 8 días naturales.
+A) Las cuentas públicas se presentarán semestralmente el 31 de julio y 31 de enero del año siguiente, según se trate del primer o segundo semestre. La prórroga que señala el párrafo segundo de la Fracción V del Artículo 27 de este Decreto, solo podrá ser hasta por 8 días naturales.
 
-Los Informes de Avances de Gestión Financiera, serán entregados mensualmente a más tardar el día 10 de cada mes.
+B) Los Informes de Avances de Gestión Financiera, serán entregados mensualmente a más tardar el día 10 de cada mes.
 
-El Órgano de Fiscalización Superior entregará el resultado de la revisión de las cuentas públicas a más tardar el 30 de noviembre para el primer semestre y el 31 de mayo del año siguiente para el segundo semestre.
+C) El Órgano de Fiscalización Superior entregará el resultado de la revisión de las cuentas públicas a más tardar el 30 de noviembre para el primer semestre y el 31 de mayo del año siguiente para el segundo semestre.
 
-Para el ejercicio fiscal del 2011 y subsecuentes, serán aplicables los plazos y términos que para la presentación y revisión de las cuentas públicas de los sujetos obligados, se encuentren previstos en el presente decreto.
+III. Para el ejercicio fiscal del 2011 y subsecuentes, serán aplicables los plazos y términos que para la presentación y revisión de las cuentas públicas de los sujetos obligados, se encuentren previstos en el presente decreto.
 
 **Artículo SEXTO.**
 
@@ -3607,11 +3607,11 @@ Las remuneraciones que en el actual ejercicio sean superiores a la máxima estab
 
 A partir del ejercicio fiscal del año siguiente a aquél en que haya entrado en vigor el presente Decreto las percepciones de los magistrados del Supremo Tribunal de Justicia del Estado, los magistrados del Tribunal Electoral del Poder Judicial del Estado y Jueces de los Poderes Judiciales Estatales, que actualmente estén en funciones, se sujetarán a lo siguiente:
 
-Las retribuciones nominales señaladas en los presupuestos vigentes superiores al monto máximo previsto en la fracción II del artículo 65 de la Constitución Política del Estado de Aguascalientes, se mantendrán durante el tiempo que dure su encargo.
+a) Las retribuciones nominales señaladas en los presupuestos vigentes superiores al monto máximo previsto en la fracción II del artículo 65 de la Constitución Política del Estado de Aguascalientes, se mantendrán durante el tiempo que dure su encargo.
 
-Las remuneraciones adicionales a las nominales, tales como gratificaciones, premios, recompensas, bonos, estímulos, comisiones, compensaciones, y cualquier remuneración en dinero o especie, sólo se podrán mantener en la medida en que la remuneración total no exceda el máximo establecido en la fracción II del artículo 65 de la Constitución Política del Estado de Aguascalientes.
+b) Las remuneraciones adicionales a las nominales, tales como gratificaciones, premios, recompensas, bonos, estímulos, comisiones, compensaciones, y cualquier remuneración en dinero o especie, sólo se podrán mantener en la medida en que la remuneración total no exceda el máximo establecido en la fracción II del artículo 65 de la Constitución Política del Estado de Aguascalientes.
 
-Los incrementos a las retribuciones nominales o adicionales sólo podrán realizarse si la remuneración total no excede el monto máximo antes referido.
+c) Los incrementos a las retribuciones nominales o adicionales sólo podrán realizarse si la remuneración total no excede el monto máximo antes referido.
 
 **Artículo CUARTO.**
 
@@ -3761,27 +3761,27 @@ Dentro de los ciento ochenta días naturales siguientes a la entrada en vigor de
 
 En la reforma al Código Electoral del Estado de Aguascalientes referida en el párrafo anterior, también se deberá prever, entre otras cosas, lo siguiente:
 
-Los fines que deberá perseguir el Instituto Estatal Electoral, mismos que serán, al menos:
+I. Los fines que deberá perseguir el Instituto Estatal Electoral, mismos que serán, al menos:
 
-La aplicación de las disposiciones relativas a las candidaturas independientes, de conformidad a lo previsto en la Ley General de Instituciones y Procedimientos Electorales y a la normatividad electoral local;
+a) La aplicación de las disposiciones relativas a las candidaturas independientes, de conformidad a lo previsto en la Ley General de Instituciones y Procedimientos Electorales y a la normatividad electoral local;
 
-Vigilar el cumplimiento de las disposiciones especiales para las precampañas y las campañas electorales de procesos locales;
+b) Vigilar el cumplimiento de las disposiciones especiales para las precampañas y las campañas electorales de procesos locales;
 
-Velar por el cumplimiento de las disposiciones que regulan los montos máximos que tendrán las aportaciones de los militantes y simpatizantes;
+c) Velar por el cumplimiento de las disposiciones que regulan los montos máximos que tendrán las aportaciones de los militantes y simpatizantes;
 
-Velar por el cumplimiento de las disposiciones que regulan los criterios y límites en las erogaciones de los partidos políticos en sus precampañas y campañas;
+d) Velar por el cumplimiento de las disposiciones que regulan los criterios y límites en las erogaciones de los partidos políticos en sus precampañas y campañas;
 
-Velar por el cumplimiento de las disposiciones que rigen el procedimiento de liquidación de los partidos que pierdan su registro y el destino de sus bienes remanentes;
+e) Velar por el cumplimiento de las disposiciones que rigen el procedimiento de liquidación de los partidos que pierdan su registro y el destino de sus bienes remanentes;
 
-Garantizar el respeto al sistema de nulidades en las elecciones de Gobernador, diputados locales y ayuntamientos, en términos de lo previsto en el Artículo 41, Base VI de la Constitución Política de los Estados Unidos Mexicanos.
+f) Garantizar el respeto al sistema de nulidades en las elecciones de Gobernador, diputados locales y ayuntamientos, en términos de lo previsto en el Artículo 41, Base VI de la Constitución Política de los Estados Unidos Mexicanos.
 
-Precisar la posibilidad de los partidos nacionales acreditados en el Estado para celebrar coaliciones, frentes, fusiones y presentar candidatos comunes en los procesos electorales a cargos de elección popular. Siendo que independientemente del tipo de elección y convenio de coalición, cada uno de los partidos políticos nacionales aparecerá con su propio emblema en la boleta electoral y la votación consignada a dos o más partidos políticos que la conformen, se asignará a éstos de forma proporcional;
+II. Precisar la posibilidad de los partidos nacionales acreditados en el Estado para celebrar coaliciones, frentes, fusiones y presentar candidatos comunes en los procesos electorales a cargos de elección popular. Siendo que independientemente del tipo de elección y convenio de coalición, cada uno de los partidos políticos nacionales aparecerá con su propio emblema en la boleta electoral y la votación consignada a dos o más partidos políticos que la conformen, se asignará a éstos de forma proporcional;
 
-La existencia y funcionamiento de la Oficialía Electoral, por medio de la cual se dará fe para actos de naturaleza exclusivamente electoral;
+III. La existencia y funcionamiento de la Oficialía Electoral, por medio de la cual se dará fe para actos de naturaleza exclusivamente electoral;
 
-La fórmula y procedimiento para la asignación de diputados según el principio de representación proporcional;
+IV. La fórmula y procedimiento para la asignación de diputados según el principio de representación proporcional;
 
-El procedimiento por el que se elegirá al Presidente del Tribunal Electoral así como la duración de dicho cargo el cual deberá ser rotativo.
+V. El procedimiento por el que se elegirá al Presidente del Tribunal Electoral así como la duración de dicho cargo el cual deberá ser rotativo.
 
 **Artículo SEXTO.**
 
@@ -3897,11 +3897,11 @@ Quienes actualmente se desempeñen como Comisionados del Instituto de Transparen
 
 A más tardar el 15 de octubre de 2017, la Comisión de Gobierno del Congreso del Estado deberá emitir la convocatoria respectiva, a fin de designar a los Comisionados del Instituto de Transparencia del Estado de Aguascalientes que fungirán a partir del 1 de enero de 2018, tomando en consideración lo siguiente:
 
-Se elegirá a un comisionado que durará en su encargo tres años;
+I. Se elegirá a un comisionado que durará en su encargo tres años;
 
-Se elegirá a un comisionado que durará en su encargo cinco años; y
+II. Se elegirá a un comisionado que durará en su encargo cinco años; y
 
-Se elegirá a un comisionado que durará en su encargo siete años.
+III. Se elegirá a un comisionado que durará en su encargo siete años.
 
 Los comisionados nombrados en términos de lo señalado en las fracciones anteriores, no tendrán derecho a reelegirse.
 
@@ -4347,11 +4347,11 @@ Para la designación de las vacantes del Supremo Tribunal de Justicia del Estado
 
 Para alcanzar la integración escalonada del Pleno del Supremo Tribunal de Justicia del Estado de Aguascalientes, en las designaciones derivadas de la entrada en vigor del presente Decreto se estará a lo siguiente:
 
-Las vacantes a designar deberán garantizar la paridad de género en la integración del pleno.
+a) Las vacantes a designar deberán garantizar la paridad de género en la integración del pleno.
 
-Cuatro de las vacantes a designar, tendrán una temporalidad de tres años. Por lo tanto, su periodo concluirá en el día y mes correspondiente a su nombramiento del 2026 y podrá volver a ser ratificado para un solo periodo más en los términos del artículo 51 de esta Constitución.
+b) Cuatro de las vacantes a designar, tendrán una temporalidad de tres años. Por lo tanto, su periodo concluirá en el día y mes correspondiente a su nombramiento del 2026 y podrá volver a ser ratificado para un solo periodo más en los términos del artículo 51 de esta Constitución.
 
-Si, por cualquier caso, se requiere nombrar otras vacantes para la integración del Pleno del Supremo Tribunal de Justicia del Estado de Aguascalientes derivadas de la entrada en vigor de este Decreto, la temporalidad será de 4 años y podrá volver a ser ratificado para un solo periodo más en los términos del artículo 51 de esta Constitución.
+c) Si, por cualquier caso, se requiere nombrar otras vacantes para la integración del Pleno del Supremo Tribunal de Justicia del Estado de Aguascalientes derivadas de la entrada en vigor de este Decreto, la temporalidad será de 4 años y podrá volver a ser ratificado para un solo periodo más en los términos del artículo 51 de esta Constitución.
 
 **Artículo QUINTO.**
 
@@ -4373,15 +4373,15 @@ Para la integración de la primera conformación del Consejo de la Judicatura y 
 
 Para la integración paritaria de la primera integración del Consejo de la Judicatura, las designaciones serán de la siguiente forma:
 
-Presidente del Consejo: Corresponde al titular de la Presidencia del Supremo Tribunal de Justicia del Estado;
+a) Presidente del Consejo: Corresponde al titular de la Presidencia del Supremo Tribunal de Justicia del Estado;
 
-Una Consejera designada por el Pleno del Supremo Tribunal de Justicia del Estado de entre las Magistradas del Supremo Tribunal;
+b) Una Consejera designada por el Pleno del Supremo Tribunal de Justicia del Estado de entre las Magistradas del Supremo Tribunal;
 
-(sic) Una Consejera que será la decana de entre las juezas del Poder Judicial del Estado;
+d) (sic) Una Consejera que será la decana de entre las juezas del Poder Judicial del Estado;
 
-Un Consejero designada (sic) por el Poder Legislativo del Estado;
+e) Un Consejero designada (sic) por el Poder Legislativo del Estado;
 
-Una Consejera designada por la persona titular del Poder Ejecutivo del Estado.
+f) Una Consejera designada por la persona titular del Poder Ejecutivo del Estado.
 
 El Congreso del Estado y el Poder Ejecutivo harán las designaciones en cuanto quede instalado el Pleno del Supremo Tribunal de Justicia con la conformación establecida en el presente Decreto y la comunicarán de inmediato al Tribunal.
 
@@ -4401,9 +4401,9 @@ El Congreso del Estado deberá iniciar el proceso de designación de las magistr
 
 El Congreso del Estado hará las designaciones conforme a los periodos propuestos por la persona titular del Poder Ejecutivo para generar el escalonamiento que prevé el presente Decreto, conforme a lo siguiente:
 
-Dos de las vacantes a designar tendrán una temporalidad de tres años. Por lo tanto, su periodo concluirá en el día y mes correspondiente del 2026.
+a) Dos de las vacantes a designar tendrán una temporalidad de tres años. Por lo tanto, su periodo concluirá en el día y mes correspondiente del 2026.
 
-Dos de las vacantes a designar tendrá una temporalidad de cuatro años. Por lo tanto, su periodo concluirá en el día y mes correspondiente del 2027. Una de las vacantes a designar tendrá una temporalidad de siete años. Por lo tanto, su periodo concluirá en el día y mes correspondiente del 2030.
+b) Dos de las vacantes a designar tendrá una temporalidad de cuatro años. Por lo tanto, su periodo concluirá en el día y mes correspondiente del 2027. Una de las vacantes a designar tendrá una temporalidad de siete años. Por lo tanto, su periodo concluirá en el día y mes correspondiente del 2030.
 
 **Artículo DÉCIMO PRIMERO.**
 
@@ -4621,19 +4621,19 @@ El periodo de ejercicio de las y los Magistrados del Supremo Tribunal de Justici
 
 No obstante, para efectos del escalonamiento en el Tribunal de Disciplina Judicial de Aguascalientes a que se refiere el tercer párrafo del apartado A del artículo 55 A de esta Constitución, se estará a lo siguiente:
 
-Las dos personas del género femenino más votadas ejercerán por un periodo de ocho años;
+a) Las dos personas del género femenino más votadas ejercerán por un periodo de ocho años;
 
-La persona del género masculino más votada ejercerá por un periodo de ocho años;
+b) La persona del género masculino más votada ejercerá por un periodo de ocho años;
 
-La persona del género femenino que haya obtenido el siguiente lugar en la votación ejercerá por un periodo de cinco años;
+c) La persona del género femenino que haya obtenido el siguiente lugar en la votación ejercerá por un periodo de cinco años;
 
-La persona del género masculino que haya obtenido el siguiente lugar en la votación ejercerá por un periodo de cinco años;
+d) La persona del género masculino que haya obtenido el siguiente lugar en la votación ejercerá por un periodo de cinco años;
 
 La disposición del primer párrafo de este artículo no será aplicable a las Magistraturas en funciones del Supremo Tribunal de Justicia del Estado que sean electos en la elección extraordinaria del año 2025, quienes ejercerán el cargo por el periodo que reste de su nombramiento original, observando lo siguiente:
 
-Cuando el periodo del nombramiento concluya el mismo año en que se realice la elección estatal ordinaria que corresponda, el cargo se renovará en esa elección, tomando protesta la persona que resulte electa el día en que concluya el nombramiento respectivo, y
+a) Cuando el periodo del nombramiento concluya el mismo año en que se realice la elección estatal ordinaria que corresponda, el cargo se renovará en esa elección, tomando protesta la persona que resulte electa el día en que concluya el nombramiento respectivo, y
 
-Cuando el periodo del nombramiento no concluya el mismo año en que se realice la elección federal ordinaria que corresponda, el periodo del nombramiento se prorrogará por el tiempo adicional hasta la próxima elección.
+b) Cuando el periodo del nombramiento no concluya el mismo año en que se realice la elección federal ordinaria que corresponda, el periodo del nombramiento se prorrogará por el tiempo adicional hasta la próxima elección.
 
 **Artículo QUINTO.**
 
@@ -4647,15 +4647,15 @@ Durante el periodo de transición referido en el párrafo anterior, el Consejo d
 
 Dentro de los treinta días posteriores a la entrada en vigor del presente decreto, y de conformidad con lo establecido en los artículos 77, fracción XVI y 93 de la Ley Orgánica del Poder Judicial del Estado de Aguascalientes, el Consejo de la Judicatura Estatal emitirá los Lineamientos para el Proceso de Entrega Recepción de los servidores públicos salientes, conforme a lo siguiente:
 
-Los servidores públicos salientes deberán cumplir las obligaciones que les imponen los artículos 6 y 36, fracción VII, de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, en relación con el artículo 10 de la Ley General de Archivos, así como los diversos 7 y 49, fracción VII de la Ley General de Responsabilidades Administrativas, para garantizar que los servidores públicos informen de los asuntos a su cargo y del estado que guardan y de formalizar la entrega recepción de los recursos públicos que tuvieren asignados al separarse de su cargo;
+I. Los servidores públicos salientes deberán cumplir las obligaciones que les imponen los artículos 6 y 36, fracción VII, de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, en relación con el artículo 10 de la Ley General de Archivos, así como los diversos 7 y 49, fracción VII de la Ley General de Responsabilidades Administrativas, para garantizar que los servidores públicos informen de los asuntos a su cargo y del estado que guardan y de formalizar la entrega recepción de los recursos públicos que tuvieren asignados al separarse de su cargo;
 
-Los Lineamientos establecerán que el proceso de entrega recepción iniciará, a más tardar, treinta días hábiles previos a la fecha de inicio de funciones del servidor público entrante y detallará su intervención en el proceso;
+II. Los Lineamientos establecerán que el proceso de entrega recepción iniciará, a más tardar, treinta días hábiles previos a la fecha de inicio de funciones del servidor público entrante y detallará su intervención en el proceso;
 
-Establecerán que el acta de entrega recepción deberá iniciarse en la fecha de inicio de funciones del servidor público entrante con la intervención que corresponda al Órgano Interno de Control y concluir, a más tardar, en los treinta días naturales siguientes;
+III. Establecerán que el acta de entrega recepción deberá iniciarse en la fecha de inicio de funciones del servidor público entrante con la intervención que corresponda al Órgano Interno de Control y concluir, a más tardar, en los treinta días naturales siguientes;
 
-Otorgarán a los servidores públicos entrantes un periodo de treinta días naturales para formular observaciones relacionadas con la información y los recursos públicos entregados;
+IV. Otorgarán a los servidores públicos entrantes un periodo de treinta días naturales para formular observaciones relacionadas con la información y los recursos públicos entregados;
 
-Establecerá el procedimiento para el desahogo de las observaciones que, en su caso, se presenten.
+V. Establecerá el procedimiento para el desahogo de las observaciones que, en su caso, se presenten.
 
 El Consejo de la Judicatura aprobará los acuerdos generales y específicos que se requieran para implementar dicho plan de trabajo, conforme a los plazos que se establezcan en el mismo y en los términos que determinen las disposiciones legales y administrativas aplicables.
 
@@ -5045,15 +5045,15 @@ Durante el periodo comprendido del primero de enero al catorce de octubre de dos
 
 El Concejo Municipal Provisional tendrá las siguientes atribuciones:
 
-Realizar las acciones necesarias para la integración administrativa y organizacional del nuevo Municipio;
+I. Realizar las acciones necesarias para la integración administrativa y organizacional del nuevo Municipio;
 
-Coordinarse con las autoridades del Municipio de origen y del Gobierno del Estado para la transferencia de bienes, derechos y obligaciones;
+II. Coordinarse con las autoridades del Municipio de origen y del Gobierno del Estado para la transferencia de bienes, derechos y obligaciones;
 
-Preparar el proceso de entrega–recepción a las autoridades municipales electas;
+III. Preparar el proceso de entrega–recepción a las autoridades municipales electas;
 
-Elaboración de los proyectos de su Ley de Ingresos para el periodo comprendido del quince de octubre al treinta y uno de diciembre del ejercicio fiscal 2027 y la Ley de Ingresos y Presupuesto de Egresos para el ejercicio fiscal 2028; y
+IV. Elaboración de los proyectos de su Ley de Ingresos para el periodo comprendido del quince de octubre al treinta y uno de diciembre del ejercicio fiscal 2027 y la Ley de Ingresos y Presupuesto de Egresos para el ejercicio fiscal 2028; y
 
-Las demás que le confieran las disposiciones jurídicas aplicables.
+V. Las demás que le confieran las disposiciones jurídicas aplicables.
 
 **Artículo QUINTO.**
 
@@ -5081,19 +5081,19 @@ A partir de la entrada en vigencia del presente Decreto, las personas que, de ma
 
 Una vez designados los integrantes del Concejo Municipal Provisional, se integrará una Comisión de Transición Interinstitucional conformada por:
 
-La persona titular de la Secretaría General de Gobierno del Estado de Aguascalientes.
+I. La persona titular de la Secretaría General de Gobierno del Estado de Aguascalientes.
 
-La persona titular de la Secretaría de Finanzas del Estado de Aguascalientes.
+II. La persona titular de la Secretaría de Finanzas del Estado de Aguascalientes.
 
-La persona titular de la Secretaría de Planeación, Participación y Desarrollo del Estado de Aguascalientes.
+III. La persona titular de la Secretaría de Planeación, Participación y Desarrollo del Estado de Aguascalientes.
 
-La persona que presida la Comisión de Fortalecimiento Municipal del Congreso del Estado de Aguascalientes.
+IV. La persona que presida la Comisión de Fortalecimiento Municipal del Congreso del Estado de Aguascalientes.
 
-La persona titular del área de Finanzas Municipal de Asientos.
+V. La persona titular del área de Finanzas Municipal de Asientos.
 
-Una persona representante del Cabildo de Asientos.
+VI. Una persona representante del Cabildo de Asientos.
 
-Los integrantes del Concejo Municipal Provisional.
+VII. Los integrantes del Concejo Municipal Provisional.
 
 La Comisión de Transición Interinstitucional realizará los trabajos necesarios para la entrega-recepción.
 

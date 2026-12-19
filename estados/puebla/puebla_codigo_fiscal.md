@@ -118,11 +118,11 @@ Las sanciones económicas que impongan las autoridades distintas a las fiscales,
 
 Para efectos de la aplicación de las leyes fiscales del Estado de Puebla, se entenderá por:
 
-Persona física, el individuo con capacidad jurídica para ejercer derechos y contraer obligaciones ante las autoridades fiscales, identificado con su nombre, apellidos y, en su caso, clave de Registro Estatal de Contribuyentes;
+I. Persona física, el individuo con capacidad jurídica para ejercer derechos y contraer obligaciones ante las autoridades fiscales, identificado con su nombre, apellidos y, en su caso, clave de Registro Estatal de Contribuyentes;
 
-Persona moral, las sociedades mercantiles; así como, los organismos descentralizados, las instituciones de crédito, las sociedades civiles y las asociaciones civiles, que realicen actividades empresariales, y
+II. Persona moral, las sociedades mercantiles; así como, los organismos descentralizados, las instituciones de crédito, las sociedades civiles y las asociaciones civiles, que realicen actividades empresariales, y
 
-Unidad económica, las sucesiones, los fideicomisos y las asociaciones en participación a que se refiere la Ley General de Sociedades Mercantiles, o cualquier otra forma de asociación aun cuando no sean reconocidas como personas jurídicas conforme a otras disposiciones legales aplicables.
+III. Unidad económica, las sucesiones, los fideicomisos y las asociaciones en participación a que se refiere la Ley General de Sociedades Mercantiles, o cualquier otra forma de asociación aun cuando no sean reconocidas como personas jurídicas conforme a otras disposiciones legales aplicables.
 
 ###### Artículo 9.
 
@@ -130,23 +130,23 @@ Unidad económica, las sucesiones, los fideicomisos y las asociaciones en partic
 
 Son leyes fiscales del Estado de Puebla.
 
-El presente Código.
+I. El presente Código.
 
 *REFORMADA, P.O. 31 DE JULIO DE 2025*
 
-La Ley de Hacienda para el Estado Libre y Soberano de Puebla.
+II. La Ley de Hacienda para el Estado Libre y Soberano de Puebla.
 
-La Ley de Ingresos del Estado de Puebla.
+III. La Ley de Ingresos del Estado de Puebla.
 
-La Ley de Egresos del Estado de Puebla.
+IV. La Ley de Egresos del Estado de Puebla.
 
-La Ley de Catastro del Estado de Puebla.
+V. La Ley de Catastro del Estado de Puebla.
 
 *REFORMADA, P.O. 31 DE JULIO DE 2025*
 
-La Ley de Coordinación Hacendaría del Estado de Puebla y sus Municipios, y
+VI. La Ley de Coordinación Hacendaría del Estado de Puebla y sus Municipios, y
 
-Los demás ordenamientos que contengan disposiciones de carácter hacendario.
+VII. Los demás ordenamientos que contengan disposiciones de carácter hacendario.
 
 *REFORMADO, P.O. 31 DE JULIO DE 2025*
 
@@ -178,23 +178,23 @@ Las Autoridades Fiscales del Estado son:
 
 *REFORMADA, P.O. 31 DE JULIO DE 2025*
 
-El Gobernador o la Gobernadora del Estado;
+I. El Gobernador o la Gobernadora del Estado;
 
 *REFORMADA, P.O. 31 DE JULIO DE 2025*
 
-La persona Titular de la Secretaría de Planeación, Finanzas y Administración;
+II. La persona Titular de la Secretaría de Planeación, Finanzas y Administración;
 
 *REFORMADA, P.O. 31 DE JULIO DE 2025*
 
-La persona Titular de la Unidad de Inteligencia Patrimonial y Económica, de la Secretaría de Planeación, Finanzas y Administración;
+III. La persona Titular de la Unidad de Inteligencia Patrimonial y Económica, de la Secretaría de Planeación, Finanzas y Administración;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 31 DE JULIO DE 2025*
 
-La persona Titular de la Subsecretaría de Ingresos de la Secretaría de Planeación, Finanzas y Administración y los siguientes servidores públicos de su adscripción:
+IV. La persona Titular de la Subsecretaría de Ingresos de la Secretaría de Planeación, Finanzas y Administración y los siguientes servidores públicos de su adscripción:
 
 *REFORMADO, P.O. 31 DE JULIO DE 2025*
 
-La persona Titular de la Coordinación General de Ingresos;
+a) La persona Titular de la Coordinación General de Ingresos;
 
 1\. La persona Titular de la Dirección de Ingresos:
 
@@ -244,37 +244,37 @@ La persona Titular de la Coordinación General de Ingresos;
 
 4.3 La persona Titular de la Subdirección de Investigación, Inteligencia Aduanera y Programación.
 
-La persona Titular de la Dirección de Apoyo Técnico y Legal.
+b) La persona Titular de la Dirección de Apoyo Técnico y Legal.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 31 DE JULIO DE 2025*
 
-La persona Titular de la Procuraduría Fiscal de la Secretaría de Planeación, Finanzas y Administración y los siguientes servidores públicos de su adscripción:
+V. La persona Titular de la Procuraduría Fiscal de la Secretaría de Planeación, Finanzas y Administración y los siguientes servidores públicos de su adscripción:
 
-La persona Titular de la Dirección de Asuntos Fiscales Litigiosos; y
+a) La persona Titular de la Dirección de Asuntos Fiscales Litigiosos; y
 
-La persona Titular de la Dirección de Asuntos Fiscales Consultivos.
+b) La persona Titular de la Dirección de Asuntos Fiscales Consultivos.
 
 *REFORMADA, P.O. 31 DE JULIO DE 2025*
 
-La persona Titular de la Coordinación General Jurídica de la Secretaría de Planeación, Finanzas y Administración;
+VI. La persona Titular de la Coordinación General Jurídica de la Secretaría de Planeación, Finanzas y Administración;
 
 *REFORMADA [N. DE E. CON SUS INCISOS Y NUMERARLES], P.O. 6 DE DICIEMBRE DE 2019*
 
-La persona Titular de la Dirección General del Instituto Registral y Catastral del Estado, así como los siguientes servidores públicos de su adscripción:
+VII. La persona Titular de la Dirección General del Instituto Registral y Catastral del Estado, así como los siguientes servidores públicos de su adscripción:
 
-La persona Titular de la Dirección de Catastro:
+a) La persona Titular de la Dirección de Catastro:
 
 1\. La persona Titular de la Subdirección de Gestión Catastral;
 
 2\. Las personas Titulares de las Delegaciones Catastrales.
 
-La persona Titular de la Dirección del Registro Público de la Propiedad:
+b) La persona Titular de la Dirección del Registro Público de la Propiedad:
 
 1\. La persona Titular de la Subdirección de Control y Mejora de la Función Registral; y
 
 *REFORMADA [N. DE E. REUBICADA], P.O. 6 DE DICIEMBRE DE 2019*
 
-Los demás servidores públicos a los que las leyes, convenios y demás disposiciones les confieran facultades específicas en materia hacendaria y las que reciban por delegación expresa de las autoridades señaladas en este artículo.
+VIII. Los demás servidores públicos a los que las leyes, convenios y demás disposiciones les confieran facultades específicas en materia hacendaria y las que reciban por delegación expresa de las autoridades señaladas en este artículo.
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2006*
 
@@ -356,25 +356,25 @@ Las Autoridades Fiscales podrán suspender los plazos por fuerza mayor o caso fo
 
 Las controversias que surjan entre el Fisco Estatal y el Federal, o entre aquel y el Municipal sobre preferencia en el cobro de los créditos a que este Código se refiera se determinarán conforme a las reglas siguientes:
 
-La preferencia en el pago corresponderá al primer embargante si ninguno de los créditos tiene garantía real.
+I. La preferencia en el pago corresponderá al primer embargante si ninguno de los créditos tiene garantía real.
 
-La preferencia corresponderá al titular del derecho real, en caso de que otro acreedor no ostente derechos de esta naturaleza.
+II. La preferencia corresponderá al titular del derecho real, en caso de que otro acreedor no ostente derechos de esta naturaleza.
 
-Si ambos o todos los acreedores públicos poseen derechos reales, la preferencia corresponderá al primer embargante.
+III. Si ambos o todos los acreedores públicos poseen derechos reales, la preferencia corresponderá al primer embargante.
 
 ###### Artículo 18.
 
 Para determinar la preferencia de los créditos fiscales se estará a lo siguiente:
 
-Los créditos a favor del Gobierno del Estado provenientes de impuestos, derechos, productos y aprovechamientos, serán preferentes a cualesquiera otros con excepción de los créditos de alimentos, de salario y sueldos devengados durante el último año, o de indemnizaciones a los obreros conforme lo que dispone la Ley Federal del Trabajo, además de los créditos con garantía hipotecarla o prendaria.
+I. Los créditos a favor del Gobierno del Estado provenientes de impuestos, derechos, productos y aprovechamientos, serán preferentes a cualesquiera otros con excepción de los créditos de alimentos, de salario y sueldos devengados durante el último año, o de indemnizaciones a los obreros conforme lo que dispone la Ley Federal del Trabajo, además de los créditos con garantía hipotecarla o prendaria.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-Para que sea aplicable la excepción a que se refiere la fracción anterior, será requisito indispensable que antes de que se notifique al deudor el crédito fiscal, se haya presentado la demanda ante la Autoridad competente, y ésta, hubiere dictado el auto que la admita. En el caso de las garantías hipotecarias y prendarias, el requisito será que éstas se encuentren inscritas en el Registro Público de la Propiedad, antes de la notificación del Crédito Fiscal.
+II. Para que sea aplicable la excepción a que se refiere la fracción anterior, será requisito indispensable que antes de que se notifique al deudor el crédito fiscal, se haya presentado la demanda ante la Autoridad competente, y ésta, hubiere dictado el auto que la admita. En el caso de las garantías hipotecarias y prendarias, el requisito será que éstas se encuentren inscritas en el Registro Público de la Propiedad, antes de la notificación del Crédito Fiscal.
 
 *REFORMADA, P.O. 11 DE DICIEMBRE DE 2000*
 
-La vigencia y exigibilidad en cantidad líquida del derecho del crédito cuya preferencia se invoque, deberá comprobarse en forma fehaciente al hacerse valer el recurso de revocación a que se refiere este Código.
+III. La vigencia y exigibilidad en cantidad líquida del derecho del crédito cuya preferencia se invoque, deberá comprobarse en forma fehaciente al hacerse valer el recurso de revocación a que se refiere este Código.
 
 *ADICIONADO, P.O. 11 DE DICIEMBRE DE 2000*
 
@@ -398,79 +398,79 @@ Son responsables solidarios con los contribuyentes:
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 1993*
 
-Quienes en los términos de las leyes fiscales están obligados a responder del pago de un crédito fiscal que no haya sido determinado a su nombre.
+I. Quienes en los términos de las leyes fiscales están obligados a responder del pago de un crédito fiscal que no haya sido determinado a su nombre.
 
-Quienes manifiesten su voluntad de asumir responsabilidad solidaria.
+II. Quienes manifiesten su voluntad de asumir responsabilidad solidaria.
 
-Los copropietarios, los coposeedores o los participantes en derechos mancomunados respecto de los créditos fiscales derivados del bien o derecho en común y hasta el monto del valor de éste. Por el excedente de los créditos fiscales cada uno quedará obligado en la proporción que le corresponde en el bien o derecho mancomunado.
+III. Los copropietarios, los coposeedores o los participantes en derechos mancomunados respecto de los créditos fiscales derivados del bien o derecho en común y hasta el monto del valor de éste. Por el excedente de los créditos fiscales cada uno quedará obligado en la proporción que le corresponde en el bien o derecho mancomunado.
 
-Las personas a quienes se imponga la obligación de retener o recaudar créditos fiscales a cargo de terceros.
+IV. Las personas a quienes se imponga la obligación de retener o recaudar créditos fiscales a cargo de terceros.
 
-Los legatarios o donatarios a título particular respecto de los créditos fiscales que se hubieren causado en relación con los bienes legados o donados, hasta por el monto de éstos.
+V. Los legatarios o donatarios a título particular respecto de los créditos fiscales que se hubieren causado en relación con los bienes legados o donados, hasta por el monto de éstos.
 
-Los terceros que para garantizar los créditos fiscales de otros, constituyan depósito, prenda, hipoteca o permitan el embargo de bienes de su propiedad hasta por el valor de los otorgados en garantía.
+VI. Los terceros que para garantizar los créditos fiscales de otros, constituyan depósito, prenda, hipoteca o permitan el embargo de bienes de su propiedad hasta por el valor de los otorgados en garantía.
 
-Los servidores públicos, notarios y corredores que autoricen algún acto jurídico, expidan testimonios o den trámite a algún documento en que se consignen actos, convenios, contratos u operaciones, si no se cercioran de que se han cubierto los impuestos o derechos respectivos, o no den cumplimiento a las disposiciones correspondientes que regulen el pago de gravámenes.
-
-*REFORMADA, P.O. 3 DE DICIEMBRE DE 1991*
-
-Las personas físicas o morales que adquieran bienes o negociaciones que reporten créditos exigibles a favor del Estado que correspondan a períodos anteriores a la adquisición, sin que la responsabilidad exceda del valor de la misma.
+VII. Los servidores públicos, notarios y corredores que autoricen algún acto jurídico, expidan testimonios o den trámite a algún documento en que se consignen actos, convenios, contratos u operaciones, si no se cercioran de que se han cubierto los impuestos o derechos respectivos, o no den cumplimiento a las disposiciones correspondientes que regulen el pago de gravámenes.
 
 *REFORMADA, P.O. 3 DE DICIEMBRE DE 1991*
 
-Las Instituciones de Crédito autorizadas para llevar a cabo operaciones fiduciarias respecto de los créditos fiscales que hubieran causado por los ingresos derivados de la actividad objeto del fideicomiso, hasta donde alcancen los bienes fideicomitidos, así como por los avisos y declaraciones que deban presentar los contribuyentes con quienes operen en relación con dichos bienes fideicomitidos.
+VIII. Las personas físicas o morales que adquieran bienes o negociaciones que reporten créditos exigibles a favor del Estado que correspondan a períodos anteriores a la adquisición, sin que la responsabilidad exceda del valor de la misma.
 
-Los representantes de los contribuyentes que hayan girado cheques para cubrir créditos fiscales sin tener fondos disponibles, o que teniéndolos, dispongan de ellos antes de que transcurra el plazo de presentación.
+*REFORMADA, P.O. 3 DE DICIEMBRE DE 1991*
+
+IX. Las Instituciones de Crédito autorizadas para llevar a cabo operaciones fiduciarias respecto de los créditos fiscales que hubieran causado por los ingresos derivados de la actividad objeto del fideicomiso, hasta donde alcancen los bienes fideicomitidos, así como por los avisos y declaraciones que deban presentar los contribuyentes con quienes operen en relación con dichos bienes fideicomitidos.
+
+X. Los representantes de los contribuyentes que hayan girado cheques para cubrir créditos fiscales sin tener fondos disponibles, o que teniéndolos, dispongan de ellos antes de que transcurra el plazo de presentación.
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 1993*
 
-La persona o personas, cualquiera que sea el nombre con el que se les designe, que tengan conferida la dirección general, la gerencia general o la administración única de las sociedades mercantiles, por las contribuciones causadas por dichas sociedades durante su gestión, así como por las que debieron pagarse o enterarse durante la misma.
+XI. La persona o personas, cualquiera que sea el nombre con el que se les designe, que tengan conferida la dirección general, la gerencia general o la administración única de las sociedades mercantiles, por las contribuciones causadas por dichas sociedades durante su gestión, así como por las que debieron pagarse o enterarse durante la misma.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2013*
 
-Los socios o accionistas, respecto de las contribuciones que se hubieran causado en relación con las actividades realizadas por la sociedad cuando tenían tal calidad, en la parte del interés fiscal que no alcance a ser garantizada con los bienes de la misma, exclusivamente en los casos en que dicha sociedad no solicite su inscripción en el Registro Estatal de Contribuyentes o Registro Federal de Contribuyentes; cambie su domicilio sin presentar el aviso correspondiente, siempre que dicho cambio se efectúe después de que se le hubiera notificado el inicio del ejercicio de las facultades de comprobación previstas en este Código y antes de que se haya notificado la resolución que se dicte con motivo de dicho ejercicio, o cuando el cambio se realice después de que se le hubiera notificado un crédito fiscal y antes de que éste se haya cubierto o hubiera quedado sin efectos; no lleve contabilidad, la oculte o la destruya; o desocupe el local donde tenga su domicilio fiscal, sin presentar el aviso de cambio de domicilio en los términos de este Código; sin que la responsabilidad exceda de la participación que tenían en el capital social de la sociedad durante el periodo o la fecha de que se trate.
+XII. Los socios o accionistas, respecto de las contribuciones que se hubieran causado en relación con las actividades realizadas por la sociedad cuando tenían tal calidad, en la parte del interés fiscal que no alcance a ser garantizada con los bienes de la misma, exclusivamente en los casos en que dicha sociedad no solicite su inscripción en el Registro Estatal de Contribuyentes o Registro Federal de Contribuyentes; cambie su domicilio sin presentar el aviso correspondiente, siempre que dicho cambio se efectúe después de que se le hubiera notificado el inicio del ejercicio de las facultades de comprobación previstas en este Código y antes de que se haya notificado la resolución que se dicte con motivo de dicho ejercicio, o cuando el cambio se realice después de que se le hubiera notificado un crédito fiscal y antes de que éste se haya cubierto o hubiera quedado sin efectos; no lleve contabilidad, la oculte o la destruya; o desocupe el local donde tenga su domicilio fiscal, sin presentar el aviso de cambio de domicilio en los términos de este Código; sin que la responsabilidad exceda de la participación que tenían en el capital social de la sociedad durante el periodo o la fecha de que se trate.
 
 La responsabilidad solidaria a que se refiere esta fracción únicamente será aplicable a los socios o accionistas que tengan o hayan tenido el control efectivo de la sociedad, respecto de las contribuciones que se hubieran causado en relación con las actividades realizadas por la sociedad cuando tenían tal calidad.
 
 Se entenderá por control efectivo la capacidad de una persona o grupo de personas, de llevar a cabo cualquiera de los actos siguientes:
 
-Imponer decisiones en las asambleas generales de accionistas, de socios y órganos equivalentes, o nombrar o destituir a la mayoría de los consejeros, administradores o sus equivalentes, de una persona moral.
+a) Imponer decisiones en las asambleas generales de accionistas, de socios y órganos equivalentes, o nombrar o destituir a la mayoría de los consejeros, administradores o sus equivalentes, de una persona moral.
 
-Mantener la titularidad de derechos que permitan ejercer el voto respecto de más del cincuenta por ciento del capital social de una persona moral.
+b) Mantener la titularidad de derechos que permitan ejercer el voto respecto de más del cincuenta por ciento del capital social de una persona moral.
 
-Dirigir la administración, la estrategia o las principales políticas de una persona moral, ya sea a través de la propiedad de valores, por contrato o de cualquier otra forma.
+c) Dirigir la administración, la estrategia o las principales políticas de una persona moral, ya sea a través de la propiedad de valores, por contrato o de cualquier otra forma.
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 1995*
 
-Los liquidadores y síndicos por las contribuciones que debieron pagar a cargo de la sociedad en liquidación o quiebra, así como de aquéllas que se causaron durante su gestión.
+XIII. Los liquidadores y síndicos por las contribuciones que debieron pagar a cargo de la sociedad en liquidación o quiebra, así como de aquéllas que se causaron durante su gestión.
 
 *ADICIONADA, P.O. 29 DE DICIEMBRE DE 1995*
 
-Los representantes sea cual fuere el nombre con el que se les designe de personas no residentes en el País, con cuya intervención éstas efectúen actividades por las que deban pagarse contribuciones, hasta por el monto de dichas contribuciones.
+XIV. Los representantes sea cual fuere el nombre con el que se les designe de personas no residentes en el País, con cuya intervención éstas efectúen actividades por las que deban pagarse contribuciones, hasta por el monto de dichas contribuciones.
 
 *ADICIONADA, P.O. 29 DE DICIEMBRE DE 1995*
 
-Quienes ejerzan la patria potestad o tutela, por las contribuciones a cargo de su representado.
+XV. Quienes ejerzan la patria potestad o tutela, por las contribuciones a cargo de su representado.
 
 *ADICIONADA, P.O. 29 DE DICIEMBRE DE 1995*
 
-Las sociedades escindidas, por las contribuciones causadas en relación con la transmisión de los activos, pasivos y de capital transmitidos por la escindente, así como por las contribuciones causadas por esta última con anterioridad a la escisión, sin que la responsabilidad exceda del valor de capital de cada una de ellas al momento de la escisión.
+XVI. Las sociedades escindidas, por las contribuciones causadas en relación con la transmisión de los activos, pasivos y de capital transmitidos por la escindente, así como por las contribuciones causadas por esta última con anterioridad a la escisión, sin que la responsabilidad exceda del valor de capital de cada una de ellas al momento de la escisión.
 
 *ADICIONADA, P.O. 29 DE DICIEMBRE DE 1995*
 
-Las personas físicas y morales residentes en el Estado o los residentes en otros Estados o en el extranjero que tengan un establecimiento en el Estado, por las contribuciones que hubieren causado.
+XVII. Las personas físicas y morales residentes en el Estado o los residentes en otros Estados o en el extranjero que tengan un establecimiento en el Estado, por las contribuciones que hubieren causado.
 
 *ADICIONADA, P.O. 29 DE DICIEMBRE DE 1995*
 
-Los propietarios o poseedores de bienes muebles e inmuebles por el importe de los créditos fiscales a cargo del propietario o poseedor anteriores.
+XVIII. Los propietarios o poseedores de bienes muebles e inmuebles por el importe de los créditos fiscales a cargo del propietario o poseedor anteriores.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2013*
 
-Los albaceas o representantes de la sucesión por las contribuciones que se causaron o se debieron pagar durante el periodo de su encargo;
+XIX. Los albaceas o representantes de la sucesión por las contribuciones que se causaron o se debieron pagar durante el periodo de su encargo;
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 2013*
 
-Las demás personas que señalen las leyes fiscales.
+XX. Las demás personas que señalen las leyes fiscales.
 
 *REFORMADO, P.O. 3 DE DICIEMBRE DE 1991*
 
@@ -486,63 +486,63 @@ Es Tercero en la relación jurídica tributaria, toda persona que no interviene 
 
 Para efectos fiscales se considera domicilio:
 
-Tratándose de personas físicas:
+I. Tratándose de personas físicas:
 
-(DEROGADO, P.O. 30 DE DICIEMBRE DE 1988)
+a) (DEROGADO, P.O. 30 DE DICIEMBRE DE 1988)
 
-El lugar en que habitualmente realicen actividades o tengan bienes que den lugar a obligaciones fiscales, en todo lo que se relacione con éstas.
+b) El lugar en que habitualmente realicen actividades o tengan bienes que den lugar a obligaciones fiscales, en todo lo que se relacione con éstas.
 
 *ADICIONADO, P.O. 3 DE DICIEMBRE DE 1991*
 
-\- Cuando realizan actividades empresariales, el local en que se encuentre el principal asiento de sus negocios.
+c). - Cuando realizan actividades empresariales, el local en que se encuentre el principal asiento de sus negocios.
 
 *REFORMADO, P.O. 31 DE MARZO DE 2006*
 
-Cuando no realicen las actividades en los lugares señalados en los incisos anteriores y presten servicios personales independientes, el local que utilicen para el desempeño de sus actividades.
+d) Cuando no realicen las actividades en los lugares señalados en los incisos anteriores y presten servicios personales independientes, el local que utilicen para el desempeño de sus actividades.
 
 *ADICIONADO, P.O. 3 DE DICIEMBRE DE 1991*
 
-A falta de los anteriores, el lugar en que se hubiere realizado el hecho generador de la obligación fiscal.
+e) A falta de los anteriores, el lugar en que se hubiere realizado el hecho generador de la obligación fiscal.
 
 *ADICIONADO, P.O. 31 DE MARZO DE 2006*
 
-El lugar que manifieste el contribuyente ante las autoridades fiscales federales.
+f) El lugar que manifieste el contribuyente ante las autoridades fiscales federales.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2015*
 
-Únicamente en los casos en que la persona física, que realice actividades señaladas en los incisos anteriores no cuente con un local, su casa habitación.
+g) Únicamente en los casos en que la persona física, que realice actividades señaladas en los incisos anteriores no cuente con un local, su casa habitación.
 
 Para estos efectos, las autoridades fiscales harán del conocimiento del contribuyente en su casa habitación, que cuenta con un plazo de diez días para acreditar que su domicilio corresponde a uno de los supuestos previstos en alguno de los incisos anteriores de esta fracción o bien, sea presentado el aviso correspondiente ante el Registro Estatal de Contribuyentes.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 3 DE DICIEMBRE DE 1991*
 
-En el caso de personas morales:
+II. En el caso de personas morales:
 
-El lugar en el que esté ubicado el negocio o donde se encuentre establecida la administración del mismo.
+a) El lugar en el que esté ubicado el negocio o donde se encuentre establecida la administración del mismo.
 
-Si existen varios establecimientos, en donde se encuentre la administración principal del negocio.
+b) Si existen varios establecimientos, en donde se encuentre la administración principal del negocio.
 
-A falta de los anteriores, el lugar en que se hubiere realizado el hecho generador de la obligación fiscal.
+c) A falta de los anteriores, el lugar en que se hubiere realizado el hecho generador de la obligación fiscal.
 
 *ADICIONADO, P.O. 31 DE MARZO DE 2006*
 
-El lugar que manifieste el contribuyente ante las autoridades fiscales federales.
+d) El lugar que manifieste el contribuyente ante las autoridades fiscales federales.
 
 *REFORMADA, P.O. 3 DE DICIEMBRE DE 1991*
 
-Si se trata de Sucursales o Agencias establecidas en territorio del Estado de Puebla, cuya matriz se localice fuera del mismo, el lugar en que se genere la obligación fiscal.
+III. Si se trata de Sucursales o Agencias establecidas en territorio del Estado de Puebla, cuya matriz se localice fuera del mismo, el lugar en que se genere la obligación fiscal.
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 1989*
 
-Tratándose de personas físicas y morales residentes fuera del territorio del Estado y que realicen actividades gravadas en el mismo; el de su representante y a falta de éste, el lugar en que se hubiere realizado el hecho generador de la obligación fiscal.
+IV. Tratándose de personas físicas y morales residentes fuera del territorio del Estado y que realicen actividades gravadas en el mismo; el de su representante y a falta de éste, el lugar en que se hubiere realizado el hecho generador de la obligación fiscal.
 
 *ADICIONADA, P.O. 29 DE DICIEMBRE DE 1995*
 
-Tratándose de personas físicas y morales sujetas al pago de contribuciones a la propiedad inmobiliaria y solo en caso de que no señalen su domicilio fiscal, se considerará como tal el de la ubicación del inmueble que dé origen a la obligación fiscal.
+V. Tratándose de personas físicas y morales sujetas al pago de contribuciones a la propiedad inmobiliaria y solo en caso de que no señalen su domicilio fiscal, se considerará como tal el de la ubicación del inmueble que dé origen a la obligación fiscal.
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 2013*
 
-Tratándose de personas físicas y morales usuarias de servicios financieros, el que hayan manifestado a las entidades financieras y sociedades cooperativas de ahorro y préstamo.
+VI. Tratándose de personas físicas y morales usuarias de servicios financieros, el que hayan manifestado a las entidades financieras y sociedades cooperativas de ahorro y préstamo.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2012*
 
@@ -568,17 +568,17 @@ Las autoridades fiscales podrán verificar la existencia y localización del dom
 
 Se entenderá por actividades empresariales las siguientes:
 
-Las comerciales, que son las que de conformidad con las leyes federales tienen ese carácter y no están comprendidas en las fracciones siguientes.
+I. Las comerciales, que son las que de conformidad con las leyes federales tienen ese carácter y no están comprendidas en las fracciones siguientes.
 
-Las industriales, entendidas como la extracción, conservación o transformación de materias primas, acabado de productos y la elaboración de satisfactores.
+II. Las industriales, entendidas como la extracción, conservación o transformación de materias primas, acabado de productos y la elaboración de satisfactores.
 
-Las agrícolas, que comprenden las actividades de siembra, cosecha y la primera enajenación de los productos obtenidos que no hayan sido objeto de transformación industrial.
+III. Las agrícolas, que comprenden las actividades de siembra, cosecha y la primera enajenación de los productos obtenidos que no hayan sido objeto de transformación industrial.
 
-Las ganaderas, que son las consistentes en la cría y engorda de ganado, aves de corral y animales, así como la primera enajenación de sus productos, que no hayan sido objeto de transformación industrial.
+IV. Las ganaderas, que son las consistentes en la cría y engorda de ganado, aves de corral y animales, así como la primera enajenación de sus productos, que no hayan sido objeto de transformación industrial.
 
-Las de pesca, que incluyen la cría, cultivo, fomento y cuidado de la reproducción de toda clase de especies marinas y de agua dulce, incluida la acuacultura, así como la captura y extracción de las mismas y la primera enajenación de esos productos que no hayan sido objeto de transformación industrial.
+V. Las de pesca, que incluyen la cría, cultivo, fomento y cuidado de la reproducción de toda clase de especies marinas y de agua dulce, incluida la acuacultura, así como la captura y extracción de las mismas y la primera enajenación de esos productos que no hayan sido objeto de transformación industrial.
 
-Las silvícolas, que son las de cultivo de los bosques o montes, así como la cría, conservación restauración, fomento y aprovechamiento de la vegetación de los mismos y la primera enajenación de sus productos, que no hayan sido objeto de transformación industrial.
+VI. Las silvícolas, que son las de cultivo de los bosques o montes, así como la cría, conservación restauración, fomento y aprovechamiento de la vegetación de los mismos y la primera enajenación de sus productos, que no hayan sido objeto de transformación industrial.
 
 *REFORMADO, P.O. 31 DE MARZO DE 2006*
 
@@ -600,7 +600,7 @@ Son obligaciones de los contribuyentes:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 31 DE JULIO DE 2025*
 
-Solicitar la inscripción al Registro Estatal de Contribuyentes, ante cualquiera de las Oficinas Recaudadoras y de Orientación y Asistencia al Contribuyente o por los medios autorizados por la Secretaría de Planeación, Finanzas y Administración, publicados en el Periódico Oficial del Estado, y proporcionar la información relacionada con su identidad y su domicilio, así como su dirección de correo electrónico, dentro de los diez días siguientes a la fecha en que se coloquen en la situación jurídica o de hecho que dio origen a la causación de la contribución de que se trate.
+I. Solicitar la inscripción al Registro Estatal de Contribuyentes, ante cualquiera de las Oficinas Recaudadoras y de Orientación y Asistencia al Contribuyente o por los medios autorizados por la Secretaría de Planeación, Finanzas y Administración, publicados en el Periódico Oficial del Estado, y proporcionar la información relacionada con su identidad y su domicilio, así como su dirección de correo electrónico, dentro de los diez días siguientes a la fecha en que se coloquen en la situación jurídica o de hecho que dio origen a la causación de la contribución de que se trate.
 
 Para los efectos del párrafo anterior, se entenderá por Registro Estatal de Contribuyentes la base de datos que incluye información sobre el domicilio fiscal, obligaciones y declaraciones registradas de toda persona física o moral, que conforme a las leyes fiscales sea contribuyente de los impuestos cuya administración corresponda al Estado.
 
@@ -614,7 +614,7 @@ Si los contribuyentes no tuvieran la dirección de correo electrónico a que se 
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 6 DE DICIEMBRE DE 2019*
 
-Presentar los avisos respectivos de cambio de nombre, denominación o razón social, de domicilio fiscal, de actividad preponderante, de representante legal; así como de apertura o cierre de establecimientos, sucursales, locales, puestos fijos o semifijos; de suspensión o reanudación de actividades, fusiones, escisiones y los de cancelación al Registro Estatal de Contribuyentes; declaraciones normales, complementarias, provisionales e informativas, constancias y cualquier otro documento de naturaleza análoga que dispongan las leyes fiscales del Estado, en las formas autorizadas y con los requisitos que en las mismas se señalen.
+II. Presentar los avisos respectivos de cambio de nombre, denominación o razón social, de domicilio fiscal, de actividad preponderante, de representante legal; así como de apertura o cierre de establecimientos, sucursales, locales, puestos fijos o semifijos; de suspensión o reanudación de actividades, fusiones, escisiones y los de cancelación al Registro Estatal de Contribuyentes; declaraciones normales, complementarias, provisionales e informativas, constancias y cualquier otro documento de naturaleza análoga que dispongan las leyes fiscales del Estado, en las formas autorizadas y con los requisitos que en las mismas se señalen.
 
 *REFORMADO, P.O. 31 DE JULIO DE 2025*
 
@@ -630,33 +630,33 @@ En el supuesto de que el contribuyente cambie su domicilio a otra Entidad Federa
 
 *ADICIONADA, P.O. 11 DE DICIEMBRE DE 2000*
 
-Llevar contabilidad en su domicilio fiscal;
+III. Llevar contabilidad en su domicilio fiscal;
 
-Pagar las contribuciones que les correspondan en los términos que dispongan las Leyes Fiscales del Estado.
+IV. Pagar las contribuciones que les correspondan en los términos que dispongan las Leyes Fiscales del Estado.
 
-Expedir documentación comprobatoria de sus actividades gravadas por las Leyes Fiscales del Estado, con los requisitos fiscales que las mismas señalan.
+V. Expedir documentación comprobatoria de sus actividades gravadas por las Leyes Fiscales del Estado, con los requisitos fiscales que las mismas señalan.
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 1995*
 
-Conservar la documentación comprobatoria de las operaciones gravadas por las leyes fiscales del Estado, en el domicilio fiscal, durante un plazo de cinco años contados a partir del día en que se presentó o debió presentarse la declaración correspondiente.
+VI. Conservar la documentación comprobatoria de las operaciones gravadas por las leyes fiscales del Estado, en el domicilio fiscal, durante un plazo de cinco años contados a partir del día en que se presentó o debió presentarse la declaración correspondiente.
 
 En caso de cancelación del registro estatal o suspensión de actividades, al presentarse el aviso correspondiente ante las Autoridades Fiscales, deberá señalarse el domicilio en donde se conservará la documentación a que se refiere el primer párrafo de esta fracción.
 
 *REFORMADA, P.O. 15 DE DICIEMBRE DE 2004*
 
-Proporcionar a las Autoridades Fiscales los datos e información que se les solicite, dentro del plazo fijado para ello.
+VII. Proporcionar a las Autoridades Fiscales los datos e información que se les solicite, dentro del plazo fijado para ello.
 
 *REFORMADA, P.O. 27 DE FEBRERO DE 2004*
 
-Señalar y comprobar el domicilio fiscal en el Estado.
+VIII. Señalar y comprobar el domicilio fiscal en el Estado.
 
 *REFORMADA, P.O. 15 DE DICIEMBRE DE 2004*
 
-Liquidar, retener y enterar correctamente las contribuciones en términos de lo que dispone este Código y las Leyes Fiscales del Estado, en tratándose de fedatarios públicos.
+IX. Liquidar, retener y enterar correctamente las contribuciones en términos de lo que dispone este Código y las Leyes Fiscales del Estado, en tratándose de fedatarios públicos.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2007*
 
-Proporcionar su dirección de correo electrónico, a fin de obtener su clave de identificación electrónica, en los casos en que los contribuyentes opten por solicitarla.
+X. Proporcionar su dirección de correo electrónico, a fin de obtener su clave de identificación electrónica, en los casos en que los contribuyentes opten por solicitarla.
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2006*
 
@@ -668,29 +668,29 @@ Dicha clave será asignada por la Secretaría de Planeación, Finanzas y Adminis
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2006*
 
-Para efectos de integrar y mantener actualizado el Registro Estatal de Contribuyentes, las personas físicas o morales que soliciten su inscripción o realicen algún acto que implique modificaciones al mismo, estarán obligados a presentar la siguiente documentación:
+XI. Para efectos de integrar y mantener actualizado el Registro Estatal de Contribuyentes, las personas físicas o morales que soliciten su inscripción o realicen algún acto que implique modificaciones al mismo, estarán obligados a presentar la siguiente documentación:
 
-Acta de Nacimiento o Acta Constitutiva, tratándose de personas morales.
+a) Acta de Nacimiento o Acta Constitutiva, tratándose de personas morales.
 
-Comprobante domiciliario.
+b) Comprobante domiciliario.
 
-Identificación Oficial.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2014*
-
-Clave Única del Registro de Población, tratándose de personas físicas.
+c) Identificación Oficial.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2014*
 
-En su caso, acreditar la personalidad en términos de lo dispuesto por el artículo 25 de este Código.
+d) Clave Única del Registro de Población, tratándose de personas físicas.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2014*
+
+e) En su caso, acreditar la personalidad en términos de lo dispuesto por el artículo 25 de este Código.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2014*
 
-En los casos que proceda legalmente, el Registro Federal de Contribuyentes.
+f) En los casos que proceda legalmente, el Registro Federal de Contribuyentes.
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2006*
 
-Las demás que señalen las disposiciones fiscales del Estado.
+XII. Las demás que señalen las disposiciones fiscales del Estado.
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2006*
 
@@ -738,13 +738,13 @@ Los asientos en la contabilidad serán analíticos y deberán efectuarse en el m
 
 Los sistemas y registros contables a que se refiere el artículo 24 B, deberán llevarse por los contribuyentes mediante los instrumentos, recursos y sistemas de registro y procesamiento que mejor convenga a las características particulares de su actividad, pero en todo caso deberán satisfacer como mínimo los requisitos que permitan:
 
-Identificar cada operación, acto o actividad y sus características, relacionándolas con la documentación comprobatoria, de tal forma que aquéllos puedan identificarse con las distintas contribuciones y tasas, incluyendo los pagos o actividades liberadas de pago de impuestos que señale la ley.
+I. Identificar cada operación, acto o actividad y sus características, relacionándolas con la documentación comprobatoria, de tal forma que aquéllos puedan identificarse con las distintas contribuciones y tasas, incluyendo los pagos o actividades liberadas de pago de impuestos que señale la ley.
 
-Identificar los pagos por conceptos realizados relacionándolos con la documentación comprobatoria, de tal forma que pueda precisarse la fecha de pago y el monto.
+II. Identificar los pagos por conceptos realizados relacionándolos con la documentación comprobatoria, de tal forma que pueda precisarse la fecha de pago y el monto.
 
-Relacionar cada operación, acto o actividad con los saldos que den como resultado las cifras finales de las cuentas.
+III. Relacionar cada operación, acto o actividad con los saldos que den como resultado las cifras finales de las cuentas.
 
-Asegurar el registro total de operaciones, actos o actividades y garantizar que se asienten correctamente, mediante los sistemas de control y verificación internos necesarios.
+IV. Asegurar el registro total de operaciones, actos o actividades y garantizar que se asienten correctamente, mediante los sistemas de control y verificación internos necesarios.
 
 ###### Artículo 24 D.
 
@@ -766,13 +766,13 @@ Podrán llevarse libros diarios y mayores, particulares, por establecimientos o 
 
 Las Dependencias y/o Entidades de la Administración Pública del Estado, en ningún caso contratarán adquisiciones, arrendamientos, servicios u obra pública con los particulares que:
 
-Tengan a su cargo créditos fiscales firmes;
+I. Tengan a su cargo créditos fiscales firmes;
 
-Tengan a su cargo créditos fiscales determinados, firmes o no, que no se encuentren pagados o garantizados en alguna de las formas permitidas por este Código;
+II. Tengan a su cargo créditos fiscales determinados, firmes o no, que no se encuentren pagados o garantizados en alguna de las formas permitidas por este Código;
 
-No se encuentren inscritos en el Registro Federal de Contribuyentes, y en los casos que proceda en el Registro Estatal de Contribuyentes; y
+III. No se encuentren inscritos en el Registro Federal de Contribuyentes, y en los casos que proceda en el Registro Estatal de Contribuyentes; y
 
-Habiendo vencido el plazo para presentar alguna declaración, y con independencia de que en la misma resulte o no cantidad a pagar, ésta no haya sido presentada.
+IV. Habiendo vencido el plazo para presentar alguna declaración, y con independencia de que en la misma resulte o no cantidad a pagar, ésta no haya sido presentada.
 
 *REFORMADO, P.O. 1 DE AGOSTO DE 2022*
 
@@ -806,33 +806,33 @@ Quien promueva a nombre de otro deberá acreditar que la representación le fue 
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2006*
 
-Constar por escrito o en documento digital.
+I. Constar por escrito o en documento digital.
 
 Se entiende por documento digital todo mensaje de datos que contiene información o escritura generada, enviada, recibida o archivada por medios electrónicos;
 
 *REFORMADA, P.O. 15 DE DICIEMBRE DE 2004*
 
-El nombre, la denominación o razón social, domicilio fiscal, y el número de Registro Estatal o Federal de Contribuyentes, según sea el caso.
+II. El nombre, la denominación o razón social, domicilio fiscal, y el número de Registro Estatal o Federal de Contribuyentes, según sea el caso.
 
 Tratándose de consultas o autorizaciones, además de los requisitos establecidos en el párrafo anterior, se deberán señalar en su caso, los números telefónicos del contribuyente y de los autorizados en los términos del artículo 25 de este Código.
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2006*
 
-Estar firmada por el promovente o su representante legal, en caso de que éstos no sepan o no puedan firmar, se imprimirá su huella digital o, en su caso, contener la clave de identificación electrónica cuando se presente mediante documento digital;
+III. Estar firmada por el promovente o su representante legal, en caso de que éstos no sepan o no puedan firmar, se imprimirá su huella digital o, en su caso, contener la clave de identificación electrónica cuando se presente mediante documento digital;
 
-Señalar la Autoridad a la que se dirige y el propósito de la promoción.
+IV. Señalar la Autoridad a la que se dirige y el propósito de la promoción.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-Señalar domicilio ubicado en la circunscripción territorial del Estado de Puebla para oír y recibir notificaciones y el nombre de la persona autorizada para recibirlas.
+V. Señalar domicilio ubicado en la circunscripción territorial del Estado de Puebla para oír y recibir notificaciones y el nombre de la persona autorizada para recibirlas.
 
 *ADICIONADA, P.O. 2 DE AGOSTO DE 1994*
 
-Acreditar la representación del promovente cuando gestione a nombre de otro.
+VI. Acreditar la representación del promovente cuando gestione a nombre de otro.
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2015*
 
-Anexar copia de una identificación oficial con fotografía, vigente, del promovente o de su representante legal, en caso de personas morales.
+VII. Anexar copia de una identificación oficial con fotografía, vigente, del promovente o de su representante legal, en caso de personas morales.
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2006*
 
@@ -890,21 +890,21 @@ El Crédito Fiscal se pagará en la fecha que señalen las disposiciones fiscale
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2017*
 
-Si es a las autoridades a las que corresponde formular la liquidación, dentro de los 30 días siguientes a la fecha en que haya surtido efecto la notificación de la misma.
+I. Si es a las autoridades a las que corresponde formular la liquidación, dentro de los 30 días siguientes a la fecha en que haya surtido efecto la notificación de la misma.
 
-Si es a los sujetos pasivos o responsables solidarios a quienes corresponde determinar en cantidad líquida la prestación, dentro de los 15 días siguientes al nacimiento de la obligación fiscal.
+II. Si es a los sujetos pasivos o responsables solidarios a quienes corresponde determinar en cantidad líquida la prestación, dentro de los 15 días siguientes al nacimiento de la obligación fiscal.
 
-Si se trata de obligaciones derivadas de contratos o concesiones que no señalen la fecha de pago, éste deberá hacerse dentro de los 15 días siguientes a la fecha de su celebración u otorgamiento.
+III. Si se trata de obligaciones derivadas de contratos o concesiones que no señalen la fecha de pago, éste deberá hacerse dentro de los 15 días siguientes a la fecha de su celebración u otorgamiento.
 
-Cuando el crédito se determine mediante convenio, en el término que éste señale.
+IV. Cuando el crédito se determine mediante convenio, en el término que éste señale.
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2017*
 
-Tratándose de actos de fiscalización dentro de los 30 días siguientes a la fecha en que surta efectos la notificación de la liquidación correspondiente.
+V. Tratándose de actos de fiscalización dentro de los 30 días siguientes a la fecha en que surta efectos la notificación de la liquidación correspondiente.
 
 *ADICIONADA, P.O. 6 DE DICIEMBRE DE 1996*
 
-Tratándose de las contribuciones que se determinen como consecuencia del escrito al que se refiere la fracción II del artículo 24 de este Código, dentro del mes siguiente en que presente o debió presentar dicho escrito.
+VI. Tratándose de las contribuciones que se determinen como consecuencia del escrito al que se refiere la fracción II del artículo 24 de este Código, dentro del mes siguiente en que presente o debió presentar dicho escrito.
 
 ###### Artículo 32.
 
@@ -1048,13 +1048,13 @@ Las cantidades actualizadas conservan la naturaleza jurídica que tenían antes 
 
 Los pagos que se hagan se aplicarán a los créditos más antiguos siempre que se trate de la misma contribución y antes del adeudo principal a los accesorios en el siguiente orden:
 
-Gastos de ejecución.
+I. Gastos de ejecución.
 
-Recargos.
+II. Recargos.
 
-Multas.
+III. Multas.
 
-La indemnización por cheques no pagados a la autoridad fiscal.
+IV. La indemnización por cheques no pagados a la autoridad fiscal.
 
 *ADICIONADO, P.O. 2 DE AGOSTO DE 1994*
 
@@ -1066,11 +1066,11 @@ Las Autoridades Fiscales están obligadas a devolver las cantidades pagadas inde
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2017*
 
-Deberá solicitar la devolución por escrito ante la autoridad Fiscal del Estado, debiendo señalar la Clave Única del Registro de Población, además de los requisitos a que se refieren los artículos 25 y 26 de este Código.
+I. Deberá solicitar la devolución por escrito ante la autoridad Fiscal del Estado, debiendo señalar la Clave Única del Registro de Población, además de los requisitos a que se refieren los artículos 25 y 26 de este Código.
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2017*
 
-Deberá acompañar a su solicitud el o los documentos de los que se desprenda el derecho a la devolución.
+II. Deberá acompañar a su solicitud el o los documentos de los que se desprenda el derecho a la devolución.
 
 *ADICIONADO, P.O. 29 DE DICIEMBRE DE 1995*
 
@@ -1092,13 +1092,13 @@ Si la devolución no se hubiera efectuado en el plazo de cuatro meses, las Autor
 
 Para que se haga la devolución de cantidades pagadas indebidamente, será necesario:
 
-Que se dicte el acuerdo por la Autoridad Fiscal.
+I. Que se dicte el acuerdo por la Autoridad Fiscal.
 
-Que el derecho para reclamar la devolución no se haya extinguido.
+II. Que el derecho para reclamar la devolución no se haya extinguido.
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2017*
 
-Que el interesado no tenga a su cargo créditos fiscales determinados firmes, que no se encuentren pagados.
+III. Que el interesado no tenga a su cargo créditos fiscales determinados firmes, que no se encuentren pagados.
 
 *REFORMADO, P.O. 6 DE DICIEMBRE DE 2019*
 
@@ -1116,9 +1116,9 @@ Las autoridades fiscales podrán compensar de oficio o a petición de parte inte
 
 Los contribuyentes obligados a pagar mediante declaración, podrán optar por compensar las cantidades que tengan a su favor contra las que estén obligados a pagar por adeudo propio o por retención a terceros, aun cuando se trate de diferente naturaleza, de conformidad con lo siguiente:
 
-El contribuyente deberá solicitar la compensación por escrito ante la autoridad Fiscal del Estado, cumpliendo con los requisitos a que se refieren los artículos 25 y 26 de este Código.
+I. El contribuyente deberá solicitar la compensación por escrito ante la autoridad Fiscal del Estado, cumpliendo con los requisitos a que se refieren los artículos 25 y 26 de este Código.
 
-Acompañar a su solicitud el o los documentos de los que se desprenda el derecho a la compensación.
+II. Acompañar a su solicitud el o los documentos de los que se desprenda el derecho a la compensación.
 
 Las cantidades pagadas indebidamente por las que se solicite la compensación, se actualizarán desde el mes en que se realizó el pago de lo indebido, hasta aquél en que la compensación se realice.
 
@@ -1204,7 +1204,7 @@ Son facultades de las Autoridades Fiscales:
 
 *REFORMADA, P.O. 6 DE DICIEMBRE DE 1996*
 
-Proporcionar orientación y asistencia gratuita a los contribuyentes con respecto a las disposiciones fiscales de su competencia.
+I. Proporcionar orientación y asistencia gratuita a los contribuyentes con respecto a las disposiciones fiscales de su competencia.
 
 *ADICIONADO, P.O. 18 DE DICIEMBRE DE 2006*
 
@@ -1216,7 +1216,7 @@ No se considera que las autoridades fiscales inician el ejercicio de sus faculta
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2014*
 
-Contestar las solicitudes o consultas que sobre situaciones reales y concretas les hagan los interesados individualmente, de su resolución favorable se derivan derechos para el particular, en los casos en que la solicitud o consulta se haya referido a circunstancias reales y concretas y la resolución se haya emitido por escrito por Autoridad competente para ello.
+II. Contestar las solicitudes o consultas que sobre situaciones reales y concretas les hagan los interesados individualmente, de su resolución favorable se derivan derechos para el particular, en los casos en que la solicitud o consulta se haya referido a circunstancias reales y concretas y la resolución se haya emitido por escrito por Autoridad competente para ello.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2014*
 
@@ -1224,15 +1224,15 @@ La autoridad fiscal quedará obligada a aplicar los criterios contenidos en la c
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2014*
 
-Que la solicitud o consulta comprenda los antecedentes y circunstancias necesarias para que la autoridad pueda pronunciarse al respecto.
+a) Que la solicitud o consulta comprenda los antecedentes y circunstancias necesarias para que la autoridad pueda pronunciarse al respecto.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2014*
 
-Que los antecedentes y circunstancias que originen la solicitud o consulta no se hubieren modificado posteriormente a su presentación ante la autoridad.
+b) Que los antecedentes y circunstancias que originen la solicitud o consulta no se hubieren modificado posteriormente a su presentación ante la autoridad.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2014*
 
-Que la solicitud o consulta se formule antes de que la autoridad inicie el ejercicio de sus facultades de comprobación respecto de las situaciones reales y concretas a que se refiere la solicitud o consulta.
+c) Que la solicitud o consulta se formule antes de que la autoridad inicie el ejercicio de sus facultades de comprobación respecto de las situaciones reales y concretas a que se refiere la solicitud o consulta.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2014*
 
@@ -1242,25 +1242,25 @@ La autoridad no quedará vinculada por la respuesta otorgada a las solicitudes o
 
 Las resoluciones que emitan las autoridades fiscales competentes al respecto, no serán obligatorias para los particulares, y por lo tanto, no constituirán instancia ni podrán ser impugnadas por los medios de defensa que establece este Código.
 
-Expedir circulares para dar a conocer a las diversas Dependencias o Unidades Administrativas el criterio que deberán seguir en cuanto a la aplicación de las normas tributarias. De dichas circulares no nacen obligaciones ni derechos para los particulares. Unicamente se derivarán derechos de las mismas cuando sean publicadas en el Periódico Oficial del Estado.
+III. Expedir circulares para dar a conocer a las diversas Dependencias o Unidades Administrativas el criterio que deberán seguir en cuanto a la aplicación de las normas tributarias. De dichas circulares no nacen obligaciones ni derechos para los particulares. Unicamente se derivarán derechos de las mismas cuando sean publicadas en el Periódico Oficial del Estado.
 
-Notificar los actos administrativos, debiendo observar los requisitos siguientes:
+IV. Notificar los actos administrativos, debiendo observar los requisitos siguientes:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2007*
 
-Constar por escrito o en documento digital.
+a) Constar por escrito o en documento digital.
 
-Señalar la Autoridad que lo emite.
+b) Señalar la Autoridad que lo emite.
 
-Estar fundado y motivado y expresar la resolución, objeto o propósito de que se trate.
+c) Estar fundado y motivado y expresar la resolución, objeto o propósito de que se trate.
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2006*
 
-Contener la firma del servidor público competente que lo emite y en su caso, el nombre o nombres de las personas a las que vaya dirigido. Cuando se ignore el nombre de la persona a la que va dirigido, se señalarán los datos suficientes que permitan su identificación. En el caso de resoluciones administrativas que consten en documentos digitales, deberán contener la clave de identificación electrónica del funcionario competente, la que tendrá el mismo valor que la firma autógrafa.
+d) Contener la firma del servidor público competente que lo emite y en su caso, el nombre o nombres de las personas a las que vaya dirigido. Cuando se ignore el nombre de la persona a la que va dirigido, se señalarán los datos suficientes que permitan su identificación. En el caso de resoluciones administrativas que consten en documentos digitales, deberán contener la clave de identificación electrónica del funcionario competente, la que tendrá el mismo valor que la firma autógrafa.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Solicitar el auxilio de la fuerza pública cuando los contribuyentes, responsables solidarios o terceros con ellos relacionados, se opongan u obstaculicen el inicio o desarrollo del ejercicio de las facultades de las autoridades fiscales, así como imponer sanciones que señalen este Código y los demás ordenamientos fiscales del Estado.
+V. Solicitar el auxilio de la fuerza pública cuando los contribuyentes, responsables solidarios o terceros con ellos relacionados, se opongan u obstaculicen el inicio o desarrollo del ejercicio de las facultades de las autoridades fiscales, así como imponer sanciones que señalen este Código y los demás ordenamientos fiscales del Estado.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 2013*
 
@@ -1272,35 +1272,35 @@ Para estos efectos, la autoridad que practique el aseguramiento precautorio debe
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 1995*
 
-Autorizar el pago a plazos, ya sea diferido o en parcialidades de las contribuciones omitidas y sus accesorios, conforme a lo dispuesto en el artículo 41-B de este Código.
+VI. Autorizar el pago a plazos, ya sea diferido o en parcialidades de las contribuciones omitidas y sus accesorios, conforme a lo dispuesto en el artículo 41-B de este Código.
 
 *REFORMADA, P.O. 3 DE DICIEMBRE DE 1991*
 
-Comprobar que los contribuyentes o responsables solidarios han cumplido con las disposiciones fiscales y, en su caso, determinar las contribuciones omitidas o los créditos fiscales, así como comprobar la comisión de infracciones y delitos fiscales y proporcionar información a otras autoridades; para tales efectos podrán:
+VII. Comprobar que los contribuyentes o responsables solidarios han cumplido con las disposiciones fiscales y, en su caso, determinar las contribuciones omitidas o los créditos fiscales, así como comprobar la comisión de infracciones y delitos fiscales y proporcionar información a otras autoridades; para tales efectos podrán:
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2006*
 
-Determinar las diferencias por los errores aritméticos que aparezcan en las declaraciones.
+a) Determinar las diferencias por los errores aritméticos que aparezcan en las declaraciones.
 
-\- Requerir a los contribuyentes, responsables solidarios o terceros con ellos relacionados, para que exhiban en su domicilio, establecimientos o en las oficinas de las propias autoridades, a efecto de llevar a cabo su revisión, la contabilidad, así como que proporcionen los datos, otros documentos o informes que se les requieran.
+b). - Requerir a los contribuyentes, responsables solidarios o terceros con ellos relacionados, para que exhiban en su domicilio, establecimientos o en las oficinas de las propias autoridades, a efecto de llevar a cabo su revisión, la contabilidad, así como que proporcionen los datos, otros documentos o informes que se les requieran.
 
-\- Practicar actos de verificación y visitas a los contribuyentes, los responsables solidarios o terceros con ellos relacionados y revisar su contabilidad, bienes y mercancías.
+c). - Practicar actos de verificación y visitas a los contribuyentes, los responsables solidarios o terceros con ellos relacionados y revisar su contabilidad, bienes y mercancías.
 
-\- Practicar u ordenar que se practique avalúo o verificación física de toda clase de bienes.
+d). - Practicar u ordenar que se practique avalúo o verificación física de toda clase de bienes.
 
-\- Allegarse las pruebas necesarias para formular la denuncia, querella o declaratoria al Ministerio Público para que ejercite la acción penal por la posible comisión de delitos fiscales.
+e). - Allegarse las pruebas necesarias para formular la denuncia, querella o declaratoria al Ministerio Público para que ejercite la acción penal por la posible comisión de delitos fiscales.
 
 *REFORMADO, P.O. 15 DE DICIEMBRE DE 2004*
 
-Practicar visitas de inspección a los contribuyentes a fin de verificar la expedición de la documentación comprobatoria de las operaciones gravadas, cuando de conformidad con la Ley tengan la obligación de expedirla, así como para verificar el número de trabajadores y el importe de las remuneraciones pagadas a los mismos.
+f) Practicar visitas de inspección a los contribuyentes a fin de verificar la expedición de la documentación comprobatoria de las operaciones gravadas, cuando de conformidad con la Ley tengan la obligación de expedirla, así como para verificar el número de trabajadores y el importe de las remuneraciones pagadas a los mismos.
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2006*
 
-Practicar visitas de inspección a los contribuyentes, a fin de verificar la inscripción y presentación de los demás avisos a que estén obligados en materia del Registro Estatal de Contribuyentes, así como la veracidad de los datos asentados en las declaraciones presentadas por los contribuyentes.
+g) Practicar visitas de inspección a los contribuyentes, a fin de verificar la inscripción y presentación de los demás avisos a que estén obligados en materia del Registro Estatal de Contribuyentes, así como la veracidad de los datos asentados en las declaraciones presentadas por los contribuyentes.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2015*
 
-Practicar visitas de inspección a los contribuyentes, a fin de verificar la existencia, uso y control de las placas de demostración que tengan asignadas los fabricantes, ensambladores, distribuidores o comerciantes en el ramo de vehículos nuevos, o en su caso, la documentación que compruebe la asignación de dichas placas a un vehículo en su poder.
+h) Practicar visitas de inspección a los contribuyentes, a fin de verificar la existencia, uso y control de las placas de demostración que tengan asignadas los fabricantes, ensambladores, distribuidores o comerciantes en el ramo de vehículos nuevos, o en su caso, la documentación que compruebe la asignación de dichas placas a un vehículo en su poder.
 
 Las autoridades fiscales podrán ejercer sus facultades de comprobación en el domicilio señalado por los contribuyentes en los avisos que se presenten ante las autoridades fiscales federales o estatales.
 
@@ -1308,53 +1308,53 @@ Las autoridades fiscales podrán ejercitar estas facultades conjunta, indistinta
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 29 DE DICIEMBRE DE 1995*
 
-Determinar mediante resolución, la responsabilidad solidaria.
+VIII. Determinar mediante resolución, la responsabilidad solidaria.
 
 *ADICIONADA, P.O. 6 DE DICIEMBRE DE 1996*
 
-Resolver los recursos administrativos que promuevan los contribuyentes en los términos de este Código y los demás ordenamientos aplicables.
+IX. Resolver los recursos administrativos que promuevan los contribuyentes en los términos de este Código y los demás ordenamientos aplicables.
 
-(DEROGADO, P.O. 3 DE DICIEMBRE DE 1991)
+X. (DEROGADO, P.O. 3 DE DICIEMBRE DE 1991)
 
-(DEROGADO, P.O. 3 DE DICIEMBRE DE 1991)
+XI. (DEROGADO, P.O. 3 DE DICIEMBRE DE 1991)
 
-Recabar de los servidores públicos y de los fedatarios, los datos e informes que posean con motivo de sus funciones.
+XII. Recabar de los servidores públicos y de los fedatarios, los datos e informes que posean con motivo de sus funciones.
 
-Imponer como medidas de apremio, para hacer cumplir sus determinaciones, las siguientes:
+XIII. Imponer como medidas de apremio, para hacer cumplir sus determinaciones, las siguientes:
 
-Multa.
+a) Multa.
 
-Auxilio de la fuerza pública.
+b) Auxilio de la fuerza pública.
 
-Denuncia por desobediencia a un mandato legítimo de Autoridad competente.
+c) Denuncia por desobediencia a un mandato legítimo de Autoridad competente.
 
-(DEROGADA, P.O. 30 DE DICIEMBRE DE 1988)
+XIV. (DEROGADA, P.O. 30 DE DICIEMBRE DE 1988)
 
-(DEROGADA, P.O. 3 DE DICIEMBRE DE 1991)
+XV. (DEROGADA, P.O. 3 DE DICIEMBRE DE 1991)
 
-Elaborar los formularios de declaración en forma que puedan ser llenados fácilmente por los contribuyentes.
+XVI. Elaborar los formularios de declaración en forma que puedan ser llenados fácilmente por los contribuyentes.
 
 *REFORMADA, P.O. 5 DE AGOSTO DE 2024*
 
-Conocer y resolver las solicitudes de reducción o exención total o parcial del pago de contribuciones, productos, aprovechamientos y sus accesorios.
+XVII. Conocer y resolver las solicitudes de reducción o exención total o parcial del pago de contribuciones, productos, aprovechamientos y sus accesorios.
 
 La solicitud de reducción o exención en los términos de esta fracción, no constituirá instancia y las resoluciones que emitan las Autoridades Fiscales competentes al respecto, no podrán ser impugnadas por los medios de defensa que establece este Código;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2011*
 
-Emitir la normatividad para la cancelación de los créditos fiscales a favor del Estado.
+XVIII. Emitir la normatividad para la cancelación de los créditos fiscales a favor del Estado.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2013*
 
-Conceder subsidios, beneficios o estímulos fiscales;
+XIX. Conceder subsidios, beneficios o estímulos fiscales;
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2007*
 
-Imponer sanciones por el incumplimiento a las disposiciones fiscales estatales, federales y municipales, de conformidad con los ordenamientos aplicables, los Convenios y sus anexos suscritos entre el Estado y la Federación o con los Municipios.
+XX. Imponer sanciones por el incumplimiento a las disposiciones fiscales estatales, federales y municipales, de conformidad con los ordenamientos aplicables, los Convenios y sus anexos suscritos entre el Estado y la Federación o con los Municipios.
 
 *ADICIONADA, P.O. 3 DE DICIEMBRE DE 2010*
 
-Otorgar Estímulos Fiscales a aquellas personas físicas o jurídicas que contraten personas con discapacidad, así como para quienes realicen adaptaciones, eliminación de barreras físicas o de rediseño en sus áreas de trabajo, de conformidad con la normatividad aplicable para lograr accesibilidad.
+XXI. Otorgar Estímulos Fiscales a aquellas personas físicas o jurídicas que contraten personas con discapacidad, así como para quienes realicen adaptaciones, eliminación de barreras físicas o de rediseño en sus áreas de trabajo, de conformidad con la normatividad aplicable para lograr accesibilidad.
 
 *ADICIONADO, P.O. 26 DE DICIEMBRE DE 1989*
 
@@ -1376,7 +1376,7 @@ Cuando las personas obligadas a realizar pagos o presentar declaraciones, avisos
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 1995*
 
-Tratándose de la omisión en la presentación de una declaración periódica para el pago de contribuciones, ya sea provisional, definitiva o del ejercicio, podrán hacer efectiva al contribuyente o responsable solidario que haya incurrido en la omisión, una cantidad igual a la contribución que hubiera determinado la última o cualquiera de las seis últimas declaraciones de que se trate, o a la que resulte para dichos períodos de la determinación formulada por la autoridad fiscal, según corresponda, cuando haya omitido presentar oportunamente alguna declaración subsecuente para el pago de contribuciones propias o retenidas. Esta cantidad a pagar tendrá el carácter de pago provisional y no libera a los obligados de presentar la declaración omitida.
+I. Tratándose de la omisión en la presentación de una declaración periódica para el pago de contribuciones, ya sea provisional, definitiva o del ejercicio, podrán hacer efectiva al contribuyente o responsable solidario que haya incurrido en la omisión, una cantidad igual a la contribución que hubiera determinado la última o cualquiera de las seis últimas declaraciones de que se trate, o a la que resulte para dichos períodos de la determinación formulada por la autoridad fiscal, según corresponda, cuando haya omitido presentar oportunamente alguna declaración subsecuente para el pago de contribuciones propias o retenidas. Esta cantidad a pagar tendrá el carácter de pago provisional y no libera a los obligados de presentar la declaración omitida.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2011*
 
@@ -1392,11 +1392,11 @@ Si la declaración se presenta después de haberse efectuado el pago provisional
 
 *REFORMADA, P.O. 1 DE AGOSTO DE 2022*
 
-Imponer la multa que corresponda en los términos de este Código y requerir hasta en tres ocasiones el cumplimiento de la obligación omitida, otorgando al contribuyente un plazo de quince días para el cumplimiento de cada requerimiento. Por cada requerimiento no atendido, se impondrán las multas correspondientes que, tratándose de declaraciones, será una multa por cada obligación omitida.
+II. Imponer la multa que corresponda en los términos de este Código y requerir hasta en tres ocasiones el cumplimiento de la obligación omitida, otorgando al contribuyente un plazo de quince días para el cumplimiento de cada requerimiento. Por cada requerimiento no atendido, se impondrán las multas correspondientes que, tratándose de declaraciones, será una multa por cada obligación omitida.
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 1995*
 
-Embargar precautoriamente, los bienes o la negociación, en términos de los párrafos segundo y tercero del artículo 86 de este Código, cuando el contribuyente haya omitido presentar declaraciones en el último ejercicio o cuando no atienda tres requerimientos de la Autoridad en los términos de la fracción segunda de este artículo por una misma omisión, salvo tratándose de declaraciones en que bastará con no atender un requerimiento.
+III. Embargar precautoriamente, los bienes o la negociación, en términos de los párrafos segundo y tercero del artículo 86 de este Código, cuando el contribuyente haya omitido presentar declaraciones en el último ejercicio o cuando no atienda tres requerimientos de la Autoridad en los términos de la fracción segunda de este artículo por una misma omisión, salvo tratándose de declaraciones en que bastará con no atender un requerimiento.
 
 ###### Artículo 41-B.
 
@@ -1406,7 +1406,7 @@ Las autoridades fiscales, a petición de los deudores, podrán autorizar el pago
 
 *REFORMADA, P.O. 31 DE JULIO DE 2025*
 
-Se presente solicitud de autorización, por escrito ante la Secretaría de Planeación, Finanzas y Administración.
+I. Se presente solicitud de autorización, por escrito ante la Secretaría de Planeación, Finanzas y Administración.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2013*
 
@@ -1414,19 +1414,19 @@ La modalidad del pago a plazos elegida por el contribuyente podrá modificarse p
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2006*
 
-Paguen el 20% del monto total del crédito fiscal al momento de la solicitud de autorización del pago a plazos. El monto total del adeudo se integrará por la suma de los siguientes conceptos:
+II. Paguen el 20% del monto total del crédito fiscal al momento de la solicitud de autorización del pago a plazos. El monto total del adeudo se integrará por la suma de los siguientes conceptos:
 
-El monto de las contribuciones omitidas actualizado desde el mes en que se debieron pagar y hasta aquél en que se solicite la autorización.
+a) El monto de las contribuciones omitidas actualizado desde el mes en que se debieron pagar y hasta aquél en que se solicite la autorización.
 
-Las multas que correspondan actualizadas desde el mes en que se debieron pagar y hasta aquél en que se solicite la autorización.
+b) Las multas que correspondan actualizadas desde el mes en que se debieron pagar y hasta aquél en que se solicite la autorización.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2011*
 
-El monto de los productos o aprovechamientos pendientes de pago.
+c) El monto de los productos o aprovechamientos pendientes de pago.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 2011*
 
-Los accesorios distintos de las multas que tenga a su cargo el deudor a la fecha en que solicite la autorización.
+d) Los accesorios distintos de las multas que tenga a su cargo el deudor a la fecha en que solicite la autorización.
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2006*
 
@@ -1442,7 +1442,7 @@ En el caso de derechos, solo aplicará este tratamiento cuando el crédito fisca
 
 Para los efectos de la autorización a que se refiere el artículo anterior, se estará a lo siguiente:
 
-Tratándose de la autorización del pago a plazos, en su modalidad de parcialidades, el saldo que se utilizará para el cálculo de las parcialidades será el resultado de disminuir el pago correspondiente al 20% señalado en la fracción II del artículo anterior, del monto total del adeudo a que hace referencia dicha fracción.
+I. Tratándose de la autorización del pago a plazos, en su modalidad de parcialidades, el saldo que se utilizará para el cálculo de las parcialidades será el resultado de disminuir el pago correspondiente al 20% señalado en la fracción II del artículo anterior, del monto total del adeudo a que hace referencia dicha fracción.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2011*
 
@@ -1452,7 +1452,7 @@ El monto de cada una de las parcialidades deberá ser igual, y deberán ser paga
 
 Cuando no se paguen oportunamente los montos de los pagos en parcialidades autorizados, el deudor estará obligado a pagar recargos por los pagos extemporáneos sobre el monto total de las parcialidades no cubiertas actualizadas, de conformidad con los artículos 35 y 35-A de este Código, por el número de meses o fracción de mes desde la fecha en que se debió realizar el pago y hasta que éste se efectúe.
 
-Tratándose de la autorización del pago a plazos de forma diferida, el monto que se diferirá será el resultado de restar el pago correspondiente al 20% señalado en la fracción II del artículo anterior, del monto total del adeudo a que hace referencia dicha fracción.
+II. Tratándose de la autorización del pago a plazos de forma diferida, el monto que se diferirá será el resultado de restar el pago correspondiente al 20% señalado en la fracción II del artículo anterior, del monto total del adeudo a que hace referencia dicha fracción.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2011*
 
@@ -1462,33 +1462,33 @@ El monto para liquidar el adeudo a que se hace referencia en el párrafo anterio
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 2011*
 
-Una vez recibida la solicitud de autorización de pago a plazos, ya sea en parcialidades o diferido, de las contribuciones omitidas, productos o aprovechamientos y de sus accesorios, la autoridad exigirá la garantía del interés fiscal en relación al 80% del monto total del adeudo al que se hace referencia en la fracción II del artículo 41-B de este Código, más la cantidad que resulte de aplicar la tasa de recargos por plazo y por el plazo solicitado de acuerdo a lo dispuesto en las fracciones I y II de este artículo.
+III. Una vez recibida la solicitud de autorización de pago a plazos, ya sea en parcialidades o diferido, de las contribuciones omitidas, productos o aprovechamientos y de sus accesorios, la autoridad exigirá la garantía del interés fiscal en relación al 80% del monto total del adeudo al que se hace referencia en la fracción II del artículo 41-B de este Código, más la cantidad que resulte de aplicar la tasa de recargos por plazo y por el plazo solicitado de acuerdo a lo dispuesto en las fracciones I y II de este artículo.
 
 *DEROGADO SEGUNDO PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2015*
 
-Se revocará la autorización para pagar a plazos en parcialidades o en forma diferida, cuando:
+IV. Se revocará la autorización para pagar a plazos en parcialidades o en forma diferida, cuando:
 
 *REFORMADO, P.O. 6 DE DICIEMBRE DE 2019*
 
-No se otorgue, desaparezca o resulte insuficiente la garantía del interés fiscal, sin que el contribuyente dé nueva garantía o amplíe la que resulte insuficiente.
+a) No se otorgue, desaparezca o resulte insuficiente la garantía del interés fiscal, sin que el contribuyente dé nueva garantía o amplíe la que resulte insuficiente.
 
-El contribuyente se encuentre sometido a un procedimiento de concurso mercantil o sea declarado en quiebra por la autoridad judicial correspondiente;
+b) El contribuyente se encuentre sometido a un procedimiento de concurso mercantil o sea declarado en quiebra por la autoridad judicial correspondiente;
 
-Tratándose del pago en parcialidades el contribuyente no cumpla en tiempo y monto con tres parcialidades sucesivas o, en su caso, con la última; y
+c) Tratándose del pago en parcialidades el contribuyente no cumpla en tiempo y monto con tres parcialidades sucesivas o, en su caso, con la última; y
 
-Tratándose del pago diferido, se venza el plazo para realizar el pago y éste no se efectúe.
+d) Tratándose del pago diferido, se venza el plazo para realizar el pago y éste no se efectúe.
 
 En los supuestos señalados en los incisos anteriores las autoridades fiscales requerirán y harán exigible el saldo mediante el procedimiento administrativo de ejecución.
 
 El saldo no cubierto en el pago a plazos se actualizará y causará recargos, de conformidad con lo establecido en los artículos 35 y 35-A de este Código, desde la fecha en que se haya efectuado el último pago conforme a la autorización respectiva.
 
-Los pagos efectuados durante la vigencia de la autorización se deberán aplicar al periodo más antiguo en el siguiente orden:
+V. Los pagos efectuados durante la vigencia de la autorización se deberán aplicar al periodo más antiguo en el siguiente orden:
 
-Recargos por plazo;
+a) Recargos por plazo;
 
-Recargos por mora; y
+b) Recargos por mora; y
 
-Accesorios en el siguiente orden:
+c) Accesorios en el siguiente orden:
 
 1\. Multas.
 
@@ -1500,9 +1500,9 @@ Accesorios en el siguiente orden:
 
 5\. Indemnización a que se refiere el artículo 33 de este Código.
 
-Monto de las contribuciones omitidas, a las que hace referencia el inciso a) de la fracción II del articulo 41-B de este Código.
+d) Monto de las contribuciones omitidas, a las que hace referencia el inciso a) de la fracción II del articulo 41-B de este Código.
 
-(DEROGADA, P.O. 30 DE DICIEMBRE DE 2013)
+VI. (DEROGADA, P.O. 30 DE DICIEMBRE DE 2013)
 
 La autoridad fiscal podrá determinar y cobrar el saldo de las diferencias que resulten por la presentación de declaraciones, en las cuales, sin tener derecho al pago a plazos, los contribuyentes hagan uso en forma indebida de dicho pago a plazos, entendiéndose como uso indebido cuando se solicite cubrir las contribuciones y aprovechamientos que debieron en los seis meses anteriores, al mes en el que se solicite la autorización, y cuando dicha solicitud no se presente con todos los requisitos a que se refiere el artículo 41-B de este Código.
 
@@ -1532,17 +1532,17 @@ La Secretaría de Planeación, Finanzas y Administración podrá cancelar crédi
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 2011*
 
-Se consideran créditos de cobro incosteable, aquéllos cuyo importe histórico sea inferior o igual al equivalente en moneda nacional a 200 unidades de inversión.
+I. Se consideran créditos de cobro incosteable, aquéllos cuyo importe histórico sea inferior o igual al equivalente en moneda nacional a 200 unidades de inversión.
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 2011*
 
-Se consideran insolventes los deudores o los responsables solidarios en los siguientes casos:
+II. Se consideran insolventes los deudores o los responsables solidarios en los siguientes casos:
 
-Cuando no tengan bienes embargables para cubrir el crédito o éstos ya se hubieran rematado;
+a) Cuando no tengan bienes embargables para cubrir el crédito o éstos ya se hubieran rematado;
 
-Cuando no se puedan localizar, o
+b) Cuando no se puedan localizar, o
 
-Cuando hubieran fallecido sin dejar bienes que puedan ser objeto del procedimiento administrativo de ejecución.
+c) Cuando hubieran fallecido sin dejar bienes que puedan ser objeto del procedimiento administrativo de ejecución.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 2011*
 
@@ -1578,9 +1578,9 @@ La Secretaría de Planeación, Finanzas y Administración podrá solicitar a las
 
 Tratándose de contribuyentes que se encuentren sujetos a un procedimiento de concurso mercantil, las autoridades fiscales estatales competentes para ello, podrán reducir parcialmente los créditos fiscales relativos a contribuciones estatales que debieron pagarse con anterioridad a la fecha en que se inicie el procedimiento de concurso mercantil, siempre que el comerciante haya celebrado convenio con sus acreedores en los términos de la ley respectiva y de acuerdo con lo siguiente:
 
-Cuando el monto de los créditos fiscales represente menos del 60% del total de los créditos reconocidos en el procedimiento concursal, la reducción no excederá del beneficio mínimo de entre los otorgados por los acreedores que, no siendo partes relacionadas, representen en conjunto cuando menos el 50% del monto reconocido a los acreedores no fiscales; y
+I. Cuando el monto de los créditos fiscales represente menos del 60% del total de los créditos reconocidos en el procedimiento concursal, la reducción no excederá del beneficio mínimo de entre los otorgados por los acreedores que, no siendo partes relacionadas, representen en conjunto cuando menos el 50% del monto reconocido a los acreedores no fiscales; y
 
-Cuando el monto de los créditos fiscales represente más del 60% del total de los créditos reconocidos en el procedimiento concursal, la reducción, determinada en los términos de la fracción anterior, no excederá del monto que corresponda a los accesorios de las contribuciones adeudadas.
+II. Cuando el monto de los créditos fiscales represente más del 60% del total de los créditos reconocidos en el procedimiento concursal, la reducción, determinada en los términos de la fracción anterior, no excederá del monto que corresponda a los accesorios de las contribuciones adeudadas.
 
 La autorización de la reducción parcial referida en este artículo, deberá sujetarse a la normatividad que para tal efecto se emita.
 
@@ -1604,19 +1604,19 @@ Las Autoridades Fiscales podrán revocar y/o dejar sin efectos las resoluciones 
 
 Para los efectos a que se refiere el artículo 41 fracción VII inciso c) de este Código, se deberán observar las siguientes reglas:
 
-Los actos de verificación y las visitas domiciliarias deberán iniciarse mediante escrito debidamente fundado y motivado, emitido por Autoridad competente.
+I. Los actos de verificación y las visitas domiciliarias deberán iniciarse mediante escrito debidamente fundado y motivado, emitido por Autoridad competente.
 
 *REFORMADA, P.O. 2 DE AGOSTO DE 1994*
 
-Deberá señalarse el lugar o lugares donde deba efectuarse la vista (sic).
+II. Deberá señalarse el lugar o lugares donde deba efectuarse la vista (sic).
 
 *REFORMADA, P.O. 2 DE AGOSTO DE 1994*
 
-Deberá indicarse el nombre o nombres del o los visitados.
+III. Deberá indicarse el nombre o nombres del o los visitados.
 
 Cuando se ignore el nombre de la persona o personas que deba (sic) ser visitada (sic), se señalarán datos suficientes que permitan su identificación.
 
-Se deberá indicar el nombre de las personas que practicarán la diligencia, las cuales podrán ser sustituidas, aumentadas o reducidas en su número, en cualquier tiempo por la Autoridad competente. La sustitución o aumento de las personas que deban efectuar la visita se notificará al visitado.
+IV. Se deberá indicar el nombre de las personas que practicarán la diligencia, las cuales podrán ser sustituidas, aumentadas o reducidas en su número, en cualquier tiempo por la Autoridad competente. La sustitución o aumento de las personas que deban efectuar la visita se notificará al visitado.
 
 *ADICIONADO, P.O. 3 DE DICIEMBRE DE 1991*
 
@@ -1624,7 +1624,7 @@ Las personas designadas para efectuar la visita la podrán hacer conjunta o sepa
 
 *REFORMADA, P.O. 2 DE AGOSTO DE 1994*
 
-Se deberán indicar las contribuciones sujetas a revisión y en su caso los ejercicios o períodos a que deberá limitarse la visita.
+V. Se deberán indicar las contribuciones sujetas a revisión y en su caso los ejercicios o períodos a que deberá limitarse la visita.
 
 ###### Artículo 42-A.
 
@@ -1634,29 +1634,29 @@ Para los efectos de lo dispuesto por los incisos f), g) y h) de la fracción VII
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2006*
 
-Se llevarán a cabo en el domicilio fiscal, establecimientos, sucursales, locales, puestos fijos y semifijos en la vía pública, en los que los contribuyentes realicen sus actividades, señalando el objeto que se persigue;
+I. Se llevarán a cabo en el domicilio fiscal, establecimientos, sucursales, locales, puestos fijos y semifijos en la vía pública, en los que los contribuyentes realicen sus actividades, señalando el objeto que se persigue;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2011*
 
-Al presentarse los visitadores al lugar en donde deba practicarse la diligencia, entregarán la orden de inspección al visitado, a su representante legal, al encargado o a quien se encuentre al frente del lugar visitado, indistintamente, y con dicha persona se entenderá la visita de inspección.
+II. Al presentarse los visitadores al lugar en donde deba practicarse la diligencia, entregarán la orden de inspección al visitado, a su representante legal, al encargado o a quien se encuentre al frente del lugar visitado, indistintamente, y con dicha persona se entenderá la visita de inspección.
 
 *ADICIONADA, P.O. 6 DE DICIEMBRE DE 1996*
 
-Los visitadores se deberán identificar ante la persona con quien se entienda la diligencia requiriéndola para que designe dos testigos; si éstos no son designados o los designados no aceptan servir como tales, los visitadores los designarán haciendo constar esta situación en el acta que levanten, sin que esta circunstancia invalide los resultados de la visita de inspección.
+III. Los visitadores se deberán identificar ante la persona con quien se entienda la diligencia requiriéndola para que designe dos testigos; si éstos no son designados o los designados no aceptan servir como tales, los visitadores los designarán haciendo constar esta situación en el acta que levanten, sin que esta circunstancia invalide los resultados de la visita de inspección.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2011*
 
-En toda visita de inspección se levantará acta en la que se harán constar en forma circunstanciada los hechos u omisiones conocidos por los visitadores, durante la inspección.
+IV. En toda visita de inspección se levantará acta en la que se harán constar en forma circunstanciada los hechos u omisiones conocidos por los visitadores, durante la inspección.
 
 Se presumirán ciertos, salvo prueba en contrario, los hechos u omisiones asentados en el acta de visita de inspección a que se refiere esta fracción.
 
 *REFORMADA, P.O. 15 DE DICIEMBRE DE 2004*
 
-Si al cierre del acta de visita de inspección el visitado o la persona con quien se entendió la diligencia o los testigos se niegan a firmar el acta, o el visitado o la persona con quien se entendió la diligencia se niega a aceptar copia del acta, dicha circunstancia se asentará en la propia acta, sin que esto afecte la validez y el valor probatorio de la misma; dándose por concluida la visita de inspección; y
+V. Si al cierre del acta de visita de inspección el visitado o la persona con quien se entendió la diligencia o los testigos se niegan a firmar el acta, o el visitado o la persona con quien se entendió la diligencia se niega a aceptar copia del acta, dicha circunstancia se asentará en la propia acta, sin que esto afecte la validez y el valor probatorio de la misma; dándose por concluida la visita de inspección; y
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2011*
 
-Si con motivo de la visita de inspección a que se refiere este artículo, las autoridades conocieron incumplimientos a las disposiciones fiscales, se procederá a la formulación de la resolución correspondiente. Previamente se deberá conceder al contribuyente un plazo de tres días hábiles para desvirtuar la comisión de la infracción presentando las pruebas y formulando los alegatos correspondientes. Si se observa que el visitado no se encuentra inscrito en el Registro Estatal de Contribuyentes, la autoridad requerirá los datos necesarios para su inscripción, sin perjuicio de las sanciones y demás consecuencias legales derivadas de dicha omisión.
+VI. Si con motivo de la visita de inspección a que se refiere este artículo, las autoridades conocieron incumplimientos a las disposiciones fiscales, se procederá a la formulación de la resolución correspondiente. Previamente se deberá conceder al contribuyente un plazo de tres días hábiles para desvirtuar la comisión de la infracción presentando las pruebas y formulando los alegatos correspondientes. Si se observa que el visitado no se encuentra inscrito en el Registro Estatal de Contribuyentes, la autoridad requerirá los datos necesarios para su inscripción, sin perjuicio de las sanciones y demás consecuencias legales derivadas de dicha omisión.
 
 La resolución a que se refiere el párrafo anterior deberá emitirse en un plazo que no excederá de seis meses contados a partir del vencimiento del plazo señalado en el párrafo que antecede.
 
@@ -1668,7 +1668,7 @@ En los casos de visita en el domicilio fiscal, las Autoridades Fiscales, los vis
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 17 DE DICIEMBRE DE 1993*
 
-Se realizarán en el lugar o lugares señalados en la orden de visita, entregando la misma al visitado o a su representante legal, si no estuvieren presentes, los visitadores dejarán citatorio con la persona que se encuentre en dicho lugar, para que los esperen a hora determinada del día hábil siguiente, para recibir la mencionada orden; si no lo hicieren, la visita se iniciará con quien se encuentre en el lugar visitado.
+I. Se realizarán en el lugar o lugares señalados en la orden de visita, entregando la misma al visitado o a su representante legal, si no estuvieren presentes, los visitadores dejarán citatorio con la persona que se encuentre en dicho lugar, para que los esperen a hora determinada del día hábil siguiente, para recibir la mencionada orden; si no lo hicieren, la visita se iniciará con quien se encuentre en el lugar visitado.
 
 *ADICIONADO, P.O. 3 DE DICIEMBRE DE 1991*
 
@@ -1686,7 +1686,7 @@ Cuando a juicio del visitador o visitadores exista peligro de que el visitado se
 
 En el caso de que al inicio o durante el desarrollo de una visita domiciliaria, el contribuyente o su representante legal manifieste que no podrá estar presente durante el desarrollo de la misma o haya mediado citatorio sin que esté presente el contribuyente o su representante legal, se podrá proceder al aseguramiento de la contabilidad y demás documentación que acredite al cumplimiento de las disposiciones fiscales.
 
-Al iniciarse la visita en el domicilio fiscal, los visitadores que en ella intervengan se deberán identificar ante la persona con quien se entienda la diligencia, requiriéndola para que designe dos testigos; si éstos no son designados o los designados no aceptan servir como tales, los visitadores los designarán, haciendo constar esta situación en el acta inicial que se levante, sin que esta circunstancia invalide los resultados de la visita.
+II. Al iniciarse la visita en el domicilio fiscal, los visitadores que en ella intervengan se deberán identificar ante la persona con quien se entienda la diligencia, requiriéndola para que designe dos testigos; si éstos no son designados o los designados no aceptan servir como tales, los visitadores los designarán, haciendo constar esta situación en el acta inicial que se levante, sin que esta circunstancia invalide los resultados de la visita.
 
 *REFORMADO, P.O. 3 DE DICIEMBRE DE 1991*
 
@@ -1694,33 +1694,33 @@ Los testigos pueden ser sustituidos en cualquier tiempo por no comparecer al lug
 
 *REFORMADA, P.O. 3 DE DICIEMBRE DE 1991*
 
-Las autoridades Fiscales podrán solicitar a otras Autoridades competentes que practiquen visitas, para comprobar hechos relacionados con las que aquéllas estén realizando.
+III. Las autoridades Fiscales podrán solicitar a otras Autoridades competentes que practiquen visitas, para comprobar hechos relacionados con las que aquéllas estén realizando.
 
 *REFORMADA, P.O. 11 DE ABRIL DE 2003*
 
-Los visitados, sus representantes o la persona con quien se entiendan las visitas, en el domicilio fiscal, están obligados a permitir a los visitadores designados por las autoridades fiscales, el acceso al lugar o lugares de la misma, así como mantener a su disposición la contabilidad y documentación que acredite el cumplimiento de las disposiciones fiscales, de las que los visitadores podrán obtener copias, las cuales previo cotejo con sus originales serán entregadas a los mismos, por escrito firmado por el contribuyente, representante legal o del tercero con quien se entienda la visita y podrán ser anexadas al acta final o a las parciales que levanten con motivo de la visita.
+IV. Los visitados, sus representantes o la persona con quien se entiendan las visitas, en el domicilio fiscal, están obligados a permitir a los visitadores designados por las autoridades fiscales, el acceso al lugar o lugares de la misma, así como mantener a su disposición la contabilidad y documentación que acredite el cumplimiento de las disposiciones fiscales, de las que los visitadores podrán obtener copias, las cuales previo cotejo con sus originales serán entregadas a los mismos, por escrito firmado por el contribuyente, representante legal o del tercero con quien se entienda la visita y podrán ser anexadas al acta final o a las parciales que levanten con motivo de la visita.
 
 *REFORMADA, P.O. 3 DE DICIEMBRE DE 1991*
 
-Los visitadores podrán recoger la contabilidad para examinarla en las oficinas de las autoridades fiscales cuando se dé algunos de los siguientes supuestos:
+V. Los visitadores podrán recoger la contabilidad para examinarla en las oficinas de las autoridades fiscales cuando se dé algunos de los siguientes supuestos:
 
-\- El visitado, su representante o con quien se entienda la diligencia se niegue a recibir la orden.
+a). - El visitado, su representante o con quien se entienda la diligencia se niegue a recibir la orden.
 
-\- Existan dos o más sistemas de contabilidad con distinto contenido, sin que se puedan conciliar con los datos que requieren los avisos o declaraciones presentados.
+b). - Existan dos o más sistemas de contabilidad con distinto contenido, sin que se puedan conciliar con los datos que requieren los avisos o declaraciones presentados.
 
-\- No se hayan presentado todas las declaraciones periódicas a que obligan las disposiciones fiscales, por el período a que se refiere la visita.
+c). - No se hayan presentado todas las declaraciones periódicas a que obligan las disposiciones fiscales, por el período a que se refiere la visita.
 
-\- Se desprendan, alteren o destruyan parcial o totalmente, sin autorización legal, los sellos o marcas oficiales colocados por los visitadores o se impida por medio de cualquier maniobra que se logre el propósito para el que fueron colocados.
+d). - Se desprendan, alteren o destruyan parcial o totalmente, sin autorización legal, los sellos o marcas oficiales colocados por los visitadores o se impida por medio de cualquier maniobra que se logre el propósito para el que fueron colocados.
 
-\- Cuando el visitado sea emplazado a huelga o suspensión de labores, en cuyo caso la contabilidad sólo podrá recogerse dentro de las cuarenta y ocho horas anteriores a la fecha señalada para el inicio de la huelga o suspensión de labores.
+e). - Cuando el visitado sea emplazado a huelga o suspensión de labores, en cuyo caso la contabilidad sólo podrá recogerse dentro de las cuarenta y ocho horas anteriores a la fecha señalada para el inicio de la huelga o suspensión de labores.
 
-\- Si el visitado, su representante o la persona con quien se entienda la visita se niega a permitir a los visitadores el acceso a los lugares en los que se realiza la visita; así como a mantener a su disposición la contabilidad, correspondencia o contenido de cajas de valores.
+f). - Si el visitado, su representante o la persona con quien se entienda la visita se niega a permitir a los visitadores el acceso a los lugares en los que se realiza la visita; así como a mantener a su disposición la contabilidad, correspondencia o contenido de cajas de valores.
 
 En los supuestos a que se refieren los incisos anteriores, se entenderá que la contabilidad incluye, entre otros los papeles, discos y cintas, así como cualquier otro medio procesable de almacenamiento de datos.
 
 En el caso en que los visitadores recojan la contabilidad, deberán levantar acta parcial al respecto, con la que se terminará la visita domiciliaria en el domicilio o establecimiento del visitado, continuándose el ejercicio de las facultades de comprobación en las oficinas de las autoridades fiscales, donde se levantará el acta final.
 
-(DEROGADA, P.O. 3 DE DICIEMBRE DE 1991)
+VI. (DEROGADA, P.O. 3 DE DICIEMBRE DE 1991)
 
 ###### Artículo 44.
 
@@ -1728,51 +1728,51 @@ La visita en el domicilio fiscal se desarrollará conforme a las reglas siguient
 
 *REFORMADA, P.O. 2 DE AGOSTO DE 1994*
 
-De toda visita en el domicilio fiscal se levantará acta en la que se harán constar de manera circunstanciada, los hechos u omisiones que se hubieren conocido por los visitadores. Asimismo, se determinarán las consecuencias legales de tales hechos u omisiones, los que podrán hacer constar en la misma acta o en documento por separado.
+I. De toda visita en el domicilio fiscal se levantará acta en la que se harán constar de manera circunstanciada, los hechos u omisiones que se hubieren conocido por los visitadores. Asimismo, se determinarán las consecuencias legales de tales hechos u omisiones, los que podrán hacer constar en la misma acta o en documento por separado.
 
 *REFORMADA, P.O. 6 DE DICIEMBRE DE 1996*
 
-El acta a que se refiere la fracción anterior, invariablemente deberá ser firmada por el visitado o por la persona con quien se haya entendido la visita, los testigos y los visitadores. Si el visitado, la persona con quien se haya entendido la visita o los testigos se niegan a firmar, así se hará constar, sin que esta circunstancia, afecte el valor probatorio del mismo.
+II. El acta a que se refiere la fracción anterior, invariablemente deberá ser firmada por el visitado o por la persona con quien se haya entendido la visita, los testigos y los visitadores. Si el visitado, la persona con quien se haya entendido la visita o los testigos se niegan a firmar, así se hará constar, sin que esta circunstancia, afecte el valor probatorio del mismo.
 
 *REFORMADA, P.O. 3 DE DICIEMBRE DE 1991*
 
-Durante la visita los visitadores a fin de asegurar la contabilidad y documentación relativa al cumplimiento de las obligaciones fiscales, podrán indistintamente, sellar o colocar marcas en dichos documentos, bienes o muebles, archiveros u oficinas donde se encuentren, así como dejarlos en calidad de depósito al visitado o a la persona con quien se entienda la diligencia, previo inventario que al efecto se formule. En el caso de que algún documento que se encuentre en los muebles, archiveros u oficinas que se sellen, sea necesario al visitado para realizar sus actividades, se le permitirá extraerlo ante la presencia de los visitadores quienes podrán sacar copia del mismo.
+III. Durante la visita los visitadores a fin de asegurar la contabilidad y documentación relativa al cumplimiento de las obligaciones fiscales, podrán indistintamente, sellar o colocar marcas en dichos documentos, bienes o muebles, archiveros u oficinas donde se encuentren, así como dejarlos en calidad de depósito al visitado o a la persona con quien se entienda la diligencia, previo inventario que al efecto se formule. En el caso de que algún documento que se encuentre en los muebles, archiveros u oficinas que se sellen, sea necesario al visitado para realizar sus actividades, se le permitirá extraerlo ante la presencia de los visitadores quienes podrán sacar copia del mismo.
 
 *REFORMADA, P.O. 3 DE DICIEMBRE DE 1991*
 
-Los hechos u omisiones consignados por los visitadores en las actas hacen prueba de la existencia de tales hechos o de las omisiones encontradas, para efectos de cualquiera de las contribuciones a cargo del visitado en el período revisado.
+IV. Los hechos u omisiones consignados por los visitadores en las actas hacen prueba de la existencia de tales hechos o de las omisiones encontradas, para efectos de cualquiera de las contribuciones a cargo del visitado en el período revisado.
 
-Cuando al verificar el cumplimiento de las obligaciones fiscales de los sujetos sea necesario recabar de terceros datos, informes o documentos relacionados con los hechos que se deban comprobar, una vez realizada la compulsa, la Autoridad Fiscal hará saber los resultados a dichos sujetos, para que dentro de los quince días hábiles siguientes manifiesten lo que a su derecho corresponda.
+V. Cuando al verificar el cumplimiento de las obligaciones fiscales de los sujetos sea necesario recabar de terceros datos, informes o documentos relacionados con los hechos que se deban comprobar, una vez realizada la compulsa, la Autoridad Fiscal hará saber los resultados a dichos sujetos, para que dentro de los quince días hábiles siguientes manifiesten lo que a su derecho corresponda.
 
 *ADICIONADA, P.O. 3 DE DICIEMBRE DE 1991*
 
-Con las mismas formalidades a que se refieren las fracciones anteriores, se podrán levantar actas parciales o complementarias en las que se harán constar hechos, omisiones o circunstancias de carácter concreto, de los que se tenga conocimiento en el desarrollo de una visita o después de concluida. Formulada la liquidación, no se podrán levantar actas complementarias sin que exista una nueva orden de visita.
+VI. Con las mismas formalidades a que se refieren las fracciones anteriores, se podrán levantar actas parciales o complementarias en las que se harán constar hechos, omisiones o circunstancias de carácter concreto, de los que se tenga conocimiento en el desarrollo de una visita o después de concluida. Formulada la liquidación, no se podrán levantar actas complementarias sin que exista una nueva orden de visita.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Cuando resulte imposible continuar o concluir el ejercicio de las facultades de comprobación en los establecimientos del visitado, las actas en las que se haga constar el desarrollo de una visita en el domicilio fiscal, podrán levantarse en las oficinas de las autoridades fiscales. En este caso se deberá notificar previamente esta circunstancia a la persona con quien se entiende la diligencia, excepto en el supuesto de que el visitado no sea localizable o hubiere desaparecido del domicilio fiscal durante el desarrollo de la visita.
+VII. Cuando resulte imposible continuar o concluir el ejercicio de las facultades de comprobación en los establecimientos del visitado, las actas en las que se haga constar el desarrollo de una visita en el domicilio fiscal, podrán levantarse en las oficinas de las autoridades fiscales. En este caso se deberá notificar previamente esta circunstancia a la persona con quien se entiende la diligencia, excepto en el supuesto de que el visitado no sea localizable o hubiere desaparecido del domicilio fiscal durante el desarrollo de la visita.
 
 *ADICIONADA, P.O. 3 DE DICIEMBRE DE 1991*
 
-Si en el levantamiento del acta final de la visita, no estuviere presente el visitado o su representante, se dejará citatorio para que esté presente a una hora determinada del día siguiente, si no se presentare, el acta final se levantará ante quien estuviere presente en el lugar visitado; en ese momento cualquiera de los visitadores que haya intervenido en la visita, el visitado o la persona con quien se entienda la diligencia y los testigos firmarán el acta de la que se dejará copia al visitado. Si el visitado, la persona con quien se entendió la diligencia o los testigos no comparecen a firmar el acta, se niegan a firmar, o el visitado o la persona con quien se entendió la diligencia se niegan a aceptar copia del acta, dicha circunstancia se asentará en la propia acta sin que esto afecte la validez y valor probatorio de la misma.
+VIII. Si en el levantamiento del acta final de la visita, no estuviere presente el visitado o su representante, se dejará citatorio para que esté presente a una hora determinada del día siguiente, si no se presentare, el acta final se levantará ante quien estuviere presente en el lugar visitado; en ese momento cualquiera de los visitadores que haya intervenido en la visita, el visitado o la persona con quien se entienda la diligencia y los testigos firmarán el acta de la que se dejará copia al visitado. Si el visitado, la persona con quien se entendió la diligencia o los testigos no comparecen a firmar el acta, se niegan a firmar, o el visitado o la persona con quien se entendió la diligencia se niegan a aceptar copia del acta, dicha circunstancia se asentará en la propia acta sin que esto afecte la validez y valor probatorio de la misma.
 
 *ADICIONADA, P.O. 31 DE MARZO DE 2006*
 
-Concluida la visita en el domicilio fiscal para iniciar otra a la misma persona, se requerirá nueva orden, inclusive cuando las facultades de comprobación sean para el mismo ejercicio y por las mismas contribuciones o aprovechamientos.
+IX. Concluida la visita en el domicilio fiscal para iniciar otra a la misma persona, se requerirá nueva orden, inclusive cuando las facultades de comprobación sean para el mismo ejercicio y por las mismas contribuciones o aprovechamientos.
 
 ###### Artículo 45.
 
 Para la comprobación de la base gravable de los contribuyentes, se presumirá salvo prueba en contrario:
 
-Que la información contenida en libros, registros, sistemas de contabilidad, documentación relativa que se encuentre en poder del contribuyente corresponde a operaciones celebradas por él, aun cuando aparezcan sin su nombre o a nombre de otra persona.
+I. Que la información contenida en libros, registros, sistemas de contabilidad, documentación relativa que se encuentre en poder del contribuyente corresponde a operaciones celebradas por él, aun cuando aparezcan sin su nombre o a nombre de otra persona.
 
-Que la información a que se refiere la fracción anterior localizada en poder de personas a su servicio, o de accionistas o propietarios de la empresa corresponde a operaciones del contribuyente.
+II. Que la información a que se refiere la fracción anterior localizada en poder de personas a su servicio, o de accionistas o propietarios de la empresa corresponde a operaciones del contribuyente.
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 1995) (F. DE E., P.O. 6 DE FEBRERO DE 1996*
 
-Que los depósitos y retiros de la cuenta bancaria del contribuyente que no correspondan a registros de su contabilidad, son cantidades que forman parte de la base gravable.
+III. Que los depósitos y retiros de la cuenta bancaria del contribuyente que no correspondan a registros de su contabilidad, son cantidades que forman parte de la base gravable.
 
-Que son ingresos que forman parte de la base gravable del contribuyente los depósitos hechos en cuentas de cheques de terceros cuando éstos efectúan pasos a cuenta del contribuyente y este último no los registre en su contabilidad.
+IV. Que son ingresos que forman parte de la base gravable del contribuyente los depósitos hechos en cuentas de cheques de terceros cuando éstos efectúan pasos a cuenta del contribuyente y este último no los registre en su contabilidad.
 
 ###### Artículo 46.
 
@@ -1796,15 +1796,15 @@ Cuando las autoridades fiscales soliciten de los contribuyentes, responsables so
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-La solicitud se notificará a la persona a la que va dirigida en el domicilio fiscal manifestado en el Registro Estatal de Contribuyentes, en su defecto, en alguno de los lugares a que se refiere el artículo 22 de este Código;
+I. La solicitud se notificará a la persona a la que va dirigida en el domicilio fiscal manifestado en el Registro Estatal de Contribuyentes, en su defecto, en alguno de los lugares a que se refiere el artículo 22 de este Código;
 
-En la solicitud se indicará el lugar y el plazo en los cuales se deben proporcionar los informes o documentos;
+II. En la solicitud se indicará el lugar y el plazo en los cuales se deben proporcionar los informes o documentos;
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2017*
 
-Los informes, contabilidad, datos y documentos requeridos deberán ser proporcionados por la persona a quien se dirigió la solicitud o por su representante legal;
+III. Los informes, contabilidad, datos y documentos requeridos deberán ser proporcionados por la persona a quien se dirigió la solicitud o por su representante legal;
 
-Como consecuencia de la revisión de los informes, datos, documentos o contabilidad requeridos a los contribuyentes, responsables solidarios o terceros con ellos relacionados, las autoridades fiscales formularán oficio de observaciones, en el cual harán constar en forma circunstanciada los hechos u omisiones que se hubiesen conocido y entrañen incumplimiento de las disposiciones fiscales del contribuyente o responsable solidario.
+IV. Como consecuencia de la revisión de los informes, datos, documentos o contabilidad requeridos a los contribuyentes, responsables solidarios o terceros con ellos relacionados, las autoridades fiscales formularán oficio de observaciones, en el cual harán constar en forma circunstanciada los hechos u omisiones que se hubiesen conocido y entrañen incumplimiento de las disposiciones fiscales del contribuyente o responsable solidario.
 
 El oficio de observaciones se notificará en términos de lo dispuesto en la fracción I de este artículo. El contribuyente o el responsable solidario, contará con un plazo de quince días, contados a partir del día siguiente al en que surta efectos la notificación del oficio de observaciones, para presentar los documentos, libros o registros que desvirtúen los hechos u omisiones asentados en el mismo.
 
@@ -1812,13 +1812,13 @@ Se tendrán por no desvirtuados los hechos u omisiones consignados en el oficio 
 
 El plazo que se señala en el segundo párrafo de esta fracción es independiente del que se establece en el artículo 46 C de este Código;
 
-Cuando no hubiera observaciones, la autoridad fiscalizadora comunicará al contribuyente o responsable solidario, mediante oficio, la conclusión de la revisión de los documentos presentados; y
+V. Cuando no hubiera observaciones, la autoridad fiscalizadora comunicará al contribuyente o responsable solidario, mediante oficio, la conclusión de la revisión de los documentos presentados; y
 
-Cuando el contribuyente no desvirtúe los hechos u omisiones consignados en el oficio de observaciones, se emitirá la resolución que determine las contribuciones omitidas, la cual se notificará al contribuyente o responsable solidario en términos de lo dispuesto en la fracción I de este artículo.
+VI. Cuando el contribuyente no desvirtúe los hechos u omisiones consignados en el oficio de observaciones, se emitirá la resolución que determine las contribuciones omitidas, la cual se notificará al contribuyente o responsable solidario en términos de lo dispuesto en la fracción I de este artículo.
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 2013*
 
-Dentro del plazo para desvirtuar los hechos u omisiones asentados en el oficio de observaciones a que se refiere la fracción IV de este artículo, el contribuyente podrá optar por corregir su situación fiscal en las distintas contribuciones objeto de la revisión, mediante la presentación de la forma de corrección de su situación fiscal de la que proporcionará copia a la autoridad revisora.
+VII. Dentro del plazo para desvirtuar los hechos u omisiones asentados en el oficio de observaciones a que se refiere la fracción IV de este artículo, el contribuyente podrá optar por corregir su situación fiscal en las distintas contribuciones objeto de la revisión, mediante la presentación de la forma de corrección de su situación fiscal de la que proporcionará copia a la autoridad revisora.
 
 ###### Artículo 46 B.
 
@@ -1828,15 +1828,15 @@ En caso de que con motivo de sus facultades de comprobación, las autoridades fi
 
 Se tendrán los siguientes plazos para su presentación:
 
-\- Los libros y registros que formen parte de la contabilidad, solicitados en el curso de una visita, deberán presentarse de inmediato, así como los diagramas y el diseño del sistema de registro electrónico, en su caso.
+a). - Los libros y registros que formen parte de la contabilidad, solicitados en el curso de una visita, deberán presentarse de inmediato, así como los diagramas y el diseño del sistema de registro electrónico, en su caso.
 
 *REFORMADO, P.O. 2 DE AGOSTO DE 1994*
 
-\- Seis días contados a partir del siguiente a aquél en que surta sus efectos la notificación de la solicitud respectiva, cuando los documentos sean de los que deba tener en su poder el contribuyente y se lo soliciten durante el desarrollo de la visita.
+b). - Seis días contados a partir del siguiente a aquél en que surta sus efectos la notificación de la solicitud respectiva, cuando los documentos sean de los que deba tener en su poder el contribuyente y se lo soliciten durante el desarrollo de la visita.
 
 *REFORMADO, P.O. 2 DE AGOSTO DE 1994*
 
-\- Quince días contados a partir del siguiente a aquél en que surta sus efectos la notificación de la solicitud respectiva, en los demás casos.
+c). - Quince días contados a partir del siguiente a aquél en que surta sus efectos la notificación de la solicitud respectiva, en los demás casos.
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2001*
 
@@ -1856,15 +1856,15 @@ Cuando las autoridades no levanten el acta final de visita o no notifiquen el of
 
 El plazo para concluir el ejercicio de las facultades de comprobación a que se refiere el artículo 41 fracción VII incisos b) y c) de este Código, se suspenderá en los casos de:
 
-Huelga, a partir de que se suspenda temporalmente el trabajo y hasta que termine la huelga;
+I. Huelga, a partir de que se suspenda temporalmente el trabajo y hasta que termine la huelga;
 
-Fallecimiento del contribuyente, hasta en tanto se designe al representante legal de la sucesión;
+II. Fallecimiento del contribuyente, hasta en tanto se designe al representante legal de la sucesión;
 
-Cuando el contribuyente desocupe su domicilio fiscal sin haber presentado el aviso de cambio correspondiente o cuando no se le localice en el que haya señalado, hasta que se le localice;
+III. Cuando el contribuyente desocupe su domicilio fiscal sin haber presentado el aviso de cambio correspondiente o cuando no se le localice en el que haya señalado, hasta que se le localice;
 
-Cuando el contribuyente no atienda la solicitud de datos, informes o documentos solicitados, por las autoridades fiscales para verificar el cumplimiento de sus obligaciones fiscales, durante el periodo que transcurra entre el día del vencimiento del plazo otorgado en la solicitud y hasta el día en que la conteste o la atienda, sin que la suspensión pueda exceder de seis meses. En el caso de dos o más solicitudes de información, se sumarán los distintos periodos de suspensión y en ningún caso el periodo de suspensión podrá exceder de un año; o
+IV. Cuando el contribuyente no atienda la solicitud de datos, informes o documentos solicitados, por las autoridades fiscales para verificar el cumplimiento de sus obligaciones fiscales, durante el periodo que transcurra entre el día del vencimiento del plazo otorgado en la solicitud y hasta el día en que la conteste o la atienda, sin que la suspensión pueda exceder de seis meses. En el caso de dos o más solicitudes de información, se sumarán los distintos periodos de suspensión y en ningún caso el periodo de suspensión podrá exceder de un año; o
 
-Si durante el plazo para concluir la visita domiciliaria o la revisión de la contabilidad del contribuyente en las oficinas de las propias autoridades, o dentro del comprendido para emitir la resolución correspondiente, los contribuyentes interponen algún medio de defensa contra los actos o actividades que deriven del ejercicio de sus facultades de comprobación, dichos plazos se suspenderán desde la fecha en que se interpongan los referidos medios de defensa hasta que se dicte resolución firme en los mismos.
+V. Si durante el plazo para concluir la visita domiciliaria o la revisión de la contabilidad del contribuyente en las oficinas de las propias autoridades, o dentro del comprendido para emitir la resolución correspondiente, los contribuyentes interponen algún medio de defensa contra los actos o actividades que deriven del ejercicio de sus facultades de comprobación, dichos plazos se suspenderán desde la fecha en que se interpongan los referidos medios de defensa hasta que se dicte resolución firme en los mismos.
 
 ###### Artículo 46 E.
 
@@ -1888,19 +1888,19 @@ El plazo para notificar la resolución a que se refiere este artículo se suspen
 
 Las facultades de las Autoridades Fiscales para comprobar el cumplimiento de las disposiciones fiscales, determinar las contribuciones omitidas y sus accesorios, así como para imponer sanciones por infracciones a dichas disposiciones, se extinguen en el plazo de cinco años contado a partir del día siguiente a aquél en que:
 
-Se presentó la declaración a que se esté obligado.
+I. Se presentó la declaración a que se esté obligado.
 
 No obstante lo anterior, cuando se presenten declaraciones complementarias el plazo empezará a computarse a partir del día siguiente a aquél en que éstas se presenten, por lo que hace a los conceptos modificados en relación a la última declaración de esa misma contribución en el periodo.
 
-Se realizó o debió realizarse el pago o entero de contribuciones, cuando no exista la obligación de realizarlo mediante declaración;
+II. Se realizó o debió realizarse el pago o entero de contribuciones, cuando no exista la obligación de realizarlo mediante declaración;
 
-Se hubiere cometido la infracción a las disposiciones fiscales. Si la infracción fuere de carácter continuo o continuado, el término correrá a partir del día siguiente al en que hubiere cesado la consumación o se hubiese realizado la última conducta o hecho, respectivamente;
+III. Se hubiere cometido la infracción a las disposiciones fiscales. Si la infracción fuere de carácter continuo o continuado, el término correrá a partir del día siguiente al en que hubiere cesado la consumación o se hubiese realizado la última conducta o hecho, respectivamente;
 
 *REFORMADA, P.O. 1 DE AGOSTO DE 2022*
 
-Se levante el acta de incumplimiento de la obligación garantizada, en un plazo que no excederá de cuatro meses, contado a partir del día siguiente al de la exigibilidad de las fianzas a favor del Estado, constituidas para garantizar el interés fiscal, la cual será notificada a la institución de fianzas de que se trate; y
+IV. Se levante el acta de incumplimiento de la obligación garantizada, en un plazo que no excederá de cuatro meses, contado a partir del día siguiente al de la exigibilidad de las fianzas a favor del Estado, constituidas para garantizar el interés fiscal, la cual será notificada a la institución de fianzas de que se trate; y
 
-Resulte insuficiente la garantía del interés fiscal, en los casos de responsabilidad solidaria a que se refieren las fracciones XII y XIII del artículo 20 de este Código.
+V. Resulte insuficiente la garantía del interés fiscal, en los casos de responsabilidad solidaria a que se refieren las fracciones XII y XIII del artículo 20 de este Código.
 
 El plazo a que se refiere este artículo será de diez años, cuando el contribuyente no haya presentado su solicitud de inscripción en el Registro Estatal de Contribuyentes, no lleve contabilidad o no la conserve durante el plazo que establece este Código, o no presente alguna declaración a que esté obligado.
 
@@ -1908,15 +1908,15 @@ En los casos en que el contribuyente presente la declaración omitida de forma e
 
 El plazo señalado en este artículo no está sujeto a interrupción y se suspenderá en los siguientes casos:
 
-Cuando se ejerzan las facultades de comprobación de las autoridades fiscales a que se refiere este Código, a partir de la notificación de su ejercicio y concluyendo cuando se notifique la resolución definitiva por parte de la autoridad fiscal. De no emitirse la resolución en el plazo establecido por este Código, se entenderá que no hubo suspensión.
+a) Cuando se ejerzan las facultades de comprobación de las autoridades fiscales a que se refiere este Código, a partir de la notificación de su ejercicio y concluyendo cuando se notifique la resolución definitiva por parte de la autoridad fiscal. De no emitirse la resolución en el plazo establecido por este Código, se entenderá que no hubo suspensión.
 
 En todo caso, el plazo de caducidad que se suspende con motivo del ejercicio de las facultades de comprobación, adicionado con el plazo por el que no se suspende dicha caducidad, no podrá exceder de diez años. Tratándose de visitas domiciliarias, de revisión de la contabilidad en las oficinas de las propias autoridades o de la revisión de dictámenes, el plazo de caducidad que se suspende con motivo del ejercicio de las facultades de comprobación, adicionado con el plazo por el que no se suspende dicha caducidad, no podrá exceder de seis años con seis meses o de siete años, según corresponda.
 
-Con motivo de la interposición de recurso administrativo o juicio, desde la fecha que se presente el primer escrito del medio de defensa, y hasta que quede firme la resolución que se emita al respecto.
+b) Con motivo de la interposición de recurso administrativo o juicio, desde la fecha que se presente el primer escrito del medio de defensa, y hasta que quede firme la resolución que se emita al respecto.
 
-Cuando las autoridades fiscales no puedan iniciar el ejercicio de sus facultades de comprobación en virtud de que el contribuyente hubiera desocupado su domicilio fiscal sin haber presentado el aviso de cambio correspondiente o cuando hubiere señalado de manera incorrecta su domicilio fiscal, iniciando a partir de que se levante el acta circunstanciada en la que se haga constar dicha situación, y se reiniciará el cómputo del plazo de caducidad a partir de la fecha en la que se localice al contribuyente.
+c) Cuando las autoridades fiscales no puedan iniciar el ejercicio de sus facultades de comprobación en virtud de que el contribuyente hubiera desocupado su domicilio fiscal sin haber presentado el aviso de cambio correspondiente o cuando hubiere señalado de manera incorrecta su domicilio fiscal, iniciando a partir de que se levante el acta circunstanciada en la que se haga constar dicha situación, y se reiniciará el cómputo del plazo de caducidad a partir de la fecha en la que se localice al contribuyente.
 
-En los casos de huelga, a partir de que se suspenda temporalmente el trabajo y hasta que termine la huelga y en el de fallecimiento del contribuyente, hasta en tanto se designe al representante legal de la sucesión.
+d) En los casos de huelga, a partir de que se suspenda temporalmente el trabajo y hasta que termine la huelga y en el de fallecimiento del contribuyente, hasta en tanto se designe al representante legal de la sucesión.
 
 Transcurridos los plazos a que se refiere este artículo, los contribuyentes podrán solicitar se declare que se han extinguido las facultades de las autoridades fiscales.
 
@@ -1926,39 +1926,39 @@ Las facultades de las Autoridades Fiscales para investigar hechos constitutivos 
 
 Las Autoridades Fiscales podrán estimar la base gravable de las contribuciones a cargo del sujeto pasivo:
 
-Cuando se resistan y obstaculicen por cualquier medio, la iniciación o desarrollo de las visitas domiciliarias, o se nieguen a recibir la orden respectiva.
+I. Cuando se resistan y obstaculicen por cualquier medio, la iniciación o desarrollo de las visitas domiciliarias, o se nieguen a recibir la orden respectiva.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Cuando no proporcionen la totalidad de los libros, documentos, informes o datos que se les soliciten; los presenten alterados, falsificados o existan vicios o irregularidades en los mismos, o la proporcionen en forma incompleta.
+II. Cuando no proporcionen la totalidad de los libros, documentos, informes o datos que se les soliciten; los presenten alterados, falsificados o existan vicios o irregularidades en los mismos, o la proporcionen en forma incompleta.
 
-Cuando no lleven los libros o registros a que están obligados, o no los conserven en su domicilio.
+III. Cuando no lleven los libros o registros a que están obligados, o no los conserven en su domicilio.
 
 *REFORMADA, P.O. 15 DE DICIEMBRE DE 2004*
 
-Cuando la información que se obtenga de terceros o de cualquier otro medio de comprobación de cumplimiento de obligaciones fiscales, ponga de manifiesto la percepción de ingresos superior al declarado.
+IV. Cuando la información que se obtenga de terceros o de cualquier otro medio de comprobación de cumplimiento de obligaciones fiscales, ponga de manifiesto la percepción de ingresos superior al declarado.
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2006*
 
-Cuando el contribuyente, estando obligado a solicitar su inscripción en el Registro Estatal de Contribuyentes, no la efectúe;
+V. Cuando el contribuyente, estando obligado a solicitar su inscripción en el Registro Estatal de Contribuyentes, no la efectúe;
 
 *ADICIONADA, P.O. 15 DE DICIEMBRE DE 2004*
 
-Cuando de la revisión a la documentación exhibida o proporcionada por el contribuyente a través del ejercicio de las facultades de las autoridades fiscales, se observen ingresos o erogaciones por remuneraciones, menores a las manifestadas ante otras autoridades, organismos públicos u otros.
+VI. Cuando de la revisión a la documentación exhibida o proporcionada por el contribuyente a través del ejercicio de las facultades de las autoridades fiscales, se observen ingresos o erogaciones por remuneraciones, menores a las manifestadas ante otras autoridades, organismos públicos u otros.
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2006*
 
-Cuando el contribuyente haya dejado de presentar declaraciones mensuales por más de seis meses consecutivos.
+VII. Cuando el contribuyente haya dejado de presentar declaraciones mensuales por más de seis meses consecutivos.
 
 Para los efectos de esta fracción, las autoridades fiscales, podrán tomar como base los datos contenidos en la última declaración presentada del impuesto correspondiente.
 
 *ADICIONADA, P.O. 10 DE DICIEMBRE DE 2010*
 
-Cuando los actos o actividades se realicen con público en general y el contribuyente no expida los comprobantes correspondientes.
+VIII. Cuando los actos o actividades se realicen con público en general y el contribuyente no expida los comprobantes correspondientes.
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Cuando de la información de terceros o de alguna autoridad, organismo o dependencia, se conozca que efectuó erogaciones mayores a las declaradas ante autoridad fiscal.
+IX. Cuando de la información de terceros o de alguna autoridad, organismo o dependencia, se conozca que efectuó erogaciones mayores a las declaradas ante autoridad fiscal.
 
 *ADICIONADA, P.O. 10 DE DICIEMBRE DE 2010*
 
@@ -1976,19 +1976,19 @@ En caso de que los contribuyentes se coloquen en alguna de las causales de estim
 
 *REFORMADA, P.O. 31 DE MARZO DE 2006*
 
-Si con base en la contabilidad y documentación del contribuyente, información de terceros y cualquier otro medio probatorio, pudieran reconstruirse las operaciones correspondientes cuando menos a treinta días de cualquiera de los meses revisados, el ingreso diario promedio que resulte de dividir el ingreso obtenido con motivo de la reconstrucción entre el número de días reconstruidos, se multiplicará por el número de días que comprenda cada mes correspondiente al periodo objeto de la revisión; el resultado de esta operación será la base gravable, para cada uno de los meses.
+I. Si con base en la contabilidad y documentación del contribuyente, información de terceros y cualquier otro medio probatorio, pudieran reconstruirse las operaciones correspondientes cuando menos a treinta días de cualquiera de los meses revisados, el ingreso diario promedio que resulte de dividir el ingreso obtenido con motivo de la reconstrucción entre el número de días reconstruidos, se multiplicará por el número de días que comprenda cada mes correspondiente al periodo objeto de la revisión; el resultado de esta operación será la base gravable, para cada uno de los meses.
 
 *REFORMADA, P.O. 15 DE DICIEMBRE DE 2004*
 
-Si la contabilidad y documentación del contribuyente no permite reconstruir las operaciones de treinta días, la autoridad fiscal tomará como base los ingresos que observe durante cinco días, incluyendo los inhábiles cuando menos de operaciones normales y el promedio diario resultante se multiplicará por el número de días que comprenda cada mes correspondiente al periodo objeto de revisión, el resultado de esta operación será la base gravable para cada uno de los meses.
+II. Si la contabilidad y documentación del contribuyente no permite reconstruir las operaciones de treinta días, la autoridad fiscal tomará como base los ingresos que observe durante cinco días, incluyendo los inhábiles cuando menos de operaciones normales y el promedio diario resultante se multiplicará por el número de días que comprenda cada mes correspondiente al periodo objeto de revisión, el resultado de esta operación será la base gravable para cada uno de los meses.
 
 *ADICIONADA, P.O. 27 DE FEBRERO DE 2004*
 
-Tratándose de hoteles, moteles, casas de huéspedes, u otros que tengan por objeto la prestación de alojamiento o albergue temporal, se multiplicará el número de habitaciones o cuartos que se encuentren destinados a la prestación de alojamiento o albergue temporal de personas a cambio de un pago, por el costo promedio diario de la tarifa establecida o precio pactado, según sea el caso, por concepto de servicio de hospedaje de los meses objeto de la revisión.
+III. Tratándose de hoteles, moteles, casas de huéspedes, u otros que tengan por objeto la prestación de alojamiento o albergue temporal, se multiplicará el número de habitaciones o cuartos que se encuentren destinados a la prestación de alojamiento o albergue temporal de personas a cambio de un pago, por el costo promedio diario de la tarifa establecida o precio pactado, según sea el caso, por concepto de servicio de hospedaje de los meses objeto de la revisión.
 
 *ADICIONADA, P.O. 31 DE MARZO DE 2006*
 
-Si con base en la contabilidad y documentación del contribuyente o información de terceros no se pudiera determinar la base gravable de la contribución, la autoridad fiscal podrá determinarla en forma estimativa tomando los datos o información de terceros, así como la información contenida en los expedientes o documentos que lleven o tengan en su poder cualquier autoridad u organismo público. Si de dicho expediente o documentos no se lograra identificar a qué meses corresponde la base gravable o el impuesto causado, la autoridad procederá a dividir la base o el impuesto según el caso, entre el número de meses al que corresponde la información y el resultado será la base y el impuesto que corresponda a cada mes.
+IV. Si con base en la contabilidad y documentación del contribuyente o información de terceros no se pudiera determinar la base gravable de la contribución, la autoridad fiscal podrá determinarla en forma estimativa tomando los datos o información de terceros, así como la información contenida en los expedientes o documentos que lleven o tengan en su poder cualquier autoridad u organismo público. Si de dicho expediente o documentos no se lograra identificar a qué meses corresponde la base gravable o el impuesto causado, la autoridad procederá a dividir la base o el impuesto según el caso, entre el número de meses al que corresponde la información y el resultado será la base y el impuesto que corresponda a cada mes.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA AL CÓDIGO.
 
@@ -2012,7 +2012,7 @@ A la base gravable estimada conforme alguno de los procedimientos citados en las
 
 En caso de que los contribuyentes se coloquen en alguna de las causales de estimativa y su base gravable sea el total de las erogaciones por remuneraciones al trabajo personal, la autoridad fiscal podrá aplicar indistintamente cualquiera de los siguientes procedimientos:
 
-Tratándose del Impuesto Sobre Erogaciones por Remuneraciones al Trabajo Personal previsto en la Ley de Hacienda y de Ingresos del Estado de Puebla, se considerará que las erogaciones efectuadas a favor de los trabajadores son las que resulten de multiplicar cuatro veces el salario mínimo general diario vigente en el Estado en los meses que se revisen, multiplicado por el número de días que comprende cada uno de los meses revisados; el resultado obtenido se multiplicará por el número mayor de trabajadores que hubiera tenido en cualquiera de los meses revisados.
+I. Tratándose del Impuesto Sobre Erogaciones por Remuneraciones al Trabajo Personal previsto en la Ley de Hacienda y de Ingresos del Estado de Puebla, se considerará que las erogaciones efectuadas a favor de los trabajadores son las que resulten de multiplicar cuatro veces el salario mínimo general diario vigente en el Estado en los meses que se revisen, multiplicado por el número de días que comprende cada uno de los meses revisados; el resultado obtenido se multiplicará por el número mayor de trabajadores que hubiera tenido en cualquiera de los meses revisados.
 
 *ADICIONADO, P.O. 18 DE DICIEMBRE DE 2006*
 
@@ -2032,7 +2032,7 @@ Cuando la autoridad no pueda determinar la duración de la relación laboral, co
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2010*
 
-Si con base en la contabilidad y documentación del contribuyente o información de terceros, no se pudiera determinar la base gravable de la contribución, la autoridad fiscal podrá determinarla en forma estimativa tomando los datos o información de terceros, así como la información contenida en los expedientes o documentos que lleven o tengan en su poder cualquier autoridad u organismo público. Si de dicho expediente o documentos no se lograra identificar a qué meses corresponde la base gravable o el impuesto causado, la autoridad procederá a dividir la base o el impuesto según el caso, entre el número de meses al que corresponde la información y el resultado será la base y el impuesto que corresponda a cada mes del periodo revisado.
+II. Si con base en la contabilidad y documentación del contribuyente o información de terceros, no se pudiera determinar la base gravable de la contribución, la autoridad fiscal podrá determinarla en forma estimativa tomando los datos o información de terceros, así como la información contenida en los expedientes o documentos que lleven o tengan en su poder cualquier autoridad u organismo público. Si de dicho expediente o documentos no se lograra identificar a qué meses corresponde la base gravable o el impuesto causado, la autoridad procederá a dividir la base o el impuesto según el caso, entre el número de meses al que corresponde la información y el resultado será la base y el impuesto que corresponda a cada mes del periodo revisado.
 
 En caso de que la documentación comprobatoria, información de terceros y expedientes que se tengan a nombre del contribuyente, muestren cantidades relativas a la base para determinar el Impuesto Sobre Erogaciones por Remuneraciones al Trabajo Personal, se presumirá que corresponden a operaciones realizadas en el Estado de Puebla.
 
@@ -2046,9 +2046,9 @@ A la base gravable estimada por alguno de los procedimientos anteriores, se le a
 
 Tratándose de la visita de inspección señalada en el artículo 41 la fracción VII inciso f de este Código, se estará a lo siguiente:
 
-Si la persona que atienda la visita de inspección no proporciona documentación comprobatoria vinculada a la relación laboral manifestada, que ampare las erogaciones efectuadas, se presumirá que éstas se realizaron conforme a una vez el salario mínimo general diario vigente en el área geográfica en el mes en que se efectuó la erogación.
+I. Si la persona que atienda la visita de inspección no proporciona documentación comprobatoria vinculada a la relación laboral manifestada, que ampare las erogaciones efectuadas, se presumirá que éstas se realizaron conforme a una vez el salario mínimo general diario vigente en el área geográfica en el mes en que se efectuó la erogación.
 
-Las manifestaciones hechas por la persona con quien se entienda la visita de inspección, se presumirán ciertas salvo prueba en contrario.
+II. Las manifestaciones hechas por la persona con quien se entienda la visita de inspección, se presumirán ciertas salvo prueba en contrario.
 
 ###### Artículo 50-B.
 
@@ -2114,33 +2114,33 @@ Cuando la multa aplicable a una misma conducta infraccionada, sea modificada pos
 
 Para la aplicación de las sanciones a las infracciones señaladas por las Leyes Fiscales del Estado, se observarán las reglas siguientes:
 
-Cuando por un acto o una omisión se infrinjan diversas disposiciones fiscales, sólo se aplicará la que corresponda a la infracción mayor.
+I. Cuando por un acto o una omisión se infrinjan diversas disposiciones fiscales, sólo se aplicará la que corresponda a la infracción mayor.
 
-(DEROGADA, P.O. 29 DE DICIEMBRE DE 1995)
+II. (DEROGADA, P.O. 29 DE DICIEMBRE DE 1995)
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 1995*
 
-Cuando las infracciones consistan en hechos, o falta de requisitos en documentos y siempre que no traigan o puedan traer como consecuencia la evasión de la contribución, se considerará el conjunto como una infracción y se impondrá una multa que no excederá del máximo que fija la Ley Fiscal aplicable, para sancionar cada hecho, omisión o falta de requisito.
+III. Cuando las infracciones consistan en hechos, o falta de requisitos en documentos y siempre que no traigan o puedan traer como consecuencia la evasión de la contribución, se considerará el conjunto como una infracción y se impondrá una multa que no excederá del máximo que fija la Ley Fiscal aplicable, para sancionar cada hecho, omisión o falta de requisito.
 
-(DEROGADA, P.O. 29 DE DICIEMBRE DE 1995)
+IV. (DEROGADA, P.O. 29 DE DICIEMBRE DE 1995)
 
-Cuando se omita el pago de una contribución cuya determinación corresponda a los servidores públicos o fedatarios, los accesorios serán a cargo exclusivamente de ellos, los contribuyentes sólo quedarán obligados a pagar las contribuciones omitidas. Si la infracción se cometiere por inexactitud o falsedad de los datos proporcionados por los contribuyentes a quien determinó las contribuciones, los accesorios serán a cargo de los mismos.
+V. Cuando se omita el pago de una contribución cuya determinación corresponda a los servidores públicos o fedatarios, los accesorios serán a cargo exclusivamente de ellos, los contribuyentes sólo quedarán obligados a pagar las contribuciones omitidas. Si la infracción se cometiere por inexactitud o falsedad de los datos proporcionados por los contribuyentes a quien determinó las contribuciones, los accesorios serán a cargo de los mismos.
 
-Las Autoridades Fiscales no impondrán sanciones cuando se cumplan en forma espontánea las obligaciones fiscales fuera de los plazos señalados por las disposiciones fiscales o cuando se haya incurrido en infracción a causa de fuerza mayor o de caso fortuito.
+VI. Las Autoridades Fiscales no impondrán sanciones cuando se cumplan en forma espontánea las obligaciones fiscales fuera de los plazos señalados por las disposiciones fiscales o cuando se haya incurrido en infracción a causa de fuerza mayor o de caso fortuito.
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 1995*
 
 Se considerará que el cumplimiento no es espontáneo, en el caso de que:
 
-La omisión sea descubierta por las Autoridades Fiscales.
+a) La omisión sea descubierta por las Autoridades Fiscales.
 
-La omisión haya sido corregida por el contribuyente después de que las Autoridades Fiscales hubieren notificado una orden de visita domiciliaria o de verificación, o haya mediado requerimiento o cualquier otra gestión notificada por las mismas, tendientes a la comprobación del cumplimiento de disposiciones fiscales.
+b) La omisión haya sido corregida por el contribuyente después de que las Autoridades Fiscales hubieren notificado una orden de visita domiciliaria o de verificación, o haya mediado requerimiento o cualquier otra gestión notificada por las mismas, tendientes a la comprobación del cumplimiento de disposiciones fiscales.
 
 *ADICIONADO, P.O. 6 DE DICIEMBRE DE 1996*
 
-Las obligaciones de pago que se desprendan del escrito al que se refiere la fracción II del artículo 24 de este Código, no se cumplan dentro del mes siguiente al que se presente o debió presentar dicho escrito.
+c) Las obligaciones de pago que se desprendan del escrito al que se refiere la fracción II del artículo 24 de este Código, no se cumplan dentro del mes siguiente al que se presente o debió presentar dicho escrito.
 
-(DEROGADA, P.O. 29 DE DICIEMBRE DE 1995)
+VII. (DEROGADA, P.O. 29 DE DICIEMBRE DE 1995)
 
 ###### Artículo 58.
 
@@ -2150,99 +2150,99 @@ Son infracciones cuya responsabilidad recae sobre los sujetos y responsables sol
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2006*
 
-No solicitar la inscripción al Registro Estatal de Contribuyentes, cuando se esté obligado a ello o hacerlo extemporáneamente, salvo cuando la solicitud se presente de manera espontánea;
+I. No solicitar la inscripción al Registro Estatal de Contribuyentes, cuando se esté obligado a ello o hacerlo extemporáneamente, salvo cuando la solicitud se presente de manera espontánea;
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2010*
 
-No presentar los avisos al Registro Estatal de Contribuyentes o al Registro Estatal Vehicular o hacerlo extemporáneamente, salvo cuando la presentación sea espontánea;
+II. No presentar los avisos al Registro Estatal de Contribuyentes o al Registro Estatal Vehicular o hacerlo extemporáneamente, salvo cuando la presentación sea espontánea;
 
-Obtener más de un registro de contribuyente, citarlo incorrectamente u omitirlo en el cumplimiento de las obligaciones a su cargo.
+III. Obtener más de un registro de contribuyente, citarlo incorrectamente u omitirlo en el cumplimiento de las obligaciones a su cargo.
 
-Utilizar interpósita persona para manifestar negociaciones propias.
+IV. Utilizar interpósita persona para manifestar negociaciones propias.
 
 *REFORMADA, P.O. 6 DE DICIEMBRE DE 2019*
 
-No presentar las declaraciones, solicitudes, avisos, constancias y cualquier otro de naturaleza análoga que dispongan las leyes fiscales del Estado, o presentarlos a requerimiento de las autoridades fiscales, salvo cuando la presentación sea espontánea;
+V. No presentar las declaraciones, solicitudes, avisos, constancias y cualquier otro de naturaleza análoga que dispongan las leyes fiscales del Estado, o presentarlos a requerimiento de las autoridades fiscales, salvo cuando la presentación sea espontánea;
 
 *REFORMADA, P.O. 6 DE DICIEMBRE DE 1996*
 
-Presentar incorrectamente los avisos, declaraciones, manifiestos y cualquier otro de naturaleza análoga que dispongan las Leyes Fiscales del Estado, por cada obligación a que esté sujeto.
+VI. Presentar incorrectamente los avisos, declaraciones, manifiestos y cualquier otro de naturaleza análoga que dispongan las Leyes Fiscales del Estado, por cada obligación a que esté sujeto.
 
 *REFORMADA, P.O. 11 DE DICIEMBRE DE 2000*
 
-No pagar las contribuciones dentro del plazo que establecen las disposiciones fiscales, cuando se trate de contribuciones que no sean determinables por los contribuyentes, salvo cuando el pago se efectúe espontáneamente.
+VII. No pagar las contribuciones dentro del plazo que establecen las disposiciones fiscales, cuando se trate de contribuciones que no sean determinables por los contribuyentes, salvo cuando el pago se efectúe espontáneamente.
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 1995*
 
-Falsear datos e información a las autoridades fiscales.
+VIII. Falsear datos e información a las autoridades fiscales.
 
-No conservar la documentación comprobatoria de sus operaciones gravadas por las Leyes Fiscales del Estado.
+IX. No conservar la documentación comprobatoria de sus operaciones gravadas por las Leyes Fiscales del Estado.
 
 *REFORMADA, P.O. 6 DE DICIEMBRE DE 1996*
 
-No expedir la documentación comprobatoria de sus actividades gravadas por las Leyes Fiscales del Estado, o en su caso, expedirlas sin los requisitos que establecen las mismas.
+X. No expedir la documentación comprobatoria de sus actividades gravadas por las Leyes Fiscales del Estado, o en su caso, expedirlas sin los requisitos que establecen las mismas.
 
 *REFORMADA, P.O. 11 DE ABRIL DE 2003*
 
-No proporcionar información o documentación a las autoridades fiscales cuando éstas lo requieran, hacerlo fuera del plazo establecido en las leyes fiscales estatales u obstaculizar la obtención de la misma.
+XI. No proporcionar información o documentación a las autoridades fiscales cuando éstas lo requieran, hacerlo fuera del plazo establecido en las leyes fiscales estatales u obstaculizar la obtención de la misma.
 
-Resistirse por cualquier medio al ejercicio de las facultades de la Autoridad Fiscal.
+XII. Resistirse por cualquier medio al ejercicio de las facultades de la Autoridad Fiscal.
 
-Obstaculizar por cualquier medio el ejercicio de las facultades de la Autoridad Fiscal.
+XIII. Obstaculizar por cualquier medio el ejercicio de las facultades de la Autoridad Fiscal.
 
-(DEROGADA, P.O. 29 DE DICIEMBRE DE 1995)
+XIV. (DEROGADA, P.O. 29 DE DICIEMBRE DE 1995)
 
-Quien teniendo fé pública autorice actos relacionados con fuentes de ingresos gravados por las Leyes Fiscales del Estado, sin cerciorarse previamente de que se esté al corriente en el cumplimiento de las obligaciones fiscales, o sin dar los avisos que prevengan las Leyes de la materia
+XV. Quien teniendo fé pública autorice actos relacionados con fuentes de ingresos gravados por las Leyes Fiscales del Estado, sin cerciorarse previamente de que se esté al corriente en el cumplimiento de las obligaciones fiscales, o sin dar los avisos que prevengan las Leyes de la materia
 
-(DEROGADA, P.O. 29 DE DICIEMBRE DE 1995)
+XVI. (DEROGADA, P.O. 29 DE DICIEMBRE DE 1995)
 
-No liquidar, retener o enterar correctamente, las contribuciones en términos de lo que dispone este Código y las Leyes Fiscales del Estado, en tratándose de Fedatarios Públicos.
+XVII. No liquidar, retener o enterar correctamente, las contribuciones en términos de lo que dispone este Código y las Leyes Fiscales del Estado, en tratándose de Fedatarios Públicos.
 
-Infringir en cualquier forma las disposiciones fiscales, diversas a las señaladas en este artículo.
-
-*REFORMADA, P.O. 11 DE DICIEMBRE DE 2000*
-
-Adquirir por cualquier título, tarjeta de circulación, placas metálicas de identificación vehicular o cualquier otro documento identificatorio para ser utilizado en un vehículo nacional o de procedencia extranjera, distinto a aquél que haya sido manifestado ante las Autoridades Fiscales.
+XVIII. Infringir en cualquier forma las disposiciones fiscales, diversas a las señaladas en este artículo.
 
 *REFORMADA, P.O. 11 DE DICIEMBRE DE 2000*
 
-No pagar los derechos derivados de los programas que se realicen en la Entidad por acuerdo de las Autoridades Fiscales, en el ejercicio fiscal en que éste se establezca, conforme a las disposiciones legales aplicables.
+XIX. Adquirir por cualquier título, tarjeta de circulación, placas metálicas de identificación vehicular o cualquier otro documento identificatorio para ser utilizado en un vehículo nacional o de procedencia extranjera, distinto a aquél que haya sido manifestado ante las Autoridades Fiscales.
+
+*REFORMADA, P.O. 11 DE DICIEMBRE DE 2000*
+
+XX. No pagar los derechos derivados de los programas que se realicen en la Entidad por acuerdo de las Autoridades Fiscales, en el ejercicio fiscal en que éste se establezca, conforme a las disposiciones legales aplicables.
 
 *ADICIONADA, P.O. 27 DE FEBRERO DE 2004*
 
-No proporcionar el escrito que señala el párrafo segundo de la fracción II del artículo 24 de este Código.
+XXI. No proporcionar el escrito que señala el párrafo segundo de la fracción II del artículo 24 de este Código.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-No realizar el canje de placas en los términos previstos en los programas que para estos efectos se emitan;
+XXII. No realizar el canje de placas en los términos previstos en los programas que para estos efectos se emitan;
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 2011*
 
-No portar placa de circulación oficial, vigente.
+XXIII. No portar placa de circulación oficial, vigente.
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-No llevar contabilidad; y
+XXIV. No llevar contabilidad; y
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Llevar la contabilidad en forma distinta a las disposiciones de este Código o llevarla en lugares distintos a su domicilio fiscal.
+XXV. Llevar la contabilidad en forma distinta a las disposiciones de este Código o llevarla en lugares distintos a su domicilio fiscal.
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-No presentar el escrito libre a que se refiere el último párrafo de la fracción II del artículo 24 de este Código;
+XXVI. No presentar el escrito libre a que se refiere el último párrafo de la fracción II del artículo 24 de este Código;
 
 *REFORMADA [N. DE E. REPUBLICADA], P.O. 31 DE JULIO DE 2025*
 
-No presentar el aviso de suspensión de actividades a que se refiere el último párrafo de la fracción II del artículo 24 de este Código;
+XXVII. No presentar el aviso de suspensión de actividades a que se refiere el último párrafo de la fracción II del artículo 24 de este Código;
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2015*
 
-No exhibir ante las autoridades fiscales las placas de demostración, no contar con los documentos que acrediten el registro de entrada y salida de dichas placas del domicilio de los fabricantes, ensambladores, distribuidores o comerciantes en el ramo de vehículos o, hacer uso indebido de alguna de estas formas valoradas, conforme a las Reglas de Carácter General que para tal efecto emita la autoridad competente.
+XXVIII. No exhibir ante las autoridades fiscales las placas de demostración, no contar con los documentos que acrediten el registro de entrada y salida de dichas placas del domicilio de los fabricantes, ensambladores, distribuidores o comerciantes en el ramo de vehículos o, hacer uso indebido de alguna de estas formas valoradas, conforme a las Reglas de Carácter General que para tal efecto emita la autoridad competente.
 
 *ADICIONADA, P.O. 6 DE DICIEMBRE DE 2019*
 
-No realizar el canje de tarjeta de circulación, o no llevar a cabo la actualización o canje de formas oficiales valoradas o medios de control fiscal, en los términos previstos en las disposiciones legales, programas o acuerdos que emitan las autoridades del Estado.
+XXIX. No realizar el canje de tarjeta de circulación, o no llevar a cabo la actualización o canje de formas oficiales valoradas o medios de control fiscal, en los términos previstos en las disposiciones legales, programas o acuerdos que emitan las autoridades del Estado.
 
 ###### Artículo 58 A.
 
@@ -2256,25 +2256,25 @@ Es infracción cuya responsabilidad recae en los sujetos y responsables solidari
 
 Se considerarán como agravantes de las infracciones a que se refiere este Capítulo, las siguientes:
 
-La reincidencia, que se presenta cuando:
+I. La reincidencia, que se presenta cuando:
 
-Tratándose de infracciones que tengan como consecuencia la omisión en el pago de las contribuciones, la segunda o posteriores veces que se sancione al infractor por la comisión de una infracción que tenga esa consecuencia.
+a) Tratándose de infracciones que tengan como consecuencia la omisión en el pago de las contribuciones, la segunda o posteriores veces que se sancione al infractor por la comisión de una infracción que tenga esa consecuencia.
 
-Tratándose de infracciones que no impliquen omisión en el pago de contribuciones, la segunda o posteriores veces que se sancione al infractor por la comisión de una infracción establecida en el mismo artículo y fracción de este Código.
+b) Tratándose de infracciones que no impliquen omisión en el pago de contribuciones, la segunda o posteriores veces que se sancione al infractor por la comisión de una infracción establecida en el mismo artículo y fracción de este Código.
 
 Para determinar la reincidencia, se considerarán únicamente las infracciones cometidas dentro de los últimos cinco años.
 
-Cuando en la comisión de una infracción, se actualice cualquiera de los siguientes supuestos:
+II. Cuando en la comisión de una infracción, se actualice cualquiera de los siguientes supuestos:
 
-Que se haga uso de documentos falsos o en los que se hagan constar operaciones inexistentes.
+a) Que se haga uso de documentos falsos o en los que se hagan constar operaciones inexistentes.
 
-Que se lleven dos o más sistemas de contabilidad con distinto contenido.
+b) Que se lleven dos o más sistemas de contabilidad con distinto contenido.
 
-Se lleven dos o más libros sociales similares con distinto contenido.
+c) Se lleven dos o más libros sociales similares con distinto contenido.
 
-Que se destruya, ordene o permita la destrucción total o parcial de la contabilidad.
+d) Que se destruya, ordene o permita la destrucción total o parcial de la contabilidad.
 
-Cuando la comisión de la infracción sea en forma continuada.
+III. Cuando la comisión de la infracción sea en forma continuada.
 
 #### Capítulo II · DE LAS SANCIONES
 
@@ -2288,79 +2288,79 @@ A.- Por las infracciones señaladas en el artículo 58:
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-De \$195.00 a \$320.00 a la comprendida en la fracción VI;
+I. De \$195.00 a \$320.00 a la comprendida en la fracción VI;
 
 *REFORMADA, P.O. 6 DE DICIEMBRE DE 2019*
 
-De \$515.00 a \$8,295.00 a las comprendidas en las fracciones II, XXII y XXIX;
+II. De \$515.00 a \$8,295.00 a las comprendidas en las fracciones II, XXII y XXIX;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-De \$515.00 a \$1,025.00 a la comprendida en la fracción III;
+III. De \$515.00 a \$1,025.00 a la comprendida en la fracción III;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-De \$830.00 a \$1,660.00 a la establecida en la fracción V. Tratándose de declaraciones correspondientes al Impuesto Sobre Erogaciones por Remuneraciones al Trabajo Personal, la multa impuesta se reducirá en un 50%, al momento de efectuar su pago, cuando el contribuyente demuestre que únicamente tiene a su servicio hasta dos trabajadores, siempre que las erogaciones efectuadas por remuneraciones al trabajo personal en su totalidad, no excedan del equivalente a cuatro veces el salario mínimo vigente en el Estado;
+IV. De \$830.00 a \$1,660.00 a la establecida en la fracción V. Tratándose de declaraciones correspondientes al Impuesto Sobre Erogaciones por Remuneraciones al Trabajo Personal, la multa impuesta se reducirá en un 50%, al momento de efectuar su pago, cuando el contribuyente demuestre que únicamente tiene a su servicio hasta dos trabajadores, siempre que las erogaciones efectuadas por remuneraciones al trabajo personal en su totalidad, no excedan del equivalente a cuatro veces el salario mínimo vigente en el Estado;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-De \$830.00 a \$1,660.00 a la establecida en la fracción VII;
+V. De \$830.00 a \$1,660.00 a la establecida en la fracción VII;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-De \$1,025.00 a \$1,980.00 a la comprendida en la fracción XV;
+VI. De \$1,025.00 a \$1,980.00 a la comprendida en la fracción XV;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-De \$1,340.00 a \$2,680.00 a la señalada en la fracción XVIII;
+VII. De \$1,340.00 a \$2,680.00 a la señalada en la fracción XVIII;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-De \$1,660.00 a \$3,320.00 a las comprendidas en las fracciones IX y XI;
+VIII. De \$1,660.00 a \$3,320.00 a las comprendidas en las fracciones IX y XI;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-De \$2,490.00 a \$4,975.00 a la establecida en la fracción X;
+IX. De \$2,490.00 a \$4,975.00 a la establecida en la fracción X;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-De \$2,680.00 a \$5,295.00 a la comprendida en la fracción IV;
+X. De \$2,680.00 a \$5,295.00 a la comprendida en la fracción IV;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2015*
 
-De \$3,000.00 a \$16,585.00 a las comprendidas en las fracciones I, VIII, XII, XIII y XXVIII.
+XI. De \$3,000.00 a \$16,585.00 a las comprendidas en las fracciones I, VIII, XII, XIII y XXVIII.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-De \$3,320.00 a \$6,635.00 a las señaladas en la fracción XVII;
+XII. De \$3,320.00 a \$6,635.00 a las señaladas en la fracción XVII;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-De \$8,295.00 a \$16,585.00 a la establecida en la fracción XIX;
+XIII. De \$8,295.00 a \$16,585.00 a la establecida en la fracción XIX;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-De \$515.00 a \$1,280.00 a quien cometa la comprendida en la fracción XX;
+XIV. De \$515.00 a \$1,280.00 a quien cometa la comprendida en la fracción XX;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-De \$5,040.00 a \$10,140.00 a la señalada en la fracción XXI;
+XV. De \$5,040.00 a \$10,140.00 a la señalada en la fracción XXI;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-De \$450.00 a \$770.00 a la establecida en la fracción XXIII;
+XVI. De \$450.00 a \$770.00 a la establecida en la fracción XXIII;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-De \$3,830.00 a \$5,105.00 a la señalada en la fracción XXIV;
+XVII. De \$3,830.00 a \$5,105.00 a la señalada en la fracción XXIV;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-De \$1,660.00 a \$3,320.00 a la señalada en la fracción XXV, y
+XVIII. De \$1,660.00 a \$3,320.00 a la señalada en la fracción XXV, y
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-De \$8,295.00 a \$16,585.00 a las comprendidas en las fracciones XXVI y XXVII.
+XIX. De \$8,295.00 a \$16,585.00 a las comprendidas en las fracciones XXVI y XXVII.
 
 *REFORMADO, P.O. 31 DE JULIO DE 2025*
 
@@ -2370,15 +2370,15 @@ B.- Cuando la comisión de la infracción señalada en el artículo 58-A sea des
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2013*
 
-Del 20% al 30% de las contribuciones omitidas, cuando el infractor las pague junto con sus accesorios después de que se inicie el ejercicio de las facultades de comprobación de las autoridades fiscales y hasta antes de que se le notifique el acta final de la visita domiciliaria o el oficio de observaciones a que se refiere la fracción VI del artículo 46-A de este Código, según sea el caso;
+I. Del 20% al 30% de las contribuciones omitidas, cuando el infractor las pague junto con sus accesorios después de que se inicie el ejercicio de las facultades de comprobación de las autoridades fiscales y hasta antes de que se le notifique el acta final de la visita domiciliaria o el oficio de observaciones a que se refiere la fracción VI del artículo 46-A de este Código, según sea el caso;
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2010*
 
-Del 40% al 50% de las contribuciones omitidas, cuando el infractor las pague junto con sus accesorios después de que se notifique el acta final de la visita domiciliaria o el oficio de observaciones, según sea el caso, pero antes de la notificación de la resolución que determine el monto de las contribuciones omitidas.
+II. Del 40% al 50% de las contribuciones omitidas, cuando el infractor las pague junto con sus accesorios después de que se notifique el acta final de la visita domiciliaria o el oficio de observaciones, según sea el caso, pero antes de la notificación de la resolución que determine el monto de las contribuciones omitidas.
 
 *ADICIONADA, P.O. 10 DE DICIEMBRE DE 2010*
 
-Del 80% al 100% de las contribuciones omitidas, cuando el infractor las pague junto con sus accesorios después de la notificación del documento determinante del crédito.
+III. Del 80% al 100% de las contribuciones omitidas, cuando el infractor las pague junto con sus accesorios después de la notificación del documento determinante del crédito.
 
 ###### Artículo 59 A.
 
@@ -2388,13 +2388,13 @@ Las sanciones previstas en el artículo 59 de este Código, aumentarán o dismin
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2017*
 
-En el caso de que la multa se pague dentro de los 30 días siguientes a la fecha en que se le notifique al infractor la resolución por la cual se imponga la sanción, la multa se reducirá en un 20 % de su monto, sin necesidad de que la Autoridad que la impuso dicte nueva resolución.
+I. En el caso de que la multa se pague dentro de los 30 días siguientes a la fecha en que se le notifique al infractor la resolución por la cual se imponga la sanción, la multa se reducirá en un 20 % de su monto, sin necesidad de que la Autoridad que la impuso dicte nueva resolución.
 
-En caso de que se pague la sanción por infracciones detectadas como consecuencia de actos de fiscalización, antes de la notificación de la resolución correspondiente, la multa se reducirá en un 30 %, siempre y cuando la infracción no implique omisión en el pago de contribuciones.
+II. En caso de que se pague la sanción por infracciones detectadas como consecuencia de actos de fiscalización, antes de la notificación de la resolución correspondiente, la multa se reducirá en un 30 %, siempre y cuando la infracción no implique omisión en el pago de contribuciones.
 
 (F. DE E., P.O. 6 DE FEBRERO DE 1996)
 
-En el caso de que las infracciones a que se refieren las fracciones XI, XII y XIII del artículo 58 de este Código, se cometan con el propósito de obstaculizar el ejercicio de las facultades de la Autoridad Fiscal en materia de fiscalización la sanción se incrementará en un 300 %.
+III. En el caso de que las infracciones a que se refieren las fracciones XI, XII y XIII del artículo 58 de este Código, se cometan con el propósito de obstaculizar el ejercicio de las facultades de la Autoridad Fiscal en materia de fiscalización la sanción se incrementará en un 300 %.
 
 #### Capítulo III · DE LOS DELITOS FISCALES
 
@@ -2404,9 +2404,9 @@ En el caso de que las infracciones a que se refieren las fracciones XI, XII y XI
 
 Para proceder penalmente por los delitos fiscales previstos en los artículos 68, 69-A, 75-B y 75-D de este Capítulo, será necesario que previamente la Autoridad Fiscal formule querella.
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2012)
+I. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2012)
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2012)
+II. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2012)
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 31 DE DICIEMBRE DE 2012*
 
@@ -2426,19 +2426,19 @@ En los procesos penales por delitos fiscales cuando el daño o el perjuicio sea 
 
 Son responsables de los delitos fiscales, quienes:
 
-Concierten la realización del delito;
+I. Concierten la realización del delito;
 
-Realicen por sí el delito;
+II. Realicen por sí el delito;
 
-Cometan conjuntamente el delito;
+III. Cometan conjuntamente el delito;
 
-Se sirvan de otra persona como instrumento para ejecutarlo;
+IV. Se sirvan de otra persona como instrumento para ejecutarlo;
 
-Induzcan dolosamente a otro a cometerlo;
+V. Induzcan dolosamente a otro a cometerlo;
 
-Ayuden dolosamente a otro para su comisión; y
+VI. Ayuden dolosamente a otro para su comisión; y
 
-Auxilien a otro después de su ejecución, cumpliendo una promesa anterior.
+VII. Auxilien a otro después de su ejecución, cumpliendo una promesa anterior.
 
 ###### Artículo 61.
 
@@ -2474,25 +2474,25 @@ En el caso de delito continuado, la pena podrá aumentarse hasta por una mitad m
 
 Son delitos fiscales en el Estado:
 
-La defraudación fiscal.
+I. La defraudación fiscal.
 
-El quebrantamiento de sellos oficiales.
-
-*REFORMADA, P.O. 31 DE MARZO DE 2006*
-
-La falsificación o uso indebido de medios de control fiscal.
+II. El quebrantamiento de sellos oficiales.
 
 *REFORMADA, P.O. 31 DE MARZO DE 2006*
 
-La usurpación de funciones de las autoridades fiscales.
+III. La falsificación o uso indebido de medios de control fiscal.
+
+*REFORMADA, P.O. 31 DE MARZO DE 2006*
+
+IV. La usurpación de funciones de las autoridades fiscales.
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Depositaria infiel; y
+V. Depositaria infiel; y
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Los relacionados con los Padrones de Contribuyentes.
+VI. Los relacionados con los Padrones de Contribuyentes.
 
 ###### Artículo 68.
 
@@ -2520,17 +2520,17 @@ Si el monto de lo defraudado es restituido de manera inmediata en una sola exhib
 
 El delito de Defraudación Fiscal será calificado cuando se origine por:
 
-Usar documentos falsos o alterados;
+I. Usar documentos falsos o alterados;
 
-Omitir reiteradamente la expedición de comprobantes por las actividades que se realicen, siempre que las disposiciones fiscales establezcan la obligación de expedirlos. Se entiende que existe una conducta reiterada cuando durante en un período de cinco años el contribuyente haya sido sancionado por esa conducta más de dos veces;
+II. Omitir reiteradamente la expedición de comprobantes por las actividades que se realicen, siempre que las disposiciones fiscales establezcan la obligación de expedirlos. Se entiende que existe una conducta reiterada cuando durante en un período de cinco años el contribuyente haya sido sancionado por esa conducta más de dos veces;
 
-Manifestar datos falsos para obtener de la autoridad un subsidio o estímulo fiscal que no le corresponda;
+III. Manifestar datos falsos para obtener de la autoridad un subsidio o estímulo fiscal que no le corresponda;
 
-No llevar los sistemas o registros contables a que se esté obligado conforme a las disposiciones fiscales o asentar datos falsos en dichos sistemas o registros;
+IV. No llevar los sistemas o registros contables a que se esté obligado conforme a las disposiciones fiscales o asentar datos falsos en dichos sistemas o registros;
 
-Omitir el entero de contribuciones retenidas; y
+V. Omitir el entero de contribuciones retenidas; y
 
-Simule uno o más actos, así como contratos o cualquier acto jurídico mediante el cual se obtenga un beneficio indebido con perjuicio del fisco estatal.
+VI. Simule uno o más actos, así como contratos o cualquier acto jurídico mediante el cual se obtenga un beneficio indebido con perjuicio del fisco estatal.
 
 En estos casos, la pena que corresponda se aumentará en un cincuenta por ciento.
 
@@ -2554,11 +2554,11 @@ Comete el delito de falsificación o uso indebido de medios de control fiscal qu
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-Grabe, manufacture, imprima, troquele, altere o forme con fragmentos de aquéllos las matrices, punzones, dados, clichés, negativos o las formas oficiales valoradas, así como quien los use, los ponga en circulación, los venda o, a sabiendas de su falsificación los ostente como comprobante de pago de contribuciones en perjuicio del fisco estatal; y
+I. Grabe, manufacture, imprima, troquele, altere o forme con fragmentos de aquéllos las matrices, punzones, dados, clichés, negativos o las formas oficiales valoradas, así como quien los use, los ponga en circulación, los venda o, a sabiendas de su falsificación los ostente como comprobante de pago de contribuciones en perjuicio del fisco estatal; y
 
 *REFORMADA, P.O. 31 DE JULIO DE 2025*
 
-Modifique, altere o ingrese información distinta a la real en las bases de datos del Registro Estatal de Contribuyentes que administre la Secretaría de Planeación, Finanzas y Administración.
+II. Modifique, altere o ingrese información distinta a la real en las bases de datos del Registro Estatal de Contribuyentes que administre la Secretaría de Planeación, Finanzas y Administración.
 
 ###### Artículo 73.
 
@@ -2604,13 +2604,13 @@ Igual sanción, de acuerdo al valor de dichos bienes, se aplicará al depositari
 
 Cometen los delitos relacionados con los Padrones de Contribuyentes, quienes:
 
-Omitan solicitar su inscripción o la de un tercero en el registro estatal de contribuyentes por más de un año contado a partir de la fecha en que debió hacerlo, a menos que se trate de personas cuya solicitud de inscripción deba ser presentada por otro;
+I. Omitan solicitar su inscripción o la de un tercero en el registro estatal de contribuyentes por más de un año contado a partir de la fecha en que debió hacerlo, a menos que se trate de personas cuya solicitud de inscripción deba ser presentada por otro;
 
-Rindan con falsedad al citado registro, los datos, informes o avisos a que se encuentra obligado;
+II. Rindan con falsedad al citado registro, los datos, informes o avisos a que se encuentra obligado;
 
-Usen intencionalmente más de una clave del Registro Estatal de Contribuyentes; y
+III. Usen intencionalmente más de una clave del Registro Estatal de Contribuyentes; y
 
-Desocupen o abandonen el local donde tengan su domicilio fiscal, sin presentar el aviso de cambio de domicilio al Registro Estatal de Contribuyentes, cuando después de la notificación de la orden de visita o de la solicitud de información y documentación, o bien después de que se le hubiera notificado un crédito fiscal y antes de que éste se haya garantizado, pagado o quedado sin efectos, o tratándose de personas morales que hubieran realizado actividades por las que deban pagar contribuciones, haya transcurrido más de un año contado a partir de la fecha en que legalmente se tenga obligación de presentar dicho aviso.
+IV. Desocupen o abandonen el local donde tengan su domicilio fiscal, sin presentar el aviso de cambio de domicilio al Registro Estatal de Contribuyentes, cuando después de la notificación de la orden de visita o de la solicitud de información y documentación, o bien después de que se le hubiera notificado un crédito fiscal y antes de que éste se haya garantizado, pagado o quedado sin efectos, o tratándose de personas morales que hubieran realizado actividades por las que deban pagar contribuciones, haya transcurrido más de un año contado a partir de la fecha en que legalmente se tenga obligación de presentar dicho aviso.
 
 ###### Artículo 75-E.
 
@@ -2628,23 +2628,23 @@ Las notificaciones de los actos administrativos se harán:
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2006*
 
-Personalmente o por correo certificado con acuse de recibo los citatorios, los requerimientos, las solicitudes de informes o documentos y las resoluciones de acuerdos administrativos que puedan ser recurridos y por correo electrónico, cuando dichos actos no constituyan instancia.
+I. Personalmente o por correo certificado con acuse de recibo los citatorios, los requerimientos, las solicitudes de informes o documentos y las resoluciones de acuerdos administrativos que puedan ser recurridos y por correo electrónico, cuando dichos actos no constituyan instancia.
 
 En el caso de notificaciones por correo electrónico, el acuse de recibo consistirá en el documento digital con clave de identificación electrónica que transmita el destinatario al abrir el documento digital que le hubiera sido enviado.
 
 *REFORMADA, P.O. 31 DE MARZO DE 2006*
 
-Por correo ordinario cuando se trate de actos distintos a los señalados en la fracción anterior.
+II. Por correo ordinario cuando se trate de actos distintos a los señalados en la fracción anterior.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Por estrados cuando la persona a quien deba notificarse no se localice en el domicilio que haya manifestado al fisco estatal o en el lugar que manifieste ante las autoridades fiscales federales, se ignore su domicilio o el de su representante, desaparezca o se oponga a la diligencia de notificación o se coloque en el supuesto previsto en la fracción IV del artículo 75-D.
+III. Por estrados cuando la persona a quien deba notificarse no se localice en el domicilio que haya manifestado al fisco estatal o en el lugar que manifieste ante las autoridades fiscales federales, se ignore su domicilio o el de su representante, desaparezca o se oponga a la diligencia de notificación o se coloque en el supuesto previsto en la fracción IV del artículo 75-D.
 
-Por edictos en el caso de que la persona a quien deba notificarse, hubiera fallecido y no se conozca al representante de la sucesión.
+IV. Por edictos en el caso de que la persona a quien deba notificarse, hubiera fallecido y no se conozca al representante de la sucesión.
 
 *REFORMADA, P.O. 1 DE AGOSTO DE 2022*
 
-Por instructivo, solamente en los casos y con las formalidades a que se refiere el último párrafo del artículo 78 de este Código.
+V. Por instructivo, solamente en los casos y con las formalidades a que se refiere el último párrafo del artículo 78 de este Código.
 
 *REFORMADO, P.O. 31 DE JULIO DE 2025*
 
@@ -2708,9 +2708,9 @@ Los contribuyentes podrán garantizar el interés fiscal en alguna de las formas
 
 *REFORMADA, P.O. 31 DE JULIO DE 2025*
 
-Depósito en dinero ante la Secretaría de Planeación, Finanzas y Administración, de conformidad con las Reglas de Carácter General que al efecto se publiquen; o a través de medios electrónicos;
+I. Depósito en dinero ante la Secretaría de Planeación, Finanzas y Administración, de conformidad con las Reglas de Carácter General que al efecto se publiquen; o a través de medios electrónicos;
 
-Prenda o hipoteca.
+II. Prenda o hipoteca.
 
 *ADICIONADO, P.O. 6 DE DICIEMBRE DE 2019*
 
@@ -2718,13 +2718,13 @@ Si el otorgamiento de la garantía a que se refiere esta fracción consiste en h
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 31 DE JULIO DE 2025*
 
-Fianza otorgada por Institución autorizada, la que no gozará de los beneficios de orden y excusión; debiendo ser otorgada a favor de la Secretaría de Planeación, Finanzas y Administración del Gobierno del Estado de Puebla;
+III. Fianza otorgada por Institución autorizada, la que no gozará de los beneficios de orden y excusión; debiendo ser otorgada a favor de la Secretaría de Planeación, Finanzas y Administración del Gobierno del Estado de Puebla;
 
 *REFORMADO, P.O. 1 DE AGOSTO DE 2022*
 
 Para efectos fiscales, en el caso de que la póliza de fianza se exhiba en documento digital, deberá contener la firma electrónica avanzada o el sello digital de la institución de fianzas;
 
-Obligación solidaria asumida por tercero que compruebe su idoneidad y solvencia.
+IV. Obligación solidaria asumida por tercero que compruebe su idoneidad y solvencia.
 
 *ADICIONADO, P.O. 6 DE DICIEMBRE DE 2019*
 
@@ -2732,7 +2732,7 @@ Para que un tercero asuma la obligación solidaria de garantizar el interés fis
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 1 DE AGOSTO DE 2022*
 
-Embargo en la vía administrativa de bienes muebles tangibles e inmuebles, excepto predios rústicos, así como negociaciones;
+V. Embargo en la vía administrativa de bienes muebles tangibles e inmuebles, excepto predios rústicos, así como negociaciones;
 
 *ADICIONADO, P.O. 6 DE DICIEMBRE DE 2019*
 
@@ -2740,7 +2740,7 @@ En este caso, las personas físicas o morales que ofrezcan la garantía, deberá
 
 *ADICIONADA, P.O. 17 DE DICIEMBRE DE 2001*
 
-Títulos valor.
+VI. Títulos valor.
 
 ###### Artículo 81-A.
 
@@ -2766,15 +2766,15 @@ La garantía constituida podrá garantizar uno o varios créditos fiscales siemp
 
 La cancelación de la garantía del interés fiscal procederá en los siguientes casos:
 
-Por sustitución de garantía;
+I. Por sustitución de garantía;
 
-Por el pago del crédito fiscal;
+II. Por el pago del crédito fiscal;
 
-Cuando en definitiva quede sin efectos la resolución que dio origen al otorgamiento de la garantía;
+III. Cuando en definitiva quede sin efectos la resolución que dio origen al otorgamiento de la garantía;
 
-Cuando fenezca la fecha de la vigencia de la garantía; y
+IV. Cuando fenezca la fecha de la vigencia de la garantía; y
 
-En cualquier otro caso en que deba cancelarse de conformidad con las disposiciones fiscales.
+V. En cualquier otro caso en que deba cancelarse de conformidad con las disposiciones fiscales.
 
 Las inscripciones de las garantías efectuadas ante el correspondiente Registro Público de la Propiedad, se cancelarán mediante oficio signado por la Autoridad Fiscal, dirigido al citado Registro.
 
@@ -2794,23 +2794,23 @@ La garantía deberá comprender además de la cantidad adeudada actualizada, los
 
 Procede garantizar el interés fiscal, cuando:
 
-Se solicite la suspensión del procedimiento administrativo de ejecución.
+I. Se solicite la suspensión del procedimiento administrativo de ejecución.
 
 *REFORMADA, P.O. 11 DE DICIEMBRE DE 2000*
 
-Se solicite que los créditos sean cubiertos en plazos, ya sea en forma diferida o en parcialidades.
+II. Se solicite que los créditos sean cubiertos en plazos, ya sea en forma diferida o en parcialidades.
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 1995*
 
-La Autoridad Fiscal formule la liquidación del crédito fiscal y no se efectúe su pago dentro de los 15 días siguientes a la fecha en que haya surtido efectos su notificación.
+III. La Autoridad Fiscal formule la liquidación del crédito fiscal y no se efectúe su pago dentro de los 15 días siguientes a la fecha en que haya surtido efectos su notificación.
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2017*
 
-Se trate de actos de fiscalización y no se efectúe el pago dentro de los 30 días siguientes a la fecha en que haya surtido efectos la notificación de la liquidación correspondiente.
+IV. Se trate de actos de fiscalización y no se efectúe el pago dentro de los 30 días siguientes a la fecha en que haya surtido efectos la notificación de la liquidación correspondiente.
 
 *ADICIONADA, P.O. 29 DE DICIEMBRE DE 1995*
 
-En los demás casos que señalen las Leyes Fiscales del Estado.
+V. En los demás casos que señalen las Leyes Fiscales del Estado.
 
 ###### Artículo 85.
 
@@ -2842,37 +2842,37 @@ Se podrá practicar embargo precautorio para asegurar el interés fiscal, sobre 
 
 La Autoridad Fiscal practicará el embargo precautorio conforme a lo siguiente:
 
-Procederá el embargo precautorio cuando el contribuyente:
+I. Procederá el embargo precautorio cuando el contribuyente:
 
-Haya desocupado el domicilio fiscal sin haber presentado el aviso de cambio de domicilio, después de haberse emitido la determinación respectiva.
+a) Haya desocupado el domicilio fiscal sin haber presentado el aviso de cambio de domicilio, después de haberse emitido la determinación respectiva.
 
-Se oponga a la práctica de la notificación de la determinación de los créditos fiscales correspondientes.
+b) Se oponga a la práctica de la notificación de la determinación de los créditos fiscales correspondientes.
 
-Tenga créditos fiscales que debieran estar garantizados y no lo estén o la garantía resulte insuficiente, excepto cuando haya declarado, bajo protesta de decir verdad, que son los únicos bienes que posee.
+c) Tenga créditos fiscales que debieran estar garantizados y no lo estén o la garantía resulte insuficiente, excepto cuando haya declarado, bajo protesta de decir verdad, que son los únicos bienes que posee.
 
-La autoridad trabará el embargo precautorio hasta por un monto equivalente a las dos terceras partes de la contribución o contribuciones determinadas incluyendo sus accesorios. Si el pago se hiciere dentro de los plazos legales, el contribuyente no estará obligado a cubrir los gastos que origine la diligencia de pago y embargo, y se levantará dicho embargo.
+II. La autoridad trabará el embargo precautorio hasta por un monto equivalente a las dos terceras partes de la contribución o contribuciones determinadas incluyendo sus accesorios. Si el pago se hiciere dentro de los plazos legales, el contribuyente no estará obligado a cubrir los gastos que origine la diligencia de pago y embargo, y se levantará dicho embargo.
 
 La autoridad que practique el embargo precautorio levantará acta circunstanciada en la que precise las razones por las cuales realiza el embargo, de la cual se entregará copia al contribuyente en el mismo acto.
 
-El embargo precautorio se sujetará al orden siguiente:
+III. El embargo precautorio se sujetará al orden siguiente:
 
-Bienes inmuebles. En este caso, el contribuyente o la persona con quien se entienda la diligencia, deberá manifestar, bajo protesta de decir verdad, si dichos bienes reportan cualquier gravamen real, embargo anterior, se encuentran en copropiedad o pertenecen a sociedad conyugal alguna.
+a) Bienes inmuebles. En este caso, el contribuyente o la persona con quien se entienda la diligencia, deberá manifestar, bajo protesta de decir verdad, si dichos bienes reportan cualquier gravamen real, embargo anterior, se encuentran en copropiedad o pertenecen a sociedad conyugal alguna.
 
-Acciones, bonos, cupones vencidos, valores mobiliarios, y en general, créditos de inmediato y fácil cobro a cargo de entidades o dependencias de la Federación, Estados y Municipios y de instituciones o empresas de reconocida solvencia.
+b) Acciones, bonos, cupones vencidos, valores mobiliarios, y en general, créditos de inmediato y fácil cobro a cargo de entidades o dependencias de la Federación, Estados y Municipios y de instituciones o empresas de reconocida solvencia.
 
-Dinero y metales preciosos y depósitos bancarios.
+c) Dinero y metales preciosos y depósitos bancarios.
 
-Los bienes muebles no comprendidos en las fracciones anteriores.
+d) Los bienes muebles no comprendidos en las fracciones anteriores.
 
-La negociación del contribuyente.
+e) La negociación del contribuyente.
 
 Los contribuyentes, responsables solidarios o terceros, deberán acreditar el valor del bien o los bienes sobre los que se practique el embargo precautorio.
 
 En caso de que los contribuyentes, responsables solidarios o terceros no cuenten con alguno de los bienes a asegurar, o bajo protesta de decir verdad, manifiesten no contar con ellos conforme al orden establecido en esta fracción, o en su caso, no acrediten el valor de los mismos, ello se asentará en el acta circunstanciada referida en el segundo párrafo de la fracción II de este articulo.
 
-A más tardar al tercer día siguiente a aquél en que hubiera tenido lugar el embargo precautorio, la autoridad fiscal notificará al contribuyente la conducta que originó la medida, y en su caso, el monto sobre el cual procede. La notificación se hará personalmente o a través de correo certificado con acuse de recibo; y
+IV. A más tardar al tercer día siguiente a aquél en que hubiera tenido lugar el embargo precautorio, la autoridad fiscal notificará al contribuyente la conducta que originó la medida, y en su caso, el monto sobre el cual procede. La notificación se hará personalmente o a través de correo certificado con acuse de recibo; y
 
-Los bienes embargados precautoriamente podrán, desde el momento en que se notifique el mismo y hasta que se levante, dejarse en posesión del contribuyente, siempre que para estos efectos actúe como depositario en los términos establecidos en el artículo 92 del presente Código, salvo lo indicado en su segundo párrafo.
+V. Los bienes embargados precautoriamente podrán, desde el momento en que se notifique el mismo y hasta que se levante, dejarse en posesión del contribuyente, siempre que para estos efectos actúe como depositario en los términos establecidos en el artículo 92 del presente Código, salvo lo indicado en su segundo párrafo.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 2013*
 
@@ -2934,13 +2934,13 @@ Las autoridades fiscales, para hacer efectivo un crédito fiscal exigible y el i
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2013*
 
-A embargar bienes suficientes para, en su caso, rematarlos, enajenarlos fuera de subasta o adjudicarlos a favor del erario estatal, o a embargar los depósitos a que se refiere la fracción I del artículo 94 del presente Código, a fin de que se realicen las transferencias de fondos para satisfacer el crédito fiscal y sus accesorios legales.
+I. A embargar bienes suficientes para, en su caso, rematarlos, enajenarlos fuera de subasta o adjudicarlos a favor del erario estatal, o a embargar los depósitos a que se refiere la fracción I del artículo 94 del presente Código, a fin de que se realicen las transferencias de fondos para satisfacer el crédito fiscal y sus accesorios legales.
 
 En ningún caso procederá el embargo de los depósitos, por un monto mayor al del crédito fiscal actualizado, junto con sus accesorios legales, ya sea que el embargo se trabe sobre una sola cuenta o en más de una.
 
 Lo anterior, siempre y cuando, previo al embargo, la autoridad fiscal cuente con información de las cuentas y los saldos que existan en las mismas.
 
-A embargar negociaciones con todo lo que de hecho y por derecho les corresponda, a fin de obtener mediante la intervención de ellas los ingresos necesarios que permitan satisfacer en crédito fiscal y sus accesorios.
+II. A embargar negociaciones con todo lo que de hecho y por derecho les corresponda, a fin de obtener mediante la intervención de ellas los ingresos necesarios que permitan satisfacer en crédito fiscal y sus accesorios.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 2013*
 
@@ -2952,13 +2952,13 @@ Si la exigibilidad se origina por cese de la prórroga o de la autorización par
 
 La autoridad fiscal, tratándose de créditos exigibles, podrá llevar a cabo el embargo de bienes, por estrados o edictos, siempre que se trate de los siguientes:
 
-Depósitos bancarios, componentes de ahorro o inversión asociados a seguros de vida que no formen parte de la prima que haya de erogarse para el pago de dicho seguro, o cualquier otro depósito en moneda nacional o extranjera que se realicen en cualquier tipo de cuenta que tenga a su nombre el contribuyente en alguna de las entidades financieras o sociedades cooperativas de ahorro y préstamo;
+I. Depósitos bancarios, componentes de ahorro o inversión asociados a seguros de vida que no formen parte de la prima que haya de erogarse para el pago de dicho seguro, o cualquier otro depósito en moneda nacional o extranjera que se realicen en cualquier tipo de cuenta que tenga a su nombre el contribuyente en alguna de las entidades financieras o sociedades cooperativas de ahorro y préstamo;
 
-Acciones, bonos, cupones vencidos, valores mobiliarios y en general créditos de inmediato y fácil cobro a cargo de entidades o dependencias del Estado y Municipios y de instituciones o empresas de reconocida solvencia;
+II. Acciones, bonos, cupones vencidos, valores mobiliarios y en general créditos de inmediato y fácil cobro a cargo de entidades o dependencias del Estado y Municipios y de instituciones o empresas de reconocida solvencia;
 
-Bienes inmuebles; y
+III. Bienes inmuebles; y
 
-Bienes intangibles.
+IV. Bienes intangibles.
 
 Para tal efecto la autoridad fiscal previamente emitirá declaratoria de embargo en la que detallará los bienes afectados, misma que hará del conocimiento del deudor por estrados o por edictos, según corresponda.
 
@@ -3022,15 +3022,15 @@ El embargo podrá ampliarse en cualquier momento del procedimiento administrativ
 
 La persona con quien se entienda la diligencia de embargo, tendrá derecho a señalar los bienes en que éste se deba trabar, sujetándose al orden siguiente:
 
-Dinero, metales preciosos y depósitos bancarios.
+I. Dinero, metales preciosos y depósitos bancarios.
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 1995*
 
-Acciones, bonos, cupones vencidos, valores mobiliarios y en general créditos de inmediato y fácil cobro a cargo de entidades o dependencias de la Federación, Estados y Municipios y de instituciones o empresas de reconocida solvencia.
+II. Acciones, bonos, cupones vencidos, valores mobiliarios y en general créditos de inmediato y fácil cobro a cargo de entidades o dependencias de la Federación, Estados y Municipios y de instituciones o empresas de reconocida solvencia.
 
-Bienes muebles no comprendidos en las fracciones anteriores.
+III. Bienes muebles no comprendidos en las fracciones anteriores.
 
-Bienes inmuebles.
+IV. Bienes inmuebles.
 
 *ADICIONADO, P.O. 29 DE DICIEMBRE DE 1995*
 
@@ -3044,9 +3044,9 @@ En este caso, el deudor o la persona con quien se entienda la diligencia deberá
 
 El ejecutor podrá señalar bienes sin sujetarse al orden establecido en el artículo anterior, cuando la persona con quien se entienda la diligencia:
 
-No señale bienes suficientes a juicio del ejecutor o no haya seguido dicho orden al hacer el señalamiento.
+I. No señale bienes suficientes a juicio del ejecutor o no haya seguido dicho orden al hacer el señalamiento.
 
-Cuando teniendo el deudor otros bienes susceptibles de embargo, señale bienes ubicados fuera de la circunscripción de la autoridad fiscal; cuando reporten algún gravamen real o algún embargo anterior; sean de fácil descomposición, deterioro o materias inflamables.
+II. Cuando teniendo el deudor otros bienes susceptibles de embargo, señale bienes ubicados fuera de la circunscripción de la autoridad fiscal; cuando reporten algún gravamen real o algún embargo anterior; sean de fácil descomposición, deterioro o materias inflamables.
 
 ###### Artículo 95-A.
 
@@ -3086,17 +3086,17 @@ Una vez que el crédito fiscal quede firme, la autoridad fiscal procederá como 
 
 *REFORMADA, P.O. 31 DE JULIO DE 2025*
 
-Si la autoridad fiscal tiene inmovilizadas cuentas en entidades financieras o sociedades cooperativas de ahorro y préstamo, o de inversiones y valores, y el contribuyente no ofreció otra forma de garantía del interés fiscal suficiente antes de que el crédito fiscal quedara firme, la autoridad fiscal ordenará a la entidad financiera o sociedad cooperativa la transferencia de los recursos hasta por el monto del crédito fiscal, o hasta por el importe en que la garantía que haya ofrecido el contribuyente no alcance a cubrir el mismo. La entidad financiera o la sociedad cooperativa de ahorro y préstamo deberán informar a la Secretaría de Planeación, Finanzas y Administración, dentro de los tres días posteriores a la orden de transferencia, el monto transferido y acompañar el comprobante que acredite el traspaso de fondos a la cuenta de la Secretaría de Planeación, Finanzas y Administración;
+I. Si la autoridad fiscal tiene inmovilizadas cuentas en entidades financieras o sociedades cooperativas de ahorro y préstamo, o de inversiones y valores, y el contribuyente no ofreció otra forma de garantía del interés fiscal suficiente antes de que el crédito fiscal quedara firme, la autoridad fiscal ordenará a la entidad financiera o sociedad cooperativa la transferencia de los recursos hasta por el monto del crédito fiscal, o hasta por el importe en que la garantía que haya ofrecido el contribuyente no alcance a cubrir el mismo. La entidad financiera o la sociedad cooperativa de ahorro y préstamo deberán informar a la Secretaría de Planeación, Finanzas y Administración, dentro de los tres días posteriores a la orden de transferencia, el monto transferido y acompañar el comprobante que acredite el traspaso de fondos a la cuenta de la Secretaría de Planeación, Finanzas y Administración;
 
-Si cuando el crédito fiscal quede firme, el interés fiscal se encuentra garantizado en alguna forma distinta a las establecidas en las fracciones I y III del artículo 81 de este Código, la autoridad fiscal procederá a requerir al contribuyente para que efectúe el pago del crédito fiscal en el plazo de cinco días.
+II. Si cuando el crédito fiscal quede firme, el interés fiscal se encuentra garantizado en alguna forma distinta a las establecidas en las fracciones I y III del artículo 81 de este Código, la autoridad fiscal procederá a requerir al contribuyente para que efectúe el pago del crédito fiscal en el plazo de cinco días.
 
 *REFORMADO, P.O. 31 DE JULIO DE 2025*
 
 En caso de no efectuarlo, la autoridad fiscal podrá, indistintamente, hacer efectiva la garantía ofrecida, o proceder al embargo de cuentas en entidades financieras o sociedades cooperativas de ahorro y préstamo, procediendo en los términos del párrafo anterior, a la transferencia de los recursos respectivos. En este caso, una vez que la entidad financiera o la sociedad cooperativa de ahorro y préstamo informe a la Secretaría de Planeación, Finanzas y Administración haber transferido a ésta última los recursos suficientes para cubrir el crédito fiscal, la autoridad fiscal deberá proceder en un plazo máximo de tres días, a liberar la garantía otorgada por el contribuyente.
 
-Si cuando el crédito fiscal quede firme, el interés fiscal se encuentra garantizado en alguna de las formas establecidas en las fracciones I y III del artículo 81 de este Código, la autoridad fiscal procederá a hacer efectiva la garantía; y
+III. Si cuando el crédito fiscal quede firme, el interés fiscal se encuentra garantizado en alguna de las formas establecidas en las fracciones I y III del artículo 81 de este Código, la autoridad fiscal procederá a hacer efectiva la garantía; y
 
-Si cuando el crédito fiscal quede firme, el interés fiscal no se encuentra garantizado la autoridad fiscal podrá proceder a la inmovilización de cuentas y la trasferencia de recursos en los términos de la fracción I de este artículo.
+IV. Si cuando el crédito fiscal quede firme, el interés fiscal no se encuentra garantizado la autoridad fiscal podrá proceder a la inmovilización de cuentas y la trasferencia de recursos en los términos de la fracción I de este artículo.
 
 *REFORMADO, P.O. 31 DE JULIO DE 2025*
 
@@ -3106,23 +3106,23 @@ En cualquiera de los casos indicados en este artículo, si al transferirse el im
 
 Quedan exceptuados de embargo:
 
-El lecho cotidiano, vestidos y muebles de uso indispensable del deudor y de sus familiares y que no sean de lujo a juicio del ejecutor.
+I. El lecho cotidiano, vestidos y muebles de uso indispensable del deudor y de sus familiares y que no sean de lujo a juicio del ejecutor.
 
-Los instrumentos, utensilios y demás objetos necesarios para el arte, profesión, oficio o trabajo a que el deudor esté dedicado.
+II. Los instrumentos, utensilios y demás objetos necesarios para el arte, profesión, oficio o trabajo a que el deudor esté dedicado.
 
-Las maquinarias, enseres, y semovientes de las negociaciones, en cuanto fueren necesarios para su actividad ordinaria a juicio del ejecutor, pero podrán embargarse con la negociación en su totalidad si a ella están destinados.
+III. Las maquinarias, enseres, y semovientes de las negociaciones, en cuanto fueren necesarios para su actividad ordinaria a juicio del ejecutor, pero podrán embargarse con la negociación en su totalidad si a ella están destinados.
 
-Las mieses antes de la cosecha, pero no los derechos sobre las siembras.
+IV. Las mieses antes de la cosecha, pero no los derechos sobre las siembras.
 
-El derecho de usufructo, pero no los frutos de éste.
+V. El derecho de usufructo, pero no los frutos de éste.
 
-El patrimonio familiar.
+VI. El patrimonio familiar.
 
-Los sueldos y salarios.
+VII. Los sueldos y salarios.
 
-Las pensiones de cualquier tipo.
+VIII. Las pensiones de cualquier tipo.
 
-Los ejidos.
+IX. Los ejidos.
 
 ###### Artículo 96-A.
 
@@ -3156,15 +3156,15 @@ El depositario nombrado estará obligado:
 
 *REFORMADA, P.O. 1 DE AGOSTO DE 2022*
 
-A vigilar que los bienes embargados, se trasladen al lugar señalado para su depósito.
+I. A vigilar que los bienes embargados, se trasladen al lugar señalado para su depósito.
 
-A vigilar que los bienes embargados no sean distraídos para evadir el cumplimiento del crédito fiscal.
+II. A vigilar que los bienes embargados no sean distraídos para evadir el cumplimiento del crédito fiscal.
 
-A manifestar a la oficina su domicilio, así como los cambios que haga sobre el particular.
+III. A manifestar a la oficina su domicilio, así como los cambios que haga sobre el particular.
 
 *REFORMADA, P.O. 1 DE AGOSTO DE 2022*
 
-A remitir a la oficina ejecutora el inventario de bienes muebles e inmuebles objeto del embargo, así como los bienes muebles embargados.
+IV. A remitir a la oficina ejecutora el inventario de bienes muebles e inmuebles objeto del embargo, así como los bienes muebles embargados.
 
 *ADICIONADO, P.O. 1 DE AGOSTO DE 2022*
 
@@ -3186,11 +3186,11 @@ El interventor con cargo a la caja, tendrá las obligaciones siguientes:
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 1995*
 
-Recuperar el monto de crédito fiscal adeudado de los ingresos de la negociación intervenida, en un plazo que no excederá de seis meses, debiéndose cubrir cuando menos el 16 % del crédito fiscal durante el primer mes, después de separar las cantidades que correspondan por concepto de salarios.
+I. Recuperar el monto de crédito fiscal adeudado de los ingresos de la negociación intervenida, en un plazo que no excederá de seis meses, debiéndose cubrir cuando menos el 16 % del crédito fiscal durante el primer mes, después de separar las cantidades que correspondan por concepto de salarios.
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 1995*
 
-Retirar de la negociación intervenida el 10% de los ingresos en dinero, separando las cantidades que correspondan por concepto de salarios y demás créditos preferentes a que se refiere este Código, y enterarlos en la caja de la Oficina Ejecutora diariamente o a medida que efectúe la recaudación.
+II. Retirar de la negociación intervenida el 10% de los ingresos en dinero, separando las cantidades que correspondan por concepto de salarios y demás créditos preferentes a que se refiere este Código, y enterarlos en la caja de la Oficina Ejecutora diariamente o a medida que efectúe la recaudación.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2015*
 
@@ -3202,7 +3202,7 @@ Si las medidas a que se refiere el párrafo anterior no fueren acatadas, la Auto
 
 *ADICIONADA, P.O. 29 DE DICIEMBRE DE 1995*
 
-Rendir cuentas mensuales comprobadas a la Oficina Ejecutora.
+III. Rendir cuentas mensuales comprobadas a la Oficina Ejecutora.
 
 ###### Artículo 100-A.
 
@@ -3268,13 +3268,13 @@ La intervención se levantará cuando el crédito fiscal se hubiera satisfecho o
 
 La Autoridad Fiscal procederá al remate de los bienes embargados:
 
-A partir del día siguiente en que se hubiese fijado la base del remate.
+I. A partir del día siguiente en que se hubiese fijado la base del remate.
 
-En los casos de embargo precautorio, cuando los créditos se hagan exigibles y no se paguen al momento del requerimiento.
+II. En los casos de embargo precautorio, cuando los créditos se hagan exigibles y no se paguen al momento del requerimiento.
 
-Cuando el embargado no proponga comprador antes del día en que se finque el remate, se enajenen o adjudiquen los bienes a favor del erario estatal.
+III. Cuando el embargado no proponga comprador antes del día en que se finque el remate, se enajenen o adjudiquen los bienes a favor del erario estatal.
 
-Al quedar firme la resolución confirmatoria del acto impugnado, recaído en los medios de defensa que se hubieren hecho valer.
+IV. Al quedar firme la resolución confirmatoria del acto impugnado, recaído en los medios de defensa que se hubieren hecho valer.
 
 ###### Artículo 104.
 
@@ -3378,9 +3378,9 @@ Si el remate es subasta pública que se celebra en el local de la oficina ejecut
 
 El escrito en que se haga la postura si el remate es subasta pública celebrado en el local de la Autoridad Fiscal competente, deberá contener:
 
-Cuando se trate de personas físicas, el nombre, la nacionalidad y el domicilio del postor, y en su caso, la clave del registro federal de contribuyentes; tratándose de sociedades, el nombre o razón social, la fecha de constitución, la clave del Registro Federal de Contribuyentes y el domicilio social.
+I. Cuando se trate de personas físicas, el nombre, la nacionalidad y el domicilio del postor, y en su caso, la clave del registro federal de contribuyentes; tratándose de sociedades, el nombre o razón social, la fecha de constitución, la clave del Registro Federal de Contribuyentes y el domicilio social.
 
-La cantidad que se ofrezca.
+II. La cantidad que se ofrezca.
 
 ###### Artículo 114-A.
 
@@ -3388,15 +3388,15 @@ La cantidad que se ofrezca.
 
 En el supuesto de que el remate sea en subasta pública a través de medios electrónicos, el documento digital en que se haga la postura, deberá contener los siguientes datos:
 
-Cuando se trate de personas físicas, el nombre, la nacionalidad y el domicilio del postor y, en su caso, la clave del Registro Federal de Contribuyentes; tratándose de sociedades, el nombre o razón social, la fecha de constitución, la clave del Registro Federal de Contribuyentes en su caso y el domicilio social.
+I. Cuando se trate de personas físicas, el nombre, la nacionalidad y el domicilio del postor y, en su caso, la clave del Registro Federal de Contribuyentes; tratándose de sociedades, el nombre o razón social, la fecha de constitución, la clave del Registro Federal de Contribuyentes en su caso y el domicilio social.
 
-La cantidad que se ofrezca.
+II. La cantidad que se ofrezca.
 
-El número de cuenta bancaria y nombre de la institución de crédito en la que se reintegrarán, en su caso, las cantidades que se hubieran dado en depósito.
+III. El número de cuenta bancaria y nombre de la institución de crédito en la que se reintegrarán, en su caso, las cantidades que se hubieran dado en depósito.
 
-La dirección de correo electrónico y el domicilio para oír y recibir notificaciones.
+IV. La dirección de correo electrónico y el domicilio para oír y recibir notificaciones.
 
-El monto y número de transferencia electrónica de fondos que haya realizado.
+V. El monto y número de transferencia electrónica de fondos que haya realizado.
 
 ###### Artículo 114-B.
 
@@ -3520,11 +3520,11 @@ Queda prohibido adquirir los bienes objeto de un remate, por sí o por medio de 
 
 El fisco estatal tendrá preferencia para adjudicarse, en cualquier almoneda, los bienes ofrecidos en remate:
 
-A falta de postores.
+I. A falta de postores.
 
-A falta de pujas.
+II. A falta de pujas.
 
-En caso de postura o pujas iguales.
+III. En caso de postura o pujas iguales.
 
 *DEROGADO ÚLTIMO PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2015*
 
@@ -3548,11 +3548,11 @@ Cuando la adjudicación de los bienes se deba inscribir en el Registro Público 
 
 Los bienes embargados podrán enajenarse fuera de remate, cuando:
 
-El embargado proponga comprador antes del día en que se finque el remate, se enajenen o adjudiquen los bienes a favor del fisco, siempre que el precio en que se vendan cubra el valor que se haya señalado a los bienes embargados.
+I. El embargado proponga comprador antes del día en que se finque el remate, se enajenen o adjudiquen los bienes a favor del fisco, siempre que el precio en que se vendan cubra el valor que se haya señalado a los bienes embargados.
 
-Se trate de bienes de fácil descomposición o deterioro, o de materiales inflamables, siempre que en la localidad no se puedan guardar o depositar en lugares apropiados para su conservación.
+II. Se trate de bienes de fácil descomposición o deterioro, o de materiales inflamables, siempre que en la localidad no se puedan guardar o depositar en lugares apropiados para su conservación.
 
-Se trate de bienes que habiendo salido a remate primera almoneda no se hubieran presentado postores.
+III. Se trate de bienes que habiendo salido a remate primera almoneda no se hubieran presentado postores.
 
 ###### Artículo 125.
 
@@ -3584,13 +3584,13 @@ Una vez transcurrido un año contado a partir de la fecha en que los excedentes 
 
 Causarán abandono en favor del fisco estatal los bienes embargados por las autoridades fiscales, en los siguientes casos:
 
-Cuando habiendo sido enajenados o adjudicados los bienes al adquirente no se retiren del lugar en que se encuentren, dentro de dos meses contados a partir de la fecha en que se pongan a su disposición.
+I. Cuando habiendo sido enajenados o adjudicados los bienes al adquirente no se retiren del lugar en que se encuentren, dentro de dos meses contados a partir de la fecha en que se pongan a su disposición.
 
-Cuando el embargado efectúe el pago del crédito fiscal u obtenga resolución o sentencia favorable que ordene su devolución derivada de la interposición de algún medio de defensa antes de que se hubieran rematado, enajenado o adjudicado los bienes y no los retire del lugar en que se encuentren dentro de dos meses contados a partir de la fecha en que se pongan a disposición del interesado.
+II. Cuando el embargado efectúe el pago del crédito fiscal u obtenga resolución o sentencia favorable que ordene su devolución derivada de la interposición de algún medio de defensa antes de que se hubieran rematado, enajenado o adjudicado los bienes y no los retire del lugar en que se encuentren dentro de dos meses contados a partir de la fecha en que se pongan a disposición del interesado.
 
-Cuando se trate de bienes muebles que no hubieren sido rematados después de transcurridos dieciocho meses de practicado el embargo y respecto de los cuales no se hubiere interpuesto ningún medio de defensa.
+III. Cuando se trate de bienes muebles que no hubieren sido rematados después de transcurridos dieciocho meses de practicado el embargo y respecto de los cuales no se hubiere interpuesto ningún medio de defensa.
 
-Cuando se trate de bienes que por cualquier circunstancia se encuentren en depósito o en poder de la autoridad y los propietarios de los mismos no los retiren dentro de dos meses contados a partir de la fecha en que se pongan a su disposición.
+IV. Cuando se trate de bienes que por cualquier circunstancia se encuentren en depósito o en poder de la autoridad y los propietarios de los mismos no los retiren dentro de dos meses contados a partir de la fecha en que se pongan a su disposición.
 
 Se entenderá que los bienes se encuentran a disposición del interesado, a partir del día siguiente a aquél en que se le notifique la resolución correspondiente.
 
@@ -3618,23 +3618,23 @@ El recurso de revocación procederá contra:
 
 *ADICIONADA, P.O. 27 DE FEBRERO DE 2004*
 
-Las resoluciones definitivas dictadas por Autoridades Fiscales del Estado que:
+I. Las resoluciones definitivas dictadas por Autoridades Fiscales del Estado que:
 
-Determinen contribuciones, accesorios o aprovechamientos.
+a) Determinen contribuciones, accesorios o aprovechamientos.
 
-Nieguen la devolución de cantidades que procedan conforme a la Ley.
+b) Nieguen la devolución de cantidades que procedan conforme a la Ley.
 
 *ADICIONADA, P.O. 27 DE FEBRERO DE 2004*
 
-Los actos de Autoridades Fiscales que:
+II. Los actos de Autoridades Fiscales que:
 
-Exijan el pago de créditos fiscales, cuando se alegue que éstos se han extinguido o que su monto real es inferior al exigido, siempre que el cobro en exceso sea imputable a la autoridad ejecutora o se refiera a recargos, gastos de ejecución o a la indemnización a que se refiere el artículo 35 de este Código.
+a) Exijan el pago de créditos fiscales, cuando se alegue que éstos se han extinguido o que su monto real es inferior al exigido, siempre que el cobro en exceso sea imputable a la autoridad ejecutora o se refiera a recargos, gastos de ejecución o a la indemnización a que se refiere el artículo 35 de este Código.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2007*
 
-Se dicten en el procedimiento administrativo de ejecución, cuando se alegue que éste no se ha ajustado a la Ley, en términos de lo dispuesto en el artículo 129-A, o cuando los actos de ejecución se materialicen sobre bienes exceptuados de embargo o sean actos de imposible reparación material.
+b) Se dicten en el procedimiento administrativo de ejecución, cuando se alegue que éste no se ha ajustado a la Ley, en términos de lo dispuesto en el artículo 129-A, o cuando los actos de ejecución se materialicen sobre bienes exceptuados de embargo o sean actos de imposible reparación material.
 
-Determinen el valor de los bienes embargados a que se refiere el artículo 106 de este Código.
+c) Determinen el valor de los bienes embargados a que se refiere el artículo 106 de este Código.
 
 ###### Artículo 129 A.
 
@@ -3680,21 +3680,21 @@ La tramitación del recurso administrativo de revocación se sujetará además d
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-Deberá formularse por escrito, señalando el nombre del recurrente, domicilio para recibir notificaciones ubicado en la circunscripción territorial del Estado de Puebla y el Registro Estatal de Contribuyentes que le corresponda;
+I. Deberá formularse por escrito, señalando el nombre del recurrente, domicilio para recibir notificaciones ubicado en la circunscripción territorial del Estado de Puebla y el Registro Estatal de Contribuyentes que le corresponda;
 
-Señalar la resolución o procedimiento que se impugna.
+II. Señalar la resolución o procedimiento que se impugna.
 
-Señalar los agravios que le causa el acto impugnado.
+III. Señalar los agravios que le causa el acto impugnado.
 
-Acompañar las pruebas y mencionar los hechos controvertidos de que se trate.
+IV. Acompañar las pruebas y mencionar los hechos controvertidos de que se trate.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2015*
 
-Los documentos que acrediten su personalidad cuando actúe a nombre de otro o de personas morales, o en los que conste que ésta ya hubiera sido reconocida por la autoridad fiscal que emitió el acto o resolución impugnada.
+V. Los documentos que acrediten su personalidad cuando actúe a nombre de otro o de personas morales, o en los que conste que ésta ya hubiera sido reconocida por la autoridad fiscal que emitió el acto o resolución impugnada.
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2006*
 
-Acompañar copia del documento en que conste el acto impugnado; así como de las constancias de notificación de éste, excepto cuando el promovente declare bajo protesta de decir verdad que no recibió constancia o cuando la notificación se haya practicado por correo certificado con acuse de recibo o se trate de negativa ficta. Si la notificación se realizó por edictos o estrados, deberá señalar la fecha de la última publicación y el medio en que ésta se hizo.
+VI. Acompañar copia del documento en que conste el acto impugnado; así como de las constancias de notificación de éste, excepto cuando el promovente declare bajo protesta de decir verdad que no recibió constancia o cuando la notificación se haya practicado por correo certificado con acuse de recibo o se trate de negativa ficta. Si la notificación se realizó por edictos o estrados, deberá señalar la fecha de la última publicación y el medio en que ésta se hizo.
 
 *DEROGADO ÚLTIMO PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2012*
 
@@ -3726,19 +3726,19 @@ Si dentro de dicho término no se cumplen los requisitos a que se refieren las f
 
 Es improcedente el recurso administrativo de revocación, cuando se haga valer contra actos administrativos:
 
-Que no afecten el interés jurídico del recurrente.
+I. Que no afecten el interés jurídico del recurrente.
 
-Que sean resoluciones dictadas en recurso administrativo o en cumplimiento de éstas o de sentencias.
+II. Que sean resoluciones dictadas en recurso administrativo o en cumplimiento de éstas o de sentencias.
 
-Que se hayan consentido, entendiéndose por consentimiento el de aquellos contra los que no se promovió el recurso en el plazo señalado al efecto.
+III. Que se hayan consentido, entendiéndose por consentimiento el de aquellos contra los que no se promovió el recurso en el plazo señalado al efecto.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2011*
 
-Que ya hayan sido impugnados a través del presente recurso u otro medio de defensa diferente o bien, sean conexos a otros que hayan sido impugnados.
+IV. Que ya hayan sido impugnados a través del presente recurso u otro medio de defensa diferente o bien, sean conexos a otros que hayan sido impugnados.
 
 *ADICIONADA, P.O. 3 DE DICIEMBRE DE 1991*
 
-Si son revocados los actos por la autoridad.
+V. Si son revocados los actos por la autoridad.
 
 ###### Artículo 134 -A.
 
@@ -3746,19 +3746,19 @@ Si son revocados los actos por la autoridad.
 
 Procede el sobreseimiento en los casos siguientes:
 
-Cuando el promovente se desista expresamente de su recurso.
+I. Cuando el promovente se desista expresamente de su recurso.
 
-Cuando durante el procedimiento en que se substancie el recurso administrativo sobrevenga alguna de las causas de improcedencia a que se refiere el artículo 134 de este Código.
+II. Cuando durante el procedimiento en que se substancie el recurso administrativo sobrevenga alguna de las causas de improcedencia a que se refiere el artículo 134 de este Código.
 
-Cuando de las constancias que obren en el expediente administrativo quede demostrado que no existe el acto o resolución impugnados.
+III. Cuando de las constancias que obren en el expediente administrativo quede demostrado que no existe el acto o resolución impugnados.
 
-Cuando hayan cesado los efectos del acto o resolución impugnados.
+IV. Cuando hayan cesado los efectos del acto o resolución impugnados.
 
-(DEROGADA, P.O. 29 DE DICIEMBRE DE 2017)
+V. (DEROGADA, P.O. 29 DE DICIEMBRE DE 2017)
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2006*
 
-En los demás casos en que la improcedencia resulte de alguna disposición de este Código o de una ley fiscal.
+VI. En los demás casos en que la improcedencia resulte de alguna disposición de este Código o de una ley fiscal.
 
 ###### Artículo 135.
 
@@ -3794,17 +3794,17 @@ La resolución que ponga fin al recurso podrá:
 
 *REFORMADA, P.O. 9 DE DICIEMBRE DE 1998*
 
-Desecharlo por improcedente, tenerlo por no interpuesto o sobreseerlo, en su caso.
+I. Desecharlo por improcedente, tenerlo por no interpuesto o sobreseerlo, en su caso.
 
-Confirmar el acto impugnado.
+II. Confirmar el acto impugnado.
 
-Mandar reponer el procedimiento administrativo.
+III. Mandar reponer el procedimiento administrativo.
 
-Dejar sin efectos el acto impugnado.
+IV. Dejar sin efectos el acto impugnado.
 
 *REFORMADA, P.O. 3 DE DICIEMBRE DE 1991*
 
-Modificar el acto impugnado o dictar uno nuevo que lo sustituya, cuando el recurso interpuesto sea total o parcialmente resuelto a favor del recurrente.
+V. Modificar el acto impugnado o dictar uno nuevo que lo sustituya, cuando el recurso interpuesto sea total o parcialmente resuelto a favor del recurrente.
 
 ###### Artículo 139.
 
@@ -3814,19 +3814,19 @@ Se dejará sin efectos el acto impugnado, cuando se demuestre la existencia de a
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2006*
 
-Incompetencia del funcionario que lo haya dictado u ordenado, o tramitado el procedimiento del que deriva dicho acto;
+I. Incompetencia del funcionario que lo haya dictado u ordenado, o tramitado el procedimiento del que deriva dicho acto;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2006*
 
-Omisión de los requisitos formales o vicios del procedimiento, que afecten las defensas del particular y trasciendan al sentido de la resolución, inclusive la ausencia de fundamentación o motivación, en su caso;
+II. Omisión de los requisitos formales o vicios del procedimiento, que afecten las defensas del particular y trasciendan al sentido de la resolución, inclusive la ausencia de fundamentación o motivación, en su caso;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2006*
 
-Si los hechos que lo motivaron no se realizaron, fueron distintos o se apreciaron en forma equívoca o bien se dictó en contravención de las disposiciones aplicadas o dejó de aplicar las debidas, en cuanto al fondo del asunto;
+III. Si los hechos que lo motivaron no se realizaron, fueron distintos o se apreciaron en forma equívoca o bien se dictó en contravención de las disposiciones aplicadas o dejó de aplicar las debidas, en cuanto al fondo del asunto;
 
 *ADICIONADA, P.O. 17 DE DICIEMBRE DE 1993*
 
-Cuando la resolución administrativa dictada en ejercicio de facultades discrecionales no corresponda a los fines para los cuales la Ley confiera dichas facultades.
+IV. Cuando la resolución administrativa dictada en ejercicio de facultades discrecionales no corresponda a los fines para los cuales la Ley confiera dichas facultades.
 
 *DEROGADO ULTIMO PÁRRAFO, P.O. 18 DE DICIEMBRE DE 2006*
 
@@ -3836,13 +3836,13 @@ Cuando la resolución administrativa dictada en ejercicio de facultades discreci
 
 Cuando la resolución recaída al recurso de revocación deje sin efectos el acto impugnado, la autoridad emisora del mismo o cualquiera otra autoridad facultada para ello, estará obligada a dar cumplimiento a aquélla, conforme a lo siguiente:
 
-Si la causa que provocó su revocación tiene su origen en vicios de forma, éstos se pueden reponer subsanando aquellos vicios que produjeron su revocación;
+I. Si la causa que provocó su revocación tiene su origen en vicios de forma, éstos se pueden reponer subsanando aquellos vicios que produjeron su revocación;
 
-Si se revoca por vicios del procedimiento, éste puede reanudarse reponiendo el acto viciado y a partir del mismo;
+II. Si se revoca por vicios del procedimiento, éste puede reanudarse reponiendo el acto viciado y a partir del mismo;
 
-Si la autoridad tiene facultades discrecionales para iniciar el procedimiento o para dictar un nuevo acto o resolución en relación con dicho procedimiento, podrá abstenerse de reponerlo, siempre que no afecte al particular que obtuvo la revocación del acto o resolución impugnada; y
+III. Si la autoridad tiene facultades discrecionales para iniciar el procedimiento o para dictar un nuevo acto o resolución en relación con dicho procedimiento, podrá abstenerse de reponerlo, siempre que no afecte al particular que obtuvo la revocación del acto o resolución impugnada; y
 
-Cuando la resolución impugnada esté viciada en cuanto al fondo, la autoridad no podrá dictar una nueva resolución sobre los mismos hechos.
+IV. Cuando la resolución impugnada esté viciada en cuanto al fondo, la autoridad no podrá dictar una nueva resolución sobre los mismos hechos.
 
 Los efectos que establece este artículo se producirán sin que sea necesario que la resolución del recurso lo establezca, aun cuando la misma revoque el acto o resolución impugnada sin señalar efectos, salvo lo dispuesto en la fracción IV, en que la resolución deberá precisar los efectos que le permitan volver a dictar el acto de que se trate.
 

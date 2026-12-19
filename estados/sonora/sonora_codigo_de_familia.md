@@ -160,37 +160,37 @@ Son impedimentos para celebrar el contrato de matrimonio y pueden ser denunciado
 
 *REFORMADA, B.O. 21 DE ENERO DE 2019*
 
-La edad menor a dieciocho años en la mujer y en el varón.
+I. La edad menor a dieciocho años en la mujer y en el varón.
 
-(DEROGADA, B.O. 21 DE ENERO DE 2019)
+II. (DEROGADA, B.O. 21 DE ENERO DE 2019)
 
-El parentesco por consanguinidad legítima o natural, sin limitación de grado en línea recta, ascendente o descendente. En la línea colateral igual, el impedimento se extiende a los hermanos y medios hermanos;
+III. El parentesco por consanguinidad legítima o natural, sin limitación de grado en línea recta, ascendente o descendente. En la línea colateral igual, el impedimento se extiende a los hermanos y medios hermanos;
 
-El parentesco por afinidad en línea recta, ascendente o descendente, sin limitación alguna, habido entre los contrayentes;
+IV. El parentesco por afinidad en línea recta, ascendente o descendente, sin limitación alguna, habido entre los contrayentes;
 
-El parentesco civil existente o habido entre los contrayentes, así como entre los ascendientes y descendientes del padre o padres adoptivos;
+V. El parentesco civil existente o habido entre los contrayentes, así como entre los ascendientes y descendientes del padre o padres adoptivos;
 
-La fuerza o miedo graves. En caso de rapto, subsiste el impedimento entre el raptor y la raptada, mientras ésta no sea restituida a lugar seguro, donde libremente pueda manifestar su voluntad;
+VI. La fuerza o miedo graves. En caso de rapto, subsiste el impedimento entre el raptor y la raptada, mientras ésta no sea restituida a lugar seguro, donde libremente pueda manifestar su voluntad;
 
-La embriaguez habitual y el uso indebido y persistente de drogas; la impotencia incurable para la cópula o cualquier enfermedad incurable, que sea además contagiosa o hereditaria;
-
-*REFORMADA, B.O. 1 DE MARZO DE 2011*
-
-La incapacidad mental manifiesta o declarada judicialmente de alguno de los cónyuges que impida al sujeto conocer y dirigir su conducta;
+VII. La embriaguez habitual y el uso indebido y persistente de drogas; la impotencia incurable para la cópula o cualquier enfermedad incurable, que sea además contagiosa o hereditaria;
 
 *REFORMADA, B.O. 1 DE MARZO DE 2011*
 
-El matrimonio subsistente con persona distinta a aquélla con quien se pretende contraer;
+VIII. La incapacidad mental manifiesta o declarada judicialmente de alguno de los cónyuges que impida al sujeto conocer y dirigir su conducta;
 
 *REFORMADA, B.O. 1 DE MARZO DE 2011*
 
-La tutela vigente al momento de celebrar el matrimonio, entre el tutor y el pupilo menor;
+IX. El matrimonio subsistente con persona distinta a aquélla con quien se pretende contraer;
+
+*REFORMADA, B.O. 1 DE MARZO DE 2011*
+
+X. La tutela vigente al momento de celebrar el matrimonio, entre el tutor y el pupilo menor;
 
 Si el matrimonio se celebrare en contravención de lo dispuesto en la primera parte de esta fracción, el Juez nombrará inmediatamente un tutor interino que reciba los bienes y los administre; y
 
 *ADICIONADA, B.O. 1 DE MARZO DE 2011*
 
-El atentado contra la vida de alguno de los casados para contraer matrimonio con el que quede libre.
+XI. El atentado contra la vida de alguno de los casados para contraer matrimonio con el que quede libre.
 
 *DEROGADO TERCER PÁRRAFO, B.O. 21 DE ENERO DE 2019*
 
@@ -380,23 +380,23 @@ En los supuestos del artículo 51 de este Código, cualquier modificación poste
 
 Las capitulaciones matrimoniales donde se establezca la sociedad conyugal convencional, deben contener:
 
-La lista detallada de los bienes inmuebles que cada consorte posea, con expresión de su valor catastral y de los gravámenes que reporten;
+I. La lista detallada de los bienes inmuebles que cada consorte posea, con expresión de su valor catastral y de los gravámenes que reporten;
 
-La identificación de los bienes muebles, depósitos, derechos o créditos que cada consorte posee al momento de constituir la sociedad;
+II. La identificación de los bienes muebles, depósitos, derechos o créditos que cada consorte posee al momento de constituir la sociedad;
 
-Nota pormenorizada de las deudas que tenga cada esposo al celebrar el matrimonio, expresando si la sociedad ha de responder de ellas o únicamente de las que se contraigan durante el matrimonio, ya sea por ambos consortes o por cualquiera de ellos, incluyendo las obligaciones alimentarias previas;
+III. Nota pormenorizada de las deudas que tenga cada esposo al celebrar el matrimonio, expresando si la sociedad ha de responder de ellas o únicamente de las que se contraigan durante el matrimonio, ya sea por ambos consortes o por cualquiera de ellos, incluyendo las obligaciones alimentarias previas;
 
-La declaración expresa de si la sociedad conyugal ha de comprender todo o parte de los bienes propiedad de los consortes, o solamente sus productos. En uno y en otro caso, se determinará con toda claridad cuáles bienes o qué porcentaje de sus productos corresponderá a cada cónyuge;
+IV. La declaración expresa de si la sociedad conyugal ha de comprender todo o parte de los bienes propiedad de los consortes, o solamente sus productos. En uno y en otro caso, se determinará con toda claridad cuáles bienes o qué porcentaje de sus productos corresponderá a cada cónyuge;
 
-La declaración de si el producto del trabajo de cada consorte corresponderá exclusivamente al que lo realice, o si debe formar parte de la sociedad y en qué proporción;
+V. La declaración de si el producto del trabajo de cada consorte corresponderá exclusivamente al que lo realice, o si debe formar parte de la sociedad y en qué proporción;
 
 *REFORMADA, B.O. 1 DE MARZO DE 2011*
 
-La declaración terminante acerca de quién debe ser administrador de la sociedad, expresándose con claridad las facultades que se les conceden, observando las disposiciones del artículo 2831 del Código Civil para el Estado de Sonora;
+VI. La declaración terminante acerca de quién debe ser administrador de la sociedad, expresándose con claridad las facultades que se les conceden, observando las disposiciones del artículo 2831 del Código Civil para el Estado de Sonora;
 
-La declaración acerca de si los bienes futuros que adquieran los cónyuges durante el matrimonio, habrán de pertenecer exclusivamente al adquirente, o si deben repartirse entre ellos y en qué proporción; y
+VII. La declaración acerca de si los bienes futuros que adquieran los cónyuges durante el matrimonio, habrán de pertenecer exclusivamente al adquirente, o si deben repartirse entre ellos y en qué proporción; y
 
-Las bases para liquidar la sociedad.
+VIII. Las bases para liquidar la sociedad.
 
 ###### Artículo 58.
 
@@ -412,19 +412,19 @@ Por lo tanto, la propiedad, administración y liquidación de los bienes adquiri
 
 En caso de que las capitulaciones matrimoniales sean omisas en todos o alguno de los puntos señalados, se entenderá que son propios de cada cónyuge:
 
-Los bienes de que era dueño al tiempo de celebrarse el matrimonio, así como los que poseía antes de éste si los adquiere por prescripción durante la vigencia de la sociedad;
+I. Los bienes de que era dueño al tiempo de celebrarse el matrimonio, así como los que poseía antes de éste si los adquiere por prescripción durante la vigencia de la sociedad;
 
-Los que adquiera cada cónyuge por donación de cualquier especie, herencia o legado constituido exclusivamente en su favor, así como los bienes de fortuna;
+II. Los que adquiera cada cónyuge por donación de cualquier especie, herencia o legado constituido exclusivamente en su favor, así como los bienes de fortuna;
 
-Los créditos o derechos que hayan adquirido por título propio anterior al matrimonio, aunque el importe se haya cubierto después de su celebración;
+III. Los créditos o derechos que hayan adquirido por título propio anterior al matrimonio, aunque el importe se haya cubierto después de su celebración;
 
-Los bienes adquiridos por permuta de bienes propios o con el precio obtenido de su venta;
+IV. Los bienes adquiridos por permuta de bienes propios o con el precio obtenido de su venta;
 
-Los que se adquieran por consolidación de la propiedad y el usufructo;
+V. Los que se adquieran por consolidación de la propiedad y el usufructo;
 
-Los derechos de autor o de propiedad industrial que pertenezcan a uno de los cónyuges; y
+VI. Los derechos de autor o de propiedad industrial que pertenezcan a uno de los cónyuges; y
 
-Los objetos de uso personal.
+VII. Los objetos de uso personal.
 
 ###### Artículo 61.
 
@@ -432,23 +432,23 @@ Los objetos de uso personal.
 
 Forman parte del fondo social, a menos que en las capitulaciones se acuerde otra cosa:
 
-Todos los bienes adquiridos por cualquiera de los cónyuges en el ejercicio de su profesión, trabajo o actividad lícita;
+I. Todos los bienes adquiridos por cualquiera de los cónyuges en el ejercicio de su profesión, trabajo o actividad lícita;
 
-La herencia, legado o donación hechos en favor de ambos cónyuges sin designación de parte;
+II. La herencia, legado o donación hechos en favor de ambos cónyuges sin designación de parte;
 
-Los frutos, accesiones, rentas o intereses percibidos o devengados durante la vigencia de la sociedad, procedente de los bienes comunes o propios de cada cónyuge;
+III. Los frutos, accesiones, rentas o intereses percibidos o devengados durante la vigencia de la sociedad, procedente de los bienes comunes o propios de cada cónyuge;
 
-El precio sacado de la masa social para que un cónyuge adquiera o pague bienes cuyo título sea anterior al matrimonio;
+IV. El precio sacado de la masa social para que un cónyuge adquiera o pague bienes cuyo título sea anterior al matrimonio;
 
-El costo de cualquier mejora o reparación hecha en finca propia, o el importe de los impuestos prediales pagados con fondos sociales, a menos que sus rentas o frutos ingresen a la sociedad como gananciales;
+V. El costo de cualquier mejora o reparación hecha en finca propia, o el importe de los impuestos prediales pagados con fondos sociales, a menos que sus rentas o frutos ingresen a la sociedad como gananciales;
 
-El importe de las obligaciones familiares de uno de los cónyuges, anteriores al matrimonio, salvo cuando los salarios y las rentas o frutos de los bienes del deudor entren como gananciales de la sociedad;
+VI. El importe de las obligaciones familiares de uno de los cónyuges, anteriores al matrimonio, salvo cuando los salarios y las rentas o frutos de los bienes del deudor entren como gananciales de la sociedad;
 
-El exceso o diferencia de precio cubierto por la sociedad, en la permuta o adquisición de bienes que se realice con el precio obtenido de la enajenación de bienes propios de uno de los cónyuges;
+VII. El exceso o diferencia de precio cubierto por la sociedad, en la permuta o adquisición de bienes que se realice con el precio obtenido de la enajenación de bienes propios de uno de los cónyuges;
 
-Los bienes adquiridos durante la sociedad a costa del caudal común, aunque aparezca como adquirente uno sólo de los consortes; y
+VIII. Los bienes adquiridos durante la sociedad a costa del caudal común, aunque aparezca como adquirente uno sólo de los consortes; y
 
-Los beneficios o regalías derivados de los derechos de autor o de la propiedad industrial, aunque se hayan constituido o producido antes del matrimonio, pero sólo mientras dure la unión.
+IX. Los beneficios o regalías derivados de los derechos de autor o de la propiedad industrial, aunque se hayan constituido o producido antes del matrimonio, pero sólo mientras dure la unión.
 
 ###### Artículo 62.
 
@@ -524,13 +524,13 @@ Al iniciarse el procedimiento respectivo, cesarán para los cónyuges los efecto
 
 No son carga de la sociedad, sino de cada cónyuge y sólo pueden afectar los bienes propios o la parte de sus gananciales:
 
-Las deudas de cada cónyuge anteriores al matrimonio, a menos que el otro estuviese personalmente obligado o se hubieran contraído en provecho común. Si no consta en forma auténtica la fecha o época en que fue contraída la obligación, se presumirá que es posterior a la celebración del matrimonio;
+I. Las deudas de cada cónyuge anteriores al matrimonio, a menos que el otro estuviese personalmente obligado o se hubieran contraído en provecho común. Si no consta en forma auténtica la fecha o época en que fue contraída la obligación, se presumirá que es posterior a la celebración del matrimonio;
 
-La reparación del daño proveniente de delito o de algún hecho ilícito o moralmente reprobable, aunque no esté penado por la ley, así como las multas en materia penal o por infracciones administrativas;
+II. La reparación del daño proveniente de delito o de algún hecho ilícito o moralmente reprobable, aunque no esté penado por la ley, así como las multas en materia penal o por infracciones administrativas;
 
-Las deudas que graven los bienes propios de los cónyuges, a menos que se hayan contraído en beneficio del fondo social, o que se trate de gastos de conservación o de impuestos prediales, cuando las rentas o frutos hayan entrado al patrimonio de la sociedad; y
+III. Las deudas que graven los bienes propios de los cónyuges, a menos que se hayan contraído en beneficio del fondo social, o que se trate de gastos de conservación o de impuestos prediales, cuando las rentas o frutos hayan entrado al patrimonio de la sociedad; y
 
-Las deudas contraídas por uno de los cónyuges durante la vigencia de la sociedad pero sin la autorización del otro, siempre que se trate de bienes o servicios suntuarios que no puedan ser racionalmente considerados dentro de las obligaciones familiares.
+IV. Las deudas contraídas por uno de los cónyuges durante la vigencia de la sociedad pero sin la autorización del otro, siempre que se trate de bienes o servicios suntuarios que no puedan ser racionalmente considerados dentro de las obligaciones familiares.
 
 ###### Artículo 77.
 
@@ -558,11 +558,11 @@ Antes de disolver la sociedad se procederá a formar inventario en el que no se 
 
 Para hacer la liquidación deben identificarse y valorarse los bienes existentes y traerse a colación, como créditos de la sociedad, no sólo los derechos contra terceros, sino también:
 
-Las cantidades pagadas por el fondo social para cubrir obligaciones exclusivas de uno de los cónyuges; y
+I. Las cantidades pagadas por el fondo social para cubrir obligaciones exclusivas de uno de los cónyuges; y
 
 *REFORMADA, B.O. 1 DE MARZO DE 2011*
 
-El importe de las enajenaciones o cualquier disposición realizada por el administrador, en operaciones fraudulentas contra la sociedad.
+II. El importe de las enajenaciones o cualquier disposición realizada por el administrador, en operaciones fraudulentas contra la sociedad.
 
 ###### Artículo 83.
 
@@ -662,11 +662,11 @@ El matrimonio inexistente o nulo no producirá efectos como acto, pero sí como 
 
 Será inexistente el matrimonio en los siguientes casos:
 
-Cuando el acta respectiva no contenga una declaración de voluntad para celebrar el matrimonio;
+I. Cuando el acta respectiva no contenga una declaración de voluntad para celebrar el matrimonio;
 
-Cuando falte el objeto del mismo o este sea imposible, y
+II. Cuando falte el objeto del mismo o este sea imposible, y
 
-Cuando se realice ante funcionarios no autorizados o sin las solemnidades propias del acto jurídico matrimonial.
+III. Cuando se realice ante funcionarios no autorizados o sin las solemnidades propias del acto jurídico matrimonial.
 
 ###### Artículo 100.
 
@@ -698,15 +698,15 @@ La falta de solemnidad en el matrimonio sólo opera como causal de inexistencia,
 
 Son causas de nulidad del matrimonio:
 
-El error acerca de la persona con quien se contrae, cuando entendiendo un cónyuge que ha celebrado matrimonio con persona determinada lo contrae con otra;
+I. El error acerca de la persona con quien se contrae, cuando entendiendo un cónyuge que ha celebrado matrimonio con persona determinada lo contrae con otra;
 
-La violencia física o moral. En caso de rapto, subsiste el impedimento entre el raptor y la raptada, mientras ésta no sea restituida a lugar seguro, donde libremente puede manifestar su voluntad;
+II. La violencia física o moral. En caso de rapto, subsiste el impedimento entre el raptor y la raptada, mientras ésta no sea restituida a lugar seguro, donde libremente puede manifestar su voluntad;
 
-Que el matrimonio se haya celebrado concurriendo alguno de los impedimentos previstos en el artículo 22 de este código; y
+III. Que el matrimonio se haya celebrado concurriendo alguno de los impedimentos previstos en el artículo 22 de este código; y
 
 *REFORMADA, B.O. 1 DE MARZO DE 2011*
 
-Que se haya celebrado en contravención a lo dispuesto en los artículos 189, 190, 192, 194 y 195 del Código Civil para el Estado de Sonora.
+IV. Que se haya celebrado en contravención a lo dispuesto en los artículos 189, 190, 192, 194 y 195 del Código Civil para el Estado de Sonora.
 
 ###### Artículo 106.
 
@@ -720,11 +720,11 @@ La violencia física o la moral serán causa de nulidad del matrimonio, si concu
 
 *REFORMADA, B.O. 1 DE MARZO DE 2011*
 
-Que pongan en peligro la vida, la salud, la honra, la libertad o una parte considerable de los bienes;
+I. Que pongan en peligro la vida, la salud, la honra, la libertad o una parte considerable de los bienes;
 
-Que haya sido hecha al cónyuge, ascendientes, descendientes o parientes colaterales hasta el tercer grado; y
+II. Que haya sido hecha al cónyuge, ascendientes, descendientes o parientes colaterales hasta el tercer grado; y
 
-Que haya subsistido al tiempo de celebrarse el matrimonio.
+III. Que haya subsistido al tiempo de celebrarse el matrimonio.
 
 La acción que nace de esta causa de nulidad sólo puede deducirse por el cónyuge agraviado, dentro de sesenta días desde la fecha en que cesó la violencia o intimidación.
 
@@ -866,11 +866,11 @@ En los juicios sobre nulidad de matrimonio se procederá a la división de los b
 
 Declarada la nulidad del matrimonio, se observarán respecto de las donaciones las reglas siguientes:
 
-Las antenupciales hechas por un tercero a los cónyuges, podrán ser revocadas en el término de tres años;
+I. Las antenupciales hechas por un tercero a los cónyuges, podrán ser revocadas en el término de tres años;
 
-Las hechas recíprocamente por los cónyuges durante el matrimonio quedarán firmes cuando hayan actuado de buena fe; y
+II. Las hechas recíprocamente por los cónyuges durante el matrimonio quedarán firmes cuando hayan actuado de buena fe; y
 
-El cónyuge de mala fe deberá restituir al otro todo lo que haya recibido en donación o restituir su precio actualizado. Si ambos obraron de mala fe ninguno podrá reclamar la restitución de lo donado.
+III. El cónyuge de mala fe deberá restituir al otro todo lo que haya recibido en donación o restituir su precio actualizado. Si ambos obraron de mala fe ninguno podrá reclamar la restitución de lo donado.
 
 ###### Artículo 133.
 
@@ -924,33 +924,33 @@ La muerte de uno de los cónyuges pone fin al juicio de divorcio, conservando el
 
 Al admitirse la demanda de divorcio o antes si hubiere urgencia y solo mientras dure el juicio, se dictarán las medidas provisionales pertinentes, conforme a las disposiciones siguientes:
 
-Separar a los cónyuges en todo caso. Para este efecto el juez prevendrá al marido que se separe del domicilio conyugal y ordenará se le entreguen su ropa, objetos personales y los bienes que sean necesarios para el ejercicio de su profesión, arte u oficio a que esté dedicado.
+I. Separar a los cónyuges en todo caso. Para este efecto el juez prevendrá al marido que se separe del domicilio conyugal y ordenará se le entreguen su ropa, objetos personales y los bienes que sean necesarios para el ejercicio de su profesión, arte u oficio a que esté dedicado.
 
 Sólo a solicitud de la mujer se podrá ordenar su separación del domicilio conyugal. En este supuesto el juez ordenará se le entreguen su ropa, objetos personales y los bienes que, en su caso, sean necesarios para el ejercicio de la profesión, arte u oficio a que está dedicada;
 
-Prevenir a ambos cónyuges que no se molesten uno a otro en forma alguna; decretar caución de no ofender; ordenar la prohibición de ir a lugar determinado para alguno o ambos de los cónyuges y abstenerse de realizar actos de intimidación o perturbación en contra del otro cónyuge, sus hijos y demás familiares, en sus domicilios, lugares de trabajo, recreación, o donde quiera que se encuentren, así como mantenerse alejado de ellos a una distancia que el Juez de Primera Instancia considere pertinente, según las circunstancias de cada caso.
+II. Prevenir a ambos cónyuges que no se molesten uno a otro en forma alguna; decretar caución de no ofender; ordenar la prohibición de ir a lugar determinado para alguno o ambos de los cónyuges y abstenerse de realizar actos de intimidación o perturbación en contra del otro cónyuge, sus hijos y demás familiares, en sus domicilios, lugares de trabajo, recreación, o donde quiera que se encuentren, así como mantenerse alejado de ellos a una distancia que el Juez de Primera Instancia considere pertinente, según las circunstancias de cada caso.
 
-Dictar las medidas necesarias para que los cónyuges no se causen perjuicios en sus respectivos bienes ni en los de la sociedad legal o conyugal, en su caso;
+III. Dictar las medidas necesarias para que los cónyuges no se causen perjuicios en sus respectivos bienes ni en los de la sociedad legal o conyugal, en su caso;
 
 *REFORMADA, B.O. 1 DE MARZO DE 2011*
 
-Fijar las reglas para el cuidado de los hijos. Los menores de 7 años quedarán durante el trámite, bajo el cuidado de la madre, salvo que se ponga en peligro su salud física, emocional o mental, en los términos del artículo 130 de este Código.
+IV. Fijar las reglas para el cuidado de los hijos. Los menores de 7 años quedarán durante el trámite, bajo el cuidado de la madre, salvo que se ponga en peligro su salud física, emocional o mental, en los términos del artículo 130 de este Código.
 
 *REFORMADA, B.O. 26 DE ABRIL DE 2018*
 
-Señalar y asegurar los alimentos que debe dar el deudor alimentario al cónyuge acreedor y a los hijos, siguiendo en su caso las reglas establecidas en el artículo 521 de este Código;
+V. Señalar y asegurar los alimentos que debe dar el deudor alimentario al cónyuge acreedor y a los hijos, siguiendo en su caso las reglas establecidas en el artículo 521 de este Código;
 
 *REFORMADA, B.O. 16 DE ENERO DE 2023*
 
-Dlctar (sic), en su caso, las medidas precautorias que la ley establece en el supuesto de que la mujer quede embarazada;
+VI. Dlctar (sic), en su caso, las medidas precautorias que la ley establece en el supuesto de que la mujer quede embarazada;
 
 *REFORMADA [N. DE E. ADICIONADA], B.O. 16 DE ENERO DE 2023*
 
-Asegurar que se realice una evaluación psicológica a las niñas, niños y adolescentes o incapaces jurídicamente y se brinde el tratamiento adecuado en caso de que sea necesario; y
+VII. Asegurar que se realice una evaluación psicológica a las niñas, niños y adolescentes o incapaces jurídicamente y se brinde el tratamiento adecuado en caso de que sea necesario; y
 
 *ADICIONADA [N. DE E. REPUBLICADA Y REUBICADA ANTES FRACCIÓN VII], B.O. 16 DE ENERO DE 2023*
 
-Dictar, en su caso, cualquier medida de protección que resulte necesaria para que cese todo acto de violencia familiar, teniendo en cuenta el interés del agraviado.
+VIII. Dictar, en su caso, cualquier medida de protección que resulte necesaria para que cese todo acto de violencia familiar, teniendo en cuenta el interés del agraviado.
 
 *REFORMADO, B.O. 29 DE ENERO DE 2018*
 
@@ -1002,27 +1002,27 @@ En los lugares en que no exista Centro de Justicia Alternativa del Poder Judicia
 
 Los cónyuges que soliciten su divorcio por mutuo consentimiento, están obligados a presentar al Juzgado un convenio que deberá contener los siguientes puntos:
 
-Designación de la persona que tendrá, a su cuidado, a los hijos durante el procedimiento y después de ejecutoriado el divorcio, así como el arreglo de las condiciones de éstos;
+I. Designación de la persona que tendrá, a su cuidado, a los hijos durante el procedimiento y después de ejecutoriado el divorcio, así como el arreglo de las condiciones de éstos;
 
-El modo en que se subvencionarán las necesidades de los hijos durante el procedimiento y después de ejecutoriada la sentencia de divorcio, así como la forma de hacer el pago y la garantía que lo asegurará;
+II. El modo en que se subvencionarán las necesidades de los hijos durante el procedimiento y después de ejecutoriada la sentencia de divorcio, así como la forma de hacer el pago y la garantía que lo asegurará;
 
-Designación del cónyuge que continuará habitando el domicilio conyugal, en su caso;
+III. Designación del cónyuge que continuará habitando el domicilio conyugal, en su caso;
 
 *REFORMADA, B.O. 6 DE JUNIO DE 2022*
 
-La cantidad que, a título de alimentos, un cónyuge deba pagar al otro durante el procedimiento y después de ejecutoriada la sentencia y la forma de hacer el pago o bien, la manifestación expresa de que ambos cónyuges quedarán exentos de toda obligación a este respecto, en caso de que así se convenga;
+IV. La cantidad que, a título de alimentos, un cónyuge deba pagar al otro durante el procedimiento y después de ejecutoriada la sentencia y la forma de hacer el pago o bien, la manifestación expresa de que ambos cónyuges quedarán exentos de toda obligación a este respecto, en caso de que así se convenga;
 
 *REFORMADA, B.O. 16 DE ENERO DE 2023*
 
-La forma de administrar los bienes de la sociedad conyugal legal, durante el procedimiento y la de liquidar dicha sociedad después de ejecutoriado el divorcio, en los términos del artículo siguiente;
+V. La forma de administrar los bienes de la sociedad conyugal legal, durante el procedimiento y la de liquidar dicha sociedad después de ejecutoriado el divorcio, en los términos del artículo siguiente;
 
 *REFORMADA, B.O. 16 DE ENERO DE 2023*
 
-Señalar la compensación, a que tendrá derecho el cónyuge que durante el matrimonio se haya dedicado preponderantemente al desempeño del trabajo del hogar, y en su caso, al cuidado de los hijos, la cual no podrá ser superior al cincuenta por ciento del valor de los bienes que hubieran adquirido durante la vigencia del matrimonio sin importar el régimen por el cual se haya celebrado. Para efectos de lo anterior, no obstará que hubiera realizado otras labores profesionales. El Juez de lo Familiar resolverá atendiendo a las circunstancias especiales de cada caso; y
+VI. Señalar la compensación, a que tendrá derecho el cónyuge que durante el matrimonio se haya dedicado preponderantemente al desempeño del trabajo del hogar, y en su caso, al cuidado de los hijos, la cual no podrá ser superior al cincuenta por ciento del valor de los bienes que hubieran adquirido durante la vigencia del matrimonio sin importar el régimen por el cual se haya celebrado. Para efectos de lo anterior, no obstará que hubiera realizado otras labores profesionales. El Juez de lo Familiar resolverá atendiendo a las circunstancias especiales de cada caso; y
 
 *ADICIONADA, B.O. 16 DE ENERO DE 2023*
 
-Fechas en las que se realizarán las evaluaciones psicológicas, o en su caso, psiquiátricas, de las niñas, niños y adolescentes o incapaces jurídicamente, así como establecer las responsabilidades respecto del seguimiento al tratamiento de terapia, en caso de que esto resulte de dichas evaluaciones.
+VII. Fechas en las que se realizarán las evaluaciones psicológicas, o en su caso, psiquiátricas, de las niñas, niños y adolescentes o incapaces jurídicamente, así como establecer las responsabilidades respecto del seguimiento al tratamiento de terapia, en caso de que esto resulte de dichas evaluaciones.
 
 ###### Artículo 145.
 
@@ -1092,43 +1092,43 @@ Son causas de divorcio por culpa:
 
 *REFORMADA, B.O. 1 DE MARZO DE 2011*
 
-El adulterio debidamente probado de uno de los cónyuges o los actos preparatorios que de manera necesaria y directa tiendan al mismo; además, el habitual comportamiento de alguno de ellos, consistente en actos u omisiones contrarios a la fidelidad y respeto recíprocos entre los consortes, que fundadamente obligue a presumir la conducta adúltera de uno de ellos, si esta se prolonga por más de un año;
+I. El adulterio debidamente probado de uno de los cónyuges o los actos preparatorios que de manera necesaria y directa tiendan al mismo; además, el habitual comportamiento de alguno de ellos, consistente en actos u omisiones contrarios a la fidelidad y respeto recíprocos entre los consortes, que fundadamente obligue a presumir la conducta adúltera de uno de ellos, si esta se prolonga por más de un año;
 
-El hecho de que la mujer resulte embarazada o dé a luz a un hijo concebido antes del matrimonio, siempre que no sea del marido y que éste no hubiera tenido conocimiento del embarazo antes de su celebración;
+II. El hecho de que la mujer resulte embarazada o dé a luz a un hijo concebido antes del matrimonio, siempre que no sea del marido y que éste no hubiera tenido conocimiento del embarazo antes de su celebración;
 
-La propuesta de un cónyuge para prostituir al otro, no sólo cuando lo haya hecho directamente, sino cuando se pruebe que ha recibido dinero o cualquier remuneración con el objeto expreso de permitir que alguna persona tenga relaciones carnales con su consorte;
+III. La propuesta de un cónyuge para prostituir al otro, no sólo cuando lo haya hecho directamente, sino cuando se pruebe que ha recibido dinero o cualquier remuneración con el objeto expreso de permitir que alguna persona tenga relaciones carnales con su consorte;
 
-La incitación o la violencia hecha por un cónyuge al otro para cometer algún delito, cualquiera que sea su especie;
+IV. La incitación o la violencia hecha por un cónyuge al otro para cometer algún delito, cualquiera que sea su especie;
 
-Los actos inmorales ejecutados por el marido o por la mujer con el fin de corromper a los hijos, así como la tolerancia consciente en su corrupción;
+V. Los actos inmorales ejecutados por el marido o por la mujer con el fin de corromper a los hijos, así como la tolerancia consciente en su corrupción;
 
-La separación del hogar conyugal por desavenencia entre los cónyuges, si se prolonga por más de un año, caso en el cual, cualquiera de ellos puede pedir el divorcio;
+VI. La separación del hogar conyugal por desavenencia entre los cónyuges, si se prolonga por más de un año, caso en el cual, cualquiera de ellos puede pedir el divorcio;
 
-Las sevicias o extorsión moral de uno de los cónyuges en perjuicio del otro o de los hijos, siempre que impliquen crueldad mental y hagan imposible la vida conyugal;
+VII. Las sevicias o extorsión moral de uno de los cónyuges en perjuicio del otro o de los hijos, siempre que impliquen crueldad mental y hagan imposible la vida conyugal;
 
 *REFORMADA, B.O. 1 DE MARZO DE 2011*
 
-La amenaza o la injuria grave de un cónyuge para el otro, siempre que tales casos hagan imposible la vida conyugal, a juicio del Juez o Tribunal, en su caso;
+VIII. La amenaza o la injuria grave de un cónyuge para el otro, siempre que tales casos hagan imposible la vida conyugal, a juicio del Juez o Tribunal, en su caso;
 
-La negativa injustificada de uno de los cónyuges a cumplir las obligaciones derivadas de la asistencia familiar, en perjuicio del otro cónyuge o de los hijos;
+IX. La negativa injustificada de uno de los cónyuges a cumplir las obligaciones derivadas de la asistencia familiar, en perjuicio del otro cónyuge o de los hijos;
 
-La acusación calumniosa hecha por un cónyuge contra el otro por cualquier delito;
+X. La acusación calumniosa hecha por un cónyuge contra el otro por cualquier delito;
 
-Haber cometido uno de los cónyuges un delito que no sea político ni culposo, pero sí infamante, por el cual tenga que sufrir una pena de prisión, aunque esta sea conmutada o suspendida;
+XI. Haber cometido uno de los cónyuges un delito que no sea político ni culposo, pero sí infamante, por el cual tenga que sufrir una pena de prisión, aunque esta sea conmutada o suspendida;
 
-El hábito compulsivo a los juegos de azar, cuando amenace causar la ruina de la familia, o constituya un continuo motivo de desavenencia conyugal;
+XII. El hábito compulsivo a los juegos de azar, cuando amenace causar la ruina de la familia, o constituya un continuo motivo de desavenencia conyugal;
 
 *REFORMADA, B.O. 29 DE ENERO DE 2018*
 
-Las conductas de violencia familiar cometidas por un cónyuge contra el otro o hacia los hijos de ambos o de alguno de ellos, conforme a lo previsto en el artículo 166 de este Código;
+XIII. Las conductas de violencia familiar cometidas por un cónyuge contra el otro o hacia los hijos de ambos o de alguno de ellos, conforme a lo previsto en el artículo 166 de este Código;
 
-Cometer un cónyuge contra la persona o los bienes del otro o de los hijos, un delito doloso que tenga señalada pena de prisión en la legislación correspondiente. Esta causal procederá aunque el acto no sea punible entre cónyuges o parientes y también en el caso de que, siendo perseguible a petición de parte ofendida, ésta no hubiese presentado la querella; y
+XIV. Cometer un cónyuge contra la persona o los bienes del otro o de los hijos, un delito doloso que tenga señalada pena de prisión en la legislación correspondiente. Esta causal procederá aunque el acto no sea punible entre cónyuges o parientes y también en el caso de que, siendo perseguible a petición de parte ofendida, ésta no hubiese presentado la querella; y
 
-El someterse uno de los cónyuges a métodos de reproducción asistida con material genético de terceros, sin consentimiento del otro.
+XV. El someterse uno de los cónyuges a métodos de reproducción asistida con material genético de terceros, sin consentimiento del otro.
 
 *ADICIONADA, B.O. 1 DE MARZO DE 2011*
 
-La separación injustificada de la casa conyugal por más de seis meses, con abandono absoluto de las obligaciones inherentes al matrimonio.
+XVI. La separación injustificada de la casa conyugal por más de seis meses, con abandono absoluto de las obligaciones inherentes al matrimonio.
 
 ###### Artículo 157.
 
@@ -1248,13 +1248,13 @@ Cuando la causal afecte directamente a los hijos, como en los delitos graves com
 
 En el divorcio por enfermedad se aplicarán las siguientes reglas:
 
-Cuando se trate de enfermedades incurables, graves y transmisibles, drogadicción o alcoholismo, ambos cónyuges conservarán la patria potestad sobre sus hijos, pero la custodia se otorgará obligatoriamente al cónyuge sano, sin perjuicio de que el Juez, establezca un régimen especial de comunicación entre los hijos y el padre enfermo y que, demostrada su rehabilitación, el adicto pueda solicitar la custodia.
+I. Cuando se trate de enfermedades incurables, graves y transmisibles, drogadicción o alcoholismo, ambos cónyuges conservarán la patria potestad sobre sus hijos, pero la custodia se otorgará obligatoriamente al cónyuge sano, sin perjuicio de que el Juez, establezca un régimen especial de comunicación entre los hijos y el padre enfermo y que, demostrada su rehabilitación, el adicto pueda solicitar la custodia.
 
 *REFORMADA, B.O. 1 DE MARZO DE 2011*
 
-Al cónyuge afectado por una incapacidad mental manifiesta o declarada judicialmente, se le suspenderá en el ejercicio de la patria potestad, sin perjuicio de que el juez autorice la visita de los hijos al padre enfermo.
+II. Al cónyuge afectado por una incapacidad mental manifiesta o declarada judicialmente, se le suspenderá en el ejercicio de la patria potestad, sin perjuicio de que el juez autorice la visita de los hijos al padre enfermo.
 
-En la impotencia para la cópula o enfermedades hereditarias, el Juez requerirá al actor y al demandado, una vez integrada la litis, para que convengan sobre la custodia y el régimen de vinculación paterno-filial que se aplicará durante el juicio y después de dictada la sentencia.
+III. En la impotencia para la cópula o enfermedades hereditarias, el Juez requerirá al actor y al demandado, una vez integrada la litis, para que convengan sobre la custodia y el régimen de vinculación paterno-filial que se aplicará durante el juicio y después de dictada la sentencia.
 
 Si no se presenta dicho convenio en el plazo que se les fije, el Juez decretará las medidas que considere aplicables en uno u otro caso, manteniendo ambos cónyuges los derechos y obligaciones derivados de la patria potestad, a excepción de la custodia que será asignada por el Juez a quien mejor garantice la protección y el correcto desarrollo de los hijos, pudiendo modificar esta determinación por causas supervenientes.
 
@@ -1352,9 +1352,9 @@ El concubinato es la unión voluntaria de dos personas, libres de impedimentos m
 
 Para que nazca jurídicamente el concubinato, es necesario que la cohabitación se prolongue de manera exclusiva y permanente:
 
-Durante tres años ininterrumpidos; o
+I. Durante tres años ininterrumpidos; o
 
-Desde el nacimiento del primer hijo, si esto ocurre antes de que transcurra el plazo anterior.
+II. Desde el nacimiento del primer hijo, si esto ocurre antes de que transcurra el plazo anterior.
 
 *DEROGADO SEGUNDO PÁRRAFO, B.O. 1 DE MARZO DE 2011*
 
@@ -1400,9 +1400,9 @@ El concubino abandonado o el que abandone por causa justificada, podrá solicita
 
 Se presumen hijos de los concubinos a:
 
-Los nacidos durante la unión libre, salvo impugnación y
+I. Los nacidos durante la unión libre, salvo impugnación y
 
-Los nacidos dentro de los trescientos días de terminado el concubinato, aplicando las mismas reglas de la filiación matrimonial.
+II. Los nacidos dentro de los trescientos días de terminado el concubinato, aplicando las mismas reglas de la filiación matrimonial.
 
 ###### Artículo 201.
 
@@ -1488,9 +1488,9 @@ La filiación consanguínea es el vínculo de parentesco que surge de la relaci�
 
 Se presumen hijos de los cónyuges:
 
-Los nacidos después de la celebración del matrimonio; y
+I. Los nacidos después de la celebración del matrimonio; y
 
-Los nacidos dentro de los trescientos días siguientes a la disolución del matrimonio, sea por inexistencia o nulidad del vínculo, muerte de uno de los cónyuges o divorcio. Este término se contará en los casos de divorcio, inexistencia o nulidad, desde que de hecho quedaron separados los cónyuges.
+II. Los nacidos dentro de los trescientos días siguientes a la disolución del matrimonio, sea por inexistencia o nulidad del vínculo, muerte de uno de los cónyuges o divorcio. Este término se contará en los casos de divorcio, inexistencia o nulidad, desde que de hecho quedaron separados los cónyuges.
 
 Contra esta presunción se admite cualquier prueba excluyente o determinante de la paternidad, particularmente las de carácter biológico.
 
@@ -1502,13 +1502,13 @@ El marido puede impugnar la paternidad del hijo concebido antes del matrimonio, 
 
 El marido no podrá desconocer que es padre del hijo nacido dentro del matrimonio, aunque haya sido concebido con anterioridad a la unión:
 
-Si se probare que supo antes de casarse el embarazo de su futura consorte;
+I. Si se probare que supo antes de casarse el embarazo de su futura consorte;
 
-Si concurrió al levantamiento del acta de nacimiento y ésta fue firmada por él, o contiene su declaración de no saber firmar;
+II. Si concurrió al levantamiento del acta de nacimiento y ésta fue firmada por él, o contiene su declaración de no saber firmar;
 
-Si ha reconocido expresamente por suyo al hijo de su mujer; y
+III. Si ha reconocido expresamente por suyo al hijo de su mujer; y
 
-Si se produjo el aborto o el niño no nació viable, excepto que la impugnación sea el fundamento de la acción de divorcio necesario.
+IV. Si se produjo el aborto o el niño no nació viable, excepto que la impugnación sea el fundamento de la acción de divorcio necesario.
 
 ###### Artículo 217.
 
@@ -1592,19 +1592,19 @@ Pueden gozar de esta prerrogativa los hijos que hayan fallecido al celebrarse el
 
 El reconocimiento de un hijo nacido fuera de matrimonio puede hacerse por alguna de las formas siguientes:
 
-En la partida de nacimiento, ante el Oficial del Registro Civil;
+I. En la partida de nacimiento, ante el Oficial del Registro Civil;
 
-Por acta especial ante el mismo oficial;
+II. Por acta especial ante el mismo oficial;
 
-Por escritura Pública;
+III. Por escritura Pública;
 
-Por testamento;
+IV. Por testamento;
 
-Por confesión judicial directa y expresa;
+V. Por confesión judicial directa y expresa;
 
-En el acta de matrimonio de los padres, aunque el hijo haya fallecido si dejó descendientes; y
+VI. En el acta de matrimonio de los padres, aunque el hijo haya fallecido si dejó descendientes; y
 
-Por reconocimiento realizado ante el Director del Centro de Justicia alternativa.
+VII. Por reconocimiento realizado ante el Director del Centro de Justicia alternativa.
 
 ###### Artículo 235.
 
@@ -1716,11 +1716,11 @@ En caso de que el padre o la madre se opongan al reconocimiento, el Procurador d
 
 Tratándose de niños abandonados o expósitos, el Ministerio Público iniciará oficiosamente la investigación de la paternidad y, en su caso, podrá ejercer la acción de pérdida de la patria potestad, siguiendo las disposiciones de la legislación procesal correspondiente, y las siguientes:
 
-Iniciar las investigaciones necesarias y la averiguación previa correspondiente para determinar el origen, la edad aparente, y demás circunstancias relacionadas con el menor; para lo anterior se auxiliará de constancia expedida por el médico legista y las personas e instituciones que estime convenientes. Los resultados deberán rendirse ante la autoridad correspondiente en un plazo que no exceda de 20 días.
+I. Iniciar las investigaciones necesarias y la averiguación previa correspondiente para determinar el origen, la edad aparente, y demás circunstancias relacionadas con el menor; para lo anterior se auxiliará de constancia expedida por el médico legista y las personas e instituciones que estime convenientes. Los resultados deberán rendirse ante la autoridad correspondiente en un plazo que no exceda de 20 días.
 
-Proveer transitoriamente a la guarda y custodia del menor expósito, quien quedará bajo la tutela del Sistema para el Desarrollo Integral de la Familia del Estado de Sonora, conforme a lo establecido en el artículo 381 de este Código.
+II. Proveer transitoriamente a la guarda y custodia del menor expósito, quien quedará bajo la tutela del Sistema para el Desarrollo Integral de la Familia del Estado de Sonora, conforme a lo establecido en el artículo 381 de este Código.
 
-Presentar al menor ante el Oficial del Registro Civil, con los documentos que se hubieran encontrado y los resultados de las investigaciones, así como la averiguación previa, para realizar el registro de su nacimiento.
+III. Presentar al menor ante el Oficial del Registro Civil, con los documentos que se hubieran encontrado y los resultados de las investigaciones, así como la averiguación previa, para realizar el registro de su nacimiento.
 
 La Procuraduría de la Defensa del Menor y la Familia podrá intervenir como coadyuvante en el proceso de investigación descrito.
 
@@ -1774,9 +1774,9 @@ Está permitido al hijo y a sus descendientes investigar la paternidad y la mate
 
 Los demás herederos del hijo podrán intentar la acción de que trata el artículo anterior:
 
-Si el hijo ha muerto; y
+I. Si el hijo ha muerto; y
 
-Si el hijo cayó en estado de demencia.
+II. Si el hijo cayó en estado de demencia.
 
 Asimismo, los herederos podrán continuar la acción intentada por el hijo, a no ser que éste se hubiere desistido formalmente de ella o nada hubiere promovido judicialmente durante un año contado desde la última diligencia.
 
@@ -1804,21 +1804,21 @@ La investigación de la paternidad y maternidad de los hijos nacidos fuera del m
 
 Constituyen indicios de la vinculación paterno-filial y legitima el pago de alimentos provisionales:
 
-El incesto, estupro o violación de la madre cuando la época del delito coincida con la concepción;
+I. El incesto, estupro o violación de la madre cuando la época del delito coincida con la concepción;
 
-El hecho de que el hijo haya sido concebido durante el tiempo en que la madre habitaba públicamente bajo el mismo techo con el pretendido padre, aunque no se hubiera constituido todavía el concubinato;
-
-*REFORMADA, B.O. 1 DE MARZO DE 2011*
-
-La posesión de estado de hijo del padre o la madre supuestos;
+II. El hecho de que el hijo haya sido concebido durante el tiempo en que la madre habitaba públicamente bajo el mismo techo con el pretendido padre, aunque no se hubiera constituido todavía el concubinato;
 
 *REFORMADA, B.O. 1 DE MARZO DE 2011*
 
-La administración de alimentos por cualquiera de los probables progenitores; y
+III. La posesión de estado de hijo del padre o la madre supuestos;
+
+*REFORMADA, B.O. 1 DE MARZO DE 2011*
+
+IV. La administración de alimentos por cualquiera de los probables progenitores; y
 
 *ADICIONADA, B.O. 1 DE MARZO DE 2011*
 
-Cualquier otra prueba suficiente a juicio del Juez.
+V. Cualquier otra prueba suficiente a juicio del Juez.
 
 *REFORMADO, B.O. 1 DE MARZO DE 2011*
 
@@ -1836,13 +1836,13 @@ Por el reconocimiento o declaración de la paternidad o maternidad, el hijo entr
 
 El hijo reconocido por el padre o la madre, o por sentencia judicial, en su caso, tiene derecho:
 
-A llevar el primer apellido paterno o materno;
+I. A llevar el primer apellido paterno o materno;
 
-A ser alimentado por sus progenitores y demás parientes obligados;
+II. A ser alimentado por sus progenitores y demás parientes obligados;
 
-A percibir la porción hereditaria que le corresponda y,
+III. A percibir la porción hereditaria que le corresponda y,
 
-A las demás funciones protectoras y normativas derivadas del vínculo.
+IV. A las demás funciones protectoras y normativas derivadas del vínculo.
 
 ###### Artículo 267.
 
@@ -1890,21 +1890,21 @@ Los cónyuges y concubinos pueden adoptar, aunque solo uno de ellos cumpla con e
 
 El o los interesados deben solicitar la adopción en forma personal y directa, acreditando además:
 
-Que tienen medios bastantes para proveer a la subsistencia y educación del menor o del incapacitado, como si se tratara de hijo propio, según las circunstancias y necesidades de la persona que se trata de adoptar;
+I. Que tienen medios bastantes para proveer a la subsistencia y educación del menor o del incapacitado, como si se tratara de hijo propio, según las circunstancias y necesidades de la persona que se trata de adoptar;
 
-Que la adopción es benéfica para el adoptado;
-
-*REFORMADA, B.O. 25 DE JUNIO DE 2018*
-
-Que son personas de buenas costumbres;
+II. Que la adopción es benéfica para el adoptado;
 
 *REFORMADA, B.O. 25 DE JUNIO DE 2018*
 
-Que gozan de buena salud física y mental; y
+III. Que son personas de buenas costumbres;
+
+*REFORMADA, B.O. 25 DE JUNIO DE 2018*
+
+IV. Que gozan de buena salud física y mental; y
 
 *ADICIONADA, B.O. 25 DE JUNIO DE 2018*
 
-Que ninguno de los adoptantes se encuentre inscrito en el Registro de Deudores Alimentarios Morosos.
+V. Que ninguno de los adoptantes se encuentre inscrito en el Registro de Deudores Alimentarios Morosos.
 
 *REFORMADO, B.O. 1 DE MARZO DE 2011*
 
@@ -1936,15 +1936,15 @@ El tutor no puede adoptar al pupilo sino hasta después de que hayan sido defini
 
 Para que la adopción pueda tener lugar deberán consentir en ella, en sus respectivos casos:
 
-El que ejerce la patria potestad sobre el menor o incapacitado que se trata de adoptar;
+I. El que ejerce la patria potestad sobre el menor o incapacitado que se trata de adoptar;
 
-El tutor del que se va a adoptar, entendiendo que los directores de centros de custodia infantil, debidamente autorizados, son tutores de pleno derecho de los menores o incapacitados que estén bajo su protección;
+II. El tutor del que se va a adoptar, entendiendo que los directores de centros de custodia infantil, debidamente autorizados, son tutores de pleno derecho de los menores o incapacitados que estén bajo su protección;
 
-La persona que haya acogido durante más de un año al que se pretende adoptar y lo trate como a un hijo, cuando no hubiere quien ejerza sobre él la patria potestad o la tutela, y
+III. La persona que haya acogido durante más de un año al que se pretende adoptar y lo trate como a un hijo, cuando no hubiere quien ejerza sobre él la patria potestad o la tutela, y
 
 *REFORMADA, B.O. 1 DE MARZO DE 2011*
 
-El Ministerio Público del lugar del domicilio del adoptado, cuando no se actualicen alguna de las hipótesis anteriores.
+IV. El Ministerio Público del lugar del domicilio del adoptado, cuando no se actualicen alguna de las hipótesis anteriores.
 
 Si el menor que se va a adoptar tiene más de doce años, también se necesita su consentimiento para la adopción.
 
@@ -1992,13 +1992,13 @@ La adopción simple termina:
 
 *REFORMADA, B.O. 1 DE MARZO DE 2011*
 
-Por acuerdo entre adoptante y adoptado. Cuando la adopción se haya efectuado siendo menor de edad el adoptado, el acuerdo deberá darse una vez que este (sic) éste haya cumplido la mayoría de edad o, en su defecto, entre las personas que prestaron su consentimiento para la adopción;
+I. Por acuerdo entre adoptante y adoptado. Cuando la adopción se haya efectuado siendo menor de edad el adoptado, el acuerdo deberá darse una vez que este (sic) éste haya cumplido la mayoría de edad o, en su defecto, entre las personas que prestaron su consentimiento para la adopción;
 
 *REFORMADA, B.O. 1 DE MARZO DE 2011*
 
-Por impugnación del vínculo hecha por el adoptado; y
+II. Por impugnación del vínculo hecha por el adoptado; y
 
-Por revocación.
+III. Por revocación.
 
 ###### Artículo 288.
 
@@ -2014,9 +2014,9 @@ El menor o el incapacitado podrán impugnar su adopción, dentro del año siguie
 
 La adopción puede revocarse judicialmente:
 
-Por ingratitud del adoptado; y
+I. Por ingratitud del adoptado; y
 
-Cuando el adoptante incurra en alguna de las causas que hacen perder la patria potestad.
+II. Cuando el adoptante incurra en alguna de las causas que hacen perder la patria potestad.
 
 *REFORMADO, B.O. 1 DE MARZO DE 2011*
 
@@ -2026,11 +2026,11 @@ La revocación debe plantearse por el adoptante en la primera hipótesis o por l
 
 Para los efectos de la Fracción I del artículo anterior, se considera ingrato al adoptado, con efectos retroactivos al acto imputado:
 
-Cuando cometa un delito intencional contra la persona, la honra o los bienes del adoptante, de su cónyuge o sus ascendientes o descendientes;
+I. Cuando cometa un delito intencional contra la persona, la honra o los bienes del adoptante, de su cónyuge o sus ascendientes o descendientes;
 
-Cuando el adoptado formule denuncia o querella contra el adoptante por algún delito, aunque lo pruebe, a no ser que hubiere sido cometido contra el mismo adoptado, su cónyuge, sus ascendientes o descendientes; y
+II. Cuando el adoptado formule denuncia o querella contra el adoptante por algún delito, aunque lo pruebe, a no ser que hubiere sido cometido contra el mismo adoptado, su cónyuge, sus ascendientes o descendientes; y
 
-Cuando el adoptado se rehúse injustificadamente a dar alimentos al adoptante que haya caído en pobreza.
+III. Cuando el adoptado se rehúse injustificadamente a dar alimentos al adoptante que haya caído en pobreza.
 
 ###### Artículo 292.
 
@@ -2068,13 +2068,13 @@ Sólo podrán ser adoptados en forma plena, con los efectos previstos en los art
 
 *REFORMADA, B.O. 1 DE MARZO DE 2011*
 
-Cuando los que ejerzan la patria potestad o, a falta de éstos, quienes ejerzan la tutela, declaren ante el Juez su voluntad de otorgar este tipo de adopción, después de ser informados de sus consecuencias;
+I. Cuando los que ejerzan la patria potestad o, a falta de éstos, quienes ejerzan la tutela, declaren ante el Juez su voluntad de otorgar este tipo de adopción, después de ser informados de sus consecuencias;
 
-Siempre que se trate de acogidos que hubieran vivido más de un año con los solicitantes de la adopción, recibiendo el trato de un hijo y desvinculados totalmente de sus progenitores;
+II. Siempre que se trate de acogidos que hubieran vivido más de un año con los solicitantes de la adopción, recibiendo el trato de un hijo y desvinculados totalmente de sus progenitores;
 
-En el caso de que fuesen huérfanos, abandonados o de padres desconocidos, y
+III. En el caso de que fuesen huérfanos, abandonados o de padres desconocidos, y
 
-Cuando los padres hubiesen perdido la patria potestad, siempre que no existan ascendientes que la ejerzan o se hayan legalmente excusado o perdido este derecho por resolución judicial.
+IV. Cuando los padres hubiesen perdido la patria potestad, siempre que no existan ascendientes que la ejerzan o se hayan legalmente excusado o perdido este derecho por resolución judicial.
 
 ###### Artículo 297.
 
@@ -2282,9 +2282,9 @@ En todos los casos en que las personas que ejercen la patria potestad tengan un 
 
 Los bienes del hijo, mientras esté bajo la patria potestad, se dividen en dos clases:
 
-Bienes que adquiera por su trabajo; y
+I. Bienes que adquiera por su trabajo; y
 
-Bienes que adquiera por cualquier otro título.
+II. Bienes que adquiera por cualquier otro título.
 
 ###### Artículo 325.
 
@@ -2304,11 +2304,11 @@ Los réditos y rentas que se hayan vencido antes de que los padres, abuelos o ad
 
 El usufructo de los bienes concedido a quienes ejerzan la patria potestad se aplicará al pago de alimentos para los hijos. Los ascendientes que gocen de este derecho, están sujetos a las obligaciones impuestas a los usufructuarios, pero no tienen que dar fianza para caucionar el manejo de los bienes, fuera de los casos siguientes:
 
-Cuando los que ejerzan la patria potestad han sido declarados en quiebra, o estén concursados;
+I. Cuando los que ejerzan la patria potestad han sido declarados en quiebra, o estén concursados;
 
-Cuando contraigan ulteriores nupcias; y
+II. Cuando contraigan ulteriores nupcias; y
 
-Cuando su administración sea notoriamente ruinosa.
+III. Cuando su administración sea notoriamente ruinosa.
 
 ###### Artículo 329.
 
@@ -2342,13 +2342,13 @@ Los Jueces tienen facultad de tomar las medidas necesarias para impedir que, por
 
 El derecho de administración y usufructo concedido a quienes ejercen la patria potestad, se extingue, debiendo entregar bienes y cuentas:
 
-(DEROGADA, B.O. 21 DE ENERO DE 2019)
+I. (DEROGADA, B.O. 21 DE ENERO DE 2019)
 
-Por la mayor edad de los descendientes;
+II. Por la mayor edad de los descendientes;
 
-Por la pérdida de la patria potestad, y
+III. Por la pérdida de la patria potestad, y
 
-Por renuncia a la administración.
+IV. Por renuncia a la administración.
 
 #### Capítulo III · DE LA TERMINACIÓN, PÉRDIDA Y SUSPENSIÓN DE LA PATRIA POTESTAD
 
@@ -2356,13 +2356,13 @@ Por renuncia a la administración.
 
 La patria potestad se acaba:
 
-Con la muerte del que la ejerce, si no hay otra persona en quien recaiga;
+I. Con la muerte del que la ejerce, si no hay otra persona en quien recaiga;
 
-(DEROGADA, B.O. 21 DE ENERO DE 2019)
+II. (DEROGADA, B.O. 21 DE ENERO DE 2019)
 
-Por haber alcanzado el hijo la mayoría de edad, y
+III. Por haber alcanzado el hijo la mayoría de edad, y
 
-Por haber recuperado el enfermo la sanidad mental.
+IV. Por haber recuperado el enfermo la sanidad mental.
 
 ###### Artículo 337.
 
@@ -2374,19 +2374,19 @@ La patria potestad se pierde:
 
 *REFORMADA, B.O. 1 DE MARZO DE 2011*
 
-Cuando el que la ejerza es condenado a la pérdida de ese derecho por sentencia penal ejecutoriada o cuando haya sido condenado dos o más veces por delitos graves, siempre que a juicio del Juez Familiar del domicilio conyugal pueda poner en peligro la persona o bienes del menor;
+I. Cuando el que la ejerza es condenado a la pérdida de ese derecho por sentencia penal ejecutoriada o cuando haya sido condenado dos o más veces por delitos graves, siempre que a juicio del Juez Familiar del domicilio conyugal pueda poner en peligro la persona o bienes del menor;
 
-En los casos de divorcio necesario en que se decrete esta sanción;
+II. En los casos de divorcio necesario en que se decrete esta sanción;
 
 *REFORMADA, B.O. 29 DE ENERO DE 2018*
 
-Por las costumbres depravadas de quienes la ejercen, violencia familiar, abandono injustificado de sus deberes o la comisión de delitos graves en contra de los descendientes, de forma tal que comprometan su salud, seguridad o moralidad;
+III. Por las costumbres depravadas de quienes la ejercen, violencia familiar, abandono injustificado de sus deberes o la comisión de delitos graves en contra de los descendientes, de forma tal que comprometan su salud, seguridad o moralidad;
 
 *REFORMADA, B.O. 1 DE MARZO DE 2011*
 
-Por la exposición o abandono que hicieren de sus descendientes los titulares de este derecho; y
+IV. Por la exposición o abandono que hicieren de sus descendientes los titulares de este derecho; y
 
-Cuando quien la ejerza deje de asistir o convivir injustificadamente con el menor por más de treinta días naturales, cuando éste se encuentre acogido en una institución pública de asistencia social.
+V. Cuando quien la ejerza deje de asistir o convivir injustificadamente con el menor por más de treinta días naturales, cuando éste se encuentre acogido en una institución pública de asistencia social.
 
 *REFORMADO, B.O. 1 DE MARZO DE 2011*
 
@@ -2396,25 +2396,25 @@ El ascendiente que contraiga ulteriores nupcias, no pierde por este hecho la pat
 
 La patria potestad se suspende:
 
-Por incapacidad declarada judicialmente;
+I. Por incapacidad declarada judicialmente;
 
-Por la ausencia declarada en forma;
+II. Por la ausencia declarada en forma;
 
-Por sentencia condenatoria que imponga como pena dicha suspensión;
+III. Por sentencia condenatoria que imponga como pena dicha suspensión;
 
-En los casos de divorcio, cuando el juez de la causa imponga esta medida; y
+IV. En los casos de divorcio, cuando el juez de la causa imponga esta medida; y
 
 *REFORMADA, B.O. 29 DE ENERO DE 2018*
 
-Cuando el que la ejerce incurre en conductas de violencia familiar en contra del menor o incapacitado.
+V. Cuando el que la ejerce incurre en conductas de violencia familiar en contra del menor o incapacitado.
 
 ###### Artículo 340.
 
 La patria potestad no es renunciable, pero aquellos a quienes corresponda ejercerla en lugar de los padres, pueden excusarse:
 
-Cuando tengan sesenta años cumplidos, y
+I. Cuando tengan sesenta años cumplidos, y
 
-Cuando por su mal estado de salud o su precaria situación económica, no puedan desempeñarla debidamente.
+II. Cuando por su mal estado de salud o su precaria situación económica, no puedan desempeñarla debidamente.
 
 #### Capítulo IV · DE LA RECUPERACIÓN DE LA PATRIA POTESTAD
 
@@ -2468,17 +2468,17 @@ El objeto de la tutela es el cuidado de la persona y bienes de los que, no estan
 
 Tienen incapacidad natural y legal:
 
-Los menores de edad;
+I. Los menores de edad;
 
 *REFORMADA, B.O. 1 DE MARZO DE 2011*
 
-Los mayores de edad que sufran trastorno mental, aún cuando tengan intervalos lúcidos, así como quienes padezcan una incapacidad mental manifiesta o declarada judicialmente;
+II. Los mayores de edad que sufran trastorno mental, aún cuando tengan intervalos lúcidos, así como quienes padezcan una incapacidad mental manifiesta o declarada judicialmente;
 
-Los sordomudos que no saben leer ni escribir;
+III. Los sordomudos que no saben leer ni escribir;
 
-Los ebrios consuetudinarios y los adictos a narcóticos prohibidos por la ley; y
+IV. Los ebrios consuetudinarios y los adictos a narcóticos prohibidos por la ley; y
 
-Las personas con adicción compulsiva a los juegos de azar cuando amenace causar la ruina del jugador o de su familia.
+V. Las personas con adicción compulsiva a los juegos de azar cuando amenace causar la ruina del jugador o de su familia.
 
 ###### Artículo 348.
 
@@ -2614,11 +2614,11 @@ Deben observarse todas las condiciones y limitaciones puestas por el testador pa
 
 La tutela dativa tiene lugar:
 
-Cuando no haya tutor testamentario ni persona a quien, conforme a la Ley, corresponda la tutela legítima;
+I. Cuando no haya tutor testamentario ni persona a quien, conforme a la Ley, corresponda la tutela legítima;
 
-Cuando el tutor legítimo o testamentario esté impedido temporalmente para ejercer su cargo; y
+II. Cuando el tutor legítimo o testamentario esté impedido temporalmente para ejercer su cargo; y
 
-Cuando los intereses del incapaz entren en conflicto con los de quienes ejerzan la patria potestad o la tutela.
+III. Cuando los intereses del incapaz entren en conflicto con los de quienes ejerzan la patria potestad o la tutela.
 
 Siempre será dativa la tutela para representar en asuntos judiciales al menor de edad o emancipado.
 
@@ -2642,15 +2642,15 @@ Cuando el Juez no haga oportunamente el nombramiento de tutor, será responsable
 
 En los casos en que proceda, tienen obligación de desempeñar la tutela:
 
-El Presidente Municipal del domicilio del menor;
+I. El Presidente Municipal del domicilio del menor;
 
-El síndico y los regidores del ayuntamiento del domicilio del menor;
+II. El síndico y los regidores del ayuntamiento del domicilio del menor;
 
-Las personas que desempeñen la autoridad administrativa en los lugares en donde no hubiere ayuntamiento;
+III. Las personas que desempeñen la autoridad administrativa en los lugares en donde no hubiere ayuntamiento;
 
-Los profesores oficiales de instrucción primaria, secundaria o profesional del lugar donde vive el menor; y
+IV. Los profesores oficiales de instrucción primaria, secundaria o profesional del lugar donde vive el menor; y
 
-Los directores de instituciones de beneficencia pública o de asistencia privada.
+V. Los directores de instituciones de beneficencia pública o de asistencia privada.
 
 Los jueces nombrarán de entre las personas mencionadas las que en cada caso deban desempeñar la tutela, procurando que este cargo se reparta equitativamente.
 
@@ -2680,31 +2680,31 @@ Si el incapaz tiene o adquiere bienes suficientes, se fijará una retribución a
 
 No pueden ser tutores ni curadores, aunque estén anuentes en aceptar el cargo:
 
-Los menores de edad;
+I. Los menores de edad;
 
-Los mayores de edad que se encuentren sometidos a tutela;
+II. Los mayores de edad que se encuentren sometidos a tutela;
 
-Los que hayan sido removidos de otra tutela, por haberse conducido indebidamente respecto de la persona o la administración de los bienes del menor o incapacitado;
+III. Los que hayan sido removidos de otra tutela, por haberse conducido indebidamente respecto de la persona o la administración de los bienes del menor o incapacitado;
 
-Los que por sentencia que cause ejecutoria hayan sido condenados a la privación de este cargo o inhabilitados para obtenerlo;
+IV. Los que por sentencia que cause ejecutoria hayan sido condenados a la privación de este cargo o inhabilitados para obtenerlo;
 
-El que haya sido condenado por robo, abuso de confianza, fraude o por cualquier otro delito infamante;
+V. El que haya sido condenado por robo, abuso de confianza, fraude o por cualquier otro delito infamante;
 
-Los que no tengan un modo honesto de vivir;
+VI. Los que no tengan un modo honesto de vivir;
 
-Los que, al definirse la tutela, tengan intereses opuestos a los del incapacitado;
+VII. Los que, al definirse la tutela, tengan intereses opuestos a los del incapacitado;
 
-Los deudores del incapacitado en cantidad considerable, a juicio del Juez, a no ser que quien lo nombró tutor testamentario lo haya hecho con conocimiento de la deuda, declarándolo así expresamente al hacer el nombramiento;
+VIII. Los deudores del incapacitado en cantidad considerable, a juicio del Juez, a no ser que quien lo nombró tutor testamentario lo haya hecho con conocimiento de la deuda, declarándolo así expresamente al hacer el nombramiento;
 
-Los Jueces, Magistrados y demás funcionarios o empleados de la administración de justicia;
+IX. Los Jueces, Magistrados y demás funcionarios o empleados de la administración de justicia;
 
-El que no esté domiciliado en el lugar en que deba ejercer la tutela, a menos que se trate de la tutela legítima o testamentaria;
+X. El que no esté domiciliado en el lugar en que deba ejercer la tutela, a menos que se trate de la tutela legítima o testamentaria;
 
 *REFORMADA, B.O. 1 DE MARZO DE 2011*
 
-El que padezca enfermedad grave, contagiosa e incurable, drogadicción o alcoholismo, o padezca una incapacidad mental manifiesta o declarada judicialmente; y
+XI. El que padezca enfermedad grave, contagiosa e incurable, drogadicción o alcoholismo, o padezca una incapacidad mental manifiesta o declarada judicialmente; y
 
-Los demás a quienes lo prohíba la Ley.
+XII. Los demás a quienes lo prohíba la Ley.
 
 ###### Artículo 385.
 
@@ -2716,17 +2716,17 @@ Tampoco pueden ser tutores ni curadores, los que hayan causado el vicio o padezc
 
 Serán separados de la tutela:
 
-Los que ejerzan su administración sin haber caucionado su manejo en los términos y formas previstos en esta Ley;
+I. Los que ejerzan su administración sin haber caucionado su manejo en los términos y formas previstos en esta Ley;
 
-Los que se conduzcan indebidamente en el desempeño de la tutela, con respecto a la persona o la administración de los bienes del incapacitado;
+II. Los que se conduzcan indebidamente en el desempeño de la tutela, con respecto a la persona o la administración de los bienes del incapacitado;
 
-Los tutores que no rindan cuentas dentro del término legal, después de ser requeridos judicialmente para que lo hagan;
+III. Los tutores que no rindan cuentas dentro del término legal, después de ser requeridos judicialmente para que lo hagan;
 
-Los comprendidos en el artículo 384, desde que se demuestre su incapacidad;
+IV. Los comprendidos en el artículo 384, desde que se demuestre su incapacidad;
 
-El tutor que haya contraído matrimonio con su pupilo, sin haber obtenido dispensa; y
+V. El tutor que haya contraído matrimonio con su pupilo, sin haber obtenido dispensa; y
 
-El tutor que permanezca ausente por más de seis meses del lugar en que debe desempeñar la tutela.
+VI. El tutor que permanezca ausente por más de seis meses del lugar en que debe desempeñar la tutela.
 
 ###### Artículo 387.
 
@@ -2746,21 +2746,21 @@ No procede la suspensión cuando se trate de un delito político o de naturaleza
 
 Pueden excusarse de ser tutores:
 
-Los empleados y funcionarios públicos no previstos en el artículo 378 de este Código;
+I. Los empleados y funcionarios públicos no previstos en el artículo 378 de este Código;
 
-Los militares en servicio activo;
+II. Los militares en servicio activo;
 
-Los que tengan bajo su patria potestad a dos o más descendientes;
+III. Los que tengan bajo su patria potestad a dos o más descendientes;
 
-Los que por extrema pobreza no puedan atender a la tutela sin menoscabo de su subsistencia;
+IV. Los que por extrema pobreza no puedan atender a la tutela sin menoscabo de su subsistencia;
 
-Los que por el mal estado habitual de su salud o por su inexperiencia o ignorancia, no puedan atender debidamente a la tutela;
+V. Los que por el mal estado habitual de su salud o por su inexperiencia o ignorancia, no puedan atender debidamente a la tutela;
 
-Los que tengan sesenta años cumplidos;
+VI. Los que tengan sesenta años cumplidos;
 
-Los que tengan a su cargo otra tutela o curaduría; y
+VII. Los que tengan a su cargo otra tutela o curaduría; y
 
-Los que por causa grave, a juicio del Juez, no estén en aptitud de desempeñar convenientemente la tutela.
+VIII. Los que por causa grave, a juicio del Juez, no estén en aptitud de desempeñar convenientemente la tutela.
 
 Mientras que se califica la excusa, el Juez nombrará un tutor interino.
 
@@ -2782,11 +2782,11 @@ El Juez exigirá al tutor que, antes de que se le discierna el cargo, preste cau
 
 La garantía para caucionar el manejo de los bienes durante la tutela podrá consistir en:
 
-Hipoteca;
+I. Hipoteca;
 
-Prenda; o
+II. Prenda; o
 
-Fianza.
+III. Fianza.
 
 La garantía que presten los tutores no impedirá que el Juez de Primera Instancia, de oficio, a moción de persona interesada o del Ministerio Público o del Procurador de la Defensa del Menor y la Familia, en su caso, dicte las providencias que estime pertinentes para conservar los bienes del pupilo.
 
@@ -2794,13 +2794,13 @@ La garantía que presten los tutores no impedirá que el Juez de Primera Instanc
 
 La hipoteca o prenda y, en su caso, la fianza, se darán:
 
-Por el importe de las rentas de los bienes raíces en los dos últimos años, y por los réditos de los capitales impuestos durante ese mismo tiempo;
+I. Por el importe de las rentas de los bienes raíces en los dos últimos años, y por los réditos de los capitales impuestos durante ese mismo tiempo;
 
-Por el valor de los bienes muebles;
+II. Por el valor de los bienes muebles;
 
-Por el producto de la explotación de las fincas rústicas durante dos años, calculado por peritos; o
+III. Por el producto de la explotación de las fincas rústicas durante dos años, calculado por peritos; o
 
-En las negociaciones mercantiles o industriales, por el veinte por ciento del importe de las mercancías y demás efectos muebles, a juicio de peritos.
+IV. En las negociaciones mercantiles o industriales, por el veinte por ciento del importe de las mercancías y demás efectos muebles, a juicio de peritos.
 
 ###### Artículo 395.
 
@@ -2820,13 +2820,13 @@ El Juez responde subsidiariamente con el tutor, de los daños y perjuicios que s
 
 Están exceptuados de dar garantía:
 
-Los tutores testamentarios, cuando expresamente los haya relevado de esta obligación el testador;
+I. Los tutores testamentarios, cuando expresamente los haya relevado de esta obligación el testador;
 
-El tutor que no administre bienes;
+II. El tutor que no administre bienes;
 
-El cónyuge, los hijos y hermanos que conforme a la Ley sean llamados a desempeñar la tutela legítima; y
+III. El cónyuge, los hijos y hermanos que conforme a la Ley sean llamados a desempeñar la tutela legítima; y
 
-A los que hayan acogido a un expósito por más de un año, a no ser que hayan recibido pensión para cuidar de él.
+IV. A los que hayan acogido a un expósito por más de un año, a no ser que hayan recibido pensión para cuidar de él.
 
 ###### Artículo 399.
 
@@ -2846,17 +2846,17 @@ El tutor deberá informar anualmente sobre la administración de los bienes del 
 
 El tutor está obligado:
 
-A alimentar y educar al menor o incapaz;
+I. A alimentar y educar al menor o incapaz;
 
-A destinar preferentemente los recursos del pupilo, a la curación de sus enfermedades o a su regeneración, si es un ebrio consuetudinario o abusa habitualmente de las drogas;
+II. A destinar preferentemente los recursos del pupilo, a la curación de sus enfermedades o a su regeneración, si es un ebrio consuetudinario o abusa habitualmente de las drogas;
 
-A formar dentro del término que el Juez designe, que no puede exceder de seis meses, inventario solemne y circunstanciado de cuanto constituye el patrimonio del pupilo con intervención del curador y del menor mismo, si goza de discernimiento y ha cumplido dieciséis años de edad;
+III. A formar dentro del término que el Juez designe, que no puede exceder de seis meses, inventario solemne y circunstanciado de cuanto constituye el patrimonio del pupilo con intervención del curador y del menor mismo, si goza de discernimiento y ha cumplido dieciséis años de edad;
 
-A administrar el caudal del o los menores o incapaces;
+IV. A administrar el caudal del o los menores o incapaces;
 
-A representar al menor o incapacitado en juicio y fuera de él en todos los actos civiles, con excepción del matrimonio, del reconocimiento de hijos, del testamento y de otros estrictamente personales en los que puede dar su consentimiento; y
+V. A representar al menor o incapacitado en juicio y fuera de él en todos los actos civiles, con excepción del matrimonio, del reconocimiento de hijos, del testamento y de otros estrictamente personales en los que puede dar su consentimiento; y
 
-A solicitar autorización judicial, cuando legalmente se requiera.
+VI. A solicitar autorización judicial, cuando legalmente se requiera.
 
 La administración de los bienes que el pupilo adquiera con su trabajo le corresponde a él y no al tutor.
 
@@ -2976,11 +2976,11 @@ En los casos en que el cónyuge incapacitado pueda querellarse contra el otro, d
 
 La tutela se extingue:
 
-Por la muerte del pupilo o la recuperación de salud mental, y
+I. Por la muerte del pupilo o la recuperación de salud mental, y
 
-Cuando el incapacitado quede sometido a la patria potestad por reconocimiento o por adopción; y
+II. Cuando el incapacitado quede sometido a la patria potestad por reconocimiento o por adopción; y
 
-Por alcanzar la mayoría de edad.
+III. Por alcanzar la mayoría de edad.
 
 #### Capítulo XI · DE LAS CUENTAS DE LA TUTELA
 
@@ -3066,13 +3066,13 @@ Los menores que hubiesen cumplido dieciséis años y los menores de edad que se 
 
 El curador está obligado:
 
-A defender los derechos del incapacitado en juicio o fuera de él, exclusivamente en el caso de que estén en oposición con los del tutor;
+I. A defender los derechos del incapacitado en juicio o fuera de él, exclusivamente en el caso de que estén en oposición con los del tutor;
 
-A vigilar la conducta del tutor y a poner en conocimiento del Juez todo aquello que considere que puede ser dañoso al incapacitado;
+II. A vigilar la conducta del tutor y a poner en conocimiento del Juez todo aquello que considere que puede ser dañoso al incapacitado;
 
-A dar aviso al Juez para que se haga el nombramiento de tutor, cuando éste faltare o abandonare la tutela; y
+III. A dar aviso al Juez para que se haga el nombramiento de tutor, cuando éste faltare o abandonare la tutela; y
 
-A cumplir las demás obligaciones que la Ley le señale.
+IV. A cumplir las demás obligaciones que la Ley le señale.
 
 ###### Artículo 444.
 
@@ -3100,17 +3100,17 @@ En cada municipalidad habrá un Consejo Local de Tutela compuesto de un presiden
 
 El Consejo Local de Tutela es un órgano de vigilancia y de información que, además de las funciones que expresamente le asignan varios de los artículos que preceden, tienen las obligaciones siguientes:
 
-Formar y remitir a los jueces, una lista de las personas de la localidad que, por su aptitud legal y moral, puedan desempeñar la tutela, para que de entre ellas se nombren los tutores y curadores, en los casos que estos nombramientos correspondan al Juez;
+I. Formar y remitir a los jueces, una lista de las personas de la localidad que, por su aptitud legal y moral, puedan desempeñar la tutela, para que de entre ellas se nombren los tutores y curadores, en los casos que estos nombramientos correspondan al Juez;
 
-Velar porque los tutores cumplan sus deberes, especialmente en lo que se refiere a la educación de los menores, dando aviso al Juez de las faltas u omisiones que notare;
+II. Velar porque los tutores cumplan sus deberes, especialmente en lo que se refiere a la educación de los menores, dando aviso al Juez de las faltas u omisiones que notare;
 
-Avisar al Juez cuando tenga conocimiento de que los bienes de un incapacitado están en peligro, a fin de que dicte las medidas correspondientes;
+III. Avisar al Juez cuando tenga conocimiento de que los bienes de un incapacitado están en peligro, a fin de que dicte las medidas correspondientes;
 
-Investigar y poner en conocimiento del Juez los incapacitados que carecen de tutor, con el objeto de que se hagan los respectivos nombramientos;
+IV. Investigar y poner en conocimiento del Juez los incapacitados que carecen de tutor, con el objeto de que se hagan los respectivos nombramientos;
 
-Cuidar con especialidad de que los tutores cumplan la obligación que les impone la fracción II del artículo 401 de este Código; y
+V. Cuidar con especialidad de que los tutores cumplan la obligación que les impone la fracción II del artículo 401 de este Código; y
 
-Vigilar el registro de tutela, a fin de que sea llevado en debida forma.
+VI. Vigilar el registro de tutela, a fin de que sea llevado en debida forma.
 
 ###### Artículo 447.
 
@@ -3160,9 +3160,9 @@ Los menores de edad no pueden alegar la nulidad a que se refiere el artículo 45
 
 El emancipado tiene la libre administración de sus bienes, pero siempre necesita durante su menor edad:
 
-De la autorización judicial para la enajenación, gravamen o hipoteca de bienes raíces; y
+I. De la autorización judicial para la enajenación, gravamen o hipoteca de bienes raíces; y
 
-De un tutor para negocios judiciales.
+II. De un tutor para negocios judiciales.
 
 ###### Artículo 456.
 
@@ -3198,13 +3198,13 @@ Si el ausente tiene hijos menores que estén bajo su patria potestad y no hay as
 
 Se nombrará depositario provisional de los bienes del ausente, desde que se denuncie su desaparición:
 
-Al cónyuge presente;
+I. Al cónyuge presente;
 
-Al hijo mayor de edad que resida en el lugar. Si hubiere varios, el juez elegirá al más apto;
+II. Al hijo mayor de edad que resida en el lugar. Si hubiere varios, el juez elegirá al más apto;
 
-Al ascendiente del ausente más próximo en grado; y
+III. Al ascendiente del ausente más próximo en grado; y
 
-A falta de los anteriores o cuando a juicio del juez resulte inconveniente que éstos sean designados, por su notoria mala conducta o ineptitud, se nombrará depositario al heredero presunto. Si hubiere varios, ellos mismos elegirán al depositario o, en su defecto, lo designará el Juez, prefiriendo al que tenga más interés en la conservación de los bienes del ausente.
+IV. A falta de los anteriores o cuando a juicio del juez resulte inconveniente que éstos sean designados, por su notoria mala conducta o ineptitud, se nombrará depositario al heredero presunto. Si hubiere varios, ellos mismos elegirán al depositario o, en su defecto, lo designará el Juez, prefiriendo al que tenga más interés en la conservación de los bienes del ausente.
 
 ###### Artículo 463.
 
@@ -3260,13 +3260,13 @@ El representante del ausente disfrutará de la misma retribución señalada en e
 
 El cargo de representante termina:
 
-Con el regreso del ausente;
+I. Con el regreso del ausente;
 
-Con la presentación de su apoderado legítimo;
+II. Con la presentación de su apoderado legítimo;
 
-Con la prueba de muerte real o la declaración de presunción de muerte del ausente; y
+III. Con la prueba de muerte real o la declaración de presunción de muerte del ausente; y
 
-Con la entrega provisional de los bienes a los herederos.
+IV. Con la entrega provisional de los bienes a los herederos.
 
 ###### Artículo 472.
 
@@ -3294,15 +3294,15 @@ Lo dispuesto en el artículo anterior se observará aun cuando el poder se haya 
 
 Pueden pedir la declaración de ausencia:
 
-El cónyuge presente;
+I. El cónyuge presente;
 
-Los presuntos herederos del ausente;
+II. Los presuntos herederos del ausente;
 
-Los que tengan algún derecho u obligación que dependa de la vida, muerte o presencia del ausente; y
+III. Los que tengan algún derecho u obligación que dependa de la vida, muerte o presencia del ausente; y
 
 *REFORMADA, B.O. 1 DE MARZO DE 2011*
 
-El Ministerio Público.
+IV. El Ministerio Público.
 
 ###### Artículo 478.
 
@@ -3378,9 +3378,9 @@ Mientras no se constituya dicha garantía, no cesará la administración del rep
 
 No están obligados a dar garantía:
 
-El cónyuge, los descendientes y los ascendientes que, como herederos, entren en la posesión de los bienes del ausente, en la parte que en ellos les corresponda; y
+I. El cónyuge, los descendientes y los ascendientes que, como herederos, entren en la posesión de los bienes del ausente, en la parte que en ellos les corresponda; y
 
-El ascendiente que en ejercicio de la patria potestad administre bienes que, como herederos del ausente, correspondan a sus descendientes.
+II. El ascendiente que en ejercicio de la patria potestad administre bienes que, como herederos del ausente, correspondan a sus descendientes.
 
 Si hubiere legatarios, éstos podrán exigir al representante o a los herederos presuntos, que caucionen la entrega de los bienes que les corresponden mientras no se realice la entrega de los mismos.
 
@@ -3466,13 +3466,13 @@ Los poseedores definitivos darán cuenta al ausente y a sus herederos. El plazo 
 
 La posesión definitiva termina:
 
-Con el regreso del ausente;
+I. Con el regreso del ausente;
 
-Con la noticia cierta de su existencia;
+II. Con la noticia cierta de su existencia;
 
-Con la certidumbre de su muerte; y
+III. Con la certidumbre de su muerte; y
 
-Con la sentencia ejecutoria que instituya herederos.
+IV. Con la sentencia ejecutoria que instituya herederos.
 
 ###### Artículo 510.
 
@@ -3540,11 +3540,11 @@ El adoptante y el adoptado tienen el deber de darse alimentos, en los casos en q
 
 El obligado a dar alimentos cumple esta obligación asignando una pensión al acreedor alimentario, o incorporándolo a su familia. Si el acreedor no tiene asignada tal pensión, o se opone a ser incorporado, compete al Juez, según las circunstancias, fijar la manera de ministrar los alimentos, para cuyo efecto aplicará las siguientes reglas:
 
-El Juez podrá imponer una pensión provisional al deudor alimentario en la misma proporción en que venía haciendo hasta antes de incumplir la obligación, según la información y pruebas que se le proporcione respecto de la (sic) necesidades y nivel de vida que el deudor le haya proporcionado. Si dicha proporción no pudiera determinarse en concepto del Juez, éste atendiendo las demás circunstancias del caso, fijará una pensión del 15% al 60% del sueldo que se conozca del deudor, descontable en la periodicidad y forma que estime conveniente para asegurar su entrega oportuna.
+I. El Juez podrá imponer una pensión provisional al deudor alimentario en la misma proporción en que venía haciendo hasta antes de incumplir la obligación, según la información y pruebas que se le proporcione respecto de la (sic) necesidades y nivel de vida que el deudor le haya proporcionado. Si dicha proporción no pudiera determinarse en concepto del Juez, éste atendiendo las demás circunstancias del caso, fijará una pensión del 15% al 60% del sueldo que se conozca del deudor, descontable en la periodicidad y forma que estime conveniente para asegurar su entrega oportuna.
 
-Cuando se desconozca el sueldo del deudor alimentario, o éste no tenga un sueldo o salario fijo, el Juez podrá fijar una cantidad o importe determinado como pensión provisional, basándose en la información y pruebas que el acreedor le proporcione, o él mismo se allegue oficiosamente, sobre la situación económica del deudor, el monto y origen de sus ingresos, bienes y propiedades, así como las necesidades y nivel de vida que le haya proporcionado antes de la demanda, misma cantidad o importe que deberá pagarse en la periodicidad y forma que estime conveniente el Juzgador para asegurar su entrega oportuna.
+II. Cuando se desconozca el sueldo del deudor alimentario, o éste no tenga un sueldo o salario fijo, el Juez podrá fijar una cantidad o importe determinado como pensión provisional, basándose en la información y pruebas que el acreedor le proporcione, o él mismo se allegue oficiosamente, sobre la situación económica del deudor, el monto y origen de sus ingresos, bienes y propiedades, así como las necesidades y nivel de vida que le haya proporcionado antes de la demanda, misma cantidad o importe que deberá pagarse en la periodicidad y forma que estime conveniente el Juzgador para asegurar su entrega oportuna.
 
-Si se desconoce el sueldo, salario o ingreso del deudor alimentario, y el acreedor omite expresar claramente la situación económica de aquél, el monto y origen de sus ingresos, bienes y propiedades, así como las necesidades y nivel de vida que le haya proporcionado antes de la demanda, el Juez fijará de inmediato como pensión provisional de veinte Unidades de Medida y Actualización (UMA) mensuales si se trata de un solo acreedor alimentario, y se aumentará en diez Unidades de Medida y Actualización (UMA) por cada acreedor alimentario que exista, y dictará la periodicidad y forma que estime conveniente el Juzgador para asegurar su entrega oportuna.
+III. Si se desconoce el sueldo, salario o ingreso del deudor alimentario, y el acreedor omite expresar claramente la situación económica de aquél, el monto y origen de sus ingresos, bienes y propiedades, así como las necesidades y nivel de vida que le haya proporcionado antes de la demanda, el Juez fijará de inmediato como pensión provisional de veinte Unidades de Medida y Actualización (UMA) mensuales si se trata de un solo acreedor alimentario, y se aumentará en diez Unidades de Medida y Actualización (UMA) por cada acreedor alimentario que exista, y dictará la periodicidad y forma que estime conveniente el Juzgador para asegurar su entrega oportuna.
 
 Para establecer en forma definitiva la pensión alimenticia se aplicarán en lo conducente las reglas establecidas en las fracciones I y II anteriores.
 
@@ -3592,15 +3592,15 @@ La obligación de dar alimentos no comprende la de proveer de capital a los hijo
 
 Los bienes de los cónyuges y sus productos, así como sus ingresos, quedan afectados preferentemente al pago de alimentos, pudiendo solicitar su aseguramiento:
 
-El acreedor alimentario;
+I. El acreedor alimentario;
 
-El ascendiente que le tenga bajo su patria potestad;
+II. El ascendiente que le tenga bajo su patria potestad;
 
-El tutor;
+III. El tutor;
 
-Los hermanos y demás parientes colaterales dentro del cuarto grado, y
+IV. Los hermanos y demás parientes colaterales dentro del cuarto grado, y
 
-El Ministerio Público o el Procurador de la Defensa del Menor y la Familia, en su caso.
+V. El Ministerio Público o el Procurador de la Defensa del Menor y la Familia, en su caso.
 
 *ADICIONADO, B.O. 1 DE MARZO DE 2011*
 
@@ -3622,15 +3622,15 @@ En los casos en que los que ejerzan la patria potestad goce de la mitad del usuf
 
 Cesa la obligación de dar alimentos:
 
-Cuando el que la tiene carece de medios para cumplirla;
+I. Cuando el que la tiene carece de medios para cumplirla;
 
-Cuando el alimentista deja de necesitar los alimentos;
+II. Cuando el alimentista deja de necesitar los alimentos;
 
-En caso de injuria, falta o daños graves inferidos por el alimentista en contra del que debe prestarlos, a menos que el menor o incapaz no tengan (sic) otros deudores alimentarios. Esta hipótesis no opera cuando se trata de los padres;
+III. En caso de injuria, falta o daños graves inferidos por el alimentista en contra del que debe prestarlos, a menos que el menor o incapaz no tengan (sic) otros deudores alimentarios. Esta hipótesis no opera cuando se trata de los padres;
 
-Cuando la necesidad de los alimentos dependa de la conducta viciosa o de la falta de aplicación al trabajo del alimentista, mientras subsistan estas causas;
+IV. Cuando la necesidad de los alimentos dependa de la conducta viciosa o de la falta de aplicación al trabajo del alimentista, mientras subsistan estas causas;
 
-Si el alimentista, sin consentimiento del que debe dar los alimentos, abandona la casa de éste por causa injustificada.
+V. Si el alimentista, sin consentimiento del que debe dar los alimentos, abandona la casa de éste por causa injustificada.
 
 ###### Artículo 532.
 
@@ -3662,17 +3662,17 @@ El deudor alimentario deberá informar de inmediato al Juez y al acreedor alimen
 
 En el Registro de Deudores Alimentarios Morosos se harán las inscripciones a que se refiere el artículo 521 del presente Código. Dicho registro contendrá:
 
-Nombre, apellidos, Registro Federal de Contribuyentes y Clave Única del Registro de Población del deudor alimentario moroso;
+I. Nombre, apellidos, Registro Federal de Contribuyentes y Clave Única del Registro de Población del deudor alimentario moroso;
 
-Nombre del acreedor o acreedores alimentarios;
+II. Nombre del acreedor o acreedores alimentarios;
 
-Datos del acta que acrediten el vínculo entre deudor y acreedor alimentario, en su caso;
+III. Datos del acta que acrediten el vínculo entre deudor y acreedor alimentario, en su caso;
 
-Número de pagos incumplidos y monto del adeudo alimentario;
+IV. Número de pagos incumplidos y monto del adeudo alimentario;
 
-Órgano jurisdiccional que ordena el registro; y
+V. Órgano jurisdiccional que ordena el registro; y
 
-Datos del expediente o causa jurisdiccional de la que deriva su inscripción.
+VI. Datos del expediente o causa jurisdiccional de la que deriva su inscripción.
 
 ###### Artículo 534 Bis 1.
 
@@ -3680,15 +3680,15 @@ Datos del expediente o causa jurisdiccional de la que deriva su inscripción.
 
 El certificado a que se refiere el artículo 28 de la Ley del Registro Civil para el Estado de Sonora contendrá lo siguiente:
 
-Nombre, apellidos Registro Federal de Contribuyentes y Clave Única de Registro de Población del deudor alimentario moroso;
+I. Nombre, apellidos Registro Federal de Contribuyentes y Clave Única de Registro de Población del deudor alimentario moroso;
 
-Número de acreedores alimentarios;
+II. Número de acreedores alimentarios;
 
-Monto de la obligación adeudada;
+III. Monto de la obligación adeudada;
 
-Órgano jurisdiccional que ordeno el registro, y
+IV. Órgano jurisdiccional que ordeno el registro, y
 
-Datos del expediente o causa jurisdiccional de la que deriva su inscripción.
+V. Datos del expediente o causa jurisdiccional de la que deriva su inscripción.
 
 El Certificado a que se refiere el presente artículo, será expedido por el Registro Civil dentro de los tres días hábiles contados a partir de su solicitud.
 
@@ -3698,11 +3698,11 @@ El Certificado a que se refiere el presente artículo, será expedido por el Reg
 
 Procede la cancelación de la inscripción en el Registro de Deudores Alimentarios Morosos en los siguientes supuestos:
 
-Cuando el deudor demuestra en juicio haber cumplido con su obligación alimentaria y que la misma está garantizada;
+I. Cuando el deudor demuestra en juicio haber cumplido con su obligación alimentaria y que la misma está garantizada;
 
-Cuando al momento de dictar sentencia condenatoria, la pensión de alimentos se establezca en un porcentaje del sueldo que percibe el deudor alimentario; y
+II. Cuando al momento de dictar sentencia condenatoria, la pensión de alimentos se establezca en un porcentaje del sueldo que percibe el deudor alimentario; y
 
-Cuando el deudor alimentario, una vez condenado, demuestra haber cumplido con su obligación alimentaria, por un lapso de noventa días y habiendo también demostrado que la pensión está garantizada en lo futuro.
+III. Cuando el deudor alimentario, una vez condenado, demuestra haber cumplido con su obligación alimentaria, por un lapso de noventa días y habiendo también demostrado que la pensión está garantizada en lo futuro.
 
 El Juez de lo Familiar ordenará al titular del Registro Civil del Estado la cancelación de la inscripción en el Registro de Deudores Alimentarios Morosos.
 
@@ -3714,19 +3714,19 @@ El Juez de lo Familiar ordenará al titular del Registro Civil del Estado la can
 
 Son objeto del patrimonio de familia:
 
-La casa, cualquiera que sea su valor, siempre que se trate de un inmueble destinado a la habitación de la familia;
+I. La casa, cualquiera que sea su valor, siempre que se trate de un inmueble destinado a la habitación de la familia;
 
-El mobiliario y equipo de la vivienda familiar, siempre que estén perfectamente identificados y su valor no exceda de 3,000 salarios mínimos diarios en la capital del Estado;
+II. El mobiliario y equipo de la vivienda familiar, siempre que estén perfectamente identificados y su valor no exceda de 3,000 salarios mínimos diarios en la capital del Estado;
 
-Los libros y el equipo para ejercer profesión u oficio;
+III. Los libros y el equipo para ejercer profesión u oficio;
 
-Los animales destinados a la explotación doméstica, cuyo valor no exceda de 2,000 salarios mínimos diarios en la capital del Estado;
+IV. Los animales destinados a la explotación doméstica, cuyo valor no exceda de 2,000 salarios mínimos diarios en la capital del Estado;
 
-Una parcela cultivable directamente por los beneficiarios del patrimonio de familia, siempre que no exceda de cinco hectáreas;
+V. Una parcela cultivable directamente por los beneficiarios del patrimonio de familia, siempre que no exceda de cinco hectáreas;
 
-La maquinaria y equipo necesarios para el cultivo de dicha parcela; y
+VI. La maquinaria y equipo necesarios para el cultivo de dicha parcela; y
 
-Un vehículo de transporte con valor no superior a 5,000 salarios mínimos diarios en la capital del Estado, perfectamente identificable y cuya propiedad esté debidamente acreditada.
+VII. Un vehículo de transporte con valor no superior a 5,000 salarios mínimos diarios en la capital del Estado, perfectamente identificable y cuya propiedad esté debidamente acreditada.
 
 ###### Artículo 536.
 
@@ -3764,17 +3764,17 @@ Cada familia sólo puede constituir un patrimonio. Los que se constituyan despu�
 
 El miembro de la familia que quiera constituir el patrimonio, lo manifestará por escrito al juez de su domicilio o al notario público de su elección de la demarcación notarial en la que se ubiquen los bienes inmuebles que formaran parte de dicho patrimonio, designando con toda precisión los bienes que van a quedar afectados demostrando, además:
 
-Que es mayor de edad o que ésta emancipado;
+I. Que es mayor de edad o que ésta emancipado;
 
-Que está domiciliado en el lugar donde se quiere constituir el patrimonio;
+II. Que está domiciliado en el lugar donde se quiere constituir el patrimonio;
 
-La existencia de la familia a cuyo favor se va a constituir el patrimonio. La prueba de los vínculos familiares se hará con las copias certificadas de las actas del Registro Civil;
+III. La existencia de la familia a cuyo favor se va a constituir el patrimonio. La prueba de los vínculos familiares se hará con las copias certificadas de las actas del Registro Civil;
 
 *REFORMADA, B.O. 1 DE MARZO DE 2011*
 
-Que son propiedad del constituyente, los bienes destinados al patrimonio y que no reportan ningún gravamen fuera de las servidumbres. También podrá constituirse cuando se trate de la casa que esté gravada únicamente mediante el préstamo hipotecario otorgado para su adquisición, en cuyo caso el patrimonio de familia no afectará al acreedor hipotecario; y
+IV. Que son propiedad del constituyente, los bienes destinados al patrimonio y que no reportan ningún gravamen fuera de las servidumbres. También podrá constituirse cuando se trate de la casa que esté gravada únicamente mediante el préstamo hipotecario otorgado para su adquisición, en cuyo caso el patrimonio de familia no afectará al acreedor hipotecario; y
 
-(DEROGADA, B.O. 15 DE JUNIO DE 2015)
+V. (DEROGADA, B.O. 15 DE JUNIO DE 2015)
 
 ###### Artículo 543.
 
@@ -3810,11 +3810,11 @@ Las personas que tienen derecho a disfrutar del patrimonio de familia, el tutor 
 
 Con el objeto de favorecer la formación del patrimonio de familia, se venderán a las personas que tengan capacidad legal para constituirlo y que quieran hacerlo, los bienes raíces que a continuación se expresan:
 
-Los terrenos pertenecientes al Gobierno del Estado o a los Municipios, que no estén destinados a un servicio público, ni sean de uso común.
+I. Los terrenos pertenecientes al Gobierno del Estado o a los Municipios, que no estén destinados a un servicio público, ni sean de uso común.
 
 Para la adquisición de estos terrenos tienen preferencia sobre cualquier otro, excepto su poseedor, la persona que desee constituir un patrimonio de familia.
 
-Los terrenos que el gobierno adquiera para dedicarlos a la constitución del patrimonio de las familias que cuenten con escasos recursos.
+II. Los terrenos que el gobierno adquiera para dedicarlos a la constitución del patrimonio de las familias que cuenten con escasos recursos.
 
 ###### Artículo 548.
 
@@ -3828,17 +3828,17 @@ El que desee constituir el patrimonio de familia con la clase de bienes a que se
 
 *REFORMADA, B.O. 1 DE MARZO DE 2011*
 
-Que sea de nacionalidad mexicana;
+I. Que sea de nacionalidad mexicana;
 
 *REFORMADA, B.O. 1 DE MARZO DE 2011*
 
-Su aptitud la de sus familiares para desempeñar algún oficio, profesión, industria o comercio;
+II. Su aptitud la de sus familiares para desempeñar algún oficio, profesión, industria o comercio;
 
-Que él o sus dependientes poseen los instrumentos y demás objetos indispensables para ejercer la ocupación a que se dediquen;
+III. Que él o sus dependientes poseen los instrumentos y demás objetos indispensables para ejercer la ocupación a que se dediquen;
 
-El promedio de sus ingresos, a fin de calcular, su capacidad para cubrir el precio del terreno que se le venda; y
+IV. El promedio de sus ingresos, a fin de calcular, su capacidad para cubrir el precio del terreno que se le venda; y
 
-Que carece de bienes.
+V. Que carece de bienes.
 
 ###### Artículo 550.
 
@@ -3866,23 +3866,23 @@ Puede disminuirse el patrimonio de familia cuando se demuestre que su disminuci�
 
 El patrimonio de familia se extingue:
 
-Cuando todos los beneficiarios dejen de tener derecho a percibir alimentos;
+I. Cuando todos los beneficiarios dejen de tener derecho a percibir alimentos;
 
-Cuando sin causa justificada la familia deje de habitar por un año la casa que debe servirle de morada, o de cultivar por su cuenta y por dos años consecutivos, la parcela respectiva;
+II. Cuando sin causa justificada la familia deje de habitar por un año la casa que debe servirle de morada, o de cultivar por su cuenta y por dos años consecutivos, la parcela respectiva;
 
-Cuando se demuestre que hay gran necesidad o notoria utilidad para la familia, de que el patrimonio quede extinguido;
-
-*REFORMADA, B.O. 15 DE JUNIO DE 2015*
-
-Cuando por causa de utilidad pública se expropien los bienes que lo constituyen;
+III. Cuando se demuestre que hay gran necesidad o notoria utilidad para la familia, de que el patrimonio quede extinguido;
 
 *REFORMADA, B.O. 15 DE JUNIO DE 2015*
 
-Cuando, tratándose del patrimonio formado con los bienes vendidos por las autoridades mencionadas en el artículo 547 de este Código, se declare judicialmente nula o rescindida la venta de esos bienes; y
+IV. Cuando por causa de utilidad pública se expropien los bienes que lo constituyen;
+
+*REFORMADA, B.O. 15 DE JUNIO DE 2015*
+
+V. Cuando, tratándose del patrimonio formado con los bienes vendidos por las autoridades mencionadas en el artículo 547 de este Código, se declare judicialmente nula o rescindida la venta de esos bienes; y
 
 *ADICIONADA, B.O. 15 DE JUNIO DE 2015*
 
-Cuando la persona o personas que lo constituyeron, lo consideren conveniente.
+VI. Cuando la persona o personas que lo constituyeron, lo consideren conveniente.
 
 ###### Artículo 555.
 

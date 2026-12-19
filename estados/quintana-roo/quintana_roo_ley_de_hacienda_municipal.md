@@ -77,23 +77,23 @@ S.M.G.- Salario Mínimo General Vigente diario en el Estado de Quintana Roo.
 
 Es objeto del Impuesto Predial:
 
-La propiedad de predios urbanos y suburbanos;
+I. La propiedad de predios urbanos y suburbanos;
 
-La propiedad de predios rústicos;
+II. La propiedad de predios rústicos;
 
-La propiedad ejidal urbana; y
+III. La propiedad ejidal urbana; y
 
 *REFORMADO PRIMER PARRAFO, P.O. 20 DE DICIEMBRE DE 2004*
 
-La posesión de predios, urbanos y suburbanos y rústicos en los casos siguientes:
+IV. La posesión de predios, urbanos y suburbanos y rústicos en los casos siguientes:
 
-\- Cuando no exista o se desconozca al propietario.
+a). - Cuando no exista o se desconozca al propietario.
 
-\- Cuando se derive de contrato de promesa de venta, de venta con reserva de dominio y de promesa de venta de certificado de participación inmobiliaria de vivienda, de simple uso de cualquier otro título similar que autorice la ocupación material del inmueble aún cuando los mencionados contratos, certificados o títulos, se hayan celebrado u obtenido con motivo de operaciones de fideicomiso.
+b). - Cuando se derive de contrato de promesa de venta, de venta con reserva de dominio y de promesa de venta de certificado de participación inmobiliaria de vivienda, de simple uso de cualquier otro título similar que autorice la ocupación material del inmueble aún cuando los mencionados contratos, certificados o títulos, se hayan celebrado u obtenido con motivo de operaciones de fideicomiso.
 
-\- Cuando los predios que menciona el Artículo siguiente no sean explotados por la Federación, el estado o los municipios.
+c). - Cuando los predios que menciona el Artículo siguiente no sean explotados por la Federación, el estado o los municipios.
 
-\- Cuando exista desmembración de la propiedad de manera que una persona tenga la nuda propiedad y otra el usufructo.
+d). - Cuando exista desmembración de la propiedad de manera que una persona tenga la nuda propiedad y otra el usufructo.
 
 El objeto del impuesto predial incluye la propiedad o posesión de las construcciones permanentes.
 
@@ -103,7 +103,7 @@ En los predios rústicos incluye la propiedad o posesión de las construcciones 
 
 *ADICIONADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-Los inmuebles que forman parte del patrimonio de los organismos públicos descentralizados federales, estatales y municipales que se utilizan para viviendas o para oficinas administrativas, cuyos propósitos sean distintos a los de su objeto.
+V. Los inmuebles que forman parte del patrimonio de los organismos públicos descentralizados federales, estatales y municipales que se utilizan para viviendas o para oficinas administrativas, cuyos propósitos sean distintos a los de su objeto.
 
 ###### Artículo 6º.
 
@@ -117,23 +117,23 @@ SUJETOS DEL IMPUESTO
 
 Son sujetos por deuda propia y con responsabilidad directa del Impuesto Predial:
 
-Los propietarios de predios urbanos, suburbanos y rústicos;
+I. Los propietarios de predios urbanos, suburbanos y rústicos;
 
-Los poseedores de predios urbanos en los casos a que se refiere la Fracción IV de Artículo 5º;
+II. Los poseedores de predios urbanos en los casos a que se refiere la Fracción IV de Artículo 5º;
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-El fiduciario, mientras no transmita la propiedad del predio al fideicomisario o a otras personas en cumplimiento del fideicomiso. Los poseedores o usufructuarios de un bien fideicomitido, tendrán responsabilidad solidaria;
+III. El fiduciario, mientras no transmita la propiedad del predio al fideicomisario o a otras personas en cumplimiento del fideicomiso. Los poseedores o usufructuarios de un bien fideicomitido, tendrán responsabilidad solidaria;
 
-Los propietarios de construcciones levantadas en terrenos que no sean de su propiedad, los que tendrán además responsabilidad solidaria con el impuesto que corresponda al terreno;
+IV. Los propietarios de construcciones levantadas en terrenos que no sean de su propiedad, los que tendrán además responsabilidad solidaria con el impuesto que corresponda al terreno;
 
-Los poseedores de certificados de derechos, de los que se derivan un derecho de propiedad o posesión agrario, otorgado por el organismo encargado de la regulación de tenencias de la tierra; y
+V. Los poseedores de certificados de derechos, de los que se derivan un derecho de propiedad o posesión agrario, otorgado por el organismo encargado de la regulación de tenencias de la tierra; y
 
-Los propietarios de pisos, departamentos, viviendas o locales que formen parte de un condominio;
+VI. Los propietarios de pisos, departamentos, viviendas o locales que formen parte de un condominio;
 
 *ADICIONADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-Los gobiernos federales (sic), estatales y municipales, en los casos que marca la fracción V del Artículo 5° de esta Ley.
+VII. Los gobiernos federales (sic), estatales y municipales, en los casos que marca la fracción V del Artículo 5° de esta Ley.
 
 ###### Artículo 8º.
 
@@ -175,19 +175,19 @@ TARIFAS
 
 *REFORMADA, P. O. 28 DE DICIEMBRE DE 2001*
 
-En la ZONA "A", se aplicarán las siguientes tasas por cada año:
+I. En la ZONA "A", se aplicarán las siguientes tasas por cada año:
 
 *REFORMADO, P.O. 16 DE DICIEMBRE DE 2003*
 
-\- En predios urbanos o rústicos que su valor no exceda de \$ 10,000.00 2.3 S.M.G.
+a). - En predios urbanos o rústicos que su valor no exceda de \$ 10,000.00 2.3 S.M.G.
 
 *REFORMADO, P.O. 16 DE DICIEMBRE DE 2003*
 
-\- De 10,001.00 en adelante. 13.8 al millar.
+b). - De 10,001.00 en adelante. 13.8 al millar.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2002*
 
-\- Predios rústicos:
+c). - Predios rústicos:
 
 1.- Predios rústicos 8.0 al millar
 
@@ -203,7 +203,7 @@ En la ZONA "A", se aplicarán las siguientes tasas por cada año:
 
 5.- Predios rústicos clasificados como pequeña propiedad rural. 9.2 al millar.
 
-\- Cuando alguno de estos predios, con excepción de los rústicos, no cuenten con banquetas, bardas o construcciones permanentes, en lugar de las tarifas que anteceden, pagarán las siguientes tarifas:
+d). - Cuando alguno de estos predios, con excepción de los rústicos, no cuenten con banquetas, bardas o construcciones permanentes, en lugar de las tarifas que anteceden, pagarán las siguientes tarifas:
 
 1.- Predios que no cuenten con banquetas 20.7 al millar
 
@@ -217,19 +217,19 @@ En la ZONA "A", se aplicarán las siguientes tasas por cada año:
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2001*
 
-En la ZONA "B", se aplicarán las siguientes tasas por cada año:
+II. En la ZONA "B", se aplicarán las siguientes tasas por cada año:
 
 *REFORMADO, P.O. 16 DE DICIEMBRE DE 2003*
 
-\- En predios urbanos o rústicos que su valor no exceda de \$10,000.00 2.3 S.M.G.
+a). - En predios urbanos o rústicos que su valor no exceda de \$10,000.00 2.3 S.M.G.
 
 *REFORMADO, P.O. 16 DE DICIEMBRE DE 2003*
 
-\- De \$ 10,001.00 en adelante 18.4 al millar
+b). - De \$ 10,001.00 en adelante 18.4 al millar
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2002*
 
-\- Predios rústicos:
+c). - Predios rústicos:
 
 1.- Predios rústicos 8.0 al millar
 
@@ -243,7 +243,7 @@ En la ZONA "B", se aplicarán las siguientes tasas por cada año:
 
 5.- Predios rústicos clasificados como pequeña propiedad rural 8 al millar.
 
-\- Cuando alguno de estos predios, con excepción de los rústicos, no cuenten con: banquetas, bardas o construcciones permanentes, en lugar de las tarifas que anteceden, pagarán las siguientes tarifas:
+d). - Cuando alguno de estos predios, con excepción de los rústicos, no cuenten con: banquetas, bardas o construcciones permanentes, en lugar de las tarifas que anteceden, pagarán las siguientes tarifas:
 
 1.- Predios que no cuenten con banquetas 20.7 al millar
 
@@ -257,17 +257,17 @@ En la ZONA "B", se aplicarán las siguientes tasas por cada año:
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2001*
 
-En la ZONA "C", se aplicarán las siguientes tasas por cada año:
+III. En la ZONA "C", se aplicarán las siguientes tasas por cada año:
 
 *REFORMADO, P.O. 16 DE DICIEMBRE DE 2003*
 
-\- En predios urbanos o rústicos que su valor no exceda de \$18,000.00 2.5 S.M.G.
+a). - En predios urbanos o rústicos que su valor no exceda de \$18,000.00 2.5 S.M.G.
 
-\- Predios urbanos 6.9 al millar
+b). - Predios urbanos 6.9 al millar
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2002*
 
-\- Predios rústicos:
+c). - Predios rústicos:
 
 1.- Predios rústicos 8.0 al millar
 
@@ -281,7 +281,7 @@ En la ZONA "C", se aplicarán las siguientes tasas por cada año:
 
 4.- Predios rústicos clasificados como pequeña propiedad rural 8 al millar
 
-\- Cuando alguno de estos predios con excepción de los rústicos, no cuenten con: banquetas, bardas o construcciones permanentes, en lugar de las tarifas que anteceden, pagarán las siguientes tarifas:
+d). - Cuando alguno de estos predios con excepción de los rústicos, no cuenten con: banquetas, bardas o construcciones permanentes, en lugar de las tarifas que anteceden, pagarán las siguientes tarifas:
 
 1.- Predios que no cuenten con banquetas 7 al millar
 
@@ -311,19 +311,19 @@ Están exentos del pago del Impuesto Predial:
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-Los predios del dominio público de la federación, de los Estados y de los Municipios, salvo que tales bienes sean utilizados por entidades paraestatales o por particulares, bajo cualquier título, para fines administrativos o propósitos distintos a los de su objeto público.
+I. Los predios del dominio público de la federación, de los Estados y de los Municipios, salvo que tales bienes sean utilizados por entidades paraestatales o por particulares, bajo cualquier título, para fines administrativos o propósitos distintos a los de su objeto público.
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2000*
 
-Los inmuebles pertenecientes a los institutos de vivienda del Estado o Municipios tratándose de reservas territoriales, lotificaciones no otorgadas; salvo que los inmuebles cumplan con lo establecido en el Artículo 5º Fracción IV de esta ley.
+II. Los inmuebles pertenecientes a los institutos de vivienda del Estado o Municipios tratándose de reservas territoriales, lotificaciones no otorgadas; salvo que los inmuebles cumplan con lo establecido en el Artículo 5º Fracción IV de esta ley.
 
 *ADICIONADA, P.O. 29 DE DICIEMBRE DE 2000*
 
-El fundo legal.
+III. El fundo legal.
 
 *ADICIONADA, P.O. 20 DE DICIEMBRE DE 2006*
 
-La propiedad comunal ejidal, parcelaria, de dominio pleno, cuando éstos pertenezcan a ejidatarios del núcleo ejidal de que se trate, con excepción de solares urbanos.
+IV. La propiedad comunal ejidal, parcelaria, de dominio pleno, cuando éstos pertenezcan a ejidatarios del núcleo ejidal de que se trate, con excepción de solares urbanos.
 
 ###### Artículo 17.
 
@@ -405,17 +405,17 @@ TARIFA
 
 ZONA "A" ZONA "B" ZONA "C"
 
-Dramas, zarzuelas, 8% En todas las Zonas comedia y Opera
+I. Dramas, zarzuelas, 8% En todas las Zonas comedia y Opera
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 16 DE DICIEMBRE DE 2003*
 
-Variedades y similares, aún cuando se realicen en lugares como restaurantes, bares, cabarets, salones de fiesta o baile y centros nocturnos 30% En todas las Zonas
+II. Variedades y similares, aún cuando se realicen en lugares como restaurantes, bares, cabarets, salones de fiesta o baile y centros nocturnos 30% En todas las Zonas
 
 Cuando no se expidan boletos o comprobantes, la Tesorería Municipal, respectiva fijará cuota diaria de 2.5 a 15 4.0 a 20 5.0 a 30
 
 S.M.G. S.M.G. S.M.G.
 
-Circos 8% En todas las Zonas.
+III. Circos 8% En todas las Zonas.
 
 O en (sic) caso la tesorería fijará, una cuota diaria de 3.0 a 6.0 3.0 a 6.0 40 a 7.0
 
@@ -423,29 +423,29 @@ S.M.G. S.M.G. S.M.G.
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-Corridas de toros de:
+IV. Corridas de toros de:
 
 O en su caso la cuota que fije la Tesorería municipal de: 12% En todas las Zonas.
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-Jaripeos 12% En todas las Zonas.
+V. Jaripeos 12% En todas las Zonas.
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-Box y lucha 12% En todas las Zonas.
+VI. Box y lucha 12% En todas las Zonas.
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-Juegos deportivos 12% En todas las Zonas.
+VII. Juegos deportivos 12% En todas las Zonas.
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-Kermesses, verbenas, del: 12% En todas las Zonas.
+VIII. Kermesses, verbenas, del: 12% En todas las Zonas.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 16 DE DICIEMBRE DE 2003*
 
-Ferias y juegos mecánicos en general 10% En todas las Zonas.
+IX. Ferias y juegos mecánicos en general 10% En todas las Zonas.
 
 Cuando no se expidan boletos o comprobantes, la Tesorería Municipal respectiva fijará cuotas diarias por cada juego de: 1.0 a 10 1.5 a 12.5 2.0 a 15
 
@@ -453,25 +453,25 @@ S.M.G. S.M.G. S.M.G.
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2007*
 
-Bailes públicos de: De 7 a 90 S.M.G. En todas las Zonas.
+X. Bailes públicos de: De 7 a 90 S.M.G. En todas las Zonas.
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-Otros no especificados, siempre que no estén gravados por el I.V.A. Del 15 al 30% En todas las Zonas.
+XI. Otros no especificados, siempre que no estén gravados por el I.V.A. Del 15 al 30% En todas las Zonas.
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-Aparatos automáticos y eléctricos no musicales que trabajan con cualquier tipo de ficha o moneda, y electrónicos, mensuales por cada juego de: 0.5 a 5.0 1.0 a 5.0 1.0 a 5.0
+XII. Aparatos automáticos y eléctricos no musicales que trabajan con cualquier tipo de ficha o moneda, y electrónicos, mensuales por cada juego de: 0.5 a 5.0 1.0 a 5.0 1.0 a 5.0
 
 S.M.G. S.M.G. S.M.G.
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2004*
 
-Proyecciones públicas con fines lucrativos excepto cines del: 10 al 30% En todas las Zonas.
+XIII. Proyecciones públicas con fines lucrativos excepto cines del: 10 al 30% En todas las Zonas.
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 2002*
 
-Juegos
+XIV. Juegos
 
 Electromecánicos que funcionen con
 
@@ -483,7 +483,7 @@ S.M.G. S.M.G. S.M.G.
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 2002*
 
-Video juegos;
+XV. Video juegos;
 
 cuota mensual por máquina de: 2 a 3 2 a 3 2 a 3
 
@@ -491,7 +491,7 @@ S.M.G. S.M.G. S.M.G.
 
 *REFORMADA, P.O. 12 DE DICIEMBRE DE 2008*
 
-Eventos de Luz y sonido 5 a 20 S.M.G. en todas las Zonas.
+XVI. Eventos de Luz y sonido 5 a 20 S.M.G. en todas las Zonas.
 
 ###### Artículo 26.
 
@@ -499,17 +499,17 @@ El impuesto deberá pagarse ante la Tesorería Municipal de la siguiente forma:
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-Cuando se determine una cuota fija, a más tardar el día siguiente en que se entreguen al contribuyente los boletos sellados, o en su defecto el día en que se celebre o inicie el evento.
+I. Cuando se determine una cuota fija, a más tardar el día siguiente en que se entreguen al contribuyente los boletos sellados, o en su defecto el día en que se celebre o inicie el evento.
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-El 50% del impuesto, antes de recoger los boletos sellados, cuando el mismo se calcule como un porcentaje del ingreso. Este anticipo se calculará sobre el valor total del boletaje sellado. El saldo del impuesto se entregará al interventor nombrado por la Tesorería Municipal, inmediatamente antes de dar inicio el evento.
+II. El 50% del impuesto, antes de recoger los boletos sellados, cuando el mismo se calcule como un porcentaje del ingreso. Este anticipo se calculará sobre el valor total del boletaje sellado. El saldo del impuesto se entregará al interventor nombrado por la Tesorería Municipal, inmediatamente antes de dar inicio el evento.
 
-Dentro de los tres días hábiles siguientes al de la fecha de notificación, cuando se trate de liquidaciones adicionales para rectificar errores de liquidaciones anteriores o por alguna otra causa.
+III. Dentro de los tres días hábiles siguientes al de la fecha de notificación, cuando se trate de liquidaciones adicionales para rectificar errores de liquidaciones anteriores o por alguna otra causa.
 
 *ADICIONADA, P.O. 20 DE DICIEMBRE DE 2004*
 
-En el caso de ingresos derivados de video juegos ya sea preponderante o adicional, deberán efectuar su pago en los primeros cinco días de cada mes.
+IV. En el caso de ingresos derivados de video juegos ya sea preponderante o adicional, deberán efectuar su pago en los primeros cinco días de cada mes.
 
 ###### Artículo 27.
 
@@ -517,31 +517,31 @@ Son obligaciones de los sujetos del impuesto:
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2004*
 
-Obtener ante la autoridad Municipal competente, el permiso correspondiente antes de anunciar una función o serie de éstas; así como manifestar y obtener permiso de la autoridad Municipal para la actividad de los video juegos o similares, mediante escrito libre o en las formas autorizadas.
+I. Obtener ante la autoridad Municipal competente, el permiso correspondiente antes de anunciar una función o serie de éstas; así como manifestar y obtener permiso de la autoridad Municipal para la actividad de los video juegos o similares, mediante escrito libre o en las formas autorizadas.
 
-Anotar en la solicitud del permiso la naturaleza del espectáculo, días, fecha y lugar en que haya de efectuarse, la clasificación de asientos, el máximo de espectadores que podrá contener el local y acompañar tres ejemplares del programa respectivo;
+II. Anotar en la solicitud del permiso la naturaleza del espectáculo, días, fecha y lugar en que haya de efectuarse, la clasificación de asientos, el máximo de espectadores que podrá contener el local y acompañar tres ejemplares del programa respectivo;
 
-Permitir que el personal que designe la Tesorería Municipal vigile el cumplimiento de las disposiciones de esta Ley y demás ordenamientos en vigor;
+III. Permitir que el personal que designe la Tesorería Municipal vigile el cumplimiento de las disposiciones de esta Ley y demás ordenamientos en vigor;
 
-Presentar a la Tesorería Municipal los boletos o contraseñas para su resello, absteniéndose de venderlos si no está cubierto este requisito, aún cuando no haya impuesto a enterar;
+IV. Presentar a la Tesorería Municipal los boletos o contraseñas para su resello, absteniéndose de venderlos si no está cubierto este requisito, aún cuando no haya impuesto a enterar;
 
-Dar aviso a la Tesorería Municipal, cuando menos con tres horas de anticipación a aquélla en que deba principiar la función, de cualquier variación a los programas en lo referente a los precios, horario, lugar de celebración o tipo de espectáculo;
+V. Dar aviso a la Tesorería Municipal, cuando menos con tres horas de anticipación a aquélla en que deba principiar la función, de cualquier variación a los programas en lo referente a los precios, horario, lugar de celebración o tipo de espectáculo;
 
-No permitir a persona alguna la entrada sin el correspondiente boleto, salvo a los empleados y policías, para el desempeño de su (sic) funciones y a los empleados del establecimiento;
+VI. No permitir a persona alguna la entrada sin el correspondiente boleto, salvo a los empleados y policías, para el desempeño de su (sic) funciones y a los empleados del establecimiento;
 
-Entregar al interventor al terminar cada función, los boletos inutilizados;
-
-*REFORMADA, P.O. 16 DE DICIEMBRE DE 2003*
-
-En el caso de contribuyentes cuya actividad preponderante sea la presentación de espectáculos, o que sin serlo realicen esta actividad de manera continua, deberán registrarse en el Padrón Municipal de Contribuyentes y cumplir con todas las obligaciones que a estos les imponen los ordenamientos legales del Municipio;
+VII. Entregar al interventor al terminar cada función, los boletos inutilizados;
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-Las personas físicas y morales o unidades económicas que sean propietarios o arrendatarios de los locales en donde se celebren eventos relacionados en este capítulo, serán responsables solidarios de los impuestos y derechos y demás obligaciones generadas y no cubiertos por los organizadores y de los accesorios y sanciones a los que se hayan hecho acreedores, siempre y cuando no hayan notificado previamente a la Tesorería de la celebración de dicho evento;
+VIII. En el caso de contribuyentes cuya actividad preponderante sea la presentación de espectáculos, o que sin serlo realicen esta actividad de manera continua, deberán registrarse en el Padrón Municipal de Contribuyentes y cumplir con todas las obligaciones que a estos les imponen los ordenamientos legales del Municipio;
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-Garantizar el pago del impuesto. El tesorero Municipal podrá, si lo considera conveniente, bajo su responsabilidad dispensar dicha garantía.
+IX. Las personas físicas y morales o unidades económicas que sean propietarios o arrendatarios de los locales en donde se celebren eventos relacionados en este capítulo, serán responsables solidarios de los impuestos y derechos y demás obligaciones generadas y no cubiertos por los organizadores y de los accesorios y sanciones a los que se hayan hecho acreedores, siempre y cuando no hayan notificado previamente a la Tesorería de la celebración de dicho evento;
+
+*REFORMADA, P.O. 16 DE DICIEMBRE DE 2003*
+
+X. Garantizar el pago del impuesto. El tesorero Municipal podrá, si lo considera conveniente, bajo su responsabilidad dispensar dicha garantía.
 
 ###### Artículo 28.
 
@@ -625,11 +625,11 @@ TARIFA
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2006*
 
-Bicicletas y triciclos 1.5 S.M.G.
+I. Bicicletas y triciclos 1.5 S.M.G.
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2006*
 
-Coches y carros de mano o tracción animal 1.5 S.M.G.
+II. Coches y carros de mano o tracción animal 1.5 S.M.G.
 
 Si el período de circulación del vehículo es menor de un semestre, solo causará el 50% de las cuotas anteriores.
 
@@ -649,31 +649,31 @@ Es objeto de este impuesto:
 
 *REFORMADA [N. DE E. REPUBLICADA], P.O. 16 DE DICIEMBRE DE 2003*
 
-La obtención de premios derivados de la celebración de loterías, rifas, sorteos y concursos.
+I. La obtención de premios derivados de la celebración de loterías, rifas, sorteos y concursos.
 
 Para efectos de este impuesto no se considera como premio, el reintegro correspondiente al billete que permitió participar en loterías; y
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-La enajenación de billetes y demás comprobantes que permita participar en rifas, loterías, concursos y sorteos.
+II. La enajenación de billetes y demás comprobantes que permita participar en rifas, loterías, concursos y sorteos.
 
 ###### Artículo 40.
 
 Son sujetos de este impuesto:
 
-Las personas físicas o morales que obtengan ingresos derivados de premios por loterías, rifas, sorteos y concursos; y
+I. Las personas físicas o morales que obtengan ingresos derivados de premios por loterías, rifas, sorteos y concursos; y
 
-Las personas físicas o morales que obtengan ingresos por enajenación de billetes y demás comprobantes que permitan participar en rifas, loterías, concursos y sorteos;
+II. Las personas físicas o morales que obtengan ingresos por enajenación de billetes y demás comprobantes que permitan participar en rifas, loterías, concursos y sorteos;
 
 *ADICIONADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-Las personas físicas o morales que reciban, registren, crucen o capten apuestas permitidas de conformidad con la Ley Federal de Juegos y Sorteos, no obstante que el organizador del evento se encuentre fuera del territorio del Municipio y que el evento de cuyo resultado dependa la obtención de premios, se celebre también fuera del territorio Municipal;
+III. Las personas físicas o morales que reciban, registren, crucen o capten apuestas permitidas de conformidad con la Ley Federal de Juegos y Sorteos, no obstante que el organizador del evento se encuentre fuera del territorio del Municipio y que el evento de cuyo resultado dependa la obtención de premios, se celebre también fuera del territorio Municipal;
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE TRANSITORIO NOVENO DEL DECRETO QUE MODIFICA LA LEY.
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2009*
 
-Las personas físicas o morales que realicen rifas, sorteos y concursos mediante la entrega de vales, talones, billetes o cualquier otro comprobante que permita participar en los mismos, de manera gratuita.
+IV. Las personas físicas o morales que realicen rifas, sorteos y concursos mediante la entrega de vales, talones, billetes o cualquier otro comprobante que permita participar en los mismos, de manera gratuita.
 
 Las Dependencias del Gobierno Federal, Gobierno del estado, los municipios y los organismos públicos descentralizados de la Administración Pública Federal, cuyo objeto social sea la obtención de recursos para destinarlos a la asistencia pública, estarán exentos en el pago de este impuesto, por la obtención de los ingresos derivados de la enajenación de billetes y demás comprobantes que permitan participar en loterías, rifas, sorteos y concursos de toda clase.
 
@@ -689,35 +689,35 @@ Los organizadores que celebren loterías, rifas, sorteos, concursos de toda clas
 
 Será base del impuesto:
 
-Tratándose de premios en efectivo, el monto total del ingreso obtenido sin deducción alguna;
+I. Tratándose de premios en efectivo, el monto total del ingreso obtenido sin deducción alguna;
 
-Tratándose de premios en especie, será base del impuesto el valor con el que se promocione cada uno de los premios, o en su defecto, el valor de su facturación, siempre y cuando dichos valores coincidan con el valor de mercado de Artículos idénticos o semejantes al momento de su causación; y
+II. Tratándose de premios en especie, será base del impuesto el valor con el que se promocione cada uno de los premios, o en su defecto, el valor de su facturación, siempre y cuando dichos valores coincidan con el valor de mercado de Artículos idénticos o semejantes al momento de su causación; y
 
-Para los sujetos de este impuesto que organicen o celebren loterías, rifas, sorteos, por concursos de toda clase, se considera el valor total de la emisión de los boletos, billetes, contraseñas o cualquier otro comprobante que permita participar en cualquiera de los eventos de este impuesto;
-
-*ADICIONADA, P.O. 16 DE DICIEMBRE DE 2003*
-
-Tratándose de apuestas y juegos permitidos el monto total que se reciba, registre, cruce o capte en las apuestas;
+III. Para los sujetos de este impuesto que organicen o celebren loterías, rifas, sorteos, por concursos de toda clase, se considera el valor total de la emisión de los boletos, billetes, contraseñas o cualquier otro comprobante que permita participar en cualquiera de los eventos de este impuesto;
 
 *ADICIONADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-Tratándose de entrega de comprobantes, billetes o cualquier otro comprobante que permita participar en rifas, sorteos y concursos de manera gratuita, se considerará como base para el cálculo de este impuesto la que se establece en la fracción II.
+IV. Tratándose de apuestas y juegos permitidos el monto total que se reciba, registre, cruce o capte en las apuestas;
+
+*ADICIONADA, P.O. 16 DE DICIEMBRE DE 2003*
+
+V. Tratándose de entrega de comprobantes, billetes o cualquier otro comprobante que permita participar en rifas, sorteos y concursos de manera gratuita, se considerará como base para el cálculo de este impuesto la que se establece en la fracción II.
 
 ###### Artículo 42.
 
 Este impuesto se calculará aplicando a la base, la tasa correspondiente, de acuerdo a las tasas siguientes:
 
-Sobre los ingresos obtenidos por premios derivados de loterías, rifas, sorteos y concursos: 6%; y
+I. Sobre los ingresos obtenidos por premios derivados de loterías, rifas, sorteos y concursos: 6%; y
 
-Sobre los ingresos obtenidos por la enajenación de billetes y demás comprobantes que permitan participar de loterías, rifas, sorteos o concursos de todo tipo: 10%;
-
-*ADICIONADA, P.O. 16 DE DICIEMBRE DE 2003*
-
-El 6% de la base a que se refiere la fracción IV del artículo 41 cuando se trate de apuestas y juegos permitidos;
+II. Sobre los ingresos obtenidos por la enajenación de billetes y demás comprobantes que permitan participar de loterías, rifas, sorteos o concursos de todo tipo: 10%;
 
 *ADICIONADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-El 5% de la base a que se refiere la fracción V del artículo 41, cuando se trate de comprobantes, billetes o cualquier otro comprobante que permita participar en rifas, sorteos y concursos de manera gratuita.
+III. El 6% de la base a que se refiere la fracción IV del artículo 41 cuando se trate de apuestas y juegos permitidos;
+
+*ADICIONADA, P.O. 16 DE DICIEMBRE DE 2003*
+
+IV. El 5% de la base a que se refiere la fracción V del artículo 41, cuando se trate de comprobantes, billetes o cualquier otro comprobante que permita participar en rifas, sorteos y concursos de manera gratuita.
 
 ###### Artículo 43.
 
@@ -733,15 +733,15 @@ El impuesto por la venta de los boletos, billetes, contraseñas o cualquier otro
 
 Los sujetos del impuesto por la enajenación de billetes y demás comprobantes que permitan participar en rifas, loterías, sorteos y concursos de toda clase, tendrán las siguientes obligaciones, además de las señaladas en otros artículos de este ordenamiento:
 
-Los contribuyentes de este impuesto deberán cumplir con las obligaciones y avisos que señala el Código Fiscal Municipal.
+I. Los contribuyentes de este impuesto deberán cumplir con las obligaciones y avisos que señala el Código Fiscal Municipal.
 
-Manifestar ante la autoridad fiscal competente las reglas para la celebración de las actividades objeto de este impuesto antes de que inicie la distribución de los boletos o cualquier otro comprobante que permita participar en las mismas.
+II. Manifestar ante la autoridad fiscal competente las reglas para la celebración de las actividades objeto de este impuesto antes de que inicie la distribución de los boletos o cualquier otro comprobante que permita participar en las mismas.
 
-Presentar ante la Tesorería Municipal, siete días antes del inicio de la venta, los comprobantes que permitan participar en los eventos, para su resello, una vez celebrado el evento de que se trate, entregarán los comprobantes no vendidos a la Tesorería Municipal para su verificación.
+III. Presentar ante la Tesorería Municipal, siete días antes del inicio de la venta, los comprobantes que permitan participar en los eventos, para su resello, una vez celebrado el evento de que se trate, entregarán los comprobantes no vendidos a la Tesorería Municipal para su verificación.
 
-Proporcionar a la persona que obtenga el premio, constancia de retención del impuesto.
+IV. Proporcionar a la persona que obtenga el premio, constancia de retención del impuesto.
 
-Cuando los sujetos realicen eventos en varios establecimientos acumularán la información de todos ellos en la declaración que corresponda a su domicilio fiscal en la jurisdicción, identificando los ingresos, comprobantes, premios y apuestas por establecimiento.
+V. Cuando los sujetos realicen eventos en varios establecimientos acumularán la información de todos ellos en la declaración que corresponda a su domicilio fiscal en la jurisdicción, identificando los ingresos, comprobantes, premios y apuestas por establecimiento.
 
 #### Capítulo VI · DEL IMPUESTO A MÚSICOS Y CANCIONEROS PROFESIONALES
 
@@ -763,11 +763,11 @@ TARIFA
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2006*
 
-Conjuntos musicales, por elemento, cada día de actuación, de 0.5 S.M.G. hasta 4.0 S.M.G.
+I. Conjuntos musicales, por elemento, cada día de actuación, de 0.5 S.M.G. hasta 4.0 S.M.G.
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2006*
 
-Solistas, pagarán por cada día de función de 0.5 S.M.G. hasta 4.0 S.M.G.
+II. Solistas, pagarán por cada día de función de 0.5 S.M.G. hasta 4.0 S.M.G.
 
 ###### Artículo 48.
 
@@ -779,31 +779,31 @@ El pago de este impuesto debe efectuarse en la Tesorería Municipal, a más tard
 
 Son obligaciones de los sujetos del impuesto:
 
-Registrarse en la Tesorería Municipal y proporcionar los siguientes datos:
+I. Registrarse en la Tesorería Municipal y proporcionar los siguientes datos:
 
-\- Domicilio para recibir notificaciones.
+a). - Domicilio para recibir notificaciones.
 
-\- Relación de nombres de los integrantes del conjunto.
+b). - Relación de nombres de los integrantes del conjunto.
 
-\- Establecimiento donde lleva a cabo su actividad en caso de tener uno fijo;
+c). - Establecimiento donde lleva a cabo su actividad en caso de tener uno fijo;
 
-Dar aviso a la Tesorería Municipal en caso de suspensión temporal o definitiva de actividades, cuando menos con tres días de anticipación a la fecha de suspensión.
+II. Dar aviso a la Tesorería Municipal en caso de suspensión temporal o definitiva de actividades, cuando menos con tres días de anticipación a la fecha de suspensión.
 
 Igualmente se presentará aviso de existir algún cambio en los datos a que se refiere la Fracción I de este Artículo; y
 
-Proporcionar a la Tesorería Municipal dentro del plazo que ésta conceda, los permisos y demás documentos que se les solicite en relación con el pago de este impuesto.
+III. Proporcionar a la Tesorería Municipal dentro del plazo que ésta conceda, los permisos y demás documentos que se les solicite en relación con el pago de este impuesto.
 
 ###### Artículo 50.
 
 Son sujetos responsables solidarios de este impuesto, los propietarios de los establecimientos donde actúen músicos, cantantes o artistas profesionales, por lo que deberán manifestar a la Tesorería Municipal dentro de los tres días siguientes a la firma del contrato:
 
-\- Nombre y número de los integrantes.
+a). - Nombre y número de los integrantes.
 
-\- Nombre y domicilio del establecimiento, donde se desarrollará la actividad.
+b). - Nombre y domicilio del establecimiento, donde se desarrollará la actividad.
 
-\- Fecha y hora de presentación.
+c). - Fecha y hora de presentación.
 
-\- Permisos y documentos que se les soliciten en relación con el pago de este impuesto.
+d). - Permisos y documentos que se les soliciten en relación con el pago de este impuesto.
 
 Asimismo, tendrán la facultad y obligación de retener y enterar el impuesto respectivo en la Tesorería Municipal al día siguiente de la terminación del contrato respectivo o en su caso, en forma mensual.
 
@@ -815,57 +815,57 @@ Asimismo, tendrán la facultad y obligación de retener y enterar el impuesto re
 
 Los derechos que establece este capítulo, se causarán por la ejecución de las siguientes obras públicas de urbanización:
 
-Tuberías de distribución de agua potable;
+I. Tuberías de distribución de agua potable;
 
-Atarjeas;
+II. Atarjeas;
 
-Conexión de las redes de agua potable a fraccionamientos de terrenos;
+III. Conexión de las redes de agua potable a fraccionamientos de terrenos;
 
-Conexión del sistema de atarjeas a fraccionamientos de terrenos;
+IV. Conexión del sistema de atarjeas a fraccionamientos de terrenos;
 
-Banquetas;
+V. Banquetas;
 
-Pavimentos;
+VI. Pavimentos;
 
-Alumbrado público;
+VII. Alumbrado público;
 
-Muros de tabique aplanado y pintados; y
+VIII. Muros de tabique aplanado y pintados; y
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-Construcción, reordenamiento y mejoras en áreas urbanizadas.
+IX. Construcción, reordenamiento y mejoras en áreas urbanizadas.
 
 ###### Artículo 52.
 
 Para que causen los derechos de cooperación a que se refiere el Artículo anterior, será necesario que los predios beneficiados se encuentren en alguna de las siguientes circunstancias:
 
-Que tengan frente a la calle donde se hubiera ejecutado las obras, si son exteriores; y
+I. Que tengan frente a la calle donde se hubiera ejecutado las obras, si son exteriores; y
 
-Que tengan acceso a la calle en las que hubieran efectuado las obras, si son interiores;
+II. Que tengan acceso a la calle en las que hubieran efectuado las obras, si son interiores;
 
 *ADICIONADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-Que estén incluidos en un programa de reordenamiento o mejoras aprobado por el Municipio.
+III. Que estén incluidos en un programa de reordenamiento o mejoras aprobado por el Municipio.
 
 ###### Artículo 53.
 
 Están obligados a pagar los derechos de cooperación:
 
-Los propietarios de los predios a que se refiere el Artículo anterior; y
+I. Los propietarios de los predios a que se refiere el Artículo anterior; y
 
-Los poseedores de dichos predios en los casos siguientes:
+II. Los poseedores de dichos predios en los casos siguientes:
 
-\- Cuando no exista propietario.
+a). - Cuando no exista propietario.
 
-\- Cuando la posesión del predio se derive del contrato de promesa de venta, de venta con reserva de dominio y promesa de venta por certificado de participación inmobiliaria, mientras éstos estén en vigor no se traslade el dominio del predio. Si se trata de las obras a que se refiere el Artículo 51, los derechos serán pagados por las empresas fraccionadoras;
-
-*ADICIONADA, P.O. 16 DE DICIEMBRE DE 2003*
-
-Cuando se trate de edificios sujetos al régimen de condominio, se considerará que la totalidad del predio recibe el beneficio, por lo que la parte a cargo de cada propietario se determinará multiplicando el indiviso de cada uno por el total a pagar que le corresponda al edificio. En el caso de las áreas comunes pagarán las partes alícuotas que le corresponde de las áreas comunes;
+b). - Cuando la posesión del predio se derive del contrato de promesa de venta, de venta con reserva de dominio y promesa de venta por certificado de participación inmobiliaria, mientras éstos estén en vigor no se traslade el dominio del predio. Si se trata de las obras a que se refiere el Artículo 51, los derechos serán pagados por las empresas fraccionadoras;
 
 *ADICIONADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-El fiduciario mientras no transmita la propiedad del predio al fideicomisario o a otras personas en cumplimiento del fideicomiso.
+III. Cuando se trate de edificios sujetos al régimen de condominio, se considerará que la totalidad del predio recibe el beneficio, por lo que la parte a cargo de cada propietario se determinará multiplicando el indiviso de cada uno por el total a pagar que le corresponda al edificio. En el caso de las áreas comunes pagarán las partes alícuotas que le corresponde de las áreas comunes;
+
+*ADICIONADA, P.O. 16 DE DICIEMBRE DE 2003*
+
+IV. El fiduciario mientras no transmita la propiedad del predio al fideicomisario o a otras personas en cumplimiento del fideicomiso.
 
 *ADICIONADO, P.O. 16 DE DICIEMBRE DE 2003*
 
@@ -883,11 +883,11 @@ Los derechos de cooperación para obras públicas se pagarán de acuerdo con el 
 
 El municipio tendrá a su cargo el costo de las obras públicas que se ejecutan a los frentes de los edificios públicos y jardines de uso común. Asimismo, estarán a su cargo los gastos erogados en los proyectos y estudios previos que se requieran para estas obras. El costo de las obras comprenderá los siguientes conceptos:
 
-\- El de la ejecución material de la obra, considerando exclusivamente el precio que se pague al constructor de la misma.
+a). - El de la ejecución material de la obra, considerando exclusivamente el precio que se pague al constructor de la misma.
 
-\- Los gastos de financiamiento para la ejecución de la misma, incluyendo los que se eroguen para obtenerlo, los de administración en su caso y de los intereses que devengue.
+b). - Los gastos de financiamiento para la ejecución de la misma, incluyendo los que se eroguen para obtenerlo, los de administración en su caso y de los intereses que devengue.
 
-\- Gastos de supervisión.
+c). - Gastos de supervisión.
 
 Los notarios y demás Federatarios (sic) no autorizarán actos de traslación de dominio ni el personal del Registro Público de la Propiedad hará las inscripciones respectivas, si no se comprueba que se ha pagado los derechos de cooperación para obras públicas, y en caso de incumplimiento a esta disposición serán solidariamente responsables con el contribuyente, del pago de los derechos que se hubieran omitido.
 
@@ -895,25 +895,25 @@ Los notarios y demás Federatarios (sic) no autorizarán actos de traslación de
 
 La determinación de los derechos de cooperación para obras públicas, se sujetará a las reglas siguientes:
 
-Si se trata de tuberías de distribución de agua potable o de atarjeas, por cada metro lineal de frente del predio:
+I. Si se trata de tuberías de distribución de agua potable o de atarjeas, por cada metro lineal de frente del predio:
 
-\- Si es una sola tubería y va por el eje de la calle, se considerarán beneficiadas ambas aceras y por los predios con frente a uno y otro lado de la calle será cobrado el 50% de las cuotas unitarias que correspondan proporcionalmente a cada metro lineal de los predios beneficiados.
+a). - Si es una sola tubería y va por el eje de la calle, se considerarán beneficiadas ambas aceras y por los predios con frente a uno y otro lado de la calle será cobrado el 50% de las cuotas unitarias que correspondan proporcionalmente a cada metro lineal de los predios beneficiados.
 
-\- Si es una tubería instalada en uno de los lados de la calle y sólo se presta servicio a los predios de la acera más cercana, será cobrado el total de la cuota a los propietarios o poseedores de dichos predios. Si la misma tubería beneficia también a los de la otra acera, se cobrará el 50%.
+b). - Si es una tubería instalada en uno de los lados de la calle y sólo se presta servicio a los predios de la acera más cercana, será cobrado el total de la cuota a los propietarios o poseedores de dichos predios. Si la misma tubería beneficia también a los de la otra acera, se cobrará el 50%.
 
-\- Si son dos o más tuberías y se instalan a ambos lados del arroyo o por el eje de la calle, serán cobradas íntegras las cuotas correspondientes;
+c). - Si son dos o más tuberías y se instalan a ambos lados del arroyo o por el eje de la calle, serán cobradas íntegras las cuotas correspondientes;
 
-En los casos de la construcción de banquetas y guarniciones, los derechos serán cobrados a los propietarios o poseedores de los predios ubicados en la acera en las que se hubieren realizado las obras y se determinará, multiplicando la cuota unitaria en metros cuadrados que corresponda, atendiendo al costo de la obra, por el número de metros lineales del ancho de la banqueta;
+II. En los casos de la construcción de banquetas y guarniciones, los derechos serán cobrados a los propietarios o poseedores de los predios ubicados en la acera en las que se hubieren realizado las obras y se determinará, multiplicando la cuota unitaria en metros cuadrados que corresponda, atendiendo al costo de la obra, por el número de metros lineales del ancho de la banqueta;
 
-Cuando se trate de pavimentos, los derechos serán causados en la siguiente forma:
+III. Cuando se trate de pavimentos, los derechos serán causados en la siguiente forma:
 
-\- Si la pavimentación cubre la totalidad del ancho, cubrirán los derechos los propietarios o poseedores de los predios ubicados frente a ambas aceras de la vía pública que se pavimente. El monto de los derechos se determinará multiplicando la cuota unitaria en metros cuadrados que corresponda, atendiendo al costo del pavimento construido, por el número de metros lineales comprendidos desde la guarnición de la banqueta hasta el eje del arroyo, y el producto por el número de metros lineales de frente de cada predio.
+a). - Si la pavimentación cubre la totalidad del ancho, cubrirán los derechos los propietarios o poseedores de los predios ubicados frente a ambas aceras de la vía pública que se pavimente. El monto de los derechos se determinará multiplicando la cuota unitaria en metros cuadrados que corresponda, atendiendo al costo del pavimento construido, por el número de metros lineales comprendidos desde la guarnición de la banqueta hasta el eje del arroyo, y el producto por el número de metros lineales de frente de cada predio.
 
-\- Si la pavimentación cubre únicamente una faja cuyo ancho sea igual o menor a la mitad del ancho del arroyo, sólo cubrirán estos derechos los propietarios o poseedores de los predios situados frente a la acera más cercana a la parte del arroyo que se haya pavimentado. El monto de los derechos se determinará multiplicando la cuota unitaria en metros cuadrados que corresponda, atendiendo al costo del pavimento construido, por el ancho de metros lineales de la faja pavimentada, y el producto, por el número de metros lineales del frente del predio.
+b). - Si la pavimentación cubre únicamente una faja cuyo ancho sea igual o menor a la mitad del ancho del arroyo, sólo cubrirán estos derechos los propietarios o poseedores de los predios situados frente a la acera más cercana a la parte del arroyo que se haya pavimentado. El monto de los derechos se determinará multiplicando la cuota unitaria en metros cuadrados que corresponda, atendiendo al costo del pavimento construido, por el ancho de metros lineales de la faja pavimentada, y el producto, por el número de metros lineales del frente del predio.
 
-\- Si la obra de pavimentación cubre la faja que comprenda ambos lados del eje de este arroyo, pero sin que abarque todo el ancho de éste, los propietarios o poseedores de los predios situados en ambas aceras cubrirán los derechos proporcionalmente al ancho de la faja pavimentada, comprendida dentro de cada una de las mitades del arroyo. Los derechos que correspondan por cada predio se determinarán de acuerdo con la regla que establece el inciso anterior, aplicada separadamente a cada una de las fajas comprendidas a uno y otro lado del eje del arroyo;
+c). - Si la obra de pavimentación cubre la faja que comprenda ambos lados del eje de este arroyo, pero sin que abarque todo el ancho de éste, los propietarios o poseedores de los predios situados en ambas aceras cubrirán los derechos proporcionalmente al ancho de la faja pavimentada, comprendida dentro de cada una de las mitades del arroyo. Los derechos que correspondan por cada predio se determinarán de acuerdo con la regla que establece el inciso anterior, aplicada separadamente a cada una de las fajas comprendidas a uno y otro lado del eje del arroyo;
 
-Los derechos para obras de alumbrado público serán pagados por los propietarios o poseedores de los predios ubicados en ambas aceras y se determinará la cuota unitaria en metros cuadrados que corresponda, atendiendo al costo de la obra de iluminación por el número de metros lineales del frente de cada predio; y
+IV. Los derechos para obras de alumbrado público serán pagados por los propietarios o poseedores de los predios ubicados en ambas aceras y se determinará la cuota unitaria en metros cuadrados que corresponda, atendiendo al costo de la obra de iluminación por el número de metros lineales del frente de cada predio; y
 
 En los casos de la construcción de bardas aplanadas y pintadas, los derechos serán cobrados a los propietarios, poseedores y usufructuarios por metro cuadrado, de acuerdo a los costos de mercado que rijan al tiempo de la construcción.
 
@@ -935,21 +935,21 @@ Están exentos de pago de derechos de cooperación, los Municipios, el Estado y 
 
 Todos los servicios que proporcione la Oficina de Tránsito, causarán los derechos con arreglo a lo siguiente:
 
-Vehículos que se matriculen y registren en las oficinas del estado:
+I. Vehículos que se matriculen y registren en las oficinas del estado:
 
-\- Automóviles y camiones 2.0 S.M.G.
+a). - Automóviles y camiones 2.0 S.M.G.
 
-\- Motocicletas 1.0 S.M.G.
+b). - Motocicletas 1.0 S.M.G.
 
 *REFORMADO, P.O. 20 DE DICIEMBRE DE 2006*
 
-\- Bicicletas y triciclos 0.5 S.M.G.
+c). - Bicicletas y triciclos 0.5 S.M.G.
 
-\- Carros y carretas de tracción animal 0.5 S.M.G.
+d). - Carros y carretas de tracción animal 0.5 S.M.G.
 
-\- Carros de mano 0.5 S.M.G.
+e). - Carros de mano 0.5 S.M.G.
 
-\- Remolque hasta de 10 toneladas 1.0 S.M.G.
+f). - Remolque hasta de 10 toneladas 1.0 S.M.G.
 
 Más de 10 y hasta 15 toneladas 1.0 S.M.G.
 
@@ -957,11 +957,11 @@ Más de 15 y hasta 20 toneladas 1.5 S.M.G.
 
 Más de 20 o más toneladas 2.5 S.M.G.
 
-\- Lanchas particulares de 5 y hasta 10 metros 3.5 S.M.G.
+g). - Lanchas particulares de 5 y hasta 10 metros 3.5 S.M.G.
 
-\- Lanchas particulares de 11 metros en adelante 4.5 S.M.G.
+h). - Lanchas particulares de 11 metros en adelante 4.5 S.M.G.
 
-\- Lanchas para el servicio público
+i). - Lanchas para el servicio público
 
 Hasta 5 metros 13.5 S.M.G.
 
@@ -969,71 +969,71 @@ Más de 5 a 10 metros 19.5 S.M.G.
 
 De más de 10 metros 45.0 S.M.G.
 
-Derechos de control vehicular:
+II. Derechos de control vehicular:
 
-\- Para automóviles y camionetas particulares hasta de dos toneladas, 10% del Impuesto Sobre Tenencia o Uso de Vehículos, del año calendario vigente o 6.3 S.M.G., cualquiera que sea el mayor.
+a). - Para automóviles y camionetas particulares hasta de dos toneladas, 10% del Impuesto Sobre Tenencia o Uso de Vehículos, del año calendario vigente o 6.3 S.M.G., cualquiera que sea el mayor.
 
-\- Para camiones particulares hasta de ocho toneladas, 55% del Impuesto Sobre Tenencia y Uso de Vehículos del año calendario vigente o 6.0 S.M.G., cualquiera que sea mayor. De más de ocho toneladas, un 56% del Impuesto Sobre Tenencia y Uso de Vehículos del año calendario vigente o 7.0 S.M.G. cualquiera que sea el mayor.
+b). - Para camiones particulares hasta de ocho toneladas, 55% del Impuesto Sobre Tenencia y Uso de Vehículos del año calendario vigente o 6.0 S.M.G., cualquiera que sea mayor. De más de ocho toneladas, un 56% del Impuesto Sobre Tenencia y Uso de Vehículos del año calendario vigente o 7.0 S.M.G. cualquiera que sea el mayor.
 
-\- Para automóviles y camionetas en servicio público:
+c). - Para automóviles y camionetas en servicio público:
 
 1.- Taxis: un 10% del Impuesto Sobre Tenencia y Uso de Vehículos del año calendario vigente o 8.0 S.M.G., cualquiera que sea el mayor.
 
 2.- Arrendadoras: un 18% del Impuesto Sobre Tenencia y Uso de Vehículos del año calendario vigente o 17 S.M.G., cualquiera que sea mayor.
 
-\- Para camiones de servicio público local:
+d). - Para camiones de servicio público local:
 
 1.- Hasta de ocho toneladas, un 60% del Impuesto Sobre Tenencia y Uso de Vehículos del año calendario vigente o 8.0 S.M.G., cualquiera que sea el mayor.
 
 2.- Más de ocho toneladas, un 60% del Impuesto Sobre Tenencia y Uso de Vehículos del año calendario vigente o 11.5 S.M.G., cualquiera que sea el mayor.
 
-\- Para autobuses de servicio local 11.0 S.M.G.
+e). - Para autobuses de servicio local 11.0 S.M.G.
 
-\- Para autobuses particulares, un 50% del Impuesto Sobre Tenencia y Uso de Vehículos del año calendario vigente o 6.3 S.M.G., cualquiera que sea mayor.
+f). - Para autobuses particulares, un 50% del Impuesto Sobre Tenencia y Uso de Vehículos del año calendario vigente o 6.3 S.M.G., cualquiera que sea mayor.
 
-\- Para remolque 3.0 S.M.G.
+g). - Para remolque 3.0 S.M.G.
 
-\- Para motocicletas, cada año:
+h). - Para motocicletas, cada año:
 
 1.- Particulares 1.0 S.M.G.
 
 2.- Arrendadora 2.2 S.M.G.
 
-\- Para bicicletas, cada año:
+i). - Para bicicletas, cada año:
 
 1.- Particulares 1.0 S.M.G.
 
 2.- Servicio público 2.2 S.M.G.
 
-\- Para triciclos, cada año:
+j). - Para triciclos, cada año:
 
 1.- Particulares 1.0 S.M.G.
 
 2.- Servicio público 2.2 S.M.G.
 
-\- Para carros de tracción animal 1.0 S.M.G.
+k). - Para carros de tracción animal 1.0 S.M.G.
 
-\- Para carros de mano 1.0 S.M.G.
+I). - Para carros de mano 1.0 S.M.G.
 
-\- Para demostración, permisos provisionales para circulación de vehículos con vigencia de 15 días 3.0 S.M.G.
+m). - Para demostración, permisos provisionales para circulación de vehículos con vigencia de 15 días 3.0 S.M.G.
 
-\- Por expedición de tarjetas de circulación 0.5 S.M.G.
+n). - Por expedición de tarjetas de circulación 0.5 S.M.G.
 
-\- Por refrendo de calcomanía identificadora de placas, un 10% del Impuesto Sobre Tenencia y Uso de Vehículos del año calendario vigente, o 2.0 S.M.G., cualquiera que sea mayor.
+o). - Por refrendo de calcomanía identificadora de placas, un 10% del Impuesto Sobre Tenencia y Uso de Vehículos del año calendario vigente, o 2.0 S.M.G., cualquiera que sea mayor.
 
-\- Por placas de demostración 6.3 S.M.G.
+p). - Por placas de demostración 6.3 S.M.G.
 
 Tratándose de derecho vehicular, del inciso "a" a la "n" deberán de pagar en un plazo de 30 días, en el caso del inciso "o", el plazo del pago será los primeros tres meses de cada año;
 
-(DEROGADO [N. DE E. ESTE PÁRRAFO], P.O. 8 DE DICIEMBRE DE 2023)
+III. (DEROGADO [N. DE E. ESTE PÁRRAFO], P.O. 8 DE DICIEMBRE DE 2023)
 
-\- (DEROGADO, P.O. 8 DE DICIEMBRE DE 2023)
+a). - (DEROGADO, P.O. 8 DE DICIEMBRE DE 2023)
 
-\- (DEROGADO, P.O. 8 DE DICIEMBRE DE 2023)
+b). - (DEROGADO, P.O. 8 DE DICIEMBRE DE 2023)
 
-\- (DEROGADO, P.O. 8 DE DICIEMBRE DE 2023)
+c). - (DEROGADO, P.O. 8 DE DICIEMBRE DE 2023)
 
-\- (DEROGADO, P.O. 8 DE DICIEMBRE DE 2023)
+d). - (DEROGADO, P.O. 8 DE DICIEMBRE DE 2023)
 
 *ADICIONADO, P.O. 8 DE DICIEMBRE DE 2023*
 
@@ -1043,11 +1043,11 @@ Los ayuntamientos podrán continuar con la expedición, renovación y reposició
 
 *REFORMADA SU NUMERACIÓN [N. DE E. REPUBLICADA], P.O. 8 DE DICIEMBRE DE 2023*
 
-Por arrastre de grúa 8.3 S.M.G.
+IV. Por arrastre de grúa 8.3 S.M.G.
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2023*
 
-Por día de Estancia de vehículos en el corralón 0.4 S.M.G.
+V. Por día de Estancia de vehículos en el corralón 0.4 S.M.G.
 
 REGISTRO DE VEHÍCULOS
 
@@ -1055,9 +1055,9 @@ REGISTRO DE VEHÍCULOS
 
 Para efecto del registro de vehículos, se estará a lo siguiente:
 
-Cuando se trate del primer registro, los derechos deberán ser cubiertos en el momento en que se efectúe; y
+I. Cuando se trate del primer registro, los derechos deberán ser cubiertos en el momento en que se efectúe; y
 
-Los registros subsecuentes deberán cubrirse en el mes de enero de cada año.
+II. Los registros subsecuentes deberán cubrirse en el mes de enero de cada año.
 
 DOTACIÓN Y CANJE DE PLACAS
 
@@ -1113,67 +1113,67 @@ TARIFA:
 
 ZONA "A" ZONA "B" ZONA"C"
 
-Nacimientos:
+I. Nacimientos:
 
-\- (DEROGADO, P.O. 8 DE OCTUBRE DE 2014)
+a). - (DEROGADO, P.O. 8 DE OCTUBRE DE 2014)
 
-\- (DEROGADO, P.O. 8 DE OCTUBRE DE 2014)
+b). - (DEROGADO, P.O. 8 DE OCTUBRE DE 2014)
 
-\- (DEROGADO, P.O. 8 DE OCTUBRE DE 2014)
+c). - (DEROGADO, P.O. 8 DE OCTUBRE DE 2014)
 
-\- (DEROGADO, P.O. 8 DE OCTUBRE DE 2014)
-
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
-
-\- Rectificación de las actas de nacimiento 0.5 S.M.G. 0.5 S.M.G. 0.5 S.M.G.
-
-Matrimonios:
+d). - (DEROGADO, P.O. 8 DE OCTUBRE DE 2014)
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- En las oficinas del registro civil en días y horas hábiles 1.0 S.M.G. 1.5 S.M.G. 2.0 S.M.G.
+e). - Rectificación de las actas de nacimiento 0.5 S.M.G. 0.5 S.M.G. 0.5 S.M.G.
+
+II. Matrimonios:
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- En las oficinas del registro civil en días y horas inhábiles 3.5 S.M.G. 4.5 S.M.G. 5.5 S.M.G.
+a). - En las oficinas del registro civil en días y horas hábiles 1.0 S.M.G. 1.5 S.M.G. 2.0 S.M.G.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Fuera de las oficinas del registro civil en días y horas hábiles 5.5 S.M.G. 6.0 S.M.G. 6.5 S.M.G.
+b). - En las oficinas del registro civil en días y horas inhábiles 3.5 S.M.G. 4.5 S.M.G. 5.5 S.M.G.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Fuera de las oficinas del registro civil en sábados y domingos y días festivos 18.5 S.M.G. 20.0 S.M.G. 22.5 S.M.G.
+c). - Fuera de las oficinas del registro civil en días y horas hábiles 5.5 S.M.G. 6.0 S.M.G. 6.5 S.M.G.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Registro de matrimonios contraídos por mexicanos fuera de la República 7.5 S.M.G. 8.0 S.M.G. 8.5 S.M.G.
+d). - Fuera de las oficinas del registro civil en sábados y domingos y días festivos 18.5 S.M.G. 20.0 S.M.G. 22.5 S.M.G.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Rectificación de actas de matrimonio 1.0 S.M.G. 1.0 S.M.G. 1.0 S.M.G.
+e). - Registro de matrimonios contraídos por mexicanos fuera de la República 7.5 S.M.G. 8.0 S.M.G. 8.5 S.M.G.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Matrimonio entre extranjeros en la oficina del Registro Civil 45.0 S.M.G. 55.0 S.M.G. 65.0 S.M.G.
+f). - Rectificación de actas de matrimonio 1.0 S.M.G. 1.0 S.M.G. 1.0 S.M.G.
+
+*REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
+
+g). - Matrimonio entre extranjeros en la oficina del Registro Civil 45.0 S.M.G. 55.0 S.M.G. 65.0 S.M.G.
 
 *REFORMADO, P.O. 16 DE DICIEMBRE DE 2003*
 
-\- Matrimonio entre extranjeros fuera de la oficina del Registro Civil 50.0 S.M.G. 60.0 S.M.G. 70.0 S.M.G.
+h). - Matrimonio entre extranjeros fuera de la oficina del Registro Civil 50.0 S.M.G. 60.0 S.M.G. 70.0 S.M.G.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Matrimonio entre extranjeros y mexicanos en las oficinas del Registro
+i). - Matrimonio entre extranjeros y mexicanos en las oficinas del Registro
 
 Civil 10.0 S.M.G. 15.0 S.M.G. 20.0 S.M.G.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Matrimonio entre extranjeros y mexicanos fuera de las oficinas del registro civil 12.0 S.M.G. 17.0 S.M.G. 22.00 S.M.G.
+j). - Matrimonio entre extranjeros y mexicanos fuera de las oficinas del registro civil 12.0 S.M.G. 17.0 S.M.G. 22.00 S.M.G.
 
-Divorcios:
+III. Divorcios:
 
-\- Divorcios voluntarios
+a). - Divorcios voluntarios
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
@@ -1193,91 +1193,91 @@ Divorcios:
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Por cada acta de divorcio decretada por las autoridades judiciales que se inscriba en el
+b). - Por cada acta de divorcio decretada por las autoridades judiciales que se inscriba en el
 
 Registro Civil 4.5 S.M.G. 5.0 S.M.G. 5.5 S.M.G.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Divorcio entre extranjeros en las oficinas del registro civil 65.0 S.M.G. 75.0 S.M.G. 85.0 S.M.G.
+c). - Divorcio entre extranjeros en las oficinas del registro civil 65.0 S.M.G. 75.0 S.M.G. 85.0 S.M.G.
 
-Por cada acta de supervivencia:
-
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
-
-\- En la oficina 0.3 S.M.G. 0.3 S.M.G. 0.3 S.M.G.
+IV. Por cada acta de supervivencia:
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Levantada a domicilio 1.5 S.M.G. 2.0 S.M.G. 2.5 S.M.G.
+a). - En la oficina 0.3 S.M.G. 0.3 S.M.G. 0.3 S.M.G.
+
+*REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
+
+b). - Levantada a domicilio 1.5 S.M.G. 2.0 S.M.G. 2.5 S.M.G.
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2001*
 
-Tutela, emancipación o adopción 1.0 S.M.G. 1.0 S.M.G. 1.0 S.M.G.
+V. Tutela, emancipación o adopción 1.0 S.M.G. 1.0 S.M.G. 1.0 S.M.G.
 
-Otros:
-
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
-
-\- Inscripción de ejecutorias que declaran la ausencia de alguna persona, la presunción de muerte o que ha perdido la capacidad de administrar bienes. 6.5 S.M.G. 7.0 S.M.G. 7.5 S.M.G.
+VI. Otros:
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Asentamientos de actas de defunción 1.0 S.M.G. 1.0 S.M.G. 1.0 S.M.G.
+a). - Inscripción de ejecutorias que declaran la ausencia de alguna persona, la presunción de muerte o que ha perdido la capacidad de administrar bienes. 6.5 S.M.G. 7.0 S.M.G. 7.5 S.M.G.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Anotaciones marginales 0.5 S.M.G. 0.5 S.M.G. 0.5 S.M.G.
+b). - Asentamientos de actas de defunción 1.0 S.M.G. 1.0 S.M.G. 1.0 S.M.G.
+
+*REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
+
+c). - Anotaciones marginales 0.5 S.M.G. 0.5 S.M.G. 0.5 S.M.G.
 
 *REFORMADO, P.O. 8 DE OCTUBRE DE 2014*
 
-\- Expedición de certificaciones de actas de nacimiento. 0.5 S.M.G. 0.5 S.M.G. 0.5 S.M.G.
+d). - Expedición de certificaciones de actas de nacimiento. 0.5 S.M.G. 0.5 S.M.G. 0.5 S.M.G.
 
 Por la expedición de la primera copia certificada del acta de nacimiento, procederá la exención de su cobro.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Expedición de actas de divorcio 3.5 S.M.G. 3.5 S.M.G. 3.5 S.M.G.
+e). - Expedición de actas de divorcio 3.5 S.M.G. 3.5 S.M.G. 3.5 S.M.G.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Expedición de actas de defunción 1.0 S.M.G. 1.0 S.M.G. 1.0 S.M.G.
+f). - Expedición de actas de defunción 1.0 S.M.G. 1.0 S.M.G. 1.0 S.M.G.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Expedición de actas de matrimonio 1.0 S.M.G. 1.0 S.M.G. 1.0 S.M.G.
+g). - Expedición de actas de matrimonio 1.0 S.M.G. 1.0 S.M.G. 1.0 S.M.G.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Transcripción de documentos 4.0 S.M.G. 4.0 S.M.G. 4.0 S.M.G.
+h). - Transcripción de documentos 4.0 S.M.G. 4.0 S.M.G. 4.0 S.M.G.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Expedición de acta de reconocimiento 1.0 S.M.G. 1.0 S.M.G. 1.0 S.M.G.
+i). - Expedición de acta de reconocimiento 1.0 S.M.G. 1.0 S.M.G. 1.0 S.M.G.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Expedición de acta de adopción 4.0 S.M.G. 4.0 S.M.G. 4.0 S.M.G.
+j). - Expedición de acta de adopción 4.0 S.M.G. 4.0 S.M.G. 4.0 S.M.G.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Expedición de acta de inscripción 4.0 S.M.G 4.0 S.M.G. 4.0 S.M.G.
+k). - Expedición de acta de inscripción 4.0 S.M.G 4.0 S.M.G. 4.0 S.M.G.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Constancia de inexistencia registral 1.0 S.M.G. 1.0 S.M.G. 1.0 S.M.G.
+l). - Constancia de inexistencia registral 1.0 S.M.G. 1.0 S.M.G. 1.0 S.M.G.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Certificación de documentos 10.0 S.M.G. 10.0 S.M.G. 10.0 S.M.G.
+m). - Certificación de documentos 10.0 S.M.G. 10.0 S.M.G. 10.0 S.M.G.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Búsqueda de documentos 10.0 S.M.G. 10.0 S.M.G. 10.0 S.M.G.
+n). - Búsqueda de documentos 10.0 S.M.G. 10.0 S.M.G. 10.0 S.M.G.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Otros no especificados 10.0 S.M.G. 10.0 S.M.G. 10.0 S.M.G.
+o). - Otros no especificados 10.0 S.M.G. 10.0 S.M.G. 10.0 S.M.G.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 1999*
 
@@ -1307,19 +1307,19 @@ Los Oficiales del Registro Civil que actúen sin que hayan sido cubiertos los de
 
 Toda licencia de construcción, sus refrendos y terminación causarán derechos y su pago se efectuará previa expedición, en base a los planos y cálculos a que deba someterse la construcción, una vez que hayan sido aprobados por la autoridad correspondiente de acuerdo a la tipología y aplicando la Tarifa siguiente:
 
-Cuando se trate de casa habitación:
+I. Cuando se trate de casa habitación:
 
 *REFORMADO, P.O. 16 DE DICIEMBRE DE 2003*
 
-\- Quedarán exentas las de interés social cuando sea autoconstrucción, previa verificación de la autoridad correspondiente, y la superficie total de construcción no exceda de 55 m2 de construcción m2 (sic).
+a). - Quedarán exentas las de interés social cuando sea autoconstrucción, previa verificación de la autoridad correspondiente, y la superficie total de construcción no exceda de 55 m2 de construcción m2 (sic).
 
 *REFORMADO, P.O. 16 DE DICIEMBRE DE 2003*
 
-\- De interés medio, con mas 55 m2 hasta 90m2 de construcción, de pagará por m2 de construcción 0.15 S.M.G.
+b). - De interés medio, con mas 55 m2 hasta 90m2 de construcción, de pagará por m2 de construcción 0.15 S.M.G.
 
 *ADICIONADO, P.O. 16 DE DICIEMBRE DE 2003*
 
-Residencial, se pagará por m2 de construcción:
+c) Residencial, se pagará por m2 de construcción:
 
 1.- Residencial Zona Urbana 0.20 S.M.G.
 
@@ -1327,7 +1327,7 @@ Residencial, se pagará por m2 de construcción:
 
 *REFORMADO, P.O. 16 DE DICIEMBRE DE 2003*
 
-\- Por revisión, validación y aprobación de planos:
+d). - Por revisión, validación y aprobación de planos:
 
 1.- En la primera planta, por m2 0.08 S.M.G.
 
@@ -1335,7 +1335,7 @@ Residencial, se pagará por m2 de construcción:
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-Cuando se trate de construcciones destinadas a fines comerciales, y/o de servicios, industriales o de cualquier otra índole distinta a la establecida en la fracción anterior, se pagará por m2 de construcción:
+II. Cuando se trate de construcciones destinadas a fines comerciales, y/o de servicios, industriales o de cualquier otra índole distinta a la establecida en la fracción anterior, se pagará por m2 de construcción:
 
 1.- Comercial y/o de servicios Zona Urbana. 0.25 S.M.G.
 
@@ -1349,15 +1349,15 @@ Las licencias y refrendos de obras comprendidas en la fracción I, se expedirán
 
 *REFORMADO PRIMER PARRAFO, P.O. 16 DE DICIEMBRE 2003*
 
-Fraccionamiento de terreno: Sobre el monto total del presupuesto de obras de urbanización por ejecutar en el fraccionamiento o en las zonas que van a desarrollarse 2%. En este caso los derechos comprenden los gastos de revisión y el estudio de planos y proyectos, así como la, urbanización y se cobrarán en efectivo al quedar definidos los proyectos, antes de iniciar las obras.
+III. Fraccionamiento de terreno: Sobre el monto total del presupuesto de obras de urbanización por ejecutar en el fraccionamiento o en las zonas que van a desarrollarse 2%. En este caso los derechos comprenden los gastos de revisión y el estudio de planos y proyectos, así como la, urbanización y se cobrarán en efectivo al quedar definidos los proyectos, antes de iniciar las obras.
 
 El fraccionamiento de terreno, cuando sea destinado a la vivienda de interés social y popular se cobrará el 1% en los mismos términos del párrafo anterior.
 
-(DEROGADA, P.O. 16 DE DICIEMBRE DE 2003)
+IV. (DEROGADA, P.O. 16 DE DICIEMBRE DE 2003)
 
-(DEROGADA, P.O. 16 DE DICIEMBRE DE 2003)
+V. (DEROGADA, P.O. 16 DE DICIEMBRE DE 2003)
 
-(DEROGADA, P.O. 16 DE DICIEMBRE DE 2003)
+VI. (DEROGADA, P.O. 16 DE DICIEMBRE DE 2003)
 
 *REFORMADO, P.O. 16 DE DICIEMBRE DE 2003*
 
@@ -1377,9 +1377,9 @@ Las licencias de demolición se conferirán previa expedición de las autorizaci
 
 TARIFA
 
-\- Cuando se trate de casa habitación, cualquiera que sea su tipo, por m2 0.15 S.M.G.
+a). - Cuando se trate de casa habitación, cualquiera que sea su tipo, por m2 0.15 S.M.G.
 
-\- Tratándose de construcciones determinadas a fines distintos a lo señalado en el inciso anterior, se cobrará por m2 0.30 S.M.G.
+b). - Tratándose de construcciones determinadas a fines distintos a lo señalado en el inciso anterior, se cobrará por m2 0.30 S.M.G.
 
 ###### Artículo 75.
 
@@ -1393,29 +1393,29 @@ Por la regularización de licencias para obras de construcción, reconstrucción
 
 Por la autorización que realicen los Municipios del régimen de propiedad en condominio o por la subdivisión, fraccionamiento o fusión de predios, se pagará la siguiente tarifa:
 
-Por la autorización del régimen de propiedad en condominio por tipo de construcción:
+I. Por la autorización del régimen de propiedad en condominio por tipo de construcción:
 
-Interés social EXENTO
+a) Interés social EXENTO
 
-Medio 6 S.M.G. por unidad privativa
+b) Medio 6 S.M.G. por unidad privativa
 
-Residencial 8 S.M.G. por unidad privativa
+c) Residencial 8 S.M.G. por unidad privativa
 
-Comercial en Zona Hotelera 10 S.M.G. por unidad privativa
+d) Comercial en Zona Hotelera 10 S.M.G. por unidad privativa
 
-Por la autorización subdivisión o fraccionamiento de predios de tipo general:
+II. Por la autorización subdivisión o fraccionamiento de predios de tipo general:
 
-Cuando resulten 2 lotes 4.60 S.M.G.
+a) Cuando resulten 2 lotes 4.60 S.M.G.
 
-Cuando resulten mas de 2 lotes, 4.03 S.M.G.
+b) Cuando resulten mas de 2 lotes, 4.03 S.M.G.
 
 por cada lote excedente
 
-Por la fusión de predios en general:
+III. Por la fusión de predios en general:
 
-Por la fusión de 2 lotes 4.60 S.M.G.
+a) Por la fusión de 2 lotes 4.60 S.M.G.
 
-Por cada lote que exceda de 2 4.03 S.M.G.
+b) Por cada lote que exceda de 2 4.03 S.M.G.
 
 #### Capítulo V · DE LAS CERTIFICACIONES
 
@@ -1429,27 +1429,27 @@ Las certificaciones o legalizaciones de documentos a que se hace referencia en e
 
 TARIFA
 
-Legalización de firmas 1.0 S.M.G.
+I. Legalización de firmas 1.0 S.M.G.
 
-Expedición de certificados de algún hecho ocurrido en presencia de la autoridad, incluyendo copias certificadas del registro civil 2.0 S.M.G.
+II. Expedición de certificados de algún hecho ocurrido en presencia de la autoridad, incluyendo copias certificadas del registro civil 2.0 S.M.G.
 
-Expedición de copias certificadas de constancias existentes en los archivos del Municipio, por cada hoja 1.0 S.M.G.
+III. Expedición de copias certificadas de constancias existentes en los archivos del Municipio, por cada hoja 1.0 S.M.G.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2002*
 
-Por la expedición de certificados expedidos por la Tesorería Municipal: 2.5 S.M.G. en todas las zonas.
+IV. Por la expedición de certificados expedidos por la Tesorería Municipal: 2.5 S.M.G. en todas las zonas.
 
 ###### Artículo 78.
 
 No causarán los derechos a que se refiere el Artículo anterior la expedición de certificaciones y de copias certificadas:
 
-Solicitadas de oficio por las autoridades de la Federación, del estado y de los municipios;
+I. Solicitadas de oficio por las autoridades de la Federación, del estado y de los municipios;
 
-Las relativas al ramo penal;
+II. Las relativas al ramo penal;
 
-Las que acrediten la clausura de algún establecimiento o cualquiera causa de exención de impuestos o de derechos Federales, estatales o municipales; y
+III. Las que acrediten la clausura de algún establecimiento o cualquiera causa de exención de impuestos o de derechos Federales, estatales o municipales; y
 
-Las de supervivencia de pensionistas de la Federación y los estados y las que acuerde el Ayuntamiento o en su caso el Presidente Municipal conforme a sus facultades.
+IV. Las de supervivencia de pensionistas de la Federación y los estados y las que acuerde el Ayuntamiento o en su caso el Presidente Municipal conforme a sus facultades.
 
 #### Capítulo VI · PANTEONES
 
@@ -1471,43 +1471,43 @@ ZONA "A" ZONA "B" ZONA"C"
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2001*
 
-La concesión temporal o la adquisición a perpetuidad de terrenos en los panteones:
+I. La concesión temporal o la adquisición a perpetuidad de terrenos en los panteones:
 
-\- Primer patio, concesión o refrendos por seis años 0.7 a 6.5 6.5 a 12.0 12.0 a 18.5
-
-S.M.G. S.M.G. S.M.G.
-
-\- Segundo patio, concesión o refrendos por seis años de 0.5 a 4.5 4.5 a 8.5 8.5 a 12.5
+a). - Primer patio, concesión o refrendos por seis años 0.7 a 6.5 6.5 a 12.0 12.0 a 18.5
 
 S.M.G. S.M.G. S.M.G.
 
-\- Primer patio, perpetuidad de 1.3 a 13.0 13.0 a 25.7 25.7 a 38.0
+b). - Segundo patio, concesión o refrendos por seis años de 0.5 a 4.5 4.5 a 8.5 8.5 a 12.5
 
 S.M.G. S.M.G. S.M.G.
 
-\- Segundo patio, perpetuidad de 0.6 a 6.0 6.0 a 12.0 12.0 a 18.0
+c). - Primer patio, perpetuidad de 1.3 a 13.0 13.0 a 25.7 25.7 a 38.0
 
 S.M.G. S.M.G. S.M.G.
 
-\- Zona de restos áridos, osarios a perpetuidad de 0.7 a 6.5 6.5 a 12.0 12.0 a 18.5
+d). - Segundo patio, perpetuidad de 0.6 a 6.0 6.0 a 12.0 12.0 a 18.0
 
 S.M.G. S.M.G. S.M.G.
 
-\- Las inhumaciones en el tercer patio (fosa común) serán gratuitas en todas las zonas.
+e). - Zona de restos áridos, osarios a perpetuidad de 0.7 a 6.5 6.5 a 12.0 12.0 a 18.5
+
+S.M.G. S.M.G. S.M.G.
+
+f). - Las inhumaciones en el tercer patio (fosa común) serán gratuitas en todas las zonas.
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2001*
 
-Autorización de Traslado de cadáveres o restos áridos:
+II. Autorización de Traslado de cadáveres o restos áridos:
 
 TARIFA:
 
 ZONA "A" ZONA "B" ZONA "C"
 
-\- Autorización de traslado de un Cadáver de un municipio a otro, previo permiso sanitario y del Registro Civil de 0.6 a 1.2 1.2 a 1.8 1.8 a 2.4
+a). - Autorización de traslado de un Cadáver de un municipio a otro, previo permiso sanitario y del Registro Civil de 0.6 a 1.2 1.2 a 1.8 1.8 a 2.4
 
 S.M.G. S.M.G. S.M.G.
 
-\- Autorización de traslado de un cadáver de un municipio del
+b). - Autorización de traslado de un cadáver de un municipio del
 
 Estado a otra entidad de la República, previo permiso sanitario y del
 
@@ -1515,47 +1515,47 @@ Registro Civil de 1.2 a 2.0 2.0 a 2.8 2.8 a 3.6
 
 S.M.G. S.M.G. S.M.G.
 
-\- Autorización de traslado de un cadáver de un municipio del
+c). - Autorización de traslado de un cadáver de un municipio del
 
 Estado al extranjero previo permiso sanitario y del registro civil de 3.5 a 7.0 7 a 10.5 10 a 14.0
 
 S.M.G. S.M.G. S.M.G.
 
-\- Autorización de traslado de restos áridos fuera de un municipio del
+d). - Autorización de traslado de restos áridos fuera de un municipio del
 
 Estado al extranjero, previo permiso sanitario y del Registro Civil de 0.6 a 1.2 1.2 a 1.8 1.8 a 2.4
 
 S.M.G. S.M.G. S.M.G.
 
-\- Autorización de traslado de resTos (sic) áridos de un municipio a otro, previo permiso sanitario y del Registro
+e). - Autorización de traslado de resTos (sic) áridos de un municipio a otro, previo permiso sanitario y del Registro
 
 Civil de 0.3 a 0.7 0.7 a 1.1 1.1 a 1.5
 
 S.M.G. S.M.G. S.M.G.
 
-\- Autorización de traslado de Restos áridos de un municipio del Estado al extranjero, previo permiso sanitario y del Registro Civil de 0.3 a 7.0 7.0 a 13.7 13.7 a 21.4 5
+f). - Autorización de traslado de Restos áridos de un municipio del Estado al extranjero, previo permiso sanitario y del Registro Civil de 0.3 a 7.0 7.0 a 13.7 13.7 a 21.4 5
 
 S.M.G. S.M.G. S.M.G.
 
-\- Autorización de traslado de restos áridos de un municipio del Estado a otro Estado de la
+g). - Autorización de traslado de restos áridos de un municipio del Estado a otro Estado de la
 
 República de 0.4 a 0.8 0.8 a 1.2 1.2 a 1.6
 
 S.M.G. S.M.G. S.M.G.
 
-\- Permisos para construir dentro del panteón municipal, a cargo de empleados no municipales, previo pago y entrega de la copia del documento que acredite la propiedad 0.5 S.M.G. 0.75 S.M.G. 1.0 S.M.G.
+h). - Permisos para construir dentro del panteón municipal, a cargo de empleados no municipales, previo pago y entrega de la copia del documento que acredite la propiedad 0.5 S.M.G. 0.75 S.M.G. 1.0 S.M.G.
 
-\- Titulación o reposición de títulos, así como su regularización 3.0 S.M.G. 3.0 S.M.G. 3.0 S.M.G
+i). - Titulación o reposición de títulos, así como su regularización 3.0 S.M.G. 3.0 S.M.G. 3.0 S.M.G
 
 *ADICIONADO, 16 DE DICIEMBRE DE 2003*
 
-Exhumación de cadáveres 0.5 a 3.25 3.25 a 6.0 4.0 a 6.0
+j) Exhumación de cadáveres 0.5 a 3.25 3.25 a 6.0 4.0 a 6.0
 
 S.M.G. S.M.G. S.M.G.
 
 *ADICIONADO, 16 DE DICIEMBRE DE 2003*
 
-Exhumación de cadáveres para su posterior inhumación 0.7 a 4.0 4.0 a 6.0 6.0 a 9.0
+k) Exhumación de cadáveres para su posterior inhumación 0.7 a 4.0 4.0 a 6.0 6.0 a 9.0
 
 S.M.G. S.M.G. S.M.G.
 
@@ -1599,9 +1599,9 @@ TARIFA:
 
 ZONA “A” ZONA “B” ZONA ”C”
 
-Alineación de predios:
+I. Alineación de predios:
 
-\- En las zonas urbanas y residenciales denominadas "A" por la clasificación catastral
+a). - En las zonas urbanas y residenciales denominadas "A" por la clasificación catastral
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
@@ -1619,7 +1619,7 @@ S.M.G. S.M.G. S.M.G.
 
 3.- Por cada metro adicional a los 40 metros de frente 0.1 S.M.G. 0.15 S.M.G. 0.2 S.M.G.
 
-\- En las zonas suburbanas y fuera de zonas residenciales denominadas "B" por la clasificación catastral
+b). - En las zonas suburbanas y fuera de zonas residenciales denominadas "B" por la clasificación catastral
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
@@ -1643,15 +1643,15 @@ S.M.G. S.M.G. S.M.G.
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2001*
 
-Expedición:
+II. Expedición:
 
 1\. - Del número oficial 4.5 S.M.G. 5.0 S.M.G. 5.0 S.M.G.
 
 2\. - De la placa 5.0 S.M.G. 5.5 S.M.G. 6.0 S.M.G.
 
-(DEROGADA, P.O. 28 DE DICIEMBRE DE 2001)
+III. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2001)
 
-Constancia de uso y destino de suelo:
+IV. Constancia de uso y destino de suelo:
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
@@ -1685,7 +1685,7 @@ S.M.G. S.M.G. S.M.G.
 
 *REFORMADO PRIMER PARRAFO, P.O. 20 DE DICIEMBRE DE 2006*
 
-Para la fijación de las taifas correspondientes a los puntos 3 y 4 de esta fracción, se estará a las características y especificaciones que respecto al uso y destino de los mismos se señalen en el Reglamento o Normatividad Municipal correspondiente.
+V. Para la fijación de las taifas correspondientes a los puntos 3 y 4 de esta fracción, se estará a las características y especificaciones que respecto al uso y destino de los mismos se señalen en el Reglamento o Normatividad Municipal correspondiente.
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2001*
 
@@ -1703,11 +1703,11 @@ ZONA “A” ZONA “B” ZONA ”C”
 
 *ADICIONADA, P.O. 28 DE DICIEMBRE DE 2001*
 
-Los servicios prestados por la Dirección de Catastro Municipal, causarán derechos cuyo pago deberá efectuarse al momento de solicitarse el servicio y de acuerdo con la siguiente:
+VI. Los servicios prestados por la Dirección de Catastro Municipal, causarán derechos cuyo pago deberá efectuarse al momento de solicitarse el servicio y de acuerdo con la siguiente:
 
 TARIFA
 
-Por la subdivisión de predios:
+a) Por la subdivisión de predios:
 
 1).- Cuando resulten dos lotes 675 S.M.G.
 
@@ -1715,27 +1715,27 @@ Por la subdivisión de predios:
 
 3).- Cuando los bienes inmuebles sean destinados para la vivienda de interés social y popular causará el 50% de los derechos a que se refieren los incisos
 
-y b) de esta fracción 8.10 S.M.G.
+a) y b) de esta fracción 8.10 S.M.G.
 
-Por croquis de localización. 8.10 S.M.G.
+b) Por croquis de localización. 8.10 S.M.G.
 
-Por copias de planos.
+c) Por copias de planos.
 
 1).- Copias heliográficas y/o Bond. 8.10 S.M.G.
 
-Por certificados de valor catastral y vigencia (cédulas catastrales) 4.10 S.M.G.
+d) Por certificados de valor catastral y vigencia (cédulas catastrales) 4.10 S.M.G.
 
-Por certificación de linderos de predios urbanos, los derechos estarán en función de las características topográficas y de vegetación del bien raíz; la cuota será fijada para la Dirección de Catastro Municipal.
+e) Por certificación de linderos de predios urbanos, los derechos estarán en función de las características topográficas y de vegetación del bien raíz; la cuota será fijada para la Dirección de Catastro Municipal.
 
-Por expedición de constancias de y no propiedad. 3.24 S.M.G.
+f) Por expedición de constancias de y no propiedad. 3.24 S.M.G.
 
-la expedición de documentos extraviados. 2.92 S.M.G.
+g) la expedición de documentos extraviados. 2.92 S.M.G.
 
-Por la declaración de documentos inscritos en el registro público de la propiedad y del comercio para su registro en el padrón de contribuyentes del impuesto predial. 4.10 S.M.G.
+h) Por la declaración de documentos inscritos en el registro público de la propiedad y del comercio para su registro en el padrón de contribuyentes del impuesto predial. 4.10 S.M.G.
 
-Por la asignación de claves catastrales y avalúos en propiedad de régimen en condominio, fraccionamiento y subdivisiones se aplicará por indiviso o fracción resultante. 4.10 S.M.G.
+i) Por la asignación de claves catastrales y avalúos en propiedad de régimen en condominio, fraccionamiento y subdivisiones se aplicará por indiviso o fracción resultante. 4.10 S.M.G.
 
-Por la práctica de avalúos que realicen peritos designados por la Dirección de Catastro Municipal a solicitud del interesado, se ajustará a lo siguiente:
+j) Por la práctica de avalúos que realicen peritos designados por la Dirección de Catastro Municipal a solicitud del interesado, se ajustará a lo siguiente:
 
 1).- Hasta \$100,000.00 5% sobre el valor que resulte.
 
@@ -1743,11 +1743,11 @@ Por la práctica de avalúos que realicen peritos designados por la Dirección d
 
 3).- Cuando avalúo se realice a los bienes inmuebles destinados para la vivienda de interés social y popular 4.5 S.M.G.
 
-Verificación de medidas y colindancias de predios rústicos y suburbanos conforme a las condiciones, distancia y tiempo que dure el trabajo.
+k) Verificación de medidas y colindancias de predios rústicos y suburbanos conforme a las condiciones, distancia y tiempo que dure el trabajo.
 
-Los servicios catastrales no previstos en esta taifa, pagarán una cuota que no excederá del costo de los mismos, la que será fijada por la Dirección de Catastro Municipal.
+l) Los servicios catastrales no previstos en esta taifa, pagarán una cuota que no excederá del costo de los mismos, la que será fijada por la Dirección de Catastro Municipal.
 
-Cuando con motivo de la prestación de los servicios arriba señalados se eroguen gastos adicionales por traslado, alimentación, etc. deberán cubrir los mismos que no excederán del costo de los mismos.
+m) Cuando con motivo de la prestación de los servicios arriba señalados se eroguen gastos adicionales por traslado, alimentación, etc. deberán cubrir los mismos que no excederán del costo de los mismos.
 
 ###### Artículo 86.
 
@@ -1757,15 +1757,15 @@ Los alineamientos de predios tendrán una duración de seis meses, contados a pa
 
 Concluido el plazo que establece el Artículo anterior, los alineamientos podrán refrendarse en los términos y bajo las condiciones siguientes:
 
-(DEROGADA, P.O. 16 DE DICIEMBRE DE 2003)
+I. (DEROGADA, P.O. 16 DE DICIEMBRE DE 2003)
 
-Por los tres meses siguientes, dichas oficinas refrendarán los alineamientos a solicitud de los interesados. En este caso se deberá cubrir previamente el 50% de la cuota respectiva;
+II. Por los tres meses siguientes, dichas oficinas refrendarán los alineamientos a solicitud de los interesados. En este caso se deberá cubrir previamente el 50% de la cuota respectiva;
 
-Concluidos los tres meses de éste último refrendo, no podrá concederse otro, debiendo presentarse nueva solicitud y cubrirse el importe íntegro del derecho correspondiente; y
+III. Concluidos los tres meses de éste último refrendo, no podrá concederse otro, debiendo presentarse nueva solicitud y cubrirse el importe íntegro del derecho correspondiente; y
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-La expedición de copias de alineamiento o de los refrendos, causarán un derecho igual al 25% de la cuota que se hubiere cubierto con motivo de la expedición del alineamiento o del refrendo, que en ningún caso será menor a 2.5 S.M.G.
+IV. La expedición de copias de alineamiento o de los refrendos, causarán un derecho igual al 25% de la cuota que se hubiere cubierto con motivo de la expedición del alineamiento o del refrendo, que en ningún caso será menor a 2.5 S.M.G.
 
 #### Capítulo VIII · LICENCIAS Y REFRENDOS DE FUNCIONAMIENTO COMERCIAL, INDUSTRIAL Y DE SERVICIOS
 
@@ -1787,25 +1787,25 @@ Las personas a que se hace referencia en el artículo anterior, deberán solicit
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2007*
 
-Original para cotejo y copia de la inscripción en el Registro Federal de Contribuyentes y al Padrón Estatal de Contribuyentes;
+I. Original para cotejo y copia de la inscripción en el Registro Federal de Contribuyentes y al Padrón Estatal de Contribuyentes;
 
-Croquis de ubicación del establecimiento;
+II. Croquis de ubicación del establecimiento;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2006*
 
-Copia del recibo del pago del impuesto predial correspondiente al ejercicio fiscal de que se trate, así como el pago de los derechos a que se refiere el artículo 121 de esta Ley;
+III. Copia del recibo del pago del impuesto predial correspondiente al ejercicio fiscal de que se trate, así como el pago de los derechos a que se refiere el artículo 121 de esta Ley;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2007*
 
-Original para cotejo y copia de la Licencia de Bebidas Alcohólicas con el resello actualizado en el domicilio y nombre de propietario, si se expiden bebidas alcohólicas;
+IV. Original para cotejo y copia de la Licencia de Bebidas Alcohólicas con el resello actualizado en el domicilio y nombre de propietario, si se expiden bebidas alcohólicas;
 
-(DEROGADA, P.O. 17 DE DICIEMBRE DE 2007)
+V. (DEROGADA, P.O. 17 DE DICIEMBRE DE 2007)
 
-Constancia de uso de suelo del establecimiento; y
+VI. Constancia de uso de suelo del establecimiento; y
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2007*
 
-Autorización expedida por la Dirección de Protección Civil Municipal o la Autoridad Municipal competente en caso de que el giro sea considerado de riesgo de acuerdo a la reglamentación municipal correspondiente.
+VII. Autorización expedida por la Dirección de Protección Civil Municipal o la Autoridad Municipal competente en caso de que el giro sea considerado de riesgo de acuerdo a la reglamentación municipal correspondiente.
 
 Esta licencia de Funcionamiento se expedirá por establecimiento y por giro de acuerdo a la clasificación que establece el Artículo 91.
 
@@ -1815,25 +1815,25 @@ Esta licencia de Funcionamiento se expedirá por establecimiento y por giro de a
 
 Las licencias de Funcionamiento a que se refiere el Artículo 89, son de vigencia anual y los contribuyentes deberán solicitar su renovación en los meses de enero y febrero de cada año, para lo cual presentarán solicitud en las formas que para el efecto aprueben las autoridades fiscales municipales, a la que acompañarán los siguientes documentos:
 
-Licencia de funcionamiento del año inmediato anterior;
+I. Licencia de funcionamiento del año inmediato anterior;
 
-(DEROGADA, P.O. 20 DE DICIEMBRE DE 2006)
+II. (DEROGADA, P.O. 20 DE DICIEMBRE DE 2006)
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2006*
 
-Copia del recibo del pago del impuesto predial correspondiente al ejercicio fiscal de que se trate, así como el pago de los derechos a que se refiere el artículo 121 de esta Ley;
+III. Copia del recibo del pago del impuesto predial correspondiente al ejercicio fiscal de que se trate, así como el pago de los derechos a que se refiere el artículo 121 de esta Ley;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2007*
 
-Original para cotejo y copia de la Licencia de Bebidas Alcohólicas con resello actualizado en el domicilio y nombre de propietario, si se expiden bebidas alcohólicas;
+IV. Original para cotejo y copia de la Licencia de Bebidas Alcohólicas con resello actualizado en el domicilio y nombre de propietario, si se expiden bebidas alcohólicas;
 
-(DEROGADA, P.O. 20 DE DICIEMBRE DE 2006)
+V. (DEROGADA, P.O. 20 DE DICIEMBRE DE 2006)
 
-(DEROGADA, P.O. 17 DE DICIEMBRE DE 2007)
+VI. (DEROGADA, P.O. 17 DE DICIEMBRE DE 2007)
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2007*
 
-Autorización expedida por la Dirección de Protección Civil Municipal o la Autoridad Municipal competente en caso de que el giro sea considerado de riesgo de acuerdo a la reglamentación municipal correspondiente.
+VII. Autorización expedida por la Dirección de Protección Civil Municipal o la Autoridad Municipal competente en caso de que el giro sea considerado de riesgo de acuerdo a la reglamentación municipal correspondiente.
 
 *ADICIONADO, P.O. 20 DE DICIEMBRE DE 2006*
 
@@ -1849,191 +1849,191 @@ TARIFA "A"
 
 Para los Municipios de Othón P. Blanco, Felipe Carrillo Puerto, Lázaro Cárdenas, José María Morelos y Bacalar:
 
-Agencias aduanales de 1.6 S.M.G. a 7.0 S.M.G.
+I. Agencias aduanales de 1.6 S.M.G. a 7.0 S.M.G.
 
-Agencias, concesionarios y lotes de ventas de automóviles, camiones y maquinaria pesada de 3.5 S.M.G. a 11.0 S.M.G.
+II. Agencias, concesionarios y lotes de ventas de automóviles, camiones y maquinaria pesada de 3.5 S.M.G. a 11.0 S.M.G.
 
-Agencias de gas doméstico o industrial, excepto el anhídrido carbónico de 0.3 S.M.G. a 3.5 S.M.G.
+III. Agencias de gas doméstico o industrial, excepto el anhídrido carbónico de 0.3 S.M.G. a 3.5 S.M.G.
 
-Agencias de lotería de 0.2 S.M.G. a 0.7 S.M.G.
+IV. Agencias de lotería de 0.2 S.M.G. a 0.7 S.M.G.
 
-Agencias de viaje de 1.7 S.M.G. a 8.5 S.M.G.
+V. Agencias de viaje de 1.7 S.M.G. a 8.5 S.M.G.
 
-Agencias distribuidoras de refrescos de 0.7 S.M.G. a 3.5 S.M.G.
+VI. Agencias distribuidoras de refrescos de 0.7 S.M.G. a 3.5 S.M.G.
 
-Agencias distribuidoras y de cervezas de 1.6 S.M.G. a 8.5 S.M.G.
+VII. Agencias distribuidoras y de cervezas de 1.6 S.M.G. a 8.5 S.M.G.
 
-Agencias funerarias de 1.6 S.M.G. a 8.5 S.M.G.
+VIII. Agencias funerarias de 1.6 S.M.G. a 8.5 S.M.G.
 
-Aluminios y vidrios de 0.7 S.M.G. a 7.0 S.M.G.
+IX. Aluminios y vidrios de 0.7 S.M.G. a 7.0 S.M.G.
 
-Artesanías de 0.3 S.M.G. a 3.5 S.M.G.
+X. Artesanías de 0.3 S.M.G. a 3.5 S.M.G.
 
-Artículos deportivos de 0.7 S.M.G. a 8.5 S.M.G.
+XI. Artículos deportivos de 0.7 S.M.G. a 8.5 S.M.G.
 
-Artículos eléctricos y fotográficos de 0.7 S.M.G. a 1.3 S.M.G.
+XII. Artículos eléctricos y fotográficos de 0.7 S.M.G. a 1.3 S.M.G.
 
-Arrendadoras:
+XIII. Arrendadoras:
 
-\- Bicicletas, por unidad 0.04 S.M.G.
+a). - Bicicletas, por unidad 0.04 S.M.G.
 
-\- Motocicletas, por unidad 0.1 S.M.G.
+b). - Motocicletas, por unidad 0.1 S.M.G.
 
-\- De lanchas y barcos, por unidad 1.0 S.M.G.
+c). - De lanchas y barcos, por unidad 1.0 S.M.G.
 
-\- De sillas y mesas; de 0.7 S.M.G. a 3.5 S.M.G.
+d). - De sillas y mesas; de 0.7 S.M.G. a 3.5 S.M.G.
 
-Bancos e instituciones de crédito de 1.6 S.M.G. a 8.5 S.M.G.
+XIV. Bancos e instituciones de crédito de 1.6 S.M.G. a 8.5 S.M.G.
 
-Billares de 0.7 S.M.G. a 1.7 S.M.G.
+XV. Billares de 0.7 S.M.G. a 1.7 S.M.G.
 
-Bodegas de 0.7 S.M.G. a 1.3 S.M.G.
+XVI. Bodegas de 0.7 S.M.G. a 1.3 S.M.G.
 
-Boneterías y lencerías de 0.3 S.M.G. a 1.7 S.M.G.
+XVII. Boneterías y lencerías de 0.3 S.M.G. a 1.7 S.M.G.
 
-Cabarets, cantinas, salones de baile y establecimientos similares, por la expedición de licencias de 1.7 S.M.G. a 8.5 S.M.G.
+XVIII. Cabarets, cantinas, salones de baile y establecimientos similares, por la expedición de licencias de 1.7 S.M.G. a 8.5 S.M.G.
 
-Carnicerías de 0.2 S.M.G. a 3.5 S.M.G.
+XIX. Carnicerías de 0.2 S.M.G. a 3.5 S.M.G.
 
-Carpinterías de 0.3 S.M.G. a 3.5 S.M.G.
+XX. Carpinterías de 0.3 S.M.G. a 3.5 S.M.G.
 
-Cinematógrafos de 1.7 S.M.G. a 8.5 S.M.G.
+XXI. Cinematógrafos de 1.7 S.M.G. a 8.5 S.M.G.
 
-Comercios y ambulantes de 0.3 S.M.G. a 3.5 S.M.G.
+XXII. Comercios y ambulantes de 0.3 S.M.G. a 3.5 S.M.G.
 
-Congeladora y empacadora de mariscos de 3.5 S.M.G. a 18.5 S.M.G.
+XXIII. Congeladora y empacadora de mariscos de 3.5 S.M.G. a 18.5 S.M.G.
 
-Constructoras de 1.7 S.M.G. a 9.0 S.M.G.
+XXIV. Constructoras de 1.7 S.M.G. a 9.0 S.M.G.
 
-Consultorios, clínicas médicas y laboratorios de análisis clínicos de 1.7 S.M.G. a 8.5 S.M.G.
+XXV. Consultorios, clínicas médicas y laboratorios de análisis clínicos de 1.7 S.M.G. a 8.5 S.M.G.
 
-Despachos y bufetes de presentación (sic) de servicios de 1.7 S.M.G. a 8.5 S.M.G.
+XXVI. Despachos y bufetes de presentación (sic) de servicios de 1.7 S.M.G. a 8.5 S.M.G.
 
-Diversiones y espectáculos públicos:
+XXVII. Diversiones y espectáculos públicos:
 
-\- Por un día de 0.2 S.M.G. a 1.1 S.M.G.
+a). - Por un día de 0.2 S.M.G. a 1.1 S.M.G.
 
-\- Por más de un día hasta tres meses de 0.2 S.M.G. a 1.7 S.M.G.
+b). - Por más de un día hasta tres meses de 0.2 S.M.G. a 1.7 S.M.G.
 
-\- Por más de tres meses hasta seis meses de 0.3 S.M.G. a 3.5 S.M.G.
+c). - Por más de tres meses hasta seis meses de 0.3 S.M.G. a 3.5 S.M.G.
 
-\- Por más de tres meses hasta un año de 0.3 S.M.G. a 3.5 S.M.G.
+d). - Por más de tres meses hasta un año de 0.3 S.M.G. a 3.5 S.M.G.
 
-Expendio de bebidas alcohólicas en envase cerrado:
+XXVIII. Expendio de bebidas alcohólicas en envase cerrado:
 
-\- Al mayoreo de 1.7 S.M.G. a 7.0 S.M.G.
+a). - Al mayoreo de 1.7 S.M.G. a 7.0 S.M.G.
 
-\- Al menudeo de 1.1 S.M.G. a 5.0 S.M.G.
+b). - Al menudeo de 1.1 S.M.G. a 5.0 S.M.G.
 
-Expendio de gasolina y aceite de 8.5 S.M.G. a 18.5 S.M.G.
+XXIX. Expendio de gasolina y aceite de 8.5 S.M.G. a 18.5 S.M.G.
 
-Fábricas de agua purificada o destiladas no gaseosas de 0.3 S.M.G. a 1.7 S.M.G.
+XXX. Fábricas de agua purificada o destiladas no gaseosas de 0.3 S.M.G. a 1.7 S.M.G.
 
-Fábricas de bloques, mosaicos y cal de 1.7 S.M.G. a 7.0 S.M.G.
+XXXI. Fábricas de bloques, mosaicos y cal de 1.7 S.M.G. a 7.0 S.M.G.
 
-Fábrica de hielo de 0.3 S.M.G. a 1.7 S.M.G.
+XXXII. Fábrica de hielo de 0.3 S.M.G. a 1.7 S.M.G.
 
-Farmacias y boticas de 0.7 S.M.G. a 3.5 S.M.G.
+XXXIII. Farmacias y boticas de 0.7 S.M.G. a 3.5 S.M.G.
 
-Ferreterías de 0.3 S.M.G. a 3.5 S.M.G.
+XXXIV. Ferreterías de 0.3 S.M.G. a 3.5 S.M.G.
 
-Fruterías y verdulerías de 0.2 S.M.G. a 0.7 S.M.G.
+XXXV. Fruterías y verdulerías de 0.2 S.M.G. a 0.7 S.M.G.
 
-Hoteles:
+XXXVI. Hoteles:
 
-\- De primera (cuatro o cinco estrellas) de 8.0 S.M.G. a 18.5 S.M.G.
+a). - De primera (cuatro o cinco estrellas) de 8.0 S.M.G. a 18.5 S.M.G.
 
-\- De segunda (dos o tres estrellas) de 3.5 S.M.G. a 8.5 S.M.G.
+b). - De segunda (dos o tres estrellas) de 3.5 S.M.G. a 8.5 S.M.G.
 
-\- De tercera de 1.7 S.M.G. a 5.0 S.M.G.
+c). - De tercera de 1.7 S.M.G. a 5.0 S.M.G.
 
-\- De casa de huéspedes de 1.1 S.M.G. a 2.5 S.M.G.
+d). - De casa de huéspedes de 1.1 S.M.G. a 2.5 S.M.G.
 
-Imprentas de 0.7 S.M.G. a 1.6 S.M.G.
+XXXVII. Imprentas de 0.7 S.M.G. a 1.6 S.M.G.
 
-Joyerías de 0.7 S.M.G. a 8.0 S.M.G.
+XXXVIII. Joyerías de 0.7 S.M.G. a 8.0 S.M.G.
 
-Líneas aéreas de 1.7 S.M.G. a 8.0 S.M.G.
+XXXIX. Líneas aéreas de 1.7 S.M.G. a 8.0 S.M.G.
 
-Líneas de transportes urbanos de 1.3 S.M.G. a 6.5 S.M.G.
+XL. Líneas de transportes urbanos de 1.3 S.M.G. a 6.5 S.M.G.
 
-Líneas transportistas foráneas de 1.1 S.M.G. a 5.0 S.M.G.
+XLI. Líneas transportistas foráneas de 1.1 S.M.G. a 5.0 S.M.G.
 
-Loncherías y fondas de 0.2 S.M.G. a 0.7 S.M.G.
+XLII. Loncherías y fondas de 0.2 S.M.G. a 0.7 S.M.G.
 
-Molinos y granos de 0.2 S.M.G. a 0.7 S.M.G.
+XLIII. Molinos y granos de 0.2 S.M.G. a 0.7 S.M.G.
 
-Muebles y equipos de oficina de 1.1 S.M.G. a 6.5 S.M.G.
+XLIV. Muebles y equipos de oficina de 1.1 S.M.G. a 6.5 S.M.G.
 
-Neverías y refresquerías de 0.2 S.M.G. a 1.1 S.M.G.
+XLV. Neverías y refresquerías de 0.2 S.M.G. a 1.1 S.M.G.
 
-Ópticas de 1.1 S.M.G. a 5.0 S.M.G.
+XLVI. Ópticas de 1.1 S.M.G. a 5.0 S.M.G.
 
-Zapaterías de 0.3 S.M.G. a 1.6 S.M.G.
+XLVII. Zapaterías de 0.3 S.M.G. a 1.6 S.M.G.
 
-Otros juegos de 0.3 S.M.G. a 8.5 S.M.G.
+XLVIII. Otros juegos de 0.3 S.M.G. a 8.5 S.M.G.
 
-Panaderías de 0.2 S.M.G. a 1.6 S.M.G.
+XLIX. Panaderías de 0.2 S.M.G. a 1.6 S.M.G.
 
-Papelerías, librerías y Artículos de escritorio de 0.7 S.M.G. a 3.5 S.M.G.
+L. Papelerías, librerías y Artículos de escritorio de 0.7 S.M.G. a 3.5 S.M.G.
 
-Peluquerías y salones de belleza de 0.2 S.M.G. a 0.7 S.M.G.
+LI. Peluquerías y salones de belleza de 0.2 S.M.G. a 0.7 S.M.G.
 
-Perfumes y cosméticos de 0.7 S.M.G. a 5.0 S.M.G.
+LII. Perfumes y cosméticos de 0.7 S.M.G. a 5.0 S.M.G.
 
-Pescaderías de 0.2 S.M.G. a 5.0 S.M.G.
+LIII. Pescaderías de 0.2 S.M.G. a 5.0 S.M.G.
 
-Productos forestales:
+LIV. Productos forestales:
 
-\- Por el otorgamiento de licencias de 0.3 S.M.G. a 1.1 S.M.G.
+a). - Por el otorgamiento de licencias de 0.3 S.M.G. a 1.1 S.M.G.
 
-\- Por servicios de inspección y vigilancia de 0.3 S.M.G. a 1.7 S.M.G.
+b). - Por servicios de inspección y vigilancia de 0.3 S.M.G. a 1.7 S.M.G.
 
-Refaccionarías de 0.3 S.M.G. a 6.5 S.M.G.
+LV. Refaccionarías de 0.3 S.M.G. a 6.5 S.M.G.
 
-Renta de equipos y accesorios de pesca y buceo de 0.7 S.M.G. a 3.5 S.M.G.
+LVI. Renta de equipos y accesorios de pesca y buceo de 0.7 S.M.G. a 3.5 S.M.G.
 
-Restaurante con venta de bebidas alcohólicas, con vino de mesa excepto cerveza de 1.7 S.M.G. a 5.0 S.M.G.
+LVII. Restaurante con venta de bebidas alcohólicas, con vino de mesa excepto cerveza de 1.7 S.M.G. a 5.0 S.M.G.
 
-Restaurante con venta de cerveza y bebidas alcohólicas de 3.5 S.M.G. a 9.0 S.M.G.
+LVIII. Restaurante con venta de cerveza y bebidas alcohólicas de 3.5 S.M.G. a 9.0 S.M.G.
 
-Restaurante sin venta de bebidas alcohólicas de 0.7 S.M.G. a 2.0 S.M.G.
+LIX. Restaurante sin venta de bebidas alcohólicas de 0.7 S.M.G. a 2.0 S.M.G.
 
-Salones de espectáculos de 0.3 S.M.G. a 5.0 S.M.G.
+LX. Salones de espectáculos de 0.3 S.M.G. a 5.0 S.M.G.
 
-Sastrerías de 0.2 S.M.G. a 1.1 S.M.G.
+LXI. Sastrerías de 0.2 S.M.G. a 1.1 S.M.G.
 
-Subagencias de 1.1 S.M.G. a 3.5 S.M.G.
+LXII. Subagencias de 1.1 S.M.G. a 3.5 S.M.G.
 
-Supermercados de 1.7 S.M.G. a 7.0 S.M.G.
+LXIII. Supermercados de 1.7 S.M.G. a 7.0 S.M.G.
 
-Talleres de 0.3 S.M.G. a 1.7 S.M.G.
+LXIV. Talleres de 0.3 S.M.G. a 1.7 S.M.G.
 
-Taller de herrería de 0.7 S.M.G. a 5.0 S.M.G.
+LXV. Taller de herrería de 0.7 S.M.G. a 5.0 S.M.G.
 
-Taller de refrigeración y acondicionado 0.3 S.M.G. a 6.5 S.M.G.
+LXVI. Taller de refrigeración y acondicionado 0.3 S.M.G. a 6.5 S.M.G.
 
-Talleres electromecánicos de 0.3 S.M.G. a 3.5 S.M.G.
+LXVII. Talleres electromecánicos de 0.3 S.M.G. a 3.5 S.M.G.
 
-Talleres mecánicos de 0.3 S.M.G. a 3.5 S.M.G.
+LXVIII. Talleres mecánicos de 0.3 S.M.G. a 3.5 S.M.G.
 
-Tendejones de 0.01 S.M.G. a 1.1 S.M.G.
+LXIX. Tendejones de 0.01 S.M.G. a 1.1 S.M.G.
 
-Tienda de abarrotes de 0.3 S.M.G. a 1.6 S.M.G.
+LXX. Tienda de abarrotes de 0.3 S.M.G. a 1.6 S.M.G.
 
-Tienda de ropas y telas de 0.7 S.M.G. a 5.0 S.M.G.
+LXXI. Tienda de ropas y telas de 0.7 S.M.G. a 5.0 S.M.G.
 
-Tortillerías de 0.2 S.M.G. a 0.7 S.M.G.
+LXXII. Tortillerías de 0.2 S.M.G. a 0.7 S.M.G.
 
-Transporte de materiales para construcción de 0.2 S.M.G. a 0.7 S.M.G.
+LXXIII. Transporte de materiales para construcción de 0.2 S.M.G. a 0.7 S.M.G.
 
-Venta de materiales para construcción de 1.1 S.M.G. a 5.0 S.M.G.
+LXXIV. Venta de materiales para construcción de 1.1 S.M.G. a 5.0 S.M.G.
 
-Vulcanizadoras de 0.3 S.M.G. a 3.5 S.M.G.
+LXXV. Vulcanizadoras de 0.3 S.M.G. a 3.5 S.M.G.
 
-Otros giros de 0.3 S.M.G. a 5.0 S.M.G.
+LXXVI. Otros giros de 0.3 S.M.G. a 5.0 S.M.G.
 
-Inmobiliarias de 0.7 S.M.G. a 3.5 S.M.G.
+LXXVII. Inmobiliarias de 0.7 S.M.G. a 3.5 S.M.G.
 
 TARIFA "B":
 
@@ -2041,195 +2041,195 @@ TARIFA "B":
 
 Para los Municipios de Cozumel, Benito Juárez, Solidaridad, Isla Mujeres y Tulum del Estado de Quintana Roo:
 
-Agencias aduanales de 3.0 S.M.G. a 10.1 S.M.G.
+I. Agencias aduanales de 3.0 S.M.G. a 10.1 S.M.G.
 
-Agencias, concesionarios y locales de ventas de automóviles, camiones y maquinaria pesada de 3.5 S.M.G. a 14.0 S.M.G.
+II. Agencias, concesionarios y locales de ventas de automóviles, camiones y maquinaria pesada de 3.5 S.M.G. a 14.0 S.M.G.
 
-Agencias de gas doméstico o industrial, excepto el anhídrido carbónico de 3.0 S.M.G. a 5.5 S.M.G.
+III. Agencias de gas doméstico o industrial, excepto el anhídrido carbónico de 3.0 S.M.G. a 5.5 S.M.G.
 
-Agencias de lotería de 0.5 S.M.G. a 3.0 S.M.G.
+IV. Agencias de lotería de 0.5 S.M.G. a 3.0 S.M.G.
 
-Agencias de viaje de 3.0 S.M.G. a 12.0 S.M.G.
+V. Agencias de viaje de 3.0 S.M.G. a 12.0 S.M.G.
 
-Agencias distribuidoras de refrescos de 3.0 S.M.G. a 8.0 S.M.G.
+VI. Agencias distribuidoras de refrescos de 3.0 S.M.G. a 8.0 S.M.G.
 
-Agencias distribuidoras y depósitos de cervezas de 5.5 S.M.G. a 14.0 S.M.G.
+VII. Agencias distribuidoras y depósitos de cervezas de 5.5 S.M.G. a 14.0 S.M.G.
 
-Agencias funerarias de 3.0 S.M.G. a 12.0 S.M.G.
+VIII. Agencias funerarias de 3.0 S.M.G. a 12.0 S.M.G.
 
-Aluminios y vidrios de 3.0 S.M.G. a 8.0 S.M.G.
+IX. Aluminios y vidrios de 3.0 S.M.G. a 8.0 S.M.G.
 
-Artesanías de 2.0 S.M.G. a 8.0 S.M.G.
+X. Artesanías de 2.0 S.M.G. a 8.0 S.M.G.
 
-Artículos deportivos de 2.0 S.M.G. a 12.0 S.M.G.
+XI. Artículos deportivos de 2.0 S.M.G. a 12.0 S.M.G.
 
-Artículos eléctricos y fotográficos de 3.0 S.M.G. a 12.0 S.M.G.
+XII. Artículos eléctricos y fotográficos de 3.0 S.M.G. a 12.0 S.M.G.
 
-Arrendadoras:
+XIII. Arrendadoras:
 
-\- Bicicletas, por unidad 0.1 S.M.G.
+a). - Bicicletas, por unidad 0.1 S.M.G.
 
-\- Motocicletas, por unidad 0.2 S.M.G.
+b). - Motocicletas, por unidad 0.2 S.M.G.
 
-\- De automóviles, por unidad 3.0 S.M.G.
+c). - De automóviles, por unidad 3.0 S.M.G.
 
-\- De lanchas y barcos, por unidad de 0.5 S.M.G. a 1.6 S.M.G.
+d). - De lanchas y barcos, por unidad de 0.5 S.M.G. a 1.6 S.M.G.
 
-\- De sillas y mesas de 1.0 S.M.G. a 5.5 S.M.G.
+e). - De sillas y mesas de 1.0 S.M.G. a 5.5 S.M.G.
 
-Bancos e instituciones de crédito de 5.5 S.M.G. a 12.0 S.M.G.
+XIV. Bancos e instituciones de crédito de 5.5 S.M.G. a 12.0 S.M.G.
 
-Billares de 1.1 S.M.G. a 3.0 S.M.G.
+XV. Billares de 1.1 S.M.G. a 3.0 S.M.G.
 
-Bodegas de 1.1 S.M.G. a 5.5 S.M.G.
+XVI. Bodegas de 1.1 S.M.G. a 5.5 S.M.G.
 
-Boneterías y lencerías de 1.1 S.M.G. a 3.0 S.M.G.
+XVII. Boneterías y lencerías de 1.1 S.M.G. a 3.0 S.M.G.
 
-Cabarets, cantinas, salones de baile y establecimientos similares de 12.0 S.M.G. a 28.0 S.M.G.
+XVIII. Cabarets, cantinas, salones de baile y establecimientos similares de 12.0 S.M.G. a 28.0 S.M.G.
 
-Carnicerías de 1.6 S.M.G. a 5.5 S.M.G.
+XIX. Carnicerías de 1.6 S.M.G. a 5.5 S.M.G.
 
-Carpinterías de 1.1 S.M.G. a 5.5 S.M.G.
+XX. Carpinterías de 1.1 S.M.G. a 5.5 S.M.G.
 
-Cinematógrafos de 2.5 S.M.G. a 12.0 S.M.G.
+XXI. Cinematógrafos de 2.5 S.M.G. a 12.0 S.M.G.
 
-Comercios y ambulantes de 0.5 S.M.G. a 5.5 S.M.G.
+XXII. Comercios y ambulantes de 0.5 S.M.G. a 5.5 S.M.G.
 
-Congeladora y empacadora de mariscos de 5.5 S.M.G. a 28.0 S.M.G.
+XXIII. Congeladora y empacadora de mariscos de 5.5 S.M.G. a 28.0 S.M.G.
 
-Constructoras de 5.5 S.M.G. a 14.0 S.M.G.
+XXIV. Constructoras de 5.5 S.M.G. a 14.0 S.M.G.
 
-Consultorios, clínicas médicas y laboratorios de análisis clínicos de 3.0 S.M.G. a 12.0 S.M.G.
+XXV. Consultorios, clínicas médicas y laboratorios de análisis clínicos de 3.0 S.M.G. a 12.0 S.M.G.
 
-Despachos y bufetes de prestación de servicios de 3.0 S.M.G. a 12.0 S.M.G.
+XXVI. Despachos y bufetes de prestación de servicios de 3.0 S.M.G. a 12.0 S.M.G.
 
-Diversiones y espectáculos públicos:
+XXVII. Diversiones y espectáculos públicos:
 
-\- Por un día de 0.3 S.M.G. a 1.6 S.M.G.
+a). - Por un día de 0.3 S.M.G. a 1.6 S.M.G.
 
-\- Por más de un día hasta tres meses de 0.7 S.M.G. a 3.0 S.M.G.
+b). - Por más de un día hasta tres meses de 0.7 S.M.G. a 3.0 S.M.G.
 
-\- Por más de tres meses hasta seis meses de 1.6 S.M.G. a 3.0 S.M.G.
+c). - Por más de tres meses hasta seis meses de 1.6 S.M.G. a 3.0 S.M.G.
 
-\- Por más de seis meses hasta un año de 3.0 S.M.G. a 5.5 S.M.G.
+d). - Por más de seis meses hasta un año de 3.0 S.M.G. a 5.5 S.M.G.
 
-Expendio de bebidas alcohólicas en envase cerrado:
+XXVIII. Expendio de bebidas alcohólicas en envase cerrado:
 
-\- Al mayoreo de 5.5 S.M.G. a 12.0 S.M.G.
+a). - Al mayoreo de 5.5 S.M.G. a 12.0 S.M.G.
 
-\- Al menudeo de 5.5 S.M.G. a 10.0 S.M.G.
+b). - Al menudeo de 5.5 S.M.G. a 10.0 S.M.G.
 
-Expendio de gasolina y aceite de 5.5 S.M.G. a 10.0 S.M.G.
+XXIX. Expendio de gasolina y aceite de 5.5 S.M.G. a 10.0 S.M.G.
 
-Fábricas de agua purificada o destiladas no gaseosas de 3.0 S.M.G. a 5.5 S.M.G.
+XXX. Fábricas de agua purificada o destiladas no gaseosas de 3.0 S.M.G. a 5.5 S.M.G.
 
-Fábricas de bloques, mosaicos y cal de 5.5 S.M.G. a 10.0 S.M.G.
+XXXI. Fábricas de bloques, mosaicos y cal de 5.5 S.M.G. a 10.0 S.M.G.
 
-Fábrica de hielo de 3.0 S.M.G. a 8.0 S.M.G.
+XXXII. Fábrica de hielo de 3.0 S.M.G. a 8.0 S.M.G.
 
-Farmacias y boticas de 3.0 S.M.G. a 5.5 S.M.G.
+XXXIII. Farmacias y boticas de 3.0 S.M.G. a 5.5 S.M.G.
 
-Ferreterías de 3.1 S.M.G. a 8.5 S.M.G.
+XXXIV. Ferreterías de 3.1 S.M.G. a 8.5 S.M.G.
 
-Fruterías y verdulerías de 1.1 S.M.G. a 5.5 S.M.G.
+XXXV. Fruterías y verdulerías de 1.1 S.M.G. a 5.5 S.M.G.
 
-Hoteles:
+XXXVI. Hoteles:
 
-\- De primera (cuatro y cinco estrellas) de 12.0 S.M.G. a 28.0 S.M.G.
+a). - De primera (cuatro y cinco estrellas) de 12.0 S.M.G. a 28.0 S.M.G.
 
-\- De segunda (dos y tres estrellas) de 8.0 S.M.G. a 12.0 S.M.G.
+b). - De segunda (dos y tres estrellas) de 8.0 S.M.G. a 12.0 S.M.G.
 
-\- De tercera de 3.0 S.M.G. a 8.0 S.M.G.
+c). - De tercera de 3.0 S.M.G. a 8.0 S.M.G.
 
-\- De casa de huéspedes de 1.6 S.M.G. a 5.5 S.M.G.
+d). - De casa de huéspedes de 1.6 S.M.G. a 5.5 S.M.G.
 
-Imprentas de 3.0 S.M.G. a 5.5 S.M.G.
+XXXVII. Imprentas de 3.0 S.M.G. a 5.5 S.M.G.
 
-Joyerías de 5.5 S.M.G. a 12.0 S.M.G.
+XXXVIII. Joyerías de 5.5 S.M.G. a 12.0 S.M.G.
 
-Líneas aéreas de 8.0 S.M.G. a 12.0 S.M.G.
+XXXIX. Líneas aéreas de 8.0 S.M.G. a 12.0 S.M.G.
 
-Líneas de transportes urbanos de 5.5 S.M.G. a 10.0 S.M.G.
+XL. Líneas de transportes urbanos de 5.5 S.M.G. a 10.0 S.M.G.
 
-Líneas transportistas foráneas de 8.0 S.M.G. a 12.0 S.M.G.
+XLI. Líneas transportistas foráneas de 8.0 S.M.G. a 12.0 S.M.G.
 
-Loncherías y fondas de 1.1 S.M.G. a 3.0 S.M.G.
+XLII. Loncherías y fondas de 1.1 S.M.G. a 3.0 S.M.G.
 
-Molinos y granos de 1.1 S.M.G. a 3.0 S.M.G.
+XLIII. Molinos y granos de 1.1 S.M.G. a 3.0 S.M.G.
 
-Muebles y equipos de oficina de 5.5 S.M.G. a 10.0 S.M.G.
+XLIV. Muebles y equipos de oficina de 5.5 S.M.G. a 10.0 S.M.G.
 
-Neverías y refresquerías de 3.0 S.M.G. a 5.5 S.M.G.
+XLV. Neverías y refresquerías de 3.0 S.M.G. a 5.5 S.M.G.
 
-Ópticas de 3.0 S.M.G. a 8.0 S.M.G.
+XLVI. Ópticas de 3.0 S.M.G. a 8.0 S.M.G.
 
-Zapaterías de 3.0 S.M.G. a 5.5 S.M.G.
+XLVII. Zapaterías de 3.0 S.M.G. a 5.5 S.M.G.
 
-Otros juegos de 1.1 S.M.G. a 5.5 S.M.G.
+XLVIII. Otros juegos de 1.1 S.M.G. a 5.5 S.M.G.
 
-Panaderías de 1.1 S.M.G. a 5.5 S.M.G.
+XLIX. Panaderías de 1.1 S.M.G. a 5.5 S.M.G.
 
-Papelerías, librerías y Artículos de escritorio de 3.0 S.M.G. a 5.5 S.M.G.
+L. Papelerías, librerías y Artículos de escritorio de 3.0 S.M.G. a 5.5 S.M.G.
 
-Peluquerías y salones de belleza de 2.0 S.M.G. a 5.5 S.M.G.
+LI. Peluquerías y salones de belleza de 2.0 S.M.G. a 5.5 S.M.G.
 
-Perfumes y cosméticos de 3.0 S.M.G. a 10.0 S.M.G.
+LII. Perfumes y cosméticos de 3.0 S.M.G. a 10.0 S.M.G.
 
-Pescaderías de 1.1 S.M.G. a 5.5 S.M.G.
+LIII. Pescaderías de 1.1 S.M.G. a 5.5 S.M.G.
 
-Productos forestales:
+LIV. Productos forestales:
 
-\- Por el otorgamiento de licencia de 0.5 S.M.G. a 1.6 S.M.G.
+a). - Por el otorgamiento de licencia de 0.5 S.M.G. a 1.6 S.M.G.
 
-\- Por servicios de inspección y vigilancia de 0.5 S.M.G. a 3.0 S.M.G.
+b). - Por servicios de inspección y vigilancia de 0.5 S.M.G. a 3.0 S.M.G.
 
-Refaccionarias de 5.5 S.M.G. a 10.0 S.M.G.
+LV. Refaccionarias de 5.5 S.M.G. a 10.0 S.M.G.
 
-Renta de equipos y accesorios para pesca y buceo de 3.0 S.M.G. a 8.0 S.M.G.
+LVI. Renta de equipos y accesorios para pesca y buceo de 3.0 S.M.G. a 8.0 S.M.G.
 
-Restaurantes con bebidas alcohólicas, con vino de mesa excepto cerveza de 8.0 S.M.G. a 14.0 S.M.G.
+LVII. Restaurantes con bebidas alcohólicas, con vino de mesa excepto cerveza de 8.0 S.M.G. a 14.0 S.M.G.
 
-Restaurantes con venta de cerveza y bebidas alcohólicas de 5.5 S.M.G. a 10.0 S.M.G.
+LVIII. Restaurantes con venta de cerveza y bebidas alcohólicas de 5.5 S.M.G. a 10.0 S.M.G.
 
-Restaurantes sin venta de bebidas alcohólicas de 3.5 S.M.G. a 8.0 S.M.G.
+LIX. Restaurantes sin venta de bebidas alcohólicas de 3.5 S.M.G. a 8.0 S.M.G.
 
-Salones de espectáculos de 3.0 S.M.G. a 10.0 S.M.G.
+LX. Salones de espectáculos de 3.0 S.M.G. a 10.0 S.M.G.
 
-Sastrerías de 1.1 S.M.G. a 3.0 S.M.G.
+LXI. Sastrerías de 1.1 S.M.G. a 3.0 S.M.G.
 
-Subagencias de 5.5 S.M.G. a 10.0 S.M.G.
+LXII. Subagencias de 5.5 S.M.G. a 10.0 S.M.G.
 
-Supermercados 5.5 S.M.G. a 12.0 S.M.G.
+LXIII. Supermercados 5.5 S.M.G. a 12.0 S.M.G.
 
-Talleres 1.1 S.M.G.
+LXIV. Talleres 1.1 S.M.G.
 
-Taller de herrería 3.0 S.M.G.
+LXV. Taller de herrería 3.0 S.M.G.
 
-Taller de refrigeración y aire acondicionado de 4.0 S.M.G. a 10.0 S.M.G.
+LXVI. Taller de refrigeración y aire acondicionado de 4.0 S.M.G. a 10.0 S.M.G.
 
-Talleres electromecánicos de 3.0 S.M.G. a 5.5 S.M.G.
+LXVII. Talleres electromecánicos de 3.0 S.M.G. a 5.5 S.M.G.
 
-Talleres mecánicos de 3.0 S.M.G. a 8.0 S.M.G.
+LXVIII. Talleres mecánicos de 3.0 S.M.G. a 8.0 S.M.G.
 
-Tendejones de 0.7 S.M.G. a 1.6 S.M.G.
+LXIX. Tendejones de 0.7 S.M.G. a 1.6 S.M.G.
 
-Tienda de abarrotes de 1.6 S.M.G. a 3.0 S.M.G.
+LXX. Tienda de abarrotes de 1.6 S.M.G. a 3.0 S.M.G.
 
-Tienda de ropas y telas de 3.0 a 8.0 S.M.G.
+LXXI. Tienda de ropas y telas de 3.0 a 8.0 S.M.G.
 
-Tortillerías de 0.7 S.M.G. a 1.6 S.M.G.
+LXXII. Tortillerías de 0.7 S.M.G. a 1.6 S.M.G.
 
-Transporte de materiales para construcción, por unidad de 0.5 S.M.G. a 1.0 S.M.G.
+LXXIII. Transporte de materiales para construcción, por unidad de 0.5 S.M.G. a 1.0 S.M.G.
 
-Venta de materiales para construcción de 5.5 S.M.G. a 12.0 S.M.G.
+LXXIV. Venta de materiales para construcción de 5.5 S.M.G. a 12.0 S.M.G.
 
-Vulcanizadoras de 0.6 S.M.G. a 5.5 S.M.G.
+LXXV. Vulcanizadoras de 0.6 S.M.G. a 5.5 S.M.G.
 
-Otros giros de 0.5 S.M.G. a 4.0 S.M.G.
+LXXVI. Otros giros de 0.5 S.M.G. a 4.0 S.M.G.
 
-Muebles para el hogar de 3.5 S.M.G. a 10.0 S.M.G.
+LXXVII. Muebles para el hogar de 3.5 S.M.G. a 10.0 S.M.G.
 
-Inmobiliarias de 1.0 S.M.G. a 5.0 S.M.G.
+LXXVIII. Inmobiliarias de 1.0 S.M.G. a 5.0 S.M.G.
 
 *ADICIONADO, P.O. 5 DE JUNIO DE 2024*
 
@@ -2257,23 +2257,23 @@ ZONA “A” ZONA “B” ZONA ”C”
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-Clubes, centros nocturnos, bares, cabarets y discotecas, en que se expendan bebidas alcohólicas de: 5 a 15 10 a 20 15 a 30
+I. Clubes, centros nocturnos, bares, cabarets y discotecas, en que se expendan bebidas alcohólicas de: 5 a 15 10 a 20 15 a 30
 
 S.M.G. S.M.G. S.M.G.
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-Restaurantes, fondas, loncherías, minisuper y demás, en que se expendan bebidas alcohólicas de: 1.25 a 6.5 1.25 a 13 2.5 a 15
+II. Restaurantes, fondas, loncherías, minisuper y demás, en que se expendan bebidas alcohólicas de: 1.25 a 6.5 1.25 a 13 2.5 a 15
 
 S.M.G. S.M.G. S.M.G.
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-Otros establecimientos que vendan alimentos sin bebidas alcohólicas excepto cerveza de: 0.36 a 0.5 0.9 a 18 1.2 a 24
+III. Otros establecimientos que vendan alimentos sin bebidas alcohólicas excepto cerveza de: 0.36 a 0.5 0.9 a 18 1.2 a 24
 
 S.M.G. S.M.G. S.M.G.
 
-(DEROGADA, P.O. 16 DE DICIEMBRE DE 2003)
+IV. (DEROGADA, P.O. 16 DE DICIEMBRE DE 2003)
 
 ###### Artículo 94.
 
@@ -2289,13 +2289,13 @@ TARIFA
 
 Por cabeza
 
-Ganado vacuno hasta 1.4 S.M.G.
+I. Ganado vacuno hasta 1.4 S.M.G.
 
-Ganado porcino hasta 0.8 S.M.G.
+II. Ganado porcino hasta 0.8 S.M.G.
 
-Ganado lanar o cabrío hasta 0.2 S.M.G.
+III. Ganado lanar o cabrío hasta 0.2 S.M.G.
 
-Aves hasta 0.2 S.M.G.
+IV. Aves hasta 0.2 S.M.G.
 
 Considerando las necesidades de industriales, empacadoras, empresas, asociaciones de productores y otras personas físicas y morales, que necesitan sacrificar sus propios animales, o para insumo de procesos industriales, este servicio podrá ser concesionado a particulares, previa autorización otorgada por el H. Ayuntamiento, garantizando desde luego la salud pública.
 
@@ -2309,13 +2309,13 @@ TARIFA
 
 Por cabeza
 
-Ganado vacuno hasta 0.6 S.M.G.
+I. Ganado vacuno hasta 0.6 S.M.G.
 
-Ganado porcino hasta 0.4 S.M.G.
+II. Ganado porcino hasta 0.4 S.M.G.
 
-Ganado lanar o cabrío hasta 0.2 S.M.G.
+III. Ganado lanar o cabrío hasta 0.2 S.M.G.
 
-Aves hasta 0.03 S.M.G.
+IV. Aves hasta 0.03 S.M.G.
 
 #### Capítulo XI · TRASLADO DE ANIMALES SACRIFICADOS EN LOS RASTROS
 
@@ -2327,13 +2327,13 @@ TARIFA
 
 Por cabeza
 
-Ganado bovino 1.0 S.M.G.
+I. Ganado bovino 1.0 S.M.G.
 
-Ganado porcino 0.3 S.M.G.
+II. Ganado porcino 0.3 S.M.G.
 
-Ganado no comprendido en las fracciones anteriores 0.6 S.M.G.
+III. Ganado no comprendido en las fracciones anteriores 0.6 S.M.G.
 
-Aves 0.03 S.M.G.
+IV. Aves 0.03 S.M.G.
 
 En tanto se adquieren los vehículos para atender las necesidades de la distribución, estos servicios podrán ser objeto de concesión a particulares, previo contrato celebrado con el Ayuntamiento, siempre que el servicio prestado les garantice la salud pública.
 
@@ -2357,13 +2357,13 @@ TARIFA
 
 Por cabeza
 
-Ganado vacuno y equino, cada una 0.7 S.M.G.
+I. Ganado vacuno y equino, cada una 0.7 S.M.G.
 
-Ganado porcino 0.3 S.M.G.
+II. Ganado porcino 0.3 S.M.G.
 
-Ganado lanar o cabrío 0.2 S.M.G.
+III. Ganado lanar o cabrío 0.2 S.M.G.
 
-Aves 0.3 S.M.G.
+IV. Aves 0.3 S.M.G.
 
 #### Capítulo XIII · REGISTRO Y BÚSQUEDA DE FIERROS Y SEÑALES PARA GANADO
 
@@ -2391,9 +2391,9 @@ ZONA “A” ZONA “B” ZONA ”C”
 
 1.- De vecindad:
 
-\- A extranjeros, para que regularicen su situación migratoria, naturalización y recuperación de nacionalidad o para fines análogos 8.0 S.M.G. |10.0 S.M.G. 12.0 S.M.G.
+a). - A extranjeros, para que regularicen su situación migratoria, naturalización y recuperación de nacionalidad o para fines análogos 8.0 S.M.G. |10.0 S.M.G. 12.0 S.M.G.
 
-\- A quienes soliciten certificados para cualquier fin distinto de los mencionados en el inciso anterior 1.0 S.M.G. 2.0 S.M.G. 3.0 S.M.G
+b). - A quienes soliciten certificados para cualquier fin distinto de los mencionados en el inciso anterior 1.0 S.M.G. 2.0 S.M.G. 3.0 S.M.G
 
 2.- De residencia 1.0 S.M.G. 2.0 S.M.G. 3.0 S.M.G
 
@@ -2427,69 +2427,69 @@ TARIFA:
 
 ZONA “A” ZONA “B” ZONA ”C”
 
-Denominativos,
+I. Denominativos,
 
 Anualmente 1.0 S.M.G. 1.5 S.M.G. 2.0 S.M.G
 
-Anuncios colocados en vehículos del servicio público, por vehículo anualmente:
+II. Anuncios colocados en vehículos del servicio público, por vehículo anualmente:
 
-\- En el exterior del vehículo 3.0 S.M.G. 4.5 S.M.G. 6.0 S.M.G.
+a). - En el exterior del vehículo 3.0 S.M.G. 4.5 S.M.G. 6.0 S.M.G.
 
-\- En el interior del vehículo 0.80 S.M.G. 1.0 S.M.G. 1.2 S.M.G
+b). - En el interior del vehículo 0.80 S.M.G. 1.0 S.M.G. 1.2 S.M.G
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-Volantes, Encartes
+III. Volantes, Encartes
 
 Ofertas por mes 0.70 S.M.G. 1.0 S.M.G. 206 S.M.G.
 
-Por difusión fonética de publicidad en la vía pública, por unidad de sonido por día 1.0 a 3.0 2.5 3.0
+IV. Por difusión fonética de publicidad en la vía pública, por unidad de sonido por día 1.0 a 3.0 2.5 3.0
 
 S.M.G. S.M.G. S.M.G.
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2003*
 
-Mantas En la vía pública por día 0.5 a 1.0 0.5 a 2 2.4
+V. Mantas En la vía pública por día 0.5 a 1.0 0.5 a 2 2.4
 
 S.M.G. S.M.G. S.M.G.
 
-Por anuncios espectaculares con altura mínima de tres metros, por anuncio anualmente
+VI. Por anuncios espectaculares con altura mínima de tres metros, por anuncio anualmente
 
-\- Cuyo contenido se despliegue a través de una sola carátula, vista o pantalla, excepto electrónicos 45.0 S.M.G. 67.5 S.M.G. 90.0 S.M.G.
+a). - Cuyo contenido se despliegue a través de una sola carátula, vista o pantalla, excepto electrónicos 45.0 S.M.G. 67.5 S.M.G. 90.0 S.M.G.
 
-\- Cuyo contenido se despliegue a través de dos o más carátulas, vistas o pantallas, excepto electrónicos 90.0 S.M.G. 135.0 S.M.G. 180 S.M.G.
+b). - Cuyo contenido se despliegue a través de dos o más carátulas, vistas o pantallas, excepto electrónicos 90.0 S.M.G. 135.0 S.M.G. 180 S.M.G.
 
-Anuncios luminosos, anualmente
+VII. Anuncios luminosos, anualmente
 
-\- Una pantalla 10 a 36 54.0 72.0
+a). - Una pantalla 10 a 36 54.0 72.0
 
 S.M.G. S.M.G. S.M.G.
 
-\- Dos o más pantallas 45.0 S.M.G. 67.5 S.M.G. 90.0 S.M.G.
+b). - Dos o más pantallas 45.0 S.M.G. 67.5 S.M.G. 90.0 S.M.G.
 
-Anuncios giratorios anualmente 36.0 S.M.G. 40.5 S.M.G. 45.0 S.M.G.
+VIII. Anuncios giratorios anualmente 36.0 S.M.G. 40.5 S.M.G. 45.0 S.M.G.
 
-Anuncio cuyo contenido se transfiera a través de pantalla electrónica, anualmente 67.0 S.M.G. 90.0 S.M.G. 120.0 S.M.G.
+IX. Anuncio cuyo contenido se transfiera a través de pantalla electrónica, anualmente 67.0 S.M.G. 90.0 S.M.G. 120.0 S.M.G.
 
-Anuncios pintados, fijados, sobre muros, tapias, fachadas, techos, marquesinas, etc., que no sean denominativos, por metro cuadrado anual 0.2 S.M.G. 0.35 S.M.G. 0.5 S.M.G.
+X. Anuncios pintados, fijados, sobre muros, tapias, fachadas, techos, marquesinas, etc., que no sean denominativos, por metro cuadrado anual 0.2 S.M.G. 0.35 S.M.G. 0.5 S.M.G.
 
-Por la cartelera de cines, por día 0.4 S.M.G. 0.7 S.M.G. 1.0 S.M.G.
+XI. Por la cartelera de cines, por día 0.4 S.M.G. 0.7 S.M.G. 1.0 S.M.G.
 
-Carteles y posters, por cada ciento 0.6 S.M.G. 0.8 S.M.G. 1.0 S.M.G.
+XII. Carteles y posters, por cada ciento 0.6 S.M.G. 0.8 S.M.G. 1.0 S.M.G.
 
-Anuncios luminosos de gas neón, por metro cuadrado anualmente 0.4 S.M.G. 0.7 S.M.G. 1.0 S.M.G.
+XIII. Anuncios luminosos de gas neón, por metro cuadrado anualmente 0.4 S.M.G. 0.7 S.M.G. 1.0 S.M.G.
 
-Anuncio espectacular denominativo de centro comercial, anualmente 23.0 S.M.G. 33.0 S.M.G. 45.0 S.M.G.
+XIV. Anuncio espectacular denominativo de centro comercial, anualmente 23.0 S.M.G. 33.0 S.M.G. 45.0 S.M.G.
 
 ###### Artículo 108.
 
 No se causarán estos derechos cuando se trate de la siguiente publicidad:
 
-La que se realiza por medio de televisión, radio, periódicos, revistas e internet;
+I. La que se realiza por medio de televisión, radio, periódicos, revistas e internet;
 
-Las que realicen las entidades gubernamentales en sus funciones de derecho público, los partidos políticos, las instituciones de beneficencia pública y las de carácter cultural; y
+II. Las que realicen las entidades gubernamentales en sus funciones de derecho público, los partidos políticos, las instituciones de beneficencia pública y las de carácter cultural; y
 
-Los manifiestos públicos o sindicales, los anuncios de venta o de alquiler de inmuebles, las solicitudes relativas a trabajos o avisos en las puertas de los templos.
+III. Los manifiestos públicos o sindicales, los anuncios de venta o de alquiler de inmuebles, las solicitudes relativas a trabajos o avisos en las puertas de los templos.
 
 #### Capítulo XVI · PERMISOS PARA RUTAS DE AUTOBÚSES DE PASAJEROS, URBANOS Y SUBURBANOS
 
@@ -2503,17 +2503,17 @@ Solamente por concesión de permiso de ruta expedido por el Ayuntamiento en tér
 
 TARIFA
 
-\- Concesiones de permiso de ruta al año
+a). - Concesiones de permiso de ruta al año
 
 1.- Autobuses urbanos, por unidad de 1.0 S.M.G. a 36.0 S.M.G.
 
 2.- Autobuses suburbanos, por unidad de 1.0 S.M.G. a 36.0 S.M.G.
 
-\- Por sustitución de la concesión de permiso de ruta, por cambio de vehículos de 1.0 S.M.G. a 19.0 S.M.G.
+b). - Por sustitución de la concesión de permiso de ruta, por cambio de vehículos de 1.0 S.M.G. a 19.0 S.M.G.
 
-\- Permiso temporal a vehículos no concesionados por reparación de la unidad, diariamente 1.0 S.M.G.
+c). - Permiso temporal a vehículos no concesionados por reparación de la unidad, diariamente 1.0 S.M.G.
 
-\- Modificación temporal a la concesión del permiso de ruta, diariamente por unidad 1.0 S.M.G.
+d). - Modificación temporal a la concesión del permiso de ruta, diariamente por unidad 1.0 S.M.G.
 
 ###### Artículo 111.
 
@@ -2555,11 +2555,11 @@ TARIFA
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2015*
 
-Por cada metro cuadrado 0.5 S.M.G
+a) Por cada metro cuadrado 0.5 S.M.G
 
 *ADICIONADO, P.O. 30 DE NOVIEMBRE DE 2015*
 
-En caso de reincidencia 1.0 S.M.G.
+b) En caso de reincidencia 1.0 S.M.G.
 
 El pago de las obligaciones establecidas, deberán de ser enterados en un término de quince días de manera conjunta con la multa correspondiente ante la Tesorería Municipal, una vez hecha la notificación mediante las formas que establece el Código Fiscal Municipal del Estado de Quintana Roo.
 
@@ -2585,9 +2585,9 @@ Los Ayuntamientos tendrán la facultad de exentar este derecho, así como concer
 
 Están exentos del pago de este derecho:
 
-\- Los bienes inmuebles de dominio público de la Federación, del estado y de los municipios.
+a). - Los bienes inmuebles de dominio público de la Federación, del estado y de los municipios.
 
-\- Los demás que se considere necesario, previo acuerdo de Cabildo.
+b). - Los demás que se considere necesario, previo acuerdo de Cabildo.
 
 #### Capítulo XIX · SERVICIOS DE INSPECCIÓN Y VIGILANCIA
 
@@ -2621,9 +2621,9 @@ Este derecho se causará y pagará en las tesorerías correspondientes a cada mu
 
 TARIFA
 
-Por el servicio de 24 horas de labores por 24 horas de descanso de un policía raso, mensualmente pagarán 138 S.M.G.
+a) Por el servicio de 24 horas de labores por 24 horas de descanso de un policía raso, mensualmente pagarán 138 S.M.G.
 
-Por el servicio de 24 horas de labores por 24 horas de descanso que preste un policía segundo, mensualmente pagarán 207 S.M.G.
+b) Por el servicio de 24 horas de labores por 24 horas de descanso que preste un policía segundo, mensualmente pagarán 207 S.M.G.
 
 ###### Artículo 120-D.
 
@@ -2661,21 +2661,21 @@ N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRA
 
 Por los servicios que prestan los Municipios en materia de ecología y protección al ambiente, se causarán los derechos conforme a la siguiente tarifa:
 
-Por el estudio, análisis de la solicitud y en su caso la expedición o prorroga del permiso de chapeo y desmonte el solicitante deberá de cubrir 0.13 S.M.G. por metro cuadrado del total de la superficie respecto de la cual, solicita dicho permiso.
+I. Por el estudio, análisis de la solicitud y en su caso la expedición o prorroga del permiso de chapeo y desmonte el solicitante deberá de cubrir 0.13 S.M.G. por metro cuadrado del total de la superficie respecto de la cual, solicita dicho permiso.
 
-Por el estudio y análisis de la solicitud y en su caso, la expedición o prórroga de permisos de poda o tala, el solicitante deberá cubrir 2.5 S.M.G.
+II. Por el estudio y análisis de la solicitud y en su caso, la expedición o prórroga de permisos de poda o tala, el solicitante deberá cubrir 2.5 S.M.G.
 
-Por el estudio, análisis de la solicitud y en su caso la expedición o prorroga del permiso de Desarrollo, el solicitante deberá de cubrir 0.08 S.M.G. por metro cuadrado, del total de la superficie respecto de la cual, solicita dicho permiso.
+III. Por el estudio, análisis de la solicitud y en su caso la expedición o prorroga del permiso de Desarrollo, el solicitante deberá de cubrir 0.08 S.M.G. por metro cuadrado, del total de la superficie respecto de la cual, solicita dicho permiso.
 
-Por la expedición del permiso de Operación, se causarán los derechos conforme a lo siguiente:
+IV. Por la expedición del permiso de Operación, se causarán los derechos conforme a lo siguiente:
 
-\- En la zona A, el equivalente a 10 S.M.G.
+a). - En la zona A, el equivalente a 10 S.M.G.
 
-\- En la zona B el equivalente a 13 S.M.G.
+b). - En la zona B el equivalente a 13 S.M.G.
 
-\- En la zona C el equivalente a 15 S.M.G.
+c). - En la zona C el equivalente a 15 S.M.G.
 
-Por el estudio y expedición de factibilidad ecológica, se causará el equivalente a 10 S.M.G., en las Zonas A, B y C.”
+V. Por el estudio y expedición de factibilidad ecológica, se causará el equivalente a 10 S.M.G., en las Zonas A, B y C.”
 
 ###### Artículo 120-G.
 
@@ -2687,15 +2687,15 @@ Por el registro de establecimientos comerciales, criadores y prestadores de serv
 
 ZONA A ZONA B ZONA C
 
-Por el registro de 9 S.M.G. 12 S.M.G. 15 S.M.G.
+I. Por el registro de 9 S.M.G. 12 S.M.G. 15 S.M.G.
 
 establecimientos comerciales de venta de animales:
 
-Por el registro de 9 S.M.G. 12 S.M.G. 15 S.M.G.
+II. Por el registro de 9 S.M.G. 12 S.M.G. 15 S.M.G.
 
 establecimientos de cría de animales
 
-Por el registro a 9 S.M.G. 12 S.M.G. 15 S.M.G.
+III. Por el registro a 9 S.M.G. 12 S.M.G. 15 S.M.G.
 
 Prestadores de
 
@@ -2715,13 +2715,13 @@ Los mismos derechos se causarán, por la expedición de la constancia de actuali
 
 Los Ayuntamientos tendrán la facultad de realizar el cobro de derechos por la prestación de los siguientes servicios:
 
-De recolección de basura o residuos sólidos;
+I. De recolección de basura o residuos sólidos;
 
-De transporte de basura o residuos sólidos;
+II. De transporte de basura o residuos sólidos;
 
-De tratamiento y destino final de residuos sólidos;
+III. De tratamiento y destino final de residuos sólidos;
 
-Por el servicio de mantenimiento de jardinería.
+IV. Por el servicio de mantenimiento de jardinería.
 
 Los Municipios podrán delegar estas facultades en los concesionarios de estos servicios, en todos los rubros citados o por algunos de estos que consideren necesario.
 
@@ -2743,17 +2743,17 @@ Cuando el presente derecho sea cubierto en una sola emisión, cubra todo el año
 
 Estarán sujetos al pago de los derechos por concepto de servicio de promoción y publicidad turística:
 
-Los establecimientos dedicados a los giros descritos en las Fracciones V, X, XI, XII, XIII, XVIII, XXVII, XXXVI, XXXVIII, XXXIX, XL, XLI, LII, LVI, LVII, LVIII, LIX, y LX del Artículo 91 de la presente Ley; y
+I. Los establecimientos dedicados a los giros descritos en las Fracciones V, X, XI, XII, XIII, XVIII, XXVII, XXXVI, XXXVIII, XXXIX, XL, XLI, LII, LVI, LVII, LVIII, LIX, y LX del Artículo 91 de la presente Ley; y
 
-Los establecimientos con giros descritos en las demás Fracciones del Artículo 91 de la presente Ley.
+II. Los establecimientos con giros descritos en las demás Fracciones del Artículo 91 de la presente Ley.
 
 ###### Artículo 123.
 
 Las tarifas aplicables serán:
 
-Para los establecimientos descritos en la Fracción I del Artículo anterior, pagarán el equivalente al 9% de su consumo anual de energía eléctrica; y
+I. Para los establecimientos descritos en la Fracción I del Artículo anterior, pagarán el equivalente al 9% de su consumo anual de energía eléctrica; y
 
-Para los establecimientos descritos en la fracción II del artículo anterior, pagarán el equivalente al 4% de su consumo anual de energía eléctrica.
+II. Para los establecimientos descritos en la fracción II del artículo anterior, pagarán el equivalente al 4% de su consumo anual de energía eléctrica.
 
 Para el cálculo del consumo anual de energía eléctrica, los establecimientos deberán presentar el último recibo de energía eléctrica expedido por la Comisión Federal de Electricidad y deberán presentar incluso el último recibo de sus sucursales, computándose el monto del consumo que aparece en los recibos, elevándolo al año, siendo esta cantidad, la definitiva para la estimación del presente derecho.
 
@@ -2777,31 +2777,31 @@ ZONA “A” ZONA “B” ZONA ”C”
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Puestos ubicados en la vía pública, mensual: 3 a 7 3 a 7 3 a 13
+a). - Puestos ubicados en la vía pública, mensual: 3 a 7 3 a 7 3 a 13
 
 S.M.G. S.M.G. S.M.G.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Andamios, maquinaria y materiales de construcción, diarios de 0.3 a 0.6 0.6 a 0.9 09 a 1.2
+b). - Andamios, maquinaria y materiales de construcción, diarios de 0.3 a 0.6 0.6 a 0.9 09 a 1.2
 
 S.M.G. S.M.G. S.M.G.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Otros aparatos, diario de 0.4 a 0.8 0.8 a 1.2 1.2 a 1.6
+c). - Otros aparatos, diario de 0.4 a 0.8 0.8 a 1.2 1.2 a 1.6
 
 S.M.G. S.M.G. S.M.G.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Por sitio exclusivo diario, por metro lineal de 0.3 a.0.6 0.6 a 0.9 0.9 a 12
+d). - Por sitio exclusivo diario, por metro lineal de 0.3 a.0.6 0.6 a 0.9 0.9 a 12
 
 S.M.G. S.M.G. S.M.G.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Autos de alquiler
+e). - Autos de alquiler
 
 (sitios), diario, por metro lineal de 0.3 a 0.6 0.6 a 0.9 0.9 a 1.2
 
@@ -2809,33 +2809,33 @@ S.M.G. S.M.G. S.M.G.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2001*
 
-\- Autobuses de pasajeros que utilicen la vía pública como terminal, diario, por metro lineal de 0.3 a 0.6 0.6 a 0.9 0.9 a 12
+f). - Autobuses de pasajeros que utilicen la vía pública como terminal, diario, por metro lineal de 0.3 a 0.6 0.6 a 0.9 0.9 a 12
 
 S.M.G. S.M.G. S.M.G.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 2002*
 
-Casetas telefónicas, cuota mensual 2 a 3 S.M.G. en toda las zonas.
+g) Casetas telefónicas, cuota mensual 2 a 3 S.M.G. en toda las zonas.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 2002*
 
-Por dispensario de refrescos, bebidas, cigarros, galletas, dulces, botanas, cuota mensual 2 a 3 S.M.G. en toda las zonas.
+h) Por dispensario de refrescos, bebidas, cigarros, galletas, dulces, botanas, cuota mensual 2 a 3 S.M.G. en toda las zonas.
 
 *ADICIONADO, P.O. 12 DE DICIEMBRE DE 2008*
 
-\- Por el cierre de calles para eventos especiales, por día: De 4.00 a 50.00 S.M.G.
+i). - Por el cierre de calles para eventos especiales, por día: De 4.00 a 50.00 S.M.G.
 
 *ADICIONADO, P.O. 12 DE DICIEMBRE DE 2008*
 
-\- Por realizar maniobras de carga y descarga en calles, por cada día según las horas:
+j). - Por realizar maniobras de carga y descarga en calles, por cada día según las horas:
 
-\- Por una hora 0.50 S.M.G. en todas las zonas.
+a). - Por una hora 0.50 S.M.G. en todas las zonas.
 
-\- Por dos horas 0.60 S.M.G. en todas las zonas.
+b). - Por dos horas 0.60 S.M.G. en todas las zonas.
 
-\- Por tres horas 0.90 S.M.G. en todas las zonas.
+c). - Por tres horas 0.90 S.M.G. en todas las zonas.
 
-\- Por más de tres horas 1.20 S.M.G. en todas las zonas.
+d). - Por más de tres horas 1.20 S.M.G. en todas las zonas.
 
 #### Capítulo XXIII · OTROS NO ESPECIFICADOS
 
@@ -2845,13 +2845,13 @@ Por dispensario de refrescos, bebidas, cigarros, galletas, dulces, botanas, cuot
 
 Quedan comprendidas en este capitulo las personas físicas que realicen los siguientes actos o actividades:
 
-\- Los vendedores de tiempos compartidos.
+a). - Los vendedores de tiempos compartidos.
 
-\- Los Directores responsables de la construcción de obras.
+b). - Los Directores responsables de la construcción de obras.
 
-\- Los peritos valuadores.
+c). - Los peritos valuadores.
 
-\- Los promotores de tiempo compartido.
+d). - Los promotores de tiempo compartido.
 
 ###### Artículo 127.
 
@@ -2859,13 +2859,13 @@ Quedan comprendidas en este capitulo las personas físicas que realicen los sigu
 
 Los derechos a que se refiere el Artículo 125 se pagarán de acuerdo a lo siguiente:
 
-\- Para los vendedores de tiempo compartido de 10.0 S.M.G. a 50.0 S.M.G. por mes.
+a). - Para los vendedores de tiempo compartido de 10.0 S.M.G. a 50.0 S.M.G. por mes.
 
-\- Para los directores responsables de la construcción de obras de 10.0 S.M.G. a 50.0 S.M.G. por año.
+b). - Para los directores responsables de la construcción de obras de 10.0 S.M.G. a 50.0 S.M.G. por año.
 
-\- Para los peritos valuadores de 10.0 S.M.G. a 50.0 S.M.G. por año.
+c). - Para los peritos valuadores de 10.0 S.M.G. a 50.0 S.M.G. por año.
 
-\- Para los promotores de tiempos compartidos de 10.0 S.M.G. a 50.0 S.M.G. por año.
+d). - Para los promotores de tiempos compartidos de 10.0 S.M.G. a 50.0 S.M.G. por año.
 
 ###### Artículo 128.
 
@@ -2897,17 +2897,17 @@ Las Tesorerías Municipales al hacer el pago de las estimaciones de obra que le 
 
 Por los materiales que se utilicen para reproducir la información que proporcionen los sujetos obligados de naturaleza municipal, previstos en la Ley de Transparencia y Acceso a la Información Pública, pagarán un derecho conforme a lo siguiente:
 
-Por la expedición de documentos en copia simple:
+I. Por la expedición de documentos en copia simple:
 
-\- De una a cinco fojas 0.046 S.M.G. por cada una.
+a). - De una a cinco fojas 0.046 S.M.G. por cada una.
 
-\- De seis fojas en adelante 0.022 S.M.G. por cada una.
+b). - De seis fojas en adelante 0.022 S.M.G. por cada una.
 
-Por la expedición de videocintas 2.00 S.M.G. por cada una.
+II. Por la expedición de videocintas 2.00 S.M.G. por cada una.
 
-Por la expedición de audiocasettes 1.00 S.M.G. por cada uno
+III. Por la expedición de audiocasettes 1.00 S.M.G. por cada uno
 
-Por la expedición de disco compacto 1.00 S.M.G. por cada uno.
+IV. Por la expedición de disco compacto 1.00 S.M.G. por cada uno.
 
 Tratándose de lo dispuesto en las fracciones II, III y IV, no se realizará cobro alguno, cuando el solicitante presente ante la Unidad de Vinculación que alguno corresponda, el material señalada (sic) en esas fracciones o cualquier otro que se requiera para la producción de la información solicitada.
 
@@ -3009,45 +3009,45 @@ ZONA “A” ZONA “B” ZONA ”C”
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2002*
 
-Mercados
+I. Mercados
 
-\- Accesorios y locales con puerta a la calle, por metro cuadrado de 1.5 a 2.0 1.5 a 2.0 1.5 a 2.0
-
-S.M.G. S.M.G. S.M.G.
-
-\- Accesorios en el pasaje, por metro cuadrado de 0.5 a 1.5 0.5 a 1.5 0.5 a 1.5
+a). - Accesorios y locales con puerta a la calle, por metro cuadrado de 1.5 a 2.0 1.5 a 2.0 1.5 a 2.0
 
 S.M.G. S.M.G. S.M.G.
 
-\- Locales en el interior, por metro cuadrado de 1.0 a 2.0 1.0 a 2.0 1.0 a 2.0
+b). - Accesorios en el pasaje, por metro cuadrado de 0.5 a 1.5 0.5 a 1.5 0.5 a 1.5
 
 S.M.G. S.M.G. S.M.G.
 
-\- Locales en el interior, por metro cuadrado de 0.1 a 0.5 0.1 a 0.5 0.1 a 0.5
+c). - Locales en el interior, por metro cuadrado de 1.0 a 2.0 1.0 a 2.0 1.0 a 2.0
 
 S.M.G. S.M.G. S.M.G.
 
-\- Carnicerías, por metro cuadrado de 1.0 a 1.5 1.0 a 1.5 1.0 a 1.5
+d). - Locales en el interior, por metro cuadrado de 0.1 a 0.5 0.1 a 0.5 0.1 a 0.5
 
 S.M.G. S.M.G. S.M.G.
 
-\- Pescaderías, por metro cuadrado de 1.0 a 1.5 1.0 a 1.5 1.0 a 1.5
+e). - Carnicerías, por metro cuadrado de 1.0 a 1.5 1.0 a 1.5 1.0 a 1.5
 
 S.M.G. S.M.G. S.M.G.
 
-\- Los que establezcan fuera de los mercados puestos de frutas, verduras, carnes cocidas o cualesquiera otros artículos alimenticios, por metro cuadrado de 0.5 a 1.0 0.5 a 1.0 0.5 a 1.0
+f). - Pescaderías, por metro cuadrado de 1.0 a 1.5 1.0 a 1.5 1.0 a 1.5
 
 S.M.G. S.M.G. S.M.G.
 
-\- Servicios frigoríficos, por metro cuadrado de 0.15 a 1.0 0.15 a 1.0 0.15 a 1.0
+g). - Los que establezcan fuera de los mercados puestos de frutas, verduras, carnes cocidas o cualesquiera otros artículos alimenticios, por metro cuadrado de 0.5 a 1.0 0.5 a 1.0 0.5 a 1.0
 
 S.M.G. S.M.G. S.M.G.
 
-\- Servicios de almacenaje, por metro cuadrado de 0.5 a 0.9 0.5 a 0.9 0.5 a 0.9
+h). - Servicios frigoríficos, por metro cuadrado de 0.15 a 1.0 0.15 a 1.0 0.15 a 1.0
 
 S.M.G. S.M.G. S.M.G.
 
-En Sitios Frente a Espectáculos Públicos:
+i). - Servicios de almacenaje, por metro cuadrado de 0.5 a 0.9 0.5 a 0.9 0.5 a 0.9
+
+S.M.G. S.M.G. S.M.G.
+
+II. En Sitios Frente a Espectáculos Públicos:
 
 ZONA “A” ZONA “B” ZONA ”C”
 
@@ -3055,49 +3055,49 @@ Puestos semifijos, de refrescos, Y comestibles en general, por metro cuadrado di
 
 S.M.G. S.M.G. S.M.G.
 
-En Portales, Zaguanes y Calles:
+III. En Portales, Zaguanes y Calles:
 
 ZONA “A” ZONA “B” ZONA ”C”
 
-\- Puestos fijos o semifijos, por metro cuadrado diario de: 0.5 a 0.8 0.5 a 0.8 0.5 a 0.8
+a). - Puestos fijos o semifijos, por metro cuadrado diario de: 0.5 a 0.8 0.5 a 0.8 0.5 a 0.8
 
 S.M.G. S.M.G. S.M.G.
 
-\- Puestos móviles o carros de mano con venta de refrescos comestibles en general, por metro cuadrado diario: 0.08 a 0.5 0.08 a 0.5 0.08 a 0.5
+b). - Puestos móviles o carros de mano con venta de refrescos comestibles en general, por metro cuadrado diario: 0.08 a 0.5 0.08 a 0.5 0.08 a 0.5
 
 S.M.G. S.M.G. S.M.G.
 
-\- Puestos fijos, por metro cuadrado diario: 0.2 a 0.5 0.2 a 0.5 0.2 a 0.5
+c). - Puestos fijos, por metro cuadrado diario: 0.2 a 0.5 0.2 a 0.5 0.2 a 0.5
 
 S.M.G. S.M.G. S.M.G.
 
-Ambulantes
+IV. Ambulantes
 
 ZONA “A” ZONA “B” ZONA ”C”
 
-\- Vendedores con carro expendiendo paletas y otro tipo de alimentos, diario: 0.2 a 0.8 0.2 a 0.8 0.2 a 0.8
+a). - Vendedores con carro expendiendo paletas y otro tipo de alimentos, diario: 0.2 a 0.8 0.2 a 0.8 0.2 a 0.8
 
 S.M.G. S.M.G. S.M.G.
 
-\- Vendedores de ropa, calzado, mercería y loza, diario: 0.2 a 0.8 0.2 a 0.8 0.2 a 0.8
+b). - Vendedores de ropa, calzado, mercería y loza, diario: 0.2 a 0.8 0.2 a 0.8 0.2 a 0.8
 
 S.M.G. S.M.G. S.M.G.
 
-\- Vendedores de dulces y frutas, diario: 0.1 a 0.3 0.1 a 0.3 0.1 a 0.3
+c). - Vendedores de dulces y frutas, diario: 0.1 a 0.3 0.1 a 0.3 0.1 a 0.3
 
 S.M.G. S.M.G. S.M.G.
 
-\- Merolicos, anunciantes y comerciantes, diario: 0.2 a 0.8 0.2 a 0.8 0.2 a 0.8
+d). - Merolicos, anunciantes y comerciantes, diario: 0.2 a 0.8 0.2 a 0.8 0.2 a 0.8
 
 S.M.G. S.M.G. S.M.G.
 
-\- El arrendamiento del lugar público ocupado por las ferias, juegos mecánicos y carpas, será calificado por la Tesorería Municipal y el pago será diario.
+e). - El arrendamiento del lugar público ocupado por las ferias, juegos mecánicos y carpas, será calificado por la Tesorería Municipal y el pago será diario.
 
-\- Cuando los vendedores no establezcan puestos semifijos en la vía pública, pagarán diario: 0.1 a 3.0 0.1 a 3.0 0.1 a 3.0
+f). - Cuando los vendedores no establezcan puestos semifijos en la vía pública, pagarán diario: 0.1 a 3.0 0.1 a 3.0 0.1 a 3.0
 
 S.M.G. S.M.G. S.M.G.
 
-\- Otros no especificados, diario: 0.8 a 5.0 0.8 a 5.0 0.8 a 5.0
+g). - Otros no especificados, diario: 0.8 a 5.0 0.8 a 5.0 0.8 a 5.0
 
 S.M.G. S.M.G. S.M.G.
 
@@ -3133,7 +3133,7 @@ Los productos no especificados en este capítulo se cobrarán conforme a las cuo
 
 TARIFA
 
-Por reposición de documento extraviado inclusive licencias de funcionamiento 2.00 S.M.G.
+a) Por reposición de documento extraviado inclusive licencias de funcionamiento 2.00 S.M.G.
 
 ### Título QUINTO · APROVECHAMIENTOS
 
@@ -3177,9 +3177,9 @@ Son ingresos que percibirán los Ayuntamientos en forma independiente y adiciona
 
 SUBSIDIOS: Son aquellos que percibe el municipio provenientes del Gobierno Federal y Estatal por acuerdo previo que anualmente es dictado por las autoridades respectivas:
 
-\- Son subsidios globales o incondicionales aquellos en que no se especifica un fin definido en su gasto.
+a). - Son subsidios globales o incondicionales aquellos en que no se especifica un fin definido en su gasto.
 
-\- Son subsidios funcionales o condicionales los que tengan un fin o destino determinado.
+b). - Son subsidios funcionales o condicionales los que tengan un fin o destino determinado.
 
 ###### Artículo 152.
 
@@ -3203,9 +3203,9 @@ Se entiende por financiamientos los ingresos que perciba el municipio por crédi
 
 En tanto el Estado y los Municipios permanezcan adheridos al Sistema Nacional de Coordinación Fiscal, suscrito mediante convenio y anexos respectivos con la Secretaría de Hacienda y Crédito Público, quedan en suspenso los siguientes:
 
-DERECHOS
+I. DERECHOS
 
-Licencias, anuencias previas al otorgamiento de las mismas, en general concesiones, permisos o autorizaciones, o bien obligaciones y requisitos que condicionen el ejercicio de actividades comerciales o industriales y de prestación de servicios. Así mismo, los que resulten como consecuencia de permitir o tolerar excepciones a una disposición administrativa tales como la ampliación de horario, con excepción de los siguientes numerales:
+A). Licencias, anuencias previas al otorgamiento de las mismas, en general concesiones, permisos o autorizaciones, o bien obligaciones y requisitos que condicionen el ejercicio de actividades comerciales o industriales y de prestación de servicios. Así mismo, los que resulten como consecuencia de permitir o tolerar excepciones a una disposición administrativa tales como la ampliación de horario, con excepción de los siguientes numerales:
 
 Licencias de construcción.
 
@@ -3227,17 +3227,17 @@ Licencias, permisos o autorizaciones para la colocación de anuncios y carteles 
 
 Licencias, permisos o autorizaciones para la colocación de anuncios y carteles o la realización de publicidad, excepto las que se realicen por medio de televisión, radio, periódicos y revistas.
 
-\- Registros o cualquier acto relacionado con los mismos, a excepción de los siguientes:
+B). - Registros o cualquier acto relacionado con los mismos, a excepción de los siguientes:
 
 Registro civil.
 
 Registro de la Propiedad y del Comercio.
 
-\- Uso de las vías públicas o la tenencia de bienes sobre las mismas.
+C). - Uso de las vías públicas o la tenencia de bienes sobre las mismas.
 
 No se considerarán comprendidos dentro de lo dispuesto en esta fracción los derechos de estacionamiento de vehículos, el uso de la vía pública por comerciantes ambulantes o con puestos fijos o semifijos, ni por el uso o tenencia de anuncios.
 
-\- Actos de inspección y vigilancia.
+D). - Actos de inspección y vigilancia.
 
 Los derechos locales o municipales no podrán ser diferenciales considerando el tipo de actividad a que se dedique el contribuyente, excepto cuando se trate de derechos diferenciales por los conceptos a los que se refieren los numerales del 1 al 7 del inciso A) y el inciso C).
 
@@ -3259,15 +3259,15 @@ TASAS APLICABLES PARA EL CALCULO DEL IMPUESTO PREDIAL PARA EL MUNICIPIO DE OTHON
 
 Clasificados de predios Tasa al millar
 
-Urbanos
+l. Urbanos
 
-Edificados 2.1
+a. Edificados 2.1
 
-Baldíos 14.4
+b. Baldíos 14.4
 
-Rústicos 2.0
+II. Rústicos 2.0
 
-Ubicados en la Costa Maya 1.1
+III. Ubicados en la Costa Maya 1.1
 
 *REFORMADO [N. DE. ADICIONADO], P.O. 20 DE DICIEMBRE DE 2010*
 
@@ -3507,7 +3507,7 @@ POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE 
 
 En tanto el Estado y los Municipios permanezcan adheridos al Sistema Nacional de Coordinación Fiscal, quedan en suspenso los siguientes
 
-DERECHOS:
+I. DERECHOS:
 
 A. Licencias, anuencias previas al otorgamiento de las mismas, en general concesiones, permisos o autorizaciones, o bien obligaciones y requisitos que condicionen el ejercicio de actividades comerciales o industriales y de prestación de servicios. Por lo anterior, quedan en suspenso los siguientes numerales:
 
@@ -3595,7 +3595,7 @@ P.O. 16 DE DICIEMBRE DE 2003.
 
 En tanto el Estado y los Municipios permanezcan adheridos al Sistema Nacional de Coordinación Fiscal, quedan en suspenso los siguientes:
 
-DERECHOS:
+I. DERECHOS:
 
 A.- Licencias, anuencias previas al otorgamiento de las mismas, en general concesiones, permisos o autorizaciones, o bien obligaciones y requisitos que condicionen el ejercicio de actividades comerciales o industriales y de prestación de servicios. Por lo anterior, quedan en suspenso los siguientes numerales:
 
@@ -3663,15 +3663,15 @@ TASAS APLICABLES PARA EL CALCULO DEL IMPUESTO PREDIAL PARA EL MUNICIPIO DE OTHON
 
 Clasificados de predios Tasa al millar
 
-Urbanos
+I. Urbanos
 
-Edificados 2.1
+a) Edificados 2.1
 
-Baldíos 14.4
+b) Baldíos 14.4
 
-Rústicos 2.0
+II. Rústicos 2.0
 
-Ubicados en la Costa Maya 1.1
+III. Ubicados en la Costa Maya 1.1
 
 **Transitorio QUINTO.**
 
@@ -3727,7 +3727,7 @@ P.O. 20 DE DICIEMBRE DE 2004.
 
 En tanto el Estado y los Municipios permanezcan adheridos al Sistema Nacional de Coordinación Fiscal, quedan en suspenso los siguientes:
 
-DERECHOS:
+I. DERECHOS:
 
 A.- Licencias, anuencias previas al otorgamiento de las mismas, en general concesiones, permisos o autorizaciones, o bien obligaciones y requisitos que condicionen el ejercicio de actividades comerciales o industriales y de prestación de servicios. Por lo anterior, quedan en suspenso los siguientes numerales:
 
@@ -3803,7 +3803,7 @@ P.O. 13 DE DICIEMBRE DE 2005.
 
 En tanto el Estado y los Municipios permanezcan adheridos al Sistema Nacional de Coordinación Fiscal, quedan en suspenso los siguientes:
 
-DERECHOS:
+I. DERECHOS:
 
 A.- Licencias, anuencias previas al otorgamiento de las mismas, en general concesiones, permisos o autorizaciones, o bien obligaciones y requisitos que condicionen el ejercicio de actividades comerciales o industriales y de prestación de servicios. Por lo anterior, quedan en suspenso los siguientes numerales:
 
@@ -4101,7 +4101,7 @@ P.O. 17 DE DICIEMBRE DE 2007.
 
 En tanto el Estado y los Municipios permanezcan adheridos al Sistema Nacional de Coordinación Fiscal, quedan en suspenso los siguientes
 
-DERECHOS:
+l. DERECHOS:
 
 A.- Licencias, anuencias previas al otorgamiento de las mismas en general concesiones, permisos o autorizaciones, o bien obligaciones y requisitos que condicionen el ejercicio de actividades comerciales o industriales y de prestación de servicios. Por lo anterior, quedan en suspenso los siguientes numerales:
 
@@ -4205,7 +4205,7 @@ P.O. 12 DE DICIEMBRE DE 2008.
 
 En tanto el Estado y los Municipios permanezcan adheridos al Sistema Nacional de Coordinación Fiscal, quedan en suspenso los siguientes:
 
-DERECHOS:
+I. DERECHOS:
 
 A.- Licencias, anuencias previas al otorgamiento de las mismas, en general concesiones, permisos o autorizaciones, o bien obligaciones y requisitos que condicionen el ejercicio de actividades comerciales o industriales y de prestación de servicios. Por lo anterior, quedan en suspenso los siguientes numerales:
 
@@ -4319,7 +4319,7 @@ P.O. 18 DE DICIEMBRE DE 2009.
 
 En tanto el Estado y los Municipios permanezcan adheridos al Sistema Nacional de Coordinación Fiscal, quedan en suspenso los siguientes:
 
-DERECHOS:
+I. DERECHOS:
 
 A.- Licencias, anuencias previas al otorgamiento de las mismas, en general concesiones, permisos o autorizaciones, o bien obligaciones y requisitos que condicionen el ejercicio de actividades comerciales o industriales y de prestación de servicios. Por lo anterior, quedan en suspenso los siguientes numerales:
 
@@ -4453,9 +4453,9 @@ P.O. 16 DE DICIEMBRE DE 2011.
 
 En tanto el Estado y los Municipios permanezcan adheridos al Sistema Nacional de Coordinación Fiscal, suscrito mediante convenio y anexos respectivos con la Secretaría de Hacienda y Crédito Público, quedan en suspenso los siguientes:
 
-DERECHOS
+I. DERECHOS
 
-\- Licencias, anuencias previas al otorgamiento de las mismas, en general concesiones, permisos o autorizaciones, o bien obligaciones y requisitos que condicionen el ejercicio de actividades comerciales o industriales y de prestación de servicios. Así mismo, los que resulten como consecuencia de permitir o tolerar excepciones a una disposición administrativa tales como la ampliación de horario, con excepción de los siguientes numerales:
+A). - Licencias, anuencias previas al otorgamiento de las mismas, en general concesiones, permisos o autorizaciones, o bien obligaciones y requisitos que condicionen el ejercicio de actividades comerciales o industriales y de prestación de servicios. Así mismo, los que resulten como consecuencia de permitir o tolerar excepciones a una disposición administrativa tales como la ampliación de horario, con excepción de los siguientes numerales:
 
 1\. Licencias de construcción.
 
@@ -4471,17 +4471,17 @@ DERECHOS
 
 7\. Licencias, permisos o autorizaciones para la colocación de anuncios y carteles o la realización de publicidad, excepto las que se realicen por medio de televisión, radio, periódicos y revistas.
 
-\- Registros o cualquier acto relacionado con los mismos, a excepción de los siguientes:
+B). - Registros o cualquier acto relacionado con los mismos, a excepción de los siguientes:
 
 1\. Registro civil.
 
 2\. Registro de la Propiedad y del Comercio.
 
-\- Uso de las vías públicas o la tenencia de bienes sobre las mismas.
+C). - Uso de las vías públicas o la tenencia de bienes sobre las mismas.
 
 No se considerarán comprendidos dentro de lo dispuesto en esta fracción los derechos de estacionamiento de vehículos, el uso de la vía pública por comerciantes ambulantes o con puestos fijos o semifijos, ni por el uso o tenencia de anuncios.
 
-Actos de inspección y vigilancia.
+D). Actos de inspección y vigilancia.
 
 Los derechos locales o municipales no podrán ser diferenciales considerando el tipo de actividad a que se dedique el contribuyente, excepto cuando se trate de derechos diferenciales por los conceptos a los que se refieren los numerales del 1 al 7 del inciso A) y el inciso C).
 
@@ -4501,15 +4501,15 @@ TASAS APLICABLES PARA EL CALCULO DEL IMPUESTO PREDIAL PARA EL MUNICIPIO DE OTHON
 
 Clasificados de predios Tasa al millar
 
-Urbanos
+I. Urbanos
 
-Edificados 2.1
+a. Edificados 2.1
 
-Baldíos 14.4
+b. Baldíos 14.4
 
-Rústicos 2.0
+II. Rústicos 2.0
 
-Ubicados en la Costa Maya 1.1
+III. Ubicados en la Costa Maya 1.1
 
 **Transitorio TERCERO.**
 
@@ -4653,13 +4653,13 @@ TABLA DE TASAS PARA EL COBRO DEL IMPUESTO PREDIAL APLICABLE PARA EL EJERCICIO FI
 
 TIPO DE PREDIO TASA AL MILLAR
 
-URBANO
+I. URBANO
 
-Construido 0.001
+a). Construido 0.001
 
-Baldío 0.003
+b). Baldío 0.003
 
-RUSTICO 0.001
+II. RUSTICO 0.001
 
 **Transitorio NOVENO.**
 
@@ -4669,15 +4669,15 @@ TABLA DE TASAS PARA EL COBRO DEL IMPUESTO PREDIAL APLICABLE PARA EL EJERCICIO FI
 
 CLASIFICADOS DE PREDIOS TASA AL MILLAR
 
-Urbanos
+I. Urbanos
 
-Edificados 9.2
+a. Edificados 9.2
 
-Baldíos 9.2
+b. Baldíos 9.2
 
-Rústicos 9.2
+II. Rústicos 9.2
 
-Predios con frente a la Playa 18.4
+III. Predios con frente a la Playa 18.4
 
 **Transitorio DECIMO.**
 
@@ -4709,7 +4709,7 @@ Se deroga en la Ley de Hacienda de los Municipios del Estado de Quintana Roo, to
 
 En tanto el Estado y el Municipio permanezcan adheridos al Sistema Nacional de Coordinación Fiscal, suscrito mediante convenio y anexos respectivos con la Secretaría de Hacienda y Crédito Público, quedan en suspenso los siguientes derechos:
 
-Licencias, anuencias previas al otorgamiento de las mismas, en general concesiones, permisos o autorizaciones, o bien obligaciones y requisitos que condicionen el ejercicio de actividades comerciales o industriales y de prestación de servicios. Así mismo, los que resulten como consecuencia de permitir o tolerar excepciones a una disposición administrativa tales como la ampliación de horario, con excepción de los siguientes numerales:
+A) Licencias, anuencias previas al otorgamiento de las mismas, en general concesiones, permisos o autorizaciones, o bien obligaciones y requisitos que condicionen el ejercicio de actividades comerciales o industriales y de prestación de servicios. Así mismo, los que resulten como consecuencia de permitir o tolerar excepciones a una disposición administrativa tales como la ampliación de horario, con excepción de los siguientes numerales:
 
 1\. Licencias de construcción;
 
@@ -4725,17 +4725,17 @@ Licencias, anuencias previas al otorgamiento de las mismas, en general concesion
 
 7\. Licencias, permisos o autorizaciones para la colocación de anuncios y carteles o la realización de publicidad, excepto las que se realicen por medio de internet, televisión, radio, periódicos y revistas.
 
-Registros o cualquier acto relacionado con los mismos, a excepción de los siguientes:
+B) Registros o cualquier acto relacionado con los mismos, a excepción de los siguientes:
 
 1\. Registro Civil; y
 
 2\. Registro de la Propiedad y del Comercio.
 
-Uso de las vías públicas o la tenencia de bienes sobre las mismas.
+C) Uso de las vías públicas o la tenencia de bienes sobre las mismas.
 
 No se considerarán comprendidos dentro de lo dispuesto en esta fracción los derechos de estacionamiento de vehículos, el uso de la vía pública por comerciantes ambulantes o con puestos fijos o semifijos, ni por el uso o tenencia de anuncios.
 
-Actos de inspección y vigilancia.
+D) Actos de inspección y vigilancia.
 
 Los derechos locales o municipales no podrán ser diferenciales considerando el tipo de actividad a que se dedique el contribuyente, excepto cuando se trate de derechos diferenciales por los conceptos a los que se refieren los numerales del 1 al 7 del inciso A) y el inciso C) de este artículo.
 
@@ -4871,31 +4871,31 @@ Los procedimientos iniciados por las autoridades municipales conforme a las disp
 
 En tanto el Estado y el Municipio permanezcan adheridos al Sistema Nacional de Coordinación Fiscal, suscrito mediante convenio y anexos respectivos con la Secretaría de Hacienda y Crédito Público, quedan en suspenso los siguientes derechos:
 
-Licencias, anuencias previas al otorgamiento de las mismas, en general concesiones, permisos o autorizaciones, o bien obligaciones y requisitos que condicionen el ejercicio de actividades comerciales o industriales y de prestación de servicios. Asimismo, los que resulten como consecuencia de permitir o tolerar excepciones a una disposición administrativa tales como la ampliación de horario, con excepción de las siguientes:
+I. Licencias, anuencias previas al otorgamiento de las mismas, en general concesiones, permisos o autorizaciones, o bien obligaciones y requisitos que condicionen el ejercicio de actividades comerciales o industriales y de prestación de servicios. Asimismo, los que resulten como consecuencia de permitir o tolerar excepciones a una disposición administrativa tales como la ampliación de horario, con excepción de las siguientes:
 
-\- Licencias de construcción.
+a). - Licencias de construcción.
 
-\- Licencias o permisos para efectuar conexiones a las redes públicas de agua y alcantarillado.
+b). - Licencias o permisos para efectuar conexiones a las redes públicas de agua y alcantarillado.
 
-\- Licencias para fraccionar o lotificar terrenos.
+c). - Licencias para fraccionar o lotificar terrenos.
 
-\- Licencias para conducir vehículos.
+d). - Licencias para conducir vehículos.
 
-\- Expedición de placas y tarjeta para la circulación de vehículos.
+e). - Expedición de placas y tarjeta para la circulación de vehículos.
 
-\- Licencias, permisos o autorizaciones para el funcionamiento de establecimientos o locales, cuyos giros sean la enajenación de bebidas alcohólicas o la prestación de servicios que incluyan el expendio de dichas bebidas, siempre que se efectúen total o parcialmente con el público en general.
+f). - Licencias, permisos o autorizaciones para el funcionamiento de establecimientos o locales, cuyos giros sean la enajenación de bebidas alcohólicas o la prestación de servicios que incluyan el expendio de dichas bebidas, siempre que se efectúen total o parcialmente con el público en general.
 
-\- Licencias, permisos o autorizaciones para la colocación de anuncios y carteles o la realización de publicidad, excepto los que se realicen por medio de televisión, radio, periódicos y revistas.
+g). - Licencias, permisos o autorizaciones para la colocación de anuncios y carteles o la realización de publicidad, excepto los que se realicen por medio de televisión, radio, periódicos y revistas.
 
-Registros o cualquier acto relacionado con los mismos, a excepción de los siguientes:
+II. Registros o cualquier acto relacionado con los mismos, a excepción de los siguientes:
 
-\- Registro Civil
+a). - Registro Civil
 
-\- Registro de la Propiedad y del Comercio.
+b). - Registro de la Propiedad y del Comercio.
 
-Uso de las vías públicas o la tenencia de bienes sobre las mismas. No se considerarán comprendidos dentro de lo dispuesto en esta fracción los derechos de estacionamiento de vehículos, el uso de la vía pública por comerciantes ambulantes o con puestos fijos o semifijos, ni por el uso o tenencia de anuncios.
+III. Uso de las vías públicas o la tenencia de bienes sobre las mismas. No se considerarán comprendidos dentro de lo dispuesto en esta fracción los derechos de estacionamiento de vehículos, el uso de la vía pública por comerciantes ambulantes o con puestos fijos o semifijos, ni por el uso o tenencia de anuncios.
 
-Actos de inspección y vigilancia.
+IV. Actos de inspección y vigilancia.
 
 Los derechos locales o municipales no podrán ser diferenciales considerando el tipo de actividad a que se dedique el contribuyente, excepto tratándose de derechos diferenciales por los conceptos a los que se refieren los incisos del a) al g) de la fracción I y la fracción III.
 
@@ -4995,31 +4995,31 @@ Se derogan todas aquellas disposiciones que contravengan lo dispuesto en la pres
 
 En tanto el Estado de Quintana Roo permanezca adherido al Sistema Nacional de Coordinación Fiscal, suscrito mediante convenio y anexos respectivos con la Secretaría de Hacienda y Crédito Público, quedan en suspenso los siguientes derechos:
 
-Licencias, anuencias previas al otorgamiento de las mismas; en general concesiones, permisos o autorizaciones, o bien obligaciones y requisitos que condicionen el ejercicio de actividades comerciales o industriales y de prestación de servicios. Asimismo, los que resulten como consecuencia de permitir o tolerar excepciones a una disposición administrativa tales como la ampliación de horario, con excepción de los siguientes:
+I. Licencias, anuencias previas al otorgamiento de las mismas; en general concesiones, permisos o autorizaciones, o bien obligaciones y requisitos que condicionen el ejercicio de actividades comerciales o industriales y de prestación de servicios. Asimismo, los que resulten como consecuencia de permitir o tolerar excepciones a una disposición administrativa tales como la ampliación de horario, con excepción de los siguientes:
 
-Licencias de construcción.
+a) Licencias de construcción.
 
-Licencias o permisos para efectuar conexiones a las redes públicas de agua y alcantarillado.
+b) Licencias o permisos para efectuar conexiones a las redes públicas de agua y alcantarillado.
 
-Licencias para fraccionar o lotificar terrenos.
+c) Licencias para fraccionar o lotificar terrenos.
 
-Licencias para conducir vehículos.
+d) Licencias para conducir vehículos.
 
-Expedición de placas y tarjeta para la circulación de vehículos.
+e) Expedición de placas y tarjeta para la circulación de vehículos.
 
-Licencias, permisos o autorizaciones para el funcionamiento de establecimientos o locales cuyos giros sean la enajenación de bebidas alcohólicas o la prestación de servicios que incluyan el expendio de dichas bebidas, siempre que se efectúen total o parcialmente con el público en general.
+f) Licencias, permisos o autorizaciones para el funcionamiento de establecimientos o locales cuyos giros sean la enajenación de bebidas alcohólicas o la prestación de servicios que incluyan el expendio de dichas bebidas, siempre que se efectúen total o parcialmente con el público en general.
 
-Licencias, permisos o autorizaciones para la colocación de anuncios y carteles o la realización de publicidad, excepto las que se realicen por medio de televisión, radio, periódicos y revistas.
+g) Licencias, permisos o autorizaciones para la colocación de anuncios y carteles o la realización de publicidad, excepto las que se realicen por medio de televisión, radio, periódicos y revistas.
 
-Registros o cualquier acto relacionado con los mismos, a excepción de los siguientes:
+II. Registros o cualquier acto relacionado con los mismos, a excepción de los siguientes:
 
-Registro civil.
+a) Registro civil.
 
-Registro de la Propiedad y del Comercio.
+b) Registro de la Propiedad y del Comercio.
 
-Uso de las vías públicas o la tenencia de bienes sobre las mismas. No se considerarán comprendidos dentro de lo dispuesto en esta fracción los derechos de estacionamiento de vehículos, el uso de la vía pública por comerciantes ambulantes o con puestos fijos o semifijos, ni por el uso o tenencia de anuncios.
+III. Uso de las vías públicas o la tenencia de bienes sobre las mismas. No se considerarán comprendidos dentro de lo dispuesto en esta fracción los derechos de estacionamiento de vehículos, el uso de la vía pública por comerciantes ambulantes o con puestos fijos o semifijos, ni por el uso o tenencia de anuncios.
 
-Actos de inspección y vigilancia.
+IV. Actos de inspección y vigilancia.
 
 Los derechos locales o municipales no podrán ser diferenciales considerando el tipo de actividad a que se dedique el contribuyente, excepto tratándose de derechos diferenciales por los conceptos a los que se refieren los incisos del a) al g) de la fracción I y la fracción III.
 
@@ -5063,31 +5063,31 @@ Se deroga en la Ley de Hacienda de los Municipios del Estado de Quintana Roo, to
 
 En tanto el Estado y el Municipio permanezcan adheridos al Sistema Nacional de Coordinación Fiscal, suscrito mediante convenio y anexos respectivos con la Secretaría de Hacienda y Crédito Público, quedan en suspenso los siguientes derechos:
 
-Licencias, anuencias previas al otorgamiento de las mismas, en general concesiones, permisos o autorizaciones, o bien obligaciones y requisitos que condicionen el ejercicio de actividades comerciales o industriales y de prestación de servicios. Asimismo, los que resulten como consecuencia de permitir o tolerar excepciones a una disposición administrativa tales como la ampliación de horario, con excepción de los siguientes:
+I. Licencias, anuencias previas al otorgamiento de las mismas, en general concesiones, permisos o autorizaciones, o bien obligaciones y requisitos que condicionen el ejercicio de actividades comerciales o industriales y de prestación de servicios. Asimismo, los que resulten como consecuencia de permitir o tolerar excepciones a una disposición administrativa tales como la ampliación de horario, con excepción de los siguientes:
 
-Licencias de construcción.
+a) Licencias de construcción.
 
-Licencias o permisos para efectuar conexiones a las redes públicas de agua y alcantarillado.
+b) Licencias o permisos para efectuar conexiones a las redes públicas de agua y alcantarillado.
 
-Licencias para fraccionar o lotificar terrenos.
+c) Licencias para fraccionar o lotificar terrenos.
 
-Licencias para conducir vehículos.
+d) Licencias para conducir vehículos.
 
-Expedición de placas y tarjeta para la circulación de vehículos.
+e) Expedición de placas y tarjeta para la circulación de vehículos.
 
-Licencias, permisos o autorizaciones para el funcionamiento de establecimientos o locales, cuyos giros sean la enajenación de bebidas alcohólicas o la prestación de servicios que incluyan el expendio de dichas bebidas, siempre que se efectúen total o parcialmente con el público en general.
+f) Licencias, permisos o autorizaciones para el funcionamiento de establecimientos o locales, cuyos giros sean la enajenación de bebidas alcohólicas o la prestación de servicios que incluyan el expendio de dichas bebidas, siempre que se efectúen total o parcialmente con el público en general.
 
-Licencias, permisos o autorizaciones para la colocación de anuncios y carteles o la realización de publicidad, excepto los que se realicen por medio de televisión, radio, periódicos y revistas.
+g) Licencias, permisos o autorizaciones para la colocación de anuncios y carteles o la realización de publicidad, excepto los que se realicen por medio de televisión, radio, periódicos y revistas.
 
-Registros o cualquier acto relacionado con los mismos, a excepción de los siguientes:
+II. Registros o cualquier acto relacionado con los mismos, a excepción de los siguientes:
 
-Registro civil
+a) Registro civil
 
-Registro de la Propiedad y del Comercio.
+b) Registro de la Propiedad y del Comercio.
 
-Uso de las vías públicas o la tenencia de bienes sobre las mismas. No se considerarán comprendidos dentro de lo dispuesto en esta fracción los derechos de estacionamiento de vehículos, el uso de la vía pública por comerciantes ambulantes o con puestos fijos o semifijos, ni por el uso o tenencia de anuncios.
+III. Uso de las vías públicas o la tenencia de bienes sobre las mismas. No se considerarán comprendidos dentro de lo dispuesto en esta fracción los derechos de estacionamiento de vehículos, el uso de la vía pública por comerciantes ambulantes o con puestos fijos o semifijos, ni por el uso o tenencia de anuncios.
 
-Actos de inspección y vigilancia.
+IV. Actos de inspección y vigilancia.
 
 Los derechos locales o municipales no podrán ser diferenciales considerando el tipo de actividad a que se dedique el contribuyente, excepto tratándose de derechos diferenciales por los conceptos a los que se refieren los incisos del a) al g) de la fracción I y la fracción III.
 

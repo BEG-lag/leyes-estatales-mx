@@ -31,77 +31,77 @@ Tiene por objeto desarrollar los principios, bases generales, procedimientos y m
 
 Para los efectos de la presente Ley se entenderá por:
 
-Ajustes Razonables: Modificaciones y adaptaciones necesarias y adecuadas que no impongan una carga desproporcionada o indebida, cuando se requieran en un caso particular, para garantizar a las personas con discapacidad el goce o ejercicio, en igualdad de condiciones, de sus derechos humanos;
+I. Ajustes Razonables: Modificaciones y adaptaciones necesarias y adecuadas que no impongan una carga desproporcionada o indebida, cuando se requieran en un caso particular, para garantizar a las personas con discapacidad el goce o ejercicio, en igualdad de condiciones, de sus derechos humanos;
 
-Áreas: Instancias que disponen o puedan disponer de la información pública. En el sector público, serán aquellas que estén previstas en cualquier Ley, ordenamiento, reglamento, estatuto o equivalente;
+II. Áreas: Instancias que disponen o puedan disponer de la información pública. En el sector público, serán aquellas que estén previstas en cualquier Ley, ordenamiento, reglamento, estatuto o equivalente;
 
-Autoridad Garante Local: órgano desconcentrado de la Secretaría de la Contraloría General encargado de la materia, con autonomía técnica y operativa.
+III. Autoridad Garante Local: órgano desconcentrado de la Secretaría de la Contraloría General encargado de la materia, con autonomía técnica y operativa.
 
-Autoridades garantes: autoridad garante local; la Contraloría del Poder Judicial; los órganos internos de control o equivalentes de los órganos constitucionales autónomos y la contraloría interna del Congreso de la Ciudad de México. Las autoridades garantes gozarán de autonomía técnica y operativa en el ejercicio de las funciones establecidas en la presente Ley.
+IV. Autoridades garantes: autoridad garante local; la Contraloría del Poder Judicial; los órganos internos de control o equivalentes de los órganos constitucionales autónomos y la contraloría interna del Congreso de la Ciudad de México. Las autoridades garantes gozarán de autonomía técnica y operativa en el ejercicio de las funciones establecidas en la presente Ley.
 
-Comité del Subsistema: órgano colegiado rector del Subsistema de Transparencia de la Ciudad, de conformidad con el artículo 32 de la Ley General de Transparencia y Acceso a la Información Pública;
+V. Comité del Subsistema: órgano colegiado rector del Subsistema de Transparencia de la Ciudad, de conformidad con el artículo 32 de la Ley General de Transparencia y Acceso a la Información Pública;
 
-Comité de Transparencia: órgano colegiado de los sujetos obligados, de conformidad con el artículo 39 de la Ley General de Transparencia y Acceso a la Información Pública;
+VI. Comité de Transparencia: órgano colegiado de los sujetos obligados, de conformidad con el artículo 39 de la Ley General de Transparencia y Acceso a la Información Pública;
 
-Consejo Nacional: Órgano Colegiado del Sistema Nacional de Transparencia y Acceso a la Información, de conformidad con los artículos 23 y 26 de la Ley General de Transparencia y Acceso a la Información Pública;
+VII. Consejo Nacional: Órgano Colegiado del Sistema Nacional de Transparencia y Acceso a la Información, de conformidad con los artículos 23 y 26 de la Ley General de Transparencia y Acceso a la Información Pública;
 
-Datos abiertos: Datos digitales de carácter público accesibles en línea que pueden ser usados, reutilizados y redistribuidos por cualquier persona y que tienen las siguientes características, (sic)
+VIII. Datos abiertos: Datos digitales de carácter público accesibles en línea que pueden ser usados, reutilizados y redistribuidos por cualquier persona y que tienen las siguientes características, (sic)
 
-Accesibles: Datos que están disponibles para la gama más amplia de personas usuarias y para cualquier propósito;
+a) Accesibles: Datos que están disponibles para la gama más amplia de personas usuarias y para cualquier propósito;
 
-De libre uso: Citan la fuente de origen como único requerimiento para ser utilizados libremente;
+b) De libre uso: Citan la fuente de origen como único requerimiento para ser utilizados libremente;
 
-En formatos abiertos: Los datos estarán disponibles con el conjunto de características técnicas y de presentación que corresponden a la estructura lógica usada para almacenar datos en un archivo digital, cuyas especificaciones técnicas están disponibles públicamente, que no suponen una dificultad de acceso y que su aplicación y reproducción no estén condicionadas a contraprestación alguna;
+c) En formatos abiertos: Los datos estarán disponibles con el conjunto de características técnicas y de presentación que corresponden a la estructura lógica usada para almacenar datos en un archivo digital, cuyas especificaciones técnicas están disponibles públicamente, que no suponen una dificultad de acceso y que su aplicación y reproducción no estén condicionadas a contraprestación alguna;
 
-Gratuitos: Se obtienen sin entregar a cambio contraprestación alguna;
+d) Gratuitos: Se obtienen sin entregar a cambio contraprestación alguna;
 
-Integrales: Contienen el tema que describen a detalle y con los metadatos necesarios;
+e) Integrales: Contienen el tema que describen a detalle y con los metadatos necesarios;
 
-Legibles por máquinas: Deberán estar estructurados, total o parcialmente, para ser procesados e interpretados por equipos electrónicos de manera automática;
+f) Legibles por máquinas: Deberán estar estructurados, total o parcialmente, para ser procesados e interpretados por equipos electrónicos de manera automática;
 
-No discriminatorios: Los datos están disponibles para cualquier persona, sin necesidad de registro;
+g) No discriminatorios: Los datos están disponibles para cualquier persona, sin necesidad de registro;
 
-Oportunos: Son actualizados, periódicamente, conforme se generen;
+h) Oportunos: Son actualizados, periódicamente, conforme se generen;
 
-Permanentes: Se conservan en el tiempo, para lo cual, las versiones históricas relevantes para uso público se mantendrán disponibles con identificadores adecuados al efecto;
+i) Permanentes: Se conservan en el tiempo, para lo cual, las versiones históricas relevantes para uso público se mantendrán disponibles con identificadores adecuados al efecto;
 
-Primarios: Provienen de la fuente de origen con el máximo nivel de desagregación posible;
+j) Primarios: Provienen de la fuente de origen con el máximo nivel de desagregación posible;
 
-Documento: Expedientes, reportes, estudios, actas, resoluciones, oficios, correspondencia, acuerdos, directivas, directrices, circulares, contratos, convenios, instructivos, notas, memorandos, estadísticas o bien, cualquier otro registro que documente el ejercicio de las facultades, funciones, competencias y decisiones de los sujetos obligados, sus personas servidoras públicas e integrantes, sin importar su fuente o fecha de elaboración. Los documentos podrán estar en cualquier medio, sea escrito, impreso, sonoro, visual, electrónico, informático u holográfico;
+IX. Documento: Expedientes, reportes, estudios, actas, resoluciones, oficios, correspondencia, acuerdos, directivas, directrices, circulares, contratos, convenios, instructivos, notas, memorandos, estadísticas o bien, cualquier otro registro que documente el ejercicio de las facultades, funciones, competencias y decisiones de los sujetos obligados, sus personas servidoras públicas e integrantes, sin importar su fuente o fecha de elaboración. Los documentos podrán estar en cualquier medio, sea escrito, impreso, sonoro, visual, electrónico, informático u holográfico;
 
-Expediente: Unidad documental física o electrónica constituida por uno o varios documentos de archivo, ordenados y relacionados por un mismo asunto, actividad o trámite de los sujetos obligados;
+X. Expediente: Unidad documental física o electrónica constituida por uno o varios documentos de archivo, ordenados y relacionados por un mismo asunto, actividad o trámite de los sujetos obligados;
 
-Formatos Abiertos: Conjunto de características técnicas y de presentación de la información que corresponden a la estructura lógica usada para almacenar datos de forma integral y facilitan su procesamiento digital, cuyas especificaciones están disponibles públicamente y que permiten el acceso sin restricción de uso para personas usuarias;
+XI. Formatos Abiertos: Conjunto de características técnicas y de presentación de la información que corresponden a la estructura lógica usada para almacenar datos de forma integral y facilitan su procesamiento digital, cuyas especificaciones están disponibles públicamente y que permiten el acceso sin restricción de uso para personas usuarias;
 
-Formatos Accesibles: Cualquier manera o forma alternativa que dé acceso a las personas solicitantes de información, en forma tan viable y cómoda como la de las personas sin discapacidad ni otras dificultades para acceder a cualquier texto impreso y/o cualquier otro formato convencional en el que la información pueda encontrarse;
+XII. Formatos Accesibles: Cualquier manera o forma alternativa que dé acceso a las personas solicitantes de información, en forma tan viable y cómoda como la de las personas sin discapacidad ni otras dificultades para acceder a cualquier texto impreso y/o cualquier otro formato convencional en el que la información pueda encontrarse;
 
-Información de interés público: Información que resulta relevante o beneficiosa para la sociedad, en el ámbito social y/o comunitario, y no simplemente de interés individual, cuya divulgación resulta útil para comprender las actividades que llevan a cabo los sujetos obligados en el ejercicio de sus atribuciones, así como para la transparencia, rendición de cuentas de los recursos públicos, en atención al combate a la corrupción;
+XIII. Información de interés público: Información que resulta relevante o beneficiosa para la sociedad, en el ámbito social y/o comunitario, y no simplemente de interés individual, cuya divulgación resulta útil para comprender las actividades que llevan a cabo los sujetos obligados en el ejercicio de sus atribuciones, así como para la transparencia, rendición de cuentas de los recursos públicos, en atención al combate a la corrupción;
 
-Ley: Ley de Transparencia para el Acceso y Socialización de la Información de la Ciudad de México;
+XIV. Ley: Ley de Transparencia para el Acceso y Socialización de la Información de la Ciudad de México;
 
-Ley General: Ley General de Transparencia y Acceso a la Información Pública;
+XV. Ley General: Ley General de Transparencia y Acceso a la Información Pública;
 
-Personas Servidoras Públicas: Las mencionadas en el párrafo primero del artículo 108 de la Constitución Política de los Estados Unidos Mexicanos y correlativos establecidos en la normatividad aplicable en la Ciudad;
+XVI. Personas Servidoras Públicas: Las mencionadas en el párrafo primero del artículo 108 de la Constitución Política de los Estados Unidos Mexicanos y correlativos establecidos en la normatividad aplicable en la Ciudad;
 
-Plataforma Nacional: Plataforma Nacional de Transparencia de conformidad con los artículos 44 y 45 de la Ley General de Transparencia y Acceso a la Información Pública;
+XVII. Plataforma Nacional: Plataforma Nacional de Transparencia de conformidad con los artículos 44 y 45 de la Ley General de Transparencia y Acceso a la Información Pública;
 
-SABG: Secretaría Anticorrupción y Buen Gobierno, entidad del Poder Ejecutivo Federal a que se refiere la Ley General;
+XVIII. SABG: Secretaría Anticorrupción y Buen Gobierno, entidad del Poder Ejecutivo Federal a que se refiere la Ley General;
 
-Secretaría: Secretaría de la Contraloría General de la Ciudad;
+XIX. Secretaría: Secretaría de la Contraloría General de la Ciudad;
 
-Subsistema: Subsistema de Transparencia de la Ciudad, de conformidad con el artículo 31 de la Ley General de Transparencia y Acceso a la Información Pública;
+XX. Subsistema: Subsistema de Transparencia de la Ciudad, de conformidad con el artículo 31 de la Ley General de Transparencia y Acceso a la Información Pública;
 
-Sistema Nacional: Sistema Nacional de Transparencia y Acceso a la Información Pública;
+XXI. Sistema Nacional: Sistema Nacional de Transparencia y Acceso a la Información Pública;
 
-Socialización de la Información: El proceso de compartir y difundir entre las personas habitantes de la Ciudad, la información pública generada por los sujetos obligados, en el marco de la transparencia, la rendición de cuentas y los datos abiertos, a fin de que los derechos plasmados en esta Ley, sean de conocimiento y acceso general, replicables entre la población;
+XXII. Socialización de la Información: El proceso de compartir y difundir entre las personas habitantes de la Ciudad, la información pública generada por los sujetos obligados, en el marco de la transparencia, la rendición de cuentas y los datos abiertos, a fin de que los derechos plasmados en esta Ley, sean de conocimiento y acceso general, replicables entre la población;
 
-Sujetos Obligados: cualquier autoridad, agencia, comisión, comité, corporación, ente, entidad, institución, órgano, organismo o equivalente de los poderes Ejecutivo, Legislativo y Judicial de la Ciudad, alcaldías, órganos constitucionalmente autónomos, Universidades Autónomas, fideicomisos y fondos públicos, así como cualquier persona física o moral que reciba y ejerza recursos públicos o realice actos de autoridad en la Ciudad;
+XXIII. Sujetos Obligados: cualquier autoridad, agencia, comisión, comité, corporación, ente, entidad, institución, órgano, organismo o equivalente de los poderes Ejecutivo, Legislativo y Judicial de la Ciudad, alcaldías, órganos constitucionalmente autónomos, Universidades Autónomas, fideicomisos y fondos públicos, así como cualquier persona física o moral que reciba y ejerza recursos públicos o realice actos de autoridad en la Ciudad;
 
-Transparencia para el Pueblo: autoridad garante federal, adscrita a la SABG;
+XXIV. Transparencia para el Pueblo: autoridad garante federal, adscrita a la SABG;
 
-Unidad de Transparencia: Unidad administrativa de los sujetos obligados, receptora de las solicitudes de información a la que le corresponde dar el trámite de las mismas; y
+XXV. Unidad de Transparencia: Unidad administrativa de los sujetos obligados, receptora de las solicitudes de información a la que le corresponde dar el trámite de las mismas; y
 
-Versión Pública: Documento o expediente en el que se otorga acceso a la información pública, previa eliminación u omisión de aquellas partes o secciones que se encuentren clasificadas conforme a la Ley General.
+XXVI. Versión Pública: Documento o expediente en el que se otorga acceso a la información pública, previa eliminación u omisión de aquellas partes o secciones que se encuentren clasificadas conforme a la Ley General.
 
 ###### Artículo 3.
 
@@ -127,33 +127,33 @@ En la aplicación e interpretación de la presente Ley deberán prevalecer los p
 
 Son objetivos de esta Ley:
 
-Establecer la competencia de la autoridad garante local y de las autoridades garantes de la Ciudad;
+I. Establecer la competencia de la autoridad garante local y de las autoridades garantes de la Ciudad;
 
-Establecer las bases que regirán los procedimientos para garantizar el ejercicio del Derecho de Acceso a la Información Pública;
+II. Establecer las bases que regirán los procedimientos para garantizar el ejercicio del Derecho de Acceso a la Información Pública;
 
-Establecer mecanismos y condiciones homogéneas en el ejercicio del Derecho de Acceso a la Información Pública, mediante procedimientos sencillos, expeditos y gratuitos;
+III. Establecer mecanismos y condiciones homogéneas en el ejercicio del Derecho de Acceso a la Información Pública, mediante procedimientos sencillos, expeditos y gratuitos;
 
-Establecer las bases y la información de interés público que se debe difundir y socializar proactivamente;
+IV. Establecer las bases y la información de interés público que se debe difundir y socializar proactivamente;
 
-Garantizar el principio democrático de máxima publicidad de los actos del Gobierno de la Ciudad transparentando el ejercicio de la función pública a través de un flujo de información oportuna, verificable, inteligible, relevante e integral;
+V. Garantizar el principio democrático de máxima publicidad de los actos del Gobierno de la Ciudad transparentando el ejercicio de la función pública a través de un flujo de información oportuna, verificable, inteligible, relevante e integral;
 
-Promover la eficiencia en la organización, clasificación, manejo y transparencia de la información pública;
+VI. Promover la eficiencia en la organización, clasificación, manejo y transparencia de la información pública;
 
-Mejorar la organización, clasificación y manejo de documentos en posesión de los sujetos obligados;
+VII. Mejorar la organización, clasificación y manejo de documentos en posesión de los sujetos obligados;
 
-Coadyuvar para la gestión, administración, conservación y preservación de los archivos administrativos y la documentación que detentan los sujetos obligados para garantizar el Derecho de Acceso a la Información Pública;
+VIII. Coadyuvar para la gestión, administración, conservación y preservación de los archivos administrativos y la documentación que detentan los sujetos obligados para garantizar el Derecho de Acceso a la Información Pública;
 
-Regular los medios de impugnación sustanciados ante la Autoridad Garante Local y las autoridades garantes de la Ciudad;
+IX. Regular los medios de impugnación sustanciados ante la Autoridad Garante Local y las autoridades garantes de la Ciudad;
 
-Regular la organización y funcionamiento del Subsistema de Transparencia local, así como establecer las bases de coordinación entre quienes lo integran y su relación con otro u otros Sistemas o instancias encargadas de la rendición de cuentas;
+X. Regular la organización y funcionamiento del Subsistema de Transparencia local, así como establecer las bases de coordinación entre quienes lo integran y su relación con otro u otros Sistemas o instancias encargadas de la rendición de cuentas;
 
-Promover, fomentar y difundir la cultura de la transparencia en el ejercicio de la función pública, el acceso y la socialización de la información, la participación ciudadana, social y/o comunitaria, la Apertura Gubernamental así como la rendición de cuentas, a través del establecimiento de políticas públicas y mecanismos que garanticen la publicidad de información oportuna, verificable, comprensible, actualizada, accesible y completa, que se difunda en los formatos más adecuados y accesibles para todas las personas, atendiendo en todo momento las condiciones sociales, económicas y culturales de la Ciudad;
+XI. Promover, fomentar y difundir la cultura de la transparencia en el ejercicio de la función pública, el acceso y la socialización de la información, la participación ciudadana, social y/o comunitaria, la Apertura Gubernamental así como la rendición de cuentas, a través del establecimiento de políticas públicas y mecanismos que garanticen la publicidad de información oportuna, verificable, comprensible, actualizada, accesible y completa, que se difunda en los formatos más adecuados y accesibles para todas las personas, atendiendo en todo momento las condiciones sociales, económicas y culturales de la Ciudad;
 
-Optimizar el nivel de participación ciudadana, social y/o comunitaria en la toma pública de decisiones, seguimiento y evaluación de las políticas públicas en los diferentes órdenes de gobierno a fin de consolidar la democracia en la Ciudad;
+XII. Optimizar el nivel de participación ciudadana, social y/o comunitaria en la toma pública de decisiones, seguimiento y evaluación de las políticas públicas en los diferentes órdenes de gobierno a fin de consolidar la democracia en la Ciudad;
 
-Contribuir a la transparencia y la rendición de cuentas de los sujetos obligados a través de la generación, publicación y seguimiento a la información sobre los indicadores de gestión y el ejercicio de los recursos públicos de manera completa, veraz, accesible, oportuna y comprensible; y
+XIII. Contribuir a la transparencia y la rendición de cuentas de los sujetos obligados a través de la generación, publicación y seguimiento a la información sobre los indicadores de gestión y el ejercicio de los recursos públicos de manera completa, veraz, accesible, oportuna y comprensible; y
 
-Establecer los mecanismos para garantizar el cumplimiento, la efectiva aplicación de las medidas de apremio y las sanciones que correspondan.
+XIV. Establecer los mecanismos para garantizar el cumplimiento, la efectiva aplicación de las medidas de apremio y las sanciones que correspondan.
 
 ###### Artículo 7.
 
@@ -173,9 +173,9 @@ Quienes produzcan, administren, manejen, archiven o conserven información públ
 
 No podrá clasificarse como reservada la siguiente información:
 
-Aquella que esté relacionada con violaciones graves a derechos humanos o delitos de lesa humanidad, de conformidad con el derecho nacional y los tratados internacionales de los que el Estado mexicano sea parte, o
+I. Aquella que esté relacionada con violaciones graves a derechos humanos o delitos de lesa humanidad, de conformidad con el derecho nacional y los tratados internacionales de los que el Estado mexicano sea parte, o
 
-Cuando se trate de información relacionada con actos de corrupción acreditados de acuerdo con la normativa aplicable.
+II. Cuando se trate de información relacionada con actos de corrupción acreditados de acuerdo con la normativa aplicable.
 
 ###### Artículo 10.
 
@@ -187,31 +187,31 @@ En todo lo no previsto en esta Ley, se aplicará lo dispuesto en la Ley General,
 
 La autoridad garante local y los sujetos obligados de la Ciudad deberán regir su funcionamiento de acuerdo con los siguientes principios:
 
-Certeza: Proporciona seguridad y certidumbre jurídica a las personas, permitiendo conocer si las acciones realizadas se ajustan a derecho y garantizando que los procedimientos sean verificables, fidedignos y confiables.
+I. Certeza: Proporciona seguridad y certidumbre jurídica a las personas, permitiendo conocer si las acciones realizadas se ajustan a derecho y garantizando que los procedimientos sean verificables, fidedignos y confiables.
 
-Congruencia: Implica que debe existir concordancia entre el requerimiento formulado y la respuesta proporcionada por el sujeto obligado.
+II. Congruencia: Implica que debe existir concordancia entre el requerimiento formulado y la respuesta proporcionada por el sujeto obligado.
 
-Documentación: Los sujetos obligados deben otorgar acceso a los documentos que se encuentren en sus archivos o que estén obligados a documentar, conforme a sus facultades, competencias o funciones, sin que esto implique la elaboración de documentos ad hoc para atender las solicitudes de información.
+III. Documentación: Los sujetos obligados deben otorgar acceso a los documentos que se encuentren en sus archivos o que estén obligados a documentar, conforme a sus facultades, competencias o funciones, sin que esto implique la elaboración de documentos ad hoc para atender las solicitudes de información.
 
-Eficacia: Asegura la tutela efectiva del derecho de acceso a la información pública.
+IV. Eficacia: Asegura la tutela efectiva del derecho de acceso a la información pública.
 
-Excepcionalidad: Por regla general, la información sólo podrá ser clasificada como reservada o confidencial únicamente si se cumplen los supuestos expresamente señalados en esta Ley.
+V. Excepcionalidad: Por regla general, la información sólo podrá ser clasificada como reservada o confidencial únicamente si se cumplen los supuestos expresamente señalados en esta Ley.
 
-Exhaustividad: La respuesta debe referirse expresamente a cada uno de los puntos solicitados, dentro de las limitaciones del principio de documentación.
+VI. Exhaustividad: La respuesta debe referirse expresamente a cada uno de los puntos solicitados, dentro de las limitaciones del principio de documentación.
 
-Imparcialidad: Las actuaciones deben ser neutrales, sin inclinaciones hacia ninguna de las partes involucradas en controversia.
+VII. Imparcialidad: Las actuaciones deben ser neutrales, sin inclinaciones hacia ninguna de las partes involucradas en controversia.
 
-Independencia: Deben actuar sin influencias que afecten la imparcialidad o la eficacia del derecho de acceso a la información.
+VIII. Independencia: Deben actuar sin influencias que afecten la imparcialidad o la eficacia del derecho de acceso a la información.
 
-Legalidad: Las actuaciones deben ajustarse a las disposiciones jurídicas aplicables, fundamentando y motivando sus resoluciones y actos.
+IX. Legalidad: Las actuaciones deben ajustarse a las disposiciones jurídicas aplicables, fundamentando y motivando sus resoluciones y actos.
 
-Máxima Publicidad: Se promoverá que toda la información en posesión de los sujetos obligados sea pública y accesible, salvo en los casos expresamente establecidos en esta Ley o en otras disposiciones jurídicas aplicables, donde podrá ser clasificada como reservada o confidencial por razones de interés público o seguridad nacional.
+X. Máxima Publicidad: Se promoverá que toda la información en posesión de los sujetos obligados sea pública y accesible, salvo en los casos expresamente establecidos en esta Ley o en otras disposiciones jurídicas aplicables, donde podrá ser clasificada como reservada o confidencial por razones de interés público o seguridad nacional.
 
-Objetividad: Las actuaciones deben ajustarse a los supuestos legales aplicables al analizar el caso en concreto, sin considerar juicios personales.
+XI. Objetividad: Las actuaciones deben ajustarse a los supuestos legales aplicables al analizar el caso en concreto, sin considerar juicios personales.
 
-Profesionalismo: Deben basar su actuación en conocimientos técnicos, teóricos y metodológicos que garanticen un desempeño eficiente y eficaz.
+XII. Profesionalismo: Deben basar su actuación en conocimientos técnicos, teóricos y metodológicos que garanticen un desempeño eficiente y eficaz.
 
-Transparencia: Es la responsabilidad de los sujetos obligados de dar publicidad a los actos relacionados con sus atribuciones y garantizar el acceso a la información generada con motivo de sus atribuciones.
+XIII. Transparencia: Es la responsabilidad de los sujetos obligados de dar publicidad a los actos relacionados con sus atribuciones y garantizar el acceso a la información generada con motivo de sus atribuciones.
 
 ###### Artículo 12.
 
@@ -269,55 +269,55 @@ Los fideicomisos y fondos públicos que no cuenten con estructura orgánica, as�
 
 Para el cumplimiento de esta Ley, los sujetos obligados deberán cumplir las siguientes obligaciones, según corresponda, de acuerdo con su naturaleza:
 
-Deberán documentar todo acto que derive del ejercicio de sus atribuciones, facultades, competencias, funciones, procesos deliberativos y decisiones definitivas, conforme lo señale la ley;
+I. Deberán documentar todo acto que derive del ejercicio de sus atribuciones, facultades, competencias, funciones, procesos deliberativos y decisiones definitivas, conforme lo señale la ley;
 
-Responder sustancialmente a las solicitudes de información que les sean formuladas a través de la Plataforma en los términos y plazos establecidos en la presente Ley, sin perjuicio del medio en que se haya presentado o la modalidad de reproducción y entrega solicitada;
+II. Responder sustancialmente a las solicitudes de información que les sean formuladas a través de la Plataforma en los términos y plazos establecidos en la presente Ley, sin perjuicio del medio en que se haya presentado o la modalidad de reproducción y entrega solicitada;
 
-Constituir el Comité de Transparencia, las Unidades de Transparencia y vigilar su correcto funcionamiento de acuerdo con su normatividad interna;
+III. Constituir el Comité de Transparencia, las Unidades de Transparencia y vigilar su correcto funcionamiento de acuerdo con su normatividad interna;
 
-Designar a las personas titulares de las Unidades de Transparencia, las cuales deberán contar con experiencia en la materia de cuando menos tres años;
+IV. Designar a las personas titulares de las Unidades de Transparencia, las cuales deberán contar con experiencia en la materia de cuando menos tres años;
 
-Proporcionar capacitación continua y especializada al personal que forme parte de los Comités y las Unidades de Transparencia;
+V. Proporcionar capacitación continua y especializada al personal que forme parte de los Comités y las Unidades de Transparencia;
 
-Constituir y mantener actualizados los sistemas de archivo y gestión documental, conforme a la normatividad aplicable;
+VI. Constituir y mantener actualizados los sistemas de archivo y gestión documental, conforme a la normatividad aplicable;
 
-Promover la generación, la documentación y la publicación de la información en formatos abiertos y accesibles;
+VII. Promover la generación, la documentación y la publicación de la información en formatos abiertos y accesibles;
 
-Proteger y resguardar la información clasificada como reservada o confidencial;
+VIII. Proteger y resguardar la información clasificada como reservada o confidencial;
 
-Reportar a la autoridad garante local sobre las acciones de implementación de la normatividad en la materia, en los términos que ésta determine;
+IX. Reportar a la autoridad garante local sobre las acciones de implementación de la normatividad en la materia, en los términos que ésta determine;
 
-Atender los requerimientos, observaciones, recomendaciones y criterios que, en materia de transparencia y acceso a la información, realice la autoridad garante local, el Sistema Nacional y el Subsistema;
+X. Atender los requerimientos, observaciones, recomendaciones y criterios que, en materia de transparencia y acceso a la información, realice la autoridad garante local, el Sistema Nacional y el Subsistema;
 
-Fomentar el uso de tecnologías de la información para garantizar la transparencia, el derecho de acceso a la información pública y la accesibilidad a éstas;
+XI. Fomentar el uso de tecnologías de la información para garantizar la transparencia, el derecho de acceso a la información pública y la accesibilidad a éstas;
 
-Cumplir cabalmente con las resoluciones emitidas por la autoridad garante local;
+XII. Cumplir cabalmente con las resoluciones emitidas por la autoridad garante local;
 
-Publicar y mantener actualizadas las obligaciones de transparencia para su disposición en la internet, así como tenerlas disponibles y en formatos abiertos, garantizando su acceso, atendiendo los principios y reglas establecidos en esta Ley;
+XIII. Publicar y mantener actualizadas las obligaciones de transparencia para su disposición en la internet, así como tenerlas disponibles y en formatos abiertos, garantizando su acceso, atendiendo los principios y reglas establecidos en esta Ley;
 
-Difundir proactivamente, en su portal de internet, información con contenido social y de interés público que atienda de manera anticipada la demanda de información;
+XIV. Difundir proactivamente, en su portal de internet, información con contenido social y de interés público que atienda de manera anticipada la demanda de información;
 
-Dar atención a las recomendaciones de la autoridad garante local;
+XV. Dar atención a las recomendaciones de la autoridad garante local;
 
-Capacitar y actualizar de forma permanente, en coordinación con la autoridad garante local, a las personas servidoras públicas que los integran en la cultura de accesibilidad y apertura informativa a través de cursos, talleres, seminarios y cualquier otra forma de enseñanza que considere pertinente el sujeto obligado;
+XVI. Capacitar y actualizar de forma permanente, en coordinación con la autoridad garante local, a las personas servidoras públicas que los integran en la cultura de accesibilidad y apertura informativa a través de cursos, talleres, seminarios y cualquier otra forma de enseñanza que considere pertinente el sujeto obligado;
 
-Adoptar las medidas que sean necesarias para evitar que la información o documentos que se encuentren bajo su custodia o de sus personas servidoras públicas o a los cuales tengan acceso o conocimiento con motivo de su empleo, cargo o comisión, sean usados, sustraídos, divulgados, alterados o destruidos, sin causa legítima;
+XVII. Adoptar las medidas que sean necesarias para evitar que la información o documentos que se encuentren bajo su custodia o de sus personas servidoras públicas o a los cuales tengan acceso o conocimiento con motivo de su empleo, cargo o comisión, sean usados, sustraídos, divulgados, alterados o destruidos, sin causa legítima;
 
-Contar con el material y equipo de cómputo adecuado, así como la asistencia técnica necesaria a disposición del público, para facilitar las solicitudes de acceso a la información, así como la interposición de los recursos de revisión en términos de la presente Ley;
+XVIII. Contar con el material y equipo de cómputo adecuado, así como la asistencia técnica necesaria a disposición del público, para facilitar las solicitudes de acceso a la información, así como la interposición de los recursos de revisión en términos de la presente Ley;
 
-Contar con los medios tecnológicos necesarios para garantizar el efectivo acceso a la información de las personas con algún tipo de discapacidad, para lo cual podrá valerse de las diversas tecnologías disponibles para la difusión de la información pública;
+XIX. Contar con los medios tecnológicos necesarios para garantizar el efectivo acceso a la información de las personas con algún tipo de discapacidad, para lo cual podrá valerse de las diversas tecnologías disponibles para la difusión de la información pública;
 
-Promover acuerdos con instituciones públicas especializadas que puedan asistir en la entrega de respuestas a las solicitudes de información en las lenguas oficiales de la Ciudad y cualquier otra medida de accesibilidad o ajuste razonable necesario;
+XX. Promover acuerdos con instituciones públicas especializadas que puedan asistir en la entrega de respuestas a las solicitudes de información en las lenguas oficiales de la Ciudad y cualquier otra medida de accesibilidad o ajuste razonable necesario;
 
-Impulsar la participación ciudadana, social y/o comunitaria a fin de socializar la información pública generada;
+XXI. Impulsar la participación ciudadana, social y/o comunitaria a fin de socializar la información pública generada;
 
-Elaborar y remitir a la autoridad garante local, un informe semestral de las acciones realizadas en materia de difusión y socialización de la información pública entre la población de la Ciudad;
+XXII. Elaborar y remitir a la autoridad garante local, un informe semestral de las acciones realizadas en materia de difusión y socialización de la información pública entre la población de la Ciudad;
 
-Elaborar y publicar un informe anual de las acciones realizadas en la materia y de implementación de las bases y principios de la presente Ley;
+XXIII. Elaborar y publicar un informe anual de las acciones realizadas en la materia y de implementación de las bases y principios de la presente Ley;
 
-Digitalizar la información en su posesión y la utilización de las tecnologías de información y comunicación, de conformidad con las políticas que al efecto establezca el Sistema Nacional;
+XXIV. Digitalizar la información en su posesión y la utilización de las tecnologías de información y comunicación, de conformidad con las políticas que al efecto establezca el Sistema Nacional;
 
-Las demás que resulten de la normatividad aplicable.
+XXV. Las demás que resulten de la normatividad aplicable.
 
 ###### Artículo 23.
 
@@ -349,15 +349,15 @@ El presente Capítulo tiene por objeto regular la integración, organización y 
 
 El Subsistema de Transparencia de la Ciudad, contará con un Comité, el cual estará conformado por una persona representante de los órganos encargados de la contraloría u homólogos de:
 
-El poder Ejecutivo de la Ciudad;
+I. El poder Ejecutivo de la Ciudad;
 
-El Poder Legislativo de la Ciudad;
+II. El Poder Legislativo de la Ciudad;
 
-El Poder Judicial de la Ciudad;
+III. El Poder Judicial de la Ciudad;
 
-Cada uno de los órganos constitucionales autónomos de la Ciudad y,
+IV. Cada uno de los órganos constitucionales autónomos de la Ciudad y,
 
-Cada demarcación territorial o alcaldía de la Ciudad.
+V. Cada demarcación territorial o alcaldía de la Ciudad.
 
 El Comité podrá invitar, por la naturaleza de los asuntos a tratar, a las personas, instituciones, representantes de los sujetos obligados y de la sociedad para el desahogo de sus reuniones. Las personas titulares podrán ser suplidas por la persona que ejerza el cargo inmediato inferior.
 
@@ -371,17 +371,17 @@ El Comité será presidido por el poder ejecutivo local de la Ciudad y sus decis
 
 El Comité del Subsistema de Transparencia de la Ciudad tendrá como funciones:
 
-Dar a conocer al Consejo Nacional, a través de su Presidencia, las opiniones que tuvieren sobre el proyecto de política nacional en materia de transparencia y acceso a la información pública;
+I. Dar a conocer al Consejo Nacional, a través de su Presidencia, las opiniones que tuvieren sobre el proyecto de política nacional en materia de transparencia y acceso a la información pública;
 
-Apoyar en la supervisión de la ejecución de la política nacional en materia de transparencia y acceso a la información pública;
+II. Apoyar en la supervisión de la ejecución de la política nacional en materia de transparencia y acceso a la información pública;
 
-Presentar al Consejo Nacional un informe anual sobre sus actividades;
+III. Presentar al Consejo Nacional un informe anual sobre sus actividades;
 
-Impulsar acciones de coordinación entre sus integrantes que promuevan el cumplimiento de obligaciones en materia de transparencia y acceso a la información pública;
+IV. Impulsar acciones de coordinación entre sus integrantes que promuevan el cumplimiento de obligaciones en materia de transparencia y acceso a la información pública;
 
-Opinar respecto de los demás asuntos que someta a su consideración el Consejo Nacional, y
+V. Opinar respecto de los demás asuntos que someta a su consideración el Consejo Nacional, y
 
-Las demás que le confiera el Sistema Nacional.
+VI. Las demás que le confiera el Sistema Nacional.
 
 ###### Artículo 31.
 
@@ -401,113 +401,113 @@ Las autoridades garantes serán responsables de garantizar, en el ámbito de su 
 
 Las Autoridades garantes tendrán las atribuciones siguientes:
 
-Interpretar, en el ámbito de sus atribuciones, los ordenamientos que les resulten aplicables en materia de transparencia;
+I. Interpretar, en el ámbito de sus atribuciones, los ordenamientos que les resulten aplicables en materia de transparencia;
 
-Conocer y resolver los recursos de revisión interpuestos por las personas solicitantes en contra de las resoluciones de los sujetos obligados en sus respectivos ámbitos de competencia, en términos de lo dispuesto en el Capítulo I del Título Octavo de la Ley General;
+II. Conocer y resolver los recursos de revisión interpuestos por las personas solicitantes en contra de las resoluciones de los sujetos obligados en sus respectivos ámbitos de competencia, en términos de lo dispuesto en el Capítulo I del Título Octavo de la Ley General;
 
-Imponer las medidas de apremio y sanciones, según corresponda, de conformidad con lo previsto en la Ley General y demás disposiciones que deriven de la misma;
+III. Imponer las medidas de apremio y sanciones, según corresponda, de conformidad con lo previsto en la Ley General y demás disposiciones que deriven de la misma;
 
-Promover y difundir el ejercicio de los derechos de acceso a la información, de conformidad con la política nacional en materia de transparencia y acceso a la información pública y las disposiciones jurídicas aplicables en la materia;
+IV. Promover y difundir el ejercicio de los derechos de acceso a la información, de conformidad con la política nacional en materia de transparencia y acceso a la información pública y las disposiciones jurídicas aplicables en la materia;
 
-Fomentar la cultura de la transparencia entre la población estudiantil;
+V. Fomentar la cultura de la transparencia entre la población estudiantil;
 
-Brindar capacitación a las personas servidoras públicas y apoyo técnico a los sujetos obligados en materia de transparencia y acceso a la información;
+VI. Brindar capacitación a las personas servidoras públicas y apoyo técnico a los sujetos obligados en materia de transparencia y acceso a la información;
 
-Establecer políticas de transparencia con sentido social, atendiendo a las condiciones económicas, sociales y culturales;
+VII. Establecer políticas de transparencia con sentido social, atendiendo a las condiciones económicas, sociales y culturales;
 
-Suscribir convenios con los sujetos obligados que propicien la publicación de información con sentido social en el marco de las políticas de transparencia;
+VIII. Suscribir convenios con los sujetos obligados que propicien la publicación de información con sentido social en el marco de las políticas de transparencia;
 
-Suscribir convenios de colaboración con las personas particulares o con sectores de la sociedad cuando sus actividades o productos sean de interés público o de relevancia social;
+IX. Suscribir convenios de colaboración con las personas particulares o con sectores de la sociedad cuando sus actividades o productos sean de interés público o de relevancia social;
 
-Suscribir convenios de colaboración con otras autoridades garantes para el cumplimiento de sus atribuciones y promover mejores prácticas en la materia;
+X. Suscribir convenios de colaboración con otras autoridades garantes para el cumplimiento de sus atribuciones y promover mejores prácticas en la materia;
 
-Promover la igualdad sustantiva;
+XI. Promover la igualdad sustantiva;
 
-Coordinarse con las autoridades competentes para que, en los procedimientos de acceso a la información y en los medios de impugnación, se contemple contar con la información en lenguas oficiales de la Ciudad y en formatos accesibles para que sean sustanciados y atendidos en la misma lengua y en su caso, se promuevan los ajustes razonables necesarios si se tratara de personas con discapacidad;
+XII. Coordinarse con las autoridades competentes para que, en los procedimientos de acceso a la información y en los medios de impugnación, se contemple contar con la información en lenguas oficiales de la Ciudad y en formatos accesibles para que sean sustanciados y atendidos en la misma lengua y en su caso, se promuevan los ajustes razonables necesarios si se tratara de personas con discapacidad;
 
-Garantizar condiciones de accesibilidad para que los grupos de atención prioritaria puedan ejercer su derecho de acceso a la información pública en igualdad de circunstancias;
+XIII. Garantizar condiciones de accesibilidad para que los grupos de atención prioritaria puedan ejercer su derecho de acceso a la información pública en igualdad de circunstancias;
 
-Informar a la instancia competente sobre la probable responsabilidad de los sujetos obligados que incumplan las obligaciones previstas en la presente Ley y en las demás disposiciones aplicables;
+XIV. Informar a la instancia competente sobre la probable responsabilidad de los sujetos obligados que incumplan las obligaciones previstas en la presente Ley y en las demás disposiciones aplicables;
 
-Promover la participación y colaboración con organismos internacionales, en el análisis y mejores prácticas en materia de acceso a la información pública;
+XV. Promover la participación y colaboración con organismos internacionales, en el análisis y mejores prácticas en materia de acceso a la información pública;
 
-Fomentar los principios de transparencia, rendición de cuentas, socialización de la información, participación ciudadana, accesibilidad e innovación tecnológica;
+XVI. Fomentar los principios de transparencia, rendición de cuentas, socialización de la información, participación ciudadana, accesibilidad e innovación tecnológica;
 
-Emitir recomendaciones a los sujetos obligados, con el propósito de diseñar, implementar y evaluar acciones de apertura gubernamental que permitan orientar las políticas internas en la materia;
+XVII. Emitir recomendaciones a los sujetos obligados, con el propósito de diseñar, implementar y evaluar acciones de apertura gubernamental que permitan orientar las políticas internas en la materia;
 
-Promover la digitalización de la información pública en posesión de los sujetos obligados y la utilización de las tecnologías de información y comunicación, conforme a las políticas que establezca el Sistema Nacional,
+XVIII. Promover la digitalización de la información pública en posesión de los sujetos obligados y la utilización de las tecnologías de información y comunicación, conforme a las políticas que establezca el Sistema Nacional,
 
-Las demás atribuciones que les confiera esta Ley y otras disposiciones aplicables.
+XIX. Las demás atribuciones que les confiera esta Ley y otras disposiciones aplicables.
 
 ###### Artículo 34.
 
 La autoridad garante local en el ámbito de su competencia, además de las señaladas en las disposiciones aplicables, tendrán las siguientes atribuciones:
 
-Emitir opiniones y recomendaciones sobre temas relacionados con la presente Ley;
+I. Emitir opiniones y recomendaciones sobre temas relacionados con la presente Ley;
 
-Emitir la normativa aplicable en relación con la información que los sujetos obligados estén compelidos a publicar y mantener actualizada en los términos de la presente Ley;
+II. Emitir la normativa aplicable en relación con la información que los sujetos obligados estén compelidos a publicar y mantener actualizada en los términos de la presente Ley;
 
-Investigar, conocer y resolver los recursos de revisión que se interpongan contra los actos emitidos por los sujetos obligados con relación a las solicitudes de acceso a la información, protegiendo los derechos que tutela la presente Ley;
+III. Investigar, conocer y resolver los recursos de revisión que se interpongan contra los actos emitidos por los sujetos obligados con relación a las solicitudes de acceso a la información, protegiendo los derechos que tutela la presente Ley;
 
-Requerir y acceder sin restricciones a la información clasificada por los sujetos obligados como reservada o confidencial, para determinar su debida clasificación, desclasificación o procedencia de su acceso;
+IV. Requerir y acceder sin restricciones a la información clasificada por los sujetos obligados como reservada o confidencial, para determinar su debida clasificación, desclasificación o procedencia de su acceso;
 
-Opinar sobre la catalogación, resguardo y almacenamiento de todo tipo de datos, registros y documentos de los sujetos obligados para garantizar el Derecho de Acceso a la Información Pública;
+V. Opinar sobre la catalogación, resguardo y almacenamiento de todo tipo de datos, registros y documentos de los sujetos obligados para garantizar el Derecho de Acceso a la Información Pública;
 
-Proponer a cada uno de los sujetos obligados la inserción de los medios informáticos, así como la aplicación de las diversas estrategias en materia de tecnología de la información, para crear un acervo documental electrónico para su acceso directo en los portales de Internet;
+VI. Proponer a cada uno de los sujetos obligados la inserción de los medios informáticos, así como la aplicación de las diversas estrategias en materia de tecnología de la información, para crear un acervo documental electrónico para su acceso directo en los portales de Internet;
 
-Organizar y realizar actividades que promuevan el conocimiento de la presente Ley y las prerrogativas de las personas, derivadas del Derecho de Acceso a la Información Pública y la Protección de Datos Personales;
+VII. Organizar y realizar actividades que promuevan el conocimiento de la presente Ley y las prerrogativas de las personas, derivadas del Derecho de Acceso a la Información Pública y la Protección de Datos Personales;
 
-Diseñar y aplicar indicadores para evaluar el desempeño de los sujetos obligados sobre el cumplimiento de esta Ley;
+VIII. Diseñar y aplicar indicadores para evaluar el desempeño de los sujetos obligados sobre el cumplimiento de esta Ley;
 
-Establecer sistemas de rendición de cuentas claras, transparentes, oportunas, y de fácil difusión y socialización, así como garantizar el acceso a la información pública en los términos de la Ley;
+IX. Establecer sistemas de rendición de cuentas claras, transparentes, oportunas, y de fácil difusión y socialización, así como garantizar el acceso a la información pública en los términos de la Ley;
 
-Solicitar, recibir, analizar y evaluar los informes de los sujetos obligados respecto del ejercicio del Derecho de Acceso a la Información Pública y la Protección de Datos Personales;
+X. Solicitar, recibir, analizar y evaluar los informes de los sujetos obligados respecto del ejercicio del Derecho de Acceso a la Información Pública y la Protección de Datos Personales;
 
-Diseñar y aprobar los formatos de solicitudes de acceso a la información pública;
+XI. Diseñar y aprobar los formatos de solicitudes de acceso a la información pública;
 
-Establecer y revisar los criterios de custodia de la información reservada y confidencial;
+XII. Establecer y revisar los criterios de custodia de la información reservada y confidencial;
 
-Publicar anualmente los índices de cumplimiento de la presente Ley por parte de los sujetos obligados;
+XIII. Publicar anualmente los índices de cumplimiento de la presente Ley por parte de los sujetos obligados;
 
-Vigilar el cumplimiento de esta Ley y demás disposiciones aplicables en materia de transparencia, acceso a la información pública y archivos;
+XIV. Vigilar el cumplimiento de esta Ley y demás disposiciones aplicables en materia de transparencia, acceso a la información pública y archivos;
 
-Verificar que los sujetos obligados cumplan con las obligaciones que se derivan de la Ley General, la presente Ley y demás disposiciones aplicables, para lo cual, además del monitoreo a los portales de transparencia, podrá practicar visitas, inspecciones y revisiones, así como requerir información;
+XV. Verificar que los sujetos obligados cumplan con las obligaciones que se derivan de la Ley General, la presente Ley y demás disposiciones aplicables, para lo cual, además del monitoreo a los portales de transparencia, podrá practicar visitas, inspecciones y revisiones, así como requerir información;
 
-Emitir requerimientos sobre las clasificaciones de información hechas por los sujetos obligados;
+XVI. Emitir requerimientos sobre las clasificaciones de información hechas por los sujetos obligados;
 
-Promover la elaboración de guías que expliquen los procedimientos y trámites materia de esta Ley;
+XVII. Promover la elaboración de guías que expliquen los procedimientos y trámites materia de esta Ley;
 
-Orientar y auxiliar a las personas para ejercer el derecho de acceso a la información pública;
+XVIII. Orientar y auxiliar a las personas para ejercer el derecho de acceso a la información pública;
 
-Conocer por denuncia las irregularidades en la publicación de las obligaciones de transparencia, así como los hechos que sean o pudieran ser constitutivos de infracciones a la presente Ley y demás disposiciones de la materia, de acuerdo con los procedimientos que para tal efecto se emitan y, en su caso, denunciar a la autoridad competente los hechos;
+XIX. Conocer por denuncia las irregularidades en la publicación de las obligaciones de transparencia, así como los hechos que sean o pudieran ser constitutivos de infracciones a la presente Ley y demás disposiciones de la materia, de acuerdo con los procedimientos que para tal efecto se emitan y, en su caso, denunciar a la autoridad competente los hechos;
 
-Generar metodologías e indicadores específicos para evaluar el desempeño institucional en materia de transparencia de los sujetos obligados;
+XX. Generar metodologías e indicadores específicos para evaluar el desempeño institucional en materia de transparencia de los sujetos obligados;
 
-Promover la creación de espacios de participación ciudadana, social y comunitaria, que estimulen la difusión y socialización de la información pública entre todos los sectores de la población, principalmente entre los grupos de atención prioritaria, los órganos de representación ciudadana y los sujetos obligados para incentivar y garantizar el ejercicio del derecho a la información;
+XXI. Promover la creación de espacios de participación ciudadana, social y comunitaria, que estimulen la difusión y socialización de la información pública entre todos los sectores de la población, principalmente entre los grupos de atención prioritaria, los órganos de representación ciudadana y los sujetos obligados para incentivar y garantizar el ejercicio del derecho a la información;
 
-Promover que los sujetos obligados desarrollen portales temáticos sobre asuntos de interés público;
+XXII. Promover que los sujetos obligados desarrollen portales temáticos sobre asuntos de interés público;
 
-Emitir criterios generales a partir de las opiniones y recomendaciones que genere, con el objeto de que en futuras resoluciones sean tomados en consideración;
+XXIII. Emitir criterios generales a partir de las opiniones y recomendaciones que genere, con el objeto de que en futuras resoluciones sean tomados en consideración;
 
-Aprobar y mantener actualizado el padrón de sujetos obligados al cumplimiento de la presente Ley;
+XXIV. Aprobar y mantener actualizado el padrón de sujetos obligados al cumplimiento de la presente Ley;
 
-Sustanciar y resolver los procedimientos de las medidas de apremio y sanciones;
+XXV. Sustanciar y resolver los procedimientos de las medidas de apremio y sanciones;
 
-Proponer criterios para el cobro por los materiales utilizados en la reproducción o copiado de la información pública solicitada;
+XXVI. Proponer criterios para el cobro por los materiales utilizados en la reproducción o copiado de la información pública solicitada;
 
-Llevar a cabo, de oficio o a petición de parte, investigaciones en relación con denuncias sobre el incumplimiento de la presente Ley;
+XXVII. Llevar a cabo, de oficio o a petición de parte, investigaciones en relación con denuncias sobre el incumplimiento de la presente Ley;
 
-Procurar que la información publicada por los sujetos obligados sea accesible para las personas con discapacidad;
+XXVIII. Procurar que la información publicada por los sujetos obligados sea accesible para las personas con discapacidad;
 
-Emitir observaciones vinculatorias a los sujetos obligados para subsanar errores y deficiencias en el cumplimiento de las obligaciones que se deriven de la Ley General, la presente Ley y demás disposiciones aplicables;
+XXIX. Emitir observaciones vinculatorias a los sujetos obligados para subsanar errores y deficiencias en el cumplimiento de las obligaciones que se deriven de la Ley General, la presente Ley y demás disposiciones aplicables;
 
-Generar observaciones y recomendaciones preventivas para diseñar, implementar y evaluar acciones de apertura gubernamental que permitan orientar las políticas internas en la materia y fortalecer la rendición de cuentas;
+XXX. Generar observaciones y recomendaciones preventivas para diseñar, implementar y evaluar acciones de apertura gubernamental que permitan orientar las políticas internas en la materia y fortalecer la rendición de cuentas;
 
-Determinar y dictaminar sobre la procedencia para turnar a las instancias competentes sobre la imposición de sanciones por el incumplimiento de lo establecido en la Ley General, esta Ley, las Disposiciones de Carácter General y demás normatividad aplicable;
+XXXI. Determinar y dictaminar sobre la procedencia para turnar a las instancias competentes sobre la imposición de sanciones por el incumplimiento de lo establecido en la Ley General, esta Ley, las Disposiciones de Carácter General y demás normatividad aplicable;
 
-Ordenar, en cualquier momento, la realización de visitas, revisiones e inspecciones; solicitar informes; revisar documentos, registros, sistemas y procedimientos a las Unidades de Transparencia de los sujetos obligados para comprobar si están cumpliendo con las obligaciones de transparencia derivadas de la Ley General, la presente Ley y demás disposiciones de la materia; y
+XXXII. Ordenar, en cualquier momento, la realización de visitas, revisiones e inspecciones; solicitar informes; revisar documentos, registros, sistemas y procedimientos a las Unidades de Transparencia de los sujetos obligados para comprobar si están cumpliendo con las obligaciones de transparencia derivadas de la Ley General, la presente Ley y demás disposiciones de la materia; y
 
-Las demás que se deriven de la presente Ley y otras disposiciones aplicables.
+XXXIII. Las demás que se deriven de la presente Ley y otras disposiciones aplicables.
 
 ###### Artículo 35.
 
@@ -533,11 +533,11 @@ Los Comités de Transparencia de los sujetos obligados deberán registrarse ante
 
 Cada Comité estará conformado por las siguientes personas:
 
-La persona responsable del área coordinadora de archivos o su equivalente;
+I. La persona responsable del área coordinadora de archivos o su equivalente;
 
-La persona responsable de la Unidad de Transparencia y,
+II. La persona responsable de la Unidad de Transparencia y,
 
-La persona titular del Órgano Interno de Control u homólogo en caso de que existiera.
+III. La persona titular del Órgano Interno de Control u homólogo en caso de que existiera.
 
 Quienes integren el Comité de Transparencia tendrán acceso a información clasificada necesaria para evaluar, confirmar, modificar o revocar su clasificación, de acuerdo con las normativas establecidas para la salvaguarda de la información. La responsabilidad de clasificación y desclasificación recae en las personas titulares de dichas entidades, respetando los protocolos de seguridad establecidos.
 
@@ -557,21 +557,21 @@ En situaciones en las que un organismo carezca de una estructura orgánica espec
 
 Compete a cada Comité de Transparencia, en función de su papel fundamental en la promoción de la transparencia y el acceso a la información, el ejercicio de las siguientes atribuciones:
 
-Instituir, coordinar y supervisar las acciones y procedimientos necesarios para garantizar la eficacia en la gestión de solicitudes de acceso a la información. Esto incluye el desarrollo de protocolos claros y efectivos que faciliten el manejo de estas solicitudes, asegurando su atención oportuna y adecuada conforme a la normativa aplicable;
+I. Instituir, coordinar y supervisar las acciones y procedimientos necesarios para garantizar la eficacia en la gestión de solicitudes de acceso a la información. Esto incluye el desarrollo de protocolos claros y efectivos que faciliten el manejo de estas solicitudes, asegurando su atención oportuna y adecuada conforme a la normativa aplicable;
 
-Confirmar, modificar o revocar las determinaciones en materia de ampliación del plazo de respuesta, clasificación de la información y declaración de inexistencia o incompetencia, que sean adoptadas por las personas titulares de las Áreas correspondientes de los sujetos obligados;
+II. Confirmar, modificar o revocar las determinaciones en materia de ampliación del plazo de respuesta, clasificación de la información y declaración de inexistencia o incompetencia, que sean adoptadas por las personas titulares de las Áreas correspondientes de los sujetos obligados;
 
-Ordenar, en su caso, a las áreas competentes que generen la información que derivado de sus facultades, competencias y funciones deban tener en posesión o que previa acreditación de la imposibilidad de su generación, exponga, de forma fundada y motivada, las razones por las cuales, en el caso particular, no ejercieron dichas facultades, competencias y funciones;
+III. Ordenar, en su caso, a las áreas competentes que generen la información que derivado de sus facultades, competencias y funciones deban tener en posesión o que previa acreditación de la imposibilidad de su generación, exponga, de forma fundada y motivada, las razones por las cuales, en el caso particular, no ejercieron dichas facultades, competencias y funciones;
 
-Suscribir las declaraciones de inexistencia de información o de clasificación, asegurando que dichos documentos estén debidamente justificados y fundamentados en el marco normativo pertinente, y que se garantice el derecho de acceso a la información;
+IV. Suscribir las declaraciones de inexistencia de información o de clasificación, asegurando que dichos documentos estén debidamente justificados y fundamentados en el marco normativo pertinente, y que se garantice el derecho de acceso a la información;
 
-Promover la capacitación y actualización del personal que integra las Unidades de Transparencia, asegurando que cuenten con las herramientas y conocimientos necesarios para manejar de manera adecuada y eficaz la información pública y las solicitudes de acceso;
+V. Promover la capacitación y actualización del personal que integra las Unidades de Transparencia, asegurando que cuenten con las herramientas y conocimientos necesarios para manejar de manera adecuada y eficaz la información pública y las solicitudes de acceso;
 
-Recabar y enviar a la autoridad competente los datos necesarios para la elaboración del informe anual, cumpliendo con los lineamientos establecidos por la autoridad garante competente y contribuyendo así a la rendición de cuentas;
+VI. Recabar y enviar a la autoridad competente los datos necesarios para la elaboración del informe anual, cumpliendo con los lineamientos establecidos por la autoridad garante competente y contribuyendo así a la rendición de cuentas;
 
-Supervisar la aplicación de criterios específicos del organismo en relación con la catalogación y conservación de documentos administrativos, promoviendo mejores prácticas en la gestión archivística y asegurando la integridad de la información y,
+VII. Supervisar la aplicación de criterios específicos del organismo en relación con la catalogación y conservación de documentos administrativos, promoviendo mejores prácticas en la gestión archivística y asegurando la integridad de la información y,
 
-Ejercer otras atribuciones que se derivan de la normativa aplicable, siempre en el marco de promover la transparencia, fomentar el derecho de acceso a la información y contribuir a la rendición de cuentas en la gestión pública.
+VIII. Ejercer otras atribuciones que se derivan de la normativa aplicable, siempre en el marco de promover la transparencia, fomentar el derecho de acceso a la información y contribuir a la rendición de cuentas en la gestión pública.
 
 #### Capítulo IV · De la Unidad de Transparencia
 
@@ -587,37 +587,37 @@ La Unidad de Transparencia, de manera previa a responder una solicitud de inform
 
 Son atribuciones de la Unidad de Transparencia:
 
-Recibir y tramitar las solicitudes de información, así como darles seguimiento hasta su conclusión, haciendo entre tanto el correspondiente resguardo;
+I. Recibir y tramitar las solicitudes de información, así como darles seguimiento hasta su conclusión, haciendo entre tanto el correspondiente resguardo;
 
-Llevar el registro de las solicitudes de acceso a la información, y actualizarlo trimestralmente, así como sus trámites, costos y resultados, haciéndolo del conocimiento del Comité de Transparencia correspondiente;
+II. Llevar el registro de las solicitudes de acceso a la información, y actualizarlo trimestralmente, así como sus trámites, costos y resultados, haciéndolo del conocimiento del Comité de Transparencia correspondiente;
 
-Asesorar y orientar de manera sencilla, comprensible y accesible a las personas solicitantes sobre:
+III. Asesorar y orientar de manera sencilla, comprensible y accesible a las personas solicitantes sobre:
 
-La elaboración de solicitudes de información;
+a. La elaboración de solicitudes de información;
 
-Trámites y procedimientos que deben realizarse para solicitar información; y,
+b. Trámites y procedimientos que deben realizarse para solicitar información; y,
 
-Las instancias a las que puede acudir a solicitar orientación, consultas o interponer quejas sobre la prestación del servicio.
+c. Las instancias a las que puede acudir a solicitar orientación, consultas o interponer quejas sobre la prestación del servicio.
 
-Efectuar las notificaciones correspondientes a las personas solicitantes;
+IV. Efectuar las notificaciones correspondientes a las personas solicitantes;
 
-Habilitar a las personas servidoras públicas de los sujetos obligados que sean necesarios, para recibir y dar trámite a las solicitudes de acceso a la información;
+V. Habilitar a las personas servidoras públicas de los sujetos obligados que sean necesarios, para recibir y dar trámite a las solicitudes de acceso a la información;
 
-Proponer al Comité de Transparencia del sujeto obligado, los procedimientos internos que contribuyan a la mayor eficiencia en la atención de las solicitudes de acceso a la información;
+VI. Proponer al Comité de Transparencia del sujeto obligado, los procedimientos internos que contribuyan a la mayor eficiencia en la atención de las solicitudes de acceso a la información;
 
-Recabar, publicar y actualizar la información para el cumplimiento de las obligaciones de transparencia a las que refiere la Ley;
+VII. Recabar, publicar y actualizar la información para el cumplimiento de las obligaciones de transparencia a las que refiere la Ley;
 
-Formular el programa anual de capacitación en materia de Acceso a la Información y apertura gubernamental, que deberá de ser instrumentado por la propia unidad;
+VIII. Formular el programa anual de capacitación en materia de Acceso a la Información y apertura gubernamental, que deberá de ser instrumentado por la propia unidad;
 
-Apoyar al Comité de Transparencia en el desempeño de sus funciones;
+IX. Apoyar al Comité de Transparencia en el desempeño de sus funciones;
 
-Establecer los procedimientos para asegurarse que, en el caso de información confidencial, ésta se entregue sólo a su titular o representante;
+X. Establecer los procedimientos para asegurarse que, en el caso de información confidencial, ésta se entregue sólo a su titular o representante;
 
-Operar los sistemas digitales que para efecto garanticen el Derecho a Acceso a Información;
+XI. Operar los sistemas digitales que para efecto garanticen el Derecho a Acceso a Información;
 
-Fomentar la Cultura de la Transparencia; y
+XII. Fomentar la Cultura de la Transparencia; y
 
-Las demás previstas en esta Ley, y demás disposiciones aplicables de la materia.
+XIII. Las demás previstas en esta Ley, y demás disposiciones aplicables de la materia.
 
 ###### Artículo 43.
 
@@ -641,33 +641,33 @@ Con el objeto de crear una cultura de la transparencia, acceso a la información
 
 La Autoridad Garante Local, en el ámbito de sus respectivas competencias o a través de los mecanismos de coordinación que al efecto establezcan, podrán:
 
-Proponer, a las autoridades educativas competentes que incluyan contenidos sobre la importancia social y/o comunitaria de la transparencia, el derecho de acceso y socialización de la Información Pública, apertura gubernamental, rendición de cuentas y la protección de datos personales en los planes y programas de estudio de educación preescolar, básica y media;
+I. Proponer, a las autoridades educativas competentes que incluyan contenidos sobre la importancia social y/o comunitaria de la transparencia, el derecho de acceso y socialización de la Información Pública, apertura gubernamental, rendición de cuentas y la protección de datos personales en los planes y programas de estudio de educación preescolar, básica y media;
 
-Promover, entre las instituciones públicas y privadas de educación media superior y superior, la inclusión, dentro de sus programas de estudio, de actividades académicas curriculares y extracurriculares, de temas que ponderen la importancia social de la transparencia, el Derecho de Acceso a la Información Pública, la Apertura Gubernamental, rendición de cuentas y la protección de los datos personales;
+II. Promover, entre las instituciones públicas y privadas de educación media superior y superior, la inclusión, dentro de sus programas de estudio, de actividades académicas curriculares y extracurriculares, de temas que ponderen la importancia social de la transparencia, el Derecho de Acceso a la Información Pública, la Apertura Gubernamental, rendición de cuentas y la protección de los datos personales;
 
-Promover, que en las bibliotecas y entidades especializadas en materia de archivos se prevea la instalación de módulos de información pública, que faciliten el ejercicio del Derecho de Acceso a la Información Pública y la consulta de la información derivada de las obligaciones de transparencia a que se refiere esta Ley;
+III. Promover, que en las bibliotecas y entidades especializadas en materia de archivos se prevea la instalación de módulos de información pública, que faciliten el ejercicio del Derecho de Acceso a la Información Pública y la consulta de la información derivada de las obligaciones de transparencia a que se refiere esta Ley;
 
-Proponer, entre las instituciones públicas y privadas de educación superior, la creación de centros de investigación, difusión y docencia sobre transparencia, el Derecho de Acceso a la Información Pública, la Apertura Gubernamental, la rendición de cuentas y la protección de los datos personales;
+IV. Proponer, entre las instituciones públicas y privadas de educación superior, la creación de centros de investigación, difusión y docencia sobre transparencia, el Derecho de Acceso a la Información Pública, la Apertura Gubernamental, la rendición de cuentas y la protección de los datos personales;
 
-Establecer, entre las instituciones públicas de educación, acuerdos para la elaboración y publicación de materiales que fomenten la cultura de la transparencia, el Derecho de Acceso a la Información Pública, la Apertura Gubernamental, los datos abiertos, la rendición de cuentas y la protección de datos personales;
+V. Establecer, entre las instituciones públicas de educación, acuerdos para la elaboración y publicación de materiales que fomenten la cultura de la transparencia, el Derecho de Acceso a la Información Pública, la Apertura Gubernamental, los datos abiertos, la rendición de cuentas y la protección de datos personales;
 
-Promover la participación ciudadana y de organizaciones sociales en talleres, seminarios y actividades que tengan por objeto la difusión de información sobre temas de transparencia, derecho de acceso a la información pública, la apertura gubernamental, la rendición de cuentas y la protección de datos personales;
+VI. Promover la participación ciudadana y de organizaciones sociales en talleres, seminarios y actividades que tengan por objeto la difusión de información sobre temas de transparencia, derecho de acceso a la información pública, la apertura gubernamental, la rendición de cuentas y la protección de datos personales;
 
-Desarrollar, programas de formación para garantizar el Derecho de Acceso a la Información Pública, la Apertura Gubernamental, la rendición de cuentas y la protección de datos personales y,
+VII. Desarrollar, programas de formación para garantizar el Derecho de Acceso a la Información Pública, la Apertura Gubernamental, la rendición de cuentas y la protección de datos personales y,
 
-Impulsar, estrategias que pongan al alcance de los diversos sectores de la sociedad los medios para el ejercicio del Derecho de Acceso a la Información Pública, acordes a su contexto sociocultural.
+VIII. Impulsar, estrategias que pongan al alcance de los diversos sectores de la sociedad los medios para el ejercicio del Derecho de Acceso a la Información Pública, acordes a su contexto sociocultural.
 
 ###### Artículo 46.
 
 Para el cumplimiento de las obligaciones establecidas en la presente Ley, los sujetos obligados podrán desarrollar o adoptar, de manera individual o en coordinación con otros sujetos obligados, esquemas de mejores prácticas que tengan por objeto:
 
-Elevar el nivel de cumplimiento de las disposiciones establecidas en esta Ley, garantizando así una gestión efectiva de la transparencia y el acceso a la información.
+I. Elevar el nivel de cumplimiento de las disposiciones establecidas en esta Ley, garantizando así una gestión efectiva de la transparencia y el acceso a la información.
 
-Armonizar el acceso a la información entre diferentes sectores, promoviendo la coherencia y la uniformidad en la aplicación de las normativas de transparencia.
+II. Armonizar el acceso a la información entre diferentes sectores, promoviendo la coherencia y la uniformidad en la aplicación de las normativas de transparencia.
 
-Facilitar el ejercicio del Derecho de Acceso a la Información Pública a todas las personas, asegurando que tengan los medios, la información y la orientación necesaria para ejercer este derecho de manera efectiva.
+III. Facilitar el ejercicio del Derecho de Acceso a la Información Pública a todas las personas, asegurando que tengan los medios, la información y la orientación necesaria para ejercer este derecho de manera efectiva.
 
-Procurar la accesibilidad de la información, adaptando los formatos y los canales de comunicación para que sean inclusivos y atendiendo las necesidades de diversas audiencias, incluidos grupos vulnerables.
+IV. Procurar la accesibilidad de la información, adaptando los formatos y los canales de comunicación para que sean inclusivos y atendiendo las necesidades de diversas audiencias, incluidos grupos vulnerables.
 
 ###### Artículo 47.
 
@@ -707,63 +707,63 @@ El Subsistema de Transparencia de la Ciudad coadyuvará con los sujetos obligado
 
 El Subsistema de Transparencia de la Ciudad impulsará el reconocimiento y aplicación de los ocho principios de apertura gubernamental, siendo estos los siguientes:
 
-Transparencia Proactiva: Facilitar el acceso a la información de manera anticipada y sin necesidad de que la ciudadanía lo solicite.
+I. Transparencia Proactiva: Facilitar el acceso a la información de manera anticipada y sin necesidad de que la ciudadanía lo solicite.
 
-Participación: Fomentar la participación activa de la ciudadanía en los procesos de toma de decisiones.
+II. Participación: Fomentar la participación activa de la ciudadanía en los procesos de toma de decisiones.
 
-Colaboración: Implicar a diferentes sectores, tanto del sector público como del privado y la sociedad civil, en la creación de soluciones a los problemas públicos.
+III. Colaboración: Implicar a diferentes sectores, tanto del sector público como del privado y la sociedad civil, en la creación de soluciones a los problemas públicos.
 
-Usabilidad: Asegurar que la información sea presentada de manera clara, comprensible y fácil de utilizar por la ciudadanía.
+IV. Usabilidad: Asegurar que la información sea presentada de manera clara, comprensible y fácil de utilizar por la ciudadanía.
 
-Innovación Cívica y Aprovechamiento de la Tecnología: desarrollo, uso y aplicación de herramientas tecnológicas que faciliten la transparencia, el acceso a la información y la sociabilización con sentido social.
+V. Innovación Cívica y Aprovechamiento de la Tecnología: desarrollo, uso y aplicación de herramientas tecnológicas que faciliten la transparencia, el acceso a la información y la sociabilización con sentido social.
 
-Diseño Centrado en las personas usuarias: Tener en cuenta las necesidades y expectativas de las personas usuarias en el desarrollo de plataformas y servicios de información.
+VI. Diseño Centrado en las personas usuarias: Tener en cuenta las necesidades y expectativas de las personas usuarias en el desarrollo de plataformas y servicios de información.
 
-Retroalimentación: Fomentar un diálogo continuo entre el gobierno y la ciudadanía para mejorar las políticas públicas basándose en las opiniones y necesidades ciudadanas.
+VII. Retroalimentación: Fomentar un diálogo continuo entre el gobierno y la ciudadanía para mejorar las políticas públicas basándose en las opiniones y necesidades ciudadanas.
 
 ###### Artículo 55.
 
 El Subsistema de Transparencia de la Ciudad tendrá las siguientes atribuciones en materia de apertura gubernamental:
 
-Emitir opiniones y recomendaciones sobre la implementación de los principios de Gobierno Abierto, promoviendo buenas prácticas y apoyando a los sujetos obligados en su adopción.
+I. Emitir opiniones y recomendaciones sobre la implementación de los principios de Gobierno Abierto, promoviendo buenas prácticas y apoyando a los sujetos obligados en su adopción.
 
-Generar acciones para promover una cultura de transparencia en el territorio, acercando el derecho de acceso a la información a la ciudadanía y fortaleciendo las capacidades institucionales desde lo local.
+II. Generar acciones para promover una cultura de transparencia en el territorio, acercando el derecho de acceso a la información a la ciudadanía y fortaleciendo las capacidades institucionales desde lo local.
 
-Coadyuvar con los sujetos obligados en el área de tecnología de la información, para crear un acervo documental electrónico que permita el acceso a datos abiertos en los portales de Internet.
+III. Coadyuvar con los sujetos obligados en el área de tecnología de la información, para crear un acervo documental electrónico que permita el acceso a datos abiertos en los portales de Internet.
 
-Promover y difundir la transparencia y el ejercicio efectivo del derecho de acceso a la información pública en el territorio, mediante acciones descentralizadas, accesibles y articuladas con actores locales, que fortalezcan la relación entre la institución y la ciudadanía.
+IV. Promover y difundir la transparencia y el ejercicio efectivo del derecho de acceso a la información pública en el territorio, mediante acciones descentralizadas, accesibles y articuladas con actores locales, que fortalezcan la relación entre la institución y la ciudadanía.
 
-Organizar seminarios, mesas de trabajo, cursos, talleres y demás actividades que promuevan el gobierno abierto.
+V. Organizar seminarios, mesas de trabajo, cursos, talleres y demás actividades que promuevan el gobierno abierto.
 
-Elaborar y publicar estudios e investigaciones que difundan el conocimiento sobre el Gobierno Abierto y su impacto en la sociedad.
+VI. Elaborar y publicar estudios e investigaciones que difundan el conocimiento sobre el Gobierno Abierto y su impacto en la sociedad.
 
-Evaluar la implementación y el desempeño de los sujetos obligados basándose en el modelo definido por la Ley, asegurando que se cumplan los estándares establecidos para una Ciudad abierta.
+VII. Evaluar la implementación y el desempeño de los sujetos obligados basándose en el modelo definido por la Ley, asegurando que se cumplan los estándares establecidos para una Ciudad abierta.
 
-Solicitar a los sujetos obligados un informe semestral sobre las acciones implementadas y el avance del modelo de gobierno abierto, contribuyendo así a la rendición de cuentas.
+VIII. Solicitar a los sujetos obligados un informe semestral sobre las acciones implementadas y el avance del modelo de gobierno abierto, contribuyendo así a la rendición de cuentas.
 
-Impulsar prácticas de transparencia proactiva basadas en las necesidades e intereses del territorio;
+IX. Impulsar prácticas de transparencia proactiva basadas en las necesidades e intereses del territorio;
 
-Ejercer las demás atribuciones que le confiera esta Ley y otros ordenamientos relacionados al principio de apertura gubernamental.
+X. Ejercer las demás atribuciones que le confiera esta Ley y otros ordenamientos relacionados al principio de apertura gubernamental.
 
 ###### Artículo 56.
 
 Los sujetos obligados, en el ámbito de su competencia, deben garantizar lo siguiente en materia de apertura gubernamental:
 
-Cumplir y promover los principios de apertura gubernamental;
+I. Cumplir y promover los principios de apertura gubernamental;
 
-Facilitar el uso de tecnología y datos abiertos, la participación y la colaboración en los asuntos económicos, sociales, culturales y políticos de la Ciudad;
+II. Facilitar el uso de tecnología y datos abiertos, la participación y la colaboración en los asuntos económicos, sociales, culturales y políticos de la Ciudad;
 
-Establecer una agenda de prioridades y acciones de acuerdo con las condiciones presupuestales y tecnológicas de cada sujeto obligado que fortalezca la Apertura Gubernamental;
+III. Establecer una agenda de prioridades y acciones de acuerdo con las condiciones presupuestales y tecnológicas de cada sujeto obligado que fortalezca la Apertura Gubernamental;
 
-Implementar mecanismos de apertura gubernamental que fortalezcan la participación y la colaboración en los asuntos públicos;
+IV. Implementar mecanismos de apertura gubernamental que fortalezcan la participación y la colaboración en los asuntos públicos;
 
-Poner a disposición las obligaciones de transparencia en formatos abiertos, útiles y reutilizables, para fomentar la transparencia, la colaboración y la participación ciudadana;
+V. Poner a disposición las obligaciones de transparencia en formatos abiertos, útiles y reutilizables, para fomentar la transparencia, la colaboración y la participación ciudadana;
 
-Desarrollar herramientas digitales en servicios públicos o trámites;
+VI. Desarrollar herramientas digitales en servicios públicos o trámites;
 
-Establecer canales de participación, colaboración y comunicación, a través de los medios y plataformas digitales que permitan a las personas participar y colaborar en la toma de decisiones públicas; y
+VII. Establecer canales de participación, colaboración y comunicación, a través de los medios y plataformas digitales que permitan a las personas participar y colaborar en la toma de decisiones públicas; y
 
-Promover la transparencia con sentido social.
+VIII. Promover la transparencia con sentido social.
 
 ### Título CUARTO · DE LAS OBLIGACIONES DE TRANSPARENCIA
 
@@ -825,93 +825,93 @@ Los sujetos obligados no podrán difundir, distribuir o comercializar los datos 
 
 Los sujetos obligados, deberán tener la siguiente información para consulta directa de las personas, además deberán difundirla y actualizarla a través de los respectivos medios electrónicos, de sus sitios de internet y de la Plataforma Nacional de Transparencia:
 
-El marco normativo aplicable al sujeto obligado, en el que deberá incluirse la gaceta oficial, leyes, códigos, reglamentos, decretos de creación, reglas de procedimiento, manuales administrativos, reglas de operación, criterios, políticas emitidas aplicables al ámbito de su competencia, entre otros;
+I. El marco normativo aplicable al sujeto obligado, en el que deberá incluirse la gaceta oficial, leyes, códigos, reglamentos, decretos de creación, reglas de procedimiento, manuales administrativos, reglas de operación, criterios, políticas emitidas aplicables al ámbito de su competencia, entre otros;
 
-Su estructura orgánica completa, en un formato que permita vincular cada parte de la estructura, las atribuciones y responsabilidades que le corresponden a cada persona servidora pública, prestadora de servicios profesionales o integrante de los sujetos obligados, de conformidad con las disposiciones aplicables;
+II. Su estructura orgánica completa, en un formato que permita vincular cada parte de la estructura, las atribuciones y responsabilidades que le corresponden a cada persona servidora pública, prestadora de servicios profesionales o integrante de los sujetos obligados, de conformidad con las disposiciones aplicables;
 
-Las facultades de cada Área y sus funciones;
+III. Las facultades de cada Área y sus funciones;
 
-Las metas y objetivos de las Áreas de conformidad con sus programas operativos;
+IV. Las metas y objetivos de las Áreas de conformidad con sus programas operativos;
 
-Los indicadores relacionados con temas de interés público o trascendencia social de su competencia;
+V. Los indicadores relacionados con temas de interés público o trascendencia social de su competencia;
 
-Los indicadores que permitan rendir cuenta de sus objetivos, metas y resultados;
+VI. Los indicadores que permitan rendir cuenta de sus objetivos, metas y resultados;
 
-Los planes, programas o proyectos, con indicadores de gestión, de resultados y sus metas, que permitan evaluar su desempeño por área de conformidad con sus programas operativos;
+VII. Los planes, programas o proyectos, con indicadores de gestión, de resultados y sus metas, que permitan evaluar su desempeño por área de conformidad con sus programas operativos;
 
-El directorio de todas las personas servidoras públicas, desde titular del sujeto obligado hasta jefatura de departamento o su equivalente, o de menor nivel, cuando se brinde atención al público; manejen o apliquen recursos públicos; realicen actos de autoridad o presten servicios profesionales bajo el régimen de confianza u honorarios y personal de base. El directorio deberá incluir, al menos el nombre, cargo o nombramiento asignado, nivel del puesto en la estructura orgánica, fecha de alta en el cargo, número telefónico, domicilio para recibir correspondencia y dirección de correo electrónico oficiales;
+VIII. El directorio de todas las personas servidoras públicas, desde titular del sujeto obligado hasta jefatura de departamento o su equivalente, o de menor nivel, cuando se brinde atención al público; manejen o apliquen recursos públicos; realicen actos de autoridad o presten servicios profesionales bajo el régimen de confianza u honorarios y personal de base. El directorio deberá incluir, al menos el nombre, cargo o nombramiento asignado, nivel del puesto en la estructura orgánica, fecha de alta en el cargo, número telefónico, domicilio para recibir correspondencia y dirección de correo electrónico oficiales;
 
-La remuneración mensual bruta y neta de todas las personas servidoras públicas de base o de confianza, de todas las percepciones, incluyendo sueldos, prestaciones, gratificaciones, primas, comisiones, dietas, bonos, estímulos, ingresos y sistemas de compensación, señalando la periodicidad de dicha remuneración, en un formato que permita vincular a cada persona servidora pública con su remuneración;
+IX. La remuneración mensual bruta y neta de todas las personas servidoras públicas de base o de confianza, de todas las percepciones, incluyendo sueldos, prestaciones, gratificaciones, primas, comisiones, dietas, bonos, estímulos, ingresos y sistemas de compensación, señalando la periodicidad de dicha remuneración, en un formato que permita vincular a cada persona servidora pública con su remuneración;
 
-Una lista con el importe con el concepto de viáticos y gastos de representación que mensualmente las personas servidoras públicas hayan ejecutado por concepto de encargo o comisión, así como el objeto e informe de comisión correspondiente;
+X. Una lista con el importe con el concepto de viáticos y gastos de representación que mensualmente las personas servidoras públicas hayan ejecutado por concepto de encargo o comisión, así como el objeto e informe de comisión correspondiente;
 
-El número total de las plazas y del personal de base y confianza, especificando el total de las vacantes, por nivel de puesto, para cada unidad administrativa;
+XI. El número total de las plazas y del personal de base y confianza, especificando el total de las vacantes, por nivel de puesto, para cada unidad administrativa;
 
-Las contrataciones de servicios profesionales por honorarios, señalando los nombres de las personas prestadoras de servicios, los servicios contratados, el monto de los honorarios y el periodo de contratación;
+XII. Las contrataciones de servicios profesionales por honorarios, señalando los nombres de las personas prestadoras de servicios, los servicios contratados, el monto de los honorarios y el periodo de contratación;
 
-La versión pública de las declaraciones patrimoniales de las personas servidoras públicas en términos de las disposiciones jurídicas aplicables, en los sistemas habilitados para ello;
+XIII. La versión pública de las declaraciones patrimoniales de las personas servidoras públicas en términos de las disposiciones jurídicas aplicables, en los sistemas habilitados para ello;
 
-El domicilio de la Unidad de Transparencia, además de la dirección electrónica donde podrán recibirse las solicitudes para obtener la información;
+XIV. El domicilio de la Unidad de Transparencia, además de la dirección electrónica donde podrán recibirse las solicitudes para obtener la información;
 
-Las convocatorias a concursos para ocupar cargos públicos y los resultados de aquellas;
+XV. Las convocatorias a concursos para ocupar cargos públicos y los resultados de aquellas;
 
-Las condiciones generales de trabajo, contratos o convenios que regulen las relaciones laborales del personal de base o de confianza, así como los recursos públicos económicos, en especie o donativos, que sean entregados a los sindicatos y ejerzan como recursos públicos;
+XVI. Las condiciones generales de trabajo, contratos o convenios que regulen las relaciones laborales del personal de base o de confianza, así como los recursos públicos económicos, en especie o donativos, que sean entregados a los sindicatos y ejerzan como recursos públicos;
 
-La información curricular, desde el nivel de jefatura de departamento o equivalente, hasta la titular del sujeto obligado;
+XVII. La información curricular, desde el nivel de jefatura de departamento o equivalente, hasta la titular del sujeto obligado;
 
-El listado de personas servidoras públicas con sanciones administrativas firmes, especificando la causa de sanción y la disposición, de conformidad a lo establecido en las disposiciones jurídicas aplicables;
+XVIII. El listado de personas servidoras públicas con sanciones administrativas firmes, especificando la causa de sanción y la disposición, de conformidad a lo establecido en las disposiciones jurídicas aplicables;
 
-Los servicios que ofrecen señalando los requisitos para acceder a ellos;
+XIX. Los servicios que ofrecen señalando los requisitos para acceder a ellos;
 
-Los trámites, requisitos y formatos que ofrecen;
+XX. Los trámites, requisitos y formatos que ofrecen;
 
-La información financiera sobre el presupuesto asignado, de los últimos tres ejercicios fiscales, la relativa al presupuesto asignado en lo general y por programas, así como los informes trimestrales sobre su ejecución. Esta información incluirá:
+XXI. La información financiera sobre el presupuesto asignado, de los últimos tres ejercicios fiscales, la relativa al presupuesto asignado en lo general y por programas, así como los informes trimestrales sobre su ejecución. Esta información incluirá:
 
-Los ingresos recibidos por cualquier concepto, incluidos los donativos, señalando el nombre de quienes sean responsables de recibirlos, administrarlos y ejercerlos, indicando el destino de cada uno de ellos;
+a. Los ingresos recibidos por cualquier concepto, incluidos los donativos, señalando el nombre de quienes sean responsables de recibirlos, administrarlos y ejercerlos, indicando el destino de cada uno de ellos;
 
-El presupuesto de egresos y método para su estimación, incluida toda la información relativa a los tratamientos fiscales diferenciados o preferenciales;
+b. El presupuesto de egresos y método para su estimación, incluida toda la información relativa a los tratamientos fiscales diferenciados o preferenciales;
 
-Las bases de cálculo de los ingresos;
+c. Las bases de cálculo de los ingresos;
 
-Los informes de cuenta pública;
+d. Los informes de cuenta pública;
 
-Aplicación de fondos auxiliares especiales y el origen de los ingresos;
+e. Aplicación de fondos auxiliares especiales y el origen de los ingresos;
 
-Estados financieros y presupuestales, cuando así proceda;
+f. Estados financieros y presupuestales, cuando así proceda;
 
-Las cantidades recibidas de manera desglosada por concepto de recursos autogenerados, y en su caso, el uso o aplicación que se les da; y
+g. Las cantidades recibidas de manera desglosada por concepto de recursos autogenerados, y en su caso, el uso o aplicación que se les da; y
 
-El presupuesto ejercido en programas de capacitación en materia de transparencia, desglosado por tema de la capacitación, sujeto obligado y beneficiarios.
+h. El presupuesto ejercido en programas de capacitación en materia de transparencia, desglosado por tema de la capacitación, sujeto obligado y beneficiarios.
 
-Los programas operativos anuales y de trabajo en los que se refleje de forma desglosada la ejecución del presupuesto asignado por rubros y capítulos, para verificar el monto ejercido de forma parcial y total;
+XXII. Los programas operativos anuales y de trabajo en los que se refleje de forma desglosada la ejecución del presupuesto asignado por rubros y capítulos, para verificar el monto ejercido de forma parcial y total;
 
-Metas y objetivos de las unidades administrativas de conformidad con sus programas operativos;
+XXIII. Metas y objetivos de las unidades administrativas de conformidad con sus programas operativos;
 
-La información relativa a la cuenta y deuda públicas, en términos de la normatividad aplicable;
+XXIV. La información relativa a la cuenta y deuda públicas, en términos de la normatividad aplicable;
 
-Los montos destinados a gastos relativos a comunicación social y publicidad oficial desglosada por tipo de medio, personas proveedoras, número de contrato y concepto o campaña;
+XXV. Los montos destinados a gastos relativos a comunicación social y publicidad oficial desglosada por tipo de medio, personas proveedoras, número de contrato y concepto o campaña;
 
-Los informes de resultados de las auditorías al ejercicio presupuestal y revisiones. Cada sujeto obligado deberá presentar un informe que contenga lo siguiente:
+XXVI. Los informes de resultados de las auditorías al ejercicio presupuestal y revisiones. Cada sujeto obligado deberá presentar un informe que contenga lo siguiente:
 
-Los resultados de todo tipo de auditorías concluidas, hechas al ejercicio presupuestal de cada uno de los sujetos obligados;
+a. Los resultados de todo tipo de auditorías concluidas, hechas al ejercicio presupuestal de cada uno de los sujetos obligados;
 
-El número y tipo de auditorías realizadas en el ejercicio presupuestario respectivo, así como el órgano que lo realizó;
+b. El número y tipo de auditorías realizadas en el ejercicio presupuestario respectivo, así como el órgano que lo realizó;
 
-Número total de observaciones determinadas en los resultados de auditoria por cada rubro sujeto a revisión y las sanciones o medidas correctivas impuestas; y
+c. Número total de observaciones determinadas en los resultados de auditoria por cada rubro sujeto a revisión y las sanciones o medidas correctivas impuestas; y
 
-Respecto del seguimiento de los resultados de auditorías, el total de las aclaraciones efectuadas por el sujeto obligado.
+d. Respecto del seguimiento de los resultados de auditorías, el total de las aclaraciones efectuadas por el sujeto obligado.
 
-Los dictámenes de cuenta pública, así como los estados financieros y demás información que los órganos de fiscalización superior utilizan para emitir dichos dictámenes;
+XXVII. Los dictámenes de cuenta pública, así como los estados financieros y demás información que los órganos de fiscalización superior utilizan para emitir dichos dictámenes;
 
-Los montos, criterios, convocatorias y listado de personas físicas o morales a quienes, por cualquier motivo, se les asigne o permita usar recursos públicos o, en los términos de las disposiciones aplicables, realicen actos de autoridad. Asimismo, los informes que dichas personas les entreguen sobre el uso y destino de dichos recursos;
+XXVIII. Los montos, criterios, convocatorias y listado de personas físicas o morales a quienes, por cualquier motivo, se les asigne o permita usar recursos públicos o, en los términos de las disposiciones aplicables, realicen actos de autoridad. Asimismo, los informes que dichas personas les entreguen sobre el uso y destino de dichos recursos;
 
-Las concesiones, contratos, convenios, permisos, licencias o autorizaciones otorgados, especificando los titulares de aquéllos, debiendo publicarse su objeto, nombre o razón social de titular, vigencia, tipo, términos, condiciones, monto y modificaciones, así como si el procedimiento involucra el aprovechamiento de bienes, servicios y/o recursos públicos;
+XXIX. Las concesiones, contratos, convenios, permisos, licencias o autorizaciones otorgados, especificando los titulares de aquéllos, debiendo publicarse su objeto, nombre o razón social de titular, vigencia, tipo, términos, condiciones, monto y modificaciones, así como si el procedimiento involucra el aprovechamiento de bienes, servicios y/o recursos públicos;
 
-La información de los resultados sobre procedimientos de adjudicación directa, invitación restringida y licitación de cualquier naturaleza, incluyendo la Versión Pública del documento respectivo y de los contratos celebrados, que deberá contener, por lo menos, lo siguiente:
+XXX. La información de los resultados sobre procedimientos de adjudicación directa, invitación restringida y licitación de cualquier naturaleza, incluyendo la Versión Pública del documento respectivo y de los contratos celebrados, que deberá contener, por lo menos, lo siguiente:
 
-De licitaciones públicas o procedimientos de invitación restringida:
+a. De licitaciones públicas o procedimientos de invitación restringida:
 
-La convocatoria o invitación emitida, así como los fundamentos legales aplicados para llevarla a cabo;
+i. La convocatoria o invitación emitida, así como los fundamentos legales aplicados para llevarla a cabo;
 
 ii. Los nombres de participantes o personas invitadas;
 
@@ -919,7 +919,7 @@ iii. El nombre de quien gane y las razones que lo justifican;
 
 iv. El Área solicitante y la responsable de su ejecución;
 
-Las convocatorias e invitaciones emitidas;
+v. Las convocatorias e invitaciones emitidas;
 
 vi. Los dictámenes y fallo de adjudicación;
 
@@ -929,7 +929,7 @@ viii. Los mecanismos de vigilancia y supervisión, incluyendo, en su caso, los e
 
 ix. La partida presupuestal, de conformidad con el clasificador por objeto del gasto, en el caso de ser aplicable;
 
-Origen de los recursos especificando si son federales, o locales, así como el tipo de fondo de participación o aportación respectiva;
+x. Origen de los recursos especificando si son federales, o locales, así como el tipo de fondo de participación o aportación respectiva;
 
 xi. Los convenios modificatorios;
 
@@ -939,9 +939,9 @@ xiii. Los informes de avance físico y financiero sobre las obras o servicios co
 
 xiv. El convenio de terminación, y xv. El finiquito.
 
-De las Adjudicaciones Directas:
+b. De las Adjudicaciones Directas:
 
-La propuesta enviada por participante;
+i. La propuesta enviada por participante;
 
 ii. Los motivos y fundamentos legales aplicados para llevarla a cabo;
 
@@ -949,7 +949,7 @@ iii. La autorización del ejercicio de la opción;
 
 iv. En su caso, las cotizaciones consideradas, especificando los nombres de personas proveedoras y los montos;
 
-El nombre de la persona física o moral adjudicada;
+v. El nombre de la persona física o moral adjudicada;
 
 vi. La unidad administrativa solicitante y la responsable de su ejecución;
 
@@ -959,53 +959,53 @@ viii. Los mecanismos de vigilancia y supervisión, incluyendo, en su caso, los e
 
 ix. Los informes de avance sobre las obras o servicios contratados;
 
-El convenio de terminación, y xi. El finiquito.
+x. El convenio de terminación, y xi. El finiquito.
 
-Los informes que por disposición legal debe rendir el sujeto obligado, la unidad responsable de los mismos, el fundamento legal que obliga a su generación, así como su calendario de publicación;
+XXXI. Los informes que por disposición legal debe rendir el sujeto obligado, la unidad responsable de los mismos, el fundamento legal que obliga a su generación, así como su calendario de publicación;
 
-Las estadísticas que generen en cumplimiento de sus facultades, competencias o funciones con la mayor desagregación posible;
+XXXII. Las estadísticas que generen en cumplimiento de sus facultades, competencias o funciones con la mayor desagregación posible;
 
-Informe de avances programáticos o presupuestales, balances generales y su estado financiero;
+XXXIII. Informe de avances programáticos o presupuestales, balances generales y su estado financiero;
 
-Padrón de personas proveedoras y contratistas;
+XXXIV. Padrón de personas proveedoras y contratistas;
 
-Los convenios de coordinación de concertación con los sectores social y privado; así como los convenios institucionales celebrados por el sujeto obligado, especificando el tipo de convenio, con quién se celebra, objetivo, fecha de celebración y vigencia;
+XXXV. Los convenios de coordinación de concertación con los sectores social y privado; así como los convenios institucionales celebrados por el sujeto obligado, especificando el tipo de convenio, con quién se celebra, objetivo, fecha de celebración y vigencia;
 
-El inventario de bienes muebles e inmuebles en posesión y propiedad; así como el monto al que ascienden los mismos, siempre que su valor sea superior a 350 veces la unidad de medida vigente en la Ciudad, así como el catálogo o informe de altas y bajas;
+XXXVI. El inventario de bienes muebles e inmuebles en posesión y propiedad; así como el monto al que ascienden los mismos, siempre que su valor sea superior a 350 veces la unidad de medida vigente en la Ciudad, así como el catálogo o informe de altas y bajas;
 
-La relación del número de recomendaciones emitidas al sujeto obligado por la Comisión de Derechos Humanos de la Ciudad, las acciones que han llevado a cabo para su atención; y el seguimiento a cada una de ellas, así como el avance e implementación de las líneas de acción del Programa de Derechos Humanos que le corresponda;
+XXXVII. La relación del número de recomendaciones emitidas al sujeto obligado por la Comisión de Derechos Humanos de la Ciudad, las acciones que han llevado a cabo para su atención; y el seguimiento a cada una de ellas, así como el avance e implementación de las líneas de acción del Programa de Derechos Humanos que le corresponda;
 
-La relación del número de recomendaciones emitidas por la autoridad garante competente al sujeto obligado, y el seguimiento a cada una de ellas;
+XXXVIII. La relación del número de recomendaciones emitidas por la autoridad garante competente al sujeto obligado, y el seguimiento a cada una de ellas;
 
-Las resoluciones y laudos que se emitan en procesos o procedimientos seguidos en forma de juicio;
+XXXIX. Las resoluciones y laudos que se emitan en procesos o procedimientos seguidos en forma de juicio;
 
-Los mecanismos de participación ciudadana;
+XL. Los mecanismos de participación ciudadana;
 
-Los programas que ofrecen, incluyendo información sobre la población, objetivo y destino, así como los trámites, tiempos de respuesta, requisitos y formatos para acceder a los mismos;
+XLI. Los programas que ofrecen, incluyendo información sobre la población, objetivo y destino, así como los trámites, tiempos de respuesta, requisitos y formatos para acceder a los mismos;
 
-La relacionada con los programas y centros destinados a la práctica de actividad física, el ejercicio y el deporte, incluyendo sus direcciones, horarios y modalidades;
+XLII. La relacionada con los programas y centros destinados a la práctica de actividad física, el ejercicio y el deporte, incluyendo sus direcciones, horarios y modalidades;
 
-Las actas y resoluciones del Comité de Transparencia de los sujetos obligados;
+XLIII. Las actas y resoluciones del Comité de Transparencia de los sujetos obligados;
 
-Todas las evaluaciones y encuestas que hagan los sujetos obligados a programas financiados con recursos públicos;
+XLIV. Todas las evaluaciones y encuestas que hagan los sujetos obligados a programas financiados con recursos públicos;
 
-Los estudios financiados con recursos públicos;
+XLV. Los estudios financiados con recursos públicos;
 
-El listado de personas jubiladas, pensionadas y el monto que reciben;
+XLVI. El listado de personas jubiladas, pensionadas y el monto que reciben;
 
-Los ingresos recibidos por cualquier concepto señalando el nombre de las personas responsables de recibirlos, administrarlos y ejercerlos, así como su destino, indicando el destino de cada uno de ellos;
+XLVII. Los ingresos recibidos por cualquier concepto señalando el nombre de las personas responsables de recibirlos, administrarlos y ejercerlos, así como su destino, indicando el destino de cada uno de ellos;
 
-Donaciones hechas a terceras personas en dinero o en especie;
+XLVIII. Donaciones hechas a terceras personas en dinero o en especie;
 
-El catálogo de disposición y guía de archivo documental;
+XLIX. El catálogo de disposición y guía de archivo documental;
 
-La calendarización, las minutas y las actas de las reuniones públicas, ordinarias y extraordinarias de los diversos consejos, órganos colegiados, gabinetes, sesiones plenarias, comités, comisiones y sesiones de trabajo que convoquen los sujetos obligados en el ámbito de su competencia, así como las opiniones y recomendaciones que emitan, en su caso los consejos consultivos. Se deberán difundir las minutas o las actas de las reuniones y sesiones, así como la lista de integrantes de cada uno de los órganos colegiados;
+L. La calendarización, las minutas y las actas de las reuniones públicas, ordinarias y extraordinarias de los diversos consejos, órganos colegiados, gabinetes, sesiones plenarias, comités, comisiones y sesiones de trabajo que convoquen los sujetos obligados en el ámbito de su competencia, así como las opiniones y recomendaciones que emitan, en su caso los consejos consultivos. Se deberán difundir las minutas o las actas de las reuniones y sesiones, así como la lista de integrantes de cada uno de los órganos colegiados;
 
-Cualquier otra información que sea de utilidad o se considere relevante, para el conocimiento y evaluación de las funciones y políticas públicas responsabilidad del sujeto obligado además de la que, con base en la información estadística, responda a las preguntas hechas con más frecuencia por el público;
+LI. Cualquier otra información que sea de utilidad o se considere relevante, para el conocimiento y evaluación de las funciones y políticas públicas responsabilidad del sujeto obligado además de la que, con base en la información estadística, responda a las preguntas hechas con más frecuencia por el público;
 
-La ubicación de todas las obras públicas, señalando: sector al que pertenece, ubicación, monto asignado y ejercicio; y
+LII. La ubicación de todas las obras públicas, señalando: sector al que pertenece, ubicación, monto asignado y ejercicio; y
 
-Los sujetos obligados que otorguen incentivos, condonaciones o reducciones fiscales; concesiones, permisos o licencias por virtud de las cuales se usen, gocen, disfruten o exploten bienes públicos, se ejerzan actos o se desarrolle cualquier actividad de interés público o se opere en auxilio y colaboración de la autoridad, se perciban ingresos de ellas, se reciban o permitan el ejercicio de gasto público, deberán señalar las personas beneficiadas, la temporalidad, los montos y todo aquello relacionado con el acto administrativo, así como lo que para tal efecto le determinen las Autoridades Garantes.
+LIII. Los sujetos obligados que otorguen incentivos, condonaciones o reducciones fiscales; concesiones, permisos o licencias por virtud de las cuales se usen, gocen, disfruten o exploten bienes públicos, se ejerzan actos o se desarrolle cualquier actividad de interés público o se opere en auxilio y colaboración de la autoridad, se perciban ingresos de ellas, se reciban o permitan el ejercicio de gasto público, deberán señalar las personas beneficiadas, la temporalidad, los montos y todo aquello relacionado con el acto administrativo, así como lo que para tal efecto le determinen las Autoridades Garantes.
 
 Los sujetos obligados deberán informar a las Autoridades Garantes, cuáles son los rubros del presente artículo que son aplicables a sus páginas de Internet, con el objeto de que la Autoridad Garante Local verifique y apruebe de forma fundada y motivada la relación de fracciones aplicables a cada sujeto obligado.
 
@@ -1013,47 +1013,47 @@ Los sujetos obligados deberán informar a las Autoridades Garantes, cuáles son 
 
 Los sujetos obligados deberán tener la siguiente información para consulta directa de todas las personas, además deberán difundirla y actualizarla a través de los respectivos medios electrónicos, de sus sitios de internet y de la Plataforma Nacional de Transparencia:
 
-Los criterios de planeación y ejecución de sus programas, especificando las metas y objetivos anualmente y el presupuesto público destinado para ello;
+I. Los criterios de planeación y ejecución de sus programas, especificando las metas y objetivos anualmente y el presupuesto público destinado para ello;
 
-La información actualizada mensualmente de los programas de subsidios, estímulos, apoyos y ayudas en el que se deberá informar respecto de los programas de transferencia, de servicios, de infraestructura social y de subsidio, en los que se deberá contener lo siguiente:
+II. La información actualizada mensualmente de los programas de subsidios, estímulos, apoyos y ayudas en el que se deberá informar respecto de los programas de transferencia, de servicios, de infraestructura social y de subsidio, en los que se deberá contener lo siguiente:
 
-Área responsable, entendiéndose como la identificación de área a cargo del programa;
+a. Área responsable, entendiéndose como la identificación de área a cargo del programa;
 
-Denominación del programa;
+b. Denominación del programa;
 
-Periodo de vigencia, debiendo indicarse fecha de inicio y de conclusión del mismo;
+c. Periodo de vigencia, debiendo indicarse fecha de inicio y de conclusión del mismo;
 
-Diseño, objetivos y alcances;
+d. Diseño, objetivos y alcances;
 
-Metas físicas que se esperan alcanzar;
+e. Metas físicas que se esperan alcanzar;
 
-Población beneficiada estimada;
+f. Población beneficiada estimada;
 
-Monto aprobado, modificado y ejercido, así como los calendarios de su programación presupuestal;
+g. Monto aprobado, modificado y ejercido, así como los calendarios de su programación presupuestal;
 
-Requisitos y procedimientos de acceso al programa;
+h. Requisitos y procedimientos de acceso al programa;
 
-Procedimiento de queja o inconformidad por parte de la ciudadanía;
+i. Procedimiento de queja o inconformidad por parte de la ciudadanía;
 
-Mecanismos de exigibilidad relacionados con el programa;
+j. Mecanismos de exigibilidad relacionados con el programa;
 
-Mecanismos de evaluación, informes de evaluación y seguimiento de recomendaciones;
+k. Mecanismos de evaluación, informes de evaluación y seguimiento de recomendaciones;
 
-Indicadores con nombre, definición, método de cálculo, unidad de medida, dimensión, frecuencia de medición, nombre de las bases de datos utilizadas para su cálculo;
+l. Indicadores con nombre, definición, método de cálculo, unidad de medida, dimensión, frecuencia de medición, nombre de las bases de datos utilizadas para su cálculo;
 
-Formas de participación social;
+m. Formas de participación social;
 
-Articulación con otros programas sociales;
+n. Articulación con otros programas sociales;
 
-Vínculo a las reglas de operación o documentos equivalentes que regulen el programa;
+o. Vínculo a las reglas de operación o documentos equivalentes que regulen el programa;
 
-Vínculo a la convocatoria respectiva;
+p. Vínculo a la convocatoria respectiva;
 
-Informes periódicos sobre la ejecución y los resultados de las evaluaciones realizadas;
+q. Informes periódicos sobre la ejecución y los resultados de las evaluaciones realizadas;
 
-Padrón de beneficiarios mismo que deberá contener los siguientes datos: nombre de la persona física o denominación social de las personas morales beneficiarias, el monto, recurso, beneficio o apoyo otorgado para cada una de ellas, su distribución por unidad territorial, en su caso, edad y género; y
+r. Padrón de beneficiarios mismo que deberá contener los siguientes datos: nombre de la persona física o denominación social de las personas morales beneficiarias, el monto, recurso, beneficio o apoyo otorgado para cada una de ellas, su distribución por unidad territorial, en su caso, edad y género; y
 
-El resultado de la evaluación del ejercicio y operación de los programas.
+III. El resultado de la evaluación del ejercicio y operación de los programas.
 
 #### Capítulo III · De las obligaciones de transparencia específicas de los sujetos obligados
 
@@ -1063,67 +1063,67 @@ El resultado de la evaluación del ejercicio y operación de los programas.
 
 Además de lo señalado en el artículo anterior, el Poder Ejecutivo de la Ciudad deberá mantener actualizada para consulta directa y en los respectivos sitios de internet, de acuerdo con sus funciones, según corresponda, la información respecto de los temas, documentos y políticas que a continuación se detallan:
 
-Las iniciativas de leyes o decretos y demás disposiciones generales o particulares en materia administrativa, debiéndose incluir la exposición de motivos de las mismas;
+I. Las iniciativas de leyes o decretos y demás disposiciones generales o particulares en materia administrativa, debiéndose incluir la exposición de motivos de las mismas;
 
-El Programa General de Desarrollo de la Ciudad vinculado con los programas operativos anuales y los respectivos indicadores de gestión que permitan conocer las metas, por unidad responsable, así como los avances físico y financiero, para cada una de las metas. Sobre los indicadores de gestión se deberá difundir, además, el método de evaluación con una justificación de los resultados obtenidos y el monto de los recursos públicos asignados para su cumplimiento;
+II. El Programa General de Desarrollo de la Ciudad vinculado con los programas operativos anuales y los respectivos indicadores de gestión que permitan conocer las metas, por unidad responsable, así como los avances físico y financiero, para cada una de las metas. Sobre los indicadores de gestión se deberá difundir, además, el método de evaluación con una justificación de los resultados obtenidos y el monto de los recursos públicos asignados para su cumplimiento;
 
-El presupuesto de egresos y las fórmulas de distribución de los recursos otorgados, desglosando su origen y destino, precisando las cantidades correspondientes a su origen, ya sea federal o local, y señalando en su caso, la cantidad que se destinará a programas de apoyo y desarrollo de los Órganos Políticos Administrativos, Alcaldías o Demarcaciones Territoriales;
+III. El presupuesto de egresos y las fórmulas de distribución de los recursos otorgados, desglosando su origen y destino, precisando las cantidades correspondientes a su origen, ya sea federal o local, y señalando en su caso, la cantidad que se destinará a programas de apoyo y desarrollo de los Órganos Políticos Administrativos, Alcaldías o Demarcaciones Territoriales;
 
-El listado de expropiaciones decretadas y ejecutadas que incluya, cuando menos, la fecha de expropiación, el domicilio y la causa de utilidad pública y las ocupaciones superficiales;
+IV. El listado de expropiaciones decretadas y ejecutadas que incluya, cuando menos, la fecha de expropiación, el domicilio y la causa de utilidad pública y las ocupaciones superficiales;
 
-Los listados de las personas que incluyan nombre, denominación o razón social y clave del registro federal de los contribuyentes, que han recibido exenciones, condonaciones o cancelaciones de impuestos locales o regímenes especiales en materia tributaria local, así como los montos respectivos cuidando no revelar información confidencial, salvo que los mismos se encuentren relacionados al cumplimiento de los requisitos establecidos para la obtención de los mismos. Asimismo, la información estadística sobre las exenciones previstas en las disposiciones fiscales;
+V. Los listados de las personas que incluyan nombre, denominación o razón social y clave del registro federal de los contribuyentes, que han recibido exenciones, condonaciones o cancelaciones de impuestos locales o regímenes especiales en materia tributaria local, así como los montos respectivos cuidando no revelar información confidencial, salvo que los mismos se encuentren relacionados al cumplimiento de los requisitos establecidos para la obtención de los mismos. Asimismo, la información estadística sobre las exenciones previstas en las disposiciones fiscales;
 
-El listado de patentes de corredores y notarios públicos otorgadas, en términos de la Ley respectiva; así como sus datos de contacto, la información relacionada con el proceso de otorgamiento de la patente y las sanciones que se les hubieran aplicado;
+VI. El listado de patentes de corredores y notarios públicos otorgadas, en términos de la Ley respectiva; así como sus datos de contacto, la información relacionada con el proceso de otorgamiento de la patente y las sanciones que se les hubieran aplicado;
 
-La información detallada que contengan los planes de desarrollo urbano, ordenamiento territorial y ecológico, los tipos y usos de suelo, licencias de uso y construcción otorgadas por el Gobierno de la Ciudad que permitan que el usuario conozca de manera rápida y sencilla el tipo de uso de suelo con que cuenta cada predio, a través de mapas y planos georreferenciados;
+VII. La información detallada que contengan los planes de desarrollo urbano, ordenamiento territorial y ecológico, los tipos y usos de suelo, licencias de uso y construcción otorgadas por el Gobierno de la Ciudad que permitan que el usuario conozca de manera rápida y sencilla el tipo de uso de suelo con que cuenta cada predio, a través de mapas y planos georreferenciados;
 
-Las disposiciones administrativas, directamente o a través de la autoridad competente, con el plazo de anticipación que prevea la legislación aplicable al sujeto obligado de que se trate, salvo que su difusión pueda comprometer los efectos que se pretenden lograr o se trate de situaciones de emergencia, de conformidad con dichas disposiciones;
+VIII. Las disposiciones administrativas, directamente o a través de la autoridad competente, con el plazo de anticipación que prevea la legislación aplicable al sujeto obligado de que se trate, salvo que su difusión pueda comprometer los efectos que se pretenden lograr o se trate de situaciones de emergencia, de conformidad con dichas disposiciones;
 
-La estadística de los procesos de control de confianza por instituciones de seguridad pública;
+IX. La estadística de los procesos de control de confianza por instituciones de seguridad pública;
 
-La incidencia delictiva del fuero local, desagregada por tipo de delito, así como el número de víctimas desagregado por género y rango de edad;
+X. La incidencia delictiva del fuero local, desagregada por tipo de delito, así como el número de víctimas desagregado por género y rango de edad;
 
-La estadística desagregada de procesos, denuncias e investigaciones relacionadas a las conductas consideradas como delitos en materia de justicia para adolescentes;
+XI. La estadística desagregada de procesos, denuncias e investigaciones relacionadas a las conductas consideradas como delitos en materia de justicia para adolescentes;
 
-El número de centros penitenciarios o centros de tratamiento para adolescentes, indicando su capacidad instalada, así como su ubicación y la función de los espacios físicos de infraestructura con los que cuentan;
+XII. El número de centros penitenciarios o centros de tratamiento para adolescentes, indicando su capacidad instalada, así como su ubicación y la función de los espacios físicos de infraestructura con los que cuentan;
 
-La estadística de los grupos de protección a migrantes, por acciones de atención;
+XIII. La estadística de los grupos de protección a migrantes, por acciones de atención;
 
-La estadística relativa a la solución de controversias realizadas a través de los mecanismos alternativos de solución de controversias en materia penal, desagregada por medios de mediación, conciliación y junta restaurativa;
+XIV. La estadística relativa a la solución de controversias realizadas a través de los mecanismos alternativos de solución de controversias en materia penal, desagregada por medios de mediación, conciliación y junta restaurativa;
 
-Las cantidades recibidas por concepto de multas y servicios de grúa y almacenamiento de vehículos, en su caso, así como el destino al que se aplicaron;
+XV. Las cantidades recibidas por concepto de multas y servicios de grúa y almacenamiento de vehículos, en su caso, así como el destino al que se aplicaron;
 
-Los reglamentos de las leyes expedidos en ejercicio de sus atribuciones;
+XVI. Los reglamentos de las leyes expedidos en ejercicio de sus atribuciones;
 
-Los convenios de coordinación con la Federación, Entidades Federativas y Municipios, y de concertación con los sectores social y privado, señalando el objeto, las partes y tiempo de duración;
+XVII. Los convenios de coordinación con la Federación, Entidades Federativas y Municipios, y de concertación con los sectores social y privado, señalando el objeto, las partes y tiempo de duración;
 
-La información que sea de utilidad o resulte relevante para el conocimiento y evaluación de las funciones y políticas públicas;
+XVIII. La información que sea de utilidad o resulte relevante para el conocimiento y evaluación de las funciones y políticas públicas;
 
-Sistema electrónico con el uso de un tabulador que permita consultar el cobro de impuestos, servicios, derechos y aprovechamientos, así como el total de las cantidades recibidas por estos conceptos, así como informes de avance trimestral de dichos ingresos;
+XIX. Sistema electrónico con el uso de un tabulador que permita consultar el cobro de impuestos, servicios, derechos y aprovechamientos, así como el total de las cantidades recibidas por estos conceptos, así como informes de avance trimestral de dichos ingresos;
 
-Relación de constancias, certificados, permisos, licencias, autorizaciones, certificaciones de uso de suelo, registro de manifestaciones y dictámenes de las obras que se llevan a cabo en cada una de las demarcaciones territoriales, que permita conocer el estado, situación jurídica y modificaciones de cualquier índole de cada predio, para la ejecución de obras de construcción, ampliación o demolición de edificaciones o instalaciones o realizar obras de construcción, reparación, y mejoramiento de instalaciones subterráneas;
+XX. Relación de constancias, certificados, permisos, licencias, autorizaciones, certificaciones de uso de suelo, registro de manifestaciones y dictámenes de las obras que se llevan a cabo en cada una de las demarcaciones territoriales, que permita conocer el estado, situación jurídica y modificaciones de cualquier índole de cada predio, para la ejecución de obras de construcción, ampliación o demolición de edificaciones o instalaciones o realizar obras de construcción, reparación, y mejoramiento de instalaciones subterráneas;
 
-Los recursos remanentes de los ejercicios fiscales anteriores, así como su aplicación específica;
+XXI. Los recursos remanentes de los ejercicios fiscales anteriores, así como su aplicación específica;
 
-Los usos de suelo a través de mapas y planos georeferenciados (sic) que permitan que el usuario conozca de manera rápida y sencilla el tipo de uso de suelo con que cuenta cada predio;
+XXII. Los usos de suelo a través de mapas y planos georeferenciados (sic) que permitan que el usuario conozca de manera rápida y sencilla el tipo de uso de suelo con que cuenta cada predio;
 
-La georreferenciación e imagen de todas las obras públicas, señalando: sector al que pertenece, ubicación, monto asignado y ejercido;
+XXIII. La georreferenciación e imagen de todas las obras públicas, señalando: sector al que pertenece, ubicación, monto asignado y ejercido;
 
-Un listado de las oficinas del Registro Civil en la Ciudad, incluyendo su ubicación, el currículum y antigüedad en el cargo de los oficiales o titulares y las estadísticas de los trámites que realice;
+XXIV. Un listado de las oficinas del Registro Civil en la Ciudad, incluyendo su ubicación, el currículum y antigüedad en el cargo de los oficiales o titulares y las estadísticas de los trámites que realice;
 
-Un listado de los títulos y las empresas concesionarias que participan en la gestión del agua;
+XXV. Un listado de los títulos y las empresas concesionarias que participan en la gestión del agua;
 
-Los mecanismos e informes de supervisión del desempeño de las empresas concesionarias que participan en la gestión del agua;
+XXVI. Los mecanismos e informes de supervisión del desempeño de las empresas concesionarias que participan en la gestión del agua;
 
-Información sobre las tarifas del suministro de agua potable según los diferentes usos doméstico, no doméstico y mixto por Colonia y Alcaldía; el método de cálculo, y la evolución de las mismas;
+XXVII. Información sobre las tarifas del suministro de agua potable según los diferentes usos doméstico, no doméstico y mixto por Colonia y Alcaldía; el método de cálculo, y la evolución de las mismas;
 
-Información trimestral sobre la calidad del agua de la ciudad;
+XXVIII. Información trimestral sobre la calidad del agua de la ciudad;
 
-Las manifestaciones de impacto ambiental;
+XXIX. Las manifestaciones de impacto ambiental;
 
-Los resultados de estudios de calidad del aire; y,
+XXX. Los resultados de estudios de calidad del aire; y,
 
-El listado de los institutos o centros de salud, desagregados por nombre, especialidad, dirección y teléfono.
+XXXI. El listado de los institutos o centros de salud, desagregados por nombre, especialidad, dirección y teléfono.
 
 ##### Sección Segunda · Alcaldías
 
@@ -1131,71 +1131,71 @@ El listado de los institutos o centros de salud, desagregados por nombre, especi
 
 Además de lo señalado en las obligaciones de transparencia comunes, los órganos político-administrativos, Alcaldías o Demarcaciones Territoriales deberán mantener actualizada para consulta directa y en los respectivos sitios de Internet, de acuerdo con sus funciones, según corresponda, la información respecto de los temas, documentos y políticas que a continuación se detallan:
 
-Los indicadores oficiales de los servicios públicos que presten;
+I. Los indicadores oficiales de los servicios públicos que presten;
 
-El calendario con las actividades culturales, deportivas y recreativas a realizar; así como el presupuesto y acciones para la rehabilitación y mantenimiento de su infraestructura;
+II. El calendario con las actividades culturales, deportivas y recreativas a realizar; así como el presupuesto y acciones para la rehabilitación y mantenimiento de su infraestructura;
 
-Relación de las personas integrantes de los comités y subcomités establecidos por la normatividad vigente, actas de las sesiones y sus acuerdos;
+III. Relación de las personas integrantes de los comités y subcomités establecidos por la normatividad vigente, actas de las sesiones y sus acuerdos;
 
-Sobre el ejercicio del presupuesto deberá publicarse el calendario trimestral sobre la ejecución de las aportaciones federales y locales, pudiendo identificar el programa para el cual se destinaron y, en su caso, el monto del gasto asignado;
+IV. Sobre el ejercicio del presupuesto deberá publicarse el calendario trimestral sobre la ejecución de las aportaciones federales y locales, pudiendo identificar el programa para el cual se destinaron y, en su caso, el monto del gasto asignado;
 
-En materia presupuestal, el desglose del origen y destino de los recursos asignados, precisando las cantidades correspondientes a su origen, ya sea federal o local, y señalando en su caso, el desglose de la cantidad que se destinará a programas de fortalecimiento de los Órganos Políticos Administrativos, Alcaldías o Demarcaciones Territoriales;
+V. En materia presupuestal, el desglose del origen y destino de los recursos asignados, precisando las cantidades correspondientes a su origen, ya sea federal o local, y señalando en su caso, el desglose de la cantidad que se destinará a programas de fortalecimiento de los Órganos Políticos Administrativos, Alcaldías o Demarcaciones Territoriales;
 
-En el caso de la información sobre programas de ayudas o subsidios, se deberá considerar toda aquella información sobre los programas sociales, sus montos y padrón de beneficiarios;
+VI. En el caso de la información sobre programas de ayudas o subsidios, se deberá considerar toda aquella información sobre los programas sociales, sus montos y padrón de beneficiarios;
 
-Los Programas de Desarrollo Delegacionales, o su equivalente, vinculados con sus programas operativos anuales y sectoriales y los respectivos indicadores de gestión que permitan conocer las metas, por unidad responsable, así como los avances físico y financiero, para cada una de las metas. Sobre los indicadores de gestión se deberá difundir, además, el método de evaluación con una justificación de los resultados obtenidos y el monto de los recursos públicos asignados para su cumplimiento;
+VII. Los Programas de Desarrollo Delegacionales, o su equivalente, vinculados con sus programas operativos anuales y sectoriales y los respectivos indicadores de gestión que permitan conocer las metas, por unidad responsable, así como los avances físico y financiero, para cada una de las metas. Sobre los indicadores de gestión se deberá difundir, además, el método de evaluación con una justificación de los resultados obtenidos y el monto de los recursos públicos asignados para su cumplimiento;
 
-La información desagregada sobre el presupuesto que destinarán al rubro de mercados, así como el padrón de locatarios, nombre y ubicación de los mercados públicos en su demarcación territorial;
+VIII. La información desagregada sobre el presupuesto que destinarán al rubro de mercados, así como el padrón de locatarios, nombre y ubicación de los mercados públicos en su demarcación territorial;
 
-La Autoridad de las Demarcaciones Territoriales deberá publicar y difundir a través de medios impresos o electrónicos información vigente y actualizada del gasto realizado por concepto de pago de asesorías;
+IX. La Autoridad de las Demarcaciones Territoriales deberá publicar y difundir a través de medios impresos o electrónicos información vigente y actualizada del gasto realizado por concepto de pago de asesorías;
 
-Publicar domicilio, número telefónico y nombre de quien sea responsable del Centro de Servicios y Atención Ciudadana o su equivalente;
+X. Publicar domicilio, número telefónico y nombre de quien sea responsable del Centro de Servicios y Atención Ciudadana o su equivalente;
 
-La publicación del padrón de contralores ciudadanos que participan en los distintos comités de la administración pública de la alcaldía;
+XI. La publicación del padrón de contralores ciudadanos que participan en los distintos comités de la administración pública de la alcaldía;
 
-La publicación de los montos asignados, desglose y avance trimestral del Presupuesto Participativo;
+XII. La publicación de los montos asignados, desglose y avance trimestral del Presupuesto Participativo;
 
-Calendario con horarios, número de unidad y teléfonos de servicio de recolección de basura;
+XIII. Calendario con horarios, número de unidad y teléfonos de servicio de recolección de basura;
 
-Los Planes y Programas de Desarrollo Urbano y las certificaciones actualizadas de uso del suelo que se hayan expedido, procurando su georreferenciación o imagen;
+XIV. Los Planes y Programas de Desarrollo Urbano y las certificaciones actualizadas de uso del suelo que se hayan expedido, procurando su georreferenciación o imagen;
 
-El padrón actualizado de los giros mercantiles que funcionen en su jurisdicción y las licencias y autorizaciones otorgadas para el funcionamiento de los giros sujetos a las leyes y reglamentos aplicables;
+XV. El padrón actualizado de los giros mercantiles que funcionen en su jurisdicción y las licencias y autorizaciones otorgadas para el funcionamiento de los giros sujetos a las leyes y reglamentos aplicables;
 
-El Programa de Seguridad Pública de la demarcación;
+XVI. El Programa de Seguridad Pública de la demarcación;
 
-Los proyectos productivos, que, en el ámbito de su jurisdicción, protejan e incentiven el empleo, de acuerdo con los programas, lineamientos y políticas que en materia de fomento, desarrollo e inversión económica emitan las dependencias correspondientes;
+XVII. Los proyectos productivos, que, en el ámbito de su jurisdicción, protejan e incentiven el empleo, de acuerdo con los programas, lineamientos y políticas que en materia de fomento, desarrollo e inversión económica emitan las dependencias correspondientes;
 
-Los avisos de obra dentro de su jurisdicción;
+XVIII. Los avisos de obra dentro de su jurisdicción;
 
-Las autorizaciones de los números oficiales y alineamientos;
+XIX. Las autorizaciones de los números oficiales y alineamientos;
 
-Los permisos para el uso de la vía pública;
+XX. Los permisos para el uso de la vía pública;
 
-Los programas y acciones de apoyo que incentiven de la equidad de género en los diversos ámbitos del desarrollo;
+XXI. Los programas y acciones de apoyo que incentiven de la equidad de género en los diversos ámbitos del desarrollo;
 
-Los programas y acciones relacionados con la preservación del equilibrio ecológico; la adquisición de reservas territoriales en su caso; y la protección al ambiente, en su ámbito de competencia;
+XXII. Los programas y acciones relacionados con la preservación del equilibrio ecológico; la adquisición de reservas territoriales en su caso; y la protección al ambiente, en su ámbito de competencia;
 
-Calendario de audiencias públicas y de recorridos de la persona titular del órgano político administrativo, alcaldía o demarcación territorial;
+XXIII. Calendario de audiencias públicas y de recorridos de la persona titular del órgano político administrativo, alcaldía o demarcación territorial;
 
-El informe de labores presentado ante el Concejo de la Alcaldía;
+XXIV. El informe de labores presentado ante el Concejo de la Alcaldía;
 
-Publicar el directorio de las personas integrantes del Concejo de la Alcaldía, indicando las comisiones a las que pertenece; el calendario de las sesiones del pleno y de las comisiones, así como las actas correspondientes, adicional a sus informes;
+XXV. Publicar el directorio de las personas integrantes del Concejo de la Alcaldía, indicando las comisiones a las que pertenece; el calendario de las sesiones del pleno y de las comisiones, así como las actas correspondientes, adicional a sus informes;
 
-La información relativa a los recursos materiales y humanos destinados a los Concejos, desagregados por cada persona concejal, así como a la relacionada con el espacio físico que les sea asignado;
+XXVI. La información relativa a los recursos materiales y humanos destinados a los Concejos, desagregados por cada persona concejal, así como a la relacionada con el espacio físico que les sea asignado;
 
-Los reglamentos, bandos y acuerdos aprobados por el Concejo de la Alcaldía;
+XXVII. Los reglamentos, bandos y acuerdos aprobados por el Concejo de la Alcaldía;
 
-Toda aquella información sobre las acciones institucionales, sus montos y padrón de personas beneficiarias;
+XXVIII. Toda aquella información sobre las acciones institucionales, sus montos y padrón de personas beneficiarias;
 
-La estrategia anual en materia anticorrupción, que incluya los indicadores públicos de evaluación y mecanismos de participación ciudadana, así como los controles institucionales implementados para prevenir actos de corrupción; mecanismos de seguimiento, evaluación y observación pública de las licitaciones, contrataciones y concesiones que realicen; y los tabuladores de precios máximos;
+XXIX. La estrategia anual en materia anticorrupción, que incluya los indicadores públicos de evaluación y mecanismos de participación ciudadana, así como los controles institucionales implementados para prevenir actos de corrupción; mecanismos de seguimiento, evaluación y observación pública de las licitaciones, contrataciones y concesiones que realicen; y los tabuladores de precios máximos;
 
-El programa provisional de gobierno y el programa de gobierno, así como los programas específicos de la demarcación territorial;
+XXX. El programa provisional de gobierno y el programa de gobierno, así como los programas específicos de la demarcación territorial;
 
-El atlas de riesgo y el cronograma de protección civil de la demarcación territorial;
+XXXI. El atlas de riesgo y el cronograma de protección civil de la demarcación territorial;
 
-La ubicación de los estacionamientos públicos de la demarcación territorial y las tarifas que se aplicarán; y,
+XXXII. La ubicación de los estacionamientos públicos de la demarcación territorial y las tarifas que se aplicarán; y,
 
-La retribución a que refiere el artículo 82 de la Ley Orgánica de las Alcaldías de la Ciudad.
+XXXIII. La retribución a que refiere el artículo 82 de la Ley Orgánica de las Alcaldías de la Ciudad.
 
 Los concejos deberán dar cumplimiento a las obligaciones establecidas en esta Ley y demás disposiciones aplicables en los términos que las mismas determinen, a través del Secretario Técnico respecto de aquella información a la que se refiere el artículo 95 de (sic) Ley Orgánica de las Alcaldías de la Ciudad, y por los propios concejales en relación con aquella que solo a ellos competa poseer, debiendo tramitarse los procedimientos por la Unidad de Transparencia de la Alcaldía que le corresponda.
 
@@ -1205,75 +1205,75 @@ Los concejos deberán dar cumplimiento a las obligaciones establecidas en esta L
 
 Además de lo señalado en las obligaciones de transparencia comunes, el Poder Legislativo de la Ciudad, deberá mantener actualizada, para consulta directa y en los respectivos sitios de Internet, de acuerdo con sus funciones, según corresponda, la información respecto de los temas, documentos y políticas que a continuación se detallan:
 
-Ficha técnica por cada Diputado y Diputada, incluyendo el de las personas suplentes, que contenga: nombres, fotografía, currículo, las Comisiones o Comités a los que pertenece y las funciones que realice en los órganos legislativos, iniciativas y productos legislativos presentados, asistencia al Pleno, Comisiones y Comités, y asuntos recusados y excusados;
+I. Ficha técnica por cada Diputado y Diputada, incluyendo el de las personas suplentes, que contenga: nombres, fotografía, currículo, las Comisiones o Comités a los que pertenece y las funciones que realice en los órganos legislativos, iniciativas y productos legislativos presentados, asistencia al Pleno, Comisiones y Comités, y asuntos recusados y excusados;
 
-Agenda legislativa;
+II. Agenda legislativa;
 
-Agenda Legislativa de los Grupos Parlamentarios;
+III. Agenda Legislativa de los Grupos Parlamentarios;
 
-Gaceta Parlamentaria;
+IV. Gaceta Parlamentaria;
 
-Orden del Día de las sesiones del Pleno, de las Comisiones y Comités;
+V. Orden del Día de las sesiones del Pleno, de las Comisiones y Comités;
 
-El Diario de Debates;
+VI. El Diario de Debates;
 
-Las versiones estenográficas del Pleno, Mesa Directiva, Comisiones (permanente, ordinarias y especiales) y Comités;
+VII. Las versiones estenográficas del Pleno, Mesa Directiva, Comisiones (permanente, ordinarias y especiales) y Comités;
 
-La lista de asistencia a las sesiones del Pleno, Órgano de Gobierno y de Comisiones y Comités;
+VIII. La lista de asistencia a las sesiones del Pleno, Órgano de Gobierno y de Comisiones y Comités;
 
-Las Convocatorias, Acta, Acuerdos, Lista de Asistencia y Votación de los diversos tipos de comisiones, comités y de las sesiones del Pleno, identificando el sentido del voto, en votación económica, y por cada legislador, en la votación nominal y el resultado de la votación por cédula, así como votos particulares y reservas de los dictámenes y acuerdos sometidos a consideración;
+IX. Las Convocatorias, Acta, Acuerdos, Lista de Asistencia y Votación de los diversos tipos de comisiones, comités y de las sesiones del Pleno, identificando el sentido del voto, en votación económica, y por cada legislador, en la votación nominal y el resultado de la votación por cédula, así como votos particulares y reservas de los dictámenes y acuerdos sometidos a consideración;
 
-Las iniciativas de Ley o Decretos, Puntos de Acuerdo, la fecha en que se recibió, las Comisiones a las que se turnaron, los dictámenes que, en su caso, recaigan sobre las mismas;
+X. Las iniciativas de Ley o Decretos, Puntos de Acuerdo, la fecha en que se recibió, las Comisiones a las que se turnaron, los dictámenes que, en su caso, recaigan sobre las mismas;
 
-Las Leyes, Decretos y Acuerdos aprobados por el Poder Legislativo de la Ciudad o por la Comisión Permanente; de las leyes, su texto íntegro deberá publicarse y actualizarse dentro de los treinta días naturales siguientes a la fecha de su publicación, o de cualquier reforma, adición, derogación o abrogación a éstas, en la Gaceta Oficial de la Ciudad, incluyendo la leyenda “La edición de los ordenamientos jurídicos de la Ciudad en medios electrónicos no representa una versión oficial, ya que de acuerdo al Código Civil para la Ciudad, la única publicación que da validez jurídica a una norma es aquella hecha en la Gaceta Oficial de la Ciudad”;
+XI. Las Leyes, Decretos y Acuerdos aprobados por el Poder Legislativo de la Ciudad o por la Comisión Permanente; de las leyes, su texto íntegro deberá publicarse y actualizarse dentro de los treinta días naturales siguientes a la fecha de su publicación, o de cualquier reforma, adición, derogación o abrogación a éstas, en la Gaceta Oficial de la Ciudad, incluyendo la leyenda “La edición de los ordenamientos jurídicos de la Ciudad en medios electrónicos no representa una versión oficial, ya que de acuerdo al Código Civil para la Ciudad, la única publicación que da validez jurídica a una norma es aquella hecha en la Gaceta Oficial de la Ciudad”;
 
-Convocatorias, actas y acuerdos de cada una de las sesiones del Pleno, la Mesa Directiva, Órgano de Gobierno, las comisiones de análisis y dictamen legislativo o comités;
+XII. Convocatorias, actas y acuerdos de cada una de las sesiones del Pleno, la Mesa Directiva, Órgano de Gobierno, las comisiones de análisis y dictamen legislativo o comités;
 
-Solicitudes presentadas de licencias temporales y definitivas;
+XIII. Solicitudes presentadas de licencias temporales y definitivas;
 
-Reconocimientos otorgados por parte del órgano legislativo;
+XIV. Reconocimientos otorgados por parte del órgano legislativo;
 
-Las versiones públicas de la información entregada en las audiencias públicas, comparecencias y en los procedimientos de designación, ratificación, elección, reelección o cualquier otro;
+XV. Las versiones públicas de la información entregada en las audiencias públicas, comparecencias y en los procedimientos de designación, ratificación, elección, reelección o cualquier otro;
 
-Las contrataciones de asesorías y servicios personales señalando el nombre del prestador del servicio, objeto, monto y vigencia del contrato de los Órganos de Gobierno, Comisiones, Comités, Grupos Parlamentarios y centros de estudio u órganos de investigación;
+XVI. Las contrataciones de asesorías y servicios personales señalando el nombre del prestador del servicio, objeto, monto y vigencia del contrato de los Órganos de Gobierno, Comisiones, Comités, Grupos Parlamentarios y centros de estudio u órganos de investigación;
 
-El informe trimestral del ejercicio presupuestal del uso y destino de los recursos financieros de los Órganos de Gobierno, Comisiones, Comités, Grupos y fracciones Parlamentarios y centros de estudio u órganos de investigación;
+XVII. El informe trimestral del ejercicio presupuestal del uso y destino de los recursos financieros de los Órganos de Gobierno, Comisiones, Comités, Grupos y fracciones Parlamentarios y centros de estudio u órganos de investigación;
 
-Los resultados de los estudios o investigaciones de naturaleza económica, política y social que realicen los centros de estudio o investigación legislativa;
+XVIII. Los resultados de los estudios o investigaciones de naturaleza económica, política y social que realicen los centros de estudio o investigación legislativa;
 
-Metas y objetivos de las unidades administrativas y del órgano de control interno, así como un informe trimestral de su cumplimiento;
+XIX. Metas y objetivos de las unidades administrativas y del órgano de control interno, así como un informe trimestral de su cumplimiento;
 
-Asignación y destino final de los bienes materiales;
+XX. Asignación y destino final de los bienes materiales;
 
-Informe de los viajes oficiales, nacionales y al extranjero, de los Diputados y Diputadas o del personal de las unidades administrativas;
+XXI. Informe de los viajes oficiales, nacionales y al extranjero, de los Diputados y Diputadas o del personal de las unidades administrativas;
 
-Los dictámenes de cuenta pública, así como los estados financieros y demás información que los órganos de fiscalización superior utilizan para emitir dichos dictámenes;
+XXII. Los dictámenes de cuenta pública, así como los estados financieros y demás información que los órganos de fiscalización superior utilizan para emitir dichos dictámenes;
 
-Los convenios, acuerdos de colaboración, contrataciones de servicios personales o figuras análogas que se celebren, señalando el objeto, monto, vigencia del contrato, el nombre o razón social, el tiempo de duración y los compromisos que adquiera el Poder Legislativo, Comisiones, Comités y Grupos Parlamentarios;
+XXIII. Los convenios, acuerdos de colaboración, contrataciones de servicios personales o figuras análogas que se celebren, señalando el objeto, monto, vigencia del contrato, el nombre o razón social, el tiempo de duración y los compromisos que adquiera el Poder Legislativo, Comisiones, Comités y Grupos Parlamentarios;
 
-Los recursos económicos que, de conformidad con la normatividad aplicable, se entregan a las Diputadas y los Diputados Independientes, Grupos Parlamentarios o Coaliciones; el proceso de asignación y los capítulos y partidas de gasto pertenecientes a ese total; así como los informes que éstos presenten sobre su uso y destino final;
+XXIV. Los recursos económicos que, de conformidad con la normatividad aplicable, se entregan a las Diputadas y los Diputados Independientes, Grupos Parlamentarios o Coaliciones; el proceso de asignación y los capítulos y partidas de gasto pertenecientes a ese total; así como los informes que éstos presenten sobre su uso y destino final;
 
-El monto ejercido y detallado de recursos públicos que se reciban para los informes de actividades de cada una de las y los Diputados;
+XXV. El monto ejercido y detallado de recursos públicos que se reciban para los informes de actividades de cada una de las y los Diputados;
 
-El informe anual del ejercicio del gasto, que elabora el Comité de Administración, una vez que haya sido conocido por el Pleno;
+XXVI. El informe anual del ejercicio del gasto, que elabora el Comité de Administración, una vez que haya sido conocido por el Pleno;
 
-La dirección donde se encuentre ubicado el Módulo de Orientación y Quejas Ciudadanas de cada uno de las y los Diputados, así como el tipo y número de gestiones que presten;
+XXVII. La dirección donde se encuentre ubicado el Módulo de Orientación y Quejas Ciudadanas de cada uno de las y los Diputados, así como el tipo y número de gestiones que presten;
 
-Los demás informes que deban presentarse conforme a su Ley Orgánica y demás normatividad interna;
+XXVIII. Los demás informes que deban presentarse conforme a su Ley Orgánica y demás normatividad interna;
 
-El padrón de cabilderos, de acuerdo con la normatividad aplicable;
+XXIX. El padrón de cabilderos, de acuerdo con la normatividad aplicable;
 
-Las resoluciones definitivas sobre juicios políticos y declaratorios de procedencia;
+XXX. Las resoluciones definitivas sobre juicios políticos y declaratorios de procedencia;
 
-La integración del órgano que conduce las sesiones del Pleno, el órgano colegiado de gobierno que dirige el ejercicio de las funciones legislativas, políticas y administrativas del Poder legislativo, así como la Diputación Permanente que entra en funciones en los periodos de receso, indicar de cada uno el periodo de vigencia de dicha integración, especificando fechas;
+XXXI. La integración del órgano que conduce las sesiones del Pleno, el órgano colegiado de gobierno que dirige el ejercicio de las funciones legislativas, políticas y administrativas del Poder legislativo, así como la Diputación Permanente que entra en funciones en los periodos de receso, indicar de cada uno el periodo de vigencia de dicha integración, especificando fechas;
 
-La lista de los integrantes del comité de adquisiciones que vigila y/o revisa las compras, el método de selección de los integrantes descrito en el reglamento interno y el acta de instalación con el nombre de los integrantes, procedencia y cargos asignados;
+XXXII. La lista de los integrantes del comité de adquisiciones que vigila y/o revisa las compras, el método de selección de los integrantes descrito en el reglamento interno y el acta de instalación con el nombre de los integrantes, procedencia y cargos asignados;
 
-Los informes periódicos de la actividad del Órgano de Control Interno en materia disciplinaria contra funcionarios o empleados;
+XXXIII. Los informes periódicos de la actividad del Órgano de Control Interno en materia disciplinaria contra funcionarios o empleados;
 
-Las observaciones y acciones promovidas por la contraloría a órganos, dependencias, diputados, funcionarios, empleados, en el ejercicio y aplicación del gasto; y
+XXXIV. Las observaciones y acciones promovidas por la contraloría a órganos, dependencias, diputados, funcionarios, empleados, en el ejercicio y aplicación del gasto; y
 
-Una descripción general del proceso legislativo.
+XXXV. Una descripción general del proceso legislativo.
 
 ##### Sección Cuarta · Auditoría Superior de la Ciudad
 
@@ -1281,17 +1281,17 @@ Una descripción general del proceso legislativo.
 
 Además de lo señalado en las obligaciones de transparencia comunes, la Auditoría Superior de la Ciudad deberá poner a disposición del público y actualizar la siguiente información:
 
-El Programa General de Auditoría del ejercicio que se trate, una vez aprobado por el Auditor Superior y presentado al Poder Legislativo;
+I. El Programa General de Auditoría del ejercicio que se trate, una vez aprobado por el Auditor Superior y presentado al Poder Legislativo;
 
-La relación de los Sujetos Fiscalizables de cada ejercicio de revisión;
+II. La relación de los Sujetos Fiscalizables de cada ejercicio de revisión;
 
-Los resultados de las auditorías concluidas al ejercicio presupuestal que de cada sujeto obligado realicen, señalando claramente la etapa del procedimiento y los alcances legales del mismo;
+III. Los resultados de las auditorías concluidas al ejercicio presupuestal que de cada sujeto obligado realicen, señalando claramente la etapa del procedimiento y los alcances legales del mismo;
 
-El avance trimestral en la ejecución de su Programa General de Auditoría de cada ejercicio;
+IV. El avance trimestral en la ejecución de su Programa General de Auditoría de cada ejercicio;
 
-Información relativa a las solventaciones o aclaraciones de los resultados derivados de las auditorías concluidas; y
+V. Información relativa a las solventaciones o aclaraciones de los resultados derivados de las auditorías concluidas; y
 
-Una relación de las recomendaciones generadas producto de la ejecución de las auditorías, debidamente clasificada por ejercicio revisado y sujeto obligado, que identifique el estado en que se encuentran y su seguimiento.
+VI. Una relación de las recomendaciones generadas producto de la ejecución de las auditorías, debidamente clasificada por ejercicio revisado y sujeto obligado, que identifique el estado en que se encuentran y su seguimiento.
 
 ##### Sección Quinta · Poder Judicial
 
@@ -1299,27 +1299,27 @@ Una relación de las recomendaciones generadas producto de la ejecución de las 
 
 Además de lo señalado en las obligaciones de transparencia comunes, el Poder Judicial de la Ciudad, deberán poner a disposición del público y mantener actualizada, para consulta directa y en los respectivos sitios de Internet, de acuerdo con sus funciones, la siguiente información:
 
-Las ejecutorias publicadas en el boletín judicial;
+I. Las ejecutorias publicadas en el boletín judicial;
 
-Las versiones públicas de todas las sentencias y laudos emitidos;
+II. Las versiones públicas de todas las sentencias y laudos emitidos;
 
-Las versiones estenográficas, los audios y las videograbaciones de las sesiones públicas, según corresponda;
+III. Las versiones estenográficas, los audios y las videograbaciones de las sesiones públicas, según corresponda;
 
-La relacionada con los procesos por medio de los cuales fueron designada personas juzgadoras;
+IV. La relacionada con los procesos por medio de los cuales fueron designada personas juzgadoras;
 
-La lista de acuerdos que diariamente se publiquen;
+V. La lista de acuerdos que diariamente se publiquen;
 
-Sobre los procedimientos de designación de personas juzgadoras: la convocatoria, el registro de aspirantes, la lista de aspirantes aceptados, la lista de los aspirantes que avanzan cada una de las etapas, el resultado de las evaluaciones de cada etapa protegiendo, en su caso, los datos personales de los aspirantes y la lista de vencedores;
+VI. Sobre los procedimientos de designación de personas juzgadoras: la convocatoria, el registro de aspirantes, la lista de aspirantes aceptados, la lista de los aspirantes que avanzan cada una de las etapas, el resultado de las evaluaciones de cada etapa protegiendo, en su caso, los datos personales de los aspirantes y la lista de vencedores;
 
-Sobre los procedimientos de ratificación: la resolución definitiva donde se plasmen las razones de esa determinación;
+VII. Sobre los procedimientos de ratificación: la resolución definitiva donde se plasmen las razones de esa determinación;
 
-Las resoluciones que impongan sanciones disciplinarias a los integrantes del Poder Judicial de la Ciudad, de conformidad a lo establecido en las disposiciones jurídicas aplicables;
+VIII. Las resoluciones que impongan sanciones disciplinarias a los integrantes del Poder Judicial de la Ciudad, de conformidad a lo establecido en las disposiciones jurídicas aplicables;
 
-Los indicadores relacionados con el desempeño jurisdiccional que, conforme a sus funciones, deban establecer, publicitando por lo menos los números de ingresos de asuntos nuevos por mes y por año, números de resoluciones emitidas por mes y por año, sentido general del fallo de acuerdo con la materia, tiempo promedio de resolución de asuntos, número de impugnaciones recibidas por mes y por año, número de impugnaciones declaradas procedentes por mes y por año;
+IX. Los indicadores relacionados con el desempeño jurisdiccional que, conforme a sus funciones, deban establecer, publicitando por lo menos los números de ingresos de asuntos nuevos por mes y por año, números de resoluciones emitidas por mes y por año, sentido general del fallo de acuerdo con la materia, tiempo promedio de resolución de asuntos, número de impugnaciones recibidas por mes y por año, número de impugnaciones declaradas procedentes por mes y por año;
 
-Las disposiciones de observancia general emitidas por los Plenos o sus presidentes, para el adecuado ejercicio de sus atribuciones, y
+X. Las disposiciones de observancia general emitidas por los Plenos o sus presidentes, para el adecuado ejercicio de sus atribuciones, y
 
-Los votos concurrentes, minoritarios, aclaratorios, particulares o de cualquier otro tipo, que emitan los integrantes de los Plenos.
+XI. Los votos concurrentes, minoritarios, aclaratorios, particulares o de cualquier otro tipo, que emitan los integrantes de los Plenos.
 
 ##### Sección Sexta · Tribunal de Justicia Administrativa
 
@@ -1327,31 +1327,31 @@ Los votos concurrentes, minoritarios, aclaratorios, particulares o de cualquier 
 
 Además de lo señalado en las obligaciones de transparencia comunes, el Tribunal de Justicia Administrativa de la Ciudad, deberán poner a disposición del público y mantener actualizada, para consulta directa y en los respectivos sitios de Internet, de acuerdo con sus funciones, la siguiente información:
 
-Lista de asistencia y orden del día de las Sesiones las Salas del Tribunal de Justicia Administrativa de la Ciudad;
+I. Lista de asistencia y orden del día de las Sesiones las Salas del Tribunal de Justicia Administrativa de la Ciudad;
 
-Acta, minuta y/o versión estenográfica de las Sesiones de las Salas del Tribunal de Justicia Administrativa de la Ciudad;
+II. Acta, minuta y/o versión estenográfica de las Sesiones de las Salas del Tribunal de Justicia Administrativa de la Ciudad;
 
-Votación de los acuerdos sometidos a consideración de las Salas del Tribunal de Justicia Administrativa de la Ciudad;
+III. Votación de los acuerdos sometidos a consideración de las Salas del Tribunal de Justicia Administrativa de la Ciudad;
 
-Acuerdos y Resoluciones de las Salas del Tribunal de Justicia Administrativa de la Ciudad;
+IV. Acuerdos y Resoluciones de las Salas del Tribunal de Justicia Administrativa de la Ciudad;
 
-Estadística Judicial;
+V. Estadística Judicial;
 
-Resoluciones y expedientes judiciales y administrativos resueltos por las Salas del Tribunal de Justicia Administrativa de la Ciudad de México, que hayan causado estado;
+VI. Resoluciones y expedientes judiciales y administrativos resueltos por las Salas del Tribunal de Justicia Administrativa de la Ciudad de México, que hayan causado estado;
 
-Inventario de los bienes muebles propiedad, así como su uso y destino de cada uno de ellos;
+VII. Inventario de los bienes muebles propiedad, así como su uso y destino de cada uno de ellos;
 
-Inventario de vehículos de su propiedad, asignación y uso de cada uno de ellos;
+VIII. Inventario de vehículos de su propiedad, asignación y uso de cada uno de ellos;
 
-Monto y periodicidad de los apoyos económicos y en especie otorgados a sus trabajadores en todos sus niveles y tipos de contratación;
+IX. Monto y periodicidad de los apoyos económicos y en especie otorgados a sus trabajadores en todos sus niveles y tipos de contratación;
 
-Programa anual de obras, programa anual de adquisiciones y programa anual de enajenación de bienes propiedad del Tribunal;
+X. Programa anual de obras, programa anual de adquisiciones y programa anual de enajenación de bienes propiedad del Tribunal;
 
-El boletín, así como cualquier otro medio en el que se contengan las listas de acuerdos y resoluciones;
+XI. El boletín, así como cualquier otro medio en el que se contengan las listas de acuerdos y resoluciones;
 
-Las versiones públicas de las resoluciones; y,
+XII. Las versiones públicas de las resoluciones; y,
 
-La lista de acuerdos que diariamente se publiquen.
+XIII. La lista de acuerdos que diariamente se publiquen.
 
 ##### Sección Séptima · De la Comisión de Derechos Humanos de la Ciudad de México
 
@@ -1359,33 +1359,33 @@ La lista de acuerdos que diariamente se publiquen.
 
 Además de lo señalado en las obligaciones de transparencia comunes, la Comisión de Derechos Humanos de la Ciudad de México deberá mantener actualizada, para consulta directa en sus respectivos sitios de Internet, la información relacionada con los siguientes temas, documentos y políticas, de acuerdo con sus funciones:
 
-Recomendaciones Emitidas: Publicar el listado y las versiones públicas de las recomendaciones emitidas, incluyendo el destinatario o autoridad a la que se dirige cada recomendación y el estado de atención de las mismas. Esto deberá incluir, en su caso, las minutas de comparecencias de los titulares que hayan rechazado aceptar las recomendaciones, garantizando que no se difunda información de acceso restringido;
+I. Recomendaciones Emitidas: Publicar el listado y las versiones públicas de las recomendaciones emitidas, incluyendo el destinatario o autoridad a la que se dirige cada recomendación y el estado de atención de las mismas. Esto deberá incluir, en su caso, las minutas de comparecencias de los titulares que hayan rechazado aceptar las recomendaciones, garantizando que no se difunda información de acceso restringido;
 
-Quejas y Denuncias: Proveer información sobre las quejas y denuncias e impugnaciones concluidas, presentadas ante las autoridades administrativas y penales. Se indicará el estado procesal de cada queja y, en su caso, el sentido de las resoluciones;
+II. Quejas y Denuncias: Proveer información sobre las quejas y denuncias e impugnaciones concluidas, presentadas ante las autoridades administrativas y penales. Se indicará el estado procesal de cada queja y, en su caso, el sentido de las resoluciones;
 
-Estadísticas de Quejas: Publicar estadísticas sobre las quejas presentadas, que permitan identificar la edad y el género de las víctimas, así como el motivo de la denuncia y la ubicación geográfica del acto denunciado, siempre cuidando no revelar información de carácter confidencial;
+III. Estadísticas de Quejas: Publicar estadísticas sobre las quejas presentadas, que permitan identificar la edad y el género de las víctimas, así como el motivo de la denuncia y la ubicación geográfica del acto denunciado, siempre cuidando no revelar información de carácter confidencial;
 
-Acuerdos de Conciliación: Difundir las versiones públicas de los acuerdos de conciliación, previa obtención del consentimiento del quejoso, en cumplimiento con la normativa vigente;
+IV. Acuerdos de Conciliación: Difundir las versiones públicas de los acuerdos de conciliación, previa obtención del consentimiento del quejoso, en cumplimiento con la normativa vigente;
 
-Medidas Preventivas: Listar las medidas precautorias, cautelares o equivalentes que hayan sido giradas, una vez que se haya concluido el expediente correspondiente;
+V. Medidas Preventivas: Listar las medidas precautorias, cautelares o equivalentes que hayan sido giradas, una vez que se haya concluido el expediente correspondiente;
 
-Violaciones de Derechos Humanos: Proporcionar información sobre hechos constitutivos de violaciones graves de derechos humanos o delitos de lesa humanidad, una vez determinados así por la autoridad competente. Esto incluye, cuando corresponda, las acciones de reparación del daño, atención a víctimas y medidas de no repetición;
+VI. Violaciones de Derechos Humanos: Proporcionar información sobre hechos constitutivos de violaciones graves de derechos humanos o delitos de lesa humanidad, una vez determinados así por la autoridad competente. Esto incluye, cuando corresponda, las acciones de reparación del daño, atención a víctimas y medidas de no repetición;
 
-Defensa y Promoción de Derechos Humanos: Publicar información sobre las acciones y resultados relacionados con la defensa, promoción y protección de los derechos humanos;
+VII. Defensa y Promoción de Derechos Humanos: Publicar información sobre las acciones y resultados relacionados con la defensa, promoción y protección de los derechos humanos;
 
-Actas y Versiones Estenográficas: Mantener disponibles las actas y versiones estenográficas de las sesiones del Consejo Consultivo, así como las opiniones emitidas durante dichas sesiones;
+VIII. Actas y Versiones Estenográficas: Mantener disponibles las actas y versiones estenográficas de las sesiones del Consejo Consultivo, así como las opiniones emitidas durante dichas sesiones;
 
-Estudios y Publicaciones: Publicar los resultados de los estudios, publicaciones o investigaciones realizadas por la Comisión, asegurando que dicha información sea accesible a la ciudadanía;
+IX. Estudios y Publicaciones: Publicar los resultados de los estudios, publicaciones o investigaciones realizadas por la Comisión, asegurando que dicha información sea accesible a la ciudadanía;
 
-Programas de Prevención y Promoción: Detallar los programas de prevención y promoción en materia de derechos humanos que se estén implementando;
+X. Programas de Prevención y Promoción: Detallar los programas de prevención y promoción en materia de derechos humanos que se estén implementando;
 
-Estado de Derechos Humanos en el Sistema Penitenciario: Publicar el estado de los derechos humanos en el sistema penitenciario y de readaptación social de la Ciudad, ofreciendo un panorama actual de la situación;
+XI. Estado de Derechos Humanos en el Sistema Penitenciario: Publicar el estado de los derechos humanos en el sistema penitenciario y de readaptación social de la Ciudad, ofreciendo un panorama actual de la situación;
 
-Evaluación de Igualdad de Género: Informar sobre el seguimiento, la evaluación y el monitoreo en materia de igualdad entre mujeres y hombres, asegurando la transparencia en los progresos alcanzados;
+XII. Evaluación de Igualdad de Género: Informar sobre el seguimiento, la evaluación y el monitoreo en materia de igualdad entre mujeres y hombres, asegurando la transparencia en los progresos alcanzados;
 
-Acciones de Coordinación: Detallar los programas y acciones de coordinación con las dependencias competentes, orientadas a impulsar el cumplimiento de los tratados internacionales de los que el Estado mexicano es parte en materia de derechos humanos; y,
+XIII. Acciones de Coordinación: Detallar los programas y acciones de coordinación con las dependencias competentes, orientadas a impulsar el cumplimiento de los tratados internacionales de los que el Estado mexicano es parte en materia de derechos humanos; y,
 
-Lineamientos Generales de Actuación: Publicar los lineamientos generales de la Comisión, incluyendo recomendaciones relacionadas con su ámbito de competencia.
+XIV. Lineamientos Generales de Actuación: Publicar los lineamientos generales de la Comisión, incluyendo recomendaciones relacionadas con su ámbito de competencia.
 
 ##### Sección Octava · De la autoridad garante local
 
@@ -1393,15 +1393,15 @@ Lineamientos Generales de Actuación: Publicar los lineamientos generales de la 
 
 Además de lo señalado, la autoridad garante local deberá poner a disposición del público y actualizar de forma continua la siguiente información:
 
-Relación de Resoluciones: Publicar la relación de observaciones y resoluciones emitidas, incluyendo el seguimiento a cada una de ellas. Se deberán incluir las respuestas entregadas por los sujetos obligados a las personas solicitantes en cumplimiento de las mismas;
+I. Relación de Resoluciones: Publicar la relación de observaciones y resoluciones emitidas, incluyendo el seguimiento a cada una de ellas. Se deberán incluir las respuestas entregadas por los sujetos obligados a las personas solicitantes en cumplimiento de las mismas;
 
-Criterios Orientadores: Difundir los criterios orientadores que deriven de sus resoluciones, ofreciendo claridad sobre los fundamentos que sustenten sus decisiones;
+II. Criterios Orientadores: Difundir los criterios orientadores que deriven de sus resoluciones, ofreciendo claridad sobre los fundamentos que sustenten sus decisiones;
 
-Resultados de Evaluaciones de Cumplimiento: Informar los resultados de la evaluación que, en su caso, se realice sobre el cumplimiento de la presente Ley por parte de los sujetos obligados, proporcionando así una herramienta para la rendición de cuentas;
+III. Resultados de Evaluaciones de Cumplimiento: Informar los resultados de la evaluación que, en su caso, se realice sobre el cumplimiento de la presente Ley por parte de los sujetos obligados, proporcionando así una herramienta para la rendición de cuentas;
 
-Versión pública de las sentencias y resoluciones Judiciales: Publicar, cuando sea aplicable, las versiones públicas de las sentencias, las ejecutorias o las suspensiones judiciales que existan en contra de sus resoluciones;
+IV. Versión pública de las sentencias y resoluciones Judiciales: Publicar, cuando sea aplicable, las versiones públicas de las sentencias, las ejecutorias o las suspensiones judiciales que existan en contra de sus resoluciones;
 
-Quejas, Denuncias y Recursos de Revisión: Publicar el número de quejas, denuncias y recursos de revisión dirigidos a cada uno de los sujetos obligados, proporcionando una visión clara sobre la interacción de la ciudadanía con las entidades.
+V. Quejas, Denuncias y Recursos de Revisión: Publicar el número de quejas, denuncias y recursos de revisión dirigidos a cada uno de los sujetos obligados, proporcionando una visión clara sobre la interacción de la ciudadanía con las entidades.
 
 ##### Sección Novena · Fiscalía General de Justicia de la Ciudad de México
 
@@ -1409,25 +1409,25 @@ Quejas, Denuncias y Recursos de Revisión: Publicar el número de quejas, denunc
 
 Además de lo señalado en las obligaciones de transparencia comunes, la Fiscalía General de Justicia de la Ciudad de México deberá mantener actualizada, para consulta directa como en sus respectivos sitios de Internet, la información relacionada con los siguientes temas, documentos y políticas, de acuerdo con sus funciones:
 
-Estadísticas e índices delictivos, así como los indicadores de la procuración de justicia;
+I. Estadísticas e índices delictivos, así como los indicadores de la procuración de justicia;
 
-En materia de investigación de los delitos, estadísticas sobre el número de averiguaciones previas o carpetas de investigación:
+II. En materia de investigación de los delitos, estadísticas sobre el número de averiguaciones previas o carpetas de investigación:
 
-En su caso las que fueron desestimadas;
+a. En su caso las que fueron desestimadas;
 
-En cuántas se ejerció acción penal;
+b. En cuántas se ejerció acción penal;
 
-En cuántas se propuso el no ejercicio de la acción penal;
+c. En cuántas se propuso el no ejercicio de la acción penal;
 
-En cuántas se aplicaron los criterios de oportunidad;
+d. En cuántas se aplicaron los criterios de oportunidad;
 
-En cuántas se propuso la reserva o el archivo temporal; y
+e. En cuántas se propuso la reserva o el archivo temporal; y
 
-Además de las órdenes de aprehensión, de comparecencia, presentación y cateo;
+f. Además de las órdenes de aprehensión, de comparecencia, presentación y cateo;
 
-La estadística desagregada de procesos, denuncias e investigaciones relacionadas a las conductas consideradas como delitos en materia de justicia para adolescentes; y,
+III. La estadística desagregada de procesos, denuncias e investigaciones relacionadas a las conductas consideradas como delitos en materia de justicia para adolescentes; y,
 
-La estadística relativa a la solución de controversias realizadas a través de los mecanismos alternativos de solución de controversias en materia penal, desagregada por medios de mediación, conciliación y junta restaurativa.
+IV. La estadística relativa a la solución de controversias realizadas a través de los mecanismos alternativos de solución de controversias en materia penal, desagregada por medios de mediación, conciliación y junta restaurativa.
 
 ##### Sección Décima · De la Universidad Autónoma de la Ciudad de México
 
@@ -1435,31 +1435,31 @@ La estadística relativa a la solución de controversias realizadas a través de
 
 Además de lo señalado en las obligaciones de transparencia comunes, la Universidad Autónoma de la Ciudad de México, deberá poner a disposición del público y actualizar la siguiente información:
 
-Los planes y programas de estudio según el sistema que ofrecen, ya sea escolarizado o abierto, con las áreas de conocimiento, el perfil profesional de quien cursa el plan de estudios, la duración del programa con las asignaturas por semestre, su valor en créditos y una descripción sintética para cada una de ellas;
+I. Los planes y programas de estudio según el sistema que ofrecen, ya sea escolarizado o abierto, con las áreas de conocimiento, el perfil profesional de quien cursa el plan de estudios, la duración del programa con las asignaturas por semestre, su valor en créditos y una descripción sintética para cada una de ellas;
 
-Toda la información relacionada con sus procedimientos de admisión;
+II. Toda la información relacionada con sus procedimientos de admisión;
 
-Los indicadores de resultados en las evaluaciones al desempeño de la planta académica y administrativa;
+III. Los indicadores de resultados en las evaluaciones al desempeño de la planta académica y administrativa;
 
-Una lista de los profesores con licencia o en año sabático;
+IV. Una lista de los profesores con licencia o en año sabático;
 
-Toda la información relacionada con sus procedimientos administrativos;
+V. Toda la información relacionada con sus procedimientos administrativos;
 
-La remuneración de los profesores, incluyendo los estímulos al desempeño, nivel y monto;
+VI. La remuneración de los profesores, incluyendo los estímulos al desempeño, nivel y monto;
 
-El listado de las becas y apoyos que otorgan, así como los procedimientos y requisitos para obtenerlos;
+VII. El listado de las becas y apoyos que otorgan, así como los procedimientos y requisitos para obtenerlos;
 
-Las convocatorias de los concursos de oposición;
+VIII. Las convocatorias de los concursos de oposición;
 
-La información relativa a los procesos de selección de los consejos;
+IX. La información relativa a los procesos de selección de los consejos;
 
-Resultado de las evaluaciones del cuerpo docente;
+X. Resultado de las evaluaciones del cuerpo docente;
 
-El listado de instituciones incorporadas y requisitos de incorporación;
+XI. El listado de instituciones incorporadas y requisitos de incorporación;
 
-El número de estudiantes que egresan por ciclo escolar o por plantel; y
+XII. El número de estudiantes que egresan por ciclo escolar o por plantel; y
 
-El calendario del ciclo escolar.
+XIII. El calendario del ciclo escolar.
 
 ##### Sección Décima · Primera
 
@@ -1467,31 +1467,31 @@ El calendario del ciclo escolar.
 
 Además de lo señalado en las obligaciones de transparencia comunes, los Fideicomisos, Fondos Públicos, mandatos o cualquier contrato análogo, deberán poner a disposición del público para consulta directa y en los respectivos sitios de Internet, además de mantener actualizada y accesible, en lo que resulte aplicable a cada contrato, la siguiente información:
 
-El nombre de la persona servidora pública y de la persona física o moral que represente al fideicomitente, al fiduciario y al fideicomisario;
+I. El nombre de la persona servidora pública y de la persona física o moral que represente al fideicomitente, al fiduciario y al fideicomisario;
 
-La unidad administrativa responsable del fideicomiso;
+II. La unidad administrativa responsable del fideicomiso;
 
-El monto total, el uso y destino del patrimonio fideicomitido, distinguiendo las aportaciones públicas y fuente de los recursos, los subsidios, donaciones, transferencias, excedentes, inversiones realizadas y aportaciones o subvenciones que reciban;
+III. El monto total, el uso y destino del patrimonio fideicomitido, distinguiendo las aportaciones públicas y fuente de los recursos, los subsidios, donaciones, transferencias, excedentes, inversiones realizadas y aportaciones o subvenciones que reciban;
 
-El saldo total al cierre del ejercicio fiscal, sin perjuicio de los demás informes que deban presentarse en los términos de las disposiciones aplicables;
+IV. El saldo total al cierre del ejercicio fiscal, sin perjuicio de los demás informes que deban presentarse en los términos de las disposiciones aplicables;
 
-Las modificaciones que, en su caso, sufran los contratos o decretos de constitución del fideicomiso o del fondo público;
+V. Las modificaciones que, en su caso, sufran los contratos o decretos de constitución del fideicomiso o del fondo público;
 
-El padrón de beneficiarios, en su caso;
+VI. El padrón de beneficiarios, en su caso;
 
-Causas por las que, en su caso, se inicie el proceso de constitución o extinción del fideicomiso o fondo público, especificando, de manera detallada, los recursos financieros destinados para tal efecto;
+VII. Causas por las que, en su caso, se inicie el proceso de constitución o extinción del fideicomiso o fondo público, especificando, de manera detallada, los recursos financieros destinados para tal efecto;
 
-Los contratos de obras, adquisiciones y servicios que involucren recursos públicos del fideicomiso, así como los honorarios derivados de los servicios y operaciones que realice la institución de crédito o la fiduciaria;
+VIII. Los contratos de obras, adquisiciones y servicios que involucren recursos públicos del fideicomiso, así como los honorarios derivados de los servicios y operaciones que realice la institución de crédito o la fiduciaria;
 
-Reglas de operación y cualquier otra normatividad interna del fideicomiso o fondo público, con independencia de su denominación, sea o no publicada en la Gaceta Oficial de la Ciudad;
+IX. Reglas de operación y cualquier otra normatividad interna del fideicomiso o fondo público, con independencia de su denominación, sea o no publicada en la Gaceta Oficial de la Ciudad;
 
-Impacto social derivado del cumplimiento de las acciones que realiza el fideicomiso o fondo público;
+X. Impacto social derivado del cumplimiento de las acciones que realiza el fideicomiso o fondo público;
 
-Actas de los comités técnicos y otros órganos colegiados con funciones directivas en el fideicomiso o fondo público, cualquiera que sea su denominación;
+XI. Actas de los comités técnicos y otros órganos colegiados con funciones directivas en el fideicomiso o fondo público, cualquiera que sea su denominación;
 
-Indicadores de Gestión del fideicomiso o fondo público y los resultados de su aplicación anual; y
+XII. Indicadores de Gestión del fideicomiso o fondo público y los resultados de su aplicación anual; y
 
-Monto total de remanentes de un ejercicio fiscal a otro.
+XIII. Monto total de remanentes de un ejercicio fiscal a otro.
 
 ###### Artículo 79.
 
@@ -1503,15 +1503,15 @@ En relación con contratos de mandato y otros actos jurídicos por virtud de los
 
 La autoridad garante correspondiente determinará dentro de sus competencias, los casos en que se deban cumplir con las obligaciones de transparencia y acceso a la información señaladas en la legislación de la materia, directamente o a través de los sujetos obligados a las personas físicas o morales que:
 
-Reciban o ejerzan recursos públicos;
+I. Reciban o ejerzan recursos públicos;
 
-Reciban un ingreso local que sea preponderante dentro de su presupuesto, o bien, subsidios, condonaciones o reducciones fiscales;
+II. Reciban un ingreso local que sea preponderante dentro de su presupuesto, o bien, subsidios, condonaciones o reducciones fiscales;
 
-Actúen como un ente de autoridad o realicen una actividad de interés público;
+III. Actúen como un ente de autoridad o realicen una actividad de interés público;
 
-Sean sujetos a permisos, concesiones o licencias; y
+IV. Sean sujetos a permisos, concesiones o licencias; y
 
-Cuenten con algún permiso de uso o explotación de bienes públicos, ya sea directamente o de forma subordinada.
+V. Cuenten con algún permiso de uso o explotación de bienes públicos, ya sea directamente o de forma subordinada.
 
 Los sujetos obligados deberán enviar a la autoridad garante correspondiente un listado trimestral de las personas físicas o morales a las que se les han asignado recursos públicos, o que se encuentren en cualquiera de los supuestos mencionados.
 
@@ -1523,11 +1523,11 @@ Para resolver sobre el cumplimiento de las obligaciones mencionadas anteriorment
 
 Para determinar la información que deberán hacer pública las personas físicas o morales que reciben y ejercen recursos públicos o realizan actos de autoridad, las autoridades garantes deberán:
 
-Solicitar a las personas físicas o morales que remitan el listado de información que consideren de interés público;
+I. Solicitar a las personas físicas o morales que remitan el listado de información que consideren de interés público;
 
-Revisar el listado que remitió la persona física o moral en la medida en que reciban y ejerzan recursos o realicen actos de autoridad que la normatividad aplicable le otorgue, y
+II. Revisar el listado que remitió la persona física o moral en la medida en que reciban y ejerzan recursos o realicen actos de autoridad que la normatividad aplicable le otorgue, y
 
-Determinar las obligaciones de transparencia que deben cumplir y los plazos para ello.
+III. Determinar las obligaciones de transparencia que deben cumplir y los plazos para ello.
 
 ###### Artículo 82.
 
@@ -1537,31 +1537,31 @@ Los resultados de las convocatorias a concurso o licitación de obras públicas,
 
 Tratándose de concesiones, permisos, licencias o autorizaciones a particulares, la información deberá precisar:
 
-Nombre o razón social de quien sea titular de la concesión, permiso o licencia;
+I. Nombre o razón social de quien sea titular de la concesión, permiso o licencia;
 
-Concepto de la concesión, autorización o permiso otorgado; y,
+II. Concepto de la concesión, autorización o permiso otorgado; y,
 
-Vigencia de la concesión, permiso o licencia, incluyendo las fechas correspondientes.
+III. Vigencia de la concesión, permiso o licencia, incluyendo las fechas correspondientes.
 
 ###### Artículo 84.
 
 Toda información que brinden los sujetos obligados, respecto a la ejecución de obra pública por invitación restringida, deberá precisar:
 
-Tipo de obra ejecutada;
+I. Tipo de obra ejecutada;
 
-Ubicación de la obra especificando la dirección y área geográfica;
+II. Ubicación de la obra especificando la dirección y área geográfica;
 
-Plazo de ejecución, indicando el tiempo estipulado para la finalización del proyecto;
+III. Plazo de ejecución, indicando el tiempo estipulado para la finalización del proyecto;
 
-Monto del contrato, especificando tanto el monto original como el monto final;
+IV. Monto del contrato, especificando tanto el monto original como el monto final;
 
-Número de beneficiados, indicando cuántas personas se verán favorecidas por la obra;
+V. Número de beneficiados, indicando cuántas personas se verán favorecidas por la obra;
 
-Identificación del sujeto obligado que actúa como ordenador y responsable de la obra;
+VI. Identificación del sujeto obligado que actúa como ordenador y responsable de la obra;
 
-Nombre del proveedor o contratista, o de la persona física o moral con quien se haya celebrado el contrato; y,
+VII. Nombre del proveedor o contratista, o de la persona física o moral con quien se haya celebrado el contrato; y,
 
-Mecanismos de vigilancia y supervisión que se implementarán durante la ejecución de la obra, asegurando que existan mecanismos claros de control incluyendo en su caso, estudios de impacto ambiental, sísmico y de protección civil;
+VIII. Mecanismos de vigilancia y supervisión que se implementarán durante la ejecución de la obra, asegurando que existan mecanismos claros de control incluyendo en su caso, estudios de impacto ambiental, sísmico y de protección civil;
 
 ###### Artículo 85.
 
@@ -1579,19 +1579,19 @@ La autoridad garante local establecerá criterios que permitan homologar la pres
 
 Con el fin de garantizar que la información pública que recibe cualquier persona sea la versión más actualizada y accesible, los sujetos obligados deberán:
 
-Difundir, dentro del primer mes de cada año, un calendario de actualización correspondiente a cada tipo de información que publican. Este calendario deberá incluir:
+I. Difundir, dentro del primer mes de cada año, un calendario de actualización correspondiente a cada tipo de información que publican. Este calendario deberá incluir:
 
-El detalle de la información específica que se actualizará;
+a. El detalle de la información específica que se actualizará;
 
-La fecha límite de actualización para cada contenido; y
+b. La fecha límite de actualización para cada contenido; y
 
-El área responsable de mantener cada tipo de información;
+c. El área responsable de mantener cada tipo de información;
 
-Establecer un protocolo de revisión que garantice que todas las piezas de información sean revisadas y actualizadas al menos una vez cada tres meses, asegurando que la información publicada refleja la actualidad de los datos y documentos;
+II. Establecer un protocolo de revisión que garantice que todas las piezas de información sean revisadas y actualizadas al menos una vez cada tres meses, asegurando que la información publicada refleja la actualidad de los datos y documentos;
 
-Incluir un sistema de alertas automáticas en sus portales de transparencia, de forma que los usuarios puedan suscribirse para recibir notificaciones sobre actualizaciones específicas, facilitando así el acceso a la información más reciente;
+III. Incluir un sistema de alertas automáticas en sus portales de transparencia, de forma que los usuarios puedan suscribirse para recibir notificaciones sobre actualizaciones específicas, facilitando así el acceso a la información más reciente;
 
-Implementar un mecanismo de retroalimentación, que permita a las personas usuarias informar sobre inconsistencias o datos desactualizados en la información publicada. Esta retroalimentación deberá ser considerada para fortalecer los procesos de actualización.
+IV. Implementar un mecanismo de retroalimentación, que permita a las personas usuarias informar sobre inconsistencias o datos desactualizados en la información publicada. Esta retroalimentación deberá ser considerada para fortalecer los procesos de actualización.
 
 #### Capítulo IV · De la Verificación de las Obligaciones de Transparencia
 
@@ -1629,19 +1629,19 @@ De toda diligencia de verificación se levantará un acta circunstanciada, en pr
 
 La verificación que realice la autoridad garante correspondiente en el ámbito de sus competencias se sujetará a lo siguiente:
 
-Constatar que la información esté completa, publicada y actualizada en tiempo y forma;
+I. Constatar que la información esté completa, publicada y actualizada en tiempo y forma;
 
-Emitir un dictamen en el que podrán determinar que el sujeto obligado se ajusta o no a lo establecido por esta Ley y demás disposiciones. En caso de incumplir, se formularán los requerimientos que procedan a efecto de que el sujeto obligado subsane las inconsistencias detectadas dentro de un plazo no mayor a quince días;
+II. Emitir un dictamen en el que podrán determinar que el sujeto obligado se ajusta o no a lo establecido por esta Ley y demás disposiciones. En caso de incumplir, se formularán los requerimientos que procedan a efecto de que el sujeto obligado subsane las inconsistencias detectadas dentro de un plazo no mayor a quince días;
 
-Constatar que los comités y unidades de transparencia de los sujetos obligados cuenten con las condiciones mínimas de operación para asegurar el cumplimiento de sus funciones y obligaciones establecidas en esta Ley;
+III. Constatar que los comités y unidades de transparencia de los sujetos obligados cuenten con las condiciones mínimas de operación para asegurar el cumplimiento de sus funciones y obligaciones establecidas en esta Ley;
 
-Verificar la forma en que operan los Comités y Unidades de Transparencia y los sujetos obligados en cuanto a las funciones y obligaciones establecidas en esta Ley;
+IV. Verificar la forma en que operan los Comités y Unidades de Transparencia y los sujetos obligados en cuanto a las funciones y obligaciones establecidas en esta Ley;
 
-El sujeto obligado deberá informar a la autoridad garante correspondiente sobre el cumplimento (sic) de los requerimientos del dictamen;
+V. El sujeto obligado deberá informar a la autoridad garante correspondiente sobre el cumplimento (sic) de los requerimientos del dictamen;
 
-La autoridad garante local verificará el cumplimiento a la resolución una vez transcurrido el plazo y si consideran que se dio cumplimiento a los requerimientos del dictamen, se emitirá un acuerdo de cumplimiento; y,
+VI. La autoridad garante local verificará el cumplimiento a la resolución una vez transcurrido el plazo y si consideran que se dio cumplimiento a los requerimientos del dictamen, se emitirá un acuerdo de cumplimiento; y,
 
-La autoridad garante local publicará el listado de las resoluciones que han sido incumplidas por los sujetos obligados.
+VII. La autoridad garante local publicará el listado de las resoluciones que han sido incumplidas por los sujetos obligados.
 
 La autoridad garante local podrá solicitar los informes complementarios al sujeto obligado que requiera para allegarse de los elementos de juicio que considere necesarios para llevar a cabo la verificación.
 
@@ -1663,39 +1663,39 @@ Las denuncias presentadas podrán realizarse en cualquier momento, de conformida
 
 El procedimiento de la denuncia se integra por las siguientes etapas:
 
-Presentación de la denuncia ante la autoridad garante correspondiente;
+I. Presentación de la denuncia ante la autoridad garante correspondiente;
 
-Solicitud de un informe al sujeto obligado realizado por la autoridad garante correspondiente;
+II. Solicitud de un informe al sujeto obligado realizado por la autoridad garante correspondiente;
 
-Resolución de la denuncia; y,
+III. Resolución de la denuncia; y,
 
-Procedimiento de verificación del cumplimiento de la resolución, en caso de resultar fundada o parcialmente fundada.
+IV. Procedimiento de verificación del cumplimiento de la resolución, en caso de resultar fundada o parcialmente fundada.
 
 ###### Artículo 97.
 
 La denuncia por incumplimiento a las obligaciones de transparencia deberá cumplir, al menos, los siguientes requisitos:
 
-Nombre del sujeto obligado denunciado;
+I. Nombre del sujeto obligado denunciado;
 
-Descripción clara y precisa del incumplimiento denunciado;
+II. Descripción clara y precisa del incumplimiento denunciado;
 
-La persona denunciante podrá adjuntar los medios de prueba que estime necesarios para respaldar el incumplimiento denunciado;
+III. La persona denunciante podrá adjuntar los medios de prueba que estime necesarios para respaldar el incumplimiento denunciado;
 
-En caso de que la denuncia se presente por escrito, la persona denunciante deberá señalar el domicilio en la jurisdicción que corresponda o la dirección de correo electrónico para recibir notificaciones. En caso de que la denuncia se presente por medios electrónicos, se entenderá que se acepta que las notificaciones se efectúen por el mismo medio. En caso de que no se señale domicilio o dirección de correo electrónico o se señale un domicilio fuera de la jurisdicción respectiva, las notificaciones, aún las de carácter personal, se practicarán a través de los estrados físicos de la autoridad garante correspondiente; y,
+IV. En caso de que la denuncia se presente por escrito, la persona denunciante deberá señalar el domicilio en la jurisdicción que corresponda o la dirección de correo electrónico para recibir notificaciones. En caso de que la denuncia se presente por medios electrónicos, se entenderá que se acepta que las notificaciones se efectúen por el mismo medio. En caso de que no se señale domicilio o dirección de correo electrónico o se señale un domicilio fuera de la jurisdicción respectiva, las notificaciones, aún las de carácter personal, se practicarán a través de los estrados físicos de la autoridad garante correspondiente; y,
 
-Opcionalmente, el nombre de la persona denunciante y su perfil, únicamente para propósitos estadísticos. En ningún caso el dato sobre el nombre y el perfil podrán ser un requisito para la procedencia y trámite de la denuncia.
+V. Opcionalmente, el nombre de la persona denunciante y su perfil, únicamente para propósitos estadísticos. En ningún caso el dato sobre el nombre y el perfil podrán ser un requisito para la procedencia y trámite de la denuncia.
 
 ###### Artículo 98.
 
 La denuncia podrá presentarse de la forma siguiente:
 
-Por medio electrónico:
+I. Por medio electrónico:
 
-A través de la Plataforma Nacional; o,
+a. A través de la Plataforma Nacional; o,
 
-Por correo electrónico, dirigido a la dirección electrónica que al efecto se establezca; y,
+b. Por correo electrónico, dirigido a la dirección electrónica que al efecto se establezca; y,
 
-Por escrito, presentado físicamente, ante la Unidad de Transparencia de la Autoridad Garante según corresponda.
+II. Por escrito, presentado físicamente, ante la Unidad de Transparencia de la Autoridad Garante según corresponda.
 
 ###### Artículo 99.
 
@@ -1709,9 +1709,9 @@ La Autoridad Garante Local y las autoridades garantes, en el ámbito de su compe
 
 La Autoridad Garante Local y las autoridades garantes podrán prevenir a la persona denunciante dentro del plazo de tres días contados a partir del día hábil siguiente al de su recepción, para que en el plazo de tres días subsane lo siguiente:
 
-En su caso, señale el sujeto obligado materia de la denuncia, o
+I. En su caso, señale el sujeto obligado materia de la denuncia, o
 
-Aclare o precise alguno de los requisitos o motivos de la denuncia.
+II. Aclare o precise alguno de los requisitos o motivos de la denuncia.
 
 En el caso de que no se desahogue la prevención en el periodo establecido para tal efecto en este artículo, deberá desecharse la denuncia, dejando a salvo los derechos de la persona denunciante para volver a presentar la misma.
 
@@ -1777,11 +1777,11 @@ Las personas titulares de las Áreas de los sujetos obligados serán responsable
 
 La clasificación de la información se llevará a cabo en los siguientes momentos:
 
-Al recibir una solicitud de acceso a la información;
+I. Al recibir una solicitud de acceso a la información;
 
-Cuando se determine mediante resolución de autoridad competente;
+II. Cuando se determine mediante resolución de autoridad competente;
 
-Al generarse versiones públicas para cumplir con las obligaciones de transparencia establecidas en esta Ley.
+III. Al generarse versiones públicas para cumplir con las obligaciones de transparencia establecidas en esta Ley.
 
 ###### Artículo 110.
 
@@ -1817,13 +1817,13 @@ En las versiones públicas, no podrá omitirse información que constituya oblig
 
 En aquellos casos en los que sea necesario aplicar una prueba de interés público, deberá realizarse lo siguiente:
 
-Una evaluación de que la divulgación de la información clasificada no cause un perjuicio a un derecho legítimamente protegido;
+I. Una evaluación de que la divulgación de la información clasificada no cause un perjuicio a un derecho legítimamente protegido;
 
-Que sea idónea para satisfacer en alguna medida el interés público;
+II. Que sea idónea para satisfacer en alguna medida el interés público;
 
-Que no existan medidas alternativas igualmente idóneas para lograr dicho fin, pero menos lesivas; y,
+III. Que no existan medidas alternativas igualmente idóneas para lograr dicho fin, pero menos lesivas; y,
 
-Que el grado de realización del fin perseguido sea mayor al grado de afectación provocado por la divulgación de la información.
+IV. Que el grado de realización del fin perseguido sea mayor al grado de afectación provocado por la divulgación de la información.
 
 #### Capítulo II · De la Información Reservada
 
@@ -1831,31 +1831,31 @@ Que el grado de realización del fin perseguido sea mayor al grado de afectació
 
 Como información reservada podrá clasificarse aquella cuya publicación que:
 
-Comprometa la seguridad pública o la paz social;
+I. Comprometa la seguridad pública o la paz social;
 
-Pueda menoscabar la conducción de las negociaciones y relaciones internacionales;
+II. Pueda menoscabar la conducción de las negociaciones y relaciones internacionales;
 
-Se entregue al Estado mexicano expresamente con ese carácter o el de confidencial por otro u otros sujetos de derecho internacional, excepto cuando se trate de violaciones graves de derechos humanos o delitos de lesa humanidad de conformidad con el derecho internacional;
+III. Se entregue al Estado mexicano expresamente con ese carácter o el de confidencial por otro u otros sujetos de derecho internacional, excepto cuando se trate de violaciones graves de derechos humanos o delitos de lesa humanidad de conformidad con el derecho internacional;
 
-Pueda afectar la efectividad de las medidas adoptadas en relación con las políticas en materia monetaria, cambiaria o del sistema financiero o pueda poner en riesgo la estabilidad de las instituciones financieras;
+IV. Pueda afectar la efectividad de las medidas adoptadas en relación con las políticas en materia monetaria, cambiaria o del sistema financiero o pueda poner en riesgo la estabilidad de las instituciones financieras;
 
-Pueda poner en riesgo la vida, seguridad o salud de una persona física;
+V. Pueda poner en riesgo la vida, seguridad o salud de una persona física;
 
-Obstruya las actividades de verificación, inspección y auditoría relativas al cumplimiento de las leyes o afecte la recaudación de contribuciones;
+VI. Obstruya las actividades de verificación, inspección y auditoría relativas al cumplimiento de las leyes o afecte la recaudación de contribuciones;
 
-Pueda causar daño u obstruya la prevención o persecución de los delitos, altere el proceso de investigación de las carpetas de investigación, afecte o vulnere la conducción o los derechos del debido proceso en tanto no hayan quedado firmes o afecte la administración de justicia o la seguridad de una persona denunciante, querellante o testigo, así como de sus familias, en los términos de las disposiciones jurídicas aplicables;
+VII. Pueda causar daño u obstruya la prevención o persecución de los delitos, altere el proceso de investigación de las carpetas de investigación, afecte o vulnere la conducción o los derechos del debido proceso en tanto no hayan quedado firmes o afecte la administración de justicia o la seguridad de una persona denunciante, querellante o testigo, así como de sus familias, en los términos de las disposiciones jurídicas aplicables;
 
-La que contenga las opiniones, recomendaciones o puntos de vista que formen parte del proceso deliberativo de las personas servidoras públicas, hasta en tanto no sea adoptada la decisión definitiva, la cual deberá estar documentada;
+VIII. La que contenga las opiniones, recomendaciones o puntos de vista que formen parte del proceso deliberativo de las personas servidoras públicas, hasta en tanto no sea adoptada la decisión definitiva, la cual deberá estar documentada;
 
-Obstruya los procedimientos para fincar responsabilidad a las personas servidoras públicas, en tanto la resolución administrativa no haya causado estado;
+IX. Obstruya los procedimientos para fincar responsabilidad a las personas servidoras públicas, en tanto la resolución administrativa no haya causado estado;
 
-Afecte los derechos del debido proceso;
+X. Afecte los derechos del debido proceso;
 
-Afecte o vulnere la conducción de los expedientes judiciales o de los procedimientos administrativos seguidos en forma de juicio, dentro de estos últimos debe considerarse que se incluye a denuncias, inconformidades, responsabilidades administrativas y resarcitorias o afecte la administración de justicia o la seguridad de una persona denunciante, querellante o testigo, así como sus familias, en los términos de las disposiciones jurídicas aplicables en tanto no hayan causado estado;
+XI. Afecte o vulnere la conducción de los expedientes judiciales o de los procedimientos administrativos seguidos en forma de juicio, dentro de estos últimos debe considerarse que se incluye a denuncias, inconformidades, responsabilidades administrativas y resarcitorias o afecte la administración de justicia o la seguridad de una persona denunciante, querellante o testigo, así como sus familias, en los términos de las disposiciones jurídicas aplicables en tanto no hayan causado estado;
 
-Cuando se trate de información sobre estudios y proyectos cuya divulgación pueda causar daños al interés del Estado o suponga un riesgo para su realización, siempre que esté directamente relacionado con procesos o procedimientos administrativos o judiciales que no hayan quedado firmes;
+XII. Cuando se trate de información sobre estudios y proyectos cuya divulgación pueda causar daños al interés del Estado o suponga un riesgo para su realización, siempre que esté directamente relacionado con procesos o procedimientos administrativos o judiciales que no hayan quedado firmes;
 
-Las que por disposición expresa de una ley tengan tal carácter, siempre que sean acordes con las bases, principios y disposiciones establecidos en esta Ley y no la contravengan; así como las previstas en tratados internacionales.
+XIII. Las que por disposición expresa de una ley tengan tal carácter, siempre que sean acordes con las bases, principios y disposiciones establecidos en esta Ley y no la contravengan; así como las previstas en tratados internacionales.
 
 ###### Artículo 119.
 
@@ -1865,17 +1865,17 @@ Las causales de reserva previstas en el artículo anterior se deberán fundar y 
 
 La información será clasificada como reservada únicamente cuando su divulgación pueda causar un daño significativo a los intereses protegidos por esta Ley, previa aplicación de la prueba de daño e interés público, de acuerdo con lo que establece la legislación vigente y bajo las siguientes reglas:
 
-Coherencia legal: Cualquier clasificación de información debe estar alineada con los principios y reglas establecidos en la ley. En ningún caso se permitirá que estos supuestos de reserva contradigan lo que la Ley establece;
+I. Coherencia legal: Cualquier clasificación de información debe estar alineada con los principios y reglas establecidos en la ley. En ningún caso se permitirá que estos supuestos de reserva contradigan lo que la Ley establece;
 
-Responsabilidad de los titulares: Las personas responsables de cada área dentro de las entidades deben proponer cómo clasificar la información al Comité de Transparencia, siguiendo lo que indica la Ley y las normativas correspondientes;
+II. Responsabilidad de los titulares: Las personas responsables de cada área dentro de las entidades deben proponer cómo clasificar la información al Comité de Transparencia, siguiendo lo que indica la Ley y las normativas correspondientes;
 
-Aplicación restrictiva: La clasificación de información debe ser hecha de manera limitada y cuidadosa. Las entidades deben demostrar las excepciones al derecho de acceso a la información según lo establecido en la Ley, evitando expandir los supuestos de reserva más allá de lo que la Ley permite;
+III. Aplicación restrictiva: La clasificación de información debe ser hecha de manera limitada y cuidadosa. Las entidades deben demostrar las excepciones al derecho de acceso a la información según lo establecido en la Ley, evitando expandir los supuestos de reserva más allá de lo que la Ley permite;
 
-Prohibición de acuerdos generales limitantes: No se permite emitir acuerdos que clasifiquen documentos de forma general o específica como reservados. Igualmente, no se puede clasificar información antes de responder a una solicitud de acceso a la información;
+IV. Prohibición de acuerdos generales limitantes: No se permite emitir acuerdos que clasifiquen documentos de forma general o específica como reservados. Igualmente, no se puede clasificar información antes de responder a una solicitud de acceso a la información;
 
-Clasificación parcial o total: La clasificación de la información puede ser total o parcial, dependiendo del contenido del documento. Esta clasificación debe ajustarse a los criterios definidos en la Ley sobre información clasificada; y,
+V. Clasificación parcial o total: La clasificación de la información puede ser total o parcial, dependiendo del contenido del documento. Esta clasificación debe ajustarse a los criterios definidos en la Ley sobre información clasificada; y,
 
-Análisis de caso por caso: La decisión de clasificar la información como reservada se debe basar en un análisis individual de cada caso, utilizando la prueba de daño, que evalúa las posibles consecuencias de hacer pública la información.
+VI. Análisis de caso por caso: La decisión de clasificar la información como reservada se debe basar en un análisis individual de cada caso, utilizando la prueba de daño, que evalúa las posibles consecuencias de hacer pública la información.
 
 ###### Artículo 121.
 
@@ -1885,11 +1885,11 @@ La carga de la prueba para justificar toda negativa de acceso a la información,
 
 Los documentos clasificados como reservados se convertirán en públicos cuando:
 
-Se extingan las causas que dieron origen a su clasificación;
+I. Se extingan las causas que dieron origen a su clasificación;
 
-Expire el plazo de clasificación;
+II. Expire el plazo de clasificación;
 
-Exista una resolución de autoridad competente que determine que prevalece una causa de interés público sobre la reserva de la información.
+III. Exista una resolución de autoridad competente que determine que prevalece una causa de interés público sobre la reserva de la información.
 
 Cuando la autoridad garante correspondiente revoque la clasificación de la información, el Comité de Transparencia hará pública la resolución correspondiente.
 
@@ -1907,23 +1907,23 @@ Cada área del sujeto obligado deberá elaborar un índice de los expedientes qu
 
 El índice deberá elaborarse de manera semestral y publicarse en formatos abiertos al día siguiente de su elaboración. Este índice deberá contener al menos con la siguiente información:
 
-El nombre del área que generó la información;
+I. El nombre del área que generó la información;
 
-Las características fundamentales de la información;
+II. Las características fundamentales de la información;
 
-El nombre del documento clasificado;
+III. El nombre del documento clasificado;
 
-La indicación de si la reserva es total o parcial;
+IV. La indicación de si la reserva es total o parcial;
 
-Las fechas de inicio y conclusión de la reserva;
+V. Las fechas de inicio y conclusión de la reserva;
 
-La justificación que sustenta la reserva;
+VI. La justificación que sustenta la reserva;
 
-El plazo durante el cual la información permanecerá reservada;
+VII. El plazo durante el cual la información permanecerá reservada;
 
-En caso de reservas parciales, las secciones del documento que están sujetas a reserva; y,
+VIII. En caso de reservas parciales, las secciones del documento que están sujetas a reserva; y,
 
-La indicación de si la reserva se encuentra en prórroga.
+IX. La indicación de si la reserva se encuentra en prórroga.
 
 En ningún caso el índice será considerado como información reservada.
 
@@ -1937,23 +1937,23 @@ Cuando se trate de información que se ajuste a las clasificaciones, el sujeto o
 
 En la prueba de daño, el sujeto obligado deberá demostrar que:
 
-La divulgación de la información representa un riesgo real, comprobable e identificable de causar un perjuicio significativo al interés público o a la seguridad nacional o la seguridad pública;
+I. La divulgación de la información representa un riesgo real, comprobable e identificable de causar un perjuicio significativo al interés público o a la seguridad nacional o la seguridad pública;
 
-El riesgo de perjuicio derivado de la divulgación supera el interés público general por el acceso a dicha información;
+II. El riesgo de perjuicio derivado de la divulgación supera el interés público general por el acceso a dicha información;
 
-La limitación impuesta es compatible con el principio de proporcionalidad y constituye el medio menos restrictivo disponible para evitar el perjuicio, y
+III. La limitación impuesta es compatible con el principio de proporcionalidad y constituye el medio menos restrictivo disponible para evitar el perjuicio, y
 
-Para la correcta aplicación de la prueba de daño, se deberán considerar los siguientes criterios:
+IV. Para la correcta aplicación de la prueba de daño, se deberán considerar los siguientes criterios:
 
-Daño real, demostrable y específico: Se debe acreditar que la divulgación de la información causará un daño concreto y no simplemente hipotético, lo que implica la necesidad de pruebas o evidencias que contemplen la naturaleza del daño previsto.
+a. Daño real, demostrable y específico: Se debe acreditar que la divulgación de la información causará un daño concreto y no simplemente hipotético, lo que implica la necesidad de pruebas o evidencias que contemplen la naturaleza del daño previsto.
 
-Nexo causal: Es fundamental establecer una relación clara y directa entre la divulgación de la información y el daño que se pretende evitar. Esta relación deberá ser explícita y debidamente fundamentada.
+b. Nexo causal: Es fundamental establecer una relación clara y directa entre la divulgación de la información y el daño que se pretende evitar. Esta relación deberá ser explícita y debidamente fundamentada.
 
-Ponderación de intereses: La autoridad competente deberá evaluar si el daño que se causaría con la divulgación es superior al beneficio de la transparencia y al interés público de acceder a la información. Este análisis debe ser riguroso y considerar todas las circunstancias relevantes.
+c. Ponderación de intereses: La autoridad competente deberá evaluar si el daño que se causaría con la divulgación es superior al beneficio de la transparencia y al interés público de acceder a la información. Este análisis debe ser riguroso y considerar todas las circunstancias relevantes.
 
-Medios menos restrictivos: Se requiere demostrar que la clasificación de la información como reservada es la medida menos restrictiva para evitar el daño identificado. Esto implica explorar y presentar alternativas que permitan la divulgación de información sin comprometer los intereses en cuestión.
+d. Medios menos restrictivos: Se requiere demostrar que la clasificación de la información como reservada es la medida menos restrictiva para evitar el daño identificado. Esto implica explorar y presentar alternativas que permitan la divulgación de información sin comprometer los intereses en cuestión.
 
-Fundamentación y motivación: Se deberá proporcionar una explicación detallada que incluya la base legal que respalda la decisión, así como los hechos o argumentos que la justifican.
+e. Fundamentación y motivación: Se deberá proporcionar una explicación detallada que incluya la base legal que respalda la decisión, así como los hechos o argumentos que la justifican.
 
 La carga de la prueba para acreditar que la clasificación supera la prueba de daño recae en todo momento sobre el sujeto obligado y no sobre la persona solicitante.
 
@@ -1967,9 +1967,9 @@ Queda prohibido clasificar información antes de su generación. La clasificaci�
 
 No podrá invocarse el carácter de reservado cuando:
 
-Se trate de violaciones graves de derechos humanos o delitos de lesa humanidad, o
+I. Se trate de violaciones graves de derechos humanos o delitos de lesa humanidad, o
 
-Se trate de información relacionada con actos de corrupción de acuerdo con las leyes aplicables.
+II. Se trate de información relacionada con actos de corrupción de acuerdo con las leyes aplicables.
 
 #### Capítulo III · De la Información Confidencial
 
@@ -1977,15 +1977,15 @@ Se trate de información relacionada con actos de corrupción de acuerdo con las
 
 Se considera información confidencial la siguiente:
 
-La que contiene datos personales de una persona física identificada o identificable;
+I. La que contiene datos personales de una persona física identificada o identificable;
 
-Los secretos bancarios, fiduciarios, industriales, comerciales, fiscales, bursátiles y postales, cuya titularidad corresponda a particulares, sujetos de derecho internacional, o a sujetos obligados, en los casos en que no se involucre el ejercicio de recursos públicos;
+II. Los secretos bancarios, fiduciarios, industriales, comerciales, fiscales, bursátiles y postales, cuya titularidad corresponda a particulares, sujetos de derecho internacional, o a sujetos obligados, en los casos en que no se involucre el ejercicio de recursos públicos;
 
-La información protegida por la legislación en materia de derechos de autor o propiedad intelectual;
+III. La información protegida por la legislación en materia de derechos de autor o propiedad intelectual;
 
-Asimismo, será considerada información confidencial aquella que presenten las personas particulares a los sujetos obligados, siempre que tengan derecho a ello de conformidad con lo dispuesto por las leyes aplicables o tratados internacionales; y,
+IV. Asimismo, será considerada información confidencial aquella que presenten las personas particulares a los sujetos obligados, siempre que tengan derecho a ello de conformidad con lo dispuesto por las leyes aplicables o tratados internacionales; y,
 
-El pronunciamiento sobre la existencia o inexistencia de quejas, denuncias y/o procedimientos administrativos que se encuentren en trámite o que no hayan concluido con una sanción que haya causado estado.
+V. El pronunciamiento sobre la existencia o inexistencia de quejas, denuncias y/o procedimientos administrativos que se encuentren en trámite o que no hayan concluido con una sanción que haya causado estado.
 
 La información confidencial no estará sujeta a temporalidad alguna y sólo podrá ser accedida por los titulares de la misma, sus representantes y las personas servidoras públicas que estén debidamente facultadas para ello.
 
@@ -2009,15 +2009,15 @@ Los créditos fiscales respecto de los cuales haya operado una disminución, red
 
 Para que los sujetos obligados puedan permitir el acceso a información confidencial requieren obtener el consentimiento de los titulares de la información. No se requerirá el consentimiento de la persona titular de la información confidencial cuando:
 
-La información se encuentre en registros públicos o fuentes de acceso público;
+I. La información se encuentre en registros públicos o fuentes de acceso público;
 
-Que por ley tenga el carácter de pública;
+II. Que por ley tenga el carácter de pública;
 
-Exista una orden judicial;
+III. Exista una orden judicial;
 
-Por razones de seguridad nacional y salubridad general, o para proteger los derechos de terceros, se requiera su publicación; o
+IV. Por razones de seguridad nacional y salubridad general, o para proteger los derechos de terceros, se requiera su publicación; o
 
-Cuando se transmita entre sujetos obligados y entre éstos y los sujetos de derecho internacional, en términos de los tratados y los acuerdos interinstitucionales, siempre y cuando la información se utilice para el ejercicio de facultades propias de los mismos.
+V. Cuando se transmita entre sujetos obligados y entre éstos y los sujetos de derecho internacional, en términos de los tratados y los acuerdos interinstitucionales, siempre y cuando la información se utilice para el ejercicio de facultades propias de los mismos.
 
 Para efectos de la fracción IV del presente artículo, la autoridad garante correspondiente deberá aplicar la prueba de interés público. Además, se deberá corroborar una conexión patente entre la información confidencial y un tema de interés público y la proporcionalidad entre la invasión a la intimidad ocasionada por la divulgación de la información confidencial y el interés público de la información.
 
@@ -2059,27 +2059,27 @@ Los sujetos obligados no podrán establecer en los procedimientos de acceso a la
 
 Para presentar una solicitud de acceso a la información o iniciar otros procedimientos previstos en esta Ley, las personas tienen derecho a que el sujeto obligado les brinde servicios de orientación y asesoría. Las Unidades de Transparencia auxiliarán a todas las personas en la elaboración de solicitudes, especialmente cuando:
 
-La persona solicitante no sepa leer ni escribir;
+I. La persona solicitante no sepa leer ni escribir;
 
-Hable una lengua oficial en la Ciudad distinta al español; o
+II. Hable una lengua oficial en la Ciudad distinta al español; o
 
-Pertenezca a un grupo de atención prioritaria o bien, cuando los detalles proporcionados para localizar los documentos sean insuficientes, erróneos, o no contengan todos los datos requeridos.
+III. Pertenezca a un grupo de atención prioritaria o bien, cuando los detalles proporcionados para localizar los documentos sean insuficientes, erróneos, o no contengan todos los datos requeridos.
 
 ###### Artículo 142.
 
 Las personas podrán ejercer su derecho de acceso a la información pública a través de la presentación de una solicitud de información por los siguientes mecanismos:
 
-De manera verbal, ya sea presencial en la Unidad de Transparencia o vía telefónica;
+I. De manera verbal, ya sea presencial en la Unidad de Transparencia o vía telefónica;
 
 Cuando la solicitud se realice verbalmente o se haga mediante escrito libre o formato aprobado por la autoridad garante que corresponda, el encargado de la Unidad de Transparencia deberá:
 
-Registrar la solicitud en la Plataforma Nacional de Transparencia, y
+a. Registrar la solicitud en la Plataforma Nacional de Transparencia, y
 
-Entregar una copia de la solicitud registrada a la persona interesada, junto con un acuse de recibo que incluya el número de folio y la fecha de recepción.
+b. Entregar una copia de la solicitud registrada a la persona interesada, junto con un acuse de recibo que incluya el número de folio y la fecha de recepción.
 
-Mediante escrito libre o en los formatos que para el efecto apruebe la autoridad garante que corresponda, presentado en las oficinas del sujeto obligado o por correo electrónico oficial de la Unidad de Transparencia, por fax, por correo postal o telégrafo; o
+II. Mediante escrito libre o en los formatos que para el efecto apruebe la autoridad garante que corresponda, presentado en las oficinas del sujeto obligado o por correo electrónico oficial de la Unidad de Transparencia, por fax, por correo postal o telégrafo; o
 
-A través de la Plataforma Nacional de Transparencia, por medio de su sistema de solicitudes de acceso a la información.
+III. A través de la Plataforma Nacional de Transparencia, por medio de su sistema de solicitudes de acceso a la información.
 
 ###### Artículo 143.
 
@@ -2093,11 +2093,11 @@ Si la solicitud de acceso a la información es presentada ante un área del suje
 
 La solicitud de información que se presente deberá contener cuando menos los siguientes datos:
 
-La descripción del o los documentos o la información que se solicita;
+I. La descripción del o los documentos o la información que se solicita;
 
-El lugar o medio para recibir la información y las notificaciones; y,
+II. El lugar o medio para recibir la información y las notificaciones; y,
 
-La modalidad en la que prefiere se otorgue la información, la cual podrá ser mediante consulta directa, copias simples, certificadas, digitalizadas, u otro tipo de medio electrónico.
+III. La modalidad en la que prefiere se otorgue la información, la cual podrá ser mediante consulta directa, copias simples, certificadas, digitalizadas, u otro tipo de medio electrónico.
 
 En su caso, la persona solicitante señalará el formato accesible o la lengua oficial de la Ciudad en la que se requiera la información de acuerdo con lo señalado en la presente Ley.
 
@@ -2205,11 +2205,11 @@ En caso de que los sujetos obligados consideren que los documentos o la informac
 
 El Área deberá remitir la solicitud, así como un escrito en el que funde y motive la clasificación al Comité de Transparencia, mismo que podrá resolver:
 
-Confirmar la clasificación;
+I. Confirmar la clasificación;
 
-Modificar la clasificación y otorgar parcialmente el acceso a la información; o,
+II. Modificar la clasificación y otorgar parcialmente el acceso a la información; o,
 
-Revocar la clasificación y conceder el acceso a la información.
+III. Revocar la clasificación y conceder el acceso a la información.
 
 El Comité de Transparencia podrá tener acceso a la información que esté en poder del Área correspondiente, de la cual se haya solicitado su clasificación.
 
@@ -2219,13 +2219,13 @@ La resolución del Comité de Transparencia será notificada al interesado en el
 
 Cuando la información no se encuentre en los archivos del sujeto obligado, el Comité de Transparencia:
 
-Analizará el caso y tomará las medidas necesarias para localizar la información;
+I. Analizará el caso y tomará las medidas necesarias para localizar la información;
 
-Expedirá una resolución que confirme la inexistencia del documento;
+II. Expedirá una resolución que confirme la inexistencia del documento;
 
-Ordenará, siempre que sea materialmente posible, que se genere o se reponga la información en caso de que ésta tuviera que existir en la medida que deriva del ejercicio de sus facultades, competencias o funciones, o que previa acreditación de la imposibilidad de su generación, exponga las razones por las cuales en el caso particular no ejerció dichas facultades, competencias o funciones, lo cual notificará al solicitante a través de la Unidad de Transparencia; y
+III. Ordenará, siempre que sea materialmente posible, que se genere o se reponga la información en caso de que ésta tuviera que existir en la medida que deriva del ejercicio de sus facultades, competencias o funciones, o que previa acreditación de la imposibilidad de su generación, exponga las razones por las cuales en el caso particular no ejerció dichas facultades, competencias o funciones, lo cual notificará al solicitante a través de la Unidad de Transparencia; y
 
-Notificará al órgano interno de control o equivalente del sujeto obligado quien, en su caso, deberá iniciar el procedimiento de responsabilidad administrativa que corresponda.
+IV. Notificará al órgano interno de control o equivalente del sujeto obligado quien, en su caso, deberá iniciar el procedimiento de responsabilidad administrativa que corresponda.
 
 ###### Artículo 163.
 
@@ -2261,11 +2261,11 @@ El Derecho de Acceso a la Información Pública será gratuito. En caso de que l
 
 Los costos de reproducción se cobrarán a la persona solicitante de manera previa a su entrega y se calcularán atendiendo a:
 
-El costo de los materiales utilizados en la reproducción de la información;
+I. El costo de los materiales utilizados en la reproducción de la información;
 
-El costo de envío; y
+II. El costo de envío; y
 
-La certificación de documentos cuando proceda y así se soliciten.
+III. La certificación de documentos cuando proceda y así se soliciten.
 
 ###### Artículo 169.
 
@@ -2287,9 +2287,9 @@ Las personas solicitantes tendrán un plazo de treinta días a partir de que se 
 
 Cuando la información solicitada pueda obtenerse a través de un trámite, la Unidad de Transparencia del sujeto obligado orientará a la persona solicitante sobre el procedimiento que corresponda, siempre que se cumplan los siguientes requisitos:
 
-El fundamento del trámite se encuentre establecido en una ley o reglamento; o
+I. El fundamento del trámite se encuentre establecido en una ley o reglamento; o
 
-El acceso suponga el pago de una contraprestación en los términos de los ordenamientos jurídicos aplicables.
+II. El acceso suponga el pago de una contraprestación en los términos de los ordenamientos jurídicos aplicables.
 
 ###### Artículo 174.
 
@@ -2319,31 +2319,31 @@ Cuando el recurso de revisión se presente ante la Unidad de Transparencia o por
 
 El recurso de revisión procederá en contra de:
 
-La clasificación de la información;
+I. La clasificación de la información;
 
-La declaración de inexistencia de información;
+II. La declaración de inexistencia de información;
 
-La declaración de incompetencia por el sujeto obligado;
+III. La declaración de incompetencia por el sujeto obligado;
 
-La entrega de información incompleta;
+IV. La entrega de información incompleta;
 
-La entrega de información que no corresponda con lo solicitado;
+V. La entrega de información que no corresponda con lo solicitado;
 
-La falta de respuesta a una solicitud de acceso a la información dentro de los plazos establecidos en la Ley;
+VI. La falta de respuesta a una solicitud de acceso a la información dentro de los plazos establecidos en la Ley;
 
-La notificación, entrega o puesta a disposición de información en una modalidad o formato distinto al solicitado;
+VII. La notificación, entrega o puesta a disposición de información en una modalidad o formato distinto al solicitado;
 
-La entrega o puesta a disposición de información en un formato incomprensible y/o no accesible para el solicitante;
+VIII. La entrega o puesta a disposición de información en un formato incomprensible y/o no accesible para el solicitante;
 
-Los costos o tiempos de entrega de la información;
+IX. Los costos o tiempos de entrega de la información;
 
-La falta de trámite a una solicitud;
+X. La falta de trámite a una solicitud;
 
-La negativa de permitir la consulta directa de la información;
+XI. La negativa de permitir la consulta directa de la información;
 
-La falta, deficiencia o insuficiencia de la fundamentación y/o motivación en la respuesta; o,
+XII. La falta, deficiencia o insuficiencia de la fundamentación y/o motivación en la respuesta; o,
 
-La orientación a un trámite específico.
+XIII. La orientación a un trámite específico.
 
 La respuesta que den los sujetos obligados derivada de la resolución a un recurso de revisión que proceda por las causales señaladas en las fracciones III, VI, VIII, IX, X y XI es susceptible de ser impugnada de nueva cuenta, mediante recurso de revisión, ante la autoridad garante que corresponda.
 
@@ -2351,39 +2351,39 @@ La respuesta que den los sujetos obligados derivada de la resolución a un recur
 
 Se considera que existe falta de respuesta en los supuestos siguientes:
 
-Concluido el plazo legal para atender una solicitud de información pública el sujeto obligado no haya emitido ninguna respuesta;
+I. Concluido el plazo legal para atender una solicitud de información pública el sujeto obligado no haya emitido ninguna respuesta;
 
-El sujeto obligado haya señalado que se anexó una respuesta o la información solicitada, en tiempo, sin que lo haya acreditado;
+II. El sujeto obligado haya señalado que se anexó una respuesta o la información solicitada, en tiempo, sin que lo haya acreditado;
 
-El sujeto obligado, al dar respuesta, materialmente emita una prevención o ampliación de plazo; y,
+III. El sujeto obligado, al dar respuesta, materialmente emita una prevención o ampliación de plazo; y,
 
-Cuando el sujeto obligado haya manifestado al recurrente que por cargas de trabajo o problemas internos no está en condiciones de dar respuesta a la solicitud de información.
+IV. Cuando el sujeto obligado haya manifestado al recurrente que por cargas de trabajo o problemas internos no está en condiciones de dar respuesta a la solicitud de información.
 
 ###### Artículo 180.
 
 Toda persona podrá interponer, por sí o a través de su representante legal, el recurso de revisión, mediante escrito libre o a través de los formatos establecidos por la autoridad garante que corresponda o por medio del sistema habilitado para tal fin, dentro de los quince días siguientes contados a partir de:
 
-La notificación de la respuesta a su solicitud de información; o
+I. La notificación de la respuesta a su solicitud de información; o
 
-El vencimiento del plazo para la entrega de la respuesta de la solicitud de información, cuando dicha respuesta no hubiere sido entregada.
+II. El vencimiento del plazo para la entrega de la respuesta de la solicitud de información, cuando dicha respuesta no hubiere sido entregada.
 
 ###### Artículo 181.
 
 El recurso de revisión deberá contener lo siguiente:
 
-El nombre de la persona recurrente y, en su caso, el de su representante legal o mandatario, así como del tercero interesado, si lo hay;
+I. El nombre de la persona recurrente y, en su caso, el de su representante legal o mandatario, así como del tercero interesado, si lo hay;
 
-El sujeto obligado ante el cual se presentó la solicitud;
+II. El sujeto obligado ante el cual se presentó la solicitud;
 
-El domicilio, medio electrónico para oír y recibir notificaciones, o la mención de que desea ser notificado por correo electrónico; y en caso de no haberlo señalado, aún las de carácter personal, se harán por estrados;
+III. El domicilio, medio electrónico para oír y recibir notificaciones, o la mención de que desea ser notificado por correo electrónico; y en caso de no haberlo señalado, aún las de carácter personal, se harán por estrados;
 
-El acto o resolución que recurre y, en su caso, el número de folio de respuesta de solicitud de acceso, o el documento con el que acredite la existencia de la solicitud o los datos que permitan su identificación en el sistema de solicitudes de acceso a la información;
+IV. El acto o resolución que recurre y, en su caso, el número de folio de respuesta de solicitud de acceso, o el documento con el que acredite la existencia de la solicitud o los datos que permitan su identificación en el sistema de solicitudes de acceso a la información;
 
-La fecha en que se le notificó la respuesta al solicitante o tuvo conocimiento del acto reclamado, o de presentación de la solicitud en caso de falta de respuesta;
+V. La fecha en que se le notificó la respuesta al solicitante o tuvo conocimiento del acto reclamado, o de presentación de la solicitud en caso de falta de respuesta;
 
-Las razones o motivos de inconformidad; y,
+VI. Las razones o motivos de inconformidad; y,
 
-La copia de la respuesta que se impugna, salvo en caso de falta de respuesta de solicitud.
+VII. La copia de la respuesta que se impugna, salvo en caso de falta de respuesta de solicitud.
 
 Adicionalmente se podrán anexar las pruebas y demás elementos que se consideren procedentes hacer del conocimiento de la autoridad garante correspondiente.
 
@@ -2417,29 +2417,29 @@ La autoridad garante correspondiente, al resolver el recurso de revisión, deber
 
 Para estos efectos, se entenderá por:
 
-Idoneidad: La legitimidad del derecho adoptado como preferente, que sea el adecuado para el logro de un fin constitucionalmente válido o apto para conseguir el fin pretendido;
+I. Idoneidad: La legitimidad del derecho adoptado como preferente, que sea el adecuado para el logro de un fin constitucionalmente válido o apto para conseguir el fin pretendido;
 
-Necesidad: La falta de un medio alternativo menos lesivo a la apertura de la información, para satisfacer el interés público, y
+II. Necesidad: La falta de un medio alternativo menos lesivo a la apertura de la información, para satisfacer el interés público, y
 
-Proporcionalidad: El equilibrio entre perjuicio y beneficio a favor del interés público, a fin de que la decisión tomada represente un beneficio mayor al perjuicio que podría causar a la población.
+III. Proporcionalidad: El equilibrio entre perjuicio y beneficio a favor del interés público, a fin de que la decisión tomada represente un beneficio mayor al perjuicio que podría causar a la población.
 
 ###### Artículo 187.
 
 Interpuesto el recurso de revisión, la autoridad garante correspondiente, resolverá conforme a lo siguiente:
 
-El acuerdo de admisión, prevención o de desechamiento se dictará dentro de los tres días siguientes;
+I. El acuerdo de admisión, prevención o de desechamiento se dictará dentro de los tres días siguientes;
 
-Admitido el recurso, se integrará un Expediente y se pondrá a disposición de las partes, para que, en un plazo máximo de siete días, manifiesten lo que a su derecho convenga;
+II. Admitido el recurso, se integrará un Expediente y se pondrá a disposición de las partes, para que, en un plazo máximo de siete días, manifiesten lo que a su derecho convenga;
 
-Dentro del plazo mencionado en la fracción que antecede, las partes podrán ofrecer todo tipo de pruebas o alegatos excepto la confesional por parte de los sujetos obligados y aquéllas que sean contrarias a derecho. Se recibirán aquellas pruebas que resulten supervinientes por las partes, mismas que serán tomadas en cuenta, siempre y cuando no se haya dictado la resolución;
+III. Dentro del plazo mencionado en la fracción que antecede, las partes podrán ofrecer todo tipo de pruebas o alegatos excepto la confesional por parte de los sujetos obligados y aquéllas que sean contrarias a derecho. Se recibirán aquellas pruebas que resulten supervinientes por las partes, mismas que serán tomadas en cuenta, siempre y cuando no se haya dictado la resolución;
 
-En caso de que resulte necesario, se determinarán las medidas para el desahogo de las pruebas, y celebración de audiencias con las partes durante la sustanciación del recurso de revisión;
+IV. En caso de que resulte necesario, se determinarán las medidas para el desahogo de las pruebas, y celebración de audiencias con las partes durante la sustanciación del recurso de revisión;
 
-Una vez desahogadas las pruebas y formulados o no los alegatos, se decretará el cierre de instrucción;
+V. Una vez desahogadas las pruebas y formulados o no los alegatos, se decretará el cierre de instrucción;
 
-La autoridad garante correspondiente no estará obligada a atender la información remitida por el sujeto obligado una vez decretado el cierre de instrucción; y,
+VI. La autoridad garante correspondiente no estará obligada a atender la información remitida por el sujeto obligado una vez decretado el cierre de instrucción; y,
 
-Decretado el cierre de instrucción, se elaborará un proyecto de resolución, en un plazo que no podrá exceder de diez días, el cual deberá ser aprobado por la autoridad garante correspondiente;
+VII. Decretado el cierre de instrucción, se elaborará un proyecto de resolución, en un plazo que no podrá exceder de diez días, el cual deberá ser aprobado por la autoridad garante correspondiente;
 
 La autoridad garante correspondiente, bajo su más estricta responsabilidad, deberá emitir la resolución debidamente fundada y motivada, en un término no mayor de treinta días, contados a partir de la admisión del recurso. Este plazo podrá, en casos excepcionales, ser ampliado hasta por otros diez días cuando existan razones que lo motiven y éstas se le notifiquen al recurrente y al sujeto obligado.
 
@@ -2449,17 +2449,17 @@ La atención a los recursos de revisión se hará de conformidad con el procedim
 
 Las resoluciones de la autoridad garante correspondiente podrán:
 
-Desechar el recurso;
+I. Desechar el recurso;
 
-Sobreseer el mismo;
+II. Sobreseer el mismo;
 
-Confirmar la respuesta del sujeto obligado;
+III. Confirmar la respuesta del sujeto obligado;
 
-Modificar;
+IV. Modificar;
 
-Revocar la respuesta del sujeto obligado; o,
+V. Revocar la respuesta del sujeto obligado; o,
 
-Ordenar que se atienda la solicitud.
+VI. Ordenar que se atienda la solicitud.
 
 Las resoluciones establecerán, en su caso, los plazos y términos para su cumplimiento y los procedimientos para asegurar su ejecución, los cuales no podrán exceder de diez días para la entrega de información. Excepcionalmente, la autoridad garante correspondiente, previa fundamentación y motivación, podrá ampliar estos plazos cuando el asunto así lo requiera.
 
@@ -2481,27 +2481,27 @@ Cuando la autoridad garante correspondiente determine durante la sustanciación 
 
 El recurso será desechado por improcedente cuando:
 
-Sea extemporáneo por haber transcurrido el plazo establecido en la Ley;
+I. Sea extemporáneo por haber transcurrido el plazo establecido en la Ley;
 
-Se esté tramitando, ante el Poder Judicial, algún recurso o medio de defensa interpuesta por la persona recurrente;
+II. Se esté tramitando, ante el Poder Judicial, algún recurso o medio de defensa interpuesta por la persona recurrente;
 
-No se actualice alguno de los supuestos previstos en la presente Ley;
+III. No se actualice alguno de los supuestos previstos en la presente Ley;
 
-No se haya desahogado la prevención en los términos establecidos en la presente ley;
+IV. No se haya desahogado la prevención en los términos establecidos en la presente ley;
 
-Se impugne la veracidad de la información proporcionada; o
+V. Se impugne la veracidad de la información proporcionada; o
 
-La persona recurrente amplíe su solicitud en el recurso de revisión, únicamente respecto de los nuevos contenidos.
+VI. La persona recurrente amplíe su solicitud en el recurso de revisión, únicamente respecto de los nuevos contenidos.
 
 ###### Artículo 193.
 
 El recurso será sobreseído cuando se actualicen alguno de los siguientes supuestos:
 
-La persona recurrente se desista expresamente;
+I. La persona recurrente se desista expresamente;
 
-Cuando por cualquier motivo quede sin materia el recurso; o
+II. Cuando por cualquier motivo quede sin materia el recurso; o
 
-Admitido el recurso de revisión, aparezca alguna causal de improcedencia.
+III. Admitido el recurso de revisión, aparezca alguna causal de improcedencia.
 
 ###### Artículo 194.
 
@@ -2531,9 +2531,9 @@ Tratándose de las resoluciones a los recursos de revisión de las autoridades g
 
 El recurso de inconformidad procede contra las resoluciones emitidas por las autoridades garantes que se encuentren vinculadas con solicitudes de información concernientes a recursos públicos federales que:
 
-Confirmen o modifiquen la clasificación de la información; o
+I. Confirmen o modifiquen la clasificación de la información; o
 
-Confirmen la inexistencia o negativa de información.
+II. Confirmen la inexistencia o negativa de información.
 
 ###### Artículo 200.
 
@@ -2563,11 +2563,11 @@ La autoridad garante que corresponda verificará de oficio la calidad de la info
 
 La autoridad garante que corresponda deberá pronunciarse, en un plazo no mayor a cinco días sobre todas las causas que la persona recurrente manifieste, así como del resultado de la verificación realizada. Si la autoridad garante correspondiente considera que se dio cumplimiento a la resolución, emitirán un acuerdo de cumplimiento y se ordenará el archivo del Expediente. En caso contrario, las Autoridades garantes:
 
-Emitirán un acuerdo de incumplimiento o, cumplimiento parcial;
+I. Emitirán un acuerdo de incumplimiento o, cumplimiento parcial;
 
-Notificarán a la persona superior jerárquica de quien sea responsable de dar cumplimiento, para el efecto de que, en un plazo no mayor a cinco días, se dé cumplimiento a la resolución; y,
+II. Notificarán a la persona superior jerárquica de quien sea responsable de dar cumplimiento, para el efecto de que, en un plazo no mayor a cinco días, se dé cumplimiento a la resolución; y,
 
-Determinarán las medidas de apremio o sanciones, según corresponda, que deberán imponerse o las acciones procedentes que deberán aplicarse.
+III. Determinarán las medidas de apremio o sanciones, según corresponda, que deberán imponerse o las acciones procedentes que deberán aplicarse.
 
 ### Título OCTAVO · MEDIDAS DE APREMIO Y SANCIONES
 
@@ -2577,19 +2577,19 @@ Determinarán las medidas de apremio o sanciones, según corresponda, que deber�
 
 La autoridad garante local y las autoridades garantes, en el ámbito de su competencia, podrán imponer a la persona servidora pública encargada de cumplir con la resolución, o a la persona física o moral responsable, las siguientes medidas de apremio para asegurar el cumplimiento de sus determinaciones.
 
-Amonestación pública, o
+I. Amonestación pública, o
 
-Multa, de ciento cincuenta hasta mil quinientas veces la unidad de medida vigente en la Ciudad.
+II. Multa, de ciento cincuenta hasta mil quinientas veces la unidad de medida vigente en la Ciudad.
 
 ###### Artículo 205.
 
 Para calificar las medidas de apremio, la Autoridad Garante Local y las autoridades garantes deberán considerar:
 
-La gravedad de la falta del sujeto obligado, determinada por elementos tales como el daño causado, los indicios de intencionalidad, la duración del incumplimiento de las determinaciones de las Autoridades Garantes, y la afectación al ejercicio de sus atribuciones;
+I. La gravedad de la falta del sujeto obligado, determinada por elementos tales como el daño causado, los indicios de intencionalidad, la duración del incumplimiento de las determinaciones de las Autoridades Garantes, y la afectación al ejercicio de sus atribuciones;
 
-La condición económica de la persona infractora, y
+II. La condición económica de la persona infractora, y
 
-La reincidencia.
+III. La reincidencia.
 
 El incumplimiento de los sujetos obligados será difundido en la Plataforma Nacional y en los portales de obligaciones de transparencia de la Autoridad Garante Local y las autoridades garantes.
 
@@ -2623,47 +2623,47 @@ En todo caso, será supletorio a este procedimiento lo dispuesto en la Ley de Pr
 
 Son causas de sanción por incumplimiento de las obligaciones establecidas en esta Ley, las siguientes:
 
-La falta de respuesta a las solicitudes de información en los plazos señalados en la normatividad aplicable;
+I. La falta de respuesta a las solicitudes de información en los plazos señalados en la normatividad aplicable;
 
-Actuar con negligencia, dolo o mala fe durante la sustanciación de las solicitudes en materia de acceso a la información o bien, al no difundir la información relativa a las obligaciones de transparencia previstas en la presente Ley;
+II. Actuar con negligencia, dolo o mala fe durante la sustanciación de las solicitudes en materia de acceso a la información o bien, al no difundir la información relativa a las obligaciones de transparencia previstas en la presente Ley;
 
-Incumplir con las obligaciones y los plazos de atención previstos en la presente Ley;
+III. Incumplir con las obligaciones y los plazos de atención previstos en la presente Ley;
 
-Usar, sustraer, divulgar, ocultar, alterar, mutilar, destruir o inutilizar, total o parcialmente, sin causa legítima, conforme a las facultades correspondientes, la información que se encuentre bajo la custodia de los sujetos obligados y de sus personas servidoras públicas o a la cual tengan acceso o conocimiento con motivo de su empleo, cargo o comisión;
+IV. Usar, sustraer, divulgar, ocultar, alterar, mutilar, destruir o inutilizar, total o parcialmente, sin causa legítima, conforme a las facultades correspondientes, la información que se encuentre bajo la custodia de los sujetos obligados y de sus personas servidoras públicas o a la cual tengan acceso o conocimiento con motivo de su empleo, cargo o comisión;
 
-Entregar información incomprensible, incompleta, en un formato no accesible, una modalidad de envío o de entrega diferente a la solicitada previamente por el usuario en su solicitud de acceso a la información, al responder sin la debida motivación y fundamentación establecidas en esta Ley;
+V. Entregar información incomprensible, incompleta, en un formato no accesible, una modalidad de envío o de entrega diferente a la solicitada previamente por el usuario en su solicitud de acceso a la información, al responder sin la debida motivación y fundamentación establecidas en esta Ley;
 
-No actualizar la información correspondiente a las obligaciones de transparencia en los plazos previstos en la presente Ley;
+VI. No actualizar la información correspondiente a las obligaciones de transparencia en los plazos previstos en la presente Ley;
 
-Declarar con dolo o negligencia la inexistencia de información cuando el sujeto obligado deba generarla, derivado del ejercicio de sus atribuciones, facultades, competencias o funciones;
+VII. Declarar con dolo o negligencia la inexistencia de información cuando el sujeto obligado deba generarla, derivado del ejercicio de sus atribuciones, facultades, competencias o funciones;
 
-Declarar la inexistencia de la información cuando exista total o parcialmente en sus archivos;
+VIII. Declarar la inexistencia de la información cuando exista total o parcialmente en sus archivos;
 
-No documentar con dolo o negligencia, el ejercicio de sus facultades, competencias, funciones o actos de autoridad, de conformidad con la normatividad aplicable;
+IX. No documentar con dolo o negligencia, el ejercicio de sus facultades, competencias, funciones o actos de autoridad, de conformidad con la normatividad aplicable;
 
-Realizar actos para intimidar a los solicitantes de información o inhibir el ejercicio del derecho;
+X. Realizar actos para intimidar a los solicitantes de información o inhibir el ejercicio del derecho;
 
-Denegar intencionalmente información que no se encuentre clasificada como reservada o confidencial;
+XI. Denegar intencionalmente información que no se encuentre clasificada como reservada o confidencial;
 
-Clasificar como reservada, con dolo o negligencia, la información sin que se cumplan las características señaladas en la presente Ley. La sanción procederá cuando exista una resolución previa del organismo garante, que haya quedado firme;
+XII. Clasificar como reservada, con dolo o negligencia, la información sin que se cumplan las características señaladas en la presente Ley. La sanción procederá cuando exista una resolución previa del organismo garante, que haya quedado firme;
 
-No desclasificar la información como reservada cuando los motivos que le dieron origen ya no existan o haya fenecido el plazo, cuando la autoridad garante local y autoridades garantes determinen que existe una causa de interés público que persiste;
+XIII. No desclasificar la información como reservada cuando los motivos que le dieron origen ya no existan o haya fenecido el plazo, cuando la autoridad garante local y autoridades garantes determinen que existe una causa de interés público que persiste;
 
-No atender los requerimientos establecidos en la presente Ley, emitido por la autoridad garante local, o las autoridades garantes locales; o
+XIV. No atender los requerimientos establecidos en la presente Ley, emitido por la autoridad garante local, o las autoridades garantes locales; o
 
-No acatar las resoluciones emitidas por la autoridad garante local o las autoridades garantes, en ejercicio de sus funciones.
+XV. No acatar las resoluciones emitidas por la autoridad garante local o las autoridades garantes, en ejercicio de sus funciones.
 
 ###### Artículo 210.
 
 Para determinar el monto de las multas y calificar las sanciones establecidas en el presente Capítulo, la autoridad competente deberá considerar:
 
-La gravedad de la falta, determinada por elementos tales como el daño causado, los indicios de intencionalidad, la duración del incumplimiento, y la afectación al ejercicio de sus atribuciones;
+I. La gravedad de la falta, determinada por elementos tales como el daño causado, los indicios de intencionalidad, la duración del incumplimiento, y la afectación al ejercicio de sus atribuciones;
 
-La condición económica de la persona infractora;
+II. La condición económica de la persona infractora;
 
-La reincidencia, y
+III. La reincidencia, y
 
-En su caso, el cumplimiento espontáneo de las obligaciones que dieron origen al procedimiento sancionatorio, el cual podrá considerarse como atenuante de la sanción a imponerse.
+IV. En su caso, el cumplimiento espontáneo de las obligaciones que dieron origen al procedimiento sancionatorio, el cual podrá considerarse como atenuante de la sanción a imponerse.
 
 ###### Artículo 211.
 
@@ -2709,13 +2709,13 @@ Cuando haya causa justificada debidamente fundada y motivada, la autoridad que c
 
 Las personas infractoras, serán sancionadas con:
 
-El apercibimiento, por única ocasión, para que el sujeto obligado cumpla su obligación de manera inmediata, tratándose de los supuestos previstos en las fracciones I, III, V, VI y X del artículo 209 de esta Ley.
+I. El apercibimiento, por única ocasión, para que el sujeto obligado cumpla su obligación de manera inmediata, tratándose de los supuestos previstos en las fracciones I, III, V, VI y X del artículo 209 de esta Ley.
 
 Si una vez hecho el apercibimiento no se cumple de manera inmediata con la obligación, en los términos previstos en esta Ley, tratándose de los supuestos mencionados en esta fracción, se aplicará multa de ciento cincuenta a doscientos cincuenta de unidad de medida vigente en la Ciudad;
 
-Multa de doscientos cincuenta a ochocientas unidades de medida vigentes en la Ciudad; en los casos previstos en las fracciones II y IV del artículo 209 de esta Ley, y
+II. Multa de doscientos cincuenta a ochocientas unidades de medida vigentes en la Ciudad; en los casos previstos en las fracciones II y IV del artículo 209 de esta Ley, y
 
-Multa de ochocientos a mil quinientas unidades de medida vigente en la Ciudad; en los casos previstos en las fracciones VII, VIII, IX, XI, XII, XIII, XIV y XV del artículo 209 de esta Ley.
+III. Multa de ochocientos a mil quinientas unidades de medida vigente en la Ciudad; en los casos previstos en las fracciones VII, VIII, IX, XI, XII, XIII, XIV y XV del artículo 209 de esta Ley.
 
 Se aplicará multa adicional de hasta cincuenta unidades de medida vigente en la Ciudad, por día, a quien persista en las infracciones citadas en las fracciones anteriores.
 

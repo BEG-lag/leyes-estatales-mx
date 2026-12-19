@@ -25,13 +25,13 @@ La presente Ley tiene por objeto regular la división de terrenos, la construcci
 
 Son autoridades competentes para aplicar esta Ley:
 
-El Gobernador del Estado;
+I. El Gobernador del Estado;
 
-El Secretario de Desarrollo Urbano y Obras Públicas de la Entidad;
+II. El Secretario de Desarrollo Urbano y Obras Públicas de la Entidad;
 
-Los Ayuntamientos en la parte que les corresponde; y
+III. Los Ayuntamientos en la parte que les corresponde; y
 
-Las demás, tanto Estatales como Municipales, que conforme a esta Ley y otros ordenamientos tengan atribuciones específicas en la materia.
+IV. Las demás, tanto Estatales como Municipales, que conforme a esta Ley y otros ordenamientos tengan atribuciones específicas en la materia.
 
 ###### Artículo 3.
 
@@ -45,35 +45,35 @@ Se declaran de orden público e interés social las acciones de planear y consti
 
 Para la realización de las funciones que esta Ley le confiere, el Ejecutivo del Estado podrá, de una manera enunciativa y no limitativa:
 
-Determinar los destinos, usos y reservas de tierras y construcciones;
+I. Determinar los destinos, usos y reservas de tierras y construcciones;
 
-Ejecutar obras para el desarrollo urbano;
+II. Ejecutar obras para el desarrollo urbano;
 
-Celebrar los convenios necesarios para dicho desarrollo, con el Gobierno Federal, otros gobiernos locales, entidades para-estatales y particulares;
+III. Celebrar los convenios necesarios para dicho desarrollo, con el Gobierno Federal, otros gobiernos locales, entidades para-estatales y particulares;
 
-Dictar y tomar las medidas necesarias para evitar la especulación excesiva de terrenos;
+IV. Dictar y tomar las medidas necesarias para evitar la especulación excesiva de terrenos;
 
-Participar en la elaboración del Plan Nacional de Desarrollo Urbano y planes regionales correspondientes, así como en los procesos de conurbación, cuando esto último fuere necesario; y
+V. Participar en la elaboración del Plan Nacional de Desarrollo Urbano y planes regionales correspondientes, así como en los procesos de conurbación, cuando esto último fuere necesario; y
 
-Otorgar las autorizaciones que procedan para la constitución y operación de fraccionamientos, condominios, unidades habitacionales y uso en tiempo compartido de inmuebles.
+VI. Otorgar las autorizaciones que procedan para la constitución y operación de fraccionamientos, condominios, unidades habitacionales y uso en tiempo compartido de inmuebles.
 
 ###### Artículo 6.
 
 Son atribuciones del Secretario de Desarrollo Urbano y Obras Públicas, en relación con la materia de esta Ley:
 
-Establecer los objetivos, políticas, procedimientos, requisitos y programas que regirán el establecimiento, desarrollo y funcionamiento de los fraccionamientos, condominios, unidades habitacionales y uso en tiempo compartido de inmuebles;
+I. Establecer los objetivos, políticas, procedimientos, requisitos y programas que regirán el establecimiento, desarrollo y funcionamiento de los fraccionamientos, condominios, unidades habitacionales y uso en tiempo compartido de inmuebles;
 
-Coordinarse con la Comisión Estatal de Planeación de Desarrollo Urbano y las Municipales que correspondan, en las determinaciones sobre la provisión, uso, reservas y destinos de áreas y predios, en las materias de su competencia;
+II. Coordinarse con la Comisión Estatal de Planeación de Desarrollo Urbano y las Municipales que correspondan, en las determinaciones sobre la provisión, uso, reservas y destinos de áreas y predios, en las materias de su competencia;
 
-Coordinarse y cooperar con la Autoridades Federales en la elaboración y ejecución de planes de desarrollo urbano;
+III. Coordinarse y cooperar con la Autoridades Federales en la elaboración y ejecución de planes de desarrollo urbano;
 
-Proponer y gestionar los convenios o la expropiación en su caso, de los bienes inmuebles necesarios para cumplir con sus atribuciones en la materia;
+IV. Proponer y gestionar los convenios o la expropiación en su caso, de los bienes inmuebles necesarios para cumplir con sus atribuciones en la materia;
 
-Calificar las infracciones e imponer las sanciones que procedan por violaciones a esta Ley;
+V. Calificar las infracciones e imponer las sanciones que procedan por violaciones a esta Ley;
 
-Vigilar la actualización permanente del catastro interno de todos los fraccionamientos, condominios y unidades habitacionales existentes y que se constituyan en el Estado; y
+VI. Vigilar la actualización permanente del catastro interno de todos los fraccionamientos, condominios y unidades habitacionales existentes y que se constituyan en el Estado; y
 
-Las demás que se le señalen en esta Ley y disposiciones relativas.
+VII. Las demás que se le señalen en esta Ley y disposiciones relativas.
 
 ###### Artículo 7.
 
@@ -137,231 +137,231 @@ Por ampliación, el agregado de otras superficies al predio original autorizado,
 
 En las autorizaciones para fraccionar, lotificar, relotificar, subdividir, fusionar o ampliar, se deberán tomar en cuenta los siguientes elementos:
 
-Las zonas en que se permitan;
+I. Las zonas en que se permitan;
 
-Las diferentes clases de fraccionamientos en función de su destino;
+II. Las diferentes clases de fraccionamientos en función de su destino;
 
-Los índices aproximados de densidad de población;
+III. Los índices aproximados de densidad de población;
 
-La organización de la estructura vial y del sistema de transporte;
+IV. La organización de la estructura vial y del sistema de transporte;
 
-La proporción y aplicación de las inversiones en sus diversas etapas;
+V. La proporción y aplicación de las inversiones en sus diversas etapas;
 
-Las proporciones relativas a las áreas y servicios comunitarios y al equipo e infraestructura urbanos;
+VI. Las proporciones relativas a las áreas y servicios comunitarios y al equipo e infraestructura urbanos;
 
-Las especificaciones relativas a las características, dimensiones de los lotes, densidad de construcción en los lotes considerados individualmente, y densidades totales;
+VII. Las especificaciones relativas a las características, dimensiones de los lotes, densidad de construcción en los lotes considerados individualmente, y densidades totales;
 
-Las normas de urbanización y áreas que quedarán a cargo del Municipio; y
+VIII. Las normas de urbanización y áreas que quedarán a cargo del Municipio; y
 
-Las demás normas técnicas, derechos y obligaciones que se consideren necesarios para el racional funcionamiento urbano del proyecto.
+IX. Las demás normas técnicas, derechos y obligaciones que se consideren necesarios para el racional funcionamiento urbano del proyecto.
 
 ###### Artículo 18.
 
 Los fraccionamientos podrán ser de los siguientes tipos:
 
-Residencial;
+I. Residencial;
 
-De habitación popular;
+II. De habitación popular;
 
-Residencial campestre;
+III. Residencial campestre;
 
-Industrial; y
+IV. Industrial; y
 
-De granjas.
+V. De granjas.
 
 ###### Artículo 19.
 
 El fraccionamiento residencial deberá tener las siguientes características:
 
-Sus lotes se destinarán principalmente a la construcción de casas habitación;
+a) Sus lotes se destinarán principalmente a la construcción de casas habitación;
 
-Deberá contar con zonas destinadas a edificios de apartamentos y comercios, sin que estos puedan construirse fuera de las zonas previamente determinadas para ese objeto en el proyecto aprobado, ni dedicarse a dichos fines edificios ubicados fuera de las zonas de referencia;
+b) Deberá contar con zonas destinadas a edificios de apartamentos y comercios, sin que estos puedan construirse fuera de las zonas previamente determinadas para ese objeto en el proyecto aprobado, ni dedicarse a dichos fines edificios ubicados fuera de las zonas de referencia;
 
-Los lotes tendrán como dimensiones mínimas, un frente de diez metros y una superficie de ciento cincuenta metros cuadrados;
+c) Los lotes tendrán como dimensiones mínimas, un frente de diez metros y una superficie de ciento cincuenta metros cuadrados;
 
-Se destinará a espacios libres, como mínimo, el veinticinco por ciento del área de cada lote. Las construcciones deberán remeterse dos metros del alineamiento.
+d) Se destinará a espacios libres, como mínimo, el veinticinco por ciento del área de cada lote. Las construcciones deberán remeterse dos metros del alineamiento.
 
 ###### Artículo 20.
 
 Las obras mínimas de urbanización en los fraccionamientos residenciales, serán las siguientes:
 
-Abastecimiento de agua potable suficiente para la probable densidad de población del fraccionamiento, con una dotación mínima de doscientos litros diarios por habitante;
+a) Abastecimiento de agua potable suficiente para la probable densidad de población del fraccionamiento, con una dotación mínima de doscientos litros diarios por habitante;
 
-Desagüe general del fraccionamiento;
+b) Desagüe general del fraccionamiento;
 
-Red de distribución de agua potable;
+c) Red de distribución de agua potable;
 
-Alcantarillado, en la inteligencia de que solamente se permitirá el uso de tanques o fosas sépticas, cuando por la naturaleza especial del suelo y las condiciones topográficas de los terrenos, no sea posible la instalación del alcantarillado, a juicio de la Secretaría de Desarrollo Urbano y Obras Públicas del Estado.
+d) Alcantarillado, en la inteligencia de que solamente se permitirá el uso de tanques o fosas sépticas, cuando por la naturaleza especial del suelo y las condiciones topográficas de los terrenos, no sea posible la instalación del alcantarillado, a juicio de la Secretaría de Desarrollo Urbano y Obras Públicas del Estado.
 
 ###### Artículo 21.
 
 Las obras de urbanización complementarias, en tales fraccionamientos, serán las siguientes:
 
-Tomas de agua potable y descargas de albañal en cada lote;
+a) Tomas de agua potable y descargas de albañal en cada lote;
 
-Pavimentos de asfalto, concreto asfáltico, concreto hidráulico o material pétreo, en los arroyos de las calles;
+b) Pavimentos de asfalto, concreto asfáltico, concreto hidráulico o material pétreo, en los arroyos de las calles;
 
-Pavimentos de concreto en las aceras y andadores o bien de cualquier otro material que lo pueda substituir, a juicio de la Secretaría de Desarrollo Urbano y Obras Públicas;
+c) Pavimentos de concreto en las aceras y andadores o bien de cualquier otro material que lo pueda substituir, a juicio de la Secretaría de Desarrollo Urbano y Obras Públicas;
 
-Guarniciones de concreto o piedra;
+d) Guarniciones de concreto o piedra;
 
-Red de distribución de energía eléctrica para uso doméstico e instalación del alumbrado público;
+e) Red de distribución de energía eléctrica para uso doméstico e instalación del alumbrado público;
 
-Placas de nomenclatura; y
+f) Placas de nomenclatura; y
 
-Camellones y arbolado en las calles que así lo determine la Secretaría mencionada.
+g) Camellones y arbolado en las calles que así lo determine la Secretaría mencionada.
 
 ###### Artículo 22.
 
 El fraccionamiento de habitación popular deberá tener las siguientes características:
 
-Sus lotes se destinarán primordialmente a la construcción de habitaciones populares;
+a) Sus lotes se destinarán primordialmente a la construcción de habitaciones populares;
 
-Deberán tener zonas comerciales. No podrán construirse edificios destinados a comercios fuera de las zonas previamente determinadas para ese objeto en el proyecto aprobado;
+b) Deberán tener zonas comerciales. No podrán construirse edificios destinados a comercios fuera de las zonas previamente determinadas para ese objeto en el proyecto aprobado;
 
-Se destinará a espacios libres, como mínimo el veinte por ciento del área de cada lote.
+c) Se destinará a espacios libres, como mínimo el veinte por ciento del área de cada lote.
 
 ###### Artículo 23.
 
 Las obras mínimas de urbanización en los fraccionamientos populares, serán las siguientes:
 
-Abastecimiento de agua potable suficiente para la probable densidad de población del fraccionamiento, con una dotación mínima de doscientos litros diarios por habitante;
+a) Abastecimiento de agua potable suficiente para la probable densidad de población del fraccionamiento, con una dotación mínima de doscientos litros diarios por habitante;
 
-Desagüe general del fraccionamiento;
+b) Desagüe general del fraccionamiento;
 
-Red de distribución de agua potable;
+c) Red de distribución de agua potable;
 
-Alcantarillado, en la inteligencia de que se permitirá el uso de tanque o fosas sépticas cuando por la naturaleza especial del suelo y las condiciones topográficas de los terrenos, a juicio de la Secretaría de Desarrollo Urbano y Obras Públicas, no sea posible la instalación del alcantarillado.
+d) Alcantarillado, en la inteligencia de que se permitirá el uso de tanque o fosas sépticas cuando por la naturaleza especial del suelo y las condiciones topográficas de los terrenos, a juicio de la Secretaría de Desarrollo Urbano y Obras Públicas, no sea posible la instalación del alcantarillado.
 
 ###### Artículo 24.
 
 Las obras de urbanización complementarias en estos fraccionamientos, serán las siguientes:
 
-Conformación y consolidación de los arroyos de las calles;
+a) Conformación y consolidación de los arroyos de las calles;
 
-Guarniciones;
+b) Guarniciones;
 
-Red de distribución de energía eléctrica para uso doméstico e instalación del alumbrado público indispensable.
+c) Red de distribución de energía eléctrica para uso doméstico e instalación del alumbrado público indispensable.
 
 ###### Artículo 25.
 
 El fraccionamiento residencial campestre deberá tener las características siguientes:
 
-Se destinará a fines residenciales, con el objeto de obtener el máximo aprovechamiento de las condiciones favorables de la naturaleza y la riqueza escénica del lugar;
+a) Se destinará a fines residenciales, con el objeto de obtener el máximo aprovechamiento de las condiciones favorables de la naturaleza y la riqueza escénica del lugar;
 
-Podrá tener zonas destinadas a comercios, sin que éstos puedan establecerse fuera de las zonas previamente señaladas para ello en el proyecto aprobado;
+b) Podrá tener zonas destinadas a comercios, sin que éstos puedan establecerse fuera de las zonas previamente señaladas para ello en el proyecto aprobado;
 
-Los lotes deberán tener como dimensiones mínimas un frente de veinte metros y una superficie de seiscientos metros cuadrados;
+c) Los lotes deberán tener como dimensiones mínimas un frente de veinte metros y una superficie de seiscientos metros cuadrados;
 
-Se destinará a espacios libres, como mínimo, el cuarenta por ciento de la superficie de cada lote. Las construcciones deberán remeterse cuatro metros del alineamiento;
+d) Se destinará a espacios libres, como mínimo, el cuarenta por ciento de la superficie de cada lote. Las construcciones deberán remeterse cuatro metros del alineamiento;
 
-Se prohibirá el establecimiento de granjas, establos, zahurdas o industrias.
+e) Se prohibirá el establecimiento de granjas, establos, zahurdas o industrias.
 
 ###### Artículo 26.
 
 Las obras mínimas de urbanización de los fraccionamientos residenciales, serán las siguientes:
 
-Abastecimiento de agua potable suficiente para la probable densidad de población, con una dotación mínima de doscientos litros diarios por habitante;
+a) Abastecimiento de agua potable suficiente para la probable densidad de población, con una dotación mínima de doscientos litros diarios por habitante;
 
-Red de distribución de agua potable;
+b) Red de distribución de agua potable;
 
-Desagüe general del fraccionamiento;
+c) Desagüe general del fraccionamiento;
 
-Alcantarillado, y en su defecto, el uso de tanques sépticos, cuando sea posible y recomendable.
+d) Alcantarillado, y en su defecto, el uso de tanques sépticos, cuando sea posible y recomendable.
 
 ###### Artículo 27.
 
 Las obras de urbanización complementarias en estos fraccionamientos, serán las siguientes:
 
-Pavimento de asfalto, concreto asfáltico, concreto hidráulico o material pétreo, en los arroyos de las calles;
+a) Pavimento de asfalto, concreto asfáltico, concreto hidráulico o material pétreo, en los arroyos de las calles;
 
-Pavimento de concreto en las aceras y andadores, o bien, de cualquier otro material que lo pueda substituir, a juicio de la Secretaría de Desarrollo Urbano y Obras Públicas;
+b) Pavimento de concreto en las aceras y andadores, o bien, de cualquier otro material que lo pueda substituir, a juicio de la Secretaría de Desarrollo Urbano y Obras Públicas;
 
-Guarniciones de concreto o piedra;
+c) Guarniciones de concreto o piedra;
 
-Red de distribución de energía eléctrica para uso doméstico, e instalación del alumbrado público;
+d) Red de distribución de energía eléctrica para uso doméstico, e instalación del alumbrado público;
 
-Placas de nomenclatura;
+e) Placas de nomenclatura;
 
-Camellones y arbolado, en las calles en que así lo determine la Secretaría de Desarrollo Urbano y Obras Públicas.
+f) Camellones y arbolado, en las calles en que así lo determine la Secretaría de Desarrollo Urbano y Obras Públicas.
 
 ###### Artículo 28.
 
 El fraccionamiento industrial deberá tener las características siguientes:
 
-Sus lotes se destinarán principalmente al establecimiento de industrias;
+a) Sus lotes se destinarán principalmente al establecimiento de industrias;
 
-Podrá contar con zonas comerciales;
+b) Podrá contar con zonas comerciales;
 
-Los lotes tendrán como dimensiones mínimas un frente de veinticinco metros y una superficie de mil metros cuadrados;
+c) Los lotes tendrán como dimensiones mínimas un frente de veinticinco metros y una superficie de mil metros cuadrados;
 
-Se destinará a espacios libres, como mínimo, el treinta y cinco por ciento de la superficie de cada lote. Las construcciones deberán remeterse cinco metros del alineamiento;
+d) Se destinará a espacios libres, como mínimo, el treinta y cinco por ciento de la superficie de cada lote. Las construcciones deberán remeterse cinco metros del alineamiento;
 
-No se permitirá el uso de tanques sépticos.
+e) No se permitirá el uso de tanques sépticos.
 
 ###### Artículo 29.
 
 Las obras mínimas de urbanización en estos fraccionamientos, serán las siguientes:
 
-Abastecimiento de agua potable suficiente para los fines del fraccionamiento;
+a) Abastecimiento de agua potable suficiente para los fines del fraccionamiento;
 
-Desagüe general del fraccionamiento;
+b) Desagüe general del fraccionamiento;
 
-Red de distribución de agua potable y alcantarillado.
+c) Red de distribución de agua potable y alcantarillado.
 
 ###### Artículo 30.
 
 Las obras de urbanización complementarias en tales fraccionamientos, serán las siguientes:
 
-Pavimentos de asfalto, concreto asfáltico o hidráulico en los arroyos de las calles;
+a) Pavimentos de asfalto, concreto asfáltico o hidráulico en los arroyos de las calles;
 
-Pavimento de concreto o asfalto, en las aceras;
+b) Pavimento de concreto o asfalto, en las aceras;
 
-Guarniciones de concreto o piedra;
+c) Guarniciones de concreto o piedra;
 
-Red de distribución de energía eléctrica para uso particular, e instalación del alumbrado público;
+d) Red de distribución de energía eléctrica para uso particular, e instalación del alumbrado público;
 
-Placas de nomenclatura;
+e) Placas de nomenclatura;
 
-Camellones y arbolado en las calles en que así lo determine la Secretaría de Desarrollo Urbano y Obras Públicas;
+f) Camellones y arbolado en las calles en que así lo determine la Secretaría de Desarrollo Urbano y Obras Públicas;
 
-Espuelas de ferrocarril cuando sea posible.
+g) Espuelas de ferrocarril cuando sea posible.
 
 ###### Artículo 31.
 
 El fraccionamiento de granjas deberá tener las características siguientes:
 
-Sus lotes se destinarán principalmente al establecimiento de granjas agropecuarias;
+a) Sus lotes se destinarán principalmente al establecimiento de granjas agropecuarias;
 
-Los lotes tendrán como dimensiones mínimas, un frente de veinticinco metros y una superficie de mil quinientos metros cuadrados;
+b) Los lotes tendrán como dimensiones mínimas, un frente de veinticinco metros y una superficie de mil quinientos metros cuadrados;
 
-Se destinará a espacios libres, como mínimo, el cincuenta por ciento del área de cada lote.
+c) Se destinará a espacios libres, como mínimo, el cincuenta por ciento del área de cada lote.
 
 ###### Artículo 32.
 
 Las obras mínimas de urbanización en estos fraccionamientos, serán las siguientes:
 
-Abastecimiento de agua potable suficiente para la probable densidad de población del fraccionamiento con una dotación mínima de trescientos litros diarios por habitante;
+a) Abastecimiento de agua potable suficiente para la probable densidad de población del fraccionamiento con una dotación mínima de trescientos litros diarios por habitante;
 
-Desagüe general del fraccionamiento;
+b) Desagüe general del fraccionamiento;
 
-Alcantarillado, y en su defecto, el uso de tanques sépticos, cuando sea posible y recomendable;
+c) Alcantarillado, y en su defecto, el uso de tanques sépticos, cuando sea posible y recomendable;
 
-Red de distribución de agua potable.
+d) Red de distribución de agua potable.
 
 ###### Artículo 33.
 
 Las obras de urbanización complementarias en estos fraccionamientos, serán las siguientes:
 
-Conformación y consolidación de los arroyos de las calles;
+a) Conformación y consolidación de los arroyos de las calles;
 
-Guarniciones;
+b) Guarniciones;
 
-Red de distribución de energía eléctrica para uso doméstico, e instalación del alumbrado público;
+c) Red de distribución de energía eléctrica para uso doméstico, e instalación del alumbrado público;
 
-Placas de nomenclatura;
+d) Placas de nomenclatura;
 
-Camellones y arbolado, en las calles en que así lo determine la Secretaría de Desarrollo Urbano y Obras Públicas.
+e) Camellones y arbolado, en las calles en que así lo determine la Secretaría de Desarrollo Urbano y Obras Públicas.
 
 ###### Artículo 34.
 
@@ -395,15 +395,15 @@ Aprobados los proyectos, presupuestos y demás requisitos para proceder a la urb
 
 La autorización de fusiones, subdivisiones, relotificaciones y fraccionamientos, se otorgará cuando no se afecten:
 
-Zonas arboladas;
+I. Zonas arboladas;
 
-Zonas de valores naturales o urbanos;
+II. Zonas de valores naturales o urbanos;
 
-Zonas de monumentos históricos;
+III. Zonas de monumentos históricos;
 
-Las medidas del lote tipo autorizado en la zona, y
+IV. Las medidas del lote tipo autorizado en la zona, y
 
-El equilibrio de la densidad de población.
+V. El equilibrio de la densidad de población.
 
 ###### Artículo 42.
 
@@ -421,9 +421,9 @@ Para realizar un fraccionamiento de terrenos será indispensable obtener autoriz
 
 Las personas físicas o morales que pretendan realizar un fraccionamiento, tendrán las siguientes obligaciones:
 
-Acreditar la propiedad y la posesión de los terrenos, así como la inexistencia de gravámenes de los mismos;
+I. Acreditar la propiedad y la posesión de los terrenos, así como la inexistencia de gravámenes de los mismos;
 
-Exhibir una constancia de apeo y deslinde judicial de los terrenos por fraccionar, o una constancia de apeo y deslinde administrativo que se haya realizado con la concurrencia de un técnico designado por el Ejecutivo del Estado y otro nombrado por el fraccionador.
+II. Exhibir una constancia de apeo y deslinde judicial de los terrenos por fraccionar, o una constancia de apeo y deslinde administrativo que se haya realizado con la concurrencia de un técnico designado por el Ejecutivo del Estado y otro nombrado por el fraccionador.
 
 Ambos técnicos deberán ser profesionistas titulados, con cédula de la Dirección General de Profesiones.
 
@@ -431,33 +431,33 @@ Previamente a la práctica del deslinde, el fraccionador deberá hacerlo saber a
 
 Las personas interesadas que no presenten objeción dentro del término indicado, se reputarán conformes con el deslinde y sus consecuencias. En caso de objeciones, la autoridad administrativa procurará avenir a las partes en convenio escrito. En caso de no lograrlo se segregará la porción del predio en disputa para los fines del fraccionamiento, a fin de que los interesados hagan valer sus derechos ante la autoridad judicial. Salvo los honorarios del técnico designado por el Ejecutivo local, todos los demás honorarios y gastos del deslinde serán por cuenta del fraccionador;
 
-Presentar el proyecto general de planificación del fraccionamiento, que constará de los planos relativos y una memoria descriptiva;
+III. Presentar el proyecto general de planificación del fraccionamiento, que constará de los planos relativos y una memoria descriptiva;
 
-Proveer al fraccionamiento de agua potable y desagüe;
+IV. Proveer al fraccionamiento de agua potable y desagüe;
 
-Donar a los municipios respectivos dentro de los límites del fraccionamiento, las superficies de terreno necesarias para la creación de vías públicas de acuerdo con el proyecto que se apruebe;
+V. Donar a los municipios respectivos dentro de los límites del fraccionamiento, las superficies de terreno necesarias para la creación de vías públicas de acuerdo con el proyecto que se apruebe;
 
-Establecer en las vías públicas del fraccionamiento los servicios públicos de agua potable, alcantarillado, alumbrado público y doméstico, pavimentos, aceras y jardines, conforme a las especificaciones que señale la autoridad;
+VI. Establecer en las vías públicas del fraccionamiento los servicios públicos de agua potable, alcantarillado, alumbrado público y doméstico, pavimentos, aceras y jardines, conforme a las especificaciones que señale la autoridad;
 
-Donar a los municipios, con la intervención del Ejecutivo del Estado, superficies de terrenos del área vendible del propio fraccionamiento, que exclusivamente se destinarán a espacios verdes y servicios públicos en las siguientes proporciones:
+VII. Donar a los municipios, con la intervención del Ejecutivo del Estado, superficies de terrenos del área vendible del propio fraccionamiento, que exclusivamente se destinarán a espacios verdes y servicios públicos en las siguientes proporciones:
 
-15% en el tipo residencial;
+a) 15% en el tipo residencial;
 
-10% en el tipo de habitación popular;
+b) 10% en el tipo de habitación popular;
 
-5% en el tipo industrial;
+c) 5% en el tipo industrial;
 
-4% en el tipo residencial campestre;
+d) 4% en el tipo residencial campestre;
 
-3% en el tipo de granjas.
+e) 3% en el tipo de granjas.
 
 Esta obligación en ningún caso podrá substituirse por otra;
 
-Cubrir al Fisco los impuestos y derechos que señalen las Leyes correspondientes;
+VIII. Cubrir al Fisco los impuestos y derechos que señalen las Leyes correspondientes;
 
-Otorgar una fianza por el equivalente al 5% del importe de las obras, en garantía de la conservación de las obras de urbanización por un año a partir de la fecha de recepción de las mismas; y
+IX. Otorgar una fianza por el equivalente al 5% del importe de las obras, en garantía de la conservación de las obras de urbanización por un año a partir de la fecha de recepción de las mismas; y
 
-Entregar las obras y el propio fraccionamiento al municipio, dentro de los plazos que se establezcan en la autorización respectiva o en su defecto de acuerdo a lo dispuesto en términos generales en esta Ley.
+X. Entregar las obras y el propio fraccionamiento al municipio, dentro de los plazos que se establezcan en la autorización respectiva o en su defecto de acuerdo a lo dispuesto en términos generales en esta Ley.
 
 ###### Artículo 45.
 
@@ -515,57 +515,57 @@ A efecto de llevar a cabo la promoción y ejecución de las unidades habitaciona
 
 La planificación y el establecimiento de las unidades habitacionales deberán tomar en cuenta:
 
-La ubicación de los terrenos;
+I. La ubicación de los terrenos;
 
-Los planes de desarrollo urbano;
+II. Los planes de desarrollo urbano;
 
-El número mínimo y máximo de viviendas en edificios multifamiliares;
+III. El número mínimo y máximo de viviendas en edificios multifamiliares;
 
-La apertura, ampliación, prolongación, rectificación, mejoramiento y clausura de vías públicas para servicio de la unidad habitacional;
+IV. La apertura, ampliación, prolongación, rectificación, mejoramiento y clausura de vías públicas para servicio de la unidad habitacional;
 
-El suministro y distribución de los servicios públicos de agua potable, drenaje, desagüe pluvial, gas, energía eléctrica, alumbrado público, comunicaciones telefónicas y otros;
+V. El suministro y distribución de los servicios públicos de agua potable, drenaje, desagüe pluvial, gas, energía eléctrica, alumbrado público, comunicaciones telefónicas y otros;
 
-La previsión sobre actividades educativas, culturales, asistenciales, deportivas, recreativas, cívicas, etc.;
+VI. La previsión sobre actividades educativas, culturales, asistenciales, deportivas, recreativas, cívicas, etc.;
 
-La construcción de oficinas para el desempeño de las funciones públicas de la Federación, el Estado y el Municipio respectivo;
+VII. La construcción de oficinas para el desempeño de las funciones públicas de la Federación, el Estado y el Municipio respectivo;
 
-La asignación de lugares para ejercer el comercio;
+VIII. La asignación de lugares para ejercer el comercio;
 
-La construcción de vías públicas;
+IX. La construcción de vías públicas;
 
-La altura de las edificaciones en las unidades habitacionales; y
+X. La altura de las edificaciones en las unidades habitacionales; y
 
-La preservación del medio ecológico.
+XI. La preservación del medio ecológico.
 
 ###### Artículo 58.
 
 Para la construcción de unidades habitacionales, la Secretaría de Desarrollo Urbano y Obras Públicas del Estado, vigilará que se dé cumplimiento a las especificaciones sobre:
 
-Ubicación, longitud y ancho de la vía pública;
+I. Ubicación, longitud y ancho de la vía pública;
 
-Densidad de población;
+II. Densidad de población;
 
-Areas de habitación y de funciones complementarias;
+III. Areas de habitación y de funciones complementarias;
 
-Proporciones de espacios libres, altura y volumen de edificios;
+IV. Proporciones de espacios libres, altura y volumen de edificios;
 
-Servicios públicos y dimensiones de superficies que les sean destinadas;
+V. Servicios públicos y dimensiones de superficies que les sean destinadas;
 
-Normas técnicas de salubridad pública y de seguridad;
+VI. Normas técnicas de salubridad pública y de seguridad;
 
-Nombre y nomenclatura de la unidad habitacional y señalamientos viales;
+VII. Nombre y nomenclatura de la unidad habitacional y señalamientos viales;
 
-Las que establezca la propia autoridad o el solicitante de la autorización.
+VIII. Las que establezca la propia autoridad o el solicitante de la autorización.
 
 ###### Artículo 59.
 
 Las personas que pretendan construir unidades o conjuntos habitacionales deberán recabar previamente de las autoridades correspondientes:
 
-Aprobación de la fuente y forma de abastecimiento de agua potable;
+I. Aprobación de la fuente y forma de abastecimiento de agua potable;
 
-Aprobación de los planos, estudios y normas técnicas referentes a salubridad, previsión ambiental y ordenación ecológica;
+II. Aprobación de los planos, estudios y normas técnicas referentes a salubridad, previsión ambiental y ordenación ecológica;
 
-Comprobación de que se dotará de energía eléctrica a la unidad tanto para usos domésticos como de alumbrado público y los demás servicios que se requieran.
+III. Comprobación de que se dotará de energía eléctrica a la unidad tanto para usos domésticos como de alumbrado público y los demás servicios que se requieran.
 
 ###### Artículo 60.
 
@@ -607,13 +607,13 @@ El certificado original a que aluden los artículos anteriores, no requerirá la
 
 El certificado original de propiedad de referencia, deberá cumplir y contener esencialmente los siguientes requisitos:
 
-Constancia de la autoridad competente, de que el adquirente de la vivienda satisface los requisitos del artículo 55 de esta Ley;
+I. Constancia de la autoridad competente, de que el adquirente de la vivienda satisface los requisitos del artículo 55 de esta Ley;
 
-Las firmas, del propietario del inmueble, y del adquirente;
+II. Las firmas, del propietario del inmueble, y del adquirente;
 
-Los datos generales de nombre y domicilio de las partes, descripción del bien, su identificación y características, localización, precio y señalamiento de beneficiarios del propietario en caso de fallecimiento de éste, y
+III. Los datos generales de nombre y domicilio de las partes, descripción del bien, su identificación y características, localización, precio y señalamiento de beneficiarios del propietario en caso de fallecimiento de éste, y
 
-Los demás que señale la autoridad competente al autorizar la construcción y constitución de la unidad habitacional de que se trate.
+IV. Los demás que señale la autoridad competente al autorizar la construcción y constitución de la unidad habitacional de que se trate.
 
 T I T U L O C U A R T O
 
@@ -643,25 +643,25 @@ Los derechos y obligaciones de los propietarios a que se refiere este precepto, 
 
 Para constituir el régimen de la propiedad en condominio, el propietario o propietarios deberán declarar su voluntad en escritura pública, en la cual se hará constar:
 
-La situación, dimensiones y linderos del terreno que corresponda al condominio de que se trate, con especificación precisa de su separación del resto de áreas y si está ubicado dentro de un conjunto o unidad urbana habitacional.
+I. La situación, dimensiones y linderos del terreno que corresponda al condominio de que se trate, con especificación precisa de su separación del resto de áreas y si está ubicado dentro de un conjunto o unidad urbana habitacional.
 
 Asimismo, cuando se trate de construcciones vastas, los límites de los edificios o de las alas o secciones que de por sí deban constituir condominios independientes, en virtud de que la ubicación y número de copropiedades origine la separación de los condominios en grupos distintos;
 
-Constancia de haber obtenido la declaratoria a que se refiere el artículo siguiente y de que las autoridades competentes han expedido las licencias, autorizaciones o permisos de construcciones urbanas y de salubridad, que requieran este tipo de obras;
+II. Constancia de haber obtenido la declaratoria a que se refiere el artículo siguiente y de que las autoridades competentes han expedido las licencias, autorizaciones o permisos de construcciones urbanas y de salubridad, que requieran este tipo de obras;
 
-Una descripción general de las construcciones y de la calidad de los materiales empleados o que vayan a emplearse;
+III. Una descripción general de las construcciones y de la calidad de los materiales empleados o que vayan a emplearse;
 
-La descripción de cada departamento, vivienda, casa o local, su número, situación, medidas, piezas de que conste, espacio para estacionamiento de vehículos, si lo hubiere, y demás datos necesarios para identificarlo;
+IV. La descripción de cada departamento, vivienda, casa o local, su número, situación, medidas, piezas de que conste, espacio para estacionamiento de vehículos, si lo hubiere, y demás datos necesarios para identificarlo;
 
-El valor nominal que para los efectos de esta Ley, se asigne a cada departamento, vivienda, casa o local, y el porcentaje que le corresponda sobre el valor total, también nominal, de las partes en condominio;
+V. El valor nominal que para los efectos de esta Ley, se asigne a cada departamento, vivienda, casa o local, y el porcentaje que le corresponda sobre el valor total, también nominal, de las partes en condominio;
 
-El destino general del condominio y el especial de cada departamento, vivienda, casa o local;
+VI. El destino general del condominio y el especial de cada departamento, vivienda, casa o local;
 
-Los bienes de propiedad común, su destino, con la especificación y detalles necesarios, y, en su caso, su situación, medidas, partes de que se compongan, características y demás datos necesarios para su identificación;
+VII. Los bienes de propiedad común, su destino, con la especificación y detalles necesarios, y, en su caso, su situación, medidas, partes de que se compongan, características y demás datos necesarios para su identificación;
 
-Características de la póliza de fianza que deben exhibir los obligados, para responder de la ejecución de la construcción y de los vicios de ésta. El monto de la fianza y el término de la misma serán determinados por las autoridades que expidan las licencias de construcción;
+VIII. Características de la póliza de fianza que deben exhibir los obligados, para responder de la ejecución de la construcción y de los vicios de ésta. El monto de la fianza y el término de la misma serán determinados por las autoridades que expidan las licencias de construcción;
 
-Los casos y condiciones en que pueda ser modificada la propia escritura.
+IX. Los casos y condiciones en que pueda ser modificada la propia escritura.
 
 Al apéndice de la escritura se agregarán, debidamente certificados por el notario, el plano general y los planos correspondientes a cada uno de los departamentos, viviendas, casas o locales y a los elementos comunes; así como el reglamento del propio condominio.
 
@@ -703,15 +703,15 @@ El derecho de cada condómino sobre los bienes comunes, será proporcional al va
 
 Serán objeto de propiedad común:
 
-El terreno, sótanos, pórticos, puertas de entrada, vestíbulos, galerías, corredores, escaleras, patios, jardines, senderos y calles interiores, y los espacios que se hayan señalado en las licencias de construcción como suficientes para estacionamiento de vehículos; siempre que sean de uso general;
+I. El terreno, sótanos, pórticos, puertas de entrada, vestíbulos, galerías, corredores, escaleras, patios, jardines, senderos y calles interiores, y los espacios que se hayan señalado en las licencias de construcción como suficientes para estacionamiento de vehículos; siempre que sean de uso general;
 
-Los locales destinados a la administración, portería y alojamiento del portero y los vigilantes; más los destinados a las instalaciones generales y servicios comunes;
+II. Los locales destinados a la administración, portería y alojamiento del portero y los vigilantes; más los destinados a las instalaciones generales y servicios comunes;
 
-Las obras, instalaciones, aparatos y demás objetos que sirvan al uso o disfrute común, tales como fosas, pozos, cisternas, tinacos, ascensores, montacargas, incineradores, estufas, hornos, bomba y motores, albañales, canales, conductos de distribución de agua, drenaje, calefacción, electricidad y gas; los locales y las obras de seguridad, deportivas, de recreo, de ornato, de recepción o reunión social y otras semejantes, con excepción de los que sirvan exclusivamente a cada departamento, vivienda, casa o local;
+III. Las obras, instalaciones, aparatos y demás objetos que sirvan al uso o disfrute común, tales como fosas, pozos, cisternas, tinacos, ascensores, montacargas, incineradores, estufas, hornos, bomba y motores, albañales, canales, conductos de distribución de agua, drenaje, calefacción, electricidad y gas; los locales y las obras de seguridad, deportivas, de recreo, de ornato, de recepción o reunión social y otras semejantes, con excepción de los que sirvan exclusivamente a cada departamento, vivienda, casa o local;
 
-Los cimientos, estructuras, muros de carga y los techos de uso general, y
+IV. Los cimientos, estructuras, muros de carga y los techos de uso general, y
 
-Cualesquiera otras partes del inmueble, locales, obras, aparatos o instalaciones que por la unanimidad de los condóminos, se resuelva usar o disfrutar en común o que se establezcan con tal carácter en el reglamento del condominio o en la escritura constitutiva.
+V. Cualesquiera otras partes del inmueble, locales, obras, aparatos o instalaciones que por la unanimidad de los condóminos, se resuelva usar o disfrutar en común o que se establezcan con tal carácter en el reglamento del condominio o en la escritura constitutiva.
 
 ###### Artículo 79.
 
@@ -771,13 +771,13 @@ En los condominios de construcción vertical, las obras que requieran los techos
 
 Para las obras en los bienes comunes e instalaciones generales, se observarán las siguientes reglas:
 
-Las obras necesarias para mantener el condominio en buen estado de seguridad, estabilidad y conservación y para que los servicios funcionen normal y eficazmente, se efectuarán por el administrador previa licencia, en su caso, de las autoridades competentes del Gobierno del Estado, bastando la conformidad del comité de vigilancia y sin necesidad del acuerdo de los condóminos, con cargo al fondo de gastos de mantenimiento y administración. Cuando éste no baste o sea preciso efectuar obras no previstas, el administrador convocará a asamblea de condóminos, a fin de que, conforme lo prevenga el reglamento del condominio, resuelvan lo conducente;
+I. Las obras necesarias para mantener el condominio en buen estado de seguridad, estabilidad y conservación y para que los servicios funcionen normal y eficazmente, se efectuarán por el administrador previa licencia, en su caso, de las autoridades competentes del Gobierno del Estado, bastando la conformidad del comité de vigilancia y sin necesidad del acuerdo de los condóminos, con cargo al fondo de gastos de mantenimiento y administración. Cuando éste no baste o sea preciso efectuar obras no previstas, el administrador convocará a asamblea de condóminos, a fin de que, conforme lo prevenga el reglamento del condominio, resuelvan lo conducente;
 
-El enajenante es responsable de los vicios de construcción del condominio. El resto de los condóminos podrá proceder a la reparación de los mismos, en la proporción que cada uno represente sobre el valor total del condominio, dejando a salvo sus derechos para repetir contra aquél, o hacer efectiva la fianza que prevé el Artículo 70, fracción VIII;
+II. El enajenante es responsable de los vicios de construcción del condominio. El resto de los condóminos podrá proceder a la reparación de los mismos, en la proporción que cada uno represente sobre el valor total del condominio, dejando a salvo sus derechos para repetir contra aquél, o hacer efectiva la fianza que prevé el Artículo 70, fracción VIII;
 
-Para realizar obras puramente voluntarias, que aunque se traduzcan en mejor aspecto o mayor comodidad, no aumenten el valor del condominio, u obras que sin ser necesarias sí lo aumenten, se requerirá el voto aprobatorio del 75% de los condóminos, reunidos en asamblea;
+III. Para realizar obras puramente voluntarias, que aunque se traduzcan en mejor aspecto o mayor comodidad, no aumenten el valor del condominio, u obras que sin ser necesarias sí lo aumenten, se requerirá el voto aprobatorio del 75% de los condóminos, reunidos en asamblea;
 
-Las reparaciones o reposiciones urgentes en los bienes comunes e instalaciones generales, podrán ser efectuadas por los condóminos, en caso de falta de administrador;
+IV. Las reparaciones o reposiciones urgentes en los bienes comunes e instalaciones generales, podrán ser efectuadas por los condóminos, en caso de falta de administrador;
 
 Se prohiben las obras que puedan poner en peligro la seguridad, estabilidad y conservación o afecten la comodidad del condominio; las que impidan permanentemente el uso de una parte o servicio común, aunque sea a un sólo dueño, y las que demeriten cualquier departamento, vivienda, casa o local. En los dos últimos casos las obras podrán llevarse a cabo, sin embargo, si existe acuerdo unánime entre los condóminos y en el último, además si se indemniza al afectado a su plena satisfacción.
 
@@ -789,15 +789,15 @@ De la Administración del Condominio
 
 La asamblea de condóminos es el órgano supremo del condominio. La asamblea podrá ser general o de grupo y ambas se regirán por las siguientes prevenciones:
 
-Las asambleas generales se celebrarán por lo menos una al año, y ambos cuantas veces sean convocadas conforme a esta Ley y el reglamento del condominio;
+I. Las asambleas generales se celebrarán por lo menos una al año, y ambos cuantas veces sean convocadas conforme a esta Ley y el reglamento del condominio;
 
-Cada condómino gozará de un número de votos igual al porcentaje del valor que su departamento, vivienda, casa o local, represente en el total del condominio;
+II. Cada condómino gozará de un número de votos igual al porcentaje del valor que su departamento, vivienda, casa o local, represente en el total del condominio;
 
-La votación será personal, nominal y directa; pero el reglamento del condominio puede facultar la representación y determinar otras formas y procedimientos;
+III. La votación será personal, nominal y directa; pero el reglamento del condominio puede facultar la representación y determinar otras formas y procedimientos;
 
-Las resoluciones de la asamblea se tomarán por mayoría simple de votos, excepto en los casos en que la presente Ley y el reglamento del condominio prescriban una mayoría especial;
+IV. Las resoluciones de la asamblea se tomarán por mayoría simple de votos, excepto en los casos en que la presente Ley y el reglamento del condominio prescriban una mayoría especial;
 
-Cuando un solo condómino represente más del 50% de los votos, se requerirá, además el 50% de los votos restantes, para que sean válidos los acuerdos. Cuando no se llegue a acuerdo válido, el condómino mayoritario o el grupo de minoritarios podrá someter la discrepancia en los términos del artículo 104; facultándose a los minoritarios para hacerse representar por persona distinta al administrador.
+V. Cuando un solo condómino represente más del 50% de los votos, se requerirá, además el 50% de los votos restantes, para que sean válidos los acuerdos. Cuando no se llegue a acuerdo válido, el condómino mayoritario o el grupo de minoritarios podrá someter la discrepancia en los términos del artículo 104; facultándose a los minoritarios para hacerse representar por persona distinta al administrador.
 
 ###### Artículo 92.
 
@@ -813,21 +813,21 @@ Será quorum legal en las asambleas, el 90% de votantes en la primera convocator
 
 La asamblea tendrá las siguientes facultades:
 
-Nombrar y remover libremente al administrador quién podrá ser o no alguno de los condóminos, y al comité de vigilancia;
+I. Nombrar y remover libremente al administrador quién podrá ser o no alguno de los condóminos, y al comité de vigilancia;
 
-Precisar las responsabilidades del administrador y de los condóminos;
+II. Precisar las responsabilidades del administrador y de los condóminos;
 
-Resolver sobre la clase y monto de la garantía que deba otorgar el administrador respecto al fiel desempeño de su misión y al manejo de los fondos a su cuidado;
+III. Resolver sobre la clase y monto de la garantía que deba otorgar el administrador respecto al fiel desempeño de su misión y al manejo de los fondos a su cuidado;
 
-Examinar, y, en su caso, aprobar, el estado de cuenta anual que someta el administrador a su consideración;
+IV. Examinar, y, en su caso, aprobar, el estado de cuenta anual que someta el administrador a su consideración;
 
-Discutir, y en su caso, aprobar el presupuesto de gastos para el año siguiente;
+V. Discutir, y en su caso, aprobar el presupuesto de gastos para el año siguiente;
 
-Establecer las cuotas a cargo de los condóminos para constituir un fondo destinado a los gastos de mantenimiento y administración, y otro fondo de reserva, para la adquisición o reposición de implementos y maquinaria con que deba contar el condominio. El pago podrá dividirse en mensualidades que habrán de cubrirse por adelantado. El monto de estos fondos se integrará en proporción al valor de cada departamento, vivienda, casa o local establecido en la escritura constitutiva;
+VI. Establecer las cuotas a cargo de los condóminos para constituir un fondo destinado a los gastos de mantenimiento y administración, y otro fondo de reserva, para la adquisición o reposición de implementos y maquinaria con que deba contar el condominio. El pago podrá dividirse en mensualidades que habrán de cubrirse por adelantado. El monto de estos fondos se integrará en proporción al valor de cada departamento, vivienda, casa o local establecido en la escritura constitutiva;
 
-Modificar la escritura constitutiva del condominio y el reglamento del mismo de acuerdo con los preceptos aplicables;
+VII. Modificar la escritura constitutiva del condominio y el reglamento del mismo de acuerdo con los preceptos aplicables;
 
-Las demás que le confieran la presente Ley, el reglamento del condominio, la escritura constitutiva y otras disposiciones legales aplicables.
+VIII. Las demás que le confieran la presente Ley, el reglamento del condominio, la escritura constitutiva y otras disposiciones legales aplicables.
 
 ###### Artículo 95.
 
@@ -837,29 +837,29 @@ Los condominios serán administrados por la persona que designe la asamblea en l
 
 Corresponderá al administrador:
 
-Llevar el registro de acreedores para efecto de control de derechos a votaciones;
+I. Llevar el registro de acreedores para efecto de control de derechos a votaciones;
 
-Cuidar y vigilar las (sic) bienes del condominio y los servicios comunes y promover la integración, organización y desarrollo de la comunidad;
+II. Cuidar y vigilar las (sic) bienes del condominio y los servicios comunes y promover la integración, organización y desarrollo de la comunidad;
 
-Recabar y conservar los libros y la documentación relacionada con el condominio, los que en todo tiempo podrán ser consultados por los condóminos;
+III. Recabar y conservar los libros y la documentación relacionada con el condominio, los que en todo tiempo podrán ser consultados por los condóminos;
 
-Atender la operación de las instalaciones y servicios generales;
+IV. Atender la operación de las instalaciones y servicios generales;
 
-Realizar todos los actos de administración y conservación;
+V. Realizar todos los actos de administración y conservación;
 
-Ejecutar los acuerdos de la asamblea, salvo que ésta designe a otra persona;
+VI. Ejecutar los acuerdos de la asamblea, salvo que ésta designe a otra persona;
 
-Recaudar las cuotas para mantenimiento, administración y reserva, otorgando el recibo correspondiente;
+VII. Recaudar las cuotas para mantenimiento, administración y reserva, otorgando el recibo correspondiente;
 
-Entregar mensualmente a cada condómino un estado de cuenta que contenga: lista de las aportaciones de cuotas pagadas y pendientes de cubrir; una relación pormenorizada de los gastos en el mes y su aplicación según los objetivos de la fracción VII de este Artículo, y los saldos en cada uno.
+VIII. Entregar mensualmente a cada condómino un estado de cuenta que contenga: lista de las aportaciones de cuotas pagadas y pendientes de cubrir; una relación pormenorizada de los gastos en el mes y su aplicación según los objetivos de la fracción VII de este Artículo, y los saldos en cada uno.
 
 El condómino tendrá un plazo de cinco días, a partir de la entrega de dicha documentación, para formular las observaciones y objeciones que considere pertinentes. Transcurrido dicho plazo, se considerará que está de acuerdo con la misma, a reserva de la aprobación de la asamblea, que se dispone en la fracción IV del Artículo 94;
 
-Convocar a asambleas en la forma establecida por esta Ley;
+IX. Convocar a asambleas en la forma establecida por esta Ley;
 
-Cuidar que se conserven todas las disposiciones relativas al condominio, y
+X. Cuidar que se conserven todas las disposiciones relativas al condominio, y
 
-Realizar las demás funciones y cumplir las obligaciones a su cargo establecidas por la Ley, el reglamento del condominio, la escritura constitutiva y las demás disposiciones legales aplicables.
+XI. Realizar las demás funciones y cumplir las obligaciones a su cargo establecidas por la Ley, el reglamento del condominio, la escritura constitutiva y las demás disposiciones legales aplicables.
 
 ###### Artículo 97.
 
@@ -871,37 +871,37 @@ Las medidas que adopte y las disposiciones que dicte el administrador dentro de 
 
 El comité de vigilancia tendrá las siguientes atribuciones y deberes:
 
-Vigilar que el administrador cumpla los acuerdos de la asamblea y las funciones a su cargo establecidas en el Artículo 94;
+I. Vigilar que el administrador cumpla los acuerdos de la asamblea y las funciones a su cargo establecidas en el Artículo 94;
 
-Verificar los estados de cuenta e incumplimientos de condóminos que rinda e informe el administrador;
+II. Verificar los estados de cuenta e incumplimientos de condóminos que rinda e informe el administrador;
 
-Coadyuvar con el administrador para lograr que los condóminos cumplan sus obligaciones;
+III. Coadyuvar con el administrador para lograr que los condóminos cumplan sus obligaciones;
 
-Convocar a asamblea de condóminos cuando a su requerimiento, el administrador no lo haga dentro de los tres días siguientes, o cuando pretenda informar irregularidades en que haya incurrido el propio administrador;
+IV. Convocar a asamblea de condóminos cuando a su requerimiento, el administrador no lo haga dentro de los tres días siguientes, o cuando pretenda informar irregularidades en que haya incurrido el propio administrador;
 
-Las demás que se deriven de la Ley, el reglamento del condominio y la escritura constitutiva.
+V. Las demás que se deriven de la Ley, el reglamento del condominio y la escritura constitutiva.
 
 ###### Artículo 99.
 
 El reglamento del condominio contendrá, por lo menos, lo siguiente:
 
-Los derechos y obligaciones de los condóminos, referidos a los bienes de uso común, especificando estos últimos, así como las limitaciones a que queda sujeto el ejercicio del derecho de usar tales bienes, y los propios;
+I. Los derechos y obligaciones de los condóminos, referidos a los bienes de uso común, especificando estos últimos, así como las limitaciones a que queda sujeto el ejercicio del derecho de usar tales bienes, y los propios;
 
-Las medidas convenientes para la mejor administración, mantenimiento y operación del condominio;
+II. Las medidas convenientes para la mejor administración, mantenimiento y operación del condominio;
 
-Las disposiciones necesarias, que propicien la integración, organización y operación del condominio;
+III. Las disposiciones necesarias, que propicien la integración, organización y operación del condominio;
 
-Forma de convocar a asamblea de condóminos y persona que la presidirá;
+IV. Forma de convocar a asamblea de condóminos y persona que la presidirá;
 
-Forma de designación y facultades del administrador;
+V. Forma de designación y facultades del administrador;
 
-Requisitos que debe reunir el administrador y bases de remuneración de sus servicios;
+VI. Requisitos que debe reunir el administrador y bases de remuneración de sus servicios;
 
-Casos en que proceda la remoción del administrador;
+VII. Casos en que proceda la remoción del administrador;
 
-Lo establecido en las tres fracciones anteriores, con relación al comité de vigilancia;
+VIII. Lo establecido en las tres fracciones anteriores, con relación al comité de vigilancia;
 
-Las materias que le reserven la escritura constitutiva y la presente Ley.
+IX. Las materias que le reserven la escritura constitutiva y la presente Ley.
 
 C A P I T U L O IV
 
@@ -999,53 +999,53 @@ Los usuarios de servicios en tiempo compartido podrán ceder su derecho a la ocu
 
 Los usuarios de servicios en tiempo compartido tendrán los siguientes derechos:
 
-Usar, aprovechar y disfrutar en forma exclusiva la vivienda, departamento, habitación, casa, cabaña o local determinado en el contrato respectivo, durante el tiempo y en las fechas convenidas en el mismo;
+I. Usar, aprovechar y disfrutar en forma exclusiva la vivienda, departamento, habitación, casa, cabaña o local determinado en el contrato respectivo, durante el tiempo y en las fechas convenidas en el mismo;
 
-Usar, aprovechar y disfrutar, en unión de los demás usuarios, de las instalaciones, los servicios y de los demás bienes de uso común que las constituyan;
+II. Usar, aprovechar y disfrutar, en unión de los demás usuarios, de las instalaciones, los servicios y de los demás bienes de uso común que las constituyan;
 
-Ceder o traspasar a terceras personas los derechos derivados del contrato, con la limitación del número de usuarios a que se refiere el Artículo 114;
+III. Ceder o traspasar a terceras personas los derechos derivados del contrato, con la limitación del número de usuarios a que se refiere el Artículo 114;
 
-Transmitir por herencia los derechos del contrato;
+IV. Transmitir por herencia los derechos del contrato;
 
-Ceder temporalmente el derecho a los servicios, a la prestadora de los mismos, para que ésta los administre;
+V. Ceder temporalmente el derecho a los servicios, a la prestadora de los mismos, para que ésta los administre;
 
-Intercambiar los derechos contratados, con otros clientes del prestador de los servicios, tanto del inmueble de que se trate, como de otros filiales.
+VI. Intercambiar los derechos contratados, con otros clientes del prestador de los servicios, tanto del inmueble de que se trate, como de otros filiales.
 
 ###### Artículo 119.
 
 Los usuarios de servicios en tiempo compartido tendrán las siguientes obligaciones:
 
-Pagar las cuotas convenidas con el prestador de los servicios, por los conceptos de ocupación, uso y disfrute de los locales y por la operación, administración y mantenimiento de las instalaciones y los demás servicios operativos;
+I. Pagar las cuotas convenidas con el prestador de los servicios, por los conceptos de ocupación, uso y disfrute de los locales y por la operación, administración y mantenimiento de las instalaciones y los demás servicios operativos;
 
-Cuidar los bienes y equipo existentes en los departamentos, viviendas, casas, habitaciones, cabañas o locales que usen y disfruten, así como los demás bienes y las instalaciones de uso común, dándoles un uso normal de acuerdo con su destino;
+II. Cuidar los bienes y equipo existentes en los departamentos, viviendas, casas, habitaciones, cabañas o locales que usen y disfruten, así como los demás bienes y las instalaciones de uso común, dándoles un uso normal de acuerdo con su destino;
 
-Responder por los daños y perjuicios causados a dichos bienes por el propio usuario o por las terceras personas a favor de las cuales éste haya substituído sus derechos de uso y disfrute de las instalaciones.
+III. Responder por los daños y perjuicios causados a dichos bienes por el propio usuario o por las terceras personas a favor de las cuales éste haya substituído sus derechos de uso y disfrute de las instalaciones.
 
 ###### Artículo 120.
 
 El prestador de los servicios en tiempo compartido, tendrá los siguientes derechos:
 
-Percibir las cuotas convenidas por la ocupación y disfrute de las instalaciones y por la operación, administración y mantenimiento de las mismas, así como las correspondientes a los servicios accesorios de agua, energía eléctrica, teléfono, combustible, limpieza, vigilancia y seguridad;
+I. Percibir las cuotas convenidas por la ocupación y disfrute de las instalaciones y por la operación, administración y mantenimiento de las mismas, así como las correspondientes a los servicios accesorios de agua, energía eléctrica, teléfono, combustible, limpieza, vigilancia y seguridad;
 
-Disponer, sin responsabilidad, del derecho a la ocupación de las habitaciones, casas, viviendas, departamentos, cabañas o locales, y al uso y disfrute de los servicios correspondientes, durante el tiempo contratado por los usuarios, en el caso de que éstos faltaren al pago de una anualidad siendo ésta la forma convenida de pago.
+II. Disponer, sin responsabilidad, del derecho a la ocupación de las habitaciones, casas, viviendas, departamentos, cabañas o locales, y al uso y disfrute de los servicios correspondientes, durante el tiempo contratado por los usuarios, en el caso de que éstos faltaren al pago de una anualidad siendo ésta la forma convenida de pago.
 
 ###### Artículo 121.
 
 El prestador de los servicios en tiempo compartido, tendrá las siguientes obligaciones:
 
-Acreditar su personalidad como propietario, poseedor o administrador de las instalaciones generadoras de los servicios, así como tener autorización del Ejecutivo del Estado para dar los servicios respectivos. Para otorgarse la autorización de los servicios en tiempo compartido, se fijará previamente al prestador de los servicios el otorgamiento de una fianza o garantía por el Ejecutivo que proteja suficientemente a los futuros usuarios. No podrá celebrarse contrato alguno sin que el prestador de servicios otorgue previamente dicha garantía;
+I. Acreditar su personalidad como propietario, poseedor o administrador de las instalaciones generadoras de los servicios, así como tener autorización del Ejecutivo del Estado para dar los servicios respectivos. Para otorgarse la autorización de los servicios en tiempo compartido, se fijará previamente al prestador de los servicios el otorgamiento de una fianza o garantía por el Ejecutivo que proteja suficientemente a los futuros usuarios. No podrá celebrarse contrato alguno sin que el prestador de servicios otorgue previamente dicha garantía;
 
-Operar las instalaciones, bienes y servicios afectos a la modalidad de tiempo compartido;
+II. Operar las instalaciones, bienes y servicios afectos a la modalidad de tiempo compartido;
 
-Dar servicio de recepción a los usuarios contratantes;
+III. Dar servicio de recepción a los usuarios contratantes;
 
-Asear y tener permanentemente arregladas las habitaciones y los lugares e instalaciones de uso común;
+IV. Asear y tener permanentemente arregladas las habitaciones y los lugares e instalaciones de uso común;
 
-Vigilar los bienes y dar servicio de seguridad a los usuarios de los mismos;
+V. Vigilar los bienes y dar servicio de seguridad a los usuarios de los mismos;
 
-Reparar y mantener los muebles e inmuebles objeto de los servicios de manera que su funcionamiento sea el más adecuado;
+VI. Reparar y mantener los muebles e inmuebles objeto de los servicios de manera que su funcionamiento sea el más adecuado;
 
-Proporcionar los suministros normales de hotelería o de hospedaje dentro de las instalaciones contratadas.
+VII. Proporcionar los suministros normales de hotelería o de hospedaje dentro de las instalaciones contratadas.
 
 ###### Artículo 122.
 
@@ -1063,27 +1063,27 @@ Los propietarios o poseedores, directores y administradores de obras en proceso 
 
 Son infracciones comunes en relación a los fraccionamientos, unidades habitacionales y condominios, las siguientes:
 
-No proporcionar los informes que solicite la autoridad o rendirlos con falsedad o fuera del plazo señalado para ello, lo que se sancionará con multa de quinientos a un mil pesos;
+I. No proporcionar los informes que solicite la autoridad o rendirlos con falsedad o fuera del plazo señalado para ello, lo que se sancionará con multa de quinientos a un mil pesos;
 
-Construir obras diferentes de las autorizadas o dar uso distinto a la autorización, lo que se sancionará con multa de mil a cincuenta mil pesos o a criterio de la autoridad competente, por un importe de hasta el 10% del valor de la obra ejecutada;
+II. Construir obras diferentes de las autorizadas o dar uso distinto a la autorización, lo que se sancionará con multa de mil a cincuenta mil pesos o a criterio de la autoridad competente, por un importe de hasta el 10% del valor de la obra ejecutada;
 
-Realizar edificaciones sin la autorización previa, lo que se sancionará con multa de tres mil a cincuenta mil pesos o a criterio de la autoridad competente, por un importe de hasta el 10% del valor de la obra realizada;
+III. Realizar edificaciones sin la autorización previa, lo que se sancionará con multa de tres mil a cincuenta mil pesos o a criterio de la autoridad competente, por un importe de hasta el 10% del valor de la obra realizada;
 
-Edificar sin cumplir las especificaciones técnicas o los diseños aprobados, lo que se sancionará en los mismos términos de la infracción, contenida en la fracción anterior;
+IV. Edificar sin cumplir las especificaciones técnicas o los diseños aprobados, lo que se sancionará en los mismos términos de la infracción, contenida en la fracción anterior;
 
-No acatar la orden de suspender la obra o de cumplir una medida de seguridad, lo que se sancionará con multa de cinco mil a cien mil pesos;
+V. No acatar la orden de suspender la obra o de cumplir una medida de seguridad, lo que se sancionará con multa de cinco mil a cien mil pesos;
 
-Realizar servicios públicos sin ajustarse a las especificaciones aprobadas, lo que se sancionará con multa de mil a cincuenta mil pesos o a criterio de la autoridad competente, por un importe de hasta el 10% del valor de la obra realizada;
+VI. Realizar servicios públicos sin ajustarse a las especificaciones aprobadas, lo que se sancionará con multa de mil a cincuenta mil pesos o a criterio de la autoridad competente, por un importe de hasta el 10% del valor de la obra realizada;
 
-Realizar ampliaciones, aperturas, prolongaciones o rectificaciones de vías públicas sin autorización para ello, lo que se sancionará con multa de mil a cincuenta mil pesos;
+VII. Realizar ampliaciones, aperturas, prolongaciones o rectificaciones de vías públicas sin autorización para ello, lo que se sancionará con multa de mil a cincuenta mil pesos;
 
-Fusionar o dividir predios sin autorización o en forma distinta a la autorizada, lo que se sancionará con multa de mil a cien mil pesos; o a criterio de la autoridad competente, por un importe de \$100.00 por metro cuadrado de la superficie total del inmueble de que se trate;
+VIII. Fusionar o dividir predios sin autorización o en forma distinta a la autorizada, lo que se sancionará con multa de mil a cien mil pesos; o a criterio de la autoridad competente, por un importe de \$100.00 por metro cuadrado de la superficie total del inmueble de que se trate;
 
-Impedir las inspecciones o supervisiones de un predio u obra o la instalación de servicios, o no tener a la vista los planos y las autorizaciones respectivas, lo que se sancionará con multa de mil a cincuenta mil pesos;
+IX. Impedir las inspecciones o supervisiones de un predio u obra o la instalación de servicios, o no tener a la vista los planos y las autorizaciones respectivas, lo que se sancionará con multa de mil a cincuenta mil pesos;
 
-Alterar o modificar planos aprobados, sin autorización de la autoridad, lo que se sancionará con multa de mil a cien mil pesos;
+X. Alterar o modificar planos aprobados, sin autorización de la autoridad, lo que se sancionará con multa de mil a cien mil pesos;
 
-A los notarios que realicen convenio o contratos u otro acto relacionado, con contravención a esta Ley, se les sancionará con multa de mil a cien mil pesos, sin perjuicio de que pueda solicitarse a la autoridad competente la cancelación del "fiat" respectivo.
+XI. A los notarios que realicen convenio o contratos u otro acto relacionado, con contravención a esta Ley, se les sancionará con multa de mil a cien mil pesos, sin perjuicio de que pueda solicitarse a la autoridad competente la cancelación del "fiat" respectivo.
 
 En los casos de las fracciones II, III, IV y VI de este Artículo, a juicio de la autoridad se podrá optar por la demolición de las obras no autorizadas o irregulares, sin perjuicio de la sanción pecuniaria.
 
@@ -1103,29 +1103,29 @@ Las medidas de seguridad serán de inmediata ejecución y se aplicarán sin perj
 
 Para el efecto se establecen las siguientes:
 
-La suspensión de la construcción de las obras cuando:
+I. La suspensión de la construcción de las obras cuando:
 
-no se ajusten a los proyectos aprobados;
+a) no se ajusten a los proyectos aprobados;
 
-sean inseguras;
+b) sean inseguras;
 
-no cumplan con las normas de salubridad o el equilibrio ecológico;
+c) no cumplan con las normas de salubridad o el equilibrio ecológico;
 
-no se ajusten a las normas técnicas establecidas;
+d) no se ajusten a las normas técnicas establecidas;
 
-La suspensión de toda clase de trámites ante el Registro Público de la Propiedad;
+II. La suspensión de toda clase de trámites ante el Registro Público de la Propiedad;
 
-La suspensión de la autorización legal para vender, cuando el vendedor se niegue a escriturar no obstante haber recibido la totalidad del precio;
+III. La suspensión de la autorización legal para vender, cuando el vendedor se niegue a escriturar no obstante haber recibido la totalidad del precio;
 
-La demolición de las construcciones que pongan en peligro inminente la seguridad o la salubridad públicas;
+IV. La demolición de las construcciones que pongan en peligro inminente la seguridad o la salubridad públicas;
 
-La demolición de construcciones o el retiro de cualquier obstáculo existente en áreas verdes, en un servicio público, en áreas de propiedad común, en instalaciones en servicios de condominio si no está acordado por la asamblea y en las unidades habitacionales si no está autorizado por quien tenga facultad para ello.
+V. La demolición de construcciones o el retiro de cualquier obstáculo existente en áreas verdes, en un servicio público, en áreas de propiedad común, en instalaciones en servicios de condominio si no está acordado por la asamblea y en las unidades habitacionales si no está autorizado por quien tenga facultad para ello.
 
 En todo caso de demolición de obras o construcciones se requerirá dictamen pericial previo y suficiente cuando no sea evidente y grave el peligro que representen;
 
-Revocación de autorizaciones. Esta revocación se aplicará cuando los fraccionadores resulten responsables de evasión de impuestos a juicio del Ejecutivo, y
+VI. Revocación de autorizaciones. Esta revocación se aplicará cuando los fraccionadores resulten responsables de evasión de impuestos a juicio del Ejecutivo, y
 
-Intervención de fraccionamientos por el Gobierno del Estado.
+VII. Intervención de fraccionamientos por el Gobierno del Estado.
 
 Para la aplicación de cualesquiera de las sanciones a que se refiere el presente artículo, se citará al presunto infractor formalmente si se tuviere su domicilio, y de ignorarse éste, por medio de una sola notificación que se publicará en el Periódico Oficial del Estado, cuando menos con anticipación de cinco días a la fecha señalada para oirlo en defensa de sus intereses. La notificación contendrá los datos relativos a la oficina donde comparecerá, el día y hora señalados para la audiencia, y su objeto.
 
@@ -1133,49 +1133,49 @@ Para la aplicación de cualesquiera de las sanciones a que se refiere el present
 
 La intervención de un fraccionamiento, a que alude la fracción VII del artículo precedente, se aplicará a criterio del Titular del Poder Ejecutivo, y se sujetará a los siguientes requisitos:
 
-Se aplicará en casos de reincidencia en las violaciones o desobediencia a las órdenes de la autoridad estatal;
+a) Se aplicará en casos de reincidencia en las violaciones o desobediencia a las órdenes de la autoridad estatal;
 
-Se fundará siempre en razones de orden público o de evidente interés general;
+b) Se fundará siempre en razones de orden público o de evidente interés general;
 
-Tenderá a proteger primaria y fundamentalmente los intereses legítimos de los adquirentes de lotes que resulten afectados por el incumplimiento del propietario remiso;
+c) Tenderá a proteger primaria y fundamentalmente los intereses legítimos de los adquirentes de lotes que resulten afectados por el incumplimiento del propietario remiso;
 
-Se limitará a cumplimentar en defecto del fraccionador los fines normales y habituales de un fraccionamiento regular;
+d) Se limitará a cumplimentar en defecto del fraccionador los fines normales y habituales de un fraccionamiento regular;
 
-Procurarán ajustar el fraccionamiento intervenido al fiel cumplimiento de los postulados de esta Ley;
+e) Procurarán ajustar el fraccionamiento intervenido al fiel cumplimiento de los postulados de esta Ley;
 
-Perdurará todo el tiempo necesario para la realización de los fines colectivos y de orden público antes expresados;
+f) Perdurará todo el tiempo necesario para la realización de los fines colectivos y de orden público antes expresados;
 
-Cesará una vez desaparecida la causa fundamental que la activó y en su caso se devolverán los efectos patrimoniales y numerario remanente al propietario remiso;
+g) Cesará una vez desaparecida la causa fundamental que la activó y en su caso se devolverán los efectos patrimoniales y numerario remanente al propietario remiso;
 
-Realizará todos los actos que correspondan al fraccionador en relación con los lotes del fraccionamiento, procediendo en caso de abstención de aquél a firmar las escrituras o documentos de ventas relativas;
+h) Realizará todos los actos que correspondan al fraccionador en relación con los lotes del fraccionamiento, procediendo en caso de abstención de aquél a firmar las escrituras o documentos de ventas relativas;
 
-Podrá realizar las obras de urbanización y de dotación de servicios públicos del fraccionamiento intervenido, directamente o a través de tercero celebrando los contratos de obras relativos.
+i) Podrá realizar las obras de urbanización y de dotación de servicios públicos del fraccionamiento intervenido, directamente o a través de tercero celebrando los contratos de obras relativos.
 
 ###### Artículo 129.
 
 No podrá ser usada una obra ya concluída y se procederá a clausurarla o suspender su uso:
 
-Por haberse ejecutado sin licencia, cuando ésta sea requisito obligatorio;
+I. Por haberse ejecutado sin licencia, cuando ésta sea requisito obligatorio;
 
-Por haberse ejecutado modificando el proyecto, las especificaciones o los procedimiento aprobados;
+II. Por haberse ejecutado modificando el proyecto, las especificaciones o los procedimiento aprobados;
 
-Por haberse ejecutado sin director responsable, cuando este requisito sea obligatorio;
+III. Por haberse ejecutado sin director responsable, cuando este requisito sea obligatorio;
 
-Por carecer de autorización para usarla.
+IV. Por carecer de autorización para usarla.
 
 ###### Artículo 130.
 
 Cometerá delito de fraude específico, y se sancionará conforme al Código Penal del Estado:
 
-El que habiendo recibido el precio de la cosa, no otorgue la escritura definitiva en un plazo de noventa días naturales a partir de la fecha del pago total; siempre que hubiese sido requerido para ello;
+I. El que habiendo recibido el precio de la cosa, no otorgue la escritura definitiva en un plazo de noventa días naturales a partir de la fecha del pago total; siempre que hubiese sido requerido para ello;
 
-El que habiendo recibido el precio de la cosa, exija al adquirente, a cambio de otorgarle la escritura definitiva, cantidades adicionales a lo pactado;
+II. El que habiendo recibido el precio de la cosa, exija al adquirente, a cambio de otorgarle la escritura definitiva, cantidades adicionales a lo pactado;
 
-El que por cualquier medio obtenga del adquirente cantidades superiores a lo estipulado en el contrato respectivo;
+III. El que por cualquier medio obtenga del adquirente cantidades superiores a lo estipulado en el contrato respectivo;
 
-El que proporcione informaciones falsas para obtener la autorización necesaria para realizar las obras que regula esta Ley; y
+IV. El que proporcione informaciones falsas para obtener la autorización necesaria para realizar las obras que regula esta Ley; y
 
-El que contratare tiempo compartido, sin antes haber obtenido la autorización correspondiente del Ejecutivo y sin haber otorgado la fianza o garantía que se le exija por la prestación de los servicios de otorgamiento del uso compartido de que se trate.
+V. El que contratare tiempo compartido, sin antes haber obtenido la autorización correspondiente del Ejecutivo y sin haber otorgado la fianza o garantía que se le exija por la prestación de los servicios de otorgamiento del uso compartido de que se trate.
 
 ## TRANSITORIOS
 

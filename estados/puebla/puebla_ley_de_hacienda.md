@@ -28,31 +28,31 @@ Las disposiciones de esta Ley son de orden público e interés general y tienen 
 
 La Hacienda Pública del Estado se conforma por los ingresos provenientes de:
 
-Impuestos:
+I. Impuestos:
 
-Sobre Erogaciones por Remuneraciones al Trabajo Personal;
+a) Sobre Erogaciones por Remuneraciones al Trabajo Personal;
 
-Sobre Servicios de Hospedaje;
+b) Sobre Servicios de Hospedaje;
 
-Sobre Tenencia o Uso de Vehículos;
+c) Sobre Tenencia o Uso de Vehículos;
 
-Sobre Adquisición de Vehículos Automotores Usados;
+d) Sobre Adquisición de Vehículos Automotores Usados;
 
-Estatal Sobre Loterías, Rifas, Sorteos y Concursos, y
+e) Estatal Sobre Loterías, Rifas, Sorteos y Concursos, y
 
-Estatal Sobre la Realización de Juegos con Apuestas y Sorteos.
+f) Estatal Sobre la Realización de Juegos con Apuestas y Sorteos.
 
-Derechos;
+II. Derechos;
 
-Productos;
+III. Productos;
 
-Aprovechamientos;
+IV. Aprovechamientos;
 
-Participaciones en Ingresos Federales, Fondos y Recursos Participables, Incentivos Económicos, Fondos de Aportaciones Federales, Reasignaciones y demás ingresos;
+V. Participaciones en Ingresos Federales, Fondos y Recursos Participables, Incentivos Económicos, Fondos de Aportaciones Federales, Reasignaciones y demás ingresos;
 
-Ingresos extraordinarios, y
+VI. Ingresos extraordinarios, y
 
-Aquéllos que por cualquier título obtenga a su favor.
+VII. Aquéllos que por cualquier título obtenga a su favor.
 
 ###### Artículo 3.
 
@@ -70,11 +70,11 @@ Corresponde a las autoridades fiscales, establecer o convenir con autoridades fe
 
 El pago de los impuestos, derechos, productos y aprovechamientos a que se refiere esta Ley y demás leyes fiscales del Estado, deberá realizarse ante o a través de:
 
-Instituciones Bancarias y establecimientos autorizados;
+I. Instituciones Bancarias y establecimientos autorizados;
 
-Oficinas Receptoras de Pago, y
+II. Oficinas Receptoras de Pago, y
 
-Medios electrónicos.
+III. Medios electrónicos.
 
 *REFORMADO, P.O. 20 DE FEBRERO DE 2026*
 
@@ -94,11 +94,11 @@ Los contribuyentes que hayan realizado pagos indebidamente, podrán solicitar su
 
 Para efectos de la aplicación de las leyes fiscales del Estado de Puebla, se entenderá por:
 
-Persona física, el individuo con capacidad jurídica para ejercer derechos y contraer obligaciones ante las autoridades fiscales, identificado con su nombre, apellidos y, en su caso, clave de Registro Estatal de Contribuyentes;
+I. Persona física, el individuo con capacidad jurídica para ejercer derechos y contraer obligaciones ante las autoridades fiscales, identificado con su nombre, apellidos y, en su caso, clave de Registro Estatal de Contribuyentes;
 
-Persona moral, las sociedades mercantiles; así como, los organismos descentralizados, las instituciones de crédito, las sociedades civiles y las asociaciones civiles, que realicen actividades empresariales, y
+II. Persona moral, las sociedades mercantiles; así como, los organismos descentralizados, las instituciones de crédito, las sociedades civiles y las asociaciones civiles, que realicen actividades empresariales, y
 
-Unidad económica, las sucesiones, los fideicomisos y las asociaciones en participación a que se refiere la Ley General de Sociedades Mercantiles, o cualquier otra forma de asociación aun cuando no sean reconocidas como personas jurídicas conforme a otras disposiciones legales aplicables.
+III. Unidad económica, las sucesiones, los fideicomisos y las asociaciones en participación a que se refiere la Ley General de Sociedades Mercantiles, o cualquier otra forma de asociación aun cuando no sean reconocidas como personas jurídicas conforme a otras disposiciones legales aplicables.
 
 #### Capítulo II · DE LAS OBLIGACIONES DE LOS SUJETOS.
 
@@ -106,27 +106,27 @@ Unidad económica, las sucesiones, los fideicomisos y las asociaciones en partic
 
 Son obligaciones de los sujetos de los impuestos a que se refiere esta Ley, además de las que establecen los capítulos correspondientes y, las que dispongan las demás leyes fiscales aplicables, las siguientes:
 
-Registrar como domicilio fiscal en el Estado, el lugar donde se originen los actos o actividades gravados por los citados impuestos;
+I. Registrar como domicilio fiscal en el Estado, el lugar donde se originen los actos o actividades gravados por los citados impuestos;
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 20 DE FEBRERO DE 2026*
 
-Solicitar su inscripción en el Registro Estatal de Contribuyentes en cualquiera de las Oficinas Recaudadoras y de Orientación y Asistencia al Contribuyente, dentro de los diez días hábiles siguientes a la fecha en que se coloquen en la hipótesis de causación del impuesto, haciendo uso de las formas oficiales o los medios electrónicos que para tal efecto determine y publique la Secretaría de Planeación, Finanzas y Administración, señalando los datos y acompañando los documentos que en ellas se exijan.
+II. Solicitar su inscripción en el Registro Estatal de Contribuyentes en cualquiera de las Oficinas Recaudadoras y de Orientación y Asistencia al Contribuyente, dentro de los diez días hábiles siguientes a la fecha en que se coloquen en la hipótesis de causación del impuesto, haciendo uso de las formas oficiales o los medios electrónicos que para tal efecto determine y publique la Secretaría de Planeación, Finanzas y Administración, señalando los datos y acompañando los documentos que en ellas se exijan.
 
 Para efectos de la inscripción a través de medios electrónicos, el contribuyente deberá contar con su firma electrónica (FIEL), expedida por el Servicio de Administración Tributaria.
 
-Presentar ante cualquiera de las Oficinas Recaudadoras y de Orientación y Asistencia al Contribuyente o a través de los medios electrónicos autorizados, los avisos respectivos de cambio de nombre, denominación o razón social, de domicilio fiscal, de actividad preponderante, de representante legal, de apertura o cierre de establecimientos, sucursales, locales, puestos fijos o semifijos, suspensión o reanudación de actividades; fusiones; escisiones y los de cancelación al Registro Estatal de Contribuyentes.
+III. Presentar ante cualquiera de las Oficinas Recaudadoras y de Orientación y Asistencia al Contribuyente o a través de los medios electrónicos autorizados, los avisos respectivos de cambio de nombre, denominación o razón social, de domicilio fiscal, de actividad preponderante, de representante legal, de apertura o cierre de establecimientos, sucursales, locales, puestos fijos o semifijos, suspensión o reanudación de actividades; fusiones; escisiones y los de cancelación al Registro Estatal de Contribuyentes.
 
 *REFORMADO, P.O. 20 DE FEBRERO DE 2026*
 
 Asimismo, presentar ante cualquiera de las Oficinas Recaudadoras y de Orientación y Asistencia al Contribuyente, o a través de los medios electrónicos autorizados, las declaraciones informativas, manifiestos y cualquier otro documento de naturaleza análoga que dispongan las leyes fiscales del Estado, en las formas oficiales que para tal efecto determine y publique la Secretaría de Planeación, Finanzas y Administración, señalando los datos y acompañando los documentos que en ellas se exijan.
 
-Presentar los avisos, documentos, datos o información que les soliciten las autoridades fiscales en relación con alguno de los impuestos a que se refiere esta Ley, dentro de los plazos, medios y lugares señalados al efecto;
+IV. Presentar los avisos, documentos, datos o información que les soliciten las autoridades fiscales en relación con alguno de los impuestos a que se refiere esta Ley, dentro de los plazos, medios y lugares señalados al efecto;
 
-Llevar contabilidad, conforme a lo dispuesto en el Código Fiscal del Estado;
+V. Llevar contabilidad, conforme a lo dispuesto en el Código Fiscal del Estado;
 
-Cuando exista cantidad a pagar, presentar las declaraciones normales y complementarias y efectuar el entero de los impuestos, en las formas y lugares que establecen esta Ley y la Ley de Ingresos del Estado vigente en el ejercicio fiscal que corresponda, y
+VI. Cuando exista cantidad a pagar, presentar las declaraciones normales y complementarias y efectuar el entero de los impuestos, en las formas y lugares que establecen esta Ley y la Ley de Ingresos del Estado vigente en el ejercicio fiscal que corresponda, y
 
-Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, los informes, documentos, registros y comprobantes que les sean solicitados, en relación con la determinación y pago de los impuestos, así como de las demás obligaciones a su cargo.
+VII. Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, los informes, documentos, registros y comprobantes que les sean solicitados, en relación con la determinación y pago de los impuestos, así como de las demás obligaciones a su cargo.
 
 ### Título SEGUNDO · DE LOS IMPUESTOS
 
@@ -140,33 +140,33 @@ Son sujetos del Impuesto Sobre Erogaciones por Remuneraciones al Trabajo Persona
 
 Es objeto del impuesto a que se refiere este Capítulo, las erogaciones que se realicen en el territorio del Estado de Puebla por concepto de:
 
-Los pagos y remuneraciones por servicios personales subordinados a un patrón, que se realicen por los siguientes conceptos:
+I. Los pagos y remuneraciones por servicios personales subordinados a un patrón, que se realicen por los siguientes conceptos:
 
-Cuota Diaria;
+a) Cuota Diaria;
 
-Gratificaciones;
+b) Gratificaciones;
 
-Percepciones;
+c) Percepciones;
 
-Alimentación;
+d) Alimentación;
 
-Habitación;
+e) Habitación;
 
-Primas;
+f) Primas;
 
-Comisiones;
+g) Comisiones;
 
-Prestaciones en especie, e
+h) Prestaciones en especie, e
 
-Cualquier otra contraprestación que se entregue al trabajador en efectivo por sus servicios de naturaleza análoga a las antes citadas, y que no se encuentre señalada en los artículos 14 y 17 de la presente Ley.
+i) Cualquier otra contraprestación que se entregue al trabajador en efectivo por sus servicios de naturaleza análoga a las antes citadas, y que no se encuentre señalada en los artículos 14 y 17 de la presente Ley.
 
-Los rendimientos y anticipos que reciban los miembros de las sociedades cooperativas, así como los anticipos que reciban los miembros de las sociedades y asociaciones civiles;
+II. Los rendimientos y anticipos que reciban los miembros de las sociedades cooperativas, así como los anticipos que reciban los miembros de las sociedades y asociaciones civiles;
 
-Las remuneraciones por servicios personales independientes pagadas a miembros de consejos directivos, de vigilancia, consultivos o de cualquier otra índole; comisarios, administradores y gerentes generales;
+III. Las remuneraciones por servicios personales independientes pagadas a miembros de consejos directivos, de vigilancia, consultivos o de cualquier otra índole; comisarios, administradores y gerentes generales;
 
-Los honorarios a personas físicas que presten servicios a un prestatario, cuando se encuentren sujetas a un horario de trabajo y que los servicios a prestar sean subordinados, y
+IV. Los honorarios a personas físicas que presten servicios a un prestatario, cuando se encuentren sujetas a un horario de trabajo y que los servicios a prestar sean subordinados, y
 
-Los honorarios que perciben las personas físicas de personas morales, de unidades económicas o de personas físicas con actividades empresariales a las que prestan servicios personales independientes, cuando comuniquen por escrito al prestatario que optan por asimilar sus ingresos a salarios, en términos de lo establecido en la Ley del Impuesto Sobre la Renta.
+V. Los honorarios que perciben las personas físicas de personas morales, de unidades económicas o de personas físicas con actividades empresariales a las que prestan servicios personales independientes, cuando comuniquen por escrito al prestatario que optan por asimilar sus ingresos a salarios, en términos de lo establecido en la Ley del Impuesto Sobre la Renta.
 
 Para efectos de este impuesto, se considera que las erogaciones se realizaron en el territorio del Estado de Puebla, cuando en éste se hayan realizado cualquiera de los actos previstos en este artículo.
 
@@ -180,27 +180,27 @@ El Impuesto Sobre Erogaciones por Remuneraciones al Trabajo Personal se determin
 
 Para el cálculo de este impuesto y dada su naturaleza, no se tomarán en cuenta los siguientes conceptos:
 
-Los instrumentos de trabajo, tales como las herramientas, ropa y otros similares;
+I. Los instrumentos de trabajo, tales como las herramientas, ropa y otros similares;
 
-El ahorro, en términos de las disposiciones aplicables al Impuesto Sobre la Renta;
+II. El ahorro, en términos de las disposiciones aplicables al Impuesto Sobre la Renta;
 
-Las aportaciones que el patrón otorgue a favor de sus trabajadores por concepto de cuotas de seguro de retiro;
+III. Las aportaciones que el patrón otorgue a favor de sus trabajadores por concepto de cuotas de seguro de retiro;
 
-Las aportaciones al Instituto del Fondo Nacional de la Vivienda para los Trabajadores y las participaciones en las utilidades de las empresas;
+IV. Las aportaciones al Instituto del Fondo Nacional de la Vivienda para los Trabajadores y las participaciones en las utilidades de las empresas;
 
-La alimentación y la habitación cuando reúnan los siguientes requisitos:
+V. La alimentación y la habitación cuando reúnan los siguientes requisitos:
 
-Se entreguen de forma onerosa a los trabajadores. Se entiende que son onerosas cuando la persona que reciba dichas remuneraciones pague por cada una de ellas, como mínimo el 20% del salario mínimo vigente en el Estado;
+a) Se entreguen de forma onerosa a los trabajadores. Se entiende que son onerosas cuando la persona que reciba dichas remuneraciones pague por cada una de ellas, como mínimo el 20% del salario mínimo vigente en el Estado;
 
-El importe otorgado por cada una de las remuneraciones no rebase el 40% del sueldo del trabajador, y
+b) El importe otorgado por cada una de las remuneraciones no rebase el 40% del sueldo del trabajador, y
 
-Estar amparadas con documentación que acredite que las cantidades entregadas por estos conceptos se destinaron para satisfacer dichas necesidades, ya que de no contar con tal documentación comprobatoria se tomará en cuenta para el cálculo del impuesto.
+c) Estar amparadas con documentación que acredite que las cantidades entregadas por estos conceptos se destinaron para satisfacer dichas necesidades, ya que de no contar con tal documentación comprobatoria se tomará en cuenta para el cálculo del impuesto.
 
-Los premios por asistencia y por puntualidad que se entreguen a los trabajadores, siempre que el importe entregado por cada uno de estos conceptos no rebase el 10% de su sueldo; el excedente se tomará en cuenta para el cálculo del impuesto;
+VI. Los premios por asistencia y por puntualidad que se entreguen a los trabajadores, siempre que el importe entregado por cada uno de estos conceptos no rebase el 10% de su sueldo; el excedente se tomará en cuenta para el cálculo del impuesto;
 
-Las cantidades aportadas para fines sociales, considerándose como tales sólo las entregadas para constituir fondos de algún plan de pensiones establecido por el patrón o derivado de la contratación colectiva. Los planes de pensiones serán sólo los que reúnan los requisitos que establezca la Comisión Nacional del Sistema de Ahorro para el Retiro, por lo que deberá contar con la documentación comprobatoria que acredite el cumplimiento de dichos requisitos, ya que de no contar con dicha documentación comprobatoria se tomará en cuenta para el cálculo del impuesto, y
+VII. Las cantidades aportadas para fines sociales, considerándose como tales sólo las entregadas para constituir fondos de algún plan de pensiones establecido por el patrón o derivado de la contratación colectiva. Los planes de pensiones serán sólo los que reúnan los requisitos que establezca la Comisión Nacional del Sistema de Ahorro para el Retiro, por lo que deberá contar con la documentación comprobatoria que acredite el cumplimiento de dichos requisitos, ya que de no contar con dicha documentación comprobatoria se tomará en cuenta para el cálculo del impuesto, y
 
-La despensa, siempre y cuando se entregue mediante monederos electrónicos autorizados por el Servicio de Administración Tributaria y su importe no rebase el 40% del salario mínimo general vigente en el Estado; el excedente se tomará en cuenta para el cálculo del impuesto.
+VIII. La despensa, siempre y cuando se entregue mediante monederos electrónicos autorizados por el Servicio de Administración Tributaria y su importe no rebase el 40% del salario mínimo general vigente en el Estado; el excedente se tomará en cuenta para el cálculo del impuesto.
 
 La despensa entregada en efectivo se deberá tomar en cuenta en su totalidad para el cálculo del impuesto.
 
@@ -222,47 +222,47 @@ Se considera acto ocasional si no se gravan dos o más periodos de forma consecu
 
 Los sujetos del impuesto a que se refiere este Capítulo, además de cumplir con las obligaciones a que se refiere esta Ley y demás disposiciones fiscales aplicables, deberán:
 
-En el supuesto de que en el ejercicio de facultades de comprobación se conozca que se realizaron erogaciones objeto del impuesto fuera del territorio del Estado de Puebla, deberán proporcionar la documentación que las autoridades fiscales le soliciten, con el fin de comprobar que los actos a que se refiere el artículo 12 de esta Ley, no se realizaron en el territorio del Estado de Puebla y por consiguiente las erogaciones no son objeto del impuesto;
+I. En el supuesto de que en el ejercicio de facultades de comprobación se conozca que se realizaron erogaciones objeto del impuesto fuera del territorio del Estado de Puebla, deberán proporcionar la documentación que las autoridades fiscales le soliciten, con el fin de comprobar que los actos a que se refiere el artículo 12 de esta Ley, no se realizaron en el territorio del Estado de Puebla y por consiguiente las erogaciones no son objeto del impuesto;
 
 En caso de que el contribuyente se niegue a proporcionar la información a que se refiere el párrafo anterior o no demuestre fehacientemente cual fue el lugar en el que se realizaron los actos a que se refiere el artículo 12 de esta Ley, se considerará que las erogaciones fueron realizadas en el territorio de Estado de Puebla;
 
-Elaborar y conservar la documentación comprobatoria de las erogaciones gravadas por el impuesto a que se refiere este Capítulo, durante el plazo establecido en el Código Fiscal del Estado de Puebla, misma que deberá contener los siguientes requisitos:
+II. Elaborar y conservar la documentación comprobatoria de las erogaciones gravadas por el impuesto a que se refiere este Capítulo, durante el plazo establecido en el Código Fiscal del Estado de Puebla, misma que deberá contener los siguientes requisitos:
 
-Nombre, denominación o razón social del contribuyente;
+a) Nombre, denominación o razón social del contribuyente;
 
-Registro Estatal de Contribuyentes;
+b) Registro Estatal de Contribuyentes;
 
-Domicilio fiscal;
+c) Domicilio fiscal;
 
-Domicilio del establecimiento o sucursal donde se preste el servicio en el territorio del Estado;
+d) Domicilio del establecimiento o sucursal donde se preste el servicio en el territorio del Estado;
 
-Número de folio;
+e) Número de folio;
 
-Nombre, firma y categoría de la persona en favor de quien se realizó la erogación;
+f) Nombre, firma y categoría de la persona en favor de quien se realizó la erogación;
 
-Periodo y días laborados;
+g) Periodo y días laborados;
 
-Periodo que se paga;
+h) Periodo que se paga;
 
-Conceptos e importes de las remuneraciones y deducciones efectuadas a la persona que presta el servicio;
+i) Conceptos e importes de las remuneraciones y deducciones efectuadas a la persona que presta el servicio;
 
-Firma del contribuyente o del representante legal;
+j) Firma del contribuyente o del representante legal;
 
-Número total de personas que prestan el servicio;
+k) Número total de personas que prestan el servicio;
 
-Total de erogaciones del periodo, y
+l) Total de erogaciones del periodo, y
 
-Clave Única del Registro de Población, tratándose de personas físicas.
+m) Clave Única del Registro de Población, tratándose de personas físicas.
 
 Para estos efectos, se considera documentación comprobatoria las nóminas, listas de raya, recibos o cualquier otro documento en el que consten las erogaciones gravadas por este impuesto; así como los comprobantes fiscales digitales por internet de nóminas, los cuales deben cumplir con los requisitos que establecen las disposiciones fiscales vigentes.
 
-Señalar y comprobar el domicilio fiscal en el Estado;
+III. Señalar y comprobar el domicilio fiscal en el Estado;
 
-Informar a requerimiento de las autoridades fiscales, el nombre, denominación o razón social, registro federal de contribuyentes y registro estatal de contribuyentes, así como el domicilio fiscal de las personas físicas, personas morales y las unidades económicas, cualquiera que sea su personalidad jurídica o su naturaleza económica, que les proporcionen personal para el desarrollo de sus actividades, y
+IV. Informar a requerimiento de las autoridades fiscales, el nombre, denominación o razón social, registro federal de contribuyentes y registro estatal de contribuyentes, así como el domicilio fiscal de las personas físicas, personas morales y las unidades económicas, cualquiera que sea su personalidad jurídica o su naturaleza económica, que les proporcionen personal para el desarrollo de sus actividades, y
 
 *REFORMADA, P.O. 20 DE FEBRERO DE 2026*
 
-Presentar semestralmente ante las Oficinas Recaudadoras y de Orientación y Asistencia al Contribuyente, la información relativa a sus personas proveedoras y prestadoras de servicios, en la que se deberá señalar el nombre o razón social, el Registro Federal de Contribuyentes y el domicilio fiscal, mediante escrito libre o a través de los medios electrónicos que autorice la Secretaría de Planeación, Finanzas y Administración.
+V. Presentar semestralmente ante las Oficinas Recaudadoras y de Orientación y Asistencia al Contribuyente, la información relativa a sus personas proveedoras y prestadoras de servicios, en la que se deberá señalar el nombre o razón social, el Registro Federal de Contribuyentes y el domicilio fiscal, mediante escrito libre o a través de los medios electrónicos que autorice la Secretaría de Planeación, Finanzas y Administración.
 
 En el caso de que los proveedores o prestadores de servicios le hayan proporcionado personal para el desarrollo de sus actividades, el contribuyente del impuesto deberá indicar el periodo de vigencia del contrato respectivo, así como el número promedio mensual de los trabajadores objeto del contrato.
 
@@ -274,23 +274,23 @@ La información a que se refiere esta fracción, deberá presentarse a más tard
 
 No causan el impuesto a que se refiere este Capítulo, las erogaciones que se realicen por concepto de:
 
-Indemnización por riesgos o enfermedades profesionales que se concedan de acuerdo con las leyes o contratos de trabajo respectivos;
+I. Indemnización por riesgos o enfermedades profesionales que se concedan de acuerdo con las leyes o contratos de trabajo respectivos;
 
-Jubilación y pensiones, en caso de retiro, cesantía en edad avanzada y vejez;
+II. Jubilación y pensiones, en caso de retiro, cesantía en edad avanzada y vejez;
 
-Gastos funerarios;
+III. Gastos funerarios;
 
-Erogaciones a que se refiere el artículo 12 de esta Ley, cubiertas por instituciones que agrupen a empresarios;
+IV. Erogaciones a que se refiere el artículo 12 de esta Ley, cubiertas por instituciones que agrupen a empresarios;
 
-Contraprestaciones a que se refiere el artículo 12 de esta Ley, cubiertas por organizaciones políticas debidamente registradas conforme a la Ley de la materia;
+V. Contraprestaciones a que se refiere el artículo 12 de esta Ley, cubiertas por organizaciones políticas debidamente registradas conforme a la Ley de la materia;
 
-Erogaciones a que se refiere el artículo 12 de esta Ley, cubiertas por instituciones de asistencia o beneficencia, autorizadas conforme a la Ley de la materia, siempre y cuando sus servicios sean otorgados totalmente en forma gratuita;
+VI. Erogaciones a que se refiere el artículo 12 de esta Ley, cubiertas por instituciones de asistencia o beneficencia, autorizadas conforme a la Ley de la materia, siempre y cuando sus servicios sean otorgados totalmente en forma gratuita;
 
-Erogaciones a que se refiere el artículo 12 de esta Ley, cubiertas a trabajadores domésticos;
+VII. Erogaciones a que se refiere el artículo 12 de esta Ley, cubiertas a trabajadores domésticos;
 
-Indemnizaciones por finiquito, rescisión, terminación anticipada de relaciones laborales o cualquier otra de naturaleza análoga que hubiere tenido su origen en la prestación de servicios personales subordinados a un patrón y que sea otorgada conforme a las leyes o contratos de trabajo respectivos, y
+VIII. Indemnizaciones por finiquito, rescisión, terminación anticipada de relaciones laborales o cualquier otra de naturaleza análoga que hubiere tenido su origen en la prestación de servicios personales subordinados a un patrón y que sea otorgada conforme a las leyes o contratos de trabajo respectivos, y
 
-Erogaciones a que se refiere el artículo 12 de esta Ley, cubiertas por las asociaciones religiosas, legalmente constituidas conforme a la Ley de la materia.
+IX. Erogaciones a que se refiere el artículo 12 de esta Ley, cubiertas por las asociaciones religiosas, legalmente constituidas conforme a la Ley de la materia.
 
 APARTADO B
 
@@ -314,27 +314,27 @@ Los retenedores a que se refiere el artículo 18 de la presente Ley, tendrán la
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 20 DE FEBRERO DE 2026*
 
-Retener el impuesto que se cause conforme a las disposiciones contenidas en este Capítulo y expedir a la persona contribuyente constancia de la retención en el momento en que ésta se efectúe o durante los cinco días hábiles siguientes a la fecha en que se efectuó dicha retención. Para estos efectos, se utilizará el formato o forma oficial que autorice y dé a conocer la Secretaría de Planeación, Finanzas y Administración.
+I. Retener el impuesto que se cause conforme a las disposiciones contenidas en este Capítulo y expedir a la persona contribuyente constancia de la retención en el momento en que ésta se efectúe o durante los cinco días hábiles siguientes a la fecha en que se efectuó dicha retención. Para estos efectos, se utilizará el formato o forma oficial que autorice y dé a conocer la Secretaría de Planeación, Finanzas y Administración.
 
 La retención se efectuará en el momento en que se pague la contraprestación por los servicios contratado (sic).
 
-Declarar y enterar el impuesto retenido, en los términos a que se refiere el artículo 15 de esta Ley;
+II. Declarar y enterar el impuesto retenido, en los términos a que se refiere el artículo 15 de esta Ley;
 
 *REFORMADA, P.O. 20 DE FEBRERO DE 2026*
 
-Solicitar la inscripción en el Registro Estatal de Contribuyentes, como retenedor del impuesto, ante cualquiera de las Oficinas Recaudadoras y de Orientación y Asistencia al Contribuyente, dentro de los diez días hábiles siguientes a la fecha en que se coloquen en la hipótesis de la retención del impuesto, haciendo uso de las formas oficiales o los medios electrónicos autorizados por la Secretaría de Planeación, Finanzas y Administración publicados en el Periódico Oficial del Estado; debiendo proporcionar copia de los contratos realizados con las personas que le otorgaron la prestación de servicios.
+III. Solicitar la inscripción en el Registro Estatal de Contribuyentes, como retenedor del impuesto, ante cualquiera de las Oficinas Recaudadoras y de Orientación y Asistencia al Contribuyente, dentro de los diez días hábiles siguientes a la fecha en que se coloquen en la hipótesis de la retención del impuesto, haciendo uso de las formas oficiales o los medios electrónicos autorizados por la Secretaría de Planeación, Finanzas y Administración publicados en el Periódico Oficial del Estado; debiendo proporcionar copia de los contratos realizados con las personas que le otorgaron la prestación de servicios.
 
 Para efectos de la inscripción a través de medios electrónicos, la persona contribuyente deberá contar con su firma electrónica (FIEL), expedida por el Servicio de Administración Tributaria; para tales efectos, la Secretaría de Planeación, Finanzas y Administración mediante reglas de carácter general dará a conocer el procedimiento respectivo, y
 
-Conservar los contratos y comprobantes que le expida la persona física, persona moral o la unidad económica, por la prestación de servicios de personal, durante el plazo establecido en el Código Fiscal del Estado de Puebla.
+IV. Conservar los contratos y comprobantes que le expida la persona física, persona moral o la unidad económica, por la prestación de servicios de personal, durante el plazo establecido en el Código Fiscal del Estado de Puebla.
 
 ###### Artículo 21.
 
 La retención a que se refiere la fracción I del artículo anterior, se determinará conforme a lo siguiente:
 
-Si en el comprobante que le expida la persona física, persona moral o la unidad económica que le proporciona la prestación de servicios personales, se especifica en forma expresa y por separado el o los importes de los conceptos establecidos en el artículo 12 de esta Ley, dichos montos serán la base para el cálculo de la retención, y
+I. Si en el comprobante que le expida la persona física, persona moral o la unidad económica que le proporciona la prestación de servicios personales, se especifica en forma expresa y por separado el o los importes de los conceptos establecidos en el artículo 12 de esta Ley, dichos montos serán la base para el cálculo de la retención, y
 
-En caso de que el comprobante no se expida en los términos de la fracción anterior, el obligado a retener y enterar el impuesto deberá solicitar por escrito dentro de los cinco días hábiles siguientes a la fecha de expedición del comprobante, a las empresas que le proporcionan la prestación de servicios personales para el desarrollo de sus actividades, que le den a conocer por el mismo medio el importe total de los conceptos establecidos en el artículo 12 del presente ordenamiento. Dicho importe será la base para la retención.
+II. En caso de que el comprobante no se expida en los términos de la fracción anterior, el obligado a retener y enterar el impuesto deberá solicitar por escrito dentro de los cinco días hábiles siguientes a la fecha de expedición del comprobante, a las empresas que le proporcionan la prestación de servicios personales para el desarrollo de sus actividades, que le den a conocer por el mismo medio el importe total de los conceptos establecidos en el artículo 12 del presente ordenamiento. Dicho importe será la base para la retención.
 
 La información a que se refiere el párrafo anterior, deberá suministrarse por las personas que le proporcionan la prestación de servicios personales en términos del artículo 16 de esta Ley, al obligado a retener y enterar el impuesto, dentro de los cinco días hábiles posteriores a la recepción del escrito mencionado.
 
@@ -366,15 +366,15 @@ La persona física, persona moral o la unidad económica, a que se refiere este 
 
 *REFORMADA, P.O. 20 DE FEBRERO DE 2026*
 
-Inscribirse ante el Registro Estatal de Contribuyentes como retenedor del impuesto, ante cualquiera de las Oficinas Recaudadoras y de Orientación y Asistencia al Contribuyente, dentro de los diez días hábiles siguientes a la fecha en que se coloquen en la hipótesis de la retención del impuesto, haciendo uso de las formas oficiales o los medios electrónicos autorizados por la Secretaría de Planeación, Finanzas y Administración publicados en el Periódico Oficial del Estado;
+I. Inscribirse ante el Registro Estatal de Contribuyentes como retenedor del impuesto, ante cualquiera de las Oficinas Recaudadoras y de Orientación y Asistencia al Contribuyente, dentro de los diez días hábiles siguientes a la fecha en que se coloquen en la hipótesis de la retención del impuesto, haciendo uso de las formas oficiales o los medios electrónicos autorizados por la Secretaría de Planeación, Finanzas y Administración publicados en el Periódico Oficial del Estado;
 
 *REFORMADA, P.O. 20 DE FEBRERO DE 2026*
 
-Retener el impuesto a las personas que se preste el servicio de hospedaje y enterarlo en las oficinas o a través de los medios autorizados por la Secretaría de Planeación, Finanzas y Administración, publicados en el Periódico Oficial del Estado, y
+II. Retener el impuesto a las personas que se preste el servicio de hospedaje y enterarlo en las oficinas o a través de los medios autorizados por la Secretaría de Planeación, Finanzas y Administración, publicados en el Periódico Oficial del Estado, y
 
 *REFORMADA, P.O. 20 DE FEBRERO DE 2026*
 
-Presentar a más tardar el día diecisiete del mes siguiente a la fecha en la que se realizaron las retenciones materia del presente Capítulo, una declaración de manera agregada, por el total de las erogaciones base de este impuesto, en los formatos y mecanismos que para tal efecto emita y dé a conocer la Secretaría de Planeación, Finanzas y Administración.
+III. Presentar a más tardar el día diecisiete del mes siguiente a la fecha en la que se realizaron las retenciones materia del presente Capítulo, una declaración de manera agregada, por el total de las erogaciones base de este impuesto, en los formatos y mecanismos que para tal efecto emita y dé a conocer la Secretaría de Planeación, Finanzas y Administración.
 
 ###### Artículo 25.
 
@@ -414,27 +414,27 @@ Se considera acto ocasional si no se gravan dos o más periodos de forma consecu
 
 Los sujetos del impuesto a que se refiere este Capítulo, además de cumplir con las obligaciones a que se refiere esta Ley y demás disposiciones fiscales aplicables, deberán:
 
-Realizar el traslado del impuesto en forma expresa y por separado, a las personas a quienes presten servicios de hospedaje;
+I. Realizar el traslado del impuesto en forma expresa y por separado, a las personas a quienes presten servicios de hospedaje;
 
-Expedir y conservar copia de la documentación comprobatoria de las prestaciones objeto de este impuesto, durante el plazo que establece el Código Fiscal del Estado, la que deberá cumplir los siguientes requisitos:
+II. Expedir y conservar copia de la documentación comprobatoria de las prestaciones objeto de este impuesto, durante el plazo que establece el Código Fiscal del Estado, la que deberá cumplir los siguientes requisitos:
 
-Contener impreso el nombre, denominación o razón social, domicilio fiscal y en su caso, la clave del Registro Estatal de Contribuyentes de quien la expida;
+a) Contener impreso el nombre, denominación o razón social, domicilio fiscal y en su caso, la clave del Registro Estatal de Contribuyentes de quien la expida;
 
-Contener impreso el número de folio;
+b) Contener impreso el número de folio;
 
-Lugar y fecha de expedición;
+c) Lugar y fecha de expedición;
 
-Nombre de la persona a favor de quien se expida;
+d) Nombre de la persona a favor de quien se expida;
 
-Descripción de los servicios que amparen;
+e) Descripción de los servicios que amparen;
 
-Valor unitario consignado en número e importe total en número o letra, así como el monto del impuesto que en los términos de esta Ley deba trasladarse, y
+f) Valor unitario consignado en número e importe total en número o letra, así como el monto del impuesto que en los términos de esta Ley deba trasladarse, y
 
-Clave Única del Registro de Población, tratándose de personas físicas.
+g) Clave Única del Registro de Población, tratándose de personas físicas.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 20 DE FEBRERO DE 2026*
 
-Presentar semestralmente ante las Oficinas Recaudadoras y de Orientación y Asistencia al Contribuyente, la información relativa a sus personas proveedoras y prestadoras de servicios, en la que se deberá señalar el nombre o razón social, el Registro Federal de Contribuyentes y el domicilio fiscal, mediante las formas oficiales autorizadas o medios electrónicos que apruebe la Secretaría de Planeación, Finanzas y Administración.
+III. Presentar semestralmente ante las Oficinas Recaudadoras y de Orientación y Asistencia al Contribuyente, la información relativa a sus personas proveedoras y prestadoras de servicios, en la que se deberá señalar el nombre o razón social, el Registro Federal de Contribuyentes y el domicilio fiscal, mediante las formas oficiales autorizadas o medios electrónicos que apruebe la Secretaría de Planeación, Finanzas y Administración.
 
 *[N. DE E. PERTENECE A LA FRACCIÓN III]*
 
@@ -466,33 +466,33 @@ Las personas físicas, las personas morales y las unidades económicas a que se 
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 20 DE FEBRERO DE 2026*
 
-Solicitar la inscripción en el Registro Estatal de Contribuyentes como retenedor del impuesto, ante cualquiera de las Oficinas Recaudadoras y de Orientación y Asistencia al Contribuyente o a través de los medios electrónicos autorizados, dentro de los diez días hábiles siguientes a la fecha en que se coloquen en la hipótesis de la retención del impuesto, de acuerdo con las Reglas de Carácter General que emita la Secretaría de Planeación, Finanzas y Administración y, que se publiquen en el Periódico Oficial del Estado;
+I. Solicitar la inscripción en el Registro Estatal de Contribuyentes como retenedor del impuesto, ante cualquiera de las Oficinas Recaudadoras y de Orientación y Asistencia al Contribuyente o a través de los medios electrónicos autorizados, dentro de los diez días hábiles siguientes a la fecha en que se coloquen en la hipótesis de la retención del impuesto, de acuerdo con las Reglas de Carácter General que emita la Secretaría de Planeación, Finanzas y Administración y, que se publiquen en el Periódico Oficial del Estado;
 
 Para efectos de la inscripción a través de medios electrónicos, el contribuyente deberá contar con su firma electrónica (FIEL), expedida por el Servicio de Administración Tributaria.
 
-Retener el impuesto que se cause conforme a las disposiciones contenidas en esta Ley.
+II. Retener el impuesto que se cause conforme a las disposiciones contenidas en esta Ley.
 
 La retención se efectuará en el momento en que se pague la contraprestación por los servicios contratados.
 
-Declarar y enterar el impuesto retenido, en los términos a que se refiere el artículo 28 de esta Ley;
+III. Declarar y enterar el impuesto retenido, en los términos a que se refiere el artículo 28 de esta Ley;
 
-Realizar el traslado del impuesto en forma expresa y por separado, a las personas a quienes se presten los servicios de hospedaje;
+IV. Realizar el traslado del impuesto en forma expresa y por separado, a las personas a quienes se presten los servicios de hospedaje;
 
-Expedir y conservar copia de la documentación comprobatoria del servicio prestado objeto de este impuesto, durante el plazo que establece el Código Fiscal del Estado, la que deberá cumplir los siguientes requisitos:
+V. Expedir y conservar copia de la documentación comprobatoria del servicio prestado objeto de este impuesto, durante el plazo que establece el Código Fiscal del Estado, la que deberá cumplir los siguientes requisitos:
 
-Contener impreso el nombre, denominación o razón social, domicilio fiscal y en su caso, la clave del Registro Estatal de Contribuyentes de quien la expida;
+a) Contener impreso el nombre, denominación o razón social, domicilio fiscal y en su caso, la clave del Registro Estatal de Contribuyentes de quien la expida;
 
-Contener impreso el número de folio;
+b) Contener impreso el número de folio;
 
-Lugar y fecha de expedición;
+c) Lugar y fecha de expedición;
 
-Nombre de la persona a favor de quien se expida;
+d) Nombre de la persona a favor de quien se expida;
 
-Descripción de los servicios que amparen;
+e) Descripción de los servicios que amparen;
 
-Valor unitario consignado en número e importe total en número o letra, así como el monto del impuesto que en los términos de esta Ley deba trasladarse, y
+f) Valor unitario consignado en número e importe total en número o letra, así como el monto del impuesto que en los términos de esta Ley deba trasladarse, y
 
-Clave Única del Registro de Población, tratándose de personas físicas.
+g) Clave Única del Registro de Población, tratándose de personas físicas.
 
 ###### Artículo 30 Quinquies.
 
@@ -518,39 +518,39 @@ En caso de que no puedan comprobarse los años de antigüedad del vehículo, est
 
 Es objeto del impuesto a que se refiere este Capítulo, la tenencia o uso de vehículos de motor, cuyo tenedor o usuario tenga su domicilio dentro de la circunscripción territorial del Estado. Para efectos de este Capítulo, se considerará como:
 
-Vehículos de Motor. A los automóviles, motocicletas, minibuses, microbuses, autobuses, omnibuses, camiones, vehículos eléctricos y tractores no agrícolas tipo quinta rueda y demás a que se refiere esta Ley;
+I. Vehículos de Motor. A los automóviles, motocicletas, minibuses, microbuses, autobuses, omnibuses, camiones, vehículos eléctricos y tractores no agrícolas tipo quinta rueda y demás a que se refiere esta Ley;
 
-Marca. Las denominaciones y distintivos que los fabricantes dan a sus vehículos de motor, para diferenciarlos de los demás;
+II. Marca. Las denominaciones y distintivos que los fabricantes dan a sus vehículos de motor, para diferenciarlos de los demás;
 
-Año Modelo. El periodo comprendido entre el inicio de la producción de determinado tipo de vehículo y el 31 de diciembre del año calendario con que dicho fabricante designe el modelo en cuestión;
+III. Año Modelo. El periodo comprendido entre el inicio de la producción de determinado tipo de vehículo y el 31 de diciembre del año calendario con que dicho fabricante designe el modelo en cuestión;
 
-Modelo. Nombre que aplica el fabricante o ensamblador a un grupo o familia de vehículos dentro de una marca, los cuales tienen características similares a su construcción. También se le puede conocer como submarca;
+IV. Modelo. Nombre que aplica el fabricante o ensamblador a un grupo o familia de vehículos dentro de una marca, los cuales tienen características similares a su construcción. También se le puede conocer como submarca;
 
-Carrocería Básica. El conjunto de piezas metálicas o de plástico, que configuran externamente a un vehículo y de las que derivan los diversos modelos;
+V. Carrocería Básica. El conjunto de piezas metálicas o de plástico, que configuran externamente a un vehículo y de las que derivan los diversos modelos;
 
-Versión. Nombre que aplica el fabricante o ensamblador para efectos comerciales y para designar una subdivisión de una línea, distinguiéndose el precio, dimensión y/o peso;
+VI. Versión. Nombre que aplica el fabricante o ensamblador para efectos comerciales y para designar una subdivisión de una línea, distinguiéndose el precio, dimensión y/o peso;
 
-Línea:
+VII. Línea:
 
-Automóviles con motor de gasolina, gas o diésel;
+a) Automóviles con motor de gasolina, gas o diésel;
 
-Camiones con motor de gasolina, gas o diésel;
+b) Camiones con motor de gasolina, gas o diésel;
 
-Tractores no agrícolas, tipo quinta rueda;
+c) Tractores no agrícolas, tipo quinta rueda;
 
-Minibuses, microbuses, autobuses, omnibuses, y
+d) Minibuses, microbuses, autobuses, omnibuses, y
 
-Vehículos eléctricos y vehículos híbridos eléctricos o con motor accionado por hidrógeno o por cualquier otra fuente de energía alternativa no contaminante.
+e) Vehículos eléctricos y vehículos híbridos eléctricos o con motor accionado por hidrógeno o por cualquier otra fuente de energía alternativa no contaminante.
 
-Comerciantes en el Ramo de Vehículos. A las personas físicas y morales cuya actividad sea la importación y venta de vehículos nuevos o usados;
+VIII. Comerciantes en el Ramo de Vehículos. A las personas físicas y morales cuya actividad sea la importación y venta de vehículos nuevos o usados;
 
-Vehículo nuevo:
+IX. Vehículo nuevo:
 
-El que se enajena por primera vez al consumidor por el fabricante, ensamblador, distribuidor o comerciante en el ramo de vehículos, y
+a) El que se enajena por primera vez al consumidor por el fabricante, ensamblador, distribuidor o comerciante en el ramo de vehículos, y
 
-El importado definitivamente al país, que corresponda al año modelo posterior al de aplicación de las disposiciones a que se refiere este Capítulo, al año modelo en que se efectúe la importación, o a los nueve años modelos inmediatos anteriores al año de la importación definitiva, y
+b) El importado definitivamente al país, que corresponda al año modelo posterior al de aplicación de las disposiciones a que se refiere este Capítulo, al año modelo en que se efectúe la importación, o a los nueve años modelos inmediatos anteriores al año de la importación definitiva, y
 
-Valor Total del Vehículo. El precio de enajenación al consumidor, del fabricante, ensamblador, distribuidor autorizado, importador, empresas comerciales con registro ante la Secretaría de Economía Federal como empresa para importar autos usados o comerciantes en el ramo de vehículos, según sea el caso, incluyendo el equipo que provenga de fábrica o el que el enajenante o tercero le adicione a solicitud del consumidor, así como las contribuciones que se deban pagar con motivo de la importación, a excepción del Impuesto al Valor Agregado y en su caso, del valor de blindaje del vehículo.
+X. Valor Total del Vehículo. El precio de enajenación al consumidor, del fabricante, ensamblador, distribuidor autorizado, importador, empresas comerciales con registro ante la Secretaría de Economía Federal como empresa para importar autos usados o comerciantes en el ramo de vehículos, según sea el caso, incluyendo el equipo que provenga de fábrica o el que el enajenante o tercero le adicione a solicitud del consumidor, así como las contribuciones que se deban pagar con motivo de la importación, a excepción del Impuesto al Valor Agregado y en su caso, del valor de blindaje del vehículo.
 
 En el valor total del vehículo a que hace referencia el párrafo anterior, no se incluirán los intereses derivados de créditos otorgados para la adquisición del mismo.
 
@@ -558,13 +558,13 @@ En el valor total del vehículo a que hace referencia el párrafo anterior, no s
 
 Son responsables solidarios del pago del impuesto establecido en este Capítulo:
 
-Quienes adquieran por cualquier título la propiedad, tenencia o uso del vehículo, hasta por el monto del adeudo del impuesto que en su caso existiera, aun cuando se trate de personas que no están obligadas al pago de dicha contribución;
+I. Quienes adquieran por cualquier título la propiedad, tenencia o uso del vehículo, hasta por el monto del adeudo del impuesto que en su caso existiera, aun cuando se trate de personas que no están obligadas al pago de dicha contribución;
 
-Quienes no realicen los trámites o movimientos al Registro Estatal Vehicular previstos en las fracciones I, V y VI del artículo 83 de esta Ley, dentro del plazo establecido para ello;
+II. Quienes no realicen los trámites o movimientos al Registro Estatal Vehicular previstos en las fracciones I, V y VI del artículo 83 de esta Ley, dentro del plazo establecido para ello;
 
-Quienes reciban vehículos en consignación o comisión para su enajenación, por el adeudo de este impuesto que en su caso existiera, y
+III. Quienes reciban vehículos en consignación o comisión para su enajenación, por el adeudo de este impuesto que en su caso existiera, y
 
-Los servidores públicos del Estado que realicen los trámites o movimientos relativos al Registro Estatal Vehicular, sin haberse cerciorado que estén cubiertos los pagos del Impuesto a que se refiere este Capítulo, correspondientes a los últimos cinco ejercicios fiscales, los derechos por servicios de control vehicular, y en su caso, los relativos al canje de placas.
+IV. Los servidores públicos del Estado que realicen los trámites o movimientos relativos al Registro Estatal Vehicular, sin haberse cerciorado que estén cubiertos los pagos del Impuesto a que se refiere este Capítulo, correspondientes a los últimos cinco ejercicios fiscales, los derechos por servicios de control vehicular, y en su caso, los relativos al canje de placas.
 
 Los servidores públicos que realicen los actos administrativos relativos al Registro Estatal Vehicular, solamente registrarán vehículos cuyos propietarios se encuentren domiciliados en el territorio del Estado de Puebla.
 
@@ -578,9 +578,9 @@ DE LA BASE DEL IMPUESTO
 
 Tratándose de automóviles, minibuses, microbuses, autobuses, omnibuses, camiones y tractores no agrícolas tipo quinta rueda, nuevos, el impuesto a que se refiere este Capítulo, se calculará como a continuación se indica:
 
-En el caso de automóviles nuevos, destinados al transporte hasta de quince pasajeros, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo, la tarifa a que se refiere la Ley de Ingresos del Estado vigente en el ejercicio fiscal que corresponda, y
+I. En el caso de automóviles nuevos, destinados al transporte hasta de quince pasajeros, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo, la tarifa a que se refiere la Ley de Ingresos del Estado vigente en el ejercicio fiscal que corresponda, y
 
-Para vehículos nuevos destinados al transporte de más de quince pasajeros o para el transporte de efectos, cuyo peso bruto vehicular sea menor a 15 toneladas y para vehículos nuevos que cuenten con placas de servicio público de transporte de pasajeros y los automóviles del servicio de transporte mercantil de personas en su modalidad de alquiler o taxi, el impuesto será la cantidad que resulte de aplicar el 0.245% al valor total del vehículo.
+II. Para vehículos nuevos destinados al transporte de más de quince pasajeros o para el transporte de efectos, cuyo peso bruto vehicular sea menor a 15 toneladas y para vehículos nuevos que cuenten con placas de servicio público de transporte de pasajeros y los automóviles del servicio de transporte mercantil de personas en su modalidad de alquiler o taxi, el impuesto será la cantidad que resulte de aplicar el 0.245% al valor total del vehículo.
 
 Cuando el peso bruto vehicular sea de 15 a 35 toneladas, el impuesto se calculará multiplicando la cantidad que resulte de aplicar el 0.50% al valor total del vehículo, por el factor fiscal que resulte de dividir el peso bruto máximo vehicular expresado en toneladas, entre 30. En el caso de que el peso sea mayor de 35 toneladas se tomará como peso bruto máximo vehicular esta cantidad.
 
@@ -630,9 +630,9 @@ El resultado obtenido conforme al párrafo anterior, se actualizará de acuerdo 
 
 Tratándose de automóviles de servicio particular que pasen a ser de servicio de transporte mercantil de personas en su modalidad de alquiler o taxi, de uno a nueve años modelo de antigüedad, el impuesto a que se refiere este Capítulo, se calculará para el ejercicio fiscal siguiente a aquél en el que se dé este supuesto, conforme al siguiente procedimiento:
 
-El valor total del automóvil se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la tabla establecida en el artículo 37 de esta Ley, y
+I. El valor total del automóvil se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la tabla establecida en el artículo 37 de esta Ley, y
 
-La cantidad obtenida conforme a la fracción anterior, se actualizará de conformidad con lo dispuesto en el artículo 43 de esta Ley, el resultado obtenido se multiplicará por 0.245%.
+II. La cantidad obtenida conforme a la fracción anterior, se actualizará de conformidad con lo dispuesto en el artículo 43 de esta Ley, el resultado obtenido se multiplicará por 0.245%.
 
 Para efectos de este artículo, los años de antigüedad se calcularán con base en el número de años transcurridos a partir del año modelo al que corresponda el vehículo.
 
@@ -640,7 +640,7 @@ Para efectos de este artículo, los años de antigüedad se calcularán con base
 
 Tratándose de automóviles de fabricación nacional o importados, destinados al transporte de hasta quince pasajeros de uno a nueve años modelo de antigüedad, el impuesto será el que resulte de aplicar el procedimiento siguiente:
 
-El valor total del automóvil se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la siguiente:
+I. El valor total del automóvil se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la siguiente:
 
 TABLA
 
@@ -664,7 +664,7 @@ Años de antigüedad Factor de depreciación
 
 9 0.075
 
-La cantidad obtenida conforme a la fracción anterior, se actualizará de conformidad con lo dispuesto en el artículo 43 de esta Ley; al resultado se le aplicará la tarifa establecida en la Ley de Ingresos del Estado vigente en el ejercicio fiscal que corresponda.
+II. La cantidad obtenida conforme a la fracción anterior, se actualizará de conformidad con lo dispuesto en el artículo 43 de esta Ley; al resultado se le aplicará la tarifa establecida en la Ley de Ingresos del Estado vigente en el ejercicio fiscal que corresponda.
 
 Para efectos de la depreciación y actualización a que se refiere este artículo, los años de antigüedad se calcularán con base en el número de años transcurridos, a partir del año modelo al que corresponda el vehículo.
 
@@ -672,7 +672,7 @@ Para efectos de la depreciación y actualización a que se refiere este artícul
 
 Tratándose de motocicletas de fabricación nacional o importadas, de uno a nueve años modelo de antigüedad, el impuesto será el que resulte de aplicar el procedimiento siguiente:
 
-El valor total de la motocicleta se multiplicará por el factor de depreciación, de acuerdo al año modelo de la motocicleta, de conformidad con la siguiente:
+I. El valor total de la motocicleta se multiplicará por el factor de depreciación, de acuerdo al año modelo de la motocicleta, de conformidad con la siguiente:
 
 TABLA
 
@@ -696,7 +696,7 @@ Años de antigüedad Factor de depreciación
 
 9 0.1
 
-A la cantidad obtenida conforme a la fracción anterior, se le aplicará la tarifa a que se refiere la Ley de Ingresos del Estado vigente en el ejercicio fiscal que corresponda.
+II. A la cantidad obtenida conforme a la fracción anterior, se le aplicará la tarifa a que se refiere la Ley de Ingresos del Estado vigente en el ejercicio fiscal que corresponda.
 
 Para efectos de la depreciación a que se refiere este artículo, los años de antigüedad se calcularán con base en el número de años transcurridos a partir del año modelo al que corresponda la motocicleta.
 
@@ -762,15 +762,15 @@ Para los efectos de lo dispuesto en los artículo (sic) 37, 38 fracción II, 39 
 
 No se pagará el impuesto a que se refiere este Capítulo, por la tenencia o uso de los siguientes vehículos:
 
-Los destinados al servicio de misiones diplomáticas y consulares de carrera extranjeras y de sus agentes diplomáticos y consulares de carrera, excluyendo a los cónsules generales honorarios, cónsules y vicecónsules honorarios, siempre que sea exclusivamente para uso oficial y exista reciprocidad;
+I. Los destinados al servicio de misiones diplomáticas y consulares de carrera extranjeras y de sus agentes diplomáticos y consulares de carrera, excluyendo a los cónsules generales honorarios, cónsules y vicecónsules honorarios, siempre que sea exclusivamente para uso oficial y exista reciprocidad;
 
-Los que la Federación, el Estado y sus Municipios utilicen para la prestación de los servicios públicos de rescate, patrullas, transportes de limpia, pipas de agua, servicios funerarios y las ambulancias dependientes de cualquiera de esas entidades o de instituciones de beneficencia autorizadas por las leyes de la materia y, los destinados a los cuerpos de bomberos;
+II. Los que la Federación, el Estado y sus Municipios utilicen para la prestación de los servicios públicos de rescate, patrullas, transportes de limpia, pipas de agua, servicios funerarios y las ambulancias dependientes de cualquiera de esas entidades o de instituciones de beneficencia autorizadas por las leyes de la materia y, los destinados a los cuerpos de bomberos;
 
-Los importados temporalmente en los términos de la legislación aduanera;
+III. Los importados temporalmente en los términos de la legislación aduanera;
 
-Los que tengan para su venta los fabricantes, las plantas ensambladoras, sus distribuidores y los comerciantes en el ramo de vehículos, siempre que carezcan de placas de circulación, y
+IV. Los que tengan para su venta los fabricantes, las plantas ensambladoras, sus distribuidores y los comerciantes en el ramo de vehículos, siempre que carezcan de placas de circulación, y
 
-Los vehículos que hayan sido objeto de robo y, en los casos en los que, con motivo de la comisión de un delito se haya privado al propietario de la tenencia o uso del mismo; siempre y cuando acrediten tal supuesto con la documentación expedida por la autoridad competente. Esta disposición surtirá efectos en el ejercicio fiscal posterior a aquel en el que se cometió el citado ilícito.
+V. Los vehículos que hayan sido objeto de robo y, en los casos en los que, con motivo de la comisión de un delito se haya privado al propietario de la tenencia o uso del mismo; siempre y cuando acrediten tal supuesto con la documentación expedida por la autoridad competente. Esta disposición surtirá efectos en el ejercicio fiscal posterior a aquel en el que se cometió el citado ilícito.
 
 En estos casos, tampoco se pagarán los derechos por los servicios de control vehicular, por los mismos ejercicios fiscales.
 
@@ -812,9 +812,9 @@ DE LAS OBLIGACIONES
 
 Los sujetos obligados al pago del impuesto a que se refiere este Capítulo, deberán:
 
-Solicitar la inscripción del vehículo de que se trate en el Registro Estatal Vehicular, y
+I. Solicitar la inscripción del vehículo de que se trate en el Registro Estatal Vehicular, y
 
-Presentar a requerimiento de las autoridades fiscales los comprobantes de los pagos de este impuesto y de los derechos por servicios de control vehicular, correspondientes a los últimos cinco ejercicios fiscales.
+II. Presentar a requerimiento de las autoridades fiscales los comprobantes de los pagos de este impuesto y de los derechos por servicios de control vehicular, correspondientes a los últimos cinco ejercicios fiscales.
 
 Los contribuyentes del impuesto a que se refiere este Capítulo, no están obligados a presentar la solicitud de inscripción al Registro Federal o Estatal de Contribuyentes.
 
@@ -826,17 +826,17 @@ DEL OTORGAMIENTO DE BENEFICIOS EN EL PAGO DEL IMPUESTO
 
 Se establece un Programa de apoyo del 100% en el pago del Impuesto Sobre Tenencia o Uso de Vehículos, en beneficio de las personas físicas y morales propietarias, tenedoras o usuarias de vehículos, que cumplan con los requisitos siguientes:
 
-Estar inscrito en el Registro Estatal Vehicular;
+I. Estar inscrito en el Registro Estatal Vehicular;
 
-Estar al corriente en el pago del Impuesto Sobre Tenencia o Uso de Vehículos;
+II. Estar al corriente en el pago del Impuesto Sobre Tenencia o Uso de Vehículos;
 
-Estar al corriente en el pago de los derechos previstos en la Ley de Ingresos del Estado, que se vinculen con la propiedad, tenencia o uso o prestación de servicios relacionados con los vehículos objeto de este impuesto;
+III. Estar al corriente en el pago de los derechos previstos en la Ley de Ingresos del Estado, que se vinculen con la propiedad, tenencia o uso o prestación de servicios relacionados con los vehículos objeto de este impuesto;
 
-Actualizar los datos en el Registro Estatal Vehicular mediante los actos administrativos correspondientes, y
+IV. Actualizar los datos en el Registro Estatal Vehicular mediante los actos administrativos correspondientes, y
 
 *REFORMADA, P.O. 20 DE FEBRERO DE 2026*
 
-No tener créditos fiscales pendientes de pago, provenientes de sanciones por infracciones captadas a través de cualquier dispositivo o medio tecnológico en las vías públicas de jurisdicción estatal.
+V. No tener créditos fiscales pendientes de pago, provenientes de sanciones por infracciones captadas a través de cualquier dispositivo o medio tecnológico en las vías públicas de jurisdicción estatal.
 
 #### Capítulo IV · DEL IMPUESTO SOBRE ADQUISICIÓN DE VEHÍCULOS AUTOMOTORES USADOS
 
@@ -846,13 +846,13 @@ Son sujetos de este impuesto, las personas físicas y morales que adquieran veh�
 
 Se considerará, salvo prueba en contrario, que la adquisición se efectuó en el Estado de Puebla, en el caso de que al realizarse trámites ante las autoridades competentes, se observe alguno de los siguientes supuestos:
 
-Que así conste en el endoso o cesión que aparece en el documento que ampare la propiedad del vehículo en cuestión, y
+I. Que así conste en el endoso o cesión que aparece en el documento que ampare la propiedad del vehículo en cuestión, y
 
-Cuando el endoso o cesión a que se refiere la fracción anterior, no contenga lugar de realización o indique que se llevó a cabo en otra Entidad, siempre y cuando:
+II. Cuando el endoso o cesión a que se refiere la fracción anterior, no contenga lugar de realización o indique que se llevó a cabo en otra Entidad, siempre y cuando:
 
-El vehículo en cuestión circule con placas del Estado de Puebla, y
+a) El vehículo en cuestión circule con placas del Estado de Puebla, y
 
-La documentación de pago de otros impuestos y/o derechos a que esté afecto el vehículo de que se trate, haya sido tramitada ante las autoridades de esta Entidad Federativa.
+b) La documentación de pago de otros impuestos y/o derechos a que esté afecto el vehículo de que se trate, haya sido tramitada ante las autoridades de esta Entidad Federativa.
 
 ###### Artículo 48.
 
@@ -860,15 +860,15 @@ Es objeto del impuesto a que se refiere este Capítulo, la adquisición de vehí
 
 Para efectos de este Impuesto, se considerará adquisición de vehículos automotores:
 
-Toda transmisión onerosa de la propiedad de vehículos automotores usados, aún en la que exista reserva de dominio;
+I. Toda transmisión onerosa de la propiedad de vehículos automotores usados, aún en la que exista reserva de dominio;
 
-Las que se realicen por donación, legado, cesión de derechos, la aportación de una sociedad o asociación y con motivo de un sorteo o rifa;
+II. Las que se realicen por donación, legado, cesión de derechos, la aportación de una sociedad o asociación y con motivo de un sorteo o rifa;
 
-Las adjudicaciones, aun cuando se realicen por el acreedor y mediante la dación en pago;
+III. Las adjudicaciones, aun cuando se realicen por el acreedor y mediante la dación en pago;
 
-La permuta, en la que se considerará que se realizan dos adquisiciones, y
+IV. La permuta, en la que se considerará que se realizan dos adquisiciones, y
 
-Todo acto por el cual se transmita la propiedad de vehículos automotores usados, cualquiera que sea su nombre o denominación conforme a las diversas leyes.
+V. Todo acto por el cual se transmita la propiedad de vehículos automotores usados, cualquiera que sea su nombre o denominación conforme a las diversas leyes.
 
 ###### Artículo 49.
 
@@ -886,11 +886,11 @@ Los contribuyentes del impuesto a que se refiere este Capítulo, deberán entera
 
 Son responsables solidarios del pago de este impuesto:
 
-El adquirente de vehículos, por endosos anteriores que se realicen en el territorio del Estado de Puebla;
+I. El adquirente de vehículos, por endosos anteriores que se realicen en el territorio del Estado de Puebla;
 
-Los comisionistas o intermediarios o cualquier otra persona que intervenga en las operaciones que constituyan el objeto de este impuesto, y
+II. Los comisionistas o intermediarios o cualquier otra persona que intervenga en las operaciones que constituyan el objeto de este impuesto, y
 
-Los funcionarios públicos que autoricen cualquier trámite relacionado con los vehículos gravados por este impuesto, sin haberse cerciorado de su pago.
+III. Los funcionarios públicos que autoricen cualquier trámite relacionado con los vehículos gravados por este impuesto, sin haberse cerciorado de su pago.
 
 #### Capítulo V · DEL IMPUESTO ESTATAL SOBRE LOTERÍAS, RIFAS, SORTEOS Y CONCURSOS
 
@@ -908,13 +908,13 @@ Para efectos de este impuesto, no se considera como premio, el reintegro corresp
 
 Es base del Impuesto Estatal Sobre Loterías, Rifas, Sorteos y Concursos:
 
-Tratándose de premios en efectivo, el monto total del ingreso por los premios obtenidos correspondiente a cada boleto o billete entero, sin deducción alguna, y
+I. Tratándose de premios en efectivo, el monto total del ingreso por los premios obtenidos correspondiente a cada boleto o billete entero, sin deducción alguna, y
 
-Tratándose de premios en especie, el valor con el que se promocione cada uno de los premios o en su defecto:
+II. Tratándose de premios en especie, el valor con el que se promocione cada uno de los premios o en su defecto:
 
-El valor de la facturación de compra tratándose de bienes muebles, y
+a) El valor de la facturación de compra tratándose de bienes muebles, y
 
-El valor catastral vigente en el momento de su entrega, tratándose de inmuebles.
+b) El valor catastral vigente en el momento de su entrega, tratándose de inmuebles.
 
 ###### Artículo 56.
 
@@ -942,11 +942,11 @@ Tratándose de premios en especie, quienes los obtengan deberán entregar a los 
 
 Son sujetos del Impuesto Estatal Sobre la Realización de Juegos con Apuestas y Sorteos, los siguientes:
 
-Las personas físicas, las personas morales y las unidades económicas que realicen juegos con apuestas y sorteos en el territorio del Estado de Puebla;
+I. Las personas físicas, las personas morales y las unidades económicas que realicen juegos con apuestas y sorteos en el territorio del Estado de Puebla;
 
-Las personas físicas que participen en juegos con cruce de apuestas en el Estado de Puebla, incluidos sorteos para los cuales se requiera permiso conforme a lo dispuesto por la Ley Federal de Juegos y Sorteos y su Reglamento, y
+II. Las personas físicas que participen en juegos con cruce de apuestas en el Estado de Puebla, incluidos sorteos para los cuales se requiera permiso conforme a lo dispuesto por la Ley Federal de Juegos y Sorteos y su Reglamento, y
 
-Las personas físicas, personas morales y las unidades económicas, que obtengan algún premio o cualquier otro beneficio independientemente del nombre con el que se designe, que derive de algún sorteo, juego con apuesta o concurso, en el Estado de Puebla.
+III. Las personas físicas, personas morales y las unidades económicas, que obtengan algún premio o cualquier otro beneficio independientemente del nombre con el que se designe, que derive de algún sorteo, juego con apuesta o concurso, en el Estado de Puebla.
 
 ###### Artículo 61.
 
@@ -960,11 +960,11 @@ Se considera que se realizan en el territorio del Estado, las apuestas, sorteos 
 
 Es base del impuesto a que se refiere este Capítulo, independientemente del nombre con el que se designe:
 
-El valor total de las cantidades efectivamente percibidas por los organizadores de juegos;
+I. El valor total de las cantidades efectivamente percibidas por los organizadores de juegos;
 
-El importe de las apuestas que crucen los participantes, y
+II. El importe de las apuestas que crucen los participantes, y
 
-El importe del premio o cualquier otro beneficio percibido.
+III. El importe del premio o cualquier otro beneficio percibido.
 
 ###### Artículo 63.
 
@@ -974,13 +974,13 @@ El Impuesto Estatal Sobre la Realización de Juegos con Apuestas y Sorteos, se c
 
 El Impuesto Estatal Sobre la Realización de Juegos con Apuestas y Sorteos, se causará cuando se actualice alguno de los siguientes supuestos:
 
-Para los efectos de la fracción I del artículo 62 de esta Ley, el momento en que los organizadores de juegos con Apuestas y Sorteos perciban efectivamente las contraprestaciones gravadas por esta contribución;
+I. Para los efectos de la fracción I del artículo 62 de esta Ley, el momento en que los organizadores de juegos con Apuestas y Sorteos perciban efectivamente las contraprestaciones gravadas por esta contribución;
 
 En caso de que las contraprestaciones se cobren parcialmente, el impuesto se calculará aplicando a la parte de la contraprestación efectivamente percibida, la tasa que establezca la Ley de Ingresos del Estado de Puebla, vigente en el ejercicio fiscal que corresponda;
 
-En el supuesto a que se refiere la fracción II del artículo 62 de este ordenamiento, el momento en el que la persona física o moral pague por participar en los mismos, sobre el monto total de lo pagado, y
+II. En el supuesto a que se refiere la fracción II del artículo 62 de este ordenamiento, el momento en el que la persona física o moral pague por participar en los mismos, sobre el monto total de lo pagado, y
 
-Respecto de la fracción III del artículo 62 de esta Ley, el momento en que se perciba el premio o beneficio, sobre el monto total del mismo.
+III. Respecto de la fracción III del artículo 62 de esta Ley, el momento en que se perciba el premio o beneficio, sobre el monto total del mismo.
 
 Para efectos de las fracciones II y III del presente numeral, el impuesto será retenido por la persona física, persona moral o la unidad económica que organice los servicios de juegos con apuestas y sorteos.
 
@@ -994,9 +994,9 @@ Tratándose de sorteos en los que los participantes obtengan dicha calidad, incl
 
 Los valores a que se refiere este artículo se podrán disminuir con el monto de los siguientes conceptos:
 
-Los premios efectivamente pagados o entregados conforme a las disposiciones aplicables. Tratándose de premios distintos al efectivo, el monto que se podrá disminuir será el que corresponda al valor estipulado en el permiso otorgado por la autoridad competente o, en su defecto, el valor de mercado, y
+I. Los premios efectivamente pagados o entregados conforme a las disposiciones aplicables. Tratándose de premios distintos al efectivo, el monto que se podrá disminuir será el que corresponda al valor estipulado en el permiso otorgado por la autoridad competente o, en su defecto, el valor de mercado, y
 
-Las cantidades efectivamente devueltas a los participantes, siempre que las devoluciones se efectúen en forma previa a la realización del evento y éstas se encuentren debidamente registradas en contabilidad y, tratándose de juegos o sorteos en los que se apueste, también se registren en el sistema central de apuestas. Cuando el premio incluya la devolución de la cantidad efectivamente percibida del participante, dicho concepto se disminuirá únicamente como premio.
+II. Las cantidades efectivamente devueltas a los participantes, siempre que las devoluciones se efectúen en forma previa a la realización del evento y éstas se encuentren debidamente registradas en contabilidad y, tratándose de juegos o sorteos en los que se apueste, también se registren en el sistema central de apuestas. Cuando el premio incluya la devolución de la cantidad efectivamente percibida del participante, dicho concepto se disminuirá únicamente como premio.
 
 En caso de que el monto de los conceptos mencionados en las fracciones anteriores sea superior a los valores de las actividades objeto de esta contribución, correspondiente al mes de que se trate, la diferencia se podrá disminuir en los meses siguientes hasta agotarse.
 
@@ -1008,11 +1008,11 @@ El pago del impuesto se realizará a más tardar el día diecisiete del mes sigu
 
 Las personas físicas, personas morales o las unidades económicas que organicen juegos con Apuestas y Sorteos, a que se refiere este Capítulo, además de cumplir con las obligaciones a que se refiere esta Ley y las disposiciones fiscales aplicables, deberán:
 
-Llevar los sistemas de cómputo siguientes:
+I. Llevar los sistemas de cómputo siguientes:
 
-Sistema central de apuestas, en el que se registren y totalicen las transacciones efectuadas con motivo de los juegos con apuestas y sorteos que realicen, y
+a) Sistema central de apuestas, en el que se registren y totalicen las transacciones efectuadas con motivo de los juegos con apuestas y sorteos que realicen, y
 
-Sistema de caja y control de efectivo, en el que se registren cada una de las cantidades efectivamente percibidas de los participantes por las actividades objeto de esta contribución.
+b) Sistema de caja y control de efectivo, en el que se registren cada una de las cantidades efectivamente percibidas de los participantes por las actividades objeto de esta contribución.
 
 El incumplimiento de cualquiera de las obligaciones establecidas en esta fracción será sancionado con la clausura de uno a dos meses del establecimiento o establecimientos que tenga el contribuyente en donde realice las actividades de juegos con apuestas y sorteos y cuyas operaciones deben ser registradas en los sistemas de cómputo a que se refiere esta fracción.
 
@@ -1020,23 +1020,23 @@ No procederá la aplicación de la sanción establecida en el párrafo anterior 
 
 Las obligaciones establecidas en este artículo no son exigibles a las personas que realicen las actividades a que se refiere el artículo 68 de esta Ley.
 
-Presentar los documentos, datos o información que les soliciten las autoridades fiscales en relación con este impuesto, incluso la información relativa a los sistemas central de apuestas, de caja y de control de efectivo; así como del sistema de cómputo mediante el cual se proporcione al Servicio de Administración Tributaria, en forma permanente, la información en línea y en tiempo real de los sistemas mencionados, con las especificaciones que en términos de las disposiciones fiscales federales estén obligados a llevar por las mismas actividades. Dichos documentos, datos o información deberán proporcionarla dentro de los plazos, medios y lugares señalados en el Código Fiscal del Estado de Puebla;
+II. Presentar los documentos, datos o información que les soliciten las autoridades fiscales en relación con este impuesto, incluso la información relativa a los sistemas central de apuestas, de caja y de control de efectivo; así como del sistema de cómputo mediante el cual se proporcione al Servicio de Administración Tributaria, en forma permanente, la información en línea y en tiempo real de los sistemas mencionados, con las especificaciones que en términos de las disposiciones fiscales federales estén obligados a llevar por las mismas actividades. Dichos documentos, datos o información deberán proporcionarla dentro de los plazos, medios y lugares señalados en el Código Fiscal del Estado de Puebla;
 
 *REFORMADA, P.O. 20 DE FEBRERO DE 2026*
 
-Expedir comprobantes por todas las contraprestaciones que cobren y del impuesto que retengan, con los requisitos que para tal efecto establezca la Secretaría de Planeación, Finanzas y Administración mediante reglas de carácter general;
+III. Expedir comprobantes por todas las contraprestaciones que cobren y del impuesto que retengan, con los requisitos que para tal efecto establezca la Secretaría de Planeación, Finanzas y Administración mediante reglas de carácter general;
 
-Retener el impuesto que corresponda al importe de las apuestas que crucen los participantes; así como el que corresponda al importe de los premios obtenidos y, enterarlo en los plazos y formas establecidos en la presente Ley;
+IV. Retener el impuesto que corresponda al importe de las apuestas que crucen los participantes; así como el que corresponda al importe de los premios obtenidos y, enterarlo en los plazos y formas establecidos en la presente Ley;
 
-Proporcionar constancia de retención del impuesto a la persona que obtenga el premio;
+V. Proporcionar constancia de retención del impuesto a la persona que obtenga el premio;
 
 *REFORMADA, P.O. 20 DE FEBRERO DE 2026*
 
-Entregar a la Secretaría de Planeación, Finanzas y Administración junto con la declaración del impuesto mensual, reporte de identificación de las personas participantes en los juegos de apuestas y sorteos que ingresen cantidades mensuales superiores a los doscientos cincuenta mil pesos, así como aquellas que obtengan las mismas cantidades como resultado de premios obtenidos por participar en la actividad, y
+VI. Entregar a la Secretaría de Planeación, Finanzas y Administración junto con la declaración del impuesto mensual, reporte de identificación de las personas participantes en los juegos de apuestas y sorteos que ingresen cantidades mensuales superiores a los doscientos cincuenta mil pesos, así como aquellas que obtengan las mismas cantidades como resultado de premios obtenidos por participar en la actividad, y
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 20 DE FEBRERO DE 2026*
 
-Presentar semestralmente ante las Oficinas Recaudadoras y de Orientación y Asistencia al Contribuyente, la información relativa a sus personas proveedoras y prestadoras de servicios, en la que se deberá señalar el nombre o razón social, el Registro Federal de Contribuyentes y el domicilio fiscal, mediante las formas oficiales autorizadas o medios electrónicos que apruebe la Secretaría de Planeación, Finanzas y Administración.
+VII. Presentar semestralmente ante las Oficinas Recaudadoras y de Orientación y Asistencia al Contribuyente, la información relativa a sus personas proveedoras y prestadoras de servicios, en la que se deberá señalar el nombre o razón social, el Registro Federal de Contribuyentes y el domicilio fiscal, mediante las formas oficiales autorizadas o medios electrónicos que apruebe la Secretaría de Planeación, Finanzas y Administración.
 
 *[N. DE E. PERTENECE A LA FRACCIÓN VII]*
 
@@ -1046,39 +1046,39 @@ Dicha información deberá presentarse a más tardar los días treinta de los me
 
 No pagarán el impuesto establecido en este Capítulo:
 
-Los partidos y organizaciones políticas reconocidas;
+I. Los partidos y organizaciones políticas reconocidas;
 
-Las instituciones de asistencia privada legalmente constituidas;
+II. Las instituciones de asistencia privada legalmente constituidas;
 
-Las asociaciones religiosas legalmente registradas ante la Secretaría de Gobernación Federal;
+III. Las asociaciones religiosas legalmente registradas ante la Secretaría de Gobernación Federal;
 
-Las agencias autorizadas que efectúen los sorteos para la adjudicación de vehículos automotores;
+IV. Las agencias autorizadas que efectúen los sorteos para la adjudicación de vehículos automotores;
 
-Las personas físicas y personas morales que obtengan premios de sorteos de bonos del ahorro nacional y de planes de ahorro administrados por el Patronato del Ahorro Nacional;
+V. Las personas físicas y personas morales que obtengan premios de sorteos de bonos del ahorro nacional y de planes de ahorro administrados por el Patronato del Ahorro Nacional;
 
-Las sociedades o asociaciones de carácter civil que se dediquen a la enseñanza, con autorización o con reconocimiento de validez oficial de estudios en los términos de la Ley General de Educación, así como las instituciones creadas por ley o por decreto federal o estatal, cuyo objeto sea la enseñanza, cuando estén autorizadas para recibir donativos deducibles en los términos de la Ley del Impuesto Sobre la Renta, siempre que los ingresos obtenidos se destinen a los fines propios de su objeto social, no se otorguen a persona alguna beneficios sobre el remanente distribuible y que al momento de su liquidación y con motivo de la misma, destinen la totalidad de su patrimonio a entidades autorizadas para recibir donativos deducibles;
+VI. Las sociedades o asociaciones de carácter civil que se dediquen a la enseñanza, con autorización o con reconocimiento de validez oficial de estudios en los términos de la Ley General de Educación, así como las instituciones creadas por ley o por decreto federal o estatal, cuyo objeto sea la enseñanza, cuando estén autorizadas para recibir donativos deducibles en los términos de la Ley del Impuesto Sobre la Renta, siempre que los ingresos obtenidos se destinen a los fines propios de su objeto social, no se otorguen a persona alguna beneficios sobre el remanente distribuible y que al momento de su liquidación y con motivo de la misma, destinen la totalidad de su patrimonio a entidades autorizadas para recibir donativos deducibles;
 
-Los Organismos Públicos Descentralizados de la Administración Pública Estatal o Municipal, cuyo objeto social sea la obtención de recursos para destinarlos a la asistencia pública, por la enajenación de billetes y demás comprobantes que permitan participar en sorteos de toda clase;
+VII. Los Organismos Públicos Descentralizados de la Administración Pública Estatal o Municipal, cuyo objeto social sea la obtención de recursos para destinarlos a la asistencia pública, por la enajenación de billetes y demás comprobantes que permitan participar en sorteos de toda clase;
 
-Los Ayuntamientos del Estado que destinen el producto de las actividades gravadas por este impuesto a la asistencia social o privada;
+VIII. Los Ayuntamientos del Estado que destinen el producto de las actividades gravadas por este impuesto a la asistencia social o privada;
 
-Tratándose de sorteos, cuando todos los participantes obtengan dicha calidad a título gratuito por el solo hecho de adquirir un bien o contratar un servicio, siempre que el sujeto obligado cumpla los requisitos siguientes:
+IX. Tratándose de sorteos, cuando todos los participantes obtengan dicha calidad a título gratuito por el solo hecho de adquirir un bien o contratar un servicio, siempre que el sujeto obligado cumpla los requisitos siguientes:
 
-No obtenga más de diez permisos para celebrar sorteos en un año calendario;
+a) No obtenga más de diez permisos para celebrar sorteos en un año calendario;
 
-El monto total de los premios ofrecidos en un año de calendario no exceda el 3% de los ingresos obtenidos en el año inmediato anterior, y
+b) El monto total de los premios ofrecidos en un año de calendario no exceda el 3% de los ingresos obtenidos en el año inmediato anterior, y
 
-Por los actos o actividades de las personas físicas que tributen conforme al Régimen de Incorporación Fiscal de acuerdo con lo previsto en el Título IV, Capítulo II, Sección II de la Ley del Impuesto Sobre la Renta.
+X. Por los actos o actividades de las personas físicas que tributen conforme al Régimen de Incorporación Fiscal de acuerdo con lo previsto en el Título IV, Capítulo II, Sección II de la Ley del Impuesto Sobre la Renta.
 
 ###### Artículo 69.
 
 Serán responsables solidarios del impuesto, en adición al operador del establecimiento en el que se realicen los juegos o concursos o en los que se instalen las máquinas de juegos, cualquiera de las siguientes personas físicas, personas morales o las unidades económicas, cuando no sean ellas quienes reciban los pagos del contribuyente:
 
-Las que organicen, administren, exploten o patrocinen los juegos;
+I. Las que organicen, administren, exploten o patrocinen los juegos;
 
-Las que reciban cantidades a fin de permitir a terceros la participación en los juegos objeto del presente impuesto, y
+II. Las que reciban cantidades a fin de permitir a terceros la participación en los juegos objeto del presente impuesto, y
 
-Los propietarios o legítimos poseedores de las máquinas de juegos.
+III. Los propietarios o legítimos poseedores de las máquinas de juegos.
 
 ### Título TERCERO · DE LOS DERECHOS
 
@@ -1172,15 +1172,15 @@ La Secretaría de Planeación, Finanzas y Administración será la encargada de 
 
 A fin de integrar y mantener actualizado el Registro Estatal de Contribuyentes, las personas físicas, personas morales y las unidades económicas que soliciten su inscripción o realicen algún acto o movimiento que implique modificaciones al mismo, estarán obligadas a presentar la siguiente documentación:
 
-Acta de Nacimiento o Instrumento Público, en el que conste el acto que implique modificación al Registro;
+I. Acta de Nacimiento o Instrumento Público, en el que conste el acto que implique modificación al Registro;
 
-Comprobante domiciliario;
+II. Comprobante domiciliario;
 
-Identificación Oficial;
+III. Identificación Oficial;
 
-En su caso, acreditar la personalidad en términos de lo dispuesto por el Código Fiscal del Estado, y
+IV. En su caso, acreditar la personalidad en términos de lo dispuesto por el Código Fiscal del Estado, y
 
-Las demás que señalen las disposiciones fiscales del Estado.
+V. Las demás que señalen las disposiciones fiscales del Estado.
 
 #### Capítulo II · DEL REGISTRO ESTATAL VEHICULAR APARTADO A DISPOSICIONES GENERALES
 
@@ -1188,9 +1188,9 @@ Las demás que señalen las disposiciones fiscales del Estado.
 
 El Registro Estatal Vehicular es la base de datos relativa a los vehículos automotores, remolques, semirremolques y sus propietarios, tenedores o usuarios, y en su caso, los responsables solidarios, que se registren ante la autoridad competente del Estado, conformado como mínimo, con la información siguiente:
 
-Del vehículo: Número de identificación vehicular, marca, modelo, año modelo, número de cilindros, origen o procedencia, número de motor, de serie, de chasis, de placas y en los casos que proceda, la clave del Registro Público Vehicular, y
+I. Del vehículo: Número de identificación vehicular, marca, modelo, año modelo, número de cilindros, origen o procedencia, número de motor, de serie, de chasis, de placas y en los casos que proceda, la clave del Registro Público Vehicular, y
 
-De los propietarios, tenedores o usuarios de los vehículos, y en su caso, responsables solidarios: Nombre, denominación o razón social, domicilio, Clave Única de Registro de Población, y en su caso, los Registros Federal o Estatal de Contribuyentes.
+II. De los propietarios, tenedores o usuarios de los vehículos, y en su caso, responsables solidarios: Nombre, denominación o razón social, domicilio, Clave Única de Registro de Población, y en su caso, los Registros Federal o Estatal de Contribuyentes.
 
 APARTADO B
 
@@ -1212,27 +1212,27 @@ Los propietarios, tenedores o usuarios de los vehículos inscritos en el Registr
 
 Los propietarios, tenedores o usuario (sic) de los vehículos están obligados a presentar ante las autoridades competentes del Estado, los trámites o movimientos siguientes:
 
-Inscripción o alta del vehículo;
+I. Inscripción o alta del vehículo;
 
-Cambio de domicilio;
+II. Cambio de domicilio;
 
-Corrección y/o rectificación de datos del vehículo o del propietario, tenedor o usuario del mismo;
+III. Corrección y/o rectificación de datos del vehículo o del propietario, tenedor o usuario del mismo;
 
-Canje de placas, ya sea por Programa General, por deterioro, robo o extravío, por cambio de modalidad del vehículo y/o por cambio de dígito;
+IV. Canje de placas, ya sea por Programa General, por deterioro, robo o extravío, por cambio de modalidad del vehículo y/o por cambio de dígito;
 
-Enajenación del vehículo;
+V. Enajenación del vehículo;
 
-Cambio de propietario, y
+VI. Cambio de propietario, y
 
-Baja del vehículo por alguno de los siguientes supuestos:
+VII. Baja del vehículo por alguno de los siguientes supuestos:
 
-Cambio de domicilio a otra Entidad Federativa;
+a) Cambio de domicilio a otra Entidad Federativa;
 
 En este caso, la autoridad competente podrá expedir un permiso provisional con vigencia de quince días para que el vehículo de motor circule sin placa de identificación;
 
-Que el vehículo de que se trate sufra algún siniestro, sea robado, esté inservible o chatarrizado, y
+b) Que el vehículo de que se trate sufra algún siniestro, sea robado, esté inservible o chatarrizado, y
 
-Cuando los propietarios de vehículos inscritos en el Registro Estatal Vehicular entreguen sus vehículos en prenda, venta o consignación a personas cuya actividad o giro sea la enajenación o comercialización de vehículos.
+c) Cuando los propietarios de vehículos inscritos en el Registro Estatal Vehicular entreguen sus vehículos en prenda, venta o consignación a personas cuya actividad o giro sea la enajenación o comercialización de vehículos.
 
 Los formatos, mecanismos y requisitos para realizar los trámites o movimientos a que se refiere este artículo se darán a conocer mediante Reglas de Carácter General que emita y publique en el Periódico Oficial del Estado la autoridad competente.
 
@@ -1244,19 +1244,19 @@ Para que la autoridad competente realice cualquier movimiento ante el Registro E
 
 Los propietarios, tenedores o usuarios de los vehículos, están obligados a presentar ante las autoridades fiscales, cuando realicen algún trámite o movimiento en el Registro Estatal Vehicular, la siguiente documentación:
 
-Documento original que ampare la propiedad del vehículo;
+I. Documento original que ampare la propiedad del vehículo;
 
-Comprobante domiciliario;
+II. Comprobante domiciliario;
 
-Comprobantes del pago del Impuesto Sobre Tenencia o Uso de Vehículos, correspondientes a los últimos cinco ejercicios fiscales;
+III. Comprobantes del pago del Impuesto Sobre Tenencia o Uso de Vehículos, correspondientes a los últimos cinco ejercicios fiscales;
 
-Identificación Oficial vigente con fotografía;
+IV. Identificación Oficial vigente con fotografía;
 
-Tratándose de personas morales y personas físicas con actividad empresarial, deberán señalar su Clave del Registro Federal de Contribuyentes, y
+V. Tratándose de personas morales y personas físicas con actividad empresarial, deberán señalar su Clave del Registro Federal de Contribuyentes, y
 
 En el caso de personas físicas deberán señalar su Clave Única de Registro de Población.
 
-Las demás que se requieran en cumplimiento a nuevas disposiciones legales o normatividad aplicable emitida por las autoridades competentes.
+VI. Las demás que se requieran en cumplimiento a nuevas disposiciones legales o normatividad aplicable emitida por las autoridades competentes.
 
 ###### Artículo 85.
 
@@ -1320,7 +1320,7 @@ Las personas concesionarias o permisionarias del servicio público del transport
 
 Las personas propietarias de motocicletas, sin perjuicio de las obligaciones establecidas en este Capítulo, se sujetarán a las siguientes disposiciones legales:
 
-El trámite a que se refiere la fracción I del artículo 83 de la presente Ley, deberá realizarse preferentemente previo a la salida de la motocicleta nueva del punto de venta en el que se haya realizado la compra.
+I. El trámite a que se refiere la fracción I del artículo 83 de la presente Ley, deberá realizarse preferentemente previo a la salida de la motocicleta nueva del punto de venta en el que se haya realizado la compra.
 
 Excepcionalmente, por única ocasión, el punto de venta de la motocicleta nueva podrá proporcionar un Permiso Provisional de Traslado Único debidamente autorizado por la autoridad fiscal competente, mismo que servirá para mover el vehículo del punto de venta al domicilio de resguardo de la motocicleta correspondiente.
 
@@ -1328,7 +1328,7 @@ El permiso provisional a que se refiere el párrafo anterior tendrá una vigenci
 
 La Secretaría de Planeación, Finanzas y Administración emitirá los Acuerdos respectivos con los que se autorice y dé a conocer la forma oficial de reproducción restringida digital denominada Permiso Provisional para Traslado Único a que se refiere esta fracción; así como las Reglas de Carácter General que establezcan los mecanismos de uso, control y en su caso, destrucción del mismo.
 
-La autoridad fiscal competente, expedirá la tarjeta de circulación en la que, en su caso, se detallará el número de ocupantes autorizados, para lo cual se tomará en cuenta lo dispuesto en la legislación y las normas oficiales mexicanas respectivas.
+II. La autoridad fiscal competente, expedirá la tarjeta de circulación en la que, en su caso, se detallará el número de ocupantes autorizados, para lo cual se tomará en cuenta lo dispuesto en la legislación y las normas oficiales mexicanas respectivas.
 
 ## TRANSITORIOS
 

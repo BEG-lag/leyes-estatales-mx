@@ -64,19 +64,19 @@ Las obligaciones tributarias se originan cuando se realicen los hechos o circuns
 
 Son leyes y disposiciones fiscales de los municipios del Estado de Querétaro:
 
-La Ley de Hacienda de los Municipios del Estado de Querétaro;
+I. La Ley de Hacienda de los Municipios del Estado de Querétaro;
 
-La Ley de Ingresos de cada municipio;
+II. La Ley de Ingresos de cada municipio;
 
-El Presupuesto de Egresos de cada municipio;
+III. El Presupuesto de Egresos de cada municipio;
 
-La Ley para el Manejo de los Recursos Públicos del Estado de Querétaro;
+IV. La Ley para el Manejo de los Recursos Públicos del Estado de Querétaro;
 
-Las que establezcan recursos administrativos en contra de resoluciones fiscales que tengan relación con la hacienda pública de los municipios;
+V. Las que establezcan recursos administrativos en contra de resoluciones fiscales que tengan relación con la hacienda pública de los municipios;
 
-Aquellas que establezcan las bases generales para la organización municipal, en su parte relativa; y
+VI. Aquellas que establezcan las bases generales para la organización municipal, en su parte relativa; y
 
-Los reglamentos municipales, en su parte relativa.
+VII. Los reglamentos municipales, en su parte relativa.
 
 ###### Artículo 11.
 
@@ -124,41 +124,41 @@ Los municipios percibirán el ingreso generado por este Impuesto, respecto de lo
 
 Para los efectos de esta Ley, se entiende por:
 
-Predio: el inmueble constituido por el suelo o por éste y las construcciones adheridas a él;
+I. Predio: el inmueble constituido por el suelo o por éste y las construcciones adheridas a él;
 
-Predio Urbano: el que se encuentre en alguno de los siguientes supuestos:
+II. Predio Urbano: el que se encuentre en alguno de los siguientes supuestos:
 
-Se ubique dentro de los límites de un centro de población, de conformidad a la normatividad aplicable en materia de desarrollo urbano.
+a) Se ubique dentro de los límites de un centro de población, de conformidad a la normatividad aplicable en materia de desarrollo urbano.
 
-Cuente como mínimo con dos servicios de infraestructura urbana.
+b) Cuente como mínimo con dos servicios de infraestructura urbana.
 
-Se ubique fuera de un centro de población, pero se destine a fines diversos de la explotación agropecuaria o forestal, tales como industrias, campos deportivos, fincas de recreo, hoteles y otros similares;
+c) Se ubique fuera de un centro de población, pero se destine a fines diversos de la explotación agropecuaria o forestal, tales como industrias, campos deportivos, fincas de recreo, hoteles y otros similares;
 
-Predio rústico: el que se ubique fuera del límite de un centro de población, de conformidad a la normatividad aplicable en materia de desarrollo urbano y que no se encuentre en ninguno de los supuestos de la fracción anterior;
+III. Predio rústico: el que se ubique fuera del límite de un centro de población, de conformidad a la normatividad aplicable en materia de desarrollo urbano y que no se encuentre en ninguno de los supuestos de la fracción anterior;
 
-Predio urbano edificado: el que contenga construcciones permanentes o en proceso, cuyo valor catastral de dichas construcciones represente por lo menos un diez por ciento del valor catastral del terreno. No se considerarán como construcción, para efectos de este artículo, las bardas perimetrales;
+IV. Predio urbano edificado: el que contenga construcciones permanentes o en proceso, cuyo valor catastral de dichas construcciones represente por lo menos un diez por ciento del valor catastral del terreno. No se considerarán como construcción, para efectos de este artículo, las bardas perimetrales;
 
 Para efectos de esta fracción, también se consideran predios urbanos edificados, independientemente de la superficie de construcción que tengan, los que se destinen y así se acredite, para los siguientes fines:
 
-Campos o instalaciones deportivas permanentes.
+a) Campos o instalaciones deportivas permanentes.
 
-Actividades agrícolas, pecuarias o piscícolas permanentes.
+b) Actividades agrícolas, pecuarias o piscícolas permanentes.
 
-Actividades industriales, comerciales o de prestación de servicios permanentes, que cuenten con licencia de funcionamiento municipal vigente para esa actividad.
+c) Actividades industriales, comerciales o de prestación de servicios permanentes, que cuenten con licencia de funcionamiento municipal vigente para esa actividad.
 
-Casa habitación permanente.
+d) Casa habitación permanente.
 
-Unidades sujetas a régimen de condominio;
+e) Unidades sujetas a régimen de condominio;
 
-Predio baldío: el predio urbano que carezca de construcciones o tenga únicamente bardas perimetrales, así como los predios que contengan construcciones cuyo valor catastral represente menos del diez por ciento del valor catastral del terreno, sin incluir bardas perimetrales;
+V. Predio baldío: el predio urbano que carezca de construcciones o tenga únicamente bardas perimetrales, así como los predios que contengan construcciones cuyo valor catastral represente menos del diez por ciento del valor catastral del terreno, sin incluir bardas perimetrales;
 
-Predio de fraccionamiento en proceso de ejecución: el predio o fracción de él, constituido como fraccionamiento en los términos del Código Urbano del Estado de Querétaro, cuya autorización provisional de venta de lotes o la definitiva de fraccionamiento ha sido publicada en el Periódico Oficial del Gobierno del Estado "La Sombra de Arteaga" y que el propietario o copropietarios cuenten con el reconocimiento de causahabiencia. Esta clasificación se conserva hasta que se haga entrega de las obras de urbanización al Municipio correspondiente, en los términos del ordenamiento antes mencionado o se tenga más del sesenta por ciento de la superficie vendible enajenada;
+VI. Predio de fraccionamiento en proceso de ejecución: el predio o fracción de él, constituido como fraccionamiento en los términos del Código Urbano del Estado de Querétaro, cuya autorización provisional de venta de lotes o la definitiva de fraccionamiento ha sido publicada en el Periódico Oficial del Gobierno del Estado "La Sombra de Arteaga" y que el propietario o copropietarios cuenten con el reconocimiento de causahabiencia. Esta clasificación se conserva hasta que se haga entrega de las obras de urbanización al Municipio correspondiente, en los términos del ordenamiento antes mencionado o se tenga más del sesenta por ciento de la superficie vendible enajenada;
 
-Predio de reserva urbana: el predio urbano que no cuente con frente a vialidades y sistemas de infraestructura urbana, que se encuentre fuera del límite de la mancha urbana y que, de conformidad a las disposiciones en materia de desarrollo urbano, le corresponda un uso de suelo urbano o que la autoridad municipal competente le haya autorizado el uso de suelo urbano.
+VII. Predio de reserva urbana: el predio urbano que no cuente con frente a vialidades y sistemas de infraestructura urbana, que se encuentre fuera del límite de la mancha urbana y que, de conformidad a las disposiciones en materia de desarrollo urbano, le corresponda un uso de suelo urbano o que la autoridad municipal competente le haya autorizado el uso de suelo urbano.
 
 Se entiende por límite de la mancha urbana, el polígono que se forma por las áreas que en las localidades del Estado cuentan con algún sistema de infraestructura urbana o con vialidades urbanas, de acuerdo a la cartografía existente en la Dirección de Catastro o en la Dirección Municipal de Catastro que corresponda; y
 
-Predio de producción agrícola con dominio pleno que provenga de ejido: la parcela de origen ejidal que cuente con dominio pleno, que permanezca en propiedad del ejidatario y que sea destinada permanentemente a la agricultura, independientemente de que cuente con infraestructura urbana.
+VIII. Predio de producción agrícola con dominio pleno que provenga de ejido: la parcela de origen ejidal que cuente con dominio pleno, que permanezca en propiedad del ejidatario y que sea destinada permanentemente a la agricultura, independientemente de que cuente con infraestructura urbana.
 
 ###### Artículo 20.
 
@@ -180,17 +180,17 @@ En ningún caso el importe anual a pagar por concepto de este Impuesto será men
 
 Quienes acrediten que son pensionados, jubilados o ser cónyuges de los mismos, pagarán una vez el Salario Mínimo General de la Zona por concepto de Impuesto Predial, siempre y cuando cumplan con los siguientes requisitos:
 
-Manifestar por escrito y bajo protesta de decir verdad, que no reciben otro ingreso en dinero.
+a) Manifestar por escrito y bajo protesta de decir verdad, que no reciben otro ingreso en dinero.
 
-Manifestar por escrito y bajo protesta de decir verdad, que el inmueble objeto del Impuesto es su única propiedad en el Estado o que lo tiene en usufructo y que no posee otras propiedades en el resto de la República Mexicana.
+b) Manifestar por escrito y bajo protesta de decir verdad, que el inmueble objeto del Impuesto es su única propiedad en el Estado o que lo tiene en usufructo y que no posee otras propiedades en el resto de la República Mexicana.
 
 *[N. DE E. DE CONFORMIDAD CON EL ARTÍCULO NOVENO DE LA LEY PUBLICADA EN EL P.O. DE 22 DE DICIEMBRE DE 2019, QUE DEROGA AL ARTÍCULO SEXTO DE LA LEY QUE CREA EL INSTITUTO DE LA FUNCIÓN REGISTRAL DEL ESTADO DE QUERÉTARO Y REFORMA, ADICIONA Y DEROGA DIVERSOS ORDENAMIENTOS, PUBLICADA EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUERÉTARO “LA SOMBRA DE ARTEAGA” DEL 03 DE OCTUBRE DE 2018 Y REFORMADA MEDIANTE DECRETOS PUBLICADOS EN EL MISMO ÓRGANO DE DIFUSIÓN OFICIAL EN FECHAS 19 DE DICIEMBRE DE 2018 Y 30 DE JUNIO DE 2019, EN CONSECUENCIA SE RESTITUYE EL TEXTO DEL PRESENTE PÁRRAFO POR EL TEXTO DE LA REFORMA INMEDIATA ANTERIOR AL 3 DE OCTUBRE DE 2018.]*
 
 Tratándose de la primera vez, quien pretenda obtener el beneficio de pagar un día de Salario Mínimo por concepto de Impuesto Predial, solicitará ante la autoridad municipal correspondiente, la tramitación de la constancia que acredite lo anterior, en el Registro Público de la Propiedad y del Comercio, quien la expedirá sin costo alguno.
 
-Habitar dicho inmueble y, por lo tanto, no destinarlo al arrendamiento.
+c) Habitar dicho inmueble y, por lo tanto, no destinarlo al arrendamiento.
 
-Encontrarse al corriente en sus pagos por concepto de este Impuesto en el ejercicio inmediato anterior.
+d) Encontrarse al corriente en sus pagos por concepto de este Impuesto en el ejercicio inmediato anterior.
 
 Los pensionados, jubilados o cónyuges de los mismos, que cumplan con los requisitos anteriores y perciban más de tres Veces Salarios Mínimos Vigentes de la Zona económica correspondiente, por día, pagarán el cincuenta por ciento del total del Impuesto.
 
@@ -200,11 +200,11 @@ Las dependencias encargadas de las finanzas públicas municipales darán a conoc
 
 Quienes acrediten ser personas adultas mayores o tener discapacidad certificada por una institución de salud pública, con grado 3 a 5 en la escala de valoración de la Cruz Roja o sean cónyuges de los mismos, pagarán lo siguiente por concepto de Impuesto Predial:
 
-Una vez el Salario Mínimo Diario General Vigente del Estado, quienes cumplan con los requisitos a que se refieren los incisos b) al d) del artículo 24 de la presente Ley y manifiesten bajo protesta de decir verdad que no reciben ingresos en dinero.
+a) Una vez el Salario Mínimo Diario General Vigente del Estado, quienes cumplan con los requisitos a que se refieren los incisos b) al d) del artículo 24 de la presente Ley y manifiesten bajo protesta de decir verdad que no reciben ingresos en dinero.
 
-Una vez el Salario Mínimo Diario General Vigente del Estado, quienes cumplan con los requisitos a que se refieren los incisos a) al d) del artículo 24 de la presente Ley y perciban hasta tres Veces Salarios Mínimos Vigentes de la Zona económica correspondiente, por día.
+b) Una vez el Salario Mínimo Diario General Vigente del Estado, quienes cumplan con los requisitos a que se refieren los incisos a) al d) del artículo 24 de la presente Ley y perciban hasta tres Veces Salarios Mínimos Vigentes de la Zona económica correspondiente, por día.
 
-El cincuenta por ciento del total de este Impuesto, quienes cumplan con los requisitos a que se refieren los artículo (sic) a) al d) del artículo 24 de la presente Ley y perciban más de tres Veces Salarios Mínimos Vigentes de la Zona económica correspondiente por día.
+c) El cincuenta por ciento del total de este Impuesto, quienes cumplan con los requisitos a que se refieren los artículo (sic) a) al d) del artículo 24 de la presente Ley y perciban más de tres Veces Salarios Mínimos Vigentes de la Zona económica correspondiente por día.
 
 ###### Artículo 26.
 
@@ -222,63 +222,63 @@ Es objeto del Impuesto Predial, la propiedad, la copropiedad, la propiedad en co
 
 La posesión y la coposesión de predios son objeto de este Impuesto, en los siguientes casos:
 
-Cuando no se conozca o no exista propietario del predio;
+I. Cuando no se conozca o no exista propietario del predio;
 
-Cuando se tenga en virtud de concesión o autorización para la explotación, uso y goce del predio, otorgadas por la autoridad;
+II. Cuando se tenga en virtud de concesión o autorización para la explotación, uso y goce del predio, otorgadas por la autoridad;
 
-Cuando se tengan en virtud de actos jurídicos por los que se otorguen certificados de participación inmobiliaria;
+III. Cuando se tengan en virtud de actos jurídicos por los que se otorguen certificados de participación inmobiliaria;
 
-Cuando deriven de contrato de promesa de compraventa o de compraventa con reserva de dominio, aún cuando el contrato haya sido celebrado bajo condición;
+IV. Cuando deriven de contrato de promesa de compraventa o de compraventa con reserva de dominio, aún cuando el contrato haya sido celebrado bajo condición;
 
-Cuando deriven de constitución del usufructo; y
+V. Cuando deriven de constitución del usufructo; y
 
-Cuando se tengan por virtud de compraventa celebrada bajo condición.
+VI. Cuando se tengan por virtud de compraventa celebrada bajo condición.
 
 ###### Artículo 29.
 
 Son sujetos del Impuesto:
 
-Los titulares del derecho de propiedad y de propiedad en condominio;
+I. Los titulares del derecho de propiedad y de propiedad en condominio;
 
-Los titulares del derecho de copropiedad y de copropiedad en condominio, quienes serán considerados como un solo sujeto;
+II. Los titulares del derecho de copropiedad y de copropiedad en condominio, quienes serán considerados como un solo sujeto;
 
-Los poseedores y coposeedores, en los casos a que se refiere el artículo 28 de la presente Ley. En estos casos, los coposeedores también serán considerados como un sólo sujeto;
+III. Los poseedores y coposeedores, en los casos a que se refiere el artículo 28 de la presente Ley. En estos casos, los coposeedores también serán considerados como un sólo sujeto;
 
-El fideicomitente que conserve la posesión o el fiduciario, mientras éste último no transmita la propiedad en ejecución del fideicomiso;
+IV. El fideicomitente que conserve la posesión o el fiduciario, mientras éste último no transmita la propiedad en ejecución del fideicomiso;
 
-Los propietarios de las construcciones ubicadas en zonas urbanas ejidales;
+V. Los propietarios de las construcciones ubicadas en zonas urbanas ejidales;
 
-Los propietarios de las construcciones ubicadas en fundos legales;
+VI. Los propietarios de las construcciones ubicadas en fundos legales;
 
-El adquiriente, cuando no sea poseedor, en caso de compra-venta con reserva de dominio, mientras ésta subsista; y
+VII. El adquiriente, cuando no sea poseedor, en caso de compra-venta con reserva de dominio, mientras ésta subsista; y
 
-El vendedor que no haya otorgado la posesión, en caso de compra-venta celebrada bajo condición, mientras ésta no se realice.
+VIII. El vendedor que no haya otorgado la posesión, en caso de compra-venta celebrada bajo condición, mientras ésta no se realice.
 
 ###### Artículo 30.
 
 Son responsables solidarios de este Impuesto:
 
-El fiduciario, cuando el fideicomitente sea el sujeto del Impuesto;
+I. El fiduciario, cuando el fideicomitente sea el sujeto del Impuesto;
 
-El fideicomitente, cuando el fiduciario sea el sujeto del Impuesto;
+II. El fideicomitente, cuando el fiduciario sea el sujeto del Impuesto;
 
-El promitente vendedor, mientras no se celebre la compra-venta definitiva y haya entregado la posesión;
+III. El promitente vendedor, mientras no se celebre la compra-venta definitiva y haya entregado la posesión;
 
-El vendedor que se haya reservado el dominio, mientras la reserva subsista y haya entregado la posesión;
+IV. El vendedor que se haya reservado el dominio, mientras la reserva subsista y haya entregado la posesión;
 
-El comprador que no sea poseedor, en casos de compra-venta celebrada bajo condición, mientras ésta no se realice;
+V. El comprador que no sea poseedor, en casos de compra-venta celebrada bajo condición, mientras ésta no se realice;
 
-Los Notarios Públicos que autoricen en definitiva escrituras que contengan actos traslativos de dominio de predios, cuando no obtengan el recibo o constancia de pago del Impuesto Predial a la fecha del bimestre en que se realiza el acto;
+VI. Los Notarios Públicos que autoricen en definitiva escrituras que contengan actos traslativos de dominio de predios, cuando no obtengan el recibo o constancia de pago del Impuesto Predial a la fecha del bimestre en que se realiza el acto;
 
-Los servidores públicos que indebidamente expidan constancias de no adeudo del Impuesto o que alteren o falsifiquen los datos del registro del predio, para efectos del pago del Impuesto;
+VII. Los servidores públicos que indebidamente expidan constancias de no adeudo del Impuesto o que alteren o falsifiquen los datos del registro del predio, para efectos del pago del Impuesto;
 
-El nudo propietario, en los casos de usufructo;
+VIII. El nudo propietario, en los casos de usufructo;
 
-El propietario del suelo o el propietario de la construcción, respecto del generado por uno u otra respectivamente, cuando se trata de predios en los que el propietario del suelo sea distinto del de la construcción;
+IX. El propietario del suelo o el propietario de la construcción, respecto del generado por uno u otra respectivamente, cuando se trata de predios en los que el propietario del suelo sea distinto del de la construcción;
 
-Quienes adquieran los derechos de propiedad o posesión mencionados en el artículo 27 de la presente Ley, cuando el acto por el que lo adquieran no se otorgue ante Notario Público; y
+X. Quienes adquieran los derechos de propiedad o posesión mencionados en el artículo 27 de la presente Ley, cuando el acto por el que lo adquieran no se otorgue ante Notario Público; y
 
-Los copropietarios y coposeedores, ante el incumplimiento del representante común excepto en lo relativo a los predios agrícolas y ejidales que no cuenten con título de propiedad.
+XI. Los copropietarios y coposeedores, ante el incumplimiento del representante común excepto en lo relativo a los predios agrícolas y ejidales que no cuenten con título de propiedad.
 
 ###### Artículo 31.
 
@@ -310,11 +310,11 @@ En caso de traslado de dominio, el valor considerado será el que subsista para 
 
 En caso de que el contribuyente opte porque el avalúo sea practicado por tasador, se observará lo siguiente:
 
-En el mes de enero de cada año, dará aviso a la autoridad competente sobre la opción, manifestando al valuador designado, en la inteligencia de que la práctica del avalúo será a su costa.
+a) En el mes de enero de cada año, dará aviso a la autoridad competente sobre la opción, manifestando al valuador designado, en la inteligencia de que la práctica del avalúo será a su costa.
 
-El avalúo debe ser practicado a más tardar en el mes de febrero, declarándose el valor resultante dentro del mismo plazo establecido para el pago del Impuesto por el primer bimestre.
+b) El avalúo debe ser practicado a más tardar en el mes de febrero, declarándose el valor resultante dentro del mismo plazo establecido para el pago del Impuesto por el primer bimestre.
 
-Si no se practicara el avalúo en el plazo establecido en el inciso anterior, se tendrá por no formulada la manifestación respectiva.
+c) Si no se practicara el avalúo en el plazo establecido en el inciso anterior, se tendrá por no formulada la manifestación respectiva.
 
 ###### Artículo 36.
 
@@ -340,9 +340,9 @@ En los casos de fusión de predios, cuando se haya hecho el pago anual anticipad
 
 El pago del Impuesto al hacerse por anualidad anticipada, durante el primer bimestre de cada año, tendrá las siguientes reducciones:
 
-Hasta el veinte por ciento sobre la cantidad total que le corresponda pagar, en caso de que el pago se efectúe en el mes de enero.
+a) Hasta el veinte por ciento sobre la cantidad total que le corresponda pagar, en caso de que el pago se efectúe en el mes de enero.
 
-Hasta el ocho por ciento sobre la cantidad total que le corresponda pagar, en caso de que el pago se efectúe en el mes de febrero.
+b) Hasta el ocho por ciento sobre la cantidad total que le corresponda pagar, en caso de que el pago se efectúe en el mes de febrero.
 
 Los ayuntamientos, mediante acuerdo, determinarán el porcentaje de reducción aplicable a cada ejercicio fiscal sin que excedan de los porcentajes señalados en el presente artículo.
 
@@ -376,11 +376,11 @@ Los municipios acordarán cuál de las dos tarifas se aplicará para cada año, 
 
 El valor base del Impuesto cambiará durante el año calendario, cuando se dé cualquiera de los siguientes supuestos:
 
-Se realicen construcciones, adaptaciones, mejoras o cualquiera otra obra que incrementen el valor del inmueble;
+I. Se realicen construcciones, adaptaciones, mejoras o cualquiera otra obra que incrementen el valor del inmueble;
 
-Cuando se realicen demoliciones o se causen destrucción o daños a las construcciones edificadas sobre el terreno; y
+II. Cuando se realicen demoliciones o se causen destrucción o daños a las construcciones edificadas sobre el terreno; y
 
-Por modificaciones en el cambio de uso de suelo o cambio de situación jurídica.
+III. Por modificaciones en el cambio de uso de suelo o cambio de situación jurídica.
 
 ###### Artículo 43.
 
@@ -390,13 +390,13 @@ En los casos de las fracciones I y II del artículo 42 de este ordenamiento, el 
 
 En los casos de las fracciones I, II y III del artículo 42 de este ordenamiento, el nuevo valor comercial será presentado por el contribuyente en los términos de los artículos 34 y 35 de esta Ley y será aplicable:
 
-En el caso de las fracciones I y II, cuando se realicen construcciones, a partir de la fecha en que el contribuyente presente el alta correspondiente, de acuerdo a la información presentada en la Dirección de Catastro Estatal o Municipal. O bien, cuando sean descubiertas por la Dirección de Catastro correspondiente, sin perjuicio de aplicar las sanciones correspondientes.
+a) En el caso de las fracciones I y II, cuando se realicen construcciones, a partir de la fecha en que el contribuyente presente el alta correspondiente, de acuerdo a la información presentada en la Dirección de Catastro Estatal o Municipal. O bien, cuando sean descubiertas por la Dirección de Catastro correspondiente, sin perjuicio de aplicar las sanciones correspondientes.
 
-En el caso de la fracción III, cuando se realicen trámites relacionados con avisos de traslado de dominio ante la Dirección de Catastro Estatal o Municipal.
+b) En el caso de la fracción III, cuando se realicen trámites relacionados con avisos de traslado de dominio ante la Dirección de Catastro Estatal o Municipal.
 
-En caso de que el contribuyente no haga la declaración del valor comercial de su predio, será base gravable el valor catastral actualizado, considerando los hechos señalados en el artículo anterior.
+c) En caso de que el contribuyente no haga la declaración del valor comercial de su predio, será base gravable el valor catastral actualizado, considerando los hechos señalados en el artículo anterior.
 
-En los casos en que proceda el cambio de valor base del Impuesto de un predio durante el año de calendario por el que se haya efectuado el pago anual anticipado, sólo se cobrará o devolverán las diferencias que sobre lo pagado resulten por la aplicación de las demás disposiciones de esta Ley, al nuevo valor determinado.
+d) En los casos en que proceda el cambio de valor base del Impuesto de un predio durante el año de calendario por el que se haya efectuado el pago anual anticipado, sólo se cobrará o devolverán las diferencias que sobre lo pagado resulten por la aplicación de las demás disposiciones de esta Ley, al nuevo valor determinado.
 
 ###### Artículo 45.
 
@@ -418,31 +418,31 @@ Cuando un predio se encuentre ubicado, parte en el territorio del Estado y parte
 
 Los sujetos de este Impuesto, además de lo antes señalado, tendrán las siguientes obligaciones:
 
-Declarar el valor comercial de los predios de los que sean propietarios o poseedores, en los términos de los artículos 34 y 35 de esta Ley, en el mes de enero de cada año;
+I. Declarar el valor comercial de los predios de los que sean propietarios o poseedores, en los términos de los artículos 34 y 35 de esta Ley, en el mes de enero de cada año;
 
-Declarar el valor comercial del predio, cuando se den las hipótesis de las fracciones I y II del artículo 42 de esta Ley, en un plazo no mayor de quince días naturales, contados a partir de que se concluyan o se realicen los hechos de que se trate;
+II. Declarar el valor comercial del predio, cuando se den las hipótesis de las fracciones I y II del artículo 42 de esta Ley, en un plazo no mayor de quince días naturales, contados a partir de que se concluyan o se realicen los hechos de que se trate;
 
-Declarar su cambio de domicilio dentro de los treinta días hábiles siguientes en que ocurra;
+III. Declarar su cambio de domicilio dentro de los treinta días hábiles siguientes en que ocurra;
 
-Proporcionar a las autoridades competentes, los datos e informes que les soliciten para el legal ejercicio de las facultades conferidas a ellas;
+IV. Proporcionar a las autoridades competentes, los datos e informes que les soliciten para el legal ejercicio de las facultades conferidas a ellas;
 
-Los copropietarios y coposeedores a que se refieren las fracciones II y III del artículo 29 de esta Ley, deberán nombrar, de entre ellos, a quienes los represente ante la autoridad para todos los efectos de esta Ley. Esta designación deberá manifestarse por escrito ante la autoridad competente, a más tardar en la fecha en que deben pagar por primera vez el Impuesto en los términos de esta Ley. Ante la omisión de manifestación, la designación la hará dicha autoridad;
+V. Los copropietarios y coposeedores a que se refieren las fracciones II y III del artículo 29 de esta Ley, deberán nombrar, de entre ellos, a quienes los represente ante la autoridad para todos los efectos de esta Ley. Esta designación deberá manifestarse por escrito ante la autoridad competente, a más tardar en la fecha en que deben pagar por primera vez el Impuesto en los términos de esta Ley. Ante la omisión de manifestación, la designación la hará dicha autoridad;
 
-Inscribirse en el Padrón Catastral de la localidad en que se ubiquen los predios que sean causantes de este Impuesto. En los términos de la ley de la materia, esta inscripción contendrá:
+VI. Inscribirse en el Padrón Catastral de la localidad en que se ubiquen los predios que sean causantes de este Impuesto. En los términos de la ley de la materia, esta inscripción contendrá:
 
-Nombre del propietario o poseedor del predio o de los copropietarios o coposeedores.
+a) Nombre del propietario o poseedor del predio o de los copropietarios o coposeedores.
 
-Domicilio y nacionalidad de cada una de las personas a que se refiere el inciso anterior.
+b) Domicilio y nacionalidad de cada una de las personas a que se refiere el inciso anterior.
 
-Nombre y domicilio del representante legal del sujeto del Impuesto, cuando lo haya o lo deba haber.
+c) Nombre y domicilio del representante legal del sujeto del Impuesto, cuando lo haya o lo deba haber.
 
-Lugar de ubicación del inmueble con datos suficientes para su localización.
+d) Lugar de ubicación del inmueble con datos suficientes para su localización.
 
-Valor determinado para el año de la inscripción.
+e) Valor determinado para el año de la inscripción.
 
-Planos de descripción gráfica del inmueble, incluyendo las medidas y colindancias; y
+f) Planos de descripción gráfica del inmueble, incluyendo las medidas y colindancias; y
 
-Presentar el aviso de terminación de obra ante la Dirección de Catastro Estatal o Municipal, así como, en su caso, informar sobre demolición de obra.
+VII. Presentar el aviso de terminación de obra ante la Dirección de Catastro Estatal o Municipal, así como, en su caso, informar sobre demolición de obra.
 
 ###### Artículo 49.
 
@@ -456,37 +456,37 @@ En los casos en que el sujeto del Impuesto sea un incapaz, las obligaciones resp
 
 Las autoridades municipales tienen las siguientes facultades:
 
-Solicitar de los sujetos del Impuesto, responsables solidarios y terceros, los datos, informes o documentos para verificar el cumplimiento dado a las disposiciones de esta Ley;
+I. Solicitar de los sujetos del Impuesto, responsables solidarios y terceros, los datos, informes o documentos para verificar el cumplimiento dado a las disposiciones de esta Ley;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 22 DE MARZO DE 2024*
 
-Solicitar a los tasadores con registro en el Estado, la práctica de avalúos comerciales de predios, referidos al primero de enero de cada año o a la fecha en que sucedan los supuestos del artículo 42 de esta Ley, en los siguientes casos:
+II. Solicitar a los tasadores con registro en el Estado, la práctica de avalúos comerciales de predios, referidos al primero de enero de cada año o a la fecha en que sucedan los supuestos del artículo 42 de esta Ley, en los siguientes casos:
 
-Cuando el contribuyente lo solicite.
+a) Cuando el contribuyente lo solicite.
 
-Cuando el contribuyente no haya declarado el valor comercial de su predio en los términos de esta Ley.
+b) Cuando el contribuyente no haya declarado el valor comercial de su predio en los términos de esta Ley.
 
-De inmuebles no inscritos en el Padrón Catastral, debiendo solicitar la inscripción correspondiente en la Dirección de Catastro Estatal o Municipal.
+c) De inmuebles no inscritos en el Padrón Catastral, debiendo solicitar la inscripción correspondiente en la Dirección de Catastro Estatal o Municipal.
 
-Cuando el valor comercial declarado por el contribuyente sea menor, en más de un diez por ciento, del valor catastral;
-
-*REFORMADA, P.O. 22 DE MARZO DE 2024*
-
-Fijar el valor comercial del predio mediante avalúo practicado por tasador con registro en el Estado, en uso de la facultad de verificación;
+d) Cuando el valor comercial declarado por el contribuyente sea menor, en más de un diez por ciento, del valor catastral;
 
 *REFORMADA, P.O. 22 DE MARZO DE 2024*
 
-Fijar estimativamente el valor comercial del predio, en los casos que el propietario o poseedor impida el acceso del tasador al inmueble objeto de este Impuesto, en los supuestos de las fracciones II y III de este artículo;
-
-Requerir el pago de cantidades omitidas por concepto de este Impuesto;
+III. Fijar el valor comercial del predio mediante avalúo practicado por tasador con registro en el Estado, en uso de la facultad de verificación;
 
 *REFORMADA, P.O. 22 DE MARZO DE 2024*
 
-Designar a los tasadores con registro en el Estado que deben practicar los avalúos de predios, conforme a lo dispuesto por las fracciones II y III de este artículo;
+IV. Fijar estimativamente el valor comercial del predio, en los casos que el propietario o poseedor impida el acceso del tasador al inmueble objeto de este Impuesto, en los supuestos de las fracciones II y III de este artículo;
 
-Imponer las sanciones administrativas por infracciones a esta Ley y formular, ante las autoridades competentes, las denuncias o querellas por la presunta comisión de delitos fiscales; y
+V. Requerir el pago de cantidades omitidas por concepto de este Impuesto;
 
-Aplicar el procedimiento de ejecución en los términos de las leyes fiscales relativas.
+*REFORMADA, P.O. 22 DE MARZO DE 2024*
+
+VI. Designar a los tasadores con registro en el Estado que deben practicar los avalúos de predios, conforme a lo dispuesto por las fracciones II y III de este artículo;
+
+VII. Imponer las sanciones administrativas por infracciones a esta Ley y formular, ante las autoridades competentes, las denuncias o querellas por la presunta comisión de delitos fiscales; y
+
+VIII. Aplicar el procedimiento de ejecución en los términos de las leyes fiscales relativas.
 
 ###### Artículo 52.
 
@@ -500,11 +500,11 @@ Las facultades otorgadas a la autoridad en esta Ley, serán ejercidas por el Pre
 
 En el Estado y en cada Municipio se llevará el Padrón Catastral correspondiente, por los siguientes registros:
 
-Registro gráfico, que contendrá los planos de cada predio, ordenados por número de cuenta;
+I. Registro gráfico, que contendrá los planos de cada predio, ordenados por número de cuenta;
 
-Registro numérico para cada predio, que contendrá: número de cuenta, nombre del sujeto del Impuesto, la ubicación del predio, la base gravable, valores declarados en relación al mismo y las respectivas cuotas bimestrales; y
+II. Registro numérico para cada predio, que contendrá: número de cuenta, nombre del sujeto del Impuesto, la ubicación del predio, la base gravable, valores declarados en relación al mismo y las respectivas cuotas bimestrales; y
 
-Registro alfabético, que identificará a cada predio por nombre del sujeto del Impuesto o de quien represente a dicho sujeto y contendrá, además, su domicilio, número de cuenta y la ubicación del predio.
+III. Registro alfabético, que identificará a cada predio por nombre del sujeto del Impuesto o de quien represente a dicho sujeto y contendrá, además, su domicilio, número de cuenta y la ubicación del predio.
 
 ###### Artículo 55.
 
@@ -522,43 +522,43 @@ En contra de las resoluciones de las autoridades que determinen obligaciones o c
 
 Son infracciones a este Capítulo:
 
-Omitir la inscripción en el Padrón Catastral, respecto de cada predio por el que sea sujeto del Impuesto;
+I. Omitir la inscripción en el Padrón Catastral, respecto de cada predio por el que sea sujeto del Impuesto;
 
-Omitir el pago del Impuesto Predial en los períodos señalados en esta Ley;
+II. Omitir el pago del Impuesto Predial en los períodos señalados en esta Ley;
 
-Declarar como valor comercial del predio una cantidad menor al valor que realmente tenga evadiendo el pago debido. Esta infracción se configurará sólo cuando el valor declarado por el contribuyente sea menor al determinado por la autoridad en un margen superior al diez por ciento;
+III. Declarar como valor comercial del predio una cantidad menor al valor que realmente tenga evadiendo el pago debido. Esta infracción se configurará sólo cuando el valor declarado por el contribuyente sea menor al determinado por la autoridad en un margen superior al diez por ciento;
 
-Autorizar los Notarios, en forma definitiva, instrumentos públicos sin cumplir lo dispuesto por la fracción VI del artículo 30 de esta Ley;
+IV. Autorizar los Notarios, en forma definitiva, instrumentos públicos sin cumplir lo dispuesto por la fracción VI del artículo 30 de esta Ley;
 
-Expedir indebida o ilegalmente constancia de no adeudo del Impuesto o alterar los datos de los registros respectivos;
+V. Expedir indebida o ilegalmente constancia de no adeudo del Impuesto o alterar los datos de los registros respectivos;
 
-Omitir la formulación de los avisos que se deben dar en los términos de este Capítulo;
+VI. Omitir la formulación de los avisos que se deben dar en los términos de este Capítulo;
 
-Omitir la declaración de los nuevos valores de predios cuando proceda el incremento;
+VII. Omitir la declaración de los nuevos valores de predios cuando proceda el incremento;
 
-No cumplir con los requerimientos de las autoridades; y
+VIII. No cumplir con los requerimientos de las autoridades; y
 
-No citar la clave catastral del predio en los avisos o citarlo incorrectamente.
+IX. No citar la clave catastral del predio en los avisos o citarlo incorrectamente.
 
 ###### Artículo 58.
 
 Por las infracciones a que se refiere el artículo 57 de esta Ley, se impondrán las sanciones que a continuación se indican:
 
-Multa de dos días de Salario Mínimo Diario, por la omisión de inscripción en el Padrón Catastral;
+I. Multa de dos días de Salario Mínimo Diario, por la omisión de inscripción en el Padrón Catastral;
 
-Multa de dos días de Salario Mínimo Diario, por la infracción a que se refiere la fracción IV del artículo anterior;
+II. Multa de dos días de Salario Mínimo Diario, por la infracción a que se refiere la fracción IV del artículo anterior;
 
-Multa de dos días de Salario Mínimo Diario, por la omisión de formulación de avisos de transmisión de propiedad, posesión o cambio de domicilio;
+III. Multa de dos días de Salario Mínimo Diario, por la omisión de formulación de avisos de transmisión de propiedad, posesión o cambio de domicilio;
 
-Multa de un día de Salario Mínimo Diario, por la formulación extemporánea de avisos de transmisión de propiedad o posesión;
+IV. Multa de un día de Salario Mínimo Diario, por la formulación extemporánea de avisos de transmisión de propiedad o posesión;
 
-Multa equivalente a un tanto del Impuesto omitido, por la falta de declaración de cambio de valor del predio;
+V. Multa equivalente a un tanto del Impuesto omitido, por la falta de declaración de cambio de valor del predio;
 
-Multa de dos días de Salario Mínimo Diario, por el incumplimiento al requerimiento de la autoridad;
+VI. Multa de dos días de Salario Mínimo Diario, por el incumplimiento al requerimiento de la autoridad;
 
-Multa equivalente a la actualización y recargos que se generen por la contribución omitida, cuando no se cubra el pago del Impuesto en los periodos señalados en esta Ley, misma que no podrá exceder del cien por ciento de dicha contribución; y
+VII. Multa equivalente a la actualización y recargos que se generen por la contribución omitida, cuando no se cubra el pago del Impuesto en los periodos señalados en esta Ley, misma que no podrá exceder del cien por ciento de dicha contribución; y
 
-Multa equivalente al cincuenta por ciento a la contribución omitida, cuando se declare en forma dolosa una cantidad menor al valor real del predio, evadiendo el pago correcto del Impuesto.
+VIII. Multa equivalente al cincuenta por ciento a la contribución omitida, cuando se declare en forma dolosa una cantidad menor al valor real del predio, evadiendo el pago correcto del Impuesto.
 
 Para los efectos de este artículo, se entiende por Salario Mínimo Diario, el vigente al primero de enero del año en que se cometió la infracción.
 
@@ -584,91 +584,91 @@ Para los efectos de esta Ley, se considera vivienda de interés social, aquella 
 
 Para los efectos de esta Ley, se entiende por traslación de dominio de inmuebles, la que derive de:
 
-Todo acto por el que se transmita la propiedad, incluyendo la donación, la que ocurra por causa de muerte y la aportación a toda clase de asociaciones y sociedades;
+I. Todo acto por el que se transmita la propiedad, incluyendo la donación, la que ocurra por causa de muerte y la aportación a toda clase de asociaciones y sociedades;
 
-La compraventa en la que el vendedor se reserve la propiedad, aún cuando la transferencia de ésta opere con posterioridad;
+II. La compraventa en la que el vendedor se reserve la propiedad, aún cuando la transferencia de ésta opere con posterioridad;
 
-El contrato en el que se pacte que el futuro comprador entra en posesión de los bienes o que el futuro vendedor reciba el precio de la venta o parte de él, antes de que se formalice el contrato prometido;
+III. El contrato en el que se pacte que el futuro comprador entra en posesión de los bienes o que el futuro vendedor reciba el precio de la venta o parte de él, antes de que se formalice el contrato prometido;
 
-La cesión de derechos al comprador o al futuro comprador en los casos de las fracciones II y III que anteceden, respectivamente;
+IV. La cesión de derechos al comprador o al futuro comprador en los casos de las fracciones II y III que anteceden, respectivamente;
 
-La fusión y escisión de sociedades;
+V. La fusión y escisión de sociedades;
 
-El pago en especie, independientemente del acto jurídico que lo origine;
+VI. El pago en especie, independientemente del acto jurídico que lo origine;
 
-La constitución de usufructo, transmisión de éste entre vivos o de la nuda propiedad, así como la extinción de usufructo temporal;
+VII. La constitución de usufructo, transmisión de éste entre vivos o de la nuda propiedad, así como la extinción de usufructo temporal;
 
-La adquisición de inmuebles por prescripción;
+VIII. La adquisición de inmuebles por prescripción;
 
-La cesión de derechos del heredero, legatario o copropietario en la parte relativa y en proporción a los inmuebles;
+IX. La cesión de derechos del heredero, legatario o copropietario en la parte relativa y en proporción a los inmuebles;
 
 Se considerará cesión de derechos hereditarios la renuncia o repudiación de la herencia o legado efectuada después de la declaratoria de herederos o legatarios, cuando se incrementen las porciones de los coherederos o legatarios, así como el repudio o cesión de derechos hereditarios hecha en favor de persona determinada cuando se realice antes de la declaratoria de herederos o legatarios;
 
-La adquisición por medio de fideicomiso, en los siguientes casos:
+X. La adquisición por medio de fideicomiso, en los siguientes casos:
 
-En el acto en el que el fideicomitente designa o se obliga a designar fideicomisario diverso de él, siempre que no tenga derecho a readquirir del fiduciario los bienes.
+a) En el acto en el que el fideicomitente designa o se obliga a designar fideicomisario diverso de él, siempre que no tenga derecho a readquirir del fiduciario los bienes.
 
-El acto en el que el fideicomitente pierda el derecho a readquirir los bienes del fiduciario, si se hubiera reservado tal derecho;
+b) El acto en el que el fideicomitente pierda el derecho a readquirir los bienes del fiduciario, si se hubiera reservado tal derecho;
 
-En la cesión de los derechos que se tengan sobre los bienes afectos al fideicomiso, en cualquiera de los siguientes momentos:
+XI. En la cesión de los derechos que se tengan sobre los bienes afectos al fideicomiso, en cualquiera de los siguientes momentos:
 
-El acto en el que el fideicomisario designado ceda sus derechos o dé instrucciones al fiduciario para que transmita la propiedad de los bienes a un tercero. En estos casos, se considerará que el fideicomisario adquiere los bienes en el acto de su designación y que los enajena en el momento de ceder sus derechos o de dar dichas instrucciones.
+a) El acto en el que el fideicomisario designado ceda sus derechos o dé instrucciones al fiduciario para que transmita la propiedad de los bienes a un tercero. En estos casos, se considerará que el fideicomisario adquiere los bienes en el acto de su designación y que los enajena en el momento de ceder sus derechos o de dar dichas instrucciones.
 
-El acto en el que el fideicomitente ceda sus derechos, si entre éstos se incluye el de que los bienes se transmitan a su favor;
+b) El acto en el que el fideicomitente ceda sus derechos, si entre éstos se incluye el de que los bienes se transmitan a su favor;
 
-La división de la copropiedad y la constitución o disolución de la sociedad conyugal, así como la modificación de las capitulaciones matrimoniales, por la parte que se adquiera en demasía del porcentaje que le corresponda al copropietario o cónyuge;
+XII. La división de la copropiedad y la constitución o disolución de la sociedad conyugal, así como la modificación de las capitulaciones matrimoniales, por la parte que se adquiera en demasía del porcentaje que le corresponda al copropietario o cónyuge;
 
-La adquisición, a través de permuta, caso en el que se considerará que se efectúan dos adquisiciones;
+XIII. La adquisición, a través de permuta, caso en el que se considerará que se efectúan dos adquisiciones;
 
-La adquisición de la propiedad de bienes inmuebles, en virtud de remate judicial o administrativo; y
+XIV. La adquisición de la propiedad de bienes inmuebles, en virtud de remate judicial o administrativo; y
 
-La devolución de la propiedad de bienes a consecuencia de la rescisión o terminación del contrato por mutuo acuerdo o la reversión en caso de expropiaciones, así como por procedimientos judiciales o administrativos.
+XV. La devolución de la propiedad de bienes a consecuencia de la rescisión o terminación del contrato por mutuo acuerdo o la reversión en caso de expropiaciones, así como por procedimientos judiciales o administrativos.
 
 ###### Artículo 63.
 
 No se causa el Impuesto a que se refiere este Capítulo:
 
-En las adquisiciones de inmuebles que hagan la Federación, las Entidades Federativas y los Municipios, para formar parte del dominio público;
+I. En las adquisiciones de inmuebles que hagan la Federación, las Entidades Federativas y los Municipios, para formar parte del dominio público;
 
-En las adquisiciones de inmuebles que hagan los partidos políticos nacionales y estatales, siempre y cuando dichos inmuebles sean para la sede principal de sus instalaciones oficiales;
+II. En las adquisiciones de inmuebles que hagan los partidos políticos nacionales y estatales, siempre y cuando dichos inmuebles sean para la sede principal de sus instalaciones oficiales;
 
-En las adquisiciones de inmuebles que hagan los arrendatarios financieros al ejercer la opción de compra en los términos del contrato de arrendamiento financiero, si dicho Impuesto se cubrió cuando adquirió la arrendadora como acto necesario para la realización del contrato;
+III. En las adquisiciones de inmuebles que hagan los arrendatarios financieros al ejercer la opción de compra en los términos del contrato de arrendamiento financiero, si dicho Impuesto se cubrió cuando adquirió la arrendadora como acto necesario para la realización del contrato;
 
-En las adquisiciones de inmuebles fideicomitidos que hagan los fideicomisarios al extinguir el fideicomiso en los términos del contrato de fideicomiso, si dicho Impuesto se cubrió por cuenta del fideicomisario cuando adquirió la fiduciaria;
+IV. En las adquisiciones de inmuebles fideicomitidos que hagan los fideicomisarios al extinguir el fideicomiso en los términos del contrato de fideicomiso, si dicho Impuesto se cubrió por cuenta del fideicomisario cuando adquirió la fiduciaria;
 
-En la transmisión del usufructo que se dé por causa de muerte;
+V. En la transmisión del usufructo que se dé por causa de muerte;
 
-En la adquisición de propiedad por sucesión, siempre que se realice entre cónyuges o concubinos, ascendientes y descendientes en línea recta, sin limitación de grado y que dicho inmueble sea única propiedad del autor de la sucesión;
+VI. En la adquisición de propiedad por sucesión, siempre que se realice entre cónyuges o concubinos, ascendientes y descendientes en línea recta, sin limitación de grado y que dicho inmueble sea única propiedad del autor de la sucesión;
 
-En la transmisión de propiedad que se realice al constituir o disolver el patrimonio familiar, así como al modificar las capitulaciones matrimoniales, con la salvedad que se hace en la fracción XII del artículo 62 de esta Ley;
+VII. En la transmisión de propiedad que se realice al constituir o disolver el patrimonio familiar, así como al modificar las capitulaciones matrimoniales, con la salvedad que se hace en la fracción XII del artículo 62 de esta Ley;
 
-En las adquisiciones de inmuebles que hagan las Instituciones de Asistencia Privada con domicilio en el Estado, siempre y cuando se encuentren constituidas conforme a la ley que las regula;
+VIII. En las adquisiciones de inmuebles que hagan las Instituciones de Asistencia Privada con domicilio en el Estado, siempre y cuando se encuentren constituidas conforme a la ley que las regula;
 
-En las adquisiciones que hagan las personas físicas de predios que provengan de propiedad federal, estatal o municipal y que hayan sido regularizados mediante los programas de la Comisión para la Regularización de la Tenencia de la Tierra (CORETT); y
+IX. En las adquisiciones que hagan las personas físicas de predios que provengan de propiedad federal, estatal o municipal y que hayan sido regularizados mediante los programas de la Comisión para la Regularización de la Tenencia de la Tierra (CORETT); y
 
-En la transmisión hereditaria que se realice a favor del o de los beneficiarios designados en el testamento sobre la vivienda de interés social.
+X. En la transmisión hereditaria que se realice a favor del o de los beneficiarios designados en el testamento sobre la vivienda de interés social.
 
 ###### Artículo 64.
 
 Se realizarán los descuentos respectivos en el Impuesto a que se refiere este Capítulo, en los términos siguientes:
 
-Pagarán el importe de una vez el Salario Mínimo Vigente en el Estado, por concepto de Impuesto sobre Traslado de Dominio, las personas físicas que hayan adquirido algún predio mediante la regularización de los programas de la Comisión para la Regularización de la Tenencia de la Tierra (CORETT), siempre que no provengan de propiedad federal, estatal o municipal; y
+I. Pagarán el importe de una vez el Salario Mínimo Vigente en el Estado, por concepto de Impuesto sobre Traslado de Dominio, las personas físicas que hayan adquirido algún predio mediante la regularización de los programas de la Comisión para la Regularización de la Tenencia de la Tierra (CORETT), siempre que no provengan de propiedad federal, estatal o municipal; y
 
-Las operaciones traslativas de dominio en las que intervengan empresas de nueva creación, que inicien la construcción o adquieran instalaciones en operación para generar o mantener empleos en el Estado de Querétaro o que celebren dichas operaciones empresas que se encuentren establecidas en el Estado de Querétaro, en las que adquieran inmuebles o derechos de dominio sobre los mismos como parte de su patrimonio y propicien con ello la generación de empleos, los ayuntamientos podrán conceder reducciones de hasta el ochenta por ciento que resulten de aplicar los criterios generales que al efecto determine cada Ayuntamiento, para el pago del Impuesto sobre Traslado de Dominio que corresponda.
+II. Las operaciones traslativas de dominio en las que intervengan empresas de nueva creación, que inicien la construcción o adquieran instalaciones en operación para generar o mantener empleos en el Estado de Querétaro o que celebren dichas operaciones empresas que se encuentren establecidas en el Estado de Querétaro, en las que adquieran inmuebles o derechos de dominio sobre los mismos como parte de su patrimonio y propicien con ello la generación de empleos, los ayuntamientos podrán conceder reducciones de hasta el ochenta por ciento que resulten de aplicar los criterios generales que al efecto determine cada Ayuntamiento, para el pago del Impuesto sobre Traslado de Dominio que corresponda.
 
 En los criterios de aplicación general que establezca cada Ayuntamiento, deberán considerarse los siguientes aspectos:
 
-Importe de la inversión.
+a) Importe de la inversión.
 
-Número de empleos temporales y permanentes que se originen con la inversión.
+b) Número de empleos temporales y permanentes que se originen con la inversión.
 
-Que las actividades a desarrollar no generen contaminación.
+c) Que las actividades a desarrollar no generen contaminación.
 
-Que se evite el consumo de grandes volúmenes de agua.
+d) Que se evite el consumo de grandes volúmenes de agua.
 
-Que se cuente con planta de tratamiento de agua.
+e) Que se cuente con planta de tratamiento de agua.
 
-Que el objeto de la operación traslativa de dominio no tenga como destino principal o secundario la compra venta de bienes inmuebles o transmisión de propiedad en cualquier modalidad o que tenga por objeto la construcción o arrendamiento de viviendas.
+f) Que el objeto de la operación traslativa de dominio no tenga como destino principal o secundario la compra venta de bienes inmuebles o transmisión de propiedad en cualquier modalidad o que tenga por objeto la construcción o arrendamiento de viviendas.
 
 Dichos criterios generales serán aplicables a todos los interesados que reúnan los requisitos, a quienes no podrán requerirse aportaciones adicionales en efectivo o especie para obtener dicha autorización.
 
@@ -710,13 +710,13 @@ Para fines de esta Ley, se considera que el usufructo y la nuda propiedad tienen
 
 Cuando los avalúos sean referidos a una fecha anterior a aquella en que se practiquen, se procederá conforme a lo siguiente:
 
-Se determinará el valor del bien a la fecha en que se practique el avalúo, aplicando en su caso, las bases que al efecto expidan las autoridades municipales competentes.
+a) Se determinará el valor del bien a la fecha en que se practique el avalúo, aplicando en su caso, las bases que al efecto expidan las autoridades municipales competentes.
 
-La cantidad obtenida conforme a la fracción anterior, se dividirá entre el factor que se obtenga de dividir el índice nacional de precios al consumidor del mes inmediato anterior a aquel en que se practique el avalúo, entre el índice del mes al cual es referido el mismo; si el avalúo es referido a una fecha en que no se disponga del dato del índice nacional de precios al consumidor, dicha cantidad se dividirá entre el factor que corresponda, según el número de años transcurridos entre la fecha a la cual es referido el avalúo y la fecha en que se practique, de acuerdo a la tabla que dé a conocer para tales efectos la Secretaría de Hacienda y Crédito Público.
+b) La cantidad obtenida conforme a la fracción anterior, se dividirá entre el factor que se obtenga de dividir el índice nacional de precios al consumidor del mes inmediato anterior a aquel en que se practique el avalúo, entre el índice del mes al cual es referido el mismo; si el avalúo es referido a una fecha en que no se disponga del dato del índice nacional de precios al consumidor, dicha cantidad se dividirá entre el factor que corresponda, según el número de años transcurridos entre la fecha a la cual es referido el avalúo y la fecha en que se practique, de acuerdo a la tabla que dé a conocer para tales efectos la Secretaría de Hacienda y Crédito Público.
 
 *REFORMADO, P.O. 22 DE MARZO DE 2024*
 
-El resultado que se obtenga conforme al inciso anterior, será el valor del bien a la fecha a la que el avalúo sea referido. El tasador podrá efectuar ajustes a este valor, cuando existan razones que así lo justifiquen, las cuales deberán señalarse expresamente en el avalúo.
+c) El resultado que se obtenga conforme al inciso anterior, será el valor del bien a la fecha a la que el avalúo sea referido. El tasador podrá efectuar ajustes a este valor, cuando existan razones que así lo justifiquen, las cuales deberán señalarse expresamente en el avalúo.
 
 ###### Artículo 70.
 
@@ -730,21 +730,21 @@ Los tasadores autorizados, serán los únicos responsables de la forma y conteni
 
 El pago del Impuesto deberá hacerse dentro de los quince días hábiles siguientes a aquel en que se realice cualquiera de los supuestos que a continuación se señalan:
 
-Cuando el acto se eleve a escritura pública, el plazo comenzará a contarse a partir de que el acto quede perfeccionado con la firma de los otorgantes, razón por la cual los Notarios están obligados a dejar constancia del día y hora en que se realice la firma;
+I. Cuando el acto se eleve a escritura pública, el plazo comenzará a contarse a partir de que el acto quede perfeccionado con la firma de los otorgantes, razón por la cual los Notarios están obligados a dejar constancia del día y hora en que se realice la firma;
 
-A los tres años de la muerte del autor de la sucesión si transcurrido dicho plazo no se hubiera llevado a cabo la adjudicación, así como al cederse los derechos hereditarios o al enajenarse bienes por la sucesión. En estos últimos casos, el Impuesto correspondiente a la adquisición por causas de muerte, se causará en el momento en que se realice la cesión o la enajenación independientemente del que se cause por el cesionario o por el adquirente;
+II. A los tres años de la muerte del autor de la sucesión si transcurrido dicho plazo no se hubiera llevado a cabo la adjudicación, así como al cederse los derechos hereditarios o al enajenarse bienes por la sucesión. En estos últimos casos, el Impuesto correspondiente a la adquisición por causas de muerte, se causará en el momento en que se realice la cesión o la enajenación independientemente del que se cause por el cesionario o por el adquirente;
 
-Tratándose de adquisiciones efectuadas a través de fideicomisos, cuando se actualicen los supuestos de adquisición a que se refiere la fracción X del artículo 62 de la presente Ley;
+III. Tratándose de adquisiciones efectuadas a través de fideicomisos, cuando se actualicen los supuestos de adquisición a que se refiere la fracción X del artículo 62 de la presente Ley;
 
-A los tres meses de que haya quedado firme la resolución judicial de prescripción positiva o información de dominio;
+IV. A los tres meses de que haya quedado firme la resolución judicial de prescripción positiva o información de dominio;
 
-Cuando se constituya o adquiera el usufructo o la nuda propiedad;
+V. Cuando se constituya o adquiera el usufructo o la nuda propiedad;
 
-Tratándose de adjudicaciones por remate, a los seis meses posteriores a la fecha en que haya quedado firme la resolución que apruebe el remate en cuestión;
+VI. Tratándose de adjudicaciones por remate, a los seis meses posteriores a la fecha en que haya quedado firme la resolución que apruebe el remate en cuestión;
 
-A la fecha del contrato por el que se realice la transmisión de propiedad o derechos sobre la misma, por cualquier documento de carácter privado, en la que conste cualquiera de los supuestos referidos en el artículo 62 de la presente Ley; y
+VII. A la fecha del contrato por el que se realice la transmisión de propiedad o derechos sobre la misma, por cualquier documento de carácter privado, en la que conste cualquiera de los supuestos referidos en el artículo 62 de la presente Ley; y
 
-En los contratos en los que la condición suspensiva consista en el otorgamiento de un crédito para adquisición, que celebre con instituciones bancarias o financieras, organismos públicos o similares, el momento en que se firme la escritura pública de adquisición.
+VIII. En los contratos en los que la condición suspensiva consista en el otorgamiento de un crédito para adquisición, que celebre con instituciones bancarias o financieras, organismos públicos o similares, el momento en que se firme la escritura pública de adquisición.
 
 ###### Artículo 72.
 
@@ -762,25 +762,25 @@ El enajenante y el adquirente responden solidariamente del Impuesto que se deba 
 
 Los causantes de este Impuesto, presentarán en la dependencia encargada de las finanzas públicas municipales de la demarcación correspondiente, por escrito o a través de medios electrónicos, una declaración o aviso que contendrá:
 
-Los nombres y domicilios de las partes;
+I. Los nombres y domicilios de las partes;
 
-Fecha en que se extendió la escritura pública y su número, fecha de la celebración del contrato privado o fecha de la resolución administrativa, judicial o de cualquiera otra autoridad competente y fecha en que fue declarada firme en su caso;
+II. Fecha en que se extendió la escritura pública y su número, fecha de la celebración del contrato privado o fecha de la resolución administrativa, judicial o de cualquiera otra autoridad competente y fecha en que fue declarada firme en su caso;
 
-Número de Notaría y nombre del Notario ante quien se haya extendido la escritura, mención de que se trata de contrato privado o indicación de qué autoridad dictó la resolución;
+III. Número de Notaría y nombre del Notario ante quien se haya extendido la escritura, mención de que se trata de contrato privado o indicación de qué autoridad dictó la resolución;
 
-La naturaleza o concepto del acto jurídico que se trate;
+IV. La naturaleza o concepto del acto jurídico que se trate;
 
-Identificación del inmueble, señalando su ubicación, nomenclatura si la tiene, superficie, linderos y nombre de los colindantes;
+V. Identificación del inmueble, señalando su ubicación, nomenclatura si la tiene, superficie, linderos y nombre de los colindantes;
 
 *[N. DE E. DE CONFORMIDAD CON EL ARTÍCULO NOVENO DE LA LEY PUBLICADA EN EL P.O. DE 22 DE DICIEMBRE DE 2019, QUE DEROGA AL ARTÍCULO SEXTO DE LA LEY QUE CREA EL INSTITUTO DE LA FUNCIÓN REGISTRAL DEL ESTADO DE QUERÉTARO Y REFORMA, ADICIONA Y DEROGA DIVERSOS ORDENAMIENTOS, PUBLICADA EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUERÉTARO “LA SOMBRA DE ARTEAGA” DEL 03 DE OCTUBRE DE 2018 Y REFORMADA MEDIANTE DECRETOS PUBLICADOS EN EL MISMO ÓRGANO DE DIFUSIÓN OFICIAL EN FECHAS 19 DE DICIEMBRE DE 2018 Y 30 DE JUNIO DE 2019, EN CONSECUENCIA SE RESTITUYE EL TEXTO DE LA PRESENTE FRACCIÓN POR EL TEXTO DE LA REFORMA INMEDIATA ANTERIOR AL 3 DE OCTUBRE DE 2018.]*
 
-Antecedentes de propiedad o de posesión del inmueble en el Registro Público de la Propiedad y del Comercio;
+VI. Antecedentes de propiedad o de posesión del inmueble en el Registro Público de la Propiedad y del Comercio;
 
-Valor gravable conforme a las disposiciones contenidas en este Capítulo;
+VII. Valor gravable conforme a las disposiciones contenidas en este Capítulo;
 
-Clave catastral con la que se identifica el inmueble o inmuebles objeto de la traslación de dominio; y
+VIII. Clave catastral con la que se identifica el inmueble o inmuebles objeto de la traslación de dominio; y
 
-Monto del Impuesto y su actualización y recargos, si fuere el caso.
+IX. Monto del Impuesto y su actualización y recargos, si fuere el caso.
 
 Las personas físicas o morales que se dediquen, sea por su objeto social o por su actividad preponderante, a la realización de operaciones traslativas de dominio de inmuebles, salvo que dichos inmuebles los adquieran solamente para formar parte de su activo fijo, tendrán la obligación de presentar en la dependencia encargada de las finanzas públicas municipales, por escrito o a través de medios electrónicos, un aviso mensual que contenga la relación pormenorizada de los actos y contratos traslativos de dominio que hayan celebrado en el mes, debiendo precisar los datos a que se refiere este artículo y acompañar copia de los documentos respectivos. Esta obligación se cumplirá dentro de los quince días siguientes al mes en que se hubieran llevado a cabo las operaciones indicadas. Para el caso de que en el periodo de referencia no se hubiere celebrado operación alguna, así deberán manifestarlo los obligados.
 
@@ -790,11 +790,11 @@ En caso de omisión, se sancionará con base en lo dispuesto por la legislación
 
 Las declaraciones deberán ser presentadas electrónicamente o por escrito, firmadas conforme a las siguientes reglas:
 
-Si el acto o contrato traslativo de dominio se hace constar en escritura pública, la declaración será firmada por el Notario que la hubiera autorizado;
+I. Si el acto o contrato traslativo de dominio se hace constar en escritura pública, la declaración será firmada por el Notario que la hubiera autorizado;
 
-Cuando se trate de actos o contratos que se hagan constar en documentos privados, la declaración será firmada indistintamente por el adquirente, el enajenante o un Notario y se deberá acompañar de la copia del contrato privado; y
+II. Cuando se trate de actos o contratos que se hagan constar en documentos privados, la declaración será firmada indistintamente por el adquirente, el enajenante o un Notario y se deberá acompañar de la copia del contrato privado; y
 
-En los casos de la adquisición de la propiedad como consecuencia de una resolución administrativa, judicial o de cualquier otra autoridad competente, el contribuyente firmará la declaración y acompañará copia certificada de la resolución respectiva, con la constancia, en su caso, de la fecha en que fue declarada firme.
+III. En los casos de la adquisición de la propiedad como consecuencia de una resolución administrativa, judicial o de cualquier otra autoridad competente, el contribuyente firmará la declaración y acompañará copia certificada de la resolución respectiva, con la constancia, en su caso, de la fecha en que fue declarada firme.
 
 Las declaraciones a que se refiere este artículo deberán acompañarse del avalúo fiscal a que se refiere el artículo 65, a excepción de los casos previstos en el artículo 63 de la presente Ley. Asimismo, se les agregará el recibo de pago de Impuesto Predial a la fecha de operación y cualesquier otro gravamen fiscal derivados de los bienes inmuebles, expedidos dentro de los seis meses anteriores a la fecha de presentación del aviso de traslado de dominio en las oficinas catastrales correspondientes; o bien, se podrá exhibir constancia de no adeudo de Impuesto Predial, siempre y cuando el inmueble se encuentre al corriente dentro del plazo señalado.
 
@@ -844,9 +844,9 @@ Para el caso de las subdivisiones, se entiende que se está obligado al pago de 
 
 El plazo para realizar el pago de este Impuesto será de quince días, contados a partir de cualquiera de los siguientes momentos:
 
-Cuando se enajene la fracción o fracciones subdividas o relotificadas. En este caso, se estará sujeto a las mismas reglas que para el Impuesto sobre Traslado de Dominio se establecen en el artículo 71 de esta Ley; y
+I. Cuando se enajene la fracción o fracciones subdividas o relotificadas. En este caso, se estará sujeto a las mismas reglas que para el Impuesto sobre Traslado de Dominio se establecen en el artículo 71 de esta Ley; y
 
-Cuando se autorice la subdivisión o relotificación, o bien, cuando se publique la autorización de fraccionamientos y condominios.
+II. Cuando se autorice la subdivisión o relotificación, o bien, cuando se publique la autorización de fraccionamientos y condominios.
 
 Cuando de las autorizaciones respectivas se desprenda que resultan diversas fracciones, se podrá optar por realizar el pago de todas ellas en una sola exhibición, o bien, realizar el pago por cada fracción, conforme se vayan enajenando.
 
@@ -918,23 +918,23 @@ En los casos de entretenimientos públicos que no sean eventuales y de la explot
 
 Los siguientes conceptos causarán y pagarán el impuesto de manera diaria, mensual o anual; o bien, por el periodo y conforme a la tarifa que se establezca en la Ley de Ingresos del Municipio que corresponda:
 
-Discotecas: Centros Nocturnos; restaurantes y bares en los cuales, de forma adicional al giro, presten el servicio de aparatos electromecánicos, mecánicos, electrónicos y otros similares accionados o no por monedas.
+I. Discotecas: Centros Nocturnos; restaurantes y bares en los cuales, de forma adicional al giro, presten el servicio de aparatos electromecánicos, mecánicos, electrónicos y otros similares accionados o no por monedas.
 
-Pistas de baile (aplica exclusivamente para restaurantes y bares).
+II. Pistas de baile (aplica exclusivamente para restaurantes y bares).
 
-Billares por mesa.
+III. Billares por mesa.
 
-Máquinas de videojuego, videojuegos en cualquier modalidad, juegos montables de monedas, destreza, entretenimiento y similares, para cada una. Excepto máquinas despachadoras de productos combustibles y otros.
+IV. Máquinas de videojuego, videojuegos en cualquier modalidad, juegos montables de monedas, destreza, entretenimiento y similares, para cada una. Excepto máquinas despachadoras de productos combustibles y otros.
 
-Máquinas electrónicas de apuestas, juegos de azar, por cada uno, al interior de centros de apuestas remotas y salas, con sorteos de número en los que se venda y consuman bebidas alcohólicas.
+V. Máquinas electrónicas de apuestas, juegos de azar, por cada uno, al interior de centros de apuestas remotas y salas, con sorteos de número en los que se venda y consuman bebidas alcohólicas.
 
-Mesas de futbolitos y demás juegos de mesa, por cada uno.
+VI. Mesas de futbolitos y demás juegos de mesa, por cada uno.
 
-Sinfonolas, por cada aparato.
+VII. Sinfonolas, por cada aparato.
 
-Juegos inflables, por cada juego.
+VIII. Juegos inflables, por cada juego.
 
-Juegos mecánicos, por cada uno y por cada día según periodo autorizado.
+IX. Juegos mecánicos, por cada uno y por cada día según periodo autorizado.
 
 Cuando los pagos contenidos en el presente artículo se realicen de manera anualizada, se deberán hacer conjuntamente con los derechos por la renovación o expedición de la Licencia Municipal de Funcionamiento.
 
@@ -962,13 +962,13 @@ La dependencia encargada de las finanzas públicas municipales hará efectiva la
 
 De las declaraciones y pago del impuesto:
 
-El pago del impuesto deberá efectuarse por los obligados mediante declaración, a más tardar el día veintidós del mes siguiente a aquel al que corresponda el impuesto, excepto en el caso de aquellos entretenimientos de carácter eventual, caso en el que el cobro del impuesto se realizará en el lugar en que se efectúe el evento, por personal designado de la dependencia encargada de las finanzas públicas municipales. Se consideran eventuales aquellos entretenimientos que se ofrezcan al público por un tiempo menor de veinte días;
+I. El pago del impuesto deberá efectuarse por los obligados mediante declaración, a más tardar el día veintidós del mes siguiente a aquel al que corresponda el impuesto, excepto en el caso de aquellos entretenimientos de carácter eventual, caso en el que el cobro del impuesto se realizará en el lugar en que se efectúe el evento, por personal designado de la dependencia encargada de las finanzas públicas municipales. Se consideran eventuales aquellos entretenimientos que se ofrezcan al público por un tiempo menor de veinte días;
 
-Las declaraciones se presentarán en las formas oficialmente aprobadas por la dependencia encargada de las finanzas públicas municipales;
+II. Las declaraciones se presentarán en las formas oficialmente aprobadas por la dependencia encargada de las finanzas públicas municipales;
 
-Los contribuyentes que no hayan obtenido ingresos, presentarán sus declaraciones expresando las causas de ello, dentro del plazo establecido en la fracción I de este artículo; y
+III. Los contribuyentes que no hayan obtenido ingresos, presentarán sus declaraciones expresando las causas de ello, dentro del plazo establecido en la fracción I de este artículo; y
 
-No se admitirán las declaraciones si en el mismo acto de su presentación no se paga íntegramente el impuesto y, en su caso, los accesorios correspondientes.
+IV. No se admitirán las declaraciones si en el mismo acto de su presentación no se paga íntegramente el impuesto y, en su caso, los accesorios correspondientes.
 
 ###### Artículo 89 Bis-4.
 
@@ -976,13 +976,13 @@ No se admitirán las declaraciones si en el mismo acto de su presentación no se
 
 Los contribuyentes de este impuesto tendrán las obligaciones siguientes:
 
-Firmar todos los documentos previstos por este Capítulo, bajo protesta de decir verdad;
+I. Firmar todos los documentos previstos por este Capítulo, bajo protesta de decir verdad;
 
-Llevar un registro analítico y pormenorizado de las operaciones y actividades por las que cause este impuesto, incluyendo el correspondiente a los premios que pague o entregue con motivo del uso de los aparatos a los que se refiere el artículo 87 de esta Ley; así como los libros de contabilidad, los registros y demás documentos exigidos por la legislación estatal en la materia;
+II. Llevar un registro analítico y pormenorizado de las operaciones y actividades por las que cause este impuesto, incluyendo el correspondiente a los premios que pague o entregue con motivo del uso de los aparatos a los que se refiere el artículo 87 de esta Ley; así como los libros de contabilidad, los registros y demás documentos exigidos por la legislación estatal en la materia;
 
-Las personas físicas o morales que tengan relaciones mercantiles con alguno o algunos de los contribuyentes de este impuesto, deberán auxiliar a la dependencia encargada de las finanzas públicas municipales y a sus unidades administrativas, suministrándole los informes y datos que soliciten en relación con la aplicación de este impuesto; y
+III. Las personas físicas o morales que tengan relaciones mercantiles con alguno o algunos de los contribuyentes de este impuesto, deberán auxiliar a la dependencia encargada de las finanzas públicas municipales y a sus unidades administrativas, suministrándole los informes y datos que soliciten en relación con la aplicación de este impuesto; y
 
-Los contribuyentes a que se refiere el artículo 87 de esta Ley, deberán proporcionar mensualmente a las autoridades fiscales la información correspondiente a las deducciones generadas con motivo del desarrollo de su actividad. Esta información se presentará a más tardar el día veintidós del mes inmediato posterior al que corresponda la citada información, a través de los formatos que establezca la dependencia encargada de las finanzas públicas municipales.
+IV. Los contribuyentes a que se refiere el artículo 87 de esta Ley, deberán proporcionar mensualmente a las autoridades fiscales la información correspondiente a las deducciones generadas con motivo del desarrollo de su actividad. Esta información se presentará a más tardar el día veintidós del mes inmediato posterior al que corresponda la citada información, a través de los formatos que establezca la dependencia encargada de las finanzas públicas municipales.
 
 #### Capítulo V · Del Impuesto para Educación y Obras Públicas Municipales
 
@@ -1022,21 +1022,21 @@ Sin perjuicio de lo dispuesto en el párrafo que antecede, los establecimientos 
 
 Se deberá contar con licencia municipal para:
 
-La celebración de bailes, peleas de gallos, ferias populares, eventos o ferias comerciales eventuales, exposiciones por la totalidad y por stand y venta temporal de bienes o servicios, kermeses y otras fiestas similares, así como para la quema de fuegos artificiales.
+a) La celebración de bailes, peleas de gallos, ferias populares, eventos o ferias comerciales eventuales, exposiciones por la totalidad y por stand y venta temporal de bienes o servicios, kermeses y otras fiestas similares, así como para la quema de fuegos artificiales.
 
-El funcionamiento de aparatos fono electromecánicos, electrónicos y otros accionados por monedas o fichas.
+b) El funcionamiento de aparatos fono electromecánicos, electrónicos y otros accionados por monedas o fichas.
 
-El funcionamiento durante horas extraordinarias de los diferentes negocios o giros, o bien, de funcionamiento dominical o días feriados.
+c) El funcionamiento durante horas extraordinarias de los diferentes negocios o giros, o bien, de funcionamiento dominical o días feriados.
 
-El funcionamiento eventual de equipos de sonido para anuncios o propaganda comercial.
+d) El funcionamiento eventual de equipos de sonido para anuncios o propaganda comercial.
 
-La venta en los mercados municipales o en las zonas de mercados que se establezcan o en la vía pública.
+e) La venta en los mercados municipales o en las zonas de mercados que se establezcan o en la vía pública.
 
-Fijar anuncios y promociones publicitarias que se instalen gráficamente o en cualquier forma que no sea por sonido, en las calles o en los exteriores de los edificios o en sus azoteas.
+f) Fijar anuncios y promociones publicitarias que se instalen gráficamente o en cualquier forma que no sea por sonido, en las calles o en los exteriores de los edificios o en sus azoteas.
 
-Prestar el servicio de valet parking.
+g) Prestar el servicio de valet parking.
 
-El uso de fierros quemadores.
+h) El uso de fierros quemadores.
 
 ###### Artículo 97.
 
@@ -1048,41 +1048,41 @@ La titularidad de los derechos derivados de las licencias de funcionamiento para
 
 Las licencias municipales de funcionamiento se otorgarán una vez que se hayan satisfecho los requisitos señalados en los diversos ordenamientos aplicables, así como los señalados por las autoridades municipales competentes y previa solicitud del interesado presentada ante la dependencia encargada de las finanzas públicas municipales, mismas que deberán contener los siguientes datos:
 
-Denominación o razón social, nombre, interés jurídico y domicilio del solicitante;
+I. Denominación o razón social, nombre, interés jurídico y domicilio del solicitante;
 
-Giro del negocio que pretenda establecer o se encuentre ya establecido;
+II. Giro del negocio que pretenda establecer o se encuentre ya establecido;
 
-Domicilio del negocio; y
+III. Domicilio del negocio; y
 
-En general, todos los datos que sirvan para formar un conocimiento claro y exacto del giro o establecimiento, facultándose a la dependencia encargada de las finanzas públicas municipales para que recabe y verifique los datos informativos que a su juicio sean necesarios.
+IV. En general, todos los datos que sirvan para formar un conocimiento claro y exacto del giro o establecimiento, facultándose a la dependencia encargada de las finanzas públicas municipales para que recabe y verifique los datos informativos que a su juicio sean necesarios.
 
 ###### Artículo 99.
 
 Las solicitudes de licencias municipales para entretenimientos públicos, además de los requisitos solicitados en el artículo anterior de esta Ley, deberán presentar los datos siguientes:
 
-Clase de entretenimiento;
+I. Clase de entretenimiento;
 
-Lugar, fecha y hora en que deberá verificarse; y
+II. Lugar, fecha y hora en que deberá verificarse; y
 
-Clasificación de las localidades, con la expresión del número máximo de espectadores que pueden acomodarse en cada una de ellas.
+III. Clasificación de las localidades, con la expresión del número máximo de espectadores que pueden acomodarse en cada una de ellas.
 
 ###### Artículo 100.
 
 Las solicitudes de licencias municipales de funcionamiento para rifas, loterías y demás juegos permitidos por la Ley, deberán contener, además de los determinados en el artículo anterior, los siguientes:
 
-Lugar en donde se llevará a cabo la lotería o rifa o en donde operarán los juegos que pretendan establecerse;
+I. Lugar en donde se llevará a cabo la lotería o rifa o en donde operarán los juegos que pretendan establecerse;
 
-Fecha de la celebración de la lotería o rifa o de las funciones de que se trate; y
+II. Fecha de la celebración de la lotería o rifa o de las funciones de que se trate; y
 
-En su caso:
+III. En su caso:
 
-Número y valor de los boletos, certificados o constancias que se otorguen, si se trata de lotería o rifa.
+a) Número y valor de los boletos, certificados o constancias que se otorguen, si se trata de lotería o rifa.
 
-Importe de la entrada al entretenimiento.
+b) Importe de la entrada al entretenimiento.
 
-Número de mesas de billar o boliches que se pretenda explotar e importe de la cuota que se cobrará por hora.
+c) Número de mesas de billar o boliches que se pretenda explotar e importe de la cuota que se cobrará por hora.
 
-Número de mesas de juegos mecánicos, electromecánicos o de aparatos fono electromecánicos e importe que se cobrará por accionarlos.
+d) Número de mesas de juegos mecánicos, electromecánicos o de aparatos fono electromecánicos e importe que se cobrará por accionarlos.
 
 La autoridad municipal, en todos los casos relacionados con loterías, rifas y juegos permitidos por la Ley, exigirá como requisito indispensable para el otorgamiento de la licencia municipal, la presentación de la autorización o permiso otorgado por la Secretaría de Gobernación del Poder Ejecutivo Federal, así como fianza otorgada por institución autorizada.
 
@@ -1090,11 +1090,11 @@ La autoridad municipal, en todos los casos relacionados con loterías, rifas y j
 
 Recibida la solicitud para el otorgamiento o revalidación de la Licencia Municipal de Funcionamiento, el encargado de las finanzas públicas municipales determinará, según lo amerite el caso, la práctica de una visita de verificación al negocio de que se trate, con objeto de:
 
-Verificar los datos asentados en la solicitud;
+I. Verificar los datos asentados en la solicitud;
 
-Determinar el ramo, giro, artículos, efectos y servicios motivo de la negociación que proceda gravar, en su caso, con impuestos y/o derechos; y
+II. Determinar el ramo, giro, artículos, efectos y servicios motivo de la negociación que proceda gravar, en su caso, con impuestos y/o derechos; y
 
-Si se han cumplido todos y cada uno de los requisitos de Ley, de los reglamentos y de las disposiciones legales que regulen o controlen el funcionamiento de los diferentes negocios.
+III. Si se han cumplido todos y cada uno de los requisitos de Ley, de los reglamentos y de las disposiciones legales que regulen o controlen el funcionamiento de los diferentes negocios.
 
 Con el resultado de la visita de verificación y tratando de salvaguardar en todo los intereses de la sociedad, se concederá o negará el otorgamiento o la revalidación de la licencia solicitada.
 
@@ -1130,25 +1130,25 @@ Los adultos mayores, que así lo acrediten, pagarán por concepto de derechos de
 
 Una vez cubiertos los derechos a que se refiere el artículo anterior, se le entregará al causante la placa de la licencia correspondiente, misma que contendrá los datos siguientes:
 
-Nombre del municipio.
+a) Nombre del municipio.
 
-Domicilio del establecimiento.
+b) Domicilio del establecimiento.
 
-Clave Única de Registro Poblacional o Registro Federal de Contribuyentes.
+c) Clave Única de Registro Poblacional o Registro Federal de Contribuyentes.
 
-Fecha de expedición.
+d) Fecha de expedición.
 
-Vigencia.
+e) Vigencia.
 
-Número de la cuenta que le corresponde en el padrón.
+f) Número de la cuenta que le corresponde en el padrón.
 
-Giro gravado y, en su caso, giros autorizados.
+g) Giro gravado y, en su caso, giros autorizados.
 
-Denominación o razón social o nombre del contribuyente.
+h) Denominación o razón social o nombre del contribuyente.
 
-Horario de funcionamiento.
+i) Horario de funcionamiento.
 
-Fecha y firma de la autoridad competente para su otorgamiento.
+j) Fecha y firma de la autoridad competente para su otorgamiento.
 
 Los causantes están obligados, en todo momento, a tener en lugar visible de su establecimiento la licencia municipal.
 
@@ -1166,47 +1166,47 @@ Se declara de interés público que los establecimientos y las actividades a que
 
 Por los servicios prestados por conceptos relacionados con construcciones y urbanizaciones en las clasificaciones que establezca el Código Urbano del Estado de Querétaro, los reglamentos municipales y la respectiva Ley de Ingresos de los municipios, se causarán y pagarán los derechos que al efecto se establezcan en la citada Ley de Ingresos:
 
-Por licencias de construcción;
+I. Por licencias de construcción;
 
-Por licencias de construcción de bardas, tapiales y demoliciones;
+II. Por licencias de construcción de bardas, tapiales y demoliciones;
 
-Por alineamiento, nomenclatura y número oficial;
+III. Por alineamiento, nomenclatura y número oficial;
 
-Por revisión de proyecto arquitectónico;
+IV. Por revisión de proyecto arquitectónico;
 
-Por la revisión a proyecto de fraccionamientos;
+V. Por la revisión a proyecto de fraccionamientos;
 
-Por el dictamen técnico sobre autorización del proyecto, avance de obra de urbanización o venta provisional de lotes de fraccionamientos y condominios;
+VI. Por el dictamen técnico sobre autorización del proyecto, avance de obra de urbanización o venta provisional de lotes de fraccionamientos y condominios;
 
-Por el dictamen técnico para la renovación de licencia de fraccionamientos y condominios;
+VII. Por el dictamen técnico para la renovación de licencia de fraccionamientos y condominios;
 
-Por la relotificación de fraccionamientos y condominios;
+VIII. Por la relotificación de fraccionamientos y condominios;
 
-Por ajustes de medidas de los fraccionamientos y condominios;
+IX. Por ajustes de medidas de los fraccionamientos y condominios;
 
-Por reposición de copias de planos de fraccionamientos y condominios;
+X. Por reposición de copias de planos de fraccionamientos y condominios;
 
-Por constancias de fraccionamientos emitidos por la dependencia municipal competente;
+XI. Por constancias de fraccionamientos emitidos por la dependencia municipal competente;
 
-Por la certificación de documentos o planos de fraccionamientos y condominios;
+XII. Por la certificación de documentos o planos de fraccionamientos y condominios;
 
-Por la revisión a proyectos para condominios;
+XIII. Por la revisión a proyectos para condominios;
 
-Por la emisión de la declaratoria de régimen de propiedades condominio;
+XIV. Por la emisión de la declaratoria de régimen de propiedades condominio;
 
-Por servicio de apoyo técnico;
+XV. Por servicio de apoyo técnico;
 
-Por concepto de licencia provisional de construcción;
+XVI. Por concepto de licencia provisional de construcción;
 
-Por supervisión de obras de urbanización en fraccionamientos;
+XVII. Por supervisión de obras de urbanización en fraccionamientos;
 
-Por carta urbana del plan de desarrollo;
+XVIII. Por carta urbana del plan de desarrollo;
 
-Por ruptura y reparación de pavimento;
+XIX. Por ruptura y reparación de pavimento;
 
-Por dictamen de uso de suelo y factibilidad de giro; y
+XX. Por dictamen de uso de suelo y factibilidad de giro; y
 
-Por los servicios de vigilancia, inspección y control necesario para la ejecución de obras, se retendrá el dos por ciento sobre el importe de cada estimación de trabajo.
+XXI. Por los servicios de vigilancia, inspección y control necesario para la ejecución de obras, se retendrá el dos por ciento sobre el importe de cada estimación de trabajo.
 
 #### Capítulo III · Del servicio de agua potable y saneamiento
 
@@ -1246,13 +1246,13 @@ Para el caso que la Ley de Ingresos del Municipio sea omisa o el Ayuntamiento as
 
 El derecho será calculado a cada propietario o poseedor de predios, de acuerdo a la superficie del terreno, superficie de la construcción, uso o destino del predio y valor catastral del inmueble para lo cual se definen los siguientes conceptos:
 
-Coeficiente expresado en días de Salario Mínimo de la Zona, por metro cuadrado, aplicado por predio a la superficie del terreno.
+a) Coeficiente expresado en días de Salario Mínimo de la Zona, por metro cuadrado, aplicado por predio a la superficie del terreno.
 
-Coeficiente expresado en días de Salario Mínimo de la Zona, por metro cuadrado, aplicado por predio a la superficie construida.
+b) Coeficiente expresado en días de Salario Mínimo de la Zona, por metro cuadrado, aplicado por predio a la superficie construida.
 
-Coeficiente expresado en un número que se aplicará por predio sobre la base del valor catastral del mismo para aquellos inmuebles que tengan una superficie construida mayor al cinco por ciento de la superficie del terreno.
+c) Coeficiente expresado en un número que se aplicará por predio sobre la base del valor catastral del mismo para aquellos inmuebles que tengan una superficie construida mayor al cinco por ciento de la superficie del terreno.
 
-Coeficiente expresado en un número que se aplicará por predio sobre la base el (sic) valor catastral del mismo para aquellos inmuebles en donde se realicen actividades industriales, comerciales o de servicios. Se excluyen de este cargo a aquellos predios de uso mixto habitacional comercial o habitacional artesanal cuyo avalúo catastral no exceda el equivalente a 6000 días de Salario Mínimo de la Zona.
+d) Coeficiente expresado en un número que se aplicará por predio sobre la base el (sic) valor catastral del mismo para aquellos inmuebles en donde se realicen actividades industriales, comerciales o de servicios. Se excluyen de este cargo a aquellos predios de uso mixto habitacional comercial o habitacional artesanal cuyo avalúo catastral no exceda el equivalente a 6000 días de Salario Mínimo de la Zona.
 
 La base del derecho por servicio de alumbrado público será el resultado de sumar el coeficiente "A" por el número de metros cuadrados del terreno, más el coeficiente "B" multiplicado por el número de metros cuadrados de superficie construida, más el coeficiente "C" multiplicado por el valor catastral del inmueble; cuando se trate de inmuebles de uso industrial, comercial o de servicios, se sumará adicionalmente el coeficiente "D" multiplicado por el valor catastral del inmueble, resultando la cantidad anual a pagar, pudiendo cobrar en forma mensual, bimestral o anual.
 
@@ -1294,29 +1294,29 @@ Por los siguientes servicios ordinarios, se causará y pagará lo establecido en
 
 *REFORMADA, P.O. 5 DE SEPTIEMBRE DE 2017*
 
-Actas de reconocimiento de hijos;
+I. Actas de reconocimiento de hijos;
 
 *REFORMADA, P.O. 5 DE SEPTIEMBRE DE 2017*
 
-Registro extemporáneo;
+II. Registro extemporáneo;
 
-Legitimación o reconocimiento de personas;
+III. Legitimación o reconocimiento de personas;
 
-Asentamiento de actas de adopción o tutela;
+IV. Asentamiento de actas de adopción o tutela;
 
-Matrimonios efectuados en el juzgado;
+V. Matrimonios efectuados en el juzgado;
 
-Divorcios administrativos;
+VI. Divorcios administrativos;
 
-Inscripción de ejecutorias que declaran ausencia de una persona, la presunción de su muerte, incapacidad legal o rectificación;
+VII. Inscripción de ejecutorias que declaran ausencia de una persona, la presunción de su muerte, incapacidad legal o rectificación;
 
-Actas de defunción;
+VIII. Actas de defunción;
 
-Anotaciones marginales;
+IX. Anotaciones marginales;
 
-Corrección de actas; y
+X. Corrección de actas; y
 
-Búsqueda de archivos y/o certificaciones de inexistencia de documentos.
+XI. Búsqueda de archivos y/o certificaciones de inexistencia de documentos.
 
 *ADICIONADO, P.O. 5 DE SEPTIEMBRE DE 2017*
 
@@ -1326,29 +1326,29 @@ El Registro Civil competente expedirá, sin costo alguno, la primera copia certi
 
 Por los siguientes servicios extraordinarios, se causará y pagará lo establecido en la correspondiente Ley de Ingresos de los municipios, de conformidad con la Ley de Hacienda del Estado de Querétaro:
 
-En las oficinas, fuera de horario normal:
+I. En las oficinas, fuera de horario normal:
 
-Matrimonios.
+a) Matrimonios.
 
-Matrimonios en días inhábiles.
+b) Matrimonios en días inhábiles.
 
-Los demás actos cada uno;
+c) Los demás actos cada uno;
 
-A domicilio:
+II. A domicilio:
 
-Matrimonios en horas hábiles de oficina.
+a) Matrimonios en horas hábiles de oficina.
 
-Matrimonios en horas inhábiles de oficina.
+b) Matrimonios en horas inhábiles de oficina.
 
 ###### Artículo 124.
 
 Por las siguientes certificaciones se causará y pagará lo establecido en la correspondiente Ley de Ingresos de los municipios, de conformidad con la Ley de Hacienda del Estado de Querétaro:
 
-Por copia certificada de cualquier acta ordinaria;
+I. Por copia certificada de cualquier acta ordinaria;
 
-Por copia certificada de cualquier acta urgente; y
+II. Por copia certificada de cualquier acta urgente; y
 
-Por certificación de firmas por hoja.
+III. Por certificación de firmas por hoja.
 
 El Registro Civil expedirá, sin costo alguno, la certificación de actas de nacimiento para personas con discapacidad y adultos mayores.
 
@@ -1364,15 +1364,15 @@ Por los servicios prestados por autoridades de seguridad pública, policía y tr
 
 Por los siguientes servicios públicos prestados por la dependencia encargada de la prestación de servicios públicos municipales, se causarán y pagarán los derechos que al efecto se establezcan en la correspondiente Ley de Ingresos de los municipios.
 
-Por arreglo, conservación y mantenimiento de la vía pública;
+I. Por arreglo, conservación y mantenimiento de la vía pública;
 
-Por el arreglo de predios baldíos;
+II. Por el arreglo de predios baldíos;
 
-Por depositar residuos sólidos en el tiradero municipal o relleno sanitario;
+III. Por depositar residuos sólidos en el tiradero municipal o relleno sanitario;
 
-Por recolección domiciliaria de basura no doméstica; y
+IV. Por recolección domiciliaria de basura no doméstica; y
 
-Por otros servicios prestados por la dependencia se deberán especificar en la Ley de Ingresos del Municipio.
+V. Por otros servicios prestados por la dependencia se deberán especificar en la Ley de Ingresos del Municipio.
 
 #### Capítulo VIII · De los servicios prestados por panteones municipales
 
@@ -1400,15 +1400,15 @@ Sólo se procederá a asignar fosas en forma gratuita cuando, ante la inexistenc
 
 Por los siguientes servicios prestados por el rastro municipal se causarán y pagarán los derechos que al efecto se establezcan en la Ley de Ingresos de cada Municipio:
 
-Por sacrificio y procesamiento, por cabeza: vacuno, porcino, caprino, degüello y procesamiento por kilogramo en pie;
+I. Por sacrificio y procesamiento, por cabeza: vacuno, porcino, caprino, degüello y procesamiento por kilogramo en pie;
 
-Por sacrificio y procesamiento de aves, que incluye escaldado y pelado: pollos y gallinas mercado, pollos y gallinas supermercado, pavos mercado, pavos supermercado y otras aves;
+II. Por sacrificio y procesamiento de aves, que incluye escaldado y pelado: pollos y gallinas mercado, pollos y gallinas supermercado, pavos mercado, pavos supermercado y otras aves;
 
-Por el sacrificio de ganado en horas extraordinarias, independientemente de los honorarios del veterinario autorizado por la Secretaría de Salud del Poder Ejecutivo del Estado, por cabeza: vacunos, porcinos, caprinos y aves;
+III. Por el sacrificio de ganado en horas extraordinarias, independientemente de los honorarios del veterinario autorizado por la Secretaría de Salud del Poder Ejecutivo del Estado, por cabeza: vacunos, porcinos, caprinos y aves;
 
-Por la introducción de ganado al rastro en horas extraordinarias por cabeza: vacuno y caprino, sin incluir aves; y
+IV. Por la introducción de ganado al rastro en horas extraordinarias por cabeza: vacuno y caprino, sin incluir aves; y
 
-Por el uso de agua para lavado de vísceras y cabeza, por pieza y cazo.
+V. Por el uso de agua para lavado de vísceras y cabeza, por pieza y cazo.
 
 #### Capítulo X · De los servicios prestados en mercados municipales
 
@@ -1416,11 +1416,11 @@ Por el uso de agua para lavado de vísceras y cabeza, por pieza y cazo.
 
 Por los siguientes servicios prestados en mercados municipales se causarán y pagarán los derechos que al efecto se establezcan en la correspondiente Ley de Ingresos de cada Municipio.
 
-Por la asignación de locales en los mercados municipales, según tipo de local: cerrado interior, abierto interior, cerrado exterior, abierto exterior;
+I. Por la asignación de locales en los mercados municipales, según tipo de local: cerrado interior, abierto interior, cerrado exterior, abierto exterior;
 
-Por las cesiones de derechos realizadas en los mercados municipales: concepto tianguis dominical, locales, formas o extensiones; y
+II. Por las cesiones de derechos realizadas en los mercados municipales: concepto tianguis dominical, locales, formas o extensiones; y
 
-Por los cambios de giros en los locales de mercados municipales.
+III. Por los cambios de giros en los locales de mercados municipales.
 
 #### Capítulo XI · De los servicios prestados por la Secretaría del Ayuntamiento
 
@@ -1428,13 +1428,13 @@ Por los cambios de giros en los locales de mercados municipales.
 
 Por las certificaciones expedidas por la Secretaría del Ayuntamiento, se causarán y pagarán los derechos que al efecto se establezcan, por cada hoja, en la Ley de Ingresos de cada Municipio:
 
-Por legalización de firmas de funcionarios;
+I. Por legalización de firmas de funcionarios;
 
-Por reposición de documento oficial;
+II. Por reposición de documento oficial;
 
-Expedición de credenciales de identificación; y
+III. Expedición de credenciales de identificación; y
 
-Por expedición de constancias de residencia.
+IV. Por expedición de constancias de residencia.
 
 Ninguna dependencia de los municipios, legalmente autorizada para ello, prestará estos servicios, si no se justifica previamente, mediante el recibo oficial, el pago de los derechos correspondientes.
 
@@ -1464,13 +1464,13 @@ Durante el mes de enero de cada año, los propietarios o criadores de ganado deb
 
 Para los efectos de las disposiciones contenidas en los dos artículos anteriores, los causantes formularán ante la Presidencia Municipal que corresponda, una manifestación que contenga los datos siguientes:
 
-Nombre y dirección del interesado;
+a) Nombre y dirección del interesado;
 
-Ubicación de la explotación;
+b) Ubicación de la explotación;
 
-Especie y número de las cabezas de ganado, señas y características del mismo, que sean propiedad del interesado; y
+c) Especie y número de las cabezas de ganado, señas y características del mismo, que sean propiedad del interesado; y
 
-Calca del fierro quemador que se usará para marcar a los animales.
+d) Calca del fierro quemador que se usará para marcar a los animales.
 
 ###### Artículo 140.
 
@@ -1502,13 +1502,13 @@ Por los dictámenes emitidos por protección civil, ecología y medio ambiente m
 
 Por los servicios prestados por otras autoridades municipales, se cobrarán los siguientes derechos, de acuerdo a lo establecido en la correspondiente Ley de Ingresos de cada Municipio:
 
-Por los servicios que presta la Unidad Municipal de Acceso a la Información Gubernamental.
+a) Por los servicios que presta la Unidad Municipal de Acceso a la Información Gubernamental.
 
-Por autorización para anuncios y promociones publicitarias que se fijen gráficamente en las calles o en los exteriores de los edificios o de sus azoteas, que no sean de sonido.
+b) Por autorización para anuncios y promociones publicitarias que se fijen gráficamente en las calles o en los exteriores de los edificios o de sus azoteas, que no sean de sonido.
 
-Por verificación para el otorgamiento de autorizaciones de concesiones y licencias.
+c) Por verificación para el otorgamiento de autorizaciones de concesiones y licencias.
 
-Por los servicios que presta la autoridad municipal en materia de Catastro, dentro de su circunscripción territorial.
+d) Por los servicios que presta la autoridad municipal en materia de Catastro, dentro de su circunscripción territorial.
 
 #### Capítulo XIV · Del uso de la vía pública
 
@@ -1526,35 +1526,35 @@ Quienes acrediten ante las autoridades competentes su calidad de adultos mayores
 
 Por el uso de la vía pública, se pagarán las cuotas conforme a lo establecido en la Ley de Ingresos de cada Municipio, por los siguientes conceptos:
 
-Por piso en la vía pública, permisos para la venta de artículos en la vía pública, a excepción de expendios con venta y/o alquiler de libros, periódicos y revistas:
+I. Por piso en la vía pública, permisos para la venta de artículos en la vía pública, a excepción de expendios con venta y/o alquiler de libros, periódicos y revistas:
 
-Con venta de cualquier clase de artículos, por día.
+a) Con venta de cualquier clase de artículos, por día.
 
-Con uso de vehículos de motor, por mes.
+b) Con uso de vehículos de motor, por mes.
 
-Con uso de casetas metálicas, por mes.
+c) Con uso de casetas metálicas, por mes.
 
-Vendedores con puesto fijo, de cualquier clase de artículo, mensual;
+d) Vendedores con puesto fijo, de cualquier clase de artículo, mensual;
 
-La guarda de animales que transiten en vía pública, sin vigilancia de sus dueños, más fletes y forrajes correspondientes y, en su caso, los daños que causaren;
+II. La guarda de animales que transiten en vía pública, sin vigilancia de sus dueños, más fletes y forrajes correspondientes y, en su caso, los daños que causaren;
 
-Todos aquellos bienes entregados a la autoridad o recogidos de la vía pública por extravío, falta de permiso o por estar ubicados inadecuadamente, después de quince días serán adjudicados al patrimonio del Municipio, previa publicación en estrados;
+III. Todos aquellos bienes entregados a la autoridad o recogidos de la vía pública por extravío, falta de permiso o por estar ubicados inadecuadamente, después de quince días serán adjudicados al patrimonio del Municipio, previa publicación en estrados;
 
-Por estacionamiento, según el reglamento correspondiente de cada Municipio;
+IV. Por estacionamiento, según el reglamento correspondiente de cada Municipio;
 
-Los vehículos de transporte público y de carga pagarán, por uso de la vía pública, por los siguientes conceptos:
+V. Los vehículos de transporte público y de carga pagarán, por uso de la vía pública, por los siguientes conceptos:
 
-Sitios autorizados para taxi.
+a) Sitios autorizados para taxi.
 
-Sitios autorizados para servicio público de carga; y
+b) Sitios autorizados para servicio público de carga; y
 
-Los vehículos de transporte público pagarán, en zonas autorizadas para ello, por los siguientes conceptos:
+VI. Los vehículos de transporte público pagarán, en zonas autorizadas para ello, por los siguientes conceptos:
 
-Autobuses urbanos.
+a) Autobuses urbanos.
 
-Microbuses y taxibuses urbanos.
+b) Microbuses y taxibuses urbanos.
 
-Autobuses, microbuses y taxibuses suburbanos.
+c) Autobuses, microbuses y taxibuses suburbanos.
 
 ###### Artículo 149.
 
@@ -1636,39 +1636,39 @@ Los productos financieros se percibirán de acuerdo a las tasas de interés cont
 
 Por la venta y la prestación de servicios y de productos del rastro municipal de los siguientes conceptos, se pagará lo establecido en la correspondiente Ley de Ingresos de cada Municipio:
 
-Venta de productos rastro:
+I. Venta de productos rastro:
 
-Litro de sangre.
+a) Litro de sangre.
 
-Tonelada de estiércol.
+b) Tonelada de estiércol.
 
-Tonelada de plumas de aves.
+c) Tonelada de plumas de aves.
 
-Tonelada de huesos, piel, pezuñas y/o cuernos;
+d) Tonelada de huesos, piel, pezuñas y/o cuernos;
 
-Guarda de ganado no reclamado:
+II. Guarda de ganado no reclamado:
 
-Vacuno y terneras.
+a) Vacuno y terneras.
 
-Porcino.
+b) Porcino.
 
-Caprino.
+c) Caprino.
 
-Aves.
+d) Aves.
 
-Otros animales; y
+e) Otros animales; y
 
-Uso de corraleta por actividad de compra-venta, sin incluir atención:
+III. Uso de corraleta por actividad de compra-venta, sin incluir atención:
 
-Vacuno.
+a) Vacuno.
 
-Porcino.
+b) Porcino.
 
-Caprino.
+c) Caprino.
 
-Aves.
+d) Aves.
 
-Otros animales.
+e) Otros animales.
 
 #### Capítulo IV · De las funerarias y cementerios
 
@@ -1726,11 +1726,11 @@ Los presidentes municipales o los encargados de las finanzas públicas municipal
 
 Los causantes morosos que se hagan acreedores a apremios de cobro, deberán pagar, tomando como base el monto del adeudo principal, por cada uno:
 
-Un cinco por ciento, por gastos de requerimiento.
+a) Un cinco por ciento, por gastos de requerimiento.
 
-Un cinco por ciento, por gastos de clausura, si la hubiere.
+b) Un cinco por ciento, por gastos de clausura, si la hubiere.
 
-Un diez por ciento, en caso de que se practique embargo de bienes, independientemente de los gastos que se originen para el traslado de los bienes embargados, hasta el lugar en donde se depositen.
+c) Un diez por ciento, en caso de que se practique embargo de bienes, independientemente de los gastos que se originen para el traslado de los bienes embargados, hasta el lugar en donde se depositen.
 
 Para el caso de que los porcentajes mencionados en los incisos anteriores, fueran menor a una VSMGZ, se aplicará el monto que resulte de una VSMGZ por inciso.
 
@@ -1754,27 +1754,27 @@ Los presidentes municipales o los encargados de las finanzas públicas municipal
 
 Se causarán y pagarán los aprovechamientos a favor de los municipios, que se señalan a continuación:
 
-Herencias, legados, donaciones y donativos;
+I. Herencias, legados, donaciones y donativos;
 
-Productos de bienes y objetos que legalmente se puedan enajenar;
+II. Productos de bienes y objetos que legalmente se puedan enajenar;
 
-Venta de basura y desperdicios;
+III. Venta de basura y desperdicios;
 
-Arrendamiento de aguas negras y de aguas superficiales;
+IV. Arrendamiento de aguas negras y de aguas superficiales;
 
-Conexiones y contratos;
+V. Conexiones y contratos;
 
-Indemnizaciones y reintegros;
+VI. Indemnizaciones y reintegros;
 
-Cooperaciones;
+VII. Cooperaciones;
 
-Subvenciones y subsidios expidiéndose en todo caso, recibo oficial donde se exprese el motivo de la recaudación;
+VIII. Subvenciones y subsidios expidiéndose en todo caso, recibo oficial donde se exprese el motivo de la recaudación;
 
-Contribuciones de mejoras;
+IX. Contribuciones de mejoras;
 
-Multas federales no fiscales; y
+X. Multas federales no fiscales; y
 
-La prestación del servicio de gestión de los trámites de pasaporte, asesoría migratoria, difusión de becas, asesoría para la conformación de sociedades y corrección a estatutos de sociedades y los demás que se establezcan, independientemente del importe de los derechos que determine la Secretaría de Relaciones Exteriores para cada uno de ellos.
+XI. La prestación del servicio de gestión de los trámites de pasaporte, asesoría migratoria, difusión de becas, asesoría para la conformación de sociedades y corrección a estatutos de sociedades y los demás que se establezcan, independientemente del importe de los derechos que determine la Secretaría de Relaciones Exteriores para cada uno de ellos.
 
 En todo caso, deberán estar previstas en la Ley de Ingresos del Municipio de que se trate.
 
@@ -1804,11 +1804,11 @@ Son ingresos extraordinarios aquellos que la hacienda pública de cualquier Muni
 
 Los ingresos extraordinarios, podrán ser los siguientes:
 
-Empréstitos;
+I. Empréstitos;
 
-Expropiaciones; y
+II. Expropiaciones; y
 
-Aportaciones extraordinarias de los entes públicos.
+III. Aportaciones extraordinarias de los entes públicos.
 
 ## TRANSITORIOS
 
@@ -1928,9 +1928,9 @@ Para efecto de las reformas al artículo 27 de la Ley de Planeación del Estado 
 
 Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2019, serán las siguientes:
 
-Por la expedición de los oficios y certificaciones a que se refieren las fracciones III y IV del artículo 127 de la Ley de Hacienda del Estado de Querétaro, que realice la Dirección de Catastro respecto de bienes considerados como vivienda de interés social o popular, se causará un derecho equivalente a 1.25 UMA;
+I. Por la expedición de los oficios y certificaciones a que se refieren las fracciones III y IV del artículo 127 de la Ley de Hacienda del Estado de Querétaro, que realice la Dirección de Catastro respecto de bienes considerados como vivienda de interés social o popular, se causará un derecho equivalente a 1.25 UMA;
 
-Los contribuyentes que realicen el pago de los derechos por refrendo de licencias para almacenaje, venta, porteo y consumo de bebidas alcohólicas, de manera anticipada al periodo establecido para tal efecto en el artículo 88 de la Ley de Hacienda del Estado de Querétaro, obtendrán los siguientes beneficios:
+II. Los contribuyentes que realicen el pago de los derechos por refrendo de licencias para almacenaje, venta, porteo y consumo de bebidas alcohólicas, de manera anticipada al periodo establecido para tal efecto en el artículo 88 de la Ley de Hacienda del Estado de Querétaro, obtendrán los siguientes beneficios:
 
 MES DE PAGO DESCUENTO
 
@@ -1940,77 +1940,77 @@ Febrero 8%
 
 Marzo 5%
 
-Se cancelan los créditos fiscales por incosteabilidad en el cobro.
+III. Se cancelan los créditos fiscales por incosteabilidad en el cobro.
 
 Para efectos de esta fracción, se considerán créditos de cobro incosteable, aquellos cuyo importe histórico al 31 de diciembre de 2018, sea inferior o igual al equivalente en moneda nacional a 2000 unidades de inversión.
 
 Se cancelan los adeudos del Impuesto Sobre Tenencia o Uso de Vehículos, así como los derechos por control vehicular previstos en la Ley de Hacienda del Estado de Querétaro, generados por los ejercicios fiscales 2014 y anteriores.
 
-Las personas que resulten beneficiarias de los apoyos contenidos en el Programa de Apoyo a la Tenencia gozarán de una reducción en el impuesto sobre tenencia o uso de vehículos previsto en la Ley de Hacienda del Estado de Querétaro a su cargo, del noventa y nueve por ciento;
+IV. Las personas que resulten beneficiarias de los apoyos contenidos en el Programa de Apoyo a la Tenencia gozarán de una reducción en el impuesto sobre tenencia o uso de vehículos previsto en la Ley de Hacienda del Estado de Querétaro a su cargo, del noventa y nueve por ciento;
 
-Las autoridades fiscales podrán restituir las cantidades pagadas por los particulares por concepto de derechos contenidos en la Ley de Hacienda del Estado de Querétaro, siempre y cuando:
+V. Las autoridades fiscales podrán restituir las cantidades pagadas por los particulares por concepto de derechos contenidos en la Ley de Hacienda del Estado de Querétaro, siempre y cuando:
 
-Los particulares hayan promovido un medio de defensa en materia de constitucionalidad, con motivo del pago de los derechos a que hace referencia el primer párrafo de esta fracción;
+a) Los particulares hayan promovido un medio de defensa en materia de constitucionalidad, con motivo del pago de los derechos a que hace referencia el primer párrafo de esta fracción;
 
-El medio de defensa no haya sido extemporáneo;
+b) El medio de defensa no haya sido extemporáneo;
 
-Las cantidades sujetas a restitución hayan sido efectivamente pagadas al fisco estatal; y
+c) Las cantidades sujetas a restitución hayan sido efectivamente pagadas al fisco estatal; y
 
-El particular presente ante las autoridades jurisdiccionales competentes el escrito mediante el cual se desista del medio de defensa señalado en el inciso a) de esta fracción.
+d) El particular presente ante las autoridades jurisdiccionales competentes el escrito mediante el cual se desista del medio de defensa señalado en el inciso a) de esta fracción.
 
 Para efectos de lo anterior, previa opinión favorable de la Procuraduría Fiscal del Estado, se generará la orden de pago correspondiente.
 
 La restitución prevista en esta fracción podrá realizarse antes de que se dicte sentencia que ponga fin al medio de defensa mencionado;
 
-Las tarjetas de circulación a que hace referencia el artículo 157 de la Ley de Hacienda del Estado de Querétaro, que hubiesen sido expedidas para los ejercicios fiscales 2013, 2014, 2015, 2016, 2017 y 2018, continuarán vigentes hasta el 31 de marzo de 2020.
+VI. Las tarjetas de circulación a que hace referencia el artículo 157 de la Ley de Hacienda del Estado de Querétaro, que hubiesen sido expedidas para los ejercicios fiscales 2013, 2014, 2015, 2016, 2017 y 2018, continuarán vigentes hasta el 31 de marzo de 2020.
 
 Para efectos de lo anterior, los contribuyentes, tenedores o usuarios de vehículos deberán realizar el pago del Impuesto Sobre Tenencia o Uso de Vehículos y los derechos correspondientes al ejercicio fiscal 2019, que contempla la referida ley.
 
 Los citados contribuyentes, tenedores o usuarios, para comprobar la vigencia de las tarjetas de circulación señaladas en el primer párrafo de esta fracción, ante las autoridades que así se lo requieran, exhibirán la representación impresa del comprobante fiscal digital respectivo;
 
-El impuesto sobre diversiones y espectáculos públicos a que se refiere el Capítulo Quinto, del Título Tercero, de la Ley de Hacienda del Estado de Querétaro, se reducirá en un 100%. En este caso, los contribuyentes no deberán cumplir con las obligaciones formales relativas a dicha contribución;
+VII. El impuesto sobre diversiones y espectáculos públicos a que se refiere el Capítulo Quinto, del Título Tercero, de la Ley de Hacienda del Estado de Querétaro, se reducirá en un 100%. En este caso, los contribuyentes no deberán cumplir con las obligaciones formales relativas a dicha contribución;
 
-Las obligaciones formales y sustantivas de los contribuyentes del Impuesto Sobre Loterías, Rifas, Sorteos, Concursos y Juegos con Apuestas, previsto por el Capítulo Sexto, del Título Tercero, de la Ley de Hacienda del Estado de Querétaro, se tendrán por cumplidas en su totalidad, por lo que se refiere a los ejercicios 2012, 2013 y 2014, en aquellos casos en los que hubiesen determinado y enterado dicho tributo correspondiente a los citados ejercicios fiscales, aplicando las deducciones a que se refieren los artículos 65, fracciones V y VI y 66, de la mencionada norma hacendaria en vigor a partir del 1° de enero del 2015;
+VIII. Las obligaciones formales y sustantivas de los contribuyentes del Impuesto Sobre Loterías, Rifas, Sorteos, Concursos y Juegos con Apuestas, previsto por el Capítulo Sexto, del Título Tercero, de la Ley de Hacienda del Estado de Querétaro, se tendrán por cumplidas en su totalidad, por lo que se refiere a los ejercicios 2012, 2013 y 2014, en aquellos casos en los que hubiesen determinado y enterado dicho tributo correspondiente a los citados ejercicios fiscales, aplicando las deducciones a que se refieren los artículos 65, fracciones V y VI y 66, de la mencionada norma hacendaria en vigor a partir del 1° de enero del 2015;
 
-Los derechos previstos en los artículos 169 Bis y 169 Ter de la Ley de Hacienda del Estado de Querétaro, podrán reducirse en los términos que establezca el Manual de Procedimientos del Querétaro Centro de Congresos y Querétaro Teatro Metropolitano;
+IX. Los derechos previstos en los artículos 169 Bis y 169 Ter de la Ley de Hacienda del Estado de Querétaro, podrán reducirse en los términos que establezca el Manual de Procedimientos del Querétaro Centro de Congresos y Querétaro Teatro Metropolitano;
 
-Siempre que se trate de vivienda de interés social o popular, los derechos que de conformidad con la Ley de Hacienda del Estado de Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad y del Comercio que a continuación se describen, se causarán al 50 por ciento:
+X. Siempre que se trate de vivienda de interés social o popular, los derechos que de conformidad con la Ley de Hacienda del Estado de Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad y del Comercio que a continuación se describen, se causarán al 50 por ciento:
 
-La inscripción de limitaciones de dominio; cancelación de reserva de dominio de bienes inmuebles; constitución o ejecución de fideicomisos traslativos de dominio; cesión de derechos inmobiliarios y donaciones, cuando se trate del primer adquirente.
+a) La inscripción de limitaciones de dominio; cancelación de reserva de dominio de bienes inmuebles; constitución o ejecución de fideicomisos traslativos de dominio; cesión de derechos inmobiliarios y donaciones, cuando se trate del primer adquirente.
 
-La inscripción del acta administrativa que contenga el permiso de urbanización, venta provisional de lotes y recepción definitiva de fraccionamientos.
+b) La inscripción del acta administrativa que contenga el permiso de urbanización, venta provisional de lotes y recepción definitiva de fraccionamientos.
 
-La expedición de certificados de no propiedad;
+c) La expedición de certificados de no propiedad;
 
-Los derechos que de conformidad con lo previsto en la Ley de Hacienda del Estado de Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad y del Comercio que a continuación se describen, se causarán al 25 por ciento:
+XI. Los derechos que de conformidad con lo previsto en la Ley de Hacienda del Estado de Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad y del Comercio que a continuación se describen, se causarán al 25 por ciento:
 
-La transmisión de propiedad de inmuebles destinados a la construcción de desarrollos habitacionales de interés social o popular.
+a) La transmisión de propiedad de inmuebles destinados a la construcción de desarrollos habitacionales de interés social o popular.
 
-Los avisos preventivos relacionados con inmuebles destinados a la construcción de desarrollos habitacionales de interés social o popular.
+b) Los avisos preventivos relacionados con inmuebles destinados a la construcción de desarrollos habitacionales de interés social o popular.
 
-Del contrato de hipoteca relacionado con la compraventa del inmueble de que se trate.
+c) Del contrato de hipoteca relacionado con la compraventa del inmueble de que se trate.
 
 Se causará un derecho a razón de 5 UMA por la inscripción del acto en el que conste la adquisición de vivienda de interés social o popular, el otorgamiento de créditos a favor del primer adquirente de dichos bienes, así como las garantías reales que otorgue dicha persona;
 
-Los derechos que de conformidad con lo previsto en la Ley de Hacienda del Estado de Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad y del Comercio que a continuación se describen, se causarán al 50 por ciento:
+XII. Los derechos que de conformidad con lo previsto en la Ley de Hacienda del Estado de Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad y del Comercio que a continuación se describen, se causarán al 50 por ciento:
 
-La inscripción del testimonio público en el que conste la adquisición de inmuebles efectuada por personas morales y personas físicas con actividades empresariales que tengan su domicilio fiscal en el Estado, siempre y cuando dichos inmuebles se destinen a actividades productivas y que con ello se propicie el mantenimiento de empleos.
+a) La inscripción del testimonio público en el que conste la adquisición de inmuebles efectuada por personas morales y personas físicas con actividades empresariales que tengan su domicilio fiscal en el Estado, siempre y cuando dichos inmuebles se destinen a actividades productivas y que con ello se propicie el mantenimiento de empleos.
 
-La inscripción de la escritura pública en la que conste la operación mediante la cual las personas morales y personas físicas con actividades empresariales que tengan su domicilio fiscal en el Estado, adquieran créditos, hipotequen bienes o fusionen predios.
+b) La inscripción de la escritura pública en la que conste la operación mediante la cual las personas morales y personas físicas con actividades empresariales que tengan su domicilio fiscal en el Estado, adquieran créditos, hipotequen bienes o fusionen predios.
 
-La inscripción de las actas de asamblea en las que se realicen aumentos de capital de personas morales que tengan su domicilio fiscal en el Estado;
+c) La inscripción de las actas de asamblea en las que se realicen aumentos de capital de personas morales que tengan su domicilio fiscal en el Estado;
 
-No se causarán los derechos previstos en la Ley de Hacienda del Estado de Querétaro, por los servicios de inscripción que preste el Registro Público de la Propiedad y del Comercio, respecto de:
+XIII. No se causarán los derechos previstos en la Ley de Hacienda del Estado de Querétaro, por los servicios de inscripción que preste el Registro Público de la Propiedad y del Comercio, respecto de:
 
-El acto en el que conste la reestructuración de los créditos señalados en el artículo 100 de la Ley de Hacienda del Estado de Querétaro, siempre que en los archivos de dicho Registro se encuentre la anotación del crédito inicial.
+a) El acto en el que conste la reestructuración de los créditos señalados en el artículo 100 de la Ley de Hacienda del Estado de Querétaro, siempre que en los archivos de dicho Registro se encuentre la anotación del crédito inicial.
 
-El testimonio en el que conste la adquisición de inmuebles, efectuada por personas morales y personas físicas con actividad empresarial, con excepción de aquellas cuyo fin u objeto social consista en la venta de bienes inmuebles, siempre que los inmuebles adquiridos se destinen para el establecimiento de sus instalaciones operativas o administrativas y propicien con ello la generación de empleos.
+b) El testimonio en el que conste la adquisición de inmuebles, efectuada por personas morales y personas físicas con actividad empresarial, con excepción de aquellas cuyo fin u objeto social consista en la venta de bienes inmuebles, siempre que los inmuebles adquiridos se destinen para el establecimiento de sus instalaciones operativas o administrativas y propicien con ello la generación de empleos.
 
-El testimonio en el que conste la adquisición de negociaciones en operación, por parte de personas morales y personas físicas con actividad empresarial, siempre que con ello se propicie el mantenimiento de empleos.
+c) El testimonio en el que conste la adquisición de negociaciones en operación, por parte de personas morales y personas físicas con actividad empresarial, siempre que con ello se propicie el mantenimiento de empleos.
 
-La inscripción de la cancelación de licencia de ejecución de obras de urbanización y la cancelación de autorización para venta de lotes, y
+d) La inscripción de la cancelación de licencia de ejecución de obras de urbanización y la cancelación de autorización para venta de lotes, y
 
-Las personas adultas mayores, los jubilados o pensionados y las personas con alguna discapacidad física que presenten la constancia correspondiente emitida por el Sistema Estatal para el Desarrollo Integral de la Familia, estarán exceptuadas del pago de los derechos relativos a la expedición de la constancia única de propiedad por parte del Registro Público de la Propiedad y del Comercio para efectos de obtener los beneficios previstos en las leyes municipales en materia del Impuesto Predial.
+XIV. Las personas adultas mayores, los jubilados o pensionados y las personas con alguna discapacidad física que presenten la constancia correspondiente emitida por el Sistema Estatal para el Desarrollo Integral de la Familia, estarán exceptuadas del pago de los derechos relativos a la expedición de la constancia única de propiedad por parte del Registro Público de la Propiedad y del Comercio para efectos de obtener los beneficios previstos en las leyes municipales en materia del Impuesto Predial.
 
 *[N. DE E. DE CONFORMIDAD CON EL ARTÍCULO NOVENO DE LA LEY PUBLICADA EN EL P.O. DE 22 DE DICIEMBRE DE 2019, SE DEROGA LA LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSOS ORDENAMIENTOS PUBLICADA EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUERÉTARO "LA SOMBRA DE ARTEAGA" DEL 03 DE OCTUBRE DE 2018 Y REFORMADA MEDIANTE DECRETOS PUBLICADOS EN EL MISMO ÓRGANO DE DIFUSIÓN OFICIAL EN FECHAS 19 DE DICIEMBRE DE 2018 Y 30 DE JUNIO DE 2019, POR LO QUE ESTOS TRANSITORIOS QUEDAN DEROGADOS.]*
 
@@ -2072,11 +2072,11 @@ Las alusiones al Instituto de la Función Registral del Estado de Querétaro con
 
 Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2020, serán las siguientes:
 
-Por la expedición de los oficios y certificaciones a que se refieren las fracciones III y IV del artículo 127 de la Ley de Hacienda del Estado de Querétaro, que realice la Dirección de Catastro respecto de bienes considerados como vivienda de interés social o popular, se causará un derecho equivalente a 1.25 UMA;
+I. Por la expedición de los oficios y certificaciones a que se refieren las fracciones III y IV del artículo 127 de la Ley de Hacienda del Estado de Querétaro, que realice la Dirección de Catastro respecto de bienes considerados como vivienda de interés social o popular, se causará un derecho equivalente a 1.25 UMA;
 
-Cuando los avisos de testamentos a los que se refiere el artículo 113 de la Ley de Hacienda del Estado de Querétaro, se lleven a cabo en el periodo que al efecto establezca la Secretaría de Gobierno, no se causarán los derechos correspondientes;
+II. Cuando los avisos de testamentos a los que se refiere el artículo 113 de la Ley de Hacienda del Estado de Querétaro, se lleven a cabo en el periodo que al efecto establezca la Secretaría de Gobierno, no se causarán los derechos correspondientes;
 
-Los contribuyentes que realicen el pago de los derechos por refrendo de licencias para almacenaje, venta, porteo y consumo de bebidas alcohólicas, de manera anticipada al periodo establecido para tal efecto en el artículo 88 de la Ley de Hacienda del Estado de Querétaro, obtendrán los siguientes beneficios:
+III. Los contribuyentes que realicen el pago de los derechos por refrendo de licencias para almacenaje, venta, porteo y consumo de bebidas alcohólicas, de manera anticipada al periodo establecido para tal efecto en el artículo 88 de la Ley de Hacienda del Estado de Querétaro, obtendrán los siguientes beneficios:
 
 MES DE PAGO DESCUENTO
 
@@ -2086,77 +2086,77 @@ Febrero 8%
 
 Marzo 5%
 
-Se cancelan los créditos fiscales por incosteabilidad en el cobro.
+IV. Se cancelan los créditos fiscales por incosteabilidad en el cobro.
 
 Para efectos de esta fracción, se consideran créditos de cobro incosteable, aquellos cuyo importe histórico al 31 de diciembre de 2019, sea inferior o igual al equivalente en moneda nacional a 2000 unidades de inversión.
 
 Se cancelan los adeudos del Impuesto Sobre Tenencia o Uso de Vehículos, así como los derechos por control vehicular previstos en la Ley de Hacienda del Estado de Querétaro, generados por los ejercicios fiscales 2015 y anteriores;
 
-Las personas que resulten beneficiarias de los apoyos contenidos en el Programa de Apoyo a la Tenencia gozarán de una reducción en el impuesto sobre tenencia o uso de vehículos previsto en la Ley de Hacienda del Estado de Querétaro a su cargo, del noventa y nueve por ciento;
+V. Las personas que resulten beneficiarias de los apoyos contenidos en el Programa de Apoyo a la Tenencia gozarán de una reducción en el impuesto sobre tenencia o uso de vehículos previsto en la Ley de Hacienda del Estado de Querétaro a su cargo, del noventa y nueve por ciento;
 
-Las autoridades fiscales podrán restituir las cantidades pagadas por los particulares por concepto de derechos contenidos en la Ley de Hacienda del Estado de Querétaro, siempre y cuando:
+VI. Las autoridades fiscales podrán restituir las cantidades pagadas por los particulares por concepto de derechos contenidos en la Ley de Hacienda del Estado de Querétaro, siempre y cuando:
 
-Los particulares hayan promovido un medio de defensa en materia de constitucionalidad, con motivo del pago de los derechos a que hace referencia el primer párrafo de esta fracción;
+a) Los particulares hayan promovido un medio de defensa en materia de constitucionalidad, con motivo del pago de los derechos a que hace referencia el primer párrafo de esta fracción;
 
-El medio de defensa no haya sido extemporáneo;
+b) El medio de defensa no haya sido extemporáneo;
 
-Las cantidades sujetas a restitución hayan sido efectivamente pagadas al fisco estatal; y
+c) Las cantidades sujetas a restitución hayan sido efectivamente pagadas al fisco estatal; y
 
-El particular presente ante las autoridades jurisdiccionales competentes el escrito mediante el cual se desista del medio de defensa señalado en el inciso a) de esta fracción.
+d) El particular presente ante las autoridades jurisdiccionales competentes el escrito mediante el cual se desista del medio de defensa señalado en el inciso a) de esta fracción.
 
 Para efectos de lo anterior, previa opinión favorable de la Procuraduría Fiscal del Estado, se generará la orden de pago correspondiente.
 
 La restitución prevista en esta fracción podrá realizarse antes de que se dicte sentencia que ponga fin al medio de defensa mencionado;
 
-Las tarjetas de circulación a que hace referencia el artículo 157 de la Ley de Hacienda del Estado de Querétaro, que hubiesen sido expedidas para los ejercicios fiscales 2013, 2014, 2015, 2016, 2017, 2018 y 2019 continuarán vigentes hasta el 31 de marzo de 2021.
+VII. Las tarjetas de circulación a que hace referencia el artículo 157 de la Ley de Hacienda del Estado de Querétaro, que hubiesen sido expedidas para los ejercicios fiscales 2013, 2014, 2015, 2016, 2017, 2018 y 2019 continuarán vigentes hasta el 31 de marzo de 2021.
 
 Para efectos de lo anterior, los contribuyentes, tenedores o usuarios de vehículos deberán realizar el pago del Impuesto Sobre Tenencia o Uso de Vehículos y los derechos correspondientes al ejercicio fiscal 2020, que contempla la referida ley.
 
 Los citados contribuyentes, tenedores o usuarios, para comprobar la vigencia de las tarjetas de circulación señaladas en el primer párrafo de esta fracción, ante las autoridades que así se lo requieran, exhibirán la representación impresa del comprobante fiscal digital respectivo;
 
-El impuesto sobre diversiones y espectáculos públicos a que se refiere el Capítulo Quinto, del Título Tercero, de la Ley de Hacienda del Estado de Querétaro, se reducirá en un 100%. En este caso, los contribuyentes no deberán cumplir con las obligaciones formales relativas a dicha contribución;
+VIII. El impuesto sobre diversiones y espectáculos públicos a que se refiere el Capítulo Quinto, del Título Tercero, de la Ley de Hacienda del Estado de Querétaro, se reducirá en un 100%. En este caso, los contribuyentes no deberán cumplir con las obligaciones formales relativas a dicha contribución;
 
-Los derechos previstos en los artículos 169 Bis y 169 Ter de la Ley de Hacienda del Estado de Querétaro, podrán reducirse en los términos que establezca el Manual de Procedimientos del Querétaro Centro de Congresos y Querétaro Teatro Metropolitano;
+IX. Los derechos previstos en los artículos 169 Bis y 169 Ter de la Ley de Hacienda del Estado de Querétaro, podrán reducirse en los términos que establezca el Manual de Procedimientos del Querétaro Centro de Congresos y Querétaro Teatro Metropolitano;
 
-Siempre que se trate de vivienda de interés social o popular, los derechos que de conformidad con la Ley de Hacienda del Estado de Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad y del Comercio que a continuación se describen, se causarán al 50 por ciento:
+X. Siempre que se trate de vivienda de interés social o popular, los derechos que de conformidad con la Ley de Hacienda del Estado de Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad y del Comercio que a continuación se describen, se causarán al 50 por ciento:
 
-La inscripción de limitaciones de dominio; cancelación de reserva de dominio de bienes inmuebles; constitución o ejecución de fideicomisos traslativos de dominio; cesión de derechos inmobiliarios y donaciones, cuando se trate del primer adquirente.
+a) La inscripción de limitaciones de dominio; cancelación de reserva de dominio de bienes inmuebles; constitución o ejecución de fideicomisos traslativos de dominio; cesión de derechos inmobiliarios y donaciones, cuando se trate del primer adquirente.
 
-La inscripción del acta administrativa que contenga el permiso de urbanización, venta provisional de lotes y recepción definitiva de fraccionamientos.
+b) La inscripción del acta administrativa que contenga el permiso de urbanización, venta provisional de lotes y recepción definitiva de fraccionamientos.
 
-La expedición de certificados de no propiedad;
+c) La expedición de certificados de no propiedad;
 
-Los derechos que de conformidad con lo previsto en la Ley de Hacienda del Estado de Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad y del Comercio que a continuación se describen, se causarán al 25 por ciento:
+XI. Los derechos que de conformidad con lo previsto en la Ley de Hacienda del Estado de Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad y del Comercio que a continuación se describen, se causarán al 25 por ciento:
 
-La transmisión de propiedad de inmuebles destinados a la construcción de desarrollos habitacionales de interés social o popular.
+a) La transmisión de propiedad de inmuebles destinados a la construcción de desarrollos habitacionales de interés social o popular.
 
-Los avisos preventivos relacionados con inmuebles destinados a la construcción de desarrollos habitacionales de interés social o popular.
+b) Los avisos preventivos relacionados con inmuebles destinados a la construcción de desarrollos habitacionales de interés social o popular.
 
-Del contrato de hipoteca relacionado con la compraventa del inmueble de que se trate.
+c) Del contrato de hipoteca relacionado con la compraventa del inmueble de que se trate.
 
 Se causará un derecho a razón de 5 UMA por la inscripción del acto en el que conste la adquisición de vivienda de interés social o popular, el otorgamiento de créditos a favor del primer adquirente de dichos bienes, así como las garantías reales que otorgue dicha persona;
 
-Los derechos que de conformidad con lo previsto en la Ley de Hacienda del Estado de Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad y del Comercio que a continuación se describen, se causarán al 50 por ciento:
+XII. Los derechos que de conformidad con lo previsto en la Ley de Hacienda del Estado de Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad y del Comercio que a continuación se describen, se causarán al 50 por ciento:
 
-La inscripción del testimonio público en el que conste la adquisición de inmuebles efectuada por personas morales y personas físicas con actividades empresariales que tengan su domicilio fiscal en el Estado, siempre y cuando dichos inmuebles se destinen a actividades productivas y que con ello se propicie el mantenimiento de empleos.
+a) La inscripción del testimonio público en el que conste la adquisición de inmuebles efectuada por personas morales y personas físicas con actividades empresariales que tengan su domicilio fiscal en el Estado, siempre y cuando dichos inmuebles se destinen a actividades productivas y que con ello se propicie el mantenimiento de empleos.
 
-La inscripción de la escritura pública en la que conste la operación mediante la cual las personas morales y personas físicas con actividades empresariales que tengan su domicilio fiscal en el Estado, adquieran créditos, hipotequen bienes o fusionen predios.
+b) La inscripción de la escritura pública en la que conste la operación mediante la cual las personas morales y personas físicas con actividades empresariales que tengan su domicilio fiscal en el Estado, adquieran créditos, hipotequen bienes o fusionen predios.
 
-La inscripción de las actas de asamblea en las que se realicen aumentos de capital de personas morales que tengan su domicilio fiscal en el Estado;
+c) La inscripción de las actas de asamblea en las que se realicen aumentos de capital de personas morales que tengan su domicilio fiscal en el Estado;
 
-No se causarán los derechos previstos en la Ley de Hacienda del Estado de Querétaro, por los servicios de inscripción que preste el Registro Público de la Propiedad y del Comercio, respecto de:
+XIII. No se causarán los derechos previstos en la Ley de Hacienda del Estado de Querétaro, por los servicios de inscripción que preste el Registro Público de la Propiedad y del Comercio, respecto de:
 
-El acto en el que conste la reestructuración de los créditos señalados en el artículo 100 de la Ley de Hacienda del Estado de Querétaro, siempre que en los archivos de dicho Registro se encuentre la anotación del crédito inicial.
+a) El acto en el que conste la reestructuración de los créditos señalados en el artículo 100 de la Ley de Hacienda del Estado de Querétaro, siempre que en los archivos de dicho Registro se encuentre la anotación del crédito inicial.
 
-El testimonio en el que conste la adquisición de inmuebles, efectuada por personas morales y personas físicas con actividad empresarial, con excepción de aquellas cuyo fin u objeto social consista en la venta de bienes inmuebles, siempre que los inmuebles adquiridos se destinen para el establecimiento de sus instalaciones operativas o administrativas y propicien con ello la generación de empleos.
+b) El testimonio en el que conste la adquisición de inmuebles, efectuada por personas morales y personas físicas con actividad empresarial, con excepción de aquellas cuyo fin u objeto social consista en la venta de bienes inmuebles, siempre que los inmuebles adquiridos se destinen para el establecimiento de sus instalaciones operativas o administrativas y propicien con ello la generación de empleos.
 
-El testimonio en el que conste la adquisición de negociaciones en operación, por parte de personas morales y personas físicas con actividad empresarial, siempre que con ello se propicie el mantenimiento de empleos.
+c) El testimonio en el que conste la adquisición de negociaciones en operación, por parte de personas morales y personas físicas con actividad empresarial, siempre que con ello se propicie el mantenimiento de empleos.
 
-La inscripción de la cancelación de licencia de ejecución de obras de urbanización y la cancelación de autorización para venta de lotes;
+d) La inscripción de la cancelación de licencia de ejecución de obras de urbanización y la cancelación de autorización para venta de lotes;
 
-Las personas adultas mayores, los jubilados o pensionados y las personas con alguna discapacidad física que presenten la constancia correspondiente emitida por el Sistema Estatal para el Desarrollo Integral de la Familia, estarán exceptuadas del pago de los derechos relativos a la expedición de la constancia única de propiedad por parte del Registro Público de la Propiedad y del Comercio para efectos de obtener los beneficios previstos en las leyes municipales en materia del Impuesto Predial; y
+XIV. Las personas adultas mayores, los jubilados o pensionados y las personas con alguna discapacidad física que presenten la constancia correspondiente emitida por el Sistema Estatal para el Desarrollo Integral de la Familia, estarán exceptuadas del pago de los derechos relativos a la expedición de la constancia única de propiedad por parte del Registro Público de la Propiedad y del Comercio para efectos de obtener los beneficios previstos en las leyes municipales en materia del Impuesto Predial; y
 
-Los recursos derivados de aprovechamientos relativos al concepto de multas y sanciones, por incumplimiento a las disposiciones en materia de verificación vehicular, se destinarán al Fondo para la Protección Ambiental y el Desarrollo Sustentable en Querétaro, a que se refiere la Ley de Protección Ambiental para el Desarrollo Sustentable del Estado de Querétaro y los Programas que se financien con dicho Fondo.
+XV. Los recursos derivados de aprovechamientos relativos al concepto de multas y sanciones, por incumplimiento a las disposiciones en materia de verificación vehicular, se destinarán al Fondo para la Protección Ambiental y el Desarrollo Sustentable en Querétaro, a que se refiere la Ley de Protección Ambiental para el Desarrollo Sustentable del Estado de Querétaro y los Programas que se financien con dicho Fondo.
 
 P.O. 22 DE DICIEMBRE DE 2022.
 
@@ -2206,11 +2206,11 @@ Los retenedores a que se refiere el artículo 44, párrafo tercero, de la Ley de
 
 Dentro de los otros ingresos derivados del Sistema de Colaboración Administrativa Estatal Intermunicipal previstos en el segundo párrafo del artículo 2 de la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro, se incluyen los relativos a la recaudación que obtenga el Estado por concepto del impuesto por la prestación del servicio de hospedaje establecido en la Ley de Hacienda del Estado de Querétaro, la cual será distribuida entre los municipios que cumplan con los siguientes elementos de elegibilidad:
 
-Consideren en su Ley de Ingresos el cobro del impuesto que tenga por objeto el uso de la propiedad inmobiliaria destinada para la prestación de servicios de hospedaje.
+I. Consideren en su Ley de Ingresos el cobro del impuesto que tenga por objeto el uso de la propiedad inmobiliaria destinada para la prestación de servicios de hospedaje.
 
-Acrediten haber recaudado ingresos por dicho impuesto en los dos ejercicios fiscales anteriores a la suscripción del convenio correspondiente.
+II. Acrediten haber recaudado ingresos por dicho impuesto en los dos ejercicios fiscales anteriores a la suscripción del convenio correspondiente.
 
-Suscriban convenio de colaboración administrativa con la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro, respecto del impuesto señalado en la fracción I del presente artículo.
+III. Suscriban convenio de colaboración administrativa con la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro, respecto del impuesto señalado en la fracción I del presente artículo.
 
 La fórmula de distribución de la recaudación obtenida por concepto del impuesto por la prestación del servicio de hospedaje, se establecerá en el convenio que al efecto se suscriba con los municipios que cumplan con los criterios de elegibilidad señalados en el presente artículo.
 
@@ -2236,27 +2236,27 @@ Para efectos del artículo 57 BIS, del Código Fiscal del Estado de Querétaro, 
 
 Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2023, serán las siguientes:
 
-Por la expedición de los oficios y certificaciones a que se refieren las fracciones III y IV del artículo 127 de la Ley de Hacienda del Estado de Querétaro, se autoriza a la Dirección de Catastro adscrita a la Secretaría de Finanzas, a realizar la aplicación del cobro del derecho equivalente a 1.25 UMA, respecto de bienes considerados como vivienda de interés social o popular;
+I. Por la expedición de los oficios y certificaciones a que se refieren las fracciones III y IV del artículo 127 de la Ley de Hacienda del Estado de Querétaro, se autoriza a la Dirección de Catastro adscrita a la Secretaría de Finanzas, a realizar la aplicación del cobro del derecho equivalente a 1.25 UMA, respecto de bienes considerados como vivienda de interés social o popular;
 
-Se causará una tasa cero con motivo de los derechos a que se refieren las fracciones I, X y XI del artículo 127 de la Ley de Hacienda del Estado de Querétaro, con relación a autoridades federales, estatales o municipales, siempre que éstas soliciten la prestación de los servicios previstos en dichas fracciones en ejercicio de sus funciones de derecho público y respecto a predios que formen parte de su patrimonio;
+II. Se causará una tasa cero con motivo de los derechos a que se refieren las fracciones I, X y XI del artículo 127 de la Ley de Hacienda del Estado de Querétaro, con relación a autoridades federales, estatales o municipales, siempre que éstas soliciten la prestación de los servicios previstos en dichas fracciones en ejercicio de sus funciones de derecho público y respecto a predios que formen parte de su patrimonio;
 
-Se causará una tasa cero con motivo de los derechos a que se refiere la fracción XXII del artículo 127 de la Ley de Hacienda del Estado de Querétaro, con relación a autoridades estatales o municipales, siempre que éstas soliciten la prestación del servicio en ejercicio de sus funciones de derecho público y respecto a predios que formen parte de su patrimonio;
+III. Se causará una tasa cero con motivo de los derechos a que se refiere la fracción XXII del artículo 127 de la Ley de Hacienda del Estado de Querétaro, con relación a autoridades estatales o municipales, siempre que éstas soliciten la prestación del servicio en ejercicio de sus funciones de derecho público y respecto a predios que formen parte de su patrimonio;
 
-Cuando los avisos de testamentos a los que se refiere el artículo 113 de la Ley de Hacienda del Estado de Querétaro, se lleven a cabo en el periodo y conforme a los requisitos que para tal efecto establezca la Secretaría de Gobierno del Poder Ejecutivo del Estado de Querétaro, se causará una tasa cero por los derechos correspondientes;
+IV. Cuando los avisos de testamentos a los que se refiere el artículo 113 de la Ley de Hacienda del Estado de Querétaro, se lleven a cabo en el periodo y conforme a los requisitos que para tal efecto establezca la Secretaría de Gobierno del Poder Ejecutivo del Estado de Querétaro, se causará una tasa cero por los derechos correspondientes;
 
-Durante el periodo que al efecto establezca la Secretaría de Gobierno del Poder Ejecutivo del Estado de Querétaro, causará una tasa cero por la prestación de los servicios previstos en el artículo 142 de la Ley de Hacienda del Estado de Querétaro, de conformidad con lo siguiente:
+V. Durante el periodo que al efecto establezca la Secretaría de Gobierno del Poder Ejecutivo del Estado de Querétaro, causará una tasa cero por la prestación de los servicios previstos en el artículo 142 de la Ley de Hacienda del Estado de Querétaro, de conformidad con lo siguiente:
 
-Rectificación de acta;
+a) Rectificación de acta;
 
-Expedición de copias certificadas de actas del estado civil de las personas, levantadas en el Estado de Querétaro, por cada hoja, bajo los siguientes supuestos:
+b) Expedición de copias certificadas de actas del estado civil de las personas, levantadas en el Estado de Querétaro, por cada hoja, bajo los siguientes supuestos:
 
 1\. La expedición de la primera copia certificada, que con motivo de un procedimiento administrativo de rectificación de acta haya sido resuelto por la Dirección Estatal del Registro Civil, cuyo formato se imprima en español o en lengua indígena.
 
 2\. La expedición de una copia certificada de acta de nacimiento impresa en sistema braille, que soliciten las personas físicas ciegas o débiles visuales; y
 
-La expedición de copias certificadas de actas del estado civil de las personas, levantadas en otra entidad federativa, por medio de la Base de Datos Nacional a partir de la Conexión Interestatal, tratándose de copia certificada de acta de nacimiento impresa en sistema braille que soliciten las personas físicas ciegas o débiles visuales;
+c) La expedición de copias certificadas de actas del estado civil de las personas, levantadas en otra entidad federativa, por medio de la Base de Datos Nacional a partir de la Conexión Interestatal, tratándose de copia certificada de acta de nacimiento impresa en sistema braille que soliciten las personas físicas ciegas o débiles visuales;
 
-Los contribuyentes que realicen el pago de los derechos por refrendo de licencias para almacenaje, venta, porteo y consumo de bebidas alcohólicas, de manera anticipada al periodo establecido para tal efecto en el artículo 88 de la Ley de Hacienda del Estado de Querétaro, obtendrán los siguientes beneficios:
+VI. Los contribuyentes que realicen el pago de los derechos por refrendo de licencias para almacenaje, venta, porteo y consumo de bebidas alcohólicas, de manera anticipada al periodo establecido para tal efecto en el artículo 88 de la Ley de Hacienda del Estado de Querétaro, obtendrán los siguientes beneficios:
 
 PERIODO DE PAGO DESCUENTO
 
@@ -2266,107 +2266,107 @@ Febrero 2023 8 por ciento
 
 Marzo 2023 5 por ciento
 
-Se faculta a las autoridades fiscales para emitir y autorizar programas estatales vinculados al Plan Estatal de Desarrollo Querétaro 2021-2027, de beneficios fiscales de reducciones de hasta el noventa y cinco por ciento de las contribuciones conforme a lo establecido en la Ley de Hacienda del Estado de Querétaro en el ejercicio fiscal 2023;
+VII. Se faculta a las autoridades fiscales para emitir y autorizar programas estatales vinculados al Plan Estatal de Desarrollo Querétaro 2021-2027, de beneficios fiscales de reducciones de hasta el noventa y cinco por ciento de las contribuciones conforme a lo establecido en la Ley de Hacienda del Estado de Querétaro en el ejercicio fiscal 2023;
 
-Se autoriza a las autoridades fiscales a realizar la cancelación de los créditos fiscales por incosteabilidad en el cobro durante el ejercicio fiscal 2023.
+VIII. Se autoriza a las autoridades fiscales a realizar la cancelación de los créditos fiscales por incosteabilidad en el cobro durante el ejercicio fiscal 2023.
 
 Para efectos de esta fracción, se consideran créditos de cobro incosteable, aquellos cuyo importe histórico al 31 de diciembre de 2022, sea inferior o igual al equivalente en moneda nacional a 2000 unidades de inversión, incluyendo las sanciones emitidas por los Juzgados.
 
 Se autoriza a las autoridades fiscales la aplicación de la cancelación de los adeudos del Impuesto Sobre Tenencia o Uso de Vehículos, así como de los derechos por control vehicular previstos en la Ley de Hacienda del Estado de Querétaro, generados por los ejercicios fiscales 2018 y anteriores;
 
-Las personas que resulten beneficiarias de los apoyos contenidos en el Programa de Apoyo a la Tenencia gozarán de una reducción en el impuesto sobre tenencia o uso de vehículos previsto en la Ley de Hacienda del Estado de Querétaro a su cargo, de hasta el noventa y nueve por ciento; debiendo la Secretaría de Finanzas realizar las autorizaciones a través de los lineamientos de aplicación correspondientes;
+IX. Las personas que resulten beneficiarias de los apoyos contenidos en el Programa de Apoyo a la Tenencia gozarán de una reducción en el impuesto sobre tenencia o uso de vehículos previsto en la Ley de Hacienda del Estado de Querétaro a su cargo, de hasta el noventa y nueve por ciento; debiendo la Secretaría de Finanzas realizar las autorizaciones a través de los lineamientos de aplicación correspondientes;
 
-Las autoridades fiscales podrán restituir las cantidades pagadas por los particulares por concepto de derechos contenidos en la Ley de Hacienda del Estado de Querétaro, siempre y cuando:
+X. Las autoridades fiscales podrán restituir las cantidades pagadas por los particulares por concepto de derechos contenidos en la Ley de Hacienda del Estado de Querétaro, siempre y cuando:
 
-Los particulares hayan promovido un medio de defensa en materia de constitucionalidad, con motivo del pago de los derechos a que hace referencia el primer párrafo de esta fracción;
+a) Los particulares hayan promovido un medio de defensa en materia de constitucionalidad, con motivo del pago de los derechos a que hace referencia el primer párrafo de esta fracción;
 
-El medio de defensa no haya sido extemporáneo;
+b) El medio de defensa no haya sido extemporáneo;
 
-Las cantidades sujetas a restitución hayan sido efectivamente pagadas al fisco estatal; y
+c) Las cantidades sujetas a restitución hayan sido efectivamente pagadas al fisco estatal; y
 
-El particular presente ante las autoridades jurisdiccionales competentes el escrito mediante el cual se desista del medio de defensa señalado en el inciso a) de esta fracción.
+d) El particular presente ante las autoridades jurisdiccionales competentes el escrito mediante el cual se desista del medio de defensa señalado en el inciso a) de esta fracción.
 
 Para efectos de lo anterior, previa opinión favorable de la Procuraduría Fiscal de la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro, se generarán las acciones administrativas correspondientes;
 
-En caso de robo de placas metálicas, se causarán y pagarán al 50% los derechos establecidos en el artículo 157, fracción II de la Ley de Hacienda del Estado de Querétaro para el ejercicio fiscal 2023, siempre y cuando el contribuyente acredite dicha circunstancia de conformidad con los criterios normativos establecidos por la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro;
+XI. En caso de robo de placas metálicas, se causarán y pagarán al 50% los derechos establecidos en el artículo 157, fracción II de la Ley de Hacienda del Estado de Querétaro para el ejercicio fiscal 2023, siempre y cuando el contribuyente acredite dicha circunstancia de conformidad con los criterios normativos establecidos por la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro;
 
-Se autoriza a la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro para realizar la aplicación del beneficio contemplado en el artículo 164 de la Ley de Hacienda del Estado de Querétaro, hasta por tres unidades vehiculares por cada contribuyente que actualice el supuesto previsto en dicho artículo, quedando facultada para autorizar la ampliación del beneficio de conformidad con los lineamientos que al efecto emita la misma;
+XII. Se autoriza a la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro para realizar la aplicación del beneficio contemplado en el artículo 164 de la Ley de Hacienda del Estado de Querétaro, hasta por tres unidades vehiculares por cada contribuyente que actualice el supuesto previsto en dicho artículo, quedando facultada para autorizar la ampliación del beneficio de conformidad con los lineamientos que al efecto emita la misma;
 
-Se autoriza al Centro de Congresos y Querétaro Teatro Metropolitano para que en términos de los artículos 169 Bis y 169 Ter de la Ley de Hacienda del Estado de Querétaro, apliquen un factor de reducción de hasta el 50% del cobro de los derechos respectivos, de conformidad a los lineamientos emitidos por el mismo Centro de Congresos y Teatro Metropolitano;
+XIII. Se autoriza al Centro de Congresos y Querétaro Teatro Metropolitano para que en términos de los artículos 169 Bis y 169 Ter de la Ley de Hacienda del Estado de Querétaro, apliquen un factor de reducción de hasta el 50% del cobro de los derechos respectivos, de conformidad a los lineamientos emitidos por el mismo Centro de Congresos y Teatro Metropolitano;
 
-Se causará una tasa cero por la prestación de los servicios previstos en el artículo 172 Ter de la Ley de Hacienda del Estado de Querétaro, con relación a las personas mayores de 60 años, menores de 13 años, jubilados, pensionados, discapacitados, profesores y estudiantes en activo, así como los pasantes o investigadores que cuenten con permiso por parte de la Secretaría de Cultura del Poder Ejecutivo del Estado de Querétaro, para realizar estudios afines a los espacios a que se refiere dicho artículo. Asimismo, se causará una tasa cero con motivo de este derecho, con relación a los visitantes que accedan a los espacios los días domingos y días festivos;
+XIV. Se causará una tasa cero por la prestación de los servicios previstos en el artículo 172 Ter de la Ley de Hacienda del Estado de Querétaro, con relación a las personas mayores de 60 años, menores de 13 años, jubilados, pensionados, discapacitados, profesores y estudiantes en activo, así como los pasantes o investigadores que cuenten con permiso por parte de la Secretaría de Cultura del Poder Ejecutivo del Estado de Querétaro, para realizar estudios afines a los espacios a que se refiere dicho artículo. Asimismo, se causará una tasa cero con motivo de este derecho, con relación a los visitantes que accedan a los espacios los días domingos y días festivos;
 
-Se causará una tasa cero respecto de los conceptos referidos en el artículo 172 Quáter de la Ley de Hacienda del Estado de Querétaro, con relación a las instituciones públicas o privadas que realicen conjuntamente con la Secretaría de Cultura del Poder Ejecutivo, eventos culturales, educativos, cívicos o de asistencia social, así como las personas físicas o morales que realicen actividades de promoción, difusión y comercialización culturales, educativas, artísticas, cívicas o de asistencia social, previa celebración del convenio correspondiente;
+XV. Se causará una tasa cero respecto de los conceptos referidos en el artículo 172 Quáter de la Ley de Hacienda del Estado de Querétaro, con relación a las instituciones públicas o privadas que realicen conjuntamente con la Secretaría de Cultura del Poder Ejecutivo, eventos culturales, educativos, cívicos o de asistencia social, así como las personas físicas o morales que realicen actividades de promoción, difusión y comercialización culturales, educativas, artísticas, cívicas o de asistencia social, previa celebración del convenio correspondiente;
 
-Se faculta a la Secretaría de Cultura del Poder Ejecutivo para llevar a cabo la aplicación de lo establecido en el artículo 172 Quáter de la Ley de Hacienda del Estado de Querétaro, en función del uso de los espacios y a través de los lineamientos que para tal efecto se emitan, previa validación de la Secretaría de Finanzas del Poder Ejecutivo;
+XVI. Se faculta a la Secretaría de Cultura del Poder Ejecutivo para llevar a cabo la aplicación de lo establecido en el artículo 172 Quáter de la Ley de Hacienda del Estado de Querétaro, en función del uso de los espacios y a través de los lineamientos que para tal efecto se emitan, previa validación de la Secretaría de Finanzas del Poder Ejecutivo;
 
-Los derechos por vivienda de interés social o popular que de conformidad con la Ley de Hacienda del Estado de Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad del Estado de Querétaro, se causarán al 50 por ciento conforme a las siguientes:
+XVII. Los derechos por vivienda de interés social o popular que de conformidad con la Ley de Hacienda del Estado de Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad del Estado de Querétaro, se causarán al 50 por ciento conforme a las siguientes:
 
-La inscripción de limitaciones de dominio; cancelación de reserva de dominio de bienes inmuebles; constitución o ejecución de fideicomisos traslativos de dominio; cesión de derechos inmobiliarios y donaciones, cuando se trate del primer adquirente.
+a) La inscripción de limitaciones de dominio; cancelación de reserva de dominio de bienes inmuebles; constitución o ejecución de fideicomisos traslativos de dominio; cesión de derechos inmobiliarios y donaciones, cuando se trate del primer adquirente.
 
-La inscripción del acta administrativa que contenga el permiso de urbanización, venta provisional de lotes y recepción definitiva de fraccionamientos.
+b) La inscripción del acta administrativa que contenga el permiso de urbanización, venta provisional de lotes y recepción definitiva de fraccionamientos.
 
-La expedición de certificados de no propiedad;
+c) La expedición de certificados de no propiedad;
 
-Los derechos que de conformidad con lo previsto en la Ley de Hacienda del Estado de Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad del Estado de Querétaro que a continuación se describen, se causarán al 25 por ciento:
+XVIII. Los derechos que de conformidad con lo previsto en la Ley de Hacienda del Estado de Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad del Estado de Querétaro que a continuación se describen, se causarán al 25 por ciento:
 
-La transmisión de propiedad de inmuebles destinados a la construcción de desarrollos habitacionales de interés social o popular.
+a) La transmisión de propiedad de inmuebles destinados a la construcción de desarrollos habitacionales de interés social o popular.
 
-Los avisos preventivos relacionados con inmuebles destinados a la construcción de desarrollos habitacionales de interés social o popular.
+b) Los avisos preventivos relacionados con inmuebles destinados a la construcción de desarrollos habitacionales de interés social o popular.
 
-Del contrato de hipoteca relacionado con la compraventa de viviendas de interés social o popular.
+c) Del contrato de hipoteca relacionado con la compraventa de viviendas de interés social o popular.
 
 Se causará un derecho a razón de 5 UMA por la inscripción del acto en el que conste la adquisición de vivienda de interés social o popular, el otorgamiento de créditos a favor del primer adquirente de dichos bienes, así como las garantías reales que otorgue dicha persona;
 
-Los derechos que de conformidad con lo previsto en la Ley de Hacienda del Estado de Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad del Estado de Querétaro que a continuación se describen, se causarán al 50 por ciento:
+XIX. Los derechos que de conformidad con lo previsto en la Ley de Hacienda del Estado de Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad del Estado de Querétaro que a continuación se describen, se causarán al 50 por ciento:
 
-La inscripción del testimonio público en el que conste la adquisición de inmuebles efectuada por personas morales y personas físicas con actividades empresariales que tengan su domicilio fiscal en el Estado, siempre y cuando dichos inmuebles se destinen a actividades productivas y que con ello se propicie el mantenimiento de empleos.
+a) La inscripción del testimonio público en el que conste la adquisición de inmuebles efectuada por personas morales y personas físicas con actividades empresariales que tengan su domicilio fiscal en el Estado, siempre y cuando dichos inmuebles se destinen a actividades productivas y que con ello se propicie el mantenimiento de empleos.
 
-La inscripción de la escritura pública en la que conste la operación mediante la cual las personas morales y personas físicas con actividades empresariales que tengan su domicilio fiscal en el Estado, adquieran créditos, hipotequen bienes o fusionen predios.
+b) La inscripción de la escritura pública en la que conste la operación mediante la cual las personas morales y personas físicas con actividades empresariales que tengan su domicilio fiscal en el Estado, adquieran créditos, hipotequen bienes o fusionen predios.
 
-La inscripción de las actas de asamblea en las que se realicen aumentos de capital de personas morales que tengan su domicilio fiscal en el Estado;
+c) La inscripción de las actas de asamblea en las que se realicen aumentos de capital de personas morales que tengan su domicilio fiscal en el Estado;
 
-No se causarán los derechos previstos en la Ley de Hacienda del Estado de Querétaro, por los servicios de inscripción que preste el Registro Público de la Propiedad del Estado de Querétaro, respecto de:
+XX. No se causarán los derechos previstos en la Ley de Hacienda del Estado de Querétaro, por los servicios de inscripción que preste el Registro Público de la Propiedad del Estado de Querétaro, respecto de:
 
-El acto en el que conste la reestructuración de los créditos señalados en el artículo 100 de la Ley de Hacienda del Estado de Querétaro, siempre que en los archivos de dicho Registro se encuentre la anotación del crédito inicial.
+a) El acto en el que conste la reestructuración de los créditos señalados en el artículo 100 de la Ley de Hacienda del Estado de Querétaro, siempre que en los archivos de dicho Registro se encuentre la anotación del crédito inicial.
 
-El testimonio en el que conste la adquisición de inmuebles, efectuada por personas morales y personas físicas con actividad empresarial, con excepción de aquellas cuyo fin u objeto social consista en la venta de bienes inmuebles, siempre que los inmuebles adquiridos se destinen para el establecimiento de sus instalaciones operativas o administrativas y propicien con ello la generación de empleos.
+b) El testimonio en el que conste la adquisición de inmuebles, efectuada por personas morales y personas físicas con actividad empresarial, con excepción de aquellas cuyo fin u objeto social consista en la venta de bienes inmuebles, siempre que los inmuebles adquiridos se destinen para el establecimiento de sus instalaciones operativas o administrativas y propicien con ello la generación de empleos.
 
-El testimonio en el que conste la adquisición de negociaciones en operación, por parte de personas morales y personas físicas con actividad empresarial, siempre que con ello se propicie el mantenimiento de empleos.
+c) El testimonio en el que conste la adquisición de negociaciones en operación, por parte de personas morales y personas físicas con actividad empresarial, siempre que con ello se propicie el mantenimiento de empleos.
 
-La inscripción de la cancelación de licencia de ejecución de obras de urbanización y la cancelación de autorización para venta de lotes.
+d) La inscripción de la cancelación de licencia de ejecución de obras de urbanización y la cancelación de autorización para venta de lotes.
 
-La inscripción de los actos provenientes de los Programas de Regularización, siempre y cuando se presenten mediante oficio de petición de la autoridad que regularizó;
+e) La inscripción de los actos provenientes de los Programas de Regularización, siempre y cuando se presenten mediante oficio de petición de la autoridad que regularizó;
 
-Las personas adultas mayores, los jubilados o pensionados y las personas con alguna discapacidad física que presenten la constancia correspondiente emitida por el Sistema Estatal para el Desarrollo Integral de la Familia, estarán exceptuadas del pago de los derechos relativos a la expedición de la constancia única de propiedad por parte del Registro Público de la Propiedad del Estado de Querétaro para efectos de obtener los beneficios previstos en las leyes municipales en materia del Impuesto Predial;
+XXI. Las personas adultas mayores, los jubilados o pensionados y las personas con alguna discapacidad física que presenten la constancia correspondiente emitida por el Sistema Estatal para el Desarrollo Integral de la Familia, estarán exceptuadas del pago de los derechos relativos a la expedición de la constancia única de propiedad por parte del Registro Público de la Propiedad del Estado de Querétaro para efectos de obtener los beneficios previstos en las leyes municipales en materia del Impuesto Predial;
 
-Los recursos derivados de aprovechamientos relativos al concepto de multas y sanciones, por incumplimiento a las disposiciones en materia de verificación vehicular, se destinarán al Fondo para la Protección Ambiental y el Desarrollo Sustentable en Querétaro, a que se refiere el Código Ambiental del Estado de Querétaro y los Programas que se financien con dicho Fondo;
+XXII. Los recursos derivados de aprovechamientos relativos al concepto de multas y sanciones, por incumplimiento a las disposiciones en materia de verificación vehicular, se destinarán al Fondo para la Protección Ambiental y el Desarrollo Sustentable en Querétaro, a que se refiere el Código Ambiental del Estado de Querétaro y los Programas que se financien con dicho Fondo;
 
-Se autoriza a la Secretaría de Seguridad Ciudadana para la creación de Programas Estatales para la aplicación de un factor de reducción de hasta el setenta y cinco por ciento del cobro por concepto de los derechos que, de conformidad con lo previsto en el Capítulo Décimo Primero del Título Cuarto de la Ley de Hacienda del Estado de Querétaro, deban pagarse por los servicios que preste la citada dependencia, previa validación de la Secretaría de Finanzas;
+XXIII. Se autoriza a la Secretaría de Seguridad Ciudadana para la creación de Programas Estatales para la aplicación de un factor de reducción de hasta el setenta y cinco por ciento del cobro por concepto de los derechos que, de conformidad con lo previsto en el Capítulo Décimo Primero del Título Cuarto de la Ley de Hacienda del Estado de Querétaro, deban pagarse por los servicios que preste la citada dependencia, previa validación de la Secretaría de Finanzas;
 
-La Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro realizará las acciones administrativas conducentes para efecto de elaborar los formatos institucionales a través de los cuales los sujetos obligados enterarán los impuestos previstos en los Capítulos Sexto y Sexto Bis del Título Tercero de la Ley de Hacienda del Estado de Querétaro;
+XXIV. La Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro realizará las acciones administrativas conducentes para efecto de elaborar los formatos institucionales a través de los cuales los sujetos obligados enterarán los impuestos previstos en los Capítulos Sexto y Sexto Bis del Título Tercero de la Ley de Hacienda del Estado de Querétaro;
 
-Se faculta al Titular de la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro para que, en el ejercicio de sus facultades, expida los acuerdos administrativos necesarios para el manejo de los asuntos financieros y tributarios del Estado.
+XXV. Se faculta al Titular de la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro para que, en el ejercicio de sus facultades, expida los acuerdos administrativos necesarios para el manejo de los asuntos financieros y tributarios del Estado.
 
 Asimismo, estará facultado para expedir aquellos que autoricen los estímulos fiscales a través de disposiciones y procesos relativos a los numerales 70 al 73 de la Ley de Hacienda del Estado de Querétaro que tengan por objeto establecer los mecanismos para optimizar la recaudación estatal.
 
 Para el ejercicio fiscal 2023, se autoriza a la Secretaría de Finanzas del Poder Ejecutivo para que por su conducto autorice los esquemas necesarios a efecto de otorgar estímulos fiscales directos respecto al capítulo noveno del Título Tercero de la Ley de Hacienda del Estado de Querétaro;
 
-Se faculta a las autoridades fiscales para emitir y autorizar programas estatales vinculados al Plan Estatal de Desarrollo Querétaro 2021-2027, de beneficios fiscales por declaración oportuna respecto al Capitulo Noveno del Título Tercero de la Ley de Hacienda del Estado de Querétaro para el ejercicio fiscal 2023;
+XXVI. Se faculta a las autoridades fiscales para emitir y autorizar programas estatales vinculados al Plan Estatal de Desarrollo Querétaro 2021-2027, de beneficios fiscales por declaración oportuna respecto al Capitulo Noveno del Título Tercero de la Ley de Hacienda del Estado de Querétaro para el ejercicio fiscal 2023;
 
-Los contribuyentes de los impuestos establecidos en las Secciones II, III y IV del Capítulo Noveno del Título Tercero de la Ley de Hacienda del Estado de Querétaro, podrán reducir de la base gravable, las toneladas o su correspondiente conversión, que se certifiquen mediante los sellos de bajas de emisiones otorgados y transferidos a través del mecanismo establecido por la Secretaría de Desarrollo Sustentable, relativos a la compensación de emisiones de gases de efecto invernadero a la atmósfera y la absorción de bióxido de carbono por actividades de conservación de zonas forestales, energía, ganadería sustentable y reducción de emisiones en el manejo de residuos, en términos de lo previsto en la Ley de Cambio Climático para el Estado de Querétaro;
+XXVII. Los contribuyentes de los impuestos establecidos en las Secciones II, III y IV del Capítulo Noveno del Título Tercero de la Ley de Hacienda del Estado de Querétaro, podrán reducir de la base gravable, las toneladas o su correspondiente conversión, que se certifiquen mediante los sellos de bajas de emisiones otorgados y transferidos a través del mecanismo establecido por la Secretaría de Desarrollo Sustentable, relativos a la compensación de emisiones de gases de efecto invernadero a la atmósfera y la absorción de bióxido de carbono por actividades de conservación de zonas forestales, energía, ganadería sustentable y reducción de emisiones en el manejo de residuos, en términos de lo previsto en la Ley de Cambio Climático para el Estado de Querétaro;
 
-Los recursos obtenidos en términos de lo previsto en el Capítulo Noveno del Título Tercero de la Ley de Hacienda del Estado de Querétaro, serán destinados principalmente a obras de infraestructura en el Estado, así como para proyectos ambientales;
+XXVIII. Los recursos obtenidos en términos de lo previsto en el Capítulo Noveno del Título Tercero de la Ley de Hacienda del Estado de Querétaro, serán destinados principalmente a obras de infraestructura en el Estado, así como para proyectos ambientales;
 
-Se autoriza a la Secretaria de Finanzas del Poder Ejecutivo del Estado de Querétaro, para la aplicación de estímulos fiscales de hasta el veinte por ciento por concepto del impuesto por remediación ambiental en la extracción de materiales, establecido en el artículo 83 BIS-5 de la Ley de Hacienda del Estado de Querétaro, en términos de los lineamientos que para tal efecto se emitan.
+XXIX. Se autoriza a la Secretaria de Finanzas del Poder Ejecutivo del Estado de Querétaro, para la aplicación de estímulos fiscales de hasta el veinte por ciento por concepto del impuesto por remediación ambiental en la extracción de materiales, establecido en el artículo 83 BIS-5 de la Ley de Hacienda del Estado de Querétaro, en términos de los lineamientos que para tal efecto se emitan.
 
-En el caso de los derechos que se causen en términos de la Ley de Hacienda del Estado de Querétaro, se utilizará la Unidad de Medida y Actualización para su determinación y cálculo, de conformidad con lo establecido en la Ley de la Unidad de Medida y Actualización del Estado de Querétaro y demás disposiciones que al efecto resulten aplicables.
+XXX. En el caso de los derechos que se causen en términos de la Ley de Hacienda del Estado de Querétaro, se utilizará la Unidad de Medida y Actualización para su determinación y cálculo, de conformidad con lo establecido en la Ley de la Unidad de Medida y Actualización del Estado de Querétaro y demás disposiciones que al efecto resulten aplicables.
 
 Así mismo, en términos del numeral 170 de la Ley de Hacienda del Estado de Querétaro se fijan los derechos en pesos, ya que se hace más dinámico el cobro de los mismos;
 
-Los aprovechamientos generados por la Secretaría de Seguridad Ciudadana por las infracciones establecidas en el artículo 48 del Reglamento de la Ley de Tránsito para el Estado de Querétaro, serán destinados preferentemente a proyectos y programas de Seguridad, de conformidad a lo establecido en el Plan Estatal de Desarrollo Querétaro 2021-2027;
+XXXI. Los aprovechamientos generados por la Secretaría de Seguridad Ciudadana por las infracciones establecidas en el artículo 48 del Reglamento de la Ley de Tránsito para el Estado de Querétaro, serán destinados preferentemente a proyectos y programas de Seguridad, de conformidad a lo establecido en el Plan Estatal de Desarrollo Querétaro 2021-2027;
 
-Para los Asentamientos en proceso de regularización con la Comisión de Regularización de la Tenencia de la Tierra (CORETT), actualmente Instituto Nacional del Suelo Sustentable (INSUS), con el Instituto de la Vivienda del Estado de Querétaro (IVEQ) o la Secretaría de Desarrollo Social del Estado de Querétaro (SEDESOQ), o cualquier otro programa de regularización del Estado o de los Municipios en dicha materia podrán contar con estímulos fiscales previa validación de la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro.
+XXXII. Para los Asentamientos en proceso de regularización con la Comisión de Regularización de la Tenencia de la Tierra (CORETT), actualmente Instituto Nacional del Suelo Sustentable (INSUS), con el Instituto de la Vivienda del Estado de Querétaro (IVEQ) o la Secretaría de Desarrollo Social del Estado de Querétaro (SEDESOQ), o cualquier otro programa de regularización del Estado o de los Municipios en dicha materia podrán contar con estímulos fiscales previa validación de la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro.
 
 **Artículo DECIMO.**
 

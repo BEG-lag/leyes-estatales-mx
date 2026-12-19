@@ -28,21 +28,21 @@ La presente Ley es de orden público y de observancia general en el Estado de Si
 
 Son objetivos de esta Ley:
 
-Establecer la política estatal de movilidad y seguridad vial, bajo un enfoque sistémico y de sistemas seguros, a través del Sistema Estatal de Movilidad y Seguridad Vial y la información proporcionada por el Sistema de Información Territorial y Urbano para priorizar el desplazamiento de las personas, particularmente de los grupos en situación de vulnerabilidad, así como bienes y mercancías, con base en la jerarquía de la movilidad señalada en la Ley General, que disminuya los impactos negativos sociales, de desigualdad, económicos, a la salud, y al medio ambiente, con el fin de reducir muertes y lesiones graves ocasionadas por siniestros viales, para lo cual se debe preservar el orden y seguridad vial;
+I. Establecer la política estatal de movilidad y seguridad vial, bajo un enfoque sistémico y de sistemas seguros, a través del Sistema Estatal de Movilidad y Seguridad Vial y la información proporcionada por el Sistema de Información Territorial y Urbano para priorizar el desplazamiento de las personas, particularmente de los grupos en situación de vulnerabilidad, así como bienes y mercancías, con base en la jerarquía de la movilidad señalada en la Ley General, que disminuya los impactos negativos sociales, de desigualdad, económicos, a la salud, y al medio ambiente, con el fin de reducir muertes y lesiones graves ocasionadas por siniestros viales, para lo cual se debe preservar el orden y seguridad vial;
 
-Definir mecanismos de coordinación de las autoridades del Estado, los Municipios y la sociedad en materia de movilidad y seguridad vial;
+II. Definir mecanismos de coordinación de las autoridades del Estado, los Municipios y la sociedad en materia de movilidad y seguridad vial;
 
-Establecer la concurrencia entre el Estado y los Municipios, en el ámbito de sus respectivas competencias, en materia de movilidad y seguridad vial, así como los mecanismos para su debida coordinación;
+III. Establecer la concurrencia entre el Estado y los Municipios, en el ámbito de sus respectivas competencias, en materia de movilidad y seguridad vial, así como los mecanismos para su debida coordinación;
 
-Determinar mecanismos y acciones que promuevan y fomenten la sensibilización, la formación y la cultura de la movilidad y seguridad vial, que permitan el ejercicio pleno de este derecho;
+IV. Determinar mecanismos y acciones que promuevan y fomenten la sensibilización, la formación y la cultura de la movilidad y seguridad vial, que permitan el ejercicio pleno de este derecho;
 
-Vincular la política estatal de movilidad y seguridad vial, con un enfoque integral de la política de ordenamiento territorial y desarrollo urbano y de manera transversal con las políticas sectoriales aplicables;
+V. Vincular la política estatal de movilidad y seguridad vial, con un enfoque integral de la política de ordenamiento territorial y desarrollo urbano y de manera transversal con las políticas sectoriales aplicables;
 
-Establecer las bases para priorizar los modos de transporte de personas, bienes y mercancías, con menor costo ambiental y social, la movilidad no motorizada, vehículos no contaminantes y la intermodalidad;
+VI. Establecer las bases para priorizar los modos de transporte de personas, bienes y mercancías, con menor costo ambiental y social, la movilidad no motorizada, vehículos no contaminantes y la intermodalidad;
 
-Establecer los mecanismos y acciones para la gestión de factores de riesgo que permitan reducir las muertes y lesiones graves ocasionadas por siniestros viales, así como salvaguardar la vida e integridad física de las personas usuarias del sistema de movilidad, bajo un enfoque de sistemas seguros; y
+VII. Establecer los mecanismos y acciones para la gestión de factores de riesgo que permitan reducir las muertes y lesiones graves ocasionadas por siniestros viales, así como salvaguardar la vida e integridad física de las personas usuarias del sistema de movilidad, bajo un enfoque de sistemas seguros; y
 
-Promover la toma de decisiones con base en evidencia científica y territorial en materia de movilidad y seguridad vial.
+VIII. Promover la toma de decisiones con base en evidencia científica y territorial en materia de movilidad y seguridad vial.
 
 ###### Artículo 2.
 
@@ -52,35 +52,35 @@ La movilidad es el derecho de toda persona a trasladarse y a disponer de un sist
 
 El derecho a la movilidad tendrá las siguientes finalidades:
 
-La integridad física y la prevención de lesiones de todas las personas usuarias de las calles y de los sistemas de transporte, en especial de las más vulnerables;
+I. La integridad física y la prevención de lesiones de todas las personas usuarias de las calles y de los sistemas de transporte, en especial de las más vulnerables;
 
-La accesibilidad de todas las personas, en igualdad de condiciones, con dignidad y autonomía a las calles y a los sistemas de transporte; priorizando a los grupos en situación de vulnerabilidad;
+II. La accesibilidad de todas las personas, en igualdad de condiciones, con dignidad y autonomía a las calles y a los sistemas de transporte; priorizando a los grupos en situación de vulnerabilidad;
 
-La movilidad eficiente de personas, bienes y mercancías;
+III. La movilidad eficiente de personas, bienes y mercancías;
 
-La preservación y restauración del equilibrio ecológico ante los efectos del cambio climático;
+IV. La preservación y restauración del equilibrio ecológico ante los efectos del cambio climático;
 
-La calidad de los servicios de transporte y de la infraestructura vial;
+V. La calidad de los servicios de transporte y de la infraestructura vial;
 
-Eliminar factores de exclusión o discriminación al usar los sistemas de movilidad, para que todas las personas gocen y ejerzan sus derechos en igualdad de condiciones;
+VI. Eliminar factores de exclusión o discriminación al usar los sistemas de movilidad, para que todas las personas gocen y ejerzan sus derechos en igualdad de condiciones;
 
-La igualdad de oportunidades en el uso de los sistemas de movilidad;
+VII. La igualdad de oportunidades en el uso de los sistemas de movilidad;
 
-Dotar a todas las localidades del Estado con acceso a camino pavimentado a una distancia no mayor de dos kilómetros; y
+VIII. Dotar a todas las localidades del Estado con acceso a camino pavimentado a una distancia no mayor de dos kilómetros; y
 
-Promover el máximo grado de autonomía de las personas en sus traslados y el uso de los servicios.
+IX. Promover el máximo grado de autonomía de las personas en sus traslados y el uso de los servicios.
 
 Para alcanzar las finalidades del derecho a la movilidad, todas las autoridades en el ámbito de su competencia, deberán tomar en consideración lo siguiente:
 
-Accesibilidad. Garantizar que la movilidad esté al alcance de todas las personas en igualdad de condiciones, sin discriminación de género, edad, discapacidad o condición, a costos accesibles y con información clara y oportuna, priorizando a los grupos en situación de vulnerabilidad, tanto en zonas urbanas como rurales e insulares;
+I. Accesibilidad. Garantizar que la movilidad esté al alcance de todas las personas en igualdad de condiciones, sin discriminación de género, edad, discapacidad o condición, a costos accesibles y con información clara y oportuna, priorizando a los grupos en situación de vulnerabilidad, tanto en zonas urbanas como rurales e insulares;
 
-Eficiencia. Maximizar los desplazamientos ágiles y asequibles, optimizando los recursos ambientales y económicos, y hacer uso de las tecnologías de la información y comunicación disponibles;
+II. Eficiencia. Maximizar los desplazamientos ágiles y asequibles, optimizando los recursos ambientales y económicos, y hacer uso de las tecnologías de la información y comunicación disponibles;
 
-Sostenibilidad. Satisfacer los requerimientos de movilidad procurando los menores impactos negativos en la calidad de vida de las personas, en la sociedad y en el medio ambiente, asegurando las necesidades del presente sin comprometer los derechos de futuras generaciones;
+III. Sostenibilidad. Satisfacer los requerimientos de movilidad procurando los menores impactos negativos en la calidad de vida de las personas, en la sociedad y en el medio ambiente, asegurando las necesidades del presente sin comprometer los derechos de futuras generaciones;
 
-Calidad. Toda persona tiene derecho a buscar y acceder a información sobre el estado del sistema de movilidad, a fin de que pueda planear sus trayectos; calcular los tiempos de recorrido; conocer los horarios de operación del transporte público, la frecuencia de paso, los puntos de abordaje y descenso; evitar la congestión vial, y conocer el estado de funcionamiento del sistema de movilidad, así como la disponibilidad de los servicios auxiliares al transporte; y
+IV. Calidad. Toda persona tiene derecho a buscar y acceder a información sobre el estado del sistema de movilidad, a fin de que pueda planear sus trayectos; calcular los tiempos de recorrido; conocer los horarios de operación del transporte público, la frecuencia de paso, los puntos de abordaje y descenso; evitar la congestión vial, y conocer el estado de funcionamiento del sistema de movilidad, así como la disponibilidad de los servicios auxiliares al transporte; y
 
-Inclusión e igualdad. El sistema de movilidad debe ser igualitario, equitativo e inclusivo, por lo que las autoridades competentes deberán garantizar la equiparación de las oportunidades de la población para alcanzar un efectivo ejercicio de su derecho a la movilidad, independientemente del modo que utilice para trasladarse, poniendo especial énfasis en los grupos en situación de vulnerabilidad por condición física, social, económica, género, edad u otra.
+V. Inclusión e igualdad. El sistema de movilidad debe ser igualitario, equitativo e inclusivo, por lo que las autoridades competentes deberán garantizar la equiparación de las oportunidades de la población para alcanzar un efectivo ejercicio de su derecho a la movilidad, independientemente del modo que utilice para trasladarse, poniendo especial énfasis en los grupos en situación de vulnerabilidad por condición física, social, económica, género, edad u otra.
 
 ###### Artículo 3.
 
@@ -90,47 +90,47 @@ La seguridad vial es el conjunto de medidas, normas, políticas y acciones adopt
 
 Para ello, las autoridades, en el marco de sus respectivas competencias, observarán las siguientes directrices:
 
-Infraestructura segura: Espacios viales predecibles y que reducen o minimizan los errores de las personas usuarias y sus efectos, que se explican por sí mismos, en el sentido de que su diseño fomenta velocidades de viaje seguras y ayuda a evitar errores;
+I. Infraestructura segura: Espacios viales predecibles y que reducen o minimizan los errores de las personas usuarias y sus efectos, que se explican por sí mismos, en el sentido de que su diseño fomenta velocidades de viaje seguras y ayuda a evitar errores;
 
-Velocidades seguras: Velocidades de desplazamiento que se adaptan a la función, nivel de seguridad y condición de cada vía. Las personas conductoras comprenden y cumplen los límites de velocidad y conducen según las condiciones;
+II. Velocidades seguras: Velocidades de desplazamiento que se adaptan a la función, nivel de seguridad y condición de cada vía. Las personas conductoras comprenden y cumplen los límites de velocidad y conducen según las condiciones;
 
-Vehículos seguros: Los que, con sus características, cuentan con aditamentos o dispositivos, que tienen por objeto prevenir colisiones y proteger a las personas usuarias, incluidos pasajeros, personas peatonas, ciclistas, y usuarias de vehículos no motorizados, en caso de ocurrir una colisión;
+III. Vehículos seguros: Los que, con sus características, cuentan con aditamentos o dispositivos, que tienen por objeto prevenir colisiones y proteger a las personas usuarias, incluidos pasajeros, personas peatonas, ciclistas, y usuarias de vehículos no motorizados, en caso de ocurrir una colisión;
 
-Personas usuarias seguras: Personas usuarias que, cumplen con las normas viales, toman medidas para mejorar la seguridad vial y exigen y esperan mejoras en la misma;
+IV. Personas usuarias seguras: Personas usuarias que, cumplen con las normas viales, toman medidas para mejorar la seguridad vial y exigen y esperan mejoras en la misma;
 
-Atención Médica Prehospitalaria: Establecimiento de un sistema de atención médica prehospitalaria y la aplicación de las normas vigentes en la materia, para la atención efectiva y oportuna de las personas lesionadas en sinestros (sic) viales, en términos de las leyes aplicables; y
+V. Atención Médica Prehospitalaria: Establecimiento de un sistema de atención médica prehospitalaria y la aplicación de las normas vigentes en la materia, para la atención efectiva y oportuna de las personas lesionadas en sinestros (sic) viales, en términos de las leyes aplicables; y
 
-Seguimiento, gestión y coordinación: Las autoridades competentes establecerán las estrategias necesarias para el fortalecimiento de la seguridad vial, dándoles seguimiento y evaluación. Asimismo, se coordinarán entre ellas para gestionar de manera eficaz las acciones de prevención, atención durante y posterior a los siniestros viales.
+VI. Seguimiento, gestión y coordinación: Las autoridades competentes establecerán las estrategias necesarias para el fortalecimiento de la seguridad vial, dándoles seguimiento y evaluación. Asimismo, se coordinarán entre ellas para gestionar de manera eficaz las acciones de prevención, atención durante y posterior a los siniestros viales.
 
 ###### Artículo 4.
 
 La presente Ley tiene por finalidad:
 
-Determinar, como sujetos activos de la movilidad a las personas con discapacidad, los peatones, los ciclistas, usuarios de la movilidad no motorizada, los motociclistas, los usuarios y conductores del servicio de transporte público, en sus distintas modalidades previstas en esta Ley, así como a los conductores y pasajeros del transporte privado;
+I. Determinar, como sujetos activos de la movilidad a las personas con discapacidad, los peatones, los ciclistas, usuarios de la movilidad no motorizada, los motociclistas, los usuarios y conductores del servicio de transporte público, en sus distintas modalidades previstas en esta Ley, así como a los conductores y pasajeros del transporte privado;
 
-Establecer las bases para programar, organizar, administrar y controlar la infraestructura con origen y destino para las personas con discapacidad, peatones, movilidad no motorizada y transporte público, infraestructura vial, infraestructura carretera, el equipamiento y la seguridad vial;
+II. Establecer las bases para programar, organizar, administrar y controlar la infraestructura con origen y destino para las personas con discapacidad, peatones, movilidad no motorizada y transporte público, infraestructura vial, infraestructura carretera, el equipamiento y la seguridad vial;
 
-Establecer la coordinación del Estado y los Municipios para integrar y administrar el sistema de vialidad y tránsito, en los términos del Artículo 115 de la Constitución Política de los Estados Unidos Mexicanos;
+III. Establecer la coordinación del Estado y los Municipios para integrar y administrar el sistema de vialidad y tránsito, en los términos del Artículo 115 de la Constitución Política de los Estados Unidos Mexicanos;
 
-Establecer los esquemas de coordinación institucional, así como la delimitación de las atribuciones para el cumplimiento de los objetivos y fines de los programas de fomento a la cultura y educación vial, previstas en esta Ley;
+IV. Establecer los esquemas de coordinación institucional, así como la delimitación de las atribuciones para el cumplimiento de los objetivos y fines de los programas de fomento a la cultura y educación vial, previstas en esta Ley;
 
-Estatuir las bases para la regulación del servicio público de transporte que opere en el Estado, exceptuando el que se dé en las comunicaciones viales de Jurisdicción Federal;
+V. Estatuir las bases para la regulación del servicio público de transporte que opere en el Estado, exceptuando el que se dé en las comunicaciones viales de Jurisdicción Federal;
 
-Establecer la coordinación del Estado y los municipios para la intervención y formulación y aplicación de programas de transporte público de personas cuando afecten el ámbito territorial municipal, en los términos del artículo 115 de la Constitución Política de los Estados Unidos Mexicanos;
+VI. Establecer la coordinación del Estado y los municipios para la intervención y formulación y aplicación de programas de transporte público de personas cuando afecten el ámbito territorial municipal, en los términos del artículo 115 de la Constitución Política de los Estados Unidos Mexicanos;
 
-Determinar la competencia y atribuciones de las autoridades en materia de movilidad, tránsito y transporte para la aplicación de la presente ley;
+VII. Determinar la competencia y atribuciones de las autoridades en materia de movilidad, tránsito y transporte para la aplicación de la presente ley;
 
-Regular las acciones coordinadas que deberán observar los municipios y el Estado en materia de movilidad y transporte conforme a lo dispuesto en la Ley General de Asentamientos, Ley de Ordenamiento y en la presente Ley;
+VIII. Regular las acciones coordinadas que deberán observar los municipios y el Estado en materia de movilidad y transporte conforme a lo dispuesto en la Ley General de Asentamientos, Ley de Ordenamiento y en la presente Ley;
 
-Establecer las bases para regular las políticas y programas para la movilidad en concordancia con la Ley General de Asentamientos y Ley de Ordenamiento;
+IX. Establecer las bases para regular las políticas y programas para la movilidad en concordancia con la Ley General de Asentamientos y Ley de Ordenamiento;
 
-Establecer los criterios para armonizar la movilidad en el estado con el ordenamiento territorial y el desarrollo urbano estatal;
+X. Establecer los criterios para armonizar la movilidad en el estado con el ordenamiento territorial y el desarrollo urbano estatal;
 
-Establecer las bases para garantizar la seguridad vial, teniendo como prioridad la planeación, la prevención, la vigilancia y la capacitación;
+XI. Establecer las bases para garantizar la seguridad vial, teniendo como prioridad la planeación, la prevención, la vigilancia y la capacitación;
 
-Fomentar la cultura vial con participación del sector social, privado y académico; y
+XII. Fomentar la cultura vial con participación del sector social, privado y académico; y
 
-Fijar las infracciones y sanciones a efecto de asegurar su cabal cumplimiento y definir los recursos y procedimientos administrativos.
+XIII. Fijar las infracciones y sanciones a efecto de asegurar su cabal cumplimiento y definir los recursos y procedimientos administrativos.
 
 ###### Artículo 5.
 
@@ -138,23 +138,23 @@ Fijar las infracciones y sanciones a efecto de asegurar su cabal cumplimiento y 
 
 Las medidas que deriven de la presente Ley tendrán como objetivo prioritario la protección de la vida y la integridad física de las personas en sus desplazamientos, el uso o disfrute en las vías públicas, por medio de un enfoque de prevención que disminuya los factores de riesgo y la incidencia de lesiones graves, a través de la generación de sistemas de movilidad seguros, los cuales deben seguir los siguientes criterios:
 
-Las muertes o lesiones graves ocasionadas por un siniestro de tránsito son prevenibles;
+I. Las muertes o lesiones graves ocasionadas por un siniestro de tránsito son prevenibles;
 
-Los sistemas de movilidad y de transporte y la infraestructura vial deberán ser diseñados para tolerar el error humano, para que no se produzcan lesiones graves o muerte, así como reducir los factores de riesgo que atenten contra la integridad y dignidad de los grupos en situación de vulnerabilidad;
+II. Los sistemas de movilidad y de transporte y la infraestructura vial deberán ser diseñados para tolerar el error humano, para que no se produzcan lesiones graves o muerte, así como reducir los factores de riesgo que atenten contra la integridad y dignidad de los grupos en situación de vulnerabilidad;
 
-Las velocidades vehiculares deben mantenerse de acuerdo con los límites establecidos en la presente Ley para reducir muertes y la gravedad de las lesiones;
+III. Las velocidades vehiculares deben mantenerse de acuerdo con los límites establecidos en la presente Ley para reducir muertes y la gravedad de las lesiones;
 
-La integridad física de las personas es responsabilidad compartida de quienes diseñan, construyen, gestionan, operan y usan la red vial y los servicios de transporte;
+IV. La integridad física de las personas es responsabilidad compartida de quienes diseñan, construyen, gestionan, operan y usan la red vial y los servicios de transporte;
 
-Las soluciones cuando se produzca un siniestro de tránsito, deben buscarse en todo el sistema, en lugar de responsabilizar a alguna de las personas usuarias de la vía;
+V. Las soluciones cuando se produzca un siniestro de tránsito, deben buscarse en todo el sistema, en lugar de responsabilizar a alguna de las personas usuarias de la vía;
 
-Los derechos de las víctimas se deberán reconocer y garantizar de conformidad con lo establecido en la Constitución Política de los Estados Unidos Mexicanos, en la Ley General de Víctimas y los Tratados Internacionales de los que el Estado Mexicano sea parte, así como en la Constitución Política del Estado de Sinaloa y la Ley de Atención y Protección a Víctimas del Estado de Sinaloa;
+VI. Los derechos de las víctimas se deberán reconocer y garantizar de conformidad con lo establecido en la Constitución Política de los Estados Unidos Mexicanos, en la Ley General de Víctimas y los Tratados Internacionales de los que el Estado Mexicano sea parte, así como en la Constitución Política del Estado de Sinaloa y la Ley de Atención y Protección a Víctimas del Estado de Sinaloa;
 
-Las decisiones deben ser tomadas conforme las bases de datos e indicadores del Sistema de Información Territorial y Urbano, para lo cual se deben establecer sistemas de seguimiento, información, documentación y control de lo relativo a la seguridad de los sistemas de movilidad;
+VII. Las decisiones deben ser tomadas conforme las bases de datos e indicadores del Sistema de Información Territorial y Urbano, para lo cual se deben establecer sistemas de seguimiento, información, documentación y control de lo relativo a la seguridad de los sistemas de movilidad;
 
-Las acciones de concertación son necesarias entre los sectores público, privado y social con enfoque multisectorial, a través de mecanismos eficientes y transparentes de participación; y
+VIII. Las acciones de concertación son necesarias entre los sectores público, privado y social con enfoque multisectorial, a través de mecanismos eficientes y transparentes de participación; y
 
-El diseño vial y servicio de transporte debe ser modificado o adaptado, incorporando acciones afirmativas sin que se imponga una carga desproporcionada o indebida, a fin de que se garantice la seguridad integral y accesibilidad de los grupos en situación de vulnerabilidad.
+IX. El diseño vial y servicio de transporte debe ser modificado o adaptado, incorporando acciones afirmativas sin que se imponga una carga desproporcionada o indebida, a fin de que se garantice la seguridad integral y accesibilidad de los grupos en situación de vulnerabilidad.
 
 ###### Artículo 6.
 
@@ -162,15 +162,15 @@ El diseño vial y servicio de transporte debe ser modificado o adaptado, incorpo
 
 La planeación, diseño e implementación de las políticas públicas, planes y programas en materia de movilidad deberán favorecer en todo momento a la persona, los grupos en situación de vulnerabilidad y sus necesidades, garantizando la prioridad en el uso y disposición de las vías, de acuerdo con la siguiente jerarquía de la movilidad:
 
-Personas peatonas, con un enfoque equitativo y diferenciado en razón de género, personas con discapacidad y movilidad limitada;
+I. Personas peatonas, con un enfoque equitativo y diferenciado en razón de género, personas con discapacidad y movilidad limitada;
 
-Personas ciclistas y personas usuarias de vehículos no motorizados;
+II. Personas ciclistas y personas usuarias de vehículos no motorizados;
 
-Personas usuarias y prestadoras del servicio de transporte público de pasajeros, con un enfoque equitativo pero diferenciado;
+III. Personas usuarias y prestadoras del servicio de transporte público de pasajeros, con un enfoque equitativo pero diferenciado;
 
-Personas prestadoras de servicios de transporte y distribución de bienes y mercancías; y
+IV. Personas prestadoras de servicios de transporte y distribución de bienes y mercancías; y
 
-Personas usuarias de vehículos motorizados particulares.
+V. Personas usuarias de vehículos motorizados particulares.
 
 Las autoridades estatales y de los ayuntamientos establecerán en sus respectivos reglamentos el uso prioritario de la vía a vehículos que presten servicios de emergencia, cuando la situación así lo requiera.
 
@@ -180,271 +180,271 @@ Las autoridades estatales y de los ayuntamientos establecerán en sus respectivo
 
 Para efectos de esta Ley se entenderá por:
 
-Accesibilidad: Las medidas pertinentes para asegurar el acceso de las personas con discapacidad, en igualdad de condiciones con los demás, al entorno físico, el transporte, la información y las comunicaciones, incluidos los sistemas y las tecnologías de la información, y otros servicios e instalaciones abiertos al público o de uso público, tanto en zonas urbanas como rurales e insulares;
+I. Accesibilidad: Las medidas pertinentes para asegurar el acceso de las personas con discapacidad, en igualdad de condiciones con los demás, al entorno físico, el transporte, la información y las comunicaciones, incluidos los sistemas y las tecnologías de la información, y otros servicios e instalaciones abiertos al público o de uso público, tanto en zonas urbanas como rurales e insulares;
 
-Acciones afirmativas: Políticas, medidas o acciones dirigidas a favorecer a personas o grupos en situación de vulnerabilidad, con el fin de eliminar o reducir las desigualdades y barreras de tipo actitudinal, social, cultural o económico que los afectan;
+II. Acciones afirmativas: Políticas, medidas o acciones dirigidas a favorecer a personas o grupos en situación de vulnerabilidad, con el fin de eliminar o reducir las desigualdades y barreras de tipo actitudinal, social, cultural o económico que los afectan;
 
-Acera o Banqueta: Camino a cada lado de una vialidad, generalmente más elevado que esta, reservado para la circulación exclusiva de las personas con discapacidad, peatones en general y, en su caso, usuarios de la movilidad no motorizada, cuando así se permita;
+III. Acera o Banqueta: Camino a cada lado de una vialidad, generalmente más elevado que esta, reservado para la circulación exclusiva de las personas con discapacidad, peatones en general y, en su caso, usuarios de la movilidad no motorizada, cuando así se permita;
 
-Acotamiento: Faja contigua a la calzada, comprendida entre la orilla y la línea de hombros de la carretera o, en su caso, la guarnición de la banqueta o de la faja separadora;
+IV. Acotamiento: Faja contigua a la calzada, comprendida entre la orilla y la línea de hombros de la carretera o, en su caso, la guarnición de la banqueta o de la faja separadora;
 
-Ajustes Razonables: Modificaciones y adaptaciones necesarias y adecuadas que no impongan una carga desproporcionada o indebida, cuando se requieran en un caso particular, para garantizar a las personas con discapacidad el goce o ejercicio, en igualdad de condiciones con las demás, de todos los derechos humanos y libertades fundamentales;
+V. Ajustes Razonables: Modificaciones y adaptaciones necesarias y adecuadas que no impongan una carga desproporcionada o indebida, cuando se requieran en un caso particular, para garantizar a las personas con discapacidad el goce o ejercicio, en igualdad de condiciones con las demás, de todos los derechos humanos y libertades fundamentales;
 
-Alcoholímetro digital: Basado en un sensor de gas, indica al soplar sobre él, el porcentaje de alcohol en sangre y puede servir a una persona para saber si se está en condiciones de conducir;
+VI. Alcoholímetro digital: Basado en un sensor de gas, indica al soplar sobre él, el porcentaje de alcohol en sangre y puede servir a una persona para saber si se está en condiciones de conducir;
 
-Atención médica prehospitalaria: Es la otorgada a las personas cuya condición clínica considera que pone en peligro la vida, un órgano o su función, con el fin de lograr la limitación del daño y su estabilización orgánico-funcional, desde los primeros auxilios hasta la llegada y entrega a un establecimiento para la atención médica con servicio de urgencia, así como durante el traslado entre diferentes establecimientos a bordo de una ambulancia;
+VII. Atención médica prehospitalaria: Es la otorgada a las personas cuya condición clínica considera que pone en peligro la vida, un órgano o su función, con el fin de lograr la limitación del daño y su estabilización orgánico-funcional, desde los primeros auxilios hasta la llegada y entrega a un establecimiento para la atención médica con servicio de urgencia, así como durante el traslado entre diferentes establecimientos a bordo de una ambulancia;
 
-Auditorías de Seguridad Vial: Metodología aplicable a cualquier infraestructura vial para identificar, reconocer y corregir las deficiencias antes de que ocurran siniestros viales o cuando estos ya están sucediendo. Las auditorías de seguridad vial buscan identificar riesgos de la vía con el fin de emitir recomendaciones que, al materializarse, contribuyan a la reducción de los riesgos;
+VIII. Auditorías de Seguridad Vial: Metodología aplicable a cualquier infraestructura vial para identificar, reconocer y corregir las deficiencias antes de que ocurran siniestros viales o cuando estos ya están sucediendo. Las auditorías de seguridad vial buscan identificar riesgos de la vía con el fin de emitir recomendaciones que, al materializarse, contribuyan a la reducción de los riesgos;
 
-Autobús: Vehículo automotor de seis o más llantas, de estructura integral o convencional con capacidad de veintitrés o más pasajeros sentados;
+IX. Autobús: Vehículo automotor de seis o más llantas, de estructura integral o convencional con capacidad de veintitrés o más pasajeros sentados;
 
-Autoridades: Autoridades de los tres órdenes de gobierno en materia de movilidad, seguridad vial y transporte terrestre;
+X. Autoridades: Autoridades de los tres órdenes de gobierno en materia de movilidad, seguridad vial y transporte terrestre;
 
-Ayudas Técnicas: Dispositivos tecnológicos y materiales que permiten habilitar, rehabilitar o compensar una o más limitaciones funcionales, motrices, sensoriales o intelectuales de las personas con discapacidad;
+XI. Ayudas Técnicas: Dispositivos tecnológicos y materiales que permiten habilitar, rehabilitar o compensar una o más limitaciones funcionales, motrices, sensoriales o intelectuales de las personas con discapacidad;
 
-Bahía: Área destinada para el ascenso y descenso de pasajeros adaptada al margen de la vía pública para mayor seguridad de los usuarios, sin afectar el libre tránsito de los demás vehículos automotores;
+XII. Bahía: Área destinada para el ascenso y descenso de pasajeros adaptada al margen de la vía pública para mayor seguridad de los usuarios, sin afectar el libre tránsito de los demás vehículos automotores;
 
-Bases de Datos sobre Movilidad y Seguridad Vial: Las bases de datos a las que se refiere el artículo 29 de la Ley General de Movilidad y Seguridad Vial;
+XIII. Bases de Datos sobre Movilidad y Seguridad Vial: Las bases de datos a las que se refiere el artículo 29 de la Ley General de Movilidad y Seguridad Vial;
 
-Base de ruta: Lugar de inicio o terminación de una ruta de transporte público colectivo destinado al despacho y estacionamiento temporal de vehículos;
+XIV. Base de ruta: Lugar de inicio o terminación de una ruta de transporte público colectivo destinado al despacho y estacionamiento temporal de vehículos;
 
-Bases de encierro: Lugar destinado para el depósito y guarda de los vehículos destinados a la prestación del servicio de transporte público cuando no se encuentren prestando servicio;
+XV. Bases de encierro: Lugar destinado para el depósito y guarda de los vehículos destinados a la prestación del servicio de transporte público cuando no se encuentren prestando servicio;
 
-Bici-estacionamiento: Espacio físico y/o mobiliario urbano utilizado para sujetar, resguardar y/o custodiar bicicletas;
+XVI. Bici-estacionamiento: Espacio físico y/o mobiliario urbano utilizado para sujetar, resguardar y/o custodiar bicicletas;
 
-Calle completa: Aquella diseñada para facilitar el tránsito seguro de las personas usuarias de las vías, de conformidad con la jerarquía de la movilidad, que propician la convivencia y los desplazamientos accesibles y eficientes. Consideran criterios de diseño universal, la ampliación de banquetas o espacios compartidos de circulación peatonal y vehicular libres de obstáculos, el redimensionamiento de carriles para promover velocidades seguras, carriles exclusivos para el transporte público, infraestructura ciclista y señalética adecuada y visible en todo momento;
+XVII. Calle completa: Aquella diseñada para facilitar el tránsito seguro de las personas usuarias de las vías, de conformidad con la jerarquía de la movilidad, que propician la convivencia y los desplazamientos accesibles y eficientes. Consideran criterios de diseño universal, la ampliación de banquetas o espacios compartidos de circulación peatonal y vehicular libres de obstáculos, el redimensionamiento de carriles para promover velocidades seguras, carriles exclusivos para el transporte público, infraestructura ciclista y señalética adecuada y visible en todo momento;
 
-Carretera: Camino pavimentado o no, utilizado para el tránsito de personas y transporte de bienes en el territorio estatal;
+XVIII. Carretera: Camino pavimentado o no, utilizado para el tránsito de personas y transporte de bienes en el territorio estatal;
 
-Ciclista: Conductor de un vehículo de tracción física a través de pedales y aquellos que conducen bicicletas asistidas por motores eléctricos;
+XIX. Ciclista: Conductor de un vehículo de tracción física a través de pedales y aquellos que conducen bicicletas asistidas por motores eléctricos;
 
-Ciclovía: Espacios destinados al tránsito de vehículos no motorizados, pueden ser de tipo exclusivos o compartidas, siempre con preferencia sobre vehículos motorizado, pueden ser urbanas, interurbanas, recreativas, bidireccionales o unidireccionales;
+XX. Ciclovía: Espacios destinados al tránsito de vehículos no motorizados, pueden ser de tipo exclusivos o compartidas, siempre con preferencia sobre vehículos motorizado, pueden ser urbanas, interurbanas, recreativas, bidireccionales o unidireccionales;
 
-Comisión: Comisión de Financiamiento para la Movilidad;
+XXI. Comisión: Comisión de Financiamiento para la Movilidad;
 
-Comité: Comité Resolutivo;
+XXII. Comité: Comité Resolutivo;
 
-Comité Técnico: Comité Técnico de Operación y Control del Sistema Integrado de Transporte Público;
+XXIII. Comité Técnico: Comité Técnico de Operación y Control del Sistema Integrado de Transporte Público;
 
-Concesión: Acto jurídico-administrativo por medio del cual el Ejecutivo del Estado a través del titular de la Secretaría General de Gobierno otorga la autorización de servicio público de transporte;
+XXIV. Concesión: Acto jurídico-administrativo por medio del cual el Ejecutivo del Estado a través del titular de la Secretaría General de Gobierno otorga la autorización de servicio público de transporte;
 
-Concesionario: El titular de una concesión;
+XXV. Concesionario: El titular de una concesión;
 
-Consejo: Consejo de Movilidad;
+XXVI. Consejo: Consejo de Movilidad;
 
-Contraprestación: Es el pago o prestación en dinero que realiza el contratante de un servicio de transporte de carga, en diferentes modalidades, en los centros poblados y en los caminos de jurisdicción estatal, misma que será acordada mediante contrato por escrito celebrado entre el concesionario y el solicitante del servicio;
+XXVII. Contraprestación: Es el pago o prestación en dinero que realiza el contratante de un servicio de transporte de carga, en diferentes modalidades, en los centros poblados y en los caminos de jurisdicción estatal, misma que será acordada mediante contrato por escrito celebrado entre el concesionario y el solicitante del servicio;
 
-Convocatoria: Instrumento mediante el cual la Secretaría General de Gobierno establece las bases y lineamientos para participar en el proceso de otorgamiento de permisos del transporte de carga;
+XXVIII. Convocatoria: Instrumento mediante el cual la Secretaría General de Gobierno establece las bases y lineamientos para participar en el proceso de otorgamiento de permisos del transporte de carga;
 
-Dependencia municipal de tránsito: Dependencia o entidad de la Administración Pública Municipal que realiza las funciones de tránsito, fomentar la movilidad sustentable, gestionar el desarrollo del servicio de transporte público a que refiere este ordenamiento;
+XXIX. Dependencia municipal de tránsito: Dependencia o entidad de la Administración Pública Municipal que realiza las funciones de tránsito, fomentar la movilidad sustentable, gestionar el desarrollo del servicio de transporte público a que refiere este ordenamiento;
 
-Desplazamientos: Recorrido de una persona asociado a un origen y un destino preestablecidos con un propósito determinado en cualquier modo de movilidad;
+XXX. Desplazamientos: Recorrido de una persona asociado a un origen y un destino preestablecidos con un propósito determinado en cualquier modo de movilidad;
 
-Dictamen de Congruencia de Programas: La resolución expedida por la Secretaría de Bienestar y Desarrollo Sustentable donde se establecen los argumentos técnicos para asegurar la congruencia de los programas de movilidad con su inmediato superior de conformidad con el orden jerárquico establecido en la presente Ley;
+XXXI. Dictamen de Congruencia de Programas: La resolución expedida por la Secretaría de Bienestar y Desarrollo Sustentable donde se establecen los argumentos técnicos para asegurar la congruencia de los programas de movilidad con su inmediato superior de conformidad con el orden jerárquico establecido en la presente Ley;
 
-Discriminación por motivos de discapacidad: Se entenderá cualquier distinción, exclusión o restricción por motivos de discapacidad que tenga el propósito o el efecto de obstaculizar, menoscabar o dejar sin efecto el reconocimiento, goce o ejercicio, en igualdad de condiciones, de todos los derechos humanos y libertades fundamentales en los ámbitos político, económico, social, cultural, civil o de otro tipo. Incluye todas las formas de discriminación, entre ellas, la denegación de ajustes razonables;
+XXXII. Discriminación por motivos de discapacidad: Se entenderá cualquier distinción, exclusión o restricción por motivos de discapacidad que tenga el propósito o el efecto de obstaculizar, menoscabar o dejar sin efecto el reconocimiento, goce o ejercicio, en igualdad de condiciones, de todos los derechos humanos y libertades fundamentales en los ámbitos político, económico, social, cultural, civil o de otro tipo. Incluye todas las formas de discriminación, entre ellas, la denegación de ajustes razonables;
 
-Diseño Universal: Se entenderá el diseño de productos, entornos, programas y servicios en materia de movilidad y seguridad vial, que puedan utilizar todas las personas, en la mayor medida posible, sin necesidad de adaptación ni diseño especializado. El diseño universal no excluirá las ayudas técnicas para grupos particulares de personas con discapacidad cuando se necesiten;
+XXXIII. Diseño Universal: Se entenderá el diseño de productos, entornos, programas y servicios en materia de movilidad y seguridad vial, que puedan utilizar todas las personas, en la mayor medida posible, sin necesidad de adaptación ni diseño especializado. El diseño universal no excluirá las ayudas técnicas para grupos particulares de personas con discapacidad cuando se necesiten;
 
-Dispositivo de Seguridad: Aditamento, sistema o mecanismo dispuesto para las personas en favor de la seguridad de la vida, la salud y la integridad durante sus traslados;
+XXXIV. Dispositivo de Seguridad: Aditamento, sistema o mecanismo dispuesto para las personas en favor de la seguridad de la vida, la salud y la integridad durante sus traslados;
 
-Dispositivos de control del tránsito: Conjunto de señales, marcas, dispositivos diversos y demás elementos que se colocan en las vías con el objeto de prevenir, regular y guiar la circulación de personas peatonas y vehículos que cumplan con el criterio de diseño universal, garantizando su adecuada visibilidad en todo momento;
+XXXV. Dispositivos de control del tránsito: Conjunto de señales, marcas, dispositivos diversos y demás elementos que se colocan en las vías con el objeto de prevenir, regular y guiar la circulación de personas peatonas y vehículos que cumplan con el criterio de diseño universal, garantizando su adecuada visibilidad en todo momento;
 
-Dispositivos de seguridad vehicular: Autopartes, partes, sistemas, diseños y mecanismos en un vehículo dispuesto para producir una acción de protección en favor de la seguridad, la vida, la salud e integridad de las personas usuarias, de conformidad con lo establecido en las Normas Oficiales Mexicanas correspondientes;
+XXXVI. Dispositivos de seguridad vehicular: Autopartes, partes, sistemas, diseños y mecanismos en un vehículo dispuesto para producir una acción de protección en favor de la seguridad, la vida, la salud e integridad de las personas usuarias, de conformidad con lo establecido en las Normas Oficiales Mexicanas correspondientes;
 
-Educación Vial: Actividad cuya finalidad es promover una cultura vial en la población, dirigida a todas las personas usuarias de la vía, con el objetivo de generar cambios en los patrones de comportamiento social;
+XXXVII. Educación Vial: Actividad cuya finalidad es promover una cultura vial en la población, dirigida a todas las personas usuarias de la vía, con el objetivo de generar cambios en los patrones de comportamiento social;
 
-Ejecutivo del Estado: el Gobernador Constitucional del Estado de Sinaloa;
+XXXVIII. Ejecutivo del Estado: el Gobernador Constitucional del Estado de Sinaloa;
 
-Enfoque Sistémico: Enfoque que aborda la movilidad en su totalidad e integralidad, en el que interactúan una serie de elementos coordinados e interconectados;
+XXXIX. Enfoque Sistémico: Enfoque que aborda la movilidad en su totalidad e integralidad, en el que interactúan una serie de elementos coordinados e interconectados;
 
-Enrolamiento: Es el acuerdo entre concesionarios mediante el cual se establece y regula la alternancia de vehículos amparados por una concesión para operar entre las respectivas rutas concesionadas, sin incrementar el número de vehículos autorizados;
+XL. Enrolamiento: Es el acuerdo entre concesionarios mediante el cual se establece y regula la alternancia de vehículos amparados por una concesión para operar entre las respectivas rutas concesionadas, sin incrementar el número de vehículos autorizados;
 
-Especificaciones Técnicas: Parámetros a los que se encuentra sujeto el diseño, funcionalidad y uso tanto de las vías como de los modos de transporte, con el objeto de garantizar la seguridad, salud e integridad de las personas usuarias y la prevención del riesgo, considerando las necesidades diferenciadas de los grupos en situación de vulnerabilidad;
+XLI. Especificaciones Técnicas: Parámetros a los que se encuentra sujeto el diseño, funcionalidad y uso tanto de las vías como de los modos de transporte, con el objeto de garantizar la seguridad, salud e integridad de las personas usuarias y la prevención del riesgo, considerando las necesidades diferenciadas de los grupos en situación de vulnerabilidad;
 
-Estacionamiento: Espacio físico o lugar utilizado para detener, custodiar y/o guardar un vehículo por tiempo determinado;
+XLII. Estacionamiento: Espacio físico o lugar utilizado para detener, custodiar y/o guardar un vehículo por tiempo determinado;
 
-Estrategia Nacional de Movilidad y Seguridad Vial: Instrumento rector para la conducción de la Política Nacional de Movilidad y Seguridad Vial, que incluye el conjunto de acciones encaminadas a promover la movilidad y la seguridad vial, para implementarlas a través de la coordinación de los tres órdenes de gobierno;
+XLIII. Estrategia Nacional de Movilidad y Seguridad Vial: Instrumento rector para la conducción de la Política Nacional de Movilidad y Seguridad Vial, que incluye el conjunto de acciones encaminadas a promover la movilidad y la seguridad vial, para implementarlas a través de la coordinación de los tres órdenes de gobierno;
 
-Estudio de Impacto de Movilidad: El que realizan las autoridades de los tres órdenes de gobierno en el ámbito de sus funciones, con el fin de evitar o reducir los efectos negativos sobre la calidad de vida de la ciudadanía en materia de movilidad y seguridad vial;
+XLIV. Estudio de Impacto de Movilidad: El que realizan las autoridades de los tres órdenes de gobierno en el ámbito de sus funciones, con el fin de evitar o reducir los efectos negativos sobre la calidad de vida de la ciudadanía en materia de movilidad y seguridad vial;
 
-Examen de valoración integral: Conjunto de valoraciones físicas, médicas y evaluación de conocimientos en materia de reglamentos de tránsito, que las autoridades de los tres órdenes de gobierno en el ámbito de sus funciones practican a las personas aspirantes para obtener o renovar una licencia de conducir;
+XLV. Examen de valoración integral: Conjunto de valoraciones físicas, médicas y evaluación de conocimientos en materia de reglamentos de tránsito, que las autoridades de los tres órdenes de gobierno en el ámbito de sus funciones practican a las personas aspirantes para obtener o renovar una licencia de conducir;
 
-Externalidades: Factores que inciden, afectan y son derivados de efectos secundarios que causa la actividad de la movilidad de una persona, en función del medio de transporte por el que se desplace, como emisiones, congestión, siniestros y uso de espacio público;
+XLVI. Externalidades: Factores que inciden, afectan y son derivados de efectos secundarios que causa la actividad de la movilidad de una persona, en función del medio de transporte por el que se desplace, como emisiones, congestión, siniestros y uso de espacio público;
 
-Factor de riesgo: Todo hecho o acción que dificulte la prevención de un siniestro de tránsito, así como la implementación de medidas comprobadas para mitigar dichos riesgos;
+XLVII. Factor de riesgo: Todo hecho o acción que dificulte la prevención de un siniestro de tránsito, así como la implementación de medidas comprobadas para mitigar dichos riesgos;
 
-Gestión de la demanda de movilidad: Conjunto de medidas, programas y estrategias que inciden en la conducta de las personas usuarias a fin de reducir viajes o cambiar el modo de transporte; con el fin de optimizar tiempos en los desplazamientos;
+XLVIII. Gestión de la demanda de movilidad: Conjunto de medidas, programas y estrategias que inciden en la conducta de las personas usuarias a fin de reducir viajes o cambiar el modo de transporte; con el fin de optimizar tiempos en los desplazamientos;
 
-Gestión de la velocidad: Conjunto de medidas integradas que llevan a las personas conductoras a circular a una velocidad segura y, en consecuencia, reducir el número de siniestros de tránsito y las lesiones graves o muertes;
+XLIX. Gestión de la velocidad: Conjunto de medidas integradas que llevan a las personas conductoras a circular a una velocidad segura y, en consecuencia, reducir el número de siniestros de tránsito y las lesiones graves o muertes;
 
-Grupos en situación de vulnerabilidad: Población que enfrenta barreras para ejercer su derecho a la movilidad con seguridad vial como resultado de la desigualdad, como las personas con menores ingresos, indígenas, con discapacidad, en estado de gestación, adultas mayores, comunidad LGBTTTIQ, así como mujeres, niñas, niños y adolescentes, y demás personas que por su condición particular enfrenten algún tipo de exclusión;
+L. Grupos en situación de vulnerabilidad: Población que enfrenta barreras para ejercer su derecho a la movilidad con seguridad vial como resultado de la desigualdad, como las personas con menores ingresos, indígenas, con discapacidad, en estado de gestación, adultas mayores, comunidad LGBTTTIQ, así como mujeres, niñas, niños y adolescentes, y demás personas que por su condición particular enfrenten algún tipo de exclusión;
 
-Impacto de movilidad: Resultado de la evaluación de las posibles influencias o alteraciones sobre los desplazamientos de personas, bienes y mercancías que pudieran afectarse por la realización de obras y actividades privadas y públicas;
+LI. Impacto de movilidad: Resultado de la evaluación de las posibles influencias o alteraciones sobre los desplazamientos de personas, bienes y mercancías que pudieran afectarse por la realización de obras y actividades privadas y públicas;
 
-IMPLAN: El Instituto Municipal de Planeación;
+LII. IMPLAN: El Instituto Municipal de Planeación;
 
-Infraestructura Vial: Son las banquetas, andadores peatonales, ciclovias, calles, carreteras y todo medio público que permitan el desplazamiento de personas y bienes y el funcionamiento de los sistemas de transporte público; se constituyen por el conjunto de elementos con que cuenta la vialidad, que tienen una finalidad de beneficio general, y que contribuyen a su mejor funcionamiento o imagen visual;
+LIII. Infraestructura Vial: Son las banquetas, andadores peatonales, ciclovias, calles, carreteras y todo medio público que permitan el desplazamiento de personas y bienes y el funcionamiento de los sistemas de transporte público; se constituyen por el conjunto de elementos con que cuenta la vialidad, que tienen una finalidad de beneficio general, y que contribuyen a su mejor funcionamiento o imagen visual;
 
-Interseccionalidad: Conjunto de desigualdades múltiples que coinciden o interceptan en una persona o grupo, aumentando su situación desfavorecida, riesgo, exposición o vulnerabilidad al hacer uso de la vía;
+LIV. Interseccionalidad: Conjunto de desigualdades múltiples que coinciden o interceptan en una persona o grupo, aumentando su situación desfavorecida, riesgo, exposición o vulnerabilidad al hacer uso de la vía;
 
-Lengua de Señas Mexicana: Lengua de una comunidad de sordos, que consiste en una serie de signos gestuales articulados con las manos y acompañados de expresiones faciales, mirada intencional y movimiento corporal, dotados de función lingüística, forma parte del patrimonio lingüístico de dicha comunidad y es tan rica y compleja en gramática y vocabulario como cualquier lengua oral;
+LV. Lengua de Señas Mexicana: Lengua de una comunidad de sordos, que consiste en una serie de signos gestuales articulados con las manos y acompañados de expresiones faciales, mirada intencional y movimiento corporal, dotados de función lingüística, forma parte del patrimonio lingüístico de dicha comunidad y es tan rica y compleja en gramática y vocabulario como cualquier lengua oral;
 
-Ley de Ordenamiento: Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de Sinaloa;
+LVI. Ley de Ordenamiento: Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de Sinaloa;
 
-Ley General de Asentamientos: Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano;
+LVII. Ley General de Asentamientos: Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano;
 
-Ley General: Ley General de Movilidad y Seguridad Vial;
+LVIII. Ley General: Ley General de Movilidad y Seguridad Vial;
 
-Ley: Ley de Movilidad Sustentable y Seguridad Vial del Estado de Sinaloa;
+LIX. Ley: Ley de Movilidad Sustentable y Seguridad Vial del Estado de Sinaloa;
 
-Manual de Especificaciones Técnicas: Es el documento emitido por la Secretaría General de Gobierno en el que se establecen las características físicas, de diseño, condiciones mecánicas y de carrocería, colores, letreros, elementos de seguridad y demás aspectos materiales que deben cumplir las unidades destinadas a prestar los servicios de transporte, en sus distintas modalidades;
+LX. Manual de Especificaciones Técnicas: Es el documento emitido por la Secretaría General de Gobierno en el que se establecen las características físicas, de diseño, condiciones mecánicas y de carrocería, colores, letreros, elementos de seguridad y demás aspectos materiales que deben cumplir las unidades destinadas a prestar los servicios de transporte, en sus distintas modalidades;
 
-Motocicleta: Vehículo motorizado de dos o más ruedas utilizado para el transporte de pasajeros o de carga, propulsado por un motor de combustión interna, eléctrico o algún otro tipo de mecanismo que utilice cualquier otro tipo de energía o asistencia que proporcione una potencia continua normal mayor a 1 KW (1.34HP), o cuyo motor de combustión tenga un volumen desplazado mayor a 49 cm cúbicos. Sin ser limitativo sino enunciativo, una motocicleta puede incluir denominaciones de bicimoto, motoneta, motocicleta con sidecar, trimoto y cuatrimoto, con capacidad de operar tanto en carretera como en otras superficies;
+LXI. Motocicleta: Vehículo motorizado de dos o más ruedas utilizado para el transporte de pasajeros o de carga, propulsado por un motor de combustión interna, eléctrico o algún otro tipo de mecanismo que utilice cualquier otro tipo de energía o asistencia que proporcione una potencia continua normal mayor a 1 KW (1.34HP), o cuyo motor de combustión tenga un volumen desplazado mayor a 49 cm cúbicos. Sin ser limitativo sino enunciativo, una motocicleta puede incluir denominaciones de bicimoto, motoneta, motocicleta con sidecar, trimoto y cuatrimoto, con capacidad de operar tanto en carretera como en otras superficies;
 
-Movilidad: El conjunto de desplazamientos de personas, bienes y mercancías, a través de diversos modos, orientado a satisfacer las necesidades de las personas;
+LXII. Movilidad: El conjunto de desplazamientos de personas, bienes y mercancías, a través de diversos modos, orientado a satisfacer las necesidades de las personas;
 
-Movilidad activa o no motorizada: Desplazamiento de personas y bienes que requiere de esfuerzo físico, utilizando ayudas técnicas o mediante el uso de vehículos no motorizados;
+LXIII. Movilidad activa o no motorizada: Desplazamiento de personas y bienes que requiere de esfuerzo físico, utilizando ayudas técnicas o mediante el uso de vehículos no motorizados;
 
-Movilidad del cuidado: Viajes realizados en la consecución de actividades relacionadas con el trabajo no remunerado, de cuidados y el cuidado de las personas que requieren de otra persona para su traslado, dependientes o con necesidades específicas;
+LXIV. Movilidad del cuidado: Viajes realizados en la consecución de actividades relacionadas con el trabajo no remunerado, de cuidados y el cuidado de las personas que requieren de otra persona para su traslado, dependientes o con necesidades específicas;
 
-Movilidad Institucional: Aquella realizada por el sector público y privado o instituciones académicas orientadas a racionalizar el uso del automóvil entre quienes acuden a sus instalaciones, incluyendo sistemas de auto compartido, transporte público privado, fomento al uso de la bicicleta, redistribución de acuerdo a su residencia y todo tipo de innovación en el sector privado encaminada a dichos fines;
+LXV. Movilidad Institucional: Aquella realizada por el sector público y privado o instituciones académicas orientadas a racionalizar el uso del automóvil entre quienes acuden a sus instalaciones, incluyendo sistemas de auto compartido, transporte público privado, fomento al uso de la bicicleta, redistribución de acuerdo a su residencia y todo tipo de innovación en el sector privado encaminada a dichos fines;
 
-Movilidad Urbana Sustentable: Aquellos desplazamientos multimodales, seguros y eficientes que se realizan en condiciones de equidad, tanto en las vialidades como en el espacio público de un área urbana consolidada, que reducen las emisiones de gases efecto invernadero y facilita la adaptación de los habitantes ante el cambio climático;
+LXVI. Movilidad Urbana Sustentable: Aquellos desplazamientos multimodales, seguros y eficientes que se realizan en condiciones de equidad, tanto en las vialidades como en el espacio público de un área urbana consolidada, que reducen las emisiones de gases efecto invernadero y facilita la adaptación de los habitantes ante el cambio climático;
 
-Parada: Zona de detención de los vehículos colocada a una distancia establecida una de otra, en las que se permiten las maniobras de ascenso-descenso de usuarios del transporte público colectivo, mismas que estarán señalizadas y georeferenciadas (sic) para facilitar su localización por el usuario;
+LXVII. Parada: Zona de detención de los vehículos colocada a una distancia establecida una de otra, en las que se permiten las maniobras de ascenso-descenso de usuarios del transporte público colectivo, mismas que estarán señalizadas y georeferenciadas (sic) para facilitar su localización por el usuario;
 
-Parque vehicular: Conjunto de unidades vehiculares destinadas a la operación de servicios de transporte;
+LXVIII. Parque vehicular: Conjunto de unidades vehiculares destinadas a la operación de servicios de transporte;
 
-Perro de asistencia: Son aquellos que han sido certificados para el acompañamiento, conducción y auxilio de personas con discapacidad;
+LXIX. Perro de asistencia: Son aquellos que han sido certificados para el acompañamiento, conducción y auxilio de personas con discapacidad;
 
-Persona peatona: Persona que transita por la vía a pie o que por su condición de discapacidad o de movilidad limitada utilizan ayudas técnicas para desplazarse; incluye menores de doce años a bordo de un vehículo no motorizado;
+LXX. Persona peatona: Persona que transita por la vía a pie o que por su condición de discapacidad o de movilidad limitada utilizan ayudas técnicas para desplazarse; incluye menores de doce años a bordo de un vehículo no motorizado;
 
-Persona permisionaria: Persona física o moral autorizada por la Secretaría General de Gobierno para prestar servicios de autotransporte de carga y personas, o para operar o explotar servicios auxiliares, en las vías generales de comunicación, que para el cumplimiento de sus fines transita en vialidades de jurisdicción estatal o municipal;
+LXXI. Persona permisionaria: Persona física o moral autorizada por la Secretaría General de Gobierno para prestar servicios de autotransporte de carga y personas, o para operar o explotar servicios auxiliares, en las vías generales de comunicación, que para el cumplimiento de sus fines transita en vialidades de jurisdicción estatal o municipal;
 
-Personas con discapacidad: Personas a las que hace referencia la fracción XXVII del artículo 2 de Ley General para la Inclusión de las Personas con Discapacidad;
+LXXII. Personas con discapacidad: Personas a las que hace referencia la fracción XXVII del artículo 2 de Ley General para la Inclusión de las Personas con Discapacidad;
 
-Persona con movilidad limitada: Toda persona cuya movilidad se ha reducido por motivos de edad, embarazo y alguna otra situación que, sin ser una discapacidad, requiere una atención adecuada y la adaptación a sus necesidades particulares en el servicio;
+LXXIII. Persona con movilidad limitada: Toda persona cuya movilidad se ha reducido por motivos de edad, embarazo y alguna otra situación que, sin ser una discapacidad, requiere una atención adecuada y la adaptación a sus necesidades particulares en el servicio;
 
-Personas usuarias vulnerables: Niñas y niños menores de doce años, personas adultas mayores y personas con movilidad limitada usuarias de vehículos de dos y tres ruedas;
+LXXIV. Personas usuarias vulnerables: Niñas y niños menores de doce años, personas adultas mayores y personas con movilidad limitada usuarias de vehículos de dos y tres ruedas;
 
-Permiso: Acto jurídico administrativo en virtud del cual la Secretaría General de Gobierno otorga a una persona física o moral la autorización para operar la unidad que prestará el servicio público de transporte;
+LXXV. Permiso: Acto jurídico administrativo en virtud del cual la Secretaría General de Gobierno otorga a una persona física o moral la autorización para operar la unidad que prestará el servicio público de transporte;
 
-Permiso de ruta: Autorización que se otorga para la explotación de un itinerario determinado, con vehículos y conductores especialmente capacitados y autorizados para ello;
+LXXVI. Permiso de ruta: Autorización que se otorga para la explotación de un itinerario determinado, con vehículos y conductores especialmente capacitados y autorizados para ello;
 
-Permiso eventual: Autorización temporal que la Secretaría General de Gobierno otorga a una persona física o jurídica colectiva para satisfacer una necesidad inmediata o emergente de servicio de transporte público en cualquiera de las modalidades;
+LXXVII. Permiso eventual: Autorización temporal que la Secretaría General de Gobierno otorga a una persona física o jurídica colectiva para satisfacer una necesidad inmediata o emergente de servicio de transporte público en cualquiera de las modalidades;
 
-Permiso particular: Autorización sujeta a una vigencia, que expide la Secretaría General de Gobierno a una persona o empresa, para satisfacer necesidades propias de movilización de sus bienes o sus trabajadores;
+LXXVIII. Permiso particular: Autorización sujeta a una vigencia, que expide la Secretaría General de Gobierno a una persona o empresa, para satisfacer necesidades propias de movilización de sus bienes o sus trabajadores;
 
-PIMUS: Planes Integrales de Movilidad Urbana Sustentable;
+LXXIX. PIMUS: Planes Integrales de Movilidad Urbana Sustentable;
 
-Plan de Operación del Servicio: Las especificaciones técnicas que determina la Secretaría General de Gobierno estableciendo la cantidad de vehículos, número de despachos, horario para cada uno, en una ruta de transporte de pasajeros, para operar la ruta correspondiente;
+LXXX. Plan de Operación del Servicio: Las especificaciones técnicas que determina la Secretaría General de Gobierno estableciendo la cantidad de vehículos, número de despachos, horario para cada uno, en una ruta de transporte de pasajeros, para operar la ruta correspondiente;
 
-Programa Estatal: El Programa Estatal de Movilidad y Seguridad Vial del Estado de Sinaloa;
+LXXXI. Programa Estatal: El Programa Estatal de Movilidad y Seguridad Vial del Estado de Sinaloa;
 
-Programa Sectorial: El Programa Sectorial de Movilidad y Seguridad Vial Municipal;
+LXXXII. Programa Sectorial: El Programa Sectorial de Movilidad y Seguridad Vial Municipal;
 
-Proximidad: Circunstancias que permiten a las personas usuarias desplazarse con facilidad a sus destinos;
+LXXXIII. Proximidad: Circunstancias que permiten a las personas usuarias desplazarse con facilidad a sus destinos;
 
-Registro: Los Registros Estatal de Vehículos de Transporte Público y Privado y de Conductores y demás elementos registrales que se mencionan en la presente Ley;
+LXXXIV. Registro: Los Registros Estatal de Vehículos de Transporte Público y Privado y de Conductores y demás elementos registrales que se mencionan en la presente Ley;
 
-Reglamento: El Reglamento de la Ley de Movilidad Sustentable y Seguridad Vial del Estado de Sinaloa;
+LXXXV. Reglamento: El Reglamento de la Ley de Movilidad Sustentable y Seguridad Vial del Estado de Sinaloa;
 
-Ruta: Recorrido que un vehículo destinado al servicio de transporte público colectivo, debe realizar, en las calles de los centros poblados o en las vías de comunicación dentro del territorio del Estado, entre los puntos extremos e intermedios que se hayan fijado en la concesión o permiso;
+LXXXVI. Ruta: Recorrido que un vehículo destinado al servicio de transporte público colectivo, debe realizar, en las calles de los centros poblados o en las vías de comunicación dentro del territorio del Estado, entre los puntos extremos e intermedios que se hayan fijado en la concesión o permiso;
 
-Ruta Única: Aquella que se concesiona por la Secretaría General de Gobierno, previo estudio técnico que determine que dos o más rutas, concurren en un mismo tramo y que resulte inviable mantener la rentabilidad del servicio de las rutas preexistentes;
+LXXXVII. Ruta Única: Aquella que se concesiona por la Secretaría General de Gobierno, previo estudio técnico que determine que dos o más rutas, concurren en un mismo tramo y que resulte inviable mantener la rentabilidad del servicio de las rutas preexistentes;
 
-Ruta Convencional: Ruta que no forma parte del Sistema Integrado de Transporte Público;
+LXXXVIII. Ruta Convencional: Ruta que no forma parte del Sistema Integrado de Transporte Público;
 
-SAF: Secretaría de Administración y Finanzas;
+LXXXIX. SAF: Secretaría de Administración y Finanzas;
 
-SGG: Secretaría General de Gobierno;
+XC. SGG: Secretaría General de Gobierno;
 
-SEBIDES: Secretaría de Bienestar y Desarrollo Sustentable;
+XCI. SEBIDES: Secretaría de Bienestar y Desarrollo Sustentable;
 
-Seguridad Vehicular: Medidas enfocadas en el desempeño y protección que brinda un vehículo motorizado a las personas pasajeras y usuarias de la vía contra el riesgo de muerte o lesiones graves en caso de un siniestro de tránsito;
+XCII. Seguridad Vehicular: Medidas enfocadas en el desempeño y protección que brinda un vehículo motorizado a las personas pasajeras y usuarias de la vía contra el riesgo de muerte o lesiones graves en caso de un siniestro de tránsito;
 
-Seguridad vial: Conjunto de políticas y sistemas orientados a controlar los factores de riesgo, con el fin de prevenir y reducir las muertes y lesiones graves ocasionadas por siniestros de tránsito;
+XCIII. Seguridad vial: Conjunto de políticas y sistemas orientados a controlar los factores de riesgo, con el fin de prevenir y reducir las muertes y lesiones graves ocasionadas por siniestros de tránsito;
 
-Sensibilización: Transmisión de información a la población, con el fin de concientizarla sobre el uso de la vía y la problemática que en ella se genera;
+XCIV. Sensibilización: Transmisión de información a la población, con el fin de concientizarla sobre el uso de la vía y la problemática que en ella se genera;
 
-Sensibilización de género: Diseño, instrumentación y ejecución de programas y políticas públicas que atiendan la problemática de las desigualdades e inequidades de género;
+XCV. Sensibilización de género: Diseño, instrumentación y ejecución de programas y políticas públicas que atiendan la problemática de las desigualdades e inequidades de género;
 
-Señales horizontales: Son rayas, marcas, letras que se pintan sobre el pavimento o guarniciones dentro o adyacentes a las vías de circulación, así como los objetos que se colocan sobre la superficie de rodamiento con el fin de regular o canalizar el tránsito e indicar la presencia de obstáculos;
+XCVI. Señales horizontales: Son rayas, marcas, letras que se pintan sobre el pavimento o guarniciones dentro o adyacentes a las vías de circulación, así como los objetos que se colocan sobre la superficie de rodamiento con el fin de regular o canalizar el tránsito e indicar la presencia de obstáculos;
 
-Señales verticales: Son tableros con símbolos, fijados en postes que tienen por objeto prevenir, regular y guiar a los usuarios de calles y carreteras;
+XCVII. Señales verticales: Son tableros con símbolos, fijados en postes que tienen por objeto prevenir, regular y guiar a los usuarios de calles y carreteras;
 
-Servicio de depósito y guarda de vehículos: Es el destinado al encierro de vehículos en un local cerrado para la segura custodia de los vehículos accidentados, retenidos, abandonados, descompuestos e infraccionados en vía pública y remitidos por la autoridad competente;
+XCVIII. Servicio de depósito y guarda de vehículos: Es el destinado al encierro de vehículos en un local cerrado para la segura custodia de los vehículos accidentados, retenidos, abandonados, descompuestos e infraccionados en vía pública y remitidos por la autoridad competente;
 
-Servicio de salvamento y arrastre: Es aquel destinado al traslado de un vehículo de un lugar a otro sobre sus propias ruedas o sobre plataforma de grúa, por la vía pública, incluyendo las maniobras necesarias e indispensables para engancharlo o cargarlo y asegurarlo a la grúa;
+XCIX. Servicio de salvamento y arrastre: Es aquel destinado al traslado de un vehículo de un lugar a otro sobre sus propias ruedas o sobre plataforma de grúa, por la vía pública, incluyendo las maniobras necesarias e indispensables para engancharlo o cargarlo y asegurarlo a la grúa;
 
-Servicio de transporte: Actividad mediante la cual la Secretaría General de Gobierno otorga permiso o autorización a personas físicas o morales para que suministren el servicio de transporte para satisfacer las necesidades de movilidad de las personas, bienes y mercancías, de conformidad con su normatividad aplicable;
+C. Servicio de transporte: Actividad mediante la cual la Secretaría General de Gobierno otorga permiso o autorización a personas físicas o morales para que suministren el servicio de transporte para satisfacer las necesidades de movilidad de las personas, bienes y mercancías, de conformidad con su normatividad aplicable;
 
-Servicio de Transporte Público: Actividad a través de la cual la Secretaría General de Gobierno, satisfacen las necesidades de transporte accesible e incluyente de pasajeros o carga en todas sus modalidades, dentro del área de su jurisdicción;
+CI. Servicio de Transporte Público: Actividad a través de la cual la Secretaría General de Gobierno, satisfacen las necesidades de transporte accesible e incluyente de pasajeros o carga en todas sus modalidades, dentro del área de su jurisdicción;
 
-Siniestro de tránsito: Cualquier suceso, hecho, accidente o evento en la vía pública derivado del tránsito vehicular y de personas, en el que interviene por lo menos un vehículo y en el cual se causan la muerte, lesiones, incluidas en las que se adquiere alguna discapacidad, o daños materiales, que puede prevenirse y sus efectos adversos atenuarse;
+CII. Siniestro de tránsito: Cualquier suceso, hecho, accidente o evento en la vía pública derivado del tránsito vehicular y de personas, en el que interviene por lo menos un vehículo y en el cual se causan la muerte, lesiones, incluidas en las que se adquiere alguna discapacidad, o daños materiales, que puede prevenirse y sus efectos adversos atenuarse;
 
-Sistema de Información Territorial y Urbano: Sistema al que hace referencia el artículo 27 de la presente Ley General de Movilidad y Seguridad Vial;
+CIII. Sistema de Información Territorial y Urbano: Sistema al que hace referencia el artículo 27 de la presente Ley General de Movilidad y Seguridad Vial;
 
-Sistema Nacional: El Sistema Nacional de Movilidad y Seguridad Vial;
+CIV. Sistema Nacional: El Sistema Nacional de Movilidad y Seguridad Vial;
 
-Sistema Estatal: El Sistema Estatal de Movilidad y Seguridad Vial;
+CV. Sistema Estatal: El Sistema Estatal de Movilidad y Seguridad Vial;
 
-Sistema de Ciclovías: Conjunto o redes de infraestructura ciclista interconectadas entre sí e integradas con otros medios de transporte;
+CVI. Sistema de Ciclovías: Conjunto o redes de infraestructura ciclista interconectadas entre sí e integradas con otros medios de transporte;
 
-Sistema de monitoreo: Es aquel que permite el control y supervisión de los vehículos afectos al servicio de transporte, permitiendo documentar y registrar cada evento de la operación del servicio, con el uso de tecnología adecuada, aprobada por el Consejo;
+CVII. Sistema de monitoreo: Es aquel que permite el control y supervisión de los vehículos afectos al servicio de transporte, permitiendo documentar y registrar cada evento de la operación del servicio, con el uso de tecnología adecuada, aprobada por el Consejo;
 
-Sistemas de movilidad: Conjunto de elementos y recursos relacionados directa o indirectamente con el tránsito y la movilidad, cuya estructura e interacción permiten el desplazamiento de personas, bienes y mercancías en el espacio público;
+CVIII. Sistemas de movilidad: Conjunto de elementos y recursos relacionados directa o indirectamente con el tránsito y la movilidad, cuya estructura e interacción permiten el desplazamiento de personas, bienes y mercancías en el espacio público;
 
-Sistemas de retención infantil: Dispositivos de seguridad para limitar la movilidad del cuerpo para personas menores de doce años, a fin de disminuir el riesgo de lesiones en caso de colisión o desaceleración brusca del vehículo;
+CIX. Sistemas de retención infantil: Dispositivos de seguridad para limitar la movilidad del cuerpo para personas menores de doce años, a fin de disminuir el riesgo de lesiones en caso de colisión o desaceleración brusca del vehículo;
 
-Sistemas seguros: Prácticas efectivas, eficientes y prioritarias, que redistribuyen responsabilidades entre los diversos actores relacionados con la movilidad y no solo con las personas usuarias, cobran especial relevancia las vías libres de riesgos, los sistemas de seguridad en el transporte, en los vehículos y las velocidades seguras;
+CX. Sistemas seguros: Prácticas efectivas, eficientes y prioritarias, que redistribuyen responsabilidades entre los diversos actores relacionados con la movilidad y no solo con las personas usuarias, cobran especial relevancia las vías libres de riesgos, los sistemas de seguridad en el transporte, en los vehículos y las velocidades seguras;
 
-Sistema de recaudo de la tarifa: Es la tecnología que utiliza medios electrónicos, ópticos o cualquier otra a través de equipos instalados en los vehículos, terminales o paradas, destinados al pago de la tarifa del servicio;
+CXI. Sistema de recaudo de la tarifa: Es la tecnología que utiliza medios electrónicos, ópticos o cualquier otra a través de equipos instalados en los vehículos, terminales o paradas, destinados al pago de la tarifa del servicio;
 
-Sistema de rutas: Conjunto de rutas integradas del Sistema Integrado de Transporte colectivo de personas en centros urbanos o en una Zona Metropolitana determinada, que adquiera tal carácter, conforme al procedimiento aplicable;
+CXII. Sistema de rutas: Conjunto de rutas integradas del Sistema Integrado de Transporte colectivo de personas en centros urbanos o en una Zona Metropolitana determinada, que adquiera tal carácter, conforme al procedimiento aplicable;
 
-SIT: Sistema Integrado de Transporte Público;
+CXIII. SIT: Sistema Integrado de Transporte Público;
 
-Sitio: Espacio físico ubicado en propiedad privada o en la vía pública, destinado al estacionamiento temporal de vehículos del servicio público de taxi, mixto, turístico para el ofrecimiento de sus servicios;
+CXIV. Sitio: Espacio físico ubicado en propiedad privada o en la vía pública, destinado al estacionamiento temporal de vehículos del servicio público de taxi, mixto, turístico para el ofrecimiento de sus servicios;
 
-Tarifa: Es el pago que realizan los usuarios del transporte público de pasajeros, por el servicio recibido según el monto autorizado por la autoridad competente;
+CXV. Tarifa: Es el pago que realizan los usuarios del transporte público de pasajeros, por el servicio recibido según el monto autorizado por la autoridad competente;
 
-Terminal de transferencia: Es la infraestructura para el intercambio de usuarios de una ruta a otra o de una modalidad de transporte a otra, ubicada en puntos estratégicos conforme a la demanda del servicio;
+CXVI. Terminal de transferencia: Es la infraestructura para el intercambio de usuarios de una ruta a otra o de una modalidad de transporte a otra, ubicada en puntos estratégicos conforme a la demanda del servicio;
 
-Terminal: Espacio físico exclusivo que cuenta con instalaciones e infraestructura técnica y logística que permite la operación de manera integral de todas las actividades asociadas a la prestación de los servicios de transporte;
+CXVII. Terminal: Espacio físico exclusivo que cuenta con instalaciones e infraestructura técnica y logística que permite la operación de manera integral de todas las actividades asociadas a la prestación de los servicios de transporte;
 
-Transporte público de pasajeros: Es el medio de traslado que se ofrece a una persona o para el público en general de forma continua, uniforme, regular, permanente e ininterrumpida y sujeta a horarios establecidos o criterios de optimización mediante algoritmos tecnológicos que otorga la autoridad competente a través de entidades, concesionarios o mediante permisos;
+CXVIII. Transporte público de pasajeros: Es el medio de traslado que se ofrece a una persona o para el público en general de forma continua, uniforme, regular, permanente e ininterrumpida y sujeta a horarios establecidos o criterios de optimización mediante algoritmos tecnológicos que otorga la autoridad competente a través de entidades, concesionarios o mediante permisos;
 
-Transporte: Es el medio físico a través del cual se realiza el traslado de personas, bienes y mercancías;
+CXIX. Transporte: Es el medio físico a través del cual se realiza el traslado de personas, bienes y mercancías;
 
-Transversalidad: Es el proceso mediante el cual se instrumentan las políticas, programas y acciones, desarrollados por las dependencias y entidades de la administración pública, que proveen bienes y servicios a la población, basados en un esquema de acción y coordinación de esfuerzos y recursos en tres dimensiones: vertical, horizontal y de fondo;
+CXX. Transversalidad: Es el proceso mediante el cual se instrumentan las políticas, programas y acciones, desarrollados por las dependencias y entidades de la administración pública, que proveen bienes y servicios a la población, basados en un esquema de acción y coordinación de esfuerzos y recursos en tres dimensiones: vertical, horizontal y de fondo;
 
-UMA: Unidad de Medida y Actualización;
+CXXI. UMA: Unidad de Medida y Actualización;
 
-Usuario: La persona que realiza desplazamientos haciendo uso del sistema de movilidad;
+CXXII. Usuario: La persona que realiza desplazamientos haciendo uso del sistema de movilidad;
 
-Vehículo: Modo de transporte diseñado para facilitar la movilidad y tránsito de personas o bienes por la vía pública, propulsado por una fuerza humana directa o asistido para ello por un motor de combustión interna, eléctrico o cualquier fuerza motriz;
+CXXIII. Vehículo: Modo de transporte diseñado para facilitar la movilidad y tránsito de personas o bienes por la vía pública, propulsado por una fuerza humana directa o asistido para ello por un motor de combustión interna, eléctrico o cualquier fuerza motriz;
 
-Vehículo eficiente: Vehículo que cumple con las Normas Oficiales Mexicanas sobre emisiones y con las obligaciones de verificación;
+CXXIV. Vehículo eficiente: Vehículo que cumple con las Normas Oficiales Mexicanas sobre emisiones y con las obligaciones de verificación;
 
-Vehículo motorizado: Vehículo de transporte terrestre de pasajeros o de carga, que para su tracción dependen de un motor de combustión interna, eléctrica o de cualquier otra tecnología que les proporciona velocidad superior a los veinticinco kilómetros por hora;
+CXXV. Vehículo motorizado: Vehículo de transporte terrestre de pasajeros o de carga, que para su tracción dependen de un motor de combustión interna, eléctrica o de cualquier otra tecnología que les proporciona velocidad superior a los veinticinco kilómetros por hora;
 
-Vehículo no motorizado: Vehículo de tracción humana como bicicleta, monociclo, triciclo, cuatriciclo; vehículos recreativos como patines, patinetas y monopatines; incluye a aquellos asistidos por motor de baja potencia no susceptible de alcanzar velocidades mayores a veinticinco kilómetros por hora, y los que son utilizados por personas con discapacidad;
+CXXVI. Vehículo no motorizado: Vehículo de tracción humana como bicicleta, monociclo, triciclo, cuatriciclo; vehículos recreativos como patines, patinetas y monopatines; incluye a aquellos asistidos por motor de baja potencia no susceptible de alcanzar velocidades mayores a veinticinco kilómetros por hora, y los que son utilizados por personas con discapacidad;
 
-Velocidad de operación: Velocidad establecida por las autoridades correspondientes en los reglamentos de tránsito;
+CXXVII. Velocidad de operación: Velocidad establecida por las autoridades correspondientes en los reglamentos de tránsito;
 
-Ventanilla única: Instancia administrativa integrada por acuerdo de la SGG y la SAF, que tendrá a su cargo la atención de los trámites que se establecen en la presente Ley;
+CXXVIII. Ventanilla única: Instancia administrativa integrada por acuerdo de la SGG y la SAF, que tendrá a su cargo la atención de los trámites que se establecen en la presente Ley;
 
-Vía: Espacio físico destinado al tránsito de personas peatonas y vehículos;
+CXXIX. Vía: Espacio físico destinado al tránsito de personas peatonas y vehículos;
 
-Vía pública: Todo espacio de dominio público y uso común destinado al tránsito de personas peatonas y vehículos, así como a la prestación de servicios públicos y la instalación de infraestructura y mobiliario;
+CXXX. Vía pública: Todo espacio de dominio público y uso común destinado al tránsito de personas peatonas y vehículos, así como a la prestación de servicios públicos y la instalación de infraestructura y mobiliario;
 
-Vialidades: Conjunto integrado de vías de uso común que conforman la traza urbana de la ciudad, cuya función es facilitar el tránsito eficiente y seguro de personas y vehículos;
+CXXXI. Vialidades: Conjunto integrado de vías de uso común que conforman la traza urbana de la ciudad, cuya función es facilitar el tránsito eficiente y seguro de personas y vehículos;
 
-Vialidad rural: Camino pavimentado o no, utilizado para el tránsito de personas y transporte de bienes entre localidades en el territorio estatal; y
+CXXXII. Vialidad rural: Camino pavimentado o no, utilizado para el tránsito de personas y transporte de bienes entre localidades en el territorio estatal; y
 
-Violencias contra las mujeres: Cualquier acción u omisión, basada en su género, que les cause daño o sufrimiento psicológico, físico, patrimonial, económico, sexual o la muerte, tanto en el ámbito privado como en el público.
+CXXXIII. Violencias contra las mujeres: Cualquier acción u omisión, basada en su género, que les cause daño o sufrimiento psicológico, físico, patrimonial, económico, sexual o la muerte, tanto en el ámbito privado como en el público.
 
 #### Capítulo II · DE LOS PRINCIPIOS DE MOVILIDAD Y SEGURIDAD VIAL
 
@@ -454,45 +454,45 @@ Violencias contra las mujeres: Cualquier acción u omisión, basada en su géner
 
 Las autoridades Estatales y Municipales en la materia, de acuerdo con sus facultades, considerarán los siguientes principios:
 
-Accesibilidad. Garantizar el acceso pleno en igualdad de condiciones, con dignidad y autonomía a todas las personas al espacio público, infraestructura, servicios, vehículos, transporte público y los sistemas de movilidad tanto en zonas urbanas como rurales e insulares mediante la identificación y eliminación de obstáculos y barreras de acceso, discriminación, exclusiones, restricciones físicas, culturales, económicas, así como el uso de ayudas técnicas y perros de asistencia, con especial atención a personas con discapacidad, movilidad limitada y grupos en situación de vulnerabilidad;
+I. Accesibilidad. Garantizar el acceso pleno en igualdad de condiciones, con dignidad y autonomía a todas las personas al espacio público, infraestructura, servicios, vehículos, transporte público y los sistemas de movilidad tanto en zonas urbanas como rurales e insulares mediante la identificación y eliminación de obstáculos y barreras de acceso, discriminación, exclusiones, restricciones físicas, culturales, económicas, así como el uso de ayudas técnicas y perros de asistencia, con especial atención a personas con discapacidad, movilidad limitada y grupos en situación de vulnerabilidad;
 
-Calidad. Garantizar que los sistemas de movilidad, infraestructura, servicios, vehículos y transporte público cuenten con los requerimientos y las condiciones para su óptimo funcionamiento con propiedades aceptables para satisfacer las necesidades de las personas;
+II. Calidad. Garantizar que los sistemas de movilidad, infraestructura, servicios, vehículos y transporte público cuenten con los requerimientos y las condiciones para su óptimo funcionamiento con propiedades aceptables para satisfacer las necesidades de las personas;
 
-Confiabilidad. Las personas usuarias de los servicios de transporte deben tener la certeza de que los tiempos de recorrido, los horarios de operación y los puntos de abordaje y descenso son predefinidos y seguros, de manera que se puedan planear los recorridos de mejor forma;
+III. Confiabilidad. Las personas usuarias de los servicios de transporte deben tener la certeza de que los tiempos de recorrido, los horarios de operación y los puntos de abordaje y descenso son predefinidos y seguros, de manera que se puedan planear los recorridos de mejor forma;
 
-Diseño universal. Todos los componentes de los sistemas de movilidad deben seguir los criterios de diseño universal, a fin de incluir a todas las personas independientemente de su condición y en igualdad de oportunidades, a las calles y los servicios de movilidad, de acuerdo con las condiciones de cada centro de población; así como otorgarles las condiciones mínimas de infraestructura necesarias para ejercer el derecho a la movilidad;
+IV. Diseño universal. Todos los componentes de los sistemas de movilidad deben seguir los criterios de diseño universal, a fin de incluir a todas las personas independientemente de su condición y en igualdad de oportunidades, a las calles y los servicios de movilidad, de acuerdo con las condiciones de cada centro de población; así como otorgarles las condiciones mínimas de infraestructura necesarias para ejercer el derecho a la movilidad;
 
-Eficiencia. Maximizar los desplazamientos ágiles y asequibles, tanto de personas usuarias como de bienes y mercancías, optimizando los recursos ambientales y económicos disponibles;
+V. Eficiencia. Maximizar los desplazamientos ágiles y asequibles, tanto de personas usuarias como de bienes y mercancías, optimizando los recursos ambientales y económicos disponibles;
 
-Equidad. Reconocer condiciones y aspiraciones diferenciadas para lograr el ejercicio de iguales derechos y oportunidades, tanto para mujeres y hombres, así como otros grupos en situación de vulnerabilidad;
+VI. Equidad. Reconocer condiciones y aspiraciones diferenciadas para lograr el ejercicio de iguales derechos y oportunidades, tanto para mujeres y hombres, así como otros grupos en situación de vulnerabilidad;
 
-Habitabilidad. Generar condiciones para que las vías cumplan con las funciones de movilidad y creación de espacio público de calidad, a través de la interacción social, la diversidad de actividades y la articulación de servicios, equipamientos e infraestructura;
+VII. Habitabilidad. Generar condiciones para que las vías cumplan con las funciones de movilidad y creación de espacio público de calidad, a través de la interacción social, la diversidad de actividades y la articulación de servicios, equipamientos e infraestructura;
 
-Inclusión e Igualdad. El Estado atenderá de forma incluyente, igualitaria y sin discriminación las necesidades de todas las personas en sus desplazamientos en el espacio público, infraestructura, servicios, vehículos, transporte público y los sistemas de movilidad;
+VIII. Inclusión e Igualdad. El Estado atenderá de forma incluyente, igualitaria y sin discriminación las necesidades de todas las personas en sus desplazamientos en el espacio público, infraestructura, servicios, vehículos, transporte público y los sistemas de movilidad;
 
-Movilidad activa. Promover ciudades caminables, así como el uso de la bicicleta y otros modos de transporte no motorizados, como alternativas que fomenten la salud pública, la proximidad y la disminución de emisiones contaminantes;
+IX. Movilidad activa. Promover ciudades caminables, así como el uso de la bicicleta y otros modos de transporte no motorizados, como alternativas que fomenten la salud pública, la proximidad y la disminución de emisiones contaminantes;
 
-Multimodalidad. Ofrecer múltiples modos y servicios de transporte para todas las personas usuarias, los cuales deben articularse e integrarse entre sí y con la estructura urbana, para reducir la dependencia del vehículo particular motorizado;
+X. Multimodalidad. Ofrecer múltiples modos y servicios de transporte para todas las personas usuarias, los cuales deben articularse e integrarse entre sí y con la estructura urbana, para reducir la dependencia del vehículo particular motorizado;
 
-Participación. Establecer mecanismos para que la sociedad se involucre activamente en cada etapa del ciclo de la política pública, en un esquema basado en la implementación de metodologías de co-creación enfocadas en resolver las necesidades de las personas;
+XI. Participación. Establecer mecanismos para que la sociedad se involucre activamente en cada etapa del ciclo de la política pública, en un esquema basado en la implementación de metodologías de co-creación enfocadas en resolver las necesidades de las personas;
 
-Perspectiva de género. Visión científica, analítica y política que busca eliminar las causas de la desigualdad, la injusticia y la jerarquización de las personas basada en el género y que promueve la igualdad entre mujeres y hombres;
+XII. Perspectiva de género. Visión científica, analítica y política que busca eliminar las causas de la desigualdad, la injusticia y la jerarquización de las personas basada en el género y que promueve la igualdad entre mujeres y hombres;
 
-Progresividad. Garantizar que el derecho a la movilidad y sus derechos relacionados, estén en constante evolución, promoviéndolos de manera progresiva y gradual e incrementando constantemente el grado de su tutela, respeto, protección y garantía;
+XIII. Progresividad. Garantizar que el derecho a la movilidad y sus derechos relacionados, estén en constante evolución, promoviéndolos de manera progresiva y gradual e incrementando constantemente el grado de su tutela, respeto, protección y garantía;
 
-Resiliencia. Lograr que el sistema de movilidad tenga capacidad para soportar situaciones fortuitas o de fuerza mayor, con una recuperación breve y de bajo costo, tanto para la sociedad como para el medio ambiente;
+XIV. Resiliencia. Lograr que el sistema de movilidad tenga capacidad para soportar situaciones fortuitas o de fuerza mayor, con una recuperación breve y de bajo costo, tanto para la sociedad como para el medio ambiente;
 
-Seguridad. Se deberá proteger la vida y la integridad física de las personas en sus desplazamientos bajo el principio de que toda muerte o lesión por siniestros de tránsito es prevenible;
+XV. Seguridad. Se deberá proteger la vida y la integridad física de las personas en sus desplazamientos bajo el principio de que toda muerte o lesión por siniestros de tránsito es prevenible;
 
-Seguridad vehicular. Aspecto de la seguridad vial enfocado en el desempeño de protección que brinda un vehículo de motor a las personas pasajeras y usuarias vulnerables, y demás usuarias de la vía, contra el riesgo de muerte o lesiones graves en caso de siniestro;
+XVI. Seguridad vehicular. Aspecto de la seguridad vial enfocado en el desempeño de protección que brinda un vehículo de motor a las personas pasajeras y usuarias vulnerables, y demás usuarias de la vía, contra el riesgo de muerte o lesiones graves en caso de siniestro;
 
-Sostenibilidad. Satisfacer las necesidades de movilidad procurando los menores impactos negativos en el medio ambiente y la calidad de vida de las personas, garantizando un beneficio continuo para las generaciones actuales y futuras;
+XVII. Sostenibilidad. Satisfacer las necesidades de movilidad procurando los menores impactos negativos en el medio ambiente y la calidad de vida de las personas, garantizando un beneficio continuo para las generaciones actuales y futuras;
 
-Transparencia y rendición de cuentas. Garantizar la máxima publicidad y acceso a la información relacionada con la movilidad y la seguridad vial, así como sobre el ejercicio presupuestal y cumplimiento de la normativa, de conformidad con lo establecido en la Ley General de Transparencia y Acceso a la Información Pública y la Ley de Transparencia y Acceso a la Información Pública del Estado de Sinaloa;
+XVIII. Transparencia y rendición de cuentas. Garantizar la máxima publicidad y acceso a la información relacionada con la movilidad y la seguridad vial, así como sobre el ejercicio presupuestal y cumplimiento de la normativa, de conformidad con lo establecido en la Ley General de Transparencia y Acceso a la Información Pública y la Ley de Transparencia y Acceso a la Información Pública del Estado de Sinaloa;
 
-Transversalidad. Instrumentar e integrar las políticas, programas y acciones en materia de movilidad y seguridad vial, desarrollados por las distintas dependencias y entidades de la administración pública, que proveen bienes y servicios a la población, poniendo especial atención a los grupos en situación de vulnerabilidad; y
+XIX. Transversalidad. Instrumentar e integrar las políticas, programas y acciones en materia de movilidad y seguridad vial, desarrollados por las distintas dependencias y entidades de la administración pública, que proveen bienes y servicios a la población, poniendo especial atención a los grupos en situación de vulnerabilidad; y
 
-Uso prioritario de la vía o del servicio. Concientizar a personas usuarias de la vía y transporte público sobre la necesidad que tienen las personas con discapacidad, las personas con movilidad limitada y quien les acompaña, de usar en determinadas circunstancias, las vías de manera preferencial con el fin de garantizar su seguridad.
+XX. Uso prioritario de la vía o del servicio. Concientizar a personas usuarias de la vía y transporte público sobre la necesidad que tienen las personas con discapacidad, las personas con movilidad limitada y quien les acompaña, de usar en determinadas circunstancias, las vías de manera preferencial con el fin de garantizar su seguridad.
 
 #### Capítulo III · DE LAS CAUSAS DE UTILIDAD PÚBLICA
 
@@ -500,21 +500,21 @@ Uso prioritario de la vía o del servicio. Concientizar a personas usuarias de l
 
 Se considera de interés público y causas de utilidad pública:
 
-La prestación del servicio de transporte público en términos de la presente Ley;
+I. La prestación del servicio de transporte público en términos de la presente Ley;
 
-El fomento, impulso y ejecución de las vías, infraestructura, equipamiento y dispositivos de control de movilidad y tránsito, de conformidad a la jerarquía de movilidad establecida en la presente Ley;
+II. El fomento, impulso y ejecución de las vías, infraestructura, equipamiento y dispositivos de control de movilidad y tránsito, de conformidad a la jerarquía de movilidad establecida en la presente Ley;
 
-La introducción y reemplazo paulatino de las unidades del transporte público en todas sus modalidades, por vehículos que utilicen combustibles menos contaminantes u otras fuentes de energía;
+III. La introducción y reemplazo paulatino de las unidades del transporte público en todas sus modalidades, por vehículos que utilicen combustibles menos contaminantes u otras fuentes de energía;
 
-La adecuación de las leyes, reglamentos y disposiciones administrativas en materia de transporte, vialidad y tránsito, a fin de que sean concordantes con los principios rectores de la movilidad y de los principios de política pública establecidos en la Ley General de Asentamientos y Ley de Ordenamiento;
+IV. La adecuación de las leyes, reglamentos y disposiciones administrativas en materia de transporte, vialidad y tránsito, a fin de que sean concordantes con los principios rectores de la movilidad y de los principios de política pública establecidos en la Ley General de Asentamientos y Ley de Ordenamiento;
 
-La ejecución de obras y su equipamiento que impulsen la movilidad sustentable;
+V. La ejecución de obras y su equipamiento que impulsen la movilidad sustentable;
 
-Los inmuebles en arrendamiento o comodato destinados a la instalación de patios de encierro, estaciones y terminales de pasajeros, paraderos, estaciones intermodales, carriles confinados y demás infraestructura que requiera para la prestación del servicio de transporte público;
+VI. Los inmuebles en arrendamiento o comodato destinados a la instalación de patios de encierro, estaciones y terminales de pasajeros, paraderos, estaciones intermodales, carriles confinados y demás infraestructura que requiera para la prestación del servicio de transporte público;
 
-La creación, recuperación, mantenimiento y defensa del espacio público para la movilidad sustentable; y
+VII. La creación, recuperación, mantenimiento y defensa del espacio público para la movilidad sustentable; y
 
-La elaboración, ejecución, cumplimiento y actualización de los programas de movilidad a que se refiere la presente Ley.
+VIII. La elaboración, ejecución, cumplimiento y actualización de los programas de movilidad a que se refiere la presente Ley.
 
 ### Título SEGUNDO · DE LAS AUTORIDADES DE MOVILIDAD Y SEGURIDAD VIAL
 
@@ -542,19 +542,19 @@ Las atribuciones serán ejercidas sin duplicidad de funciones y, cuando así se 
 
 En el ámbito de su competencia, serán autoridades facultadas para aplicar la presente Ley:
 
-El Ejecutivo del Estado;
+I. El Ejecutivo del Estado;
 
-La Secretaría General de Gobierno;
+II. La Secretaría General de Gobierno;
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-La Secretaría de Bienestar y Desarrollo Sustentable;
+III. La Secretaría de Bienestar y Desarrollo Sustentable;
 
-La Secretaría de Administración y Finanzas;
+IV. La Secretaría de Administración y Finanzas;
 
-Los Municipios; y
+V. Los Municipios; y
 
-Las demás a las que esta Ley reconozca ese carácter, su Reglamento y demás normatividad aplicable.
+VI. Las demás a las que esta Ley reconozca ese carácter, su Reglamento y demás normatividad aplicable.
 
 *ADICIONADO, P.O. 6 DE NOVIEMBRE DE 2024*
 
@@ -568,137 +568,137 @@ Son facultades del Ejecutivo Estatal las siguientes:
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Formular y ejecutar las políticas estatales, así como realizar acciones, en materia de movilidad y seguridad vial, de conformidad con el Sistema Nacional;
+I. Formular y ejecutar las políticas estatales, así como realizar acciones, en materia de movilidad y seguridad vial, de conformidad con el Sistema Nacional;
 
-Celebrar convenios y acuerdos de coordinación y concertación con la Federación, con los municipios y otros estados para la elaboración y la ejecución de programas de movilidad, así como para la ejecución de acciones, obras e inversiones en materia de movilidad, en los términos de la legislación aplicable;
+II. Celebrar convenios y acuerdos de coordinación y concertación con la Federación, con los municipios y otros estados para la elaboración y la ejecución de programas de movilidad, así como para la ejecución de acciones, obras e inversiones en materia de movilidad, en los términos de la legislación aplicable;
 
-(DEROGADA, P.O. 6 DE NOVIEMBRE DE 2024)
-
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Promover la movilidad y seguridad vial en el marco del respeto de los derechos humanos;
-
-Ordenar por causa de interés público, la intervención del servicio de transporte público;
-
-Expedir el Reglamento de la presente Ley, así como las normas técnicas y manuales aplicables, en los términos establecidos en este ordenamiento;
-
-Otorgar y revocar concesiones y permisos del servicio público del transporte a través del SGG y el apoyo técnico de la SEDESU en los términos que establece la presente Ley;
-
-Otorgar concesiones para la construcción, administración, operación y conservación de caminos y vialidades de cuota e instalaciones auxiliares, así como operar sistemas de transportación masiva de competencia local y declarar administrativamente su caducidad, cancelación, rescisión, o revocación y ejercer el derecho de revisión;
+III. (DEROGADA, P.O. 6 DE NOVIEMBRE DE 2024)
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Incluir en el Plan Estatal de Desarrollo los objetivos, metas, estrategias y acciones en materia de movilidad y seguridad vial en el Estado;
+IV. Promover la movilidad y seguridad vial en el marco del respeto de los derechos humanos;
+
+V. Ordenar por causa de interés público, la intervención del servicio de transporte público;
+
+VI. Expedir el Reglamento de la presente Ley, así como las normas técnicas y manuales aplicables, en los términos establecidos en este ordenamiento;
+
+VII. Otorgar y revocar concesiones y permisos del servicio público del transporte a través del SGG y el apoyo técnico de la SEDESU en los términos que establece la presente Ley;
+
+VIII. Otorgar concesiones para la construcción, administración, operación y conservación de caminos y vialidades de cuota e instalaciones auxiliares, así como operar sistemas de transportación masiva de competencia local y declarar administrativamente su caducidad, cancelación, rescisión, o revocación y ejercer el derecho de revisión;
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Instrumentar y articular, en concordancia con la política nacional, las acciones necesarias para disminuir las muertes, lesiones graves y discapacidades ocasionadas por siniestros de tránsito;
-
-Proponer las partidas necesarias en la iniciativa de Presupuesto de Egresos del Estado de Sinaloa para el ejercicio fiscal correspondiente para el cumplimiento del objeto y finalidades previstas en la presente Ley;
-
-Tramitar y resolver los recursos administrativos de su competencia e imponer sanciones administrativas a los infractores de las disposiciones jurídicas de esta Ley, así como dar vista a las autoridades competentes, para la aplicación de las sanciones que en materia penal y de los programas estatal y sectoriales de movilidad se deriven de las faltas y violaciones a tales disposiciones;
-
-Proponer al Congreso del Estado en el Proyecto de Ley de Ingresos del Estado los cargos por congestión y los estímulos a vehículos motorizados con baja o nula contaminación;
-
-Promover la canalización de recursos financieros para los programas de movilidad y los criterios de financiamiento y su recuperación con la intervención que corresponda, en su caso, a la SAF, así como asesorar y apoyar técnicamente a las autoridades municipales que lo soliciten, en el desempeño de estas acciones;
-
-Verificar que la ejecución de acciones, obras e inversiones en materia de movilidad que pretendan realizar las dependencias y entidades de la Administración Pública Estatal, a través de sus distintas secretarías u organismos, se apeguen a las disposiciones de esta Ley, al Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano, al Programa Estatal y demás instrumentos de planeación;
-
-Aprobar la publicación en el Periódico Oficial de “El Estado de Sinaloa” y la inscripción en el Registro Público de la Propiedad y del Comercio, de los programas que establece la presente Ley, una vez aprobados por las autoridades competentes;
-
-Promover y apoyar la realización de investigaciones científicas y tecnológicas en materia de transporte y movilidad sustentables;
-
-Evaluar los resultados de la operación de los servicios públicos de transporte y de las acciones de movilidad en que participen las dependencias y entidades de la Administración Pública Estatal;
+IX. Incluir en el Plan Estatal de Desarrollo los objetivos, metas, estrategias y acciones en materia de movilidad y seguridad vial en el Estado;
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Establecer, con base en los estudios correspondientes, las tarifas del servicio público de transporte de pasajeros, así como los servicios auxiliares;
+X. Instrumentar y articular, en concordancia con la política nacional, las acciones necesarias para disminuir las muertes, lesiones graves y discapacidades ocasionadas por siniestros de tránsito;
 
-Convenir con el sector social y privado la realización de acciones e inversiones en el transporte para la movilidad sustentable del estado;
+XI. Proponer las partidas necesarias en la iniciativa de Presupuesto de Egresos del Estado de Sinaloa para el ejercicio fiscal correspondiente para el cumplimiento del objeto y finalidades previstas en la presente Ley;
+
+XII. Tramitar y resolver los recursos administrativos de su competencia e imponer sanciones administrativas a los infractores de las disposiciones jurídicas de esta Ley, así como dar vista a las autoridades competentes, para la aplicación de las sanciones que en materia penal y de los programas estatal y sectoriales de movilidad se deriven de las faltas y violaciones a tales disposiciones;
+
+XIII. Proponer al Congreso del Estado en el Proyecto de Ley de Ingresos del Estado los cargos por congestión y los estímulos a vehículos motorizados con baja o nula contaminación;
+
+XIV. Promover la canalización de recursos financieros para los programas de movilidad y los criterios de financiamiento y su recuperación con la intervención que corresponda, en su caso, a la SAF, así como asesorar y apoyar técnicamente a las autoridades municipales que lo soliciten, en el desempeño de estas acciones;
+
+XV. Verificar que la ejecución de acciones, obras e inversiones en materia de movilidad que pretendan realizar las dependencias y entidades de la Administración Pública Estatal, a través de sus distintas secretarías u organismos, se apeguen a las disposiciones de esta Ley, al Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano, al Programa Estatal y demás instrumentos de planeación;
+
+XVI. Aprobar la publicación en el Periódico Oficial de “El Estado de Sinaloa” y la inscripción en el Registro Público de la Propiedad y del Comercio, de los programas que establece la presente Ley, una vez aprobados por las autoridades competentes;
+
+XVII. Promover y apoyar la realización de investigaciones científicas y tecnológicas en materia de transporte y movilidad sustentables;
+
+XVIII. Evaluar los resultados de la operación de los servicios públicos de transporte y de las acciones de movilidad en que participen las dependencias y entidades de la Administración Pública Estatal;
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Convenir con los municipios la transferencia de facultades del estado en materia de movilidad, tránsito y transporte;
+XIX. Establecer, con base en los estudios correspondientes, las tarifas del servicio público de transporte de pasajeros, así como los servicios auxiliares;
+
+XX. Convenir con el sector social y privado la realización de acciones e inversiones en el transporte para la movilidad sustentable del estado;
+
+*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
+
+XXI. Convenir con los municipios la transferencia de facultades del estado en materia de movilidad, tránsito y transporte;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Crear, administrar y mantener actualizados sus indicadores y bases de datos en materia de movilidad y seguridad vial que se incorpore al Sistema de Información Territorial y Urbano a los que se refiere esta Ley;
+XXII. Crear, administrar y mantener actualizados sus indicadores y bases de datos en materia de movilidad y seguridad vial que se incorpore al Sistema de Información Territorial y Urbano a los que se refiere esta Ley;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Realizar los operativos de control de uso de distractores durante la conducción de vehículos, sistemas de retención infantil, cascos en motociclistas, control de velocidad y de alcoholimetría, en el ámbito de su competencia y de acuerdo a los lineamientos establecidos por el Sistema Nacional;
+XXIII. Realizar los operativos de control de uso de distractores durante la conducción de vehículos, sistemas de retención infantil, cascos en motociclistas, control de velocidad y de alcoholimetría, en el ámbito de su competencia y de acuerdo a los lineamientos establecidos por el Sistema Nacional;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Instrumentar y articular, en concordancia con la política nacional, las acciones necesarias para disminuir las muertes, lesiones graves y discapacidades ocasionadas por siniestros de tránsito;
+XXIV. Instrumentar y articular, en concordancia con la política nacional, las acciones necesarias para disminuir las muertes, lesiones graves y discapacidades ocasionadas por siniestros de tránsito;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Fortalecer el transporte público de pasajeros, individual y colectivo, para la inclusión de los grupos en situación de vulnerabilidad, destinándoles lugares exclusivos;
+XXV. Fortalecer el transporte público de pasajeros, individual y colectivo, para la inclusión de los grupos en situación de vulnerabilidad, destinándoles lugares exclusivos;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Establecer medidas de accesibilidad, inclusión y condiciones de diseño universal para las personas con discapacidad y con movilidad limitada, así como otros grupos en situación de vulnerabilidad, dentro de los servicios de transporte público de pasajeros individual y colectivo, para garantizar su desplazamiento seguro en las vías;
+XXVI. Establecer medidas de accesibilidad, inclusión y condiciones de diseño universal para las personas con discapacidad y con movilidad limitada, así como otros grupos en situación de vulnerabilidad, dentro de los servicios de transporte público de pasajeros individual y colectivo, para garantizar su desplazamiento seguro en las vías;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Formar parte del Sistema Nacional de Movilidad y Seguridad Vial, de conformidad con lo establecido en el artículo 7 de la Ley General;
+XXVII. Formar parte del Sistema Nacional de Movilidad y Seguridad Vial, de conformidad con lo establecido en el artículo 7 de la Ley General;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Gestionar la seguridad vial y la movilidad urbana, interurbana, rural e insular, en el ámbito de su competencia, con base en lo establecido en la Ley General y demás disposiciones legales en la materia;
+XXVIII. Gestionar la seguridad vial y la movilidad urbana, interurbana, rural e insular, en el ámbito de su competencia, con base en lo establecido en la Ley General y demás disposiciones legales en la materia;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Vigilar el cumplimiento de las Normas Oficiales Mexicanas expedidas por la Federación, en materia de movilidad y seguridad vial;
+XXIX. Vigilar el cumplimiento de las Normas Oficiales Mexicanas expedidas por la Federación, en materia de movilidad y seguridad vial;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Participar con las autoridades federales, de los municipios en la planeación, diseño, instrumentación e implementación de la Estrategia Nacional y de los Convenios de Coordinación Metropolitanos;
+XXX. Participar con las autoridades federales, de los municipios en la planeación, diseño, instrumentación e implementación de la Estrategia Nacional y de los Convenios de Coordinación Metropolitanos;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Desarrollar estrategias, programas y proyectos para la movilidad y la seguridad vial, con prioridad en el uso del transporte público y los modos no motorizados;
+XXXI. Desarrollar estrategias, programas y proyectos para la movilidad y la seguridad vial, con prioridad en el uso del transporte público y los modos no motorizados;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Asignar, gestionar y administrar recursos públicos, en coordinación con los municipios para implementar acciones y proyectos en materia de movilidad y seguridad vial, infraestructura, servicios auxiliares y transporte;
+XXXII. Asignar, gestionar y administrar recursos públicos, en coordinación con los municipios para implementar acciones y proyectos en materia de movilidad y seguridad vial, infraestructura, servicios auxiliares y transporte;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Establecer la reglamentación para los estudios de impacto de movilidad y seguridad vial con perspectiva de género;
+XXXIII. Establecer la reglamentación para los estudios de impacto de movilidad y seguridad vial con perspectiva de género;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Impulsar la consolidación de los sistemas de movilidad en los centros de población;
+XXXIV. Impulsar la consolidación de los sistemas de movilidad en los centros de población;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Otorgar licencias y permisos para conducir, en las modalidades de su competencia, para el transporte de pasajeros, de carga y de uso particular, así como el registro para que los vehículos circulen conforme a las leyes y reglamentos correspondientes bajo los criterios de la presente Ley;
+XXXV. Otorgar licencias y permisos para conducir, en las modalidades de su competencia, para el transporte de pasajeros, de carga y de uso particular, así como el registro para que los vehículos circulen conforme a las leyes y reglamentos correspondientes bajo los criterios de la presente Ley;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Establecer los acuerdos y medidas necesarias para la conservación, mantenimiento y renovación del parque vehicular destinado a la prestación de los servicios público, mercantil y privado de transporte de pasajeros y de carga, de conformidad con la legislación aplicable;
+XXXVI. Establecer los acuerdos y medidas necesarias para la conservación, mantenimiento y renovación del parque vehicular destinado a la prestación de los servicios público, mercantil y privado de transporte de pasajeros y de carga, de conformidad con la legislación aplicable;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Incentivar la circulación de vehículos eficientes ambientalmente, establecer el marco normativo y programas correspondientes para su adecuada operación; así como la implementación de su infraestructura vial y equipamiento necesario, en coordinación con las autoridades competentes;
+XXXVII. Incentivar la circulación de vehículos eficientes ambientalmente, establecer el marco normativo y programas correspondientes para su adecuada operación; así como la implementación de su infraestructura vial y equipamiento necesario, en coordinación con las autoridades competentes;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Expedir las normas y lineamientos que deberán cumplir los vehículos motorizados que cuenten con registro, en materia de protección al medio ambiente;
+XXXVIII. Expedir las normas y lineamientos que deberán cumplir los vehículos motorizados que cuenten con registro, en materia de protección al medio ambiente;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Armonizar los reglamentos de tránsito aplicables, con lo establecido en la presente Ley;
+XXXIX. Armonizar los reglamentos de tránsito aplicables, con lo establecido en la presente Ley;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Diseñar e implementar, de manera conjunta con las entidades federativas colindantes, mecanismos de coordinación para el cobro de infracciones de tránsito;
+XL. Diseñar e implementar, de manera conjunta con las entidades federativas colindantes, mecanismos de coordinación para el cobro de infracciones de tránsito;
 
 *REUBICADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Las demás que le confieran las Leyes y los Reglamentos aplicables.
+XLI. Las demás que le confieran las Leyes y los Reglamentos aplicables.
 
 *REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
 
@@ -708,15 +708,15 @@ Las facultades que esta Ley otorga al Ejecutivo Estatal, serán ejercidas a trav
 
 El Ejecutivo del Estado, a través de la Secretaría de Salud realizará lo siguiente:
 
-Elaborar guías de práctica clínica y protocolos que permitan mejorar la calidad de la atención médica prehospitalaria e intrahospitalaria por siniestros de tránsito;
+I. Elaborar guías de práctica clínica y protocolos que permitan mejorar la calidad de la atención médica prehospitalaria e intrahospitalaria por siniestros de tránsito;
 
-Elaborar e implementar los programas de capacitación para el personal de salud responsable de la atención médica prehospitalaria e intrahospitalaria por siniestros de tránsito;
+II. Elaborar e implementar los programas de capacitación para el personal de salud responsable de la atención médica prehospitalaria e intrahospitalaria por siniestros de tránsito;
 
-Realizar campañas, en coordinación con el Sistema Nacional, en materia de prevención de siniestros de tránsito, así como evitar manejar bajo el influjo del alcohol o cualquier droga, psicotrópico o estupefaciente;
+III. Realizar campañas, en coordinación con el Sistema Nacional, en materia de prevención de siniestros de tránsito, así como evitar manejar bajo el influjo del alcohol o cualquier droga, psicotrópico o estupefaciente;
 
-Celebrar convenios de cooperación y coordinación en la materia; y
+IV. Celebrar convenios de cooperación y coordinación en la materia; y
 
-Capacitar a quienes realicen las auditorías de seguridad vial y estudios de mejoramiento de sitios con elevada incidencia de siniestros de tránsito, en materias de su competencia.
+V. Capacitar a quienes realicen las auditorías de seguridad vial y estudios de mejoramiento de sitios con elevada incidencia de siniestros de tránsito, en materias de su competencia.
 
 ##### Sección II · De la Secretaría General de Gobierno
 
@@ -724,69 +724,69 @@ Capacitar a quienes realicen las auditorías de seguridad vial y estudios de mej
 
 La SGG a través de su titular tiene las siguientes atribuciones:
 
-Emitir y suscribir los títulos de concesiones del servicio de transporte público de su competencia;
+I. Emitir y suscribir los títulos de concesiones del servicio de transporte público de su competencia;
 
-Participar en elaborar y mantener actualizado el régimen jurídico que regule el ejercicio de las facultades autorizadas a los agentes de tránsito;
+II. Participar en elaborar y mantener actualizado el régimen jurídico que regule el ejercicio de las facultades autorizadas a los agentes de tránsito;
 
-Tramitar y resolver los recursos administrativos de su competencia;
-
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Emitir la Convocatoria Pública, derivada de la Declaratoria de Necesidad para el otorgamiento de permisos del servicio público de carga, previa opinión del Consejo, que haya elaborado la SEBIDES, así como para autorizar los permisos de servicio público de transporte;
-
-Vigilar que los servicios de transporte público, en tanto componentes básicos de la Movilidad Sustentable, se presten con apego a esta Ley y demás disposiciones legales y administrativas aplicables, incluidas la inspección de vehículos e instalaciones destinadas a los servicios de transporte y el cumplimiento de las condiciones establecidas en las concesiones o permisos;
-
-Expedir, asignar y hacer entrega a los propietarios o legítimos poseedores de vehículos las placas metálicas, tarjetas de circulación, calcomanías y demás signos de identificación que por la naturaleza de los vehículos y condiciones de prestación de los servicios se requieran;
-
-Llevar y mantener actualizado el registro de altas, bajas y traslación de dominio de los vehículos, así como de canje de placas de circulación y calcomanía respectiva;
-
-Establecer las reglas para la obligatoriedad del seguro de responsabilidad civil contra daños a terceros a cargo de los propietarios de vehículos;
-
-Emitir los formatos para el control vehicular, conforme a los lineamientos y normatividad correspondiente;
-
-Celebrar Convenios de Coordinación con los órdenes de Gobierno Federal y Municipal y, de Concertación con los Sectores Social y Privado, relativos a la prestación de los servicios de transporte público, así como para la mejora de la infraestructura vial;
-
-Substanciar los procedimientos para otorgar, suspender y revocar las concesiones y permisos para la prestación de los servicios de transporte público en términos de lo previsto en esta Ley;
-
-Proponer al Gobernador del Estado el rescate de concesiones, así como la intervención de los servicios de transporte;
-
-Autorizar la cesión y transmisión de concesiones y permisos de servicios de transporte en los términos de la presente Ley;
-
-Autorizar la instalación de publicidad en los vehículos de los servicios de transporte, de acuerdo con la presente Ley y las demás disposiciones legales y administrativas; la cual nunca podrá ser de carácter político electoral;
-
-Expedir, suspender o cancelar los certificados de aptitud de conductor de los servicios de transporte;
-
-Representar al Ejecutivo del Estado y a la propia dependencia en toda clase de juicios, y todas aquellas que le delegue o indique el Ejecutivo del Estado en materia de movilidad;
-
-Calificar las infracciones e imponer las sanciones que correspondan a quienes infrinjan las disposiciones de esta Ley y las normas administrativas que de ella deriven;
+III. Tramitar y resolver los recursos administrativos de su competencia;
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Coadyuvar con las autoridades competentes, en la investigación, enjuiciamiento e imposición de las sanciones penales por los delitos cometidos por los propietarios, operadores y usuarios de los vehículos del sistema, así como de los concesionarios y proveedores de los servicios;
+IV. Emitir la Convocatoria Pública, derivada de la Declaratoria de Necesidad para el otorgamiento de permisos del servicio público de carga, previa opinión del Consejo, que haya elaborado la SEBIDES, así como para autorizar los permisos de servicio público de transporte;
+
+V. Vigilar que los servicios de transporte público, en tanto componentes básicos de la Movilidad Sustentable, se presten con apego a esta Ley y demás disposiciones legales y administrativas aplicables, incluidas la inspección de vehículos e instalaciones destinadas a los servicios de transporte y el cumplimiento de las condiciones establecidas en las concesiones o permisos;
+
+VI. Expedir, asignar y hacer entrega a los propietarios o legítimos poseedores de vehículos las placas metálicas, tarjetas de circulación, calcomanías y demás signos de identificación que por la naturaleza de los vehículos y condiciones de prestación de los servicios se requieran;
+
+VII. Llevar y mantener actualizado el registro de altas, bajas y traslación de dominio de los vehículos, así como de canje de placas de circulación y calcomanía respectiva;
+
+VIII. Establecer las reglas para la obligatoriedad del seguro de responsabilidad civil contra daños a terceros a cargo de los propietarios de vehículos;
+
+IX. Emitir los formatos para el control vehicular, conforme a los lineamientos y normatividad correspondiente;
+
+X. Celebrar Convenios de Coordinación con los órdenes de Gobierno Federal y Municipal y, de Concertación con los Sectores Social y Privado, relativos a la prestación de los servicios de transporte público, así como para la mejora de la infraestructura vial;
+
+XI. Substanciar los procedimientos para otorgar, suspender y revocar las concesiones y permisos para la prestación de los servicios de transporte público en términos de lo previsto en esta Ley;
+
+XII. Proponer al Gobernador del Estado el rescate de concesiones, así como la intervención de los servicios de transporte;
+
+XIII. Autorizar la cesión y transmisión de concesiones y permisos de servicios de transporte en los términos de la presente Ley;
+
+XIV. Autorizar la instalación de publicidad en los vehículos de los servicios de transporte, de acuerdo con la presente Ley y las demás disposiciones legales y administrativas; la cual nunca podrá ser de carácter político electoral;
+
+XV. Expedir, suspender o cancelar los certificados de aptitud de conductor de los servicios de transporte;
+
+XVI. Representar al Ejecutivo del Estado y a la propia dependencia en toda clase de juicios, y todas aquellas que le delegue o indique el Ejecutivo del Estado en materia de movilidad;
+
+XVII. Calificar las infracciones e imponer las sanciones que correspondan a quienes infrinjan las disposiciones de esta Ley y las normas administrativas que de ella deriven;
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Expedir los permisos eventuales para la prestación del servicio público de transporte, previsto en la presente Ley, y su reglamento;
+XVIII. Coadyuvar con las autoridades competentes, en la investigación, enjuiciamiento e imposición de las sanciones penales por los delitos cometidos por los propietarios, operadores y usuarios de los vehículos del sistema, así como de los concesionarios y proveedores de los servicios;
+
+*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
+
+XIX. Expedir los permisos eventuales para la prestación del servicio público de transporte, previsto en la presente Ley, y su reglamento;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Planear el establecimiento o reestructuración de rutas del servicio de transporte público colectivo en coordinación con los Ayuntamientos a través de la instancia de planeación en la materia conforme a los instrumentos de planeación correspondiente;
+XX. Planear el establecimiento o reestructuración de rutas del servicio de transporte público colectivo en coordinación con los Ayuntamientos a través de la instancia de planeación en la materia conforme a los instrumentos de planeación correspondiente;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Realizar los estudios socioeconómicos y técnicos para determinar la viabilidad de otorgar o no, las concesiones o permisos del servicio público de transporte y emitir el dictamen vinculatorio correspondiente;
+XXI. Realizar los estudios socioeconómicos y técnicos para determinar la viabilidad de otorgar o no, las concesiones o permisos del servicio público de transporte y emitir el dictamen vinculatorio correspondiente;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Realizar la supervisión, vigilancia y control del servicio de transporte público de personas y de carga en el Estado;
+XXII. Realizar la supervisión, vigilancia y control del servicio de transporte público de personas y de carga en el Estado;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Elaborar, para su expedición, las normas técnicas, reglas, manuales de especificaciones y de operación de los servicios de transporte público, procurando su optimización; y
+XXIII. Elaborar, para su expedición, las normas técnicas, reglas, manuales de especificaciones y de operación de los servicios de transporte público, procurando su optimización; y
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Elaborar los programas de capacitación a conductores y prestadores de los servicios de transporte.
+XXIV. Elaborar los programas de capacitación a conductores y prestadores de los servicios de transporte.
 
 ##### Sección III · De la Secretaría de Bienestar y Desarrollo Sustentable
 
@@ -796,77 +796,77 @@ Elaborar los programas de capacitación a conductores y prestadores de los servi
 
 La SEBIDES, a través de su titular, tiene las siguientes atribuciones:
 
-(DEROGADA, P.O. 6 DE NOVIEMBRE DE 2024)
+I. (DEROGADA, P.O. 6 DE NOVIEMBRE DE 2024)
 
-(DEROGADA, P.O. 6 DE NOVIEMBRE DE 2024)
+II. (DEROGADA, P.O. 6 DE NOVIEMBRE DE 2024)
 
-Celebrar Convenios de Coordinación con los órdenes de Gobierno Federal y Municipal y, de Concertación con los Sectores Social y Privado, relativos a la prestación de los servicios de transporte público, así como para la mejora de la infraestructura vial;
+III. Celebrar Convenios de Coordinación con los órdenes de Gobierno Federal y Municipal y, de Concertación con los Sectores Social y Privado, relativos a la prestación de los servicios de transporte público, así como para la mejora de la infraestructura vial;
 
-(DEROGADA, P.O. 6 DE NOVIEMBRE DE 2024)
+IV. (DEROGADA, P.O. 6 DE NOVIEMBRE DE 2024)
 
-(DEROGADA, P.O. 6 DE NOVIEMBRE DE 2024)
+V. (DEROGADA, P.O. 6 DE NOVIEMBRE DE 2024)
 
-Administrar el Sistemas de Bicicleta Pública en el estado.
+VI. Administrar el Sistemas de Bicicleta Pública en el estado.
 
-Elaborar la declaratoria de necesidad para el otorgamiento de permisos del servicio público de carga, previa opinión del Consejo, así como para autorizar los permisos de servicio público de transporte;
+VII. Elaborar la declaratoria de necesidad para el otorgamiento de permisos del servicio público de carga, previa opinión del Consejo, así como para autorizar los permisos de servicio público de transporte;
 
-Apoyar técnicamente a los concesionarios del servicio de transporte público colectivo, en la planeación e implementación de sus estrategias de mejora continua e innovación de sus servicios;
+VIII. Apoyar técnicamente a los concesionarios del servicio de transporte público colectivo, en la planeación e implementación de sus estrategias de mejora continua e innovación de sus servicios;
 
-Impulsar una cultura vial del uso adecuado de los sistemas de transporte;
+IX. Impulsar una cultura vial del uso adecuado de los sistemas de transporte;
 
-Proveer lo necesario para el funcionamiento administrativo y operativo del Consejo al que refiere la presente Ley;
+X. Proveer lo necesario para el funcionamiento administrativo y operativo del Consejo al que refiere la presente Ley;
 
-Establecer, integrar, organizar y mantener actualizado el Registro de Movilidad en coordinación con la SAF, de acuerdo a lo que establece la presente Ley;
+XI. Establecer, integrar, organizar y mantener actualizado el Registro de Movilidad en coordinación con la SAF, de acuerdo a lo que establece la presente Ley;
 
-(DEROGADA, P.O. 6 DE NOVIEMBRE DE 2024)
+XII. (DEROGADA, P.O. 6 DE NOVIEMBRE DE 2024)
 
-Promover, en coordinación con las autoridades competentes y en los lugares que se requiera, un sistema de verificación vehicular obligatoria que podrá concesionarse, como medida de control y emisión de gases contaminantes;
+XIII. Promover, en coordinación con las autoridades competentes y en los lugares que se requiera, un sistema de verificación vehicular obligatoria que podrá concesionarse, como medida de control y emisión de gases contaminantes;
 
-Promover e impulsar los programas tendientes a la profesionalización de los agentes de tránsito y, en su caso, coadyuvar con las instituciones autorizadas para ello;
+XIV. Promover e impulsar los programas tendientes a la profesionalización de los agentes de tránsito y, en su caso, coadyuvar con las instituciones autorizadas para ello;
 
-(DEROGADA, P.O. 6 DE NOVIEMBRE DE 2024)
+XV. (DEROGADA, P.O. 6 DE NOVIEMBRE DE 2024)
 
-Apoyar técnicamente a los concesionarios y permisionarios del servicio de transporte público colectivo, en la planeación e implementación de sus estrategias de mejora continua e innovación de sus servicios;
+XVI. Apoyar técnicamente a los concesionarios y permisionarios del servicio de transporte público colectivo, en la planeación e implementación de sus estrategias de mejora continua e innovación de sus servicios;
 
-Elaborar los estudios a solicitud de la SGG sobre las tarifas del Servicio Público de Transporte;
+XVII. Elaborar los estudios a solicitud de la SGG sobre las tarifas del Servicio Público de Transporte;
 
-(DEROGADA, P.O. 6 DE NOVIEMBRE DE 2024)
+XVIII. (DEROGADA, P.O. 6 DE NOVIEMBRE DE 2024)
 
-Coadyuvar, a solicitud de las Dependencias Federales, Estatales y Municipales, en la elaboración de planes, programas y estudios en materia de tránsito, vialidades, desarrollo urbano y medio ambiente en el Estado de Sinaloa;
+XIX. Coadyuvar, a solicitud de las Dependencias Federales, Estatales y Municipales, en la elaboración de planes, programas y estudios en materia de tránsito, vialidades, desarrollo urbano y medio ambiente en el Estado de Sinaloa;
 
-Fomentar y difundir el reconocimiento y respeto de la jerarquización de la movilidad que prevé la Ley General, la Ley de Ordenamiento y la presente Ley;
+XX. Fomentar y difundir el reconocimiento y respeto de la jerarquización de la movilidad que prevé la Ley General, la Ley de Ordenamiento y la presente Ley;
 
-Atender las consultas que realicen los municipios y determinar sobre la apropiada congruencia, coordinación y ajuste de sus programas de movilidad, con los planes y programas estatales en materia de ordenamiento territorial y desarrollo urbano así como con el Programa Estatal;
+XXI. Atender las consultas que realicen los municipios y determinar sobre la apropiada congruencia, coordinación y ajuste de sus programas de movilidad, con los planes y programas estatales en materia de ordenamiento territorial y desarrollo urbano así como con el Programa Estatal;
 
-Gestionar los instrumentos en materia de restricciones de circulación en zonas determinadas; infraestructura peatonal, ciclista o de pacificación de tránsito; sistemas integrados de transporte; zonas de bajas o nulas emisiones; y restricciones de circulación para vehículos de carga y autos;
+XXII. Gestionar los instrumentos en materia de restricciones de circulación en zonas determinadas; infraestructura peatonal, ciclista o de pacificación de tránsito; sistemas integrados de transporte; zonas de bajas o nulas emisiones; y restricciones de circulación para vehículos de carga y autos;
 
-Determinar sobre la congruencia con los planes y programas estatales en materia de ordenamiento territorial y desarrollo urbano así como con el Programa Estatal;
+XXIII. Determinar sobre la congruencia con los planes y programas estatales en materia de ordenamiento territorial y desarrollo urbano así como con el Programa Estatal;
 
-Informar, difundir de manera amplia, sistemática y permanente el contenido, la aplicación y la evaluación de los programas de movilidad así como de los acuerdos de revisión y modificación de los mismos;
+XXIV. Informar, difundir de manera amplia, sistemática y permanente el contenido, la aplicación y la evaluación de los programas de movilidad así como de los acuerdos de revisión y modificación de los mismos;
 
-Proporcionar capacitación a los gobiernos municipales que lo soliciten, para la elaboración de su programa sectorial de movilidad, así como en la ejecución y evaluación de los mismos;
+XXV. Proporcionar capacitación a los gobiernos municipales que lo soliciten, para la elaboración de su programa sectorial de movilidad, así como en la ejecución y evaluación de los mismos;
 
-Promover la utilización de fuentes alternativas de energía para el transporte público, así como la aplicación de tecnologías que minimicen los efectos perjudiciales al ambiente;
+XXVI. Promover la utilización de fuentes alternativas de energía para el transporte público, así como la aplicación de tecnologías que minimicen los efectos perjudiciales al ambiente;
 
-Impulsar el desarrollo tecnológico de los servicios de transporte en el Estado para eficientar su operación, así como para garantizar la accesibilidad y seguridad a los usuarios;
+XXVII. Impulsar el desarrollo tecnológico de los servicios de transporte en el Estado para eficientar su operación, así como para garantizar la accesibilidad y seguridad a los usuarios;
 
-Realizar estudios, análisis, investigaciones y evaluaciones técnicas para el desarrollo y mejoramiento de los modelos más adecuados al impulso de las diferentes alternativas de Movilidad y de los servicios de transportación masiva en el Estado;
+XXVIII. Realizar estudios, análisis, investigaciones y evaluaciones técnicas para el desarrollo y mejoramiento de los modelos más adecuados al impulso de las diferentes alternativas de Movilidad y de los servicios de transportación masiva en el Estado;
 
-Planear, coordinar y evaluar el Programas Estatal, conforme a las disposiciones legales vigentes y los acuerdos que emita el Ejecutivo del Estado;
+XXIX. Planear, coordinar y evaluar el Programas Estatal, conforme a las disposiciones legales vigentes y los acuerdos que emita el Ejecutivo del Estado;
 
-Tramitar y resolver los recursos administrativos de su competencia;
+XXX. Tramitar y resolver los recursos administrativos de su competencia;
 
-Desarrollar campañas de difusión estatal para detectar y prevenir violencia contra las mujeres y niñas en el uso del servicio del transporte público y de la vía pública;
+XXXI. Desarrollar campañas de difusión estatal para detectar y prevenir violencia contra las mujeres y niñas en el uso del servicio del transporte público y de la vía pública;
 
-(DEROGADA, P.O. 6 DE NOVIEMBRE DE 2024)
+XXXII. (DEROGADA, P.O. 6 DE NOVIEMBRE DE 2024)
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Ejecutar y evaluar la política pública de Movilidad y Seguridad Vial;
+XXXIII. Ejecutar y evaluar la política pública de Movilidad y Seguridad Vial;
 
-Establecer convenios de coordinación a que hubiera lugar con las Autoridades Federales, con otras Entidades y con los Ayuntamientos de los Municipios del Estado, para acordar acciones conjuntas que favorezcan los procesos de movilidad; y
+XXXIV. Establecer convenios de coordinación a que hubiera lugar con las Autoridades Federales, con otras Entidades y con los Ayuntamientos de los Municipios del Estado, para acordar acciones conjuntas que favorezcan los procesos de movilidad; y
 
-Aquellas que con carácter de delegables, que le otorgue el Ejecutivo del Estado y las demás que en esta materia le confiera la normatividad aplicable.
+XXXV. Aquellas que con carácter de delegables, que le otorgue el Ejecutivo del Estado y las demás que en esta materia le confiera la normatividad aplicable.
 
 ##### Sección IV · De la Secretaría de Administración y Finanzas
 
@@ -874,15 +874,15 @@ Aquellas que con carácter de delegables, que le otorgue el Ejecutivo del Estado
 
 Corresponde a la SAF a través de su titular, las siguientes atribuciones:
 
-Coordinar la operación, formulación y vigilancia de los fondos y fideicomisos creados en materia de movilidad, de conformidad con la normatividad aplicable;
+I. Coordinar la operación, formulación y vigilancia de los fondos y fideicomisos creados en materia de movilidad, de conformidad con la normatividad aplicable;
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Proponer al Gobernador del Estado, en coordinación con la SGG y la SEBIDES, los planes de financiamiento público de la movilidad, de acuerdo con los instrumentos de planeación en la materia, garantizando la disciplina fiscal y la aplicación del gasto a los proyectos prioritarios;
+II. Proponer al Gobernador del Estado, en coordinación con la SGG y la SEBIDES, los planes de financiamiento público de la movilidad, de acuerdo con los instrumentos de planeación en la materia, garantizando la disciplina fiscal y la aplicación del gasto a los proyectos prioritarios;
 
-Recaudar los diversos conceptos tributarios que deberán cubrir las personas en materia de servicios de movilidad y transporte a que se refiere la presente Ley, con excepción de aquellos que se deriven de las atribuciones que la misma señale como competencia de los municipios; y
+III. Recaudar los diversos conceptos tributarios que deberán cubrir las personas en materia de servicios de movilidad y transporte a que se refiere la presente Ley, con excepción de aquellos que se deriven de las atribuciones que la misma señale como competencia de los municipios; y
 
-Las demás que le atribuyan la presente Ley y demás normatividad aplicable.
+IV. Las demás que le atribuyan la presente Ley y demás normatividad aplicable.
 
 ##### Sección V · De los Municipios
 
@@ -892,55 +892,55 @@ Las demás que le atribuyan la presente Ley y demás normatividad aplicable.
 
 Corresponde a los Municipios, de conformidad con el artículo 115 de la Constitución Política de los Estados Unidos Mexicanos y la Ley General en el ámbito de sus respectivas jurisdicciones, las siguientes facultades:
 
-Participar en el Sistema Nacional de Movilidad y Seguridad Vial, de conformidad los lineamientos que establezca el Sistema Nacional;
+I. Participar en el Sistema Nacional de Movilidad y Seguridad Vial, de conformidad los lineamientos que establezca el Sistema Nacional;
 
-Formular, aprobar, administrar y ejecutar los programas municipales en materia de movilidad y seguridad vial, conforme a lo establecido en el Plan Estatal de Desarrollo, y los Convenios de Coordinación; así como conducir, evaluar y vigilar la política conforme a lo establecido por esta Ley, sus principios y jerarquía de la movilidad;
+II. Formular, aprobar, administrar y ejecutar los programas municipales en materia de movilidad y seguridad vial, conforme a lo establecido en el Plan Estatal de Desarrollo, y los Convenios de Coordinación; así como conducir, evaluar y vigilar la política conforme a lo establecido por esta Ley, sus principios y jerarquía de la movilidad;
 
-Vigilar el cumplimiento de las Normas Oficiales Mexicanas expedidas por la Federación, en materia de movilidad y seguridad vial;
+III. Vigilar el cumplimiento de las Normas Oficiales Mexicanas expedidas por la Federación, en materia de movilidad y seguridad vial;
 
-Participar con las autoridades federales, estatales y de otros municipios en la planeación, regulación, instrumentación e implementación de los Convenios de Coordinación;
+IV. Participar con las autoridades federales, estatales y de otros municipios en la planeación, regulación, instrumentación e implementación de los Convenios de Coordinación;
 
-Constituir las instancias locales y de coordinación para la implementación de acciones integrales, acciones afirmativas transversales en materia de movilidad, en apego a esta Ley y demás disposiciones legales;
+V. Constituir las instancias locales y de coordinación para la implementación de acciones integrales, acciones afirmativas transversales en materia de movilidad, en apego a esta Ley y demás disposiciones legales;
 
-Celebrar convenios de coordinación con la Federación, otras entidades federativas, y municipios para la implementación de acciones específicas, obras e inversiones en la materia, así como aquellas que prioricen la movilidad de los grupos en situación de vulnerabilidad;
+VI. Celebrar convenios de coordinación con la Federación, otras entidades federativas, y municipios para la implementación de acciones específicas, obras e inversiones en la materia, así como aquellas que prioricen la movilidad de los grupos en situación de vulnerabilidad;
 
-Facilitar y participar en los sistemas de movilidad del Estado, en los términos que establece la Ley General, garantizando que las vías proporcionen un nivel de servicio adecuado para todas las personas, considerando su interseccionalidad, sin importar el modo de transporte que utilicen;
+VII. Facilitar y participar en los sistemas de movilidad del Estado, en los términos que establece la Ley General, garantizando que las vías proporcionen un nivel de servicio adecuado para todas las personas, considerando su interseccionalidad, sin importar el modo de transporte que utilicen;
 
-Desarrollar estrategias, programas y proyectos para la movilidad, fomentando y priorizando el uso del transporte público y los modos no motorizados;
+VIII. Desarrollar estrategias, programas y proyectos para la movilidad, fomentando y priorizando el uso del transporte público y los modos no motorizados;
 
-Promover que las vialidades existentes y los nuevos desarrollos urbanos cuenten con Sistema de Ciclovías, accesibilidad universal, estacionamiento para bicicletas, a fin de promover el uso de transporte no contaminante y no motorizado de acuerdo a la jerarquía vial; sin perjuicio de las acciones que deban ejecutarse en coordinación con el Estado y con otros municipios;
+IX. Promover que las vialidades existentes y los nuevos desarrollos urbanos cuenten con Sistema de Ciclovías, accesibilidad universal, estacionamiento para bicicletas, a fin de promover el uso de transporte no contaminante y no motorizado de acuerdo a la jerarquía vial; sin perjuicio de las acciones que deban ejecutarse en coordinación con el Estado y con otros municipios;
 
-Participar en la integración y mantenimiento del Registro de Movilidad previsto en esta Ley;
+X. Participar en la integración y mantenimiento del Registro de Movilidad previsto en esta Ley;
 
-Asignar, gestionar y administrar recursos para apoyar e implementar acciones y proyectos en materia de movilidad, su infraestructura, servicios auxiliares, operación y capacitación de las personas operadoras, transporte y seguridad vial, promoviendo una mejor utilización de las vías conforme a la jerarquía de la movilidad;
+XI. Asignar, gestionar y administrar recursos para apoyar e implementar acciones y proyectos en materia de movilidad, su infraestructura, servicios auxiliares, operación y capacitación de las personas operadoras, transporte y seguridad vial, promoviendo una mejor utilización de las vías conforme a la jerarquía de la movilidad;
 
-Establecer los mecanismos necesarios para mejorar la seguridad vial, de conformidad con la jerarquía de la movilidad y sus necesidades;
+XII. Establecer los mecanismos necesarios para mejorar la seguridad vial, de conformidad con la jerarquía de la movilidad y sus necesidades;
 
-Realizar estudios para el diseño, modificación y adecuación de las vías en los centros de población, de conformidad con lo establecido en la Ley General y las necesidades territoriales;
+XIII. Realizar estudios para el diseño, modificación y adecuación de las vías en los centros de población, de conformidad con lo establecido en la Ley General y las necesidades territoriales;
 
-Implementar dispositivos para el control del tránsito que deban ser utilizados en los centros de población de su competencia;
+XIV. Implementar dispositivos para el control del tránsito que deban ser utilizados en los centros de población de su competencia;
 
-Establecer la categoría, sentidos de circulación, señalética y demás características de las vías en su territorio;
+XV. Establecer la categoría, sentidos de circulación, señalética y demás características de las vías en su territorio;
 
-Expedir las autorizaciones, licencias o permisos para la realización de obras de infraestructura para la movilidad, con estricto apego a las normas jurídicas locales, planes o programas;
+XVI. Expedir las autorizaciones, licencias o permisos para la realización de obras de infraestructura para la movilidad, con estricto apego a las normas jurídicas locales, planes o programas;
 
-Realizar estudios de impacto de movilidad en el ámbito de su competencia, incluyendo criterios de sustentabilidad, perspectiva de género, entre otros que se consideren relevantes;
+XVII. Realizar estudios de impacto de movilidad en el ámbito de su competencia, incluyendo criterios de sustentabilidad, perspectiva de género, entre otros que se consideren relevantes;
 
-Autorizar las áreas de transferencia para el transporte en su territorio;
+XVIII. Autorizar las áreas de transferencia para el transporte en su territorio;
 
-Regular el servicio del estacionamiento en vía pública;
+XIX. Regular el servicio del estacionamiento en vía pública;
 
-Impulsar la accesibilidad e inclusión de personas con discapacidad y personas con movilidad limitada a los servicios públicos de transporte de pasajeros, así como su desplazamiento seguro y efectivo en las vías a través de infraestructura adecuada;
+XX. Impulsar la accesibilidad e inclusión de personas con discapacidad y personas con movilidad limitada a los servicios públicos de transporte de pasajeros, así como su desplazamiento seguro y efectivo en las vías a través de infraestructura adecuada;
 
-Mantener, en el ámbito de sus atribuciones, las vías libres de obstáculos y elementos que impidan, dificulten, generen un riesgo u obstaculicen el tránsito peatonal y vehicular, excepto en aquellos casos debidamente autorizados y respetando la jerarquía de la movilidad;
+XXI. Mantener, en el ámbito de sus atribuciones, las vías libres de obstáculos y elementos que impidan, dificulten, generen un riesgo u obstaculicen el tránsito peatonal y vehicular, excepto en aquellos casos debidamente autorizados y respetando la jerarquía de la movilidad;
 
-Instrumentar programas y campañas de cultura de la movilidad, que fomenten la prevención de los siniestros de tránsito;
+XXII. Instrumentar programas y campañas de cultura de la movilidad, que fomenten la prevención de los siniestros de tránsito;
 
-Implementar programas especiales de seguridad vial en los entornos escolares y puntos de alta afluencia de personas;
+XXIII. Implementar programas especiales de seguridad vial en los entornos escolares y puntos de alta afluencia de personas;
 
-Prever en su legislación aplicable, que los desarrollos inmobiliarios cuenten con el criterio de calle completa; y
+XXIV. Prever en su legislación aplicable, que los desarrollos inmobiliarios cuenten con el criterio de calle completa; y
 
-Las demás previstas para el cumplimiento de la presente Ley.
+XXV. Las demás previstas para el cumplimiento de la presente Ley.
 
 #### Capítulo II · DE LA COLABORACIÓN ENTRE AUTORIDADES
 
@@ -988,19 +988,19 @@ Los proyectos y acciones en materia de transporte y movilidad que realicen el Es
 
 Serán instrumentos de financiamiento público los programas, acciones y proyectos de inversión relacionados con la movilidad y la seguridad vial que desarrollen las autoridades competentes, y se enfocarán prioritariamente en lo siguiente:
 
-Implementar mejoras a la infraestructura para la movilidad no motorizada y peatonal, así como efectuar acciones para la integración y fortalecimiento del servicio de transporte público, con el fin de promover su uso y cumplir con el objeto de esta Ley;
+I. Implementar mejoras a la infraestructura para la movilidad no motorizada y peatonal, así como efectuar acciones para la integración y fortalecimiento del servicio de transporte público, con el fin de promover su uso y cumplir con el objeto de esta Ley;
 
-La mejora de la infraestructura para la movilidad, servicios auxiliares y el transporte que promuevan el diseño universal y la seguridad vial;
+II. La mejora de la infraestructura para la movilidad, servicios auxiliares y el transporte que promuevan el diseño universal y la seguridad vial;
 
-Desarrollar políticas para reducir siniestros de tránsito, así como proyectos estratégicos de infraestructura para la movilidad y seguridad vial, priorizando aquellos enfocados en proteger la vida e integridad de las personas usuarias de las vías, donde se considere los factores de riesgo;
+III. Desarrollar políticas para reducir siniestros de tránsito, así como proyectos estratégicos de infraestructura para la movilidad y seguridad vial, priorizando aquellos enfocados en proteger la vida e integridad de las personas usuarias de las vías, donde se considere los factores de riesgo;
 
-Impulsar la planeación de la movilidad y la seguridad vial orientada al fortalecimiento y a mejorar las condiciones del transporte público, su integración con el territorio, así como la distribución eficiente de bienes y mercancías;
+IV. Impulsar la planeación de la movilidad y la seguridad vial orientada al fortalecimiento y a mejorar las condiciones del transporte público, su integración con el territorio, así como la distribución eficiente de bienes y mercancías;
 
-Realizar estudios para la innovación, el desarrollo tecnológico e informático, así como para promover la movilidad no motorizada y el transporte público en los centros de población con menores ingresos;
+V. Realizar estudios para la innovación, el desarrollo tecnológico e informático, así como para promover la movilidad no motorizada y el transporte público en los centros de población con menores ingresos;
 
-Desarrollar programas de información, educación e investigación en materia de sensibilización, educación y formación sobre movilidad y seguridad vial; y
+VI. Desarrollar programas de información, educación e investigación en materia de sensibilización, educación y formación sobre movilidad y seguridad vial; y
 
-Otros que permitan el cumplimiento de esta Ley, sus principios y objetivos conforme a la jerarquía de la movilidad.
+VII. Otros que permitan el cumplimiento de esta Ley, sus principios y objetivos conforme a la jerarquía de la movilidad.
 
 ##### Sección II · Del Fondo Estatal para la Movilidad Sustentable y Seguridad Vial
 
@@ -1012,21 +1012,21 @@ El Fondo Estatal para la Movilidad Sustentable y Seguridad Vial, será de carác
 
 Los recursos del Fondo estarán integrados por:
 
-Los recursos destinados para ese efecto en el Presupuesto de Egresos del Estado;
+I. Los recursos destinados para ese efecto en el Presupuesto de Egresos del Estado;
 
-Los productos de sus operaciones y de la inversión de fondos;
+II. Los productos de sus operaciones y de la inversión de fondos;
 
-Los relativos al pago de derechos correspondientes a la resolución administrativa de impacto de movilidad y cualquier otro tipo de ingresos por la realización de acciones de compensación de los efectos negativos sobre la movilidad y la calidad de vida que, en su caso, le sean transferidos por la SAF, en términos de los ordenamientos jurídicos aplicables y previo acuerdo con el Ejecutivo Estatal;
+III. Los relativos al pago de derechos correspondientes a la resolución administrativa de impacto de movilidad y cualquier otro tipo de ingresos por la realización de acciones de compensación de los efectos negativos sobre la movilidad y la calidad de vida que, en su caso, le sean transferidos por la SAF, en términos de los ordenamientos jurídicos aplicables y previo acuerdo con el Ejecutivo Estatal;
 
-Lo relativo al pago de derechos correspondientes por acciones conjuntas y con acuerdos previos con los Ayuntamientos, en materia de tránsito y vialidad;
+IV. Lo relativo al pago de derechos correspondientes por acciones conjuntas y con acuerdos previos con los Ayuntamientos, en materia de tránsito y vialidad;
 
-Los recursos no tarifarios, entendidos como los provenientes de la publicidad exhibida en el equipamiento, mobiliario e instalaciones del SIT.
+V. Los recursos no tarifarios, entendidos como los provenientes de la publicidad exhibida en el equipamiento, mobiliario e instalaciones del SIT.
 
-Las herencias, legados y donaciones que reciba;
+VI. Las herencias, legados y donaciones que reciba;
 
-Las aportaciones mensuales de las empresas que tengan registro para funcionar como operadoras de redes de gestión de la demanda en los términos de la presente Ley; y
+VII. Las aportaciones mensuales de las empresas que tengan registro para funcionar como operadoras de redes de gestión de la demanda en los términos de la presente Ley; y
 
-Los demás recursos que se generen por cualquier otro concepto.
+VIII. Los demás recursos que se generen por cualquier otro concepto.
 
 ### Título CUARTO · ÓRGANOS DELIBERATIVOS Y AUXILIARES
 
@@ -1040,13 +1040,13 @@ El Ejecutivo del Estado y los Municipios ejercerán sus facultades en materia de
 
 Son organismos de participación social y gestión ciudadana en materia de movilidad los previstos en materia de desarrollo urbano y ordenamiento territorial de la Ley de Ordenamiento siguientes:
 
-El Consejo Estatal de Ordenamiento Territorial y Desarrollo Urbano;
+I. El Consejo Estatal de Ordenamiento Territorial y Desarrollo Urbano;
 
-Los Consejos Municipales de Ordenamiento Territorial, Desarrollo Urbano y Vivienda;
+II. Los Consejos Municipales de Ordenamiento Territorial, Desarrollo Urbano y Vivienda;
 
-Observatorio Ciudadano; y
+III. Observatorio Ciudadano; y
 
-Los organismos que el Estado y los Municipios crean conveniente instituir.
+IV. Los organismos que el Estado y los Municipios crean conveniente instituir.
 
 ##### Sección I · Del Consejo Estatal de Ordenamiento Territorial y Desarrollo Urbano
 
@@ -1108,11 +1108,11 @@ Son organismos auxiliares las dependencias y entidades encargadas de coadyuvar c
 
 Son organismos auxiliares en materia de movilidad, los siguientes:
 
-El Comité Resolutivo;
+I. El Comité Resolutivo;
 
-El Consejo de Movilidad; y
+II. El Consejo de Movilidad; y
 
-Comisión para el financiamiento de la movilidad sustentable;
+III. Comisión para el financiamiento de la movilidad sustentable;
 
 ##### Sección I · Del Comité Resolutivo
 
@@ -1156,13 +1156,13 @@ La planeación, las políticas y programas para la movilidad y seguridad vial se
 
 Deberán contener las previsiones necesarias para garantizar, al menos, lo siguiente:
 
-Que los servicios de transporte prevean vehículos y entornos con diseño universal y en su caso, con ayudas técnicas para la accesibilidad de personas con discapacidad y movilidad limitada, con las acciones afirmativas y los ajustes razonables que se requieran para ello;
+I. Que los servicios de transporte prevean vehículos y entornos con diseño universal y en su caso, con ayudas técnicas para la accesibilidad de personas con discapacidad y movilidad limitada, con las acciones afirmativas y los ajustes razonables que se requieran para ello;
 
-Que las vías y el espacio público se diseñen contemplando infraestructura que permita que las personas con discapacidad y movilidad limitada se desplacen de manera segura, tales como rutas accesibles, señales auditivas, visuales, táctiles, rampas, entre otras;
+II. Que las vías y el espacio público se diseñen contemplando infraestructura que permita que las personas con discapacidad y movilidad limitada se desplacen de manera segura, tales como rutas accesibles, señales auditivas, visuales, táctiles, rampas, entre otras;
 
-Que se contribuya a la accesibilidad de las personas con discapacidad y movilidad limitada, aportando especificaciones de diseño universal que permitan construir un entorno incluyente; y
+III. Que se contribuya a la accesibilidad de las personas con discapacidad y movilidad limitada, aportando especificaciones de diseño universal que permitan construir un entorno incluyente; y
 
-Que las modalidades de transporte en las zonas remotas y de difícil acceso, así como en los territorios insulares contemplen las rutas y los servicios más seguros, incluyentes, accesibles y asequibles para las personas.
+IV. Que las modalidades de transporte en las zonas remotas y de difícil acceso, así como en los territorios insulares contemplen las rutas y los servicios más seguros, incluyentes, accesibles y asequibles para las personas.
 
 ###### Artículo 42.
 
@@ -1170,45 +1170,45 @@ Que las modalidades de transporte en las zonas remotas y de difícil acceso, as�
 
 La planeación de la movilidad y de la seguridad vial integrará los principios y jerarquía de la movilidad establecidos en esta Ley, observando las siguientes acciones:
 
-Adoptar medidas para garantizar la protección de la vida, salud y de la integridad física de todas las personas usuarias de la vía;
+I. Adoptar medidas para garantizar la protección de la vida, salud y de la integridad física de todas las personas usuarias de la vía;
 
-Adoptar las medidas necesarias para prevenir todo tipo de violencia que atente contra la dignidad e integridad de las personas que pertenecen a los grupos en situación de vulnerabilidad;
+II. Adoptar las medidas necesarias para prevenir todo tipo de violencia que atente contra la dignidad e integridad de las personas que pertenecen a los grupos en situación de vulnerabilidad;
 
-Impulsar programas y proyectos de movilidad con políticas de proximidad que faciliten la accesibilidad entre la vivienda, el trabajo y servicios educativos, de salud, culturales y complementarios, a fin de reducir las externalidades negativas del transporte urbano;
+III. Impulsar programas y proyectos de movilidad con políticas de proximidad que faciliten la accesibilidad entre la vivienda, el trabajo y servicios educativos, de salud, culturales y complementarios, a fin de reducir las externalidades negativas del transporte urbano;
 
-Establecer medidas que incentiven el uso del transporte público, vehículos no motorizados, vehículos no contaminantes y otros modos de movilidad de alta eficiencia energética, cuando el entorno lo permita y bajo un enfoque sistémico;
+IV. Establecer medidas que incentiven el uso del transporte público, vehículos no motorizados, vehículos no contaminantes y otros modos de movilidad de alta eficiencia energética, cuando el entorno lo permita y bajo un enfoque sistémico;
 
-Establecer medidas que fomenten una movilidad sustentable y que satisfagan las necesidades de desplazamiento de la población;
+V. Establecer medidas que fomenten una movilidad sustentable y que satisfagan las necesidades de desplazamiento de la población;
 
-Priorizar la planeación de los sistemas de transporte público, de la estructura vial y de la movilidad no motorizada y tracción humana;
+VI. Priorizar la planeación de los sistemas de transporte público, de la estructura vial y de la movilidad no motorizada y tracción humana;
 
-Establecer acciones afirmativas y ajustes razonables en materia de accesibilidad y diseño universal, en los sistemas de movilidad y en la estructura vial, con especial atención a los requerimientos de personas con discapacidad y movilidad limitada, y otros grupos en situación de vulnerabilidad que así lo requieran;
+VII. Establecer acciones afirmativas y ajustes razonables en materia de accesibilidad y diseño universal, en los sistemas de movilidad y en la estructura vial, con especial atención a los requerimientos de personas con discapacidad y movilidad limitada, y otros grupos en situación de vulnerabilidad que así lo requieran;
 
-Promover la capacitación de las personas que operan los servicios de transporte público y servicios de emergencia en Lengua de Señas Mexicana;
+VIII. Promover la capacitación de las personas que operan los servicios de transporte público y servicios de emergencia en Lengua de Señas Mexicana;
 
-Promover acciones para hacer más eficiente la distribución de bienes y mercancías, con objeto de aumentar la productividad en los centros de población y minimizar los impactos negativos de los vehículos de carga en los sistemas de movilidad;
+IX. Promover acciones para hacer más eficiente la distribución de bienes y mercancías, con objeto de aumentar la productividad en los centros de población y minimizar los impactos negativos de los vehículos de carga en los sistemas de movilidad;
 
-Promover acciones que contribuyan a mejorar la calidad del medio ambiente, a través de la reducción de la contaminación del aire, las emisiones de gases de efecto invernadero, el consumo de energía y el ruido, derivados del impacto de la movilidad;
+X. Promover acciones que contribuyan a mejorar la calidad del medio ambiente, a través de la reducción de la contaminación del aire, las emisiones de gases de efecto invernadero, el consumo de energía y el ruido, derivados del impacto de la movilidad;
 
-Promover la participación ciudadana en la toma de decisiones en materia de movilidad dentro de los procesos de planeación;
+XI. Promover la participación ciudadana en la toma de decisiones en materia de movilidad dentro de los procesos de planeación;
 
-Incrementar la resiliencia del sistema de movilidad y seguridad vial fomentando diversas opciones de transporte;
+XII. Incrementar la resiliencia del sistema de movilidad y seguridad vial fomentando diversas opciones de transporte;
 
-Definir estrategias que mejoren y faciliten el acceso e inclusión de las mujeres en los sistemas de movilidad conforme a sus necesidades en un marco de seguridad;
+XIII. Definir estrategias que mejoren y faciliten el acceso e inclusión de las mujeres en los sistemas de movilidad conforme a sus necesidades en un marco de seguridad;
 
-Establecer medidas para el uso de una metodología basada en la perspectiva de género, que garantice el diseño de soluciones a través de acciones afirmativas, prioritariamente con el objetivo de erradicar las violencias de género al hacer uso de la vía. Lo anterior debe tomar en consideración la interseccionalidad de las mujeres, y los principios de equidad y transversalidad;
+XIV. Establecer medidas para el uso de una metodología basada en la perspectiva de género, que garantice el diseño de soluciones a través de acciones afirmativas, prioritariamente con el objetivo de erradicar las violencias de género al hacer uso de la vía. Lo anterior debe tomar en consideración la interseccionalidad de las mujeres, y los principios de equidad y transversalidad;
 
-Establecer mecanismos y acciones de coordinación administrativa y de concertación entre los sectores público, privado y social en materia de movilidad y seguridad vial;
+XV. Establecer mecanismos y acciones de coordinación administrativa y de concertación entre los sectores público, privado y social en materia de movilidad y seguridad vial;
 
-Garantizar que los factores como la velocidad y la circulación cercana a vehículos motorizados no pongan en riesgo a personas peatonas y usuarias de vehículos motorizados y de tracción humana, en particular a la niñez, personas adultas mayores, con discapacidad o con movilidad limitada y grupos en situación de vulnerabilidad;
+XVI. Garantizar que los factores como la velocidad y la circulación cercana a vehículos motorizados no pongan en riesgo a personas peatonas y usuarias de vehículos motorizados y de tracción humana, en particular a la niñez, personas adultas mayores, con discapacidad o con movilidad limitada y grupos en situación de vulnerabilidad;
 
-Promover el fortalecimiento del transporte público de pasajeros individual y colectivo para asegurar la accesibilidad igualitaria e incluyente de las personas usuarias de la vía y hacer uso de las tecnologías de la información y comunicación disponibles;
+XVII. Promover el fortalecimiento del transporte público de pasajeros individual y colectivo para asegurar la accesibilidad igualitaria e incluyente de las personas usuarias de la vía y hacer uso de las tecnologías de la información y comunicación disponibles;
 
-Considerar el vínculo de la movilidad con los planes o programas de desarrollo urbano, para lo cual deberán tomar en cuenta los lineamientos y estrategias contenidas en los programas de ordenamiento ecológico del territorio y protección al medio ambiente, conforme a las disposiciones jurídicas ambientales aplicables;
+XVIII. Considerar el vínculo de la movilidad con los planes o programas de desarrollo urbano, para lo cual deberán tomar en cuenta los lineamientos y estrategias contenidas en los programas de ordenamiento ecológico del territorio y protección al medio ambiente, conforme a las disposiciones jurídicas ambientales aplicables;
 
-Los planes o programas de desarrollo urbano deberán considerar las Normas Oficiales Mexicanas emitidas en materia de movilidad y transporte; y
+XIX. Los planes o programas de desarrollo urbano deberán considerar las Normas Oficiales Mexicanas emitidas en materia de movilidad y transporte; y
 
-Implementar estrategias de movilidad urbana, interurbana y rural sostenible a mediano y largo plazo privilegiando el establecimiento de transporte colectivo, de movilidad no motorizada y de tracción humana y otros medios de alta eficiencia energética y ambiental.
+XX. Implementar estrategias de movilidad urbana, interurbana y rural sostenible a mediano y largo plazo privilegiando el establecimiento de transporte colectivo, de movilidad no motorizada y de tracción humana y otros medios de alta eficiencia energética y ambiental.
 
 ###### Artículo 43.
 
@@ -1216,11 +1216,11 @@ Implementar estrategias de movilidad urbana, interurbana y rural sostenible a me
 
 En la planeación y diseño de la movilidad y la seguridad vial, así como en los diferentes componentes de los sistemas de movilidad y en la toma de decisiones, las autoridades competentes deberán fomentar y garantizar la participación de las mujeres, considerando su interseccionalidad, además de:
 
-Implementar acciones y mecanismos dentro de los sistemas de movilidad y seguridad vial, así como de las autoridades responsables del territorio, para fortalecer la información disponible y los diagnósticos, que promuevan la implementación de acciones afirmativas y con perspectiva de género que mejoren y hagan más segura, incluyente y eficiente la experiencia de la movilidad de las mujeres y de la movilidad de cuidado;
+I. Implementar acciones y mecanismos dentro de los sistemas de movilidad y seguridad vial, así como de las autoridades responsables del territorio, para fortalecer la información disponible y los diagnósticos, que promuevan la implementación de acciones afirmativas y con perspectiva de género que mejoren y hagan más segura, incluyente y eficiente la experiencia de la movilidad de las mujeres y de la movilidad de cuidado;
 
-Incluir en las estrategias e instrumentos de movilidad y seguridad vial, en los tres órdenes de gobierno, acciones afirmativas y con perspectiva de género para prevenir y erradicar las violencias de género. Dichas acciones serán implementadas bajo el principio de transversalidad con las autoridades competentes en los ámbitos de seguridad ciudadana, derechos humanos, entre otras. Esto también incluirá la capacitación en la materia y sensibilización de género de las personas responsables de diseñar, operar y evaluar los sistemas de movilidad; y
+II. Incluir en las estrategias e instrumentos de movilidad y seguridad vial, en los tres órdenes de gobierno, acciones afirmativas y con perspectiva de género para prevenir y erradicar las violencias de género. Dichas acciones serán implementadas bajo el principio de transversalidad con las autoridades competentes en los ámbitos de seguridad ciudadana, derechos humanos, entre otras. Esto también incluirá la capacitación en la materia y sensibilización de género de las personas responsables de diseñar, operar y evaluar los sistemas de movilidad; y
 
-Considerar en la planeación de la movilidad y la seguridad vial los criterios y contenido de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, y demás legislación en materia de prevención de la violencia en razón de género, así como incorporar recomendaciones y políticas para asegurar la integridad, dignidad y libertad de las mujeres al hacer uso de la vía, emitidas por el Instituto Nacional de las Mujeres, la Comisión Nacional de los Derechos Humanos, y demás dependencias estatales y municipales relevantes, así como de la sociedad civil y organismos internacionales.
+III. Considerar en la planeación de la movilidad y la seguridad vial los criterios y contenido de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, y demás legislación en materia de prevención de la violencia en razón de género, así como incorporar recomendaciones y políticas para asegurar la integridad, dignidad y libertad de las mujeres al hacer uso de la vía, emitidas por el Instituto Nacional de las Mujeres, la Comisión Nacional de los Derechos Humanos, y demás dependencias estatales y municipales relevantes, así como de la sociedad civil y organismos internacionales.
 
 ### Título SEXTO · DEL SISTEMA ESTATAL DE MOVILIDAD Y SEGURIDAD VIAL
 
@@ -1234,21 +1234,21 @@ El Sistema Estatal de Movilidad y Seguridad Vial es el mecanismo de coordinació
 
 El Sistema Estatal de Movilidad y Seguridad Vial estará integrado por las personas titulares o representantes legales de:
 
-La Secretaría General de Gobierno;
+I. La Secretaría General de Gobierno;
 
-La Secretaría de Bienestar y Desarrollo Sustentable;
+II. La Secretaría de Bienestar y Desarrollo Sustentable;
 
-La Secretaría de Salud;
+III. La Secretaría de Salud;
 
-La Secretaría de Administración y Fianzas;
+IV. La Secretaría de Administración y Fianzas;
 
-La Secretaría de Obras Públicas;
+V. La Secretaría de Obras Públicas;
 
-La Secretaría de Seguridad Pública;
+VI. La Secretaría de Seguridad Pública;
 
-El Secretariado Ejecutivo del Sistema Estatal de Seguridad Pública; y
+VII. El Secretariado Ejecutivo del Sistema Estatal de Seguridad Pública; y
 
-Los Municipios que conforman el Estado de Sinaloa.
+VIII. Los Municipios que conforman el Estado de Sinaloa.
 
 La presidencia del Sistema Estatal será ejercida de manera rotativa, de forma anual, entre la Secretaría General de Gobierno y la Secretaría de Bienestar y Desarrollo Sustentable.
 
@@ -1256,49 +1256,49 @@ La integración, organización y funcionamiento del Sistema Estatal se establece
 
 El Sistema Estatal de Movilidad y Seguridad Vial, tendrá las siguientes facultades:
 
-Emitir los lineamientos para su organización y operación;
+I. Emitir los lineamientos para su organización y operación;
 
-Establecer la instancia que fungirá como órgano técnico de apoyo para el seguimiento de los acuerdos y resoluciones que se emitan;
+II. Establecer la instancia que fungirá como órgano técnico de apoyo para el seguimiento de los acuerdos y resoluciones que se emitan;
 
-Emitir acuerdos y resoluciones generales para el funcionamiento del Sistema Estatal de Movilidad y Seguridad Vial;
+III. Emitir acuerdos y resoluciones generales para el funcionamiento del Sistema Estatal de Movilidad y Seguridad Vial;
 
-Establecer las bases de planeación, operación, funcionamiento y evaluación de las políticas en materia de movilidad y seguridad vial;
+IV. Establecer las bases de planeación, operación, funcionamiento y evaluación de las políticas en materia de movilidad y seguridad vial;
 
-Establecer de manera transversal los mecanismos y criterios de la vinculación de la movilidad y la seguridad vial como fenómenos multifactoriales y multidisciplinarios con el transporte, la accesibilidad, tránsito, ordenamiento territorial, desarrollo urbano, medio ambiente, cambio climático, desarrollo sostenible y espacio público, así como el ejercicio de los derechos sociales relacionados con accesibilidad, que deberán ser observados para la coordinación entre las autoridades de los tres órdenes de gobierno;
+V. Establecer de manera transversal los mecanismos y criterios de la vinculación de la movilidad y la seguridad vial como fenómenos multifactoriales y multidisciplinarios con el transporte, la accesibilidad, tránsito, ordenamiento territorial, desarrollo urbano, medio ambiente, cambio climático, desarrollo sostenible y espacio público, así como el ejercicio de los derechos sociales relacionados con accesibilidad, que deberán ser observados para la coordinación entre las autoridades de los tres órdenes de gobierno;
 
-Diseñar y aprobar la política estatal en materia de movilidad y seguridad vial, la cual retomará las opiniones de los grupos de la sociedad civil, de los pueblos y comunidades indígenas y organizaciones de personas con discapacidad, según los estándares que aplican a cada grupo;
+VI. Diseñar y aprobar la política estatal en materia de movilidad y seguridad vial, la cual retomará las opiniones de los grupos de la sociedad civil, de los pueblos y comunidades indígenas y organizaciones de personas con discapacidad, según los estándares que aplican a cada grupo;
 
-Formular y aprobar el Programa Estatal que será la base para el diseño de políticas, planes y acciones que implementen las autoridades en la materia;
+VII. Formular y aprobar el Programa Estatal que será la base para el diseño de políticas, planes y acciones que implementen las autoridades en la materia;
 
-Proponer variables e indicadores al Sistema Estatal de Información Territorial y Urbano en materia de movilidad y seguridad vial, así como los mecanismos de recolección, integración, sistematización y análisis de información, de conformidad con lo establecido en las Leyes Federal y General de Transparencia y Acceso a la Información Pública y General de Protección de Datos Personales en Posesión de Sujetos Obligados, previa opinión técnica del Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales, incluyendo fuentes;
+VIII. Proponer variables e indicadores al Sistema Estatal de Información Territorial y Urbano en materia de movilidad y seguridad vial, así como los mecanismos de recolección, integración, sistematización y análisis de información, de conformidad con lo establecido en las Leyes Federal y General de Transparencia y Acceso a la Información Pública y General de Protección de Datos Personales en Posesión de Sujetos Obligados, previa opinión técnica del Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales, incluyendo fuentes;
 
-Analizar lo contenido en el Sistema Estatal de Información Territorial y Urbano para realizar estudios, diagnósticos, proponer iniciativas, intervenciones, acciones afirmativas y ajustes razonables, para dar seguimiento y evaluación de las políticas e intervenciones dirigidas a mejorar las condiciones de la movilidad y la seguridad vial con perspectiva interseccional y de derechos humanos;
+IX. Analizar lo contenido en el Sistema Estatal de Información Territorial y Urbano para realizar estudios, diagnósticos, proponer iniciativas, intervenciones, acciones afirmativas y ajustes razonables, para dar seguimiento y evaluación de las políticas e intervenciones dirigidas a mejorar las condiciones de la movilidad y la seguridad vial con perspectiva interseccional y de derechos humanos;
 
-Determinar los distintos tipos de vías del territorio estatal, de conformidad con sus características físicas y usos, a efecto de establecer límites de velocidad de referencia, que deberán ser tomados en cuenta por las autoridades, con el fin de garantizar la seguridad de todas las personas usuarias de estas;
+X. Determinar los distintos tipos de vías del territorio estatal, de conformidad con sus características físicas y usos, a efecto de establecer límites de velocidad de referencia, que deberán ser tomados en cuenta por las autoridades, con el fin de garantizar la seguridad de todas las personas usuarias de estas;
 
-Formular manuales y lineamientos que orienten la política para los sistemas de movilidad en los centros de población, con perspectiva interseccional y de derechos humanos, que:
+XI. Formular manuales y lineamientos que orienten la política para los sistemas de movilidad en los centros de población, con perspectiva interseccional y de derechos humanos, que:
 
-Orienten criterios para el diseño vial que permitan la identificación de las necesidades o requerimientos de las personas usuarias de la vía;
+a) Orienten criterios para el diseño vial que permitan la identificación de las necesidades o requerimientos de las personas usuarias de la vía;
 
-Promuevan la seguridad vial y la utilización adecuada de la red vial, enfoque de sistemas seguros, su infraestructura, equipamiento auxiliar, dispositivos para el control del tránsito, servicios auxiliares y elementos inherentes o incorporados a ella;
+b) Promuevan la seguridad vial y la utilización adecuada de la red vial, enfoque de sistemas seguros, su infraestructura, equipamiento auxiliar, dispositivos para el control del tránsito, servicios auxiliares y elementos inherentes o incorporados a ella;
 
-Propongan las especificaciones técnicas del parque vehicular;
+c) Propongan las especificaciones técnicas del parque vehicular;
 
-Otras que fortalezcan la movilidad y la seguridad vial equitativa, igualitaria e incluyente;
+d) Otras que fortalezcan la movilidad y la seguridad vial equitativa, igualitaria e incluyente;
 
-Establecer los lineamientos para la conformación y desarrollo de los sistemas integrados de transporte en los diferentes centros de población, así como los criterios de diseño, implementación, ejecución y evaluación de la articulación física, operacional, informativa y de imagen, que permitan el desplazamiento de personas, bienes y mercancías entre ellos;
+e) Establecer los lineamientos para la conformación y desarrollo de los sistemas integrados de transporte en los diferentes centros de población, así como los criterios de diseño, implementación, ejecución y evaluación de la articulación física, operacional, informativa y de imagen, que permitan el desplazamiento de personas, bienes y mercancías entre ellos;
 
-Promover los acuerdos y la coordinación entre las autoridades para fortalecer la regulación del transporte de carga a efecto de mejorar su eficiencia operacional y ambiental;
+f) Promover los acuerdos y la coordinación entre las autoridades para fortalecer la regulación del transporte de carga a efecto de mejorar su eficiencia operacional y ambiental;
 
-Realizar el seguimiento, revisión y evaluación de programas, planes y proyectos en materia de movilidad y seguridad vial y sus impactos en los grupos en situación de vulnerabilidad, a través de los instrumentos que para tal efecto se emitan;
+g) Realizar el seguimiento, revisión y evaluación de programas, planes y proyectos en materia de movilidad y seguridad vial y sus impactos en los grupos en situación de vulnerabilidad, a través de los instrumentos que para tal efecto se emitan;
 
-Promover la coordinación efectiva de las instancias que integran el Sistema Estatal y dar seguimiento a las acciones que para tal efecto se establezcan;
+h) Promover la coordinación efectiva de las instancias que integran el Sistema Estatal y dar seguimiento a las acciones que para tal efecto se establezcan;
 
-Elaborar un informe anual sobre el cumplimiento del objeto y objetivos de la presente Ley, así como del avance del Programa Estatal, que será remitida a las autoridades competentes de los tres órdenes de gobierno para su conocimiento; y
+i) Elaborar un informe anual sobre el cumplimiento del objeto y objetivos de la presente Ley, así como del avance del Programa Estatal, que será remitida a las autoridades competentes de los tres órdenes de gobierno para su conocimiento; y
 
-Establecer los lineamientos para la práctica de auditorías e inspecciones de infraestructura y seguridad vial.
+j) Establecer los lineamientos para la práctica de auditorías e inspecciones de infraestructura y seguridad vial.
 
-Las demás que se establezcan para el funcionamiento del Sistema y el cumplimiento del objeto de la presente Ley.
+XII. Las demás que se establezcan para el funcionamiento del Sistema y el cumplimiento del objeto de la presente Ley.
 
 ###### Artículo 45.
 
@@ -1306,15 +1306,15 @@ Las demás que se establezcan para el funcionamiento del Sistema y el cumplimien
 
 El Sistema Estatal de Movilidad y Seguridad Vial para cumplir con los fines de planear, regular y fomentar la movilidad y seguridad vial de las personas, así como gestionar el desarrollo del transporte de personas y bienes, considerando las necesidades actuales y futuras para su desplazamiento, contará con los instrumentos de planeación, siguientes:
 
-Programa Estatal;
+I. Programa Estatal;
 
-Programa Sectorial;
+II. Programa Sectorial;
 
-Plan Integral de Movilidad Urbana Sustentable;
+III. Plan Integral de Movilidad Urbana Sustentable;
 
-Programa Especial de Movilidad Urbana Sustentable; y
+IV. Programa Especial de Movilidad Urbana Sustentable; y
 
-Los demás instrumentos que de estos se deriven.
+V. Los demás instrumentos que de estos se deriven.
 
 ##### Sección I · Del Programa Estatal de Movilidad y Seguridad Vial
 
@@ -1336,63 +1336,63 @@ El Programa Estatal es el instrumento de planeación por medio del cual, el Sist
 
 El Programa Estatal, deber (sic) estar orientado a:
 
-Seguridad vial y reducción de incidentes de transito;
+I. Seguridad vial y reducción de incidentes de transito;
 
-Promoción de la movilidad activa e inteligente;
+II. Promoción de la movilidad activa e inteligente;
 
-Uso de la tecnología;
+III. Uso de la tecnología;
 
-Estrategia de mejora de experiencia de viajes de los usuarios, del sistema de movilidad en todas sus modalidades;
+IV. Estrategia de mejora de experiencia de viajes de los usuarios, del sistema de movilidad en todas sus modalidades;
 
-Mitigación de impactos a la calidad del aire y cambio climático;
+V. Mitigación de impactos a la calidad del aire y cambio climático;
 
-Aplicación de modelos financieros de inversión y promoción de la movilidad urbana sustentable;
+VI. Aplicación de modelos financieros de inversión y promoción de la movilidad urbana sustentable;
 
-Constitución de sistemas integrados de transporte;
+VII. Constitución de sistemas integrados de transporte;
 
-Fortalecer a las ciudades en el instrumento de planeación en la materia;
+VIII. Fortalecer a las ciudades en el instrumento de planeación en la materia;
 
-Impulso en la generación de bases de datos;
+IX. Impulso en la generación de bases de datos;
 
-Vinculación con otros instrumentos de planeación;
+X. Vinculación con otros instrumentos de planeación;
 
-Integración de espacios públicos;
+XI. Integración de espacios públicos;
 
-Procesos metropolitanos; y
+XII. Procesos metropolitanos; y
 
-Coordinación con dependencias federales y otras entidades federativas y municipios.
+XIII. Coordinación con dependencias federales y otras entidades federativas y municipios.
 
 ###### Artículo 49.
 
 En la conformación del Programa Estatal, deberán considerarse y en su caso integrar las propuestas y recomendaciones de:
 
-La SGG;
+I. La SGG;
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-La SEBIDES;
+II. La SEBIDES;
 
-Los municipios del Estado;
+III. Los municipios del Estado;
 
-La Secretaría de Salud;
+IV. La Secretaría de Salud;
 
-Sistema DIF Sinaloa;
+V. Sistema DIF Sinaloa;
 
-La Secretaría de Obras Públicas;
+VI. La Secretaría de Obras Públicas;
 
-La Secretaría de Economía;
-
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-La Dirección del Uso Sustentable del Agua y de la Energía de SEBIDES;
+VII. La Secretaría de Economía;
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-La Coordinación General de Desarrollo Tecnológico y Proyectos Especiales;
+VIII. La Dirección del Uso Sustentable del Agua y de la Energía de SEBIDES;
 
-La SAF; y
+*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Las organizaciones de la sociedad civil cuyo objeto tenga injerencia en el objeto y finalidades de la presente Ley.
+IX. La Coordinación General de Desarrollo Tecnológico y Proyectos Especiales;
+
+X. La SAF; y
+
+XI. Las organizaciones de la sociedad civil cuyo objeto tenga injerencia en el objeto y finalidades de la presente Ley.
 
 ###### Artículo 50.
 
@@ -1410,15 +1410,15 @@ La sensibilización en materia de movilidad y seguridad vial tiene como objetivo
 
 Las políticas, programas, campañas y acciones de sensibilización sobre movilidad y seguridad vial deberán observar los siguientes criterios:
 
-Mensajes sustentados en evidencia científica y territorial;
+I. Mensajes sustentados en evidencia científica y territorial;
 
-Explicación de las causas y consecuencias en materia de movilidad y seguridad vial;
+II. Explicación de las causas y consecuencias en materia de movilidad y seguridad vial;
 
-Adopción de prácticas que propicien un ambiente seguro para la movilidad activa y no motorizada;
+III. Adopción de prácticas que propicien un ambiente seguro para la movilidad activa y no motorizada;
 
-Respeto entre las personas usuarias de la vía y hacia los elementos de policía de tránsito y prestadores de servicio de transporte público de pasajeros; y
+IV. Respeto entre las personas usuarias de la vía y hacia los elementos de policía de tránsito y prestadores de servicio de transporte público de pasajeros; y
 
-Importancia de la incorporación de la perspectiva de género, así como del trato digno y no discriminación hacia grupos en situación de vulnerabilidad.
+V. Importancia de la incorporación de la perspectiva de género, así como del trato digno y no discriminación hacia grupos en situación de vulnerabilidad.
 
 ###### Artículo 52.
 
@@ -1468,43 +1468,43 @@ Los PIMUS deben elaborarse por los Ayuntamientos en acuerdo con varios municipio
 
 Los PIMUS deberán tener como mínimo el siguiente contenido:
 
-El diagnóstico;
+I. El diagnóstico;
 
-Líneas estratégicas, objetivos y metas específicas e indicadores de desempeño en función de las prioridades establecidas en el Plan Estatal de Movilidad;
+II. Líneas estratégicas, objetivos y metas específicas e indicadores de desempeño en función de las prioridades establecidas en el Plan Estatal de Movilidad;
 
-Los subprogramas, líneas programáticas y acciones que especifiquen la forma en que contribuirán a la conducción del desarrollo sustentable del Estado; como mínimo debe incluir temas referentes a:
+III. Los subprogramas, líneas programáticas y acciones que especifiquen la forma en que contribuirán a la conducción del desarrollo sustentable del Estado; como mínimo debe incluir temas referentes a:
 
-Vinculación con la estrategia de desarrollo urbano y territorial;
+a. Vinculación con la estrategia de desarrollo urbano y territorial;
 
-Seguimiento y gestión de la movilidad de la zona;
+b. Seguimiento y gestión de la movilidad de la zona;
 
-Gestión del transporte metropolitano;
+c. Gestión del transporte metropolitano;
 
-Infraestructura para la movilidad;
+d. Infraestructura para la movilidad;
 
-Ordenación del tránsito interurbano de automóviles;
+e. Ordenación del tránsito interurbano de automóviles;
 
-Promoción de los transportes públicos colectivos;
+f. Promoción de los transportes públicos colectivos;
 
-Mejoramiento y eficiencia del transporte público de pasajeros, con énfasis en la accesibilidad para las personas con discapacidad o movilidad limitada;
+g. Mejoramiento y eficiencia del transporte público de pasajeros, con énfasis en la accesibilidad para las personas con discapacidad o movilidad limitada;
 
-Fomento del uso de la bicicleta y del desplazamiento peatonal, así como la accesibilidad para el desplazamiento de personas con discapacidad;
+h. Fomento del uso de la bicicleta y del desplazamiento peatonal, así como la accesibilidad para el desplazamiento de personas con discapacidad;
 
-Acciones encaminadas a reducir hechos de tránsito;
+i. Acciones encaminadas a reducir hechos de tránsito;
 
-Organización del estacionamiento; y
+j. Organización del estacionamiento; y
 
-Transporte y distribución de mercancías.
+k. Transporte y distribución de mercancías.
 
-Las relaciones con otros instrumentos de planeación;
+IV. Las relaciones con otros instrumentos de planeación;
 
-Las responsabilidades que rigen el desempeño de su ejecución;
+V. Las responsabilidades que rigen el desempeño de su ejecución;
 
-Las acciones de coordinación con dependencias federales, entidades federativas y municipios;
+VI. Las acciones de coordinación con dependencias federales, entidades federativas y municipios;
 
-El programa de inversiones; y
+VII. El programa de inversiones; y
 
-Los mecanismos específicos para la evaluación.
+VIII. Los mecanismos específicos para la evaluación.
 
 Las autoridades municipales, tendrán la obligación de gestionar la elaboración, aprobación e implementación del PIMUS para ciudades con población mayor a 100 mil habitantes.
 
@@ -1526,17 +1526,17 @@ Las determinaciones de los PIMUS formaran parte de la cartera de proyectos del I
 
 Los Programas Especiales de Movilidad Urbana Sustentable, tienen por objeto el desarrollo sectorizado del Programa Estatal, que de forma enunciativa más no limitativa son:
 
-Movilidad no motorizada y accesibilidad universal;
+I. Movilidad no motorizada y accesibilidad universal;
 
-Transporte de carga;
+II. Transporte de carga;
 
-Conectividad entre espacios públicos;
+III. Conectividad entre espacios públicos;
 
-Estacionamientos y centros de encierro;
+IV. Estacionamientos y centros de encierro;
 
-Seguridad vial; y
+V. Seguridad vial; y
 
-Gestión de la demanda.
+VI. Gestión de la demanda.
 
 La elaboración de los Programas Especiales de Movilidad Urbana Sustentable corresponde a los ayuntamientos.
 
@@ -1558,9 +1558,9 @@ Los estudios de Origen y Destino deberán tener una vigencia de corto plazo de 6
 
 Para la aplicación de los planes y programas en cuanto al financiamiento de las infraestructuras y de los servicios necesarios, se establecen los instrumentos de programación siguientes:
 
-El programa de inversiones; y
+I. El programa de inversiones; y
 
-Cartera de Proyectos.
+II. Cartera de Proyectos.
 
 ###### Artículo 69.
 
@@ -1586,21 +1586,21 @@ Para la evaluación de los instrumentos de planificación y para el análisis de
 
 El seguimiento, evaluación y control de la política, los programas y proyectos en materia de movilidad y seguridad vial se realizarán a través de las siguientes herramientas que se enuncian de forma enunciativa más no limitativa:
 
-Sistema de información y seguimiento para la movilidad;
+I. Sistema de información y seguimiento para la movilidad;
 
-Indicadores de Movilidad;
+II. Indicadores de Movilidad;
 
-Estudios de viabilidad;
+III. Estudios de viabilidad;
 
-Estudios de impacto ambiental;
+IV. Estudios de impacto ambiental;
 
-Auditorías de movilidad y seguridad vial;
+V. Auditorías de movilidad y seguridad vial;
 
-Estudios de Impacto a la Movilidad;
+VI. Estudios de Impacto a la Movilidad;
 
-Estudios de Impacto de Carga; y
+VII. Estudios de Impacto de Carga; y
 
-Índices de Potencialidad Ciclista.
+VIII. Índices de Potencialidad Ciclista.
 
 ###### Artículo 72.
 
@@ -1624,29 +1624,29 @@ La SEBIDES pondrá a disposición de la ciudadanía un informe anual de los avan
 
 Los instrumentos de planeación deben establecer los indicadores de movilidad conforme a los estándares internacionales, los cuales deberán cubrir al menos las siguientes categorías:
 
-Accesibilidad;
+I. Accesibilidad;
 
-Impacto ambiental y territorial;
+II. Impacto ambiental y territorial;
 
-Emisiones de gases de efecto invernadero;
+III. Emisiones de gases de efecto invernadero;
 
-Impacto sonoro;
+IV. Impacto sonoro;
 
-Seguridad;
+V. Seguridad;
 
-Práctica monopólica y barreras a la competencia;
+VI. Práctica monopólica y barreras a la competencia;
 
-Costos sociales y eficiencia de los sistemas;
+VII. Costos sociales y eficiencia de los sistemas;
 
-Capacidad, oferta y demanda;
+VIII. Capacidad, oferta y demanda;
 
-Calidad del servicio;
+IX. Calidad del servicio;
 
-Consumo energético;
+X. Consumo energético;
 
-Intermodalidad; y
+XI. Intermodalidad; y
 
-Los demás que se establezcan en los Programas y reglamentos emanados de la presente Ley.
+XII. Los demás que se establezcan en los Programas y reglamentos emanados de la presente Ley.
 
 La información del sistema permitirá dar seguimiento y difusión a la información en la materia, podrá incluir componentes de datos abiertos y se regirá por lo establecido en la Ley de Protección de Datos Personales del Estado.
 
@@ -1658,13 +1658,13 @@ Cada una de las fracciones mencionadas en el artículo 71, serán desarrolladas 
 
 El Programa Estatal y los Programas Sectoriales de Movilidad se podrán actualizar, modificar, derogar o abrogar cuando:
 
-Exista una variación sustancial de las condiciones o circunstancias que les dieron origen;
+I. Exista una variación sustancial de las condiciones o circunstancias que les dieron origen;
 
-Surjan técnicas diferentes que permitan una ejecución más eficiente;
+II. Surjan técnicas diferentes que permitan una ejecución más eficiente;
 
-No se inicien en la fecha señalada o dejen de cumplirse en las etapas de ejecución, salvo caso fortuito o fuerza mayor; y
+III. No se inicien en la fecha señalada o dejen de cumplirse en las etapas de ejecución, salvo caso fortuito o fuerza mayor; y
 
-Sobrevenga otra causa de orden o de interés general que haga recomendable adoptar alguna de esas medidas.
+IV. Sobrevenga otra causa de orden o de interés general que haga recomendable adoptar alguna de esas medidas.
 
 En ningún caso se podrá derogar o abrogar los programas sin que en la resolución correspondiente se declare la vigencia de uno nuevo.
 
@@ -1686,21 +1686,21 @@ Para realizar modificaciones se deberán observar los principios de integralidad
 
 En observancia a la jerarquía de movilidad, la preferencia de circulación en la vía pública atenderá a lo siguiente:
 
-Los peatones; con especial atención las personas con movilidad limitada, los infantes y los adultos mayores quienes tendrán preferencia de paso en los cruceros o zonas de paso peatonal; asimismo, se les otorgarán las facilidades para abordar los vehículos de transporte público en los lugares destinados para ello. En las intersecciones no semaforizadas tendrán preferencia de paso respecto de los vehículos; en tanto que, en las intersecciones o secciones intermedias de vialidad semaforizadas podrán transitar cuando el semáforo de peatones así lo indique, o cuando encontrándose en señal de alto, el agente de tránsito detenga el tráfico vehicular. Cuando correspondiéndoles el paso en intersecciones semaforizadas no alcancen a cruzar, es obligación de los conductores mantenerse detenidos hasta que aquellos terminen su cruce;
+I. Los peatones; con especial atención las personas con movilidad limitada, los infantes y los adultos mayores quienes tendrán preferencia de paso en los cruceros o zonas de paso peatonal; asimismo, se les otorgarán las facilidades para abordar los vehículos de transporte público en los lugares destinados para ello. En las intersecciones no semaforizadas tendrán preferencia de paso respecto de los vehículos; en tanto que, en las intersecciones o secciones intermedias de vialidad semaforizadas podrán transitar cuando el semáforo de peatones así lo indique, o cuando encontrándose en señal de alto, el agente de tránsito detenga el tráfico vehicular. Cuando correspondiéndoles el paso en intersecciones semaforizadas no alcancen a cruzar, es obligación de los conductores mantenerse detenidos hasta que aquellos terminen su cruce;
 
-Los escolares tendrán paso preferencial en todas las intersecciones y zonas destinadas para esos fines, y se les dará prioridad en el ascenso y descenso de los vehículos de servicio de transporte público; en consecuencia, las autoridades competentes deberán proteger, mediante dispositivos, señalamientos e indicaciones apropiadas, el tránsito de los escolares en los horarios y lugares establecidos.
+II. Los escolares tendrán paso preferencial en todas las intersecciones y zonas destinadas para esos fines, y se les dará prioridad en el ascenso y descenso de los vehículos de servicio de transporte público; en consecuencia, las autoridades competentes deberán proteger, mediante dispositivos, señalamientos e indicaciones apropiadas, el tránsito de los escolares en los horarios y lugares establecidos.
 
 Además del derecho de paso, cuando estén involucrados escolares en alguna acción de tránsito, se observarán las siguientes reglas:
 
-Los promotores voluntarios o agentes de educación vial, serán auxiliares de tránsito para proteger a los escolares a la entrada o salida de sus centros de estudio, para lo que deberán contar con capacitación vial, así como utilizar los chalecos identificadores correspondientes y demás aditamentos adecuados para desempeñar su función, en los términos que señale el Reglamento; y
+a. Los promotores voluntarios o agentes de educación vial, serán auxiliares de tránsito para proteger a los escolares a la entrada o salida de sus centros de estudio, para lo que deberán contar con capacitación vial, así como utilizar los chalecos identificadores correspondientes y demás aditamentos adecuados para desempeñar su función, en los términos que señale el Reglamento; y
 
-Los conductores de vehículos que adviertan que se encuentra un transporte escolar detenido en la vía pública realizando maniobras de ascenso o descenso de escolares, deberán de disminuir su velocidad y tomarán las precauciones pertinentes;
+b. Los conductores de vehículos que adviertan que se encuentra un transporte escolar detenido en la vía pública realizando maniobras de ascenso o descenso de escolares, deberán de disminuir su velocidad y tomarán las precauciones pertinentes;
 
-Los ciclistas tienen derecho a una movilidad segura y preferencial, y el deber de utilizar los espacios de circulación designados, acatar las indicaciones de la autoridad correspondiente, así como los señalamientos y dispositivos que regulen la circulación vial compartida o la exclusiva, respetar los espacios de circulación o accesibilidad peatonal, así como dar preferencia a las personas con movilidad limitada y peatones;
+III. Los ciclistas tienen derecho a una movilidad segura y preferencial, y el deber de utilizar los espacios de circulación designados, acatar las indicaciones de la autoridad correspondiente, así como los señalamientos y dispositivos que regulen la circulación vial compartida o la exclusiva, respetar los espacios de circulación o accesibilidad peatonal, así como dar preferencia a las personas con movilidad limitada y peatones;
 
-En los carriles destinados para ese fin, el transporte público tiene preferencia al circular sobre el transporte de motor en general, con la obligación de respetar, el espacio de circulación compartida con los ciclistas, los paraderos y el ascenso y descenso de los peatones, dando preferencia a las personas con movilidad limitada; y
+IV. En los carriles destinados para ese fin, el transporte público tiene preferencia al circular sobre el transporte de motor en general, con la obligación de respetar, el espacio de circulación compartida con los ciclistas, los paraderos y el ascenso y descenso de los peatones, dando preferencia a las personas con movilidad limitada; y
 
-Los conductores de vehículos del servicio de transporte que circulen en la infraestructura vial, acatarán todas las disposiciones establecidas en la presente Ley y su Reglamento, así como las medidas establecidas para la conservación y protección del medio ambiente.
+V. Los conductores de vehículos del servicio de transporte que circulen en la infraestructura vial, acatarán todas las disposiciones establecidas en la presente Ley y su Reglamento, así como las medidas establecidas para la conservación y protección del medio ambiente.
 
 Todos los sujetos de la movilidad o usuarios de las vías públicas, están obligados a obedecer los señalamientos de la presente Ley.
 
@@ -1726,37 +1726,37 @@ Los usuarios del servicio público de transporte de carga, tienen derecho a que 
 
 Los peatones gozarán de los siguientes derechos:
 
-Seguridad al desplazarse en los centros de población con las condiciones óptimas de comodidad, habitabilidad, y accesibilidad al uso de los diversos modos de transporte acordes con los principios establecidos en esta Ley;
+I. Seguridad al desplazarse en los centros de población con las condiciones óptimas de comodidad, habitabilidad, y accesibilidad al uso de los diversos modos de transporte acordes con los principios establecidos en esta Ley;
 
-Disfrutar del espacio público y de un medio ambiente sano, en condiciones de seguridad, comodidad y accesibilidad adecuadas para su salud física, emocional y mental;
+II. Disfrutar del espacio público y de un medio ambiente sano, en condiciones de seguridad, comodidad y accesibilidad adecuadas para su salud física, emocional y mental;
 
-Acceder a un sistema de movilidad libre, seguro e incluyente, a través de un servicio de transporte público debidamente equipado, así como de zonas seguras para todo tipo de movilidad urbana y la disposición de áreas de aparcamiento que no afecten su movilidad;
+III. Acceder a un sistema de movilidad libre, seguro e incluyente, a través de un servicio de transporte público debidamente equipado, así como de zonas seguras para todo tipo de movilidad urbana y la disposición de áreas de aparcamiento que no afecten su movilidad;
 
-Derecho de paso en todas las intersecciones, en las zonas con señalamiento para tal efecto y en aquellas en que el tránsito vehicular esté controlado por dispositivos electrónicos o por agentes de tránsito;
+IV. Derecho de paso en todas las intersecciones, en las zonas con señalamiento para tal efecto y en aquellas en que el tránsito vehicular esté controlado por dispositivos electrónicos o por agentes de tránsito;
 
-Derecho de paso libre sobre las aceras y zonas peatonales;
+V. Derecho de paso libre sobre las aceras y zonas peatonales;
 
-Derecho de preferencia al cruzar las calles, cuando el señalamiento de tránsito permita el paso simultáneo de vehículos y peatones, en los cruces peatonales con señalamiento específico en vuelta continua de los vehículos a la derecha o a la izquierda o con señalamiento manual o electrónico, cuando habiéndoles correspondido el paso de acuerdo con el ciclo del semáforo no alcancen a cruzar totalmente la vía, cuando transiten en formación, desfile, filas escolares o comitivas organizadas y cuando transiten por la banqueta y algún conductor deba cruzarla para entrar o salir de alguna cochera, estacionamiento o calle privada;
+VI. Derecho de preferencia al cruzar las calles, cuando el señalamiento de tránsito permita el paso simultáneo de vehículos y peatones, en los cruces peatonales con señalamiento específico en vuelta continua de los vehículos a la derecha o a la izquierda o con señalamiento manual o electrónico, cuando habiéndoles correspondido el paso de acuerdo con el ciclo del semáforo no alcancen a cruzar totalmente la vía, cuando transiten en formación, desfile, filas escolares o comitivas organizadas y cuando transiten por la banqueta y algún conductor deba cruzarla para entrar o salir de alguna cochera, estacionamiento o calle privada;
 
-Derecho de orientación, entendido como la obligación a cargo de los agentes, a proporcionar la información que soliciten los peatones, sobre el señalamiento vial, ubicación de las calles, normas que regulen el tránsito de personas y bienes; y
+VII. Derecho de orientación, entendido como la obligación a cargo de los agentes, a proporcionar la información que soliciten los peatones, sobre el señalamiento vial, ubicación de las calles, normas que regulen el tránsito de personas y bienes; y
 
-Derecho de asistencia o auxilio, es decir, la obligación de los ciudadanos y agentes de tránsito de ayudar a los peatones menores de diez años, a los ancianos y a quienes no se encuentren en uso de sus facultades físicas o mentales para cruzar las calles, gozando de prioridad en el paso; en estos casos los agentes de tránsito, deberán acompañar a los menores y personas con movilidad limitada, hasta que se complemente el cruzamiento.
+VIII. Derecho de asistencia o auxilio, es decir, la obligación de los ciudadanos y agentes de tránsito de ayudar a los peatones menores de diez años, a los ancianos y a quienes no se encuentren en uso de sus facultades físicas o mentales para cruzar las calles, gozando de prioridad en el paso; en estos casos los agentes de tránsito, deberán acompañar a los menores y personas con movilidad limitada, hasta que se complemente el cruzamiento.
 
 ###### Artículo 81.
 
 Al transitar por la vía pública, los peatones deberán observar las disposiciones siguientes:
 
-Cruzar las calles en las esquinas o en las zonas especiales de paso, de forma perpendicular a las aceras, atendiendo las indicaciones de los oficiales de tránsito, cuando se encuentren presentes;
+I. Cruzar las calles en las esquinas o en las zonas especiales de paso, de forma perpendicular a las aceras, atendiendo las indicaciones de los oficiales de tránsito, cuando se encuentren presentes;
 
-Abstenerse de caminar a lo largo de la superficie de rodamiento de las calles;
+II. Abstenerse de caminar a lo largo de la superficie de rodamiento de las calles;
 
-Dar preferencia de paso y asistencia a las personas que utilicen ayudas técnicas o tengan movilidad limitada;
+III. Dar preferencia de paso y asistencia a las personas que utilicen ayudas técnicas o tengan movilidad limitada;
 
-En intersecciones no controladas por semáforos o agentes de tránsito, deberán cruzar las calles cerciorándose que pueden hacerlo con toda seguridad;
+IV. En intersecciones no controladas por semáforos o agentes de tránsito, deberán cruzar las calles cerciorándose que pueden hacerlo con toda seguridad;
 
-Cuando no existan banquetas en las vialidades, deberá circular por el acotamiento y a falta de éste, por la orilla de la vía. En todo caso, procurarán circular en sentido contrario al tránsito de los vehículos; y
+V. Cuando no existan banquetas en las vialidades, deberá circular por el acotamiento y a falta de éste, por la orilla de la vía. En todo caso, procurarán circular en sentido contrario al tránsito de los vehículos; y
 
-Al abordar o descender de un vehículo, no deberán obstaculizar la circulación, hasta el momento que se acerque el vehículo a la orilla de la banqueta y puedan hacerlo con toda seguridad.
+VI. Al abordar o descender de un vehículo, no deberán obstaculizar la circulación, hasta el momento que se acerque el vehículo a la orilla de la banqueta y puedan hacerlo con toda seguridad.
 
 ###### Artículo 82.
 
@@ -1776,15 +1776,15 @@ Las autoridades estatales y municipales favorecerán la implementación de accio
 
 Serán directrices de las acciones gubernamentales en materia de promoción del uso de la bicicleta las siguientes:
 
-El fomento e incentivo del uso de la bicicleta como medio de transporte saludable y no contaminante;
+I. El fomento e incentivo del uso de la bicicleta como medio de transporte saludable y no contaminante;
 
-La protección a las personas que usen la bicicleta como medio de transporte;
+II. La protección a las personas que usen la bicicleta como medio de transporte;
 
-La adecuación de las políticas públicas en el Estado para generar las condiciones e infraestructura necesarias que permitan usar la bicicleta como medio de transporte;
+III. La adecuación de las políticas públicas en el Estado para generar las condiciones e infraestructura necesarias que permitan usar la bicicleta como medio de transporte;
 
-La organización de un sistema de transporte sustentable, eficiente y accesible sobre el uso de la bicicleta que cuente con infraestructura equipamiento suficiente; y
+IV. La organización de un sistema de transporte sustentable, eficiente y accesible sobre el uso de la bicicleta que cuente con infraestructura equipamiento suficiente; y
 
-El reconocimiento de la prioridad en el uso de medios de transporte de menor costo económico, social y ambiental.
+V. El reconocimiento de la prioridad en el uso de medios de transporte de menor costo económico, social y ambiental.
 
 ###### Artículo 86.
 
@@ -1794,33 +1794,33 @@ Todos los niveles de gobierno implementarán campañas de difusión permanentes 
 
 Para los efectos del presente Capitulo, se consideran vehículos similares a la bicicleta, los siguientes:
 
-Triciclos; y
+I. Triciclos; y
 
-Bici sillas de ruedas y sillas de ruedas en la que se desplacen las personas con movilidad limitada.
+II. Bici sillas de ruedas y sillas de ruedas en la que se desplacen las personas con movilidad limitada.
 
 ###### Artículo 88.
 
 Los ciclistas deberán observar las siguientes disposiciones:
 
-Circularán en el centro del carril de extrema derecha de las vías sobre las que transiten y en el sentido de la vialidad, cuando no cuenten con infraestructura ciclista;
+I. Circularán en el centro del carril de extrema derecha de las vías sobre las que transiten y en el sentido de la vialidad, cuando no cuenten con infraestructura ciclista;
 
-Maniobrarán con cuidado al rebasar vehículos;
+II. Maniobrarán con cuidado al rebasar vehículos;
 
-No llevarán personas o carga que les dificulte la visibilidad, el equilibrio o su adecuado manejo salvo que la bicicleta cuente con las adecuaciones pertinentes;
+III. No llevarán personas o carga que les dificulte la visibilidad, el equilibrio o su adecuado manejo salvo que la bicicleta cuente con las adecuaciones pertinentes;
 
-No podrán usar radio o reproductores de sonido y demás mecanismos que propicien distracción al conducir;
+IV. No podrán usar radio o reproductores de sonido y demás mecanismos que propicien distracción al conducir;
 
-No podrán circular sobre las banquetas o las zonas de seguridad, excepto los menores de 12 años;
+V. No podrán circular sobre las banquetas o las zonas de seguridad, excepto los menores de 12 años;
 
-Respetar el derecho de paso de los peatones;
+VI. Respetar el derecho de paso de los peatones;
 
-En la circulación nocturna y lugares de poca visibilidad deberán encender el faro delantero que emita luz blanca y portar reflejante de color rojo en la parte posterior de la bicicleta;
+VII. En la circulación nocturna y lugares de poca visibilidad deberán encender el faro delantero que emita luz blanca y portar reflejante de color rojo en la parte posterior de la bicicleta;
 
-Al circular por las vialidades, en los casos de cambio de carril o viraje en alguna intersección deberá previamente señalar el sentido del movimiento a través de algún medio adecuado que permita su conocimiento a los demás usuarios de la vía;
+VIII. Al circular por las vialidades, en los casos de cambio de carril o viraje en alguna intersección deberá previamente señalar el sentido del movimiento a través de algún medio adecuado que permita su conocimiento a los demás usuarios de la vía;
 
-Deberán usar los implementos recomendados para su protección y para ser distinguidos en situaciones de poca visibilidad; y
+IX. Deberán usar los implementos recomendados para su protección y para ser distinguidos en situaciones de poca visibilidad; y
 
-Se abstendrán de realizar maniobras que pongan en riesgo su integridad física o la de los demás.
+X. Se abstendrán de realizar maniobras que pongan en riesgo su integridad física o la de los demás.
 
 ###### Artículo 89.
 
@@ -1838,33 +1838,33 @@ Todas las Dependencias y Entidades de la administración pública estatal y muni
 
 Los usuarios del transporte público tienen los siguientes derechos:
 
-Recibir un servicio de calidad, moderno, cómodo, eficiente, seguro e higiénico, que satisfaga sus necesidades;
+I. Recibir un servicio de calidad, moderno, cómodo, eficiente, seguro e higiénico, que satisfaga sus necesidades;
 
-A la prestación de un servicio de transporte público en forma regular, continua, uniforme, permanente e ininterrumpido;
+II. A la prestación de un servicio de transporte público en forma regular, continua, uniforme, permanente e ininterrumpido;
 
-Recibir un trato digno y respetuoso sin ningún tipo de discriminación, maltrato o violencia;
+III. Recibir un trato digno y respetuoso sin ningún tipo de discriminación, maltrato o violencia;
 
-A que el medio de transporte cubra todo el recorrido de la ruta autorizada;
+IV. A que el medio de transporte cubra todo el recorrido de la ruta autorizada;
 
-A que las corridas del transporte sean despachadas de acuerdo con los intervalos establecidos;
+V. A que las corridas del transporte sean despachadas de acuerdo con los intervalos establecidos;
 
-A que se respeten las tarifas autorizadas para el servicio público de transporte de personas, incluyendo las tarifas preferenciales a que se refiere esta Ley; en su caso, la contraprestación acordada mediante contrato celebrado con el concesionario;
+VI. A que se respeten las tarifas autorizadas para el servicio público de transporte de personas, incluyendo las tarifas preferenciales a que se refiere esta Ley; en su caso, la contraprestación acordada mediante contrato celebrado con el concesionario;
 
-Disfrutar de un ambiente libre de contaminación generada por el mismo vehículo;
+VII. Disfrutar de un ambiente libre de contaminación generada por el mismo vehículo;
 
-Conocer el número de licencia, gafete y fotografía del operador, dichos documentos deberán colocarse en un lugar visible del vehículo y serán de un tamaño que permitan su lectura a distancia;
+VIII. Conocer el número de licencia, gafete y fotografía del operador, dichos documentos deberán colocarse en un lugar visible del vehículo y serán de un tamaño que permitan su lectura a distancia;
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-A que las unidades cuenten con las características de diseño de accesibilidad y de información para todas las personas y sus diferentes condiciones y capacidades, en términos del Manual de Especificaciones Técnicas;
+IX. A que las unidades cuenten con las características de diseño de accesibilidad y de información para todas las personas y sus diferentes condiciones y capacidades, en términos del Manual de Especificaciones Técnicas;
 
-Exigir al conductor el comprobante de pago de la tarifa cuando éste se haga en efectivo a bordo del vehículo;
+X. Exigir al conductor el comprobante de pago de la tarifa cuando éste se haga en efectivo a bordo del vehículo;
 
-Al pago de gastos médicos e indemnizaciones que se deriven de cualquier siniestro con motivo de la prestación del servicio;
+XI. Al pago de gastos médicos e indemnizaciones que se deriven de cualquier siniestro con motivo de la prestación del servicio;
 
-Tener acceso a la información relativa al servicio público de transporte respecto de las rutas, horarios, tarifas, zonas y demás condiciones de operación; y
+XII. Tener acceso a la información relativa al servicio público de transporte respecto de las rutas, horarios, tarifas, zonas y demás condiciones de operación; y
 
-Presentar quejas y sugerencias sobre los vehículos del servicio de transporte, personal y condiciones de operación del servicio.
+XIII. Presentar quejas y sugerencias sobre los vehículos del servicio de transporte, personal y condiciones de operación del servicio.
 
 ###### Artículo 92.
 
@@ -1872,61 +1872,61 @@ Los usuarios del transporte público tendrán las siguientes obligaciones:
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Del servicio público de transporte de personas, pagar las tarifas autorizadas a través de los sistemas de recaudo aprobados por la SGG;
+I. Del servicio público de transporte de personas, pagar las tarifas autorizadas a través de los sistemas de recaudo aprobados por la SGG;
 
-Del servicio público de transporte de carga, celebrar con el concesionario contrato por escrito de prestación de servicios de transporte, así como pagar la contraprestación acordada contractualmente;
+II. Del servicio público de transporte de carga, celebrar con el concesionario contrato por escrito de prestación de servicios de transporte, así como pagar la contraprestación acordada contractualmente;
 
-Mostrar buen comportamiento, educación, civilidad y respeto hacia las demás personas;
+III. Mostrar buen comportamiento, educación, civilidad y respeto hacia las demás personas;
 
-Atender las indicaciones del conductor y los señalamientos colocados en el vehículo para el buen funcionamiento del servicio, su seguridad y la de terceros;
+IV. Atender las indicaciones del conductor y los señalamientos colocados en el vehículo para el buen funcionamiento del servicio, su seguridad y la de terceros;
 
-Realizar el ascenso y descenso de manera ordenada en las paradas oficiales o lugares señalados para ello, utilizando la puerta determinada para tal efecto;
+V. Realizar el ascenso y descenso de manera ordenada en las paradas oficiales o lugares señalados para ello, utilizando la puerta determinada para tal efecto;
 
-Respetar las indicaciones y señalamientos para el uso y conservación de los vehículos e infraestructura del transporte público;
+VI. Respetar las indicaciones y señalamientos para el uso y conservación de los vehículos e infraestructura del transporte público;
 
-Solicitar al operador su ascenso o descenso sólo en los lugares autorizados para ese efecto; y
+VII. Solicitar al operador su ascenso o descenso sólo en los lugares autorizados para ese efecto; y
 
-Las demás señaladas en la presente Ley y en las normas reglamentarias;
+VIII. Las demás señaladas en la presente Ley y en las normas reglamentarias;
 
 ###### Artículo 93.
 
 Se prohíbe a los usuarios del servicio público de transporte:
 
-Dañar, ensuciar, pintar o causar cualquier otro deterioro a la infraestructura, instalaciones, vehículos y demás equipamiento destinado a la prestación del servicio;
+I. Dañar, ensuciar, pintar o causar cualquier otro deterioro a la infraestructura, instalaciones, vehículos y demás equipamiento destinado a la prestación del servicio;
 
-Introducir armas a los vehículos;
+II. Introducir armas a los vehículos;
 
-Alterar el orden a bordo del vehículo de transporte y faltar el respeto al conductor y demás usuarios;
+III. Alterar el orden a bordo del vehículo de transporte y faltar el respeto al conductor y demás usuarios;
 
-Realizar cualquier acto u omisión que ponga en riesgo su seguridad o la de terceros;
+IV. Realizar cualquier acto u omisión que ponga en riesgo su seguridad o la de terceros;
 
-Hacer uso de los vehículos del servicio, bajo el influjo de cualquier tipo de drogas, enervantes o psicotrópicos de cualquier tipo o de bebidas alcohólicas;
+V. Hacer uso de los vehículos del servicio, bajo el influjo de cualquier tipo de drogas, enervantes o psicotrópicos de cualquier tipo o de bebidas alcohólicas;
 
-Introducir o portar en las (sic) vehículos del servicio de transporte, con excepción del servicio de carga, mercancías, paquetes o cualquier material o carga que resulte peligrosa para los demás usuarios, por su forma o dimensiones o por su carácter tóxico, corrosivo, reactivo o explosivo;
+VI. Introducir o portar en las (sic) vehículos del servicio de transporte, con excepción del servicio de carga, mercancías, paquetes o cualquier material o carga que resulte peligrosa para los demás usuarios, por su forma o dimensiones o por su carácter tóxico, corrosivo, reactivo o explosivo;
 
-Colocar cualquier objeto que obstruya el libre tránsito en el interior del vehículo y las áreas de ascenso y descenso de los demás usuarios;
+VII. Colocar cualquier objeto que obstruya el libre tránsito en el interior del vehículo y las áreas de ascenso y descenso de los demás usuarios;
 
-Fumar o ingerir bebidas embriagantes a bordo del vehículo; y
+VIII. Fumar o ingerir bebidas embriagantes a bordo del vehículo; y
 
-Las demás que se deriven de la presente ley y de las normas reglamentarias.
+IX. Las demás que se deriven de la presente ley y de las normas reglamentarias.
 
 ###### Artículo 94.
 
 Son causas justificadas para negar la prestación del servicio de transporte público de personas al usuario cuando:
 
-Se encuentre notoriamente bajo el efecto de bebidas alcohólicas, estupefacientes o psicotrópicos;
+I. Se encuentre notoriamente bajo el efecto de bebidas alcohólicas, estupefacientes o psicotrópicos;
 
-Porte bultos, equipajes, materiales inflamables o animales que puedan, de forma manifiesta, causar molestia o representen un riesgo para los demás usuarios o ensuciar, deteriorar o causar daños al vehículo; o bien, cuando se pretenda ejercer el comercio de forma ambulante dentro del vehículo;
+II. Porte bultos, equipajes, materiales inflamables o animales que puedan, de forma manifiesta, causar molestia o representen un riesgo para los demás usuarios o ensuciar, deteriorar o causar daños al vehículo; o bien, cuando se pretenda ejercer el comercio de forma ambulante dentro del vehículo;
 
-Ejecute o haga ejecutar a bordo de los vehículos actos que atenten contra la seguridad e integridad de los demás usuarios;
+III. Ejecute o haga ejecutar a bordo de los vehículos actos que atenten contra la seguridad e integridad de los demás usuarios;
 
-Solicite el servicio en lugares distintos a los autorizados;
+IV. Solicite el servicio en lugares distintos a los autorizados;
 
-De manera evidente se perciban alteraciones de la conducta que puedan poner en riesgo la seguridad de los demás usuarios;
+V. De manera evidente se perciban alteraciones de la conducta que puedan poner en riesgo la seguridad de los demás usuarios;
 
-Se solicite transportar un número de personas y equipaje superior al de la capacidad autorizada para el vehículo; y
+VI. Se solicite transportar un número de personas y equipaje superior al de la capacidad autorizada para el vehículo; y
 
-En general, cuando pretenda que el servicio se le otorgue contraviniendo las disposiciones legales o reglamentarias.
+VII. En general, cuando pretenda que el servicio se le otorgue contraviniendo las disposiciones legales o reglamentarias.
 
 ###### Artículo 95.
 
@@ -1956,15 +1956,15 @@ Los menores de siete años sólo pueden hacer uso del transporte público de per
 
 Son derechos de los conductores del transporte público:
 
-Gozar del derecho al trabajo y seguridad social, conforme a lo establecido en la Ley Federal del Trabajo;
+I. Gozar del derecho al trabajo y seguridad social, conforme a lo establecido en la Ley Federal del Trabajo;
 
-Recibir capacitación periódica y actualizada para el correcto desempeño de su trabajo;
+II. Recibir capacitación periódica y actualizada para el correcto desempeño de su trabajo;
 
-Contar con los instrumentos necesario (sic) para el ejercicio de su labor en las condiciones de seguridad establecida en la Ley;
+III. Contar con los instrumentos necesario (sic) para el ejercicio de su labor en las condiciones de seguridad establecida en la Ley;
 
-Recibir un trato digno de patrones o jefes, de las autoridades y de los usuarios; y
+IV. Recibir un trato digno de patrones o jefes, de las autoridades y de los usuarios; y
 
-Tener un ambiente de trabajo sano, adecuado, con planeación y organización en los tiempos que deberá cubrir en la ruta.
+V. Tener un ambiente de trabajo sano, adecuado, con planeación y organización en los tiempos que deberá cubrir en la ruta.
 
 ##### Sección II · De las Obligaciones de los Conductores del Servicio Público de Transporte y de Vehículos Particulares
 
@@ -1974,21 +1974,21 @@ Tener un ambiente de trabajo sano, adecuado, con planeación y organización en 
 
 Son obligaciones de los conductores:
 
-Del Servicio Público de Transporte.
+A) Del Servicio Público de Transporte.
 
-Someterse, cuando así lo determine la SGG, a los exámenes médicos y toxicológicos necesarios, a efecto de evaluar su estado de salud y determinar si se encuentran o no en aptitud, para realizar con seguridad y eficiencia las funciones inherentes a sus actividades.
+I. Someterse, cuando así lo determine la SGG, a los exámenes médicos y toxicológicos necesarios, a efecto de evaluar su estado de salud y determinar si se encuentran o no en aptitud, para realizar con seguridad y eficiencia las funciones inherentes a sus actividades.
 
-Atender las instrucciones y disposiciones de operación que la SGG les indique. Serán los responsables directos de las infracciones que cometan, con motivo de su actividad.
+II. Atender las instrucciones y disposiciones de operación que la SGG les indique. Serán los responsables directos de las infracciones que cometan, con motivo de su actividad.
 
-Cumplir con los indicadores de seguridad higiene, comodidad y trato amable, que se le indiquen;
+III. Cumplir con los indicadores de seguridad higiene, comodidad y trato amable, que se le indiquen;
 
-Portar, en su caso, el uniforme que se le asigne;
+IV. Portar, en su caso, el uniforme que se le asigne;
 
-Llevar los cursos de capacitación y adiestramiento, que se le indiquen, de acuerdo con los planes y programas contenidos en el programa de capacitación correspondiente;
+V. Llevar los cursos de capacitación y adiestramiento, que se le indiquen, de acuerdo con los planes y programas contenidos en el programa de capacitación correspondiente;
 
-Acreditar la aprobación de los cursos de capacitación y actualización, indicados en el programa respectivo;
+VI. Acreditar la aprobación de los cursos de capacitación y actualización, indicados en el programa respectivo;
 
-Contar con los documentos establecidos en la presente Ley, tales como la licencia de conducir del servicio público de transporte, y el certificado de aptitud que se menciona en este ordenamiento.
+VII. Contar con los documentos establecidos en la presente Ley, tales como la licencia de conducir del servicio público de transporte, y el certificado de aptitud que se menciona en este ordenamiento.
 
 En este caso, se les extenderá un certificado de aptitud, previo curso de capacitación a que deberán someterse, en los términos que se indiquen en el Reglamento de esta Ley.
 
@@ -1996,47 +1996,47 @@ En este caso, se les extenderá un certificado de aptitud, previo curso de capac
 
 Queda prohibido a los conductores, durante la prestación del servicio, reproducir música o contenidos audiovisuales que promuevan la cultura de la violencia, hagan apología del delito o enaltezcan a personas vinculadas con actividades ilícitas.
 
-De Vehículos Particulares.
+B) De Vehículos Particulares.
 
-No tirar o arrojar basura u objetos desde el interior del vehículo hacia el exterior, y vigilar que los pasajeros cumplan con dicha disposición;
+I. No tirar o arrojar basura u objetos desde el interior del vehículo hacia el exterior, y vigilar que los pasajeros cumplan con dicha disposición;
 
-No transportar un número de personas superior al número de plazas o asientos cuya capacidad posea el vehículo;
+II. No transportar un número de personas superior al número de plazas o asientos cuya capacidad posea el vehículo;
 
-No abordar o descender pasajeros de los vehículos cuando se encuentren en movimiento; en todo caso el ascenso o descenso del vehículo lo efectuarán del lado que se encuentre más cercano a la banqueta, una vez que éste haya detenido totalmente su marcha;
+III. No abordar o descender pasajeros de los vehículos cuando se encuentren en movimiento; en todo caso el ascenso o descenso del vehículo lo efectuarán del lado que se encuentre más cercano a la banqueta, una vez que éste haya detenido totalmente su marcha;
 
-No llevar pasajeros en las salpicaderas, estribos o defensas de los vehículos;
+IV. No llevar pasajeros en las salpicaderas, estribos o defensas de los vehículos;
 
-No cargar sobre sus piernas a niños, mascotas u objetos al conducir;
+V. No cargar sobre sus piernas a niños, mascotas u objetos al conducir;
 
-No operar o accionar teléfonos celulares o cualquier otro aparato mecánico o electrónico mientras los vehículos se encuentren en movimiento, con excepción de los pasajeros y conductores de vehículos de paso preferencial o emergencia;
+VI. No operar o accionar teléfonos celulares o cualquier otro aparato mecánico o electrónico mientras los vehículos se encuentren en movimiento, con excepción de los pasajeros y conductores de vehículos de paso preferencial o emergencia;
 
-Utilizar los cinturones de seguridad del vehículo. Esta disposición se hará extensiva también a los pasajeros;
+VII. Utilizar los cinturones de seguridad del vehículo. Esta disposición se hará extensiva también a los pasajeros;
 
-Disminuir su velocidad o detenerse, dando preferencia peatonal en los casos que determine el Reglamento;
+VIII. Disminuir su velocidad o detenerse, dando preferencia peatonal en los casos que determine el Reglamento;
 
-Conducir dentro de los límites de velocidad autorizados, observando las disposiciones que para tal efecto señale el Reglamento de la presente Ley;
+IX. Conducir dentro de los límites de velocidad autorizados, observando las disposiciones que para tal efecto señale el Reglamento de la presente Ley;
 
-Obedecer las luces de los semáforos y todos los señalamientos viales existentes en las vías públicas;
+X. Obedecer las luces de los semáforos y todos los señalamientos viales existentes en las vías públicas;
 
-Obedecer las señales manuales y atender las medidas de seguridad que hagan los agentes de tránsito;
+XI. Obedecer las señales manuales y atender las medidas de seguridad que hagan los agentes de tránsito;
 
-Obedecer las señales manuales que en los términos de la presente Ley realicen las personas autorizadas por los centros escolares dentro de su perímetro, o personas habilitadas en casos de emergencia;
+XII. Obedecer las señales manuales que en los términos de la presente Ley realicen las personas autorizadas por los centros escolares dentro de su perímetro, o personas habilitadas en casos de emergencia;
 
-Utilizar el claxon únicamente cuando se haga necesario;
+XIII. Utilizar el claxon únicamente cuando se haga necesario;
 
-Contar con licencia de conducir vigente que le haya sido otorgada para la clase de vehículo que conduzca, así como traer en el vehículo la tarjeta de circulación vigente del mismo, y la póliza de seguro vigente con cobertura de al menos daños a terceros, que garantice su responsabilidad civil en caso de siniestro de tránsito;
+XIV. Contar con licencia de conducir vigente que le haya sido otorgada para la clase de vehículo que conduzca, así como traer en el vehículo la tarjeta de circulación vigente del mismo, y la póliza de seguro vigente con cobertura de al menos daños a terceros, que garantice su responsabilidad civil en caso de siniestro de tránsito;
 
-Presentarse ante las autoridades de tránsito, o de la SGG en su caso cuando así sea requerido;
+XV. Presentarse ante las autoridades de tránsito, o de la SGG en su caso cuando así sea requerido;
 
-Tener cuidado para evitar hechos de tránsito, guardando la distancia prudente de vehículo a vehículo; y cuando observen sobre el arroyo de la vía pública a cualquier persona deberán disminuir su velocidad hasta el mínimo;
+XVI. Tener cuidado para evitar hechos de tránsito, guardando la distancia prudente de vehículo a vehículo; y cuando observen sobre el arroyo de la vía pública a cualquier persona deberán disminuir su velocidad hasta el mínimo;
 
-Presentar a los oficiales la documentación inherente a la conducción de tránsito de vehículos, cuando le sea solicitada;
+XVII. Presentar a los oficiales la documentación inherente a la conducción de tránsito de vehículos, cuando le sea solicitada;
 
-Utilizar casco protector, reglamentario, tanto los conductores como sus acompañantes, en el caso de que los vehículos fuesen motocicletas de dos o más ruedas;
+XVIII. Utilizar casco protector, reglamentario, tanto los conductores como sus acompañantes, en el caso de que los vehículos fuesen motocicletas de dos o más ruedas;
 
-Revisar las condiciones mecánicas de la unidad que manejen, comprobar el buen funcionamiento de las llantas, limpiadores, luces y frenos, así como verificar que se cuenta con llanta de refacción, herramienta básica y extinguidor; y
+XIX. Revisar las condiciones mecánicas de la unidad que manejen, comprobar el buen funcionamiento de las llantas, limpiadores, luces y frenos, así como verificar que se cuenta con llanta de refacción, herramienta básica y extinguidor; y
 
-Las demás que establezca esta Ley y el reglamento que de ella se derive.
+XX. Las demás que establezca esta Ley y el reglamento que de ella se derive.
 
 Los conductores de vehículos de paso preferencial o emergencia quedarán exentos de cumplir con lo dispuesto en las fracciones VIII, IX, X, XI y XII a que hace referencia el presente artículo en su apartado de Vehículos Particulares, siempre que sea en uso de funciones propias de seguridad y atención social, observando en todo momento las debidas precauciones.
 
@@ -2044,9 +2044,9 @@ Queda prohibido a toda persona conducir un vehículo en estado de ebriedad o baj
 
 Para efectos del párrafo anterior, se realizarán pruebas de alcoholemia de manera permanente con el objetivo de evitar la conducción de cualquier tipo de vehículos bajo el efecto del alcohol, para tal efecto queda prohibido conducir con una alcoholemia superior a 0.25 mg/L en aire espirado o 0.05 g/dL en sangre, salvo las siguientes consideraciones:
 
-Para las personas que conduzcan motocicletas queda prohibido hacerlo con una alcoholemia superior a 0.1 mg/L en aire espirado o 0.02 g/dL en sangre.
+a) Para las personas que conduzcan motocicletas queda prohibido hacerlo con una alcoholemia superior a 0.1 mg/L en aire espirado o 0.02 g/dL en sangre.
 
-Para vehículos destinados al transporte de pasajeros y de carga, queda prohibido conducir con cualquier concentración de alcohol por espiración o litro de sangre.
+b) Para vehículos destinados al transporte de pasajeros y de carga, queda prohibido conducir con cualquier concentración de alcohol por espiración o litro de sangre.
 
 La autoridad competente realizará el respectivo control de alcoholimetría mediante el método aprobado por la Secretaría de Salud Federal.
 
@@ -2056,35 +2056,35 @@ Cuando el conductor que se oponga o por sus condiciones físicas, no se pueda di
 
 Son obligaciones de los conductores del servicio público de transporte en materia de tránsito:
 
-Utilizar los cinturones de seguridad del vehículo. Esta disposición se hará extensiva también a los pasajeros;
+I. Utilizar los cinturones de seguridad del vehículo. Esta disposición se hará extensiva también a los pasajeros;
 
-Disminuir su velocidad o detenerse, dando preferencia peatonal en los casos que determine el Reglamento;
+II. Disminuir su velocidad o detenerse, dando preferencia peatonal en los casos que determine el Reglamento;
 
-Conducir dentro de los límites de velocidad autorizados, observando las disposiciones que para tal efecto señale el Reglamento de la presente Ley;
+III. Conducir dentro de los límites de velocidad autorizados, observando las disposiciones que para tal efecto señale el Reglamento de la presente Ley;
 
-Obedecer las luces de los semáforos y todos los señalamientos viales existentes en las vías públicas;
+IV. Obedecer las luces de los semáforos y todos los señalamientos viales existentes en las vías públicas;
 
-Obedecer las señales manuales y atender las medidas de seguridad que hagan los agentes de tránsito;
+V. Obedecer las señales manuales y atender las medidas de seguridad que hagan los agentes de tránsito;
 
-Utilizar el claxon únicamente cuando se haga necesario;
+VI. Utilizar el claxon únicamente cuando se haga necesario;
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Contar con licencia de conducir vigente que le haya sido otorgada para la clase de vehículo que conduzca, así como traer en el vehículo la tarjeta de circulación vigente del mismo, y la póliza de seguro vigente con cobertura de al menos daños a terceros, que garantice su responsabilidad civil en caso de siniestro de tránsito;
+VII. Contar con licencia de conducir vigente que le haya sido otorgada para la clase de vehículo que conduzca, así como traer en el vehículo la tarjeta de circulación vigente del mismo, y la póliza de seguro vigente con cobertura de al menos daños a terceros, que garantice su responsabilidad civil en caso de siniestro de tránsito;
 
-Obedecer las señales manuales que en los términos de la presente Ley realicen las personas autorizadas por los centros escolares dentro de su perímetro, o personas habilitadas en casos de emergencia;
+VIII. Obedecer las señales manuales que en los términos de la presente Ley realicen las personas autorizadas por los centros escolares dentro de su perímetro, o personas habilitadas en casos de emergencia;
 
-Presentarse ante las autoridades de tránsito, o de la SGG en su caso cuando así sea requerido;
+IX. Presentarse ante las autoridades de tránsito, o de la SGG en su caso cuando así sea requerido;
 
-Tener cuidado para evitar hechos de tránsito, guardando la distancia prudente de vehículo a vehículo; y cuando observen sobre el arroyo de la vía pública a cualquier persona deberán disminuir su velocidad hasta el mínimo;
+X. Tener cuidado para evitar hechos de tránsito, guardando la distancia prudente de vehículo a vehículo; y cuando observen sobre el arroyo de la vía pública a cualquier persona deberán disminuir su velocidad hasta el mínimo;
 
-Presentar a los oficiales la documentación inherente a la conducción de tránsito de vehículos, cuando le sea solicitada;
+XI. Presentar a los oficiales la documentación inherente a la conducción de tránsito de vehículos, cuando le sea solicitada;
 
-Utilizar casco protector, reglamentario, tanto los conductores como sus acompañantes, en el caso de que los vehículos fuesen motocicletas de dos o más ruedas;
+XII. Utilizar casco protector, reglamentario, tanto los conductores como sus acompañantes, en el caso de que los vehículos fuesen motocicletas de dos o más ruedas;
 
-Revisar las condiciones mecánicas de la unidad que manejen, comprobar el buen funcionamiento de las llantas, limpiadores, luces y frenos, así como verificar que se cuenta con llanta de refacción, herramienta básica y extinguidor; y
+XIII. Revisar las condiciones mecánicas de la unidad que manejen, comprobar el buen funcionamiento de las llantas, limpiadores, luces y frenos, así como verificar que se cuenta con llanta de refacción, herramienta básica y extinguidor; y
 
-Las demás que establezca esta Ley y el reglamento que de ella se derive.
+XIV. Las demás que establezca esta Ley y el reglamento que de ella se derive.
 
 #### Capítulo VI · DE LOS DERECHOS Y OBLIGACIONES DE LOS CONCESIONARIOS Y PERMISIONARIOS
 
@@ -2094,19 +2094,19 @@ Las demás que establezca esta Ley y el reglamento que de ella se derive.
 
 Los concesionarios del servicio de transporte tienen los siguientes derechos:
 
-Explotar el servicio de transporte autorizado;
+I. Explotar el servicio de transporte autorizado;
 
-Del servicio público de transporte de personas, cobrar la tarifa autorizada o la contraprestación correspondiente;
+II. Del servicio público de transporte de personas, cobrar la tarifa autorizada o la contraprestación correspondiente;
 
-Del servicio público de transporte de carga, cobrar la contraprestación acordada mediante contrato por escrito celebrado con el usuario;
+III. Del servicio público de transporte de carga, cobrar la contraprestación acordada mediante contrato por escrito celebrado con el usuario;
 
-Transmitir los derechos derivados de la concesión o permiso en los términos de esta Ley;
+IV. Transmitir los derechos derivados de la concesión o permiso en los términos de esta Ley;
 
-Solicitar la prórroga de la vigencia de la concesión o permiso; y
+V. Solicitar la prórroga de la vigencia de la concesión o permiso; y
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Proponer a la SGG la instrumentación de programas y acciones para el mejoramiento de las condiciones de operación, supervisión y cobro del servicio.
+VI. Proponer a la SGG la instrumentación de programas y acciones para el mejoramiento de las condiciones de operación, supervisión y cobro del servicio.
 
 ##### Sección II · De las Obligaciones
 
@@ -2114,153 +2114,153 @@ Proponer a la SGG la instrumentación de programas y acciones para el mejoramien
 
 Son obligaciones de los Concesionarios y permisionarios del servicio público de transporte:
 
-Prestar el servicio de manera uniforme, continua y eficiente de conformidad con lo que establezca la concesión;
+I. Prestar el servicio de manera uniforme, continua y eficiente de conformidad con lo que establezca la concesión;
 
-Presentar y registrar el vehículo con el que se habrá de prestar el servicio público concesionado;
+II. Presentar y registrar el vehículo con el que se habrá de prestar el servicio público concesionado;
 
-Sujetarse a las disposiciones de la presente Ley, de los ordenamientos federales en materia de trabajo y previsión social, de los reglamentos aplicables en la materia, del título de concesión, de los manuales, instructivos y circulares que emitan las autoridades competentes;
+III. Sujetarse a las disposiciones de la presente Ley, de los ordenamientos federales en materia de trabajo y previsión social, de los reglamentos aplicables en la materia, del título de concesión, de los manuales, instructivos y circulares que emitan las autoridades competentes;
 
-Prestar el servicio de manera obligatoria cuando lo requiera la autoridad competente, en casos de riesgo o desastre, con arreglo a las disposiciones de esta Ley;
+IV. Prestar el servicio de manera obligatoria cuando lo requiera la autoridad competente, en casos de riesgo o desastre, con arreglo a las disposiciones de esta Ley;
 
-Sujetarse a los itinerarios, horarios, coberturas geográficas, tarifas, sitios, terminales, frecuencias del servicio; a las especificaciones de las unidades y de sus equipos en lo que se refiere a las condiciones de comodidad, tecnología, higiene y seguridad; portando los vehículos en este último caso: equipos, sistemas, dispositivos y demás accesorios que determinen las autoridades competentes;
+V. Sujetarse a los itinerarios, horarios, coberturas geográficas, tarifas, sitios, terminales, frecuencias del servicio; a las especificaciones de las unidades y de sus equipos en lo que se refiere a las condiciones de comodidad, tecnología, higiene y seguridad; portando los vehículos en este último caso: equipos, sistemas, dispositivos y demás accesorios que determinen las autoridades competentes;
 
-Responder por las faltas o infracciones, en que incurran por sí mismos, a la presente Ley y normas reglamentarias que de ella se deriven;
+VI. Responder por las faltas o infracciones, en que incurran por sí mismos, a la presente Ley y normas reglamentarias que de ella se deriven;
 
-Cubrir el pago de los derechos generados con motivo de la prestación del servicio;
+VII. Cubrir el pago de los derechos generados con motivo de la prestación del servicio;
 
-El prestador del servicio público de transporte de personas deberá contar con contrato de seguro comercial, fideicomiso o fondos mutualistas registrados y aprobados por la autoridad competente, para garantizar a los usuarios y a los terceros ante cualquier siniestro que puedan sufrir en su persona o bienes;
+VIII. El prestador del servicio público de transporte de personas deberá contar con contrato de seguro comercial, fideicomiso o fondos mutualistas registrados y aprobados por la autoridad competente, para garantizar a los usuarios y a los terceros ante cualquier siniestro que puedan sufrir en su persona o bienes;
 
-En el caso del servicio público de transporte de carga, cuando el usuario pretenda que el prestador del servicio responda por los daños causados por perdida o daño en sus bienes, inclusive los derivados de caso fortuito o fuerza mayor, deberá declarar el valor de la carga y cubrir como cargo adicional el costo que resulte del contrato del seguro comercial, fideicomiso o fondos mutualistas, autorizados por la autoridad competente. Si el usuario dejare de declarar el valor de la carga y cubrir el cargo adicional del costo que resulte del contrato de seguro comercial, fideicomiso o fondos mutualistas, la responsabilidad del prestador del servicio quedara limitada a una cantidad equivalente a quince días de Unidad de Medida y Actualización, por tonelada, o bien la parte proporcional que corresponda tratándose de embarques de menor peso o menor valor declarado, según sea el caso.
+IX. En el caso del servicio público de transporte de carga, cuando el usuario pretenda que el prestador del servicio responda por los daños causados por perdida o daño en sus bienes, inclusive los derivados de caso fortuito o fuerza mayor, deberá declarar el valor de la carga y cubrir como cargo adicional el costo que resulte del contrato del seguro comercial, fideicomiso o fondos mutualistas, autorizados por la autoridad competente. Si el usuario dejare de declarar el valor de la carga y cubrir el cargo adicional del costo que resulte del contrato de seguro comercial, fideicomiso o fondos mutualistas, la responsabilidad del prestador del servicio quedara limitada a una cantidad equivalente a quince días de Unidad de Medida y Actualización, por tonelada, o bien la parte proporcional que corresponda tratándose de embarques de menor peso o menor valor declarado, según sea el caso.
 
-Prestar el servicio con vehículos que reúnan las condiciones de peso, dimensión, capacidad y otras especificaciones, definida en el reglamento de esta Ley y en los manuales de esta materia, así como mantenerlos en condiciones óptimas de seguridad, físicas y electromecánicas;
-
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Cumplir con la cromática autorizada para cada modalidad, conservar los vehículos, equipos e instalaciones en óptimas condiciones físicas, en su caso, incorporar las modificaciones que sobre aspectos técnicos se establezcan en los manuales autorizados y no alterar la estructura original del vehículo sin autorización de la SGG;
-
-Aceptar la intervención del Gobierno del Estado en la administración del servicio, en los casos en que el concesionario se niegue generalizada, sistemática o permanentemente a prestarlo, o exista una causa de utilidad pública;
-
-Vigilar que sus operadores y personal relacionado con el servicio que presta, cumpla con las disposiciones legales; asimismo, que portan en lugar visible en sus unidades un tarjetón de identificación expedido por la autoridad competente, con la finalidad de contar con un formato que reúna los elementos gráficos y de escritura legibles al usuario para la identificación plena del operador;
-
-Proporcionar en todo tiempo a las autoridades competentes que lo requieran, los datos, informes o documentos que le sean solicitados y que se relacionen con la operación de la concesión o permiso a efecto de conocer y evaluar la forma de prestación del servicio; y otorgarle las facilidades necesarias para la realización de las visitas de verificación e inspección;
+X. Prestar el servicio con vehículos que reúnan las condiciones de peso, dimensión, capacidad y otras especificaciones, definida en el reglamento de esta Ley y en los manuales de esta materia, así como mantenerlos en condiciones óptimas de seguridad, físicas y electromecánicas;
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Registrar y mantener vigente la autorización ante la SGG de los operadores que prestarán el servicio;
+XI. Cumplir con la cromática autorizada para cada modalidad, conservar los vehículos, equipos e instalaciones en óptimas condiciones físicas, en su caso, incorporar las modificaciones que sobre aspectos técnicos se establezcan en los manuales autorizados y no alterar la estructura original del vehículo sin autorización de la SGG;
 
-Renovar los vehículos que rebasen la antigüedad máxima permitida, de acuerdo a lo señalado en la presente Ley y en su Reglamento;
+XII. Aceptar la intervención del Gobierno del Estado en la administración del servicio, en los casos en que el concesionario se niegue generalizada, sistemática o permanentemente a prestarlo, o exista una causa de utilidad pública;
 
-Mostrar la tarifa en los lugares autorizados, colocando una calcomanía inalterable que tendrá las dimensiones y leyendas señaladas por la autoridad competente;
+XIII. Vigilar que sus operadores y personal relacionado con el servicio que presta, cumpla con las disposiciones legales; asimismo, que portan en lugar visible en sus unidades un tarjetón de identificación expedido por la autoridad competente, con la finalidad de contar con un formato que reúna los elementos gráficos y de escritura legibles al usuario para la identificación plena del operador;
 
-Dotar en su caso al conductor de moneda fraccionaria suficiente que facilite la devolución del cambio a los usuarios, cuando se trate de transporte de personas;
-
-Mantener en buen estado y en correcto funcionamiento los vehículos autorizados en el título de concesión, cumpliendo en tiempo y forma con los mantenimientos preventivos y correctivos, en los términos que se establezcan en el Reglamento o en los lineamientos operativos que para tal fin se expidan;
-
-La instalación de dispositivo regulador de velocidad en las unidades que presten el servicio de transporte público, a fin de que no puedan exceder de 60 Kilómetros por hora en las zonas urbanas y de 95 Kilómetros por hora, para modalidades de transporte público que operen fuera de estas zonas;
-
-Portar en el vehículo y en lugar visible los engomados que la autoridad le otorgue para acreditar que aprobó las revisiones correspondientes;
-
-Abstenerse de colocar en los cristales del vehículo, rótulos, carteles y toda clase de objetos que obstruyan la visibilidad del conductor; asimismo, cuando los cristales se encuentren estrellados o rotos, el propietario del vehículo estará obligado a cambiarlos;
-
-Llevar la bitácora de mantenimiento en los vehículos destinados al servicio público en los términos del Reglamento;
+XIV. Proporcionar en todo tiempo a las autoridades competentes que lo requieran, los datos, informes o documentos que le sean solicitados y que se relacionen con la operación de la concesión o permiso a efecto de conocer y evaluar la forma de prestación del servicio; y otorgarle las facilidades necesarias para la realización de las visitas de verificación e inspección;
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Notificar a la SGG, al menos con cuarenta y cinco días de anticipación, cuando decidan dejar de operar una concesión;
+XV. Registrar y mantener vigente la autorización ante la SGG de los operadores que prestarán el servicio;
 
-Someter las unidades destinadas a la prestación del servicio público de transporte a verificación periódica, a efecto de controlar la emisión de contaminantes a la atmósfera, de acuerdo con lo que establezca la legislación aplicable en materia ambiental;
+XVI. Renovar los vehículos que rebasen la antigüedad máxima permitida, de acuerdo a lo señalado en la presente Ley y en su Reglamento;
 
-Solicitar autorización para portar publicidad en la unidad de transporte público, de acuerdo al Reglamento;
+XVII. Mostrar la tarifa en los lugares autorizados, colocando una calcomanía inalterable que tendrá las dimensiones y leyendas señaladas por la autoridad competente;
 
-Abstenerse de realizar actos que impliquen competencia desleal respecto de otros concesionarios o permisionarios;
+XVIII. Dotar en su caso al conductor de moneda fraccionaria suficiente que facilite la devolución del cambio a los usuarios, cuando se trate de transporte de personas;
 
-Tratándose de las modalidades del servicio de transporte público de personas, deberá admitir como medio de pago de la tarifa el que determine la autoridad competente, basado preferentemente en medios de pago electrónicos; así como utilizar, en todos sus vehículos, la tecnología y dispositivos señalados por la misma;
+XIX. Mantener en buen estado y en correcto funcionamiento los vehículos autorizados en el título de concesión, cumpliendo en tiempo y forma con los mantenimientos preventivos y correctivos, en los términos que se establezcan en el Reglamento o en los lineamientos operativos que para tal fin se expidan;
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
+XX. La instalación de dispositivo regulador de velocidad en las unidades que presten el servicio de transporte público, a fin de que no puedan exceder de 60 Kilómetros por hora en las zonas urbanas y de 95 Kilómetros por hora, para modalidades de transporte público que operen fuera de estas zonas;
 
-Tratándose de los concesionarios del SIT, prestar el servicio y operar sus unidades de conformidad con las instrucciones que reciban de la SEBIDES a través del que será dirigida su actividad diaria en la red integrada de transporte de la que formen parte, con la aprobación de la autoridad competente;
+XXI. Portar en el vehículo y en lugar visible los engomados que la autoridad le otorgue para acreditar que aprobó las revisiones correspondientes;
 
-Resarcir a los usuarios y a los terceros, por los daños físicos o patrimoniales que se les causen, con motivo de la prestación del servicio sujeto a concesión o permiso;
+XXII. Abstenerse de colocar en los cristales del vehículo, rótulos, carteles y toda clase de objetos que obstruyan la visibilidad del conductor; asimismo, cuando los cristales se encuentren estrellados o rotos, el propietario del vehículo estará obligado a cambiarlos;
 
-Constituir en tiempo y forma las garantías en los términos establecidos en esta Ley y sus disposiciones reglamentarias;
-
-Otorgar capacitación permanente a los operadores del transporte público en cualquiera de sus modalidades, mediante un mínimo de tres cursos al año;
+XXIII. Llevar la bitácora de mantenimiento en los vehículos destinados al servicio público en los términos del Reglamento;
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Abstenerse de sustituir de forma temporal o definitiva los vehículos registrados para otorgar el servicio, aun y cuando sea por períodos cortos, debido al mantenimiento preventivo y correctivo que se le dé, si no es con la autorización por escrito de la SGG;
+XXIV. Notificar a la SGG, al menos con cuarenta y cinco días de anticipación, cuando decidan dejar de operar una concesión;
 
-No hacer uso de la vía pública para el establecimiento de terminales, sitios o estacionamiento, salvo autorización expresa de la autoridad competente. La ubicación y proyectos de las terminales deberán ser previamente aprobados por las autoridades competentes;
+XXV. Someter las unidades destinadas a la prestación del servicio público de transporte a verificación periódica, a efecto de controlar la emisión de contaminantes a la atmósfera, de acuerdo con lo que establezca la legislación aplicable en materia ambiental;
 
-Anotar en cada unidad el número económico y de ruta asignada, en el parabrisas derecho y en la parte posterior, en recuadros especiales;
+XXVI. Solicitar autorización para portar publicidad en la unidad de transporte público, de acuerdo al Reglamento;
 
-Proporcionar al operador el uniforme reglamentario para su uso durante el Servicio;
+XXVII. Abstenerse de realizar actos que impliquen competencia desleal respecto de otros concesionarios o permisionarios;
 
-Prestar el servicio bajo las condiciones que establezca el Ejecutivo del Estado en casos de emergencia, siniestros u otras circunstancias que afecten a la población;
-
-No permitir que viajen personas en los lugares destinados a la carga;
+XXVIII. Tratándose de las modalidades del servicio de transporte público de personas, deberá admitir como medio de pago de la tarifa el que determine la autoridad competente, basado preferentemente en medios de pago electrónicos; así como utilizar, en todos sus vehículos, la tecnología y dispositivos señalados por la misma;
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Presentar la revista vehicular en las formas, procedimientos y términos que la SGG determine, debiendo pagar los derechos correspondientes, conforme lo determine el Reglamento. La revista físico-mecánica será anual;
+XXIX. Tratándose de los concesionarios del SIT, prestar el servicio y operar sus unidades de conformidad con las instrucciones que reciban de la SEBIDES a través del que será dirigida su actividad diaria en la red integrada de transporte de la que formen parte, con la aprobación de la autoridad competente;
 
-Realizar de manera periódica y aleatoria exámenes de antidopaje a los conductores, así como permitir a las autoridades correspondientes la realización de dichos exámenes;
+XXX. Resarcir a los usuarios y a los terceros, por los daños físicos o patrimoniales que se les causen, con motivo de la prestación del servicio sujeto a concesión o permiso;
 
-Acreditar ante la autoridad que todos los trabajadores que presten el servicio gocen de las prestaciones laborales y de seguridad social según lo establezca la normatividad aplicable, de acuerdo al trabajo contratado y hacerlo del conocimiento a la autoridad competente;
+XXXI. Constituir en tiempo y forma las garantías en los términos establecidos en esta Ley y sus disposiciones reglamentarias;
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-El concesionario deberá cumplir con la obligación establecida en el párrafo que antecede a los treinta días posteriores al otorgamiento de la concesión, en cada revista vehicular, al solicitar la renovación de la concesión o cuando exista una queja ante la SGG por parte del operador;
-
-Aplicar las exenciones de pago, tarifas preferenciales y otros beneficios en favor del usuario en los casos previstos por esta Ley y su Reglamento;
+XXXII. Otorgar capacitación permanente a los operadores del transporte público en cualquiera de sus modalidades, mediante un mínimo de tres cursos al año;
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Destinar en los vehículos de transporte colectivo, dos asientos en vehículos de hasta veinte pasajeros para uso prioritario de personas con movilidad limitada, y cuatro asientos en vehículos de hasta cuarenta pasajeros en la misma condición.
+XXXIII. Abstenerse de sustituir de forma temporal o definitiva los vehículos registrados para otorgar el servicio, aun y cuando sea por períodos cortos, debido al mantenimiento preventivo y correctivo que se le dé, si no es con la autorización por escrito de la SGG;
+
+XXXIV. No hacer uso de la vía pública para el establecimiento de terminales, sitios o estacionamiento, salvo autorización expresa de la autoridad competente. La ubicación y proyectos de las terminales deberán ser previamente aprobados por las autoridades competentes;
+
+XXXV. Anotar en cada unidad el número económico y de ruta asignada, en el parabrisas derecho y en la parte posterior, en recuadros especiales;
+
+XXXVI. Proporcionar al operador el uniforme reglamentario para su uso durante el Servicio;
+
+XXXVII. Prestar el servicio bajo las condiciones que establezca el Ejecutivo del Estado en casos de emergencia, siniestros u otras circunstancias que afecten a la población;
+
+XXXVIII. No permitir que viajen personas en los lugares destinados a la carga;
+
+*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
+
+XXXIX. Presentar la revista vehicular en las formas, procedimientos y términos que la SGG determine, debiendo pagar los derechos correspondientes, conforme lo determine el Reglamento. La revista físico-mecánica será anual;
+
+XL. Realizar de manera periódica y aleatoria exámenes de antidopaje a los conductores, así como permitir a las autoridades correspondientes la realización de dichos exámenes;
+
+XLI. Acreditar ante la autoridad que todos los trabajadores que presten el servicio gocen de las prestaciones laborales y de seguridad social según lo establezca la normatividad aplicable, de acuerdo al trabajo contratado y hacerlo del conocimiento a la autoridad competente;
+
+*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
+
+XLII. El concesionario deberá cumplir con la obligación establecida en el párrafo que antecede a los treinta días posteriores al otorgamiento de la concesión, en cada revista vehicular, al solicitar la renovación de la concesión o cuando exista una queja ante la SGG por parte del operador;
+
+XLIII. Aplicar las exenciones de pago, tarifas preferenciales y otros beneficios en favor del usuario en los casos previstos por esta Ley y su Reglamento;
+
+*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
+
+XLIV. Destinar en los vehículos de transporte colectivo, dos asientos en vehículos de hasta veinte pasajeros para uso prioritario de personas con movilidad limitada, y cuatro asientos en vehículos de hasta cuarenta pasajeros en la misma condición.
 
 Asimismo, deberán destinar el 20 por ciento de los asientos para uso exclusivo de mujeres, los cuales deberán ser de color naranja, y contener un emblema o leyenda para su identificación.
 
 Todos estos asientos deberán estar situados cerca de la puerta de acceso;
 
-Los vehículos de transporte colectivo deberán estar adaptados para el ascenso y descenso de personas con movilidad limitada;
+XLV. Los vehículos de transporte colectivo deberán estar adaptados para el ascenso y descenso de personas con movilidad limitada;
 
-Los vehículos de transporte colectivo deberán contar con equipo especializado que facilite su uso a cualquier persona con discapacidad. La cantidad de vehículos que deberán ser adaptados para prestar de manera adecuada el servicio, serán determinados de conformidad con los estudios que al efecto elabore la autoridad competente;
+XLVI. Los vehículos de transporte colectivo deberán contar con equipo especializado que facilite su uso a cualquier persona con discapacidad. La cantidad de vehículos que deberán ser adaptados para prestar de manera adecuada el servicio, serán determinados de conformidad con los estudios que al efecto elabore la autoridad competente;
 
-Los concesionarios podrán realizar convenios con las diversas instituciones públicas y privadas para establecer las adaptaciones necesarias para personas con movilidad limitada, en los vehículos de transporte colectivo;
-
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Instalar y mantener en buen funcionamiento la tecnología de acopio de información operacional según lo establezca la SGG;
-
-Colocar y mantener en un lugar visible dentro de los vehículos del servicio de transporte, el catálogo de derechos de los usuarios y los números telefónicos de emergencia, información general y aquellos donde los usuarios puedan canalizar sus quejas y sugerencias;
+XLVII. Los concesionarios podrán realizar convenios con las diversas instituciones públicas y privadas para establecer las adaptaciones necesarias para personas con movilidad limitada, en los vehículos de transporte colectivo;
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Mantener en funcionamiento, durante la prestación del servicio, los equipos del sistema de recaudo y de monitoreo aprobados por la SGG;
+XLVIII. Instalar y mantener en buen funcionamiento la tecnología de acopio de información operacional según lo establezca la SGG;
 
-Abstenerse de instalar u operar en los vehículos de servicio, cualquier tipo de equipo que emita sonidos o luces que dificulten la concentración de los conductores de la unidad o de otros vehículos, que causen molestias a los pasajeros y aditamentos en los cristales que obstruyan la visibilidad hacia o desde el interior del vehículo;
+XLIX. Colocar y mantener en un lugar visible dentro de los vehículos del servicio de transporte, el catálogo de derechos de los usuarios y los números telefónicos de emergencia, información general y aquellos donde los usuarios puedan canalizar sus quejas y sugerencias;
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Proporcionar capacitación a sus conductores conforme a los contenidos autorizados por la SGG;
+L. Mantener en funcionamiento, durante la prestación del servicio, los equipos del sistema de recaudo y de monitoreo aprobados por la SGG;
 
-Verificar que sus conductores se presenten a laborar con el uniforme correspondiente;
+LI. Abstenerse de instalar u operar en los vehículos de servicio, cualquier tipo de equipo que emita sonidos o luces que dificulten la concentración de los conductores de la unidad o de otros vehículos, que causen molestias a los pasajeros y aditamentos en los cristales que obstruyan la visibilidad hacia o desde el interior del vehículo;
 
-No permitir que sus conductores presten el servicio bajo el efecto del consumo de alcohol, drogas, enervantes o psicotrópicos de cualquier tipo, siendo solidariamente responsable en caso de incumplimiento de esta disposición;
+*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
+
+LII. Proporcionar capacitación a sus conductores conforme a los contenidos autorizados por la SGG;
+
+LIII. Verificar que sus conductores se presenten a laborar con el uniforme correspondiente;
+
+LIV. No permitir que sus conductores presten el servicio bajo el efecto del consumo de alcohol, drogas, enervantes o psicotrópicos de cualquier tipo, siendo solidariamente responsable en caso de incumplimiento de esta disposición;
 
 *ADICIONADA, P.O. 22 DE JULIO DE 2026*
 
-No permitir a los conductores, durante la prestación del servicio la reproducción de música o contenidos audiovisuales que promuevan la cultura de la violencia, hagan apología del delito o enaltezcan a personas vinculadas con actividades ilícitas;
+LV. No permitir a los conductores, durante la prestación del servicio la reproducción de música o contenidos audiovisuales que promuevan la cultura de la violencia, hagan apología del delito o enaltezcan a personas vinculadas con actividades ilícitas;
 
-Cumplir con las estipulaciones que para la prestación de los servicios le fije la concesión o permiso respectivo, de acuerdo con esta Ley y disposiciones que por causa de interés social dicte el Ejecutivo del Estado;
+LVI. Cumplir con las estipulaciones que para la prestación de los servicios le fije la concesión o permiso respectivo, de acuerdo con esta Ley y disposiciones que por causa de interés social dicte el Ejecutivo del Estado;
 
-Cobrar por el transporte de personas el precio establecido en las tarifas aprobadas previamente por el Ejecutivo del Estado, o en su caso, la contraprestación acordada con el usuario. En el caso del servicio público de transporte de carga, cobrar la contraprestación establecida en el contrato celebrado por escrito con el usuario;
+LVII. Cobrar por el transporte de personas el precio establecido en las tarifas aprobadas previamente por el Ejecutivo del Estado, o en su caso, la contraprestación acordada con el usuario. En el caso del servicio público de transporte de carga, cobrar la contraprestación establecida en el contrato celebrado por escrito con el usuario;
 
-Vigilar que los conductores de los vehículos obtengan la licencia y certificado de aptitud respectivos y cumplan con las disposiciones legales de la materia;
+LVIII. Vigilar que los conductores de los vehículos obtengan la licencia y certificado de aptitud respectivos y cumplan con las disposiciones legales de la materia;
 
-Instalar botones de pánico en las unidades de transporte público; y
+LIX. Instalar botones de pánico en las unidades de transporte público; y
 
-Las demás que señalen esta Ley y otras disposiciones legales, reglamentarias y administrativas.
+LX. Las demás que señalen esta Ley y otras disposiciones legales, reglamentarias y administrativas.
 
 ###### Artículo 105.
 
@@ -2366,33 +2366,33 @@ Las autoridades correspondientes establecerán en las áreas administrativas de 
 
 Se consideran actores de la Movilidad, los siguientes:
 
-Personas con movilidad limitada;
+I. Personas con movilidad limitada;
 
-Peatones;
+II. Peatones;
 
-Ciclistas;
+III. Ciclistas;
 
-Usuarios del transporte público;
+IV. Usuarios del transporte público;
 
-Conductores del transporte público;
+V. Conductores del transporte público;
 
-Agentes relacionados a la prestación del transporte público:
+VI. Agentes relacionados a la prestación del transporte público:
 
-Concesionarios;
+a. Concesionarios;
 
-Permisionarios;
+b. Permisionarios;
 
-Arrendatarios;
+c. Arrendatarios;
 
-Sitios o bases;
+d. Sitios o bases;
 
-Empresas operadoras de transporte de pasajeros;
+e. Empresas operadoras de transporte de pasajeros;
 
-Empresas de tecnología de recaudo; y
+f. Empresas de tecnología de recaudo; y
 
-Empresas de monitoreo y control.
+g. Empresas de monitoreo y control.
 
-Conductor del transporte particular.
+VII. Conductor del transporte particular.
 
 #### Capítulo II · DEL SISTEMA DE TRANSPORTE
 
@@ -2400,11 +2400,11 @@ Conductor del transporte particular.
 
 El Sistema de Transporte se clasifica en los siguientes servicios:
 
-Transporte No Motorizado;
+I. Transporte No Motorizado;
 
-Servicio Público de transporte; y
+II. Servicio Público de transporte; y
 
-Transporte Privado;
+III. Transporte Privado;
 
 ##### Sección I · Del Transporte no Motorizado
 
@@ -2428,35 +2428,35 @@ La prestación del servicio público de transporte es una atribución originaria
 
 El transporte público es un servicio encaminado a garantizar la movilidad de personas y cosas en condiciones de libertad de acceso, calidad y seguridad, comodidad e higiene sujeto a una tarifa o contraprestación económica, mismo que se sujetará a los ejes rectores siguientes:
 
-Acceso al transporte. Que toda persona pueda disponer de medios variados para transportarse, él o sus bienes, de un lugar a otro en condiciones de seguridad, comodidad, calidad e higiene, según sus necesidades específicas;
+I. Acceso al transporte. Que toda persona pueda disponer de medios variados para transportarse, él o sus bienes, de un lugar a otro en condiciones de seguridad, comodidad, calidad e higiene, según sus necesidades específicas;
 
-Accesibilidad. Implementación de medidas tendientes a asegurar el acceso de todas las personas con preferencia a aquellos que presenten capacidades diferentes, en igualdad de condiciones con las demás personas, a los servicios públicos de transporte, e infraestructura destinada a dichos servicios.
+II. Accesibilidad. Implementación de medidas tendientes a asegurar el acceso de todas las personas con preferencia a aquellos que presenten capacidades diferentes, en igualdad de condiciones con las demás personas, a los servicios públicos de transporte, e infraestructura destinada a dichos servicios.
 
-Programa de servicio e infraestructura. La operación de vehículos de transporte conforme a la demanda de servicio y procurar la optimización de la infraestructura vial existente y la construcción de infraestructura especial que facilite la operación de cada uno de los distintos modos de transporte, en congruencia con la planeación urbana y ordenación del territorio;
+III. Programa de servicio e infraestructura. La operación de vehículos de transporte conforme a la demanda de servicio y procurar la optimización de la infraestructura vial existente y la construcción de infraestructura especial que facilite la operación de cada uno de los distintos modos de transporte, en congruencia con la planeación urbana y ordenación del territorio;
 
-Antimonopolio. Vigilar que en el establecimiento del servicio de transporte público, no se formen ni propicien monopolios, u otros fenómenos ilícitos de acaparamiento del mercado, ni barreras a la libre competencia, en los términos de la Ley aplicable, con el objeto de garantizar al usuario una adecuada accesibilidad a diversas alternativas de transporte, en términos de lograr una Movilidad Sustentable de pasajeros y de carga;
+IV. Antimonopolio. Vigilar que en el establecimiento del servicio de transporte público, no se formen ni propicien monopolios, u otros fenómenos ilícitos de acaparamiento del mercado, ni barreras a la libre competencia, en los términos de la Ley aplicable, con el objeto de garantizar al usuario una adecuada accesibilidad a diversas alternativas de transporte, en términos de lograr una Movilidad Sustentable de pasajeros y de carga;
 
-Participación ciudadana. La sociedad civil organizada podrá emitir opiniones, estudios y recomendaciones para mejorar la calidad del servicio de transporte;
+V. Participación ciudadana. La sociedad civil organizada podrá emitir opiniones, estudios y recomendaciones para mejorar la calidad del servicio de transporte;
 
-Sustentabilidad. La promoción y gestión de las óptimas condiciones para el uso de medios alternos de transporte que fomenten la innovación en el sistema de movilidad en el Estado, así como la transición a nuevas tecnologías y combustibles no contaminantes en vehículos motorizados o no motorizados; y
+VI. Sustentabilidad. La promoción y gestión de las óptimas condiciones para el uso de medios alternos de transporte que fomenten la innovación en el sistema de movilidad en el Estado, así como la transición a nuevas tecnologías y combustibles no contaminantes en vehículos motorizados o no motorizados; y
 
-Destino Preferente. Uso preferente de las vialidades, carreteras, caminos e infraestructura vial de carácter estatal y municipal, al fortalecimiento de la movilidad de las personas, a través de los servicios de transporte público y los medios alternos de transporte no motorizados;
+VII. Destino Preferente. Uso preferente de las vialidades, carreteras, caminos e infraestructura vial de carácter estatal y municipal, al fortalecimiento de la movilidad de las personas, a través de los servicios de transporte público y los medios alternos de transporte no motorizados;
 
 ###### Artículo 129.
 
 Las bases y lineamientos generales que rijan el servicio público de transporte, deben tener como criterios, los siguientes:
 
-La preeminencia del interés general sobre el particular;
+I. La preeminencia del interés general sobre el particular;
 
-La procuración de seguridad, calidad, accesibilidad, higiene y confort, regularidad, rentabilidad, sustentabilidad, cobertura y eficiencia;
+II. La procuración de seguridad, calidad, accesibilidad, higiene y confort, regularidad, rentabilidad, sustentabilidad, cobertura y eficiencia;
 
-La competitividad entre los sujetos económicos que participen en el servicio, bajo el control y con la concurrencia del Estado como ente rector de la planeación, control, regulación y vigilancia del transporte y sus actividades conexas;
+III. La competitividad entre los sujetos económicos que participen en el servicio, bajo el control y con la concurrencia del Estado como ente rector de la planeación, control, regulación y vigilancia del transporte y sus actividades conexas;
 
-Lograr la rentabilidad suficiente que permita el sostenimiento y mejora constante del servicio, renovación periódica de los vehículos y una ganancia legítima para el prestador;
+IV. Lograr la rentabilidad suficiente que permita el sostenimiento y mejora constante del servicio, renovación periódica de los vehículos y una ganancia legítima para el prestador;
 
-La compatibilidad de los sistemas de transporte con el desarrollo urbano armónico y la preservación, conservación y restauración del medio ambiente; y
+V. La compatibilidad de los sistemas de transporte con el desarrollo urbano armónico y la preservación, conservación y restauración del medio ambiente; y
 
-La disponibilidad general de los servicios, evitando cualquier clase de discriminación y atendiendo a las necesidades y circunstancias particulares de las personas, en especial los escolares, personas con capacidad diferente y en general grupos vulnerables.
+VI. La disponibilidad general de los servicios, evitando cualquier clase de discriminación y atendiendo a las necesidades y circunstancias particulares de las personas, en especial los escolares, personas con capacidad diferente y en general grupos vulnerables.
 
 ###### Artículo 130.
 
@@ -2488,9 +2488,9 @@ Los discapacitados con dificultad de desplazamiento que utilicen vehículos de m
 
 El servicio público de transporte se clasifica en:
 
-De personas. El que se presta de manera general, continua, uniforme, regular y permanente en las vías públicas del Estado y de los Municipios, para satisfacer una necesidad colectiva de traslado de personas mediante la utilización de vehículos de motor, o no motorizados y por el cual los usuarios pagan una tarifa previamente aprobada por la autoridad competente; y
+I. De personas. El que se presta de manera general, continua, uniforme, regular y permanente en las vías públicas del Estado y de los Municipios, para satisfacer una necesidad colectiva de traslado de personas mediante la utilización de vehículos de motor, o no motorizados y por el cual los usuarios pagan una tarifa previamente aprobada por la autoridad competente; y
 
-De carga. El que se presta de manera general, continua, uniforme, regular y permanente en las vías públicas del Estado y de los Municipios, con el objeto de satisfacer una necesidad específica de traslado de cosas, por el que el usuario paga al prestador del servicio, una contraprestación que será acordada entre el concesionario y el usuario, mediante contrato celebrado por escrito.
+II. De carga. El que se presta de manera general, continua, uniforme, regular y permanente en las vías públicas del Estado y de los Municipios, con el objeto de satisfacer una necesidad específica de traslado de cosas, por el que el usuario paga al prestador del servicio, una contraprestación que será acordada entre el concesionario y el usuario, mediante contrato celebrado por escrito.
 
 Para la prestación del servicio de carga, la SGG verificará la operación para que el servicio cumpla con los indicadores de calidad y para su prestación es suficiente el otorgamiento de una concesión y permiso en los términos de esta Ley y que los interesados en obtenerlo, cumplan los requisitos que se establezcan en este ordenamiento y según el procedimiento que se fije en el Reglamento de la presente Ley y en la Convocatoria que para tal efecto se expida.
 
@@ -2504,13 +2504,13 @@ Quienes presten el servicio de transporte público, quedan sujetos al cumplimien
 
 Cuando así lo exija el interés social, el Gobierno del Estado podrá hacerse cargo de la prestación del servicio público de transporte, sujetándose a las siguientes disposiciones:
 
-Provisionalmente cuando:
+I. Provisionalmente cuando:
 
-Los concesionarios o permisionarios se nieguen a prestar el servicio o lo suspendan sin causa justificada;
+A). Los concesionarios o permisionarios se nieguen a prestar el servicio o lo suspendan sin causa justificada;
 
-La población lo requiera por exceso de demanda; y
+B). La población lo requiera por exceso de demanda; y
 
-Exista alteración grave del orden y la paz social que impida u obstaculice la normal prestación del servicio.
+C). Exista alteración grave del orden y la paz social que impida u obstaculice la normal prestación del servicio.
 
 La intervención del Estado en estos casos, cesará cuando se reinicie y normalice la prestación del servicio; se otorguen concesiones o permisos que satisfagan la demanda; y se restablezca el orden y la paz social alterados, según corresponda.
 
@@ -2518,7 +2518,7 @@ Si el Gobierno del Estado utiliza el equipo de los concesionarios o permisionari
 
 El monto de indemnización correspondiente se fijará tomando en cuenta el costo de inversión en equipo, el lapso de la vigencia de la concesión y el tiempo que fue explotado el permiso o concesión, realizando a este efecto el estudio financiero que sirva de base para determinar su monto.
 
-El Ejecutivo del Estado únicamente podrá hacerse cargo de manera definitiva del servicio público de transporte, en los términos y por los motivos señalados en el primer párrafo de este artículo, cuando dicho servicio no cuente con una concesión vigente.
+II. El Ejecutivo del Estado únicamente podrá hacerse cargo de manera definitiva del servicio público de transporte, en los términos y por los motivos señalados en el primer párrafo de este artículo, cuando dicho servicio no cuente con una concesión vigente.
 
 ###### Artículo 138.
 
@@ -2542,21 +2542,21 @@ Es aquel destinado para satisfacer el servicio particular de su propietario para
 
 Son modalidades del servicio público de transporte, las siguientes:
 
-Colectivo. Es aquel destinado al traslado colectivo de personas dentro de los límites del territorio estatal, en apego al itinerario y horario de servicio establecido por la autoridad competente así como a las condiciones de operación y servicio señaladas en la presente Ley y su Reglamento;
+I. Colectivo. Es aquel destinado al traslado colectivo de personas dentro de los límites del territorio estatal, en apego al itinerario y horario de servicio establecido por la autoridad competente así como a las condiciones de operación y servicio señaladas en la presente Ley y su Reglamento;
 
-Mixto. Es el destinado al traslado de personas y pequeña carga, que se presta en una ruta o zona determinada, en vehículos abiertos equipados con asientos para los pasajeros.
+II. Mixto. Es el destinado al traslado de personas y pequeña carga, que se presta en una ruta o zona determinada, en vehículos abiertos equipados con asientos para los pasajeros.
 
-Escolar. Es el destinado al traslado de estudiantes, investigadores o académicos, de sus domicilios a sus centros de estudio y viceversa dentro de una zona determinada del territorio estatal, mediante vehículos cerrados y acondicionados con aditamentos especiales, cuya contraprestación es convenida por el prestador del servicio y el contratante.
+III. Escolar. Es el destinado al traslado de estudiantes, investigadores o académicos, de sus domicilios a sus centros de estudio y viceversa dentro de una zona determinada del territorio estatal, mediante vehículos cerrados y acondicionados con aditamentos especiales, cuya contraprestación es convenida por el prestador del servicio y el contratante.
 
-De personas con discapacidad. El transporte para personas con discapacidad o movilidad limitada, es el destinado al traslado de personas que padecen alguna dificultad para su movilización establecidas en esta Ley y demás disposiciones legales aplicables, mediante el cobro de una contraprestación convenida con el usuario.
+IV. De personas con discapacidad. El transporte para personas con discapacidad o movilidad limitada, es el destinado al traslado de personas que padecen alguna dificultad para su movilización establecidas en esta Ley y demás disposiciones legales aplicables, mediante el cobro de una contraprestación convenida con el usuario.
 
-Turístico. El transporte turístico tiene como finalidad el traslado de personas a puntos de intereses arqueológico, arquitectónico, panorámico, ecológico, artístico o de placer entre otros con fines turísticos, mediante el cobro de una contraprestación convenida con el usuario.
+V. Turístico. El transporte turístico tiene como finalidad el traslado de personas a puntos de intereses arqueológico, arquitectónico, panorámico, ecológico, artístico o de placer entre otros con fines turísticos, mediante el cobro de una contraprestación convenida con el usuario.
 
-De personal de empresas. El transporte de personal, tiene como finalidad el traslado de personas de sus domicilios a sus centros de trabajo y viceversa dentro de los límites del territorio estatal, se presta o es contratado por instituciones laborales para el traslado regular de sus trabajadores, mediante el cobro de una contraprestación convenida con el usuario.
+VI. De personal de empresas. El transporte de personal, tiene como finalidad el traslado de personas de sus domicilios a sus centros de trabajo y viceversa dentro de los límites del territorio estatal, se presta o es contratado por instituciones laborales para el traslado regular de sus trabajadores, mediante el cobro de una contraprestación convenida con el usuario.
 
-De taxi. Es aquel destinado al traslado de personas, sin encontrarse sujeto a horario e itinerario fijo, pero sí a las especificaciones técnicas y condiciones de operación que establece la presente Ley y las Normas Reglamentarias que de ésta emanen; y
+VII. De taxi. Es aquel destinado al traslado de personas, sin encontrarse sujeto a horario e itinerario fijo, pero sí a las especificaciones técnicas y condiciones de operación que establece la presente Ley y las Normas Reglamentarias que de ésta emanen; y
 
-De Bicicleta Pública. Son aquellos que ponen el servicio de bicicletas a disposición de un grupo de usuarios para que sean utilizadas como modo de transporte de uso individual y de manera temporal.
+VIII. De Bicicleta Pública. Son aquellos que ponen el servicio de bicicletas a disposición de un grupo de usuarios para que sean utilizadas como modo de transporte de uso individual y de manera temporal.
 
 #### Capítulo IV · DEL SERVICIO PÚBLICO DE TRANSPORTE COLECTIVO
 
@@ -2564,11 +2564,11 @@ De Bicicleta Pública. Son aquellos que ponen el servicio de bicicletas a dispos
 
 El servicio de transporte público colectivo se clasifica en:
 
-Urbano Convencional. Es aquel que se presta dentro de las zonas urbanas del territorio municipal, en rutas no integradas;
+I. Urbano Convencional. Es aquel que se presta dentro de las zonas urbanas del territorio municipal, en rutas no integradas;
 
-Suburbano. Es aquel se presta de las comunidades rurales hacia la cabecera municipal, o de una comunidad a otra, dentro del territorio municipal; y
+II. Suburbano. Es aquel se presta de las comunidades rurales hacia la cabecera municipal, o de una comunidad a otra, dentro del territorio municipal; y
 
-Foráneo. Es aquel que se presta de las comunidades rurales hacia la cabecera municipal, o de una comunidad a otra, dentro del territorio municipal, así como entre distintas comunidades ubicadas en dos o más municipios del mismo estado.
+III. Foráneo. Es aquel que se presta de las comunidades rurales hacia la cabecera municipal, o de una comunidad a otra, dentro del territorio municipal, así como entre distintas comunidades ubicadas en dos o más municipios del mismo estado.
 
 El SIT también forma parte del Servicio Público de Transporte Colectivo.
 
@@ -2600,15 +2600,15 @@ Tratándose de renovación de concesión o ampliación de permiso, el vehículo 
 
 Son elementos básicos de la operación del servicio de transporte público colectivo los siguientes:
 
-Itinerario de la ruta, entendiendo por éste el recorrido con movimientos direccionales, desde su origen hasta su destino y viceversa, así como las especificaciones operativas del servicio;
+I. Itinerario de la ruta, entendiendo por éste el recorrido con movimientos direccionales, desde su origen hasta su destino y viceversa, así como las especificaciones operativas del servicio;
 
-Horario de servicio, es el tiempo comprendido entre la hora de inicio y de terminación del servicio de una ruta, incluyendo puntos intermedios, tratándose del servicio público sub-urbano y foráneo;
+II. Horario de servicio, es el tiempo comprendido entre la hora de inicio y de terminación del servicio de una ruta, incluyendo puntos intermedios, tratándose del servicio público sub-urbano y foráneo;
 
-Frecuencia de servicio, entendiendo por ésta el número de vehículos requeridos para el servicio, en un tiempo establecido, durante un periodo determinado del día;
+III. Frecuencia de servicio, entendiendo por ésta el número de vehículos requeridos para el servicio, en un tiempo establecido, durante un periodo determinado del día;
 
-Intervalo de servicio, es el tiempo expresado en minutos, comprendido entre los vehículos despachados en un mismo periodo; y
+IV. Intervalo de servicio, es el tiempo expresado en minutos, comprendido entre los vehículos despachados en un mismo periodo; y
 
-Despachos, son la salida programada de los vehículos, durante el horario del servicio, conforme a la ruta y la necesidad del mismo y condiciones de calidad a que se refiere esta Ley.
+V. Despachos, son la salida programada de los vehículos, durante el horario del servicio, conforme a la ruta y la necesidad del mismo y condiciones de calidad a que se refiere esta Ley.
 
 ###### Artículo 148.
 
@@ -2722,9 +2722,9 @@ Los concesionarios del servicio de transporte público colectivo urbano convenci
 
 El servicio de transporte público suburbano e (sic) foráneo podrá prestarse con las siguientes categorías:
 
-Primera. Es el que se proporciona con vehículos equipados con aire acondicionado, asientos reclinables de material acojinado y equipo de sonido. Los pasajeros viajan sentados sin alterar el número de asientos que de diseño de fábrica tiene el vehículo; y
+I. Primera. Es el que se proporciona con vehículos equipados con aire acondicionado, asientos reclinables de material acojinado y equipo de sonido. Los pasajeros viajan sentados sin alterar el número de asientos que de diseño de fábrica tiene el vehículo; y
 
-Segunda. Es el que se proporciona con vehículos convencionales, con características básicas de comodidad, seguridad e higiene.
+II. Segunda. Es el que se proporciona con vehículos convencionales, con características básicas de comodidad, seguridad e higiene.
 
 *REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
 
@@ -2740,9 +2740,9 @@ Las rutas del servicio de transporte suburbano podrán integrarse de manera tari
 
 El servicio público de transporte mixto se clasifica en:
 
-Auriga: Es el servicio público de transporte de personas y pequeña carga, que se presta en vehículos abiertos en un sitio y en una zona determinada, mediante el cobro de una contraprestación convenida con el usuario.
+I. Auriga: Es el servicio público de transporte de personas y pequeña carga, que se presta en vehículos abiertos en un sitio y en una zona determinada, mediante el cobro de una contraprestación convenida con el usuario.
 
-Tranvía o tropical: Es el servicio público de transporte foráneo destinado al traslado de personas y pequeña carga que se presta en vehículos abiertos, con asientos para los pasajeros y equipados con carrocería especial, que se presta en una ruta e itinerario determinados, mediante el cobro de una tarifa autorizada por la SGG.
+II. Tranvía o tropical: Es el servicio público de transporte foráneo destinado al traslado de personas y pequeña carga que se presta en vehículos abiertos, con asientos para los pasajeros y equipados con carrocería especial, que se presta en una ruta e itinerario determinados, mediante el cobro de una tarifa autorizada por la SGG.
 
 ###### Artículo 169.
 
@@ -2898,15 +2898,15 @@ Este servicio se prestará en vehículos cerrados o abiertos, con las caracterí
 
 El servicio público de transporte de carga, tiene por objeto satisfacer una demanda específica que requiere cierto sector de la población y se operará en las modalidades de:
 
-Carga en general;
+I. Carga en general;
 
-Carga de bienes en general; y
+a) Carga de bienes en general; y
 
-Carga de suministros de materiales de la construcción.
+b) Carga de suministros de materiales de la construcción.
 
-Carga express; y
+II. Carga express; y
 
-Carga especializada.
+III. Carga especializada.
 
 Para este tipo de servicio, se requiere contar con la concesión correspondiente, que extenderá la SGG, a quien cumpla con los requisitos establecidos en el Reglamento y demás instrumentos que se deriven de la presente Ley.
 
@@ -2964,27 +2964,27 @@ En el caso de los vehículos referidos en el párrafo anterior, se aplicarán ad
 
 Para los efectos de la presente Ley, se consideran servicios auxiliares los bienes muebles e inmuebles inherentes a la prestación del servicio de transporte público y privado, previsto por esta Ley y su Reglamento, los cuales consisten en:
 
-Las terminales de pasajeros;
+I. Las terminales de pasajeros;
 
-Las terminales interiores de carga;
+II. Las terminales interiores de carga;
 
-Los centros de transferencia modal;
+III. Los centros de transferencia modal;
 
-Los sitios;
+IV. Los sitios;
 
-Los paraderos para realizar maniobras y establecer servicios en lugares adyacentes a las carreteras o para ascenso y descenso de personas en centros urbanos;
+V. Los paraderos para realizar maniobras y establecer servicios en lugares adyacentes a las carreteras o para ascenso y descenso de personas en centros urbanos;
 
-La base de servicio público;
+VI. La base de servicio público;
 
-El arrastre, traslado y depósito de vehículos;
+VII. El arrastre, traslado y depósito de vehículos;
 
-Escuelas de manejo;
+VIII. Escuelas de manejo;
 
-Los centros de capacitación y adiestramiento;
+IX. Los centros de capacitación y adiestramiento;
 
-Centros de verificación vehicular; y
+X. Centros de verificación vehicular; y
 
-Los estacionamientos públicos.
+XI. Los estacionamientos públicos.
 
 ###### Artículo 205.
 
@@ -3048,19 +3048,19 @@ Asimismo, son los espacios físicos autorizados a los prestadores de servicio de
 
 Las bases de origen y destino deberán observar lo siguiente:
 
-Contar con área de estacionamiento y servicios sanitarios;
+I. Contar con área de estacionamiento y servicios sanitarios;
 
-No obstruir la circulación de peatones y vehículos;
+II. No obstruir la circulación de peatones y vehículos;
 
-No producir ruidos que molesten a los vecinos;
+III. No producir ruidos que molesten a los vecinos;
 
-Mantener limpio el lugar a efecto de no causar mala impresión con actos que atenten contra la moral pública;
+IV. Mantener limpio el lugar a efecto de no causar mala impresión con actos que atenten contra la moral pública;
 
-Evitar producir emisiones contaminantes mayores a las permitidas por las autoridades ambientales del Estado;
+V. Evitar producir emisiones contaminantes mayores a las permitidas por las autoridades ambientales del Estado;
 
-Contar con accesos seguros y cómodos que no obstruyan o alteren el tránsito peatonal normal, ni de vehículos, en aquellas vialidades donde se ubique la instalación; y
+VI. Contar con accesos seguros y cómodos que no obstruyan o alteren el tránsito peatonal normal, ni de vehículos, en aquellas vialidades donde se ubique la instalación; y
 
-Las demás señaladas en las disposiciones legales o reglamentarias.
+VII. Las demás señaladas en las disposiciones legales o reglamentarias.
 
 ###### Artículo 217.
 
@@ -3138,15 +3138,15 @@ El SIT contará con un Comité Técnico, que será un órgano colegiado mixto, d
 
 El Comité Técnico estará integrado por:
 
-El Titular de la Comisión, quien lo presidirá por sí o a través del funcionario que designe;
+I. El Titular de la Comisión, quien lo presidirá por sí o a través del funcionario que designe;
 
-El funcionario responsable del Sistema Integrado, quien fungirá como secretario técnico;
+II. El funcionario responsable del Sistema Integrado, quien fungirá como secretario técnico;
 
-El responsable del Centro de Gestión y Control de Flota;
+III. El responsable del Centro de Gestión y Control de Flota;
 
-Un representante de cada una de las empresas concesionarias del Sistema Integrado; y
+IV. Un representante de cada una de las empresas concesionarias del Sistema Integrado; y
 
-Un representante del sistema de recaudo.
+V. Un representante del sistema de recaudo.
 
 Asimismo podrán concurrir las personas que determinen los propios miembros del Comité, cuando a su juicio deban decidirse cuestiones técnicas que requieran conocimientos especializados.
 
@@ -3154,41 +3154,41 @@ Asimismo podrán concurrir las personas que determinen los propios miembros del 
 
 El Comité Técnico del SIT tendrá las facultades siguientes:
 
-Emitir recomendaciones para corregir desviaciones de los objetos del sistema;
+I. Emitir recomendaciones para corregir desviaciones de los objetos del sistema;
 
-Revisar los resultados de las operaciones y en su caso, proponer medidas de atención y modificación a la operación del servicio;
+II. Revisar los resultados de las operaciones y en su caso, proponer medidas de atención y modificación a la operación del servicio;
 
-Proponer soluciones técnicas y financieras, respecto de las políticas de operación, funcionamiento y cumplimiento del sistema;
+III. Proponer soluciones técnicas y financieras, respecto de las políticas de operación, funcionamiento y cumplimiento del sistema;
 
-Revisar y conciliar los datos del kilometraje recorrido en servicio por el parque vehicular;
+IV. Revisar y conciliar los datos del kilometraje recorrido en servicio por el parque vehicular;
 
-Análisis de necesidades, definición, procedimiento de aplicación y revisión de resultados de los estudios técnicos que se requieran;
+V. Análisis de necesidades, definición, procedimiento de aplicación y revisión de resultados de los estudios técnicos que se requieran;
 
-Revisar los costos de operación;
+VI. Revisar los costos de operación;
 
-Balancear la programación del servicio entre las empresas concesionarias de acuerdo a su participación y disponibilidad del parque vehicular;
+VII. Balancear la programación del servicio entre las empresas concesionarias de acuerdo a su participación y disponibilidad del parque vehicular;
 
-Conciliación de bonificaciones y deducciones a las empresas concesionarias;
+VIII. Conciliación de bonificaciones y deducciones a las empresas concesionarias;
 
-Coadyuvar en la aplicación de las reglas de operación;
+IX. Coadyuvar en la aplicación de las reglas de operación;
 
-Coadyuvar en la actualización de la información para la programación del servicio;
+X. Coadyuvar en la actualización de la información para la programación del servicio;
 
-Requerir a las empresas concesionarias, por la falta de entrega oportuna de información para la programación del servicio;
+XI. Requerir a las empresas concesionarias, por la falta de entrega oportuna de información para la programación del servicio;
 
-Evaluación del impacto de eventos ajenos en la operación y determinación de acciones de atención y mitigación; y
+XII. Evaluación del impacto de eventos ajenos en la operación y determinación de acciones de atención y mitigación; y
 
-Las demás que establezcan las disposiciones aplicables.
+XIII. Las demás que establezcan las disposiciones aplicables.
 
 ###### Artículo 229.
 
 El SIT es la operación coordinada de los derroteros, con infraestructura que facilita a los usuarios el transbordo entre ellas con una tarifa integrada, el cual podrá tener las (sic) siguientes tipos de integración:
 
-Física. Es la conexión de rutas a través de terminales de transferencia y paradas intermedias, acondicionadas para que los usuarios realicen transbordos con comodidad y seguridad;
+I. Física. Es la conexión de rutas a través de terminales de transferencia y paradas intermedias, acondicionadas para que los usuarios realicen transbordos con comodidad y seguridad;
 
-Operacional. Es la planeación armonizada de las rutas del sistema, mediante una programación operativa central conforme lo requiera el servicio, procurando un equilibrio de la oferta y demanda de pasajeros; y
+II. Operacional. Es la planeación armonizada de las rutas del sistema, mediante una programación operativa central conforme lo requiera el servicio, procurando un equilibrio de la oferta y demanda de pasajeros; y
 
-Tarifaria. Es el pago de una tarifa que permita al usuario el transbordo entre rutas del sistema a través de un sistema de recaudo de la tarifa, contratado por los concesionarios del servicio, quienes lo administraran y operaran, de forma directa o a través de un tercero. Al efecto deberán acreditar capacidad financiera, conocimiento técnico y operativo de sistemas de recaudo y contar con el equipamiento adecuado para la prestación del servicio, así como todas las garantías establecidas en las normas reglamentarias.
+III. Tarifaria. Es el pago de una tarifa que permita al usuario el transbordo entre rutas del sistema a través de un sistema de recaudo de la tarifa, contratado por los concesionarios del servicio, quienes lo administraran y operaran, de forma directa o a través de un tercero. Al efecto deberán acreditar capacidad financiera, conocimiento técnico y operativo de sistemas de recaudo y contar con el equipamiento adecuado para la prestación del servicio, así como todas las garantías establecidas en las normas reglamentarias.
 
 En caso de que para la prestación de este servicio los concesionarios contraten a un tercero, será supervisada por la SGG, prevaleciendo las mejores condiciones del mercado y eficiencia en el servicio.
 
@@ -3200,13 +3200,13 @@ En todo caso, la SEBIDES y la SGG deberán tener acceso a la información genera
 
 El SIT podrá operar con las (sic) siguientes tipos de rutas:
 
-Ruta Troncal. Aquella ruta directa cuyo origen y destino son las estaciones de transferencia, que opera sobre vialidades primarias y preferentemente en carriles exclusivos, realizando paradas fijas en paradas intermedias;
+I. Ruta Troncal. Aquella ruta directa cuyo origen y destino son las estaciones de transferencia, que opera sobre vialidades primarias y preferentemente en carriles exclusivos, realizando paradas fijas en paradas intermedias;
 
-Ruta Integrada. Aquella que parte de una estación de transferencia, circula entre colonias por vías primarias o secundarias, con o sin adecuación física, hasta terminar en otra estación de transferencia;
+II. Ruta Integrada. Aquella que parte de una estación de transferencia, circula entre colonias por vías primarias o secundarias, con o sin adecuación física, hasta terminar en otra estación de transferencia;
 
-Ruta Alimentadora. Aquella con origen o destino en las colonias periféricas e integrándose a la estación de transferencia que les corresponda; y
+III. Ruta Alimentadora. Aquella con origen o destino en las colonias periféricas e integrándose a la estación de transferencia que les corresponda; y
 
-Otras Rutas. Las que se consideren incluir de acuerdo a las necesidades que determinen los estudios técnicos para cada centro de población.
+IV. Otras Rutas. Las que se consideren incluir de acuerdo a las necesidades que determinen los estudios técnicos para cada centro de población.
 
 El SIT se complementará con una infraestructura tecnológica y física que facilite la operación del servicio como los sistemas de recaudo de la tarifa y de monitoreo de flota, terminales de transferencia y paradas intermedias, así como las adecuaciones en la infraestructura vial que así se requieran, equipadas con semáforos que permitan la preferencia en movimientos direccionales, en eventos de alta demanda, para garantizar la seguridad y comodidad y asegurar eficiencia en la Movilidad, evitando retenciones innecesarias.
 
@@ -3232,19 +3232,19 @@ Para la prestación del servicio público de transporte de personas dentro del S
 
 Las personas morales integradas por concesionarios y permisionarios en términos de esta Ley, que pretendan obtener concesiones para operar servicios de transporte del SIT, deberán demostrar, a criterio de la SEBIDES y la SGG, que cuentan con la capacidad de brindar el servicio a través de:
 
-Infraestructura: Instalaciones administrativas, operativas y de servicio que establezca el Reglamento para cada modalidad;
+I. Infraestructura: Instalaciones administrativas, operativas y de servicio que establezca el Reglamento para cada modalidad;
 
-Material rodante: Vehículos que cumplan con las características físicas, mecánicas, operativas y equipamiento establecidas en el Reglamento;
+II. Material rodante: Vehículos que cumplan con las características físicas, mecánicas, operativas y equipamiento establecidas en el Reglamento;
 
-Organización administrativa: Comprende la estructura organizacional, que deberá contar con la descripción de perfiles y puestos; procedimientos de selección, capacitación de personal y supervisión del desempeño, soportados en el manual respectivo; y programas de acreditación de calidad conforme a las normas vigentes;
+III. Organización administrativa: Comprende la estructura organizacional, que deberá contar con la descripción de perfiles y puestos; procedimientos de selección, capacitación de personal y supervisión del desempeño, soportados en el manual respectivo; y programas de acreditación de calidad conforme a las normas vigentes;
 
-Régimen de seguridad para operadores: Contar con conductores contratados en los términos de la legislación laboral y de seguridad social, para prestar el servicio en condiciones de seguridad tanto para operarios como usuarios del transporte, especialmente respecto a la duración de la jornada;
+IV. Régimen de seguridad para operadores: Contar con conductores contratados en los términos de la legislación laboral y de seguridad social, para prestar el servicio en condiciones de seguridad tanto para operarios como usuarios del transporte, especialmente respecto a la duración de la jornada;
 
-Operadores especializados: Personal autorizado con entrenamiento teórico-práctico para la operación de los servicios del SIT, que cuenten con la autorización respectiva; y
+V. Operadores especializados: Personal autorizado con entrenamiento teórico-práctico para la operación de los servicios del SIT, que cuenten con la autorización respectiva; y
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Garantía de cumplimiento: Para garantizar el cumplimiento de sus obligaciones y las responsabilidades pecuniarias en que pudiera incurrir, el concesionario deberá presentar cuando la SGG lo considere oportuno, garantía por la suma que se fije en el título.
+VI. Garantía de cumplimiento: Para garantizar el cumplimiento de sus obligaciones y las responsabilidades pecuniarias en que pudiera incurrir, el concesionario deberá presentar cuando la SGG lo considere oportuno, garantía por la suma que se fije en el título.
 
 Una vez que se apruebe la solicitud del interesado, la autoridad concederá el plazo que estime prudente, a fin de que el concesionario acredite materialmente que reúne todos los requisitos a que se refieren las Fracciones anteriores, en caso contrario quedará sin efectos la solicitud realizada.
 
@@ -3276,11 +3276,11 @@ La SGG dentro de los lineamientos operativos, tendrá qué describir las caracte
 
 Las concesiones del SIT se otorgarán por un plazo de veinticinco años, y podrán ser renovadas siempre y cuando el concesionario acredite:
 
-Haber cumplido con las obligaciones señaladas en esta Ley, su Reglamento y los lineamientos de operación correspondientes;
+I. Haber cumplido con las obligaciones señaladas en esta Ley, su Reglamento y los lineamientos de operación correspondientes;
 
-Solicitarla seis meses antes a la conclusión de la vigencia de la concesión; y
+II. Solicitarla seis meses antes a la conclusión de la vigencia de la concesión; y
 
-En su caso, aceptar expresamente y por escrito las modificaciones que se establezcan a la concesión.
+III. En su caso, aceptar expresamente y por escrito las modificaciones que se establezcan a la concesión.
 
 ###### Artículo 239.
 
@@ -3292,45 +3292,45 @@ La SGG o los terceros facultados por esta, otorgarán la autorización correspon
 
 Son obligaciones de los concesionarios del SIT:
 
-Mantener en buen estado y en correcto funcionamiento los vehículos autorizados en el título de concesión, cumpliendo en tiempo y forma con los mantenimientos preventivos y correctivos, en los términos que establezca el Reglamento y los lineamientos operativos;
+I. Mantener en buen estado y en correcto funcionamiento los vehículos autorizados en el título de concesión, cumpliendo en tiempo y forma con los mantenimientos preventivos y correctivos, en los términos que establezca el Reglamento y los lineamientos operativos;
 
-Prestar el servicio de transporte público de personas, de conformidad con lo que establezca la concesión del SIT, dentro del itinerario, rutas, horarios, tarifas, territorio y demás elementos, términos y condiciones señalados en la misma;
+II. Prestar el servicio de transporte público de personas, de conformidad con lo que establezca la concesión del SIT, dentro del itinerario, rutas, horarios, tarifas, territorio y demás elementos, términos y condiciones señalados en la misma;
 
-Instalar y mantener en funcionamiento la tecnología para el servicio de pago electrónico y en su caso de conteo de pasajeros, según se establezca en la norma técnica correspondiente;
+III. Instalar y mantener en funcionamiento la tecnología para el servicio de pago electrónico y en su caso de conteo de pasajeros, según se establezca en la norma técnica correspondiente;
 
-Instalar y mantener en buen funcionamiento la tecnología de acopio de información operacional que se reportará al Centro de Gestión y Control de Flota, según se establezca en la norma técnica correspondiente;
+IV. Instalar y mantener en buen funcionamiento la tecnología de acopio de información operacional que se reportará al Centro de Gestión y Control de Flota, según se establezca en la norma técnica correspondiente;
 
-Atender las instrucciones que emita el Centro de Gestión y Control de Flota, a efecto de cumplir con los niveles de servicio que requiere el SIT;
+V. Atender las instrucciones que emita el Centro de Gestión y Control de Flota, a efecto de cumplir con los niveles de servicio que requiere el SIT;
 
-Tener vehículos de reserva para garantizar la regularidad y seguridad del servicio público concesionado, en los términos que se fijen en la concesión;
+VI. Tener vehículos de reserva para garantizar la regularidad y seguridad del servicio público concesionado, en los términos que se fijen en la concesión;
 
-Acreditar ante la autoridad que todos los trabajadores que presten el servicio gocen de las prestaciones laborales y de seguridad social según lo establezca la normatividad aplicable, de acuerdo al trabajo contratado y hacerlo del conocimiento a la autoridad competente.
+VII. Acreditar ante la autoridad que todos los trabajadores que presten el servicio gocen de las prestaciones laborales y de seguridad social según lo establezca la normatividad aplicable, de acuerdo al trabajo contratado y hacerlo del conocimiento a la autoridad competente.
 
-El concesionario deberá cumplir con la obligación establecida en la fracción que antecede a los treinta días posteriores al otorgamiento de la concesión, en cada revista vehicular, al solicitar la renovación de la concesión o cuando exista una queja ante la SGG por parte del operador;
+VIII. El concesionario deberá cumplir con la obligación establecida en la fracción que antecede a los treinta días posteriores al otorgamiento de la concesión, en cada revista vehicular, al solicitar la renovación de la concesión o cuando exista una queja ante la SGG por parte del operador;
 
-Proporcionar a la autoridad competente su organigrama de operación y manuales de procedimientos administrativos aplicables;
+IX. Proporcionar a la autoridad competente su organigrama de operación y manuales de procedimientos administrativos aplicables;
 
-Mantener vigente la acreditación de los operadores de los vehículos de transporte, de conformidad con lo que establezca el Reglamento y los lineamientos operativos;
+X. Mantener vigente la acreditación de los operadores de los vehículos de transporte, de conformidad con lo que establezca el Reglamento y los lineamientos operativos;
 
-Notificar a la Comisión, al menos con seis meses de anticipación, su decisión de dejar de operar la concesión, so pena de pagar daños y perjuicios ocasionados por la suspensión del servicio;
+XI. Notificar a la Comisión, al menos con seis meses de anticipación, su decisión de dejar de operar la concesión, so pena de pagar daños y perjuicios ocasionados por la suspensión del servicio;
 
-Someter los vehículos destinados a la prestación del servicio de transporte público a verificación ambiental periódica, de acuerdo con lo que establezca la legislación aplicable en materia de protección al ambiente, a efecto de controlar la emisión de contaminantes a la atmósfera;
+XII. Someter los vehículos destinados a la prestación del servicio de transporte público a verificación ambiental periódica, de acuerdo con lo que establezca la legislación aplicable en materia de protección al ambiente, a efecto de controlar la emisión de contaminantes a la atmósfera;
 
-Proporcionar a las autoridades de movilidad toda la información que le sea solicitada, a efecto de conocer y evaluar la forma de prestación del servicio;
+XIII. Proporcionar a las autoridades de movilidad toda la información que le sea solicitada, a efecto de conocer y evaluar la forma de prestación del servicio;
 
-Aplicar las exenciones de pago, tarifas preferenciales y otros beneficios en favor del usuario en los casos previstos por esta Ley y su Reglamento;
+XIV. Aplicar las exenciones de pago, tarifas preferenciales y otros beneficios en favor del usuario en los casos previstos por esta Ley y su Reglamento;
 
-Destinar en los vehículos de transporte colectivo, el diez por ciento de los asientos, para uso prioritario de personas con movilidad limitada, delimitando esta área por medio de señalamientos;
+XV. Destinar en los vehículos de transporte colectivo, el diez por ciento de los asientos, para uso prioritario de personas con movilidad limitada, delimitando esta área por medio de señalamientos;
 
-Los vehículos de transporte colectivo deberán estar adaptados para el ascenso y descenso de personas con movilidad limitada;
+XVI. Los vehículos de transporte colectivo deberán estar adaptados para el ascenso y descenso de personas con movilidad limitada;
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Los vehículos de transporte colectivo deberán contar con equipo especializado que facilite su uso a cualquier persona con discapacidad.
+XVII. Los vehículos de transporte colectivo deberán contar con equipo especializado que facilite su uso a cualquier persona con discapacidad.
 
 Asimismo, deberán destinar el 20 por ciento de los asientos para uso exclusivo de mujeres, los cuales deberán ser de color naranja, y contener un emblema o leyenda para su identificación. Todos estos asientos deberán estar situados cerca de la puerta de acceso; y
 
-Las demás que señalen esta Ley, su Reglamento, los lineamientos de operación, la concesión y otras disposiciones jurídicas aplicables.
+XVIII. Las demás que señalen esta Ley, su Reglamento, los lineamientos de operación, la concesión y otras disposiciones jurídicas aplicables.
 
 Los concesionarios podrán celebrar convenios con las diversas instituciones públicas y privadas para establecer las adaptaciones necesarias para el acceso a personas con movilidad limitada, en los vehículos de transporte colectivo.
 
@@ -3358,13 +3358,13 @@ Concesión de servicio público de transporte, es la autorización que otorga el
 
 Estarán impedidos para obtener una concesión para prestar el servicio público de transporte:
 
-Toda persona que desempeñe un empleo, cargo o comisión en alguno de los tres Poderes del Estado, así como en los organismos e instituciones de la administración pública paraestatal cualquiera que sea la naturaleza jurídica, estructura o denominación de éstos y quienes desempeñen empleo, cargo o comisión en los Ayuntamientos u organismos e instituciones municipales;
+I. Toda persona que desempeñe un empleo, cargo o comisión en alguno de los tres Poderes del Estado, así como en los organismos e instituciones de la administración pública paraestatal cualquiera que sea la naturaleza jurídica, estructura o denominación de éstos y quienes desempeñen empleo, cargo o comisión en los Ayuntamientos u organismos e instituciones municipales;
 
-Los cónyuges, ascendientes, descendientes y parientes consanguíneos en primer grado en línea recta, de los servidores públicos a que se refiere la fracción anterior;
+II. Los cónyuges, ascendientes, descendientes y parientes consanguíneos en primer grado en línea recta, de los servidores públicos a que se refiere la fracción anterior;
 
-Las sociedades en las que cualquiera de los mencionados en las dos fracciones anteriores tenga o hubiese tenido alguna participación accionaria durante los dos años anteriores al inicio del ejercicio del servidor público, sea o hubiese sido miembro de su consejo de administración, administrador único, Gerente, Director General o sus equivalentes; y
+III. Las sociedades en las que cualquiera de los mencionados en las dos fracciones anteriores tenga o hubiese tenido alguna participación accionaria durante los dos años anteriores al inicio del ejercicio del servidor público, sea o hubiese sido miembro de su consejo de administración, administrador único, Gerente, Director General o sus equivalentes; y
 
-A los extranjeros y a los menores de edad.
+IV. A los extranjeros y a los menores de edad.
 
 ###### Artículo 245.
 
@@ -3376,31 +3376,31 @@ El otorgamiento de la concesión o permisos para la prestación del servicio de 
 
 Las concesiones constarán por escrito y contendrán al menos, lo siguiente:
 
-Nombre o razón social del concesionario;
+I. Nombre o razón social del concesionario;
 
-Fundamento legal;
+II. Fundamento legal;
 
-Número de identificación de la concesión;
+III. Número de identificación de la concesión;
 
-Tipo y modalidad de servicio para el cual se otorga;
+IV. Tipo y modalidad de servicio para el cual se otorga;
 
-Área geográfica para prestar el servicio, o en su caso, el lugar de ubicación del sitio de taxi;
+V. Área geográfica para prestar el servicio, o en su caso, el lugar de ubicación del sitio de taxi;
 
-La ruta e itinerario en el caso del servicio de transporte público colectivo;
+VI. La ruta e itinerario en el caso del servicio de transporte público colectivo;
 
-Tipo de sistema de rutas en el caso del servicio urbano;
+VII. Tipo de sistema de rutas en el caso del servicio urbano;
 
-Tipo y número de vehículos que ampara la concesión, y en el caso del servicio de transporte público colectivo, la cantidad mínima y máxima de vehículos amparados para la prestación del servicio;
+VIII. Tipo y número de vehículos que ampara la concesión, y en el caso del servicio de transporte público colectivo, la cantidad mínima y máxima de vehículos amparados para la prestación del servicio;
 
-Número económico asignado a los vehículos;
+IX. Número económico asignado a los vehículos;
 
-Vigencia de la concesión;
+X. Vigencia de la concesión;
 
-Derechos y obligaciones del titular de la concesión;
+XI. Derechos y obligaciones del titular de la concesión;
 
-El lugar y fecha de expedición; y
+XII. El lugar y fecha de expedición; y
 
-La firma autógrafa de la autoridad competente para su expedición.
+XIII. La firma autógrafa de la autoridad competente para su expedición.
 
 Los títulos de concesión serán entregados a su titular, quien al recibirlo y firmarlo en señal de aceptación, contrae los derechos y obligaciones que dichos instrumentos conllevan.
 
@@ -3492,25 +3492,25 @@ El cambio de la titularidad deberá realizarse en un periodo no mayor de sesenta
 
 Las concesiones se extinguen por las siguientes causas:
 
-Muerte del titular en caso de personas físicas que no hayan designado beneficiarios o cuando habiéndolo designado, éste no cumpla con los requisitos previstos en esta Ley;
+I. Muerte del titular en caso de personas físicas que no hayan designado beneficiarios o cuando habiéndolo designado, éste no cumpla con los requisitos previstos en esta Ley;
 
-Vencimiento del plazo de vigencia de la concesión, sin haberse otorgado prórroga;
+II. Vencimiento del plazo de vigencia de la concesión, sin haberse otorgado prórroga;
 
-Extinción, liquidación, quiebra o concurso de las personas morales titulares;
+III. Extinción, liquidación, quiebra o concurso de las personas morales titulares;
 
-Falta de refrendo;
+IV. Falta de refrendo;
 
-Revocación;
+V. Revocación;
 
-Nulidad del título de la concesión pronunciada por una autoridad administrativa o jurisdiccional que quede firme;
+VI. Nulidad del título de la concesión pronunciada por una autoridad administrativa o jurisdiccional que quede firme;
 
-Renuncia del titular, admitida por la SGG;
+VII. Renuncia del titular, admitida por la SGG;
 
-Transmisión de la concesión sin autorización previa y expresa de la SGG;
+VIII. Transmisión de la concesión sin autorización previa y expresa de la SGG;
 
-Por no iniciar la prestación del servicio dentro del plazo establecido en las bases de licitación del servicio de transporte público; y
+IX. Por no iniciar la prestación del servicio dentro del plazo establecido en las bases de licitación del servicio de transporte público; y
 
-Por rescate de la concesión, o intervención definitiva del servicio.
+X. Por rescate de la concesión, o intervención definitiva del servicio.
 
 El Reglamento de la presente ley fijara el procedimiento para declarar la extinción de las concesiones.
 
@@ -3520,25 +3520,25 @@ El Reglamento de la presente ley fijara el procedimiento para declarar la extinc
 
 Las concesiones y permisos serán revocados por el Ejecutivo del Estado cuando se actualice alguna de las siguientes causas:
 
-Por prestar un servicio distinto al establecido en la concesión o permiso;
+I. Por prestar un servicio distinto al establecido en la concesión o permiso;
 
-Porque el servicio sea notoriamente deficiente o los vehículos no cumplan con los requisitos de seguridad previstos en la presente Ley y su Reglamento;
+II. Porque el servicio sea notoriamente deficiente o los vehículos no cumplan con los requisitos de seguridad previstos en la presente Ley y su Reglamento;
 
-Por prestar servicio fuera de la ruta que exprese la concesión o permiso;
+III. Por prestar servicio fuera de la ruta que exprese la concesión o permiso;
 
-Por suspensión del servicio sin autorización previa, siempre y cuando dicha suspensión sea imputable al concesionario;
+IV. Por suspensión del servicio sin autorización previa, siempre y cuando dicha suspensión sea imputable al concesionario;
 
-Por reincidencia en tercera ocasión del incumplimiento de su horario, tarifa, falta de actualización o funcionamiento en sus sistemas tecnológicos u otras faltas análogas;
+V. Por reincidencia en tercera ocasión del incumplimiento de su horario, tarifa, falta de actualización o funcionamiento en sus sistemas tecnológicos u otras faltas análogas;
 
-Por la comisión intencional de algún hecho delictuoso que merezca pena privativa de libertad, por parte del concesionario o permisionario, cuando el ilícito lo cometa con motivo o durante la prestación del servicio;
+VI. Por la comisión intencional de algún hecho delictuoso que merezca pena privativa de libertad, por parte del concesionario o permisionario, cuando el ilícito lo cometa con motivo o durante la prestación del servicio;
 
-Por no cumplir con las sanciones que le sean impuestas, dentro del término al efecto señalado;
+VII. Por no cumplir con las sanciones que le sean impuestas, dentro del término al efecto señalado;
 
-Cuando no se garanticen por parte de los concesionarios y permisionarios las prestaciones y garantías laborales a sus empleados;
+VIII. Cuando no se garanticen por parte de los concesionarios y permisionarios las prestaciones y garantías laborales a sus empleados;
 
-Por bloquear las vías estatales y municipales de comunicación terrestre con las unidades autorizadas para prestar el servicio público de transporte como parte de manifestaciones; y
+IX. Por bloquear las vías estatales y municipales de comunicación terrestre con las unidades autorizadas para prestar el servicio público de transporte como parte de manifestaciones; y
 
-Por hacerse cargo el Gobierno del Estado en forma definitiva, de la prestación del servicio público de transporte en una ruta, en forma directa.
+X. Por hacerse cargo el Gobierno del Estado en forma definitiva, de la prestación del servicio público de transporte en una ruta, en forma directa.
 
 #### Capítulo II · DE LAS CONCESIONES DEL SERVICIO DE TRANSPORTE PÚBLICO DE PASAJEROS
 
@@ -3550,9 +3550,9 @@ Para el otorgamiento de concesiones del servicio de transporte público colectiv
 
 Las concesiones que se otorguen para la explotación del servicio público de transporte, con las salvedades y limitaciones establecidas en la presente Ley, son para:
 
-La explotación de vehículos para una ruta determinada; y
+I. La explotación de vehículos para una ruta determinada; y
 
-La explotación de un sistema de rutas.
+II. La explotación de un sistema de rutas.
 
 ###### Artículo 264.
 
@@ -3588,13 +3588,13 @@ Para el otorgamiento de concesiones para la prestación del servicio público de
 
 La Declaratoria de Necesidad deberá contener:
 
-Los estudios técnicos que justifiquen la necesidad de otorgar nuevas concesiones o permisos;
+I. Los estudios técnicos que justifiquen la necesidad de otorgar nuevas concesiones o permisos;
 
-La modalidad y el número de concesiones o permisos que se requiere expedir; y
+II. La modalidad y el número de concesiones o permisos que se requiere expedir; y
 
-El tipo y características de las unidades de transporte que se requieran para la prestación del servicio; y,
+III. El tipo y características de las unidades de transporte que se requieran para la prestación del servicio; y,
 
-Conclusión.
+IV. Conclusión.
 
 El Gobernador del Estado tomando como base los estudios técnicos y la Declaratoria de Necesidad, ordenará la publicación de la convocatoria pública, por conducto de la SGG, misma que deberá ser publicada por dos veces en el periódico oficial “El Estado de Sinaloa”, en los periódicos de mayor circulación en el estado, así como en el sitio web oficial del Gobierno del Estado de Sinaloa.
 
@@ -3606,13 +3606,13 @@ Los participantes que acudan al procedimiento deberán cumplir las bases y linea
 
 La SGG podrá modificar las concesiones del servicio público de transporte urbano colectivo, previo dictamen técnico, en los siguientes casos:
 
-Se requiera la modificación definitiva del itinerario de una ruta;
+I. Se requiera la modificación definitiva del itinerario de una ruta;
 
-Sea necesario el aumento del número de vehículos que ampare una concesión;
+II. Sea necesario el aumento del número de vehículos que ampare una concesión;
 
-La modificación sea resultado de los convenios o programas de reestructuración de rutas; y
+III. La modificación sea resultado de los convenios o programas de reestructuración de rutas; y
 
-Sea necesario para la implantación de acciones, programas y sistemas de rutas para la mejora sustancial del mismo, que procuren racionalizar el uso de la infraestructura vial existente, disminuir la sobre posición de rutas, la sobreoferta de vehículos y la contaminación ambiental.
+IV. Sea necesario para la implantación de acciones, programas y sistemas de rutas para la mejora sustancial del mismo, que procuren racionalizar el uso de la infraestructura vial existente, disminuir la sobre posición de rutas, la sobreoferta de vehículos y la contaminación ambiental.
 
 ###### Artículo 271.
 
@@ -3662,21 +3662,21 @@ Las tarifas autorizadas deberán publicarse en el Periódico Oficial “El Estad
 
 El servicio público de transporte colectivo tendrá el siguiente tipo de tarifas:
 
-Tarifa general: La que se paga en forma ordinaria por los usuarios;
+I. Tarifa general: La que se paga en forma ordinaria por los usuarios;
 
-Tarifa preferente: La que cubren los usuarios por encontrarse en alguna de las condiciones particulares o personales a que se refiere la presente Ley; y
+II. Tarifa preferente: La que cubren los usuarios por encontrarse en alguna de las condiciones particulares o personales a que se refiere la presente Ley; y
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Tarifa integrada: La que cubren los usuarios de un sistema de rutas integradas, que en su caso se establezca en el servicio urbano, permitiéndoles realizar transbordos entre rutas del sistema con o sin un costo adicional. Cuando se establezcan sistemas de recaudo de la tarifa, las SGG y la SEBIDES podrán implementar esquemas que incentiven el pago de la tarifa general a través de este sistema y desincentive su pago en efectivo.
+III. Tarifa integrada: La que cubren los usuarios de un sistema de rutas integradas, que en su caso se establezca en el servicio urbano, permitiéndoles realizar transbordos entre rutas del sistema con o sin un costo adicional. Cuando se establezcan sistemas de recaudo de la tarifa, las SGG y la SEBIDES podrán implementar esquemas que incentiven el pago de la tarifa general a través de este sistema y desincentive su pago en efectivo.
 
 ###### Artículo 279.
 
 En el servicio público de transporte colectivo son usuarios de una tarifa preferente:
 
-Los estudiantes inscritos en planteles educativos con credencial vigente, en el nivel de educación preescolar, primaria, secundaria, media superior y superior, inscrito en escuelas públicas. Gozarán de esta tarifa los días hábiles de lunes a viernes, durante el ciclo escolar. Esta tarifa se aplicará también los días sábados en que los estudiantes deban asistir a los planteles educativos; y
+I. Los estudiantes inscritos en planteles educativos con credencial vigente, en el nivel de educación preescolar, primaria, secundaria, media superior y superior, inscrito en escuelas públicas. Gozarán de esta tarifa los días hábiles de lunes a viernes, durante el ciclo escolar. Esta tarifa se aplicará también los días sábados en que los estudiantes deban asistir a los planteles educativos; y
 
-Las personas con discapacidad;
+II. Las personas con discapacidad;
 
 La aplicación de esta tarifa se hará previa identificación, mediante Tarjeta Inteligente, expedida por las dependencias competentes para los programas que se contemplen para tal efecto.
 
@@ -3712,13 +3712,13 @@ Los concesionarios que no cuenten con este sistema deberán colocar en un lugar 
 
 La tarifa en el servicio mixto y de taxi podrá ser:
 
-Por distancia, la que cubre el usuario en función a la distancia recorrida;
+I. Por distancia, la que cubre el usuario en función a la distancia recorrida;
 
-Zonal, se fija en virtud de la división de una ciudad en zonas, por transitar de una zona a otra;
+II. Zonal, se fija en virtud de la división de una ciudad en zonas, por transitar de una zona a otra;
 
-Diurna, la que se establece a partir de las 05:00 horas a las 19:59 horas del día; y
+III. Diurna, la que se establece a partir de las 05:00 horas a las 19:59 horas del día; y
 
-Nocturna, la que se establece a partir de las 20:00 horas a las 04:59 horas del día, incrementando la tarifa diurna en un porcentaje que fije la SGG.
+IV. Nocturna, la que se establece a partir de las 20:00 horas a las 04:59 horas del día, incrementando la tarifa diurna en un porcentaje que fije la SGG.
 
 Las tarifas diurna y nocturna sólo se establecerán cuando se tenga autorizada el tipo de tarifa zonal.
 
@@ -3734,11 +3734,11 @@ El particular propietario de un vehículo que haya sido remolcado en virtud de l
 
 El titular de una concesión del servicio público de transporte podrá solicitar la autorización de sustitución temporal de vehículos en caso de desperfectos por contingencias mecánicas temporales, las cuales se otorgaran con la finalidad de suplir a las unidades que por causas de imprevistos interrumpan la prestación del servicio en un periodo de tiempo corto y limitado, dando aviso a la SGG para la autorización correspondiente, y previo cumplimiento de los siguientes requisitos:
 
-Que se cuente con una concesión vigente;
+I. Que se cuente con una concesión vigente;
 
-Que el vehículo autorizado se encuentre inoperante, o en su caso, proceso de sustitución; y
+II. Que el vehículo autorizado se encuentre inoperante, o en su caso, proceso de sustitución; y
 
-Que el vehículo que sustituya al autorizado porte la tarjeta de circulación vigente y la constancia de sustitución temporal correspondiente.
+III. Que el vehículo que sustituya al autorizado porte la tarjeta de circulación vigente y la constancia de sustitución temporal correspondiente.
 
 La autorización de sustitución temporal por contingencias mecánicas será expedida por el Director de Vialidad y Transporte o por los Delegados, y éstas se emitirán con una vigencia de sesenta días.
 
@@ -3750,19 +3750,19 @@ La autorización de sustitución temporal por contingencias mecánicas será exp
 
 Se considera como transporte particular aquel que sin retribución realicen las personas físicas o morales no concesionarios ni permisionarios del servicio público de transporte de carga, para el traslado de su personal o carga propia, sin ofrecerlo a terceros y para su autoabastecimiento Y FORME PARTE DE SU ACTIVO FIJO, considerándose entre otros los siguientes:
 
-Educandos por la propia institución educativa;
+I. Educandos por la propia institución educativa;
 
-Trabajadores por su patrón;
+II. Trabajadores por su patrón;
 
-Lo relacionado con los servicios propios de la empresa;
+III. Lo relacionado con los servicios propios de la empresa;
 
-Vehículos por unidades dotadas con grúa;
+IV. Vehículos por unidades dotadas con grúa;
 
-Productos o artículos propios y conexos a las actividades comercial, industrial, agropecuaria, forestal, pesquera, minera y de la construcción;
+V. Productos o artículos propios y conexos a las actividades comercial, industrial, agropecuaria, forestal, pesquera, minera y de la construcción;
 
-Líquidos o gaseosos, en vehículos especiales denominados pipas o tanques; y
+VI. Líquidos o gaseosos, en vehículos especiales denominados pipas o tanques; y
 
-Personas o cosas, en casos similares a los anteriores, a juicio de la Dependencia competente.
+VII. Personas o cosas, en casos similares a los anteriores, a juicio de la Dependencia competente.
 
 ### Título DÉCIMO TERCERO · DE LA VIGILANCIA Y VERIFICACIÓN DEL SERVICIO
 
@@ -3776,17 +3776,17 @@ Cuando los concesionarios o permisionarios del servicio público de transporte y
 
 Son consideradas como medidas de seguridad las siguientes acciones:
 
-El retiro de los vehículos de la circulación para dejarlos en depósito en las instalaciones de los concesionarios o los servicios de depósito y guarda de vehículos, para garantizar que no se cometan infracciones de carácter continuado;
+I. El retiro de los vehículos de la circulación para dejarlos en depósito en las instalaciones de los concesionarios o los servicios de depósito y guarda de vehículos, para garantizar que no se cometan infracciones de carácter continuado;
 
-La suspensión del servicio que se presta, que puede ser temporal o definitiva, parcial o total, se aplicará por el tiempo necesario para corregir las irregularidades que la hubieren motivado, ejecutándose las acciones necesarias que permitan asegurar tal medida;
+II. La suspensión del servicio que se presta, que puede ser temporal o definitiva, parcial o total, se aplicará por el tiempo necesario para corregir las irregularidades que la hubieren motivado, ejecutándose las acciones necesarias que permitan asegurar tal medida;
 
-El aseguramiento de vehículos, instalaciones y/o anuncios publicitarios, el cual tendrá lugar cuando éstos se destinen a actividades ilegales o cualquiera otra que impida la prestación del servicio público de transporte o provoquen distracción, debiendo retirarlos y situarlos en los servicios de depósito y guarda de vehículos, para que el interesado, en un plazo no mayor de treinta días contados a partir de la fecha en que se determinó la medida de seguridad, subsane el motivo que le dio origen o en su caso se determine su destino; y
+III. El aseguramiento de vehículos, instalaciones y/o anuncios publicitarios, el cual tendrá lugar cuando éstos se destinen a actividades ilegales o cualquiera otra que impida la prestación del servicio público de transporte o provoquen distracción, debiendo retirarlos y situarlos en los servicios de depósito y guarda de vehículos, para que el interesado, en un plazo no mayor de treinta días contados a partir de la fecha en que se determinó la medida de seguridad, subsane el motivo que le dio origen o en su caso se determine su destino; y
 
-La requisa del servicio público de transporte y demás bienes muebles e inmuebles afectos al mismo, la determinará el titular del Ejecutivo del Estado y se mantendrá mientras subsistan las condiciones que la motivaron, a fin de garantizar la movilidad de personas y/o mercancías y la continuidad en la prestación del servicio público de transporte y satisfacer las necesidades de la población en general y podrá darse en los siguientes casos:
+IV. La requisa del servicio público de transporte y demás bienes muebles e inmuebles afectos al mismo, la determinará el titular del Ejecutivo del Estado y se mantendrá mientras subsistan las condiciones que la motivaron, a fin de garantizar la movilidad de personas y/o mercancías y la continuidad en la prestación del servicio público de transporte y satisfacer las necesidades de la población en general y podrá darse en los siguientes casos:
 
-De desastre natural, alteración del orden público o cuando se prevea algún peligro inminente para la paz y seguridad interior del estado; y
+a) De desastre natural, alteración del orden público o cuando se prevea algún peligro inminente para la paz y seguridad interior del estado; y
 
-Cuando prevalezca el deterioro de las condiciones de calidad, seguridad, oportunidad, permanencia y continuidad en la prestación del servicio público de transporte.
+b) Cuando prevalezca el deterioro de las condiciones de calidad, seguridad, oportunidad, permanencia y continuidad en la prestación del servicio público de transporte.
 
 ###### Artículo 290.
 
@@ -3814,29 +3814,29 @@ La SGG, vigilará e inspeccionará los servicios de transporte, así como los ve
 
 El personal de inspección y vigilancia tendrá las siguientes facultades:
 
-Realizar operativos y actividades de inspección y vigilancia respecto a la prestación del servicio, vehículos e infraestructura afecta al servicio de transporte;
+I. Realizar operativos y actividades de inspección y vigilancia respecto a la prestación del servicio, vehículos e infraestructura afecta al servicio de transporte;
 
-Practicar visitas de inspección al servicio público de transporte;
+II. Practicar visitas de inspección al servicio público de transporte;
 
-Levantar las actas de infracción, actas de hechos y reportes relativos a sus actividades de inspección y vigilancia, de conformidad con las disposiciones legales aplicables;
+III. Levantar las actas de infracción, actas de hechos y reportes relativos a sus actividades de inspección y vigilancia, de conformidad con las disposiciones legales aplicables;
 
-Solicitar la cooperación y apoyo necesarios a las autoridades auxiliares, con motivo de sus actividades de inspección y vigilancia; y
+IV. Solicitar la cooperación y apoyo necesarios a las autoridades auxiliares, con motivo de sus actividades de inspección y vigilancia; y
 
-Las demás que les confieran las disposiciones reglamentarias aplicables, así como los que se indican en el Manual de Inspección, según la versión vigente.
+V. Las demás que les confieran las disposiciones reglamentarias aplicables, así como los que se indican en el Manual de Inspección, según la versión vigente.
 
 ###### Artículo 295.
 
 Son obligaciones del personal de inspección y vigilancia, las siguientes:
 
-Cumplir diligentemente las atribuciones que la presente Ley y las disposiciones reglamentarias les confieren;
+I. Cumplir diligentemente las atribuciones que la presente Ley y las disposiciones reglamentarias les confieren;
 
-Portar permanentemente, en lugar visible, la credencial con fotografía que los identifique como personal de inspección y vigilancia;
+II. Portar permanentemente, en lugar visible, la credencial con fotografía que los identifique como personal de inspección y vigilancia;
 
-Asistir a los cursos de capacitación que se programan para su mejor conocimiento y desempeño;
+III. Asistir a los cursos de capacitación que se programan para su mejor conocimiento y desempeño;
 
-Conducirse con estricto respeto hacia las personas, absteniéndose de todo acto de abuso, deshonestidad o prepotencia, sujetándose rigurosamente a las leyes; y
+IV. Conducirse con estricto respeto hacia las personas, absteniéndose de todo acto de abuso, deshonestidad o prepotencia, sujetándose rigurosamente a las leyes; y
 
-Las demás obligaciones inherentes a su carácter de servidores públicos, que establezca la presente Ley, la Ley de Responsabilidad de los Servidores Públicos y demás normas reglamentarias aplicables.
+V. Las demás obligaciones inherentes a su carácter de servidores públicos, que establezca la presente Ley, la Ley de Responsabilidad de los Servidores Públicos y demás normas reglamentarias aplicables.
 
 ###### Artículo 296.
 
@@ -3850,17 +3850,17 @@ En la vigilancia del servicio público de transporte, participarán también los
 
 La SEBIDES realizará anualmente una evaluación del servicio, a los concesionarios del servicio público de transporte, para lo cual se tomará en consecuencia los siguientes indicadores:
 
-Operación;
+I. Operación;
 
-Calidad del servicio;
+II. Calidad del servicio;
 
-Seguridad;
+III. Seguridad;
 
-Organización administrativa;
+IV. Organización administrativa;
 
-Infraestructura; y
+V. Infraestructura; y
 
-Los demás que se especifiquen en el reglamento.
+VI. Los demás que se especifiquen en el reglamento.
 
 *REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
 
@@ -3882,11 +3882,11 @@ El valor para cada indicador será fijado de manera previa por la SEBIDES confor
 
 Las disposiciones de la presente Ley en materia de tránsito regularán:
 
-Las acciones tendientes a garantizar que la movilidad de las personas, se atienda conforme a los principios establecidos en este ordenamiento, realizándose en condiciones que satisfagan la libertad de tránsito, de manera que no afecten el orden y operación de las vías públicas de circulación local;
+I. Las acciones tendientes a garantizar que la movilidad de las personas, se atienda conforme a los principios establecidos en este ordenamiento, realizándose en condiciones que satisfagan la libertad de tránsito, de manera que no afecten el orden y operación de las vías públicas de circulación local;
 
-Que el mejor aprovechamiento de las obras de infraestructura vial se orienten a facilitar la movilidad en general y los medios de transporte público y privado en particular; y
+II. Que el mejor aprovechamiento de las obras de infraestructura vial se orienten a facilitar la movilidad en general y los medios de transporte público y privado en particular; y
 
-Las características de los vehículos y sus condiciones operativas, necesarias para permitir su circulación, con base en las normas aplicables.
+III. Las características de los vehículos y sus condiciones operativas, necesarias para permitir su circulación, con base en las normas aplicables.
 
 ###### Artículo 300.
 
@@ -3900,61 +3900,61 @@ Todas las personas que transiten por las vías públicas están obligadas a cump
 
 Las autoridades de Tránsito promoverán, ejecutarán y divulgarán las acciones necesarias en materia de educación vial, dirigida a todos los sujetos de la movilidad, haciendo uso de los diferentes medios de comunicación y los avances tecnológicos, buscando los siguientes objetivos:
 
-El respeto en la sociedad, creando acciones permanentes de seguridad, educación vial, prevención de hechos de tránsito, sobre los derechos y obligación de todo individuo, en materia de movilidad y tránsito y en su calidad de peatón, pasajero o conductor, promoviendo su ejercicio y cumplimiento;
+I. El respeto en la sociedad, creando acciones permanentes de seguridad, educación vial, prevención de hechos de tránsito, sobre los derechos y obligación de todo individuo, en materia de movilidad y tránsito y en su calidad de peatón, pasajero o conductor, promoviendo su ejercicio y cumplimiento;
 
-Fomentar el derecho de preferencia debidamente señalizado para los vehículos conducidos por personas con discapacidad;
+II. Fomentar el derecho de preferencia debidamente señalizado para los vehículos conducidos por personas con discapacidad;
 
-Difundir los procedimientos para reaccionar ante condiciones de emergencia en la operación vial, para auto protegerse y, en su caso, se preste ayuda y protección a las víctimas de hechos de tránsito o ilícitos, informando a los cuerpos de seguridad y unidades de protección civil;
+III. Difundir los procedimientos para reaccionar ante condiciones de emergencia en la operación vial, para auto protegerse y, en su caso, se preste ayuda y protección a las víctimas de hechos de tránsito o ilícitos, informando a los cuerpos de seguridad y unidades de protección civil;
 
-Fomentar el establecimiento de escuelas de manejo, indicando su registro y modalidades de operación, con apego a esta Ley y su Reglamento;
+IV. Fomentar el establecimiento de escuelas de manejo, indicando su registro y modalidades de operación, con apego a esta Ley y su Reglamento;
 
-Dar a conocer, en materia de medio ambiente, las medidas y programas establecidos para protegerlo y las sanciones en las que se incurre en caso de incumplir con los mismos;
+V. Dar a conocer, en materia de medio ambiente, las medidas y programas establecidos para protegerlo y las sanciones en las que se incurre en caso de incumplir con los mismos;
 
-Promover el respeto por los señalamientos existentes en las vías públicas;
-
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Promover la verificación de vehículos automotores con emisiones visiblemente contaminantes y comprobables, así como aquellos que no hayan cumplido con los programas de verificación que se establezcan;
+VI. Promover el respeto por los señalamientos existentes en las vías públicas;
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Fomentar la aplicación de auditorías viales e implementar las medidas para atender la problemática detectada;
+VII. Promover la verificación de vehículos automotores con emisiones visiblemente contaminantes y comprobables, así como aquellos que no hayan cumplido con los programas de verificación que se establezcan;
+
+*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
+
+VIII. Fomentar la aplicación de auditorías viales e implementar las medidas para atender la problemática detectada;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Concientizar, especialmente a los conductores de vehículos motorizados, del conocimiento y respeto por las normas de tránsito y dispositivos para el control del tránsito vial por parte de todas las personas usuarias de la vía;
+IX. Concientizar, especialmente a los conductores de vehículos motorizados, del conocimiento y respeto por las normas de tránsito y dispositivos para el control del tránsito vial por parte de todas las personas usuarias de la vía;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Priorizar el uso de la infraestructura para la movilidad conforme a la jerarquía de la movilidad establecida en esta Ley;
+X. Priorizar el uso de la infraestructura para la movilidad conforme a la jerarquía de la movilidad establecida en esta Ley;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Informar y fomentar el respeto irrestricto de la ciudadanía, personas operadoras de los sistemas de movilidad, y autoridades a las niñas, adolescentes y mujeres en la vía pública, con el fin de prevenir y erradicar las violencias de género en sus desplazamientos por las vías;
+XI. Informar y fomentar el respeto irrestricto de la ciudadanía, personas operadoras de los sistemas de movilidad, y autoridades a las niñas, adolescentes y mujeres en la vía pública, con el fin de prevenir y erradicar las violencias de género en sus desplazamientos por las vías;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Informar y fomentar el respeto irrestricto de la ciudadanía, personas operadoras de los sistemas de movilidad, y autoridades a las personas con discapacidad y con movilidad limitada;
+XII. Informar y fomentar el respeto irrestricto de la ciudadanía, personas operadoras de los sistemas de movilidad, y autoridades a las personas con discapacidad y con movilidad limitada;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Adoptar desplazamientos sustentables y seguros promoviendo la movilidad activa y no motorizada;
+XIII. Adoptar desplazamientos sustentables y seguros promoviendo la movilidad activa y no motorizada;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Fomentar el cumplimiento de los programas de verificación y protección al medio ambiente; y
+XIV. Fomentar el cumplimiento de los programas de verificación y protección al medio ambiente; y
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Promover la participación ciudadana, de manera igualitaria e incluyente, involucrando activamente a la población en el mejoramiento de su entorno social.
+XV. Promover la participación ciudadana, de manera igualitaria e incluyente, involucrando activamente a la población en el mejoramiento de su entorno social.
 
 ###### Artículo 302.
 
 Las auditorías de seguridad vial se llevarán a cabo por los municipios, y se podrán aplicar a toda la red vial y a los proyectos de ampliación o remodelación geométrica. Dichas auditorías se considerarán:
 
-Como instrumentos preventivos y correctivos que analicen la operación de la infraestructura vial e identifiquen las medidas necesarias que se deben emprender, para que se cumplan los criterios de seguridad vial enunciados en esta Ley; y
+I. Como instrumentos preventivos y correctivos que analicen la operación de la infraestructura vial e identifiquen las medidas necesarias que se deben emprender, para que se cumplan los criterios de seguridad vial enunciados en esta Ley; y
 
-Como instrumentos para evaluar proyectos y ejecución de obras relacionadas con la infraestructura vial.
+II. Como instrumentos para evaluar proyectos y ejecución de obras relacionadas con la infraestructura vial.
 
 La determinación de los contenidos y procedimientos que se aplicarán mediante las auditorías de seguridad vial, serán descritas en el Reglamento de la presente Ley.
 
@@ -4014,15 +4014,15 @@ Las vialidades están integradas por elementos inherentes e incorporados, los cu
 
 La incorporación de infraestructura, servicios y demás elementos a la vialidad se sujetará a las siguientes prioridades:
 
-Los necesarios para proporcionar servicios públicos a la población;
+I. Los necesarios para proporcionar servicios públicos a la población;
 
-Los relacionados con la señalización vial y la nomenclatura;
+II. Los relacionados con la señalización vial y la nomenclatura;
 
-Los que menos afecten, obstaculicen u obstruyan su uso adecuado;
+III. Los que menos afecten, obstaculicen u obstruyan su uso adecuado;
 
-Los relacionados con la publicidad y la preservación del entorno; y
+IV. Los relacionados con la publicidad y la preservación del entorno; y
 
-Los demás elementos susceptibles legal y materialmente de incorporación.
+V. Los demás elementos susceptibles legal y materialmente de incorporación.
 
 ###### Artículo 311.
 
@@ -4050,15 +4050,15 @@ Los dispositivos para el control del tránsito, y los requisitos para su instala
 
 Los dispositivos referidos en el artículo anterior, se clasifican en:
 
-Señales verticales;
+I. Señales verticales;
 
-Señales horizontales;
+II. Señales horizontales;
 
-Dispositivos para protección en obras que se realizan sobre la vialidad;
+III. Dispositivos para protección en obras que se realizan sobre la vialidad;
 
-Semáforos, y
+IV. Semáforos, y
 
-Demás elementos que indique el Manual referido en el artículo anterior.
+V. Demás elementos que indique el Manual referido en el artículo anterior.
 
 ###### Artículo 317.
 
@@ -4066,11 +4066,11 @@ Las autoridades de transito tienen a su cargo regular tanto las señales que deb
 
 Los señalamientos tienen el siguiente orden de preferencia:
 
-Las señales humanas del Agente Vial o Agente de Tránsito Municipal o cualquier ciudadano en casos de urgencia y extrema necesidad cuando no exista señalamientos o autoridad en el lugar;
+I. Las señales humanas del Agente Vial o Agente de Tránsito Municipal o cualquier ciudadano en casos de urgencia y extrema necesidad cuando no exista señalamientos o autoridad en el lugar;
 
-Las electrónicas y electromecánicas; y
+II. Las electrónicas y electromecánicas; y
 
-Las verticales y horizontales.
+III. Las verticales y horizontales.
 
 ###### Artículo 318.
 
@@ -4208,49 +4208,49 @@ En materia de tránsito, en el Registro de Movilidad referido en el artículo an
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Los datos derivados de la emisión de licencias de conducir y del registro de vehículos, y seguros registrados por vehículo;
+I. Los datos derivados de la emisión de licencias de conducir y del registro de vehículos, y seguros registrados por vehículo;
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Las infracciones y sanciones que se apliquen a los conductores de todo tipo de vehículos, y cumplimiento de las mismas;
+II. Las infracciones y sanciones que se apliquen a los conductores de todo tipo de vehículos, y cumplimiento de las mismas;
 
-Causas o motivos de suspensión o revocación de licencias;
+III. Causas o motivos de suspensión o revocación de licencias;
 
-Resoluciones jurisdiccionales en materia administrativa;
+IV. Resoluciones jurisdiccionales en materia administrativa;
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-El historial de infracciones de los conductores;
+V. El historial de infracciones de los conductores;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Operadores de servicios de transporte;
+VI. Operadores de servicios de transporte;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Conductores de vehículos de servicios de transporte;
+VII. Conductores de vehículos de servicios de transporte;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Información sobre siniestros de tránsito, con datos que permitan, al menos, geolocalizar el lugar del siniestro a nivel de sitio, conocer el tipo de vehículo involucrado, la existencia de personas lesionadas y de víctimas fatales, por tipo de persona usuaria y sus características sociodemográficas;
+VIII. Información sobre siniestros de tránsito, con datos que permitan, al menos, geolocalizar el lugar del siniestro a nivel de sitio, conocer el tipo de vehículo involucrado, la existencia de personas lesionadas y de víctimas fatales, por tipo de persona usuaria y sus características sociodemográficas;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Número de unidades, capacidad y rutas de transporte público o privado;
+IX. Número de unidades, capacidad y rutas de transporte público o privado;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Alta y baja de placas de vehículos nuevos o usados;
+X. Alta y baja de placas de vehículos nuevos o usados;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Información respecto de adecuaciones de infraestructura y red vial;
+XI. Información respecto de adecuaciones de infraestructura y red vial;
 
 *ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Información sobre los resultados de las auditorías e inspecciones de seguridad vial; y
+XII. Información sobre los resultados de las auditorías e inspecciones de seguridad vial; y
 
-Los demás actos y documentos que se señalen en el Reglamento de esta Ley.
+XIII. Los demás actos y documentos que se señalen en el Reglamento de esta Ley.
 
 El Estado deberá garantizar que la información y datos integrados en el historial de infracciones sean inalterables, y goce de la protección a que se refiere la legislación en materia de protección de datos de particulares en poder de las entidades públicas.
 
@@ -4266,33 +4266,33 @@ Dicha información deberá ser remitida en datos georreferenciados y estadístic
 
 En materia de transportes, en el Registro de Movilidad, se inscribirán:
 
-Los programas estatales y municipales sobre movilidad y tránsito;
+I. Los programas estatales y municipales sobre movilidad y tránsito;
 
-Los decretos o acuerdos administrativos sobre transporte que emitan las autoridades competentes;
+II. Los decretos o acuerdos administrativos sobre transporte que emitan las autoridades competentes;
 
-Los convenios o acuerdos de coordinación de los tres órdenes de gobierno que involucren los servicios de transporte en la Entidad;
+III. Los convenios o acuerdos de coordinación de los tres órdenes de gobierno que involucren los servicios de transporte en la Entidad;
 
-Resoluciones jurisdiccionales en materia administrativa;
+IV. Resoluciones jurisdiccionales en materia administrativa;
 
-Las concesiones y permisos;
+V. Las concesiones y permisos;
 
-Los datos de los titulares de concesiones, permisos y autorizaciones, y en el caso de personas morales, los datos de los representantes legales, apoderados y mandatarios;
+VI. Los datos de los titulares de concesiones, permisos y autorizaciones, y en el caso de personas morales, los datos de los representantes legales, apoderados y mandatarios;
 
-Los actos realizados por motivo de cambio por transmisiones de derechos de concesiones y permisos;
+VII. Los actos realizados por motivo de cambio por transmisiones de derechos de concesiones y permisos;
 
-Las designaciones para el caso de transmisiones de derechos de concesiones y permisos, contemplados en la presente Ley;
+VIII. Las designaciones para el caso de transmisiones de derechos de concesiones y permisos, contemplados en la presente Ley;
 
-Los datos y características de los vehículos y demás medios afectos al servicio público de transporte;
+IX. Los datos y características de los vehículos y demás medios afectos al servicio público de transporte;
 
-Las trasmisiones de dominio, usufructo o prestación de servicios que involucren las concesiones y permisos;
+X. Las trasmisiones de dominio, usufructo o prestación de servicios que involucren las concesiones y permisos;
 
-Los sistemas de recaudo y de monitoreo;
+XI. Los sistemas de recaudo y de monitoreo;
 
-Los datos de movimientos de pasajeros y volúmenes de carga movilizados que deberán proporcionar los concesionarios y permisionarios del servicio público de transporte, en sus diferentes modalidades, en los términos del Reglamento de la presente Ley; y
+XII. Los datos de movimientos de pasajeros y volúmenes de carga movilizados que deberán proporcionar los concesionarios y permisionarios del servicio público de transporte, en sus diferentes modalidades, en los términos del Reglamento de la presente Ley; y
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Las demás que definan las SGG y la SEBIDES, en el ámbito de su competencia.
+XIII. Las demás que definan las SGG y la SEBIDES, en el ámbito de su competencia.
 
 Los ciudadanos tendrán acceso a la información contenida en el Registro, en los términos establecidos en la Ley de la materia.
 
@@ -4310,29 +4310,29 @@ Todo vehículo que circule en el Estado, y no se haya registrado en otra entidad
 
 Para los efectos de su registro, los vehículos se clasifican de la siguiente forma:
 
-Por su clase en:
+I. Por su clase en:
 
-Bicicleta;
+a) Bicicleta;
 
-Automóviles;
+b) Automóviles;
 
-Camiones;
+c) Camiones;
 
-Ómnibus;
+d) Ómnibus;
 
-Microbús;
+e) Microbús;
 
-Remolques; y
+f) Remolques; y
 
-Motocicletas, recreativos, deportivos y utilitarios todo terreno.
+g) Motocicletas, recreativos, deportivos y utilitarios todo terreno.
 
-Por el servicio que prestan en:
+II. Por el servicio que prestan en:
 
-De servicio público;
+a) De servicio público;
 
-De servicio particular; y
+b) De servicio particular; y
 
-De servicio de seguridad pública.
+c) De servicio de seguridad pública.
 
 Las características de esta clase de vehículos se definirán en el Reglamento correspondiente.
 
@@ -4390,29 +4390,29 @@ El Reglamento que se deriva de esta Ley precisará las características y antig�
 
 La SGG expedirá las siguientes placas:
 
-Para servicio particular;
+I. Para servicio particular;
 
-Para servicio público de transporte;
+II. Para servicio público de transporte;
 
-Para servicios de seguridad pública;
+III. Para servicios de seguridad pública;
 
-Para demostración; y
+IV. Para demostración; y
 
-Para discapacitados.
+V. Para discapacitados.
 
 ###### Artículo 351.
 
 Las placas para el servicio particular, se clasifican en:
 
-De automóvil;
+I. De automóvil;
 
-De camión;
+II. De camión;
 
-De ómnibus;
+III. De ómnibus;
 
-Motocicletas, recreativos, deportivos y utilitarios todo terreno; y
+IV. Motocicletas, recreativos, deportivos y utilitarios todo terreno; y
 
-De remolque.
+V. De remolque.
 
 ###### Artículo 352.
 
@@ -4428,13 +4428,13 @@ Las placas de circulación servirán como identificación del vehículo, y será
 
 La baja definitiva del registro del vehículo sólo operará:
 
-Por destrucción o inutilización del vehículo que impida su circulación;
+I. Por destrucción o inutilización del vehículo que impida su circulación;
 
-Por cambio del servicio a que estaba destinado;
+II. Por cambio del servicio a que estaba destinado;
 
-Por cambio en la clase de vehículo que requiera de placas diferentes; y
+III. Por cambio en la clase de vehículo que requiera de placas diferentes; y
 
-Por requerirse para el registro en otra Entidad Federativa donde vaya a radicar el propietario del vehículo.
+IV. Por requerirse para el registro en otra Entidad Federativa donde vaya a radicar el propietario del vehículo.
 
 Tratándose de vehículos destinados al servicio de transporte público, la baja sólo se operará como consecuencia de la substitución del vehículo por otro que se destine al mismo servicio o por cancelación o revocación del permiso correspondiente.
 
@@ -4448,9 +4448,9 @@ Cuando por alguna causa justificada no se pudiere obtener el registro correspond
 
 Quedan exentos de registro los vehículos señalados a continuación:
 
-Vehículos pertenecientes a las fuerzas armadas nacionales; y
+I. Vehículos pertenecientes a las fuerzas armadas nacionales; y
 
-Equipo móvil que transite ocasionalmente en vías públicas.
+II. Equipo móvil que transite ocasionalmente en vías públicas.
 
 Los vehículos a que se hace referencia en este artículo, deberán en todo caso satisfacer los requisitos de circulación relacionados a la seguridad de peatones, pasajeros y otros vehículos, así como lo relativo a la preparación y capacidad del conductor de los mismos.
 
@@ -4478,15 +4478,15 @@ Los requisitos y procedimientos para la obtención de las licencias para manejar
 
 Las autoridades competentes, expedirán los siguientes tipos de licencias:
 
-De conductor de servicio público de transporte;
+I. De conductor de servicio público de transporte;
 
-De chofer;
+II. De chofer;
 
-De automovilista;
+III. De automovilista;
 
-De motociclista; y
+IV. De motociclista; y
 
-De aprendiz.
+V. De aprendiz.
 
 *REFORMADO, P.O. 18 DE FEBRERO DE 2026*
 
@@ -4556,43 +4556,43 @@ La SGG está facultada para suspender, revocar o anular licencias de manejar, me
 
 Son causas de suspensión de licencias de conducir, hasta por dos años:
 
-Por dos o más violaciones a la presente Ley y su Reglamento en un término de seis meses, si el titular fuese menor de edad;
+I. Por dos o más violaciones a la presente Ley y su Reglamento en un término de seis meses, si el titular fuese menor de edad;
 
-Por acumular dos infracciones, de las consideradas graves, a esta Ley o su Reglamento, en el término de un mes;
+II. Por acumular dos infracciones, de las consideradas graves, a esta Ley o su Reglamento, en el término de un mes;
 
-Cuando exista negativa a reparar, reponer o corregir anomalías detectadas en la inspección de las condiciones físicas o electro-mecánicas del vehículo;
+III. Cuando exista negativa a reparar, reponer o corregir anomalías detectadas en la inspección de las condiciones físicas o electro-mecánicas del vehículo;
 
-Por negarse a someterse a la práctica de un examen médico o químico solicitado por la SGG o la Autoridad de Tránsito de los Municipios;
+IV. Por negarse a someterse a la práctica de un examen médico o químico solicitado por la SGG o la Autoridad de Tránsito de los Municipios;
 
-Por conducir vehículos con licencia que no corresponda al tipo de vehículo;
+V. Por conducir vehículos con licencia que no corresponda al tipo de vehículo;
 
-Por permitir que otra persona utilice la licencia de conducir que le haya sido otorgada; y
+VI. Por permitir que otra persona utilice la licencia de conducir que le haya sido otorgada; y
 
-Por violar alguna restricción que haya sido impuesta en la licencia de conducir expedida.
+VII. Por violar alguna restricción que haya sido impuesta en la licencia de conducir expedida.
 
 ###### Artículo 373.
 
 Son causas de revocación de licencias de conducir:
 
-Cuando se compruebe que su titular ha dejado de tener la aptitud física o mental necesaria para conducir los vehículos de motor de la categoría por la cual se le haya otorgado la licencia;
+I. Cuando se compruebe que su titular ha dejado de tener la aptitud física o mental necesaria para conducir los vehículos de motor de la categoría por la cual se le haya otorgado la licencia;
 
-Cuando por sentencia ejecutoria lo determine una autoridad judicial;
-
-*REFORMADA, P.O. 2 DE FEBRERO DE 2026*
-
-Cuando el titular de la misma haya incurrido por cuarta vez durante un año natural inmediato anterior, en la infracción de conducir en estado de embriaguez o bajo la influencia de drogas o substancias tóxicas que disminuyan en forma notable su aptitud para conducir, o causen daños graves al patrimonio e integridad física de las personas;
+II. Cuando por sentencia ejecutoria lo determine una autoridad judicial;
 
 *REFORMADA, P.O. 2 DE FEBRERO DE 2026*
 
-Cuando se haya suspendido la licencia dos veces en un periodo de dos años o tres veces en cinco años; y
+III. Cuando el titular de la misma haya incurrido por cuarta vez durante un año natural inmediato anterior, en la infracción de conducir en estado de embriaguez o bajo la influencia de drogas o substancias tóxicas que disminuyan en forma notable su aptitud para conducir, o causen daños graves al patrimonio e integridad física de las personas;
 
 *REFORMADA, P.O. 2 DE FEBRERO DE 2026*
 
-Cuando se compruebe que tiene dos o más licencias de la misma categoría. En este caso, si se acreditare la obtención dolosa del solicitante, se cancelarán todas y se le dará visto a la autoridad competente; y
+IV. Cuando se haya suspendido la licencia dos veces en un periodo de dos años o tres veces en cinco años; y
+
+*REFORMADA, P.O. 2 DE FEBRERO DE 2026*
+
+V. Cuando se compruebe que tiene dos o más licencias de la misma categoría. En este caso, si se acreditare la obtención dolosa del solicitante, se cancelarán todas y se le dará visto a la autoridad competente; y
 
 *ADICIONADA, P.O. 2 DE FEBRERO DE 2026*
 
-Cuando la persona titular de una licencia de la modalidad señalada en la fracción l del artículo 361 de esta Ley, en ejercicio de sus funciones, en instalaciones o vehículos destinados al transporte público de pasajeros, sea condenada por el delito de acoso sexual, de conformidad a lo previsto en el artículo 185 Bis del Código Penal para el Estado de Sinaloa.
+VI. Cuando la persona titular de una licencia de la modalidad señalada en la fracción l del artículo 361 de esta Ley, en ejercicio de sus funciones, en instalaciones o vehículos destinados al transporte público de pasajeros, sea condenada por el delito de acoso sexual, de conformidad a lo previsto en el artículo 185 Bis del Código Penal para el Estado de Sinaloa.
 
 La suspensión y revocación de las licencias se sujetarán al procedimiento establecido por el Reglamento de esta Ley.
 
@@ -4614,9 +4614,9 @@ En la situación de que una licencia de conducir sea revocada o anulada, el part
 
 Las causas, procedimientos y consecuencias de la suspensión, revocación o anulación de licencias para conducir serán aplicables también por lo que concierne al Certificado de Aptitud; con las siguientes salvedades:
 
-La suspensión del certificado de aptitud procederá la primera vez que el conductor sea sorprendido manejando en estado de embriaguez o bajo la influencia de drogas o substancias tóxicas; y
+I. La suspensión del certificado de aptitud procederá la primera vez que el conductor sea sorprendido manejando en estado de embriaguez o bajo la influencia de drogas o substancias tóxicas; y
 
-La revocación del certificado de aptitud procederá al ser sorprendido el conductor manejando por segunda vez en estado de embriaguez o bajo la influencia de drogas o substancias tóxicas;
+II. La revocación del certificado de aptitud procederá al ser sorprendido el conductor manejando por segunda vez en estado de embriaguez o bajo la influencia de drogas o substancias tóxicas;
 
 ###### Artículo 378.
 
@@ -4642,25 +4642,25 @@ Cuando por alguna causa justificada no se pudiere obtener la licencia de manejar
 
 Los vehículos, conforme a sus características propias, se clasifican:
 
-Por su sistema de fuerza motriz, en:
+I. Por su sistema de fuerza motriz, en:
 
-Automotores o automóviles de combustión;
+a) Automotores o automóviles de combustión;
 
-Automotores o automóviles de electricidad;
+b) Automotores o automóviles de electricidad;
 
-Vehículos automotores de dos o más ruedas, denominados motocicletas;
+c) Vehículos automotores de dos o más ruedas, denominados motocicletas;
 
-Vehículos de propulsión humana (bicicletas y triciclos);
+d) Vehículos de propulsión humana (bicicletas y triciclos);
 
-Vehículos de tracción animal;
+e) Vehículos de tracción animal;
 
-Otras formas de propulsión.
+f) Otras formas de propulsión.
 
-Por su rodamiento, en:
+II. Por su rodamiento, en:
 
-Neumático; y
+a. Neumático; y
 
-Metálico.
+b. Metálico.
 
 La diversidad de vehículos que se deriven de la anterior clasificación, se regirán por el Reglamento respectivo de la presente Ley.
 
@@ -4690,17 +4690,17 @@ Son vehículos de servicio de seguridad pública, los que siendo propiedad del G
 
 El tránsito de vehículos se condiciona al cumplimiento de los requisitos siguientes:
 
-Que estén debidamente matriculados o registrados en la República Mexicana o el extranjero, con estancia legal en el país;
+I. Que estén debidamente matriculados o registrados en la República Mexicana o el extranjero, con estancia legal en el país;
 
-Que reúnan las especificaciones de seguridad y salubridad exigidas por las Leyes y Reglamentos;
+II. Que reúnan las especificaciones de seguridad y salubridad exigidas por las Leyes y Reglamentos;
 
-Que tengan el equipo y accesorios necesarios que señala la presente Ley, de acuerdo con el tipo de vehículo de que se trate y el destino de su operación o fin;
+III. Que tengan el equipo y accesorios necesarios que señala la presente Ley, de acuerdo con el tipo de vehículo de que se trate y el destino de su operación o fin;
 
-Que estén provistos de placas de matriculación o permisos vigentes, tarjetas de circulación y calcomanías de revalidación anual;
+IV. Que estén provistos de placas de matriculación o permisos vigentes, tarjetas de circulación y calcomanías de revalidación anual;
 
-Que cumpla con todas la (sic) condiciones de funcionamiento, físico y electromecánica, en relación con las medidas ambientales y ecológicas para el tránsito, que se disponen en la presente Ley; y
+V. Que cumpla con todas la (sic) condiciones de funcionamiento, físico y electromecánica, en relación con las medidas ambientales y ecológicas para el tránsito, que se disponen en la presente Ley; y
 
-Los demás que establece esta Ley y su Reglamento.
+VI. Los demás que establece esta Ley y su Reglamento.
 
 ###### Artículo 388.
 
@@ -4710,11 +4710,11 @@ Todo vehículo, para circular por las vías públicas, debe cumplir con los requ
 
 Queda prohibido:
 
-Que los vehículos porten en parabrisas y ventanillas rótulos, carteles y objetos opacos que obstaculicen la visibilidad del conductor. Los cristales no deberán ser obscurecidos o pintados para impedir la visibilidad interior;
+I. Que los vehículos porten en parabrisas y ventanillas rótulos, carteles y objetos opacos que obstaculicen la visibilidad del conductor. Los cristales no deberán ser obscurecidos o pintados para impedir la visibilidad interior;
 
-Que en los vehículos se usen torretas, faros rojos en la parte delantera o blancos en trasera, sirena y accesorios de uso exclusivo para vehículos destinados a los cuerpos de seguridad pública, de tránsito y de emergencia; así como cualquier tipo de luz de alta intensidad que afecte la visibilidad de los conductores; y
+II. Que en los vehículos se usen torretas, faros rojos en la parte delantera o blancos en trasera, sirena y accesorios de uso exclusivo para vehículos destinados a los cuerpos de seguridad pública, de tránsito y de emergencia; así como cualquier tipo de luz de alta intensidad que afecte la visibilidad de los conductores; y
 
-La circulación de vehículos de carga, cuando ésta rebase las dimensiones laterales del mismo, sobresalga de la parte posterior en más de un metro, dificulte la estabilidad o conducción del vehículo, estorbe la visibilidad lateral del conductor, se derrame o esparza la carga en la vía pública, oculte las luces y placas de matriculación del vehículo, no se encuentre debidamente cubierta tratándose de materiales a granel o no esté debidamente sujeta con los amarres necesarios.
+III. La circulación de vehículos de carga, cuando ésta rebase las dimensiones laterales del mismo, sobresalga de la parte posterior en más de un metro, dificulte la estabilidad o conducción del vehículo, estorbe la visibilidad lateral del conductor, se derrame o esparza la carga en la vía pública, oculte las luces y placas de matriculación del vehículo, no se encuentre debidamente cubierta tratándose de materiales a granel o no esté debidamente sujeta con los amarres necesarios.
 
 ###### Artículo 390.
 
@@ -4822,19 +4822,19 @@ Todo conductor al aproximarse a un cruce de ferrocarril, deberá hacerlo a veloc
 
 En las intersecciones, los conductores otorgarán las siguientes preferencias de paso:
 
-En vialidades primarias: Arterias principales, calzadas y pares viales de primera magnitud, sobre todas las demás arterias;
+I. En vialidades primarias: Arterias principales, calzadas y pares viales de primera magnitud, sobre todas las demás arterias;
 
-En las vialidades secundarias que no tengan señalamiento de alto, sobre las que sí lo tengan;
+II. En las vialidades secundarias que no tengan señalamiento de alto, sobre las que sí lo tengan;
 
-En las vías férreas, sobre las arterias que las crucen;
+III. En las vías férreas, sobre las arterias que las crucen;
 
-A los vehículos en circulación, respecto de los que retrocedan, los que se incorporen a la vía, o los que salgan de estacionamiento, centro comercial, cochera, gasolinera y otros establecimientos;
+IV. A los vehículos en circulación, respecto de los que retrocedan, los que se incorporen a la vía, o los que salgan de estacionamiento, centro comercial, cochera, gasolinera y otros establecimientos;
 
-A los vehículos de emergencia que estando en servicio lleven encendidos códigos y sirena, debiendo permitirles el paso si cruzan en una intersección semaforizada o no, o colocándose en el extremo derecho de la vialidad y debiendo hacer alto. No deberán por ningún motivo aprovechar esta circunstancia para circular inmediatamente detrás de estos vehículos;
+V. A los vehículos de emergencia que estando en servicio lleven encendidos códigos y sirena, debiendo permitirles el paso si cruzan en una intersección semaforizada o no, o colocándose en el extremo derecho de la vialidad y debiendo hacer alto. No deberán por ningún motivo aprovechar esta circunstancia para circular inmediatamente detrás de estos vehículos;
 
-En arterias de doble sentido, el que siga de frente sobre el que dé vuelta a la izquierda, no tratándose de avenidas, calzadas y viaductos en los que la vuelta a la izquierda estará prohibida, salvo en los casos en que haya señalamiento expreso o infraestructura que lo permita; y
+VI. En arterias de doble sentido, el que siga de frente sobre el que dé vuelta a la izquierda, no tratándose de avenidas, calzadas y viaductos en los que la vuelta a la izquierda estará prohibida, salvo en los casos en que haya señalamiento expreso o infraestructura que lo permita; y
 
-La vuelta a la derecha, aún con semáforo en alto, es permitida con precaución, previo alto total y otorgando preferencia al peatón y al ciclista.
+VII. La vuelta a la derecha, aún con semáforo en alto, es permitida con precaución, previo alto total y otorgando preferencia al peatón y al ciclista.
 
 Asimismo, es permitida la vuelta a la izquierda, aún con semáforo en alto, proviniendo e ingresando a calles de un solo sentido de circulación, con las mismas restricciones y precauciones que la vuelta a la derecha, cuando no exista señalamiento expreso que lo prohíba. Se dará preferencia de paso al peatón que ya esté cruzando la calle.
 
@@ -4868,11 +4868,11 @@ Al circular los vehículos de seguridad pública y de emergencia, en uso de sus 
 
 Tienen preferencia de paso los vehículos que prestan los servicios siguientes, siempre y cuando circulen en uso de sus luces y sonido de urgencia:
 
-Bomberos;
+I. Bomberos;
 
-Ambulancias; y
+II. Ambulancias; y
 
-Vehículos de policía.
+III. Vehículos de policía.
 
 Cuando los conductores de los vehículos se encuentren en el caso señalado en el artículo anterior, en los lugares donde la circulación se efectúe por medio de zonas de alta velocidad, deberán pasarse a la de baja haciendo alto.
 
@@ -4954,13 +4954,13 @@ El Reglamento de la presente Ley establecerá los lineamientos y reglas técnica
 
 Los estacionamientos se constituyen, por regla general, en los espacios fuera de la vía pública para detener o resguardar vehículos por tiempo determinado y tendrán la siguiente clasificación:
 
-Estacionamiento en espacio público: Espacio físico o lugar público para satisfacer las necesidades de los usuarios en general, para el resguardo de los vehículos, de manera gratuita;
+I. Estacionamiento en espacio público: Espacio físico o lugar público para satisfacer las necesidades de los usuarios en general, para el resguardo de los vehículos, de manera gratuita;
 
-Estacionamiento en vía pública: Espacio físico establecido en la vialidad donde excepcionalmente se autoriza detener y desocupar los vehículos motorizados y no motorizados por el tiempo que establezca la autoridad, quien además podrá hacer exigible el pago de una tarifa, aplicando las medidas tecnológicas y equipo apropiado que estime más pertinentes para su debido control;
+II. Estacionamiento en vía pública: Espacio físico establecido en la vialidad donde excepcionalmente se autoriza detener y desocupar los vehículos motorizados y no motorizados por el tiempo que establezca la autoridad, quien además podrá hacer exigible el pago de una tarifa, aplicando las medidas tecnológicas y equipo apropiado que estime más pertinentes para su debido control;
 
-Estacionamiento público: Espacio físico autorizado a personas físicas o morales para satisfacer las necesidades del público en general, para el resguardo de los vehículos motorizados y no motorizados, mediante el pago de una tarifa en los términos de los Reglamentos Municipales correspondientes; y
+III. Estacionamiento público: Espacio físico autorizado a personas físicas o morales para satisfacer las necesidades del público en general, para el resguardo de los vehículos motorizados y no motorizados, mediante el pago de una tarifa en los términos de los Reglamentos Municipales correspondientes; y
 
-Estacionamiento privado: Es aquel espacio físico para satisfacer las necesidades propias, de individuos, instituciones o empresas, para el resguardo de vehículos, siempre que el servicio sea gratuito;
+IV. Estacionamiento privado: Es aquel espacio físico para satisfacer las necesidades propias, de individuos, instituciones o empresas, para el resguardo de vehículos, siempre que el servicio sea gratuito;
 
 ###### Artículo 437.
 
@@ -4998,15 +4998,15 @@ La imposición de sanciones, en casos de infracción a los preceptos de esta Ley
 
 A quienes cometan infracciones a los preceptos de esta Ley y su Reglamento, así como del incumplimiento al régimen de concesiones, permisos y autorizaciones otorgadas en este ordenamiento, se aplicaran las siguientes sanciones:
 
-Amonestación por escrito o verbalmente;
+I. Amonestación por escrito o verbalmente;
 
-Multa;
+II. Multa;
 
-Suspensión, cancelación y anulación de la licencia de conducir;
+III. Suspensión, cancelación y anulación de la licencia de conducir;
 
-Suspensión o cancelación del certificado de aptitud del operador; y
+IV. Suspensión o cancelación del certificado de aptitud del operador; y
 
-(SIC) Suspensión, revocación o extinción de las concesiones, permisos o autorizaciones.
+VII. (SIC) Suspensión, revocación o extinción de las concesiones, permisos o autorizaciones.
 
 Cuando se cometa alguna de las infracciones establecidas en esta Ley, y existan causas de interés social y orden público, los vehículos que se utilicen para la prestación de los servicios de transporte, podrán ser retenidos por la SGG.
 
@@ -5018,13 +5018,13 @@ Estas sanciones se aplicarán sin perjuicio de las de carácter penal y civil qu
 
 Para la imposición de las sanciones se tomará en cuenta:
 
-La magnitud de la infracción;
+I. La magnitud de la infracción;
 
-La reincidencia, si la hubiera;
+II. La reincidencia, si la hubiera;
 
-Las circunstancias externas que influyeron en la realización de la conducta; y
+III. Las circunstancias externas que influyeron en la realización de la conducta; y
 
-Las condiciones económicas del infractor.
+IV. Las condiciones económicas del infractor.
 
 ###### Artículo 445.
 
@@ -5050,15 +5050,15 @@ Para efectos de la calificación en el establecimiento de sanciones por parte de
 
 Los responsables por la comisión de las infracciones y por tanto acreedores a las sanciones que se refiere esta Ley, serán:
 
-Los conductores;
+I. Los conductores;
 
-Los propietarios de vehículos particulares y de uso oficial;
+II. Los propietarios de vehículos particulares y de uso oficial;
 
-Solidariamente los propietarios de negociaciones o establecimientos;
+III. Solidariamente los propietarios de negociaciones o establecimientos;
 
-Los titulares de autorizaciones para operar las escuelas de manejo; y
+IV. Los titulares de autorizaciones para operar las escuelas de manejo; y
 
-Los concesionarios o permisionarios respecto de las sanciones correspondientes a los vehículos con los que se proporcione el servicio público de transporte;
+V. Los concesionarios o permisionarios respecto de las sanciones correspondientes a los vehículos con los que se proporcione el servicio público de transporte;
 
 ###### Artículo 450.
 
@@ -5066,13 +5066,13 @@ Las autoridades de tránsito podrán detener la marcha de un vehículo cuando se
 
 Si al detener la marcha de un vehículo, los agentes de tránsito perciben que el conductor del vehículo muestra síntomas de que conduce en estado de ebriedad o bajo el influjo de drogas estupefacientes o sustancias psicotrópicas o tóxicas deberá someterse a las pruebas para la detección del grado de intoxicación, que practiquen las autoridades legalmente facultadas para ello, y se les sancionará de la siguiente forma:
 
-Con arresto administrativo inconmutable de seis a nueve horas a la persona que conduzca un vehículo y se le detecte una cantidad de 0.40 a 0.65 miligramos de alcohol por litro de aire espirado;
+I. Con arresto administrativo inconmutable de seis a nueve horas a la persona que conduzca un vehículo y se le detecte una cantidad de 0.40 a 0.65 miligramos de alcohol por litro de aire espirado;
 
-Con arresto administrativo inconmutable de nueve a doce horas a la persona que conduzca un vehículo y se le detecte una cantidad mayor a 0.65 miligramos de alcohol por litro de aire espirado o estar bajo el influjo de drogas estupefacientes o sustancias psicotrópicas o tóxicas; y
+II. Con arresto administrativo inconmutable de nueve a doce horas a la persona que conduzca un vehículo y se le detecte una cantidad mayor a 0.65 miligramos de alcohol por litro de aire espirado o estar bajo el influjo de drogas estupefacientes o sustancias psicotrópicas o tóxicas; y
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
-Con suspensión de la licencia o permiso de conducir por un periodo no menor a un año y por un periodo no menor a seis meses en caso de conductores de transporte público o transporte de carga.
+III. Con suspensión de la licencia o permiso de conducir por un periodo no menor a un año y por un periodo no menor a seis meses en caso de conductores de transporte público o transporte de carga.
 
 Las personas sancionadas en términos de las fracciones anteriores, deberán asistir a un curso en materia de sensibilización, concientización y prevención de hechos de tránsito por causa de la ingesta de alcohol o el influjo de drogas estupefacientes o sustancias psicotrópicas o tóxicas, ante la instancia que indique la autoridad competente.
 
@@ -5146,11 +5146,11 @@ Las sanciones económicas que en el tabulador se establezcan no deberán ser men
 
 Las autoridades municipales, atendiendo a la gravedad del caso, por las circunstancias de modo, tiempo y lugar, el daño producido, la condición económica del infractor y la reincidencia en su caso, podrán aplicar, conjunta o separadamente, las siguientes sanciones:
 
-Multas, de conformidad al tabulador de infracciones vigente;
+I. Multas, de conformidad al tabulador de infracciones vigente;
 
-Detención del vehículo o impedir la circulación del mismo; y
+II. Detención del vehículo o impedir la circulación del mismo; y
 
-Arresto administrativo.
+III. Arresto administrativo.
 
 Atendiendo su gravedad, la autoridad competente podrá aplicar por las transgresiones a la presente Ley y su Reglamento, sanciones administrativas consistentes en multa y como medida preventiva y de seguridad la detención y retiro del vehículo automotor, así como la suspensión de la vigencia de la licencia de conducir, y retiro de los documentos, placas y tarjeta de circulación del mismo, en los casos previstos expresamente en dichos ordenamientos.
 

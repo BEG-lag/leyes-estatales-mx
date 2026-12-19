@@ -66,31 +66,31 @@ Los contribuyentes y los demás sujetos que se mencionan en el Título Tercero C
 
 Para efectos de la presente Ley se entenderá por:
 
-Ley, a la Ley General de Hacienda del Estado de Morelos;
+I. Ley, a la Ley General de Hacienda del Estado de Morelos;
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2025*
 
-Secretaría, a la Secretaría de Administración y Finanzas del Poder Ejecutivo Estatal;
+II. Secretaría, a la Secretaría de Administración y Finanzas del Poder Ejecutivo Estatal;
 
-Código, al Código Fiscal para el Estado de Morelos;
+III. Código, al Código Fiscal para el Estado de Morelos;
 
-Reglas, a las reglas de carácter general emitidas por la Secretaría;
+IV. Reglas, a las reglas de carácter general emitidas por la Secretaría;
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
 
-Asociación en Participación, al conjunto de personas que realizan actividades empresariales con motivo de la celebración de un convenio, y siempre que las mismas, por disposición legal o del propio convenio, participen de las utilidades o de las pérdidas derivadas de dicha actividad;
+V. Asociación en Participación, al conjunto de personas que realizan actividades empresariales con motivo de la celebración de un convenio, y siempre que las mismas, por disposición legal o del propio convenio, participen de las utilidades o de las pérdidas derivadas de dicha actividad;
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2025*
 
-Unidades económicas, a las sucesiones, los fideicomisos y las asociaciones en participación a que se refiere la Ley General de Sociedades Mercantiles, o cualquiera otra forma de asociación, aun cuando no sean reconocidas como personas jurídicas conforme otras disposiciones legales aplicables;
+VI. Unidades económicas, a las sucesiones, los fideicomisos y las asociaciones en participación a que se refiere la Ley General de Sociedades Mercantiles, o cualquiera otra forma de asociación, aun cuando no sean reconocidas como personas jurídicas conforme otras disposiciones legales aplicables;
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2025*
 
-UMA, a la Unidad de Medida y Actualización, referencia económica diaria en pesos para determinar la cuantía del pago de las obligaciones y supuestos previstos en las leyes federales, de las entidades federativas y de la Ciudad de México, así como en las disposiciones jurídicas que emanen de todas las anteriores, y
+VII. UMA, a la Unidad de Medida y Actualización, referencia económica diaria en pesos para determinar la cuantía del pago de las obligaciones y supuestos previstos en las leyes federales, de las entidades federativas y de la Ciudad de México, así como en las disposiciones jurídicas que emanen de todas las anteriores, y
 
 *ADICIONADA, P.O. 22 DE DICIEMBRE DE 2025*
 
-Padrón Estatal de Contribuyentes, al Padrón de Contribuyentes del Estado.
+VIII. Padrón Estatal de Contribuyentes, al Padrón de Contribuyentes del Estado.
 
 *REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
 
@@ -112,43 +112,43 @@ La Secretaría interpretará para efectos administrativos las disposiciones de e
 
 Para efectos de este Capítulo, se considerará como:
 
-Vehículos automotores.- A los automóviles, motocicletas, minibuses, microbuses, autobuses, ómnibus, camiones, vehículos eléctricos y tractores no agrícolas tipo quinta rueda y demás a que se refiere este capítulo;
+I. Vehículos automotores.- A los automóviles, motocicletas, minibuses, microbuses, autobuses, ómnibus, camiones, vehículos eléctricos y tractores no agrícolas tipo quinta rueda y demás a que se refiere este capítulo;
 
-Año-Modelo.- El periodo comprendido entre el inicio de la producción de determinado tipo de vehículo y el 31 de diciembre del año calendario con que dicho fabricante designe el modelo en cuestión;
+II. Año-Modelo.- El periodo comprendido entre el inicio de la producción de determinado tipo de vehículo y el 31 de diciembre del año calendario con que dicho fabricante designe el modelo en cuestión;
 
-Modelo.- Todas aquellas versiones de la carrocería básica con dos, tres, cuatro o cinco puertas que se deriven de una misma línea;
+III. Modelo.- Todas aquellas versiones de la carrocería básica con dos, tres, cuatro o cinco puertas que se deriven de una misma línea;
 
-Carrocería.- El conjunto de piezas metálicas o de plástico, que configuran externamente a un vehículo y de las que derivan los diversos modelos;
+IV. Carrocería.- El conjunto de piezas metálicas o de plástico, que configuran externamente a un vehículo y de las que derivan los diversos modelos;
 
-Versión.- Cada una de las distintas presentaciones comerciales que tiene un modelo;
+V. Versión.- Cada una de las distintas presentaciones comerciales que tiene un modelo;
 
-Línea:
+VI. Línea:
 
-Automóviles con motor de gasolina o gas de hasta cuatro cilindros;
+a) Automóviles con motor de gasolina o gas de hasta cuatro cilindros;
 
-Automóviles con motor de gasolina o gas de seis o más cilindros;
+b) Automóviles con motor de gasolina o gas de seis o más cilindros;
 
-Automóviles de motor diésel;
+c) Automóviles de motor diésel;
 
-Camiones con motor de gasolina, gas o diésel;
+d) Camiones con motor de gasolina, gas o diésel;
 
-Tractores no agrícolas, tipo quinta rueda;
+e) Tractores no agrícolas, tipo quinta rueda;
 
-Autobuses integrales;
+f) Autobuses integrales;
 
-Vehículos eléctricos, y
+g) Vehículos eléctricos, y
 
-Automóviles cuyo motor combine energía proveniente de gas, gasolina o eléctrico.
+h) Automóviles cuyo motor combine energía proveniente de gas, gasolina o eléctrico.
 
-Comerciantes en el Ramo de Vehículos.- A las personas físicas o personas morales cuya actividad sea la importación y venta de vehículos nuevos o usados;
+VII. Comerciantes en el Ramo de Vehículos.- A las personas físicas o personas morales cuya actividad sea la importación y venta de vehículos nuevos o usados;
 
-Vehículo nuevo:
+VIII. Vehículo nuevo:
 
-El que se enajena por primera vez al consumidor por el fabricante, ensamblador, distribuidor o comerciante en el ramo de vehículos, y
+a) El que se enajena por primera vez al consumidor por el fabricante, ensamblador, distribuidor o comerciante en el ramo de vehículos, y
 
-El importado definitivamente al país, que corresponda al año modelo posterior al de aplicación de las disposiciones a que se refiere este Capítulo, al año modelo en que se efectúe la importación, o a los nueve años modelos inmediatos anteriores al año de la importación definitiva, y
+b) El importado definitivamente al país, que corresponda al año modelo posterior al de aplicación de las disposiciones a que se refiere este Capítulo, al año modelo en que se efectúe la importación, o a los nueve años modelos inmediatos anteriores al año de la importación definitiva, y
 
-Valor Total del Vehículo.- El precio de enajenación al consumidor, del fabricante, ensamblador, distribuidor autorizado, importador, empresas comerciales con registro ante la Secretaría de Economía Federal como empresa para importar autos usados o comerciantes en el ramo de vehículos, según sea el caso, incluyendo el equipo que provenga de fábrica o el que el enajenante le adicione a solicitud del consumidor, a excepción de las contribuciones que se deban pagar con motivo de la importación, del Impuesto al Valor Agregado y de los intereses derivados de créditos otorgados por la adquisición del mismo.
+IX. Valor Total del Vehículo.- El precio de enajenación al consumidor, del fabricante, ensamblador, distribuidor autorizado, importador, empresas comerciales con registro ante la Secretaría de Economía Federal como empresa para importar autos usados o comerciantes en el ramo de vehículos, según sea el caso, incluyendo el equipo que provenga de fábrica o el que el enajenante le adicione a solicitud del consumidor, a excepción de las contribuciones que se deban pagar con motivo de la importación, del Impuesto al Valor Agregado y de los intereses derivados de créditos otorgados por la adquisición del mismo.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
 
@@ -182,11 +182,11 @@ RESPONSABLE SOLIDARIO
 
 Son responsables solidarios del pago de este impuesto:
 
-Quienes, sin haberse cerciorado del pago de este impuesto, adquieran por cualquier título la propiedad, tenencia o uso de vehículos objeto de este gravamen y hasta por el monto del crédito fiscal omitido y sus accesorios;
+I. Quienes, sin haberse cerciorado del pago de este impuesto, adquieran por cualquier título la propiedad, tenencia o uso de vehículos objeto de este gravamen y hasta por el monto del crédito fiscal omitido y sus accesorios;
 
-Quienes reciban en consignación o comisión, para su enajenación, los vehículos objeto de este gravamen, hasta por el monto del impuesto y sus accesorios que se hubiesen dejado de pagar, y
+II. Quienes reciban en consignación o comisión, para su enajenación, los vehículos objeto de este gravamen, hasta por el monto del impuesto y sus accesorios que se hubiesen dejado de pagar, y
 
-Los servidores públicos que en ejercicio de sus funciones autoricen el registro de vehículos, permisos provisionales para circulación en traslado, matrículas altas, cambio de placas, tarjetas de circulación, cambios o modificaciones de dominio, sin cerciorarse del pago de este impuesto, correspondiente a los últimos cinco años, salvo en los supuestos en que el contribuyente acredite que se encuentra liberado de la obligación que corresponda.
+III. Los servidores públicos que en ejercicio de sus funciones autoricen el registro de vehículos, permisos provisionales para circulación en traslado, matrículas altas, cambio de placas, tarjetas de circulación, cambios o modificaciones de dominio, sin cerciorarse del pago de este impuesto, correspondiente a los últimos cinco años, salvo en los supuestos en que el contribuyente acredite que se encuentra liberado de la obligación que corresponda.
 
 Las autoridades competentes, solamente registrarán vehículos cuyos propietarios se encuentren domiciliados en el territorio del Estado de Morelos.
 
@@ -244,7 +244,7 @@ El factor de actualización aplicable al valor de vehículo que se utiliza de ba
 
 Tratándose de automóviles, minibuses, microbuses, autobuses, ómnibus, camiones y tractores no agrícolas tipo quinta rueda nuevos, el impuesto se calculará como a continuación se indica:
 
-En el caso de automóviles nuevos destinados al transporte hasta de 15 pasajeros, el impuesto será el que resulte de aplicar al valor total del vehículo, la siguiente:
+I. En el caso de automóviles nuevos destinados al transporte hasta de 15 pasajeros, el impuesto será el que resulte de aplicar al valor total del vehículo, la siguiente:
 
 TARIFA
 
@@ -268,7 +268,7 @@ Límite Inferior Límite Superior Cuota Fija Tasa para aplicarse sobre el excede
 
 Tratándose de automóviles blindados, excepto camiones, la tarifa a que se refiere esta fracción, se aplicará sobre el valor total del vehículo, sin incluir el valor del material utilizado para el blindaje. En ningún caso, el impuesto que se tenga que pagar por dichos vehículos, será mayor al que tendrían (sic) que pagarse por la versión de mayor precio de enajenación de un automóvil sin blindaje del mismo modelo y año. Cuando no exista vehículo sin blindar que corresponda al mismo modelo, año o versión del automóvil blindado, el impuesto para este último será la cantidad que resulte de aplicar al valor total del vehículo, la tarifa establecida en esta fracción, multiplicando el resultado por el factor de 0.80, y
 
-Para vehículos nuevos destinados al transporte de más de quince pasajeros o efectos cuyo peso bruto vehicular sea menor a quince toneladas y para vehículos destinados al servicio público de transporte público con itinerario fijo y los destinados para el servicio público de transporte público sin itinerario fijo, el impuesto será la cantidad que resulte de aplicar el 0.245% al valor total del vehículo.
+II. Para vehículos nuevos destinados al transporte de más de quince pasajeros o efectos cuyo peso bruto vehicular sea menor a quince toneladas y para vehículos destinados al servicio público de transporte público con itinerario fijo y los destinados para el servicio público de transporte público sin itinerario fijo, el impuesto será la cantidad que resulte de aplicar el 0.245% al valor total del vehículo.
 
 Cuando el peso bruto vehicular sea de 15 a 35 toneladas, el impuesto se calculará multiplicando la cantidad que resulte de aplicar el 0.50% al valor total del automóvil, por el factor fiscal que resulte de dividir el peso bruto máximo vehicular expresado en toneladas, entre 30. En el caso de que el peso sea mayor de 35 toneladas se tomará como peso bruto máximo vehicular esta cantidad.
 
@@ -344,9 +344,9 @@ Tratándose de automóviles eléctricos a que se refiere este artículo, así co
 
 Tratándose de automóviles de servicio particular que pasen a ser de servicio de transporte mercantil de personas en su modalidad de alquiler o taxi, de uno a quince años modelo de antigüedad, el impuesto a que se refiere este Capítulo, se calculará para el ejercicio fiscal siguiente a aquél en el que se dé este supuesto, conforme al siguiente procedimiento:
 
-El valor total del automóvil se multiplicará por el factor de depreciación, de acuerdo con el año modelo del vehículo, de conformidad con la tabla establecida en el artículo 7 BIS-12 de este capítulo, y
+I. El valor total del automóvil se multiplicará por el factor de depreciación, de acuerdo con el año modelo del vehículo, de conformidad con la tabla establecida en el artículo 7 BIS-12 de este capítulo, y
 
-La cantidad obtenida conforme a la fracción anterior se actualizará de conformidad con lo dispuesto en el artículo 7 BIS-6 de este Capítulo, el resultado obtenido se multiplicará por 0.245%.
+II. La cantidad obtenida conforme a la fracción anterior se actualizará de conformidad con lo dispuesto en el artículo 7 BIS-6 de este Capítulo, el resultado obtenido se multiplicará por 0.245%.
 
 Para los efectos de este artículo, los años de antigüedad se calcularán con base en el número de años transcurridos a partir del año modelo al que corresponda el vehículo.
 
@@ -358,7 +358,7 @@ Tratándose de automóviles eléctricos a que se refiere este artículo, así co
 
 Tratándose de automóviles usados de fabricación nacional o importados, destinados al transporte de hasta 15 pasajeros, el impuesto será el que resulte de aplicar el procedimiento siguiente:
 
-El valor total del automóvil se multiplicará por el factor de depreciación, de acuerdo con el año modelo del vehículo, de conformidad con la siguiente:
+I. El valor total del automóvil se multiplicará por el factor de depreciación, de acuerdo con el año modelo del vehículo, de conformidad con la siguiente:
 
 Años de antigüedad Factor de depreciación
 
@@ -380,7 +380,7 @@ Años de antigüedad Factor de depreciación
 
 9 y siguientes 0.075
 
-La cantidad obtenida conforme a la fracción anterior se actualizará de conformidad con lo dispuesto en el artículo 7 BIS-6 de este Capítulo; al resultado se le aplicará la tarifa a que hace referencia el artículo 7 BIS-7.
+II. La cantidad obtenida conforme a la fracción anterior se actualizará de conformidad con lo dispuesto en el artículo 7 BIS-6 de este Capítulo; al resultado se le aplicará la tarifa a que hace referencia el artículo 7 BIS-7.
 
 Para efectos de la depreciación y actualización a que se refiere este Artículo, los años de antigüedad se calcularán con base en el número de años transcurridos, a partir del año modelo al que corresponda el vehículo.
 
@@ -428,11 +428,11 @@ En el caso de motocicletas eléctricas, el impuesto se pagará a la tasa de 0%.
 
 Los sujetos obligados al pago del impuesto a que se refiere este Capítulo, deberán:
 
-Presentar ante la oficina recaudadora respectiva, documento original con que se acredite la propiedad o posesión de él o los vehículos objeto de este gravamen;
+I. Presentar ante la oficina recaudadora respectiva, documento original con que se acredite la propiedad o posesión de él o los vehículos objeto de este gravamen;
 
-Solicitar la inscripción del vehículo de que se trate en el Padrón Vehicular Estatal, y
+II. Solicitar la inscripción del vehículo de que se trate en el Padrón Vehicular Estatal, y
 
-Presentar, a requerimiento de las autoridades fiscales, los comprobantes de los pagos de este impuesto y de los derechos por servicios de control vehicular, correspondientes a los últimos cinco ejercicios fiscales.
+III. Presentar, a requerimiento de las autoridades fiscales, los comprobantes de los pagos de este impuesto y de los derechos por servicios de control vehicular, correspondientes a los últimos cinco ejercicios fiscales.
 
 La autoridad fiscal queda facultada para exigir cualquier otro documento en el que consten los datos a que se refiere este artículo, para cerciorarse de la base del impuesto y de la cuota que le corresponde, así como para acreditar la legal estancia de la unidad vehicular en el país.
 
@@ -448,19 +448,19 @@ EXENCIONES
 
 No se pagará el impuesto por la tenencia o uso de los siguientes vehículos:
 
-Los eléctricos utilizados para el transporte público de personas;
+I. Los eléctricos utilizados para el transporte público de personas;
 
-Los importados temporalmente en los términos de la legislación aduanera;
+II. Los importados temporalmente en los términos de la legislación aduanera;
 
-Los vehículos de la Federación, Estados, Municipios y Ciudad de México y sus organismos descentralizados, que sean utilizados para la prestación de los servicios públicos de rescate, patrullas, transportes de limpia, pipas de agua, servicios funerarios, y las ambulancias dependientes de cualquiera de esas entidades o de instituciones de beneficencia autorizadas por las leyes de la materia y los destinados a los cuerpos de bomberos;
+III. Los vehículos de la Federación, Estados, Municipios y Ciudad de México y sus organismos descentralizados, que sean utilizados para la prestación de los servicios públicos de rescate, patrullas, transportes de limpia, pipas de agua, servicios funerarios, y las ambulancias dependientes de cualquiera de esas entidades o de instituciones de beneficencia autorizadas por las leyes de la materia y los destinados a los cuerpos de bomberos;
 
-Los automóviles al servicio de misiones Diplomáticas y Consulares de carrera extranjeras y de sus agentes diplomáticos y consulares de carrera, excluyendo a los cónsules generales honorarios, cónsules y vicecónsules honorarios, siempre que sea exclusivamente para uso oficial y exista reciprocidad;
+IV. Los automóviles al servicio de misiones Diplomáticas y Consulares de carrera extranjeras y de sus agentes diplomáticos y consulares de carrera, excluyendo a los cónsules generales honorarios, cónsules y vicecónsules honorarios, siempre que sea exclusivamente para uso oficial y exista reciprocidad;
 
-Los que tengan para su venta los fabricantes, las plantas ensambladoras, sus distribuidores y los comerciantes en el ramo de vehículos, siempre que carezcan de placas de circulación;
+V. Los que tengan para su venta los fabricantes, las plantas ensambladoras, sus distribuidores y los comerciantes en el ramo de vehículos, siempre que carezcan de placas de circulación;
 
-Los propietarios de vehículos que soliciten la inscripción del vehículo automotor de que se trate en el padrón estatal vehicular dentro de los 30 días naturales siguientes de su adquisición, y
+VI. Los propietarios de vehículos que soliciten la inscripción del vehículo automotor de que se trate en el padrón estatal vehicular dentro de los 30 días naturales siguientes de su adquisición, y
 
-Los propietarios de vehículos que se encuentren inscritos en el padrón estatal vehicular que realicen el pago de los derechos de control vehicular por refrendo anual en términos del artículo 84, fracción II de esta Ley.
+VII. Los propietarios de vehículos que se encuentren inscritos en el padrón estatal vehicular que realicen el pago de los derechos de control vehicular por refrendo anual en términos del artículo 84, fracción II de esta Ley.
 
 Cuando por cualquier motivo un vehículo deje de estar comprendido en los supuestos a que se refieren las fracciones anteriores, el tenedor o usuario de este deberá pagar el impuesto correspondiente dentro de los 30 días naturales siguientes a aquel en que tenga lugar el hecho de que se trate.
 
@@ -554,13 +554,13 @@ BASE
 
 La base gravable para efectos del cálculo de este impuesto, será determinada conforme a las siguientes reglas:
 
-Tratándose de vehículos automotores usados cuyos modelos sean del año en curso, se considerará el valor consignado en la factura original expedida por el fabricante o por el distribuidor, reduciéndose en un 15% por demérito del valor del vehículo;
+I. Tratándose de vehículos automotores usados cuyos modelos sean del año en curso, se considerará el valor consignado en la factura original expedida por el fabricante o por el distribuidor, reduciéndose en un 15% por demérito del valor del vehículo;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Tratándose de vehículos automotores usados cuyos modelos sean anteriores al año en curso, se considerará el valor de la operación fijado por los contratantes salvo que éste fuera notoriamente inferior al valor comercial del vehículo, en cuyo caso, la base gravable se determinará tomando como referencia el valor a la compra que para vehículos usados establezca la Guía Oficial de Información en la República Mexicana para Comerciantes y Aseguradores de Automóviles, Vehículos Comerciales y Motocicletas (Guía EBC); y
+II. Tratándose de vehículos automotores usados cuyos modelos sean anteriores al año en curso, se considerará el valor de la operación fijado por los contratantes salvo que éste fuera notoriamente inferior al valor comercial del vehículo, en cuyo caso, la base gravable se determinará tomando como referencia el valor a la compra que para vehículos usados establezca la Guía Oficial de Información en la República Mexicana para Comerciantes y Aseguradores de Automóviles, Vehículos Comerciales y Motocicletas (Guía EBC); y
 
-A falta de precio de operación o en tratándose de donaciones o adquisiciones ocurridas por causa de muerte, se determinará la base tomando como referencia el valor a la compra que para vehículos usados establezca la referida Guía EBC al momento de efectuarse la operación.
+III. A falta de precio de operación o en tratándose de donaciones o adquisiciones ocurridas por causa de muerte, se determinará la base tomando como referencia el valor a la compra que para vehículos usados establezca la referida Guía EBC al momento de efectuarse la operación.
 
 TASA
 
@@ -580,9 +580,9 @@ Para los efectos de este impuesto, se considera domicilio fiscal el manifestado 
 
 Son responsables solidarios del pago de este impuesto:
 
-Quienes enajenen el vehículo usado, hasta por el monto del impuesto que se hubiese dejado de pagar; y
+I. Quienes enajenen el vehículo usado, hasta por el monto del impuesto que se hubiese dejado de pagar; y
 
-Los servidores públicos que, en el ejercicio de sus funciones, autoricen el cambio de propietario sin haberse cerciorado del pago de este impuesto
+II. Los servidores públicos que, en el ejercicio de sus funciones, autoricen el cambio de propietario sin haberse cerciorado del pago de este impuesto
 
 EXENCIONES
 
@@ -592,9 +592,9 @@ EXENCIONES
 
 Están exentas del pago de este impuesto:
 
-Las adquisiciones que realicen las empresas establecidas, cuya actividad preponderante sea la compraventa de vehículos objeto de este gravamen, cuando se encuentren al corriente en el pago del Impuesto al Valor Agregado, y
+I. Las adquisiciones que realicen las empresas establecidas, cuya actividad preponderante sea la compraventa de vehículos objeto de este gravamen, cuando se encuentren al corriente en el pago del Impuesto al Valor Agregado, y
 
-Las adquisiciones de vehículos objeto de este gravamen que realicen la Federación, el Estado y los Municipios que sean utilizados para los fines propios de su actividad.
+II. Las adquisiciones de vehículos objeto de este gravamen que realicen la Federación, el Estado y los Municipios que sean utilizados para los fines propios de su actividad.
 
 ###### Artículo 22.
 
@@ -616,63 +616,63 @@ Para los efectos de este impuesto se considera servicios de hospedaje la prestac
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Hoteles;
+I. Hoteles;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Moteles;
+II. Moteles;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Hosterías;
+III. Hosterías;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Posadas;
+IV. Posadas;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Mesones;
+V. Mesones;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Casas de huéspedes;
+VI. Casas de huéspedes;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Suites;
+VII. Suites;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Villas;
+VIII. Villas;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Bungalows;
+IX. Bungalows;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Cabañas;
+X. Cabañas;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Campamentos;
+XI. Campamentos;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Paraderos de casas rodantes;
+XII. Paraderos de casas rodantes;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Tiempo compartido o multipropiedad;
+XIII. Tiempo compartido o multipropiedad;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Casas y departamentos amueblados, y
+XIV. Casas y departamentos amueblados, y
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Cualquier otro establecimiento destinado a dar hospedaje o albergue.
+XV. Cualquier otro establecimiento destinado a dar hospedaje o albergue.
 
 *REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
 
@@ -756,11 +756,11 @@ Tratándose de Plataformas Tecnológicas que ofrecen el servicio de hospedaje a 
 
 El impuesto se calculará y pagará mediante declaración que se presentará tomando en cuenta lo siguiente:
 
-El impuesto se calculará por ejercicios fiscales, presentando la declaración anual en el primer bimestre del siguiente año. Los pagos provisionales se acreditarán en la declaración anual;
+I. El impuesto se calculará por ejercicios fiscales, presentando la declaración anual en el primer bimestre del siguiente año. Los pagos provisionales se acreditarán en la declaración anual;
 
-Deberán realizar pagos bimestrales provisionales a cuenta del impuesto anual a pagar, a más tardar el día 17 de los meses de enero, marzo, mayo, julio, septiembre y noviembre, mediante una declaración que contenga los datos relativos a los pagos objeto de este impuesto realizados en el bimestre inmediato anterior. La obligación de presentar declaración bimestral subsistirá aun cuando no hubiese cantidad a pagar, y
+II. Deberán realizar pagos bimestrales provisionales a cuenta del impuesto anual a pagar, a más tardar el día 17 de los meses de enero, marzo, mayo, julio, septiembre y noviembre, mediante una declaración que contenga los datos relativos a los pagos objeto de este impuesto realizados en el bimestre inmediato anterior. La obligación de presentar declaración bimestral subsistirá aun cuando no hubiese cantidad a pagar, y
 
-Presentarán sus declaraciones y efectuarán el entero del impuesto en las oficinas recaudadoras, instituciones bancarias, centros autorizados o medios electrónicos autorizados por la Secretaría.
+III. Presentarán sus declaraciones y efectuarán el entero del impuesto en las oficinas recaudadoras, instituciones bancarias, centros autorizados o medios electrónicos autorizados por la Secretaría.
 
 OBLIGACIONES
 
@@ -772,21 +772,21 @@ Los sujetos obligados y en su caso quienes tengan el carácter de retenedor, ade
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Registrarse en el Padrón Estatal de Contribuyentes ante la Secretaría, en las oficinas que para ello autorice, dentro de los veinte días hábiles siguientes a la fecha de inicio de actividades, haciendo uso de las formas oficialmente aprobadas, con los datos que en ellas se exijan y señalando domicilio en el Estado;
+I. Registrarse en el Padrón Estatal de Contribuyentes ante la Secretaría, en las oficinas que para ello autorice, dentro de los veinte días hábiles siguientes a la fecha de inicio de actividades, haciendo uso de las formas oficialmente aprobadas, con los datos que en ellas se exijan y señalando domicilio en el Estado;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2020*
 
-Presentar los avisos y cumplir con las obligaciones que se señalan en el Capítulo II del Título Tercero del Código Fiscal para el Estado de Morelos, en los casos de cambio de nombre, denominación o razón social, clausura, fusión, escisión, liquidación o transformación de personas morales, suspensión o reanudación de actividades u obligaciones, o cualquier otra circunstancia que modifique los datos aportados por el contribuyente contenidos en los formatos oficiales de empadronamiento, dentro de los diez días naturales siguientes a la fecha en que se realice dicho cambio;
+II. Presentar los avisos y cumplir con las obligaciones que se señalan en el Capítulo II del Título Tercero del Código Fiscal para el Estado de Morelos, en los casos de cambio de nombre, denominación o razón social, clausura, fusión, escisión, liquidación o transformación de personas morales, suspensión o reanudación de actividades u obligaciones, o cualquier otra circunstancia que modifique los datos aportados por el contribuyente contenidos en los formatos oficiales de empadronamiento, dentro de los diez días naturales siguientes a la fecha en que se realice dicho cambio;
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
 
-Expedir facturas, señalando en las mismas, el impuesto por la prestación de servicios de hospedaje que se traslada, en forma expresa y desglosado;
+III. Expedir facturas, señalando en las mismas, el impuesto por la prestación de servicios de hospedaje que se traslada, en forma expresa y desglosado;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Llevar y conservar los registros contables o administrativos exigidos por la ley, y
+IV. Llevar y conservar los registros contables o administrativos exigidos por la ley, y
 
-Proporcionar a la autoridad fiscal del Estado, cuando así lo solicite, la contabilidad, los avisos, declaraciones, datos, documentos e informes relacionados con este impuesto, dentro de los plazos y en los lugares señalados al efecto
+V. Proporcionar a la autoridad fiscal del Estado, cuando así lo solicite, la contabilidad, los avisos, declaraciones, datos, documentos e informes relacionados con este impuesto, dentro de los plazos y en los lugares señalados al efecto
 
 ###### Artículo 28.
 
@@ -804,19 +804,19 @@ Es objeto de este impuesto la percepción habitual o eventual de ingresos deriva
 
 Para efectos de este impuesto se entiende por:
 
-Diversión pública, a la realización de eventos abiertos al público, con propósito de esparcimiento y en los cuales el asistente participa en el desarrollo de los mismos;
+I. Diversión pública, a la realización de eventos abiertos al público, con propósito de esparcimiento y en los cuales el asistente participa en el desarrollo de los mismos;
 
-Espectáculo público, a la realización de eventos en los que se asiste con el propósito de esparcimiento y en los cuales el asistente es el espectador;
+II. Espectáculo público, a la realización de eventos en los que se asiste con el propósito de esparcimiento y en los cuales el asistente es el espectador;
 
-Contribuyentes habituales, a aquellas personas físicas y las personas morales que directa o indirectamente realizan más de un evento en el Ejercicio Fiscal en territorio del Estado;
+III. Contribuyentes habituales, a aquellas personas físicas y las personas morales que directa o indirectamente realizan más de un evento en el Ejercicio Fiscal en territorio del Estado;
 
-Contribuyentes eventuales, a aquellas personas físicas y las personas morales que realicen o exploten esporádica o accidentalmente espectáculos o diversiones públicas en el territorio del Estado;
+IV. Contribuyentes eventuales, a aquellas personas físicas y las personas morales que realicen o exploten esporádica o accidentalmente espectáculos o diversiones públicas en el territorio del Estado;
 
-Boleto, al pase, comprobante o cualquier otro medio que permita el acceso a la diversión o espectáculo público, con costo o de cortesía;
+V. Boleto, al pase, comprobante o cualquier otro medio que permita el acceso a la diversión o espectáculo público, con costo o de cortesía;
 
-Autoridad Fiscal, a la Secretaría, y
+VI. Autoridad Fiscal, a la Secretaría, y
 
-Eventos generadores: De manera enunciativa, más no limitativa, los siguientes:
+VII. Eventos generadores: De manera enunciativa, más no limitativa, los siguientes:
 
 A. Diversión pública:
 
@@ -862,11 +862,11 @@ Son sujetos de este impuesto las personas físicas y las personas morales que ha
 
 Son responsables solidarios en el pago de este impuesto:
 
-Los propietarios o poseedores de establecimientos en los que habitual o eventualmente, por cualquier acto jurídico para la realización de diversiones y espectáculos públicos en dichos establecimientos, salvo que den aviso por escrito de la celebración del acto correspondiente a la Autoridad Fiscal a más tardar el día hábil anterior a la realización de los espectáculos o diversiones públicas;
+I. Los propietarios o poseedores de establecimientos en los que habitual o eventualmente, por cualquier acto jurídico para la realización de diversiones y espectáculos públicos en dichos establecimientos, salvo que den aviso por escrito de la celebración del acto correspondiente a la Autoridad Fiscal a más tardar el día hábil anterior a la realización de los espectáculos o diversiones públicas;
 
-Aquellas personas físicas o personas morales que organicen, manejen, patrocinen o intervengan de manera directa o indirecta en las actividades gravadas en este Capítulo, sea cual fuera el nombre y función con el que lo hagan, y
+II. Aquellas personas físicas o personas morales que organicen, manejen, patrocinen o intervengan de manera directa o indirecta en las actividades gravadas en este Capítulo, sea cual fuera el nombre y función con el que lo hagan, y
 
-Los servidores públicos que tengan a su cargo el otorgamiento de permisos o licencias para la celebración de diversiones o espectáculos públicos, si no expiden el informe a que se refiere el artículo 36 BIS-4 de esta Ley.
+III. Los servidores públicos que tengan a su cargo el otorgamiento de permisos o licencias para la celebración de diversiones o espectáculos públicos, si no expiden el informe a que se refiere el artículo 36 BIS-4 de esta Ley.
 
 BASE Y TASA
 
@@ -892,9 +892,9 @@ PAGO
 
 El pago de este impuesto deberá realizarse ante la Autoridad Fiscal o ante las instituciones bancarias, centros autorizados o medios electrónicos autorizados por la Secretaría, dentro de los siguientes plazos:
 
-Por conducto del interventor fiscal que designe la Autoridad Fiscal, al concluir la venta de boletos o el acceso al evento, conforme a la determinación del impuesto a pagar, y
+I. Por conducto del interventor fiscal que designe la Autoridad Fiscal, al concluir la venta de boletos o el acceso al evento, conforme a la determinación del impuesto a pagar, y
 
-Cuando a la conclusión de la venta de boletos o del acceso al evento, ya fuera habitual o eventual, no hubiera concurrido interventor fiscal designado por la autoridad fiscal, el contribuyente presentará declaración con autodeterminación del impuesto, al siguiente día hábil, pudiendo pagar en la oficina recaudadora, instituciones bancarias, centros autorizados o medios electrónicos autorizados por la Secretaría.
+II. Cuando a la conclusión de la venta de boletos o del acceso al evento, ya fuera habitual o eventual, no hubiera concurrido interventor fiscal designado por la autoridad fiscal, el contribuyente presentará declaración con autodeterminación del impuesto, al siguiente día hábil, pudiendo pagar en la oficina recaudadora, instituciones bancarias, centros autorizados o medios electrónicos autorizados por la Secretaría.
 
 La Secretaría podrá designar interventores fiscales para determinar, liquidar y recaudar el monto del impuesto a pagar, el mismo día durante el evento o previamente a su realización; quienes deberán levantar acta circunstanciada del inicio de intervención, desarrollo y cierre, recaudar el impuesto y entregar a los contribuyentes recibo oficial provisional por la cantidad efectivamente recaudada, mismo que el contribuyente deberá canjear por el comprobante fiscal digital correspondiente, en las oficinas de la Secretaría.
 
@@ -924,19 +924,19 @@ Estarán exentos del pago de este impuesto:
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-La Federación, el Estado y los Municipios, con excepción de aquellos eventos que no correspondan a sus funciones de derecho público;
+I. La Federación, el Estado y los Municipios, con excepción de aquellos eventos que no correspondan a sus funciones de derecho público;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Las instituciones y asociaciones de beneficencia pública legalmente constituidas que acrediten en términos de las disposiciones fiscales que los fondos que se recauden serán destinados a actividades de beneficencia;
+II. Las instituciones y asociaciones de beneficencia pública legalmente constituidas que acrediten en términos de las disposiciones fiscales que los fondos que se recauden serán destinados a actividades de beneficencia;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2015*
 
-Los partidos políticos con registro, cuando los eventos que se realicen sean con el objeto de allegarse de recursos para el cumplimiento de sus fines, y los ingresos obtenidos se reporten en los informes financieros, y
+III. Los partidos políticos con registro, cuando los eventos que se realicen sean con el objeto de allegarse de recursos para el cumplimiento de sus fines, y los ingresos obtenidos se reporten en los informes financieros, y
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Los espectáculos que se realicen en restaurantes, centros nocturnos, cabarets, discotecas, bares, salones de fiesta o baile y cines, que estén gravados por el Impuesto al Valor Agregado y no se cobren cantidades adicionales por los eventos objeto de este impuesto.
+IV. Los espectáculos que se realicen en restaurantes, centros nocturnos, cabarets, discotecas, bares, salones de fiesta o baile y cines, que estén gravados por el Impuesto al Valor Agregado y no se cobren cantidades adicionales por los eventos objeto de este impuesto.
 
 ###### Artículo 36 Bis-1.
 
@@ -944,23 +944,23 @@ Los espectáculos que se realicen en restaurantes, centros nocturnos, cabarets, 
 
 Los contribuyentes habituales tendrán las siguientes obligaciones:
 
-Registrarse en el Padrón Estatal de Contribuyentes a más tardar quince días antes al que vayan a dar principio las actividades gravadas;
+I. Registrarse en el Padrón Estatal de Contribuyentes a más tardar quince días antes al que vayan a dar principio las actividades gravadas;
 
-Presentar los avisos de cambio de domicilio o suspensión de actividades, ante la autoridad fiscal, dentro de los tres días siguientes a la fecha en que ocurran tales hechos o circunstancias;
+II. Presentar los avisos de cambio de domicilio o suspensión de actividades, ante la autoridad fiscal, dentro de los tres días siguientes a la fecha en que ocurran tales hechos o circunstancias;
 
-Dar aviso por escrito a la autoridad fiscal de los permisos o autorizaciones que les otorguen las autoridades competentes para la realización de espectáculos o diversiones públicas, a más tardar el día anterior a su realización;
+III. Dar aviso por escrito a la autoridad fiscal de los permisos o autorizaciones que les otorguen las autoridades competentes para la realización de espectáculos o diversiones públicas, a más tardar el día anterior a su realización;
 
-Amparar la cuota de admisión con boleto. Dicho comprobante debe contener pre impreso como mínimo los siguientes datos: folio, el nombre o denominación social del contribuyente, espectáculo o diversión de que se trate, precio, fecha e indicarse cuando sea boleto de cortesía;
+IV. Amparar la cuota de admisión con boleto. Dicho comprobante debe contener pre impreso como mínimo los siguientes datos: folio, el nombre o denominación social del contribuyente, espectáculo o diversión de que se trate, precio, fecha e indicarse cuando sea boleto de cortesía;
 
-Conservar los talonarios de boletos, en los términos que se establecen en el Código;
+V. Conservar los talonarios de boletos, en los términos que se establecen en el Código;
 
-Notificar por escrito a la Autoridad Fiscal de cualquier cambio en los precios fijados para los boletos de entrada o en los programas que correspondan a cada función de la diversión o espectáculo público, a más tardar el mismo día de la celebración de dichos eventos, pero antes de que se lleven a cabo los mismos;
+VI. Notificar por escrito a la Autoridad Fiscal de cualquier cambio en los precios fijados para los boletos de entrada o en los programas que correspondan a cada función de la diversión o espectáculo público, a más tardar el mismo día de la celebración de dichos eventos, pero antes de que se lleven a cabo los mismos;
 
-Permitir en los eventos la presencia de los interventores fiscales que hayan sido designados por la autoridad fiscal, quienes darán cuenta de los ingresos obtenidos por la venta de boletos pudiendo éstos recaudar y expedir el recibo oficial provisional al final del evento, el cual será canjeado por el Comprobante Fiscal Digital correspondiente, dentro de los siguientes tres días hábiles, para ello el contribuyente deberá suscribir la declaración definitiva;
+VII. Permitir en los eventos la presencia de los interventores fiscales que hayan sido designados por la autoridad fiscal, quienes darán cuenta de los ingresos obtenidos por la venta de boletos pudiendo éstos recaudar y expedir el recibo oficial provisional al final del evento, el cual será canjeado por el Comprobante Fiscal Digital correspondiente, dentro de los siguientes tres días hábiles, para ello el contribuyente deberá suscribir la declaración definitiva;
 
-Cuando no se presente el interventor fiscal, presentar la declaración correspondiente mediante autodeterminación del impuesto a pagar respecto a cada evento a más tardar el día diecisiete del mes siguiente a la realización del evento, y
+VIII. Cuando no se presente el interventor fiscal, presentar la declaración correspondiente mediante autodeterminación del impuesto a pagar respecto a cada evento a más tardar el día diecisiete del mes siguiente a la realización del evento, y
 
-Exhibir ante la Autoridad Fiscal los libros, registros y documentos relacionados con el o los eventos, cuando ésta así se lo requiera, mediante el ejercicio de facultades de comprobación.
+IX. Exhibir ante la Autoridad Fiscal los libros, registros y documentos relacionados con el o los eventos, cuando ésta así se lo requiera, mediante el ejercicio de facultades de comprobación.
 
 ###### Artículo 36 Bis-2.
 
@@ -968,25 +968,25 @@ Exhibir ante la Autoridad Fiscal los libros, registros y documentos relacionados
 
 Los contribuyentes eventuales deberán cumplir con las siguientes obligaciones:
 
-Constituir garantía del interés fiscal, en alguna de las formas previstas en el Código ante la Autoridad Fiscal, previamente a la realización del evento o eventos, por un monto equivalente al veinticinco por ciento del costo total de los boletos emitidos;
+I. Constituir garantía del interés fiscal, en alguna de las formas previstas en el Código ante la Autoridad Fiscal, previamente a la realización del evento o eventos, por un monto equivalente al veinticinco por ciento del costo total de los boletos emitidos;
 
-En los casos que no hubiere concurrido interventor fiscal, deberá presentar declaración de pago mediante autodeterminación del impuesto a pagar respecto del evento;
+II. En los casos que no hubiere concurrido interventor fiscal, deberá presentar declaración de pago mediante autodeterminación del impuesto a pagar respecto del evento;
 
-Exhibir ante la Autoridad Fiscal los libros, registros y documentos relacionados con los eventos, cuando ésta así se lo requiera;
+III. Exhibir ante la Autoridad Fiscal los libros, registros y documentos relacionados con los eventos, cuando ésta así se lo requiera;
 
-Presentar aviso por escrito ante la Autoridad Fiscal en los siguientes casos:
+IV. Presentar aviso por escrito ante la Autoridad Fiscal en los siguientes casos:
 
-De las autorizaciones o permisos que les sean otorgados por las autoridades competentes para la realización de diversiones o espectáculos públicos que indique el inicio o el periodo durante el que se realizará la diversión o el espectáculo, a más tardar el día anterior al que éstos inicien;
+a) De las autorizaciones o permisos que les sean otorgados por las autoridades competentes para la realización de diversiones o espectáculos públicos que indique el inicio o el periodo durante el que se realizará la diversión o el espectáculo, a más tardar el día anterior al que éstos inicien;
 
-En los casos de suspensión temporal o definitiva de la diversión o espectáculo público, a más tardar el día del evento, pero antes de la hora que se tenía programado, y sólo en caso de suspensión definitiva se podrá cancelar parcial o totalmente la garantía otorgada, según corresponda;
+b) En los casos de suspensión temporal o definitiva de la diversión o espectáculo público, a más tardar el día del evento, pero antes de la hora que se tenía programado, y sólo en caso de suspensión definitiva se podrá cancelar parcial o totalmente la garantía otorgada, según corresponda;
 
-Cuando se amplíe el período en que se realizarán los espectáculos o diversiones públicas, a más tardar el último día que comprenda el aviso cuya vigencia se vaya a ampliar, en cuyo caso se deberá ampliar la garantía otorgada, y
+c) Cuando se amplíe el período en que se realizarán los espectáculos o diversiones públicas, a más tardar el último día que comprenda el aviso cuya vigencia se vaya a ampliar, en cuyo caso se deberá ampliar la garantía otorgada, y
 
-Respecto de cualquier cambio en los precios fijados para los boletos de entrada o en los programas que corresponden a cada función de la diversión o espectáculo público, a más tardar el mismo día de la celebración de dichos eventos, pero antes de que se lleven a cabo los mismos, en cuyo caso se deberá ajustar la garantía en la proporción que corresponda;
+d) Respecto de cualquier cambio en los precios fijados para los boletos de entrada o en los programas que corresponden a cada función de la diversión o espectáculo público, a más tardar el mismo día de la celebración de dichos eventos, pero antes de que se lleven a cabo los mismos, en cuyo caso se deberá ajustar la garantía en la proporción que corresponda;
 
-Entregar por cada cuota de admisión un boleto de entrada. Dicho boleto debe contener pre impreso como mínimo los siguientes datos: folio, el nombre o denominación social del contribuyente, espectáculo o diversión de que se trate, precio, fecha e indicarse cuando sea boleto de cortesía;
+V. Entregar por cada cuota de admisión un boleto de entrada. Dicho boleto debe contener pre impreso como mínimo los siguientes datos: folio, el nombre o denominación social del contribuyente, espectáculo o diversión de que se trate, precio, fecha e indicarse cuando sea boleto de cortesía;
 
-Permitir en los eventos la presencia de los interventores fiscales que hayan sido designados por la Autoridad Fiscal, quienes darán cuenta de los ingresos obtenidos, debiendo éstos recaudar el impuesto correspondiente y expedir el recibo oficial provisional al final del evento, el cual deberá ser canjeado por el Comprobante Fiscal Digital correspondiente, dentro de los siguientes tres días hábiles, para ello el contribuyente deberá presentar la declaración correspondiente, la cual tendrá carácter de definitiva.
+VI. Permitir en los eventos la presencia de los interventores fiscales que hayan sido designados por la Autoridad Fiscal, quienes darán cuenta de los ingresos obtenidos, debiendo éstos recaudar el impuesto correspondiente y expedir el recibo oficial provisional al final del evento, el cual deberá ser canjeado por el Comprobante Fiscal Digital correspondiente, dentro de los siguientes tres días hábiles, para ello el contribuyente deberá presentar la declaración correspondiente, la cual tendrá carácter de definitiva.
 
 ###### Artículo 36 Bis-3.
 
@@ -1062,15 +1062,15 @@ TASA
 
 Los retenedores calcularán el impuesto sobre los servicios de parques acuáticos y balnearios, aplicando la tasa del 2.5% utilizando como base la cantidad que se reciba por cada boleto efectivamente pagado por concepto de servicios de parques acuáticos y balnearios y deberán pagarlo mediante declaración que se presentará tomando en cuenta lo siguiente:
 
-(DEROGADA, P.O. 20 DE DICIEMBRE DE 2013)
+I. (DEROGADA, P.O. 20 DE DICIEMBRE DE 2013)
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Los retenedores deberán realizar pagos bimestrales definitivos, a más tardar el día diecisiete de los meses de marzo, mayo, julio, septiembre, noviembre y enero del ejercicio siguiente, mediante una declaración que contenga los datos relativos a los pagos objeto de este impuesto, realizados en el bimestre inmediato anterior. La obligación de presentar declaración bimestral subsistirá aun cuando no hubiese cantidad a pagar, y
+II. Los retenedores deberán realizar pagos bimestrales definitivos, a más tardar el día diecisiete de los meses de marzo, mayo, julio, septiembre, noviembre y enero del ejercicio siguiente, mediante una declaración que contenga los datos relativos a los pagos objeto de este impuesto, realizados en el bimestre inmediato anterior. La obligación de presentar declaración bimestral subsistirá aun cuando no hubiese cantidad a pagar, y
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Los retenedores presentarán sus declaraciones y efectuarán el entero del impuesto en las oficinas recaudadoras, instituciones bancarias, centros autorizados o medios electrónicos autorizados por la Secretaría.
+III. Los retenedores presentarán sus declaraciones y efectuarán el entero del impuesto en las oficinas recaudadoras, instituciones bancarias, centros autorizados o medios electrónicos autorizados por la Secretaría.
 
 OBLIGACIONES
 
@@ -1080,21 +1080,21 @@ Los retenedores serán responsables solidarios de este impuesto, quienes además
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Registrarse en el Padrón Estatal de Contribuyentes ante la Secretaría o en las oficinas que para ello autorice, dentro de los veinte días siguientes a la fecha de iniciación de actividades, haciendo uso de las formas oficialmente aprobadas, con los datos que en ellas se exijan y señalando domicilio en el Estado;
+I. Registrarse en el Padrón Estatal de Contribuyentes ante la Secretaría o en las oficinas que para ello autorice, dentro de los veinte días siguientes a la fecha de iniciación de actividades, haciendo uso de las formas oficialmente aprobadas, con los datos que en ellas se exijan y señalando domicilio en el Estado;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Presentar los avisos y cumplir con las obligaciones que se señalan en el Código, en los casos de cambio de nombre, denominación o razón social, clausura, fusión, escisión, liquidación o transformación de personas morales, suspensión o reanudación de actividades u obligaciones, o cualquier otra circunstancia que modifique los datos aportados por el contribuyente contenidos en los formatos oficiales de Registro al Padrón Estatal de Contribuyentes, dentro de los diez días siguientes a la fecha en que se realice dicho cambio;
+II. Presentar los avisos y cumplir con las obligaciones que se señalan en el Código, en los casos de cambio de nombre, denominación o razón social, clausura, fusión, escisión, liquidación o transformación de personas morales, suspensión o reanudación de actividades u obligaciones, o cualquier otra circunstancia que modifique los datos aportados por el contribuyente contenidos en los formatos oficiales de Registro al Padrón Estatal de Contribuyentes, dentro de los diez días siguientes a la fecha en que se realice dicho cambio;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Expedir comprobantes fiscales, señalando en los mismos, el impuesto retenido a que se refiere este Capítulo a quien reciba los servicios a que se refiere este capítulo;
+III. Expedir comprobantes fiscales, señalando en los mismos, el impuesto retenido a que se refiere este Capítulo a quien reciba los servicios a que se refiere este capítulo;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Llevar y conservar los registros contables exigidos por la ley de la materia, y
+IV. Llevar y conservar los registros contables exigidos por la ley de la materia, y
 
-Proporcionar a la autoridad fiscal del Estado, cuando así lo solicite, la contabilidad, los avisos, declaraciones, datos, documentos e informes relacionados con este impuesto, dentro de los plazos y en los lugares señalados al efecto.
+V. Proporcionar a la autoridad fiscal del Estado, cuando así lo solicite, la contabilidad, los avisos, declaraciones, datos, documentos e informes relacionados con este impuesto, dentro de los plazos y en los lugares señalados al efecto.
 
 ###### Artículo 47.
 
@@ -1150,15 +1150,15 @@ Es base del impuesto:
 
 Lotería, juegos permitidos en apuestas y la obtención de premios en apuestas permitidas:
 
-Sorteos o rifas:
+a) Sorteos o rifas:
 
 Sobre el ingreso percibido por boletaje vendido: 5%
 
-Otros juegos no especificados, sobre el ingreso percibido por el boletaje vendido: 5%
+b) Otros juegos no especificados, sobre el ingreso percibido por el boletaje vendido: 5%
 
-Por la obtención de premios en sorteos, loterías o rifa, sobre el ingreso percibido en premios: 5%
+c) Por la obtención de premios en sorteos, loterías o rifa, sobre el ingreso percibido en premios: 5%
 
-Por la obtención de premios en apuestas permitidas, sobre el monto del premio obtenido: 5%
+d) Por la obtención de premios en apuestas permitidas, sobre el monto del premio obtenido: 5%
 
 El Estado percibirá el monto que le corresponde de conformidad con lo dispuesto por la Ley del Impuesto sobre la Renta.
 
@@ -1172,15 +1172,15 @@ PAGO
 
 Los contribuyentes del impuesto fijado en el artículo anterior lo enterarán en la forma siguiente:
 
-Cuando se realicen, se cubran o se paguen loterías, juegos permitidos con apuesta, sorteos, rifas, en establecimientos fijos de manera permanente, dentro de los primeros diecisiete días del mes siguiente al en que se hubiesen percibido los ingresos objeto del gravamen, y
+I. Cuando se realicen, se cubran o se paguen loterías, juegos permitidos con apuesta, sorteos, rifas, en establecimientos fijos de manera permanente, dentro de los primeros diecisiete días del mes siguiente al en que se hubiesen percibido los ingresos objeto del gravamen, y
 
-Cuando se trate de contribuyentes eventuales:
+II. Cuando se trate de contribuyentes eventuales:
 
-Los comprendidos en los incisos a) y c) del artículo anterior, lo cubrirán dentro de la semana posterior a los sorteos o rifas;
+a) Los comprendidos en los incisos a) y c) del artículo anterior, lo cubrirán dentro de la semana posterior a los sorteos o rifas;
 
-Los comprendidos en el inciso b) del artículo anterior, lo pagarán el día de la función; y
+b) Los comprendidos en el inciso b) del artículo anterior, lo pagarán el día de la función; y
 
-Los comprendidos en el inciso d) del artículo anterior, lo pagarán a más tardar el día hábil siguiente de aquel en que se hayan registrado las apuestas.
+c) Los comprendidos en el inciso d) del artículo anterior, lo pagarán a más tardar el día hábil siguiente de aquel en que se hayan registrado las apuestas.
 
 Lo dispuesto en esta fracción no será aplicable cuando los contribuyentes a que se refiere este Capítulo, hayan celebrado convenio de pago con la Secretaría o se encuentren registrados en el Padrón Estatal de Contribuyentes con obligación del Impuesto sobre Espectáculos y Diversiones, reservándose la Secretaría la designación de interventores.
 
@@ -1234,37 +1234,37 @@ Quedan incluidas las personas físicas y las personas morales que sin estar domi
 
 Para efectos de este impuesto, se consideran erogaciones por remuneraciones al trabajo personal, las contraprestaciones ordinarias o extraordinarias, que realicen los patrones o terceros a favor de sus empleados, siendo las siguientes:
 
-Sueldos y salarios;
+I. Sueldos y salarios;
 
-Tiempo extraordinario de trabajo;
+II. Tiempo extraordinario de trabajo;
 
-Premios, primas, bonos, estímulos e incentivos;
+III. Premios, primas, bonos, estímulos e incentivos;
 
-Compensaciones;
+IV. Compensaciones;
 
-Gratificaciones y aguinaldos;
+V. Gratificaciones y aguinaldos;
 
-Participación patronal al fondo de ahorros;
+VI. Participación patronal al fondo de ahorros;
 
-Primas de antigüedad;
+VII. Primas de antigüedad;
 
-Pagos de Participación de los trabajadores en las utilidades;
+VIII. Pagos de Participación de los trabajadores en las utilidades;
 
-Comisiones;
+IX. Comisiones;
 
-Pagos realizados a administradores, comisarios o miembros de los consejos directivos de vigilancia o de administración de sociedades o asociaciones;
+X. Pagos realizados a administradores, comisarios o miembros de los consejos directivos de vigilancia o de administración de sociedades o asociaciones;
 
-Pago de servicio de comedor y comida proporcionada a los trabajadores;
+XI. Pago de servicio de comedor y comida proporcionada a los trabajadores;
 
-Pago de vales de despensa;
+XII. Pago de vales de despensa;
 
-Pago de servicios de transporte;
+XIII. Pago de servicios de transporte;
 
-Pago de seguro para gastos médicos o seguro de vida;
+XIV. Pago de seguro para gastos médicos o seguro de vida;
 
-Pagos realizados a personas físicas que le presten servicios independientes en aquellos casos en los que la Ley del Impuesto sobre la Renta asimile a salarios, y
+XV. Pagos realizados a personas físicas que le presten servicios independientes en aquellos casos en los que la Ley del Impuesto sobre la Renta asimile a salarios, y
 
-Cualquier otra erogación realizada como contraprestación por concepto de servicio personal.
+XVI. Cualquier otra erogación realizada como contraprestación por concepto de servicio personal.
 
 *ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 27 DE DICIEMBRE DE 2006*
 
@@ -1334,79 +1334,79 @@ EXENCIONES
 
 Están exentas del pago de este impuesto:
 
-Las erogaciones que se cubran por concepto de:
+I. Las erogaciones que se cubran por concepto de:
 
-(DEROGADO, P.O. 20 DE DICIEMBRE DE 2013)
+a) (DEROGADO, P.O. 20 DE DICIEMBRE DE 2013)
 
-Indemnizaciones por riesgos o enfermedades de trabajo, que se concedan de acuerdo con las leyes o contratos respectivos;
+b) Indemnizaciones por riesgos o enfermedades de trabajo, que se concedan de acuerdo con las leyes o contratos respectivos;
 
-Pensiones y jubilaciones en los casos de invalidez, vejez, cesantía y muerte;
-
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
-
-Indemnizaciones y primas por rescisión o terminación de la relación laboral, que tenga su origen en la prestación de servicios personales, incluidos los anticipos de pago por estos conceptos;
-
-Pagos por gastos funerarios;
-
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
-
-Gastos de representación y viáticos efectivamente erogados por cuenta del patrón y debidamente comprobados, en los mismos términos que para su deducibilidad requiere la Ley del Impuesto Sobre la Renta;
+c) Pensiones y jubilaciones en los casos de invalidez, vejez, cesantía y muerte;
 
 *REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
 
-Aportaciones al INFONAVIT, Fondos para el Retiro constituidos con arreglo a las Leyes de la materia y cuotas de seguridad social a cargo del patrón;
+d) Indemnizaciones y primas por rescisión o terminación de la relación laboral, que tenga su origen en la prestación de servicios personales, incluidos los anticipos de pago por estos conceptos;
+
+e) Pagos por gastos funerarios;
 
 *REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
 
-Pagos a trabajadores domésticos;
-
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
-
-Remuneración al trabajo personal subordinado a favor de empleados mayores de 60 años de edad o personas con capacidades diferentes;
-
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
-
-El ahorro, siempre que se integre por un depósito por cantidad igual del trabajador y de la empresa, así como las cantidades otorgadas por el patrón para fines sociales y sindicales;
-
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
-
-Los premios por asistencia y puntualidad, siempre que el importe de cada uno no rebase el 10% del salario base;
-
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
-
-Los pagos por tiempo extraordinario, cuando éste no rebase tres horas diarias ni tres veces por semana de trabajo y tampoco cuando estos servicios se pacten en forma y tiempo fijo;
-
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
-
-La alimentación y habitación, cuando se otorguen con cargo al salario del trabajador,
-
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
-
-Las prestaciones de uniformes de trabajo o deportivos, festejos de convivios, becas para los trabajadores o sus familias.
+f) Gastos de representación y viáticos efectivamente erogados por cuenta del patrón y debidamente comprobados, en los mismos términos que para su deducibilidad requiere la Ley del Impuesto Sobre la Renta;
 
 *REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
 
-Primas de seguros por gastos médicos o de vida, en el porcentaje que sea a cargo del salario del trabajador, y
+g) Aportaciones al INFONAVIT, Fondos para el Retiro constituidos con arreglo a las Leyes de la materia y cuotas de seguridad social a cargo del patrón;
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+h) Pagos a trabajadores domésticos;
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+i) Remuneración al trabajo personal subordinado a favor de empleados mayores de 60 años de edad o personas con capacidades diferentes;
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+j) El ahorro, siempre que se integre por un depósito por cantidad igual del trabajador y de la empresa, así como las cantidades otorgadas por el patrón para fines sociales y sindicales;
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+k) Los premios por asistencia y puntualidad, siempre que el importe de cada uno no rebase el 10% del salario base;
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+l) Los pagos por tiempo extraordinario, cuando éste no rebase tres horas diarias ni tres veces por semana de trabajo y tampoco cuando estos servicios se pacten en forma y tiempo fijo;
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+m) La alimentación y habitación, cuando se otorguen con cargo al salario del trabajador,
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+n) Las prestaciones de uniformes de trabajo o deportivos, festejos de convivios, becas para los trabajadores o sus familias.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
+
+o) Primas de seguros por gastos médicos o de vida, en el porcentaje que sea a cargo del salario del trabajador, y
 
 *REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
 
-Las despensas en dinero o en especie, cuando su monto mensual no rebase el 30% del valor del salario mínimo al mes;
+p) Las despensas en dinero o en especie, cuando su monto mensual no rebase el 30% del valor del salario mínimo al mes;
 
-Las erogaciones que efectúen:
+II. Las erogaciones que efectúen:
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE INCISO, VÉASE PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO
 
-(DEROGADO POR ARTÍCULO VIGÉSIMO DE LA LEY DE INGRESOS DEL GOBIERNO DEL ESTADO DE MORELOS, CORRESPONDIENTE AL EJERCICIO FISCAL DEL PRIMERO DE ENERO AL TREINTA Y UNO DE DICIEMBRE DE DOS MIL DOCE, P.O. 21 DE DICIEMBRE DE 2011)
+a) (DEROGADO POR ARTÍCULO VIGÉSIMO DE LA LEY DE INGRESOS DEL GOBIERNO DEL ESTADO DE MORELOS, CORRESPONDIENTE AL EJERCICIO FISCAL DEL PRIMERO DE ENERO AL TREINTA Y UNO DE DICIEMBRE DE DOS MIL DOCE, P.O. 21 DE DICIEMBRE DE 2011)
 
 *REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
 
-Instituciones sin fines de lucro que realicen o promuevan asistencia social para abatir el rezago en materia alimentaria de salud o de educación básica, que se encuentren registradas ante las autoridades estatales competentes del ramo y que obtengan la autorización por parte de la Secretaría;
+b) Instituciones sin fines de lucro que realicen o promuevan asistencia social para abatir el rezago en materia alimentaria de salud o de educación básica, que se encuentren registradas ante las autoridades estatales competentes del ramo y que obtengan la autorización por parte de la Secretaría;
 
-Asociaciones de trabajadores y colegios de profesionistas; y
+c) Asociaciones de trabajadores y colegios de profesionistas; y
 
 *REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
 
-Empresas de nueva creación, durante los doce meses posteriores a la fecha de su creación, contados a partir de que inicien sus operaciones en el Estado de Morelos, acreditando la creación de, cuando menos, cinco empleos permanentes, así como los permisos, autorizaciones o licencias para su funcionamiento, en términos de la presente fracción.
+d) Empresas de nueva creación, durante los doce meses posteriores a la fecha de su creación, contados a partir de que inicien sus operaciones en el Estado de Morelos, acreditando la creación de, cuando menos, cinco empleos permanentes, así como los permisos, autorizaciones o licencias para su funcionamiento, en términos de la presente fracción.
 
 *ADICIONADO, P.O. 22 DE DICIEMBRE DE 2016*
 
@@ -1426,23 +1426,23 @@ OBLIGACIONES
 
 Son obligaciones de los sujetos de este impuesto, además de las establecidas en la presente Ley o en cualquier otra disposición legal, las siguientes:
 
-Presentar aviso de inscripción ante la oficina de recaudación fiscal correspondiente a su domicilio fiscal, dentro del mes siguiente al día en que inicie actividades por las cuales deban efectuar los pagos objeto del impuesto;
+I. Presentar aviso de inscripción ante la oficina de recaudación fiscal correspondiente a su domicilio fiscal, dentro del mes siguiente al día en que inicie actividades por las cuales deban efectuar los pagos objeto del impuesto;
 
-Presentar ante las mismas autoridades, dentro del plazo que señala la fracción anterior, los avisos de cambio de domicilio, nombre, razón social, traslado y reanudación o suspensión de actividades;
+II. Presentar ante las mismas autoridades, dentro del plazo que señala la fracción anterior, los avisos de cambio de domicilio, nombre, razón social, traslado y reanudación o suspensión de actividades;
 
-Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales, en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto;
+III. Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales, en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto;
 
-Las sucursales, bodegas, agencias y otras dependencias de la matriz que se establezcan fuera del domicilio fiscal de ésta, deberán presentar su aviso de inscripción y pago por separado.
+IV. Las sucursales, bodegas, agencias y otras dependencias de la matriz que se establezcan fuera del domicilio fiscal de ésta, deberán presentar su aviso de inscripción y pago por separado.
 
 En el caso de que dos o más establecimientos se encuentren ubicados en la misma localidad, uno deberá registrarse, para efectos de pago y los demás para efectos de control;
 
-Los contribuyentes que teniendo sus matrices fuera del Estado, establezcan dentro del territorio del mismo, sucursales, bodegas, agencias, oficinas y otras dependencias, cuando se encuentren gravadas por este impuesto o cuando no lo estén, deberán registrarse para efectos de pago y control;
+V. Los contribuyentes que teniendo sus matrices fuera del Estado, establezcan dentro del territorio del mismo, sucursales, bodegas, agencias, oficinas y otras dependencias, cuando se encuentren gravadas por este impuesto o cuando no lo estén, deberán registrarse para efectos de pago y control;
 
-Conservar la documentación comprobatoria del pago de las remuneraciones objeto de este impuesto, y
+VI. Conservar la documentación comprobatoria del pago de las remuneraciones objeto de este impuesto, y
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Las personas físicas y las personas morales que reciban las prestaciones del trabajo personal y que no hagan las erogaciones objeto de este impuesto, deberán de presentar su aviso de inscripción para efectos de control, exhibiendo copia del contrato de prestación de servicio ante la oficina recaudadora que corresponda a su domicilio y proporcionar los datos que identifiquen a la persona física o moral que haga dichas erogaciones, así como el número total de personas que presten el trabajo.
+VII. Las personas físicas y las personas morales que reciban las prestaciones del trabajo personal y que no hagan las erogaciones objeto de este impuesto, deberán de presentar su aviso de inscripción para efectos de control, exhibiendo copia del contrato de prestación de servicio ante la oficina recaudadora que corresponda a su domicilio y proporcionar los datos que identifiquen a la persona física o moral que haga dichas erogaciones, así como el número total de personas que presten el trabajo.
 
 *ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 27 DE DICIEMBRE DE 2006*
 
@@ -1542,23 +1542,23 @@ OBLIGACIONES
 
 Son obligaciones de los sujetos:
 
-Registrarse en el Padrón de Contribuyentes del Estado ante la Secretaría, debiendo proporcionar la información relacionada con su identidad, su domicilio y en general sobre su situación fiscal;
+I. Registrarse en el Padrón de Contribuyentes del Estado ante la Secretaría, debiendo proporcionar la información relacionada con su identidad, su domicilio y en general sobre su situación fiscal;
 
-Realizar los pagos bimestrales por los periodos señalados en el artículo 58 Ter- 5 de esta Ley o, en su caso, presentar la declaración sin pago en los mismos periodos;
+II. Realizar los pagos bimestrales por los periodos señalados en el artículo 58 Ter- 5 de esta Ley o, en su caso, presentar la declaración sin pago en los mismos periodos;
 
-Llevar y conservar los registros contables o administrativos exigidos por la Ley;
+III. Llevar y conservar los registros contables o administrativos exigidos por la Ley;
 
-Expedir los comprobantes que reúnan los requisitos de las disposiciones fiscales, y
+IV. Expedir los comprobantes que reúnan los requisitos de las disposiciones fiscales, y
 
-Presentar declaración semestral informativa, de las demasías caducas obtenidas por los meses de enero a junio, el último día hábil del mes de julio y por los meses de julio a diciembre, el último día hábil del mes de enero, de conformidad con lo siguiente:
+V. Presentar declaración semestral informativa, de las demasías caducas obtenidas por los meses de enero a junio, el último día hábil del mes de julio y por los meses de julio a diciembre, el último día hábil del mes de enero, de conformidad con lo siguiente:
 
-Se deberá presentar en el formato autorizado por la Secretaría;
+a) Se deberá presentar en el formato autorizado por la Secretaría;
 
-Versará sobre todas aquellas operaciones celebradas con relación a su actividad de préstamos de dinero al público derivados de la celebración de contratos de mutuo con interés y garantía prendaria o asimilable a éste;
+b) Versará sobre todas aquellas operaciones celebradas con relación a su actividad de préstamos de dinero al público derivados de la celebración de contratos de mutuo con interés y garantía prendaria o asimilable a éste;
 
-Las declaraciones informativas semestrales que presenten los contribuyentes, podrán ser modificadas conforme a lo dispuesto en el Código Fiscal para el Estado de Morelos, mediante declaraciones complementarias, para corregir los datos asentados en la declaración informativa original, y
+c) Las declaraciones informativas semestrales que presenten los contribuyentes, podrán ser modificadas conforme a lo dispuesto en el Código Fiscal para el Estado de Morelos, mediante declaraciones complementarias, para corregir los datos asentados en la declaración informativa original, y
 
-Los sujetos a que se refiere este capítulo que no hayan realizado ninguna operación en el mes que corresponda, presentarán su declaración informativa indicando que no tuvieron operaciones en ese periodo.
+d) Los sujetos a que se refiere este capítulo que no hayan realizado ninguna operación en el mes que corresponda, presentarán su declaración informativa indicando que no tuvieron operaciones en ese periodo.
 
 #### Capítulo SÉPTIMO QUATER · DEL IMPUESTO A LA VENTA FINAL DE BEBIDAS CON CONTENIDO ALCOHÓLICO OBJETO
 
@@ -1630,13 +1630,13 @@ OBLIGACIONES
 
 Los retenedores serán responsables solidarios de este impuesto, quienes además de cumplir con las obligaciones señaladas en el Código Fiscal para el Estado de Morelos y en las demás disposiciones fiscales, deberán cumplir las siguientes:
 
-Registrarse en el Padrón Estatal de Contribuyentes ante la Secretaría o en las oficinas que para ello autorice, dentro de los veinte días siguientes a la fecha de iniciación de actividades, haciendo uso de las formas oficialmente aprobadas, con los datos que en ellas se exijan y señalando domicilio en el Estado;
+I. Registrarse en el Padrón Estatal de Contribuyentes ante la Secretaría o en las oficinas que para ello autorice, dentro de los veinte días siguientes a la fecha de iniciación de actividades, haciendo uso de las formas oficialmente aprobadas, con los datos que en ellas se exijan y señalando domicilio en el Estado;
 
-Presentar los avisos y cumplir con las obligaciones que se señalan en el Código, en los casos de cambio de nombre, denominación o razón social, clausura, fusión, escisión, liquidación o transformación de personas morales, suspensión o reanudación de actividades u obligaciones, o cualquier otra circunstancia que modifique los datos aportados por el contribuyente contenidos en los formatos oficiales de Registro al Padrón Estatal de Contribuyentes, dentro de los diez días siguientes a la fecha en que se realice dicho cambio;
+II. Presentar los avisos y cumplir con las obligaciones que se señalan en el Código, en los casos de cambio de nombre, denominación o razón social, clausura, fusión, escisión, liquidación o transformación de personas morales, suspensión o reanudación de actividades u obligaciones, o cualquier otra circunstancia que modifique los datos aportados por el contribuyente contenidos en los formatos oficiales de Registro al Padrón Estatal de Contribuyentes, dentro de los diez días siguientes a la fecha en que se realice dicho cambio;
 
-Llevar un registro pormenorizado de las ventas a que se refiere el Artículo QUATER-1 de este capítulo, por cada establecimiento, local, agencia o sucursal en que se efectúen, identificando los montos de cada una de dichas operaciones y las cantidades que integran la base del impuesto, y
+III. Llevar un registro pormenorizado de las ventas a que se refiere el Artículo QUATER-1 de este capítulo, por cada establecimiento, local, agencia o sucursal en que se efectúen, identificando los montos de cada una de dichas operaciones y las cantidades que integran la base del impuesto, y
 
-Expedir comprobantes que reúnan los requisitos fiscales, sin que el impuesto establecido en este Capítulo se traslade en forma expresa y por separado.
+IV. Expedir comprobantes que reúnan los requisitos fiscales, sin que el impuesto establecido en este Capítulo se traslade en forma expresa y por separado.
 
 #### Capítulo SÉPTIMO QUINQUIES · DE LOS IMPUESTOS ECOLÓGICOS
 
@@ -1764,15 +1764,15 @@ Los contribuyentes de este impuesto, estarán obligados a presentar el aviso de 
 
 El Libro Registro de Emisiones Contaminantes contendrá los siguientes datos:
 
-Volumen y tipología del combustible, así como materias primas consumidas y/o producidas;
+I. Volumen y tipología del combustible, así como materias primas consumidas y/o producidas;
 
-Composición química básica del combustible consumido y/o producido;
+II. Composición química básica del combustible consumido y/o producido;
 
-Cálculo de las emisiones a la atmósfera realizado en cumplimiento de lo dispuesto en la presente Ley;
+III. Cálculo de las emisiones a la atmósfera realizado en cumplimiento de lo dispuesto en la presente Ley;
 
-En su caso, datos de concentración resultantes de los monitores o mecanismos de control o de medición instalados; y
+IV. En su caso, datos de concentración resultantes de los monitores o mecanismos de control o de medición instalados; y
 
-Cualquier otro que se establezca mediante publicación reglamentaria por parte de la Secretaría o de la Secretaría encargada del Medio Ambiente.
+V. Cualquier otro que se establezca mediante publicación reglamentaria por parte de la Secretaría o de la Secretaría encargada del Medio Ambiente.
 
 #### Capítulo SÉPTIMO SEXIES · DE LOS IMPUESTOS CEDULARES SOBRE LOS INGRESOS DE LAS PERSONAS FÍSICAS
 
@@ -1784,9 +1784,9 @@ Cualquier otro que se establezca mediante publicación reglamentaria por parte d
 
 Están obligadas al pago de los impuestos cedulares establecidos en esta Ley, las personas físicas que, en territorio del Estado de Morelos, obtengan ingresos en efectivo, en bienes, en crédito, en servicios o en cualquier otro tipo, por realizar las siguientes actividades:
 
-Por el otorgamiento del uso o goce temporal de bienes inmuebles, y
+I. Por el otorgamiento del uso o goce temporal de bienes inmuebles, y
 
-Por la enajenación de bienes inmuebles.
+II. Por la enajenación de bienes inmuebles.
 
 También están obligadas al pago de estos impuestos, las personas físicas no residentes en el Estado, que realicen las actividades mencionadas en el territorio de la Entidad.
 
@@ -1816,9 +1816,9 @@ Es objeto de este impuesto los ingresos por otorgar el uso o goce temporal de bi
 
 Para los efectos de este impuesto se consideran ingresos por otorgar el uso o goce temporal de bienes inmuebles los siguientes:
 
-Los provenientes del arrendamiento o subarrendamiento y en general, por otorgar a título oneroso el uso o goce temporal de bienes inmuebles en cualquier otra forma, y
+I. Los provenientes del arrendamiento o subarrendamiento y en general, por otorgar a título oneroso el uso o goce temporal de bienes inmuebles en cualquier otra forma, y
 
-Los rendimientos de certificados de participación inmobiliaria no amortizables.
+II. Los rendimientos de certificados de participación inmobiliaria no amortizables.
 
 Se consideran ingresos los percibidos en efectivo, bienes, servicios y crédito. Tratándose de los ingresos en crédito se declararán y se calculará el impuesto que les corresponda hasta el mes de calendario en el que sean cobrados.
 
@@ -1880,17 +1880,17 @@ OBLIGACIONES
 
 Los sujetos obligados que obtengan ingresos de los señalados en esta Sección, además de efectuar los pagos del impuesto, tendrán las siguientes obligaciones:
 
-Solicitar su inscripción en el Padrón Estatal de Contribuyentes;
+I. Solicitar su inscripción en el Padrón Estatal de Contribuyentes;
 
-Registrar ante las oficinas recaudadoras correspondientes el contrato de arrendamiento respectivo dentro de los diez días siguientes a aquel en que se hubiera celebrado;
+II. Registrar ante las oficinas recaudadoras correspondientes el contrato de arrendamiento respectivo dentro de los diez días siguientes a aquel en que se hubiera celebrado;
 
-Expedir comprobantes por las contraprestaciones recibidas, mismos que deberán reunir los requisitos fiscales;
+III. Expedir comprobantes por las contraprestaciones recibidas, mismos que deberán reunir los requisitos fiscales;
 
-Llevar los libros, registros, documentación que establezcan las leyes fiscales del Estado y sistemas de contabilidad, de conformidad con el Código;
+IV. Llevar los libros, registros, documentación que establezcan las leyes fiscales del Estado y sistemas de contabilidad, de conformidad con el Código;
 
-Conservar la contabilidad y los comprobantes de los asientos respectivos; así como aquellos necesarios para acreditar que se ha cumplido con las obligaciones fiscales, y
+V. Conservar la contabilidad y los comprobantes de los asientos respectivos; así como aquellos necesarios para acreditar que se ha cumplido con las obligaciones fiscales, y
 
-Presentar declaraciones provisionales y anual.
+VI. Presentar declaraciones provisionales y anual.
 
 ##### Sección III · DEL IMPUESTO CEDULAR POR LA ENAJENACIÓN DE BIENES INMUEBLES OBJETO
 
@@ -1912,25 +1912,25 @@ Están obligados al pago de este impuesto, las personas físicas que perciban in
 
 Para los efectos de este Capítulo, se consideran ingresos por enajenación de inmuebles, los que deriven de:
 
-Toda transmisión de propiedad, aún en la que el enajenante se reserve el dominio del bien enajenado o el usufructo del mismo;
+I. Toda transmisión de propiedad, aún en la que el enajenante se reserve el dominio del bien enajenado o el usufructo del mismo;
 
-Las adjudicaciones, aun cuando se realicen a favor del acreedor;
+II. Las adjudicaciones, aun cuando se realicen a favor del acreedor;
 
-La aportación a una sociedad o asociación;
+III. La aportación a una sociedad o asociación;
 
-La que se realiza a través del fideicomiso, en los siguientes casos:
+IV. La que se realiza a través del fideicomiso, en los siguientes casos:
 
-En el acto en el que el fideicomitente designe o se obliga a designar fideicomisario diverso de él y siempre que no tenga derecho a readquirir del fiduciario los bienes, y
+a) En el acto en el que el fideicomitente designe o se obliga a designar fideicomisario diverso de él y siempre que no tenga derecho a readquirir del fiduciario los bienes, y
 
-En el acto en el que el fideicomitente pierda el derecho a readquirir los bienes del fiduciario, si se hubiera reservado tal derecho.
+b) En el acto en el que el fideicomitente pierda el derecho a readquirir los bienes del fiduciario, si se hubiera reservado tal derecho.
 
-La cesión de los derechos que se tengan sobre los bienes afectos al fideicomiso, en cualquiera de los siguientes momentos:
+V. La cesión de los derechos que se tengan sobre los bienes afectos al fideicomiso, en cualquiera de los siguientes momentos:
 
-En el acto en el que el fideicomisario designado ceda sus derechos o dé instrucciones al fiduciario para que transmita la propiedad de los bienes a un tercero. En estos casos se considerará que el fideicomisario adquiere los bienes en el acto de su designación y que los enajena en el momento de ceder sus derechos o de dar dichas instrucciones, y
+a) En el acto en el que el fideicomisario designado ceda sus derechos o dé instrucciones al fiduciario para que transmita la propiedad de los bienes a un tercero. En estos casos se considerará que el fideicomisario adquiere los bienes en el acto de su designación y que los enajena en el momento de ceder sus derechos o de dar dichas instrucciones, y
 
-En el acto en el que el fideicomitente ceda sus derechos si entre éstos se incluye el que los bienes se transmitan a su favor.
+b) En el acto en el que el fideicomitente ceda sus derechos si entre éstos se incluye el que los bienes se transmitan a su favor.
 
-La transmisión de dominio de un bien tangible o del derecho para adquirirlo que se efectúe a través de enajenación de títulos de crédito, o de la cesión de derechos que los representen.
+VI. La transmisión de dominio de un bien tangible o del derecho para adquirirlo que se efectúe a través de enajenación de títulos de crédito, o de la cesión de derechos que los representen.
 
 Lo dispuesto en esta fracción no es aplicable a las acciones o partes sociales.
 
@@ -1980,9 +1980,9 @@ EXENCIONES
 
 No se pagará el impuesto por enajenación de bienes inmuebles en los siguientes supuestos:
 
-Cuando se trate de enajenación de casa habitación conforme a los términos previstos en el artículo 93, fracción XIX, inciso a) de la Ley del Impuesto sobre la Renta, y
+I. Cuando se trate de enajenación de casa habitación conforme a los términos previstos en el artículo 93, fracción XIX, inciso a) de la Ley del Impuesto sobre la Renta, y
 
-Cuando se trate de enajenación de derechos parcelarios, conforme a los términos del artículo 93, fracción XXVIII de la Ley del Impuesto sobre la Renta.
+II. Cuando se trate de enajenación de derechos parcelarios, conforme a los términos del artículo 93, fracción XXVIII de la Ley del Impuesto sobre la Renta.
 
 #### Capítulo OCTAVO · DEL IMPUESTO ADICIONAL OBJETO
 
@@ -2052,57 +2052,57 @@ Cuando las obras a que se refiere el artículo anterior se realicen en parte con
 
 Las contribuciones especiales que establece este Capítulo se pagarán por la ejecución de las obras públicas siguientes:
 
-Tubería de distribución de agua potable;
+I. Tubería de distribución de agua potable;
 
-Drenaje sanitario;
+II. Drenaje sanitario;
 
-Gas;
+III. Gas;
 
-Pavimento o rehabilitación de pavimento;
+IV. Pavimento o rehabilitación de pavimento;
 
-Guarniciones;
+V. Guarniciones;
 
-Banquetas;
+VI. Banquetas;
 
-Electrificación y alumbrado público; y
+VII. Electrificación y alumbrado público; y
 
-Tomas domiciliarias de servicio de agua potable, drenaje sanitario y de gas.
+VIII. Tomas domiciliarias de servicio de agua potable, drenaje sanitario y de gas.
 
 Para que se causen las contribuciones especiales indicadas, será necesario que los predios se encuentren en las siguientes circunstancias:
 
-Si son exteriores, tener frente a la calle donde se ejecuten las obras; y
+a) Si son exteriores, tener frente a la calle donde se ejecuten las obras; y
 
-Si son interiores, tener acceso mediante servidumbres de paso a la calle en que se ejecuten las obras.
+b) Si son interiores, tener acceso mediante servidumbres de paso a la calle en que se ejecuten las obras.
 
 Las contribuciones especiales por obras de beneficio directo se pagarán, conforme a las siguientes reglas:
 
 1\. Por metro lineal de frente, cuando se trate de las siguientes obras:
 
-Instalación de tuberías de distribución de agua potable;
+a) Instalación de tuberías de distribución de agua potable;
 
-Instalación de tubería para drenaje sanitario;
+b) Instalación de tubería para drenaje sanitario;
 
-Instalación de tuberías para gas;
+c) Instalación de tuberías para gas;
 
-Construcción de guarnición de concreto hidráulico; e
+d) Construcción de guarnición de concreto hidráulico; e
 
-Instalación de alumbrado público.
+e) Instalación de alumbrado público.
 
 Cuando se trate de predios ubicados en esquinas, sólo se cobrará en proporción a los metros lineales del frente mayor tratándose de las obras mencionadas en los incisos a), b), c), y e).
 
 2\. Por metros cuadrados, en función del frente o frentes de los predios beneficiados cuando se trate de las siguientes obras:
 
-Pavimento o rehabilitación de pavimentos; y
+a) Pavimento o rehabilitación de pavimentos; y
 
-Construcción o reconstrucción de banquetas y guarniciones.
+b) Construcción o reconstrucción de banquetas y guarniciones.
 
 3\. Por unidad, cuando se trate de las siguientes obras:
 
-Tomas domiciliarias de agua;
+a) Tomas domiciliarias de agua;
 
-Tomas domiciliarias de drenaje sanitario; y
+b) Tomas domiciliarias de drenaje sanitario; y
 
-Tomas domiciliarias de gas.
+c) Tomas domiciliarias de gas.
 
 El monto de las cuotas, en cada caso concreto deben pagarse, distribuyendo el costo de la obra entre los contribuyentes beneficiados y estará sujeto a las reglamentaciones respectivas.
 
@@ -2118,9 +2118,9 @@ Son sujetos de la contribución especial por obras públicas de beneficio colect
 
 Las obras públicas de beneficio colectivo que pueden motivar las contribuciones a que se refiere este Capítulo son:
 
-Las de construcción de carreteras estatales, caminos vecinales, puentes, túneles, irrigación, electrificación, desagüe así como estaciones de terminales;
+I. Las de construcción de carreteras estatales, caminos vecinales, puentes, túneles, irrigación, electrificación, desagüe así como estaciones de terminales;
 
-Las de ampliación, rectificación y consolidación de vasos, lechos, causes de lagos, lagunas, ríos, corrientes de agua, barrancas y zonas de derrumbe, aún cuando se efectúen en propiedad o zona federal; y
+II. Las de ampliación, rectificación y consolidación de vasos, lechos, causes de lagos, lagunas, ríos, corrientes de agua, barrancas y zonas de derrumbe, aún cuando se efectúen en propiedad o zona federal; y
 
 III Las de apertura, prolongación, rectificación y ampliación de ejes viales, avenidas, calles, carpeta asfáltica, plazas, jardines, parques, explanadas, estadios y campos deportivos, así como las requeridas para la creación o erección de nuevos centros de población o de ciudades industriales nuevas.
 
@@ -2224,11 +2224,11 @@ Los servicios que se presten en materia de registro público de la propiedad cau
 
 Tarifa en UMA
 
-Por la calificación de todo documento que se devuelva sin que se preste el servicio solicitado por omisión de requisitos, impedimento legal, por contener datos incorrectos o a petición del interesado, por cada vez: 2.50
+I. Por la calificación de todo documento que se devuelva sin que se preste el servicio solicitado por omisión de requisitos, impedimento legal, por contener datos incorrectos o a petición del interesado, por cada vez: 2.50
 
-Por la inscripción de:
+II. Por la inscripción de:
 
-Documentos, resoluciones judiciales o administrativas y testimonios notariales en los cuales se establezca, declare, transfiera, adquiera o modifique el dominio, o la posesión de bienes inmuebles o derechos reales, incluyendo los fideicomisos traslativos de dominio, por cada inmueble a que se refiere esta fracción: 85.00
+a) Documentos, resoluciones judiciales o administrativas y testimonios notariales en los cuales se establezca, declare, transfiera, adquiera o modifique el dominio, o la posesión de bienes inmuebles o derechos reales, incluyendo los fideicomisos traslativos de dominio, por cada inmueble a que se refiere esta fracción: 85.00
 
 La primera inscripción de la propiedad será gratuita y los derechos por el registro de los actos traslativos subsecuentes se causarán en términos de este inciso
 
@@ -2236,131 +2236,131 @@ Esta misma tarifa aplicará a la compraventa con reserva de dominio; a la compra
 
 Código Familiar para el Estado Libre y Soberano de Morelos o aplicación de bienes por gananciales cuando el adquiriente no sea titular registral;
 
-Hipoteca, por cada inmueble en que se deba hacer el registro: 85.00
+b) Hipoteca, por cada inmueble en que se deba hacer el registro: 85.00
 
-La sustitución de deudor o de acreedor, en cualquier caso: 9.00
+c) La sustitución de deudor o de acreedor, en cualquier caso: 9.00
 
-El registro de cédulas hipotecarias: 25.50
+d) El registro de cédulas hipotecarias: 25.50
 
-En materia de patrimonio familiar, por la inscripción de:
+III. En materia de patrimonio familiar, por la inscripción de:
 
-La constitución de patrimonio familiar: 1.50
+a) La constitución de patrimonio familiar: 1.50
 
-La cancelación del patrimonio familiar: 1.50
+b) La cancelación del patrimonio familiar: 1.50
 
-Por la inscripción de fideicomisos y contratos de arrendamiento:
+IV. Por la inscripción de fideicomisos y contratos de arrendamiento:
 
-Fideicomisos de administración o de garantía, por cada inmueble que se afecte: 28.50
+a) Fideicomisos de administración o de garantía, por cada inmueble que se afecte: 28.50
 
-Cancelación de estos fideicomisos, por cada inmueble que se afecte: 11.50
+b) Cancelación de estos fideicomisos, por cada inmueble que se afecte: 11.50
 
-Contratos de arrendamiento de inmuebles 28.50
+c) Contratos de arrendamiento de inmuebles 28.50
 
-En materia de fraccionamientos y condominios, por la inscripción de:
+V. En materia de fraccionamientos y condominios, por la inscripción de:
 
-Fraccionamiento, lotificación, fusión, división o subdivisión de un inmueble, por cada lote o fracción: 9.00
+a) Fraccionamiento, lotificación, fusión, división o subdivisión de un inmueble, por cada lote o fracción: 9.00
 
 Constitución de régimen de propiedad en condominio o, en su caso, de su modificación por cada unidad condominal: 9.00
 
-Tratándose de contratos de prenda o comodato, de contratos sobre bienes muebles o de los que establezcan condición suspensiva o resolutoria o de cualquiera otra modalidad:
+VI. Tratándose de contratos de prenda o comodato, de contratos sobre bienes muebles o de los que establezcan condición suspensiva o resolutoria o de cualquiera otra modalidad:
 
-Por su inscripción 56.50
+a) Por su inscripción 56.50
 
-Por la inscripción de documentos que extingan los actos mencionados en la fracción anterior: 9.00
+b) Por la inscripción de documentos que extingan los actos mencionados en la fracción anterior: 9.00
 
-Tratándose de contratos de compraventa con reserva de dominio sobre bienes inmuebles:
+VII. Tratándose de contratos de compraventa con reserva de dominio sobre bienes inmuebles:
 
-Por su inscripción: 56.50
+a) Por su inscripción: 56.50
 
-Por la inscripción de documentos en que se haga constar la cancelación de la reserva de dominio sobre bienes inmuebles: 56.50
+b) Por la inscripción de documentos en que se haga constar la cancelación de la reserva de dominio sobre bienes inmuebles: 56.50
 
-Tratándose de sociedades o asociaciones civiles, por la inscripción de:
+VIII. Tratándose de sociedades o asociaciones civiles, por la inscripción de:
 
-Documentos en que se constituya una asociación o sociedad civil, o de sus aumentos: 28.50
+a) Documentos en que se constituya una asociación o sociedad civil, o de sus aumentos: 28.50
 
-Acta de asamblea de las personas morales mencionadas: 13.50
+b) Acta de asamblea de las personas morales mencionadas: 13.50
 
-Fusión de sociedades y asociaciones civiles: 28.50
+c) Fusión de sociedades y asociaciones civiles: 28.50
 
-Cada uno de los actos de disolución, liquidación o cancelación del asiento correspondiente a una sociedad o asociación civil: 17.00
+d) Cada uno de los actos de disolución, liquidación o cancelación del asiento correspondiente a una sociedad o asociación civil: 17.00
 
-Por la inscripción de instrumentos de representación legal:
+IX. Por la inscripción de instrumentos de representación legal:
 
-Poderes o sustituciones de los mismos, por cada inmueble: 9.00
+a) Poderes o sustituciones de los mismos, por cada inmueble: 9.00
 
-Revocación de poderes, por cada inmueble: 3.50
+b) Revocación de poderes, por cada inmueble: 3.50
 
-Cambio, designación o asignación de algún tipo de representación legal, en cualquier instrumento 9.00
+C) Cambio, designación o asignación de algún tipo de representación legal, en cualquier instrumento 9.00
 
-Por la inscripción de fianzas, contrafianzas u obligaciones solidarias con el fiador: 11.50
+X. Por la inscripción de fianzas, contrafianzas u obligaciones solidarias con el fiador: 11.50
 
-Por la expedición de:
+XI. Por la expedición de:
 
-Certificados de libertad o existencia de gravámenes: 4.50
+a) Certificados de libertad o existencia de gravámenes: 4.50
 
-Certificados de libertad o existencia de gravámenes, con efectos de aviso preventivo: 11.00
+b) Certificados de libertad o existencia de gravámenes, con efectos de aviso preventivo: 11.00
 
-Certificados de libertad o existencia de gravámenes, con efectos de aviso preventivo: 11.50
+c) Certificados de libertad o existencia de gravámenes, con efectos de aviso preventivo: 11.50
 
-Certificados de inexistencia de registro: 2.50
+d) Certificados de inexistencia de registro: 2.50
 
-Constancias de inscripción de propiedad: 7.00
+e) Constancias de inscripción de propiedad: 7.00
 
-Informes y constancias solicitadas por autoridades y organismos no exceptuados por la ley: 8.00
+f) Informes y constancias solicitadas por autoridades y organismos no exceptuados por la ley: 8.00
 
-Certificados de búsqueda de antecedentes registrales: 11.50
+g) Certificados de búsqueda de antecedentes registrales: 11.50
 
-Copias certificadas de documentos registrales o que obren en el archivo: 7.00
+h) Copias certificadas de documentos registrales o que obren en el archivo: 7.00
 
-Copias transcritas: 11.50
+i) Copias transcritas: 11.50
 
-Por el depósito de testamentos ológrafos: 6.00
+XII. Por el depósito de testamentos ológrafos: 6.00
 
-Por la expedición de informes respecto al registro o depósito de testamentos que se rindan a solicitud de jueces o notarios, por cada testador: 12.00
+XIII. Por la expedición de informes respecto al registro o depósito de testamentos que se rindan a solicitud de jueces o notarios, por cada testador: 12.00
 
-Por la cancelación de embargos, hipotecas, cédulas hipotecarias y fianzas: 9.00
+XIV. Por la cancelación de embargos, hipotecas, cédulas hipotecarias y fianzas: 9.00
 
-Por la anotación de los datos de registro en un testimonio notarial adicional: 6.00
+XV. Por la anotación de los datos de registro en un testimonio notarial adicional: 6.00
 
-Por la inscripción de testimonios notariales que rectifiquen o aclaren el registro de otro testimonio: 9.00
+XVI. Por la inscripción de testimonios notariales que rectifiquen o aclaren el registro de otro testimonio: 9.00
 
-Inscripción de rectificación y reposición de inscripciones: 9.00
+XVII. Inscripción de rectificación y reposición de inscripciones: 9.00
 
-Por cada una de las consultas de libros, folio real electrónico, y consultas en internet, que corresponda al total de anotaciones y registros de una sola propiedad: 2.00
+XVIII. Por cada una de las consultas de libros, folio real electrónico, y consultas en internet, que corresponda al total de anotaciones y registros de una sola propiedad: 2.00
 
-Por concepto de certificación de documentos y firmas, distintos de los establecidos en el inciso h), de la fracción XI del presente artículo, se causarán los derechos establecidos en el Capítulo Décimo
+XIX. Por concepto de certificación de documentos y firmas, distintos de los establecidos en el inciso h), de la fracción XI del presente artículo, se causarán los derechos establecidos en el Capítulo Décimo
 
 Séptimo del presente Título;
 
-Por concepto de verificación en campo de un inmueble: 6.00
+XX. Por concepto de verificación en campo de un inmueble: 6.00
 
-Por la inscripción de embargos administrativos, en materia fiscal, laborales o judiciales: 28.50
+XXI. Por la inscripción de embargos administrativos, en materia fiscal, laborales o judiciales: 28.50
 
-Inscripción de servidumbre: 11.50
+XXII. Inscripción de servidumbre: 11.50
 
-Cancelación de servidumbre: 11.50
+XXIII. Cancelación de servidumbre: 11.50
 
-Inscripción de modificación de medidas: 11.50
+XXIV. Inscripción de modificación de medidas: 11.50
 
-Anotación preventiva de demanda: 11.50
+XXV. Anotación preventiva de demanda: 11.50
 
-Cancelación de anotación preventiva: 11.50
+XXVI. Cancelación de anotación preventiva: 11.50
 
-Reversión de propiedad, por inmueble: 11.50
+XXVII. Reversión de propiedad, por inmueble: 11.50
 
-Inscripción de modificación de fideicomiso, por inmueble: 11.50
+XXVIII. Inscripción de modificación de fideicomiso, por inmueble: 11.50
 
-Cancelación de usufructo vitalicio: 11.50
+XXIX. Cancelación de usufructo vitalicio: 11.50
 
-Inscripción de cancelación de litigio: 11.50
+XXX. Inscripción de cancelación de litigio: 11.50
 
 XXXI Inscripción de cancelación de anotación judicial: 11.50
 
-Ratificación de firmas: 11.50
+XXXII. Ratificación de firmas: 11.50
 
-Por la inscripción, anotación, cancelación, expedición de documentos o informes de cualquier otro acto no especificado en este artículo, se cobrará: 11.50
+XXXIII. Por la inscripción, anotación, cancelación, expedición de documentos o informes de cualquier otro acto no especificado en este artículo, se cobrará: 11.50
 
-Por concepto de certificación de documentos y firmas, distintos de los establecidos en el inciso h), de la fracción XI del presente artículo, se causarán los derechos establecidos en el Capítulo Décimo Séptimo del presente Título; 15.00
+XXXIV. Por concepto de certificación de documentos y firmas, distintos de los establecidos en el inciso h), de la fracción XI del presente artículo, se causarán los derechos establecidos en el Capítulo Décimo Séptimo del presente Título; 15.00
 
 ###### Artículo 78.
 
@@ -2370,19 +2370,19 @@ Para el cobro de los derechos que establece el artículo anterior se observarán
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
 
-Cuando se trate de contratos, demandas o resoluciones judiciales o administrativas que se refieran a prestaciones periódicas, se cobrará el importe equivalente a 3.50 UMA;
+I. Cuando se trate de contratos, demandas o resoluciones judiciales o administrativas que se refieran a prestaciones periódicas, se cobrará el importe equivalente a 3.50 UMA;
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
 
-La expedición de copias certificadas pueden solicitarse con carácter de urgente cubriendo además del costo a que se refiere la fracción anterior, el pago de derechos por la cantidad equivalente a 3.50 UMA;
+II. La expedición de copias certificadas pueden solicitarse con carácter de urgente cubriendo además del costo a que se refiere la fracción anterior, el pago de derechos por la cantidad equivalente a 3.50 UMA;
 
-Cuando se trate de la inscripción de testimonios de escrituras públicas que correspondan a los fedatarios públicos domiciliados fuera de la circunscripción territorial del Estado de Morelos, se causará una sobretasa de un 25% sobre la base o tasa determinada;
+III. Cuando se trate de la inscripción de testimonios de escrituras públicas que correspondan a los fedatarios públicos domiciliados fuera de la circunscripción territorial del Estado de Morelos, se causará una sobretasa de un 25% sobre la base o tasa determinada;
 
-Las inscripciones de embargo y certificados de gravámenes solicitados por el Gobierno del Estado a consecuencia del procedimiento administrativo de ejecución derivado de créditos fiscales, causarán los derechos correspondientes pero no se cobrarán previamente, sino al hacer efectivo el crédito fiscal como parte del mismo, y
+IV. Las inscripciones de embargo y certificados de gravámenes solicitados por el Gobierno del Estado a consecuencia del procedimiento administrativo de ejecución derivado de créditos fiscales, causarán los derechos correspondientes pero no se cobrarán previamente, sino al hacer efectivo el crédito fiscal como parte del mismo, y
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2017*
 
-Por la verificación en campo de un inmueble, deberá cubrirse al personal comisionado, por concepto de viáticos y pasajes la cantidad que se determina en la fracción XX del artículo anterior de esta Ley.
+V. Por la verificación en campo de un inmueble, deberá cubrirse al personal comisionado, por concepto de viáticos y pasajes la cantidad que se determina en la fracción XX del artículo anterior de esta Ley.
 
 ###### Artículo 79.
 
@@ -2390,17 +2390,17 @@ Por la verificación en campo de un inmueble, deberá cubrirse al personal comis
 
 No se causarán los derechos ni tendrán aplicación las reglas a las que se refieren los artículos 77 y 78 del presente capítulo en los casos siguientes:
 
-Cuando se trate de inscripciones relativas a transmisión o adquisición de bienes inmuebles o derechos reales en favor de la Federación, el Estado de Morelos o de sus Municipios;
+I. Cuando se trate de inscripciones relativas a transmisión o adquisición de bienes inmuebles o derechos reales en favor de la Federación, el Estado de Morelos o de sus Municipios;
 
-Cuando se trate de inscripciones de títulos que no impliquen transmisión de dominio a particulares, respecto de bienes inmuebles o derechos reales pertenecientes a la Federación, al Gobierno del Estado de Morelos o a sus Municipios;
+II. Cuando se trate de inscripciones de títulos que no impliquen transmisión de dominio a particulares, respecto de bienes inmuebles o derechos reales pertenecientes a la Federación, al Gobierno del Estado de Morelos o a sus Municipios;
 
-Por los informes o certificaciones que soliciten las autoridades competentes tratándose de juicios penales, laborales o de amparo;
+III. Por los informes o certificaciones que soliciten las autoridades competentes tratándose de juicios penales, laborales o de amparo;
 
-Los instrumentos jurídicos, bien sean públicos o privados, que otorguen las instituciones oficiales de cualquier nivel de Gobierno, en tratándose de la enajenación o regularización de vivienda de interés social o popular, y
+IV. Los instrumentos jurídicos, bien sean públicos o privados, que otorguen las instituciones oficiales de cualquier nivel de Gobierno, en tratándose de la enajenación o regularización de vivienda de interés social o popular, y
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2025*
 
-Por la búsqueda de antecedentes registrales, expedición de certificados de libertad o existencia de gravámenes, así como por la inscripción de embargos, solicitados por autoridades estatales con atribuciones en materia de recaudación, fiscalización o defensa del interés de la hacienda pública estatal, así como por la unidad administrativa del Poder Ejecutivo Estatal, que tenga a su cargo el patrimonio inmobiliario estatal.
+V. Por la búsqueda de antecedentes registrales, expedición de certificados de libertad o existencia de gravámenes, así como por la inscripción de embargos, solicitados por autoridades estatales con atribuciones en materia de recaudación, fiscalización o defensa del interés de la hacienda pública estatal, así como por la unidad administrativa del Poder Ejecutivo Estatal, que tenga a su cargo el patrimonio inmobiliario estatal.
 
 ###### Artículo 79 Bis.
 
@@ -2422,67 +2422,67 @@ Los derechos por el Registro Público del Comercio se causarán en los siguiente
 
 Tarifa en UMA
 
-Por la calificación de todo documento que se presente para su inscripción y se niegue ésta por no ser inscribible o cuando se devuelva por resolución judicial o a petición del interesado: 3.50
+I. Por la calificación de todo documento que se presente para su inscripción y se niegue ésta por no ser inscribible o cuando se devuelva por resolución judicial o a petición del interesado: 3.50
 
-Por la inscripción de matrícula:
+II. Por la inscripción de matrícula:
 
-De comerciante individual: 11.50
+A) De comerciante individual: 11.50
 
-De sociedad mercantil: 17.00
+B) De sociedad mercantil: 17.00
 
-Por la inscripción del testimonio de la escritura relativa a la constitución de una sociedad mercantil, o por el registro de testimonios que consignen aumentos de su capital social o por el registro de sociedades que tengan sucursales en esta entidad: 28.50
+III. Por la inscripción del testimonio de la escritura relativa a la constitución de una sociedad mercantil, o por el registro de testimonios que consignen aumentos de su capital social o por el registro de sociedades que tengan sucursales en esta entidad: 28.50
 
-Para la inscripción de las modificaciones a la escritura constitutiva de sociedades mercantiles y venta de acciones, siempre que no se refieran al aumento de su capital social: 11.50
+IV. Para la inscripción de las modificaciones a la escritura constitutiva de sociedades mercantiles y venta de acciones, siempre que no se refieran al aumento de su capital social: 11.50
 
-Por la inscripción de actas de asamblea de sociedades mercantiles: 11.50
+V. Por la inscripción de actas de asamblea de sociedades mercantiles: 11.50
 
-Por el depósito de programas a que se refiere el artículo 92 de la Ley General de Sociedades Mercantiles: 11.50
+VI. Por el depósito de programas a que se refiere el artículo 92 de la Ley General de Sociedades Mercantiles: 11.50
 
-Por la inscripción del acta de emisión de bonos u obligaciones de sociedades anónimas: 11.50
+VII. Por la inscripción del acta de emisión de bonos u obligaciones de sociedades anónimas: 11.50
 
-Por la inscripción de la disolución de sociedades mercantiles: 28.50
+VIII. Por la inscripción de la disolución de sociedades mercantiles: 28.50
 
-Por la inscripción de la liquidación de sociedades mercantiles: 17.00
+IX. Por la inscripción de la liquidación de sociedades mercantiles: 17.00
 
-Cuando las operaciones a que se refieren las dos fracciones que anteceden se realicen en un solo acto, su inscripción causará: 22.50
+X. Cuando las operaciones a que se refieren las dos fracciones que anteceden se realicen en un solo acto, su inscripción causará: 22.50
 
-Por la cancelación del registro del contrato de sociedad mercantil: 17.00
+XI. Por la cancelación del registro del contrato de sociedad mercantil: 17.00
 
-Por la inscripción de:
+XII. Por la inscripción de:
 
-Poderes o sustituciones de los mismos, por cada apoderado: 17.00
+A) Poderes o sustituciones de los mismos, por cada apoderado: 17.00
 
-Revocación de poderes, por cada una: 17.00
+B) Revocación de poderes, por cada una: 17.00
 
-Por otorgamiento de poderes a gerentes o administradores de sociedades mercantiles en las escrituras constitutivas o en sus modificaciones, por cada poder o apoderado: 17.00
+XIII. Por otorgamiento de poderes a gerentes o administradores de sociedades mercantiles en las escrituras constitutivas o en sus modificaciones, por cada poder o apoderado: 17.00
 
-Por la inscripción relativa a habilitación de edad y licencia para ejercer el comercio, la revocación de unos y otros y las escrituras a que se refieren el Código de Comercio: 17.00
+XIV. Por la inscripción relativa a habilitación de edad y licencia para ejercer el comercio, la revocación de unos y otros y las escrituras a que se refieren el Código de Comercio: 17.00
 
-Para contratos de corresponsalía mercantil:
+XV. Para contratos de corresponsalía mercantil:
 
-Por su inscripción: 17.00
+A) Por su inscripción: 17.00
 
-Por su cancelación: 11.50
+B) Por su cancelación: 11.50
 
-Para contratos de crédito refaccionario o de habilitación o avío, celebrados por instituciones de crédito, seguros o de fianzas:
+XVI. Para contratos de crédito refaccionario o de habilitación o avío, celebrados por instituciones de crédito, seguros o de fianzas:
 
-Por su inscripción: 53.00
+A) Por su inscripción: 53.00
 
-Por su cancelación: 6.00
+B) Por su cancelación: 6.00
 
-Por la inscripción de resoluciones judiciales que declaren la suspensión de pagos, quiebra, o admita una liquidación: 11.50
+XVII. Por la inscripción de resoluciones judiciales que declaren la suspensión de pagos, quiebra, o admita una liquidación: 11.50
 
-Por la inscripción de hipotecas industriales otorgadas en garantía a instituciones de crédito o a las organizaciones auxiliares de crédito: 106.00
+XVIII. Por la inscripción de hipotecas industriales otorgadas en garantía a instituciones de crédito o a las organizaciones auxiliares de crédito: 106.00
 
-Por la inscripción de la fusión de sociedades mercantiles: 28.50
+XIX. Por la inscripción de la fusión de sociedades mercantiles: 28.50
 
-La consulta a los libros del registro público de comercio, dentro del horario autorizado y por medio de internet, causará: 1.50
+XX. La consulta a los libros del registro público de comercio, dentro del horario autorizado y por medio de internet, causará: 1.50
 
-Inscripción de corredor público: 11.50
+XXI. Inscripción de corredor público: 11.50
 
-Inscripción de nombramiento y cancelación de interventor: 11.50
+XXII. Inscripción de nombramiento y cancelación de interventor: 11.50
 
-Por concepto de certificación de documentos y firmas se causarán los derechos establecidos en el Capítulo Décimo
+XXIII. Por concepto de certificación de documentos y firmas se causarán los derechos establecidos en el Capítulo Décimo
 
 Séptimo del presente Título.
 
@@ -2494,19 +2494,19 @@ TARIFA
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2015*
 
-Si un mismo Título origina dos o más inscripciones, los derechos se causarán por cada una de ellas, cotizándose separadamente; por tanto, para los pagos de estos derechos, se expedirán tantas boletas o recibos como inscripciones se hagan.
+I. Si un mismo Título origina dos o más inscripciones, los derechos se causarán por cada una de ellas, cotizándose separadamente; por tanto, para los pagos de estos derechos, se expedirán tantas boletas o recibos como inscripciones se hagan.
 
 Se exceptúan de esa disposición las inscripciones relativas a operaciones que se deriven de la constitución o disolución de una sociedad mercantil en que sólo se cobrarán derechos por la inscripción que se haga en la sección de comercio.
 
-En los contratos mercantiles en los que medie condición suspensiva, resolutoria, reserva de propiedad o cualquier otra modalidad que haya de dar lugar a una inscripción complementaria para su perfeccionamiento, pagarán el 75% de lo que corresponda, de acuerdo con el artículo anterior y al practicarse la inscripción complementaria el 25% restante;
+II. En los contratos mercantiles en los que medie condición suspensiva, resolutoria, reserva de propiedad o cualquier otra modalidad que haya de dar lugar a una inscripción complementaria para su perfeccionamiento, pagarán el 75% de lo que corresponda, de acuerdo con el artículo anterior y al practicarse la inscripción complementaria el 25% restante;
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
 
-En los contratos que contengan prestaciones periódicas, se cobrará con base en la suma de éstas, si se puede determinar exactamente su cuantía; en caso contrario, por lo que resulte al hacer el cálculo por un año; en caso de que no pueda computarse, se cobrará una cantidad equivalente a 17 UMA;
+III. En los contratos que contengan prestaciones periódicas, se cobrará con base en la suma de éstas, si se puede determinar exactamente su cuantía; en caso contrario, por lo que resulte al hacer el cálculo por un año; en caso de que no pueda computarse, se cobrará una cantidad equivalente a 17 UMA;
 
-En los casos no previstos expresamente, los derechos por servicios que se presten en el Registro Público del Comercio, se causarán por asimilación en los términos de las fracciones relativas a casos con los que guarde semejanza con el del Registro Público de la Propiedad; y
+IV. En los casos no previstos expresamente, los derechos por servicios que se presten en el Registro Público del Comercio, se causarán por asimilación en los términos de las fracciones relativas a casos con los que guarde semejanza con el del Registro Público de la Propiedad; y
 
-Están exentos del pago de los derechos que establece este Capítulo: la Federación, el Gobierno del Estado y sus Municipios, siempre que hayan sido parte en la operación de que se trate.
+V. Están exentos del pago de los derechos que establece este Capítulo: la Federación, el Gobierno del Estado y sus Municipios, siempre que hayan sido parte en la operación de que se trate.
 
 ###### Artículo 81 Bis.
 
@@ -2524,43 +2524,43 @@ Los servicios que se presenten en materia de archivo y notariales causarán dere
 
 Tarifa en UMA
 
-Examen para aspirante a notario: 22.50
+I. Examen para aspirante a notario: 22.50
 
-Examen para notario: 56.50
+II. Examen para notario: 56.50
 
-Registro de la constancia de aspirante a notario: 56.50
+III. Registro de la constancia de aspirante a notario: 56.50
 
-Registro de la patente de notario: 225.00
+IV. Registro de la patente de notario: 225.00
 
-Registro del sello y firma del notario: 56.50
+V. Registro del sello y firma del notario: 56.50
 
-Por la autorización de los libros de protocolo: 52.00
+VI. Por la autorización de los libros de protocolo: 52.00
 
-Por la certificación de la razón de cierre de los libros de protocolo: 52.00
+VII. Por la certificación de la razón de cierre de los libros de protocolo: 52.00
 
-Por convenios:
+VIII. Por convenios:
 
-De suplencia: 56.50
+a) De suplencia: 56.50
 
-De asociación: 22.50
+b) De asociación: 22.50
 
-Por la búsqueda o informe de:
+IX. Por la búsqueda o informe de:
 
-Documento o instrumento precisando la fecha: 4.50
+a) Documento o instrumento precisando la fecha: 4.50
 
-Documento o instrumento de fecha no precisada, por cada año que comprenda la búsqueda: 7.00
+b) Documento o instrumento de fecha no precisada, por cada año que comprenda la búsqueda: 7.00
 
 Si éste se proporciona por oficio, se agregará a la tarifa la cantidad de: 1.50
 
-Por el informe sobre la existencia o inexistencia de testamento: 11.50
+X. Por el informe sobre la existencia o inexistencia de testamento: 11.50
 
-Por la expedición de testimonios:
+XI. Por la expedición de testimonios:
 
-Por la autorización de documentos: 3.50
+a) Por la autorización de documentos: 3.50
 
-Por cada hoja o fracción que exceda de la mitad: 1.50
+b) Por cada hoja o fracción que exceda de la mitad: 1.50
 
-Por concepto de certificación de documentos y firmas se causarán los derechos establecidos en el Capítulo Décimo Séptimo del presente Título.
+XII. Por concepto de certificación de documentos y firmas se causarán los derechos establecidos en el Capítulo Décimo Séptimo del presente Título.
 
 #### Capítulo CUARTO · SERVICIOS DE LA DIRECCIÓN GENERAL DEL REGISTRO CIVIL
 
@@ -2572,25 +2572,25 @@ Los servicios que preste la Dirección General del Registro Civil causarán dere
 
 Tarifa en UMA
 
-Por registro de nacimientos:
+I. Por registro de nacimientos:
 
-El registro de nacimiento dentro de las oficinas del Registro Civil y la expedición de la primera copia certificada del acta de registro de nacimiento: EXENTO
+A) El registro de nacimiento dentro de las oficinas del Registro Civil y la expedición de la primera copia certificada del acta de registro de nacimiento: EXENTO
 
-Fuera de las oficinas del registro civil: 10.00
+B) Fuera de las oficinas del registro civil: 10.00
 
-Por el registro de admisión o reconocimiento de hijos: 3.00
+II. Por el registro de admisión o reconocimiento de hijos: 3.00
 
-Por el registro de sentencias de adopciones: 6.50
+III. Por el registro de sentencias de adopciones: 6.50
 
 *REFORMADA [N. DE E. CON SUS INCISOS Y NUMERALES], P.O. 25 DE MARZO DE 2019*
 
-Matrimonios:
+IV. Matrimonios:
 
-En las oficinas del Registro
+A) En las oficinas del Registro
 
 Civil, en días hábiles y dentro del horario autorizado: 15.00
 
-Fuera de las oficinas del registro civil:
+B) Fuera de las oficinas del registro civil:
 
 1\. En días hábiles: 45.00
 
@@ -2602,61 +2602,61 @@ En las hipótesis contempladas en el inciso B) de la presente fracción, por cad
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2017*
 
-Anotación marginal por orden judicial: 7.79
+V. Anotación marginal por orden judicial: 7.79
 
 *REFORMADA, P.O. 25 DE MARZO DE 2019*
 
-Aclaración o rectificación de actas: 2.50
+VI. Aclaración o rectificación de actas: 2.50
 
-Constancia de inexistencia de registros: 2.00
+VII. Constancia de inexistencia de registros: 2.00
 
-Inserciones:
+VIII. Inserciones:
 
-En actas de matrimonio: 7.00
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2017*
-
-En actas de nacimiento: 6.00
+A) En actas de matrimonio: 7.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2017*
 
-En actas de defunción: 6.00
+B) En actas de nacimiento: 6.00
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2017*
 
-En otro tipo de actas: 6.00
+C) En actas de defunción: 6.00
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2017*
+
+D) En otro tipo de actas: 6.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2017*
 
-Búsqueda de:
+IX. Búsqueda de:
 
-Registro de nacimiento: 2.32
+A) Registro de nacimiento: 2.32
 
-Registro de matrimonios: 2.32
+B) Registro de matrimonios: 2.32
 
-Registro de defunciones: 2.18
+C) Registro de defunciones: 2.18
 
-Otro no especificado: 2.51
+D) Otro no especificado: 2.51
 
 *REFORMADA [N. DE E. CON SUS INCISOS], P.O. 25 DE MARZO DE 2019*
 
-Copia certificada de actas del estado de Morelos y de otras entidades del país:
+X. Copia certificada de actas del estado de Morelos y de otras entidades del país:
 
-Expedición en las oficinas del Registro Civil 1.00
+A) Expedición en las oficinas del Registro Civil 1.00
 
-Emisión en línea (por internet) 1.00
+B) Emisión en línea (por internet) 1.00
 
-Distribución de formatos a oficialías municipales del registro civil:
+XI. Distribución de formatos a oficialías municipales del registro civil:
 
-De registro, por hoja: 0.25
+A) De registro, por hoja: 0.25
 
-Para certificación, por hoja: 0.25
+B) Para certificación, por hoja: 0.25
 
-Por servicios de trámite y resolución de divorcio administrativo: 56.50
+XII. Por servicios de trámite y resolución de divorcio administrativo: 56.50
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2017*
 
-Copia certificada del registro en el libro: 2.26 y firmas se causarán los derechos establecidos en el
+XIII. Copia certificada del registro en el libro: 2.26 y firmas se causarán los derechos establecidos en el
 
 #### Capítulo décimo séptimo · del presente título.
 
@@ -2680,11 +2680,11 @@ Tarifa en UMA
 
 *REFORMADA [N. DE E. CON SUS INCISOS Y NUMERALES], P.O. 25 DE MARZO DE 2019*
 
-Registro en el padrón vehicular estatal.
+I. Registro en el padrón vehicular estatal.
 
 *REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 31 DE DICIEMBRE DE 2020*
 
-Servicio particular, con expedición de placas metálicas, tarjeta de circulación, engomado y holograma:
+A) Servicio particular, con expedición de placas metálicas, tarjeta de circulación, engomado y holograma:
 
 1\. Autos: 11.00
 
@@ -2700,7 +2700,7 @@ Servicio particular, con expedición de placas metálicas, tarjeta de circulaci�
 
 7\. Auto antiguo: 13.00
 
-Servicio público, con expedición de placas, tarjeta de circulación, engomado y holograma:
+B) Servicio público, con expedición de placas, tarjeta de circulación, engomado y holograma:
 
 1\. Transporte de pasajeros sin itinerario fijo: 14.50
 
@@ -2710,7 +2710,7 @@ Servicio público, con expedición de placas, tarjeta de circulación, engomado 
 
 4\. Por sustitución o reposición de placas para todo el servicio de transporte público: 14.50
 
-Servicio público, con expedición de tarjeta de circulación y holograma:
+C) Servicio público, con expedición de tarjeta de circulación y holograma:
 
 1\. Transporte de pasajeros sin itinerario fijo: 6.00
 
@@ -2718,11 +2718,11 @@ Servicio público, con expedición de tarjeta de circulación y holograma:
 
 3\. Carga en general: 6.00
 
-Refrendo anual de los derechos de control vehicular, con expedición de tarjeta de circulación y holograma:
+II. Refrendo anual de los derechos de control vehicular, con expedición de tarjeta de circulación y holograma:
 
 *REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 31 DE DICIEMBRE DE 2020*
 
-Servicio particular:
+A) Servicio particular:
 
 1\. Autos: 7.50
 
@@ -2738,7 +2738,7 @@ Servicio particular:
 
 7\. Auto antiguo: 6.50
 
-Servicio público:
+B) Servicio público:
 
 1\. Transporte de pasajeros sin itinerario fijo: 6.50
 
@@ -2746,11 +2746,11 @@ Servicio público:
 
 3\. Carga en general: 6.50
 
-Servicio de control vehicular para circular sin placas, tarjeta de circulación y engomado, otros servicios:
+III. Servicio de control vehicular para circular sin placas, tarjeta de circulación y engomado, otros servicios:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 25 DE MARZO DE 2019*
 
-Expedición de permisos provisionales para circular sin placas, tarjeta de circulación y engomado, para el servicio particular:
+A) Expedición de permisos provisionales para circular sin placas, tarjeta de circulación y engomado, para el servicio particular:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2017*
 
@@ -2764,23 +2764,23 @@ Expedición de permisos provisionales para circular sin placas, tarjeta de circu
 
 3\. Para camión o automóvil por tres días: 1.00
 
-Expedición de Tarjeta de Circulación y Holograma por cambio de propietario de servicio particular: 4.00
+B) Expedición de Tarjeta de Circulación y Holograma por cambio de propietario de servicio particular: 4.00
 
-Reexpedición de Tarjeta de Circulación y Holograma de servicio particular: 4.00
+C) Reexpedición de Tarjeta de Circulación y Holograma de servicio particular: 4.00
 
 *REFORMADO, P.O. 22 DE DICIEMBRE DE 2025*
 
-Certificaciones de documentos para circular y expedición de constancias: 2.00
+D) Certificaciones de documentos para circular y expedición de constancias: 2.00
 
-Baja de registro en el padrón vehicular estatal de servicio particular: 2.00
+E) Baja de registro en el padrón vehicular estatal de servicio particular: 2.00
 
-Servicio de trámite de baja de registro en padrones vehiculares de otras entidades federativas: 4.50
+F) Servicio de trámite de baja de registro en padrones vehiculares de otras entidades federativas: 4.50
 
-Expedición o refrendo de gafete de operador del servicio público: 1.00
+G). Expedición o refrendo de gafete de operador del servicio público: 1.00
 
 *REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 25 DE MARZO DE 2019*
 
-Expedición de permisos provisionales para circular sin placas y engomado, para el servicio público:
+H) Expedición de permisos provisionales para circular sin placas y engomado, para el servicio público:
 
 1\. Permiso o autorización para circular, transporte público con itinerario fijo: 4.00
 
@@ -2788,21 +2788,21 @@ Expedición de permisos provisionales para circular sin placas y engomado, para 
 
 3\. Permiso o autorización para circular, transporte público de carga: 4.00
 
-Sustitución de vehículo de servicio público con expedición de tarjeta de circulación y holograma: 3.00
+I) Sustitución de vehículo de servicio público con expedición de tarjeta de circulación y holograma: 3.00
 
-Baja de registro de servicio público de transporte: 2.00
+J) Baja de registro de servicio público de transporte: 2.00
 
 *ADICIONADO, P.O. 16 DE JULIO DE 2017*
 
-Revisión y validación de documentos que acrediten la propiedad de vehículos automotores nuevos, adquiridos en agencias automotrices ubicadas fuera del territorio del estado de Morelos: 10.25
+K) Revisión y validación de documentos que acrediten la propiedad de vehículos automotores nuevos, adquiridos en agencias automotrices ubicadas fuera del territorio del estado de Morelos: 10.25
 
 *ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
 
-Permisos para adaptaciones y conversiones del transporte público: 2.00
+L) Permisos para adaptaciones y conversiones del transporte público: 2.00
 
-Concesiones del servicio público de transporte y su renovación:
+IV. Concesiones del servicio público de transporte y su renovación:
 
-Expedición de concesión del servicio público de transporte, por un período de 10 años:
+A) Expedición de concesión del servicio público de transporte, por un período de 10 años:
 
 1\. Servicio público de transporte de pasajeros con itinerario fijo: 423.50
 
@@ -2810,7 +2810,7 @@ Expedición de concesión del servicio público de transporte, por un período d
 
 3\. Servicio público de carga: 212.00
 
-Renovación de la concesión del servicio público de transporte, por un periodo de 10 años:
+B) Renovación de la concesión del servicio público de transporte, por un periodo de 10 años:
 
 1\. Servicio público de transporte de pasajeros con itinerario fijo: 74.00
 
@@ -2818,9 +2818,9 @@ Renovación de la concesión del servicio público de transporte, por un periodo
 
 3\. Servicio público de carga: 37.00
 
-Tarjetones para el servicio público de transporte:
+V. Tarjetones para el servicio público de transporte:
 
-Expedición de tarjetón para vehículos de servicio público de transporte:
+A) Expedición de tarjetón para vehículos de servicio público de transporte:
 
 1\. Servicio público de transporte de pasajeros con itinerario fijo: 4.50
 
@@ -2828,7 +2828,7 @@ Expedición de tarjetón para vehículos de servicio público de transporte:
 
 3\. Servicio público de carga: 4.50
 
-Canje anual de tarjetón:
+B) Canje anual de tarjetón:
 
 1\. Servicio público de transporte de pasajeros con itinerario fijo: 4.00
 
@@ -2836,33 +2836,33 @@ Canje anual de tarjetón:
 
 3\. Servicio público de carga: 4.00
 
-Reposición de tarjetón: 4.00
+C) Reposición de tarjetón: 4.00
 
-Cesiones de derechos:
+VI. Cesiones de derechos:
 
-Servicio público de transporte de pasajeros con itinerario fijo: 74.00
+A) Servicio público de transporte de pasajeros con itinerario fijo: 74.00
 
-Servicio público de transporte de pasajeros sin itinerario fijo: 62.00
+B) Servicio público de transporte de pasajeros sin itinerario fijo: 62.00
 
-Servicio público de carga: 37.00
+C) Servicio público de carga: 37.00
 
-Servicio de control vehicular anual para terminales del servicio público:
+VII. Servicio de control vehicular anual para terminales del servicio público:
 
-Expedición de autorización para terminales de línea a transporte de servicio público de pasajeros: 26.50
+A) Expedición de autorización para terminales de línea a transporte de servicio público de pasajeros: 26.50
 
-Expedición de autorización para terminales de línea a transporte de servicio público de carga: 26.50
+B) Expedición de autorización para terminales de línea a transporte de servicio público de carga: 26.50
 
-Servicio de control vehicular por autorización de ruta y de unidades por cada ruta:
+VIII. Servicio de control vehicular por autorización de ruta y de unidades por cada ruta:
 
-Servicio de control vehicular por autorización de ruta para transporte público de pasajeros con itinerario fijo: 35.50
+A) Servicio de control vehicular por autorización de ruta para transporte público de pasajeros con itinerario fijo: 35.50
 
-Servicio de control vehicular por autorización de unidades de transporte público de pasajeros con itinerario fijo en cada ruta, por cada unidad vehicular: 9.00
+B) Servicio de control vehicular por autorización de unidades de transporte público de pasajeros con itinerario fijo en cada ruta, por cada unidad vehicular: 9.00
 
-Depósito y arrastre de vehículos:
+IX. Depósito y arrastre de vehículos:
 
 *REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 25 DE MARZO DE 2019*
 
-Protección y control de vehículos en depósito, pensión diaria:
+A) Protección y control de vehículos en depósito, pensión diaria:
 
 1\. Auto o Taxi 1.62
 
@@ -2872,41 +2872,41 @@ Protección y control de vehículos en depósito, pensión diaria:
 
 4\. Camión 3.35
 
-Por arrastre de grúas de un resguardo de vehículos a otro: 1.50
+B) Por arrastre de grúas de un resguardo de vehículos a otro: 1.50
 
 *REFORMADO, P.O. 25 DE MARZO DE 2019*
 
-Por arrastre de grúas en la vía pública en el municipio de Cuernavaca, Morelos: 8.70
+C) Por arrastre de grúas en la vía pública en el municipio de Cuernavaca, Morelos: 8.70
 
-Por arrastre de grúas en la vía pública, fuera del municipio de Cuernavaca, Morelos, se cobrará lo señalado en el inciso anterior de esta fracción, adicionando por cada kilómetro de arrastre la cantidad de: 0.50
+D) Por arrastre de grúas en la vía pública, fuera del municipio de Cuernavaca, Morelos, se cobrará lo señalado en el inciso anterior de esta fracción, adicionando por cada kilómetro de arrastre la cantidad de: 0.50
 
 *REFORMADO, P.O. 25 DE MARZO DE 2019*
 
-Inventario o resguardo de vehículos: 2.70
+E) Inventario o resguardo de vehículos: 2.70
 
-Certificación de revista mecánica para unidades vehiculares del servicio público, con expedición de holograma: 2.00
+X. Certificación de revista mecánica para unidades vehiculares del servicio público, con expedición de holograma: 2.00
 
-Permiso para publicidad:
+XI. Permiso para publicidad:
 
-En transporte público con itinerario fijo por mes, en la parte trasera de la unidad, sin obstruir la visibilidad: 2.00
+A) En transporte público con itinerario fijo por mes, en la parte trasera de la unidad, sin obstruir la visibilidad: 2.00
 
-En transporte público con itinerario fijo por mes, en las partes laterales de la unidad, sin obstruir la identificación cromática ni la visibilidad: 3.00
+B) En transporte público con itinerario fijo por mes, en las partes laterales de la unidad, sin obstruir la identificación cromática ni la visibilidad: 3.00
 
-En transporte público con itinerario fijo por mes,
+C) En transporte público con itinerario fijo por mes,
 
 En la partes trasera y laterales de la unidad, sin obstruir la identificación cromática ni la visibilidad: 4.50
 
-En transporte público sin itinerario fijo por mes: 1.00
+D) En transporte público sin itinerario fijo por mes: 1.00
 
 *REFORMADA, P.O. 25 DE MARZO DE 2019*
 
-Registro anual de apoderado legal para trámites de servicio público de transporte: 9.00
+XII. Registro anual de apoderado legal para trámites de servicio público de transporte: 9.00
 
 *REFORMADA [N. DE E. CON SUS INCISOS Y NUMERALES], P.O. 25 DE MARZO DE 2019*
 
-Expedición de licencias para manejar vehículos:
+XIII. Expedición de licencias para manejar vehículos:
 
-Con vigencia de un año:
+A) Con vigencia de un año:
 
 1\. Chofer: 6.90
 
@@ -2928,7 +2928,7 @@ Licencia) y para quienes no cuenten con antecedentes de Licencias expedidas por 
 
 Movilidad y Transporte: 3.60
 
-Con vigencia de tres años:
+B) Con vigencia de tres años:
 
 1\. Chofer: 8.40
 
@@ -2936,7 +2936,7 @@ Con vigencia de tres años:
 
 3\. Motociclista: 5.40
 
-Con vigencia de cinco años:
+C) Con vigencia de cinco años:
 
 1\. Chofer: 9.90
 
@@ -2944,13 +2944,13 @@ Con vigencia de cinco años:
 
 3\. Motociclista: 6.90
 
-Expedición de certificación para operar vehículos del servicio de transporte público:
+D) Expedición de certificación para operar vehículos del servicio de transporte público:
 
 1\. Con vigencia de tres años: 11.90
 
 2\. Con vigencia de cinco años: 15.40
 
-Expedición de permiso provisional para menores de 18 años:
+E) Expedición de permiso provisional para menores de 18 años:
 
 1\. Automovilista: 5.90
 
@@ -2958,7 +2958,7 @@ Expedición de permiso provisional para menores de 18 años:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 22 DE DICIEMBRE DE 2025*
 
-Reposición de licencia con vigencia determinada para manejar vehículos:
+F) Reposición de licencia con vigencia determinada para manejar vehículos:
 
 1\. Chofer: 3.40
 
@@ -2970,13 +2970,13 @@ Reposición de licencia con vigencia determinada para manejar vehículos:
 
 *ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
 
-Reposición de Licencia permanente de automovilista para manejar vehículos particulares: 8.50
+G) Reposición de Licencia permanente de automovilista para manejar vehículos particulares: 8.50
 
 *ADICIONADA [N. DE E. CON SUS INCISOS Y NUMERALES], P.O. 17 DE NOVIEMBRE DE 2022*
 
 XIV Licencia Digital
 
-Con vigencia de tres años:
+A) Con vigencia de tres años:
 
 1 Chofer 8.40
 
@@ -2984,7 +2984,7 @@ Con vigencia de tres años:
 
 3 Motociclista 5.40
 
-Con vigencia de cinco años:
+B) Con vigencia de cinco años:
 
 1 Chofer 9.90
 
@@ -3024,33 +3024,33 @@ N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRA
 
 Las personas físicas o morales, propietarias o poseedoras de vehículos automotores en circulación registrados en el Estado de Morelos, y las solicitantes de los servicios a que se refiere este capítulo tienen las siguientes obligaciones:
 
-Solicitar la inscripción del vehículo automotor de que se trate en el padrón estatal vehicular, dentro de los treinta días naturales siguientes de su adquisición; en el caso de vehículos recuperados o rehabilitados que se hayan acreditado como robados o siniestrados, los propietarios o poseedores contarán con un plazo de treinta días naturales posteriores a la fecha de recuperación o rehabilitación para solicitar la inscripción al padrón estatal vehicular, previo pago de los derechos por servicios de control vehicular que corresponda.
+I. Solicitar la inscripción del vehículo automotor de que se trate en el padrón estatal vehicular, dentro de los treinta días naturales siguientes de su adquisición; en el caso de vehículos recuperados o rehabilitados que se hayan acreditado como robados o siniestrados, los propietarios o poseedores contarán con un plazo de treinta días naturales posteriores a la fecha de recuperación o rehabilitación para solicitar la inscripción al padrón estatal vehicular, previo pago de los derechos por servicios de control vehicular que corresponda.
 
 *REFORMADA, P.O. 17 DE NOVIEMBRE DE 2022*
 
-Solicitar la baja del padrón estatal vehicular:
+II. Solicitar la baja del padrón estatal vehicular:
 
-Previo a los actos de enajenación y/o traslado a otra entidad federativa; y,
+a) Previo a los actos de enajenación y/o traslado a otra entidad federativa; y,
 
-Dentro de los quince días naturales siguientes al que se den los supuestos de robo o siniestro.
+b) Dentro de los quince días naturales siguientes al que se den los supuestos de robo o siniestro.
 
 *REFORMADA, P.O. 24 DE DICIEMBRE DE 2014*
 
-En caso de enajenación de vehículos, los nuevos propietarios o poseedores de los mismos, deberán solicitar la alta en el Padrón Estatal Vehicular dentro de los treinta días naturales siguientes a la fecha en que se realizó el trámite de baja del mismo.
+III. En caso de enajenación de vehículos, los nuevos propietarios o poseedores de los mismos, deberán solicitar la alta en el Padrón Estatal Vehicular dentro de los treinta días naturales siguientes a la fecha en que se realizó el trámite de baja del mismo.
 
-Son responsables solidarios en los trámites de baja del padrón estatal vehicular, los adquirentes de los vehículos por los que no se haya realizado dicho trámite.
+IV. Son responsables solidarios en los trámites de baja del padrón estatal vehicular, los adquirentes de los vehículos por los que no se haya realizado dicho trámite.
 
-Las personas físicas o morales que adquieran vehículos nuevos o usados y que no cuenten con placas metálicas de circulación expedidas por el Gobierno del Estado de Morelos, deberán solicitar la inscripción al padrón vehicular estatal y realizar el pago de los derechos por servicios de control vehicular correspondientes, dentro de los treinta días naturales siguientes a la fecha de su adquisición
+V. Las personas físicas o morales que adquieran vehículos nuevos o usados y que no cuenten con placas metálicas de circulación expedidas por el Gobierno del Estado de Morelos, deberán solicitar la inscripción al padrón vehicular estatal y realizar el pago de los derechos por servicios de control vehicular correspondientes, dentro de los treinta días naturales siguientes a la fecha de su adquisición
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2015*
 
-Acreditar la inscripción de la unidad vehicular de que se trate, en los términos de la Ley de Registro Público Vehicular y su Reglamento, mediante la exhibición de la constancia de inscripción correspondiente, previo a la solicitud de alta, expedición de placas metálicas de circulación, calcomanías, cambio de propietario, tarjeta de circulación, pago de contribuciones, gravámenes, permisos y autorizaciones de transporte público de pasajeros y de carga, expedición de concesiones del servicio público de pasajeros y de carga y sus refrendos. En caso de no comprobarse dicha inscripción, la autoridad competente no dará trámite a ninguna solicitud de las mencionadas en esta fracción, y
+VI. Acreditar la inscripción de la unidad vehicular de que se trate, en los términos de la Ley de Registro Público Vehicular y su Reglamento, mediante la exhibición de la constancia de inscripción correspondiente, previo a la solicitud de alta, expedición de placas metálicas de circulación, calcomanías, cambio de propietario, tarjeta de circulación, pago de contribuciones, gravámenes, permisos y autorizaciones de transporte público de pasajeros y de carga, expedición de concesiones del servicio público de pasajeros y de carga y sus refrendos. En caso de no comprobarse dicha inscripción, la autoridad competente no dará trámite a ninguna solicitud de las mencionadas en esta fracción, y
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE TRANSITORIO SÉPTIMO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2012*
 
-Son responsable solidarios, los servidores públicos que sin cerciorarse de la inscripción en el Registro Público Vehicular, tramiten algunas de las solicitudes mencionadas en la fracción anterior.
+VII. Son responsable solidarios, los servidores públicos que sin cerciorarse de la inscripción en el Registro Público Vehicular, tramiten algunas de las solicitudes mencionadas en la fracción anterior.
 
 ###### Artículo 84 BIS-2.
 
@@ -3070,19 +3070,19 @@ No obstante lo dispuesto por el artículo 84 BIS, en el ejercicio en que corresp
 
 Las personas víctimas u ofendidas de los delitos establecidos en el artículo 176-BIS del Código Penal para el Estado de Morelos, que hayan denunciado dentro del término de 72 horas después de ocurrido el hecho o se haya tenido conocimiento del mismo, salvo casos de fuerza mayor debidamente acreditados, no pagarán el derecho por concepto de refrendo anual de los derechos de control vehicular, con expedición de tarjeta de circulación y holograma en los siguientes casos:
 
-Cuando hayan sido recuperados en condiciones de desvalijamiento y pérdida total;
+I. Cuando hayan sido recuperados en condiciones de desvalijamiento y pérdida total;
 
-Al haberse recuperado y entregado a la víctima propietaria del vehículo después de transcurridos tres meses de su denuncia, o
+II. Al haberse recuperado y entregado a la víctima propietaria del vehículo después de transcurridos tres meses de su denuncia, o
 
-Si el vehículo no ha sido recuperado en un periodo superior a 6 meses desde la fecha de la denuncia, o bien si el Ministerio Público determina la imposibilidad de su localización, antes de ese plazo.
+III. Si el vehículo no ha sido recuperado en un periodo superior a 6 meses desde la fecha de la denuncia, o bien si el Ministerio Público determina la imposibilidad de su localización, antes de ese plazo.
 
 ###### Artículo 84 BIS-5.
 
 Las personas víctimas u ofendidas de los delitos establecidos en el artículo 176-BIS del Código Penal para el Estado de Morelos, y se haya denunciado dentro del término de 72 horas después de ocurrido el hecho o se haya tenido conocimiento del mismo, salvo casos de fuerza mayor debidamente acreditados, no pagarán por los derechos por concepto de servicios prestados por la Coordinación General de Movilidad y Transporte consistentes en reexpedición de tarjeta de circulación de automóviles y camiones y por la expedición de baja de registro en el Padrón Vehicular estatal de servicio particular, en los siguientes casos:
 
-Cuando hayan sido recuperados en condiciones de desvalijamiento y pérdida total, o
+I. Cuando hayan sido recuperados en condiciones de desvalijamiento y pérdida total, o
 
-Si el vehículo no ha sido recuperado en un periodo superior a seis meses desde la fecha de la denuncia, o bien si el Ministerio Público determina la imposibilidad de su localización antes de ese plazo.
+II. Si el vehículo no ha sido recuperado en un periodo superior a seis meses desde la fecha de la denuncia, o bien si el Ministerio Público determina la imposibilidad de su localización antes de ese plazo.
 
 #### Capítulo SEXTO · SERVICIOS RELACIONADOS CON EL DESARROLLO SUSTENTABLE
 
@@ -3096,13 +3096,13 @@ Tarifa en UMA
 
 *REFORMADA [N. DE E. CON SUS INCISOS Y NUMERALES], P.O. 25 DE MARZO DE 2019*
 
-En materia de calidad del aire:
+I. En materia de calidad del aire:
 
-Fuentes fijas:
+A) Fuentes fijas:
 
 1\. Combustión a cielo abierto, por cada evento a realizar se pagará: 7.00
 
-Fuentes móviles:
+B) Fuentes móviles:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
@@ -3144,15 +3144,15 @@ Auxiliar Operativo y Técnico de Impresión: 9.00
 
 7 Multa por circular sin contar con la verificación Mínima Máxima vehicular obligatoria vigente o ser ostensiblemente contaminante. 20 25
 
-En materia de impacto ambiental:
+II. En materia de impacto ambiental:
 
-Dictamen de sujeción al procedimiento de evaluación del impacto ambiental: 4.50
+A) Dictamen de sujeción al procedimiento de evaluación del impacto ambiental: 4.50
 
-Por evaluación y autorización de informe preventivo: 112.50
+B) Por evaluación y autorización de informe preventivo: 112.50
 
 *REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 25 DE MARZO DE 2019*
 
-Por evaluación de la manifestación de impacto ambiental modalidad general:
+C) Por evaluación de la manifestación de impacto ambiental modalidad general:
 
 1\. Considerando proyectos industriales en una superficie menor a 500 m2: 185.00
 
@@ -3196,7 +3196,7 @@ Por evaluación de la manifestación de impacto ambiental modalidad general:
 
 *REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 25 DE MARZO DE 2019*
 
-Por evaluación de la manifestación de impacto ambiental modalidad específica: 500.00
+D) Por evaluación de la manifestación de impacto ambiental modalidad específica: 500.00
 
 1\. Por cada hectárea adicional:
 
@@ -3216,7 +3216,7 @@ Por evaluación de la manifestación de impacto ambiental modalidad específica:
 
 *REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 25 DE MARZO DE 2019*
 
-Por estudios de riesgo ambiental:
+E) Por estudios de riesgo ambiental:
 
 1\. Nivel uno: 60.00
 
@@ -3224,13 +3224,13 @@ Por estudios de riesgo ambiental:
 
 *REFORMADO, P.O. 25 DE MARZO DE 2019*
 
-Por la revalidación del resolutivo de impacto ambiental: 180.00
+F) Por la revalidación del resolutivo de impacto ambiental: 180.00
 
 *REFORMADA [N. DE E. CON SUS INCISOS Y NUMERALES], P.O. 25 DE MARZO DE 2019*
 
-En materia de mejoramiento ecosistémico:
+III. En materia de mejoramiento ecosistémico:
 
-Venta de planta forestal y frutal de edad menor a un año, por unidad:
+A) Venta de planta forestal y frutal de edad menor a un año, por unidad:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
@@ -3242,7 +3242,7 @@ Venta de planta forestal y frutal de edad menor a un año, por unidad:
 
 (tamaño de 15x25): 0.10
 
-Venta de planta forestal y frutal de edad mayor a un año, por unidad:
+B) Venta de planta forestal y frutal de edad mayor a un año, por unidad:
 
 1\. En charola: 0.10
 
@@ -3256,17 +3256,17 @@ Venta de planta forestal y frutal de edad mayor a un año, por unidad:
 
 *REFORMADO [N. DE E. ADICIONADO CON SUS NUMERALES], P.O. 31 DE DICIEMBRE DE 2020*
 
-Venta de planta frutal
+C) Venta de planta frutal
 
 1\. Limón Persa 0.46
 
 2\. Otros frutales 0.29
 
-(DEROGADO, P.O. 29 DE ENERO DE 2020)
+D) (DEROGADO, P.O. 29 DE ENERO DE 2020)
 
 IV En materia de gestión integral de residuos:
 
-Autorizaciones en materia de gestión integral de residuos en sus diferentes modalidades:
+A) Autorizaciones en materia de gestión integral de residuos en sus diferentes modalidades:
 
 1\. De transporte de residuos sólidos urbanos y de manejo especial, para vehículos en función de su capacidad de transporte:
 
@@ -3482,11 +3482,11 @@ Estado de Morelos:
 
 11.1. Por Kcal de acuerdo a su valor promedio: 0.05
 
-Manifiesto de entrega-recepción de residuos sólidos urbanos y de manejo especial:
+B) Manifiesto de entrega-recepción de residuos sólidos urbanos y de manejo especial:
 
-Licencia ambiental Morelos:
+V. Licencia ambiental Morelos:
 
-Para proyectos de construcción o establecimientos industriales, agropecuarios, turísticos, comerciales, de servicios, y de aprovechamiento que tengan interés en instalarse en el estado de Morelos (nuevos):
+A) Para proyectos de construcción o establecimientos industriales, agropecuarios, turísticos, comerciales, de servicios, y de aprovechamiento que tengan interés en instalarse en el estado de Morelos (nuevos):
 
 1\. Micro: 187.00
 
@@ -3496,7 +3496,7 @@ Para proyectos de construcción o establecimientos industriales, agropecuarios, 
 
 4\. Grande: 900.00
 
-Para proyectos de construcción o establecimientos comerciales, de servicios, industriales, turísticos, agropecuarios que ya cuenten con resolutivo de impacto ambiental vigente y pretendan regularizarse en las demás autorizaciones ambientales en competencia ambiental por cada una de:
+B) Para proyectos de construcción o establecimientos comerciales, de servicios, industriales, turísticos, agropecuarios que ya cuenten con resolutivo de impacto ambiental vigente y pretendan regularizarse en las demás autorizaciones ambientales en competencia ambiental por cada una de:
 
 1\. Micro: 46.50
 
@@ -3506,7 +3506,7 @@ Para proyectos de construcción o establecimientos comerciales, de servicios, in
 
 4\. Grande: 225.00
 
-Para proyectos de construcción o establecimientos industriales, agropecuarios, turísticos, comerciales, de servicios, y de aprovechamiento que ya cuenten con todas las autorizaciones ambientales de competencia estatal vigentes y pretendan obtener la licencia ambiental Morelos, por cada una de ellas:
+C) Para proyectos de construcción o establecimientos industriales, agropecuarios, turísticos, comerciales, de servicios, y de aprovechamiento que ya cuenten con todas las autorizaciones ambientales de competencia estatal vigentes y pretendan obtener la licencia ambiental Morelos, por cada una de ellas:
 
 1 Micro: EXENTO
 
@@ -3518,13 +3518,13 @@ Para proyectos de construcción o establecimientos industriales, agropecuarios, 
 
 *REFORMADA [N. DE E. CON SUS INCISOS, NUMERALES Y SUBNUMERALES], P.O. 31 DE DICIEMBRE DE 2020*
 
-En materia de ordenamiento territorial:
+VI. En materia de ordenamiento territorial:
 
-Búsqueda de expediente: 1.32
+A) Búsqueda de expediente: 1.32
 
-Consulta de expediente con una duración máxima de 1 hora 30 minutos, dentro del horario autorizado de 8:00 a 15:00 horas: 2.00
+B) Consulta de expediente con una duración máxima de 1 hora 30 minutos, dentro del horario autorizado de 8:00 a 15:00 horas: 2.00
 
-Copia simple de documentos:
+C) Copia simple de documentos:
 
 1\. Copia tamaño carta:
 
@@ -3550,7 +3550,7 @@ Copia simple de documentos:
 
 3.3. De la página 51 en adelante por página: 0.01
 
-Copia simple de plano:
+D) Copia simple de plano:
 
 *REFORMADO, P.O. 17 DE NOVIEMBRE DE 2022*
 
@@ -3568,7 +3568,7 @@ Copia simple de plano:
 
 3\. Plano con dimensiones menores de 90X60 cm: 1.00
 
-Copia certificada de documento:
+E) Copia certificada de documento:
 
 1\. Por la primera página: 0.25
 
@@ -3576,7 +3576,7 @@ Copia certificada de documento:
 
 3\. De la página 51 en adelante por página: 0.06
 
-Copia certificada de plano:
+F) Copia certificada de plano:
 
 1\. Plano de 90 cm x 60 cm: 2.65
 
@@ -3594,7 +3594,7 @@ Copia certificada de plano:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 17 DE NOVIEMBRE DE 2022*
 
-Opinión técnica en materia de uso de suelo en el marco de los
+G) Opinión técnica en materia de uso de suelo en el marco de los
 
 Programas de Desarrollo Urbano
 
@@ -3632,25 +3632,25 @@ Sustentable:
 
 (anexando planos arquitectónicos) 20.00
 
-Opinión técnica de compatibilidad de uso de suelo en materia de
+H) Opinión técnica de compatibilidad de uso de suelo en materia de
 
 Ordenamiento Ecológico 6.00
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 31 DE DICIEMBRE DE 2020*
 
-En materia de impacto urbano y vial:
+VII. En materia de impacto urbano y vial:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
-Constancia de no requerimiento de impacto urbano: 33.1170
+A) Constancia de no requerimiento de impacto urbano: 33.1170
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
-Dictamen de impacto vial: 350.00
+B) Dictamen de impacto vial: 350.00
 
 *REFORMADO [N. DE E. CON SUS NUMERALES Y SUBNUMERALES], P.O. 31 DE DICIEMBRE DE 2020*
 
-Dictamen de impacto urbano:
+C) Dictamen de impacto urbano:
 
 1\. Apertura, prolongación y ampliación de vías públicas, de carácter regional o primario, no previstas en los programas de desarrollo urbano sustentable, así como para los centros de población que carezcan de ésta: 105.9743
 
@@ -3758,11 +3758,11 @@ estadios, hipódromos, autódromos, velódromos y similares; centros de espectá
 
 *REFORMADO, P.O. 17 DE NOVIEMBRE DE 2022*
 
-Factibilidad urbana y ambiental de un predio o polígono: 33.1170
+D) Factibilidad urbana y ambiental de un predio o polígono: 33.1170
 
 *REFORMADO, P.O. 17 DE NOVIEMBRE DE 2022*
 
-Factibilidad urbana y ambiental de un predio o polígono que incluya un proyecto arquitectónico determinado. 66.234
+E) Factibilidad urbana y ambiental de un predio o polígono que incluya un proyecto arquitectónico determinado. 66.234
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
 
@@ -3770,11 +3770,11 @@ Emisión de Dictamen de Congruencia para Modificación de uso o destino del suel
 
 *REFORMADA [N. DE E. CON SUS INCISOS Y NUMERALES], P.O. 25 DE MARZO DE 2019*
 
-En materia del parque estatal urbano barranca de
+VIII. En materia del parque estatal urbano barranca de
 
 Chapultepec:
 
-Admisión general al parque estatal urbano barranca de
+A) Admisión general al parque estatal urbano barranca de
 
 Chapultepec:
 
@@ -3788,7 +3788,7 @@ Chapultepec:
 
 *REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 29 DE ENERO DE 2020*
 
-Atracciones concesionadas del parque estatal urbano barranca de
+B) Atracciones concesionadas del parque estatal urbano barranca de
 
 Chapultepec:
 
@@ -3838,9 +3838,9 @@ Chapultepec:
 
 14\. Telaraña La cantidad en UMA equivalente a \$10.00
 
-(DEROGADO, P.O. 22 DE DICIEMBRE DE 2025)
+C) (DEROGADO, P.O. 22 DE DICIEMBRE DE 2025)
 
-Otros servicios del parque estatal urbano barranca de
+D) Otros servicios del parque estatal urbano barranca de
 
 Chapultepec:
 
@@ -3862,27 +3862,27 @@ Programa estatal Mercado Verde Morelos EXENTAS
 
 6 Foro Tlahuica (por evento)
 
-Sin fines de lucro 103
+a) Sin fines de lucro 103
 
-Con fines de lucro 207.8
+b) Con fines de lucro 207.8
 
-Con fines de lucro 2 o más funciones 350
+c) Con fines de lucro 2 o más funciones 350
 
 *ADICIONADO [N. DE E. CON SUS INCISOS], P.O. 22 DE DICIEMBRE DE 2025*
 
 7 Otros espacios (por evento)
 
-Sin fines de lucro 103
+a) Sin fines de lucro 103
 
-Con fines de lucro 207.8
+b) Con fines de lucro 207.8
 
-Con fines de lucro 2 o más funciones 350
+c) Con fines de lucro 2 o más funciones 350
 
 *ADICIONADA [N. DE E. CON SU INCISO Y NUMERALES], P.O. 25 DE MARZO DE 2019*
 
-En materia de protección al ambiente
+IX. En materia de protección al ambiente
 
-Copias certificadas de expedientes administrativos instaurados en la
+A) Copias certificadas de expedientes administrativos instaurados en la
 
 Procuraduría de Protección al Ambiente del estado de Morelos.
 
@@ -3930,9 +3930,9 @@ Los vehículos que no hayan sido verificados en los plazos y condiciones estipul
 
 La multa a que se refiere el párrafo anterior, no será aplicable cuando el vehículo no haya podido ser presentado a la verificación vehicular dentro de los plazos y condiciones contempladas en el Programa de Verificación Vehicular Obligatoria para el Estado de Morelos, en los siguientes casos:
 
-Cuando por motivo de robo, el poseedor o propietario no haya contado con la plena posesión del vehículo para presentarlo a la verificación vehicular dentro de los plazos establecidos, siempre que se acredite la denuncia ante las autoridades correspondientes;
+I. Cuando por motivo de robo, el poseedor o propietario no haya contado con la plena posesión del vehículo para presentarlo a la verificación vehicular dentro de los plazos establecidos, siempre que se acredite la denuncia ante las autoridades correspondientes;
 
-Cuando por siniestro, el vehículo haya sido declarado con pérdida parcial por alguna institución aseguradora, y para su reparación, se requiera la inmovilización del vehículo que le impida realizar la verificación vehicular dentro de los plazos establecidos, siempre y cuando se acredite lo anterior por la misma institución aseguradora.
+II. Cuando por siniestro, el vehículo haya sido declarado con pérdida parcial por alguna institución aseguradora, y para su reparación, se requiera la inmovilización del vehículo que le impida realizar la verificación vehicular dentro de los plazos establecidos, siempre y cuando se acredite lo anterior por la misma institución aseguradora.
 
 No será aplicable lo dispuesto en esta fracción tratándose de siniestros en los que el conductor del vehículo automotor se encontraba en estado de ebriedad o bajo los efectos de sustancias enervantes.
 
@@ -3966,9 +3966,9 @@ Por el estudio, trámite y expedición del dictamen de factibilidad de obra hidr
 
 *REFORMADO, P.O. 24 DE DICIEMBRE DE 2014*
 
-Por cada dictamen de factibilidad de obra hidráulica, deberá pagar a la Comisión Estatal de Agua, por concepto de derechos el 2% del monto total de la obra presentado para la obtención del respectivo dictamen.
+a) Por cada dictamen de factibilidad de obra hidráulica, deberá pagar a la Comisión Estatal de Agua, por concepto de derechos el 2% del monto total de la obra presentado para la obtención del respectivo dictamen.
 
-Por cada dictamen de factibilidad de estudio o proyecto de obra hidráulica, incluyendo su registro, deberán pagar por concepto de derechos el 2% del monto total estimado o contratado para la realización del estudio o proyecto.
+b) Por cada dictamen de factibilidad de estudio o proyecto de obra hidráulica, incluyendo su registro, deberán pagar por concepto de derechos el 2% del monto total estimado o contratado para la realización del estudio o proyecto.
 
 ###### Artículo 93 Bis-2.
 
@@ -3978,13 +3978,13 @@ Por la elaboración total o parcial de estudios de pre inversión, proyectos eje
 
 Tarifa en UMA
 
-Por la elaboración total del proyecto ejecutivo:
+I. Por la elaboración total del proyecto ejecutivo:
 
 De agua potable por hectárea: 68.50
 
 De drenaje y alcantarillado por hectárea: 96.00
 
-Por la elaboración total del estudio de pre inversión:
+II. Por la elaboración total del estudio de pre inversión:
 
 De Geohidrológico: 821.50
 
@@ -4006,15 +4006,15 @@ La tarifa por el reúso de estas aguas residuales tratadas se hará en razón de
 
 Tarifa en UMA
 
-Por cada pipa (6 m3) de agua residual tratada con fines de servicio público con contacto directo y con destino de traslado a veinte kilómetros de distancia desde el punto de llenado: 5.50
+I. Por cada pipa (6 m3) de agua residual tratada con fines de servicio público con contacto directo y con destino de traslado a veinte kilómetros de distancia desde el punto de llenado: 5.50
 
-Por cada pipa (6 m3) de agua residual tratada con fines de servicio al público con contacto indirecto u ocasional y con destino de traslado a veinte kilómetros de distancia desde el punto de llenado: 4.00
+II. Por cada pipa (6 m3) de agua residual tratada con fines de servicio al público con contacto indirecto u ocasional y con destino de traslado a veinte kilómetros de distancia desde el punto de llenado: 4.00
 
-Por cada cinco kilómetros adicionales de distancia desde el punto de llenado en cualquier de los dos supuestos señalados: 0.50
+III. Por cada cinco kilómetros adicionales de distancia desde el punto de llenado en cualquier de los dos supuestos señalados: 0.50
 
-Por cada carga residual tratada con fines de servicio al público con contacto directo, por metro cúbico: 0.07
+IV. Por cada carga residual tratada con fines de servicio al público con contacto directo, por metro cúbico: 0.07
 
-Por cada carga de agua residual tratada con fines de servicio al público con contacto indirecto u ocasional, por metro cúbico: 0.05
+V. Por cada carga de agua residual tratada con fines de servicio al público con contacto indirecto u ocasional, por metro cúbico: 0.05
 
 ###### Artículo 93 Bis-5.
 
@@ -4036,81 +4036,81 @@ Los servicios de la Policía Industrial, Bancaria y Auxiliar del Estado, causar�
 
 Tarifa en UMA
 
-Por un policía en 12 horas de servicio diurno
+I. Por un policía en 12 horas de servicio diurno
 
-Riesgo Bajo
+a) Riesgo Bajo
 
 1\. Tarifa diaria 5.16
 
 2\. Tarifa mensual 155.00
 
-Riesgo Medio
+b) Riesgo Medio
 
 1\. Tarifa diaria 6.66
 
 2\. Tarifa mensual 200.00
 
-Riesgo Alto
+c) Riesgo Alto
 
 1\. Tarifa diaria 8.80
 
 2\. Tarifa mensual 264.55
 
-Por un policía en 24 horas de servicio
+II. Por un policía en 24 horas de servicio
 
-Riesgo Bajo
+a) Riesgo Bajo
 
 1\. Tarifa diaria 10.33
 
 2\. Tarifa mensual 310
 
-Riesgo Medio
+b) Riesgo Medio
 
 1\. Tarifa diaria 13.33
 
 2\. Tarifa mensual 400
 
-Riesgo Alto
+c) Riesgo Alto
 
 1\. Tarifa diaria 18.66
 
 2\. Tarifa mensual 560
 
-Por la prestación del servicio nocturno por
+III. Por la prestación del servicio nocturno por
 
 12 horas por un policía
 
-Riesgo Bajo
+a) Riesgo Bajo
 
 1\. Tarifa diaria 6.5
 
 2\. Tarifa mensual 195.00
 
-Riesgo Medio
+b) Riesgo Medio
 
 1\. Tarifa diaria 7.16
 
 2\. Tarifa mensual 215
 
-Riesgo Alto
+c) Riesgo Alto
 
 1\. Tarifa diaria 9.35
 
 2\. Tarifa mensual 284.90
 
-Por la prestación de servicios extraordinarios por 12 horas por un policía
+IV. Por la prestación de servicios extraordinarios por 12 horas por un policía
 
 1\. Tarifa diaria 8.80
 
 2\. Tarifa mensual 264.55
 
-Por la prestación del servicio extraordinario por 24 horas por un policía
+V. Por la prestación del servicio extraordinario por 24 horas por un policía
 
 1\. Tarifa diaria 18.66
 
 2\. Tarifa mensual 560
 
-Por la prestación del servicio de escoltas por cada elemento:
+VI. Por la prestación del servicio de escoltas por cada elemento:
 
 1\. Tarifa diaria 20
 
@@ -4118,11 +4118,11 @@ Por la prestación del servicio de escoltas por cada elemento:
 
 Para la clasificación del riesgo se estará a lo siguiente:
 
-Riesgo Bajo: Los servicios prestados en los que no se requiera portar armamento;
+a) Riesgo Bajo: Los servicios prestados en los que no se requiera portar armamento;
 
-Riesgo Medio: los servicios prestados en los que se requiera portar armamento, y
+b) Riesgo Medio: los servicios prestados en los que se requiera portar armamento, y
 
-Riesgo Alto: los servicios prestados en los lugares en los que se resguarden valores, para los que sea indispensable portar armamento.
+c) Riesgo Alto: los servicios prestados en los lugares en los que se resguarden valores, para los que sea indispensable portar armamento.
 
 #### Capítulo NOVENO · DEL CONTROL DE LOS SERVICIOS DE SEGURIDAD PRIVADA
 
@@ -4140,27 +4140,27 @@ Los derechos por registro de control y vigilancia de las personas físicas o per
 
 Tarifa UMA
 
-Por la autorización de servicios de seguridad privada en los bienes o seguridad privada en personas. 212.25
+I. Por la autorización de servicios de seguridad privada en los bienes o seguridad privada en personas. 212.25
 
-Por la revalidación de la autorización de servicios de seguridad privada en los bienes o seguridad privada en personas. 106.5
+II. Por la revalidación de la autorización de servicios de seguridad privada en los bienes o seguridad privada en personas. 106.5
 
-Por la autorización de servicios de seguridad electrónica, seguridad de la información o servicios de actividad vinculada con servicios de seguridad privada de blindaje. 120
+III. Por la autorización de servicios de seguridad electrónica, seguridad de la información o servicios de actividad vinculada con servicios de seguridad privada de blindaje. 120
 
-Por la revalidación de la autorización de servicios de seguridad electrónica, seguridad de la información o servicios de actividad vinculada con servicios de seguridad privada de blindaje. 80
+IV. Por la revalidación de la autorización de servicios de seguridad electrónica, seguridad de la información o servicios de actividad vinculada con servicios de seguridad privada de blindaje. 80
 
-Por la autorización de servicios de custodia y resguardo de vehículos 50
+V. Por la autorización de servicios de custodia y resguardo de vehículos 50
 
-Por la revalidación de la autorización de servicios de custodia y resguardo de vehículos 35
+VI. Por la revalidación de la autorización de servicios de custodia y resguardo de vehículos 35
 
-Por la autorización de traslado y custodia de fondos, valores o bienes: vinculados con el servicio de seguridad 295.50
+VII. Por la autorización de traslado y custodia de fondos, valores o bienes: vinculados con el servicio de seguridad 295.50
 
-Por la revalidación anual de la autorización de traslado y custodia de fondos, valores o bienes: vinculados con el servicio de seguridad 212.25
+VIII. Por la revalidación anual de la autorización de traslado y custodia de fondos, valores o bienes: vinculados con el servicio de seguridad 212.25
 
-Por la consulta de antecedentes de cada elemento por registrar. 1.50
+IX. Por la consulta de antecedentes de cada elemento por registrar. 1.50
 
-Por el registro de cada elemento de seguridad 2.00
+X. Por el registro de cada elemento de seguridad 2.00
 
-Por la expedición de la credencial individual de cada elemento que acredita el registro del elemento ante la dirección 1.50
+XI. Por la expedición de la credencial individual de cada elemento que acredita el registro del elemento ante la dirección 1.50
 
 XII Por expedición de constancias de trámite, de personal, de equipo y de status. 2.5
 
@@ -4186,59 +4186,59 @@ Los servicios que se prestan a Instituciones Privadas de Educación de Nivel Sup
 
 Tarifa en UMA
 
-Por el análisis de factibilidad para otorgar el acuerdo de autorización para impartir educación o el Reconocimiento de Validez Oficial de Estudios, (RVOE) a particulares, por cada plan de estudios de tipo superior: 100.50
+I. Por el análisis de factibilidad para otorgar el acuerdo de autorización para impartir educación o el Reconocimiento de Validez Oficial de Estudios, (RVOE) a particulares, por cada plan de estudios de tipo superior: 100.50
 
-Por el otorgamiento del acuerdo de Reconocimiento de Validez Oficial de Estudios (RVOE), por cada plan de estudios de educación superior: 34.00
+II. Por el otorgamiento del acuerdo de Reconocimiento de Validez Oficial de Estudios (RVOE), por cada plan de estudios de educación superior: 34.00
 
-Cambio de titular del acuerdo de RVOE: 43.50
+III. Cambio de titular del acuerdo de RVOE: 43.50
 
-Cambio de domicilio, ampliación de domicilio o establecimiento de un nuevo plantel, respecto de cada plan de estudios con RVOE de tipo superior: 43.50
+IV. Cambio de domicilio, ampliación de domicilio o establecimiento de un nuevo plantel, respecto de cada plan de estudios con RVOE de tipo superior: 43.50
 
-Actualización o cambios al plan y programa de estudios (denominación, objetivo general, perfil de egreso, la organización del plan o la modalidad educativa), con RVOE: 53.00
+V. Actualización o cambios al plan y programa de estudios (denominación, objetivo general, perfil de egreso, la organización del plan o la modalidad educativa), con RVOE: 53.00
 
-Inspección y vigilancia de establecimientos educativos particulares por alumno inscrito en cada ciclo escolar (semestre, cuatrimestre): 1.00
+VI. Inspección y vigilancia de establecimientos educativos particulares por alumno inscrito en cada ciclo escolar (semestre, cuatrimestre): 1.00
 
-Inscripción por alumno en curso de verano o invierno: 2.50
+VII. Inscripción por alumno en curso de verano o invierno: 2.50
 
-Inscripción por alumno en asignaturas libres: 1.00
+VIII. Inscripción por alumno en asignaturas libres: 1.00
 
-Exámenes extraordinarios por asignatura, por alumno: 1.00
+IX. Exámenes extraordinarios por asignatura, por alumno: 1.00
 
-Exámenes a título de suficiencia por asignatura por alumno: 1.00
+X. Exámenes a título de suficiencia por asignatura por alumno: 1.00
 
-Inscripción por alumno en curso de regularización por recursamiento (por asignatura): 2.50
+XI. Inscripción por alumno en curso de regularización por recursamiento (por asignatura): 2.50
 
-Solicitud de equivalencia de estudios realizados en el sistema educativo nacional: 8.50
+XII. Solicitud de equivalencia de estudios realizados en el sistema educativo nacional: 8.50
 
-Solicitud de dictamen técnico o revalidación de estudios realizados en el extranjero: 8.50
-
-*REFORMADA, P.O. 17 DE NOVIEMBRE DE 2022*
-
-Autenticación de certificados de estudios por ciclo escolar (semestre, cuatrimestre):
-
-Certificado de estudios 1.00
-
-Certificado de estudios de manera electrónica: 2.00
-
-Certificación o legalización de firmas de títulos, certificados parciales y totales de instituciones con RVOE estatal: 1.50
-
-Notificación de exámenes profesionales o de grado, de licenciatura o posgrado (especialidad, maestría o doctorado): 3.00
+XIII. Solicitud de dictamen técnico o revalidación de estudios realizados en el extranjero: 8.50
 
 *REFORMADA, P.O. 17 DE NOVIEMBRE DE 2022*
 
-Autenticación de diploma, título o grado:
+XIV. Autenticación de certificados de estudios por ciclo escolar (semestre, cuatrimestre):
 
-Diploma, título o grado: 3.00
+a) Certificado de estudios 1.00
 
-Diploma, título o grado de manera electrónica: 6.00
+b) Certificado de estudios de manera electrónica: 2.00
 
-Compulsa de documentos emitidos por la autoridad o institución educativa por hoja: 0.10
+XV. Certificación o legalización de firmas de títulos, certificados parciales y totales de instituciones con RVOE estatal: 1.50
 
-Solicitud de duplicado de certificado de estudios de instituciones extintas: 2.00
+XVI. Notificación de exámenes profesionales o de grado, de licenciatura o posgrado (especialidad, maestría o doctorado): 3.00
 
-Reposición de documento de equivalencia o revalidación de tipo superior, por extravío o deterioro: 2.00
+*REFORMADA, P.O. 17 DE NOVIEMBRE DE 2022*
 
-Autorización de sinodal (por docente): 2.00
+XVII. Autenticación de diploma, título o grado:
+
+a) Diploma, título o grado: 3.00
+
+b) Diploma, título o grado de manera electrónica: 6.00
+
+XVIII. Compulsa de documentos emitidos por la autoridad o institución educativa por hoja: 0.10
+
+XIX. Solicitud de duplicado de certificado de estudios de instituciones extintas: 2.00
+
+XX. Reposición de documento de equivalencia o revalidación de tipo superior, por extravío o deterioro: 2.00
+
+XXI. Autorización de sinodal (por docente): 2.00
 
 ###### Artículo 98.
 
@@ -4248,45 +4248,45 @@ Los servicios que se presta (sic) a Instituciones Privadas de Educación de Nive
 
 Tarifa en UMA
 
-Por el análisis de factibilidad para otorgar el acuerdo de reconocimiento de validez oficial de estudios (RVOE) para impartir educación media superior a particulares: 59.50
+I. Por el análisis de factibilidad para otorgar el acuerdo de reconocimiento de validez oficial de estudios (RVOE) para impartir educación media superior a particulares: 59.50
 
-Exámenes extraordinarios o regularización por signatura por alumno registrado en bachillerato general con RVOE: 1.00
+II. Exámenes extraordinarios o regularización por signatura por alumno registrado en bachillerato general con RVOE: 1.00
 
-Expedición de duplicado de certificado de estudios de instituciones extintas: 2.00
+III. Expedición de duplicado de certificado de estudios de instituciones extintas: 2.00
 
-Solicitud de revalidación de nivel media superior realizados en el extranjero: 4.00
+IV. Solicitud de revalidación de nivel media superior realizados en el extranjero: 4.00
 
-Solicitud de equivalencia de estudios de nivel medio superior: 4.00
+V. Solicitud de equivalencia de estudios de nivel medio superior: 4.00
 
 *REFORMADA, P.O. 17 DE NOVIEMBRE DE 2022*
 
-Autenticación de certificado de estudios, expedida por particulares por ciclo escolar (semestre o cuatrimestre) 1.00
+VI. Autenticación de certificado de estudios, expedida por particulares por ciclo escolar (semestre o cuatrimestre) 1.00
 
-Certificado de estudios 1.00
+a) Certificado de estudios 1.00
 
 *REFORMADO [N. DE E. REPUBLICADO], P.O. 29 DE DICIEMBRE DE 2023*
 
-Certificado de estudios de manera electrónica: 2.00
+b) Certificado de estudios de manera electrónica: 2.00
 
-Inspección y vigilancia de establecimientos educativos particulares, por alumno inscrito en cada ciclo escolar
+VII. Inspección y vigilancia de establecimientos educativos particulares, por alumno inscrito en cada ciclo escolar
 
 (semestre o cuatrimestre): 1.00
 
-Por inscripción de alumno en curso de regularización: 2.00
+VIII. Por inscripción de alumno en curso de regularización: 2.00
 
-Inscripción por alumno en curso de verano: 2.00
+IX. Inscripción por alumno en curso de verano: 2.00
 
-Asignaturas libres por alumno inscrito: 1.00
+X. Asignaturas libres por alumno inscrito: 1.00
 
-Reposición de resolutivo por hoja: 0.10
+XI. Reposición de resolutivo por hoja: 0.10
 
-Legalización de firmas en documentos de instituciones con RVOE: 1.50
+XII. Legalización de firmas en documentos de instituciones con RVOE: 1.50
 
-Cambio de titular del acuerdo de RVOE: 24.50
+XIII. Cambio de titular del acuerdo de RVOE: 24.50
 
-Cambio o ampliación de domicilio o establecimiento de un plantel adicional: 24.50
+XIV. Cambio o ampliación de domicilio o establecimiento de un plantel adicional: 24.50
 
-Reposición de documento de equivalencia o revalidación de tipo medio superior: 2.00
+XV. Reposición de documento de equivalencia o revalidación de tipo medio superior: 2.00
 
 ###### Artículo 99.
 
@@ -4296,57 +4296,57 @@ Los servicios que se prestan a Instituciones Privadas de Educación Técnica por
 
 Tarifa en UMA
 
-Por solicitud de incorporación a nivel técnico: 45.00
+I. Por solicitud de incorporación a nivel técnico: 45.00
 
-Por el otorgamiento del acuerdo de Reconocimiento de
+II. Por el otorgamiento del acuerdo de Reconocimiento de
 
 Validez Oficial de Estudios (RVOE), por cada plan de estudios de educación técnica profesional: 22.50
 
-Inspección y vigilancia por alumno inscrito en cada ciclo escolar (semestre, cuatrimestre): 1.00
+III. Inspección y vigilancia por alumno inscrito en cada ciclo escolar (semestre, cuatrimestre): 1.00
 
-Exámenes extraordinarios por asignatura, por alumno: 0.50
+IV. Exámenes extraordinarios por asignatura, por alumno: 0.50
 
-Exámenes a título de suficiencia por asignatura, por alumno: 0.50
+V. Exámenes a título de suficiencia por asignatura, por alumno: 0.50
 
 *REFORMADA, P.O. 17 DE NOVIEMBRE DE 2022*
 
-Autentificación de firmas de certificados de estudios:
+VI. Autentificación de firmas de certificados de estudios:
 
-Certificados de estudios 1.50
+a) Certificados de estudios 1.50
 
-Certificados de estudios de manera electrónica: 3.00
+b) Certificados de estudios de manera electrónica: 3.00
 
 *REFORMADA, P.O. 17 DE NOVIEMBRE DE 2022*
 
 VII Autentificación de firmas de diploma educación técnica:
 
-Diploma educación técnica: 1.50
+a) Diploma educación técnica: 1.50
 
-Diploma educación técnica de manera electrónica: 3.00
+b) Diploma educación técnica de manera electrónica: 3.00
 
-Duplicado de certificado de estudios o diploma: 1.50
+VIII. Duplicado de certificado de estudios o diploma: 1.50
 
-Otorgamiento de diplomas o certificado de escuelas extintas: 1.50
+IX. Otorgamiento de diplomas o certificado de escuelas extintas: 1.50
 
-Solicitud de nuevo acuerdo de reconocimiento de validez oficial de estudios: 22.50
+X. Solicitud de nuevo acuerdo de reconocimiento de validez oficial de estudios: 22.50
 
-Cambio de domicilio, establecimiento de un nuevo plantel respecto de cada plan de estudios con
+XI. Cambio de domicilio, establecimiento de un nuevo plantel respecto de cada plan de estudios con
 
 RVOE de educación técnica: 22.50
 
-Examen profesional: 2.50
+XII. Examen profesional: 2.50
 
 *REFORMADA, P.O. 17 DE NOVIEMBRE DE 2022*
 
 XIII Autentificación de título:
 
-Título Físico 3.00
+a) Título Físico 3.00
 
-Título de manera electrónica: 6.00
+b) Título de manera electrónica: 6.00
 
-Solicitud de número de registro para diplomados y cursos (educación continua): 44.50
+XIV. Solicitud de número de registro para diplomados y cursos (educación continua): 44.50
 
-Autentificación de firmas y diplomas
+XV. Autentificación de firmas y diplomas
 
 (educación continua): 1.50
 
@@ -4358,65 +4358,65 @@ Los servicios que presta la Coordinación Estatal del Subsistema de Preparatoria
 
 Tarifa en UMA
 
-Para estudiantes:
+I. Para estudiantes:
 
-Inscripción: 2.00
+A) Inscripción: 2.00
 
-Constancia: 0.50
+B) Constancia: 0.50
 
-(DEROGADO, P.O. 17 DE NOVIEMBRE DE 2022)
+C) (DEROGADO, P.O. 17 DE NOVIEMBRE DE 2022)
 
-Duplicado credencial: 1.00
+D) Duplicado credencial: 1.00
 
-Duplicado de certificado: 1.00
+E) Duplicado de certificado: 1.00
 
 *ADICIONADO, P.O. 17 DE NOVIEMBRE DE 2022*
 
-Derecho de Examen: 0.86
+F) Derecho de Examen: 0.86
 
-Para centros de asesoría:
+II. Para centros de asesoría:
 
-Apertura: 18.00
+A) Apertura: 18.00
 
-Anualidad: 18.00
+B) Anualidad: 18.00
 
-Credencial para el personal administrativo: 0.50
+C) Credencial para el personal administrativo: 0.50
 
-Duplicado de credencial centros: 1.00
+D) Duplicado de credencial centros: 1.00
 
-Convenios centros de asesoría: 18.00
+E) Convenios centros de asesoría: 18.00
 
-Aspirantes a educación media superior:
+III. Aspirantes a educación media superior:
 
-Examen único de educación media superior: 3.00
+A) Examen único de educación media superior: 3.00
 
-Público en general, capacitación por persona:
+IV. Público en general, capacitación por persona:
 
-(DEROGADO, P.O. 17 DE NOVIEMBRE DE 2022)
+A) (DEROGADO, P.O. 17 DE NOVIEMBRE DE 2022)
 
-Elaboración de reactivos de evaluación: 53.00
+B) Elaboración de reactivos de evaluación: 53.00
 
-Introducción a las tecnologías de información: 88.50
+C) Introducción a las tecnologías de información: 88.50
 
-Estrategias y técnicas de aprendizaje: 21.50
+D) Estrategias y técnicas de aprendizaje: 21.50
 
-Enseñanza en el enfoque de las competencias: 21.5
+E) Enseñanza en el enfoque de las competencias: 21.5
 
 Por cuanto hace al inciso B) que antecede, los estudiantes de preparatoria abierta serán beneficiados con un descuento del 50%.
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 17 DE NOVIEMBRE DE 2022*
 
-Para los subsistemas a educación media superior (con convenio)
+V. Para los subsistemas a educación media superior (con convenio)
 
-Por sustentante del Examen único de educación superior
+A) Por sustentante del Examen único de educación superior
 
 (Paquete A) 3.00
 
-Por sustentante del Examen único de educación superior
+B) Por sustentante del Examen único de educación superior
 
 (Paquete B) 1.01
 
-Por sustentante del Examen único de educación superior
+C) Por sustentante del Examen único de educación superior
 
 (Paquete C) 0.89
 
@@ -4430,95 +4430,95 @@ Los servicios que se prestan a Instituciones Privadas de Educación de Nivel Bá
 
 Tarifa en UMA
 
-Por solicitud estudio resolución de trámite de:
+I. Por solicitud estudio resolución de trámite de:
 
-Cambio o ampliación de domicilio, o establecimiento de un plantel adicional, respecto de cada plan de estudios con autorización o reconocimiento de validez oficial: 40.00
+A) Cambio o ampliación de domicilio, o establecimiento de un plantel adicional, respecto de cada plan de estudios con autorización o reconocimiento de validez oficial: 40.00
 
-Por solicitud, estudio y tramite de autorización para impartir educación preescolar, primaria, secundaria, normal y demás para la formación de maestros, sea cual fuere la modalidad: 12.00
+B) Por solicitud, estudio y tramite de autorización para impartir educación preescolar, primaria, secundaria, normal y demás para la formación de maestros, sea cual fuere la modalidad: 12.00
 
-Por solicitud, estudio y trámite de reconocimiento de validez oficial de estudios de los niveles de educación especial e inicial y de formación para el trabajo, sea cual fuere la modalidad: 12.00
+C) Por solicitud, estudio y trámite de reconocimiento de validez oficial de estudios de los niveles de educación especial e inicial y de formación para el trabajo, sea cual fuere la modalidad: 12.00
 
-Por resolución de autorización para impartir educación preescolar, primaria, secundaria, normal y demás para la formación de maestros, sea cual fuere su modalidad: 66.50
+D) Por resolución de autorización para impartir educación preescolar, primaria, secundaria, normal y demás para la formación de maestros, sea cual fuere su modalidad: 66.50
 
-Por resolución de reconocimiento de validez oficial de estudios de los niveles educación especial e inicial: 67.00
+E) Por resolución de reconocimiento de validez oficial de estudios de los niveles educación especial e inicial: 67.00
 
-Exámenes a título de suficiencia:
+II. Exámenes a título de suficiencia:
 
-De educación primaria: 2.00
+A) De educación primaria: 2.00
 
-De educación secundaria, por materia: 1.00
+B) De educación secundaria, por materia: 1.00
 
-Exámenes extraordinarios por materia:
+III. Exámenes extraordinarios por materia:
 
-De educación secundaria: 0.50
+A) De educación secundaria: 0.50
 
-De tipo superior (educación normal): 1.00
+B) De tipo superior (educación normal): 1.00
 
-Revisión de certificados de terminación de estudios de tipo superior (escuelas particulares): 0.50
+IV. Revisión de certificados de terminación de estudios de tipo superior (escuelas particulares): 0.50
 
-Expedición y certificación de título: 2.00
+V. Expedición y certificación de título: 2.00
 
-Expedición de reposición de certificados de terminación de estudios:
+VI. Expedición de reposición de certificados de terminación de estudios:
 
-De educación básica: 1.00
+A) De educación básica: 1.00
 
-De tipo superior: 2.00
+B) De tipo superior: 2.00
 
-Por solicitud de revalidación de estudios de educación básica: 2.00
+VII. Por solicitud de revalidación de estudios de educación básica: 2.00
 
-Consulta de archivo: 1.00
+VIII. Consulta de archivo: 1.00
 
-Por solicitud de equivalencia de estudios de educación básica: 2.00
+IX. Por solicitud de equivalencia de estudios de educación básica: 2.00
 
-Inspección y vigilancia de establecimientos educativos particulares, por alumno inscrito en cada ejercicio escolar:
+X. Inspección y vigilancia de establecimientos educativos particulares, por alumno inscrito en cada ejercicio escolar:
 
-De educación superior: 1.50
+A) De educación superior: 1.50
 
-De educación secundaria: 1.00
+B) De educación secundaria: 1.00
 
-De educación primaria: 1.00
+C) De educación primaria: 1.00
 
-De educación preescolar: 1.00
+D) De educación preescolar: 1.00
 
-De educación inicial: 1.00
+E) De educación inicial: 1.00
 
-Certificación de firmas en documentos oficiales: 2.00
+XI. Certificación de firmas en documentos oficiales: 2.00
 
-Kardex (reposición): 0.20
+XII. Kardex (reposición): 0.20
 
-Duplicado de boleta (público en general): 1.00
+XIII. Duplicado de boleta (público en general): 1.00
 
-Boletas de inicio de ciclo escolar (escuelas particulares): 0.10
+XIV. Boletas de inicio de ciclo escolar (escuelas particulares): 0.10
 
-Reposición de boletas (planteles): 0.10
+XV. Reposición de boletas (planteles): 0.10
 
-Sello del sistema educativo nacional: 2.0
+XVI. Sello del sistema educativo nacional: 2.0
 
-Expedición de constancias: 0.50
+XVII. Expedición de constancias: 0.50
 
-Certificación de título o acta de examen profesional: 4.00
+XVIII. Certificación de título o acta de examen profesional: 4.00
 
-Certificación de firmas en documentos oficiales para el extranjero: 2.00
+XIX. Certificación de firmas en documentos oficiales para el extranjero: 2.00
 
-Bases para la obtención de autorización o reconocimiento de validez oficial de estudios: 6.50
+XX. Bases para la obtención de autorización o reconocimiento de validez oficial de estudios: 6.50
 
-Validación de boletas de educación normal: 1.00
+XXI. Validación de boletas de educación normal: 1.00
 
-Diplomas: 1.00
+XXII. Diplomas: 1.00
 
-Pago de cambio de titular del acuerdo de autorización o reconocimiento de validez oficial de estudios (por nivel educativo): 66.00
+XXIII. Pago de cambio de titular del acuerdo de autorización o reconocimiento de validez oficial de estudios (por nivel educativo): 66.00
 
-Pago de reposición del formato de certificación de estudios de educación normal: 1.50
+XXIV. Pago de reposición del formato de certificación de estudios de educación normal: 1.50
 
-Pago de reposición del formato de título de educación normal: 1.50
+XXV. Pago de reposición del formato de título de educación normal: 1.50
 
-Pago de reposición del formato de certificado de educación normal: 1.50
+XXVI. Pago de reposición del formato de certificado de educación normal: 1.50
 
-Pago del refrendo de autorización o reconocimiento de validez oficial de estudios: 9.00
+XXVII. Pago del refrendo de autorización o reconocimiento de validez oficial de estudios: 9.00
 
-Pago de solicitud de revalidación de nivel secundaria (por grado escolar): 2.00
+XXVIII. Pago de solicitud de revalidación de nivel secundaria (por grado escolar): 2.00
 
-Cambio de nombre de escuela particular (por nivel educativo): 18.00
+XXIX. Cambio de nombre de escuela particular (por nivel educativo): 18.00
 
 #### Capítulo DÉCIMO PRIMERO · REGISTRO DE TÍTULOS PROFESIONALES, EXPEDICIÓN DE CÉDULAS Y CONEXOS
 
@@ -4536,57 +4536,57 @@ Son objeto de pago de derechos los servicios de registro de títulos profesional
 
 Tarifa en UMA
 
-Registro de títulos profesionales:
+I. Registro de títulos profesionales:
 
-De carrera hasta dos años: 12.50
+A) De carrera hasta dos años: 12.50
 
-De carrera hasta cuatro años y de carreras técnicas cualquiera que sea su duración: 2.50
+B) De carrera hasta cuatro años y de carreras técnicas cualquiera que sea su duración: 2.50
 
-De carreras de más de cuatro años: 50.00
+C) De carreras de más de cuatro años: 50.00
 
 Este pago deberá efectuarse dentro de los noventa días naturales siguientes a la fecha de expedición del título.
 
 *REFORMADA, P.O. 17 DE NOVIEMBRE DE 2022*
 
-Expedición de cédula profesional o duplicado:
+II. Expedición de cédula profesional o duplicado:
 
-Cédula profesional estatal o duplicado de manera electrónica: 2.50
+a) Cédula profesional estatal o duplicado de manera electrónica: 2.50
 
-Cédula profesional duplicado 2.50
+b) Cédula profesional duplicado 2.50
 
-Cédula profesional estatal de manera electrónica: 5.00
+c) Cédula profesional estatal de manera electrónica: 5.00
 
 *REFORMADA, P.O. 17 DE NOVIEMBRE DE 2022*
 
-Registro de cédula profesional:
+III. Registro de cédula profesional:
 
-Cédula profesional 2.50
+a) Cédula profesional 2.50
 
-Cédula profesional de manera electrónica: 5.00
+b) Cédula profesional de manera electrónica: 5.00
 
-Registro de cédulas expedidas en otras entidades federativas: 6.00
+IV. Registro de cédulas expedidas en otras entidades federativas: 6.00
 
-Registro de colegios de profesionistas:
+V. Registro de colegios de profesionistas:
 
-Colegios que agrupen profesionistas cuyas carreras sean hasta de dos años: 6.00
+A) Colegios que agrupen profesionistas cuyas carreras sean hasta de dos años: 6.00
 
-Colegios que agrupen profesionistas cuyas carreras sean hasta de cuatro años: 11.50
+B) Colegios que agrupen profesionistas cuyas carreras sean hasta de cuatro años: 11.50
 
-Colegios que agrupen profesionistas cuyas carreras sean más de cuatro años: 17.00
+C) Colegios que agrupen profesionistas cuyas carreras sean más de cuatro años: 17.00
 
 Este pago deberá efectuarse dentro de los 45 días siguientes a la formación de los mismos.
 
-Registro de escuelas y planes de estudio:
+VI. Registro de escuelas y planes de estudio:
 
-Escuelas que impartan enseñanza preparatoria, vocacional, técnica, normal o profesional: 56.50
+A) Escuelas que impartan enseñanza preparatoria, vocacional, técnica, normal o profesional: 56.50
 
-Inscripción anual de planes de estudio, por cada materia: 1.50
+B) Inscripción anual de planes de estudio, por cada materia: 1.50
 
 Este pago deberá efectuarse dentro de los 30 días previos al inicio del periodo escolar
 
-Autorizaciones especiales:
+VII. Autorizaciones especiales:
 
-Para el ejercicio de una o varias especialidades:
+A) Para el ejercicio de una o varias especialidades:
 
 1\. Para carreras hasta de dos años: 1.50
 
@@ -4596,7 +4596,7 @@ Para el ejercicio de una o varias especialidades:
 
 Este pago deberá efectuarse dentro de los noventa días naturales siguientes a la fecha de expedición del título.
 
-A pasantes:
+B) A pasantes:
 
 1\. El término de un año: 1.50
 
@@ -4606,19 +4606,19 @@ A pasantes:
 
 3 Expedición de Carta pasante de manera electrónica: 3.00
 
-Revalidación de estudios profesionales: 1.50
+VIII. Revalidación de estudios profesionales: 1.50
 
-Verificación del número de socios de colegios de profesionistas, por cada una: 6.00
+IX. Verificación del número de socios de colegios de profesionistas, por cada una: 6.00
 
-Trámite de cédula profesional a nivel federal: 3.00
+X. Trámite de cédula profesional a nivel federal: 3.00
 
-Trámite de duplicado de cédula profesional a nivel federal: 3.00
+XI. Trámite de duplicado de cédula profesional a nivel federal: 3.00
 
-Trámite de devolución de documentos originales a nivel federal: 3.00
+XII. Trámite de devolución de documentos originales a nivel federal: 3.00
 
-Trámite de antecedentes profesionales a nivel federal: 3.00
+XIII. Trámite de antecedentes profesionales a nivel federal: 3.00
 
-Otros servicios 1.00
+XIV. Otros servicios 1.00
 
 ###### Artículo 102.
 
@@ -4634,9 +4634,9 @@ Los derechos por el registro en el padrón de arrendadores que lleva la Secretar
 
 Tarifa en UMA
 
-Por los contratos de arrendamiento: 3.00
+I. Por los contratos de arrendamiento: 3.00
 
-Por los actos, contratos y convenios no incluidos en la fracción anterior: 2.00
+II. Por los actos, contratos y convenios no incluidos en la fracción anterior: 2.00
 
 #### Capítulo DÉCIMO TERCERO · SERVICIOS CATASTRALES
 
@@ -4710,37 +4710,37 @@ Concepto Tarifa en UMA
 
 *REFORMADA, P.O. 25 DE MARZO DE 2019*
 
-Legalización de firma para documentos escolares y otros: 3.00
+I. Legalización de firma para documentos escolares y otros: 3.00
 
-Certificación de firmas: 1.50
-
-*REFORMADA, P.O. 25 DE MARZO DE 2019*
-
-Certificaciones 1.50
+II. Certificación de firmas: 1.50
 
 *REFORMADA, P.O. 25 DE MARZO DE 2019*
 
-Apostilla para todos los documentos: 6.00
+III. Certificaciones 1.50
 
-Copias certificadas expedidas por el Poder
+*REFORMADA, P.O. 25 DE MARZO DE 2019*
+
+IV. Apostilla para todos los documentos: 6.00
+
+V. Copias certificadas expedidas por el Poder
 
 Judicial y el Tribunal de
 
 Justicia Administrativa, sin importar el volumen: 3.50
 
-Certificado de "no adeudo" por cada impuesto, derecho o contribución que comprenda: 1.00
+VI. Certificado de "no adeudo" por cada impuesto, derecho o contribución que comprenda: 1.00
 
-Certificados de fecha de pago de créditos fiscales: 1.00
+VII. Certificados de fecha de pago de créditos fiscales: 1.00
 
-Cualquiera otra certificación que se expida por autoridad distinta de las anteriores:
+VIII. Cualquiera otra certificación que se expida por autoridad distinta de las anteriores:
 
-Por la primera hoja: 1.00
+A) Por la primera hoja: 1.00
 
-Por las siguientes hojas y hasta cincuenta: 0.15
+B) Por las siguientes hojas y hasta cincuenta: 0.15
 
-Por las siguientes hojas y más de cincuenta: 0.10
+C) Por las siguientes hojas y más de cincuenta: 0.10
 
-Copias simples: 0.01
+IX. Copias simples: 0.01
 
 Por los servicios de certificación de documentos y firmas, se pagará por concepto de derechos la tarifa señalada en el presente artículo cuando la dependencia no tenga un concepto de cobro específico contenido en esta Ley.
 
@@ -4794,15 +4794,15 @@ Concepto Tarifa en UMA
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
 
-EN MEDIOS INFORMÁTICOS POR UNIDAD
+I. EN MEDIOS INFORMÁTICOS POR UNIDAD
 
-DISCO COMPACTO (CD) 0.15
+A) DISCO COMPACTO (CD) 0.15
 
-DISCO VERSÁTIL DIGITAL (DVD). 0.25
+B) DISCO VERSÁTIL DIGITAL (DVD). 0.25
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
 
-IMPRESIONES POR CADA HOJA 0.02
+II. IMPRESIONES POR CADA HOJA 0.02
 
 Los solicitantes que proporcionen el material señalado en los incisos a) y b) de la fracción I de este artículo, en el que será reproducida la información pública, quedarán exentos del pago previsto en este artículo.
 
@@ -4822,11 +4822,11 @@ Los derechos por los servicios de control de espacios para eventos dentro del te
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
 
-137.00 UMA por un año por espacio.
+I. 137.00 UMA por un año por espacio.
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
 
-69.00 UMA por semestre por espacio.
+II. 69.00 UMA por semestre por espacio.
 
 #### Capítulo VIGÉSIMO BIS · DE LOS SERVICIOS EN MATERIA DE CULTURA
 
@@ -4838,7 +4838,7 @@ Los servicios que preste la Secretaría de Cultura, se pagarán previamente por 
 
 *REFORMADO [N. DE E. REPUBLICADO ESTE PÁRRAFO], P.O. 22 DE DICIEMBRE DE 2025*
 
-Centro Cultural Jardín Borda:
+I) Centro Cultural Jardín Borda:
 
 *[N. DE E. VÉASE TABLA EN EL P.O. DE 17 DE NOVIEMBRE DE 2022, PÁGINA 45.]*
 
@@ -4884,7 +4884,7 @@ IV) El Museo del Agrarismo, Ex Hacienda de Chinameca:
 
 *REFORMADO [N. DE E. REPUBLICADO ESTE PÁRRAFO], P.O. 22 DE DICIEMBRE DE 2025*
 
-El Museo de la Independencia Sitio de Cuautla:
+V) El Museo de la Independencia Sitio de Cuautla:
 
 *[N. DE E. VÉASE TABLA EN EL P.O. DE 17 DE NOVIEMBRE DE 2022, PÁGINA 47.]*
 
@@ -5050,11 +5050,11 @@ Núm. CONCEPTO TARIFA UMA
 
 Por el registro, certificación y autorización del libro bitácora, que documenten el control y registro de las actividades y acciones en materia de protección civil siguientes, se causará un derecho por la cantidad equivalente a 5.00 UMA:
 
-De las asociadas al registro de asesor;
+a) De las asociadas al registro de asesor;
 
-De las asociadas al registro capacitador; y
+b) De las asociadas al registro capacitador; y
 
-De documentos y evidencia fotográfica del desarrollo de los simulacros.
+c) De documentos y evidencia fotográfica del desarrollo de los simulacros.
 
 Por las actividades y acciones a que refiere este artículo en relación con los artículos 3, fracción XIII, 85 párrafo tercero de la Ley Estatal de Protección Civil de Morelos y 47, 50 y 165 del Reglamento de la Ley Estatal de Protección Civil de Morelos, se causará un derecho por la cantidad equivalente a 5.00 UMA.
 
@@ -5108,7 +5108,7 @@ Los derechos por los servicios en materia de expedición de hojas de servicio y 
 
 Los derechos causados por el avalúo de bienes inmuebles y muebles, aprobados por la Comisión de Avalúos de Bienes Estatales, se causarán y se pagarán previamente por los interesados conforme a esta Ley:
 
-Por los dictámenes valuatorios individuales de terrenos urbanos, con base en superficie valuada:
+I. Por los dictámenes valuatorios individuales de terrenos urbanos, con base en superficie valuada:
 
 SUPERFICIE Tarifa en UMA´s
 
@@ -5122,11 +5122,11 @@ DE: A:
 
 DE 6001 M2 EN ADELANTE: 30.00
 
-Por los dictámenes valuatorios por justipreciación de rentas de terrenos o terrenos con construcción propias se pagará un derecho por la cantidad equivalente a 20.00 UMA’s;
+II. Por los dictámenes valuatorios por justipreciación de rentas de terrenos o terrenos con construcción propias se pagará un derecho por la cantidad equivalente a 20.00 UMA’s;
 
-Por los dictámenes valuatorios por justipreciación de rentas de terrenos o terrenos con construcción de locales, oficinas o cualquier otro, para uso propio, se pagará un derecho por la cantidad equivalente a 20.00 UMA’s;
+III. Por los dictámenes valuatorios por justipreciación de rentas de terrenos o terrenos con construcción de locales, oficinas o cualquier otro, para uso propio, se pagará un derecho por la cantidad equivalente a 20.00 UMA’s;
 
-Por los dictámenes valuatorios de terrenos o terrenos con construcción con valor comercial para adquisición o enajenación:
+IV. Por los dictámenes valuatorios de terrenos o terrenos con construcción con valor comercial para adquisición o enajenación:
 
 SUPERFICIE Tarifa en UMA´s
 
@@ -5140,7 +5140,7 @@ DE: A:
 
 DE 9001 M2 EN ADELANTE: 50.00
 
-Por los dictámenes valuatorios de terrenos o terrenos con construcción con valor para indemnización por expropiación:
+V. Por los dictámenes valuatorios de terrenos o terrenos con construcción con valor para indemnización por expropiación:
 
 SUPERFICIE Tarifa en UMA´s
 
@@ -5154,11 +5154,11 @@ DE: A:
 
 DE 9001 M2 EN ADELANTE: 30.00
 
-Por la actualización de dictámenes valuatorios de terrenos o terrenos con construcción de cualquier índole, se pagará un derecho por la cantidad equivalente a 20.00 UMA’s;
+VI. Por la actualización de dictámenes valuatorios de terrenos o terrenos con construcción de cualquier índole, se pagará un derecho por la cantidad equivalente a 20.00 UMA’s;
 
-Por la ratificación de dictámenes valuatorios de bienes inmuebles se pagará un derecho por la cantidad equivalente a 10.00 UMA’s;
+VII. Por la ratificación de dictámenes valuatorios de bienes inmuebles se pagará un derecho por la cantidad equivalente a 10.00 UMA’s;
 
-Por los dictámenes valuatorios de bienes muebles para conocer su valor comercial, de enajenación o de arrendamiento:
+VIII. Por los dictámenes valuatorios de bienes muebles para conocer su valor comercial, de enajenación o de arrendamiento:
 
 UNIDADES O PIEZAS Tarifa en UMA´s
 
@@ -5172,7 +5172,7 @@ DE: A:
 
 DE 3001 UNIDADES O PIEZAS EN ADELANTE: 21.00
 
-Por los dictámenes valuatorios para baja o desecho de bienes muebles:
+IX. Por los dictámenes valuatorios para baja o desecho de bienes muebles:
 
 UNIDADES O PIEZAS Tarifa en UMA´s
 
@@ -5202,17 +5202,9 @@ Tarifa en UMA´s
 
 *REFORMADA [N. DE E. CON SUS INCISOS Y NUMERALES], P.O. 29 DE ENERO DE 2020*
 
-POR LA MEDICIÓN DE SUPERFICIES EN CAMPO:
+I. POR LA MEDICIÓN DE SUPERFICIES EN CAMPO:
 
-PERIMETRAL POR METRO CUADRADO
-
-1 DE 0.00 A 2 000.00 M2 0.05
-
-2 DE 2 001.00 A 10 000.00 M2 0.04
-
-3 DE 10 001.00 M2 EN ADELANTE 0.02
-
-CURVAS DE NIVEL POR METRO CUADRADO
+A) PERIMETRAL POR METRO CUADRADO
 
 1 DE 0.00 A 2 000.00 M2 0.05
 
@@ -5220,9 +5212,17 @@ CURVAS DE NIVEL POR METRO CUADRADO
 
 3 DE 10 001.00 M2 EN ADELANTE 0.02
 
-BARRANCA POR METRO LINEAL 1.00
+B) CURVAS DE NIVEL POR METRO CUADRADO
 
-LOTIFICACIONES POR LOTE
+1 DE 0.00 A 2 000.00 M2 0.05
+
+2 DE 2 001.00 A 10 000.00 M2 0.04
+
+3 DE 10 001.00 M2 EN ADELANTE 0.02
+
+C) BARRANCA POR METRO LINEAL 1.00
+
+D) LOTIFICACIONES POR LOTE
 
 1 URBANOS
 
@@ -5246,7 +5246,7 @@ LOTIFICACIONES POR LOTE
 
 2.5 POR LOTE DE 10.00 HA EN ADELANTE 85.00
 
-REPLANTEO POR METRO CUADRADO
+E) REPLANTEO POR METRO CUADRADO
 
 1 DE 0.00 A 2 000.00 M2 0.05
 
@@ -5254,43 +5254,43 @@ REPLANTEO POR METRO CUADRADO
 
 3 DE 10 001.00 M2 EN ADELANTE 0.02
 
-VERIFICACIÓN DE SUPERFICIE EN CAMPO
+II. VERIFICACIÓN DE SUPERFICIE EN CAMPO
 
 POR LÍNEA DE CONTROL 69.00
 
-ESCANEO DE PLANOS POR LÍNEA DE
+III. ESCANEO DE PLANOS POR LÍNEA DE
 
 TAMAÑO 90 X 90 CM. EN ARCHIVO DIGITAL 1.00
 
-IMPRESIÓN DE IMAGEN A COLOR
+IV. IMPRESIÓN DE IMAGEN A COLOR
 
 TAMAÑO 90 X 90 CM 2.50
 
-PLANO BLANCO Y NEGRO, TAMAÑO 90 X 90 CM 0.50
+V. PLANO BLANCO Y NEGRO, TAMAÑO 90 X 90 CM 0.50
 
-IMPRESIÓN A COLOR LÍNEAS, TAMAÑO 90 X 90 CM 1.00
+VI. IMPRESIÓN A COLOR LÍNEAS, TAMAÑO 90 X 90 CM 1.00
 
-ESCRITURACIÓN DE LOTES
+VII. ESCRITURACIÓN DE LOTES
 
-DE 1 M2 HASTA 150 M2 41.50
+A) DE 1 M2 HASTA 150 M2 41.50
 
-DE 150.01 M2 HASTA 300 M2 75.50
+B) DE 150.01 M2 HASTA 300 M2 75.50
 
-DE 300.01 M2 EN ADELANTE 110.00
+C) DE 300.01 M2 EN ADELANTE 110.00
 
-CESIÓN DE DERECHOS 21.00
+VIII. CESIÓN DE DERECHOS 21.00
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2017*
 
-COPIAS CERTIFICADAS DE EXPEDIENTES EN MATERIA DE RESERVAS TERRITORIALES:
+IX. COPIAS CERTIFICADAS DE EXPEDIENTES EN MATERIA DE RESERVAS TERRITORIALES:
 
-POR LA PRIMERA HOJA: 1.00
+A) POR LA PRIMERA HOJA: 1.00
 
-A PARTIR DE DOS HOJAS
+B) A PARTIR DE DOS HOJAS
 
 Y HASTA CINCUENTA 0.15
 
-A PARTIR DE CINCUENTA Y
+C) A PARTIR DE CINCUENTA Y
 
 UN HOJAS: 0.10
 
@@ -5302,23 +5302,23 @@ UN HOJAS: 0.10
 
 Los ingresos que reciba el Estado por concepto de productos serán los siguientes:
 
-Enajenación, arrendamiento, uso y explotación de bienes muebles e inmuebles;
+I. Enajenación, arrendamiento, uso y explotación de bienes muebles e inmuebles;
 
-Utilidad por acciones y participaciones en sociedades o empresas; rendimiento por otras inversiones en créditos y valores y recuperaciones de inversiones en acciones, créditos y valores;
+II. Utilidad por acciones y participaciones en sociedades o empresas; rendimiento por otras inversiones en créditos y valores y recuperaciones de inversiones en acciones, créditos y valores;
 
-Publicaciones oficiales;
+III. Publicaciones oficiales;
 
-Impresos y papel especial;
+IV. Impresos y papel especial;
 
-Bienes vacantes;
+V. Bienes vacantes;
 
-De servicios de derecho privado que presten los Organismos Descentralizados y Empresas de Participación Estatal;
+VI. De servicios de derecho privado que presten los Organismos Descentralizados y Empresas de Participación Estatal;
 
 Cuando los organismos descentralizados estatales, municipales o intermunicipales presten servicios públicos en sus funciones de derecho público tendrán la naturaleza de derechos.
 
-Almacenaje; y
+VII. Almacenaje; y
 
-Otros no especificados.
+VIII. Otros no especificados.
 
 #### Capítulo SEGUNDO · ENAJENACIÓN, ARRENDAMIENTO, USO O EXPLOTACIÓN DE BIENES MUEBLES E INMUEBLES
 
@@ -5358,9 +5358,9 @@ Por las publicaciones que lleve a cabo el Gobierno del Estado, se pagará lo (si
 
 Tarifa en UMA
 
-BOLETÍN JUDICIAL:
+I. BOLETÍN JUDICIAL:
 
-VENTA DE EJEMPLARES:
+A) VENTA DE EJEMPLARES:
 
 1\. SUSCRIPCIÓN SEMESTRAL ENERO-JUNIO: 10.00
 
@@ -5372,7 +5372,7 @@ VENTA DE EJEMPLARES:
 
 5\. EJEMPLAR ATRASADO DEL AÑO: 0.25
 
-INSERCIONES, PUBLICACIONES DE EDICTOS, CONVOCATORIAS,
+B) INSERCIONES, PUBLICACIONES DE EDICTOS, CONVOCATORIAS,
 
 AVISOS Y OTROS QUE SE AUTORICEN DE LAS AUTORIDADES
 
@@ -5384,9 +5384,9 @@ Los ingresos que se generen por estas tarifas se administrarán por el Consejo d
 
 Tarifa en UMA
 
-DEL PERIÓDICO OFICIAL "TIERRA Y LIBERTAD":
+II. DEL PERIÓDICO OFICIAL "TIERRA Y LIBERTAD":
 
-VENTA DE EJEMPLARES:
+A) VENTA DE EJEMPLARES:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2017*
 
@@ -5436,7 +5436,7 @@ REGLAMENTOS E ÍNDICE ANUAL: 1.00
 
 ELECTRÓNICA: 15.00
 
-INSERCIONES: PUBLICACIONES ESPECIALES, EDICTOS, LICITACIONES,
+B) INSERCIONES: PUBLICACIONES ESPECIALES, EDICTOS, LICITACIONES,
 
 CONVOCATORIAS, AVISOS Y OTROS QUE SE AUTORICEN:
 
@@ -5482,9 +5482,9 @@ Por los servicios de almacenaje de bienes en bodegas o locales pertenecientes al
 
 Tarifa en UMA
 
-Cuando los bienes ocupen hasta tres m2 de superficie y hasta tres metros de altura, por día: 31.50
+I. Cuando los bienes ocupen hasta tres m2 de superficie y hasta tres metros de altura, por día: 31.50
 
-Por cada metro o fracción que exceda de la superficie o de la altura mencionada en el párrafo anterior, por día: 16.00
+II. Por cada metro o fracción que exceda de la superficie o de la altura mencionada en el párrafo anterior, por día: 16.00
 
 ###### Artículo 123.
 
@@ -5496,9 +5496,9 @@ Por los bienes embargados y almacenados en las bodegas o locales del Gobierno de
 
 No se pagará el producto de almacenaje en los siguientes casos:
 
-Si los bienes son almacenados en cumplimiento de contrato celebrado por el Gobierno del Estado, excepto cuando señale que se pagarán las cuotas de almacenaje; y
+I. Si los bienes son almacenados en cumplimiento de contrato celebrado por el Gobierno del Estado, excepto cuando señale que se pagarán las cuotas de almacenaje; y
 
-Cuando los bienes almacenados pertenezcan a la Federación, al Gobierno del Estado o a los Municipios.
+II. Cuando los bienes almacenados pertenezcan a la Federación, al Gobierno del Estado o a los Municipios.
 
 *REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
 
@@ -5510,31 +5510,31 @@ Las cuotas de almacenaje que establece este Capítulo deberán pagarse anticipad
 
 Los ingresos que perciba el Estado por concepto de aprovechamientos serán los siguientes:
 
-Rezagos;
+I. Rezagos;
 
-Recargos;
+II. Recargos;
 
-Multas;
+III. Multas;
 
-Reintegros;
+IV. Reintegros;
 
-Gastos de Ejecución;
+V. Gastos de Ejecución;
 
-Fianzas que se hagan efectivas;
+VI. Fianzas que se hagan efectivas;
 
-Conmutación de penas;
+VII. Conmutación de penas;
 
-Indemnizaciones;
+VIII. Indemnizaciones;
 
-Administración de contribuciones federales y municipales;
+IX. Administración de contribuciones federales y municipales;
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2012*
 
-Venta de bases para licitaciones públicas.
+X. Venta de bases para licitaciones públicas.
 
-Aprovechamiento por concepto de viáticos; y
+XI. Aprovechamiento por concepto de viáticos; y
 
-Otros conceptos no especificados.
+XII. Otros conceptos no especificados.
 
 ### Título SÉPTIMO · DE LA COORDINACIÓN FISCAL
 
@@ -5560,17 +5560,17 @@ Son ingresos extraordinarios, todos aquellos que la Hacienda Pública del Estado
 
 Los ingresos a que se refiere el artículo que antecede, serán por los conceptos siguientes:
 
-Empréstitos;
+I. Empréstitos;
 
-Expropiaciones;
+II. Expropiaciones;
 
-Impuestos y derechos extraordinarios;
+III. Impuestos y derechos extraordinarios;
 
-Aportaciones para obras de beneficencia social;
+IV. Aportaciones para obras de beneficencia social;
 
-Apoyos y subsidios financieros federales; y
+V. Apoyos y subsidios financieros federales; y
 
-Otras participaciones extraordinarias.
+VI. Otras participaciones extraordinarias.
 
 ## TRANSITORIOS
 
@@ -6084,13 +6084,13 @@ Para efecto de lo anterior, se faculta al fideicomitente y al liquidador, en su 
 
 SEXTA. El procedimiento de liquidación y extinción de los fideicomisos referidos en la Disposición Transitoria Quinta de este Decreto, se ajustará a lo siguiente:
 
-La Secretaría de Hacienda del Poder Ejecutivo Estatal podrá emitir los lineamientos a los que se sujetará la extinción a su cargo, de los fideicomisos a que hace referencia la Disposición Transitoria Quinta, adicionales a las previsiones consignadas en este instrumento, sin contravenirlas, así como realizar los actos necesarios para efectuar dicho procedimiento, conforme la normativa aplicable. Lo anterior, con excepción del Fondo para la Atención de Infraestructura y Administración Municipal, y el Fondo para el Desarrollo y Fortalecimiento Municipal del Estado de Morelos;
+I. La Secretaría de Hacienda del Poder Ejecutivo Estatal podrá emitir los lineamientos a los que se sujetará la extinción a su cargo, de los fideicomisos a que hace referencia la Disposición Transitoria Quinta, adicionales a las previsiones consignadas en este instrumento, sin contravenirlas, así como realizar los actos necesarios para efectuar dicho procedimiento, conforme la normativa aplicable. Lo anterior, con excepción del Fondo para la Atención de Infraestructura y Administración Municipal, y el Fondo para el Desarrollo y Fortalecimiento Municipal del Estado de Morelos;
 
-Asimismo, dicha Secretaría informará al Congreso del Estado sobre la extinción que hubiere efectuado en términos del presente Decreto;
+II. Asimismo, dicha Secretaría informará al Congreso del Estado sobre la extinción que hubiere efectuado en términos del presente Decreto;
 
-Para efectos de la extinción de los fideicomisos a que se refiere esta disposición transitoria, se deberá enviar la instrucción correspondiente a la institución fiduciaria respectiva con apego a lo previsto por la Ley General de Títulos y Operaciones de Crédito y demás normativa aplicable, y
+III. Para efectos de la extinción de los fideicomisos a que se refiere esta disposición transitoria, se deberá enviar la instrucción correspondiente a la institución fiduciaria respectiva con apego a lo previsto por la Ley General de Títulos y Operaciones de Crédito y demás normativa aplicable, y
 
-Los casos no previstos en la presente disposición, se resolverán por la autoridad que funja como liquidadora en términos de los lineamientos que correspondan.
+IV. Los casos no previstos en la presente disposición, se resolverán por la autoridad que funja como liquidadora en términos de los lineamientos que correspondan.
 
 SÉPTIMA. A partir de la entrada en vigor del presente Decreto, se extingue el organismo público dotado de personalidad y patrimonio propio denominado Fondo para el Desarrollo y Fortalecimiento Municipal del Estado de Morelos, a que se refiere el artículo 2 de la Ley del Fondo para el Desarrollo y Fortalecimiento Municipal del Estado de Morelos abrogada en virtud del presente instrumento.
 

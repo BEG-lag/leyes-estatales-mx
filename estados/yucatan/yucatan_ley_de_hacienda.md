@@ -174,13 +174,13 @@ El impuesto a que se refiere este capítulo, se causará cuando se dé cualquier
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Se transfiera la propiedad del vehículo en cualquier forma; salvo la que se realice entre cónyuges y/o parientes en línea directa ascendente y descendente, hasta el primer grado; previa comprobación del parentesco, ante la Agencia de Administración Fiscal de Yucatán;
+I. Se transfiera la propiedad del vehículo en cualquier forma; salvo la que se realice entre cónyuges y/o parientes en línea directa ascendente y descendente, hasta el primer grado; previa comprobación del parentesco, ante la Agencia de Administración Fiscal de Yucatán;
 
 La salvedad señalada en el párrafo anterior, no aplica para los vehículos sin el registro correspondiente ante el Registro Estatal de Control Vehicular.
 
-Se entregue el vehículo al adquirente; o
+II. Se entregue el vehículo al adquirente; o
 
-Se perciban total o parcialmente los ingresos;
+III. Se perciban total o parcialmente los ingresos;
 
 ##### Sección SEXTA · DE LA ÉPOCA DE PAGO
 
@@ -212,15 +212,15 @@ Son solidariamente responsables del pago de este impuesto:
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Los retenedores a que se refiere el artículo anterior;
+I. Los retenedores a que se refiere el artículo anterior;
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Los funcionarios y empleados públicos que autoricen cualquier trámite relacionado con vehículos por los que se debió haber pagado este impuesto, sin haberse cerciorado de su pago, y
+II. Los funcionarios y empleados públicos que autoricen cualquier trámite relacionado con vehículos por los que se debió haber pagado este impuesto, sin haberse cerciorado de su pago, y
 
 *ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Quienes reciban en consignación o comisión, para su enajenación, vehículos usados, por el adeudo del impuesto que en su caso existiera.
+III. Quienes reciban en consignación o comisión, para su enajenación, vehículos usados, por el adeudo del impuesto que en su caso existiera.
 
 #### Capítulo II · IMPUESTO SOBRE EL EJERCICIO PROFESIONAL
 
@@ -282,19 +282,19 @@ Las personas físicas y morales que perciban ingresos a lo que se refiere el art
 
 Las personas obligadas a efectuar la retención del impuesto señalado en el artículo 20-Bis, deberán:
 
-Presentar aviso de alta o aumento de obligaciones por el inicio de la retención del impuesto, de conformidad al Código Fiscal del Estado de Yucatán.
+I. Presentar aviso de alta o aumento de obligaciones por el inicio de la retención del impuesto, de conformidad al Código Fiscal del Estado de Yucatán.
 
-Retener el impuesto que se cause conforme a las disposiciones de esta ley y expedir al prestador de servicios profesionales la constancia de la retención dentro de los cinco días siguientes a la fecha en que se efectuó dicha retención, en el formato que para tal efecto autorice la Agencia de Administración Fiscal de Yucatán mediante reglas de carácter general.
+II. Retener el impuesto que se cause conforme a las disposiciones de esta ley y expedir al prestador de servicios profesionales la constancia de la retención dentro de los cinco días siguientes a la fecha en que se efectuó dicha retención, en el formato que para tal efecto autorice la Agencia de Administración Fiscal de Yucatán mediante reglas de carácter general.
 
-Presentar declaraciones mensuales definitivas del impuesto retenido y enterarlo en términos de este capítulo.
+III. Presentar declaraciones mensuales definitivas del impuesto retenido y enterarlo en términos de este capítulo.
 
 El retenedor estará obligado a presentar las declaraciones señaladas en el párrafo anterior, aun cuando no exista impuesto a pagar, mientras no presente el aviso de disminución de sus obligaciones como retenedor o suspensión de actividades.
 
 En caso de que la persona que presto los servicios profesionales y se le retuvo el impuesto de conformidad con este capítulo, no se encuentre inscrita en el Registro Estatal de Contribuyentes, la autoridad fiscal con la presentación de la declaración del retenedor, dará por inscrita a la persona prestadora de los servicios profesionales en el Registro Estatal de Contribuyentes con la obligación de cubrir el impuesto sobre el ejercicio profesional.
 
-Llevar los registros contables, que permitan identificar los importes de las retenciones que de conformidad con este capítulo estén obligados a efectuar.
+IV. Llevar los registros contables, que permitan identificar los importes de las retenciones que de conformidad con este capítulo estén obligados a efectuar.
 
-Rendir la información relativa a los servicios prestados por las personas sujetas del impuesto señalado en este capítulo, de conformidad con las disposiciones de carácter general que para el efecto emita la Agencia de Administración Fiscal de Yucatán.
+V. Rendir la información relativa a los servicios prestados por las personas sujetas del impuesto señalado en este capítulo, de conformidad con las disposiciones de carácter general que para el efecto emita la Agencia de Administración Fiscal de Yucatán.
 
 ###### Artículo 20-QUATER.
 
@@ -408,25 +408,25 @@ Pagarán este impuesto las personas físicas que perciban ingresos por la enajen
 
 Para los efectos de esta Sección, se consideran ingresos por enajenación de inmuebles, los que deriven de:
 
-Toda transmisión de propiedad, aún en la que el enajenante se reserve el dominio del bien enajenado;
+I. Toda transmisión de propiedad, aún en la que el enajenante se reserve el dominio del bien enajenado;
 
-Las adjudicaciones, aun cuando se realicen a favor del acreedor;
+II. Las adjudicaciones, aun cuando se realicen a favor del acreedor;
 
-La aportación a una sociedad o asociación;
+III. La aportación a una sociedad o asociación;
 
-La que se realiza a través del fideicomiso, en los siguientes casos:
+IV. La que se realiza a través del fideicomiso, en los siguientes casos:
 
-En el acto en el que el fideicomitente designe o se obliga a designar fideicomisario diverso de él y siempre que no tenga derecho a readquirir del fiduciario los bienes, y
+a) En el acto en el que el fideicomitente designe o se obliga a designar fideicomisario diverso de él y siempre que no tenga derecho a readquirir del fiduciario los bienes, y
 
-En el acto en el que el fideicomitente pierda el derecho a readquirir los bienes del fiduciario, si se hubiera reservado tal derecho.
+b) En el acto en el que el fideicomitente pierda el derecho a readquirir los bienes del fiduciario, si se hubiera reservado tal derecho.
 
-La cesión de los derechos que se tengan sobre los bienes afectos al fideicomiso, en cualquiera de los siguientes momentos:
+V. La cesión de los derechos que se tengan sobre los bienes afectos al fideicomiso, en cualquiera de los siguientes momentos:
 
-En el acto en el que el fideicomisario designado ceda sus derechos o dé instrucciones al fiduciario para que transmita la propiedad de los bienes a un tercero. En estos casos se considerará que el fideicomisario adquiere los bienes en el acto de su designación y que los enajena en el momento de ceder sus derechos o de dar dichas instrucciones, y
+a) En el acto en el que el fideicomisario designado ceda sus derechos o dé instrucciones al fiduciario para que transmita la propiedad de los bienes a un tercero. En estos casos se considerará que el fideicomisario adquiere los bienes en el acto de su designación y que los enajena en el momento de ceder sus derechos o de dar dichas instrucciones, y
 
-En el acto en el que el fideicomitente ceda sus derechos si entre estos se incluye el de que los bienes se transmitan a su favor.
+b) En el acto en el que el fideicomitente ceda sus derechos si entre estos se incluye el de que los bienes se transmitan a su favor.
 
-La transmisión de dominio de un bien tangible o del derecho para adquirirlo que se efectúe a través de enajenación de títulos de crédito, o de la cesión de derechos que los representen. Lo dispuesto en esta fracción no es aplicable a las acciones o partes sociales.
+VI. La transmisión de dominio de un bien tangible o del derecho para adquirirlo que se efectúe a través de enajenación de títulos de crédito, o de la cesión de derechos que los representen. Lo dispuesto en esta fracción no es aplicable a las acciones o partes sociales.
 
 *ADICIONADO, D.O. 19 DE DICIEMBRE DE 2013*
 
@@ -504,15 +504,15 @@ Para los efectos de este artículo, los contribuyentes deberán acreditar ante e
 
 *REFORMADA, D.O. 19 DE FEBRERO DE 2014*
 
-Credencial de elector vigente.
+I. Credencial de elector vigente.
 
 *REFORMADA, D.O. 30 DE DICIEMBRE DE 2021*
 
-Comprobantes fiscales de los pagos efectuados por la prestación de los servicios de energía eléctrica o de telefonía fija.
+II. Comprobantes fiscales de los pagos efectuados por la prestación de los servicios de energía eléctrica o de telefonía fija.
 
 *REFORMADA, D.O. 19 DE FEBRERO DE 2014*
 
-Estado de cuenta que proporcione alguna institución de las que componen el sistema financiero, por casas comerciales o de tarjetas de crédito no bancarias.
+III. Estado de cuenta que proporcione alguna institución de las que componen el sistema financiero, por casas comerciales o de tarjetas de crédito no bancarias.
 
 *REFORMADO, D.O. 19 DE FEBRERO DE 2014*
 
@@ -540,9 +540,9 @@ Son solidariamente responsables del pago de este impuesto:
 
 *REFORMADA, D.O. 30 DE DICIEMBRE DE 2021*
 
-Los notarios y demás fedatarios que por disposición legal desempeñen funciones notariales y tengan la obligación de calcular y enterar el impuesto conforme a este capítulo, y
+I. Los notarios y demás fedatarios que por disposición legal desempeñen funciones notariales y tengan la obligación de calcular y enterar el impuesto conforme a este capítulo, y
 
-Los funcionarios y empleados públicos que autoricen cualquier trámite relacionado con la enajenación de bienes inmuebles por los que se debió haber pagado este impuesto, sin haberse cerciorado de su pago.
+II. Los funcionarios y empleados públicos que autoricen cualquier trámite relacionado con la enajenación de bienes inmuebles por los que se debió haber pagado este impuesto, sin haberse cerciorado de su pago.
 
 #### Capítulo III · IMPUESTO SOBRE EROGACIONES POR REMUNERACIÓN AL TRABAJO PERSONAL
 
@@ -576,11 +576,11 @@ Están obligados al pago de este impuesto las personas físicas, las personas mo
 
 Para los fines de este impuesto, son residentes en el Estado de Yucatán las personas físicas, las personas morales y los demás sujetos a que se refiere el presente capítulo, que realicen las erogaciones a que se refiere el artículo 21 de esta ley y que:
 
-Habiten transitoria o permanentemente en el Estado.
+I. Habiten transitoria o permanentemente en el Estado.
 
-Cuenten con una o más sucursales, bodegas, instalaciones, locales u oficinas en el Estado.
+II. Cuenten con una o más sucursales, bodegas, instalaciones, locales u oficinas en el Estado.
 
-Realicen las actividades gravadas conforme al presente capítulo.
+III. Realicen las actividades gravadas conforme al presente capítulo.
 
 ###### Artículo 22 BIS.
 
@@ -666,43 +666,43 @@ Los retenedores de este impuesto deberán presentar declaración definitiva del 
 
 Están exentas del pago de este impuesto:
 
-Las erogaciones que se efectúen por concepto de:
+I. Las erogaciones que se efectúen por concepto de:
 
-Indemnizaciones derivadas de la rescisión o terminación de la relación laboral;
+a) Indemnizaciones derivadas de la rescisión o terminación de la relación laboral;
 
-Indemnizaciones por riesgos de trabajo que se concedan de acuerdo con las leyes o contratos respectivos;
+b) Indemnizaciones por riesgos de trabajo que se concedan de acuerdo con las leyes o contratos respectivos;
 
-Pensiones y jubilaciones en los casos de invalidez, vejez, cesantía y muerte;
+c) Pensiones y jubilaciones en los casos de invalidez, vejez, cesantía y muerte;
 
-Participación de los trabajadores en las utilidades de las empresas;
+d) Participación de los trabajadores en las utilidades de las empresas;
 
-Pagos por gastos funerarios, y
+e) Pagos por gastos funerarios, y
 
-Contraprestaciones cubiertas a trabajadores domésticos.
+f) Contraprestaciones cubiertas a trabajadores domésticos.
 
-Las erogaciones que efectúen:
+II. Las erogaciones que efectúen:
 
-(DEROGADO, D.O. 30 DE DICIEMBRE DE 2009)
+a) (DEROGADO, D.O. 30 DE DICIEMBRE DE 2009)
 
 *REFORMADO, D.O. 26 DE DICIEMBRE DE 2006*
 
-Instituciones y asociaciones sin fines de lucro que, exclusivamente, promuevan o realicen asistencia social, actividades culturales, sociales o deportivas no profesionales;
+b) Instituciones y asociaciones sin fines de lucro que, exclusivamente, promuevan o realicen asistencia social, actividades culturales, sociales o deportivas no profesionales;
 
-Sindicatos, agrupaciones de empresarios o de propietarios en cámaras, uniones o asociaciones, agrupaciones de profesionistas en institutos, colegios o asociaciones sin fines de lucro;
+c) Sindicatos, agrupaciones de empresarios o de propietarios en cámaras, uniones o asociaciones, agrupaciones de profesionistas en institutos, colegios o asociaciones sin fines de lucro;
 
-Instituciones de beneficencia reconocidas como tales por el Ejecutivo del Estado;
+d) Instituciones de beneficencia reconocidas como tales por el Ejecutivo del Estado;
 
-Partidos y agrupaciones políticas debidamente constituidos conforme a la ley de la materia;
+e) Partidos y agrupaciones políticas debidamente constituidos conforme a la ley de la materia;
 
-(DEROGADO, D.O. 24 DE DICIEMBRE DE 2007)
+f) (DEROGADO, D.O. 24 DE DICIEMBRE DE 2007)
 
-Ejidos y comunidades;
+g) Ejidos y comunidades;
 
-Uniones de ejidos y de comunidades;
+h) Uniones de ejidos y de comunidades;
 
-Empresas sociales constituidas por avecindados e hijos de ejidatarios con derechos a salvo, y
+i) Empresas sociales constituidas por avecindados e hijos de ejidatarios con derechos a salvo, y
 
-Unidades agrícolas industriales de la mujer campesina.
+j) Unidades agrícolas industriales de la mujer campesina.
 
 ##### Sección OCTAVA · DE LOS ESTÍMULOS FISCALES
 
@@ -720,17 +720,17 @@ La fecha de inicio de actividades será la que se señale en el formulario de re
 
 No están comprendidas en el supuesto previsto en el artículo anterior quienes:
 
-Con anterioridad a la entrada en vigor de esta disposición ya estuvieren operando;
+I. Con anterioridad a la entrada en vigor de esta disposición ya estuvieren operando;
 
-Las que provengan de la escisión o fusión de sociedades, en los términos de la legislación aplicable;
+II. Las que provengan de la escisión o fusión de sociedades, en los términos de la legislación aplicable;
 
-Las que reanuden actividades;
+III. Las que reanuden actividades;
 
-Las que cambien de denominación o razón social, o
+IV. Las que cambien de denominación o razón social, o
 
 *REFORMADA, D.O. 23 DE NOVIEMBRE DE 2021*
 
-Aquellas cuyos trabajadores provengan de sustitución patronal.
+V. Aquellas cuyos trabajadores provengan de sustitución patronal.
 
 ###### Artículo 27 C.
 
@@ -762,21 +762,21 @@ Las personas físicas, morales o unidades económicas que subcontraten con un in
 
 *REFORMADA, D.O. 23 DE NOVIEMBRE DE 2021*
 
-Retener el impuesto que se cause conforme a las disposiciones de esta ley y expedir al prestador de servicios especializados o de ejecución de obras especializada la constancia de la retención dentro de los cinco días siguientes a la fecha en que se efectuó dicha retención, en el formato que para tal efecto autorice la Agencia de Administración Fiscal de Yucatán mediante reglas de carácter general.
+I. Retener el impuesto que se cause conforme a las disposiciones de esta ley y expedir al prestador de servicios especializados o de ejecución de obras especializada la constancia de la retención dentro de los cinco días siguientes a la fecha en que se efectuó dicha retención, en el formato que para tal efecto autorice la Agencia de Administración Fiscal de Yucatán mediante reglas de carácter general.
 
 *REFORMADA, D.O. 23 DE NOVIEMBRE DE 2021*
 
-Presentar aviso por cada uno de los establecimientos en donde contraten los servicios especializados o de ejecución de obras especializadas; dicho aviso deberá presentarse mediante las formas aprobadas por la Agencia de Administración Fiscal de Yucatán a través de reglas de carácter general, dentro de los cinco días siguientes a la firma del contrato suscrito o al primer mes de inicio de la prestación de los servicios o bien, de la fecha en que se hubieran modificado las condiciones o términos en los que se contrató el servicio.
+II. Presentar aviso por cada uno de los establecimientos en donde contraten los servicios especializados o de ejecución de obras especializadas; dicho aviso deberá presentarse mediante las formas aprobadas por la Agencia de Administración Fiscal de Yucatán a través de reglas de carácter general, dentro de los cinco días siguientes a la firma del contrato suscrito o al primer mes de inicio de la prestación de los servicios o bien, de la fecha en que se hubieran modificado las condiciones o términos en los que se contrató el servicio.
 
 En el aviso a que se refiere esta fracción deberá especificarse que la persona con la que se suscribió el contrato de prestación de servicios especializados o de ejecución de obras especializadas se encuentra inscrita en el Registro Estatal de Contribuyentes; en caso de no hacerlo, la autoridad fiscal tendrá por inscrito en el Registro Estatal de Contribuyentes al prestador de servicios especializados o de ejecución de obras especializadas con la obligación de cubrir el impuesto sobre erogaciones por remuneración al trabajo personal.
 
 *ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Presentar aviso de alta o aumento de obligaciones por el inicio de la retención del impuesto, este aviso se presentará de forma simultánea con el aviso señalado en la fracción anterior, dentro de los cinco días siguientes a la firma del contrato suscrito o al primer mes de inicio de la prestación de los servicios.
+III. Presentar aviso de alta o aumento de obligaciones por el inicio de la retención del impuesto, este aviso se presentará de forma simultánea con el aviso señalado en la fracción anterior, dentro de los cinco días siguientes a la firma del contrato suscrito o al primer mes de inicio de la prestación de los servicios.
 
 *ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Presentar declaraciones mensuales definitivas del impuesto retenido y enterarlo en términos de este capítulo.
+IV. Presentar declaraciones mensuales definitivas del impuesto retenido y enterarlo en términos de este capítulo.
 
 *REFORMADO, D.O. 23 DE NOVIEMBRE DE 2021*
 
@@ -784,11 +784,11 @@ El retenedor estará obligado a presentar sus declaraciones, aun cuando no exist
 
 *ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Llevar los registros contables, que permitan identificar los importes de las retenciones que de conformidad con este capítulo estén obligados a efectuar.
+V. Llevar los registros contables, que permitan identificar los importes de las retenciones que de conformidad con este capítulo estén obligados a efectuar.
 
 *REFORMADA, D.O. 23 DE NOVIEMBRE DE 2021*
 
-Rendir la información relativa a los trabajos subcontratados o recibidos de prestadores de servicios especializados o de ejecución de obras especializadas, de conformidad con las disposiciones de carácter general que para el efecto emita la Agencia de Administración Fiscal de Yucatán.
+VI. Rendir la información relativa a los trabajos subcontratados o recibidos de prestadores de servicios especializados o de ejecución de obras especializadas, de conformidad con las disposiciones de carácter general que para el efecto emita la Agencia de Administración Fiscal de Yucatán.
 
 ###### Artículo 27 F.
 
@@ -798,11 +798,11 @@ La retención a que se refiere el artículo 22 Bis se determinará conforme a lo
 
 *REFORMADA, D.O. 23 DE NOVIEMBRE DE 2021*
 
-El comprobante fiscal que expida el prestador de servicios especializados o de ejecución de obras especializadas señalará, en forma expresa y por separado, los importes de los conceptos por los que se cause el impuesto; la suma de dichos importes será la base para el cálculo de la retención.
+I. El comprobante fiscal que expida el prestador de servicios especializados o de ejecución de obras especializadas señalará, en forma expresa y por separado, los importes de los conceptos por los que se cause el impuesto; la suma de dichos importes será la base para el cálculo de la retención.
 
 *REFORMADA, D.O. 23 DE NOVIEMBRE DE 2021*
 
-En caso de que el comprobante no se expida en los términos de la fracción anterior, el retenedor deberá solicitar por escrito, dentro de los cinco días hábiles siguientes a la fecha de expedición del comprobante, al prestador de servicios especializados o de ejecución de obras especializadas, que le dé a conocer por el mismo medio, el importe total de los conceptos por los que se cause el impuesto establecido en el presente capítulo. La suma de dichos importes será la base para la retención.
+II. En caso de que el comprobante no se expida en los términos de la fracción anterior, el retenedor deberá solicitar por escrito, dentro de los cinco días hábiles siguientes a la fecha de expedición del comprobante, al prestador de servicios especializados o de ejecución de obras especializadas, que le dé a conocer por el mismo medio, el importe total de los conceptos por los que se cause el impuesto establecido en el presente capítulo. La suma de dichos importes será la base para la retención.
 
 *REFORMADO, D.O. 23 DE NOVIEMBRE DE 2021*
 
@@ -840,17 +840,17 @@ Cuando no se efectúen las retenciones a que se refiere el artículo 22 Bis y no
 
 Las dependencias y organismos auxiliares de la administración pública estatal o municipal que celebren contratos de obra pública con personas físicas o morales, domiciliadas dentro o fuera del territorio del Estado, por las que se tenga la obligación de pagar el impuesto previsto en el presente capítulo deberán:
 
-Presentar aviso de alta o aumento de obligaciones por el inicio de la retención del impuesto, de conformidad al Código Fiscal del Estado de Yucatán.
+I. Presentar aviso de alta o aumento de obligaciones por el inicio de la retención del impuesto, de conformidad al Código Fiscal del Estado de Yucatán.
 
-Retener el impuesto que se cause conforme a las disposiciones de esta Ley y expedir al contratista de obra pública la constancia de la retención dentro de los cinco días hábiles siguientes a la fecha en que se efectuó dicha retención, en los términos establecidos en las reglas de carácter general que emita la Agencia de Administración Fiscal de Yucatán.
+II. Retener el impuesto que se cause conforme a las disposiciones de esta Ley y expedir al contratista de obra pública la constancia de la retención dentro de los cinco días hábiles siguientes a la fecha en que se efectuó dicha retención, en los términos establecidos en las reglas de carácter general que emita la Agencia de Administración Fiscal de Yucatán.
 
-Presentar declaraciones mensuales del impuesto retenido y enterarlo en términos de este Capítulo.
+III. Presentar declaraciones mensuales del impuesto retenido y enterarlo en términos de este Capítulo.
 
 El retenedor estará obligado a presentar sus declaraciones, aun cuando no exista impuesto a pagar, mientras no presente el aviso de término del contrato o suspensión de actividades como retenedor.
 
-Llevar los registros presupuestales y contables que permitan identificar los importes de las retenciones que conforme a este Capítulo estén obligados a efectuar.
+IV. Llevar los registros presupuestales y contables que permitan identificar los importes de las retenciones que conforme a este Capítulo estén obligados a efectuar.
 
-Rendir la información relativa a los contratos de obra pública sujetos a retención, conforme a las disposiciones de carácter general que para tal efecto emita la Agencia de Administración Fiscal de Yucatán.
+V. Rendir la información relativa a los contratos de obra pública sujetos a retención, conforme a las disposiciones de carácter general que para tal efecto emita la Agencia de Administración Fiscal de Yucatán.
 
 ###### Artículo 27-H TER.
 
@@ -866,9 +866,9 @@ Cuando no se efectúen las retenciones a que se refieren los artículos 22 Quate
 
 Los contribuyentes de este impuesto tienen, además de las obligaciones señaladas en este capítulo y en las demás disposiciones fiscales, las siguientes:
 
-Llevar y conservar su contabilidad de conformidad con el Código Fiscal del Estado de Yucatán, y conforme a las reglas de carácter general que, en su caso, emita la Agencia de Administración Fiscal de Yucatán.
+I. Llevar y conservar su contabilidad de conformidad con el Código Fiscal del Estado de Yucatán, y conforme a las reglas de carácter general que, en su caso, emita la Agencia de Administración Fiscal de Yucatán.
 
-Llevar y conservar los demás documentos que sean necesarios para acreditar que se ha cumplido con las obligaciones fiscales previstas en este capítulo.
+II. Llevar y conservar los demás documentos que sean necesarios para acreditar que se ha cumplido con las obligaciones fiscales previstas en este capítulo.
 
 ###### Artículo 27 J.
 
@@ -876,27 +876,27 @@ Llevar y conservar los demás documentos que sean necesarios para acreditar que 
 
 Los contribuyentes que realicen las erogaciones objeto de este impuesto y que deriven de construcción por obra o tiempo determinado, tendrán, independientemente de las obligaciones de carácter general previstas en este capítulo, las siguientes:
 
-Presentar el Aviso de Inicio de Obra que corresponda al domicilio en donde se realizarán los trabajos, dentro del plazo de diez días hábiles previos al inicio de la construcción, o dentro de los diez días posteriores a la firma del contrato de obra, lo que suceda primero, en el que informarán lo siguiente:
+I. Presentar el Aviso de Inicio de Obra que corresponda al domicilio en donde se realizarán los trabajos, dentro del plazo de diez días hábiles previos al inicio de la construcción, o dentro de los diez días posteriores a la firma del contrato de obra, lo que suceda primero, en el que informarán lo siguiente:
 
-Fecha de inicio de los trabajos.
+a) Fecha de inicio de los trabajos.
 
-Tipo de obra a ejecutar, pública o privada.
+b) Tipo de obra a ejecutar, pública o privada.
 
-Ubicación de la obra.
+c) Ubicación de la obra.
 
-Número de trabajadores.
+d) Número de trabajadores.
 
-Tiempo de duración de la obra.
+e) Tiempo de duración de la obra.
 
-Costo total de mano de obra.
+f) Costo total de mano de obra.
 
-Número de Licencia de Construcción.
+g) Número de Licencia de Construcción.
 
-Número de metros cuadrados de construcción.
+h) Número de metros cuadrados de construcción.
 
 *REFORMADA, D.O. 29 DE DICIEMBRE DE 2022*
 
-Presentar el Aviso de Incidencias de Obra, correspondiente a la suspensión, reanudación, modificación, cancelación y terminación de la obra, dentro de los diez días hábiles siguientes a la fecha de la incidencia.
+II. Presentar el Aviso de Incidencias de Obra, correspondiente a la suspensión, reanudación, modificación, cancelación y terminación de la obra, dentro de los diez días hábiles siguientes a la fecha de la incidencia.
 
 Los avisos a que se refiere este artículo deberán presentarse a través de los medios que para tal efecto disponga la Agencia de Administración Fiscal de Yucatán mediante reglas de carácter general.
 
@@ -952,13 +952,13 @@ Quedan comprendidos en los juegos con cruce de apuestas, independientemente del 
 
 Están obligados al pago de este impuesto las personas físicas y morales que en el Estado, habitual u ocasionalmente:
 
-Organicen, administren, exploten o patrocinen loterías, rifas, sorteos, concursos y juegos con cruce de apuestas legalmente permitidos; asimismo las que obtengan o cobren premios en efectivo, en especie o en el valor de los servicios;
+I. Organicen, administren, exploten o patrocinen loterías, rifas, sorteos, concursos y juegos con cruce de apuestas legalmente permitidos; asimismo las que obtengan o cobren premios en efectivo, en especie o en el valor de los servicios;
 
-Reciban o registren apuestas dentro del Estado, independientemente de que el organizador del evento esté fuera del Estado y/o el desarrollo del evento sea fuera del mismo Estado;
+II. Reciban o registren apuestas dentro del Estado, independientemente de que el organizador del evento esté fuera del Estado y/o el desarrollo del evento sea fuera del mismo Estado;
 
-Cobren los premios derivados de las actividades enunciadas en la fracción primera de este artículo, cuando los billetes, boletos o contraseñas sean cobrados en el Estado, independientemente del lugar en que se realice el evento, y
+III. Cobren los premios derivados de las actividades enunciadas en la fracción primera de este artículo, cuando los billetes, boletos o contraseñas sean cobrados en el Estado, independientemente del lugar en que se realice el evento, y
 
-Reciban o cobren premios en el territorio del Estado, sin importar que el evento se hubiere celebrado fuera de éste.
+IV. Reciban o cobren premios en el territorio del Estado, sin importar que el evento se hubiere celebrado fuera de éste.
 
 ##### Sección TERCERA · DE LA BASE
 
@@ -984,19 +984,19 @@ Este impuesto se determinará y recaudará aplicando a la base gravable la tasa 
 
 *REFORMADA, D.O. 22 DE DICIEMBRE DE 2011*
 
-El 6% al valor nominal de la suma de los billetes, boletos, fichas, tarjetas, contraseñas, documentos, registros distribuidos, o cualquier otro comprobante, así como bandas magnéticas, dispositivos electrónicos, u objetos similares, para participar en loterías, rifas y sorteos. Cuando los billetes, boletos, fichas, tarjetas, contraseñas, documentos, registros, o cualquier otro comprobante, así como bandas magnéticas, dispositivos electrónicos, u objetos similares, sean distribuidos gratuitamente o no se exprese su valor o la suma del valor de éstos sea inferior al monto de los premios, el impuesto se calculará sobre el valor total de los premios;
+I. El 6% al valor nominal de la suma de los billetes, boletos, fichas, tarjetas, contraseñas, documentos, registros distribuidos, o cualquier otro comprobante, así como bandas magnéticas, dispositivos electrónicos, u objetos similares, para participar en loterías, rifas y sorteos. Cuando los billetes, boletos, fichas, tarjetas, contraseñas, documentos, registros, o cualquier otro comprobante, así como bandas magnéticas, dispositivos electrónicos, u objetos similares, sean distribuidos gratuitamente o no se exprese su valor o la suma del valor de éstos sea inferior al monto de los premios, el impuesto se calculará sobre el valor total de los premios;
 
 *REFORMADA, D.O. 22 DE DICIEMBRE DE 2011*
 
-En el caso de organización, realización o explotación de juegos permitidos con cruce y/o captación de apuestas, tasa del 6% sobre el monto total de las apuestas, deduciéndose únicamente el valor del premio que se entregue por quien organice, realice o explote el juego permitido o por quien reciba, registre, cruce o capte las apuestas. Cuando la realización de juegos y concursos en los que el premio se obtenga por la destreza del participante en el uso de máquinas, o bien, en el uso de las mismas intervenga directa o indirectamente el azar el impuesto se determinará aplicando una cuota mensual de \$500.00 por máquina que tenga cada establecimiento.
+II. En el caso de organización, realización o explotación de juegos permitidos con cruce y/o captación de apuestas, tasa del 6% sobre el monto total de las apuestas, deduciéndose únicamente el valor del premio que se entregue por quien organice, realice o explote el juego permitido o por quien reciba, registre, cruce o capte las apuestas. Cuando la realización de juegos y concursos en los que el premio se obtenga por la destreza del participante en el uso de máquinas, o bien, en el uso de las mismas intervenga directa o indirectamente el azar el impuesto se determinará aplicando una cuota mensual de \$500.00 por máquina que tenga cada establecimiento.
 
-En el caso de concursos, el impuesto se determinará aplicando la tasa del 6% sobre el monto total de los ingresos obtenidos por las inscripciones que permitan participar en el evento;
+III. En el caso de concursos, el impuesto se determinará aplicando la tasa del 6% sobre el monto total de los ingresos obtenidos por las inscripciones que permitan participar en el evento;
 
-Quienes obtengan premios derivados de las loterías, rifas, sorteos o concursos a que se refiere esta sección, pagarán el impuesto que resulte de aplicar la tasa del 6% al valor del premio, mismo que será retenido y enterado por el organizador, o por quien organice, realice o explote los eventos, debiendo proporcionar la constancia de retención;
+IV. Quienes obtengan premios derivados de las loterías, rifas, sorteos o concursos a que se refiere esta sección, pagarán el impuesto que resulte de aplicar la tasa del 6% al valor del premio, mismo que será retenido y enterado por el organizador, o por quien organice, realice o explote los eventos, debiendo proporcionar la constancia de retención;
 
 La disposición contenida en el párrafo anterior también se aplica al organizador cuando el boleto premiado no haya sido vendido, y
 
-Quienes obtengan premios derivados de juegos permitidos con cruce o captación de apuestas, pagarán el impuesto que resulte de aplicar la tasa del 6% al valor del premio, mismo que será retenido y enterado por quien organice, realice o explote los eventos, o por quien reciba, registre, cruce o capte las apuestas, debiendo proporcionar la constancia de retención correspondiente.
+V. Quienes obtengan premios derivados de juegos permitidos con cruce o captación de apuestas, pagarán el impuesto que resulte de aplicar la tasa del 6% al valor del premio, mismo que será retenido y enterado por quien organice, realice o explote los eventos, o por quien reciba, registre, cruce o capte las apuestas, debiendo proporcionar la constancia de retención correspondiente.
 
 ##### Sección QUINTA · ÉPOCA DE PAGO
 
@@ -1008,9 +1008,9 @@ El pago de este impuesto deberá efectuarse dentro de los plazos siguientes:
 
 *REFORMADA, D.O. 19 DE DICIEMBRE DE 2013*
 
-Cuando las loterías, las rifas, los sorteos, los concursos y juegos con cruce de apuestas legalmente permitidos se realicen por contribuyentes habituales, se pagará el impuesto mediante declaración mensual definitiva, que presentarán los contribuyentes en las oficinas autorizadas por la Secretaría de Administración y Finanzas o la Agencia de Administración Fiscal de Yucatán, a más tardar el día diez del mes de calendario siguiente a la fecha de la celebración de las loterías, las rifas, los sorteos, los concursos y juegos con cruce de apuestas legalmente permitidos, conjuntamente con el importe del impuesto retenido, a cargo de quien obtuvo el premio, y
+I. Cuando las loterías, las rifas, los sorteos, los concursos y juegos con cruce de apuestas legalmente permitidos se realicen por contribuyentes habituales, se pagará el impuesto mediante declaración mensual definitiva, que presentarán los contribuyentes en las oficinas autorizadas por la Secretaría de Administración y Finanzas o la Agencia de Administración Fiscal de Yucatán, a más tardar el día diez del mes de calendario siguiente a la fecha de la celebración de las loterías, las rifas, los sorteos, los concursos y juegos con cruce de apuestas legalmente permitidos, conjuntamente con el importe del impuesto retenido, a cargo de quien obtuvo el premio, y
 
-Cuando se trate de contribuyentes eventuales, deberán otorgar un depósito equivalente al cincuenta por ciento del impuesto correspondiente al total del boletaje emitido, en efectivo o mediante fianza expedida por institución legalmente autorizada y presentarse ante las autoridades fiscales al día hábil siguiente de la realización del evento o actividad, con el boletaje sobrante en su caso, a fin de determinar los boletos vendidos y como consecuencia, la diferencia a cargo o a favor del contribuyente, con base en los porcentajes establecidos en este capítulo, debiendo enterar en ese mismo día el impuesto a cargo que resulte.
+II. Cuando se trate de contribuyentes eventuales, deberán otorgar un depósito equivalente al cincuenta por ciento del impuesto correspondiente al total del boletaje emitido, en efectivo o mediante fianza expedida por institución legalmente autorizada y presentarse ante las autoridades fiscales al día hábil siguiente de la realización del evento o actividad, con el boletaje sobrante en su caso, a fin de determinar los boletos vendidos y como consecuencia, la diferencia a cargo o a favor del contribuyente, con base en los porcentajes establecidos en este capítulo, debiendo enterar en ese mismo día el impuesto a cargo que resulte.
 
 Lo anterior, sin perjuicio de que la autoridad fiscalizadora intervenga directamente el día en que se celebre la actividad.
 
@@ -1026,25 +1026,25 @@ Los contribuyentes eventuales no podrán iniciar la lotería, rifa, sorteo, conc
 
 No pagarán este impuesto:
 
-Los partidos y organizaciones políticas reconocidas;
+I. Los partidos y organizaciones políticas reconocidas;
 
-Las asociaciones religiosas registradas ante la Secretaría de Gobernación;
+II. Las asociaciones religiosas registradas ante la Secretaría de Gobernación;
 
-Las agencias autorizadas que efectúen los sorteos para la adjudicación de vehículos automotores;
+III. Las agencias autorizadas que efectúen los sorteos para la adjudicación de vehículos automotores;
 
-Las dependencias del Gobierno del Estado;
+IV. Las dependencias del Gobierno del Estado;
 
-Los obtenidos de sorteos de bonos del ahorro nacional y de planes de ahorro administrados por el Patronato del Ahorro Nacional, y
+V. Los obtenidos de sorteos de bonos del ahorro nacional y de planes de ahorro administrados por el Patronato del Ahorro Nacional, y
 
-Cuando se de algunos de los siguientes supuestos:
+VI. Cuando se de algunos de los siguientes supuestos:
 
 *REFORMADO, D.O. 26 DE DICIEMBRE DE 2014*
 
-Los juegos con apuestas y sorteos (sic) se lleven a cabo por personas morales sin fines de lucro autorizadas para recibir donativos deducibles para los efectos de la Ley del Impuesto sobre la Renta, a que se refiere el Artículo 79, fracciones VI, IX y XVII de dicha ley, siempre que destine la totalidad de sus ingresos, una vez descontados los premios efectivamente pagados, a los fines para los cuales fueron constituidas;
+a) Los juegos con apuestas y sorteos (sic) se lleven a cabo por personas morales sin fines de lucro autorizadas para recibir donativos deducibles para los efectos de la Ley del Impuesto sobre la Renta, a que se refiere el Artículo 79, fracciones VI, IX y XVII de dicha ley, siempre que destine la totalidad de sus ingresos, una vez descontados los premios efectivamente pagados, a los fines para los cuales fueron constituidas;
 
-Tratándose de sorteos, cuando todos los participantes obtengan dicha calidad sin sujetarse a pago, a la adquisición de un bien o a la contratación de un servicio, o
+b) Tratándose de sorteos, cuando todos los participantes obtengan dicha calidad sin sujetarse a pago, a la adquisición de un bien o a la contratación de un servicio, o
 
-Tratándose de sorteos, cuando todos los participantes obtengan dicha calidad a título gratuito por el solo hecho de adquirir un bien o contratar un servicio.
+c) Tratándose de sorteos, cuando todos los participantes obtengan dicha calidad a título gratuito por el solo hecho de adquirir un bien o contratar un servicio.
 
 ##### Sección SÉPTIMA · DE LAS OBLIGACIONES
 
@@ -1056,17 +1056,17 @@ Los contribuyentes que organicen, administren, exploten o patrocinen, loterías,
 
 *REFORMADA, D.O. 26 DE DICIEMBRE DE 2014*
 
-Expedir boletos o comprobantes impresos por imprenta autorizada, que den derecho a participar en la lotería, rifa, sorteo, concurso o juego con cruce de apuestas legalmente permitidos numerados progresivamente, en los que se exprese el nombre de la empresa, el tipo de actividad, su costo, los datos de la imprenta autorizada, número de folios de boletos emitidos, la fecha de emisión, y presentarlos junto con la factura respectiva ante la Agencia de Administración Fiscal, para su autorización, cuando menos cinco días hábiles antes de que se lleve a cabo la actividad gravada, así como señalar en los boletos, billetes, contraseñas o instrumentos que permitan participar en las actividades mencionadas el valor de los premios, aun cuando éstos sean en especie. Dicha autoridad deberá proceder a sellar el boletaje;
+I. Expedir boletos o comprobantes impresos por imprenta autorizada, que den derecho a participar en la lotería, rifa, sorteo, concurso o juego con cruce de apuestas legalmente permitidos numerados progresivamente, en los que se exprese el nombre de la empresa, el tipo de actividad, su costo, los datos de la imprenta autorizada, número de folios de boletos emitidos, la fecha de emisión, y presentarlos junto con la factura respectiva ante la Agencia de Administración Fiscal, para su autorización, cuando menos cinco días hábiles antes de que se lleve a cabo la actividad gravada, así como señalar en los boletos, billetes, contraseñas o instrumentos que permitan participar en las actividades mencionadas el valor de los premios, aun cuando éstos sean en especie. Dicha autoridad deberá proceder a sellar el boletaje;
 
-Vender únicamente boletos con autorización oficial;
+II. Vender únicamente boletos con autorización oficial;
 
-Retener el monto del impuesto que les corresponda cubrir, a cargo de quien reciba los premios, y
+III. Retener el monto del impuesto que les corresponda cubrir, a cargo de quien reciba los premios, y
 
-Proporcionar al ganador del premio la constancia de retención del impuesto a su cargo.
+IV. Proporcionar al ganador del premio la constancia de retención del impuesto a su cargo.
 
 *ADICIONADA, D.O. 22 DE DICIEMBRE DE 2011*
 
-Los contribuyentes que realicen habitualmente loterías, rifas, sorteos, concursos y juegos con cruce de apuestas legalmente permitidos deberán solicitar su inscripción en el Registro Estatal de Contribuyentes, ante la autoridad fiscal que les corresponda dentro de los 15 días siguientes al inicio de sus operaciones, mediante la forma oficial autorizada; proporcionando la información relacionada con su identidad, domicilio y aquélla otra, que les sea solicitada.
+V. Los contribuyentes que realicen habitualmente loterías, rifas, sorteos, concursos y juegos con cruce de apuestas legalmente permitidos deberán solicitar su inscripción en el Registro Estatal de Contribuyentes, ante la autoridad fiscal que les corresponda dentro de los 15 días siguientes al inicio de sus operaciones, mediante la forma oficial autorizada; proporcionando la información relacionada con su identidad, domicilio y aquélla otra, que les sea solicitada.
 
 #### Capítulo V · IMPUESTO SOBRE HOSPEDAJE
 
@@ -1080,9 +1080,9 @@ El objeto de este impuesto, lo constituyen las erogaciones realizadas por concep
 
 Se considera servicio de hospedaje, la prestación de alojamiento o albergue temporal de personas a cambio de una contraprestación, dentro de los que quedan comprendidos los servicios prestados en:
 
-Hoteles, moteles, albergues, posadas, hosterías, mesones, haciendas, campamentos, paraderos de casas rodantes, incluyendo los prestados bajo la modalidad de tiempo compartido.
+I. Hoteles, moteles, albergues, posadas, hosterías, mesones, haciendas, campamentos, paraderos de casas rodantes, incluyendo los prestados bajo la modalidad de tiempo compartido.
 
-Casas o departamentos, enteros o por habitaciones privadas o compartidas.
+II. Casas o departamentos, enteros o por habitaciones privadas o compartidas.
 
 Cuando el servicio de hospedaje incluya servicios accesorios, tales como transporte, alimentación, uso de instalaciones y otros similares, y en la documentación comprobatoria no se desglosen o desagreguen los montos por la prestación de estos últimos, se entenderá que el valor de la contraprestación respectiva, corresponde en su totalidad al servicio de hospedaje.
 
@@ -1142,11 +1142,11 @@ Cuando la persona física o moral, en su carácter de intermediario, promotor o 
 
 Las personas físicas y las morales que presten los servicios de hospedaje señalados en este capítulo, así como las que tengan a su cargo la administración de sistemas de tiempo compartido, o el mantenimiento u operación del establecimiento respectivo, estarán obligadas a:
 
-Solicitar su inscripción en el Registro Estatal de Contribuyentes, ante la autoridad fiscal que les corresponda dentro de los 15 días siguientes al inicio de sus operaciones, mediante la forma oficial autorizada; proporcionando la información relacionada con su identidad, domicilio y aquélla otra, les sea solicitada.
+I. Solicitar su inscripción en el Registro Estatal de Contribuyentes, ante la autoridad fiscal que les corresponda dentro de los 15 días siguientes al inicio de sus operaciones, mediante la forma oficial autorizada; proporcionando la información relacionada con su identidad, domicilio y aquélla otra, les sea solicitada.
 
 *REFORMADA, D.O. 19 DE DICIEMBRE DE 2013*
 
-Retener a los usuarios de sus servicios el impuesto correspondiente y enterarlo a las oficinas autorizadas por la Secretaría de Administración y Finanzas o la Agencia de Administración Fiscal de Yucatán.
+II. Retener a los usuarios de sus servicios el impuesto correspondiente y enterarlo a las oficinas autorizadas por la Secretaría de Administración y Finanzas o la Agencia de Administración Fiscal de Yucatán.
 
 *ADICIONADO [N. DE E. REPUBLICADO], D.O. 19 DE FEBRERO DE 2014*
 
@@ -1170,11 +1170,11 @@ La Agencia de Administración Fiscal de Yucatán está facultada para emitir las
 
 La persona física o moral que, en su carácter de intermediario, promotor o facilitador, realice por medio de plataformas tecnológicas el cobro de las erogaciones por el servicio de hospedaje, previsto en el artículo 35, estará obligada a:
 
-Inscribirse al Registro Estatal de Contribuyentes, en su carácter de intermediario, promotor o facilitador a efecto de coadyuvar en el cumplimiento de lo establecido en el artículo 40 de esta ley.
+I. Inscribirse al Registro Estatal de Contribuyentes, en su carácter de intermediario, promotor o facilitador a efecto de coadyuvar en el cumplimiento de lo establecido en el artículo 40 de esta ley.
 
-Enterar el impuesto sobre hospedaje que se haya pagado, a través de estas en las oficinas autorizadas por la Secretaría de Administración y Finanzas o la Agencia de Administración Fiscal de Yucatán.
+II. Enterar el impuesto sobre hospedaje que se haya pagado, a través de estas en las oficinas autorizadas por la Secretaría de Administración y Finanzas o la Agencia de Administración Fiscal de Yucatán.
 
-Presentar declaraciones de manera agregada, hasta en tanto no presente el aviso de baja al registro o de suspensión temporal de actividades.
+III. Presentar declaraciones de manera agregada, hasta en tanto no presente el aviso de baja al registro o de suspensión temporal de actividades.
 
 ##### Sección OCTAVA · DEL DESTINO
 
@@ -1226,59 +1226,59 @@ Este impuesto se causará y pagará simultáneamente con el pago de los impuesto
 
 Están exentas del pago de este impuesto, las erogaciones que se efectúen por concepto de:
 
-Impuesto sobre erogaciones por remuneración al trabajo personal;
+I. Impuesto sobre erogaciones por remuneración al trabajo personal;
 
-Impuesto cedular sobre la obtención de ingresos por actividades empresariales;
+II. Impuesto cedular sobre la obtención de ingresos por actividades empresariales;
 
-Impuesto cedular por la enajenación de bienes inmuebles;
+III. Impuesto cedular por la enajenación de bienes inmuebles;
 
-Impuesto sobre loterías, rifas, sorteos, concursos y juegos con cruce de apuestas legalmente permitidos;
+IV. Impuesto sobre loterías, rifas, sorteos, concursos y juegos con cruce de apuestas legalmente permitidos;
 
-Impuesto sobre hospedaje;
+V. Impuesto sobre hospedaje;
 
-Impuesto adicional para la ejecución de obras materiales y asistencia social;
+VI. Impuesto adicional para la ejecución de obras materiales y asistencia social;
 
-Impuesto sobre tenencia o uso de vehículos;
+VII. Impuesto sobre tenencia o uso de vehículos;
 
-Impuesto a las erogaciones en juegos y concursos;
+VIII. Impuesto a las erogaciones en juegos y concursos;
 
 *ADICIONADA, D.O. 31 DE DICIEMBRE DE 2018*
 
-Impuesto a la venta final de bebidas con contenido alcohólico;
+IX. Impuesto a la venta final de bebidas con contenido alcohólico;
 
 *ADICIONADA, D.O. 30 DE DICIEMBRE DE 2021*
 
-Impuesto a la emisión de gases a la atmósfera;
+X. Impuesto a la emisión de gases a la atmósfera;
 
 *ADICIONADA, D.O. 30 DE DICIEMBRE DE 2021*
 
-Impuesto a la emisión de contaminantes al suelo, subsuelo y agua;
+XI. Impuesto a la emisión de contaminantes al suelo, subsuelo y agua;
 
-Derechos por registro de reconocimiento, registro de defunción, autorización para el traslado de cadáver o cenizas; certificaciones y por registro extemporáneo de nacimiento;
+XII. Derechos por registro de reconocimiento, registro de defunción, autorización para el traslado de cadáver o cenizas; certificaciones y por registro extemporáneo de nacimiento;
 
-Derechos por la verificación de emisión de contaminantes generados por vehículos automotores;
+XIII. Derechos por la verificación de emisión de contaminantes generados por vehículos automotores;
 
-Derechos por el uso, goce o aprovechamiento de bienes de dominio público del Estado;
+XIV. Derechos por el uso, goce o aprovechamiento de bienes de dominio público del Estado;
 
 *REFORMADA, D.O. 26 DE DICIEMBRE DE 2014*
 
-Derechos por el Uso de Bienes del Dominio Público del Estado de Yucatán que operen como Paradores Turísticos de Zonas Arqueológicas y Turísticas;
+XV. Derechos por el Uso de Bienes del Dominio Público del Estado de Yucatán que operen como Paradores Turísticos de Zonas Arqueológicas y Turísticas;
 
-Derechos por los servicios de supervisión, vigilancia y registro de máquinas de juegos y apuestas;
+XVI. Derechos por los servicios de supervisión, vigilancia y registro de máquinas de juegos y apuestas;
 
 *REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Derechos por los servicios de inspección, control y fiscalización que realiza la Secretaría Anticorrupción y Buen Gobierno;
+XVII. Derechos por los servicios de inspección, control y fiscalización que realiza la Secretaría Anticorrupción y Buen Gobierno;
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Derechos por los servicios que preste el Poder Judicial del Estado;
+XVIII. Derechos por los servicios que preste el Poder Judicial del Estado;
 
 *ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Derechos por el permiso anual de carga y descarga o transporte de carga en la vía pública, para vehículos del servicio particular o del servicio público, y
+XIX. Derechos por el permiso anual de carga y descarga o transporte de carga en la vía pública, para vehículos del servicio particular o del servicio público, y
 
-(DEROGADA, D.O. 7 DE ABRIL DE 2020)
+XX. (DEROGADA, D.O. 7 DE ABRIL DE 2020)
 
 #### Capítulo VII · Capítulo VII
 
@@ -1360,11 +1360,11 @@ Derechos por el permiso anual de carga y descarga o transporte de carga en la v�
 
 Están obligados al pago del impuesto previsto en este Capítulo las personas que realicen erogaciones para participar en las siguientes actividades en el territorio del Estado de Yucatán:
 
-Juegos y concursos con cruce de apuestas, independientemente del nombre con el que se designen;
+I. Juegos y concursos con cruce de apuestas, independientemente del nombre con el que se designen;
 
-Juegos y concursos en los que el premio se obtenga por el mero azar o la destreza del participante en el uso de máquinas, independientemente que en el desarrollo de los mismos se utilicen imágenes visuales electrónicas como números, símbolos, figuras u otras similares, y
+II. Juegos y concursos en los que el premio se obtenga por el mero azar o la destreza del participante en el uso de máquinas, independientemente que en el desarrollo de los mismos se utilicen imágenes visuales electrónicas como números, símbolos, figuras u otras similares, y
 
-Juegos en los que sólo se reciban, capten, crucen o exploten apuestas.
+III. Juegos en los que sólo se reciban, capten, crucen o exploten apuestas.
 
 ##### Sección SEGUNDA · DE LA BASE Y TASA
 
@@ -1430,13 +1430,13 @@ Las sanciones económicas que, en su caso, se impongan por el incumplimiento a l
 
 Serán responsables solidarios del impuesto, en adición al operador del establecimiento en el que se realicen los juegos y concursos o en los que se instalen las máquinas de juegos, cualquiera de las siguientes personas físicas o morales, cuando no sean ellas quienes reciban los pagos del contribuyente:
 
-Las que organicen, administren, exploten o patrocinen los juegos referidos en el artículo 47-O;
+I. Las que organicen, administren, exploten o patrocinen los juegos referidos en el artículo 47-O;
 
-Los arrendatarios de los establecimientos en los que se realicen los juegos o concursos a que se refiere el artículo 47-O;
+II. Los arrendatarios de los establecimientos en los que se realicen los juegos o concursos a que se refiere el artículo 47-O;
 
-Las que reciban cantidades a fin de permitir a terceros la participación en los juegos objeto del presente impuesto, y
+III. Las que reciban cantidades a fin de permitir a terceros la participación en los juegos objeto del presente impuesto, y
 
-Los propietarios o legítimos poseedores de las máquinas de juegos a que se refiere este Capítulo.
+IV. Los propietarios o legítimos poseedores de las máquinas de juegos a que se refiere este Capítulo.
 
 #### Capítulo IX · IMPUESTO A CASAS DE EMPEÑO
 
@@ -1472,9 +1472,9 @@ El pago de este impuesto se efectuará mediante declaración mensual definitiva 
 
 Son obligaciones de los sujetos del impuesto:
 
-Llevar y conservar los registros contables y administrativos de conformidad con las leyes y demás disposiciones aplicables.
+l. Llevar y conservar los registros contables y administrativos de conformidad con las leyes y demás disposiciones aplicables.
 
-Mantener en los establecimientos o sucursales en los cuales se realicen las operaciones o contrataciones materia de este impuesto, las boletas o billetes de empeño y contratos, o cualquier otro documento que sustenten tales operaciones o contrataciones y permitan la plena identificación del deudor prendario incluyendo su domicilio y número telefónico, así como exhibirlos cuando las autoridades competentes lo requieran.
+II. Mantener en los establecimientos o sucursales en los cuales se realicen las operaciones o contrataciones materia de este impuesto, las boletas o billetes de empeño y contratos, o cualquier otro documento que sustenten tales operaciones o contrataciones y permitan la plena identificación del deudor prendario incluyendo su domicilio y número telefónico, así como exhibirlos cuando las autoridades competentes lo requieran.
 
 #### Capítulo X · DEL IMPUESTO A LA VENTA FINAL DE BEBIDAS CON CONTENIDO ALCOHÓLICO
 
@@ -1546,11 +1546,11 @@ Cuando la contraprestación que perciba el contribuyente por la venta de las beb
 
 Los contribuyentes de este impuesto tienen, además de las obligaciones señaladas en este Capítulo y en las demás disposiciones fiscales, las siguientes:
 
-Llevar su contabilidad de conformidad con el Código Fiscal del Estado de Yucatán, y conforme a las reglas de carácter general que, en su caso, emita la Agencia de Administración Fiscal de Yucatán. Asimismo, se deberán identificar las operaciones por las que deba pagarse este impuesto;
+I. Llevar su contabilidad de conformidad con el Código Fiscal del Estado de Yucatán, y conforme a las reglas de carácter general que, en su caso, emita la Agencia de Administración Fiscal de Yucatán. Asimismo, se deberán identificar las operaciones por las que deba pagarse este impuesto;
 
-Presentar las declaraciones relativas al impuesto previsto en el presente Capítulo. Si un contribuyente tuviera varios establecimientos en el estado, presentará una declaración concentrada, y
+II. Presentar las declaraciones relativas al impuesto previsto en el presente Capítulo. Si un contribuyente tuviera varios establecimientos en el estado, presentará una declaración concentrada, y
 
-Proporcionar la información que en relación con este impuesto se les solicite en las declaraciones respectivas.
+III. Proporcionar la información que en relación con este impuesto se les solicite en las declaraciones respectivas.
 
 #### Capítulo XI · IMPUESTO A LA EMISIÓN DE GASES A LA ATMÓSFERA
 
@@ -1618,27 +1618,27 @@ En la declaración anual se podrán acreditar los pagos provisionales mensuales 
 
 Los contribuyentes de este impuesto tienen, además de las obligaciones señaladas en este Capítulo y en las demás disposiciones fiscales, las siguientes:
 
-Llevar su contabilidad de conformidad con lo previsto en el Código Fiscal del Estado de Yucatán y en las reglas de carácter general que, en su caso, emita la Agencia de Administración Fiscal de Yucatán. En la contabilidad que lleven los contribuyentes se deberán identificar las operaciones por las que deba pagarse el impuesto regulado en este capítulo.
+I. Llevar su contabilidad de conformidad con lo previsto en el Código Fiscal del Estado de Yucatán y en las reglas de carácter general que, en su caso, emita la Agencia de Administración Fiscal de Yucatán. En la contabilidad que lleven los contribuyentes se deberán identificar las operaciones por las que deba pagarse el impuesto regulado en este capítulo.
 
-Presentar las declaraciones relativas al impuesto previsto en este capítulo. El contribuyente estará obligado a presentar sus declaraciones, aun cuando no exista impuesto a pagar, mientras no presente el aviso de disminución de obligaciones como causante del impuesto establecido en este Capítulo.
+II. Presentar las declaraciones relativas al impuesto previsto en este capítulo. El contribuyente estará obligado a presentar sus declaraciones, aun cuando no exista impuesto a pagar, mientras no presente el aviso de disminución de obligaciones como causante del impuesto establecido en este Capítulo.
 
 Si un contribuyente tuviera varios establecimientos en el estado, presentará una declaración concentrada.
 
-Proporcionar la información que en relación con este impuesto se solicite en las declaraciones respectivas.
+III. Proporcionar la información que en relación con este impuesto se solicite en las declaraciones respectivas.
 
-Llevar un Libro de Registro de Emisiones Contaminantes, que estará a disposición de la Secretaría de Desarrollo Sustentable y de la Agencia de Administración Fiscal de Yucatán, para efectos de su gestión y como medio de control, vigilancia y seguimiento del cumplimiento de la normativa fiscal y medioambiental.
+IV. Llevar un Libro de Registro de Emisiones Contaminantes, que estará a disposición de la Secretaría de Desarrollo Sustentable y de la Agencia de Administración Fiscal de Yucatán, para efectos de su gestión y como medio de control, vigilancia y seguimiento del cumplimiento de la normativa fiscal y medioambiental.
 
 En el Libro de Registro de Emisiones Contaminantes a que se refiere esta fracción los contribuyentes deberán incluir los datos siguientes:
 
-Volumen y tipología del combustible, así como materias primas consumidas o producidas;
+a) Volumen y tipología del combustible, así como materias primas consumidas o producidas;
 
-Composición química básica del combustible consumido o producido;
+b) Composición química básica del combustible consumido o producido;
 
-Cálculo de las emisiones a la atmósfera realizado en cumplimiento de lo dispuesto en esta ley, en la Ley de Protección al Medio Ambiente del Estado de Yucatán y demás disposiciones aplicables;
+c) Cálculo de las emisiones a la atmósfera realizado en cumplimiento de lo dispuesto en esta ley, en la Ley de Protección al Medio Ambiente del Estado de Yucatán y demás disposiciones aplicables;
 
-En su caso, datos de concentración resultantes de los monitores o mecanismos de control o de medición instalados, y
+d) En su caso, datos de concentración resultantes de los monitores o mecanismos de control o de medición instalados, y
 
-Cualquier otro que se establezca mediante reglas de carácter general por parte de la Agencia de Administración Fiscal de Yucatán o la Secretaría de Desarrollo Sustentable.
+e) Cualquier otro que se establezca mediante reglas de carácter general por parte de la Agencia de Administración Fiscal de Yucatán o la Secretaría de Desarrollo Sustentable.
 
 ##### Sección SÉPTIMA · DEL DESTINO
 
@@ -1654,25 +1654,25 @@ El objetivo y finalidad de este impuesto es que la Hacienda Pública del Estado 
 
 Los ingresos que se obtengan de la recaudación del impuesto establecido en este capítulo, se destinarán al sostenimiento de las actividades siguientes:
 
-El ejercicio de las atribuciones previstas en el artículo 8 de la Ley General de Cambio Climático.
+I. El ejercicio de las atribuciones previstas en el artículo 8 de la Ley General de Cambio Climático.
 
-El ejercicio de las facultades y obligaciones contempladas en el artículo 6, fracciones II, XXII, XXIII, XXIV y XXVII, de la Ley de Protección al Medio Ambiente del Estado de Yucatán.
+II. El ejercicio de las facultades y obligaciones contempladas en el artículo 6, fracciones II, XXII, XXIII, XXIV y XXVII, de la Ley de Protección al Medio Ambiente del Estado de Yucatán.
 
-La planeación y ejecución de obras, infraestructura y operación de los servicios de salud en el estado.
+III. La planeación y ejecución de obras, infraestructura y operación de los servicios de salud en el estado.
 
-La planeación y ejecución de obras, infraestructura, preservación, restauración, manejo o remediación del equilibrio ecológico.
+IV. La planeación y ejecución de obras, infraestructura, preservación, restauración, manejo o remediación del equilibrio ecológico.
 
-La implementación y ejecución de proyectos para la prevención, protección y restauración del medio ambiente, garantizando el desarrollo sustentable del estado de Yucatán.
+V. La implementación y ejecución de proyectos para la prevención, protección y restauración del medio ambiente, garantizando el desarrollo sustentable del estado de Yucatán.
 
-La prevención y atención de desastres naturales, contingencias ambientales, sequías, ciclones, entre otros.
+VI. La prevención y atención de desastres naturales, contingencias ambientales, sequías, ciclones, entre otros.
 
-La generación de proyectos para desarrollo sustentable y sostenible.
+VII. La generación de proyectos para desarrollo sustentable y sostenible.
 
-La planeación y construcción de vivienda, para la reubicación de los habitantes de zonas de riesgo.
+VIII. La planeación y construcción de vivienda, para la reubicación de los habitantes de zonas de riesgo.
 
 *ADICIONADA, D.O. 28 DE DICIEMBRE DE 2023*
 
-La protección, conservación, manejo, restauración y aprovechamiento sustentable de las áreas naturales protegidas o que tengan alto valor ecosistémico ubicadas en el territorio estatal.
+IX. La protección, conservación, manejo, restauración y aprovechamiento sustentable de las áreas naturales protegidas o que tengan alto valor ecosistémico ubicadas en el territorio estatal.
 
 *ADICIONADO, D.O. 28 DE DICIEMBRE DE 2023*
 
@@ -1712,41 +1712,41 @@ Cuando se haya pagado el impuesto mediante el acreditamiento del estímulo fisca
 
 Para los efectos de este capítulo los contribuyentes adicionalmente gozarán de un estímulo fiscal consistente en la disminución de una cantidad de toneladas de dióxido de carbono equivalente contra el total de la cuantía de la carga contaminante de las emisiones gravadas por el impuesto a que se refiere este capítulo, de conformidad con lo siguiente:
 
-De hasta el 100% de la cantidad de toneladas de dióxido de carbono equivalente evitadas o reducidas, de acuerdo con lo siguiente:
+I. De hasta el 100% de la cantidad de toneladas de dióxido de carbono equivalente evitadas o reducidas, de acuerdo con lo siguiente:
 
-Las toneladas de dióxido de carbono equivalente de las emisiones evitadas por el empleo de energías renovables en las instalaciones o fuentes fijas del contribuyente en las que se emitan los gases de efecto invernadero gravados para el desarrollo de procesos productivos en el territorio del estado de Yucatán, las cuales se determinarán empleando el valor vigente del factor de emisión del Sistema Eléctrico Nacional que emita la Comisión Reguladora de Energía, para el cálculo de las emisiones indirectas de gases de efecto invernadero por consumo de electricidad por tonelada de dióxido de carbono equivalente, por cada megavatio por hora (MWh) de energía consumida.
+a) Las toneladas de dióxido de carbono equivalente de las emisiones evitadas por el empleo de energías renovables en las instalaciones o fuentes fijas del contribuyente en las que se emitan los gases de efecto invernadero gravados para el desarrollo de procesos productivos en el territorio del estado de Yucatán, las cuales se determinarán empleando el valor vigente del factor de emisión del Sistema Eléctrico Nacional que emita la Comisión Reguladora de Energía, para el cálculo de las emisiones indirectas de gases de efecto invernadero por consumo de electricidad por tonelada de dióxido de carbono equivalente, por cada megavatio por hora (MWh) de energía consumida.
 
 Para acreditarlo, el contribuyente deberá informar en su Libro de Registro de Emisiones Contaminantes la cantidad de energía eléctrica consumida de la red y la cantidad de energía eléctrica consumida que haya sido generada por energías renovables, así como la metodología utilizada para su determinación.
 
-Las toneladas de dióxido de carbono equivalente de las emisiones evitadas por la generación de energía eléctrica a partir de biogás producido en las instalaciones o fuentes fijas del contribuyente en las que se emitan los gases de efecto invernadero gravados para el desarrollo de procesos productivos en el territorio del estado de Yucatán, las cuales se determinarán empleando el valor vigente del factor de emisión del Sistema Eléctrico Nacional que emita la Comisión Reguladora de Energía, para el cálculo de las emisiones indirectas de gases de efecto invernadero por consumo de electricidad por tonelada de dióxido de carbono equivalente, por cada megavatio por hora (MWh) de energía consumida.
+b) Las toneladas de dióxido de carbono equivalente de las emisiones evitadas por la generación de energía eléctrica a partir de biogás producido en las instalaciones o fuentes fijas del contribuyente en las que se emitan los gases de efecto invernadero gravados para el desarrollo de procesos productivos en el territorio del estado de Yucatán, las cuales se determinarán empleando el valor vigente del factor de emisión del Sistema Eléctrico Nacional que emita la Comisión Reguladora de Energía, para el cálculo de las emisiones indirectas de gases de efecto invernadero por consumo de electricidad por tonelada de dióxido de carbono equivalente, por cada megavatio por hora (MWh) de energía consumida.
 
 Para acreditarlo, el contribuyente deberá informar en su Libro de Registro de Emisiones Contaminantes la cantidad en toneladas de dióxido de carbono equivalente evitadas, la cantidad de biogás producido y la energía eléctrica producida a partir de dicho biogás, así como la metodología utilizada para su cuantificación.
 
-Las toneladas de dióxido de carbono equivalente de las emisiones evitadas por la implementación de proyectos de eficiencia energética en las instalaciones o fuentes fijas del contribuyente en las que se emitan los gases de efecto invernadero gravados para el desarrollo de procesos productivos en el territorio del estado de Yucatán, las cuales se determinarán empleando el valor vigente del factor de emisión del Sistema Eléctrico Nacional que emita la Comisión Reguladora de Energía, para el cálculo de las emisiones indirectas de gases de efecto invernadero por consumo de electricidad por tonelada de dióxido de carbono equivalente, por cada megavatio por hora (MWh) de energía consumida.
+c) Las toneladas de dióxido de carbono equivalente de las emisiones evitadas por la implementación de proyectos de eficiencia energética en las instalaciones o fuentes fijas del contribuyente en las que se emitan los gases de efecto invernadero gravados para el desarrollo de procesos productivos en el territorio del estado de Yucatán, las cuales se determinarán empleando el valor vigente del factor de emisión del Sistema Eléctrico Nacional que emita la Comisión Reguladora de Energía, para el cálculo de las emisiones indirectas de gases de efecto invernadero por consumo de electricidad por tonelada de dióxido de carbono equivalente, por cada megavatio por hora (MWh) de energía consumida.
 
 Para acreditarlo, el contribuyente deberá reportar en su Libro de Registro de Emisiones Contaminantes, los datos del proyecto de eficiencia energética implementado, indicando el periodo de su implementación, los resultados obtenidos en reducción de consumo de energía, y la metodología utilizada para su cuantificación de emisiones.
 
-Las toneladas de dióxido de carbono equivalente de las emisiones reducidas por el uso de Fracción Inorgánica del Residuo Sólido Urbano (FIRSU) como combustible alterno en las instalaciones o fuentes fijas del contribuyente en las que se emitan los gases de efecto invernadero gravados para el desarrollo de procesos productivos en el territorio del estado de Yucatán, a efecto de evitar su disposición, las cuales se determinarán empleando el factor de 2.07 toneladas de dióxido de carbono equivalente por cada tonelada de FIRSU consumida. Para acreditarlo, el contribuyente deberá informar en su Libro de Registro de Emisiones Contaminantes la cantidad de toneladas de residuos sólidos urbanos utilizados y el cálculo correspondiente de las emisiones de dióxido de carbono equivalente por este proceso, así como la metodología utilizada para su cuantificación.
+d) Las toneladas de dióxido de carbono equivalente de las emisiones reducidas por el uso de Fracción Inorgánica del Residuo Sólido Urbano (FIRSU) como combustible alterno en las instalaciones o fuentes fijas del contribuyente en las que se emitan los gases de efecto invernadero gravados para el desarrollo de procesos productivos en el territorio del estado de Yucatán, a efecto de evitar su disposición, las cuales se determinarán empleando el factor de 2.07 toneladas de dióxido de carbono equivalente por cada tonelada de FIRSU consumida. Para acreditarlo, el contribuyente deberá informar en su Libro de Registro de Emisiones Contaminantes la cantidad de toneladas de residuos sólidos urbanos utilizados y el cálculo correspondiente de las emisiones de dióxido de carbono equivalente por este proceso, así como la metodología utilizada para su cuantificación.
 
-Las toneladas de dióxido de carbono equivalente de las emisiones reducidas por el manejo y la valorización adecuada de residuos sólidos urbanos en el territorio del estado de Yucatán, a efecto de evitar su depósito en los sitios de disposición final, las cuales se determinarán empleando el factor de 0.32 toneladas de dióxido de carbono equivalente por cada tonelada de residuo reducida. Para acreditarlo, el contribuyente deberá informar en su Libro de Registro de Emisiones Contaminantes la cantidad en toneladas de residuos sólidos urbanos reducidos, así como la metodología utilizada para la cuantificación de su volumen. Para efectos de este párrafo se entenderá por valorización adecuada de residuos sólidos urbanos el contar con estrategias de manejo integral de residuos establecidas en la Licencia Única Ambiental o Cédula de Operación Anual, en términos del Reglamento de la Ley de Protección al Medio Ambiente del Estado de Yucatán.
+e) Las toneladas de dióxido de carbono equivalente de las emisiones reducidas por el manejo y la valorización adecuada de residuos sólidos urbanos en el territorio del estado de Yucatán, a efecto de evitar su depósito en los sitios de disposición final, las cuales se determinarán empleando el factor de 0.32 toneladas de dióxido de carbono equivalente por cada tonelada de residuo reducida. Para acreditarlo, el contribuyente deberá informar en su Libro de Registro de Emisiones Contaminantes la cantidad en toneladas de residuos sólidos urbanos reducidos, así como la metodología utilizada para la cuantificación de su volumen. Para efectos de este párrafo se entenderá por valorización adecuada de residuos sólidos urbanos el contar con estrategias de manejo integral de residuos establecidas en la Licencia Única Ambiental o Cédula de Operación Anual, en términos del Reglamento de la Ley de Protección al Medio Ambiente del Estado de Yucatán.
 
-Las toneladas de dióxido de carbono equivalente de las emisiones reducidas por el saneamiento de sitios de disposición final de residuos sólidos urbanos ubicados en el territorio del estado de Yucatán, las cuales se determinarán empleando el factor de 0.32 toneladas de dióxido de carbono equivalente por cada tonelada de residuo sólido urbano contenido en el sitio de disposición final saneado. Para acreditarlo, el contribuyente deberá informar en su libro de registro de emisiones contaminantes la cantidad en toneladas de residuos sólidos urbanos saneados, así como la metodología utilizada para la cuantificación de su volumen. Para efectos de este párrafo, se entenderá por saneamiento al retiro de residuos sólidos urbanos de un sitio de disposición no regulado y su traslado y disposición final hacia un sitio regulado.
+f) Las toneladas de dióxido de carbono equivalente de las emisiones reducidas por el saneamiento de sitios de disposición final de residuos sólidos urbanos ubicados en el territorio del estado de Yucatán, las cuales se determinarán empleando el factor de 0.32 toneladas de dióxido de carbono equivalente por cada tonelada de residuo sólido urbano contenido en el sitio de disposición final saneado. Para acreditarlo, el contribuyente deberá informar en su libro de registro de emisiones contaminantes la cantidad en toneladas de residuos sólidos urbanos saneados, así como la metodología utilizada para la cuantificación de su volumen. Para efectos de este párrafo, se entenderá por saneamiento al retiro de residuos sólidos urbanos de un sitio de disposición no regulado y su traslado y disposición final hacia un sitio regulado.
 
 El valor del factor de emisión del Sistema Eléctrico Nacional que emita la Comisión Reguladora de Energía, para el cálculo de las emisiones indirectas de gases de efecto invernadero por consumo de electricidad por tonelada de dióxido de carbono equivalente a que se refieren los incisos a), b) y c) de esta fracción, será el que se encuentre vigente en el mes en que se determinen las emisiones evitadas, de conformidad con la publicación que realice la Comisión Reguladora de Energía, en términos del artículo 12 del Reglamento de la Ley de Transición Energética.
 
-De hasta el 20% de la cantidad de toneladas de dióxido de carbono equivalente capturadas, de acuerdo con lo siguiente:
+II. De hasta el 20% de la cantidad de toneladas de dióxido de carbono equivalente capturadas, de acuerdo con lo siguiente:
 
-Las toneladas de dióxido de carbono equivalentes de las emisiones capturadas en áreas destinadas a conservación forestal, ubicadas en el territorio del estado de Yucatán, de las que se pueda acreditar la propiedad y posesión a cargo del contribuyente, o bien, de aquellas que, siendo propiedad de un tercero, el contribuyente pueda acreditar mediante instrumento jurídico que otorgue a su favor el derecho de aprovechamiento del carbono capturado y el compromiso de preservación del área de conservación forestal, al menos, durante el ejercicio fiscal en el que desee se aplique el estímulo fiscal. Las emisiones se determinarán empleando el factor de 6.68 toneladas de dióxido de carbono equivalente por hectárea, por la captura de carbono en selvas cálido húmedas, y 2.26 toneladas de dióxido de carbono equivalente por hectárea, por la captura de carbono en selvas cálido secas, por cada hectárea destinada a conservación, de acuerdo con las ecorregiones establecidas por la Comisión Nacional para el Conocimiento y Uso de la Biodiversidad.
+a) Las toneladas de dióxido de carbono equivalentes de las emisiones capturadas en áreas destinadas a conservación forestal, ubicadas en el territorio del estado de Yucatán, de las que se pueda acreditar la propiedad y posesión a cargo del contribuyente, o bien, de aquellas que, siendo propiedad de un tercero, el contribuyente pueda acreditar mediante instrumento jurídico que otorgue a su favor el derecho de aprovechamiento del carbono capturado y el compromiso de preservación del área de conservación forestal, al menos, durante el ejercicio fiscal en el que desee se aplique el estímulo fiscal. Las emisiones se determinarán empleando el factor de 6.68 toneladas de dióxido de carbono equivalente por hectárea, por la captura de carbono en selvas cálido húmedas, y 2.26 toneladas de dióxido de carbono equivalente por hectárea, por la captura de carbono en selvas cálido secas, por cada hectárea destinada a conservación, de acuerdo con las ecorregiones establecidas por la Comisión Nacional para el Conocimiento y Uso de la Biodiversidad.
 
 El estado de conservación del área destinada a conservación forestal deberá ser determinado por un tercero que cuente con cédula profesional de ser persona bióloga, ingeniera forestal, agrónoma o de profesión afín; o centro de investigación o educación reconocido para llevar a cabo dicha determinación.
 
 El contribuyente deberá informar en su Libro de Registro de Emisiones Contaminantes la cantidad de toneladas de dióxido de carbono equivalente capturado, así como la ubicación del área destinada a conservación forestal en coordenadas geográficas, la superficie destinada a conservación y las emisiones totales capturadas en toneladas de carbono equivalente.
 
-Las toneladas de dióxido de carbono equivalentes de las emisiones capturadas en áreas reforestadas, ubicadas en el territorio del estado de Yucatán, de las que se pueda acreditar la propiedad y posesión a cargo del contribuyente, o bien, de aquellas que, siendo propiedad de un tercero, el contribuyente pueda acreditar mediante instrumento jurídico que otorgue a su favor el derecho de aprovechamiento del carbono capturado y el compromiso de preservación del área reforestada, al menos, durante el ejercicio fiscal en el que desee se aplique el estímulo fiscal. Las emisiones se determinarán mediante el cálculo del volumen forestal acumulado en el año, con base en ecuaciones alométricas elaboradas por un tercero que cuente con cédula profesional de persona bióloga, ingeniera forestal, agrónoma o profesión afín; o centro de investigación o educación reconocido para llevar a cabo los cálculos, cuyos resultados deberán informarse en el Libro de Registro de Emisiones Contaminantes. El contribuyente deberá conservar la documentación que ampare la metodología empleada para el cálculo de las emisiones.
+b) Las toneladas de dióxido de carbono equivalentes de las emisiones capturadas en áreas reforestadas, ubicadas en el territorio del estado de Yucatán, de las que se pueda acreditar la propiedad y posesión a cargo del contribuyente, o bien, de aquellas que, siendo propiedad de un tercero, el contribuyente pueda acreditar mediante instrumento jurídico que otorgue a su favor el derecho de aprovechamiento del carbono capturado y el compromiso de preservación del área reforestada, al menos, durante el ejercicio fiscal en el que desee se aplique el estímulo fiscal. Las emisiones se determinarán mediante el cálculo del volumen forestal acumulado en el año, con base en ecuaciones alométricas elaboradas por un tercero que cuente con cédula profesional de persona bióloga, ingeniera forestal, agrónoma o profesión afín; o centro de investigación o educación reconocido para llevar a cabo los cálculos, cuyos resultados deberán informarse en el Libro de Registro de Emisiones Contaminantes. El contribuyente deberá conservar la documentación que ampare la metodología empleada para el cálculo de las emisiones.
 
-De hasta un 100% de la cantidad en toneladas de dióxido de carbono equivalente generadas por la obtención de algún producto a través de calcinación o sinterización de materia prima que no pueda ser sustituido en su proceso productivo. Las emisiones se determinarán empleando el factor que defina la Secretaría de Medio Ambiente y Recursos Naturales al establecer las particularidades técnicas y las fórmulas para la aplicación de metodologías para el cálculo de emisiones de gases o compuestos de efecto invernadero en toneladas de dióxido de carbono equivalente por tonelada de dióxido de carbono proveniente de la calcinación y sinterización de la materia prima. El contribuyente deberá conservar la documentación que ampare la metodología empleada para el cálculo de las emisiones.
+III. De hasta un 100% de la cantidad en toneladas de dióxido de carbono equivalente generadas por la obtención de algún producto a través de calcinación o sinterización de materia prima que no pueda ser sustituido en su proceso productivo. Las emisiones se determinarán empleando el factor que defina la Secretaría de Medio Ambiente y Recursos Naturales al establecer las particularidades técnicas y las fórmulas para la aplicación de metodologías para el cálculo de emisiones de gases o compuestos de efecto invernadero en toneladas de dióxido de carbono equivalente por tonelada de dióxido de carbono proveniente de la calcinación y sinterización de la materia prima. El contribuyente deberá conservar la documentación que ampare la metodología empleada para el cálculo de las emisiones.
 
-La cantidad de hasta quinientas toneladas de dióxido de carbono equivalente.
+IV. La cantidad de hasta quinientas toneladas de dióxido de carbono equivalente.
 
 Al aplicar los estímulos fiscales previstos en este artículo, los contribuyentes únicamente podrán deducir del total de las emisiones a la atmósfera gravadas por el impuesto señalado en este capítulo, una cantidad igual o menor a la cuantía de la carga contaminante de las emisiones gravadas por el impuesto a que se refiere este capítulo.
 
@@ -1794,9 +1794,9 @@ Son sujetos de este impuesto las personas físicas, las personas morales, así c
 
 La base de este impuesto es la cantidad en metros cuadrados de terreno o metros cúbicos de agua afectados, según corresponda, con sustancias contaminantes que se emitan o se viertan desde la o las instalaciones o fuentes fijas, expresadas en:
 
-Para suelo y subsuelo, en la cantidad de miligramos por kilogramo, base seca, obtenidos de muestras que se realicen conforme a las Normas Oficiales Mexicanas en cada cien metros cuadrados de terreno, de acuerdo con lo siguiente:
+I. Para suelo y subsuelo, en la cantidad de miligramos por kilogramo, base seca, obtenidos de muestras que se realicen conforme a las Normas Oficiales Mexicanas en cada cien metros cuadrados de terreno, de acuerdo con lo siguiente:
 
-Suelos contaminados por hidrocarburos:
+a) Suelos contaminados por hidrocarburos:
 
 Las muestras para determinar la cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno, se obtendrán conforme a la Norma Oficial Mexicana NOM-138-SEMARNAT/SSA1-2012: "Límites máximos permisibles de hidrocarburos en suelos y lineamientos para el muestreo en la caracterización y especificaciones para la remediación".
 
@@ -1822,7 +1822,7 @@ Benzo[k]fluoranteno 8
 
 Indeno (1,2, 3-cd)pireno 2
 
-Suelos contaminados por: arsénico, bario, berilio, cadmio, cromo hexavalente, mercurio, níquel, plata, plomo, selenio, talio y vanadio.
+b) Suelos contaminados por: arsénico, bario, berilio, cadmio, cromo hexavalente, mercurio, níquel, plata, plomo, selenio, talio y vanadio.
 
 Las muestras para determinar la cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno, se obtendrán conforme a la Norma Oficial Mexicana NOM-147-SEMARNAT/SSA1-2004: "Que establece criterios para determinar las concentraciones de remediación de suelos contaminados por arsénico, bario, berilio, cadmio, cromo hexavalente, mercurio, níquel, plata, plomo, selenio, talio y vanadio".
 
@@ -1852,7 +1852,7 @@ Talio 5,2
 
 Vanadio 78
 
-Para agua en miligramos en litros, que se presenten por cada metro cúbico, con base en lo siguiente:
+II. Para agua en miligramos en litros, que se presenten por cada metro cúbico, con base en lo siguiente:
 
 *REFORMADO, D.O. 31 DE DICIEMBRE DE 2024*
 
@@ -1860,7 +1860,7 @@ Las muestras para determinar la cantidad de miligramos por litro por cada metro 
 
 *REFORMADO [N. DE E. CON SU TABLA], D.O. 31 DE DICIEMBRE DE 2024*
 
-Contaminantes en aguas residuales básicos:
+a) Contaminantes en aguas residuales básicos:
 
 Contaminante Cantidad de miligramos por litro, por metro cúbico
 
@@ -1882,7 +1882,7 @@ Enterococos fecales
 
 (NMP/100 ml) 50
 
-Contaminantes en aguas residuales, ocasionado por metales pesados y cianuros:
+b) Contaminantes en aguas residuales, ocasionado por metales pesados y cianuros:
 
 Contaminante Cantidad de miligramos por litro, por metro cúbico
 
@@ -1916,11 +1916,11 @@ La unidad de contaminante de suelo, subsuelo o agua siempre se deberá expresar 
 
 El impuesto se causará aplicando los equivalentes, tarifas y cuotas siguientes:
 
-Suelo y subsuelo: una cuota impositiva por el equivalente a 0.27 UMA por cada unidad de contaminantes de suelo o subsuelo de las señaladas en el artículo 47-AT, fracción I, de esta Ley, encontrada en cada cien metros cuadrados.
+I. Suelo y subsuelo: una cuota impositiva por el equivalente a 0.27 UMA por cada unidad de contaminantes de suelo o subsuelo de las señaladas en el artículo 47-AT, fracción I, de esta Ley, encontrada en cada cien metros cuadrados.
 
 Si el suelo o subsuelo fueron contaminados con dos o más sustancias de las mencionadas en el artículo 47-AT, fracción I, de esta ley, la cuota se pagará por cada unidad de contaminante asociada a cada sustancia reportada.
 
-Agua: una tarifa progresiva establecida en función del número de unidades de contaminantes totales de las señaladas en el artículo 47-AT, fracción II, de esta ley, que se presenten por cada metro cúbico, conforme a lo siguiente:
+II. Agua: una tarifa progresiva establecida en función del número de unidades de contaminantes totales de las señaladas en el artículo 47-AT, fracción II, de esta ley, que se presenten por cada metro cúbico, conforme a lo siguiente:
 
 Estratos de Unidades de
 
@@ -1948,11 +1948,11 @@ El impuesto se calculará de conformidad con lo siguiente:
 
 *ADICIONADA, D.O. 31 DE DICIEMBRE DE 2024*
 
-Para suelo y subsuelo: aplicando a las unidades de contaminantes, previstas en el artículo 47-AT, fracción I, de esta Ley, la cuota impositiva.
+I. Para suelo y subsuelo: aplicando a las unidades de contaminantes, previstas en el artículo 47-AT, fracción I, de esta Ley, la cuota impositiva.
 
 *ADICIONADA, D.O. 31 DE DICIEMBRE DE 2024*
 
-Para agua: El cálculo se realizará con base en las unidades de contaminantes previstas en el Artículo 47-AT, fracción II, de esta ley, utilizando la tarifa progresiva establecida en la fracción II del artículo 47-AU de esta Ley. El monto del impuesto será el resultado de aplicar la cuota correspondiente al estrato de unidades de contaminantes totales encontradas, multiplicada por la UMA vigente en el ejercicio fiscal por el volumen total de agua descargado en el periodo declarado.
+II. Para agua: El cálculo se realizará con base en las unidades de contaminantes previstas en el Artículo 47-AT, fracción II, de esta ley, utilizando la tarifa progresiva establecida en la fracción II del artículo 47-AU de esta Ley. El monto del impuesto será el resultado de aplicar la cuota correspondiente al estrato de unidades de contaminantes totales encontradas, multiplicada por la UMA vigente en el ejercicio fiscal por el volumen total de agua descargado en el periodo declarado.
 
 *ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
 
@@ -1980,21 +1980,21 @@ Los contribuyentes sujetos al pago del Impuesto a la Emisión de Contaminantes a
 
 *REFORMADA, D.O. 29 DE DICIEMBRE DE 2022*
 
-Presentar aviso de inscripción ante la Agencia de Administración Fiscal de Yucatán.
+I. Presentar aviso de inscripción ante la Agencia de Administración Fiscal de Yucatán.
 
-Llevar su contabilidad de conformidad con el Código Fiscal del Estado de Yucatán, y conforme a las reglas de carácter general que, en su caso, emita la Agencia de Administración Fiscal de Yucatán, se deberán identificar las operaciones por las que deba pagarse este impuesto;
+II. Llevar su contabilidad de conformidad con el Código Fiscal del Estado de Yucatán, y conforme a las reglas de carácter general que, en su caso, emita la Agencia de Administración Fiscal de Yucatán, se deberán identificar las operaciones por las que deba pagarse este impuesto;
 
-Presentar las declaraciones correspondientes. Si un contribuyente tuviera varios establecimientos en el estado, presentará una declaración concentrada. El contribuyente estará obligado a presentar sus declaraciones, aun cuando no exista impuesto a pagar, mientras no presente el aviso de disminución de obligaciones como causante del impuesto;
+III. Presentar las declaraciones correspondientes. Si un contribuyente tuviera varios establecimientos en el estado, presentará una declaración concentrada. El contribuyente estará obligado a presentar sus declaraciones, aun cuando no exista impuesto a pagar, mientras no presente el aviso de disminución de obligaciones como causante del impuesto;
 
-Proporcionar la información que en relación con este impuesto se solicite en las declaraciones respectivas;
+IV. Proporcionar la información que en relación con este impuesto se solicite en las declaraciones respectivas;
 
-Llevar un registro específico de las sustancias contaminantes mencionadas en este capítulo, que sean adquiridas y utilizadas en actividades industriales y agropecuarias, así como las cantidades que en estado físico sólido, semisólido o líquido se emitieron al suelo, subsuelo o agua; para ello, el contribuyente deberá contar con medidor volumétrico para medición de las aguas que se depositen, desechen, descarguen o inyecten al suelo, subsuelo o al agua;
+V. Llevar un registro específico de las sustancias contaminantes mencionadas en este capítulo, que sean adquiridas y utilizadas en actividades industriales y agropecuarias, así como las cantidades que en estado físico sólido, semisólido o líquido se emitieron al suelo, subsuelo o agua; para ello, el contribuyente deberá contar con medidor volumétrico para medición de las aguas que se depositen, desechen, descarguen o inyecten al suelo, subsuelo o al agua;
 
 *REFORMADA, D.O. 29 DE DICIEMBRE DE 2022*
 
-Realizar las pruebas de muestreo previstas en las Normas Oficiales Mexicanas establecidas en el artículo 47-AT de esta ley, y
+VI. Realizar las pruebas de muestreo previstas en las Normas Oficiales Mexicanas establecidas en el artículo 47-AT de esta ley, y
 
-Cualquier otra obligación de carácter formal que se establezca mediante reglas de carácter general emitidas por la Agencia de administración Fiscal de Yucatán o la Secretaría de Desarrollo Sustentable.
+VII. Cualquier otra obligación de carácter formal que se establezca mediante reglas de carácter general emitidas por la Agencia de administración Fiscal de Yucatán o la Secretaría de Desarrollo Sustentable.
 
 ###### Artículo 47-AX.
 
@@ -2002,9 +2002,9 @@ Cualquier otra obligación de carácter formal que se establezca mediante reglas
 
 Para determinar la base gravable las autoridades fiscales podrán considerar:
 
-Los libros y registros sea cual fuera su denominación, que los sujetos obligados al pago del impuesto deban llevar conforme a las disposiciones legales sean de carácter fiscal, mercantil o para dar cumplimiento a las Normas Oficiales Mexicanas en materia de ecología y medio ambiente, y
+I. Los libros y registros sea cual fuera su denominación, que los sujetos obligados al pago del impuesto deban llevar conforme a las disposiciones legales sean de carácter fiscal, mercantil o para dar cumplimiento a las Normas Oficiales Mexicanas en materia de ecología y medio ambiente, y
 
-Cuando no sea posible determinar la base gravable en los términos de la fracción anterior, las autoridades fiscales podrán estimar el Impuesto a la Emisión de Contaminantes al Suelo, Subsuelo y Agua, a partir de las Manifestaciones de Impacto Ambiental, Cédulas de Operación Anual y demás documentos de carácter ambiental que los contribuyentes se encuentren obligados a presentar ante la Secretaría del Medio Ambiente y Recursos Naturales, así como ante la Secretaría de Desarrollo Sustentable, correspondiente al último ejercicio fiscal que se hubieran presentado.
+II. Cuando no sea posible determinar la base gravable en los términos de la fracción anterior, las autoridades fiscales podrán estimar el Impuesto a la Emisión de Contaminantes al Suelo, Subsuelo y Agua, a partir de las Manifestaciones de Impacto Ambiental, Cédulas de Operación Anual y demás documentos de carácter ambiental que los contribuyentes se encuentren obligados a presentar ante la Secretaría del Medio Ambiente y Recursos Naturales, así como ante la Secretaría de Desarrollo Sustentable, correspondiente al último ejercicio fiscal que se hubieran presentado.
 
 ##### Sección SÉPTIMA · DEL DESTINO
 
@@ -2020,29 +2020,29 @@ El objetivo y finalidad de este impuesto es que la Hacienda Pública del Estado 
 
 Los ingresos que se obtengan de la recaudación del impuesto establecido en este Capítulo, se destinarán al sostenimiento de las actividades siguientes:
 
-El ejercicio de las atribuciones previstas en el artículo 8 de la Ley General de Cambio Climático;
+I. El ejercicio de las atribuciones previstas en el artículo 8 de la Ley General de Cambio Climático;
 
-El ejercicio de las facultades y obligaciones contempladas en el artículo 6, fracciones II, XXII, XXIII, XXIV y XXVII, de la Ley de Protección al Medio Ambiente del Estado de Yucatán;
+II. El ejercicio de las facultades y obligaciones contempladas en el artículo 6, fracciones II, XXII, XXIII, XXIV y XXVII, de la Ley de Protección al Medio Ambiente del Estado de Yucatán;
 
-La planeación y ejecución de obras, infraestructura y operación de los servicios de salud en el estado;
+III. La planeación y ejecución de obras, infraestructura y operación de los servicios de salud en el estado;
 
-La planeación y ejecución de obras, infraestructura, preservación, restauración, manejo o remediación del equilibrio ecológico;
+IV. La planeación y ejecución de obras, infraestructura, preservación, restauración, manejo o remediación del equilibrio ecológico;
 
-La implementación y ejecución de proyectos para la prevención, protección y restauración del medio ambiente, garantizando el desarrollo sustentable del estado de Yucatán;
+V. La implementación y ejecución de proyectos para la prevención, protección y restauración del medio ambiente, garantizando el desarrollo sustentable del estado de Yucatán;
 
-La prevención y atención de desastres naturales, contingencias ambientales, sequías, ciclones, entre otros;
-
-*REFORMADA, D.O. 28 DE DICIEMBRE DE 2023*
-
-La generación de proyectos para desarrollo sustentable y sostenible;
+VI. La prevención y atención de desastres naturales, contingencias ambientales, sequías, ciclones, entre otros;
 
 *REFORMADA, D.O. 28 DE DICIEMBRE DE 2023*
 
-La planeación y construcción de vivienda, para la reubicación de los habitantes de zonas de riesgo, y
+VII. La generación de proyectos para desarrollo sustentable y sostenible;
+
+*REFORMADA, D.O. 28 DE DICIEMBRE DE 2023*
+
+VIII. La planeación y construcción de vivienda, para la reubicación de los habitantes de zonas de riesgo, y
 
 *ADICIONADA, D.O. 28 DE DICIEMBRE DE 2023*
 
-La protección, conservación, manejo, restauración y aprovechamiento sustentable de las áreas naturales protegidas o que tengan alto valor ecosistémico ubicadas en el territorio estatal.
+IX. La protección, conservación, manejo, restauración y aprovechamiento sustentable de las áreas naturales protegidas o que tengan alto valor ecosistémico ubicadas en el territorio estatal.
 
 *ADICIONADO, D.O. 28 DE DICIEMBRE DE 2023*
 
@@ -2142,13 +2142,13 @@ Para tales efectos, se deberá acompañar carta bajo protesta de decir verdad en
 
 Quienes se encuentren dentro de los supuestos del presente capítulo, además de efectuar las retenciones de este impuesto, tendrán las siguientes obligaciones:
 
-Solicitar su inscripción en el Registro Estatal de Contribuyentes de la Agencia de Administración Fiscal de Yucatán, utilizando para tal efecto las formas aprobadas.
+I. Solicitar su inscripción en el Registro Estatal de Contribuyentes de la Agencia de Administración Fiscal de Yucatán, utilizando para tal efecto las formas aprobadas.
 
-Entregar una copia del acta o documento constitutivo.
+II. Entregar una copia del acta o documento constitutivo.
 
-Informar de manera mensual los datos relativos a los operadores del servicio contratado a través de plataformas tecnológicas, consistentes en nombre y clave única de registro de población; mismo informe será actualizado de manera electrónica.
+III. Informar de manera mensual los datos relativos a los operadores del servicio contratado a través de plataformas tecnológicas, consistentes en nombre y clave única de registro de población; mismo informe será actualizado de manera electrónica.
 
-Conservar la documentación relacionada con las retenciones de este impuesto y conservar la información relacionada con las personas asociadas, personas operadoras, vehículos, personas usuarias, traslados, transacciones y, en general, con su operación por un término de cinco años a partir de la fecha de su elaboración a disposición de la Agencia de Administración Fiscal de Yucatán.
+IV. Conservar la documentación relacionada con las retenciones de este impuesto y conservar la información relacionada con las personas asociadas, personas operadoras, vehículos, personas usuarias, traslados, transacciones y, en general, con su operación por un término de cinco años a partir de la fecha de su elaboración a disposición de la Agencia de Administración Fiscal de Yucatán.
 
 ##### Sección OCTAVA · DEL DESTINO
 
@@ -2168,33 +2168,33 @@ El objetivo de este impuesto es contribuir en el fortalecimiento de las acciones
 
 Por los servicios prestados por cualquiera de las dependencias y entidades de la Administración Pública del estado de Yucatán, salvo los que esta ley establece expresamente, se causarán los derechos conforme a las cuotas que para cada caso se señala:
 
-Expedición de copias certificadas, por cada hoja 0.35 UMA
+I. Expedición de copias certificadas, por cada hoja 0.35 UMA
 
-Emisión de copias simples, por cada hoja 0.07 UMA
+II. Emisión de copias simples, por cada hoja 0.07 UMA
 
-Reposición de constancias o duplicados de las mismas, por cada hoja 0.25 UMA
+III. Reposición de constancias o duplicados de las mismas, por cada hoja 0.25 UMA
 
-Compulsa de documentos, por cada hoja 0.09 UMA
+IV. Compulsa de documentos, por cada hoja 0.09 UMA
 
-Por constancia de cumplimiento de obligaciones fiscales 0.50 UMA
+V. Por constancia de cumplimiento de obligaciones fiscales 0.50 UMA
 
-Por expedición de duplicado de recibo oficial 0.25 UMA
+VI. Por expedición de duplicado de recibo oficial 0.25 UMA
 
-(DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
+VII. (DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
 
-Inscripción en el Registro de Contratistas o su revalidación 30.00 UMA
+VIII. Inscripción en el Registro de Contratistas o su revalidación 30.00 UMA
 
-Por las consultas que se realizan a las autoridades de otras dependencias del estado o de otras entidades federativas para verificar: pagos de contribuciones, legalización de vehículos de procedencia extranjera o alguna otra documentación relativa a trámites de control vehicular 2 UMA
+IX. Por las consultas que se realizan a las autoridades de otras dependencias del estado o de otras entidades federativas para verificar: pagos de contribuciones, legalización de vehículos de procedencia extranjera o alguna otra documentación relativa a trámites de control vehicular 2 UMA
 
 *REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
 
-Constancias de no inhabilitación 4 UMA
+X. Constancias de no inhabilitación 4 UMA
 
-Reposición de recibos oficiales o recibos de caja 0.25 UMA
+XI. Reposición de recibos oficiales o recibos de caja 0.25 UMA
 
-(DEROGADA, D.O. 26 DE DICIEMBRE DE 2025)
+XII. (DEROGADA, D.O. 26 DE DICIEMBRE DE 2025)
 
-(DEROGADA, D.O. 26 DE DICIEMBRE DE 2025)
+XIII. (DEROGADA, D.O. 26 DE DICIEMBRE DE 2025)
 
 No se causarán derechos por la expedición de documentos o copias certificadas que sean solicitados por el estado, salvo que esta solicitud derive de la petición de un particular.
 
@@ -2212,27 +2212,27 @@ Se causarán derechos por la dotación, canje, reposición y baja de placas de c
 
 *REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Automóviles, camiones y camionetas:
+I. Automóviles, camiones y camionetas:
 
-De servicio particular 16.50 UMA
+a) De servicio particular 16.50 UMA
 
-De servicio público 19.00 UMA
+b) De servicio público 19.00 UMA
 
-De arrendadoras 15.50 UMA
+c) De arrendadoras 15.50 UMA
 
-De demostración 33.00 UMA
+d) De demostración 33.00 UMA
 
-Provisionales 10.50 UMA
-
-*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
-
-Motocicletas 5 UMA
+e) Provisionales 10.50 UMA
 
 *REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Remolques 9.25 UMA
+II. Motocicletas 5 UMA
 
-Por baja de placas para todos los mencionados en las fracciones anteriores 1.00 UMA
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+III. Remolques 9.25 UMA
+
+IV. Por baja de placas para todos los mencionados en las fracciones anteriores 1.00 UMA
 
 ###### Artículo 49 A.
 
@@ -2240,13 +2240,13 @@ Por baja de placas para todos los mencionados en las fracciones anteriores 1.00 
 
 Se causarán derechos por control vehicular, conforme a lo siguiente:
 
-Verificación de factura 2.64 UMA
+I. Verificación de factura 2.64 UMA
 
-Verificación de baja vehicular de otra entidad federativa 2.64 UMA
+II. Verificación de baja vehicular de otra entidad federativa 2.64 UMA
 
-Copia de la factura del vehículo que obre en el archivo 3.53 UMA
+III. Copia de la factura del vehículo que obre en el archivo 3.53 UMA
 
-Verificación física de vehículo fuera del módulo central 2.64 UMA
+IV. Verificación física de vehículo fuera del módulo central 2.64 UMA
 
 ###### Artículo 50.
 
@@ -2256,25 +2256,25 @@ Por la tarjeta de circulación y calcomanía para automóvil, camión o camionet
 
 *REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Automóvil, camión o camioneta:
+I. Automóvil, camión o camioneta:
 
-De servicio particular 5.00 UMA
+a) De servicio particular 5.00 UMA
 
-De servicio público 4.77 UMA
+b) De servicio público 4.77 UMA
 
-De arrendadoras 5.00 UMA
+c) De arrendadoras 5.00 UMA
 
-De demostración 8.03 UMA
-
-*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
-
-Motocicletas 1.5.00 (sic) UMA
+d) De demostración 8.03 UMA
 
 *REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Remolque 5.31 UMA
+II. Motocicletas 1.5.00 (sic) UMA
 
-Permiso para circular sin placas, por cada día 0.14 UMA
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+III. Remolque 5.31 UMA
+
+IV. Permiso para circular sin placas, por cada día 0.14 UMA
 
 ###### Artículo 50 BIS.
 
@@ -2304,93 +2304,93 @@ Se causará los derechos establecidos en el artículo 51 de esta ley, cuando sea
 
 Por la expedición de la licencia para conducir vehículos, se causarán derechos conforme a lo siguiente:
 
-De chofer:
+I. De chofer:
 
 *REFORMADO, D.O. 31 DE DICIEMBRE DE 2018*
 
-Con vigencia de dos años 7.00 UMA
+a) Con vigencia de dos años 7.00 UMA
 
 *REFORMADO, D.O. 31 DE DICIEMBRE DE 2018*
 
-Con vigencia de tres años 11.00 UMA
+b) Con vigencia de tres años 11.00 UMA
 
 *REFORMADO, D.O. 31 DE DICIEMBRE DE 2018*
 
-Con vigencia de cinco años 19.00 UMA
+c) Con vigencia de cinco años 19.00 UMA
 
-De automovilista:
-
-*REFORMADO, D.O. 31 DE DICIEMBRE DE 2018*
-
-Con vigencia de dos años 6.00 UMA
+II. De automovilista:
 
 *REFORMADO, D.O. 31 DE DICIEMBRE DE 2018*
 
-Con vigencia de tres años 9.00 UMA
+a) Con vigencia de dos años 6.00 UMA
 
 *REFORMADO, D.O. 31 DE DICIEMBRE DE 2018*
 
-Con vigencia de cinco años 16.00 UMA
-
-Vehículos menores motorizados:
-
-Con vigencia de dos años 3.00 UMA
-
-Con vigencia de tres años 4.31 UMA
-
-Con vigencia de cinco años 7.18 UMA
-
-Operador del servicio público de pasaje:
+b) Con vigencia de tres años 9.00 UMA
 
 *REFORMADO, D.O. 31 DE DICIEMBRE DE 2018*
 
-Con vigencia de dos años 13.00 UMA
+c) Con vigencia de cinco años 16.00 UMA
+
+III. Vehículos menores motorizados:
+
+a) Con vigencia de dos años 3.00 UMA
+
+b) Con vigencia de tres años 4.31 UMA
+
+c) Con vigencia de cinco años 7.18 UMA
+
+IV. Operador del servicio público de pasaje:
 
 *REFORMADO, D.O. 31 DE DICIEMBRE DE 2018*
 
-Con vigencia de tres años 15.67 UMA
+a) Con vigencia de dos años 13.00 UMA
 
 *REFORMADO, D.O. 31 DE DICIEMBRE DE 2018*
 
-Con vigencia de cinco años 25.45 UMA
-
-Operador del servicio de carga:
+b) Con vigencia de tres años 15.67 UMA
 
 *REFORMADO, D.O. 31 DE DICIEMBRE DE 2018*
 
-Con vigencia de dos años 13.00 UMA
+c) Con vigencia de cinco años 25.45 UMA
+
+V. Operador del servicio de carga:
 
 *REFORMADO, D.O. 31 DE DICIEMBRE DE 2018*
 
-Con vigencia de tres años 15.67 UMA
+a) Con vigencia de dos años 13.00 UMA
 
 *REFORMADO, D.O. 31 DE DICIEMBRE DE 2018*
 
-Con vigencia de cinco años 25.45 UMA
+b) Con vigencia de tres años 15.67 UMA
 
-Permiso temporal para conducir por un término de hasta seis meses 3.72 UMA
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2018*
 
-Permiso temporal para conducir por un término de hasta treinta días 1.87 UMA
+c) Con vigencia de cinco años 25.45 UMA
 
-Constancias de licencias de conducir 0.50 UMA
+VI. Permiso temporal para conducir por un término de hasta seis meses 3.72 UMA
 
-Personas con discapacidad:
+VII. Permiso temporal para conducir por un término de hasta treinta días 1.87 UMA
 
-Con vigencia de dos años 2.15 UMA
+VIII. Constancias de licencias de conducir 0.50 UMA
 
-Con vigencia de tres años 3.23 UMA
+IX. Personas con discapacidad:
 
-Con vigencia de cinco años 5.38 UMA
+a) Con vigencia de dos años 2.15 UMA
+
+b) Con vigencia de tres años 3.23 UMA
+
+c) Con vigencia de cinco años 5.38 UMA
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], D.O. 31 DE DICIEMBRE DE 2019*
 
-Transporte contratado a través de plataformas tecnológicas:
+X. Transporte contratado a través de plataformas tecnológicas:
 
-Con vigencia de dos años 13.00 UMA
+a) Con vigencia de dos años 13.00 UMA
 
-Con vigencia de tres años 15.67 UMA
+b) Con vigencia de tres años 15.67 UMA
 
-Con vigencia de cinco años 25.45 UMA
+c) Con vigencia de cinco años 25.45 UMA
 
 ###### Artículo 54.
 
@@ -2406,13 +2406,13 @@ Por reposición de licencias de conducir y permiso temporal para conducir, por u
 
 Se causarán derechos por la expedición de las siguientes constancias:
 
-Constancia del historial de licencias de conducir expedidas 1.75 UMA a nombre del solicitante
+I. Constancia del historial de licencias de conducir expedidas 1.75 UMA a nombre del solicitante
 
-Constancia del historial de los hechos de tránsito en los 1.75.UMA que hubiera estado involucrado el solicitante
+II. Constancia del historial de los hechos de tránsito en los 1.75.UMA que hubiera estado involucrado el solicitante
 
-Constancia del historial de infracciones de tránsito 1.75.UMA expedidas a nombre del solicitante
+III. Constancia del historial de infracciones de tránsito 1.75.UMA expedidas a nombre del solicitante
 
-Constancia del historial de arrestos o detenciones 0.50 UMA realizados al solicitante
+IV. Constancia del historial de arrestos o detenciones 0.50 UMA realizados al solicitante
 
 ###### Artículo 54 B BIS.
 
@@ -2426,21 +2426,21 @@ Por la certificación de la firma del servidor público que emite cualquiera de 
 
 La estancia en el corralón causará un derecho diario por vehículo, de acuerdo con lo siguiente:
 
-Automóvil, camión o camioneta:
+I. Automóvil, camión o camioneta:
 
-Por los primeros diez días 1.00 UMA
+a) Por los primeros diez días 1.00 UMA
 
-Por cada uno de los siguientes días 0.20 UMA
+b) Por cada uno de los siguientes días 0.20 UMA
 
-Motocicleta:
+II. Motocicleta:
 
-Por los primeros diez días 0.30 UMA
+a) Por los primeros diez días 0.30 UMA
 
-Por cada uno de los siguientes días 0.07 UMA
+b) Por cada uno de los siguientes días 0.07 UMA
 
-Bicicleta, carruaje, carreta o carretón de mano 0.08 UMA
+III. Bicicleta, carruaje, carreta o carretón de mano 0.08 UMA
 
-Remolque u otros vehículos no especificados en las fracciones anteriores 0.11 UMA
+IV. Remolque u otros vehículos no especificados en las fracciones anteriores 0.11 UMA
 
 ###### Artículo 56.
 
@@ -2448,45 +2448,45 @@ Remolque u otros vehículos no especificados en las fracciones anteriores 0.11 U
 
 El servicio de grúa causará derechos de la siguiente forma:
 
-En el interior del anillo periférico de la ciudad de Mérida, considerando todas sus colonias y fraccionamientos:
+I. En el interior del anillo periférico de la ciudad de Mérida, considerando todas sus colonias y fraccionamientos:
 
 *REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
 
-Para vehículos con peso bruto vehicular de hasta de (sic) cuatro toneladas 7.00 UMA
+a) Para vehículos con peso bruto vehicular de hasta de (sic) cuatro toneladas 7.00 UMA
 
-Para vehículos con peso bruto vehicular de más de cuatro toneladas 18.00 UMA
+b) Para vehículos con peso bruto vehicular de más de cuatro toneladas 18.00 UMA
 
-Cuando el recorrido sea fuera del anillo periférico de la ciudad de Mérida:
-
-*REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
-
-Para vehículos con peso bruto vehicular de hasta cuatro toneladas, más 0.14 UMA por kilómetro recorrido, desde el lugar en que se encuentre el vehículo objeto del servicio hasta el de su traslado 7.00 UMA
+II. Cuando el recorrido sea fuera del anillo periférico de la ciudad de Mérida:
 
 *REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
 
-Para vehículos con peso bruto vehicular de más de cuatro toneladas, más 0.14 UMA por kilómetro recorrido, desde el lugar en que se encuentre el vehículo objeto del servicio hasta el de su traslado 18.00 UMA
+a) Para vehículos con peso bruto vehicular de hasta cuatro toneladas, más 0.14 UMA por kilómetro recorrido, desde el lugar en que se encuentre el vehículo objeto del servicio hasta el de su traslado 7.00 UMA
 
-Por abanderamiento durante el tiempo en que se efectúen las maniobras de salvamento, por hora que dure dicha maniobra: 4.00 UMA
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
 
-Por custodia del lugar, en tanto se realice el rescate, por hora de servicio 3.40 UMA
+b) Para vehículos con peso bruto vehicular de más de cuatro toneladas, más 0.14 UMA por kilómetro recorrido, desde el lugar en que se encuentre el vehículo objeto del servicio hasta el de su traslado 18.00 UMA
 
-Por maniobra de rescate y salvamento de vehículos:
+III. Por abanderamiento durante el tiempo en que se efectúen las maniobras de salvamento, por hora que dure dicha maniobra: 4.00 UMA
 
-Para vehículos con peso bruto vehicular hasta de cuatro toneladas para maniobras menores que comprendan movimientos en aceras, camellones, sobre la superficie de rodamiento o hasta diez metros después de la corona del camino 14.20 UMA
+IV. Por custodia del lugar, en tanto se realice el rescate, por hora de servicio 3.40 UMA
 
-Para vehículos con peso bruto vehicular hasta de cuatro toneladas para maniobras menores que comprendan movimientos a partir de diez metros después de la corona del camino 42.75 UMA
+V. Por maniobra de rescate y salvamento de vehículos:
 
-Para vehículos con peso bruto vehicular hasta de cuatro toneladas para maniobras mayores que comprendan volcaduras, hondonadas y demás maniobras de riesgo, en aceras, camellones, sobre la superficie de rodamiento o hasta diez metros después de la corona del camino 57.00 UMA
+a) Para vehículos con peso bruto vehicular hasta de cuatro toneladas para maniobras menores que comprendan movimientos en aceras, camellones, sobre la superficie de rodamiento o hasta diez metros después de la corona del camino 14.20 UMA
 
-Para vehículos con peso bruto vehicular hasta de cuarto toneladas para maniobras mayores que comprendan volcaduras, hondonadas y demás maniobras de riesgo, a partir de diez metros después de la corona del camino 71.30 UMA
+b) Para vehículos con peso bruto vehicular hasta de cuatro toneladas para maniobras menores que comprendan movimientos a partir de diez metros después de la corona del camino 42.75 UMA
 
-Para vehículos con peso bruto vehicular a partir de cuatro toneladas para maniobras menores que comprendan movimientos en aceras, camellones, sobre la superficie de rodamiento o hasta diez metros después de la corona del camino 28.50 UMA
+c) Para vehículos con peso bruto vehicular hasta de cuatro toneladas para maniobras mayores que comprendan volcaduras, hondonadas y demás maniobras de riesgo, en aceras, camellones, sobre la superficie de rodamiento o hasta diez metros después de la corona del camino 57.00 UMA
 
-Para vehículos con peso bruto vehicular a partir de cuatro toneladas para maniobras menores que comprendan movimientos a partir de diez metros después de la corona del camino 68.46 UMA
+d) Para vehículos con peso bruto vehicular hasta de cuarto toneladas para maniobras mayores que comprendan volcaduras, hondonadas y demás maniobras de riesgo, a partir de diez metros después de la corona del camino 71.30 UMA
 
-Para vehículos con peso bruto vehicular a partir de cuatro toneladas para maniobras mayores que comprendan volcaduras, hondonadas y demás maniobras de riesgo, en aceras, camellones, sobre la superficie de rodamiento o hasta diez metros después de la corona del camino 114.09 UMA
+e) Para vehículos con peso bruto vehicular a partir de cuatro toneladas para maniobras menores que comprendan movimientos en aceras, camellones, sobre la superficie de rodamiento o hasta diez metros después de la corona del camino 28.50 UMA
 
-Para vehículos con peso bruto vehicular a partir de cuatro toneladas para maniobras mayores que comprendan volcaduras, hondonadas y demás maniobras de riesgo, a partir de diez metros después de la corona del camino 142.60 UMA
+f) Para vehículos con peso bruto vehicular a partir de cuatro toneladas para maniobras menores que comprendan movimientos a partir de diez metros después de la corona del camino 68.46 UMA
+
+g) Para vehículos con peso bruto vehicular a partir de cuatro toneladas para maniobras mayores que comprendan volcaduras, hondonadas y demás maniobras de riesgo, en aceras, camellones, sobre la superficie de rodamiento o hasta diez metros después de la corona del camino 114.09 UMA
+
+h) Para vehículos con peso bruto vehicular a partir de cuatro toneladas para maniobras mayores que comprendan volcaduras, hondonadas y demás maniobras de riesgo, a partir de diez metros después de la corona del camino 142.60 UMA
 
 ###### Artículo 56 A.
 
@@ -2500,11 +2500,11 @@ Por la expedición del holograma que acredite que el vehículo cuenta con póliz
 
 Se causarán derechos para las escuelas de manejo conforme a lo siguiente:
 
-Por la expedición o renovación, en su caso, del permiso de funcionamiento para establecer una escuela de manejo: 282.18 UMA
+I. Por la expedición o renovación, en su caso, del permiso de funcionamiento para establecer una escuela de manejo: 282.18 UMA
 
-Por la validación y acreditación, por el término de un año, de cada vehículo con el que cuente una escuela de manejo autorizada por la Secretaría de Seguridad Pública, para el aprendizaje: 5.00 UMA
+II. Por la validación y acreditación, por el término de un año, de cada vehículo con el que cuente una escuela de manejo autorizada por la Secretaría de Seguridad Pública, para el aprendizaje: 5.00 UMA
 
-Por la autorización, por el término de un año, de cada laboratorio clínico encargado de la aplicación de exámenes toxicológicos para aspirantes a instructores o instructores autorizados de escuelas de manejo: 15.00 UMA
+III. Por la autorización, por el término de un año, de cada laboratorio clínico encargado de la aplicación de exámenes toxicológicos para aspirantes a instructores o instructores autorizados de escuelas de manejo: 15.00 UMA
 
 ###### Artículo 56 C.
 
@@ -2526,11 +2526,11 @@ Por los servicios que preste la Secretaría de Seguridad Pública, relacionados 
 
 *REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
 
-Por el abanderamiento de maquinaria u objetos voluminosos que excedan del peso o de las dimensiones, por cada trabajo en la vía pública, por cada hora 6.00 UMA
+I. Por el abanderamiento de maquinaria u objetos voluminosos que excedan del peso o de las dimensiones, por cada trabajo en la vía pública, por cada hora 6.00 UMA
 
 *REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
 
-Por el cierre parcial o total de la vía de circulación con dispositivos de seguridad vial, por maquinarias o manipulación de objetos voluminosos o de grandes dimensiones, por cada trabajo en la vía pública, por cada hora 6.00 UMA
+II. Por el cierre parcial o total de la vía de circulación con dispositivos de seguridad vial, por maquinarias o manipulación de objetos voluminosos o de grandes dimensiones, por cada trabajo en la vía pública, por cada hora 6.00 UMA
 
 ###### Artículo 56 E BIS.
 
@@ -2540,57 +2540,57 @@ Por el otorgamiento del permiso para la realización de maniobras y el tránsito
 
 *REFORMADA [N. DE E. CON SUS INCISOS], D.O. 31 DE DICIEMBRE DE 2019*
 
-Por cada maniobra de carga y descarga o transporte de carga en la vía pública, de vehículos con capacidad de carga:
+I. Por cada maniobra de carga y descarga o transporte de carga en la vía pública, de vehículos con capacidad de carga:
 
-De 3 a 5 toneladas 7.00 UMA
+a) De 3 a 5 toneladas 7.00 UMA
 
-De 5.1 a 10 toneladas 9.00 UMA
+b) De 5.1 a 10 toneladas 9.00 UMA
 
-De 10.1 a 15 toneladas 12.00 UMA
+c) De 10.1 a 15 toneladas 12.00 UMA
 
-De 15.1 a 20 toneladas 15.00 UMA
+d) De 15.1 a 20 toneladas 15.00 UMA
 
-De más de 20 toneladas 20.00 UMA
-
-*ADICIONADA, D.O. 22 DE DICIEMBRE DE 2017*
-
-Por la vialidad o transporte de maquinaria 8.00 UMA u objetos voluminosos, por evento,
+e) De más de 20 toneladas 20.00 UMA
 
 *ADICIONADA, D.O. 22 DE DICIEMBRE DE 2017*
 
-Por evento de tránsito o de transporte de 20.00 UMA maquinaria u objetos voluminosos que excedan del peso o de las dimensiones permitidas
+II. Por la vialidad o transporte de maquinaria 8.00 UMA u objetos voluminosos, por evento,
 
 *ADICIONADA, D.O. 22 DE DICIEMBRE DE 2017*
 
-Por evento de tránsito de entrada y salida 3.00 UMA de camiones C2 y C3 hacia el primer cuadro de la ciudad para maniobras de carga y descarga
+III. Por evento de tránsito o de transporte de 20.00 UMA maquinaria u objetos voluminosos que excedan del peso o de las dimensiones permitidas
+
+*ADICIONADA, D.O. 22 DE DICIEMBRE DE 2017*
+
+IV. Por evento de tránsito de entrada y salida 3.00 UMA de camiones C2 y C3 hacia el primer cuadro de la ciudad para maniobras de carga y descarga
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], D.O. 31 DE DICIEMBRE DE 2019*
 
-Por el permiso anual de carga y descarga o transporte de carga en la vía pública, para vehículos del servicio particular, con capacidad de carga:
+V. Por el permiso anual de carga y descarga o transporte de carga en la vía pública, para vehículos del servicio particular, con capacidad de carga:
 
-De 3 a 5 toneladas 34.00 UMA
+a) De 3 a 5 toneladas 34.00 UMA
 
-De 5.1 a 10 toneladas 57.00 UMA
+b) De 5.1 a 10 toneladas 57.00 UMA
 
-De 10.1 a 15 toneladas 115.00 UMA
+c) De 10.1 a 15 toneladas 115.00 UMA
 
-De 15.1 a 20 toneladas 138.00 UMA
+d) De 15.1 a 20 toneladas 138.00 UMA
 
-De más de 20 toneladas 230.00 UMA
+e) De más de 20 toneladas 230.00 UMA
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], D.O. 31 DE DICIEMBRE DE 2019*
 
-Por el permiso anual de carga y descarga o transporte de carga en la vía pública, para vehículos del servicio público, con capacidad de carga:
+VI. Por el permiso anual de carga y descarga o transporte de carga en la vía pública, para vehículos del servicio público, con capacidad de carga:
 
-De 3 a 5 toneladas 57.00 UMA
+a) De 3 a 5 toneladas 57.00 UMA
 
-De 5.1 a 10 toneladas 115.00 UMA
+b) De 5.1 a 10 toneladas 115.00 UMA
 
-De 10.1 a 15 toneladas 172.00 UMA
+c) De 10.1 a 15 toneladas 172.00 UMA
 
-De 15.1 a 20 toneladas 230.00 UMA
+d) De 15.1 a 20 toneladas 230.00 UMA
 
-De más de 20 toneladas 345.00 UMA
+e) De más de 20 toneladas 345.00 UMA
 
 ###### Artículo 56 F.
 
@@ -2598,33 +2598,33 @@ De más de 20 toneladas 345.00 UMA
 
 Por los servicios que preste la Secretaría de Seguridad Pública relacionados con la Policía Auxiliar y la Policía Bancaria, Industrial y Comercial:
 
-Por servicio de doce horas con elemento de la policía armada de lunes a sábado por mes 174.00 UMA
+I. Por servicio de doce horas con elemento de la policía armada de lunes a sábado por mes 174.00 UMA
 
-Por servicio de doce horas con elemento de la policía armada de lunes a domingo por mes 180.00 UMA
+II. Por servicio de doce horas con elemento de la policía armada de lunes a domingo por mes 180.00 UMA
 
-Por servicio de veinticuatro horas con elemento de la policía armada de lunes a sábado por mes 348.00 UMA
+III. Por servicio de veinticuatro horas con elemento de la policía armada de lunes a sábado por mes 348.00 UMA
 
-Por servicio de veinticuatro horas con elemento de la policía armada de lunes a domingo por mes 360.00 UMA
+IV. Por servicio de veinticuatro horas con elemento de la policía armada de lunes a domingo por mes 360.00 UMA
 
-Por servicio de doce horas con elemento de la policía desarmada de lunes a sábado por mes 150.00 UMA
+V. Por servicio de doce horas con elemento de la policía desarmada de lunes a sábado por mes 150.00 UMA
 
-Por servicio de doce horas con elemento de la policía desarmada de lunes a domingo por mes 168.00 UMA
+VI. Por servicio de doce horas con elemento de la policía desarmada de lunes a domingo por mes 168.00 UMA
 
-Por servicio de veinticuatro horas con elemento de la policía desarmada de lunes a sábado por mes 300.00 UMA
+VII. Por servicio de veinticuatro horas con elemento de la policía desarmada de lunes a sábado por mes 300.00 UMA
 
-Por servicio de veinticuatro horas con elemento de la policía desarmada de lunes a domingo por mes 336.00 UMA
+VIII. Por servicio de veinticuatro horas con elemento de la policía desarmada de lunes a domingo por mes 336.00 UMA
 
-Por servicio de doce horas a instituciones de banca múltiple y similares con manejo de efectivo, con elemento de la policía armada de lunes a sábado por mes 240.00 UMA
+IX. Por servicio de doce horas a instituciones de banca múltiple y similares con manejo de efectivo, con elemento de la policía armada de lunes a sábado por mes 240.00 UMA
 
-Por servicio de veinticuatro horas a instituciones de banca múltiple y similares con manejo de efectivo, con elemento de la policía armado de lunes a sábado por mes 480.00 UMA
+X. Por servicio de veinticuatro horas a instituciones de banca múltiple y similares con manejo de efectivo, con elemento de la policía armado de lunes a sábado por mes 480.00 UMA
 
-Por servicio de veinticuatro horas a instituciones de banca múltiple y similares con manejo de efectivo, con elemento de la policía desarmada de lunes a sábado por mes 355.00 UMA
+XI. Por servicio de veinticuatro horas a instituciones de banca múltiple y similares con manejo de efectivo, con elemento de la policía desarmada de lunes a sábado por mes 355.00 UMA
 
-Por servicio extraordinario de doce horas con elemento de la policía desarmada 25.00 UMA
+XII. Por servicio extraordinario de doce horas con elemento de la policía desarmada 25.00 UMA
 
-Por servicio extraordinario de doce horas con elemento de la policía armada 30.00 UMA
+XIII. Por servicio extraordinario de doce horas con elemento de la policía armada 30.00 UMA
 
-Por servicio extraordinario de una hora con elemento de la policía armada 4.00 UMA
+XIV. Por servicio extraordinario de una hora con elemento de la policía armada 4.00 UMA
 
 ###### Artículo 56 G.
 
@@ -2636,21 +2636,21 @@ Por los servicios que presta la Secretaría de Seguridad Pública, relacionados 
 
 Tabla
 
-De 1 a 500 personas 20.00 UMA
+I. De 1 a 500 personas 20.00 UMA
 
-De 501 a 1000 personas 40.00 UMA
+II. De 501 a 1000 personas 40.00 UMA
 
-De 1001 a 2000 personas 65.00 UMA
+III. De 1001 a 2000 personas 65.00 UMA
 
-De 2001 a 3000 personas 195.00 UMA
+IV. De 2001 a 3000 personas 195.00 UMA
 
-De 3001 a 4000 personas 225.00 UMA
+V. De 3001 a 4000 personas 225.00 UMA
 
-De 4001 a 5000 personas 285.00 UMA
+VI. De 4001 a 5000 personas 285.00 UMA
 
-De 5001 a 10,000 personas 345.00 UMA
+VII. De 5001 a 10,000 personas 345.00 UMA
 
-Mayor a 10,001 personas 627.00 UMA
+VIII. Mayor a 10,001 personas 627.00 UMA
 
 El Secretario de Administración y Finanzas podrá, mediante acto fundado y motivado, reducir las cuotas establecidas en este artículo cuando se trate de personas que tributen de acuerdo con el artículo 79, fracciones VI, XII, XIX, XXII, XXIII, XXIV Y XXV de la Ley del Impuesto sobre la Renta y tomando en consideración la finalidad de la realización del evento o espectáculo. Lo previsto en este artículo no constituye instancia y las resoluciones que se emitan no podrán ser impugnadas.
 
@@ -2660,89 +2660,89 @@ El Secretario de Administración y Finanzas podrá, mediante acto fundado y moti
 
 Por los servicios que presta la Secretaría de Seguridad Pública relacionados con la seguridad externa en las vialidades y espacios públicos adyacentes de las rutas y lugares en los que se lleven a cabo carreras de fondo, caminatas, paseos, rali, y demás eventos análogos en general, de conformidad al tipo de evento y al aforo de cada uno de ellos, de acuerdo con lo siguiente:
 
-Por eventos de hasta 5 kilómetros:
+I. Por eventos de hasta 5 kilómetros:
 
-De 1 a 500 personas 11.40 UMA
+a) De 1 a 500 personas 11.40 UMA
 
-De 501 a 700 personas 17.11 UMA
+b) De 501 a 700 personas 17.11 UMA
 
-De 701 a 1000 personas 22.81 UMA
+c) De 701 a 1000 personas 22.81 UMA
 
-De 1001 a 1500 personas 28.52 UMA
+d) De 1001 a 1500 personas 28.52 UMA
 
-A partir de 1501 personas 34.22 UMA
+e) A partir de 1501 personas 34.22 UMA
 
-Por eventos de hasta 10 kilómetros:
+II. Por eventos de hasta 10 kilómetros:
 
-De 1 a 500 personas 22.81 UMA
+a) De 1 a 500 personas 22.81 UMA
 
-De 501 a 700 personas 34.22 UMA
+b) De 501 a 700 personas 34.22 UMA
 
-De 701 a 1000 personas 45.63 UMA
+c) De 701 a 1000 personas 45.63 UMA
 
-De 1001 a 1500 personas 57.04 UMA
+d) De 1001 a 1500 personas 57.04 UMA
 
-A partir de 1501 personas 79.86 UMA
+e) A partir de 1501 personas 79.86 UMA
 
-Por eventos de hasta 21 kilómetros:
+III. Por eventos de hasta 21 kilómetros:
 
-De 1 a 500 personas 45.63 U.M.A.
+a) De 1 a 500 personas 45.63 U.M.A.
 
-De 501 a 700 personas 57.04 UMA
+b) De 501 a 700 personas 57.04 UMA
 
-De 701 a 1000 personas 85.56 UMA
+c) De 701 a 1000 personas 85.56 UMA
 
-De 1001 a 1500 personas 96.97 UMA
+d) De 1001 a 1500 personas 96.97 UMA
 
-A partir de 1501 personas 114.09 UMA
+e) A partir de 1501 personas 114.09 UMA
 
-Por eventos de hasta 42 kilómetros:
+IV. Por eventos de hasta 42 kilómetros:
 
-De 1 a 500 personas 57.04 UMA
+a) De 1 a 500 personas 57.04 UMA
 
-De 501 a 700 personas 68.45 UMA
+b) De 501 a 700 personas 68.45 UMA
 
-De 701 a 1000 personas 96.97 UMA
+c) De 701 a 1000 personas 96.97 UMA
 
-De 1001 a 1500 personas 108.38 UMA
+d) De 1001 a 1500 personas 108.38 UMA
 
-A partir de 1501 personas 136.91 UMA
+e) A partir de 1501 personas 136.91 UMA
 
-Por eventos de ciclismo, cualquiera que sea la distancia a cubrir:
+V. Por eventos de ciclismo, cualquiera que sea la distancia a cubrir:
 
-De 1 a 500 personas 57.04 UMA
+a) De 1 a 500 personas 57.04 UMA
 
-De 501 a 700 personas 68.45 UMA
+b) De 501 a 700 personas 68.45 UMA
 
-De 701 a 1000 personas 96.97 UMA
+c) De 701 a 1000 personas 96.97 UMA
 
-De 1001 a 1500 personas 108.38 UMA
+d) De 1001 a 1500 personas 108.38 UMA
 
-A partir de 1501 personas 136.91 UMA
+e) A partir de 1501 personas 136.91 UMA
 
-Por eventos de triatlón, cualquiera que sea la distancia a cubrir:
+VI. Por eventos de triatlón, cualquiera que sea la distancia a cubrir:
 
-De 1 a 500 personas 102.68 UMA
+a) De 1 a 500 personas 102.68 UMA
 
-De 501 a 700 personas 114.09 UMA
+b) De 501 a 700 personas 114.09 UMA
 
-De 701 a 1000 personas 136.91 UMA
+c) De 701 a 1000 personas 136.91 UMA
 
-De 1001 a 1500 personas 154.02 UMA
+d) De 1001 a 1500 personas 154.02 UMA
 
-A partir de 1501 personas 171.13 UMA
+e) A partir de 1501 personas 171.13 UMA
 
-Por eventos de rali, cualquiera que sea la distancia a cubrir:
+VII. Por eventos de rali, cualquiera que sea la distancia a cubrir:
 
-De 1 a 500 personas 57.04 UMA
+a) De 1 a 500 personas 57.04 UMA
 
-De 501 a 700 personas 68.45 UMA
+b) De 501 a 700 personas 68.45 UMA
 
-De 701 a 1000 personas 79.86 UMA
+c) De 701 a 1000 personas 79.86 UMA
 
-De 1001 a 1500 personas 91.27 UMA
+d) De 1001 a 1500 personas 91.27 UMA
 
-A partir de 1501 personas 102.68 UMA
+e) A partir de 1501 personas 102.68 UMA
 
 El secretario de Administración y Finanzas podrá, mediante acto fundado y motivado, reducir las cuotas establecidas en este artículo cuando se trate de personas que tributen de acuerdo con el artículo 79, fracciones VI, XXIII y XXIV, de la Ley del Impuesto sobre la Renta y tomando en consideración la finalidad de la realización del evento y el aforo. Lo previsto en este artículo no constituye instancia y las resoluciones que se emitan no podrán ser impugnadas.
 
@@ -2752,23 +2752,23 @@ El secretario de Administración y Finanzas podrá, mediante acto fundado y moti
 
 Por los servicios que presta la Secretaría de Seguridad Pública en materia de validación, revalidación y capacitación de empresas de seguridad privada, se causarán derechos conforme a lo siguiente:
 
-Por la validación, la inscripción o la revalidación de empresas que prestan servicios de seguridad privada en el estado, se causará un derecho equivalente a 37.50 UMA
+I. Por la validación, la inscripción o la revalidación de empresas que prestan servicios de seguridad privada en el estado, se causará un derecho equivalente a 37.50 UMA
 
-Por la validación de los consultorios médicos encargados de la aplicación de exámenes médicos al personal directivo, administrativo y operativo que labore en empresas de seguridad privada, se causará un derecho equivalente a 15.00 UMA
+II. Por la validación de los consultorios médicos encargados de la aplicación de exámenes médicos al personal directivo, administrativo y operativo que labore en empresas de seguridad privada, se causará un derecho equivalente a 15.00 UMA
 
-Por la validación de los consultorios psicológicos encargados de la aplicación de exámenes psicológicos a personal directivo, administrativo y operativo que labore en empresas de seguridad privada, se causará un derecho equivalente a 15.00 UMA
+III. Por la validación de los consultorios psicológicos encargados de la aplicación de exámenes psicológicos a personal directivo, administrativo y operativo que labore en empresas de seguridad privada, se causará un derecho equivalente a 15.00 UMA
 
-Por la validación de los laboratorios clínicos encargados de la aplicación de exámenes toxicológicos al personal directivo, administrativo y operativo que laboren en empresas de seguridad privada, se causará un derecho equivalente a 15.00 UMA
+IV. Por la validación de los laboratorios clínicos encargados de la aplicación de exámenes toxicológicos al personal directivo, administrativo y operativo que laboren en empresas de seguridad privada, se causará un derecho equivalente a 15.00 UMA
 
 *REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
 
-Por cada curso de capacitación que se otorgue a los elementos de seguridad privada de manera individual a través del Instituto de Formación Policial de esta secretaría, se causará un derecho equivalente a 8.00 UMA
+V. Por cada curso de capacitación que se otorgue a los elementos de seguridad privada de manera individual a través del Instituto de Formación Policial de esta secretaría, se causará un derecho equivalente a 8.00 UMA
 
-Por la validación de los centros de capacitación y adiestramiento para el personal directivo, administrativo y operativo que labore en empresas de seguridad privada, se causará un derecho equivalente a 35.00 UMA
+VI. Por la validación de los centros de capacitación y adiestramiento para el personal directivo, administrativo y operativo que labore en empresas de seguridad privada, se causará un derecho equivalente a 35.00 UMA
 
 *ADICIONADA, D.O. 30 DE DICIEMBRE DE 2021*
 
-Por la autorización a empresas de seguridad privada, por un período de ciento ochenta días naturales, para habilitar con torretas y estrobos de color ámbar, blanco o verde, o la combinación de estos, a vehículos utilitarios de dichas empresas, se causará un derecho equivalente a 50.00 UMA
+VII. Por la autorización a empresas de seguridad privada, por un período de ciento ochenta días naturales, para habilitar con torretas y estrobos de color ámbar, blanco o verde, o la combinación de estos, a vehículos utilitarios de dichas empresas, se causará un derecho equivalente a 50.00 UMA
 
 ###### Artículo 56 J.
 
@@ -2776,13 +2776,13 @@ Por la autorización a empresas de seguridad privada, por un período de ciento 
 
 Por otros servicios que presta la Secretaría de Seguridad Pública, se causarán derechos conforme a lo siguiente:
 
-Por la constancia de inspección en materia de seguridad humana y contra incendio 17.24 UMA
+I. Por la constancia de inspección en materia de seguridad humana y contra incendio 17.24 UMA
 
-Por dictamen de impacto vial 45.97 UMA
+II. Por dictamen de impacto vial 45.97 UMA
 
 *ADICIONADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Por la alerta o aviso vehicular por las multas de tránsito impuestas o los movimientos efectuados en el padrón vehicular, se causarán derechos conforme a lo siguiente:
+III. Por la alerta o aviso vehicular por las multas de tránsito impuestas o los movimientos efectuados en el padrón vehicular, se causarán derechos conforme a lo siguiente:
 
 De 1 a 5 vehículos 11.05 UMAS
 
@@ -2804,11 +2804,11 @@ De 1001 vehículos en adelante 1841.38 UMAS
 
 *ADICIONADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Por la inscripción y cancelación de anotaciones en el padrón vehicular, por vehículo, respecto de embargos derivados de juicios ejecutivos mercantiles o trámites judiciales que requieran garantizar el cumplimiento de una obligación. 3.00 UMA
+IV. Por la inscripción y cancelación de anotaciones en el padrón vehicular, por vehículo, respecto de embargos derivados de juicios ejecutivos mercantiles o trámites judiciales que requieran garantizar el cumplimiento de una obligación. 3.00 UMA
 
 *ADICIONADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Por la expedición del certificado de inscripciones de anotaciones en el padrón vehicular, por vehículo. 2.50 UMA
+V. Por la expedición del certificado de inscripciones de anotaciones en el padrón vehicular, por vehículo. 2.50 UMA
 
 #### Capítulo III · DERECHOS POR LOS SERVICIOS QUE PRESTA LA DIRECCIÓN DEL REGISTRO CIVIL
 
@@ -2820,119 +2820,119 @@ Por los servicios que presta la Dirección del Registro Civil, se causarán dere
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Registro de reconocimiento 1.32 UMA
+I. Registro de reconocimiento 1.32 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Registro de adopción 2.39 UMA
+II. Registro de adopción 2.39 UMA
 
 *REFORMADA [N. DE E. CON SUS INCISOS], D.O. 31 DE DICIEMBRE DE 2019*
 
-Registro de matrimonio:
+III. Registro de matrimonio:
 
-Celebrado en oficina 3.88 UMA
+a) Celebrado en oficina 3.88 UMA
 
-Celebrado en la Ciudad de Mérida, fuera de oficina 55.00 UMA
+b) Celebrado en la Ciudad de Mérida, fuera de oficina 55.00 UMA
 
-Celebrado en las demás localidades, fuera de oficina 23.80 UMA
-
-*REFORMADA [N. DE E. CON SUS INCISOS], D.O. 31 DE DICIEMBRE DE 2019*
-
-Registro de divorcio:
-
-Voluntario administrativo 23.28 UMA
-
-Voluntario judicial 10.58 UMA
-
-Sin causales 16.12 UMA
-
-Registro de defunción 0.77 UMA
+c) Celebrado en las demás localidades, fuera de oficina 23.80 UMA
 
 *REFORMADA [N. DE E. CON SUS INCISOS], D.O. 31 DE DICIEMBRE DE 2019*
 
-Autorización para el traslado de cadáver o cenizas:
+IV. Registro de divorcio:
 
-A otros estados del país 2.11 UMA
+a) Voluntario administrativo 23.28 UMA
 
-Al extranjero 2.91 UMA
+b) Voluntario judicial 10.58 UMA
 
-*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+c) Sin causales 16.12 UMA
 
-Inscripción de actas procedentes del extranjero 3.88 UMA
-
-*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
-
-Cambio de nombre 1.86 UMA
+V. Registro de defunción 0.77 UMA
 
 *REFORMADA [N. DE E. CON SUS INCISOS], D.O. 31 DE DICIEMBRE DE 2019*
 
-Anotaciones marginales:
+VI. Autorización para el traslado de cadáver o cenizas:
 
-Por sentencia judicial 4.23 UMA
+a) A otros estados del país 2.11 UMA
 
-Administrativas 1.07 UMA
+b) Al extranjero 2.91 UMA
 
-Notariales 8.62 UMA
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+VII. Inscripción de actas procedentes del extranjero 3.88 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+VIII. Cambio de nombre 1.86 UMA
 
 *REFORMADA [N. DE E. CON SUS INCISOS], D.O. 31 DE DICIEMBRE DE 2019*
 
-Certificaciones de:
+IX. Anotaciones marginales:
 
-Actas de nacimiento 0.81 UMA
+a) Por sentencia judicial 4.23 UMA
 
-Otras certificaciones distintas a las del inciso a) de esta fracción 0.81 UMA
+b) Administrativas 1.07 UMA
 
-(DEROGADA, D.O. 30 DE DICIEMBRE DE 2020)
+c) Notariales 8.62 UMA
 
-*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+*REFORMADA [N. DE E. CON SUS INCISOS], D.O. 31 DE DICIEMBRE DE 2019*
 
-Legalización de firma del Oficial del Registro Civil 1.74 UMA
+X. Certificaciones de:
 
-*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+a) Actas de nacimiento 0.81 UMA
 
-Corrección de actas 1.07 UMA
+b) Otras certificaciones distintas a las del inciso a) de esta fracción 0.81 UMA
 
-*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
-
-Autorización de exhumación 1.07 UMA
+XI. (DEROGADA, D.O. 30 DE DICIEMBRE DE 2020)
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Autorización de inhumación o cremación 0.30 UMA
+XII. Legalización de firma del Oficial del Registro Civil 1.74 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Búsqueda de actas del estado civil sin datos concretos por búsqueda hasta cinco años mediante manual en oficialía y archivo 1.82 UMA
-
-Diligencia a domicilio por registro de nacimiento 4.59 UMA
-
-Por expedición:
-
-De copia simples por la primera hoja 0.50 UMA
-
-Por cada hoja excedente 0.02 UMA
+XIII. Corrección de actas 1.07 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Por expedición de copia fiel del libro donde consta el acto registral 1.01 UMA
+XIV. Autorización de exhumación 1.07 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Constancia de existencia o inexistencia de registro 2.19 UMA
+XV. Autorización de inhumación o cremación 0.30 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+XVI. Búsqueda de actas del estado civil sin datos concretos por búsqueda hasta cinco años mediante manual en oficialía y archivo 1.82 UMA
+
+XVII. Diligencia a domicilio por registro de nacimiento 4.59 UMA
+
+XVIII. Por expedición:
+
+a) De copia simples por la primera hoja 0.50 UMA
+
+b) Por cada hoja excedente 0.02 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+XIX. Por expedición de copia fiel del libro donde consta el acto registral 1.01 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+XX. Constancia de existencia o inexistencia de registro 2.19 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2018*
 
-Certificación de actas de otras entidades federativas 3.00 UMA
+XXI. Certificación de actas de otras entidades federativas 3.00 UMA
 
 *REFORMADA [N. DE E. CON SUS INCISOS], D.O. 31 DE DICIEMBRE DE 2018*
 
-Certificación en línea de:
+XXII. Certificación en línea de:
 
-Actas de nacimiento 2.02 UMA
+a) Actas de nacimiento 2.02 UMA
 
 *REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
 
-Otras certificaciones distintas al inciso a) 2.22 UMA
+b) Otras certificaciones distintas al inciso a) 2.22 UMA
 
 *REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
 
@@ -2954,41 +2954,41 @@ En el caso de las certificaciones de las actas de nacimiento expedidas durante e
 
 Los derechos a que se refiere este capítulo, se causarán de conformidad con lo siguiente:
 
-Por servicio funerario particular 6.00 UMA
+I. Por servicio funerario particular 6.00 UMA
 
-Por renta de bóveda por un período de dos años o su prórroga por el mismo período, en las poblaciones de: Progreso, Motul, Tizimín, Valladolid, Izamal, Tekax, Peto, Umán y Kanasín:
+II. Por renta de bóveda por un período de dos años o su prórroga por el mismo período, en las poblaciones de: Progreso, Motul, Tizimín, Valladolid, Izamal, Tekax, Peto, Umán y Kanasín:
 
-Bóveda grande 6.00 UMA
+a) Bóveda grande 6.00 UMA
 
-Bóveda chica 3.00 UMA
+b) Bóveda chica 3.00 UMA
 
 En las demás poblaciones del interior del estado, se cobrará el 50% del importe señalado en esta fracción.
 
 No se cobrarán los derechos establecidos en esta fracción, cuando sea el municipio quien preste el servicio y cobre los derechos correspondientes conforme a su legislación municipal.
 
-Por concesión de uso a perpetuidad de una sepultura, en los cementerios en las poblaciones del interior del estado:
+III. Por concesión de uso a perpetuidad de una sepultura, en los cementerios en las poblaciones del interior del estado:
 
-Osario o cripta mural 3.00 UMA
+a) Osario o cripta mural 3.00 UMA
 
-Bóveda chica 17.00 UMA
+b) Bóveda chica 17.00 UMA
 
-Bóveda grande 39.00 UMA
+c) Bóveda grande 39.00 UMA
 
-Bóveda grande doble 60.00 UMA
+d) Bóveda grande doble 60.00 UMA
 
-Mausoleos de 5 X 11 mts. por m2 2.00 UMA
+e) Mausoleos de 5 X 11 mts. por m2 2.00 UMA
 
-Servicio de Inhumación o exhumación en los cementerios públicos, en las poblaciones del interior del estado 2.00 UMA
+IV. Servicio de Inhumación o exhumación en los cementerios públicos, en las poblaciones del interior del estado 2.00 UMA
 
 Cuando se trate de inhumaciones en fosa común, no se causará derecho alguno.
 
-En las poblaciones del interior del estado en donde no existan bóvedas, sino que sean fosas no comunes, la causación del pago a perpetuidad será:
+V. En las poblaciones del interior del estado en donde no existan bóvedas, sino que sean fosas no comunes, la causación del pago a perpetuidad será:
 
-Fosa grande 2.00 UMA
+a) Fosa grande 2.00 UMA
 
-Fosa chica 1.00 UMA
+b) Fosa chica 1.00 UMA
 
-Por la expedición de duplicado de un título de concesión de uso a perpetuidad de una sepultura, en los cementerios en las poblaciones del interior del estado 1.00 UMA
+VI. Por la expedición de duplicado de un título de concesión de uso a perpetuidad de una sepultura, en los cementerios en las poblaciones del interior del estado 1.00 UMA
 
 #### Capítulo V · DERECHOS POR LOS SERVICIOS QUE PRESTA LA DIRECCIÓN DEL REGISTRO PÚBLICO DE LA PROPIEDAD Y DEL COMERCIO
 
@@ -3002,75 +3002,75 @@ Por los servicios que preste la Dirección del Registro Público de la Propiedad
 
 *REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Por la calificación de cada acto inscribible o anotable que contenga el documento 2.25 UMA
+I. Por la calificación de cada acto inscribible o anotable que contenga el documento 2.25 UMA
 
 *REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Por cualquier inscripción 10.45 UMA
+II. Por cualquier inscripción 10.45 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Por la anotación de cualquier aviso 0.90 UMA
+III. Por la anotación de cualquier aviso 0.90 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2018*
 
-Por la expedición de cualquier constancia 2.80 UMA
+IV. Por la expedición de cualquier constancia 2.80 UMA
 
 *REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Por la expedición de cualquier certificado, por cada predio 10.45 UMA
+V. Por la expedición de cualquier certificado, por cada predio 10.45 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Por la rectificación de inscripción 1.50 UMA
+VI. Por la rectificación de inscripción 1.50 UMA
 
-(DEROGADA, D.O. 31 DE DICIEMBRE DE 2024)
+VII. (DEROGADA, D.O. 31 DE DICIEMBRE DE 2024)
 
 *REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Por cualquier cancelación de inscripción 10.45 UMA
+VIII. Por cualquier cancelación de inscripción 10.45 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Por la cancelación de la anotación de cualquier aviso 0.90 UMA
+IX. Por la cancelación de la anotación de cualquier aviso 0.90 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Por la corrección de la anotación de cualquier aviso 0.90 UMA
+X. Por la corrección de la anotación de cualquier aviso 0.90 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Por la inscripción de la copia o constancia del acta de la diligencia de ejecución en juicio ejecutivo mercantil, para el caso de haberse embargado bienes inmuebles 0.90 UMA
+XI. Por la inscripción de la copia o constancia del acta de la diligencia de ejecución en juicio ejecutivo mercantil, para el caso de haberse embargado bienes inmuebles 0.90 UMA
 
 *ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Por la copia certificada de documentos registrales, por cada hoja 0.90 UMA
+XII. Por la copia certificada de documentos registrales, por cada hoja 0.90 UMA
 
 *REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
 
-Por la inscripción de cada predio resultante de una división o por cada unidad de propiedad exclusiva de un régimen de propiedad en condominio 6.50 UMA
+XIII. Por la inscripción de cada predio resultante de una división o por cada unidad de propiedad exclusiva de un régimen de propiedad en condominio 6.50 UMA
 
-(DEROGADA, D.O. 31 DE DICIEMBRE DE 2024)
+XIV. (DEROGADA, D.O. 31 DE DICIEMBRE DE 2024)
 
 *ADICIONADA CON SUS INCISOS, D.O. 30 DE DICIEMBRE DE 2020*
 
-Por la búsqueda o consulta de información de bienes por nombre de propietarios, de forma remota, vía electrónica:
+XV. Por la búsqueda o consulta de información de bienes por nombre de propietarios, de forma remota, vía electrónica:
 
-Por 24 horas 0.46 UMA
+a) Por 24 horas 0.46 UMA
 
-Por semana 2.90 UMA
+b) Por semana 2.90 UMA
 
-Por mes 11.16 UMA
+c) Por mes 11.16 UMA
 
-Por año 101.98 UMA
+d) Por año 101.98 UMA
 
 *ADICIONADA, D.O. 30 DE DICIEMBRE DE 2020*
 
-Por la alerta o aviso inmobiliario anual de movimientos registrales que se efectúen, por cada predio 9.60 UMA
+XVI. Por la alerta o aviso inmobiliario anual de movimientos registrales que se efectúen, por cada predio 9.60 UMA
 
 *ADICIONADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Por cualquier inscripción, por cada predio en modalidad de servicio registral prioritario 34 UMA.
+XVII. Por cualquier inscripción, por cada predio en modalidad de servicio registral prioritario 34 UMA.
 
 *REFORMADO, D.O. 26 DE DICIEMBRE DE 2025*
 
@@ -3106,23 +3106,23 @@ Por los servicios que presta la Dirección del Registro Público de la Propiedad
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Por la calificación de cualquier documento 1.50 UMA
+I. Por la calificación de cualquier documento 1.50 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Por la inscripción de cualquier matrícula 1.50 UMA
+II. Por la inscripción de cualquier matrícula 1.50 UMA
 
 *REFORMADA [N. DE E. REPUBLICADA], D.O. 31 DE DICIEMBRE DE 2019*
 
-Por la inscripción de cualquier acto o convenio relacionado con sociedades mercantiles, con excepción de poderes o mandatos 12.41 UMA
+III. Por la inscripción de cualquier acto o convenio relacionado con sociedades mercantiles, con excepción de poderes o mandatos 12.41 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Por la inscripción de actos o convenios relacionados con poderes o mandatos o su revocación y que sean de sociedades mercantiles 5.00 UMA
+IV. Por la inscripción de actos o convenios relacionados con poderes o mandatos o su revocación y que sean de sociedades mercantiles 5.00 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Por la rectificación o reposición de inscripciones 1.50 UMA
+V. Por la rectificación o reposición de inscripciones 1.50 UMA
 
 ##### Sección TERCERA · OTROS DERECHOS
 
@@ -3134,19 +3134,19 @@ Por los servicios que preste la Dirección del Registro Público de la Propiedad
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-La calificación de cualquier documento 1.50 UMA
+I. La calificación de cualquier documento 1.50 UMA
 
-Por la inscripción de cualquier acto o convenio relacionado con el Registro de Personas Morales de Naturaleza Civil o con el Registro de Crédito Rural, con excepción de poderes o mandatos 12.41 UMA
+II. Por la inscripción de cualquier acto o convenio relacionado con el Registro de Personas Morales de Naturaleza Civil o con el Registro de Crédito Rural, con excepción de poderes o mandatos 12.41 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Por la inscripción de cualquier acto o convenio relacionado con poderes o mandatos o su revocación en el Registro de Personas Morales de Naturaleza Civil o en el Registro de Crédito Rural 5.00 UMA
+III. Por la inscripción de cualquier acto o convenio relacionado con poderes o mandatos o su revocación en el Registro de Personas Morales de Naturaleza Civil o en el Registro de Crédito Rural 5.00 UMA
 
-La inscripción de cualquier acto o convenio distinto a los anteriores 12.41 UMA
+IV. La inscripción de cualquier acto o convenio distinto a los anteriores 12.41 UMA
 
 *ADICIONADA, D.O. 31 DE DICIEMBRE DE 2024*
 
-Por la rectificación o reposición de inscripciones relacionado (sic) con el Registro de Personas Morales de Naturaleza Civil o con el Registro de Crédito Rural 1.50 UMA.
+V. Por la rectificación o reposición de inscripciones relacionado (sic) con el Registro de Personas Morales de Naturaleza Civil o con el Registro de Crédito Rural 1.50 UMA.
 
 ##### Sección CUARTA · DEL COBRO
 
@@ -3154,11 +3154,11 @@ Por la rectificación o reposición de inscripciones relacionado (sic) con el Re
 
 Para el cobro de los derechos que establecen los artículos 59, 60 y 61 de esta Ley, se observarán las reglas siguientes:
 
-Cuando un mismo documento origine dos o más inscripciones, los derechos se causarán por cada una de ellas.
+I. Cuando un mismo documento origine dos o más inscripciones, los derechos se causarán por cada una de ellas.
 
-Cuando en un mismo documento se consignen dos o más actos o convenios, que se encuentren comprendidos en los supuestos de la presente ley, se deberá pagar los derechos que correspondan, a cada uno de estos actos.
+II. Cuando en un mismo documento se consignen dos o más actos o convenios, que se encuentren comprendidos en los supuestos de la presente ley, se deberá pagar los derechos que correspondan, a cada uno de estos actos.
 
-En los casos en que un documento tenga que inscribirse en varias secciones, los derechos se causarán separadamente, por cada una de las inscripciones.
+III. En los casos en que un documento tenga que inscribirse en varias secciones, los derechos se causarán separadamente, por cada una de las inscripciones.
 
 #### Capítulo VI · SERVICIOS QUE PRESTAN LOS FEDATARIOS A QUIENES EL ESTADO LES HAYA CONCEDIDO FE PÚBLICA
 
@@ -3170,15 +3170,15 @@ Por las siguientes escrituras públicas que se otorguen ante notario público, s
 
 *REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-De protesto 2.46 UMA
+I. De protesto 2.46 UMA
 
 *REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-De poder o mandato 2.46 UMA
+II. De poder o mandato 2.46 UMA
 
 *REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-De testamento 3.60 UMA
+III. De testamento 3.60 UMA
 
 ###### Artículo 64.
 
@@ -3230,27 +3230,27 @@ No se causará este derecho, en los casos en que no se causen los establecidos e
 
 Los servicios que preste la Dirección del Archivo Notarial del Estado, causarán derechos por:
 
-La expedición de testimonios, por cada hoja 0.50 UMA
+I. La expedición de testimonios, por cada hoja 0.50 UMA
 
-La expedición de certificados, por cada hoja 0.50 UMA
+II. La expedición de certificados, por cada hoja 0.50 UMA
 
-Intervención del Director del Archivo Notarial en el o los trámites, al hacerse cargo de una notaría en los términos de la ley del notariado, por cada escritura pública. 3.25 UMA
+III. Intervención del Director del Archivo Notarial en el o los trámites, al hacerse cargo de una notaría en los términos de la ley del notariado, por cada escritura pública. 3.25 UMA
 
-La búsqueda de avisos de otorgamiento testamentario y contestación 3.00 UMA
+IV. La búsqueda de avisos de otorgamiento testamentario y contestación 3.00 UMA
 
 *REFORMADA, D.O. 30 DE DICIEMBRE DE 2021*
 
-Por el registro y archivo de testamentos ológrafos 4.00 UMA
+V. Por el registro y archivo de testamentos ológrafos 4.00 UMA
 
-(DEROGADA, D.O. 7 DE JUNIO DE 2022)
-
-*ADICIONADA, D.O. 30 DE DICIEMBRE DE 2021*
-
-Por la contestación de oficio de existencia y vigencia de poder o mandato ante notario público 1.00 UMA
+VI. (DEROGADA, D.O. 7 DE JUNIO DE 2022)
 
 *ADICIONADA, D.O. 30 DE DICIEMBRE DE 2021*
 
-Por la recepción y trámite de escrituras autorizadas y testimonios expedidos por fedatarios públicos que no están en funciones 2.05 UMA
+VII. Por la contestación de oficio de existencia y vigencia de poder o mandato ante notario público 1.00 UMA
+
+*ADICIONADA, D.O. 30 DE DICIEMBRE DE 2021*
+
+VIII. Por la recepción y trámite de escrituras autorizadas y testimonios expedidos por fedatarios públicos que no están en funciones 2.05 UMA
 
 #### Capítulo VIII · DERECHOS POR LOS SERVICIOS QUE PRESTA EL DIARIO OFICIAL DEL GOBIERNO DEL ESTADO DE YUCATAN
 
@@ -3260,31 +3260,31 @@ Por la recepción y trámite de escrituras autorizadas y testimonios expedidos p
 
 Las suscripciones y publicaciones en el diario oficial del estado, causarán derechos conforme a lo siguiente:
 
-(DEROGADA, D.O. 24 DE DICIEMBRE DE 2025)
+I. (DEROGADA, D.O. 24 DE DICIEMBRE DE 2025)
 
-(DEROGADA, D.O. 24 DE DICIEMBRE DE 2025)
+II. (DEROGADA, D.O. 24 DE DICIEMBRE DE 2025)
 
-Publicaciones, por:
+III. Publicaciones, por:
 
-Edictos, circulares, avisos o cualquiera que no pase de diez líneas de columna, por cada publicación 1.92 UMA
+a) Edictos, circulares, avisos o cualquiera que no pase de diez líneas de columna, por cada publicación 1.92 UMA
 
-Cada palabra adicional 0.03 UMA
-
-*REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
-
-Una plana 15.00 UMA
+b) Cada palabra adicional 0.03 UMA
 
 *REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
 
-Media plana 8.00 UMA
+c) Una plana 15.00 UMA
 
 *REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
 
-Un cuarto de plana 5.00 UMA
+d) Media plana 8.00 UMA
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+e) Un cuarto de plana 5.00 UMA
 
 *REFORMADA, D.O. 24 DE DICIEMBRE DE 2025*
 
-Por integrar un documento al repositorio digital 15.00 UMA
+IV. Por integrar un documento al repositorio digital 15.00 UMA
 
 #### Capítulo IX · DERECHOS POR LOS SERVICIOS QUE PRESTA LA CONSEJERÍA JURÍDICA
 
@@ -3296,21 +3296,21 @@ Los servicios que presta la Consejería Jurídica, causarán derechos de conform
 
 *REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Legalización de firmas 3.67 UMA
+I. Legalización de firmas 3.67 UMA
 
 *REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Apostillamiento de documentos públicos 5.54 UMA
+II. Apostillamiento de documentos públicos 5.54 UMA
 
-Expedición de opinión relacionada con armas de fuego y explosivos 4.50 UMA
+III. Expedición de opinión relacionada con armas de fuego y explosivos 4.50 UMA
 
-Certificación de plicas 0.47 UMA
+IV. Certificación de plicas 0.47 UMA
 
-Expedición de opinión para la instalación de establecimientos de juegos y sorteos 5.50 UMA
+V. Expedición de opinión para la instalación de establecimientos de juegos y sorteos 5.50 UMA
 
 *ADICIONADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Por cada curso para la actualización y rectificación anual de fedatarios públicos y personas aspirantes a Fedatarios públicos 39.00 UMA
+VI. Por cada curso para la actualización y rectificación anual de fedatarios públicos y personas aspirantes a Fedatarios públicos 39.00 UMA
 
 #### Capítulo X · DERECHOS POR LOS SERVICIOS QUE PRESTA LA DIRECCIÓN DEL CATASTRO
 
@@ -3320,41 +3320,41 @@ Por cada curso para la actualización y rectificación anual de fedatarios públ
 
 Los servicios que presta la Dirección del Catastro causarán derechos de conformidad con lo siguiente:
 
-La emisión de copias fotostáticas simples impresas o en línea:
+I. La emisión de copias fotostáticas simples impresas o en línea:
 
 *REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
 
-Por cada hoja simple tamaño carta u oficio de: cédulas, planos, parcelas u oficios emitidos por la Dirección del Catastro 0.28 UMA
+a) Por cada hoja simple tamaño carta u oficio de: cédulas, planos, parcelas u oficios emitidos por la Dirección del Catastro 0.28 UMA
 
-Planos mayores al tamaño oficio y hasta cuatro veces tamaño carta 1.20 UMA
+b) Planos mayores al tamaño oficio y hasta cuatro veces tamaño carta 1.20 UMA
 
-Planos mayores a cuatro veces tamaño carta 3.03 UMA
+c) Planos mayores a cuatro veces tamaño carta 3.03 UMA
 
-Expedición de copias fotostáticas certificadas de:
-
-*REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
-
-Cada hoja certificada tamaño carta u oficio de cédulas, planos, parcelas u oficios emitidos por la Dirección del Catastro 0.76 UMA
-
-Planos mayores al tamaño oficio y hasta cuatro veces tamaño carta 2.45 UMA
-
-Planos mayores a cuatro veces tamaño carta 4.76 UMA
-
-Por expedición de:
+II. Expedición de copias fotostáticas certificadas de:
 
 *REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
 
-Oficio o revalidación de proyecto de división o unión de predios, por cada parte unida o fracción resultante del predio 0.51 UMA
+a) Cada hoja certificada tamaño carta u oficio de cédulas, planos, parcelas u oficios emitidos por la Dirección del Catastro 0.76 UMA
 
-Oficio o revalidación de oficio de rectificación de medidas, urbanización y cambio de nomenclatura 1.21 UMA
+b) Planos mayores al tamaño oficio y hasta cuatro veces tamaño carta 2.45 UMA
+
+c) Planos mayores a cuatro veces tamaño carta 4.76 UMA
+
+III. Por expedición de:
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
+
+a) Oficio o revalidación de proyecto de división o unión de predios, por cada parte unida o fracción resultante del predio 0.51 UMA
+
+b) Oficio o revalidación de oficio de rectificación de medidas, urbanización y cambio de nomenclatura 1.21 UMA
 
 *REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
 
-Cédulas catastrales 3.5 UMA
+c) Cédulas catastrales 3.5 UMA
 
-Constancias y certificados 1.99 UMA
+d) Constancias y certificados 1.99 UMA
 
-Información de bienes por propietario o por predio:
+e) Información de bienes por propietario o por predio:
 
 De 0 a 5 predios 1.64 UMA
 
@@ -3366,23 +3366,23 @@ De 21 en adelante 0.31 UMA
 
 Adicionalmente por cada predio excedente a 21 0.20 UMA
 
-Oficio de verificación de medidas, deslinde catastral, ubicación o marcación de predio 1.20 UMA
+f) Oficio de verificación de medidas, deslinde catastral, ubicación o marcación de predio 1.20 UMA
 
 *REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
 
-Constancia de factibilidad para división y/o unión 1.20 UMA
+g) Constancia de factibilidad para división y/o unión 1.20 UMA
 
 *ADICIONADO, D.O. 31 DE DICIEMBRE DE 2019*
 
-Dictamen catastral 3.00 UMA
+h) Dictamen catastral 3.00 UMA
 
-Elaboración de planos:
+IV. Elaboración de planos:
 
-Catastrales a escala sin cuadro de construcción 3.00 UMA
+a) Catastrales a escala sin cuadro de construcción 3.00 UMA
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], D.O. 30 DE DICIEMBRE DE 2020*
 
-Planos topográficos y por localización:
+b) Planos topográficos y por localización:
 
 *REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
 
@@ -3410,7 +3410,7 @@ Cuando se trate del primer plano catastral, se causarán además los derechos pr
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], D.O. 31 DE DICIEMBRE DE 2024*
 
-Por la diligencia de verificación de: medidas físicas, rectificación de medidas, colindancias de predios, no inscripción catastral, estado físico del predio, mejoras en el predio, demolición de construcción, factibilidad de división de predios, factibilidades de unión de predios, urbanización catastral, ubicación de predio, localización de predio, marcación de predio, deslinde de predios, asignación o cambio de nomenclatura o elaboración de planos, así como la investigación documental en los acervos registral y catastral 5.28 UMA
+V. Por la diligencia de verificación de: medidas físicas, rectificación de medidas, colindancias de predios, no inscripción catastral, estado físico del predio, mejoras en el predio, demolición de construcción, factibilidad de división de predios, factibilidades de unión de predios, urbanización catastral, ubicación de predio, localización de predio, marcación de predio, deslinde de predios, asignación o cambio de nomenclatura o elaboración de planos, así como la investigación documental en los acervos registral y catastral 5.28 UMA
 
 *REFORMADO, D.O. 31 DE DICIEMBRE DE 2024*
 
@@ -3426,7 +3426,7 @@ En el pago de kilometraje se causará un solo derecho cuando se trate del mismo 
 
 *REFORMADA [N. DE E. CON SUS CANTIDADES], D.O. 31 DE DICIEMBRE DE 2019*
 
-Por los trabajos de topografía que se requieran para la elaboración de planos o diligencia de verificación, se causarán derechos de acuerdo con la superficie, conforme a lo siguiente:
+VI. Por los trabajos de topografía que se requieran para la elaboración de planos o diligencia de verificación, se causarán derechos de acuerdo con la superficie, conforme a lo siguiente:
 
 *REFORMADA, D.O. 28 DE DICIEMBRE DE 2023*
 
@@ -3462,51 +3462,51 @@ DE 1´000,000.01 m2 a 1´500,000.00 m2 450.00
 
 En predios con superficie mayor 1´500,000.01 m2, pagará por cada 10,000 m2 del total de la superficie 3.50
 
-Por impresión de planos:
+VII. Por impresión de planos:
 
-Tamaño carta 0.84 UMA
+a) Tamaño carta 0.84 UMA
 
-Tamaño dos cartas 1.68 UMA
+b) Tamaño dos cartas 1.68 UMA
 
-Tamaño cuatro cartas (Plotter) 3.39 UMA
+c) Tamaño cuatro cartas (Plotter) 3.39 UMA
 
-Planos mayores a cuatro veces tamaño carta. 6.73 UMA
+d) Planos mayores a cuatro veces tamaño carta. 6.73 UMA
 
-Por la expedición del archivo electrónico de planos de carácter informativo de colonia, fraccionamiento, sección o municipio a nivel manzana, zonas urbanas:
+VIII. Por la expedición del archivo electrónico de planos de carácter informativo de colonia, fraccionamiento, sección o municipio a nivel manzana, zonas urbanas:
 
-De 1 a 10 manzanas 1.00 UMA
+a) De 1 a 10 manzanas 1.00 UMA
 
-De 11 a 20 manzanas 2.00 UMA
+b) De 11 a 20 manzanas 2.00 UMA
 
-De 21 a 30 manzanas 3.00 UMA
+c) De 21 a 30 manzanas 3.00 UMA
 
-Municipio completo 4.00 UMA
+d) Municipio completo 4.00 UMA
 
 *REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Por la validación de cada plano del predio o cada plano resultante de proyectos para trámites catastrales 0.36 UMA
+IX. Por la validación de cada plano del predio o cada plano resultante de proyectos para trámites catastrales 0.36 UMA
 
 *ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Por la elaboración de acta circunstanciada por cada predio colindante que requiera de investigación de campo y documental 20.00 UMA
+X. Por la elaboración de acta circunstanciada por cada predio colindante que requiera de investigación de campo y documental 20.00 UMA
 
-(DEROGADA, D.O. 31 DE DICIEMBRE DE 2024)
+XI. (DEROGADA, D.O. 31 DE DICIEMBRE DE 2024)
 
-(DEROGADA, D.O. 31 DE DICIEMBRE DE 2024)
+XII. (DEROGADA, D.O. 31 DE DICIEMBRE DE 2024)
 
-(DEROGADA, D.O. 31 DE DICIEMBRE DE 2024)
+XIII. (DEROGADA, D.O. 31 DE DICIEMBRE DE 2024)
 
 *REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Por la validación de avalúos comerciales para el pago de contribuciones 4.00 UMA
+XIV. Por la validación de avalúos comerciales para el pago de contribuciones 4.00 UMA
 
 *ADICIONADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Por los trabajos de investigación y análisis documental de la información de la Dirección del Catastro y de la Dirección del Registro Público de la Propiedad y del Comercio del Instituto de Seguridad Jurídica Patrimonial de Yucatán, cuando se requiera ubicar un predio 6.00 UMA. El derecho establecido en esta fracción es adicional a los derechos previstos en las fracciones IV, V y VI de este artículo
+XV. Por los trabajos de investigación y análisis documental de la información de la Dirección del Catastro y de la Dirección del Registro Público de la Propiedad y del Comercio del Instituto de Seguridad Jurídica Patrimonial de Yucatán, cuando se requiera ubicar un predio 6.00 UMA. El derecho establecido en esta fracción es adicional a los derechos previstos en las fracciones IV, V y VI de este artículo
 
 *ADICIONADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Por la validación de cada plano de proyectos para desarrollos inmobiliarios públicos o privados (constitución o modificación de régimen de propiedad en condominio) 1 UMA
+XVI. Por la validación de cada plano de proyectos para desarrollos inmobiliarios públicos o privados (constitución o modificación de régimen de propiedad en condominio) 1 UMA
 
 ###### Artículo 69.
 
@@ -3560,15 +3560,15 @@ Por la revisión técnica de proyectos para constitución o modificación de ré
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Uso diferente al habitacional, por cada unidad de propiedad exclusiva, áreas y bienes de uso común 1.92 UMA.
+I. Uso diferente al habitacional, por cada unidad de propiedad exclusiva, áreas y bienes de uso común 1.92 UMA.
 
 *REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Tipo habitación, por cada unidad de propiedad exclusiva y áreas y bienes de uso común 0.98 UMA
+II. Tipo habitación, por cada unidad de propiedad exclusiva y áreas y bienes de uso común 0.98 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Constancia de factibilidad para constitución o modificación de régimen de propiedad en condominio, además de los derechos previstos en las fracciones VI y VII del artículo 68, en su caso 1.20 UMA
+III. Constancia de factibilidad para constitución o modificación de régimen de propiedad en condominio, además de los derechos previstos en las fracciones VI y VII del artículo 68, en su caso 1.20 UMA
 
 ###### Artículo 73.
 
@@ -3610,13 +3610,13 @@ Las instituciones públicas federales, estatales y municipales, siempre que el s
 
 Los servicios que presta la Fiscalía General del Estado, causarán derechos de conformidad con lo siguiente, por:
 
-La expedición de certificados del Instituto de Ciencias Forenses:
+I. La expedición de certificados del Instituto de Ciencias Forenses:
 
-Para trámites consulares 1.23 UMA
+a) Para trámites consulares 1.23 UMA
 
-De antecedentes o no antecedentes penales 0.61 UMA
+b) De antecedentes o no antecedentes penales 0.61 UMA
 
-(DEROGADA, D.O. 21 DE MARZO DE 2018)
+II. (DEROGADA, D.O. 21 DE MARZO DE 2018)
 
 #### Capítulo XIII · DERECHOS POR SERVICIOS QUE PRESTA LA SECRETARÍA DE EDUCACIÓN
 
@@ -3626,107 +3626,107 @@ De antecedentes o no antecedentes penales 0.61 UMA
 
 Los servicios que presta la Secretaría de Educación, causarán derechos de conformidad con lo siguiente:
 
-Estudio y Análisis de solicitud de autorización o reconocimiento de validez oficial, de estudios de los niveles siguientes:
+I. Estudio y Análisis de solicitud de autorización o reconocimiento de validez oficial, de estudios de los niveles siguientes:
 
-Inicial preescolar, primaria y secundaria 6.00 UMA
+a) Inicial preescolar, primaria y secundaria 6.00 UMA
 
-Medio Superior 10.25 UMA
+b) Medio Superior 10.25 UMA
 
-Extraescolar 5.00 UMA
+c) Extraescolar 5.00 UMA
 
-Autorización a particulares, para impartir estudios de, nivel:
+II. Autorización a particulares, para impartir estudios de, nivel:
 
-Preescolar 70.11 UMA
+a) Preescolar 70.11 UMA
 
-Primaria 80.14 UMA
+b) Primaria 80.14 UMA
 
-Secundaria 90.15 UMA
+c) Secundaria 90.15 UMA
 
-Reconocimiento de validez oficial a particulares, por cada plan de estudios de nivel:
+III. Reconocimiento de validez oficial a particulares, por cada plan de estudios de nivel:
 
-Inicial 60.10 UMA
+a) Inicial 60.10 UMA
 
-Medio Superior y Extraescolar 100.17 UMA
+b) Medio Superior y Extraescolar 100.17 UMA
 
-Cambio de domicilio de instituciones educativas particulares, de todos los niveles:
+IV. Cambio de domicilio de instituciones educativas particulares, de todos los niveles:
 
-Inicial, preescolar, primaria o secundaria 30.04 UMA
+a) Inicial, preescolar, primaria o secundaria 30.04 UMA
 
-Medio superior 40.07 UMA
+b) Medio superior 40.07 UMA
 
-Formación para el trabajo 30.04 UMA
+c) Formación para el trabajo 30.04 UMA
 
-Inspección y vigilancia de establecimiento educativos particulares, por alumno inscrito en cada ejercicio escolar de, nivel:
+V. Inspección y vigilancia de establecimiento educativos particulares, por alumno inscrito en cada ejercicio escolar de, nivel:
 
-Preescolar 0.50 UMA
+a) Preescolar 0.50 UMA
 
-Primaria 1.00 UMA
+b) Primaria 1.00 UMA
 
-Secundaria 1.50 UMA
+c) Secundaria 1.50 UMA
 
-Medio superior y normal 1.50 UMA
+d) Medio superior y normal 1.50 UMA
 
-Extraescolar 1.00 UMA
+e) Extraescolar 1.00 UMA
 
 El pago de este derecho se efectuará en las fechas que establezca la Secretaría de Educación, con base en el tipo de plan de estudios de que se trate, conforme a los acuerdos de reconocimiento de validez oficial
 
 Quedan exentos, los alumnos becados por la secretaría
 
-Por examen:
+VI. Por examen:
 
 *REFORMADO [N. DE E. REPUBLICADO], D.O. 30 DE DICIEMBRE DE 2020*
 
-De regularización de secundaria y media superior 0.18 UMA
+a) De regularización de secundaria y media superior 0.18 UMA
 
 *REFORMADO [N. DE E. REPUBLICADO], D.O. 30 DE DICIEMBRE DE 2020*
 
-A título de suficiencia de nivel primaria 4.00 UMA
+b) A título de suficiencia de nivel primaria 4.00 UMA
 
 *REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
 
-Global a suficiencia de nivel secundaria, por grado 4.00 UMA
+c) Global a suficiencia de nivel secundaria, por grado 4.00 UMA
 
 *REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
 
-Técnico profesional 2.25 UMA
+d) Técnico profesional 2.25 UMA
 
-Por expedición de:
-
-*REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
-
-Certificado parcial de estudios de nivel medio superior, distinto del señalado en el inciso c) de esta fracción 0.75 UMA
+VII. Por expedición de:
 
 *REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
 
-Certificado completo de estudios de nivel medio superior, distinto del señalado en el inciso d) de esta fracción 1.00 UMA
+a) Certificado parcial de estudios de nivel medio superior, distinto del señalado en el inciso c) de esta fracción 0.75 UMA
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+b) Certificado completo de estudios de nivel medio superior, distinto del señalado en el inciso d) de esta fracción 1.00 UMA
 
 *ADICIONADO, D.O. 30 DE DICIEMBRE DE 2020*
 
-Certificado parcial de estudios de escuelas técnicas profesionales 0.75 UMA
+c) Certificado parcial de estudios de escuelas técnicas profesionales 0.75 UMA
 
 *ADICIONADO, D.O. 30 DE DICIEMBRE DE 2020*
 
-Certificado completo de estudios de escuelas técnicas profesionales 1.00 UMA
+d) Certificado completo de estudios de escuelas técnicas profesionales 1.00 UMA
 
 *ADICIONADO, D.O. 30 DE DICIEMBRE DE 2020*
 
-Constancia de servicio social 1.75 UMA
+e) Constancia de servicio social 1.75 UMA
 
 *ADICIONADO, D.O. 30 DE DICIEMBRE DE 2020*
 
-Acta de examen técnico profesional 1.75 UMA
+f) Acta de examen técnico profesional 1.75 UMA
 
 *ADICIONADO, D.O. 30 DE DICIEMBRE DE 2020*
 
-Título técnico profesional 3.25 UMA
+g) Título técnico profesional 3.25 UMA
 
-Duplicado de:
+VIII. Duplicado de:
 
-Constancia de preescolar 0.50 UMA
+a) Constancia de preescolar 0.50 UMA
 
-Certificado de primaria, secundaria y extra escolar 1.00 UMA
+b) Certificado de primaria, secundaria y extra escolar 1.00 UMA
 
-Dictamen de revalidación o equivalencia
+c) Dictamen de revalidación o equivalencia
 
 1\. Inicial, preescolar, primaria o secundaria 1.50 UMA
 
@@ -3734,55 +3734,55 @@ Dictamen de revalidación o equivalencia
 
 *ADICIONADO, D.O. 30 DE DICIEMBRE DE 2020*
 
-Certificado parcial de estudios de escuelas técnicas profesionales 1.00 UMA
+d) Certificado parcial de estudios de escuelas técnicas profesionales 1.00 UMA
 
 *ADICIONADO, D.O. 30 DE DICIEMBRE DE 2020*
 
-Certificado completo de estudios de escuelas técnicas profesionales 1.50 UMA
+e) Certificado completo de estudios de escuelas técnicas profesionales 1.50 UMA
 
 *ADICIONADO, D.O. 30 DE DICIEMBRE DE 2020*
 
-Acta de examen técnico profesional 2.00 UMA
+f) Acta de examen técnico profesional 2.00 UMA
 
 *ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
 
-Transcripción de título de técnico profesional 2.52 UMA
+g) Transcripción de título de técnico profesional 2.52 UMA
 
-Por expedición de constancia de estudios 1.00 UMA
+IX. Por expedición de constancia de estudios 1.00 UMA
 
-Para acreditar un trámite administrativo 1.00 UMA
+X. Para acreditar un trámite administrativo 1.00 UMA
 
-Equivalencias de estudios de nivel medio superior 4.00 UMA
+XI. Equivalencias de estudios de nivel medio superior 4.00 UMA
 
-Revalidación de estudios de nivel:
+XII. Revalidación de estudios de nivel:
 
-Primaria 0.50 UMA
+a) Primaria 0.50 UMA
 
-Secundaria 1.50 UMA
+b) Secundaria 1.50 UMA
 
-Medio superior 4.02 UMA
+c) Medio superior 4.02 UMA
 
-Cambio de titular de un acuerdo de incorporación 50.08 UMA
+XIII. Cambio de titular de un acuerdo de incorporación 50.08 UMA
 
-Cambio de nombre de plantel educativo 15.02 UMA
+XIV. Cambio de nombre de plantel educativo 15.02 UMA
 
-Cambio o ampliación de turno 15.02 UMA
+XV. Cambio o ampliación de turno 15.02 UMA
 
-Ampliación de domicilio
+XVI. Ampliación de domicilio
 
-Inicial, preescolar, primaria o secundaria 30.04 UMA
+a) Inicial, preescolar, primaria o secundaria 30.04 UMA
 
-Medio superior 40.07 UMA
+b) Medio superior 40.07 UMA
 
-Formación para el trabajo 40.07 UMA
-
-*ADICIONADA, D.O. 30 DE DICIEMBRE DE 2021*
-
-Registro de título profesional electrónico 4.70 UMA
+c) Formación para el trabajo 40.07 UMA
 
 *ADICIONADA, D.O. 30 DE DICIEMBRE DE 2021*
 
-Validación de título profesional electrónico 2.35 UMA
+XVII. Registro de título profesional electrónico 4.70 UMA
+
+*ADICIONADA, D.O. 30 DE DICIEMBRE DE 2021*
+
+XVIII. Validación de título profesional electrónico 2.35 UMA
 
 #### Capítulo XIV · DERECHOS POR LOS SERVICIOS QUE PRESTA LA SECRETARÍA DE DESARROLLO SUSTENTABLE
 
@@ -3794,103 +3794,103 @@ Los servicios que presta la Secretaría de Desarrollo Sustentable, causarán der
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2018*
 
-Por la verificación de emisión de contaminantes, generados por vehículos automotores, a excepción de los destinados al transporte público de pasajeros 3.20 UMA
+I. Por la verificación de emisión de contaminantes, generados por vehículos automotores, a excepción de los destinados al transporte público de pasajeros 3.20 UMA
 
 *REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Por cada cuota de conservación de cazador nacional 35.27 UMA
+II. Por cada cuota de conservación de cazador nacional 35.27 UMA
 
 *REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Por cada cuota de conservación de cazador extranjero 48.50 UMA
+III. Por cada cuota de conservación de cazador extranjero 48.50 UMA
 
 *REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Por cada cintillo de cobro cinegético 5.29 UMA
+IV. Por cada cintillo de cobro cinegético 5.29 UMA
 
 *REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Por cada evaluación y resolución de informe preventivo 62.49 UMA
+V. Por cada evaluación y resolución de informe preventivo 62.49 UMA
 
 *REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Por cada evaluación y resolución de manifestación de impacto ambiental 115.37 UMA
+VI. Por cada evaluación y resolución de manifestación de impacto ambiental 115.37 UMA
 
 *REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Por la expedición de exención de presentación de estudio de impacto ambiental 14.42 UMA
+VII. Por la expedición de exención de presentación de estudio de impacto ambiental 14.42 UMA
 
 *REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Por cada evaluación y resolución de estudio de riesgo 38.46 UMA
+VIII. Por cada evaluación y resolución de estudio de riesgo 38.46 UMA
 
 *REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Por cada evaluación y resolución de la modificación del proyecto autorizado 35.57 UMA
+IX. Por cada evaluación y resolución de la modificación del proyecto autorizado 35.57 UMA
 
 *REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Por cada ratificación de autorizaciones otorgadas 26.92 UMA
+X. Por cada ratificación de autorizaciones otorgadas 26.92 UMA
 
 *REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Por cada verificación e inspección de áreas, predios y Obras 21.14 UMA
+XI. Por cada verificación e inspección de áreas, predios y Obras 21.14 UMA
 
-(DEROGADA, D.O. 30 DE DICIEMBRE DE 2020)
+XII. (DEROGADA, D.O. 30 DE DICIEMBRE DE 2020)
 
-(DEROGADA, D.O. 30 DE DICIEMBRE DE 2020)
+XIII. (DEROGADA, D.O. 30 DE DICIEMBRE DE 2020)
 
-(DEROGADA, D.O. 30 DE DICIEMBRE DE 2020)
+XIV. (DEROGADA, D.O. 30 DE DICIEMBRE DE 2020)
 
-(DEROGADA, D.O. 30 DE DICIEMBRE DE 2020)
+XV. (DEROGADA, D.O. 30 DE DICIEMBRE DE 2020)
 
-(DEROGADA, D.O. 30 DE DICIEMBRE DE 2020)
+XVI. (DEROGADA, D.O. 30 DE DICIEMBRE DE 2020)
 
-(DEROGADA, D.O. 31 DE DICIEMBRE DE 2024)
+XVII. (DEROGADA, D.O. 31 DE DICIEMBRE DE 2024)
 
 *REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Por cada verificación e inspección de áreas, predios y obras en materia de extracción de material pétreo 22.00 UMA
+XVIII. Por cada verificación e inspección de áreas, predios y obras en materia de extracción de material pétreo 22.00 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2018*
 
-Por la evaluación de las actividades de extracción de material pétreo, por metro cúbico 0.20 UMA
+XIX. Por la evaluación de las actividades de extracción de material pétreo, por metro cúbico 0.20 UMA
 
 *ADICIONADA, D.O. 30 DE DICIEMBRE DE 2020*
 
-Por cada evaluación y resolución de la licencia ambiental única 75.84 UMA
+XX. Por cada evaluación y resolución de la licencia ambiental única 75.84 UMA
 
 *ADICIONADA, D.O. 30 DE DICIEMBRE DE 2020*
 
-Por cada verificación e inspección de áreas, predios y obras en materia de licencia ambiental única 21.14 UMA
+XXI. Por cada verificación e inspección de áreas, predios y obras en materia de licencia ambiental única 21.14 UMA
 
 *ADICIONADA, D.O. 30 DE DICIEMBRE DE 2020*
 
-Por cada evaluación y resolución de la modificación del proyecto autorizado por la licencia ambiental única 37.92 UMA
+XXII. Por cada evaluación y resolución de la modificación del proyecto autorizado por la licencia ambiental única 37.92 UMA
 
 *ADICIONADA, D.O. 30 DE DICIEMBRE DE 2020*
 
-Por la renovación de la licencia ambiental única 37.92 UMA
+XXIII. Por la renovación de la licencia ambiental única 37.92 UMA
 
 *ADICIONADA, D.O. 30 DE DICIEMBRE DE 2020*
 
-Por la presentación de la cédula de operación anual de la licencia ambiental única 28.84 UMA
+XXIV. Por la presentación de la cédula de operación anual de la licencia ambiental única 28.84 UMA
 
 *ADICIONADA, D.O. 30 DE DICIEMBRE DE 2020*
 
-Por la evaluación de capacidad de carga 14.68 UMA
+XXV. Por la evaluación de capacidad de carga 14.68 UMA
 
 *ADICIONADA, D.O. 30 DE DICIEMBRE DE 2020*
 
-Por el trámite del análisis y la opinión técnica para la viabilidad de un proyecto en el estado de Yucatán 14.68 UMA
+XXVI. Por el trámite del análisis y la opinión técnica para la viabilidad de un proyecto en el estado de Yucatán 14.68 UMA
 
 *ADICIONADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Por cada Verificación del reporte del Registro Estatal de Emisiones 31.15 UMA
+XXVII. Por cada Verificación del reporte del Registro Estatal de Emisiones 31.15 UMA
 
 *ADICIONADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Por la emisión de copia certificada de cada plano 28 UMA
+XXVIII. Por la emisión de copia certificada de cada plano 28 UMA
 
 ###### Artículo 82-A.
 
@@ -3898,33 +3898,33 @@ Por la emisión de copia certificada de cada plano 28 UMA
 
 Por el uso o aprovechamiento de los elementos naturales terrestres o acuáticos sujetos al régimen de dominio público del estado de Yucatán, existentes dentro de las áreas naturales protegidas de competencia estatal, derivado de toda actividad turística, deportiva o recreativa, de manera enunciativa mas no limitativa: buceo autónomo; buceo o inmersión libre; ciclismo; rappel; montañismo; excursionismo; espeleología; descenso a grutas; esquí acuático; recorridos en embarcaciones motorizadas y no motorizadas; observación de flora y fauna; así como nado, campismo, pernocta y navegación en cenotes, petenes, mares, canales, esteros, rías y lagunas costeras, se pagarán derechos, conforme a las siguientes cuotas:
 
-Por persona, por día, por cada área natural protegida o zona de área natural protegida, de conformidad con lo siguiente:
+I. Por persona, por día, por cada área natural protegida o zona de área natural protegida, de conformidad con lo siguiente:
 
-Parque Estatal Lagunas de Yalahau 0.60 UMA
+a) Parque Estatal Lagunas de Yalahau 0.60 UMA
 
-Parque Estatal Kabah 0.60 UMA
+b) Parque Estatal Kabah 0.60 UMA
 
-Parque Estatal Ix Kool Balamtun 0.60 UMA
+c) Parque Estatal Ix Kool Balamtun 0.60 UMA
 
 Las personas podrán optar por pagar el derecho a que se refiere esta fracción, por persona, por año, para todas las áreas naturales protegidas previamente enlistadas: 7.02 UMA
 
-Por persona, por día, por cada área natural protegida o zona de área natural protegida, de conformidad con lo siguiente:
+II. Por persona, por día, por cada área natural protegida o zona de área natural protegida, de conformidad con lo siguiente:
 
-Reserva Estatal de Dzilam de Bravo 0.80 UMA
+a) Reserva Estatal de Dzilam de Bravo 0.80 UMA
 
-Reserva Estatal Biocultural del Puuc 0.80 UMA
+b) Reserva Estatal Biocultural del Puuc 0.80 UMA
 
-Reserva Estatal El Palmar 0.80 UMA
+c) Reserva Estatal El Palmar 0.80 UMA
 
-Reserva Estatal Ciénegas y Manglares de la Costa Norte de Yucatán 0.80 UMA
+d) Reserva Estatal Ciénegas y Manglares de la Costa Norte de Yucatán 0.80 UMA
 
-Reserva Estatal Geohidrológica Anillo de Cenotes 0.80 UMA
+e) Reserva Estatal Geohidrológica Anillo de Cenotes 0.80 UMA
 
 Las personas podrán optar por pagar el derecho a que se refiere esta fracción, por persona, por año, para todas las áreas naturales protegidas previamente enlistadas: 9.60 UMA
 
-Por persona, por día, por cada área natural protegida o zona de área natural protegida, de conformidad con lo siguiente:
+III. Por persona, por día, por cada área natural protegida o zona de área natural protegida, de conformidad con lo siguiente:
 
-Área Natural Protegida de Valor Cultural, Histórico y Escénico San Juan Bautista Tabi y Anexa Sacnicté 1.72 UMA
+a) Área Natural Protegida de Valor Cultural, Histórico y Escénico San Juan Bautista Tabi y Anexa Sacnicté 1.72 UMA
 
 Las personas podrán optar por pagar el derecho a que se refiere esta fracción, por persona, por año, para todas las áreas naturales protegidas previamente enlistadas: 17.20 UMA
 
@@ -3944,9 +3944,9 @@ El cobro y pago de este derecho no exenta el pago por las actividades cinegétic
 
 Están obligadas a pagar el derecho a que se refiere este capítulo, las personas que usen, gocen o aprovechen total o parcialmente los bienes del dominio público del Estado, conforme a lo siguiente:
 
-El 7.5% anual del valor del inmueble o de la fracción de este, que se afecte al uso, goce o aprovechamiento.
+I. El 7.5% anual del valor del inmueble o de la fracción de este, que se afecte al uso, goce o aprovechamiento.
 
-El 2% anual del valor del inmueble o de la fracción de este, cuando en ellos se realicen actividades agropecuarias.
+II. El 2% anual del valor del inmueble o de la fracción de este, cuando en ellos se realicen actividades agropecuarias.
 
 *REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
 
@@ -3976,7 +3976,7 @@ Se entenderá por aprovechamiento especial el que se obtenga por usar, gozar o a
 
 Por el permiso para la instalación de anuncios publicitarios dentro y fuera del derecho de vía e instalación de señalamientos informativos dentro del derecho de vía de las carreteras estatales, se causarán anualmente los derechos conforme a las cuotas que para cada caso a continuación se señala:
 
-Por cada metro cuadrado de la superficie total del anuncio publicitario o señal informativa 1 UMA
+I. Por cada metro cuadrado de la superficie total del anuncio publicitario o señal informativa 1 UMA
 
 #### Capítulo XVI · DERECHOS POR SERVICIOS QUE PRESTA LA SECRETARÍA DE SALUD
 
@@ -3988,9 +3988,9 @@ Los servicios que presta la Secretaría de Salud, para la verificación, protecc
 
 *REFORMADA [N. DE E. CON SUS INCISOS], D.O. 31 DE DICIEMBRE DE 2019*
 
-Determinaciones sanitarias:
+I. Determinaciones sanitarias:
 
-Apertura:
+a) Apertura:
 
 1\. Expendio de cerveza en envase cerrado 661.00 UMA
 
@@ -4024,7 +4024,7 @@ Apertura:
 
 16\. Restaurante de lujo en establecimientos donde se realicen juegos con apuestas y sorteos en términos de la Ley Federal de Juegos y Sorteos y su reglamento 4,951.00 UMA
 
-Renovaciones:
+b) Renovaciones:
 
 1\. Expendio de cerveza en envase cerrado 94.00 UMA
 
@@ -4060,67 +4060,67 @@ Renovaciones:
 
 17\. Restaurante de lujo en establecimientos donde se realicen juegos con apuestas y sorteos en términos de la Ley Federal de Juegos y Sorteos y su reglamento 1,651.00 UMA
 
-Modificación de horario:
+c) Modificación de horario:
 
 1\. Expendio de cerveza en envase cerrado, licorería, tienda de autoservicio tipo A, tienda de autoservicio tipo B, bodega o distribuidora de bebidas alcohólicas, centro nocturno, discoteca, cabaré, cantina, restaurante de lujo, restaurante, pizzería, bar, video bar, salón de baile, y sala de recepción 49.00 UMA
 
 2\. Restaurante de lujo en establecimientos donde se realicen juegos con apuestas y sorteos en términos de la Ley Federal de Juegos y Sorteos y su reglamento 826.00 UMA
 
-Cambio de denominación:
+d) Cambio de denominación:
 
 1\. Expendio de cerveza en envase cerrado, licorería, tienda de autoservicio tipo A, tienda de autoservicio tipo B, bodega y distribuidora de bebidas alcohólicas, centro nocturno, discoteca, cabaré, cantina, restaurante de lujo, restaurante, pizzería, bar, video bar, salón de baile, y sala de recepción 182.00 UMA
 
 2\. Restaurante de lujo en establecimientos donde se realicen juegos con apuestas y sorteos en términos de la Ley Federal de Juegos y Sorteos y su reglamento 826.00 UMA
 
-Cambio de propietario:
+e) Cambio de propietario:
 
 1\. Expendio de cerveza en envase cerrado, licorería, tienda de autoservicio tipo A, tienda de autoservicio tipo B, bodega y distribuidora de bebidas alcohólicas, centro nocturno, discoteca, cabaré, cantina, restaurante de lujo, restaurante, pizzería, bar, video bar, salón de baile, y sala de recepción 331.00 UMA
 
 2\. Restaurante de lujo en establecimientos donde se realicen juegos con apuestas y sorteos en términos de la Ley Federal de Juegos y Sorteos y su reglamento 4,952.00 UMA
 
-Cambio de domicilio:
+f) Cambio de domicilio:
 
 1\. Cantina 331.00 UMA
 
-Certificado de defunción 0.60 UMA
+II. Certificado de defunción 0.60 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Por la expedición de certificado sobre pozo de agua para abastecimiento privado 18.00 UMA
+III. Por la expedición de certificado sobre pozo de agua para abastecimiento privado 18.00 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Por la revalidación de certificado 10.00 UMA
+IV. Por la revalidación de certificado 10.00 UMA
 
-Por la autorización de libro de medicamento controlado 6.00 UMA
+V. Por la autorización de libro de medicamento controlado 6.00 UMA
 
-Permiso sanitario de construcción 17.00 UMA
-
-*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
-
-Por levantamiento o aplicación de medida de seguridad 16.00 UMA
-
-Por día de capacitación 4.00 UMA
+VI. Permiso sanitario de construcción 17.00 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Por visita de establecimientos a petición de parte 14.00 UMA
+VII. Por levantamiento o aplicación de medida de seguridad 16.00 UMA
+
+VIII. Por día de capacitación 4.00 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Por muestra a petición de parte 14.00 UMA
+IX. Por visita de establecimientos a petición de parte 14.00 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Por permiso para otorgar degustaciones 13.00 UMA
+X. Por muestra a petición de parte 14.00 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Por autorización de corrección de nomenclatura 19.00 UMA
+XI. Por permiso para otorgar degustaciones 13.00 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+XII. Por autorización de corrección de nomenclatura 19.00 UMA
 
 *REFORMADA [N. DE E. CON SUS CANTIDADES], D.O. 31 DE DICIEMBRE DE 2019*
 
-Autorización temporal para expendio y suministro de bebidas alcohólicas:
+XIII. Autorización temporal para expendio y suministro de bebidas alcohólicas:
 
 Tipo A 27.00 UMA
 
@@ -4130,63 +4130,63 @@ Tipo C 46.00 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Por expedición de código de barras para el manejo de estupefacientes 10.00 UMA
+XIV. Por expedición de código de barras para el manejo de estupefacientes 10.00 UMA
 
-Por autorización de compra y venta de medicamentos controlado (sic) 9.00 UMA
-
-*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
-
-Por autorización de libros para el registro del manejo de sangre y sus derivados 10.00 UMA
+XV. Por autorización de compra y venta de medicamentos controlado (sic) 9.00 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Por validación de planos de construcción 10.00 UMA
+XVI. Por autorización de libros para el registro del manejo de sangre y sus derivados 10.00 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Por verificación a solicitud de parte, con muestreo 16.00 UMA
+XVII. Por validación de planos de construcción 10.00 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Autorización de libros de sustancias tóxicas 10.00 UMA
+XVIII. Por verificación a solicitud de parte, con muestreo 16.00 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Renovación de Licencia Sanitaria de Plaguicidas 29.00 UMA
+XIX. Autorización de libros de sustancias tóxicas 10.00 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Aviso de Funcionamiento Tipo A 12.00 UMA
+XX. Renovación de Licencia Sanitaria de Plaguicidas 29.00 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Aviso de Funcionamiento Tipo B 42.00 UMA
+XXI. Aviso de Funcionamiento Tipo A 12.00 UMA
 
-Solicitud de verificación para destrucción o desactivación de medicamento no controlado 9.00 UMA
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Solicitud de verificación sanitaria para destrucción de Alimentos 9.00 UMA
+XXII. Aviso de Funcionamiento Tipo B 42.00 UMA
+
+XXIII. Solicitud de verificación para destrucción o desactivación de medicamento no controlado 9.00 UMA
+
+XXIV. Solicitud de verificación sanitaria para destrucción de Alimentos 9.00 UMA
 
 *REFORMADA [N. DE E. CON SUS CANTIDADES], D.O. 31 DE DICIEMBRE DE 2019*
 
-Expedición de copias certificadas de documentos que obren en los archivos de la dirección hasta 20 hojas 5.50 UMA
+XXV. Expedición de copias certificadas de documentos que obren en los archivos de la dirección hasta 20 hojas 5.50 UMA
 
 Por hoja adicional se cobrará \$20.00
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Visitas de verificación para constatación de corrección de anomalías 14.00 UMA
+XXVI. Visitas de verificación para constatación de corrección de anomalías 14.00 UMA
 
-Balance de medicamentos 85.00 UMA
+XXVII. Balance de medicamentos 85.00 UMA
 
-Autorización de inhumación o cremación de cadáveres, durante las primeras doce horas 4.00 UMA
-
-*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
-
-Cambio de responsable sanitario y libros de control en farmacias 9.00 UMA
+XXVIII. Autorización de inhumación o cremación de cadáveres, durante las primeras doce horas 4.00 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Por trámite de importación y exportación 29.00 UMA
+XXIX. Cambio de responsable sanitario y libros de control en farmacias 9.00 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+XXX. Por trámite de importación y exportación 29.00 UMA
 
 ###### Artículo 85-B.
 
@@ -4204,33 +4204,33 @@ Apartado A
 
 Determinaciones sanitarias y renovaciones
 
-Los establecimientos con categoría A, son:
+I. Los establecimientos con categoría A, son:
 
 Expendios de cerveza en envase cerrado, licorería, pizzería, restaurante, tienda de autoservicio Tipo A, sala de recepciones y salón de baile;
 
-Los establecimientos con categoría B, son:
+II. Los establecimientos con categoría B, son:
 
 Restaurantes de lujo, tienda de autoservicio Tipo B y cantinas;
 
-Los establecimientos con categoría C, son:
+III. Los establecimientos con categoría C, son:
 
 Bar, videobar, bodega o distribuidora de bebidas alcohólicas, y;
 
-Los cabarets, centros nocturnos y discotecas serán considerados como establecimientos con categoría D.
+IV. Los cabarets, centros nocturnos y discotecas serán considerados como establecimientos con categoría D.
 
 Apartado B
 
 Autorizaciones temporales
 
-Las autorizaciones con categoría A, son para:
+I. Las autorizaciones con categoría A, son para:
 
 Kermés, verbena popular y demás eventos con carácter similar a los anteriores;
 
-Las autorizaciones con categoría B, son para:
+II. Las autorizaciones con categoría B, son para:
 
 Eventos deportivos o espectáculos, fiestas y ferias tradicionales, puestos autorizados durante las fiestas de carnaval y demás eventos con carácter similar a los anteriores;
 
-Las autorizaciones con categoría C, son para:
+III. Las autorizaciones con categoría C, son para:
 
 Cualquier otro de carácter eventual o extraordinario que no esté considerado dentro de los tipos A o B.
 
@@ -4248,73 +4248,73 @@ Los ingresos que se obtengan por la recaudación de los derechos a que se refier
 
 Los servicios que presta la Coordinación Estatal de Protección Civil, causarán los siguientes derechos:
 
-(DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
+I. (DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
 
-(DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
+II. (DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
 
-(DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
+III. (DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
 
-(DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
+IV. (DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
 
 *REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Taller de elaboración de programas Internos de protección civil 10 UMA por persona.
+V. Taller de elaboración de programas Internos de protección civil 10 UMA por persona.
 
 *REFORMADA [N. DE E. CON SUS INCISOS], D.O. 31 DE DICIEMBRE DE 2019*
 
-Curso de formación de brigadistas:
+VI. Curso de formación de brigadistas:
 
-De 1 hasta 20 personas 50.00 UMA
+a) De 1 hasta 20 personas 50.00 UMA
 
-Por persona adicional 3.00 UMA
+b) Por persona adicional 3.00 UMA
 
 *REFORMADA, D.O. 29 DE DICIEMBRE DE 2022*
 
-Revisión de los requisitos previstos en la Ley de Protección Civil del Estado de Yucatán y, en su caso, aprobación de programas internos de protección civil 50.00 UMA
+VII. Revisión de los requisitos previstos en la Ley de Protección Civil del Estado de Yucatán y, en su caso, aprobación de programas internos de protección civil 50.00 UMA
 
-(DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
+VIII. (DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
 
-(DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
-
-*ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
-
-Acreditación de Dictamen de Riesgo 15.00 UMA
+IX. (DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
 
 *ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Constancias de aviso de no variación de programa interno de protección civil 15.00 UMA
+X. Acreditación de Dictamen de Riesgo 15.00 UMA
 
 *ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Visita de verificación para la obtención del análisis y dictamen de riesgo 15.00 UMA
+XI. Constancias de aviso de no variación de programa interno de protección civil 15.00 UMA
+
+*ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+XII. Visita de verificación para la obtención del análisis y dictamen de riesgo 15.00 UMA
 
 Más 0.10 UMA por kilómetro recorrido, considerando como punto de partida la ubicación de la Coordinación Estatal de Protección Civil, sin que el derecho establecido exceda de 17.00 UMA
 
 *ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Análisis de riesgos para bienes inmuebles en zonas de riesgo con base en la superficie del terreno acorde a la información catastral, se causará un derecho de conformidad con la siguiente:
+XIII. Análisis de riesgos para bienes inmuebles en zonas de riesgo con base en la superficie del terreno acorde a la información catastral, se causará un derecho de conformidad con la siguiente:
 
 *[N. DE E. VÉASE TARIFA EN EL D.O. DE 31 DE DICIEMBRE DE 2019, PÁGINAS DE LA 21 A LA 22.]*
 
 *ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Dictamen de riesgo para bienes inmuebles con base en los metros cuadrados de construcción, se causará un derecho de conformidad con la siguiente:
+XIV. Dictamen de riesgo para bienes inmuebles con base en los metros cuadrados de construcción, se causará un derecho de conformidad con la siguiente:
 
 *[N. DE E. VÉASE TARIFA EN EL D.O. DE 31 DE DICIEMBRE DE 2019, PÁGINA 22.]*
 
 *ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Expedición de constancias tipo diploma por curso de capacitación. 0.25 UMA
+XV. Expedición de constancias tipo diploma por curso de capacitación. 0.25 UMA
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], D.O. 31 DE DICIEMBRE DE 2019*
 
-Certificación para ejercer actividades de protección civil:
+XVI. Certificación para ejercer actividades de protección civil:
 
-Para persona física 250.00 UMA
+a) Para persona física 250.00 UMA
 
-Para persona moral 150.00 UMA
+b) Para persona moral 150.00 UMA
 
-Por cada instructor registrado 100.00 UMA
+c) Por cada instructor registrado 100.00 UMA
 
 ###### Artículo 85 F.
 
@@ -4332,67 +4332,67 @@ Por el uso de bienes del dominio público del estado de Yucatán que operen como
 
 *REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
 
-Chichén Itzá 1.75 UMA
+I. Chichén Itzá 1.75 UMA
 
 *REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
 
-Chichén Itzá (extranjeros) 5.05 UMA
+II. Chichén Itzá (extranjeros) 5.05 UMA
 
-(DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
+III. (DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
 
-(DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
-
-*REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
-
-Uxmal 1.45 UMA
+IV. (DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
 
 *REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
 
-Uxmal (extranjeros) 4.25 UMA
-
-(DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
-
-(DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
-
-(DEROGADA, D.O. 30 DE DICIEMBRE DE 2021)
-
-(DEROGADA, D.O. 30 DE DICIEMBRE DE 2021)
+V. Uxmal 1.45 UMA
 
 *REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
 
-Dzibilchaltún 0.83 UMA
+VI. Uxmal (extranjeros) 4.25 UMA
+
+VII. (DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
+
+VIII. (DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
+
+IX. (DEROGADA, D.O. 30 DE DICIEMBRE DE 2021)
+
+X. (DEROGADA, D.O. 30 DE DICIEMBRE DE 2021)
 
 *REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
 
-Dzibilchaltún (extranjeros) 2.05 UMA
+XI. Dzibilchaltún 0.83 UMA
 
 *REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
 
-Grutas de Balankanché 0.83 UMA
+XII. Dzibilchaltún (extranjeros) 2.05 UMA
 
 *REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
 
-Grutas de Balankanché (extranjeros) 1.27 UMA
+XIII. Grutas de Balankanché 0.83 UMA
 
 *REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
 
-Celestún 0.83 UMA
+XIV. Grutas de Balankanché (extranjeros) 1.27 UMA
 
 *REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
 
-Celestún (extranjeros) 1.27 UMA
-
-(DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
-
-(DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
+XV. Celestún 0.83 UMA
 
 *REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
 
-Ek Balam 1.17 UMA
+XVI. Celestún (extranjeros) 1.27 UMA
+
+XVII. (DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
+
+XVIII. (DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
 
 *REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
 
-Ek Balam (extranjeros) 4.25 UMA
+XIX. Ek Balam 1.17 UMA
+
+*REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
+
+XX. Ek Balam (extranjeros) 4.25 UMA
 
 *REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
 
@@ -4418,11 +4418,11 @@ También se cobrarán los derechos establecidos en este capítulo, por los biene
 
 La consulta de la información y documentación que realicen los particulares a las dependencias y entidades de la Administración Pública estatal, a los Poderes Legislativo y Judicial, y a los organismos constitucionales autónomos, en términos de la legislación aplicable en materia de transparencia y acceso a la información pública, y de protección de datos personales, será gratuita, salvo que para su entrega se requiera su impresión o almacenamiento, en cuyo caso se cobrará por costo de recuperación lo siguiente:
 
-Por la expedición de copias simples, a partir de la vigesimoprimera copia, por hoja 0.02 UMA
+I. Por la expedición de copias simples, a partir de la vigesimoprimera copia, por hoja 0.02 UMA
 
-Por la expedición de la certificación de datos o documentos, a partir de la vigesimoprimera hoja, por hoja 0.20 UMA
+II. Por la expedición de la certificación de datos o documentos, a partir de la vigesimoprimera hoja, por hoja 0.20 UMA
 
-Por la entrega de disco magnético o disco compacto, por cada uno 1.00 UMA
+III. Por la entrega de disco magnético o disco compacto, por cada uno 1.00 UMA
 
 No se causará el costo de recuperación a que se refiere este artículo cuando las solicitudes de acceso a la información o, en su caso, las solicitudes para el ejercicio de los derechos de acceso, rectificación, cancelación y oposición de datos personales, se realicen por personas con discapacidad. Para estos efectos, el solicitante deberá hacer constar tal circunstancia al momento de formular su petición.
 
@@ -4490,15 +4490,15 @@ Los sujetos obligados al pago del derecho previsto en este Capítulo deberán ob
 
 Los contribuyentes a que se refiere este Capítulo estarán obligados, en adición a lo dispuesto por el artículo 85-M, a lo siguiente:
 
-A cumplir con las disposiciones aplicables y bandos de policía y gobierno aplicables en materia de establecimientos mercantiles;
+I. A cumplir con las disposiciones aplicables y bandos de policía y gobierno aplicables en materia de establecimientos mercantiles;
 
-A no permitir a menores de edad el uso de las máquinas de juegos o de apuestas que estén destinadas a ser utilizadas exclusivamente por adultos debiendo contar con la señalización correspondiente para tal efecto;
+II. A no permitir a menores de edad el uso de las máquinas de juegos o de apuestas que estén destinadas a ser utilizadas exclusivamente por adultos debiendo contar con la señalización correspondiente para tal efecto;
 
-Solicitar a los usuarios de las máquinas de juegos a que se refiere este Capítulo una identificación oficial en la que conste su edad;
+III. Solicitar a los usuarios de las máquinas de juegos a que se refiere este Capítulo una identificación oficial en la que conste su edad;
 
-A presentar un aviso ante las oficinas autorizadas de la Agencia de Administración Fiscal de Yucatán, en el que informe de cada máquina que enajene, ceda, deje de utilizar, así como de las que adquiera o instale en el establecimiento mercantil que corresponda. Este aviso se deberá presentar con antelación a la instalación en el establecimiento de la máquina de juegos correspondiente. En los demás casos se presentará dentro de los tres días siguientes en que ocurra cualquiera de los supuestos señalados, y
+IV. A presentar un aviso ante las oficinas autorizadas de la Agencia de Administración Fiscal de Yucatán, en el que informe de cada máquina que enajene, ceda, deje de utilizar, así como de las que adquiera o instale en el establecimiento mercantil que corresponda. Este aviso se deberá presentar con antelación a la instalación en el establecimiento de la máquina de juegos correspondiente. En los demás casos se presentará dentro de los tres días siguientes en que ocurra cualquiera de los supuestos señalados, y
 
-Presentar a las autoridades fiscales la información que se les requiera mediante reglas de carácter general, a fin de que pueda integrarse el registro a que se refiere el segundo párrafo del artículo 85-K.
+V. Presentar a las autoridades fiscales la información que se les requiera mediante reglas de carácter general, a fin de que pueda integrarse el registro a que se refiere el segundo párrafo del artículo 85-K.
 
 ##### Sección SEXTA · Sección SEXTA
 
@@ -4530,15 +4530,15 @@ La Secretaría Anticorrupción y Buen Gobierno emitirá los lineamientos para el
 
 Por los servicios que presta el Poder Judicial del Estado, se causará derechos conforme a lo siguiente:
 
-Expedición de copias simples de expedientes, por cada hoja 0.02 UMA
+l. Expedición de copias simples de expedientes, por cada hoja 0.02 UMA
 
-Disco compacto de audiencias llevadas a cabo en los procesos judiciales, por cada uno 0.39 UMA
+II. Disco compacto de audiencias llevadas a cabo en los procesos judiciales, por cada uno 0.39 UMA
 
-Por la certificación y registro de facilitadores privados 4.70 UMA
+III. Por la certificación y registro de facilitadores privados 4.70 UMA
 
-Por la acreditación y registro de centros privados 4.70 UMA
+IV. Por la acreditación y registro de centros privados 4.70 UMA
 
-Por la ratificación de convenios de centros privados de mediación 4.70 UMA
+V. Por la ratificación de convenios de centros privados de mediación 4.70 UMA
 
 La recaudación de este derecho se destinará íntegramente al Poder Judicial del Estado.
 
@@ -4572,15 +4572,15 @@ La recaudación de este derecho se destinará íntegramente al Poder Judicial de
 
 Los derechos por los servicios a que se refiere este capítulo, se causará conforme a las siguientes cuotas:
 
-Por el estudio de cumplimiento de requisitos para permitir la instalación y operación de casas de empeño, la expedición del permiso correspondiente y por su inscripción en el registro estatal de casas de empeño 111.11 UMA
+l. Por el estudio de cumplimiento de requisitos para permitir la instalación y operación de casas de empeño, la expedición del permiso correspondiente y por su inscripción en el registro estatal de casas de empeño 111.11 UMA
 
-Por la revalidación anual del estudio de cumplimiento y del permiso 55.56 UMA
+II. Por la revalidación anual del estudio de cumplimiento y del permiso 55.56 UMA
 
-Por cada modificación que se solicite del permiso, debido a cambios en la información proporcionada al expedirse el permiso original 16.67 UMA
+III. Por cada modificación que se solicite del permiso, debido a cambios en la información proporcionada al expedirse el permiso original 16.67 UMA
 
-Por la reposición del permiso otorgado o de la revalidación, en caso de extravío, robo o deterioro grave, a petición del interesado 6.95 UMA
+IV. Por la reposición del permiso otorgado o de la revalidación, en caso de extravío, robo o deterioro grave, a petición del interesado 6.95 UMA
 
-Por la revalidación extemporánea del estudio de cumplimiento y del permiso 83.34 UMA
+V. Por la revalidación extemporánea del estudio de cumplimiento y del permiso 83.34 UMA
 
 Los derechos se pagarán ante las oficinas autorizadas previamente al inicio del trámite de las solicitudes de permiso, revalidación, modificación o reposición antes descritas.
 
@@ -4594,73 +4594,73 @@ Los servicios que presta la Subsecretaría de Educación Superior de la Secretar
 
 *ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Tramite ante la Dirección General de Profesiones:
+I. Tramite ante la Dirección General de Profesiones:
 
 *REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
 
-Registro de título profesional, de diploma de especialidad o de grado académico 4.00 UMA
+a) Registro de título profesional, de diploma de especialidad o de grado académico 4.00 UMA
 
-Registro de establecimiento educativo legalmente autorizado, para expedir títulos profesionales, diplomas de especialidad o grados académicos 24.75 UMA
+b) Registro de establecimiento educativo legalmente autorizado, para expedir títulos profesionales, diplomas de especialidad o grados académicos 24.75 UMA
 
-(DEROGADO, D.O. 31 DE DICIEMBRE DE 2019)
+c) (DEROGADO, D.O. 31 DE DICIEMBRE DE 2019)
 
-Registro de adición de carrera 2.50 UMA
+d) Registro de adición de carrera 2.50 UMA
 
-Registro de actualización de un plan de estudios de nivel superior 2.50 UMA
+e) Registro de actualización de un plan de estudios de nivel superior 2.50 UMA
 
-Registro de cambio de denominación de una institución de educación superior 2.50 UMA
+f) Registro de cambio de denominación de una institución de educación superior 2.50 UMA
 
-Registro de cambio de domicilio de una institución de educación superior 2.50 UMA
+g) Registro de cambio de domicilio de una institución de educación superior 2.50 UMA
 
-Registro de cambio de denominación de una carrera, especialidad o posgrado 2.50 UMA
+h) Registro de cambio de denominación de una carrera, especialidad o posgrado 2.50 UMA
 
-Registro de firma 2.50 UMA
+i) Registro de firma 2.50 UMA
 
-Registro de sello 2.50 UMA
+j) Registro de sello 2.50 UMA
 
 *REFORMADA, D.O. 22 DE DICIEMBRE DE 2017*
 
-Estudio y análisis de solicitud de inscripción de un colegio de profesionistas 19.00 UMA
+II. Estudio y análisis de solicitud de inscripción de un colegio de profesionistas 19.00 UMA
 
 *ADICIONADA, D.O. 22 DE DICIEMBRE DE 2017*
 
-Inscripción de un colegio de profesionistas en el estado 94.25 UMA
+II Bis. Inscripción de un colegio de profesionistas en el estado 94.25 UMA
 
 *ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Renovación de un consejo directivo, de un colegio de profesionistas inscrito en el estado 9.75 UMA
+III. Renovación de un consejo directivo, de un colegio de profesionistas inscrito en el estado 9.75 UMA
 
 *ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Alta de asociado de un colegio de profesionistas, que no figure en el registro original 2.25 UMA
+IV. Alta de asociado de un colegio de profesionistas, que no figure en el registro original 2.25 UMA
 
 *ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Estudio y análisis de solicitud de autorización o reconocimiento de validez oficial, de estudios de nivel superior 71.75 UMA
+V. Estudio y análisis de solicitud de autorización o reconocimiento de validez oficial, de estudios de nivel superior 71.75 UMA
 
 *ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Estudio y análisis de actualización de un plan de estudios de nivel superior 17.50 UMA
+VI. Estudio y análisis de actualización de un plan de estudios de nivel superior 17.50 UMA
 
 *ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Reconocimiento de validez oficial a particulares, por cada plan de estudios de nivel:
+VII. Reconocimiento de validez oficial a particulares, por cada plan de estudios de nivel:
 
-Técnico Superior Universitario y Licenciatura 150.25 UMA
+a) Técnico Superior Universitario y Licenciatura 150.25 UMA
 
-Postgrado 180.31 UMA
-
-*ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
-
-Cambio de domicilio de instituciones educativas particulares, del nivel superior o postgrado 60.10 UMA
+b) Postgrado 180.31 UMA
 
 *ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Inspección y vigilancia de establecimientos educativos particulares, por alumno inscrito en cada ciclo escolar, anual, semestral o cuatrimestral:
+VIII. Cambio de domicilio de instituciones educativas particulares, del nivel superior o postgrado 60.10 UMA
 
-Técnico Superior Universitario y Licenciatura 2.25 UMA
+*ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Postgrado 4.00 UMA
+IX. Inspección y vigilancia de establecimientos educativos particulares, por alumno inscrito en cada ciclo escolar, anual, semestral o cuatrimestral:
+
+a) Técnico Superior Universitario y Licenciatura 2.25 UMA
+
+b) Postgrado 4.00 UMA
 
 *REFORMADO, D.O. 26 DE DICIEMBRE DE 2025*
 
@@ -4668,93 +4668,93 @@ El pago de este derecho se efectuará en las fechas que establezca la Subsecreta
 
 *ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Por examen:
+X. Por examen:
 
-Ordinario por cada asignatura de nivel superior 0.25 UMA
+a) Ordinario por cada asignatura de nivel superior 0.25 UMA
 
-De regularización de nivel superior 1.00 UMA
+b) De regularización de nivel superior 1.00 UMA
 
 *REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
 
-Profesional, de especialidad o de grado 2.25 UMA
+c) Profesional, de especialidad o de grado 2.25 UMA
 
 *ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Por expedición de:
+XI. Por expedición de:
 
-Certificado parcial o completo de estudios 1.75 UMA
+a) Certificado parcial o completo de estudios 1.75 UMA
 
-Constancia de servicio social 1.75 UMA
+b) Constancia de servicio social 1.75 UMA
 
-Acta de examen profesional, de especialidad o de grado 1.75 UMA
+c) Acta de examen profesional, de especialidad o de grado 1.75 UMA
 
-Título profesional, diploma de especialidad o grado académico 3.25 UMA
-
-*ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
-
-Duplicado de:
-
-Certificado parcial o completo de estudios de educación superior (trascripción) 1.75 UMA
-
-Acta de examen profesional y título (trascripción) 2.25 UMA
-
-Dictamen de revalidación o equivalencia de educación superior 6.51 UMA
+d) Título profesional, diploma de especialidad o grado académico 3.25 UMA
 
 *ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Equivalencias de estudios de nivel superior 11.59 UMA
+XII. Duplicado de:
+
+a) Certificado parcial o completo de estudios de educación superior (trascripción) 1.75 UMA
+
+b) Acta de examen profesional y título (trascripción) 2.25 UMA
+
+c) Dictamen de revalidación o equivalencia de educación superior 6.51 UMA
 
 *ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Revalidación de estudios de nivel superior 11.59 UMA
+XIII. Equivalencias de estudios de nivel superior 11.59 UMA
 
 *ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Ampliación de domicilio de instituciones de nivel superior 60.10 UMA
+XIV. Revalidación de estudios de nivel superior 11.59 UMA
+
+*ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+XV. Ampliación de domicilio de instituciones de nivel superior 60.10 UMA
 
 *REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Autorización temporal para ejercer actos profesionales para pasantes, por expedición de título en trámite o por registro de título para expedición de cédula profesional en trámite 4.50 UMA
+XVI. Autorización temporal para ejercer actos profesionales para pasantes, por expedición de título en trámite o por registro de título para expedición de cédula profesional en trámite 4.50 UMA
 
 *ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Dictamen de antecedente académico 11.59 UMA
+XVII. Dictamen de antecedente académico 11.59 UMA
 
 *ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Por expedición de constancia de estudios de nivel superior 1.00 UMA
+XVIII. Por expedición de constancia de estudios de nivel superior 1.00 UMA
 
 *ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Para acreditar un trámite administrativo 1.00 UMA
+XIX. Para acreditar un trámite administrativo 1.00 UMA
 
 *ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Cambio de titular de un acuerdo de incorporación de educación superior 50.08 UMA
+XX. Cambio de titular de un acuerdo de incorporación de educación superior 50.08 UMA
 
 *ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Cambio de nombre de plantel educativo de educación superior 15.02 UMA
+XXI. Cambio de nombre de plantel educativo de educación superior 15.02 UMA
 
 *ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
 
-Cambio o ampliación de turno 15.02 UMA
+XXII. Cambio o ampliación de turno 15.02 UMA
 
 *ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Por expedición de constancia de título electrónico en trámite o registro de título para expedición de cédula profesional electrónica en trámite 1.00 UMA
+XXIII. Por expedición de constancia de título electrónico en trámite o registro de título para expedición de cédula profesional electrónica en trámite 1.00 UMA
 
 *ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Vinculación de la Clave Única de Registro de Población para duplicado de cédula profesional 1.00 UMA
+XXIV. Vinculación de la Clave Única de Registro de Población para duplicado de cédula profesional 1.00 UMA
 
 *ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Corrección de datos en cédula profesional 1.00 UMA
+XXV. Corrección de datos en cédula profesional 1.00 UMA
 
 *ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
 
-Validación de título profesional, de diploma de especialidad o de grado académico electrónicos 2.00 UMA
+XXVI. Validación de título profesional, de diploma de especialidad o de grado académico electrónicos 2.00 UMA
 
 #### Capítulo XXVI · DERECHOS POR LOS SERVICIOS QUE PRESTA EL INSTITUTO DE MOVILIDAD Y DESARROLLO URBANO TERRITORIAL
 
@@ -4768,23 +4768,23 @@ Los servicios que presta el Instituto de Movilidad y Desarrollo Urbano Territori
 
 *REFORMADA [N. DE E. ADICIONADA], D.O. 28 DE DICIEMBRE DE 2023*
 
-Por cada evaluación que derive en la resolución de obtención de congruencia de uso de suelo viable, se causará por cada metro cuadrado un derecho de 0.014 UMA.
+I. Por cada evaluación que derive en la resolución de obtención de congruencia de uso de suelo viable, se causará por cada metro cuadrado un derecho de 0.014 UMA.
 
 *REFORMADA, D.O. 28 DE DICIEMBRE DE 2023*
 
-Por cada evaluación que derive en la resolución de obtención de incorporación de terrenos ejidales a la zona urbana viable, se causará por cada metro cuadrado, un derecho de 0.014 UMA.
+II. Por cada evaluación que derive en la resolución de obtención de incorporación de terrenos ejidales a la zona urbana viable, se causará por cada metro cuadrado, un derecho de 0.014 UMA.
 
 *REFORMADA, D.O. 28 DE DICIEMBRE DE 2023*
 
-Por cada verificación de áreas, predios y obras, se causará un derecho de 21.14 UMA.
+III. Por cada verificación de áreas, predios y obras, se causará un derecho de 21.14 UMA.
 
 *ADICIONADA, D.O. 31 DE DICIEMBRE DE 2024*
 
-Por cada evaluación y resolución de las solicitudes para obtener la factibilidad urbana ambiental: 14.68 UMA
+IV. Por cada evaluación y resolución de las solicitudes para obtener la factibilidad urbana ambiental: 14.68 UMA
 
 *ADICIONADA, D.O. 31 DE DICIEMBRE DE 2024*
 
-Por cada evaluación que derive en la resolución de dictamen de impacto urbano de suelo ejidal, se causará por cada metro cuadrado, un derecho de 0.014 UMA.
+V. Por cada evaluación que derive en la resolución de dictamen de impacto urbano de suelo ejidal, se causará por cada metro cuadrado, un derecho de 0.014 UMA.
 
 *REFORMADO, D.O. 28 DE DICIEMBRE DE 2023*
 
@@ -4816,13 +4816,13 @@ Los derechos por los servicios previstos en las fracciones I y II de este artíc
 
 Por los servicios que presta el Poder Legislativo del Estado de Yucatán, se causarán derechos conforme a lo siguiente:
 
-Por expedición de documentación de la secretaría general, dirección, departamento, coordinación, instituto, biblioteca, o área del Poder Legislativo del Estado, en copia simple, por foja 0.05 UMA
+I. Por expedición de documentación de la secretaría general, dirección, departamento, coordinación, instituto, biblioteca, o área del Poder Legislativo del Estado, en copia simple, por foja 0.05 UMA
 
-Por expedición de documentación de la secretaría general, dirección, departamento, coordinación, instituto, biblioteca, o área del Poder Legislativo del Estado, en copia certificada, por foja 0.10 UMA
+II. Por expedición de documentación de la secretaría general, dirección, departamento, coordinación, instituto, biblioteca, o área del Poder Legislativo del Estado, en copia certificada, por foja 0.10 UMA
 
-Por las bases de los procedimientos de licitación del Poder Legislativo del Estado 50 UMAS
+III. Por las bases de los procedimientos de licitación del Poder Legislativo del Estado 50 UMAS
 
-Por módulo de trabajo de investigación del Instituto de Investigaciones Legislativas del Poder Legislativo del Estado 20 UMAS
+IV. Por módulo de trabajo de investigación del Instituto de Investigaciones Legislativas del Poder Legislativo del Estado 20 UMAS
 
 Las recaudaciones de estos derechos se destinarán íntegramente al Poder Legislativo del Estado de Yucatán.
 
@@ -4834,111 +4834,111 @@ Las recaudaciones de estos derechos se destinarán íntegramente al Poder Legisl
 
 Los servicios que presta la Agencia de Transporte de Yucatán, causarán derechos de conformidad con lo siguiente:
 
-Emisión del tarjetón único de persona operadora de transporte público 2.00 UMA
+I. Emisión del tarjetón único de persona operadora de transporte público 2.00 UMA
 
-Reposición o renovación del tarjetón único de persona operadora de transporte público 2.00 UMA
+II. Reposición o renovación del tarjetón único de persona operadora de transporte público 2.00 UMA
 
-Cesión de derechos:
+III. Cesión de derechos:
 
 *REFORMADO, D.O. 26 DE DICIEMBRE DE 2025*
 
-Concesión de transporte convencional, taxi y actividades recreativas 35.00 UMA
+a) Concesión de transporte convencional, taxi y actividades recreativas 35.00 UMA
 
-Concesión adherida al Sistema Metropolitano de Movilidad Amable y Sostenible 100.00 UMA
-
-*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
-
-Reconocimiento de derechos de la persona beneficiaria como titular de concesión 25.00 UMA
-
-Emisión de tarjeta de información del servicio público de transporte de personas pasajeras 5.00 UMA
-
-Expedición de certificado vehicular de transporte contratado a través de plataformas tecnológicas de personas pasajeras 20.00 UMA
-
-Expedición de certificado de persona operadora titular de transporte contratado a través de plataformas tecnológicas de personas pasajeras 10.00 UMA
-
-Expedición de certificado de persona operadora adhesivo de transporte contratado a través de plataformas tecnológicas de personas pasajeras 10.00 UMA
-
-(DEROGADA, D.O. 26 DE DICIEMBRE DE 2025)
-
-Por la verificación de emisión de contaminantes de vehículos automotores, destinados al transporte público de personas pasajeras 10.00 UMA
-
-Por el permiso provisional para vehículos destinados al transporte público de personas pasajeras de conformidad con la Ley de la Agencia de Transporte de Yucatán:
-
-Con vigencia de siete días 5.00 UMA
-
-Con vigencia mayor de siete días 20.00 UMA
-
-Emisión de la constancia de transporte contratado a través de plataformas tecnológicas de personas pasajeras, a las empresas de redes de transporte 3000.00 UMA
-
-Renovación de la constancia de transporte de personas pasajeras contratado a través de plataformas tecnológicas 1000.00 UMA
-
-Por el permiso anual para prestar el servicio de transporte privado de personas pasajeras 60.00 UMA
-
-Por el permiso por evento o por traslado para prestar el servicio de transporte privado de personas pasajeras 10.00 UMA
+b) Concesión adherida al Sistema Metropolitano de Movilidad Amable y Sostenible 100.00 UMA
 
 *REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Emisión de la constancia para medios alternativos de transporte de personas pasajeras 250.00 UMA
+IV. Reconocimiento de derechos de la persona beneficiaria como titular de concesión 25.00 UMA
+
+V. Emisión de tarjeta de información del servicio público de transporte de personas pasajeras 5.00 UMA
+
+VI. Expedición de certificado vehicular de transporte contratado a través de plataformas tecnológicas de personas pasajeras 20.00 UMA
+
+VII. Expedición de certificado de persona operadora titular de transporte contratado a través de plataformas tecnológicas de personas pasajeras 10.00 UMA
+
+VIII. Expedición de certificado de persona operadora adhesivo de transporte contratado a través de plataformas tecnológicas de personas pasajeras 10.00 UMA
+
+IX. (DEROGADA, D.O. 26 DE DICIEMBRE DE 2025)
+
+X. Por la verificación de emisión de contaminantes de vehículos automotores, destinados al transporte público de personas pasajeras 10.00 UMA
+
+XI. Por el permiso provisional para vehículos destinados al transporte público de personas pasajeras de conformidad con la Ley de la Agencia de Transporte de Yucatán:
+
+a) Con vigencia de siete días 5.00 UMA
+
+b) Con vigencia mayor de siete días 20.00 UMA
+
+XII. Emisión de la constancia de transporte contratado a través de plataformas tecnológicas de personas pasajeras, a las empresas de redes de transporte 3000.00 UMA
+
+XIII. Renovación de la constancia de transporte de personas pasajeras contratado a través de plataformas tecnológicas 1000.00 UMA
+
+XIV. Por el permiso anual para prestar el servicio de transporte privado de personas pasajeras 60.00 UMA
+
+XV. Por el permiso por evento o por traslado para prestar el servicio de transporte privado de personas pasajeras 10.00 UMA
 
 *REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Renovación de la constancia para medios alternativos de transporte de personas pasajeras, por empresa o agrupación 125.00 UMA
+XVI. Emisión de la constancia para medios alternativos de transporte de personas pasajeras 250.00 UMA
 
 *REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Expedición del certificado vehicular prestado por medios alternativos de transporte de personas pasajeras, por empresa o agrupación 10.00 UMA
+XVII. Renovación de la constancia para medios alternativos de transporte de personas pasajeras, por empresa o agrupación 125.00 UMA
 
 *REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Renovación del certificado vehicular prestado por medios alternativos de transporte de personas pasajeras 5.00 UMA
+XVIII. Expedición del certificado vehicular prestado por medios alternativos de transporte de personas pasajeras, por empresa o agrupación 10.00 UMA
 
 *REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Expedición del certificado de persona operadora titular prestado por medios alternativos de transporte de personas pasajeras 2.00 UMA
+XIX. Renovación del certificado vehicular prestado por medios alternativos de transporte de personas pasajeras 5.00 UMA
 
 *REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Expedición del certificado de persona operadora adhesiva prestado por medios alternativos de transporte de personas pasajeras 2.00 UMA
-
-Expedición al cedente de la Constancia de Historial de infracciones a la Ley de la Agencia de Transporte de Yucatán 5.00 UMA
-
-Expedición al cesionario de la Constancia de Historial de infracciones a la Ley de la Agencia de Transporte de Yucatán 5.00 UMA
+XX. Expedición del certificado de persona operadora titular prestado por medios alternativos de transporte de personas pasajeras 2.00 UMA
 
 *REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Por la expedición de copias simples, por hoja 0.07 UMA
+XXI. Expedición del certificado de persona operadora adhesiva prestado por medios alternativos de transporte de personas pasajeras 2.00 UMA
+
+XXII. Expedición al cedente de la Constancia de Historial de infracciones a la Ley de la Agencia de Transporte de Yucatán 5.00 UMA
+
+XXIII. Expedición al cesionario de la Constancia de Historial de infracciones a la Ley de la Agencia de Transporte de Yucatán 5.00 UMA
 
 *REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Por la expedición de la certificación de datos o documentos, por hoja 0.35 UMA
+XXIV. Por la expedición de copias simples, por hoja 0.07 UMA
 
 *REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Entrega de información por archivo digital 5.00 UMA
+XXV. Por la expedición de la certificación de datos o documentos, por hoja 0.35 UMA
 
 *REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Por el otorgamiento o renovación de la concesión del servicio de transporte público de personas pasajeras:
-
-Concesión de transporte convencional de personas pasajeras, de taxi y de actividades recreativas. 90.00 UMA
-
-Concesión adherida al Sistema Metropolitano de Movilidad Amable y Sostenible 150.00 UMA
-
-Registro de imagen de empresa de transporte convencional de personas pasajeras 15.00 UMA
-
-Cambio de imagen de vehículo de transporte convencional de personas pasajeras 10.00 UMA
+XXVI. Entrega de información por archivo digital 5.00 UMA
 
 *REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Por el trámite de solicitud de suspensión del servicio de transporte público de personas pasajeras por resguardo de placas 8.00 UMA
+XXVII. Por el otorgamiento o renovación de la concesión del servicio de transporte público de personas pasajeras:
 
-(DEROGADA, D.O. 26 DE DICIEMBRE DE 2025)
+a) Concesión de transporte convencional de personas pasajeras, de taxi y de actividades recreativas. 90.00 UMA
 
-Verificación físico-mecánica de unidades de transporte de pasajeros 7.00 UMA
+b) Concesión adherida al Sistema Metropolitano de Movilidad Amable y Sostenible 150.00 UMA
+
+XXVIII. Registro de imagen de empresa de transporte convencional de personas pasajeras 15.00 UMA
+
+XXIX. Cambio de imagen de vehículo de transporte convencional de personas pasajeras 10.00 UMA
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+XXX. Por el trámite de solicitud de suspensión del servicio de transporte público de personas pasajeras por resguardo de placas 8.00 UMA
+
+XXXI. (DEROGADA, D.O. 26 DE DICIEMBRE DE 2025)
+
+XXXII. Verificación físico-mecánica de unidades de transporte de pasajeros 7.00 UMA
 
 *ADICIONADA, D.O. 26 DE DICIEMBRE DE 2025*
 
-Por la emisión de dictamen técnico 45.97 UMA
+XXXIII. Por la emisión de dictamen técnico 45.97 UMA
 
 La recaudación de los derechos contenidos en el presente capítulo se destinará a la Agencia de Transporte de Yucatán.
 
@@ -4950,25 +4950,25 @@ La recaudación de los derechos contenidos en el presente capítulo se destinar�
 
 Los servicios que presta el Instituto de Seguridad Jurídica y Patrimonial del Estado de Yucatán, causaran derechos de conformidad con lo siguiente:
 
-Por la incorporación al padrón oficial y sistematizado del Registro Estatal de Asesores Inmobiliarios para prestar los servicios de intermediación inmobiliaria:
+I. Por la incorporación al padrón oficial y sistematizado del Registro Estatal de Asesores Inmobiliarios para prestar los servicios de intermediación inmobiliaria:
 
-Tipo A 27.00 UMA
+a) Tipo A 27.00 UMA
 
-Tipo B 40.00 UMA
+b) Tipo B 40.00 UMA
 
-Tipo C 10.00 UMA
+c) Tipo C 10.00 UMA
 
-Por la emisión de constancia de vigencia en el padrón oficial y sistematizado del Registro Estatal de Asesores Inmobiliarios para prestar los servicios de intermediación inmobiliaria:
+II. Por la emisión de constancia de vigencia en el padrón oficial y sistematizado del Registro Estatal de Asesores Inmobiliarios para prestar los servicios de intermediación inmobiliaria:
 
-Tipo A 27.00 UMA
+a) Tipo A 27.00 UMA
 
-Tipo B 40.00 UMA
+b) Tipo B 40.00 UMA
 
-Tipo C 10.00 UMA
+c) Tipo C 10.00 UMA
 
-Por los cursos de formación, capacitación, actualización y certificación en materia de intermediación inmobiliaria, por hora 2.00 UMA
+III. Por los cursos de formación, capacitación, actualización y certificación en materia de intermediación inmobiliaria, por hora 2.00 UMA
 
-Por servicios de capacitación profesional en materia de seguridad jurídica patrimonial, por hora 2.00 UMA.
+IV. Por servicios de capacitación profesional en materia de seguridad jurídica patrimonial, por hora 2.00 UMA.
 
 ### Título CUARTO · DE LOS PRODUCTOS
 
@@ -4980,13 +4980,13 @@ Por servicios de capacitación profesional en materia de seguridad jurídica pat
 
 Los productos que percibirá el Gobierno del Estado, a través de la Secretaría de Administración y Finanzas o la Agencia de Administración Fiscal de Yucatán, y los poderes judicial y legislativo, a través de sus respectivas unidades administrativas, serán por los conceptos siguientes:
 
-Uso, aprovechamiento o enajenación de bienes de dominio privado del Estado, de conformidad con las disposiciones legales aplicables.
+I. Uso, aprovechamiento o enajenación de bienes de dominio privado del Estado, de conformidad con las disposiciones legales aplicables.
 
-Rendimientos de capitales y valores del Estado.
+II. Rendimientos de capitales y valores del Estado.
 
-Venta de formas oficiales impresas.
+III. Venta de formas oficiales impresas.
 
-Cualquier otro producto no especificado en este título.
+IV. Cualquier otro producto no especificado en este título.
 
 ### Título QUINTO · DE LOS APROVECHAMIENTOS
 
@@ -5000,19 +5000,19 @@ Los aprovechamientos que perciba el Gobierno del Estado, por conducto de la Secr
 
 *REFORMADA, D.O. 27 DE DICIEMBRE DE 2008*
 
-Recargos;
+I. Recargos;
 
 *REFORMADA, D.O. 27 DE DICIEMBRE DE 2008*
 
-Multas administrativas y multas impuestas por autoridades judiciales;
+II. Multas administrativas y multas impuestas por autoridades judiciales;
 
 *REFORMADA, D.O. 27 DE DICIEMBRE DE 2008*
 
-Herencias, legados y donaciones que se hagan en favor del Estado o de instituciones que dependan de él, y
+III. Herencias, legados y donaciones que se hagan en favor del Estado o de instituciones que dependan de él, y
 
 *REFORMADA, D.O. 27 DE DICIEMBRE DE 2008*
 
-Otros aprovechamientos.
+IV. Otros aprovechamientos.
 
 ###### Artículo 88.
 
@@ -5040,11 +5040,11 @@ Cualquier otro aprovechamiento que deba percibir el Estado, no especificado en e
 
 El Gobierno del Estado, a través de la Secretaría de Administración y Finanzas, percibirá los ingresos extraordinarios provenientes de los siguientes conceptos:
 
-Los empréstitos o créditos que se obtengan, para inversiones públicas u otros fines.
+I. Los empréstitos o créditos que se obtengan, para inversiones públicas u otros fines.
 
-Los apoyos extraordinarios que otorgue el Gobierno Federal, distintos de las Participaciones, Aportaciones Federales del Ramo 33 y, Apoyos del Ramo 39 del Presupuesto de Egresos de la Federación, y
+II. Los apoyos extraordinarios que otorgue el Gobierno Federal, distintos de las Participaciones, Aportaciones Federales del Ramo 33 y, Apoyos del Ramo 39 del Presupuesto de Egresos de la Federación, y
 
-Otros ingresos no especificados.
+III. Otros ingresos no especificados.
 
 ### Título SÉPTIMO · DE LAS PARTICIPACIONES
 
@@ -5466,11 +5466,11 @@ Actualización reglamentaria
 
 El Poder Ejecutivo del Estado, en un plazo no mayor a 60 días hábiles contados a partir de la entrada en vigor de este decreto, estará obligado a realizar las modificaciones necesarias a las disposiciones reglamentarias en materia de transporte, tránsito y vialidad del estado, relativas a las infracciones cometidas en perjuicio de personas con discapacidad, para efecto de considerar la actualización y el incremento del monto de las multas, como a continuación se señala:
 
-En los casos relativos a estacionarse en una zona de paso de peatones o rampas especiales para personas con discapacidad o a menos de 5 metros de ellas; debiendo ser considerada esta para la imposición de la sanción como grave.
+a) En los casos relativos a estacionarse en una zona de paso de peatones o rampas especiales para personas con discapacidad o a menos de 5 metros de ellas; debiendo ser considerada esta para la imposición de la sanción como grave.
 
-Estacionarse en los lugares destinados exclusivamente para vehículos de personas con discapacidad; debiendo ser considerada esta para la imposición de la sanción como grave.
+b) Estacionarse en los lugares destinados exclusivamente para vehículos de personas con discapacidad; debiendo ser considerada esta para la imposición de la sanción como grave.
 
-Negar o cobrar la prestación del servicio de transporte a personas con discapacidad, debiendo ser considerada esta para la imposición de la sanción como grave.
+c) Negar o cobrar la prestación del servicio de transporte a personas con discapacidad, debiendo ser considerada esta para la imposición de la sanción como grave.
 
 **Transitorio Tercero.**
 
@@ -5602,13 +5602,13 @@ Entrada en vigor
 
 Este decreto entrará en vigor el 1 de enero de 2021, previa publicación en el Diario Oficial del Gobierno del Estado de Yucatán, con excepción de las siguientes modificaciones:
 
-Las referidas en las fracciones II y V del artículo 59, el párrafo cuarto del artículo 64 y el inciso c) de la fracción III del artículo 68 de la Ley General de Hacienda del Estado de Yucatán, las cuales entrarán en vigor el 1 de febrero de 2021.
+I. Las referidas en las fracciones II y V del artículo 59, el párrafo cuarto del artículo 64 y el inciso c) de la fracción III del artículo 68 de la Ley General de Hacienda del Estado de Yucatán, las cuales entrarán en vigor el 1 de febrero de 2021.
 
-Las referidas en las fracciones XII, XIII, XIV, XV, XVI, XX, XXI, XXII, XXIII y XXIV del artículo 82 de la Ley General de Hacienda del Estado de Yucatán, las cuales entrarán en vigor hasta en tanto no lo hagan las reformas que regulen la licencia ambiental única en la Ley de Protección al Medio Ambiente del Estado de Yucatán y la Ley de Gestión Integral de los Residuos en el Estado de Yucatán.
+II. Las referidas en las fracciones XII, XIII, XIV, XV, XVI, XX, XXI, XXII, XXIII y XXIV del artículo 82 de la Ley General de Hacienda del Estado de Yucatán, las cuales entrarán en vigor hasta en tanto no lo hagan las reformas que regulen la licencia ambiental única en la Ley de Protección al Medio Ambiente del Estado de Yucatán y la Ley de Gestión Integral de los Residuos en el Estado de Yucatán.
 
-Las referidas en los incisos a), b) y c) de la fracción I, y a), b) y e) de la fracción II del artículo 82-A de la Ley General de Hacienda del Estado de Yucatán, las cuales entrarán en vigor el 1 de enero de 2022.
+III. Las referidas en los incisos a), b) y c) de la fracción I, y a), b) y e) de la fracción II del artículo 82-A de la Ley General de Hacienda del Estado de Yucatán, las cuales entrarán en vigor el 1 de enero de 2022.
 
-Las referidas en las fracciones I, II, V, VI, IX, X, XI, XII, XIII, XIV, XV, XVI, XIX y XX del artículo 85-G de la Ley General de Hacienda del Estado de Yucatán, las cuales entrarán en vigor el 1 de febrero de 2021.
+IV. Las referidas en las fracciones I, II, V, VI, IX, X, XI, XII, XIII, XIV, XV, XVI, XIX y XX del artículo 85-G de la Ley General de Hacienda del Estado de Yucatán, las cuales entrarán en vigor el 1 de febrero de 2021.
 
 D. O. 23 DE NOVIEMBRE DE 2021.
 

@@ -56,23 +56,23 @@ Glosario
 
 Para los efectos de esta Ley se entenderá por:
 
-Código: al Código Fiscal para el Estado de Guanajuato;
+I. Código: al Código Fiscal para el Estado de Guanajuato;
 
-Ingreso: al recurso financiero o material que perciba el Estado por cualquiera de los conceptos contenidos en la presente Ley, en la Ley de Ingresos para el Estado de Guanajuato o aquel que se establezca en la legislación fiscal del estado;
+II. Ingreso: al recurso financiero o material que perciba el Estado por cualquiera de los conceptos contenidos en la presente Ley, en la Ley de Ingresos para el Estado de Guanajuato o aquel que se establezca en la legislación fiscal del estado;
 
-Intermediario: a la persona física o moral que conecta a los productores, vendedores o prestadores de servicios y los consumidores o a los ahorradores y los inversores, bien sea para poner de acuerdo simplemente a dos partes diferentes en una negociación, sin adquirir nunca la propiedad de los activos o servicios con los que negocia, o bien sea asumiendo mayores riesgos y responsabilidades en dicho proceso;
+III. Intermediario: a la persona física o moral que conecta a los productores, vendedores o prestadores de servicios y los consumidores o a los ahorradores y los inversores, bien sea para poner de acuerdo simplemente a dos partes diferentes en una negociación, sin adquirir nunca la propiedad de los activos o servicios con los que negocia, o bien sea asumiendo mayores riesgos y responsabilidades en dicho proceso;
 
-Ley: a la Ley de Hacienda para el Estado de Guanajuato;
+IV. Ley: a la Ley de Hacienda para el Estado de Guanajuato;
 
-Ley de Ingresos: a la Ley de Ingresos para el Estado de Guanajuato para el Ejercicio Fiscal que corresponda;
+V. Ley de Ingresos: a la Ley de Ingresos para el Estado de Guanajuato para el Ejercicio Fiscal que corresponda;
 
-Remuneración: a la percepción de un trabajador o retribución monetaria o en especie que se da por un pago de un servicio prestado o actividad desarrollada;
+VI. Remuneración: a la percepción de un trabajador o retribución monetaria o en especie que se da por un pago de un servicio prestado o actividad desarrollada;
 
-SATEG: al Servicio de Administración Tributaria del Estado de Guanajuato; y
+VII. SATEG: al Servicio de Administración Tributaria del Estado de Guanajuato; y
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
 
-Secretaría: a la Secretaría de Finanzas.
+VIII. Secretaría: a la Secretaría de Finanzas.
 
 ### Título Segundo · Impuestos
 
@@ -88,13 +88,13 @@ Objeto del impuesto
 
 Son objeto de este impuesto, los conceptos siguientes:
 
-Las erogaciones efectuadas en dinero o en especie, por concepto de remuneraciones al trabajo personal subordinado, independientemente de la designación que se les dé, prestado dentro del territorio del estado;
+I. Las erogaciones efectuadas en dinero o en especie, por concepto de remuneraciones al trabajo personal subordinado, independientemente de la designación que se les dé, prestado dentro del territorio del estado;
 
-Los rendimientos y anticipos, que obtengan los miembros de las sociedades cooperativas de producción, así como los anticipos que reciban los miembros de sociedades y asociaciones civiles;
+II. Los rendimientos y anticipos, que obtengan los miembros de las sociedades cooperativas de producción, así como los anticipos que reciban los miembros de sociedades y asociaciones civiles;
 
-Los pagos en dinero o en especie realizados a administradores, directores, comisarios o miembros de los consejos directivos, de vigilancia o de administración de cualquier especie o tipo de sociedades o asociaciones; y
+III. Los pagos en dinero o en especie realizados a administradores, directores, comisarios o miembros de los consejos directivos, de vigilancia o de administración de cualquier especie o tipo de sociedades o asociaciones; y
 
-Los pagos a personas físicas por concepto de honorarios, por la prestación de servicios personales independientes o por actividades empresariales, cuando no causen el Impuesto al Valor Agregado por estar asimilados a las remuneraciones por salarios, de conformidad con la Ley del Impuesto sobre la Renta.
+IV. Los pagos a personas físicas por concepto de honorarios, por la prestación de servicios personales independientes o por actividades empresariales, cuando no causen el Impuesto al Valor Agregado por estar asimilados a las remuneraciones por salarios, de conformidad con la Ley del Impuesto sobre la Renta.
 
 ###### Artículo 6-A.
 
@@ -104,37 +104,37 @@ Remuneraciones al trabajo personal subordinado
 
 Para efectos de este impuesto se consideran remuneraciones al trabajo personal subordinado, las siguientes:
 
-Pagos de sueldos y salarios;
+I. Pagos de sueldos y salarios;
 
-Pagos de tiempo extraordinario de trabajo;
+II. Pagos de tiempo extraordinario de trabajo;
 
-Pagos de premios, primas, bonos, estímulos, incentivos y ayudas;
+III. Pagos de premios, primas, bonos, estímulos, incentivos y ayudas;
 
-Pagos de compensaciones;
+IV. Pagos de compensaciones;
 
-Pagos de gratificaciones y aguinaldos;
+V. Pagos de gratificaciones y aguinaldos;
 
-Pagos de participación patronal al fondo de ahorros;
+VI. Pagos de participación patronal al fondo de ahorros;
 
-Pagos de primas de antigüedad;
+VII. Pagos de primas de antigüedad;
 
-Pagos de participación de los trabajadores en las utilidades;
+VIII. Pagos de participación de los trabajadores en las utilidades;
 
-Pagos de comisiones;
+IX. Pagos de comisiones;
 
-Pagos en efectivo o en especie, directa o indirectamente otorgados por los servicios de comedor y comida proporcionados a los trabajadores;
+X. Pagos en efectivo o en especie, directa o indirectamente otorgados por los servicios de comedor y comida proporcionados a los trabajadores;
 
-Pagos de despensa ya sea en dinero, especie o vales;
+XI. Pagos de despensa ya sea en dinero, especie o vales;
 
-Pagos de servicio de transporte, ya sea directa o indirectamente proporcionados a los trabajadores;
+XII. Pagos de servicio de transporte, ya sea directa o indirectamente proporcionados a los trabajadores;
 
-Pagos de primas de seguros para gastos médicos o de vida;
+XIII. Pagos de primas de seguros para gastos médicos o de vida;
 
-Pagos realizados a las personas por los servicios que presten a un prestatario, siempre que dichos servicios se lleven a cabo en las instalaciones o por cuenta de este último, por los que no se deba pagar el Impuesto al Valor Agregado;
+XIV. Pagos realizados a las personas por los servicios que presten a un prestatario, siempre que dichos servicios se lleven a cabo en las instalaciones o por cuenta de este último, por los que no se deba pagar el Impuesto al Valor Agregado;
 
-Pagos en bienes y servicios, incluyendo la casa habitación, además de aquellas en las que se tenga la reserva del derecho de su dominio; y
+XV. Pagos en bienes y servicios, incluyendo la casa habitación, además de aquellas en las que se tenga la reserva del derecho de su dominio; y
 
-Cualquier otra diferente a las señaladas en esta disposición que se entregue a cambio del trabajo personal subordinado, independientemente de la denominación que se le otorgue.
+XVI. Cualquier otra diferente a las señaladas en esta disposición que se entregue a cambio del trabajo personal subordinado, independientemente de la denominación que se le otorgue.
 
 ###### Artículo 7.
 
@@ -172,31 +172,31 @@ Exención del impuesto
 
 No se causará este impuesto por las erogaciones que se realicen por concepto de:
 
-Indemnizaciones por riesgos o enfermedades profesionales;
+I. Indemnizaciones por riesgos o enfermedades profesionales;
 
-Pensiones y jubilaciones en casos de invalidez, vejez, cesantía y muerte;
+II. Pensiones y jubilaciones en casos de invalidez, vejez, cesantía y muerte;
 
-Indemnizaciones y primas de retiro por rescisión o terminación de la relación laboral;
+III. Indemnizaciones y primas de retiro por rescisión o terminación de la relación laboral;
 
-Pagos por gastos funerarios;
+IV. Pagos por gastos funerarios;
 
-Gastos de representación y viáticos erogados por cuenta del patrón, comprobados en los mismos términos que para su deducibilidad exija la Ley del Impuesto Sobre la Renta;
+V. Gastos de representación y viáticos erogados por cuenta del patrón, comprobados en los mismos términos que para su deducibilidad exija la Ley del Impuesto Sobre la Renta;
 
-Aportaciones al Sistema de Ahorro para el Retiro, al Instituto del Fondo Nacional para la Vivienda de los Trabajadores, al Instituto de Seguridad y Servicios Sociales para los Trabajadores del Estado, al Instituto de Seguridad Social del Estado de Guanajuato, al Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas y las cuotas al Instituto Mexicano del Seguro Social a cargo del patrón;
+VI. Aportaciones al Sistema de Ahorro para el Retiro, al Instituto del Fondo Nacional para la Vivienda de los Trabajadores, al Instituto de Seguridad y Servicios Sociales para los Trabajadores del Estado, al Instituto de Seguridad Social del Estado de Guanajuato, al Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas y las cuotas al Instituto Mexicano del Seguro Social a cargo del patrón;
 
-El ahorro, siempre que se integre por un depósito por cantidad igual del trabajador y del patrón;
+VII. El ahorro, siempre que se integre por un depósito por cantidad igual del trabajador y del patrón;
 
-La alimentación y habitación, cuando se otorguen con cargo al salario del trabajador;
+VIII. La alimentación y habitación, cuando se otorguen con cargo al salario del trabajador;
 
-Las prestaciones de servicio de comedor, bono de transporte, uniformes de trabajo o deportivos, festejos de convivios, becas para los trabajadores o sus familias;
+IX. Las prestaciones de servicio de comedor, bono de transporte, uniformes de trabajo o deportivos, festejos de convivios, becas para los trabajadores o sus familias;
 
-Primas de seguros por gastos médicos o de vida;
+X. Primas de seguros por gastos médicos o de vida;
 
 *REFORMADA, P.O. 24 DE DICIEMBRE DE 2020*
 
-Los pagos de despensa ya sea en dinero, especie o vales, cuando su monto no rebase el 40 por ciento del valor diario de la Unidad de Medida y Actualización; y
+XI. Los pagos de despensa ya sea en dinero, especie o vales, cuando su monto no rebase el 40 por ciento del valor diario de la Unidad de Medida y Actualización; y
 
-Las cantidades otorgadas por el patrón para fines sociales o sindicales.
+XII. Las cantidades otorgadas por el patrón para fines sociales o sindicales.
 
 Para que los conceptos mencionados en las fracciones anteriores se excluyan de la base para el cálculo de este impuesto, deberán estar debidamente registrados en la contabilidad del patrón.
 
@@ -238,17 +238,17 @@ Obligaciones de los contribuyentes
 
 Los contribuyentes a que se refiere este Capítulo tendrán las obligaciones siguientes:
 
-Inscribirse en el Registro Estatal de Contribuyentes, dentro de los diez días hábiles siguientes a la fecha de inicio de sus operaciones, ante la autoridad fiscal que corresponda a su domicilio, mediante aviso que será presentado en las formas autorizadas que para el efecto autorice y dé a conocer el SATEG, a través de disposiciones de carácter general;
+I. Inscribirse en el Registro Estatal de Contribuyentes, dentro de los diez días hábiles siguientes a la fecha de inicio de sus operaciones, ante la autoridad fiscal que corresponda a su domicilio, mediante aviso que será presentado en las formas autorizadas que para el efecto autorice y dé a conocer el SATEG, a través de disposiciones de carácter general;
 
 El aviso a que se refiere esta fracción deberá ser presentado por cada local, establecimiento, agencia o sucursal que se ubique dentro del territorio del estado;
 
-Llevar los libros, registros, documentación que establezcan las leyes fiscales del Estado y sistemas de contabilidad, de conformidad con el Código;
+II. Llevar los libros, registros, documentación que establezcan las leyes fiscales del Estado y sistemas de contabilidad, de conformidad con el Código;
 
-Presentar declaraciones;
+III. Presentar declaraciones;
 
-Presentar a más tardar el veintiocho de febrero de cada año, la información sobre las personas a las que les hayan efectuado erogaciones por concepto de remuneraciones y pagos e incluir el registro patronal en términos de la Ley del Seguro Social, mediante las formas y medios que para tal efecto autorice y dé a conocer el SATEG, a través de disposiciones de carácter general; y
+IV. Presentar a más tardar el veintiocho de febrero de cada año, la información sobre las personas a las que les hayan efectuado erogaciones por concepto de remuneraciones y pagos e incluir el registro patronal en términos de la Ley del Seguro Social, mediante las formas y medios que para tal efecto autorice y dé a conocer el SATEG, a través de disposiciones de carácter general; y
 
-Poner a disposición de las autoridades, para los efectos del ejercicio de sus facultades de fiscalización, la información, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto.
+V. Poner a disposición de las autoridades, para los efectos del ejercicio de sus facultades de fiscalización, la información, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto.
 
 ###### Artículo 13.
 
@@ -256,21 +256,21 @@ Estimaciones
 
 El SATEG podrá estimar las erogaciones de los sujetos de este impuesto en los siguientes casos:
 
-Cuando no presenten sus declaraciones, no lleven los libros, registros, documentación que establezcan las leyes fiscales del Estado y sistemas de la contabilidad a que legalmente están obligados;
+I. Cuando no presenten sus declaraciones, no lleven los libros, registros, documentación que establezcan las leyes fiscales del Estado y sistemas de la contabilidad a que legalmente están obligados;
 
-Cuando por cualquier información que obre en poder de la autoridad fiscal se ponga de manifiesto que se han efectuado erogaciones gravadas que exceden del tres por ciento de las declaradas por el causante; y
+II. Cuando por cualquier información que obre en poder de la autoridad fiscal se ponga de manifiesto que se han efectuado erogaciones gravadas que exceden del tres por ciento de las declaradas por el causante; y
 
-También se podrán estimar las erogaciones a cargo de los responsables solidarios, cuando se actualice el supuesto del último párrafo del artículo 7 de esta Ley, siempre que el contribuyente no cumpla con las obligaciones a que se refiere este Capítulo.
+III. También se podrán estimar las erogaciones a cargo de los responsables solidarios, cuando se actualice el supuesto del último párrafo del artículo 7 de esta Ley, siempre que el contribuyente no cumpla con las obligaciones a que se refiere este Capítulo.
 
 Para practicar las estimaciones a que se refiere este artículo, se tendrán en cuenta:
 
-Las erogaciones realizadas, declaradas en los últimos doce meses;
+a) Las erogaciones realizadas, declaradas en los últimos doce meses;
 
-Las manifestaciones presentadas por concepto de Impuesto Sobre la Renta e Impuesto Sobre Productos del Trabajo en los últimos doce meses;
+b) Las manifestaciones presentadas por concepto de Impuesto Sobre la Renta e Impuesto Sobre Productos del Trabajo en los últimos doce meses;
 
-Las actividades realizadas por el causante y otros datos que puedan utilizarse, obtenidos a través de las facultades de comprobación de la autoridad fiscal; y
+c) Las actividades realizadas por el causante y otros datos que puedan utilizarse, obtenidos a través de las facultades de comprobación de la autoridad fiscal; y
 
-Los importes erogados para remunerar los trabajos sometidos al régimen de subcontratación dispuesto en la Ley Federal del Trabajo.
+d) Los importes erogados para remunerar los trabajos sometidos al régimen de subcontratación dispuesto en la Ley Federal del Trabajo.
 
 ###### Artículo 14.
 
@@ -280,9 +280,9 @@ Los empleadores que participen activamente y contraten o reciban la prestación 
 
 Los contribuyentes que realicen erogaciones efectuadas en dinero o en especie, por concepto de remuneraciones al trabajo personal subordinado a personas con discapacidad gozarán de una reducción del cien por ciento del impuesto sobre nóminas determinado a pagar respecto de estos trabajadores, y deberán acompañar a la declaración correspondiente, lo siguiente:
 
-Una manifestación en el sentido de que tiene establecida una relación de trabajo con personas con discapacidad, expresando el nombre de cada una de ellas y las condiciones de dicha relación; además, la empresa deberá llevar un registro especial y por separado en el que se consigne el monto de las erogaciones respecto de las cuales no se pagará el Impuesto Sobre Nóminas y los conceptos por los que se efectuaron tales erogaciones; y
+I. Una manifestación en el sentido de que tiene establecida una relación de trabajo con personas con discapacidad, expresando el nombre de cada una de ellas y las condiciones de dicha relación; además, la empresa deberá llevar un registro especial y por separado en el que se consigne el monto de las erogaciones respecto de las cuales no se pagará el Impuesto Sobre Nóminas y los conceptos por los que se efectuaron tales erogaciones; y
 
-Certificación de discapacidad emitida por la autoridad competente, en los términos que señale la Ley de Salud del Estado de Guanajuato, del personal contratado, incluyendo las congénitas o de nacimiento, expedido por la autoridad competente.
+II. Certificación de discapacidad emitida por la autoridad competente, en los términos que señale la Ley de Salud del Estado de Guanajuato, del personal contratado, incluyendo las congénitas o de nacimiento, expedido por la autoridad competente.
 
 ###### Artículo 15.
 
@@ -290,27 +290,27 @@ Determinación presuntiva
 
 Para efectuar la determinación presuntiva, las autoridades fiscales calcularán la base del impuesto del mes del que se trate indistintamente considerando lo siguiente:
 
-La información proveniente de las cédulas de determinación de cuotas obrero patronales presentadas ante el Instituto Mexicano del Seguro Social con motivo del pago de dichas cuotas correspondientes al período sujeto a revisión por el SATEG;
+I. La información proveniente de las cédulas de determinación de cuotas obrero patronales presentadas ante el Instituto Mexicano del Seguro Social con motivo del pago de dichas cuotas correspondientes al período sujeto a revisión por el SATEG;
 
-La base determinada para el pago del Impuesto Sobre Nóminas manifestada en las declaraciones presentadas ante la autoridad fiscal con motivo del pago de dicho impuesto correspondientes a los últimos cinco años;
+II. La base determinada para el pago del Impuesto Sobre Nóminas manifestada en las declaraciones presentadas ante la autoridad fiscal con motivo del pago de dicho impuesto correspondientes a los últimos cinco años;
 
-La información contenida en los dictámenes que para efectos fiscales hubieren presentado los contribuyentes conforme a las disposiciones fiscales federales;
+III. La información contenida en los dictámenes que para efectos fiscales hubieren presentado los contribuyentes conforme a las disposiciones fiscales federales;
 
-Los hechos que conozcan las autoridades fiscales con motivo del ejercicio de sus facultades de comprobación previstas en el Código, o bien que consten en los expedientes o documentos que lleven o tengan en su poder, así como aquellos proporcionados por otras autoridades del nivel federal, estatal o municipal;
+IV. Los hechos que conozcan las autoridades fiscales con motivo del ejercicio de sus facultades de comprobación previstas en el Código, o bien que consten en los expedientes o documentos que lleven o tengan en su poder, así como aquellos proporcionados por otras autoridades del nivel federal, estatal o municipal;
 
-Las actividades realizadas por el contribuyente y otros datos que puedan utilizarse, obtenidos a través de las facultades de comprobación del SATEG;
+V. Las actividades realizadas por el contribuyente y otros datos que puedan utilizarse, obtenidos a través de las facultades de comprobación del SATEG;
 
-La información contenida en los Comprobantes Fiscales Digitales por Internet para efecto de nómina emitidos por el contribuyente;
+VI. La información contenida en los Comprobantes Fiscales Digitales por Internet para efecto de nómina emitidos por el contribuyente;
 
-Los contratos y Comprobantes Fiscales Digitales por Internet generados por la subcontratación por prestación de servicios de personal;
+VII. Los contratos y Comprobantes Fiscales Digitales por Internet generados por la subcontratación por prestación de servicios de personal;
 
-Los datos contenidos en las declaraciones de cualquier otra contribución federal o estatal sea del mismo periodo o de cualquier otro;
+VIII. Los datos contenidos en las declaraciones de cualquier otra contribución federal o estatal sea del mismo periodo o de cualquier otro;
 
-Cualquier información proveniente de autoridades federales, estatales o municipales;
+IX. Cualquier información proveniente de autoridades federales, estatales o municipales;
 
-La información obtenida por las autoridades fiscales a través de recorridos, visitas o censos, realizados en los establecimientos del contribuyente; y
+X. La información obtenida por las autoridades fiscales a través de recorridos, visitas o censos, realizados en los establecimientos del contribuyente; y
 
-Así como cualquier otra información que se obtenga por el SATEG que sirva para la determinación de este impuesto, que no esté contenida en las fracciones anteriores.
+XI. Así como cualquier otra información que se obtenga por el SATEG que sirva para la determinación de este impuesto, que no esté contenida en las fracciones anteriores.
 
 ###### Artículo 16.
 
@@ -320,9 +320,9 @@ El procedimiento para determinar presuntivamente el Impuesto Sobre Nóminas a pa
 
 *REFORMADA, P.O. 24 DE DICIEMBRE DE 2020*
 
-La base determinada conforme al artículo anterior se multiplicará por la tasa prevista en el artículo 10 de la presente Ley, para el periodo o periodos calculados; y
+I. La base determinada conforme al artículo anterior se multiplicará por la tasa prevista en el artículo 10 de la presente Ley, para el periodo o periodos calculados; y
 
-En caso de que el contribuyente hubiere realizado pagos por el periodo o periodos calculados, éstos se restarán al resultado obtenido en la fracción anterior.
+II. En caso de que el contribuyente hubiere realizado pagos por el periodo o periodos calculados, éstos se restarán al resultado obtenido en la fracción anterior.
 
 ##### Sección II · Régimen Simplificado del Impuesto Sobre Nóminas
 
@@ -336,13 +336,13 @@ Las personas que tributen en el Régimen Simplificado de Confianza, previsto en 
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 31 DE DICIEMBRE DE 2021*
 
-El impuesto se determinará por el producto del número total de las personas por las que el contribuyente realizó erogaciones, por el salario mínimo vigente, por treinta días. A dicho resultado se le aplicará la tasa establecida en el artículo 10 de la presente Ley.
+I. El impuesto se determinará por el producto del número total de las personas por las que el contribuyente realizó erogaciones, por el salario mínimo vigente, por treinta días. A dicho resultado se le aplicará la tasa establecida en el artículo 10 de la presente Ley.
 
 Para la determinación de este impuesto, se considerará para el cómputo del número de personas que percibieron erogaciones aquellos que por lo menos hayan laborado treinta días con el sujeto obligado de este impuesto; y
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-Los contribuyentes determinarán y enterarán el impuesto en forma mensual a más tardar el día veintidós del mes siguiente al que corresponda el impuesto, el cual tendrá el carácter de pago definitivo.
+II. Los contribuyentes determinarán y enterarán el impuesto en forma mensual a más tardar el día veintidós del mes siguiente al que corresponda el impuesto, el cual tendrá el carácter de pago definitivo.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2021*
 
@@ -376,21 +376,21 @@ Objeto y sujeto de los impuestos cedulares
 
 Están obligadas al pago de los impuestos cedulares establecidos en esta Ley, las personas físicas que en territorio del Estado de Guanajuato, obtengan ingresos en efectivo, en bienes, en crédito, en servicios o en cualquier otro tipo, por realizar las siguientes actividades:
 
-Por la prestación de servicios profesionales;
+I. Por la prestación de servicios profesionales;
 
-Por el otorgamiento del uso o goce temporal de bienes inmuebles, ubicados en el territorio del Estado;
+II. Por el otorgamiento del uso o goce temporal de bienes inmuebles, ubicados en el territorio del Estado;
 
-Por la realización de actividades empresariales.
+III. Por la realización de actividades empresariales.
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2021)
+a) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2021)
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2021)
+b) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2021)
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2021*
 
 Asimismo, los contribuyentes que realicen las actividades a que hace referencia la presente fracción, por la enajenación de bienes o la prestación de servicios a través de Internet, mediante plataformas tecnológicas, aplicaciones informáticas y similares, enterarán el impuesto que corresponda de acuerdo con lo previsto en los artículos 37-A y 37-B de la presente Ley;
 
-Por la enajenación de bienes inmuebles.
+IV. Por la enajenación de bienes inmuebles.
 
 También están obligadas al pago de estos impuestos, las personas físicas no residentes en el Estado, que realicen las actividades mencionadas.
 
@@ -414,11 +414,11 @@ Procedimiento de discrepancia fiscal
 
 Las personas físicas podrán ser objeto del procedimiento de discrepancia fiscal cuando se compruebe que el monto de las erogaciones en un año calendario sea superior a los ingresos declarados por el contribuyente, o bien a los que le hubiere correspondido declarar para lo cual, las autoridades fiscales procederán como sigue:
 
-Notificarán al contribuyente, el monto de las erogaciones detectadas, la información que se utilizó para conocerlas, el medio por el cual se obtuvo y la discrepancia resultante;
+I. Notificarán al contribuyente, el monto de las erogaciones detectadas, la información que se utilizó para conocerlas, el medio por el cual se obtuvo y la discrepancia resultante;
 
-Notificado el oficio a que se refiere la fracción anterior, el contribuyente contará con un plazo de veinte días para informar por escrito a las autoridades fiscales, contados a partir del día siguiente a la fecha de notificación, el origen o fuente de procedencia de los recursos con que efectuó las erogaciones detectadas y ofrecerá, en su caso, las pruebas que estime idóneas para acreditar que los recursos no constituyen ingresos gravados. Las autoridades fiscales podrán, por una sola vez, requerir información o documentación adicional al contribuyente, la que deberá proporcionar en el término de quince días contados a partir del día siguiente a aquel en que surta efectos la notificación de la solicitud respectiva; y
+II. Notificado el oficio a que se refiere la fracción anterior, el contribuyente contará con un plazo de veinte días para informar por escrito a las autoridades fiscales, contados a partir del día siguiente a la fecha de notificación, el origen o fuente de procedencia de los recursos con que efectuó las erogaciones detectadas y ofrecerá, en su caso, las pruebas que estime idóneas para acreditar que los recursos no constituyen ingresos gravados. Las autoridades fiscales podrán, por una sola vez, requerir información o documentación adicional al contribuyente, la que deberá proporcionar en el término de quince días contados a partir del día siguiente a aquel en que surta efectos la notificación de la solicitud respectiva; y
 
-Acreditada la discrepancia, ésta se presumirá ingreso gravado y se formulará la liquidación respectiva, considerándose como ingresos omitidos el monto de las erogaciones no aclaradas y aplicándose la tarifa prevista en la Ley de Ingresos, al resultado así obtenido.
+III. Acreditada la discrepancia, ésta se presumirá ingreso gravado y se formulará la liquidación respectiva, considerándose como ingresos omitidos el monto de las erogaciones no aclaradas y aplicándose la tarifa prevista en la Ley de Ingresos, al resultado así obtenido.
 
 Para los efectos de este artículo, se consideran erogaciones, los gastos, las adquisiciones de bienes y los depósitos en cuentas bancarias, en inversiones financieras o tarjetas de crédito. No se tomarán en consideración los depósitos que el contribuyente efectúe en cuentas que no sean propias, que califiquen como erogaciones en los términos de este artículo, cuando se demuestre que dicho depósito se hizo como pago de adquisición de bienes o de servicios, como contraprestación para el otorgamiento del uso o goce temporal de bienes o para realizar inversiones financieras, ni los traspasos entre cuentas del contribuyente o a cuentas de su cónyuge, de sus ascendientes o descendientes, en línea recta en primer grado.
 
@@ -514,19 +514,19 @@ Obligaciones de los contribuyentes
 
 Los contribuyentes, personas físicas sujetas al pago del impuesto establecido en esta Sección, además de las obligaciones establecidas en otros artículos de esta Ley y en las demás disposiciones fiscales, tendrán las siguientes:
 
-Inscribirse en el Registro Estatal de Contribuyentes, dentro de los diez días hábiles siguientes a la fecha de inicio de sus operaciones, ante la autoridad fiscal que corresponda a su domicilio, mediante aviso que será presentado en las formas autorizadas.
+I. Inscribirse en el Registro Estatal de Contribuyentes, dentro de los diez días hábiles siguientes a la fecha de inicio de sus operaciones, ante la autoridad fiscal que corresponda a su domicilio, mediante aviso que será presentado en las formas autorizadas.
 
 El aviso a que se refiere esta fracción deberá ser presentado por cada uno de los establecimientos, sucursales, locales, puestos fijos y semifijos en la vía pública de los contribuyentes;
 
-Llevar los libros, registros, documentación que establezcan las leyes fiscales del Estado y sistemas de contabilidad, de conformidad con el Código;
+II. Llevar los libros, registros, documentación que establezcan las leyes fiscales del Estado y sistemas de contabilidad, de conformidad con el Código;
 
-Expedir y conservar comprobantes que acrediten los ingresos que perciban, mismos que deberán reunir los requisitos establecidos en la legislación fiscal aplicable;
+III. Expedir y conservar comprobantes que acrediten los ingresos que perciban, mismos que deberán reunir los requisitos establecidos en la legislación fiscal aplicable;
 
-Cuando la contraprestación que ampare el comprobante se cobre en una sola exhibición, en él se deberá indicar el importe total de la operación. Si la contraprestación se cobró en parcialidades, en el comprobante se deberá indicar además el importe de la parcialidad que se cubre en ese momento;
+IV. Cuando la contraprestación que ampare el comprobante se cobre en una sola exhibición, en él se deberá indicar el importe total de la operación. Si la contraprestación se cobró en parcialidades, en el comprobante se deberá indicar además el importe de la parcialidad que se cubre en ese momento;
 
-Presentar declaraciones provisionales y anual; y
+V. Presentar declaraciones provisionales y anual; y
 
-Conservar la contabilidad y los comprobantes de los asientos respectivos, así como aquellos necesarios para acreditar que se ha cumplido con las obligaciones fiscales, de conformidad con lo previsto por el Código.
+VI. Conservar la contabilidad y los comprobantes de los asientos respectivos, así como aquellos necesarios para acreditar que se ha cumplido con las obligaciones fiscales, de conformidad con lo previsto por el Código.
 
 ##### Sección III · Impuesto Cedular por el Otorgamiento del Uso o Goce Temporal de Bienes Inmuebles
 
@@ -580,17 +580,17 @@ Obligaciones de los contribuyentes
 
 Los contribuyentes que obtengan ingresos de los señalados en esta Sección, además de efectuar los pagos de este impuesto, tendrán las siguientes obligaciones:
 
-Inscribirse en el Registro Estatal de Contribuyentes, dentro de los diez días hábiles siguientes a la fecha de inicio de sus operaciones, ante la autoridad fiscal que corresponda a su domicilio, mediante aviso que será presentado en las formas autorizadas;
+I. Inscribirse en el Registro Estatal de Contribuyentes, dentro de los diez días hábiles siguientes a la fecha de inicio de sus operaciones, ante la autoridad fiscal que corresponda a su domicilio, mediante aviso que será presentado en las formas autorizadas;
 
-El aviso a que se refiere esta fracción deberá ser presentado por cada local, establecimiento, agencia o sucursal que se ubique dentro del territorio del Estado;
+II. El aviso a que se refiere esta fracción deberá ser presentado por cada local, establecimiento, agencia o sucursal que se ubique dentro del territorio del Estado;
 
-Llevar los libros, registros, documentación que establezcan las leyes fiscales del Estado y sistemas de contabilidad, de conformidad con el Código;
+III. Llevar los libros, registros, documentación que establezcan las leyes fiscales del Estado y sistemas de contabilidad, de conformidad con el Código;
 
-Expedir comprobantes por las contraprestaciones recibidas, mismos que deberán reunir los requisitos establecidos en el Código;
+IV. Expedir comprobantes por las contraprestaciones recibidas, mismos que deberán reunir los requisitos establecidos en el Código;
 
-Presentar declaraciones provisionales y anual; y
+V. Presentar declaraciones provisionales y anual; y
 
-Conservar la contabilidad y los comprobantes de los asientos respectivos, así como aquellos necesarios para acreditar que se ha cumplido con las obligaciones fiscales, de conformidad con lo previsto por el Código.
+VI. Conservar la contabilidad y los comprobantes de los asientos respectivos, así como aquellos necesarios para acreditar que se ha cumplido con las obligaciones fiscales, de conformidad con lo previsto por el Código.
 
 ##### Sección IV · Impuesto Cedular por Actividades Empresariales
 
@@ -660,15 +660,15 @@ Obligaciones de los Contribuyentes
 
 Los contribuyentes a que se refiere el artículo 32 de la presente Ley, además de las obligaciones establecidas en otros artículos de esta Ley y en las demás disposiciones fiscales, tendrán las siguientes:
 
-Inscribirse en el Registro Estatal de Contribuyentes, dentro de los diez días hábiles siguientes a la fecha de inicio de sus operaciones, ante la autoridad fiscal que corresponda a su domicilio, mediante aviso que será presentado en las formas autorizadas.
+I. Inscribirse en el Registro Estatal de Contribuyentes, dentro de los diez días hábiles siguientes a la fecha de inicio de sus operaciones, ante la autoridad fiscal que corresponda a su domicilio, mediante aviso que será presentado en las formas autorizadas.
 
 El aviso a que se refiere esta fracción deberá ser presentado por cada uno de los establecimientos, sucursales, locales, puestos fijos y semifijos en la vía pública de los contribuyentes que se ubiquen dentro del territorio del Estado; y
 
-Llevar los libros, registros, documentación que establezcan las leyes fiscales del Estado y sistemas de contabilidad, de conformidad con el Código.
+II. Llevar los libros, registros, documentación que establezcan las leyes fiscales del Estado y sistemas de contabilidad, de conformidad con el Código.
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-Presentar sus declaraciones provisionales y anual.
+III. Presentar sus declaraciones provisionales y anual.
 
 *DEROGADO ÚLTIMO PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2021*
 
@@ -684,13 +684,13 @@ El impuesto a que se refiere el párrafo anterior se pagará mediante retención
 
 La retención se deberá efectuar sobre el total de los ingresos que efectivamente perciban las personas físicas por conducto de los citados medios a que se refiere el segundo párrafo de este artículo sin incluir el Impuesto al Valor Agregado. Esta retención tendrá el carácter de pago provisional. Al monto total de los ingresos mencionados se le aplicará las tasas de retención de conformidad con lo siguiente:
 
-Tratándose de prestación de servicios de transporte terrestre de pasajeros y de entrega de bienes la retención se hará por el 2.1 por ciento;
+I. Tratándose de prestación de servicios de transporte terrestre de pasajeros y de entrega de bienes la retención se hará por el 2.1 por ciento;
 
-Tratándose de prestación de servicios de hospedaje la retención se hará por el 4 por ciento; y
+II. Tratándose de prestación de servicios de hospedaje la retención se hará por el 4 por ciento; y
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Tratándose de enajenación de bienes y prestación de servicios la retención se hará por el 2.5 por ciento.
+III. Tratándose de enajenación de bienes y prestación de servicios la retención se hará por el 2.5 por ciento.
 
 Los contribuyentes que únicamente obtengan ingresos establecidos en el primer párrafo de este artículo y en el ejercicio inmediato anterior no hayan excedido de \$300,000.00 de ingresos, podrán considerar la retención efectuada en términos del párrafo segundo de este artículo como pago definitivo.
 
@@ -702,35 +702,35 @@ Obligaciones de los retenedores
 
 Las personas morales residentes en México o residentes en el extranjero con o sin establecimiento permanente en el estado, así como las entidades o figuras jurídicas extranjeras a que se refiere el artículo 37-A, segundo párrafo de esta Ley, tendrán las siguientes obligaciones:
 
-En el caso de residentes en el extranjero sin establecimiento permanente en el estado y de entidades o figuras jurídicas extranjeras, deberán cumplir con la obligación prevista en los siguientes incisos:
+I. En el caso de residentes en el extranjero sin establecimiento permanente en el estado y de entidades o figuras jurídicas extranjeras, deberán cumplir con la obligación prevista en los siguientes incisos:
 
-Inscribirse en el Registro Estatal de Contribuyentes ante el SATEG. La inscripción en el registro se realizará dentro de los treinta días naturales siguientes contados a partir de la fecha en que se proporcionen por primera vez los servicios digitales a un receptor ubicado en territorio del estado;
+a) Inscribirse en el Registro Estatal de Contribuyentes ante el SATEG. La inscripción en el registro se realizará dentro de los treinta días naturales siguientes contados a partir de la fecha en que se proporcionen por primera vez los servicios digitales a un receptor ubicado en territorio del estado;
 
-Designar ante el SATEG cuando se lleve a cabo la inscripción en el registro a que se refiere el inciso a, un representante legal y proporcionar un domicilio en territorio del estado para efectos de notificación y vigilancia del cumplimiento de las obligaciones fiscales;
+b) Designar ante el SATEG cuando se lleve a cabo la inscripción en el registro a que se refiere el inciso a, un representante legal y proporcionar un domicilio en territorio del estado para efectos de notificación y vigilancia del cumplimiento de las obligaciones fiscales;
 
-Tramitar su firma electrónica certificada, conforme a lo dispuesto por el artículo 35, octavo párrafo, del Código; y
+c) Tramitar su firma electrónica certificada, conforme a lo dispuesto por el artículo 35, octavo párrafo, del Código; y
 
-Enterar la retención mediante declaración electrónica a más tardar el día veintidós del mes siguiente a aquél en el que se hubiese efectuado.
+d) Enterar la retención mediante declaración electrónica a más tardar el día veintidós del mes siguiente a aquél en el que se hubiese efectuado.
 
-Proporcionar comprobantes fiscales a las personas físicas a las que se les hubiera efectuado la retención a que se refiere el artículo 37-A de esta Ley, en los que conste el monto del pago y el impuesto retenido, a más tardar dentro de los cinco días siguientes al mes en que se efectúe la retención, los cuales deberán estar acompañados de la información que señale el SATEG mediante disposiciones de carácter general.
+II. Proporcionar comprobantes fiscales a las personas físicas a las que se les hubiera efectuado la retención a que se refiere el artículo 37-A de esta Ley, en los que conste el monto del pago y el impuesto retenido, a más tardar dentro de los cinco días siguientes al mes en que se efectúe la retención, los cuales deberán estar acompañados de la información que señale el SATEG mediante disposiciones de carácter general.
 
-Proporcionar al SATEG la información, que se lista a continuación, de sus prestadores de servicios, en cuyas operaciones hayan actuado como intermediarios, aun cuando no hayan efectuado el cobro de la contraprestación:
+III. Proporcionar al SATEG la información, que se lista a continuación, de sus prestadores de servicios, en cuyas operaciones hayan actuado como intermediarios, aun cuando no hayan efectuado el cobro de la contraprestación:
 
-Nombre completo;
+a) Nombre completo;
 
-Clave en el Registro Estatal de Contribuyentes;
+b) Clave en el Registro Estatal de Contribuyentes;
 
-Clave única de registro de población;
+c) Clave única de registro de población;
 
-Domicilio fiscal;
+d) Domicilio fiscal;
 
-Institución financiera y clave interbancaria estandarizada en la cual se reciben los depósitos de los pagos; y
+e) Institución financiera y clave interbancaria estandarizada en la cual se reciben los depósitos de los pagos; y
 
-Monto de las operaciones celebradas con su intermediación durante el período de que se trate por cada prestador de servicios.
+f) Monto de las operaciones celebradas con su intermediación durante el período de que se trate por cada prestador de servicios.
 
-La información deberá presentarse mensualmente a más tardar el día diez del mes siguiente al que se trate; y
+IV. La información deberá presentarse mensualmente a más tardar el día diez del mes siguiente al que se trate; y
 
-Conservar como parte de su contabilidad la documentación que demuestre que efectuaron la retención y entero del impuesto cedular correspondiente.
+V. Conservar como parte de su contabilidad la documentación que demuestre que efectuaron la retención y entero del impuesto cedular correspondiente.
 
 Las obligaciones establecidas en las fracciones III, IV y V de este artículo, deberán cumplirse de conformidad con las disposiciones de carácter general que para tal efecto emita el SATEG.
 
@@ -760,11 +760,11 @@ Determinación del impuesto
 
 Los contribuyentes a que se refiere el artículo anterior calcularán y pagarán el impuesto en forma mensual a más tardar el día veintidós del mes inmediato posterior a aquél al que corresponda el pago, para lo cual podrán optar por alguno de los siguientes esquemas:
 
-Determinar los pagos mensuales, considerando el total de los ingresos del mes de que se trate, que perciban por las actividades a que se refiere el primer párrafo del artículo 37-C de la presente Ley, efectivamente cobrados, sin incluir el Impuesto al Valor Agregado del periodo de que se trate, disminuyendo las deducciones correspondientes al mismo periodo y, en su caso, las pérdidas fiscales correspondientes a ejercicios anteriores que no se hubieran disminuido, generadas para este mismo régimen, hasta por el monto de la diferencia entre los ingresos y deducciones. Al resultado que se obtenga se le aplicará la tasa del 5 por ciento, acreditándose el impuesto que le hubieren retenido durante el periodo.
+I. Determinar los pagos mensuales, considerando el total de los ingresos del mes de que se trate, que perciban por las actividades a que se refiere el primer párrafo del artículo 37-C de la presente Ley, efectivamente cobrados, sin incluir el Impuesto al Valor Agregado del periodo de que se trate, disminuyendo las deducciones correspondientes al mismo periodo y, en su caso, las pérdidas fiscales correspondientes a ejercicios anteriores que no se hubieran disminuido, generadas para este mismo régimen, hasta por el monto de la diferencia entre los ingresos y deducciones. Al resultado que se obtenga se le aplicará la tasa del 5 por ciento, acreditándose el impuesto que le hubieren retenido durante el periodo.
 
 Para efectos del párrafo anterior, se deberán aplicar las deducciones autorizadas conforme a los ingresos que perciban por las actividades que desarrollen, previstas en el Título IV, Capítulo II, Secciones I, III y X de la Ley del Impuesto sobre la Renta.
 
-Determinar los pagos mensuales considerando el total de los ingresos del mes de que se trate, que perciban por las actividades a que se refiere el primer párrafo del artículo 37-C de la presente Ley, efectivamente cobrados, sin incluir el Impuesto al Valor Agregado, aplicando la tasa que corresponda de acuerdo con la siguiente tabla:
+II. Determinar los pagos mensuales considerando el total de los ingresos del mes de que se trate, que perciban por las actividades a que se refiere el primer párrafo del artículo 37-C de la presente Ley, efectivamente cobrados, sin incluir el Impuesto al Valor Agregado, aplicando la tasa que corresponda de acuerdo con la siguiente tabla:
 
 Monto de los ingresos efectivamente cobrados sin considerar el
 
@@ -796,9 +796,9 @@ Declaración anual
 
 Los contribuyentes a que se refiere esta Sección están obligados a presentar declaración anual en el mes de abril del año siguiente al que corresponda la declaración, conforme al esquema de determinación del impuesto por el que se haya optado en términos del artículo 37-D, de acuerdo con lo siguiente:
 
-Para aquellos contribuyentes que hayan optado por determinar el impuesto mensual conforme a la fracción I del artículo 37-D de la presente Ley, considerarán el total de los ingresos que perciban en el ejercicio por las actividades a que se refiere el primer párrafo del artículo 37-C efectivamente cobrados, sin incluir el Impuesto al Valor Agregado, disminuyendo las deducciones autorizadas correspondientes al mismo periodo y, en su caso, las pérdidas fiscales correspondientes a ejercicios anteriores que no se hubieran disminuido, generadas para este mismo régimen, hasta por el monto de la diferencia entre los ingresos y deducciones, siempre que estas últimas sean menores. Al resultado que se obtenga se le aplicará la tasa del 5 por ciento, acreditando los pagos mensuales efectuados y el impuesto que le hubieran retenido durante el ejercicio.
+I. Para aquellos contribuyentes que hayan optado por determinar el impuesto mensual conforme a la fracción I del artículo 37-D de la presente Ley, considerarán el total de los ingresos que perciban en el ejercicio por las actividades a que se refiere el primer párrafo del artículo 37-C efectivamente cobrados, sin incluir el Impuesto al Valor Agregado, disminuyendo las deducciones autorizadas correspondientes al mismo periodo y, en su caso, las pérdidas fiscales correspondientes a ejercicios anteriores que no se hubieran disminuido, generadas para este mismo régimen, hasta por el monto de la diferencia entre los ingresos y deducciones, siempre que estas últimas sean menores. Al resultado que se obtenga se le aplicará la tasa del 5 por ciento, acreditando los pagos mensuales efectuados y el impuesto que le hubieran retenido durante el ejercicio.
 
-Para aquellos contribuyentes que hayan optado por determinar el impuesto mensual conforme a la fracción II del artículo 37-D de esta Ley, considerarán el total de los ingresos que perciban por las actividades a que se refiere el primer párrafo del artículo 37-C de esta Ley, efectivamente cobrados en el ejercicio, sin incluir el Impuesto al Valor Agregado, aplicando la tasa que corresponda de acuerdo con la siguiente tabla:
+II. Para aquellos contribuyentes que hayan optado por determinar el impuesto mensual conforme a la fracción II del artículo 37-D de esta Ley, considerarán el total de los ingresos que perciban por las actividades a que se refiere el primer párrafo del artículo 37-C de esta Ley, efectivamente cobrados en el ejercicio, sin incluir el Impuesto al Valor Agregado, aplicando la tasa que corresponda de acuerdo con la siguiente tabla:
 
 Monto de los ingresos efectivamente cobrados sin considerar el
 
@@ -824,17 +824,17 @@ Obligaciones de los contribuyentes
 
 Los contribuyentes sujetos al régimen previsto en esta Sección tendrán las obligaciones siguientes:
 
-Inscribirse en el Registro Estatal de Contribuyentes, dentro de los diez días hábiles siguientes a la fecha de inicio de sus operaciones, ante la autoridad fiscal que corresponda a su domicilio, mediante aviso que será presentado en las formas autorizadas y mantenerlo actualizado;
+I. Inscribirse en el Registro Estatal de Contribuyentes, dentro de los diez días hábiles siguientes a la fecha de inicio de sus operaciones, ante la autoridad fiscal que corresponda a su domicilio, mediante aviso que será presentado en las formas autorizadas y mantenerlo actualizado;
 
-Expedir y conservar comprobantes que acrediten los ingresos que perciban, mismos que deberán reunir los requisitos establecidos en la legislación fiscal aplicable;
+II. Expedir y conservar comprobantes que acrediten los ingresos que perciban, mismos que deberán reunir los requisitos establecidos en la legislación fiscal aplicable;
 
-Obtener y conservar Comprobantes Fiscales Digitales por Internet que amparen sus gastos e inversiones;
+III. Obtener y conservar Comprobantes Fiscales Digitales por Internet que amparen sus gastos e inversiones;
 
-Expedir y entregar a sus clientes Comprobantes Fiscales Digitales por Internet por las operaciones que realicen con los mismos;
+IV. Expedir y entregar a sus clientes Comprobantes Fiscales Digitales por Internet por las operaciones que realicen con los mismos;
 
-Expedir y conservar comprobantes globales por las operaciones realizadas con el público en general en el supuesto de que los adquirentes de los bienes, de los servicios o del uso o goce temporal de bienes, no soliciten el Comprobante Fiscal Digital por Internet; y
+V. Expedir y conservar comprobantes globales por las operaciones realizadas con el público en general en el supuesto de que los adquirentes de los bienes, de los servicios o del uso o goce temporal de bienes, no soliciten el Comprobante Fiscal Digital por Internet; y
 
-Presentar declaraciones mensuales y anual.
+VI. Presentar declaraciones mensuales y anual.
 
 ###### Artículo 37-G.
 
@@ -876,27 +876,27 @@ Ingresos por enajenación de bienes inmuebles
 
 Se consideran ingresos por enajenación de bienes inmuebles, conforme lo establecido en el Código:
 
-Toda transmisión de propiedad, aún en la que el enajenante se reserve el dominio del bien enajenado;
+I. Toda transmisión de propiedad, aún en la que el enajenante se reserve el dominio del bien enajenado;
 
-Las adjudicaciones, aún cuando se realicen a favor del acreedor;
+II. Las adjudicaciones, aún cuando se realicen a favor del acreedor;
 
-La aportación a una sociedad o asociación;
+III. La aportación a una sociedad o asociación;
 
-La que se realiza mediante el arrendamiento financiero; y
+IV. La que se realiza mediante el arrendamiento financiero; y
 
-La que se realiza a través del fideicomiso, en los siguientes casos:
+V. La que se realiza a través del fideicomiso, en los siguientes casos:
 
-En el acto en el que el fideicomitente designe o se obliga a designar fideicomisario diverso de él y siempre que no tenga derecho a readquirir del fiduciario los bienes; y
+a) En el acto en el que el fideicomitente designe o se obliga a designar fideicomisario diverso de él y siempre que no tenga derecho a readquirir del fiduciario los bienes; y
 
-En el acto en el que el fideicomitente pierda el derecho a readquirir los bienes del fiduciario, si se hubiera reservado tal derecho.
+b) En el acto en el que el fideicomitente pierda el derecho a readquirir los bienes del fiduciario, si se hubiera reservado tal derecho.
 
-La cesión de los derechos que se tengan sobre los bienes afectos al fideicomiso, en cualquiera de los siguientes momentos:
+VI. La cesión de los derechos que se tengan sobre los bienes afectos al fideicomiso, en cualquiera de los siguientes momentos:
 
-En el acto en el que el fideicomisario designado ceda sus derechos o dé instrucciones al fiduciario para que transmita la propiedad de los bienes a un tercero. En estos casos se considerará que el fideicomisario adquiere los bienes en el acto de su designación y que los enajena en el momento de ceder sus derechos o de dar dichas instrucciones; y
+a) En el acto en el que el fideicomisario designado ceda sus derechos o dé instrucciones al fiduciario para que transmita la propiedad de los bienes a un tercero. En estos casos se considerará que el fideicomisario adquiere los bienes en el acto de su designación y que los enajena en el momento de ceder sus derechos o de dar dichas instrucciones; y
 
-En el acto en el que el fideicomitente ceda sus derechos si entre estos se incluye la transmisión de los bienes a su favor.
+b) En el acto en el que el fideicomitente ceda sus derechos si entre estos se incluye la transmisión de los bienes a su favor.
 
-La transmisión de dominio de un bien inmueble tangible o del derecho para adquirirlo que se efectúe a través de enajenación de títulos de crédito, o de la cesión de derechos que los representen. Lo dispuesto en esta fracción no es aplicable a las acciones o partes sociales.
+VII. La transmisión de dominio de un bien inmueble tangible o del derecho para adquirirlo que se efectúe a través de enajenación de títulos de crédito, o de la cesión de derechos que los representen. Lo dispuesto en esta fracción no es aplicable a las acciones o partes sociales.
 
 *REFORMADO, P.O. 24 DE DICIEMBRE DE 2020*
 
@@ -1024,11 +1024,11 @@ Objeto del Impuesto
 
 Son objeto de este impuesto:
 
-Las erogaciones que realicen las personas físicas o morales dentro del territorio del Estado que les permitan participar en juegos y sorteos con apuestas.
+I. Las erogaciones que realicen las personas físicas o morales dentro del territorio del Estado que les permitan participar en juegos y sorteos con apuestas.
 
 Se incluyen como erogaciones aquellas que le permitan participar en juegos y sorteos con apuestas, las cantidades propias o aquellas obtenidas del premio, que entreguen a los operadores de los establecimientos por concepto de acceso y utilización de máquinas o instalaciones o cualquier medio en el que se realicen los juegos y sorteos con apuestas, cualquiera que sea el nombre con el que se les designe; y
 
-Los premios que obtengan las personas físicas o morales dentro del territorio del Estado derivados de la celebración de juegos y sorteos con apuestas, independientemente del lugar o medio donde se celebren.
+II. Los premios que obtengan las personas físicas o morales dentro del territorio del Estado derivados de la celebración de juegos y sorteos con apuestas, independientemente del lugar o medio donde se celebren.
 
 Para los efectos del presente artículo, se incluyen dentro de los juegos y sorteos con apuestas independientemente del nombre con el que se les designe, aquellos en los que el premio se pueda obtener por la destreza del participante en el uso de máquinas, que en su desarrollo utilicen imágenes visuales electrónicas como números, cartas, símbolos, figuras u otras similares, independientemente de que en alguna etapa de su desarrollo intervenga directa o indirectamente el azar.
 
@@ -1048,21 +1048,21 @@ Sujetos obligados
 
 Son sujetos de este impuesto:
 
-Las personas físicas o morales que realicen erogaciones dentro del territorio del Estado que les permitan participar en juegos y sorteos con apuestas; y
+I. Las personas físicas o morales que realicen erogaciones dentro del territorio del Estado que les permitan participar en juegos y sorteos con apuestas; y
 
-Las personas físicas o morales que obtengan ingresos por premios dentro del territorio del estado derivados de la celebración de juegos y sorteos con apuestas, independientemente del lugar o medio donde se celebren.
+II. Las personas físicas o morales que obtengan ingresos por premios dentro del territorio del estado derivados de la celebración de juegos y sorteos con apuestas, independientemente del lugar o medio donde se celebren.
 
 Para efectos de este impuesto, se entenderá como operador de los establecimientos, la persona física o moral que reciba las erogaciones de los sujetos obligados.
 
 Son responsables solidarios del impuesto, en adición al operador del establecimiento en el que se realicen los juegos y sorteos con apuestas o en los que se instalen máquinas de juegos, cualquiera de las siguientes personas físicas o morales, cuando no sean ellas quienes reciban los pagos del contribuyente:
 
-Las que organicen, administren, exploten o patrocinen los juegos o sorteos referidos en el objeto del impuesto;
+a) Las que organicen, administren, exploten o patrocinen los juegos o sorteos referidos en el objeto del impuesto;
 
-Las personas arrendatarias o legítimas poseedoras de los establecimientos en los que se realicen los juegos o sorteos objeto del impuesto;
+b) Las personas arrendatarias o legítimas poseedoras de los establecimientos en los que se realicen los juegos o sorteos objeto del impuesto;
 
-Las que reciban cantidades a fin de permitir a terceros la participación en los juegos y sorteos objeto del impuesto; y
+c) Las que reciban cantidades a fin de permitir a terceros la participación en los juegos y sorteos objeto del impuesto; y
 
-Las personas arrendatarias o legítimas poseedoras de las máquinas de juegos objeto del impuesto.
+d) Las personas arrendatarias o legítimas poseedoras de las máquinas de juegos objeto del impuesto.
 
 ###### Artículo 51-C.
 
@@ -1072,11 +1072,11 @@ Base del impuesto
 
 La base del impuesto se constituirá conforme a lo siguiente:
 
-Cuando se trate de las erogaciones, será el monto de aquellas efectuadas por la persona que le permitan participar en juegos y sorteos con apuestas, ya sean pagos en efectivo, en especie o por cualquier otro medio.
+I. Cuando se trate de las erogaciones, será el monto de aquellas efectuadas por la persona que le permitan participar en juegos y sorteos con apuestas, ya sean pagos en efectivo, en especie o por cualquier otro medio.
 
 Las erogaciones referidas en el párrafo anterior incluyen la carga y cualquier recarga adicional que se realice mediante tarjetas, bandas magnéticas, dispositivos electrónicos, fichas, contraseñas, comprobantes o cualquier otro medio que permitan participar en los juegos y sorteos con apuestas a que se refiere el objeto del impuesto, o el uso o acceso a las máquinas a que se refiere el objeto del impuesto, ya sea que dichos medios o dispositivos se usen en la fecha en que se efectúe el pago o en una posterior; y
 
-Cuando se trate de ingresos por premios, se considerará el valor total del permio (sic) correspondiente al de cada boleto, billete o cualquier otro medio electrónico o digital, sin deducción alguna.
+II. Cuando se trate de ingresos por premios, se considerará el valor total del permio (sic) correspondiente al de cada boleto, billete o cualquier otro medio electrónico o digital, sin deducción alguna.
 
 ###### Artículo 51-D.
 
@@ -1086,7 +1086,7 @@ Determinación y entero del impuesto
 
 Este impuesto se determinará de acuerdo con las siguientes tasas:
 
-10 por ciento sobre las erogaciones que realicen las personas físicas o morales dentro del territorio del Estado que les permitan participar en juegos y sorteos con apuestas, ya sean pagos en efectivo, en especie o por cualquier otro medio electrónico o digital.
+I. 10 por ciento sobre las erogaciones que realicen las personas físicas o morales dentro del territorio del Estado que les permitan participar en juegos y sorteos con apuestas, ya sean pagos en efectivo, en especie o por cualquier otro medio electrónico o digital.
 
 El operador del establecimiento en el que se realicen los juegos y sorteos con apuestas o en el que se encuentren instaladas las máquinas de juegos recaudará el impuesto para participar en juegos y sorteos con apuestas, al momento de recibir el pago correspondiente, y deberá enterarlo a la Secretaría mediante declaración, a más tardar el día veintidós del mes calendario siguiente a la fecha de su recaudación o el día hábil siguiente si aquel no lo fuere.
 
@@ -1096,7 +1096,7 @@ El impuesto por erogaciones se causará en el momento en que el sujeto pague al 
 
 Los operadores de los establecimientos en los que se realicen los juegos y sorteos con apuestas o en los que se instalen las máquinas de juegos, en adición a la obligación de recaudar y enterar el impuesto a que se refiere esta fracción, están obligados a expedir comprobantes por cada erogación, en la que conste expresamente y por separado el importe recaudado; y
 
-6 por ciento, sobre el monto de la percepción de premios dentro del territorio del estado derivados de la celebración de juegos y sorteos con apuestas, independientemente del lugar o medio donde se celebren.
+II. 6 por ciento, sobre el monto de la percepción de premios dentro del territorio del estado derivados de la celebración de juegos y sorteos con apuestas, independientemente del lugar o medio donde se celebren.
 
 Para efectos de lo establecido en esta fracción, el impuesto será retenido por las personas que paguen los premios, quienes deberán enterarlo mediante declaración a la Secretaría, a más tardar el día veintidós del mes siguiente al que se realice la retención.
 
@@ -1108,19 +1108,19 @@ Obligaciones de los contribuyentes
 
 Los operadores a que se refiere este Capítulo tendrán las siguientes obligaciones:
 
-Inscribirse en el Registro Estatal de Contribuyentes, ante la autoridad fiscal mediante el aviso correspondiente.
+I. Inscribirse en el Registro Estatal de Contribuyentes, ante la autoridad fiscal mediante el aviso correspondiente.
 
 El aviso a que se refiere esta fracción deberá ser presentado por cada local, establecimiento, agencia o sucursal que se ubique dentro del territorio del Estado;
 
-Presentar declaraciones mensuales definitivas;
+II. Presentar declaraciones mensuales definitivas;
 
-Poner a disposición del SATEG, para los efectos del ejercicio de sus respectivas facultades, la información, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto;
+III. Poner a disposición del SATEG, para los efectos del ejercicio de sus respectivas facultades, la información, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Conservar la información de las personas físicas o morales que realicen las erogaciones a que se refiere este impuesto, y de aquellas que recibieron premios derivados de la participación en juegos y sorteos con apuestas; y
+IV. Conservar la información de las personas físicas o morales que realicen las erogaciones a que se refiere este impuesto, y de aquellas que recibieron premios derivados de la participación en juegos y sorteos con apuestas; y
 
-Llevar la contabilidad, de conformidad con el Código.
+V. Llevar la contabilidad, de conformidad con el Código.
 
 ###### Artículo 51-F.
 
@@ -1130,13 +1130,13 @@ Determinación de presuntiva
 
 El SATEG podrá determinar presuntivamente este impuesto, cuando se presente cualquiera de los siguientes supuestos:
 
-Cuando no se realice el entero de este impuesto;
+I. Cuando no se realice el entero de este impuesto;
 
-Cuando los operadores de los establecimientos no lleven los libros, registros, documentación que establezcan las leyes fiscales del Estado y sistemas de la contabilidad a que legalmente están obligados;
+II. Cuando los operadores de los establecimientos no lleven los libros, registros, documentación que establezcan las leyes fiscales del Estado y sistemas de la contabilidad a que legalmente están obligados;
 
-Cuando los operadores de los establecimientos no registren en su contabilidad las erogaciones recibidas o los premios que entregue a los sujetos obligados, cuando estos se encuentren gravados por este impuesto; o
+III. Cuando los operadores de los establecimientos no registren en su contabilidad las erogaciones recibidas o los premios que entregue a los sujetos obligados, cuando estos se encuentren gravados por este impuesto; o
 
-Cuando los operadores de los establecimientos imposibiliten, por cualquier medio, el conocimiento de las operaciones que realicen, cuando las mismas sean objeto de este impuesto.
+IV. Cuando los operadores de los establecimientos imposibiliten, por cualquier medio, el conocimiento de las operaciones que realicen, cuando las mismas sean objeto de este impuesto.
 
 #### Capítulo Quinto · Impuesto por Servicios de Hospedaje
 
@@ -1146,17 +1146,17 @@ Objeto del impuesto
 
 Es objeto de este impuesto el pago por la prestación de servicios de:
 
-Hospedaje en:
+I. Hospedaje en:
 
-Establecimientos hoteleros, hostales o moteles; y
+a) Establecimientos hoteleros, hostales o moteles; y
 
-Departamentos y casas, total o parcialmente.
+b) Departamentos y casas, total o parcialmente.
 
-Campamentos;
+II. Campamentos;
 
-Paraderos de casas rodantes; y
+III. Paraderos de casas rodantes; y
 
-Tiempo compartido.
+IV. Tiempo compartido.
 
 Se entiende por prestación de servicios de hospedaje, el otorgamiento de albergue o alojamiento a cambio de una contraprestación en dinero o en especie, sea cual fuere la denominación con la que se le designe.
 
@@ -1226,13 +1226,13 @@ Obligaciones de los contribuyentes
 
 Los contribuyentes de este impuesto, además de las obligaciones señaladas en este Capítulo y el Código, tendrán las siguientes:
 
-Inscribirse en el Registro Estatal de Contribuyentes, dentro de los diez días hábiles siguientes a la fecha de inicio de sus operaciones, ante la autoridad fiscal que corresponda a su domicilio, mediante aviso que será presentado en las formas autorizadas.
+I. Inscribirse en el Registro Estatal de Contribuyentes, dentro de los diez días hábiles siguientes a la fecha de inicio de sus operaciones, ante la autoridad fiscal que corresponda a su domicilio, mediante aviso que será presentado en las formas autorizadas.
 
 El aviso a que se refiere esta fracción deberá ser presentado por cada uno de los establecimientos, sucursales, locales, puestos fijos y semifijos en la vía pública de los contribuyentes que se ubique dentro del territorio del Estado;
 
-Presentar las declaraciones mensuales definitivas, así como los avisos, documentos, datos o información que le soliciten las autoridades fiscales dentro de los plazos y en los lugares señalados para tales efectos; y
+II. Presentar las declaraciones mensuales definitivas, así como los avisos, documentos, datos o información que le soliciten las autoridades fiscales dentro de los plazos y en los lugares señalados para tales efectos; y
 
-Llevar los libros, registros, documentación que establezcan las leyes fiscales del estado y sistemas de contabilidad de conformidad con lo establecido para tal efecto en el Código.
+III. Llevar los libros, registros, documentación que establezcan las leyes fiscales del estado y sistemas de contabilidad de conformidad con lo establecido para tal efecto en el Código.
 
 ###### Artículo 58 Bis.
 
@@ -1242,27 +1242,27 @@ Obligaciones de los retenedores
 
 Las personas físicas o morales que tengan el carácter de intermediarias, promotoras o facilitadoras a través de una plataforma tecnológica, de conformidad con el artículo 53 párrafo segundo de esta Ley, tendrán las siguientes obligaciones:
 
-Inscribirse en el Registro Estatal de Contribuyentes, dentro de los diez días hábiles siguientes a la fecha de inicio de sus operaciones, mediante aviso que será presentado en las formas autorizadas.
+I. Inscribirse en el Registro Estatal de Contribuyentes, dentro de los diez días hábiles siguientes a la fecha de inicio de sus operaciones, mediante aviso que será presentado en las formas autorizadas.
 
-Retener y enterar el impuesto a que hace referencia el presente Capítulo, cuando la contraprestación se cubra a través de éstas.
+II. Retener y enterar el impuesto a que hace referencia el presente Capítulo, cuando la contraprestación se cubra a través de éstas.
 
-Presentar declaraciones mensuales incluyendo la totalidad de las operaciones en las que la contraprestación se cubra a través de éstas, por el periodo de que se trate, hasta en tanto no presente el aviso de baja al registro o de suspensión temporal de actividades.
+III. Presentar declaraciones mensuales incluyendo la totalidad de las operaciones en las que la contraprestación se cubra a través de éstas, por el periodo de que se trate, hasta en tanto no presente el aviso de baja al registro o de suspensión temporal de actividades.
 
-Proporcionar al SATEG la información, que se enlista a continuación, de los sujetos obligados del impuesto, en cuyas operaciones hayan actuado como intermediarios, promotores o facilitadores por medio de plataformas tecnológicas, aun cuando no hayan efectuado el cobro de la contraprestación:
+IV. Proporcionar al SATEG la información, que se enlista a continuación, de los sujetos obligados del impuesto, en cuyas operaciones hayan actuado como intermediarios, promotores o facilitadores por medio de plataformas tecnológicas, aun cuando no hayan efectuado el cobro de la contraprestación:
 
-Nombre completo;
+a) Nombre completo;
 
-Clave en el Registro Estatal de Contribuyentes;
+b) Clave en el Registro Estatal de Contribuyentes;
 
-Clave única de registro de población;
+c) Clave única de registro de población;
 
-Domicilio fiscal;
+d) Domicilio fiscal;
 
-Institución financiera y Clave Bancaria Estandarizada (CLABE) en la cual se reciben los depósitos de los pagos; y
+e) Institución financiera y Clave Bancaria Estandarizada (CLABE) en la cual se reciben los depósitos de los pagos; y
 
-Monto de las operaciones celebradas con su gestión durante el período de que se trate por cada sujeto obligado del impuesto.
+f) Monto de las operaciones celebradas con su gestión durante el período de que se trate por cada sujeto obligado del impuesto.
 
-Conservar como parte de su contabilidad la documentación que demuestre que efectuaron la retención y entero del impuesto.
+V. Conservar como parte de su contabilidad la documentación que demuestre que efectuaron la retención y entero del impuesto.
 
 Las obligaciones establecidas en las fracciones III, IV y V de este artículo, deberán cumplirse de conformidad con las disposiciones de carácter general que para tal efecto emita el SATEG.
 
@@ -1272,11 +1272,11 @@ Estimación presuntiva
 
 Las autoridades fiscales podrán estimar presuntivamente la causación y el pago de este impuesto, además de los casos previstos en el Código, cuando los contribuyentes:
 
-No registren en su contabilidad las contraprestaciones recibidas o los servicios prestados, cuando estos se encuentren gravados por este impuesto;
+I. No registren en su contabilidad las contraprestaciones recibidas o los servicios prestados, cuando estos se encuentren gravados por este impuesto;
 
-No proporcionen a las autoridades fiscales la información, contabilidad, comprobantes, registros o en general no atiendan cualquier otra solicitud relacionada con este impuesto, en los plazos y en los lugares requeridos para ello; o
+II. No proporcionen a las autoridades fiscales la información, contabilidad, comprobantes, registros o en general no atiendan cualquier otra solicitud relacionada con este impuesto, en los plazos y en los lugares requeridos para ello; o
 
-Imposibiliten, por cualquier medio, el conocimiento de las operaciones que realicen, cuando las mismas sean objeto de este impuesto.
+III. Imposibiliten, por cualquier medio, el conocimiento de las operaciones que realicen, cuando las mismas sean objeto de este impuesto.
 
 ###### Artículo 60.
 
@@ -1292,11 +1292,11 @@ El total de los ingresos obtenidos de la recaudación de este impuesto, se desti
 
 La Secretaría, asignará a la dependencia correspondiente los ingresos a que hace referencia el párrafo anterior, dentro de los treinta días siguientes al mes en que se deba pagar este impuesto.
 
-(DEROGADA, P.O. 27 DE DICIEMBRE DE 2024)
+I. (DEROGADA, P.O. 27 DE DICIEMBRE DE 2024)
 
-(DEROGADA, P.O. 27 DE DICIEMBRE DE 2024)
+II. (DEROGADA, P.O. 27 DE DICIEMBRE DE 2024)
 
-(DEROGADA, P.O. 27 DE DICIEMBRE DE 2024)
+III. (DEROGADA, P.O. 27 DE DICIEMBRE DE 2024)
 
 *DEROGADO PENÚLTIMO PÁRRAFO, P.O. 27 DE DICIEMBRE DE 2024*
 
@@ -1332,25 +1332,25 @@ Consideraciones conceptuales para la aplicación del impuesto
 
 Para los efectos de este Capítulo, se considera como:
 
-Año modelo: Periodo comprendido entre el inicio de la producción de determinado tipo de vehículo y el treinta y uno de diciembre del año calendario con el que el fabricante designe el modelo en cuestión. Se presume, salvo prueba en contrario, que el año modelo coincide con el año calendario en que un vehículo sea nuevo;
+I. Año modelo: Periodo comprendido entre el inicio de la producción de determinado tipo de vehículo y el treinta y uno de diciembre del año calendario con el que el fabricante designe el modelo en cuestión. Se presume, salvo prueba en contrario, que el año modelo coincide con el año calendario en que un vehículo sea nuevo;
 
-Carrocería básica: Conjunto de piezas metálicas o de plástico que configuran externamente a un vehículo y de la que derivan los diversos modelos;
+II. Carrocería básica: Conjunto de piezas metálicas o de plástico que configuran externamente a un vehículo y de la que derivan los diversos modelos;
 
-Comerciantes en el ramo de vehículos: Personas físicas y morales cuya actividad sea la venta de vehículos nuevos o usados, pudiendo también realizar la importación de los mismos;
+III. Comerciantes en el ramo de vehículos: Personas físicas y morales cuya actividad sea la venta de vehículos nuevos o usados, pudiendo también realizar la importación de los mismos;
 
-Modelo: Todas las versiones de la carrocería básica con dos, tres, cuatro o cinco puertas que se deriven de una misma línea;
+IV. Modelo: Todas las versiones de la carrocería básica con dos, tres, cuatro o cinco puertas que se deriven de una misma línea;
 
-Versión: Cada una de las distintas presentaciones comerciales que tiene un modelo;
+V. Versión: Cada una de las distintas presentaciones comerciales que tiene un modelo;
 
-Valor total del vehículo: Precio de enajenación del fabricante, ensamblador, distribuidor autorizado, importador, empresa o comerciante en el ramo de vehículos, según sea el caso, al consumidor, incluyendo el equipo que provenga de fábrica o el que el enajenante le adicione a solicitud del consumidor, incluyendo las contribuciones, a excepción del impuesto al valor agregado desglosado en el comprobante.
+VI. Valor total del vehículo: Precio de enajenación del fabricante, ensamblador, distribuidor autorizado, importador, empresa o comerciante en el ramo de vehículos, según sea el caso, al consumidor, incluyendo el equipo que provenga de fábrica o el que el enajenante le adicione a solicitud del consumidor, incluyendo las contribuciones, a excepción del impuesto al valor agregado desglosado en el comprobante.
 
 En el valor total del vehículo a que hace referencia el párrafo anterior, no se incluirán los descuentos y bonificaciones, así como los intereses derivados de créditos otorgados para la adquisición del mismo. En aquellos casos en que no se cuente con documentos que permitan conocer el valor total del vehículo, el SATEG podrá presumir que coincide con la de otro vehículo del mismo modelo y año que se encuentre registrado en el Padrón Vehicular Estatal. Cuando no exista otro vehículo del mismo modelo y año registrado en el Padrón Vehicular Estatal, el SATEG podrá emitir un avalúo para los efectos de este impuesto.
 
 Cuando se desconozca la fecha de adquisición de un vehículo, se presumirá que corresponde al primer día de enero del año modelo del mismo;
 
-Vehículos: Automotores que refiere la Ley de Movilidad del Estado de Guanajuato y sus Municipios; y
+VII. Vehículos: Automotores que refiere la Ley de Movilidad del Estado de Guanajuato y sus Municipios; y
 
-Vehículo nuevo: El que se enajena o sobre el que se otorgue el uso o goce temporal por primera vez al consumidor por el fabricante, ensamblador, distribuidor o comerciantes en el ramo de vehículos.
+VIII. Vehículo nuevo: El que se enajena o sobre el que se otorgue el uso o goce temporal por primera vez al consumidor por el fabricante, ensamblador, distribuidor o comerciantes en el ramo de vehículos.
 
 ###### Artículo 64.
 
@@ -1358,11 +1358,11 @@ Responsabilidad solidaria
 
 Son responsables solidarios del pago del impuesto sobre tenencia o uso de vehículos, además de los supuestos previstos en el Código:
 
-Quienes por cualquier título adquieran la propiedad, tenencia o uso del vehículo, por el adeudo del impuesto previsto en este Capítulo, que en su caso existiera;
+I. Quienes por cualquier título adquieran la propiedad, tenencia o uso del vehículo, por el adeudo del impuesto previsto en este Capítulo, que en su caso existiera;
 
-Quienes reciban vehículos en consignación o comisión, para su enajenación, por el adeudo del impuesto previsto en este Capítulo, que en su caso existiera; y
+II. Quienes reciban vehículos en consignación o comisión, para su enajenación, por el adeudo del impuesto previsto en este Capítulo, que en su caso existiera; y
 
-Los arrendatarios en contratos de arrendamiento puro o arrendamiento financiero cuando el vehículo objeto del arrendamiento se registre en el Padrón Vehicular Estatal.
+III. Los arrendatarios en contratos de arrendamiento puro o arrendamiento financiero cuando el vehículo objeto del arrendamiento se registre en el Padrón Vehicular Estatal.
 
 ###### Artículo 65.
 
@@ -1386,27 +1386,27 @@ Exención del impuesto
 
 Quedan exentos del Impuesto Sobre Tenencia o Uso de Vehículos, los siguientes:
 
-Los eléctricos cuya única fuente de energía sea la electricidad;
+I. Los eléctricos cuya única fuente de energía sea la electricidad;
 
-Los híbridos con dos o más fuentes de energía, donde una de ellas es combustible, las cuales les proveen propulsión ya sea en conjunto o en forma independiente.
+II. Los híbridos con dos o más fuentes de energía, donde una de ellas es combustible, las cuales les proveen propulsión ya sea en conjunto o en forma independiente.
 
 Se entenderá por combustibles automotrices, aquellos combustibles compuestos por gasolinas, diésel, combustibles no fósiles o la mezcla de éstos y que cumplen con especificaciones para ser usados en motores de combustión interna mediante ignición por una chispa eléctrica, clasificados en fósiles, entre ellos el gas natural, y no fósiles;
 
-Los importados temporalmente, en los términos de la legislación aduanera;
+III. Los importados temporalmente, en los términos de la legislación aduanera;
 
-Los de la Federación, Entidades Federativas, Municipios, Ciudad de México y sus alcaldías, así como de sus organismos descentralizados, que sean utilizados para la prestación de los servicios públicos de rescate, patrullas, transportes de limpia, pipas de agua, servicios funerarios y los vehículos propiedad de instituciones de beneficencia autorizadas por las leyes de la materia, que sean utilizados para el cumplimiento de sus fines; así como los destinados a los cuerpos de bomberos y las ambulancias dependientes de las entidades e instituciones a las que hace referencia esta fracción;
+IV. Los de la Federación, Entidades Federativas, Municipios, Ciudad de México y sus alcaldías, así como de sus organismos descentralizados, que sean utilizados para la prestación de los servicios públicos de rescate, patrullas, transportes de limpia, pipas de agua, servicios funerarios y los vehículos propiedad de instituciones de beneficencia autorizadas por las leyes de la materia, que sean utilizados para el cumplimiento de sus fines; así como los destinados a los cuerpos de bomberos y las ambulancias dependientes de las entidades e instituciones a las que hace referencia esta fracción;
 
-Los automóviles al servicio de misiones diplomáticas y consulares de carrera extranjeras y de sus agentes diplomáticos y consulares de carrera, excluyendo a los cónsules generales honorarios, cónsules y vicecónsules honorarios, siempre que sea exclusivamente para uso oficial y exista reciprocidad;
+V. Los automóviles al servicio de misiones diplomáticas y consulares de carrera extranjeras y de sus agentes diplomáticos y consulares de carrera, excluyendo a los cónsules generales honorarios, cónsules y vicecónsules honorarios, siempre que sea exclusivamente para uso oficial y exista reciprocidad;
 
-Los que tengan para su primera enajenación, los fabricantes, las plantas ensambladoras, sus distribuidores y los comerciantes en el ramo de vehículos;
+VI. Los que tengan para su primera enajenación, los fabricantes, las plantas ensambladoras, sus distribuidores y los comerciantes en el ramo de vehículos;
 
-Aquellos cuyo año modelo tenga más de diez años de antigüedad al ejercicio fiscal en curso;
+VII. Aquellos cuyo año modelo tenga más de diez años de antigüedad al ejercicio fiscal en curso;
 
-Los vehículos destinados al servicio de transporte público;
+VIII. Los vehículos destinados al servicio de transporte público;
 
-Los autobuses, remolques y camiones, referidos en la Ley de Movilidad del Estado de Guanajuato y sus Municipios, excepto los tipos pickup; y
+IX. Los autobuses, remolques y camiones, referidos en la Ley de Movilidad del Estado de Guanajuato y sus Municipios, excepto los tipos pickup; y
 
-Los vehículos para discapacitados.
+X. Los vehículos para discapacitados.
 
 Cuando por cualquier motivo un vehículo deje de estar comprendido en los supuestos a que se refieren las fracciones I a IV de este artículo, el tenedor o usuario del mismo deberá pagar el impuesto correspondiente dentro de los diez días siguientes a aquél en que tenga lugar el hecho de que se trate.
 
@@ -1590,25 +1590,25 @@ Obligaciones de los contribuyentes
 
 Los contribuyentes sujetos al pago del impuesto, además de las obligaciones establecidas en las demás disposiciones fiscales, tendrán las siguientes:
 
-Inscribirse en el Registro Estatal de Contribuyentes, dentro de los diez días hábiles siguientes a la fecha de inicio de sus operaciones, ante la autoridad fiscal que corresponda a su domicilio, mediante aviso que será presentado en las formas y medios que para tal efecto emita el SATEG.
+I. Inscribirse en el Registro Estatal de Contribuyentes, dentro de los diez días hábiles siguientes a la fecha de inicio de sus operaciones, ante la autoridad fiscal que corresponda a su domicilio, mediante aviso que será presentado en las formas y medios que para tal efecto emita el SATEG.
 
 El aviso a que se refiere esta fracción deberá ser presentado por cada uno de los establecimientos, sucursales, locales, puestos fijos y semifijos en la vía pública de los contribuyentes que se ubique dentro del territorio del Estado;
 
-Llevar los libros, registros, documentación que establezcan las leyes fiscales del Estado y sistemas de contabilidad, de conformidad con el Código;
+II. Llevar los libros, registros, documentación que establezcan las leyes fiscales del Estado y sistemas de contabilidad, de conformidad con el Código;
 
-Expedir y conservar comprobantes que acrediten los ingresos que perciban, mismos que deberán reunir los requisitos establecidos en el Código;
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
-
-Presentar declaraciones definitivas;
+III. Expedir y conservar comprobantes que acrediten los ingresos que perciban, mismos que deberán reunir los requisitos establecidos en el Código;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Conservar la contabilidad y los comprobantes de los asientos respectivos, así como aquellos necesarios para acreditar que se ha cumplido con las obligaciones fiscales, de conformidad con lo previsto por el Código; y
+IV. Presentar declaraciones definitivas;
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
+
+V. Conservar la contabilidad y los comprobantes de los asientos respectivos, así como aquellos necesarios para acreditar que se ha cumplido con las obligaciones fiscales, de conformidad con lo previsto por el Código; y
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Desglosar en los Comprobantes Fiscales Digitales por Internet correspondientes, la enajenación de cada bebida alcohólica sin importar su presentación, en términos de las disposiciones federales aplicables.
+VI. Desglosar en los Comprobantes Fiscales Digitales por Internet correspondientes, la enajenación de cada bebida alcohólica sin importar su presentación, en términos de las disposiciones federales aplicables.
 
 #### Capítulo Octavo · Impuestos Ecológicos de Remediación Ambiental
 
@@ -1730,13 +1730,13 @@ Presentación de declaraciones y pago
 
 Los contribuyentes efectuarán pagos provisionales mensuales a cuenta del impuesto del ejercicio, a más tardar el día veintidós del mes inmediato posterior a aquel al que corresponda el pago, pudiendo optar por alguno de los siguientes esquemas:
 
-Al total de toneladas emitidas de bióxido de carbono equivalente en términos de lo establecido en el párrafo segundo del artículo 78-E de esta Ley se le aplicará la cuota establecida en el artículo 78-F de esta Ley.
+I. Al total de toneladas emitidas de bióxido de carbono equivalente en términos de lo establecido en el párrafo segundo del artículo 78-E de esta Ley se le aplicará la cuota establecida en el artículo 78-F de esta Ley.
 
 La metodología utilizada para la estimación de los gases de efecto invernadero que conformen el cálculo del impuesto en términos de esta fracción deberá ser la misma durante todo el ejercicio; o
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
 
-Al total de toneladas emitidas de gases de efecto invernadero reportadas en la última Cédula de Operación Anual, del orden de gobierno competente, se le aplicará el mecanismo de conversión previsto en el artículo 78-E de esta Ley; el bióxido de carbono equivalente que se obtenga se multiplicará por el 80 por ciento; el resultado se dividirá entre doce meses; y a la cantidad que se obtenga, se le aplicará la cuota establecida en el artículo 78-F de esta Ley.
+II. Al total de toneladas emitidas de gases de efecto invernadero reportadas en la última Cédula de Operación Anual, del orden de gobierno competente, se le aplicará el mecanismo de conversión previsto en el artículo 78-E de esta Ley; el bióxido de carbono equivalente que se obtenga se multiplicará por el 80 por ciento; el resultado se dividirá entre doce meses; y a la cantidad que se obtenga, se le aplicará la cuota establecida en el artículo 78-F de esta Ley.
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2024*
 
@@ -1756,15 +1756,15 @@ Obligaciones de los contribuyentes
 
 Los contribuyentes sujetos al pago de este impuesto tendrán las siguientes obligaciones:
 
-Inscribirse en el Registro Estatal de Contribuyentes, dentro de los diez días hábiles siguientes a la fecha de inicio de sus operaciones ante la autoridad fiscal que corresponda a su domicilio, mediante aviso que será presentado en las formas que para el efecto autorice y dé a conocer el SATEG, a través de disposiciones de carácter general.
+I. Inscribirse en el Registro Estatal de Contribuyentes, dentro de los diez días hábiles siguientes a la fecha de inicio de sus operaciones ante la autoridad fiscal que corresponda a su domicilio, mediante aviso que será presentado en las formas que para el efecto autorice y dé a conocer el SATEG, a través de disposiciones de carácter general.
 
 El aviso a que se refiere esta fracción deberá ser presentado por cada local, establecimiento, agencia o sucursal que se ubique dentro del territorio del Estado;
 
-(DEROGADA, P.O. 31 DE MAYO DE 2023)
+II. (DEROGADA, P.O. 31 DE MAYO DE 2023)
 
-Presentar declaraciones provisionales mensuales y declaración anual; y
+III. Presentar declaraciones provisionales mensuales y declaración anual; y
 
-Poner a disposición de las autoridades, para los efectos del ejercicio de sus facultades de fiscalización, la información, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto.
+IV. Poner a disposición de las autoridades, para los efectos del ejercicio de sus facultades de fiscalización, la información, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto.
 
 ###### Artículo 78-I.
 
@@ -1798,9 +1798,9 @@ Base del impuesto
 
 La base de este impuesto es la cantidad en metros cuadrados de terreno o metros cúbicos de agua afectados, según corresponda, con sustancias contaminantes que se emitan o se viertan desde la o las instalaciones o fuentes fijas, expresadas de la siguiente manera:
 
-Para suelo y subsuelo, en la cantidad de miligramos por kilogramo, base seca, obtenidos de muestras que se realicen conforme a las Normas Oficiales Mexicanas en cada cien metros cuadrados de terreno, de acuerdo con lo siguiente:
+I. Para suelo y subsuelo, en la cantidad de miligramos por kilogramo, base seca, obtenidos de muestras que se realicen conforme a las Normas Oficiales Mexicanas en cada cien metros cuadrados de terreno, de acuerdo con lo siguiente:
 
-Suelos contaminados por hidrocarburos: Las muestras para determinar la cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno, se obtendrán conforme a la Norma Oficial Mexicana NOM-138-SEMARNAT/SSA1-2012 "Límites máximos permisibles de hidrocarburos en suelos y lineamientos para el muestreo en la caracterización y especificaciones para la remediación", publicada el 10 de septiembre de 2013.
+a) Suelos contaminados por hidrocarburos: Las muestras para determinar la cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno, se obtendrán conforme a la Norma Oficial Mexicana NOM-138-SEMARNAT/SSA1-2012 "Límites máximos permisibles de hidrocarburos en suelos y lineamientos para el muestreo en la caracterización y especificaciones para la remediación", publicada el 10 de septiembre de 2013.
 
 Contaminante Cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno
 
@@ -1824,7 +1824,7 @@ Benzo[k]fluoranteno 8
 
 Indeno (1,2,3-cd) pireno 2
 
-Suelos contaminados por arsénico, bario, berilio, cadmio, cromo hexavalente, mercurio, níquel, plata, plomo, selenio, talio y vanadio: Las muestras para determinar la cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno, se obtendrán conforme a la Norma Oficial Mexicana NOM-147-SEMARNAT/SSA1-2004 "Que establece criterios para determinar las concentraciones de remediación de suelos contaminados por arsénico, bario, berilio, cadmio, cromo hexavalente, mercurio, níquel, plata, plomo, selenio, talio y vanadio", publicada el 2 de marzo de 2007.
+b) Suelos contaminados por arsénico, bario, berilio, cadmio, cromo hexavalente, mercurio, níquel, plata, plomo, selenio, talio y vanadio: Las muestras para determinar la cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno, se obtendrán conforme a la Norma Oficial Mexicana NOM-147-SEMARNAT/SSA1-2004 "Que establece criterios para determinar las concentraciones de remediación de suelos contaminados por arsénico, bario, berilio, cadmio, cromo hexavalente, mercurio, níquel, plata, plomo, selenio, talio y vanadio", publicada el 2 de marzo de 2007.
 
 Contaminante Cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno
 
@@ -1852,11 +1852,11 @@ Talio 5.2
 
 Vanadio 78
 
-Para agua en miligramos en litros, que se presenten por cada metro cúbico, con base en lo siguiente:
+II. Para agua en miligramos en litros, que se presenten por cada metro cúbico, con base en lo siguiente:
 
 Las muestras para determinar la cantidad de miligramos por litro por cada metro cubico de agua, se obtendrán conforme a la Norma Oficial Mexicana NOM-001-SEMARNAT-2021, "Que establece los límites permisibles de contaminantes en las descargas de aguas residuales en cuerpos receptores propiedad de la Nación", publicada el 11 de marzo de 2022.
 
-Contaminantes en aguas residuales básicos en ríos, arroyos, canales y drenes:
+a) Contaminantes en aguas residuales básicos en ríos, arroyos, canales y drenes:
 
 Contaminante Parámetros (\*)
 
@@ -1890,7 +1890,7 @@ DDO: Demanda Química de Oxígeno.
 
 COT: Carbono Orgánico Total.
 
-Contaminantes en aguas residuales a embalses, lagos y lagunas:
+b) Contaminantes en aguas residuales a embalses, lagos y lagunas:
 
 Contaminante Parámetros (\*)
 
@@ -1924,7 +1924,7 @@ DDO: Demanda Química de Oxígeno.
 
 COT: Carbono Orgánico Total.
 
-Contaminantes en aguas residuales en ríos, arroyos, canales, drenes, ocasionado por metales pesados y cianuro:
+c) Contaminantes en aguas residuales en ríos, arroyos, canales, drenes, ocasionado por metales pesados y cianuro:
 
 Contaminante Cantidad de miligramos por litro, por metro cúbico
 
@@ -1946,7 +1946,7 @@ Plomo 0,2
 
 Zinc 10
 
-Contaminantes en aguas residuales en embalses, lagos y lagunas, ocasionado por metales pesados y cianuro:
+d) Contaminantes en aguas residuales en embalses, lagos y lagunas, ocasionado por metales pesados y cianuro:
 
 Contaminante Cantidad de miligramos por litro, por metro cúbico
 
@@ -1978,9 +1978,9 @@ Causación y cuotas del impuesto
 
 El impuesto se causará aplicando los equivalentes y cuotas siguientes:
 
-Suelo y subsuelo: Una cuota impositiva por el equivalente a 25 pesos por cada cien metros cuadrados afectados con las sustancias contaminantes señaladas en la fracción I del artículo 78-L de esta ley; y
+I. Suelo y subsuelo: Una cuota impositiva por el equivalente a 25 pesos por cada cien metros cuadrados afectados con las sustancias contaminantes señaladas en la fracción I del artículo 78-L de esta ley; y
 
-Agua: Contaminantes en aguas residuales básicos y en aguas residuales, ocasionado por metales pesados y cianuros, una cuota impositiva por el equivalente a 100 pesos por cada metro cúbico afectado con las sustancias contaminantes señaladas en la fracción II del artículo 78-L de esta ley.
+II. Agua: Contaminantes en aguas residuales básicos y en aguas residuales, ocasionado por metales pesados y cianuros, una cuota impositiva por el equivalente a 100 pesos por cada metro cúbico afectado con las sustancias contaminantes señaladas en la fracción II del artículo 78-L de esta ley.
 
 Si el suelo, subsuelo o agua fueron contaminados con dos o más sustancias de las mencionadas en este artículo la cuota se pagará por cada contaminante.
 
@@ -2016,19 +2016,19 @@ Obligaciones de los contribuyentes
 
 Los contribuyentes sujetos al pago de este impuesto tendrán las siguientes obligaciones:
 
-Inscribirse en el Registro Estatal de Contribuyentes dentro de los diez días hábiles siguientes a la fecha de inicio de sus operaciones, ante la autoridad fiscal que corresponda a su domicilio, mediante aviso que será presentado en las formas que para el efecto autorice y dé a conocer el SATEG, a través de disposiciones de carácter general.
+I. Inscribirse en el Registro Estatal de Contribuyentes dentro de los diez días hábiles siguientes a la fecha de inicio de sus operaciones, ante la autoridad fiscal que corresponda a su domicilio, mediante aviso que será presentado en las formas que para el efecto autorice y dé a conocer el SATEG, a través de disposiciones de carácter general.
 
 El aviso a que se refiere esta fracción deberá ser presentado por cada local, establecimiento, agencia o sucursal que se ubique dentro del territorio del Estado;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
 
-Llevar un registro específico de las sustancias contaminantes mencionadas en esta Sección, que sean adquiridas y utilizadas en los procesos de producción, su uso y destino, así como las cantidades que en estado físico sólido, semisólido o líquido se emitieron al suelo, subsuelo o agua; el cual estará a disposición de la Secretaría del Agua y Medio Ambiente y el SATEG, de conformidad con sus atribuciones;
+II. Llevar un registro específico de las sustancias contaminantes mencionadas en esta Sección, que sean adquiridas y utilizadas en los procesos de producción, su uso y destino, así como las cantidades que en estado físico sólido, semisólido o líquido se emitieron al suelo, subsuelo o agua; el cual estará a disposición de la Secretaría del Agua y Medio Ambiente y el SATEG, de conformidad con sus atribuciones;
 
-Realizar las pruebas mensuales de muestreo previstas en las Normas Oficiales Mexicanas señaladas en esta Sección;
+III. Realizar las pruebas mensuales de muestreo previstas en las Normas Oficiales Mexicanas señaladas en esta Sección;
 
-Presentar declaraciones provisionales mensuales y declaración anual; y
+IV. Presentar declaraciones provisionales mensuales y declaración anual; y
 
-Poner a disposición de las autoridades, para los efectos del ejercicio de sus facultades de fiscalización, la información, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto.
+V. Poner a disposición de las autoridades, para los efectos del ejercicio de sus facultades de fiscalización, la información, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto.
 
 ##### Sección IV · Impuesto para Remediación Ambiental por el Depósito de Residuos
 
@@ -2050,35 +2050,35 @@ Para efectos de este impuesto se considera lo siguiente:
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-Gran generador: Persona física o moral que genere una cantidad igual o superior a 10 toneladas de residuos al año o su equivalente en otra unidad de medida;
+I. Gran generador: Persona física o moral que genere una cantidad igual o superior a 10 toneladas de residuos al año o su equivalente en otra unidad de medida;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-Informe anual: Reporte integrado con el concentrado de las bitácoras, en el cual se manifieste los volúmenes de generación o las formas de manejo de los residuos de manejo especial;
+II. Informe anual: Reporte integrado con el concentrado de las bitácoras, en el cual se manifieste los volúmenes de generación o las formas de manejo de los residuos de manejo especial;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-Manifiesto de entrega, transporte y recepción de residuos de manejo especial: Documento oficial, por el que el generador mantiene un estricto control sobre el transporte y destino de sus residuos dentro del territorio nacional;
+III. Manifiesto de entrega, transporte y recepción de residuos de manejo especial: Documento oficial, por el que el generador mantiene un estricto control sobre el transporte y destino de sus residuos dentro del territorio nacional;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-Residuos de manejo especial: Aquellos generados en procesos productivos, actividades comerciales o de servicios, que no reúnen las características para ser considerados como peligrosos, así como residuos sólidos urbanos, salvo cuando estos últimos, sean producidos por grandes generadores;
+IV. Residuos de manejo especial: Aquellos generados en procesos productivos, actividades comerciales o de servicios, que no reúnen las características para ser considerados como peligrosos, así como residuos sólidos urbanos, salvo cuando estos últimos, sean producidos por grandes generadores;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-Sitio de disposición final: Lugar donde se depositan los residuos sólidos urbanos y de manejo especial en forma definitiva, situados en el estado.
+V. Sitio de disposición final: Lugar donde se depositan los residuos sólidos urbanos y de manejo especial en forma definitiva, situados en el estado.
 
-(DEROGADA, P.O. 31 DE MAYO DE 2023)
+VI. (DEROGADA, P.O. 31 DE MAYO DE 2023)
 
-(DEROGADA, P.O. 31 DE MAYO DE 2023)
+VII. (DEROGADA, P.O. 31 DE MAYO DE 2023)
 
-(DEROGADA, P.O. 31 DE MAYO DE 2023)
+VIII. (DEROGADA, P.O. 31 DE MAYO DE 2023)
 
-(DEROGADA, P.O. 31 DE MAYO DE 2023)
+IX. (DEROGADA, P.O. 31 DE MAYO DE 2023)
 
-(DEROGADA, P.O. 31 DE MAYO DE 2023)
+X. (DEROGADA, P.O. 31 DE MAYO DE 2023)
 
-(DEROGADA, P.O. 31 DE MAYO DE 2023)
+XI. (DEROGADA, P.O. 31 DE MAYO DE 2023)
 
 ###### Artículo 78-S.
 
@@ -2148,23 +2148,23 @@ Obligaciones de los contribuyentes
 
 Los contribuyentes sujetos al pago del impuesto tendrán las siguientes obligaciones:
 
-Inscribirse en el Registro Estatal de Contribuyentes, dentro de los diez días hábiles siguientes a la fecha de inicio de sus operaciones, ante la autoridad fiscal que corresponda a su domicilio, mediante aviso que será presentado en las formas que para el efecto autorice y dé a conocer el SATEG, a través de disposiciones de carácter general.
+I. Inscribirse en el Registro Estatal de Contribuyentes, dentro de los diez días hábiles siguientes a la fecha de inicio de sus operaciones, ante la autoridad fiscal que corresponda a su domicilio, mediante aviso que será presentado en las formas que para el efecto autorice y dé a conocer el SATEG, a través de disposiciones de carácter general.
 
 El aviso a que se refiere esta fracción deberá ser presentado por cada local, establecimiento, agencia o sucursal que se ubique dentro del territorio del Estado;
 
-(DEROGADA, P.O. 31 DE MAYO DE 2023)
+II. (DEROGADA, P.O. 31 DE MAYO DE 2023)
 
-(DEROGADA, P.O. 31 DE MAYO DE 2023)
+III. (DEROGADA, P.O. 31 DE MAYO DE 2023)
 
-(DEROGADA, P.O. 31 DE MAYO DE 2023)
+IV. (DEROGADA, P.O. 31 DE MAYO DE 2023)
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-Presentar declaraciones mensuales y anual;
+V. Presentar declaraciones mensuales y anual;
 
-(DEROGADA, P.O. 31 DE MAYO DE 2023)
+VI. (DEROGADA, P.O. 31 DE MAYO DE 2023)
 
-Poner a disposición de las autoridades, para los efectos del ejercicio de sus facultades de fiscalización, la información, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto.
+VII. Poner a disposición de las autoridades, para los efectos del ejercicio de sus facultades de fiscalización, la información, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto.
 
 ##### Sección V · Estímulos y Destino de los Impuestos Ecológicos de Remediación Ambiental
 
@@ -2180,23 +2180,23 @@ Para efectos de lo establecido en la Sección II de este Capítulo, los contribu
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
 
-Los sujetos obligados del impuesto contenido en la Sección II del presente Capítulo, no pagarán el impuesto por las primeras 35 toneladas de emisiones de bióxido de carbono equivalente generadas en un ejercicio.
+I. Los sujetos obligados del impuesto contenido en la Sección II del presente Capítulo, no pagarán el impuesto por las primeras 35 toneladas de emisiones de bióxido de carbono equivalente generadas en un ejercicio.
 
 Cuando se superen las 35 toneladas previamente aludidas, el impuesto se pagará por cada tonelada excedente.
 
-(DEROGADA, P.O. 27 DE DICIEMBRE DE 2024)
+II. (DEROGADA, P.O. 27 DE DICIEMBRE DE 2024)
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 27 DE DICIEMBRE DE 2024*
 
-Los contribuyentes participantes del Sistema de Comercio de Emisiones podrán acceder a un 25 por ciento de reducción de la cuota prevista en el artículo 78-F de la presente Ley por cada tonelada emitida de bióxido de carbono equivalente, en los términos de lo previsto en el artículo 78-G.
+III. Los contribuyentes participantes del Sistema de Comercio de Emisiones podrán acceder a un 25 por ciento de reducción de la cuota prevista en el artículo 78-F de la presente Ley por cada tonelada emitida de bióxido de carbono equivalente, en los términos de lo previsto en el artículo 78-G.
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 27 DE DICIEMBRE DE 2024*
 
 Para acceder al esquema de reducción establecido en la presente fracción, el SATEG emitirá disposiciones de carácter general.
 
-(DEROGADO, P.O. 27 DE DICIEMBRE DE 2024)
+a) (DEROGADO, P.O. 27 DE DICIEMBRE DE 2024)
 
-(DEROGADO, P.O. 27 DE DICIEMBRE DE 2024)
+b) (DEROGADO, P.O. 27 DE DICIEMBRE DE 2024)
 
 Los sujetos obligados del impuesto establecido en la Sección IV de este Capítulo, podrán acceder a un máximo de reducción de la base del impuesto del 25 por ciento.
 
@@ -2212,25 +2212,25 @@ Los ingresos que se obtengan de la recaudación de los impuestos establecidos en
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
 
-Programas y proyectos ambientales;
+I. Programas y proyectos ambientales;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
 
-Obras, infraestructura y proyectos de inversión para el mejoramiento, restauración o remediación del equilibrio ecológico y protección al ambiente;
+II. Obras, infraestructura y proyectos de inversión para el mejoramiento, restauración o remediación del equilibrio ecológico y protección al ambiente;
 
-Acciones estatales de inspección y vigilancia de fuentes fijas de contaminantes y de cumplimiento de las disposiciones ambientales aplicables;
-
-*REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
-
-Atención a desastres naturales, sequías, acciones relacionadas con la adaptación y mitigación ante el cambio climático, así como de contingencias ambientales;
+III. Acciones estatales de inspección y vigilancia de fuentes fijas de contaminantes y de cumplimiento de las disposiciones ambientales aplicables;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
 
-Generación y ejecución de proyectos para desarrollo sustentable y sostenible;
+IV. Atención a desastres naturales, sequías, acciones relacionadas con la adaptación y mitigación ante el cambio climático, así como de contingencias ambientales;
 
-Vivienda, para reubicación de los habitantes de zonas de riesgo; y
+*REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
 
-A las materias a que hace referencia la fracción II del artículo 8 de la Ley General de Cambio Climático.
+V. Generación y ejecución de proyectos para desarrollo sustentable y sostenible;
+
+VI. Vivienda, para reubicación de los habitantes de zonas de riesgo; y
+
+VII. A las materias a que hace referencia la fracción II del artículo 8 de la Ley General de Cambio Climático.
 
 ### Título Tercero · Derechos
 
@@ -2288,25 +2288,25 @@ Causas de excepción para el registro vehicular
 
 No se dará de alta ni se proporcionarán placas metálicas y tarjetas de circulación a vehículos de motor que se encuentren en los siguientes casos:
 
-(DEROGADA, P.O. 24 DE DICIEMBRE DE 2020)
+I. (DEROGADA, P.O. 24 DE DICIEMBRE DE 2020)
 
-(DEROGADA, P.O. 24 DE DICIEMBRE DE 2020)
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
-
-Aquellos respecto de los cuales no se exhiba la documentación que acredite la propiedad o legítima posesión del vehículo a registrar;
+II. (DEROGADA, P.O. 24 DE DICIEMBRE DE 2020)
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Cuando los propietarios o legítimos poseedores tengan adeudos con el fisco del estado de vehículos inscritos en el padrón vehicular estatal, hasta que estos se hayan cubierto;
+III. Aquellos respecto de los cuales no se exhiba la documentación que acredite la propiedad o legítima posesión del vehículo a registrar;
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
+
+IV. Cuando los propietarios o legítimos poseedores tengan adeudos con el fisco del estado de vehículos inscritos en el padrón vehicular estatal, hasta que estos se hayan cubierto;
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Cuando los propietarios o legítimos poseedores cuenten con reporte de robo vigente ante la autoridad competente en materia de procuración de justicia de cualquier entidad federativa, o, en el instrumento de información del Sistema Nacional de Seguridad Pública; y
+V. Cuando los propietarios o legítimos poseedores cuenten con reporte de robo vigente ante la autoridad competente en materia de procuración de justicia de cualquier entidad federativa, o, en el instrumento de información del Sistema Nacional de Seguridad Pública; y
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-Cuando los propietarios o legítimos poseedores de vehículos se encuentren omisos en el cumplimiento de trámites administrativos o en la presentación de los avisos relacionados con el Padrón vehicular estatal, Padrón de control estatal de motocicletas o el Padrón de Comerciantes en el ramo de vehículos tipo motocicletas, según corresponda.
+VI. Cuando los propietarios o legítimos poseedores de vehículos se encuentren omisos en el cumplimiento de trámites administrativos o en la presentación de los avisos relacionados con el Padrón vehicular estatal, Padrón de control estatal de motocicletas o el Padrón de Comerciantes en el ramo de vehículos tipo motocicletas, según corresponda.
 
 ###### Artículo 86.
 
@@ -2316,23 +2316,23 @@ Avisos en materia vehicular
 
 Los propietarios o legítimos poseedores de vehículos de motor están obligados a presentar los avisos de modificación o baja en el registro estatal vehicular, por los supuestos establecidos en los artículos 86-A y 86-B de esta Ley.
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
+I. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
+II. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
+III. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
+IV. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
+V. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
+VI. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
+VII. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
+VIII. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
+IX. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
@@ -2350,13 +2350,13 @@ Presentación de los avisos de modificación en el Padrón Vehicular Estatal
 
 El aviso de modificación a que se refiere el artículo 86 de esta Ley se presentará cuando se actualice alguno de los siguientes supuestos:
 
-Cambio de domicilio al registrado en el Padrón Vehicular Estatal dentro del Estado;
+I. Cambio de domicilio al registrado en el Padrón Vehicular Estatal dentro del Estado;
 
-Cambio de motor o del sistema de combustión;
+II. Cambio de motor o del sistema de combustión;
 
-Cambio de color, carrocería o tipo de vehículo; o
+III. Cambio de color, carrocería o tipo de vehículo; o
 
-Reposición de placas metálicas y tarjeta de circulación por motivo de extravío, deterioro, robo o destrucción.
+IV. Reposición de placas metálicas y tarjeta de circulación por motivo de extravío, deterioro, robo o destrucción.
 
 ###### Artículo 86-B.
 
@@ -2366,15 +2366,15 @@ Presentación de los avisos de baja en el Padrón Vehicular Estatal
 
 El aviso de baja a que se refiere el artículo 86 de esta Ley se presentará cuando se actualice alguno de los siguientes supuestos:
 
-Cambio de propietario;
+I. Cambio de propietario;
 
 Se entenderá que existe un cambio de propietario, cuando el vehículo de que se trate sale de la esfera jurídica de dominio, posesión o, deje de ser usado por la persona a nombre de quien está inscrito en el Padrón Vehicular Estatal;
 
-Sea registrado en otra entidad federativa;
+II. Sea registrado en otra entidad federativa;
 
-Por robo; o
+III. Por robo; o
 
-Destrucción o desarme.
+IV. Destrucción o desarme.
 
 Cuando por cualquier causa, un vehículo cambie de propietario o sea registrado en otra entidad federativa sin que se hubiera presentado el aviso de baja correspondiente de manera previa, la persona que se encuentre como propietaria o legítima poseedora en el Padrón Vehicular Estatal estará obligada a presentar dicho aviso para el vehículo de que se trate, debiendo cumplir con los requisitos señalados en esta Ley y las disposiciones de carácter general que para tal efecto emita el SATEG.
 
@@ -2386,19 +2386,19 @@ Baja oficiosa
 
 El SATEG para efectos de mantener actualizado el padrón vehicular podrá, de oficio, declarar la baja de los vehículos y los registros vehiculares que se encuentren contemplados en los siguientes supuestos:
 
-Cuando las entidades federativas informen de manera oficial que han causado alta en sus padrones respectivos. Asimismo, de aquéllos que derivado de la consulta en el Registro Público Vehicular de la unidad administrativa federal competente, se obtenga como resultado la existencia de un registro posterior en otra Entidad Federativa;
+I. Cuando las entidades federativas informen de manera oficial que han causado alta en sus padrones respectivos. Asimismo, de aquéllos que derivado de la consulta en el Registro Público Vehicular de la unidad administrativa federal competente, se obtenga como resultado la existencia de un registro posterior en otra Entidad Federativa;
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2023*
 
-Los que cuenten con adeudos por concepto del pago de refrendo anual de placas metálicas y tarjeta de circulación por diez ejercicios fiscales o más y que el año modelo del vehículo sea de veinte años o más;
+II. Los que cuenten con adeudos por concepto del pago de refrendo anual de placas metálicas y tarjeta de circulación por diez ejercicios fiscales o más y que el año modelo del vehículo sea de veinte años o más;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2022*
 
-Las placas demostración o traslado que hayan sido expedidas conforme a las abrogadas Ley de Tránsito y Transporte del Estado de Guanajuato y el Reglamento de Tránsito de la Ley de Tránsito y Transporte del Estado de Guanajuato y que las personas a las que les fueron otorgadas, hayan presentado el aviso correspondiente ante el Registro Federal de Contribuyentes para cesar la actividad comercial de compraventa de vehículos; y
+III. Las placas demostración o traslado que hayan sido expedidas conforme a las abrogadas Ley de Tránsito y Transporte del Estado de Guanajuato y el Reglamento de Tránsito de la Ley de Tránsito y Transporte del Estado de Guanajuato y que las personas a las que les fueron otorgadas, hayan presentado el aviso correspondiente ante el Registro Federal de Contribuyentes para cesar la actividad comercial de compraventa de vehículos; y
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 2022*
 
-Cuando con posterioridad a su registro primigenio, se detecten o se desprenda la utilización de documentos apócrifos o alterados.
+IV. Cuando con posterioridad a su registro primigenio, se detecten o se desprenda la utilización de documentos apócrifos o alterados.
 
 El registro vehicular que cause baja mediante la declaratoria de la autoridad, perderá su vigencia.
 
@@ -2468,21 +2468,21 @@ Sujetos obligados
 
 Están obligados a pagar esta contribución los propietarios o poseedores cuyos inmuebles se encuentran ubicados con frente a la arteria donde se ejecuten las siguientes obras de urbanización:
 
-Banquetas y guarniciones;
+I. Banquetas y guarniciones;
 
-Pavimento;
+II. Pavimento;
 
-Atarjeas;
+III. Atarjeas;
 
-Instalación de redes de distribución de agua potable;
+IV. Instalación de redes de distribución de agua potable;
 
-Alumbrado público;
+V. Alumbrado público;
 
-Instalaciones de drenaje;
+VI. Instalaciones de drenaje;
 
-Apertura de nuevas vías públicas; y
+VII. Apertura de nuevas vías públicas; y
 
-Jardines u obras de equipamiento urbano.
+VIII. Jardines u obras de equipamiento urbano.
 
 ###### Artículo 94.
 
@@ -2496,13 +2496,13 @@ Costo por derrama de una obra pública
 
 El costo por derrama de una obra pública lo constituye el importe de los siguientes conceptos:
 
-Estudios, proyectos y gastos generales;
+I. Estudios, proyectos y gastos generales;
 
-Indemnizaciones;
+II. Indemnizaciones;
 
-Materiales y mano de obra; y
+III. Materiales y mano de obra; y
 
-Intereses y gastos financieros.
+IV. Intereses y gastos financieros.
 
 ###### Artículo 96.
 
@@ -2522,11 +2522,11 @@ Etapas de las obras públicas sujetas a la contribución de mejoras
 
 Las obras públicas afectas a esta contribución se llevarán a cabo conforme a las siguientes etapas:
 
-Aprobación de la obra y su costo;
+I. Aprobación de la obra y su costo;
 
-Determinación de la base para el cobro de la contribución y la cuota correspondiente; y
+II. Determinación de la base para el cobro de la contribución y la cuota correspondiente; y
 
-Construcción de la obra y su cobranza.
+III. Construcción de la obra y su cobranza.
 
 ###### Artículo 99.
 
@@ -2542,11 +2542,11 @@ Publicación de la convocatoria
 
 La convocatoria a que se refiere el artículo anterior, se publicará en el Periódico Oficial del Gobierno del Estado, en uno de los periódicos locales de mayor circulación y en los estrados de las dependencias públicas locales, debiendo contener los siguientes datos:
 
-Naturaleza de la obra;
+I. Naturaleza de la obra;
 
-Costo de la obra; y
+II. Costo de la obra; y
 
-Relación de las calles en que la obra se vaya a ejecutar.
+III. Relación de las calles en que la obra se vaya a ejecutar.
 
 ###### Artículo 101.
 
@@ -2574,13 +2574,13 @@ Publicación de cuotas aprobadas mediante asamblea
 
 Las cuotas aprobadas en la reunión a que se refiere el artículo 101 deberán publicarse en el Periódico Oficial del Gobierno del Estado de Guanajuato indicando, además, los siguientes datos:
 
-Naturaleza de la obra; y
+I. Naturaleza de la obra; y
 
-Deducciones, tales como:
+II. Deducciones, tales como:
 
-Aportaciones de los Gobiernos Federal, Estatal y Municipal; y
+a) Aportaciones de los Gobiernos Federal, Estatal y Municipal; y
 
-Costo neto.
+b) Costo neto.
 
 ###### Artículo 105.
 
@@ -2588,21 +2588,21 @@ Notificación de Liquidación
 
 La notificación de la liquidación correspondiente deberá contener:
 
-Nombre del propietario o poseedor;
+I. Nombre del propietario o poseedor;
 
-Número de cuenta predial;
+II. Número de cuenta predial;
 
-Ubicación del inmueble;
+III. Ubicación del inmueble;
 
-La superficie afecta a la contribución;
+IV. La superficie afecta a la contribución;
 
-El monto total de la derrama;
+V. El monto total de la derrama;
 
-La cuota de imposición según el sistema que se haya determinado, ya sea por metro cuadrado, de frente, superficie, o cualquier otra unidad;
+VI. La cuota de imposición según el sistema que se haya determinado, ya sea por metro cuadrado, de frente, superficie, o cualquier otra unidad;
 
-El importe líquido de la contribución; y
+VII. El importe líquido de la contribución; y
 
-Forma de pago.
+VIII. Forma de pago.
 
 ###### Artículo 106.
 
@@ -2626,19 +2626,19 @@ Productos
 
 Quedan comprendidos dentro de esta clasificación los ingresos que se obtengan por concepto de:
 
-Arrendamiento, explotación, uso o enajenación de bienes muebles o inmuebles;
+I. Arrendamiento, explotación, uso o enajenación de bienes muebles o inmuebles;
 
-Bienes vacantes;
+II. Bienes vacantes;
 
-Fianzas;
+III. Fianzas;
 
-Tesoros;
+IV. Tesoros;
 
-Capitales, valores y sus réditos;
+V. Capitales, valores y sus réditos;
 
-Formas valoradas; y
+VI. Formas valoradas; y
 
-Periódico Oficial del Gobierno del Estado de Guanajuato.
+VII. Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 ###### Artículo 109.
 
@@ -2676,11 +2676,11 @@ Esquilmos y otros actos productivos
 
 Ingresarán además a la Secretaría en la cuantía respectiva, los ingresos derivados de:
 
-Actos lucrativos en los establecimientos de asistencia pública estatal;
+I. Actos lucrativos en los establecimientos de asistencia pública estatal;
 
-La venta de esquilmos y desechos del Estado; y
+II. La venta de esquilmos y desechos del Estado; y
 
-Cualquier otro acto productivo del Estado de acuerdo con las disposiciones o contratos que se celebren.
+III. Cualquier otro acto productivo del Estado de acuerdo con las disposiciones o contratos que se celebren.
 
 ### Título Sexto · Aprovechamientos
 
@@ -2692,21 +2692,21 @@ Clasificación de aprovechamientos
 
 Quedan comprendidos dentro de esta clasificación los ingresos que se obtengan por concepto de:
 
-Recargos derivados de aprovechamientos;
+I. Recargos derivados de aprovechamientos;
 
-Multas y sanciones económicas, excepto las derivadas por la omisión de pago de contribuciones;
+II. Multas y sanciones económicas, excepto las derivadas por la omisión de pago de contribuciones;
 
-Reparación de daños renunciada por los ofendidos;
+III. Reparación de daños renunciada por los ofendidos;
 
-Reintegros por responsabilidades administrativas o fiscales;
+IV. Reintegros por responsabilidades administrativas o fiscales;
 
-Donativos y subsidios;
+V. Donativos y subsidios;
 
-Herencias y legados;
+VI. Herencias y legados;
 
-Gastos de ejecución derivados de aprovechamientos; y
+VII. Gastos de ejecución derivados de aprovechamientos; y
 
-Administración de contribuciones, originadas por la celebración de los convenios respectivos.
+VIII. Administración de contribuciones, originadas por la celebración de los convenios respectivos.
 
 ###### Artículo 116.
 
@@ -2730,15 +2730,15 @@ Clasificación de los Recursos Federales
 
 El Estado percibirá ingresos provenientes de la Federación conforme a lo siguiente:
 
-Participaciones;
+I. Participaciones;
 
-Aportaciones;
+II. Aportaciones;
 
-Convenios;
+III. Convenios;
 
-Incentivos derivados de la colaboración fiscal; y
+IV. Incentivos derivados de la colaboración fiscal; y
 
-Fondos distintos de aportaciones.
+V. Fondos distintos de aportaciones.
 
 ###### Artículo 119.
 
@@ -2906,7 +2906,7 @@ En tanto no entre en vigor la norma señalada en el párrafo anterior, el cálcu
 
 Las muestras para determinar la cantidad de miligramos por litro por cada metro cubico de agua se obtendrán conforme a la Norma Oficial Mexicana NOM-001- SEMARNAT-1996 que establece los límites máximos permisibles de contaminantes en las descargas residuales en aguas y bienes nacionales, publicada el 6 de enero de 1997.
 
-Contaminantes en aguas residuales básicos:
+a) Contaminantes en aguas residuales básicos:
 
 Contaminante Cantidad de miligramos por litro, por metro cúbico
 
@@ -2920,7 +2920,7 @@ Nitrógeno total 25
 
 Fósforo total 10
 
-Contaminantes en aguas residuales, ocasionado por metales pesados y cianuros:
+b) Contaminantes en aguas residuales, ocasionado por metales pesados y cianuros:
 
 Contaminante Cantidad de miligramos por litro, por metro cúbico
 

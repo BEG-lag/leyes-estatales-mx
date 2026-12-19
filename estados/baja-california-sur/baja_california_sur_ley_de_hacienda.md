@@ -55,9 +55,9 @@ La declaración tanto de pagos provisionales, como del ejercicio y definitivas s
 
 Los contribuyentes de los impuestos a que se refiere el Capítulo Segundo de esta Ley presentarán declaración anual del ejercicio a más tardar antes de las siguientes fechas:
 
-Tratándose de personas morales presentarán declaración del ejercicio en las oficinas o instituciones bancarias a que se refiere el Artículo 4 de esta Ley dentro de los tres meses siguientes al cierre del ejercicio.
+I. Tratándose de personas morales presentarán declaración del ejercicio en las oficinas o instituciones bancarias a que se refiere el Artículo 4 de esta Ley dentro de los tres meses siguientes al cierre del ejercicio.
 
-Los contribuyentes o personas físicas presentarán declaración del ejercicio en las mismas oficinas o instituciones bancarias mencionadas en el párrafo anterior, dentro de los cuatro meses siguientes al cierre del ejercicio.
+II. Los contribuyentes o personas físicas presentarán declaración del ejercicio en las mismas oficinas o instituciones bancarias mencionadas en el párrafo anterior, dentro de los cuatro meses siguientes al cierre del ejercicio.
 
 Cuando el último día para el pago sea inhábil, se prorrogará al día siguiente hábil.
 
@@ -95,35 +95,35 @@ Cuando las personas físicas, que realicen actividades empresariales, las person
 
 Son solidariamente responsables en el pago del impuesto establecido en este Capítulo:
 
-Quienes por cualquier título, adquieran la propiedad del bien, por el adeudo del impuesto que en su caso existiera.
+I. Quienes por cualquier título, adquieran la propiedad del bien, por el adeudo del impuesto que en su caso existiera.
 
-Quienes reciban en consignación o comisión para su enajenación bienes, por el adeudo del impuesto que en su caso se cause derivado de su intervención, directa o indirecta, en la operación de compraventa del bien.
+II. Quienes reciban en consignación o comisión para su enajenación bienes, por el adeudo del impuesto que en su caso se cause derivado de su intervención, directa o indirecta, en la operación de compraventa del bien.
 
-Las autoridades federales, estatales y municipales que autoricen el registro de vehículos, permisos provisionales para circulación, traslado, matrículas, altas o bajas de placas o efectúen la renovación de los mismos, sin haberse cerciorado que no existan adeudos por este impuesto.
+III. Las autoridades federales, estatales y municipales que autoricen el registro de vehículos, permisos provisionales para circulación, traslado, matrículas, altas o bajas de placas o efectúen la renovación de los mismos, sin haberse cerciorado que no existan adeudos por este impuesto.
 
 ###### Artículo 10.
 
 La base de este Impuesto será:
 
-El total de los ingresos obtenidos por los actos señalados en el Artículo 8 de esta Ley.
+a) El total de los ingresos obtenidos por los actos señalados en el Artículo 8 de esta Ley.
 
-En el caso de que el traslado de dominio se refiera a un vehículo nacional o de importación de marcas o modelos equivalentes a los nacionales y el ingreso obtenido por dicho traslado sea menor al señalado en la guía E B C (LIBRO AZUL) del Mercado de Automóviles de México, que se edita mensualmente, se aplicará este último valor.
+b) En el caso de que el traslado de dominio se refiera a un vehículo nacional o de importación de marcas o modelos equivalentes a los nacionales y el ingreso obtenido por dicho traslado sea menor al señalado en la guía E B C (LIBRO AZUL) del Mercado de Automóviles de México, que se edita mensualmente, se aplicará este último valor.
 
-Cuando se trate de traslado de dominio de vehículos de importación de marcas o modelos no equivalentes a los nacionales, y el ingreso percibido sea menor al señalado en el inciso anterior se considerará éste último disminuido con un 20%.
+c) Cuando se trate de traslado de dominio de vehículos de importación de marcas o modelos no equivalentes a los nacionales, y el ingreso percibido sea menor al señalado en el inciso anterior se considerará éste último disminuido con un 20%.
 
-No se aplicarán los valores que se señalan en este Artículo por vehículos modelos de más de 10 años inmediatos anteriores a la fecha de pago de este impuesto, debiendo estarse a lo establecido en el inciso b) del siguiente Artículo.
+d) No se aplicarán los valores que se señalan en este Artículo por vehículos modelos de más de 10 años inmediatos anteriores a la fecha de pago de este impuesto, debiendo estarse a lo establecido en el inciso b) del siguiente Artículo.
 
 ###### Artículo 11.
 
 La tasa de este Impuesto es:
 
-Del 2% sobre los valores establecidos en los incisos a), b) y c) del Artículo anterior.
+a) Del 2% sobre los valores establecidos en los incisos a), b) y c) del Artículo anterior.
 
 *[N. DE E. SE ADVIERTE QUE ESTE INCISO FUE REFORMADO POR ARTÍCULO TRIGÉSIMO DEL DECRETO 2379, PUBLICADO EN EL B.O. 31 DE OCTUBRE DE 2016, SE SUGIERE CONSULTAR LA PÁGINA 50 DE DICHA PUBLICACIÓN, QUE A LA LETRA DICE: “b) Tratándose de vehículos modelos de más de 10 años anteriores, únicamente se pagará una cuota equivalente a dos veces el valor diario de la Unidad de Medida y Actualización”.]*
 
 *REFORMADO POR ARTÍCULO TRIGÉSIMO SÉPTIMO DEL DECRETO 2379, B.O. 31 DE OCTUBRE DE 2016*
 
-Tratándose de vehículos modelos de más de 10 años anteriores, únicamente se pagará una cuota de dos veces el valor diario de la Unidad de Medida y Actualización.
+b) Tratándose de vehículos modelos de más de 10 años anteriores, únicamente se pagará una cuota de dos veces el valor diario de la Unidad de Medida y Actualización.
 
 ###### Artículo 12.
 
@@ -175,33 +175,33 @@ Los ingresos recaudados por este Impuesto se distribuirán conforme a la siguien
 
 *REFORMADA, B.O. 16 DE DICIEMBRE DE 2022*
 
-Los ingresos que correspondan a tres puntos porcentuales de la tasa referida en el artículo 16 de la presente ley, serán repartidos de la siguiente manera:
+I. Los ingresos que correspondan a tres puntos porcentuales de la tasa referida en el artículo 16 de la presente ley, serán repartidos de la siguiente manera:
 
-El 80 por ciento de los ingresos recaudados en cada municipio será transferido por la Secretaría de Finanzas y Administración del Gobierno del Estado a los correspondientes Fideicomisos Estatales constituidos en cada municipio, para ser destinados a su promoción turística nacional e internacional, conforme a las acciones que determinen los comités técnicos de los referidos fideicomisos;
+a) El 80 por ciento de los ingresos recaudados en cada municipio será transferido por la Secretaría de Finanzas y Administración del Gobierno del Estado a los correspondientes Fideicomisos Estatales constituidos en cada municipio, para ser destinados a su promoción turística nacional e internacional, conforme a las acciones que determinen los comités técnicos de los referidos fideicomisos;
 
-El 17.5 por ciento de los ingresos recaudados en cada municipio será (sic) transferidos por la Secretaría de Finanzas y Administración del Gobierno del Estado al Fideicomiso de Turismo Estatal, para ser destinados a la promoción turística de todo el Estado a nivel nacional e internacional, conforme a las acciones que determine su comité técnico; y
+b) El 17.5 por ciento de los ingresos recaudados en cada municipio será (sic) transferidos por la Secretaría de Finanzas y Administración del Gobierno del Estado al Fideicomiso de Turismo Estatal, para ser destinados a la promoción turística de todo el Estado a nivel nacional e internacional, conforme a las acciones que determine su comité técnico; y
 
-El 2.5 por ciento de los ingresos recaudados en todo el Estado serán ejercidos por la Secretaría de Finanzas y Administración del Gobierno del Estado para cubrir los gastos originados con motivo de la administración del impuesto sobre hospedaje.
+c) El 2.5 por ciento de los ingresos recaudados en todo el Estado serán ejercidos por la Secretaría de Finanzas y Administración del Gobierno del Estado para cubrir los gastos originados con motivo de la administración del impuesto sobre hospedaje.
 
 *ADICIONADA, B.O. 16 DE DICIEMBRE DE 2022*
 
-Los ingresos que correspondan a un punto porcentual de la tasa referida en el artículo 16 de la presente ley, serán transferidos directamente por la Secretaría de Finanzas y Administración del Gobierno del Estado al patrimonio de los Fideicomisos para Obras de Infraestructura Social (FOIS) señalados en la fracción II del artículo 40 de esta ley, para ser destinados a obras de infraestructura social conforme a los siguientes porcentajes:
+II. Los ingresos que correspondan a un punto porcentual de la tasa referida en el artículo 16 de la presente ley, serán transferidos directamente por la Secretaría de Finanzas y Administración del Gobierno del Estado al patrimonio de los Fideicomisos para Obras de Infraestructura Social (FOIS) señalados en la fracción II del artículo 40 de esta ley, para ser destinados a obras de infraestructura social conforme a los siguientes porcentajes:
 
-El 60 por ciento de los ingresos se transferirá al Fideicomiso de Obras de Infraestructura Social constituido en aquel municipio en el que se haya obtenido el mayor porcentaje de recaudación del impuesto al hospedaje, en el año anterior disponible;
+a) El 60 por ciento de los ingresos se transferirá al Fideicomiso de Obras de Infraestructura Social constituido en aquel municipio en el que se haya obtenido el mayor porcentaje de recaudación del impuesto al hospedaje, en el año anterior disponible;
 
-El 40 por ciento restante se repartirá en partes iguales a los Fideicomisos de Obras de Infraestructura Social constituidos en cada uno de los demás municipios del Estado.
+b) El 40 por ciento restante se repartirá en partes iguales a los Fideicomisos de Obras de Infraestructura Social constituidos en cada uno de los demás municipios del Estado.
 
-(DEROGADA, B.O. 16 DE DICIEMBRE DE 2022)
+III. (DEROGADA, B.O. 16 DE DICIEMBRE DE 2022)
 
-(DEROGADA, B.O. 16 DE DICIEMBRE DE 2022)
+IV. (DEROGADA, B.O. 16 DE DICIEMBRE DE 2022)
 
 *REFORMADO, B.O. 16 DE DICIEMBRE DE 2022*
 
 En caso de obtenerse ingresos excedentes por este impuesto, un punto porcentual de la tasa prevista en el artículo 16, deberá distribuirse en términos de la fracción II del presente artículo; y los ingresos excedentes por este impuesto relativos a los tres puntos porcentuales restantes de la tasa establecida en el artículo citado, deberán distribuirse de la siguiente manera:
 
-El 50 por ciento al Fondo de Contingencia Estatal para realizar acciones preventivas o atender daños ocasionados por desastre naturales; y
+a) El 50 por ciento al Fondo de Contingencia Estatal para realizar acciones preventivas o atender daños ocasionados por desastre naturales; y
 
-El 50 por ciento restante se aportará a los Fideicomisos de Turismo, de acuerdo con los porcentajes establecidos en los incisos a) y b) de la fracción I del presente artículo.
+b) El 50 por ciento restante se aportará a los Fideicomisos de Turismo, de acuerdo con los porcentajes establecidos en los incisos a) y b) de la fracción I del presente artículo.
 
 ###### Artículo 19.
 
@@ -217,9 +217,9 @@ Los contribuyentes del impuesto efectuarán pagos provisionales mensuales a cuen
 
 Se tiene la obligación de pagar el impuesto:
 
-Cuando se preste el servicio de hospedaje o se reciba el pago, y
+I. Cuando se preste el servicio de hospedaje o se reciba el pago, y
 
-En caso de anticipos por reservaciones o en los supuestos previstos en el último párrafo del Artículo 7 de esta Ley, cuando se reciba total o parcialmente su importe.
+II. En caso de anticipos por reservaciones o en los supuestos previstos en el último párrafo del Artículo 7 de esta Ley, cuando se reciba total o parcialmente su importe.
 
 El contribuyente que reciba cancelaciones de servicios comprometidos por los que haya recibido anticipos u otorgue descuentos o bonificaciones por los servicios gravados por este impuesto, deducirá en las siguientes declaraciones de pago provisional, el monto del impuesto que corresponda por los descuentos o bonificaciones otorgados, siempre que expresamente se haga constar en la contabilidad del contribuyente, que el impuesto al hospedaje que se hubiere trasladado se canceló y se restituyó a quien efectuó el pago.
 
@@ -227,9 +227,9 @@ El contribuyente que reciba cancelaciones de servicios comprometidos por los que
 
 Los sujetos de este Impuesto, además de las obligaciones que le imponen otras leyes fiscales tendrán las siguientes:
 
-Solicitar su inscripción en el Registro Estatal de Contribuyentes del Estado de Baja California Sur, dentro de los quince días siguientes al inicio de sus operaciones, mediante la forma oficial aprobada por la Secretaría de Finanzas.
+I. Solicitar su inscripción en el Registro Estatal de Contribuyentes del Estado de Baja California Sur, dentro de los quince días siguientes al inicio de sus operaciones, mediante la forma oficial aprobada por la Secretaría de Finanzas.
 
-Trasladar a los usuarios de los servicios gravados el impuesto correspondiente, y enterarlo en las oficinas o instituciones indicadas en el Artículo 4 y en los plazos establecidos por el Artículo 20 de esta Ley.
+II. Trasladar a los usuarios de los servicios gravados el impuesto correspondiente, y enterarlo en las oficinas o instituciones indicadas en el Artículo 4 y en los plazos establecidos por el Artículo 20 de esta Ley.
 
 Los contribuyentes están obligados a enterar el impuesto, aún cuando no lo hubiesen trasladado a las personas que reciban el servicio de hospedaje.
 
@@ -269,43 +269,43 @@ De igual forma, quedan comprendidos en los juegos con apuestas, aquéllos establ
 
 Para los efectos de esta Ley se entiende por:
 
-Concurso, todo evento en el cual sean necesarias habilidades, aptitudes, características literarias, musicales, artísticas, académicas, deportivas o de cualquier otra índole que resulten indispensables para participar en dicho evento y acordes al objetivo del mismo, y de cuya participación tenga como objetivo la obtención de un premio.
+I. Concurso, todo evento en el cual sean necesarias habilidades, aptitudes, características literarias, musicales, artísticas, académicas, deportivas o de cualquier otra índole que resulten indispensables para participar en dicho evento y acordes al objetivo del mismo, y de cuya participación tenga como objetivo la obtención de un premio.
 
-Rifa, lotería o sorteo, todo evento en el cual se participe mediante un boleto, billete, contraseña o cualquier otro comprobante en alguna actividad organizada por persona física, moral o unidades económicas en las que intervenga para la obtención del premio, la suerte.
+II. Rifa, lotería o sorteo, todo evento en el cual se participe mediante un boleto, billete, contraseña o cualquier otro comprobante en alguna actividad organizada por persona física, moral o unidades económicas en las que intervenga para la obtención del premio, la suerte.
 
 No se considerará como premio el reintegro correspondiente al billete que permitió participar en loterías.
 
 *ADICIONADA, B.O. 30 DE SEPTIEMBRE DE 2012*
 
-Para los efectos de este impuesto, se considera apuesta el monto susceptible de apreciarse en moneda nacional que se arriesga en un juego de los que requieran permiso de conformidad con lo dispuesto en la Ley Federal de Juegos y Sorteos, y su Reglamento, con la posibilidad de obtener o ganar un premio, cuyo monto sumado a la cantidad arriesgada deberá ser superior a ésta.
+III. Para los efectos de este impuesto, se considera apuesta el monto susceptible de apreciarse en moneda nacional que se arriesga en un juego de los que requieran permiso de conformidad con lo dispuesto en la Ley Federal de Juegos y Sorteos, y su Reglamento, con la posibilidad de obtener o ganar un premio, cuyo monto sumado a la cantidad arriesgada deberá ser superior a ésta.
 
 ###### Artículo 25.
 
 Son sujetos de este Impuesto:
 
-Las personas físicas y morales con personalidad jurídica que obtengan ingresos por concepto de premios derivados de rifas, loterías, sorteos y concursos de toda clase, en los términos del Artículo 23 de esta Ley.
+I. Las personas físicas y morales con personalidad jurídica que obtengan ingresos por concepto de premios derivados de rifas, loterías, sorteos y concursos de toda clase, en los términos del Artículo 23 de esta Ley.
 
-Las unidades económicas a que alude el tercer párrafo del Artículo Segundo del Código de Comercio, que obtengan ingresos por los conceptos previstos en el Artículo 23 de esta Ley.
+II. Las unidades económicas a que alude el tercer párrafo del Artículo Segundo del Código de Comercio, que obtengan ingresos por los conceptos previstos en el Artículo 23 de esta Ley.
 
 Se consideran sujetos de este Impuesto, las personas a que alude este artículo, que obtengan los premios gravados por este impuesto en los siguientes casos:
 
-Que el evento se desarrolle fuera del Estado y el premio se entregue en el mismo.
+a). Que el evento se desarrolle fuera del Estado y el premio se entregue en el mismo.
 
-Que el organizador sea residente de otra entidad federativa y el billete, boleto, contraseña o cualquier otro comprobante que permita participar en el evento, se haya enajenado o distribuido en el Estado.
+b). Que el organizador sea residente de otra entidad federativa y el billete, boleto, contraseña o cualquier otro comprobante que permita participar en el evento, se haya enajenado o distribuido en el Estado.
 
-Que el evento se desarrolle en el Estado y el premio se entregue en otra entidad federativa.
+c). Que el evento se desarrolle en el Estado y el premio se entregue en otra entidad federativa.
 
 ###### Artículo 26.
 
 Es base de este Impuesto:
 
-Tratándose de premios en efectivo, el monto total del ingreso por los premios obtenidos.
+I. Tratándose de premios en efectivo, el monto total del ingreso por los premios obtenidos.
 
-Tratándose de premios en especie, el valor con que se promocione cada uno de los premios o en su defecto:
+II. Tratándose de premios en especie, el valor con que se promocione cada uno de los premios o en su defecto:
 
-El valor de la facturación de compra tratándose de bienes muebles.
+a) El valor de la facturación de compra tratándose de bienes muebles.
 
-El valor comercial vigente en el momento de su entrega tratándose de bienes inmuebles.
+b) El valor comercial vigente en el momento de su entrega tratándose de bienes inmuebles.
 
 ###### Artículo 27.
 
@@ -333,11 +333,11 @@ Los retenedores a que se refieren los Artículos 25 y 28 de esta Ley, efectuará
 
 Las personas o instituciones que organicen, celebren los eventos o entreguen los premios a que se refiere esta Ley, además de efectuar las retenciones y entero de este impuesto, tendrán las siguientes obligaciones:
 
-Proporcionar al contribuyente que obtenga el premio constancia de retención del impuesto.
+I. Proporcionar al contribuyente que obtenga el premio constancia de retención del impuesto.
 
-Proporcionar cuando se lo solicite el contribuyente constancia de los ingresos por los premios, por los que no se esté obligado al pago del impuesto en los términos de esta Ley.
+II. Proporcionar cuando se lo solicite el contribuyente constancia de los ingresos por los premios, por los que no se esté obligado al pago del impuesto en los términos de esta Ley.
 
-Conservar la documentación comprobatoria relativa a las constancias y retenciones de este impuesto.
+III. Conservar la documentación comprobatoria relativa a las constancias y retenciones de este impuesto.
 
 Se exceptúa de la obligación de retener el impuesto al ganador del premio cuando el mismo se otorgue en bienes muebles distintos al dinero, o inmuebles, en cuyo caso, las personas o instituciones que organicen, celebren los eventos o entreguen los premios, deberán solicitar al ganador constancia de pago del impuesto o en su defecto de haber comparecido ante la autoridad fiscal y celebrado convenio para el pago del impuesto en parcialidades.
 
@@ -367,11 +367,11 @@ Son sujetos de este impuesto las personas físicas, morales o unidades económic
 
 Será base de este Impuesto:
 
-En los de juegos con apuestas, el monto total de las apuestas, una vez disminuido el valor de los premios efectivamente pagados o entregados conforme a las disposiciones aplicables.
+I. En los de juegos con apuestas, el monto total de las apuestas, una vez disminuido el valor de los premios efectivamente pagados o entregados conforme a las disposiciones aplicables.
 
-En los juegos en los que la apuesta se realice mediante fichas, tarjetas, contraseñas, bandas magnéticas, dispositivos electrónicos u objetos similares, que se utilicen para apostar en sustitución de cantidades de dinero y sean aceptadas para esos fines por la persona que realice el juego, el valor total de las cantidades equivalentes en moneda nacional que amparen dichos medios, una vez disminuido el valor de los premios efectivamente pagados o entregados conforme a las disposiciones aplicables.
+II. En los juegos en los que la apuesta se realice mediante fichas, tarjetas, contraseñas, bandas magnéticas, dispositivos electrónicos u objetos similares, que se utilicen para apostar en sustitución de cantidades de dinero y sean aceptadas para esos fines por la persona que realice el juego, el valor total de las cantidades equivalentes en moneda nacional que amparen dichos medios, una vez disminuido el valor de los premios efectivamente pagados o entregados conforme a las disposiciones aplicables.
 
-En el caso de concursos, el monto total de los ingresos obtenidos por las inscripciones que permitan participar en el evento, una vez disminuido el valor de los premios efectivamente pagados o entregados conforme a las disposiciones aplicables.
+III. En el caso de concursos, el monto total de los ingresos obtenidos por las inscripciones que permitan participar en el evento, una vez disminuido el valor de los premios efectivamente pagados o entregados conforme a las disposiciones aplicables.
 
 Tratándose de premios en especie, en los eventos a que se refieren las fracciones anteriores de este artículo el monto que se podrá disminuir será el que corresponda al valor con el que se promocione el premio, en su defecto, el valor de facturación, y en ausencia de ambos, el valor que tenga el premio en el mercado, así como las cantidades efectivamente devueltas a los participantes, siempre que las devoluciones se efectúen previo a la realización del evento y éstas se encuentren debidamente registradas en la contabilidad del contribuyente.
 
@@ -407,11 +407,11 @@ Los sujetos obligados al pago de los impuestos a que se refiere esta Sección, r
 
 Las personas físicas, morales o unidades económicas sin personalidad jurídica, que organicen, celebren, enajenen o vendan directamente o a través de terceras personas, billetes, boletos, contraseñas o cualquier otro comprobante que permita participar en los eventos a que se refiere el objeto de los impuestos a que se refiere esta sección, tendrán las siguientes obligaciones:
 
-Solicitar su inscripción en el registro estatal de contribuyentes, utilizando para tales efectos las formas aprobadas.
+I. Solicitar su inscripción en el registro estatal de contribuyentes, utilizando para tales efectos las formas aprobadas.
 
-Presentar ante las autoridades fiscales las declaraciones y pagos correspondientes, los avisos e informes dentro de los plazos y en los lugares señalados para tales efectos.
+II. Presentar ante las autoridades fiscales las declaraciones y pagos correspondientes, los avisos e informes dentro de los plazos y en los lugares señalados para tales efectos.
 
-Conservar a disposición de las autoridades fiscales y exhibir cuando se les solicite, la documentación comprobatoria del pago del impuesto que corresponda.
+III. Conservar a disposición de las autoridades fiscales y exhibir cuando se les solicite, la documentación comprobatoria del pago del impuesto que corresponda.
 
 #### Capítulo Cuarto · Del Impuesto sobre Nóminas
 
@@ -449,25 +449,25 @@ En los casos a que se refiere el segundo párrafo del Artículo 34 de esta Ley, 
 
 No forman parte de la base de este Impuesto, los siguientes conceptos:
 
-Instrumentos y herramientas de trabajo.
+I. Instrumentos y herramientas de trabajo.
 
-Las cuotas por concepto de aportaciones de seguridad social efectuadas al Instituto Mexicano del Seguro Social y al Instituto del Fondo Nacional de la Vivienda de los Trabajadores.
+II. Las cuotas por concepto de aportaciones de seguridad social efectuadas al Instituto Mexicano del Seguro Social y al Instituto del Fondo Nacional de la Vivienda de los Trabajadores.
 
 *[N. DE E. SE ADVIERTE QUE ESTA FRACCIÓN FUE REFORMADA POR ARTÍCULO TRIGÉSIMO DEL DECRETO 2379, PUBLICADO EN EL B.O. 31 DE OCTUBRE DE 2016, SE SUGIERE CONSULTAR LA PÁGINA 51 DE DICHA PUBLICACIÓN, QUE A LA LETRA DICE: "III. Los vales de despensa, canjeables por artículos de primera necesidad, en cantidad que no rebase el 40% del valor de la Unidad de Medida y Actualización, pagándose por el excedente el impuesto."]*
 
 *REFORMADA POR ARTÍCULO TRIGÉSIMO SÉPTIMO DEL DECRETO 2379, B.O. 31 DE OCTUBRE DE 2016*
 
-Los vales de despensa, canjeables por artículos de primera necesidad, en cantidad que no rebase el 40% del valor diario de la Unidad de Medida y Actualización, pagándose por el excedente el impuesto.
+III. Los vales de despensa, canjeables por artículos de primera necesidad, en cantidad que no rebase el 40% del valor diario de la Unidad de Medida y Actualización, pagándose por el excedente el impuesto.
 
-Las aportaciones al Sistema de Ahorro para el Retiro, así como las aportaciones adicionales que el patrón convenga otorgar a favor de sus trabajadores por este concepto.
+IV. Las aportaciones al Sistema de Ahorro para el Retiro, así como las aportaciones adicionales que el patrón convenga otorgar a favor de sus trabajadores por este concepto.
 
-Indemnizaciones por riesgo y enfermedades profesionales que se concedan conforme a las leyes o contratos respectivos.
+V. Indemnizaciones por riesgo y enfermedades profesionales que se concedan conforme a las leyes o contratos respectivos.
 
-Jubilaciones o pensiones, en caso de invalidez, cesantía, vejez o muerte.
+VI. Jubilaciones o pensiones, en caso de invalidez, cesantía, vejez o muerte.
 
-Gastos funerarios.
+VII. Gastos funerarios.
 
-Viáticos.
+VIII. Viáticos.
 
 ###### Artículo 36.
 
@@ -493,27 +493,27 @@ Son obligaciones de los contribuyentes de este impuesto:
 
 *REFORMADA, B.O. 7 DE OCTUBRE DE 2011*
 
-Inscribirse en el Registro Estatal de Contribuyentes en la Dirección de Ingresos, Recaudación o Subrecaudación de Rentas de la Secretaría de Finanzas que corresponda a su domicilio fiscal, y en caso de que no tuvieren domicilio, de cualquier tipo, en el Estado, el que corresponda al lugar en el que los trabajadores prestan el servicio personal subordinado, dentro de los quince días hábiles siguientes al de iniciación de actividades, utilizando al efecto, las formas oficiales aprobadas por la Secretaría de Finanzas, con los datos que las mismas exijan.
+I. Inscribirse en el Registro Estatal de Contribuyentes en la Dirección de Ingresos, Recaudación o Subrecaudación de Rentas de la Secretaría de Finanzas que corresponda a su domicilio fiscal, y en caso de que no tuvieren domicilio, de cualquier tipo, en el Estado, el que corresponda al lugar en el que los trabajadores prestan el servicio personal subordinado, dentro de los quince días hábiles siguientes al de iniciación de actividades, utilizando al efecto, las formas oficiales aprobadas por la Secretaría de Finanzas, con los datos que las mismas exijan.
 
-Presentar ante las mismas autoridades y dentro del plazo señalado en la fracción anterior los avisos de cambio de nombre, razón o denominación social, domicilio, actividad, suspensión de actividades o clausura.
+II. Presentar ante las mismas autoridades y dentro del plazo señalado en la fracción anterior los avisos de cambio de nombre, razón o denominación social, domicilio, actividad, suspensión de actividades o clausura.
 
-Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados por la autoridad.
+III. Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados por la autoridad.
 
-Presentar declaraciones mensuales de pago de este impuesto a más tardar el día 15 del mes inmediato posterior al de causación del impuesto.
+IV. Presentar declaraciones mensuales de pago de este impuesto a más tardar el día 15 del mes inmediato posterior al de causación del impuesto.
 
-Cuando tengan dos o más establecimientos dentro del Estado, presentar una sola declaración por todos ellos.
+V. Cuando tengan dos o más establecimientos dentro del Estado, presentar una sola declaración por todos ellos.
 
-Realizar las nóminas donde conste el importe de las remuneraciones al trabajo personal prestado bajo la subordinación y dependencia de un patrón, efectuadas durante cada mes calendario, considerando como no gravables los conceptos permitidos por esta Ley, misma que deberá contener la firma de recibo de pago de cada trabajador.
+VI. Realizar las nóminas donde conste el importe de las remuneraciones al trabajo personal prestado bajo la subordinación y dependencia de un patrón, efectuadas durante cada mes calendario, considerando como no gravables los conceptos permitidos por esta Ley, misma que deberá contener la firma de recibo de pago de cada trabajador.
 
-Tratándose de los contribuyentes a que se refiere el segundo párrafo del Artículo 34 de esta Ley, deberán de retener a las personas con quienes contraten, el impuesto correspondiente y enterarlo en las oficinas o instituciones bancarias a que se refiere el Artículo 4 de esta Ley.
+VII. Tratándose de los contribuyentes a que se refiere el segundo párrafo del Artículo 34 de esta Ley, deberán de retener a las personas con quienes contraten, el impuesto correspondiente y enterarlo en las oficinas o instituciones bancarias a que se refiere el Artículo 4 de esta Ley.
 
 ###### Artículo 39.
 
 Están exentos del pago de este Impuesto, los pagos efectuados por:
 
-Partidos políticos; e
+I. Partidos políticos; e
 
-Instituciones de asistencia y beneficencia privadas.
+II. Instituciones de asistencia y beneficencia privadas.
 
 Para los efectos de la Fracción II de este artículo, se consideran instituciones de asistencia y beneficencia privadas, aquéllas que cuenten con constancia que las acredite como tales, expedida por la autoridad estatal competente y siempre que no se trate de organismos descentralizados de la administración pública federal, estatal o municipal, ni reciban subsidios, donativos o recursos de alguna otra forma provenientes de la administración pública del Estado o de sus municipios.
 
@@ -525,11 +525,11 @@ Los ingresos recaudados por el Impuesto Sobre Nóminas que se entreguen al Gobie
 
 *REFORMADA, B.O. 11 DE MARZO DE 2008*
 
-El 62.4% de estos recursos se entregarán al Gobierno del Estado para su aplicación conforme los mecanismos que el mismo acuerde;
+I. El 62.4% de estos recursos se entregarán al Gobierno del Estado para su aplicación conforme los mecanismos que el mismo acuerde;
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2015*
 
-El 37.6% restante se distribuirá entre los Municipios del Estado conforme a los porcentajes establecidos en el artículo 6 de la Ley de Coordinación Fiscal del Estado de Baja California Sur. El 53.2% de estos recursos será depositado directamente por la Secretaría de Finanzas del Gobierno del Estado al patrimonio del Fideicomiso para Obras de Infraestructura Social constituido en cada municipio; el 46.8% restante lo recibirá cada municipio y podrá ejercerlo de manera directa en obras de infraestructura social y/o al pago de alumbrado público.
+II. El 37.6% restante se distribuirá entre los Municipios del Estado conforme a los porcentajes establecidos en el artículo 6 de la Ley de Coordinación Fiscal del Estado de Baja California Sur. El 53.2% de estos recursos será depositado directamente por la Secretaría de Finanzas del Gobierno del Estado al patrimonio del Fideicomiso para Obras de Infraestructura Social constituido en cada municipio; el 46.8% restante lo recibirá cada municipio y podrá ejercerlo de manera directa en obras de infraestructura social y/o al pago de alumbrado público.
 
 #### Capítulo Quinto · De los impuestos cedulares a los ingresos de las personas físicas Disposiciones Generales
 
@@ -843,13 +843,13 @@ Las contribuciones especiales de mejoras sociales se causan independientemente d
 
 Para efectos de esta Ley se considera:
 
-Obra pública: todo trabajo que tenga por objeto crear, construir, ampliar, conservar, demoler o modificar bienes inmuebles que por su naturaleza o disposición de la Ley, estén destinados al servicio público o al uso común;
+I. Obra pública: todo trabajo que tenga por objeto crear, construir, ampliar, conservar, demoler o modificar bienes inmuebles que por su naturaleza o disposición de la Ley, estén destinados al servicio público o al uso común;
 
-Equipo: Conjunto de bienes muebles que permiten el adecuado funcionamiento de una obra pública o la eficaz y eficiente prestación de un servicio público;
+II. Equipo: Conjunto de bienes muebles que permiten el adecuado funcionamiento de una obra pública o la eficaz y eficiente prestación de un servicio público;
 
-Equipamiento: Conjunto de bienes inmuebles que permiten el adecuado funcionamiento de una obra pública o la eficaz y eficiente prestación de un servicio público;
+III. Equipamiento: Conjunto de bienes inmuebles que permiten el adecuado funcionamiento de una obra pública o la eficaz y eficiente prestación de un servicio público;
 
-Área de beneficio, la circunscripción territorial técnicamente determinada, hasta cuyos limites las obras públicas, la dotación de equipo o equipamiento urbano o acciones realizadas por el Estado, los Municipios o los Organismos Públicos Descentralizados, produzcan un beneficio directo o indirecto a los contribuyentes o aportadores o a sus inmuebles, incrementando el valor de los predios o inmuebles, o bien el de las actividades lucrativas de los contribuyentes.
+IV. Área de beneficio, la circunscripción territorial técnicamente determinada, hasta cuyos limites las obras públicas, la dotación de equipo o equipamiento urbano o acciones realizadas por el Estado, los Municipios o los Organismos Públicos Descentralizados, produzcan un beneficio directo o indirecto a los contribuyentes o aportadores o a sus inmuebles, incrementando el valor de los predios o inmuebles, o bien el de las actividades lucrativas de los contribuyentes.
 
 ###### Artículo 110.
 
@@ -863,35 +863,35 @@ Son sujetos de estas contribuciones especiales de mejoras sociales las personas 
 
 Mediante estas contribuciones podrán realizarse obras públicas o acciones de beneficio social, como son:
 
-Introducción, ampliación y rehabilitación de sistemas de agua potable y drenaje;
+I. Introducción, ampliación y rehabilitación de sistemas de agua potable y drenaje;
 
-Construcción, ampliación y rehabilitación de sistemas para el saneamiento del agua;
+II. Construcción, ampliación y rehabilitación de sistemas para el saneamiento del agua;
 
-Urbanizaciones;
+III. Urbanizaciones;
 
-Guarniciones y banquetas.
+a) Guarniciones y banquetas.
 
-Construcción, pavimentación, repavimentación o mantenimiento de calles, vialidades o caminos rurales.
+b). Construcción, pavimentación, repavimentación o mantenimiento de calles, vialidades o caminos rurales.
 
-Construcciones o reparación de edificios públicos:
+IV. Construcciones o reparación de edificios públicos:
 
-Escuelas;
+a) Escuelas;
 
-Clínicas y dispensarios médicos;
+b) Clínicas y dispensarios médicos;
 
-Centros recreativos comunitarios;
+c) Centros recreativos comunitarios;
 
-Áreas o instalaciones deportivas;
+d) Áreas o instalaciones deportivas;
 
-Mercados;
+e) Mercados;
 
-Módulos de vigilancia;
+f) Módulos de vigilancia;
 
-Adquisición o expropiación de inmuebles para la ejecución de obras públicas o establecimiento de parques ecológicos;
+V. Adquisición o expropiación de inmuebles para la ejecución de obras públicas o establecimiento de parques ecológicos;
 
-Adquisición de equipo para la prestación de servicios públicos;
+VI. Adquisición de equipo para la prestación de servicios públicos;
 
-En general, cualquier obra pública o acción de beneficio social.
+VII. En general, cualquier obra pública o acción de beneficio social.
 
 ###### Artículo 113.
 
@@ -901,15 +901,15 @@ Las contribuciones especiales de mejoras sociales, se pagarán una vez que los r
 
 La autoridad que coordine la ejecución de una obra pública o acción de beneficio social a cubrirse con estas contribuciones deberá:
 
-Elaborar los programas, proyecto, presupuestos y especificaciones de la obra o acción;
+I. Elaborar los programas, proyecto, presupuestos y especificaciones de la obra o acción;
 
-Determinar el área de beneficio;
+II. Determinar el área de beneficio;
 
-Desglosar los conceptos y montos que integran el costo total de la obra o acción;
+III. Desglosar los conceptos y montos que integran el costo total de la obra o acción;
 
-Definir los elementos que servirán de base para determinar la contribución que corresponda a cada beneficio;
+IV. Definir los elementos que servirán de base para determinar la contribución que corresponda a cada beneficio;
 
-Integrar el padrón de beneficiarios y someterlo a la consideración y validación de sus representantes;
+V. Integrar el padrón de beneficiarios y someterlo a la consideración y validación de sus representantes;
 
 Las fechas probables de inicio y terminación de la obra o acción, serán definidas conjuntamente por los representantes de los beneficiarios y por la autoridad coordinadora.
 
@@ -917,21 +917,21 @@ Las fechas probables de inicio y terminación de la obra o acción, serán defin
 
 Para determinar el área de beneficio, la autoridad tomará en cuenta la calidad de la obra, el mayor o menor beneficio particular que el aportador o su inmueble obtenga de la realización de la obra pública o acción de beneficio social, aplicando técnicamente ponderaciones con uno o más de los siguientes indicadores y elementos de cálculo:
 
-La distancia que exista entre los inmuebles y la obra pública o acción de beneficio social;
+I. La distancia que exista entre los inmuebles y la obra pública o acción de beneficio social;
 
-Uso y tipo de suelo;
+II. Uso y tipo de suelo;
 
-Uso y clase de construcción;
+III. Uso y clase de construcción;
 
-La superficie de terreno;
+IV. La superficie de terreno;
 
-La superficie de construcción;
+V. La superficie de construcción;
 
-La longitud de frente del predio a la vía pública;
+VI. La longitud de frente del predio a la vía pública;
 
-El valor catastral del inmueble;
+VII. El valor catastral del inmueble;
 
-Cualquier otro indicador o elemento que aprueben los representantes de los beneficiarios.
+VIII. Cualquier otro indicador o elemento que aprueben los representantes de los beneficiarios.
 
 Los beneficiarios podrán acordar que la aportación global se distribuya aplicando cuotas unitarias por aportador.
 
@@ -947,11 +947,11 @@ Si en la reunión informativa está presente más del 50% de los beneficiarios, 
 
 El Consejo de Aportadores deberá estar constituido por:
 
-Un Presidente;
+I. Un Presidente;
 
-Un Secretario;
+II. Un Secretario;
 
-Vocales, en el número que consideren los beneficiarios
+III. Vocales, en el número que consideren los beneficiarios
 
 Por instrucciones del Presidente, el Secretario convocará a los beneficiarios a las reuniones del Consejo de Aportadores y las decisiones se tomarán por mayoría simple de los presentes; los acuerdos que se tomen en dichas reuniones se harán constar en el acta correspondiente firmada por los asistentes.
 
@@ -959,11 +959,11 @@ Por instrucciones del Presidente, el Secretario convocará a los beneficiarios a
 
 El Consejo de Aportadores tendrá las siguientes facultades y obligaciones:
 
-Representar a los beneficiarios y con ese carácter tomar las decisiones respecto de la obra pública o acción de beneficio social.
+I. Representar a los beneficiarios y con ese carácter tomar las decisiones respecto de la obra pública o acción de beneficio social.
 
-Difundir los beneficios de la obra o acción.
+II. Difundir los beneficios de la obra o acción.
 
-Promover el pago de las aportaciones.
+III. Promover el pago de las aportaciones.
 
 ###### Artículo 119.
 
@@ -977,13 +977,13 @@ Aprobado el proyecto, se darán a conocer a los beneficiarios las determinacione
 
 Hecha la publicación, la autoridad fiscal con apoyo del consejo de aportadores, notificará personalmente a los beneficiarios lo siguiente:
 
-Los programas, proyectos, presupuestos y especificaciones de la obra o acción;
+I. Los programas, proyectos, presupuestos y especificaciones de la obra o acción;
 
-La determinación del área de beneficio;
+II. La determinación del área de beneficio;
 
-Los conceptos y montos que integran el costo total de la obra o acción;
+III. Los conceptos y montos que integran el costo total de la obra o acción;
 
-Los elementos que sirvieron para determinar la base de la contribución que corresponda a cada beneficiario.
+IV. Los elementos que sirvieron para determinar la base de la contribución que corresponda a cada beneficiario.
 
 El documento de notificación deberá contener la misma información de la publicación realizada en el Boletín Oficial del Gobierno del Estado correspondiente y cumplirá con las formalidades que establece el Código Fiscal del Estado y Municipios de Baja California Sur.
 
@@ -1035,21 +1035,21 @@ Son aprovechamientos los demás ingresos ordinarios del Estado, no clasificables
 
 Quedan comprendidos dentro de los términos del Artículo anterior:
 
-Recargos;
+I. Recargos;
 
-Intereses derivados del pago extemporáneos (sic) de productos;
+II. Intereses derivados del pago extemporáneos (sic) de productos;
 
-Cauciones cuyas pérdidas se declaren por resolución firme a favor del Estado, así como los intereses que se generen por la misma;
+III. Cauciones cuyas pérdidas se declaren por resolución firme a favor del Estado, así como los intereses que se generen por la misma;
 
-Bienes y herencias vacantes, tesoros ocultos, herencias, legados, donaciones y otros conceptos a favor del Estado;
+IV. Bienes y herencias vacantes, tesoros ocultos, herencias, legados, donaciones y otros conceptos a favor del Estado;
 
-Multas;
+V. Multas;
 
-Gastos de ejecución;
+VI. Gastos de ejecución;
 
-Ingresos provenientes de organizaciones descentralizadas o de participación estatal (SALUD);
+VII. Ingresos provenientes de organizaciones descentralizadas o de participación estatal (SALUD);
 
-Otros aprovechamientos no especificados.
+VIII. Otros aprovechamientos no especificados.
 
 ###### Artículo 129 Bis.
 
@@ -1089,11 +1089,11 @@ Los ingresos recaudados por el aprovechamiento a que se refiere el artículo 129
 
 *REFORMADA, B.O. 27 DE DICIEMBRE DE 2021*
 
-El 80% de estos recursos será depositado directamente por la Secretaría de Finanzas y Administración del Gobierno del Estado al Fideicomiso para la Administración del Aprovechamiento por el Uso de la Infraestructura Estatal y se utilizarán para el fortalecimiento de la Seguridad Pública y víctimas del delito, así como de la Salud, del Apoyo al Empleo, del Deporte, del Desarrollo agropecuario y pesquero, de la infraestructura turística y social, de la vivienda, de la Educación y de la Cultura en el Estado.
+I. El 80% de estos recursos será depositado directamente por la Secretaría de Finanzas y Administración del Gobierno del Estado al Fideicomiso para la Administración del Aprovechamiento por el Uso de la Infraestructura Estatal y se utilizarán para el fortalecimiento de la Seguridad Pública y víctimas del delito, así como de la Salud, del Apoyo al Empleo, del Deporte, del Desarrollo agropecuario y pesquero, de la infraestructura turística y social, de la vivienda, de la Educación y de la Cultura en el Estado.
 
 *REFORMADA, B.O. 27 DE DICIEMBRE DE 2021*
 
-El 20% restante de los recursos, será aplicado para que el Gobierno del Estado pueda llevar a cabo la recaudación del aprovechamiento, así como las mejoras a la infraestructura y actualizaciones que sean necesarias para tal fin.
+II. El 20% restante de los recursos, será aplicado para que el Gobierno del Estado pueda llevar a cabo la recaudación del aprovechamiento, así como las mejoras a la infraestructura y actualizaciones que sean necesarias para tal fin.
 
 ### Título Séptimo · De las participaciones e incentivos federales
 
@@ -1133,13 +1133,13 @@ Son subsidios federales los recursos que percibe el Estado, de manera no recurre
 
 Quedan comprendidos dentro de esta clasificación:
 
-Los que con ese carácter y excepcionalmente decrete la Legislatura del Estado, para atender situaciones de emergencia.
+I. Los que con ese carácter y excepcionalmente decrete la Legislatura del Estado, para atender situaciones de emergencia.
 
-Lo que proceden de préstamos, financiamientos y obligaciones que adquiera el Ejecutivo a través de la Secretaría de Finanzas del Gobierno del Estado, de conformidad con lo establecido en la Ley de Deuda Pública.
+II. Lo que proceden de préstamos, financiamientos y obligaciones que adquiera el Ejecutivo a través de la Secretaría de Finanzas del Gobierno del Estado, de conformidad con lo establecido en la Ley de Deuda Pública.
 
-Aportaciones del Gobierno Federal distintas de las señaladas en los artículos 127, 129, 130 y 131 de los Títulos Quinto, Sexto y Séptimo de esta Ley.
+III. Aportaciones del Gobierno Federal distintas de las señaladas en los artículos 127, 129, 130 y 131 de los Títulos Quinto, Sexto y Séptimo de esta Ley.
 
-Cualesquiera otros no especificados.
+IV. Cualesquiera otros no especificados.
 
 ### Título Décimo · De las reducciones para pensionados y jubilados
 
@@ -1149,13 +1149,13 @@ Cualesquiera otros no especificados.
 
 Para los efectos de este Capítulo se consideran pensionados y jubilados aquellas personas que acrediten dicha calidad con la documentación oficial correspondiente expedida por las Instituciones de Seguridad Social que a continuación se señalan:
 
-Instituto de Seguridad y Servicios Sociales de los Trabajadores al Servicio del Estado;
+I. Instituto de Seguridad y Servicios Sociales de los Trabajadores al Servicio del Estado;
 
-Instituto Mexicano del Seguro Social;
+II. Instituto Mexicano del Seguro Social;
 
-Instituto de Seguridad y Servicios Sociales de las Fuerzas Armadas Mexicanas, de Petróleos Mexicanos y de la Comisión Federal de Electricidad; y
+III. Instituto de Seguridad y Servicios Sociales de las Fuerzas Armadas Mexicanas, de Petróleos Mexicanos y de la Comisión Federal de Electricidad; y
 
-Otras Instituciones de Seguridad Social que presten servicios en las diversas entidades federativas del país.
+IV. Otras Instituciones de Seguridad Social que presten servicios en las diversas entidades federativas del país.
 
 ###### Artículo 137.
 

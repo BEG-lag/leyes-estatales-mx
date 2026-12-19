@@ -95,7 +95,7 @@ TASA
 
 El Impuesto Sobre Diversiones y Espectáculos Públicos, se calculará y pagará aplicando a la base gravable las siguientes tasas:
 
-Espectáculos:
+I. Espectáculos:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2019*
 
@@ -111,7 +111,7 @@ Espectáculos:
 
 6\. Culturales, 6%
 
-Diversiones:
+II. Diversiones:
 
 1\. Ferias y fiestas regionales, 6%
 
@@ -165,9 +165,9 @@ Cuando no se realice el pago conforme a lo establecido en el presente artículo,
 
 Son responsables solidarios en el pago del impuesto:
 
-Los propietarios, poseedores o responsables de administrar o concesionar los establecimientos o lugares en los que se realicen las actividades gravadas.
+I. Los propietarios, poseedores o responsables de administrar o concesionar los establecimientos o lugares en los que se realicen las actividades gravadas.
 
-Los emisores o vendedores de boletaje electrónico serán solidariamente responsables con los organizadores del evento ante el Estado, de la presentación de toda la documentación necesaria para la determinación y liquidación del impuesto.
+II. Los emisores o vendedores de boletaje electrónico serán solidariamente responsables con los organizadores del evento ante el Estado, de la presentación de toda la documentación necesaria para la determinación y liquidación del impuesto.
 
 ###### Artículo 10.
 
@@ -191,19 +191,19 @@ OBLIGACIONES
 
 Los contribuyentes de este impuesto tienen, además, las siguientes obligaciones:
 
-Deberá inscribirse en el Registro Estatal de Contribuyentes cumpliendo con los requisitos que para el efecto se determine.
+I. Deberá inscribirse en el Registro Estatal de Contribuyentes cumpliendo con los requisitos que para el efecto se determine.
 
-Por cada evento, los sujetos de este impuesto están obligados a recabar, cuando menos con quince días de anticipación a la celebración del acto, la autorización de las autoridades fiscales, debiendo presentar solicitud que contendrá, cuando menos, los siguientes requisitos:
+II. Por cada evento, los sujetos de este impuesto están obligados a recabar, cuando menos con quince días de anticipación a la celebración del acto, la autorización de las autoridades fiscales, debiendo presentar solicitud que contendrá, cuando menos, los siguientes requisitos:
 
-Nombre y domicilio de quien promueva, organice o explote la diversión o espectáculo público para el cual se solicita autorización;
+a) Nombre y domicilio de quien promueva, organice o explote la diversión o espectáculo público para el cual se solicita autorización;
 
-Clase de diversión o espectáculo;
+b) Clase de diversión o espectáculo;
 
-Ubicación del inmueble o predio en que se va a efectuar y nombre del propietario o poseedor del mismo, así como el contrato de comodato o arrendamiento del lugar;
+c) Ubicación del inmueble o predio en que se va a efectuar y nombre del propietario o poseedor del mismo, así como el contrato de comodato o arrendamiento del lugar;
 
-Hora señalada para que principien las funciones; y
+d) Hora señalada para que principien las funciones; y
 
-Número de localidades de cada clase que haya en el local destinado al espectáculo y su precio al público; así como el número de cortesías, debidamente marcadas como tales, que serán entregadas para cada función.
+e) Número de localidades de cada clase que haya en el local destinado al espectáculo y su precio al público; así como el número de cortesías, debidamente marcadas como tales, que serán entregadas para cada función.
 
 Cualquier modificación a los datos comprendidos en los incisos precedentes, deberá comunicarse por escrito a las autoridades fiscales, dentro de los tres días hábiles anteriores a la fecha en que vaya a realizarse la actividad objeto de este impuesto.
 
@@ -221,27 +221,27 @@ Una vez concedida la autorización, los sujetos de este impuesto tienen las obli
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-Para efectos de control fiscal, en todas las diversiones o espectáculos públicos en los que se cobre en (sic) ingreso, deberán presentar a las autoridades fiscales, la emisión total de los boletos de entrada, cuando menos un día antes al de la realización de la actividad autorizada, a fin de que se autoricen con el sello respectivo, el cual en ningún caso será mayor al aforo del lugar donde se realice el evento.
+I. Para efectos de control fiscal, en todas las diversiones o espectáculos públicos en los que se cobre en (sic) ingreso, deberán presentar a las autoridades fiscales, la emisión total de los boletos de entrada, cuando menos un día antes al de la realización de la actividad autorizada, a fin de que se autoricen con el sello respectivo, el cual en ningún caso será mayor al aforo del lugar donde se realice el evento.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 31 DE DICIEMBRE DE 2019*
 
-En el caso de boletaje electrónico, los organizadores del evento deberán presentar por escrito, la relación de boletos por emitir, incluyendo en la misma, el precio de venta del boleto, así como el contrato que realicen con la empresa encargada de la emisión de dichos boletos electrónicos.
+II. En el caso de boletaje electrónico, los organizadores del evento deberán presentar por escrito, la relación de boletos por emitir, incluyendo en la misma, el precio de venta del boleto, así como el contrato que realicen con la empresa encargada de la emisión de dichos boletos electrónicos.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 31 DE DICIEMBRE DE 2019*
 
-Para efectos de la definición de los aforos en los lugares donde se presenten diversiones o espectáculos públicos, se tomará en cuenta el dictamen que para el efecto emitan las autoridades de Protección Civil.
+III. Para efectos de la definición de los aforos en los lugares donde se presenten diversiones o espectáculos públicos, se tomará en cuenta el dictamen que para el efecto emitan las autoridades de Protección Civil.
 
 *REFORMADA [N. DE E. REUBICADA], P.O. 31 DE DICIEMBRE DE 2019*
 
-Entregar a la misma dependencia, por duplicado y dentro del mismo término, los programas del espectáculo;
+IV. Entregar a la misma dependencia, por duplicado y dentro del mismo término, los programas del espectáculo;
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 31 DE DICIEMBRE DE 2019*
 
-No variar los programas y precios dados a conocer sin que se dé aviso a las autoridades fiscales y se recabe nueva autorización antes de la realización de la actividad; y
+V. No variar los programas y precios dados a conocer sin que se dé aviso a las autoridades fiscales y se recabe nueva autorización antes de la realización de la actividad; y
 
 *ADICIONADA [N. DE E. REFORMADA], P.O. 31 DE DICIEMBRE DE 2019*
 
-Garantizar el interés fiscal, debiendo ser por el equivalente al importe de la emisión del boletaje.
+VI. Garantizar el interés fiscal, debiendo ser por el equivalente al importe de la emisión del boletaje.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2019*
 
@@ -271,9 +271,9 @@ Son sujetos de este impuesto, quienes por cualquier título transmitan la propie
 
 Son solidariamente responsables del pago de este impuesto:
 
-Los adquieres de los vehículos; y
+I. Los adquieres de los vehículos; y
 
-Las personas comisionistas o físicas y morales propietarios de agencias, lotes o distribuidoras de automóviles, por los vehículos que adquieran.
+II. Las personas comisionistas o físicas y morales propietarios de agencias, lotes o distribuidoras de automóviles, por los vehículos que adquieran.
 
 ###### Artículo 16.
 
@@ -319,21 +319,21 @@ Es objeto de este impuesto, la realización de erogaciones por concepto de salar
 
 Para los efectos del presente artículo, se asimilan a salarios, las erogaciones siguientes:
 
-Las remuneraciones y demás prestaciones, obtenidas por los funcionarios y trabajadores de la Federación, de las entidades federativas y de los municipios, aun cuando sean por concepto de gastos no sujetos a comprobación, así como los obtenidos por los miembros de las fuerzas armadas.
+I. Las remuneraciones y demás prestaciones, obtenidas por los funcionarios y trabajadores de la Federación, de las entidades federativas y de los municipios, aun cuando sean por concepto de gastos no sujetos a comprobación, así como los obtenidos por los miembros de las fuerzas armadas.
 
-(DEROGADA, P.O. 26 DE DICIEMBRE DE 2023)
+II. (DEROGADA, P.O. 26 DE DICIEMBRE DE 2023)
 
-Los honorarios a miembros de consejos directivos, de vigilancia, consultivos o de cualquier otra índole, así como los honorarios a administradores, comisarios y gerentes generales.
+III. Los honorarios a miembros de consejos directivos, de vigilancia, consultivos o de cualquier otra índole, así como los honorarios a administradores, comisarios y gerentes generales.
 
-Los honorarios a personas que presten servicios preponderantemente a un prestatario, siempre que los mismos se lleven a cabo en las instalaciones de este último.
+IV. Los honorarios a personas que presten servicios preponderantemente a un prestatario, siempre que los mismos se lleven a cabo en las instalaciones de este último.
 
 Para los efectos del párrafo anterior, se entiende que una persona presta servicios preponderantemente a un prestatario, cuando los ingresos que hubiera percibido de dicho prestatario en el año de calendario inmediato anterior, representen más del 50% del total de los ingresos obtenidos por la prestación de un servicio profesional.
 
 *REFORMADA, P.O. 24 DE DICIEMBRE DE 2024*
 
-Los ingresos que perciban las personas físicas de personas morales o de personas físicas, cuando opten por pagar el Impuesto Sobre la Renta conforme al capítulo de los ingresos por salarios y en general por la prestación de un servicio personal subordinado previsto en la Ley del Impuesto Sobre la Renta.
+V. Los ingresos que perciban las personas físicas de personas morales o de personas físicas, cuando opten por pagar el Impuesto Sobre la Renta conforme al capítulo de los ingresos por salarios y en general por la prestación de un servicio personal subordinado previsto en la Ley del Impuesto Sobre la Renta.
 
-Los pagos realizados a cooperativas, personas físicas, sociedades de cualquier tipo o asociaciones, por proporcionar servicios de personal a otras personas físicas o morales, para que dentro del territorio del Estado le presten servicios de personal, ya sea temporal, a destajo o en forma indefinida.
+VI. Los pagos realizados a cooperativas, personas físicas, sociedades de cualquier tipo o asociaciones, por proporcionar servicios de personal a otras personas físicas o morales, para que dentro del territorio del Estado le presten servicios de personal, ya sea temporal, a destajo o en forma indefinida.
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2012*
 
@@ -407,11 +407,11 @@ Las empresas que realicen erogaciones por concepto de salarios por la prestació
 
 *REFORMADO, P.O. 22 DE DICIEMBRE DE 2015*
 
-No se pagará el impuesto que se cause por las erogaciones correspondientes a las personas mayores o con discapacidad.
+I. No se pagará el impuesto que se cause por las erogaciones correspondientes a las personas mayores o con discapacidad.
 
 *REFORMADO, P.O. 22 DE DICIEMBRE DE 2015*
 
-Adicionalmente, tendrán derecho a las reducciones siguientes:
+II. Adicionalmente, tendrán derecho a las reducciones siguientes:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2020*
 
@@ -453,7 +453,7 @@ EXENCIONES
 
 Están exentas del pago de este impuesto:
 
-Las erogaciones que se cubran por concepto de:
+I. Las erogaciones que se cubran por concepto de:
 
 1\. Indemnizaciones derivadas de la rescisión o terminación de las relaciones de trabajo;
 
@@ -481,7 +481,7 @@ Las erogaciones que se cubran por concepto de:
 
 13\. Contraprestaciones cubiertas a trabajadores domésticos.
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
+II. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
 
 #### Capítulo CUARTO · IMPUESTO POR SERVICIOS DE HOSPEDAJE
 
@@ -581,27 +581,27 @@ Los contribuyentes personas físicas o personas morales, propietarios o poseedor
 
 *REFORMADA [N. DE E. REFORMADA Y REUBICADA], P.O. 26 DE DICIEMBRE DE 2023*
 
-Solicitar su inscripción en el Registro Estatal de Contribuyentes ante la Administración Fiscal del Estado, mediante la forma oficial que esta autorice, conforme a los requisitos establecidos en las reglas de carácter general de la materia.
+I. Solicitar su inscripción en el Registro Estatal de Contribuyentes ante la Administración Fiscal del Estado, mediante la forma oficial que esta autorice, conforme a los requisitos establecidos en las reglas de carácter general de la materia.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 26 DE DICIEMBRE DE 2023*
 
-Presentar ante las autoridades fiscales, los avisos de cambio de domicilio, nombre, razón social, suspensión o reanudación de actividades u obligaciones, clausura, fusión, escisión, liquidación de personas morales o cualquier otra circunstancia que modifique los datos aportados por el contribuyente, en las formas oficiales autorizadas.
+II. Presentar ante las autoridades fiscales, los avisos de cambio de domicilio, nombre, razón social, suspensión o reanudación de actividades u obligaciones, clausura, fusión, escisión, liquidación de personas morales o cualquier otra circunstancia que modifique los datos aportados por el contribuyente, en las formas oficiales autorizadas.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 26 DE DICIEMBRE DE 2023*
 
-Presentar cuando así lo soliciten las autoridades fiscales, los avisos, datos, documentos e informes en relación con este impuesto, dentro de los plazos y en los lugares señalados para tal efecto.
+III. Presentar cuando así lo soliciten las autoridades fiscales, los avisos, datos, documentos e informes en relación con este impuesto, dentro de los plazos y en los lugares señalados para tal efecto.
 
 *REFORMADA [N. DE E. REUBICADA], P.O. 26 DE DICIEMBRE DE 2023*
 
-Llevar contabilidad de conformidad con el Código Fiscal para el Estado de Coahuila de Zaragoza y efectuar los registros en la misma.
+IV. Llevar contabilidad de conformidad con el Código Fiscal para el Estado de Coahuila de Zaragoza y efectuar los registros en la misma.
 
 *REFORMADA [N. DE E. REUBICADA], P.O. 26 DE DICIEMBRE DE 2023*
 
-Llevar un registro detallado por nombre, o en su defecto, por placa de vehículo, de las personas a quienes se presta el servicio de hospedaje.
+V. Llevar un registro detallado por nombre, o en su defecto, por placa de vehículo, de las personas a quienes se presta el servicio de hospedaje.
 
 *ADICIONADA [N. DE E. REFORMADA Y REUBICADA], P.O. 26 DE DICIEMBRE DE 2023*
 
-Presentar las declaraciones mensuales de este impuesto, de conformidad con lo establecido en el presente Capítulo y en las reglas de carácter general.
+VI. Presentar las declaraciones mensuales de este impuesto, de conformidad con lo establecido en el presente Capítulo y en las reglas de carácter general.
 
 *[N. DE E. PERTENECE A LA FRACCIÓN VI, P.O. 4 DE JULIO DE 2025]*
 
@@ -739,11 +739,11 @@ OBLIGACIONES
 
 Son obligaciones de los contribuyentes de este impuesto las siguientes:
 
-Las personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades a que se refiere este capítulo, deberán registrar como domicilio fiscal estatal, el lugar en donde se realicen los actos o actividades objeto de este impuesto.
+I. Las personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades a que se refiere este capítulo, deberán registrar como domicilio fiscal estatal, el lugar en donde se realicen los actos o actividades objeto de este impuesto.
 
-Inscribirse en el Registro Estatal de Contribuyentes y presentar la autorización de impacto ambiental expedida por la Secretaría de Medio Ambiente.
+II. Inscribirse en el Registro Estatal de Contribuyentes y presentar la autorización de impacto ambiental expedida por la Secretaría de Medio Ambiente.
 
-Llevar un libro de registros de extracción en el que se hará constar diariamente la cantidad en metros cúbicos de material que se extraiga del suelo.
+III. Llevar un libro de registros de extracción en el que se hará constar diariamente la cantidad en metros cúbicos de material que se extraiga del suelo.
 
 ###### Artículo 47.
 
@@ -751,9 +751,9 @@ Llevar un libro de registros de extracción en el que se hará constar diariamen
 
 La Administración Fiscal General podrá establecer procedimientos para:
 
-El pago anticipado del impuesto, mediante la presentación de la declaración anual en el mes de enero correspondiente a todo el ejercicio fiscal, con base en las previsiones sobre producción anual, con sus ajustes anuales.
+I. El pago anticipado del impuesto, mediante la presentación de la declaración anual en el mes de enero correspondiente a todo el ejercicio fiscal, con base en las previsiones sobre producción anual, con sus ajustes anuales.
 
-Los contribuyentes de este impuesto, podrán pagar el mismo mediante una cuota fija mensual, la que será determinada por una estimativa que practiquen las autoridades fiscales. Para ello, dichas autoridades obtendrán el valor estimado mensual de las actividades por el que el contribuyente este obligado al pago de este impuesto, pudiendo considerar el valor estimado de dichas actividades durante un año calendario, en cuyo caso dicho valor se dividirá entre doce para obtener el valor de las actividades mensuales estimadas.
+II. Los contribuyentes de este impuesto, podrán pagar el mismo mediante una cuota fija mensual, la que será determinada por una estimativa que practiquen las autoridades fiscales. Para ello, dichas autoridades obtendrán el valor estimado mensual de las actividades por el que el contribuyente este obligado al pago de este impuesto, pudiendo considerar el valor estimado de dichas actividades durante un año calendario, en cuyo caso dicho valor se dividirá entre doce para obtener el valor de las actividades mensuales estimadas.
 
 #### Capítulo SEXTO · DEL IMPUESTO SOBRE INGRESOS POR PREMIOS DERIVADOS DE LOTERIAS, RIFAS, SORTEOS, JUEGOS CON APUESTAS Y CONCURSOS
 
@@ -819,9 +819,9 @@ OBLIGACIONES
 
 Quienes entreguen los premios a que se refiere este Capítulo, además de efectuar las retenciones de este impuesto tendrán las obligaciones siguientes:
 
-Proporcionar cuando así lo solicite el interesado constancia de retención de impuesto a la persona que obtenga el premio; y
+I. Proporcionar cuando así lo solicite el interesado constancia de retención de impuesto a la persona que obtenga el premio; y
 
-Conservar de conformidad con el Código Fiscal para el Estado de Coahuila de Zaragoza, la documentación relacionada con las constancias de entrega de premios y retenciones del impuesto.
+II. Conservar de conformidad con el Código Fiscal para el Estado de Coahuila de Zaragoza, la documentación relacionada con las constancias de entrega de premios y retenciones del impuesto.
 
 #### Capítulo SEPTIMO · DEL IMPUESTO PARA EL FOMENTO A LA EDUCACIÓN Y DE LA SEGURIDAD PÚBLICA EN EL ESTADO
 
@@ -873,7 +873,7 @@ EXENCIONES
 
 Están exentas del pago de este impuesto, las erogaciones que se cubran por concepto de:
 
-Impuestos
+I. Impuestos
 
 1\. Impuesto Sobre Nóminas
 
@@ -885,7 +885,7 @@ Impuestos
 
 5\. Impuesto Adicional Sobre los Derechos que se causen por los Servicios de Registro Público
 
-Derechos
+II. Derechos
 
 *REFORMADO, P.O. 26 DE DICIEMBRE DE 2023*
 
@@ -911,11 +911,11 @@ TARIFA
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-El examen de todo documento público o privado que se presente para su inscripción, cuando se rehúse esta por no ser procedente o cuando se devuelva sin inscribir a petición del interesado o por resolución judicial, se pagará \$713.00 (SETECIENTOS TRECE PESOS 00/100 M.N.).
+I. El examen de todo documento público o privado que se presente para su inscripción, cuando se rehúse esta por no ser procedente o cuando se devuelva sin inscribir a petición del interesado o por resolución judicial, se pagará \$713.00 (SETECIENTOS TRECE PESOS 00/100 M.N.).
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2025*
 
-Se pagará una cuota de \$26,726.00 (VEINTISEIS MIL SETECIENTOS VEINTISEIS PESOS 00/100 M.N.), en los siguientes supuestos:
+II. Se pagará una cuota de \$26,726.00 (VEINTISEIS MIL SETECIENTOS VEINTISEIS PESOS 00/100 M.N.), en los siguientes supuestos:
 
 *REFORMADO, P.O. 19 DE DICIEMBRE DE 2017*
 
@@ -957,25 +957,25 @@ Además de los servicios por la inscripción de los actos jurídicos que conform
 
 Por otros servicios:
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
+I. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-El depósito de cualquier otro documento, \$356.00 (TRESCIENTOS CINCUENTA Y SEIS PESOS 00/100 M.N.).
+II. El depósito de cualquier otro documento, \$356.00 (TRESCIENTOS CINCUENTA Y SEIS PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-La expedición de certificados de no antecedentes registrales de inmuebles, \$1,319.00 (UN MIL TRESCIENTOS DIECINUEVE PESOS 00/100 M.N.).
+III. La expedición de certificados de no antecedentes registrales de inmuebles, \$1,319.00 (UN MIL TRESCIENTOS DIECINUEVE PESOS 00/100 M.N.).
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2019)
+IV. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2019)
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-La búsqueda y/o constancia de información, solicitados por autoridades de la Federación, Entidades Federativas, Municipios u organismos de estos, por cada inmueble, o persona física o moral \$356.00 (TRESCIENTOS CINCUENTA Y SEIS PESOS 00/100 M.N.).
+V. La búsqueda y/o constancia de información, solicitados por autoridades de la Federación, Entidades Federativas, Municipios u organismos de estos, por cada inmueble, o persona física o moral \$356.00 (TRESCIENTOS CINCUENTA Y SEIS PESOS 00/100 M.N.).
 
 *REFORMADA [N. DE E. CON SUS NUMERALES], P.O. 31 DE DICIEMBRE DE 2019*
 
-La expedición de certificados o certificaciones relativos a las constancias del Registro:
+VI. La expedición de certificados o certificaciones relativos a las constancias del Registro:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -1003,13 +1003,13 @@ La expedición de certificados o certificaciones relativos a las constancias del
 
 7\. Constancia de historial registral que no cuente con folio real electrónico, \$1,319.00 (UN MIL TRESCIENTOS DIECINUEVE PESOS 00/100 M.N.).
 
-(DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
+VII. (DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
+VIII. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
 
-(DEROGADA, P.O. 19 DE DICIEMBRE DE 2017)
+IX. (DEROGADA, P.O. 19 DE DICIEMBRE DE 2017)
 
-(DEROGADA, P.O. 27 DE DICIEMBRE DE 2022)
+X. (DEROGADA, P.O. 27 DE DICIEMBRE DE 2022)
 
 ###### Artículo 57.
 
@@ -1059,29 +1059,29 @@ Los pagos realizados previamente a la prestación del servicio, se considerarán
 
 Para la determinación de los derechos que establece la Primera Parte de esta Sección, serán aplicables las siguientes reglas:
 
-(DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
+I. (DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
 
-(DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
+II. (DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
 
-(DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
+III. (DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
 
-(DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
+IV. (DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2020*
 
-Toda transmisión de bienes o derechos reales que se realice por contrato o por resolución judicial, cuando en ella queden comprendidos varios bienes, se pagará sobre cada uno de ellos.
+V. Toda transmisión de bienes o derechos reales que se realice por contrato o por resolución judicial, cuando en ella queden comprendidos varios bienes, se pagará sobre cada uno de ellos.
 
-(DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
+VI. (DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
 
-(DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
+VII. (DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
 
-(DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
+VIII. (DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
 
-(DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
+IX. (DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-Para el cobro de los derechos que se establecen en esta Sección, cuando un mismo documento origine dos o más asientos, se causarán derechos por cada uno de estos.
+X. Para el cobro de los derechos que se establecen en esta Sección, cuando un mismo documento origine dos o más asientos, se causarán derechos por cada uno de estos.
 
 SEGUNDA PARTE
 
@@ -1097,11 +1097,11 @@ TARIFA
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-El examen de todo documento público o privado que se presente para su inscripción, cuando se rehúse esta por no ser procedente o cuando se devuelva sin inscribir a petición del interesado o por resolución judicial deniegue por causas insubsanables, o cuando no se cumpla con los requisitos exigidos en la suspensión, se pagará \$713.00 (SETECIENTOS TRECE PESOS 00/100 M.N.).
+I. El examen de todo documento público o privado que se presente para su inscripción, cuando se rehúse esta por no ser procedente o cuando se devuelva sin inscribir a petición del interesado o por resolución judicial deniegue por causas insubsanables, o cuando no se cumpla con los requisitos exigidos en la suspensión, se pagará \$713.00 (SETECIENTOS TRECE PESOS 00/100 M.N.).
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2025*
 
-Se pagará una cuota de \$26,726.00 (VEINTISEIS MIL SETECIENTOS VEINTISEIS PESOS 00/100 M.N.), en los siguientes supuestos:
+II. Se pagará una cuota de \$26,726.00 (VEINTISEIS MIL SETECIENTOS VEINTISEIS PESOS 00/100 M.N.), en los siguientes supuestos:
 
 *REFORMADO, P.O. 19 DE DICIEMBRE DE 2017*
 
@@ -1119,9 +1119,9 @@ Se pagará una cuota de \$26,726.00 (VEINTISEIS MIL SETECIENTOS VEINTISEIS PESOS
 
 Además de los servicios por la inscripción de los actos jurídicos que conforme a esta fracción deban registrarse, incluyen los costos por su revisión, calificación de procedencia, la publicidad y disposición de los asientos registrales digitales, así como la utilización de recursos materiales, humanos y tecnologías de la información para la clasificación y presentación de la información y en lo general todo aquello que genere una adecuada conservación y archivo perene de los documentos que se resguardan.
 
-(DEROGADA, P.O. 19 DE DICIEMBRE DE 2017)
+III. (DEROGADA, P.O. 19 DE DICIEMBRE DE 2017)
 
-(DEROGADA, P.O. 19 DE DICIEMBRE DE 2017)
+IV. (DEROGADA, P.O. 19 DE DICIEMBRE DE 2017)
 
 ###### Artículo 61.
 
@@ -1137,9 +1137,9 @@ Además de los servicios por la inscripción de los actos jurídicos que conform
 
 Por otros Servicios:
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2019)
+I. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2019)
 
-La expedición de certificados o certificaciones relativos a constancias del registro:
+II. La expedición de certificados o certificaciones relativos a constancias del registro:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -1157,15 +1157,15 @@ La expedición de certificados o certificaciones relativos a constancias del reg
 
 5\. (DEROGADO, P.O. 26 DE DICIEMBRE DE 2023)
 
-(DEROGADA, P.O. 19 DE DICIEMBRE DE 2017)
+III. (DEROGADA, P.O. 19 DE DICIEMBRE DE 2017)
 
-(DEROGADA, P.O. 19 DE DICIEMBRE DE 2017)
+IV. (DEROGADA, P.O. 19 DE DICIEMBRE DE 2017)
 
-(DEROGADA, P.O. 27 DE DICIEMBRE DE 2022)
+V. (DEROGADA, P.O. 27 DE DICIEMBRE DE 2022)
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-La búsqueda y/o constancia solicitada por autoridades de la Federación, Entidades Federativas, Municipios u Organismos de estos por cada inmueble o persona física o moral, \$356.00 (TRESCIENTOS CINCUENTA Y SEIS PESOS 00/100 M.N.).
+VI. La búsqueda y/o constancia solicitada por autoridades de la Federación, Entidades Federativas, Municipios u Organismos de estos por cada inmueble o persona física o moral, \$356.00 (TRESCIENTOS CINCUENTA Y SEIS PESOS 00/100 M.N.).
 
 *ADICIONADO [N. DE E. REFORMADO], P.O. 31 DE DICIEMBRE DE 2019*
 
@@ -1183,21 +1183,21 @@ El pago de estos derechos deberá efectuarse en línea a través del portal de p
 
 La determinación del pago del derecho que establece el artículo 60, se sujetará además a las siguientes reglas:
 
-(DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
+I. (DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
 
-Cuando un mismo título origine dos o más inscripciones, los derechos se causarán por cada una de ellas;
+II. Cuando un mismo título origine dos o más inscripciones, los derechos se causarán por cada una de ellas;
 
-(DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
+III. (DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
 
-Cuando deban hacerse inscripciones de distintas operaciones que deriven de la constitución o disolución de alguna sociedad mercantil, se causarán los derechos por la inscripción en la Sección de Comercio, independientemente de los que causen las otras inscripciones.
+IV. Cuando deban hacerse inscripciones de distintas operaciones que deriven de la constitución o disolución de alguna sociedad mercantil, se causarán los derechos por la inscripción en la Sección de Comercio, independientemente de los que causen las otras inscripciones.
 
-(DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
+V. (DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
 
 *REFORMADA, P.O. 24 DE DICIEMBRE DE 2024*
 
-Si en una misma escritura se consignaren diversos contratos se pagará por cada inscripción registral, con arreglo al artículo 60, fracción II.
+VI. Si en una misma escritura se consignaren diversos contratos se pagará por cada inscripción registral, con arreglo al artículo 60, fracción II.
 
-(DEROGADA, P.O. 24 DE DICIEMBRE DE 2024)
+VII. (DEROGADA, P.O. 24 DE DICIEMBRE DE 2024)
 
 *ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 31 DE DICIEMBRE DE 2018*
 
@@ -1213,15 +1213,15 @@ Son objeto de estos Derechos, los Servicios Catastrales que presta el Instituto 
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Búsquedas a nombre de propietarios, poseedores, usufructuarios, herederos y entidades públicas relacionadas con la información catastral, geográfica y cartográfica, de inexistencia de registro, y en general de datos que formen parte del acervo catastral del Estado de Coahuila \$418.00 (CUATROCIENTOS DIECIOCHO PESOS 00/100 M.N.) por cada predio.
+I. Búsquedas a nombre de propietarios, poseedores, usufructuarios, herederos y entidades públicas relacionadas con la información catastral, geográfica y cartográfica, de inexistencia de registro, y en general de datos que formen parte del acervo catastral del Estado de Coahuila \$418.00 (CUATROCIENTOS DIECIOCHO PESOS 00/100 M.N.) por cada predio.
 
 (REPUBLICADA, P.O. 26 DE DICIEMBRE DE 2023)
 
-Por la realización y emisión del avalúo catastral de predios urbanos y rústicos, el 1.8 al millar del valor concluido. El avalúo tendrá vigencia exclusivamente durante el ejercicio fiscal en el que sea emitido.
+II. Por la realización y emisión del avalúo catastral de predios urbanos y rústicos, el 1.8 al millar del valor concluido. El avalúo tendrá vigencia exclusivamente durante el ejercicio fiscal en el que sea emitido.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-Certificados catastrales
+III. Certificados catastrales
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -1233,7 +1233,7 @@ Certificados catastrales
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-Servicios fotogramétricos consistentes en:
+IV. Servicios fotogramétricos consistentes en:
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2018*
 
@@ -1241,15 +1241,15 @@ Servicios fotogramétricos consistentes en:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Fotografía aérea, copias de contacto de 23 x 23 cms \$664.00 (SEISCIENTOS SESENTA Y CUATRO PESOS 00/100 M.N.) cada una.
+a) Fotografía aérea, copias de contacto de 23 x 23 cms \$664.00 (SEISCIENTOS SESENTA Y CUATRO PESOS 00/100 M.N.) cada una.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Coordenadas de puntos de control orientados con el Sistema Global de Posicionamiento \$2,972.00 (DOS MIL NOVECIENTOS SETENTA Y DOS PESOS 00/100 M.N.) cada una.
+b) Coordenadas de puntos de control orientados con el Sistema Global de Posicionamiento \$2,972.00 (DOS MIL NOVECIENTOS SETENTA Y DOS PESOS 00/100 M.N.) cada una.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2018*
 
-Servicios de copiado
+V. Servicios de copiado
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2018*
 
@@ -1257,11 +1257,11 @@ Servicios de copiado
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Hasta 30 x 30 cms \$45.00 (CUARENTA Y CINCO PESOS 00/100 M.N.).
+a) Hasta 30 x 30 cms \$45.00 (CUARENTA Y CINCO PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-En tamaños mayores, por cada decímetro cuadrado adicional o fracción \$11.00 (ONCE PESOS 00/100 M.N.).
+b) En tamaños mayores, por cada decímetro cuadrado adicional o fracción \$11.00 (ONCE PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -1273,11 +1273,11 @@ En tamaños mayores, por cada decímetro cuadrado adicional o fracción \$11.00 
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Escala 1:10000 \$1,095.00 (UN MIL NOVENTA Y CINCO PESOS 00/100 M.N.).
+a) Escala 1:10000 \$1,095.00 (UN MIL NOVENTA Y CINCO PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Escalas mayores a 1:10000 \$721.00 (SETECIENTOS VEINTIUN PESOS 00/100 M.N.).
+b) Escalas mayores a 1:10000 \$721.00 (SETECIENTOS VEINTIUN PESOS 00/100 M.N.).
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2018*
 
@@ -1285,31 +1285,31 @@ Escalas mayores a 1:10000 \$721.00 (SETECIENTOS VEINTIUN PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-De la lámina catastral escala 1:1000 a \$1,944.00 (UN MIL NOVECIENTOS CUARENTA Y CUATRO PESOS 00/100 M.N.).
+a) De la lámina catastral escala 1:1000 a \$1,944.00 (UN MIL NOVECIENTOS CUARENTA Y CUATRO PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-De la manzana catastral escala 1:1000 a \$684.00 (SEISCIENTOS OCHENTA Y CUATRO PESOS 00/100 M.N.).
+b) De la manzana catastral escala 1:1000 a \$684.00 (SEISCIENTOS OCHENTA Y CUATRO PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por servicios no incluidos en fracciones anteriores de \$75.00 (SETENTA Y CINCO PESOS 00/100 M.N.) a \$1,024.00 (UN MIL VEINTICUATRO PESOS 00/100 M.N.).
+VI. Por servicios no incluidos en fracciones anteriores de \$75.00 (SETENTA Y CINCO PESOS 00/100 M.N.) a \$1,024.00 (UN MIL VEINTICUATRO PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por servicio de validación de la clave catastral y folio real, para su vinculación, \$209.00 (DOSCIENTOS NUEVE PESOS 00/100 M.N.).
+VII. Por servicio de validación de la clave catastral y folio real, para su vinculación, \$209.00 (DOSCIENTOS NUEVE PESOS 00/100 M.N.).
 
 *ADICIONADA [N. DE E. REFORMADA CON SUS INCISOS], P.O. 31 DE DICIEMBRE DE 2019*
 
-Formatos catastrales valorados.
+VIII. Formatos catastrales valorados.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Forma de declaración para el pago del Impuesto Sobre Adquisición de Inmuebles, en original y cinco copias, así como folio de control \$386.00 (TRESCIENTOS OCHENTA Y SEIS PESOS 00/100 M.N.), por cada juego.
+a) Forma de declaración para el pago del Impuesto Sobre Adquisición de Inmuebles, en original y cinco copias, así como folio de control \$386.00 (TRESCIENTOS OCHENTA Y SEIS PESOS 00/100 M.N.), por cada juego.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Exclusivamente para el uso en programas de regularización de tenencia de la tierra a través de CERTTURC, RAN, CEV, programas sociales implementados por los municipios, así como el pago de las reposiciones por errores administrativos que sean cometidos por el personal técnico adscrito a este Instituto, el costo de la forma de declaración para el pago del Impuesto Sobre Adquisición de Inmuebles, en original y cinco copias, así como folio de control, será de \$18.00 (DIECIOCHO PESOS 00/100 M.N.).
+b) Exclusivamente para el uso en programas de regularización de tenencia de la tierra a través de CERTTURC, RAN, CEV, programas sociales implementados por los municipios, así como el pago de las reposiciones por errores administrativos que sean cometidos por el personal técnico adscrito a este Instituto, el costo de la forma de declaración para el pago del Impuesto Sobre Adquisición de Inmuebles, en original y cinco copias, así como folio de control, será de \$18.00 (DIECIOCHO PESOS 00/100 M.N.).
 
 ##### Sección SEGUNDA · POR SERVICIOS DEL REGISTRO CIVIL
 
@@ -1325,71 +1325,71 @@ TARIFA
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-REGISTRO DE NACIMIENTOS, \$150.00 (CIENTO CINCUENTA PESOS 00/100 M.N.);
+I. REGISTRO DE NACIMIENTOS, \$150.00 (CIENTO CINCUENTA PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Registro de reconocimientos, \$274.00 (DOSCIENTOS SETENTA Y CUATRO PESOS 00/100 M.N.);
+II. Registro de reconocimientos, \$274.00 (DOSCIENTOS SETENTA Y CUATRO PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Inscripción actas de tutela de ejecutorias que declaren la ausencia, la presunción de muerte o que se ha perdido la capacidad legal para administrar bienes; o bien, de las resoluciones que rectifiquen o modifiquen un acta del Registro Civil, \$782.00 (SETECIENTOS OCHENTA Y DOS PESOS 00/100 M.N.);
+III. Inscripción actas de tutela de ejecutorias que declaren la ausencia, la presunción de muerte o que se ha perdido la capacidad legal para administrar bienes; o bien, de las resoluciones que rectifiquen o modifiquen un acta del Registro Civil, \$782.00 (SETECIENTOS OCHENTA Y DOS PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Registro de matrimonios, \$1,025.00 (UN MIL VEINTICINCO PESOS 00/100 M.N.);
+IV. Registro de matrimonios, \$1,025.00 (UN MIL VEINTICINCO PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Registro de divorcios, \$1,025.00 (UN MIL VEINTICINCO PESOS 00/100 M.N.);
+V. Registro de divorcios, \$1,025.00 (UN MIL VEINTICINCO PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Registro de defunciones, \$126.00 (CIENTO VEINTISEIS PESOS 00/100 M.N.);
+VI. Registro de defunciones, \$126.00 (CIENTO VEINTISEIS PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Inscripción de actos o hechos registrados en el extranjero, \$782.00 (SETECIENTOS OCHENTA Y DOS PESOS 00/100 M.N.);
+VII. Inscripción de actos o hechos registrados en el extranjero, \$782.00 (SETECIENTOS OCHENTA Y DOS PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Registro de Pacto Civil de Solidaridad, \$1,013.00 (UN MIL TRECE PESOS 00/100 M.N.);
+VIII. Registro de Pacto Civil de Solidaridad, \$1,013.00 (UN MIL TRECE PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Registro de terminación de Pacto Civil de Solidaridad, \$1,013.00 (UN MIL TRECE PESOS 00/100 M.N.);
+IX. Registro de terminación de Pacto Civil de Solidaridad, \$1,013.00 (UN MIL TRECE PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Anotaciones en los registros por mandato judicial o a petición de la parte interesada, \$274.00 (DOSCIENTOS SETENTA Y CUATRO PESOS 00/100 M.N.);
+X. Anotaciones en los registros por mandato judicial o a petición de la parte interesada, \$274.00 (DOSCIENTOS SETENTA Y CUATRO PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Expedición de copias certificadas, \$164.00 (CIENTO SESENTA Y CUATRO PESOS 00/100 M.N.), por hoja; Para efectos de esta fracción, los oficiales de Registro Civil pagarán la cantidad de \$150.00 (CIENTO CINCUENTA PESOS 00/100 M.N.) por la expedición del formato correspondiente.
+XI. Expedición de copias certificadas, \$164.00 (CIENTO SESENTA Y CUATRO PESOS 00/100 M.N.), por hoja; Para efectos de esta fracción, los oficiales de Registro Civil pagarán la cantidad de \$150.00 (CIENTO CINCUENTA PESOS 00/100 M.N.) por la expedición del formato correspondiente.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Impresión de copias certificadas de otros Estados, a través de procesos sistematizados o de interconexión de redes informáticas del Registro Civil \$291.00 (DOSCIENTOS NOVENTA Y UN PESOS 00/100 M.N.).
+XII. Impresión de copias certificadas de otros Estados, a través de procesos sistematizados o de interconexión de redes informáticas del Registro Civil \$291.00 (DOSCIENTOS NOVENTA Y UN PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Rectificaciones relativas a actas del Registro Civil, \$604.00 (SEISCIENTOS CUATRO PESOS 00/100 M.N.);
+XIII. Rectificaciones relativas a actas del Registro Civil, \$604.00 (SEISCIENTOS CUATRO PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Expedición de certificados de inexistencia y cualquier otra clase de constancia relativa al Registro Civil, \$274.00 (DOSCIENTOS SETENTA Y CUATRO PESOS 00/100 M.N.);
+XIV. Expedición de certificados de inexistencia y cualquier otra clase de constancia relativa al Registro Civil, \$274.00 (DOSCIENTOS SETENTA Y CUATRO PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Búsqueda de actas en el Registro Civil, \$133.00 (CIENTO TREINTA Y TRES PESOS 00/100 M.N.);
+XV. Búsqueda de actas en el Registro Civil, \$133.00 (CIENTO TREINTA Y TRES PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por otros servicios no especificados, \$300.00 (TRESCIENTOS PESOS 00/100 M.N.).
+XVI. Por otros servicios no especificados, \$300.00 (TRESCIENTOS PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Constancia de Concubinato, \$320.00 (TRESCIENTOS VEINTE PESOS 00/100 M.N.).
+XVII. Constancia de Concubinato, \$320.00 (TRESCIENTOS VEINTE PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -1397,7 +1397,7 @@ XVII-A. Constancia de terminación de Concubinato, \$320.00 (TRESCIENTOS VEINTE 
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Reconocimiento de Identidad de Género, \$708.00 (SETECIENTOS OCHO PESOS 00/100 M.N.).
+XVIII. Reconocimiento de Identidad de Género, \$708.00 (SETECIENTOS OCHO PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2019*
 
@@ -1421,15 +1421,15 @@ TARIFA
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Certificaciones, \$77.00 (SETENTA Y SIETE PESOS 00/100 M.N.), por hoja;
+I. Certificaciones, \$77.00 (SETENTA Y SIETE PESOS 00/100 M.N.), por hoja;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Apostillar documentos, \$437.00 (CUATROCIENTOS TREINTA Y SIETE PESOS 00/100 M.N.);
+II. Apostillar documentos, \$437.00 (CUATROCIENTOS TREINTA Y SIETE PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Presentación de examen para obtener patente de aspirante a notario, \$75,476.00 (SETENTA Y CINCO MIL CUATROCIENTOS SETENTA Y SEIS PESOS 00/100 M.N.);
+III. Presentación de examen para obtener patente de aspirante a notario, \$75,476.00 (SETENTA Y CINCO MIL CUATROCIENTOS SETENTA Y SEIS PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -1437,11 +1437,11 @@ III-A. Presentación de examen de Notario Adjunto \$14,592.00 (CATORCE MIL QUINI
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Expedición de patente de aspirante a notario, \$97,790.00 (NOVENTA Y SIETE MIL SETECIENTOS NOVENTA PESOS 00/100 M.N.);
+IV. Expedición de patente de aspirante a notario, \$97,790.00 (NOVENTA Y SIETE MIL SETECIENTOS NOVENTA PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Presentación de examen de selección para obtener la expedición de Fiat Notarial, \$120,795.00 (CIENTO VEINTE MIL SETECIENTOS NOVENTA Y CINCO PESOS 00/100 M.N.);
+V. Presentación de examen de selección para obtener la expedición de Fiat Notarial, \$120,795.00 (CIENTO VEINTE MIL SETECIENTOS NOVENTA Y CINCO PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -1449,79 +1449,79 @@ V-A. Designación de Notario Adjunto \$36,483.00 (TREINTA Y SEIS MIL CUATROCIENT
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Expedición de Fiat Notarial, \$605,375.00 (SEISCIENTOS CINCO MIL TRESCIENTOS SETENTA Y CINCO PESOS 00/100 M.N.);
+VI. Expedición de Fiat Notarial, \$605,375.00 (SEISCIENTOS CINCO MIL TRESCIENTOS SETENTA Y CINCO PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Expedición de constancia de Función Notarial, \$977.00 (NOVECIENTOS SETENTA Y SIETE PESOS 00/100 M.N.);
+VII. Expedición de constancia de Función Notarial, \$977.00 (NOVECIENTOS SETENTA Y SIETE PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Expedición de certificados de necesidad, para adquisición de terrenos que hagan las sociedades mercantiles, según lo establecido en el artículo 27, fracción IV de la Constitución Política de los Estados Unidos Mexicanos, \$9,686.00 (NUEVE MIL SEISCIENTOS OCHENTA Y SEIS PESOS 00/100 M.N.);
+VIII. Expedición de certificados de necesidad, para adquisición de terrenos que hagan las sociedades mercantiles, según lo establecido en el artículo 27, fracción IV de la Constitución Política de los Estados Unidos Mexicanos, \$9,686.00 (NUEVE MIL SEISCIENTOS OCHENTA Y SEIS PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por la revisión de documentos requeridos para la celebración de eventos tradicionales \$2,419.00 (DOS MIL CUATROCIENTOS DIECINUEVE PESOS 00/100 M.N.);
+IX. Por la revisión de documentos requeridos para la celebración de eventos tradicionales \$2,419.00 (DOS MIL CUATROCIENTOS DIECINUEVE PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Legalización de firmas en cualquier documento, \$371.00 (TRESCIENTOS SETENTA Y UN PESOS 00/100 M.N.), por firma;
+X. Legalización de firmas en cualquier documento, \$371.00 (TRESCIENTOS SETENTA Y UN PESOS 00/100 M.N.), por firma;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Expedición de copias certificadas de constancias existentes en las Oficinas Públicas: primera hoja \$76.00 (SETENTA Y SEIS PESOS 00/100 M.N.); cada hoja subsecuente \$5.00 (CINCO PESOS 00/100 M.N.);
+XI. Expedición de copias certificadas de constancias existentes en las Oficinas Públicas: primera hoja \$76.00 (SETENTA Y SEIS PESOS 00/100 M.N.); cada hoja subsecuente \$5.00 (CINCO PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Certificaciones de hechos ocurridos en presencia de la autoridad: primera hoja \$76.00 (SETENTA Y SEIS PESOS 00/100 M.N.); cada hoja subsecuente \$5.00 (CINCO PESOS 00/100 M.N.);
+XII. Certificaciones de hechos ocurridos en presencia de la autoridad: primera hoja \$76.00 (SETENTA Y SEIS PESOS 00/100 M.N.); cada hoja subsecuente \$5.00 (CINCO PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Legalización de firmas de notarios, de funcionarios estatales y municipales y de documentos del registro civil, \$371.00 (TRESCIENTOS SETENTA Y UN PESOS 00/100 M.N.) por firma;
+XIII. Legalización de firmas de notarios, de funcionarios estatales y municipales y de documentos del registro civil, \$371.00 (TRESCIENTOS SETENTA Y UN PESOS 00/100 M.N.) por firma;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Exhorto y legalización de firmas de éste a otro Estado, \$880.00 (OCHOCIENTOS OCHENTA PESOS 00/100 M.N.);
+XIV. Exhorto y legalización de firmas de éste a otro Estado, \$880.00 (OCHOCIENTOS OCHENTA PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Exhorto de otro Estado a éste, \$937.00 (NOVECIENTOS TREINTA Y SIETE PESOS 00/100 M.N.);
+XV. Exhorto de otro Estado a éste, \$937.00 (NOVECIENTOS TREINTA Y SIETE PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Búsqueda de antecedentes notariales por año o por notario, \$479.00 (CUATROCIENTOS SETENTA Y NUEVE PESOS 00/100 M.N.);
+XVI. Búsqueda de antecedentes notariales por año o por notario, \$479.00 (CUATROCIENTOS SETENTA Y NUEVE PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Expedición de testimonios de instrumentos notariales hasta por 10 hojas, \$3,621.00 (TRES MIL SEISCIENTOS VEINTIUN PESOS 00/100 M.N.); por hoja adicional de los testimonios \$301.00 (TRESCIENTOS Y UN PESOS 00/100 M.N.);
+XVII. Expedición de testimonios de instrumentos notariales hasta por 10 hojas, \$3,621.00 (TRES MIL SEISCIENTOS VEINTIUN PESOS 00/100 M.N.); por hoja adicional de los testimonios \$301.00 (TRESCIENTOS Y UN PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Expedición de segundos testimonios que obren en la Dirección de Notarías, \$624.00 (SEISCIENTOS VEINTICUATRO PESOS 00/100 M.N.);
+XVIII. Expedición de segundos testimonios que obren en la Dirección de Notarías, \$624.00 (SEISCIENTOS VEINTICUATRO PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Certificación de existencia o inexistencia de testamento por testador, \$496.00 (CUATROCIENTOS NOVENTA Y SEIS PESOS 00/100 M.N.).
+XIX. Certificación de existencia o inexistencia de testamento por testador, \$496.00 (CUATROCIENTOS NOVENTA Y SEIS PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Expedición de copias certificadas de instrumentos notariales, \$232.00 (DOSCIENTOS TREINTA Y DOS PESOS 00/100 M.N.), cada una de las primeras diez hojas y a partir de la onceava \$111.00 (CIENTO ONCE PESOS 00/100 M.N.) por hoja;
+XX. Expedición de copias certificadas de instrumentos notariales, \$232.00 (DOSCIENTOS TREINTA Y DOS PESOS 00/100 M.N.), cada una de las primeras diez hojas y a partir de la onceava \$111.00 (CIENTO ONCE PESOS 00/100 M.N.) por hoja;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Expedición de copias simples de instrumentos notariales, \$115.00 (CIENTO QUINCE PESOS 00/100 M.N.), cada una de las primeras diez hojas y a partir de la onceava \$57.00 (CINCUENTA Y SIETE PESOS 00/100 M.N), por hoja;
+XXI. Expedición de copias simples de instrumentos notariales, \$115.00 (CIENTO QUINCE PESOS 00/100 M.N.), cada una de las primeras diez hojas y a partir de la onceava \$57.00 (CINCUENTA Y SIETE PESOS 00/100 M.N), por hoja;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Expedición de copias certificadas de expedientes administrativos o personales de notarios, \$57.00 (CINCUENTA Y SIETE PESOS 00/100 M.N) por hoja;
+XXII. Expedición de copias certificadas de expedientes administrativos o personales de notarios, \$57.00 (CINCUENTA Y SIETE PESOS 00/100 M.N) por hoja;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Peritajes desahogados en la Dirección de Notarias \$2,315.00 (DOS MIL TRESCIENTOS QUINCE PESOS 00/100 M.N.).
+XXIII. Peritajes desahogados en la Dirección de Notarias \$2,315.00 (DOS MIL TRESCIENTOS QUINCE PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Autorización para cambio de distrito notarial y/o autorización de cambio de Municipio, dentro del mismo distrito notarial, \$483,130.00 (CUATROCIENTOS OCHENTA Y TRES MIL CIENTO TREINTA PESOS 00/100 M.N.);
+XXIV. Autorización para cambio de distrito notarial y/o autorización de cambio de Municipio, dentro del mismo distrito notarial, \$483,130.00 (CUATROCIENTOS OCHENTA Y TRES MIL CIENTO TREINTA PESOS 00/100 M.N.);
 
 (REPUBLICADO [N. DE E. ESTE PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2025)
 
@@ -1529,15 +1529,15 @@ XXIV-A. Expedición de credenciales:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Para Notario \$668.00 (SEISCIENTOS SESENTA Y OCHO PESOS 00/100 M.N.), por dos años.
+a) Para Notario \$668.00 (SEISCIENTOS SESENTA Y OCHO PESOS 00/100 M.N.), por dos años.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Para gestor de Notario \$535.00 (QUINIENTOS TREINTA Y CINCO PESOS 00/100 M.N.).
+b) Para gestor de Notario \$535.00 (QUINIENTOS TREINTA Y CINCO PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Reposición de credencial para Notario o Gestor \$461.00 (CUATROCIENTOS SESENTA Y UN PESOS 00/100 M.N.).
+c) Reposición de credencial para Notario o Gestor \$461.00 (CUATROCIENTOS SESENTA Y UN PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -1553,33 +1553,33 @@ XXIV-D. Expedición de constancia de actualización de conocimientos para ejerce
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Autorización de exhumación de cadáveres para ser reinhumados en el mismo panteón \$463.00 (CUATROCIENTOS SESENTA Y TRES PESOS 00/100 M.N.);
+XXV. Autorización de exhumación de cadáveres para ser reinhumados en el mismo panteón \$463.00 (CUATROCIENTOS SESENTA Y TRES PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Autorización para la exhumación de cadáveres para ser reinhumados en otro panteón dentro del mismo municipio \$643.00 (SEISCIENTOS CUARENTA Y TRES PESOS 00/100 M.N.);
+XXVI. Autorización para la exhumación de cadáveres para ser reinhumados en otro panteón dentro del mismo municipio \$643.00 (SEISCIENTOS CUARENTA Y TRES PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Autorización para la exhumación de cadáveres para ser reinhumados en otros municipios del Estado \$820.00 (OCHOCIENTOS VEINTE PESOS 00/100 M.N.);
+XXVII. Autorización para la exhumación de cadáveres para ser reinhumados en otros municipios del Estado \$820.00 (OCHOCIENTOS VEINTE PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Autorización para la exhumación de cadáveres para ser reinhumados fuera del Estado \$1,228.00 (UN MIL DOSCIENTOS VEINTIOCHO PESOS 00/100 M.N.);
+XXVIII. Autorización para la exhumación de cadáveres para ser reinhumados fuera del Estado \$1,228.00 (UN MIL DOSCIENTOS VEINTIOCHO PESOS 00/100 M.N.);
 
 Las autorizaciones a que se refieren las fracciones XXV, XXVI, XXVII y XXVIII se expedirán previo cumplimiento de los requisitos exigidos por la Ley Estatal de Salud;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por el trámite de pasaporte ordinario mexicano que se realice en las oficinas de enlace con la Secretaría de Relaciones Exteriores, \$1,896.00 (UN MIL OCHOCIENTOS NOVENTA Y SEIS PESOS 00/100 M.N.).
+XXIX. Por el trámite de pasaporte ordinario mexicano que se realice en las oficinas de enlace con la Secretaría de Relaciones Exteriores, \$1,896.00 (UN MIL OCHOCIENTOS NOVENTA Y SEIS PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por el trámite del permiso a que se refiere el artículo 27 Constitucional que se realice en las oficinas de enlace con la Secretaría de Relaciones Exteriores, \$565.00 (QUINIENTOS SESENTA Y CINCO PESOS 00/100 M.N.), y
+XXX. Por el trámite del permiso a que se refiere el artículo 27 Constitucional que se realice en las oficinas de enlace con la Secretaría de Relaciones Exteriores, \$565.00 (QUINIENTOS SESENTA Y CINCO PESOS 00/100 M.N.), y
 
 (REPUBLICADO [N. DE E. ESTE PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2025)
 
-Por los Derechos que presta la Subsecretaría de Protección Civil:
+XXXI. Por los Derechos que presta la Subsecretaría de Protección Civil:
 
 1\. (DEROGADO, P.O. 20 DE DICIEMBRE DE 2013)
 
@@ -1637,25 +1637,25 @@ Por los Derechos que presta la Subsecretaría de Protección Civil:
 
 19\. Autorizaciones en materia de explosivos, \$19,529.00 (DIECINUEVE MIL QUINIENTOS VEINTINUEVE PESOS 00/100 M.N.);
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
+XXXII. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2019)
+XXXIII. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2019)
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por otros servicios no especificados, \$476.00 (CUATROCIENTOS SETENTA Y SEIS PESOS 00/100 M.N.).
+XXXIV. Por otros servicios no especificados, \$476.00 (CUATROCIENTOS SETENTA Y SEIS PESOS 00/100 M.N.).
 
 (REPUBLICADO [N. DE E. ESTE PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2025)
 
-Por servicios prestados por el Centro Estatal de Evaluación y Control de Confianza.
+XXXV. Por servicios prestados por el Centro Estatal de Evaluación y Control de Confianza.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por la aplicación de exámenes de control de confianza \$10,027.00 (DIEZ MIL VEINTISIETE PESOS 00/100 M.N.);
+a) Por la aplicación de exámenes de control de confianza \$10,027.00 (DIEZ MIL VEINTISIETE PESOS 00/100 M.N.);
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Evaluación de portación de arma de fuego, \$1,336.00 (UN MIL TRESCIENTOS TREINTA Y SEIS PESOS 00/100 M.N.).
+b) Evaluación de portación de arma de fuego, \$1,336.00 (UN MIL TRESCIENTOS TREINTA Y SEIS PESOS 00/100 M.N.).
 
 ###### Artículo 70.
 
@@ -1687,7 +1687,7 @@ Los servicios prestados por el organismo desconcentrado de la Secretaría de Gob
 
 TARIFA
 
-Avisos judiciales y administrativos:
+I. Avisos judiciales y administrativos:
 
 (REPUBLICADO, P.O. 30 DE DICIEMBRE DE 2025)
 
@@ -1699,13 +1699,13 @@ Avisos judiciales y administrativos:
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por publicación de aviso de registro de fierro de herrar, arete o collar o cancelación de los mismos, señal de sangre o venta, \$974.00 (NOVECIENTOS SETENTA Y CUATRO PESOS 00/100 M.N.);
+II. Por publicación de aviso de registro de fierro de herrar, arete o collar o cancelación de los mismos, señal de sangre o venta, \$974.00 (NOVECIENTOS SETENTA Y CUATRO PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Publicación de balances o estados financieros, \$1,327.00 (UN MIL TRESCIENTOS VEINTISIETE PESOS 00/100 M.N.);
+III. Publicación de balances o estados financieros, \$1,327.00 (UN MIL TRESCIENTOS VEINTISIETE PESOS 00/100 M.N.);
 
-Suscripciones:
+IV. Suscripciones:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -1721,23 +1721,23 @@ Suscripciones:
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Número del día, \$38.00 (TREINTA Y OCHO PESOS 00/100 M.N.);
+V. Número del día, \$38.00 (TREINTA Y OCHO PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Números atrasados hasta 6 años, \$136.00 (CIENTO TREINTA Y SEIS PESOS 00/100 M.N.);
+VI. Números atrasados hasta 6 años, \$136.00 (CIENTO TREINTA Y SEIS PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Números atrasados de más de 6 años, \$274.00 (DOSCIENTOS SETENTA Y CUATRO PESOS 00/100 M.N.);
+VII. Números atrasados de más de 6 años, \$274.00 (DOSCIENTOS SETENTA Y CUATRO PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Códigos, leyes, reglamentos, suplementos o ediciones de más de 24 páginas, \$490.00 (CUATROCIENTOS NOVENTA PESOS 00/100 M.N.).
+VIII. Códigos, leyes, reglamentos, suplementos o ediciones de más de 24 páginas, \$490.00 (CUATROCIENTOS NOVENTA PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por costo de tipografía relativa a los fierros de registro, arete o collar por cada figura, \$974.00 (NOVECIENTOS SETENTA Y CUATRO PESOS 00/100 M.N.);
+IX. Por costo de tipografía relativa a los fierros de registro, arete o collar por cada figura, \$974.00 (NOVECIENTOS SETENTA Y CUATRO PESOS 00/100 M.N.);
 
 El pago de las cuotas establecidas en la fracción IV, darán derecho a que el contribuyente reciba por la suscripción, todos los ejemplares incluyendo Códigos, Leyes y Reglamentos.
 
@@ -1809,15 +1809,15 @@ Las autoridades fiscales, podrán autorizar el cambio de domicilio o de titular 
 
 A la solicitud mencionada en el artículo 76, adicional a lo establecido en la Ley para la Regulación de la Venta y Consumo de Alcohol en el Estado de Coahuila de Zaragoza, se acompañará:
 
-Croquis en el que se indique en forma clara y precisa la ubicación del local en que se pretenda establecer.
+I. Croquis en el que se indique en forma clara y precisa la ubicación del local en que se pretenda establecer.
 
-Copia de la cédula del Registro Federal de Contribuyentes.
+II. Copia de la cédula del Registro Federal de Contribuyentes.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-Copia certificada del testimonio de la escritura pública constitutiva si se trata de una sociedad mercantil o acta de Nacimiento tratándose de personas físicas.
+III. Copia certificada del testimonio de la escritura pública constitutiva si se trata de una sociedad mercantil o acta de Nacimiento tratándose de personas físicas.
 
-Licencia municipal vigente, expedida a favor del solicitante. Tratándose de solicitantes distintos al titular, se podrá expedir licencia con vigencia anual y el solicitante deberá acompañar escrito de conformidad del titular de la licencia municipal, para el uso o goce de los derechos que le otorga dicha licencia.
+IV. Licencia municipal vigente, expedida a favor del solicitante. Tratándose de solicitantes distintos al titular, se podrá expedir licencia con vigencia anual y el solicitante deberá acompañar escrito de conformidad del titular de la licencia municipal, para el uso o goce de los derechos que le otorga dicha licencia.
 
 ###### Artículo 79-A.
 
@@ -1869,15 +1869,15 @@ Las solicitudes de empadronamiento, las manifestaciones y los avisos se formular
 
 Son causas de cancelación de la licencia para el funcionamiento de establecimientos que expendan bebidas alcohólicas y clausura de los mismos, las siguientes:
 
-Que no obtenga el refrendo de la licencia dentro del mes de enero de cada año;
+I. Que no obtenga el refrendo de la licencia dentro del mes de enero de cada año;
 
-Que el establecimiento funcione en lugar distinto al autorizado en la licencia o con un giro diferente al manifestado en la misma;
+II. Que el establecimiento funcione en lugar distinto al autorizado en la licencia o con un giro diferente al manifestado en la misma;
 
-Cuando habiendo presentado suspensión de actividades, esta dura más de tres años.
+III. Cuando habiendo presentado suspensión de actividades, esta dura más de tres años.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-Cuando se dé alguna de las otras causales de cancelación de la licencia establecidas en el artículo 84 de esta Ley.
+IV. Cuando se dé alguna de las otras causales de cancelación de la licencia establecidas en el artículo 84 de esta Ley.
 
 Las anteriores causales se harán efectivas independientemente de la sanción que corresponda de seguir realizando la actividad sin licencia para el funcionamiento y revalidación anual.
 
@@ -1941,39 +1941,39 @@ TARIFA
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Distribuidor de cerveza o vinos, ladies bar, cabaret, discoteca bar, centro de entretenimiento con apuestas, video bar, salón de baile, casa de huéspedes, hoteles de paso y moteles de paso \$417,829.00 (CUATROCIENTOS DIECISIETE MIL OCHOCIENTOS VEINTINUEVE PESOS 00/100 M.N.);
+I. Distribuidor de cerveza o vinos, ladies bar, cabaret, discoteca bar, centro de entretenimiento con apuestas, video bar, salón de baile, casa de huéspedes, hoteles de paso y moteles de paso \$417,829.00 (CUATROCIENTOS DIECISIETE MIL OCHOCIENTOS VEINTINUEVE PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Tienda de autoservicio \$166,332.00 (CIENTO SESENTA Y SEIS MIL TRESCIENTOS TREINTA Y DOS PESOS 00/100 M.N.);
+II. Tienda de autoservicio \$166,332.00 (CIENTO SESENTA Y SEIS MIL TRESCIENTOS TREINTA Y DOS PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Restaurante bar, restaurantes cine y estadios \$133,707.00 (CIENTO TREINTA Y TRES MIL SETECIENTOS SIETE PESOS 00/100 M.N.);
+III. Restaurante bar, restaurantes cine y estadios \$133,707.00 (CIENTO TREINTA Y TRES MIL SETECIENTOS SIETE PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Supermercados, tiendas departamentales, agencias y cantina o bar \$91,604.00 (NOVENTA Y UN MIL SEISCIENTOS CUATRO PESOS 00/100 M.N.);
+IV. Supermercados, tiendas departamentales, agencias y cantina o bar \$91,604.00 (NOVENTA Y UN MIL SEISCIENTOS CUATRO PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Expendio de vinos y licores, tiendas de abarrotes, minisúper, casinos, clubes sociales y deportivos, círculos sociales y semejantes, billares, boliches y otros juegos permitidos, hoteles, salón de fiestas, palapa, jardín de eventos y subagencia \$68,522.00 (SESENTA Y OCHO MIL QUINIENTOS VEINTIDOS PESOS 00/100 M.N.);
+V. Expendio de vinos y licores, tiendas de abarrotes, minisúper, casinos, clubes sociales y deportivos, círculos sociales y semejantes, billares, boliches y otros juegos permitidos, hoteles, salón de fiestas, palapa, jardín de eventos y subagencia \$68,522.00 (SESENTA Y OCHO MIL QUINIENTOS VEINTIDOS PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Cervecerías, depósitos de cerveza y otros establecimientos en los que únicamente se enajene cerveza, \$46,796.00 (CUARENTA Y SEIS MIL SETECIENTOS NOVENTA Y SEIS PESOS 00/100 M.N.);
+VI. Cervecerías, depósitos de cerveza y otros establecimientos en los que únicamente se enajene cerveza, \$46,796.00 (CUARENTA Y SEIS MIL SETECIENTOS NOVENTA Y SEIS PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Fonda, lonchería, taquería, cenaduría, comedor y otros de naturaleza análoga \$38,438.00 (TREINTA Y OCHO MIL CUATROCIENTOS TREINTA Y OCHO PESOS 00/100 M.N.);
+VII. Fonda, lonchería, taquería, cenaduría, comedor y otros de naturaleza análoga \$38,438.00 (TREINTA Y OCHO MIL CUATROCIENTOS TREINTA Y OCHO PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Misceláneas \$32,454.00 (TREINTA Y DOS MIL CUATROCIENTOS CINCUENTA Y CUATRO PESOS 00/100 M.N.);
+VIII. Misceláneas \$32,454.00 (TREINTA Y DOS MIL CUATROCIENTOS CINCUENTA Y CUATRO PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Barberías, peluquerías, spas y semejantes, \$15,309.00 (QUINCE MIL TRESCIENTOS NUEVE PESOS 00/100 M.N.).
+IX. Barberías, peluquerías, spas y semejantes, \$15,309.00 (QUINCE MIL TRESCIENTOS NUEVE PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2022*
 
@@ -2089,7 +2089,7 @@ TARIFA
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
 
-Expedición de tarjetas de circulación y calcomanía con número identificatorio o refrendo anual:
+I. Expedición de tarjetas de circulación y calcomanía con número identificatorio o refrendo anual:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -2105,23 +2105,23 @@ Expedición de tarjetas de circulación y calcomanía con número identificatori
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Expedición de juego de placas para demostración de vehículos \$4,045.00 (CUATRO MIL CUARENTA Y CINCO PESOS 00/100 M.N.);
+II. Expedición de juego de placas para demostración de vehículos \$4,045.00 (CUATRO MIL CUARENTA Y CINCO PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
 II-A. Refrendo anual de placas para demostración de vehículos \$3,599.00 (TRES MIL QUINIENTOS NOVENTA Y NUEVE PESOS 00/100 M.N.);
 
-(DEROGADA, P.O. 27 DE DICIEMBRE DE 2022)
+III. (DEROGADA, P.O. 27 DE DICIEMBRE DE 2022)
 
-(DEROGADA, P.O. 27 DE DICIEMBRE DE 2022)
+IV. (DEROGADA, P.O. 27 DE DICIEMBRE DE 2022)
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Constancia de Registro Vehicular \$499.00 (CUATROCIENTOS NOVENTA Y NUEVE PESOS 00/100 M.N).
+V. Constancia de Registro Vehicular \$499.00 (CUATROCIENTOS NOVENTA Y NUEVE PESOS 00/100 M.N).
 
 (REPUBLICADO [N. DE E. ESTE PÁRRAFO], P.O. 27 DE DICIEMBRE DE 2022)
 
-Dotación de placas metálicas con número identificatorio y con vigencia de tres años, para los vehículos siguientes:
+VI. Dotación de placas metálicas con número identificatorio y con vigencia de tres años, para los vehículos siguientes:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -2131,21 +2131,21 @@ Dotación de placas metálicas con número identificatorio y con vigencia de tre
 
 El otorgamiento de placas especiales para personas con discapacidad o de un familiar, cuando dicho vehículo sea utilizado para trasladarlo deberá sujetarse a lo siguiente:
 
-Se otorgarán placas metálicas solamente a un vehículo que sea propiedad de personas con discapacidad o de un familiar, cuando dicho vehículo sea utilizado para trasladarlo.
+a) Se otorgarán placas metálicas solamente a un vehículo que sea propiedad de personas con discapacidad o de un familiar, cuando dicho vehículo sea utilizado para trasladarlo.
 
-Se otorgarán placas metálicas, de igual forma, a personas morales que atiendan a personas con discapacidad y utilicen vehículos para su traslado. En este caso no aplicará la limitante de un solo vehículo.
+b) Se otorgarán placas metálicas, de igual forma, a personas morales que atiendan a personas con discapacidad y utilicen vehículos para su traslado. En este caso no aplicará la limitante de un solo vehículo.
 
-Cuando el vehículo no sea propiedad de la persona con discapacidad, el propietario del vehículo deberá acreditar mediante información testimonial, el grado de parentesco y dependencia, el que en todo caso deberá ser por consanguinidad en línea recta o su cónyuge.
+c) Cuando el vehículo no sea propiedad de la persona con discapacidad, el propietario del vehículo deberá acreditar mediante información testimonial, el grado de parentesco y dependencia, el que en todo caso deberá ser por consanguinidad en línea recta o su cónyuge.
 
-En todos los casos, deberá presentarse constancia médica expedida por institución oficial, con la que se acredite que el tipo y grado de la discapacidad es permanente.
+d) En todos los casos, deberá presentarse constancia médica expedida por institución oficial, con la que se acredite que el tipo y grado de la discapacidad es permanente.
 
-Contar con licencia de conducir vigente y estar al corriente en los pagos de los Derechos de Control Vehicular.
+e) Contar con licencia de conducir vigente y estar al corriente en los pagos de los Derechos de Control Vehicular.
 
-En todos los casos, se deberá requisitar el formato autorizado por las autoridades competentes y acompañar la documentación que en él se indica.
+f) En todos los casos, se deberá requisitar el formato autorizado por las autoridades competentes y acompañar la documentación que en él se indica.
 
-Realizar el pago de derechos correspondientes para la dotación de las placas especiales para personas con discapacidad, el cual será el mismo costo señalado en el numeral 1, de la presente fracción.
+g) Realizar el pago de derechos correspondientes para la dotación de las placas especiales para personas con discapacidad, el cual será el mismo costo señalado en el numeral 1, de la presente fracción.
 
-Las personas físicas que padezcan una incapacidad parcial temporal, podrán solicitar ante la Administración Fiscal General, el otorgamiento de un tarjetón el cual podrá tener vigencia hasta por tres meses, que les permitirá ocupar lugares preferentes en los estacionamientos públicos o privados, reservados para personas con discapacidad.
+h) Las personas físicas que padezcan una incapacidad parcial temporal, podrán solicitar ante la Administración Fiscal General, el otorgamiento de un tarjetón el cual podrá tener vigencia hasta por tres meses, que les permitirá ocupar lugares preferentes en los estacionamientos públicos o privados, reservados para personas con discapacidad.
 
 Para el otorgamiento del tarjetón que se describe en el párrafo que antecede, los interesados deberán presentar constancia médica expedida por institución oficial, con la que se acredite que el tipo y grado de la discapacidad es parcial temporal, además deberán contar con licencia de conducir vigente y estar al corriente de sus obligaciones relativas a control vehicular.
 
@@ -2157,25 +2157,25 @@ En el caso de que el contribuyente adquiera placas metálicas con número identi
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por la obtención de un número de placas específico (sujeto a disponibilidad) \$5,724.00 (CINCO MIL SETECIENTOS VEINTICUATRO PESOS 00/100 M.N.).
+VII. Por la obtención de un número de placas específico (sujeto a disponibilidad) \$5,724.00 (CINCO MIL SETECIENTOS VEINTICUATRO PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Expedición de permiso provisional para circular sin placas, hasta por un plazo que no podrá exceder de treinta días, \$974.00 (NOVECIENTOS SETENTA Y CUATRO PESOS 00/100 M.N.), este permiso se expedirá por una sola ocasión;
+VIII. Expedición de permiso provisional para circular sin placas, hasta por un plazo que no podrá exceder de treinta días, \$974.00 (NOVECIENTOS SETENTA Y CUATRO PESOS 00/100 M.N.), este permiso se expedirá por una sola ocasión;
 
-(DEROGADA, P.O. 19 DE DICIEMBRE DE 2017)
-
-*REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
-
-Expedición de constancia o certificación de documentos relativos a derechos de control vehicular, \$76.00 (SETENTA Y SEIS PESOS 00/100 M.N.); por la primera hoja y \$5.00 (CINCO PESOS 00/100 M.N.) por hoja adicional.
+IX. (DEROGADA, P.O. 19 DE DICIEMBRE DE 2017)
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-La baja de placas del Estado y de otros Estados \$17.00. (DIECISIETE PESOS 00/100 M.N.).
+X. Expedición de constancia o certificación de documentos relativos a derechos de control vehicular, \$76.00 (SETENTA Y SEIS PESOS 00/100 M.N.); por la primera hoja y \$5.00 (CINCO PESOS 00/100 M.N.) por hoja adicional.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Rehabilitación y mejoramiento de las vías de comunicación a cargo de los vehículos de carga de tres o más toneladas, ómnibus y tractores no agrícolas tipo quinta rueda, con excepción de los vehículos que presten el servicio público de pasajeros o carga, mediante concesión otorgada por las autoridades estatales o municipales, \$1,386.00 (UN MIL TRESCIENTOS OCHENTA Y SEIS PESOS 00/100 M.N.).
+XI. La baja de placas del Estado y de otros Estados \$17.00. (DIECISIETE PESOS 00/100 M.N.).
+
+*REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
+
+XII. Rehabilitación y mejoramiento de las vías de comunicación a cargo de los vehículos de carga de tres o más toneladas, ómnibus y tractores no agrícolas tipo quinta rueda, con excepción de los vehículos que presten el servicio público de pasajeros o carga, mediante concesión otorgada por las autoridades estatales o municipales, \$1,386.00 (UN MIL TRESCIENTOS OCHENTA Y SEIS PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2019*
 
@@ -2275,19 +2275,19 @@ TARIFA
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Certificaciones, \$76.00 (SETENTA Y SEIS PESOS 00/100 M.N.), por la primera hoja; \$5.00 (CINCO PESOS 00/100 M.N.), por hoja adicional;
+I. Certificaciones, \$76.00 (SETENTA Y SEIS PESOS 00/100 M.N.), por la primera hoja; \$5.00 (CINCO PESOS 00/100 M.N.), por hoja adicional;
 
 (REPUBLICADA, P.O. 30 DE DICIEMBRE DE 2025)
 
-Expedición de copia simple, \$5.00 (CINCO PESOS 00/100 M.N.), por hoja;
+II. Expedición de copia simple, \$5.00 (CINCO PESOS 00/100 M.N.), por hoja;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Servicios periciales contables, \$194.00 (CIENTO NOVENTA Y CUATRO PESOS 00/100 M.N.) por hora, por auditor; y
+III. Servicios periciales contables, \$194.00 (CIENTO NOVENTA Y CUATRO PESOS 00/100 M.N.) por hora, por auditor; y
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por revisión y validación de documentos en plataformas tecnológicas para los trámites en el padrón vehicular, \$173.00 (CIENTO SETENTA Y TRES PESOS 00/100), por cada uno.
+IV. Por revisión y validación de documentos en plataformas tecnológicas para los trámites en el padrón vehicular, \$173.00 (CIENTO SETENTA Y TRES PESOS 00/100), por cada uno.
 
 ###### Artículo 105.
 
@@ -2307,27 +2307,27 @@ TARIFA
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Automóvil, pick up, panel con o sin remolque y motos \$177.00 (CIENTO SETENTA Y SIETE PESOS 00/100 M.N.).
+I. Automóvil, pick up, panel con o sin remolque y motos \$177.00 (CIENTO SETENTA Y SIETE PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Autobuses de pasajeros \$253.00 (DOSCIENTOS CINCUENTA Y TRES PESOS 00/100 M.N.).
+II. Autobuses de pasajeros \$253.00 (DOSCIENTOS CINCUENTA Y TRES PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Camiones de 2 ejes \$253.00 (DOSCIENTOS CINCUENTA Y TRES PESOS 00/100 M.N.).
+III. Camiones de 2 ejes \$253.00 (DOSCIENTOS CINCUENTA Y TRES PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Camiones de 3 y 4 ejes \$253.00 (DOSCIENTOS CINCUENTA Y TRES PESOS 00/100 M.N.).
+IV. Camiones de 3 y 4 ejes \$253.00 (DOSCIENTOS CINCUENTA Y TRES PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Camiones de 5 y 6 ejes \$349.00 (TRESCIENTOS CUARENTA Y NUEVE PESOS 00/100 M.N.).
+V. Camiones de 5 y 6 ejes \$349.00 (TRESCIENTOS CUARENTA Y NUEVE PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-De más de 6 ejes \$390.00 (TRESCIENTOS NOVENTA PESOS 00/100 M.N.).
+VI. De más de 6 ejes \$390.00 (TRESCIENTOS NOVENTA PESOS 00/100 M.N.).
 
 Las tarifas establecidas en este artículo deberán actualizarse trimestralmente, conforme al índice nacional de precios al consumidor, en términos del artículo 15-A del Código Fiscal para el Estado de Coahuila de Zaragoza.
 
@@ -2359,7 +2359,7 @@ Los servicios que prestan la Comisión Estatal de Vivienda y la Comisión Estata
 
 TARIFA
 
-Por los servicios que otorga la Comisión Estatal de Vivienda y Comisión Estatal para la Regularización de la Tenencia de la Tierra Urbana y Rústica de Coahuila.
+I. Por los servicios que otorga la Comisión Estatal de Vivienda y Comisión Estatal para la Regularización de la Tenencia de la Tierra Urbana y Rústica de Coahuila.
 
 A. Regularización de la Tenencia de la Tierra:
 
@@ -2393,19 +2393,19 @@ A. Regularización de la Tenencia de la Tierra:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Predios/lotes de hasta 500 metros pagarán \$6,442.00 (SEIS MIL CUATROCIENTOS CUARENTA Y DOS PESOS 00/100 M.N.);
+a. Predios/lotes de hasta 500 metros pagarán \$6,442.00 (SEIS MIL CUATROCIENTOS CUARENTA Y DOS PESOS 00/100 M.N.);
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Predios/lotes de más de 501 metros a 10 hectáreas, pagarán \$9,205.00 (NUEVE MIL DOSCIENTOS CINCO PESOS 00/100 M.N.);
+b. Predios/lotes de más de 501 metros a 10 hectáreas, pagarán \$9,205.00 (NUEVE MIL DOSCIENTOS CINCO PESOS 00/100 M.N.);
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Predios/lotes de 10-00-01 hectáreas a 20 hectáreas, pagarán \$12,887.00 (DOCE MIL OCHOCIENTOS OCHENTA Y SIETE PESOS 00/100 M.N.);
+c. Predios/lotes de 10-00-01 hectáreas a 20 hectáreas, pagarán \$12,887.00 (DOCE MIL OCHOCIENTOS OCHENTA Y SIETE PESOS 00/100 M.N.);
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Predios/lotes de 20-00-01 hectáreas a 30 hectáreas, pagarán \$18,408.00 (DIECIOCHO MIL CUATROCIENTOS OCHO PESOS 00/100 M.N.);
+d. Predios/lotes de 20-00-01 hectáreas a 30 hectáreas, pagarán \$18,408.00 (DIECIOCHO MIL CUATROCIENTOS OCHO PESOS 00/100 M.N.);
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2022*
 
@@ -2413,19 +2413,19 @@ Predios/lotes de 20-00-01 hectáreas a 30 hectáreas, pagarán \$18,408.00 (DIEC
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Predios/lotes con superficie hasta de 300 metros, pagarán \$2,759.00 (DOS MIL SETECIENTOS CINCUENTA Y NUEVE PESOS 00/100 M.N.);
+a. Predios/lotes con superficie hasta de 300 metros, pagarán \$2,759.00 (DOS MIL SETECIENTOS CINCUENTA Y NUEVE PESOS 00/100 M.N.);
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Predios/lotes con superficie de 301 metros hasta 10 hectáreas, pagarán \$6,135.00 (SEIS MIL CIENTO TREINTA Y CINCO PESOS 00/100 M.N.);
+b. Predios/lotes con superficie de 301 metros hasta 10 hectáreas, pagarán \$6,135.00 (SEIS MIL CIENTO TREINTA Y CINCO PESOS 00/100 M.N.);
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Predios/lotes con superficie mayor de 10-00-01 hectáreas hasta 20 hectáreas, pagarán \$9,205.00 (NUEVE MIL DOSCIENTOS CINCO PESOS 00/100 M.N.);
+c. Predios/lotes con superficie mayor de 10-00-01 hectáreas hasta 20 hectáreas, pagarán \$9,205.00 (NUEVE MIL DOSCIENTOS CINCO PESOS 00/100 M.N.);
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Predios/lotes con superficie mayor de 20-00-01 hectáreas hasta 40 hectáreas, pagarán \$14,427.00 (CATORCE MIL CUATROCIENTOS VEINTISIETE PESOS 00/100 M.N.);
+d. Predios/lotes con superficie mayor de 20-00-01 hectáreas hasta 40 hectáreas, pagarán \$14,427.00 (CATORCE MIL CUATROCIENTOS VEINTISIETE PESOS 00/100 M.N.);
 
 B. En materia inmobiliaria y de vivienda popular.
 
@@ -2435,15 +2435,15 @@ B. En materia inmobiliaria y de vivienda popular.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Que correspondan a las colonias Jardines del Lago, Saltillo 400, Fundadores IV Sector y Asturias de Saltillo, Coahuila de Zaragoza, se pagarán \$2,574.00 (DOS MIL QUINIENTOS SETENTA Y CUATRO PESOS 00/100 M.N.).
+a. Que correspondan a las colonias Jardines del Lago, Saltillo 400, Fundadores IV Sector y Asturias de Saltillo, Coahuila de Zaragoza, se pagarán \$2,574.00 (DOS MIL QUINIENTOS SETENTA Y CUATRO PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Que correspondan a las colonias Fundadores III Sector en Saltillo, colonia Latinoamericano en Torreón y la colonia Elsa Hernández en Monclova, Coahuila de Zaragoza, se pagarán \$1,288.00 (UN MIL DOSCIENTOS OCHENTA Y OCHO PESOS 00/100 M.N.).
+b. Que correspondan a las colonias Fundadores III Sector en Saltillo, colonia Latinoamericano en Torreón y la colonia Elsa Hernández en Monclova, Coahuila de Zaragoza, se pagarán \$1,288.00 (UN MIL DOSCIENTOS OCHENTA Y OCHO PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Que correspondan a fraccionamientos distintos a los señalados en los dos apartados anteriores en todo el territorio del Estado, se pagarán \$368.00 (TRESCIENTOS SESENTA Y OCHO PESOS 00/100 M.N.).
+c. Que correspondan a fraccionamientos distintos a los señalados en los dos apartados anteriores en todo el territorio del Estado, se pagarán \$368.00 (TRESCIENTOS SESENTA Y OCHO PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -2511,11 +2511,11 @@ Los servicios prestados por la Secretaría de Infraestructura, Desarrollo Urbano
 
 TARIFA
 
-(DEROGADA, P.O. 27 DE DICIEMBRE DE 2022)
+I. (DEROGADA, P.O. 27 DE DICIEMBRE DE 2022)
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Tarjetón de identificación para operadores del servicio público de transporte, \$550.00 (QUINIENTOS CINCUENTA PESOS 00/100 M.N).
+II. Tarjetón de identificación para operadores del servicio público de transporte, \$550.00 (QUINIENTOS CINCUENTA PESOS 00/100 M.N).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -2523,11 +2523,11 @@ II-A. Tarjetón de identificación para choferes de Empresas de Redes de Transpo
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Expedición de constancia o certificación de documentos relativos a derechos de control vehicular, \$320.00 (TRESCIENTOS VEINTE PESOS 00/100 M.N.); y
+III. Expedición de constancia o certificación de documentos relativos a derechos de control vehicular, \$320.00 (TRESCIENTOS VEINTE PESOS 00/100 M.N.); y
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2022*
 
-Expedición de licencias para conducir vehículos:
+IV. Expedición de licencias para conducir vehículos:
 
 (REPUBLICADO [N. DE E. ESTE PÁRRAFO], P.O. 26 DE DICIEMBRE DE 2023)
 
@@ -2535,11 +2535,11 @@ Expedición de licencias para conducir vehículos:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Con vigencia de dos años \$684.00 (SEISCIENTOS OCHENTA Y CUATRO PESOS 00/100 M.N).
+a) Con vigencia de dos años \$684.00 (SEISCIENTOS OCHENTA Y CUATRO PESOS 00/100 M.N).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Con vigencia de cuatro años \$972.00 (NOVECIENTOS SETENTA Y DOS PESOS 00/100 M.N.).
+b) Con vigencia de cuatro años \$972.00 (NOVECIENTOS SETENTA Y DOS PESOS 00/100 M.N.).
 
 (REPUBLICADO [N. DE E. ESTE PÁRRAFO], P.O. 26 DE DICIEMBRE DE 2023)
 
@@ -2547,11 +2547,11 @@ Con vigencia de cuatro años \$972.00 (NOVECIENTOS SETENTA Y DOS PESOS 00/100 M.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Con vigencia de dos años \$650.00 (SEISCIENTOS CINCUENTA PESOS 00/100 M.N.).
+a) Con vigencia de dos años \$650.00 (SEISCIENTOS CINCUENTA PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Con vigencia de cuatro años \$972.00 (NOVECIENTOS SETENTA Y DOS PESOS 00/100 M.N.).
+b) Con vigencia de cuatro años \$972.00 (NOVECIENTOS SETENTA Y DOS PESOS 00/100 M.N.).
 
 (REPUBLICADO [N. DE E. ESTE PÁRRAFO], P.O. 26 DE DICIEMBRE DE 2023)
 
@@ -2559,11 +2559,11 @@ Con vigencia de cuatro años \$972.00 (NOVECIENTOS SETENTA Y DOS PESOS 00/100 M.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Con vigencia de dos años \$187.00 (CIENTO OCHENTA Y SIETE PESOS 00/100 M.N).
+a) Con vigencia de dos años \$187.00 (CIENTO OCHENTA Y SIETE PESOS 00/100 M.N).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Con vigencia de cuatro años \$265.00 (DOSCIENTOS SESENTA Y CINCO PESOS 00/100 M.N.).
+b) Con vigencia de cuatro años \$265.00 (DOSCIENTOS SESENTA Y CINCO PESOS 00/100 M.N.).
 
 (REPUBLICADO [N. DE E. ESTE PÁRRAFO], P.O. 26 DE DICIEMBRE DE 2023)
 
@@ -2571,11 +2571,11 @@ Con vigencia de cuatro años \$265.00 (DOSCIENTOS SESENTA Y CINCO PESOS 00/100 M
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Con vigencia de dos años \$1,005.00 (UN MIL CINCO PESOS 00/100 M.N.).
+a) Con vigencia de dos años \$1,005.00 (UN MIL CINCO PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Con vigencia de cuatro años \$1,508.00 (UN MIL QUINIENTOS OCHO PESOS 00/100 M.N.).
+b) Con vigencia de cuatro años \$1,508.00 (UN MIL QUINIENTOS OCHO PESOS 00/100 M.N.).
 
 *ADICIONADA, P.O. 27 DE DICIEMBRE DE 2022*
 
@@ -2599,7 +2599,7 @@ IV-A. Reposición por robo o extravío de licencias para conducir vehículos:
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Aplicación de Examen Teórico de conocimientos de las disposiciones reglamentarias de tránsito, \$84.00 (OCHENTA Y CUATRO PESOS 00/100 M.N.).
+V. Aplicación de Examen Teórico de conocimientos de las disposiciones reglamentarias de tránsito, \$84.00 (OCHENTA Y CUATRO PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -2607,15 +2607,15 @@ V-A. Fotografía digitalizada en la licencia de conducir \$70.00 (SETENTA PESOS 
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Examen médico para demostrar aptitud física para obtener licencia de conducir \$73.00 (SETENTA Y TRES PESOS 00/100 M.N.).
+VI. Examen médico para demostrar aptitud física para obtener licencia de conducir \$73.00 (SETENTA Y TRES PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por aplicación de examen psicométrico a operadores del servicio público de transporte \$73.00 (SETENTA Y TRES PESOS 00/100 M.N.).
+VII. Por aplicación de examen psicométrico a operadores del servicio público de transporte \$73.00 (SETENTA Y TRES PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Certificado médico-toxicológico para operadores del servicio público de transporte, \$437.00 (CUATROCIENTOS TREINTA Y SIETE PESOS 00/100 M.N.).
+VIII. Certificado médico-toxicológico para operadores del servicio público de transporte, \$437.00 (CUATROCIENTOS TREINTA Y SIETE PESOS 00/100 M.N.).
 
 ###### Artículo 114.
 
@@ -2689,7 +2689,7 @@ Si antes de que se agote el procedimiento económico-coactivo, el contribuyente 
 
 Los servicios que presta la Secretaría de Infraestructura, Desarrollo Urbano y Movilidad, relativos a la infraestructura causarán los derechos siguientes:
 
-Por la expedición del permiso para la instalación de anuncios publicitarios y señalamientos informativos dentro o fuera del derecho de vía de las carreteras y caminos locales, se pagarán anualmente los derechos conforme a las cuotas que para cada caso a continuación se señala:
+I. Por la expedición del permiso para la instalación de anuncios publicitarios y señalamientos informativos dentro o fuera del derecho de vía de las carreteras y caminos locales, se pagarán anualmente los derechos conforme a las cuotas que para cada caso a continuación se señala:
 
 1\. Anuncios publicitarios que tienen una superficie total hasta de 25 metros cuadrados: 50 veces el valor diario de la Unidad de Medida y Actualización.
 
@@ -2699,7 +2699,7 @@ Por la expedición del permiso para la instalación de anuncios publicitarios y 
 
 4\. Señales informativas: 50 veces el valor diario de la Unidad de Medida y Actualización.
 
-Por el otorgamiento de permisos para la construcción de obras dentro del derecho de vía de los caminos y carreteras estatales, se pagarán derechos conforme a las siguientes cuotas:
+II. Por el otorgamiento de permisos para la construcción de obras dentro del derecho de vía de los caminos y carreteras estatales, se pagarán derechos conforme a las siguientes cuotas:
 
 1\. Para obra e instalaciones superficiales, subterráneas o aéreas marginales dentro del derecho de vía, por cada 100 metros o fracción que exceda de dicha longitud: 60 veces el valor diario de la Unidad de Medida y Actualización.
 
@@ -2727,11 +2727,11 @@ Por el otorgamiento de permisos para la construcción de obras dentro del derech
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Certificaciones, \$71.00 (SETENTA Y UN PESOS 00/100 M.N.), por la primera hoja; \$5.00 (CINCO PESOS 00/100 M.N.), por hoja adicional;
+III. Certificaciones, \$71.00 (SETENTA Y UN PESOS 00/100 M.N.), por la primera hoja; \$5.00 (CINCO PESOS 00/100 M.N.), por hoja adicional;
 
 (REPUBLICADA, P.O. 30 DE DICIEMBRE DE 2025)
 
-Expedición de copia simple, \$5.00 (CINCO PESOS 00/100 M.N.), por hoja;
+IV. Expedición de copia simple, \$5.00 (CINCO PESOS 00/100 M.N.), por hoja;
 
 ###### Artículo 122.
 
@@ -2765,11 +2765,11 @@ Los otros servicios prestados por la Secretaria de Infraestructura, Desarrollo U
 
 TARIFA
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2019)
+I. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2019)
 
 *REFORMADA CON SUS NUMERALES, P.O. 21 DE DICIEMBRE DE 2012*
 
-Concesión intermunicipal de transporte de pasajeros, hasta por treinta años:
+II. Concesión intermunicipal de transporte de pasajeros, hasta por treinta años:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -2785,7 +2785,7 @@ Concesión intermunicipal de transporte de pasajeros, hasta por treinta años:
 
 *REFORMADA CON SUS NUMERALES, P.O. 21 DE DICIEMBRE DE 2012*
 
-Concesión estatal para servicio de transporte de agua:
+III. Concesión estatal para servicio de transporte de agua:
 
 1\. (DEROGADO, P.O. 31 DE DICIEMBRE DE 2019)
 
@@ -2797,7 +2797,7 @@ Concesión estatal para servicio de transporte de agua:
 
 *REFORMADA CON SUS NUMERALES, P.O. 21 DE DICIEMBRE DE 2012*
 
-Permiso con vigencia de cinco años para servicio de transporte especializado escolar:
+IV. Permiso con vigencia de cinco años para servicio de transporte especializado escolar:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -2809,7 +2809,7 @@ Permiso con vigencia de cinco años para servicio de transporte especializado es
 
 *REFORMADA [N. DE E. CON SUS NUMERALES], P.O. 31 DE DICIEMBRE DE 2019*
 
-Permiso con vigencia de cinco años para servicio de transporte especializado de personal.
+V. Permiso con vigencia de cinco años para servicio de transporte especializado de personal.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -2821,7 +2821,7 @@ Permiso con vigencia de cinco años para servicio de transporte especializado de
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 19 DE DICIEMBRE DE 2017*
 
-Permiso con vigencia de 5 años para el servicio de transporte de personal propio.
+VI. Permiso con vigencia de 5 años para el servicio de transporte de personal propio.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -2833,11 +2833,11 @@ Permiso con vigencia de 5 años para el servicio de transporte de personal propi
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Permiso anual para transporte de carga especializada de materiales o residuos peligrosos, \$3,871.00 (TRES MIL OCHOCIENTOS SETENTA Y UN PESOS 00/100 M.N.);
+VII. Permiso anual para transporte de carga especializada de materiales o residuos peligrosos, \$3,871.00 (TRES MIL OCHOCIENTOS SETENTA Y UN PESOS 00/100 M.N.);
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 31 DE DICIEMBRE DE 2018*
 
-Permiso anual para servicio de transporte de carga:
+VIII. Permiso anual para servicio de transporte de carga:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -2857,55 +2857,55 @@ Permiso anual para servicio de transporte de carga:
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Permiso anual para grúas, \$5,094.00 (CINCO MIL NOVENTA Y CUATRO PESOS 00/100 M.N.);
+IX. Permiso anual para grúas, \$5,094.00 (CINCO MIL NOVENTA Y CUATRO PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Cesión o transmisión de concesiones, \$4,843.00 (CUATRO MIL OCHOCIENTOS CUARENTA Y TRES PESOS 00/100 M.N.);
+X. Cesión o transmisión de concesiones, \$4,843.00 (CUATRO MIL OCHOCIENTOS CUARENTA Y TRES PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Autorización de nueva ruta \$24,216.00 (VEINTICUATRO MIL DOSCIENTOS DIECISEIS PESOS 00/100 M.N.);
+XI. Autorización de nueva ruta \$24,216.00 (VEINTICUATRO MIL DOSCIENTOS DIECISEIS PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Ampliación de ruta del servicio de transporte de pasajeros, \$12,482.00 (DOCE MIL CUATROCIENTOS OCHENTA Y DOS PESOS 00/100 M.N.);
+XII. Ampliación de ruta del servicio de transporte de pasajeros, \$12,482.00 (DOCE MIL CUATROCIENTOS OCHENTA Y DOS PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Permiso temporal hasta por treinta días naturales para prestar el servicio de transporte público, \$1,227.00 (UN MIL DOSCIENTOS VEINTISIETE PESOS 00/100 M.N.);
+XIII. Permiso temporal hasta por treinta días naturales para prestar el servicio de transporte público, \$1,227.00 (UN MIL DOSCIENTOS VEINTISIETE PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Revisión físico-mecánica a vehículos de servicio público, \$253.00 (DOSCIENTOS CINCUENTA Y TRES PESOS 00/100 M.N.);
+XIV. Revisión físico-mecánica a vehículos de servicio público, \$253.00 (DOSCIENTOS CINCUENTA Y TRES PESOS 00/100 M.N.);
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2019)
-
-*REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
-
-Constancia de extravío de documentos \$253.00 (DOSCIENTOS CINCUENTA Y TRES PESOS 00/100 M.N.); y
-
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
+XV. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2019)
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Derecho de preferencia por parcela, \$1,018.00 (UN MIL DIECIOCHO PESOS 00/100 M.N.).
+XVI. Constancia de extravío de documentos \$253.00 (DOSCIENTOS CINCUENTA Y TRES PESOS 00/100 M.N.); y
+
+XVII. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2018)
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Registro de Director responsable de obra y Corresponsable de obra por tres años, \$2,927.00 (DOS MIL NOVECIENTOS VEINTISIETE PESOS 00/100 M.N.).
+XVIII. Derecho de preferencia por parcela, \$1,018.00 (UN MIL DIECIOCHO PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Registro con vigencia de 5 años para el funcionamiento de las empresas de redes de transporte, servicio entre particulares \$39,402.00 (TREINTA Y NUEVE MIL CUATROCIENTOS DOS PESOS 00/100 M.N.).
+XIX. Registro de Director responsable de obra y Corresponsable de obra por tres años, \$2,927.00 (DOS MIL NOVECIENTOS VEINTISIETE PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Permiso anual para el transporte turístico \$8,026.00 (OCHO MIL VEINTISEIS PESOS 00/100 M.N.).
+XX. Registro con vigencia de 5 años para el funcionamiento de las empresas de redes de transporte, servicio entre particulares \$39,402.00 (TREINTA Y NUEVE MIL CUATROCIENTOS DOS PESOS 00/100 M.N.).
+
+*REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
+
+XXI. Permiso anual para el transporte turístico \$8,026.00 (OCHO MIL VEINTISEIS PESOS 00/100 M.N.).
 
 (REPUBLICADO [N. DE E. ESTE PÁRRAFO], P.O. 26 DE DICIEMBRE DE 2023)
 
-Permiso con vigencia de 5 años para el transporte de personas con discapacidad:
+XXII. Permiso con vigencia de 5 años para el transporte de personas con discapacidad:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -2917,27 +2917,27 @@ Permiso con vigencia de 5 años para el transporte de personas con discapacidad:
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Permiso anual para ambulancias \$1,750.00 (UN MIL SETECIENTOS CINCUENTA PESOS 00/100 M.N.).
+XXIII. Permiso anual para ambulancias \$1,750.00 (UN MIL SETECIENTOS CINCUENTA PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Permiso anual para el transporte ejecutivo \$2,626.00 (DOS MIL SEISCIENTOS VEINTISEIS PESOS 00/100 M.N.).
+XXIV. Permiso anual para el transporte ejecutivo \$2,626.00 (DOS MIL SEISCIENTOS VEINTISEIS PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Permiso anual para el transporte mixto y de pasaje \$1,604.00 (UN MIL SEISCIENTOS CUATRO PESOS 00/100 M.N.).
+XXV. Permiso anual para el transporte mixto y de pasaje \$1,604.00 (UN MIL SEISCIENTOS CUATRO PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Permiso anual para el transporte de carga de agua potable \$2,516.00 (DOS MIL QUINIENTOS DIECISEIS PESOS 00/100 M.N.).
+XXVI. Permiso anual para el transporte de carga de agua potable \$2,516.00 (DOS MIL QUINIENTOS DIECISEIS PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Constancia de Alta de los vehículos y operadores adheridos a las empresas de redes de transporte para el servicio entre particulares \$1,508.00 (UN MIL QUINIENTOS OCHO PESOS 00/100 M.N.), por vehículo, con vigencia de 1 año.
+XXVII. Constancia de Alta de los vehículos y operadores adheridos a las empresas de redes de transporte para el servicio entre particulares \$1,508.00 (UN MIL QUINIENTOS OCHO PESOS 00/100 M.N.), por vehículo, con vigencia de 1 año.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Permiso anual o por campaña publicitaria para la colocación de anuncios publicitarios en vehículos del servicio público de transporte de competencia estatal, \$4,377.00 (CUATRO MIL TRESCIENTOS SETENTA Y SIETE PESOS 00/100 M.N.).
+XXVIII. Permiso anual o por campaña publicitaria para la colocación de anuncios publicitarios en vehículos del servicio público de transporte de competencia estatal, \$4,377.00 (CUATRO MIL TRESCIENTOS SETENTA Y SIETE PESOS 00/100 M.N.).
 
 ###### Artículo 125.
 
@@ -2965,7 +2965,7 @@ Los servicios que presta la Secretaría de Educación causarán derechos, confor
 
 TARIFA
 
-Por registro de título y expedición de cédula profesional:
+I. Por registro de título y expedición de cédula profesional:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -2985,77 +2985,77 @@ Por registro de título y expedición de cédula profesional:
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Duplicado de cédula profesional \$390.00 (TRESCIENTOS NOVENTA PESOS 00/100 M.N.);
+II. Duplicado de cédula profesional \$390.00 (TRESCIENTOS NOVENTA PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Constancia de registro de título y no sanción \$438.00 (CUATROCIENTOS TREINTA Y OCHO PESOS 00/100 M.N.);
+III. Constancia de registro de título y no sanción \$438.00 (CUATROCIENTOS TREINTA Y OCHO PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Constancia de registro de título y expedición de cédula profesional en trámite \$200.00 (DOSCIENTOS PESOS 00/100 M.N,);
+IV. Constancia de registro de título y expedición de cédula profesional en trámite \$200.00 (DOSCIENTOS PESOS 00/100 M.N,);
 
-DEROGADA
-
-*REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
-
-Registro de institución educativa \$9,649.00 (NUEVE MIL SEISCIENTOS CUARENTA Y NUEVE PESOS 00/100 M.N.):
+V. DEROGADA
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Adición de carrera y/o estudios de posgrado \$1,171.00 (UN MIL CIENTO SETENTA Y UN PESOS 00/100 M.N.);
+VI. Registro de institución educativa \$9,649.00 (NUEVE MIL SEISCIENTOS CUARENTA Y NUEVE PESOS 00/100 M.N.):
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Cambio de nomenclatura de carrera y/o estudios de posgrado, \$1,171.00 (UN MIL CIENTO SETENTA Y UN PESOS 00/100 M.N.);
+VII. Adición de carrera y/o estudios de posgrado \$1,171.00 (UN MIL CIENTO SETENTA Y UN PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Cambio de nomenclatura de institución educativa \$1,171.00 (UN MIL CIENTO SETENTA Y UN PESOS 00/100 M.N.);
+VIII. Cambio de nomenclatura de carrera y/o estudios de posgrado, \$1,171.00 (UN MIL CIENTO SETENTA Y UN PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Registro de título, diploma de especialidad o grado académico que procedan de otro estado \$2,242.00 (DOS MIL DOSCIENTOS CUARENTA Y DOS PESOS 00/100 M.N.);
+IX. Cambio de nomenclatura de institución educativa \$1,171.00 (UN MIL CIENTO SETENTA Y UN PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Legalización de firmas de documentos académicos, \$368.00 (TRESCIENTOS SESENTA Y OCHO PESOS 00/100 M.N.) por firma;
+X. Registro de título, diploma de especialidad o grado académico que procedan de otro estado \$2,242.00 (DOS MIL DOSCIENTOS CUARENTA Y DOS PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por autorización de incorporación de planteles de educación básica y educación inicial \$41,013.00 (CUARENTA Y UN MIL TRECE PESOS 00/100 M.N.);
+XI. Legalización de firmas de documentos académicos, \$368.00 (TRESCIENTOS SESENTA Y OCHO PESOS 00/100 M.N.) por firma;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Reconocimiento de validez oficial de estudios a planteles de educación media superior y formación para el trabajo \$36,991.00 (TREINTA Y SEIS MIL NOVECIENTOS NOVENTA Y UN PESOS 00/100 M.N.);
+XII. Por autorización de incorporación de planteles de educación básica y educación inicial \$41,013.00 (CUARENTA Y UN MIL TRECE PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Reconocimiento de validez oficial de estudios a planteles de educación superior \$40,210.00 (CUARENTA MIL DOSCIENTOS DIEZ PESOS 00/100 M.N.);
+XIII. Reconocimiento de validez oficial de estudios a planteles de educación media superior y formación para el trabajo \$36,991.00 (TREINTA Y SEIS MIL NOVECIENTOS NOVENTA Y UN PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por trámite de autorización para la incorporación de planteles de educación básica e inicial \$4,505.00 (CUATRO MIL QUINIENTOS CINCO PESOS 00/100 M.N.);
+XIV. Reconocimiento de validez oficial de estudios a planteles de educación superior \$40,210.00 (CUARENTA MIL DOSCIENTOS DIEZ PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por trámite de reconocimiento de validez oficial de estudios de educación media superior y formación para el trabajo \$4,023.00 (CUATRO MIL VEINTITRES PESOS 00/100 M.N.);
+XV. Por trámite de autorización para la incorporación de planteles de educación básica e inicial \$4,505.00 (CUATRO MIL QUINIENTOS CINCO PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por trámite de reconocimiento de validez oficial de estudios de educación superior \$4,826.00 (CUATRO MIL OCHOCIENTOS VEINTISEIS PESOS 00/100 M.N.);
-
-DEROGADA
+XVI. Por trámite de reconocimiento de validez oficial de estudios de educación media superior y formación para el trabajo \$4,023.00 (CUATRO MIL VEINTITRES PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por autorización de examen a título de suficiencia de educación media y superior \$603.00 (SEISCIENTOS TRES PESOS 00/100 M.N.) por alumno;
+XVII. Por trámite de reconocimiento de validez oficial de estudios de educación superior \$4,826.00 (CUATRO MIL OCHOCIENTOS VEINTISEIS PESOS 00/100 M.N.);
+
+XVIII. DEROGADA
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por equivalencia de estudios de nivel medio y superior \$1,953.00 (UN MIL NOVECIENTOS CINCUENTA Y TRES PESOS 00/100 M.N.) por alumno; y
+XIX. Por autorización de examen a título de suficiencia de educación media y superior \$603.00 (SEISCIENTOS TRES PESOS 00/100 M.N.) por alumno;
 
-…
+*REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
+
+XX. Por equivalencia de estudios de nivel medio y superior \$1,953.00 (UN MIL NOVECIENTOS CINCUENTA Y TRES PESOS 00/100 M.N.) por alumno; y
+
+XXI. …
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -3069,7 +3069,7 @@ Por equivalencia de estudios de nivel medio y superior \$1,953.00 (UN MIL NOVECI
 
 3\. De educación media superior y superior cursada en el extranjero \$4,826.00 (CUATRO MIL OCHOCIENTOS VEINTISEIS PESOS 00/100 M.N.) por alumno;
 
-Expedición de certificado de terminación de estudios de escuelas particulares incorporadas:
+XXII. Expedición de certificado de terminación de estudios de escuelas particulares incorporadas:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -3085,13 +3085,13 @@ Expedición de certificado de terminación de estudios de escuelas particulares 
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Expedición de certificado de terminación de estudios de bachillerato general y nivel técnico \$806.00 (OCHOCIENTOS SEIS PESOS 00/100 M.N.);
+XXIII. Expedición de certificado de terminación de estudios de bachillerato general y nivel técnico \$806.00 (OCHOCIENTOS SEIS PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por registro de Colegios de Profesionistas \$10,935.00 (DIEZ MIL NOVECIENTOS TREINTA Y CINCO PESOS 00/100 M.N.);
+XXIV. Por registro de Colegios de Profesionistas \$10,935.00 (DIEZ MIL NOVECIENTOS TREINTA Y CINCO PESOS 00/100 M.N.);
 
-Por encomienda al Registro del Colegio de Profesionistas:
+XXV. Por encomienda al Registro del Colegio de Profesionistas:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -3101,43 +3101,43 @@ Por encomienda al Registro del Colegio de Profesionistas:
 
 2\. Por cambios en nómina de socios \$320.00 (TRESCIENTOS VEINTE PESOS 00/100 M.N.);
 
-DEROGADA
+XXVI. DEROGADA
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por trámite de documentos escolares de otros Estados \$389.00 (TRESCIENTOS OCHENTA Y NUEVE PESOS 00/100 M.N.).
+XXVII. Por trámite de documentos escolares de otros Estados \$389.00 (TRESCIENTOS OCHENTA Y NUEVE PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 24 DE DICIEMBRE DE 2024*
 
-Por el acuerdo de incorporación de escuelas particulares de educación básica:
+XXVIII. Por el acuerdo de incorporación de escuelas particulares de educación básica:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Cambio de Titular del acuerdo de incorporación, \$1,517.00 (UN MIL QUINIENTOS DIECISIETE PESOS 00/100 M.N.).
+a) Cambio de Titular del acuerdo de incorporación, \$1,517.00 (UN MIL QUINIENTOS DIECISIETE PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Cambio de Domicilio del acuerdo de incorporación, \$6,330.00 (SEIS MIL TRESCIENTOS TREINTA PESOS 00/100 M.N.).
+b) Cambio de Domicilio del acuerdo de incorporación, \$6,330.00 (SEIS MIL TRESCIENTOS TREINTA PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por expedición de nuevo acuerdo de incorporación de escuela, por reapertura, \$6,330.00 (SEIS MIL TRESCIENTOS TREINTA PESOS 00/100 M.N.).
+c) Por expedición de nuevo acuerdo de incorporación de escuela, por reapertura, \$6,330.00 (SEIS MIL TRESCIENTOS TREINTA PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por nuevo reconocimiento de validez oficial de estudios a planes y programas de escuelas particulares incorporadas \$1,609.00 (UN MIL SEISCIENTOS NUEVE PESOS 00/100 M.N.).
+XXIX. Por nuevo reconocimiento de validez oficial de estudios a planes y programas de escuelas particulares incorporadas \$1,609.00 (UN MIL SEISCIENTOS NUEVE PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por duplicado de acuerdo de incorporación \$320.00 (TRESCIENTOS VEINTE PESOS 00/100 M.N.).
+XXX. Por duplicado de acuerdo de incorporación \$320.00 (TRESCIENTOS VEINTE PESOS 00/100 M.N.).
 
-DEROGADA
+XXXI. DEROGADA
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por constancia de estudio y certificación parcial de estudios \$200.00 (DOSCIENTOS PESOS 00/100 M.N.).
+XXXII. Por constancia de estudio y certificación parcial de estudios \$200.00 (DOSCIENTOS PESOS 00/100 M.N.).
 
-Preparatoria abierta.
+XXXIII. Preparatoria abierta.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -3161,73 +3161,73 @@ Preparatoria abierta.
 
 *ADICIONADA [N. DE E. CON SUS NUMERALES E INCISOS], P.O. 24 DE DICIEMBRE DE 2024*
 
-Documentación Oficial de Escuelas Normales en el Estado.
+XXXIV. Documentación Oficial de Escuelas Normales en el Estado.
 
 1\. Licenciatura.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Boleta de calificaciones, \$52.00 (CINCUENTA Y DOS PESOS 00/100 M.N.).
+a) Boleta de calificaciones, \$52.00 (CINCUENTA Y DOS PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Carta de buena conducta, \$52.00 (CINCUENTA Y DOS PESOS 00/100 M.N.).
+b) Carta de buena conducta, \$52.00 (CINCUENTA Y DOS PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Certificación de acta de examen profesional, \$572.00 (QUINIENTOS SETENTA Y DOS PESOS 00/100 M.N).
+c) Certificación de acta de examen profesional, \$572.00 (QUINIENTOS SETENTA Y DOS PESOS 00/100 M.N).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Constancias (servicio social y de estudios), \$156.00 (CIENTO CINCUENTA Y SEIS PESOS 00/100 M.N.).
+d) Constancias (servicio social y de estudios), \$156.00 (CIENTO CINCUENTA Y SEIS PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Certificación de título, \$572.00 (QUINIENTOS SETENTA Y DOS PESOS 00/100 M.N).
+e) Certificación de título, \$572.00 (QUINIENTOS SETENTA Y DOS PESOS 00/100 M.N).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Examen extraordinario, \$260.00 (DOSCIENTOS SESENTA PESOS 00/100 M.N.).
+f) Examen extraordinario, \$260.00 (DOSCIENTOS SESENTA PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Gastos de titulación, \$1,560.00 (UN MIL QUINIENTOS SESENTA PESOS 00/100 M.N.).
+g) Gastos de titulación, \$1,560.00 (UN MIL QUINIENTOS SESENTA PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Gastos escolares por semestre, \$2,392.00 (DOS MIL TRESCIENTOS NOVENTA Y DOS PESOS 00/100 M.N.).
+h) Gastos escolares por semestre, \$2,392.00 (DOS MIL TRESCIENTOS NOVENTA Y DOS PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Inscripción por semestre, \$1,352.00 (UN MIL TRESCIENTOS CINCUENTA Y DOS PESOS 00/100 M.N.).
+i) Inscripción por semestre, \$1,352.00 (UN MIL TRESCIENTOS CINCUENTA Y DOS PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Kárdex, \$52.00 (CINCUENTA Y DOS PESOS 00/100 M.N.).
+j) Kárdex, \$52.00 (CINCUENTA Y DOS PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Reposición de credencial, \$104.00 (CIENTO CUATRO PESOS 00/100 M.N.).
+k) Reposición de credencial, \$104.00 (CIENTO CUATRO PESOS 00/100 M.N.).
 
 2\. Maestrías.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Costo por módulo, \$1,560.00 (UN MIL QUINIENTOS SESENTA PESOS 00/100 M.N.).
+a) Costo por módulo, \$1,560.00 (UN MIL QUINIENTOS SESENTA PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Gastos de Titulación, \$9,360.00 (NUEVE MIL TRESCIENTOS SESENTA PESOS 00/100 M.N.).
+b) Gastos de Titulación, \$9,360.00 (NUEVE MIL TRESCIENTOS SESENTA PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Constancia de Estudios, \$156.00 (CIENTO CINCUENTA Y SEIS PESOS 00/100 M.N.).
+c) Constancia de Estudios, \$156.00 (CIENTO CINCUENTA Y SEIS PESOS 00/100 M.N.).
 
 3\. Idiomas.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Certificación de idiomas, \$7,176.00 (SIETE MIL CIENTO SETENTA Y SEIS PESOS 00/100 M.N.).
+a) Certificación de idiomas, \$7,176.00 (SIETE MIL CIENTO SETENTA Y SEIS PESOS 00/100 M.N.).
 
 ###### Artículo 128.
 
@@ -3259,159 +3259,159 @@ TARIFA
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por recepción, evaluación y expedición de la autorización del Generador de Residuos de Manejo Especial, \$6,599.00 (SEIS MIL QUINENTOS (SIC) NOVENTA Y NUEVE PESOS 00/100 M.N.).
+I. Por recepción, evaluación y expedición de la autorización del Generador de Residuos de Manejo Especial, \$6,599.00 (SEIS MIL QUINENTOS (SIC) NOVENTA Y NUEVE PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por la recepción, evaluación y expedición de la autorización bianual como Transportista de Residuos de Manejo Especial \$12,702.00 (DOCE MIL SETECIENTOS DOS PESOS 00/100 M.N.).
+II. Por la recepción, evaluación y expedición de la autorización bianual como Transportista de Residuos de Manejo Especial \$12,702.00 (DOCE MIL SETECIENTOS DOS PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por expedición de la revalidación bianual de la autorización como Transportista de Residuos de Manejo Especial \$5,028.00 (CINCO MIL VEINTIOCHO PESOS 00/100 M.N.).
+III. Por expedición de la revalidación bianual de la autorización como Transportista de Residuos de Manejo Especial \$5,028.00 (CINCO MIL VEINTIOCHO PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por la recepción, evaluación y expedición de la Licencia de Funcionamiento en Materia de Atmósfera \$8,785.00 (OCHO MIL SETECIENTOS SETENTA Y CINCO PESOS 00/100 M.N.).
+IV. Por la recepción, evaluación y expedición de la Licencia de Funcionamiento en Materia de Atmósfera \$8,785.00 (OCHO MIL SETECIENTOS SETENTA Y CINCO PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por la recepción, evaluación y expedición de la actualización de la Licencia de Funcionamiento en Materia de Atmósfera \$4,397.00 (CUATRO MIL TRESCIENTOS NOVENTA Y SIETE PESOS 00/100 M.N.).
+V. Por la recepción, evaluación y expedición de la actualización de la Licencia de Funcionamiento en Materia de Atmósfera \$4,397.00 (CUATRO MIL TRESCIENTOS NOVENTA Y SIETE PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por la evaluación y resolución de la Manifestación de Impacto Ambiental \$11,446.00 (ONCE MIL CUATROCIENTOS CUARENTA Y SEIS PESOS 00/100 M.N.).
+VI. Por la evaluación y resolución de la Manifestación de Impacto Ambiental \$11,446.00 (ONCE MIL CUATROCIENTOS CUARENTA Y SEIS PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por la evaluación y resolución del Informe Preventivo de Impacto Ambiental \$7,656.00 (SIETE MIL SEISCIENTOS CINCUENTA Y SEIS PESOS 00/100 M.N.).
+VII. Por la evaluación y resolución del Informe Preventivo de Impacto Ambiental \$7,656.00 (SIETE MIL SEISCIENTOS CINCUENTA Y SEIS PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por inscripción en el Registro Estatal de los Prestadores de Servicios Profesionales en materia de impacto ambiental, \$3,905.00 (TRES MIL NOVECIENTOS CINCO PESOS 00/100 M.N.).
+VIII. Por inscripción en el Registro Estatal de los Prestadores de Servicios Profesionales en materia de impacto ambiental, \$3,905.00 (TRES MIL NOVECIENTOS CINCO PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por refrendo anual en el Registro Estatal de los Prestadores de Servicios Profesionales en materia de impacto ambiental, \$1,953.00 (UN MIL NOVECIENTOS CINCUENTA Y TRES PESOS 00/100 M.N.).
+IX. Por refrendo anual en el Registro Estatal de los Prestadores de Servicios Profesionales en materia de impacto ambiental, \$1,953.00 (UN MIL NOVECIENTOS CINCUENTA Y TRES PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por inscripción en el Registro Estatal de los Prestadores de Servicios Profesionales en materia de residuos de manejo especial, \$5,586.00 (CINCO MIL QUINIENTOS OCHENTA Y SEIS PESOS 00/100 M.N.), con vigencia bianual.
+X. Por inscripción en el Registro Estatal de los Prestadores de Servicios Profesionales en materia de residuos de manejo especial, \$5,586.00 (CINCO MIL QUINIENTOS OCHENTA Y SEIS PESOS 00/100 M.N.), con vigencia bianual.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por refrendo bianual en el Registro Estatal de los Prestadores de Servicios Profesionales en materia de residuos de manejo especial, \$2,793.00 (DOS MIL SETECIENTOS NOVENTA Y TRES PESOS 00/100 M.N.).
+XI. Por refrendo bianual en el Registro Estatal de los Prestadores de Servicios Profesionales en materia de residuos de manejo especial, \$2,793.00 (DOS MIL SETECIENTOS NOVENTA Y TRES PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por trámite bianual de recepción, evaluación y otorgamiento de la resolución sobre la solicitud de autorización de sitio de acopio y/o almacenamiento de residuos de manejo especial, \$13,964.00 (TRECE MIL NOVECIENTOS SESENTA Y CUATRO PESOS 00/100 M.N.).
+XII. Por trámite bianual de recepción, evaluación y otorgamiento de la resolución sobre la solicitud de autorización de sitio de acopio y/o almacenamiento de residuos de manejo especial, \$13,964.00 (TRECE MIL NOVECIENTOS SESENTA Y CUATRO PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por revalidación bianual de la autorización de sitio de acopio y/o almacenamiento de residuos de manejo especial \$8,379.00 (OCHO MIL TRESCIENTOS SETENTA Y NUEVE PESOS 00/100 M.N.).
+XIII. Por revalidación bianual de la autorización de sitio de acopio y/o almacenamiento de residuos de manejo especial \$8,379.00 (OCHO MIL TRESCIENTOS SETENTA Y NUEVE PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por trámite bianual de recepción, evaluación y otorgamiento de la resolución sobre la solicitud de autorización de sitio de tratamiento y/o coprocesamiento de residuos de manejo especial, \$8,379.00 (OCHO MIL TRESCIENTOS SETENTA Y NUEVE PESOS 00/100 M.N.).
+XIV. Por trámite bianual de recepción, evaluación y otorgamiento de la resolución sobre la solicitud de autorización de sitio de tratamiento y/o coprocesamiento de residuos de manejo especial, \$8,379.00 (OCHO MIL TRESCIENTOS SETENTA Y NUEVE PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por trámite bianual de revalidación de la autorización de sitio de tratamiento y/o coprocesamiento de residuos de manejo especial, \$5,586.00 (CINCO MIL QUINIENTOS OCHENTA Y SEIS PESOS 00/100 M.N.).
+XV. Por trámite bianual de revalidación de la autorización de sitio de tratamiento y/o coprocesamiento de residuos de manejo especial, \$5,586.00 (CINCO MIL QUINIENTOS OCHENTA Y SEIS PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por trámite bianual de recepción, evaluación y otorgamiento de la resolución sobre la solicitud de autorización de reciclado de residuos de manejo especial, \$4,189.00 (CUATRO MIL CIENTO OCHENTA Y NUEVE PESOS 00/100 M.N.).
+XVI. Por trámite bianual de recepción, evaluación y otorgamiento de la resolución sobre la solicitud de autorización de reciclado de residuos de manejo especial, \$4,189.00 (CUATRO MIL CIENTO OCHENTA Y NUEVE PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por trámite bianual años de revalidación de la autorización de reciclado de residuos de manejo especial, \$2,793.00 (DOS MIL SETECIENTOS NOVENTA Y TRES PESOS 00/100 M.N.).
+XVII. Por trámite bianual años de revalidación de la autorización de reciclado de residuos de manejo especial, \$2,793.00 (DOS MIL SETECIENTOS NOVENTA Y TRES PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por trámite bianual de recepción, evaluación y otorgamiento de la resolución sobre la solicitud de autorización de sitio de disposición final de residuos de manejo especial, \$53,452.00 (CINCUENTA Y TRES MIL CUATROCIENTOS CINCUENTA Y DOS PESOS 00/100 M.N.).
+XVIII. Por trámite bianual de recepción, evaluación y otorgamiento de la resolución sobre la solicitud de autorización de sitio de disposición final de residuos de manejo especial, \$53,452.00 (CINCUENTA Y TRES MIL CUATROCIENTOS CINCUENTA Y DOS PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por trámite bianual de revalidación de la autorización de sitio de disposición final de residuos de manejo especial, \$13,964.00 (TRECE MIL NOVECIENTOS SESENTA Y CUATRO PESOS 00/100 M.N.).
+XIX. Por trámite bianual de revalidación de la autorización de sitio de disposición final de residuos de manejo especial, \$13,964.00 (TRECE MIL NOVECIENTOS SESENTA Y CUATRO PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Autorización de quema a cielo abierto en bienes y fuentes de jurisdicción estatal, \$973.00 (NOVECIENTOS SETENTA Y TRES PESOS 00/100 M.N.)
+XX. Autorización de quema a cielo abierto en bienes y fuentes de jurisdicción estatal, \$973.00 (NOVECIENTOS SETENTA Y TRES PESOS 00/100 M.N.)
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Recepción, evaluación y otorgamiento de la resolución de autorización del estudio de riesgo, \$5,859.00 (CINCO MIL OCHOCIENTOS CINCUENTA Y NUEVE PESOS 00/100 M.N.)
+XXI. Recepción, evaluación y otorgamiento de la resolución de autorización del estudio de riesgo, \$5,859.00 (CINCO MIL OCHOCIENTOS CINCUENTA Y NUEVE PESOS 00/100 M.N.)
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Recepción, evaluación y resolución de la solicitud de permiso de funcionamiento temporal de fuente emisora estacionaria estatal, \$9,767.00 (NUEVE MIL SETECIENTOS SESENTA Y SIETE PESOS 00/100 M.N.).
+XXII. Recepción, evaluación y resolución de la solicitud de permiso de funcionamiento temporal de fuente emisora estacionaria estatal, \$9,767.00 (NUEVE MIL SETECIENTOS SESENTA Y SIETE PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Recepción, revisión y evaluación de cedulas de operación anual, \$557.00 (QUINIENTOS CINCUENTA Y SIETE PESOS 00/100 M.N.).
+XXIII. Recepción, revisión y evaluación de cedulas de operación anual, \$557.00 (QUINIENTOS CINCUENTA Y SIETE PESOS 00/100 M.N.).
 
-(DEROGADA, P.O. 23 DE DICIEMBRE DE 2014)
+XXIV. (DEROGADA, P.O. 23 DE DICIEMBRE DE 2014)
 
-(DEROGADA, P.O. 23 DE DICIEMBRE DE 2014)
-
-*REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
-
-Por los servicios de laboratorio del Banco de Germoplasma, costo por muestra de humedad, \$57.00 (CINCUENTA Y SIETE PESOS 00/100 M.N.)
+XXV. (DEROGADA, P.O. 23 DE DICIEMBRE DE 2014)
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por el servicio de una muestra de pureza, \$236.00 (DOSCIENTOS TREINTA Y SEIS PESOS 00/100 M.N.).
+XXVI. Por los servicios de laboratorio del Banco de Germoplasma, costo por muestra de humedad, \$57.00 (CINCUENTA Y SIETE PESOS 00/100 M.N.)
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Muestra de viabilidad, \$402.00 (CUATROCIENTOS DOS PESOS 00/100 M.N.).
+XXVII. Por el servicio de una muestra de pureza, \$236.00 (DOSCIENTOS TREINTA Y SEIS PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Muestra de germinación, \$319.00 (TRESCIENTOS DIECINUEVE PESOS 00/100 M.N.).
+XXVIII. Muestra de viabilidad, \$402.00 (CUATROCIENTOS DOS PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por autorización de Depósitos o Corralones para llevar a cabo el manejo de vehículos al final de su vida útil, \$11,402.00 (ONCE MIL CUATROCIENTOS DOS PESOS 00/100 M.N.), por dos años.
+XXIX. Muestra de germinación, \$319.00 (TRESCIENTOS DIECINUEVE PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por autorización de Centros Autorizados de Recepción para llevar a cabo el manejo de vehículos al final de su vida útil, \$17,103.00 (DIECISIETE MIL CIENTO TRES PESOS 00/100 M.N), por dos años.
+XXX. Por autorización de Depósitos o Corralones para llevar a cabo el manejo de vehículos al final de su vida útil, \$11,402.00 (ONCE MIL CUATROCIENTOS DOS PESOS 00/100 M.N.), por dos años.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por registro de organizaciones vinculadas con la conservación y aprovechamiento sustentable de la vida silvestre, \$978.00 (NOVECIENTOS SETENTA Y OCHO PESOS 00/100 M.N.).
+XXXI. Por autorización de Centros Autorizados de Recepción para llevar a cabo el manejo de vehículos al final de su vida útil, \$17,103.00 (DIECISIETE MIL CIENTO TRES PESOS 00/100 M.N), por dos años.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por la elaboración de tasa de aprovechamiento, \$1,396.00 (UN MIL TRESCIENTOS NOVENTA Y SEIS PESOS 00/100 M.N.).
+XXXII. Por registro de organizaciones vinculadas con la conservación y aprovechamiento sustentable de la vida silvestre, \$978.00 (NOVECIENTOS SETENTA Y OCHO PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por registro de mascota de vida silvestre \$698.00 (SEISCIENTOS NOVENTA Y OCHO PESOS 00/100 M.N.), por mascota.
+XXXIII. Por la elaboración de tasa de aprovechamiento, \$1,396.00 (UN MIL TRESCIENTOS NOVENTA Y SEIS PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por el refrendo bianual de Depósito o Corralones para llevar a cabo el manejo de vehículos al final de su vida útil, \$5,000.00 (CINCO MIL PESOS 00/100 M.N.).
+XXXIV. Por registro de mascota de vida silvestre \$698.00 (SEISCIENTOS NOVENTA Y OCHO PESOS 00/100 M.N.), por mascota.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por el refrendo bianual de Centros Autorizados de Recepción para llevar a cabo el manejo de Vehículos al final de su vida útil \$7,680.00 (SIETE MIL SEISCIENTOS OCHENTA PESOS 00/100 M.N.).
+XXXV. Por el refrendo bianual de Depósito o Corralones para llevar a cabo el manejo de vehículos al final de su vida útil, \$5,000.00 (CINCO MIL PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Tratamiento pregerminativo, \$2,325.00 (DOS MIL TRESCIENTOS VEINTICINCO PESOS 00/100 M.N.).
+XXXVI. Por el refrendo bianual de Centros Autorizados de Recepción para llevar a cabo el manejo de Vehículos al final de su vida útil \$7,680.00 (SIETE MIL SEISCIENTOS OCHENTA PESOS 00/100 M.N.).
+
+*REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
+
+XXXVII. Tratamiento pregerminativo, \$2,325.00 (DOS MIL TRESCIENTOS VEINTICINCO PESOS 00/100 M.N.).
 
 (REPUBLICADA, P.O. 30 DE DICIEMBRE DE 2025)
 
-Extracción y limpieza de semillas, el 30% del valor total de la semilla limpia.
+XXXVIII. Extracción y limpieza de semillas, el 30% del valor total de la semilla limpia.
 
 (REPUBLICADA, P.O. 30 DE DICIEMBRE DE 2025)
 
-Por venta de semillas, 100% del valor de la semilla de acuerdo con la especie.
+XXXIX. Por venta de semillas, 100% del valor de la semilla de acuerdo con la especie.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Registro estatal de los proveedores de servicio y/o Promoventes en materia de Calidad del Aire y RETC, \$6,547.00 (SEIS MIL QUINIENTOS CUARENTA Y SIETE PESOS 00/100 M.N.).
+XL. Registro estatal de los proveedores de servicio y/o Promoventes en materia de Calidad del Aire y RETC, \$6,547.00 (SEIS MIL QUINIENTOS CUARENTA Y SIETE PESOS 00/100 M.N.).
 
 ###### Artículo 131.
 
@@ -3447,19 +3447,19 @@ Por otros servicios:
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por la expedición de certificados de no existencia de registros de inhabilitación para desempeñar un empleo, cargo o comisión en el servicio público \$371.00 (TRESCIENTOS SETENTA Y UN PESOS 00/100 M.N.);
+I. Por la expedición de certificados de no existencia de registros de inhabilitación para desempeñar un empleo, cargo o comisión en el servicio público \$371.00 (TRESCIENTOS SETENTA Y UN PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por el trámite de expedición de certificado de aptitud de inscripción o refrendo en el Padrón de Proveedores o en el Padrón de Contratistas de la Administración Pública Estatal, por cada uno de ellos \$5,608.00 (CINCO MIL SEISCIENTOS OCHO PESOS 00/100 M.N.);
+II. Por el trámite de expedición de certificado de aptitud de inscripción o refrendo en el Padrón de Proveedores o en el Padrón de Contratistas de la Administración Pública Estatal, por cada uno de ellos \$5,608.00 (CINCO MIL SEISCIENTOS OCHO PESOS 00/100 M.N.);
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por el trámite de expedición del certificado de aptitud de refrendo en el Padrón de Proveedores o en el Padrón de Contratistas de la Administración Pública Estatal, por cada uno, \$8,974.00 (OCHO MIL NOVECIENTOS SETENTA Y CUATRO PESOS 00/100 M.N.), por dos años;
+III. Por el trámite de expedición del certificado de aptitud de refrendo en el Padrón de Proveedores o en el Padrón de Contratistas de la Administración Pública Estatal, por cada uno, \$8,974.00 (OCHO MIL NOVECIENTOS SETENTA Y CUATRO PESOS 00/100 M.N.), por dos años;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por la expedición de copias certificadas \$75.00 (SETENTA Y CINCO PESOS 00/100 M.N.), por la primera hoja; \$5.00 (CINCO PESOS 00/100 M.N.) por hoja adicional.
+IV. Por la expedición de copias certificadas \$75.00 (SETENTA Y CINCO PESOS 00/100 M.N.), por la primera hoja; \$5.00 (CINCO PESOS 00/100 M.N.) por hoja adicional.
 
 ###### Artículo 135.
 
@@ -3535,11 +3535,11 @@ TARIFA
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-\$74.00 (SETENTA Y CUATRO PESOS 00/100 M.N.) del precio comercial de la tonelada del mineral beneficiado cuando sea mejorado, lavado, homogenizado, o trasladado.
+I. \$74.00 (SETENTA Y CUATRO PESOS 00/100 M.N.) del precio comercial de la tonelada del mineral beneficiado cuando sea mejorado, lavado, homogenizado, o trasladado.
 
 (REPUBLICADA, P.O. 30 DE DICIEMBRE DE 2025)
 
-La Secretaría de Economía, podrá prestar servicios para la capacitación y la comercialización a los productores mineros del Estado y prestarles asistencia técnica. Los derechos por este concepto se determinarán en el convenio que se celebre con los productores.
+II. La Secretaría de Economía, podrá prestar servicios para la capacitación y la comercialización a los productores mineros del Estado y prestarles asistencia técnica. Los derechos por este concepto se determinarán en el convenio que se celebre con los productores.
 
 ###### Artículo 141.
 
@@ -3573,155 +3573,155 @@ Los servicios prestados por la Secretaría de Seguridad Pública, causarán dere
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Certificados de no antecedentes penales \$165.00 (CIENTO SESENTA Y CINCO PESOS 00/100 M.N.).
+I. Certificados de no antecedentes penales \$165.00 (CIENTO SESENTA Y CINCO PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por el uso y mantenimiento de un dispositivo de monitoreo electrónico de localización a distancia, para personas que hayan sido sentenciadas dentro de un proceso penal y que se hagan acreedores a dicha medida de seguridad \$8,355.00 (OCHO MIL TRESCIENTOS CINCUENTA Y CINCO PESOS 00/100 M.N.), mensuales.
+II. Por el uso y mantenimiento de un dispositivo de monitoreo electrónico de localización a distancia, para personas que hayan sido sentenciadas dentro de un proceso penal y que se hagan acreedores a dicha medida de seguridad \$8,355.00 (OCHO MIL TRESCIENTOS CINCUENTA Y CINCO PESOS 00/100 M.N.), mensuales.
 
-(DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
+III. (DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
 III-A. Certificación de seguridad por el uso o goce temporal de bienes inmuebles, \$2,080.00 (DOS MIL OCHENTA PESOS 00/100 M.N.), anuales, por cada inmueble.
 
-Servicios prestados por la Dirección General de Registro y Control de Seguridad Privada:
+IV. Servicios prestados por la Dirección General de Registro y Control de Seguridad Privada:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Autorización para la prestación del servicio de seguridad privada en el Estado, \$4,721.00 (CUATRO MIL SETECIENTOS VEINTIUN PESOS 00/100 M.N.).
+a) Autorización para la prestación del servicio de seguridad privada en el Estado, \$4,721.00 (CUATRO MIL SETECIENTOS VEINTIUN PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Revalidación anual para la prestación del servicio de seguridad privada en el Estado, \$3,536.00 (TRES MIL QUINIENTOS TREINTA Y SEIS PESOS 00/100 M.N.).
+b) Revalidación anual para la prestación del servicio de seguridad privada en el Estado, \$3,536.00 (TRES MIL QUINIENTOS TREINTA Y SEIS PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Estudio de factibilidad, relativo al manejo del expediente y cumplimiento de los requisitos legales, \$2,947.00 (DOS MIL NOVECIENTOS CUARENTA Y SIETE PESOS 00/100 M.N.).
+c) Estudio de factibilidad, relativo al manejo del expediente y cumplimiento de los requisitos legales, \$2,947.00 (DOS MIL NOVECIENTOS CUARENTA Y SIETE PESOS 00/100 M.N.).
 
 (REPUBLICADO [N. DE E. ESTE PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2025)
 
-Se pagará adicionalmente por modalidad a servicios a realizar, conforme a lo siguiente:
+d) Se pagará adicionalmente por modalidad a servicios a realizar, conforme a lo siguiente:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Seguridad privada a personas, \$23,597.00 (VEINTITRES MIL QUINIENTOS NOVENTA Y SIETE PESOS 00/100 M.N.).
+e) Seguridad privada a personas, \$23,597.00 (VEINTITRES MIL QUINIENTOS NOVENTA Y SIETE PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Seguridad privada intramuros, \$17,697.00 (DIECISIETE MIL SEISCIENTOS NOVENTA Y SIETE PESOS 00/100 M.N.).
+f) Seguridad privada intramuros, \$17,697.00 (DIECISIETE MIL SEISCIENTOS NOVENTA Y SIETE PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Seguridad privada en los bienes, \$23,864.00 (VEINTITRES MIL OCHOCIENTOS SESENTA Y CUATRO PESOS 00/100 M.N.).
+g) Seguridad privada en los bienes, \$23,864.00 (VEINTITRES MIL OCHOCIENTOS SESENTA Y CUATRO PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Seguridad privada en el traslado de bienes o valores, \$35,395.00 (TREINTA Y CINCO MIL TRESCIENTOS NOVENTA Y CINCO PESOS 00/100 M.N.).
+h) Seguridad privada en el traslado de bienes o valores, \$35,395.00 (TREINTA Y CINCO MIL TRESCIENTOS NOVENTA Y CINCO PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Seguridad por medio de canes, \$11,799.00 (ONCE MIL SETECIENTOS NOVENTA Y NUEVE PESOS 00/100 M.N.).
+i) Seguridad por medio de canes, \$11,799.00 (ONCE MIL SETECIENTOS NOVENTA Y NUEVE PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Servicio de alarmas y monitoreo electrónico, \$11,799.00 (ONCE MIL SETECIENTOS NOVENTA Y NUEVE PESOS 00/100 M.N.).
+j) Servicio de alarmas y monitoreo electrónico, \$11,799.00 (ONCE MIL SETECIENTOS NOVENTA Y NUEVE PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Servicio de alarmas por medio de aeronaves no tripuladas, \$11,799.00 (ONCE MIL SETECIENTOS NOVENTA Y NUEVE PESOS 00/100 M.N.).
+k) Servicio de alarmas por medio de aeronaves no tripuladas, \$11,799.00 (ONCE MIL SETECIENTOS NOVENTA Y NUEVE PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Seguridad de la Información, \$17,697.00 (DIECISIETE MIL SEISCIENTOS NOVENTA Y SIETE PESOS 00/100 M.N.).
+l) Seguridad de la Información, \$17,697.00 (DIECISIETE MIL SEISCIENTOS NOVENTA Y SIETE PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Sistemas de prevención y responsabilidades, \$11,799.00 (ONCE MIL SETECIENTOS NOVENTA Y NUEVE PESOS 00/100 M.N.).
+m) Sistemas de prevención y responsabilidades, \$11,799.00 (ONCE MIL SETECIENTOS NOVENTA Y NUEVE PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Actividad vinculada con servicios de blindaje y equipo, \$35,395.00 (TREINTA Y CINCO MIL TRESCIENTOS NOVENTA Y CINCO PESOS 00/100 M.N.).
+n) Actividad vinculada con servicios de blindaje y equipo, \$35,395.00 (TREINTA Y CINCO MIL TRESCIENTOS NOVENTA Y CINCO PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Actividad vinculada con servicios de seguridad privada, \$11,799.00 (ONCE MIL SETECIENTOS NOVENTA Y NUEVE PESOS 00/100 M.N.).
+o) Actividad vinculada con servicios de seguridad privada, \$11,799.00 (ONCE MIL SETECIENTOS NOVENTA Y NUEVE PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Consulta de personal directivo, administrativo y operativo que realizan las personas físicas o morales que prestan el servicio de seguridad privada de antecedentes en el Registro Estatal de Personal de Seguridad Pública y Registro Nacional de Personal de Seguridad Pública, \$126.00 (CIENTO VEINTISEIS PESOS 00/100 M.N.).
+p) Consulta de personal directivo, administrativo y operativo que realizan las personas físicas o morales que prestan el servicio de seguridad privada de antecedentes en el Registro Estatal de Personal de Seguridad Pública y Registro Nacional de Personal de Seguridad Pública, \$126.00 (CIENTO VEINTISEIS PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Inscripción de personal directivo, administrativo y operativo que realizan las personas físicas o morales que prestan el servicio de seguridad privada en el Registro Estatal de Personal de Seguridad Pública y Registro Nacional de Personal de Seguridad Pública, \$126.00 (CIENTO VEINTISEIS PESOS 00/100 M.N.).
+q) Inscripción de personal directivo, administrativo y operativo que realizan las personas físicas o morales que prestan el servicio de seguridad privada en el Registro Estatal de Personal de Seguridad Pública y Registro Nacional de Personal de Seguridad Pública, \$126.00 (CIENTO VEINTISEIS PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Baja de personal directivo, administrativo y operativo que realizan las personas físicas o morales que prestan el servicio de seguridad privada en el Registro Estatal de Personal de Seguridad Pública y Registro Nacional de Personal de Seguridad Pública, \$126.00 (CIENTO VEINTISEIS PESOS 00/100 M.N.).
+r) Baja de personal directivo, administrativo y operativo que realizan las personas físicas o morales que prestan el servicio de seguridad privada en el Registro Estatal de Personal de Seguridad Pública y Registro Nacional de Personal de Seguridad Pública, \$126.00 (CIENTO VEINTISEIS PESOS 00/100 M.N.).
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 26 DE NOVIEMBRE DE 2021*
 
-Servicios prestados por la Policía Complementaria:
+V. Servicios prestados por la Policía Complementaria:
 
-Servicios de guardia, custodia, vigilancia de bienes muebles, inmuebles o valores en sus distintas modalidades por suboficial armado:
-
-*REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
-
-\$36,388.00 (TREINTA Y SEIS MIL TRESCIENTOS OCHENTA Y OCHO PESOS 00/100 M.N.) mensuales;
+a) Servicios de guardia, custodia, vigilancia de bienes muebles, inmuebles o valores en sus distintas modalidades por suboficial armado:
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por evento \$1,212.00 (UN MIL DOSCIENTOS DOCE PESOS 00/100 M.N.), por día.
-
-Servicios de guardia, custodia, vigilancia de bienes muebles, inmuebles o valores en sus distintas modalidades por oficial armado:
+I. \$36,388.00 (TREINTA Y SEIS MIL TRESCIENTOS OCHENTA Y OCHO PESOS 00/100 M.N.) mensuales;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-\$48,935.00 (CUARENTA Y OCHO MIL NOVECIENTOS TREINTA Y CINCO PESOS 00/100 M.N.) mensuales;
+II. Por evento \$1,212.00 (UN MIL DOSCIENTOS DOCE PESOS 00/100 M.N.), por día.
+
+b) Servicios de guardia, custodia, vigilancia de bienes muebles, inmuebles o valores en sus distintas modalidades por oficial armado:
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por evento \$1,631.00 (UN MIL SEISCIENTOS TREINTA Y UN PESOS 00/100 M.N.). por día.
-
-Servicios de guardia, custodia, vigilancia y seguridad de personas en sus distintas modalidades por suboficial armado:
+I. \$48,935.00 (CUARENTA Y OCHO MIL NOVECIENTOS TREINTA Y CINCO PESOS 00/100 M.N.) mensuales;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-\$36,388.00 (TREINTA Y SEIS MIL TRESCIENTOS OCHENTA Y OCHO PESOS 00/100 M.N.) mensuales;
+II. Por evento \$1,631.00 (UN MIL SEISCIENTOS TREINTA Y UN PESOS 00/100 M.N.). por día.
+
+c) Servicios de guardia, custodia, vigilancia y seguridad de personas en sus distintas modalidades por suboficial armado:
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por evento \$1,212.00 (UN MIL DOSCIENTOS DOCE PESOS 00/100 M.N.), por día.
-
-Servicios de guardia, custodia, vigilancia y seguridad de personas en sus distintas modalidades por oficial armado:
+I. \$36,388.00 (TREINTA Y SEIS MIL TRESCIENTOS OCHENTA Y OCHO PESOS 00/100 M.N.) mensuales;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-\$48,935.00 (CUARENTA Y OCHO MIL NOVECIENTOS TREINTA Y CINCO PESOS 00/100 M.N.) mensuales;
+II. Por evento \$1,212.00 (UN MIL DOSCIENTOS DOCE PESOS 00/100 M.N.), por día.
+
+d) Servicios de guardia, custodia, vigilancia y seguridad de personas en sus distintas modalidades por oficial armado:
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por evento \$1,631.00 (UN MIL SEISCIENTOS TREINTA Y UN PESOS 00/100 M.N.), por día.
-
-Servicios de guardia, custodia, vigilancia de bienes muebles, inmuebles o valores en sus distintas modalidades por suboficial sin arma:
+I. \$48,935.00 (CUARENTA Y OCHO MIL NOVECIENTOS TREINTA Y CINCO PESOS 00/100 M.N.) mensuales;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-\$22,586.00 (VEINTIDOS MIL QUINIENTOS OCHENTA Y SEIS PESOS 00/100 M.N.) mensuales;
+II. Por evento \$1,631.00 (UN MIL SEISCIENTOS TREINTA Y UN PESOS 00/100 M.N.), por día.
+
+e) Servicios de guardia, custodia, vigilancia de bienes muebles, inmuebles o valores en sus distintas modalidades por suboficial sin arma:
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por evento \$752.00 (SETECIENTOS CINCUENTA Y DOS PESOS 00/100 M.N.), por día.
-
-Servicios de guardia, custodia, vigilancia y seguridad de personas en sus distintas modalidades por Suboficial sin arma:
+I. \$22,586.00 (VEINTIDOS MIL QUINIENTOS OCHENTA Y SEIS PESOS 00/100 M.N.) mensuales;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-\$22,586.00 (VEINTIDOS MIL QUINIENTOS OCHENTA Y SEIS PESOS 00/100 M.N.) mensuales,
+II. Por evento \$752.00 (SETECIENTOS CINCUENTA Y DOS PESOS 00/100 M.N.), por día.
+
+f) Servicios de guardia, custodia, vigilancia y seguridad de personas en sus distintas modalidades por Suboficial sin arma:
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por evento \$752.00 (SETECIENTOS CINCUENTA Y DOS PESOS 00/100 M.N.), por día.
+I. \$22,586.00 (VEINTIDOS MIL QUINIENTOS OCHENTA Y SEIS PESOS 00/100 M.N.) mensuales,
+
+*REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
+
+II. Por evento \$752.00 (SETECIENTOS CINCUENTA Y DOS PESOS 00/100 M.N.), por día.
 
 Los servicios por evento se cobran por día en turnos de 8 horas.
 
@@ -3783,31 +3783,31 @@ TARIFA
 
 (REPUBLICADA, P.O. 30 DE DICIEMBRE DE 2025)
 
-Por la expedición de copia simple, se pagará \$1.00 (UN PESO 00/100 M.N.), por hoja.
+I. Por la expedición de copia simple, se pagará \$1.00 (UN PESO 00/100 M.N.), por hoja.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por expedición de copia certificada, se pagarán \$76.00 (SETENTA Y SEIS PESOS 00/100 M.N.), por hoja.
+II. Por expedición de copia certificada, se pagarán \$76.00 (SETENTA Y SEIS PESOS 00/100 M.N.), por hoja.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por expedición de copia a color, se pagarán \$57.00 (CINCUENTA Y SIETE PESOS 00/100 M.N.), por hoja.
+III. Por expedición de copia a color, se pagarán \$57.00 (CINCUENTA Y SIETE PESOS 00/100 M.N.), por hoja.
 
 (REPUBLICADA, P.O. 30 DE DICIEMBRE DE 2025)
 
-Por cada disco flexible de 3.5 pulgadas que contenga la información requerida, se pagarán \$5.00 (CINCO PESOS 00/100 M.N.).
+IV. Por cada disco flexible de 3.5 pulgadas que contenga la información requerida, se pagarán \$5.00 (CINCO PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por cada disco compacto que contenga la información requerida, se pagarán \$36.00 (TREINTA Y SEIS PESOS 00/100 M.N.).
+V. Por cada disco compacto que contenga la información requerida, se pagarán \$36.00 (TREINTA Y SEIS PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por expedición de copia simple de planos, se pagarán de (sic) \$137.00 (CIENTO TREINTA Y SIETE PESOS 00/100 M.N.) por metro cuadrado.
+VI. Por expedición de copia simple de planos, se pagarán de (sic) \$137.00 (CIENTO TREINTA Y SIETE PESOS 00/100 M.N.) por metro cuadrado.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por expedición de copia certificada de planos, se pagarán \$74.00 (SETENTA Y CUATRO PESOS 00/100 M.N.) adicionales a la cuota que le corresponde conforme a la fracción VI de este artículo.
+VII. Por expedición de copia certificada de planos, se pagarán \$74.00 (SETENTA Y CUATRO PESOS 00/100 M.N.) adicionales a la cuota que le corresponde conforme a la fracción VI de este artículo.
 
 ###### Artículo 148.
 
@@ -3855,59 +3855,59 @@ TARIFA
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-El Taller de orientación prematrimonial que imparte el Poder Judicial del Estado por conducto del Instituto Estatal de la Defensoría Pública, \$291.00 (DOSCIENTOS NOVENTA Y UN PESOS 00/100 M.N.) por pareja.
+I. El Taller de orientación prematrimonial que imparte el Poder Judicial del Estado por conducto del Instituto Estatal de la Defensoría Pública, \$291.00 (DOSCIENTOS NOVENTA Y UN PESOS 00/100 M.N.) por pareja.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Bases de licitación pública nacional para obra pública y servicios relacionados con la misma, \$2,918.00 (DOS MIL NOVECIENTOS DIECIOCHO PESOS 00/100 M.N.).
+II. Bases de licitación pública nacional para obra pública y servicios relacionados con la misma, \$2,918.00 (DOS MIL NOVECIENTOS DIECIOCHO PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Búsqueda de datos en el Archivo General Judicial, \$73.00 (SETENTA Y TRES PESOS 00/100 M.N.).
+III. Búsqueda de datos en el Archivo General Judicial, \$73.00 (SETENTA Y TRES PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Curso de preparación en materia de mediación, por parte del Centro de Medios Alternos de Solución de Controversias, \$2,918.00 (DOS MIL NOVECIENTOS DIECIOCHO PESOS 00/100 M.N.).
+IV. Curso de preparación en materia de mediación, por parte del Centro de Medios Alternos de Solución de Controversias, \$2,918.00 (DOS MIL NOVECIENTOS DIECIOCHO PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Certificación de mediadores, \$728.00 (SETECIENTOS VEINTIOCHO PESOS 00/100 M.N.).
+V. Certificación de mediadores, \$728.00 (SETECIENTOS VEINTIOCHO PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Validación extemporánea de convenios de mediación privada, ante el Centro de Medios Alternos de Solución de Controversias, \$728.00 (SETECIENTOS VEINTIOCHO PESOS 00/100 M.N.).
+VI. Validación extemporánea de convenios de mediación privada, ante el Centro de Medios Alternos de Solución de Controversias, \$728.00 (SETECIENTOS VEINTIOCHO PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Certificación como mediador privado capacitado por otras instituciones, \$728.00 (SETECIENTOS VEINTIOCHO PESOS 00/100 M.N.).
+VII. Certificación como mediador privado capacitado por otras instituciones, \$728.00 (SETECIENTOS VEINTIOCHO PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Curso de capacitación impartido por el Instituto de Especialización Judicial a personas externas al Poder Judicial, \$437.00 (CUATROCIENTOS TREINTA Y SIETE PESOS 00/100 M.N.).
+VIII. Curso de capacitación impartido por el Instituto de Especialización Judicial a personas externas al Poder Judicial, \$437.00 (CUATROCIENTOS TREINTA Y SIETE PESOS 00/100 M.N.).
 
 (REPUBLICADA, P.O. 30 DE DICIEMBRE DE 2025)
 
-Copia simple \$2.00 (DOS PESOS 00/100 M.N.).
+IX. Copia simple \$2.00 (DOS PESOS 00/100 M.N.).
 
 (REPUBLICADA, P.O. 30 DE DICIEMBRE DE 2025)
 
-Copia certificada \$3.00 (TRES PESOS 00/100 M.N.).
+X. Copia certificada \$3.00 (TRES PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Constancia de no registro en el REDAM, \$146.00 (CIENTO CUARENTA Y SEIS PESOS 00/100 M.N.).
+XI. Constancia de no registro en el REDAM, \$146.00 (CIENTO CUARENTA Y SEIS PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-CD/DVD con la grabación de audiencia en materia penal o familiar, \$42.00 (CUARENTA Y DOS PESOS 00/100 M.N).
+XII. CD/DVD con la grabación de audiencia en materia penal o familiar, \$42.00 (CUARENTA Y DOS PESOS 00/100 M.N).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Reposición de credencial institucional \$219.00 (DOSCIENTOS DIECINUEVE PESOS 00/100 M. N.).
+XIII. Reposición de credencial institucional \$219.00 (DOSCIENTOS DIECINUEVE PESOS 00/100 M. N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Validación de contenidos de capacitación en materia de Mecanismos Alternativos de Controversias \$3,648.00 (TRES MIL SEISCIENTOS CUARENTA Y OCHO PESOS 00/100 M.N.).
+XIV. Validación de contenidos de capacitación en materia de Mecanismos Alternativos de Controversias \$3,648.00 (TRES MIL SEISCIENTOS CUARENTA Y OCHO PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -3985,19 +3985,19 @@ Los servicios a que se refiere esta Sección, causarán derechos conforme a la s
 
 TARIFA
 
-(DEROGADA, P.O. 8 DE MAYO DE 2012)
+I. (DEROGADA, P.O. 8 DE MAYO DE 2012)
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Inscripción y encuesta médica semestral al Centro Acuático Coahuila 2000, \$493.00 (CUATROCIENTOS NOVENTA Y TRES PESOS 00/100 M.N.).
+II. Inscripción y encuesta médica semestral al Centro Acuático Coahuila 2000, \$493.00 (CUATROCIENTOS NOVENTA Y TRES PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Curso mensual del Centro Acuático Coahuila 2000, \$1,379.00 (UN MIL TRESCIENTOS SETENTA Y NUEVE PESOS 00/100 M.N.).
+III. Curso mensual del Centro Acuático Coahuila 2000, \$1,379.00 (UN MIL TRESCIENTOS SETENTA Y NUEVE PESOS 00/100 M.N.).
 
-(DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
+IV. (DEROGADA, P.O. 30 DE DICIEMBRE DE 2020)
 
-Mensualidad por uso de piso e instalaciones de la Ciudad Deportiva Francisco I. Madero:
+V. Mensualidad por uso de piso e instalaciones de la Ciudad Deportiva Francisco I. Madero:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -4051,7 +4051,7 @@ de 601 kw hasta 1,000 kw \$1,690.00
 
 4\. Otros ambulantes \$477.00 (CUATROCIENTOS SETENTA Y SIETE PESOS 00/100 M.N.).
 
-Mensualidad por uso de piso e instalaciones del Parque Venustiano Carranza, de la Unidad Deportiva Oscar Flores Tapia, y del Centro Acuático Coahuila 2000:
+VI. Mensualidad por uso de piso e instalaciones del Parque Venustiano Carranza, de la Unidad Deportiva Oscar Flores Tapia, y del Centro Acuático Coahuila 2000:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -4071,7 +4071,7 @@ Al resultado por metro cuadrado se sumará por concepto de consumo de energía e
 
 4\. Otros ambulantes \$477.00 (CUATROCIENTOS SETENTA Y SIETE PESOS 00/100 M.N.).
 
-Mensualidad por uso de piso e instalaciones de otros Parques:
+VII. Mensualidad por uso de piso e instalaciones de otros Parques:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -4113,19 +4113,19 @@ Los servicios prestados por la Secretaría de Desarrollo Rural, causarán derech
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Registro de fierro de herrar y señal de sangre \$601.00 (SEISCIENTOS Y UN PESOS 00/100 M.N.).
+I. Registro de fierro de herrar y señal de sangre \$601.00 (SEISCIENTOS Y UN PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Guías de tránsito para movilización de ganado \$153.00 (CIENTO CINCUENTA Y TRES PESOS 00/100 M.N.).
+II. Guías de tránsito para movilización de ganado \$153.00 (CIENTO CINCUENTA Y TRES PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Registro y/o revalidación de prestadores de servicios de ganadería \$4,008.00 (CUATRO MIL OCHO PESOS 00/100 M.N.).
+III. Registro y/o revalidación de prestadores de servicios de ganadería \$4,008.00 (CUATRO MIL OCHO PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Certificación de origen de ganado \$1,336.00 (UN MIL TRESCIENTOS TREINTA Y TRES PESOS 00/100 M.N.).
+IV. Certificación de origen de ganado \$1,336.00 (UN MIL TRESCIENTOS TREINTA Y TRES PESOS 00/100 M.N.).
 
 ###### Artículo 157-B.
 
@@ -4169,19 +4169,19 @@ TARIFA
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por la constancia de no robo de vehículo, \$188.00 (CIENTO OCHENTA Y OCHO PESOS 00/100 M.N.).
+I. Por la constancia de no robo de vehículo, \$188.00 (CIENTO OCHENTA Y OCHO PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Certificaciones, constancias o actas que acrediten el extravío de documentos \$62.00 (SESENTA Y DOS PESOS 00/100 M.N.) por la primera hoja, y \$5.00 (CINCO PESOS 00/100 M.N.) por hoja adicional.
+II. Certificaciones, constancias o actas que acrediten el extravío de documentos \$62.00 (SESENTA Y DOS PESOS 00/100 M.N.) por la primera hoja, y \$5.00 (CINCO PESOS 00/100 M.N.) por hoja adicional.
 
 (REPUBLICADA, P.O. 30 DE DICIEMBRE DE 2025)
 
-Por la expedición de copias certificadas, \$3.00, (TRES PESOS 00/100 M.N.), por hoja.
+III. Por la expedición de copias certificadas, \$3.00, (TRES PESOS 00/100 M.N.), por hoja.
 
 (REPUBLICADA, P.O. 30 DE DICIEMBRE DE 2025)
 
-Copia simple \$2.00 (DOS PESOS 00/100 M.N.), por hoja.
+IV. Copia simple \$2.00 (DOS PESOS 00/100 M.N.), por hoja.
 
 ###### Artículo 157-G.
 
@@ -4221,87 +4221,87 @@ TARIFA
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 26 DE DICIEMBRE DE 2023*
 
-Por paquete de titulación:
+I. Por paquete de titulación:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Técnico Superior Universitario \$3,858.00 (TRES MIL OCHOCIENTOS CINCUENTA Y OCHO PESOS 00/100 M.N.).
+a. Técnico Superior Universitario \$3,858.00 (TRES MIL OCHOCIENTOS CINCUENTA Y OCHO PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Especialidades \$4,410.00 (CUATRO MIL CUATROCIENTOS DIEZ PESOS 00/100 M.N.).
+b. Especialidades \$4,410.00 (CUATRO MIL CUATROCIENTOS DIEZ PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Constancia de Estudios \$110.00 (CIENTO DIEZ PESOS 00/100 M.N.).
+II. Constancia de Estudios \$110.00 (CIENTO DIEZ PESOS 00/100 M.N.).
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 26 DE DICIEMBRE DE 2023*
 
-Cárdex o Certificado:
+III. Cárdex o Certificado:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Técnico Superior \$1,654.00 (UN MIL SEISCIENTOS CINCUENTA Y CUATRO PESOS 00/100 M.N.).
+a. Técnico Superior \$1,654.00 (UN MIL SEISCIENTOS CINCUENTA Y CUATRO PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Especialidades \$2,205.00 (DOS MIL DOSCIENTOS CINCO PESOS 00/100 M.N.).
+b. Especialidades \$2,205.00 (DOS MIL DOSCIENTOS CINCO PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Reposición \$551.00 (QUINIENTOS CINCUENTA Y UN PESOS 00/100 M.N.).
+c. Reposición \$551.00 (QUINIENTOS CINCUENTA Y UN PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Curso de Titulación \$2,205.00 (DOS MIL DOSCIENTOS CINCO PESOS 00/100 M.N.).
+IV. Curso de Titulación \$2,205.00 (DOS MIL DOSCIENTOS CINCO PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Inscripción \$551.00 (QUINIENTOS CINCUENTA Y UN PESOS 00/100 M.N.).
+V. Inscripción \$551.00 (QUINIENTOS CINCUENTA Y UN PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Ficha de examen de admisión \$220.00 (DOSCIENTOS VEINTE PESOS 00/100 M.N.).
+VI. Ficha de examen de admisión \$220.00 (DOSCIENTOS VEINTE PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Colegiatura \$882.00 (OCHOCIENTOS OCHENTA Y DOS PESOS 00/100 M.N.).
+VII. Colegiatura \$882.00 (OCHOCIENTOS OCHENTA Y DOS PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Constancia de liberación del servicio social \$110.00 (CIENTO DIEZ PESOS 00/100 M.N.).
+VIII. Constancia de liberación del servicio social \$110.00 (CIENTO DIEZ PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Credencial estudiantil \$110.00 (CIENTO DIEZ PESOS 00/100 M.N.).
+IX. Credencial estudiantil \$110.00 (CIENTO DIEZ PESOS 00/100 M.N.).
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Curso de formación de Mediadores Universitarios \$220.00 (DOSCIENTOS VEINTE PESOS 00/100 M.N.).
+X. Curso de formación de Mediadores Universitarios \$220.00 (DOSCIENTOS VEINTE PESOS 00/100 M.N.).
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 26 DE DICIEMBRE DE 2023*
 
-Por la impartición de cursos, diplomados, foros, talleres, licenciaturas, especialidades, capacitaciones para el trabajo, maestrías y adiestramientos relacionados con el área de seguridad y procuración de justicia.
+XI. Por la impartición de cursos, diplomados, foros, talleres, licenciaturas, especialidades, capacitaciones para el trabajo, maestrías y adiestramientos relacionados con el área de seguridad y procuración de justicia.
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 26 DE DICIEMBRE DE 2023*
 
-Material Didáctico.
+XII. Material Didáctico.
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 26 DE DICIEMBRE DE 2023*
 
-Seguro Facultativo.
+XIII. Seguro Facultativo.
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 26 DE DICIEMBRE DE 2023*
 
-Uniformes.
+XIV. Uniformes.
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 26 DE DICIEMBRE DE 2023*
 
-Diseño o asesoría para la elaboración Curricular de Programas Académicos.
+XV. Diseño o asesoría para la elaboración Curricular de Programas Académicos.
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 26 DE DICIEMBRE DE 2023*
 
-Uso de Plataformas relacionados con la Educación en Línea Propiedad del Centro.
+XVI. Uso de Plataformas relacionados con la Educación en Línea Propiedad del Centro.
 
 *REFORMADO, P.O. 26 DE DICIEMBRE DE 2023*
 
@@ -4345,11 +4345,11 @@ TARIFA
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2025*
 
-Por la consulta en el Archivo de Antecedentes Policiales \$132.00 (CIENTO TREINTA Y DOS PESOS 00/100 M.N.).
+I. Por la consulta en el Archivo de Antecedentes Policiales \$132.00 (CIENTO TREINTA Y DOS PESOS 00/100 M.N.).
 
-Pruebas y Técnicas:
+II. Pruebas y Técnicas:
 
-Laboratorio de Química.
+a. Laboratorio de Química.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -4379,13 +4379,13 @@ Laboratorio de Química.
 
 7\. Identificación de fenolftaleína, \$251.00 (DOSCIENTOS CINCUENTA Y UN PESOS 00/100 M.N.).
 
-Otros servicios periciales:
+III. Otros servicios periciales:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Peritaje de tránsito terrestre, \$3,400.00 (TRES MIL CUATROCIENTOS PESOS 00/100 M.N.).
+a. Peritaje de tránsito terrestre, \$3,400.00 (TRES MIL CUATROCIENTOS PESOS 00/100 M.N.).
 
-Grafoscopía,
+b. Grafoscopía,
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -4401,13 +4401,13 @@ Grafoscopía,
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Valuación de daños, \$3,238.00 (TRES MIL DOSCIENTOS TREINTA Y OCHO PESOS 00/100 M.N.).
+c. Valuación de daños, \$3,238.00 (TRES MIL DOSCIENTOS TREINTA Y OCHO PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Dactiloscopía, \$4,391.00 (CUATRO MIL TRESCIENTOS NOVENTA Y UN PESOS 00/100 M.N.).
+d. Dactiloscopía, \$4,391.00 (CUATRO MIL TRESCIENTOS NOVENTA Y UN PESOS 00/100 M.N.).
 
-Documentoscopico.
+e. Documentoscopico.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -4427,9 +4427,9 @@ Documentoscopico.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Fotografía Forense. \$1,506.00 (UN MIL QUINIENTOS SEIS PESOS 00/100 M.N.).
+f. Fotografía Forense. \$1,506.00 (UN MIL QUINIENTOS SEIS PESOS 00/100 M.N.).
 
-Identificación de Vehículos.
+g. Identificación de Vehículos.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -4443,7 +4443,7 @@ Identificación de Vehículos.
 
 3\. Peritaje en identificativa vehicular \$5,200.00 pesos (CINCO MIL DOSCIENTOS PESOS 00/100 M.N.).
 
-Informática Forense.
+h. Informática Forense.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -4457,7 +4457,7 @@ Informática Forense.
 
 3\. Valuación de daños en equipos. \$2,259.00 (DOS MIL DOSCIENTOS CINCUENTA Y NUEVE PESOS 00/100 M.N.).
 
-Ingeniería Civil y Arquitectura.
+i. Ingeniería Civil y Arquitectura.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -4483,7 +4483,7 @@ Ingeniería Civil y Arquitectura.
 
 6\. Levantamientos Topográficos. \$4,392.00 (CUATRO MIL TRESCIENTOS NOVENTA Y DOS PESOS 00/100 M.N.).
 
-Odontología Forense.
+j. Odontología Forense.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -4501,7 +4501,7 @@ Odontología Forense.
 
 4\. Valorización y costos de trabajos odontológicos para reparaciones del daño. \$3,765.00 (TRES MIL SETECIENTOS SESENTA Y CINCO PESOS 00/100 M.N.).
 
-(Sic) Valuación de Bienes.
+l. (Sic) Valuación de Bienes.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
@@ -4561,31 +4561,31 @@ TARIFA
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Bases de licitación pública nacional para obra pública y servicios relacionados con la misma, \$2,739.00 (DOS MIL SETECIENTOS TREINTA Y NUEVE PESOS 00/100 M.N.).
+I. Bases de licitación pública nacional para obra pública y servicios relacionados con la misma, \$2,739.00 (DOS MIL SETECIENTOS TREINTA Y NUEVE PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Búsqueda de datos en el Archivo General del Tribunal de Justicia Administrativa de Coahuila de Zaragoza, \$69.00 (SESENTA Y NUEVE PESOS 00/100 M.N.).
+II. Búsqueda de datos en el Archivo General del Tribunal de Justicia Administrativa de Coahuila de Zaragoza, \$69.00 (SESENTA Y NUEVE PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Curso de capacitación impartido por el Servicio Profesional de Carrera a personas externas al Tribunal de Justicia Administrativa de Coahuila de Zaragoza, \$409.00 (CUATROCIENTOS NUEVE PESOS 00/100 M.N.).
+III. Curso de capacitación impartido por el Servicio Profesional de Carrera a personas externas al Tribunal de Justicia Administrativa de Coahuila de Zaragoza, \$409.00 (CUATROCIENTOS NUEVE PESOS 00/100 M.N.).
 
 (REPUBLICADA, P.O. 30 DE DICIEMBRE DE 2025)
 
-Copia simple \$2.00 (DOS PESOS 00/100 M.N.), por hoja.
+IV. Copia simple \$2.00 (DOS PESOS 00/100 M.N.), por hoja.
 
 (REPUBLICADA, P.O. 30 DE DICIEMBRE DE 2025)
 
-Copia certificada, \$3.00 (TRES PESOS 00/100 M.N.), por hoja.
+V. Copia certificada, \$3.00 (TRES PESOS 00/100 M.N.), por hoja.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-CD/DVD con la grabación de audiencia en materia fiscal, administrativa y de responsabilidades, \$42.00 (CUARENTA Y DOS PESOS 00/100 M.N.).
+VI. CD/DVD con la grabación de audiencia en materia fiscal, administrativa y de responsabilidades, \$42.00 (CUARENTA Y DOS PESOS 00/100 M.N.).
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Validación de contenidos de capacitación en materia fiscal, administrativa y de responsabilidades, \$3,387.00 (TRES MIL TRESCIENTOS OCHENTA Y SIETE PESOS 00/100 M.N.).
+VII. Validación de contenidos de capacitación en materia fiscal, administrativa y de responsabilidades, \$3,387.00 (TRES MIL TRESCIENTOS OCHENTA Y SIETE PESOS 00/100 M.N.).
 
 ###### Artículo 157-S.
 
@@ -4617,11 +4617,11 @@ SUJETO
 
 Son sujetos de la contribución a que se refiere este Capítulo:
 
-Por responsabilidad directa:
+I. Por responsabilidad directa:
 
 1\. Las personas físicas o morales que originen un gasto público por el ejercicio de una determinada actividad.
 
-Por responsabilidad solidaria:
+II. Por responsabilidad solidaria:
 
 1\. La persona o personas, cualquiera que sea el nombre con que se les designe, que tengan conferida la representación legal, la Dirección General, la Gerencia General o la administración única de las personas morales sujeto de esta contribución; y
 
@@ -4731,31 +4731,31 @@ OBJETO
 
 Es objeto de la contribución por obra pública, la construcción, reconstrucción y ampliación de las siguientes obras:
 
-Vías públicas, tales como calles, avenidas, calzadas, viaductos, pasos a desnivel, obras de seguridad relacionadas con el tránsito de vehículos y peatones, puentes y plazas, construcción de vialidades e infraestructura carretera.
+I. Vías públicas, tales como calles, avenidas, calzadas, viaductos, pasos a desnivel, obras de seguridad relacionadas con el tránsito de vehículos y peatones, puentes y plazas, construcción de vialidades e infraestructura carretera.
 
-Introducción de agua potable a los poblados y desagüe general de los mismos;
+II. Introducción de agua potable a los poblados y desagüe general de los mismos;
 
-Redes de distribución de agua potable, drenaje y alcantarillado;
+III. Redes de distribución de agua potable, drenaje y alcantarillado;
 
-Alumbrado público;
+IV. Alumbrado público;
 
-Obras de electrificación;
+V. Obras de electrificación;
 
-Conexión de la red general de agua potable a centros de población;
+VI. Conexión de la red general de agua potable a centros de población;
 
-Conexión del sistema general de drenaje a centros de población;
+VII. Conexión del sistema general de drenaje a centros de población;
 
-Obras básicas para agua y drenaje;
+VIII. Obras básicas para agua y drenaje;
 
-Centros deportivos y recreativos, parques y jardines;
+IX. Centros deportivos y recreativos, parques y jardines;
 
-Caminos;
+X. Caminos;
 
-Bordos, canales e irrigación;
+XI. Bordos, canales e irrigación;
 
-Obras de embellecimiento y remodelación de poblaciones; y
+XII. Obras de embellecimiento y remodelación de poblaciones; y
 
-Otras obras públicas que generen beneficios en su ejecución a los inmuebles y/o cooperadores.
+XIII. Otras obras públicas que generen beneficios en su ejecución a los inmuebles y/o cooperadores.
 
 ###### Artículo 172.
 
@@ -4765,7 +4765,7 @@ SUJETO
 
 Son sujetos de la contribución por obra pública:
 
-Por responsabilidad directa:
+I. Por responsabilidad directa:
 
 1\. Los propietarios y copropietarios de los inmuebles, que resulten beneficiados con la realización de una obra pública;
 
@@ -4773,7 +4773,7 @@ Por responsabilidad directa:
 
 3\. Las personas físicas y morales que hayan adquirido derechos sobre los inmuebles ubicados en el área de beneficio de una obra pública.
 
-Por responsabilidad solidaria:
+II. Por responsabilidad solidaria:
 
 1\. Los promitentes vendedores y sus contratantes, en las operaciones con reserva de dominio, por las contribuciones que se adeuden; y
 
@@ -4793,11 +4793,11 @@ La base de la contribución a que se refiere este Capítulo será el costo total
 
 Cuando se trate de obras por cooperación de carácter estatal, la Secretaría de Transporte y Obras Públicas y las autoridades fiscales, serán el conducto del Ejecutivo del Estado para tomar las siguientes determinaciones:
 
-Proyectos, programas, especificaciones de construcción y presupuestos con el costo total de las obras;
+I. Proyectos, programas, especificaciones de construcción y presupuestos con el costo total de las obras;
 
-Área beneficiada con la obra y zona de influencia; y
+II. Área beneficiada con la obra y zona de influencia; y
 
-Determinar la cantidad global que deban cubrir los contribuyentes beneficiados.
+III. Determinar la cantidad global que deban cubrir los contribuyentes beneficiados.
 
 ###### Artículo 175.
 
@@ -4805,9 +4805,9 @@ Determinar la cantidad global que deban cubrir los contribuyentes beneficiados.
 
 En todo caso, a las autoridades fiscales les corresponderá:
 
-Determinar la cuota que corresponda pagar a cada contribuyente en particular; y
+I. Determinar la cuota que corresponda pagar a cada contribuyente en particular; y
 
-Establecer el plazo y forma en que deban efectuarse los pagos.
+II. Establecer el plazo y forma en que deban efectuarse los pagos.
 
 ###### Artículo 176.
 
@@ -4815,11 +4815,11 @@ Establecer el plazo y forma en que deban efectuarse los pagos.
 
 Las contribuciones a que se refiere este Capítulo podrán ser de carácter voluntario, o de carácter obligatorio, de acuerdo con las siguientes normas:
 
-Será voluntaria aquélla en la cual los particulares aporten total o parcialmente la suma necesaria para realizar las obras de que se trate en forma espontánea y de acuerdo con el plan correspondiente, o a promoción de las autoridades estatales.
+I. Será voluntaria aquélla en la cual los particulares aporten total o parcialmente la suma necesaria para realizar las obras de que se trate en forma espontánea y de acuerdo con el plan correspondiente, o a promoción de las autoridades estatales.
 
 La cooperación voluntaria se convertirá en obligatoria una vez formalizado el convenio correspondiente y será exigible en los términos del presente ordenamiento y de las leyes fiscales relativas.
 
-Son cooperaciones obligatorias las siguientes:
+II. Son cooperaciones obligatorias las siguientes:
 
 1\. La pavimentación o repavimentación de las vías públicas, el embanquetado y construcción de las mismas, tales como calles, avenidas, calzadas, viaductos, pasos a desnivel, obras de seguridad relacionadas con el tránsito de vehículos y peatones, puentes y plazas, construcción de vialidades e infraestructura carretera.
 
@@ -4837,9 +4837,9 @@ Son cooperaciones obligatorias las siguientes:
 
 Para que se cause la contribución por obra pública a que se refiere el artículo anterior, será necesario que los predios se encuentren en las siguientes circunstancias:
 
-Si son exteriores, tener frente a la calle donde se ejecuten las obras; y
+I. Si son exteriores, tener frente a la calle donde se ejecuten las obras; y
 
-Si son interiores, tener acceso mediante servidumbre de paso a la calle en que se ejecuten las obras.
+II. Si son interiores, tener acceso mediante servidumbre de paso a la calle en que se ejecuten las obras.
 
 ###### Artículo 178.
 
@@ -4881,21 +4881,21 @@ Las autoridades fiscales formularán la liquidación de la contribución por obr
 
 La resolución que determine las contribuciones a pagar por la obra, deberá estar debidamente fundada y motivada y contener además los siguientes datos:
 
-Descripción genérica de la obra;
+I. Descripción genérica de la obra;
 
-Costo total estimado;
+II. Costo total estimado;
 
-Arrea (sic) beneficiada con la obra y zona de influencia;
+III. Arrea (sic) beneficiada con la obra y zona de influencia;
 
-Ubicación del predio;
+IV. Ubicación del predio;
 
-Períodos de iniciación y terminación de la obra.
+V. Períodos de iniciación y terminación de la obra.
 
-Cantidad total que deben aportar los beneficiados.
+VI. Cantidad total que deben aportar los beneficiados.
 
-La cantidad a pagar por el contribuyente; y
+VII. La cantidad a pagar por el contribuyente; y
 
-Plazo y forma en que deberá hacerse la contribución.
+VIII. Plazo y forma en que deberá hacerse la contribución.
 
 ###### Artículo 184.
 
@@ -4971,31 +4971,31 @@ El pago de esta contribución deberá comprender el importe total de los daños 
 
 Quedan comprendidos dentro de esta clasificación, los ingresos que obtenga el Estado de:
 
-Venta de bienes muebles o inmuebles propiedad del Estado;
+I. Venta de bienes muebles o inmuebles propiedad del Estado;
 
-Arrendamiento de bienes muebles o inmuebles propiedad del Estado; inclusive los Teatros que tendrán un costo de arrendamiento como sigue:
+II. Arrendamiento de bienes muebles o inmuebles propiedad del Estado; inclusive los Teatros que tendrán un costo de arrendamiento como sigue:
 
 1\. Teatro de Monclova y Piedras Negras,
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Empresarios Privados, \$90,084.00 (NOVENTA MIL OCHENTA Y CUATRO PESOS 00/100 M.N.);
+a. Empresarios Privados, \$90,084.00 (NOVENTA MIL OCHENTA Y CUATRO PESOS 00/100 M.N.);
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Escuelas y Eventos Gratuitos previa autorización del Ejecutivo del Estado, \$45,041.00 (CUARENTA Y CINCO MIL CUARENTA Y UN PESOS 00/100 M.N.);
+b. Escuelas y Eventos Gratuitos previa autorización del Ejecutivo del Estado, \$45,041.00 (CUARENTA Y CINCO MIL CUARENTA Y UN PESOS 00/100 M.N.);
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Eventos de Artistas Locales Independientes, \$28,827.00 (VEINTIOCHO MIL OCHOCIENTOS VEINTISIETE PESOS 00/100 M.N.) por día;
+c. Eventos de Artistas Locales Independientes, \$28,827.00 (VEINTIOCHO MIL OCHOCIENTOS VEINTISIETE PESOS 00/100 M.N.) por día;
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Teatro de Cámara de Monclova para Artistas Locales, \$9,277.00 (NUEVE MIL DOSCIENTOS SETENTA Y SIETE PESOS 00/100 M.N.) por día;
+d. Teatro de Cámara de Monclova para Artistas Locales, \$9,277.00 (NUEVE MIL DOSCIENTOS SETENTA Y SIETE PESOS 00/100 M.N.) por día;
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Teatro de Cámara de Monclova para graduaciones, \$18,021.00 (DIECIOCHO MIL VEINTIUN PESOS 00/100 M.N.) por día;
+e. Teatro de Cámara de Monclova para graduaciones, \$18,021.00 (DIECIOCHO MIL VEINTIUN PESOS 00/100 M.N.) por día;
 
 2\. (DEROGADO, P.O. 24 DE DICIEMBRE DE 2024)
 
@@ -5003,35 +5003,35 @@ Teatro de Cámara de Monclova para graduaciones, \$18,021.00 (DIECIOCHO MIL VEIN
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Empresarios Privados, \$21,621.00 (VEINTIUN MIL SEISCIENTOS VEINTIUN PESOS 00/100 M.N.);
+a. Empresarios Privados, \$21,621.00 (VEINTIUN MIL SEISCIENTOS VEINTIUN PESOS 00/100 M.N.);
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Escuelas y Eventos Gratuitos previa autorización del Ejecutivo del Estado, \$14,412.00 (CATORCE MIL CUATROCIENTOS DOCE PESOS 00/100 M.N.);
+b. Escuelas y Eventos Gratuitos previa autorización del Ejecutivo del Estado, \$14,412.00 (CATORCE MIL CUATROCIENTOS DOCE PESOS 00/100 M.N.);
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2025*
 
-Eventos de Artistas Locales Independientes, \$8,666.00 (OCHO MIL SEISCIENTOS SESENTA Y SEIS PESOS 00/100 M.N.) por dos días.
+c. Eventos de Artistas Locales Independientes, \$8,666.00 (OCHO MIL SEISCIENTOS SESENTA Y SEIS PESOS 00/100 M.N.) por dos días.
 
-Explotación o enajenación de cualquier naturaleza, de los bienes propiedad del Estado;
+III. Explotación o enajenación de cualquier naturaleza, de los bienes propiedad del Estado;
 
-Réditos de capitales y valores del Estado;
+IV. Réditos de capitales y valores del Estado;
 
-Bienes de beneficencia;
+V. Bienes de beneficencia;
 
-Establecimientos y Empresas Estatales;
+VI. Establecimientos y Empresas Estatales;
 
-Trabajos gráficos y editoriales;
+VII. Trabajos gráficos y editoriales;
 
-Venta de impresos y papel;
+VIII. Venta de impresos y papel;
 
-Otorgamiento de aval en favor de las entidades a que se refiere la Ley de Deuda Pública para el Estado de Coahuila de Zaragoza;
+IX. Otorgamiento de aval en favor de las entidades a que se refiere la Ley de Deuda Pública para el Estado de Coahuila de Zaragoza;
 
-La explotación de las concesiones que en su favor otorgue el Gobierno Federal sobre vías generales de comunicación;
+X. La explotación de las concesiones que en su favor otorgue el Gobierno Federal sobre vías generales de comunicación;
 
-Las comisiones a cargo de las personas físicas, comercios e instituciones, por concepto de retenciones que se realicen a los trabajadores del Gobierno del Estado, de conformidad con los convenios de pagos y aportaciones, las que en todo caso será del dos al millar; y
+XI. Las comisiones a cargo de las personas físicas, comercios e instituciones, por concepto de retenciones que se realicen a los trabajadores del Gobierno del Estado, de conformidad con los convenios de pagos y aportaciones, las que en todo caso será del dos al millar; y
 
-Otros no especificados.
+XII. Otros no especificados.
 
 ### Título VI · APROVECHAMIENTOS
 
@@ -5041,27 +5041,27 @@ Otros no especificados.
 
 Quedan comprendidos dentro de esta clasificación, los ingresos que obtenga el Estado por:
 
-Recargos;
+I. Recargos;
 
-Gastos de ejecución;
+II. Gastos de ejecución;
 
-Multas;
+III. Multas;
 
-Subsidios;
+IV. Subsidios;
 
-Reintegros o indemnizaciones;
+V. Reintegros o indemnizaciones;
 
-Cauciones cuyas pérdidas se declaren por resolución firme a favor del Estado;
+VI. Cauciones cuyas pérdidas se declaren por resolución firme a favor del Estado;
 
-Bienes y herencias vacantes, tesoros ocultos, herencias, legados, donaciones y otros conceptos en favor del Estado;
+VII. Bienes y herencias vacantes, tesoros ocultos, herencias, legados, donaciones y otros conceptos en favor del Estado;
 
-Aportaciones extraordinarias del Gobierno Federal, de Organismos Públicos o de particulares;
+VIII. Aportaciones extraordinarias del Gobierno Federal, de Organismos Públicos o de particulares;
 
-Honorarios de notificación; y
+IX. Honorarios de notificación; y
 
-Recursos provenientes de ahorros presupuestales; así como aquellos recaudados por cualquier otro concepto, que exceda del presupuesto de operación autorizado para los organismos y entidades públicas, incluso los provenientes de financiamientos; y
+X. Recursos provenientes de ahorros presupuestales; así como aquellos recaudados por cualquier otro concepto, que exceda del presupuesto de operación autorizado para los organismos y entidades públicas, incluso los provenientes de financiamientos; y
 
-Otros no especificados.
+XI. Otros no especificados.
 
 ### Título VII · INGRESOS COORDINADOS
 
@@ -5127,7 +5127,7 @@ Saltillo, Coahuila, 23 de Noviembre de 2011
 
 EL GOBERNADOR INTERINO DEL ESTADO
 
-JORGE JUAN TORRES LÓPEZ
+LIC. JORGE JUAN TORRES LÓPEZ
 
 (RÚBRICA)
 

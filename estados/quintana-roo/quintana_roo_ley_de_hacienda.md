@@ -115,51 +115,51 @@ La Ley de Ingresos que anualmente expide el Congreso Local, como ordenamiento es
 
 Para efectos de esta Ley, en singular o plural se entenderá por:
 
-Código. Código Fiscal del Estado de Quintana Roo;
+I. Código. Código Fiscal del Estado de Quintana Roo;
 
-(DEROGADA, P.O. 21 DE DICIEMBRE DE 2020)
-
-*REFORMADA [N. DE E. ADICIONADA], P.O. 21 DE DICIEMBRE DE 2020*
-
-Dependencias: Las previstas en el artículo 19 de la Ley Orgánica de la Administración Pública del Estado de Quintana Roo y sus órganos desconcentrados;
+II. (DEROGADA, P.O. 21 DE DICIEMBRE DE 2020)
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 21 DE DICIEMBRE DE 2020*
 
-Entidades Paraestatales: Los Organismos descentralizados, las empresas de participación estatal mayoritaria y los fideicomisos públicos, referidos como tal en la Ley de las Entidades de la Administración Pública Paraestatal del Estado de Quintana Roo.
+III. Dependencias: Las previstas en el artículo 19 de la Ley Orgánica de la Administración Pública del Estado de Quintana Roo y sus órganos desconcentrados;
+
+*REFORMADA [N. DE E. ADICIONADA], P.O. 21 DE DICIEMBRE DE 2020*
+
+IV. Entidades Paraestatales: Los Organismos descentralizados, las empresas de participación estatal mayoritaria y los fideicomisos públicos, referidos como tal en la Ley de las Entidades de la Administración Pública Paraestatal del Estado de Quintana Roo.
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2020*
 
-Estado: El Estado Libre y Soberano de Quintana Roo;
+V. Estado: El Estado Libre y Soberano de Quintana Roo;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2020*
 
-Ley: Ley de Hacienda del Estado de Quintana Roo;
+VI. Ley: Ley de Hacienda del Estado de Quintana Roo;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2020*
 
-Persona física: Individuo que realiza las situaciones jurídicas o de hecho previstas en la presente Ley;
+VII. Persona física: Individuo que realiza las situaciones jurídicas o de hecho previstas en la presente Ley;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2020*
 
-Persona moral: Agrupación de personas que se unen con un fin determinado; pudiendo adoptar las formas siguientes: sociedades mercantiles, civiles, políticas, religiosas, asociaciones, sociedades cooperativas; los Poderes Federales y Estatales, los Municipios, los organismos descentralizados, organismos autónomos, fideicomisos de gobierno, dependencias, órganos desconcentrados y demás entidades de carácter público creadas mediante ley o decreto federal, estatal o municipal;
+VIII. Persona moral: Agrupación de personas que se unen con un fin determinado; pudiendo adoptar las formas siguientes: sociedades mercantiles, civiles, políticas, religiosas, asociaciones, sociedades cooperativas; los Poderes Federales y Estatales, los Municipios, los organismos descentralizados, organismos autónomos, fideicomisos de gobierno, dependencias, órganos desconcentrados y demás entidades de carácter público creadas mediante ley o decreto federal, estatal o municipal;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2020*
 
-SATQ: Servicio de Administración Tributaria del Estado de Quintana Roo;
+IX. SATQ: Servicio de Administración Tributaria del Estado de Quintana Roo;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2020*
 
-Secretaría: Secretaría de Finanzas y Planeación;
+X. Secretaría: Secretaría de Finanzas y Planeación;
 
-(DEROGADA, P.O. 23 DE DICIEMBRE DE 2022)
+XI. (DEROGADA, P.O. 23 DE DICIEMBRE DE 2022)
 
 *ADICIONADA [N. DE E. REFORMADA], P.O. 21 DE DICIEMBRE DE 2020*
 
-UMA: Valor diario de la Unidad de Medida y Actualización, y
+XII. UMA: Valor diario de la Unidad de Medida y Actualización, y
 
 *ADICIONADA [N. DE E. REFORMADA], P.O. 21 DE DICIEMBRE DE 2020*
 
-Unida Económica: Al conjunto de personas que realicen actividades empresariales con motivo de la celebración de un acto o negocio jurídico, cuando como consecuencia del mismo no surja una persona moral diferente de quienes la constituyan en los términos del derecho común; las unidades económicas tendrán personalidad jurídica para los efectos del derecho fiscal y se considerarán, para efectos fiscales sujetos pasivos de las obligaciones tributarias previstas en esta Ley. Las unidades económicas deberán nombrar un representante común ante las autoridades fiscales.
+XIII. Unida Económica: Al conjunto de personas que realicen actividades empresariales con motivo de la celebración de un acto o negocio jurídico, cuando como consecuencia del mismo no surja una persona moral diferente de quienes la constituyan en los términos del derecho común; las unidades económicas tendrán personalidad jurídica para los efectos del derecho fiscal y se considerarán, para efectos fiscales sujetos pasivos de las obligaciones tributarias previstas en esta Ley. Las unidades económicas deberán nombrar un representante común ante las autoridades fiscales.
 
 ###### Artículo 6.
 
@@ -243,27 +243,27 @@ Cuando los contribuyentes a que se refiere este capítulo causen baja o suspenda
 
 Son objeto de este impuesto, los ingresos que se obtengan por la enajenación de bienes inmuebles derivados de:
 
-Actos por el que se transmita la propiedad, aun en la que el enajenante se reserve el dominio del bien enajenado;
+I. Actos por el que se transmita la propiedad, aun en la que el enajenante se reserve el dominio del bien enajenado;
 
-La aportación a toda clase de asociaciones o sociedades;
+II. La aportación a toda clase de asociaciones o sociedades;
 
-La enajenación a través de fideicomiso en los siguientes casos:
+III. La enajenación a través de fideicomiso en los siguientes casos:
 
-En el acto en que el fideicomitente designa o se obliga a designar fideicomisario diverso de él y siempre que no tenga derecho a readquirir del fiduciario los bienes, y
+a) En el acto en que el fideicomitente designa o se obliga a designar fideicomisario diverso de él y siempre que no tenga derecho a readquirir del fiduciario los bienes, y
 
-En el acto en que el fideicomitente pierda el derecho a readquirir los bienes del fiduciario, si se hubiera reservado tal derecho;
+b) En el acto en que el fideicomitente pierda el derecho a readquirir los bienes del fiduciario, si se hubiera reservado tal derecho;
 
-La cesión de los derechos que se tengan sobre los bienes afectos al fideicomiso, en cualquiera de los siguientes momentos:
+IV. La cesión de los derechos que se tengan sobre los bienes afectos al fideicomiso, en cualquiera de los siguientes momentos:
 
-En el acto en que el fideicomisario designado ceda sus derechos o dé instrucciones al fiduciario para que transmita la propiedad de los bienes a un tercero. En estos casos se considerará que el fideicomisario adquiere los bienes en el acto de su designación y que los enajena en el momento de ceder sus derechos o de dar dichas instrucciones, y
+a) En el acto en que el fideicomisario designado ceda sus derechos o dé instrucciones al fiduciario para que transmita la propiedad de los bienes a un tercero. En estos casos se considerará que el fideicomisario adquiere los bienes en el acto de su designación y que los enajena en el momento de ceder sus derechos o de dar dichas instrucciones, y
 
-En el acto en el que el fideicomitente ceda sus derechos si entre estos se incluye el de que los bienes se transmitan a su favor;
+b) En el acto en el que el fideicomitente ceda sus derechos si entre estos se incluye el de que los bienes se transmitan a su favor;
 
-La transmisión de dominio de un bien tangible o del derecho para adquirirlo que se efectúen a través de enajenación de títulos de crédito o la cesión de derechos que los representen.
+V. La transmisión de dominio de un bien tangible o del derecho para adquirirlo que se efectúen a través de enajenación de títulos de crédito o la cesión de derechos que los representen.
 
 Lo dispuesto en esta fracción no es aplicable a las acciones o partes sociales, y
 
-Las adjudicaciones aun cuando se realicen a favor del acreedor. En las permutas se considerará que se efectúan dos enajenaciones.
+VI. Las adjudicaciones aun cuando se realicen a favor del acreedor. En las permutas se considerará que se efectúan dos enajenaciones.
 
 *REFORMADO, P.O. 24 DE JULIO DE 2024*
 
@@ -311,27 +311,27 @@ La relevación a que se refiere el párrafo anterior operará, siempre que las p
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2025*
 
-Constancia de Obligaciones Fiscales Estatales, vigente expedida por el SATQ;
+I. Constancia de Obligaciones Fiscales Estatales, vigente expedida por el SATQ;
 
 *ADICIONADA, P.O. 10 DE JUNIO DE 2025*
 
-Acuse del aviso de enajenación de bienes inmuebles por personas físicas con actividad empresarial, expedido por el SATQ;
+II. Acuse del aviso de enajenación de bienes inmuebles por personas físicas con actividad empresarial, expedido por el SATQ;
 
 *ADICIONADO [N. DE E. ESTE PÁRRAFO, P.O. 10 DE JUNIO DE 2025*
 
-Acuse de recibo de la declaración anual correspondiente al último año calendario, o bien, tratándose del primer año calendario de actividad empresarial, se integrará cualquiera de los siguientes:
+III. Acuse de recibo de la declaración anual correspondiente al último año calendario, o bien, tratándose del primer año calendario de actividad empresarial, se integrará cualquiera de los siguientes:
 
 *ADICIONADO, P.O. 10 DE JUNIO DE 2025*
 
-Copia de la constancia de inscripción en el Registro Federal de Contribuyentes;
+a) Copia de la constancia de inscripción en el Registro Federal de Contribuyentes;
 
 *ADICIONADO, P.O. 10 DE JUNIO DE 2025*
 
-Copia de la cédula de identificación fiscal, o
+b) Copia de la cédula de identificación fiscal, o
 
 *ADICIONADO, P.O. 10 DE JUNIO DE 2025*
 
-Acuse único de inscripción en el Registro Federal de Contribuyentes.
+c) Acuse único de inscripción en el Registro Federal de Contribuyentes.
 
 *ADICIONADO, P.O. 10 DE JUNIO DE 2025*
 
@@ -375,13 +375,13 @@ Para los efectos de este artículo, los contribuyentes deberán acreditar ante e
 
 *REFORMADA, P.O. 24 DE JULIO DE 2024*
 
-Credencial para votar expedida por el Instituto Nacional Electoral;
+I. Credencial para votar expedida por el Instituto Nacional Electoral;
 
 *REFORMADA, P.O. 24 DE JULIO DE 2024*
 
-Comprobantes fiscales de los pagos efectuados por la prestación de los servicios de energía eléctrica o de telefonía fija, y
+II. Comprobantes fiscales de los pagos efectuados por la prestación de los servicios de energía eléctrica o de telefonía fija, y
 
-Estado de cuenta que proporcione alguna institución de las que componen el sistema financiero, por casas comerciales o de tarjetas de crédito no bancarias.
+III. Estado de cuenta que proporcione alguna institución de las que componen el sistema financiero, por casas comerciales o de tarjetas de crédito no bancarias.
 
 La documentación a que se refieren las fracciones anteriores deberá estar a nombre del contribuyente, de su cónyuge, de sus ascendientes o sus descendientes, en línea recta.
 
@@ -405,9 +405,9 @@ De los Responsables Solidarios
 
 Son solidariamente responsables del pago de este impuesto:
 
-Los notarios públicos que tengan la obligación de calcular y enterar el impuesto conforme a esta sección, y
+I. Los notarios públicos que tengan la obligación de calcular y enterar el impuesto conforme a esta sección, y
 
-Los funcionarios y empleados públicos estatales que autoricen cualquier trámite relacionado con la enajenación de bienes inmuebles por losque (sic) se debió haber pagado este impuesto, sin haberse cerciorado de su pago.
+II. Los funcionarios y empleados públicos estatales que autoricen cualquier trámite relacionado con la enajenación de bienes inmuebles por losque (sic) se debió haber pagado este impuesto, sin haberse cerciorado de su pago.
 
 ##### Sección TERCERA · Del Impuesto a Casas de Empeño Del Objeto
 
@@ -449,9 +449,9 @@ De las Obligaciones
 
 Los sujetos del impuesto están obligados a:
 
-Llevar y conservar los registros contables y administrativos de conformidad con las leyes y demás disposiciones aplicables, y
+I. Llevar y conservar los registros contables y administrativos de conformidad con las leyes y demás disposiciones aplicables, y
 
-Mantener en los establecimientos y sucursales en los cuales se realicen las operaciones o contrataciones materia de este impuesto, las boletas o billetes de empeño y contratos, o cualquier otro documento que sustente las operaciones o contrataciones y permitan la plena identificación del deudor prendaria (sic) incluyendo su domicilio y número telefónico, y ponerlos a disposición de las autoridades competentes cuando lo requieran.
+II. Mantener en los establecimientos y sucursales en los cuales se realicen las operaciones o contrataciones materia de este impuesto, las boletas o billetes de empeño y contratos, o cualquier otro documento que sustente las operaciones o contrataciones y permitan la plena identificación del deudor prendaria (sic) incluyendo su domicilio y número telefónico, y ponerlos a disposición de las autoridades competentes cuando lo requieran.
 
 #### Capítulo II · DE LOS IMPUESTOS SOBRE EL PATRIMONIO
 
@@ -473,39 +473,39 @@ Para efectos de este impuesto, se presume que el propietario es tenedor o usuari
 
 Para efectos de este impuesto, se entiende por:
 
-Vehículo: Los automóviles, motocicletas, remolques, ómnibus, minibuses, autobuses integrales, pickups, camiones, tractores no agrícolas tipo quinta rueda, las embarcaciones, veleros, esquís acuáticos motorizados, motocicleta acuática, tabla de oleaje con motor y aeronaves;
+I. Vehículo: Los automóviles, motocicletas, remolques, ómnibus, minibuses, autobuses integrales, pickups, camiones, tractores no agrícolas tipo quinta rueda, las embarcaciones, veleros, esquís acuáticos motorizados, motocicleta acuática, tabla de oleaje con motor y aeronaves;
 
-Vehículo nuevo:
+II. Vehículo nuevo:
 
-El que se enajena por primera vez al consumidor por el fabricante, ensamblador, distribuidor o comerciante en el ramo de vehículos, y
+a) El que se enajena por primera vez al consumidor por el fabricante, ensamblador, distribuidor o comerciante en el ramo de vehículos, y
 
-El que sea importado definitivamente por primera vez al país que corresponda al año modelo siguiente al de su importación o al año de aplicación del mismo;
+b) El que sea importado definitivamente por primera vez al país que corresponda al año modelo siguiente al de su importación o al año de aplicación del mismo;
 
-Vehículo usado: Aquel que no se encuentre comprendido en la fracción anterior;
+III. Vehículo usado: Aquel que no se encuentre comprendido en la fracción anterior;
 
-Valor total del vehículo: El precio origen de enajenación por parte del fabricante, ensamblador, distribuidor, importador o comerciante en el ramo de vehículos, según sea el caso, al consumidor, incluyendo el equipo que provenga de fábrica o el que el enajenante le adicione a solicitud del consumidor, incluyendo las contribuciones que se deban pagar con motivo de la importación, sin incluir el impuesto al valor agregado.
+IV. Valor total del vehículo: El precio origen de enajenación por parte del fabricante, ensamblador, distribuidor, importador o comerciante en el ramo de vehículos, según sea el caso, al consumidor, incluyendo el equipo que provenga de fábrica o el que el enajenante le adicione a solicitud del consumidor, incluyendo las contribuciones que se deban pagar con motivo de la importación, sin incluir el impuesto al valor agregado.
 
 En el valor total del vehículo a que hace referencia el párrafo anterior, no se incluirán los intereses derivados de créditos otorgados para la adquisición del mismo;
 
-Marca: Las denominaciones y distintivos que los fabricantes dan a sus vehículos para diferenciarlos de los demás;
+V. Marca: Las denominaciones y distintivos que los fabricantes dan a sus vehículos para diferenciarlos de los demás;
 
-Año Modelo: El año de fabricación o el que le asigne el fabricante o ensamblador de conformidad con las normas aplicables;
+VI. Año Modelo: El año de fabricación o el que le asigne el fabricante o ensamblador de conformidad con las normas aplicables;
 
-Modelo: Todas aquellas versiones de la carrocería básica con dos, tres, cuatro o cinco puertas, que se deriven de una misma línea. Por carrocería básica se entenderá, el conjunto de piezas metálicas o de plástico, que configuran externamente a un vehículo y de la que derivan los diversos modelos;
+VII. Modelo: Todas aquellas versiones de la carrocería básica con dos, tres, cuatro o cinco puertas, que se deriven de una misma línea. Por carrocería básica se entenderá, el conjunto de piezas metálicas o de plástico, que configuran externamente a un vehículo y de la que derivan los diversos modelos;
 
-Versión: Cada una de las distintas presentaciones comerciales que tiene un modelo;
+VIII. Versión: Cada una de las distintas presentaciones comerciales que tiene un modelo;
 
-Peso Bruto Vehicular: Es el peso del vehículo totalmente equipado incluyendo chasis, cabina, carrocería, unidad de arrastre con el equipo y carga útil transportable;
+IX. Peso Bruto Vehicular: Es el peso del vehículo totalmente equipado incluyendo chasis, cabina, carrocería, unidad de arrastre con el equipo y carga útil transportable;
 
-Automóvil: Vehículo autopropulsado por un motor propio y destinado al transporte terrestre en caminos o calles, sin necesidad de carriles fijos, siempre que esta ley no le señale una subclasificación específica;
+X. Automóvil: Vehículo autopropulsado por un motor propio y destinado al transporte terrestre en caminos o calles, sin necesidad de carriles fijos, siempre que esta ley no le señale una subclasificación específica;
 
-Motocicleta: Vehículo de dos o más ruedas propulsado por un motor que acciona la rueda trasera mediante un mecanismo por cadena, correa o cardán, en el que el cuadro, o en su caso el casco y las ruedas, constituyen la estructura fundamental del vehículo y/o su dirección sea accionada por un manubrio;
+XI. Motocicleta: Vehículo de dos o más ruedas propulsado por un motor que acciona la rueda trasera mediante un mecanismo por cadena, correa o cardán, en el que el cuadro, o en su caso el casco y las ruedas, constituyen la estructura fundamental del vehículo y/o su dirección sea accionada por un manubrio;
 
-Pickup: Vehículo empleado para el transporte de carga y personas, y que en su parte trasera tiene de origen una zona descubierta denominada “caja, batea, platón, cama o palangana”, en la cual se pueden colocar objetos y cuya parte posterior puede abatirse para poder cargar y descargar objetos;
+XII. Pickup: Vehículo empleado para el transporte de carga y personas, y que en su parte trasera tiene de origen una zona descubierta denominada “caja, batea, platón, cama o palangana”, en la cual se pueden colocar objetos y cuya parte posterior puede abatirse para poder cargar y descargar objetos;
 
-Camión: Vehículo motorizado pesado de cuatro o más ruedas usado para el transporte de carga, la mayoría están construidos sobre una estructura fuerte denominada chasis, una cabina para los operadores y una estructura de formas y características diversas según la naturaleza de la carga, y
+XIII. Camión: Vehículo motorizado pesado de cuatro o más ruedas usado para el transporte de carga, la mayoría están construidos sobre una estructura fuerte denominada chasis, una cabina para los operadores y una estructura de formas y características diversas según la naturaleza de la carga, y
 
-INPC: El índice Nacional de Precios al Consumidor emitido por el Instituto Nacional de Estadística y Geografía (INEGI), publicado en el Diario Oficial de la Federación.
+XIV. INPC: El índice Nacional de Precios al Consumidor emitido por el Instituto Nacional de Estadística y Geografía (INEGI), publicado en el Diario Oficial de la Federación.
 
 ###### Artículo 36.
 
@@ -517,13 +517,13 @@ De los Responsables Solidarios
 
 Son solidariamente responsables del pago del impuesto establecido en esta sección:
 
-Quienes por cualquier título adquieran la propiedad, uso o tenencia del vehículo, por el adeudo que este haya causado por el impuesto previsto en esta sección, aun cuando se trate de personas que no están obligadas al pago de este impuesto;
+I. Quienes por cualquier título adquieran la propiedad, uso o tenencia del vehículo, por el adeudo que este haya causado por el impuesto previsto en esta sección, aun cuando se trate de personas que no están obligadas al pago de este impuesto;
 
-Quienes reciban en consignación o comisión para su enajenación vehículos, por el adeudo que este haya causado por el impuesto previsto en esta sección;
+II. Quienes reciban en consignación o comisión para su enajenación vehículos, por el adeudo que este haya causado por el impuesto previsto en esta sección;
 
-Los funcionarios y servidores públicos competentes que autoricen el registro de vehículos, permisos provisionales para circulación sin placas, altas, cambios o bajas de placas o efectúen la renovación de los mismos, sin haberse cerciorado que no existan adeudos por el impuesto previsto en esta sección a favor del Estado correspondiente a los últimos cinco años, salvo en los casos en que el contribuyente acredite que se encuentra liberado de esta obligación, y
+III. Los funcionarios y servidores públicos competentes que autoricen el registro de vehículos, permisos provisionales para circulación sin placas, altas, cambios o bajas de placas o efectúen la renovación de los mismos, sin haberse cerciorado que no existan adeudos por el impuesto previsto en esta sección a favor del Estado correspondiente a los últimos cinco años, salvo en los casos en que el contribuyente acredite que se encuentra liberado de esta obligación, y
 
-Quienes reciban vehículos para su administración y no proporcionen o se nieguen a proporcionar a las autoridades fiscales o que proporcionen información falsa, sobre elementos suficientes para identificar a los propietarios de los mismos, que permitan determinar el adeudo fiscal por este impuesto en caso (sic) que los hubiera.
+IV. Quienes reciban vehículos para su administración y no proporcionen o se nieguen a proporcionar a las autoridades fiscales o que proporcionen información falsa, sobre elementos suficientes para identificar a los propietarios de los mismos, que permitan determinar el adeudo fiscal por este impuesto en caso (sic) que los hubiera.
 
 De la Base
 
@@ -569,27 +569,27 @@ De las Cuotas, Tasas y Tarifas
 
 Tratándose de vehículos nuevos, el Impuesto Sobre Uso o Tenencia Vehicular se pagará de la siguiente manera:
 
-En el caso de automóviles destinados al transporte hasta de 15 pasajeros, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo, la siguiente:
+I. En el caso de automóviles destinados al transporte hasta de 15 pasajeros, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo, la siguiente:
 
 *[N. DE E. VÉASE TABLA EN EL NÚMERO EXTRAORDINARIO DEL P.O. DE 18 DE DICIEMBRE DE 2019, PÁGINA 151.]*
 
 La tarifa anterior se actualizará de manera anual en el mes de enero con el factor de actualización del periodo comprendido desde el mes de noviembre del penúltimo año, hasta el mes de noviembre inmediato anterior a aquel por el que se efectúa la actualización, dicho factor se obtendrá dividiendo el INPC que corresponda al mes más reciente entre el más antiguo de dicho periodo. La actualización de la tarifa será publicada en el Periódico Oficial del Estado de Quintana Roo;
 
-Para vehículos destinados al transporte de más de 15 pasajeros, camiones y tractores no agrícolas tipo quinta rueda cuyo peso bruto vehicular sea menor a 15 toneladas y para automóviles de los servicios públicos de “alquiler con chofer”, “especializado” o “de estacionamiento, sitios y terminales”, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo, la tasa del 0.24%.
+II. Para vehículos destinados al transporte de más de 15 pasajeros, camiones y tractores no agrícolas tipo quinta rueda cuyo peso bruto vehicular sea menor a 15 toneladas y para automóviles de los servicios públicos de “alquiler con chofer”, “especializado” o “de estacionamiento, sitios y terminales”, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo, la tasa del 0.24%.
 
 Para efecto de este artículo se entenderá por vehículos destinados al transporte de más de 15 pasajeros, los minibuses, omnibuses, microbuses y autobuses integrales, cualquiera que sea su tipo y peso bruto vehicular.
 
 Para vehículos cuyo peso bruto vehicular sea de 15 a 35 toneladas, el impuesto se calculará multiplicando la cantidad que resulte de aplicar el 0.50% al valor total del vehículo, por el factor fiscal que resulte de dividir el peso bruto máximo vehicular expresado en toneladas, entre 30. En el caso de que el peso bruto vehicular sea mayor a 35 toneladas se tomará como peso bruto máximo vehicular esta cantidad;
 
-Tratándose de embarcaciones, veleros, esquí acuático motorizado, motocicleta acuática y tablas de oleaje con motor, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo de que se trate el 1.5%; y tratándose de aeronaves el impuesto será la cantidad que resulte de aplicar al valor total del vehículo el 1%;
+III. Tratándose de embarcaciones, veleros, esquí acuático motorizado, motocicleta acuática y tablas de oleaje con motor, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo de que se trate el 1.5%; y tratándose de aeronaves el impuesto será la cantidad que resulte de aplicar al valor total del vehículo el 1%;
 
-Tratándose de motocicletas, el impuesto se calculará aplicando al valor total de la motocicleta, la siguiente:
+IV. Tratándose de motocicletas, el impuesto se calculará aplicando al valor total de la motocicleta, la siguiente:
 
 *[N. DE E. VÉASE TABLA EN EL NÚMERO EXTRAORDINARIO DEL P.O. DE 18 DE DICIEMBRE DE 2019, PÁGINA 153.]*
 
 La tarifa anterior se actualizará de manera anual en el mes de enero con el factor de actualización correspondiente al periodo comprendido desde el mes de noviembre del penúltimo año, hasta el mes de noviembre inmediato anterior a aquel por el que se efectúa la actualización, dicho factor se obtendrá dividiendo el INPC que corresponda al mes más reciente entre el más antiguo de dicho periodo. La actualización de la tarifa será publicada en el Periódico Oficial del Estado de Quintana Roo, y
 
-Tratándose de pickups, se pagará conforme a la siguiente:
+V. Tratándose de pickups, se pagará conforme a la siguiente:
 
 *[N. DE E. VÉASE TABLA EN EL NÚMERO EXTRAORDINARIO DEL P.O. DE 18 DE DICIEMBRE DE 2019, PÁGINA 154.]*
 
@@ -629,9 +629,9 @@ Diciembre 0.08
 
 Tratándose de vehículos usados cuya antigüedad sea hasta de nueve años anteriores al año vigente, el impuesto a que hace referencia el presente Capítulo se pagará de la siguiente manera:
 
-Tratándose de automóviles de fabricación nacional o de importación, destinados al transporte hasta de 15 pasajeros y PickUps, el impuesto será el que resulte de aplicar el procedimiento siguiente:
+I. Tratándose de automóviles de fabricación nacional o de importación, destinados al transporte hasta de 15 pasajeros y PickUps, el impuesto será el que resulte de aplicar el procedimiento siguiente:
 
-El valor total del vehículo se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la siguiente tabla:
+a) El valor total del vehículo se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la siguiente tabla:
 
 Años de Antigüedad Factor de Depreciación
 
@@ -653,11 +653,11 @@ Años de Antigüedad Factor de Depreciación
 
 9 0.075
 
-La cantidad obtenida, conforme al inciso anterior, se multiplicará por el factor de actualización. Este factor de actualización se obtendrá dividiendo el INPC del mes de noviembre del año anterior al año a aquel en el que se efectuará el pago, entre el índice correspondiente al mes de noviembre del año inmediato anterior al año modelo del vehículo. Cuando el resultado de la operación de actualización sea menor a l, el factor de actualización que se aplique será 1, y
+b) La cantidad obtenida, conforme al inciso anterior, se multiplicará por el factor de actualización. Este factor de actualización se obtendrá dividiendo el INPC del mes de noviembre del año anterior al año a aquel en el que se efectuará el pago, entre el índice correspondiente al mes de noviembre del año inmediato anterior al año modelo del vehículo. Cuando el resultado de la operación de actualización sea menor a l, el factor de actualización que se aplique será 1, y
 
-Al resultado obtenido se aplicará la tarifa establecida en la fracción I si es automóvil o la fracción V si es pickup, ambas del artículo 44, según corresponda;
+c) Al resultado obtenido se aplicará la tarifa establecida en la fracción I si es automóvil o la fracción V si es pickup, ambas del artículo 44, según corresponda;
 
-Para vehículos de fabricación nacional o importados de más de 15 pasajeros y camiones cuyo peso bruto vehicular sea menor a 15 toneladas, vehículos de transporte público de pasajeros denominados “taxis” y aeronaves, el impuesto será el que resulte de multiplicar el importe del impuesto causado en el ejercicio fiscal inmediato anterior por el factor de ajuste y cuando conforme a esta Ley no se haya causado el impuesto del ejercicio fiscal inmediato anterior, únicamente para efectos de referencia, se calcularán conforme a los procedimientos y elementos dispuestos en la Sección Única del Capítulo II de esta ley todos los importes de impuestos que el vehículo hubiere causado, y se usará el valor que corresponda al último ejercicio fiscal inmediato anterior.
+II. Para vehículos de fabricación nacional o importados de más de 15 pasajeros y camiones cuyo peso bruto vehicular sea menor a 15 toneladas, vehículos de transporte público de pasajeros denominados “taxis” y aeronaves, el impuesto será el que resulte de multiplicar el importe del impuesto causado en el ejercicio fiscal inmediato anterior por el factor de ajuste y cuando conforme a esta Ley no se haya causado el impuesto del ejercicio fiscal inmediato anterior, únicamente para efectos de referencia, se calcularán conforme a los procedimientos y elementos dispuestos en la Sección Única del Capítulo II de esta ley todos los importes de impuestos que el vehículo hubiere causado, y se usará el valor que corresponda al último ejercicio fiscal inmediato anterior.
 
 El factor de ajuste será el que resulte de multiplicar el factor de actualización por el factor de depreciación que le corresponda conforme a los años de antigüedad del vehículo, de acuerdo con la siguiente tabla:
 
@@ -683,13 +683,13 @@ Años de Antigüedad Factor de depreciación
 
 El factor de actualización a que se refiere el párrafo anterior, será el correspondiente al periodo comprendido desde el mes de noviembre del penúltimo año, hasta el mes de noviembre inmediato anterior a aquel por el que se efectúa la actualización, dicho factor se obtendrá dividiendo el INPC que corresponda al mes más reciente entre el más antiguo de dicho periodo;
 
-Tratándose de vehículos usados de servicio particular que pasen a ser de los servicios públicos de “alquiler con chofer”, “especializado” o “de estacionamiento, sitios y terminales”, el Impuesto Sobre Uso o Tenencia Vehicular se calculará, para el ejercicio fiscal siguiente a aquél en que se dé esta circunstancia conforme al siguiente procedimiento:
+III. Tratándose de vehículos usados de servicio particular que pasen a ser de los servicios públicos de “alquiler con chofer”, “especializado” o “de estacionamiento, sitios y terminales”, el Impuesto Sobre Uso o Tenencia Vehicular se calculará, para el ejercicio fiscal siguiente a aquél en que se dé esta circunstancia conforme al siguiente procedimiento:
 
-El valor total del vehículo se multiplicará por el factor de depreciación de acuerdo al año modelo del vehículo, de conformidad con la tabla establecida en la fracción I de este artículo, y
+a) El valor total del vehículo se multiplicará por el factor de depreciación de acuerdo al año modelo del vehículo, de conformidad con la tabla establecida en la fracción I de este artículo, y
 
-La cantidad obtenida, conforme al inciso anterior, se multiplicará por el factor de actualización que se obtendrá dividiendo el INPC del mes de noviembre del año anterior al año a aquel en el que se efectuará el pago, entre el índice correspondiente al mes de noviembre del año inmediato anterior al año modelo del vehículo. Cuando el resultado de la operación de actualización sea menor a 1, el factor de actualización que se aplique será 1 y el resultado obtenido se multiplicará por el 0.245%.
+b) La cantidad obtenida, conforme al inciso anterior, se multiplicará por el factor de actualización que se obtendrá dividiendo el INPC del mes de noviembre del año anterior al año a aquel en el que se efectuará el pago, entre el índice correspondiente al mes de noviembre del año inmediato anterior al año modelo del vehículo. Cuando el resultado de la operación de actualización sea menor a 1, el factor de actualización que se aplique será 1 y el resultado obtenido se multiplicará por el 0.245%.
 
-Tratándose de embarcaciones, veleros, esquís acuáticos motorizados, motocicletas acuáticas y tablas de oleaje con motor, el impuesto será el que resulte de multiplicar el importe del impuesto causado en el ejercicio fiscal inmediato anterior por el factor de ajuste.
+IV. Tratándose de embarcaciones, veleros, esquís acuáticos motorizados, motocicletas acuáticas y tablas de oleaje con motor, el impuesto será el que resulte de multiplicar el importe del impuesto causado en el ejercicio fiscal inmediato anterior por el factor de ajuste.
 
 El factor de ajuste será el que resulte de multiplicar el factor de actualización por el factor de depreciación que le corresponda conforme a los años de antigüedad del vehículo, de acuerdo con la siguiente tabla:
 
@@ -715,9 +715,9 @@ Años de Antigüedad Factor de Depreciación
 
 El factor de actualización a que se refiere el párrafo anterior, será el correspondiente al periodo comprendido desde el mes de noviembre del penúltimo año, hasta el mes de noviembre inmediato anterior a aquel por el que se efectúa la actualización, dicho factor se obtendrá dividiendo el INPC que corresponda al mes más reciente entre el más antiguo de dicho periodo;
 
-Tratándose de motocicletas, el impuesto será el que resulte de aplicar el procedimiento siguiente:
+V. Tratándose de motocicletas, el impuesto será el que resulte de aplicar el procedimiento siguiente:
 
-El valor total de la motocicleta se multiplicará por el factor de depreciación, de acuerdo al año modelo de la motocicleta, de conformidad con la siguiente tabla:
+a) El valor total de la motocicleta se multiplicará por el factor de depreciación, de acuerdo al año modelo de la motocicleta, de conformidad con la siguiente tabla:
 
 Años de Antigüedad Factor de depreciación
 
@@ -739,9 +739,9 @@ Años de Antigüedad Factor de depreciación
 
 9 0.500
 
-La cantidad obtenida, conforme al inciso anterior, se multiplicará por el factor de actualización que se obtendrá dividiendo el INPC del mes de noviembre del año anterior al año a aquel en el que se efectuará el pago, entre el índice correspondiente al mes de noviembre del año inmediato anterior al año modelo de la motocicleta. Cuando el resultado de la operación de actualización sea menor a 1, el factor de actualización que se aplique será 1.
+b) La cantidad obtenida, conforme al inciso anterior, se multiplicará por el factor de actualización que se obtendrá dividiendo el INPC del mes de noviembre del año anterior al año a aquel en el que se efectuará el pago, entre el índice correspondiente al mes de noviembre del año inmediato anterior al año modelo de la motocicleta. Cuando el resultado de la operación de actualización sea menor a 1, el factor de actualización que se aplique será 1.
 
-Al resultado obtenido se aplicará la tarifa establecida en la fracción IV del artículo 44.
+c) Al resultado obtenido se aplicará la tarifa establecida en la fracción IV del artículo 44.
 
 ###### Artículo 47.
 
@@ -757,19 +757,19 @@ De las Exenciones
 
 No se causará el impuesto que se establece en la presente sección respecto de los siguientes vehículos:
 
-Los vehículos de la Federación, Estado o Municipios que sean utilizados para la prestación de los servicios públicos de rescate, patrullas, transportes de limpia, pipas de agua, servicios funerarios, y las ambulancias dependientes de entidades públicas o de instituciones de beneficencia autorizadas por las leyes de la materia y los destinados a los cuerpos de bomberos. Siempre y cuando dichos vehículos ostenten las características necesarias que los distingan como tales;
+I. Los vehículos de la Federación, Estado o Municipios que sean utilizados para la prestación de los servicios públicos de rescate, patrullas, transportes de limpia, pipas de agua, servicios funerarios, y las ambulancias dependientes de entidades públicas o de instituciones de beneficencia autorizadas por las leyes de la materia y los destinados a los cuerpos de bomberos. Siempre y cuando dichos vehículos ostenten las características necesarias que los distingan como tales;
 
-Las embarcaciones dedicadas a la pesca comercial;
+II. Las embarcaciones dedicadas a la pesca comercial;
 
-Las aeronaves monomotoras de una plaza, fabricadas o adaptadas para fumigar, rociar o esparcir líquidos o sólidos, con tolva de carga;
+III. Las aeronaves monomotoras de una plaza, fabricadas o adaptadas para fumigar, rociar o esparcir líquidos o sólidos, con tolva de carga;
 
-Las aeronaves con capacidad de más de 20 pasajeros, destinadas al aerotransporte al público en general;
+IV. Las aeronaves con capacidad de más de 20 pasajeros, destinadas al aerotransporte al público en general;
 
-Los que tengan para su venta los fabricantes, las plantas ensambladoras, sus distribuidores y los comerciantes en el ramo de vehículos, siempre que no estén en circulación;
+V. Los que tengan para su venta los fabricantes, las plantas ensambladoras, sus distribuidores y los comerciantes en el ramo de vehículos, siempre que no estén en circulación;
 
-Los vehículos que sean utilizados para el transporte de personas con discapacidad permanente y cumplan con los requisitos que establezcan las disposiciones fiscales, y
+VI. Los vehículos que sean utilizados para el transporte de personas con discapacidad permanente y cumplan con los requisitos que establezcan las disposiciones fiscales, y
 
-Los vehículos eléctricos y los denominados híbridos.
+VII. Los vehículos eléctricos y los denominados híbridos.
 
 Cuando por cualquier motivo un vehículo deje de estar comprendido en los supuestos a que se refieren las fracciones anteriores, el propietario del mismo deberá pagar el impuesto correspondiente dentro de los 30 días hábiles siguientes a aquel en que tenga lugar el hecho de que se trate.
 
@@ -801,11 +801,11 @@ De los Responsables Solidarios
 
 Son responsables solidarios del pago del Impuesto Sobre la Adquisición de Vehículos de Motor Usados:
 
-El enajenante de vehículos de motor usados;
+I. El enajenante de vehículos de motor usados;
 
-Los funcionarios y empleados públicos que autoricen cualquier trámite, sin haberse cerciorado del pago de este impuesto, y
+II. Los funcionarios y empleados públicos que autoricen cualquier trámite, sin haberse cerciorado del pago de este impuesto, y
 
-Los consignatarios o comisionistas en cualquier operación de vehículos automotores usados. Para lo cual se les faculta para retener este impuesto y enterarlo en la Dirección de Recaudación correspondiente.
+III. Los consignatarios o comisionistas en cualquier operación de vehículos automotores usados. Para lo cual se les faculta para retener este impuesto y enterarlo en la Dirección de Recaudación correspondiente.
 
 De la Base
 
@@ -831,9 +831,9 @@ Los sujetos del impuesto que regula esta sección y, en su caso, los responsable
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2025*
 
-Exhibir el original del documento que ampare la propiedad del vehículo objeto de la adquisición, especificando la fecha de enajenación, nombre, demostrar estar inscrito en el Registro Estatal de Contribuyentes y domicilio del adquiriente; además deberá proporcionar copias simples del mismo por ambos lados, dentro de los treinta días siguientes a la fecha del endoso o a la de adquisición, y
+I. Exhibir el original del documento que ampare la propiedad del vehículo objeto de la adquisición, especificando la fecha de enajenación, nombre, demostrar estar inscrito en el Registro Estatal de Contribuyentes y domicilio del adquiriente; además deberá proporcionar copias simples del mismo por ambos lados, dentro de los treinta días siguientes a la fecha del endoso o a la de adquisición, y
 
-Presentar el comprobante de domicilio del adquirente, que a criterio de la Secretaría se solicite.
+II. Presentar el comprobante de domicilio del adquirente, que a criterio de la Secretaría se solicite.
 
 Para los efectos de este impuesto, se considera domicilio fiscal el manifestado ante el SATQ en términos de lo establecido en el Código.
 
@@ -851,9 +851,9 @@ De las Exenciones
 
 Quedan exentos de este impuesto:
 
-La adquisición, cesión o transmisión de derechos de vehículos de motor usados, que realicen los Gobiernos Federal, Estatal o Municipales, y
+I. La adquisición, cesión o transmisión de derechos de vehículos de motor usados, que realicen los Gobiernos Federal, Estatal o Municipales, y
 
-La adquisición entre cónyuges o entre ascendientes o descendientes en línea recta en primer grado.
+II. La adquisición entre cónyuges o entre ascendientes o descendientes en línea recta en primer grado.
 
 ##### Sección SEGUNDA · Del Impuesto a la Venta Final de Bebidas con Contenido Alcohólico en Envase Cerrado Del Objeto
 
@@ -945,11 +945,11 @@ De las Obligaciones
 
 Los contribuyentes a que se refiere esta Sección, además de las obligaciones señaladas en esta ley y demás disposiciones fiscales, deberá (sic) cumplir con lo siguiente:
 
-Presentar aviso de alta de la obligación para efectos de control, utilizando las formas autorizadas por la Secretaría a través del SATQ, en los términos y plazos que señale el Código, siguientes a que inicie las operaciones o a que empiece a enajenar las bebidas señaladas en el artículo 60-Bis. El SATQ podrá inscribir a los retenedores cuando por informes o documentos que tenga a su disposición o que tenga conocimiento por otros medios presuma que ha llevado a cabo actos o actividades que causen el impuesto de referencia.
+I. Presentar aviso de alta de la obligación para efectos de control, utilizando las formas autorizadas por la Secretaría a través del SATQ, en los términos y plazos que señale el Código, siguientes a que inicie las operaciones o a que empiece a enajenar las bebidas señaladas en el artículo 60-Bis. El SATQ podrá inscribir a los retenedores cuando por informes o documentos que tenga a su disposición o que tenga conocimiento por otros medios presuma que ha llevado a cabo actos o actividades que causen el impuesto de referencia.
 
-Llevar a cabo un registro pormenorizado de las ventas finales que realicen por cada establecimiento, local, agencia o sucursal en que se efectúe, desglosando los montos de cada una de dichas operaciones y las cantidades que integran la base de este impuesto.
+II. Llevar a cabo un registro pormenorizado de las ventas finales que realicen por cada establecimiento, local, agencia o sucursal en que se efectúe, desglosando los montos de cada una de dichas operaciones y las cantidades que integran la base de este impuesto.
 
-Expedir los comprobantes que reúnan los requisitos establecidos en el Código Fiscal de la Federación, sin que el impuesto establecido en esta Sección se traslade en forma expresa y por separado.
+III. Expedir los comprobantes que reúnan los requisitos establecidos en el Código Fiscal de la Federación, sin que el impuesto establecido en esta Sección se traslade en forma expresa y por separado.
 
 ###### Artículo 60-Nonies.
 
@@ -1067,19 +1067,19 @@ De las Obligaciones de las Personas Retenedoras
 
 Las personas retenedoras además de cumplir con las obligaciones señaladas en la presente Ley, tendrán las siguientes obligaciones:
 
-Presentar aviso de alta de la obligación en su carácter de retenedora, utilizando las formas autorizadas por la Secretaría a través del SATQ, en los términos y plazos que señale el Código;
+I. Presentar aviso de alta de la obligación en su carácter de retenedora, utilizando las formas autorizadas por la Secretaría a través del SATQ, en los términos y plazos que señale el Código;
 
 II Presentar los avisos y cumplir con las obligaciones que se señalan en el Código, en los formatos oficiales presentados ante el Registro Estatal de Contribuyentes y en los plazos establecidos en el propio Código;
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2025*
 
-Expedir comprobantes fiscales, señalando en los mismos, el impuesto retenido a que se refiere este capítulo, a quien reciba los servicios para el desarrollo de actividades con cetáceos;
+III. Expedir comprobantes fiscales, señalando en los mismos, el impuesto retenido a que se refiere este capítulo, a quien reciba los servicios para el desarrollo de actividades con cetáceos;
 
-Llevar contabilidad de conformidad con el Código Fiscal del Estado de Quintana Roo, y
+IV. Llevar contabilidad de conformidad con el Código Fiscal del Estado de Quintana Roo, y
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2025*
 
-Proporcionar mensualmente en las formas autorizadas por la Secretaría a través del SATQ, conforme a los medios electrónicos dispuestos por este, la información que se refiere a ingresos en efectivo, por cheques y transferencias derivadas de depósitos, anticipos, intereses y penas convencionales por la prestación o pagos del servicio para el desarrollo de actividades que se realicen con cetáceos, a más tardar el día 10 del mes posterior al que corresponda dicha información.
+V. Proporcionar mensualmente en las formas autorizadas por la Secretaría a través del SATQ, conforme a los medios electrónicos dispuestos por este, la información que se refiere a ingresos en efectivo, por cheques y transferencias derivadas de depósitos, anticipos, intereses y penas convencionales por la prestación o pagos del servicio para el desarrollo de actividades que se realicen con cetáceos, a más tardar el día 10 del mes posterior al que corresponda dicha información.
 
 *ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
@@ -1139,9 +1139,9 @@ Los contribuyentes deberán proporcionar la información que se les solicite en 
 
 Cuando se formulen declaraciones complementarias sustituyendo datos de la original, en virtud de las cuales resulten diferencias a cargo del contribuyente por declarar, o bien resulten diferencias a su favor, o se incrementen los ya declarados, sólo podrán ser modificados por el contribuyente hasta en tres ocasiones, siempre que no se haya iniciado el ejercicio de las facultades de comprobación, no operará la anterior limitación en los siguientes casos:
 
-Cuando sólo incremente el total de los metros cúbicos extraídos a que se refiere el artículo 64, y
+I. Cuando sólo incremente el total de los metros cúbicos extraídos a que se refiere el artículo 64, y
 
-Cuando el contribuyente haga dictaminar por contador público autorizado sus estados financieros, podrá corregir, en su caso, la declaración original como consecuencia de los resultados obtenidos en el dictamen respectivo.
+II. Cuando el contribuyente haga dictaminar por contador público autorizado sus estados financieros, podrá corregir, en su caso, la declaración original como consecuencia de los resultados obtenidos en el dictamen respectivo.
 
 Obligaciones de los sujetos
 
@@ -1149,15 +1149,15 @@ Obligaciones de los sujetos
 
 Son obligaciones de los contribuyentes de este impuesto, además de las establecidas en el Código, las siguientes:
 
-Registrar como domicilio fiscal estatal, el lugar en donde se originen las actividades de aquellas personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades a que se refiere esta sección en territorio del Estado de Quintana Roo;
+I. Registrar como domicilio fiscal estatal, el lugar en donde se originen las actividades de aquellas personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades a que se refiere esta sección en territorio del Estado de Quintana Roo;
 
-Pagar el impuesto correspondiente en la forma y los términos previstos en esta sección;
+II. Pagar el impuesto correspondiente en la forma y los términos previstos en esta sección;
 
-Registrarse o empadronarse en la Dirección de Recaudación que corresponda al lugar de la ubicación de los terrenos explotados;
+III. Registrarse o empadronarse en la Dirección de Recaudación que corresponda al lugar de la ubicación de los terrenos explotados;
 
-Llevar un libro de registros de extracción en el que se hará constar diariamente la cantidad en metros cúbicos de material que se extraiga del suelo y subsuelo, y
+IV. Llevar un libro de registros de extracción en el que se hará constar diariamente la cantidad en metros cúbicos de material que se extraiga del suelo y subsuelo, y
 
-Presentar a más tardar el último día hábil del mes de febrero, a través de las formas aprobadas por la Secretaría, la declaración informativa en la que conste de manera clara, el Registro Federal de Contribuyentes, domicilio, nombre, denominación o razón social de las personas físicas, morales o unidades económicas a quienes, en el ejercicio anterior le hubiese suministrado cualquier material de los referidos en el artículo 61; así como el volumen del material proveído.
+V. Presentar a más tardar el último día hábil del mes de febrero, a través de las formas aprobadas por la Secretaría, la declaración informativa en la que conste de manera clara, el Registro Federal de Contribuyentes, domicilio, nombre, denominación o razón social de las personas físicas, morales o unidades económicas a quienes, en el ejercicio anterior le hubiese suministrado cualquier material de los referidos en el artículo 61; así como el volumen del material proveído.
 
 #### Capítulo V · DE LOS ACCESORIOS DE LOS IMPUESTOS
 
@@ -1219,15 +1219,15 @@ El costo de la o las obras públicas se dará a conocer mediante Acuerdo Especí
 
 En dicho Acuerdo Específico se establecerá:
 
-La zona prioritaria en donde se ejecuten la o las obras públicas a realizar, así como el costo total, que deberá incluir los gastos relacionados para su ejecución como son los estudios técnicos y demás erogaciones que lo integran;
+I. La zona prioritaria en donde se ejecuten la o las obras públicas a realizar, así como el costo total, que deberá incluir los gastos relacionados para su ejecución como son los estudios técnicos y demás erogaciones que lo integran;
 
-La tarifa que contiene los rangos y tasas de contribución aplicables de acuerdo con lo establecido en el artículo 69 Sexies;
+II. La tarifa que contiene los rangos y tasas de contribución aplicables de acuerdo con lo establecido en el artículo 69 Sexies;
 
-Si los sujetos de la contribución deberán cubrir el costo total o parcial de la o las obras públicas a realizar;
+III. Si los sujetos de la contribución deberán cubrir el costo total o parcial de la o las obras públicas a realizar;
 
-El plazo de ejecución de la o las obras públicas y el tiempo de recuperación de la inversión, y
+IV. El plazo de ejecución de la o las obras públicas y el tiempo de recuperación de la inversión, y
 
-Las características generales de cada obra pública.
+V. Las características generales de cada obra pública.
 
 *ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 16 DE DICIEMBRE DE 2025*
 
@@ -1289,29 +1289,29 @@ Son los ingresos por concepto de servicios otorgados por funciones de derecho pr
 
 Son productos los ingresos por los siguientes conceptos:
 
-Venta de muebles o inmuebles propiedad del Estado;
+I. Venta de muebles o inmuebles propiedad del Estado;
 
-El importe de arrendamiento de muebles o inmuebles propiedad del Estado, con base a las cuotas o tarifas que al efecto se expidan, mismas que deberán ser publicadas en el Periódico Oficial del Estado;
+II. El importe de arrendamiento de muebles o inmuebles propiedad del Estado, con base a las cuotas o tarifas que al efecto se expidan, mismas que deberán ser publicadas en el Periódico Oficial del Estado;
 
-La explotación o enajenación de los bienes propiedad del Estado, en su carácter de derecho privado;
+III. La explotación o enajenación de los bienes propiedad del Estado, en su carácter de derecho privado;
 
-Rendimientos financieros;
+IV. Rendimientos financieros;
 
-Los bienes de beneficencia;
+V. Los bienes de beneficencia;
 
-Por venta de formas valoradas;
+VI. Por venta de formas valoradas;
 
-Por venta de publicaciones del Periódico Oficial del Estado;
+VII. Por venta de publicaciones del Periódico Oficial del Estado;
 
-Por la venta de materiales impresos y audiovisuales;
+VIII. Por la venta de materiales impresos y audiovisuales;
 
-los ingresos que perciban las dependencias, en sus funciones de derecho privado;
+IX. los ingresos que perciban las dependencias, en sus funciones de derecho privado;
 
-La explotación y aprovechamiento de bienes propiedad del Estado, realizados por personas o empresas particulares en virtud de concesiones, contratos o convenios, celebrados al efecto por el Gobierno del Estado, se regirá por las disposiciones que contengan los mismos;
+X. La explotación y aprovechamiento de bienes propiedad del Estado, realizados por personas o empresas particulares en virtud de concesiones, contratos o convenios, celebrados al efecto por el Gobierno del Estado, se regirá por las disposiciones que contengan los mismos;
 
-Ingresarán también por este concepto las recuperaciones de créditos otorgados por el Gobierno del Estado, así como los intereses devengados de los mismos, siendo aplicable al respecto lo dispuesto para los contratos celebrados con bienes del Estado, y
+XI. Ingresarán también por este concepto las recuperaciones de créditos otorgados por el Gobierno del Estado, así como los intereses devengados de los mismos, siendo aplicable al respecto lo dispuesto para los contratos celebrados con bienes del Estado, y
 
-Otros diversos de los señalados en las fracciones anteriores que perciba el Estado por actividades que no desarrolle en sus funciones propias de derecho público.
+XII. Otros diversos de los señalados en las fracciones anteriores que perciba el Estado por actividades que no desarrolle en sus funciones propias de derecho público.
 
 ###### Artículo 71 Bis.
 
@@ -1475,23 +1475,23 @@ Los asuntos que a la entrada en vigor de la presente ley se encuentren en trámi
 
 En tanto el Estado de Quintana Roo, permanezca adherido al Sistema Nacional de Coordinación Fiscal, suscrito mediante convenio y anexos respectivos con la Secretaría de Hacienda y Crédito Público, quedan en suspenso los impuestos siguientes:
 
-Sobre enajenación de vehículos de motor y bienes muebles usados entre particulares de manera parcial;
+I. Sobre enajenación de vehículos de motor y bienes muebles usados entre particulares de manera parcial;
 
-Sobre productos y rendimientos de capital de manera parcial;
+II. Sobre productos y rendimientos de capital de manera parcial;
 
-Al comercio y la industria;
+III. Al comercio y la industria;
 
-Sobre producción de azúcar, piloncillo y mieles cristalizables e incristalizables;
+IV. Sobre producción de azúcar, piloncillo y mieles cristalizables e incristalizables;
 
-Sobre compraventa de primera mano de azúcar, piloncillo y mieles cristalizables e incristalizables;
+V. Sobre compraventa de primera mano de azúcar, piloncillo y mieles cristalizables e incristalizables;
 
-Sobre la compraventa de primera mano de productos agrícolas;
+VI. Sobre la compraventa de primera mano de productos agrícolas;
 
-Sobre compraventa o permuta de ganado o sus esquilmos;
+VII. Sobre compraventa o permuta de ganado o sus esquilmos;
 
-Sobre la cría de ganado, y
+VIII. Sobre la cría de ganado, y
 
-Sobre explotación y venta de primera mano de diversos materiales para construcción.
+IX. Sobre explotación y venta de primera mano de diversos materiales para construcción.
 
 SALÓN DE SESIONES DEL HONORABLE PODER LEGISLATIVO, EN LA CIUDAD DE CHETUMAL, CAPITAL DE QUINTANA ROO, A LOS TRECE DÍAS DEL MES DE DICIEMBRE DEL AÑO DOS MIL DIECINUEVE.
 

@@ -131,11 +131,11 @@ Esta Constitución reconoce como pueblos y comunidades originarias históricas d
 
 La Constitución Política de los Estados Unidos Mexicanos y todos los instrumentos jurídicos internacionales de los que México es parte y que obren en su favor, serán de observancia obligatoria en el Estado de Baja California Sur. Por lo tanto, tendrán derecho a:
 
-Conservar, enriquecer y difundir su patrimonio cultural material e inmaterial, sus saberes tradicionales y su léxico regional.
+I. Conservar, enriquecer y difundir su patrimonio cultural material e inmaterial, sus saberes tradicionales y su léxico regional.
 
-Ser consultadas en aquellos planes de desarrollo urbano, ejidal o de explotación de recursos que afecten directamente su entorno geográfico histórico o sus formas de vida comunitaria.
+II. Ser consultadas en aquellos planes de desarrollo urbano, ejidal o de explotación de recursos que afecten directamente su entorno geográfico histórico o sus formas de vida comunitaria.
 
-Participar activamente en la gestión y preservación de los recursos naturales y las fuentes de agua de los cuales han sido custodios históricos, así como derecho preferente a la posesión, uso y aprovechamiento tradicional de las tierras, aguas y recursos naturales del territorio del Estado.
+III. Participar activamente en la gestión y preservación de los recursos naturales y las fuentes de agua de los cuales han sido custodios históricos, así como derecho preferente a la posesión, uso y aprovechamiento tradicional de las tierras, aguas y recursos naturales del territorio del Estado.
 
 *ADICIONADO, B.O. 8 DE SEPTIEMBRE DE 2026*
 
@@ -369,21 +369,21 @@ A. El Estado desarrollará políticas para la prevención y atención de las per
 
 El Estado en los términos que disponga la ley reconoce el derecho de las personas con discapacidad a:
 
-La atención sanitaria especializada acorde con sus necesidades, que incluirá la provisión de medicamentos y la atención psicológica, de forma gratuita.
+I. La atención sanitaria especializada acorde con sus necesidades, que incluirá la provisión de medicamentos y la atención psicológica, de forma gratuita.
 
-La rehabilitación integral y la asistencia permanente.
+II. La rehabilitación integral y la asistencia permanente.
 
-Acceder al trabajo remunerado y socialmente útil en condiciones de igualdad.
+III. Acceder al trabajo remunerado y socialmente útil en condiciones de igualdad.
 
-Obtener descuentos en los servicios públicos y lugares adecuados en transporte colectivo y espectáculos.
+IV. Obtener descuentos en los servicios públicos y lugares adecuados en transporte colectivo y espectáculos.
 
-Beneficiarse de descuentos y exenciones fiscales.
+V. Beneficiarse de descuentos y exenciones fiscales.
 
-Acceso a educación, que desarrolle sus habilidades, potencie su integración y participación en la sociedad.
+VI. Acceso a educación, que desarrolle sus habilidades, potencie su integración y participación en la sociedad.
 
-Que en los planes y programas de desarrollo urbano se incluyan soluciones a sus requerimientos específicos.
+VII. Que en los planes y programas de desarrollo urbano se incluyan soluciones a sus requerimientos específicos.
 
-Acceder a programas especiales de otorgamiento de vivienda exclusivos para personas con discapacidad que permitan su pleno desarrollo.
+VIII. Acceder a programas especiales de otorgamiento de vivienda exclusivos para personas con discapacidad que permitan su pleno desarrollo.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], B.O. 7 DE JULIO DE 2025*
 
@@ -391,7 +391,7 @@ B.- Toda persona tiene derecho al libre acceso de información publica de manera
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], B.O. 7 DE JULIO DE 2025*
 
-Toda la información en posesión de cualquier autoridad, entidad, órgano y organismo de los Poderes Ejecutivo, Legislativo y Judicial, Ayuntamientos, órganos constitucionales autónomos, partidos políticos, fideicomisos y fondos públicos, así como de cualquier persona física, moral o sindicato que reciba y ejerza recursos públicos o realice actos de autoridad en el ámbito estatal y municipal es pública y sólo podrá ser reservada temporalmente por razones de interés público o de seguridad pública en los términos que fijen las leyes. En la interpretación y aplicación de este derecho deberá prevalecer el principio de máxima publicidad.
+I. Toda la información en posesión de cualquier autoridad, entidad, órgano y organismo de los Poderes Ejecutivo, Legislativo y Judicial, Ayuntamientos, órganos constitucionales autónomos, partidos políticos, fideicomisos y fondos públicos, así como de cualquier persona física, moral o sindicato que reciba y ejerza recursos públicos o realice actos de autoridad en el ámbito estatal y municipal es pública y sólo podrá ser reservada temporalmente por razones de interés público o de seguridad pública en los términos que fijen las leyes. En la interpretación y aplicación de este derecho deberá prevalecer el principio de máxima publicidad.
 
 *REFORMADO, B.O. 27 DE ABRIL DE 2016*
 
@@ -403,19 +403,19 @@ Se presumirá que la información debe existir si se refiere a las facultades, c
 
 *REFORMADA, B.O. 27 DE ABRIL DE 2016*
 
-El ejercicio del derecho de acceso a la información, de acceso a datos personales, así como la rectificación, cancelación y oposición de estos, serán gratuitos, sin embargo, la reproducción de la información en elementos físicos o técnicos, tendrá un costo directamente relacionado con el material empleado, sin que lo anterior implique lucro a favor de la autoridad generadora de la información.
+II. El ejercicio del derecho de acceso a la información, de acceso a datos personales, así como la rectificación, cancelación y oposición de estos, serán gratuitos, sin embargo, la reproducción de la información en elementos físicos o técnicos, tendrá un costo directamente relacionado con el material empleado, sin que lo anterior implique lucro a favor de la autoridad generadora de la información.
 
 *REFORMADA, B.O. 27 DE ABRIL DE 2016*
 
-La información que se refiere a la vida privada y los datos personales será protegida en los términos y con las excepciones que fijen las leyes.
+III. La información que se refiere a la vida privada y los datos personales será protegida en los términos y con las excepciones que fijen las leyes.
 
 *REFORMADA, B.O. 7 DE JULIO DE 2025*
 
-Toda persona, sin necesidad de acreditar interés alguno o justificar su utilización, tendrá acceso gratuito a la información pública, así como a sus datos personales y a la rectificación, cancelación, oposición y protección de éstos en los términos que dispongan las leyes.
+IV. Toda persona, sin necesidad de acreditar interés alguno o justificar su utilización, tendrá acceso gratuito a la información pública, así como a sus datos personales y a la rectificación, cancelación, oposición y protección de éstos en los términos que dispongan las leyes.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], B.O. 7 DE JULIO DE 2025*
 
-Las leyes en la materia determinarán los mecanismos, bases y principios generales que regirán los procedimientos para acceder a la información pública, así como las competencias de las autoridades garantes de los poderes ejecutivo, legislativo y judicial y demás sujetos obligados responsables de garantizar el derecho de acceso al a (sic) información pública y de protección de datos personales en posesión de los sujetos obligados, cuyo funcionamiento se regirá por los principios de certeza, congruencia, documentación, excepcionalidad, exhaustividad, legalidad, independencia, imparcialidad, eficacia, objetividad, profesionalismo, transparencia y máxima publicidad. Las resoluciones que emitan las autoridades garantes podrán ser combatidas por los particulares en los términos que establezca la ley.
+V. Las leyes en la materia determinarán los mecanismos, bases y principios generales que regirán los procedimientos para acceder a la información pública, así como las competencias de las autoridades garantes de los poderes ejecutivo, legislativo y judicial y demás sujetos obligados responsables de garantizar el derecho de acceso al a (sic) información pública y de protección de datos personales en posesión de los sujetos obligados, cuyo funcionamiento se regirá por los principios de certeza, congruencia, documentación, excepcionalidad, exhaustividad, legalidad, independencia, imparcialidad, eficacia, objetividad, profesionalismo, transparencia y máxima publicidad. Las resoluciones que emitan las autoridades garantes podrán ser combatidas por los particulares en los términos que establezca la ley.
 
 *ADICIONADO, B.O. 7 DE JULIO DE 2025*
 
@@ -423,13 +423,13 @@ De igual forma en la ley de la materia se definirá la naturaleza jurídica, org
 
 *REFORMADA, B.O. 27 DE ABRIL DE 2016*
 
-Los sujetos obligados deberán organizar el uso de la información pública y preservar sus documentos en archivos administrativos actualizados, publicando a través de los medios electrónicos disponibles, la información relativa completa y actualizada sobre sus indicadores de gestión y el ejercicio de los recursos públicos.
+VI. Los sujetos obligados deberán organizar el uso de la información pública y preservar sus documentos en archivos administrativos actualizados, publicando a través de los medios electrónicos disponibles, la información relativa completa y actualizada sobre sus indicadores de gestión y el ejercicio de los recursos públicos.
 
-Las leyes determinarán la manera en que los sujetos obligados deberán hacer pública la información relativa a los recursos públicos que entreguen a personas físicas o morales.
+VII. Las leyes determinarán la manera en que los sujetos obligados deberán hacer pública la información relativa a los recursos públicos que entreguen a personas físicas o morales.
 
 *REFORMADA, B.O. 27 DE ABRIL DE 2016*
 
-La inobservancia de las disposiciones en materia de acceso a la información pública y protección de datos personales, será sancionada en los términos que dispongan las leyes.
+VIII. La inobservancia de las disposiciones en materia de acceso a la información pública y protección de datos personales, será sancionada en los términos que dispongan las leyes.
 
 *DEROGADO SEGUNDO PÁRRAFO, B.O. 7 DE JULIO DE 2025*
 
@@ -465,21 +465,21 @@ La inobservancia de las disposiciones en materia de acceso a la información pú
 
 *DEROGADO DÉCIMO OCTAVO PÁRRAFO, B.O. 7 DE JULIO DE 2025*
 
-(DEROGADO, B.O. 7 DE JULIO DE 2025)
+a) (DEROGADO, B.O. 7 DE JULIO DE 2025)
 
-(DEROGADO, B.O. 7 DE JULIO DE 2025)
+b) (DEROGADO, B.O. 7 DE JULIO DE 2025)
 
-(DEROGADO, B.O. 7 DE JULIO DE 2025)
+c) (DEROGADO, B.O. 7 DE JULIO DE 2025)
 
-(DEROGADO, B.O. 7 DE JULIO DE 2025)
+d) (DEROGADO, B.O. 7 DE JULIO DE 2025)
 
-(DEROGADO, B.O. 7 DE JULIO DE 2025)
+e) (DEROGADO, B.O. 7 DE JULIO DE 2025)
 
-(DEROGADO, B.O. 7 DE JULIO DE 2025)
+f) (DEROGADO, B.O. 7 DE JULIO DE 2025)
 
-(DEROGADO, B.O. 7 DE JULIO DE 2025)
+g) (DEROGADO, B.O. 7 DE JULIO DE 2025)
 
-(DEROGADO, B.O. 7 DE JULIO DE 2025)
+h) (DEROGADO, B.O. 7 DE JULIO DE 2025)
 
 *DEROGADO DÉCIMO NOVENO PÁRRAFO, B.O. 7 DE JULIO DE 2025*
 
@@ -593,29 +593,29 @@ En el Proceso Penal, tanto la víctima u ofendido, como el inculpado tienen dere
 
 A. De los derechos de toda persona imputada:
 
-A que se presuma su inocencia mientras no se declare su responsabilidad mediante sentencia emitida por el juez de la causa;
+I. A que se presuma su inocencia mientras no se declare su responsabilidad mediante sentencia emitida por el juez de la causa;
 
-A declarar o a guardar silencio. Desde el momento de su detención se le harán saber los motivos de la misma y su derecho a guardar silencio, el cual no podrá ser utilizado en su perjuicio. Queda prohibida y será sancionada por la ley penal, toda incomunicación, intimidación o tortura. La confesión rendida sin la asistencia del defensor carecerá de todo valor probatorio;
+II. A declarar o a guardar silencio. Desde el momento de su detención se le harán saber los motivos de la misma y su derecho a guardar silencio, el cual no podrá ser utilizado en su perjuicio. Queda prohibida y será sancionada por la ley penal, toda incomunicación, intimidación o tortura. La confesión rendida sin la asistencia del defensor carecerá de todo valor probatorio;
 
-A que se le informe, tanto en el momento de su detención como en su comparecencia ante el Ministerio Público o el juez, los hechos que se le imputan y los derechos que le asisten.
+III. A que se le informe, tanto en el momento de su detención como en su comparecencia ante el Ministerio Público o el juez, los hechos que se le imputan y los derechos que le asisten.
 
-Se le recibirán los testigos y demás pruebas pertinentes que ofrezca, concediéndosele el tiempo que la ley estime necesario al efecto y auxiliándosele para obtener la comparecencia de las personas cuyo testimonio solicite, en los términos que señale la ley;
+IV. Se le recibirán los testigos y demás pruebas pertinentes que ofrezca, concediéndosele el tiempo que la ley estime necesario al efecto y auxiliándosele para obtener la comparecencia de las personas cuyo testimonio solicite, en los términos que señale la ley;
 
-Será juzgado en audiencia pública por un juez o tribunal. La publicidad sólo podrá restringirse en los casos de excepción que determine la ley, por razones de seguridad nacional, seguridad pública, protección de las víctimas, testigos y menores, cuando se ponga en riesgo la revelación de datos legalmente protegidos, o cuando el tribunal estime que existen razones fundadas para justificarlo.
+V. Será juzgado en audiencia pública por un juez o tribunal. La publicidad sólo podrá restringirse en los casos de excepción que determine la ley, por razones de seguridad nacional, seguridad pública, protección de las víctimas, testigos y menores, cuando se ponga en riesgo la revelación de datos legalmente protegidos, o cuando el tribunal estime que existen razones fundadas para justificarlo.
 
-Le serán facilitados todos los datos que solicite para su defensa y que consten en el proceso.
+VI. Le serán facilitados todos los datos que solicite para su defensa y que consten en el proceso.
 
 El imputado y su defensor tendrán acceso a los registros de la investigación cuando el primero se encuentre detenido y cuando pretenda recibírsele declaración o entrevistarlo. Asimismo, antes de su primera comparecencia ante juez podrán consultar dichos registros, con la oportunidad debida para preparar la defensa. A partir de este momento no podrán mantenerse en reserva las actuaciones de la investigación, salvo los casos excepcionales expresamente señalados en la ley cuando ello sea imprescindible para salvaguardar el éxito de la investigación y siempre que sean oportunamente revelados para no afectar el derecho de defensa;
 
-Será juzgado antes de cuatro meses si se tratare de delitos cuya pena máxima no exceda de dos años de prisión, y antes de un año si la pena excediere de ese tiempo, salvo que solicite mayor plazo para su defensa;
+VII. Será juzgado antes de cuatro meses si se tratare de delitos cuya pena máxima no exceda de dos años de prisión, y antes de un año si la pena excediere de ese tiempo, salvo que solicite mayor plazo para su defensa;
 
 *ADICIONADO, B.O. 14 DE MARZO DE 2025*
 
 En caso de cumplirse el plazo señalado en el párrafo que antecede y que no se haya dictado sentencia, el órgano jurisdiccional que conozca del asunto deberá dar aviso inmediato al Tribunal de Disciplina Judicial y justificar las razones de dicha demora, en los términos que establezca la ley;
 
-Tendrá derecho a una defensa adecuada por abogado, al cual elegirá libremente incluso desde el momento de su detención. Si no quiere o no puede nombrar un abogado, después de haber sido requerido para hacerlo, el juez le designará un defensor público. También tendrá derecho a que su defensor comparezca en todos los actos del proceso y éste tendrá obligación de hacerlo cuantas veces se le requiera; y
+VIII. Tendrá derecho a una defensa adecuada por abogado, al cual elegirá libremente incluso desde el momento de su detención. Si no quiere o no puede nombrar un abogado, después de haber sido requerido para hacerlo, el juez le designará un defensor público. También tendrá derecho a que su defensor comparezca en todos los actos del proceso y éste tendrá obligación de hacerlo cuantas veces se le requiera; y
 
-En ningún caso podrá prolongarse la prisión o detención, por falta de pago de honorarios de defensores o por cualquiera otra prestación de dinero, por causa de responsabilidad civil o algún otro motivo análogo.
+IX. En ningún caso podrá prolongarse la prisión o detención, por falta de pago de honorarios de defensores o por cualquiera otra prestación de dinero, por causa de responsabilidad civil o algún otro motivo análogo.
 
 La prisión preventiva no podrá exceder del tiempo que como máximo de pena fije la ley al delito que motivare el proceso y en ningún caso será superior a dos años, salvo que su prolongación se deba al ejercicio del derecho de defensa del imputado. Si cumplido este término no se ha pronunciado sentencia, el imputado será puesto en libertad de inmediato mientras se sigue el proceso, sin que ello obste para imponer otras medidas cautelares.
 
@@ -623,25 +623,25 @@ En toda pena de prisión que imponga una sentencia, se computará el tiempo de l
 
 B. De los derechos de la víctima o del ofendido:
 
-Recibir asesoría jurídica; ser informado de los derechos que en su favor establece la Constitución y, cuando lo solicite, ser informado del desarrollo del procedimiento penal;
+I. Recibir asesoría jurídica; ser informado de los derechos que en su favor establece la Constitución y, cuando lo solicite, ser informado del desarrollo del procedimiento penal;
 
-Coadyuvar con el Ministerio Público; a que se le reciban todos los datos o elementos de prueba con los que cuente, tanto en la investigación como en el proceso, a que se desahoguen las diligencias correspondientes, y a intervenir en el juicio e interponer los recursos en los términos que prevea la ley.
+II. Coadyuvar con el Ministerio Público; a que se le reciban todos los datos o elementos de prueba con los que cuente, tanto en la investigación como en el proceso, a que se desahoguen las diligencias correspondientes, y a intervenir en el juicio e interponer los recursos en los términos que prevea la ley.
 
 Cuando el Ministerio Público considere que no es necesario el desahogo de la diligencia, deberá fundar y motivar su negativa;
 
-Recibir, desde la comisión del delito, atención médica y psicológica de urgencia;
+III. Recibir, desde la comisión del delito, atención médica y psicológica de urgencia;
 
-Que se le repare el daño. En los casos en que sea procedente, el Ministerio Público estará obligado a solicitar la reparación del daño, sin menoscabo de que la víctima u ofendido lo pueda solicitar directamente, y el juzgador no podrá absolver al sentenciado de dicha reparación si ha emitido una sentencia condenatoria.
+IV. Que se le repare el daño. En los casos en que sea procedente, el Ministerio Público estará obligado a solicitar la reparación del daño, sin menoscabo de que la víctima u ofendido lo pueda solicitar directamente, y el juzgador no podrá absolver al sentenciado de dicha reparación si ha emitido una sentencia condenatoria.
 
 La ley fijará procedimientos ágiles para ejecutar las sentencias en materia de reparación del daño;
 
-Al resguardo de su identidad y otros datos personales en los siguientes casos: cuando sean menores de edad; cuando se trate de delitos de violación, trata de personas o secuestro; y cuando a juicio del juzgador sea necesario para su protección, salvaguardando en todo caso los derechos de la defensa.
+V. Al resguardo de su identidad y otros datos personales en los siguientes casos: cuando sean menores de edad; cuando se trate de delitos de violación, trata de personas o secuestro; y cuando a juicio del juzgador sea necesario para su protección, salvaguardando en todo caso los derechos de la defensa.
 
 El Ministerio Público deberá garantizar la protección de víctimas, ofendidos, testigos y en general todas (sic) los sujetos que intervengan en el proceso. Los jueces deberán vigilar el buen cumplimiento de esta obligación;
 
-Solicitar las medidas cautelares y providencias necesarias para la protección y restitución de sus derechos, y
+VI. Solicitar las medidas cautelares y providencias necesarias para la protección y restitución de sus derechos, y
 
-Impugnar ante autoridad judicial las omisiones del Ministerio Público en la investigación de los delitos, así como las resoluciones de reserva, no ejercicio, desistimiento de la acción penal o suspensión del procedimiento cuando no esté satisfecha la reparación del daño.
+VII. Impugnar ante autoridad judicial las omisiones del Ministerio Público en la investigación de los delitos, así como las resoluciones de reserva, no ejercicio, desistimiento de la acción penal o suspensión del procedimiento cuando no esté satisfecha la reparación del daño.
 
 ###### Artículo 20.
 
@@ -675,29 +675,29 @@ Se consideran habitantes del Estado todas las personas que se encuentren dentro 
 
 Son obligaciones de los habitantes del Estado:
 
-Cumplir con los preceptos de esta Constitución, los de las leyes, reglamentos y disposiciones que de ella emanen, y respetar a las autoridades;
+I. Cumplir con los preceptos de esta Constitución, los de las leyes, reglamentos y disposiciones que de ella emanen, y respetar a las autoridades;
 
-Contribuir a los gastos públicos del Estado y del Municipio en que residan, en la forma proporcional y equitativa que dispongan las leyes;
+II. Contribuir a los gastos públicos del Estado y del Municipio en que residan, en la forma proporcional y equitativa que dispongan las leyes;
 
 *REFORMADA, B.O. 20 DE MAYO DE 1985*
 
-Inscribir en el Registro Civil, los actos constitutivos o modificativos del estado civil;
+III. Inscribir en el Registro Civil, los actos constitutivos o modificativos del estado civil;
 
 *ADICIONADA, B.O. 20 DE DICIEMBRE DE 2012*
 
-Hacer que sus hijos o pupilos concurran a las escuelas públicas o privadas, para obtener la educación preescolar, primaria, secundaria y media superior y reciban la instrucción militar, en los términos que establezca la ley.
+IV. Hacer que sus hijos o pupilos concurran a las escuelas públicas o privadas, para obtener la educación preescolar, primaria, secundaria y media superior y reciban la instrucción militar, en los términos que establezca la ley.
 
 *REFORMADA, B.O. 20 DE MAYO DE 1985*
 
-Tener un modo honesto de vivir;
+V. Tener un modo honesto de vivir;
 
 *REFORMADA, B.O. 20 DE MAYO DE 1985*
 
-Dar auxilio a las autoridades en los casos de urgencia, y
+VI. Dar auxilio a las autoridades en los casos de urgencia, y
 
 *REFORMADA, B.O. 20 DE DICIEMBRE DE 2012*
 
-Si son Extranjeros, contribuir para los gastos públicos de la manera que dispongan las Leyes; obedecer y respetar las Instituciones, Leyes y Autoridades del Estado; sujetarse a los fallos y sentencias de los Tribunales; sin poder invocar o intentar otros recursos que los que se conceden a todos los mexicanos.
+VII. Si son Extranjeros, contribuir para los gastos públicos de la manera que dispongan las Leyes; obedecer y respetar las Instituciones, Leyes y Autoridades del Estado; sujetarse a los fallos y sentencias de los Tribunales; sin poder invocar o intentar otros recursos que los que se conceden a todos los mexicanos.
 
 #### Capítulo II · DE LOS SUDCALIFORNIANOS
 
@@ -705,21 +705,21 @@ Si son Extranjeros, contribuir para los gastos públicos de la manera que dispon
 
 Son sudcalifornianos:
 
-Los que nazcan en el territorio del Estado;
+I. Los que nazcan en el territorio del Estado;
 
-Los mexicanos hijos de padre y madre sudcalifornianos, cualquiera que sea el lugar de su nacimiento;
+II. Los mexicanos hijos de padre y madre sudcalifornianos, cualquiera que sea el lugar de su nacimiento;
 
-Los mexicanos que tengan domicilio establecido y una residencia efectiva de 3 años por lo menos, dentro del territorio del Estado y manifiesten su deseo de adquirir esta calidad; y
+III. Los mexicanos que tengan domicilio establecido y una residencia efectiva de 3 años por lo menos, dentro del territorio del Estado y manifiesten su deseo de adquirir esta calidad; y
 
-Los mexicanos que habiendo contraído matrimonio con sudcalifornianos, residan cuando menos un año en el Estado y manifiesten su deseo de adquirir esta calidad.
+IV. Los mexicanos que habiendo contraído matrimonio con sudcalifornianos, residan cuando menos un año en el Estado y manifiesten su deseo de adquirir esta calidad.
 
 ###### Artículo 24.
 
 La calidad de sudcaliforniano a que se refieren las fracciones III y IV del artículo anterior, se pierde por ausentarse de la entidad durante más de 2 años consecutivos, excepto cuando la causa sea:
 
-Por ausencia en el desempeño de cargos públicos o de elección popular; y
+I. Por ausencia en el desempeño de cargos públicos o de elección popular; y
 
-Por ausencia con motivo de la realización de estudios profesionales, científicos o artísticos, efectuados fuera de la entidad por el tiempo que lo requieran.
+II. Por ausencia con motivo de la realización de estudios profesionales, científicos o artísticos, efectuados fuera de la entidad por el tiempo que lo requieran.
 
 ###### Artículo 25.
 
@@ -745,69 +745,69 @@ Son derechos de las ciudadanas y ciudadanos sudcalifornianos:
 
 *REFORMADA, B.O. 14 DE FEBRERO DE 1997*
 
-Votar en las elecciones populares en los términos que señale la Ley;
+I. Votar en las elecciones populares en los términos que señale la Ley;
 
 *REFORMADA, B.O. 20 DE JULIO DE 2013*
 
-Poder ser votado para todo cargo de elección popular, teniendo las calidades que establezca la ley. El derecho de solicitar el registro de candidatos ante la autoridad electoral corresponde a los partidos políticos, así como a los ciudadanos que soliciten su registro de manera independiente y cumplan con los requisitos, condiciones y términos que determine la legislación;
+II. Poder ser votado para todo cargo de elección popular, teniendo las calidades que establezca la ley. El derecho de solicitar el registro de candidatos ante la autoridad electoral corresponde a los partidos políticos, así como a los ciudadanos que soliciten su registro de manera independiente y cumplan con los requisitos, condiciones y términos que determine la legislación;
 
 *REFORMADA, B.O. 14 DE FEBRERO DE 1997*
 
-Asociarse individual y libremente para tomar parte en forma pacífica en los asuntos políticos del Estado;
+III. Asociarse individual y libremente para tomar parte en forma pacífica en los asuntos políticos del Estado;
 
-Ejercer en toda clase de negocios el derecho de petición; y
+IV. Ejercer en toda clase de negocios el derecho de petición; y
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2012*
 
-Presentar Iniciativas ante el Congreso del Estado de acuerdo con los requisitos y procedimientos establecidos en la Ley de la materia y en la Ley Orgánica del Poder Legislativo del Estado de Baja California Sur;
+V. Presentar Iniciativas ante el Congreso del Estado de acuerdo con los requisitos y procedimientos establecidos en la Ley de la materia y en la Ley Orgánica del Poder Legislativo del Estado de Baja California Sur;
 
 *REFORMADA, B.O. 30 DE NOVIEMBRE DE 2023*
 
-Participar en las consultas ciudadanas plebiscitarias y de referéndum;
+VI. Participar en las consultas ciudadanas plebiscitarias y de referéndum;
 
 *REFORMADA [N. DE E. ADICIONADA CON SUS INCISOS], B.O. 30 DE NOVIEMBRE DE 2023*
 
-Participar en los procesos de revocación de mandato.
+VII. Participar en los procesos de revocación de mandato.
 
 En lo que se refiere a la revocación de mandato del Gobernador Constitucional del Estado, esta debe entenderse como el instrumento de participación solicitado por la ciudadanía para determinar la conclusión anticipada del desempeño del cargo a partir de la pérdida de confianza, y se llevará a cabo conforme a lo siguiente:
 
-Será convocado por el Instituto Estatal Electoral a petición de los ciudadanos y ciudadanas, en un número equivalente, al menos, al diez por ciento de los inscritos en la lista nominal de electores en la Entidad, siempre y cuando en la solicitud correspondan a por lo menos la mitad más uno de los Municipios del Estado y que representen, como mínimo, el diez por ciento de la lista nominal de electores de cada una (sic) de ellos;
+a) Será convocado por el Instituto Estatal Electoral a petición de los ciudadanos y ciudadanas, en un número equivalente, al menos, al diez por ciento de los inscritos en la lista nominal de electores en la Entidad, siempre y cuando en la solicitud correspondan a por lo menos la mitad más uno de los Municipios del Estado y que representen, como mínimo, el diez por ciento de la lista nominal de electores de cada una (sic) de ellos;
 
 El Instituto Estatal Electoral, dentro de los siguientes treinta días a que se reciba la solicitud, verificará el requisito establecido en el párrafo anterior y emitirá inmediatamente la convocatoria al proceso para la revocación de mandato;
 
-Se podrá solicitar en una sola ocasión y durante los tres meses posteriores a la conclusión del tercer año del periodo constitucional;
+b) Se podrá solicitar en una sola ocasión y durante los tres meses posteriores a la conclusión del tercer año del periodo constitucional;
 
 Los ciudadanos y ciudadanas podrán recabar firmas para la solicitud de revocación de mandato durante el mes previo a la fecha prevista en el párrafo anterior. El Instituto Estatal Electoral emitirá, a partir de esta fecha, los formatos y medios para la recopilación de firmas, así como los lineamientos para las actividades relacionadas;
 
-Se realizará mediante votación libre, directa y secreta de ciudadanos y ciudadanas inscritos en la lista nominal de la Entidad, el domingo siguiente a los noventa días posteriores a la convocatoria y en fecha no coincidente con las jornadas electorales locales o federales;
+c) Se realizará mediante votación libre, directa y secreta de ciudadanos y ciudadanas inscritos en la lista nominal de la Entidad, el domingo siguiente a los noventa días posteriores a la convocatoria y en fecha no coincidente con las jornadas electorales locales o federales;
 
-Para que el proceso de revocación de mandato sea válido deberá haber una participación de, por lo menos, el cuarenta por ciento de las personas inscritas en la lista nominal de electores de la Entidad. La revocación de mandato sólo procederá por mayoría absoluta:
+d) Para que el proceso de revocación de mandato sea válido deberá haber una participación de, por lo menos, el cuarenta por ciento de las personas inscritas en la lista nominal de electores de la Entidad. La revocación de mandato sólo procederá por mayoría absoluta:
 
-El Instituto Estatal Electoral tendrá a su cargo, en forma directa, la organización, desarrollo y cómputo de la votación. Emitirá los resultados de los procesos de revocación de mandato del titular del Poder Ejecutivo Estatal, los cuales podrán ser impugnados ante el Tribunal Estatal Electoral, en los términos de lo dispuesto en la fracción V del artículo 36, así como el artículo 36 BIS de la presente Constitución;
+e) El Instituto Estatal Electoral tendrá a su cargo, en forma directa, la organización, desarrollo y cómputo de la votación. Emitirá los resultados de los procesos de revocación de mandato del titular del Poder Ejecutivo Estatal, los cuales podrán ser impugnados ante el Tribunal Estatal Electoral, en los términos de lo dispuesto en la fracción V del artículo 36, así como el artículo 36 BIS de la presente Constitución;
 
-El Tribunal Estatal Electoral realizará el cómputo final del proceso de revocación de mandato, una vez resueltas las impugnaciones que se hubieren interpuesto. En su caso, emitirá la declaratoria de revocación y se estará a lo dispuesto en el artículo 72 de esta Constitución, en relación a las faltas absolutas del Gobernador Constitucional del Estado;
+f) El Tribunal Estatal Electoral realizará el cómputo final del proceso de revocación de mandato, una vez resueltas las impugnaciones que se hubieren interpuesto. En su caso, emitirá la declaratoria de revocación y se estará a lo dispuesto en el artículo 72 de esta Constitución, en relación a las faltas absolutas del Gobernador Constitucional del Estado;
 
-Queda prohibido el uso de recursos públicos para la recolección de firmas, así como con fines de promoción y propaganda relacionados con los procesos de revocación de mandato;
+g) Queda prohibido el uso de recursos públicos para la recolección de firmas, así como con fines de promoción y propaganda relacionados con los procesos de revocación de mandato;
 
-El Instituto Estatal Electoral promoverá la participación ciudadana y serán (sic) la única instancia a cargo de la difusión de los mismos. La promoción será objetiva, imparcial y con fines informativos;
+h) El Instituto Estatal Electoral promoverá la participación ciudadana y serán (sic) la única instancia a cargo de la difusión de los mismos. La promoción será objetiva, imparcial y con fines informativos;
 
-Ninguna otra persona física o moral, sea a título propio o por cuenta de terceros, podrá contratar propaganda en radio y televisión dirigida a influir en la opinión de los ciudadanos y ciudadanas;
+i) Ninguna otra persona física o moral, sea a título propio o por cuenta de terceros, podrá contratar propaganda en radio y televisión dirigida a influir en la opinión de los ciudadanos y ciudadanas;
 
-Durante el tiempo que comprende el proceso de revocación de mandato, desde la convocatoria y hasta la conclusión de la jornada, deberá suspenderse la difusión en los medios de comunicación de toda propaganda gubernamental de cualquier orden de gobierno, y
+j) Durante el tiempo que comprende el proceso de revocación de mandato, desde la convocatoria y hasta la conclusión de la jornada, deberá suspenderse la difusión en los medios de comunicación de toda propaganda gubernamental de cualquier orden de gobierno, y
 
-Los poderes públicos, los órganos autónomos, las dependencias y entidades de la administración pública y cualquier otro ente de los tres órdenes de gobierno, sólo podrán difundir las campañas de información relativas a los servicios educativos y de salud o las necesarias para la protección civil.
-
-*ADICIONADA, B.O. 8 DE SEPTIEMBRE DE 2026*
-
-La protección de los elementos que constituyan su identidad, tradiciones y costumbres, dentro del marco que respeté el pacto federal y la soberanía del Estado; y
+k) Los poderes públicos, los órganos autónomos, las dependencias y entidades de la administración pública y cualquier otro ente de los tres órdenes de gobierno, sólo podrán difundir las campañas de información relativas a los servicios educativos y de salud o las necesarias para la protección civil.
 
 *ADICIONADA, B.O. 8 DE SEPTIEMBRE DE 2026*
 
-La Preservación de la cultura ranchera, de costas, agrícola, minera, china sudcaliforniana que proviene de sus comunidades originarias.
+VIII. La protección de los elementos que constituyan su identidad, tradiciones y costumbres, dentro del marco que respeté el pacto federal y la soberanía del Estado; y
+
+*ADICIONADA, B.O. 8 DE SEPTIEMBRE DE 2026*
+
+IX. La Preservación de la cultura ranchera, de costas, agrícola, minera, china sudcaliforniana que proviene de sus comunidades originarias.
 
 *ADICIONADA [N. DE E. REUBICADA], B.O. 30 DE NOVIEMBRE DE 2023*
 
-Las demás que le confieran esta Constitución y las Leyes que de ella emanan.
+X. Las demás que le confieran esta Constitución y las Leyes que de ella emanan.
 
 ###### Artículo 29.
 
@@ -815,23 +815,23 @@ Las demás que le confieran esta Constitución y las Leyes que de ella emanan.
 
 Son deberes de las ciudadanas y ciudadanos sudcalifornianos:
 
-Inscribirse en el catastro de la municipalidad, manifestando sus propiedades, industria, profesión u ocupación;
+I. Inscribirse en el catastro de la municipalidad, manifestando sus propiedades, industria, profesión u ocupación;
 
-Inscribirse en los padrones electorales, en los términos que determinen las leyes;
+II. Inscribirse en los padrones electorales, en los términos que determinen las leyes;
 
-Alistarse en la Guardia Nacional;
+III. Alistarse en la Guardia Nacional;
 
 *REFORMADA, B.O. 30 DE NOVIEMBRE DE 2023*
 
-Votar en las elecciones, consultas ciudadanas plebiscitarias, de referéndum y los procesos de revocación de mandato; en los términos que señale la Ley;
+IV. Votar en las elecciones, consultas ciudadanas plebiscitarias, de referéndum y los procesos de revocación de mandato; en los términos que señale la Ley;
 
-Ejercer los cargos de elección popular para los que fuere electo; y
+V. Ejercer los cargos de elección popular para los que fuere electo; y
 
-Desempeñar las funciones electorales, censales, las de jurado y las de concejo del municipio en que resida.
+VI. Desempeñar las funciones electorales, censales, las de jurado y las de concejo del municipio en que resida.
 
 *ADICIONADA, B.O. 8 DE SEPTIEMBRE DE 2026*
 
-Participar en acciones de impulso y preservación de su identidad regional, constituido por sus tradiciones, gastronomía, artesanías y de su patrimonio ecológico, cultural y artístico.
+VII. Participar en acciones de impulso y preservación de su identidad regional, constituido por sus tradiciones, gastronomía, artesanías y de su patrimonio ecológico, cultural y artístico.
 
 ###### Artículo 30.
 
@@ -843,15 +843,15 @@ Los sudcalifornianos serán preferidos para toda clase de concesiones y para tod
 
 Los derechos o prerrogativas de las ciudadanas y los ciudadanos Sudcalifornianos se suspenden:
 
-Por incumplimiento de las obligaciones a las que se refiere el Artículo 29. Dicha suspensión durará un año, y se impondrá sin menoscabo de las demás sanciones que correspondan;
+I. Por incumplimiento de las obligaciones a las que se refiere el Artículo 29. Dicha suspensión durará un año, y se impondrá sin menoscabo de las demás sanciones que correspondan;
 
-Por estar prófugo de la justicia, desde que se dicte la orden de aprehensión hasta que prescriba la acción penal;
+II. Por estar prófugo de la justicia, desde que se dicte la orden de aprehensión hasta que prescriba la acción penal;
 
-Por sentencia ejecutoria que imponga como pena esa suspensión;
+III. Por sentencia ejecutoria que imponga como pena esa suspensión;
 
-Por tener sentencia firme por la comisión intencional de delitos contra la vida y la integridad corporal; contra la libertad y seguridad sexuales, el normal desarrollo psicosexual, por violencia familiar, violencia familiar equiparada o doméstica, violación a la intimidad sexual; por violación política contra las mujeres en razón de género, en cualquiera de sus modalidades y tipos o violencia institucional e incumplimiento de la obligación alimentaria, y
+IV. Por tener sentencia firme por la comisión intencional de delitos contra la vida y la integridad corporal; contra la libertad y seguridad sexuales, el normal desarrollo psicosexual, por violencia familiar, violencia familiar equiparada o doméstica, violación a la intimidad sexual; por violación política contra las mujeres en razón de género, en cualquiera de sus modalidades y tipos o violencia institucional e incumplimiento de la obligación alimentaria, y
 
-Ser declarada como persona deudora alimentaria morosa.
+V. Ser declarada como persona deudora alimentaria morosa.
 
 Las personas que se ubiquen en alguno o algunos de los supuestos previstos en las fracciones II, III, IV y V del presente artículo no podrán ser registradas como candidatas o candidatos a cualquier cargo de elección popular, ni podrán ser designadas, electas o nombradas para desempeñar cualquier empleo, cargo o comisión en el servicio público.
 
@@ -861,11 +861,11 @@ Las personas que se ubiquen en alguno o algunos de los supuestos previstos en la
 
 Las prerrogativas de las ciudadanas y ciudadanos se recobran:
 
-Por haber cesado la causa que originó la suspensión;
+I. Por haber cesado la causa que originó la suspensión;
 
-Por rehabilitación; y
+II. Por rehabilitación; y
 
-Por haber transcurrido el término de la suspensión.
+III. Por haber transcurrido el término de la suspensión.
 
 ###### Artículo 33.
 
@@ -877,9 +877,9 @@ La calidad de ciudadano sudcaliforniano se pierde por sentencia ejecutoria que i
 
 El territorio del Estado de Baja California Sur comprende:
 
-Por el norte el paralelo 28; por el oriente, el Golfo de California; por el sur y el poniente, el Océano Pacífico;
+I. Por el norte el paralelo 28; por el oriente, el Golfo de California; por el sur y el poniente, el Océano Pacífico;
 
-Quedan comprendidas bajo la jurisdicción del Estado las Islas que a continuación se mencionan:
+II. Quedan comprendidas bajo la jurisdicción del Estado las Islas que a continuación se mencionan:
 
 Natividad, San Roque, Asunción, Magdalena, Margarita y Creciente, situadas en el Océano Pacífico; Cerralvo, Santa Catalina o Catalana, San Juan Nepomuceno, Espíritu Santo, San José de Sta. Cruz, del Carmen, Coronados, San Marcos y Tortugas, situadas en el Golfo de California y, además, las islas, islotes y cayos adyacentes localizados entre los paralelos 28° y 22° 30' norte.
 
@@ -897,7 +897,7 @@ La ciudad de La Paz es la Capital del Estado y la Sede Oficial de los Poderes de
 
 La soberanía del Estado reside esencial y originalmente en el pueblo Sudcaliforniano, quien lo ejerce por medio de los poderes constituidos en los términos de esta Ley fundamental. La renovación de los Poderes Legislativo y Ejecutivo, así como de los Ayuntamientos, se realizará mediante elecciones libres, auténticas y periódicas, conforme a las siguientes bases:
 
-Los partidos políticos son entidades de interés público, la Ley determinará las normas y requisitos para su registro legal y formas específicas de su intervención en el proceso electoral, así como los derechos, obligaciones y prerrogativas que les corresponden. Los partidos políticos nacionales tendrán derecho a participar en las elecciones estatales y municipales.
+I. Los partidos políticos son entidades de interés público, la Ley determinará las normas y requisitos para su registro legal y formas específicas de su intervención en el proceso electoral, así como los derechos, obligaciones y prerrogativas que les corresponden. Los partidos políticos nacionales tendrán derecho a participar en las elecciones estatales y municipales.
 
 Los partidos políticos tienen como fin promover la participación del pueblo sudcaliforniano en la vida democrática, contribuir en la integración de la representación del Estado, y como organizaciones de ciudadanos, hacer posible el acceso de éstos al ejercicio del poder público en las esferas estatal y municipal, de acuerdo a los programas, principios e ideas que postulan, mediante el sufragio universal, libre, secreto y directo; así como las reglas para garantizar la paridad de géneros, en candidaturas a Diputados por los Principios de Mayoría Relativa, Representación Proporcional y Planillas de Ayuntamientos; sólo los ciudadanos podrán formar partidos políticos y afiliarse libre e individualmente a ellos, por tanto quedan prohibidas la intervención de organizaciones gremiales o con objeto social diferente en la creación de partidos y cualquier forma de afiliación corporativa.
 
@@ -907,7 +907,7 @@ Las autoridades electorales solamente podrán intervenir en los asuntos internos
 
 Un partido político estatal perderá su registro por no haber obtenido al menos, el tres por ciento del total de la votación valida emitida en cualquiera de las elecciones que se celebren para Gobernador del Estado o Diputados de Mayoría Relativa.
 
-La ley garantizará que en los procesos electorales estatales y municipales los partidos políticos cuenten de manera equitativa con elementos para llevar a cabo sus actividades y señalará las reglas a que se sujetará el financiamiento de los propios partidos y sus campañas electorales, debiendo garantizar que los recursos públicos prevalezcan sobre los de origen privado.
+II. La ley garantizará que en los procesos electorales estatales y municipales los partidos políticos cuenten de manera equitativa con elementos para llevar a cabo sus actividades y señalará las reglas a que se sujetará el financiamiento de los propios partidos y sus campañas electorales, debiendo garantizar que los recursos públicos prevalezcan sobre los de origen privado.
 
 Los partidos políticos y los candidatos en ningún momento podrán contratar o adquirir, por sí o por terceras personas, tiempos en cualquier modalidad de radio y televisión.
 
@@ -923,7 +923,7 @@ En la propaganda política o electoral que difundan los partidos y candidatos de
 
 Durante el tiempo que comprendan las campañas electorales locales y hasta la conclusión de la respectiva jornada comicial, deberá suspenderse la difusión en los medios de comunicación social de toda propaganda gubernamental, tanto de los poderes estatales, como de los municipios, y cualquier otro ente público. Las únicas excepciones a lo anterior serán las campañas de información de las autoridades electorales, las relativas a servicios educativos y de salud, o las necesarias para la protección civil en casos de emergencia.
 
-El financiamiento público para los partidos políticos que mantengan su registro después de cada elección, se compondrá de las ministraciones destinadas al sostenimiento de sus actividades ordinarias permanentes, las tendientes a la obtención del voto durante los procesos electorales y las de carácter específico, mismas que se otorgarán de acuerdo con las disponibilidades presupuestales y conforme a lo prescrito en la Ley General de Partidos Políticos.
+III. El financiamiento público para los partidos políticos que mantengan su registro después de cada elección, se compondrá de las ministraciones destinadas al sostenimiento de sus actividades ordinarias permanentes, las tendientes a la obtención del voto durante los procesos electorales y las de carácter específico, mismas que se otorgarán de acuerdo con las disponibilidades presupuestales y conforme a lo prescrito en la Ley General de Partidos Políticos.
 
 La Ley fijará los criterios para determinar los límites a las erogaciones de los partidos políticos en los procesos internos de selección de candidatos y campañas electorales. Asimismo establecerá los montos máximos que tendrán las aportaciones de sus militantes y simpatizantes; ordenará los procedimientos para el control, fiscalización oportuna y vigilancia, durante la campaña, del origen y uso de todos los recursos con que cuenten; asimismo, dispondrá las sanciones que deban imponerse por el incumplimiento de estas disposiciones.
 
@@ -931,7 +931,7 @@ La ley fijara las causales de nulidad de las elecciones de gobernador, diputados
 
 Sin perjuicio de lo establecido en el inciso B) del párrafo segundo del Apartado C, de la fracción V del artículo 41 de la Constitución General y con fundamento en el último párrafo del apartado B de la fracción V del artículo 41 del mismo ordenamiento, el Instituto Estatal Electoral, podrá llevar a cabo la fiscalización de las finanzas de los partidos políticos y de las campañas de los candidatos, conforme a la delegación respectiva que en su caso haga el Instituto Nacional Electoral, en los términos establecidos en la Ley General de Instituciones y Procedimientos Electorales.
 
-La organización de los procesos electorales es una función que corresponde realizar al poder público, a través de un Organismo Público Local en Materia Electoral que se denominará Instituto Estatal Electoral, profesional en su desempeño, autónomo en su funcionamiento e independiente en sus decisiones, dotado de personalidad jurídica y patrimonio propio, depositario de la autoridad electoral en la entidad, responsable del ejercicio de la función estatal de organizar las elecciones, en los términos de la Ley de la materia, así como responsable de los procedimientos de referéndum y el plebiscito. En el ejercicio de sus actividades, el Instituto se regirá por los principios de certeza, legalidad, independencia, imparcialidad, máxima publicidad y objetividad.
+IV. La organización de los procesos electorales es una función que corresponde realizar al poder público, a través de un Organismo Público Local en Materia Electoral que se denominará Instituto Estatal Electoral, profesional en su desempeño, autónomo en su funcionamiento e independiente en sus decisiones, dotado de personalidad jurídica y patrimonio propio, depositario de la autoridad electoral en la entidad, responsable del ejercicio de la función estatal de organizar las elecciones, en los términos de la Ley de la materia, así como responsable de los procedimientos de referéndum y el plebiscito. En el ejercicio de sus actividades, el Instituto se regirá por los principios de certeza, legalidad, independencia, imparcialidad, máxima publicidad y objetividad.
 
 *REFORMADO, B.O. 14 DE DICIEMBRE DE 2021*
 
@@ -943,29 +943,29 @@ El Instituto Estatal Electoral tendrá a su cargo las facultades, atribuciones y
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], B.O. 30 DE NOVIEMBRE DE 2023*
 
-Para garantizar los principios de constitucionalidad y legalidad de los actos y resoluciones electorales, incluidos los procesos de revocación de Mandato, se establecerá un sistema de medios de impugnación en los términos que señalen esta Constitución y la Ley correspondiente. Dicho sistema dará definitividad a las distintas etapas de los procesos electorales.
+V. Para garantizar los principios de constitucionalidad y legalidad de los actos y resoluciones electorales, incluidos los procesos de revocación de Mandato, se establecerá un sistema de medios de impugnación en los términos que señalen esta Constitución y la Ley correspondiente. Dicho sistema dará definitividad a las distintas etapas de los procesos electorales.
 
 En materia electoral, la interposición de los medios de impugnaciones constitucionales o legales no producirá efectos suspensivos sobre la resolución del acto impugnado;
 
 La ley establecerá el sistema de nulidades de las elecciones por violaciones graves, dolosas y determinantes en los siguientes casos:
 
-Se exceda el gasto de campaña en un cinco por ciento del monto total autorizado;
+a) Se exceda el gasto de campaña en un cinco por ciento del monto total autorizado;
 
-Se compre o adquiera cobertura informativa o tiempos en radio y televisión, fuera de los supuestos previstos en la ley; y
+b) Se compre o adquiera cobertura informativa o tiempos en radio y televisión, fuera de los supuestos previstos en la ley; y
 
-Se reciban o utilicen recursos de procedencia ilícita o recursos públicos en las campañas.
+c) Se reciban o utilicen recursos de procedencia ilícita o recursos públicos en las campañas.
 
 Dichas violaciones deberán acreditarse de manera objetiva y material. Se presumirá que las violaciones son determinantes cuando la diferencia entre la votación obtenida entre el primero y el segundo lugar sea menor al cinco por ciento.
 
 En caso de nulidad de la elección, se convocará a una elección extraordinaria, en la que no podrá participar la persona sancionada.
 
-La ley correspondiente tipificará los delitos y determinará las faltas en materia electoral, así como las sanciones que por ellos deban imponerse;
+VI. La ley correspondiente tipificará los delitos y determinará las faltas en materia electoral, así como las sanciones que por ellos deban imponerse;
 
-La ley de la materia señalará las reglas a las que se sujetarán las candidaturas independientes a cargos de elección popular;
+VII. La ley de la materia señalará las reglas a las que se sujetarán las candidaturas independientes a cargos de elección popular;
 
-La Procuraduría General de Justicia del Estado, contará con una Agencia del Ministerio Público Especializada en delitos electorales; y
+VIII. La Procuraduría General de Justicia del Estado, contará con una Agencia del Ministerio Público Especializada en delitos electorales; y
 
-La Ley de la materia señalará las reglas a las que se sujetarán las candidaturas comunes.
+IX. La Ley de la materia señalará las reglas a las que se sujetarán las candidaturas comunes.
 
 ###### Artículo 36 BIS.
 
@@ -1051,19 +1051,19 @@ El Congreso del Estado de Baja California Sur se integrará con dieciséis diput
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], B.O. 14 DE DICIEMBRE DE 2021*
 
-La asignación de diputadas y diputados por el principio de representación proporcional se hará de acuerdo con el procedimiento que se establezca en la Ley, y se sujetará a las siguientes bases:
+I. La asignación de diputadas y diputados por el principio de representación proporcional se hará de acuerdo con el procedimiento que se establezca en la Ley, y se sujetará a las siguientes bases:
 
 *REFORMADO, B.O. 27 DE JUNIO DE 2014*
 
-\- Se constituirá una sola circunscripción plurinominal que comprenderá todo el Estado;
+a). - Se constituirá una sola circunscripción plurinominal que comprenderá todo el Estado;
 
 *REFORMADO, B.O. 14 DE DICIEMBRE DE 2021*
 
-\- Los partidos políticos tendrán derecho a que se les asignen diputadas y diputados por el principio de representación proporcional, siempre y cuando hayan registrado candidatos, por lo menos, en ocho distritos electorales uninominales; y
+b). - Los partidos políticos tendrán derecho a que se les asignen diputadas y diputados por el principio de representación proporcional, siempre y cuando hayan registrado candidatos, por lo menos, en ocho distritos electorales uninominales; y
 
 *REFORMADO, B.O. 14 DE DICIEMBRE DE 2021*
 
-\- Para que un partido político tenga derecho a que le sean asignados diputadas y diputados de representación proporcional, deberá alcanzar por lo menos el tres por ciento del total de la votación valida emitida para diputadas y diputados de Mayoría Relativa, en los términos que establezca la ley.
+c). - Para que un partido político tenga derecho a que le sean asignados diputadas y diputados de representación proporcional, deberá alcanzar por lo menos el tres por ciento del total de la votación valida emitida para diputadas y diputados de Mayoría Relativa, en los términos que establezca la ley.
 
 *REFORMADO, B.O. 27 DE JUNIO DE 2014*
 
@@ -1071,11 +1071,11 @@ La asignación se hará independientemente de los triunfos de mayoría que hubie
 
 *REFORMADA, B.O. 27 DE JUNIO DE 2014*
 
-El Consejo General del Instituto Estatal Electoral asignará las diputaciones por el principio de Representación Proporcional a los partidos políticos con derecho a ello, en los términos de las fórmulas y reglas establecidas en esta Constitución y en la Ley de la Materia.
+II. El Consejo General del Instituto Estatal Electoral asignará las diputaciones por el principio de Representación Proporcional a los partidos políticos con derecho a ello, en los términos de las fórmulas y reglas establecidas en esta Constitución y en la Ley de la Materia.
 
 *REFORMADA, B.O. 14 DE DICIEMBRE DE 2021*
 
-En ningún caso, un partido político podrá contar con un número de diputadas y diputados por ambos principios que representen un porcentaje del total de la Legislatura que exceda en ocho puntos a su porcentaje de votación estatal valida emitida. Esta base no se aplicará al partido político que, por sus triunfos en distritos uninominales, obtenga un porcentaje de curules del total de la Legislatura, superior a la suma del porcentaje de su votación estatal valida emitida más el ocho por ciento; asimismo, en la integración de la legislatura, el porcentaje de representación de un partido político no podrá ser menor al porcentaje de votación que hubiere recibido menos ocho puntos porcentuales.
+III. En ningún caso, un partido político podrá contar con un número de diputadas y diputados por ambos principios que representen un porcentaje del total de la Legislatura que exceda en ocho puntos a su porcentaje de votación estatal valida emitida. Esta base no se aplicará al partido político que, por sus triunfos en distritos uninominales, obtenga un porcentaje de curules del total de la Legislatura, superior a la suma del porcentaje de su votación estatal valida emitida más el ocho por ciento; asimismo, en la integración de la legislatura, el porcentaje de representación de un partido político no podrá ser menor al porcentaje de votación que hubiere recibido menos ocho puntos porcentuales.
 
 *REFORMADO, B.O. 14 DE DICIEMBRE DE 2021*
 
@@ -1111,15 +1111,15 @@ Para ser Diputada o Diputado al Congreso del Estado se requiere:
 
 *REFORMADA, B.O. 14 DE DICIEMBRE DE 2021*
 
-Ser Sudcaliforniano y ciudadana o ciudadano del Estado en ejercicio de sus derechos;
+I. Ser Sudcaliforniano y ciudadana o ciudadano del Estado en ejercicio de sus derechos;
 
 *REFORMADA, B.O. 14 DE JUNIO DE 1999*
 
-Tener 18 años cumplidos al día de la elección.
+II. Tener 18 años cumplidos al día de la elección.
 
 *REFORMADA, B.O. 27 DE JUNIO DE 2014*
 
-Estar en pleno goce de sus derechos y tener residencia efectiva no menor de un año anterior al día de la elección, en el distrito por el que se pretende postular o tres años en el Estado.
+III. Estar en pleno goce de sus derechos y tener residencia efectiva no menor de un año anterior al día de la elección, en el distrito por el que se pretende postular o tres años en el Estado.
 
 ###### Artículo 45.
 
@@ -1127,27 +1127,27 @@ Estar en pleno goce de sus derechos y tener residencia efectiva no menor de un a
 
 No podrá ser Diputada o Diputado:
 
-El Gobernador en ejercicio, aun cuando se separe definitivamente de su puesto, cualesquiera que sea su calidad, el origen y la forma de su designación;
+I. El Gobernador en ejercicio, aun cuando se separe definitivamente de su puesto, cualesquiera que sea su calidad, el origen y la forma de su designación;
 
 *REFORMADA, B.O. 10 DE SEPTIEMBRE DE 2025*
 
-Las personas Titulares de las Secretarías y subsecretarías de Despacho del Poder Ejecutivo, de la Procuraduría General de Justicia, la Fiscalía Especializada en materia de Combate a la Corrupción, las personas Magistradas del Tribunal Superior de Justicia, las personas Magistradas del Tribunal de Justicia Administrativa, las personas integrantes del Tribunal de disciplina judicial y del órgano de administración judicial, las personas Jueces y cualquier otra persona que desempeñe cargo público estatal, a menos que se separe definitivamente de su cargo sesenta días naturales antes del día de la elección.
+II. Las personas Titulares de las Secretarías y subsecretarías de Despacho del Poder Ejecutivo, de la Procuraduría General de Justicia, la Fiscalía Especializada en materia de Combate a la Corrupción, las personas Magistradas del Tribunal Superior de Justicia, las personas Magistradas del Tribunal de Justicia Administrativa, las personas integrantes del Tribunal de disciplina judicial y del órgano de administración judicial, las personas Jueces y cualquier otra persona que desempeñe cargo público estatal, a menos que se separe definitivamente de su cargo sesenta días naturales antes del día de la elección.
 
-(DEROGADA, B.O. 27 DE JUNIO DE 2014)
+III. (DEROGADA, B.O. 27 DE JUNIO DE 2014)
 
-(DEROGADA, B.O. 27 DE JUNIO DE 2014)
-
-*REFORMADA, B.O. 10 DE SEPTIEMBRE DE 2025*
-
-Las personas militares en servicio activo y los ciudadanos que tengan mando en los cuerpos de seguridad pública en el distrito electoral respectivo, si no se separan de sus cargos sesenta días anteriores a la elección.
+IV. (DEROGADA, B.O. 27 DE JUNIO DE 2014)
 
 *REFORMADA, B.O. 10 DE SEPTIEMBRE DE 2025*
 
-Las personas ministros de algún culto religioso, a menos que se separen formal, material y definitivamente de su ministerio, cuando menos cinco años antes del día de la elección y
+V. Las personas militares en servicio activo y los ciudadanos que tengan mando en los cuerpos de seguridad pública en el distrito electoral respectivo, si no se separan de sus cargos sesenta días anteriores a la elección.
+
+*REFORMADA, B.O. 10 DE SEPTIEMBRE DE 2025*
+
+VI. Las personas ministros de algún culto religioso, a menos que se separen formal, material y definitivamente de su ministerio, cuando menos cinco años antes del día de la elección y
 
 *ADICIONADA, B.O. 10 DE SEPTIEMBRE DE 2025*
 
-La persona que tenga o haya tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio o concubinato o relación de pareja, o de parentesco por consanguinidad o civil en línea recta sin limitación de grado y en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que está ejerciendo la titularidad de la diputación.
+VII. La persona que tenga o haya tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio o concubinato o relación de pareja, o de parentesco por consanguinidad o civil en línea recta sin limitación de grado y en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que está ejerciendo la titularidad de la diputación.
 
 ###### Artículo 46.
 
@@ -1175,13 +1175,13 @@ Las diputadas y diputados en ejercicio no podrán desempeñar ninguna otra comis
 
 Son obligaciones de las Diputadas y Diputados:
 
-Asistir regularmente a las sesiones;
+I. Asistir regularmente a las sesiones;
 
-Desempeñar las comisiones que les sean conferidas;
+II. Desempeñar las comisiones que les sean conferidas;
 
-Visitar los distritos en los que fueren electos e informar a los habitantes de sus labores legislativas; y
+III. Visitar los distritos en los que fueren electos e informar a los habitantes de sus labores legislativas; y
 
-Al reanudarse el período de sesiones ordinarias, presentarán al Congreso del Estado un informe de sus actividades desarrolladas dentro y fuera de sus distritos correspondientes.
+IV. Al reanudarse el período de sesiones ordinarias, presentarán al Congreso del Estado un informe de sus actividades desarrolladas dentro y fuera de sus distritos correspondientes.
 
 ##### Sección III · DE LAS SESIONES
 
@@ -1257,27 +1257,27 @@ La facultad de iniciar leyes, decretos, reformas y adiciones, compete a:
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2012*
 
-El Gobernador del Estado.
+I. El Gobernador del Estado.
 
 *REFORMADA, B.O. 14 DE DICIEMBRE DE 2021*
 
-Las Diputadas y Diputados al Congreso del Estado.
+II. Las Diputadas y Diputados al Congreso del Estado.
 
 *REFORMADA, B.O. 10 DE MAYO DE 2003*
 
-Los Ayuntamientos
+III. Los Ayuntamientos
 
 *REFORMADA, B.O. 10 DE MAYO DE 2003*
 
-El Tribunal Superior de Justicia
+IV. El Tribunal Superior de Justicia
 
 *REFORMADA, B.O. 14 DE DICIEMBRE DE 2021*
 
-Las ciudadanas y ciudadanos del Estado registrados en la lista nominal de electores, mediante escrito presentado en los términos y con las formalidades que exijan las leyes respectivas.
+V. Las ciudadanas y ciudadanos del Estado registrados en la lista nominal de electores, mediante escrito presentado en los términos y con las formalidades que exijan las leyes respectivas.
 
 *REFORMADA, B.O. 15 DE AGOSTO DE 2018*
 
-Al inicio de cada periodo ordinario de sesiones, el Gobernador del Estado tiene derecho de presentar dos iniciativas para trámite preferente, o bien señalar con tal carácter hasta dos que se hubieren presentado en periodos anteriores y se encuentren pendientes de dictamen. De igual forma, cada una de las fracciones parlamentarias del Congreso del Estado, podrá presentar una iniciativa para trámite preferente, o bien, señalar con tal carácter una de las que se hubieren presentado en periodos anteriores y que se encuentre pendiente de dictamen. Lo anterior en los términos que prescriba la legislación de la materia.
+VI. Al inicio de cada periodo ordinario de sesiones, el Gobernador del Estado tiene derecho de presentar dos iniciativas para trámite preferente, o bien señalar con tal carácter hasta dos que se hubieren presentado en periodos anteriores y se encuentren pendientes de dictamen. De igual forma, cada una de las fracciones parlamentarias del Congreso del Estado, podrá presentar una iniciativa para trámite preferente, o bien, señalar con tal carácter una de las que se hubieren presentado en periodos anteriores y que se encuentre pendiente de dictamen. Lo anterior en los términos que prescriba la legislación de la materia.
 
 *REFORMADO, B.O. 30 DE NOVIEMBRE DE 2018*
 
@@ -1305,15 +1305,15 @@ Se considera aprobado todo proyecto de Ley o Decreto que no sea devuelto por el 
 
 La facultad de veto del Gobernador del Estado, se sujetará a las siguientes reglas:
 
-Deberá expresarse si el veto es parcial o total.
+I. Deberá expresarse si el veto es parcial o total.
 
-Una vez devuelto el Proyecto de Ley o Decreto por el Gobernador al Congreso del Estado con las observaciones respectivas, se procederá en términos de Ley a su discusión y votación.
+II. Una vez devuelto el Proyecto de Ley o Decreto por el Gobernador al Congreso del Estado con las observaciones respectivas, se procederá en términos de Ley a su discusión y votación.
 
-Si las observaciones son escuchadas al menos por las dos terceras partes de los miembros del Congreso, el Proyecto de Ley o Decreto se remitirá de nueva cuenta al Gobernador del Estado para su promulgación y publicación;
+III. Si las observaciones son escuchadas al menos por las dos terceras partes de los miembros del Congreso, el Proyecto de Ley o Decreto se remitirá de nueva cuenta al Gobernador del Estado para su promulgación y publicación;
 
-Si las observaciones con veto parcial son aprobadas al menos por las dos terceras partes de los miembros del Congreso, se incorporarán en el proyecto de Ley o Decreto y se remitirá de nueva cuenta al Gobernador del Estado para su promulgación y publicación; y
+IV. Si las observaciones con veto parcial son aprobadas al menos por las dos terceras partes de los miembros del Congreso, se incorporarán en el proyecto de Ley o Decreto y se remitirá de nueva cuenta al Gobernador del Estado para su promulgación y publicación; y
 
-Si las observaciones con veto total son aprobadas al menos por las dos terceras partes de los miembros del Congreso, el Proyecto de Ley o Decreto quedará sin efecto, debiendo publicarse esta decisión en el Boletín Oficial del Gobierno del Estado.
+V. Si las observaciones con veto total son aprobadas al menos por las dos terceras partes de los miembros del Congreso, el Proyecto de Ley o Decreto quedará sin efecto, debiendo publicarse esta decisión en el Boletín Oficial del Gobierno del Estado.
 
 ###### Artículo 61.
 
@@ -1351,89 +1351,89 @@ La ley establecerá el procedimiento a que se sujetará la organización de refe
 
 Son facultades del Congreso del Estado:
 
-Legislar en todo lo relativo al Gobierno del Estado;
+I. Legislar en todo lo relativo al Gobierno del Estado;
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2012*
 
-Expedir Leyes, así como ejercer las facultades que le otorga la Constitución General de la República.
+II. Expedir Leyes, así como ejercer las facultades que le otorga la Constitución General de la República.
 
-Iniciar leyes y decretos ante el Congreso de la Unión;
+III. Iniciar leyes y decretos ante el Congreso de la Unión;
 
 *REFORMADA, B.O. 28 DE FEBRERO DE 2017*
 
-Expedir la Ley que organice su estructura y su funcionamiento interno, la cual no necesitará ser promulgada por el Gobernador del Estado para tener vigencia, la Ley de Fiscalización y Rendición de Cuentas del Estado de Baja California Sur, así como para expedir la ley que establezca las bases de coordinación del Sistema Anticorrupción del Estado de Baja California Sur, a que se refiere el artículo 160 Bis de esta Constitución, así como las facultades y funciones de los diversos órganos que integren el Sistema Anticorrupción del Estado de Baja California Sur;
+IV. Expedir la Ley que organice su estructura y su funcionamiento interno, la cual no necesitará ser promulgada por el Gobernador del Estado para tener vigencia, la Ley de Fiscalización y Rendición de Cuentas del Estado de Baja California Sur, así como para expedir la ley que establezca las bases de coordinación del Sistema Anticorrupción del Estado de Baja California Sur, a que se refiere el artículo 160 Bis de esta Constitución, así como las facultades y funciones de los diversos órganos que integren el Sistema Anticorrupción del Estado de Baja California Sur;
 
 *ADICIONADA, B.O. 15 DE AGOSTO DE 2018*
 
-Aprobar e implementar el Plan de Desarrollo Legislativo, que regirá durante cada legislatura, de conformidad con lo dispuesto en la ley de la materia.
+IV Bis. Aprobar e implementar el Plan de Desarrollo Legislativo, que regirá durante cada legislatura, de conformidad con lo dispuesto en la ley de la materia.
 
 *REFORMADA, B.O. 18 DE JUNIO DE 1998*
 
-Expedir el Bando Solemne para dar a conocer en todo el Estado la Declaración de Gobernador del Estado electo, que hubiere emitido el Instituto Estatal Electoral;
+V. Expedir el Bando Solemne para dar a conocer en todo el Estado la Declaración de Gobernador del Estado electo, que hubiere emitido el Instituto Estatal Electoral;
 
 *ADICIONADA [N. DE E. REFORMADA], B.O. 31 DE DICIEMBRE DE 2004*
 
-Legislar en materia de Coordinación Fiscal entre el Estado y los Municipios.
+VI. Legislar en materia de Coordinación Fiscal entre el Estado y los Municipios.
 
 *REFORMADA, B.O. 26 DE JULIO DE 2023*
 
-Elegir a la persona titular de la Contraloría General del Instituto Estatal Electoral;
+VII. Elegir a la persona titular de la Contraloría General del Instituto Estatal Electoral;
 
-Convocar a elecciones para Gobernador, en caso de falta absoluta de éste ocurrida dentro de los dos primeros años del período constitucional, conforme a lo establecido en este ordenamiento;
+VIII. Convocar a elecciones para Gobernador, en caso de falta absoluta de éste ocurrida dentro de los dos primeros años del período constitucional, conforme a lo establecido en este ordenamiento;
 
-Convocar a elecciones extraordinarias para cubrir las vacantes de sus miembros;
+IX. Convocar a elecciones extraordinarias para cubrir las vacantes de sus miembros;
 
-Erigirse en Colegio Electoral para elegir Gobernador Substituto que concluya el período constitucional, en caso de falta absoluta de Gobernador ocurrida dentro de los cuatro últimos años de dicho período, de conformidad al artículo 72 de esta Constitución;
+X. Erigirse en Colegio Electoral para elegir Gobernador Substituto que concluya el período constitucional, en caso de falta absoluta de Gobernador ocurrida dentro de los cuatro últimos años de dicho período, de conformidad al artículo 72 de esta Constitución;
 
-Conceder a los diputados licencia temporal para separarse de sus cargos;
+XI. Conceder a los diputados licencia temporal para separarse de sus cargos;
 
-Decidir sobre las solicitudes de renuncia que formulen los diputados y Gobernador del Estado para separarse definitivamente de sus cargos;
+XII. Decidir sobre las solicitudes de renuncia que formulen los diputados y Gobernador del Estado para separarse definitivamente de sus cargos;
 
 *REFORMADA, B.O. 28 DE FEBRERO DE 2017*
 
-Declarar cuando alguna Ley o acto del Gobierno Federal invada la soberanía del Estado y solicitar al Titular del Poder Ejecutivo Estatal que haga la reclamación que corresponda.
+XIII. Declarar cuando alguna Ley o acto del Gobierno Federal invada la soberanía del Estado y solicitar al Titular del Poder Ejecutivo Estatal que haga la reclamación que corresponda.
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2017*
 
-Cambiar la sede de los Poderes del Estado, exclusivamente por razones de fuerza mayor o los que determine la ley.
+XIV. Cambiar la sede de los Poderes del Estado, exclusivamente por razones de fuerza mayor o los que determine la ley.
 
-Ejercer las facultades que le otorga la Constitución General de la República en relación a la Guardia Nacional;
+XV. Ejercer las facultades que le otorga la Constitución General de la República en relación a la Guardia Nacional;
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2017*
 
-Determinar las características y el uso del escudo estatal y otros símbolos oficiales.
+XVI. Determinar las características y el uso del escudo estatal y otros símbolos oficiales.
 
-Solicitar la comparecencia de funcionarios públicos para que informen, cuando se discuta o estudie un negocio relativo a su dependencia;
-
-*REFORMADA, B.O. 16 DE DICIEMBRE DE 1983*
-
-Erigirse en Jurado de Sentencia en los juicios a que se refiere el Artículo 158 de esta Constitución.
+XVII. Solicitar la comparecencia de funcionarios públicos para que informen, cuando se discuta o estudie un negocio relativo a su dependencia;
 
 *REFORMADA, B.O. 16 DE DICIEMBRE DE 1983*
 
-Declarar si ha lugar o no al proceso a que se refiere el Artículo 159 de esta Constitución.
+XVIII. Erigirse en Jurado de Sentencia en los juicios a que se refiere el Artículo 158 de esta Constitución.
 
-Elegir la Diputación Permanente;
+*REFORMADA, B.O. 16 DE DICIEMBRE DE 1983*
+
+XIX. Declarar si ha lugar o no al proceso a que se refiere el Artículo 159 de esta Constitución.
+
+XX. Elegir la Diputación Permanente;
 
 *REFORMADA, B.O. 14 DE MARZO DE 2025*
 
-Otorgar o negar las solicitudes de licencia o renuncia de las personas servidoras públicas del Poder Judicial del Estado de conformidad con lo que dispone el artículo 94 Bis de esta Constitución y en los términos que establezcan las leyes;
+XXI. Otorgar o negar las solicitudes de licencia o renuncia de las personas servidoras públicas del Poder Judicial del Estado de conformidad con lo que dispone el artículo 94 Bis de esta Constitución y en los términos que establezcan las leyes;
 
-Legislar en todo lo relativo a la administración pública;
+XXII. Legislar en todo lo relativo a la administración pública;
 
-Autorizar la participación del Gobernador en comisiones interestatales de desarrollo regional;
+XXIII. Autorizar la participación del Gobernador en comisiones interestatales de desarrollo regional;
 
 *REFORMADA, B.O. 16 DE DICIEMBRE DE 1983*
 
-Autorizar al Gobernador para celebrar convenios con la Federación y con los Ayuntamientos del Estado.
+XXIV. Autorizar al Gobernador para celebrar convenios con la Federación y con los Ayuntamientos del Estado.
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2017*
 
-Otorgar la medalla al Mérito Ciudadano" Profra. María Rosaura Zapata Cano", en términos de la ley correspondiente.
+XXV. Otorgar la medalla al Mérito Ciudadano" Profra. María Rosaura Zapata Cano", en términos de la ley correspondiente.
 
 *REFORMADA, B.O. 31 DE OCTUBRE DE 2016*
 
-Autorizar, por el voto de las dos terceras partes de los miembros presentes de la legislatura, al Titular del Poder Ejecutivo para contratar obligaciones y empréstitos a nombre del Estado y a los Ayuntamientos para contratarlos a nombre de los Municipios, así como a los Organismos Descentralizados Estatales, Municipales o Intermunicipales, a las Empresas de Participación Estatal Mayoritaria, Municipal o Intermunicipal; y a los Fideicomisos Públicos, que formen parte de la Administración Pública Paraestatal o Paramunicipal, previo análisis de su destino, capacidad de pago y, en su caso, el otorgamiento de garantías o el establecimiento de la fuente de pago, siempre que se destinen a inversiones públicas productivas y a su refinanciamiento o reestructura, mismas que deberán realizarse bajo las mejores condiciones del mercado, inclusive los que contraigan organismos descentralizados, empresas públicas y fideicomisos y, en el caso del Estado, adicionalmente para otorgar garantías respecto al endeudamiento de los Municipios. Lo anterior, conforme a las bases que se establezcan en la Ley correspondiente, y por los conceptos y hasta por los montos aprobados. El Ejecutivo del Estado y los Ayuntamientos, informarán del ejercicio de tales autorizaciones al rendir la cuenta pública. En ningún caso podrán destinar empréstitos para cubrir gasto corriente.
+XXVI. Autorizar, por el voto de las dos terceras partes de los miembros presentes de la legislatura, al Titular del Poder Ejecutivo para contratar obligaciones y empréstitos a nombre del Estado y a los Ayuntamientos para contratarlos a nombre de los Municipios, así como a los Organismos Descentralizados Estatales, Municipales o Intermunicipales, a las Empresas de Participación Estatal Mayoritaria, Municipal o Intermunicipal; y a los Fideicomisos Públicos, que formen parte de la Administración Pública Paraestatal o Paramunicipal, previo análisis de su destino, capacidad de pago y, en su caso, el otorgamiento de garantías o el establecimiento de la fuente de pago, siempre que se destinen a inversiones públicas productivas y a su refinanciamiento o reestructura, mismas que deberán realizarse bajo las mejores condiciones del mercado, inclusive los que contraigan organismos descentralizados, empresas públicas y fideicomisos y, en el caso del Estado, adicionalmente para otorgar garantías respecto al endeudamiento de los Municipios. Lo anterior, conforme a las bases que se establezcan en la Ley correspondiente, y por los conceptos y hasta por los montos aprobados. El Ejecutivo del Estado y los Ayuntamientos, informarán del ejercicio de tales autorizaciones al rendir la cuenta pública. En ningún caso podrán destinar empréstitos para cubrir gasto corriente.
 
 Autorizar al Gobernador, en los mismos términos del primer párrafo de la presente fracción, para que, en representación del Estado, se constituya en garante, avalista, deudor solidario, subsidiario o sustituto de los Municipios, de los Organismos Descentralizados Estatales, Municipales o Intermunicipales, de las Empresas de Participación Estatal Mayoritaria, Municipal o Intermunicipal; y de los Fideicomisos Públicos, que formen parte de la Administración Pública Paraestatal o Paramunicipal.
 
@@ -1441,11 +1441,11 @@ Autorizar, en los mismos términos del primer párrafo de la presente fracción,
 
 *ADICIONADA, B.O. 25 DE NOVIEMBRE DE 2006*
 
-Autorizar al Titular del Poder Ejecutivo, así como a los Municipios del Estado, la celebración de Contratos de Servicios de Largo Plazo, que tengan por objeto prestar diversos servicios que la ley prevea, con la participación del sector privado. Asimismo, aprobar en el Presupuesto de Egresos del Estado correspondiente, las partidas necesarias para cumplir con las obligaciones contraídas con motivo de dichos contratos, durante la vigencia de los mismos.
+XXVI Bis. Autorizar al Titular del Poder Ejecutivo, así como a los Municipios del Estado, la celebración de Contratos de Servicios de Largo Plazo, que tengan por objeto prestar diversos servicios que la ley prevea, con la participación del sector privado. Asimismo, aprobar en el Presupuesto de Egresos del Estado correspondiente, las partidas necesarias para cumplir con las obligaciones contraídas con motivo de dichos contratos, durante la vigencia de los mismos.
 
 *REFORMADA, B.O. 31 DE OCTUBRE DE 2016*
 
-Autorizar al Gobernador para que ejerza cualquier acto de dominio sobre los bienes muebles e inmuebles propiedad del Estado, cuando su valor exceda de \$1'100,000.00 (Un Millón Cien Mil Pesos 00/100 M.N.), previo avalúo catastral cuando se trate de inmuebles y de autoridad administrativa competente tratándose de bienes muebles.
+XXVII. Autorizar al Gobernador para que ejerza cualquier acto de dominio sobre los bienes muebles e inmuebles propiedad del Estado, cuando su valor exceda de \$1'100,000.00 (Un Millón Cien Mil Pesos 00/100 M.N.), previo avalúo catastral cuando se trate de inmuebles y de autoridad administrativa competente tratándose de bienes muebles.
 
 *ADICIONADO, B.O. 31 DE OCTUBRE DE 2016*
 
@@ -1461,19 +1461,19 @@ No se requerirá autorización del Congreso del Estado para ejercer actos de dom
 
 El Gobernador dará cuenta al Congreso del Estado del uso que hiciere de esta facultad.
 
-Informarse de las concesiones y contratos de obras otorgados por el Gobernador;
+XXVIII. Informarse de las concesiones y contratos de obras otorgados por el Gobernador;
 
 *REFORMADA, B.O. 28 DE FEBRERO DE 2017*
 
-Nombrar y remover libremente a los empleados del Poder Legislativo y a los de la Auditoría Superior del Estado.
+XXIX. Nombrar y remover libremente a los empleados del Poder Legislativo y a los de la Auditoría Superior del Estado.
 
 *ADICIONADA, B.O. 28 DE FEBRERO DE 2017*
 
-Coordinar y evaluar, sin perjuicio de su autonomía técnica y de gestión, el desempeño de las funciones de la Auditoría Superior del Estado, en los términos que disponga la ley de la materia;
+XXIX Bis. Coordinar y evaluar, sin perjuicio de su autonomía técnica y de gestión, el desempeño de las funciones de la Auditoría Superior del Estado, en los términos que disponga la ley de la materia;
 
 *REFORMADO PRIMER PÁRRAFO, B.O. 28 DE FEBRERO DE 2017*
 
-Examinar y aprobar, en su caso, la cuenta pública del año anterior, con el objeto de evaluar los resultados de la gestión financiera, comprobar si han respetado los criterios señalados en los presupuestos y verificar el cumplimiento de los objetivos contenidos en los programas del gobierno del estado, entes públicos estatales, de los gobiernos municipales, de los entes públicos municipales, de los entes públicos autónomos, del destino del gasto público que reciban, administren o ejerzan bajo cualquier concepto todas las personas físicas y morales de derecho privado.
+XXX. Examinar y aprobar, en su caso, la cuenta pública del año anterior, con el objeto de evaluar los resultados de la gestión financiera, comprobar si han respetado los criterios señalados en los presupuestos y verificar el cumplimiento de los objetivos contenidos en los programas del gobierno del estado, entes públicos estatales, de los gobiernos municipales, de los entes públicos municipales, de los entes públicos autónomos, del destino del gasto público que reciban, administren o ejerzan bajo cualquier concepto todas las personas físicas y morales de derecho privado.
 
 *REFORMADO, B.O. 28 DE FEBRERO DE 2017*
 
@@ -1501,7 +1501,7 @@ El Congreso del Estado evaluará el desempeño de la Auditoría Superior del Est
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2004*
 
-Aprobar, y en su caso modificar, el Presupuesto de Egresos del Estado y fijar las contribuciones para cubrirlo.
+XXXI. Aprobar, y en su caso modificar, el Presupuesto de Egresos del Estado y fijar las contribuciones para cubrirlo.
 
 Cuando por cualquier circunstancia no llegare a aprobarse la Ley de Ingresos del Estado, se aplicara la que se haya aprobado y publicado con la fecha mas reciente en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
@@ -1511,11 +1511,11 @@ Asimismo, cuando también por cualquier circunstancia no se aprobare el presupue
 
 XXXI BIS.- Aprobar anualmente su Presupuesto de Egresos, el cual no podrá exceder del cero punto setenta por ciento del monto total del Presupuesto de Egresos del Estado del año correspondiente.
 
-Informarse de las facultades del Gobernador cuando éste tome medidas de emergencia en caso de desastre;
+XXXII. Informarse de las facultades del Gobernador cuando éste tome medidas de emergencia en caso de desastre;
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2001*
 
-Aprobar y decretar las Leyes de Hacienda y de Ingresos Municipales, tomando en consideración su independencia económica, revisar y fiscalizar sus cuentas públicas
+XXXIII. Aprobar y decretar las Leyes de Hacienda y de Ingresos Municipales, tomando en consideración su independencia económica, revisar y fiscalizar sus cuentas públicas
 
 *ADICIONADO, B.O. 31 DE DICIEMBRE DE 2004*
 
@@ -1523,37 +1523,37 @@ Cuando por cualquier circunstancia no llegare a aprobarse la Ley de Ingresos de 
 
 *DEROGADO TERCER PÁRRAFO, B.O. 25 DE NOVIEMBRE DE 2006*
 
-Decretar la Ley Orgánica Municipal;
+XXXIV. Decretar la Ley Orgánica Municipal;
 
-Crear o suprimir municipios y reformar la división política del Estado mediante el voto de las dos terceras partes de la totalidad de los diputados;
+XXXV. Crear o suprimir municipios y reformar la división política del Estado mediante el voto de las dos terceras partes de la totalidad de los diputados;
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2001*
 
-Emitir las normas que establezcan los procedimientos mediante los cuales se resolverán los conflictos que se presentan entre los Ayuntamientos entre sí, y entre estos y el poder Ejecutivo del Estado por motivo de la celebración de convenios, el ejercicio de sus funciones y la prestación de servicios públicos municipales;
+XXXVI. Emitir las normas que establezcan los procedimientos mediante los cuales se resolverán los conflictos que se presentan entre los Ayuntamientos entre sí, y entre estos y el poder Ejecutivo del Estado por motivo de la celebración de convenios, el ejercicio de sus funciones y la prestación de servicios públicos municipales;
 
 *REFORMADA, B.O. 16 DE DICIEMBRE DE 1983*
 
-Suspender Ayuntamientos, declarar que éstos han desaparecido y suspender o revocar el mandato de alguno de sus miembros por alguno de los casos previstos en la Ley, mediante el voto de las dos terceras partes de la totalidad de los integrantes del Congreso del Estado.
+XXXVII. Suspender Ayuntamientos, declarar que éstos han desaparecido y suspender o revocar el mandato de alguno de sus miembros por alguno de los casos previstos en la Ley, mediante el voto de las dos terceras partes de la totalidad de los integrantes del Congreso del Estado.
 
 *REFORMADA, B.O. 14 DE DICIEMBRE DE 2021*
 
-En caso de declararse desintegrado un Ayuntamiento o por renuncia o falta absoluta de la mayoría de sus miembros, en los términos establecidos en la Constitución Política de los Estados Unidos Mexicanos el Congreso del Estado designará a un Consejo Municipal, el cual estará integrado por el mismo número de miembros del Ayuntamiento y se elegirá de entre las propuestas de hasta 10 ciudadanas y ciudadanos, observando el principio de paridad de género, quienes deberán cumplir con los requisitos de elegibilidad para los regidores, que presenten ante el Congreso del Estado cada una de las fracciones parlamentarias.
+XXXVIII. En caso de declararse desintegrado un Ayuntamiento o por renuncia o falta absoluta de la mayoría de sus miembros, en los términos establecidos en la Constitución Política de los Estados Unidos Mexicanos el Congreso del Estado designará a un Consejo Municipal, el cual estará integrado por el mismo número de miembros del Ayuntamiento y se elegirá de entre las propuestas de hasta 10 ciudadanas y ciudadanos, observando el principio de paridad de género, quienes deberán cumplir con los requisitos de elegibilidad para los regidores, que presenten ante el Congreso del Estado cada una de las fracciones parlamentarias.
 
-Expedir la ley de expropiación por causa de utilidad pública;
+XXXIX. Expedir la ley de expropiación por causa de utilidad pública;
 
-Expedir leyes para fijar la extensión máxima de la propiedad rural, en los términos del artículo 27 fracción XVII de la Constitución General de la República;
+XL. Expedir leyes para fijar la extensión máxima de la propiedad rural, en los términos del artículo 27 fracción XVII de la Constitución General de la República;
 
-Determinar el patrimonio familiar señalando los bienes que lo integran, sobre la base de su naturaleza inalienable, ingravable e inembargable;
+XLI. Determinar el patrimonio familiar señalando los bienes que lo integran, sobre la base de su naturaleza inalienable, ingravable e inembargable;
 
-Legislar sobre seguridad social, teniendo como objetivo permanente la superación del nivel de vida de la población, mejoramiento de su salud y el saneamiento del medio ambiente; y
+XLII. Legislar sobre seguridad social, teniendo como objetivo permanente la superación del nivel de vida de la población, mejoramiento de su salud y el saneamiento del medio ambiente; y
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2001*
 
-Autorizar a los Ayuntamientos del Estado a celebrar convenios entre sí, con el Gobierno del Estado y con Ayuntamientos de otros Estados para ejecución de obras y prestación de Servicios Públicos, así como emitir el procedimiento y condiciones para que el Gobierno Estatal asuma temporalmente una función o servicio municipal, previa solicitud del Ayuntamiento respectivo, aprobado por cuando menos dos terceras partes de sus integrantes, cuando al no existir el convenio correspondiente, el Congreso del Estado, considere que el Ayuntamiento de que se trate esté imposibilitado para ejercerlas o prestarlas.
+XLIII. Autorizar a los Ayuntamientos del Estado a celebrar convenios entre sí, con el Gobierno del Estado y con Ayuntamientos de otros Estados para ejecución de obras y prestación de Servicios Públicos, así como emitir el procedimiento y condiciones para que el Gobierno Estatal asuma temporalmente una función o servicio municipal, previa solicitud del Ayuntamiento respectivo, aprobado por cuando menos dos terceras partes de sus integrantes, cuando al no existir el convenio correspondiente, el Congreso del Estado, considere que el Ayuntamiento de que se trate esté imposibilitado para ejercerlas o prestarlas.
 
 *REFORMADA, B.O. 28 DE FEBRERO DE 2017*
 
-Expedir las leyes que instituyan el Tribunal de Justicia Administrativa del Estado de Baja California Sur, su organización, funcionamiento, los procedimientos y los recursos contra sus resoluciones, dotado de plena autonomía para dictar sus fallos, mismo que tendrán a su cargo dirimir las controversias que se susciten entre las administraciones públicas estatal y municipales y los particulares; imponer, en los términos que disponga la ley, las sanciones a los servidores públicos locales y municipales por responsabilidad administrativa grave, y a los particulares que incurran en actos vinculados con faltas administrativas graves; así como fincar a los responsables el pago de las indemnizaciones y sanciones pecuniarias que deriven de los daños y perjuicios que afecten a la Hacienda Pública Estatal o Municipal o al patrimonio de los entes públicos locales o municipales.
+XLIV. Expedir las leyes que instituyan el Tribunal de Justicia Administrativa del Estado de Baja California Sur, su organización, funcionamiento, los procedimientos y los recursos contra sus resoluciones, dotado de plena autonomía para dictar sus fallos, mismo que tendrán a su cargo dirimir las controversias que se susciten entre las administraciones públicas estatal y municipales y los particulares; imponer, en los términos que disponga la ley, las sanciones a los servidores públicos locales y municipales por responsabilidad administrativa grave, y a los particulares que incurran en actos vinculados con faltas administrativas graves; así como fincar a los responsables el pago de las indemnizaciones y sanciones pecuniarias que deriven de los daños y perjuicios que afecten a la Hacienda Pública Estatal o Municipal o al patrimonio de los entes públicos locales o municipales.
 
 *REFORMADO, B.O. 14 DE DICIEMBRE DE 2021*
 
@@ -1571,7 +1571,7 @@ El Tribunal de Justicia Administrativa del Estado de Baja California Sur tendrá
 
 *REFORMADA, B.O. 28 DE FEBRERO DE 2017*
 
-Elegir a los Magistrados del Tribunal de Justicia Administrativa del Estado de Baja California Sur, de la terna que el Gobernador someta a su consideración, previa comparecencia de las personas propuestas, designando al Magistrado que deba cubrir la vacante.
+XLV. Elegir a los Magistrados del Tribunal de Justicia Administrativa del Estado de Baja California Sur, de la terna que el Gobernador someta a su consideración, previa comparecencia de las personas propuestas, designando al Magistrado que deba cubrir la vacante.
 
 La designación de los Magistrados se hará por el voto de las dos terceras partes de los miembros del Congreso, dentro del improrrogable plazo de diez días naturales. Si el Congreso no resolviere dentro de ese plazo, ocupará el cargo de Magistrado la persona que, dentro de dicha terna, designe el Gobernador del Estado.
 
@@ -1583,7 +1583,7 @@ Las propuestas presentadas deberán reunir los requisitos que señale la Ley Org
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], B.O. 31 DE DICIEMBRE DE 2017*
 
-Ratificar, con el voto de las dos terceras partes de los miembros que concurran a la sesión, en un plazo de cinco días naturales a partir de que los reciba, el nombramiento que el Gobernador haga del Procurador General de Justicia y del Contralor General. Vencido el plazo anterior, sin que se haya emitido resolución alguna, se entenderá como ratificado el aspirante propuesto.
+XLVI. Ratificar, con el voto de las dos terceras partes de los miembros que concurran a la sesión, en un plazo de cinco días naturales a partir de que los reciba, el nombramiento que el Gobernador haga del Procurador General de Justicia y del Contralor General. Vencido el plazo anterior, sin que se haya emitido resolución alguna, se entenderá como ratificado el aspirante propuesto.
 
 *REFORMADO, B.O. 28 DE FEBRERO DE 2017*
 
@@ -1599,23 +1599,23 @@ XLVI bis.- Elegir, con el voto de las dos terceras partes de los miembros que co
 
 *REFORMADA, B.O. 14 DE DICIEMBRE DE 2021*
 
-Solicitar al Instituto Estatal Electoral someta a plebiscito de las ciudadanas y ciudadanos, los actos del Poder Ejecutivo que sean trascendentales para el orden público o el interés social del Estado, y en su respectiva circunscripción territorial los actos que pretendan efectuar los ayuntamientos, así como los convenios que tengan programado celebrar con otros municipios.
+XLVII. Solicitar al Instituto Estatal Electoral someta a plebiscito de las ciudadanas y ciudadanos, los actos del Poder Ejecutivo que sean trascendentales para el orden público o el interés social del Estado, y en su respectiva circunscripción territorial los actos que pretendan efectuar los ayuntamientos, así como los convenios que tengan programado celebrar con otros municipios.
 
 *REFORMADA, B.O. 7 DE JULIO DE 2025*
 
-Elegir a la Presidenta o Presidente, Consejeras y Consejeros, y la persona titular del Órgano Interno de Control de la Comisión Estatal de Derechos Humanos de conformidad al procedimiento indicado para ello en la ley respectiva;
+XLVIII. Elegir a la Presidenta o Presidente, Consejeras y Consejeros, y la persona titular del Órgano Interno de Control de la Comisión Estatal de Derechos Humanos de conformidad al procedimiento indicado para ello en la ley respectiva;
 
 *ADICIONADA, B.O. 15 DE AGOSTO DE 2018*
 
-Expedir leyes que establezcan la concurrencia del Estado y de los Municipios en el ámbito de sus respectivas competencias, en materia de derechos de niñas, niños y adolescentes, velando en todo momento por el interés superior de los mismos, cumpliendo con lo dispuesto en la Constitución Política de los Estados Unidos Mexicanos y de las leyes que de ella emanen y de los tratados internacionales de la materia de los que México sea parte;
+XLIX. Expedir leyes que establezcan la concurrencia del Estado y de los Municipios en el ámbito de sus respectivas competencias, en materia de derechos de niñas, niños y adolescentes, velando en todo momento por el interés superior de los mismos, cumpliendo con lo dispuesto en la Constitución Política de los Estados Unidos Mexicanos y de las leyes que de ella emanen y de los tratados internacionales de la materia de los que México sea parte;
 
 *REFORMADA, B.O. 27 DE DICIEMBRE DE 2021*
 
-Expedir todas las leyes con perspectiva de género, logrando la transversalidad e institucionalizar acciones y políticas públicas en su diseño, ejecución y evaluación del estado con perspectiva de género.
+L. Expedir todas las leyes con perspectiva de género, logrando la transversalidad e institucionalizar acciones y políticas públicas en su diseño, ejecución y evaluación del estado con perspectiva de género.
 
 *REFORMADA, B.O. 27 DE DICIEMBRE DE 2021*
 
-Expedir las Leyes que sean necesarias para hacer efectivas las facultades anteriores, y las demás que señale esta Constitución, la General de la República y las leyes que de ellas emanen.
+LI. Expedir las Leyes que sean necesarias para hacer efectivas las facultades anteriores, y las demás que señale esta Constitución, la General de la República y las leyes que de ellas emanen.
 
 ##### Sección VI · DE LA DIPUTACION PERMANENTE
 
@@ -1639,37 +1639,37 @@ Son facultades de la Diputación Permanente:
 
 *REFORMADA, B.O. 16 DE DICIEMBRE DE 1983*
 
-Acordar por sí o a propuesta del Gobernador, la Convocatoria a Período Extraordinario de Sesiones.
+I. Acordar por sí o a propuesta del Gobernador, la Convocatoria a Período Extraordinario de Sesiones.
 
 *REFORMADA, B.O. 18 DE JUNIO DE 1998*
 
-Expedir, en su caso, el Bando Solemne para dar a conocer en todo el Estado la Declaración de Gobernador del Estado electo, que hubiere emitido el Instituto Estatal Electoral;
+II. Expedir, en su caso, el Bando Solemne para dar a conocer en todo el Estado la Declaración de Gobernador del Estado electo, que hubiere emitido el Instituto Estatal Electoral;
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2012*
 
-Constituirse en Comisión Instaladora de la nueva Legislatura e instalar y presidir la primera junta preparatoria del nuevo Congreso del Estado.
+III. Constituirse en Comisión Instaladora de la nueva Legislatura e instalar y presidir la primera junta preparatoria del nuevo Congreso del Estado.
 
 *REFORMADA, B.O. 28 DE FEBRERO DE 2017*
 
-Nombrar interinamente a los empleados de la Auditoría Superior del Estado.
+IV. Nombrar interinamente a los empleados de la Auditoría Superior del Estado.
 
 *REFORMADA, B.O. 20 DE DICIEMBRE DE 2013*
 
-Resolver los asuntos de su competencia y recibir durante el receso del Congreso del Estado las iniciativas de ley o decreto, así como las proposiciones con punto de acuerdo y de Reglamentos del Poder Legislativo que le dirijan, turnándolas para dictamen a la comisión o comisiones correspondientes, a fin de que se despachen en términos de ley.
+V. Resolver los asuntos de su competencia y recibir durante el receso del Congreso del Estado las iniciativas de ley o decreto, así como las proposiciones con punto de acuerdo y de Reglamentos del Poder Legislativo que le dirijan, turnándolas para dictamen a la comisión o comisiones correspondientes, a fin de que se despachen en términos de ley.
 
 *REFORMADA, B.O. 6 DE FEBRERO DE 2002*
 
-Conceder licencia al Gobernador del Estado cuando no sea por un período mayor de un mes; a los Diputados cuando no se (sic) mayor de tres meses y a los magistrados del Tribunal Superior de Justicia cuando sea mayor de un mes.
+VI. Conceder licencia al Gobernador del Estado cuando no sea por un período mayor de un mes; a los Diputados cuando no se (sic) mayor de tres meses y a los magistrados del Tribunal Superior de Justicia cuando sea mayor de un mes.
 
-Nombrar Gobernador Provisional en los casos previstos en esta Constitución;
+VII. Nombrar Gobernador Provisional en los casos previstos en esta Constitución;
 
-(DEROGADA, B.O. 31 DE DICIEMBRE DE 2001)
+VIII. (DEROGADA, B.O. 31 DE DICIEMBRE DE 2001)
 
-(DEROGADA, B.O. 6 DE ABRIL DE 1999)
+IX. (DEROGADA, B.O. 6 DE ABRIL DE 1999)
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2012*
 
-Las demás que le confieran expresamente esta Constitución y las leyes.
+X. Las demás que le confieran expresamente esta Constitución y las leyes.
 
 ##### Sección VII · DE LA AUDITORIA SUPERIOR DEL ESTADO
 
@@ -1689,29 +1689,29 @@ Asimismo, por lo que corresponde a los trabajos de planeación de las auditoría
 
 La Auditoría Superior del Estado tendrá a su cargo las siguientes funciones y facultades mínimas, sin perjuicio de lo que disponga la ley de la materia:
 
-Fiscalizar en forma posterior los ingresos, egresos y deuda; el manejo, la custodia y la aplicación de fondos y recursos de los Poderes del Estado, de las Entidades Públicas, y en general, de cualquier persona física o moral que recaude, administre, maneje o ejerza recursos públicos; así como realizar auditorías sobre el desempeño en el cumplimiento de los objetivos contenidos en los programas gubernamentales, a través de los informes que se rendirán en los términos que disponga la Ley. Asimismo, fiscalizará directamente las acciones del Estado y los municipios, en materia de fondos, recursos locales y deuda pública.
+I. Fiscalizar en forma posterior los ingresos, egresos y deuda; el manejo, la custodia y la aplicación de fondos y recursos de los Poderes del Estado, de las Entidades Públicas, y en general, de cualquier persona física o moral que recaude, administre, maneje o ejerza recursos públicos; así como realizar auditorías sobre el desempeño en el cumplimiento de los objetivos contenidos en los programas gubernamentales, a través de los informes que se rendirán en los términos que disponga la Ley. Asimismo, fiscalizará directamente las acciones del Estado y los municipios, en materia de fondos, recursos locales y deuda pública.
 
 La Auditoría Superior del Estado podrá solicitar y revisar, de manera casuística y concreta, información de ejercicios anteriores al de la Cuenta Pública en revisión, sin que por este motivo se entienda, para todos los efectos legales, abierta nuevamente la Cuenta Pública del ejercicio al que pertenece la información solicitada, exclusivamente cuando el programa, proyecto o la erogación, contenidos en el presupuesto en revisión abarque para su ejecución y pago diversos ejercicios fiscales o se trate de revisiones sobre el cumplimiento de los objetivos de los programas. Las observaciones y recomendaciones que, respectivamente, la Auditoría Superior del Estado emita, sólo podrán referirse al ejercicio de los recursos públicos de la Cuenta Pública en revisión.
 
 Sin perjuicio de lo previsto en el párrafo anterior, en las situaciones que determine la Ley, derivado de denuncias, la Auditoría Superior del Estado, previa autorización de su Titular, podrá revisar durante el ejercicio fiscal en curso a las entidades fiscalizadas, así como respecto de ejercicios anteriores. Las entidades fiscalizadas proporcionarán la información que se solicite para la revisión, en los plazos y términos señalados por la Ley y, en caso de incumplimiento, serán aplicables las sanciones previstas en la misma. La Auditoría Superior del Estado rendirá un informe específico al Congreso del Estado y, en su caso, promoverá las acciones que correspondan ante el Tribunal de Justicia Administrativa del Estado, la Fiscalía Especializada en Combate a la Corrupción o las autoridades competentes;
 
-Realizar auditorías y revisiones respecto de la cuenta pública del ejercicio fiscal en curso o respecto de ejercicios anteriores, o sobre el manejo y custodia de los recursos públicos en las situaciones que determine la ley;
+II. Realizar auditorías y revisiones respecto de la cuenta pública del ejercicio fiscal en curso o respecto de ejercicios anteriores, o sobre el manejo y custodia de los recursos públicos en las situaciones que determine la ley;
 
-Investigar, en el ámbito de su competencia, los actos u omisiones que impliquen alguna irregularidad o conducta ilícita en el ingreso, egreso, manejo, custodia y aplicación de fondos y recursos públicos, así como la posible comisión de faltas administrativas, en términos de las disposiciones que resulten aplicables;
+III. Investigar, en el ámbito de su competencia, los actos u omisiones que impliquen alguna irregularidad o conducta ilícita en el ingreso, egreso, manejo, custodia y aplicación de fondos y recursos públicos, así como la posible comisión de faltas administrativas, en términos de las disposiciones que resulten aplicables;
 
-Efectuar visitas domiciliarias, para exigir la exhibición de libros, papeles o archivos indispensables para la realización de sus investigaciones, sujetándose a las leyes y a las formalidades establecidas para los cateos y a los términos previstos en la Ley de Fiscalización y Rendición de Cuentas del Estado de Baja California Sur;
+IV. Efectuar visitas domiciliarias, para exigir la exhibición de libros, papeles o archivos indispensables para la realización de sus investigaciones, sujetándose a las leyes y a las formalidades establecidas para los cateos y a los términos previstos en la Ley de Fiscalización y Rendición de Cuentas del Estado de Baja California Sur;
 
-Derivado de sus investigaciones, promover las responsabilidades que sean procedentes ante el Tribunal de Justicia Administrativa del Estado de Baja California Sur y la Fiscalía Especializada en Combate a la Corrupción, para la imposición de las sanciones que correspondan a los servidores públicos estatales y municipales y a los particulares;
+V. Derivado de sus investigaciones, promover las responsabilidades que sean procedentes ante el Tribunal de Justicia Administrativa del Estado de Baja California Sur y la Fiscalía Especializada en Combate a la Corrupción, para la imposición de las sanciones que correspondan a los servidores públicos estatales y municipales y a los particulares;
 
-Determinar la existencia de daños y perjuicios que afecten a la Hacienda Pública estatal o municipal, promoviendo ante las autoridades competentes la imposición de las sanciones correspondientes;
+VI. Determinar la existencia de daños y perjuicios que afecten a la Hacienda Pública estatal o municipal, promoviendo ante las autoridades competentes la imposición de las sanciones correspondientes;
 
 *REFORMADO PRIMER PÁRRAFO, B.O. 17 DE JULIO DE 2017*
 
-Entregar al Congreso del Estado, a más tardar el último día hábil de los meses de junio y octubre, así como el 20 de febrero del año siguiente al de la presentación de la Cuenta Pública, los informes individuales de auditoría que concluya durante el periodo respectivo, así como, a más tardar en esta última fecha, entregar el Informe General Ejecutivo del Resultado de la Fiscalización Superior de la Cuenta Pública, debiendo guardar reserva de sus actuaciones y observaciones hasta que se publiquen los informes de la misma.
+VII. Entregar al Congreso del Estado, a más tardar el último día hábil de los meses de junio y octubre, así como el 20 de febrero del año siguiente al de la presentación de la Cuenta Pública, los informes individuales de auditoría que concluya durante el periodo respectivo, así como, a más tardar en esta última fecha, entregar el Informe General Ejecutivo del Resultado de la Fiscalización Superior de la Cuenta Pública, debiendo guardar reserva de sus actuaciones y observaciones hasta que se publiquen los informes de la misma.
 
 En dicho informe, el cual tendrá carácter público, la Auditoría Superior del Estado incluirá los montos efectivamente resarcidos a la Hacienda Pública o al patrimonio de los entes públicos fiscalizados, como consecuencia de sus acciones de fiscalización, las denuncias penales presentadas y los procedimientos iniciados ante el Tribunal de Justicia Administrativa del Estado de Baja California Sur.
 
-Actuar como órgano técnico de la Legislatura para la revisión y fiscalización de las cuentas públicas de los municipios, en los términos que establezca la Ley.
+VIII. Actuar como órgano técnico de la Legislatura para la revisión y fiscalización de las cuentas públicas de los municipios, en los términos que establezca la Ley.
 
 Los Poderes del Estado y las demás entidades fiscalizadas facilitarán los auxilios que requiera la Auditoría Superior del Estado para el ejercicio de sus funciones y, en caso de no hacerlo, se harán acreedores a las sanciones que establezca la Ley. Asimismo, los servidores públicos locales y municipales, así como cualquier entidad, persona física o moral, pública o privada, fideicomiso, mandato o fondo, o cualquier otra figura jurídica, que reciban o ejerzan recursos públicos, deberán proporcionar la información y documentación que solicite la Auditoría Superior del Estado, de conformidad con los procedimientos establecidos en las leyes y sin perjuicio de la competencia de otras autoridades y de los derechos de los usuarios del sistema Financiero. En caso de no proporcionar la información, los responsables serán sancionados en los términos que establezca la Ley.
 
@@ -1729,35 +1729,35 @@ Para ser Titular de la Auditoría Superior del Estado se deben cumplir los sigui
 
 *REFORMADA, B.O. 14 DE DICIEMBRE DE 2021*
 
-Ser ciudadana o ciudadano mexicano por nacimiento y estar en pleno ejercicio de sus derechos civiles y políticos;
+I. Ser ciudadana o ciudadano mexicano por nacimiento y estar en pleno ejercicio de sus derechos civiles y políticos;
 
 *ADICIONADA, B.O. 28 DE FEBRERO DE 2017*
 
-No tener más de sesenta y cinco años de edad, ni menos de treinta, el día de la designación;
+II. No tener más de sesenta y cinco años de edad, ni menos de treinta, el día de la designación;
 
 *ADICIONADA, B.O. 28 DE FEBRERO DE 2017*
 
-Contar, cuando menos, con título y cédula profesional de nivel licenciatura en las carreras de Contaduría Pública, Derecho, Economía o Administración;
+III. Contar, cuando menos, con título y cédula profesional de nivel licenciatura en las carreras de Contaduría Pública, Derecho, Economía o Administración;
 
 *ADICIONADA, B.O. 28 DE FEBRERO DE 2017*
 
-Contar al momento de su designación, con una experiencia comprobada de cinco años, en el control, manejo y administración de recursos públicos;
+IV. Contar al momento de su designación, con una experiencia comprobada de cinco años, en el control, manejo y administración de recursos públicos;
 
 *ADICIONADA, B.O. 28 DE FEBRERO DE 2017*
 
-No haber sido sancionado por responsabilidad grave como Servidor Público y no haber sido condenado por delito intencional que amerite pena corporal de más de un año de prisión; pero si se tratara de robo, fraude, falsificación, abuso de confianza u otro que afecte seriamente la buena fama en el concepto público, inhabilitará para el cargo, cualquiera que haya sido la pena;
+V. No haber sido sancionado por responsabilidad grave como Servidor Público y no haber sido condenado por delito intencional que amerite pena corporal de más de un año de prisión; pero si se tratara de robo, fraude, falsificación, abuso de confianza u otro que afecte seriamente la buena fama en el concepto público, inhabilitará para el cargo, cualquiera que haya sido la pena;
 
 *ADICIONADA, B.O. 28 DE FEBRERO DE 2017*
 
-No haber sido secretario de despacho, Procurador General de Justicia del Estado, Titular de Dependencias o entidades del Poder Ejecutivo, ni dirigente de algún partido político, ni haber formado parte de los órganos electorales con derecho a voto, ni haber sido Tesorero, ni Contralor Municipal, durante los tres años previos al de su designación;
+VI. No haber sido secretario de despacho, Procurador General de Justicia del Estado, Titular de Dependencias o entidades del Poder Ejecutivo, ni dirigente de algún partido político, ni haber formado parte de los órganos electorales con derecho a voto, ni haber sido Tesorero, ni Contralor Municipal, durante los tres años previos al de su designación;
 
 *ADICIONADA, B.O. 28 DE FEBRERO DE 2017*
 
-No haber ejercido cargo de representación popular ya sea federal, estatal o municipal, durante los tres años previos al de su designación; y
+VII. No haber ejercido cargo de representación popular ya sea federal, estatal o municipal, durante los tres años previos al de su designación; y
 
 *ADICIONADA, B.O. 28 DE FEBRERO DE 2017*
 
-No ser ministro de culto religioso alguno.
+VIII. No ser ministro de culto religioso alguno.
 
 *ADICIONADO, B.O. 28 DE FEBRERO DE 2017*
 
@@ -1785,21 +1785,21 @@ Para ser Gobernador del Estado se requiere:
 
 *REFORMADA, B.O. 27 DE JUNIO DE 2014*
 
-Ser ciudadano mexicano por nacimiento y nativo de él, o con residencia efectiva no menor de cinco años inmediatamente anteriores al día de los comicios.
+I. Ser ciudadano mexicano por nacimiento y nativo de él, o con residencia efectiva no menor de cinco años inmediatamente anteriores al día de los comicios.
 
 *REFORMADA, B.O. 27 DE JUNIO DE 2014*
 
-Tener 30 años cumplidos al día de la elección.
+II. Tener 30 años cumplidos al día de la elección.
 
-(DEROGADA, B.O. 27 DE JUNIO DE 2014)
+III. (DEROGADA, B.O. 27 DE JUNIO DE 2014)
 
-(DEROGADA, B.O. 27 DE JUNIO DE 2014)
+IV. (DEROGADA, B.O. 27 DE JUNIO DE 2014)
 
-(DEROGADA, B.O. 27 DE JUNIO DE 2014)
+V. (DEROGADA, B.O. 27 DE JUNIO DE 2014)
 
-(DEROGADA, B.O. 27 DE JUNIO DE 2014)
+VI. (DEROGADA, B.O. 27 DE JUNIO DE 2014)
 
-No estar comprendido en alguna de las prohibiciones establecidas por el artículo 78 de esta Constitución.
+VII. No estar comprendido en alguna de las prohibiciones establecidas por el artículo 78 de esta Constitución.
 
 ###### Artículo 70.
 
@@ -1841,9 +1841,9 @@ Si al inicio de un período constitucional no se presenta el Gobernador electo, 
 
 En las ausencias o faltas temporales del Gobernador del Estado, atendiendo la naturaleza de cada caso, se observarán las siguientes disposiciones:
 
-Si la ausencia no excede de treinta días, será suplido por el Secretario General de Gobierno, dándose aviso al Congreso del Estado; y
+I. Si la ausencia no excede de treinta días, será suplido por el Secretario General de Gobierno, dándose aviso al Congreso del Estado; y
 
-Si la falta temporal excede de treinta días, el Congreso del Estado o la Comisión Permanente, en su caso, designará un Gobernador Interino o Provisional, en los términos de esta Constitución.
+II. Si la falta temporal excede de treinta días, el Congreso del Estado o la Comisión Permanente, en su caso, designará un Gobernador Interino o Provisional, en los términos de esta Constitución.
 
 *ADICIONADO, B.O. 10 DE JULIO DE 2016*
 
@@ -1881,19 +1881,19 @@ Por ningún motivo podrán ser Gobernador:
 
 *REFORMADA, B.O. 10 DE SEPTIEMBRE DE 2025*
 
-Las Personas Titulares de las Secretarías y subsecretarías de Despacho del Poder Ejecutivo, de la Contraloría General, de la Procuraduría General de Justicia, la Fiscalía Especializada en Materia de Combate a la Corrupción, y en general, las personas Titulares de las Dependencias de la Administración Pública Centralizada del Estado, las personas Magistradas del Tribunal Superior de Justicia, integrantes (sic) tribunal de disciplina Judicial y del órgano de administración judicial, las personas Jueces, las personas Magistrados del Tribunal Estatal Electoral, las personas Magistradas del Tribunal Estatal de Justicia Administrativa del Estado de Baja California Sur, las Personas Diputadas Locales, las Personas Alcaldes, las personas funcionarias Estatales o Federales en el Estado, a menos que se separen de su cargo noventa días naturales antes de la fecha de las elecciones.
+I. Las Personas Titulares de las Secretarías y subsecretarías de Despacho del Poder Ejecutivo, de la Contraloría General, de la Procuraduría General de Justicia, la Fiscalía Especializada en Materia de Combate a la Corrupción, y en general, las personas Titulares de las Dependencias de la Administración Pública Centralizada del Estado, las personas Magistradas del Tribunal Superior de Justicia, integrantes (sic) tribunal de disciplina Judicial y del órgano de administración judicial, las personas Jueces, las personas Magistrados del Tribunal Estatal Electoral, las personas Magistradas del Tribunal Estatal de Justicia Administrativa del Estado de Baja California Sur, las Personas Diputadas Locales, las Personas Alcaldes, las personas funcionarias Estatales o Federales en el Estado, a menos que se separen de su cargo noventa días naturales antes de la fecha de las elecciones.
 
 *REFORMADA, B.O. 27 DE JUNIO DE 2014*
 
-Los militares en servicio activo y los ciudadanos que tengan mando en los cuerpos de seguridad pública en el distrito electoral respectivo, si no se separan de sus cargos noventa días anteriores al de la elección; y
+II. Los militares en servicio activo y los ciudadanos que tengan mando en los cuerpos de seguridad pública en el distrito electoral respectivo, si no se separan de sus cargos noventa días anteriores al de la elección; y
 
 *REFORMADA, B.O. 10 DE SEPTIEMBRE DE 2025*
 
-Las personas ministros de algún culto religioso, a menos que se separen formal, material y definitivamente de su ministerio, cuando menos cinco años antes del día de la elección.
+III. Las personas ministros de algún culto religioso, a menos que se separen formal, material y definitivamente de su ministerio, cuando menos cinco años antes del día de la elección.
 
 *ADICIONADA, B.O. 10 DE SEPTIEMBRE DE 2025*
 
-La persona que tenga o haya tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio o concubinato o relación de pareja, o de parentesco por consanguinidad o civil en línea recta sin limitación de grado y en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que está ejerciendo la titularidad de la gubernatura.
+IV. La persona que tenga o haya tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio o concubinato o relación de pareja, o de parentesco por consanguinidad o civil en línea recta sin limitación de grado y en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que está ejerciendo la titularidad de la gubernatura.
 
 ##### Sección II · DE LAS FACULTADES Y OBLIGACIONES DEL GOBERNADOR
 
@@ -1905,51 +1905,51 @@ Son facultades y obligaciones del Gobernador:
 
 *REFORMADA, B.O. 10 DE MAYO DE 2003*
 
-Promulgar, cumplir y hacer cumplir las leyes federales
+I. Promulgar, cumplir y hacer cumplir las leyes federales
 
-Publicar, cumplir y hacer cumplir las leyes decretadas por el Congreso del Estado, proveyendo en la esfera administrativa a su exacta observancia;
+II. Publicar, cumplir y hacer cumplir las leyes decretadas por el Congreso del Estado, proveyendo en la esfera administrativa a su exacta observancia;
 
 *REFORMADA, B.O. 14 DE DICIEMBRE DE 2021*
 
-Nombrar y remover libremente a las Secretarias y los Secretarios del Despacho, y demás funcionarios y empleados del Poder Ejecutivo, cuyo nombramiento o remoción no estén determinados de otro modo en la Constitución o en las Leyes, observando el principio de paridad de género. La Ley Orgánica de la Administración Pública del Estado determinara las formas y modalidades para observar el principio de paridad de género en los nombramientos de las personas Titulares de las Secretarias del Despacho del Poder Ejecutivo Estatal.
+III. Nombrar y remover libremente a las Secretarias y los Secretarios del Despacho, y demás funcionarios y empleados del Poder Ejecutivo, cuyo nombramiento o remoción no estén determinados de otro modo en la Constitución o en las Leyes, observando el principio de paridad de género. La Ley Orgánica de la Administración Pública del Estado determinara las formas y modalidades para observar el principio de paridad de género en los nombramientos de las personas Titulares de las Secretarias del Despacho del Poder Ejecutivo Estatal.
 
 En caso de que los nombramientos y remociones de los Titulares de las Secretarías del Despacho se realicen en contravención a lo establecido en el párrafo anterior, se considerarán nulos de pleno derecho.
 
-(DEROGADA, B.O. 14 DE MARZO DE 2025)
+IV. (DEROGADA, B.O. 14 DE MARZO DE 2025)
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], B.O. 31 DE DICIEMBRE DE 2017*
 
-Presentar a consideración del Congreso del Estado, la propuesta para la designación del Procurador General de Justicia y Contralor General, y una vez ratificados, expedir los nombramientos respectivos, pudiéndolos remover libremente por causa justificada.
+V. Presentar a consideración del Congreso del Estado, la propuesta para la designación del Procurador General de Justicia y Contralor General, y una vez ratificados, expedir los nombramientos respectivos, pudiéndolos remover libremente por causa justificada.
 
 En el caso de que el Congreso del Estado resuelva no ratificar las propuestas de nombramiento efectuadas en dos ocasiones, podrá designarlos libremente;
 
 *REFORMADA, B.O. 6 DE ABRIL DE 1999*
 
-Recibir las renuncias de los Magistrados del Tribunal Superior de Justicia y turnarlas al Congreso del Estado.
+VI. Recibir las renuncias de los Magistrados del Tribunal Superior de Justicia y turnarlas al Congreso del Estado.
 
-Pedir la destitución de los funcionarios judiciales, en los casos que proceda conforme a lo dispuesto en esta Constitución y las leyes de la materia;
+VII. Pedir la destitución de los funcionarios judiciales, en los casos que proceda conforme a lo dispuesto en esta Constitución y las leyes de la materia;
 
-Conceder indulto a reos sentenciados por delitos del orden común;
+VIII. Conceder indulto a reos sentenciados por delitos del orden común;
 
-Conceder amnistías, siempre que se trate de delitos de la competencia de los Tribunales del Estado;
+IX. Conceder amnistías, siempre que se trate de delitos de la competencia de los Tribunales del Estado;
 
-Solicitar la protección de los Poderes de la Unión, de conformidad con el artículo 122 de la Constitución General de la República;
+X. Solicitar la protección de los Poderes de la Unión, de conformidad con el artículo 122 de la Constitución General de la República;
 
-Ejercer el derecho de veto en los términos de esta Constitución;
+XI. Ejercer el derecho de veto en los términos de esta Constitución;
 
 *REFORMADA, B.O. 30 DE ABRIL DE 2016*
 
-Salvaguardar la seguridad ciudadana, la conservación del orden y la paz pública, así como coordinar los cuerpos de seguridad pública del Estado y dar órdenes a la policía preventiva municipal en los casos que este juzgue como de fuerza mayor o alteración grave del orden público.
+XII. Salvaguardar la seguridad ciudadana, la conservación del orden y la paz pública, así como coordinar los cuerpos de seguridad pública del Estado y dar órdenes a la policía preventiva municipal en los casos que este juzgue como de fuerza mayor o alteración grave del orden público.
 
 *ADICIONADA, B.O. 30 DE ABRIL DE 2016*
 
 XII BIS.- Coordinarse con la Federación, otras Entidades Federativas y los Municipios en materia de seguridad, según lo dispuesto en el Marco Legal correspondiente.
 
-Ejercer las facultades que le otorga la Constitución Federal en relación a la Guardia Nacional;
+XIII. Ejercer las facultades que le otorga la Constitución Federal en relación a la Guardia Nacional;
 
 *ADICIONADA, B.O. 31 DE DICIEMBRE DE 2004*
 
-Publicar el Decreto de creación del Comité de Contribuyentes que prevé el Código Fiscal del Estado de Baja California Sur, y en términos del mismo.
+XIV. Publicar el Decreto de creación del Comité de Contribuyentes que prevé el Código Fiscal del Estado de Baja California Sur, y en términos del mismo.
 
 El Titular del Poder Ejecutivo podrá celebrar con los Municipios que así lo decidan, convenios en materia de coordinación fiscal.
 
@@ -1959,19 +1959,19 @@ Asimismo, el Gobernador del Estado por conducto de la Secretaría de Finanzas y 
 
 *DEROGADO CUARTO PÁRRAFO, B.O. 30 DE NOVIEMBRE DE 2023*
 
-Representar al Estado en las comisiones federales y en las comisiones interestatales regionales;
+XV. Representar al Estado en las comisiones federales y en las comisiones interestatales regionales;
 
-Ejercer actos de dominio del patrimonio del Estado en los términos de esta Constitución;
+XVI. Ejercer actos de dominio del patrimonio del Estado en los términos de esta Constitución;
 
 *ADICIONADA, B.O. 25 DE NOVIEMBRE DE 2006*
 
-Celebrar Contratos de Servicios de Largo Plazo, previa autorización del Congreso del Estado.
+XVI Bis. Celebrar Contratos de Servicios de Largo Plazo, previa autorización del Congreso del Estado.
 
-Ejercer el presupuesto de egresos;
+XVII. Ejercer el presupuesto de egresos;
 
 *REFORMADO PRIMER PÁRRAFO, B.O. 31 DE OCTUBRE DE 2016*
 
-Contratar obligaciones y empréstitos con la aprobación del Congreso del Estado, siempre que se destinen a inversiones públicas productivas y a su refinanciamiento o reestructura, mismas que deberán realizarse bajo las mejores condiciones del mercado, inclusive los que contraigan organismos descentralizados, empresas públicas y fideicomisos y así como otorgar garantías respecto al endeudamiento de los Municipios. Lo anterior, conforme a la ley de la materia, en el marco de lo previsto en la Constitución Política de los Estados Unidos Mexicanos, y por los conceptos y hasta por los montos que el Congreso del Estado apruebe.
+XVIII. Contratar obligaciones y empréstitos con la aprobación del Congreso del Estado, siempre que se destinen a inversiones públicas productivas y a su refinanciamiento o reestructura, mismas que deberán realizarse bajo las mejores condiciones del mercado, inclusive los que contraigan organismos descentralizados, empresas públicas y fideicomisos y así como otorgar garantías respecto al endeudamiento de los Municipios. Lo anterior, conforme a la ley de la materia, en el marco de lo previsto en la Constitución Política de los Estados Unidos Mexicanos, y por los conceptos y hasta por los montos que el Congreso del Estado apruebe.
 
 *ADICIONADO, B.O. 31 DE OCTUBRE DE 2016*
 
@@ -1983,99 +1983,99 @@ El Ejecutivo informará al Congreso del Estado del ejercicio de las facultades r
 
 *REFORMADA, B.O. 20 DE JUNIO DE 2006*
 
-Presentar al Congreso del Estado durante la segunda quincena del mes de octubre de cada año, la iniciativa de Ley de Ingresos y el Proyecto de Presupuesto de Egresos, que deberán regir durante el año siguiente;
+XIX. Presentar al Congreso del Estado durante la segunda quincena del mes de octubre de cada año, la iniciativa de Ley de Ingresos y el Proyecto de Presupuesto de Egresos, que deberán regir durante el año siguiente;
 
-Rendir al Congreso un informe anual del Estado que guarde la administración pública de la entidad;
+XX. Rendir al Congreso un informe anual del Estado que guarde la administración pública de la entidad;
 
-Presentar al Congreso, al término de su período constitucional, una memoria sobre el estado que guarden los asuntos públicos;
+XXI. Presentar al Congreso, al término de su período constitucional, una memoria sobre el estado que guarden los asuntos públicos;
 
 *REFORMADA, B.O. 14 DE MARZO DE 2025*
 
-Facilitar al Poder Judicial el auxilio que requiera para el ejercicio de sus funciones.
+XXII. Facilitar al Poder Judicial el auxilio que requiera para el ejercicio de sus funciones.
 
 *REFORMADA, B.O. 16 DE DICIEMBRE DE 1983*
 
-Mantener la administración pública en constante perfeccionamiento, adecuándola a las necesidades técnicas y humanas de la Entidad, expidiendo los decretos, reglamentos y acuerdos necesarios en el ámbito de su competencia.
+XXIII. Mantener la administración pública en constante perfeccionamiento, adecuándola a las necesidades técnicas y humanas de la Entidad, expidiendo los decretos, reglamentos y acuerdos necesarios en el ámbito de su competencia.
 
-Gestionar todo lo necesario ante las dependencias federales a efecto de que se cumplan totalmente en el Estado las leyes, impuestos o derechos que emanen de la Constitución General de la República;
+XXIV. Gestionar todo lo necesario ante las dependencias federales a efecto de que se cumplan totalmente en el Estado las leyes, impuestos o derechos que emanen de la Constitución General de la República;
 
-Promover el desarrollo económico del Estado buscando siempre que sea compartido y equilibrado entre los centros urbanos y los rurales;
+XXV. Promover el desarrollo económico del Estado buscando siempre que sea compartido y equilibrado entre los centros urbanos y los rurales;
 
-Fomentar la creación de industrias y empresas rurales, buscando la participación armónica de todos los factores de la producción;
+XXVI. Fomentar la creación de industrias y empresas rurales, buscando la participación armónica de todos los factores de la producción;
 
 *REFORMADA, B.O. 16 DE DICIEMBRE DE 1983*
 
-Participar con los ayuntamientos en la planificación del crecimiento de centros urbanos y de fraccionamientos, a fin de propiciar el desarrollo armónico y la convivencia social de la población.
+XXVII. Participar con los ayuntamientos en la planificación del crecimiento de centros urbanos y de fraccionamientos, a fin de propiciar el desarrollo armónico y la convivencia social de la población.
 
 *ADICIONADA, B.O. 12 DE DICIEMBRE DE 2018*
 
 XXVII BIS.- Decretar por causas de utilidad pública Áreas Naturales Protegidas y Zonas de Salvaguarda Territoriales para la Prevención de la Contaminación, en términos de lo dispuesto en la Ley de Equilibrio Ecológico y Protección del Ambiente vigente en la Entidad.
 
-Mejorar las condiciones económicas y sociales de vida de los campesinos, fomentando en ellos el arraigo a sus lugares de residencia;
+XXVIII. Mejorar las condiciones económicas y sociales de vida de los campesinos, fomentando en ellos el arraigo a sus lugares de residencia;
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2001*
 
-Celebrar convenios con el Gobierno Federal y con los Ayuntamientos del Estado para coordinar sus atribuciones en materias concurrentes, así como para la prestación eficaz de funciones y servicios públicos, y asumir la prestación temporal de los mismos, cuando los Ayuntamientos así lo soliciten, satisfaciendo las formalidades exigidas por esta Constitución y las Leyes que de ella emanen.
+XXIX. Celebrar convenios con el Gobierno Federal y con los Ayuntamientos del Estado para coordinar sus atribuciones en materias concurrentes, así como para la prestación eficaz de funciones y servicios públicos, y asumir la prestación temporal de los mismos, cuando los Ayuntamientos así lo soliciten, satisfaciendo las formalidades exigidas por esta Constitución y las Leyes que de ella emanen.
 
 *ADICIONADA, B.O. 20 DE DICIEMBRE DE 2015*
 
 XXIX BIS.- Ejercer a través de las Dependencias del Ejecutivo, las atribuciones que señalan el Código Civil, el de Comercio y demás Leyes y Reglamentos en materia de registro civil, registro público de la propiedad y del comercio y de control vehicular.
 
-Conocer de las designaciones que haga el Procurador y el Presidente del Tribunal Superior de Justicia;
+XXX. Conocer de las designaciones que haga el Procurador y el Presidente del Tribunal Superior de Justicia;
 
 *REFORMADA, B.O. 18 DE JUNIO DE 2009*
 
-Fomentar y promover el aprovechamiento integral y sustentable de los recursos naturales del Estado, a través del impulso, entre otras actividades, de la minería, la pesca, la acuacultura, las agropecuarias y el turismo, ejerciendo las atribuciones que en estas materias le confieran las disposiciones legales aplicables.
+XXXI. Fomentar y promover el aprovechamiento integral y sustentable de los recursos naturales del Estado, a través del impulso, entre otras actividades, de la minería, la pesca, la acuacultura, las agropecuarias y el turismo, ejerciendo las atribuciones que en estas materias le confieran las disposiciones legales aplicables.
 
-Prestar y vigilar el eficaz cumplimiento de los servicios sociales que desarrolle el Estado;
+XXXII. Prestar y vigilar el eficaz cumplimiento de los servicios sociales que desarrolle el Estado;
 
-Conceder licencia hasta por tres meses a funcionarios y empleados;
+XXXIII. Conceder licencia hasta por tres meses a funcionarios y empleados;
 
-Convocar a elecciones extraordinarias de diputados, cuando haya desaparecido el Poder Legislativo;
+XXXIV. Convocar a elecciones extraordinarias de diputados, cuando haya desaparecido el Poder Legislativo;
 
-Proponer al Congreso que convoque a elecciones, si lo juzga necesario, cuando por cualquier motivo desaparezca el Ayuntamiento, una vez integrado el Concejo Municipal;
+XXXV. Proponer al Congreso que convoque a elecciones, si lo juzga necesario, cuando por cualquier motivo desaparezca el Ayuntamiento, una vez integrado el Concejo Municipal;
 
 *REFORMADA, B.O. 30 DE MAYO DE 2017*
 
-Legalizar y certificar los títulos profesionales o de grado, con sujeción a la Ley respectiva.
+XXXVI. Legalizar y certificar los títulos profesionales o de grado, con sujeción a la Ley respectiva.
 
-Nombrar representantes fuera del Estado para la gestión de los negocios del mismo;
+XXXVII. Nombrar representantes fuera del Estado para la gestión de los negocios del mismo;
 
-Actuar como árbitro en los conflictos que se susciten entre los municipios y miembros del ayuntamiento;
+XXXVIII. Actuar como árbitro en los conflictos que se susciten entre los municipios y miembros del ayuntamiento;
 
-Otorgar patentes de notario, con sujeción a la ley respectiva;
+XXXIX. Otorgar patentes de notario, con sujeción a la ley respectiva;
 
-Tomar las medidas necesarias en casos de desastres y situaciones económicas difíciles o urgentes;
+XL. Tomar las medidas necesarias en casos de desastres y situaciones económicas difíciles o urgentes;
 
 *REFORMADA, B.O. 16 DE DICIEMBRE DE 1983*
 
-Cuidar que el funcionamiento de los servicios públicos en todo el Estado, sea uniforme en cuanto a formalidades y expedición de documentos, y en su caso, exigir y obtener del ayuntamiento respectivo, la inmediata eliminación de cualquier deficiencia o anomalía que se advierta en los procedimientos o en el desempeño de las labores de los servidores públicos.
+XLI. Cuidar que el funcionamiento de los servicios públicos en todo el Estado, sea uniforme en cuanto a formalidades y expedición de documentos, y en su caso, exigir y obtener del ayuntamiento respectivo, la inmediata eliminación de cualquier deficiencia o anomalía que se advierta en los procedimientos o en el desempeño de las labores de los servidores públicos.
 
-Promover el desarrollo cultural, artístico, deportivo, científico y tecnológico de la entidad; y
+XLII. Promover el desarrollo cultural, artístico, deportivo, científico y tecnológico de la entidad; y
 
 *ADICIONADA [N. DE E. REFORMADA], B.O. 20 DE ABRIL DE 1991*
 
-Promover y vigilar el saneamiento al medio ambiente y realizar las acciones necesarias para lograr la preservación del equilibrio ecológico en el territorio del estado, en los términos de la ley de la materia.
+XLIII. Promover y vigilar el saneamiento al medio ambiente y realizar las acciones necesarias para lograr la preservación del equilibrio ecológico en el territorio del estado, en los términos de la ley de la materia.
 
 *REFORMADA, B.O. 28 DE FEBRERO DE 2017*
 
-Proponer al Congreso del Estado los aspirantes al puesto de Magistrado o Magistrados según se requiera en cada caso, del Tribunal Estatal de Justicia Administrativa, dentro de los diez días siguientes o previos, de acuerdo al caso, al que deba hacerse la designación, ya sea por primera vez o que por renuncia, muerte o remoción se desocupe el cargo, y una vez elegido éste, expedir el nombramiento respectivo;
+XLIV. Proponer al Congreso del Estado los aspirantes al puesto de Magistrado o Magistrados según se requiera en cada caso, del Tribunal Estatal de Justicia Administrativa, dentro de los diez días siguientes o previos, de acuerdo al caso, al que deba hacerse la designación, ya sea por primera vez o que por renuncia, muerte o remoción se desocupe el cargo, y una vez elegido éste, expedir el nombramiento respectivo;
 
 *REFORMADA, B.O. 6 DE ABRIL DE 1999*
 
-Nombrar a los miembros del Consejo Tutelar para Menores en los términos que disponga la Ley de la materia
+XLV. Nombrar a los miembros del Consejo Tutelar para Menores en los términos que disponga la Ley de la materia
 
 *ADICIONADA, B.O. 31 DE DICIEMBRE DE 2000*
 
-Publicar los días 15 de Junio y 15 de Diciembre de cada año, en el Boletín Oficial del Gobierno del Estado y en el periódico local de mayor circulación, las fórmulas y criterios de asignación, así como los montos de las Participaciones Federales y Estatales otorgadas a los Municipios.
+XLVI. Publicar los días 15 de Junio y 15 de Diciembre de cada año, en el Boletín Oficial del Gobierno del Estado y en el periódico local de mayor circulación, las fórmulas y criterios de asignación, así como los montos de las Participaciones Federales y Estatales otorgadas a los Municipios.
 
 *ADICIONADA, B.O. 10 DE JUNIO DE 2000) (F. DE E., B.O. 31 DE JULIO DE 2000*
 
-Solicitar al Consejo Estatal Electoral someta a plebiscito, en los términos que disponga la ley, propuestas de actos o decisiones de Gobierno consideradas como trascendentes para la vida pública del Estado.
+XLVII. Solicitar al Consejo Estatal Electoral someta a plebiscito, en los términos que disponga la ley, propuestas de actos o decisiones de Gobierno consideradas como trascendentes para la vida pública del Estado.
 
 *REFORMADA, B.O. 10 DE JUNIO DE 2000*
 
-Las demás que señalen esta Constitución y sus leyes.
+XLVIII. Las demás que señalen esta Constitución y sus leyes.
 
 ##### Sección III · DE LAS DEPENDENCIAS DEL EJECUTIVO
 
@@ -2101,19 +2101,19 @@ Para ser Secretario de Despacho, se requiere:
 
 *REFORMADA, B.O. 23 DE SEPTIEMBRE DE 2015*
 
-Ser ciudadano mexicano, en pleno ejercicio de sus derechos políticos y civiles;
+I. Ser ciudadano mexicano, en pleno ejercicio de sus derechos políticos y civiles;
 
 *REFORMADA, B.O. 20 DE MAYO DE 1987*
 
-Tener 25 años de edad como mínimo.
+II. Tener 25 años de edad como mínimo.
 
 *REFORMADA, B.O. 20 DE MAYO DE 1987*
 
-Tener modo honesto de vivir. Y
+III. Tener modo honesto de vivir. Y
 
 *REFORMADA, B.O. 20 DE MAYO DE 1987*
 
-No haber sido condenado por delitos intencionales y oficiales.
+IV. No haber sido condenado por delitos intencionales y oficiales.
 
 ###### Artículo 83.
 
@@ -2121,17 +2121,17 @@ No haber sido condenado por delitos intencionales y oficiales.
 
 Son facultades y obligaciones del Secretario General de Gobierno:
 
-Suplir al Gobernador en sus faltas temporales, no mayores de treinta días.
+I. Suplir al Gobernador en sus faltas temporales, no mayores de treinta días.
 
-Coordinar las actividades de las diferentes Dependencias del Gobierno del Estado y resolver, previo acuerdo con el Gobernador, los conflictos de competencia que pudieran surgir entre ellas.
+II. Coordinar las actividades de las diferentes Dependencias del Gobierno del Estado y resolver, previo acuerdo con el Gobernador, los conflictos de competencia que pudieran surgir entre ellas.
 
-Cumplir y hacer cumplir los acuerdos, órdenes, circulares y demás disposiciones del Gobierno del Estado.
+III. Cumplir y hacer cumplir los acuerdos, órdenes, circulares y demás disposiciones del Gobierno del Estado.
 
-Firmar los acuerdos dictados por el Gobernador del Estado, así como los contratos que celebre. Sin este requisito no surtirán efectos legales.
+IV. Firmar los acuerdos dictados por el Gobernador del Estado, así como los contratos que celebre. Sin este requisito no surtirán efectos legales.
 
-Representar al Gobernador del Estado cuand0 (sic) éste lo estime conveniente, ante las Autoridades de la Federación, de las Entidades Federativas y de los Municipios del Estado; y
+V. Representar al Gobernador del Estado cuand0 (sic) éste lo estime conveniente, ante las Autoridades de la Federación, de las Entidades Federativas y de los Municipios del Estado; y
 
-Las demás que les confieran las Leyes.
+VI. Las demás que les confieran las Leyes.
 
 ###### Artículo 84.
 
@@ -2141,39 +2141,39 @@ Para que una persona pueda ser titular de la Procuraduría General de Justicia d
 
 *REFORMADA, B.O. 23 DE SEPTIEMBRE DE 2015*
 
-Ser ciudadano mexicano, en pleno ejercicio de sus derechos políticos y civiles;
+I. Ser ciudadano mexicano, en pleno ejercicio de sus derechos políticos y civiles;
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2010*
 
-Tener 35 años cumplidos el día de la designación;
+II. Tener 35 años cumplidos el día de la designación;
 
 *REFORMADA, B.O. 28 DE FEBRERO DE 2017*
 
-Ser de notoria buena conducta, no haber sido condenado por sentencia irrevocable por delito doloso, ni estar vinculado a proceso penal
+III. Ser de notoria buena conducta, no haber sido condenado por sentencia irrevocable por delito doloso, ni estar vinculado a proceso penal
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2010*
 
-Tener Título de Licenciado en Derecho, expedido por Institución legalmente facultada para ello; con Cedula Profesional, y tener como mínimo 10 años de ejercicio profesional;
+IV. Tener Título de Licenciado en Derecho, expedido por Institución legalmente facultada para ello; con Cedula Profesional, y tener como mínimo 10 años de ejercicio profesional;
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2010*
 
-No estar suspendido, inhabilitado o hubiese sido destituido por resolución firme como servidor público en esta o en cualquier otra entidad federativa o de la Administración Pública Federal;
+V. No estar suspendido, inhabilitado o hubiese sido destituido por resolución firme como servidor público en esta o en cualquier otra entidad federativa o de la Administración Pública Federal;
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2010*
 
-Haber cumplido con el servicio militar nacional;
+VI. Haber cumplido con el servicio militar nacional;
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2010*
 
-Gozar de buena salud; y
+VII. Gozar de buena salud; y
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2010*
 
-Abstenerse de hacer uso ilícito de sustancias psicotrópicas, estupefacientes u otras que produzcan efectos similares, ni padecer alcoholismo.
+VIII. Abstenerse de hacer uso ilícito de sustancias psicotrópicas, estupefacientes u otras que produzcan efectos similares, ni padecer alcoholismo.
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2017*
 
-Previamente a su ratificación o no ratificación deberá presentar y aprobar las evaluaciones de control de confianza que se determinen en el marco del Sistema Nacional de Seguridad Pública.
+IX. Previamente a su ratificación o no ratificación deberá presentar y aprobar las evaluaciones de control de confianza que se determinen en el marco del Sistema Nacional de Seguridad Pública.
 
 *[N. DE E. PERTENECE A LA FRACCIÓN IX, B.O. 31 DE DICIEMBRE DE 2017]*
 
@@ -2187,11 +2187,11 @@ A. El Ministerio Público estará a cargo del Procurador General de Justicia, Fi
 
 Son atribuciones del Ministerio Público:
 
-Ejercitar ante los Tribunales del Estado, las acciones que correspondan contra las personas que violen las Leyes de interés público.
+I. Ejercitar ante los Tribunales del Estado, las acciones que correspondan contra las personas que violen las Leyes de interés público.
 
-Intervenir en la forma y términos que la Ley disponga, en los juicios que afecten a personas a quienes la Ley otorga especial protección.
+II. Intervenir en la forma y términos que la Ley disponga, en los juicios que afecten a personas a quienes la Ley otorga especial protección.
 
-Defender los intereses del Estado ante los Tribunales, excepto en lo relativo a la Hacienda Pública.
+III. Defender los intereses del Estado ante los Tribunales, excepto en lo relativo a la Hacienda Pública.
 
 Es facultad del Procurador General de Justicia del Estado proponer al Consejo Estatal de Seguridad Pública del Estado, los criterios de política criminal necesarios para el mejoramiento de la seguridad pública, procuración e impartición de justicia en el Estado Libre y Soberano de Baja California Sur.
 
@@ -2201,15 +2201,15 @@ El titular de la Fiscalía Especializada en materia de Combate a la Corrupción 
 
 El Congreso del Estado a través de la Mesa Directiva llamará a integrar una Comisión de Selección, conformada por:
 
-Un representante del Poder Judicial del Estado;
+a) Un representante del Poder Judicial del Estado;
 
-El Presidente del Comité de Participación Ciudadana del Sistema Estatal Anticorrupción;
+b) El Presidente del Comité de Participación Ciudadana del Sistema Estatal Anticorrupción;
 
-Un representante de la Universidad Autónoma de Baja California Sur;
+c) Un representante de la Universidad Autónoma de Baja California Sur;
 
-Un representante de la Asociación o Colegio de Abogados con mayor número de miembros en el Estado; y
+d) Un representante de la Asociación o Colegio de Abogados con mayor número de miembros en el Estado; y
 
-Un representante de la Procuraduría General de Justicia.
+e) Un representante de la Procuraduría General de Justicia.
 
 Una vez integrada la Comisión de Selección, ésta emitirá la convocatoria para los interesados a formar parte de la terna a ocupar el cargo de Fiscal especializado en combate a la corrupción para el Estado de Baja California Sur, la cual contendrá los requisitos que se determinan en el artículo 84 de esta Constitución.
 
@@ -2297,9 +2297,9 @@ El Tribunal de Disciplina Judicial evaluará el desempeño de las Magistradas y 
 
 La ley señalará las áreas intervinientes en los procesos de evaluación y seguimiento de resultados, garantizando la imparcialidad y objetividad de las personas evaluadoras, así como los procedimientos para ordenar las siguientes medidas correctivas o sancionadoras cuando la evaluación resulte insatisfactoria:
 
-Medidas de fortalecimiento, consistentes en actividades de capacitación otras tendientes a reforzar los conocimientos o competencias de la persona evaluada, a cuyo término se aplicará una nueva evaluación, y
+a) Medidas de fortalecimiento, consistentes en actividades de capacitación otras tendientes a reforzar los conocimientos o competencias de la persona evaluada, a cuyo término se aplicará una nueva evaluación, y
 
-Cuando la persona servidora pública no acredite favorablemente la evaluación que derive de las medidas correctivas ordenadas o se niegue a acatarlas, el Tribunal podrá ordenar su suspensión de hasta un año y determinar las acciones y condiciones para su restitución. Transcurrido el año de suspensión sin acreditar satisfactoriamente la evaluación, el Tribunal resolverá de manera fundada y motivada la destitución de la persona servidora pública, sin responsabilidad para el Poder Judicial.
+b) Cuando la persona servidora pública no acredite favorablemente la evaluación que derive de las medidas correctivas ordenadas o se niegue a acatarlas, el Tribunal podrá ordenar su suspensión de hasta un año y determinar las acciones y condiciones para su restitución. Transcurrido el año de suspensión sin acreditar satisfactoriamente la evaluación, el Tribunal resolverá de manera fundada y motivada la destitución de la persona servidora pública, sin responsabilidad para el Poder Judicial.
 
 Las Magistradas y los Magistrados del Tribunal de Disciplina Judicial ejercerán su función con independencia e imparcialidad. Durante su encargo, sólo podrán ser removidos en los términos del Título Noveno de esta Constitución.
 
@@ -2341,55 +2341,55 @@ El desempeño de la función jurisdiccional corresponde a:
 
 *REFORMADA, B.O. 6 DE FEBRERO DE 2002*
 
-El Tribunal Superior de Justicia.
+I. El Tribunal Superior de Justicia.
 
-(DEROGADA, B.O. 27 DE JUNIO DE 2014)
-
-*REFORMADA, B.O. 11 DE JULIO DE 2024*
-
-Las y los Jueces de Primera Instancia.
+II. (DEROGADA, B.O. 27 DE JUNIO DE 2014)
 
 *REFORMADA, B.O. 11 DE JULIO DE 2024*
 
-Las y los Jueces Menores.
+III. Las y los Jueces de Primera Instancia.
 
 *REFORMADA, B.O. 11 DE JULIO DE 2024*
 
-Las y los Jueces de Paz.
+IV. Las y los Jueces Menores.
+
+*REFORMADA, B.O. 11 DE JULIO DE 2024*
+
+V. Las y los Jueces de Paz.
 
 *REFORMADA, B.O. 6 DE FEBRERO DE 2002*
 
-Los árbitros.
+VI. Los árbitros.
 
-(DEROGADA, B.O. 6 DE FEBRERO DE 2002)
+VII. (DEROGADA, B.O. 6 DE FEBRERO DE 2002)
 
 *REFORMADA, B.O. 11 DE JULIO DE 2024*
 
-Las y los Jueces de Control.
+VIII. Las y los Jueces de Control.
 
 *ADICIONADA, B.O. 10 DE ABRIL DE 2013*
 
-El Tribunal de Juicio Oral.
+IX. El Tribunal de Juicio Oral.
 
 *REFORMADA, B.O. 11 DE JULIO DE 2024*
 
-Las y los Jueces Especializados en Justicia para Adolescentes
+X. Las y los Jueces Especializados en Justicia para Adolescentes
 
 *REFORMADA, B.O. 11 DE JULIO DE 2024*
 
-Las y los Jueces de Ejecución;
+XI. Las y los Jueces de Ejecución;
 
 *REFORMADA, B.O. 11 DE JULIO DE 2024*
 
-Las y los Jueces en materia laboral;
+XII. Las y los Jueces en materia laboral;
 
 *REFORMADA [N. DE E. ADICIONADA], B.O. 11 DE JULIO DE 2024*
 
-Las y los Jueces Especializados en Violencia contra las Mujeres; y
+XIII. Las y los Jueces Especializados en Violencia contra las Mujeres; y
 
 *ADICIONADA [N. DE E. REUBICADA], B.O. 11 DE JULIO DE 2024*
 
-Los demás funcionarios y auxiliares de la administración de Justicia.
+XIV. Los demás funcionarios y auxiliares de la administración de Justicia.
 
 *REFORMADO, B.O. 14 DE MARZO DE 2025*
 
@@ -2415,27 +2415,27 @@ Para ser Magistrada o Magistrado del Tribunal Superior de Justicia, así como Ju
 
 *REFORMADA, B.O. 14 DE DICIEMBRE DE 2021*
 
-Ser ciudadana o ciudadano, en pleno ejercicio de sus derechos políticos y civiles y haber residido en el Estado durante los dos años anteriores al día de la designación.
+I. Ser ciudadana o ciudadano, en pleno ejercicio de sus derechos políticos y civiles y haber residido en el Estado durante los dos años anteriores al día de la designación.
 
-(DEROGADA, B.O. 14 DE MARZO DE 2025)
+II. (DEROGADA, B.O. 14 DE MARZO DE 2025)
 
 *REFORMADA, B.O. 14 DE MARZO DE 2025*
 
-Poseer el día de la publicación de la convocatoria señalada en la fracción I del artículo 96 de esta Constitución título profesional de licenciado en derecho expedido legalmente, un promedio general de calificación de cuando menos ocho puntos o su equivalente y de nueve puntos o su equivalente en las materias relacionadas con el cargo al que se postula en la licenciatura, especialidad, maestría o doctorado, y práctica profesional de cuando menos cinco años en el ejercicio de la actividad jurídica;
+III. Poseer el día de la publicación de la convocatoria señalada en la fracción I del artículo 96 de esta Constitución título profesional de licenciado en derecho expedido legalmente, un promedio general de calificación de cuando menos ocho puntos o su equivalente y de nueve puntos o su equivalente en las materias relacionadas con el cargo al que se postula en la licenciatura, especialidad, maestría o doctorado, y práctica profesional de cuando menos cinco años en el ejercicio de la actividad jurídica;
 
 *REFORMADA, B.O. 20 DE FEBRERO DE 1988*
 
-Gozar de buena reputación y no haber sido condenado por delito que amerite pena corporal de más de un año de prisión; pero si se tratare de robo, fraude, falsificación, abuso de confianza u otro que lastime seriamente la buena fama en el concepto público, inhabilitará para el cargo, cualquiera que haya sido la pena, y
+IV. Gozar de buena reputación y no haber sido condenado por delito que amerite pena corporal de más de un año de prisión; pero si se tratare de robo, fraude, falsificación, abuso de confianza u otro que lastime seriamente la buena fama en el concepto público, inhabilitará para el cargo, cualquiera que haya sido la pena, y
 
 *REFORMADA, B.O. 28 DE FEBRERO DE 2017*
 
-No haber sido Secretario de Despacho del Poder Ejecutivo, Contralor General, Procurador General de Justicia, Fiscal Especializado en materia de Combate a la Corrupción, Diputado Local o Presidente Municipal, durante el año previo al día de la designación.
+V. No haber sido Secretario de Despacho del Poder Ejecutivo, Contralor General, Procurador General de Justicia, Fiscal Especializado en materia de Combate a la Corrupción, Diputado Local o Presidente Municipal, durante el año previo al día de la designación.
 
-(DEROGADA, B.O. 24 DE DICIEMBRE DE 2008)
+VI. (DEROGADA, B.O. 24 DE DICIEMBRE DE 2008)
 
 *REFORMADO Y REUBICADO [N. DE E. ANTES ÚLTIMA PÁRRAFO DEL ARTÍCULO], B.O. 14 DE MARZO DE 2025*
 
-En el Caso de las Magistradas y Magistrados, haber residido en el Estado de Baja California Sur, durante los dos años anteriores al día de la publicación de la convocatoria señalada en la fracción I del artículo 92 de esta Constitución y tratándose de las Juezas y Jueces haber residido en el Estado de Baja California Sur, durante el año anterior al día de la publicación de la citada convocatoria.
+VII. En el Caso de las Magistradas y Magistrados, haber residido en el Estado de Baja California Sur, durante los dos años anteriores al día de la publicación de la convocatoria señalada en la fracción I del artículo 92 de esta Constitución y tratándose de las Juezas y Jueces haber residido en el Estado de Baja California Sur, durante el año anterior al día de la publicación de la citada convocatoria.
 
 *ADICIONADO, B.O. 14 DE MARZO DE 2025*
 
@@ -2451,23 +2451,23 @@ Para ser Magistrada o Magistrado del Tribunal de Disciplina Judicial se requiere
 
 *ADICIONADA, B.O. 14 DE MARZO DE 2025*
 
-Ser ciudadana o ciudadano, en pleno ejercicio de sus derechos políticos y civiles y haber residido en el Estado durante los dos años anteriores al día de la designación.
+I. Ser ciudadana o ciudadano, en pleno ejercicio de sus derechos políticos y civiles y haber residido en el Estado durante los dos años anteriores al día de la designación.
 
 *ADICIONADA, B.O. 14 DE MARZO DE 2025*
 
-Poseer el día de la publicación de la convocatoria señalada en la fracción I del artículo 96 de esta Constitución título profesional de licenciado en derecho o carrera afín expedido legalmente y práctica profesional de cuando menos cinco años en el ejercicio de la actividad profesional.
+II. Poseer el día de la publicación de la convocatoria señalada en la fracción I del artículo 96 de esta Constitución título profesional de licenciado en derecho o carrera afín expedido legalmente y práctica profesional de cuando menos cinco años en el ejercicio de la actividad profesional.
 
 *ADICIONADA, B.O. 14 DE MARZO DE 2025*
 
-No haber sido condenado por delito que amerite pena corporal de más de un año de prisión; pero si se tratare de robo, fraude, falsificación, abuso de confianza u otro que lastime seriamente la buena fama en el concepto público, inhabilitará para el cargo, cualquiera que haya sido la pena.
+III. No haber sido condenado por delito que amerite pena corporal de más de un año de prisión; pero si se tratare de robo, fraude, falsificación, abuso de confianza u otro que lastime seriamente la buena fama en el concepto público, inhabilitará para el cargo, cualquiera que haya sido la pena.
 
 *ADICIONADA, B.O. 14 DE MARZO DE 2025*
 
-No haber sido Secretaria o Secretario de Despacho del Poder Ejecutivo, Contralora o Contralor General, Procuradora o Procurador General de Justicia, Fiscal Especializado en materia de Combate a la Corrupción, Diputada o Diputado Local o Presidenta o Presidente Municipal, Gobernadora o Gobernador, durante el año previo al día de la designación.
+IV. No haber sido Secretaria o Secretario de Despacho del Poder Ejecutivo, Contralora o Contralor General, Procuradora o Procurador General de Justicia, Fiscal Especializado en materia de Combate a la Corrupción, Diputada o Diputado Local o Presidenta o Presidente Municipal, Gobernadora o Gobernador, durante el año previo al día de la designación.
 
 *ADICIONADA, B.O. 14 DE MARZO DE 2025*
 
-Haber residido en el Estado de Baja California Sur, durante los dos años anteriores al día de la publicación de la convocatoria señalada en la fracción I del artículo 92 de esta Constitución.
+V. Haber residido en el Estado de Baja California Sur, durante los dos años anteriores al día de la publicación de la convocatoria señalada en la fracción I del artículo 92 de esta Constitución.
 
 ###### Artículo 92.
 
@@ -2481,29 +2481,29 @@ Las Magistradas y Magistrados del Tribunal Superior de Justicia del Estado, Magi
 
 *ADICIONADA, B.O. 14 DE MARZO DE 2025*
 
-El Congreso del Estado de Baja California Sur publicará la convocatoria para la integración del listado de candidaturas dentro de los treinta días naturales siguientes a la instalación del Primer Periodo Ordinario de Sesiones del año anterior al de la elección que corresponda, que contendrá las etapas completas del procedimiento, sus fechas y plazos improrrogables y los cargos a elegir. El Órgano de Administración Judicial hará del conocimiento del Congreso del Estado los cargos sujetos a elección, la especialización por materia, el Partido Judicial respectivo y demás información que requiera;
+I. El Congreso del Estado de Baja California Sur publicará la convocatoria para la integración del listado de candidaturas dentro de los treinta días naturales siguientes a la instalación del Primer Periodo Ordinario de Sesiones del año anterior al de la elección que corresponda, que contendrá las etapas completas del procedimiento, sus fechas y plazos improrrogables y los cargos a elegir. El Órgano de Administración Judicial hará del conocimiento del Congreso del Estado los cargos sujetos a elección, la especialización por materia, el Partido Judicial respectivo y demás información que requiera;
 
 *ADICIONADA, B.O. 14 DE MARZO DE 2025*
 
-Los Poderes del Estado postularán el número de candidaturas que corresponda a cada cargo conforme al párrafo segundo de la fracción IV del presente artículo. Para la evaluación y selección de sus postulaciones, observará lo siguiente:
+II. Los Poderes del Estado postularán el número de candidaturas que corresponda a cada cargo conforme al párrafo segundo de la fracción IV del presente artículo. Para la evaluación y selección de sus postulaciones, observará lo siguiente:
 
-Los Poderes del Estado establecerán mecanismos públicos, abiertos, transparentes, inclusivos y accesibles que permitan la participación de todas las personas interesadas que acrediten los requisitos establecidos en esta Constitución y en las leyes, las personas interesadas presentaran un ensayo de tres cuartillas donde justifiquen los motivos de su postulación y remitan cinco cartas de referencia de sus vecinos, colegas o personas que respalden su idoneidad para desempeñar el cargo;
+a) Los Poderes del Estado establecerán mecanismos públicos, abiertos, transparentes, inclusivos y accesibles que permitan la participación de todas las personas interesadas que acrediten los requisitos establecidos en esta Constitución y en las leyes, las personas interesadas presentaran un ensayo de tres cuartillas donde justifiquen los motivos de su postulación y remitan cinco cartas de referencia de sus vecinos, colegas o personas que respalden su idoneidad para desempeñar el cargo;
 
-Cada Poder integrará un Comité de Evaluación conformado por tres personas reconocidas en la actividad jurídica que recibirá los expedientes de las personas aspirantes, evaluará el cumplimiento de los requisitos constitucionales y legales e identificará a las personas mejor evaluadas que cuenten con los conocimientos técnicos necesarios para el desempeño del cargo y se hayan distinguido por su honestidad, buena fama pública, competencia y antecedentes académicos y profesionales en el ejercicio de la actividad jurídica, y
+b) Cada Poder integrará un Comité de Evaluación conformado por tres personas reconocidas en la actividad jurídica que recibirá los expedientes de las personas aspirantes, evaluará el cumplimiento de los requisitos constitucionales y legales e identificará a las personas mejor evaluadas que cuenten con los conocimientos técnicos necesarios para el desempeño del cargo y se hayan distinguido por su honestidad, buena fama pública, competencia y antecedentes académicos y profesionales en el ejercicio de la actividad jurídica, y
 
-Los Comités de Evaluación integrarán un listado de hasta seis personas mejor evaluadas para cada cargo en los casos de Magistradas y Magistrados del Tribunal Superior de Justicia del Estado, Magistradas y Magistrados del Tribunal de Disciplina Judicial, y de hasta seis personas mejor evaluadas para cada cargo en los casos de Juezas y Jueces.
+c) Los Comités de Evaluación integrarán un listado de hasta seis personas mejor evaluadas para cada cargo en los casos de Magistradas y Magistrados del Tribunal Superior de Justicia del Estado, Magistradas y Magistrados del Tribunal de Disciplina Judicial, y de hasta seis personas mejor evaluadas para cada cargo en los casos de Juezas y Jueces.
 
 Posteriormente, depurarán dicho listado mediante insaculación pública para ajustarlo a dos postulaciones para cada cargo, observando la paridad de género. Ajustados los listados, los Comités los remitirán a la autoridad que represente a cada Poder del Estado para su aprobación y envío al Congreso del Estado.
 
 *ADICIONADA, B.O. 14 DE MARZO DE 2025*
 
-El Congreso del Estado recibirá las postulaciones y remitirá los listados al Instituto Estatal Electoral a más tardar el 12 de febrero del año de la elección que corresponda, a efecto de que organice el proceso electivo.
+III. El Congreso del Estado recibirá las postulaciones y remitirá los listados al Instituto Estatal Electoral a más tardar el 12 de febrero del año de la elección que corresponda, a efecto de que organice el proceso electivo.
 
 Las personas candidatas podrán ser postuladas simultáneamente por uno o varios Poderes del Estado, siempre que aspiren al mismo cargo. Los Poderes que no remitan sus postulaciones al término del plazo previsto en la convocatoria no podrán hacerlo posteriormente, y
 
 *ADICIONADA, B.O. 14 DE MARZO DE 2025*
 
-El Instituto Estatal Electoral efectuará los cómputos de la elección, publicará los resultados y entregará las constancias de mayoría a las candidaturas que obtengan el mayor número de votos, asignando los cargos alternadamente entre mujeres y hombres. También declarará la validez de la elección y enviará sus resultados al Tribunal Estatal Electoral, quien resolverá las impugnaciones antes de que el Congreso del Estado instale el primer periodo ordinario de sesiones del año de la elección que corresponda, fecha en que las personas aspirantes electas tomarán protesta de su encargo ante dicho órgano legislativo.
+IV. El Instituto Estatal Electoral efectuará los cómputos de la elección, publicará los resultados y entregará las constancias de mayoría a las candidaturas que obtengan el mayor número de votos, asignando los cargos alternadamente entre mujeres y hombres. También declarará la validez de la elección y enviará sus resultados al Tribunal Estatal Electoral, quien resolverá las impugnaciones antes de que el Congreso del Estado instale el primer periodo ordinario de sesiones del año de la elección que corresponda, fecha en que las personas aspirantes electas tomarán protesta de su encargo ante dicho órgano legislativo.
 
 *REFORMADO, B.O. 14 DE MARZO DE 2025*
 
@@ -2541,43 +2541,43 @@ La duración de las campañas para los cargos señalados en el presente artícul
 
 Podrán las Magistradas y Magistrados ser privados de sus cargos en los siguientes casos:
 
-(DEROGADA, B.O. 14 DE MARZO DE 2025)
+I. (DEROGADA, B.O. 14 DE MARZO DE 2025)
 
 *REFORMADA, B.O. 20 DE DICIEMBRE DE 2010*
 
-Por incapacidad física o mental que impida el buen desempeño de sus funciones;
+II. Por incapacidad física o mental que impida el buen desempeño de sus funciones;
 
 *REFORMADA, B.O. 14 DE MARZO DE 2025*
 
-Cuando no conserven los requisitos establecidos para su nombramiento, previstos en el artículo 91 de esta constitución;
+III. Cuando no conserven los requisitos establecidos para su nombramiento, previstos en el artículo 91 de esta constitución;
 
 *REFORMADA, B.O. 20 DE DICIEMBRE DE 2010*
 
-Incurran en faltas de probidad u honradez, mala conducta o negligencia en el desempeño de sus labores;
+IV. Incurran en faltas de probidad u honradez, mala conducta o negligencia en el desempeño de sus labores;
 
 *REFORMADA, B.O. 20 DE DICIEMBRE DE 2010*
 
-Si no gozan de buena reputación con motivo del ejercicio de su encargo;
+V. Si no gozan de buena reputación con motivo del ejercicio de su encargo;
 
 *REFORMADA, B.O. 20 DE DICIEMBRE DE 2010*
 
-Sean condenados por sentencia ejecutoriada en juicio de responsabilidad administrativa de servidores públicos o juicio político que los inhabilite o destituya, en los casos que éstos procedan;
+VI. Sean condenados por sentencia ejecutoriada en juicio de responsabilidad administrativa de servidores públicos o juicio político que los inhabilite o destituya, en los casos que éstos procedan;
 
 *REFORMADA, B.O. 20 DE DICIEMBRE DE 2010*
 
-Sean jubilados en los términos legales o renuncien a su puesto;
+VII. Sean jubilados en los términos legales o renuncien a su puesto;
 
 *REFORMADA, B.O. 14 DE MARZO DE 2025*
 
-Cuando desempeñen otro empleo o encargo de la Federación, del Estado, de algún municipio o particulares, salvo los cargos honoríficos en las instituciones educativas o en asociaciones científicas, literarias o de beneficencia;
+VIII. Cuando desempeñen otro empleo o encargo de la Federación, del Estado, de algún municipio o particulares, salvo los cargos honoríficos en las instituciones educativas o en asociaciones científicas, literarias o de beneficencia;
 
 *REFORMADA, B.O. 20 DE DICIEMBRE DE 2010*
 
-En los demás casos que establezca esta constitución y la Ley de Responsabilidades de los Servidores Públicos del Estado; y
+IX. En los demás casos que establezca esta constitución y la Ley de Responsabilidades de los Servidores Públicos del Estado; y
 
 *REFORMADA, B.O. 20 DE DICIEMBRE DE 2010*
 
-No excusarse de conocer los asuntos de los que tenga conocimiento que está impedido conforme a la ley
+X. No excusarse de conocer los asuntos de los que tenga conocimiento que está impedido conforme a la ley
 
 *REFORMADO, B.O. 14 DE MARZO DE 2025*
 
@@ -2629,51 +2629,51 @@ Son facultades del Pleno del Tribunal Superior de Justicia:
 
 *REFORMADA [N. DE E. ADICIONADA], B.O. 14 DE MARZO DE 2025*
 
-Expedir acuerdos generales, a fin de lograr una adecuada distribución de los asuntos que competa conocer al Tribunal Superior de Justicia del Estado.
+I. Expedir acuerdos generales, a fin de lograr una adecuada distribución de los asuntos que competa conocer al Tribunal Superior de Justicia del Estado.
 
-Conocer de los recursos de apelación, queja y cualesquiera otros señalados en las leyes comunes;
+II. Conocer de los recursos de apelación, queja y cualesquiera otros señalados en las leyes comunes;
 
-(DEROGADA, B.O. 31 DE DICIEMBRE DE 2016)
+III. (DEROGADA, B.O. 31 DE DICIEMBRE DE 2016)
 
-(DEROGADA, B.O. 31 DE DICIEMBRE DE 2016)
+IV. (DEROGADA, B.O. 31 DE DICIEMBRE DE 2016)
 
 *REFORMADA, B.O. 31 DE JULIO DE 2016*
 
-Discutir, modificar y aprobar en su caso y ejercer de manera autónoma el presupuesto de egresos del Tribunal, que para el ejercicio anual proponga su Presidente, el que se integrará al presupuesto del Poder Judicial para que a través del Ejecutivo se someta a la aprobación del Congreso del Estado.
+V. Discutir, modificar y aprobar en su caso y ejercer de manera autónoma el presupuesto de egresos del Tribunal, que para el ejercicio anual proponga su Presidente, el que se integrará al presupuesto del Poder Judicial para que a través del Ejecutivo se someta a la aprobación del Congreso del Estado.
 
 *REFORMADA, B.O. 14 DE MARZO DE 2025*
 
-Solicitar al Órgano de Administración Judicial, el aumento de juzgados y de la planta de secretarios y empleados de la administración de justicia, cuando las necesidades del servicio lo requieran y lo permitan las condiciones del erario.
+VI. Solicitar al Órgano de Administración Judicial, el aumento de juzgados y de la planta de secretarios y empleados de la administración de justicia, cuando las necesidades del servicio lo requieran y lo permitan las condiciones del erario.
 
-Ordenar, por conducto del Presidente del Tribunal, que se haga la consignación que corresponda al Ministerio Público en los casos de la comisión de delitos oficiales que deban ser sancionados por las autoridades competentes;
+VII. Ordenar, por conducto del Presidente del Tribunal, que se haga la consignación que corresponda al Ministerio Público en los casos de la comisión de delitos oficiales que deban ser sancionados por las autoridades competentes;
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2016*
 
-Informar al Gobernador o al Congreso del Estado acerca de los casos de indulto necesario, reconocimiento de inocencia, anulación de sentencia, rehabilitación y demás que las Leyes determinen, previos los trámites y con los requisitos que ellos establezcan.
+VIII. Informar al Gobernador o al Congreso del Estado acerca de los casos de indulto necesario, reconocimiento de inocencia, anulación de sentencia, rehabilitación y demás que las Leyes determinen, previos los trámites y con los requisitos que ellos establezcan.
 
 *REFORMADA, B.O. 14 DE MARZO DE 2025*
 
-Conocer de las resoluciones del Tribunal de Disciplina Judicial respecto de la sustanciación correspondiente, por las faltas administrativas de los integrantes del Poder Judicial del Estado, de acuerdo con el procedimiento que señale esta Constitución y la Ley respectiva.
+IX. Conocer de las resoluciones del Tribunal de Disciplina Judicial respecto de la sustanciación correspondiente, por las faltas administrativas de los integrantes del Poder Judicial del Estado, de acuerdo con el procedimiento que señale esta Constitución y la Ley respectiva.
 
 *REFORMADA, B.O. 14 DE DICIEMBRE DE 2021*
 
-Conocer de la recusación conjunta de las Magistradas y Magistrados.
+X. Conocer de la recusación conjunta de las Magistradas y Magistrados.
 
-(DEROGADA, B.O. 14 DE MARZO DE 2025)
+XI. (DEROGADA, B.O. 14 DE MARZO DE 2025)
 
 *ADICIONADA, B.O. 6 DE FEBRERO DE 2002*
 
-Emitir la opinión que solicite el Congreso del Estado sobre las iniciativas de Leyes o Decretos relacionados con la administración de Justicia;
+XII. Emitir la opinión que solicite el Congreso del Estado sobre las iniciativas de Leyes o Decretos relacionados con la administración de Justicia;
 
 *REFORMADA, B.O. 14 DE MARZO DE 2025*
 
-Recibir anualmente en sesión solemne, conjuntamente con el Pleno del Tribunal de Disciplina Judicial el informe que rendirá la persona titular de la Presidencia del Tribunal Superior de Justicia y del Pleno del Tribunal de Disciplina Judicial sobre el estado que guarda la Administración de Justicia y del ejercicio presupuestal. A este acto asistirán los Poderes Legislativo y Ejecutivo.
+XIII. Recibir anualmente en sesión solemne, conjuntamente con el Pleno del Tribunal de Disciplina Judicial el informe que rendirá la persona titular de la Presidencia del Tribunal Superior de Justicia y del Pleno del Tribunal de Disciplina Judicial sobre el estado que guarda la Administración de Justicia y del ejercicio presupuestal. A este acto asistirán los Poderes Legislativo y Ejecutivo.
 
-(DEROGADA, B.O. 14 DE MARZO DE 2025)
+XIV. (DEROGADA, B.O. 14 DE MARZO DE 2025)
 
 *ADICIONADA, B.O. 31 DE JULIO DE 2016*
 
-Las demás que le confiera esta Constitución y las Leyes.
+XV. Las demás que le confiera esta Constitución y las Leyes.
 
 ###### Artículo 98.
 
@@ -2709,19 +2709,19 @@ Durante dicho plazo, las personas que se hayan desempeñado como Magistradas o M
 
 Los bienes que integran el patrimonio del Estado son:
 
-De dominio público; y
+I. De dominio público; y
 
-De dominio privado.
+II. De dominio privado.
 
 ###### Artículo 103.
 
 Son bienes de dominio público:
 
-Los de uso común;
+I. Los de uso común;
 
-Los inmuebles destinados por el gobierno del Estado a un servicio público; y
+II. Los inmuebles destinados por el gobierno del Estado a un servicio público; y
 
-Los muebles que normalmente sean insustituibles, tales como los expedientes de las oficinas, archivos, libros raros, piezas históricas o arqueológicas, obras de arte, y otros de igual naturaleza que no sean del dominio de la Federación o de los Municipios.
+III. Los muebles que normalmente sean insustituibles, tales como los expedientes de las oficinas, archivos, libros raros, piezas históricas o arqueológicas, obras de arte, y otros de igual naturaleza que no sean del dominio de la Federación o de los Municipios.
 
 Estos bienes son inalienables, imprescriptibles e inembargables y no están sujetos, mientras no varíe su situación jurídica, a acción reivindicatoria o de posesión definitiva o interina.
 
@@ -2737,11 +2737,11 @@ La Hacienda Pública del Estado está constituida por:
 
 *REFORMADA, B.O. 20 DE DICIEMBRE DE 2015*
 
-Los ingresos que determinen su Ley de Hacienda, de Derechos y Productos y demás normas aplicables.
+I. Los ingresos que determinen su Ley de Hacienda, de Derechos y Productos y demás normas aplicables.
 
 (F. DE E., B.O. 14 DE ENERO DE 2016)
 
-Los ingresos que adquiera por concepto de convenios, participaciones legales, legados, donaciones o cualesquiera otras causas.
+II. Los ingresos que adquiera por concepto de convenios, participaciones legales, legados, donaciones o cualesquiera otras causas.
 
 ###### Artículo 106.
 
@@ -2827,15 +2827,15 @@ Cada municipio será gobernado por un ayuntamiento de elección popular directa 
 
 Los ayuntamientos iniciarán el ejercicio de sus periodos de conformidad al siguiente calendario:
 
-El ayuntamiento de Mulegé, iniciará su periodo el 25 de Septiembre del año de la elección.
+I. El ayuntamiento de Mulegé, iniciará su periodo el 25 de Septiembre del año de la elección.
 
-El ayuntamiento de Loreto, iniciará su periodo el 26 de Septiembre del año de la elección.
+II. El ayuntamiento de Loreto, iniciará su periodo el 26 de Septiembre del año de la elección.
 
-El ayuntamiento de Comondú, iniciará su periodo el 27 de Septiembre del año de la elección.
+III. El ayuntamiento de Comondú, iniciará su periodo el 27 de Septiembre del año de la elección.
 
-El ayuntamiento de La Paz, iniciará su periodo el 28 de Septiembre del año de la elección.
+IV. El ayuntamiento de La Paz, iniciará su periodo el 28 de Septiembre del año de la elección.
 
-El ayuntamiento de Los Cabos, iniciará su periodo el 29 de Septiembre del año de la elección.
+V. El ayuntamiento de Los Cabos, iniciará su periodo el 29 de Septiembre del año de la elección.
 
 *ADICIONADO, B.O. 10 DE SEPTIEMBRE DE 2025*
 
@@ -2857,23 +2857,23 @@ El territorio del Estado de Baja California Sur, se divide en cinco municipios q
 
 *REFORMADO, B.O. 10 DE ABRIL DE 1980*
 
-\- Municipio de La Paz: al Norte, colinda con el Municipio de Comondú, línea descrita en la colindancia Sur de la municipalidad citada; por el Sur, con la colindancia Norte del Municipio de Los Cabos; por el Este y el Oeste, lo rodean aguas litorales del Golfo de California y el Océano Pacífico, respectivamente.
+a). - Municipio de La Paz: al Norte, colinda con el Municipio de Comondú, línea descrita en la colindancia Sur de la municipalidad citada; por el Sur, con la colindancia Norte del Municipio de Los Cabos; por el Este y el Oeste, lo rodean aguas litorales del Golfo de California y el Océano Pacífico, respectivamente.
 
 *REFORMADO, B.O. 20 DE AGOSTO DE 1992*
 
-\- MUNICIPIO DE COMONDU: al norte, colinda con el municipio de Mulegé en una línea que inicia en el cruce de la carretera transpeninsular y el Arroyo Cadeje con rumbo oeste hasta llegar al litoral del pacífico con el lugar conocido como la Bocana del Rancho Nuevo; al sur, colinda con el Municipio de La Paz, en una línea que inicia en el sitio conocido como Los Dolores del Municipio de La Paz, con un rumbo suroeste y cruzando la península hasta un lugar conocido como el Cayuco, rada que se ubica en la Costa de Bahía Almejas, en el litoral del pacífico; al este, con la colindancia oeste del Municipio de Loreto y el Golfo de California, y al oeste, colinda con el océano pacífico.
+b). - MUNICIPIO DE COMONDU: al norte, colinda con el municipio de Mulegé en una línea que inicia en el cruce de la carretera transpeninsular y el Arroyo Cadeje con rumbo oeste hasta llegar al litoral del pacífico con el lugar conocido como la Bocana del Rancho Nuevo; al sur, colinda con el Municipio de La Paz, en una línea que inicia en el sitio conocido como Los Dolores del Municipio de La Paz, con un rumbo suroeste y cruzando la península hasta un lugar conocido como el Cayuco, rada que se ubica en la Costa de Bahía Almejas, en el litoral del pacífico; al este, con la colindancia oeste del Municipio de Loreto y el Golfo de California, y al oeste, colinda con el océano pacífico.
 
 *REFORMADO, B.O. 20 DE AGOSTO DE 1992*
 
-\- MUNICIPIO DE MULEGE: al norte, colinda con el Estado de Baja California, siendo una línea limítrofe el paralelo 28 de latitud norte; al sur, colinda con los Municipios de Loreto y Comondú, con el primero en una línea que partiendo de la punta de San Idelfonso conocida también como Punta el Pulpito, situada en el extremo sur de La Bahía de San Nicolás, sigue con rumbo noroeste hasta el punto conocido como el Cerrito de la Pitahaya o del Pilón, situada al sureste del rancho de Santa Rosalillita, de aquí con rumbo oeste hasta llegar al cruce de la carretera transpeninsular y el Arroyo Cadeje, punto que sirve de límite para los municipios de Loreto, Comondú y Mulegé, siguiendo esta línea con rumbo oeste hasta llegar al litoral del pacífico con el lugar conocido como La Bocana de Rancho Nuevo, colindando en toda esta extensión con el Municipio de Comondú; al este, colinda con el Golfo de California; y al oeste, colinda con el océano pacífico.
+c). - MUNICIPIO DE MULEGE: al norte, colinda con el Estado de Baja California, siendo una línea limítrofe el paralelo 28 de latitud norte; al sur, colinda con los Municipios de Loreto y Comondú, con el primero en una línea que partiendo de la punta de San Idelfonso conocida también como Punta el Pulpito, situada en el extremo sur de La Bahía de San Nicolás, sigue con rumbo noroeste hasta el punto conocido como el Cerrito de la Pitahaya o del Pilón, situada al sureste del rancho de Santa Rosalillita, de aquí con rumbo oeste hasta llegar al cruce de la carretera transpeninsular y el Arroyo Cadeje, punto que sirve de límite para los municipios de Loreto, Comondú y Mulegé, siguiendo esta línea con rumbo oeste hasta llegar al litoral del pacífico con el lugar conocido como La Bocana de Rancho Nuevo, colindando en toda esta extensión con el Municipio de Comondú; al este, colinda con el Golfo de California; y al oeste, colinda con el océano pacífico.
 
 *REFORMADO [N. DE E. ADICIONADO], B.O. 10 DE ABRIL DE 1980*
 
-\- Municipio de Los Cabos: al Norte, en línea quebrada con la Delegación de Todos Santos, partiendo del Océano Pacífico de un punto llamado "La Tinaja", que va en línea recta al copo de la Sierra de "La Soledad" rumbo al Este; de este punto hacia el Norte, en línea recta al copo de la sierra de "Santa Genoveva" y de este lugar pasando por el copo de la Sierra de "Las Casitas" hasta un lugar conocido como "San Vicente"; de este lugar en línea recta hacia el Este hasta llegar a "Piedras Gordas" Delegación de San Antonio, en el Golfo de California; al Sur, el Océano Pacífico; al Este, el Golfo de California, y al Oeste, el Océano Pacífico y la Delegación de Todos Santos.
+d). - Municipio de Los Cabos: al Norte, en línea quebrada con la Delegación de Todos Santos, partiendo del Océano Pacífico de un punto llamado "La Tinaja", que va en línea recta al copo de la Sierra de "La Soledad" rumbo al Este; de este punto hacia el Norte, en línea recta al copo de la sierra de "Santa Genoveva" y de este lugar pasando por el copo de la Sierra de "Las Casitas" hasta un lugar conocido como "San Vicente"; de este lugar en línea recta hacia el Este hasta llegar a "Piedras Gordas" Delegación de San Antonio, en el Golfo de California; al Sur, el Océano Pacífico; al Este, el Golfo de California, y al Oeste, el Océano Pacífico y la Delegación de Todos Santos.
 
 *ADICIONADO, B.O. 20 DE AGOSTO DE 1992*
 
-\- MUNICIPIO DE LORETO: al norte, colinda con el Municipio de Mulegé, con la línea que partiendo de la punta de San Ildefonso conocida también como Punta Pulpito, situada en el extremo sur de la Bahía de San Nicolás, sigue con rumbo noroeste hasta el punto conocido como Cerrito de la Pitahaya o del Pilón situada al sureste del Rancho Santa Rosalillita; de aquí con rumbo oeste hasta llegar al cruce de la carretera transpeninsular y el Arroyo Cadeje, que es el límite también con el Municipio de Comondú; al sur colinda con el Municipio de Comondú con una línea que parte del Golfo de California, del lugar conocido como Ensenada el Cochi, hasta llegar al Cerro las Chivas con rumbo noroeste, que colinda también con el Municipio de Comondú; por el este, colinda con el litoral del Golfo de California y por el oeste colinda con el Municipio de Comondú, en línea quebrada de siete tramos que a continuación se describen:
+e). - MUNICIPIO DE LORETO: al norte, colinda con el Municipio de Mulegé, con la línea que partiendo de la punta de San Ildefonso conocida también como Punta Pulpito, situada en el extremo sur de la Bahía de San Nicolás, sigue con rumbo noroeste hasta el punto conocido como Cerrito de la Pitahaya o del Pilón situada al sureste del Rancho Santa Rosalillita; de aquí con rumbo oeste hasta llegar al cruce de la carretera transpeninsular y el Arroyo Cadeje, que es el límite también con el Municipio de Comondú; al sur colinda con el Municipio de Comondú con una línea que parte del Golfo de California, del lugar conocido como Ensenada el Cochi, hasta llegar al Cerro las Chivas con rumbo noroeste, que colinda también con el Municipio de Comondú; por el este, colinda con el litoral del Golfo de California y por el oeste colinda con el Municipio de Comondú, en línea quebrada de siete tramos que a continuación se describen:
 
 En el primer tramo, donde inicia una línea del cruce de la carretera transpeninsular y el Arroyo Cadeje con rumbo sureste, hasta llegar al Cerro de los Panales, situado al oeste de la Ranchería el Palo Blanco, que pertenece a la Municipalidad de Loreto y al norte de la Palmita perteneciente a la Municipalidad de Comondú, de este punto en el siguiente tramo en una línea con rumbo sureste hasta llegar al Cerro de Santo Tomás, que se ubica al noroeste del rancho del mismo nombre, perteneciendo al Municipio de Comondú; el siguiente tramo parte de una línea de este punto con rumbo noreste hasta llegar al Cerro Prieto, que se ubica al sur de Agua Verde, ambos, pertenecientes al Municipio de Loreto, de este punto el siguiente tramo sigue en rumbo sureste hasta llegar al Cerro Blanco ubicado al suroeste de la Bahía y Rancho Santa Martha, pertenecientes al Municipio de Loreto y al noreste de San José de la Noria, pertenecientes al Municipio de Comondú; el siguiente tramo inicia en este punto de donde sigue una línea con rumbo sureste hasta llegar al Cerro de los Berrendos, ubicado al oeste del rancho El Carrizalito y la Punta San Mateo, pertenecientes a la Municipalidad de Loreto; el siguiente tramo inicia en este punto, en una línea con rumbo sureste hasta el Cerro de las Chivas, ubicado al suroeste de Tembabiche y el último tramo inicia en este punto, con línea suroeste en el cruce del litoral del Golfo de California en el punto denominado Ensenada El Cochi.
 
@@ -2885,11 +2885,11 @@ Las cabeceras de los municipios antes descritos, serán las siguientes: de La Pa
 
 Los Municipios se dividirán en:
 
-Cabeceras;
+I. Cabeceras;
 
-Delegaciones; y
+II. Delegaciones; y
 
-Subdelegaciones.
+III. Subdelegaciones.
 
 La extensión y límites de las delegaciones y subdelegaciones serán determinadas por el ayuntamiento respectivo.
 
@@ -2901,29 +2901,29 @@ La extensión y límites de las delegaciones y subdelegaciones serán determinad
 
 Para la creación de Municipios en el Estado, se requerirá la aprobación del Congreso del Estado y la concurrencia de los siguientes elementos:
 
-Que sea conveniente para satisfacer las necesidades de sus habitantes;
+I. Que sea conveniente para satisfacer las necesidades de sus habitantes;
 
-Que la superficie del territorio del Estado en que se pretenda erigir, sea suficiente para cubrir sus necesidades y atender a sus posibilidades y de desarrollo futuro;
-
-*REFORMADA, B.O. 11 DE JUNIO DE 1992*
-
-Que se compruebe debidamente ante el Congreso, que tienen elementos suficientes para proveer a su existencia política.
+II. Que la superficie del territorio del Estado en que se pretenda erigir, sea suficiente para cubrir sus necesidades y atender a sus posibilidades y de desarrollo futuro;
 
 *REFORMADA, B.O. 11 DE JUNIO DE 1992*
 
-Que su población no sea inferior a cinco mil habitantes.
+III. Que se compruebe debidamente ante el Congreso, que tienen elementos suficientes para proveer a su existencia política.
 
 *REFORMADA, B.O. 11 DE JUNIO DE 1992*
 
-Que la comunidad en que se establezca su cabecera cuente con más de tres mil habitantes.
+IV. Que su población no sea inferior a cinco mil habitantes.
 
-Que la ciudad señalada en la fracción anterior, tenga servicios públicos adecuados para su población; y
+*REFORMADA, B.O. 11 DE JUNIO DE 1992*
 
-Que previamente se escuche la opinión de los ayuntamientos de los municipios que puedan ser afectados en su territorio por la creación del nuevo;
+V. Que la comunidad en que se establezca su cabecera cuente con más de tres mil habitantes.
+
+VI. Que la ciudad señalada en la fracción anterior, tenga servicios públicos adecuados para su población; y
+
+VII. Que previamente se escuche la opinión de los ayuntamientos de los municipios que puedan ser afectados en su territorio por la creación del nuevo;
 
 *REFORMADA, B.O. 14 DE DICIEMBRE DE 2021*
 
-Que cuando menos las dos terceras partes de las ciudadanas y\_ciudadanos (sic) del territorio que se pretenda erigir en Municipio, manifiesten su conformidad en plebiscito que al efecto se lleve a cabo.
+VIII. Que cuando menos las dos terceras partes de las ciudadanas y\_ciudadanos (sic) del territorio que se pretenda erigir en Municipio, manifiesten su conformidad en plebiscito que al efecto se lleve a cabo.
 
 *REFORMADO, B.O. 14 DE DICIEMBRE DE 2021*
 
@@ -2949,23 +2949,23 @@ Los conflictos de límites que se susciten entre las diversas circunscripciones 
 
 Los Municipios, previo acuerdo entre sus Ayuntamientos, podrán coordinarse y asociarse para la más eficaz prestación de los servicios públicos o el mejor ejercicio de sus funciones que le corresponden, si se trata de Municipios de dos o más Estados, deberán de contar con la aprobación de las Legislaturas de los Estados, para constituir corporaciones que tengan por objeto:
 
-El estudio de los problemas locales;
+I. El estudio de los problemas locales;
 
-La realización de programas de desarrollo común;
+II. La realización de programas de desarrollo común;
 
-El establecimiento de cuerpos de asesoramiento técnico;
+III. El establecimiento de cuerpos de asesoramiento técnico;
 
-La capacitación de sus funcionarios y empleados;
+IV. La capacitación de sus funcionarios y empleados;
 
-La instrumentación de programas de urbanismo y planeación del crecimiento de sus ciudades; y
+V. La instrumentación de programas de urbanismo y planeación del crecimiento de sus ciudades; y
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2001*
 
-La realización y construcción de obras, y la prestación de los Servicios Públicos o el mejor ejercicio de las funciones que le corresponden; y
+VI. La realización y construcción de obras, y la prestación de los Servicios Públicos o el mejor ejercicio de las funciones que le corresponden; y
 
 *ADICIONADA, B.O. 16 DE DICIEMBRE DE 1983*
 
-Las demás que tiendan a promover el bienestar y progreso de sus respectivas comunidades.
+VII. Las demás que tiendan a promover el bienestar y progreso de sus respectivas comunidades.
 
 ###### Artículo 127.
 
@@ -2977,19 +2977,19 @@ Si en los programas a que se refiere el artículo anterior, se requieren crédit
 
 Los bienes que integran el Patrimonio Municipal son:
 
-De dominio público; y
+I. De dominio público; y
 
-De dominio privado.
+II. De dominio privado.
 
 ###### Artículo 129.
 
 Son bienes de dominio público:
 
-Los de uso común;
+I. Los de uso común;
 
-Los inmuebles destinados a un servicio público; y
+II. Los inmuebles destinados a un servicio público; y
 
-Los muebles normalmente insustituibles como son los expedientes de las oficinas, archivos, libros raros, piezas históricas o arqueológicas, obras de arte y otros de igual naturaleza, que no sean del dominio de la Federación o del Estado.
+III. Los muebles normalmente insustituibles como son los expedientes de las oficinas, archivos, libros raros, piezas históricas o arqueológicas, obras de arte y otros de igual naturaleza, que no sean del dominio de la Federación o del Estado.
 
 ###### Artículo 130.
 
@@ -3077,19 +3077,19 @@ Para ser miembro de un Ayuntamiento se requiere:
 
 *REFORMADA, B.O. 14 DE DICIEMBRE DE 2021*
 
-Ser ciudadana o ciudadano sudcaliforniano en ejercicio de sus derechos políticos.
+I. Ser ciudadana o ciudadano sudcaliforniano en ejercicio de sus derechos políticos.
 
-Haber residido en el municipio por un período no menos de un año inmediato anterior al día de la elección;
+II. Haber residido en el municipio por un período no menos de un año inmediato anterior al día de la elección;
 
 *REFORMADA, B.O. 14 DE JUNIO DE 1999*
 
-Tener 21 años cumplidos al día de la elección, excepto para ser Síndico o Regidor, en cuyo caso se requerirán 18 años de edad al día de la elección.
+III. Tener 21 años cumplidos al día de la elección, excepto para ser Síndico o Regidor, en cuyo caso se requerirán 18 años de edad al día de la elección.
 
-Ser persona de reconocida buena conducta;
+IV. Ser persona de reconocida buena conducta;
 
-(DEROGADA, B.O. 27 DE JUNIO DE 2014)
+V. (DEROGADA, B.O. 27 DE JUNIO DE 2014)
 
-(DEROGADA, B.O. 27 DE JUNIO DE 2014)
+VI. (DEROGADA, B.O. 27 DE JUNIO DE 2014)
 
 ###### Artículo 138 BIS.
 
@@ -3097,17 +3097,17 @@ Ser persona de reconocida buena conducta;
 
 No podrá ser miembro de un ayuntamiento:
 
-El Gobernador en ejercicio, aun cuando se separe definitivamente de su puesto, cualquiera que sea su calidad, el origen y la forma de su designación
+I. El Gobernador en ejercicio, aun cuando se separe definitivamente de su puesto, cualquiera que sea su calidad, el origen y la forma de su designación
 
 *REFORMADA, B.O. 10 DE SEPTIEMBRE DE 2025*
 
-Quienes desempeñen, con excepción de las personas docentes, cargos o comisión del Gobierno Federal o Estatal, las personas Titulares de las Secretarias y subsecretarias de Despacho o su equivalente del Poder Ejecutivo, las personas Procuradora General de Justicia, Fiscal Especializado en Materia de Combate a la Corrupción, la (sic) personas Magistradas del Tribunal Superior de Justicia, Juezas, personas integrantes (sic) tribunal de disciplina Judicial y del órgano de administración judicial, Magistradas del Tribunal Estatal Electoral, Magistradas del Tribunal de Justicia Administrativa del Estado de Baja California Sur, a menos que se separe sesenta días naturales anteriores al día de la elección.
+II. Quienes desempeñen, con excepción de las personas docentes, cargos o comisión del Gobierno Federal o Estatal, las personas Titulares de las Secretarias y subsecretarias de Despacho o su equivalente del Poder Ejecutivo, las personas Procuradora General de Justicia, Fiscal Especializado en Materia de Combate a la Corrupción, la (sic) personas Magistradas del Tribunal Superior de Justicia, Juezas, personas integrantes (sic) tribunal de disciplina Judicial y del órgano de administración judicial, Magistradas del Tribunal Estatal Electoral, Magistradas del Tribunal de Justicia Administrativa del Estado de Baja California Sur, a menos que se separe sesenta días naturales anteriores al día de la elección.
 
-Los militares en servicio activo y los ciudadanos que tengan mando en los cuerpos de seguridad pública en el distrito electoral respectivo, si no se separan de sus cargos sesenta días anteriores a la elección; y
+III. Los militares en servicio activo y los ciudadanos que tengan mando en los cuerpos de seguridad pública en el distrito electoral respectivo, si no se separan de sus cargos sesenta días anteriores a la elección; y
 
 *REFORMADA, B.O. 10 DE SEPTIEMBRE DE 2025*
 
-Las personas ministros de algún culto religioso, a menos que se separen formal, material y definitivamente de su ministerio, cuando menos cinco años antes del día de la elección.
+IV. Las personas ministros de algún culto religioso, a menos que se separen formal, material y definitivamente de su ministerio, cuando menos cinco años antes del día de la elección.
 
 ###### Artículo 139.
 
@@ -3171,25 +3171,25 @@ Si no se presentan transcurrido este plazo, los suplentes entrarán en ejercicio
 
 Son facultades y obligaciones de los Ayuntamientos:
 
-Cumplir y hacer cumplir las leyes, decretos y disposiciones federales, estatales y municipales;
+I. Cumplir y hacer cumplir las leyes, decretos y disposiciones federales, estatales y municipales;
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2001*
 
-Aprobar y expedir en el ámbito de su competencia los bandos de Policía y buen Gobierno; los Reglamentos, Circulares y disposiciones administrativas de observancia general dentro de sus respectivas jurisdicciones, que organicen la Administración Pública Municipal, regulen las materias, procedimientos, funciones y Servicios Públicos de su competencia que procuren la participación ciudadana y vecinal.
+II. Aprobar y expedir en el ámbito de su competencia los bandos de Policía y buen Gobierno; los Reglamentos, Circulares y disposiciones administrativas de observancia general dentro de sus respectivas jurisdicciones, que organicen la Administración Pública Municipal, regulen las materias, procedimientos, funciones y Servicios Públicos de su competencia que procuren la participación ciudadana y vecinal.
 
-Conceder licencia a sus miembros hasta por treinta días y llamar a quienes deban suplirlos;
+III. Conceder licencia a sus miembros hasta por treinta días y llamar a quienes deban suplirlos;
 
-Designar al Regidor que deba sustituir al Presidente Municipal en caso de falta absoluta de éste y su suplente, y llamar a los suplentes del Síndico o Regidores en los casos de falta absoluta de éstos;
+IV. Designar al Regidor que deba sustituir al Presidente Municipal en caso de falta absoluta de éste y su suplente, y llamar a los suplentes del Síndico o Regidores en los casos de falta absoluta de éstos;
 
 *REFORMADA, B.O. 20 DE DICIEMBRE DE 2015*
 
-Mantener los servicios de Seguridad Pública, Policía Preventiva y de Transito Municipales de acuerdo con la Ley en la materia.
+V. Mantener los servicios de Seguridad Pública, Policía Preventiva y de Transito Municipales de acuerdo con la Ley en la materia.
 
-Establecer en el territorio del municipio las delegaciones y subdelegaciones que sean necesarias;
+VI. Establecer en el territorio del municipio las delegaciones y subdelegaciones que sean necesarias;
 
 *REFORMADA, B.O. 31 DE MARZO DE 2013*
 
-Formular, aprobar y administrar la zonificación y planes de desarrollo urbano municipal, así como de los Asentamientos Humanos, debiendo establecer la prohibición de usos de suelo y uso de edificación para que no se pueda establecer ni funcionar ninguna casa, o lugar abierto o cerrado, en que se practiquen juegos con apuestas ni sorteos, de ninguna clase y similares; en el ámbito de su competencia; proteger, preservar y restaurar el equilibrio ecológico conforme a lo dispuesto en la Fracción XXIX-G del Artículo 73 de la Constitución General de la República, así como su regularización de la tenencia de la tierra en el ámbito de su competencia.
+VII. Formular, aprobar y administrar la zonificación y planes de desarrollo urbano municipal, así como de los Asentamientos Humanos, debiendo establecer la prohibición de usos de suelo y uso de edificación para que no se pueda establecer ni funcionar ninguna casa, o lugar abierto o cerrado, en que se practiquen juegos con apuestas ni sorteos, de ninguna clase y similares; en el ámbito de su competencia; proteger, preservar y restaurar el equilibrio ecológico conforme a lo dispuesto en la Fracción XXIX-G del Artículo 73 de la Constitución General de la República, así como su regularización de la tenencia de la tierra en el ámbito de su competencia.
 
 Asimismo, otorgar licencias y permisos para construcciones. No estarán permitidos en el Estado los permisos o licencias de construcción para establecerse ni funcionar ninguna casa o lugar abierto o cerrado en que se practiquen juegos con apuestas ni sorteos de ninguna clase y similares.
 
@@ -3201,97 +3201,97 @@ VII BIS.- Incorporar a los planes y programas de desarrollo urbano como uso de s
 
 NO SE OTORGARÁN LOS PERMISOS PARA CONSTRUCCIONES, CUALQUIERA QUE SEA SU TIPO, QUE TENGAN COMO PROPÓSITO EL MANEJO, LA ACUMULACIÓN O RESGUARDO DE MATERIALES PELIGROSOS, CONFORME A LA LEY EN MATERIA DE EQUILIBRIO ECOLÓGICO Y PROTECCIÓN DEL AMBIENTE VIGENTE EN LA ENTIDAD.
 
-Proceder conforme a la Ley sobre Monumentos y Zonas Arqueológicas, Artísticas e Históricas, con auxilio del Instituto correspondiente, para ordenar la suspensión provisional de las obras de restauración y conservación de bienes declarados monumentos, y que se ejecuten sin la autorización o permiso correspondiente;
+VIII. Proceder conforme a la Ley sobre Monumentos y Zonas Arqueológicas, Artísticas e Históricas, con auxilio del Instituto correspondiente, para ordenar la suspensión provisional de las obras de restauración y conservación de bienes declarados monumentos, y que se ejecuten sin la autorización o permiso correspondiente;
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2001*
 
-Promover el mejoramiento de las funciones y Servicios Públicos, y el acrecentamiento del patrimonio Municipal.
+IX. Promover el mejoramiento de las funciones y Servicios Públicos, y el acrecentamiento del patrimonio Municipal.
 
 (F. DE E., B.O. 14 DE ENERO DE 2016)
 
 Las funciones y servicios públicos que el Municipio tendrá a su cargo serán los siguientes:
 
-Agua potable, drenaje, alcantarillado, tratamiento y disposición de sus aguas residuales;
+a) Agua potable, drenaje, alcantarillado, tratamiento y disposición de sus aguas residuales;
 
-Alumbrado Público;
+b) Alumbrado Público;
 
 *REFORMADO, B.O. 20 DE DICIEMBRE DE 2015*
 
-Seguridad Pública en los términos del Artículo 21 de la Constitución Política de los Estados Unidos Mexicanos, Policía preventiva y de Tránsito Municipales de acuerdo con la Ley en la materia;
+c) Seguridad Pública en los términos del Artículo 21 de la Constitución Política de los Estados Unidos Mexicanos, Policía preventiva y de Tránsito Municipales de acuerdo con la Ley en la materia;
 
-Limpia, recolección, traslado, tratamiento y disposición final de residuos;
+d) Limpia, recolección, traslado, tratamiento y disposición final de residuos;
 
-Mercados públicos y centrales de abastos;
+e) Mercados públicos y centrales de abastos;
 
-Panteones;
+f) Panteones;
 
-Rastros;
+g) Rastros;
 
-Calles, parques, jardines y su equipamiento;
+h) Calles, parques, jardines y su equipamiento;
 
-Los demás que el Congreso del Estado determine, según las condiciones territoriales y socioeconómicas de los Municipios, así como de su capacidad administrativa y financiera
+i) Los demás que el Congreso del Estado determine, según las condiciones territoriales y socioeconómicas de los Municipios, así como de su capacidad administrativa y financiera
 
 *REFORMADA, B.O. EL 20 DE OCTUBRE DE 2018*
 
-Presentar ante el Congreso del Estado para su aprobación en su caso, durante los primeros quince días del mes de noviembre de cada año, sus Iniciativas de Leyes de Ingresos, que regirán durante el año siguiente.
+X. Presentar ante el Congreso del Estado para su aprobación en su caso, durante los primeros quince días del mes de noviembre de cada año, sus Iniciativas de Leyes de Ingresos, que regirán durante el año siguiente.
 
 *REFORMADA, B.O. 25 DE NOVIEMBRE DE 2006*
 
-Formular, aprobar, y publicar anualmente conforme a la Ley su Presupuesto de Egresos conforme a sus ingresos, debiendo preverse las partidas necesarias para cumplir con sus obligaciones, incluyendo las derivadas de la celebración de los Contratos de Servicios de Largo Plazo.
+XI. Formular, aprobar, y publicar anualmente conforme a la Ley su Presupuesto de Egresos conforme a sus ingresos, debiendo preverse las partidas necesarias para cumplir con sus obligaciones, incluyendo las derivadas de la celebración de los Contratos de Servicios de Largo Plazo.
 
 *REFORMADA, B.O. 17 DE JULIO DE 2017*
 
-Rendir al Congreso del Estado, a más tardar el 30 de abril, la cuenta del gasto público del año anterior.
+XII. Rendir al Congreso del Estado, a más tardar el 30 de abril, la cuenta del gasto público del año anterior.
 
 *REFORMADA, B.O. 8 DE SEPTIEMBRE DE 2026*
 
-Promover el desenvolvimiento social, cultural, artístico, deportivo, científico y tecnológico de los pueblos y comunidades originarias, así como los elementos que constituyen su identidad, tradiciones y costumbres.
+XIII. Promover el desenvolvimiento social, cultural, artístico, deportivo, científico y tecnológico de los pueblos y comunidades originarias, así como los elementos que constituyen su identidad, tradiciones y costumbres.
 
-Acordar lo conveniente para la formación del censo y estadística del municipio, con sujeción a la ley;
+XIV. Acordar lo conveniente para la formación del censo y estadística del municipio, con sujeción a la ley;
 
-Decretar las obras de utilidad pública u ornato del municipio.
+XV. Decretar las obras de utilidad pública u ornato del municipio.
 
 *REFORMADA, B.O. 31 DE DICIEMBRE DE 2001*
 
-Los Municipios, previo acuerdo entre sus Ayuntamientos, podrán coordinarse y asociarse para la más eficaz prestación de los Servicios Públicos o el mejor ejercicio de las funciones que les correspondan. En este caso y tratándose de la Asociación de Municipios de dos o más Estados deberán contar con la aprobación de las Legislaturas de los Estados respectivos. Así mismo cuando a juicio del Ayuntamiento respectivo sea necesario, podrán celebrar convenios con el Estado para que este, de manera directa o a través del organismo correspondiente, se haga cargo en forma temporal de algunos de ellos, o bien ejerzan coordinadamente por el Estado y por el propio Municipio.
+XVI. Los Municipios, previo acuerdo entre sus Ayuntamientos, podrán coordinarse y asociarse para la más eficaz prestación de los Servicios Públicos o el mejor ejercicio de las funciones que les correspondan. En este caso y tratándose de la Asociación de Municipios de dos o más Estados deberán contar con la aprobación de las Legislaturas de los Estados respectivos. Así mismo cuando a juicio del Ayuntamiento respectivo sea necesario, podrán celebrar convenios con el Estado para que este, de manera directa o a través del organismo correspondiente, se haga cargo en forma temporal de algunos de ellos, o bien ejerzan coordinadamente por el Estado y por el propio Municipio.
 
 *REFORMADA, B.O. 10 DE JULIO DE 2002*
 
-Con la aprobación de las dos terceras partes de sus integrantes, solicitar al Congreso del Estado su aprobación para celebrar convenio para que el Gobierno del Estado, asuma una función o servicio público municipal por el tiempo que se requiera, y en su caso, establecer una prorroga.
+XVII. Con la aprobación de las dos terceras partes de sus integrantes, solicitar al Congreso del Estado su aprobación para celebrar convenio para que el Gobierno del Estado, asuma una función o servicio público municipal por el tiempo que se requiera, y en su caso, establecer una prorroga.
 
-(DEROGADA, B.O. 20 DE DICIEMBRE DE 2015)
+XVIII. (DEROGADA, B.O. 20 DE DICIEMBRE DE 2015)
 
 *ADICIONADA, B.O. 16 DE DICIEMBRE DE 1983*
 
-Celebrar convenios para que instituciones Federales o Estatales, presten los servicios de seguridad social a sus trabajadores.
+XIX. Celebrar convenios para que instituciones Federales o Estatales, presten los servicios de seguridad social a sus trabajadores.
 
 *ADICIONADA, B.O. 20 DE ABRIL DE 1991*
 
-Formular y promover la ejecución de la política municipal ecológica, cuidando que guarde congruencia con la Estatal y Federal, con la finalidad de preservar y restaurar el equilibrio ecológico en áreas o zonas de jurisdicción municipal.
+XX. Formular y promover la ejecución de la política municipal ecológica, cuidando que guarde congruencia con la Estatal y Federal, con la finalidad de preservar y restaurar el equilibrio ecológico en áreas o zonas de jurisdicción municipal.
 
 *REFORMADA, B.O. 10 DE MAYO DE 2003*
 
-Publicar cada tres meses en el Boletín Oficial del Gobierno del Estado de Baja California Sur y en el periódico local de mayor circulación, los ingresos propios, federales y estatales obtenidos, así como su egreso por rubros.
+XXI. Publicar cada tres meses en el Boletín Oficial del Gobierno del Estado de Baja California Sur y en el periódico local de mayor circulación, los ingresos propios, federales y estatales obtenidos, así como su egreso por rubros.
 
 *REFORMADA B.O. 10 DE MAYO DE 2003*
 
-Participar en la formulación de los planes de desarrollo regional, los cuales deberán estar en concordancia con los planes generales de la materia;
+XXII. Participar en la formulación de los planes de desarrollo regional, los cuales deberán estar en concordancia con los planes generales de la materia;
 
 *REFORMADA B.O. 10 DE MAYO DE 2003*
 
-Intervenir en la formulación y aplicación de programas de transporte público de pasajeros cuando aquellos afecten su ámbito territorial;
+XXIII. Intervenir en la formulación y aplicación de programas de transporte público de pasajeros cuando aquellos afecten su ámbito territorial;
 
 *REFORMADA B.O. 10 DE MAYO DE 2003*
 
-Celebrar convenios para la administración y custodia de las zonas federales;
+XXIV. Celebrar convenios para la administración y custodia de las zonas federales;
 
 *REFORMADA B.O. 10 DE MAYO DE 2003*
 
-Aprobar con el voto de las dos terceras partes de sus integrantes la afectación del patrimonio inmobiliario municipal; así como la celebración de actos o convenios que comprometan al Ayuntamiento por un plazo mayor al periodo de su administración; y
+XXV. Aprobar con el voto de las dos terceras partes de sus integrantes la afectación del patrimonio inmobiliario municipal; así como la celebración de actos o convenios que comprometan al Ayuntamiento por un plazo mayor al periodo de su administración; y
 
 *ADICIONADA [N. DE E. REFORMADA], B.O. 31 DE DICIEMBRE DE 2004*
 
-Podrá participar en la elaboración de la iniciativa de Ley de Coordinación Fiscal para el Estado y Municipios, que el Gobernador proponga al Congreso del Estado.
+XXVI. Podrá participar en la elaboración de la iniciativa de Ley de Coordinación Fiscal para el Estado y Municipios, que el Gobernador proponga al Congreso del Estado.
 
 Igualmente, podrá celebrar convenios con el Gobierno del Estado, en materia de coordinación fiscal.
 
@@ -3303,7 +3303,7 @@ Para los efectos señalados, las autoridades fiscales Municipales, como integran
 
 *REFORMADO PRIMER PÁRRAFO, B.O. 31 DE OCTUBRE DE 2016*
 
-Contratar obligaciones y empréstitos a nombre del Municipio, con la aprobación previa del Congreso del Estado, siempre que se destinen a inversiones públicas productivas y a su refinanciamiento o reestructura, mismas que deberán realizarse bajo las mejores condiciones del mercado, inclusive los que contraigan organismos descentralizados, empresas públicas y fideicomisos, así como otorgar garantías respecto al endeudamiento de estos entes. Lo anterior, conforme a la ley de la materia, en el marco de lo previsto en la Constitución Política de los Estados Unidos Mexicanos, y por los conceptos y hasta por los montos que el Congreso del Estado apruebe.
+XXVII. Contratar obligaciones y empréstitos a nombre del Municipio, con la aprobación previa del Congreso del Estado, siempre que se destinen a inversiones públicas productivas y a su refinanciamiento o reestructura, mismas que deberán realizarse bajo las mejores condiciones del mercado, inclusive los que contraigan organismos descentralizados, empresas públicas y fideicomisos, así como otorgar garantías respecto al endeudamiento de estos entes. Lo anterior, conforme a la ley de la materia, en el marco de lo previsto en la Constitución Política de los Estados Unidos Mexicanos, y por los conceptos y hasta por los montos que el Congreso del Estado apruebe.
 
 *ADICIONADO, B.O. 31 DE OCTUBRE DE 2016*
 
@@ -3323,15 +3323,15 @@ Igualmente, con autorización de sus Ayuntamientos y del Congreso del Estado, y 
 
 *ADICIONADA, B.O. 25 DE NOVIEMBRE DE 2006*
 
-Celebrar Contratos de Servicios de Largo Plazo, previa autorización del Congreso del Estado.
+XXVIII. Celebrar Contratos de Servicios de Largo Plazo, previa autorización del Congreso del Estado.
 
 *ADICIONADA, B.O. 18 DE JUNIO DE 2009*
 
-Promover el desarrollo sustentable de la pesca y la acuacultura y ejercer las atribuciones que en esta materia, las disposiciones legales aplicables, confieran a los Municipios; y
+XXIX. Promover el desarrollo sustentable de la pesca y la acuacultura y ejercer las atribuciones que en esta materia, las disposiciones legales aplicables, confieran a los Municipios; y
 
 *REFORMADA, B.O. 18 DE JUNIO DE 2009*
 
-Las demás que señale esta Constitución, la General de la Republica y las leyes que de ellas emanen.
+XXX. Las demás que señale esta Constitución, la General de la Republica y las leyes que de ellas emanen.
 
 #### Capítulo IX · Capítulo IX
 
@@ -3353,41 +3353,41 @@ El Presidente Municipal tendrá a su cargo la representación del gobierno del m
 
 Son facultades y obligaciones del Presidente Municipal:
 
-Cumplir y proveer a la observancia de las leyes federales y estatales;
+I. Cumplir y proveer a la observancia de las leyes federales y estatales;
 
-Ejecutar los acuerdos y reglamentos expedidos por el ayuntamiento y darle cuenta de ello;
+II. Ejecutar los acuerdos y reglamentos expedidos por el ayuntamiento y darle cuenta de ello;
 
-Presidir las sesiones y participar en las deliberaciones;
+III. Presidir las sesiones y participar en las deliberaciones;
 
 *REFORMADA, B.O. 20 DE FEBRERO DE 1988*
 
-Rendir anualmente al Ayuntamiento, un informe detallado sobre el estado que guarde la Administración Pública Municipal.
+IV. Rendir anualmente al Ayuntamiento, un informe detallado sobre el estado que guarde la Administración Pública Municipal.
 
-Proponer al ayuntamiento la asignación de comisiones de gobierno y administración entre los regidores;
+V. Proponer al ayuntamiento la asignación de comisiones de gobierno y administración entre los regidores;
 
 *REFORMADA, B.O. 14 DE DICIEMBRE DE 2021*
 
-Nombrar y remover a los Delegados, Subdelegados, Alcaldes y personal de policía y administrativo, de acuerdo con las disposiciones aplicables.
+VI. Nombrar y remover a los Delegados, Subdelegados, Alcaldes y personal de policía y administrativo, de acuerdo con las disposiciones aplicables.
 
 En los casos de la conformación del gabinete de primer nivel de la administración pública municipal, establecido en el artículo 154 de esta Constitución y en los artículos 102 y 103 de la Ley Orgánica del Gobierno Municipal, deberá observarse el principio de paridad de género, que se refiere a la integración cuantitativa igualitaria entre mujeres y hombres.
 
-Convocar al ayuntamiento a sesiones de acuerdo con lo que establezca el reglamento interior;
+VII. Convocar al ayuntamiento a sesiones de acuerdo con lo que establezca el reglamento interior;
 
 *REFORMADO PRIMER PÁRRAFO, B.O. 20 DE DICIEMBRE DE 2015) (F. DE E., B.O. 14 DE ENERO DE 2016*
 
-Tener bajo su mando los cuerpos de Seguridad Publica, Policía Preventiva y Transito Municipales, en los términos que establezca el Reglamento respectivo y la Ley en la materia.
+VIII. Tener bajo su mando los cuerpos de Seguridad Publica, Policía Preventiva y Transito Municipales, en los términos que establezca el Reglamento respectivo y la Ley en la materia.
 
 *REFORMADO, B.O. 31 DE DICIEMBRE DE 2001*
 
 La policía preventiva municipal deberá acatar las órdenes que el gobernador del estado le transmita, en casos en que el mismo juzgue como de fuerza mayor o alteración grave del orden público.
 
-Solicitar la autorización del ayuntamiento para ausentarse del municipio por más de quince días;
+IX. Solicitar la autorización del ayuntamiento para ausentarse del municipio por más de quince días;
 
-Vigilar que los delegados y subdelegados cumplan las funciones de su encargo e informar de ello al ayuntamiento;
+X. Vigilar que los delegados y subdelegados cumplan las funciones de su encargo e informar de ello al ayuntamiento;
 
-Remitir ejemplares a las autoridades del municipio y estatales, de las leyes, decretos y demás disposiciones, autorizados con su firma y la del Secretario, con la fecha de su publicación;
+XI. Remitir ejemplares a las autoridades del municipio y estatales, de las leyes, decretos y demás disposiciones, autorizados con su firma y la del Secretario, con la fecha de su publicación;
 
-(DEROGADA, B.O. 20 DE DICIEMBRE DE 2015)
+XII. (DEROGADA, B.O. 20 DE DICIEMBRE DE 2015)
 
 ##### Sección III · DEL SINDICO
 
@@ -3395,13 +3395,13 @@ Remitir ejemplares a las autoridades del municipio y estatales, de las leyes, de
 
 El Síndico tiene a su cargo la vigilancia de la hacienda pública municipal, y además:
 
-Comparecer ante las autoridades judiciales en los asuntos que revistan interés jurídico para el ayuntamiento;
+I. Comparecer ante las autoridades judiciales en los asuntos que revistan interés jurídico para el ayuntamiento;
 
-Tramitar ante las autoridades correspondientes los asuntos relacionados con su competencia;
+II. Tramitar ante las autoridades correspondientes los asuntos relacionados con su competencia;
 
-Presidir la comisión de hacienda municipal y revisar las cuentas de la Tesorería;
+III. Presidir la comisión de hacienda municipal y revisar las cuentas de la Tesorería;
 
-Las demás que le confieran las leyes, reglamentos y acuerdos del ayuntamiento.
+IV. Las demás que le confieran las leyes, reglamentos y acuerdos del ayuntamiento.
 
 ##### Sección IV · DE LOS REGIDORES
 
@@ -3411,11 +3411,11 @@ Los Regidores ejercen las funciones que les son propias como miembros del ayunta
 
 También son facultades y obligaciones de los Regidores:
 
-Vigilar la correcta observancia de las disposiciones y acuerdos del ayuntamiento;
+I. Vigilar la correcta observancia de las disposiciones y acuerdos del ayuntamiento;
 
-Someter a consideración del ayuntamiento, proyectos de acuerdo y programas correspondientes a su esfera de competencia; y
+II. Someter a consideración del ayuntamiento, proyectos de acuerdo y programas correspondientes a su esfera de competencia; y
 
-Cumplir las funciones inherentes a sus comisiones e informar al ayuntamiento de sus resultados.
+III. Cumplir las funciones inherentes a sus comisiones e informar al ayuntamiento de sus resultados.
 
 #### Capítulo X · DE LAS DEPENDENCIAS ADMINISTRATIVAS MUNICIPALES Y DE SUS TITULARES
 
@@ -3425,29 +3425,29 @@ Cumplir las funciones inherentes a sus comisiones e informar al ayuntamiento de 
 
 Para el despacho de los asuntos de su competencia, los Ayuntamientos tendrán las siguientes unidades Administrativas Internas:
 
-Secretaría General
+I. Secretaría General
 
-Tesorería
+II. Tesorería
 
-Contraloría
+III. Contraloría
 
-Oficialía Mayor
+IV. Oficialía Mayor
 
-Seguridad Pública, Policía Preventiva y Transito Municipales
+V. Seguridad Pública, Policía Preventiva y Transito Municipales
 
-Servicios Públicos
+VI. Servicios Públicos
 
-Obras Públicas, Asentamientos Humanos y Ecología
+VII. Obras Públicas, Asentamientos Humanos y Ecología
 
-El Organismo Operador de Agua Potable, Alcantarillado y Tratamiento de Aguas Residuales
+VIII. El Organismo Operador de Agua Potable, Alcantarillado y Tratamiento de Aguas Residuales
 
-Delegaciones y Subdelegaciones Municipales
+IX. Delegaciones y Subdelegaciones Municipales
 
-Catastro
+X. Catastro
 
-(DEROGADA, B.O. 20 DE DICIEMBRE DE 2015)
+XI. (DEROGADA, B.O. 20 DE DICIEMBRE DE 2015)
 
-Desarrollo Municipal
+XII. Desarrollo Municipal
 
 XII (SIC).- Y las demás que determine la Ley Orgánica Municipal reglamentaria del Título Octavo de la Constitución Política del Estado de Baja California Sur.
 
@@ -3495,11 +3495,11 @@ El Congreso del Estado, dentro del ámbito de su competencia, expedirá la Ley d
 
 *REFORMADA, B.O. 28 DE FEBRERO DE 2017*
 
-Se impondrán mediante el juicio político, las sanciones indicadas en el Artículo 158 a los Servidores Públicos señalados en el mismo precepto, cuando en el ejercicio de sus funciones, incurran en actos u omisiones que redunden en perjuicio de los intereses públicos fundamentales o de su buen despacho. No procede el juicio político por la mera expresión de ideas.
+I. Se impondrán mediante el juicio político, las sanciones indicadas en el Artículo 158 a los Servidores Públicos señalados en el mismo precepto, cuando en el ejercicio de sus funciones, incurran en actos u omisiones que redunden en perjuicio de los intereses públicos fundamentales o de su buen despacho. No procede el juicio político por la mera expresión de ideas.
 
 *REFORMADO PRIMER PÁRRAFO, B.O. 28 DE FEBRERO DE 2017*
 
-La comisión de delitos por parte de cualquier servidor público o particulares que incurran en hechos de corrupción, será sancionada en los términos de la legislación penal aplicable.
+II. La comisión de delitos por parte de cualquier servidor público o particulares que incurran en hechos de corrupción, será sancionada en los términos de la legislación penal aplicable.
 
 *ADICIONADO, B.O. 28 DE FEBRERO DE 2017*
 
@@ -3507,7 +3507,7 @@ Las leyes y código penal determinarán los casos y las circunstancias en los qu
 
 *REFORMADA, B.O. 28 DE FEBRERO DE 2017*
 
-Se aplicarán sanciones administrativas a los Servidores Públicos por los actos u omisiones que afecten la legalidad, la honradez, la lealtad, la imparcialidad y la eficiencia que deban observar en el desempeño de sus empleos, cargos o comisiones.
+III. Se aplicarán sanciones administrativas a los Servidores Públicos por los actos u omisiones que afecten la legalidad, la honradez, la lealtad, la imparcialidad y la eficiencia que deban observar en el desempeño de sus empleos, cargos o comisiones.
 
 Dichas sanciones consistirán en amonestación, suspensión, destitución e inhabilitación, así como en sanciones económicas, y deberán establecerse de acuerdo con los beneficios económicos que, en su caso, haya obtenido el responsable y con los daños y perjuicios patrimoniales causados por sus actos u omisiones. La ley establecerá los procedimientos de investigación y sanción de dichos actos u omisiones.
 
@@ -3519,13 +3519,13 @@ Los entes públicos del Estado y sus municipios contarán con órganos internos 
 
 *ADICIONADA, B.O. 28 DE FEBRERO DE 2017*
 
-El Tribunal de Justicia Administrativa del Estado de Baja California Sur, impondrá a los particulares que intervengan en actos vinculados con faltas administrativas graves, con independencia de otro tipo de responsabilidades, las sanciones económicas; inhabilitación para participar en adquisiciones, arrendamientos, servicios u obras públicas; así como el resarcimiento de los daños y perjuicios ocasionados a la Hacienda Pública o a los entes públicos estatales o municipales. Las personas morales serán sancionadas en los términos de esta fracción cuando los actos vinculados con faltas administrativas graves sean realizados por personas físicas que actúen a nombre o representación de la persona moral y en beneficio de ella.
+IV. El Tribunal de Justicia Administrativa del Estado de Baja California Sur, impondrá a los particulares que intervengan en actos vinculados con faltas administrativas graves, con independencia de otro tipo de responsabilidades, las sanciones económicas; inhabilitación para participar en adquisiciones, arrendamientos, servicios u obras públicas; así como el resarcimiento de los daños y perjuicios ocasionados a la Hacienda Pública o a los entes públicos estatales o municipales. Las personas morales serán sancionadas en los términos de esta fracción cuando los actos vinculados con faltas administrativas graves sean realizados por personas físicas que actúen a nombre o representación de la persona moral y en beneficio de ella.
 
 También podrá ordenarse la suspensión de actividades, disolución o intervención de la sociedad respectiva cuando se trate de faltas administrativas graves que causen perjuicio a la Hacienda Pública o a los entes públicos estatales o municipales, siempre que la sociedad obtenga un beneficio económico y se acredite participación de sus órganos de administración, de vigilancia o de sus socios, o en aquellos casos que se advierta que la sociedad es utilizada de manera sistemática para vincularse con faltas administrativas graves; en estos supuestos la sanción se ejecutará hasta que la resolución sea definitiva. La ley establecerá los procedimientos para la investigación e imposición de las sanciones aplicables de dichos actos u omisiones.
 
 *ADICIONADA, B.O. 28 DE FEBRERO DE 2017*
 
-Los procedimientos para la aplicación de las sanciones mencionadas en las fracciones anteriores se desarrollarán autónomamente. No podrán imponerse dos veces por una sola conducta sanciones de la misma naturaleza.
+V. Los procedimientos para la aplicación de las sanciones mencionadas en las fracciones anteriores se desarrollarán autónomamente. No podrán imponerse dos veces por una sola conducta sanciones de la misma naturaleza.
 
 *REFORMADO, B.O. 14 DE DICIEMBRE DE 2021*
 
@@ -3567,23 +3567,23 @@ El procedimiento a que se refiere el presente Artículo solo podrá iniciarse du
 
 Para proceder penalmente contra los servidores públicos, a que se refiere el párrafo primero del Artículo 158 por la comisión de delitos cometidos durante el tiempo de su encargo, el Congreso del Estado declarará por mayoría de votos de sus miembros presentes en Sesión, si ha lugar o no a proceder contra el inculpado, con las siguientes prevenciones:
 
-Si la resolución del Congreso fuese negativa, se suspenderá todo el procedimiento ulterior, pero ello no será obstáculo para que la imputación por la comisión del delito continúe su curso, cuando el acusado haya concluido el ejercicio de su encargo, pues dicha resolución no prejuzga los fundamentos de la imputación.
+I. Si la resolución del Congreso fuese negativa, se suspenderá todo el procedimiento ulterior, pero ello no será obstáculo para que la imputación por la comisión del delito continúe su curso, cuando el acusado haya concluido el ejercicio de su encargo, pues dicha resolución no prejuzga los fundamentos de la imputación.
 
-Si el Congreso declara que ha lugar a proceder, el inculpado quedará a disposición de las autoridades competentes para que actúen conforme a la Ley, separándolo de su encargo en tanto esté sujeto a proceso penal. Si éste culmina en sentencia absolutoria, el inculpado podrá reasumir su función.
+II. Si el Congreso declara que ha lugar a proceder, el inculpado quedará a disposición de las autoridades competentes para que actúen conforme a la Ley, separándolo de su encargo en tanto esté sujeto a proceso penal. Si éste culmina en sentencia absolutoria, el inculpado podrá reasumir su función.
 
-Las sanciones penales se aplicarán de acuerdo con lo dispuesto en la legislación respectiva y tratándose de delitos por cuya comisión el autor obtenga un beneficio económico o cause daños o perjuicios patrimoniales, deberá graduarse de acuerdo con el lucro obtenido y con la necesidad de satisfacer los daños y perjuicios causados por su conducta ilícita.
+III. Las sanciones penales se aplicarán de acuerdo con lo dispuesto en la legislación respectiva y tratándose de delitos por cuya comisión el autor obtenga un beneficio económico o cause daños o perjuicios patrimoniales, deberá graduarse de acuerdo con el lucro obtenido y con la necesidad de satisfacer los daños y perjuicios causados por su conducta ilícita.
 
 Las sanciones económicas no podrán exceder de tres tantos de los beneficios obtenidos o de los daños o perjuicios causados.
 
-En demanda del orden civil que se entable en contra de cualquier servidor, no se requerirá declaración de procedencia.
+IV. En demanda del orden civil que se entable en contra de cualquier servidor, no se requerirá declaración de procedencia.
 
-No se requerirá declaración de procedencia cuando alguno de los servidores públicos a que se refiere el presente artículo, cometa un delito durante el tiempo en que se encuentre separado de su encargo.
+V. No se requerirá declaración de procedencia cuando alguno de los servidores públicos a que se refiere el presente artículo, cometa un delito durante el tiempo en que se encuentre separado de su encargo.
 
 Si el servidor público ha vuelto a desempeñar sus funciones propias o ha sido nombrado o electo para desempeñar otro cargo distinto, pero de los enumerados en el artículo 158, se procederá en los términos del presente artículo.
 
-La responsabilidad por delitos cometidos durante el tiempo del encargo por cualquier servidor público, será exigible de acuerdo con los plazos de prescripción consignados en la ley penal, que nunca serán inferiores a tres años y ésta se interrumpe en tanto el servidor público desempeñe alguno de los encargos a que se refiere el Artículo 158.
+VI. La responsabilidad por delitos cometidos durante el tiempo del encargo por cualquier servidor público, será exigible de acuerdo con los plazos de prescripción consignados en la ley penal, que nunca serán inferiores a tres años y ésta se interrumpe en tanto el servidor público desempeñe alguno de los encargos a que se refiere el Artículo 158.
 
-El Gobernador del Estado, durante el período de su encargo solo podrá ser acusado de acuerdo a lo establecido en la Constitución General de la República y por delitos graves del orden común.
+VII. El Gobernador del Estado, durante el período de su encargo solo podrá ser acusado de acuerdo a lo establecido en la Constitución General de la República y por delitos graves del orden común.
 
 ###### Artículo 160.
 
@@ -3611,35 +3611,35 @@ La integración, atribuciones y funcionamiento del Sistema se regirán por lo qu
 
 A. Un Comité Coordinador que será la instancia responsable de establecer mecanismos de coordinación entre los integrantes del Sistema y tendrá bajo su cargo el diseño, promoción y evaluación de políticas públicas de combate a la corrupción.
 
-El Comité Coordinador del Sistema Estatal estará integrado por:
+I. El Comité Coordinador del Sistema Estatal estará integrado por:
 
-Un representante del Comité de Participación Ciudadana, quien presidirá el Comité.
+a) Un representante del Comité de Participación Ciudadana, quien presidirá el Comité.
 
-El titular de la Auditoría Superior del Estado;
+b) El titular de la Auditoría Superior del Estado;
 
-El titular de la Fiscalía Especializada en materia de Combate a la Corrupción;
+c) El titular de la Fiscalía Especializada en materia de Combate a la Corrupción;
 
-El titular de la Contraloría General;
+d) El titular de la Contraloría General;
 
-(DEROGADO, B.O. 7 DE JULIO DE 2025)
+e) (DEROGADO, B.O. 7 DE JULIO DE 2025)
 
 *REFORMADO, B.O. 14 DE MARZO DE 2025*
 
-Un representante del Tribunal de Disciplina Judicial.
+f) Un representante del Tribunal de Disciplina Judicial.
 
-El Presidente del Tribunal de Justicia Administrativa del Estado de Baja California Sur.
+g) El Presidente del Tribunal de Justicia Administrativa del Estado de Baja California Sur.
 
-Corresponderá al Comité Coordinador del Sistema Estatal Anticorrupción, en los términos que determine la Ley, lo siguiente:
+II. Corresponderá al Comité Coordinador del Sistema Estatal Anticorrupción, en los términos que determine la Ley, lo siguiente:
 
-El establecimiento de mecanismos de coordinación con el Sistema Nacional Anticorrupción y con los demás sistemas locales anticorrupción;
+a) El establecimiento de mecanismos de coordinación con el Sistema Nacional Anticorrupción y con los demás sistemas locales anticorrupción;
 
-El diseño y promoción de políticas integrales en materia de fiscalización y control de recursos públicos, de prevención, control y disuasión de faltas administrativas y hechos de corrupción, en especial sobre las causas que los generan;
+b) El diseño y promoción de políticas integrales en materia de fiscalización y control de recursos públicos, de prevención, control y disuasión de faltas administrativas y hechos de corrupción, en especial sobre las causas que los generan;
 
-La determinación de los mecanismos de suministro, intercambio, sistematización y actualización de la información que sobre estas materias generen las instituciones competentes estatales;
+c) La determinación de los mecanismos de suministro, intercambio, sistematización y actualización de la información que sobre estas materias generen las instituciones competentes estatales;
 
-El establecimiento de bases y principios para la efectiva coordinación de las autoridades estatales competentes en materia de fiscalización y control de los recursos públicos;
+d) El establecimiento de bases y principios para la efectiva coordinación de las autoridades estatales competentes en materia de fiscalización y control de los recursos públicos;
 
-La elaboración de un informe anual que contenga los avances y resultados del ejercicio de sus funciones y de la aplicación de políticas y programas en la materia.
+e) La elaboración de un informe anual que contenga los avances y resultados del ejercicio de sus funciones y de la aplicación de políticas y programas en la materia.
 
 Derivado de este informe, podrá emitir recomendaciones no vinculantes a las autoridades, con el objeto de que adopten medidas dirigidas al fortalecimiento institucional para la prevención de faltas administrativas y hechos de corrupción, así como al mejoramiento de su desempeño y del control interno. Las autoridades destinatarias de las recomendaciones informarán al Comité Coordinador sobre la atención que brinden a las mismas.
 
@@ -3649,13 +3649,13 @@ B. El Comité de Participación Ciudadana del Sistema tiene como objetivo, coady
 
 El Comité de Participación Ciudadana estará integrado por cinco ciudadanos y ciudadanas de probidad y prestigio que se hayan destacado por su contribución a la transparencia, la rendición de cuentas o el combate a la corrupción, así como actividades de procuración de justicia o de participación ciudadana y el procedimiento para su designación deberá establecerse en la Ley del Sistema Estatal Anticorrupción que expida el Congreso del Estado y se deberá observar el principio de paridad de género en su integración.
 
-Tendrá acceso a la información pública necesaria, adecuada y oportuna para el ejercicio de sus atribuciones;
+I. Tendrá acceso a la información pública necesaria, adecuada y oportuna para el ejercicio de sus atribuciones;
 
-Las recomendaciones, políticas públicas e informes que emita deberán tener respuesta de los sujetos públicos a quienes se dirija, y contará con las atribuciones y procedimientos adecuados para dar seguimiento a las mismas, y
+II. Las recomendaciones, políticas públicas e informes que emita deberán tener respuesta de los sujetos públicos a quienes se dirija, y contará con las atribuciones y procedimientos adecuados para dar seguimiento a las mismas, y
 
-Rendirá un informe público a los titulares de los Poderes del Estado, en el que dará cuenta de las acciones anticorrupción, los riesgos identificados, los costos potenciales generados y los resultados de sus recomendaciones.
+III. Rendirá un informe público a los titulares de los Poderes del Estado, en el que dará cuenta de las acciones anticorrupción, los riesgos identificados, los costos potenciales generados y los resultados de sus recomendaciones.
 
-Las demás facultades y atribuciones que dispongan las leyes de la materia.
+IV. Las demás facultades y atribuciones que dispongan las leyes de la materia.
 
 ###### Artículo 160 Ter.
 
@@ -3701,15 +3701,15 @@ Todo cargo o empleo público de la entidad es incompatible con cualquier otro de
 
 Los servidores públicos del Estado, los Municipios, de sus entidades y dependencias, así como de sus administraciones paraestatales y paramunicipales, fideicomisos públicos, instituciones y organismos autónomos, y cualquier otro ente público, recibirán una remuneración adecuada e irrenunciable por el desempeño de su función, empleo, cargo o comisión, que deberá ser proporcional a sus responsabilidades. Dicha remuneración será determinada anual y equitativamente en los presupuestos de egresos correspondientes, bajo las siguientes bases:
 
-Se considera remuneración o retribución toda percepción en efectivo o en especie, incluyendo dietas, aguinaldos, gratificaciones, premios, recompensas, bonos, estímulos, comisiones, compensaciones y cualquier otra, con excepción de los apoyos y los gastos sujetos a comprobación que sean propios del desarrollo del trabajo y los gastos de viaje en actividades oficiales.
+I. Se considera remuneración o retribución toda percepción en efectivo o en especie, incluyendo dietas, aguinaldos, gratificaciones, premios, recompensas, bonos, estímulos, comisiones, compensaciones y cualquier otra, con excepción de los apoyos y los gastos sujetos a comprobación que sean propios del desarrollo del trabajo y los gastos de viaje en actividades oficiales.
 
-Ningún servidor público podrá recibir remuneración, en términos de la fracción anterior, por el desempeño de su función, empleo, cargo o comisión, mayor a la establecida para el Presidente de la República en el presupuesto correspondiente.
+II. Ningún servidor público podrá recibir remuneración, en términos de la fracción anterior, por el desempeño de su función, empleo, cargo o comisión, mayor a la establecida para el Presidente de la República en el presupuesto correspondiente.
 
-Ningún servidor público podrá tener una remuneración igual o mayor que su superior jerárquico; salvo que el excedente sea consecuencia del desempeño de varios empleos públicos, que su remuneración sea producto de las condiciones generales de trabajo, derivado de un trabajo técnico calificado o por especialización en su función, la suma de dichas retribuciones no deberá exceder la mitad de la remuneración establecida para el Presidente de la República en el presupuesto correspondiente.
+III. Ningún servidor público podrá tener una remuneración igual o mayor que su superior jerárquico; salvo que el excedente sea consecuencia del desempeño de varios empleos públicos, que su remuneración sea producto de las condiciones generales de trabajo, derivado de un trabajo técnico calificado o por especialización en su función, la suma de dichas retribuciones no deberá exceder la mitad de la remuneración establecida para el Presidente de la República en el presupuesto correspondiente.
 
 *REFORMADO PRIMER PÁRRAFO, B.O. 4 DE JUNIO DE 2026*
 
-No se podrán adquirir o contratar con recursos públicos, seguros de gastos médicos, de vida o de pensiones privadas, seguros de separación individualizados, cajas de ahorro especiales, regímenes especiales de retiro u otras prestaciones, que no estén previstas por la ley, decreto, disposición general, contrato colectivo o condiciones generales de trabajo.
+IV. No se podrán adquirir o contratar con recursos públicos, seguros de gastos médicos, de vida o de pensiones privadas, seguros de separación individualizados, cajas de ahorro especiales, regímenes especiales de retiro u otras prestaciones, que no estén previstas por la ley, decreto, disposición general, contrato colectivo o condiciones generales de trabajo.
 
 *ADICIONADO, B.O. 4 DE JUNIO DE 2026*
 
@@ -3719,7 +3719,7 @@ Bajo estas mismas condiciones tampoco se concederán ni cubrirán jubilaciones, 
 
 Todos estos conceptos no formarán parte de la remuneración. Quedan excluidos los servicios de seguridad que requieran los servidores públicos por razón del cargo desempeñado.
 
-Las remuneraciones y sus tabuladores serán públicos, y deberán especificar y diferenciar la totalidad de sus elementos fijos y variables tanto en efectivo como en especie.
+V. Las remuneraciones y sus tabuladores serán públicos, y deberán especificar y diferenciar la totalidad de sus elementos fijos y variables tanto en efectivo como en especie.
 
 ###### Artículo 165.
 
@@ -4817,31 +4817,31 @@ El presente Decreto entrará en vigor a partir del primero de enero del año dos
 
 En tanto se realicen las reformas a las leyes en la materia quedan bajo la potestad del Gobierno del Estado los conceptos siguientes de derechos en materia de control vehicular:
 
-Registro del vehículo en el Padrón Vehicular;
+I. Registro del vehículo en el Padrón Vehicular;
 
-Cambio de propietario de motor, de carrocería y corrección de datos;
+II. Cambio de propietario de motor, de carrocería y corrección de datos;
 
-Baja del vehículo del Padrón Vehicular;
+III. Baja del vehículo del Padrón Vehicular;
 
-La dotación y/o reposición de placas de identificación del servicio de control vehicular;
+IV. La dotación y/o reposición de placas de identificación del servicio de control vehicular;
 
-Expedición de la calcomanía de revalidación;
+V. Expedición de la calcomanía de revalidación;
 
-Expedición de permisos provisionales de circulación;
+VI. Expedición de permisos provisionales de circulación;
 
-Reporte de extravío de placas;
+VII. Reporte de extravío de placas;
 
-Baja de Placas;
+VIII. Baja de Placas;
 
-Revisión Electromecánica;
+IX. Revisión Electromecánica;
 
-Reposición de tarjeta de circulación;
+X. Reposición de tarjeta de circulación;
 
-Expedición de Licencia de Manejo;
+XI. Expedición de Licencia de Manejo;
 
-Permiso provisional para manejo a jóvenes mayores de 16 años y menores de 18 años, y
+XII. Permiso provisional para manejo a jóvenes mayores de 16 años y menores de 18 años, y
 
-Reposición por robo o extravío de licencia de manejo.
+XIII. Reposición por robo o extravío de licencia de manejo.
 
 **Transitorio TERCERO.**
 
@@ -5233,13 +5233,13 @@ La presidencia de las mesas directivas de los periodos ordinarios de sesiones y 
 
 Para el tercer año de ejercicio constitucional de la XV Legislatura, las presidencias de las mesas directivas de los periodos ordinarios de sesiones y de los periodos de receso, se determinarán conforme a lo siguiente:
 
-Para el primer periodo ordinario de sesiones, comprendido del día 01 de septiembre al 15 de diciembre del año 2020, la presidencia de la mesa directiva deberá recaer en el género masculino.
+a) Para el primer periodo ordinario de sesiones, comprendido del día 01 de septiembre al 15 de diciembre del año 2020, la presidencia de la mesa directiva deberá recaer en el género masculino.
 
-Para el primer periodo de receso, comprendido del día 16 de diciembre de 2020 al 14 de marzo del año 2021, la presidencia de la mesa directiva deberá recaer en el género femenino.
+b) Para el primer periodo de receso, comprendido del día 16 de diciembre de 2020 al 14 de marzo del año 2021, la presidencia de la mesa directiva deberá recaer en el género femenino.
 
-Para el segundo periodo ordinario de sesiones, comprendido del día 15 de marzo al 30 de junio del año 2021, la presidencia de la mesa directiva deberá recaer en el género femenino.
+c) Para el segundo periodo ordinario de sesiones, comprendido del día 15 de marzo al 30 de junio del año 2021, la presidencia de la mesa directiva deberá recaer en el género femenino.
 
-Para el segundo periodo de receso, comprendido del día 01 de julio al 31 de agosto del año 2021, la presidencia de la mesa directiva deberá recaer en el género masculino.
+d) Para el segundo periodo de receso, comprendido del día 01 de julio al 31 de agosto del año 2021, la presidencia de la mesa directiva deberá recaer en el género masculino.
 
 **Artículo Quinto.**
 
@@ -5357,11 +5357,11 @@ Dentro de los cuarenta y cinco días siguientes a los que entre en vigor el, pre
 
 De igual forma, dentro del plazo antes señalado, el Congreso del Estado de Baja California Sur, deberá adecuar, adicionar o derogar atendiendo a lo establecido en el presente decreto, las disposiciones relativas a los siguientes ordenamientos:
 
-\- Ley Orgánica del Poder Judicial del Estado de Baja California Sur,
+a). - Ley Orgánica del Poder Judicial del Estado de Baja California Sur,
 
-\- Ley Orgánica de la Administración Pública del Estado de Baja California Sur, y
+b). - Ley Orgánica de la Administración Pública del Estado de Baja California Sur, y
 
-\- Ley Orgánica de la Defensoría Pública del Estado de Baja California Sur.
+c). - Ley Orgánica de la Defensoría Pública del Estado de Baja California Sur.
 
 *REFORMADO, B.O. 29 DE ABRIL DE 2022*
 
@@ -5633,11 +5633,11 @@ El Consejo General del Instituto Estatal Electoral podrá emitir los acuerdos qu
 
 Las boletas electorales contendrán, entre otros datos, el cargo, el partido judicial que corresponda a cada tipo de elección. Llevarán impresos los nombres completos numerados de las personas candidatas distribuidos por orden alfabético y progresivo iniciando por el apellido paterno, e indicando la especialización por materia cuando corresponda. El listado de personas candidatas distinguirá la autoridad postulante y las candidaturas de las personas juzgadoras que estén en funciones en los cargos a renovar y deseen participar en la elección. La boleta garantizará que las y los votantes asienten la candidatura de su elección conforme a lo siguiente:
 
-Para Magistradas y Magistrados del Tribunal Superior de Justicia del Estado podrán elegir hasta cuatro mujeres y hasta tres hombres;
+a) Para Magistradas y Magistrados del Tribunal Superior de Justicia del Estado podrán elegir hasta cuatro mujeres y hasta tres hombres;
 
-Para Magistradas y Magistrados del Tribunal de Disciplina Judicial podrán elegir hasta dos mujeres y hasta un hombre;
+b) Para Magistradas y Magistrados del Tribunal de Disciplina Judicial podrán elegir hasta dos mujeres y hasta un hombre;
 
-Para Juezas y Jueces se podrán elegir hasta la totalidad de plazas disponibles atendiendo la paridad de género.
+c) Para Juezas y Jueces se podrán elegir hasta la totalidad de plazas disponibles atendiendo la paridad de género.
 
 La etapa de preparación de la elección ordinaria del año 2027, iniciará con la primera sesión que celebre el Consejo General del Instituto Estatal Electoral.
 
@@ -5691,19 +5691,19 @@ Lo anterior no será aplicable a las y los Magistrados en funciones a la entrada
 
 Una vez que entre en vigor el presente Decreto, el Congreso del Estado de Baja California Sur, a más tardar, el 01 de enero del año 2026, deberá llevar a cabo el proceso de armonización de la legislación relacionada con el mismo y en particular deberá adecuar, adicionar o derogar atendiendo a lo establecido en el presente Decreto, las disposiciones relativas a los siguientes ordenamientos:
 
-\- Ley Orgánica del Poder Judicial del Estado de Baja California Sur;
+a). - Ley Orgánica del Poder Judicial del Estado de Baja California Sur;
 
-\- Ley de Instituciones y Procedimientos Electorales del Estado de Baja California Sur;
+b). - Ley de Instituciones y Procedimientos Electorales del Estado de Baja California Sur;
 
-\- Ley del Sistema de Medios de Impugnación en Materia Electoral para el Estado de Baja California Sur;
+c). - Ley del Sistema de Medios de Impugnación en Materia Electoral para el Estado de Baja California Sur;
 
-\- Ley Orgánica de la Administración Pública del Estado de Baja California Sur;
+d). - Ley Orgánica de la Administración Pública del Estado de Baja California Sur;
 
-\- Ley Orgánica de la Defensoría Pública del Estado de Baja California Sur;
+e). - Ley Orgánica de la Defensoría Pública del Estado de Baja California Sur;
 
-\- Ley Orgánica del Poder Legislativo del Estado de Baja California Sur; y
+f). - Ley Orgánica del Poder Legislativo del Estado de Baja California Sur; y
 
-\- La Ley de Responsabilidades Administrativas para el Estado y Municipios de Baja California Sur.
+g). - La Ley de Responsabilidades Administrativas para el Estado y Municipios de Baja California Sur.
 
 La renovación de la totalidad de cargos de elección del Poder Judicial del Estado deberá concluir en la elección concurrente ordinaria del año 2027, en los términos y modalidades que estos determinen.
 

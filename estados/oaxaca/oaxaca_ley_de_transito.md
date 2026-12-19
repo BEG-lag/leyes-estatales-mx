@@ -27,15 +27,15 @@ La presente Ley es de orden público, interés social y de observancia general e
 
 La presente Ley, tiene por objeto:
 
-Regular el tránsito de personas y vehículos en el Estado, para establecer el orden y control de la circulación peatonal y vehicular en las vías públicas, de competencia estatal;
+I. Regular el tránsito de personas y vehículos en el Estado, para establecer el orden y control de la circulación peatonal y vehicular en las vías públicas, de competencia estatal;
 
-Establecer la coordinación del Estado con los Municipios, para integrar y administrar el servicio de tránsito y vialidad de personas y vehículos, de conformidad con las disposiciones normativas de la materia, y
+II. Establecer la coordinación del Estado con los Municipios, para integrar y administrar el servicio de tránsito y vialidad de personas y vehículos, de conformidad con las disposiciones normativas de la materia, y
 
-Establecer y desarrollar las bases para salvaguardar la integridad y derechos de las personas, así como, preservar el libre tránsito, el orden y la paz pública, comprendiendo la prevención de los delitos, auxiliando en la investigación y persecución para hacerla efectiva, así como, la aplicación de las sanciones por infracciones administrativas, en términos de esta Ley y demás disposiciones normativas aplicables, en las respectivas competencias establecidas en las Constituciones Federal y del Estado.
+III. Establecer y desarrollar las bases para salvaguardar la integridad y derechos de las personas, así como, preservar el libre tránsito, el orden y la paz pública, comprendiendo la prevención de los delitos, auxiliando en la investigación y persecución para hacerla efectiva, así como, la aplicación de las sanciones por infracciones administrativas, en términos de esta Ley y demás disposiciones normativas aplicables, en las respectivas competencias establecidas en las Constituciones Federal y del Estado.
 
 *ADICIONADA, P.O. 24 DE AGOSTO DE 2021*
 
-Regular el servicio público de arrastre de vehículos, en las vías públicas de competencia estatal, por parte de las y los concesionarios autorizados por parte del titular del poder ejecutivo y/o la Secretaría de Movilidad.
+IV. Regular el servicio público de arrastre de vehículos, en las vías públicas de competencia estatal, por parte de las y los concesionarios autorizados por parte del titular del poder ejecutivo y/o la Secretaría de Movilidad.
 
 ###### Artículo 3.
 
@@ -43,117 +43,117 @@ Para la aplicación e interpretación de la presente Ley, se entenderá por:
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 30 DE DICIEMBRE DE 2019*
 
-Actividades de apoyo a la comunidad: La prestación de servicios voluntarios y honoríficos de orientación, limpieza, conservación, restauración u ornato, en lugares localizados en la circunscripción territorial en que se hubiere cometido la infracción.
+I. Actividades de apoyo a la comunidad: La prestación de servicios voluntarios y honoríficos de orientación, limpieza, conservación, restauración u ornato, en lugares localizados en la circunscripción territorial en que se hubiere cometido la infracción.
 
 Son actividades de Apoyo a la comunidad:
 
-Limpieza, pintura o restauración de centros públicos educativos, de salud o de servicios.
+a) Limpieza, pintura o restauración de centros públicos educativos, de salud o de servicios.
 
-Limpieza, pintura o restauración de los bienes dañados por el infractor o semejantes a los mismos;
+b) Limpieza, pintura o restauración de los bienes dañados por el infractor o semejantes a los mismos;
 
-Realización de obras de ornato en lugares de uso común;
+c) Realización de obras de ornato en lugares de uso común;
 
-Realización de obras de balizamiento, limpia o reforestación en lugares de uso común;
+d) Realización de obras de balizamiento, limpia o reforestación en lugares de uso común;
 
-Asistir a pláticas de Alcohólicos Anónimos;
+e) Asistir a pláticas de Alcohólicos Anónimos;
 
-Participar en talleres, exposiciones, muestras culturales, artísticas y/o deportivas en espacios públicos que organice el municipio en donde se haya cometido la infracción, y;
+f) Participar en talleres, exposiciones, muestras culturales, artísticas y/o deportivas en espacios públicos que organice el municipio en donde se haya cometido la infracción, y;
 
-Las demás que determine la autoridad correspondiente.
+g) Las demás que determine la autoridad correspondiente.
 
 *ADICIONADA, P.O. 24 DE AGOSTO DE 2021*
 
-Arrastre: Traslado de un vehículo de un lugar a otro sobre sus propias ruedas o sobre plataforma de grúa;
+II. Arrastre: Traslado de un vehículo de un lugar a otro sobre sus propias ruedas o sobre plataforma de grúa;
 
 *ADICIONADA, P.O. 5 DE JUNIO DE 2021*
 
-Banqueta: La porción de vía destinada a la movilidad peatonal para permitir accesos cómodos, seguros y universalmente accesibles, generalmente comprendida entre el arroyo de circulación de vehículos y el alineamiento de las propiedades.
+III. Banqueta: La porción de vía destinada a la movilidad peatonal para permitir accesos cómodos, seguros y universalmente accesibles, generalmente comprendida entre el arroyo de circulación de vehículos y el alineamiento de las propiedades.
 
 *ADICIONADA, P.O. 5 DE JUNIO DE 2021*
 
-Bicicleta: Vehículo impulsado directamente por la fuerza humana, que consta de dos o más ruedas alineadas, donde una o más personas se pueden sentar o montar sobre asientos. Se considerará como un medio de transporte cuando se le utilice en la vía pública;
+IV. Bicicleta: Vehículo impulsado directamente por la fuerza humana, que consta de dos o más ruedas alineadas, donde una o más personas se pueden sentar o montar sobre asientos. Se considerará como un medio de transporte cuando se le utilice en la vía pública;
 
 *ADICIONADA, P.O. 5 DE JUNIO DE 2021*
 
-Carril bicibus: Es un carril exclusivo para transporte público y bicicletas, con un ancho adecuado para que conductores de autobuses y ciclistas compartan el carril de manera segura. Los vehículos pueden ser de combustión de diésel, gasolina, gas natural o eléctrico, incluso a través de catenarias (en el caso de los trolebuses), pero no deben tener rieles para su rodamiento;
+V. Carril bicibus: Es un carril exclusivo para transporte público y bicicletas, con un ancho adecuado para que conductores de autobuses y ciclistas compartan el carril de manera segura. Los vehículos pueden ser de combustión de diésel, gasolina, gas natural o eléctrico, incluso a través de catenarias (en el caso de los trolebuses), pero no deben tener rieles para su rodamiento;
 
 *ADICIONADA, P.O. 5 DE JUNIO DE 2021*
 
-Carril compartido ciclista: El carril compartido ciclista se define como el que está ubicado en la extrema derecha del área de circulación vehicular, con un ancho suficiente para permitir que ciclistas y conductores de vehículos motorizados compartan el espacio de forma segura;
+VI. Carril compartido ciclista: El carril compartido ciclista se define como el que está ubicado en la extrema derecha del área de circulación vehicular, con un ancho suficiente para permitir que ciclistas y conductores de vehículos motorizados compartan el espacio de forma segura;
 
 *ADICIONADA, P.O. 5 DE JUNIO DE 2021*
 
-Carril preferente ciclista: Zona o espacio de la vialidad destinado para el uso compartido de vehículos motorizados o ciclistas donde la preferencia siempre la tendrá la bicicleta;
+VII. Carril preferente ciclista: Zona o espacio de la vialidad destinado para el uso compartido de vehículos motorizados o ciclistas donde la preferencia siempre la tendrá la bicicleta;
 
 *ADICIONADA, P.O. 5 DE JUNIO DE 2021*
 
-Ciclista: Persona que transita por las vías públicas del Estado y los Municipios a bordo de un vehículo de tracción humana;
+VIII. Ciclista: Persona que transita por las vías públicas del Estado y los Municipios a bordo de un vehículo de tracción humana;
 
 *ADICIONADA, P.O. 5 DE JUNIO DE 2021*
 
-Ciclocarril: Carril exclusivo para la circulación ciclista, delimitado con marcas en el pavimento;
+IX. Ciclocarril: Carril exclusivo para la circulación ciclista, delimitado con marcas en el pavimento;
 
 *ADICIONADA, P.O. 5 DE JUNIO DE 2021*
 
-Ciclovía: Carril de circulación exclusiva para ciclistas, físicamente segregado del tránsito automotor. Puede estar confinado con elementos fijos en el pavimento o semifijos;
+X. Ciclovía: Carril de circulación exclusiva para ciclistas, físicamente segregado del tránsito automotor. Puede estar confinado con elementos fijos en el pavimento o semifijos;
 
-Conductor: A la persona que conduce un vehículo terrestre en cualquiera de sus modalidades, o que tiene control físico sobre él, cuando éste se encuentra en movimiento;
-
-*ADICIONADA, P.O. 5 DE JUNIO DE 2021*
-
-Cruce peatonal: Zonas en la vialidad que forman una intersección entre el tránsito vehicular y el peatonal ya sea en un mismo o diferente nivel que su función es obligar a los vehículos a detenerse para permitir el cruce seguro de los peatones exista o no semáforo, generalmente está señalizado por franjas paralelas de color blanco o amarillo;
-
-Delegados Regionales: A los encargados de coordinar las acciones de tránsito, movilidad y vialidad en las regiones del Estado;
-
-Dispositivos para el control de la vialidad: A los elementos de diversa índole empleados para regular y guiar el tránsito de peatones y vehículos, tales como semáforos, señalizaciones viales, reductores de velocidad, medios electrónicos, instrumentos tecnológicos y otros similares;
-
-Director: Al Director General de la Policía Vial Estatal de la Secretaría de Seguridad Pública;
+XI. Conductor: A la persona que conduce un vehículo terrestre en cualquiera de sus modalidades, o que tiene control físico sobre él, cuando éste se encuentra en movimiento;
 
 *ADICIONADA, P.O. 5 DE JUNIO DE 2021*
 
-Estacionamiento: Espacio físico o lugar utilizado para detener, custodiar y/o guardar un vehículo por tiempo determinado;
+XII. Cruce peatonal: Zonas en la vialidad que forman una intersección entre el tránsito vehicular y el peatonal ya sea en un mismo o diferente nivel que su función es obligar a los vehículos a detenerse para permitir el cruce seguro de los peatones exista o no semáforo, generalmente está señalizado por franjas paralelas de color blanco o amarillo;
+
+XIII. Delegados Regionales: A los encargados de coordinar las acciones de tránsito, movilidad y vialidad en las regiones del Estado;
+
+XIV. Dispositivos para el control de la vialidad: A los elementos de diversa índole empleados para regular y guiar el tránsito de peatones y vehículos, tales como semáforos, señalizaciones viales, reductores de velocidad, medios electrónicos, instrumentos tecnológicos y otros similares;
+
+XV. Director: Al Director General de la Policía Vial Estatal de la Secretaría de Seguridad Pública;
 
 *ADICIONADA, P.O. 5 DE JUNIO DE 2021*
 
-Estacionamiento en vía pública: Espacio físico establecido en la vialidad, para detener y desocupar los vehículos, cuando así lo disponga la autoridad se realizará el pago de una tarifa;
+XVI. Estacionamiento: Espacio físico o lugar utilizado para detener, custodiar y/o guardar un vehículo por tiempo determinado;
 
 *ADICIONADA, P.O. 5 DE JUNIO DE 2021*
 
-Estacionamiento público: Espacio físico para satisfacer las necesidades del público en general para el resguardo mediante el pago de una tarifa;
-
-Estado de ebriedad: Cuando los conductores o peatones tengan una cantidad superior a 0.8 gramos por litro de alcohol en la sangre o una cantidad superior a 0.4 miligramos por litro de alcohol en aire espirado;
-
-Encierro: Al lugar autorizado, propiedad del Gobierno del Estado o de un particular concesionado, para resguardar los vehículos asegurados por la autoridad competente;
-
-Grúa: Al servicio motorizado para el traslado de vehículos;
-
-Ley: A la Ley de Tránsito y Vialidad del Estado de Oaxaca;
-
-Licencia: Al Documento expedido por la Secretaría de Movilidad, que autoriza a personas a conducir un vehículo;
-
-Pasajero: A la persona distinta al conductor que viaja a bordo de un vehículo;
-
-Peatón: A la persona que transita a pie por la vía pública;
-
-Policía Vial Estatal: A los elementos dependientes o adscritos a la Dirección General de la Policía Vial Estatal, de la Secretaría de Seguridad Pública;
-
-Reglamento: Al Reglamento de la Ley de Tránsito y Vialidad del Estado de Oaxaca;
+XVII. Estacionamiento en vía pública: Espacio físico establecido en la vialidad, para detener y desocupar los vehículos, cuando así lo disponga la autoridad se realizará el pago de una tarifa;
 
 *ADICIONADA, P.O. 5 DE JUNIO DE 2021*
 
-Sistema Citybus: El Organismo público descentralizado, denominado Sistema de Transporte Colectivo Metropolitano Citybus Oaxaca;
+XVIII. Estacionamiento público: Espacio físico para satisfacer las necesidades del público en general para el resguardo mediante el pago de una tarifa;
 
-Secretaría: A la Secretaría de Seguridad Pública del Estado;
+XIX. Estado de ebriedad: Cuando los conductores o peatones tengan una cantidad superior a 0.8 gramos por litro de alcohol en la sangre o una cantidad superior a 0.4 miligramos por litro de alcohol en aire espirado;
 
-Tránsito: Al movimiento de vehículos o peatones, que se desplazan sobre una vialidad;
+XX. Encierro: Al lugar autorizado, propiedad del Gobierno del Estado o de un particular concesionado, para resguardar los vehículos asegurados por la autoridad competente;
 
-UMA: A la Unidad de Medida y Actualización que se utiliza como unidad de cuenta, índice, base, medida o referencia para determinar la cuantía del pago de las obligaciones y supuestos previstos en las leyes federales, de las entidades federativas y de la Ciudad de México, así como en las disposiciones jurídicas que emanen de dichas leyes. Establecida por el Instituto Nacional de Estadística y Geografía;
+XXI. Grúa: Al servicio motorizado para el traslado de vehículos;
 
-Vialidad: Al conjunto de Servicios pertenecientes a las vías públicas, cuya función es facilitar el tránsito eficiente y seguro de personas y vehículos;
+XXII. Ley: A la Ley de Tránsito y Vialidad del Estado de Oaxaca;
 
-Vehículo: Todo medio de transporte, de personas, carga o mixto, motorizado o eléctrico, de tracción humana o animal, autorizado por el Estado para circular en vía pública, y
+XXIII. Licencia: Al Documento expedido por la Secretaría de Movilidad, que autoriza a personas a conducir un vehículo;
 
-Vía Pública: Todo espacio de dominio público y de uso común destinado al tránsito de personas y vehículos.
+XXIV. Pasajero: A la persona distinta al conductor que viaja a bordo de un vehículo;
+
+XXV. Peatón: A la persona que transita a pie por la vía pública;
+
+XXVI. Policía Vial Estatal: A los elementos dependientes o adscritos a la Dirección General de la Policía Vial Estatal, de la Secretaría de Seguridad Pública;
+
+XXVII. Reglamento: Al Reglamento de la Ley de Tránsito y Vialidad del Estado de Oaxaca;
+
+*ADICIONADA, P.O. 5 DE JUNIO DE 2021*
+
+XXVIII. Sistema Citybus: El Organismo público descentralizado, denominado Sistema de Transporte Colectivo Metropolitano Citybus Oaxaca;
+
+XXIX. Secretaría: A la Secretaría de Seguridad Pública del Estado;
+
+XXX. Tránsito: Al movimiento de vehículos o peatones, que se desplazan sobre una vialidad;
+
+XXXI. UMA: A la Unidad de Medida y Actualización que se utiliza como unidad de cuenta, índice, base, medida o referencia para determinar la cuantía del pago de las obligaciones y supuestos previstos en las leyes federales, de las entidades federativas y de la Ciudad de México, así como en las disposiciones jurídicas que emanen de dichas leyes. Establecida por el Instituto Nacional de Estadística y Geografía;
+
+XXXII. Vialidad: Al conjunto de Servicios pertenecientes a las vías públicas, cuya función es facilitar el tránsito eficiente y seguro de personas y vehículos;
+
+XXXIII. Vehículo: Todo medio de transporte, de personas, carga o mixto, motorizado o eléctrico, de tracción humana o animal, autorizado por el Estado para circular en vía pública, y
+
+XXXIV. Vía Pública: Todo espacio de dominio público y de uso común destinado al tránsito de personas y vehículos.
 
 ###### Artículo 4.
 
@@ -171,33 +171,33 @@ Es de utilidad pública y beneficio general, el establecimiento, uso y conservac
 
 Son autoridades estatales para los efectos de esta Ley:
 
-El Titular del Poder Ejecutivo;
+I. El Titular del Poder Ejecutivo;
 
-El Secretario de Seguridad Pública del Estado;
+II. El Secretario de Seguridad Pública del Estado;
 
-El Director General de la Policía Vial Estatal;
+III. El Director General de la Policía Vial Estatal;
 
-Los Delegados Regionales;
+IV. Los Delegados Regionales;
 
-Los Delegados;
+V. Los Delegados;
 
 VII (SIC). Los Policías Viales Estatales, y
 
-Los (sic) demás que con ese carácter determinen otras disposiciones normativas aplicables.
+VIII. Los (sic) demás que con ese carácter determinen otras disposiciones normativas aplicables.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 16 DE ENERO DE 2021*
 
 Son autoridades municipales para los efectos de esta Ley:
 
-Los Ayuntamientos;
+I. Los Ayuntamientos;
 
-Los Presidentes Municipales;
+II. Los Presidentes Municipales;
 
 *REFORMADA, P.O. 16 DE ENERO DE 2021*
 
-Titulares de Seguridad Pública y Vialidad Municipal, y
+III. Titulares de Seguridad Pública y Vialidad Municipal, y
 
-Policías Viales Municipales.
+IV. Policías Viales Municipales.
 
 ###### Artículo 7.
 
@@ -233,89 +233,89 @@ Para el propósito señalado en el artículo anterior, será responsabilidad del
 
 El Titular del Poder Ejecutivo tendrá las siguientes atribuciones:
 
-Dirigir la política Estatal de Tránsito y Vialidad del Estado;
+I. Dirigir la política Estatal de Tránsito y Vialidad del Estado;
 
-Celebrar convenios con el Gobierno Federal, Entidades Federativas y Municipios en materia de tránsito y vialidad; y
+II. Celebrar convenios con el Gobierno Federal, Entidades Federativas y Municipios en materia de tránsito y vialidad; y
 
-Las demás que le confiera esta Ley, su Reglamento y demás disposiciones normativas aplicables.
+III. Las demás que le confiera esta Ley, su Reglamento y demás disposiciones normativas aplicables.
 
 ###### Artículo 14.
 
 Para el cumplimiento de la presente Ley y su Reglamento, la Secretaría tendrá, además de las disposiciones contenidas en otros ordenamientos legales, las siguientes atribuciones:
 
-Aplicar las normas técnicas y operativas para el tránsito y la vialidad de personas y vehículos en los caminos y carreteras del Estado;
+I. Aplicar las normas técnicas y operativas para el tránsito y la vialidad de personas y vehículos en los caminos y carreteras del Estado;
 
-Dictar lineamientos aplicables a los Policías Viales Estatales;
+II. Dictar lineamientos aplicables a los Policías Viales Estatales;
 
-Suscribir convenios con la Federación, Estados y Municipios, para el debido cumplimiento de esta Ley;
+III. Suscribir convenios con la Federación, Estados y Municipios, para el debido cumplimiento de esta Ley;
 
-Aplicar e imponer las infracciones y sanciones, a las personas que infrinjan las disposiciones legales y reglamentarias, relativas al tránsito y la vialidad de vehículos en el Estado;
+IV. Aplicar e imponer las infracciones y sanciones, a las personas que infrinjan las disposiciones legales y reglamentarias, relativas al tránsito y la vialidad de vehículos en el Estado;
 
-Establecer las estrategias para la implementación de operativos, que tengan por objeto, la prevención de delitos y accidentes de tránsito y vialidad;
+V. Establecer las estrategias para la implementación de operativos, que tengan por objeto, la prevención de delitos y accidentes de tránsito y vialidad;
 
-Vigilar el tránsito y la vialidad de peatones y vehículos en la vía pública, de jurisdicción Estatal, y de otras jurisdicciones bajo su responsabilidad, en virtud de convenios celebrados, conforme a la normatividad aplicable;
+VI. Vigilar el tránsito y la vialidad de peatones y vehículos en la vía pública, de jurisdicción Estatal, y de otras jurisdicciones bajo su responsabilidad, en virtud de convenios celebrados, conforme a la normatividad aplicable;
 
-Coordinar y ejercer el mando de los Policías Viales Estatales y demás elementos en materia de tránsito y vialidad;
+VII. Coordinar y ejercer el mando de los Policías Viales Estatales y demás elementos en materia de tránsito y vialidad;
 
-Cumplir y hacer cumplir, en la esfera de su competencia, los ordenamientos Federales y Estatales en materia de protección al ambiente, del equilibrio ecológico, la prevención y el control de la contaminación generada por todo tipo de vehículos;
+VIII. Cumplir y hacer cumplir, en la esfera de su competencia, los ordenamientos Federales y Estatales en materia de protección al ambiente, del equilibrio ecológico, la prevención y el control de la contaminación generada por todo tipo de vehículos;
 
-Proveer, en el ámbito de su competencia, que la vialidad, su infraestructura, equipamiento auxiliar, servicios y elementos inherentes o incorporados a ella, se utilicen en forma adecuada conforme a su naturaleza, coordinándose en su caso, con las áreas correspondientes para lograr este objetivo;
+IX. Proveer, en el ámbito de su competencia, que la vialidad, su infraestructura, equipamiento auxiliar, servicios y elementos inherentes o incorporados a ella, se utilicen en forma adecuada conforme a su naturaleza, coordinándose en su caso, con las áreas correspondientes para lograr este objetivo;
 
-Instruir a la Dirección General de la Policía Vial Estatal y demás autoridades o corporaciones de Seguridad Pública, en la coordinación y coadyuvancia de los programas de auxilio, de protección civil, dirigidos a la población en casos de accidentes, contingencias, emergencias y desastres;
+X. Instruir a la Dirección General de la Policía Vial Estatal y demás autoridades o corporaciones de Seguridad Pública, en la coordinación y coadyuvancia de los programas de auxilio, de protección civil, dirigidos a la población en casos de accidentes, contingencias, emergencias y desastres;
 
-Coordinar sus acciones con autoridades Federales, Estatales y Municipales, cuando sea necesario, para el cumplimiento de esta Ley y su Reglamento;
+XI. Coordinar sus acciones con autoridades Federales, Estatales y Municipales, cuando sea necesario, para el cumplimiento de esta Ley y su Reglamento;
 
-Establecer las normas y lineamientos de organización y funcionamiento de los servicios de tránsito y vialidad en el Estado;
+XII. Establecer las normas y lineamientos de organización y funcionamiento de los servicios de tránsito y vialidad en el Estado;
 
 *ADICIONADA, P.O. 16 DE ENERO DE 2021*
 
-Establecer las normas y lineamientos respecto a la colocación, forma y dimensiones de los reductores de velocidad, debiendo observar la Norma Oficial Mexicana NOM-034-SCT2-2011, Señalamiento horizontal y vertical de carreteras y vialidades urbanas.
+XIII. Establecer las normas y lineamientos respecto a la colocación, forma y dimensiones de los reductores de velocidad, debiendo observar la Norma Oficial Mexicana NOM-034-SCT2-2011, Señalamiento horizontal y vertical de carreteras y vialidades urbanas.
 
-Desarrollar y organizar la capacitación, educación, investigación y desarrollo tecnológico en materia de tránsito y vialidad en la entidad;
+XIV. Desarrollar y organizar la capacitación, educación, investigación y desarrollo tecnológico en materia de tránsito y vialidad en la entidad;
 
-Vigilar el cumplimiento de esta Ley, su Reglamento y demás disposiciones aplicables, y
+XV. Vigilar el cumplimiento de esta Ley, su Reglamento y demás disposiciones aplicables, y
 
-Las que le confiera el Titular del Poder Ejecutivo, y le señalen esta Ley, el Reglamento y demás disposiciones normativas aplicables.
+XVI. Las que le confiera el Titular del Poder Ejecutivo, y le señalen esta Ley, el Reglamento y demás disposiciones normativas aplicables.
 
 ###### Artículo 15.
 
 El Director General de la Policía Vial Estatal, tendrá las siguientes atribuciones:
 
-Cumplir y hacer cumplir las disposiciones de esta Ley y su Reglamento, así como, las que en materia de Seguridad Pública, tránsito y vialidad emanen del Titular del Poder Ejecutivo y autoridades competentes;
+I. Cumplir y hacer cumplir las disposiciones de esta Ley y su Reglamento, así como, las que en materia de Seguridad Pública, tránsito y vialidad emanen del Titular del Poder Ejecutivo y autoridades competentes;
 
-Ejercer el mando, control y vigilancia del personal a su cargo, para ajustar su conducta a las disposiciones de esta Ley, su Reglamento y demás disposiciones normativas aplicables;
+II. Ejercer el mando, control y vigilancia del personal a su cargo, para ajustar su conducta a las disposiciones de esta Ley, su Reglamento y demás disposiciones normativas aplicables;
 
-Instruir los procedimientos administrativos de su competencia, de conformidad con las disposiciones legales y reglamentarias aplicables;
+III. Instruir los procedimientos administrativos de su competencia, de conformidad con las disposiciones legales y reglamentarias aplicables;
 
-Imponer las sanciones por infracciones a la presente Ley y su Reglamento;
+IV. Imponer las sanciones por infracciones a la presente Ley y su Reglamento;
 
-Procurar dentro del ámbito de sus competencias, que la Vía Pública esté libre de obstáculos u objetos que impidan, dificulten u obstaculicen el tránsito peatonal y vehicular, excepto cuando exista autorización;
+V. Procurar dentro del ámbito de sus competencias, que la Vía Pública esté libre de obstáculos u objetos que impidan, dificulten u obstaculicen el tránsito peatonal y vehicular, excepto cuando exista autorización;
 
-Autorizar y ordenar el retiro inmediato de la Vía Pública de vehículos, objetos, personas o animales, que obstaculicen o pongan en peligro el tránsito y la vialidad peatonal y vehicular, remitiéndolos al encierro correspondiente, y presentando a las personas ante las autoridades competentes, en caso de delito o falta administrativa grave;
+VI. Autorizar y ordenar el retiro inmediato de la Vía Pública de vehículos, objetos, personas o animales, que obstaculicen o pongan en peligro el tránsito y la vialidad peatonal y vehicular, remitiéndolos al encierro correspondiente, y presentando a las personas ante las autoridades competentes, en caso de delito o falta administrativa grave;
 
-En el ámbito de su competencia, planificar y ordenar el tránsito y la vialidad, proponiendo al Secretario, los proyectos respectivos para su aprobación, cuando éstos sean necesarios;
+VII. En el ámbito de su competencia, planificar y ordenar el tránsito y la vialidad, proponiendo al Secretario, los proyectos respectivos para su aprobación, cuando éstos sean necesarios;
 
-Auxiliar a cualquier autoridad, cuando se lo requieran en el ejercicio de sus atribuciones y en el ámbito de sus competencias;
+VIII. Auxiliar a cualquier autoridad, cuando se lo requieran en el ejercicio de sus atribuciones y en el ámbito de sus competencias;
 
-Coadyuvar con las autoridades de Protección Civil o corporaciones de Seguridad Pública y demás autoridades competentes, respecto a los programas de auxilio a la población, en casos de accidentes, contingencias, emergencias y desastres;
+IX. Coadyuvar con las autoridades de Protección Civil o corporaciones de Seguridad Pública y demás autoridades competentes, respecto a los programas de auxilio a la población, en casos de accidentes, contingencias, emergencias y desastres;
 
-Acordar y ordenar medidas de seguridad para el correcto tránsito de peatones y vehículos, la prevención de accidentes y demás acciones necesarias para incrementar la eficacia del servicio de tránsito y vialidad;
+X. Acordar y ordenar medidas de seguridad para el correcto tránsito de peatones y vehículos, la prevención de accidentes y demás acciones necesarias para incrementar la eficacia del servicio de tránsito y vialidad;
 
-Ordenar, instalar y ejecutar de manera aleatoria, en la Vía Pública de competencia Estatal, operativos para detectar mediante dispositivos tecnológicos o métodos de alcoholimetría, la presencia de alcohol en el aire espirado en niveles mayores a los permitidos, tanto del servicio particular, como del transporte público;
+XI. Ordenar, instalar y ejecutar de manera aleatoria, en la Vía Pública de competencia Estatal, operativos para detectar mediante dispositivos tecnológicos o métodos de alcoholimetría, la presencia de alcohol en el aire espirado en niveles mayores a los permitidos, tanto del servicio particular, como del transporte público;
 
-Ordenar el aseguramiento de vehículos por haber infringido sus conductores la presente Ley y su Reglamento, y la liberación de los mismos, previo pago de derechos y multas, así como, la acreditación de la propiedad del vehículo, con documento idóneo;
+XII. Ordenar el aseguramiento de vehículos por haber infringido sus conductores la presente Ley y su Reglamento, y la liberación de los mismos, previo pago de derechos y multas, así como, la acreditación de la propiedad del vehículo, con documento idóneo;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2019*
 
-Ordenar la suspensión y cancelación de licencias, en coordinación con la Secretaría de Movilidad, en los casos previstos por esta Ley, su Reglamento y demás disposiciones normativas aplicables;
+XIII. Ordenar la suspensión y cancelación de licencias, en coordinación con la Secretaría de Movilidad, en los casos previstos por esta Ley, su Reglamento y demás disposiciones normativas aplicables;
 
-Proporcionar asesoría en materia de tránsito y vialidad a los Municipios;
+XIV. Proporcionar asesoría en materia de tránsito y vialidad a los Municipios;
 
-Realizar acciones y operativos disuasivos o preventivos, en colaboración con diversas autoridades, para el cumplimiento de los fines de esta Ley y su Reglamento;
+XV. Realizar acciones y operativos disuasivos o preventivos, en colaboración con diversas autoridades, para el cumplimiento de los fines de esta Ley y su Reglamento;
 
-En caso de ausencia temporal, designar al servidor público de la Dirección General de la Policía Vial Estatal, para que lo supla en el cumplimiento de sus facultades o atribuciones, y
+XVI. En caso de ausencia temporal, designar al servidor público de la Dirección General de la Policía Vial Estatal, para que lo supla en el cumplimiento de sus facultades o atribuciones, y
 
-Las que le confieran el Titular del Poder Ejecutivo y el Secretario, y le señalen esta Ley, su Reglamento y demás disposiciones normativas aplicables.
+XVII. Las que le confieran el Titular del Poder Ejecutivo y el Secretario, y le señalen esta Ley, su Reglamento y demás disposiciones normativas aplicables.
 
 El Director para el cumplimiento de sus atribuciones, contará con las áreas administrativas, y el personal técnico y administrativo necesario para la debida atención y el mejor desempeño de sus atribuciones o facultades, de acuerdo con la estructura orgánica de la Secretaría, presupuesto autorizado y el Reglamento Interno de la Secretaría de Seguridad Pública.
 
@@ -329,47 +329,47 @@ Los Delegados Regionales tendrán las siguientes atribuciones:
 
 *REFORMADA, P.O. 16 DE ENERO DE 2021*
 
-Cumplir y hacer cumplir las disposiciones de esta Ley y su Reglamento, así como, las que en materia de tránsito y vialidad emanen del Titular del Poder Ejecutivo, del Secretario y del Director;
+I. Cumplir y hacer cumplir las disposiciones de esta Ley y su Reglamento, así como, las que en materia de tránsito y vialidad emanen del Titular del Poder Ejecutivo, del Secretario y del Director;
 
 *REFORMADA, P.O. 16 DE ENERO DE 2021*
 
-Revisar y dar el visto bueno a los proyectos de planificación del tránsito y vialidad en sus jurisdicciones, dando cuenta de ellos al Director para su propuesta al Secretario;
+II. Revisar y dar el visto bueno a los proyectos de planificación del tránsito y vialidad en sus jurisdicciones, dando cuenta de ellos al Director para su propuesta al Secretario;
 
-Cumplir las comisiones que le encomiende el Gobernador del Estado, el Secretario y el Director, en el desempeño de su cargo;
+III. Cumplir las comisiones que le encomiende el Gobernador del Estado, el Secretario y el Director, en el desempeño de su cargo;
 
 (REPUBLICADA, P.O. 16 DE ENERO DE 2021)
 
-Dar cuenta al Director, proporcionándole los elementos de prueba que hubiere obtenido, de los casos que ameriten sanción para la prestación del servicio público de transporte de pasajeros o de carga, para los efectos que en el ámbito de su competencia determine la Secretaría de Movilidad, de acuerdo a la normatividad aplicable a la materia;
+IV. Dar cuenta al Director, proporcionándole los elementos de prueba que hubiere obtenido, de los casos que ameriten sanción para la prestación del servicio público de transporte de pasajeros o de carga, para los efectos que en el ámbito de su competencia determine la Secretaría de Movilidad, de acuerdo a la normatividad aplicable a la materia;
 
-Ejercer el mando, control y vigilancia del personal a su cargo, de las Delegaciones y de las demás áreas administrativas que la integran, en sus respectivas jurisdicciones e informar al Director respecto a su funcionamiento;
+V. Ejercer el mando, control y vigilancia del personal a su cargo, de las Delegaciones y de las demás áreas administrativas que la integran, en sus respectivas jurisdicciones e informar al Director respecto a su funcionamiento;
 
-Rendir mensualmente un informe detallado al Director, de sus labores y de la situación que guarda la oficina a su cargo; y
+VI. Rendir mensualmente un informe detallado al Director, de sus labores y de la situación que guarda la oficina a su cargo; y
 
-Las que les confiera el Director, y le señalen esta Ley, su Reglamento y demás disposiciones normativas aplicables.
+VII. Las que les confiera el Director, y le señalen esta Ley, su Reglamento y demás disposiciones normativas aplicables.
 
 ###### Artículo 17.
 
 Los Delegados tendrán las siguientes atribuciones:
 
-Cumplir y hacer cumplir las disposiciones de esta Ley y su Reglamento, así como, las que en materia de tránsito, seguridad y vialidad emanen del Titular del Poder Ejecutivo, del Secretario, del Director y de los Delegados Regionales;
+I. Cumplir y hacer cumplir las disposiciones de esta Ley y su Reglamento, así como, las que en materia de tránsito, seguridad y vialidad emanen del Titular del Poder Ejecutivo, del Secretario, del Director y de los Delegados Regionales;
 
 *REFORMADA, P.O. 16 DE ENERO DE 2021*
 
-Ejercer en sus jurisdicciones, el mando, control y vigilancia inmediatos de los Policías Viales Estatales y demás personal adscrito a su jurisdicción en materia de seguridad pública, tránsito y vialidad, para ajustar su conducta a los mandatos de esta Ley y su Reglamento, dando cuenta a sus superiores jerárquicos;
+II. Ejercer en sus jurisdicciones, el mando, control y vigilancia inmediatos de los Policías Viales Estatales y demás personal adscrito a su jurisdicción en materia de seguridad pública, tránsito y vialidad, para ajustar su conducta a los mandatos de esta Ley y su Reglamento, dando cuenta a sus superiores jerárquicos;
 
 *REFORMADA, P.O. 16 DE ENERO DE 2021*
 
-Formular proyectos de planificación del tránsito y vialidad en sus jurisdicciones, dando cuenta de ellos a los Delegados Regionales para su propuesta al Director;
+III. Formular proyectos de planificación del tránsito y vialidad en sus jurisdicciones, dando cuenta de ellos a los Delegados Regionales para su propuesta al Director;
 
-Realizar infracciones a que se refiere esta Ley y su Reglamento, e imponer la sanción correspondiente, de conformidad con la normatividad aplicable;
+IV. Realizar infracciones a que se refiere esta Ley y su Reglamento, e imponer la sanción correspondiente, de conformidad con la normatividad aplicable;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2019*
 
-Elaborar el informe policial con los elementos de prueba que hubiere obtenido, de los casos que ameriten sanción para la prestación del servicio público de transporte de pasajeros o de carga, para los efectos que en el ámbito de su competencia determine la Secretaría de Movilidad, de acuerdo a la normatividad aplicable a la materia;
+V. Elaborar el informe policial con los elementos de prueba que hubiere obtenido, de los casos que ameriten sanción para la prestación del servicio público de transporte de pasajeros o de carga, para los efectos que en el ámbito de su competencia determine la Secretaría de Movilidad, de acuerdo a la normatividad aplicable a la materia;
 
-Rendir mensualmente un informe detallado al Delegado Regional, de sus labores y de la situación que guarda la oficina a su cargo, y
+VI. Rendir mensualmente un informe detallado al Delegado Regional, de sus labores y de la situación que guarda la oficina a su cargo, y
 
-Las que les confieran el Director y los Delegados Regionales, y le señalen esta Ley, su Reglamento y demás disposiciones normativas aplicables.
+VII. Las que les confieran el Director y los Delegados Regionales, y le señalen esta Ley, su Reglamento y demás disposiciones normativas aplicables.
 
 ###### Artículo 18.
 
@@ -377,51 +377,51 @@ Son atribuciones y obligaciones de los elementos de la Policía Vial Estatal:
 
 *REFORMADA, P.O. 16 DE ENERO DE 2021*
 
-Cumplir y hacer cumplir las disposiciones de esta Ley, su Reglamento y demás disposiciones aplicables, así como, las que dicte en materia de seguridad pública, tránsito y vialidad, el Titular del Poder Ejecutivo, el Secretario y el Director;
+I. Cumplir y hacer cumplir las disposiciones de esta Ley, su Reglamento y demás disposiciones aplicables, así como, las que dicte en materia de seguridad pública, tránsito y vialidad, el Titular del Poder Ejecutivo, el Secretario y el Director;
 
 *REFORMADA, P.O. 16 DE ENERO DE 2021*
 
-Vigilar la seguridad pública, el tránsito y vialidad, así como, el respeto al peatón en la Vía Pública, dando siempre preferencia a este sobre los vehículos;
+II. Vigilar la seguridad pública, el tránsito y vialidad, así como, el respeto al peatón en la Vía Pública, dando siempre preferencia a este sobre los vehículos;
 
-Orientar, participar y colaborar con la población en general, a la prevención de delitos y accidentes e infracciones a las normas de tránsito y vialidad;
+III. Orientar, participar y colaborar con la población en general, a la prevención de delitos y accidentes e infracciones a las normas de tránsito y vialidad;
 
-Vigilar el tránsito y vialidad de las personas y vehículos, así como, los servicios de transporte público, de pasajeros o de carga, se realicen conforme a los mandatos de esta Ley, su Reglamento, y disposiciones que, con fundamento en éstos, les dicten sus superiores en el ámbito de sus respectivas competencias;
+IV. Vigilar el tránsito y vialidad de las personas y vehículos, así como, los servicios de transporte público, de pasajeros o de carga, se realicen conforme a los mandatos de esta Ley, su Reglamento, y disposiciones que, con fundamento en éstos, les dicten sus superiores en el ámbito de sus respectivas competencias;
 
-Levantar las infracciones e imponer las sanciones por violaciones a las disposiciones a que se refiere esta Ley y su Reglamento, de conformidad con la normatividad aplicable;
+V. Levantar las infracciones e imponer las sanciones por violaciones a las disposiciones a que se refiere esta Ley y su Reglamento, de conformidad con la normatividad aplicable;
 
-Procurar inmediato auxilio a las personas que resulten lesionadas con motivo de accidentes de tránsito y brindar, en su caso, la seguridad que estas requieran;
+VI. Procurar inmediato auxilio a las personas que resulten lesionadas con motivo de accidentes de tránsito y brindar, en su caso, la seguridad que estas requieran;
 
-Poner a disposición de las autoridades competentes, sin perjuicio de lo ordenado en la fracción anterior, a las personas que sean detenidas en flagrancia y se presuma su responsabilidad en los delitos causados, así como con motivo del manejo y tránsito de vehículos, a los vehículos instrumentos del delito, e informar a sus superiores jerárquicos;
+VII. Poner a disposición de las autoridades competentes, sin perjuicio de lo ordenado en la fracción anterior, a las personas que sean detenidas en flagrancia y se presuma su responsabilidad en los delitos causados, así como con motivo del manejo y tránsito de vehículos, a los vehículos instrumentos del delito, e informar a sus superiores jerárquicos;
 
-Privilegiar el convenio entre particulares, tratándose únicamente de daños en propiedad ajena y lesiones, siempre y cuando los interesados lo soliciten y las acciones u omisiones no tipifiquen delitos graves;
+VIII. Privilegiar el convenio entre particulares, tratándose únicamente de daños en propiedad ajena y lesiones, siempre y cuando los interesados lo soliciten y las acciones u omisiones no tipifiquen delitos graves;
 
-Emitir informes y dictaminar sobre las causas probables de los accidentes de tránsito;
+IX. Emitir informes y dictaminar sobre las causas probables de los accidentes de tránsito;
 
-Auxiliar e instruir a las personas y a los conductores de vehículos, para facilitarles la circulación y la vialidad, con el menor peligro posible;
+X. Auxiliar e instruir a las personas y a los conductores de vehículos, para facilitarles la circulación y la vialidad, con el menor peligro posible;
 
-(DEROGADA, P.O. 27 DE OCTUBRE DE 2017)
+XI. (DEROGADA, P.O. 27 DE OCTUBRE DE 2017)
 
-Las que les confieran su superior jerárquico, y les señalen esta Ley, su Reglamento y demás disposiciones normativas aplicables.
+XII. Las que les confieran su superior jerárquico, y les señalen esta Ley, su Reglamento y demás disposiciones normativas aplicables.
 
 ###### Artículo 19.
 
 Corresponde a los Ayuntamientos:
 
-Celebrar convenios conforme lo dispuesto en la presente Ley;
+I. Celebrar convenios conforme lo dispuesto en la presente Ley;
 
-Disponer lo necesario para la debida observancia y aplicación de la presente Ley;
+II. Disponer lo necesario para la debida observancia y aplicación de la presente Ley;
 
 *ADICIONADA, P.O. 16 DE ENERO DE 2021*
 
-Aprobar y expedir sus reglamentos municipales de tránsito y vialidad, sin contravenir lo que dispone la presente Ley y su Reglamento, y aplicar supletoriamente la Ley y su Reglamento, de no existir disposiciones municipales vigentes;
+III. Aprobar y expedir sus reglamentos municipales de tránsito y vialidad, sin contravenir lo que dispone la presente Ley y su Reglamento, y aplicar supletoriamente la Ley y su Reglamento, de no existir disposiciones municipales vigentes;
 
 *REFORMADA, P.O. 16 DE ENERO DE 2021*
 
-Establecer mecanismos y acciones que involucren a los particulares en la creación de una cultura que facilite a las personas con discapacidad el acceso a todo tipo de negocios comerciales, y transporte y zonas peatonales, evitando los obstáculos y todo tipo de barreras arquitectónicas de conformidad a la Norma Oficial Mexicana respectiva;
+IV. Establecer mecanismos y acciones que involucren a los particulares en la creación de una cultura que facilite a las personas con discapacidad el acceso a todo tipo de negocios comerciales, y transporte y zonas peatonales, evitando los obstáculos y todo tipo de barreras arquitectónicas de conformidad a la Norma Oficial Mexicana respectiva;
 
 *ADICIONADA, P.O. 29 DE AGOSTO DE 2020*
 
-Mantener la vialidad libre de obstáculos u objetos que impidan, dificulten u obstaculicen el tránsito vehicular y peatonal, excepto en aquellos casos debidamente autorizados;
+V. Mantener la vialidad libre de obstáculos u objetos que impidan, dificulten u obstaculicen el tránsito vehicular y peatonal, excepto en aquellos casos debidamente autorizados;
 
 *ADICIONADO, P.O. 22 DE OCTUBRE DE 2022*
 
@@ -429,37 +429,37 @@ En los centros urbanos de la entidad, la carga y descarga de bienes y mercancía
 
 *REFORMADA, P.O. 16 DE ENERO DE 2021*
 
-Colocar, mantener y preservar en estado óptimo de utilización, la nomenclatura de la vialidad, de sus demarcaciones territoriales;
+VI. Colocar, mantener y preservar en estado óptimo de utilización, la nomenclatura de la vialidad, de sus demarcaciones territoriales;
 
 *REFORMADA, P.O. 5 DE JUNIO DE 2021*
 
-Instrumentar los programas y acciones necesarias con especial referencia a la población infantil escolar, personas con discapacidad, de la tercera edad, y mujeres en período de gestación, que les faciliten el transporte y libre desplazamiento en las vialidades, coordinando la instalación de la infraestructura y señalamientos que se requieran para cumplir con dicho fin;
+VII. Instrumentar los programas y acciones necesarias con especial referencia a la población infantil escolar, personas con discapacidad, de la tercera edad, y mujeres en período de gestación, que les faciliten el transporte y libre desplazamiento en las vialidades, coordinando la instalación de la infraestructura y señalamientos que se requieran para cumplir con dicho fin;
 
 *ADICIONADA, P.O. 5 DE JUNIO DE 2021*
 
-Establecer en los uniformes, documentos, vehículos y demás identificativos que utilicen los servidores públicos que regulen el tránsito y la vialidad en el Municipio, la denominación a que se refiere la fracción IV del párrafo segundo del artículo 6 de la presente Ley; de ser omisos se iniciarán los procedimientos sancionatorios correspondientes; y
+VIII. Establecer en los uniformes, documentos, vehículos y demás identificativos que utilicen los servidores públicos que regulen el tránsito y la vialidad en el Municipio, la denominación a que se refiere la fracción IV del párrafo segundo del artículo 6 de la presente Ley; de ser omisos se iniciarán los procedimientos sancionatorios correspondientes; y
 
-Las demás que le otorguen la presente Ley y el Reglamento respectivo que al efecto expida.
+IX. Las demás que le otorguen la presente Ley y el Reglamento respectivo que al efecto expida.
 
 ###### Artículo 20.
 
 Corresponde a los Presidentes Municipales:
 
-Dictar medidas necesarias para la observancia y cumplimiento de las disposiciones legales relativas al tránsito y vialidad;
+I. Dictar medidas necesarias para la observancia y cumplimiento de las disposiciones legales relativas al tránsito y vialidad;
 
-Vigilar el fiel desempeño de las funciones encomendadas a la policía vial municipal;
+II. Vigilar el fiel desempeño de las funciones encomendadas a la policía vial municipal;
 
-Proponer al Ayuntamiento los convenios en materia de tránsito que pretendan celebrarse con el Gobierno del Estado o con otros Ayuntamientos;
+III. Proponer al Ayuntamiento los convenios en materia de tránsito que pretendan celebrarse con el Gobierno del Estado o con otros Ayuntamientos;
 
-Ejecutar los acuerdos del Ayuntamiento relacionados con el tránsito, en la esfera de su competencia;
+IV. Ejecutar los acuerdos del Ayuntamiento relacionados con el tránsito, en la esfera de su competencia;
 
-Vigilar que se lleven a cabo programas de educación vial que garanticen la seguridad en las vías públicas, de las personas y su patrimonio, estableciendo los centros de instrucción que sean necesarios para tal efecto;
+V. Vigilar que se lleven a cabo programas de educación vial que garanticen la seguridad en las vías públicas, de las personas y su patrimonio, estableciendo los centros de instrucción que sean necesarios para tal efecto;
 
-Tramitar los recursos legales promovidos por los particulares, de conformidad con la presente Ley;
+VI. Tramitar los recursos legales promovidos por los particulares, de conformidad con la presente Ley;
 
-Promover la realización de estudios técnicos requeridos para satisfacer las necesidades en materia de Tránsito y vialidad; y
+VII. Promover la realización de estudios técnicos requeridos para satisfacer las necesidades en materia de Tránsito y vialidad; y
 
-Las demás que le otorguen las disposiciones jurídicas y administrativas aplicables, la presente Ley y el Reglamento respectivo.
+VIII. Las demás que le otorguen las disposiciones jurídicas y administrativas aplicables, la presente Ley y el Reglamento respectivo.
 
 ###### Artículo 21.
 
@@ -469,27 +469,27 @@ Le (sic) corresponde, dentro de su jurisdicción territorial, a los titulares de
 
 *ADICIONADA, P.O. 16 DE ENERO DE 2021*
 
-Hacer que se cumplan y observen las disposiciones legales relativas al tránsito y vialidad;
+I. Hacer que se cumplan y observen las disposiciones legales relativas al tránsito y vialidad;
 
-Establecer las medidas tendientes a evitar infracciones y accidentes de tránsito en las vías públicas;
+II. Establecer las medidas tendientes a evitar infracciones y accidentes de tránsito en las vías públicas;
 
-Auxiliar cuando así lo soliciten las autoridades competentes, en la prevención de la comisión de delitos;
+III. Auxiliar cuando así lo soliciten las autoridades competentes, en la prevención de la comisión de delitos;
 
-Auxiliar al Ministerio Público y a las autoridades judiciales y administrativas cuando sea requerido para ello;
+VI. Auxiliar al Ministerio Público y a las autoridades judiciales y administrativas cuando sea requerido para ello;
 
-Elaborar y mantener permanentemente actualizadas las estadísticas para la eficaz prestación del servicio público de tránsito;
+V. Elaborar y mantener permanentemente actualizadas las estadísticas para la eficaz prestación del servicio público de tránsito;
 
-Ejercer el mando directo de la policía vial, coordinando sus actuaciones de manera que desarrolle sus funciones bajo los principios de legalidad, eficiencia, profesionalismo y honradez;
+VI. Ejercer el mando directo de la policía vial, coordinando sus actuaciones de manera que desarrolle sus funciones bajo los principios de legalidad, eficiencia, profesionalismo y honradez;
 
-Imponer correcciones disciplinarias a los elementos que integren la policía vial a su cargo;
+VII. Imponer correcciones disciplinarias a los elementos que integren la policía vial a su cargo;
 
-Impartir los cursos de educación vial y aplicar los exámenes correspondientes;
+VIII. Impartir los cursos de educación vial y aplicar los exámenes correspondientes;
 
-Observar que se realicen verificaciones periódicas, de las condiciones físicas y electromecánica de los vehículos;
+IX. Observar que se realicen verificaciones periódicas, de las condiciones físicas y electromecánica de los vehículos;
 
-Ordenar y regular el tránsito de vehículos y peatones, dictando las providencias necesarias para hacer fluida, ordenada y segura la circulación, y
+X. Ordenar y regular el tránsito de vehículos y peatones, dictando las providencias necesarias para hacer fluida, ordenada y segura la circulación, y
 
-Las que esta Ley y las demás disposiciones legales le señalen.
+XI. Las que esta Ley y las demás disposiciones legales le señalen.
 
 ###### Artículo 22.
 
@@ -497,23 +497,23 @@ A los Policías Viales Municipal (sic) les corresponde:
 
 *ADICIONADA, P.O. 16 DE ENERO DE 2021*
 
-Cumplir y hacer cumplir las disposiciones legales relativas al tránsito y vialidad;
+I. Cumplir y hacer cumplir las disposiciones legales relativas al tránsito y vialidad;
 
-Vigilar el cumplimiento de la presente Ley y sus reglamentos, interviniendo en la prevención y conocimiento de las infracciones a los mismos;
+II. Vigilar el cumplimiento de la presente Ley y sus reglamentos, interviniendo en la prevención y conocimiento de las infracciones a los mismos;
 
-Hacer constar las infracciones a la presente Ley y sus reglamentos, levantando las boletas correspondientes;
+III. Hacer constar las infracciones a la presente Ley y sus reglamentos, levantando las boletas correspondientes;
 
-Dirigir el tránsito en las vías públicas;
+IV. Dirigir el tránsito en las vías públicas;
 
-Dar oportuna asistencia a las personas que resulten lesionadas en accidentes de tránsito;
+V. Dar oportuna asistencia a las personas que resulten lesionadas en accidentes de tránsito;
 
-Proporcionar a las personas que lo soliciten toda clase de facilidades e informes inherentes al tránsito en las vías públicas;
+VI. Proporcionar a las personas que lo soliciten toda clase de facilidades e informes inherentes al tránsito en las vías públicas;
 
 *REFORMADA, P.O. 5 DE JUNIO DE 2021*
 
-Observar estricta disciplina y buen trato en el desempeño de sus funciones, así como portar en el uniforme, vehículos y demás identificativos de manera clara la denominación “Policía Vial Municipal”; y
+VII. Observar estricta disciplina y buen trato en el desempeño de sus funciones, así como portar en el uniforme, vehículos y demás identificativos de manera clara la denominación “Policía Vial Municipal”; y
 
-Las demás que le otorguen las autoridades estatales y municipales en el cumplimiento de las disposiciones jurídicas y administrativas aplicables.
+VIII. Las demás que le otorguen las autoridades estatales y municipales en el cumplimiento de las disposiciones jurídicas y administrativas aplicables.
 
 ###### Artículo 23.
 
@@ -525,9 +525,9 @@ Los integrantes de la Policía Vial Estatal, están facultados para asegurar y r
 
 *REFORMADA, P.O. 5 DE SEPTIEMBRE DE 2020*
 
-Cuando el conductor se encuentre en estado de ebriedad o bajo la influencia de drogas enervantes, o en condiciones físicas o mentales que lo imposibiliten para manejar correctamente, salvo en los casos que, previa autorización del propietario o tenedor de la unidad, esta quede bajo resguardo de un tercero o aparcada en lugar permitido;
+I. Cuando el conductor se encuentre en estado de ebriedad o bajo la influencia de drogas enervantes, o en condiciones físicas o mentales que lo imposibiliten para manejar correctamente, salvo en los casos que, previa autorización del propietario o tenedor de la unidad, esta quede bajo resguardo de un tercero o aparcada en lugar permitido;
 
-(DEROGADO PRIMER PÁRRAFO [N. DE E. DE ESTA FRACCIÓN II], P.O. 23 DE NOVIEMBRE DE 2019)
+II. (DEROGADO PRIMER PÁRRAFO [N. DE E. DE ESTA FRACCIÓN II], P.O. 23 DE NOVIEMBRE DE 2019)
 
 *DEROGADO SEGUNDO PÁRRAFO [N. DE E. DE ESTA FRACCIÓN II], P.O. 23 DE NOVIEMBRE DE 2019*
 
@@ -535,29 +535,29 @@ Cuando el conductor se encuentre en estado de ebriedad o bajo la influencia de d
 
 En el caso de que se detecten indicios de alteraciones en números de identificación del vehículo, la policía vial pondrá el vehículo y el conductor a disposición de la autoridad competente para que determine lo procedente;
 
-Cuando a simple vista se advierta que el vehículo se halle en condiciones, que su circulación constituya un peligro cierto e inminente para sus ocupantes o para otras personas, y
+III. Cuando a simple vista se advierta que el vehículo se halle en condiciones, que su circulación constituya un peligro cierto e inminente para sus ocupantes o para otras personas, y
 
 *REFORMADA, P.O. 5 DE JUNIO DE 2021*
 
-Cuando se trate de un vehículo con el cual se realice servicio público de pasajeros o de carga, sin que se tenga permiso o concesión vigentes para prestarlo. Esta infracción se considerará agravada y se sancionará en términos de esta Ley y su Reglamento.
+IV. Cuando se trate de un vehículo con el cual se realice servicio público de pasajeros o de carga, sin que se tenga permiso o concesión vigentes para prestarlo. Esta infracción se considerará agravada y se sancionará en términos de esta Ley y su Reglamento.
 
 Los vehículos de motor asegurados se devolverán hasta que se cumplan los requisitos cuyo incumplimiento motivó la infracción, previo pago de las infracciones correspondientes, y acreditar con documento idóneo la propiedad del vehículo.
 
 *ADICIONADA, P.O. 24 DE AGOSTO DE 2024*
 
-Tratándose de vehículos destinados al servicio público de transporte de pasajeros en su modalidad colectiva, la Policía Vial Estatal deberá asegurar y resguardar los vehículos, además de lo previsto en las fracciones anteriores del presente artículo, en los casos siguientes:
+V. Tratándose de vehículos destinados al servicio público de transporte de pasajeros en su modalidad colectiva, la Policía Vial Estatal deberá asegurar y resguardar los vehículos, además de lo previsto en las fracciones anteriores del presente artículo, en los casos siguientes:
 
-Por circular sin verificación vigente de emisiones contaminantes;
+a) Por circular sin verificación vigente de emisiones contaminantes;
 
-Por tener el vehículo una antigüedad mayor a los diez años, o en su caso carecer de prórroga para su uso una vez vencido ese plazo;
+b) Por tener el vehículo una antigüedad mayor a los diez años, o en su caso carecer de prórroga para su uso una vez vencido ese plazo;
 
-Por circular sin póliza de seguro vigente para proteger y asegurar la vida de los usuarios y su carga, del conductor y de terceros, así como para responder por los daños en caso de accidente;
+c) Por circular sin póliza de seguro vigente para proteger y asegurar la vida de los usuarios y su carga, del conductor y de terceros, así como para responder por los daños en caso de accidente;
 
-Por circular con número de ocupantes mayor al establecido en la tarjeta de circulación;
+d) Por circular con número de ocupantes mayor al establecido en la tarjeta de circulación;
 
-Por circular sin el diseño y la cromática de identificación y homologación establecida por la Secretaría de Movilidad; y
+e) Por circular sin el diseño y la cromática de identificación y homologación establecida por la Secretaría de Movilidad; y
 
-Por tener el vehículo aditamentos o accesorios no autorizados por la Secretaría de Movilidad; torretas, estorbos, lámparas o faros que emitan luz roja en la parte delantera o faros o fanales que emitan luz blanca en la trasera; sirenas o accesorios de uso exclusivo de vehículos policiales o de emergencia.
+f) Por tener el vehículo aditamentos o accesorios no autorizados por la Secretaría de Movilidad; torretas, estorbos, lámparas o faros que emitan luz roja en la parte delantera o faros o fanales que emitan luz blanca en la trasera; sirenas o accesorios de uso exclusivo de vehículos policiales o de emergencia.
 
 *[N. DE E. PERTENECE A LA FRACCIÓN V, P.O. 24 DE AGOSTO DE 2024]*
 
@@ -619,71 +619,71 @@ Los peatones, las personas con discapacidad y ciclistas tendrán siempre prefere
 
 Los peatones y las personas con discapacidad gozarán de los siguientes derechos:
 
-Que los centros poblacionales ofrezcan la posibilidad de desplazamiento peatonal, con las condiciones óptimas de comodidad, habitabilidad, seguridad y el uso de medios de transporte acordes con una movilidad incluyente y segura;
+I. Que los centros poblacionales ofrezcan la posibilidad de desplazamiento peatonal, con las condiciones óptimas de comodidad, habitabilidad, seguridad y el uso de medios de transporte acordes con una movilidad incluyente y segura;
 
-Disfrutar del espacio público y de un medio ambiente sano, en condiciones de seguridad, comodidad y accesibilidad adecuadas para su salud física, emocional y mental;
+II. Disfrutar del espacio público y de un medio ambiente sano, en condiciones de seguridad, comodidad y accesibilidad adecuadas para su salud física, emocional y mental;
 
-Acceder a un sistema de movilidad libre, seguro e incluyente, a través de un servicio de transporte público debidamente equipado, así como de zonas seguras para todo tipo de movilidad urbana y la disposición de áreas de aparcamiento que no afecten su movilidad;
+III. Acceder a un sistema de movilidad libre, seguro e incluyente, a través de un servicio de transporte público debidamente equipado, así como de zonas seguras para todo tipo de movilidad urbana y la disposición de áreas de aparcamiento que no afecten su movilidad;
 
-Derecho de paso en todas las intersecciones, en las zonas con señalamiento para tal efecto y en aquellas en que el tránsito vehicular esté controlado por dispositivos electrónicos o por agentes y policías viales;
+IV. Derecho de paso en todas las intersecciones, en las zonas con señalamiento para tal efecto y en aquellas en que el tránsito vehicular esté controlado por dispositivos electrónicos o por agentes y policías viales;
 
-Derecho de paso libre sobre las aceras y zonas peatonales;
+V. Derecho de paso libre sobre las aceras y zonas peatonales;
 
-Derecho de preferencia al cruzar las calles, cuando el señalamiento de tránsito permita el paso simultáneo de vehículos y peatones, en los cruces peatonales con señalamiento específico en vuelta continua de los vehículos a la derecha o a la izquierda o con señalamiento manual o electrónico, cuando habiéndoles correspondido el paso de acuerdo con el ciclo del semáforo no alcancen a cruzar totalmente la vía, cuando transiten en formación, desfile, filas escolares o comitivas organizadas y cuando transiten por la banqueta y algún conductor deba cruzarla para entrar o salir de alguna cochera, estacionamiento o calle privada;
+VI. Derecho de preferencia al cruzar las calles, cuando el señalamiento de tránsito permita el paso simultáneo de vehículos y peatones, en los cruces peatonales con señalamiento específico en vuelta continua de los vehículos a la derecha o a la izquierda o con señalamiento manual o electrónico, cuando habiéndoles correspondido el paso de acuerdo con el ciclo del semáforo no alcancen a cruzar totalmente la vía, cuando transiten en formación, desfile, filas escolares o comitivas organizadas y cuando transiten por la banqueta y algún conductor deba cruzarla para entrar o salir de alguna cochera, estacionamiento o calle privada;
 
-Derecho de orientación, entendido como la obligación a cargo de los agentes y policías viales, a proporcionar la información que soliciten los peatones, sobre el señalamiento vial, ubicación de las calles, normas que regulen el tránsito de personas y bienes;
+VII. Derecho de orientación, entendido como la obligación a cargo de los agentes y policías viales, a proporcionar la información que soliciten los peatones, sobre el señalamiento vial, ubicación de las calles, normas que regulen el tránsito de personas y bienes;
 
 *REFORMADA, P.O. 20 DE SEPTIEMBRE DE 2025*
 
-Derecho de asistencia o auxilio, es decir, la obligación de los ciudadanos y agentes y policías viales de ayudar a los peatones menores de doce años, a personas adultas mayores, personas con movilidad limitada y a quienes no se encuentren en uso de sus facultades físicas o mentales para cruzar las calles, gozando de prioridad en el paso; en estos casos los agentes y policías viales, deberán acompañar a los menores con movilidad limitada, hasta que se complemente el cruzamiento; y
+VIII. Derecho de asistencia o auxilio, es decir, la obligación de los ciudadanos y agentes y policías viales de ayudar a los peatones menores de doce años, a personas adultas mayores, personas con movilidad limitada y a quienes no se encuentren en uso de sus facultades físicas o mentales para cruzar las calles, gozando de prioridad en el paso; en estos casos los agentes y policías viales, deberán acompañar a los menores con movilidad limitada, hasta que se complemente el cruzamiento; y
 
-Recibir asesoría e información por parte de los agentes y policías viales, sobre las leyes y demás disposiciones legales vigentes en materia de movilidad y de vialidad y transporte.
+IX. Recibir asesoría e información por parte de los agentes y policías viales, sobre las leyes y demás disposiciones legales vigentes en materia de movilidad y de vialidad y transporte.
 
 ###### Artículo 32.
 
 Son obligaciones de los peatones y de las personas con discapacidad:
 
-Respetar las indicaciones de los policías;
+I. Respetar las indicaciones de los policías;
 
-Obedecer los dispositivos y señales para el tránsito peatonal;
+II. Obedecer los dispositivos y señales para el tránsito peatonal;
 
-Transitar por las banquetas y las áreas destinadas para el tránsito y paso de peatones y de personas con discapacidad;
+III. Transitar por las banquetas y las áreas destinadas para el tránsito y paso de peatones y de personas con discapacidad;
 
-Cruzar las vías de paso de las calles, avenidas calzadas y caminos, por las esquinas y accesos a desnivel ascendientes o descendientes destinados o señalados para tal efecto;
+IV. Cruzar las vías de paso de las calles, avenidas calzadas y caminos, por las esquinas y accesos a desnivel ascendientes o descendientes destinados o señalados para tal efecto;
 
-Abstenerse de cruzar las calles, avenidas, calzadas y caminos por las esquinas cuando el semáforo les marque el alto o el policía les dé vía libre a los vehículos que circulen en ese sentido;
+V. Abstenerse de cruzar las calles, avenidas, calzadas y caminos por las esquinas cuando el semáforo les marque el alto o el policía les dé vía libre a los vehículos que circulen en ese sentido;
 
-No descender o ascender a la vía de rodamiento de vehículos;
+VI. No descender o ascender a la vía de rodamiento de vehículos;
 
 *REFORMADA, P.O. 24 DE OCTUBRE DE 2020*
 
-No transitar diagonalmente por los cruceros, excepto cuando así se permita;
+VII. No transitar diagonalmente por los cruceros, excepto cuando así se permita;
 
 *ADICIONADA, P.O. 24 DE OCTUBRE DE 2020*
 
-Cruzar las calles en las esquinas o en las zonas especiales de paso, de forma perpendicular a las aceras, atendiendo las indicaciones de los agentes y policías viales, cuando se encuentren presentes;
+VIII. Cruzar las calles en las esquinas o en las zonas especiales de paso, de forma perpendicular a las aceras, atendiendo las indicaciones de los agentes y policías viales, cuando se encuentren presentes;
 
 *ADICIONADA, P.O. 24 DE OCTUBRE DE 2020*
 
-Abstenerse de caminar a lo largo de la superficie de rodamiento de las calles;
+IX. Abstenerse de caminar a lo largo de la superficie de rodamiento de las calles;
 
 *ADICIONADA, P.O. 24 DE OCTUBRE DE 2020*
 
-Dar preferencia de paso y asistencia a las personas que utilicen ayudas técnicas o tengan movilidad limitada;
+X. Dar preferencia de paso y asistencia a las personas que utilicen ayudas técnicas o tengan movilidad limitada;
 
 *ADICIONADA, P.O. 24 DE OCTUBRE DE 2020*
 
-En intersecciones no controladas por semáforos o agentes de tránsito, deberán cruzar las calles cerciorándose que pueden hacerlo con toda seguridad;
+XI. En intersecciones no controladas por semáforos o agentes de tránsito, deberán cruzar las calles cerciorándose que pueden hacerlo con toda seguridad;
 
 *ADICIONADA, P.O. 24 DE OCTUBRE DE 2020*
 
-Cuando no existan banquetas en las vialidades, deberá circular por el acotamiento y a falta de éste, por la orilla de la vía. En todo caso procurarán circular en sentido contrario al tránsito de los vehículos;
+XII. Cuando no existan banquetas en las vialidades, deberá circular por el acotamiento y a falta de éste, por la orilla de la vía. En todo caso procurarán circular en sentido contrario al tránsito de los vehículos;
 
 *ADICIONADA, P.O. 24 DE OCTUBRE DE 2020*
 
-Al abordar o descender de un vehículo, no deberán obstaculizar la circulación, hasta el momento que se acerque el vehículo a la orilla de la banqueta y puedan hacerlo con toda seguridad; y
+XIII. Al abordar o descender de un vehículo, no deberán obstaculizar la circulación, hasta el momento que se acerque el vehículo a la orilla de la banqueta y puedan hacerlo con toda seguridad; y
 
-Las demás que se deriven de esta Ley y el Reglamento aplicable.
+XIV. Las demás que se deriven de esta Ley y el Reglamento aplicable.
 
 ###### Artículo 33.
 
@@ -691,11 +691,11 @@ Es obligación de los conductores que manejen vehículos:
 
 *REFORMADA, P.O. 5 DE JUNIO DE 2021*
 
-Obtener y portar licencia ya sea de manera impresa y/o digital o permiso vigente de conducir;
+I. Obtener y portar licencia ya sea de manera impresa y/o digital o permiso vigente de conducir;
 
-Verificar que el vehículo porte placas, tarjeta de circulación o, en su caso, el permiso para circular vigente, y
+II. Verificar que el vehículo porte placas, tarjeta de circulación o, en su caso, el permiso para circular vigente, y
 
-Contar con los demás documentos establecidos por esta Ley, su Reglamento y otras disposiciones normativas aplicables.
+III. Contar con los demás documentos establecidos por esta Ley, su Reglamento y otras disposiciones normativas aplicables.
 
 ###### Artículo 34.
 
@@ -711,15 +711,15 @@ Las licencias de conducir expedidas en otro país, que se encuentren vigentes, y
 
 Son derechos de los concesionarios del servicio público de arrastre vehicular:
 
-Cobrar, a quienes acrediten interés legítimo sobre los vehículos, la tarifa autorizada por la Secretaría, por la prestación del servicio;
+I. Cobrar, a quienes acrediten interés legítimo sobre los vehículos, la tarifa autorizada por la Secretaría, por la prestación del servicio;
 
-Proponer, la instrumentación de programas y acciones para el mejoramiento de las condiciones de operación, supervisión y cobro del servicio;
+II. Proponer, la instrumentación de programas y acciones para el mejoramiento de las condiciones de operación, supervisión y cobro del servicio;
 
-Estar autorizado para prestar este servicio público de conformidad con la Ley de Movilidad para el Estado de Oaxaca y su Reglamento;
+III. Estar autorizado para prestar este servicio público de conformidad con la Ley de Movilidad para el Estado de Oaxaca y su Reglamento;
 
-El servicio que presta será auxiliar, del servicio público de encierros y arrastres de vehículos, y;
+IV. El servicio que presta será auxiliar, del servicio público de encierros y arrastres de vehículos, y;
 
-Los demás que le otorgue la presente Ley y su Reglamento, la Ley de Encierros y Depósitos de Vehículos para el Estado de Oaxaca y su Reglamento, y la Ley de Movilidad para el Estado de Oaxaca y su Reglamento.
+V. Los demás que le otorgue la presente Ley y su Reglamento, la Ley de Encierros y Depósitos de Vehículos para el Estado de Oaxaca y su Reglamento, y la Ley de Movilidad para el Estado de Oaxaca y su Reglamento.
 
 #### Capítulo V · DE LOS VEHICULOS Y PROHIBICIONES
 
@@ -727,25 +727,25 @@ Los demás que le otorgue la presente Ley y su Reglamento, la Ley de Encierros y
 
 Los vehículos se clasifican en:
 
-Bicicletas;
+I. Bicicletas;
 
-Motocicletas;
+II. Motocicletas;
 
-Mototaxis;
+III. Mototaxis;
 
-Automóviles;
+IV. Automóviles;
 
-Camionetas;
+V. Camionetas;
 
-Camiones;
+VI. Camiones;
 
-Remolques;
+VII. Remolques;
 
-Carros de tracción humana;
+VIII. Carros de tracción humana;
 
-Carros de tracción animal, y;
+IX. Carros de tracción animal, y;
 
-Demás considerados por las normas aplicables.
+X. Demás considerados por las normas aplicables.
 
 ###### Artículo 37.
 
@@ -769,19 +769,19 @@ Queda prohibido el uso de luces no reglamentarias en todos los vehículos, por l
 
 Los vehículos automotores deberán estar provistos de:
 
-Faros principales delanteros que emitan luz blanca en alta y baja intensidad;
+I. Faros principales delanteros que emitan luz blanca en alta y baja intensidad;
 
-Lámparas posteriores que emitan luz roja claramente visible;
+II. Lámparas posteriores que emitan luz roja claramente visible;
 
-Lámparas direccionales en el frente y parte posterior con proyección de luces intermitentes;
+III. Lámparas direccionales en el frente y parte posterior con proyección de luces intermitentes;
 
-Cinturones de seguridad;
+IV. Cinturones de seguridad;
 
-Claxon;
+V. Claxon;
 
-Silenciador en el sistema de escape; y
+VI. Silenciador en el sistema de escape; y
 
-Parabrisas y limpiaparabrisas.
+VII. Parabrisas y limpiaparabrisas.
 
 ###### Artículo 42.
 
@@ -801,11 +801,11 @@ Queda prohibido el uso de emblemas, colores y diseños de pintura exterior, igua
 
 En las calles locales y privadas está prohibido:
 
-Arrojar, colocar o abandonar objetos o residuos que obstaculicen la libre circulación o estacionamiento de vehículos;
+I. Arrojar, colocar o abandonar objetos o residuos que obstaculicen la libre circulación o estacionamiento de vehículos;
 
-Dejar vehículos estáticos que notoriamente estén fuera de uso o de circulación, y
+II. Dejar vehículos estáticos que notoriamente estén fuera de uso o de circulación, y
 
-Cerrar u obstruir la circulación con vehículos, plumas, rejas o cualquier otro objeto.
+III. Cerrar u obstruir la circulación con vehículos, plumas, rejas o cualquier otro objeto.
 
 La autoridad municipal o estatal competente procederá a retirar el vehículo o el objeto que cierre u obstruya la circulación.
 
@@ -871,27 +871,27 @@ Los conductores de motocicletas tendrán las siguientes obligaciones:
 
 *REFORMADA, P.O. 20 DE SEPTIEMBRE DE 2025*
 
-Usar casco de seguridad para motocicletas que cumpla con la Norma Oficial Mexicana aplicable en la materia, quedando excluidos los cascos de protección industrial y ciclistas, la no utilización del casco de seguridad dará lugar a la retención del vehículo.
+I. Usar casco de seguridad para motocicletas que cumpla con la Norma Oficial Mexicana aplicable en la materia, quedando excluidos los cascos de protección industrial y ciclistas, la no utilización del casco de seguridad dará lugar a la retención del vehículo.
 
-Sólo podrán viajar además del conductor, un acompañante, el cual también deberá utilizar casco exigido para el conductor;
+II. Sólo podrán viajar además del conductor, un acompañante, el cual también deberá utilizar casco exigido para el conductor;
 
-Portar placas vigentes en lugar visible en la parte trasera;
+III. Portar placas vigentes en lugar visible en la parte trasera;
 
-Evitar transitar sobre las aceras, áreas reservadas y áreas verdes al uso exclusivo de peatones;
+IV. Evitar transitar sobre las aceras, áreas reservadas y áreas verdes al uso exclusivo de peatones;
 
-Circular en el sentido de las vías públicas permitidas diseñadas para ello y en el carril destinado para vehículos de cuatro ruedas;
+V. Circular en el sentido de las vías públicas permitidas diseñadas para ello y en el carril destinado para vehículos de cuatro ruedas;
 
-No circular entre carriles;
+VI. No circular entre carriles;
 
-Transitar por un carril de circulación de vehículos, por lo que deberán ser respetados por los conductores de vehículos de motor;
+VII. Transitar por un carril de circulación de vehículos, por lo que deberán ser respetados por los conductores de vehículos de motor;
 
-Para rebasar un vehículo deberán utilizar el carril izquierdo;
+VIII. Para rebasar un vehículo deberán utilizar el carril izquierdo;
 
-Respetar los límites de velocidad;
+IX. Respetar los límites de velocidad;
 
-Procurar la circulación en carriles de extrema derecha, y
+X. Procurar la circulación en carriles de extrema derecha, y
 
-Las que les señalen el Reglamento de la presente Ley y demás disposiciones normativas aplicables.
+XI. Las que les señalen el Reglamento de la presente Ley y demás disposiciones normativas aplicables.
 
 Cuando el conductor de la motocicleta infrinja las fracciones I, II y III, será retenido el vehículo.
 
@@ -899,31 +899,31 @@ Cuando el conductor de la motocicleta infrinja las fracciones I, II y III, será
 
 Se prohíbe a los motociclistas:
 
-Invadir pasos peatonales marcados con rayas en los cruces de las vías públicas e intersección de las vías;
+I. Invadir pasos peatonales marcados con rayas en los cruces de las vías públicas e intersección de las vías;
 
-Dar vuelta en “U” en vías expresamente prohibidos (sic);
+II. Dar vuelta en “U” en vías expresamente prohibidos (sic);
 
-Realizar ascenso y descenso de acompañantes en carriles centrales de las vialidades;
+III. Realizar ascenso y descenso de acompañantes en carriles centrales de las vialidades;
 
-Transportar mayor número de personas que el señalado por el fabricante de la motocicleta;
+IV. Transportar mayor número de personas que el señalado por el fabricante de la motocicleta;
 
-Transportar personas fuera de los lugares y asientos diseñados por el fabricante de motocicletas;
+V. Transportar personas fuera de los lugares y asientos diseñados por el fabricante de motocicletas;
 
-Instalar aparatos que representen distractores en la conducción de motocicletas;
+VI. Instalar aparatos que representen distractores en la conducción de motocicletas;
 
-Circular sobre la ciclovía o ciclocarril e invadir áreas de espera exclusivas para ciclistas;
+VII. Circular sobre la ciclovía o ciclocarril e invadir áreas de espera exclusivas para ciclistas;
 
-Obstaculizar banquetas y rampas para peatones y personas con discapacidad;
+VIII. Obstaculizar banquetas y rampas para peatones y personas con discapacidad;
 
-Estacionar las motocicletas en vías primarias, de alta velocidad, zonas restringidas, donde obstruya la visibilidad y accesibilidad, en ciclovías, en carriles confinados al transporte público, en zonas de ascenso y descenso de pasajeros, así como cualquier lugar prohibido por la autoridad;
+IX. Estacionar las motocicletas en vías primarias, de alta velocidad, zonas restringidas, donde obstruya la visibilidad y accesibilidad, en ciclovías, en carriles confinados al transporte público, en zonas de ascenso y descenso de pasajeros, así como cualquier lugar prohibido por la autoridad;
 
 *REFORMADA, P.O. 20 DE SEPTIEMBRE DE 2025*
 
-Circular con menores de 12 años como acompañantes en cualquier vialidad.
+X. Circular con menores de 12 años como acompañantes en cualquier vialidad.
 
-Circular con pasajero entre el manubrio y el conductor que impidan la maniobrabilidad y la visibilidad del conductor, y
+XI. Circular con pasajero entre el manubrio y el conductor que impidan la maniobrabilidad y la visibilidad del conductor, y
 
-Llevar carga fuera de los lugares destinados por el fabricante, que impidan la correcta conducción de la motocicleta, así como cargas que excedan los volúmenes permitidos.
+XII. Llevar carga fuera de los lugares destinados por el fabricante, que impidan la correcta conducción de la motocicleta, así como cargas que excedan los volúmenes permitidos.
 
 *ADICIONADO, P.O. 7 DE OCTUBRE DE 2023*
 
@@ -945,37 +945,37 @@ Las autoridades competentes en materia de tránsito, promoverán que se establez
 
 Los conductores de bicicletas tendrán las siguientes obligaciones:
 
-Usar casco de seguridad para bicicletas, la no utilización del casco de seguridad dará lugar a la retención del vehículo;
+I. Usar casco de seguridad para bicicletas, la no utilización del casco de seguridad dará lugar a la retención del vehículo;
 
-Sólo podrán viajar además del conductor, un acompañante con los aditamentos necesarios y también deberá utilizar casco exigido para el conductor;
+II. Sólo podrán viajar además del conductor, un acompañante con los aditamentos necesarios y también deberá utilizar casco exigido para el conductor;
 
-Circular en las vías públicas permitidas diseñadas para ello y en el carril destinado para vehículos de cuatro ruedas, evitando circular entre carriles;
+III. Circular en las vías públicas permitidas diseñadas para ello y en el carril destinado para vehículos de cuatro ruedas, evitando circular entre carriles;
 
-Circular en el sentido de la vía, nunca en sentido contrario;
+IV. Circular en el sentido de la vía, nunca en sentido contrario;
 
-Verificar que la bicicleta cuente con luces reflejantes;
+V. Verificar que la bicicleta cuente con luces reflejantes;
 
-Usar aditamentos, bandas o reflejantes para uso nocturno;
+VI. Usar aditamentos, bandas o reflejantes para uso nocturno;
 
-Procurar la circulación en carriles de extrema derecha;
+VII. Procurar la circulación en carriles de extrema derecha;
 
-Utilizar un solo carril de circulación;
+VIII. Utilizar un solo carril de circulación;
 
-Rebasar solo por el carril izquierdo;
+IX. Rebasar solo por el carril izquierdo;
 
-Respetar las señales de tránsito y las indicaciones de los policías viales y del personal de apoyo vial; y
+X. Respetar las señales de tránsito y las indicaciones de los policías viales y del personal de apoyo vial; y
 
-Las que les señalen el Reglamento de la presente Ley y demás disposiciones normativas aplicables.
+XI. Las que les señalen el Reglamento de la presente Ley y demás disposiciones normativas aplicables.
 
 ###### Artículo 58.
 
 El ciclista circulará preferentemente por las vías destinadas para ello; excepto cuando:
 
-Estas vías estén impedidas para el libre tránsito a consecuencia de obras públicas o privadas, eventos que interfieran de forma temporal la circulación o cuando el flujo de ciclistas supere la capacidad de la vía;
+a) Estas vías estén impedidas para el libre tránsito a consecuencia de obras públicas o privadas, eventos que interfieran de forma temporal la circulación o cuando el flujo de ciclistas supere la capacidad de la vía;
 
-Se tenga que adelantar a otro usuario; y
+b) Se tenga que adelantar a otro usuario; y
 
-Vayan a girar hacia el lado contrario en el que se encuentre la vía ciclista o estén próximos a entrar a un predio.
+c) Vayan a girar hacia el lado contrario en el que se encuentre la vía ciclista o estén próximos a entrar a un predio.
 
 ###### Artículo 59.
 
@@ -989,17 +989,17 @@ Los ciclistas deben tener instalado en sus vehículos un faro delantero que emit
 
 Los ciclistas tienen preferencia de paso sobre los vehículos motorizados:
 
-En las intersecciones controladas por semáforos, cuando:
+I. En las intersecciones controladas por semáforos, cuando:
 
-La luz verde les otorgue el paso;
+a) La luz verde les otorgue el paso;
 
-Habiéndoles correspondido el paso de acuerdo con el ciclo del semáforo no alcancen a cruzar la vía; y
+b) Habiéndoles correspondido el paso de acuerdo con el ciclo del semáforo no alcancen a cruzar la vía; y
 
-Sigan de frente en la vía y los vehículos motorizados vayan a realizar un giro para incorporarse a una vía transversal.
+c) Sigan de frente en la vía y los vehículos motorizados vayan a realizar un giro para incorporarse a una vía transversal.
 
-En las intersecciones que no cuenten con semáforos, cuando haya ciclistas esperando pasar, los conductores de vehículos motorizados deberán frenar y cederles el paso; y
+II. En las intersecciones que no cuenten con semáforos, cuando haya ciclistas esperando pasar, los conductores de vehículos motorizados deberán frenar y cederles el paso; y
 
-Cuando circulen por una vía ciclista exclusiva y los vehículos motorizados vayan a realizar un giro para entrar o salir de un predio.
+III. Cuando circulen por una vía ciclista exclusiva y los vehículos motorizados vayan a realizar un giro para entrar o salir de un predio.
 
 ###### Artículo 62.
 
@@ -1009,21 +1009,21 @@ Dentro de la zona urbana, en las rutas donde se cuente con ciclovías, los cicli
 
 Se prohíbe a los ciclistas:
 
-Transportar a un pasajero en lugar intermedio entre la persona que conduce y el manubrio;
+I. Transportar a un pasajero en lugar intermedio entre la persona que conduce y el manubrio;
 
-Transportar carga que impida mantener ambas manos en el manubrio, y un debido control o su necesaria estabilidad;
-
-*REFORMADA, P.O. 30 DE DICIEMBRE DE 2019*
-
-Detenerse sobre las áreas destinadas para el tránsito de peatones;
+II. Transportar carga que impida mantener ambas manos en el manubrio, y un debido control o su necesaria estabilidad;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2019*
 
-asirse o sujetarse a otros vehículos en movimiento, y;
+III. Detenerse sobre las áreas destinadas para el tránsito de peatones;
+
+*REFORMADA, P.O. 30 DE DICIEMBRE DE 2019*
+
+IV. asirse o sujetarse a otros vehículos en movimiento, y;
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 2019*
 
-Circular sobre las banquetas y áreas reservadas al uso exclusivo de peatones; con excepción de las niñas y niños menores de 12 años.
+V. Circular sobre las banquetas y áreas reservadas al uso exclusivo de peatones; con excepción de las niñas y niños menores de 12 años.
 
 ###### Artículo 64.
 
@@ -1135,13 +1135,13 @@ La Secretaría podrá instalar operativos y realizar infracciones, con apoyo de 
 
 En los operativos, la Secretaría deberá cumplir con lo siguiente:
 
-El personal que lleve a cabo los operativos deberá estar habilitado para tal efecto;
+I. El personal que lleve a cabo los operativos deberá estar habilitado para tal efecto;
 
-al Momento de la realización de los operativos, el personal deberá identificarse debidamente ante el conductor;
+II. al Momento de la realización de los operativos, el personal deberá identificarse debidamente ante el conductor;
 
-exhibir el acuerdo o la orden del operativo al conductor, previamente emitido por la Secretaría, y;
+III. exhibir el acuerdo o la orden del operativo al conductor, previamente emitido por la Secretaría, y;
 
-Solicitar al conductor únicamente los documentos señalados en el artículo 33 de esta Ley.
+IV. Solicitar al conductor únicamente los documentos señalados en el artículo 33 de esta Ley.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 2019*
 
@@ -1235,33 +1235,33 @@ Cuando una grúa traslade simultáneamente más de un vehículo de motor, incluy
 
 Al efectuar el arrastre vehicular, la autoridad y el concesionario estarán obligados a elaborar un reporte de servicio, que de ser posible firme el propietario y/o conductor, o si estuviese ausente dos testigos o en su defecto fotografías de la unidad; que proporcionará en copia al propietario y/o conductor del vehículo y que contendrá como mínimo lo siguiente:
 
-Fecha y hora de servicio al vehículo;
+I. Fecha y hora de servicio al vehículo;
 
-Número de serie y placas de circulación de la grúa que realice el traslado del vehículo;
+II. Número de serie y placas de circulación de la grúa que realice el traslado del vehículo;
 
-Las características generales del vehículo, indicando cuando menos:
+III. Las características generales del vehículo, indicando cuando menos:
 
-Marca y tipo.
+a) Marca y tipo.
 
-Año del modelo.
+b) Año del modelo.
 
-Color.
+c) Color.
 
-Número de motor.
+d) Número de motor.
 
-Número de serie, y;
+e) Número de serie, y;
 
-Número de placas de circulación o del permiso provisional para circular, si los portara;
+f) Número de placas de circulación o del permiso provisional para circular, si los portara;
 
-Descripción del estado físico interior y exterior del vehículo, incluyendo cofre, cajuela, cabina y áreas accesorias de la unidad;
+IV. Descripción del estado físico interior y exterior del vehículo, incluyendo cofre, cajuela, cabina y áreas accesorias de la unidad;
 
-Ubicación donde se presta el servicio;
+V. Ubicación donde se presta el servicio;
 
-En su caso, el nombre y cargo del servidor público que pone el vehículo a disposición y motivo de retención;
+VI. En su caso, el nombre y cargo del servidor público que pone el vehículo a disposición y motivo de retención;
 
-Desglose, por conceptos del cobro de servicios; y
+VII. Desglose, por conceptos del cobro de servicios; y
 
-Número de folio que permita individualizar e identificar el reporte.
+VIII. Número de folio que permita individualizar e identificar el reporte.
 
 La Secretaría deberá elaborar formatos específicos para el reporte a que se refiere este artículo, cuyo uso, en este caso, es obligatorio para los concesionarios.
 
@@ -1281,23 +1281,23 @@ La Secretaría y la Dirección de la Policía Vial Estatal se coordinarán con l
 
 La Dirección de la Policía Vial Estatal promoverá la educación vial, que tendrá como objetivos:
 
-Divulgar los preceptos de esta Ley, su Reglamento y demás disposiciones relacionadas con la materia;
+I. Divulgar los preceptos de esta Ley, su Reglamento y demás disposiciones relacionadas con la materia;
 
-Fomentar los derechos y obligaciones del individuo como peatón, pasajero, conductor y como responsable del cuidado al ambiente;
+II. Fomentar los derechos y obligaciones del individuo como peatón, pasajero, conductor y como responsable del cuidado al ambiente;
 
-Promover el respeto por los señalamientos existentes en la Vía Pública;
+III. Promover el respeto por los señalamientos existentes en la Vía Pública;
 
-Orientar a los peatones y conductores sobre la forma de desplazarse en la Vía Pública, para garantizar el tránsito seguro de vehículos, peatones y pasajeros;
+IV. Orientar a los peatones y conductores sobre la forma de desplazarse en la Vía Pública, para garantizar el tránsito seguro de vehículos, peatones y pasajeros;
 
-Divulgar y promover medidas para la prevención de accidentes en la Vía Pública;
+V. Divulgar y promover medidas para la prevención de accidentes en la Vía Pública;
 
-Difundir los procedimientos para reaccionar ante condiciones de emergencia, con motivo del tránsito, para autoprotegerse y, en su caso, prestar ayuda y protección a las víctimas de accidentes o ilícitos, informando a las instituciones de seguridad pública y autoridades de protección civil;
+VI. Difundir los procedimientos para reaccionar ante condiciones de emergencia, con motivo del tránsito, para autoprotegerse y, en su caso, prestar ayuda y protección a las víctimas de accidentes o ilícitos, informando a las instituciones de seguridad pública y autoridades de protección civil;
 
-Difundir entre las personas el conocimiento de sus derechos y obligaciones en materia de tránsito y vialidad, para promover su ejercicio y cumplimiento;
+VII. Difundir entre las personas el conocimiento de sus derechos y obligaciones en materia de tránsito y vialidad, para promover su ejercicio y cumplimiento;
 
-Promover una relación digna, honesta y respetuosa, entre la ciudadanía y la Policía Vial Estatal, y
+VIII. Promover una relación digna, honesta y respetuosa, entre la ciudadanía y la Policía Vial Estatal, y
 
-Llevar a cabo todas las acciones en beneficio y enriquecimiento de los principios de la educación vial, señalados en la normatividad aplicable.
+IX. Llevar a cabo todas las acciones en beneficio y enriquecimiento de los principios de la educación vial, señalados en la normatividad aplicable.
 
 #### Capítulo XIV · DE LAS SANCIONES, EJECUCIÓN Y RECURSOS
 
@@ -1325,31 +1325,31 @@ Cuando cualquier persona recurra al tráfico de influencias o actúe de manera p
 
 Las violaciones a las disposiciones de esta Ley y su Reglamento, se sancionarán con:
 
-Amonestación;
+I. Amonestación;
 
 *REFORMADA, P.O. 16 DE ENERO DE 2021*
 
-Actividades de apoyo a la comunidad;
+II. Actividades de apoyo a la comunidad;
 
 *REFORMADA, P.O. 16 DE ENERO DE 2021*
 
-Multa de 3 a 150 UMA.;
+III. Multa de 3 a 150 UMA.;
 
 *REFORMADA, P.O. 5 DE JUNIO DE 2021*
 
-Suspensión temporal de la licencia impresa o digital de manejo;
+IV. Suspensión temporal de la licencia impresa o digital de manejo;
 
 *REFORMADA, P.O. 5 DE JUNIO DE 2021*
 
-Cancelación de la licencia de manejo impresa o digital;
+V. Cancelación de la licencia de manejo impresa o digital;
 
 *REFORMADA, P.O. 16 DE ENERO DE 2021*
 
-Retención del vehículo, y;
+VI. Retención del vehículo, y;
 
 *REFORMADA [N. DE E. REUBICADA], P.O. 16 DE ENERO DE 2021*
 
-Arresto.
+VII. Arresto.
 
 El Reglamento establecerá los supuestos para la imposición de las sanciones establecidas en la presente Ley.
 
@@ -1359,35 +1359,35 @@ Las sanciones señaladas en este artículo, se impondrán al responsable de la i
 
 Son agravantes de la infracción a esta Ley:
 
-La reincidencia del infractor;
+I. La reincidencia del infractor;
 
-Cuando el infractor se encuentre en estado de ebriedad o bajo el influjo de estupefacientes, psicotrópicos, drogas enervantes u otras sustancias tóxicas;
+II. Cuando el infractor se encuentre en estado de ebriedad o bajo el influjo de estupefacientes, psicotrópicos, drogas enervantes u otras sustancias tóxicas;
 
-Cuando el conductor se retire del lugar de los hechos;
+III. Cuando el conductor se retire del lugar de los hechos;
 
 *REFORMADA, P.O. 23 DE SEPTIEMBRE DE 2023*
 
-Estacionarse en las zonas reservadas para personas con discapacidad o movilidad limitada, sin que se tenga las placas para el traslado de personas con discapacidad.
+IV. Estacionarse en las zonas reservadas para personas con discapacidad o movilidad limitada, sin que se tenga las placas para el traslado de personas con discapacidad.
 
 Se considera como excluyente de esta agravante, si el conductor demuestra el traslado de alguna persona con discapacidad o movilidad limitada;
 
 *ADICIONADA, P.O. 5 DE JUNIO DE 2021*
 
-Estacionarse en los carriles destinados al Sistema Cytibus (sic), en el horario en el que determine la autoridad su funcionamiento;
+V. Estacionarse en los carriles destinados al Sistema Cytibus (sic), en el horario en el que determine la autoridad su funcionamiento;
 
 *ADICIONADA, P.O. 5 DE JUNIO DE 2021*
 
-Estacionarse obstruyendo la libre circulación de bicicletas en los carriles determinados como compartido ciclista, preferentes ciclistas, ciclocarril o ciclovías en cualquiera de sus rutas;
+VI. Estacionarse obstruyendo la libre circulación de bicicletas en los carriles determinados como compartido ciclista, preferentes ciclistas, ciclocarril o ciclovías en cualquiera de sus rutas;
 
 *ADICIONADA, P.O. 5 DE JUNIO DE 2021*
 
-Estacionar cualquier tipo de vehículos sobre las banquetas obstruyendo la libre circulación peatonal;
+VII. Estacionar cualquier tipo de vehículos sobre las banquetas obstruyendo la libre circulación peatonal;
 
 *ADICIONADA, P.O. 5 DE JUNIO DE 2021*
 
-Obstruir los cruces peatonales; y
+VIII. Obstruir los cruces peatonales; y
 
-Las que se señalen en el Reglamento y demás disposiciones aplicables.
+IX. Las que se señalen en el Reglamento y demás disposiciones aplicables.
 
 Tratándose de estas infracciones se podrán aplicar conjuntamente dos o más sanciones señaladas en esta Ley.
 
@@ -1489,7 +1489,7 @@ Palacio de Gobierno, Centro, Oax., a 25 de febrero del 2016.
 
 EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.
 
-GABINO CUÉ MONTEAGUDO
+LIC. GABINO CUÉ MONTEAGUDO
 
 SECRETARIO GENERAL DE GOBIERNO.
 

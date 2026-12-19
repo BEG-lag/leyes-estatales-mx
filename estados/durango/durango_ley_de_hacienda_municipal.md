@@ -33,7 +33,7 @@ Los ingresos que percibirá el municipio, sin contravención de lo establecido e
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 20 DE DICIEMBRE DE 2007*
 
-Ingresos Ordinarios son: Impuestos, Derechos, Contribuciones por Mejoras, Productos, Aprovechamientos, Participaciones y Aportaciones federales o estatales, según sea el caso.
+I. Ingresos Ordinarios son: Impuestos, Derechos, Contribuciones por Mejoras, Productos, Aprovechamientos, Participaciones y Aportaciones federales o estatales, según sea el caso.
 
 1.- Son impuestos las prestaciones en dinero que fija la Ley con carácter general y obligatorio, a cargo de personas físicas y morales que se encuentren en la situación jurídica o de hecho prevista por la misma, para cubrir los gastos públicos.
 
@@ -49,7 +49,7 @@ Ingresos Ordinarios son: Impuestos, Derechos, Contribuciones por Mejoras, Produc
 
 6.- Son participaciones y aportaciones federales o estatales, en su caso, las cantidades en dinero, que los municipios perciben conforme a las Leyes respectivas, y los convenios que se suscriban para tales efectos.
 
-Son Ingresos Extraordinarios aquellos cuya percepción se decrete excepcionalmente por el Congreso del Estado y se sujetarán a las disposiciones que establezcan las Leyes que los autoricen y a los convenios que de acuerdo con esas disposiciones se celebren, así como las aportaciones de carácter Federal y Estatal.
+II. Son Ingresos Extraordinarios aquellos cuya percepción se decrete excepcionalmente por el Congreso del Estado y se sujetarán a las disposiciones que establezcan las Leyes que los autoricen y a los convenios que de acuerdo con esas disposiciones se celebren, así como las aportaciones de carácter Federal y Estatal.
 
 ###### Artículo 3.
 
@@ -71,21 +71,21 @@ La Tesorería Municipal o su Equivalente, es la autoridad competente en el orden
 
 Son ordenamientos Fiscales del Municipio:
 
-La presente Ley;
+I. La presente Ley;
 
-Las Leyes de Ingresos Municipales;
+II. Las Leyes de Ingresos Municipales;
 
-Los decretos que autoricen ingresos extraordinarios;
+III. Los decretos que autoricen ingresos extraordinarios;
 
-Las leyes que organicen los servicios administrativos necesarios para la recaudación, distribución y control de los ingresos y egresos;
+IV. Las leyes que organicen los servicios administrativos necesarios para la recaudación, distribución y control de los ingresos y egresos;
 
-Los convenios que se celebren en materia fiscal con la Federación, el Estado, o con ambos que deriven de la Ley de Coordinación Fiscal;
+V. Los convenios que se celebren en materia fiscal con la Federación, el Estado, o con ambos que deriven de la Ley de Coordinación Fiscal;
 
-El Código Fiscal Municipal; y
+VI. El Código Fiscal Municipal; y
 
 *ADICIONADA [N. DE E. REFORMADA], P.O. 20 DE DICIEMBRE DE 2007*
 
-Los reglamentos, las circulares y disposiciones administrativas de carácter general que expidan las autoridades fiscales municipales, previa aprobación del Ayuntamiento.
+VII. Los reglamentos, las circulares y disposiciones administrativas de carácter general que expidan las autoridades fiscales municipales, previa aprobación del Ayuntamiento.
 
 #### Capítulo II · DISPOSICIONES DIVERSAS
 
@@ -123,17 +123,17 @@ Los Ayuntamientos formularán y aprobarán a mas tardar durante la segunda quinc
 
 Así mismo los Ayuntamientos remitirán a más tardar el día 31 de octubre del año que corresponda al H. congreso del Estado, la iniciativa de Ley de Ingresos correspondiente, la cual contendrá las respectivas tasas, cuotas y tarifas para el cobro de las contribuciones municipales, las cuales deberán acompañarse de los siguientes documentos debidamente certificados:
 
-Acta de cabildo donde conste la votación de la iniciativa;
+a) Acta de cabildo donde conste la votación de la iniciativa;
 
-El Presupuesto de egresos aprobado por el Cabildo, para el ejercicio fiscal siguiente;
+b) El Presupuesto de egresos aprobado por el Cabildo, para el ejercicio fiscal siguiente;
 
-El tabulador de sueldos aprobado por el Cabildo, para el ejercicio fiscal siguiente;
+c) El tabulador de sueldos aprobado por el Cabildo, para el ejercicio fiscal siguiente;
 
-El padrón actualizado de los establecimientos que cuenten con licencia para expender bebidas con contenido alcohólico;
+d) El padrón actualizado de los establecimientos que cuenten con licencia para expender bebidas con contenido alcohólico;
 
-El padrón actualizado que sirve de base para el cobro de impuesto predial; y
+e) El padrón actualizado que sirve de base para el cobro de impuesto predial; y
 
-El padrón actualizado que sirve de base para el cobro de Derecho por servicio de agua potable, alcantarillado y saneamiento.
+f) El padrón actualizado que sirve de base para el cobro de Derecho por servicio de agua potable, alcantarillado y saneamiento.
 
 El Congreso del Estado, aprobará las leyes de ingresos con base en los documentos mencionados en los incisos del presente artículo, procurando que las diferencias entre las cuotas, tasas y tarifas de las contribuciones municipales, sean únicamente las indispensables de acuerdo a las diferentes necesidades que presente cada municipio, en caso de no ser presentados los documentos en su totalidad, a los que se refiere el presente articulo, se tendrá por no presentada la iniciativa y regirá la del año anterior, además dará lugar a la imposición de las sanciones que determinen las leyes aplicables.
 
@@ -163,11 +163,11 @@ El pago de los impuestos, derechos, contribuciones por mejoras, productos y apro
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2007*
 
-Los pagos mensuales y bimestrales se efectuarán los quince primeros días de cada mes o bimestre, salvo disposición expresa en contrario;
+I. Los pagos mensuales y bimestrales se efectuarán los quince primeros días de cada mes o bimestre, salvo disposición expresa en contrario;
 
-Los pagos anuales en los primeros 30 días del año al que corresponda el pago; y
+II. Los pagos anuales en los primeros 30 días del año al que corresponda el pago; y
 
-Fuera de los casos anteriores y a falta de disposición expresa, los demás ingresos municipales se causarán al efectuarse el acto que cause el tributo o al solicitarse o recibirse el servicio respectivo.
+III. Fuera de los casos anteriores y a falta de disposición expresa, los demás ingresos municipales se causarán al efectuarse el acto que cause el tributo o al solicitarse o recibirse el servicio respectivo.
 
 *ADICIONADO, P.O. 20 DE DICIEMBRE DE 2007*
 
@@ -187,55 +187,55 @@ Es objeto del Impuesto Predial, la propiedad o la posesión de los predios urban
 
 No es objeto del Impuesto Predial:
 
-Los bienes del dominio público de la Federación, del Estado o del Municipio, salvo cuando tales bienes sean utilizados por entidades paraestatales o por particulares, bajo cualquier título para fines administrativos o propósitos distintos a los de su objeto público.
+I. Los bienes del dominio público de la Federación, del Estado o del Municipio, salvo cuando tales bienes sean utilizados por entidades paraestatales o por particulares, bajo cualquier título para fines administrativos o propósitos distintos a los de su objeto público.
 
 Cuando las autoridades municipales tengan duda de que algún inmueble, sea del dominio del poder público corresponderá a las autoridades competentes, la comprobación de su pertenencia;
 
-La propiedad de predios de estados extranjeros; si están ocupados totalmente por sus misiones consulares, y los demás casos establecidos por los Tratados Internacionales vigentes, siempre y cuando exista reciprocidad de trato fiscal con esos países; y
+II. La propiedad de predios de estados extranjeros; si están ocupados totalmente por sus misiones consulares, y los demás casos establecidos por los Tratados Internacionales vigentes, siempre y cuando exista reciprocidad de trato fiscal con esos países; y
 
-Tratándose de expropiación de predios, el Impuesto dejará de causarse en la fecha en que las entidades públicas correspondientes tomen posesión material de dichos predios. Pero, si la expropiación quedare sin efecto, el Impuesto se causará nuevamente a partir de la fecha en que los predios sean entregados a sus propietarios o poseedores.
+III. Tratándose de expropiación de predios, el Impuesto dejará de causarse en la fecha en que las entidades públicas correspondientes tomen posesión material de dichos predios. Pero, si la expropiación quedare sin efecto, el Impuesto se causará nuevamente a partir de la fecha en que los predios sean entregados a sus propietarios o poseedores.
 
-La primera enajenación de bienes inmuebles cuya titulación o adquisición de derecho pleno se haya obtenido a través del programa de certificación de derechos ejidales, y titulación de solares urbanos, ni son sujetos pasivos las personas que en ella intervengan, excluyendo de este beneficio a todos aquellos predios cuyo uso sea comercial, industria o proyectos inmobiliarios no considerados de interés social o popular.
+IV. La primera enajenación de bienes inmuebles cuya titulación o adquisición de derecho pleno se haya obtenido a través del programa de certificación de derechos ejidales, y titulación de solares urbanos, ni son sujetos pasivos las personas que en ella intervengan, excluyendo de este beneficio a todos aquellos predios cuyo uso sea comercial, industria o proyectos inmobiliarios no considerados de interés social o popular.
 
 ###### Artículo 21.
 
 Son sujetos del Impuesto Predial:
 
-Los propietarios o usufructuarios de predios urbanos, rústicos, ejidales y comunales, así como de las construcciones permanentes sobre ellas edificadas, ubicados dentro del territorio del municipio;
+I. Los propietarios o usufructuarios de predios urbanos, rústicos, ejidales y comunales, así como de las construcciones permanentes sobre ellas edificadas, ubicados dentro del territorio del municipio;
 
-Los copropietarios de bienes inmuebles sujetos a régimen de copropiedad o condominio y los titulares de certificados de participación inmobiliaria;
+II. Los copropietarios de bienes inmuebles sujetos a régimen de copropiedad o condominio y los titulares de certificados de participación inmobiliaria;
 
-Los fideicomitentes, fideicomisario, fiduciario, fiduciaria;
+III. Los fideicomitentes, fideicomisario, fiduciario, fiduciaria;
 
-Los usufructuarios de bienes inmuebles;
+IV. Los usufructuarios de bienes inmuebles;
 
-Los poseedores de predios urbanos o rústicos, en los casos en que no exista propietario conocido, los que se deriven de contratos de promesa de venta, compraventa con reserva de dominio, promesa de venta o venta de certificados inmobiliarios, usufructuarios, o cualesquiera otro título que autorice la ocupación material del predio; cuando el propietario, excepto en el primer caso, haya pagado al fisco, los poseedores se exceptúan del mencionado cobro;
+V. Los poseedores de predios urbanos o rústicos, en los casos en que no exista propietario conocido, los que se deriven de contratos de promesa de venta, compraventa con reserva de dominio, promesa de venta o venta de certificados inmobiliarios, usufructuarios, o cualesquiera otro título que autorice la ocupación material del predio; cuando el propietario, excepto en el primer caso, haya pagado al fisco, los poseedores se exceptúan del mencionado cobro;
 
-Los poseedores de predios irregulares, de conformidad con lo que establece la Ley General de Desarrollo Urbano para el Estado de Durango, que se encuentren en posesión material de ellos, aún cuando no se les haya entregado su título correspondiente; y
+VI. Los poseedores de predios irregulares, de conformidad con lo que establece la Ley General de Desarrollo Urbano para el Estado de Durango, que se encuentren en posesión material de ellos, aún cuando no se les haya entregado su título correspondiente; y
 
-Los ejidatarios, comuneros y propietarios de certificados de derechos de los que se deriven un derecho de propiedad agraria, otorgados por el organismo encargado de la regulación de la tenencia de la tierra.
+VII. Los ejidatarios, comuneros y propietarios de certificados de derechos de los que se deriven un derecho de propiedad agraria, otorgados por el organismo encargado de la regulación de la tenencia de la tierra.
 
 ###### Artículo 22.
 
 Son responsables solidarios del pago del Impuesto Predial:
 
-El enajenante de bienes inmuebles mediante contrato de compraventa con reserva de dominio, mientras no se transmita la propiedad;
+I. El enajenante de bienes inmuebles mediante contrato de compraventa con reserva de dominio, mientras no se transmita la propiedad;
 
-Los representantes legales de los condominios, tratándose de copropietarios que se encuentren sujetos a este régimen;
+II. Los representantes legales de los condominios, tratándose de copropietarios que se encuentren sujetos a este régimen;
 
-Los funcionarios Notarios Públicos y empleados que autoricen algún acto o den tramité (sic) algún documento, sin que se haya cubierto el pago de este impuesto;
+III. Los funcionarios Notarios Públicos y empleados que autoricen algún acto o den tramité (sic) algún documento, sin que se haya cubierto el pago de este impuesto;
 
-Los comisariados o representantes ejidales en los términos de la Ley de la materia;
+IV. Los comisariados o representantes ejidales en los términos de la Ley de la materia;
 
-Los mencionados como responsables solidarios, por el artículo 32 del Código Fiscal Municipal;
+V. Los mencionados como responsables solidarios, por el artículo 32 del Código Fiscal Municipal;
 
-Los propietarios de predios que hubiesen prometido en venta o hubieran vendido con reserva de dominio, en los casos a que se refiere la fracción V del artículo anterior;
+VI. Los propietarios de predios que hubiesen prometido en venta o hubieran vendido con reserva de dominio, en los casos a que se refiere la fracción V del artículo anterior;
 
-Los funcionarios o empleados de la Secretaria de Finanzas y de Administración, de las tesorerías municipales o sus equivalentes, o de las dependencias catastrales estatales o municipales, que dolosamente alteren los datos referentes a los predios, a las bases para el pago del Impuesto Predial de los mismos para beneficiar o perjudicar a los contribuyentes;
+VII. Los funcionarios o empleados de la Secretaria de Finanzas y de Administración, de las tesorerías municipales o sus equivalentes, o de las dependencias catastrales estatales o municipales, que dolosamente alteren los datos referentes a los predios, a las bases para el pago del Impuesto Predial de los mismos para beneficiar o perjudicar a los contribuyentes;
 
-Los funcionarios o empleados de las tesorerías municipales o sus equivalentes autorizadas, que dolosamente expidan recibos de pago por cantidades no cubiertas, o formulen certificados de no adeudo del Impuesto Predial sin estar éste totalmente cubierto, y
+VIII. Los funcionarios o empleados de las tesorerías municipales o sus equivalentes autorizadas, que dolosamente expidan recibos de pago por cantidades no cubiertas, o formulen certificados de no adeudo del Impuesto Predial sin estar éste totalmente cubierto, y
 
-Los funcionarios, empleados, fedatarios, registradores o cualesquier otra persona, que no se cerciore del cumplimiento del pago del Impuesto predial antes de intervenir, autorizar o registrar operaciones que se realicen con los predios.
+IX. Los funcionarios, empleados, fedatarios, registradores o cualesquier otra persona, que no se cerciore del cumplimiento del pago del Impuesto predial antes de intervenir, autorizar o registrar operaciones que se realicen con los predios.
 
 ###### Artículo 23.
 
@@ -249,11 +249,11 @@ La tasa aplicable al valor catastral será la que cada año señale la Ley de In
 
 El Impuesto Predial que corresponda pagar por los predios urbanos, podrá sufrir modificaciones, resultados de la aplicación de los siguientes deméritos:
 
-DEMÉRITO DEL TERRENO:
+I. DEMÉRITO DEL TERRENO:
 
-\- Cuando el acceso al predio sea por medio de un callejón de uso peatonal únicamente o mediante servidumbre de paso de otro predio; el Impuesto Predial anual correspondiente por el terreno se demeritará en un quince por ciento (15%), y
+a). - Cuando el acceso al predio sea por medio de un callejón de uso peatonal únicamente o mediante servidumbre de paso de otro predio; el Impuesto Predial anual correspondiente por el terreno se demeritará en un quince por ciento (15%), y
 
-\- Cuando el frente del predio esté ubicado en una calle que permita el paso de un solo vehículo no teniendo otra entrada, el Impuesto Predial correspondiente del terreno, se demeritará en un diez por ciento (10%).
+b). - Cuando el frente del predio esté ubicado en una calle que permita el paso de un solo vehículo no teniendo otra entrada, el Impuesto Predial correspondiente del terreno, se demeritará en un diez por ciento (10%).
 
 ###### Artículo 25 bis.
 
@@ -261,11 +261,11 @@ DEMÉRITO DEL TERRENO:
 
 Las personas físicas que sean sujetas al pago de este impuesto y que se encuentren inscritos en el Padrón de Cosechadores de Agua de Lluvia del Estado, tendrán derecho a:
 
-Un descuento de hasta un 15% sobre el pago de este impuesto;
+I. Un descuento de hasta un 15% sobre el pago de este impuesto;
 
-Dicho descuento será aplicable siempre que se genere por el inmueble que efectivamente usen como casa habitación y donde se haya instalado el mecanismo de captación de agua de lluvia.
+II. Dicho descuento será aplicable siempre que se genere por el inmueble que efectivamente usen como casa habitación y donde se haya instalado el mecanismo de captación de agua de lluvia.
 
-El descuento no podrá ser acumulativo para aquellas personas que ya cuenten con algún o algunos de los beneficios por parte del Ayuntamiento.
+III. El descuento no podrá ser acumulativo para aquellas personas que ya cuenten con algún o algunos de los beneficios por parte del Ayuntamiento.
 
 Este estímulo deberá hacerse efectivo a partir del ejercicio fiscal siguiente de que se registren en el Padrón de Cosechadores de Agua de Lluvia del Estado.
 
@@ -387,9 +387,9 @@ Para los efectos de este Impuesto también se consideran actividades comerciales
 
 Están exentos del pago de este Impuesto:
 
-Los vendedores o voceadores de periódicos, y
+I. Los vendedores o voceadores de periódicos, y
 
-Las personas físicas, con alguna discapacidad severa e irreversible certificada por autoridad competente y que de forma ambulante realicen algún oficio de manera personal.
+II. Las personas físicas, con alguna discapacidad severa e irreversible certificada por autoridad competente y que de forma ambulante realicen algún oficio de manera personal.
 
 ##### Sección TERCERA · DEL IMPUESTO SOBRE ANUNCIOS
 
@@ -409,9 +409,9 @@ Las cuotas y tarifas para este impuesto son los que anualmente determine la Ley 
 
 Quedan exentos de este impuesto los rótulos profesionales o comerciales que reúnan las siguientes condiciones:
 
-Tratándose de rótulos profesionales: Deberán estar de conformidad con lo que dispone la fracción V el (sic) artículo 16 de la Ley para el Ejercicio de las Profesiones en el Estado de Durango, y
+I. Tratándose de rótulos profesionales: Deberán estar de conformidad con lo que dispone la fracción V el (sic) artículo 16 de la Ley para el Ejercicio de las Profesiones en el Estado de Durango, y
 
-Tratándose de rótulos comerciales: Deberán contener la razón o denominación social del establecimiento de que se trata.
+II. Tratándose de rótulos comerciales: Deberán contener la razón o denominación social del establecimiento de que se trata.
 
 Los rótulos anteriores deberán estar siempre adosados a los muros de edificios, o dentro de los límites de la propiedad de la negociación a la cual se anuncia.
 
@@ -467,27 +467,27 @@ El Tesorero Municipal o su Equivalente tendrá facultades para designar los inte
 
 Las personas físicas o morales y unidades económicas que celebran o exploten diversiones y espectáculos públicos estarán obligados a:
 
-Presentar a la Tesorería Municipal o su Equivalente correspondiente a más tardar tres días hábiles antes de la iniciación de sus actividades una declaración escrita en la que se exprese;
+I. Presentar a la Tesorería Municipal o su Equivalente correspondiente a más tardar tres días hábiles antes de la iniciación de sus actividades una declaración escrita en la que se exprese;
 
-\- Nombre y domicilio de las personas que celebren o exploten la diversión o el espectáculo publico;
+a). - Nombre y domicilio de las personas que celebren o exploten la diversión o el espectáculo publico;
 
-\- Clase de diversión o espectáculo;
+b). - Clase de diversión o espectáculo;
 
-\- Ubicación del lugar que va a celebrarse;
+c). - Ubicación del lugar que va a celebrarse;
 
-\- Hora señalada para que principie las funciones; y
+d). - Hora señalada para que principie las funciones; y
 
-\- Número de localidades de cada clase que haya en el local que sea destinado para el espectáculo, así como el precio de entrada.
+e). - Número de localidades de cada clase que haya en el local que sea destinado para el espectáculo, así como el precio de entrada.
 
-Cada vez que se modifiquen cualquiera de los datos que se mencionan en los incisos anteriores, las personas que celebren o exploten las diversiones o los espectáculos estarán obligados a manifestar a la Tesorería Municipal o su Equivalente por escrito, a mas tardar el día anterior a la fecha en que deben surtir efecto.
+II. Cada vez que se modifiquen cualquiera de los datos que se mencionan en los incisos anteriores, las personas que celebren o exploten las diversiones o los espectáculos estarán obligados a manifestar a la Tesorería Municipal o su Equivalente por escrito, a mas tardar el día anterior a la fecha en que deben surtir efecto.
 
-A entregar a la Tesorería Municipal o su Equivalente un ejemplar de sus programas cuando menos tres horas antes de aquella en que deba dar principio la función.
+III. A entregar a la Tesorería Municipal o su Equivalente un ejemplar de sus programas cuando menos tres horas antes de aquella en que deba dar principio la función.
 
-A no variar los precios fijados en los programas que hayan entregado en la Tesorería Municipal o su Equivalente de acuerdo con lo dispuesto en la fracción anterior, sin que den aviso de ello a la propia Tesorería Municipal o su Equivalente, cuando menos tres horas antes de aquella en que deba dar principio la función.
+IV. A no variar los precios fijados en los programas que hayan entregado en la Tesorería Municipal o su Equivalente de acuerdo con lo dispuesto en la fracción anterior, sin que den aviso de ello a la propia Tesorería Municipal o su Equivalente, cuando menos tres horas antes de aquella en que deba dar principio la función.
 
-A manifestar por escrito a la Tesorería Municipal o su Equivalente la baja del espectáculo o diversión. Este escrito se presentará a la Tesorería Municipal o su Equivalente dentro de los diez días siguientes a la fecha en que suspenda el espectáculo o diversión de que se trate.
+V. A manifestar por escrito a la Tesorería Municipal o su Equivalente la baja del espectáculo o diversión. Este escrito se presentará a la Tesorería Municipal o su Equivalente dentro de los diez días siguientes a la fecha en que suspenda el espectáculo o diversión de que se trate.
 
-A permitir y facilitar el desempeño de las comisiones que se encomiende al personal de interventores y supervisores de espectáculo o diversiones públicas que designe la Tesorería Municipal o su Equivalente.
+VI. A permitir y facilitar el desempeño de las comisiones que se encomiende al personal de interventores y supervisores de espectáculo o diversiones públicas que designe la Tesorería Municipal o su Equivalente.
 
 ###### Artículo 63.
 
@@ -511,11 +511,11 @@ No queden comprendidas en esta excepción las personas físicas o morales y unid
 
 Para gozar de las exenciones establecidas en esta Sección deberá presentarse ante el Ayuntamiento respectivo una declaración por escrito que contenga:
 
-\- Nombre, domicilio y clase de evento deportivo;
+a). - Nombre, domicilio y clase de evento deportivo;
 
-\- Nombre de los organizadores o patrocinadores; y
+b). - Nombre de los organizadores o patrocinadores; y
 
-\- Lugar, fecha u hora en que debe iniciarse el evento.
+c). - Lugar, fecha u hora en que debe iniciarse el evento.
 
 La declaración anterior deberá presentarse a más tardar tres días antes de la fecha en que se celebre el evento. El Ayuntamiento declarará la exención del impuesto sin perjuicio de la facultad que tiene de ordenar a través de la Tesorería Municipal o su Equivalente, las investigaciones conducentes para evitar la evasión de ese impuesto.
 
@@ -545,13 +545,13 @@ Todas las personas físicas o morales o unidades económicas que sin tener un es
 
 Los contribuyentes del impuesto a que se refiere este Capítulo tienen, además de las obligaciones señaladas en otros preceptos de esta Ley, las siguientes:
 
-Garantizar el interés fiscal en cualquiera de las formas previstas en el Código Fiscal Municipal;
+I. Garantizar el interés fiscal en cualquiera de las formas previstas en el Código Fiscal Municipal;
 
-Declarar a la Tesorería Municipal o su Equivalente, dentro de los primeros 20 días del mes de Enero de cada año y en las formas aprobadas por la misma, el monto de sus ingresos correspondientes al periodo del 1º de Enero al 31 de Diciembre del año inmediato anterior;
+II. Declarar a la Tesorería Municipal o su Equivalente, dentro de los primeros 20 días del mes de Enero de cada año y en las formas aprobadas por la misma, el monto de sus ingresos correspondientes al periodo del 1º de Enero al 31 de Diciembre del año inmediato anterior;
 
-Proporcionar a las Autoridades Fiscales, los datos o informaciones que se soliciten, dentro del plazo fijado para ello; y
+III. Proporcionar a las Autoridades Fiscales, los datos o informaciones que se soliciten, dentro del plazo fijado para ello; y
 
-Devolver la autorización o permiso en caso de clausura, cambio de objeto, giro, nombre o razón social y en los de traspaso o traslado.
+IV. Devolver la autorización o permiso en caso de clausura, cambio de objeto, giro, nombre o razón social y en los de traspaso o traslado.
 
 ##### Sección SEXTA · IMPUESTO SOBRE TRASLACIÓN DE DOMINIO DE BIENES INMUEBLES
 
@@ -577,35 +577,35 @@ No es objeto del Impuesto de Traslación de Dominio la primera enajenación de b
 
 El Impuesto sobre la Traslación de Dominio de Bienes Inmuebles se causa:
 
-Por la transmisión de la propiedad de bienes inmuebles o de derechos de copropiedad sobre estos;
+I. Por la transmisión de la propiedad de bienes inmuebles o de derechos de copropiedad sobre estos;
 
 Tratándose de división de la copropiedad o de la disolución de la sociedad conyugal, se causará el impuesto si el valor de la parte adjudicada a algunos de los copropietarios o cónyuges, en su caso, excede del valor de su respectiva porción. En estos casos el Impuesto se causará sobre la diferencia que exista entre el valor de la porción que le corresponde al copropietario o al cónyuge, y el valor de la porción que adquiera.
 
 Para los efectos del Impuesto sobre Traslación de Dominio, la cesión onerosa, la dación en pago, la donación, la permuta, y la adjudicación se equiparan a la compra-venta, la adjudicación a título de herencia o de legado no causará este impuesto;
 
-Por la transmisión de la propiedad o de los derechos de copropiedad sobre bienes inmuebles en los casos de constitución o fusión de sociedades civiles o mercantiles y asociaciones civiles, escisión, aumentos o reducciones de los capitales, o disolución y liquidación de dichas sociedades y asociaciones, escisiones de todo tipo de sociedades transmisión de acciones y pagos en especie de remanentes de utilidad y de dividendos;
+II. Por la transmisión de la propiedad o de los derechos de copropiedad sobre bienes inmuebles en los casos de constitución o fusión de sociedades civiles o mercantiles y asociaciones civiles, escisión, aumentos o reducciones de los capitales, o disolución y liquidación de dichas sociedades y asociaciones, escisiones de todo tipo de sociedades transmisión de acciones y pagos en especie de remanentes de utilidad y de dividendos;
 
-Por la adquisición de la propiedad de bienes inmuebles por prescripción;
+III. Por la adquisición de la propiedad de bienes inmuebles por prescripción;
 
-Por adquisición de la propiedad de bienes inmuebles en virtud de una sentencia o de remate judicial o administrativo;
+IV. Por adquisición de la propiedad de bienes inmuebles en virtud de una sentencia o de remate judicial o administrativo;
 
-Por la readquisición de la propiedad de bienes inmuebles o de los derechos de copropiedad sobre los mismos a consecuencia de la revocación o rescisión voluntaria o por sentencia judicial del contrato traslativo de dominio; pero no se causara el impuesto cuando en este último caso se compruebe que la resolución se refiere a un contrato que no llegó a tener principio de ejecución en cuanto a las obligaciones principales de los contratantes; y
+V. Por la readquisición de la propiedad de bienes inmuebles o de los derechos de copropiedad sobre los mismos a consecuencia de la revocación o rescisión voluntaria o por sentencia judicial del contrato traslativo de dominio; pero no se causara el impuesto cuando en este último caso se compruebe que la resolución se refiere a un contrato que no llegó a tener principio de ejecución en cuanto a las obligaciones principales de los contratantes; y
 
-Por la cesión de derechos sobre bienes inmuebles.
+VI. Por la cesión de derechos sobre bienes inmuebles.
 
 ###### Artículo 77.
 
 Son sujetos pasivos del Impuesto sobre Traslación de Dominio de Bienes Inmuebles:
 
-La persona que adquiera la propiedad o copropiedad del inmueble en los casos de las fracciones I, II y V del artículo anterior;
+I. La persona que adquiera la propiedad o copropiedad del inmueble en los casos de las fracciones I, II y V del artículo anterior;
 
-Cada uno de los permutantes, por lo que hace al bien inmueble cuya propiedad o copropiedad transmite en los casos de permuta. Esta misma regla se observará en las compraventas en que el precio se cubra en parte con otros bienes inmuebles;
+II. Cada uno de los permutantes, por lo que hace al bien inmueble cuya propiedad o copropiedad transmite en los casos de permuta. Esta misma regla se observará en las compraventas en que el precio se cubra en parte con otros bienes inmuebles;
 
-El adjudicatario en los casos de remates judiciales o administrativas;
+III. El adjudicatario en los casos de remates judiciales o administrativas;
 
-El adquiriente en los casos de prescripción; y
+IV. El adquiriente en los casos de prescripción; y
 
-El fideicomitente, la fiduciaria y el fideicomisario.
+V. El fideicomitente, la fiduciaria y el fideicomisario.
 
 En estos casos las declaraciones y pagos del impuesto los hará el fiduciario por cuenta del fideicomitente.
 
@@ -619,13 +619,13 @@ La base gravable del Impuesto sobre Traslación de Dominio será:
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2009*
 
-La que resulte mayor entre el valor catastral y el valor de la operación;
+I. La que resulte mayor entre el valor catastral y el valor de la operación;
 
-Tratándose de contratos por los que se transmite la nuda propiedad, el valor mayor que resulte de conformidad con las reglas de la fracción I de este artículo. En estos casos al transmitirse la nuda propiedad se causara el 75% del importe del impuesto que así resulte y al transmitirse el usufructo el 25% restante de dicho importe;
+II. Tratándose de contratos por los que se transmite la nuda propiedad, el valor mayor que resulte de conformidad con las reglas de la fracción I de este artículo. En estos casos al transmitirse la nuda propiedad se causara el 75% del importe del impuesto que así resulte y al transmitirse el usufructo el 25% restante de dicho importe;
 
-Tratándose de contratos de compraventa o cualesquiera otros traslativos de dominio, con excepción del de permuta, con reserva de dominio o sujetos a condición suspensiva, el valor mayor que resulte de conformidad con las reglas de la Fracción I de este artículo, y
+III. Tratándose de contratos de compraventa o cualesquiera otros traslativos de dominio, con excepción del de permuta, con reserva de dominio o sujetos a condición suspensiva, el valor mayor que resulte de conformidad con las reglas de la Fracción I de este artículo, y
 
-Tratándose de contratos de permuta, aún cuando estén sujetos a condición suspensiva, el impuesto se causará por la transmisión de cada uno de los inmuebles que sean objeto del contrato, sobre el valor mayor que resulte para cada uno de ellos de conformidad con las reglas de la fracción I de este artículo.
+IV. Tratándose de contratos de permuta, aún cuando estén sujetos a condición suspensiva, el impuesto se causará por la transmisión de cada uno de los inmuebles que sean objeto del contrato, sobre el valor mayor que resulte para cada uno de ellos de conformidad con las reglas de la fracción I de este artículo.
 
 ###### Artículo 80.
 
@@ -633,39 +633,39 @@ Tratándose de contratos de permuta, aún cuando estén sujetos a condición sus
 
 Los sujetos pasivos de este impuesto presentarán en la Tesorería Municipal o su equivalente del lugar de ubicación de los bienes, previa revisión que haga la autoridad catastral, una declaración por quintuplicado, acompañada de avalúo y plano expedidos por la autoridad catastral, la cual se hará en las formas que al efecto apruebe dicha autoridad, debiendo acompañar los anexos que en su caso ésta requiera. Cuando no existan formas aprobadas, el documento que se formule deberá presentarse en el número de ejemplares que señalen las autoridades fiscales y tener por lo menos los siguientes requisitos:
 
-Nombres y domicilios de los contratantes o del adquirente en su caso;
+I. Nombres y domicilios de los contratantes o del adquirente en su caso;
 
-Fecha en que se otorgó la escritura pública, de la celebración del contrato privado, o que se dictó la sentencia o la resolución que aprobó el remate y la fecha en que hayan quedado firmes;
+II. Fecha en que se otorgó la escritura pública, de la celebración del contrato privado, o que se dictó la sentencia o la resolución que aprobó el remate y la fecha en que hayan quedado firmes;
 
-Nombre del notario ante quien se haya otorgado la escritura, mención de que se trata de contrato privado o indicación de que autoridad dicto la resolución;
+III. Nombre del notario ante quien se haya otorgado la escritura, mención de que se trata de contrato privado o indicación de que autoridad dicto la resolución;
 
-Naturaleza del acto o concepto de la adquisición;
+IV. Naturaleza del acto o concepto de la adquisición;
 
-Ubicación y nomenclatura oficial, superficie del terreno y de la construcción en su caso;
+V. Ubicación y nomenclatura oficial, superficie del terreno y de la construcción en su caso;
 
-Antecedentes de propiedad del inmueble en el Registro Público de la Propiedad;
+VI. Antecedentes de propiedad del inmueble en el Registro Público de la Propiedad;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2009*
 
-El valor catastral determinado por la autoridad catastral y el valor de operación del inmueble motivo del traslado de dominio;
+VII. El valor catastral determinado por la autoridad catastral y el valor de operación del inmueble motivo del traslado de dominio;
 
-Número de la cuenta o clave catastral del Impuesto Predial;
+VIII. Número de la cuenta o clave catastral del Impuesto Predial;
 
-La liquidación del Impuesto de Traslación de Dominio y de los Derechos de inscripción en el Registro Público de la Propiedad, y
+IX. La liquidación del Impuesto de Traslación de Dominio y de los Derechos de inscripción en el Registro Público de la Propiedad, y
 
-Los demás datos que exija la forma oficial en que deberán hacerse las declaraciones.
+X. Los demás datos que exija la forma oficial en que deberán hacerse las declaraciones.
 
 Cuando se trate de división de la cosa común y disolución de la sociedad conyugal, a la declaración se acompañará una copia autorizada de la escritura o del contrato privado en su caso.
 
 Las declaraciones a que se refiere este artículo se harán en las formas oficiales que apruebe la autoridad catastral y se presentarán dentro de un plazo de veinte días hábiles contados:
 
-A partir de la fecha de la autorización preventiva de la escritura publica o de la fecha del contrato privado en su caso;
+a) A partir de la fecha de la autorización preventiva de la escritura publica o de la fecha del contrato privado en su caso;
 
-Cuando se trate de cesión de derechos hereditarios efectuada antes de que se haga la adjudicación de bienes en el juicio sucesorio, a partir de la fecha de la adjudicación;
+b) Cuando se trate de cesión de derechos hereditarios efectuada antes de que se haga la adjudicación de bienes en el juicio sucesorio, a partir de la fecha de la adjudicación;
 
-Tratándose de compraventa con reserva de dominio o cualesquiera otros contratos traslativos de dominio sujetos a condición suspensiva, a partir de la fecha de la autorización preventiva de la escritura pública en que se haga constar el cumplimiento de la condición para que la transmisión se opere; o de la fecha del documento privado en que se expresa dicha circunstancia;
+c) Tratándose de compraventa con reserva de dominio o cualesquiera otros contratos traslativos de dominio sujetos a condición suspensiva, a partir de la fecha de la autorización preventiva de la escritura pública en que se haga constar el cumplimiento de la condición para que la transmisión se opere; o de la fecha del documento privado en que se expresa dicha circunstancia;
 
-Tratándose de la adquisición de la propiedad de bienes inmuebles en virtud de prescripción o de remate judicial o administrativo; el plazo será de sesenta días contados a partir de la fecha en que hubieren quedado firmes las resoluciones respectivas.
+d) Tratándose de la adquisición de la propiedad de bienes inmuebles en virtud de prescripción o de remate judicial o administrativo; el plazo será de sesenta días contados a partir de la fecha en que hubieren quedado firmes las resoluciones respectivas.
 
 ###### Artículo 81.
 
@@ -697,9 +697,9 @@ Cuando se trate de contratos o actos traslativos de dominio, otorgados o celebra
 
 Los plazos que establece el artículo 81 de esta Ley para el pago del impuesto se suspenderán en los siguientes casos:
 
-Por consulta que se formule por escrito al Municipio, cuando exista duda sobre la procedencia del impuesto, y
+I. Por consulta que se formule por escrito al Municipio, cuando exista duda sobre la procedencia del impuesto, y
 
-Cuando por causas imputables a la Tesorería Municipal o su Equivalente el interesado no pueda hacer el pago del Impuesto dentro del plazo establecido.
+II. Cuando por causas imputables a la Tesorería Municipal o su Equivalente el interesado no pueda hacer el pago del Impuesto dentro del plazo establecido.
 
 Los plazos continuarán corriendo a partir de la fecha en que se notifique al interesado la resolución que se hubiera dictado con motivo de la consulta a que se refiere la fracción I de este artículo.
 
@@ -749,23 +749,23 @@ Las cuotas para el pago de estos derechos serán fijadas por la Ley de Ingresos 
 
 Los servicios por los cuales se causarán los derechos que establece este Capítulo, serán los siguientes:
 
-Inhumaciones;
+I. Inhumaciones;
 
-Concesiones para el uso de fosas a perpetuidad;
+II. Concesiones para el uso de fosas a perpetuidad;
 
-Refrendos en los derechos de inhumaciones;
+III. Refrendos en los derechos de inhumaciones;
 
-Exhumaciones;
+IV. Exhumaciones;
 
-Reinhumaciones;
+V. Reinhumaciones;
 
-Depósito de restos en nichos o gavetas a perpetuidad;
+VI. Depósito de restos en nichos o gavetas a perpetuidad;
 
-Construcción, reconstrucción o profundización de fosas;
+VII. Construcción, reconstrucción o profundización de fosas;
 
-Construcción o reparación de monumentos, y
+VIII. Construcción o reparación de monumentos, y
 
-Mantenimiento de pasillos, andenes y en general de los servicios generales de los panteones.
+IX. Mantenimiento de pasillos, andenes y en general de los servicios generales de los panteones.
 
 ###### Artículo 94.
 
@@ -833,11 +833,11 @@ La Tesorería Municipal o su Equivalente harán el cobro de derechos basando su 
 
 Las personas físicas o morales y unidades económicas que dentro de los municipios realicen el fraccionamiento de inmuebles para la venta de lotes al público pagarán los derechos de supervisión y señalamiento de lotes así como el de recepción, de acuerdo con las tarifas, que establezca la Ley de Ingresos correspondiente, en base a la siguiente clasificación:
 
-Fraccionamientos de tipo residenciales de primera y segunda;
+I. Fraccionamientos de tipo residenciales de primera y segunda;
 
-Fraccionamientos de interés social y populares, y
+II. Fraccionamientos de interés social y populares, y
 
-Fraccionamientos de tipo industrial o comercial.
+III. Fraccionamientos de tipo industrial o comercial.
 
 ###### Artículo 109.
 
@@ -853,17 +853,17 @@ Los fraccionadores o urbanizadores tienen las siguientes obligaciones:
 
 *REFORMADA, P.O. 6 DE MARZO DE 2016*
 
-Destinar la superficie en los términos de lo dispuesto en la Ley General de Desarrollo Urbano para el Estado de Durango;
+I. Destinar la superficie en los términos de lo dispuesto en la Ley General de Desarrollo Urbano para el Estado de Durango;
 
-Señalar con toda precisión a la dependencia competente, la superficie afectable del 15% a que se refiere el punto anterior, localizándose ésta gráficamente en los planos respectivos de los cuales se reservará un ejemplar para la autoridad municipal correspondiente;
+II. Señalar con toda precisión a la dependencia competente, la superficie afectable del 15% a que se refiere el punto anterior, localizándose ésta gráficamente en los planos respectivos de los cuales se reservará un ejemplar para la autoridad municipal correspondiente;
 
-Comprobar haber otorgado ante las autoridades competentes las garantías que se le hayan señalado para el cumplimiento de las obligaciones sobre instalaciones de servicio de pavimentación, etcétera;
+III. Comprobar haber otorgado ante las autoridades competentes las garantías que se le hayan señalado para el cumplimiento de las obligaciones sobre instalaciones de servicio de pavimentación, etcétera;
 
-Otorgar las escrituras por títulos legalizados, que amparen las propiedades adquiridas por el Ayuntamiento que corresponda en los términos de las fracciones anteriores.
+IV. Otorgar las escrituras por títulos legalizados, que amparen las propiedades adquiridas por el Ayuntamiento que corresponda en los términos de las fracciones anteriores.
 
-Previa a la aprobación por la autoridad municipal competente de los planos del fraccionamiento, enviar copia de los mismos a la Oficina del Registro Público de la Propiedad para su inscripción, debiendo aparecer en ellos localizados gráficamente y con absoluta precisión, los terrenos destinados a escuelas, parques y jardines públicos, y
+V. Previa a la aprobación por la autoridad municipal competente de los planos del fraccionamiento, enviar copia de los mismos a la Oficina del Registro Público de la Propiedad para su inscripción, debiendo aparecer en ellos localizados gráficamente y con absoluta precisión, los terrenos destinados a escuelas, parques y jardines públicos, y
 
-Acreditar debidamente que cumplió con el pago de los gravámenes estatales correspondientes.
+VI. Acreditar debidamente que cumplió con el pago de los gravámenes estatales correspondientes.
 
 ##### Sección SEXTA · POR COOPERACIÓN PARA OBRAS PÚBLICAS
 
@@ -873,19 +873,19 @@ Acreditar debidamente que cumplió con el pago de los gravámenes estatales corr
 
 Los propietarios o poseedores de predios, en su caso, estarán obligados a pagar los derechos de cooperación que establezca la Ley de Ingresos Municipales correspondiente, por la ejecución de las obras públicas siguientes:
 
-Tubería de distribución de agua potable;
+I. Tubería de distribución de agua potable;
 
-Drenaje Sanitario;
+II. Drenaje Sanitario;
 
-Pavimentación, empedrado o adoquinado y rehabilitación de los mismos;
+III. Pavimentación, empedrado o adoquinado y rehabilitación de los mismos;
 
-Guarniciones;
+IV. Guarniciones;
 
-Banquetas;
+V. Banquetas;
 
-Alumbrado público y su conservación o reposición, y
+VI. Alumbrado público y su conservación o reposición, y
 
-Tomas de agua potable domiciliaria y drenaje sanitario.
+VII. Tomas de agua potable domiciliaria y drenaje sanitario.
 
 *REFORMADO, P.O. 6 DE MARZO DE 2016*
 
@@ -895,25 +895,25 @@ En los casos de la ejecución de las obras a que se refieren las fracciones I, I
 
 Para que se causen los derechos de cooperación a que se refiere el artículo anterior, será necesario que los predios beneficiados se encuentren en las siguientes circunstancias:
 
-Si son exteriores, tener frente a la calle donde se encuentran las obras, o
+I. Si son exteriores, tener frente a la calle donde se encuentran las obras, o
 
-Si son interiores, tener acceso a la calle en que se ejecutan las obras, en virtud de alguna servidumbre de paso.
+II. Si son interiores, tener acceso a la calle en que se ejecutan las obras, en virtud de alguna servidumbre de paso.
 
 ###### Artículo 113.
 
 De conformidad con el artículo 111 están obligados al pago de derecho de cooperación:
 
-Los propietarios de los predios a que se refiere el artículo 112, y
+I. Los propietarios de los predios a que se refiere el artículo 112, y
 
-Los poseedores de dichos predios en los casos siguientes:
+II. Los poseedores de dichos predios en los casos siguientes:
 
-\- Cuando no existe propietario;
+a). - Cuando no existe propietario;
 
-\- Cuando el propietario no está definido;
+b). - Cuando el propietario no está definido;
 
-\- Cuando el predio estuviere sustraído a la posesión del propietario, por causa ajena a su voluntad, y
+c). - Cuando el predio estuviere sustraído a la posesión del propietario, por causa ajena a su voluntad, y
 
-\- Cuando la posesión del predio se derive de contratos o de promesas de venta con reserva de dominio y en general cuando se deriven de contratos que estén en vigor y no se traslade el dominio del predio.
+d). - Cuando la posesión del predio se derive de contratos o de promesas de venta con reserva de dominio y en general cuando se deriven de contratos que estén en vigor y no se traslade el dominio del predio.
 
 ###### Artículo 114.
 
@@ -923,29 +923,29 @@ Cuando se trate de edificios sujetos al régimen de copropiedad, de condominios 
 
 Los derechos de cooperación para obras públicas, se pagarán conforme a la siguiente regla:
 
-Por metro lineal de frente cuando se trate de las siguientes obras:
+I. Por metro lineal de frente cuando se trate de las siguientes obras:
 
-\- Instalación de tubería de distribución de agua potable;
+a). - Instalación de tubería de distribución de agua potable;
 
-\- Instalación de tubería para drenaje sanitario;
+b). - Instalación de tubería para drenaje sanitario;
 
-\- Construcción de guarniciones, y
+c). - Construcción de guarniciones, y
 
-\- Instalación de alumbrado público y de conservación o reposición.
+d). - Instalación de alumbrado público y de conservación o reposición.
 
 Cuando se trate de predios ubicados en esquinas, sólo se cobrará en proporción a los metros lineales del frente mayor tratándose de las obras requeridas en los incisos a) y b).
 
-Por metro cuadrado en función de frente o frentes de los predios beneficiados, cuando se trate de las siguientes obras:
+II. Por metro cuadrado en función de frente o frentes de los predios beneficiados, cuando se trate de las siguientes obras:
 
-\- Pavimentación empedrado o adoquinado o la rehabilitación de los mismos, y
+a). - Pavimentación empedrado o adoquinado o la rehabilitación de los mismos, y
 
-\- Construcción o reconstrucción de banquetas.
+b). - Construcción o reconstrucción de banquetas.
 
-Por unidad cuando se trate de las siguientes obras:
+III. Por unidad cuando se trate de las siguientes obras:
 
-\- Tomas domiciliarias de agua, y
+a). - Tomas domiciliarias de agua, y
 
-\- Tomas de drenaje sanitario.
+b). - Tomas de drenaje sanitario.
 
 ###### Artículo 116.
 
@@ -983,13 +983,13 @@ Son sujetos obligados al pago de éste derecho las personas físicas y morales g
 
 Los generadores de residuos sólidos urbanos o de otro tipo, según sea el caso, para efectos de la aplicación del derecho, serán clasificados de manera general de conformidad con las leyes de la materia, cuando menos en los siguientes tipos:
 
-Microgenerador;
+I. Microgenerador;
 
-Pequeño generador;
+II. Pequeño generador;
 
-Gran generador; y
+III. Gran generador; y
 
-Generador de alto volumen.
+IV. Generador de alto volumen.
 
 ###### Artículo 122.
 
@@ -1003,19 +1003,19 @@ La clasificación y subclasificación de los residuos sólidos urbanos se efectu
 
 La estructura de cuotas y tarifas para el pago del derecho al que alude la presente sección, será establecida en la Ley de Ingresos Municipales respectiva y se determinarán considerando, cuando menos, los siguientes factores inherentes a los residuos:
 
-Volumen y frecuencia de generación;
+I. Volumen y frecuencia de generación;
 
-Características de su composición;
+II. Características de su composición;
 
-Tipo de generador;
+III. Tipo de generador;
 
-Modalidades de manejo;
+IV. Modalidades de manejo;
 
-Transportación o traslado de las fuentes generadoras a los sitios de aprovechamiento, tratamiento o disposición final;
+V. Transportación o traslado de las fuentes generadoras a los sitios de aprovechamiento, tratamiento o disposición final;
 
-Los costos totales de administración y operación del servicio público; y
+VI. Los costos totales de administración y operación del servicio público; y
 
-El nivel socioeconómico y capacidad de pago de los diferentes tipos de usuarios.
+VII. El nivel socioeconómico y capacidad de pago de los diferentes tipos de usuarios.
 
 ###### Artículo 124.
 
@@ -1031,11 +1031,11 @@ Los generadores están obligados a pagar las cuotas y tarifas derivadas por la g
 
 Es objeto de este derecho, las obras y servicios relacionados con la prestación del servicio público de agua potable, drenaje, alcantarillado, tratamiento y disposición de aguas residuales, consistentes en:
 
-Extracción, conducción, potabilización, almacenamiento y distribución de aguas de primer uso;
+I. Extracción, conducción, potabilización, almacenamiento y distribución de aguas de primer uso;
 
-Captación, conducción, tratamiento, alejamiento y descarga de aguas residuales; y
+II. Captación, conducción, tratamiento, alejamiento y descarga de aguas residuales; y
 
-Distribución de aguas residuales o tratadas para su reuso.
+III. Distribución de aguas residuales o tratadas para su reuso.
 
 ###### Artículo 126.
 
@@ -1043,11 +1043,11 @@ Distribución de aguas residuales o tratadas para su reuso.
 
 Son sujetos de éste derecho las personas físicas o morales que conforme a la legislación aplicable, deban:
 
-Recibir el suministro de agua potable de primera aplicación para uso doméstico, comercial, industrial, pecuario, en servicios públicos y otros usos;
+I. Recibir el suministro de agua potable de primera aplicación para uso doméstico, comercial, industrial, pecuario, en servicios públicos y otros usos;
 
-Usar, descargar o verter aguas residuales en la red de drenaje y alcantarillado para su saneamiento; y
+II. Usar, descargar o verter aguas residuales en la red de drenaje y alcantarillado para su saneamiento; y
 
-Recibir el abastecimiento de agua residual o tratada para fines de reuso.
+III. Recibir el abastecimiento de agua residual o tratada para fines de reuso.
 
 La contratación de las obras y servicios complementarios o adicionales al servicio público y la conexión al sistema de agua potable, alcantarillado y saneamiento se realizarán en los términos establecidos en la Ley de Agua para el Estado de Durango y la respectiva Ley de ingresos municipales.
 
@@ -1057,19 +1057,19 @@ La contratación de las obras y servicios complementarios o adicionales al servi
 
 La estructura de cuotas y tarifas para el pago de las obras y servicios necesarios para la prestación del servicio público al que se alude en esta sección, será establecida en la ley de ingresos municipales respectiva y se determinarán de conformidad con las siguientes bases generales:
 
-La autosuficiencia financiera de los organismos operadores;
+I. La autosuficiencia financiera de los organismos operadores;
 
-Los costos totales de administración y operación de los sistemas de agua potable, alcantarillado y saneamiento;
+II. Los costos totales de administración y operación de los sistemas de agua potable, alcantarillado y saneamiento;
 
-El tipo, nivel socioeconómico y capacidad de pago de los diferentes estratos de usuarios;
+III. El tipo, nivel socioeconómico y capacidad de pago de los diferentes estratos de usuarios;
 
-El tipo de uso y rangos de consumo;
+IV. El tipo de uso y rangos de consumo;
 
-Cuotas fijas mínimas por tipos de uso;
+V. Cuotas fijas mínimas por tipos de uso;
 
-Los precios por unidad de obra o servicio; y
+VI. Los precios por unidad de obra o servicio; y
 
-Los criterios y parámetros señalados en la Ley de Agua para el Estado de Durango.
+VII. Los criterios y parámetros señalados en la Ley de Agua para el Estado de Durango.
 
 ###### Artículo 128.
 
@@ -1077,45 +1077,45 @@ Los criterios y parámetros señalados en la Ley de Agua para el Estado de Duran
 
 Las leyes de ingresos municipales incorporarán, cuando menos y en su caso, las cuotas y tarifas para el pago de las siguientes obras y servicios:
 
-Cuotas
+I. Cuotas
 
-Por cooperación;
+a) Por cooperación;
 
-Por instalación de toma domiciliaria, cuando así corresponda;
+b) Por instalación de toma domiciliaria, cuando así corresponda;
 
-Por conexión de servicio de agua;
+c) Por conexión de servicio de agua;
 
-Por conexión al drenaje o alcantarillado y tratamiento de aguas residuales provenientes del uso doméstico;
+d) Por conexión al drenaje o alcantarillado y tratamiento de aguas residuales provenientes del uso doméstico;
 
-Por conexión al drenaje o alcantarillado, y tratamiento de aguas residuales provenientes de actividades productivas, cuando la descarga se realice por debajo de las concentraciones permisibles conforme a las normas oficiales mexicanas en materia ecológica y las condiciones particulares de descarga vigentes, en los términos de la legislación de equilibrio ecológico y protección al ambiente;
+e) Por conexión al drenaje o alcantarillado, y tratamiento de aguas residuales provenientes de actividades productivas, cuando la descarga se realice por debajo de las concentraciones permisibles conforme a las normas oficiales mexicanas en materia ecológica y las condiciones particulares de descarga vigentes, en los términos de la legislación de equilibrio ecológico y protección al ambiente;
 
-Por conexión al drenaje o alcantarillado, y tratamiento de aguas residuales provenientes de actividades productivas, cuando la descarga se realice por arriba de las concentraciones permisibles conforme a las normas oficiales mexicanas en materia ecológica y las condiciones particulares de descargas vigentes, en los términos de la legislación de equilibrio ecológico y protección al ambiente;
+f) Por conexión al drenaje o alcantarillado, y tratamiento de aguas residuales provenientes de actividades productivas, cuando la descarga se realice por arriba de las concentraciones permisibles conforme a las normas oficiales mexicanas en materia ecológica y las condiciones particulares de descargas vigentes, en los términos de la legislación de equilibrio ecológico y protección al ambiente;
 
-Por instalación de medidores; y
+g) Por instalación de medidores; y
 
-Por otros servicios.
+h) Por otros servicios.
 
-Cuotas o tarifas por los servicios públicos:
+II. Cuotas o tarifas por los servicios públicos:
 
-Por uso mínimo;
+a) Por uso mínimo;
 
-Por uso doméstico;
+b) Por uso doméstico;
 
-Por uso comercial;
+c) Por uso comercial;
 
-Por uso industrial;
+d) Por uso industrial;
 
-Por uso en servicios;
+e) Por uso en servicios;
 
-Por otros usos;
+f) Por otros usos;
 
-Por servicios de drenaje o alcantarillado, y tratamientos de aguas residuales provenientes de uso domestico;
+g) Por servicios de drenaje o alcantarillado, y tratamientos de aguas residuales provenientes de uso domestico;
 
-Por servicios de drenaje o alcantarillado, y tratamiento de aguas residuales provenientes de actividades productivas, cuando la descarga se realice por abajo de las concentraciones permisibles conforme a las normas oficiales mexicanas en materia ecológica y las condiciones particulares de descarga vigentes, en los términos de la legislación de equilibrio ecológico y protección al ambiente.
+h) Por servicios de drenaje o alcantarillado, y tratamiento de aguas residuales provenientes de actividades productivas, cuando la descarga se realice por abajo de las concentraciones permisibles conforme a las normas oficiales mexicanas en materia ecológica y las condiciones particulares de descarga vigentes, en los términos de la legislación de equilibrio ecológico y protección al ambiente.
 
-Por servicios de drenaje o alcantarillado, y tratamiento de aguas residuales provenientes de actividades productivas, cuando la descarga se efectúe por arriba de las concentraciones permisibles conforme a las normas oficiales mexicanas en materia ecológica y las condiciones particulares de descargas vigentes, en los términos de la legislación de equilibrio ecológico y protección al ambiente; y
+i) Por servicios de drenaje o alcantarillado, y tratamiento de aguas residuales provenientes de actividades productivas, cuando la descarga se efectúe por arriba de las concentraciones permisibles conforme a las normas oficiales mexicanas en materia ecológica y las condiciones particulares de descargas vigentes, en los términos de la legislación de equilibrio ecológico y protección al ambiente; y
 
-Por otros servicios.
+j) Por otros servicios.
 
 ###### Artículo 129.
 
@@ -1201,11 +1201,11 @@ Los derechos establecidos en el artículo anterior, se causarán sobre las tarif
 
 Quedan exceptuados del pago de los derechos que establece este Capítulo:
 
-A solicitud de oficio, de cualquier autoridad;
+I. A solicitud de oficio, de cualquier autoridad;
 
-Para que surtan efectos en juicios laborales o penales ante el Ministerio Público cuando actúe en el orden penal, y
+II. Para que surtan efectos en juicios laborales o penales ante el Ministerio Público cuando actúe en el orden penal, y
 
-Para destinarlos a tramitaciones en el ramo de la educación.
+III. Para destinarlos a tramitaciones en el ramo de la educación.
 
 ##### Sección DÉCIMO · TERCERA
 
@@ -1247,11 +1247,11 @@ El servicio extraordinario de inspección y vigilancia diurna y nocturna, que se
 
 Por revisión, inspección y servicios que se indican a continuación se cobrarán las cuotas que para tal caso se establezcan en la Ley de Ingresos correspondiente.
 
-Por inspecciones que prevén el Reglamento de Previsión de Seguridad Social;
+I. Por inspecciones que prevén el Reglamento de Previsión de Seguridad Social;
 
-Por servicios que preste el Departamento de Sanidad Municipal y otros, y
+II. Por servicios que preste el Departamento de Sanidad Municipal y otros, y
 
-Los derechos de revisión y servicios que presten las autoridades municipales a través de su Departamento en los diversos ramos de su competencia, se determinarán discrecionalmente por el C. Tesorero Municipal o su Equivalente atendiendo la índole de la prestación.
+III. Los derechos de revisión y servicios que presten las autoridades municipales a través de su Departamento en los diversos ramos de su competencia, se determinarán discrecionalmente por el C. Tesorero Municipal o su Equivalente atendiendo la índole de la prestación.
 
 ##### Sección DÉCIMO · OCTAVA
 
@@ -1351,11 +1351,11 @@ Tendrán carácter de derechos los ingresos que se obtengan en aquellos lugares 
 
 A la persona que infrinja la obligación contenida en el párrafo anterior, se le aplicará la multa que determine la Ley de Ingresos correspondiente, la cual se sujetará a las siguientes reglas:
 
-Si cubre la sanción dentro de los tres días hábiles siguientes a la infracción, se le descontará el 50% de la cantidad a pagar;
+a) Si cubre la sanción dentro de los tres días hábiles siguientes a la infracción, se le descontará el 50% de la cantidad a pagar;
 
-Si cubre la infracción después del tercer día que se menciona en el inciso anterior, pero hasta antes de 30 días transcurridos desde que se cometió la infracción, no tendrá derecho alguno, y
+b) Si cubre la infracción después del tercer día que se menciona en el inciso anterior, pero hasta antes de 30 días transcurridos desde que se cometió la infracción, no tendrá derecho alguno, y
 
-Si paga después de treinta días de haber cometido la infracción, pero antes de cuarenta y cinco, se duplicara la multa; si después de ese período no se hace efectivo tal adeudo; dará inicio el procedimiento de ejecución contra el deudor.
+c) Si paga después de treinta días de haber cometido la infracción, pero antes de cuarenta y cinco, se duplicara la multa; si después de ese período no se hace efectivo tal adeudo; dará inicio el procedimiento de ejecución contra el deudor.
 
 ##### Sección · VIGÉSIMA QUINTA
 
@@ -1415,19 +1415,19 @@ Una vez aplicado el estímulo fiscal de mérito, dichos contribuyentes pagarán 
 
 Son objeto de estas Contribuciones, la mejora o beneficio particular que tengan los bienes inmuebles, por la realización de las obras públicas de urbanización siguientes:
 
-Las de captación de agua;
+I. Las de captación de agua;
 
-Las de instalación de tuberías de distribución de agua;
+II. Las de instalación de tuberías de distribución de agua;
 
-Las de construcción o reconstrucción de alcantarillado, drenaje, desagüe, entubamiento de aguas de ríos, arroyos y canales;
+III. Las de construcción o reconstrucción de alcantarillado, drenaje, desagüe, entubamiento de aguas de ríos, arroyos y canales;
 
-Las de pavimentación de calles y avenidas;
+IV. Las de pavimentación de calles y avenidas;
 
-Las de apertura, ampliación y prolongación de calles y avenidas;
+V. Las de apertura, ampliación y prolongación de calles y avenidas;
 
-Las de construcción y reconstrucción de banquetas; y
+VI. Las de construcción y reconstrucción de banquetas; y
 
-Las de instalación de alumbrado público.
+VII. Las de instalación de alumbrado público.
 
 ###### Artículo 168.
 
@@ -1615,7 +1615,7 @@ C. P. ISMAEL ALFREDO HERNÁNDEZ DERAS.
 
 EL SECRETARIO GENERAL DE GOBIERNO.
 
-RICARDO LÓPEZ PESCADOR.
+LIC. RICARDO LÓPEZ PESCADOR.
 
 N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.
 

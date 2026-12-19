@@ -28,25 +28,25 @@ Son objeto del impuesto:
 
 *REFORMADA, P.O. 2 DE DICIEMBRE DE 2022*
 
-Los ingresos percibidos por la organización de Juegos con apuestas permitidas, independientemente del nombre con el que se les designe, que se realicen en el Estado, pudiendo ser:
+I. Los ingresos percibidos por la organización de Juegos con apuestas permitidas, independientemente del nombre con el que se les designe, que se realicen en el Estado, pudiendo ser:
 
-Aquellos en los que el premio se pueda obtener por el azar o la destreza del participante en el uso de máquinas.
+a) Aquellos en los que el premio se pueda obtener por el azar o la destreza del participante en el uso de máquinas.
 
-Los que en su desarrollo utilicen imágenes visuales electrónicas como números, cartas, símbolos, figuras u otros similares.
+b) Los que en su desarrollo utilicen imágenes visuales electrónicas como números, cartas, símbolos, figuras u otros similares.
 
-Las apuestas remotas de eventos, competencias deportivas o cualquier juego permitido, efectuado en territorio nacional o en el extranjero, transmitidos en tiempo real y de forma simultánea en video o audio, o ambos.
-
-*REFORMADA, P.O. 2 DE DICIEMBRE DE 2022*
-
-La venta total de billetes o boletos para participar en rifas, loterías, sorteos y concursos que se celebren en el Estado;
+c) Las apuestas remotas de eventos, competencias deportivas o cualquier juego permitido, efectuado en territorio nacional o en el extranjero, transmitidos en tiempo real y de forma simultánea en video o audio, o ambos.
 
 *REFORMADA, P.O. 2 DE DICIEMBRE DE 2022*
 
-Los ingresos percibidos por la obtención de premios, derivados de la participación en rifas, loterías, sorteos, juegos con apuestas y concursos de toda clase, cuyos boletos o comprobantes de participación se hayan enajenado en el Estado, independientemente de donde se celebre el evento, y
+II. La venta total de billetes o boletos para participar en rifas, loterías, sorteos y concursos que se celebren en el Estado;
+
+*REFORMADA, P.O. 2 DE DICIEMBRE DE 2022*
+
+III. Los ingresos percibidos por la obtención de premios, derivados de la participación en rifas, loterías, sorteos, juegos con apuestas y concursos de toda clase, cuyos boletos o comprobantes de participación se hayan enajenado en el Estado, independientemente de donde se celebre el evento, y
 
 *ADICIONADA, P.O. 2 DE DICIEMBRE DE 2022*
 
-Las erogaciones que realicen las personas físicas dentro del territorio del Estado, para participar en juegos con apuestas.
+IV. Las erogaciones que realicen las personas físicas dentro del territorio del Estado, para participar en juegos con apuestas.
 
 ##### Sección SEGUNDA · De los Sujetos
 
@@ -54,21 +54,21 @@ Las erogaciones que realicen las personas físicas dentro del territorio del Est
 
 Son sujetos del impuesto:
 
-Los propietarios o quienes exploten los establecimientos domiciliados en el Estado, en que se practiquen los juegos y apuestas en términos de la Ley de la materia;
+I. Los propietarios o quienes exploten los establecimientos domiciliados en el Estado, en que se practiquen los juegos y apuestas en términos de la Ley de la materia;
 
-Las personas físicas o morales que organicen juegos y/o exploten apuestas permitidas;
-
-*REFORMADA, P.O. 2 DE DICIEMBRE DE 2022*
-
-Las personas que organicen rifas, loterías y sorteos que se celebren en el Estado;
+II. Las personas físicas o morales que organicen juegos y/o exploten apuestas permitidas;
 
 *REFORMADA, P.O. 2 DE DICIEMBRE DE 2022*
 
-Las personas que sean beneficiadas por premios de las rifas, loterías, sorteos y concursos, cuyos boletos o comprobantes se enajenen en el Estado, y
+III. Las personas que organicen rifas, loterías y sorteos que se celebren en el Estado;
+
+*REFORMADA, P.O. 2 DE DICIEMBRE DE 2022*
+
+IV. Las personas que sean beneficiadas por premios de las rifas, loterías, sorteos y concursos, cuyos boletos o comprobantes se enajenen en el Estado, y
 
 *ADICIONADA, P.O. 2 DE DICIEMBRE DE 2022*
 
-Las personas físicas que realicen erogaciones para participar en juegos con apuestas que se realicen u organicen dentro del territorio del Estado.
+V. Las personas físicas que realicen erogaciones para participar en juegos con apuestas que se realicen u organicen dentro del territorio del Estado.
 
 El impuesto que resulte conforme a esta fracción, será retenido por las personas que hagan los pagos de los premios, debiendo enterarlo en los términos del presente capítulo
 
@@ -80,13 +80,13 @@ El impuesto que resulte conforme a esta fracción, será retenido por las person
 
 La base del impuesto será como a continuación se establece:
 
-Respecto a los juegos y apuestas permitidas será el importe total de los billetes y demás comprobantes que permitan participar en las apuestas que se cruce;
+I. Respecto a los juegos y apuestas permitidas será el importe total de los billetes y demás comprobantes que permitan participar en las apuestas que se cruce;
 
-Para rifas, loterías y sorteos, la base será el importe total de los boletos vendidos;
+II. Para rifas, loterías y sorteos, la base será el importe total de los boletos vendidos;
 
-Sobre los premios obtenidos la base será el monto total de este, y
+III. Sobre los premios obtenidos la base será el monto total de este, y
 
-Se consideran erogaciones para participar en juegos con apuestas, las cantidades que se entreguen por concepto de acceso y utilización de máquinas o instalaciones relacionadas con los juegos con apuestas, cualquiera que sea el nombre con el que se les designe, así como las cargas y recargas adicionales que se realicen mediante tarjetas, bandas magnéticas, dispositivos electrónicos, fichas, contraseñas, comprobantes o cualquier otro medio, que permitan participar en los juegos con apuestas, ya sea que dichas erogaciones se utilicen en la fecha en que se efectúe el pago o en una posterior.
+IV. Se consideran erogaciones para participar en juegos con apuestas, las cantidades que se entreguen por concepto de acceso y utilización de máquinas o instalaciones relacionadas con los juegos con apuestas, cualquiera que sea el nombre con el que se les designe, así como las cargas y recargas adicionales que se realicen mediante tarjetas, bandas magnéticas, dispositivos electrónicos, fichas, contraseñas, comprobantes o cualquier otro medio, que permitan participar en los juegos con apuestas, ya sea que dichas erogaciones se utilicen en la fecha en que se efectúe el pago o en una posterior.
 
 ###### Artículo 3 Bis.
 
@@ -94,13 +94,13 @@ Se consideran erogaciones para participar en juegos con apuestas, las cantidades
 
 Este impuesto se causará y pagará conforme a las tasas que se señalan a continuación:
 
-Respecto a los juegos y apuestas permitidas se calculará aplicando la tasa del 4%;
+I. Respecto a los juegos y apuestas permitidas se calculará aplicando la tasa del 4%;
 
-Para rifas, loterías y sorteos, la tasa a aplicar será de 8%;
+II. Para rifas, loterías y sorteos, la tasa a aplicar será de 8%;
 
-Sobre los premios obtenidos la tasa a aplicar será del 6%, y
+III. Sobre los premios obtenidos la tasa a aplicar será del 6%, y
 
-Referente a las erogaciones para participar en juegos con apuestas se le aplicará una tasa del 10%.
+IV. Referente a las erogaciones para participar en juegos con apuestas se le aplicará una tasa del 10%.
 
 ##### Sección CUARTA · Del Pago
 
@@ -110,19 +110,19 @@ El pago de los impuestos que establece este Título, se hará en los formatos of
 
 *REFORMADA, P.O. 22 DE MARZO DE 2019*
 
-El impuesto sobre juegos y apuestas permitidas, se calculará mensualmente y se pagará a más tardar el día diez del mes siguiente a aquel en que corresponda el pago;
+I. El impuesto sobre juegos y apuestas permitidas, se calculará mensualmente y se pagará a más tardar el día diez del mes siguiente a aquel en que corresponda el pago;
 
 *REFORMADA, P.O. 2 DE DICIEMBRE DE 2022*
 
-El impuesto sobre la venta total de billetes o boletos para participar en rifas, loterías, sorteos y concursos, en un término no mayor de 15 días a partir de la fecha en que se haya realizado la rifa, lotería, sorteo o concurso de que se trate;
+II. El impuesto sobre la venta total de billetes o boletos para participar en rifas, loterías, sorteos y concursos, en un término no mayor de 15 días a partir de la fecha en que se haya realizado la rifa, lotería, sorteo o concurso de que se trate;
 
 *REFORMADA, P.O. 2 DE DICIEMBRE DE 2022*
 
-El impuesto por la obtención de premios derivados de rifas, loterías, sorteos y concursos, en un término no mayor de 15 días a partir de la fecha en que se haya realizado la rifa, lotería, sorteo o concurso de que se trate, y
+III. El impuesto por la obtención de premios derivados de rifas, loterías, sorteos y concursos, en un término no mayor de 15 días a partir de la fecha en que se haya realizado la rifa, lotería, sorteo o concurso de que se trate, y
 
 *ADICIONADA, P.O. 2 DE DICIEMBRE DE 2022*
 
-Referente al Impuesto a las Erogaciones que se realicen en juegos con apuestas, el operador del establecimiento en el que se realicen los juegos con apuestas, deberá retener el impuesto al momento de recibir el pago o contraprestación correspondiente, debiendo enterarlo ante las oficinas recaudadora (sic) a más tardar el día 10 del mes siguiente a aquel al que corresponda su retención.
+IV. Referente al Impuesto a las Erogaciones que se realicen en juegos con apuestas, el operador del establecimiento en el que se realicen los juegos con apuestas, deberá retener el impuesto al momento de recibir el pago o contraprestación correspondiente, debiendo enterarlo ante las oficinas recaudadora (sic) a más tardar el día 10 del mes siguiente a aquel al que corresponda su retención.
 
 *ADICIONADO, P.O. 2 DE DICIEMBRE DE 2022*
 
@@ -134,9 +134,9 @@ Los operadores de los establecimientos en los que se realicen juegos con apuesta
 
 Las personas que habitualmente organicen o exploten las operaciones objeto de este impuesto tendrán las obligaciones siguientes:
 
-Registrarse en la Secretaría de Administración y Finanzas, dentro de los diez días siguientes al de la iniciación de sus operaciones, haciendo uso de las formas oficialmente aprobadas, anexando la licencia de funcionamiento, y
+I. Registrarse en la Secretaría de Administración y Finanzas, dentro de los diez días siguientes al de la iniciación de sus operaciones, haciendo uso de las formas oficialmente aprobadas, anexando la licencia de funcionamiento, y
 
-Manifestar por escrito a la misma Secretaría, la baja de la explotación o del establecimiento cuando menos con tres días de anticipación al hecho.
+II. Manifestar por escrito a la misma Secretaría, la baja de la explotación o del establecimiento cuando menos con tres días de anticipación al hecho.
 
 ###### Artículo 6.
 
@@ -152,9 +152,9 @@ No quedan comprendidos en las disposiciones precedentes, los juegos que se celeb
 
 Están obligadas al pago de los impuestos cedulares, las personas físicas que en territorio del Estado de Nayarit, obtengan ingresos en efectivo, en bienes, en crédito, en servicios o en cualquier otro tipo, por realizar las siguientes actividades:
 
-Por la prestación de servicios profesionales en el Estado, y
+I. Por la prestación de servicios profesionales en el Estado, y
 
-Por Arrendamiento y/o el otorgamiento, uso vitalicio o temporal y en general el goce de bienes inmuebles, ubicados en el territorio del Estado.
+II. Por Arrendamiento y/o el otorgamiento, uso vitalicio o temporal y en general el goce de bienes inmuebles, ubicados en el territorio del Estado.
 
 *ADICIONADO, P.O. 21 DE DICIEMBRE DE 2013*
 
@@ -170,11 +170,11 @@ Los contribuyentes comprendidos en las fracciones I y II de este artículo que t
 
 Cuando una persona física realice en un año de calendario, erogaciones superiores a los ingresos que hubiere declarado, las autoridades fiscales procederán como sigue:
 
-Comprobarán el monto de las erogaciones y la discrepancia con la declaración del contribuyente y darán a conocer a éste el resultado de dicha comprobación;
+I. Comprobarán el monto de las erogaciones y la discrepancia con la declaración del contribuyente y darán a conocer a éste el resultado de dicha comprobación;
 
-El contribuyente, en un plazo de quince días hábiles, informará por escrito a las autoridades fiscales, las razones que tuviera para inconformarse o el origen de la discrepancia y ofrecerá las pruebas que estimare convenientes, las que acompañará a su escrito o rendirá a más tardar dentro de los veinte días hábiles siguientes. En ningún caso los plazos para presentar el escrito y las pruebas señaladas excederán, en su conjunto, de treinta y cinco días hábiles, y
+II. El contribuyente, en un plazo de quince días hábiles, informará por escrito a las autoridades fiscales, las razones que tuviera para inconformarse o el origen de la discrepancia y ofrecerá las pruebas que estimare convenientes, las que acompañará a su escrito o rendirá a más tardar dentro de los veinte días hábiles siguientes. En ningún caso los plazos para presentar el escrito y las pruebas señaladas excederán, en su conjunto, de treinta y cinco días hábiles, y
 
-Si no se formula inconformidad o no se prueba el origen de la discrepancia, será considerada como ingreso en la sección que corresponda y se formulará la liquidación correspondiente.
+III. Si no se formula inconformidad o no se prueba el origen de la discrepancia, será considerada como ingreso en la sección que corresponda y se formulará la liquidación correspondiente.
 
 Para los efectos de este artículo, se consideran erogaciones, los gastos, las adquisiciones de bienes y los depósitos en inversiones financieras. No se tomarán en consideración los depósitos que el contribuyente efectúe en cuentas que no sean propias, que califiquen como erogaciones en los términos de este artículo, cuando se demuestre que dicho depósito se hizo como pago de adquisición de bienes o de servicios, o como contraprestación para el otorgamiento del uso o goce temporal de bienes o para realizar inversiones financieras, ni los traspasos entre cuentas del contribuyente o a cuentas de su cónyuge, de sus ascendientes o descendientes, en línea recta en primer grado.
 
@@ -230,17 +230,17 @@ Ahora bien, en el caso de que los contribuyentes a que se refiere este artículo
 
 Los contribuyentes, personas físicas sujetos al pago del impuesto establecido en esta Sección, además de las obligaciones establecidas en otros artículos de esta Ley y en las demás disposiciones fiscales, tendrán las siguientes obligaciones:
 
-Solicitar su inscripción en el Registro Estatal de Contribuyentes;
+I. Solicitar su inscripción en el Registro Estatal de Contribuyentes;
 
-Llevar la contabilidad de conformidad con el Código Fiscal de la Federación y del Estado de Nayarit, o bien, llevar un libro de ingresos y egresos y de registro de inversiones y deducciones;
+II. Llevar la contabilidad de conformidad con el Código Fiscal de la Federación y del Estado de Nayarit, o bien, llevar un libro de ingresos y egresos y de registro de inversiones y deducciones;
 
-Expedir y conservar comprobantes que acrediten los ingresos que perciban, mismos que deberán reunir los requisitos establecidos en el Código Fiscal de la Federación y del Estado de Nayarit;
+III. Expedir y conservar comprobantes que acrediten los ingresos que perciban, mismos que deberán reunir los requisitos establecidos en el Código Fiscal de la Federación y del Estado de Nayarit;
 
-Cuando la contraprestación que ampare el comprobante se cobre en una sola exhibición, en él se deberá indicar el importe total de la operación. Si la contraprestación se cobró en parcialidades, en el comprobante se deberá indicar además el importe de la parcialidad que se cubre en ese momento;
+IV. Cuando la contraprestación que ampare el comprobante se cobre en una sola exhibición, en él se deberá indicar el importe total de la operación. Si la contraprestación se cobró en parcialidades, en el comprobante se deberá indicar además el importe de la parcialidad que se cubre en ese momento;
 
-Presentar declaraciones provisionales y anual, y
+V. Presentar declaraciones provisionales y anual, y
 
-Conservar la contabilidad y los comprobantes de los asientos respectivos, así como aquellos necesarios para acreditar que se ha cumplido con las obligaciones fiscales, de conformidad con lo previsto por el Código Fiscal de la Federación y del Estado Nayarit.
+VI. Conservar la contabilidad y los comprobantes de los asientos respectivos, así como aquellos necesarios para acreditar que se ha cumplido con las obligaciones fiscales, de conformidad con lo previsto por el Código Fiscal de la Federación y del Estado Nayarit.
 
 ###### Artículo 15-A.
 
@@ -248,13 +248,13 @@ Conservar la contabilidad y los comprobantes de los asientos respectivos, así c
 
 Las Personas Morales sujetas a la retención de este impuesto, además de las obligaciones establecidas en el artículo 13 párrafo tercero de esta Ley, tendrán las siguientes obligaciones:
 
-Solicitar su inscripción en el Registro Estatal de Contribuyentes;
+I. Solicitar su inscripción en el Registro Estatal de Contribuyentes;
 
-Expedir y conservar las constancias de retención del impuesto cedular de forma mensual a las personas físicas que le presten servicios profesionales, las cuales podrá capturar en la página web oficial de la Secretaría de Administración y Finanzas, para que acrediten los ingresos por los cuales se derivó la retención, debiendo reunir los requisitos establecidos en el Código Fiscal de la Federación y el Código Fiscal del Estado de Nayarit;
+II. Expedir y conservar las constancias de retención del impuesto cedular de forma mensual a las personas físicas que le presten servicios profesionales, las cuales podrá capturar en la página web oficial de la Secretaría de Administración y Finanzas, para que acrediten los ingresos por los cuales se derivó la retención, debiendo reunir los requisitos establecidos en el Código Fiscal de la Federación y el Código Fiscal del Estado de Nayarit;
 
-Conservar los recibos de honorarios que acrediten la prestación del servicio que recibieron y la retención efectivamente realizada, debiendo reunir los requisitos establecidos en el Código Fiscal de la Federación y el particular del Estado de Nayarit, y
+III. Conservar los recibos de honorarios que acrediten la prestación del servicio que recibieron y la retención efectivamente realizada, debiendo reunir los requisitos establecidos en el Código Fiscal de la Federación y el particular del Estado de Nayarit, y
 
-Enterar de forma mensual las retenciones efectuadas como lo establece el artículo 13 párrafo tercero de esta Ley, en los formatos establecidos por la Secretaría de Administración y Finanzas, asimismo tendrán la obligación de presentar declaración en ceros cuando en el mes a declarar no existiera retención alguna.
+IV. Enterar de forma mensual las retenciones efectuadas como lo establece el artículo 13 párrafo tercero de esta Ley, en los formatos establecidos por la Secretaría de Administración y Finanzas, asimismo tendrán la obligación de presentar declaración en ceros cuando en el mes a declarar no existiera retención alguna.
 
 ##### Sección TERCERA · Del impuesto cedular por el goce temporal de bienes inmuebles
 
@@ -314,13 +314,13 @@ La institución fiduciaria presentará ante las oficinas autorizadas a más tard
 
 Los contribuyentes que obtengan ingresos de los señalados en esta Sección, además de efectuar los pagos de este impuesto, tendrán las siguientes obligaciones:
 
-Solicitar su inscripción en el registro estatal de contribuyentes;
+I. Solicitar su inscripción en el registro estatal de contribuyentes;
 
-Llevar contabilidad de conformidad con el Código Fiscal del Estado y de la Federación. No quedan comprendidos en lo dispuesto en esta fracción quienes opten por la deducción del 35% a que se refiere esta Sección;
+II. Llevar contabilidad de conformidad con el Código Fiscal del Estado y de la Federación. No quedan comprendidos en lo dispuesto en esta fracción quienes opten por la deducción del 35% a que se refiere esta Sección;
 
-Expedir comprobantes que reúnan los requisitos fiscales previstos en el Código Fiscal de la Federación y del Estado, por las contraprestaciones recibidas, y
+III. Expedir comprobantes que reúnan los requisitos fiscales previstos en el Código Fiscal de la Federación y del Estado, por las contraprestaciones recibidas, y
 
-Presentar declaraciones en los términos de esta Ley.
+IV. Presentar declaraciones en los términos de esta Ley.
 
 Cuando los ingresos a que se refiere esta Sección sean percibidos a través de operaciones de fideicomiso, será la institución fiduciaria quien lleve los libros, expida los recibos y efectúe los pagos de este impuesto.
 
@@ -330,13 +330,13 @@ Cuando los ingresos a que se refiere esta Sección sean percibidos a través de 
 
 Las Personas Morales sujetas a la retención de este impuesto, además de las obligaciones establecida en el artículo 19 párrafo segundo de esta Ley, tendrán las siguientes obligaciones:
 
-Solicitar su inscripción en el Registro Estatal de Contribuyentes;
+I. Solicitar su inscripción en el Registro Estatal de Contribuyentes;
 
-Expedir y conservar las constancias de retención del impuesto cedular de forma mensual a las personas físicas que le arrenden bienes inmuebles, las cuales podrá capturar en la página web oficial de la Secretaría de Administración y Finanzas, para que acrediten los ingresos por los cuales se derivó la retención, debiendo reunir los requisitos establecidos en el Código Fiscal de la Federación y el Código Fiscal del Estado de Nayarit;
+II. Expedir y conservar las constancias de retención del impuesto cedular de forma mensual a las personas físicas que le arrenden bienes inmuebles, las cuales podrá capturar en la página web oficial de la Secretaría de Administración y Finanzas, para que acrediten los ingresos por los cuales se derivó la retención, debiendo reunir los requisitos establecidos en el Código Fiscal de la Federación y el Código Fiscal del Estado de Nayarit;
 
-Conservar los recibos que acrediten el arrendamiento de bienes inmuebles y la retención efectivamente realizada, debiendo reunir los requisitos establecidos en el Código Fiscal de la Federación y el particular del Estado de Nayarit, y
+III. Conservar los recibos que acrediten el arrendamiento de bienes inmuebles y la retención efectivamente realizada, debiendo reunir los requisitos establecidos en el Código Fiscal de la Federación y el particular del Estado de Nayarit, y
 
-Enterar de forma mensual las retenciones efectuadas como lo establece el artículo 19 segundo párrafo de esta Ley, en los formatos establecidos por la Secretaría de Administración y Finanzas, asimismo tendrán la obligación de presentar declaración en ceros cuando en el mes a declarar no existiera retención alguna.
+IV. Enterar de forma mensual las retenciones efectuadas como lo establece el artículo 19 segundo párrafo de esta Ley, en los formatos establecidos por la Secretaría de Administración y Finanzas, asimismo tendrán la obligación de presentar declaración en ceros cuando en el mes a declarar no existiera retención alguna.
 
 ###### Artículo 23.
 
@@ -388,9 +388,9 @@ Cuando la adquisición sea obtenida por premios en rifas y sorteos, se considera
 
 Para los efectos de este impuesto, la base gravable se determinará conforme a lo siguiente:
 
-Respecto de los vehículos usados cuyo modelo sea del año en curso o del siguiente, se considerará el valor total consignado en la factura inicial de adquisición que hubiese expedido el fabricante, ensamblador o agencia distribuidora autorizada, sin incluir el Impuesto al Valor Agregado, siempre que se encuentre desglosado.
+I. Respecto de los vehículos usados cuyo modelo sea del año en curso o del siguiente, se considerará el valor total consignado en la factura inicial de adquisición que hubiese expedido el fabricante, ensamblador o agencia distribuidora autorizada, sin incluir el Impuesto al Valor Agregado, siempre que se encuentre desglosado.
 
-Tratándose de vehículos usados de uno a diez años de antigüedad, se considerará el valor total del vehículo establecido en la factura inicial de adquisición que hubiese expedido el fabricante, ensamblador o agencia distribuidora autorizada, sin incluir el Impuesto al Valor Agregado, siempre que se encuentre desglosado. El valor del vehículo se multiplicará por el factor correspondiente, de acuerdo al año modelo del vehículo de conformidad con la siguiente tabla:
+II. Tratándose de vehículos usados de uno a diez años de antigüedad, se considerará el valor total del vehículo establecido en la factura inicial de adquisición que hubiese expedido el fabricante, ensamblador o agencia distribuidora autorizada, sin incluir el Impuesto al Valor Agregado, siempre que se encuentre desglosado. El valor del vehículo se multiplicará por el factor correspondiente, de acuerdo al año modelo del vehículo de conformidad con la siguiente tabla:
 
 Años de antigüedad Factor
 
@@ -416,17 +416,17 @@ Años de antigüedad Factor
 
 El resultado se actualizará en los términos del artículo 31 del Código Fiscal del Estado de Nayarit, dividiendo el Índice Nacional de Precios al Consumidor, del mes anterior a aquél en que se realice el pago del impuesto, entre el citado índice correspondiente al mes anterior a la fecha de la factura inicial de adquisición, del vehículo de que se trate.
 
-Los vehículos de 11 a 15 años de antigüedad pagarán una cuota fija equivalente a quince veces el valor diario de la Unidad de Medida y Actualización.
+III. Los vehículos de 11 a 15 años de antigüedad pagarán una cuota fija equivalente a quince veces el valor diario de la Unidad de Medida y Actualización.
 
-Los vehículos a partir de 16 años de antigüedad, pagarán una cuota fija equivalente a siete veces el valor diario de la Unidad de Medida y Actualización.
+IV. Los vehículos a partir de 16 años de antigüedad, pagarán una cuota fija equivalente a siete veces el valor diario de la Unidad de Medida y Actualización.
 
-Tratándose de motocicletas, remolques o semirremolques a partir de 11 años de antigüedad, pagarán una cuota fija equivalente a tres veces el valor diario de la Unidad de Medida y Actualización.
+V. Tratándose de motocicletas, remolques o semirremolques a partir de 11 años de antigüedad, pagarán una cuota fija equivalente a tres veces el valor diario de la Unidad de Medida y Actualización.
 
-Tratándose de vehículos usados de procedencia extranjera de uno a diez años de antigüedad que acrediten su legal estancia en el país con Pedimento de Importación, se considerará el valor en aduana expresado en el mismo.
+VI. Tratándose de vehículos usados de procedencia extranjera de uno a diez años de antigüedad que acrediten su legal estancia en el país con Pedimento de Importación, se considerará el valor en aduana expresado en el mismo.
 
 El valor en aduana antes señalado, se actualizará en los términos del artículo 31 del Código Fiscal del Estado de Nayarit, dividiendo el Índice Nacional de Precios al Consumidor, del mes anterior a aquél en que se realice el pago del impuesto, entre el citado índice correspondiente al mes anterior a la fecha del pedimento de importación, del vehículo de que se trate.
 
-Cuando se trate de vehículos usados de procedencia extranjera de uno a diez años de antigüedad regularizados al amparo de los diversos decretos publicados en el Diario Oficial de la Federación; que no cuenten con factura inicial de adquisición, pagarán una cuota fija equivalente a veinte veces el valor diario de la Unidad de Medida y Actualización.
+VII. Cuando se trate de vehículos usados de procedencia extranjera de uno a diez años de antigüedad regularizados al amparo de los diversos decretos publicados en el Diario Oficial de la Federación; que no cuenten con factura inicial de adquisición, pagarán una cuota fija equivalente a veinte veces el valor diario de la Unidad de Medida y Actualización.
 
 ##### Sección CUARTA · De la Cuota
 
@@ -466,21 +466,21 @@ Las personas físicas o morales dedicadas a la compra y venta de vehículos usad
 
 Los sujetos de este impuesto deberán cumplir con los siguientes requisitos:
 
-Acreditar la Propiedad del Vehículo ante la Recaudación de Rentas correspondiente mediante, el Comprobante Fiscal Digital por Internet (CFDI), emitido por el enajenante del bien;
+I. Acreditar la Propiedad del Vehículo ante la Recaudación de Rentas correspondiente mediante, el Comprobante Fiscal Digital por Internet (CFDI), emitido por el enajenante del bien;
 
-Acreditar con copias simples de las facturas correspondientes, la secuencia de cambios de propietario anteriores, pudiendo ser mediante endosos o refacturas;
+II. Acreditar con copias simples de las facturas correspondientes, la secuencia de cambios de propietario anteriores, pudiendo ser mediante endosos o refacturas;
 
-Tratándose de vehículos de procedencia extranjera, además de lo señalado en las fracciones I y II del presente artículo, deberá acreditar la legal estancia en el país, mediante el pedimento de importación o constancia de regularización correspondiente;
+III. Tratándose de vehículos de procedencia extranjera, además de lo señalado en las fracciones I y II del presente artículo, deberá acreditar la legal estancia en el país, mediante el pedimento de importación o constancia de regularización correspondiente;
 
-Acreditar el pago de las contribuciones en materia de control vehicular hasta por cinco ejercicios fiscales anteriores al actual;
+IV. Acreditar el pago de las contribuciones en materia de control vehicular hasta por cinco ejercicios fiscales anteriores al actual;
 
-Acreditar la verificación física del vehículo, con la constancia emitida por parte del Registro Público Vehicular (REPUVE);
+V. Acreditar la verificación física del vehículo, con la constancia emitida por parte del Registro Público Vehicular (REPUVE);
 
-Identificación oficial del propietario;
+VI. Identificación oficial del propietario;
 
-Constancia de Situación Fiscal del enajenante del vehículo, y
+VII. Constancia de Situación Fiscal del enajenante del vehículo, y
 
-Comprobante de domicilio del propietario.
+VIII. Comprobante de domicilio del propietario.
 
 ###### Artículo 29 Ter.
 
@@ -488,33 +488,33 @@ Comprobante de domicilio del propietario.
 
 Las personas físicas o morales dedicadas a la compra y venta de vehículos usados deberán cumplir con los siguientes requisitos:
 
-Inscribirse en el padrón estatal de contribuyentes dedicados a la compra y venta de vehículos usados;
+I. Inscribirse en el padrón estatal de contribuyentes dedicados a la compra y venta de vehículos usados;
 
-Acreditar con la Constancia de Situación Fiscal, que se dedica a la compra y venta de vehículos usados;
+II. Acreditar con la Constancia de Situación Fiscal, que se dedica a la compra y venta de vehículos usados;
 
-Llevar un registro de los vehículos adquiridos y de los que reciban a comisión o consignación, en el que se anotaran por lo menos los siguientes datos:
+III. Llevar un registro de los vehículos adquiridos y de los que reciban a comisión o consignación, en el que se anotaran por lo menos los siguientes datos:
 
-Nombre y domicilio del enajenante, comitente o consignante;
+a) Nombre y domicilio del enajenante, comitente o consignante;
 
-Figura jurídica del acto por el que recibe cada vehículo, y
+b) Figura jurídica del acto por el que recibe cada vehículo, y
 
-Datos y características del vehículo.
+c) Datos y características del vehículo.
 
-Acreditar la adquisición del vehículo con el Comprobante Fiscal Digital por Internet (CFDI), emitido por el anterior propietario;
+IV. Acreditar la adquisición del vehículo con el Comprobante Fiscal Digital por Internet (CFDI), emitido por el anterior propietario;
 
-Acreditar la Propiedad del Vehículo ante la Recaudación de Rentas correspondiente mediante, el Comprobante Fiscal Digital por Internet (CFDI), que emita a favor del adquirente del vehículo;
+V. Acreditar la Propiedad del Vehículo ante la Recaudación de Rentas correspondiente mediante, el Comprobante Fiscal Digital por Internet (CFDI), que emita a favor del adquirente del vehículo;
 
-Acreditar con copias simples de las facturas correspondientes, la secuencia de cambios de propietario anteriores, pudiendo ser mediante endosos o refacturas;
+VI. Acreditar con copias simples de las facturas correspondientes, la secuencia de cambios de propietario anteriores, pudiendo ser mediante endosos o refacturas;
 
-Tratándose de vehículos de procedencia extranjera, además de lo señalado en las fracciones IV, V y VI del presente artículo, deberá acreditar la legal estancia en el país, mediante el pedimento de importación o constancia de regularización correspondiente;
+VII. Tratándose de vehículos de procedencia extranjera, además de lo señalado en las fracciones IV, V y VI del presente artículo, deberá acreditar la legal estancia en el país, mediante el pedimento de importación o constancia de regularización correspondiente;
 
-Acreditar el pago de las contribuciones en materia de control vehicular hasta por cinco ejercicios fiscales anteriores al actual;
+VIII. Acreditar el pago de las contribuciones en materia de control vehicular hasta por cinco ejercicios fiscales anteriores al actual;
 
-Acreditar la verificación física del vehículo, con la constancia emitida por parte del Registro Público Vehicular (REPUVE);
+IX. Acreditar la verificación física del vehículo, con la constancia emitida por parte del Registro Público Vehicular (REPUVE);
 
-Identificación oficial del adquirente del vehículo, y
+X. Identificación oficial del adquirente del vehículo, y
 
-Comprobante de domicilio del adquirente del vehículo.
+XI. Comprobante de domicilio del adquirente del vehículo.
 
 ##### Sección SÉPTIMA · De las Exenciones
 
@@ -676,11 +676,11 @@ El objeto de este impuesto lo constituyen las erogaciones realizadas por concept
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2021*
 
-Hoteles, moteles, tiempo compartido, multipropiedad, campamentos, hosterías, posadas, mesones, paraderos de casas rodantes, casas de huéspedes, suites, villas, bungalows, cabañas, y
+I. Hoteles, moteles, tiempo compartido, multipropiedad, campamentos, hosterías, posadas, mesones, paraderos de casas rodantes, casas de huéspedes, suites, villas, bungalows, cabañas, y
 
 *REFORMADA, P.O. 22 DE MARZO DE 2019*
 
-Casas o departamentos, amueblados con fines de hospedaje para fines turísticos y otros establecimientos que brinden servicios de hospedaje de naturaleza turística.
+II. Casas o departamentos, amueblados con fines de hospedaje para fines turísticos y otros establecimientos que brinden servicios de hospedaje de naturaleza turística.
 
 *REFORMADO, P.O. 22 DE MARZO DE 2019*
 
@@ -756,11 +756,11 @@ El Impuesto sobre Hospedaje se calculará y liquidará aplicando la tasa del 5% 
 
 Los retenedores calcularán el impuesto aplicando la tasa referida en el artículo 62 de esta Ley, sobre el total de ingresos por la prestación de los servicios de hospedaje obtenidos en el período correspondiente, y deberán pagarlo mediante declaración que se presentará tomando en cuenta lo siguiente:
 
-El impuesto se calculará por ejercicios fiscales, presentando la declaración anual en el primer bimestre del siguiente año. Los pagos provisionales se acreditarán en la declaración anual, y
+I. El impuesto se calculará por ejercicios fiscales, presentando la declaración anual en el primer bimestre del siguiente año. Los pagos provisionales se acreditarán en la declaración anual, y
 
 *REFORMADA, P.O. 2 DE DICIEMBRE DE 2022*
 
-Los retenedores deberán realizar pagos mensuales provisionales a cuenta del impuesto anual a pagar, dentro de los primeros 10 días de calendario del mes siguiente a aquel en que se causó o se retuvo, mediante una declaración que contenga los datos relativos a los pagos objeto de este impuesto realizados en el mes inmediato anterior. La obligación de presentar declaración mensual subsistirá aun cuando no hubiese cantidad a pagar.
+II. Los retenedores deberán realizar pagos mensuales provisionales a cuenta del impuesto anual a pagar, dentro de los primeros 10 días de calendario del mes siguiente a aquel en que se causó o se retuvo, mediante una declaración que contenga los datos relativos a los pagos objeto de este impuesto realizados en el mes inmediato anterior. La obligación de presentar declaración mensual subsistirá aun cuando no hubiese cantidad a pagar.
 
 ###### Artículo 63 Bis.
 
@@ -770,15 +770,15 @@ Las personas físicas, morales, asociación en participación y análogas que en
 
 *ADICIONADA, P.O. 22 DE MARZO DE 2019*
 
-Inscribirse al Registro Estatal de Contribuyentes en su carácter de intermediario, promotor o facilitador a efecto de coadyuvar en el cumplimiento de lo establecido en el Artículo 58 de esta Ley;
+I. Inscribirse al Registro Estatal de Contribuyentes en su carácter de intermediario, promotor o facilitador a efecto de coadyuvar en el cumplimiento de lo establecido en el Artículo 58 de esta Ley;
 
 *ADICIONADA, P.O. 22 DE MARZO DE 2019*
 
-Enterar el impuesto sobre hospedaje que se haya pagado a través de las plataformas tecnológicas en las oficinas autorizadas por la Secretaría de Administración y Finanzas, y
+II. Enterar el impuesto sobre hospedaje que se haya pagado a través de las plataformas tecnológicas en las oficinas autorizadas por la Secretaría de Administración y Finanzas, y
 
 *ADICIONADA, P.O. 22 DE MARZO DE 2019*
 
-Presentar declaraciones de manera agregada hasta en tanto no presente el aviso de baja al registro o de suspensión temporal de actividades.
+III. Presentar declaraciones de manera agregada hasta en tanto no presente el aviso de baja al registro o de suspensión temporal de actividades.
 
 *ADICIONADO, P.O. 22 DE MARZO DE 2019*
 
@@ -794,17 +794,17 @@ Cuando la persona física o moral en su carácter de intermediario, promotor o f
 
 Están exentos del pago de este impuesto los ingresos que se perciban por los servicios de alojamiento y albergue prestados por:
 
-Hospitales
+A) Hospitales
 
-Clínicas
+B) Clínicas
 
-Asilos
+C) Asilos
 
-Conventos
+D) Conventos
 
-Seminarios
+E) Seminarios
 
-Internados
+F) Internados
 
 ##### Sección SÉPTIMA · De la Estimación de las Erogaciones
 
@@ -812,11 +812,11 @@ Internados
 
 La Secretaría de Administración y Finanzas del Estado podrá estimar los ingresos por los cuales se deba pagar el impuesto referido de este Capítulo en los siguientes casos:
 
-Cuando no presenten sus declaraciones, o no lleven los libros y registros contables, y
+I. Cuando no presenten sus declaraciones, o no lleven los libros y registros contables, y
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2021*
 
-Cuando por los informes que se obtengan se ponga de manifiesto que entre la tributación pagada y la que debió enterarse, exista discrepancia.
+II. Cuando por los informes que se obtengan se ponga de manifiesto que entre la tributación pagada y la que debió enterarse, exista discrepancia.
 
 ##### Sección OCTAVA · De las Obligaciones de los Prestadores de Servicios de Hospedaje
 
@@ -828,21 +828,21 @@ Son obligaciones de los prestadores de servicios de hospedaje:
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2021*
 
-Solicitar su inscripción en el Registro Estatal de Contribuyentes ante la oficina recaudadora que corresponda a su domicilio, mediante la forma oficial aprobada para ello por la Secretaría de Administración y Finanzas del Estado, proporcionando la información relacionada con su identidad, su domicilio y aquella que le sea solicitada, dentro de los veinte días hábiles siguientes, al día en que se inicien sus obligaciones de enterar a (sic) los pagos de este impuesto;
+I. Solicitar su inscripción en el Registro Estatal de Contribuyentes ante la oficina recaudadora que corresponda a su domicilio, mediante la forma oficial aprobada para ello por la Secretaría de Administración y Finanzas del Estado, proporcionando la información relacionada con su identidad, su domicilio y aquella que le sea solicitada, dentro de los veinte días hábiles siguientes, al día en que se inicien sus obligaciones de enterar a (sic) los pagos de este impuesto;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2021*
 
-Presentar ante las autoridades fiscales, dentro del plazo que señala la fracción anterior, los avisos del cambio de domicilio, nombre, razón social, suspensión o reanudación de actividades u obligaciones, clausura, fusión, escisión, liquidación o transformación de personas morales, o cualquier otra circunstancia que modifique los datos aportados por el contribuyente contenidos en las formas oficiales de empadronamiento;
+II. Presentar ante las autoridades fiscales, dentro del plazo que señala la fracción anterior, los avisos del cambio de domicilio, nombre, razón social, suspensión o reanudación de actividades u obligaciones, clausura, fusión, escisión, liquidación o transformación de personas morales, o cualquier otra circunstancia que modifique los datos aportados por el contribuyente contenidos en las formas oficiales de empadronamiento;
 
-Presentar cuando así lo soliciten las autoridades fiscales, los avisos, datos, documentos e informes en relación con este impuesto, dentro de los plazos y en los lugares señalados para tal efecto;
-
-*REFORMADA, P.O. 22 DE MARZO DE 2019*
-
-Enterar en las oficinas autorizadas dentro del plazo señalado en este Capítulo el Impuesto sobre Hospedaje;
+III. Presentar cuando así lo soliciten las autoridades fiscales, los avisos, datos, documentos e informes en relación con este impuesto, dentro de los plazos y en los lugares señalados para tal efecto;
 
 *REFORMADA, P.O. 22 DE MARZO DE 2019*
 
-Los prestadores de servicios de hospedaje que se establezcan fuera del domicilio fiscal de la matriz deberán inscribirse al padrón de contribuyentes y presentar sus declaraciones por separado en oficina autorizada por la Secretaría de Administración y Finanzas del Estado, que corresponda a su domicilio fiscal determinado de conformidad con lo dispuesto en el Código Fiscal del Estado.
+IV. Enterar en las oficinas autorizadas dentro del plazo señalado en este Capítulo el Impuesto sobre Hospedaje;
+
+*REFORMADA, P.O. 22 DE MARZO DE 2019*
+
+V. Los prestadores de servicios de hospedaje que se establezcan fuera del domicilio fiscal de la matriz deberán inscribirse al padrón de contribuyentes y presentar sus declaraciones por separado en oficina autorizada por la Secretaría de Administración y Finanzas del Estado, que corresponda a su domicilio fiscal determinado de conformidad con lo dispuesto en el Código Fiscal del Estado.
 
 *REFORMADO, P.O. 8 DE DICIEMBRE DE 2021*
 
@@ -850,15 +850,15 @@ Las personas físicas o morales para efecto de impuestos federales, cuyo domicil
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2021*
 
-Expedir comprobantes por las erogaciones objeto de este impuesto, llevar libros y registros contables de los mismos y conservarlos en los términos previstos en el Código Fiscal del Estado;
+VI. Expedir comprobantes por las erogaciones objeto de este impuesto, llevar libros y registros contables de los mismos y conservarlos en los términos previstos en el Código Fiscal del Estado;
 
 *ADICIONADA, P.O. 8 DE DICIEMBRE DE 2021*
 
-Llevar y conservar los registros contables o administrativos exigidos por la ley, y
+VII. Llevar y conservar los registros contables o administrativos exigidos por la ley, y
 
 *ADICIONADA, P.O. 8 DE DICIEMBRE DE 2021*
 
-Proporcionar a la autoridad fiscal, cuando así lo solicite, la contabilidad, los avisos, declaraciones, datos, documentos e informes relacionados con este impuesto, dentro de los plazos y en los lugares señalados para ese efecto.
+VIII. Proporcionar a la autoridad fiscal, cuando así lo solicite, la contabilidad, los avisos, declaraciones, datos, documentos e informes relacionados con este impuesto, dentro de los plazos y en los lugares señalados para ese efecto.
 
 #### Capítulo II · DEL IMPUESTO A LA VENTA DE BEBIDAS CON CONTENIDO ALCOHÓLICO
 
@@ -960,21 +960,21 @@ Los contribuyentes deberán exhibir los documentos y registros que acrediten dic
 
 Los contribuyentes a que se refiere este capítulo, tienen, además de las obligaciones señaladas en los otros artículos del mismo y en las demás disposiciones fiscales, las siguientes:
 
-Empadronarse para los efectos de este impuesto, ante la Secretaria de Administración y Finanzas, mediante aviso que será presentado en las formas y ante las oficinas de Recaudación de Rentas del Estado dentro de los 15 días siguientes a que inicie operaciones o a que empiece a enajenar las bebidas señaladas en el articulo 67;
+I. Empadronarse para los efectos de este impuesto, ante la Secretaria de Administración y Finanzas, mediante aviso que será presentado en las formas y ante las oficinas de Recaudación de Rentas del Estado dentro de los 15 días siguientes a que inicie operaciones o a que empiece a enajenar las bebidas señaladas en el articulo 67;
 
-Llevar un registro pormenorizado de las ventas que realice respecto de los bienes a que se refiere el artículo 67 de esta ley, por cada establecimiento, local, agencia o sucursal en que se efectúen, identificando los montos de cada una de dichas operaciones y las cantidades que integran la base de impuesto;
-
-*REFORMADA, P.O. 8 DE DICIEMBRE DE 2021*
-
-Presentar las declaraciones relativas al impuesto previsto en el presente capítulo. Si un contribuyente tuviera varios establecimientos en el Estado, presentará una declaración por cada establecimiento, o bien una concentrada por todo el Estado previa autorización;
+II. Llevar un registro pormenorizado de las ventas que realice respecto de los bienes a que se refiere el artículo 67 de esta ley, por cada establecimiento, local, agencia o sucursal en que se efectúen, identificando los montos de cada una de dichas operaciones y las cantidades que integran la base de impuesto;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2021*
 
-Proporcionar la información que en relación con este impuesto se les solicite en las declaraciones respectivas, y
+III. Presentar las declaraciones relativas al impuesto previsto en el presente capítulo. Si un contribuyente tuviera varios establecimientos en el Estado, presentará una declaración por cada establecimiento, o bien una concentrada por todo el Estado previa autorización;
+
+*REFORMADA, P.O. 8 DE DICIEMBRE DE 2021*
+
+IV. Proporcionar la información que en relación con este impuesto se les solicite en las declaraciones respectivas, y
 
 *ADICIONADA, P.O. 8 DE DICIEMBRE DE 2021*
 
-Expedir comprobante por cada una de las operaciones, sin que el impuesto establecido en este Capítulo se traslade en forma expresa y por separado.
+V. Expedir comprobante por cada una de las operaciones, sin que el impuesto establecido en este Capítulo se traslade en forma expresa y por separado.
 
 #### Capítulo III · DE LOS IMPUESTOS ADICIONALES
 
@@ -1096,51 +1096,51 @@ La obligación de presentar declaración subsistirá, aunque no se hayan efectua
 
 Están exentas del pago de este Impuesto:
 
-Las erogaciones que se cubran por concepto de:
+I. Las erogaciones que se cubran por concepto de:
 
 *REFORMADO [N. DE E. REPUBLICADO], P.O. 8 DE DICIEMBRE DE 2021*
 
-Participaciones de los trabajadores en las utilidades de las empresas;
+a) Participaciones de los trabajadores en las utilidades de las empresas;
 
 *REFORMADO [N. DE E. REUBICADO], P.O. 8 DE DICIEMBRE DE 2021*
 
-Gastos de Previsión Social, en los términos de la Ley del Impuesto Sobre la Renta;
+b) Gastos de Previsión Social, en los términos de la Ley del Impuesto Sobre la Renta;
 
 *REFORMADO, P.O. 8 DE DICIEMBRE DE 2021*
 
-Aportaciones de seguridad social, fondos de ahorro para el retiro constituidos de acuerdo a las leyes de la materia, a cargo del patrón;
+c) Aportaciones de seguridad social, fondos de ahorro para el retiro constituidos de acuerdo a las leyes de la materia, a cargo del patrón;
 
 *REFORMADO, P.O. 8 DE DICIEMBRE DE 2021*
 
-Aguinaldos;
+d) Aguinaldos;
 
 *REFORMADO, P.O. 8 DE DICIEMBRE DE 2021*
 
-Indemnizaciones por riesgos o enfermedades profesionales, que se concedan de acuerdo con las leyes o contratos respectivos;
+e) Indemnizaciones por riesgos o enfermedades profesionales, que se concedan de acuerdo con las leyes o contratos respectivos;
 
 *REFORMADO, P.O. 8 DE DICIEMBRE DE 2021*
 
-Pensiones y jubilaciones en los casos de invalidez, vejez, cesantía y muerte;
+f) Pensiones y jubilaciones en los casos de invalidez, vejez, cesantía y muerte;
 
 *REFORMADO [N. DE E. REUBICADO], P.O. 8 DE DICIEMBRE DE 2021*
 
-Pagos por gastos funerarios;
+g) Pagos por gastos funerarios;
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 8 DE DICIEMBRE DE 2021*
 
-Becas educacionales y deportivas para los trabajadores;
+h) Becas educacionales y deportivas para los trabajadores;
 
 *REFORMADO, P.O. 8 DE DICIEMBRE DE 2021*
 
-Indemnización por despido o terminación laboral, y
+i) Indemnización por despido o terminación laboral, y
 
 *REFORMADO, P.O. 8 DE DICIEMBRE DE 2021*
 
-Pagos realizados a personas físicas por la prestación de su trabajo personal independiente por el cual se deba pagar y en su caso retener el Impuesto al Valor Agregado.
+j) Pagos realizados a personas físicas por la prestación de su trabajo personal independiente por el cual se deba pagar y en su caso retener el Impuesto al Valor Agregado.
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2021*
 
-Las erogaciones que efectúen las instituciones públicas o privadas cuyo objeto de creación sea la realización de la asistencia social en cualquiera de sus formas así previstas en la ley estatal de la materia, siempre que se preste de forma regular y gratuita o sujeta a una cuota de recuperación, y sus ingresos provenga (sic) únicamente de donaciones u aportaciones voluntarias.
+II. Las erogaciones que efectúen las instituciones públicas o privadas cuyo objeto de creación sea la realización de la asistencia social en cualquiera de sus formas así previstas en la ley estatal de la materia, siempre que se preste de forma regular y gratuita o sujeta a una cuota de recuperación, y sus ingresos provenga (sic) únicamente de donaciones u aportaciones voluntarias.
 
 ##### Sección SÉPTIMA · De la Estimación de Erogaciones
 
@@ -1150,23 +1150,23 @@ La Secretaría de Administración y Finanzas podrá estimar las erogaciones en l
 
 *REFORMADA, P.O. 22 DE MARZO DE 2019*
 
-Cuando no presenten sus declaraciones o no lleven los libros o registros contables que legalmente estén obligados a llevar;
+I. Cuando no presenten sus declaraciones o no lleven los libros o registros contables que legalmente estén obligados a llevar;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2021*
 
-Cuando de los informes que se obtengan de las declaraciones y datos presentados por el contribuyente ante un tercero o ante cualquier dependencia o entidad gubernamental, exista discrepancia con los datos o importes declarados en materia de este impuesto o bien cuando el contribuyente fue omiso en su pago;
+II. Cuando de los informes que se obtengan de las declaraciones y datos presentados por el contribuyente ante un tercero o ante cualquier dependencia o entidad gubernamental, exista discrepancia con los datos o importes declarados en materia de este impuesto o bien cuando el contribuyente fue omiso en su pago;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2021*
 
-Cuando la información solicitada le sea entregada de manera parcial;
+III. Cuando la información solicitada le sea entregada de manera parcial;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2021*
 
-Cuando el contribuyente no entregue la información solicitada o no atienda el requerimiento, y
+IV. Cuando el contribuyente no entregue la información solicitada o no atienda el requerimiento, y
 
 *ADICIONADA, P.O. 8 DE DICIEMBRE DE 2021*
 
-Cuando no se cuente con registro en el padrón estatal de contribuyentes, no se presenten declaraciones o no se pague oportunamente el importe del Impuesto Sobre Nóminas, o se pague el impuesto de forma incorrecta, respecto de las remuneraciones al trabajo personal subordinado relacionado con el ramo de la construcción de bienes inmuebles, se estimarán las erogaciones de conformidad a los costos de mano de obra por metro cuadrado para la obra privada, así como los factores de mano de obra de los contratos de obra pública que rigen las diversas leyes sobre la materia, acorde con la determinación de salarios mínimos que mediante resolución emite el H. Consejo de Representantes de la Comisión Nacional de Salarios Mínimos la cual fija los salarios mínimos generales y profesionales.
+V. Cuando no se cuente con registro en el padrón estatal de contribuyentes, no se presenten declaraciones o no se pague oportunamente el importe del Impuesto Sobre Nóminas, o se pague el impuesto de forma incorrecta, respecto de las remuneraciones al trabajo personal subordinado relacionado con el ramo de la construcción de bienes inmuebles, se estimarán las erogaciones de conformidad a los costos de mano de obra por metro cuadrado para la obra privada, así como los factores de mano de obra de los contratos de obra pública que rigen las diversas leyes sobre la materia, acorde con la determinación de salarios mínimos que mediante resolución emite el H. Consejo de Representantes de la Comisión Nacional de Salarios Mínimos la cual fija los salarios mínimos generales y profesionales.
 
 ##### Sección OCTAVA · De las Obligaciones de los Contribuyentes de este Impuesto
 
@@ -1174,27 +1174,27 @@ Cuando no se cuente con registro en el padrón estatal de contribuyentes, no se 
 
 Son obligaciones de los contribuyentes de este impuesto:
 
-Presentar su aviso de inscripción ante la recaudación de rentas correspondiente a su domicilio fiscal, dentro del mes siguiente a la fecha en que se realicen os (sic) pagos objeto del impuesto;
+I. Presentar su aviso de inscripción ante la recaudación de rentas correspondiente a su domicilio fiscal, dentro del mes siguiente a la fecha en que se realicen os (sic) pagos objeto del impuesto;
 
-Presentar ante las mismas autoridades, dentro del plazo que señala la fracción anterior, los avisos de cambio de domicilio, nombre, razón social o suspensión de actividades;
+II. Presentar ante las mismas autoridades, dentro del plazo que señala la fracción anterior, los avisos de cambio de domicilio, nombre, razón social o suspensión de actividades;
 
-Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales, en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto;
-
-*REFORMADA, P.O. 8 DE DICIEMBRE DE 2021*
-
-Las sucursales, bodegas, agencias y otras dependencias de la matriz, que se establezcan fuera del domicilio fiscal de ésta, deberán empadronarse por separado; y las que estén ubicadas en la misma localidad, una deberá registrarse, para efectos de pago y las demás para efectos de control;
+III. Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales, en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2021*
 
-Las personas físicas o morales cuyo domicilio fiscal, para efecto de impuestos federales, se encuentre en otra entidad federativa, pero que efectúen pagos en el Estado por remuneraciones al trabajo personal subordinado, tendrán la obligación de registrar como domicilio fiscal estatal, el lugar donde se origine la actividad o contraprestación, además deberán enterar el impuesto correspondiente en la oficina recaudadora de su jurisdicción o institución de crédito autorizada por la Secretaría de Administración y Finanzas;
+IV. Las sucursales, bodegas, agencias y otras dependencias de la matriz, que se establezcan fuera del domicilio fiscal de ésta, deberán empadronarse por separado; y las que estén ubicadas en la misma localidad, una deberá registrarse, para efectos de pago y las demás para efectos de control;
+
+*REFORMADA, P.O. 8 DE DICIEMBRE DE 2021*
+
+V. Las personas físicas o morales cuyo domicilio fiscal, para efecto de impuestos federales, se encuentre en otra entidad federativa, pero que efectúen pagos en el Estado por remuneraciones al trabajo personal subordinado, tendrán la obligación de registrar como domicilio fiscal estatal, el lugar donde se origine la actividad o contraprestación, además deberán enterar el impuesto correspondiente en la oficina recaudadora de su jurisdicción o institución de crédito autorizada por la Secretaría de Administración y Finanzas;
 
 *ADICIONADA, P.O. 8 DE DICIEMBRE DE 2021*
 
-Conservar la documentación comprobatoria del pago de las remuneraciones objeto de este impuesto, y
+VI. Conservar la documentación comprobatoria del pago de las remuneraciones objeto de este impuesto, y
 
 *ADICIONADA, P.O. 8 DE DICIEMBRE DE 2021*
 
-Las personas físicas y jurídico colectivas que reciban las prestaciones del trabajo personal y que no hagan erogaciones objeto de este impuesto, deberán de presentar su aviso de inscripción para efectos de control, exhibiendo copia del contrato de prestación de servicio ante la oficina recaudadora que corresponda a su domicilio y proporcionar los datos que identifiquen a la persona física o jurídica colectiva que haga dichas erogaciones, así como el número total de personas que presten el trabajo.
+VII. Las personas físicas y jurídico colectivas que reciban las prestaciones del trabajo personal y que no hagan erogaciones objeto de este impuesto, deberán de presentar su aviso de inscripción para efectos de control, exhibiendo copia del contrato de prestación de servicio ante la oficina recaudadora que corresponda a su domicilio y proporcionar los datos que identifiquen a la persona física o jurídica colectiva que haga dichas erogaciones, así como el número total de personas que presten el trabajo.
 
 #### Capítulo V · DEL IMPUESTO A LA INDUSTRIA DE EXTRACCIÓN DE MATERIALES PÉTREOS EN TRANSPORTE DE VEHÍCULOS O CAMIONES DE VOLTEO
 
@@ -1282,11 +1282,11 @@ Las personas físicas o morales que tengan su domicilio fiscal en otro Estado, d
 
 Son obligaciones de los contribuyentes de este impuesto las siguientes:
 
-Las personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades a que se refiere este capítulo, deberán registrar como domicilio fiscal estatal, el lugar en donde se realicen los actos o actividades objeto de este impuesto;
+I. Las personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades a que se refiere este capítulo, deberán registrar como domicilio fiscal estatal, el lugar en donde se realicen los actos o actividades objeto de este impuesto;
 
-Inscribirse en el Registro Estatal de Contribuyentes, y
+II. Inscribirse en el Registro Estatal de Contribuyentes, y
 
-Llevar un libro de registros de transportación de Materiales Pétreos, en el que se hará constar diariamente la cantidad en metros cúbicos de material que se transportó.
+III. Llevar un libro de registros de transportación de Materiales Pétreos, en el que se hará constar diariamente la cantidad en metros cúbicos de material que se transportó.
 
 ###### Artículo 91 Octies.
 
@@ -1346,21 +1346,21 @@ Los propietarios de los vehículos deberán pagar los derechos correspondientes 
 
 *REFORMADO, P.O. 26 DE DICIEMBRE DE 2025*
 
-Dotación de Placas de Circulación por alta al padrón de vehículos nuevos o usados, por cambio de propietario o Reemplacamiento por canje total de placas de circulación.
+a) Dotación de Placas de Circulación por alta al padrón de vehículos nuevos o usados, por cambio de propietario o Reemplacamiento por canje total de placas de circulación.
 
-Expedición de Tarjeta de Circulación
+b) Expedición de Tarjeta de Circulación
 
-Verificación Vehicular
+c) Verificación Vehicular
 
-Cambio de Numero de Motor y/o color
+d) Cambio de Numero de Motor y/o color
 
-Baja de vehículos con registro estatal o foráneo
+e) Baja de vehículos con registro estatal o foráneo
 
 *REFORMADO, P.O. 26 DE DICIEMBRE DE 2025*
 
-Verificación de Documentos de vehículos de procedencia extranjera, con los cuales se pretenda acreditar su legal estancia en el país.
+f) Verificación de Documentos de vehículos de procedencia extranjera, con los cuales se pretenda acreditar su legal estancia en el país.
 
-Verificación de adeudos pendientes de vehículos procedentes de otros Estados, nacionales o extranjeros
+g) Verificación de adeudos pendientes de vehículos procedentes de otros Estados, nacionales o extranjeros
 
 *ADICIONADO, P.O. 12 DE NOVIEMBRE DE 2016*
 
@@ -1394,21 +1394,21 @@ Es objeto de la presente contribución, las mejoras por obras de infraestructura
 
 Son sujetos obligados a pagar esta contribución los propietarios o poseedores cuyos inmuebles se encuentran ubicados con frente a la obra o dentro de la zona beneficiada, donde se ejecuten las siguientes obras de infraestructura:
 
-Banquetas y guarniciones;
+I. Banquetas y guarniciones;
 
-Pavimento;
+II. Pavimento;
 
-Atarjeas;
+III. Atarjeas;
 
-Instalación de redes de distribución de agua potable;
+IV. Instalación de redes de distribución de agua potable;
 
-Alumbrado público;
+V. Alumbrado público;
 
-Instalación de drenaje;
+VI. Instalación de drenaje;
 
-Apertura de nuevas vías públicas, y
+VII. Apertura de nuevas vías públicas, y
 
-Jardines u obras en general.
+VIII. Jardines u obras en general.
 
 ###### Artículo 98.
 
@@ -1418,13 +1418,13 @@ El monto total de la contribución no podrá exceder del costo de la obra de que
 
 El costo por derrama de una obra pública lo constituye el importe de los siguientes conceptos:
 
-Estudios, proyectos y gastos generales;
+I. Estudios, proyectos y gastos generales;
 
-Indemnizaciones;
+II. Indemnizaciones;
 
-Materiales y mano de obra, y
+III. Materiales y mano de obra, y
 
-Intereses y gastos financieros.
+IV. Intereses y gastos financieros.
 
 ###### Artículo 100.
 
@@ -1438,11 +1438,11 @@ Operará la compensación cuando un inmueble parcialmente afectado por expropiac
 
 Las obras de infraestructura pública afectas a esta contribución se llevarán a cabo conforme a las siguientes etapas:
 
-Aprobación de la obra y su costo;
+I. Aprobación de la obra y su costo;
 
-Determinación de la base para el cobro de la contribución y la cuota correspondiente, y
+II. Determinación de la base para el cobro de la contribución y la cuota correspondiente, y
 
-Construcción de la obra y su cobranza.
+III. Construcción de la obra y su cobranza.
 
 ###### Artículo 103.
 
@@ -1454,11 +1454,11 @@ En dicha asamblea se presentarán los estudios y proyectos de la obra, así como
 
 La convocatoria a que se refiere el artículo anterior, se publicará en el Periódico Oficial Órgano del Gobierno del Estado, en uno de los periódicos locales de mayor circulación y en los estrados de las dependencias públicas locales, debiendo contener los siguientes datos:
 
-Naturaleza de la Obra;
+I. Naturaleza de la Obra;
 
-Costo de la obra, y
+II. Costo de la obra, y
 
-Relación de las calles o perímetro en que la obra se vaya a ejecutar.
+III. Relación de las calles o perímetro en que la obra se vaya a ejecutar.
 
 ###### Artículo 105.
 
@@ -1478,33 +1478,33 @@ Las decisiones tomadas en las reuniones serán válidas cuando sean aprobadas po
 
 Las cuotas aprobadas en la reunión a que se refiere el artículo 102 deberán publicarse en el Periódico Oficial Órgano del Gobierno del Estado, indicando además, los siguientes datos:
 
-Naturaleza de la obra, y
+I. Naturaleza de la obra, y
 
-Deducciones, tales como:
+II. Deducciones, tales como:
 
-\- Aportaciones de los Gobiernos Federal, Estatal y Municipal, y
+a). - Aportaciones de los Gobiernos Federal, Estatal y Municipal, y
 
-\- Costo neto.
+b). - Costo neto.
 
 ###### Artículo 109.
 
 La notificación de la liquidación correspondiente deberá contener:
 
-Nombre del Propietario o Poseedor;
+I. Nombre del Propietario o Poseedor;
 
-Número de cuenta predial;
+II. Número de cuenta predial;
 
-Ubicación del Inmueble;
+III. Ubicación del Inmueble;
 
-La superficie afecta a la contribución;
+IV. La superficie afecta a la contribución;
 
-El monto total de la derrama;
+V. El monto total de la derrama;
 
-La cuota de imposición según el sistema que se haya determinado, ya sea por metro cuadrado, de frente, superficie, o cualquier otra unidad;
+VI. La cuota de imposición según el sistema que se haya determinado, ya sea por metro cuadrado, de frente, superficie, o cualquier otra unidad;
 
-El importe líquido de la contribución, y
+VII. El importe líquido de la contribución, y
 
-Forma de pago.
+VIII. Forma de pago.
 
 ###### Artículo 110.
 
@@ -1546,11 +1546,11 @@ Tratándose de conjuntos urbanos habitacionales en el Estado, para la determinac
 
 Estas contribuciones para Obras de Impacto Vial, deberán pagarse en cualquiera de las formas de pago establecidas por la Secretaría de Administración y Finanzas, debiendo enterarlas mediante declaración en la forma oficial aprobada, en cualquiera de los siguientes supuestos:
 
-En el caso de obra nueva, dentro de los 10 días hábiles posteriores a la expedición de la primera licencia o permiso de construcción que se emita con relación a la obra objeto del dictamen de incorporación e impacto vial. Cuando con motivo de la construcción se expidan diferentes licencias, la que se tomará en cuenta para el cómputo del plazo señalado en el párrafo anterior, será la que se expida en su modalidad de obra nueva;
+I. En el caso de obra nueva, dentro de los 10 días hábiles posteriores a la expedición de la primera licencia o permiso de construcción que se emita con relación a la obra objeto del dictamen de incorporación e impacto vial. Cuando con motivo de la construcción se expidan diferentes licencias, la que se tomará en cuenta para el cómputo del plazo señalado en el párrafo anterior, será la que se expida en su modalidad de obra nueva;
 
-Para el caso de ampliación o modificación, deberá de pagarse dentro de los 10 días hábiles posteriores a la expedición de la licencia que las autorice, según sea el caso, y se vincule al dictamen de incorporación e impacto vial, y
+II. Para el caso de ampliación o modificación, deberá de pagarse dentro de los 10 días hábiles posteriores a la expedición de la licencia que las autorice, según sea el caso, y se vincule al dictamen de incorporación e impacto vial, y
 
-En los casos en que no se requiera licencia de construcción, el pago de las contribuciones deberá realizarse dentro de los 10 días hábiles posteriores a aquel en que surta efectos la notificación del dictamen de incorporación e impacto vial.
+III. En los casos en que no se requiera licencia de construcción, el pago de las contribuciones deberá realizarse dentro de los 10 días hábiles posteriores a aquel en que surta efectos la notificación del dictamen de incorporación e impacto vial.
 
 En el caso de que la construcción, ampliación o modificación se haya iniciado en fecha anterior a la emisión del dictamen, con independencia de las sanciones aplicables, el pago de la contribución deberá realizarse dentro de los 10 días hábiles posteriores a aquel en que surta efectos la notificación del dictamen de incorporación e impacto vial.
 
@@ -1562,15 +1562,15 @@ El pago de estas contribuciones podrá realizarse a plazos, ya sea diferido o en
 
 Para el control y vigilancia de las contribuciones para Obras de Impacto Vial se deberá constituir un comité para dar seguimiento a la aplicación de las aportaciones, el cual estará integrado por:
 
-Un representante de la Secretaría de Desarrollo Sustentable;
+I. Un representante de la Secretaría de Desarrollo Sustentable;
 
-Un representante de la Secretaría de Movilidad;
+II. Un representante de la Secretaría de Movilidad;
 
-Un representante de la Secretaría de Administración y Finanzas;
+III. Un representante de la Secretaría de Administración y Finanzas;
 
-Un representante de la Secretaría de Infraestructura, y
+IV. Un representante de la Secretaría de Infraestructura, y
 
-Dos representantes de los Municipios de la entidad.
+V. Dos representantes de los Municipios de la entidad.
 
 ###### Artículo 111 Octies.
 
@@ -1578,11 +1578,11 @@ Dos representantes de los Municipios de la entidad.
 
 El Comité será presidido por el representante de la Secretaría de Desarrollo Sustentable y tendrá, entre otras funciones, las siguientes:
 
-Dar seguimiento al ingreso que se obtenga por estas contribuciones;
+I. Dar seguimiento al ingreso que se obtenga por estas contribuciones;
 
-Vigilar el comportamiento de estas contribuciones de impacto vial y sus repercusiones y resultados, y
+II. Vigilar el comportamiento de estas contribuciones de impacto vial y sus repercusiones y resultados, y
 
-Vigilar que el ingreso que se obtenga por estas contribuciones se destine a la realización de obras para infraestructura vial en el territorio del o los municipios en que se hubieren causado.
+III. Vigilar que el ingreso que se obtenga por estas contribuciones se destine a la realización de obras para infraestructura vial en el territorio del o los municipios en que se hubieren causado.
 
 ###### Artículo 111 Nonies.
 
@@ -1590,19 +1590,19 @@ Vigilar que el ingreso que se obtenga por estas contribuciones se destine a la r
 
 No se pagarán las contribuciones para obras de impacto vial por:
 
-Los conjuntos urbanos habitacionales de tipo social progresivo;
+I. Los conjuntos urbanos habitacionales de tipo social progresivo;
 
-Las construcciones, ampliaciones y naves al interior de conjuntos urbanos y parques industriales debidamente autorizados;
+II. Las construcciones, ampliaciones y naves al interior de conjuntos urbanos y parques industriales debidamente autorizados;
 
-Las subdivisiones y fusiones de predios sin construcción ni aprovechamiento de uso;
+III. Las subdivisiones y fusiones de predios sin construcción ni aprovechamiento de uso;
 
-Los orfanatorios, asilos de ancianos e indigentes y albergues;
+IV. Los orfanatorios, asilos de ancianos e indigentes y albergues;
 
-Los inmuebles para captación y distribución de agua, diques, presas, represas, canales, arroyos, ríos, tratamiento, conducción y distribución de agua, operación de plantas potabilizadoras, plantas de tratamiento de aguas negras, lagunas de oxidación, de control y de regulación, zonas de transferencia de basura y rellenos sanitarios, así como estaciones y subestaciones eléctricas;
+V. Los inmuebles para captación y distribución de agua, diques, presas, represas, canales, arroyos, ríos, tratamiento, conducción y distribución de agua, operación de plantas potabilizadoras, plantas de tratamiento de aguas negras, lagunas de oxidación, de control y de regulación, zonas de transferencia de basura y rellenos sanitarios, así como estaciones y subestaciones eléctricas;
 
-Los inmuebles destinados a actividades agrícolas, ganaderas, silvícolas o piscícolas, y
+VI. Los inmuebles destinados a actividades agrícolas, ganaderas, silvícolas o piscícolas, y
 
-Los estacionamientos, terminales de autobuses urbanos y foráneos, torres o sitios celulares denominados radio bases.
+VII. Los estacionamientos, terminales de autobuses urbanos y foráneos, torres o sitios celulares denominados radio bases.
 
 ###### Artículo 111 Decies.
 
@@ -1630,27 +1630,27 @@ Los productos que perciba el Estado se regularán por los contratos o convenios 
 
 Quedan comprendidas dentro de esta clasificación los ingresos que Obtenga el Estado por concepto de:
 
-Recargos;
+A) Recargos;
 
-Multas;
+B) Multas;
 
-Fianzas y Depósitos;
+C) Fianzas y Depósitos;
 
-Donaciones;
+D) Donaciones;
 
-Aprovechamientos diversos;
-
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2013*
-
-Gastos de Ejecución;
+E) Aprovechamientos diversos;
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2013*
 
-Indemnización por cheques recibidos de particulares y devueltos por las instituciones bancarias, y
+F) Gastos de Ejecución;
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 2013*
+
+G) Indemnización por cheques recibidos de particulares y devueltos por las instituciones bancarias, y
 
 *ADICIONADO, P.O. 21 DE DICIEMBRE DE 2013*
 
-Actualizaciones.
+H) Actualizaciones.
 
 ###### Artículo 115.
 

@@ -36,57 +36,57 @@ El transporte vehicular de personas y bienes está sujeto a regímenes de autori
 
 Para efectos de la presente Ley se entenderá por:
 
-Carril Confinado: El destinado para uso de los Vehículos de Transporte Masivo que opera en el Sistema Integral de Transporte;
+I. Carril Confinado: El destinado para uso de los Vehículos de Transporte Masivo que opera en el Sistema Integral de Transporte;
 
-Centro de Control: El elemento principal del Sistema de Despacho, desde donde se centralizarán todas las comunicaciones y se procesarán y almacenarán todos los datos recibidos para el control del Sistema de Despacho y del Sistema de Recaudo;
+II. Centro de Control: El elemento principal del Sistema de Despacho, desde donde se centralizarán todas las comunicaciones y se procesarán y almacenarán todos los datos recibidos para el control del Sistema de Despacho y del Sistema de Recaudo;
 
-Concesión: La autorización para prestar el servicio público de transporte. Cuando la autorización sea temporal no mayor de treinta días se denominará permiso;
+III. Concesión: La autorización para prestar el servicio público de transporte. Cuando la autorización sea temporal no mayor de treinta días se denominará permiso;
 
-Corredor: En su conjunto a la o las Rutas Troncales, a las Rutas Alimentadoras y, en su caso, a las Rutas Complementarias;
+IV. Corredor: En su conjunto a la o las Rutas Troncales, a las Rutas Alimentadoras y, en su caso, a las Rutas Complementarias;
 
-Estaciones: El lugar exclusivo para realizar obligatoriamente el ascenso y descenso de pasajeros de los Vehículos de Transporte Masivo sobre el Corredor;
+V. Estaciones: El lugar exclusivo para realizar obligatoriamente el ascenso y descenso de pasajeros de los Vehículos de Transporte Masivo sobre el Corredor;
 
-Infraestructura: Las instalaciones necesarias para la correcta prestación del Servicio Público de Transporte Masivo de Pasajeros, de manera enunciativa, más no limitativa: Estaciones ubicadas a lo largo del Corredor con Terminales en su origen y destino con paradas predeterminadas para el ascenso y descenso de pasajeros, Paraderos y/o Patios y Talleres;
+VI. Infraestructura: Las instalaciones necesarias para la correcta prestación del Servicio Público de Transporte Masivo de Pasajeros, de manera enunciativa, más no limitativa: Estaciones ubicadas a lo largo del Corredor con Terminales en su origen y destino con paradas predeterminadas para el ascenso y descenso de pasajeros, Paraderos y/o Patios y Talleres;
 
 *REFORMADA, P.O. 28 DE AGOSTO DE 2018*
 
-Organismos: Los organismos públicos descentralizados que se constituyan para administrar y regular técnicamente la operación del Transporte Masivo;
+VII. Organismos: Los organismos públicos descentralizados que se constituyan para administrar y regular técnicamente la operación del Transporte Masivo;
 
-Paraderos: El lugar exclusivo para realizar obligatoriamente el ascenso y descenso de pasajeros de los Vehículos de Transporte Masivo sobre las Rutas Alimentadoras;
-
-*ADICIONADA, P.O. 13 DE SEPTIEMBRE DE 2024*
-
-Persona titular del Poder Ejecutivo: La Gobernadora o Gobernador Constitucional del estado de Guerrero;
-
-Ruta Alimentadora: La que moviliza pasajeros de las áreas periféricas y/o de baja densidad de y hacia los Paraderos, Terminales y Estaciones de la Ruta Troncal;
-
-Ruta Complementaria: El Servicio de Transporte Público que se requiera integrar a un Corredor con la finalidad de darle viabilidad operativa;
-
-Ruta Troncal: El Servicio Público de Transporte Masivo que es prestado en una vialidad con carriles específicos, preferentes o confinados total o parcialmente para el transporte público masivo;
+VIII. Paraderos: El lugar exclusivo para realizar obligatoriamente el ascenso y descenso de pasajeros de los Vehículos de Transporte Masivo sobre las Rutas Alimentadoras;
 
 *ADICIONADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-Secretaría General de Gobierno: Órgano encargado de conducir por delegación de la persona titular del Poder Ejecutivo, la política interna del estado de Guerrero, con atribuciones y competencia en materia de transporte.
+IX. Persona titular del Poder Ejecutivo: La Gobernadora o Gobernador Constitucional del estado de Guerrero;
 
-Servicio Público de Transporte: El servicio de transporte que se presta de manera regular y uniforme a un tercero, mediante el pago de tarifas autorizadas y mediante concesión o permiso. El servicio público de transporte puede ser de pasajeros, de bienes o mixto;
+X. Ruta Alimentadora: La que moviliza pasajeros de las áreas periféricas y/o de baja densidad de y hacia los Paraderos, Terminales y Estaciones de la Ruta Troncal;
 
-Servicio Público de Transporte Masivo de Pasajeros: El servicio de transporte que se presta como un Sistema Integral de Transporte en Vías Públicas específicas, preferentes o confinadas, con Vehículos de Transporte Masivo y con tecnologías para su control, operación y cobro de tarifas, así como en su caso, en las Rutas Alimentadoras y Complementarias que permitan su adecuada operación;
+XI. Ruta Complementaria: El Servicio de Transporte Público que se requiera integrar a un Corredor con la finalidad de darle viabilidad operativa;
 
-Servicio de Transporte Privado o Particular: El servicio de transporte que se presta para satisfacer necesidades del permisionario conexas a su actividad y sin estipendio por concepto de pasaje o flete. Para efectuar este tipo de transporte se requiere de permiso;
+XII. Ruta Troncal: El Servicio Público de Transporte Masivo que es prestado en una vialidad con carriles específicos, preferentes o confinados total o parcialmente para el transporte público masivo;
 
-Sistema de Despacho: El sistema que controla las frecuencias de paso y/o operación regulada de manera exclusiva en una vialidad con carriles preferentes o total o parcialmente confinados para el Servicio de Transporte Público Masivo;
+*ADICIONADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-Sistema de Recaudo: El conjunto de bienes tangibles e intangibles incluyendo los mecanismos, procesos y procedimientos que permiten la identificación, captura, almacenamiento, comunicación, procesamiento y generación de informes de operación relativos al Servicio Público de Transporte Masivo; así como distribuir y vender la Tarjeta Multimodal, y recolectar el dinero por la tarifa que los usuarios pagan;
+XIII. Secretaría General de Gobierno: Órgano encargado de conducir por delegación de la persona titular del Poder Ejecutivo, la política interna del estado de Guerrero, con atribuciones y competencia en materia de transporte.
 
-Terminales: Las estaciones ubicadas en el origen y destino de Corredor, cada uno de los Corredores que forman parte del Sistema Integral de Transporte Público Masivo;
+XIV. Servicio Público de Transporte: El servicio de transporte que se presta de manera regular y uniforme a un tercero, mediante el pago de tarifas autorizadas y mediante concesión o permiso. El servicio público de transporte puede ser de pasajeros, de bienes o mixto;
 
-Sistema Integral de Transporte Masivo: Comprende en su conjunto a todos y cada uno de los Corredores en donde se preste esta modalidad de servicio;
+XV. Servicio Público de Transporte Masivo de Pasajeros: El servicio de transporte que se presta como un Sistema Integral de Transporte en Vías Públicas específicas, preferentes o confinadas, con Vehículos de Transporte Masivo y con tecnologías para su control, operación y cobro de tarifas, así como en su caso, en las Rutas Alimentadoras y Complementarias que permitan su adecuada operación;
 
-Vehículo: Todo mueble que mediante mecanismos de combustión interna, tracción animal o humana se destine a transitar por las vías públicas;
+XVI. Servicio de Transporte Privado o Particular: El servicio de transporte que se presta para satisfacer necesidades del permisionario conexas a su actividad y sin estipendio por concepto de pasaje o flete. Para efectuar este tipo de transporte se requiere de permiso;
 
-Vehículos de Transporte Masivo: El vehículo automotor por medio de cual se presta el servicio público de transporte masivo ya sea en la Ruta Troncal, las Rutas Alimentadoras o en las Rutas Complementarias; y
+XVII. Sistema de Despacho: El sistema que controla las frecuencias de paso y/o operación regulada de manera exclusiva en una vialidad con carriles preferentes o total o parcialmente confinados para el Servicio de Transporte Público Masivo;
 
-Vías Públicas: Las carreteras y caminos vecinales, calles, avenidas y toda área del dominio público y de uso común, destinados al tránsito de vehículos, que se encuentren dentro de los límites del Estado y que no sean de jurisdicción federal según la Ley de Vías Generales de Comunicación.
+XVIII. Sistema de Recaudo: El conjunto de bienes tangibles e intangibles incluyendo los mecanismos, procesos y procedimientos que permiten la identificación, captura, almacenamiento, comunicación, procesamiento y generación de informes de operación relativos al Servicio Público de Transporte Masivo; así como distribuir y vender la Tarjeta Multimodal, y recolectar el dinero por la tarifa que los usuarios pagan;
+
+XIX. Terminales: Las estaciones ubicadas en el origen y destino de Corredor, cada uno de los Corredores que forman parte del Sistema Integral de Transporte Público Masivo;
+
+XX. Sistema Integral de Transporte Masivo: Comprende en su conjunto a todos y cada uno de los Corredores en donde se preste esta modalidad de servicio;
+
+XXI. Vehículo: Todo mueble que mediante mecanismos de combustión interna, tracción animal o humana se destine a transitar por las vías públicas;
+
+XXII. Vehículos de Transporte Masivo: El vehículo automotor por medio de cual se presta el servicio público de transporte masivo ya sea en la Ruta Troncal, las Rutas Alimentadoras o en las Rutas Complementarias; y
+
+XXIII. Vías Públicas: Las carreteras y caminos vecinales, calles, avenidas y toda área del dominio público y de uso común, destinados al tránsito de vehículos, que se encuentren dentro de los límites del Estado y que no sean de jurisdicción federal según la Ley de Vías Generales de Comunicación.
 
 ###### Artículo 4o.
 
@@ -124,33 +124,33 @@ Son autoridades en materia de transporte y vialidad:
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-La persona titular del Poder Ejecutivo;
+I. La persona titular del Poder Ejecutivo;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-La persona titular de la Secretaría General de Gobierno;
+II. La persona titular de la Secretaría General de Gobierno;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-La persona titular de la Secretaría de Finanzas y Administración;
+III. La persona titular de la Secretaría de Finanzas y Administración;
 
-El Consejo Técnico de Transporte y Vialidad;
-
-*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
-
-La persona titular de la Dirección General de la Comisión Técnica de Transporte y Vialidad;
+IV. El Consejo Técnico de Transporte y Vialidad;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-Las delegadas o delegados Regionales;
+V. La persona titular de la Dirección General de la Comisión Técnica de Transporte y Vialidad;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-Las inspectoras o inspectores de Transporte y Vialidad; y
+VI. Las delegadas o delegados Regionales;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-La persona titular de la Dirección General de Tránsito, Caminos, Puertos y Aeropuertos del Estado.
+VII. Las inspectoras o inspectores de Transporte y Vialidad; y
+
+*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
+
+VIII. La persona titular de la Dirección General de Tránsito, Caminos, Puertos y Aeropuertos del Estado.
 
 ###### Artículo 9o.
 
@@ -162,15 +162,15 @@ Corresponde a las autoridades señaladas en el artículo anterior la aplicación
 
 Son atribuciones de la persona titular del Poder Ejecutivo:
 
-Expedir y actualizar los Reglamentos de la presente Ley;
+I. Expedir y actualizar los Reglamentos de la presente Ley;
 
-Establecer políticas de transporte acordes con los principios y objetivos en materia de movilidad, desarrollo urbano y ordenamiento territorial que se emitan en el ámbito estatal;
+II. Establecer políticas de transporte acordes con los principios y objetivos en materia de movilidad, desarrollo urbano y ordenamiento territorial que se emitan en el ámbito estatal;
 
-Aplicar las medidas necesarias para el cumplimiento de esta Ley y sus Reglamentos;
+III. Aplicar las medidas necesarias para el cumplimiento de esta Ley y sus Reglamentos;
 
-Intervenir el servicio público de transporte de acuerdo a lo que prevén los artículos 84 y 85 de esta Ley; y
+IV. Intervenir el servicio público de transporte de acuerdo a lo que prevén los artículos 84 y 85 de esta Ley; y
 
-Las demás que le conceda la presente Ley y sus Reglamentos.
+V. Las demás que le conceda la presente Ley y sus Reglamentos.
 
 ###### Artículo 9 BIS 1.
 
@@ -178,31 +178,31 @@ Las demás que le conceda la presente Ley y sus Reglamentos.
 
 Son atribuciones de la persona titular de la Secretaría General de Gobierno:
 
-Cumplir y hacer cumplir la presente Ley y sus Reglamentos;
+I. Cumplir y hacer cumplir la presente Ley y sus Reglamentos;
 
-Otorgar, revocar o modificar las concesiones y permisos necesarios para la explotación de carreteras y vialidades de jurisdicción estatal, así como ejercer en su caso, el derecho de reversión;
+II. Otorgar, revocar o modificar las concesiones y permisos necesarios para la explotación de carreteras y vialidades de jurisdicción estatal, así como ejercer en su caso, el derecho de reversión;
 
-Regular la concesión y explotación del servicio público de transporte en las vialidades de jurisdicción estatal;
+III. Regular la concesión y explotación del servicio público de transporte en las vialidades de jurisdicción estatal;
 
-Reestructurar y autorizar, previo estudio, las tarifas del servicio público de transporte y servicios auxiliares, sujetos a permiso o concesión del gobierno del estado, conjuntamente con la Secretaría de Finanzas y Administración;
+IV. Reestructurar y autorizar, previo estudio, las tarifas del servicio público de transporte y servicios auxiliares, sujetos a permiso o concesión del gobierno del estado, conjuntamente con la Secretaría de Finanzas y Administración;
 
-Autorizar, previo estudio, los itinerarios, recorridos y horarios del servicio público de transporte y servicios auxiliares;
+V. Autorizar, previo estudio, los itinerarios, recorridos y horarios del servicio público de transporte y servicios auxiliares;
 
-Actuar como autoridad en materia de transporte y cuidar el interés estatal de la misma;
+VI. Actuar como autoridad en materia de transporte y cuidar el interés estatal de la misma;
 
-Realizar las acciones necesarias requeridas para el cumplimiento de la presente Ley y sus Reglamentos e imponer las sanciones que correspondan;
+VII. Realizar las acciones necesarias requeridas para el cumplimiento de la presente Ley y sus Reglamentos e imponer las sanciones que correspondan;
 
-Realizar las tareas de ingeniería de transporte y de señalización de la vialidad en el Estado;
+VIII. Realizar las tareas de ingeniería de transporte y de señalización de la vialidad en el Estado;
 
-Celebrar para el debido cumplimiento de esta Ley y sus Reglamentos, convenios de coordinación y colaboración con dependencias y entidades de las administraciones federal, estatales y municipales, así como con instituciones educativas y del sector público, privado y social;
+IX. Celebrar para el debido cumplimiento de esta Ley y sus Reglamentos, convenios de coordinación y colaboración con dependencias y entidades de las administraciones federal, estatales y municipales, así como con instituciones educativas y del sector público, privado y social;
 
-Crear, operar, administrar, registrar, controlar, verificar y supervisar el Registro Estatal del Transporte;
+X. Crear, operar, administrar, registrar, controlar, verificar y supervisar el Registro Estatal del Transporte;
 
-Crear, operar, administrar, registrar, controlar, verificar y supervisar el Sistema de Control, Asignación y Vigilancia de los Servicios Auxiliares;
+XI. Crear, operar, administrar, registrar, controlar, verificar y supervisar el Sistema de Control, Asignación y Vigilancia de los Servicios Auxiliares;
 
-Coordinar y delegar a la Comisión Técnica de Transporte y Vialidad en cuanto a las facultades que le confiere la presente Ley; y
+XII. Coordinar y delegar a la Comisión Técnica de Transporte y Vialidad en cuanto a las facultades que le confiere la presente Ley; y
 
-Las demás que le otorgue la presente Ley, sus Reglamentos y demás disposiciones administrativas.
+XIII. Las demás que le otorgue la presente Ley, sus Reglamentos y demás disposiciones administrativas.
 
 ###### Artículo 10.
 
@@ -214,53 +214,53 @@ La Comisión Técnica de Transporte y Vialidad es un órgano administrativo desc
 
 La Comisión Técnica de Transporte y Vialidad tendrá las siguientes facultades:
 
-Ejercer las facultades que en materia de transporte y vialidad confiere la Ley al Gobierno del Estado;
+I. Ejercer las facultades que en materia de transporte y vialidad confiere la Ley al Gobierno del Estado;
 
-Establecer las normas técnicas y demás disposiciones que rijan la organización, funcionamiento y prestación del servicio público de transporte, y vigilar su cumplimiento;
+II. Establecer las normas técnicas y demás disposiciones que rijan la organización, funcionamiento y prestación del servicio público de transporte, y vigilar su cumplimiento;
 
-(DEROGADA, P.O. 13 DE SEPTIEMBRE DE 2024)
+III. (DEROGADA, P.O. 13 DE SEPTIEMBRE DE 2024)
 
-Realizar visitas periódicas de inspección, auditoría técnica, vigilancia y supervisión tendientes a asegurar la prestación eficiente, oportuna y social del servicio público;
+IV. Realizar visitas periódicas de inspección, auditoría técnica, vigilancia y supervisión tendientes a asegurar la prestación eficiente, oportuna y social del servicio público;
 
-(DEROGADA, P.O. 13 DE SEPTIEMBRE DE 2024)
+V. (DEROGADA, P.O. 13 DE SEPTIEMBRE DE 2024)
 
-Intervenir, en su esfera de competencia, en el uso de las facultades que las leyes confíen al Gobierno del Estado en materia de vialidad para la mejor prestación del servicio público de transporte;
+VI. Intervenir, en su esfera de competencia, en el uso de las facultades que las leyes confíen al Gobierno del Estado en materia de vialidad para la mejor prestación del servicio público de transporte;
 
-Propiciar la formación de empresas del sector social en materia de transporte, preferentemente de trabajadores del volante;
+VII. Propiciar la formación de empresas del sector social en materia de transporte, preferentemente de trabajadores del volante;
 
-Regular la vialidad de jurisdicción estatal;
-
-*REFORMADA, P.O. 26 DE NOVIEMBRE DE 2013*
-
-Celebrar convenios con los Ayuntamientos u Organismos para delegarles o desconcentrarles facultades;
-
-Establecer Comités Consultivos de Transporte y Vialidad de carácter regional o municipal en los casos en que sea conveniente;
+VIII. Regular la vialidad de jurisdicción estatal;
 
 *REFORMADA, P.O. 26 DE NOVIEMBRE DE 2013*
 
-Imponer las sanciones que la presente Ley y sus disposiciones reglamentarias prevengan,
+IX. Celebrar convenios con los Ayuntamientos u Organismos para delegarles o desconcentrarles facultades;
 
-(DEROGADA, P.O. 13 DE SEPTIEMBRE DE 2024)
+X. Establecer Comités Consultivos de Transporte y Vialidad de carácter regional o municipal en los casos en que sea conveniente;
 
-*ADICIONADA, P.O. 26 DE NOVIEMBRE DE 2013*
+*REFORMADA, P.O. 26 DE NOVIEMBRE DE 2013*
 
-Vigilar los Corredores del Sistema Integral de Transporte Masivo de Pasajeros.
+XI. Imponer las sanciones que la presente Ley y sus disposiciones reglamentarias prevengan,
 
-*ADICIONADA, P.O. 26 DE NOVIEMBRE DE 2013*
-
-Proyectar y diseñar las Rutas Troncales y las Rutas Alimentadoras y Complementarias para cada uno de los Corredores del Sistema Integral de Transporte Masivo de Pasajeros;
+XII. (DEROGADA, P.O. 13 DE SEPTIEMBRE DE 2024)
 
 *ADICIONADA, P.O. 26 DE NOVIEMBRE DE 2013*
 
-Autorizar y coordinar los Sistemas de Recaudo para cada Corredor del Sistema Integral de Transporte Masivo de Pasajeros;
+XIII. Vigilar los Corredores del Sistema Integral de Transporte Masivo de Pasajeros.
 
 *ADICIONADA, P.O. 26 DE NOVIEMBRE DE 2013*
 
-Coadyuvar con los concesionarios y contratistas en la facilitación de trámites ante autoridades federales, estatales y municipales, respecto de afectaciones, autorizaciones y permisos, relacionados con el Sistema Integral de Transporte Público Masivo de Pasajeros; y
+XIV. Proyectar y diseñar las Rutas Troncales y las Rutas Alimentadoras y Complementarias para cada uno de los Corredores del Sistema Integral de Transporte Masivo de Pasajeros;
 
 *ADICIONADA, P.O. 26 DE NOVIEMBRE DE 2013*
 
-Las demás que sean necesarias para el cumplimiento de su objeto.
+XV. Autorizar y coordinar los Sistemas de Recaudo para cada Corredor del Sistema Integral de Transporte Masivo de Pasajeros;
+
+*ADICIONADA, P.O. 26 DE NOVIEMBRE DE 2013*
+
+XVI. Coadyuvar con los concesionarios y contratistas en la facilitación de trámites ante autoridades federales, estatales y municipales, respecto de afectaciones, autorizaciones y permisos, relacionados con el Sistema Integral de Transporte Público Masivo de Pasajeros; y
+
+*ADICIONADA, P.O. 26 DE NOVIEMBRE DE 2013*
+
+XVII. Las demás que sean necesarias para el cumplimiento de su objeto.
 
 ###### Artículo 12.
 
@@ -270,31 +270,31 @@ La Comisión Técnica de Transporte y Vialidad contará con un órgano de gobier
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-La Secretaría General de Gobierno, quien fungirá como presidenta o presidente;
+I. La Secretaría General de Gobierno, quien fungirá como presidenta o presidente;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-La Secretaría de Finanzas y Administración;
+II. La Secretaría de Finanzas y Administración;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-La Secretaría de Desarrollo Urbano, Obras Públicas y Ordenamiento Territorial;
+III. La Secretaría de Desarrollo Urbano, Obras Públicas y Ordenamiento Territorial;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-La Secretaría de Bienestar;
+IV. La Secretaría de Bienestar;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-La Secretaría de Fomento y Desarrollo Económico; y
+V. La Secretaría de Fomento y Desarrollo Económico; y
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-La Secretaría de Agricultura, Ganadería, Pesca y Desarrollo Rural, y
+VI. La Secretaría de Agricultura, Ganadería, Pesca y Desarrollo Rural, y
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-La presidencia del Consejo Estatal Consultivo de Transporte y Vialidad, quien tendrá derecho a voz y voto, y una vocalía del Consejo Consultivo, con derecho a voz, esta última deberá asignarse dependiendo los temas a tratar por el Consejo Técnico y que sean competencia de la Región Económica que representa.
+VII. La presidencia del Consejo Estatal Consultivo de Transporte y Vialidad, quien tendrá derecho a voz y voto, y una vocalía del Consejo Consultivo, con derecho a voz, esta última deberá asignarse dependiendo los temas a tratar por el Consejo Técnico y que sean competencia de la Región Económica que representa.
 
 *REFORMADO, P.O. 13 DE SEPTIEMBRE DE 2024*
 
@@ -308,27 +308,27 @@ El Consejo Técnico de la Comisión Técnica de Transporte y Vialidad tiene las 
 
 *REFORMADA, P.O. 26 DE NOVIEMBRE DE 2013*
 
-Conocer y aprobar los Planes de Trabajo y el Presupuesto de Egresos de la Comisión;
+I. Conocer y aprobar los Planes de Trabajo y el Presupuesto de Egresos de la Comisión;
 
-Conocer y aprobar los programas de la Comisión;
+II. Conocer y aprobar los programas de la Comisión;
 
-Conocer y aprobar las propuestas de normas técnicas, el otorgamiento, concesiones, permisos y autorizaciones y la fijación y revisión de las tarifas;
+III. Conocer y aprobar las propuestas de normas técnicas, el otorgamiento, concesiones, permisos y autorizaciones y la fijación y revisión de las tarifas;
 
-Conocer y aprobar la formación de oficinas regionales, la delegación o desconcentración de facultades a los ayuntamientos y la estructura orgánica de la Dirección;
+IV. Conocer y aprobar la formación de oficinas regionales, la delegación o desconcentración de facultades a los ayuntamientos y la estructura orgánica de la Dirección;
 
-Conocer y aprobar el establecimiento de Comités Consultivos de Transporte y Vialidad de carácter regional o municipal;
+V. Conocer y aprobar el establecimiento de Comités Consultivos de Transporte y Vialidad de carácter regional o municipal;
 
 *REFORMADA, P.O. 26 DE NOVIEMBRE DE 2013*
 
-Designar y remover a los servidores públicos de la Comisión Técnica de Transporte y Vialidad;
+VI. Designar y remover a los servidores públicos de la Comisión Técnica de Transporte y Vialidad;
 
 *REFORMADA, P.O. 28 DE AGOSTO DE 2018*
 
-Otorgar al Director General de la Comisión Técnica de Transporte y Vialidad facultades generales para la defensa de dicho órgano, en todo tipo de juicios, así como, para delegar poderes generales y especiales a servidores públicos subalternos o a terceras personas y llevar a cabo la substanciación de los procedimientos administrativos para suspender, revocar o desaparecer las concesiones del servicio público de transporte y los permisos; y
+VII. Otorgar al Director General de la Comisión Técnica de Transporte y Vialidad facultades generales para la defensa de dicho órgano, en todo tipo de juicios, así como, para delegar poderes generales y especiales a servidores públicos subalternos o a terceras personas y llevar a cabo la substanciación de los procedimientos administrativos para suspender, revocar o desaparecer las concesiones del servicio público de transporte y los permisos; y
 
 *REFORMADA, P.O. 26 DE NOVIEMBRE DE 2013*
 
-Las demás que sean necesarias para el ejercicio de las facultades de la Comisión Técnica de Transporte y Vialidad.
+VIII. Las demás que sean necesarias para el ejercicio de las facultades de la Comisión Técnica de Transporte y Vialidad.
 
 ###### Artículo 14.
 
@@ -360,23 +360,23 @@ El Consejo Técnico, con el auxilio de la persona titular de la Dirección Gener
 
 El Consejo Técnico y la persona titular de la Dirección General de la Comisión Técnica de Transporte y Vialidad, en uso de sus facultades y sin perjuicio de las disposiciones de Ley, se sujetarán a los siguientes criterios:
 
-Se orientará a la ciudadanía sobre la pertinencia de la fijación y revisión de las tarifas del servicio público de transporte;
+I. Se orientará a la ciudadanía sobre la pertinencia de la fijación y revisión de las tarifas del servicio público de transporte;
 
 *REFORMADA, P.O. 28 DE AGOSTO DE 2018*
 
-No se otorgarán concesiones ni permisos para el servicio público a servidores públicos federales, estatales y municipales, ni de elección popular; tampoco se otorgarán a sus cónyuges, ni a parientes de servidores públicos superiores hasta el cuarto grado por afinidad o consanguinidad;
+II. No se otorgarán concesiones ni permisos para el servicio público a servidores públicos federales, estatales y municipales, ni de elección popular; tampoco se otorgarán a sus cónyuges, ni a parientes de servidores públicos superiores hasta el cuarto grado por afinidad o consanguinidad;
 
-Se cuidará que en la fijación y revisión de las tarifas se armonicen los criterios de interés público y social y el de derecho a utilidades razonables;
-
-*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
-
-Se vigilará el estado físico del equipo vehicular y de las instalaciones de las empresas prestadoras del servicio, se evitarán alzas inmoderadas de las tarifas por elevación de costos y se exhortará a las personas concesionarias y permisionarias a promover en sus unidades de servicio público los valores sociales;
-
-En igualdad de condiciones, se dará preferencia a trabajadores guerrerenses del transporte y núcleos agrarios o comisarías municipales, organizaciones representativas de los trabajadores del transporte, personas morales del sector social, y a quien cuente con mejor equipo e infraestructura y experiencia para la eficiente prestación del servicio, y
+III. Se cuidará que en la fijación y revisión de las tarifas se armonicen los criterios de interés público y social y el de derecho a utilidades razonables;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-Se procurará que las Secretarías de Bienestar y de Finanzas y Administración oriente (sic) la aplicación de los ingresos fiscales que de acuerdo con las leyes debe generar el transporte hacia la mejora de la prestación de ese servicio público y de la vialidad.
+IV. Se vigilará el estado físico del equipo vehicular y de las instalaciones de las empresas prestadoras del servicio, se evitarán alzas inmoderadas de las tarifas por elevación de costos y se exhortará a las personas concesionarias y permisionarias a promover en sus unidades de servicio público los valores sociales;
+
+V. En igualdad de condiciones, se dará preferencia a trabajadores guerrerenses del transporte y núcleos agrarios o comisarías municipales, organizaciones representativas de los trabajadores del transporte, personas morales del sector social, y a quien cuente con mejor equipo e infraestructura y experiencia para la eficiente prestación del servicio, y
+
+*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
+
+VI. Se procurará que las Secretarías de Bienestar y de Finanzas y Administración oriente (sic) la aplicación de los ingresos fiscales que de acuerdo con las leyes debe generar el transporte hacia la mejora de la prestación de ese servicio público y de la vialidad.
 
 ###### Artículo 18.
 
@@ -392,19 +392,19 @@ El Consejo Técnico, celebrará sesiones ordinarias bimensuales, pudiendo su pre
 
 El Consejo Estatal Consultivo de Transporte y Vialidad será el órgano de consulta de la Comisión Técnica de Transporte y Vialidad; se integrará por las personas representantes de las organizaciones de concesionarios y permisionarios que estén legalmente registradas en el Estado, bajo la siguiente estructura:
 
-Una presidenta o presidente;
+I. Una presidenta o presidente;
 
-Una vicepresidenta o vicepresidente;
+II. Una vicepresidenta o vicepresidente;
 
-Una secretaria o secretario;
+III. Una secretaria o secretario;
 
-Una vocalía por cada una de las regiones económicas del Estado;
+IV. Una vocalía por cada una de las regiones económicas del Estado;
 
-Una vocalía por cada municipio que cuente con más de 100 mil habitantes;
+V. Una vocalía por cada municipio que cuente con más de 100 mil habitantes;
 
-Una persona representante de la Comisión de Transporte del Congreso del Estado, y
+VI. Una persona representante de la Comisión de Transporte del Congreso del Estado, y
 
-Una persona representante de la Universidad Autónoma de Guerrero, quien actuará con voz, pero sin voto.
+VII. Una persona representante de la Universidad Autónoma de Guerrero, quien actuará con voz, pero sin voto.
 
 El Consejo sesionará válidamente con el 51% de sus integrantes, de manera ordinaria cada tres meses, pudiendo reunirse de manera extraordinaria las veces que sean necesarias previa convocatoria de las personas titulares de la Presidencia y Secretaría.
 
@@ -414,25 +414,25 @@ El Consejo sesionará válidamente con el 51% de sus integrantes, de manera ordi
 
 El Consejo Estatal Consultivo de Transporte y Vialidad, tendrá las siguientes atribuciones:
 
-Discutir, analizar y opinar sobre las alternativas de solución a la problemática en materia de transporte y la movilidad, a fin de conciliar y armonizar las opiniones, expectativas e intereses de los sectores público, social y privado involucrados;
+I. Discutir, analizar y opinar sobre las alternativas de solución a la problemática en materia de transporte y la movilidad, a fin de conciliar y armonizar las opiniones, expectativas e intereses de los sectores público, social y privado involucrados;
 
-Proponer al Consejo Técnico de la Comisión Técnica de Transporte y Vialidad, la realización de acciones de mejora regulatoria y aseguramiento de la calidad de los servicios;
+II. Proponer al Consejo Técnico de la Comisión Técnica de Transporte y Vialidad, la realización de acciones de mejora regulatoria y aseguramiento de la calidad de los servicios;
 
-Colaborar con la Secretaría de Desarrollo Urbano, Obras Publicas y Ordenamiento Territorial del Ejecutivo estatal en la elaboración y diseño de los planes, estrategias, programas y estudios en materia de transporte y movilidad;
+III. Colaborar con la Secretaría de Desarrollo Urbano, Obras Publicas y Ordenamiento Territorial del Ejecutivo estatal en la elaboración y diseño de los planes, estrategias, programas y estudios en materia de transporte y movilidad;
 
-Emitir opinión sobre la factibilidad del servicio de transporte urbano de pasajeros en las unidades urbanas, municipios, regiones del Estado;
+IV. Emitir opinión sobre la factibilidad del servicio de transporte urbano de pasajeros en las unidades urbanas, municipios, regiones del Estado;
 
-Con el sustento de estudios técnicos y financieros presentar opinión al Consejo Técnico de la Comisión Técnica de Transporte y Vialidad, para la revisión de las tarifas del servicio público de pasajeros;
+V. Con el sustento de estudios técnicos y financieros presentar opinión al Consejo Técnico de la Comisión Técnica de Transporte y Vialidad, para la revisión de las tarifas del servicio público de pasajeros;
 
-Opinar y proponer mecanismos de solución a la problemática del transporte en el Estado, desde la planeación y diseño de políticas, programas, proyectos y acciones;
+VI. Opinar y proponer mecanismos de solución a la problemática del transporte en el Estado, desde la planeación y diseño de políticas, programas, proyectos y acciones;
 
-Emitir opinión de los estudios de ingeniería, desarrollo y evaluación de proyectos en materia de transporte y movilidad, sus temas afines y correlativos;
+VII. Emitir opinión de los estudios de ingeniería, desarrollo y evaluación de proyectos en materia de transporte y movilidad, sus temas afines y correlativos;
 
-Proporcionar a los municipios que así se lo soliciten, asesoría y opinión técnica en materia de transporte y movilidad;
+VIII. Proporcionar a los municipios que así se lo soliciten, asesoría y opinión técnica en materia de transporte y movilidad;
 
-Emitir opinión sobre el procedimiento de otorgamiento, modificación, revocación y cancelación de concesiones y permisos, y
+IX. Emitir opinión sobre el procedimiento de otorgamiento, modificación, revocación y cancelación de concesiones y permisos, y
 
-Elaborar y aprobar su Reglamento Interior y sus demás instrumentos normativos.
+X. Elaborar y aprobar su Reglamento Interior y sus demás instrumentos normativos.
 
 ###### Artículo 21.
 
@@ -476,17 +476,17 @@ Toda persona que solicite licencia para conducir vehículos deberá acreditar su
 
 Las licencias para conducir vehículos se expedirán a personas mayores de 18 años, pero podrán revocarse en los siguientes casos:
 
-Por sentencia judicial firme;
+I. Por sentencia judicial firme;
 
-Por infringir las leyes, reglamentos y normas de tránsito más de tres veces en un año;
+II. Por infringir las leyes, reglamentos y normas de tránsito más de tres veces en un año;
 
-Por conducir bajo el efecto de bebidas embriagantes, estupefacientes, enervantes o tóxicos en general;
+III. Por conducir bajo el efecto de bebidas embriagantes, estupefacientes, enervantes o tóxicos en general;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-Por imposibilidad física o mental superveniente cuando la conducción del vehículo ponga en riesgo a la persona titular de la licencia o a terceros, y
+IV. Por imposibilidad física o mental superveniente cuando la conducción del vehículo ponga en riesgo a la persona titular de la licencia o a terceros, y
 
-Por las demás causas que para cada servicio se prevengan en las disposiciones reglamentarias de esta Ley.
+V. Por las demás causas que para cada servicio se prevengan en las disposiciones reglamentarias de esta Ley.
 
 ###### Artículo 26.
 
@@ -526,27 +526,27 @@ Las licencias de conducir homologadas en el Estado deberán ser validadas por la
 
 Por su fuerza propulsora los vehículos se clasifican como sigue:
 
-De Combustión interna: automóviles, camiones, motocicletas, motonetas y similares;
+I. De Combustión interna: automóviles, camiones, motocicletas, motonetas y similares;
 
-De tracción: calandrias, carretelas, carretas y análogas, y
+II. De tracción: calandrias, carretelas, carretas y análogas, y
 
-De fuerza humana: bicicletas, carros de mano y similares.
+III. De fuerza humana: bicicletas, carros de mano y similares.
 
 ###### Artículo 30.
 
 Por el servicio que prestan, los vehículos se clasifican como sigue:
 
-De uso privado o particulares;
+I. De uso privado o particulares;
 
-De servicio público;
+II. De servicio público;
 
-De servicio oficial;
+III. De servicio oficial;
 
-De servicio social;
+IV. De servicio social;
 
-De equipo extraordinario movible, y
+V. De equipo extraordinario movible, y
 
-De uso o tránsito eventual.
+VI. De uso o tránsito eventual.
 
 ###### Artículo 31.
 
@@ -614,59 +614,59 @@ Tratándose de nuevos tipos, clases o modalidades de transporte público, el Reg
 
 El servicio público de transporte se clasifica en:
 
-De personas, de bienes, mixto de ruta y mixto doméstico;
+I. De personas, de bienes, mixto de ruta y mixto doméstico;
 
-Urbano, semiurbano, foráneo y rural;
-
-*REFORMADA, P.O. 26 DE NOVIEMBRE DE 2013*
-
-De transporte especial;
+II. Urbano, semiurbano, foráneo y rural;
 
 *REFORMADA, P.O. 26 DE NOVIEMBRE DE 2013*
 
-De servicio turístico urbano; y
+III. De transporte especial;
+
+*REFORMADA, P.O. 26 DE NOVIEMBRE DE 2013*
+
+IV. De servicio turístico urbano; y
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-Servicio masivo de pasajeros; y
+V. Servicio masivo de pasajeros; y
 
 *ADICIONADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-Servicios Auxiliares.
+VI. Servicios Auxiliares.
 
 ###### Artículo 43.
 
 El transporte de personas se clasifica como sigue:
 
-Urbano, suburbano y rural en primera y en segunda clase;
+I. Urbano, suburbano y rural en primera y en segunda clase;
 
-Foráneo en primera o segunda clase;
+II. Foráneo en primera o segunda clase;
 
-Automóviles de alquiler, con capacidad vehicular de hasta cinco pasajeros;
-
-*REFORMADA, P.O. 26 DE NOVIEMBRE DE 2013*
-
-Automóviles de alquiler sin servicio de chofer;
+III. Automóviles de alquiler, con capacidad vehicular de hasta cinco pasajeros;
 
 *REFORMADA, P.O. 26 DE NOVIEMBRE DE 2013*
 
-Ciclomotores y motocicletas de alquiler en renta sin conductor; y
+IV. Automóviles de alquiler sin servicio de chofer;
+
+*REFORMADA, P.O. 26 DE NOVIEMBRE DE 2013*
+
+V. Ciclomotores y motocicletas de alquiler en renta sin conductor; y
 
 *ADICIONADA, P.O. 26 DE NOVIEMBRE DE 2013*
 
-Servicio masivo de pasajeros.
+VI. Servicio masivo de pasajeros.
 
 ###### Artículo 44.
 
 El transporte de bienes se clasifica como sigue:
 
-Servicio urbano, foráneo y rural de carga en general;
+I. Servicio urbano, foráneo y rural de carga en general;
 
-Servicio urbano, foráneo y rural especial;
+II. Servicio urbano, foráneo y rural especial;
 
-Servicio de materiales para la construcción, y
+III. Servicio de materiales para la construcción, y
 
-Servicio rural de productos del campo.
+IV. Servicio rural de productos del campo.
 
 ###### Artículo 45.
 
@@ -698,11 +698,11 @@ La Comisión Técnica de Transporte y Vialidad cuidará, regulando el peso, las 
 
 El servicio exclusivo de turismo se clasificará así:
 
-Local: que es el que se presta entre dos o más puntos del sistema vial y de intercomunicación del Estado;
+I. Local: que es el que se presta entre dos o más puntos del sistema vial y de intercomunicación del Estado;
 
-Interestatal: es el que se presta entre dos puntos o poblaciones situadas en el Estado, y puntos o poblaciones situados en otras Entidades Federativas, y
+II. Interestatal: es el que se presta entre dos puntos o poblaciones situadas en el Estado, y puntos o poblaciones situados en otras Entidades Federativas, y
 
-Interurbana: es el que se presta dentro de las poblaciones del Estado de notoria atracción turística.
+III. Interurbana: es el que se presta dentro de las poblaciones del Estado de notoria atracción turística.
 
 ###### Artículo 50.
 
@@ -712,13 +712,13 @@ El servicio exclusivo del turismo solo se prestará entre los puntos de interés
 
 Requerirán autorización especial los siguientes:
 
-El transporte de personas y de bienes para cubrir necesidades colectivas y eventuales o demandas extraordinarias de pasajes, cuando rebasen temporalmente la capacidad de los concesionarios;
+I. El transporte de personas y de bienes para cubrir necesidades colectivas y eventuales o demandas extraordinarias de pasajes, cuando rebasen temporalmente la capacidad de los concesionarios;
 
-El transporte de objetos peligrosos o de fácil descomposición;
+II. El transporte de objetos peligrosos o de fácil descomposición;
 
-Los vehículos de uso privado para transportar bienes de su propiedad, y
+III. Los vehículos de uso privado para transportar bienes de su propiedad, y
 
-El transporte de cadáveres y de servicios funerarios.
+IV. El transporte de cadáveres y de servicios funerarios.
 
 #### Capítulo VI BIS · DEL SISTEMA INTEGRAL DE TRANSPORTE PÚBLICO MASIVO DE PASAJEROS
 
@@ -728,11 +728,11 @@ El transporte de cadáveres y de servicios funerarios.
 
 El Sistema Integral de Transporte Masivo está integrado por todos y cada uno de los Corredores que se establezcan y cumplan con los siguientes componentes:
 
-Operación regulada y controlada a través del Sistema de Despacho y centralización de pagos a través del Sistema de Recaudo;
+I. Operación regulada y controlada a través del Sistema de Despacho y centralización de pagos a través del Sistema de Recaudo;
 
-Operación de Vehículos de Transporte Masivo en una Vía Pública con carriles específicos, preferentes o total o parcialmente confinados para el Servicio de Transporte Público Masivo, así como de las Rutas Alimentadoras y Rutas Complementarias; e
+II. Operación de Vehículos de Transporte Masivo en una Vía Pública con carriles específicos, preferentes o total o parcialmente confinados para el Servicio de Transporte Público Masivo, así como de las Rutas Alimentadoras y Rutas Complementarias; e
 
-Infraestructura y equipamiento necesarios para la prestación del Servicio de Transporte Público Masivo.
+III. Infraestructura y equipamiento necesarios para la prestación del Servicio de Transporte Público Masivo.
 
 ###### Artículo 51 BIS 1.
 
@@ -756,15 +756,15 @@ Cualquier persona puede utilizar del Servicio Público de Transporte Masivo de P
 
 *ADICIONADA, P.O. 26 DE NOVIEMBRE DE 2013*
 
-Se encuentre en notorio estado de ebriedad o bajo el influjo de estupefacientes o psicotrópicos;
+I. Se encuentre en notorio estado de ebriedad o bajo el influjo de estupefacientes o psicotrópicos;
 
 *ADICIONADA, P.O. 26 DE NOVIEMBRE DE 2013*
 
-Ejecute o haga ejecutar a bordo de los vehículos actos que atenten contra la tranquili-dad (sic), seguridad e integridad de los usuarios; y
+II. Ejecute o haga ejecutar a bordo de los vehículos actos que atenten contra la tranquili-dad (sic), seguridad e integridad de los usuarios; y
 
 *ADICIONADA, P.O. 26 DE NOVIEMBRE DE 2013*
 
-En general, pretenda que la prestación del servicio se haga contraviniendo las disposiciones legales aplicables o sus reglamentos.
+III. En general, pretenda que la prestación del servicio se haga contraviniendo las disposiciones legales aplicables o sus reglamentos.
 
 ###### Artículo 51 BIS 4.
 
@@ -774,31 +774,31 @@ La Secretaría General de Gobierno, conjuntamente con la Secretaría de Finanzas
 
 *ADICIONADA, P.O. 26 DE NOVIEMBRE DE 2013*
 
-El impacto en el interés público y social;
+I. El impacto en el interés público y social;
 
 *ADICIONADA, P.O. 26 DE NOVIEMBRE DE 2013*
 
-La zona donde habrán de prestarse los servicios;
+II. La zona donde habrán de prestarse los servicios;
 
 *ADICIONADA, P.O. 26 DE NOVIEMBRE DE 2013*
 
-El equilibrio financiero de operación del servicio;
+III. El equilibrio financiero de operación del servicio;
 
 *ADICIONADA, P.O. 26 DE NOVIEMBRE DE 2013*
 
-La clase del servicio que se preste, el grado de comodidad, la categoría del equipo y los márgenes de seguridad que debe prestar al usuario;
+IV. La clase del servicio que se preste, el grado de comodidad, la categoría del equipo y los márgenes de seguridad que debe prestar al usuario;
 
 *ADICIONADA, P.O. 26 DE NOVIEMBRE DE 2013*
 
-Los costos diarios de operación, y los de depreciación de inversiones;
+V. Los costos diarios de operación, y los de depreciación de inversiones;
 
 *ADICIONADA, P.O. 26 DE NOVIEMBRE DE 2013*
 
-Los índices y precios de insumos para la adecuada operación; y
+VI. Los índices y precios de insumos para la adecuada operación; y
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-La utilidad razonable a que tienen derecho las personas concesionarias, que debe ser proporcional al servicio que brindan.
+VII. La utilidad razonable a que tienen derecho las personas concesionarias, que debe ser proporcional al servicio que brindan.
 
 ###### Artículo 51 BIS 5.
 
@@ -850,23 +850,23 @@ Las concesiones y contratos para la prestación y operación del servicio públi
 
 Las solicitudes que se presenten a la Comisión Técnica de Transporte y Vialidad para la obtención de la concesión o contrato para la prestación y operación del servicio público de transporte masivo de pasajeros, deberán contener:
 
-Las características de los vehículos de transporte masivo que destinará a la prestación del servicio;
+I. Las características de los vehículos de transporte masivo que destinará a la prestación del servicio;
 
-Razón y denominación social, nacionalidad y domicilio social;
+II. Razón y denominación social, nacionalidad y domicilio social;
 
-Declaración bajo protesta de decir verdad, manifestando si es titular de una o más concesiones.
+III. Declaración bajo protesta de decir verdad, manifestando si es titular de una o más concesiones.
 
-Precisar los puntos correspondientes a la ruta, el Municipio o los municipios que comprenda;
+IV. Precisar los puntos correspondientes a la ruta, el Municipio o los municipios que comprenda;
 
-La mención de los seguros que se obliga a contratar siendo mínimo:
+V. La mención de los seguros que se obliga a contratar siendo mínimo:
 
-Seguro de responsabilidad civil; y
+a) Seguro de responsabilidad civil; y
 
-Seguro contra todo riesgo para cada vehículo.
+b) Seguro contra todo riesgo para cada vehículo.
 
-Lugar y fecha en que se formula la solicitud, firmando el documento el representante legal de la persona moral solicitante; y
+VI. Lugar y fecha en que se formula la solicitud, firmando el documento el representante legal de la persona moral solicitante; y
 
-Los demás requisitos que se señalen en el Reglamento o normas que expida la Comisión Técnica de Transporte y Vialidad.
+VII. Los demás requisitos que se señalen en el Reglamento o normas que expida la Comisión Técnica de Transporte y Vialidad.
 
 ###### Artículo 51 BIS 12.
 
@@ -880,45 +880,45 @@ Admitida la solicitud y satisfechos los requisitos establecidos en esta Ley, su 
 
 En los títulos de concesión y contratos se determinarán las condiciones a las que habrá de sujetarse la operación y funcionamiento del servicio público de transporte masivo de pasajeros, y contendrán al menos los datos siguientes:
 
-Fundamentos legales aplicables;
+I. Fundamentos legales aplicables;
 
-Nombre y datos de la persona moral a la que se le otorga la concesión;
+II. Nombre y datos de la persona moral a la que se le otorga la concesión;
 
-Objeto de la concesión;
+III. Objeto de la concesión;
 
-Obligaciones y derechos del titular de la concesión;
+IV. Obligaciones y derechos del titular de la concesión;
 
-Vigencia;
+V. Vigencia;
 
-Número y características de los Vehículos de Transporte Masivo que ampara la concesión;
+VI. Número y características de los Vehículos de Transporte Masivo que ampara la concesión;
 
-Monto de la garantía de cumplimiento;
+VII. Monto de la garantía de cumplimiento;
 
-Determinaciones, límites y zona de influencia a las que habrá de sujetarse la operación y funcionamiento del servicio;
+VIII. Determinaciones, límites y zona de influencia a las que habrá de sujetarse la operación y funcionamiento del servicio;
 
-Causas de terminación y revocación de la concesión o causas de rescisión del contrato; así como los términos y condiciones en los que, en caso de revocación, rescate o rescisión, proceda el reembolso al concesionario del monto de inversiones que demuestre haber realizado durante el periodo de inversión;
+IX. Causas de terminación y revocación de la concesión o causas de rescisión del contrato; así como los términos y condiciones en los que, en caso de revocación, rescate o rescisión, proceda el reembolso al concesionario del monto de inversiones que demuestre haber realizado durante el periodo de inversión;
 
-Lugar y fecha de expedición;
+X. Lugar y fecha de expedición;
 
-Firmas de la autoridad y del titular de la concesión;
+XI. Firmas de la autoridad y del titular de la concesión;
 
-Forma de pago por la prestación del servicio público de transporte de pasajeros;
+XII. Forma de pago por la prestación del servicio público de transporte de pasajeros;
 
-Horarios de servicio;
+XIII. Horarios de servicio;
 
-Itinerarios;
+XIV. Itinerarios;
 
-Paradas autorizadas;
+XV. Paradas autorizadas;
 
-Frecuencias de paso y/o operación regulada y controlada;
+XVI. Frecuencias de paso y/o operación regulada y controlada;
 
-Programa de capacitación;
+XVII. Programa de capacitación;
 
-Programa de mantenimiento de vehículos;
+XVIII. Programa de mantenimiento de vehículos;
 
-Datos del seguro de responsabilidad civil para el pasajero y para cada unidad; y
+XIX. Datos del seguro de responsabilidad civil para el pasajero y para cada unidad; y
 
-Programa de renovación de vehículos.
+XX. Programa de renovación de vehículos.
 
 ###### Artículo 51 BIS 14.
 
@@ -966,33 +966,33 @@ Los contratos o concesiones para equipar, operar y dar mantenimiento al Sistema 
 
 A. Licitación Pública:
 
-La Comisión Técnica de Transporte y Vialidad del Estado expedirá la convocatoria pública para que, en un plazo razonable, se presenten proposiciones en sobre cerrado, que será abierto en día prefijado y en presencia de los interesados;
+I. La Comisión Técnica de Transporte y Vialidad del Estado expedirá la convocatoria pública para que, en un plazo razonable, se presenten proposiciones en sobre cerrado, que será abierto en día prefijado y en presencia de los interesados;
 
-La convocatoria se publicará simultáneamente en el Periódico Oficial del Gobierno del Estado y en un periódico de amplia circulación nacional;
+II. La convocatoria se publicará simultáneamente en el Periódico Oficial del Gobierno del Estado y en un periódico de amplia circulación nacional;
 
-Las bases de la licitación incluirán como mínimo las características técnicas del proyecto del Corredor, así como los servicios solicitados, el plazo, los requisitos de calidad de la construcción y operación de los servicios y/o equipos; los criterios para su otorgamiento.
+III. Las bases de la licitación incluirán como mínimo las características técnicas del proyecto del Corredor, así como los servicios solicitados, el plazo, los requisitos de calidad de la construcción y operación de los servicios y/o equipos; los criterios para su otorgamiento.
 
 En la evaluación de las propuestas, podrán utilizarse mecanismos de puntos y porcentajes, así como cualesquier otro, siempre que sea claro, cuantificable y permitan una comparación objetiva e imparcial de las propuestas;
 
-Podrán participar uno o varios interesados que demuestren su solvencia económica, así como su capacidad técnica, administrativa y financiera, y cumplan con los requisitos que establezcan las bases que expida la Comisión Técnica de Transporte y Vialidad;
+IV. Podrán participar uno o varios interesados que demuestren su solvencia económica, así como su capacidad técnica, administrativa y financiera, y cumplan con los requisitos que establezcan las bases que expida la Comisión Técnica de Transporte y Vialidad;
 
-La Comisión Técnica de Transporte y Vialidad con base en el análisis comparativo de las proposiciones admitidas, emitirá el fallo debidamente fundado y motivado, el cual será dado a conocer a todos los participantes; y
+V. La Comisión Técnica de Transporte y Vialidad con base en el análisis comparativo de las proposiciones admitidas, emitirá el fallo debidamente fundado y motivado, el cual será dado a conocer a todos los participantes; y
 
-No se otorgará la concesión o el contrato cuando ninguna de las proposiciones presentadas, cumplan con las bases o por caso fortuito o fuerza mayor. Se declarará desierto el concurso y se procederá a expedir una nueva convocatoria.
+VI. No se otorgará la concesión o el contrato cuando ninguna de las proposiciones presentadas, cumplan con las bases o por caso fortuito o fuerza mayor. Se declarará desierto el concurso y se procederá a expedir una nueva convocatoria.
 
 B. Invitación a cuando menos tres personas o adjudicación directa:
 
-La Comisión Técnica de Transporte y Vialidad podrá adjudicar los contratos o concesiones, mediante invitación a cuando menos tres personas o adjudicación directa, siempre que se actualice alguno de los siguientes supuestos:
+I. La Comisión Técnica de Transporte y Vialidad podrá adjudicar los contratos o concesiones, mediante invitación a cuando menos tres personas o adjudicación directa, siempre que se actualice alguno de los siguientes supuestos:
 
-Se trate de una persona que posea la titularidad exclusiva de patentes, derechos de autor, u otros derechos exclusivos;
+a) Se trate de una persona que posea la titularidad exclusiva de patentes, derechos de autor, u otros derechos exclusivos;
 
-Existan circunstancias que puedan provocar pérdidas o costos importantes;
+b) Existan circunstancias que puedan provocar pérdidas o costos importantes;
 
-Se haya rescindido un Contrato adjudicado a través de licitación, en cuyo caso el Contrato se adjudicará al Licitante que hubiese obtenido el segundo lugar;
+c) Se haya rescindido un Contrato adjudicado a través de licitación, en cuyo caso el Contrato se adjudicará al Licitante que hubiese obtenido el segundo lugar;
 
-Se realice una licitación pública que haya sido declarada desierta, siempre que se cumplan con los requisitos señalados en las bases de licitación; y
+d) Se realice una licitación pública que haya sido declarada desierta, siempre que se cumplan con los requisitos señalados en las bases de licitación; y
 
-Se trate de la sustitución de un concesionario o contratista por causas de terminación anticipada o rescisión de un Contrato cuya ejecución se encuentre en marcha.
+e) Se trate de la sustitución de un concesionario o contratista por causas de terminación anticipada o rescisión de un Contrato cuya ejecución se encuentre en marcha.
 
 La Comisión Técnica de Transporte y Vialidad deberá elaborar un dictamen en el que esté debidamente justificado alguno de los supuestos mencionados.
 
@@ -1002,33 +1002,33 @@ La Comisión Técnica de Transporte y Vialidad deberá elaborar un dictamen en e
 
 Los contratos o títulos de concesión establecerán las condiciones a que deberá sujetarse el servicio objeto de ésta Sección y contendrán al menos los datos siguientes:
 
-Autoridad que lo emite;
+I. Autoridad que lo emite;
 
-Fundamentos legales aplicables;
+II. Fundamentos legales aplicables;
 
-Nombre y datos de la persona a la que se le otorga;
+III. Nombre y datos de la persona a la que se le otorga;
 
-Objeto;
-
-*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
-
-Obligaciones y derechos de la persona titular;
-
-Vigencia;
-
-Monto de la garantía de cumplimiento;
-
-Causas de terminación y revocación; así como los términos y condiciones en los que, en caso de revocación o rescate, proceda el reembolso al privado del monto de las inversiones que demuestre haber realizado durante el periodo de inversión;
-
-Lugar y fecha de expedición;
+IV. Objeto;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-Firmas de la autoridad y de la persona titular;
+V. Obligaciones y derechos de la persona titular;
 
-Contraprestación o forma de pago al concesionario o contratista; y
+VI. Vigencia;
 
-Seguros de responsabilidad civil.
+VII. Monto de la garantía de cumplimiento;
+
+VIII. Causas de terminación y revocación; así como los términos y condiciones en los que, en caso de revocación o rescate, proceda el reembolso al privado del monto de las inversiones que demuestre haber realizado durante el periodo de inversión;
+
+IX. Lugar y fecha de expedición;
+
+*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
+
+X. Firmas de la autoridad y de la persona titular;
+
+XI. Contraprestación o forma de pago al concesionario o contratista; y
+
+XII. Seguros de responsabilidad civil.
 
 ##### Sección TERCERA · DE LA TERMINACIÓN, REVOCACIÓN Y RESCATE DE LAS CONCESIONES Y/O CONTRATOS DEL SERVICIO PÚBLICO DE TRANSPORTE MASIVO DE PASAJEROS
 
@@ -1038,31 +1038,31 @@ Seguros de responsabilidad civil.
 
 Las concesiones y contratos para prestar el servicio público de transporte masivo de pasajeros terminan por:
 
-Vencimiento del plazo establecido en el título de la concesión o de la prórroga que se hubiera otorgado;
+I. Vencimiento del plazo establecido en el título de la concesión o de la prórroga que se hubiera otorgado;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-Renuncia de la persona titular;
+II. Renuncia de la persona titular;
 
-Revocación;
+III. Revocación;
 
-Rescate;
+IV. Rescate;
 
-Rescisión;
+V. Rescisión;
 
-Desaparición del objeto o de la finalidad de la concesión;
-
-*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
-
-Disolución, liquidación o quiebra de la persona titular;
+VI. Desaparición del objeto o de la finalidad de la concesión;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-Por sustitución de la persona titular, para incorporarse a un nuevo sistema de prestación del servicio; y
+VII. Disolución, liquidación o quiebra de la persona titular;
 
-Por resolución judicial o administrativa.
+*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-Las demás causas que se establezcan en la concesión, reglamento o disposiciones de la materia.
+VIII. Por sustitución de la persona titular, para incorporarse a un nuevo sistema de prestación del servicio; y
+
+IX. Por resolución judicial o administrativa.
+
+X. Las demás causas que se establezcan en la concesión, reglamento o disposiciones de la materia.
 
 *REFORMADO, P.O. 13 DE SEPTIEMBRE DE 2024*
 
@@ -1078,13 +1078,13 @@ Los organismos, por causas justificadas, podrán solicitar a la Secretaría Gene
 
 Las concesiones se podrán revocar por cualquiera de las causas siguientes:
 
-No cumplir, sin causa justificada, con el objeto, obligaciones o condiciones de las concesiones en los términos establecidos en ellos;
+I. No cumplir, sin causa justificada, con el objeto, obligaciones o condiciones de las concesiones en los términos establecidos en ellos;
 
-Interrumpir el concesionario la operación de la vía o la prestación del servicio de transporte, parcial o totalmente, sin causa justificada;
+II. Interrumpir el concesionario la operación de la vía o la prestación del servicio de transporte, parcial o totalmente, sin causa justificada;
 
-La no prestación de los servicios o su prestación en términos distintos a los establecidos en los títulos de concesión; y
+III. La no prestación de los servicios o su prestación en términos distintos a los establecidos en los títulos de concesión; y
 
-Las demás que se establezcan en los respectivos títulos de concesión, leyes, reglamentos, decretos, convenios, acuerdos y otras disposiciones de la materia vigentes.
+IV. Las demás que se establezcan en los respectivos títulos de concesión, leyes, reglamentos, decretos, convenios, acuerdos y otras disposiciones de la materia vigentes.
 
 *REFORMADO, P.O. 13 DE SEPTIEMBRE DE 2024*
 
@@ -1096,17 +1096,17 @@ La persona titular de una concesión que hubiere sido revocada estará imposibil
 
 Los contratos podrán darse por terminados anticipadamente o rescindirse por:
 
-Causas de interés general;
+I. Causas de interés general;
 
-Por subsistencia de un caso fortuito o fuerza mayor;
+II. Por subsistencia de un caso fortuito o fuerza mayor;
 
-Por mutuo acuerdo;
+III. Por mutuo acuerdo;
 
-Por causas imputables al contratista;
+IV. Por causas imputables al contratista;
 
-No cumplir con las obligaciones establecidas en el contrato; y
+V. No cumplir con las obligaciones establecidas en el contrato; y
 
-Las demás que se establezcan en los respectivos contratos, leyes, reglamentos, decretos, convenios, acuerdos y demás disposiciones vigentes.
+VI. Las demás que se establezcan en los respectivos contratos, leyes, reglamentos, decretos, convenios, acuerdos y demás disposiciones vigentes.
 
 ###### Artículo 51 BIS 24.
 
@@ -1122,11 +1122,11 @@ Los efectos de la terminación anticipada de los contratos y de la revocación d
 
 Los Servicios Auxiliares tienen las siguientes modalidades:
 
-Servicio de arrastre;
+I. Servicio de arrastre;
 
-Servicio de salvamento; y
+II. Servicio de salvamento; y
 
-Depósito de vehículos.
+III. Depósito de vehículos.
 
 ###### Artículo 51 BIS 26.
 
@@ -1192,21 +1192,21 @@ Las concesiones y permisos a que se refiere esta Ley sólo se otorgarán a perso
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-Personas trabajadoras guerrerenses del transporte;
+I. Personas trabajadoras guerrerenses del transporte;
 
 *REFORMADA, P.O. 17 DE AGOSTO DE 2021*
 
-Núcleos agrarios y comisarías municipales, para transporte rural.
+II. Núcleos agrarios y comisarías municipales, para transporte rural.
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-Organizaciones representativas de las personas trabajadoras del transporte;
+III. Organizaciones representativas de las personas trabajadoras del transporte;
 
-Personas morales del sector social;
+IV. Personas morales del sector social;
 
-A quien cuente con mejor equipo, infraestructura y experiencia para la eficiente prestación de los servicios públicos de transporte, y
+V. A quien cuente con mejor equipo, infraestructura y experiencia para la eficiente prestación de los servicios públicos de transporte, y
 
-A quien haya resultado afectado por expropiaciones agrarias o por razón de equidad social.
+VI. A quien haya resultado afectado por expropiaciones agrarias o por razón de equidad social.
 
 *REFORMADO, P.O. 17 DE AGOSTO DE 2021*
 
@@ -1222,33 +1222,33 @@ Para que las concesiones de servicio público de transporte se puedan otorgar, h
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-Que la Secretaría General de Gobierno haga una declaratoria de necesidad de transporte, fundada en los estudios socio-económico, operativo y urbano que con tal propósito realice;
+I. Que la Secretaría General de Gobierno haga una declaratoria de necesidad de transporte, fundada en los estudios socio-económico, operativo y urbano que con tal propósito realice;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-Que la persona solicitante cumpla los requisitos que prevenga el reglamento, las disposiciones administrativas y la convocatoria correspondiente;
+II. Que la persona solicitante cumpla los requisitos que prevenga el reglamento, las disposiciones administrativas y la convocatoria correspondiente;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-Que la persona solicitante, para el caso de concesión para transporte en automóvil de alquiler, no sea titular de una o más concesiones o no las haya transferido en violación a las disposiciones aplicables;
+III. Que la persona solicitante, para el caso de concesión para transporte en automóvil de alquiler, no sea titular de una o más concesiones o no las haya transferido en violación a las disposiciones aplicables;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-Que a la persona solicitante no se le haya cancelado concesión anterior por violaciones a las disposiciones aplicables;
+IV. Que a la persona solicitante no se le haya cancelado concesión anterior por violaciones a las disposiciones aplicables;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-Que la persona solicitante acredite la capacidad económica, moral y técnica para la adecuada prestación del servicio;
+V. Que la persona solicitante acredite la capacidad económica, moral y técnica para la adecuada prestación del servicio;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-Que la persona solicitante haya entregado debidamente requisitado y en los plazos fijados las solicitudes correspondientes;
+VI. Que la persona solicitante haya entregado debidamente requisitado y en los plazos fijados las solicitudes correspondientes;
 
-Que se acredite la propiedad del o los vehículos;
+VII. Que se acredite la propiedad del o los vehículos;
 
-Que la persona moral haya comprobado su constitución de conformidad con la legislación, y
+VIII. Que la persona moral haya comprobado su constitución de conformidad con la legislación, y
 
-Que tratándose de sociedades o asociaciones de derecho privado en los estatutos se prevea la prohibición de concentración de acciones u otros títulos representativos de capital o de patrimonio en beneficio de una o más personas.
+IX. Que tratándose de sociedades o asociaciones de derecho privado en los estatutos se prevea la prohibición de concentración de acciones u otros títulos representativos de capital o de patrimonio en beneficio de una o más personas.
 
 *ADICIONADO, P.O. 26 DE NOVIEMBRE DE 2013*
 
@@ -1304,9 +1304,9 @@ Sólo podrá obtener un permiso provisional quien reúna los requisitos que señ
 
 Las concesiones para vehículos de alquiler únicamente se otorgarán a personas trabajadoras del volante si cumplen los siguientes requisitos:
 
-Haber trabajado como mínimo cinco años continuos en este tipo de servicio, y
+I. Haber trabajado como mínimo cinco años continuos en este tipo de servicio, y
 
-Que dicha antigüedad la hayan computado en la localidad donde se vayan a otorgar las concesiones.
+II. Que dicha antigüedad la hayan computado en la localidad donde se vayan a otorgar las concesiones.
 
 *REFORMADO, P.O. 13 DE SEPTIEMBRE DE 2024*
 
@@ -1362,17 +1362,17 @@ Los derechos derivados de las concesiones sólo podrán transferirse previa auto
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-Que la persona solicitante cumpla con los requisitos que establece la Ley para la obtención de una concesión según el tipo de servicio;
+I. Que la persona solicitante cumpla con los requisitos que establece la Ley para la obtención de una concesión según el tipo de servicio;
 
-Que la concesión que se desea transferir se hubiere explotado tres años por lo menos;
-
-*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
-
-Que la persona titular de la concesión que se desea transferir haya satisfecho el pago de los derechos correspondientes, y
+II. Que la concesión que se desea transferir se hubiere explotado tres años por lo menos;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-En cualquier tiempo en caso de fallecimiento o incapacidad física o mental de la persona concesionaria y la persona beneficiaria sea su cónyuge, concubina, concubino o hijo o hija menor de edad. En estos casos la transferencia no causará derechos.
+III. Que la persona titular de la concesión que se desea transferir haya satisfecho el pago de los derechos correspondientes, y
+
+*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
+
+IV. En cualquier tiempo en caso de fallecimiento o incapacidad física o mental de la persona concesionaria y la persona beneficiaria sea su cónyuge, concubina, concubino o hijo o hija menor de edad. En estos casos la transferencia no causará derechos.
 
 Si a los 30 días de haberse efectuado la transferencia no se ha notificado a la Secretaría General de Gobierno, quedará virtualmente revocada la concesión.
 
@@ -1388,41 +1388,41 @@ La persona titular de una concesión podrá adquirir una más sólo en el caso e
 
 Las personas concesionarias están obligadas a:
 
-Prestar el servicio en los términos señalados en la concesión;
+I. Prestar el servicio en los términos señalados en la concesión;
 
-Cumplir con los horarios, rutas, itinerarios, territorios de operación y tarifas aprobadas;
+II. Cumplir con los horarios, rutas, itinerarios, territorios de operación y tarifas aprobadas;
 
-Mantener los vehículos, terminales, bases de operación y servicios conexos en condiciones de seguridad e higiene para el servicio;
+III. Mantener los vehículos, terminales, bases de operación y servicios conexos en condiciones de seguridad e higiene para el servicio;
 
 *REFORMADA, P.O. 17 DE AGOSTO DE 2021*
 
-Cuando emplee personal para la explotación de la concesión, deberá reunir los siguientes requisitos;
+IV. Cuando emplee personal para la explotación de la concesión, deberá reunir los siguientes requisitos;
 
-Identificación Oficial Vigente, principalmente la expedida por el Instituto Nacional Electoral;
+a) Identificación Oficial Vigente, principalmente la expedida por el Instituto Nacional Electoral;
 
-Carta de recomendación;
+b) Carta de recomendación;
 
-Carta de antecedentes no penales;
+c) Carta de antecedentes no penales;
 
-Examen toxicológico, el cuál deberá realizarse por lo menos una vez cada semestre;
+d) Examen toxicológico, el cuál deberá realizarse por lo menos una vez cada semestre;
 
-Cursar talleres de formación orientados a la mejora continua en el servicio de transporte publico
+e) Cursar talleres de formación orientados a la mejora continua en el servicio de transporte publico
 
-Contar con licencia de manejo emitida por transito estatal.
+f) Contar con licencia de manejo emitida por transito estatal.
 
-Exigir al personal a su cargo, el trato correcto a los usuarios;
+V. Exigir al personal a su cargo, el trato correcto a los usuarios;
 
-Informar a la Dirección de la Comisión Técnica de Transporte y Vialidad, dentro de las 72 horas siguientes al día en que le suceda un accidente a la unidad con la que presta el servicio y rendir un informe de acuerdo a lo establecido en el Reglamento respectivo;
+VI. Informar a la Dirección de la Comisión Técnica de Transporte y Vialidad, dentro de las 72 horas siguientes al día en que le suceda un accidente a la unidad con la que presta el servicio y rendir un informe de acuerdo a lo establecido en el Reglamento respectivo;
 
-Prestar servicio de emergencia, en forma gratuita a la población, a juicio del Consejo Técnico de Transporte y Vialidad, en caso de desastre natural;
+VII. Prestar servicio de emergencia, en forma gratuita a la población, a juicio del Consejo Técnico de Transporte y Vialidad, en caso de desastre natural;
 
-No realizar actos que impliquen competencia desleal a otros concesionarios;
+VIII. No realizar actos que impliquen competencia desleal a otros concesionarios;
 
-Establecer su domicilio en el lugar del Estado que fije la concesión;
+IX. Establecer su domicilio en el lugar del Estado que fije la concesión;
 
-Cumplir con las disposiciones de las demás leyes y reglamentos aplicables, y
+X. Cumplir con las disposiciones de las demás leyes y reglamentos aplicables, y
 
-En los casos a que se refiere la fracción III, la autoridad podrá otorgar plazos para que se subsanen las deficiencias.
+XI. En los casos a que se refiere la fracción III, la autoridad podrá otorgar plazos para que se subsanen las deficiencias.
 
 *REFORMADO, P.O. 13 DE SEPTIEMBRE DE 2024*
 
@@ -1432,11 +1432,11 @@ La Comisión Técnica de Transporte y Vialidad, en coordinación con las agrupac
 
 Las concesiones y permisos se extinguen:
 
-Por la terminación de su vigencia;
+I. Por la terminación de su vigencia;
 
-Por revocación, y
+II. Por revocación, y
 
-Por caducidad.
+III. Por caducidad.
 
 *ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2024*
 
@@ -1624,13 +1624,13 @@ Cuando los vehículos estén registrados en otras Entidades Federativas o en otr
 
 Para que el vehículo pueda ser registrado, se deberá acreditar:
 
-La propiedad o legítima posesión del vehículo, mediante la exhibición de la factura, o título, así como el tarjetón del registro federal de vehículos;
+I. La propiedad o legítima posesión del vehículo, mediante la exhibición de la factura, o título, así como el tarjetón del registro federal de vehículos;
 
-El cumplimiento de las disposiciones fiscales relativas, en su caso, a la importación del vehículo, exhibiendo la tarjeta de circulación aduanal o los documentos de certificación equivalentes;
+II. El cumplimiento de las disposiciones fiscales relativas, en su caso, a la importación del vehículo, exhibiendo la tarjeta de circulación aduanal o los documentos de certificación equivalentes;
 
-El pago, según las leyes fiscales federales, estatales o municipales, y
+III. El pago, según las leyes fiscales federales, estatales o municipales, y
 
-El buen estado mecánico y físico del vehículo que evite riesgos a terceros, al solicitante o a las vías públicas de conformidad con el dictamen pericial de la Comisión.
+IV. El buen estado mecánico y físico del vehículo que evite riesgos a terceros, al solicitante o a las vías públicas de conformidad con el dictamen pericial de la Comisión.
 
 ###### Artículo 89.
 
@@ -1666,19 +1666,19 @@ El registro de un vehículo obliga a la persona propietaria o poseedora legítim
 
 El registro de vehículos deberá actualizarse o cancelarse, según sea el caso, en los siguientes supuestos:
 
-Por cambio de propietario;
+I. Por cambio de propietario;
 
-Por cambio de domicilio del propietario;
+II. Por cambio de domicilio del propietario;
 
-Por cambio de uso o características del vehículo;
+III. Por cambio de uso o características del vehículo;
 
-Por destrucción del vehículo, siempre y cuando no se autorice la reposición del mismo;
+IV. Por destrucción del vehículo, siempre y cuando no se autorice la reposición del mismo;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-Por determinación de la Secretaría General de Gobierno cuando el vehículo no satisfaga las condiciones de seguridad; la autoridad podrá otorgar un plazo no mayor de treinta días para que dichas condiciones se satisfagan, y
+V. Por determinación de la Secretaría General de Gobierno cuando el vehículo no satisfaga las condiciones de seguridad; la autoridad podrá otorgar un plazo no mayor de treinta días para que dichas condiciones se satisfagan, y
 
-Por resolución judicial.
+VI. Por resolución judicial.
 
 ###### Artículo 95.
 
@@ -1788,23 +1788,23 @@ La autoridad municipal promoverá que las personas propietarias o administradora
 
 *ADICIONADA, P.O. 26 DE FEBRERO DE 1991*
 
-Construcción u operación de estacionamientos propios;
+I. Construcción u operación de estacionamientos propios;
 
 *ADICIONADA, P.O. 26 DE FEBRERO DE 1991*
 
-Adquisición o uso de cajones en propiedad, cualquiera que sea la modalidad, o en arrendamiento, en estacionamientos de terceros;
+II. Adquisición o uso de cajones en propiedad, cualquiera que sea la modalidad, o en arrendamiento, en estacionamientos de terceros;
 
 *ADICIONADA, P.O. 26 DE FEBRERO DE 1991*
 
-Concesión de lugares en la vía pública cuando ello no lesione el interés general;
+III. Concesión de lugares en la vía pública cuando ello no lesione el interés general;
 
 *ADICIONADA, P.O. 26 DE FEBRERO DE 1991*
 
-Prestación del servicio de acomodador de vehículos en estacionamientos propios o de terceros; y
+IV. Prestación del servicio de acomodador de vehículos en estacionamientos propios o de terceros; y
 
 *ADICIONADA, P.O. 26 DE FEBRERO DE 1991*
 
-Las demás que sean necesarias y convenientes de acuerdo a las leyes.
+V. Las demás que sean necesarias y convenientes de acuerdo a las leyes.
 
 *ADICIONADO, P.O. 26 DE FEBRERO DE 1991*
 
@@ -1860,21 +1860,21 @@ Las sanciones a que se refiere el artículo anterior serán las siguientes:
 
 *REFORMADA, P.O. 28 DE AGOSTO DE 2018*
 
-Multa o el aseguramiento de una o ambas placas, según la gravedad de la falta;
+I. Multa o el aseguramiento de una o ambas placas, según la gravedad de la falta;
 
 *REFORMADA, P.O. 26 DE NOVIEMBRE DE 2013*
 
-Suspensión de concesión, contrato, permiso o licencia;
+II. Suspensión de concesión, contrato, permiso o licencia;
 
-Revocación de concesión, permiso o licencia;
+III. Revocación de concesión, permiso o licencia;
 
 *ADICIONADA, P.O. 26 DE NOVIEMBRE DE 2013*
 
-Terminación anticipada de los contratos;
+IV. Terminación anticipada de los contratos;
 
-Caducidad de concesión o permiso, y
+V. Caducidad de concesión o permiso, y
 
-Detención de vehículo.
+VI. Detención de vehículo.
 
 Los montos y duración según sea el caso y el procedimiento de aplicación de las sanciones quedará regulado en el Reglamento respectivo.
 
@@ -1904,21 +1904,21 @@ Para efectos de esta Ley, revocación es la cancelación total o parcial de los 
 
 Son causas de revocación:
 
-El incumplimiento de las condiciones y modalidades en la prestación del servicio concesionado y la violación reiterada a las tarifas;
+I. El incumplimiento de las condiciones y modalidades en la prestación del servicio concesionado y la violación reiterada a las tarifas;
 
-El incumplimiento a las obligaciones fiscales;
+II. El incumplimiento a las obligaciones fiscales;
 
-La falta de renovación oportuna del equipo e instalación conforme a los plazos establecidos en la concesión o por determinación de la Comisión Técnica de Transporte y Vialidad, cuando aquellos dejen de ser adecuados para la prestación del servicio;
+III. La falta de renovación oportuna del equipo e instalación conforme a los plazos establecidos en la concesión o por determinación de la Comisión Técnica de Transporte y Vialidad, cuando aquellos dejen de ser adecuados para la prestación del servicio;
 
-La falta de utilización de dispositivos anticontaminantes del medio ambiente;
+IV. La falta de utilización de dispositivos anticontaminantes del medio ambiente;
 
-La obtención de concesión o permiso en violación a la Ley; y
+V. La obtención de concesión o permiso en violación a la Ley; y
 
-La cesión, renta o enajenación de la concesión, permiso o alguno de los derechos en ellos contenidos, sin la autorización previa y expresa de las autoridades de transporte.
+VI. La cesión, renta o enajenación de la concesión, permiso o alguno de los derechos en ellos contenidos, sin la autorización previa y expresa de las autoridades de transporte.
 
 *ADICIONADA, P.O. 16 DE JULIO DE 2024*
 
-Cuando la unidad que ampare la concesión o permiso respectivo, sea conducida por persona en estado de ebriedad o bajo los efectos de algún estupefaciente o substancia psicotrópica, o sea utilizada deliberadamente en la comisión de conductas delictivas, o bien, cuando por las malas condiciones mecánicas de la unidad automotriz se produzca un accidente de tránsito o siniestro vial que provoque la pérdida de una vida humana.
+VII. Cuando la unidad que ampare la concesión o permiso respectivo, sea conducida por persona en estado de ebriedad o bajo los efectos de algún estupefaciente o substancia psicotrópica, o sea utilizada deliberadamente en la comisión de conductas delictivas, o bien, cuando por las malas condiciones mecánicas de la unidad automotriz se produzca un accidente de tránsito o siniestro vial que provoque la pérdida de una vida humana.
 
 *REFORMADO, P.O. 13 DE SEPTIEMBRE DE 2024*
 
@@ -1930,13 +1930,13 @@ Para efectos de esta Ley, caducidad es la extinción de los derechos de la conce
 
 Son causas de caducidad:
 
-El término de la vigencia de la concesión;
+I. El término de la vigencia de la concesión;
 
-La falta de iniciación de la prestación del servicio dentro del plazo establecido en la concesión, permiso y Reglamento respectivo, y
+II. La falta de iniciación de la prestación del servicio dentro del plazo establecido en la concesión, permiso y Reglamento respectivo, y
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
 
-La interrupción del servicio sin causa justificada debidamente comprobada a juicio de la Secretaría General de Gobierno o de la Comisión Técnica de Transporte y Vialidad.
+III. La interrupción del servicio sin causa justificada debidamente comprobada a juicio de la Secretaría General de Gobierno o de la Comisión Técnica de Transporte y Vialidad.
 
 ###### Artículo 114.
 
@@ -1954,19 +1954,19 @@ Se entiende por detención de vehículo, la retención que realice la autoridad 
 
 Son causa de detención de vehículo:
 
-La prestación de servicio público de transporte sin la concesión o el permiso respectivo;
+I. La prestación de servicio público de transporte sin la concesión o el permiso respectivo;
 
-Por no satisfacer los requisitos de seguridad o de calidad mecánica;
+II. Por no satisfacer los requisitos de seguridad o de calidad mecánica;
 
-Por emisión excesiva de gases y ruido contaminantes;
+III. Por emisión excesiva de gases y ruido contaminantes;
 
-Por alteración de las tarifas aprobadas;
+IV. Por alteración de las tarifas aprobadas;
 
-Por alterar las rutas y horarios establecidos;
+V. Por alterar las rutas y horarios establecidos;
 
-Cuando el infractor trate de evadir su responsabilidad, sin prejuicio de la consignación del infractor a las autoridades competentes en el caso de la comisión de algún delito, y
+VI. Cuando el infractor trate de evadir su responsabilidad, sin prejuicio de la consignación del infractor a las autoridades competentes en el caso de la comisión de algún delito, y
 
-Por las demás previstas en esta Ley y sus disposiciones reglamentarias.
+VII. Por las demás previstas en esta Ley y sus disposiciones reglamentarias.
 
 Se detendrá un vehículo en los casos en que se viole lo dispuesto en los artículos 37, 38, 39, 72, 79, 87, 91 y 104.
 

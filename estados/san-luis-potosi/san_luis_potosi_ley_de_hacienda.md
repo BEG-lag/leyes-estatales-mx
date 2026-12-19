@@ -107,11 +107,11 @@ Se considera fecha de celebración de la operación la que se indique en la cesi
 
 Son responsables solidarios del pago de este impuesto, sin perjuicio de lo que disponga el Código Fiscal del Estado, las siguientes personas:
 
-El enajenante del vehículo;
+I. El enajenante del vehículo;
 
-Los servidores públicos que, en ejercicio de sus funciones autoricen el cambio de propietario, baja o dotación (sic) placas o cualquier trámite de control vehicular, sin comprobar el pago del impuesto; y
+II. Los servidores públicos que, en ejercicio de sus funciones autoricen el cambio de propietario, baja o dotación (sic) placas o cualquier trámite de control vehicular, sin comprobar el pago del impuesto; y
 
-Los consignatarios o comisionistas que intervengan en cualquier operación de adquisición de vehículos automotores usados.
+III. Los consignatarios o comisionistas que intervengan en cualquier operación de adquisición de vehículos automotores usados.
 
 ###### Artículo 11.
 
@@ -119,9 +119,9 @@ Los consignatarios o comisionistas que intervengan en cualquier operación de ad
 
 Pagarán únicamente el equivalente a 8 veces el valor de la UMA vigente:
 
-Los vehículos con antigüedad mayor de diez años; y
+I. Los vehículos con antigüedad mayor de diez años; y
 
-Los vehículos a que se refiere el inciso e) de la fracción I del Artículo 2-A de la Ley del Impuesto al Valor Agregado.
+II. Los vehículos a que se refiere el inciso e) de la fracción I del Artículo 2-A de la Ley del Impuesto al Valor Agregado.
 
 En ningún caso, este pago excederá del impuesto que correspondería a un vehículo del mismo tipo, con antigüedad igual o menor de diez años.
 
@@ -141,71 +141,71 @@ Son sujetos de este impuesto, las personas físicas y morales, que realicen los 
 
 Es objeto de este impuesto y le corresponden las bases, tasas o tarifas siguientes:
 
-La realización de los siguientes negocios jurídicos:
+I. La realización de los siguientes negocios jurídicos:
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Constitución de sociedades civiles y mercantiles. La base para el pago del impuesto será el capital de la sociedad, y la tasa, a razón del tres al millar;
+a) Constitución de sociedades civiles y mercantiles. La base para el pago del impuesto será el capital de la sociedad, y la tasa, a razón del tres al millar;
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Fusión o Escisión de sociedades civiles y mercantiles. En la fusión la base del impuesto será la diferencia entre el capital social de la fusionante, antes y después de la fusión, y la tasa, a razón del tres al millar; En el caso de la escisión la base del impuesto será el número de fojas del instrumento, a razón de una vez el valor de la UMA vigente, por foja;
+b) Fusión o Escisión de sociedades civiles y mercantiles. En la fusión la base del impuesto será la diferencia entre el capital social de la fusionante, antes y después de la fusión, y la tasa, a razón del tres al millar; En el caso de la escisión la base del impuesto será el número de fojas del instrumento, a razón de una vez el valor de la UMA vigente, por foja;
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Aumentos o Disminución de capital en las sociedades civiles y mercantiles. En los aumentos de capital, la base será el importe del capital aumentado, y la tasa, a razón de tres al millar; En el caso de las disminuciones de capital, la base del impuesto será el número de fojas del instrumento, a razón de una vez el valor de la UMA vigente, por foja;
+c) Aumentos o Disminución de capital en las sociedades civiles y mercantiles. En los aumentos de capital, la base será el importe del capital aumentado, y la tasa, a razón de tres al millar; En el caso de las disminuciones de capital, la base del impuesto será el número de fojas del instrumento, a razón de una vez el valor de la UMA vigente, por foja;
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Disolución y liquidación de sociedades. La base del impuesto será el número de fojas del instrumento, a razón de una vez el valor de la UMA vigente, por foja;
+d) Disolución y liquidación de sociedades. La base del impuesto será el número de fojas del instrumento, a razón de una vez el valor de la UMA vigente, por foja;
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Cualquier otra modificación a escrituras constitutivas de sociedades. La base del impuesto será el número de fojas del documento donde conste la modificación, a razón de una vez el valor de la UMA vigente, por foja;
+e) Cualquier otra modificación a escrituras constitutivas de sociedades. La base del impuesto será el número de fojas del documento donde conste la modificación, a razón de una vez el valor de la UMA vigente, por foja;
 
 En este inciso se contemplan adicionalmente las modificaciones o cambios en el objeto de la sociedad, en el Régimen Jurídico, en el Domicilio Social, de Denominación social y de tiempo de duración de la sociedad.
 
-Contratos de mutuo entre particulares, con garantía prendaria o hipotecaria, así como la constitución de estas garantías para el cumplimiento de cualquier otra obligación. La base del impuesto será el importe del contrato y, la tasa, a razón de tres al millar;
+f) Contratos de mutuo entre particulares, con garantía prendaria o hipotecaria, así como la constitución de estas garantías para el cumplimiento de cualquier otra obligación. La base del impuesto será el importe del contrato y, la tasa, a razón de tres al millar;
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2004*
 
-Cesión de los derechos derivados de los actos y contratos a que se refiere el inciso f) anterior. La base del impuesto será el monto de los actos jurídicos y la tasa, a razón de tres al millar;
+g) Cesión de los derechos derivados de los actos y contratos a que se refiere el inciso f) anterior. La base del impuesto será el monto de los actos jurídicos y la tasa, a razón de tres al millar;
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2017*
 
-Otorgamiento, sustitución, renuncia o revocación de poderes. El impuesto se pagará a razón de 3 veces el valor de la UMA vigente, por cada otorgante;
+h) Otorgamiento, sustitución, renuncia o revocación de poderes. El impuesto se pagará a razón de 3 veces el valor de la UMA vigente, por cada otorgante;
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Rectificaciones o ratificaciones de cualquier acto o contrato. Se pagará a razón de una vez el valor de la UMA vigente, por foja;
+i) Rectificaciones o ratificaciones de cualquier acto o contrato. Se pagará a razón de una vez el valor de la UMA vigente, por foja;
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Celebración de instrumentos privados. Se pagará a razón a razón (sic) de una vez el valor de la UMA vigente por foja, por cada otorgante;
+j) Celebración de instrumentos privados. Se pagará a razón a razón (sic) de una vez el valor de la UMA vigente por foja, por cada otorgante;
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Celebración de contratos de arrendamiento financiero en todas sus modalidades, entre particulares o instituciones de crédito, o entre ambos. La base será el monto del contrato y se cubrirá una tasa del tres al millar; y
+k) Celebración de contratos de arrendamiento financiero en todas sus modalidades, entre particulares o instituciones de crédito, o entre ambos. La base será el monto del contrato y se cubrirá una tasa del tres al millar; y
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 17 DE DICIEMBRE DE 2016*
 
-Transmisión por enajenación, donación o sucesión de títulos accionarios, cuando no exista una modificación al capital sobre incremento o disminución, Se pagará a razón a razón (sic) de una vez el valor de la UMA vigente, por foja;
+l) Transmisión por enajenación, donación o sucesión de títulos accionarios, cuando no exista una modificación al capital sobre incremento o disminución, Se pagará a razón a razón (sic) de una vez el valor de la UMA vigente, por foja;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Cualquier otro tipo de acto o contrato que represente o no intereses pecuniarios para los otorgantes, siempre que el acto contenido en éstos no esté gravado por otro impuesto estatal, así como las actas notariales que contengan certificación de hechos. La base del impuesto será el número de fojas y se pagará a razón de una vez el valor de la UMA vigente, por foja;
+II. Cualquier otro tipo de acto o contrato que represente o no intereses pecuniarios para los otorgantes, siempre que el acto contenido en éstos no esté gravado por otro impuesto estatal, así como las actas notariales que contengan certificación de hechos. La base del impuesto será el número de fojas y se pagará a razón de una vez el valor de la UMA vigente, por foja;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2017*
 
-Cualquier acto o contrato otorgado fuera del Estado que produzca o pueda producir efectos dentro del territorio de San Luis Potosí, o en el que se señale algún punto del mismo para el cumplimiento de las obligaciones estipuladas, se cobrará conforme a las tarifas vigentes. La base del impuesto será el capital en caso de que lo haya y, la tasa a razón de tres al millar. Si no hubiere capital la base será el número de fojas y se pagará a razón de 3 veces el valor de la UMA vigente, por foja;
+III. Cualquier acto o contrato otorgado fuera del Estado que produzca o pueda producir efectos dentro del territorio de San Luis Potosí, o en el que se señale algún punto del mismo para el cumplimiento de las obligaciones estipuladas, se cobrará conforme a las tarifas vigentes. La base del impuesto será el capital en caso de que lo haya y, la tasa a razón de tres al millar. Si no hubiere capital la base será el número de fojas y se pagará a razón de 3 veces el valor de la UMA vigente, por foja;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Todo tipo de resoluciones o mandatos judiciales que representen o no intereses pecuniarios para los involucrados, pero que tengan efectos contractuales. El impuesto se pagará a razón de una vez el valor de la UMA vigente, por cada particular involucrado; y
+IV. Todo tipo de resoluciones o mandatos judiciales que representen o no intereses pecuniarios para los involucrados, pero que tengan efectos contractuales. El impuesto se pagará a razón de una vez el valor de la UMA vigente, por cada particular involucrado; y
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Cuando no sea posible la evaluación de las prestaciones pactadas, la base del impuesto será el número de fojas y se pagará a razón de una vez el valor de la UMA vigente, por cada foja, contados como tales los documentos agregados al apéndice de documentos del protocolo, salvo que se hubieren transcrito en el instrumento.
+V. Cuando no sea posible la evaluación de las prestaciones pactadas, la base del impuesto será el número de fojas y se pagará a razón de una vez el valor de la UMA vigente, por cada foja, contados como tales los documentos agregados al apéndice de documentos del protocolo, salvo que se hubieren transcrito en el instrumento.
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
@@ -227,9 +227,9 @@ Los fedatarios deberán cumplir con lo que establece el Código Fiscal del Estad
 
 Es objeto de este impuesto gravar los ingresos provenientes de:
 
-La organización, administración, explotación, realización o celebración, de rifas, sorteos, loterías, apuestas, juegos con apuestas, juegos con máquinas de sistemas, programas automatizados o computarizados, concursos de cualquier índole, que lleven a cabo entidades públicas o privadas.
+I. La organización, administración, explotación, realización o celebración, de rifas, sorteos, loterías, apuestas, juegos con apuestas, juegos con máquinas de sistemas, programas automatizados o computarizados, concursos de cualquier índole, que lleven a cabo entidades públicas o privadas.
 
-La obtención de premios en efectivo o en especie, derivados de la participación en rifas, sorteos, loterías, apuestas, juegos con apuestas, juegos con máquinas de sistemas programas automatizados o computarizados, concursos de cualquier índole, que lleven a cabo entidades públicas o privadas.
+II. La obtención de premios en efectivo o en especie, derivados de la participación en rifas, sorteos, loterías, apuestas, juegos con apuestas, juegos con máquinas de sistemas programas automatizados o computarizados, concursos de cualquier índole, que lleven a cabo entidades públicas o privadas.
 
 Quedan comprendidos, los juegos con apuestas y los juegos con máquinas de sistemas o computarizados, los juegos que requieran permiso de conformidad con lo dispuesto en la Ley Federal de Juegos y Sorteos y su Reglamento, así como la realización de juegos o concursos en los que el premio se obtenga por la destreza del participante en el uso de máquinas, que en el desarrollo de aquellos utilicen imágenes visuales electrónicas como números, símbolos, figuras u otras similares, que se efectúen en el territorio del Estado.
 
@@ -247,11 +247,11 @@ Son sujetos de este impuesto, las personas físicas o morales, o unidades econó
 
 *REFORMADA, P.O. 19 DE DICIEMBRE DE 2020*
 
-Que organicen, administren, exploten, realicen o celebren rifas, sorteos, loterías, apuestas y concursos de toda clase, así como apuestas, juegos con apuestas, juegos con máquinas de sistemas, programas automatizados o computarizados, y
+I. Que organicen, administren, exploten, realicen o celebren rifas, sorteos, loterías, apuestas y concursos de toda clase, así como apuestas, juegos con apuestas, juegos con máquinas de sistemas, programas automatizados o computarizados, y
 
 *REFORMADA, P.O. 19 DE DICIEMBRE DE 2020*
 
-Que obtengan ingresos o premios derivados o relacionados con su participación en rifas, sorteos, loterías, apuestas y concursos de toda clase, así como juegos con apuestas, juegos con máquinas de sistemas, programas automatizados o computarizados, aún y cuando por dichos eventos no se cobre cantidad alguna que represente el derecho a participar en los mismos, incluyendo las participaciones de bolsas formadas con el importe de las inscripciones o cuotas que se distribuyan en función del resultado de las propias actividades.
+II. Que obtengan ingresos o premios derivados o relacionados con su participación en rifas, sorteos, loterías, apuestas y concursos de toda clase, así como juegos con apuestas, juegos con máquinas de sistemas, programas automatizados o computarizados, aún y cuando por dichos eventos no se cobre cantidad alguna que represente el derecho a participar en los mismos, incluyendo las participaciones de bolsas formadas con el importe de las inscripciones o cuotas que se distribuyan en función del resultado de las propias actividades.
 
 ###### Artículo 17.
 
@@ -261,15 +261,15 @@ La base del impuesto se determinará conforme a las siguientes disposiciones:
 
 *REFORMADA, P.O. 19 DE DICIEMBRE DE 2020*
 
-Para los sujetos señalados en la fracción I del artículo 16 de esta Ley, de acuerdo con lo siguiente:
+I. Para los sujetos señalados en la fracción I del artículo 16 de esta Ley, de acuerdo con lo siguiente:
 
-En tratándose de rifas, sorteos, loterías, y concursos de toda clase se considerará el valor total de la emisión de los boletos, billetes, contraseñas, documentos, objetos registros o cualquier otro comprobante que permita participar en cualquiera de los eventos objeto de este impuesto, disminuyendo aquellos no enajenados y que no participen en la posibilidad de obtener premios.
+a) En tratándose de rifas, sorteos, loterías, y concursos de toda clase se considerará el valor total de la emisión de los boletos, billetes, contraseñas, documentos, objetos registros o cualquier otro comprobante que permita participar en cualquiera de los eventos objeto de este impuesto, disminuyendo aquellos no enajenados y que no participen en la posibilidad de obtener premios.
 
-En tratándose de rifas, sorteos, loterías, que realicen fuera del territorio del Estado, se considerará únicamente el valor de los boletos, billetes, contraseñas, documentos, objetos registros o cualquier otro comprobante que se haya vendido dentro del Estado.
+b) En tratándose de rifas, sorteos, loterías, que realicen fuera del territorio del Estado, se considerará únicamente el valor de los boletos, billetes, contraseñas, documentos, objetos registros o cualquier otro comprobante que se haya vendido dentro del Estado.
 
-En el caso de los juegos con máquinas de sistemas, programas automatizados o computarizados, serán los ingresos obtenidos provenientes del cobro por la participación de los jugadores.
+c) En el caso de los juegos con máquinas de sistemas, programas automatizados o computarizados, serán los ingresos obtenidos provenientes del cobro por la participación de los jugadores.
 
-En el caso de apuestas, juegos con apuesta, o sorteos en los que se apueste, se considerará como valor el monto total de las apuestas.
+d) En el caso de apuestas, juegos con apuesta, o sorteos en los que se apueste, se considerará como valor el monto total de las apuestas.
 
 Tratándose de apuestas, los juegos con apuesta o sorteos en lo que se apueste; en los que la apuesta se realice mediante fichas, tarjetas, contraseñas o cualquier otro comprobante, así como a través de bandas magnéticas, dispositivos electrónicos u objetos similares, que se utilicen para apostar en sustitución de cantidades de dinero y sean aceptadas para esos fines por la persona que realice el juego o sorteo de que se trate, se considerará como valor el total de las cantidades equivalentes en moneda nacional que amparen dichos medios.
 
@@ -277,9 +277,9 @@ Se considerará también como valor de los actos o actividades realizados, el to
 
 *REFORMADA, P.O. 19 DE DICIEMBRE DE 2020*
 
-Para los sujetos señalados en la fracción II del artículo 16 de esta Ley, se considerará el monto total del premio en efectivo, o el valor del bien en que consista el premio determinado por el organizador del concurso, sorteo, rifa, lotería, apuestas, juegos con apuestas, juegos con máquinas de sistemas programas automatizados o computarizados, o en su defecto, el valor de avalúo practicado por perito autorizado en la materia, a solicitud de la autoridad fiscal.
+II. Para los sujetos señalados en la fracción II del artículo 16 de esta Ley, se considerará el monto total del premio en efectivo, o el valor del bien en que consista el premio determinado por el organizador del concurso, sorteo, rifa, lotería, apuestas, juegos con apuestas, juegos con máquinas de sistemas programas automatizados o computarizados, o en su defecto, el valor de avalúo practicado por perito autorizado en la materia, a solicitud de la autoridad fiscal.
 
-(DEROGADA, P.O. 19 DE DICIEMBRE DE 2020)
+III. (DEROGADA, P.O. 19 DE DICIEMBRE DE 2020)
 
 *[N. DE E. PERTENECE AL ARTÍCULO, P.O. 27 DE DICIEMBRE DE 2006]*
 
@@ -305,11 +305,11 @@ Para efectos del cálculo para la determinación de este impuesto se estará a l
 
 *REFORMADA, P.O. 19 DE DICIEMBRE DE 2020*
 
-Por la organización, administración, explotación, realización o celebración, de rifas, sorteos, loterías, apuestas, juegos con apuestas, juegos con máquinas de sistemas, programas automatizados o computarizados, concursos de cualquier índole; el impuesto se determinará aplicando la tasa del 5% al valor de la base del impuesto, a que se refiere la fracción I del artículo anterior, y
+I. Por la organización, administración, explotación, realización o celebración, de rifas, sorteos, loterías, apuestas, juegos con apuestas, juegos con máquinas de sistemas, programas automatizados o computarizados, concursos de cualquier índole; el impuesto se determinará aplicando la tasa del 5% al valor de la base del impuesto, a que se refiere la fracción I del artículo anterior, y
 
 *REFORMADA, P.O. 19 DE DICIEMBRE DE 2020*
 
-Por la obtención de premios en efectivo o en especie, derivados de la participación en rifas, sorteos, loterías, apuestas, juegos con apuestas, juegos con máquinas de sistemas programas automatizados o computarizados, concursos de cualquier índole; el impuesto se determinará aplicando la tasa del 6% al valor de la base gravable, a que se refiere la fracción II del artículo anterior.
+II. Por la obtención de premios en efectivo o en especie, derivados de la participación en rifas, sorteos, loterías, apuestas, juegos con apuestas, juegos con máquinas de sistemas programas automatizados o computarizados, concursos de cualquier índole; el impuesto se determinará aplicando la tasa del 6% al valor de la base gravable, a que se refiere la fracción II del artículo anterior.
 
 ###### Artículo 19.
 
@@ -331,25 +331,25 @@ En los casos de premios en especie, el contribuyente deberá proveer al retenedo
 
 Son obligaciones de los contribuyentes de este impuesto:
 
-Quienes exploten o realicen estas actividades habitualmente.
+I. Quienes exploten o realicen estas actividades habitualmente.
 
-Solicitar su inscripción en el Registro de Contribuyentes de la Secretaría de Finanzas del Estado; utilizando para el efecto la forma aprobada; las personas morales están obligadas a entregar una copia del acta o documento constitutivo. La Secretaría de Finanzas podrá inscribir de oficio a los contribuyentes, cuando tenga a su disposición informes o documentos que demuestren que realizan actividades gravadas con este impuesto.
+a) Solicitar su inscripción en el Registro de Contribuyentes de la Secretaría de Finanzas del Estado; utilizando para el efecto la forma aprobada; las personas morales están obligadas a entregar una copia del acta o documento constitutivo. La Secretaría de Finanzas podrá inscribir de oficio a los contribuyentes, cuando tenga a su disposición informes o documentos que demuestren que realizan actividades gravadas con este impuesto.
 
-Calcular y retener el impuesto que corresponda a los premios pagados, o entregados, y enterarlo en las oficinas autorizadas mediante las formas aprobadas dentro de los plazos establecidos.
+b) Calcular y retener el impuesto que corresponda a los premios pagados, o entregados, y enterarlo en las oficinas autorizadas mediante las formas aprobadas dentro de los plazos establecidos.
 
-Proporcionar al interesado la constancia de retenciones del impuesto causado.
+c) Proporcionar al interesado la constancia de retenciones del impuesto causado.
 
-Presentar declaraciones mensualmente en las oficinas autorizadas mediante las formas aprobadas, en las que incluirán el impuesto retenido y, en su caso, el que corresponda por su propia actividad.
+d) Presentar declaraciones mensualmente en las oficinas autorizadas mediante las formas aprobadas, en las que incluirán el impuesto retenido y, en su caso, el que corresponda por su propia actividad.
 
-Cuando los sujetos realicen eventos en varios establecimientos acumularán la información de todos ellos en la declaración que corresponda a su domicilio fiscal en el Estado.
+e) Cuando los sujetos realicen eventos en varios establecimientos acumularán la información de todos ellos en la declaración que corresponda a su domicilio fiscal en el Estado.
 
-Manifestar ante la autoridad fiscal competente, las reglas para la celebración de las actividades objeto de este impuesto, antes de que inicie la distribución de los boletos o cualquier otro comprobante que permita participar en las mismas. En caso de que se hagan modificaciones a las citadas reglas, deberá dar aviso a más tardar quince días antes de que se celebren dichas actividades.
+f) Manifestar ante la autoridad fiscal competente, las reglas para la celebración de las actividades objeto de este impuesto, antes de que inicie la distribución de los boletos o cualquier otro comprobante que permita participar en las mismas. En caso de que se hagan modificaciones a las citadas reglas, deberá dar aviso a más tardar quince días antes de que se celebren dichas actividades.
 
-Conservar a disposición de las autoridades fiscales y exhibir cuando se les solicite, la documentación comprobatoria de los eventos realizados y del pago del impuesto que corresponda, en los términos del Código Fiscal del Estado.
+g) Conservar a disposición de las autoridades fiscales y exhibir cuando se les solicite, la documentación comprobatoria de los eventos realizados y del pago del impuesto que corresponda, en los términos del Código Fiscal del Estado.
 
-Si los premios ofrecidos consisten en bienes distintos de dinero, señalarán en moneda nacional el valor de los mismos, y
+h) Si los premios ofrecidos consisten en bienes distintos de dinero, señalarán en moneda nacional el valor de los mismos, y
 
-Tratándose de explotadores eventuales tendrán las obligaciones señaladas en los incisos c), f), g) y h) de la fracción anterior; además, la de garantizar el interés fiscal por el importe estimado de los impuestos que se puedan causar; para este efecto la autoridad fiscal fijará bajo su responsabilidad el importe de la garantía.
+II. Tratándose de explotadores eventuales tendrán las obligaciones señaladas en los incisos c), f), g) y h) de la fracción anterior; además, la de garantizar el interés fiscal por el importe estimado de los impuestos que se puedan causar; para este efecto la autoridad fiscal fijará bajo su responsabilidad el importe de la garantía.
 
 ###### Artículo 19 TER.
 
@@ -427,13 +427,13 @@ Los operadores de los establecimientos en donde se realicen los juegos con apues
 
 Serán responsables solidarios del impuesto, en adición al operador del establecimiento en que se realicen los juegos y concursos o en los que se instalen las máquinas de juegos, cualquiera de las siguientes personas físicas o morales, cuando no sean ellas quienes reciban los pagos del contribuyente:
 
-Las que organicen, administren, exploten o patrocinen los juegos referidos en el artículo 19 QUINQUE;
+I. Las que organicen, administren, exploten o patrocinen los juegos referidos en el artículo 19 QUINQUE;
 
-Los arrendatarios de los establecimientos en los que se realice los juegos o concursos a que se refiere el artículo 19 QUINQUE;
+II. Los arrendatarios de los establecimientos en los que se realice los juegos o concursos a que se refiere el artículo 19 QUINQUE;
 
-Las que reciban cantidades a fin de permitir a terceros la participación en los juegos objeto del presente impuesto, y
+III. Las que reciban cantidades a fin de permitir a terceros la participación en los juegos objeto del presente impuesto, y
 
-Los propietarios o legítimos poseedores de las máquinas de juegos a que se refiere esta sección.
+IV. Los propietarios o legítimos poseedores de las máquinas de juegos a que se refiere esta sección.
 
 ###### Artículo 19 DUODECIES.
 
@@ -449,9 +449,9 @@ De los ingresos obtenidos por este impuesto, el Ejecutivo del Estado, en base a 
 
 Son objeto de este impuesto:
 
-Las erogaciones en efectivo o en especie, por concepto de remuneraciones al trabajo personal subordinado, por los servicios prestados dentro del territorio del Estado, bajo la dirección o dependencia de un patrón o de un tercero que actúe en su nombre, aun cuando cualesquiera de los sujetos mencionados en esta fracción, o todos ellos, tengan su domicilio fuera de la Entidad, y
+I. Las erogaciones en efectivo o en especie, por concepto de remuneraciones al trabajo personal subordinado, por los servicios prestados dentro del territorio del Estado, bajo la dirección o dependencia de un patrón o de un tercero que actúe en su nombre, aun cuando cualesquiera de los sujetos mencionados en esta fracción, o todos ellos, tengan su domicilio fuera de la Entidad, y
 
-Las erogaciones en efectivo o en especie por concepto de remuneraciones al trabajo personal, por los servicios prestados dentro del territorio del Estado, aún cuando los prestadores del servicio o los beneficiarios del mismo, o ambos, tenga su domicilio fuera de la Entidad.
+II. Las erogaciones en efectivo o en especie por concepto de remuneraciones al trabajo personal, por los servicios prestados dentro del territorio del Estado, aún cuando los prestadores del servicio o los beneficiarios del mismo, o ambos, tenga su domicilio fuera de la Entidad.
 
 Entiéndase por efectivo todo pago que sea realizado en efectivo, cheque, transferencia o cualquier otro medio de pago.
 
@@ -497,9 +497,9 @@ La obligación de presentar la declaración mensual subsistirá aún cuando no h
 
 Cuando con posterioridad a la presentación de la declaración mensual de pago, el contribuyente compruebe que cubrió en exceso el monto de este impuesto, podrá optar por:
 
-Solicitar la devolución de la cantidad pagada indebidamente, o
+I. Solicitar la devolución de la cantidad pagada indebidamente, o
 
-Compensar las cantidades que tenga a su favor contra el importe que deba enterar en el mes siguiente.
+II. Compensar las cantidades que tenga a su favor contra el importe que deba enterar en el mes siguiente.
 
 ###### Artículo 25.
 
@@ -509,33 +509,33 @@ Los sujetos de este impuesto están obligados a:
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2012*
 
-Registrarse ante la oficina recaudadora correspondiente a su domicilio fiscal, dentro de los quince días hábiles siguientes a la fecha de inicio de sus operaciones, mediante los formatos que para el efecto expida la Secretaría de Finanzas; las personas morales y las personas físicas, acreditarán esta condición ante la autoridad fiscal estatal, mediante exhibición de la solicitud de inscripción en el registro federal de contribuyentes presentada ante la Secretaría de Hacienda y Crédito Público. En el entendido que las personas morales presentarán además, su acta constitutiva protocolizada ante fedatario, debidamente inscrita en el Registro Público de la Propiedad con los registros que marca la ley. Los fedatarios públicos comunicarán a la autoridad fiscal estatal la constitución de dichas personas morales;
+I. Registrarse ante la oficina recaudadora correspondiente a su domicilio fiscal, dentro de los quince días hábiles siguientes a la fecha de inicio de sus operaciones, mediante los formatos que para el efecto expida la Secretaría de Finanzas; las personas morales y las personas físicas, acreditarán esta condición ante la autoridad fiscal estatal, mediante exhibición de la solicitud de inscripción en el registro federal de contribuyentes presentada ante la Secretaría de Hacienda y Crédito Público. En el entendido que las personas morales presentarán además, su acta constitutiva protocolizada ante fedatario, debidamente inscrita en el Registro Público de la Propiedad con los registros que marca la ley. Los fedatarios públicos comunicarán a la autoridad fiscal estatal la constitución de dichas personas morales;
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2012*
 
-Presentar aviso ante las mismas autoridades, dentro de los quince días hábiles siguientes de ocurrido uno o varios de los eventos como: cambio de nombre, denominación o razón social; cambio de domicilio; sustitución patronal; suspensión, reanudación o terminación de actividades; aumento, disminución de obligaciones; suspensión, reanudación de operaciones; apertura, cierre de sucursal; escisión, fusión, liquidación de sociedades; clausura definitiva; cancelación de registro federal de contribuyentes; corregir, aclarar o modificar cualquier información presentada a la autoridad;
+II. Presentar aviso ante las mismas autoridades, dentro de los quince días hábiles siguientes de ocurrido uno o varios de los eventos como: cambio de nombre, denominación o razón social; cambio de domicilio; sustitución patronal; suspensión, reanudación o terminación de actividades; aumento, disminución de obligaciones; suspensión, reanudación de operaciones; apertura, cierre de sucursal; escisión, fusión, liquidación de sociedades; clausura definitiva; cancelación de registro federal de contribuyentes; corregir, aclarar o modificar cualquier información presentada a la autoridad;
 
-Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto dentro de los plazos y en los lugares señalados al efecto;
+III. Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto dentro de los plazos y en los lugares señalados al efecto;
 
-Llevar un registro acorde con sus sistemas de contabilidad, en el que consignarán tanto el monto de las erogaciones realizadas para remunerar el trabajo personal subordinado en el Estado, como los conceptos por los cuales se efectuaron tales erogaciones;
+IV. Llevar un registro acorde con sus sistemas de contabilidad, en el que consignarán tanto el monto de las erogaciones realizadas para remunerar el trabajo personal subordinado en el Estado, como los conceptos por los cuales se efectuaron tales erogaciones;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-En el caso de que dos o más establecimientos se encuentren ubicados en la misma localidad, el contribuyente deberá señalarlos todos en el aviso de inscripción, indicando el que deberá considerarse como domicilio para efectos fiscales;
+V. En el caso de que dos o más establecimientos se encuentren ubicados en la misma localidad, el contribuyente deberá señalarlos todos en el aviso de inscripción, indicando el que deberá considerarse como domicilio para efectos fiscales;
 
 *REFORMADA, P.O. 19 DE DICIEMBRE DE 2015*
 
-En el caso de que los contribuyentes de este impuesto gocen de incentivo y/o beneficio fiscal, deberán cumplir con todas las obligaciones que se le imponen para gozar de ese beneficio;
+VI. En el caso de que los contribuyentes de este impuesto gocen de incentivo y/o beneficio fiscal, deberán cumplir con todas las obligaciones que se le imponen para gozar de ese beneficio;
 
 *REFORMADA, P.O. 19 DE DICIEMBRE DE 2015*
 
-Presentar mediante dictamen emitido por contador público autorizado, la determinación del pago del Impuesto sobre Erogaciones por Remuneraciones al Trabajo Personal, cuando se trate de contribuyentes que hayan realizado pagos a más de doscientos trabajadores en promedio mensual o contribuyentes que hayan erogado más de diez millones de pesos por este concepto en el ejercicio fiscal, debiendo presentar, el dictamen a más tardar el 30 de junio del ejercicio inmediato posterior al que se dictamina en los términos de los Códigos Fiscal de la Federación y del Estado y de las reglas de carácter general, que para tales efectos expidan las autoridades fiscales.
+VII. Presentar mediante dictamen emitido por contador público autorizado, la determinación del pago del Impuesto sobre Erogaciones por Remuneraciones al Trabajo Personal, cuando se trate de contribuyentes que hayan realizado pagos a más de doscientos trabajadores en promedio mensual o contribuyentes que hayan erogado más de diez millones de pesos por este concepto en el ejercicio fiscal, debiendo presentar, el dictamen a más tardar el 30 de junio del ejercicio inmediato posterior al que se dictamina en los términos de los Códigos Fiscal de la Federación y del Estado y de las reglas de carácter general, que para tales efectos expidan las autoridades fiscales.
 
 En el caso de que en el Dictamen se determinen diferencias de impuestos a pagar, estas deberán enterarse mediante declaración complementaria en las oficinas autorizadas dentro de los diez días siguientes posteriores a la presentación del dictamen, y
 
 *ADICIONADA, P.O. 19 DE DICIEMBRE DE 2015*
 
-Deberán remitir tal y como se realiza ante el Servicio de Administración Tributaria, al momento de su emisión, el comprobante fiscal digital por Internet respectivo, a través de los mecanismos digitales que para tal efecto determine la Secretaría de Finanzas en su portal electrónico, mediante el instructivo que para el caso emita, siendo éste de carácter general, con el objeto de que la Secretaría de Finanzas proceda a validar el cumplimiento del pago de la contribución del impuesto sobre erogaciones por remuneraciones al trabajo personal.
+VIII. Deberán remitir tal y como se realiza ante el Servicio de Administración Tributaria, al momento de su emisión, el comprobante fiscal digital por Internet respectivo, a través de los mecanismos digitales que para tal efecto determine la Secretaría de Finanzas en su portal electrónico, mediante el instructivo que para el caso emita, siendo éste de carácter general, con el objeto de que la Secretaría de Finanzas proceda a validar el cumplimiento del pago de la contribución del impuesto sobre erogaciones por remuneraciones al trabajo personal.
 
 ###### Artículo 26.
 
@@ -549,33 +549,33 @@ Las autoridades fiscales podrán determinar y liquidar, incluso presuntivamente,
 
 Se exceptúan del pago del Impuesto Sobre Erogaciones por Remuneraciones al Trabajo Personal:
 
-Las erogaciones que se efectúen por concepto de:
+I. Las erogaciones que se efectúen por concepto de:
 
-Aportaciones del patrón al fondo de ahorro constituido a favor de sus trabajadores, ayuda o vales para despensa y vales de restaurantes, alimentación, pagos de membresías o mantenimiento de clubes sociales o deportivos, pago de colegiaturas y becas para trabajadores o para sus hijos, seguro de vida, seguro de gastos médicos mayores, gastos y honorarios médicos y arrendamiento financiero de vehículos para los trabajadores.
+a) Aportaciones del patrón al fondo de ahorro constituido a favor de sus trabajadores, ayuda o vales para despensa y vales de restaurantes, alimentación, pagos de membresías o mantenimiento de clubes sociales o deportivos, pago de colegiaturas y becas para trabajadores o para sus hijos, seguro de vida, seguro de gastos médicos mayores, gastos y honorarios médicos y arrendamiento financiero de vehículos para los trabajadores.
 
-Indemnizaciones por la rescisión o terminación de la relación laboral.
+b) Indemnizaciones por la rescisión o terminación de la relación laboral.
 
-Indemnizaciones por riesgos de trabajo y enfermedades profesionales que se concedan de acuerdo a las leyes o contratos respectivos.
+c) Indemnizaciones por riesgos de trabajo y enfermedades profesionales que se concedan de acuerdo a las leyes o contratos respectivos.
 
-Pensiones y jubilaciones en los casos de invalidez, vejez, cesantía en edad avanzada y muerte.
+d) Pensiones y jubilaciones en los casos de invalidez, vejez, cesantía en edad avanzada y muerte.
 
-Viáticos y gastos de representación efectivamente erogados por cuenta del patrón y que hayan sido debidamente comprobados en los mismos términos que, para su deducibilidad, requiere la Ley del Impuesto sobre la Renta.
+e) Viáticos y gastos de representación efectivamente erogados por cuenta del patrón y que hayan sido debidamente comprobados en los mismos términos que, para su deducibilidad, requiere la Ley del Impuesto sobre la Renta.
 
-Participaciones de los trabajadores en las utilidades de las empresas.
+f) Participaciones de los trabajadores en las utilidades de las empresas.
 
-Aportaciones al Instituto Mexicano del Seguro Social (IMSS), al Instituto del Fondo Nacional para la Vivienda de los Trabajadores (INFONAVIT), al Instituto de Seguridad y Servicios Sociales para los Trabajadores al Servicio del Estado (ISSSTE), al Instituto de Pensiones del Estado (IPE), y las del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas (ISSFAM), de las cuotas a cargo del patrón.
+g) Aportaciones al Instituto Mexicano del Seguro Social (IMSS), al Instituto del Fondo Nacional para la Vivienda de los Trabajadores (INFONAVIT), al Instituto de Seguridad y Servicios Sociales para los Trabajadores al Servicio del Estado (ISSSTE), al Instituto de Pensiones del Estado (IPE), y las del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas (ISSFAM), de las cuotas a cargo del patrón.
 
-Gastos funerarios.
+h) Gastos funerarios.
 
-El ahorro cuando se integra por una cantidad semanaria, quincenal o mensual igual del trabajador y del patrón; si se constituye en forma diversa o puede el trabajador retirarlo más de dos veces al año, integrará salario.
+i) El ahorro cuando se integra por una cantidad semanaria, quincenal o mensual igual del trabajador y del patrón; si se constituye en forma diversa o puede el trabajador retirarlo más de dos veces al año, integrará salario.
 
-Las cantidades aportadas para fines sociales, considerándose como tales las entregadas para constituir fondos de algún plan de pensiones establecido por el patrón o derivado de contratación colectiva. Los planes de pensiones serán sólo los que reúnan los requisitos que establezca la Comisión Nacional del Sistema de Ahorro para el Retiro.
+j) Las cantidades aportadas para fines sociales, considerándose como tales las entregadas para constituir fondos de algún plan de pensiones establecido por el patrón o derivado de contratación colectiva. Los planes de pensiones serán sólo los que reúnan los requisitos que establezca la Comisión Nacional del Sistema de Ahorro para el Retiro.
 
 Para que los conceptos mencionados se exenten deberán estar debidamente registrados en la contabilidad del patrón;
 
-Las erogaciones que efectúen:
+II. Las erogaciones que efectúen:
 
-Las instituciones de asistencia o de beneficencia autorizadas por las leyes de la materia, así como las sociedades o asociaciones civiles autorizadas para recibir donativos en los términos de la Ley del Impuesto Sobre la Renta que, sin designar individualmente a los beneficiarios, tengan como actividades las que a continuación se señalan:
+a) Las instituciones de asistencia o de beneficencia autorizadas por las leyes de la materia, así como las sociedades o asociaciones civiles autorizadas para recibir donativos en los términos de la Ley del Impuesto Sobre la Renta que, sin designar individualmente a los beneficiarios, tengan como actividades las que a continuación se señalan:
 
 1\. Atención a personas que, por sus carencias socioeconómicas o por problemas de invalidez, se vean impedidas para satisfacer sus requerimientos básicos de subsistencia y desarrollo.
 
@@ -591,27 +591,27 @@ Las instituciones de asistencia o de beneficencia autorizadas por las leyes de l
 
 5\. La rehabilitación de fármaco-dependientes de escasos recursos.
 
-Ejidos y comunidades.
+b) Ejidos y comunidades.
 
-Uniones de ejidos y de comunidades.
+c) Uniones de ejidos y de comunidades.
 
-La empresa social constituida por avecindados, ejidatarios o hijos de éstos, así como las sociedades de solidaridad social y las empresas integradoras de éstas que se constituyan en los términos de la ley de la materia.
+d) La empresa social constituida por avecindados, ejidatarios o hijos de éstos, así como las sociedades de solidaridad social y las empresas integradoras de éstas que se constituyan en los términos de la ley de la materia.
 
-Asociaciones rurales de interés colectivo.
+e) Asociaciones rurales de interés colectivo.
 
-Unidad agrícola industrial de la mujer campesina.
+f) Unidad agrícola industrial de la mujer campesina.
 
 *REFORMADO, P.O. 4 DE DICIEMBRE DE 2014*
 
-Colonias agrícolas y ganaderas;
+g) Colonias agrícolas y ganaderas;
 
 *REFORMADA, P.O. 4 DE DICIEMBRE DE 2014*
 
-Los pagos realizados a personas físicas por la prestación de su trabajo personal independiente por el cual se deba pagar y, en su caso, retener el Impuesto al Valor Agregado, y
+III. Los pagos realizados a personas físicas por la prestación de su trabajo personal independiente por el cual se deba pagar y, en su caso, retener el Impuesto al Valor Agregado, y
 
 *ADICIONADA, P.O. 4 DE DICIEMBRE DE 2014*
 
-El patrón que contrate a personas que padezcan discapacidad motriz y que para superarla requieran usar permanentemente prótesis, muletas o sillas de ruedas; mental; auditiva o de lenguaje, en un ochenta por ciento o más de la capacidad normal, o tratándose de débiles visuales en el mismo porcentaje, podrá deducir de sus ingresos, un monto equivalente al cien por ciento del impuesto causado por la remuneración del trabajador con alguna de las discapacidades citadas; el cual deberá acreditar mediante certificado de discapacidad que expida la Secretaría de Salud y apegarse al procedimiento que emita la Secretaría para la obtención de dichos estímulos.
+IV. El patrón que contrate a personas que padezcan discapacidad motriz y que para superarla requieran usar permanentemente prótesis, muletas o sillas de ruedas; mental; auditiva o de lenguaje, en un ochenta por ciento o más de la capacidad normal, o tratándose de débiles visuales en el mismo porcentaje, podrá deducir de sus ingresos, un monto equivalente al cien por ciento del impuesto causado por la remuneración del trabajador con alguna de las discapacidades citadas; el cual deberá acreditar mediante certificado de discapacidad que expida la Secretaría de Salud y apegarse al procedimiento que emita la Secretaría para la obtención de dichos estímulos.
 
 *ADICIONADO, P.O. 26 DE MAYO DE 2015*
 
@@ -745,15 +745,15 @@ Los prestadores de servicios de hospedaje deberán calcular el impuesto y trasla
 
 *REFORMADA, P.O. 4 DE JULIO DE 2020*
 
-Tratándose de personas físicas, a más tardar el día 19 siguiente al mes en que se retuvo el impuesto;
+I. Tratándose de personas físicas, a más tardar el día 19 siguiente al mes en que se retuvo el impuesto;
 
 *REFORMADA, P.O. 4 DE JULIO DE 2020*
 
-Tratándose de personas morales a más tardar el día 17 siguiente al mes en que se retuvo el impuesto, y
+II. Tratándose de personas morales a más tardar el día 17 siguiente al mes en que se retuvo el impuesto, y
 
 *ADICIONADA, P.O. 4 DE JULIO DE 2020*
 
-Tratándose de personas físicas o morales obligadas a retener y enterar el impuesto en términos del párrafo último del artículo 29 de este capítulo, a más tardar el día 17 siguiente al mes en que se cause y retenga el impuesto.
+III. Tratándose de personas físicas o morales obligadas a retener y enterar el impuesto en términos del párrafo último del artículo 29 de este capítulo, a más tardar el día 17 siguiente al mes en que se cause y retenga el impuesto.
 
 *DEROGADO QUINTO PÁRRAFO, P.O. 22 DE ABRIL DE 2022*
 
@@ -765,21 +765,21 @@ Para el cumplimiento oportuno de las obligaciones establecidas en el artículo a
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 1999*
 
-Presentar ante la Secretaría de Finanzas del Estado o ante la oficina recaudadora correspondiente a su domicilio, el aviso de inscripción dentro de los quince días hábiles siguientes a la fecha de inicio de sus operaciones, mediante los formatos que para el efecto apruebe la Secretaría de Finanzas;
+I. Presentar ante la Secretaría de Finanzas del Estado o ante la oficina recaudadora correspondiente a su domicilio, el aviso de inscripción dentro de los quince días hábiles siguientes a la fecha de inicio de sus operaciones, mediante los formatos que para el efecto apruebe la Secretaría de Finanzas;
 
-Presentar aviso ante las mismas autoridades, dentro de los 15 días hábiles siguientes de ocurrido uno o varios de los eventos como cambio de nombre, denominación o razón social, cambio de domicilio, sustitución patronal, suspensión de actividades o cualquier otra modificación a los datos aportados en el documento de empadronamiento;
-
-*REFORMADA, P.O. 19 DE DICIEMBRE DE 2015*
-
-Llevar la contabilidad de sus operaciones en los registros correspondientes, en los términos y características fijadas por la legislación federal aplicable aún cuando conforme a estas no se tenga obligación de llevarla;
+II. Presentar aviso ante las mismas autoridades, dentro de los 15 días hábiles siguientes de ocurrido uno o varios de los eventos como cambio de nombre, denominación o razón social, cambio de domicilio, sustitución patronal, suspensión de actividades o cualquier otra modificación a los datos aportados en el documento de empadronamiento;
 
 *REFORMADA, P.O. 19 DE DICIEMBRE DE 2015*
 
-El padrón de contribuyentes estará a cargo de la Secretaría de Finanzas del Estado de San Luis Potosí, el cual se conformará con la clave del registro federal de contribuyentes, y
+III. Llevar la contabilidad de sus operaciones en los registros correspondientes, en los términos y características fijadas por la legislación federal aplicable aún cuando conforme a estas no se tenga obligación de llevarla;
+
+*REFORMADA, P.O. 19 DE DICIEMBRE DE 2015*
+
+IV. El padrón de contribuyentes estará a cargo de la Secretaría de Finanzas del Estado de San Luis Potosí, el cual se conformará con la clave del registro federal de contribuyentes, y
 
 *ADICIONADA, P.O. 19 DE DICIEMBRE DE 2015*
 
-Deberán remitir tal y como se realiza ante el Servicio de Administración Tributaria, al momento de su emisión, el comprobante fiscal digital por Internet respectivo, a través de los mecanismos digitales que para tal efecto determine la Secretaría de Finanzas en su portal electrónico, mediante el instructivo que para su caso emita, siendo éste de carácter general, con el objeto de que la Secretaría de Finanzas proceda a validar el cumplimiento del pago de la contribución del impuesto sobre servicios de hospedaje.
+V. Deberán remitir tal y como se realiza ante el Servicio de Administración Tributaria, al momento de su emisión, el comprobante fiscal digital por Internet respectivo, a través de los mecanismos digitales que para tal efecto determine la Secretaría de Finanzas en su portal electrónico, mediante el instructivo que para su caso emita, siendo éste de carácter general, con el objeto de que la Secretaría de Finanzas proceda a validar el cumplimiento del pago de la contribución del impuesto sobre servicios de hospedaje.
 
 ###### Artículo 36.
 
@@ -801,31 +801,31 @@ Los impuestos ecológicos son aquellos que recaen sobre bienes o servicios conta
 
 En materia de impuestos ecológicos se entenderá como:
 
-Base gravable: Monto gravable sobre el cual se determina el pago del impuesto;
+I. Base gravable: Monto gravable sobre el cual se determina el pago del impuesto;
 
-Cedula de Operación: Reporte de las emisiones y transferencias de las fuentes fijas de compuestos y gases efecto invernadero.
+II. Cedula de Operación: Reporte de las emisiones y transferencias de las fuentes fijas de compuestos y gases efecto invernadero.
 
-Código: Código Fiscal del Estado de San Luis Potosí.
-
-*REFORMADA, P.O. 7 DE JUNIO DE 2024*
-
-Emisión: La descarga directa a la atmósfera de toda sustancia o energía incluyendo, pero no limitándose a olores, partículas, vapores, gases o cualquiera de sus combinaciones.
-
-Estado: Territorio en el que es aplicable esta Ley y su delimitación territorial conforme a lo establecido en la Constitución Política del Estado Libre y Soberano de San Luis Potosí;
-
-Fuentes fijas: Son las fuentes industriales estacionarias que generan emisiones desde puntos estacionarios (por ejemplo, chimeneas o respiraderos);
-
-Ley de Hacienda: Ley de Hacienda para el Estado de San Luis Potosí;
-
-Objeto: Actividad o cosa que la Ley de Hacienda señala como el motivo del gravamen, de tal manera que se considera como hecho generador del impuesto;
-
-Secretaría de Ecología y Gestión Ambiental: La Secretaría encargada de la formulación, ejecución y evaluación de la política en materia de conservación ecológica, biodiversidad y protección al medio ambiente en el Estado;
-
-Secretaría: La Secretaría de Finanzas del Poder Ejecutivo del Estado de San Luis Potosí, y
+III. Código: Código Fiscal del Estado de San Luis Potosí.
 
 *REFORMADA, P.O. 7 DE JUNIO DE 2024*
 
-Sujeto o sujetos: Las Personas físicas, personas morales, la Federación, el Estado y los Municipios, los organismos descentralizados federales, estatales y municipales, las empresas de participación estatal mayoritaria de carácter federal y estatal, las empresas de participación municipal mayoritaria, los fideicomisos constituidos por dependencias y entidades de la Administración Pública Federal, por el Estado y por los municipios, así como las personas de derecho público con autonomía derivada de la Constitución Federal o del Estado que conforme a la ley se encuentren ubicadas en las hipótesis normativas como obligadas al pago de contribuciones.
+IV. Emisión: La descarga directa a la atmósfera de toda sustancia o energía incluyendo, pero no limitándose a olores, partículas, vapores, gases o cualquiera de sus combinaciones.
+
+V. Estado: Territorio en el que es aplicable esta Ley y su delimitación territorial conforme a lo establecido en la Constitución Política del Estado Libre y Soberano de San Luis Potosí;
+
+VI. Fuentes fijas: Son las fuentes industriales estacionarias que generan emisiones desde puntos estacionarios (por ejemplo, chimeneas o respiraderos);
+
+VII. Ley de Hacienda: Ley de Hacienda para el Estado de San Luis Potosí;
+
+VIII. Objeto: Actividad o cosa que la Ley de Hacienda señala como el motivo del gravamen, de tal manera que se considera como hecho generador del impuesto;
+
+IX. Secretaría de Ecología y Gestión Ambiental: La Secretaría encargada de la formulación, ejecución y evaluación de la política en materia de conservación ecológica, biodiversidad y protección al medio ambiente en el Estado;
+
+X. Secretaría: La Secretaría de Finanzas del Poder Ejecutivo del Estado de San Luis Potosí, y
+
+*REFORMADA, P.O. 7 DE JUNIO DE 2024*
+
+XI. Sujeto o sujetos: Las Personas físicas, personas morales, la Federación, el Estado y los Municipios, los organismos descentralizados federales, estatales y municipales, las empresas de participación estatal mayoritaria de carácter federal y estatal, las empresas de participación municipal mayoritaria, los fideicomisos constituidos por dependencias y entidades de la Administración Pública Federal, por el Estado y por los municipios, así como las personas de derecho público con autonomía derivada de la Constitución Federal o del Estado que conforme a la ley se encuentren ubicadas en las hipótesis normativas como obligadas al pago de contribuciones.
 
 ##### Sección SEGUNDA · IMPUESTO POR LA EMISION DE GASES CONTAMINANTES A LA ATMOSFERA
 
@@ -967,39 +967,39 @@ Con relación al ejercicio del notariado, se causarán los siguientes derechos e
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por el pago de examen teórico y práctico para la función notarial, 330;
+I. Por el pago de examen teórico y práctico para la función notarial, 330;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por cada FIAT que expida el Ejecutivo para el ejercicio del notariado, 330;
+II. Por cada FIAT que expida el Ejecutivo para el ejercicio del notariado, 330;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 1999*
 
-Por los servicios de revisión y autorización del protocolo de los notarios públicos se pagará el derecho conforme a las cuotas que a continuación se establecen:
+III. Por los servicios de revisión y autorización del protocolo de los notarios públicos se pagará el derecho conforme a las cuotas que a continuación se establecen:
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por la razón de apertura, 15.11.
+a) Por la razón de apertura, 15.11.
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por la razón de cierre y su autorización, 13.18.
+b) Por la razón de cierre y su autorización, 13.18.
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por el registro de nombramiento, sello y firma, se pagarán 5.26, respectivamente;
+IV. Por el registro de nombramiento, sello y firma, se pagarán 5.26, respectivamente;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por registro de convenios entre notarios, corredores públicos, o entre ambos, se pagarán 17.15;
+V. Por registro de convenios entre notarios, corredores públicos, o entre ambos, se pagarán 17.15;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por registro de nuevo sello notarial, 9.35;
+VI. Por registro de nuevo sello notarial, 9.35;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por la expedición de certificados de existencia o no de testamentos públicos abiertos, cerrados o certificados, 2.09.
+VII. Por la expedición de certificados de existencia o no de testamentos públicos abiertos, cerrados o certificados, 2.09.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1999*
 
@@ -1013,89 +1013,89 @@ Por la legalización de actos de cualquier índole, se causarán los siguientes 
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por las que realice el Ejecutivo del Estado, en materia educativa, 0.55;
+I. Por las que realice el Ejecutivo del Estado, en materia educativa, 0.55;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por la constancia expedida a consecuencia de los servicios de búsqueda de actas en los libros que se encuentran concentrados en la Dirección del Registro Civil, se cobrarán 0.66;
+II. Por la constancia expedida a consecuencia de los servicios de búsqueda de actas en los libros que se encuentran concentrados en la Dirección del Registro Civil, se cobrarán 0.66;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por anotaciones marginales en actas del Registro Civil de juicios por sentencias, adopciones, divorcios, rectificaciones de actas, legitimaciones, matrimonios, defunciones, reconocimientos y las enmiendas administrativas, de conformidad a lo establecido en el artículo 136 de la Ley del Registro Civil, se cobrarán 2.2;
+III. Por anotaciones marginales en actas del Registro Civil de juicios por sentencias, adopciones, divorcios, rectificaciones de actas, legitimaciones, matrimonios, defunciones, reconocimientos y las enmiendas administrativas, de conformidad a lo establecido en el artículo 136 de la Ley del Registro Civil, se cobrarán 2.2;
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por la expedición de copias de actas certificadas del estado civil se pagarán derechos en UMA vigente, como sigue:
+IV. Por la expedición de copias de actas certificadas del estado civil se pagarán derechos en UMA vigente, como sigue:
 
 *REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
 
-Por la expedición de actas certificadas del Registro Civil en el interior del Estado a través de sus centros electrónicos o ventanillas se pagarán 0.71; si se expide a través de los centros electrónicos de cobro de la Secretaría de Finanzas se pagarán 0.71; si se expide a través de algún centro electrónico fuera del Estado se pagará 1.14; si se expide por las páginas web oficiales de Gobierno del Estado o del Gobierno Federal se pagará 0.90 y si se expide por el Archivo Histórico del Estado se pagará 0.5.
+a) Por la expedición de actas certificadas del Registro Civil en el interior del Estado a través de sus centros electrónicos o ventanillas se pagarán 0.71; si se expide a través de los centros electrónicos de cobro de la Secretaría de Finanzas se pagarán 0.71; si se expide a través de algún centro electrónico fuera del Estado se pagará 1.14; si se expide por las páginas web oficiales de Gobierno del Estado o del Gobierno Federal se pagará 0.90 y si se expide por el Archivo Histórico del Estado se pagará 0.5.
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por la expedición de copias certificadas fuera del estado, tramitadas por las diferentes direcciones del Registro Civil, o sus equivalentes de las entidades federativas, en términos del Acuerdo de Colaboración para solicitud, trámite y obtención de copias certificadas de actas del Registro Civil, celebrado entre el Gobierno de las Entidades Federativas de la República Mexicana entre sí, y la Secretaría de Gobernación, se cobrara 3.3.
+b) Por la expedición de copias certificadas fuera del estado, tramitadas por las diferentes direcciones del Registro Civil, o sus equivalentes de las entidades federativas, en términos del Acuerdo de Colaboración para solicitud, trámite y obtención de copias certificadas de actas del Registro Civil, celebrado entre el Gobierno de las Entidades Federativas de la República Mexicana entre sí, y la Secretaría de Gobernación, se cobrara 3.3.
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por la elaboración de apéndices de Reposición de Libros siniestrados, se cobrara 4.4.
+c) Por la elaboración de apéndices de Reposición de Libros siniestrados, se cobrara 4.4.
 
-(DEROGADO, P.O. 22 DE DICIEMBRE DE 2012)
+d) (DEROGADO, P.O. 22 DE DICIEMBRE DE 2012)
 
-(DEROGADO, P.O. 22 DE DICIEMBRE DE 2012)
-
-*REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
-
-Por la certificación de la copia fiel del libro duplicado se pagara 2.2;
+e) (DEROGADO, P.O. 22 DE DICIEMBRE DE 2012)
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por resolución de enmienda administrativa en actas del Registro Civil, de conformidad a lo establecido en el artículo 136 de la Ley del Registro Civil, se pagarán 5.26;
+V. Por la certificación de la copia fiel del libro duplicado se pagara 2.2;
+
+*REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
+
+VI. Por resolución de enmienda administrativa en actas del Registro Civil, de conformidad a lo establecido en el artículo 136 de la Ley del Registro Civil, se pagarán 5.26;
 
 *ADICIONADA, P.O. 24 DE DICIEMBRE DE 2025*
 
-Por resolución de rectificación administrativa en actas del registro civil de conformidad a lo establecido en el artículo 137 bis de la ley de registro civil se pagarán 10.52
+VII. Por resolución de rectificación administrativa en actas del registro civil de conformidad a lo establecido en el artículo 137 bis de la ley de registro civil se pagarán 10.52
 
 *REFORMADA, P.O. 24 DE DICIEMBRE DE 2025*
 
-Por anotación marginal de rectificación administrativa o enmienda administrativa en actas del Registro Civil se pagarán 0.85;
+VIII. Por anotación marginal de rectificación administrativa o enmienda administrativa en actas del Registro Civil se pagarán 0.85;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por envío de actas del Registro Civil fuera del Estado, pero dentro del país, se pagarán 6.83;
+IX. Por envío de actas del Registro Civil fuera del Estado, pero dentro del país, se pagarán 6.83;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por la expedición de constancias de inexistencia del acta de nacimiento se pagara 4.4;
+X. Por la expedición de constancias de inexistencia del acta de nacimiento se pagara 4.4;
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2017)
-
-*REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
-
-Por registro de exhorto, 0.37;
+XI. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2017)
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por la legalización de firmas en las tarifas de establecimientos turísticos de calidad, 2.62;
+XII. Por registro de exhorto, 0.37;
+
+*REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
+
+XIII. Por la legalización de firmas en las tarifas de establecimientos turísticos de calidad, 2.62;
 
 *REFORMADA, P.O. 19 DE DICIEMBRE DE 2015*
 
-La autorización de tarifas en los establecimientos mencionados en esta fracción se otorgará por la Dirección Estatal de Turismo, para cuyo efecto será necesaria la conformidad de los Servicios Coordinados de Salud Pública en el Estado;
+XIV. La autorización de tarifas en los establecimientos mencionados en esta fracción se otorgará por la Dirección Estatal de Turismo, para cuyo efecto será necesaria la conformidad de los Servicios Coordinados de Salud Pública en el Estado;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2017*
 
-Por la legalización de exhorto, legalización de firmas de notario y otras autoridades administrativas; 4.64;
+XV. Por la legalización de exhorto, legalización de firmas de notario y otras autoridades administrativas; 4.64;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por la impresión de copias certificadas de actas del estado civil de las personas, a través del sistema de Conexión Interestatal, se cobrara 2.2;
+XVI. Por la impresión de copias certificadas de actas del estado civil de las personas, a través del sistema de Conexión Interestatal, se cobrara 2.2;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por el acuerdo administrativo para aclaración de libro original y duplicado, se cobrará el 2.2, y
+XVII. Por el acuerdo administrativo para aclaración de libro original y duplicado, se cobrará el 2.2, y
 
 *ADICIONADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por Divorcio vía administrativa se pagará 37.00.
+XVIII. Por Divorcio vía administrativa se pagará 37.00.
 
 *ADICIONADO, P.O. 16 DE JULIO DE 2019*
 
@@ -1107,9 +1107,9 @@ La autoridad competente expedirá gratuitamente la primera copia certificada del
 
 Por los servicios de publicaciones electrónicas en el Periódico Oficial del Estado “Plan de San Luis”, se pagará el derecho de inserción conforme a las siguientes cuotas, establecidas en UMA vigente:
 
-En el caso de textos, por carácter 0.003, y
+I. En el caso de textos, por carácter 0.003, y
 
-En el caso de Balances, por plana 6.00.
+II. En el caso de Balances, por plana 6.00.
 
 No pagarán el derecho de inserción la publicación de, leyes, reglamentos, decretos, acuerdos, resoluciones, fe de erratas, convenios, contratos, circulares, convocatorias, y cualquier otra disposición de observancia o interés general, las relativas a asuntos que se tramiten por conducto de la Defensoría Pública, y las que por disposición legal se establezca alguna exención.
 
@@ -1119,11 +1119,11 @@ No pagarán el derecho de inserción la publicación de, leyes, reglamentos, dec
 
 La inscripción de instrumentos jurídicos en el Instituto Registral y Catastral del Estado de San Luis Potosí causará los siguientes derechos:
 
-Títulos de propiedad:
+I. Títulos de propiedad:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 31 DE DICIEMBRE DE 2017*
 
-De bienes inmuebles, cuya base será el avalúo o reavalúo con una antigüedad o vigencia no mayor a seis meses, contados a partir en que se efectúen, emitido por la Dirección de Catastro Municipal del ayuntamiento correspondiente; o bien, el precio de la operación, si éste es mayor que el del avalúo o reavalúo catastral, se pagará a razón de 2.5 al millar.
+a) De bienes inmuebles, cuya base será el avalúo o reavalúo con una antigüedad o vigencia no mayor a seis meses, contados a partir en que se efectúen, emitido por la Dirección de Catastro Municipal del ayuntamiento correspondiente; o bien, el precio de la operación, si éste es mayor que el del avalúo o reavalúo catastral, se pagará a razón de 2.5 al millar.
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
@@ -1133,27 +1133,27 @@ No son sujetos del pago de estos derechos, los titulares de los derechos agrario
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-De bienes muebles, cuya base será el valor mayor entre el de la operación, el del mercado o el fijado por avalúo pericial y se pagará a razón de 2.5 al millar.
+b) De bienes muebles, cuya base será el valor mayor entre el de la operación, el del mercado o el fijado por avalúo pericial y se pagará a razón de 2.5 al millar.
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Escrituras constitutivas de sociedades. La base será el capital de la sociedad y se pagará a razón de 2.5 al millar;
+II. Escrituras constitutivas de sociedades. La base será el capital de la sociedad y se pagará a razón de 2.5 al millar;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Las modificaciones al capital de las sociedades. La base para su cobro será la diferencia entre el capital inicial y el actual y se pagará a razón de 2.5 al millar;
+III. Las modificaciones al capital de las sociedades. La base para su cobro será la diferencia entre el capital inicial y el actual y se pagará a razón de 2.5 al millar;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-La inscripción de títulos mercantiles. La base para su cobro será el valor de los documentos y se pagará a razón de 2.5 al millar;
+IV. La inscripción de títulos mercantiles. La base para su cobro será el valor de los documentos y se pagará a razón de 2.5 al millar;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Declaraciones o sentencias judiciales que ordenen la cancelación o modificación de las inscripciones en el Instituto Registral y Catastral del Estado de San Luis Potosí, pagarán a razón de 5 veces el valor de la UMA vigente; y
+V. Declaraciones o sentencias judiciales que ordenen la cancelación o modificación de las inscripciones en el Instituto Registral y Catastral del Estado de San Luis Potosí, pagarán a razón de 5 veces el valor de la UMA vigente; y
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Cualquier otro instrumento jurídico en el que se declare la ineficacia de los documentos inscritos, sobre la base que corresponda, pagarán el 50% a razón de 2.5 al millar.
+VI. Cualquier otro instrumento jurídico en el que se declare la ineficacia de los documentos inscritos, sobre la base que corresponda, pagarán el 50% a razón de 2.5 al millar.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2017*
 
@@ -1167,19 +1167,19 @@ La inscripción en el Instituto Registral y Catastral del Estado de San Luis Pot
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Resoluciones judiciales o administrativas en las que se constituya un fraccionamiento, se lotifique, relotifique, divida o subdivida un bien inmueble, causarán, por cada lote, un pago de 3 veces el valor de la UMA vigente;
+I. Resoluciones judiciales o administrativas en las que se constituya un fraccionamiento, se lotifique, relotifique, divida o subdivida un bien inmueble, causarán, por cada lote, un pago de 3 veces el valor de la UMA vigente;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Régimen de propiedad en condominio o sus modificaciones, por cada unidad departamental, vivienda, casa, despacho o local, se pagarán 3 veces el valor de la UMA vigente;
+II. Régimen de propiedad en condominio o sus modificaciones, por cada unidad departamental, vivienda, casa, despacho o local, se pagarán 3 veces el valor de la UMA vigente;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-La fusión de predios pagará por cada uno 3 veces el valor de la UMA vigente, y
+III. La fusión de predios pagará por cada uno 3 veces el valor de la UMA vigente, y
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Disolución de mancomunidad o copropiedad de bienes. La base para su cobro será el avalúo catastral, al que se pagará a razón de 2.5 al millar.
+IV. Disolución de mancomunidad o copropiedad de bienes. La base para su cobro será el avalúo catastral, al que se pagará a razón de 2.5 al millar.
 
 ###### Artículo 42.
 
@@ -1189,27 +1189,27 @@ Por la inscripción de instrumentos en que se consigne la ratificación, rectifi
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-En escrituras públicas, por foja o fracción se pagará una vez el valor de la UMA vigente;
+I. En escrituras públicas, por foja o fracción se pagará una vez el valor de la UMA vigente;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-En escrituras privadas, por foja o fracción se pagará una vez el valor de la UMA vigente;
+II. En escrituras privadas, por foja o fracción se pagará una vez el valor de la UMA vigente;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por inscripción de testamentos, por su revocación, declaración de legitimidad de herederos o nombramiento de albacea definitivo en caso de sucesiones, declaraciones de quiebra, suspensión de pagos o intervenciones administrativas o judiciales, se pagarán 3 veces el valor de la UMA vigente;
+III. Por inscripción de testamentos, por su revocación, declaración de legitimidad de herederos o nombramiento de albacea definitivo en caso de sucesiones, declaraciones de quiebra, suspensión de pagos o intervenciones administrativas o judiciales, se pagarán 3 veces el valor de la UMA vigente;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Inscripción de poderes, sustitución, revocación o prórroga de plazo de los mismos en instrumentos públicos, se pagará una vez el valor de la UMA vigente;
+IV. Inscripción de poderes, sustitución, revocación o prórroga de plazo de los mismos en instrumentos públicos, se pagará una vez el valor de la UMA vigente;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-En inscripción de escrituras constitutivas de asociaciones civiles, se pagará 2 veces el valor de la UMA vigente por foja o fracción; y
+V. En inscripción de escrituras constitutivas de asociaciones civiles, se pagará 2 veces el valor de la UMA vigente por foja o fracción; y
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Mandamiento judicial que ordene el embargo de sueldos en los juicios de alimentos, su inscripción causará por foja o fracción se pagará una vez el valor de la UMA vigente.
+VI. Mandamiento judicial que ordene el embargo de sueldos en los juicios de alimentos, su inscripción causará por foja o fracción se pagará una vez el valor de la UMA vigente.
 
 ###### Artículo 43.
 
@@ -1217,19 +1217,19 @@ En relación con instrumentos públicos relativos a sociedades civiles o mercant
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por inscripción de documentos en que se protocolicen actas de asamblea, juntas del consejo de administración o directivas, que no tengan marcada cuota específica, causarán 3 veces el valor de la UMA vigente, por foja o fracción;
+I. Por inscripción de documentos en que se protocolicen actas de asamblea, juntas del consejo de administración o directivas, que no tengan marcada cuota específica, causarán 3 veces el valor de la UMA vigente, por foja o fracción;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por la inscripción de escrituras constitutivas de sociedades cooperativas se causará el 50% a razón de 2.5 al millar; y
+II. Por la inscripción de escrituras constitutivas de sociedades cooperativas se causará el 50% a razón de 2.5 al millar; y
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 1999*
 
-Por inscripción de instrumentos en que se consigne la fusión de sociedades, se causará el uno porciento sobre la diferencia en el capital de la fusionante, antes y después de la fusión.
+III. Por inscripción de instrumentos en que se consigne la fusión de sociedades, se causará el uno porciento sobre la diferencia en el capital de la fusionante, antes y después de la fusión.
 
 *ADICIONADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por inscripción de instrumentos en que se consigne la Escisión de sociedades, se causará a razón de 5 veces del valor de la UMA vigente.
+IV. Por inscripción de instrumentos en que se consigne la Escisión de sociedades, se causará a razón de 5 veces del valor de la UMA vigente.
 
 ###### Artículo 44.
 
@@ -1239,27 +1239,27 @@ Por la inscripción o reinscripción de embargos, prendas e hipotecas no derivad
 
 *ADICIONADO PRIMER PÁRRAFO, P.O. 17 DE DICIEMBRE DE 2016*
 
-De los embargos
+I. De los embargos
 
 *ADICIONADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por la inscripción de embargos o cédulas hipotecarías, se pagarán a razón de 2.5 al millar sobre la suerte principal En el caso que el embargo afecte a dos o más inmuebles se pagarán 5 veces el valor de la UMA vigente, por cada uno de ellos.
+a) Por la inscripción de embargos o cédulas hipotecarías, se pagarán a razón de 2.5 al millar sobre la suerte principal En el caso que el embargo afecte a dos o más inmuebles se pagarán 5 veces el valor de la UMA vigente, por cada uno de ellos.
 
 *ADICIONADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-En el caso de los embargos de alimentos, se cobrará a razón de 5 veces el valor de la UMA vigente por cada uno de ellos.
+b) En el caso de los embargos de alimentos, se cobrará a razón de 5 veces el valor de la UMA vigente por cada uno de ellos.
 
 *ADICIONADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por la reinscripción de embargos el importe se pagará a razón de 5 veces el valor de la UMA vigente por cada uno de ellos.
+c) Por la reinscripción de embargos el importe se pagará a razón de 5 veces el valor de la UMA vigente por cada uno de ellos.
 
 *ADICIONADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-De las prendas e hipotecas no derivadas de un contrato de crédito, se pagarán a razón de 2.5 al millar sobre la suerte principal.
+II. De las prendas e hipotecas no derivadas de un contrato de crédito, se pagarán a razón de 2.5 al millar sobre la suerte principal.
 
 *ADICIONADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Las cancelaciones se pagará (sic) a razón de 5 veces el valor de la UMA vigente por cada uno de ellos. En el caso que se afecten a dos o más inmuebles por este mismo concepto, se pagaran por cada uno de ellos la tarifa establecida en esta misma fracción.
+III. Las cancelaciones se pagará (sic) a razón de 5 veces el valor de la UMA vigente por cada uno de ellos. En el caso que se afecten a dos o más inmuebles por este mismo concepto, se pagaran por cada uno de ellos la tarifa establecida en esta misma fracción.
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
@@ -1317,13 +1317,13 @@ La cesión de los derechos de embargos, prendas e hipotecas a que se hace refere
 
 La inscripción de actos o contratos celebrados con instituciones de crédito para apoyar al sector agropecuario del Estado, se pagará a razón de 3.5 al millar.
 
-(DEROGADA, P.O. 17 DE DICIEMBRE DE 2016)
+I. (DEROGADA, P.O. 17 DE DICIEMBRE DE 2016)
 
-(DEROGADA, P.O. 17 DE DICIEMBRE DE 2016)
+II. (DEROGADA, P.O. 17 DE DICIEMBRE DE 2016)
 
-(DEROGADA, P.O. 17 DE DICIEMBRE DE 2016)
+III. (DEROGADA, P.O. 17 DE DICIEMBRE DE 2016)
 
-(DEROGADA, P.O. 17 DE DICIEMBRE DE 2016)
+IV. (DEROGADA, P.O. 17 DE DICIEMBRE DE 2016)
 
 ###### Artículo 52.
 
@@ -1357,63 +1357,63 @@ Las certificaciones, búsqueda de datos y anotaciones marginales que realice el 
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Inscripciones por depósito de testamentos en el Instituto Registral y Catastral del Estado de San Luis Potosí y en el Archivo de Notarías, se cobrará de acuerdo a lo siguiente:
+I. Inscripciones por depósito de testamentos en el Instituto Registral y Catastral del Estado de San Luis Potosí y en el Archivo de Notarías, se cobrará de acuerdo a lo siguiente:
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-El ratificado ante la Secretaría General de Gobierno, 3;
+a) El ratificado ante la Secretaría General de Gobierno, 3;
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Ológrafo o Público cerrado, 3;
+b) Ológrafo o Público cerrado, 3;
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por las anotaciones en el índice de testamentos con los avisos de los notarios, comunicando las memorias testamentarias, 3.5;
+c) Por las anotaciones en el índice de testamentos con los avisos de los notarios, comunicando las memorias testamentarias, 3.5;
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por la expedición de certificados de existencia o no de testamentos ológrafos, 2.
+d) Por la expedición de certificados de existencia o no de testamentos ológrafos, 2.
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por expedición de certificados de gravamen o de libertad de éste, por cada predio y por gravamen 3. Cuando se trate de vivienda popular o de interés social se cobrará el 50% de lo estipulado en esta fracción;
+II. Por expedición de certificados de gravamen o de libertad de éste, por cada predio y por gravamen 3. Cuando se trate de vivienda popular o de interés social se cobrará el 50% de lo estipulado en esta fracción;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por la búsqueda de datos diversos, con excepción de los gravámenes, realizada directamente por el personal del Instituto Registral y Catastral del Estado de San Luis Potosí 3;
+III. Por la búsqueda de datos diversos, con excepción de los gravámenes, realizada directamente por el personal del Instituto Registral y Catastral del Estado de San Luis Potosí 3;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por la expedición de copia certificada de inscripción, 2.5;
+IV. Por la expedición de copia certificada de inscripción, 2.5;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por las certificaciones relativas o constancias o documentos que obren en el archivo notarial, 2.5 por cada foja, siempre y cuando lo ordene la autoridad competente o la soliciten la o las personas que hayan intervenido en el acto notarial;
+V. Por las certificaciones relativas o constancias o documentos que obren en el archivo notarial, 2.5 por cada foja, siempre y cuando lo ordene la autoridad competente o la soliciten la o las personas que hayan intervenido en el acto notarial;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por cualquier anotación marginal en los libros del Instituto Registral y Catastral del Estado de San Luis Potosí, no prevista en las disposiciones anteriores, 2 por foja o fracción;
+VI. Por cualquier anotación marginal en los libros del Instituto Registral y Catastral del Estado de San Luis Potosí, no prevista en las disposiciones anteriores, 2 por foja o fracción;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por la búsqueda de datos en este archivo, que no efectúe directamente el personal del Instituto Registral y Catastral del Estado de San Luis Potosí, se deberá pagar 0.5, y
+VII. Por la búsqueda de datos en este archivo, que no efectúe directamente el personal del Instituto Registral y Catastral del Estado de San Luis Potosí, se deberá pagar 0.5, y
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por consultas efectuadas por los usuarios a la base de datos del Instituto Registral y Catastral del Estado de San Luis Potosí, directamente o a través de la red de información mundial, lo siguiente:
+VIII. Por consultas efectuadas por los usuarios a la base de datos del Instituto Registral y Catastral del Estado de San Luis Potosí, directamente o a través de la red de información mundial, lo siguiente:
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por acceso a la base de datos, 5;
+a) Por acceso a la base de datos, 5;
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por consulta por folio mercantil o inmobiliario, 0.5 y
+b) Por consulta por folio mercantil o inmobiliario, 0.5 y
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por expedición de constancias simples por actos mercantiles o inmobiliario (sic), 3.
+c) Por expedición de constancias simples por actos mercantiles o inmobiliario (sic), 3.
 
 *ADICIONADO, P.O. 17 DE DICIEMBRE DE 2016*
 
@@ -1431,13 +1431,13 @@ Los fedatarios, corredores públicos y usuarios en general podrán efectuar sus 
 
 No causarán los derechos a que se refieren los artículos 40 al 56 de esta Ley:
 
-Las inscripciones o cancelaciones relativas a inmuebles del dominio público o derechos reales pertenecientes a la Federación, al Estado de San Luis Potosí o a sus Municipios, cuando sean dichas entidades de derecho público las que lo soliciten;
+I. Las inscripciones o cancelaciones relativas a inmuebles del dominio público o derechos reales pertenecientes a la Federación, al Estado de San Luis Potosí o a sus Municipios, cuando sean dichas entidades de derecho público las que lo soliciten;
 
-Las certificaciones e informes que soliciten el Gobierno Federal, el del Estado de San Luis Potosí o sus Ayuntamientos, cuando éstas se refieran directamente a los bienes de dichas autoridades;
+II. Las certificaciones e informes que soliciten el Gobierno Federal, el del Estado de San Luis Potosí o sus Ayuntamientos, cuando éstas se refieran directamente a los bienes de dichas autoridades;
 
-Las instituciones de beneficencia pública, respecto de la inscripción de su escritura constitutiva, las modificaciones a ésta o las certificaciones relativas; y
+III. Las instituciones de beneficencia pública, respecto de la inscripción de su escritura constitutiva, las modificaciones a ésta o las certificaciones relativas; y
 
-La Universidad Autónoma de San Luis Potosí, respecto de la inscripción de los títulos de propiedad de sus bienes y demás anotaciones o modificaciones.
+IV. La Universidad Autónoma de San Luis Potosí, respecto de la inscripción de los títulos de propiedad de sus bienes y demás anotaciones o modificaciones.
 
 ###### Artículo 59.
 
@@ -1451,11 +1451,11 @@ Se considera vivienda de interés social y popular, para efectos de cualquier cl
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Que el valor de la vivienda no exceda, en el caso de vivienda de interés social, del equivalente a 15 veces el valor de la UMA vigente; y, en vivienda popular, el valor no exceda de 25 veces el valor de la UMA vigente elevada al año;
+I. Que el valor de la vivienda no exceda, en el caso de vivienda de interés social, del equivalente a 15 veces el valor de la UMA vigente; y, en vivienda popular, el valor no exceda de 25 veces el valor de la UMA vigente elevada al año;
 
-Que el adquirente de la vivienda no sea propietario de otro bien inmueble; y
+II. Que el adquirente de la vivienda no sea propietario de otro bien inmueble; y
 
-Que la vivienda sea adquirida mediante financiamiento otorgado por el INFONAVIT, FOVISSSTE, Dirección de Pensiones de Gobierno del Estado, u otro organismo o institución similar.
+III. Que la vivienda sea adquirida mediante financiamiento otorgado por el INFONAVIT, FOVISSSTE, Dirección de Pensiones de Gobierno del Estado, u otro organismo o institución similar.
 
 ###### Artículo 61.
 
@@ -1487,45 +1487,45 @@ Por los servicios de control vehicular se causarán los derechos que se establec
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 20 DE NOVIEMBRE DE 2026*
 
-Dotación de placas, incluyendo tarjeta de circulación y engomado de control vehicular, que deben adquirirse dentro de los quince días naturales siguientes a la fecha de adquisición del vehículo.
+I. Dotación de placas, incluyendo tarjeta de circulación y engomado de control vehicular, que deben adquirirse dentro de los quince días naturales siguientes a la fecha de adquisición del vehículo.
 
 Tipo Servicio Servicio público particular
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Automóviles, camionetas, 16.70 16.70 camiones y ómnibus
+a) Automóviles, camionetas, 16.70 16.70 camiones y ómnibus
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Remolques 9.10 9.10
+b) Remolques 9.10 9.10
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Motocicletas y motonetas hasta 4.85 4.85 de 350 c.c. de cilindro
+c) Motocicletas y motonetas hasta 4.85 4.85 de 350 c.c. de cilindro
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Motocicletas y motonetas de 6.21 6.21 más de 350 c.c. de cilindro
+d) Motocicletas y motonetas de 6.21 6.21 más de 350 c.c. de cilindro
 
-Bicicletas de motor 0.00 0.00
+e) Bicicletas de motor 0.00 0.00
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Placas de demostración 19.85 19.85
+f) Placas de demostración 19.85 19.85
 
 (sin calcomanía) cuota anual
 
 *REFORMADO, P.O. 25 DE FEBRERO DE 2022*
 
-Placas para personas con discapacidad 0.00 0.00
+g) Placas para personas con discapacidad 0.00 0.00
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Placas para autos antiguos No 23.84 aplica
+h) Placas para autos antiguos No 23.84 aplica
 
 *ADICIONADO, P.O. 30 DE ENERO DE 2026*
 
-Placas conmemorativas No aplica 16.70
+i) Placas conmemorativas No aplica 16.70
 
 Existe obligación de efectuar canje de placas cada tres años, de conformidad con las disposiciones de la Secretaría de Comunicaciones y Transportes.
 
@@ -1561,35 +1561,35 @@ En ningún caso la emisión de placas especiales o conmemorativas sustituirá o 
 
 Las condiciones de uso, vigencia, diseño, población, objetivo, y el monto a pagar por estas placas, podrán ser objeto de beneficio fiscal temporal, mediante decreto de la persona titular del Poder Ejecutivo, sin que se altere el monto legalmente previsto en esta disposición.
 
-(DEROGADA, P.O. 24 DE DICIEMBRE DE 2025)
+II. (DEROGADA, P.O. 24 DE DICIEMBRE DE 2025)
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 26 DE DICIEMBRE DE 2024*
 
-Por la reposición y/o renovación de tarjeta de circulación con igual vigencia a la de las placas que deberá efectuarse dentro de los quince días posteriores a la fecha del acta o documento donde conste su extravío o destrucción se cobrará 6.6 veces el valor de la UMA vigente.
+III. Por la reposición y/o renovación de tarjeta de circulación con igual vigencia a la de las placas que deberá efectuarse dentro de los quince días posteriores a la fecha del acta o documento donde conste su extravío o destrucción se cobrará 6.6 veces el valor de la UMA vigente.
 
-(DEROGADO, P.O. 26 DE DICIEMBRE DE 2024)
+a) (DEROGADO, P.O. 26 DE DICIEMBRE DE 2024)
 
-(DEROGADO, P.O. 26 DE DICIEMBRE DE 2024)
+b) (DEROGADO, P.O. 26 DE DICIEMBRE DE 2024)
 
-(DEROGADO, P.O. 26 DE DICIEMBRE DE 2024)
+c) (DEROGADO, P.O. 26 DE DICIEMBRE DE 2024)
 
-(DEROGADO, P.O. 26 DE DICIEMBRE DE 2024)
+d) (DEROGADO, P.O. 26 DE DICIEMBRE DE 2024)
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 26 DE DICIEMBRE DE 2024*
 
-Por el trámite de baja administrativa en el Registro Estatal Vehicular se cobrará 5.2 veces el valor de la UMA vigente.
+IV. Por el trámite de baja administrativa en el Registro Estatal Vehicular se cobrará 5.2 veces el valor de la UMA vigente.
 
-(DEROGADO, P.O. 26 DE DICIEMBRE DE 2024)
+a) (DEROGADO, P.O. 26 DE DICIEMBRE DE 2024)
 
-(DEROGADO, P.O. 26 DE DICIEMBRE DE 2024)
+b) (DEROGADO, P.O. 26 DE DICIEMBRE DE 2024)
 
-(DEROGADO, P.O. 26 DE DICIEMBRE DE 2024)
+c) (DEROGADO, P.O. 26 DE DICIEMBRE DE 2024)
 
-(DEROGADO, P.O. 26 DE DICIEMBRE DE 2024)
+d) (DEROGADO, P.O. 26 DE DICIEMBRE DE 2024)
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Dotación de calcomanía anual a vehículos con tarjeta de circulación vigente que debe adquirirse dentro de los tres primeros meses del año:
+V. Dotación de calcomanía anual a vehículos con tarjeta de circulación vigente que debe adquirirse dentro de los tres primeros meses del año:
 
 Tipo Servicio Servicio público particular
 
@@ -1599,53 +1599,53 @@ Servicio 9.9 9.9
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Otros servicios no especificados en este artículo:
+VI. Otros servicios no especificados en este artículo:
 
 Tipo Servicio Servicio público particular
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Automóviles, camiones y ómnibus 2.13 2.13
+a) Automóviles, camiones y ómnibus 2.13 2.13
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Remolques 1.82 1.82
+b) Remolques 1.82 1.82
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Motocicletas y motonetas 2.13 2.13
+c) Motocicletas y motonetas 2.13 2.13
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Bicicletas de Motor 0.20 0.20
+d) Bicicletas de Motor 0.20 0.20
 
-(DEROGADA, P.O. 24 DE DICIEMBRE DE 2025)
+VII. (DEROGADA, P.O. 24 DE DICIEMBRE DE 2025)
 
-(DEROGADA, P.O. 24 DE DICIEMBRE DE 2025)
-
-*ADICIONADA, P.O. 26 DE DICIEMBRE DE 2024*
-
-Por validación de pagos realizados en el Estado se cobrará 3.3 veces el valor de la UMA vigente.
+VIII. (DEROGADA, P.O. 24 DE DICIEMBRE DE 2025)
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2024*
 
-Por validación de pagos realizados en otra Entidad Federativa se cobrará 6.0 veces el valor de la UMA vigente.
+IX. Por validación de pagos realizados en el Estado se cobrará 3.3 veces el valor de la UMA vigente.
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2024*
 
-Por expedición de constancia de licencia de conducir se cobrará 3.5 veces el valor de la UMA vigente.
+X. Por validación de pagos realizados en otra Entidad Federativa se cobrará 6.0 veces el valor de la UMA vigente.
+
+*ADICIONADA, P.O. 26 DE DICIEMBRE DE 2024*
+
+XI. Por expedición de constancia de licencia de conducir se cobrará 3.5 veces el valor de la UMA vigente.
 
 *REFORMADA, P.O. 24 DE DICIEMBRE DE 2025*
 
-Por expedición de constancia de control vehicular se cobrará 3.5 veces el valor de la UMA vigente;
+XII. Por expedición de constancia de control vehicular se cobrará 3.5 veces el valor de la UMA vigente;
 
 *REFORMADA, P.O. 24 DE DICIEMBRE DE 2025*
 
-Por corrección de datos en el Registro Estatal Vehicular se cobrará 3.2 veces el valor de la UMA vigente, y
+XIII. Por corrección de datos en el Registro Estatal Vehicular se cobrará 3.2 veces el valor de la UMA vigente, y
 
 *ADICIONADA, P.O. 24 DE DICIEMBRE DE 2025*
 
-Por la reproducción fotostática o digital de documentos necesarios para la integración de expedientes administrativos de trámites a cargo de la Secretaría de Finanzas, cuando el usuario presente únicamente originales, se pagará 0.02 por foja.
+XIV. Por la reproducción fotostática o digital de documentos necesarios para la integración de expedientes administrativos de trámites a cargo de la Secretaría de Finanzas, cuando el usuario presente únicamente originales, se pagará 0.02 por foja.
 
 ###### Artículo 65.
 
@@ -1659,17 +1659,17 @@ La expedición de licencias o permisos para conducir vehículos, causará los si
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 14 DE OCTUBRE DE 2021*
 
-Licencias requeridas por personas con residencia acreditada en el Estado:
+I. Licencias requeridas por personas con residencia acreditada en el Estado:
 
 *REFORMADO, P.O. 14 DE OCTUBRE DE 2021*
 
-Automovilista 0.0
+a. Automovilista 0.0
 
 *REFORMADO, P.O. 14 DE OCTUBRE DE 2021*
 
-Chofer de servicio particular 0.0
+b. Chofer de servicio particular 0.0
 
-Chofer de Servicio Público
+c. Chofer de Servicio Público
 
 1\. Tipo "A", Transporte de carga y carga ligera, el primer año 8.25
 
@@ -1685,7 +1685,7 @@ Por cada año subsecuente, hasta cuatro años 6.54
 
 *REFORMADO, P.O. 14 DE OCTUBRE DE 2021*
 
-Conductor de motocicleta o motoneta 0.0
+d. Conductor de motocicleta o motoneta 0.0
 
 *ADICIONADO, P.O. 14 DE OCTUBRE DE 2021*
 
@@ -1693,45 +1693,45 @@ La vigencia de las licencias para conducir vehículos otorgadas a los automovili
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 14 DE OCTUBRE DE 2021*
 
-BIS. Licencias requeridas por personas que no residen en el Estado:
+I. BIS. Licencias requeridas por personas que no residen en el Estado:
 
-Automovilista:
+a. Automovilista:
 
 Con vigencia de un año 6.35
 
 Por cada año subsecuente, hasta cuatro años 3.51
 
-Chofer de servicio particular:
+b. Chofer de servicio particular:
 
 Vigencia un año 6.85
 
 Por cada año subsecuente, hasta cuatro años 4.02
 
-Conductor de motocicleta o motoneta:
+c. Conductor de motocicleta o motoneta:
 
 Con vigencia de un año 5.34
 
 Por cada año subsecuente, hasta cuatro años 2.51
 
-Permisos para aprendizaje de manejo, los que se otorgarán por mes:
+II. Permisos para aprendizaje de manejo, los que se otorgarán por mes:
 
 A personas mayores de dieciocho años 5.03
 
 A personas menores de dieciocho años 7.53
 
-Por la expedición de permisos para manejar, con vigencia de seis meses, a personas menores de dieciocho años pero mayores de dieciséis, se pagarán 6.35; y
+III. Por la expedición de permisos para manejar, con vigencia de seis meses, a personas menores de dieciocho años pero mayores de dieciséis, se pagarán 6.35; y
 
 *REFORMADA, P.O. 14 DE OCTUBRE DE 2021*
 
-Cuando se trate de reposición de licencias o permisos a que se refiere este artículo, se deberá pagar 12 veces el valor de la UMA vigente, y
+IV. Cuando se trate de reposición de licencias o permisos a que se refiere este artículo, se deberá pagar 12 veces el valor de la UMA vigente, y
 
 *ADICIONADA, P.O. 14 DE OCTUBRE DE 2021*
 
-Se exentará del pago de la reposición de la licencia permanente en los siguientes casos:
+V. Se exentará del pago de la reposición de la licencia permanente en los siguientes casos:
 
-(DEROGADO, P.O. 18 DE DICIEMBRE DE 2023)
+a) (DEROGADO, P.O. 18 DE DICIEMBRE DE 2023)
 
-La pérdida ocasionada por desastres naturales, éstos siempre y cuando hayan sido emitidos por la autoridad mediante la declaratoria de desastres naturales correspondiente.
+b) La pérdida ocasionada por desastres naturales, éstos siempre y cuando hayan sido emitidos por la autoridad mediante la declaratoria de desastres naturales correspondiente.
 
 ###### Artículo 67.
 
@@ -1741,7 +1741,7 @@ El otorgamiento del permiso para la venta de bebidas con contenido alcohólico y
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 16 DE NOVIEMBRE DE 2006*
 
-Tratándose de bebidas con contenido alcohólico no mayor de 6% de alcohol volumen, para los establecimientos que se localicen en los municipios de San Luis Potosí, Ciudad Valles, Soledad de Graciano Sánchez, Matehuala, Rioverde y Tamazunchale, se cobrará como sigue:
+I. Tratándose de bebidas con contenido alcohólico no mayor de 6% de alcohol volumen, para los establecimientos que se localicen en los municipios de San Luis Potosí, Ciudad Valles, Soledad de Graciano Sánchez, Matehuala, Rioverde y Tamazunchale, se cobrará como sigue:
 
 Permiso Refrendo
 
@@ -1749,59 +1749,59 @@ Inicial
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2006*
 
-Almacenes distribuidores o agencias 142.48 35.62
+a) Almacenes distribuidores o agencias 142.48 35.62
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2006*
 
-Baños públicos 142.48 35.62
+b) Baños públicos 142.48 35.62
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2006*
 
-Billares, boliches 110.00 27.50
+c) Billares, boliches 110.00 27.50
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2006*
 
-Cervecerías 142.48 35.62
+d) Cervecerías 142.48 35.62
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2006*
 
-Pulquerías 142.48 35.62
+e) Pulquerías 142.48 35.62
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Cabarets y discotecas 198.00 93.00
+f) Cabarets y discotecas 198.00 93.00
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2006*
 
-Depósitos de cerveza 142.48 35.62
+g) Depósitos de cerveza 142.48 35.62
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2006*
 
-Mini súper 71.50 16.50
+h) Mini súper 71.50 16.50
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2006*
 
-Abarrotes, tiendas, misceláneas y tendajones 71.50 16.50
+i) Abarrotes, tiendas, misceláneas y tendajones 71.50 16.50
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2006*
 
-Supermercados 88.00 22.00
+j) Supermercados 88.00 22.00
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2006*
 
-Restaurantes 110.00 27.50
+k) Restaurantes 110.00 27.50
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2006*
 
-Fondas, cafés, cenadurías, loncherías, taquerías, antojerías y similares 99.00 25. 30
+l) Fondas, cafés, cenadurías, loncherías, taquerías, antojerías y similares 99.00 25. 30
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2006*
 
-Centros o clubes sociales, deportivos o recreativos, que dentro de sus instalaciones cuenten con áreas destinadas para estas clasificaciones 110.00 27.50
+m) Centros o clubes sociales, deportivos o recreativos, que dentro de sus instalaciones cuenten con áreas destinadas para estas clasificaciones 110.00 27.50
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2006*
 
-Otros (salones de fiesta, centros sociales o de convenciones que se renten para eventos;
+n) Otros (salones de fiesta, centros sociales o de convenciones que se renten para eventos;
 
 estadios, arenas de box o lucha libre, plazas de toros, lienzos charros, carriles para carreras de caballos, palenques, etcétera) 110.00 27.50
 
@@ -1811,67 +1811,67 @@ Para los demás municipios se cubrirá el 75% de las tarifas señaladas en la pr
 
 *ADICIONADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Tratándose de bebidas que contengan alcohol etílico de 6.1% y hasta 20%, para los que se localicen en los municipios de San Luis Potosí, Ciudad Valles, Soledad de Graciano Sánchez, Matehuala, Rioverde y Tamazunchale, se cobrará como sigue:
+I BIS. Tratándose de bebidas que contengan alcohol etílico de 6.1% y hasta 20%, para los que se localicen en los municipios de San Luis Potosí, Ciudad Valles, Soledad de Graciano Sánchez, Matehuala, Rioverde y Tamazunchale, se cobrará como sigue:
 
 Permiso Refrendo
 
 Inicial
 
-Destilerías 534.33 71.24
+a) Destilerías 534.33 71.24
 
-Almacenes distribuidores o agencias 534.33 142.49
+b) Almacenes distribuidores o agencias 534.33 142.49
 
-Licorerías y vinaterías 534.33 142.49
+c) Licorerías y vinaterías 534.33 142.49
 
-Mini súper 363.00 99.03
+d) Mini súper 363.00 99.03
 
-Abarrotes, tiendas, misceláneas 267.30 71.28 y tendajones
+e) Abarrotes, tiendas, misceláneas 267.30 71.28 y tendajones
 
-Restaurante y Restaurante bar 534.33 142.49
+f) Restaurante y Restaurante bar 534.33 142.49
 
-Supermercados 412.50 110.00
+g) Supermercados 412.50 110.00
 
-Cervecerías media graduación 534.33 142.49
+h) Cervecerías media graduación 534.33 142.49
 
-Depósitos de cerveza media graduación 534.33 142.49
+i) Depósitos de cerveza media graduación 534.33 142.49
 
 Para los demás municipios se cubrirá el 75% de las tarifas señaladas en la presente fracción.
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Tratándose de bebidas que contengan alcohol etílico de 20.1% y hasta 55%, se cobrará para los que se localicen en los municipios de San Luis Potosí, Ciudad Valles, Soledad de Graciano Sánchez, Matehuala, Rioverde y Tamazunchale, se cobrará como sigue:
+II. Tratándose de bebidas que contengan alcohol etílico de 20.1% y hasta 55%, se cobrará para los que se localicen en los municipios de San Luis Potosí, Ciudad Valles, Soledad de Graciano Sánchez, Matehuala, Rioverde y Tamazunchale, se cobrará como sigue:
 
 Permiso Refrendo inicial
 
-Destilerías 1,087.00 142.48
+a) Destilerías 1,087.00 142.48
 
-Almacenes 1,087.00 284.98
+b) Almacenes 1,087.00 284.98
 
-Bares 1,087.00 284.98
+c) Bares 1,087.00 284.98
 
-Cabarets y discotecas 1,207.00 572.00
+d) Cabarets y discotecas 1,207.00 572.00
 
-Licorerías y vinaterías 1,069.00 284.98
+e) Licorerías y vinaterías 1,069.00 284.98
 
-Mini súper 727.00 193.60
+f) Mini súper 727.00 193.60
 
-Abarrotes, tiendas, misceláneas 535.00 142.56 y tendajones
+g) Abarrotes, tiendas, misceláneas 535.00 142.56 y tendajones
 
-Supermercados 825.00 220.00
+h) Supermercados 825.00 220.00
 
-Restaurante bar 1,087.00 284.98
+i) Restaurante bar 1,087.00 284.98
 
-Hoteles y moteles 1,087.00 284.98
+j) Hoteles y moteles 1,087.00 284.98
 
-Centros o clubes sociales 535.00 142.56 deportivos o recreativos que dentro de sus instalaciones cuenten con áreas destinadas para estas clasificaciones
+k) Centros o clubes sociales 535.00 142.56 deportivos o recreativos que dentro de sus instalaciones cuenten con áreas destinadas para estas clasificaciones
 
-Salones de fiesta, centros sociales, 331.00 200.00 o de convenciones que se renten para eventos
+l) Salones de fiesta, centros sociales, 331.00 200.00 o de convenciones que se renten para eventos
 
-Plazas de toros, lienzos charros, 441.00 352.00 carriles para carreras de caballos, palenques, ferias municipales, estatales, regionales y nacionales
+m) Plazas de toros, lienzos charros, 441.00 352.00 carriles para carreras de caballos, palenques, ferias municipales, estatales, regionales y nacionales
 
-Casino 1,087.00 284.98
+n) Casino 1,087.00 284.98
 
-Cine 1,087.00 284.98
+ñ) Cine 1,087.00 284.98
 
 Para los demás municipios se cubrirá el 75% de las tarifas señaladas en la presente fracción.
 
@@ -1881,31 +1881,31 @@ El Estado podrá convenir con los municipios, en los términos del artículo 11 
 
 *ADICIONADA, P.O. 27 DE DICIEMBRE DE 2006*
 
-El otorgamiento de licencias temporales para la venta de bebidas con contenido alcohólico, para los establecimientos que se localicen en los municipios de San Luis Potosí, Ciudad Valles, Soledad de Graciano Sánchez, Matehuala, Rioverde y Tamazunchale, se cobrará las tarifas siguientes:
+III. El otorgamiento de licencias temporales para la venta de bebidas con contenido alcohólico, para los establecimientos que se localicen en los municipios de San Luis Potosí, Ciudad Valles, Soledad de Graciano Sánchez, Matehuala, Rioverde y Tamazunchale, se cobrará las tarifas siguientes:
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Tratándose de bebidas con contenido alcohólico no mayor de 6% de alcohol volumen: 99 veces el valor de la UMA vigente.
+a) Tratándose de bebidas con contenido alcohólico no mayor de 6% de alcohol volumen: 99 veces el valor de la UMA vigente.
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Tratándose de bebidas con contenido alcohólico de entre 6.1% y hasta 20% de alcohol volumen: 66 veces el valor de la UMA vigente.
+b) Tratándose de bebidas con contenido alcohólico de entre 6.1% y hasta 20% de alcohol volumen: 66 veces el valor de la UMA vigente.
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 17 DE DICIEMBRE DE 2016*
 
-Tratándose de bebidas con contenido alcohólico de entre 20.1% y hasta 55% de alcohol volumen: 132 veces el valor de la UMA vigente.
+c) Tratándose de bebidas con contenido alcohólico de entre 20.1% y hasta 55% de alcohol volumen: 132 veces el valor de la UMA vigente.
 
 Para los demás municipios se cubrirá el 75% de las tarifas señaladas.
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-El otorgamiento de licencias temporales para degustación de bebidas con contenido alcohólico, para establecimientos que se localicen en los municipios de San Luis Potosí, Ciudad Valles, Soledad de Graciano Sánchez, Matehuala, Rioverde y Tamazunchale, se cobrará las tarifas siguientes:
+IV. El otorgamiento de licencias temporales para degustación de bebidas con contenido alcohólico, para establecimientos que se localicen en los municipios de San Luis Potosí, Ciudad Valles, Soledad de Graciano Sánchez, Matehuala, Rioverde y Tamazunchale, se cobrará las tarifas siguientes:
 
-Tratándose de bebidas con contenido alcohólico no mayor de 6% de alcohol volumen: 55 veces el valor de la UMA vigente.
+a) Tratándose de bebidas con contenido alcohólico no mayor de 6% de alcohol volumen: 55 veces el valor de la UMA vigente.
 
-Tratándose de bebidas con contenido alcohólico mayor de entre 6.1% y hasta 20% alcohol volumen: 38.5 veces el valor de la UMA vigente.
+b) Tratándose de bebidas con contenido alcohólico mayor de entre 6.1% y hasta 20% alcohol volumen: 38.5 veces el valor de la UMA vigente.
 
-Tratándose de bebidas con contenido alcohólico de entre 20.1% y hasta 55% de alcohol volumen: 77 veces el valor de la UMA vigente.
+c) Tratándose de bebidas con contenido alcohólico de entre 20.1% y hasta 55% de alcohol volumen: 77 veces el valor de la UMA vigente.
 
 Cuando se trate de expedición de duplicados de licencias de bebidas alcohólicas a que se refiere este artículo se deberá de pagar el 7% del costo de la licencia inicial.
 
@@ -1933,33 +1933,33 @@ Por el cambio de domicilio, tratándose de licencias para la venta y suministro 
 
 Por los servicios que presta el Instituto Registral y Catastral del Estado de San Luis Potosí se pagarán los montos siguientes en UMA vigente:
 
-Por los avalúos se pagarán sobre los montos valuados 2.0 al millar. La tarifa mínima por avalúo será el equivalente a 4.65 veces el valor de la UMA vigente, excepto los avalúos para adquisición de viviendas de interés social y popular, los derechos ascenderán a un máximo de 1.1
+a) Por los avalúos se pagarán sobre los montos valuados 2.0 al millar. La tarifa mínima por avalúo será el equivalente a 4.65 veces el valor de la UMA vigente, excepto los avalúos para adquisición de viviendas de interés social y popular, los derechos ascenderán a un máximo de 1.1
 
-Por alta de predio al Padrón Catastral Estatal 1.1
+b) Por alta de predio al Padrón Catastral Estatal 1.1
 
-Por fusión de predios 4.65
+c) Por fusión de predios 4.65
 
-Por división de predio 4.65
+d) Por división de predio 4.65
 
-Por rectificación de predio 4.65
+e) Por rectificación de predio 4.65
 
-Por inscripción de fraccionamiento por lote 4.65
+f) Por inscripción de fraccionamiento por lote 4.65
 
-Por inscripción de condominio por cada uno 4.65
+g) Por inscripción de condominio por cada uno 4.65
 
-Por emisión de constancias 2.2
+h) Por emisión de constancias 2.2
 
-Por certificación de copia de documento 1.1
+i) Por certificación de copia de documento 1.1
 
-Por certificación de no adeudo 1.1
+j) Por certificación de no adeudo 1.1
 
-Por certificación de plano con 2 copias 3.3
+k) Por certificación de plano con 2 copias 3.3
 
-Por certificación y copia de documento 1.21
+l) Por certificación y copia de documento 1.21
 
-Por copia simple de documento 0.11
+m) Por copia simple de documento 0.11
 
-Por búsqueda de datos en los archivos 1.38
+n) Por búsqueda de datos en los archivos 1.38
 
 #### Capítulo III · SERVICIOS PRESTADOS POR LA SECRETARÍA DE COMUNICACIONES Y TRANSPORTES
 
@@ -1975,43 +1975,43 @@ Otorgamiento o cesión de concesiones:
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Camiones, camionetas, ómnibus que presten el servicio de transporte público en las siguientes modalidades:
+I. Camiones, camionetas, ómnibus que presten el servicio de transporte público en las siguientes modalidades:
 
-Urbano colectivo
+a) Urbano colectivo
 
-Urbano Colectivo de Primera clase
+b) Urbano Colectivo de Primera clase
 
-Colectivo Masivo
+c) Colectivo Masivo
 
-Interurbano
+d) Interurbano
 
-Foráneo de primera clase
+e) Foráneo de primera clase
 
-Foráneo de Segunda Clase
+f) Foráneo de Segunda Clase
 
-Automóvil de Alquiler en Sitio
+g) Automóvil de Alquiler en Sitio
 
-Automóvil de Alquiler de Ruleteo
+h) Automóvil de Alquiler de Ruleteo
 
-Colectivo de ruta
+i) Colectivo de ruta
 
-Turismo
+j) Turismo
 
 En los Municipios de, San Luis Potosí y Soledad de Graciano Sánchez 200, Ciudad Valles, Matehuala y Rioverde 170, en los demás municipios 155.
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Camiones camionetas y ómnibus sujetos a régimen de concesión en las modalidades de:
+II. Camiones camionetas y ómnibus sujetos a régimen de concesión en las modalidades de:
 
-Mixto de carga y pasaje 145.34;
+a) Mixto de carga y pasaje 145.34;
 
-Carga especializada 154; y
+b) Carga especializada 154; y
 
-Grúas y arrastre de vehículos, muebles y mudanzas, materiales de construcción y carga liviana 146.04.
+c) Grúas y arrastre de vehículos, muebles y mudanzas, materiales de construcción y carga liviana 146.04.
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Los permisos temporales para prestar servicio público de transporte causarán los siguientes derechos expresados en UMA vigente: modalidad rural y servicios especiales 55 veces el valor de la UMA vigente.
+III. Los permisos temporales para prestar servicio público de transporte causarán los siguientes derechos expresados en UMA vigente: modalidad rural y servicios especiales 55 veces el valor de la UMA vigente.
 
 AÑOS 1 2 3 4 5
 
@@ -2019,7 +2019,7 @@ Las modalidades establecidas en las fracciones IV y V del artículo 21 y todas l
 
 Estado de San Luis Potosí
 
-(DEROGADA, P.O. 15 DE JULIO DE 2014)
+IV. (DEROGADA, P.O. 15 DE JULIO DE 2014)
 
 *ADICIONADO, P.O. 2 DE SEPTIEMBRE DE 2004*
 
@@ -2063,69 +2063,69 @@ Por los servicios de control vehicular prestados por esta Secretaría, a vehícu
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por sustitución de vehículos de servicio público de transporte de pasajeros o de carga 4.62;
+I. Por sustitución de vehículos de servicio público de transporte de pasajeros o de carga 4.62;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por la expedición de calcomanía de revista 2.31;
+II. Por la expedición de calcomanía de revista 2.31;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por reposición de calcomanía de revista 2.31;
+III. Por reposición de calcomanía de revista 2.31;
 
-Por expedición de tarjeta de identificación del conductor de transporte público de pasajeros o de carga;
+IV. Por expedición de tarjeta de identificación del conductor de transporte público de pasajeros o de carga;
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 17 DE DICIEMBRE DE 2016*
 
-Por un año 1.26;
+a) Por un año 1.26;
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 17 DE DICIEMBRE DE 2016*
 
-Por cinco años 4.20;
+b) Por cinco años 4.20;
 
-(DEROGADA, P.O. 17 DE DICIEMBRE DE 2016)
+V. (DEROGADA, P.O. 17 DE DICIEMBRE DE 2016)
 
-(DEROGADA, P.O. 17 DE DICIEMBRE DE 2016)
+VI. (DEROGADA, P.O. 17 DE DICIEMBRE DE 2016)
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por permiso para salir del Estado 1.87;
+VII. Por permiso para salir del Estado 1.87;
 
-(DEROGADA, P.O. 15 DE JULIO DE 2014)
-
-*ADICIONADA, P.O. 17 DE DICIEMBRE DE 2016*
-
-Por permisos temporales para portar publicidad en vehículos de transporte público de pasajeros o de carga;
-
-Por un año 50;
-
-Por dos años 100;
-
-Por tres años 150;
-
-Por cuatro años 200 y
-
-Por cinco años 250.
+VIII. (DEROGADA, P.O. 15 DE JULIO DE 2014)
 
 *ADICIONADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Expedición de permiso para circular sin placa o sin tarjeta de circulación, por día:
+IX. Por permisos temporales para portar publicidad en vehículos de transporte público de pasajeros o de carga;
 
-Automóviles, camionetas, camiones y ómnibus 0.68
+a) Por un año 50;
+
+b) Por dos años 100;
+
+c) Por tres años 150;
+
+d) Por cuatro años 200 y
+
+e) Por cinco años 250.
 
 *ADICIONADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Permisos temporales para la explotación de dispositivos y/o aparatos para el control de tarifas (taxímetro)
+X. Expedición de permiso para circular sin placa o sin tarjeta de circulación, por día:
 
-Por un año 50;
+a) Automóviles, camionetas, camiones y ómnibus 0.68
 
-Por dos años 100;
+*ADICIONADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por tres años 150;
+XI. Permisos temporales para la explotación de dispositivos y/o aparatos para el control de tarifas (taxímetro)
 
-Por cuatro años 200 y
+a. Por un año 50;
 
-Por cinco años 250.
+b. Por dos años 100;
+
+c. Por tres años 150;
+
+d. Por cuatro años 200 y
+
+e. Por cinco años 250.
 
 ###### Artículo 76.
 
@@ -2197,13 +2197,13 @@ En el caso de análisis físico-químico de los productos citados en el párrafo
 
 Por los servicios que preste el Estado, a través de las instituciones públicas de salud, se cobrarán los siguientes derechos:
 
-Los prestados por los Servicios de Salud del Estado:
+I. Los prestados por los Servicios de Salud del Estado:
 
 Los derechos se cobrarán conforme a los conceptos y las cuotas establecidas en el Anexo Único de la Ley de Ingresos correspondiente a cada ejercicio fiscal.
 
 Como regla general, el monto del cobro se establece en el nivel 5. Sin embargo, cuando el paciente o los familiares manifiesten que requieren apoyo adicional al respecto, el Departamento de Trabajo Social de la institución realizará un estudio socioeconómico y, en función del mismo, se establecerá el nivel de cobro que puede ir desde el exento, hasta el nivel 4. En las unidades médicas donde no se cuente con departamento de trabajo social, será responsabilidad del médico titular del mismo establecer el nivel del cobro. El nivel 6 se aplicará a los servicios médicos que se presten en función de convenios especiales celebrados con diferentes entidades, y
 
-Los prestados por el Hospital Central Dr. Ignacio Morones Prieto:
+II. Los prestados por el Hospital Central Dr. Ignacio Morones Prieto:
 
 Los derechos se cobrarán conforme a los conceptos y cuotas establecidas en el Anexo Único de la Ley de Ingresos correspondiente a cada ejercicio fiscal.
 
@@ -2219,37 +2219,37 @@ Por los servicios que a continuación se señalan, se pagará el derecho de impa
 
 *REFORMADA, P.O. 24 DE DICIEMBRE DE 2025*
 
-Por la recepción, evaluación y, en su caso, la autorización de informe preventivo de impacto ambiental, cuando el proyecto se encuentre con uso de suelo definido y no se contraponga con el establecido por los Ayuntamientos, en su plan de centro de población, y existan normas oficiales mexicanas que regulen su operación, 120.
+I. Por la recepción, evaluación y, en su caso, la autorización de informe preventivo de impacto ambiental, cuando el proyecto se encuentre con uso de suelo definido y no se contraponga con el establecido por los Ayuntamientos, en su plan de centro de población, y existan normas oficiales mexicanas que regulen su operación, 120.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por la recepción y la evaluación de una manifestación, modalidad particular, cuando en el municipio donde se pretendan desarrollar los proyectos, no cuenten con plan de centro de población o se pretenda modificar el uso de suelo, por la operación de un banco de materiales o de préstamo menor a 100 hectáreas, 165.
+II. Por la recepción y la evaluación de una manifestación, modalidad particular, cuando en el municipio donde se pretendan desarrollar los proyectos, no cuenten con plan de centro de población o se pretenda modificar el uso de suelo, por la operación de un banco de materiales o de préstamo menor a 100 hectáreas, 165.
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por la evaluación de una manifestación en su modalidad regional (cuando los proyectos abarquen una superficie mayor a 100 hectáreas o su área de afectación sea similar a esta superficie), 220.
+a) Por la evaluación de una manifestación en su modalidad regional (cuando los proyectos abarquen una superficie mayor a 100 hectáreas o su área de afectación sea similar a esta superficie), 220.
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2013)
-
-*REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
-
-Por el otorgamiento de la autorización de la manifestación del impacto ambiental, en su modalidad particular, 110;
+b) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2013)
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por el otorgamiento de la autorización de la manifestación del impacto ambiental, en su modalidad regional, 165;
+III. Por el otorgamiento de la autorización de la manifestación del impacto ambiental, en su modalidad particular, 110;
+
+*REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
+
+IV. Por el otorgamiento de la autorización de la manifestación del impacto ambiental, en su modalidad regional, 165;
 
 *REFORMADA, P.O. 24 DE DICIEMBRE DE 2025*
 
-Por la evaluación y resolución de la solicitud de modificación de proyectos autorizados en materia de impacto ambiental, 60;
+V. Por la evaluación y resolución de la solicitud de modificación de proyectos autorizados en materia de impacto ambiental, 60;
 
 *REFORMADA, P.O. 24 DE DICIEMBRE DE 2025*
 
-Por la evaluación y la resolución de la solicitud de renovación de términos y plazos establecidos en la autorización de impacto ambiental, 45, y
+VI. Por la evaluación y la resolución de la solicitud de renovación de términos y plazos establecidos en la autorización de impacto ambiental, 45, y
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por el análisis y la contestación de solicitud de exención, exclusión o de no procedencia de presentación de un informe preventivo o manifestación de impacto ambiental y riesgo, 33.
+VII. Por el análisis y la contestación de solicitud de exención, exclusión o de no procedencia de presentación de un informe preventivo o manifestación de impacto ambiental y riesgo, 33.
 
 ###### Artículo 85.
 
@@ -2259,19 +2259,19 @@ Por el otorgamiento del permiso de operación para la prevención y control de l
 
 *REFORMADA, P.O. 24 DE DICIEMBRE DE 2025*
 
-Por la recepción y evaluación de solicitud de permiso, 55, y
+I. Por la recepción y evaluación de solicitud de permiso, 55, y
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Actualización del permiso de operación, 22.
+II. Actualización del permiso de operación, 22.
 
 *REFORMADA, P.O. 24 DE DICIEMBRE DE 2025*
 
-Por la recepción y la evaluación de la cédula de Operación Anual para la renovación del permiso de operación, 30, y
+III. Por la recepción y la evaluación de la cédula de Operación Anual para la renovación del permiso de operación, 30, y
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por el análisis y la contestación de solicitud de exención, exclusión o de no procedencia de permiso de operación de fuente fija, 33.
+IV. Por el análisis y la contestación de solicitud de exención, exclusión o de no procedencia de permiso de operación de fuente fija, 33.
 
 ###### Artículo 86.
 
@@ -2281,11 +2281,11 @@ Por los servicios de verificación y de certificación de equipos de medición d
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Verificación con vigencia de 6 meses, 3.3 veces el valor de la UMA vigente, y
+I. Verificación con vigencia de 6 meses, 3.3 veces el valor de la UMA vigente, y
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Verificación con vigencia de 12 meses, 6.6 veces el valor de la UMA vigente.
+II. Verificación con vigencia de 12 meses, 6.6 veces el valor de la UMA vigente.
 
 ###### Artículo 87.
 
@@ -2301,27 +2301,27 @@ Por la evaluación de cada solicitud y, en su caso, autorización de las siguien
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Inscripción en el registro de generadores de residuos industriales no peligrosos de manejo especial, 44;
+I. Inscripción en el registro de generadores de residuos industriales no peligrosos de manejo especial, 44;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Autorización a empresas de servicios de recolección y transporte de residuos industriales no peligrosos de manejo especial, 44;
+II. Autorización a empresas de servicios de recolección y transporte de residuos industriales no peligrosos de manejo especial, 44;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Instalación y operación de sistemas de acopio y almacenamiento de residuos industriales no peligrosos de manejo especial, 44;
+III. Instalación y operación de sistemas de acopio y almacenamiento de residuos industriales no peligrosos de manejo especial, 44;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Instalación y operación de sistemas de reciclaje, utilización, reutilización y tratamiento de residuos industriales no peligrosos de manejo especial, 44;
+IV. Instalación y operación de sistemas de reciclaje, utilización, reutilización y tratamiento de residuos industriales no peligrosos de manejo especial, 44;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Por las solicitudes de transferencia, modificación o renovación de la autorización otorgada, se pagarán 22, y
+V. Por las solicitudes de transferencia, modificación o renovación de la autorización otorgada, se pagarán 22, y
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Por la renovación o modificación del registro otorgado, se pagará la mitad de la tarifa establecida en el presente artículo.
+VI. Por la renovación o modificación del registro otorgado, se pagará la mitad de la tarifa establecida en el presente artículo.
 
 *DEROGADO ÚLTIMO PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2013*
 
@@ -2333,15 +2333,15 @@ Por la evaluación de cada solicitud y, en su caso, el registro del plan de mane
 
 *REFORMADA, P.O. 24 DE DICIEMBRE DE 2025*
 
-Registro del plan de manejo de residuos de manejo especial, de acuerdo a la NOM161SEMARNAT-2011, 40;
+I. Registro del plan de manejo de residuos de manejo especial, de acuerdo a la NOM161SEMARNAT-2011, 40;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Registro del plan de manejo de residuos de manejo especial de pequeños generadores, 6.6, y
+II. Registro del plan de manejo de residuos de manejo especial de pequeños generadores, 6.6, y
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Por la renovación o la modificación del registro otorgado, se pagará la mitad de la tarifa establecida en el presente artículo.
+III. Por la renovación o la modificación del registro otorgado, se pagará la mitad de la tarifa establecida en el presente artículo.
 
 ###### Artículo 89.
 
@@ -2369,19 +2369,19 @@ Por los servicios que se citan a continuación se causarán los derechos que se 
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Certificado de no adeudo, 2.2;
+I. Certificado de no adeudo, 2.2;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Carta de no antecedentes penales, 1.1;
+II. Carta de no antecedentes penales, 1.1;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Certificaciones de copias fotostáticas de documentos que obren en los archivos de los poderes del Estado, 1.1 por foja, y
+III. Certificaciones de copias fotostáticas de documentos que obren en los archivos de los poderes del Estado, 1.1 por foja, y
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2016*
 
-Copias fotostáticas simples de, códigos, decretos, leyes y demás documentos a los que pueda tener acceso el público, 0.02 por foja.
+IV. Copias fotostáticas simples de, códigos, decretos, leyes y demás documentos a los que pueda tener acceso el público, 0.02 por foja.
 
 ###### Artículo 93.
 
@@ -2401,11 +2401,11 @@ Todos los derechos previstos en esta Ley se incrementarán a una tasa del veinti
 
 Las personas que hagan uso de las siguientes carreteras de cuota estatal que forman parte de los bienes del dominio público del Estado, cubrirán los derechos establecidos en el presente artículo.
 
-Por el uso de la carretera San Luis Potosí-Bledos-Villa de Arriaga:
+I. Por el uso de la carretera San Luis Potosí-Bledos-Villa de Arriaga:
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2004*
 
-Caseta "Calderón":
+a) Caseta "Calderón":
 
 Tramo San Luis Potosí - Villa de Arriaga
 
@@ -2557,11 +2557,11 @@ C9 Camión de carga. 9 ejes 30.00
 
 Eje excedente 42.00
 
-Por el uso de la primera etapa de la Supercarretera Central de San Luis Potosí, tramo San Luis Potosí - Río Verde:
+II. Por el uso de la primera etapa de la Supercarretera Central de San Luis Potosí, tramo San Luis Potosí - Río Verde:
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2004*
 
-Caseta "Cerritos":
+a) Caseta "Cerritos":
 
 Tramo San Luis Potosí - Río Verde
 
@@ -2655,7 +2655,7 @@ Eje excedente 31.00
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2004*
 
-Caseta auxiliar "Villa Juárez":
+b) Caseta auxiliar "Villa Juárez":
 
 Tramo Cerritos - Río Verde
 
@@ -2755,21 +2755,21 @@ Es objeto de esta contribución la ejecución de obras públicas o la prestació
 
 Son sujetos de esta contribución:
 
-Para obras públicas, los propietarios de los predios beneficiados con ellas; y
+I. Para obras públicas, los propietarios de los predios beneficiados con ellas; y
 
-Para servicios públicos, las personas que sean beneficiadas con ellos.
+II. Para servicios públicos, las personas que sean beneficiadas con ellos.
 
 ###### Artículo 96.
 
 Corresponde al poseedor ser sujeto de las contribuciones:
 
-Cuando el predio no tenga propietario;
+I. Cuando el predio no tenga propietario;
 
-Cuando la propiedad se encuentre en litigio;
+II. Cuando la propiedad se encuentre en litigio;
 
-Cuando el propietario se obligue a transmitir el dominio del inmueble y entregue al adquirente la posesión desde luego; y
+III. Cuando el propietario se obligue a transmitir el dominio del inmueble y entregue al adquirente la posesión desde luego; y
 
-Cuando el poseedor sea distinto del propietario de la tierra.
+IV. Cuando el poseedor sea distinto del propietario de la tierra.
 
 ###### Artículo 97.
 
@@ -2785,59 +2785,59 @@ La parte del gravamen a cargo de cada propietario se determinará dividiendo el 
 
 El Gobierno del Estado podrá establecer contribuciones para las siguientes obras y servicios públicos:
 
-La rectificación, ampliación, prolongación, alineación y mejoramiento de las vías públicas existentes;
+I. La rectificación, ampliación, prolongación, alineación y mejoramiento de las vías públicas existentes;
 
-La apertura de nuevas vías públicas, como las calles, bulevares, calzadas, avenidas y otras similares;
+II. La apertura de nuevas vías públicas, como las calles, bulevares, calzadas, avenidas y otras similares;
 
-El trazo de nuevos centros de población y ampliación de los existentes;
+III. El trazo de nuevos centros de población y ampliación de los existentes;
 
-La construcción de:
+IV. La construcción de:
 
-Plazas, parques y jardines;
+a) Plazas, parques y jardines;
 
-Fuentes públicas, monumentos conmemorativos y de ornato;
+b) Fuentes públicas, monumentos conmemorativos y de ornato;
 
-Campos de juego;
+c) Campos de juego;
 
-Atarjeas;
+d) Atarjeas;
 
-Tuberías de distribución de agua potable y plantas de tratamiento de agua;
+e) Tuberías de distribución de agua potable y plantas de tratamiento de agua;
 
-Pavimentación;
+f) Pavimentación;
 
-Banquetas;
+g) Banquetas;
 
-Alumbrado público ornamental;
+h) Alumbrado público ornamental;
 
-Carreteras;
+i) Carreteras;
 
-Fomento de la educación, deporte y promoción de bienestar social de la comunidad, y
+j) Fomento de la educación, deporte y promoción de bienestar social de la comunidad, y
 
-Las demás que establezcan las leyes especiales que para el efecto se expidan.
+k) Las demás que establezcan las leyes especiales que para el efecto se expidan.
 
 ###### Artículo 100.
 
 Para los efectos de este Capítulo se consideran:
 
-Atarjea, la tubería de descarga de desechos que instale en la vía pública para que se conecten a ella directamente los drenajes o albañales de los inmuebles para el desalojo de aguas negras y pluviales;
+I. Atarjea, la tubería de descarga de desechos que instale en la vía pública para que se conecten a ella directamente los drenajes o albañales de los inmuebles para el desalojo de aguas negras y pluviales;
 
-Tubería de distribución de agua potable, la que se instale en las vías públicas para derivar de ellas las tomas domiciliarias que abastezcan a cada inmueble;
+II. Tubería de distribución de agua potable, la que se instale en las vías públicas para derivar de ellas las tomas domiciliarias que abastezcan a cada inmueble;
 
-Arroyo, la parte de la vía pública comprendida entre las banquetas y que sirva para el tránsito de vehículos, incluyendo los camellones e isletas;
+III. Arroyo, la parte de la vía pública comprendida entre las banquetas y que sirva para el tránsito de vehículos, incluyendo los camellones e isletas;
 
-Andador de banqueta, la faja de ésta que se encuentra pavimentada para el tránsito de peatones; y
+IV. Andador de banqueta, la faja de ésta que se encuentra pavimentada para el tránsito de peatones; y
 
-Obra de construcción, la que se ejecuta por primera vez.
+V. Obra de construcción, la que se ejecuta por primera vez.
 
 ###### Artículo 101.
 
 El Ejecutivo del Estado, previos los estudios y avalúos de sus dependencias involucradas, determinará:
 
-El costo total de la obra;
+I. El costo total de la obra;
 
-Si los sujetos de la contribución deben cubrir el costo total o solamente parte de éste; y
+II. Si los sujetos de la contribución deben cubrir el costo total o solamente parte de éste; y
 
-El plazo para el pago, el que empezará a correr a partir del día siguiente de la fecha en que se notifique al contribuyente la terminación de la obra.
+III. El plazo para el pago, el que empezará a correr a partir del día siguiente de la fecha en que se notifique al contribuyente la terminación de la obra.
 
 ###### Artículo 102.
 
@@ -2849,33 +2849,33 @@ El costo de una obra de planificación comprenderá todas las erogaciones que de
 
 Estas erogaciones incluirán:
 
-Honorarios de asesores técnicos;
+I. Honorarios de asesores técnicos;
 
-Gastos que demanden los estudios preliminares, levantamiento de planos y proyectos;
+II. Gastos que demanden los estudios preliminares, levantamiento de planos y proyectos;
 
-Gastos topográficos y de valuación;
+III. Gastos topográficos y de valuación;
 
-Importe de maquetas;
+IV. Importe de maquetas;
 
-Precio de la superficie de terreno que sea necesario adquirir o expropiar para la ejecución de la obra;
+V. Precio de la superficie de terreno que sea necesario adquirir o expropiar para la ejecución de la obra;
 
-Pago de indemnizaciones diversas;
+VI. Pago de indemnizaciones diversas;
 
-Gastos generales para la ejecución de la obra; y
+VII. Gastos generales para la ejecución de la obra; y
 
-Cualquier otro gasto necesario.
+VIII. Cualquier otro gasto necesario.
 
 ###### Artículo 104.
 
 Del costo de la obra de planificación se deducirá:
 
-El precio en que se estime que se venderán las fracciones de predios adquiridos que no se utilicen para la obra;
+I. El precio en que se estime que se venderán las fracciones de predios adquiridos que no se utilicen para la obra;
 
-El precio en que se estime se venderán las superficies de la vía pública que se retirarán del servicio con motivo de la ejecución de la obra;
+II. El precio en que se estime se venderán las superficies de la vía pública que se retirarán del servicio con motivo de la ejecución de la obra;
 
-El precio en que se estime que se venderán los terrenos que se ganen a los cauces, márgenes o lechos de los ríos, vasos, lagos, lagunas o esteros y depósitos naturales de aguas; y
+III. El precio en que se estime que se venderán los terrenos que se ganen a los cauces, márgenes o lechos de los ríos, vasos, lagos, lagunas o esteros y depósitos naturales de aguas; y
 
-Las aportaciones voluntarias de particulares o entidades públicas destinadas a la ejecución de la obra.
+IV. Las aportaciones voluntarias de particulares o entidades públicas destinadas a la ejecución de la obra.
 
 ###### Artículo 105.
 
@@ -2885,45 +2885,45 @@ Para estimar el precio en que se venderán las fracciones de predios que no se u
 
 Queda facultado el Ejecutivo del Estado para celebrar convenios con las organizaciones representativas de contribuyentes para determinar:
 
-La parte del costo de la obra que deban cubrir los particulares cuyos inmuebles se localicen dentro del área geográfica que se defina, mediante acuerdo administrativo del Gobernador del Estado, como zona que recibe el beneficio de la obra o servicio de que se trate;
+I. La parte del costo de la obra que deban cubrir los particulares cuyos inmuebles se localicen dentro del área geográfica que se defina, mediante acuerdo administrativo del Gobernador del Estado, como zona que recibe el beneficio de la obra o servicio de que se trate;
 
-La forma de hacer la determinación de las cuotas individuales; y
+II. La forma de hacer la determinación de las cuotas individuales; y
 
-Los plazos para el pago de la contribución.
+III. Los plazos para el pago de la contribución.
 
 ###### Artículo 107.
 
 La Cuota a cargo de cada contribuyente será determinada teniendo en cuenta:
 
-Si la construcción es para obras públicas:
+I. Si la construcción es para obras públicas:
 
-El beneficio directo que reciba el inmueble con la mejora; y
+a) El beneficio directo que reciba el inmueble con la mejora; y
 
-El beneficio indirecto, en su caso.
+b) El beneficio indirecto, en su caso.
 
-Si la construcción es para servicios públicos será general y equitativa.
+II. Si la construcción es para servicios públicos será general y equitativa.
 
 ###### Artículo 108.
 
 Determinados el costo total de la obra, la cantidad que deberán cubrir los contribuyentes y la cuota que cada uno deba pagar, la Secretaría de Finanzas o la oficina receptora formulará y notificará las liquidaciones correspondientes que contendrán:
 
-Un resumen descriptivo de la obra pública realizada;
+I. Un resumen descriptivo de la obra pública realizada;
 
-Determinación de los predios que reciban beneficio directo y los que lo reciban en forma indirecta;
+II. Determinación de los predios que reciban beneficio directo y los que lo reciban en forma indirecta;
 
-La ubicación del predio del contribuyente;
+III. La ubicación del predio del contribuyente;
 
-El costo total de la obra;
+IV. El costo total de la obra;
 
-La cantidad total que deban aportar los contribuyentes;
+V. La cantidad total que deban aportar los contribuyentes;
 
-La cantidad que le corresponda pagar a cada contribuyente, en lo individual;
+VI. La cantidad que le corresponda pagar a cada contribuyente, en lo individual;
 
-Término en que deba hacerse el pago, si es al contado o en parcialidades;
+VII. Término en que deba hacerse el pago, si es al contado o en parcialidades;
 
-Que la obra ha quedado terminada; y
+VIII. Que la obra ha quedado terminada; y
 
-Esta notificación se hará dentro del plazo de treinta días siguientes a la fecha de terminación de la obra.
+IX. Esta notificación se hará dentro del plazo de treinta días siguientes a la fecha de terminación de la obra.
 
 ###### Artículo 109.
 
@@ -2935,11 +2935,11 @@ Recibida la notificación señalada en el artículo anterior, el contribuyente t
 
 Tratándose de las construcciones o reconstrucciones de atarjeas y de la instalación o reposición de tuberías de distribución de agua potable, la determinación de las cuotas que a cada contribuyente correspondan se hará conforme a las siguientes normas:
 
-Tratándose de una sola tubería instalada en el eje de la vía pública, se considerarán beneficiadas ambas aceras; y la cuota correspondiente al costo por metro lineal se aplicará por partes iguales a los inmuebles con frente a los diferentes lados de la calle o calles;
+I. Tratándose de una sola tubería instalada en el eje de la vía pública, se considerarán beneficiadas ambas aceras; y la cuota correspondiente al costo por metro lineal se aplicará por partes iguales a los inmuebles con frente a los diferentes lados de la calle o calles;
 
-Tratándose de una sola tubería instalada en uno solo de los lados de la calle, que preste servicio únicamente a los inmuebles del lado más cercano, la cuota se cobrará solamente a éstos; si la misma tubería beneficia a los inmuebles del lado opuesto, la cuota se aplicará por mitades a los inmuebles con frente a cada lado de la calle; y
+II. Tratándose de una sola tubería instalada en uno solo de los lados de la calle, que preste servicio únicamente a los inmuebles del lado más cercano, la cuota se cobrará solamente a éstos; si la misma tubería beneficia a los inmuebles del lado opuesto, la cuota se aplicará por mitades a los inmuebles con frente a cada lado de la calle; y
 
-Si son dos o más las tuberías que se instalen a ambos lados del arroyo, los inmuebles de cada uno se considerarán beneficiados por la obra de su lado y se pagarán las cuotas que por ello les correspondan. Lo dispuesto en este artículo se hará independientemente de los ordenamientos municipales o sanitarios aplicables.
+III. Si son dos o más las tuberías que se instalen a ambos lados del arroyo, los inmuebles de cada uno se considerarán beneficiados por la obra de su lado y se pagarán las cuotas que por ello les correspondan. Lo dispuesto en este artículo se hará independientemente de los ordenamientos municipales o sanitarios aplicables.
 
 ###### Artículo 111.
 
@@ -2951,13 +2951,13 @@ Todos los predios edificados con frente a las calles por donde pasen tuberías d
 
 La contribución para obras de pavimentación se causará por metros cuadrados, conforme a las reglas siguientes:
 
-Si la pavimentación cubre la totalidad del arroyo, la contribución será a cargo de los propietarios o poseedores de los inmuebles beneficiados en ambas aceras de la vía pública;
+I. Si la pavimentación cubre la totalidad del arroyo, la contribución será a cargo de los propietarios o poseedores de los inmuebles beneficiados en ambas aceras de la vía pública;
 
-La contribución se determinará multiplicando la cuota unitaria correspondiente por el número de metros lineales comprendidos desde la guarnición de la banqueta hasta el eje del ancho del arroyo y este producto por el número de metros lineales de frente de cada inmueble;
+II. La contribución se determinará multiplicando la cuota unitaria correspondiente por el número de metros lineales comprendidos desde la guarnición de la banqueta hasta el eje del ancho del arroyo y este producto por el número de metros lineales de frente de cada inmueble;
 
-Si la pavimentación cubre únicamente una franja igual o menor a la mitad del ancho del arroyo, la contribución la pagarán sólo los propietarios o poseedores de los inmuebles que tengan frente a la acera más cercana a la parte del arroyo que se haya pavimentado. En este caso, la contribución se liquidará multiplicando la cuota unitaria que corresponda por la medida en metros lineales del ancho de la franja pavimentada que, a su vez, se multiplicará por el número de metros lineales del frente de cada inmueble; el producto así obtenido será el monto de la contribución que deberá cubrir el propietario de cada inmueble; y
+III. Si la pavimentación cubre únicamente una franja igual o menor a la mitad del ancho del arroyo, la contribución la pagarán sólo los propietarios o poseedores de los inmuebles que tengan frente a la acera más cercana a la parte del arroyo que se haya pavimentado. En este caso, la contribución se liquidará multiplicando la cuota unitaria que corresponda por la medida en metros lineales del ancho de la franja pavimentada que, a su vez, se multiplicará por el número de metros lineales del frente de cada inmueble; el producto así obtenido será el monto de la contribución que deberá cubrir el propietario de cada inmueble; y
 
-Si la pavimentación cubre una franja que comprenda ambos lados del eje del arroyo, pero no la totalidad del ancho de éste, la contribución será a cargo de los propietarios o poseedores de los inmuebles situados en ambas aceras, proporcionalmente al ancho de la franja pavimentada de cada una de las mitades del arroyo. La contribución correspondiente a cada inmueble se liquidará en los términos establecidos por la fracción II de este artículo, aplicando el procedimiento separadamente a cada una de las franjas comprendidas en cada lado del ancho del arroyo.
+IV. Si la pavimentación cubre una franja que comprenda ambos lados del eje del arroyo, pero no la totalidad del ancho de éste, la contribución será a cargo de los propietarios o poseedores de los inmuebles situados en ambas aceras, proporcionalmente al ancho de la franja pavimentada de cada una de las mitades del arroyo. La contribución correspondiente a cada inmueble se liquidará en los términos establecidos por la fracción II de este artículo, aplicando el procedimiento separadamente a cada una de las franjas comprendidas en cada lado del ancho del arroyo.
 
 ###### Artículo 113.
 
@@ -2983,9 +2983,9 @@ Cuando por error en las medidas de los frentes de los inmuebles la determinació
 
 En caso de construcción de carreteras, para liquidar la cuota correspondiente se procederá en la siguiente forma:
 
-Se fijará una cuota sobre los productos agropecuarios que se obtengan en los predios cultivados, teniendo en cuenta el beneficio directo que recibirá el propietario del predio o, en su caso, el beneficio indirecto; y
+I. Se fijará una cuota sobre los productos agropecuarios que se obtengan en los predios cultivados, teniendo en cuenta el beneficio directo que recibirá el propietario del predio o, en su caso, el beneficio indirecto; y
 
-La cuota correspondiente a predios no explotados se fijará estimativamente en forma razonada.
+II. La cuota correspondiente a predios no explotados se fijará estimativamente en forma razonada.
 
 ###### Artículo 117.
 
@@ -2999,23 +2999,23 @@ La cuota a cargo de los propietarios o poseedores de los predios no cultivados s
 
 Quedan comprendidos dentro de esta clasificación los ingresos que obtiene el fisco del Estado por concepto de:
 
-La enajenación de bienes muebles e inmuebles propiedad del Estado;
+I. La enajenación de bienes muebles e inmuebles propiedad del Estado;
 
-El arrendamiento o explotación de bienes muebles e inmuebles propiedad del Estado;
+II. El arrendamiento o explotación de bienes muebles e inmuebles propiedad del Estado;
 
-El rendimiento de capitales del Estado;
+III. El rendimiento de capitales del Estado;
 
-Las cuotas de recuperación captadas por dependencias del Estado;
+IV. Las cuotas de recuperación captadas por dependencias del Estado;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Los ingresos obtenidos por la Administración Pública del Estado bajo este concepto, descritos en el Anexo Único de la Ley de Ingresos vigente para el Estado, así como los comprendidos en otras disposiciones legales.
+V. Los ingresos obtenidos por la Administración Pública del Estado bajo este concepto, descritos en el Anexo Único de la Ley de Ingresos vigente para el Estado, así como los comprendidos en otras disposiciones legales.
 
-La venta del Periódico Oficial y de otras publicaciones;
+VI. La venta del Periódico Oficial y de otras publicaciones;
 
-La venta de planos y formas valoradas; y
+VII. La venta de planos y formas valoradas; y
 
-Otros distintos de los señalados en las fracciones anteriores.
+VIII. Otros distintos de los señalados en las fracciones anteriores.
 
 Tratándose de los productos provenientes de las fracciones II, IV, VI, VII y VIII, la Secretaría de Finanzas tomará en consideración el Indice Nacional de Precios al Consumidor que publica el Banco de México, con cuya base podrá modificar las cuotas señaladas a cada uno de ellos.
 
@@ -3029,9 +3029,9 @@ Para la percepción de estos ingresos se estará a lo dispuesto, según el caso,
 
 La suscripción al Periódico Oficial del Estado “Plan de San Luis”, estará a la siguiente tarifa expresada en UMA vigente:
 
-Suscripción electrónica al Periódico Oficial por seis meses, 11.40, y
+I. Suscripción electrónica al Periódico Oficial por seis meses, 11.40, y
 
-Suscripción electrónica al Periódico Oficial por un año, 20.00.
+II. Suscripción electrónica al Periódico Oficial por un año, 20.00.
 
 Los poderes, Legislativo; y Judicial del Estado; las dependencias, y entidades del Poder Ejecutivo del Estado; los organismos constitucionales autónomos estatales; los ayuntamientos, y sus entidades; y la Federación, estarán exentos del pago a que se refieren las fracciones I, y II, de este artículo.
 
@@ -3043,43 +3043,43 @@ Las formas valoradas y los planos se venderán conforme a la siguiente tarifa ex
 
 FORMA O PLANO VALOR
 
-(DEROGADA, P.O. 24 DE DICIEMBRE DE 2025)
+I. (DEROGADA, P.O. 24 DE DICIEMBRE DE 2025)
 
-(DEROGADA, P.O. 24 DE DICIEMBRE DE 2025)
+II. (DEROGADA, P.O. 24 DE DICIEMBRE DE 2025)
 
-(DEROGADA, P.O. 24 DE DICIEMBRE DE 2025)
+III. (DEROGADA, P.O. 24 DE DICIEMBRE DE 2025)
 
-(DEROGADA, P.O. 24 DE DICIEMBRE DE 2025)
+IV. (DEROGADA, P.O. 24 DE DICIEMBRE DE 2025)
 
-(DEROGADA, P.O. 24 DE DICIEMBRE DE 2025)
+V. (DEROGADA, P.O. 24 DE DICIEMBRE DE 2025)
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Juego de formas de Adquisición de Inmuebles. 0.49
+VI. Juego de formas de Adquisición de Inmuebles. 0.49
 
-Block de juegos de forma de Traslado de dominio. 24.44
+a) Block de juegos de forma de Traslado de dominio. 24.44
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Carta político-geográfica del Estado escala 1:500,000 c/u.
+VII. Carta político-geográfica del Estado escala 1:500,000 c/u.
 
-Original impreso. 4.93
+a) Original impreso. 4.93
 
-Archivo digital. 20.0
+b) Archivo digital. 20.0
 
 VII-A. (DEROGADA, P.O. 27 DE DICIEMBRE DE 2006)
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Mapa de cabecera municipal escala 1:10,000 c/u.
+VIII. Mapa de cabecera municipal escala 1:10,000 c/u.
 
-Original impreso. 4.32
+a) Original impreso. 4.32
 
-Archivo digital. 20.0
+b) Archivo digital. 20.0
 
-Por medición de terrenos y expedición de plano a escala de la medición efectuada.
+IX. Por medición de terrenos y expedición de plano a escala de la medición efectuada.
 
-Tratándose de predios urbanos.
+a) Tratándose de predios urbanos.
 
 De 0 a 120 m2. 6.00
 
@@ -3095,7 +3095,7 @@ De 1000.01 a 2000 m2. 13.80
 
 FORMA O PLANO VALOR
 
-Tratándose de predios rústicos.
+b) Tratándose de predios rústicos.
 
 Por hectárea con pendiente de 0 a +- 15 grados. 16.00
 
@@ -3109,29 +3109,29 @@ El excedente que resulte de las cuotas señaladas en los incisos a), b) y c) de 
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1999*
 
-Deslinde en rebeldía de partes. 20.00
+c). Deslinde en rebeldía de partes. 20.00
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Mapa de cabecera municipal escala 1:15,000 ó 1:20,000 c/u.
+X. Mapa de cabecera municipal escala 1:15,000 ó 1:20,000 c/u.
 
-Original impreso. 6.0
+a) Original impreso. 6.0
 
-Archivo digital. 20.0
+b) Archivo digital. 20.0
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Mapa de límite municipal.
+XI. Mapa de límite municipal.
 
-Original impreso. 2.0
+a) Original impreso. 2.0
 
-Archivo digital. 10.0
+b) Archivo digital. 10.0
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Por carta urbana a escala 1:1,000.
+XII. Por carta urbana a escala 1:1,000.
 
-Original impreso.
+a) Original impreso.
 
 1\. Manzanas, predios, construcciones, nomenclatura, cotas fotogramétricas en coordenadas universal transversal de Mercartor, en formato de 18"x 25" (0.4 km2.) 6.0
 
@@ -3141,43 +3141,43 @@ Original impreso.
 
 4\. En 50 % del formato. 3.0
 
-En archivo digital DXF, DWG, DGN.
+b) En archivo digital DXF, DWG, DGN.
 
 1\. Manzanas, -predios, construcciones, nomenclatura, cotas fotogramétricas en coordenadas universal transversal de Mercartor, en formato de 18"x 25" (0.4 km2.). 20.0
 
-Copia en papel bond.
+c) Copia en papel bond.
 
 1\. Manzanas, predios, construcciones, nomenclatura, cotas fotogramétricas en coordenadas universal transversal de Mercartor, en formato de 18"x 25" (0.4 km2.). 6.0
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Por copia de fotografía aérea en:
+XIII. Por copia de fotografía aérea en:
 
-Archivo digital. 3.8
+a) Archivo digital. 3.8
 
-Copia en papel bond. 1.0
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2013*
-
-Por copia en papel bond de:
-
-Plano tamaño carta. 1.0
-
-Plano tamaño hasta 50x50 cms. 2.0
-
-Plano tamaño de 51x51 cms. hasta 1.0x1.0 m. 4.0
-
-Plano de más de 1.0x1.0 m. 6.0
+b) Copia en papel bond. 1.0
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Fotomapa. 3.7
+XIV. Por copia en papel bond de:
+
+a) Plano tamaño carta. 1.0
+
+b) Plano tamaño hasta 50x50 cms. 2.0
+
+c) Plano tamaño de 51x51 cms. hasta 1.0x1.0 m. 4.0
+
+d) Plano de más de 1.0x1.0 m. 6.0
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2013*
+
+XV. Fotomapa. 3.7
 
 *ADICIONADA, P.O. 19 DE DICIEMBRE DE 2015*
 
-Forma valorada para la certificación de Actas del Registro Civil, se cobrará 0.10.
+XVI. Forma valorada para la certificación de Actas del Registro Civil, se cobrará 0.10.
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2013)
+XVII. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2013)
 
 ###### Artículo 121 BIS.
 
@@ -3187,39 +3187,39 @@ Por los servicios que preste la Dirección General de Protección Civil: se cobr
 
 *ADICIONADA, P.O. 22 DE DICIEMBRE DE 2012*
 
-Curso de capacitación nivel básico, por persona, 5.0;
+I. Curso de capacitación nivel básico, por persona, 5.0;
 
 *ADICIONADA, P.O. 22 DE DICIEMBRE DE 2012*
 
-Curso de capacitación nivel uno, por persona, 8.0;
+II. Curso de capacitación nivel uno, por persona, 8.0;
 
 *ADICIONADA, P.O. 22 DE DICIEMBRE DE 2012*
 
-Curso de capacitación nivel dos, por persona, 12.0;
+III. Curso de capacitación nivel dos, por persona, 12.0;
 
 *ADICIONADA, P.O. 22 DE DICIEMBRE DE 2012*
 
-Curso de capacitación nivel especializado, por persona, 18.0;
+IV. Curso de capacitación nivel especializado, por persona, 18.0;
 
 *ADICIONADA, P.O. 22 DE DICIEMBRE DE 2012*
 
-Por prestación de servicio de hospedaje para capacitadores, 3.5;
+V. Por prestación de servicio de hospedaje para capacitadores, 3.5;
 
 *ADICIONADA, P.O. 22 DE DICIEMBRE DE 2012*
 
-Por inscripción al Programa Interno de Protección Civil, 15.0;
+VI. Por inscripción al Programa Interno de Protección Civil, 15.0;
 
 *ADICIONADA, P.O. 22 DE DICIEMBRE DE 2012*
 
-Por la expedición del visto bueno de las medidas de seguridad en eventos públicos masivos en inmuebles propiedad de (sic) Gobierno del Estado, 15.0;
+VII. Por la expedición del visto bueno de las medidas de seguridad en eventos públicos masivos en inmuebles propiedad de (sic) Gobierno del Estado, 15.0;
 
 *ADICIONADA, P.O. 22 DE DICIEMBRE DE 2012*
 
-Por ocupación de aula para capacitación hasta de 30 personas con sillas y mesas de trabajo, proyector, pantalla y pizarrón interactivo 25.5, por día, y
+VIII. Por ocupación de aula para capacitación hasta de 30 personas con sillas y mesas de trabajo, proyector, pantalla y pizarrón interactivo 25.5, por día, y
 
 *ADICIONADA, P.O. 22 DE DICIEMBRE DE 2012*
 
-Por ocupación de auditorio para capacitación con capacidad para 150 personas con sillas, mesas de trabajo, pantalla y proyector 50.5, por día.
+IX. Por ocupación de auditorio para capacitación con capacidad para 150 personas con sillas, mesas de trabajo, pantalla y proyector 50.5, por día.
 
 ###### Artículo 121 TER.
 
@@ -3237,29 +3237,29 @@ Son aprovechamientos los ingresos que obtiene el Estado en funciones de entidad 
 
 Quedan comprendidos dentro de esta clasificación:
 
-Las multas no fiscales;
+I. Las multas no fiscales;
 
 *REFORMADA, P.O. 16 DE NOVIEMBRE DE 2006*
 
-Los bienes vacantes y mostrencos;
+II. Los bienes vacantes y mostrencos;
 
-Las indemnizaciones;
+III. Las indemnizaciones;
 
-Los donativos, herencias y legados;
+IV. Los donativos, herencias y legados;
 
-Las fianzas, depósitos de dinero u otros valores constituidos como garantía y que se ordene hacer efectivos a favor del Estado en procedimientos judiciales;
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2013*
-
-Los bienes que incautados a los responsables de los delitos por haber sido utilizados en la comisión de éstos, una vez que la sentencia respectiva haya causado ejecutoria;
+V. Las fianzas, depósitos de dinero u otros valores constituidos como garantía y que se ordene hacer efectivos a favor del Estado en procedimientos judiciales;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Los ingresos obtenidos por la Administración Pública del Estado bajo este concepto, descritos en el Anexo Único de la Ley de Ingresos vigente para el Estado, así como los comprendidos en otras disposiciones legales; y
+VI. Los bienes que incautados a los responsables de los delitos por haber sido utilizados en la comisión de éstos, una vez que la sentencia respectiva haya causado ejecutoria;
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2013*
+
+VII. Los ingresos obtenidos por la Administración Pública del Estado bajo este concepto, descritos en el Anexo Único de la Ley de Ingresos vigente para el Estado, así como los comprendidos en otras disposiciones legales; y
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Otros no comprendidos en las fracciones anteriores, que legalmente pueda obtener el Estado.
+VIII. Otros no comprendidos en las fracciones anteriores, que legalmente pueda obtener el Estado.
 
 ###### Artículo 123.
 
@@ -3295,13 +3295,13 @@ DADO EN EL PALACIO DE GOBIERNO, SEDE DEL PODER EJECUTIVO LIBRE Y SOBERANO DE SAN
 
 EL GOBERNADOR DEL ESTADO.
 
-FERNANDO SILVA NIETO.
+LIC. FERNANDO SILVA NIETO.
 
 (Rúbrica)
 
 EL SECRETARIO GENERAL DE GOBIERNO.
 
-JUAN CARLOS BARRON CERDA.
+LIC. JUAN CARLOS BARRON CERDA.
 
 (Rúbrica)
 

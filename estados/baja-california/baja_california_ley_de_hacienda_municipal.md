@@ -47,17 +47,17 @@ Se considerarán Autoridades Fiscales, el Presidente Municipal, el Tesorero y lo
 
 En materia fiscal, así como en los casos de contratos administrativos, autorizaciones, permisos y concesiones, serán admisibles para asegurar los intereses municipales, por el orden de su numeración, las siguientes garantías:
 
-Pago bajo protesta.
+I. Pago bajo protesta.
 
-Depósito de dinero.
+II. Depósito de dinero.
 
-Fianza de compañía autorizada.
+III. Fianza de compañía autorizada.
 
-Prenda o hipoteca.
+IV. Prenda o hipoteca.
 
-Secuestro convencional en la vía administrativa, de negociaciones o bienes raíces, prudentemente valuados por el ejecutor y que garanticen el adeudo fiscal.
+V. Secuestro convencional en la vía administrativa, de negociaciones o bienes raíces, prudentemente valuados por el ejecutor y que garanticen el adeudo fiscal.
 
-Fianza de persona física o moral que acredite su idoneidad y solvencia y se someta expresamente al procedimiento administrativo de ejecución. En todo caso deberá tener bienes raíces inscritos en el Registro Público de la Propiedad y ubicados dentro de la Municipalidad correspondiente por un valor que garantice suficientemente las obligaciones contraídas.
+VI. Fianza de persona física o moral que acredite su idoneidad y solvencia y se someta expresamente al procedimiento administrativo de ejecución. En todo caso deberá tener bienes raíces inscritos en el Registro Público de la Propiedad y ubicados dentro de la Municipalidad correspondiente por un valor que garantice suficientemente las obligaciones contraídas.
 
 ###### Artículo 7.
 
@@ -165,11 +165,11 @@ La circunstancia de que un tercero se obligue al pago de un crédito fiscal, en 
 
 Quedarán obligados solidariamente al pago de los créditos fiscales, junto con los deudores principales y sustitutos:
 
-Los funcionarios públicos y notarios que autoricen algún acto jurídico o den trámite a algún documento, si no comprueban que se han cubierto los impuestos o derechos respectivos, o no den cumplimiento a las disposiciones que regulen el pago del gravamen.
+I. Los funcionarios públicos y notarios que autoricen algún acto jurídico o den trámite a algún documento, si no comprueban que se han cubierto los impuestos o derechos respectivos, o no den cumplimiento a las disposiciones que regulen el pago del gravamen.
 
-El Tesorero Municipal y demás empleados fiscales si por actos u omisiones que les fueron imputables dejare de hacerse efectivo cualquier prestación o contraprestación fiscal.
+II. El Tesorero Municipal y demás empleados fiscales si por actos u omisiones que les fueron imputables dejare de hacerse efectivo cualquier prestación o contraprestación fiscal.
 
-Las demás personas que señala este ordenamiento.
+III. Las demás personas que señala este ordenamiento.
 
 ###### Artículo 18.
 
@@ -207,11 +207,11 @@ Con objeto de simplificar las obligaciones de los Causantes, de facilitar la rec
 
 Son también facultades del Presidente Municipal las siguientes:
 
-Conocer y dictaminar sobre las inconformidades manifestadas por los causantes.
+I. Conocer y dictaminar sobre las inconformidades manifestadas por los causantes.
 
-Ordenar se revise y compruebe la exactitud de las cuentas de la Hacienda Pública, valiéndose de los medios ordinarios de inspección y auditoría.
+II. Ordenar se revise y compruebe la exactitud de las cuentas de la Hacienda Pública, valiéndose de los medios ordinarios de inspección y auditoría.
 
-Ordenar la revisión de las resoluciones del Tesorero Municipal y de los Recaudadores, en el procedimiento administrativo de ejecución, para confirmarlas, modificarlas o revocarlas.
+III. Ordenar la revisión de las resoluciones del Tesorero Municipal y de los Recaudadores, en el procedimiento administrativo de ejecución, para confirmarlas, modificarlas o revocarlas.
 
 ###### Artículo 25.
 
@@ -259,23 +259,23 @@ La determinación de los créditos fiscales y de las bases para su liquidación;
 
 A falta de disposición, el pago deberá hacerse:
 
-\- Si es a las autoridades a las que corresponde formular la liquidación, dentro de los quince días siguientes a la fecha en que haya surtido efectos la notificación de la misma.
+a). - Si es a las autoridades a las que corresponde formular la liquidación, dentro de los quince días siguientes a la fecha en que haya surtido efectos la notificación de la misma.
 
-\- Si es a los sujetos pasivos o responsables solidarios a quienes corresponde determinar en cantidad líquida la prestación, dentro de los 20 días siguientes al nacimiento de la obligación fiscal, y
+b). - Si es a los sujetos pasivos o responsables solidarios a quienes corresponde determinar en cantidad líquida la prestación, dentro de los 20 días siguientes al nacimiento de la obligación fiscal, y
 
-\- Si se trata de obligaciones derivadas de contratos o concesiones que no señalen la fecha de pago, este deberá hacerse dentro de los 15 días siguientes a la fecha de su celebración u otorgamiento.
+c). - Si se trata de obligaciones derivadas de contratos o concesiones que no señalen la fecha de pago, este deberá hacerse dentro de los 15 días siguientes a la fecha de su celebración u otorgamiento.
 
-El pago de los Créditos Fiscales deberá hacerse en la Recaudación de Rentas del Municipio respectivo, o en las Oficinas autorizadas por el Titular de Hacienda Municipal que corresponda, en efectivo, salvo que las disposiciones aplicables establezcan que se haga en especie. El pago podrá hacerlo.
+I. El pago de los Créditos Fiscales deberá hacerse en la Recaudación de Rentas del Municipio respectivo, o en las Oficinas autorizadas por el Titular de Hacienda Municipal que corresponda, en efectivo, salvo que las disposiciones aplicables establezcan que se haga en especie. El pago podrá hacerlo.
 
-\- El deudor o sus representantes.
+a). - El deudor o sus representantes.
 
-\- El responsable solidario, o cualquier persona que tenga interés en el cumplimiento de la obligación.
+b). - El responsable solidario, o cualquier persona que tenga interés en el cumplimiento de la obligación.
 
-\- El tercero que sin ser interesado en el cumplimiento de la obligación, obre con el consentimiento expreso o tácito del deudor.
+c). - El tercero que sin ser interesado en el cumplimiento de la obligación, obre con el consentimiento expreso o tácito del deudor.
 
 Los giros postales, telegráficos o bancarios, los cheques personales del contribuyente salvo buen cobro, se admitirán como efectivo. Los cheques certificados se admitirán como efectivo.
 
-La falta de pago de un Crédito Fiscal en la fecha o plazo establecido en las disposiciones respectivas, determina que el crédito sea exigible.
+II. La falta de pago de un Crédito Fiscal en la fecha o plazo establecido en las disposiciones respectivas, determina que el crédito sea exigible.
 
 ###### Artículo 33.
 
@@ -299,17 +299,17 @@ Los recargos que se generen con motivo de los plazos concedidos, se calcularán 
 
 Cesará el plazo concedido y será inmediatamente exigible el crédito fiscal:
 
-Cuando desaparezca en todo o en parte la garantía constituida.
+I. Cuando desaparezca en todo o en parte la garantía constituida.
 
-Cuando el deudor cambie de domicilio sin dar aviso de éste a la oficina receptora.
+II. Cuando el deudor cambie de domicilio sin dar aviso de éste a la oficina receptora.
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 1997*
 
-Cuando se omita el pago de dos o más de las parcialidades establecidas conforme al tercer párrafo del artículo anterior.
+III. Cuando se omita el pago de dos o más de las parcialidades establecidas conforme al tercer párrafo del artículo anterior.
 
-Cuando el deudor sea declarado en quiebra o solicite su liquidación judicial.
+IV. Cuando el deudor sea declarado en quiebra o solicite su liquidación judicial.
 
-Cuando el deudor incurra en infracciones en las que sea manifiesta su intención de defraudar al fisco.
+V. Cuando el deudor incurra en infracciones en las que sea manifiesta su intención de defraudar al fisco.
 
 ###### Artículo 36.
 
@@ -349,15 +349,15 @@ Cuando los bienes dados en garantía por medio de prenda o hipoteca pasen a la p
 
 Las obligaciones y los Créditos Fiscales a que este Código se refiere podrán garantizarse en algunas de las formas siguientes:
 
-\- Depósito de dinero en la Recaudación de Rentas correspondiente.
+a). - Depósito de dinero en la Recaudación de Rentas correspondiente.
 
-\- Prenda o hipoteca.
+b). - Prenda o hipoteca.
 
-\- Fianza otorgada por compañía autorizada, la que no gozará de los beneficios de orden y excusión.
+c). - Fianza otorgada por compañía autorizada, la que no gozará de los beneficios de orden y excusión.
 
-\- (sic) Secuestro en la vía administrativa.
+c). - (sic) Secuestro en la vía administrativa.
 
-\- Obligación solidaria asumida por terceros que compruebe su idoneidad y solvencia.
+d). - Obligación solidaria asumida por terceros que compruebe su idoneidad y solvencia.
 
 La garantía de un crédito fiscal deberá comprender la de los posibles recargos y gastos de ejecución, cuya vigencia será por el término de un año.
 
@@ -365,15 +365,15 @@ El titular de la Hacienda Municipal, dictará las reglas sobre los requisitos qu
 
 El titular de la Hacienda Municipal podrá dispensar la garantía del intrerés (sic) fiscal, cuando, en relación con el monto del crédito respectivo, sean notorias la amplia solvencia del deudor o la insuficiencia de su capacidad económica.
 
-La devolución del depósito que se hubiere constituido para garantizar el interés fiscal sólo podrá hacerse por orden de la autoridad fiscal competente.
+I. La devolución del depósito que se hubiere constituido para garantizar el interés fiscal sólo podrá hacerse por orden de la autoridad fiscal competente.
 
-Cuando se trate de garantía prendaria o hipotecaria, el valor comercial de la misma, a juicio de peritos designados por la autoridad fiscal, deberán ser por lo menos el doble del importe del interés fiscal que trate de asegurarse.
+II. Cuando se trate de garantía prendaria o hipotecaria, el valor comercial de la misma, a juicio de peritos designados por la autoridad fiscal, deberán ser por lo menos el doble del importe del interés fiscal que trate de asegurarse.
 
-Para la aplicación del artículo anterior, se tendrá como valor del inmueble el mismo que tenga en los padrones de Catastro.
+III. Para la aplicación del artículo anterior, se tendrá como valor del inmueble el mismo que tenga en los padrones de Catastro.
 
-Cuando deba constituirse una garantía para asegurar el interés fiscal, y el obligado no la otorgue y manifieste ante la autoridad fiscal competente la imposibilidad de hacerlo, se asegurará el interés del Fisco mediante embargo, suspendiéndose el procedimiento de remate de los bienes hasta el momento en que legalmente deba exigirse el adeudo y no se efectúe el pago.
+IV. Cuando deba constituirse una garantía para asegurar el interés fiscal, y el obligado no la otorgue y manifieste ante la autoridad fiscal competente la imposibilidad de hacerlo, se asegurará el interés del Fisco mediante embargo, suspendiéndose el procedimiento de remate de los bienes hasta el momento en que legalmente deba exigirse el adeudo y no se efectúe el pago.
 
-Cuando no se haya satisfecho un crédito a favor del Erario Municipal dentro del término o en la fecha en que sea exigible, se hará efectivo por medio del Procedimiento Administrativo de Ejecución.
+V. Cuando no se haya satisfecho un crédito a favor del Erario Municipal dentro del término o en la fecha en que sea exigible, se hará efectivo por medio del Procedimiento Administrativo de Ejecución.
 
 Las garantías constituidas para asegurar el interés fiscal se harán efectivas a través de este procedimiento, excepción hecha de las señaladas en los incisos a) y c) de este artículo, en cuyo caso se ordenará la aplicación del pago.
 
@@ -409,19 +409,19 @@ Las garantías aceptadas por el Ayuntamiento responderán en primer término de 
 
 Las notificaciones de los actos administrativos se harán:
 
-Personalmente o por correo certificado, cuando se trate de citatorios, requerimientos, solicitudes de informes o documentos y de actos administrativos que puedan ser recurridos.
+I. Personalmente o por correo certificado, cuando se trate de citatorios, requerimientos, solicitudes de informes o documentos y de actos administrativos que puedan ser recurridos.
 
-Por correo ordinario o por telegrama, cuando se trate de actos distintos de los señalados en la fracción anterior.
+II. Por correo ordinario o por telegrama, cuando se trate de actos distintos de los señalados en la fracción anterior.
 
-Por estrados, cuando la persona a quien deba notificarse no sea localizable en el domicilio que haya señalado ante la autoridad municipal, no hubiere señalado domicilio alguno, se ignore su domicilio o el de su representante, desaparezca, se oponga a la diligencia o desocupe sin previo aviso el domicilio en el cual se estuvieren ejerciendo las facultades de comprobación.
+III. Por estrados, cuando la persona a quien deba notificarse no sea localizable en el domicilio que haya señalado ante la autoridad municipal, no hubiere señalado domicilio alguno, se ignore su domicilio o el de su representante, desaparezca, se oponga a la diligencia o desocupe sin previo aviso el domicilio en el cual se estuvieren ejerciendo las facultades de comprobación.
 
 Se fijará el documento que se pretenda notificar, durante cinco días hábiles, en sitio visible al público, de las oficinas de la autoridad que efectúe la notificación. La autoridad dejará constancia de ello en el expediente respectivo.
 
 En este caso, se tendrá como fecha de notificación el sexto día siguiente al en que se hubiere fijado el documento.
 
-Por edictos, en el caso en que la persona a quien deba notificarse hubiera fallecido y no se conozca al representante de la sucesión. Se hará mediante tres publicaciones consecutivas en el Periódico Oficial del Estado y en uno de los periódicos de mayor circulación en la Entidad y contendrá un resumen de los actos que se notifican.
+IV. Por edictos, en el caso en que la persona a quien deba notificarse hubiera fallecido y no se conozca al representante de la sucesión. Se hará mediante tres publicaciones consecutivas en el Periódico Oficial del Estado y en uno de los periódicos de mayor circulación en la Entidad y contendrá un resumen de los actos que se notifican.
 
-Por instructivo, solamente en los casos y con las formalidades a que se refiere el segundo párrafo del Artículo 114 de esta Ley.
+V. Por instructivo, solamente en los casos y con las formalidades a que se refiere el segundo párrafo del Artículo 114 de esta Ley.
 
 En todo caso, las notificaciones surtirán efectos al día siguiente hábil al en que fuere (sic) realizadas, salvo en los casos en que esta Ley expresamente disponga lo contrario.
 
@@ -437,33 +437,33 @@ Los terceros habilitados para realizar las notificaciones, están obligados a gu
 
 Los actos administrativos que se deban notificar deberán contener por lo menos los siguientes requisitos:
 
-Constar por escrito;
+I. Constar por escrito;
 
-Ser dictado por autoridad competente;
+II. Ser dictado por autoridad competente;
 
-Estar fundado, motivado y expresar la resolución, objeto o propósito de que se trate;
+III. Estar fundado, motivado y expresar la resolución, objeto o propósito de que se trate;
 
-Ostentar la firma autógrafa del funcionario competente y, en su caso, el nombre o nombres de las personas a las que vaya dirigido. Cuando se ignore el nombre de la persona a la que va dirigido, se señalarán los datos suficientes que permitan su identificación. Si se trata de resoluciones administrativas que determinen la responsabilidad solidaria se señalará, además, la causa legal de la responsabilidad; y
+IV. Ostentar la firma autógrafa del funcionario competente y, en su caso, el nombre o nombres de las personas a las que vaya dirigido. Cuando se ignore el nombre de la persona a la que va dirigido, se señalarán los datos suficientes que permitan su identificación. Si se trata de resoluciones administrativas que determinen la responsabilidad solidaria se señalará, además, la causa legal de la responsabilidad; y
 
-Tratándose de créditos a favor del Fisco exigibles por medio del procedimiento administrativo de ejecución, además de los requisitos señalados en las fracciones anteriores, deberá especificarse el domicilio donde se llevará a cabo la diligencia y el nombre de dos testigos de asistencia.
+V. Tratándose de créditos a favor del Fisco exigibles por medio del procedimiento administrativo de ejecución, además de los requisitos señalados en las fracciones anteriores, deberá especificarse el domicilio donde se llevará a cabo la diligencia y el nombre de dos testigos de asistencia.
 
 ###### Artículo 50.
 
 Las notificaciones surtirán sus efectos
 
-Las personales, a contar de la fecha en que fueren practicadas con el interesado o su representante, o bien desde que se le deje copia de la resolución o del instructivo en poder de otra persona legalmente autorizada para recibirla.
+I. Las personales, a contar de la fecha en que fueren practicadas con el interesado o su representante, o bien desde que se le deje copia de la resolución o del instructivo en poder de otra persona legalmente autorizada para recibirla.
 
-Las que se hagan por telegrama, desde el día siguiente al de la fecha en que se haya recibido.
+II. Las que se hagan por telegrama, desde el día siguiente al de la fecha en que se haya recibido.
 
-Las que se practiquen por oficio:
+III. Las que se practiquen por oficio:
 
-\- Desde el día siguiente hábil a aquel en que lo recibieren el destinatario o quien lo represente.
+a). - Desde el día siguiente hábil a aquel en que lo recibieren el destinatario o quien lo represente.
 
-\- Desde el día siguiente hábil de aquel en que se entregue si lo hiciere un funcionario o empleado de una oficina fiscal, o se trate de notificaciones por correo certificado.
+b). - Desde el día siguiente hábil de aquel en que se entregue si lo hiciere un funcionario o empleado de una oficina fiscal, o se trate de notificaciones por correo certificado.
 
-Las que se hagan por edicto, desde el siguiente día hábil al de la última publicación.
+IV. Las que se hagan por edicto, desde el siguiente día hábil al de la última publicación.
 
-Desde la fecha en que el interesado o su representante manifiesten que conocen la resolución o acuerdo respectivo, si lo hacen con anterioridad a la fecha en que la notificación deba surtir sus efectos, de acuerdo con las fracciones anteriores.
+V. Desde la fecha en que el interesado o su representante manifiesten que conocen la resolución o acuerdo respectivo, si lo hacen con anterioridad a la fecha en que la notificación deba surtir sus efectos, de acuerdo con las fracciones anteriores.
 
 ###### Artículo 51.
 
@@ -521,19 +521,19 @@ Son actividades mercantiles eventuales, aquellas que se realizan esparódicament
 
 Para el ejercicio eventual de las actividades mercantiles gravadas, se requerirá:
 
-Dar aviso anticipadamente a las autoridades fiscales correspondientes indicando:
+I. Dar aviso anticipadamente a las autoridades fiscales correspondientes indicando:
 
-\- Nombre y domicilio del causante.
+a). - Nombre y domicilio del causante.
 
-\- Naturaleza de la operación.
+b). - Naturaleza de la operación.
 
-\- Monto probable de los ingresos que se deriven de ella.
+c). - Monto probable de los ingresos que se deriven de ella.
 
-Garantizar el interés fiscal.
+II. Garantizar el interés fiscal.
 
 *REFORMADA, P.O. 20 DE MAYO DE 1955*
 
-Obtener licencia previa del Gobernador del Estado cuando se trate de actividades comprendidas en la fracción IV del Artículo 71 de la Ley de Hacienda en vigor.
+III. Obtener licencia previa del Gobernador del Estado cuando se trate de actividades comprendidas en la fracción IV del Artículo 71 de la Ley de Hacienda en vigor.
 
 ###### Artículo 60.
 
@@ -545,17 +545,17 @@ Por capital en giro se entenderá para efectos fiscales la suma de los recursos 
 
 Cualquier cambio o modificación en las características del establecimiento o negociación deberá avisarse por escrito, como sigue:-
 
-\- En caso de traspaso, con diez días de anticipación y no podrá efectuarse éste sin que previamente se compruebe que el establecimiento o negociación está al corriente en el pago de sus obligaciones fiscales.
+a). - En caso de traspaso, con diez días de anticipación y no podrá efectuarse éste sin que previamente se compruebe que el establecimiento o negociación está al corriente en el pago de sus obligaciones fiscales.
 
-\- En caso de cambio de nombre, o razón social, con 10 días de anticipación.
+b). - En caso de cambio de nombre, o razón social, con 10 días de anticipación.
 
-\- En caso de modificación del capital social dentro de los 10 días siguientes de aquel en que se efectúe.
+c). - En caso de modificación del capital social dentro de los 10 días siguientes de aquel en que se efectúe.
 
-\- En caso de cambio local, el aviso se dará con 10 días de anticipación como mínimo acompañándose los certificados necesarios que expida la Presidencia Municipal, de que el nuevo local reúne los requisitos y condiciones necesarios para su objeto.
+d). - En caso de cambio local, el aviso se dará con 10 días de anticipación como mínimo acompañándose los certificados necesarios que expida la Presidencia Municipal, de que el nuevo local reúne los requisitos y condiciones necesarios para su objeto.
 
-\- En caso de que se cambie el giro de la negociación o establecimiento se considerará como apertura.
+e). - En caso de que se cambie el giro de la negociación o establecimiento se considerará como apertura.
 
-\- En caso de clausura, dentro de los siguientes veinte días.
+f). - En caso de clausura, dentro de los siguientes veinte días.
 
 ###### Artículo 62.
 
@@ -669,9 +669,9 @@ La inspección, verificación, vigilancia y demás servicios de carácter admini
 
 Los propietarios o poseedores de los predios que resulten beneficiados con obras públicas, tales como la instalación de agua, drenaje, pavimentación, pozos, banquetas y guarniciones, estarán obligados a cubrir el importe de tales obras en la siguiente forma:
 
-Cuando beneficien uniformemente alguna zona y no sea factible determinar exactamente el beneficio que percibe cada propietario, el monto total de las obras será dividido entre cada uno de ellos proporcionalmente al número de metros lineales que tengan de frente sus predios.
+I. Cuando beneficien uniformemente alguna zona y no sea factible determinar exactamente el beneficio que percibe cada propietario, el monto total de las obras será dividido entre cada uno de ellos proporcionalmente al número de metros lineales que tengan de frente sus predios.
 
-El costo de las obras que sólo beneficien a determinado predio, se pagarán por el propietario beneficiado.
+II. El costo de las obras que sólo beneficien a determinado predio, se pagarán por el propietario beneficiado.
 
 El pago de los derechos anteriores podrá ser hecho por el beneficiado en exhibiciones parciales iguales, previo contrato que celebre con las autoridades pero el plazo de liquidación total no podrá ser en ningún caso mayor de cinco años.
 
@@ -683,23 +683,23 @@ La obligación de cubrir los derechos que establece este artículo nace desde el
 
 Se establece el Impuesto Predial:
 
-Es objeto del Impuesto Predial:
+I. Es objeto del Impuesto Predial:
 
 1.- La propiedad de predios urbanos y rústicos y las construcciones permanentes existentes en ellos.
 
 2.- La posesión de predios urbanos y rústicos y las construcciones permanentes existentes en ellos:
 
-\- Cuando no exista propietario.
+a). - Cuando no exista propietario.
 
-\- Cuando se derive de Contratos de Promesa de Venta o Venta de Certificados de Participación inmobiliaria, de vivienda de simple uso o de cualquier otro título similar que autorice la ocupación material del inmueble y que origine derechos posesorios, aún cuando los Contratos, Certificados o Títulos, se hayan celebrado u obtenido con motivo de operaciones de Fideicomiso.
+b). - Cuando se derive de Contratos de Promesa de Venta o Venta de Certificados de Participación inmobiliaria, de vivienda de simple uso o de cualquier otro título similar que autorice la ocupación material del inmueble y que origine derechos posesorios, aún cuando los Contratos, Certificados o Títulos, se hayan celebrado u obtenido con motivo de operaciones de Fideicomiso.
 
-\- Cuando exista desmembración de la propiedad de manera que una persona tenga la nuda propiedad y otra el usufructo.
+c). - Cuando exista desmembración de la propiedad de manera que una persona tenga la nuda propiedad y otra el usufructo.
 
 *REFORMADO, P.O. 25 DE OCTUBRE DE 2002*
 
-Cuando la ejerzan entidades paraestatales o particulares, sobre inmuebles propiedad de la Federación del Estado o Municipios, para utilizarlos bajo cualquier título, para fines administrativos o propósitos distintos a los de su objeto público.
+d) Cuando la ejerzan entidades paraestatales o particulares, sobre inmuebles propiedad de la Federación del Estado o Municipios, para utilizarlos bajo cualquier título, para fines administrativos o propósitos distintos a los de su objeto público.
 
-Son sujetos del Impuesto:
+II. Son sujetos del Impuesto:
 
 1.- Los propietarios de predios a que se refiere el Inciso 1 de la Fracción I de este Artículo.
 
@@ -707,13 +707,13 @@ Son sujetos del Impuesto:
 
 3.- Los fideicomitentes, mientras sean poseedores del predio objeto del Fideicomiso o los fideicomisarios que estén en posesión del predio, aún cuando todavía no se les trasmita la propiedad a los terceros adquirentes por cualquier acto derivado de un Fideicomiso.
 
-Son solidariamente responsables del pago del Impuesto Predial:
+III. Son solidariamente responsables del pago del Impuesto Predial:
 
 1.- Los adquirentes por cualquier título de los predios mencionados en los Incisos 1 y 2 de la Fracción I de este Artículo.
 
 2.- Los propietarios de predios que hubieren prometido en venta o hubieren vendido con reserva de dominio en el caso a que se refiere el Inciso b) del número 2 de la Fracción I de este Artículo.
 
-La base del Impuesto es la siguiente:
+IV. La base del Impuesto es la siguiente:
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 9 DE NOVIEMBRE DE 2001*
 
@@ -721,15 +721,15 @@ La base del Impuesto es la siguiente:
 
 *REFORMADO, P.O. 9 DE NOVIEMBRE DE 2001*
 
-El valor catastral que resulte de la aplicación de la Tabla de Valores Catastrales Unitarios, Base del Impuesto Predial, autorizada para cada Municipio, el cual deberá ser equiparable al valor de mercado.
+a) El valor catastral que resulte de la aplicación de la Tabla de Valores Catastrales Unitarios, Base del Impuesto Predial, autorizada para cada Municipio, el cual deberá ser equiparable al valor de mercado.
 
-\- (DEROGADO, P.O. 6 DE NOVIEMBRE DE 1998)
+b). - (DEROGADO, P.O. 6 DE NOVIEMBRE DE 1998)
 
-\- (DEROGADO, P.O. 6 DE NOVIEMBRE DE 1998)
+c). - (DEROGADO, P.O. 6 DE NOVIEMBRE DE 1998)
 
 *REFORMADO, P.O. 6 DE NOVIEMBRE DE 1998*
 
-\- El valor de avalúo que practique la autoridad fiscal municipal, cuando éste no se encuentre contemplado en la Tabla de Valores Catastrales Unitarios, Base del Impuesto Predial.
+d). - El valor de avalúo que practique la autoridad fiscal municipal, cuando éste no se encuentre contemplado en la Tabla de Valores Catastrales Unitarios, Base del Impuesto Predial.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 9 DE NOVIEMBRE DE 2001*
 
@@ -739,25 +739,25 @@ En estos casos la base se aplicará a cada uno de los departamentos, despachos o
 
 *REFORMADA, P.O. 28 DE AGOSTO DE 2009*
 
-La tasa del Impuesto que corresponda pagar, será la que se determine en la Ley de Ingresos de cada Municipio del Estado, para el ejercicio fiscal correspondiente.
+V. La tasa del Impuesto que corresponda pagar, será la que se determine en la Ley de Ingresos de cada Municipio del Estado, para el ejercicio fiscal correspondiente.
 
 *ADICIONADO CON LOS INCISOS QUE LO INTEGRAN, P.O. 19 DE ENERO DE 2018*
 
 Los Municipios podrán proponer para sus Leyes de Ingresos una tasa única para los siguientes casos:
 
-Los inmuebles propiedad de los Organismos de la Sociedad Civil registrados ante el Gobierno del Estado, cuyo objeto sea la asistencia social sin fines de lucro, siempre que los inmuebles se destinen a los fines de los mismos y que en éstos no se realicen actividades lucrativas o de negocios.
+a) Los inmuebles propiedad de los Organismos de la Sociedad Civil registrados ante el Gobierno del Estado, cuyo objeto sea la asistencia social sin fines de lucro, siempre que los inmuebles se destinen a los fines de los mismos y que en éstos no se realicen actividades lucrativas o de negocios.
 
-Los inmuebles propiedad de las Asociaciones Religiosas que tengan registro constitutivo otorgado por la Secretaría de Gobernación.
+b) Los inmuebles propiedad de las Asociaciones Religiosas que tengan registro constitutivo otorgado por la Secretaría de Gobernación.
 
-Los predios que por ser de interés público hubiesen sido declarados área natural protegida, en términos de lo dispuesto por la Ley General del Equilibrio Ecológico y la Protección al Ambiente, así como las áreas o zonas consideradas como de amortiguamiento.
+c) Los predios que por ser de interés público hubiesen sido declarados área natural protegida, en términos de lo dispuesto por la Ley General del Equilibrio Ecológico y la Protección al Ambiente, así como las áreas o zonas consideradas como de amortiguamiento.
 
 *REFORMADA, P.O. 9 DE NOVIEMBRE DE 2001*
 
-La cuota del Impuesto que resulte con base en los avalúos y modificaciones entrará en vigor a partir del mes siguiente a la fecha en que éstos se hayan notificado.
+VI. La cuota del Impuesto que resulte con base en los avalúos y modificaciones entrará en vigor a partir del mes siguiente a la fecha en que éstos se hayan notificado.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 2 DE OCTUBRE DE 2015*
 
-El pago del Impuesto deberá cubrirse anualmente en los plazos previstos por las leyes de ingresos municipales respectivas, en la Oficina Recaudadora Municipal que corresponda, mediante declaración obligatoria que deberá presentar el contribuyente utilizando las formas que al efecto apruebe la Tesorería Municipal.
+VII. El pago del Impuesto deberá cubrirse anualmente en los plazos previstos por las leyes de ingresos municipales respectivas, en la Oficina Recaudadora Municipal que corresponda, mediante declaración obligatoria que deberá presentar el contribuyente utilizando las formas que al efecto apruebe la Tesorería Municipal.
 
 *REFORMADO, P.O. 28 DE OCTUBRE DE 2011*
 
@@ -765,11 +765,11 @@ Las leyes de ingresos municipales podrán prever el otorgamiento de estímulos a
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 1998*
 
-Los inmuebles responden preferentemente del pago del Impuesto Predial, aún cuando pasen a propiedad o posesión de terceros.
+VIII. Los inmuebles responden preferentemente del pago del Impuesto Predial, aún cuando pasen a propiedad o posesión de terceros.
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 1998*
 
-Están exentos del pago del Impuesto Predial:
+IX. Están exentos del pago del Impuesto Predial:
 
 *REFORMADO, P.O. 25 DE OCTUBRE DE 2002*
 
@@ -777,15 +777,15 @@ Están exentos del pago del Impuesto Predial:
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 1998*
 
-Los Notarios, Jueces y demás funcionarios autorizados por la Ley para dar Fé Pública, no autorizarán ningún contrato o acto que tenga por objeto la enajenación o gravamen de un inmueble o derechos reales sobre el mismo, mientras no se les compruebe con el certificado respectivo que están al corriente en el pago del Impuesto Predial. Si por causas no imputables al enajenante, las autoridades fiscales del Estado, no han empadronado o catastrado el predio, la Tesorería Municipal, podrá permitir a los notarios que otorguen la mencionada autorización definitiva, sin que les sea exhibido el certificado a que se refiere este Artículo.
+X. Los Notarios, Jueces y demás funcionarios autorizados por la Ley para dar Fé Pública, no autorizarán ningún contrato o acto que tenga por objeto la enajenación o gravamen de un inmueble o derechos reales sobre el mismo, mientras no se les compruebe con el certificado respectivo que están al corriente en el pago del Impuesto Predial. Si por causas no imputables al enajenante, las autoridades fiscales del Estado, no han empadronado o catastrado el predio, la Tesorería Municipal, podrá permitir a los notarios que otorguen la mencionada autorización definitiva, sin que les sea exhibido el certificado a que se refiere este Artículo.
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 1998*
 
-Los Notarios o las autoridades ante quienes se celebren contratos o actos por virtud de los cuales se transmita la propiedad o la posesión de un predio, están obligados a dar aviso a la oficina de Catastro y a la Recaudación de Rentas del lugar de su ubicación, dentro del término de treinta días siguientes a la fecha de la celebración del acto o contrato respectivo.
+XI. Los Notarios o las autoridades ante quienes se celebren contratos o actos por virtud de los cuales se transmita la propiedad o la posesión de un predio, están obligados a dar aviso a la oficina de Catastro y a la Recaudación de Rentas del lugar de su ubicación, dentro del término de treinta días siguientes a la fecha de la celebración del acto o contrato respectivo.
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 1998*
 
-En el plazo de 15 días, los contribuyentes deberán manifestar a la Recaudación de Rentas de la jurisdicción de los predios, la terminación de nuevas construcciones y de ampliaciones y de modificaciones a las construcciones que tenga cada predio, así como el valor de las mismas.
+XII. En el plazo de 15 días, los contribuyentes deberán manifestar a la Recaudación de Rentas de la jurisdicción de los predios, la terminación de nuevas construcciones y de ampliaciones y de modificaciones a las construcciones que tenga cada predio, así como el valor de las mismas.
 
 Igualmente en el mismo plazo, los contratantes deberán manifestar a la Recaudación de Rentas correspondiente a la ubicación de los predios, la celebración de cualquier contrato en cuya virtud se cambie el poseedor o propietario.
 
@@ -793,19 +793,19 @@ Tratándose de construcciones o de contratos no manifestados, se hará el recobr
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 1998*
 
-Para los efectos el Impuesto Predial, el contribuyente está obligado a manifestar su domicilio ante la Oficina Recaudadora de Rentas de la ubicación del predio dentro de los 15 días siguientes a la fecha en que se adquiera el carácter de contribuyente.
+XIII. Para los efectos el Impuesto Predial, el contribuyente está obligado a manifestar su domicilio ante la Oficina Recaudadora de Rentas de la ubicación del predio dentro de los 15 días siguientes a la fecha en que se adquiera el carácter de contribuyente.
 
 En caso de no cumplir con esta obligación, se tendrá como su domicilio, para todos los efectos legales el lugar donde se localice y en defecto de éste, el de la ubicación del predio si no es baldío; de serlo, será notificado por edictos.
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 1998*
 
-Las sociedades, agrupaciones, empresas o personas físicas que exploten bosques de comunidades agrarias o de sociedades cooperativas agrícolas, están obligadas a exhibir a las autoridades fiscales del Municipio, las guías contratos o documentos que sean necesarios para definir o establecer el Impuesto Predial correspondiente y su monto.
+XIV. Las sociedades, agrupaciones, empresas o personas físicas que exploten bosques de comunidades agrarias o de sociedades cooperativas agrícolas, están obligadas a exhibir a las autoridades fiscales del Municipio, las guías contratos o documentos que sean necesarios para definir o establecer el Impuesto Predial correspondiente y su monto.
 
 *[N. DE E. VÉASE LITERALIDAD DEL DECRETO PUBLICADO EN EL P.O. DE 6 DE NOVIEMBRE DE 1998, PÁGINA 105.]*
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 1998*
 
-Para los efectos de este Impuesto se tomarán en cuenta la (sic) definiciones que sobre las distintas clases de predios y construcciones contiene la Ley del Catastro Inmobiliario del Estado de Baja California.
+XV. Para los efectos de este Impuesto se tomarán en cuenta la (sic) definiciones que sobre las distintas clases de predios y construcciones contiene la Ley del Catastro Inmobiliario del Estado de Baja California.
 
 ###### Artículo 75 BIS B.
 
@@ -817,43 +817,43 @@ A.- Son sujetos del Impuesto previsto en este artículo, las personas físicas y
 
 Es objeto del impuesto la adquisición de los inmuebles a que se refiere el párrafo anterior.
 
-Para efectos de este impuesto los actos mediante los cuales se adquieren bienes inmuebles, o derechos reales o posesorios serán los siguientes:
+I. Para efectos de este impuesto los actos mediante los cuales se adquieren bienes inmuebles, o derechos reales o posesorios serán los siguientes:
 
-La compraventa, aun y cuando el vendedor se reserve la propiedad;
+a) La compraventa, aun y cuando el vendedor se reserve la propiedad;
 
-La prescripción positiva;
+b) La prescripción positiva;
 
-La promesa de adquirir, cuando se pacte que el futuro comprador entrará en posesión o que el futuro vendedor recibirá el precio de la venta o parte de el, antes de que se celebre el contrato prometido;
+c) La promesa de adquirir, cuando se pacte que el futuro comprador entrará en posesión o que el futuro vendedor recibirá el precio de la venta o parte de el, antes de que se celebre el contrato prometido;
 
-La cesión de derechos del comprador o del futuro comprador;
+d) La cesión de derechos del comprador o del futuro comprador;
 
-La dación de pago, liquidación, reducción de capital, pago en especie, utilidades o dividendos, de asociaciones o sociedades civiles o mercantiles;
+e) La dación de pago, liquidación, reducción de capital, pago en especie, utilidades o dividendos, de asociaciones o sociedades civiles o mercantiles;
 
-La fusión de sociedades;
+f) La fusión de sociedades;
 
-La escisión de sociedades, cuando no se cumplan los requisitos que señala el artículo 14-B del Código Fiscal de la Federación;
+g) La escisión de sociedades, cuando no se cumplan los requisitos que señala el artículo 14-B del Código Fiscal de la Federación;
 
-La aportación a fideicomiso o la cesión de derechos fiduciarios, cuando se consideren enajenación por el Código Fiscal de la Federación;
+h) La aportación a fideicomiso o la cesión de derechos fiduciarios, cuando se consideren enajenación por el Código Fiscal de la Federación;
 
-La aportación a toda clase de sociedades y asociaciones;
+i) La aportación a toda clase de sociedades y asociaciones;
 
-El usufructo;
+j) El usufructo;
 
-La cesión de derechos del heredero o legatario;
+k) La cesión de derechos del heredero o legatario;
 
-La Donación, legado y herencia;
+l) La Donación, legado y herencia;
 
-La permuta, por cada adquisición; y,
+m) La permuta, por cada adquisición; y,
 
-Todo acto por el que se adquiera la propiedad o derechos reales o posesorios sobre bienes inmuebles, no enunciados en los incisos anteriores.
+n) Todo acto por el que se adquiera la propiedad o derechos reales o posesorios sobre bienes inmuebles, no enunciados en los incisos anteriores.
 
-La base para determinar el importe a pagar por concepto de este impuesto, será el que resulte mayor entre:
+II. La base para determinar el importe a pagar por concepto de este impuesto, será el que resulte mayor entre:
 
-El valor del inmueble que resulte de actualizar el precio pactado;
+a) El valor del inmueble que resulte de actualizar el precio pactado;
 
-El valor catastral; y,
+b) El valor catastral; y,
 
-El valor comercial del inmueble resultante del avalúo, realizado en los términos del apartado B de este artículo, que al efecto determine el perito valuador autorizado por la autoridad municipal.
+c) El valor comercial del inmueble resultante del avalúo, realizado en los términos del apartado B de este artículo, que al efecto determine el perito valuador autorizado por la autoridad municipal.
 
 Para los fines de este artículo, se considera que el usufructo y la nuda propiedad tienen un valor, cada uno de ellos del 50% del valor de la propiedad.
 
@@ -865,61 +865,61 @@ Las autoridades fiscales estarán facultadas para ordenar, o tomar en cuenta el 
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 30 DE NOVIEMBRE DE 2018*
 
-Al valor obtenido conforme a la fracción anterior, se le aplicará una deducción equivalente al valor anual de la Unidad de Medida y Actualización vigente, la cual se aplicará conforme a lo siguiente:
+III. Al valor obtenido conforme a la fracción anterior, se le aplicará una deducción equivalente al valor anual de la Unidad de Medida y Actualización vigente, la cual se aplicará conforme a lo siguiente:
 
-Se considerarán como un solo inmueble, los bienes que sean o resulten colindantes, adquiridos por la misma persona en un período de 24 meses. De la suma de los precios o valores de los predios únicamente se tendrá derecho a hacer una sola vez la deducción, la que se calculará al momento en que se realice la primera adquisición. El adquirente deberá manifestar, bajo protesta de decir la verdad, al fedatario ante quien se formalice toda adquisición, si el predio objeto de la operación colinda con otro que hubiera adquirido con anterioridad, para que se ajuste al monto de la deducción, y pagará en su caso, la diferencia de impuesto que corresponda. Lo dispuesto en este inciso no es aplicable a las adquisiciones por causa de muerte; y,
+a) Se considerarán como un solo inmueble, los bienes que sean o resulten colindantes, adquiridos por la misma persona en un período de 24 meses. De la suma de los precios o valores de los predios únicamente se tendrá derecho a hacer una sola vez la deducción, la que se calculará al momento en que se realice la primera adquisición. El adquirente deberá manifestar, bajo protesta de decir la verdad, al fedatario ante quien se formalice toda adquisición, si el predio objeto de la operación colinda con otro que hubiera adquirido con anterioridad, para que se ajuste al monto de la deducción, y pagará en su caso, la diferencia de impuesto que corresponda. Lo dispuesto en este inciso no es aplicable a las adquisiciones por causa de muerte; y,
 
-Cuando se adquiera parte de la propiedad o de los derechos de un inmueble, la deducción se hará en la proporción que corresponda a dicha parte;
+b) Cuando se adquiera parte de la propiedad o de los derechos de un inmueble, la deducción se hará en la proporción que corresponda a dicha parte;
 
-El impuesto sobre adquisición de inmuebles a pagar, será el que resulte de aplicar a la base gravable la tasa del 2%.
+IV. El impuesto sobre adquisición de inmuebles a pagar, será el que resulte de aplicar a la base gravable la tasa del 2%.
 
-Se aplicará a la base gravable la tasa del 0%, cuando la adquisición sea por alguno de los siguientes supuestos:
+V. Se aplicará a la base gravable la tasa del 0%, cuando la adquisición sea por alguno de los siguientes supuestos:
 
-Por donación, herencia o legado entre cónyuges;
+a) Por donación, herencia o legado entre cónyuges;
 
-Por donación, herencia o legado que se realicen de padres a hijos o de hijos a padres;
+b) Por donación, herencia o legado que se realicen de padres a hijos o de hijos a padres;
 
 *REFORMADO, P.O. 15 DE OCTUBRE DE 2010)(F. DE E., P.O. 29 DE JULIO DE 2011*
 
-En las operaciones en que los adquirentes sean asociaciones civiles, o asociaciones religiosas que no persigan fines de lucro, y;
+c) En las operaciones en que los adquirentes sean asociaciones civiles, o asociaciones religiosas que no persigan fines de lucro, y;
 
-Por la adquisición de terrenos a través de títulos de propiedad, expedidos por el Registro Agrario Nacional que obtengan los ejidatarios.
+d) Por la adquisición de terrenos a través de títulos de propiedad, expedidos por el Registro Agrario Nacional que obtengan los ejidatarios.
 
 La tasa del 0% no será aplicable cuando los donatarios, herederos o legatarios cedan sus derechos sobre los bienes gravables, y cuando los adquirentes a que se refiere el inciso d) cedan sus derechos a personas distintas a las que se hace alusión en dicho inciso.
 
-Se estará exento del impuesto a que se refiere este artículo, cuando el adquirente sea la Federación, el Estado o el Municipio, y los bienes sean de los clasificados como del dominio público, de acuerdo al artículo 115 de la Constitución Política de los Estados Unidos Mexicanos.
+VI. Se estará exento del impuesto a que se refiere este artículo, cuando el adquirente sea la Federación, el Estado o el Municipio, y los bienes sean de los clasificados como del dominio público, de acuerdo al artículo 115 de la Constitución Política de los Estados Unidos Mexicanos.
 
-Los sujetos obligados al pago de este impuesto deberán efectuarlo en la Recaudación de Rentas Municipal, en que se encuentre ubicado el inmueble, dentro de los 30 días siguientes de la fecha en que se realice el acto generador, a través de la forma oficial que al efecto apruebe la autoridad fiscal Municipal, debiendo acompañar el avalúo practicado por perito autorizado en los términos del apartado B de este artículo, y el documento base de la operación.
+VII. Los sujetos obligados al pago de este impuesto deberán efectuarlo en la Recaudación de Rentas Municipal, en que se encuentre ubicado el inmueble, dentro de los 30 días siguientes de la fecha en que se realice el acto generador, a través de la forma oficial que al efecto apruebe la autoridad fiscal Municipal, debiendo acompañar el avalúo practicado por perito autorizado en los términos del apartado B de este artículo, y el documento base de la operación.
 
 La falta de formas oficiales no exime al contribuyente de la obligación del pago en el plazo señalado en el párrafo que antecede, pudiendo en todo momento el contribuyente pagar el impuesto por anticipado.
 
-Las autoridades judiciales, del trabajo o administrativas, están obligadas a dar aviso anticipado a la Recaudación de Rentas Municipal, que se verificará remate de inmuebles y practicado este, deberán de remitirle copia certificada de la diligencia de remate o adjudicación.
+VIII. Las autoridades judiciales, del trabajo o administrativas, están obligadas a dar aviso anticipado a la Recaudación de Rentas Municipal, que se verificará remate de inmuebles y practicado este, deberán de remitirle copia certificada de la diligencia de remate o adjudicación.
 
-Los Notarios, Jueces, Funcionarios del Registro Público de la Propiedad y de Comercio, las autoridades fiscales municipales y toda persona que se encuentre investida de fé publica, no autorizaran actos o contratos de adquisición de propiedad de inmuebles o de derechos reales o posesorios, ni harán inscripciones o anotación alguna de escrituras, actos o contratos sin que el solicitante compruebe lo siguiente:
+IX. Los Notarios, Jueces, Funcionarios del Registro Público de la Propiedad y de Comercio, las autoridades fiscales municipales y toda persona que se encuentre investida de fé publica, no autorizaran actos o contratos de adquisición de propiedad de inmuebles o de derechos reales o posesorios, ni harán inscripciones o anotación alguna de escrituras, actos o contratos sin que el solicitante compruebe lo siguiente:
 
-Que se haya pagado el impuesto a que se refiere este artículo.
+a) Que se haya pagado el impuesto a que se refiere este artículo.
 
-Que esté al corriente en el pago de todas las obligaciones fiscales, a que se encuentre sujeto el inmueble objeto de la operación, hasta el mes en que se realice el pago de este impuesto; y,
+b) Que esté al corriente en el pago de todas las obligaciones fiscales, a que se encuentre sujeto el inmueble objeto de la operación, hasta el mes en que se realice el pago de este impuesto; y,
 
-Que se ha efectuado el deslinde del predio.
+c) Que se ha efectuado el deslinde del predio.
 
 Las comprobaciones a que se refiere esta fracción, serán, respecto del inciso a), mediante la presentación de las declaraciones o recibos oficiales, debidamente legitimados por la Recaudación de Rentas Municipal que corresponda, debiendo cumplir con los requisitos autorizados por dicha autoridad; en cuanto al inciso b), por medio del certificado de libertad de gravámenes fiscales, en el que se establezca el periodo de validez que tendrá el certificado para su utilización, el cual deberá estar debidamente firmado por el titular y contar con el sello de la dependencia correspondiente; en lo que se refiere al inciso c), con el acta o plano expedido por la dirección de catastro y control urbano o por la dependencia u organismo descentralizado que legalmente lo sustituya.
 
-Los Notarios, Jueces y demás funcionarios públicos que violen lo dispuesto en la Fracción anterior, serán responsables solidarios del importe total de las prestaciones fiscales, que dejaren de pagar los contribuyentes de este impuesto sin perjuicio de las sanciones administrativas y de la responsabilidad penal en que incurran.
+X. Los Notarios, Jueces y demás funcionarios públicos que violen lo dispuesto en la Fracción anterior, serán responsables solidarios del importe total de las prestaciones fiscales, que dejaren de pagar los contribuyentes de este impuesto sin perjuicio de las sanciones administrativas y de la responsabilidad penal en que incurran.
 
-Las autoridades fiscales municipales, tendrán la obligación de resolver la aprobación del avalúo presentado respecto a la adquisición en el termino de siete días naturales y en el supuesto que no se resuelva en este plazo, se recibirá para los efectos de la determinación y pago del impuesto, pudiendo ejercer sus facultades de revisión posteriormente.
+XI. Las autoridades fiscales municipales, tendrán la obligación de resolver la aprobación del avalúo presentado respecto a la adquisición en el termino de siete días naturales y en el supuesto que no se resuelva en este plazo, se recibirá para los efectos de la determinación y pago del impuesto, pudiendo ejercer sus facultades de revisión posteriormente.
 
-Los peritos valuadores, deberán estar registrados ante la Recaudación de Rentas Municipal que corresponda, de conformidad con los reglamentos municipales vigentes, en caso contrario se rechazarán los avalúos practicados.
+XII. Los peritos valuadores, deberán estar registrados ante la Recaudación de Rentas Municipal que corresponda, de conformidad con los reglamentos municipales vigentes, en caso contrario se rechazarán los avalúos practicados.
 
 B.- El avaluó que sirva de base para el cobro del impuesto previsto en este artículo, deberá sujetarse a las normas y reglas de valuación contenidas en los reglamentos municipales aprobados y publicados en el Periódico Oficial del Estado de Baja California, el cual deberá contener por lo menos:
 
-Los métodos o enfoques para la determinación del valor comercial como lo son:
+I. Los métodos o enfoques para la determinación del valor comercial como lo son:
 
-\- Comparativo de Mercado;
+a). - Comparativo de Mercado;
 
-\- De costos; y,
+b). - De costos; y,
 
-\- De ingresos.
+c). - De ingresos.
 
 Una vez calculado los valores de acuerdo a los tres enfoques, el valuador en función del bien a valuar y el tipo de valor requerido, deberá aplicar todos o algunos de ellos en la conclusión del valor comercial.
 
@@ -927,7 +927,7 @@ Los avalúos tendrán una vigencia de doce meses a partir de su elaboración. En
 
 El avalúo elaborado, deberá de contener la justificación de las metodologías y técnicas utilizadas, como también la documentación comprobatoria.
 
-Además, el avalúo deberá de contener como mínimo lo siguiente:
+II. Además, el avalúo deberá de contener como mínimo lo siguiente:
 
 1\. Nombre del solicitante, propietario o posesionario;
 
@@ -981,35 +981,35 @@ Los derechos sobre expedición y revalidación de licencias y permisos, que corr
 
 Además de los previstos en esta Ley, se requiere permiso fiscal, mediante el pago de los derechos correspondientes, en los siguientes casos:
 
-Explotación de aparatos de sonido ambulante para propaganda comercial.
+I. Explotación de aparatos de sonido ambulante para propaganda comercial.
 
-Aparatos mecánicos o electromecánicos para venta de mercancías.
+II. Aparatos mecánicos o electromecánicos para venta de mercancías.
 
-Básculas para uso público.
+III. Básculas para uso público.
 
-Agentes de hotel.
+IV. Agentes de hotel.
 
-Billeteros.
+V. Billeteros.
 
-Boleros.
+VI. Boleros.
 
-Cargadores.
+VII. Cargadores.
 
-Músicos ambulantes.
+VIII. Músicos ambulantes.
 
-Comisionistas.
+IX. Comisionistas.
 
-Estacionamiento o guarda de vehículos.
+X. Estacionamiento o guarda de vehículos.
 
-Construcción, reconstrucción, ampliación y translación de casas.
+XI. Construcción, reconstrucción, ampliación y translación de casas.
 
 *REFORMADA, P.O. 1 DE JUNIO DE 2012*
 
-Construcción incluyendo la apertura de hoyos y zanjas en inmuebles propiedad de particulares o en inmuebles de dominio público para la instalación de estructuras y/o mástil de antenas de telefonía móvil o fija de hasta 30 metros de altura, equipos, instrumentos o elementos necesarios para la prestación de servicios de telefonía móvil y fija, incluyendo líneas ocultas o visibles, así como televisión por cable, internet, gas y otros servicios similares prestados por empresas privadas.
+XII. Construcción incluyendo la apertura de hoyos y zanjas en inmuebles propiedad de particulares o en inmuebles de dominio público para la instalación de estructuras y/o mástil de antenas de telefonía móvil o fija de hasta 30 metros de altura, equipos, instrumentos o elementos necesarios para la prestación de servicios de telefonía móvil y fija, incluyendo líneas ocultas o visibles, así como televisión por cable, internet, gas y otros servicios similares prestados por empresas privadas.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 12 DE JUNIO DE 2015*
 
-Canalización de instalaciones subterráneas, tales como cable conductor, fibra óptica, tuberías; instalación de casetas telefónicas y postes o similar.
+XIII. Canalización de instalaciones subterráneas, tales como cable conductor, fibra óptica, tuberías; instalación de casetas telefónicas y postes o similar.
 
 Los derechos a que hace referencia la presente fracción se determinarán de acuerdo a las siguientes cuotas o tarifas:
 
@@ -1019,17 +1019,17 @@ Se calcularán, determinarán y cubrirán por los sujetos obligados en veces del
 
 Por construcción de tuberías, tendido de cables, fibras ópticas o similares y conducciones aéreas de uso público y privado, sean eléctricas, telefónicas, telecomunicaciones, de transportación de gas domiciliario o industrial y otros, pagará por metro lineal:
 
-Líneas aéreas 0.9
+a) Líneas aéreas 0.9
 
-Líneas subterráneas 0.10
+b) Líneas subterráneas 0.10
 
-Casetas telefónicas 1.21
+c) Casetas telefónicas 1.21
 
-Instalación de postes o similar en la vía pública 1.21
+d) Instalación de postes o similar en la vía pública 1.21
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 12 DE JUNIO DE 2015*
 
-Establecimiento de instalación de mobiliario urbano y publicitario en la vía pública.
+XIV. Establecimiento de instalación de mobiliario urbano y publicitario en la vía pública.
 
 Los Derechos por establecimiento de Instalación de mobiliario urbano y publicitario en la vía pública, se determinará de acuerdo a las cuotas o tarifas siguientes:
 
@@ -1037,17 +1037,17 @@ Los Derechos por establecimiento de Instalación de mobiliario urbano y publicit
 
 Por la autorización para la construcción y/o instalación de anuncios, se pagarán las siguientes cuotas anuales calculadas en veces del valor diario de la Unidad de Medida y Actualización vigente:
 
-Unipolar espectacular 130
+a) Unipolar espectacular 130
 
-Espectacular en azotea 87
+b) Espectacular en azotea 87
 
-Unipolar mediano sobre poste 65
+c) Unipolar mediano sobre poste 65
 
-Mediano en azotea 55
+d) Mediano en azotea 55
 
-Unipolar pequeño 35
+e) Unipolar pequeño 35
 
-Electrónicos adicional 36
+f) Electrónicos adicional 36
 
 ###### Artículo 78.
 
@@ -1109,33 +1109,33 @@ Los empleados o dependientes de las autoridades fiscales, tienen la obligación 
 
 En cada infracción de las señaladas en esta Ley, se aplicarán las sanciones correspondientes, conforme a las reglas siguientes:
 
-La autoridad fiscal al imponer la sanción que corresponda, tomará en cuanta (sic) la importancia de la infracción, las condiciones del contribuyente y la conveniencia de destruir prácticas establecidas, tanto para evadir la prestación fiscal, cuánto para infringir, en cualquier otra forma, las disposiciones legales o reglamentarias.
+I. La autoridad fiscal al imponer la sanción que corresponda, tomará en cuanta (sic) la importancia de la infracción, las condiciones del contribuyente y la conveniencia de destruir prácticas establecidas, tanto para evadir la prestación fiscal, cuánto para infringir, en cualquier otra forma, las disposiciones legales o reglamentarias.
 
-Al graduar la sanción, también se tendrá en cuenta la reincidencia, la condición de funcionario o empleado público que invista el infractor, su grado de cultura y el conocimiento que tuvo o debió tener de la obligación legal infringida; la conducta que asuma en el esclarecimiento de los hechos; el grado de dolo o culpa; la incapacidad relativa; las demás circunstancias que resulten de los procedimientos administrativos o jurisdiccionales y la presentación espontánea del crédito tributario.
+II. Al graduar la sanción, también se tendrá en cuenta la reincidencia, la condición de funcionario o empleado público que invista el infractor, su grado de cultura y el conocimiento que tuvo o debió tener de la obligación legal infringida; la conducta que asuma en el esclarecimiento de los hechos; el grado de dolo o culpa; la incapacidad relativa; las demás circunstancias que resulten de los procedimientos administrativos o jurisdiccionales y la presentación espontánea del crédito tributario.
 
 No se reputa espontánea la presentación motivada por una inspección o auditoría efectuada y ordenada por la autoridad fiscal.
 
-La autoridad fiscal deberá fundar y motivar debidamente su resolución siempre que imponga sanciones.
+III. La autoridad fiscal deberá fundar y motivar debidamente su resolución siempre que imponga sanciones.
 
-Cuando sean varios los responsables, cada uno deberá pagar el total de la multa que se le imponga.
+IV. Cuando sean varios los responsables, cada uno deberá pagar el total de la multa que se le imponga.
 
-Cuando por un acto o una omisión se infrinjan diversas disposiciones fiscales, a las que señale esta Ley una sanción, sólo se aplicará la que corresponda a la infracción mas grave.
+V. Cuando por un acto o una omisión se infrinjan diversas disposiciones fiscales, a las que señale esta Ley una sanción, sólo se aplicará la que corresponda a la infracción mas grave.
 
-En el caso de infracciones continuas y que no sea posible determinar el monto de la prestación evadida, se impondrá según la gravedad; una multa hasta el triple del máximo de la sanción que corresponda.
+VI. En el caso de infracciones continuas y que no sea posible determinar el monto de la prestación evadida, se impondrá según la gravedad; una multa hasta el triple del máximo de la sanción que corresponda.
 
 *REFORMADA, P.O. 30 DE NOVIEMBRE DE 2018*
 
-Exceptuando los casos de infracciones continuas, ninguna multa que se imponga en virtud de disposiciones de esta Ley podrá hacerse efectiva en cantidad que excederá de 100 veces del valor diario de la Unidad de Medida y Actualización vigente, pero esta restricción se refiere a cada una de las infracciones consideradas por separado, pues en el caso de que alguna persona sea responsable de diversas infracciones, aun cuando sean de la misma naturaleza, por cada una de ellas se le aplicará la multa respectiva, sea cual fuere la suma de todas las sanciones.
+VII. Exceptuando los casos de infracciones continuas, ninguna multa que se imponga en virtud de disposiciones de esta Ley podrá hacerse efectiva en cantidad que excederá de 100 veces del valor diario de la Unidad de Medida y Actualización vigente, pero esta restricción se refiere a cada una de las infracciones consideradas por separado, pues en el caso de que alguna persona sea responsable de diversas infracciones, aun cuando sean de la misma naturaleza, por cada una de ellas se le aplicará la multa respectiva, sea cual fuere la suma de todas las sanciones.
 
-Cuando se estime que la infracción cometida sea leve y que no ha tenido consecuencia la evasión de Impuesto, se impondrá el mínimo de la sanción que corresponda, apercibiéndose al infractor de que se le castigará como reincidente si volviera a incurrir en la infracción.
+VIII. Cuando se estime que la infracción cometida sea leve y que no ha tenido consecuencia la evasión de Impuesto, se impondrá el mínimo de la sanción que corresponda, apercibiéndose al infractor de que se le castigará como reincidente si volviera a incurrir en la infracción.
 
-Cuando se omita una prestación fiscal que corresponda a los actos o contratos que se hagan constar en escrituras públicas o minutas extendidas ante corredor titulado, la sanción se impondrá exclusivamente a los notarios o corredores, y los otorgantes sólo quedarán obligados a pagar los gravámenes fiscales omitidos. Si la infracción se cometiere por inexactitud o falsedad de los datos proporcionados por los interesados al notario o corredor, la sanción se aplicará entonces a los demás interesados.
+IX. Cuando se omita una prestación fiscal que corresponda a los actos o contratos que se hagan constar en escrituras públicas o minutas extendidas ante corredor titulado, la sanción se impondrá exclusivamente a los notarios o corredores, y los otorgantes sólo quedarán obligados a pagar los gravámenes fiscales omitidos. Si la infracción se cometiere por inexactitud o falsedad de los datos proporcionados por los interesados al notario o corredor, la sanción se aplicará entonces a los demás interesados.
 
-Cuando la liquidación de alguna prestación fiscal esté encomendada a funcionarios o empleados del Municipio, de la Federación o del Estado, éstos será (sic) responsables de las sanciones que correspondan quedando únicamente obligados los causantes a pagar la prestación omitida, excepto en los casos en que esta Ley o alguna Ley Fiscal disponga que no se podrá exigir al causante dicho pago.
+X. Cuando la liquidación de alguna prestación fiscal esté encomendada a funcionarios o empleados del Municipio, de la Federación o del Estado, éstos será (sic) responsables de las sanciones que correspondan quedando únicamente obligados los causantes a pagar la prestación omitida, excepto en los casos en que esta Ley o alguna Ley Fiscal disponga que no se podrá exigir al causante dicho pago.
 
-Las autoridades fiscales se abstendrán de imponer sanciones, cuando se haya incurrido en infracciones a causa de fuerza mayor o de caso fortuito o cuando se enteren en forma espontánea en los plazos señalados por las disposiciones fiscales. No se considerará que el entero es espontáneo cuando la omisión sea descubierta por las autoridades fiscales o medie requerimiento, visita, excitativa o cualquier otra gestión efectuada por las mismas, salvo que el entero se efectúe dentro de los 5 días siguientes a su vencimiento aún cuando exista requerimiento.
+XI. Las autoridades fiscales se abstendrán de imponer sanciones, cuando se haya incurrido en infracciones a causa de fuerza mayor o de caso fortuito o cuando se enteren en forma espontánea en los plazos señalados por las disposiciones fiscales. No se considerará que el entero es espontáneo cuando la omisión sea descubierta por las autoridades fiscales o medie requerimiento, visita, excitativa o cualquier otra gestión efectuada por las mismas, salvo que el entero se efectúe dentro de los 5 días siguientes a su vencimiento aún cuando exista requerimiento.
 
-Las autoridades fiscales dejarán de imponer sanciones cuando se haya incurrido en infracciones por hechos ajenos a la voluntad del infractor, circunstancias que éste deberá probar a satisfacción de las mencionadas autoridades.
+XII. Las autoridades fiscales dejarán de imponer sanciones cuando se haya incurrido en infracciones por hechos ajenos a la voluntad del infractor, circunstancias que éste deberá probar a satisfacción de las mencionadas autoridades.
 
 ###### Artículo 89.
 
@@ -1145,173 +1145,173 @@ Las infracciones y sanciones que no están expresamente determinadas en otra par
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 30 DE NOVIEMBRE DE 2018*
 
-Son infracciones cuya responsabilidad recae sobre los sujetos pasivos o presuntos deudores de una prestación fiscal, y a cada uno corresponderá la sanción que en cada caso se señala; en importe equivalente al valor diario de la Unidad de Medida y Actualización vigente.
+I. Son infracciones cuya responsabilidad recae sobre los sujetos pasivos o presuntos deudores de una prestación fiscal, y a cada uno corresponderá la sanción que en cada caso se señala; en importe equivalente al valor diario de la Unidad de Medida y Actualización vigente.
 
-\- No llevar los libros de contabilidad que según sus actividades están obligados; no presentar o proporcionar los avisos, declaraciones, manifestaciones, solicitudes, datos, informes, libros o documentos que exijan las Leyes Fiscales o presentarlos o proporcionarlos extemporáneamente.
+a). - No llevar los libros de contabilidad que según sus actividades están obligados; no presentar o proporcionar los avisos, declaraciones, manifestaciones, solicitudes, datos, informes, libros o documentos que exijan las Leyes Fiscales o presentarlos o proporcionarlos extemporáneamente.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 5 a 20 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Presentar los avisos, declaraciones, manifestaciones, solicitudes, informes, copias, libros o documentos a que se refiere la fracción anterior, alterados, falsificados, incompletos o con errores que traigan consigo la evasión de una prestación fiscal. Multa de tres tantos del impuesto omitido cuando éste pueda precisarse, o de lo contrario.
+b). - Presentar los avisos, declaraciones, manifestaciones, solicitudes, informes, copias, libros o documentos a que se refiere la fracción anterior, alterados, falsificados, incompletos o con errores que traigan consigo la evasión de una prestación fiscal. Multa de tres tantos del impuesto omitido cuando éste pueda precisarse, o de lo contrario.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 8 a 40 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Declarar ingresos menores de los realmente obtenidos, hacer deducciones falsas, ocultar u omitir bienes o existencias que deban figurar en los inventarios o relaciones de inventarios, declarar bienes o existencias a precios inferiores de los reales. Multa de dos tantos del impuesto omitido. Cuando este pueda precisarse, o de lo contrario.
+c). - Declarar ingresos menores de los realmente obtenidos, hacer deducciones falsas, ocultar u omitir bienes o existencias que deban figurar en los inventarios o relaciones de inventarios, declarar bienes o existencias a precios inferiores de los reales. Multa de dos tantos del impuesto omitido. Cuando este pueda precisarse, o de lo contrario.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 10 a 40 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- No inscribirse o registrarse y obtener las boletas placas, o permisos, o hacerlo fuera de los plazos legales. No incluir en la solicitud para su inscripción en el Registro de Contribuyentes, todas las actividades por las que sea contribuyente habitual.
+d). - No inscribirse o registrarse y obtener las boletas placas, o permisos, o hacerlo fuera de los plazos legales. No incluir en la solicitud para su inscripción en el Registro de Contribuyentes, todas las actividades por las que sea contribuyente habitual.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 10 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- No comparecer ante las autoridades fiscales a presentar, comprobar, o aclarar los avisos, declaraciones, manifestaciones, solicitudes, datos, informes, libros o documentos a que se refiere la fracción I, o con cualquier otro objeto cuando dichas autoridades estén facultadas por las leyes fiscales para requerir la comparecencia.
+e). - No comparecer ante las autoridades fiscales a presentar, comprobar, o aclarar los avisos, declaraciones, manifestaciones, solicitudes, datos, informes, libros o documentos a que se refiere la fracción I, o con cualquier otro objeto cuando dichas autoridades estén facultadas por las leyes fiscales para requerir la comparecencia.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 3 a 10 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- No hacer en los libros o documentos de su contabilidad, los asientos correspondientes a las operaciones efectuadas; hacerlos incompletos o inexactos en perjuicio del Fisco, o hacerlos fuera de los plazos legales. Multa de tres tanto del impuesto omitido cuando pueda precisarse o de lo contrario.
+f). - No hacer en los libros o documentos de su contabilidad, los asientos correspondientes a las operaciones efectuadas; hacerlos incompletos o inexactos en perjuicio del Fisco, o hacerlos fuera de los plazos legales. Multa de tres tanto del impuesto omitido cuando pueda precisarse o de lo contrario.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 3 a 10 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Llevar doble juego de libros.
+g). - Llevar doble juego de libros.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 30 a 100 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Alterar, raspar o tachar, en perjuicio del Fisco, cualquier anotación, asiento o constancia en los libros o documentos de su contabilidad, hacer constar en ellos datos falsos o mandar hacer o consentir que se ejecuten en ellos alguna alteración, raspadura, tachadura o falsificación.
+h). - Alterar, raspar o tachar, en perjuicio del Fisco, cualquier anotación, asiento o constancia en los libros o documentos de su contabilidad, hacer constar en ellos datos falsos o mandar hacer o consentir que se ejecuten en ellos alguna alteración, raspadura, tachadura o falsificación.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 5 a 100 veces del valor diana (sic) de la Unidad de Medida y Actualización vigente.
 
-\- Destruir o inutilizar los libros o archivos para evitar una investigación fiscal. Multa de tres tanto del impuesto omitido cuando éste pueda precisarse, o de lo contrario.
+i). - Destruir o inutilizar los libros o archivos para evitar una investigación fiscal. Multa de tres tanto del impuesto omitido cuando éste pueda precisarse, o de lo contrario.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 5 a 100 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- No presentar los inventarios y balances que se les soliciten, o presentarlos fuera de los plazos que las leyes dispongan.
+j). - No presentar los inventarios y balances que se les soliciten, o presentarlos fuera de los plazos que las leyes dispongan.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 5 a 20 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Faltar en todo o en parte al pago de un crédito fiscal como consecuencia de las omisiones, inexactitudes, simulaciones o falsificaciones a que se refieren las fracciones anteriores, así como cualesquier otra maniobra encaminada a eludir el pago del adeudo. Multa de tres tantos del impuesto omitido cuando pueda precisarse o de lo contrario.
+k). - Faltar en todo o en parte al pago de un crédito fiscal como consecuencia de las omisiones, inexactitudes, simulaciones o falsificaciones a que se refieren las fracciones anteriores, así como cualesquier otra maniobra encaminada a eludir el pago del adeudo. Multa de tres tantos del impuesto omitido cuando pueda precisarse o de lo contrario.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 10 a 30 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- No hacer el pago de una prestación fiscal dentro de los plazos señalados por las Leyes Fiscales.
+l). - No hacer el pago de una prestación fiscal dentro de los plazos señalados por las Leyes Fiscales.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 2 a 75 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- No tener en los lugares determinados por las leyes fiscales respectivas, las placas, boletas de registro, los libros o cualquier otro documento necesario para la determinación de la base gravable.
+m). - No tener en los lugares determinados por las leyes fiscales respectivas, las placas, boletas de registro, los libros o cualquier otro documento necesario para la determinación de la base gravable.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 1 a 15 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- No devolver oportunamente a las oficinas receptoras los comprobantes de pago de una prestación fiscal, libros, placas, boletas o cualquier otro documento cuya devolución sea exigible por las leyes.
+n). - No devolver oportunamente a las oficinas receptoras los comprobantes de pago de una prestación fiscal, libros, placas, boletas o cualquier otro documento cuya devolución sea exigible por las leyes.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 1 a 10 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- No presentar las facturas, recibos, notas de venta, y otros comprobantes de las compras efectuadas.
+o). - No presentar las facturas, recibos, notas de venta, y otros comprobantes de las compras efectuadas.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 1 a 10 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- No suministrar los datos e informes que legalmente los exijan las autoridades fiscales, no mostrar los libros, documentos, registros, o impedir a las mismas autoridades la entrada a los almacenes, depósitos, bodegas o cualquier otra dependencia de la negociación o empresa, o en general, negarse a proporcionar los elementos necesarios para el esclarecimiento de los hechos, o resistirse por cualquier otro medio a la investigación fiscal, para comprobar la situación de la empresa o negociación visitada.
+p). - No suministrar los datos e informes que legalmente los exijan las autoridades fiscales, no mostrar los libros, documentos, registros, o impedir a las mismas autoridades la entrada a los almacenes, depósitos, bodegas o cualquier otra dependencia de la negociación o empresa, o en general, negarse a proporcionar los elementos necesarios para el esclarecimiento de los hechos, o resistirse por cualquier otro medio a la investigación fiscal, para comprobar la situación de la empresa o negociación visitada.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 5 a 15 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Emprender cualquier explotación sin obtener previamente el permiso exigido por los ordenamientos legales o producir, fabricar, transformar, almacenar o expender determinados artículos fuera de las zonas o lugares autorizados al efecto.
+q). - Emprender cualquier explotación sin obtener previamente el permiso exigido por los ordenamientos legales o producir, fabricar, transformar, almacenar o expender determinados artículos fuera de las zonas o lugares autorizados al efecto.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 5 a 30 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- No registrar los contratos que señalan las leyes fiscales.
+r). - No registrar los contratos que señalan las leyes fiscales.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 1 a 10 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Destruir o remover sin estar facultados, los sellos oficiales.
+s). - Destruir o remover sin estar facultados, los sellos oficiales.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 1 a 10 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Faltar a la obligación de extender facturas, notas de venta o comprobantes de máquinas registradoras o cualquiera otros documentos que señalen las leyes fiscales.
+t). - Faltar a la obligación de extender facturas, notas de venta o comprobantes de máquinas registradoras o cualquiera otros documentos que señalen las leyes fiscales.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 5 a 20 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Traficar con los documentos o comprobantes, de pago de prestaciones fiscales o hacer uso ilegal de ellos.
+u). - Traficar con los documentos o comprobantes, de pago de prestaciones fiscales o hacer uso ilegal de ellos.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 5 a 40 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Infringir disposiciones fiscales en forma no prevista en fracciones anteriores.
+v). - Infringir disposiciones fiscales en forma no prevista en fracciones anteriores.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 1 a 5 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-Son infracciones cuya responsabilidad recae sobre terceros y a cada una corresponderá la sanción que en cada caso se señala:
+II. Son infracciones cuya responsabilidad recae sobre terceros y a cada una corresponderá la sanción que en cada caso se señala:
 
-\- No proporcionar o no aclarar oportunamente los avisos, informes, datos o documentos que les fueren solicitados por las autoridades fiscales con apoyo de las facultades que sobre el particular le confieren las leyes, o no exhibirlos en los plazos fijados.
+a). - No proporcionar o no aclarar oportunamente los avisos, informes, datos o documentos que les fueren solicitados por las autoridades fiscales con apoyo de las facultades que sobre el particular le confieren las leyes, o no exhibirlos en los plazos fijados.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 3 a 40 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Presentar los avisos, informes, datos y documentos a que se refiere la fracción anterior, incompletos o inexactos.
+b). - Presentar los avisos, informes, datos y documentos a que se refiere la fracción anterior, incompletos o inexactos.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 1 a 20 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Presentar los avisos, informes, datos o documentos a que se refiere el inciso a) de este artículo, alterados o falsificados.
+c). - Presentar los avisos, informes, datos o documentos a que se refiere el inciso a) de este artículo, alterados o falsificados.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 1 a 20 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Autorizar o hacer constar, en calidad de contadores, peritos o testigos, documentos, inventarios, balances o asientos con datos falsos.
+d). - Autorizar o hacer constar, en calidad de contadores, peritos o testigos, documentos, inventarios, balances o asientos con datos falsos.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 10 a 90 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Intervenir en cualquier forma no espeificada (sic), en la alteración de documentos, en inscripción de cuentas, asientos o datos falsos en libros o registros relativos a la contabilidad, o en algún hecho preparatorio de los apuntados.
+e). - Intervenir en cualquier forma no espeificada (sic), en la alteración de documentos, en inscripción de cuentas, asientos o datos falsos en libros o registros relativos a la contabilidad, o en algún hecho preparatorio de los apuntados.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 4 a 40 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- No enterar dentro de los plazos señalados, las cantidades retenidas o no presentar las declaraciones, informes o documentos necesarios para la liquidación o pago del adeudo fiscal. Multa de tres tantos del impuesto omitido cuando pueda precisarse o de lo contrario.
+f). - No enterar dentro de los plazos señalados, las cantidades retenidas o no presentar las declaraciones, informes o documentos necesarios para la liquidación o pago del adeudo fiscal. Multa de tres tantos del impuesto omitido cuando pueda precisarse o de lo contrario.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
@@ -1319,121 +1319,121 @@ Multa de 1 a 10 veces del valor diario de la Unidad de Medida y Actualización v
 
 Por cada infracción.
 
-\- Presentar declaraciones, informes o documentos alterados, falsificados, incompletos o con errores que traigan consigo la evasión total o parcial de una prestación fiscal.
+g). - Presentar declaraciones, informes o documentos alterados, falsificados, incompletos o con errores que traigan consigo la evasión total o parcial de una prestación fiscal.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 5 a 30 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Asesorar o aconsejar al contribuyente para que aluda el pago de alguna prestación fiscal o para que infrinja las leyes fiscales.
+h). - Asesorar o aconsejar al contribuyente para que aluda el pago de alguna prestación fiscal o para que infrinja las leyes fiscales.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 5 a 80 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- No suministrar los datos o informes que legalmente los exijan las autoridades fiscales; no mostrar los libros, documentos, registros, bodegas, depósitos, locales o cajas de valores, o, en general los elementos necesarios para el esclarecimiento de los hechos, o resistirse por cualquier otro medio a la investigación fiscal.
+i). - No suministrar los datos o informes que legalmente los exijan las autoridades fiscales; no mostrar los libros, documentos, registros, bodegas, depósitos, locales o cajas de valores, o, en general los elementos necesarios para el esclarecimiento de los hechos, o resistirse por cualquier otro medio a la investigación fiscal.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 5 a 30 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Adquirir, ocultar, retener o enajenar, productos, mercancías o artículos, a sabiendas de que no se cubrieron los impuestos que en relación con los mismos se hubieran debido pagar.
+j). - Adquirir, ocultar, retener o enajenar, productos, mercancías o artículos, a sabiendas de que no se cubrieron los impuestos que en relación con los mismos se hubieran debido pagar.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 5 a 20 veces del valor diario de la Unidad do (sic) Medida y Actualización vigente.
 
-\- No presentar ayuda a las autoridades fiscales por la determinación y cobro de prestaciones fiscales en los casos en que tengan obligación de hacerlo conforme a las disposiciones de la materia.
+k). - No presentar ayuda a las autoridades fiscales por la determinación y cobro de prestaciones fiscales en los casos en que tengan obligación de hacerlo conforme a las disposiciones de la materia.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 5 a 15 veces del valor diario de la Unidad do (sic) Medida y Actualización vigente.
 
-\- No cerciorarse, al transportar artículos gravados, del pago de los impuestos que se haya causado, cuando las disposiciones fiscales impongan esa obligación, o hacer el transporte sin la documentación que exijan las mismas disposiciones.
+l). - No cerciorarse, al transportar artículos gravados, del pago de los impuestos que se haya causado, cuando las disposiciones fiscales impongan esa obligación, o hacer el transporte sin la documentación que exijan las mismas disposiciones.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 1 a 10 veces del valor diario de la Unidad do (sic) Medida y Actualización vigente.
 
-\- Destruir o remover sin estar facultados, los sellos oficiales.
+m). - Destruir o remover sin estar facultados, los sellos oficiales.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 1 a 10 veces del valor diario de la Unidad do (sic) Medida y Actualización vigente.
 
-\- Traficar con los documentos y comprobantes de pago de prestaciones fiscales o hacer uso indebido de ellos.
+n). - Traficar con los documentos y comprobantes de pago de prestaciones fiscales o hacer uso indebido de ellos.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 8 a 40 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Infringir disposiciones fiscales en forma no previstas en las fracciones anteriores.
+o). - Infringir disposiciones fiscales en forma no previstas en las fracciones anteriores.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 1 a 10 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-Son infracciones cuya responsabilidad recae sobre los notarios, corredores, encargados de los registros públicos y, en general sobre los funcionarios, encargados de llevar la fé pública, y a cada uno corresponderá la sanción que en cada caso se señala:
+III. Son infracciones cuya responsabilidad recae sobre los notarios, corredores, encargados de los registros públicos y, en general sobre los funcionarios, encargados de llevar la fé pública, y a cada uno corresponderá la sanción que en cada caso se señala:
 
-\- No hacer la manifestación de las escrituras, contratos o cualesquiera actos que se celebren y otorguen ante su fé, o efectuarla sin sujetarse a lo previsto por las disposiciones fiscales.
+a). - No hacer la manifestación de las escrituras, contratos o cualesquiera actos que se celebren y otorguen ante su fé, o efectuarla sin sujetarse a lo previsto por las disposiciones fiscales.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 5 a 10 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Autorizar actos o contratos de enajenación o transpaso (sic) de negociaciones, de disolución de sociedades u otros que sean fuente de ingresos gravados por el Fisco, sin cerciorarse previamente de que se está al corriente en el cumplimiento de las obligaciones fiscales relativas o sin dar los avisos que prevengan las leyes.
+b). - Autorizar actos o contratos de enajenación o transpaso (sic) de negociaciones, de disolución de sociedades u otros que sean fuente de ingresos gravados por el Fisco, sin cerciorarse previamente de que se está al corriente en el cumplimiento de las obligaciones fiscales relativas o sin dar los avisos que prevengan las leyes.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 5 a 30 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Inscribir o registrar documentos que carezcan de la constancia de haberse pagado el impuesto o derecho correspondiente. Multa de tres tantos del impuesto omitido cuando éste se pueda precisar, o de lo contrario.
+c). - Inscribir o registrar documentos que carezcan de la constancia de haberse pagado el impuesto o derecho correspondiente. Multa de tres tantos del impuesto omitido cuando éste se pueda precisar, o de lo contrario.
 
-\- Autorizar documentos o contratos, que no estén debidamente requisitados de acuerdo con las leyes fiscales correspondientes.
+d). - Autorizar documentos o contratos, que no estén debidamente requisitados de acuerdo con las leyes fiscales correspondientes.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 5 a 20 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Cooperar con los infractores o facilitar en cualquier forma la omisión total o parcial del impuesto, mediante alteraciones, ocultaciones u otros hechos u omisiones.
+e). - Cooperar con los infractores o facilitar en cualquier forma la omisión total o parcial del impuesto, mediante alteraciones, ocultaciones u otros hechos u omisiones.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 10 a 30 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Otorgar constancia de que se ha cumplido con las obligaciones fiscales cuando no proceda su otorgamiento.
+f). - Otorgar constancia de que se ha cumplido con las obligaciones fiscales cuando no proceda su otorgamiento.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 10 a 40 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- No proporcionar informes o datos o no exhibir documentos cuando deban hacerlo, en el plazo que exigen las disposiciones fiscales, o cuando lo exijan las autoridades competentes, o presentarlos incompletos o inexactos.
+g). - No proporcionar informes o datos o no exhibir documentos cuando deban hacerlo, en el plazo que exigen las disposiciones fiscales, o cuando lo exijan las autoridades competentes, o presentarlos incompletos o inexactos.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 10 a 40 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Presentara los informes, datos o documentos a que se refiere la fracción anterior, alterados o falsificados.
+h). - Presentara los informes, datos o documentos a que se refiere la fracción anterior, alterados o falsificados.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 10 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Traficar con los documentos o comprobantes de pago de prestaciones fiscales o hacer uso ilegal de ellos.
+i). - Traficar con los documentos o comprobantes de pago de prestaciones fiscales o hacer uso ilegal de ellos.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 10 a 30 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Infringir otras disposiciones fiscales en forma no prevista en las fracciones anteriores.
+j). - Infringir otras disposiciones fiscales en forma no prevista en las fracciones anteriores.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 1 a 5 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-Son infracciones cuya responsabilidad recae sobre los funcionarios y empleados públicos de los municipios, así como sobre los encargados de servicios públicos u organismos oficiales y a cada una corresponderá la sanción que en cada caso se señala.
+IV. Son infracciones cuya responsabilidad recae sobre los funcionarios y empleados públicos de los municipios, así como sobre los encargados de servicios públicos u organismos oficiales y a cada una corresponderá la sanción que en cada caso se señala.
 
-\- Dar entrada a documentos que carezcan de los requisitos especificados en las leyes o no requisitarlos debidamente cuando les corresponda hacerlo, y en general, no cuidar el cumplimiento de las disposiciones fiscales
+a). - Dar entrada a documentos que carezcan de los requisitos especificados en las leyes o no requisitarlos debidamente cuando les corresponda hacerlo, y en general, no cuidar el cumplimiento de las disposiciones fiscales
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
@@ -1441,109 +1441,109 @@ Multa de 5 a 30 veces del valor diario de la Unidad de Medida y Actualización v
 
 Esta responsabilidad será exigible aún cuando los funcionarios o empleados no hayan intervenido directamente en el trámite o resolución respectiva, si les correspondía hacerlo por razón de su cargo.
 
-\- Expedir actas, certificados, legalizar firmas autorizar documentos, inscribirlos o registrarlos sin que exista constancia de que se pagó el gravamen.
+b). - Expedir actas, certificados, legalizar firmas autorizar documentos, inscribirlos o registrarlos sin que exista constancia de que se pagó el gravamen.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 5 a 30 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Recibir el pago de una prestación fiscal y no enterar su importe inmediatamente en la caja recaudadora.
+c). - Recibir el pago de una prestación fiscal y no enterar su importe inmediatamente en la caja recaudadora.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 5 a 50 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Exigir el pago de las prestaciones fiscales, recaudar, permitir u ordenar que se recaude alguna prestación fiscal sin cumplir con las disposiciones aplicables y en perjuicio del control e intereses fiscales.
+d). - Exigir el pago de las prestaciones fiscales, recaudar, permitir u ordenar que se recaude alguna prestación fiscal sin cumplir con las disposiciones aplicables y en perjuicio del control e intereses fiscales.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 5 a 50 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- No presentar o proporcionar extemporáneamente los informes, avisos, datos o documentos que exijan las disposiciones fiscales, presentarlos incompletos, o inexactos. No prestar auxilio a las autoridades fiscales para la determinación y cobro de las prestaciones tributarias.
+e). - No presentar o proporcionar extemporáneamente los informes, avisos, datos o documentos que exijan las disposiciones fiscales, presentarlos incompletos, o inexactos. No prestar auxilio a las autoridades fiscales para la determinación y cobro de las prestaciones tributarias.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 10 a 30 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Presentar los informes, avisos, datos o documentos a que se refiere la fracción anterior, alterados o falsificados.
+f). - Presentar los informes, avisos, datos o documentos a que se refiere la fracción anterior, alterados o falsificados.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 10 a 50 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Facilitar o permitir la alteración de las declaraciones, avisos o cualquier otro documento. Cooperar en cualquier forma para que se eludan las prestaciones fiscales.
+g). - Facilitar o permitir la alteración de las declaraciones, avisos o cualquier otro documento. Cooperar en cualquier forma para que se eludan las prestaciones fiscales.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 10 a 50 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Asentar falsamente que se ha dado cumplimiento a las obligaciones fiscales o que se practicaron visitas de inspección; o incluir en las actas relativas, datos falsos.
+h). - Asentar falsamente que se ha dado cumplimiento a las obligaciones fiscales o que se practicaron visitas de inspección; o incluir en las actas relativas, datos falsos.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 10 a 50 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Alterar documentos fiscales.
+i). - Alterar documentos fiscales.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 10 a 50 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- No efectuar las investigaciones administrativas que están obligados a hacer en materia fiscal.
+j). - No efectuar las investigaciones administrativas que están obligados a hacer en materia fiscal.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 5 a 25 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Incluir o asentar datos falsos, o bien ocultar los verdaderos en perjuicios del fisco, en las actas que levanten con motivo de las investigaciones administrativas que se efectúen.
+k). - Incluir o asentar datos falsos, o bien ocultar los verdaderos en perjuicios del fisco, en las actas que levanten con motivo de las investigaciones administrativas que se efectúen.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 5 a 25 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Intervenir en la tramitación o resolución de algún asunto, cuando tenga impedimento de acuerdo con las disposiciones fiscales.
+l). - Intervenir en la tramitación o resolución de algún asunto, cuando tenga impedimento de acuerdo con las disposiciones fiscales.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 5 a 25 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Faltar a la obligación de guardar secreto respecto de los asuntos que conozcan; revelar los datos declarados por los contribuyentes o aprovecharse de ellos.
+m). - Faltar a la obligación de guardar secreto respecto de los asuntos que conozcan; revelar los datos declarados por los contribuyentes o aprovecharse de ellos.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 5 a 25 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- No prestar a las autoridades fiscales el auxilio necesario para la determinación y cobro de una prestación fiscal, en los casos en que ello sea obligatorio, de acuerdo con las leyes de la materia.
+n). - No prestar a las autoridades fiscales el auxilio necesario para la determinación y cobro de una prestación fiscal, en los casos en que ello sea obligatorio, de acuerdo con las leyes de la materia.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 8 a 40 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Adquirir los bienes objeto de un remate, por sí o por medio de interpósita persona.
+o). - Adquirir los bienes objeto de un remate, por sí o por medio de interpósita persona.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 5 a 20 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Traficar con los documentos o comprobantes de pago de prestaciones fiscales, o hacer uso indebido de ellos.
+p). - Traficar con los documentos o comprobantes de pago de prestaciones fiscales, o hacer uso indebido de ellos.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 8 a 90 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- No suministrar los datos o informes que legalmente les exijan las autoridades fiscales, negarse a proporcionar los elementos necesarios para el esclarecimiento de los hechos, o resistirse por cualquier otro medio a la investigación fiscal.
+q). - No suministrar los datos o informes que legalmente les exijan las autoridades fiscales, negarse a proporcionar los elementos necesarios para el esclarecimiento de los hechos, o resistirse por cualquier otro medio a la investigación fiscal.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 8 a 90 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Exigir o recibir bajo el título de cooperación, colaboración y otro semejante, cualquier prestación que no esté expresamente prevista en la Ley.
+r). - Exigir o recibir bajo el título de cooperación, colaboración y otro semejante, cualquier prestación que no esté expresamente prevista en la Ley.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
 Multa de 5 a 90 veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-\- Infringir disposiciones fiscales en forma no prevista en las fracciones anteriores.
+s). - Infringir disposiciones fiscales en forma no prevista en las fracciones anteriores.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
@@ -1555,9 +1555,9 @@ Multa de 1 a 8 veces del valor diario de la Unidad de Medida y Actualización vi
 
 Sin perjuicio de las facultades que otorga esta Ley al titular de la Hacienda Municipal para la aplicación de sanciones, éste podrá clausurar temporal o definitivamente los giros mercantiles o industriales en los casos siguientes:
 
-\- Cuando el contribuyente omita el pago de sus impuestos en tres meses consecutivos.
+a). - Cuando el contribuyente omita el pago de sus impuestos en tres meses consecutivos.
 
-\- Cuando el contribuyente oponga resistencia o no proporcione en el término que la autoridad fiscal lo solicite, la información y documentación requerida en la práctica de la auditoría fiscal.
+b). - Cuando el contribuyente oponga resistencia o no proporcione en el término que la autoridad fiscal lo solicite, la información y documentación requerida en la práctica de la auditoría fiscal.
 
 Para efectuar las clausuras que señala este artículo, deberá requerirse previamente al contribuyente, concediéndole un término de tres días para el cumplimiento de sus obligaciones, apercibiéndolo que de no hacerlo se procederá a clausurar sin más trámite.
 
@@ -1579,7 +1579,7 @@ Las resoluciones que impongan multas a los notarios públicos y demás funcionar
 
 DE LOS DELITOS FISCALES.
 
-Para proceder penalmente por los delitos previstos en esta Ley, será necesario que el Titular de la Hacienda respectiva declare precisamente que el Fisco ha sufrido, o puede sufrir perjuicio.
+I. Para proceder penalmente por los delitos previstos en esta Ley, será necesario que el Titular de la Hacienda respectiva declare precisamente que el Fisco ha sufrido, o puede sufrir perjuicio.
 
 En cuanto a los delitos tipificados en las fracciones V, VI y VII de este Artículo se requerirá querella del Síndico Municipal.
 
@@ -1587,55 +1587,55 @@ Los preceptos por delitos fiscales a que se refiere el párrafo anterior de este
 
 Así mismo el Síndico Municipal deberá solicitar el sobreseimiento si el procesado paga las prestaciones fiscales originadas por el hecho imputado, o si a juicio del mismo ha quedado garantizado el interés del Erario Municipal.
 
-En todo lo no previsto en el presente capítulo serán aplicables las reglas consignadas en los Códigos Penal, y de Procedimientos Penales del Estado.
+II. En todo lo no previsto en el presente capítulo serán aplicables las reglas consignadas en los Códigos Penal, y de Procedimientos Penales del Estado.
 
-En los delitos fiscales la autoridad judicial no impondrá sanción pecuniaria; las autoridades administrativas, con arreglo a las leyes fiscales harán efectivo los impuestos eludidos y las sanciones administrativas correspondientes.
+III. En los delitos fiscales la autoridad judicial no impondrá sanción pecuniaria; las autoridades administrativas, con arreglo a las leyes fiscales harán efectivo los impuestos eludidos y las sanciones administrativas correspondientes.
 
-Comete delito de uso de formas valoradas o numeradas, placas, tarjetones o cualquier otro medio de control fiscal falsificado y se le impondrá de uno a seis años de prisión:
+IV. Comete delito de uso de formas valoradas o numeradas, placas, tarjetones o cualquier otro medio de control fiscal falsificado y se le impondrá de uno a seis años de prisión:
 
-\- Al particular o empleado público que a sabiendas de que fueron impuestos o grabados sin autorización del Titular de Hacienda Municipal, los posea, venda, ponga en circulación, o, en su caso, adhiera en documentos, objetos o libros, para ostentar el caso de alguna prestación fiscal.
+a). - Al particular o empleado público que a sabiendas de que fueron impuestos o grabados sin autorización del Titular de Hacienda Municipal, los posea, venda, ponga en circulación, o, en su caso, adhiera en documentos, objetos o libros, para ostentar el caso de alguna prestación fiscal.
 
-\- El particular o empleado público que los posea, venda, ponga en circulación o los utilice, para el pago de alguna prestación fiscal, alterados en sus características, a sabiendas de esta circunstancia.
+b). - El particular o empleado público que los posea, venda, ponga en circulación o los utilice, para el pago de alguna prestación fiscal, alterados en sus características, a sabiendas de esta circunstancia.
 
-\- Quien venda, ponga en circulación o en alguna otra forma comercie con dichos objetos si son manufacturados con fragmentos o recortes de otros.
+c). - Quien venda, ponga en circulación o en alguna otra forma comercie con dichos objetos si son manufacturados con fragmentos o recortes de otros.
 
-\- Quien utilice dichos objetos para pagar alguna prestación fiscal a sabiendas de que se trata de los manufacturados con fragmentos o recortes de otros.
+d). - Quien utilice dichos objetos para pagar alguna prestación fiscal a sabiendas de que se trata de los manufacturados con fragmentos o recortes de otros.
 
-Se impondrá de tres a doce años de prisión a quien:
+V. Se impondrá de tres a doce años de prisión a quien:
 
-\- Grave o manufacture sin autorización del Titular de Hacienda Municipal, matrices, punzones, dedos, clichés o negativos, semejantes a los que la propia dependencia usa para imprimir, grabar o troquelar cualquier comprobante de pago de prestaciones fiscales u objetos que se utilicen oficialmente como medio de control fiscal.
+a). - Grave o manufacture sin autorización del Titular de Hacienda Municipal, matrices, punzones, dedos, clichés o negativos, semejantes a los que la propia dependencia usa para imprimir, grabar o troquelar cualquier comprobante de pago de prestaciones fiscales u objetos que se utilicen oficialmente como medio de control fiscal.
 
-\- Imprima, grave o troquele tarjetones o comprobantes de pago de prestaciones fiscales y objetos que se utilicen oficialmente como medio de control fiscal, sin la autorización del Titular de la Hacienda Municipal.
+b). - Imprima, grave o troquele tarjetones o comprobantes de pago de prestaciones fiscales y objetos que se utilicen oficialmente como medio de control fiscal, sin la autorización del Titular de la Hacienda Municipal.
 
-\- Altere en sus características las formas valoradas o numeradas, placas, tarjetones o comprobantes de prestaciones fiscales y objetos que se utilicen oficialmente como medio de control fiscal.
+c). - Altere en sus características las formas valoradas o numeradas, placas, tarjetones o comprobantes de prestaciones fiscales y objetos que se utilicen oficialmente como medio de control fiscal.
 
-\- Forme algún comprobante de los mencionados anteriormente con los fragmentos de otros recortados o mutilados.
+d). - Forme algún comprobante de los mencionados anteriormente con los fragmentos de otros recortados o mutilados.
 
 Esta sanción se aplicará aún cuando el falsario no se haya propuesto obtener algún provecho.
 
-Comete el delito de defraudación fiscal quien haga uso de engaños, para omitir total o parcialmente el pago de algún impuesto.
+VI. Comete el delito de defraudación fiscal quien haga uso de engaños, para omitir total o parcialmente el pago de algún impuesto.
 
-La pena que corresponde al delito de defraudación se impondrá también a quien:
+VII. La pena que corresponde al delito de defraudación se impondrá también a quien:
 
-\- Mediante la simulación de actos jurídicos omita total o parcialmente el pago de los impuestos a su cargo.
+a). - Mediante la simulación de actos jurídicos omita total o parcialmente el pago de los impuestos a su cargo.
 
-\- Consigne en las declaraciones que presente para fines fiscales, ingresos o utilidades menores que los realmente obtenidos, o deducciones falsas.
+b). - Consigne en las declaraciones que presente para fines fiscales, ingresos o utilidades menores que los realmente obtenidos, o deducciones falsas.
 
-\- Proporcione con falsedad a las autoridades fiscales que lo requieran, los datos que obren en su poder y que sean necesarios para determinar la producción, el ingreso gravable o los impuestos que cauce.
+c). - Proporcione con falsedad a las autoridades fiscales que lo requieran, los datos que obren en su poder y que sean necesarios para determinar la producción, el ingreso gravable o los impuestos que cauce.
 
-\- Oculte a las autoridades fiscales, total o parcialmente la producción sujeta a impuestos o el monto de las ventas.
+d). - Oculte a las autoridades fiscales, total o parcialmente la producción sujeta a impuestos o el monto de las ventas.
 
-\- No expida los documentos con los requisitos establecidos por las disposiciones fiscales para acreditar el pago de impuestos.
+e). - No expida los documentos con los requisitos establecidos por las disposiciones fiscales para acreditar el pago de impuestos.
 
-\- Como fabricante, porteador, comerciante o expendedor haga circular productos sin llegar a los requisitos de control a que obliguen las disposiciones fiscales.
+f). - Como fabricante, porteador, comerciante o expendedor haga circular productos sin llegar a los requisitos de control a que obliguen las disposiciones fiscales.
 
-\- No entere a las autoridades fiscales dentro del plazo del requerimiento de que se le haga, las cantidades que haya retenido o recaudado de los causantes, por concepto de impuestos.
+g). - No entere a las autoridades fiscales dentro del plazo del requerimiento de que se le haga, las cantidades que haya retenido o recaudado de los causantes, por concepto de impuestos.
 
-\- Para registrar sus operaciones contables, fiscales o sociales, lleve dos o más libros similares con distintos asientos o datos.
+h). - Para registrar sus operaciones contables, fiscales o sociales, lleve dos o más libros similares con distintos asientos o datos.
 
-\- Destruya, ordene o permita la destrucción total o parcial, dejándolos ilegibles, de los libros de contabilidad que prevengan las leyes aplicables.
+i). - Destruya, ordene o permita la destrucción total o parcial, dejándolos ilegibles, de los libros de contabilidad que prevengan las leyes aplicables.
 
-\- Utilice pastas o encuadernaciones de los libros a que se refiere el inciso anterior, para sustituir o cambiar las páginas foliadas.
+j). - Utilice pastas o encuadernaciones de los libros a que se refiere el inciso anterior, para sustituir o cambiar las páginas foliadas.
 
 ###### Artículo 93.
 
@@ -1689,13 +1689,13 @@ Las autoridades Fiscales, para hacer cumplir sus determinaciones, cualquiera que
 
 *REFORMADA, P.O. 30 DE NOVIEMBRE DE 2018*
 
-Multa hasta dos veces del valor diario de la Unidad de Medida y Actualización vigente.
+I. Multa hasta dos veces del valor diario de la Unidad de Medida y Actualización vigente.
 
-Auxilio de la fuerza pública.
+II. Auxilio de la fuerza pública.
 
-Arresto hasta por treinta y seis horas.
+III. Arresto hasta por treinta y seis horas.
 
-La denuncia respectiva por desobediencia al mandato legítimo de autoridad competente.
+IV. La denuncia respectiva por desobediencia al mandato legítimo de autoridad competente.
 
 ###### Artículo 99.
 
@@ -1709,9 +1709,9 @@ Los causantes y en general todas aquellas personas a quienes esta Ley impone alg
 
 Para la comprobación de las infracciones o la determinación de la base gravable, el Tesorero Municipal, y en su caso, los recaudadores tendrán las siguientes facultades:
 
-Pedir a los infractores y a los terceros que les ministren los datos e informes que estimen pertinentes y que estén relacionados con la infracción que se investigue.
+I. Pedir a los infractores y a los terceros que les ministren los datos e informes que estimen pertinentes y que estén relacionados con la infracción que se investigue.
 
-Pedir a los funcionarios y encargados de llevar la fé pública y a los funcionarios y empleados públicos, los informes y datos que puedan suministrar por razón de sus funciones y que estén relacionados con la infracción de que se trate.
+II. Pedir a los funcionarios y encargados de llevar la fé pública y a los funcionarios y empleados públicos, los informes y datos que puedan suministrar por razón de sus funciones y que estén relacionados con la infracción de que se trate.
 
 ###### Artículo 102.
 
@@ -1799,9 +1799,9 @@ Si la persona citada o su representante legal no esperaren, se practicará la di
 
 Siempre que el procedimiento administrativo de ejecución hubiere de enderezarse en contra de alguna persona que desconozca o pueda desconocer válidamente el monto del crédito fiscal por no corresponderle a ella determinarlo ni haber sido notificada oportunamente, será indispensable que se emplace a dicha persona en los términos siguientes:
 
-El emplazamiento deberá expresar el nombre del deudor directo, el concepto, monto del adeudo y el plazo para el pago que será de quince días si la Ley no señala otro.
+I. El emplazamiento deberá expresar el nombre del deudor directo, el concepto, monto del adeudo y el plazo para el pago que será de quince días si la Ley no señala otro.
 
-Se hará personalmente al interesado o a su representante legal o por correo certificado, con acuse de recibo o bien por edictos en la forma que disponga la Ley.
+II. Se hará personalmente al interesado o a su representante legal o por correo certificado, con acuse de recibo o bien por edictos en la forma que disponga la Ley.
 
 ###### Artículo 116.
 
@@ -1825,21 +1825,21 @@ Las prestaciones que se hagan exigibles durante el procedimiento, incluso recarg
 
 Procederá el aseguramiento de bienes en la vía administrativa de ejecución:
 
-Pasado el plazo de tres días a contar del siguiente al del requerimiento si el deudor no ha cubierto totalmente el crédito a su cargo.
+I. Pasado el plazo de tres días a contar del siguiente al del requerimiento si el deudor no ha cubierto totalmente el crédito a su cargo.
 
-Siempre que haya de garantizarse el cumplimiento de una prestación fiscal.
+II. Siempre que haya de garantizarse el cumplimiento de una prestación fiscal.
 
-En los casos de que tratan los artículos 112 y 113.
+III. En los casos de que tratan los artículos 112 y 113.
 
 ###### Artículo 121.
 
 Constituído el ejecutor en el domicilio del deudor entenderá la diligencia de secuestro administrativo:
 
-Precisamente con el deudor si se trata de secuestro convencional.
+I. Precisamente con el deudor si se trata de secuestro convencional.
 
 *REFORMADA, P.O. 1 DE AGOSTO DE 2014*
 
-En los demás casos con el deudor, o en su ausencia, con alguna de las personas a que se refiere el artículo 114. Si se le pidiera, el ejecutor entregará un tanto en original de acta de embargo a la persona con quien se entendiere la diligencia, la cual deberá satisfacer los requisitos a que se refiere el artículo 49 bis de este ordenamiento.
+II. En los demás casos con el deudor, o en su ausencia, con alguna de las personas a que se refiere el artículo 114. Si se le pidiera, el ejecutor entregará un tanto en original de acta de embargo a la persona con quien se entendiere la diligencia, la cual deberá satisfacer los requisitos a que se refiere el artículo 49 bis de este ordenamiento.
 
 ###### Artículo 122.
 
@@ -1847,45 +1847,45 @@ En los demás casos con el deudor, o en su ausencia, con alguna de las personas 
 
 La notificación del requerimiento y, en su caso, el embargo, se realizarán de la siguiente manera:
 
-Por edictos y estrados: En los casos en que se ignore el domicilio del deudor, se encuentre fuera del Municipio respectivo sin haber dejado representante legal acreditado ante las autoridades fiscales correspondientes, o se tenga conocimiento de quién es el albacea designado en la sucesión del deudor que hubiere fallecido, pero se ignore su domicilio, y;
+I. Por edictos y estrados: En los casos en que se ignore el domicilio del deudor, se encuentre fuera del Municipio respectivo sin haber dejado representante legal acreditado ante las autoridades fiscales correspondientes, o se tenga conocimiento de quién es el albacea designado en la sucesión del deudor que hubiere fallecido, pero se ignore su domicilio, y;
 
-Por conducto del albacea judicial respectivo: en los casos en que el deudor hubiere fallecido y no exista albacea designado por no haberse aperturado la sucesión legalmente.
+II. Por conducto del albacea judicial respectivo: en los casos en que el deudor hubiere fallecido y no exista albacea designado por no haberse aperturado la sucesión legalmente.
 
 ###### Artículo 123.
 
 El deudor, o en su defecto, la persona con quien se entienda la diligencia, tendrá derecho a que en ésta intervengan dos testigos y a designar los bienes que deben embargarse, sujetándose al orden siguiente:
 
-En los casos de secuestro convencional, las negociaciones o bienes raíces previamente valuados por la Oficina que debe calificar la garantía.
+I. En los casos de secuestro convencional, las negociaciones o bienes raíces previamente valuados por la Oficina que debe calificar la garantía.
 
-En cualquier otro caso:
+II. En cualquier otro caso:
 
-\- Dinero y metales preciosos.
+a). - Dinero y metales preciosos.
 
-\- Acciones, bonos, cupones, vencidos de títulos calificados, valores mobiliarios y en créditos de inmediato y fácil cobro a cargo en general de instituciones o empresas particulares de reconocida solvencia.
+b). - Acciones, bonos, cupones, vencidos de títulos calificados, valores mobiliarios y en créditos de inmediato y fácil cobro a cargo en general de instituciones o empresas particulares de reconocida solvencia.
 
-\- Alhajas y objetos de arte.
+c). - Alhajas y objetos de arte.
 
-\- Frutos y rentas de toda especie.
+d). - Frutos y rentas de toda especie.
 
-\- Bienes muebles no comprendidos en los incisos anteriores.
+e). - Bienes muebles no comprendidos en los incisos anteriores.
 
-\- Bienes raíces.
+f). - Bienes raíces.
 
-\- Negociaciones comerciales, industriales o agrícolas.
+g). - Negociaciones comerciales, industriales o agrícolas.
 
-\- Créditos o derechos no realizables en el acto.
+h). - Créditos o derechos no realizables en el acto.
 
 ###### Artículo 124.
 
 El ejecutor podrá señalar bienes para embargo sin sujetarse al orden establecido en la fracción II del artículo anterior:
 
-Si el deudor no ha señalado bienes suficientes a juicio del mismo ejecutor, si no ha seguido dicho orden al hacer el señalamiento, o si se ha rehusado a hacerlo.
+I. Si el deudor no ha señalado bienes suficientes a juicio del mismo ejecutor, si no ha seguido dicho orden al hacer el señalamiento, o si se ha rehusado a hacerlo.
 
-Si el deudor, teniendo otros bienes susceptibles de embargo señalare:
+II. Si el deudor, teniendo otros bienes susceptibles de embargo señalare:
 
-\- Bienes ubicados fuera de la jurisdicción de la Oficina ejecutora.
+a). - Bienes ubicados fuera de la jurisdicción de la Oficina ejecutora.
 
-\- Bienes que reporten algún gravamen.
+b). - Bienes que reporten algún gravamen.
 
 ###### Artículo 125.
 
@@ -1895,31 +1895,31 @@ Si en el acto de la diligencia de embargo, el deudor hiciera el pago del adeudo 
 
 Quedan exceptuados de embargo:
 
-El hecho cotidiano y los vestidos del causante y de sus familiares.
+I. El hecho cotidiano y los vestidos del causante y de sus familiares.
 
-Los muebles de uso indispensable y de sus familiares, no siendo de lujo a juicio del ejecutor.
+II. Los muebles de uso indispensable y de sus familiares, no siendo de lujo a juicio del ejecutor.
 
-Los libros, instrumentos, útiles o mobiliario indispensable para el ejercicio de la profesión, arte u oficio a que se dedique el deudor.
+III. Los libros, instrumentos, útiles o mobiliario indispensable para el ejercicio de la profesión, arte u oficio a que se dedique el deudor.
 
-La maquinaria, enseres y semovientes propios para las actividades de las negociaciones industriales, comerciales o agrícolas en cuanto fueren necesarios para su funcionamiento, a juicio del ejecutor. No obstante, podrán ser objeto de embargo con la negociación a que estén destinados.
+IV. La maquinaria, enseres y semovientes propios para las actividades de las negociaciones industriales, comerciales o agrícolas en cuanto fueren necesarios para su funcionamiento, a juicio del ejecutor. No obstante, podrán ser objeto de embargo con la negociación a que estén destinados.
 
-Las armas o caballos que los militares en servicio deban usar conforme a las leyes.
+V. Las armas o caballos que los militares en servicio deban usar conforme a las leyes.
 
-Los granos, mientras no hayan sido cosechados, pero no los derechos sobre las siembras y cosechas.
+VI. Los granos, mientras no hayan sido cosechados, pero no los derechos sobre las siembras y cosechas.
 
-El derecho de usufructo, pero no los frutos de éste.
+VII. El derecho de usufructo, pero no los frutos de éste.
 
-El derecho de uso y habitación.
+VIII. El derecho de uso y habitación.
 
-La renta vitalicia en los términos de la legislación civil.
+IX. La renta vitalicia en los términos de la legislación civil.
 
-El patrimonio de familia, en los términos que establezcan las leyes, siempre que esté su inscripción en el Registro Público de la Propiedad.
+X. El patrimonio de familia, en los términos que establezcan las leyes, siempre que esté su inscripción en el Registro Público de la Propiedad.
 
-Los sueldos y salarios.
+XI. Los sueldos y salarios.
 
-Las pensiones civiles o militares concedidas por el Gobierno Federal o por la Dirección General de Pensiones Civiles de Retiro, o Gobierno del Estado.
+XII. Las pensiones civiles o militares concedidas por el Gobierno Federal o por la Dirección General de Pensiones Civiles de Retiro, o Gobierno del Estado.
 
-Los ejidos.
+XIII. Los ejidos.
 
 ###### Artículo 127.
 
@@ -1943,23 +1943,23 @@ Los jefes de las oficinas ejecutoras bajo su responsabilidad nombrarán y remove
 
 El depositario sea administrador o interventor, desempeñará su cargo con las normas jurídicas en vigor, con las facultades y responsabilidades relativas y tendrá en particular, las siguientes obligaciones:
 
-Garantizar su manejo a satisfacción de la oficina ejecutora.
+I. Garantizar su manejo a satisfacción de la oficina ejecutora.
 
-Manifestar a la misma oficina su domicilio y casa habitación, así como los cambios que respecto de uno y otra efectuare.
+II. Manifestar a la misma oficina su domicilio y casa habitación, así como los cambios que respecto de uno y otra efectuare.
 
-Remitir a la propia oficina un inventario de los bienes embargados con expresión de los valores determinados en el momento del embargo, si se hicieren constar en la diligencia o en caso contrario, luego que sean conocidos.
+III. Remitir a la propia oficina un inventario de los bienes embargados con expresión de los valores determinados en el momento del embargo, si se hicieren constar en la diligencia o en caso contrario, luego que sean conocidos.
 
 En todo caso, en el inventario se hará la ubicación de los inmuebles y el lugar donde se guarden los muebles, a cuyo respecto todo depositario dará cuenta a la oficina exactora de los cambios de localización que se efectuaren y por disposición de qué autoridades.
 
-Recaudar los frutos y productos de los bienes o negociaciones embargados así como el 25% de las ventas diarias en su caso, y entregar su importe en la caja de la oficina diariamente a medida que se efectúe la recaudación.
+IV. Recaudar los frutos y productos de los bienes o negociaciones embargados así como el 25% de las ventas diarias en su caso, y entregar su importe en la caja de la oficina diariamente a medida que se efectúe la recaudación.
 
-Ejercitar ante las autoridades competentes las acciones o actos de gestión necesarios para hacer efectivos los créditos material del depósito, así como las rentas, regalías o cualquier otras en numerario o en especie.
+V. Ejercitar ante las autoridades competentes las acciones o actos de gestión necesarios para hacer efectivos los créditos material del depósito, así como las rentas, regalías o cualquier otras en numerario o en especie.
 
-Erogar los gastos de administración, mediante aprobación de la oficina ejecutora, cuando sean depositarios administradores o ministrar el importe de tales gastos, previa la comprobación procedente, si sólo fueren depositarios interventores.
+VI. Erogar los gastos de administración, mediante aprobación de la oficina ejecutora, cuando sean depositarios administradores o ministrar el importe de tales gastos, previa la comprobación procedente, si sólo fueren depositarios interventores.
 
-Rendir cuentas mensuales comprobadas a la oficina ejecutora.
+VII. Rendir cuentas mensuales comprobadas a la oficina ejecutora.
 
-El depositario interventor que tuviere conocimiento de irregularidades en el manejo de las negociaciones sujetas a embargo, o de operaciones que pongan en peligro los intereses del fisco dictará las medidas provisionales urgentes que estime necesarias para proteger dichos intereses y dará cuenta a la oficina ejecutora, quien podrá ratificarlas o modificarlas.
+VIII. El depositario interventor que tuviere conocimiento de irregularidades en el manejo de las negociaciones sujetas a embargo, o de operaciones que pongan en peligro los intereses del fisco dictará las medidas provisionales urgentes que estime necesarias para proteger dichos intereses y dará cuenta a la oficina ejecutora, quien podrá ratificarlas o modificarlas.
 
 ###### Artículo 132.
 
@@ -1997,17 +1997,17 @@ El ejecutor subsanará directamente cualquier otra dificultad que se suscite, si
 
 Las tercerías sólo podrán ser excluyentes de dominio o de preferencia en el pago; no suspenderá el procedimiento administrativo de ejecución y podrán internarse en cualquier momento, siempre que:
 
-No se haya fincado el remate si fuera excluyente.
+I. No se haya fincado el remate si fuera excluyente.
 
-No se haya aplicado el pago de las prestaciones fiscales adeudadas al precio del remate o los frutos o productos de los bienes secuestrados si fuere preferencia.
+II. No se haya aplicado el pago de las prestaciones fiscales adeudadas al precio del remate o los frutos o productos de los bienes secuestrados si fuere preferencia.
 
 ###### Artículo 140.
 
 Los terceros que, satisfechas las prestaciones fiscales, pretendan cobrar algún crédito sobre el remanente del producto del remate administrativo, sólo podrán hacerlo antes de que ese remanente sea devuelto o distribuído y siempre que ocurra alguna de las circunstancias siguientes:
 
-Que el deudor se conforme con ello por escrito ante la oficina ejecutora.
+I. Que el deudor se conforme con ello por escrito ante la oficina ejecutora.
 
-Que medie orden escrita de autoridad competente.
+II. Que medie orden escrita de autoridad competente.
 
 En caso de conflicto, las cantidades de dinero o valores que constituyan el remanente se enviarán en depósito al Banco de México o a sus corresponsales mientras resuelven los tribunales judiciales competente (sic).
 
@@ -2033,9 +2033,9 @@ Las autoridades del Estado distintas de las fiscales, en ningún caso podrán sa
 
 Cuando el aseguramiento anterior de bienes se hubiere llevado a cabo por una autoridad federal o del Estado o éstas lo practicaren con posterioridad al de las autoridades fiscales del Municipio, el Tesorero Municipal, previo acuerdo del Presidente Municipal procederá en la forma siguiente:
 
-Si el aseguramiento federal o estatal es anterior se designará un representante del Municipio, que, en defensa de los intereses del fisco local, haga valer las acciones, excepciones y recursos procedentes para que el crédito fiscal y sus accesorios sea cubierto de acuerdo con la preferencia que les otorguen las leyes y para que, si se trata de bienes raíces, se satisfagan previamente los derechos por servicios ministrados y el impuesto predial.
+I. Si el aseguramiento federal o estatal es anterior se designará un representante del Municipio, que, en defensa de los intereses del fisco local, haga valer las acciones, excepciones y recursos procedentes para que el crédito fiscal y sus accesorios sea cubierto de acuerdo con la preferencia que les otorguen las leyes y para que, si se trata de bienes raíces, se satisfagan previamente los derechos por servicios ministrados y el impuesto predial.
 
-Si el aseguramiento Federal o Estatal es posterior, el depositario nombrado en el expediente administrativo o quien lo sustituya asumirá la representación del Municipio para los efectos de la fracción I.
+II. Si el aseguramiento Federal o Estatal es posterior, el depositario nombrado en el expediente administrativo o quien lo sustituya asumirá la representación del Municipio para los efectos de la fracción I.
 
 ###### Artículo 146.
 
@@ -2045,41 +2045,41 @@ Los terceros opositores podrán ocurrir ante la oficina ejecutora para señalar 
 
 Las oficinas ejecutoras con vista de las pruebas presentadas, resolverán:
 
-Si el tercero ha comprobado o no sus derechos.
+I. Si el tercero ha comprobado o no sus derechos.
 
-Si tratándose de tercería excluyente hay lugar a levantar el secuestro administrativo.
+II. Si tratándose de tercería excluyente hay lugar a levantar el secuestro administrativo.
 
-Si conviene a los intereses del fisco ampliar el embargo a otros bienes del deudor.
+III. Si conviene a los intereses del fisco ampliar el embargo a otros bienes del deudor.
 
-Si hecho el secuestro de los bienes de que trata el artículo anterior, procede levantar los embargos objeto de oposición, por haber quedado asegurados los intereses fiscales, sin perjuicio de trabar nueva ejecución en caso necesario.
+IV. Si hecho el secuestro de los bienes de que trata el artículo anterior, procede levantar los embargos objeto de oposición, por haber quedado asegurados los intereses fiscales, sin perjuicio de trabar nueva ejecución en caso necesario.
 
 ###### Artículo 148.
 
 Para determinar la preferencia se estará a las siguientes reglas:
 
-Los créditos fiscales provenientes de impuestos, derechos o aprovechamientos, son preferentes a cualquier otros, con excepción de los créditos hipotecarios o prendarios, de alimentos, de salarios o sueldos devengados en el último año, o de indemnizaciones a los obreros, de acuerdo con la Ley Federal del Trabajo.
+I. Los créditos fiscales provenientes de impuestos, derechos o aprovechamientos, son preferentes a cualquier otros, con excepción de los créditos hipotecarios o prendarios, de alimentos, de salarios o sueldos devengados en el último año, o de indemnizaciones a los obreros, de acuerdo con la Ley Federal del Trabajo.
 
-Para que sea aplicable la excepción establecida en la fracción anterior será requisito indispensable que antes de que se hubiere notificado al deudor del crédito fiscal, se hayan inscrito en el Registro Público de la Propiedad los créditos hipotecarios, constituído la garantía prendaria o presentado la demanda ante las autoridades competentes según el caso.
+II. Para que sea aplicable la excepción establecida en la fracción anterior será requisito indispensable que antes de que se hubiere notificado al deudor del crédito fiscal, se hayan inscrito en el Registro Público de la Propiedad los créditos hipotecarios, constituído la garantía prendaria o presentado la demanda ante las autoridades competentes según el caso.
 
-La vigencia y exigibilidad, por cantidad líquida del derecho de crédito cuya preferencia se invoque, deberá comprobarse en forma fehaciente ante la autoridad ejecutora.
+III. La vigencia y exigibilidad, por cantidad líquida del derecho de crédito cuya preferencia se invoque, deberá comprobarse en forma fehaciente ante la autoridad ejecutora.
 
-Como excepción a la salvedad contenida en la fracción I, quedan los inmuebles preferentemente afectos al pago:
+IV. Como excepción a la salvedad contenida en la fracción I, quedan los inmuebles preferentemente afectos al pago:
 
-\- Del impuesto predial, el que tendrá prelación en cualquier caso sobre los demás créditos o gravámenes, incluso los derechos reales, ya se trate del producto de la venta de aquellos bienes o de la aplicación de frutos de los mismos.
+a). - Del impuesto predial, el que tendrá prelación en cualquier caso sobre los demás créditos o gravámenes, incluso los derechos reales, ya se trate del producto de la venta de aquellos bienes o de la aplicación de frutos de los mismos.
 
-\- De derechos por servicios administrativos, los cuales tendrán prelación sobre el mismo impuesto predial.
+b). - De derechos por servicios administrativos, los cuales tendrán prelación sobre el mismo impuesto predial.
 
-Cuando se trate de obligaciones de igual categoría sean reales o personales tendrá prelación del fisco que hubiere embargado primero en tiempo.
+V. Cuando se trate de obligaciones de igual categoría sean reales o personales tendrá prelación del fisco que hubiere embargado primero en tiempo.
 
 ###### Artículo 149.
 
 Se procederá a la venta de los bienes embargados en los casos de las diversas fracciones del artículo 120:
 
-Una vez firme el secuestro administrativo en el caso a que se contrae la fracción I del mismo artículo.
+I. Una vez firme el secuestro administrativo en el caso a que se contrae la fracción I del mismo artículo.
 
-Cuando se mande hacer efectiva garantía de que se trata en la fracción II del mismo ordenamiento.
+II. Cuando se mande hacer efectiva garantía de que se trata en la fracción II del mismo ordenamiento.
 
-Declarado definitivo el embargo precautorio.
+III. Declarado definitivo el embargo precautorio.
 
 ###### Artículo 150.
 
@@ -2091,23 +2091,23 @@ Con objeto de obtener un mayor rendimiento, las autoridades fiscales podrán des
 
 La base para el remate de los bienes secuestrados se establecerá en el orden siguiente:
 
-El valor fiscal.
+I. El valor fiscal.
 
-El valor que para los efectos, fiscales hubiera declarado el deudor con anterioridad a la iniciación del proles (sic) tendrá prelación del fisco que hucedimiento (sic) administrativo de ejecución.
+II. El valor que para los efectos, fiscales hubiera declarado el deudor con anterioridad a la iniciación del proles (sic) tendrá prelación del fisco que hucedimiento (sic) administrativo de ejecución.
 
-En ausencia de los dos valores anteriores, el que resultare del avalúo pericial.
+III. En ausencia de los dos valores anteriores, el que resultare del avalúo pericial.
 
 ###### Artículo 152.
 
 Llegado el caso de practicarse el avalúo pericial se observarán las reglas siguientes:
 
-La oficina que deba proceder al remate designará un perito.
+I. La oficina que deba proceder al remate designará un perito.
 
-El interesado designará otro.
+II. El interesado designará otro.
 
-En caso de existir desacuerdo entre dichos peritos se designará un tercero cuya resolución será definitiva.
+III. En caso de existir desacuerdo entre dichos peritos se designará un tercero cuya resolución será definitiva.
 
-Si el interesado no designa perito se tendrá por renunciado del derecho de que habla la fracción II y se estará al avalúo que practique el perito designado por la oficina.
+IV. Si el interesado no designa perito se tendrá por renunciado del derecho de que habla la fracción II y se estará al avalúo que practique el perito designado por la oficina.
 
 ###### Artículo 153.
 
@@ -2129,11 +2129,11 @@ Los acreedores que aparezcan en el certificado de gravámenes correspondientes a
 
 Los acreedores a que alude el párrafo anterior, tendrán derecho:
 
-\- Para intervenir en el acto del remate; pudiendo hacer a la autoridad fiscal las observaciones que estime pertinentes para garantizar sus derechos, las cuales serán resultas por dicha autoridad en el acto de la diligencia.
+a). - Para intervenir en el acto del remate; pudiendo hacer a la autoridad fiscal las observaciones que estime pertinentes para garantizar sus derechos, las cuales serán resultas por dicha autoridad en el acto de la diligencia.
 
-\- Para nombrar a su costa un perito que con los nombrados por la ejecutante y el ejecutado, practique el avalúo de los bienes embargados. Los acreedores no tendrán este derecho si ya se hubiere practicado el avalúo por los peritos de las partes, ni cuando la valorización se haga por otros medios.
+b). - Para nombrar a su costa un perito que con los nombrados por la ejecutante y el ejecutado, practique el avalúo de los bienes embargados. Los acreedores no tendrán este derecho si ya se hubiere practicado el avalúo por los peritos de las partes, ni cuando la valorización se haga por otros medios.
 
-\- Para impugnar mediante el recurso de revisión establecido en esta Ley, la resolución que apruebe el remate.
+c). - Para impugnar mediante el recurso de revisión establecido en esta Ley, la resolución que apruebe el remate.
 
 ###### Artículo 155.
 
@@ -2143,9 +2143,9 @@ Mientras no se finque el remate, el deudor puede hacer el pago de las cantidades
 
 Es postura legal:
 
-Si se trata de bienes raíces o derechos reales, la que cubra las dos terceras partes del precio.
+I. Si se trata de bienes raíces o derechos reales, la que cubra las dos terceras partes del precio.
 
-Si de muebles, la que cubra la mitad.
+II. Si de muebles, la que cubra la mitad.
 
 ###### Artículo 157.
 
@@ -2173,13 +2173,13 @@ Cuando el postor en cuyo favor se hubiere fincado un remate, no cumpla con las o
 
 Las posturas deberán contener los siguientes datos:
 
-nombre, edad, nacionalidad, capacidad legal, estado civil, profesión y domicilio del postor. Si fuere una sociedad, los datos esenciales de sus (sic) escritura social.
+I. nombre, edad, nacionalidad, capacidad legal, estado civil, profesión y domicilio del postor. Si fuere una sociedad, los datos esenciales de sus (sic) escritura social.
 
-La cantidad que se ofrezca como postura la cual no deberá ser menor que la legal.
+II. La cantidad que se ofrezca como postura la cual no deberá ser menor que la legal.
 
-Lo que se ofrezca de contado y los términos en que pretenda pagarse la diferencia.
+III. Lo que se ofrezca de contado y los términos en que pretenda pagarse la diferencia.
 
-Los intereses que deba causar esa diferencia, que no podrán ser menores del 9% anual.
+IV. Los intereses que deba causar esa diferencia, que no podrán ser menores del 9% anual.
 
 ###### Artículo 161.
 
@@ -2229,11 +2229,11 @@ El remate efectuado con infracción de este precepto, será nulo y los infractor
 
 Con el producto del remate se pagará el interés fiscal consistente:
 
-En los gastos de ejecución.
+I. En los gastos de ejecución.
 
-En los impuestos, derechos, productos y aprovechamientos objeto de la ejecución administrativa.
+II. En los impuestos, derechos, productos y aprovechamientos objeto de la ejecución administrativa.
 
-En las demás prestaciones fiscales causadas durante el procedimiento administrativo.
+III. En las demás prestaciones fiscales causadas durante el procedimiento administrativo.
 
 ###### Artículo 168.
 
@@ -2261,27 +2261,27 @@ El excedente de las cantidades en que se hayan rematado, adjudicado en remate o 
 
 Por gastos de ejecución se entenderá aquellos que, fuera de las asignaciones presupuestales por sueldos o gastos generalees (sic) de las dependencias del Ayuntamiento, eroguen las oficinas exactoras durante el procedimiento administrativo de ejecución en cada caso concreto a saber:
 
-Honorarios de los ejecutores, depositarios y peritos.
+I. Honorarios de los ejecutores, depositarios y peritos.
 
-Impresión y publicación de convocatorias.
+II. Impresión y publicación de convocatorias.
 
-Transporte del personal ejecutor y de bienes muebles embargados, o guarda y custodia de éstos.
+III. Transporte del personal ejecutor y de bienes muebles embargados, o guarda y custodia de éstos.
 
-Inscripción en el Registro Público del embargo de bienes raíces o negociaciones y certificados de gravámenes de los bienes secuestrados.
+IV. Inscripción en el Registro Público del embargo de bienes raíces o negociaciones y certificados de gravámenes de los bienes secuestrados.
 
-Cualquier otra erogación que, con el carácter de extraordinaria; sea necesaria para el éxito del procedimiento aludido.
+V. Cualquier otra erogación que, con el carácter de extraordinaria; sea necesaria para el éxito del procedimiento aludido.
 
 ###### Artículo 173.
 
 Para designar ejecutores depositarios y peritos valuadores, las oficinas receptoras preferirán a los expertos que desempeñan algún puesto público dependiente del Ayuntamento (sic), y su remuneración se hará sujetándose a las siguientes bases:
 
-A los ejecutores se les pagarán los honorarios que procedan, a la vez que el sueldo oficial que les corresponda si fueren funcionarios empleados.
+I. A los ejecutores se les pagarán los honorarios que procedan, a la vez que el sueldo oficial que les corresponda si fueren funcionarios empleados.
 
-A los depositatrios (sic) se les pagará el sueldo oficial, así como los honorarios, cuando desempeñen el cargo de depositarios sin menoscabo de sus labores burócratas, a juicio del jefe de la dependencia en donde preste sus servicios. De lo contrario habrán de optar por la depositaría o el cargo público, pero tendrán derecho a obtener licencia en éste mientras dure aquella.
+II. A los depositatrios (sic) se les pagará el sueldo oficial, así como los honorarios, cuando desempeñen el cargo de depositarios sin menoscabo de sus labores burócratas, a juicio del jefe de la dependencia en donde preste sus servicios. De lo contrario habrán de optar por la depositaría o el cargo público, pero tendrán derecho a obtener licencia en éste mientras dure aquella.
 
-Los peritos valuadores, ya sean designados por parte del Ayuntamiento como terceros en discordia o en rebeldía de los interesados, serán retribuídos con las asignaciones del Presupuesto de Egresos en vigor.
+III. Los peritos valuadores, ya sean designados por parte del Ayuntamiento como terceros en discordia o en rebeldía de los interesados, serán retribuídos con las asignaciones del Presupuesto de Egresos en vigor.
 
-Los ejecutores y los depositarios caucioarán (sic) su manejo a satisfacción de las autoridades fiscales.
+IV. Los ejecutores y los depositarios caucioarán (sic) su manejo a satisfacción de las autoridades fiscales.
 
 ###### Artículo 174.
 
@@ -2293,19 +2293,19 @@ Tanto en la Tesorería General como en las oficinas ejecutoras, se utilizará el
 
 Los honorarios de los ejecutores, personal administrativo, depositarios y peritos, serán los siguientes:
 
-Para los Ejecutores:
+I. Para los Ejecutores:
 
-\- Los que hagan la notificación del adeudo y el requerimiento de pago tendrán derecho al cuatro por ciento sobre el monto del mismo adeudo, si actuare en lugar de residencia de la oficina exactora o si lo hiciere fuera de ese lugar el ocho por ciento.
+a). - Los que hagan la notificación del adeudo y el requerimiento de pago tendrán derecho al cuatro por ciento sobre el monto del mismo adeudo, si actuare en lugar de residencia de la oficina exactora o si lo hiciere fuera de ese lugar el ocho por ciento.
 
-\- Si un ejecutor notificara un adeudo y otro ejecutor hiciera el requerimiento de pago, se dividirán los honorarios que procedan conforme al inciso anterior.
+b). - Si un ejecutor notificara un adeudo y otro ejecutor hiciera el requerimiento de pago, se dividirán los honorarios que procedan conforme al inciso anterior.
 
-\- El ejecutor que practique la diligencia de embargo tendrán (sic) derecho, independientemente de los honorarios que devengue por otros conceptos, al cuatro por ciento sobre el valor de los bienes secuestrados que sirvieron de base a la adjudicación en remate, a la venta de remate, o de no efectuarse una ni otra, sobre el monto de crédito fiscal a esa fecha.
+c). - El ejecutor que practique la diligencia de embargo tendrán (sic) derecho, independientemente de los honorarios que devengue por otros conceptos, al cuatro por ciento sobre el valor de los bienes secuestrados que sirvieron de base a la adjudicación en remate, a la venta de remate, o de no efectuarse una ni otra, sobre el monto de crédito fiscal a esa fecha.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2018*
 
-\- En ningún expediente administrativo de ejecución los gastos serán menores del equivalente a 0.25 veces del valor diario de la Unidad de Medida y Actualización vigente, ni excederán del equivalente a 20 veces del valor diario de la Unidad de Medida y Actualización vigente, los honorarios del ejecutor o ejecutores que intervengan, cualquiera que sea el número, la naturaleza y la importancia de las diligencias que practiquen. Las oficinas exactoras bajo la revisión de la Tesorería Municipal, determinarán la proporción que corresponda a cada Ejecutor, siempre que en un mismo expediente hubieren actuado varios;
+d). - En ningún expediente administrativo de ejecución los gastos serán menores del equivalente a 0.25 veces del valor diario de la Unidad de Medida y Actualización vigente, ni excederán del equivalente a 20 veces del valor diario de la Unidad de Medida y Actualización vigente, los honorarios del ejecutor o ejecutores que intervengan, cualquiera que sea el número, la naturaleza y la importancia de las diligencias que practiquen. Las oficinas exactoras bajo la revisión de la Tesorería Municipal, determinarán la proporción que corresponda a cada Ejecutor, siempre que en un mismo expediente hubieren actuado varios;
 
-Para el Personal Administrativo:
+II. Para el Personal Administrativo:
 
 En las diligencias que se lleven a cabo, el personal administrativo de la Tesorería Municipal tendrá derecho al 1% (que se cobrará adicional si las actuaciones son en el lugar de resistencia de la oficina y si lo hiciere fuera de ese lugar el 2%). El Tesorero Municipal a solicitud del Recaudador y del Jefe de Ejecución indicará cuales son las personas que han intervenido durante la formulación de la documentación respectiva, procediéndose mensualmente a distribuir el importe con base al sueldo presupuestal que devenguen.
 
@@ -2393,13 +2393,13 @@ La prescripción es personal para los sujetos del crédito fiscal.
 
 La prescripción se consumará en cinco años, de acuerdo con las reglas siguientes:
 
-Si existe la obligación de presentar declaraciones de calificables, a partir del día siguiente al del vecimiento (sic) del plazo en que aquellas debieron ser presentadas, de acuerdo con la Ley.
+I. Si existe la obligación de presentar declaraciones de calificables, a partir del día siguiente al del vecimiento (sic) del plazo en que aquellas debieron ser presentadas, de acuerdo con la Ley.
 
-Si existe la obligación de presentar declaraciones calificables, a partir del día siguiente al de la fecha en que haya quedado firmada la calificación hecha por la autoridad fiscal, ya sea porque el interesado se conforme con ella o porque la resolución administrativa o judicial que sobre el particular se dicte, quede firme. La prescripción de la facultad para calificar se iniciará a partir del día posterior al en que la declaración se haya presentado a la autoridad competente.
+II. Si existe la obligación de presentar declaraciones calificables, a partir del día siguiente al de la fecha en que haya quedado firmada la calificación hecha por la autoridad fiscal, ya sea porque el interesado se conforme con ella o porque la resolución administrativa o judicial que sobre el particular se dicte, quede firme. La prescripción de la facultad para calificar se iniciará a partir del día posterior al en que la declaración se haya presentado a la autoridad competente.
 
-Si se trata de casos en que no exista la obligación de presentar declaraciones, pero si avisos, manifestaciones u otros datos semejantes a partir del día siguiente al de la fecha en que debieron presentarse.
+III. Si se trata de casos en que no exista la obligación de presentar declaraciones, pero si avisos, manifestaciones u otros datos semejantes a partir del día siguiente al de la fecha en que debieron presentarse.
 
-En los casos en que no concurra ningunan (sic) de las circunstancias anteriores, a partir del día siguiente a aquel en que se pudo ejercitar la facultad de las autoridades fiscales, o en que debió hacerse el pago.
+IV. En los casos en que no concurra ningunan (sic) de las circunstancias anteriores, a partir del día siguiente a aquel en que se pudo ejercitar la facultad de las autoridades fiscales, o en que debió hacerse el pago.
 
 ###### Artículo 191.
 
@@ -2409,13 +2409,13 @@ La acción administrativa para el castigo de infracciones a las leyes fiscales d
 
 Las sanciones administrativas que se impongan con base en esta Ley, prescribirán en cinco años, que se contarán:
 
-Si fueren modificadas por la autoridad fiscal al presunto infractor.
+I. Si fueren modificadas por la autoridad fiscal al presunto infractor.
 
-\- A partir del día siguiente a aquel en que concluya el plazo para recurrir el acuerdo que impuso dicha sanción cuando no se haga uso de este recurso. Para los efectos de este inciso no se tomará en cuenta el plazo que durare en suspenso el cobro, motivado por suspensiones del procedimiento para resolver inconformidades o solicitudes de condonación.
+a). - A partir del día siguiente a aquel en que concluya el plazo para recurrir el acuerdo que impuso dicha sanción cuando no se haga uso de este recurso. Para los efectos de este inciso no se tomará en cuenta el plazo que durare en suspenso el cobro, motivado por suspensiones del procedimiento para resolver inconformidades o solicitudes de condonación.
 
-\- A partir del día siguiente a aquel en que haya causado estado la resolución respectiva, cuando el acuerdo administrativo fuere recurrido.
+b). - A partir del día siguiente a aquel en que haya causado estado la resolución respectiva, cuando el acuerdo administrativo fuere recurrido.
 
-Si no fuere notificado el infractor o presunto infractor, a partir del día siguiente a aquel en que se dictaron por la autoridad competente.
+II. Si no fuere notificado el infractor o presunto infractor, a partir del día siguiente a aquel en que se dictaron por la autoridad competente.
 
 ###### Artículo 193.
 
@@ -2429,17 +2429,17 @@ La acción de los particulares para reclamar del Fisco la devolución de las can
 
 El término de la prescripción establecido en los artículos anteriores, se interrumpirá:
 
-Por cualquier acto de la autoridad que tienda a la determinación o cobro del crédito fiscal, siempre que se notifique al deudor.
+I. Por cualquier acto de la autoridad que tienda a la determinación o cobro del crédito fiscal, siempre que se notifique al deudor.
 
-Por cualquier acto o gestión del deudor en el que expresa o tácitamente reconozca la existencia de la prestación fiscal de que se trata. De esos actos, gestiones o notificaciones, deberá existir una constancia escrita.
+II. Por cualquier acto o gestión del deudor en el que expresa o tácitamente reconozca la existencia de la prestación fiscal de que se trata. De esos actos, gestiones o notificaciones, deberá existir una constancia escrita.
 
 ###### Artículo 196.
 
 La prescripción de la acción administrativa para el castigo de infracciones o leyes fiscales, se interrumpe:
 
-Por cualquier actuación de la autoridad que tienda a precisar el hecho o hechos consecutivos de la infracción, siempre que haga del conocimiento de los interesados.
+I. Por cualquier actuación de la autoridad que tienda a precisar el hecho o hechos consecutivos de la infracción, siempre que haga del conocimiento de los interesados.
 
-Por cualquier gestión o acto del infractor en el que expresa o tácitamente reconozca los hechos constitutivos de la infracción.
+II. Por cualquier gestión o acto del infractor en el que expresa o tácitamente reconozca los hechos constitutivos de la infracción.
 
 ###### Artículo 197.
 
@@ -2457,11 +2457,11 @@ El término de la prescripción de los créditos se suspenderá durante las pró
 
 Procederá la cancelación de los créditos fiscales:
 
-Cuando los sujetos del crédito sean insolventes; y para el efecto deberán constar en el expediente respectivo los informes de dos ejecutores que manifestarán la ausencia del deudor de este lugar, la inexistencia y desaparición del negocio, acompañadas éstas de los informes del Registro Público de la Propiedad, así como de la Tesorería General del Estado, en el sentido de que el causante no tiene bienes o negocio registrado en el Municipio o en el Estado y después de un año en el cual deberá resolverse sobre la cancelación después de repetir los informes en ese lapso.
+I. Cuando los sujetos del crédito sean insolventes; y para el efecto deberán constar en el expediente respectivo los informes de dos ejecutores que manifestarán la ausencia del deudor de este lugar, la inexistencia y desaparición del negocio, acompañadas éstas de los informes del Registro Público de la Propiedad, así como de la Tesorería General del Estado, en el sentido de que el causante no tiene bienes o negocio registrado en el Municipio o en el Estado y después de un año en el cual deberá resolverse sobre la cancelación después de repetir los informes en ese lapso.
 
-Cuando su importe sea menor de \$50.00 y no se pague espontáneamente dentro de los sesenta días siguientes a la fecha en que las oficinas recaudadoras hayan exigido el pago. Esta regla solo se aplicará cuando se trate de una sola prestación fiscal a cargo de un solo deudor.
+II. Cuando su importe sea menor de \$50.00 y no se pague espontáneamente dentro de los sesenta días siguientes a la fecha en que las oficinas recaudadoras hayan exigido el pago. Esta regla solo se aplicará cuando se trate de una sola prestación fiscal a cargo de un solo deudor.
 
-La regla prevista en la Fracción anterior, se aplicará cuando se trate de una solo (sic) prestación fiscal a cargo del mismo deudor, pero si existieren varios créditos menores de \$50.00 a cargo de un solo deudor, procederá la acumulación para efecto de cobro.
+III. La regla prevista en la Fracción anterior, se aplicará cuando se trate de una solo (sic) prestación fiscal a cargo del mismo deudor, pero si existieren varios créditos menores de \$50.00 a cargo de un solo deudor, procederá la acumulación para efecto de cobro.
 
 ###### Artículo 200.
 
@@ -2493,11 +2493,11 @@ De conformidad con lo dispuesto por la fracción I del artículo 49 de la Consti
 
 Dado en el Palacio del Poder Ejecutivo en la Ciudad de Mexicali Estado de Baja California, a los veintinueve días del mes de diciembre de mil novecientos cincuenta y tres.
 
-BRAULIO MALDONADO SANDEZ
+LIC. BRAULIO MALDONADO SANDEZ
 
 El Secretario General de Gobierno
 
-RAFAEL MORENO HENRIQUEZ
+LIC. RAFAEL MORENO HENRIQUEZ
 
 N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.
 
@@ -2561,13 +2561,13 @@ P.O. 30 DE JUNIO DE 1991.
 
 Para la aplicación de las reformas y adiciones contenidas en el presente Decreto se estará a las siguientes disposiciones transitorias:
 
-Durante los años de 1991, 1992 y 1993, se aplicarán las tasas del 8%, 6% y 4% respectivamente, en lugar de la tasa establecida en la Fracción IV del Artículo 75 Bis-B de la Ley de Hacienda Municipal del Estado de Baja California.
+I. Durante los años de 1991, 1992 y 1993, se aplicarán las tasas del 8%, 6% y 4% respectivamente, en lugar de la tasa establecida en la Fracción IV del Artículo 75 Bis-B de la Ley de Hacienda Municipal del Estado de Baja California.
 
-Durante los años de 1991, 1992 y 1993, se aplicarán las deducciones de 4, 3 y 2 veces el salario mínimo general diario elevado al año, respectivamente, en lugar de la deducción establecida en la Fracción III del Artículo 75 Bis-B de la Ley de Hacienda Municipal del Estado de Baja California.
+II. Durante los años de 1991, 1992 y 1993, se aplicarán las deducciones de 4, 3 y 2 veces el salario mínimo general diario elevado al año, respectivamente, en lugar de la deducción establecida en la Fracción III del Artículo 75 Bis-B de la Ley de Hacienda Municipal del Estado de Baja California.
 
-Si durante los años de 1991 a 1993, resultara un impuesto mayor al que se hubiera determinado conforme a las disposiciones vigentes hasta el 31 de diciembre de 1990, se aplicarán las referidas disposiciones en lugar de las tasas previstas durante el periodo 1991 a 1993.
+III. Si durante los años de 1991 a 1993, resultara un impuesto mayor al que se hubiera determinado conforme a las disposiciones vigentes hasta el 31 de diciembre de 1990, se aplicarán las referidas disposiciones en lugar de las tasas previstas durante el periodo 1991 a 1993.
 
-El presente Decreto entrará en vigor a partir del día 1o. de julio de 1991.
+IV. El presente Decreto entrará en vigor a partir del día 1o. de julio de 1991.
 
 **Artículo UNICO.**
 

@@ -33,31 +33,31 @@ Para los efectos de este Código se entenderá por:
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2024*
 
-Secretaría: Secretaría de Finanzas.
+I. Secretaría: Secretaría de Finanzas.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2024*
 
-Secretario: Al Titular de la Secretaría de Finanzas.
+II. Secretario: Al Titular de la Secretaría de Finanzas.
 
 *REFORMADA, P.O. 9 DE DICIEMBRE DE 2025*
 
-Código: Al Código Fiscal del Estado de Chiapas.
+III. Código: Al Código Fiscal del Estado de Chiapas.
 
-Recursos Públicos: Aquellos bienes en dinero, en especie, fondos, valores y créditos que tiene derecho a percibir el Estado, en sus funciones de derecho público o privado, así como aquellos que se originen de la coordinación y colaboración con los municipios y la Federación para financiar el gasto público.
+IV. Recursos Públicos: Aquellos bienes en dinero, en especie, fondos, valores y créditos que tiene derecho a percibir el Estado, en sus funciones de derecho público o privado, así como aquellos que se originen de la coordinación y colaboración con los municipios y la Federación para financiar el gasto público.
 
-Registro Estatal de Contribuyentes. Los padrones que contienen los datos de los contribuyentes, respecto de los derechos y contribuciones que enteran al Estado.
+V. Registro Estatal de Contribuyentes. Los padrones que contienen los datos de los contribuyentes, respecto de los derechos y contribuciones que enteran al Estado.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 31 DE DICIEMBRE DE 2017*
 
-Registro Estatal de Vehículos: Padrón que contiene los datos de vehículos y sus propietarios.
+VI. Registro Estatal de Vehículos: Padrón que contiene los datos de vehículos y sus propietarios.
 
 Para los efectos de esta fracción anterior se entenderá por:
 
 Vehículo nuevo:
 
-El que se enajena por primera vez al consumidor por el fabricante, ensamblador, distribuidor o comerciantes en el ramo de vehículos.
+a) El que se enajena por primera vez al consumidor por el fabricante, ensamblador, distribuidor o comerciantes en el ramo de vehículos.
 
-El importado definitivamente al país que corresponda al año modelo posterior al de aplicación de este Código, al año modelo en que se efectúe la importación, o a los nueve años modelos inmediatos anteriores al año de la importación definitiva.
+b) El importado definitivamente al país que corresponda al año modelo posterior al de aplicación de este Código, al año modelo en que se efectúe la importación, o a los nueve años modelos inmediatos anteriores al año de la importación definitiva.
 
 Valor total del vehículo: el precio de enajenación del fabricante, ensamblador, distribuidor autorizado, importador, empresas comerciales con registro ante la Secretaría de Economía como empresa para importar autos usados o comerciantes en el ramo de vehículos, según sea el caso, al consumidor, incluyendo el equipo que provenga de fábrica o el que el enajenante le adicione a solicitud del consumidor, a excepción del Impuesto al Valor Agregado, incluyendo las demás contribuciones que se deban pagar con motivo de la enajenación o importación.
 
@@ -73,21 +73,21 @@ Versión: cada una de las distintas presentaciones comerciales que tiene un mode
 
 Línea:
 
-Automóviles con motor de gasolina o gas hasta de 4 cilindros.
+a) Automóviles con motor de gasolina o gas hasta de 4 cilindros.
 
-Automóviles con motor de gasolina o gas hasta de 6 u 8 cilindros.
+b) Automóviles con motor de gasolina o gas hasta de 6 u 8 cilindros.
 
-Automóviles con motor diesel.
+c) Automóviles con motor diesel.
 
-Camiones con motor de gasolina, gas o diesel.
+d) Camiones con motor de gasolina, gas o diesel.
 
-Tractores no agrícolas tipo quinta rueda.
+e) Tractores no agrícolas tipo quinta rueda.
 
-Autobuses integrales.
+f) Autobuses integrales.
 
-Automóviles eléctricos e híbridos.
+g) Automóviles eléctricos e híbridos.
 
-Automóviles con motor de uso de biocombustibles.
+h) Automóviles con motor de uso de biocombustibles.
 
 Automóvil híbrido: aquellos automóviles eléctricos, que además cuenten con motor de combustión interna.
 
@@ -101,25 +101,25 @@ Peso bruto vehicular: es el peso del vehículo totalmente equipado incluyendo ch
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2018*
 
-Contribuyentes.- Personas físicas o morales inscritas ante la Secretaría, obligadas al pago de impuestos u otras contribuciones que la ley o las leyes le impongan.
+VII. Contribuyentes.- Personas físicas o morales inscritas ante la Secretaría, obligadas al pago de impuestos u otras contribuciones que la ley o las leyes le impongan.
 
 *REFORMADA, P.O. 9 DE DICIEMBRE DE 2025*
 
-Reglamento: Al Reglamento del Código Fiscal del Estado de Chiapas.
+VIII. Reglamento: Al Reglamento del Código Fiscal del Estado de Chiapas.
 
 ###### Artículo 3.
 
 La administración de los recursos públicos comprende:
 
-El ingreso a la hacienda pública estatal de los recursos tributarios y no tributarios, estatales, municipales o de carácter federal que correspondan conforme a las leyes o convenios celebrados con otros niveles de gobierno.
+I. El ingreso a la hacienda pública estatal de los recursos tributarios y no tributarios, estatales, municipales o de carácter federal que correspondan conforme a las leyes o convenios celebrados con otros niveles de gobierno.
 
-El manejo de los fondos de la Tesorería Única.
+II. El manejo de los fondos de la Tesorería Única.
 
-La presupuestación del gasto público.
+III. La presupuestación del gasto público.
 
-La concertación y contratación de empréstitos y créditos, y el manejo de las operaciones de deuda pública en el Estado.
+IV. La concertación y contratación de empréstitos y créditos, y el manejo de las operaciones de deuda pública en el Estado.
 
-Así como el control y la contabilidad de los recursos públicos y la formulación de la Cuenta Pública.
+V. Así como el control y la contabilidad de los recursos públicos y la formulación de la Cuenta Pública.
 
 ###### Artículo 4.
 
@@ -135,53 +135,53 @@ Los ingresos estatales, para los efectos de este Código, se dividen en ordinari
 
 Los ingresos obtenidos, además de desagregarse en tributarios y no tributarios, comprenderán los recursos de origen federal.
 
-Son ingresos tributarios:
+I. Son ingresos tributarios:
 
-Los impuestos: Son las contribuciones establecidas en el presente Código, que deben pagar las personas físicas y las morales que se encuentren en las situaciones jurídicas o de hecho previstas por el mismo y que sean distintas de las aportaciones de seguridad social, contribuciones de mejoras y derechos.
+a) Los impuestos: Son las contribuciones establecidas en el presente Código, que deben pagar las personas físicas y las morales que se encuentren en las situaciones jurídicas o de hecho previstas por el mismo y que sean distintas de las aportaciones de seguridad social, contribuciones de mejoras y derechos.
 
-Son ingresos no tributarios:
+II. Son ingresos no tributarios:
 
-Los derechos: Son las contribuciones establecidas en la Ley de Derechos del Estado de Chiapas, por el uso o aprovechamiento de los bienes del dominio público, así como por recibir servicios que presta el Estado en sus funciones de derecho público, excepto cuando se presten por Organismos Descentralizados u Órganos Desconcentrados, cuando en este último caso se trate de contraprestaciones que no se encuentren previstas en la citada Ley. También son derechos las contribuciones a cargo de los organismos públicos descentralizados por prestar servicios exclusivos del Estado.
+a) Los derechos: Son las contribuciones establecidas en la Ley de Derechos del Estado de Chiapas, por el uso o aprovechamiento de los bienes del dominio público, así como por recibir servicios que presta el Estado en sus funciones de derecho público, excepto cuando se presten por Organismos Descentralizados u Órganos Desconcentrados, cuando en este último caso se trate de contraprestaciones que no se encuentren previstas en la citada Ley. También son derechos las contribuciones a cargo de los organismos públicos descentralizados por prestar servicios exclusivos del Estado.
 
-Los productos: Son contraprestaciones por los servicios que presta el Estado en sus funciones de derecho privado, así como por el uso, aprovechamiento o enajenación de bienes del dominio privado.
+b) Los productos: Son contraprestaciones por los servicios que presta el Estado en sus funciones de derecho privado, así como por el uso, aprovechamiento o enajenación de bienes del dominio privado.
 
-Los aprovechamientos: Son los ingresos que percibe el Estado, por funciones de derecho público distintos de las contribuciones, de los ingresos derivados de financiamientos y de los que obtengan los organismos descentralizados y las empresas de participación estatal.
+c) Los aprovechamientos: Son los ingresos que percibe el Estado, por funciones de derecho público distintos de las contribuciones, de los ingresos derivados de financiamientos y de los que obtengan los organismos descentralizados y las empresas de participación estatal.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
-Contribuciones de Mejoras: Son las establecidas en el Código, a cargo de las personas físicas y morales que se beneficien de manera directa por obras públicas.
+d) Contribuciones de Mejoras: Son las establecidas en el Código, a cargo de las personas físicas y morales que se beneficien de manera directa por obras públicas.
 
-Las contribuciones ambientales: Son aquellas prestaciones en dinero a cargo de los contribuyentes para preservar, mejorar y restituir el ambiente.
+e) Las contribuciones ambientales: Son aquellas prestaciones en dinero a cargo de los contribuyentes para preservar, mejorar y restituir el ambiente.
 
-Otras contribuciones: Son las que se requieren para que el Estado, coadyuve a la atención de siniestros y servicios médicos a través de instituciones altruistas.
+f) Otras contribuciones: Son las que se requieren para que el Estado, coadyuve a la atención de siniestros y servicios médicos a través de instituciones altruistas.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2020*
 
-Ingresos por Venta de Bienes, Prestación de Servicios y Otros Ingresos: Son los ingresos propios obtenidos por las Instituciones Públicas de Seguridad Social, las Empresas Productivas del Estado, las Entidades de la administración pública paraestatal y paramunicipal, los poderes legislativo y judicial, y los órganos autónomos federales y estatales, por sus actividades de producción, comercialización o prestación de servicios; así como otros ingresos por sus actividades diversas no inherentes a su operación, que generen recursos.
+g) Ingresos por Venta de Bienes, Prestación de Servicios y Otros Ingresos: Son los ingresos propios obtenidos por las Instituciones Públicas de Seguridad Social, las Empresas Productivas del Estado, las Entidades de la administración pública paraestatal y paramunicipal, los poderes legislativo y judicial, y los órganos autónomos federales y estatales, por sus actividades de producción, comercialización o prestación de servicios; así como otros ingresos por sus actividades diversas no inherentes a su operación, que generen recursos.
 
 Siempre que en este Código se haga referencia únicamente a contribuciones, no se entenderán incluidos los accesorios.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 31 DE DICIEMBRE DE 2020*
 
-De origen federal:
+III. De origen federal:
 
-Las Participaciones a Estados y Municipios: Son aquellos recursos que corresponden a la hacienda pública estatal y en su caso a las municipales, provenientes de los ingresos federales, en virtud de la suscripción del Convenio de Adhesión al Sistema Nacional de Coordinación Fiscal y sus anexos, conforme a la Ley de Coordinación Fiscal y las demás leyes respectivas.
+a) Las Participaciones a Estados y Municipios: Son aquellos recursos que corresponden a la hacienda pública estatal y en su caso a las municipales, provenientes de los ingresos federales, en virtud de la suscripción del Convenio de Adhesión al Sistema Nacional de Coordinación Fiscal y sus anexos, conforme a la Ley de Coordinación Fiscal y las demás leyes respectivas.
 
-Las Aportaciones Federales para Entidades Federativas y Municipios: Son los ingresos que corresponden al Estado, derivados del proceso de descentralización de funciones, responsabilidades y programas federales a las entidades federativas, de acuerdo a las disposiciones establecidas en la Ley de Coordinación Fiscal, asignadas por la Federación, para fines específicos, comprendidos en el Ramo 33 del Presupuesto de Egresos de la Federación, así como otros que provengan de sus organismos descentralizados.
+b) Las Aportaciones Federales para Entidades Federativas y Municipios: Son los ingresos que corresponden al Estado, derivados del proceso de descentralización de funciones, responsabilidades y programas federales a las entidades federativas, de acuerdo a las disposiciones establecidas en la Ley de Coordinación Fiscal, asignadas por la Federación, para fines específicos, comprendidos en el Ramo 33 del Presupuesto de Egresos de la Federación, así como otros que provengan de sus organismos descentralizados.
 
-Los Convenios o Programas entre el Gobierno Federal y el Estado: Son los recursos destinados a la ejecución de programas federales a través de las entidades federativas mediante la reasignación de responsabilidades y recursos presupuestarios, en términos de los convenios que celebre el Gobierno Federal con estas.
+c) Los Convenios o Programas entre el Gobierno Federal y el Estado: Son los recursos destinados a la ejecución de programas federales a través de las entidades federativas mediante la reasignación de responsabilidades y recursos presupuestarios, en términos de los convenios que celebre el Gobierno Federal con estas.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
-Incentivos Derivados de la Colaboración Fiscal: Son los ingresos que reciben las Entidades Federativas y Municipios derivados del ejercicio de facultades delegadas por la Federación mediante la celebración de convenios de colaboración administrativa en materia fiscal, que comprenden las funciones de recaudación, fiscalización y administración de ingresos federales y por las que a cambio reciben incentivos económicos que implican la retribución de su colaboración.
+d) Incentivos Derivados de la Colaboración Fiscal: Son los ingresos que reciben las Entidades Federativas y Municipios derivados del ejercicio de facultades delegadas por la Federación mediante la celebración de convenios de colaboración administrativa en materia fiscal, que comprenden las funciones de recaudación, fiscalización y administración de ingresos federales y por las que a cambio reciben incentivos económicos que implican la retribución de su colaboración.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2018*
 
-Fondos Distintos de Aportaciones: Son los ingresos que reciben las Entidades Federativas y Municipios derivados de fondos distintos de aportaciones y previstos en disposiciones específicas, tales como: Fondo para Entidades Federativas y Municipios Productores de Hidrocarburos, y Fondo para el Desarrollo Regional Sustentable de Estados y Municipios Mineros (Fondo Minero), entre otros.
+e) Fondos Distintos de Aportaciones: Son los ingresos que reciben las Entidades Federativas y Municipios derivados de fondos distintos de aportaciones y previstos en disposiciones específicas, tales como: Fondo para Entidades Federativas y Municipios Productores de Hidrocarburos, y Fondo para el Desarrollo Regional Sustentable de Estados y Municipios Mineros (Fondo Minero), entre otros.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2018*
 
-Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones: Son los recursos que reciben en forma directa o indirecta los entes públicos como parte de su política económica y social, de acuerdo a las estrategias y prioridades de desarrollo para el sostenimiento y desempeño de sus actividades.
+f) Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones: Son los recursos que reciben en forma directa o indirecta los entes públicos como parte de su política económica y social, de acuerdo a las estrategias y prioridades de desarrollo para el sostenimiento y desempeño de sus actividades.
 
 *REFORMADO [N. DE E. REPUBLICADO], P.O. 31 DE DICIEMBRE DE 2018*
 
@@ -225,33 +225,33 @@ Son créditos fiscales los que tiene derecho a percibir el Estado o los organism
 
 Son autoridades hacendarias del Estado:
 
-El Gobernador del Estado.
+I. El Gobernador del Estado.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2024*
 
-Secretario de Finanzas.
+II. Secretario de Finanzas.
 
-El Subsecretario de Ingresos.
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2017*
-
-El Subsecretario de Egresos.
-
-El Procurador Fiscal.
+III. El Subsecretario de Ingresos.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2017*
 
-El Tesorero Único.
+IV. El Subsecretario de Egresos.
 
-El Director de Cobranza.
+V. El Procurador Fiscal.
 
-El Director de Ingresos.
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2017*
 
-El Director de Auditoría Fiscal.
+VI. El Tesorero Único.
+
+VII. El Director de Cobranza.
+
+VIII. El Director de Ingresos.
+
+IX. El Director de Auditoría Fiscal.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2024*
 
-Los Delegados de Finanzas
+X. Los Delegados de Finanzas
 
 ###### Artículo 14.
 
@@ -289,25 +289,25 @@ La ignorancia de las Leyes, reglamentos y demás disposiciones hacendarias, que 
 
 Para efectos fiscales se considerará como domicilio de los contribuyentes, tanto de personas físicas como morales, de los responsables solidarios y de los terceros:
 
-Tratándose de personas físicas.
+I. Tratándose de personas físicas.
 
-Cuando realizan actividades empresariales, el local donde se encuentre el principal asiento de sus negocios.
+a) Cuando realizan actividades empresariales, el local donde se encuentre el principal asiento de sus negocios.
 
-Cuando no realicen las actividades señaladas en el inciso anterior, el local que utilicen para el desempeño de sus actividades.
+b) Cuando no realicen las actividades señaladas en el inciso anterior, el local que utilicen para el desempeño de sus actividades.
 
-Únicamente en los casos en los que la persona física que realice alguna de las actividades señaladas en los incisos anteriores no cuente con un local, se realizará la notificación en su casa habitación.
+c) Únicamente en los casos en los que la persona física que realice alguna de las actividades señaladas en los incisos anteriores no cuente con un local, se realizará la notificación en su casa habitación.
 
 Para estos efectos, las autoridades hacendarias harán del conocimiento del contribuyente en su casa habitación, que cuenta con un plazo de cinco días para acreditar que (sic) su domicilio para los efectos de los supuestos previstos en los incisos a) o b) de esta fracción.
 
-En el caso de personas morales:
+II. En el caso de personas morales:
 
-Cuando sean residentes en el país, el local en donde se encuentre la administración principal del negocio.
+a) Cuando sean residentes en el país, el local en donde se encuentre la administración principal del negocio.
 
-Si se trata de establecimientos de personas morales residentes en el extranjero, el lugar en que se encuentre dicho establecimiento; en el caso de contar con varios establecimientos, el local en donde se encuentre la administración principal del negocio en el país, o en su defecto el que para los efectos designen.
+b) Si se trata de establecimientos de personas morales residentes en el extranjero, el lugar en que se encuentre dicho establecimiento; en el caso de contar con varios establecimientos, el local en donde se encuentre la administración principal del negocio en el país, o en su defecto el que para los efectos designen.
 
-A falta de domicilio en los términos antes indicados, el lugar en que se hubiere realizado el hecho generador de la obligación fiscal, o el lugar en que se encuentre.
+III. A falta de domicilio en los términos antes indicados, el lugar en que se hubiere realizado el hecho generador de la obligación fiscal, o el lugar en que se encuentre.
 
-Cuando sean usuarios de los servicios que presten las entidades financieras y las sociedades cooperativas de ahorro y préstamo, y no hayan manifestado alguno de los domicilios citados en los incisos anteriores o no se encuentren localizados en los mismos, el domicilio de las entidades y sociedades anteriormente citadas, será el lugar donde se localice al contribuyente.
+IV. Cuando sean usuarios de los servicios que presten las entidades financieras y las sociedades cooperativas de ahorro y préstamo, y no hayan manifestado alguno de los domicilios citados en los incisos anteriores o no se encuentren localizados en los mismos, el domicilio de las entidades y sociedades anteriormente citadas, será el lugar donde se localice al contribuyente.
 
 Cuando los contribuyentes no hayan designado un domicilio fiscal estando obligados a ello, o hubiera designado como domicilio fiscal un lugar distinto al que les corresponda de acuerdo con lo dispuesto en este mismo precepto o cuando hayan manifestado un domicilio ficticio, las autoridades hacendarias podrán practicar diligencias en cualquier lugar en el que realicen sus actividades o en el lugar que conforme a este artículo se considere su domicilio, indistintamente.
 
@@ -371,9 +371,9 @@ El plazo para que se configure la prescripción, en ningún caso, incluso cuando
 
 La Secretaría podrá cancelar créditos fiscales a cargo de contribuyentes, por incosteabilidad en el cobro o por insolvencia del deudor o de los responsables solidarios, mediante acuerdo del Secretario o del Subsecretario de Ingresos, de conformidad con lo que establezca el reglamento de este Código.
 
-Se consideran créditos de cobro incosteable, aquéllos cuyo importe sea inferior o equivalente a \$1,500.00 pesos; o bien aquéllos cuyo importe sea inferior o equivalente a \$109,000.00 pesos y cuyo costo de recuperación rebase el 75% del importe del crédito.
+I. Se consideran créditos de cobro incosteable, aquéllos cuyo importe sea inferior o equivalente a \$1,500.00 pesos; o bien aquéllos cuyo importe sea inferior o equivalente a \$109,000.00 pesos y cuyo costo de recuperación rebase el 75% del importe del crédito.
 
-Se consideran insolventes los deudores o los responsables solidarios, cuando no tengan bienes embargables para cubrir el crédito, cuando estén como no localizados y no tengan bienes embargables o cuando hubieran fallecido sin dejar bienes que pueda ser objeto del Procedimiento Administrativo de Ejecución.
+II. Se consideran insolventes los deudores o los responsables solidarios, cuando no tengan bienes embargables para cubrir el crédito, cuando estén como no localizados y no tengan bienes embargables o cuando hubieran fallecido sin dejar bienes que pueda ser objeto del Procedimiento Administrativo de Ejecución.
 
 Cuando el deudor tenga dos o más créditos a su cargo, todos ellos se sumarán para determinar si se cumplen los requisitos señalados.
 
@@ -389,17 +389,17 @@ Tratándose de contribuyentes no localizados, las reglas antes señaladas establ
 
 Los contribuyentes podrán garantizar el interés fiscal, cuando se actualice alguno de los supuestos previstos en el artículo 29 de este Código, en alguna de las formas siguientes:
 
-Depósito en dinero, carta de crédito u otras formas de garantía financiera equivalentes que establezca la Secretaría.
+I. Depósito en dinero, carta de crédito u otras formas de garantía financiera equivalentes que establezca la Secretaría.
 
-Prenda o hipoteca.
+II. Prenda o hipoteca.
 
-Fianza otorgada por institución autorizada, la que no gozará de los beneficios de orden y excusión.
+III. Fianza otorgada por institución autorizada, la que no gozará de los beneficios de orden y excusión.
 
 Para los efectos fiscales, en el caso de que la póliza de fianza se exhiba en documento digital, deberá contener la firma electrónica avanzada o el sello digital de la afianzadora.
 
-Obligación solidaria asumida por un tercero que compruebe su idoneidad y solvencia.
+IV. Obligación solidaria asumida por un tercero que compruebe su idoneidad y solvencia.
 
-Embargo en la vía administrativa.
+V. Embargo en la vía administrativa.
 
 En todas las disposiciones la garantía deberá comprender, además de las contribuciones adeudadas actualizadas, los accesorios causados, así como los que se causen en los doce meses siguientes a su otorgamiento. Al terminar este período y en tanto no se cubra el crédito, deberá actualizarse su importe cada año y ampliarse la garantía para que cubra el crédito actualizado y el importe de los recargos, incluso los correspondientes a los doce meses siguientes.
 
@@ -427,11 +427,11 @@ Las garantías constituidas para asegurar el interés fiscal a que se refieren l
 
 Tratándose de fianzas a favor de la Secretaría, otorgadas para garantizar obligaciones fiscales a cargo de terceros, al hacerse exigibles, se aplicará el siguiente procedimiento administrativo:
 
-La autoridad hacendaria, requerirá de pago a la afianzadora, acompañando copia de los documentos que justifiquen el crédito garantizado y su exigibilidad. Para ello la afianzadora designará dentro de la Jurisdicción de la Sala Regional del Tribunal Federal de Justicia Fiscal y Administrativa competente en el Estado de Chiapas, un apoderado para recibir requerimientos de pago y el domicilio para dicho efecto, debiendo informar de los cambios que se produzcan dentro de los quince días naturales de anticipación a la fecha en que se pretenda surtan sus efectos. La citada información se incorporará en la póliza de fianza respectiva y los cambios se proporcionarán a la autoridad hacendaria.
+I. La autoridad hacendaria, requerirá de pago a la afianzadora, acompañando copia de los documentos que justifiquen el crédito garantizado y su exigibilidad. Para ello la afianzadora designará dentro de la Jurisdicción de la Sala Regional del Tribunal Federal de Justicia Fiscal y Administrativa competente en el Estado de Chiapas, un apoderado para recibir requerimientos de pago y el domicilio para dicho efecto, debiendo informar de los cambios que se produzcan dentro de los quince días naturales de anticipación a la fecha en que se pretenda surtan sus efectos. La citada información se incorporará en la póliza de fianza respectiva y los cambios se proporcionarán a la autoridad hacendaria.
 
-Si no se paga dentro de los quince días siguientes a la fecha en que surta efectos la notificación del requerimiento, la autoridad hacendaria solicitará a la Comisión Nacional de Seguros y Fianzas se rematen en bolsa, valores propiedad de la institución, bastantes para cubrir el importe de lo reclamado; o en su caso podrá ordenar a la institución de crédito o casa de bolsa que mantenga en depósito los títulos o valores en los que la afianzadora tenga invertida sus reservas técnicas, que proceda a su venta a precio de mercado, hasta por el monto necesario para cubrir el principal y accesorios, montos que se entregarán en pago a la autoridad hacendaria. La venta podrá realizarse en o fuera de bolsa, de acuerdo con la naturaleza de los títulos o valores.
+II. Si no se paga dentro de los quince días siguientes a la fecha en que surta efectos la notificación del requerimiento, la autoridad hacendaria solicitará a la Comisión Nacional de Seguros y Fianzas se rematen en bolsa, valores propiedad de la institución, bastantes para cubrir el importe de lo reclamado; o en su caso podrá ordenar a la institución de crédito o casa de bolsa que mantenga en depósito los títulos o valores en los que la afianzadora tenga invertida sus reservas técnicas, que proceda a su venta a precio de mercado, hasta por el monto necesario para cubrir el principal y accesorios, montos que se entregarán en pago a la autoridad hacendaria. La venta podrá realizarse en o fuera de bolsa, de acuerdo con la naturaleza de los títulos o valores.
 
-La autoridad hacendaria, en su caso, informará a la afianzadora sobre la orden dirigida a las instituciones de crédito o las casas de bolsa, la cuál podrá oponerse a la venta únicamente exhibiendo el comprobante de pago del importe establecido en la póliza.
+III. La autoridad hacendaria, en su caso, informará a la afianzadora sobre la orden dirigida a las instituciones de crédito o las casas de bolsa, la cuál podrá oponerse a la venta únicamente exhibiendo el comprobante de pago del importe establecido en la póliza.
 
 Para los efectos del párrafo anterior, si la afianzadora exhibe el comprobante de pago del importe establecido en la póliza más accesorios, dentro del plazo establecido en la fracción II de éste artículo, la autoridad hacendaria suspenderá el procedimiento de remate y/o venta de los títulos o valores.
 
@@ -443,13 +443,13 @@ Asimismo, la afianzadora estará obligada a pagar un interés moratorio, sobre l
 
 Procede garantizar el interés fiscal, cuando:
 
-Se solicite la suspensión del Procedimiento Administrativo de Ejecución, inclusive si dicha suspensión se solicita ante el Tribunal Superior de Justicia del Estado en los términos de éste Código;
+I. Se solicite la suspensión del Procedimiento Administrativo de Ejecución, inclusive si dicha suspensión se solicita ante el Tribunal Superior de Justicia del Estado en los términos de éste Código;
 
-Se solicite prórroga para el pago de los créditos fiscales o para que los mismos sean cubiertos en parcialidades, si dichas facilidades se conceden individualmente.
+II. Se solicite prórroga para el pago de los créditos fiscales o para que los mismos sean cubiertos en parcialidades, si dichas facilidades se conceden individualmente.
 
-Se solicite la aplicación del producto en los términos del artículo 125 de este Código.
+III. Se solicite la aplicación del producto en los términos del artículo 125 de este Código.
 
-En los demás casos que señale este ordenamiento y las leyes fiscales.
+IV. En los demás casos que señale este ordenamiento y las leyes fiscales.
 
 No se otorgará garantía respecto de gastos de ejecución, salvo que el interés fiscal esté constituido únicamente por éstos.
 
@@ -485,37 +485,37 @@ En caso de negativa o violación a la suspensión del Procedimiento Administrati
 
 Son obligaciones de los contribuyentes:
 
-Inscribirse en el Registro Estatal de contribuyentes ante la Secretaría a través de las Áreas de recaudación de ingresos que correspondan a su domicilio fiscal, en un plazo que no exceda de un mes de la fecha de iniciación de operaciones, observándose lo establecido en el reglamento de este Código;
+I. Inscribirse en el Registro Estatal de contribuyentes ante la Secretaría a través de las Áreas de recaudación de ingresos que correspondan a su domicilio fiscal, en un plazo que no exceda de un mes de la fecha de iniciación de operaciones, observándose lo establecido en el reglamento de este Código;
 
 *REFORMADA, P.O. 14 DE DICIEMBRE DE 2022*
 
-Presentar las declaraciones definitivas y anuales y pagar las contribuciones fiscales a las que están obligados en los términos que determinen las disposiciones hacendarías.
+II. Presentar las declaraciones definitivas y anuales y pagar las contribuciones fiscales a las que están obligados en los términos que determinen las disposiciones hacendarías.
 
-Llevar la contabilidad en los términos de la legislación federal y conservar en su domicilio a disposición de las autoridades hacendarias toda documentación relacionada con el cumplimiento de las disposiciones hacendarias; los contribuyentes cuyo domicilio fiscal este fuera del territorio del Estado de Chiapas, pero tengan un establecimiento, sucursal o local que utilicen para el desempeño de sus actividades deberán tener datos e información de su contabilidad relacionados con el cumplimiento de obligaciones de contribuciones locales, sin que por ello se considere que se lleva la contabilidad fuera del domicilio fiscal;
+III. Llevar la contabilidad en los términos de la legislación federal y conservar en su domicilio a disposición de las autoridades hacendarias toda documentación relacionada con el cumplimiento de las disposiciones hacendarias; los contribuyentes cuyo domicilio fiscal este fuera del territorio del Estado de Chiapas, pero tengan un establecimiento, sucursal o local que utilicen para el desempeño de sus actividades deberán tener datos e información de su contabilidad relacionados con el cumplimiento de obligaciones de contribuciones locales, sin que por ello se considere que se lleva la contabilidad fuera del domicilio fiscal;
 
-Conservar durante cinco años en su domicilio fiscal la documentación, los demás elementos contables y probatorios que se relacionen con el cumplimiento de las disposiciones hacendarías a las que estén obligados;
+IV. Conservar durante cinco años en su domicilio fiscal la documentación, los demás elementos contables y probatorios que se relacionen con el cumplimiento de las disposiciones hacendarías a las que estén obligados;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 31 DE DICIEMBRE DE 2024*
 
-Presentar aviso de: Cambio de denominación o razón social, cambio de domicilio fiscal, aumento o disminución de obligaciones, suspensión o reanudación de actividades, liquidación, baja, asimismo presentarán avisos de apertura o cierre de establecimientos, sucursales, locales, puestos fijos o semifijos, lugares en donde se almacenen mercancías y, en general, cualquier local o establecimiento que se utilice para el desempeño de actividades, y corrección o cambio de nombre, en un plazo de un mes a partir de la fecha en que se den los supuestos de referencia.
+V. Presentar aviso de: Cambio de denominación o razón social, cambio de domicilio fiscal, aumento o disminución de obligaciones, suspensión o reanudación de actividades, liquidación, baja, asimismo presentarán avisos de apertura o cierre de establecimientos, sucursales, locales, puestos fijos o semifijos, lugares en donde se almacenen mercancías y, en general, cualquier local o establecimiento que se utilice para el desempeño de actividades, y corrección o cambio de nombre, en un plazo de un mes a partir de la fecha en que se den los supuestos de referencia.
 
 Los contribuyentes que, encontrándose sujetos a facultades de comprobación y no se les haya notificado la resolución determinativa del crédito fiscal a que se refiere el artículo 85, de este Código, tengan que efectuar cambio de domicilio fiscal, deberán presentar el aviso correspondiente ante la Secretaría, a través de las áreas de recaudación de ingresos de su domicilio, en los términos de esta fracción, así como a la autoridad que le esté ejerciendo facultades de comprobación, con cinco días de anticipación a dicho cambio.
 
-Los contribuyentes que tengan obligaciones de presentar declaraciones de conformidad con este Código, continuarán haciéndolo en tanto no presenten los avisos a los que se refiere la fracción V de este artículo;
+VI. Los contribuyentes que tengan obligaciones de presentar declaraciones de conformidad con este Código, continuarán haciéndolo en tanto no presenten los avisos a los que se refiere la fracción V de este artículo;
 
 *REFORMADA, P.O. 14 DE DICIEMBRE DE 2022*
 
-Tratándose de las declaraciones definitivas, los contribuyentes deberán presentar dichas declaraciones aun cuando no haya cantidad a pagar o saldo a favor.
+VII. Tratándose de las declaraciones definitivas, los contribuyentes deberán presentar dichas declaraciones aun cuando no haya cantidad a pagar o saldo a favor.
 
-Los contribuyentes con domicilio en la Entidad que detenten la propiedad, posesión o el uso de vehículos, deben solicitar su inscripción dentro del Registro Estatal de Vehículos ante la Secretaría, a través de las áreas de recaudación de ingresos dentro del plazo estipulado en el artículo 36 fracciones I y III de este Código. Cuando por cualquier motivo un contribuyente deje de estar dentro de los supuestos a los que se refieren las fracciones indicadas en la presente fracción, deberán inscribirse dentro de los 15 días siguientes a aquél en que tenga lugar el hecho de que se trate.
+VIII. Los contribuyentes con domicilio en la Entidad que detenten la propiedad, posesión o el uso de vehículos, deben solicitar su inscripción dentro del Registro Estatal de Vehículos ante la Secretaría, a través de las áreas de recaudación de ingresos dentro del plazo estipulado en el artículo 36 fracciones I y III de este Código. Cuando por cualquier motivo un contribuyente deje de estar dentro de los supuestos a los que se refieren las fracciones indicadas en la presente fracción, deberán inscribirse dentro de los 15 días siguientes a aquél en que tenga lugar el hecho de que se trate.
 
 *DEROGADO SEGUNDO PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2017*
 
-Obtener el certificado de firma electrónica avanzada ante la Secretaría o autoridad certificadora competente, de conformidad con las reglas generales que para tal efecto se emitan;
+IX. Obtener el certificado de firma electrónica avanzada ante la Secretaría o autoridad certificadora competente, de conformidad con las reglas generales que para tal efecto se emitan;
 
-Contar con el certificado de firma electrónica avanzada vigente;
+X. Contar con el certificado de firma electrónica avanzada vigente;
 
-Las demás que dispongan los ordenamientos hacendarios.
+XI. Las demás que dispongan los ordenamientos hacendarios.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2017*
 
@@ -539,11 +539,11 @@ En el caso de los contribuyentes y retenedores que su principal asiento de negoc
 
 Los hechos afirmados en los dictámenes sobre contribuciones estatales formulados por contadores públicos autorizados sobre los estados financieros de los contribuyentes y su relación con el cumplimiento de las disposiciones hacendarías previstas por este Código, así como en las aclaraciones que dichos contadores formulen respecto de sus dictámenes, se presumirán ciertos, salvo prueba en contrario, siempre que se reúnan los siguientes requisitos:
 
-Que el contador público esté registrado ante la Secretaría para estos efectos, en los términos de este Código, este registro lo podrán obtener únicamente las personas de nacionalidad mexicana que tengan título de contador público registrado ante la Secretaría de Educación Pública y que sean miembros de un colegio de contadores reconocido por estas dependencias, cuando menos en los tres años previos a la presentación de la solicitud de registro correspondiente.
+I. Que el contador público esté registrado ante la Secretaría para estos efectos, en los términos de este Código, este registro lo podrán obtener únicamente las personas de nacionalidad mexicana que tengan título de contador público registrado ante la Secretaría de Educación Pública y que sean miembros de un colegio de contadores reconocido por estas dependencias, cuando menos en los tres años previos a la presentación de la solicitud de registro correspondiente.
 
-Que el dictamen se formule de acuerdo con las disposiciones de este Código y las normas de auditoría que regulan la capacidad, independencia e imparcialidad profesionales del contador público, el trabajo que desempeña y la información que rinda como resultado del mismo.
+II. Que el dictamen se formule de acuerdo con las disposiciones de este Código y las normas de auditoría que regulan la capacidad, independencia e imparcialidad profesionales del contador público, el trabajo que desempeña y la información que rinda como resultado del mismo.
 
-Que el contador público emita, conjuntamente con su dictamen, un informe sobre la revisión de la situación fiscal del contribuyente, en el que consigne, bajo protesta de decir verdad, los datos que señale el reglamento de este Código.
+III. Que el contador público emita, conjuntamente con su dictamen, un informe sobre la revisión de la situación fiscal del contribuyente, en el que consigne, bajo protesta de decir verdad, los datos que señale el reglamento de este Código.
 
 Las opiniones o interpretaciones contenidas en los dictámenes, no obligan a las autoridades hacendarías. La revisión de los dictámenes y demás documentos relativos a los mismos se podrá efectuar en forma previa o simultánea al ejercicio de las otras facultades de verificación fiscal y comprobación respecto de los contribuyentes o responsables solidarios.
 
@@ -553,21 +553,21 @@ Cuando el contador público no dé cumplimiento a las disposiciones referidas en
 
 Cuando las autoridades hacendarias en el ejercicio de sus facultades de comprobación revisen el dictamen y demás información a que se refiere este artículo y el Reglamento de este Código, estarán a lo siguiente:
 
-Primeramente se requerirá al contador público que haya formulado el dictamen lo siguiente:
+I. Primeramente se requerirá al contador público que haya formulado el dictamen lo siguiente:
 
-Cualquier información que conforme a este Código y a su Reglamento debiera estar incluida en la documentación correspondiente dictaminada para efectos fiscales.
+a) Cualquier información que conforme a este Código y a su Reglamento debiera estar incluida en la documentación correspondiente dictaminada para efectos fiscales.
 
-La exhibición de los papeles de trabajo elaborados con motivo de la auditoría practicada, los cuales, en todo caso, se entiende que son propiedad del contador público.
+b) La exhibición de los papeles de trabajo elaborados con motivo de la auditoría practicada, los cuales, en todo caso, se entiende que son propiedad del contador público.
 
-La información que se considere pertinente para cerciorarse del cumplimiento de las obligaciones fiscales del contribuyente.
+c) La información que se considere pertinente para cerciorarse del cumplimiento de las obligaciones fiscales del contribuyente.
 
 La revisión a que se refiere esta fracción se llevará a cabo con el Contador Público que haya formulado el dictamen. Esta revisión no deberá exceder de un plazo de doce meses contados a partir de que se notifique al Contador Público la solicitud de información.
 
 Cuando la autoridad, dentro del plazo mencionado, no requiera directamente al contribuyente la información a que se refiere el inciso c) de esta fracción o no ejerza directamente con el contribuyente las facultades a que se refiere la fracción II, del presente artículo, no podrá volver a revisar el mismo dictamen, salvo cuando se revisen hechos diferentes de los ya revisados.
 
-Habiéndose requerido al contador público que haya formulado el dictamen, la información y los documentos a que se refiere la fracción anterior, después de haberlos recibido o si éstos no fueran suficientes a juicio de las autoridades hacendarias para conocer la situación fiscal del contribuyente, o si éstos no se presentan dentro de los plazos que establece el artículo 65, de este Código, o dicha información y documentos son incompletos, las citadas autoridades podrán, a su juicio, ejercer directamente con el contribuyente sus facultades de comprobación.
+II. Habiéndose requerido al contador público que haya formulado el dictamen, la información y los documentos a que se refiere la fracción anterior, después de haberlos recibido o si éstos no fueran suficientes a juicio de las autoridades hacendarias para conocer la situación fiscal del contribuyente, o si éstos no se presentan dentro de los plazos que establece el artículo 65, de este Código, o dicha información y documentos son incompletos, las citadas autoridades podrán, a su juicio, ejercer directamente con el contribuyente sus facultades de comprobación.
 
-Las autoridades hacendarias podrán, en cualquier tiempo, solicitar a los terceros relacionados con el contribuyente o responsables solidarios, la información y documentación para verificar si son ciertos los datos consignados en el dictamen y en los demás documentos, en cuyo caso, la solicitud respectiva se hará por escrito, notificando copia de la misma al contribuyente.
+III. Las autoridades hacendarias podrán, en cualquier tiempo, solicitar a los terceros relacionados con el contribuyente o responsables solidarios, la información y documentación para verificar si son ciertos los datos consignados en el dictamen y en los demás documentos, en cuyo caso, la solicitud respectiva se hará por escrito, notificando copia de la misma al contribuyente.
 
 La visita domiciliaria o el requerimiento de información que se realice a un contribuyente que se dictamine en los términos de este Código, cuyo único propósito sea el obtener información relacionada con un tercero, no se considerará revisión de dictamen.
 
@@ -577,57 +577,57 @@ Las facultades de comprobación a que se refiere este artículo, se podrán ejer
 
 Para el ejercicio de las facultades de comprobación de las autoridades hacendarías, no se deberá observar el orden establecido en este artículo, cuando:
 
-En el dictamen exista abstención de opinión, opinión negativa o salvedades que tengan implicaciones fiscales.
+a) En el dictamen exista abstención de opinión, opinión negativa o salvedades que tengan implicaciones fiscales.
 
-En el caso de que se determinen diferencias de impuestos a pagar y éstos no se enteren mediante declaración complementaria ante las oficinas autorizadas dentro de los diez días posteriores a la presentación del dictamen.
+b) En el caso de que se determinen diferencias de impuestos a pagar y éstos no se enteren mediante declaración complementaria ante las oficinas autorizadas dentro de los diez días posteriores a la presentación del dictamen.
 
-El dictamen no surta efectos fiscales.
+c) El dictamen no surta efectos fiscales.
 
-El contador público que formule el dictamen no esté autorizado o su registro esté suspendido o cancelado.
+d) El contador público que formule el dictamen no esté autorizado o su registro esté suspendido o cancelado.
 
-El contador público que formule el dictamen desocupe el local donde tenga su domicilio fiscal, sin presentar el aviso de cambio de domicilio en los términos del Reglamento de este Código.
+e) El contador público que formule el dictamen desocupe el local donde tenga su domicilio fiscal, sin presentar el aviso de cambio de domicilio en los términos del Reglamento de este Código.
 
 ###### Artículo 35.
 
 Son responsables solidarios con los contribuyentes:
 
-Los retenedores y las personas a quienes las leyes impongan la obligación de recaudar contribuciones a cargo de los contribuyentes, hasta por el monto de dichas contribuciones.
+I. Los retenedores y las personas a quienes las leyes impongan la obligación de recaudar contribuciones a cargo de los contribuyentes, hasta por el monto de dichas contribuciones.
 
-Las personas que estén obligadas a efectuar pagos bimestrales por cuenta del contribuyente, hasta por el monto de estos pagos.
+II. Las personas que estén obligadas a efectuar pagos bimestrales por cuenta del contribuyente, hasta por el monto de estos pagos.
 
-Los liquidadores y síndicos por las contribuciones que debieron pagar a cargo de la sociedad en liquidación o quiebra, así como de aquellas que se causaron durante su gestión.
+III. Los liquidadores y síndicos por las contribuciones que debieron pagar a cargo de la sociedad en liquidación o quiebra, así como de aquellas que se causaron durante su gestión.
 
-No será aplicable lo dispuesto en la fracción anterior, cuando la sociedad en liquidación garantice el interés fiscal por las contribuciones mencionadas en los términos de este Código.
+IV. No será aplicable lo dispuesto en la fracción anterior, cuando la sociedad en liquidación garantice el interés fiscal por las contribuciones mencionadas en los términos de este Código.
 
-Los funcionarios y servidores públicos o empleados de Gobierno del Estado que expidan autorizaciones, permisos y licencias, autoricen, registren o certifiquen instrumentos o que presten un servicio por el que se cause un derecho referido a hechos que dieran como resultado la causación de una contribución sin verificar que ésta haya sido cubierta, y/o no den aviso a la Secretaría; así como aquellos que sin tener estas atribuciones las realicen u omitan efectuar el cobro de una contribución.
+V. Los funcionarios y servidores públicos o empleados de Gobierno del Estado que expidan autorizaciones, permisos y licencias, autoricen, registren o certifiquen instrumentos o que presten un servicio por el que se cause un derecho referido a hechos que dieran como resultado la causación de una contribución sin verificar que ésta haya sido cubierta, y/o no den aviso a la Secretaría; así como aquellos que sin tener estas atribuciones las realicen u omitan efectuar el cobro de una contribución.
 
-La persona o personas cualesquiera que sea el nombre con que se les designe, que tengan conferida la dirección general, la gerencia general, o la administración única de las personas morales, serán responsables solidarios por las contribuciones causadas o no retenidas por dichas personas morales durante su gestión, así como por las que debieron pagarse o enterarse durante la misma, en la parte del interés fiscal que no alcance a ser garantizada con los bienes de la persona moral que dirigen, cuando dicha persona moral incurra en cualquiera de los siguientes supuestos:
+VI. La persona o personas cualesquiera que sea el nombre con que se les designe, que tengan conferida la dirección general, la gerencia general, o la administración única de las personas morales, serán responsables solidarios por las contribuciones causadas o no retenidas por dichas personas morales durante su gestión, así como por las que debieron pagarse o enterarse durante la misma, en la parte del interés fiscal que no alcance a ser garantizada con los bienes de la persona moral que dirigen, cuando dicha persona moral incurra en cualquiera de los siguientes supuestos:
 
-No solicite su inscripción en el Registro Federal de Contribuyentes.
+a) No solicite su inscripción en el Registro Federal de Contribuyentes.
 
-Cambie su domicilio sin presentar el aviso correspondiente en los términos de este Código, siempre que dicho cambio se efectúe después de que se le hubiera notificado el inicio del ejercicio de las facultades de comprobación previstas en este Código y antes de que se haya notificado la resolución que se dicte con motivo de dicho ejercicio, o cuando el cambio se realice después de que se hubiera notificado un crédito fiscal y antes de que éste se haya cubierto o hubiera quedado sin efectos.
+b) Cambie su domicilio sin presentar el aviso correspondiente en los términos de este Código, siempre que dicho cambio se efectúe después de que se le hubiera notificado el inicio del ejercicio de las facultades de comprobación previstas en este Código y antes de que se haya notificado la resolución que se dicte con motivo de dicho ejercicio, o cuando el cambio se realice después de que se hubiera notificado un crédito fiscal y antes de que éste se haya cubierto o hubiera quedado sin efectos.
 
-No lleve contabilidad, la lleve doblemente, la oculte o la destruya.
+c) No lleve contabilidad, la lleve doblemente, la oculte o la destruya.
 
-Desocupe el local donde tenga su domicilio fiscal, sin presentar el aviso de cambio de domicilio en los términos del Reglamento de este Código.
+d) Desocupe el local donde tenga su domicilio fiscal, sin presentar el aviso de cambio de domicilio en los términos del Reglamento de este Código.
 
-Los adquirentes de negociaciones, respecto de las contribuciones que se hubieran causado en relación con las actividades realizadas en la negociación, cuando pertenecía a otra persona, sin que la responsabilidad exceda del valor de la misma.
+VII. Los adquirentes de negociaciones, respecto de las contribuciones que se hubieran causado en relación con las actividades realizadas en la negociación, cuando pertenecía a otra persona, sin que la responsabilidad exceda del valor de la misma.
 
-Los representantes, sea cual fuere el nombre con que se les designe, de personas no residentes en el Estado, con cuya intervención éstas efectúen actividades por las que deban pagarse contribuciones, hasta por el monto de dichas contribuciones.
+VIII. Los representantes, sea cual fuere el nombre con que se les designe, de personas no residentes en el Estado, con cuya intervención éstas efectúen actividades por las que deban pagarse contribuciones, hasta por el monto de dichas contribuciones.
 
-Quienes ejerzan la patria potestad o la tutela, por las contribuciones a cargo de su representado.
+IX. Quienes ejerzan la patria potestad o la tutela, por las contribuciones a cargo de su representado.
 
-Los legatarios o los donatarios a título particular respecto de las obligaciones fiscales que se hubieran causado en relación con los bienes legados o donados, hasta por el monto de éstos.
+X. Los legatarios o los donatarios a título particular respecto de las obligaciones fiscales que se hubieran causado en relación con los bienes legados o donados, hasta por el monto de éstos.
 
-Quienes manifiesten su voluntad de asumir responsabilidad solidaria.
+XI. Quienes manifiesten su voluntad de asumir responsabilidad solidaria.
 
-Los terceros que para garantizar el interés fiscal constituyan depósito, prenda o hipoteca o permitan el embargo de bienes, hasta por el valor de los dados en garantía, sin que en ningún caso su responsabilidad exceda del monto del interés garantizado.
+XII. Los terceros que para garantizar el interés fiscal constituyan depósito, prenda o hipoteca o permitan el embargo de bienes, hasta por el valor de los dados en garantía, sin que en ningún caso su responsabilidad exceda del monto del interés garantizado.
 
-Los socios accionistas, respecto de las contribuciones que se hubieran causado en relación con las actividades realizadas por la sociedad, cuando tenía tal calidad, en la parte del interés fiscal que no alcance a ser garantizada con los bienes de la misma, siempre que dicha sociedad incurra en cualquiera de los supuestos a que se refieren los incisos a), b) y c) de la fracción VI de este artículo, sin que su responsabilidad exceda de la participación que tenían en el capital social de la sociedad durante el período o a la fecha de que se trate.
+XIII. Los socios accionistas, respecto de las contribuciones que se hubieran causado en relación con las actividades realizadas por la sociedad, cuando tenía tal calidad, en la parte del interés fiscal que no alcance a ser garantizada con los bienes de la misma, siempre que dicha sociedad incurra en cualquiera de los supuestos a que se refieren los incisos a), b) y c) de la fracción VI de este artículo, sin que su responsabilidad exceda de la participación que tenían en el capital social de la sociedad durante el período o a la fecha de que se trate.
 
-Los presidentes de patronatos, comités o coordinadores de eventos de juegos permitidos, rifas, concursos o loterías; así como aquellos que verifiquen el pago a los empleados de los mismos por gastos propios del evento.
+XIV. Los presidentes de patronatos, comités o coordinadores de eventos de juegos permitidos, rifas, concursos o loterías; así como aquellos que verifiquen el pago a los empleados de los mismos por gastos propios del evento.
 
-Las personas físicas o morales que contraten la prestación de servicios de personal a través de terceros.
+XV. Las personas físicas o morales que contraten la prestación de servicios de personal a través de terceros.
 
 ###### Artículo 36.
 
@@ -641,7 +641,7 @@ Los contribuyentes, para darse de alta o baja dentro del Registro Estatal de Veh
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2018*
 
-En el cambio de propietario de vehículos, deberá tramitarse la baja de placas y emplacamiento o alta del nuevo registro, dentro de los 15 días hábiles siguientes de haber realizado la operación.
+I. En el cambio de propietario de vehículos, deberá tramitarse la baja de placas y emplacamiento o alta del nuevo registro, dentro de los 15 días hábiles siguientes de haber realizado la operación.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2021*
 
@@ -649,23 +649,23 @@ En los casos que el trámite de baja de las placas de circulación otorgadas en 
 
 *REFORMADA, P.O. 20 DE JUNIO DE 2018*
 
-Los propietarios de vehículos están obligados a presentar la baja correspondiente dentro del término de 60 sesenta días contados a partir del día siguiente de la determinación por autoridad competente en los siguientes casos:
+II. Los propietarios de vehículos están obligados a presentar la baja correspondiente dentro del término de 60 sesenta días contados a partir del día siguiente de la determinación por autoridad competente en los siguientes casos:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2019*
 
-Que como resultado de algún accidente sea declarada la pérdida total del vehículo por la Fiscalía General del Estado de Chiapas; por las autoridades homólogas en otras Entidades o por la Fiscalía General de la República.
+a) Que como resultado de algún accidente sea declarada la pérdida total del vehículo por la Fiscalía General del Estado de Chiapas; por las autoridades homólogas en otras Entidades o por la Fiscalía General de la República.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2019*
 
-Que acredite el robo del vehículo, mediante acta administrativa o documento análogo instrumentado ante la Fiscalía General del Estado de Chiapas; por las autoridades homólogas en otras entidades o por la Fiscalía General de la República.
+b) Que acredite el robo del vehículo, mediante acta administrativa o documento análogo instrumentado ante la Fiscalía General del Estado de Chiapas; por las autoridades homólogas en otras entidades o por la Fiscalía General de la República.
 
-Que acredite el robo y/o extravío de las placas de circulación mediante acta administrativa o documento análogo instrumentado por el Ministerio Público competente de la Fiscalía General del Estado de Chiapas o por las autoridades homólogas en otras entidades federativas.
+c) Que acredite el robo y/o extravío de las placas de circulación mediante acta administrativa o documento análogo instrumentado por el Ministerio Público competente de la Fiscalía General del Estado de Chiapas o por las autoridades homólogas en otras entidades federativas.
 
-Los contribuyentes que adquieran vehículos nuevos o importados, deben inscribirlos en el Registro Estatal de Vehículos dentro del término de quince días hábiles posteriores de haber realizado la compra o importación del vehículo que se trate, de conformidad al artículo 31, fracción VIII, de este Código.
+III. Los contribuyentes que adquieran vehículos nuevos o importados, deben inscribirlos en el Registro Estatal de Vehículos dentro del término de quince días hábiles posteriores de haber realizado la compra o importación del vehículo que se trate, de conformidad al artículo 31, fracción VIII, de este Código.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2016*
 
-Los contribuyentes deberán refrendar su tarjeta de circulación, dentro de los tres primeros meses de cada ejercicio fiscal correspondiente, para lo cual deberán realizar el pago de derechos respectivo de conformidad con lo dispuesto en la Ley de Derechos del Estado de Chiapas.
+IV. Los contribuyentes deberán refrendar su tarjeta de circulación, dentro de los tres primeros meses de cada ejercicio fiscal correspondiente, para lo cual deberán realizar el pago de derechos respectivo de conformidad con lo dispuesto en la Ley de Derechos del Estado de Chiapas.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2017*
 
@@ -695,13 +695,13 @@ Las contribuciones se pagan en la fecha o dentro del plazo señalado en las disp
 
 *REFORMADA, P.O. 12 DE OCTUBRE DE 2022*
 
-Cuando corresponda a las autoridades hacendarias formular la liquidación, dentro de los treinta días hábiles siguientes a la fecha en que haya surtido efecto la notificación de la misma.
+I. Cuando corresponda a las autoridades hacendarias formular la liquidación, dentro de los treinta días hábiles siguientes a la fecha en que haya surtido efecto la notificación de la misma.
 
-Cuando corresponda a los contribuyentes o a los responsables solidarios determinar en cantidad líquida el crédito dentro de los quince días siguientes al nacimiento de la obligación fiscal;
+II. Cuando corresponda a los contribuyentes o a los responsables solidarios determinar en cantidad líquida el crédito dentro de los quince días siguientes al nacimiento de la obligación fiscal;
 
-Cuando las obligaciones derivadas de contratos o concesiones no señalen la fecha de pago, éste deberá hacerse dentro de los quince días siguientes a la fecha de su celebración u otorgamiento;
+III. Cuando las obligaciones derivadas de contratos o concesiones no señalen la fecha de pago, éste deberá hacerse dentro de los quince días siguientes a la fecha de su celebración u otorgamiento;
 
-Cuando se autorice mediante convenio, en el término que éste señale.
+IV. Cuando se autorice mediante convenio, en el término que éste señale.
 
 La falta de pago de un crédito fiscal en la fecha o plazo a que se refiere este artículo, determinará la exigibilidad del mismo, independientemente de los accesorios que se generen por el incumplimiento de las obligaciones fiscales.
 
@@ -729,19 +729,19 @@ Cuando la situación económica de los contribuyentes sea insuficiente para cubr
 
 Las autoridades hacendarias, a petición de los contribuyentes, podrán autorizar el pago a plazos, ya sea en parcialidades o diferido, de las contribuciones omitidas y determinadas y de sus accesorios, las que se deriven de las sanciones determinadas por facultades de comprobación y fiscalización y sus accesorios, así como los créditos fiscales y sus accesorios derivados de las determinaciones que realicen los órganos estatales de fiscalización para el resarcimiento de daños al erario estatal y multas, así como las que emitan las autoridades administrativas y judiciales, sin que dicho plazo exceda de doce meses para pago diferido y de veinticuatro meses para pago en parcialidades, siempre y cuando los contribuyentes:
 
-Presenten el formato que establezca para tales efectos la Secretaría.
+I. Presenten el formato que establezca para tales efectos la Secretaría.
 
 La modalidad del pago a plazos elegida por el contribuyente en el formato de la solicitud de autorización de pago a plazos, podrá modificarse para el crédito de que se trate por una sola ocasión, siempre y cuando el plazo en su conjunto no exceda del plazo máximo establecido en el presente artículo.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
 
-Paguen el 20% del monto total del crédito fiscal al momento de la solicitud de autorización del pago a plazos. El monto total del adeudo se integrará por la suma de los siguientes conceptos:
+II. Paguen el 20% del monto total del crédito fiscal al momento de la solicitud de autorización del pago a plazos. El monto total del adeudo se integrará por la suma de los siguientes conceptos:
 
-El monto de los créditos fiscales y sus accesorios derivados de las determinaciones que realicen los órganos estatales de fiscalización para el resarcimiento de daños al erario estatal y de las contribuciones omitidas y sus accesorios, actualizado desde el mes en que se debieron pagar y hasta aquél en que se solicite la autorización.
+a) El monto de los créditos fiscales y sus accesorios derivados de las determinaciones que realicen los órganos estatales de fiscalización para el resarcimiento de daños al erario estatal y de las contribuciones omitidas y sus accesorios, actualizado desde el mes en que se debieron pagar y hasta aquél en que se solicite la autorización.
 
-Las multas que correspondan actualizadas desde el mes en que se debieron pagar y hasta aquél en que se solicite la autorización.
+b) Las multas que correspondan actualizadas desde el mes en que se debieron pagar y hasta aquél en que se solicite la autorización.
 
-Los accesorios distintos de las multas que tenga a su cargo el contribuyente a la fecha en que solicite la autorización.
+c) Los accesorios distintos de las multas que tenga a su cargo el contribuyente a la fecha en que solicite la autorización.
 
 La actualización que corresponda al periodo mencionado se efectuará conforme a lo previsto por el artículo 43 de este Código.
 
@@ -757,43 +757,43 @@ Una vez que surta efectos la notificación de la resolución, en caso de que se 
 
 Para los efectos de la autorización a que se refiere el artículo 41, de este Código, se estará a lo siguiente:
 
-Tratándose de la autorización del pago a plazos en parcialidades, el saldo que se utilizará para el cálculo de las parcialidades será el resultado de disminuir el pago correspondiente al 20% señalado en la fracción II, del artículo 41, de este Código, del monto total del adeudo a que hace referencia dicha fracción.
+I. Tratándose de la autorización del pago a plazos en parcialidades, el saldo que se utilizará para el cálculo de las parcialidades será el resultado de disminuir el pago correspondiente al 20% señalado en la fracción II, del artículo 41, de este Código, del monto total del adeudo a que hace referencia dicha fracción.
 
 El monto de cada una de las parcialidades deberá ser igual, y pagadas en forma mensual y sucesiva, para lo cual se tomará como base el saldo del párrafo anterior, el plazo elegido por el contribuyente en su solicitud de autorización de pago a plazos y la tasa mensual de recargos por prórroga que incluye actualización de acuerdo a la Ley de Ingresos del Estado de Chiapas, vigente en la fecha de la solicitud de autorización de pago a plazos en parcialidades.
 
 Cuando no se paguen oportunamente los montos de los pagos en parcialidades autorizados, el contribuyente estará obligado a pagar recargos por los pagos extemporáneos sobre el monto total de las parcialidades no cubiertas actualizadas, de conformidad con los artículos 43 y 44 de este Código, por el número de meses o fracción de mes desde la fecha en que se debió realizar el pago y hasta que éste se efectúe.
 
-Tratándose de la autorización del pago a plazos de forma diferida, el monto que se diferirá será el resultado de restar el pago correspondiente al 20% señalado en la fracción II, del artículo 41, de este Código, del monto total del adeudo a que hace referencia dicha fracción.
+II. Tratándose de la autorización del pago a plazos de forma diferida, el monto que se diferirá será el resultado de restar el pago correspondiente al 20% señalado en la fracción II, del artículo 41, de este Código, del monto total del adeudo a que hace referencia dicha fracción.
 
 El monto a liquidar por el contribuyente, se calculará adicionando al monto referido en el párrafo anterior, la cantidad que resulte de multiplicar la tasa de recargos por prórroga que incluye actualización de acuerdo a la Ley de Ingresos del Estado de Chiapas, vigente en la fecha de la solicitud de autorización de pago a plazos de forma diferida, por el número de meses, o fracción de mes transcurridos desde la fecha de la solicitud de pago a plazos de forma diferida y hasta la fecha señalada por el contribuyente para liquidar su adeudo y por el monto que se diferirá.
 
 El monto para liquidar el adeudo a que se hace referencia en el párrafo anterior, deberá cubrirse en una sola exhibición a más tardar en la fecha de pago especificada por el contribuyente en su solicitud de autorización de pago a plazos.
 
-Una vez recibida la solicitud de autorización de pago a plazos, ya sea en parcialidades o diferido, de los créditos fiscales y sus accesorios derivados de las determinaciones que realicen los órganos estatales de fiscalización para el resarcimiento de daños al erario estatal y de las contribuciones omitidas y de sus accesorios, la autoridad exigirá la garantía del interés fiscal en relación al 80% del monto total del adeudo al que se hace referencia en la fracción II del artículo 41, de este Código, más la cantidad que resulte de aplicar la tasa de recargos por prórroga vigente en el mes en que se suscribe dicho convenio y por el plazo solicitado de acuerdo a lo dispuesto en las fracciones I y II de este Artículo.
+III. Una vez recibida la solicitud de autorización de pago a plazos, ya sea en parcialidades o diferido, de los créditos fiscales y sus accesorios derivados de las determinaciones que realicen los órganos estatales de fiscalización para el resarcimiento de daños al erario estatal y de las contribuciones omitidas y de sus accesorios, la autoridad exigirá la garantía del interés fiscal en relación al 80% del monto total del adeudo al que se hace referencia en la fracción II del artículo 41, de este Código, más la cantidad que resulte de aplicar la tasa de recargos por prórroga vigente en el mes en que se suscribe dicho convenio y por el plazo solicitado de acuerdo a lo dispuesto en las fracciones I y II de este Artículo.
 
 La autoridad podrá dispensar la garantía del interés fiscal en los casos que señale la Secretaría mediante reglas de carácter general.
 
-Se revocará la autorización para pagar a plazos en parcialidades o en forma diferida, cuando:
+IV. Se revocará la autorización para pagar a plazos en parcialidades o en forma diferida, cuando:
 
-No se otorgue, desaparezca o resulte insuficiente la garantía del interés fiscal, en los casos que no se hubiere dispensado, sin que el contribuyente dé nueva garantía o amplíe la que resulte insuficiente.
+a) No se otorgue, desaparezca o resulte insuficiente la garantía del interés fiscal, en los casos que no se hubiere dispensado, sin que el contribuyente dé nueva garantía o amplíe la que resulte insuficiente.
 
-El contribuyente se encuentre sometido a un procedimiento de concurso mercantil o sea declarado en quiebra.
+b) El contribuyente se encuentre sometido a un procedimiento de concurso mercantil o sea declarado en quiebra.
 
-Tratándose del pago en parcialidades el contribuyente no cumpla en tiempo y monto con tres parcialidades o, en su caso, con la última.
+c) Tratándose del pago en parcialidades el contribuyente no cumpla en tiempo y monto con tres parcialidades o, en su caso, con la última.
 
-Tratándose del pago diferido, se venza el plazo para realizar el pago y éste no se efectúe.
+d) Tratándose del pago diferido, se venza el plazo para realizar el pago y éste no se efectúe.
 
 En los supuestos señalados en los incisos anteriores las autoridades hacendarías requerirán y harán exigible el saldo mediante el procedimiento administrativo de ejecución.
 
 El saldo no cubierto en el pago a plazos se actualizará y causará recargos, de conformidad con lo establecido en los artículos 43 y 44, de este Código, desde la fecha en que se haya efectuado el último pago conforme a la autorización respectiva.
 
-Los pagos efectuados durante la vigencia de la autorización se deberán aplicar al periodo más antiguo, en el siguiente orden:
+V. Los pagos efectuados durante la vigencia de la autorización se deberán aplicar al periodo más antiguo, en el siguiente orden:
 
-Recargos por prórroga.
+a) Recargos por prórroga.
 
-Recargos por mora.
+b) Recargos por mora.
 
-Accesorios en el siguiente orden:
+c) Accesorios en el siguiente orden:
 
 1\. Multas.
 
@@ -805,13 +805,13 @@ Accesorios en el siguiente orden:
 
 5\. Indemnización a que se refiere el artículo 48, de este Código.
 
-Monto de las contribuciones omitidas, a las que hace referencia la fracción I del artículo 41, de este Código.
+d) Monto de las contribuciones omitidas, a las que hace referencia la fracción I del artículo 41, de este Código.
 
-No procederá la autorización a que se refiere este artículo tratándose de:
+VI. No procederá la autorización a que se refiere este artículo tratándose de:
 
-Contribuciones que debieron pagarse en el año de calendario en curso o las que debieron pagarse en los seis meses anteriores al mes en el que se solicite la autorización.
+a) Contribuciones que debieron pagarse en el año de calendario en curso o las que debieron pagarse en los seis meses anteriores al mes en el que se solicite la autorización.
 
-Contribuciones retenidas, trasladadas o recaudadas.
+b) Contribuciones retenidas, trasladadas o recaudadas.
 
 La autoridad hacendaria podrá determinar y cobrar el saldo de las diferencias que resulten por la presentación de declaraciones, en las cuales, sin tener derecho al pago a plazos, los contribuyentes hagan uso en forma indebida de dicho pago a plazos, entendiéndose como uso indebido cuando se solicite cubrir contribuciones que debieron pagarse en el año de calendario en curso o las que debieron pagarse en los seis meses anteriores, al mes en el que se solicite la autorización, cuando se trate de contribuciones retenidas, trasladadas o recaudadas; cuando procediendo el pago a plazos, no se presente la solicitud de autorización correspondiente en los plazos establecidos en las reglas de carácter general que establezca la Secretaría, y cuando dicha solicitud no se presente con todos los requisitos a que se refiere el artículo 41, de este Código.
 
@@ -861,13 +861,13 @@ En ningún caso el fisco estatal entrará en los juicios universales. Cuando se 
 
 Las controversias que surjan entre los fiscos estatal o municipal y el federal sobre la preferencia en el cobro de los créditos a que este Código se refiere; se determinarán ante los tribunales judiciales de la Federación. En cuanto a las controversias que se susciten entre los fiscos estatal y municipal, será el Poder Judicial del Estado quien resolverá, conforme a las reglas siguientes:
 
-La preferencia corresponderá al fisco que tenga a su favor créditos por impuestos sobre la propiedad inmobiliaria, cuando se trate de la aplicación de los frutos de los mismos bienes o del producto de su venta.
+I. La preferencia corresponderá al fisco que tenga a su favor créditos por impuestos sobre la propiedad inmobiliaria, cuando se trate de la aplicación de los frutos de los mismos bienes o del producto de su venta.
 
-En los demás casos la preferencia en el pago corresponderá al primer embargante.
+II. En los demás casos la preferencia en el pago corresponderá al primer embargante.
 
-La preferencia corresponderá al titular de la primera inscripción en el Registro Público de la Propiedad y de Comercio, en caso de que el otro acreedor no ostente derechos de esta naturaleza.
+III. La preferencia corresponderá al titular de la primera inscripción en el Registro Público de la Propiedad y de Comercio, en caso de que el otro acreedor no ostente derechos de esta naturaleza.
 
-Si ambos o todos los acreedores públicos poseen derechos reales, la preferencia corresponderá al titular de la primera inscripción en el Registro Público de la Propiedad y de Comercio.
+IV. Si ambos o todos los acreedores públicos poseen derechos reales, la preferencia corresponderá al titular de la primera inscripción en el Registro Público de la Propiedad y de Comercio.
 
 ###### Artículo 48.
 
@@ -881,15 +881,15 @@ En ningún caso las autoridades hacendarías podrán liberar a los contribuyente
 
 Cuando el crédito fiscal esté constituido por diversos conceptos, los pagos que haga el deudor se aplicarán a cubrirlos en el siguiente orden:
 
-Los gastos de ejecución.
+I. Los gastos de ejecución.
 
-Las multas.
+II. Las multas.
 
-Los recargos.
+III. Los recargos.
 
-La indemnización por cheque no pagado.
+IV. La indemnización por cheque no pagado.
 
-Los impuestos, derechos, aprovechamientos, y diversos conceptos distintos de los señalados en las fracciones anteriores.
+V. Los impuestos, derechos, aprovechamientos, y diversos conceptos distintos de los señalados en las fracciones anteriores.
 
 ###### Artículo 51.
 
@@ -901,15 +901,15 @@ Las declaraciones que presenten los contribuyentes serán definitivas y sólo se
 
 No obstante lo dispuesto en el párrafo anterior, el contribuyente podrá modificar en más de tres ocasiones las declaraciones correspondientes, aún cuando se hayan iniciado las facultades de comprobación, en los siguientes casos:
 
-Cuando sólo incrementen sus ingresos o las erogaciones en efectivo o en especie, por concepto de remuneraciones al trabajo personal subordinado.
+I. Cuando sólo incrementen sus ingresos o las erogaciones en efectivo o en especie, por concepto de remuneraciones al trabajo personal subordinado.
 
 *REFORMADA, P.O. 14 DE DICIEMBRE DE 2022*
 
-Cuando sólo disminuyan sus deducciones o pérdidas o reduzcan las cantidades acreditables o compensadas o los pagos definitivos o de contribuciones a cuenta.
+II. Cuando sólo disminuyan sus deducciones o pérdidas o reduzcan las cantidades acreditables o compensadas o los pagos definitivos o de contribuciones a cuenta.
 
-Cuando el contribuyente haga dictaminar por contador público autorizado sus estados financieros, podrá corregir, en su caso, la declaración original como consecuencia de los resultados obtenidos en el dictamen respectivo.
+III. Cuando el contribuyente haga dictaminar por contador público autorizado sus estados financieros, podrá corregir, en su caso, la declaración original como consecuencia de los resultados obtenidos en el dictamen respectivo.
 
-Cuando la presentación de la declaración que modifica a la original se establezca como obligación por disposición expresa de Ley.
+IV. Cuando la presentación de la declaración que modifica a la original se establezca como obligación por disposición expresa de Ley.
 
 Lo dispuesto en este precepto no limita las facultades de comprobación de las autoridades fiscales.
 
@@ -943,11 +943,11 @@ Los requerimientos a que se refiere este artículo se formularán por la autorid
 
 Los particulares tendrán derecho a gestionar y obtener la devolución de cantidades pagadas indebidamente o en cantidad mayor de la debida, conforme a las siguientes reglas:
 
-Cuando el pago de lo indebido, total o parcialmente se hubiere efectuado en cumplimiento de resolución de autoridades que determinen la existencia de un crédito fiscal, lo fije en cantidad líquida o dé las bases para su liquidación.
+I. Cuando el pago de lo indebido, total o parcialmente se hubiere efectuado en cumplimiento de resolución de autoridades que determinen la existencia de un crédito fiscal, lo fije en cantidad líquida o dé las bases para su liquidación.
 
-Tratándose de créditos fiscales cuyo importe hubiere sido retenido a los contribuyentes, el derecho a la devolución sólo corresponderá a éstos.
+II. Tratándose de créditos fiscales cuyo importe hubiere sido retenido a los contribuyentes, el derecho a la devolución sólo corresponderá a éstos.
 
-No procederá la devolución de cantidades pagadas indebidamente cuando el crédito fiscal haya sido recaudado por terceros, o repercutido por el contribuyente que hizo el entero correspondiente.
+III. No procederá la devolución de cantidades pagadas indebidamente cuando el crédito fiscal haya sido recaudado por terceros, o repercutido por el contribuyente que hizo el entero correspondiente.
 
 La obligación de devolver prescribe en los mismos términos y condiciones que el crédito fiscal. Para estos efectos la solicitud de devolución que presenta el particular, se considerará como gestión de cobro que interrumpe la prescripción, excepto cuando el particular se desista de la solicitud.
 
@@ -989,7 +989,7 @@ Los estímulos deberán ser otorgados con criterios objetivos que permitan el be
 
 Cuando los contribuyentes, los responsables solidarios o terceros con ellos relacionados se opongan, impidan u obstaculicen físicamente el inicio o desarrollo del ejercicio de las facultades de las autoridades hacendarias, éstas podrán aplicar como medidas de apremio, las siguientes:
 
-Solicitar el auxilio de la fuerza pública estatal.
+I. Solicitar el auxilio de la fuerza pública estatal.
 
 Para los efectos de esta fracción, los cuerpos de seguridad o policiales deberán prestar el apoyo que solicite la autoridad hacendaria.
 
@@ -997,9 +997,9 @@ El apoyo a que se refiere el párrafo anterior, consistirá en efectuar las acci
 
 Las autoridades hacendarias no aplicarán la medida de apremio antes señalada, cuando los contribuyentes, responsables solidarios o terceros relacionados con ellos, no atiendan las solicitudes de información o los requerimientos de documentación que les realicen las autoridades hacendarias, o al atenderlos no proporcionen lo solicitado; cuando se nieguen a proporcionar la contabilidad con la cual acrediten el cumplimiento de las disposiciones fiscales a que estén obligados, o cuando destruyan o alteren la misma.
 
-Imponer la multa que corresponda en los términos de este Código.
+II. Imponer la multa que corresponda en los términos de este Código.
 
-Practicar el aseguramiento precautorio de los bienes o de la negociación del contribuyente o responsable solidario, respecto de los actos, solicitudes de información o requerimientos de documentación dirigidos a éstos, conforme a lo establecido en el artículo 59 de este Código.
+III. Practicar el aseguramiento precautorio de los bienes o de la negociación del contribuyente o responsable solidario, respecto de los actos, solicitudes de información o requerimientos de documentación dirigidos a éstos, conforme a lo establecido en el artículo 59 de este Código.
 
 No se aplicarán medidas de apremio cuando los contribuyentes, responsables solidarios o terceros relacionados con ellos, manifiesten por escrito a la autoridad hacendaria, que se encuentran impedidos de atender completa o parcialmente la solicitud realizada por causa de fuerza mayor o caso fortuito, y lo acrediten exhibiendo las pruebas correspondientes.
 
@@ -1007,39 +1007,39 @@ No se aplicarán medidas de apremio cuando los contribuyentes, responsables soli
 
 El aseguramiento precautorio de los bienes o de la negociación de los contribuyentes o los responsables solidarios a que se refiere la fracción III del artículo 58 de este Código, así como el levantamiento del mismo, en su caso, se realizará conforme a lo siguiente:
 
-Se practicará una vez agotadas las medidas de apremio a que se refieren las fracciones I y II del artículo 58 de este ordenamiento, salvo en los casos siguientes:
+I. Se practicará una vez agotadas las medidas de apremio a que se refieren las fracciones I y II del artículo 58 de este ordenamiento, salvo en los casos siguientes:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2021*
 
-Cuando no puedan iniciarse o desarrollarse las facultades de las autoridades hacendarias, derivado de que los contribuyentes o los responsables solidarios o terceros con ellos relacionados, no sean localizados en su domicilio fiscal; desocupen o abandonen el mismo sin presentar el aviso correspondiente; hayan desaparecido o se ignore su domicilio.
+a) Cuando no puedan iniciarse o desarrollarse las facultades de las autoridades hacendarias, derivado de que los contribuyentes o los responsables solidarios o terceros con ellos relacionados, no sean localizados en su domicilio fiscal; desocupen o abandonen el mismo sin presentar el aviso correspondiente; hayan desaparecido o se ignore su domicilio.
 
-Cuando las autoridades hacendarias practiquen visitas a contribuyentes con locales, puestos fijos o semifijos en la vía pública y éstos no puedan demostrar que se encuentran inscritos en el registro federal de contribuyentes y en el Registro Estatal de Contribuyentes o, en su caso, no exhiban los comprobantes que amparen la legal posesión o propiedad de las mercancías que enajenen en dichos lugares.
+b) Cuando las autoridades hacendarias practiquen visitas a contribuyentes con locales, puestos fijos o semifijos en la vía pública y éstos no puedan demostrar que se encuentran inscritos en el registro federal de contribuyentes y en el Registro Estatal de Contribuyentes o, en su caso, no exhiban los comprobantes que amparen la legal posesión o propiedad de las mercancías que enajenen en dichos lugares.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2021*
 
-Cuando una vez iniciadas las facultades de comprobación, exista riesgo inminente de que los contribuyentes, los responsables solidarios o terceros con ellos relacionados, oculten, enajenen o dilapiden sus bienes.
+c) Cuando una vez iniciadas las facultades de comprobación, exista riesgo inminente de que los contribuyentes, los responsables solidarios o terceros con ellos relacionados, oculten, enajenen o dilapiden sus bienes.
 
-La autoridad hacendaria practicará el aseguramiento precautorio hasta por el monto de la determinación provisional de adeudos fiscales presuntos que ella misma realice, únicamente para estos efectos. Para lo anterior, se podrá utilizar cualquiera de los procedimientos establecidos en los artículos 70, 71 y 72 de este Código.
+II. La autoridad hacendaria practicará el aseguramiento precautorio hasta por el monto de la determinación provisional de adeudos fiscales presuntos que ella misma realice, únicamente para estos efectos. Para lo anterior, se podrá utilizar cualquiera de los procedimientos establecidos en los artículos 70, 71 y 72 de este Código.
 
 La autoridad hacendaria que practique el aseguramiento precautorio levantará acta circunstanciada en la que precise las razones por las cuales realiza dicho aseguramiento, misma que se notificará al contribuyente en ese acto.
 
-El aseguramiento precautorio se sujetará al orden siguiente:
+III. El aseguramiento precautorio se sujetará al orden siguiente:
 
-Bienes inmuebles, en este caso, el contribuyente o su representante legal deberá manifestar, bajo protesta de decir verdad, si dichos bienes reportan cualquier gravamen real, aseguramiento o embargo anterior; se encuentran en copropiedad, o pertenecen a sociedad conyugal alguna. Cuando la diligencia se entienda con un tercero, se deberá requerir a éste para que, bajo protesta de decir verdad, manifieste si tiene conocimiento de que el bien que pretende asegurarse es propiedad del contribuyente y, en su caso, proporcione la documentación con la que cuente para acreditar su dicho.
+a) Bienes inmuebles, en este caso, el contribuyente o su representante legal deberá manifestar, bajo protesta de decir verdad, si dichos bienes reportan cualquier gravamen real, aseguramiento o embargo anterior; se encuentran en copropiedad, o pertenecen a sociedad conyugal alguna. Cuando la diligencia se entienda con un tercero, se deberá requerir a éste para que, bajo protesta de decir verdad, manifieste si tiene conocimiento de que el bien que pretende asegurarse es propiedad del contribuyente y, en su caso, proporcione la documentación con la que cuente para acreditar su dicho.
 
-Cuentas por cobrar, acciones, bonos, cupones vencidos, valores mobiliarios y, en general, créditos de inmediato y fácil cobro a cargo de entidades o dependencias de la Federación, estados y municipios y de instituciones o empresas de reconocida solvencia.
+b) Cuentas por cobrar, acciones, bonos, cupones vencidos, valores mobiliarios y, en general, créditos de inmediato y fácil cobro a cargo de entidades o dependencias de la Federación, estados y municipios y de instituciones o empresas de reconocida solvencia.
 
-Derechos de autor sobre obras literarias, artísticas o científicas; patentes de inversión y registros de modelos de utilidad, diseños industriales, marcas y avisos comerciales.
+c) Derechos de autor sobre obras literarias, artísticas o científicas; patentes de inversión y registros de modelos de utilidad, diseños industriales, marcas y avisos comerciales.
 
-Obras artísticas, colecciones científicas, joyas, medallas, armas, antigüedades, así como instrumentos de artes y oficios, indistintamente.
+d) Obras artísticas, colecciones científicas, joyas, medallas, armas, antigüedades, así como instrumentos de artes y oficios, indistintamente.
 
-Dinero y metales preciosos.
+e) Dinero y metales preciosos.
 
-Depósitos bancarios, componentes de ahorro o inversión asociados a seguros de vida que no formen parte de la prima que haya de erogarse para el pago de dicho seguro, o cualquier otro depósito, componente, producto o instrumento de ahorro o inversión en moneda nacional o extranjera que se realicen en cualquier tipo de cuenta o contrato que tenga a su nombre el contribuyente en alguna de las entidades financieras o sociedades cooperativas de ahorro y préstamo, salvo los depósitos que una persona tenga en su cuenta individual de ahorro para el retiro hasta por el monto de las aportaciones que se hayan realizado de manera obligatoria conforme a la ley de la materia y las aportaciones voluntarias y complementarias hasta por un monto de \$1,500.00, tal como establece la Ley de los Sistemas de Ahorro para el Retiro.
+f) Depósitos bancarios, componentes de ahorro o inversión asociados a seguros de vida que no formen parte de la prima que haya de erogarse para el pago de dicho seguro, o cualquier otro depósito, componente, producto o instrumento de ahorro o inversión en moneda nacional o extranjera que se realicen en cualquier tipo de cuenta o contrato que tenga a su nombre el contribuyente en alguna de las entidades financieras o sociedades cooperativas de ahorro y préstamo, salvo los depósitos que una persona tenga en su cuenta individual de ahorro para el retiro hasta por el monto de las aportaciones que se hayan realizado de manera obligatoria conforme a la ley de la materia y las aportaciones voluntarias y complementarias hasta por un monto de \$1,500.00, tal como establece la Ley de los Sistemas de Ahorro para el Retiro.
 
-Los bienes muebles no comprendidos en los incisos anteriores.
+g) Los bienes muebles no comprendidos en los incisos anteriores.
 
-La negociación del contribuyente.
+h) La negociación del contribuyente.
 
 Los contribuyentes, responsables solidarios o terceros relacionados con ellos, deberán acreditar la propiedad de los bienes sobre los que se practique el aseguramiento precautorio.
 
@@ -1055,23 +1055,23 @@ Tratándose de las visitas a contribuyentes con locales, puestos fijos o semifij
 
 Las autoridades hacendarías a fin de comprobar que los contribuyentes, los responsables solidarios o los terceros con ellos relacionados han cumplido con las disposiciones hacendarías, y en su caso, determinar las contribuciones omitidas o los créditos fiscales así como para comprobar la comisión de delitos fiscales y para proporcionar información a otras autoridades hacendarías estarán facultadas para:
 
-Rectificar los errores aritméticos, omisiones u otros que aparezcan en las declaraciones, solicitudes o avisos, para lo cual las autoridades hacendarías podrán requerir al contribuyente la presentación de la documentación que proceda, para la rectificación del error u omisión de que se trate.
+I. Rectificar los errores aritméticos, omisiones u otros que aparezcan en las declaraciones, solicitudes o avisos, para lo cual las autoridades hacendarías podrán requerir al contribuyente la presentación de la documentación que proceda, para la rectificación del error u omisión de que se trate.
 
-Practicar visitas en el domicilio fiscal de los contribuyentes, de los responsables solidarios o de los terceros con ellos relacionados para revisar la contabilidad y demás documentos relacionados con el cumplimiento de las obligaciones fiscales, los que podrán asegurar dejando en calidad de depositario al visitado, previo inventario que al efecto se formule.
+II. Practicar visitas en el domicilio fiscal de los contribuyentes, de los responsables solidarios o de los terceros con ellos relacionados para revisar la contabilidad y demás documentos relacionados con el cumplimiento de las obligaciones fiscales, los que podrán asegurar dejando en calidad de depositario al visitado, previo inventario que al efecto se formule.
 
-Requerir a los contribuyentes, responsables solidarios o terceros con ellos relacionados, con el fin de que exhiban en su domicilio, establecimientos o en las oficinas de las propias autoridades hacendarías o dentro del buzón tributario, a efecto de llevar a cabo su revisión, la contabilidad, así como que proporcionen los datos, otros documentos o informes que se les requieran.
+III. Requerir a los contribuyentes, responsables solidarios o terceros con ellos relacionados, con el fin de que exhiban en su domicilio, establecimientos o en las oficinas de las propias autoridades hacendarías o dentro del buzón tributario, a efecto de llevar a cabo su revisión, la contabilidad, así como que proporcionen los datos, otros documentos o informes que se les requieran.
 
-Recabar de los funcionarios, empleados públicos, fedatarios y demás fuentes oficiales, los informes y datos que procedan con motivo de sus funciones.
+IV. Recabar de los funcionarios, empleados públicos, fedatarios y demás fuentes oficiales, los informes y datos que procedan con motivo de sus funciones.
 
-Hacer las verificaciones de los lugares, bienes o mercancías en la forma que para el control de los gravámenes determine la Secretaría.
+V. Hacer las verificaciones de los lugares, bienes o mercancías en la forma que para el control de los gravámenes determine la Secretaría.
 
-Revisar los dictámenes formulados por contadores públicos sobre el cumplimiento de las obligaciones fiscales estatales de los contribuyentes, en relación con las disposiciones previstas en este Código.
+VI. Revisar los dictámenes formulados por contadores públicos sobre el cumplimiento de las obligaciones fiscales estatales de los contribuyentes, en relación con las disposiciones previstas en este Código.
 
-Ejercer sus facultades de revisión y comprobación sobre el pago de impuestos y derechos estatales, así como los impuestos federales coordinados derivados del Convenio de Colaboración Administrativa.
+VII. Ejercer sus facultades de revisión y comprobación sobre el pago de impuestos y derechos estatales, así como los impuestos federales coordinados derivados del Convenio de Colaboración Administrativa.
 
-Practicar visitas domiciliarias a los contribuyentes o retenedores a fin de verificar el cumplimiento de las obligaciones fiscales en materia de la expedición de comprobantes fiscales, por la obtención de ingresos; así como la presentación de solicitudes o avisos en materia de Registro Estatal de Contribuyentes, de conformidad con el procedimiento previsto en el artículo 84 de este Código.
+VIII. Practicar visitas domiciliarias a los contribuyentes o retenedores a fin de verificar el cumplimiento de las obligaciones fiscales en materia de la expedición de comprobantes fiscales, por la obtención de ingresos; así como la presentación de solicitudes o avisos en materia de Registro Estatal de Contribuyentes, de conformidad con el procedimiento previsto en el artículo 84 de este Código.
 
-Requerir a las personas físicas o morales que se dediquen a la venta de primera mano de vehículos que provengan de las ensambladoras; así como quienes importen vehículos nuevos para su venta en territorio nacional, información inherente a la venta de vehículos nuevos, la cual es obligatoria, debiendo atender las disposiciones que establezca la propia Secretaría.
+IX. Requerir a las personas físicas o morales que se dediquen a la venta de primera mano de vehículos que provengan de las ensambladoras; así como quienes importen vehículos nuevos para su venta en territorio nacional, información inherente a la venta de vehículos nuevos, la cual es obligatoria, debiendo atender las disposiciones que establezca la propia Secretaría.
 
 La información, podrá ser requerida también a través de las asociaciones que representen a las personas que se indican en esta fracción.
 
@@ -1085,33 +1085,33 @@ Las autoridades hacendarías podrán ejercer estas facultades conjunta, indistin
 
 Para los efectos del párrafo primero del artículo 60 de éste Código, y en términos del artículo 17-H del Código Fiscal de la Federación, los certificados que emita el Servicio de Administración Tributaria quedarán sin efectos cuando:
 
-Lo solicite el firmante.
+I. Lo solicite el firmante.
 
-Lo ordene una resolución judicial o administrativa.
+II. Lo ordene una resolución judicial o administrativa.
 
-Fallezca la persona física titular del certificado. En este caso la revocación deberá solicitarse por un tercero legalmente autorizado, quien deberá acompañar el acta de defunción correspondiente.
+III. Fallezca la persona física titular del certificado. En este caso la revocación deberá solicitarse por un tercero legalmente autorizado, quien deberá acompañar el acta de defunción correspondiente.
 
-Se disuelvan, liquiden o extingan las sociedades, asociaciones y demás personas morales. En este caso, serán los liquidadores quienes presenten la solicitud correspondiente.
+IV. Se disuelvan, liquiden o extingan las sociedades, asociaciones y demás personas morales. En este caso, serán los liquidadores quienes presenten la solicitud correspondiente.
 
-La sociedad escindente o la sociedad fusionada desaparezca con motivo de la escisión o fusión, respectivamente. En el primer caso, la cancelación la podrá solicitar cualquiera de las sociedades escindidas; en el segundo, la sociedad que subsista.
+V. La sociedad escindente o la sociedad fusionada desaparezca con motivo de la escisión o fusión, respectivamente. En el primer caso, la cancelación la podrá solicitar cualquiera de las sociedades escindidas; en el segundo, la sociedad que subsista.
 
-Transcurra el plazo de vigencia del certificado.
+VI. Transcurra el plazo de vigencia del certificado.
 
-Se pierda o inutilice por daños, el medio electrónico en el que se contengan los certificados.
+VII. Se pierda o inutilice por daños, el medio electrónico en el que se contengan los certificados.
 
-Se compruebe que al momento de su expedición, el certificado no cumplió los requisitos legales, situación que no afectará los derechos de terceros de buena fe.
+VIII. Se compruebe que al momento de su expedición, el certificado no cumplió los requisitos legales, situación que no afectará los derechos de terceros de buena fe.
 
-Cuando se ponga en riesgo la confidencialidad de los datos de creación de firma electrónica avanzada del Servicio de Administración Tributaria.
+IX. Cuando se ponga en riesgo la confidencialidad de los datos de creación de firma electrónica avanzada del Servicio de Administración Tributaria.
 
-La Autoridad Hacendaria:
+X. La Autoridad Hacendaria:
 
-Detecte que los contribuyentes, en un mismo ejercicio fiscal y estando obligados a ello, omitan la presentación de tres o más declaraciones periódicas consecutivas o seis no consecutivas, previo requerimiento de la autoridad para su cumplimiento.
+a. Detecte que los contribuyentes, en un mismo ejercicio fiscal y estando obligados a ello, omitan la presentación de tres o más declaraciones periódicas consecutivas o seis no consecutivas, previo requerimiento de la autoridad para su cumplimiento.
 
-Durante el procedimiento administrativo de ejecución no localicen al contribuyente o este desaparezca.
+b. Durante el procedimiento administrativo de ejecución no localicen al contribuyente o este desaparezca.
 
-En el ejercicio de sus facultades de comprobación, detecten que el contribuyente no puede ser localizado; este desaparezca durante el procedimiento, o bien se tenga conocimiento de que los comprobantes fiscales emitidos se utilizaron para amparar operaciones inexistentes, simuladas o ilícitas.
+c. En el ejercicio de sus facultades de comprobación, detecten que el contribuyente no puede ser localizado; este desaparezca durante el procedimiento, o bien se tenga conocimiento de que los comprobantes fiscales emitidos se utilizaron para amparar operaciones inexistentes, simuladas o ilícitas.
 
-Aun sin ejercer sus facultades de comprobación, detecten la existencia de una o más infracciones previstas en los artículos 79, 81 y 83 del Código Fiscal de la Federación, y la conducta sea realizada por el contribuyente titular del certificado.
+d. Aun sin ejercer sus facultades de comprobación, detecten la existencia de una o más infracciones previstas en los artículos 79, 81 y 83 del Código Fiscal de la Federación, y la conducta sea realizada por el contribuyente titular del certificado.
 
 El Servicio de Administración Tributaria podrá cancelar sus propios certificados de sellos o firmas digitales, cuando se den hipótesis análogas a las previstas en las fracciones VII y IX de éste artículo.
 
@@ -1147,11 +1147,11 @@ No se considerará que las autoridades hacendarías inician el ejercicio de sus 
 
 En el caso de que con motivo de sus facultades de comprobación, las autoridades hacendarías soliciten datos, informes o documentos al contribuyente, responsable solidario o tercero, se tendrán los siguientes plazos para su presentación:
 
-Los libros, registros y toda la documentación que forme parte de su contabilidad, solicitados en el curso de una visita deberán presentarse de inmediato, así como los diagramas y el diseño del sistema de registro electrónico en su caso.
+I. Los libros, registros y toda la documentación que forme parte de su contabilidad, solicitados en el curso de una visita deberán presentarse de inmediato, así como los diagramas y el diseño del sistema de registro electrónico en su caso.
 
-Seis días contados a partir del siguiente a aquél en que surta sus efectos la notificación de la solicitud respectiva, cuando los documentos sean de los que deba tener en su poder el contribuyente y se los soliciten durante el desarrollo de una visita.
+II. Seis días contados a partir del siguiente a aquél en que surta sus efectos la notificación de la solicitud respectiva, cuando los documentos sean de los que deba tener en su poder el contribuyente y se los soliciten durante el desarrollo de una visita.
 
-En los demás casos, quince días contados a partir del siguiente a aquél en que surta sus efectos la notificación de la solicitud respectiva, cuando los documentos sean de los que deba tener en su poder el contribuyente y se los soliciten durante el desarrollo de una visita. Los plazos a que se refiere esta fracción se podrán ampliar por las autoridades hacendarías por un período de diez días, cuando se trate de informes cuyo contenido sea de difícil obtención o integración.
+III. En los demás casos, quince días contados a partir del siguiente a aquél en que surta sus efectos la notificación de la solicitud respectiva, cuando los documentos sean de los que deba tener en su poder el contribuyente y se los soliciten durante el desarrollo de una visita. Los plazos a que se refiere esta fracción se podrán ampliar por las autoridades hacendarías por un período de diez días, cuando se trate de informes cuyo contenido sea de difícil obtención o integración.
 
 ###### Artículo 66.
 
@@ -1159,15 +1159,15 @@ Cuando las personas obligadas a presentar declaraciones, avisos y demás documen
 
 *REFORMADA, P.O. 14 DE DICIEMBRE DE 2022*
 
-Tratándose de la omisión en la presentación de una declaración periódica para el pago de contribuciones, ya sea definitivo o del ejercicio fiscal, podrá hacerse efectiva al contribuyente o responsable solidario que haya incurrido en la omisión, una cantidad igual a la contribución que hubiera determinado en la última o cualquiera de las seis últimas declaraciones de que se trate, o la que resulte para dichos períodos de la determinación formulada por la autoridad según corresponda, cuando haya omitido presentar oportunamente alguna declaración subsecuente para el pago de contribuciones. Esta cantidad a pagar tendrá el carácter de pago definitivo y no libera a los obligados de presentar la declaración omitida.
+I. Tratándose de la omisión en la presentación de una declaración periódica para el pago de contribuciones, ya sea definitivo o del ejercicio fiscal, podrá hacerse efectiva al contribuyente o responsable solidario que haya incurrido en la omisión, una cantidad igual a la contribución que hubiera determinado en la última o cualquiera de las seis últimas declaraciones de que se trate, o la que resulte para dichos períodos de la determinación formulada por la autoridad según corresponda, cuando haya omitido presentar oportunamente alguna declaración subsecuente para el pago de contribuciones. Esta cantidad a pagar tendrá el carácter de pago definitivo y no libera a los obligados de presentar la declaración omitida.
 
 Cuando la omisión sea de una declaración de las que se conozca de una manera fehaciente la cantidad a la que le es aplicable la tasa o cuota respectiva, la propia Secretaría podrá hacer efectiva al contribuyente, con carácter provisional, una cantidad igual a la contribución que a éste corresponda determinar, sin que el pago lo libere de presentar la declaración omitida.
 
 Si el contribuyente o responsable solidario presenta la declaración omitida antes de que se le haga efectiva la cantidad resultante conforme a lo previsto en esta fracción, queda liberado de hacer el pago determinado provisionalmente. Si la declaración se presenta después de haberse efectuado el pago provisional determinado por la autoridad, éste se disminuirá del importe que se tenga que pagar con la declaración que se presente.
 
-Embargar precautoriamente los bienes o la negociación cuando el contribuyente haya omitido presentar declaraciones en los últimos tres ejercicios o cuando no atienda tres requerimientos de la autoridad en los términos de la fracción III de este artículo por una misma omisión, salvo tratándose de declaraciones en que bastará con no atender un requerimiento. El embargo quedará sin efecto, cuando el contribuyente cumpla con el requerimiento o dos meses después de practicado, si no obstante el incumplimiento las autoridades hacendarias no inician el ejercicio de sus facultades de comprobación.
+II. Embargar precautoriamente los bienes o la negociación cuando el contribuyente haya omitido presentar declaraciones en los últimos tres ejercicios o cuando no atienda tres requerimientos de la autoridad en los términos de la fracción III de este artículo por una misma omisión, salvo tratándose de declaraciones en que bastará con no atender un requerimiento. El embargo quedará sin efecto, cuando el contribuyente cumpla con el requerimiento o dos meses después de practicado, si no obstante el incumplimiento las autoridades hacendarias no inician el ejercicio de sus facultades de comprobación.
 
-Imponer la multa que corresponda en los términos de este Código y requerir la presentación del documento omitido en un plazo de quince días para el primero y de seis días para los subsecuentes requerimientos. Si no se atiende el requerimiento se impondrá la multa correspondiente, que tratándose de declaraciones será una multa por cada obligación omitida. La autoridad en ningún caso formulará más de tres requerimientos por una misma omisión.
+III. Imponer la multa que corresponda en los términos de este Código y requerir la presentación del documento omitido en un plazo de quince días para el primero y de seis días para los subsecuentes requerimientos. Si no se atiende el requerimiento se impondrá la multa correspondiente, que tratándose de declaraciones será una multa por cada obligación omitida. La autoridad en ningún caso formulará más de tres requerimientos por una misma omisión.
 
 En el caso de la fracción III de este artículo y agotados los actos señalados en la misma, se pondrán los hechos en conocimiento de la autoridad competente, para que se proceda por desobediencia a mandato legítimo de autoridad competente.
 
@@ -1175,11 +1175,11 @@ En el caso de la fracción III de este artículo y agotados los actos señalados
 
 Las facultades de las autoridades hacendarias para determinar las contribuciones omitidas y sus accesorios, así como para imponer sanciones por infracciones a dichas disposiciones, se extinguen en el plazo de cinco años contados a partir del día siguiente a aquel en que:
 
-Se presentó la declaración del ejercicio cuando se tenga obligación de hacerlo. En estos casos las facultades se extinguirán por ejercicios completos, incluyendo aquellas facultades relacionadas con la exigibilidad de obligaciones distintas de la de presentar la declaración del ejercicio. No obstante lo anterior, cuando se presenten declaraciones complementarias el plazo empezará a computarse a partir del día siguiente a aquel en que se presentan, por lo que hace a los conceptos modificados en relación a la última declaración de esa misma contribución en el ejercicio.
+I. Se presentó la declaración del ejercicio cuando se tenga obligación de hacerlo. En estos casos las facultades se extinguirán por ejercicios completos, incluyendo aquellas facultades relacionadas con la exigibilidad de obligaciones distintas de la de presentar la declaración del ejercicio. No obstante lo anterior, cuando se presenten declaraciones complementarias el plazo empezará a computarse a partir del día siguiente a aquel en que se presentan, por lo que hace a los conceptos modificados en relación a la última declaración de esa misma contribución en el ejercicio.
 
-Se presentó o debió haberse presentado declaración o aviso que corresponda a una contribución que no se calcule por ejercicios o a partir de que se causaron las contribuciones cuando no exista la obligación de pagarlas mediante declaración.
+II. Se presentó o debió haberse presentado declaración o aviso que corresponda a una contribución que no se calcule por ejercicios o a partir de que se causaron las contribuciones cuando no exista la obligación de pagarlas mediante declaración.
 
-Se hubiere cometido la infracción a las disposiciones hacendarias; pero si la infracción fuese de carácter continuo o continuado, el término correrá a partir del día siguiente al que se hubiese cesado la consumación o se hubiese realizado la última conducta o hecho respectivamente.
+III. Se hubiere cometido la infracción a las disposiciones hacendarias; pero si la infracción fuese de carácter continuo o continuado, el término correrá a partir del día siguiente al que se hubiese cesado la consumación o se hubiese realizado la última conducta o hecho respectivamente.
 
 *REFORMADO, P.O. 14 DE DICIEMBRE DE 2022*
 
@@ -1201,39 +1201,39 @@ Los contribuyentes, transcurridos los plazos a que se refiere este artículo, po
 
 Para la comprobación de los ingresos totales o gravables, así como de las erogaciones por salario y demás prestaciones por parte de los contribuyentes, se presumirá salvo prueba en contrario:
 
-Que la información contenida en la contabilidad y demás documentos que se encuentren en poder del contribuyente, corresponden a operaciones celebradas por él, aún cuando aparezcan sin su nombre o a nombre de otra persona, siempre que se logre demostrar que al menos una de las operaciones o actividades contenidas en tales elementos, fue realizada por el contribuyente.
+I. Que la información contenida en la contabilidad y demás documentos que se encuentren en poder del contribuyente, corresponden a operaciones celebradas por él, aún cuando aparezcan sin su nombre o a nombre de otra persona, siempre que se logre demostrar que al menos una de las operaciones o actividades contenidas en tales elementos, fue realizada por el contribuyente.
 
-Que la información contenida en la contabilidad a nombre del contribuyente, localizada en poder de personas a su servicio, o de accionistas o propietarios de la empresa, corresponde a operaciones del contribuyente.
+II. Que la información contenida en la contabilidad a nombre del contribuyente, localizada en poder de personas a su servicio, o de accionistas o propietarios de la empresa, corresponde a operaciones del contribuyente.
 
-Que la información escrita o documentos de terceros relacionados con el contribuyente, corresponde a operaciones realizadas por éste, en cualquiera de los siguientes casos:
+III. Que la información escrita o documentos de terceros relacionados con el contribuyente, corresponde a operaciones realizadas por éste, en cualquiera de los siguientes casos:
 
-Cuando se refieran al contribuyente por su nombre, denominación o razón social.
+a) Cuando se refieran al contribuyente por su nombre, denominación o razón social.
 
-Cuando señalen como lugar para la prestación de servicios cualquiera de los establecimientos del contribuyente, aun cuando exprese el nombre, denominación o razón social de un tercero real o ficticio.
+b) Cuando señalen como lugar para la prestación de servicios cualquiera de los establecimientos del contribuyente, aun cuando exprese el nombre, denominación o razón social de un tercero real o ficticio.
 
-Cuando señalen el nombre o domicilio de un tercero, real o ficticio, si se comprueba que el contribuyente presta servicios a ese nombre o en su domicilio.
+c) Cuando señalen el nombre o domicilio de un tercero, real o ficticio, si se comprueba que el contribuyente presta servicios a ese nombre o en su domicilio.
 
-Cuando se refieran a pagos efectuados por el contribuyente o por cuenta de éste, por persona interpósita o ficticia.
+d) Cuando se refieran a pagos efectuados por el contribuyente o por cuenta de éste, por persona interpósita o ficticia.
 
-Que los depósitos en cuenta bancaria del contribuyente que no correspondan a registros de su contabilidad, son ingresos gravables por los que deba pagar contribuciones.
+e) Que los depósitos en cuenta bancaria del contribuyente que no correspondan a registros de su contabilidad, son ingresos gravables por los que deba pagar contribuciones.
 
-Que son ingresos gravables de la empresa los depósitos hechos en cuentas de cheques personal de los gerentes, administradores o terceros, cuando efectúen pagos de deudas de la empresa con cheques de dicha cuenta o depositen en la misma, cantidades que corresponden a la empresa y ésta no los registre en contabilidad.
+f) Que son ingresos gravables de la empresa los depósitos hechos en cuentas de cheques personal de los gerentes, administradores o terceros, cuando efectúen pagos de deudas de la empresa con cheques de dicha cuenta o depositen en la misma, cantidades que corresponden a la empresa y ésta no los registre en contabilidad.
 
-Que la diferencia entre los activos, registrados en contabilidad y las existencias reales, corresponden a ingresos gravables del último ejercicio que se revise.
+g) Que la diferencia entre los activos, registrados en contabilidad y las existencias reales, corresponden a ingresos gravables del último ejercicio que se revise.
 
 ###### Artículo 69.
 
 Las autoridades hacendarías podrán determinar presuntivamente los ingresos gravables y las erogaciones por salarios y demás prestaciones que deriven de una relación laboral de los contribuyentes, por los que deba pagar contribuciones, cuando:
 
-Se opongan u obstaculicen por cualquier medio, la iniciación o el desarrollo de las facultades de comprobación de las autoridades hacendarías; u omitan presentar las declaraciones correspondientes a un ejercicio de cualquier contribución hasta el momento en que se inicie el ejercicio de dichas facultades y siempre que haya transcurrido más de un mes desde el día en que venció el plazo para la presentación de la última declaración del ejercicio de que se trate.
+I. Se opongan u obstaculicen por cualquier medio, la iniciación o el desarrollo de las facultades de comprobación de las autoridades hacendarías; u omitan presentar las declaraciones correspondientes a un ejercicio de cualquier contribución hasta el momento en que se inicie el ejercicio de dichas facultades y siempre que haya transcurrido más de un mes desde el día en que venció el plazo para la presentación de la última declaración del ejercicio de que se trate.
 
-No presente los libros y registros de contabilidad, documentos o datos que se le soliciten, o no proporcionen los informes relativos al cumplimiento de las disposiciones hacendarías.
+II. No presente los libros y registros de contabilidad, documentos o datos que se le soliciten, o no proporcionen los informes relativos al cumplimiento de las disposiciones hacendarías.
 
-Exista omisión de registros de operaciones, ingresos gravables o erogaciones por salarios y demás prestaciones que deriven de una relación laboral, por más del 3% sobre los declarados en el ejercicio.
+III. Exista omisión de registros de operaciones, ingresos gravables o erogaciones por salarios y demás prestaciones que deriven de una relación laboral, por más del 3% sobre los declarados en el ejercicio.
 
-Se adviertan otras irregularidades en su contabilidad que imposibiliten el conocimiento de sus operaciones.
+IV. Se adviertan otras irregularidades en su contabilidad que imposibiliten el conocimiento de sus operaciones.
 
-Los datos, informes o documentos que se obtengan de clientes, proveedores o terceros, así como de otras autoridades no hacendarias que pongan de manifiesto la percepción de ingresos o las erogaciones derivadas de una relación laboral superior al declarado.
+V. Los datos, informes o documentos que se obtengan de clientes, proveedores o terceros, así como de otras autoridades no hacendarias que pongan de manifiesto la percepción de ingresos o las erogaciones derivadas de una relación laboral superior al declarado.
 
 La determinación presuntiva a que se refiere este artículo, procederá independientemente de las sanciones a que haya lugar.
 
@@ -1241,15 +1241,15 @@ La determinación presuntiva a que se refiere este artículo, procederá indepen
 
 Para los efectos de la determinación presuntiva a que se refiere el artículo anterior, las autoridades hacendarías calcularán los ingresos brutos y las erogaciones por salarios y demás prestaciones que deriven de una relación laboral de los contribuyentes, sobre los que proceda el pago de contribuciones para el ejercicio de que se trate, indistintamente con cualquiera de los siguientes procedimientos:
 
-Utilizando los datos de la contabilidad del contribuyente.
+I. Utilizando los datos de la contabilidad del contribuyente.
 
-Tomando como base los datos contenidos en las declaraciones del ejercicio correspondiente a cualquier contribución, sea del mismo ejercicio o de cualquier otro, con las modificaciones que, en su caso, hubieran tenido con motivo del ejercicio de las facultades de comprobación.
+II. Tomando como base los datos contenidos en las declaraciones del ejercicio correspondiente a cualquier contribución, sea del mismo ejercicio o de cualquier otro, con las modificaciones que, en su caso, hubieran tenido con motivo del ejercicio de las facultades de comprobación.
 
-A partir de la información que proporcionen terceros a solicitud de las autoridades hacendarías cuando tengan relación de negocios con el contribuyente.
+III. A partir de la información que proporcionen terceros a solicitud de las autoridades hacendarías cuando tengan relación de negocios con el contribuyente.
 
-Con otra información obtenida por las autoridades hacendarías, en el ejercicio de sus facultades de comprobación.
+IV. Con otra información obtenida por las autoridades hacendarías, en el ejercicio de sus facultades de comprobación.
 
-Utilizando medios indirectos de investigación económica, así como de encuestas que se les realice al personal que se encuentra físicamente en el establecimiento del contribuyente o de cualquier otra clase.
+V. Utilizando medios indirectos de investigación económica, así como de encuestas que se les realice al personal que se encuentra físicamente en el establecimiento del contribuyente o de cualquier otra clase.
 
 ###### Artículo 71.
 
@@ -1269,9 +1269,9 @@ Para efectos de la determinación presuntiva a que se refiere este artículo, la
 
 Siempre que los contribuyentes se coloquen en alguna de las causales de determinación presuntiva a que se refiere el artículo 69 de este Código, salvo que comprueben su ingreso por el período respectivo, que el ingreso sea igual al resultado de alguna de las siguientes operaciones:
 
-Si con base en la contabilidad y documentación del contribuyente, información de terceros o cualquier otro medio pudieran reconstruirse las operaciones correspondientes cuando menos a treinta días, lo más cercano posible al cierre del ejercicio, el ingreso promedio diario del período reconstruido se multiplicará por el número de días que corresponda al período objeto de la revisión.
+I. Si con base en la contabilidad y documentación del contribuyente, información de terceros o cualquier otro medio pudieran reconstruirse las operaciones correspondientes cuando menos a treinta días, lo más cercano posible al cierre del ejercicio, el ingreso promedio diario del período reconstruido se multiplicará por el número de días que corresponda al período objeto de la revisión.
 
-Si la contabilidad o documentación del contribuyente no permite reconstruir las operaciones de treinta días, a que se refiere la fracción anterior, la Secretaría tomará como base los ingresos que observe durante cinco días incluyendo los inhábiles, cuando menos de operaciones normales y el promedio diario resultante se multiplicará por el número de días que comprende el período objeto de revisión.
+II. Si la contabilidad o documentación del contribuyente no permite reconstruir las operaciones de treinta días, a que se refiere la fracción anterior, la Secretaría tomará como base los ingresos que observe durante cinco días incluyendo los inhábiles, cuando menos de operaciones normales y el promedio diario resultante se multiplicará por el número de días que comprende el período objeto de revisión.
 
 Al ingreso estimado presuntivamente por alguno de los procedimientos anteriores, se le aplicará la tasa o tarifa impositiva que corresponda.
 
@@ -1285,13 +1285,13 @@ En el caso de que las autoridades hacendarias no obtengan información de tercer
 
 Para comprobar los ingresos, así como las erogaciones por salarios y demás prestaciones que deriven de una relación laboral de los contribuyentes, las autoridades hacendarias presumirán salvo prueba en contrario, que la información o documento de terceros corresponden a operaciones realizadas por el contribuyente, cuando:
 
-Se refiera al contribuyente designado por su nombre, denominación o razón social.
+I. Se refiera al contribuyente designado por su nombre, denominación o razón social.
 
-Señalen como lugar para la entrega o recibo de bienes o prestación de servicios, relacionados con las actividades del contribuyente, cualquiera de sus establecimientos aún cuando exprese el nombre, denominación o razón social, de un tercero, real o ficticio.
+II. Señalen como lugar para la entrega o recibo de bienes o prestación de servicios, relacionados con las actividades del contribuyente, cualquiera de sus establecimientos aún cuando exprese el nombre, denominación o razón social, de un tercero, real o ficticio.
 
-Señalen el nombre o domicilio de un tercero, real o ficticio, si se comprueba que el contribuyente presta servicios a ese nombre o en ese domicilio.
+III. Señalen el nombre o domicilio de un tercero, real o ficticio, si se comprueba que el contribuyente presta servicios a ese nombre o en ese domicilio.
 
-Se refieran a cobros o pagos efectuados por el contribuyente o por su cuenta, por persona interpósita o ficticia.
+IV. Se refieran a cobros o pagos efectuados por el contribuyente o por su cuenta, por persona interpósita o ficticia.
 
 ###### Artículo 75.
 
@@ -1315,27 +1315,27 @@ La orden de visita para comprobar que se han acatado las disposiciones hacendari
 
 Se practicará por mandamiento escrito, señalando la autoridad hacendaria competente que lo emita, la cual deberá expresar:
 
-La fundamentación, motivación y el objeto o propósito de que se trate.
+I. La fundamentación, motivación y el objeto o propósito de que se trate.
 
-El nombre de la persona que debe recibir la visita y el lugar o lugares donde ésta debe llevarse a cabo.
+II. El nombre de la persona que debe recibir la visita y el lugar o lugares donde ésta debe llevarse a cabo.
 
 Cuando se ignore el nombre de la persona que debe ser visitada, se señalarán datos suficientes que permitan su identificación.
 
-El nombre de los servidores públicos que deban efectuar la visita, los cuales podrán ser sustituidos, aumentados, reducidos en su número en cualquier tiempo por la autoridad competente, sin más requisito que notificar por escrito esta circunstancia al visitado.
+III. El nombre de los servidores públicos que deban efectuar la visita, los cuales podrán ser sustituidos, aumentados, reducidos en su número en cualquier tiempo por la autoridad competente, sin más requisito que notificar por escrito esta circunstancia al visitado.
 
 Las personas designadas para efectuar la visita podrán hacerlo conjunta o separadamente.
 
-Los gravámenes de cuya verificación se trate, y en su caso, los ejercicios a los que deberá limitarse la visita; podrán ser de carácter general para verificar el cumplimiento de las disposiciones hacendarias durante cierto tiempo, o concretarse únicamente a determinados aspectos.
+IV. Los gravámenes de cuya verificación se trate, y en su caso, los ejercicios a los que deberá limitarse la visita; podrán ser de carácter general para verificar el cumplimiento de las disposiciones hacendarias durante cierto tiempo, o concretarse únicamente a determinados aspectos.
 
-Ostentar la firma del funcionario competente, si se trata de resoluciones administrativas que determinen la responsabilidad solidaria, se señalará además la causa legal de ésta.
+V. Ostentar la firma del funcionario competente, si se trata de resoluciones administrativas que determinen la responsabilidad solidaria, se señalará además la causa legal de ésta.
 
 ###### Artículo 78.
 
 En los casos de visita en el domicilio fiscal, las autoridades hacendarias, los visitados, responsables solidarios y los terceros estarán a lo siguiente:
 
-La visita se realizará en el lugar o lugares señalados en la orden de visita.
+I. La visita se realizará en el lugar o lugares señalados en la orden de visita.
 
-Si al presentarse los visitadores al lugar en donde deba practicarse la diligencia, no estuviere el visitado o su representante legal, dejarán citatorio con la persona que se encuentre en dicho lugar para que el mencionado visitado o su representante legal los esperen a hora determinada del día siguiente para recibir la orden de visita; si no lo hicieren, la visita se iniciará con quien se encuentre en el lugar visitado.
+II. Si al presentarse los visitadores al lugar en donde deba practicarse la diligencia, no estuviere el visitado o su representante legal, dejarán citatorio con la persona que se encuentre en dicho lugar para que el mencionado visitado o su representante legal los esperen a hora determinada del día siguiente para recibir la orden de visita; si no lo hicieren, la visita se iniciará con quien se encuentre en el lugar visitado.
 
 Si el contribuyente presenta aviso de cambio de domicilio después de recibido el citatorio, la visita podrá llevarse a cabo en el nuevo domicilio manifestado por el contribuyente y en el anterior, cuando el visitado conserve el local de éste, sin que para ello se requiera nueva orden o ampliación de la orden de visita, haciendo constar tales hechos en el acta que levanten, salvo que en el domicilio anterior se verifique alguno de los supuestos establecidos en el artículo 19 de este Código, caso en el cual la visita se continuará en el domicilio anterior.
 
@@ -1343,17 +1343,17 @@ Cuando exista peligro de que el visitado se ausente o pueda realizar maniobras p
 
 En los casos en que al presentarse los visitadores al lugar en donde deba practicarse la diligencia, descubran bienes o mercancías cuya importación, tenencia, producción, explotación, captura o transporte deba ser manifestada a las autoridades hacendarias o autorizada por ellas, sin que se hubiera cumplido con la obligación respectiva, los visitadores procederán al aseguramiento de dichos bienes o mercancías.
 
-En este caso, los visitadores al citar al visitado o su representante legal, podrán hacer una relación de los sistemas, libros, registros y demás documentación que integren la contabilidad. Si el contribuyente presenta aviso de cambio de domicilio, después de recibido el citatorio, la visita podrá llevarse a cabo en el nuevo domicilio y en el anterior, cuando el visitado conserve el local de éste, sin que para ello se requiera nueva orden o ampliación de la orden de visita, haciendo constar tales hechos en el acta que levanten.
+III. En este caso, los visitadores al citar al visitado o su representante legal, podrán hacer una relación de los sistemas, libros, registros y demás documentación que integren la contabilidad. Si el contribuyente presenta aviso de cambio de domicilio, después de recibido el citatorio, la visita podrá llevarse a cabo en el nuevo domicilio y en el anterior, cuando el visitado conserve el local de éste, sin que para ello se requiera nueva orden o ampliación de la orden de visita, haciendo constar tales hechos en el acta que levanten.
 
-Cuando exista peligro de que el visitado se ausente o pueda realizar maniobras para impedir el inicio o desarrollo de la diligencia, los visitadores podrán proceder al aseguramiento de la contabilidad.
+IV. Cuando exista peligro de que el visitado se ausente o pueda realizar maniobras para impedir el inicio o desarrollo de la diligencia, los visitadores podrán proceder al aseguramiento de la contabilidad.
 
-Al iniciarse la visita en el domicilio fiscal, los visitadores que en ella intervengan se deberán identificar ante la persona con quien se entienda la diligencia, requiriéndola para que designe dos testigos; si éstos no son designados o los designados no aceptan servir como tales, los visitadores los designarán, haciendo constar esta situación en el acta que levanten, sin que esta circunstancia invalide los resultados de la misma.
+V. Al iniciarse la visita en el domicilio fiscal, los visitadores que en ella intervengan se deberán identificar ante la persona con quien se entienda la diligencia, requiriéndola para que designe dos testigos; si éstos no son designados o los designados no aceptan servir como tales, los visitadores los designarán, haciendo constar esta situación en el acta que levanten, sin que esta circunstancia invalide los resultados de la misma.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2021*
 
 Si al cierre del acta que se levante, el visitado o la persona con quien se entendió la diligencia o los testigos se niegan a firmar el acta, o el visitado o la persona con quien se entendió la diligencia se niegan a aceptar copia del acta, dicha circunstancia se asentará en la propia acta, sin que esto afecte la validez y valor probatorio de la misma; dándose por concluida la diligencia.
 
-Los testigos pueden ser sustituidos en cualquier tiempo por no comparecer al lugar donde se esté llevando a cabo la visita, por ausentarse de él antes de que concluya la diligencia o por manifestar su voluntad de dejar de ser testigo, en tales circunstancias la persona con la que se entienda la visita deberá designar de inmediato otros y ante la negativa o impedimento de los designados, los visitadores podrán designar a quienes deban sustituirlos. La sustitución de los testigos no invalida los resultados de la visita.
+VI. Los testigos pueden ser sustituidos en cualquier tiempo por no comparecer al lugar donde se esté llevando a cabo la visita, por ausentarse de él antes de que concluya la diligencia o por manifestar su voluntad de dejar de ser testigo, en tales circunstancias la persona con la que se entienda la visita deberá designar de inmediato otros y ante la negativa o impedimento de los designados, los visitadores podrán designar a quienes deban sustituirlos. La sustitución de los testigos no invalida los resultados de la visita.
 
 ###### Artículo 79.
 
@@ -1363,23 +1363,23 @@ Cuando los visitados lleven su contabilidad o parte de ella con el sistema de re
 
 Cuando se dé alguno de los supuestos que a continuación se enumeran, los visitadores podrán obtener copias de la contabilidad y demás papeles relacionados con el cumplimiento de las disposiciones hacendarías, para que, previo cotejo con los originales, se certifiquen por los visitadores:
 
-El visitado, su representante o quien se encuentre en el lugar de la visita se niegue a recibir la orden.
+I. El visitado, su representante o quien se encuentre en el lugar de la visita se niegue a recibir la orden.
 
-Existan sistemas de contabilidad, registros o libros sociales, que no estén sellados, cuando deban estarlo conforme a las disposiciones hacendarias.
+II. Existan sistemas de contabilidad, registros o libros sociales, que no estén sellados, cuando deban estarlo conforme a las disposiciones hacendarias.
 
-Existan dos o más sistemas de contabilidad con distinto contenido, sin que se puedan conciliar con los datos que requieren los avisos o declaraciones presentados.
+III. Existan dos o más sistemas de contabilidad con distinto contenido, sin que se puedan conciliar con los datos que requieren los avisos o declaraciones presentados.
 
-Se lleven dos o más libros sociales similares con distinto contenido.
+IV. Se lleven dos o más libros sociales similares con distinto contenido.
 
-No se hayan presentado todas las declaraciones periódicas a que obligan las disposiciones hacendarias, por el período al que se refiere la visita.
+V. No se hayan presentado todas las declaraciones periódicas a que obligan las disposiciones hacendarias, por el período al que se refiere la visita.
 
-Los datos anotados en la contabilidad no coincidan o no se puedan conciliar con los asentados en las declaraciones o avisos presentados, o cuando los documentos que amparen los actos o actividades del visitado no aparezcan asentados en dicha contabilidad, dentro del plazo que señalen las disposiciones hacendarias, o cuando sean falsos o amparen operaciones inexistentes.
+VI. Los datos anotados en la contabilidad no coincidan o no se puedan conciliar con los asentados en las declaraciones o avisos presentados, o cuando los documentos que amparen los actos o actividades del visitado no aparezcan asentados en dicha contabilidad, dentro del plazo que señalen las disposiciones hacendarias, o cuando sean falsos o amparen operaciones inexistentes.
 
-Se desprendan, alteren o destruyan parcial o totalmente, sin autorización legal, los sellos o marcas oficiales colocados por los visitadores o se impida por medio de cualquier maniobra que se logre el propósito para el que fueron colocados.
+VII. Se desprendan, alteren o destruyan parcial o totalmente, sin autorización legal, los sellos o marcas oficiales colocados por los visitadores o se impida por medio de cualquier maniobra que se logre el propósito para el que fueron colocados.
 
-Cuando el visitado sea emplazado a huelga o suspensión de labores, en cuyo caso la contabilidad sólo podrá recogerse dentro de las cuarenta y ocho horas anteriores a la fecha señalada para el inicio de la huelga o suspensión de labores.
+VIII. Cuando el visitado sea emplazado a huelga o suspensión de labores, en cuyo caso la contabilidad sólo podrá recogerse dentro de las cuarenta y ocho horas anteriores a la fecha señalada para el inicio de la huelga o suspensión de labores.
 
-Si el visitado, su representante o la persona con quien se entienda la visita se niega a permitir a los visitadores el acceso a los lugares donde se realiza la visita; así como mantener a su disposición la contabilidad, correspondencia o contenido de cajas de valores.
+IX. Si el visitado, su representante o la persona con quien se entienda la visita se niega a permitir a los visitadores el acceso a los lugares donde se realiza la visita; así como mantener a su disposición la contabilidad, correspondencia o contenido de cajas de valores.
 
 En los supuestos a que se refieren las fracciones anteriores, se entenderá que la contabilidad incluye, entre otros, los papeles, discos y cintas, así como cualquier otro medio procesable de almacenamiento de datos.
 
@@ -1391,13 +1391,13 @@ Lo dispuesto en el párrafo anterior no es aplicable cuando los visitadores sól
 
 La visita en el domicilio fiscal se desarrollará conforme a las siguientes reglas:
 
-De toda visita en el domicilio fiscal se levantará acta, en la que se hará constar en forma circunstanciada los hechos u omisiones que se hubieren conocido por los visitadores. Los hechos u omisiones consignados por los visitadores en las actas hacen prueba de la existencia de tales hechos o de las omisiones encontradas, para efectos de cualquiera de las contribuciones a cargo del visitado en el período revisado.
+I. De toda visita en el domicilio fiscal se levantará acta, en la que se hará constar en forma circunstanciada los hechos u omisiones que se hubieren conocido por los visitadores. Los hechos u omisiones consignados por los visitadores en las actas hacen prueba de la existencia de tales hechos o de las omisiones encontradas, para efectos de cualquiera de las contribuciones a cargo del visitado en el período revisado.
 
-Si la visita se realiza simultáneamente en dos o más lugares, en cada uno de ellos se deberán levantar actas parciales, mismas que se agregarán al acta final que de la visita se haga, la cual puede ser levantada en cualquiera de dichos lugares. En los casos a que se refiere esta fracción se requerirá la presencia de dos testigos en cada establecimiento visitado en donde se levante acta parcial, cumpliendo al respecto con lo previsto en la fracción III del artículo 78 de este Código.
+II. Si la visita se realiza simultáneamente en dos o más lugares, en cada uno de ellos se deberán levantar actas parciales, mismas que se agregarán al acta final que de la visita se haga, la cual puede ser levantada en cualquiera de dichos lugares. En los casos a que se refiere esta fracción se requerirá la presencia de dos testigos en cada establecimiento visitado en donde se levante acta parcial, cumpliendo al respecto con lo previsto en la fracción III del artículo 78 de este Código.
 
-Durante el desarrollo de la visita, los visitadores a fin de asegurar la contabilidad, documentos o bienes que no estén registrados en la contabilidad, podrán, indistintamente, sellar o colocar marcas en dichos documentos, bienes o en muebles, archiveros u oficinas donde se encuentren, así como dejarlos en calidad de depósito al visitado o a la persona con quien se entienda la diligencia, previo inventario que al efecto formulen, siempre que dicho aseguramiento no impida la realización de las actividades del visitado. Para los efectos de esta fracción, se considera que no se impide la realización de actividades cuando se asegure contabilidad o correspondencia no relacionada con las actividades del mes en curso y los dos anteriores. En el caso de que algún documento que se encuentre en los muebles, archiveros u oficinas que se sellen, sea necesario al visitado para realizar sus actividades, se le permitirá extraerlo ante la presencia de los visitadores, quienes podrán sacar copia del mismo.
+III. Durante el desarrollo de la visita, los visitadores a fin de asegurar la contabilidad, documentos o bienes que no estén registrados en la contabilidad, podrán, indistintamente, sellar o colocar marcas en dichos documentos, bienes o en muebles, archiveros u oficinas donde se encuentren, así como dejarlos en calidad de depósito al visitado o a la persona con quien se entienda la diligencia, previo inventario que al efecto formulen, siempre que dicho aseguramiento no impida la realización de las actividades del visitado. Para los efectos de esta fracción, se considera que no se impide la realización de actividades cuando se asegure contabilidad o correspondencia no relacionada con las actividades del mes en curso y los dos anteriores. En el caso de que algún documento que se encuentre en los muebles, archiveros u oficinas que se sellen, sea necesario al visitado para realizar sus actividades, se le permitirá extraerlo ante la presencia de los visitadores, quienes podrán sacar copia del mismo.
 
-Con las mismas formalidades a que se refieren las fracciones anteriores, se podrán levantar actas parciales o complementarias en las que se hagan constar hechos, omisiones o circunstancias de carácter concreto, de los que se tenga conocimiento en el desarrollo de una visita. Una vez levantada el acta final, no se podrán levantar actas complementarias sin que exista una nueva orden de visita.
+IV. Con las mismas formalidades a que se refieren las fracciones anteriores, se podrán levantar actas parciales o complementarias en las que se hagan constar hechos, omisiones o circunstancias de carácter concreto, de los que se tenga conocimiento en el desarrollo de una visita. Una vez levantada el acta final, no se podrán levantar actas complementarias sin que exista una nueva orden de visita.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2021*
 
@@ -1409,13 +1409,13 @@ Cuando se trate de más de un ejercicio revisado o fracción de éste, se amplia
 
 Se tendrán por consentidos los hechos consignados en las actas a que se refiere el párrafo anterior, si antes del cierre del acta final el contribuyente no presenta los documentos, libros o registros de referencia o no señale lugar en que se encuentren, siempre que éste sea el domicilio fiscal o el lugar autorizado para llevar su contabilidad o no pruebe que éstos se encuentran en poder de la autoridad.
 
-Cuando resulte imposible continuar o concluir el ejercicio de las facultades de comprobación en los establecimientos del visitado, las actas en las que se haga constar el desarrollo de una visita en el domicilio fiscal podrán levantarse en las oficinas de las autoridades hacendarías. En este caso se deberá notificar previamente esta circunstancia a la persona con quien se entiende la diligencia, y en el supuesto de que el visitado hubiere desaparecido del domicilio fiscal durante el desarrollo de la visita, esto se circunstanciará ante testigos en el momento de la diligencia de notificación y se realizará la misma en los términos de la fracción III del artículo 107 de este Código.
+V. Cuando resulte imposible continuar o concluir el ejercicio de las facultades de comprobación en los establecimientos del visitado, las actas en las que se haga constar el desarrollo de una visita en el domicilio fiscal podrán levantarse en las oficinas de las autoridades hacendarías. En este caso se deberá notificar previamente esta circunstancia a la persona con quien se entiende la diligencia, y en el supuesto de que el visitado hubiere desaparecido del domicilio fiscal durante el desarrollo de la visita, esto se circunstanciará ante testigos en el momento de la diligencia de notificación y se realizará la misma en los términos de la fracción III del artículo 107 de este Código.
 
-Si en el cierre del acta final de la visita no estuviere presente el visitado o su representante, se le dejará citatorio para que esté presente a una hora determinada del día siguiente, si no se presentare, el acta final se levantará ante quien estuviere presente en el lugar visitado; en ese momento cualquiera de los visitadores que haya intervenido en la visita, el visitado o la persona con quien se entiende la diligencia y los testigos firmarán el acta de la que se dejará copia al visitado. Si el visitado, la persona con quien se entendió la diligencia o los testigos no comparecen a firmar el acta, se niegan a firmarla, o el visitado o la persona con quien se entendió la diligencia se niegan a aceptar copia del acta, dicha circunstancia se asentará en la propia acta sin que esto afecte la validez y el valor probatorio de la misma.
+VI. Si en el cierre del acta final de la visita no estuviere presente el visitado o su representante, se le dejará citatorio para que esté presente a una hora determinada del día siguiente, si no se presentare, el acta final se levantará ante quien estuviere presente en el lugar visitado; en ese momento cualquiera de los visitadores que haya intervenido en la visita, el visitado o la persona con quien se entiende la diligencia y los testigos firmarán el acta de la que se dejará copia al visitado. Si el visitado, la persona con quien se entendió la diligencia o los testigos no comparecen a firmar el acta, se niegan a firmarla, o el visitado o la persona con quien se entendió la diligencia se niegan a aceptar copia del acta, dicha circunstancia se asentará en la propia acta sin que esto afecte la validez y el valor probatorio de la misma.
 
-Las actas parciales formarán parte integrante del acta final de la visita aunque no se señale así expresamente.
+VII. Las actas parciales formarán parte integrante del acta final de la visita aunque no se señale así expresamente.
 
-Cuando de la revisión de las actas de visita y demás documentación vinculada a éstas, se observe que el procedimiento no se ajustó a las normas aplicables, que pudieran afectar la legalidad de la determinación del crédito fiscal, la autoridad podrá de oficio, por una sola vez, reponer el procedimiento, a partir de la violación formal cometida.
+VIII. Cuando de la revisión de las actas de visita y demás documentación vinculada a éstas, se observe que el procedimiento no se ajustó a las normas aplicables, que pudieran afectar la legalidad de la determinación del crédito fiscal, la autoridad podrá de oficio, por una sola vez, reponer el procedimiento, a partir de la violación formal cometida.
 
 Lo señalado en la fracción anterior, será sin perjuicio de la responsabilidad en que pueda incurrir el servidor público que motivó la violación.
 
@@ -1441,15 +1441,15 @@ Las autoridades hacendarías deberán concluir la visita que se desarrolle en el
 
 El plazo para concluir las visitas domiciliarias o las revisiones de gabinete a que se refiere el primer párrafo de este artículo, se suspenderán en los casos de:
 
-Huelga, a partir de que se suspenda temporalmente el trabajo y hasta que ésta termine.
+I. Huelga, a partir de que se suspenda temporalmente el trabajo y hasta que ésta termine.
 
-Fallecimiento del contribuyente, hasta en tanto se designe al representante legal de la sucesión.
+II. Fallecimiento del contribuyente, hasta en tanto se designe al representante legal de la sucesión.
 
-Cuando el contribuyente desocupe su domicilio fiscal sin haber presentado el aviso de cambio correspondiente o cuando no se le localice en el que haya señalado, hasta que se le localice.
+III. Cuando el contribuyente desocupe su domicilio fiscal sin haber presentado el aviso de cambio correspondiente o cuando no se le localice en el que haya señalado, hasta que se le localice.
 
-Cuando el contribuyente no atienda el requerimiento de datos, informes o documentos solicitados por las autoridades hacendarías para verificar el cumplimiento de sus obligaciones fiscales, durante el periodo que transcurra entre el día del vencimiento del plazo otorgado en el requerimiento y hasta el día en que conteste o atienda el requerimiento, sin que la suspensión pueda exceder de seis meses. En el caso de dos o más solicitudes de información, se sumarán los distintos periodos de suspensión y en ningún caso el periodo de suspensión podrá exceder de un año.
+IV. Cuando el contribuyente no atienda el requerimiento de datos, informes o documentos solicitados por las autoridades hacendarías para verificar el cumplimiento de sus obligaciones fiscales, durante el periodo que transcurra entre el día del vencimiento del plazo otorgado en el requerimiento y hasta el día en que conteste o atienda el requerimiento, sin que la suspensión pueda exceder de seis meses. En el caso de dos o más solicitudes de información, se sumarán los distintos periodos de suspensión y en ningún caso el periodo de suspensión podrá exceder de un año.
 
-Tratándose de la fracción VIII del artículo anterior, el plazo se suspenderá a partir de que la autoridad notifique al contribuyente que va a reponer el procedimiento, dicha suspensión no podrá exceder de un plazo de dos meses, a partir de que la autoridad hacendaria notifique al contribuyente la reposición del procedimiento.
+V. Tratándose de la fracción VIII del artículo anterior, el plazo se suspenderá a partir de que la autoridad notifique al contribuyente que va a reponer el procedimiento, dicha suspensión no podrá exceder de un plazo de dos meses, a partir de que la autoridad hacendaria notifique al contribuyente la reposición del procedimiento.
 
 Si durante el plazo para concluir la visita domiciliaria o la revisión de la contabilidad del contribuyente en las oficinas de las propias autoridades, los contribuyentes interponen algún medio de defensa, contra los actos o actividades que deriven del ejercicio de las facultades de comprobación, dichos plazos se suspenderán desde la fecha en que se interpongan los citados medios de defensa, hasta que se dicte resolución definitiva de los mismos.
 
@@ -1465,25 +1465,25 @@ En el caso de conclusión anticipada a que se refiere el párrafo anterior, se d
 
 Cuando las autoridades hacendarías soliciten de los contribuyentes, responsables solidarios o terceros, informes, datos o documentos o pidan la presentación de la contabilidad o parte de ella, para el ejercicio de sus facultades de comprobación, fuera de una visita domiciliaria, se estará a lo siguiente:
 
-La solicitud se notificará al contribuyente de conformidad con lo establecido en el artículo 109 de este Código, tratándose de personas físicas, también podrá notificarse en su casa habitación o lugar donde ésta se encuentre.
+I. La solicitud se notificará al contribuyente de conformidad con lo establecido en el artículo 109 de este Código, tratándose de personas físicas, también podrá notificarse en su casa habitación o lugar donde ésta se encuentre.
 
-En la solicitud se indicará el lugar y el plazo en el cual se deben proporcionar los informes o documentos.
+II. En la solicitud se indicará el lugar y el plazo en el cual se deben proporcionar los informes o documentos.
 
-Los informes, libros o documentos requeridos deberán ser proporcionados por la persona a quien se dirigió dicho requerimiento o por su representante.
+III. Los informes, libros o documentos requeridos deberán ser proporcionados por la persona a quien se dirigió dicho requerimiento o por su representante.
 
-Como consecuencia de la revisión de los informes, datos, documentos o contabilidad requeridos a los contribuyentes, responsables solidarios o terceros, las autoridades hacendarías les formularán oficio de observaciones en el cual harán constar en forma circunstanciada los hechos u omisiones que se hubiesen conocido y entrañen incumplimiento de las disposiciones hacendarías del contribuyente o responsable solidario.
+IV. Como consecuencia de la revisión de los informes, datos, documentos o contabilidad requeridos a los contribuyentes, responsables solidarios o terceros, las autoridades hacendarías les formularán oficio de observaciones en el cual harán constar en forma circunstanciada los hechos u omisiones que se hubiesen conocido y entrañen incumplimiento de las disposiciones hacendarías del contribuyente o responsable solidario.
 
-Cuando no hubiera observaciones, la autoridad fiscalizadora comunicará al contribuyente, mediante oficio, la conclusión de la revisión de gabinete de los documentos presentados.
+V. Cuando no hubiera observaciones, la autoridad fiscalizadora comunicará al contribuyente, mediante oficio, la conclusión de la revisión de gabinete de los documentos presentados.
 
-El oficio de observaciones a que se refiere la fracción IV, se notificará cumpliendo con lo señalado en la fracción I de este artículo. El contribuyente o responsable solidario contará con un plazo de veinte días contados a partir del siguiente a aquel en que se notificó el oficio de observaciones, para presentar los documentos libros o registros que desvirtúen los hechos u omisiones asentados en el mismo, así como para optar por corregir su situación fiscal. Cuando se trate de más de un ejercicio revisado o fracción de éste se ampliará el plazo por quince días más siempre que el contribuyente presente aviso dentro del plazo inicial de veinte días.
+VI. El oficio de observaciones a que se refiere la fracción IV, se notificará cumpliendo con lo señalado en la fracción I de este artículo. El contribuyente o responsable solidario contará con un plazo de veinte días contados a partir del siguiente a aquel en que se notificó el oficio de observaciones, para presentar los documentos libros o registros que desvirtúen los hechos u omisiones asentados en el mismo, así como para optar por corregir su situación fiscal. Cuando se trate de más de un ejercicio revisado o fracción de éste se ampliará el plazo por quince días más siempre que el contribuyente presente aviso dentro del plazo inicial de veinte días.
 
 Se tendrán por consentidos los hechos u omisiones consignados en el oficio de observaciones si, en el plazo probatorio el contribuyente no presenta documentación comprobatoria que los desvirtúe.
 
 El plazo que se señala en el primer párrafo de esta fracción es independiente del que se establece en el artículo 81 de este Código.
 
-Dentro del plazo para desvirtuar los hechos u omisiones asentados en el oficio de observaciones a que se refiere la fracción anterior, el contribuyente podrá optar por corregir su situación fiscal en las distintas contribuciones objeto de la revisión mediante la presentación de la forma de corrección de su situación fiscal, de la que proporcionará copia a la autoridad hacendaria.
+VII. Dentro del plazo para desvirtuar los hechos u omisiones asentados en el oficio de observaciones a que se refiere la fracción anterior, el contribuyente podrá optar por corregir su situación fiscal en las distintas contribuciones objeto de la revisión mediante la presentación de la forma de corrección de su situación fiscal, de la que proporcionará copia a la autoridad hacendaria.
 
-Cuando el contribuyente no corrija totalmente su situación fiscal conforme al oficio de observaciones o no desvirtúe los hechos u omisiones consignados en dicho documento, se emitirá resolución que determine las contribuciones omitidas, la cual se notificará al contribuyente cumpliendo con lo señalado en la fracción I de este artículo y en el lugar especificado en dicha fracción.
+VIII. Cuando el contribuyente no corrija totalmente su situación fiscal conforme al oficio de observaciones o no desvirtúe los hechos u omisiones consignados en dicho documento, se emitirá resolución que determine las contribuciones omitidas, la cual se notificará al contribuyente cumpliendo con lo señalado en la fracción I de este artículo y en el lugar especificado en dicha fracción.
 
 La comprobación de hechos diferentes deberá estar sustentada en información, datos o documentos de terceros, en la revisión de conceptos específicos que no se hayan revisado con anterioridad o en los datos aportados por los contribuyentes en las declaraciones complementarias que se presenten, o en la documentación aportada en los medios de defensa que promuevan y que no hubiera sido exhibida ante las autoridades hacendarias durante el ejercicio de las facultades de comprobación previstas en las disposiciones hacendarias; a menos que en este último supuesto la autoridad no haya objetado de falso el documento en el medio de defensa correspondiente pudiendo haberlo hecho o bien, cuando habiéndolo objetado, el incidente respectivo haya sido declarado improcedente.
 
@@ -1493,23 +1493,23 @@ Para efectos del primer párrafo de este artículo, se considera como parte de l
 
 Para los efectos de lo dispuesto por la fracción VIII, del artículo 60, de este Código, las visitas domiciliarias se realizarán conforme a lo siguiente:
 
-Se llevará a cabo en el domicilio fiscal, establecimientos, sucursales, locales, puestos fijos y semifijos en la vía pública, de los constituyentes o retenedores, siempre que se encuentren abiertos al público en general, donde se realice la prestación de los servicios.
+I. Se llevará a cabo en el domicilio fiscal, establecimientos, sucursales, locales, puestos fijos y semifijos en la vía pública, de los constituyentes o retenedores, siempre que se encuentren abiertos al público en general, donde se realice la prestación de los servicios.
 
-Al presentarse los visitadores al lugar en donde deba practicarse la diligencia, entregarán la orden de verificación al visitado, a su representante legal, al encargado o a quien se encuentre al frente del lugar visitado, indistintamente, y con dicha persona se entenderá la visita de verificación.
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2021*
-
-Los visitadores se deberán identificar ante la persona con quien se entienda la diligencia, requiriéndola para que designe dos testigos; si éstos no son designados o los designados no aceptan servir como tales, los visitadores los designarán, haciendo constar esta situación en el acta o actas que levanten, sin que esta circunstancia invalide los resultados de la verificación.
+II. Al presentarse los visitadores al lugar en donde deba practicarse la diligencia, entregarán la orden de verificación al visitado, a su representante legal, al encargado o a quien se encuentre al frente del lugar visitado, indistintamente, y con dicha persona se entenderá la visita de verificación.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-En toda visita domiciliaria se levantará acta o actas en las que se harán constar en forma circunstanciada los hechos u omisiones conocidos por los visitadores, en los términos de este Código y su Reglamento o, en su caso, las irregularidades detectadas durante la verificación.
+III. Los visitadores se deberán identificar ante la persona con quien se entienda la diligencia, requiriéndola para que designe dos testigos; si éstos no son designados o los designados no aceptan servir como tales, los visitadores los designarán, haciendo constar esta situación en el acta o actas que levanten, sin que esta circunstancia invalide los resultados de la verificación.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-Si al cierre de cada una de las actas de visita domiciliaria el visitado o la persona con quien se entendió la diligencia o los testigos se niegan a firmar las mismas, o el visitado o la persona con quien se entendió la diligencia se niega a aceptar copia del acta, dicha circunstancia se asentará en cada una de ellas, sin que esto afecte la validez y valor probatorio de las mismas; debiendo continuarse con el procedimiento de visita, o bien, dándose por concluida la visita domiciliaria.
+IV. En toda visita domiciliaria se levantará acta o actas en las que se harán constar en forma circunstanciada los hechos u omisiones conocidos por los visitadores, en los términos de este Código y su Reglamento o, en su caso, las irregularidades detectadas durante la verificación.
 
-Si con motivo de la visita domiciliaria a que se refiere este artículo, las autoridades hacendarias conocieron incumplimientos a las disposiciones fiscales, se procederá a la formulación de la resolución correspondiente, la cual se deberá emitir en un plazo que no excederá de seis meses contados a partir de la fecha de que se levante el acta final. Previamente se deberá conceder al contribuyente un plazo de tres días hábiles para desvirtuar la comisión de la infracción, presentando las pruebas y formulado los alegatos correspondientes.
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2021*
+
+V. Si al cierre de cada una de las actas de visita domiciliaria el visitado o la persona con quien se entendió la diligencia o los testigos se niegan a firmar las mismas, o el visitado o la persona con quien se entendió la diligencia se niega a aceptar copia del acta, dicha circunstancia se asentará en cada una de ellas, sin que esto afecte la validez y valor probatorio de las mismas; debiendo continuarse con el procedimiento de visita, o bien, dándose por concluida la visita domiciliaria.
+
+VI. Si con motivo de la visita domiciliaria a que se refiere este artículo, las autoridades hacendarias conocieron incumplimientos a las disposiciones fiscales, se procederá a la formulación de la resolución correspondiente, la cual se deberá emitir en un plazo que no excederá de seis meses contados a partir de la fecha de que se levante el acta final. Previamente se deberá conceder al contribuyente un plazo de tres días hábiles para desvirtuar la comisión de la infracción, presentando las pruebas y formulado los alegatos correspondientes.
 
 ###### Artículo 85.
 
@@ -1539,15 +1539,15 @@ Toda promoción que se presente ante las autoridades hacendarías, deberá conte
 
 Las promociones deberán presentarse en las formas que al efecto apruebe la Secretaría, en el número de ejemplares que establezca y se acompañarán los anexos que en su caso se requieran, tratándose de promociones presentadas mediante documento digital deberán enviarse a través del buzón tributario, y podrán enviarse a las direcciones electrónicas que al efecto se autoricen, mediante reglas expedidas por la Secretaría. Cuando no existan formas aprobadas, el documento que se formule deberá presentarse en el número de ejemplares que señalen las autoridades hacendarías y tener por lo menos los siguientes requisitos:
 
-Constar por escrito o documento digital;
+I. Constar por escrito o documento digital;
 
-El nombre, la denominación o razón social y el domicilio fiscal, manifestando el Registro Estatal de Contribuyentes y/o la CURP;
+II. El nombre, la denominación o razón social y el domicilio fiscal, manifestando el Registro Estatal de Contribuyentes y/o la CURP;
 
-Señalar la autoridad a la que se dirige y el propósito de la promoción;
+III. Señalar la autoridad a la que se dirige y el propósito de la promoción;
 
-El domicilio para oír y recibir notificaciones y el nombre de la persona autorizada para recibirlas, tratándose de promociones presentadas a través de medios electrónicos, la dirección de correo electrónico para recibir notificaciones.
+IV. El domicilio para oír y recibir notificaciones y el nombre de la persona autorizada para recibirlas, tratándose de promociones presentadas a través de medios electrónicos, la dirección de correo electrónico para recibir notificaciones.
 
-Los hechos en que el promovente funde su petición, numerándolos y narrándolos sucintamente, con claridad y precisión.
+V. Los hechos en que el promovente funde su petición, numerándolos y narrándolos sucintamente, con claridad y precisión.
 
 Cuando no se cumplan los requisitos a que se refiere este artículo, las autoridades hacendarías requerirán al promovente a fin de que en un plazo de diez días cumpla con el requisito omitido. En caso de no subsanarse la omisión en dicho plazo, la promoción se tendrá por no presentada.
 
@@ -1555,17 +1555,17 @@ Cuando no se cumplan los requisitos a que se refiere este artículo, las autorid
 
 Las promociones que se presenten ante las autoridades hacendarías en las que se formulen consultas o solicitudes de autorización para las que no haya forma oficial deberán cumplir, en adición a los requisitos establecidos en el artículo anterior con lo siguiente:
 
-Señalar los números telefónicos, en su caso, del contribuyente y el de los autorizados en los términos del Artículo siguiente de este Código;
+I. Señalar los números telefónicos, en su caso, del contribuyente y el de los autorizados en los términos del Artículo siguiente de este Código;
 
-Describir las actividades a las que se dedique el interesado;
+II. Describir las actividades a las que se dedique el interesado;
 
-Indicar el monto de la operación u operaciones objeto de la promoción;
+III. Indicar el monto de la operación u operaciones objeto de la promoción;
 
-Señalar todos los hechos y circunstancias relacionados con la promoción, así como acompañar los documentos e información que soporten tales hechos o circunstancias;
+IV. Señalar todos los hechos y circunstancias relacionados con la promoción, así como acompañar los documentos e información que soporten tales hechos o circunstancias;
 
-Indicar si los hechos o circunstancias sobre los que versa la promoción han sido previamente planteados ante una autoridad hacendaría distinta a la que recibió la promoción o ante autoridades administrativas o judiciales y, en su caso, el sentido de la resolución;
+V. Indicar si los hechos o circunstancias sobre los que versa la promoción han sido previamente planteados ante una autoridad hacendaría distinta a la que recibió la promoción o ante autoridades administrativas o judiciales y, en su caso, el sentido de la resolución;
 
-Indicar si el contribuyente se encuentra sujeto al ejercicio de las facultades de comprobación por parte de las autoridades hacendarias, señalando los períodos y las contribuciones, objeto de la revisión. Asimismo, deberá mencionar si se encuentra dentro del plazo para que las autoridades hacendarías emitan la resolución a que se refiere el artículo 85 de este Código.
+VI. Indicar si el contribuyente se encuentra sujeto al ejercicio de las facultades de comprobación por parte de las autoridades hacendarias, señalando los períodos y las contribuciones, objeto de la revisión. Asimismo, deberá mencionar si se encuentra dentro del plazo para que las autoridades hacendarías emitan la resolución a que se refiere el artículo 85 de este Código.
 
 Si el promovente no se encuentra en los supuestos a que se refieren las fracciones V y VI, de este artículo, deberá manifestarlo así expresamente.
 
@@ -1629,33 +1629,33 @@ Cuando los contribuyentes remitan un documento digital a las autoridades hacenda
 
 La Secretaría podrá proporcionar los siguientes servicios de certificación de firmas electrónicas avanzadas:
 
-Verificar la identidad de los usuarios y su vinculación con los medios de identificación electrónica.
+I. Verificar la identidad de los usuarios y su vinculación con los medios de identificación electrónica.
 
-Comprobar la integridad de los documentos digitales expedidos por las autoridades hacendarias.
+II. Comprobar la integridad de los documentos digitales expedidos por las autoridades hacendarias.
 
-Llevar los registros de los elementos de identificación y de vinculación con los medios de identificación electrónicos de los firmantes y, en su caso, de la representación legal de los firmantes y de aquella información con la que haya verificado el cumplimiento de fiabilidad de las firmas electrónicas avanzadas y emitir el certificado.
+III. Llevar los registros de los elementos de identificación y de vinculación con los medios de identificación electrónicos de los firmantes y, en su caso, de la representación legal de los firmantes y de aquella información con la que haya verificado el cumplimiento de fiabilidad de las firmas electrónicas avanzadas y emitir el certificado.
 
-Poner a disposición de los firmantes los medios de generación de los datos de creación y de verificación de firmas electrónicas avanzadas o sellos digitales.
+IV. Poner a disposición de los firmantes los medios de generación de los datos de creación y de verificación de firmas electrónicas avanzadas o sellos digitales.
 
-Informar, antes de la emisión de un certificado a la persona que solicite sus servicios, de las condiciones precisas para la utilización del certificado y de sus limitaciones de uso.
+V. Informar, antes de la emisión de un certificado a la persona que solicite sus servicios, de las condiciones precisas para la utilización del certificado y de sus limitaciones de uso.
 
 ###### Artículo 96.
 
 Los certificados que emita la Secretaría para ser considerados válidos deberán contener como mínimo los datos siguientes:
 
-La mención de que se expiden como tales. Tratándose de certificados de sellos digitales, se deberán especificar las limitantes que tengan para su uso.
+I. La mención de que se expiden como tales. Tratándose de certificados de sellos digitales, se deberán especificar las limitantes que tengan para su uso.
 
-El código de identificación único del certificado, comprendiendo los datos del emisor y su número de serie.
+II. El código de identificación único del certificado, comprendiendo los datos del emisor y su número de serie.
 
-La mención de que fue emitido por la Secretaría y una dirección electrónica.
+III. La mención de que fue emitido por la Secretaría y una dirección electrónica.
 
-Nombre del titular del certificado y su clave del registro federal de contribuyentes, cuando cuente con éste último.
+IV. Nombre del titular del certificado y su clave del registro federal de contribuyentes, cuando cuente con éste último.
 
-Período de vigencia del certificado, especificando el día de inicio de su vigencia y la fecha de su terminación.
+V. Período de vigencia del certificado, especificando el día de inicio de su vigencia y la fecha de su terminación.
 
-La mención de la tecnología empleada en la creación de la firma electrónica avanzada contenida en el certificado.
+VI. La mención de la tecnología empleada en la creación de la firma electrónica avanzada contenida en el certificado.
 
-La clave pública del titular del certificado.
+VII. La clave pública del titular del certificado.
 
 Cuando se trate de certificados emitidos por autoridades certificadoras competentes, que amparen datos de creación de firmas electrónicas que se utilicen para los efectos fiscales, dichos certificados deberán reunir los requisitos a que se refieren las fracciones anteriores, con excepción del señalado en la fracción III. En sustitución del requisito contenido en dicha fracción, el certificado deberá contener la identificación de la autoridad certificadora competente.
 
@@ -1663,23 +1663,23 @@ Cuando se trate de certificados emitidos por autoridades certificadoras competen
 
 Los certificados que emita la Secretaría, quedarán sin efectos cuando:
 
-Lo solicite el firmante.
+I. Lo solicite el firmante.
 
-Lo ordene una resolución judicial o administrativa.
+II. Lo ordene una resolución judicial o administrativa.
 
-Fallezca la persona física titular del certificado. En este caso la revocación deberá solicitarse por un tercero legalmente autorizado, quien deberá acompañar el acta de defunción correspondiente.
+III. Fallezca la persona física titular del certificado. En este caso la revocación deberá solicitarse por un tercero legalmente autorizado, quien deberá acompañar el acta de defunción correspondiente.
 
-Se disuelvan, liquiden o extingan las sociedades, asociaciones y demás personas morales. En este caso, serán los liquidadores quienes presenten la solicitud correspondiente.
+IV. Se disuelvan, liquiden o extingan las sociedades, asociaciones y demás personas morales. En este caso, serán los liquidadores quienes presenten la solicitud correspondiente.
 
-La sociedad escindente o la sociedad fusionada desaparezca con motivo de la escisión o fusión, respectivamente. En el primer caso, la cancelación la podrá solicitar cualquiera de las sociedades escindidas; en el segundo, la sociedad que subsista.
+V. La sociedad escindente o la sociedad fusionada desaparezca con motivo de la escisión o fusión, respectivamente. En el primer caso, la cancelación la podrá solicitar cualquiera de las sociedades escindidas; en el segundo, la sociedad que subsista.
 
-Transcurra el plazo de vigencia del certificado.
+VI. Transcurra el plazo de vigencia del certificado.
 
-Se pierda o inutilice por daños, el medio electrónico en el que se contengan los certificados.
+VII. Se pierda o inutilice por daños, el medio electrónico en el que se contengan los certificados.
 
-Se compruebe que al momento de su expedición, el certificado no cumplió los requisitos legales, situación que no afectará los derechos de terceros de buena fe.
+VIII. Se compruebe que al momento de su expedición, el certificado no cumplió los requisitos legales, situación que no afectará los derechos de terceros de buena fe.
 
-Cuando se ponga en riesgo la confidencialidad de los datos de creación de firma electrónica avanzada de la Secretaría.
+IX. Cuando se ponga en riesgo la confidencialidad de los datos de creación de firma electrónica avanzada de la Secretaría.
 
 La Secretaría, podrá cancelar sus propios certificados de sellos o firmas digitales, cuando se den hipótesis análogas a las previstas en las fracciones VII y IX de este artículo.
 
@@ -1697,11 +1697,11 @@ La integridad y autoría de un documento digital con firma electrónica avanzada
 
 El titular de un certificado emitido por la Secretaría, tendrá las siguientes obligaciones:
 
-Actuar con diligencia y establecer los medios razonables para evitar la utilización no autorizada de los datos de creación de la firma.
+I. Actuar con diligencia y establecer los medios razonables para evitar la utilización no autorizada de los datos de creación de la firma.
 
-Cuando se emplee el certificado en relación con una firma electrónica avanzada, actuar con diligencia razonable para cerciorarse de que todas las declaraciones que haya hecho en relación con el certificado, con su vigencia, o que hayan sido consignados en el mismo, son exactas.
+II. Cuando se emplee el certificado en relación con una firma electrónica avanzada, actuar con diligencia razonable para cerciorarse de que todas las declaraciones que haya hecho en relación con el certificado, con su vigencia, o que hayan sido consignados en el mismo, son exactas.
 
-Solicitar la revocación del certificado ante cualquier circunstancia que pueda poner en riesgo la privacidad de sus datos de creación de firma.
+III. Solicitar la revocación del certificado ante cualquier circunstancia que pueda poner en riesgo la privacidad de sus datos de creación de firma.
 
 El titular del certificado será responsable de las consecuencias jurídicas que deriven, por no cumplir oportunamente con las obligaciones previstas en el presente artículo.
 
@@ -1709,9 +1709,9 @@ El titular del certificado será responsable de las consecuencias jurídicas que
 
 Las personas físicas y morales inscritas en el registro estatal de contribuyentes tendrán asignado un buzón tributario, consistente en un sistema de comunicación electrónico ubicado en la página de Internet de la Secretaría del Estado, a través del cual:
 
-La autoridad hacendaria realizará la notificación de cualquier acto o resolución administrativa que emita, en documentos digitales, incluyendo cualquiera que pueda ser recurrido.
+I. La autoridad hacendaria realizará la notificación de cualquier acto o resolución administrativa que emita, en documentos digitales, incluyendo cualquiera que pueda ser recurrido.
 
-Los contribuyentes presentarán promociones, solicitudes, avisos, o darán cumplimiento a requerimientos de la autoridad hacendaria, a través de documentos digitales, y podrán realizar consultas sobre su situación hacendaria.
+II. Los contribuyentes presentarán promociones, solicitudes, avisos, o darán cumplimiento a requerimientos de la autoridad hacendaria, a través de documentos digitales, y podrán realizar consultas sobre su situación hacendaria.
 
 Las personas físicas y morales que tenían asignado un buzón tributario deberán consultarlo dentro de los tres días siguientes a aquél en que reciban un aviso electrónico enviado por la Secretaría mediante los mecanismos de comunicación que el contribuyente elija, de entre los que se den a conocer mediante reglas de carácter general.
 
@@ -1731,7 +1731,7 @@ Las áreas de recaudación de ingresos autorizadas para el cobro de las contribu
 
 Delegaciones de Finanzas Jurisdicción
 
-Comitán de Domínguez. Comitán de Domínguez, Maravilla
+I. Comitán de Domínguez. Comitán de Domínguez, Maravilla
 
 Tenejapa, La Independencia, La Trinitaria,
 
@@ -1739,7 +1739,7 @@ Las Margaritas, Venustiano Carranza, Las
 
 Rosas, Socoltenago, Tzimol.
 
-Ocosingo. Altamirano, Chilón, Ocosingo, Oxchuc,
+II. Ocosingo. Altamirano, Chilón, Ocosingo, Oxchuc,
 
 Sabanilla, San Juan Cancuc, Sitalá, Tila,
 
@@ -1747,7 +1747,7 @@ Tumbalá, Yajalón.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
 
-San Cristóbal de las Casas. Aldama, Amatenango del Valle,
+III. San Cristóbal de las Casas. Aldama, Amatenango del Valle,
 
 Chalchihuitán, Chanal, Chenalhó,
 
@@ -1761,7 +1761,7 @@ Teopisca, Zinacantán, Bochil, Jitotol, El
 
 Bosque, Huitiupán, San Andrés Duraznal y Simojovel.
 
-Palenque. Benemérito de las Américas, Catazajá, La
+IV. Palenque. Benemérito de las Américas, Catazajá, La
 
 Libertad, Marqués de Comillas, Palenque,
 
@@ -1769,13 +1769,13 @@ Salto de Agua.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2017*
 
-Pichucalco. Amatán, Ixhuatán, Ixtacomitán, Ixtapangajoya, Chapultenango, Pantepec, Pichucalco, Pueblo Nuevo Solistahuacán, Rayón, Solosuchiapa, Sunuapa, Tapalapa, Tapilula, Rincón Chamula San Pedro.
+V. Pichucalco. Amatán, Ixhuatán, Ixtacomitán, Ixtapangajoya, Chapultenango, Pantepec, Pichucalco, Pueblo Nuevo Solistahuacán, Rayón, Solosuchiapa, Sunuapa, Tapalapa, Tapilula, Rincón Chamula San Pedro.
 
-Reforma. Juárez, Ostuacán y Reforma.
+VI. Reforma. Juárez, Ostuacán y Reforma.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2018*
 
-Tapachula. Cacahoatán,
+VII. Tapachula. Cacahoatán,
 
 Frontera Hidalgo,
 
@@ -1789,7 +1789,7 @@ Unión Juárez.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-Motozintla. Amatenango de la Frontera,
+VIII. Motozintla. Amatenango de la Frontera,
 
 Bejucal de Ocampo, Bella Vista,
 
@@ -1803,17 +1803,17 @@ Siltepec, Capitán Luis Ángel Vidal y
 
 Honduras de la Sierra.
 
-Huixtla. Acacoyagua, Acapetahua, Escuintla,
+IX. Huixtla. Acacoyagua, Acapetahua, Escuintla,
 
 Huixtla, Mapastepec, Tuzantán, Villa
 
 Comaltitlán.
 
-Tonalá. Arriaga, Pijijiapan y Tonalá.
+X. Tonalá. Arriaga, Pijijiapan y Tonalá.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
 
-Tuxtla Gutiérrez. Acala, Coapilla, Chiapa de Corzo,
+XI. Tuxtla Gutiérrez. Acala, Coapilla, Chiapa de Corzo,
 
 Chiapilla Chicoasén, Copainalá,
 
@@ -1831,13 +1831,13 @@ Tuxtla Guitiérrez.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
 
-Cintalapa. Cintalapa, Belisario Domínguez,
+XII. Cintalapa. Cintalapa, Belisario Domínguez,
 
 Jiquipilas, Ocozocoautla de
 
 Espinosa y Berriozábal.
 
-Villaflores. Ángel Albino Corzo, El Parral, La
+XIII. Villaflores. Ángel Albino Corzo, El Parral, La
 
 Concordia, Montecristo de Guerrero, Villa
 
@@ -1857,15 +1857,15 @@ También se podrán incorporar las instituciones bancarias y terceros autorizado
 
 Las autoridades hacendarías, para el desarrollo de su función y obtener una mejor tributación deberán:
 
-Establecer en las áreas de recaudación de ingresos, módulos de información al público, con el fin de orientar y auxiliar a los contribuyentes en el cumplimiento de sus obligaciones.
+I. Establecer en las áreas de recaudación de ingresos, módulos de información al público, con el fin de orientar y auxiliar a los contribuyentes en el cumplimiento de sus obligaciones.
 
-Dar a conocer con toda oportunidad las formas y la papelería que se requiera para realizar declaraciones o pagos de las contribuciones.
+II. Dar a conocer con toda oportunidad las formas y la papelería que se requiera para realizar declaraciones o pagos de las contribuciones.
 
-Señalar en forma precisa en los requerimientos mediante los cuales se exija a los contribuyentes la presentación de declaraciones, avisos y demás documentos a que estén obligados, cuál es el documento cuya presentación se exige.
+III. Señalar en forma precisa en los requerimientos mediante los cuales se exija a los contribuyentes la presentación de declaraciones, avisos y demás documentos a que estén obligados, cuál es el documento cuya presentación se exige.
 
-Difundir entre los contribuyentes los derechos y medios de defensa que se pueden hacer valer contra las resoluciones de las autoridades hacendarías.
+IV. Difundir entre los contribuyentes los derechos y medios de defensa que se pueden hacer valer contra las resoluciones de las autoridades hacendarías.
 
-Publicar anualmente las resoluciones dictadas por las autoridades hacendarías que establezcan disposiciones de carácter general, agrupándolas de manera que faciliten su conocimiento por parte de los contribuyentes; se podrán publicar aisladamente aquellas disposiciones cuyos efectos se limitan a períodos inferiores a un año.
+V. Publicar anualmente las resoluciones dictadas por las autoridades hacendarías que establezcan disposiciones de carácter general, agrupándolas de manera que faciliten su conocimiento por parte de los contribuyentes; se podrán publicar aisladamente aquellas disposiciones cuyos efectos se limitan a períodos inferiores a un año.
 
 ###### Artículo 103.
 
@@ -1893,15 +1893,15 @@ La Secretaría podrá suministrar información de carácter fiscal, a través de
 
 Los actos administrativos que se deban notificar deberán tener por lo menos los siguientes requisitos:
 
-Constar por escrito en documento impreso o digital.
+I. Constar por escrito en documento impreso o digital.
 
-Tratándose de actos administrativos que consten en documentos digitales y deban ser notificados personalmente o por medio del buzón tributario, deberán transmitirse codificados a los destinatarios.
+II. Tratándose de actos administrativos que consten en documentos digitales y deban ser notificados personalmente o por medio del buzón tributario, deberán transmitirse codificados a los destinatarios.
 
-Señalar lugar y fecha de emisión.
+III. Señalar lugar y fecha de emisión.
 
-Estar fundado y motivado y expresar la resolución, objeto o propósito de que se trate.
+IV. Estar fundado y motivado y expresar la resolución, objeto o propósito de que se trate.
 
-Ostentar la firma del funcionario competente y, en su caso, el nombre o nombres de las personas a las que vaya dirigido. Cuando se ignore el nombre de la persona a la que va dirigido, se señalarán los datos suficientes que permitan su identificación. En el caso de resoluciones administrativas que consten en documentos digitales, deberán contener la firma electrónica avanzada del funcionario competente, la que tendrá el mismo valor que la firma autógrafa.
+V. Ostentar la firma del funcionario competente y, en su caso, el nombre o nombres de las personas a las que vaya dirigido. Cuando se ignore el nombre de la persona a la que va dirigido, se señalarán los datos suficientes que permitan su identificación. En el caso de resoluciones administrativas que consten en documentos digitales, deberán contener la firma electrónica avanzada del funcionario competente, la que tendrá el mismo valor que la firma autógrafa.
 
 Si se trata de resoluciones administrativas que determinen la responsabilidad solidaria, se señalará además, la causa legal de la responsabilidad.
 
@@ -1909,7 +1909,7 @@ Si se trata de resoluciones administrativas que determinen la responsabilidad so
 
 Las notificaciones de los actos administrativos se efectuarán de la siguiente manera:
 
-Personalmente o por correo certificado o mensaje de datos con acuse de recibo en el buzón tributario, cuando se trate de citatorios, requerimientos, solicitudes de informes o documentos y de actos administrativos que puedan ser recurridos.
+I. Personalmente o por correo certificado o mensaje de datos con acuse de recibo en el buzón tributario, cuando se trate de citatorios, requerimientos, solicitudes de informes o documentos y de actos administrativos que puedan ser recurridos.
 
 La notificación electrónica de documentos digitales se realizará en el buzón tributario conforme las reglas de carácter general que para tales efectos establezca la Secretaría.
 
@@ -1947,25 +1947,25 @@ Para lo señalado en esta fracción, en el momento de la notificación se entreg
 
 En el caso de notificaciones por correo electrónico, el acuse de recibo consistirá en el documento digital con firma electrónica que transmita el destinatario al abrir el documento digital. Para los efectos de este párrafo, se entenderá como firma electrónica del particular notificado, la que se genere al utilizar la clave que la Secretaría le proporcione para abrir los documentos digitales que le envíe.
 
-Por correo ordinario o por telegrama, cuando se trate de actos distintos a los referidos en la fracción anterior.
+II. Por correo ordinario o por telegrama, cuando se trate de actos distintos a los referidos en la fracción anterior.
 
 *REFORMADA, P.O. 14 DE DICIEMBRE DE 2022*
 
-Por estrados, cuando la persona a quien deba notificarse no sea localizable en el domicilio que haya señalado para efectos del Registro Estatal de Contribuyentes, se ignore su domicilio o el de su representante, desaparezca, se oponga a la diligencia de notificación, desocupe el local donde tenga su domicilio fiscal sin dar el aviso de cambio de domicilio y en los demás casos que señalen las leyes hacendarías y este Código; misma que se efectuará fijando durante diez días el documento que se pretenda notificar en un sitio abierto al público de las oficinas de la autoridad que efectúe la notificación y publicando el documento citado, durante el mismo plazo, en la página electrónica que al efecto establezca la Secretaría; dicho plazo se contará a partir del día siguiente a aquel en que el documento fue fijado o publicado según corresponda; la autoridad dejará constancia de ello en el expediente respectivo. En estos casos, se tendrá como fecha de notificación la del séptimo día contado a partir del día siguiente a aquél en el que se hubiera fijado o publicado el documento.
+III. Por estrados, cuando la persona a quien deba notificarse no sea localizable en el domicilio que haya señalado para efectos del Registro Estatal de Contribuyentes, se ignore su domicilio o el de su representante, desaparezca, se oponga a la diligencia de notificación, desocupe el local donde tenga su domicilio fiscal sin dar el aviso de cambio de domicilio y en los demás casos que señalen las leyes hacendarías y este Código; misma que se efectuará fijando durante diez días el documento que se pretenda notificar en un sitio abierto al público de las oficinas de la autoridad que efectúe la notificación y publicando el documento citado, durante el mismo plazo, en la página electrónica que al efecto establezca la Secretaría; dicho plazo se contará a partir del día siguiente a aquel en que el documento fue fijado o publicado según corresponda; la autoridad dejará constancia de ello en el expediente respectivo. En estos casos, se tendrá como fecha de notificación la del séptimo día contado a partir del día siguiente a aquél en el que se hubiera fijado o publicado el documento.
 
-Por edictos, en el caso de que la persona a quien deba notificarse hubiera fallecido y no se conozca al representante de la sucesión; se hará mediante publicaciones en cualquiera de los siguientes medios:
+IV. Por edictos, en el caso de que la persona a quien deba notificarse hubiera fallecido y no se conozca al representante de la sucesión; se hará mediante publicaciones en cualquiera de los siguientes medios:
 
-Durante tres publicaciones consecutivas en el Periódico Oficial.
+a) Durante tres publicaciones consecutivas en el Periódico Oficial.
 
-Por un día en un diario de mayor circulación en el Estado.
+b) Por un día en un diario de mayor circulación en el Estado.
 
-Durante cinco días en la página electrónica que al efecto establezca la Secretaría.
+c) Durante cinco días en la página electrónica que al efecto establezca la Secretaría.
 
 Las publicaciones a que se refiere esta fracción, contendrán un extracto de los actos que se notifican.
 
 En este caso se tendrá como fecha de notificación la de la última publicación.
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2021)
+V. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2021)
 
 ###### Artículo 108.
 
@@ -2013,11 +2013,11 @@ En ningún caso se aplicará el procedimiento administrativo de ejecución para 
 
 Cuando sea necesario emplear el Procedimiento Administrativo de Ejecución para hacer efectivo un crédito fiscal, las personas físicas y las morales estarán obligadas a pagar el 2% del crédito fiscal, por concepto de gastos de ejecución, por cada una de las diligencias que a continuación se indican:
 
-Por el requerimiento señalado en el primer párrafo del artículo 117 de este Código.
+I. Por el requerimiento señalado en el primer párrafo del artículo 117 de este Código.
 
-Por la del embargo, incluyendo los señalados en los artículos 66 fracción II y 27 fracción V de este Código.
+II. Por la del embargo, incluyendo los señalados en los artículos 66 fracción II y 27 fracción V de este Código.
 
-Por la de remate, enajenación fuera de remate o adjudicación al fisco estatal.
+III. Por la de remate, enajenación fuera de remate o adjudicación al fisco estatal.
 
 Cuando en los casos de las fracciones anteriores, el 2% del crédito sea inferior a \$370.00 pesos, se cobrará esta cantidad en vez del 2% del crédito.
 
@@ -2051,13 +2051,13 @@ Quien realice el acto de inspección llevará a cabo el embargo, si está facult
 
 Las autoridades hacendarias, para hacer efectivo un crédito fiscal exigible y el importe de sus accesorios legales, requerirán de pago al deudor y en caso de que no pruebe en el acto haberlo efectuado procederán como sigue:
 
-A embargar bienes suficientes para, en su caso, rematarlos, enajenarlos fuera de subasta o adjudicarlos en favor del fisco; y
+I. A embargar bienes suficientes para, en su caso, rematarlos, enajenarlos fuera de subasta o adjudicarlos en favor del fisco; y
 
-A embargar depósitos bancarios o cualquier otro deposito en moneda nacional o extranjera que se realice en cualquier tipo de cuenta que tenga a su nombre el contribuyente en alguna de las entidades financieras, con la finalidad de hacer efectivo el crédito fiscal.
+II. A embargar depósitos bancarios o cualquier otro deposito en moneda nacional o extranjera que se realice en cualquier tipo de cuenta que tenga a su nombre el contribuyente en alguna de las entidades financieras, con la finalidad de hacer efectivo el crédito fiscal.
 
 En el caso de que se embarguen depósitos bancarios, u otros depósitos a que se refiere el párrafo anterior, el monto del embargo sólo podrá ser hasta por el importe del crédito fiscal actualizado y sus accesorios legales que correspondan hasta la fecha en que se practique, ya sea en una o más cuentas. Lo anterior, siempre y cuando, previo al embargo, la autoridad hacendaria cuente con información de las cuentas y los saldos que existan en las mismas.
 
-A embargar negociaciones con todo lo que de hecho y por derecho les corresponda, a fin de obtener, mediante la intervención de ellas, los ingresos necesarios que permitan satisfacer el crédito fiscal y los accesorios legales.
+III. A embargar negociaciones con todo lo que de hecho y por derecho les corresponda, a fin de obtener, mediante la intervención de ellas, los ingresos necesarios que permitan satisfacer el crédito fiscal y los accesorios legales.
 
 El embargo de bienes raíces, de derechos reales y de negociaciones de cualquier género se inscribirán en el Registro Público de la Propiedad y del Comercio que corresponda, en atención a la naturaleza de los bienes o derechos de que se trate.
 
@@ -2069,17 +2069,17 @@ Si la exigibilidad se origina por cese de la prórroga, o de la autorización pa
 
 La autoridad hacendaria procederá a la inmovilización de depósitos bancarios, seguros o cualquier otro depósito en moneda nacional que se realice en cualquier tipo de cuenta que tenga a su nombre el contribuyente en las entidades financieras o sociedades cooperativas de ahorro y préstamo, o de inversiones y valores, a excepción de los depósitos que una persona tenga en su cuenta individual de ahorro para el retiro, incluidas las aportaciones voluntarias que se hayan realizado hasta por el monto de las aportaciones efectuadas conforme a la Ley de la materia, de acuerdo con lo siguiente:
 
-Cuando los créditos fiscales se encuentren firmes.
+I. Cuando los créditos fiscales se encuentren firmes.
 
-Tratándose de créditos fiscales que se encuentren impugnados y no estén debidamente garantizados, procederá la inmovilización en los siguientes supuestos:
+II. Tratándose de créditos fiscales que se encuentren impugnados y no estén debidamente garantizados, procederá la inmovilización en los siguientes supuestos:
 
-Cuando el contribuyente no se encuentre localizado en su domicilio o desocupe el local donde tenga su domicilio fiscal, sin presentar el aviso de cambio de domicilio al registro estatal de contribuyentes.
+a. Cuando el contribuyente no se encuentre localizado en su domicilio o desocupe el local donde tenga su domicilio fiscal, sin presentar el aviso de cambio de domicilio al registro estatal de contribuyentes.
 
-Cuando no esté debidamente asegurado el interés fiscal por resultar insuficiente la garantía ofrecida.
+b. Cuando no esté debidamente asegurado el interés fiscal por resultar insuficiente la garantía ofrecida.
 
-Cuando la garantía ofrecida sea insuficiente y el contribuyente no haya efectuado la ampliación requerida por la autoridad hacendaria.
+c. Cuando la garantía ofrecida sea insuficiente y el contribuyente no haya efectuado la ampliación requerida por la autoridad hacendaria.
 
-Cuando se hubiera realizado el embargo de bienes cuyo valor sea insuficiente para satisfacer el interés fiscal o se desconozca el valor de éstos.
+d. Cuando se hubiera realizado el embargo de bienes cuyo valor sea insuficiente para satisfacer el interés fiscal o se desconozca el valor de éstos.
 
 Sólo procederá la inmovilización hasta por el importe del crédito fiscal y sus accesorios o, en su caso, hasta por el importe en que la garantía que haya ofrecido el contribuyente no alcance a cubrir los mismos a la fecha en que se lleve a cabo la inmovilización. Lo anterior, siempre y cuando, previo al embargo, la autoridad hacendaria cuente con información de las cuentas y los saldos que existan en las mismas.
 
@@ -2105,37 +2105,37 @@ En ningún caso procederá la inmovilización de los depósitos o seguros, por u
 
 El deudor o en su defecto la persona con quien se entienda la diligencia, podrá designar dos testigos y, si no lo hiciere o al terminar la diligencia los testigos designados se negaren a firmar, así lo hará constar el ejecutor en el acta respectiva, sin que tales circunstancias afecten la legalidad del embargo. Asimismo, dicho deudor podrá designar los bienes que deban embargarse, siempre que se sujete al orden siguiente:
 
-Los bienes inmuebles o la negociación en los casos a que se refiere la fracción II del artículo anterior;
+I. Los bienes inmuebles o la negociación en los casos a que se refiere la fracción II del artículo anterior;
 
-En los demás casos:
+II. En los demás casos:
 
-Dinero, metales preciosos y depósitos bancarios.
+a) Dinero, metales preciosos y depósitos bancarios.
 
-Acciones, bonos, cupones vencidos, valores mobiliarios y en general créditos de inmediato y fácil cobro a cargo de instituciones o empresas particulares de reconocida solvencia.
+b) Acciones, bonos, cupones vencidos, valores mobiliarios y en general créditos de inmediato y fácil cobro a cargo de instituciones o empresas particulares de reconocida solvencia.
 
-Alhajas y objetos de arte;
+c) Alhajas y objetos de arte;
 
-Frutos o rentas de toda especie;
+d) Frutos o rentas de toda especie;
 
-Bienes muebles no comprendidos en los incisos anteriores;
+e) Bienes muebles no comprendidos en los incisos anteriores;
 
-Negociaciones comerciales, industriales, o agrícolas;
+f) Negociaciones comerciales, industriales, o agrícolas;
 
-Créditos o derechos no comprendidos en el inciso b de este artículo.
+g) Créditos o derechos no comprendidos en el inciso b de este artículo.
 
 ###### Artículo 120.
 
 El ejecutor podrá señalar bienes sin sujetarse al orden establecido en el artículo anterior, cuando el deudor o la persona con quien se entienda la diligencia:
 
-No señalare bienes suficientes a juicio del mismo ejecutor o, no haya seguido dicho orden al hacer el señalamiento.
+I. No señalare bienes suficientes a juicio del mismo ejecutor o, no haya seguido dicho orden al hacer el señalamiento.
 
-Cuando teniendo otros bienes susceptibles de embargo señale:
+II. Cuando teniendo otros bienes susceptibles de embargo señale:
 
-Bienes ubicados fuera de la circunscripción del Área de Recaudación de hacienda.
+a) Bienes ubicados fuera de la circunscripción del Área de Recaudación de hacienda.
 
-Bienes que ya reportaren cualquier gravamen real o algún embargo anterior.
+b) Bienes que ya reportaren cualquier gravamen real o algún embargo anterior.
 
-Bienes de fácil descomposición o deterioro, o materias inflamables.
+c) Bienes de fácil descomposición o deterioro, o materias inflamables.
 
 El ejecutor deberá señalar, invariablemente, bienes que sean de fácil realización o venta. En el caso de bienes inmuebles, el ejecutor solicitara al deudor o a la persona con quien se entienda la diligencia que manifieste bajo protesta de decir verdad si dichos bienes reportan cualquier gravamen real, embargo anterior, se encuentran en copropiedad o pertenecen a sociedad conyugal alguna. Para estos efectos, el deudor o la persona con quien se entienda la diligencia deberá acreditar fehacientemente dichos hechos dentro de los 15 días siguientes a aquel en que se inicio la diligencia correspondiente, haciéndose constar esta situación en el acta que se levante o bien, su negativa.
 
@@ -2157,15 +2157,15 @@ En tanto el crédito fiscal garantizado no quede firme, el contribuyente titular
 
 Una vez que el crédito fiscal quede firme, la autoridad hacendaria procederá como sigue:
 
-Si la autoridad hacendaria tiene inmovilizadas cuentas en entidades financieras, o de inversiones y valores, y el contribuyente no ofreció otra forma de garantía del interés fiscal suficiente antes de que el crédito fiscal quedara firme, la autoridad hacendaria ordenará a la entidad financiera la transferencia de los recursos hasta por el monto del crédito fiscal, o hasta por el importe en que la garantía que haya ofrecido el contribuyente no alcance a cubrir el mismo. La entidad financiera deberá informar a la Secretaría, dentro de los tres días posteriores a la orden de transferencia, el monto transferido y acompañar el comprobante que acredite el traspaso de fondos a la cuenta que para tales efectos designe la Secretaría.
+I. Si la autoridad hacendaria tiene inmovilizadas cuentas en entidades financieras, o de inversiones y valores, y el contribuyente no ofreció otra forma de garantía del interés fiscal suficiente antes de que el crédito fiscal quedara firme, la autoridad hacendaria ordenará a la entidad financiera la transferencia de los recursos hasta por el monto del crédito fiscal, o hasta por el importe en que la garantía que haya ofrecido el contribuyente no alcance a cubrir el mismo. La entidad financiera deberá informar a la Secretaría, dentro de los tres días posteriores a la orden de transferencia, el monto transferido y acompañar el comprobante que acredite el traspaso de fondos a la cuenta que para tales efectos designe la Secretaría.
 
-Si el interés fiscal se encuentra garantizado en alguna forma distinta a las establecidas en las fracciones I y III del artículo 27 de este Código, la autoridad hacendaria procederá a requerir al contribuyente para que efectúe el pago del crédito fiscal en el plazo de cinco días siguientes a la notificación del requerimiento.
+II. Si el interés fiscal se encuentra garantizado en alguna forma distinta a las establecidas en las fracciones I y III del artículo 27 de este Código, la autoridad hacendaria procederá a requerir al contribuyente para que efectúe el pago del crédito fiscal en el plazo de cinco días siguientes a la notificación del requerimiento.
 
 En caso de no efectuarlo, la autoridad hacendaria podrá, indistintamente, hacer efectiva la garantía ofrecida, o proceder en los términos del párrafo anterior, a la transferencia de los recursos respectivos. En este caso, una vez que la entidad financiera informe a la Secretaría haber transferido los recursos suficientes para cubrir el crédito fiscal, la autoridad hacendaria deberá proceder en un plazo máximo de tres días, a liberar la garantía otorgada.
 
-Si el interés fiscal se encuentra garantizado en alguna de las formas establecidas en las fracciones I y III del artículo 27 de este Código, la autoridad hacendaria procederá a hacer efectiva la garantía.
+III. Si el interés fiscal se encuentra garantizado en alguna de las formas establecidas en las fracciones I y III del artículo 27 de este Código, la autoridad hacendaria procederá a hacer efectiva la garantía.
 
-Si el interés fiscal no se encuentra garantizado, la autoridad hacendaria podrá proceder a la transferencia de recursos en los términos de la fracción I de este artículo.
+IV. Si el interés fiscal no se encuentra garantizado, la autoridad hacendaria podrá proceder a la transferencia de recursos en los términos de la fracción I de este artículo.
 
 ###### Artículo 123.
 
@@ -2191,31 +2191,31 @@ El embargo podrá ampliarse en cualquier momento del Procedimiento Administrativ
 
 Quedan exceptuados de embargo:
 
-El lecho cotidiano y los vestidos del deudor y de sus familiares;
+I. El lecho cotidiano y los vestidos del deudor y de sus familiares;
 
-Los muebles de uso indispensable del deudor y de sus familiares, no siendo de lujo, a juicio del ejecutor;
+II. Los muebles de uso indispensable del deudor y de sus familiares, no siendo de lujo, a juicio del ejecutor;
 
-Los libros, instrumentos, útiles y mobiliario indispensable para el ejercicio de la profesión, arte u oficio a que se dedique el deudor;
+III. Los libros, instrumentos, útiles y mobiliario indispensable para el ejercicio de la profesión, arte u oficio a que se dedique el deudor;
 
-La maquinaria, enseres y semovientes propios para las actividades de las negociaciones industriales, comerciales o agrícolas, en cuanto fueren necesarios para su funcionamiento a juicio del ejecutor, pero podrán ser objeto de embargo con la negociación a que estén designados;
+IV. La maquinaria, enseres y semovientes propios para las actividades de las negociaciones industriales, comerciales o agrícolas, en cuanto fueren necesarios para su funcionamiento a juicio del ejecutor, pero podrán ser objeto de embargo con la negociación a que estén designados;
 
-Las armas, vehículos y caballos que los militares en servicio deban usar conforme a las leyes;
+V. Las armas, vehículos y caballos que los militares en servicio deban usar conforme a las leyes;
 
-Los granos, mientras éstos no hayan sido cosechados, pero no los derechos sobre las siembras;
+VI. Los granos, mientras éstos no hayan sido cosechados, pero no los derechos sobre las siembras;
 
-El derecho de usufructo, pero no los frutos de éste;
+VII. El derecho de usufructo, pero no los frutos de éste;
 
-Los derechos de uso o habitación;
+VIII. Los derechos de uso o habitación;
 
-El patrimonio de familia en los términos que establezcan las Leyes, desde su inscripción en el Registro Público de la Propiedad y del Comercio;
+IX. El patrimonio de familia en los términos que establezcan las Leyes, desde su inscripción en el Registro Público de la Propiedad y del Comercio;
 
-Los sueldos y salarios;
+X. Los sueldos y salarios;
 
-Las pensiones alimenticias;
+XI. Las pensiones alimenticias;
 
-Las pensiones civiles y militares concedidas por el Gobierno Federal, Estatal o por los organismos de seguridad social;
+XII. Las pensiones civiles y militares concedidas por el Gobierno Federal, Estatal o por los organismos de seguridad social;
 
-Los ejidos.
+XIII. Los ejidos.
 
 ###### Artículo 128.
 
@@ -2303,21 +2303,21 @@ Tratándose de negociaciones que no constituyan una sociedad, el interventor adm
 
 El depositario, sea administrador o interventor, desempeñará su cargo dentro de las normas jurídicas en vigor, con todas las facultades o responsabilidades inherentes, y tendrá en particular las siguientes obligaciones:
 
-Garantizar su manejo a satisfacción del área de recaudación de ingresos;
+I. Garantizar su manejo a satisfacción del área de recaudación de ingresos;
 
-Manifestar al área de recaudación de ingresos su domicilio fiscal y casa habitación así como sus cambios;
+II. Manifestar al área de recaudación de ingresos su domicilio fiscal y casa habitación así como sus cambios;
 
-Remitir al área de recaudación de ingresos inventarios de los bienes o negociaciones objeto del embargo, con excepción de los valores determinados en el momento del embargo, incluso los de arrendamiento si se hicieron constar en la diligencia, o en caso contrario, luego que sean rescatados;
+III. Remitir al área de recaudación de ingresos inventarios de los bienes o negociaciones objeto del embargo, con excepción de los valores determinados en el momento del embargo, incluso los de arrendamiento si se hicieron constar en la diligencia, o en caso contrario, luego que sean rescatados;
 
 En todo caso, en el inventario se hará constar la ubicación de los bienes o el lugar donde se guarden, a cuyo respecto, todo depositario dará cuenta a la misma oficina de los cambios de localización que se efectuaren.
 
-Recaudar los frutos y productos de los bienes embargados, o los resultados netos de las negociaciones embargadas y, entregar su importe en la caja del área de recaudación de ingresos diariamente, o a medida que se efectúe la recaudación;
+IV. Recaudar los frutos y productos de los bienes embargados, o los resultados netos de las negociaciones embargadas y, entregar su importe en la caja del área de recaudación de ingresos diariamente, o a medida que se efectúe la recaudación;
 
-Ejercitar ante las autoridades competentes, las acciones y actos de gestión necesarios para hacer efectivos los créditos materia del depósito o incluidos en él, así como las rentas, regalías y cualquier otro crédito en numerario o en especie;
+V. Ejercitar ante las autoridades competentes, las acciones y actos de gestión necesarios para hacer efectivos los créditos materia del depósito o incluidos en él, así como las rentas, regalías y cualquier otro crédito en numerario o en especie;
 
-Erogar los gastos de administración, mediante el área de recaudación de ingresos, cuando sean depositarios administradores, o ministrar el importe de tales gastos, previa la comprobación procedente, si sólo fueren depositarios interventores;
+VI. Erogar los gastos de administración, mediante el área de recaudación de ingresos, cuando sean depositarios administradores, o ministrar el importe de tales gastos, previa la comprobación procedente, si sólo fueren depositarios interventores;
 
-Rendir cuentas mensuales comprobadas al área de recaudación de ingresos.
+VII. Rendir cuentas mensuales comprobadas al área de recaudación de ingresos.
 
 ###### Artículo 140.
 
@@ -2329,13 +2329,13 @@ La intervención se levantará cuando el crédito fiscal se hubiera satisfecho o
 
 La enajenación de bienes embargados, procederá:
 
-A partir del día siguiente a aquél en que se hubiese fijado la base en los términos del artículo 144 de este Código.
+I. A partir del día siguiente a aquél en que se hubiese fijado la base en los términos del artículo 144 de este Código.
 
-En los casos de embargo precautorio a que se refiere el artículo 111 de este Código, cuando los créditos se hagan exigibles y no se paguen al momento del requerimiento.
+II. En los casos de embargo precautorio a que se refiere el artículo 111 de este Código, cuando los créditos se hagan exigibles y no se paguen al momento del requerimiento.
 
-Cuando el embargado no proponga comprador dentro del plazo a que se refiere la fracción I del artículo 164 de este Código.
+III. Cuando el embargado no proponga comprador dentro del plazo a que se refiere la fracción I del artículo 164 de este Código.
 
-Al quedar firme la resolución confirmatoria del acto impugnado, recaída en los medios de defensa que se hubieren hecho valer.
+IV. Al quedar firme la resolución confirmatoria del acto impugnado, recaída en los medios de defensa que se hubieren hecho valer.
 
 ###### Artículo 142.
 
@@ -2357,19 +2357,19 @@ La base para el remate de los bienes muebles e inmuebles embargados será el ava
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2017*
 
-La oficina que deba proceder al remate, nombrará un perito valuador que deberá rendir su dictamen en un término de cinco días si se trata de bienes muebles, diez días si son inmuebles y quince días cuando sean negociaciones, a partir de la fecha de su aceptación y deberá hacerlo del conocimiento del deudor.
+I. La oficina que deba proceder al remate, nombrará un perito valuador que deberá rendir su dictamen en un término de cinco días si se trata de bienes muebles, diez días si son inmuebles y quince días cuando sean negociaciones, a partir de la fecha de su aceptación y deberá hacerlo del conocimiento del deudor.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2017*
 
-El embargado o terceros acreedores que no estén conformes con la valuación hecha, podrán hacer valer el recurso de revocación a que se refiere la fracción II, inciso a) del artículo 174, en relación con el 177 de éste Código, debiendo designar en el mismo como perito de su parte a cualquiera de los valuadores autorizados o registrados ante la autoridad competente, señalados en este Código o alguna empresa, institución o dependencia dedicada a la compraventa y subasta de bienes.
+II. El embargado o terceros acreedores que no estén conformes con la valuación hecha, podrán hacer valer el recurso de revocación a que se refiere la fracción II, inciso a) del artículo 174, en relación con el 177 de éste Código, debiendo designar en el mismo como perito de su parte a cualquiera de los valuadores autorizados o registrados ante la autoridad competente, señalados en este Código o alguna empresa, institución o dependencia dedicada a la compraventa y subasta de bienes.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2017*
 
-Cuando el embargado o terceros acreedores no interpongan el recurso dentro del plazo establecido en el artículo 177 de este Código, o haciéndolo no designen valuador, o habiéndose nombrado perito por dichas personas, no se presente el dictamen dentro de los plazos a que se refiere la fracción I de este artículo, se tendrá por aceptado el avalúo hecho por la autoridad hacendaria.
+III. Cuando el embargado o terceros acreedores no interpongan el recurso dentro del plazo establecido en el artículo 177 de este Código, o haciéndolo no designen valuador, o habiéndose nombrado perito por dichas personas, no se presente el dictamen dentro de los plazos a que se refiere la fracción I de este artículo, se tendrá por aceptado el avalúo hecho por la autoridad hacendaria.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2017*
 
-Cuando del dictamen rendido por el perito del embargado o terceros acreedores, resulte un valor superior a un 10% al determinado conforme a la fracción I de este artículo, la autoridad hacendaria designará dentro del término de seis días, un perito tercero valuador que será cualquiera de los señalados, autorizados o registrados conforme a lo dispuesto en este Código o alguna empresa, dependencia o institución dedicada a la compraventa y subasta de bienes. El avalúo que se fije será la base para la enajenación de los bienes, debiendo ser emitido dentro de los plazos señalados en la fracción referida anteriormente.
+IV. Cuando del dictamen rendido por el perito del embargado o terceros acreedores, resulte un valor superior a un 10% al determinado conforme a la fracción I de este artículo, la autoridad hacendaria designará dentro del término de seis días, un perito tercero valuador que será cualquiera de los señalados, autorizados o registrados conforme a lo dispuesto en este Código o alguna empresa, dependencia o institución dedicada a la compraventa y subasta de bienes. El avalúo que se fije será la base para la enajenación de los bienes, debiendo ser emitido dentro de los plazos señalados en la fracción referida anteriormente.
 
 ###### Artículo 145.
 
@@ -2431,17 +2431,17 @@ Cuando el remate sea cancelado o suspendido, dicha situación se hará del conoc
 
 El documento digital en que se haga la postura, deberá contener los siguientes datos:
 
-Cuando se trate de personas físicas, el nombre, la nacionalidad y el domicilio del postor y, en su caso, la clave del Registro Federal de Contribuyentes; tratándose de sociedades, el nombre o razón social, la fecha de constitución, la clave del Registro Federal de Contribuyentes en su caso y el domicilio social.
+I. Cuando se trate de personas físicas, el nombre, la nacionalidad y el domicilio del postor y, en su caso, la clave del Registro Federal de Contribuyentes; tratándose de sociedades, el nombre o razón social, la fecha de constitución, la clave del Registro Federal de Contribuyentes en su caso y el domicilio social.
 
-La cantidad que se ofrezca.
+II. La cantidad que se ofrezca.
 
-El número de cuenta bancaria y nombre de la institución bancaria.
+III. El número de cuenta bancaria y nombre de la institución bancaria.
 
 En el caso del postor o postores no ganadores, se devolverán las cantidades que se hubieran dado en depósito a esa cuenta.
 
-La dirección de correo electrónico y el domicilio para oír y recibir notificaciones.
+IV. La dirección de correo electrónico y el domicilio para oír y recibir notificaciones.
 
-El monto y número de la transferencia electrónica de fondos que haya realizado.
+V. El monto y número de la transferencia electrónica de fondos que haya realizado.
 
 Si las posturas no cumplen con los requisitos a que se refieren las fracciones anteriores y los señalados en la convocatoria, no se calificarán de legales, situación que se hará del conocimiento del interesado, a través de correo electrónico o buzón tributario.
 
@@ -2515,9 +2515,9 @@ Cuando hubieren varios créditos, la aplicación se hará por orden de antigüed
 
 La Secretaría tendrá preferencia para adjudicarse los bienes ofrecidos en remate, en los siguientes casos:
 
-A falta de postores.
+I. A falta de postores.
 
-A falta de pujas.
+II. A falta de pujas.
 
 La adjudicación tendrá la naturaleza de dación de pago en los términos de los artículos 167 y 168 del presente Código.
 
@@ -2543,9 +2543,9 @@ Los bienes adjudicados por las autoridades hacendarias de conformidad con lo dis
 
 Los bienes embargados podrán enajenarse fuera de remate, cuando:
 
-El embargado proponga comprador antes del día en que se finque el remate, se enajenen o adjudiquen los bienes a favor del fisco estatal, siempre que el precio en que se vendan cubra el valor que se haya señalado a los bienes embargados.
+I. El embargado proponga comprador antes del día en que se finque el remate, se enajenen o adjudiquen los bienes a favor del fisco estatal, siempre que el precio en que se vendan cubra el valor que se haya señalado a los bienes embargados.
 
-Se trate de bienes de fácil descomposición o deterioro, o materiales inflamables, siempre que en la localidad no se puedan guardar o depositar en lugares apropiados para su conservación.
+II. Se trate de bienes de fácil descomposición o deterioro, o materiales inflamables, siempre que en la localidad no se puedan guardar o depositar en lugares apropiados para su conservación.
 
 En este último caso, el área de recaudación de ingresos podrá hacer la enajenación directamente o encomendarla, debiendo dar aviso a la Procuraduría Fiscal.
 
@@ -2557,9 +2557,9 @@ Tratándose de bienes o derechos, adjudicados o adquiridos a favor de la Secreta
 
 Cuando existan excedentes después de haber hecho la aplicación del producto del remate, venta fuera de subasta o adjudicación de los bienes embargados, se entregarán al deudor, salvo que medie orden escrita de autoridad competente o que el propio deudor acepte, también por escrito, que se haga entrega total o parcial del saldo a un tercero, con las siguientes modalidades:
 
-Tratándose de bienes que la Autoridad Hacendaria se haya adjudicado, al producto obtenido por la adjudicación se aplicará el monto del crédito fiscal actualizado más sus accesorios, así como el monto de los gastos de administración y mantenimiento en que la autoridad haya incurrido. El remanente del producto mencionado será el excedente que se devuelva al contribuyente.
+I. Tratándose de bienes que la Autoridad Hacendaria se haya adjudicado, al producto obtenido por la adjudicación se aplicará el monto del crédito fiscal actualizado más sus accesorios, así como el monto de los gastos de administración y mantenimiento en que la autoridad haya incurrido. El remanente del producto mencionado será el excedente que se devuelva al contribuyente.
 
-Cuando se lleve a cabo la adjudicación por remate, el producto obtenido se aplicará en los términos de lo dispuesto en el artículo 161 de este Código, así como a recuperar los gastos de administración y mantenimiento. El remanente del producto mencionado será el excedente que se devolverá al contribuyente.
+II. Cuando se lleve a cabo la adjudicación por remate, el producto obtenido se aplicará en los términos de lo dispuesto en el artículo 161 de este Código, así como a recuperar los gastos de administración y mantenimiento. El remanente del producto mencionado será el excedente que se devolverá al contribuyente.
 
 ###### Artículo 166 A.
 
@@ -2567,13 +2567,13 @@ Cuando se lleve a cabo la adjudicación por remate, el producto obtenido se apli
 
 Causarán abandono de bienes en favor de la Secretaría, en los siguientes casos:
 
-Cuando habiendo sido enajenados o adjudicados los bienes al adquirente, no se retiren del lugar en que se encuentren dentro de dos meses contados a partir de la fecha en que se pongan a su disposición.
+I. Cuando habiendo sido enajenados o adjudicados los bienes al adquirente, no se retiren del lugar en que se encuentren dentro de dos meses contados a partir de la fecha en que se pongan a su disposición.
 
-Cuando el embargado efectúe el pago del crédito fiscal u obtenga resolución o sentencia favorable que ordene la devolución de los bienes embargados derivada de la interposición de algún medio de defensa antes de que se hubieran rematado, enajenado o adjudicado los bienes y no los retire del lugar en que se encuentren dentro de dos meses contados a partir de la fecha en que se pongan a disposición del interesado.
+II. Cuando el embargado efectúe el pago del crédito fiscal u obtenga resolución o sentencia favorable que ordene la devolución de los bienes embargados derivada de la interposición de algún medio de defensa antes de que se hubieran rematado, enajenado o adjudicado los bienes y no los retire del lugar en que se encuentren dentro de dos meses contados a partir de la fecha en que se pongan a disposición del interesado.
 
-Se trate de bienes muebles que no hubieren sido rematados después de transcurridos dieciocho meses de practicado el embargo y respecto de los cuales no se hubiere interpuesto ningún medio de defensa.
+III. Se trate de bienes muebles que no hubieren sido rematados después de transcurridos dieciocho meses de practicado el embargo y respecto de los cuales no se hubiere interpuesto ningún medio de defensa.
 
-Se trate de bienes que por cualquier circunstancia se encuentren en depósito o en poder de la autoridad, y los propietarios de los mismos no los retiren dentro de dos meses contados a partir de la fecha en que se pongan a su disposición.
+IV. Se trate de bienes que por cualquier circunstancia se encuentren en depósito o en poder de la autoridad, y los propietarios de los mismos no los retiren dentro de dos meses contados a partir de la fecha en que se pongan a su disposición.
 
 Se entenderá que los bienes se encuentran a disposición del interesado, a partir del día siguiente a aquél en que se le notifique la resolución correspondiente.
 
@@ -2589,11 +2589,11 @@ Los bienes que pasen a propiedad de la Secretaría conforme a este artículo, se
 
 Los plazos de abandono a que se refiere el artículo 166 A de este Código se interrumpirán:
 
-Por la interposición del recurso administrativo o la presentación de la demanda en el juicio que proceda.
+I. Por la interposición del recurso administrativo o la presentación de la demanda en el juicio que proceda.
 
 El recurso o la demanda sólo interrumpirán los plazos de que se trata, cuando la resolución definitiva que recaiga no confirme, en todo o en parte, la que se impugnó.
 
-Por consulta entre autoridades, si de dicha consulta depende la entrega de los bienes a los interesados.
+II. Por consulta entre autoridades, si de dicha consulta depende la entrega de los bienes a los interesados.
 
 ###### Artículo 167.
 
@@ -2609,13 +2609,13 @@ La aceptación de bienes o servicios en la modalidad de dación en pago, suspend
 
 La dación en pago quedará formalizada y el crédito extinguido de la siguiente manera:
 
-Tratándose de bienes inmuebles, a la fecha de firma de la escritura pública en que se transfiera el dominio del bien al gobierno estatal a través de la Tesorería Única, misma que se otorgará dentro de los 45 días hábiles siguientes a aquel en que se haya notificado la aceptación. Los gastos de escrituración y las contribuciones que origine la operación, correrán por cuenta del deudor al que se le haya aceptado la dación en pago.
+I. Tratándose de bienes inmuebles, a la fecha de firma de la escritura pública en que se transfiera el dominio del bien al gobierno estatal a través de la Tesorería Única, misma que se otorgará dentro de los 45 días hábiles siguientes a aquel en que se haya notificado la aceptación. Los gastos de escrituración y las contribuciones que origine la operación, correrán por cuenta del deudor al que se le haya aceptado la dación en pago.
 
-Tratándose de bienes muebles, a la fecha de firma del acta de entrega de los mismos que será dentro de los cinco días hábiles siguientes a aquel en que se haya notificado la aceptación.
+II. Tratándose de bienes muebles, a la fecha de firma del acta de entrega de los mismos que será dentro de los cinco días hábiles siguientes a aquel en que se haya notificado la aceptación.
 
 Cualquier gasto que resulte de la entrega del bien que corresponda, correrá por cuenta del deudor.
 
-Tratándose de servicios, en la fecha en que estos fueron efectivamente prestados. Al efecto, las dependencias o entidades de la administración pública estatal, deberán manifestar a la Secretaría que los servicios fueron aprovechados por las mismas.
+III. Tratándose de servicios, en la fecha en que estos fueron efectivamente prestados. Al efecto, las dependencias o entidades de la administración pública estatal, deberán manifestar a la Secretaría que los servicios fueron aprovechados por las mismas.
 
 En caso de cumplimiento parcial se extinguirá proporcionalmente el crédito respectivo.
 
@@ -2639,17 +2639,17 @@ El escrito de interposición del recurso además de los requisitos a que se refi
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-Se interpondrá por escrito, firmado por el contribuyente o su representante legal, ante la autoridad hacendaria competente en razón del domicilio del contribuyente o ante la que emitió o ejecutó el acto impugnado, dentro de los treinta días hábiles siguientes a aquel en que haya surtido efectos su notificación.
+I. Se interpondrá por escrito, firmado por el contribuyente o su representante legal, ante la autoridad hacendaria competente en razón del domicilio del contribuyente o ante la que emitió o ejecutó el acto impugnado, dentro de los treinta días hábiles siguientes a aquel en que haya surtido efectos su notificación.
 
-Deberá señalar la resolución o el acto administrativo impugnado y la fecha en que tuvo conocimiento del mismo.
+II. Deberá señalar la resolución o el acto administrativo impugnado y la fecha en que tuvo conocimiento del mismo.
 
-La pretensión que se deduce.
+III. La pretensión que se deduce.
 
-Los hechos que motiven la interposición del recurso.
+IV. Los hechos que motiven la interposición del recurso.
 
-Los agravios que le cause la resolución o el acto impugnado.
+V. Los agravios que le cause la resolución o el acto impugnado.
 
-En el mismo escrito se ofrecerán las pruebas excepto la confesional y la testimonial de las autoridades.
+VI. En el mismo escrito se ofrecerán las pruebas excepto la confesional y la testimonial de las autoridades.
 
 En caso de que el recurrente omita alguno de los requisitos previstos en las fracciones de la I a la V de este artículo se deberá prevenir al promovente para que en el término de diez días subsane las deficiencias, apercibiéndolo que de no hacerlo el recurso se tendrá por no interpuesto.
 
@@ -2659,13 +2659,13 @@ Si se omite el requisito de la fracción VI de este artículo, se tendrán por n
 
 El promovente deberá acompañar al escrito en que se interponga el recurso:
 
-Los documentos que acrediten su personalidad cuando actúe a nombre de otro o de personas morales.
+I. Los documentos que acrediten su personalidad cuando actúe a nombre de otro o de personas morales.
 
-Original o copia autógrafa del documento en el que conste el acto impugnado.
+II. Original o copia autógrafa del documento en el que conste el acto impugnado.
 
-Original o copia autógrafa de la constancia de notificación del acto impugnado, excepto cuando el recurrente declare bajo protesta de decir verdad que no la recibió.
+III. Original o copia autógrafa de la constancia de notificación del acto impugnado, excepto cuando el recurrente declare bajo protesta de decir verdad que no la recibió.
 
-Las pruebas documentales que ofrezca.
+IV. Las pruebas documentales que ofrezca.
 
 Cuando las pruebas documentales no obren en poder del recurrente, si éste no hubiere podido obtenerlas a pesar de tratarse de documentos que legalmente se encuentren a su disposición, deberá señalar el archivo o lugar en que se encuentren para que la autoridad hacendaria requiera su remisión cuando ésta sea legalmente posible.
 
@@ -2677,49 +2677,49 @@ Cuando no se acompañe alguno de los documentos a que se refieren las fracciones
 
 Es improcedente el recurso cuando se haga valer contra actos administrativos:
 
-Que no afecten el interés jurídico del recurrente.
+I. Que no afecten el interés jurídico del recurrente.
 
-Que se refieran a resoluciones dictadas en el recurso administrativo contemplado en este Código o en cumplimiento de éstas o de sentencias.
+II. Que se refieran a resoluciones dictadas en el recurso administrativo contemplado en este Código o en cumplimiento de éstas o de sentencias.
 
-Que hayan sido impugnados ante el Poder Judicial del Estado.
+III. Que hayan sido impugnados ante el Poder Judicial del Estado.
 
-Que se hayan consentido. Se entienden consentidos los actos administrativos contra los que no se interpuso recurso en el término de Ley.
+IV. Que se hayan consentido. Se entienden consentidos los actos administrativos contra los que no se interpuso recurso en el término de Ley.
 
-Que sean conexos a otro que haya sido impugnado por algún recurso o medio de defensa diferente.
+V. Que sean conexos a otro que haya sido impugnado por algún recurso o medio de defensa diferente.
 
-Que fueron dejados sin efecto por la autoridad.
+VI. Que fueron dejados sin efecto por la autoridad.
 
 ###### Artículo 173.
 
 Procede el sobreseimiento en los casos siguientes:
 
-Cuando el promovente se desista expresamente de su recurso;
+I. Cuando el promovente se desista expresamente de su recurso;
 
-Cuando durante el Procedimiento en que se substancie el recurso administrativo sobrevenga algunas de las causas de improcedencia a que se refiere el artículo anterior;
+II. Cuando durante el Procedimiento en que se substancie el recurso administrativo sobrevenga algunas de las causas de improcedencia a que se refiere el artículo anterior;
 
-Cuando de las constancias que obran en el expediente administrativo quede demostrado que no existe el acto impugnado;
+III. Cuando de las constancias que obran en el expediente administrativo quede demostrado que no existe el acto impugnado;
 
-Cuando hayan cesado los efectos del acto impugnado.
+IV. Cuando hayan cesado los efectos del acto impugnado.
 
 ###### Artículo 174.
 
 El recurso de revocación procederá contra:
 
-Las resoluciones definitivas dictadas por autoridades hacendarias estatales que:
+I. Las resoluciones definitivas dictadas por autoridades hacendarias estatales que:
 
-Determinen contribuciones, accesorios o aprovechamientos.
+a) Determinen contribuciones, accesorios o aprovechamientos.
 
-Nieguen la devolución de cantidades que procedan conforme a la Ley.
+b) Nieguen la devolución de cantidades que procedan conforme a la Ley.
 
-Exijan el pago de créditos fiscales, cuando se alegue que estos se han extinguido o que su monto real es inferior al exigido, siempre que el cobro en exceso sea imputable a la autoridad ejecutora o se refiera a recargos, gastos de ejecución o a la indemnización a que se refiere el artículo 48 de este Código.
+c) Exijan el pago de créditos fiscales, cuando se alegue que estos se han extinguido o que su monto real es inferior al exigido, siempre que el cobro en exceso sea imputable a la autoridad ejecutora o se refiera a recargos, gastos de ejecución o a la indemnización a que se refiere el artículo 48 de este Código.
 
-Los actos de autoridades hacendarias estatales que:
+II. Los actos de autoridades hacendarias estatales que:
 
-Se dicten en el Procedimiento Administrativo de Ejecución, cuando se alegue que éste no se ha ajustado a la Ley.
+a) Se dicten en el Procedimiento Administrativo de Ejecución, cuando se alegue que éste no se ha ajustado a la Ley.
 
-Afecten el interés jurídico de terceros, cuando éstos afirmen ser propietarios de los bienes o negociaciones, o titulares de los derechos embargados.
+b) Afecten el interés jurídico de terceros, cuando éstos afirmen ser propietarios de los bienes o negociaciones, o titulares de los derechos embargados.
 
-Determinen el valor de los bienes embargados a que se refiere el artículo 126 de este Código.
+c) Determinen el valor de los bienes embargados a que se refiere el artículo 126 de este Código.
 
 Para efectos de este Código se entiende por resoluciones definitivas a aquellas que ponen fin a un procedimiento.
 
@@ -2729,11 +2729,11 @@ La tramitación del recurso de revocación establecido en este Código, se sujet
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 12 DE OCTUBRE DE 2022*
 
-El escrito deberá presentarse a través del buzón tributario durante los treinta días siguientes al cual surta efecto la notificación del acto que se impugna ante la autoridad hacendaria estatal competente, excepto lo dispuesto en el artículo 177 de este Código.
+I. El escrito deberá presentarse a través del buzón tributario durante los treinta días siguientes al cual surta efecto la notificación del acto que se impugna ante la autoridad hacendaria estatal competente, excepto lo dispuesto en el artículo 177 de este Código.
 
 Si el particular afectado por un acto o resolución administrativa fallece durante el plazo a que se refiere este artículo, se suspenderá hasta un año, si antes no se hubiere aceptado el cargo de representante de la sucesión.
 
-La autoridad hacendaria estatal competente proveerá el desahogo de las pruebas ofrecidas. Al efecto, señalará un término que no podrá exceder de veinte días a partir de la fecha de recepción del escrito.
+II. La autoridad hacendaria estatal competente proveerá el desahogo de las pruebas ofrecidas. Al efecto, señalará un término que no podrá exceder de veinte días a partir de la fecha de recepción del escrito.
 
 ###### Artículo 176.
 
@@ -2753,17 +2753,17 @@ El tercero que afirme ser propietario de los bienes o negociaciones, o titular d
 
 Cuando se alegue que un acto administrativo no fue notificado o que lo fue ilegalmente, siempre que se trate de los recurribles conforme al artículo 174 de este Código, se estará a las reglas siguientes:
 
-Si el particular afirma conocer el acto administrativo, la impugnación contra la notificación se hará valer mediante la interposición del recurso administrativo contra dicho acto, en el que manifestará la fecha en que lo conoció.
+I. Si el particular afirma conocer el acto administrativo, la impugnación contra la notificación se hará valer mediante la interposición del recurso administrativo contra dicho acto, en el que manifestará la fecha en que lo conoció.
 
 En caso de que también impugne el acto administrativo los agravios se expresarán en el citado recurso, conjuntamente con los que se formulen contra la notificación.
 
-Si el particular niega conocer el acto, manifestará tal desconocimiento interponiendo el recurso administrativo ante la autoridad hacendaría competente para notificar dicho acto. La citada autoridad le dará a conocer el acto junto con la notificación que del mismo se hubiere practicado, para lo cual el particular señalará en el escrito del propio recurso, el domicilio en que se le debe dar a conocer y el nombre de la persona facultada al efecto. Si no hace alguno de los señalamientos mencionados, la autoridad citada dará a conocer el acto y la notificación por estrados.
+II. Si el particular niega conocer el acto, manifestará tal desconocimiento interponiendo el recurso administrativo ante la autoridad hacendaría competente para notificar dicho acto. La citada autoridad le dará a conocer el acto junto con la notificación que del mismo se hubiere practicado, para lo cual el particular señalará en el escrito del propio recurso, el domicilio en que se le debe dar a conocer y el nombre de la persona facultada al efecto. Si no hace alguno de los señalamientos mencionados, la autoridad citada dará a conocer el acto y la notificación por estrados.
 
-El particular tendrá un plazo de treinta días a partir del día siguiente a aquél en que haya sido notificado, para ampliar el recurso administrativo, impugnando el acto y su notificación o sólo la notificación.
+III. El particular tendrá un plazo de treinta días a partir del día siguiente a aquél en que haya sido notificado, para ampliar el recurso administrativo, impugnando el acto y su notificación o sólo la notificación.
 
-La autoridad competente para resolver el recurso administrativo estudiará los agravios expresados contra la notificación, previamente al examen de la impugnación que, en su caso, se haya hecho del acto administrativo.
+IV. La autoridad competente para resolver el recurso administrativo estudiará los agravios expresados contra la notificación, previamente al examen de la impugnación que, en su caso, se haya hecho del acto administrativo.
 
-Si se resuelve que no hubo notificación o que fue ilegal, se tendrá al recurrente como sabedor del acto administrativo desde la fecha en que manifestó conocerlo o en que se le dio a conocer en los términos de la fracción II, quedando sin efecto todo lo actuado en base a aquélla, y procederá el estudio de la impugnación que en su caso, hubiese formulado en contra de dicho acto.
+V. Si se resuelve que no hubo notificación o que fue ilegal, se tendrá al recurrente como sabedor del acto administrativo desde la fecha en que manifestó conocerlo o en que se le dio a conocer en los términos de la fracción II, quedando sin efecto todo lo actuado en base a aquélla, y procederá el estudio de la impugnación que en su caso, hubiese formulado en contra de dicho acto.
 
 Si se resuelve que la notificación fue legalmente practicada y, como consecuencia de ello la impugnación contra el acto se interpuso extemporáneamente, desechará dicho recurso.
 
@@ -2783,15 +2783,15 @@ La autoridad emisora de la resolución a que refiere este artículo, en el ejerc
 
 Las resoluciones que pongan fin al recurso podrán:
 
-Desecharlo por improcedente, tenerlo por no interpuesto o sobreseerlo, en su caso.
+I. Desecharlo por improcedente, tenerlo por no interpuesto o sobreseerlo, en su caso.
 
-Confirmar el acto impugnado.
+II. Confirmar el acto impugnado.
 
-Mandara reponer el procedimiento administrativo.
+III. Mandara reponer el procedimiento administrativo.
 
-Dejar sin efectos el acto impugnado.
+IV. Dejar sin efectos el acto impugnado.
 
-Modificar el acto impugnado o dictar uno nuevo que lo sustituya, cuando el recurso interpuesto sea total o parcialmente resuelto a favor del recurrente.
+V. Modificar el acto impugnado o dictar uno nuevo que lo sustituya, cuando el recurso interpuesto sea total o parcialmente resuelto a favor del recurrente.
 
 Si la resolución ordena realizar un determinado acto o iniciar la reposición del procedimiento, deberá cumplirse en un plazo de cuatro meses, contados a partir de la fecha en que se notifique al contribuyente, aun cuando haya transcurrido el plazo que señalan los artículos 67 y 81 de este Código.
 
@@ -2847,19 +2847,19 @@ Los servidores públicos que en ejercicio de sus funciones conozcan de hechos u 
 
 Se libera de la obligación establecida en este artículo a los siguientes servidores públicos:
 
-Los que de conformidad con otras leyes tengan obligación de guardar reserva acerca de los datos o información que conozcan con motivo de sus funciones.
+I. Los que de conformidad con otras leyes tengan obligación de guardar reserva acerca de los datos o información que conozcan con motivo de sus funciones.
 
-Los que participen en las tareas de asistencia al contribuyente previstas por las disposiciones hacendarias.
+II. Los que participen en las tareas de asistencia al contribuyente previstas por las disposiciones hacendarias.
 
 ###### Artículo 189.
 
 No se impondrán multas cuando se cumplan en forma espontánea las obligaciones fiscales fuera de los plazos señalados por las disposiciones hacendarias o cuando se haya incurrido en infracción a causa de fuerza mayor o de caso fortuito. Se considera que el cumplimiento no es espontáneo cuando:
 
-La omisión sea descubierta por las autoridades hacendarias.
+I. La omisión sea descubierta por las autoridades hacendarias.
 
-La omisión haya sido corregida por el contribuyente después de que las autoridades hacendarias hubieren notificado una orden de visita domiciliaria, o haya mediado requerimiento o cualquier otra gestión notificada por las mismas, tendientes a la comprobación del cumplimiento de las disposiciones hacendarias.
+II. La omisión haya sido corregida por el contribuyente después de que las autoridades hacendarias hubieren notificado una orden de visita domiciliaria, o haya mediado requerimiento o cualquier otra gestión notificada por las mismas, tendientes a la comprobación del cumplimiento de las disposiciones hacendarias.
 
-La omisión haya sido corregida por el contribuyente con posterioridad a los quince días siguientes a la presentación del dictamen sobre las contribuciones estatales de dicho contribuyente, formulado por contador público autorizado ante la Secretaría, respecto de aquellas contribuciones omitidas que hubieren sido observadas en el dictamen aun cuando no se hubiera efectuado gestión por parte de la autoridad hacendaria dirigida al contribuyente.
+III. La omisión haya sido corregida por el contribuyente con posterioridad a los quince días siguientes a la presentación del dictamen sobre las contribuciones estatales de dicho contribuyente, formulado por contador público autorizado ante la Secretaría, respecto de aquellas contribuciones omitidas que hubieren sido observadas en el dictamen aun cuando no se hubiera efectuado gestión por parte de la autoridad hacendaria dirigida al contribuyente.
 
 Siempre que se omita el pago de una contribución cuya determinación corresponda a servidores públicos o a notarios o corredores titulados, los accesorios serán a cargo exclusivamente de ellos, y los contribuyentes sólo quedarán obligados a pagar las contribuciones omitidas. Si la infracción se cometiere por inexactitud o falsedad de los datos proporcionados por los contribuyentes a quien determinó las contribuciones, los accesorios serán a cargo de los contribuyentes.
 
@@ -2881,17 +2881,17 @@ En caso de que las multas no se encuentren firmes, la condonación únicamente p
 
 Por cada infracción cometida de las señaladas en este Código se aplicarán las sanciones correspondientes, conforme a lo siguientes:
 
-Las autoridades hacendarias, al imponer la multa que corresponda, tomarán en cuenta la gravedad de la infracción, las circunstancias del caso, la reincidencia y la capacidad económica del infractor;
+I. Las autoridades hacendarias, al imponer la multa que corresponda, tomarán en cuenta la gravedad de la infracción, las circunstancias del caso, la reincidencia y la capacidad económica del infractor;
 
-Las autoridades hacendarias al imponer multas por la comisión de las infracciones señaladas en las leyes hacendarias, deberán fundar y motivar su resolución y tener en cuenta lo siguiente;
+II. Las autoridades hacendarias al imponer multas por la comisión de las infracciones señaladas en las leyes hacendarias, deberán fundar y motivar su resolución y tener en cuenta lo siguiente;
 
-Se considerará como agravante el hecho de que el infractor sea reincidente. Se da la reincidencia cuando:
+a) Se considerará como agravante el hecho de que el infractor sea reincidente. Se da la reincidencia cuando:
 
 1\. Tratándose de infracciones que tengan como consecuencia la omisión en el pago de contribuciones, la segunda o posteriores veces que se sancione al infractor por la comisión de una infracción que tenga esa consecuencia.
 
 2\. Tratándose de infracciones que no impliquen omisión en el pago de contribuciones, la segunda o posteriores veces que se sancione al infractor por la comisión de una infracción establecida en este Código.
 
-También será agravante en la comisión de una infracción, cuando se dé cualquiera de los siguientes supuestos:
+b) También será agravante en la comisión de una infracción, cuando se dé cualquiera de los siguientes supuestos:
 
 1\. Que se haga uso de documentos falsos o en los que se hagan constar operaciones inexistentes.
 
@@ -2899,23 +2899,23 @@ También será agravante en la comisión de una infracción, cuando se dé cualq
 
 3\. Que se destruya, ordene o permita la destrucción total o parcial de todos o alguno de los elementos que conforman la contabilidad.
 
-Igualmente es agravante, el que la comisión de la infracción sea en forma continuada.
+c) Igualmente es agravante, el que la comisión de la infracción sea en forma continuada.
 
-Cuando por un acto o una omisión se infrinjan diversas disposiciones hacendarias a las que correspondan varias multas, sólo se aplicará la que corresponda a la infracción cuya multa sea mayor.
+d) Cuando por un acto o una omisión se infrinjan diversas disposiciones hacendarias a las que correspondan varias multas, sólo se aplicará la que corresponda a la infracción cuya multa sea mayor.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-En el caso de que la multa se pague dentro de los treinta días siguientes a la fecha en que se notifique al infractor la resolución por la cual se le imponga la sanción, la multa se reducirá en un 30% de su monto, sin necesidad de que la autoridad que la impuso dicte nueva resolución.
+III. En el caso de que la multa se pague dentro de los treinta días siguientes a la fecha en que se notifique al infractor la resolución por la cual se le imponga la sanción, la multa se reducirá en un 30% de su monto, sin necesidad de que la autoridad que la impuso dicte nueva resolución.
 
 ###### Artículo 192.
 
 Cuando la comisión de una o varias infracciones origine la omisión total o parcial en el pago de contribuciones incluyendo las retenidas y sea descubierta por las autoridades hacendarías mediante el ejercicio de sus facultades de comprobación, se aplicarán las siguientes multas:
 
-Del 40% al 50% de las contribuciones omitidas, cuando el infractor las pague, junto con sus accesorios, antes de la notificación de la resolución que determine el monto.
+I. Del 40% al 50% de las contribuciones omitidas, cuando el infractor las pague, junto con sus accesorios, antes de la notificación de la resolución que determine el monto.
 
-Del 75% al 90% de las contribuciones omitidas, para los demás casos.
+II. Del 75% al 90% de las contribuciones omitidas, para los demás casos.
 
-En los casos que los contribuyentes acepten autocorregir, en forma total y satisfactoria la situación fiscal en términos del último párrafo del artículo 190, procederá una reducción del 30% sobre las multas impuestas por infracciones de tipo formal.
+III. En los casos que los contribuyentes acepten autocorregir, en forma total y satisfactoria la situación fiscal en términos del último párrafo del artículo 190, procederá una reducción del 30% sobre las multas impuestas por infracciones de tipo formal.
 
 El pago de las multas en los términos de la fracción I, de este artículo, se podrá efectuar en forma total o parcial por el infractor, sin necesidad de que las autoridades dicten resolución al respecto, utilizando para ello las formas especiales que apruebe la Secretaría.
 
@@ -2927,25 +2927,25 @@ Son infracciones relacionadas con el Registro Estatal de Contribuyentes y Regist
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2024*
 
-No solicitar la inscripción cuando se está obligado a ello o hacerlo extemporáneamente.
+I. No solicitar la inscripción cuando se está obligado a ello o hacerlo extemporáneamente.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2024*
 
-No presentar los avisos a la Secretaría o hacerlo extemporáneamente.
+II. No presentar los avisos a la Secretaría o hacerlo extemporáneamente.
 
-Señalar como domicilio fiscal un lugar distinto al que corresponda conforme al artículo 19 de este Código.
+III. Señalar como domicilio fiscal un lugar distinto al que corresponda conforme al artículo 19 de este Código.
 
-Presentar datos falsos o documentos apócrifos para la inscripción de vehículos.
+IV. Presentar datos falsos o documentos apócrifos para la inscripción de vehículos.
 
-No dar aviso de trámites realizados fuera de la entidad relativos al vehículo, cuando las leyes aplicables y el presente Código así lo señalen.
+V. No dar aviso de trámites realizados fuera de la entidad relativos al vehículo, cuando las leyes aplicables y el presente Código así lo señalen.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2024*
 
-No realizar el cambio o canje de placas en el plazo que determinen las disposiciones hacendarias.
+VI. No realizar el cambio o canje de placas en el plazo que determinen las disposiciones hacendarias.
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2024*
 
-No efectuar la baja de placas de circulación dentro del plazo establecido en el artículo 36 fracción I, segundo párrafo del presente código.
+VII. No efectuar la baja de placas de circulación dentro del plazo establecido en el artículo 36 fracción I, segundo párrafo del presente código.
 
 ###### Artículo 194.
 
@@ -2953,15 +2953,15 @@ A quien cometa las infracciones relacionadas con el Registro Estatal de Contribu
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2024*
 
-De \$2,000.00 a \$3,000.00 pesos a la comprendida en la fracción I.
+I. De \$2,000.00 a \$3,000.00 pesos a la comprendida en la fracción I.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2024*
 
-De \$3,000.00 a \$6,000.00 pesos a la comprendida en las fracciones II, V, VI y VII.
+II. De \$3,000.00 a \$6,000.00 pesos a la comprendida en las fracciones II, V, VI y VII.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2024*
 
-De \$4,000.00 a \$8,000.00 pesos a la comprendida en las fracciones III y IV.
+III. De \$4,000.00 a \$8,000.00 pesos a la comprendida en las fracciones III y IV.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2021*
 
@@ -2975,141 +2975,141 @@ Tratándose de registros vehiculares del Servicio Público Estatal que se encuad
 
 Son infracciones relacionadas con la obligación de la presentación de declaraciones, solicitudes, informes, avisos o cualquier clase de documentos; así como del pago de contribuciones:
 
-No presentar las declaraciones, solicitudes, avisos o constancias que exijan las disposiciones hacendarías, o presentarlos a requerimiento de las autoridades hacendarías, no cumplir los requerimientos de las autoridades hacendarías para presentar algunos de los documentos a que se refiere esta fracción, o cumplirlos fuera de los plazos señalados en los mismos.
+I. No presentar las declaraciones, solicitudes, avisos o constancias que exijan las disposiciones hacendarías, o presentarlos a requerimiento de las autoridades hacendarías, no cumplir los requerimientos de las autoridades hacendarías para presentar algunos de los documentos a que se refiere esta fracción, o cumplirlos fuera de los plazos señalados en los mismos.
 
-Presentar las declaraciones, solicitudes, avisos, informes, constancias, de manera incompleta, alterada, apócrifa o con errores incluyendo los aritméticos.
+II. Presentar las declaraciones, solicitudes, avisos, informes, constancias, de manera incompleta, alterada, apócrifa o con errores incluyendo los aritméticos.
 
-Presentar declaraciones o solicitudes, que sin derecho den lugar a una devolución o compensación.
+III. Presentar declaraciones o solicitudes, que sin derecho den lugar a una devolución o compensación.
 
-No presentar aviso de cambio de domicilio o presentarlo fuera de los plazos señalados en las disposiciones hacendarías.
+IV. No presentar aviso de cambio de domicilio o presentarlo fuera de los plazos señalados en las disposiciones hacendarías.
 
-No pagar las contribuciones, dentro de los plazos señalados por las disposiciones hacendarias; cuando se trate de contribuciones que no sean determinables por los contribuyentes, salvo cuando el pago se efectúe espontáneamente.
+V. No pagar las contribuciones, dentro de los plazos señalados por las disposiciones hacendarias; cuando se trate de contribuciones que no sean determinables por los contribuyentes, salvo cuando el pago se efectúe espontáneamente.
 
-No presentar copia con firma autógrafa del dictamen sobre la situación fiscal del contribuyente, con los anexos correspondientes a las contribuciones estatales a las que se encuentre afecto, en los casos y de conformidad con lo previsto en el artículo 32 de este Código, o no presentar el dictamen y anexos citados, dentro del término previsto por las leyes hacendarías.
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2018*
-
-No presentar las bajas, altas o cambio de propietario en el Registro Estatal de Vehículos a que se refieren las fracciones I, II y III, del artículo 36, de este Código.
+VI. No presentar copia con firma autógrafa del dictamen sobre la situación fiscal del contribuyente, con los anexos correspondientes a las contribuciones estatales a las que se encuentre afecto, en los casos y de conformidad con lo previsto en el artículo 32 de este Código, o no presentar el dictamen y anexos citados, dentro del término previsto por las leyes hacendarías.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2018*
 
-No pagar el rezago de la contribución consistente en el Impuesto Estatal sobre Tenencia o Uso de Vehículos.
+VII. No presentar las bajas, altas o cambio de propietario en el Registro Estatal de Vehículos a que se refieren las fracciones I, II y III, del artículo 36, de este Código.
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2018*
+
+VIII. No pagar el rezago de la contribución consistente en el Impuesto Estatal sobre Tenencia o Uso de Vehículos.
 
 ###### Artículo 196.
 
 A quien cometa las infracciones relacionadas con la obligación de presentar declaraciones, solicitudes, informes, avisos o expedir constancias, así como el pago de contribuciones a que se refiere el artículo anterior, se impondrán las siguientes multas:
 
-Para las señaladas en la fracción I del artículo que antecede:
+I. Para las señaladas en la fracción I del artículo que antecede:
 
-De \$1,900.00 a \$3,300.00 pesos, tratándose de declaraciones, por cada una de las obligaciones no declaradas o presentadas a requerimiento de la autoridad hacendaria. Si dentro de los 6 meses siguientes a la fecha en que se presentó la declaración por la cual se impuso la multa, el contribuyente presenta declaración complementaria de aquélla, declarando contribuciones adicionales, por dicha declaración también se aplicará la multa a que se refiere este inciso.
+a) De \$1,900.00 a \$3,300.00 pesos, tratándose de declaraciones, por cada una de las obligaciones no declaradas o presentadas a requerimiento de la autoridad hacendaria. Si dentro de los 6 meses siguientes a la fecha en que se presentó la declaración por la cual se impuso la multa, el contribuyente presenta declaración complementaria de aquélla, declarando contribuciones adicionales, por dicha declaración también se aplicará la multa a que se refiere este inciso.
 
-De \$1,100.00 a \$1,900.00 pesos, por cada obligación a que esté afecto, al presentar una declaración, solicitud, aviso o constancia fuera del plazo señalado en el requerimiento o por su incumplimiento.
+b) De \$1,100.00 a \$1,900.00 pesos, por cada obligación a que esté afecto, al presentar una declaración, solicitud, aviso o constancia fuera del plazo señalado en el requerimiento o por su incumplimiento.
 
-De \$750.00 a \$1,500.00 pesos, en los demás documentos.
+c) De \$750.00 a \$1,500.00 pesos, en los demás documentos.
 
-Respecto de las señaladas en la fracción II, del artículo que antecede:
+II. Respecto de las señaladas en la fracción II, del artículo que antecede:
 
-De \$750.00 a \$1,500.00 pesos, por no poner el nombre o ponerlo equivocadamente.
+a) De \$750.00 a \$1,500.00 pesos, por no poner el nombre o ponerlo equivocadamente.
 
-De \$750.00 a \$1,500.00 pesos, por no poner el domicilio o ponerlo equivocadamente.
+b) De \$750.00 a \$1,500.00 pesos, por no poner el domicilio o ponerlo equivocadamente.
 
-De \$750.00 a \$1,500.00 pesos, por cada dato no asentado o asentado incorrectamente. Siempre que se omita la presentación de anexos, se calculará la multa en los términos de este inciso por cada dato que contenga el anexo no presentado.
+c) De \$750.00 a \$1,500.00 pesos, por cada dato no asentado o asentado incorrectamente. Siempre que se omita la presentación de anexos, se calculará la multa en los términos de este inciso por cada dato que contenga el anexo no presentado.
 
-De \$750.00 a \$1,500.00 pesos, por cada declaración presentada incorrectamente, que dé como consecuencia, la omisión del pago total de contribuciones.
+d) De \$750.00 a \$1,500.00 pesos, por cada declaración presentada incorrectamente, que dé como consecuencia, la omisión del pago total de contribuciones.
 
-De \$750.00 a \$1,500.00 pesos, en los demás casos.
+e) De \$750.00 a \$1,500.00 pesos, en los demás casos.
 
-De \$750.00 a \$1,500.00 pesos, tratándose de la señalada en la fracción III.
+III. De \$750.00 a \$1,500.00 pesos, tratándose de la señalada en la fracción III.
 
-Para las señaladas en la fracción IV, la multa será de \$3,700.00 a \$7,500.00 pesos.
+III. Para las señaladas en la fracción IV, la multa será de \$3,700.00 a \$7,500.00 pesos.
 
-Para la señalada en la fracción V, la multa será de 10% a 20% del importe de las contribuciones omitidas.
+IV. Para la señalada en la fracción V, la multa será de 10% a 20% del importe de las contribuciones omitidas.
 
-De \$13,500.00 a \$15,000.00 pesos, para la señalada en la fracción VI.
+V. De \$13,500.00 a \$15,000.00 pesos, para la señalada en la fracción VI.
 
-Para las señaladas en las fracciones VII y VIII, la multa será de \$1,100.00 a \$1,500.00 pesos.
+VI. Para las señaladas en las fracciones VII y VIII, la multa será de \$1,100.00 a \$1,500.00 pesos.
 
-Para la señalada en la fracción VIII del artículo que antecede la multa será de \$1,100.00 a \$1,500.00 pesos”.
+VII. Para la señalada en la fracción VIII del artículo que antecede la multa será de \$1,100.00 a \$1,500.00 pesos”.
 
 ###### Artículo 197.
 
 Son infracciones relacionadas con la obligación de llevar contabilidad, siempre que sean descubiertas en el ejercicio de las facultades de comprobación las siguientes:
 
-No llevar contabilidad.
+I. No llevar contabilidad.
 
-No llevar algún libro o registro especial a que obliguen las leyes hacendarías.
+II. No llevar algún libro o registro especial a que obliguen las leyes hacendarías.
 
-Llevar la contabilidad en forma distinta a como las disposiciones de este Código u otras leyes señalan; llevarlas en lugares distintos a los señalados en dichas disposiciones.
+III. Llevar la contabilidad en forma distinta a como las disposiciones de este Código u otras leyes señalan; llevarlas en lugares distintos a los señalados en dichas disposiciones.
 
-No hacer los asientos correspondientes a las operaciones efectuadas; hacerlos incompletos, inexactos o fuera de los plazos respectivos.
+IV. No hacer los asientos correspondientes a las operaciones efectuadas; hacerlos incompletos, inexactos o fuera de los plazos respectivos.
 
-Destruir, inutilizar o no conservar la contabilidad a disposición de las autoridades por el plazo que establezcan las disposiciones hacendarías.
+V. Destruir, inutilizar o no conservar la contabilidad a disposición de las autoridades por el plazo que establezcan las disposiciones hacendarías.
 
-No expedir comprobantes de sus actividades, cuando las disposiciones hacendarías lo establezcan o expedirlos sin requisitos fiscales.
+VI. No expedir comprobantes de sus actividades, cuando las disposiciones hacendarías lo establezcan o expedirlos sin requisitos fiscales.
 
-Expedir comprobantes fiscales asentando nombre, denominación, razón social o domicilio de persona distinta a la que adquiere el bien o use el servicio correspondiente.
+VII. Expedir comprobantes fiscales asentando nombre, denominación, razón social o domicilio de persona distinta a la que adquiere el bien o use el servicio correspondiente.
 
 ###### Artículo 198.
 
 A quien cometa las infracciones relacionadas con la obligación de llevar la contabilidad a que se refiere el artículo anterior, se impondrán las siguientes multas:
 
-De \$1,500.00 a \$3,000.00 pesos, a las establecidas en las fracciones II, III y IV.
+I. De \$1,500.00 a \$3,000.00 pesos, a las establecidas en las fracciones II, III y IV.
 
-De \$3,000.00 a \$6,000.00 pesos, a las comprendidas en las fracciones I, V, VI y VII.
+II. De \$3,000.00 a \$6,000.00 pesos, a las comprendidas en las fracciones I, V, VI y VII.
 
 ###### Artículo 199.
 
 Son infracciones relacionadas con el ejercicio de las facultades de comprobación, las siguientes:
 
-Oponerse a que se practique la visita en el domicilio fiscal. No suministrar los datos e informes que legalmente exijan las autoridades hacendarias; no proporcionar la contabilidad o parte de ella, el contenido de las cajas de valores; y en general, los elementos que se requieran para comprobar el cumplimiento de obligaciones propias o de terceros.
+I. Oponerse a que se practique la visita en el domicilio fiscal. No suministrar los datos e informes que legalmente exijan las autoridades hacendarias; no proporcionar la contabilidad o parte de ella, el contenido de las cajas de valores; y en general, los elementos que se requieran para comprobar el cumplimiento de obligaciones propias o de terceros.
 
-No conservar la contabilidad o parte de ella, así como la correspondencia que los visitadores les dejen en depósito.
+II. No conservar la contabilidad o parte de ella, así como la correspondencia que los visitadores les dejen en depósito.
 
-No tener registrados a todos sus empleados en las nóminas de sueldos o registros correspondientes, siempre que la autoridad en el ejercicio de sus facultades de comprobación verifique este hecho.
+III. No tener registrados a todos sus empleados en las nóminas de sueldos o registros correspondientes, siempre que la autoridad en el ejercicio de sus facultades de comprobación verifique este hecho.
 
 ###### Artículo 200.
 
 A quien cometa las infracciones relacionadas con el ejercicio de las facultades de comprobación a que se refiere el artículo anterior, se impondrán las siguientes multas:
 
-De \$1,500.00 a \$15,000.00 pesos, a la comprendida en la fracción I.
+I. De \$1,500.00 a \$15,000.00 pesos, a la comprendida en la fracción I.
 
-De \$1,500.00 a \$22,000.00 pesos, a la establecida en la fracción II.
+II. De \$1,500.00 a \$22,000.00 pesos, a la establecida en la fracción II.
 
-De \$1,500.00 a \$15,000.00 pesos, a la establecida en la fracción III.
+III. De \$1,500.00 a \$15,000.00 pesos, a la establecida en la fracción III.
 
 ###### Artículo 201.
 
 Son infracciones a las disposiciones hacendarias en que pueden incurrir los servidores públicos en el ejercicio de sus funciones:
 
-No exigir el pago total de las contribuciones y sus accesorios; recaudar, permitir u ordenar de que se reciba el pago en forma diversa a la prevista en las disposiciones hacendarías.
+I. No exigir el pago total de las contribuciones y sus accesorios; recaudar, permitir u ordenar de que se reciba el pago en forma diversa a la prevista en las disposiciones hacendarías.
 
-Asentar falsamente que se ha dado cumplimiento a las disposiciones hacendarías o que se practicaron visitas en el domicilio fiscal o incluir en las actas relativas, datos falsos.
+II. Asentar falsamente que se ha dado cumplimiento a las disposiciones hacendarías o que se practicaron visitas en el domicilio fiscal o incluir en las actas relativas, datos falsos.
 
-Exigir una contribución que no esté prevista en las disposiciones hacendarías, aún cuando se aplique a la realización de las funciones públicas.
+III. Exigir una contribución que no esté prevista en las disposiciones hacendarías, aún cuando se aplique a la realización de las funciones públicas.
 
-No cerciorarse del pago de las contribuciones que se hayan causado, cuando las disposiciones hacendarías impongan esa obligación.
+IV. No cerciorarse del pago de las contribuciones que se hayan causado, cuando las disposiciones hacendarías impongan esa obligación.
 
-Por la pérdida o extravío de efectos valorados.
+V. Por la pérdida o extravío de efectos valorados.
 
-Divulgar, hacer uso personal o indebido de la información que proporcionen los contribuyentes y terceros relacionados.
+VI. Divulgar, hacer uso personal o indebido de la información que proporcionen los contribuyentes y terceros relacionados.
 
-Alteración de la información que posea el Estado, sea cual fuere el medio de almacenamiento.
+VII. Alteración de la información que posea el Estado, sea cual fuere el medio de almacenamiento.
 
-Cobrar o ingresar montos inferiores a los establecidos en las disposiciones fiscales o hacendarias o a los determinados por autoridad hacendaria.
+VIII. Cobrar o ingresar montos inferiores a los establecidos en las disposiciones fiscales o hacendarias o a los determinados por autoridad hacendaria.
 
-Alteración de efectos valorados, facturas y pedimentos de importación de vehículos, identificaciones oficiales o comprobantes de domicilio.
+IX. Alteración de efectos valorados, facturas y pedimentos de importación de vehículos, identificaciones oficiales o comprobantes de domicilio.
 
-Daño de bienes muebles propiedad del Estado.
+X. Daño de bienes muebles propiedad del Estado.
 
-Realizar trámites de particulares ante las áreas de recaudación de ingresos o autoridades hacendarias.
+XI. Realizar trámites de particulares ante las áreas de recaudación de ingresos o autoridades hacendarias.
 
-Recepcionar documentación apócrifa, para la realización de trámites ante las áreas de recaudación de ingresos o autoridades hacendarias.
+XII. Recepcionar documentación apócrifa, para la realización de trámites ante las áreas de recaudación de ingresos o autoridades hacendarias.
 
-Extravío de copias de recibos oficiales de cobro de contribuciones.
+XIII. Extravío de copias de recibos oficiales de cobro de contribuciones.
 
-Por la cancelación de formas oficiales valoradas y formas oficiales de reproducción restringida imputable al prestador de servicios por falta de pericia, imprudencia, descuido o negligencia.
+XIV. Por la cancelación de formas oficiales valoradas y formas oficiales de reproducción restringida imputable al prestador de servicios por falta de pericia, imprudencia, descuido o negligencia.
 
-No observar y dar cumplimiento a las disposiciones contenidas en el presente Código, en materia de recaudación, administración, guarda y asignación para el gasto de los mismos las cuales ocasionen daño al Erario Estatal.
+XV. No observar y dar cumplimiento a las disposiciones contenidas en el presente Código, en materia de recaudación, administración, guarda y asignación para el gasto de los mismos las cuales ocasionen daño al Erario Estatal.
 
 ###### Artículo 202.
 
@@ -3117,19 +3117,19 @@ No observar y dar cumplimiento a las disposiciones contenidas en el presente Có
 
 A quien cometa las infracciones a las disposiciones hacendarias a que se refiere el artículo anterior, se impondrá (sic) las siguientes multas:
 
-De \$3,700.00 a \$11,000.00 pesos, a las comprendidas en las fracciones I y IV.
+I. De \$3,700.00 a \$11,000.00 pesos, a las comprendidas en las fracciones I y IV.
 
-De \$15,000.00 a \$35,500.00 pesos, a las establecidas en las fracciones II, III y VI.
+II. De \$15,000.00 a \$35,500.00 pesos, a las establecidas en las fracciones II, III y VI.
 
-De \$1,500.00 a \$1,900.00 pesos, a lo establecido en la fracciones V y XIII, por cada efecto valorado extraviado.
+III. De \$1,500.00 a \$1,900.00 pesos, a lo establecido en la fracciones V y XIII, por cada efecto valorado extraviado.
 
-De \$15,000.00 a \$36,500.00 pesos, a lo establecido en las fracciones VII, VIII, IX, X y XI.
+IV. De \$15,000.00 a \$36,500.00 pesos, a lo establecido en las fracciones VII, VIII, IX, X y XI.
 
-De \$3,700.00 a \$7,500.00 pesos, a lo establecido en las fracciones XII.
+V. De \$3,700.00 a \$7,500.00 pesos, a lo establecido en las fracciones XII.
 
-De \$80.00 a \$750.00 pesos, a lo establecido en la fracción XIV, por cada efecto valorado cancelado.
+VI. De \$80.00 a \$750.00 pesos, a lo establecido en la fracción XIV, por cada efecto valorado cancelado.
 
-A quien incurra en el supuesto marcado con la fracción XV se le impondrá una sanción igual a la reparación del daño cometido al Erario Estatal, independientemente de las responsabilidades administrativas o penales.
+VII. A quien incurra en el supuesto marcado con la fracción XV se le impondrá una sanción igual a la reparación del daño cometido al Erario Estatal, independientemente de las responsabilidades administrativas o penales.
 
 En caso de reincidencia de los supuestos señalados en el presente artículo se duplicarán las sanciones. La imposición de estas multas no libera de las responsabilidades penales o administrativas.
 
@@ -3137,35 +3137,35 @@ En caso de reincidencia de los supuestos señalados en el presente artículo se 
 
 Son infracciones cuya responsabilidad recae sobre terceros, las siguientes:
 
-No proporcionar avisos, informes, datos o documentos o no exhibirlos en el plazo fijado por las disposiciones hacendarías, o cuando las autoridades lo exijan con apoyo en sus facultades legales, o no aclararlos cuando las mismas autoridades lo soliciten.
+I. No proporcionar avisos, informes, datos o documentos o no exhibirlos en el plazo fijado por las disposiciones hacendarías, o cuando las autoridades lo exijan con apoyo en sus facultades legales, o no aclararlos cuando las mismas autoridades lo soliciten.
 
-Presentar los avisos, informes, datos o documentos de que se habla en las fracciones anteriores, incompletas, inexactas, alteradas o falsificadas.
+II. Presentar los avisos, informes, datos o documentos de que se habla en las fracciones anteriores, incompletas, inexactas, alteradas o falsificadas.
 
-Asesorar, aconsejar o prestar servicios a contribuyentes para omitir total o parcialmente el pago de alguna contribución en contravención a las disposiciones fiscales; colaborar a la alteración, inscripción de cuentas, asientos o datos falsos de la contabilidad o en los documentos que se expidan.
+III. Asesorar, aconsejar o prestar servicios a contribuyentes para omitir total o parcialmente el pago de alguna contribución en contravención a las disposiciones fiscales; colaborar a la alteración, inscripción de cuentas, asientos o datos falsos de la contabilidad o en los documentos que se expidan.
 
-Autorizar actos, convenios o contratos de enajenación o traspaso de negociaciones, de disolución de sociedad u otros relacionados con fuentes de ingresos gravados por la Ley, sin cerciorarse previamente de que se esté al corriente del cumplimiento de las obligaciones fiscales.
+IV. Autorizar actos, convenios o contratos de enajenación o traspaso de negociaciones, de disolución de sociedad u otros relacionados con fuentes de ingresos gravados por la Ley, sin cerciorarse previamente de que se esté al corriente del cumplimiento de las obligaciones fiscales.
 
-No enterar total o parcialmente, dentro de los plazos que establezcan las disposiciones hacendarías, el importe de las contribuciones retenidas, o que debieron retener o presentar los documentos relativos a las obligaciones señaladas, alterados, falsificados, incompletos o con errores, que traigan consigo la evasión de las mismas.
+V. No enterar total o parcialmente, dentro de los plazos que establezcan las disposiciones hacendarías, el importe de las contribuciones retenidas, o que debieron retener o presentar los documentos relativos a las obligaciones señaladas, alterados, falsificados, incompletos o con errores, que traigan consigo la evasión de las mismas.
 
-No presentar a las autoridades hacendarías el auxilio necesario para la determinación y cobro de un crédito fiscal.
+VI. No presentar a las autoridades hacendarías el auxilio necesario para la determinación y cobro de un crédito fiscal.
 
-La complicidad en la comisión de infracciones fiscales.
+VII. La complicidad en la comisión de infracciones fiscales.
 
-No presenten y entreguen el aviso al Registro Estatal de Contribuyentes de los médicos, que arrienden las instalaciones de sanatorios o clínicas privadas para la prestación de servicios médicos.
+VIII. No presenten y entreguen el aviso al Registro Estatal de Contribuyentes de los médicos, que arrienden las instalaciones de sanatorios o clínicas privadas para la prestación de servicios médicos.
 
 ###### Artículo 204.
 
 A quien cometa las infracciones señaladas en el artículo anterior, se impondrán las siguientes multas:
 
-De \$750.00 a \$3,700.00 pesos, a las señaladas en las fracciones I, II y VI.
+I. De \$750.00 a \$3,700.00 pesos, a las señaladas en las fracciones I, II y VI.
 
-De \$1,500.00 a \$15,000.00 pesos, a las comprendidas en las fracciones III y IV.
+II. De \$1,500.00 a \$15,000.00 pesos, a las comprendidas en las fracciones III y IV.
 
-De \$750.00 a \$5,500.00 pesos, a la comprendida en la fracción V.
+III. De \$750.00 a \$5,500.00 pesos, a la comprendida en la fracción V.
 
-De \$750.00 a \$9,000.00 pesos, a la señalada en la fracción VII.
+IV. De \$750.00 a \$9,000.00 pesos, a la señalada en la fracción VII.
 
-De \$3,700.00 pesos a \$7,500.00 pesos, a la señalada en la fracción VIII.
+V. De \$3,700.00 pesos a \$7,500.00 pesos, a la señalada en la fracción VIII.
 
 #### Capítulo II · De los Delitos Fiscales
 
@@ -3197,27 +3197,27 @@ En los delitos fiscales la autoridad judicial no impondrá sanción pecuniaria; 
 
 Son responsables de los delitos fiscales, quienes:
 
-Concerten la realización del delito;
+I. Concerten la realización del delito;
 
-Realicen la conducta o el hecho descritos en la Ley;
+II. Realicen la conducta o el hecho descritos en la Ley;
 
-Cometan conjuntamente el delito;
+III. Cometan conjuntamente el delito;
 
-Se sirvan de otra persona como instrumento para ejecutarlo;
+IV. Se sirvan de otra persona como instrumento para ejecutarlo;
 
-Induzcan dolosamente a otro a cometerlo;
+V. Induzcan dolosamente a otro a cometerlo;
 
-Ayuden dolosamente a otro para su comisión; y
+VI. Ayuden dolosamente a otro para su comisión; y
 
-Auxilien a otro después de su ejecución, cumpliendo una promesa anterior.
+VII. Auxilien a otro después de su ejecución, cumpliendo una promesa anterior.
 
 ###### Artículo 211.
 
 Es responsable de encubrimiento en los delitos fiscales, quien sin previo acuerdo y sin haber participado en él, después de la ejecución del delito:
 
-Con ánimo de lucro adquiera, reciba, traslade u oculte el objeto del delito a sabiendas de que provenía de éste, o si de acuerdo con las circunstancias debía presumir su ilegítima procedencia, o ayude a otro a los mismos fines.
+I. Con ánimo de lucro adquiera, reciba, traslade u oculte el objeto del delito a sabiendas de que provenía de éste, o si de acuerdo con las circunstancias debía presumir su ilegítima procedencia, o ayude a otro a los mismos fines.
 
-Ayude en cualquier forma al inculpado a eludir las investigaciones de la autoridad o a sustraerse de la acción de ésta, u oculte, altere, destruya o haga desaparecer las huellas, pruebas o instrumentos del delito o asegure para el inculpado el objeto o provecho del mismo.
+II. Ayude en cualquier forma al inculpado a eludir las investigaciones de la autoridad o a sustraerse de la acción de ésta, u oculte, altere, destruya o haga desaparecer las huellas, pruebas o instrumentos del delito o asegure para el inculpado el objeto o provecho del mismo.
 
 El encubrimiento a que se refiere este artículo se sancionará con prisión de seis meses a tres años.
 
@@ -3255,11 +3255,11 @@ Comete el delito de defraudación fiscal quien con uso de engaños o aprovechami
 
 El delito de defraudación fiscal se sancionará con:
 
-Prisión de seis meses a dos años, cuando el valor de lo defraudado no exceda de \$15,000.00 pesos;
+I. Prisión de seis meses a dos años, cuando el valor de lo defraudado no exceda de \$15,000.00 pesos;
 
-Prisión de dos a cinco años, cuando el valor de lo defraudado fuere mayor de \$15,000.00 pesos;
+II. Prisión de dos a cinco años, cuando el valor de lo defraudado fuere mayor de \$15,000.00 pesos;
 
-Prisión de tres a seis años, si el valor de lo defraudado excede de \$73,000.00 pesos.
+III. Prisión de tres a seis años, si el valor de lo defraudado excede de \$73,000.00 pesos.
 
 Cuando no se pueda determinar la cuantía de lo que se defraudó, la pena será de seis meses a dos años de prisión.
 
@@ -3271,15 +3271,15 @@ Para los fines de este artículo y del siguiente, se tomará en cuenta el monto 
 
 Será sancionado con las mismas penas del delito de defraudación fiscal, quien:
 
-Consigne en las declaraciones que presente para efectos fiscales, deducciones falsas o ingresos acumulables menores a los realmente obtenidos o determinados conforme a las leyes hacendarías; en la misma forma será sancionada aquella persona física por el concepto de honorarios o servicios personales independientes; cuando realice erogaciones superiores a los ingresos declarados en el propio ejercicio y no compruebe a la autoridad hacendaría el origen de dicha discrepancia;
+I. Consigne en las declaraciones que presente para efectos fiscales, deducciones falsas o ingresos acumulables menores a los realmente obtenidos o determinados conforme a las leyes hacendarías; en la misma forma será sancionada aquella persona física por el concepto de honorarios o servicios personales independientes; cuando realice erogaciones superiores a los ingresos declarados en el propio ejercicio y no compruebe a la autoridad hacendaría el origen de dicha discrepancia;
 
-Omita enterar a las autoridades hacendarias, dentro del plazo que la Ley establezca, las cantidades que por concepto de contribuciones hubiere retenido o recaudado;
+II. Omita enterar a las autoridades hacendarias, dentro del plazo que la Ley establezca, las cantidades que por concepto de contribuciones hubiere retenido o recaudado;
 
-Se beneficie sin derecho de un subsidio o estímulo fiscal;
+III. Se beneficie sin derecho de un subsidio o estímulo fiscal;
 
-Simule uno o más actos o contratos obteniendo un beneficio indebido con perjuicio del fisco estatal; y
+IV. Simule uno o más actos o contratos obteniendo un beneficio indebido con perjuicio del fisco estatal; y
 
-Sea responsable por omitir presentar, por más de seis meses una declaración bimestral que exijan las leyes hacendarias, dejando de pagar la contribución correspondiente, indistintamente a que el contribuyente se encuentre inscrito o no en el Registro Estatal de Contribuyentes de la Secretaría.
+V. Sea responsable por omitir presentar, por más de seis meses una declaración bimestral que exijan las leyes hacendarias, dejando de pagar la contribución correspondiente, indistintamente a que el contribuyente se encuentre inscrito o no en el Registro Estatal de Contribuyentes de la Secretaría.
 
 No se formulará querella, si quien encontrándose en los supuestos anteriores, entera espontáneamente, con sus accesorios, el monto de la contribución omitida o del beneficio indebido antes de que la autoridad hacendaría descubra la omisión o el perjuicio, o medie requerimiento, orden de visita o cualquier otra gestión notificada por la misma, tendiente a comprobación del cumplimiento de las disposiciones hacendarías.
 
@@ -3301,9 +3301,9 @@ Comete el delito de falsificación o uso de medios de control fiscal, el particu
 
 *REFORMADA, P.O. 14 DE DICIEMBRE DE 2022*
 
-Sin autorización de la Secretaría grabe, manufacture, imprima, troquele, altere o forme con fragmentos de aquellos las matrices, punzones, dados, clichés, negativos, calcomanías, tarjetas de circulación, placas, licencias de conducir, comprobantes de pago o cualquier otro efecto valorado, que se utilicen como medio fiscal, o los use, los ponga en circulación, los enajene o transmita.
+I. Sin autorización de la Secretaría grabe, manufacture, imprima, troquele, altere o forme con fragmentos de aquellos las matrices, punzones, dados, clichés, negativos, calcomanías, tarjetas de circulación, placas, licencias de conducir, comprobantes de pago o cualquier otro efecto valorado, que se utilicen como medio fiscal, o los use, los ponga en circulación, los enajene o transmita.
 
-A sabiendas de su falsificación los ostente como pago de contribuciones, en perjuicio del erario estatal.
+II. A sabiendas de su falsificación los ostente como pago de contribuciones, en perjuicio del erario estatal.
 
 ###### Artículo 222.
 
@@ -3323,15 +3323,15 @@ La misma pena se impondrá a quien dolosamente destruya o deteriore dichas merca
 
 Se impondrá sanción de tres meses a tres años de prisión:
 
-A la persona física y a los representantes legales de las personas morales que omitan solicitar su inscripción, o la de un tercero en el Registro Estatal de Contribuyentes, por más de un año contado a partir de la fecha en que debió hacerlo, a menos de que se trate de personas cuya solicitud de inscripción deba ser presentada por otro, en el caso en que éste no lo haga;
+I. A la persona física y a los representantes legales de las personas morales que omitan solicitar su inscripción, o la de un tercero en el Registro Estatal de Contribuyentes, por más de un año contado a partir de la fecha en que debió hacerlo, a menos de que se trate de personas cuya solicitud de inscripción deba ser presentada por otro, en el caso en que éste no lo haga;
 
-A la persona física y a los representantes legales de las personas morales, que no cumplan con avisar con cinco días de anticipación, al registro estatal de contribuyentes y directamente a la autoridad que le este practicando facultades de comprobación, que efectúen cambio de domicilio fiscal; a los que desocupen el local donde tenga su domicilio fiscal sin presentar el aviso de cambio de domicilio después de la notificación de la orden de visita, o bien después de que se le hubiere notificado un crédito fiscal y antes de que este se haya garantizado, pagado o quedado sin efectos, o tratándose de personas morales que hubieran realizado actividades por las que deban pagar contribuciones, hayan transcurrido más de un año, contado a partir de la fecha en que legalmente se tenga obligación de presentar dicho aviso.
+II. A la persona física y a los representantes legales de las personas morales, que no cumplan con avisar con cinco días de anticipación, al registro estatal de contribuyentes y directamente a la autoridad que le este practicando facultades de comprobación, que efectúen cambio de domicilio fiscal; a los que desocupen el local donde tenga su domicilio fiscal sin presentar el aviso de cambio de domicilio después de la notificación de la orden de visita, o bien después de que se le hubiere notificado un crédito fiscal y antes de que este se haya garantizado, pagado o quedado sin efectos, o tratándose de personas morales que hubieran realizado actividades por las que deban pagar contribuciones, hayan transcurrido más de un año, contado a partir de la fecha en que legalmente se tenga obligación de presentar dicho aviso.
 
 No se formulará querella si quien encontrándose en el supuesto anterior subsana la omisión o informa del hecho a la autoridad hacendaría antes de que esta lo descubra o medie requerimiento, orden de visita o cualquier otra gestión notificada por la misma, tendiente a la comprobación del cumplimiento de las disposiciones fiscales, o si el contribuyente conserva otros establecimientos en los lugares que tenga manifestados al Registro Estatal de Contribuyentes, en el caso de esta fracción.
 
-Use intencionalmente más de una Clave del Registro Estatal de Contribuyentes.
+III. Use intencionalmente más de una Clave del Registro Estatal de Contribuyentes.
 
-Modifique, destruya o provoque la pérdida de la información que contenga el buzón tributario, con el objeto de obtener indebidamente un beneficio propio o para terceras personas, en perjuicio de la hacienda estatal, o bien ingrese de manera no autorizada a dicho buzón, a fin de obtener información de terceros.
+IV. Modifique, destruya o provoque la pérdida de la información que contenga el buzón tributario, con el objeto de obtener indebidamente un beneficio propio o para terceras personas, en perjuicio de la hacienda estatal, o bien ingrese de manera no autorizada a dicho buzón, a fin de obtener información de terceros.
 
 ## Libro Segundo · De las Contribuciones, Productos y Aprovechamientos
 
@@ -3353,9 +3353,9 @@ Los pagos a que refiere el artículo anterior deberán realizarse en el área de
 
 Las Dependencias y Entidades de la Administración Pública Estatal y municipal, así como los Órganos Autónomos, en ningún caso contratarán adquisiciones, arrendamientos, servicios u obra pública, con los contribuyentes que:
 
-Tengan adeudo fiscal, crédito fiscal o no se encuentren al corriente de sus obligaciones fiscales, para lo cual deberán acreditar tener la constancia de no adeudos fiscales expedida por la Secretaría, previo pago de derechos.
+I. Tengan adeudo fiscal, crédito fiscal o no se encuentren al corriente de sus obligaciones fiscales, para lo cual deberán acreditar tener la constancia de no adeudos fiscales expedida por la Secretaría, previo pago de derechos.
 
-No se encuentren inscritos en el Registro Estatal de Contribuyentes; salvo los contribuyentes que tengan el domicilio fiscal del principal asiento de sus negocios en otra entidad y que no se encuentren dados de alta por dicha situación en el Registro señalado, para lo cual deberán solicitar la constancia de no adeudo fiscal a la Secretaría, previo pago de derechos, exhibiendo registro de alta y constancia de situación fiscal emitida por el Servicio de Administración Tributaria.
+II. No se encuentren inscritos en el Registro Estatal de Contribuyentes; salvo los contribuyentes que tengan el domicilio fiscal del principal asiento de sus negocios en otra entidad y que no se encuentren dados de alta por dicha situación en el Registro señalado, para lo cual deberán solicitar la constancia de no adeudo fiscal a la Secretaría, previo pago de derechos, exhibiendo registro de alta y constancia de situación fiscal emitida por el Servicio de Administración Tributaria.
 
 Igual obligación tendrán los municipios, cuando realicen dichas contrataciones con cargo total o parcial a fondos estatales.
 
@@ -3375,31 +3375,31 @@ Son objeto de este impuesto todas las erogaciones en dinero, en especie o en ser
 
 Para los efectos de este Impuesto, se considerarán erogaciones destinadas a remunerar el trabajo personal subordinado, las siguientes:
 
-Sueldos y salarios.
+I. Sueldos y salarios.
 
-Tiempo extraordinario de trabajo.
+II. Tiempo extraordinario de trabajo.
 
-Mano de obra.
+III. Mano de obra.
 
-Premios, primas, bonos, vales de despensa, estímulos, propinas e incentivos.
+IV. Premios, primas, bonos, vales de despensa, estímulos, propinas e incentivos.
 
-Compensaciones.
+V. Compensaciones.
 
-Gratificaciones y aguinaldos.
+VI. Gratificaciones y aguinaldos.
 
-Participaciones de los trabajadores en las utilidades.
+VII. Participaciones de los trabajadores en las utilidades.
 
-Participación patronal al fondo de ahorros.
+VIII. Participación patronal al fondo de ahorros.
 
-Primas de antigüedad.
+IX. Primas de antigüedad.
 
-Comisiones.
+X. Comisiones.
 
-Pagos realizados a administradores, comisarios o miembros de los consejos directivos de vigilancia o administración de sociedades y asociaciones.
+XI. Pagos realizados a administradores, comisarios o miembros de los consejos directivos de vigilancia o administración de sociedades y asociaciones.
 
-Pagos realizados a las personas por los servicios que presten a un prestatario, siempre que dichos servicios se lleven a cabo en las instalaciones o por cuenta de éste último, por los que no se deba pagar el Impuesto al Valor Agregado.
+XII. Pagos realizados a las personas por los servicios que presten a un prestatario, siempre que dichos servicios se lleven a cabo en las instalaciones o por cuenta de éste último, por los que no se deba pagar el Impuesto al Valor Agregado.
 
-Otros conceptos asimilados a salarios y remuneraciones asimiladas al trabajo personal subordinado, de conformidad con la Ley del Impuesto Sobre la Renta, que sean prestados dentro del territorio del Estado, independientemente de la denominación que se les otorgue.
+XIII. Otros conceptos asimilados a salarios y remuneraciones asimiladas al trabajo personal subordinado, de conformidad con la Ley del Impuesto Sobre la Renta, que sean prestados dentro del territorio del Estado, independientemente de la denominación que se les otorgue.
 
 No serán objeto de este Impuesto, las erogaciones efectuadas por sueldos y salarios y demás prestaciones a discapacitados conforme al Reglamento de este Código; indemnizaciones por riesgo de trabajo que se concedan de acuerdo a las Leyes o contratos respectivos; pensiones o jubilaciones en los casos de invalidez, vejez, cesantía y muerte; indemnizaciones por despido o terminación de la relación laboral, y pagos por gastos funerales.
 
@@ -3467,39 +3467,39 @@ Los contribuyentes del impuesto, deberán formular declaraciones continuas, aun 
 
 Están exentos del pago de este impuesto, los siguientes:
 
-Ejidos y comunidades.
+I. Ejidos y comunidades.
 
-Las uniones de ejidos y comunidades.
+II. Las uniones de ejidos y comunidades.
 
-Las empresas sociales constituidas por avecindados e hijos de ejidatarios con derecho a salvo.
+III. Las empresas sociales constituidas por avecindados e hijos de ejidatarios con derecho a salvo.
 
-Las asociaciones rurales de interés colectivo.
+IV. Las asociaciones rurales de interés colectivo.
 
-Las unidades agrícolas industriales de la mujer campesina.
+V. Las unidades agrícolas industriales de la mujer campesina.
 
-Las personas morales con fines no lucrativos siguientes:
+VI. Las personas morales con fines no lucrativos siguientes:
 
-Sindicatos obreros y los organismos que los agrupen.
+a) Sindicatos obreros y los organismos que los agrupen.
 
-Asociaciones patronales.
+b) Asociaciones patronales.
 
-Cámaras de comercio, industria, agricultura, ganadería o pesca, así como los organismos que los agrupen.
+c) Cámaras de comercio, industria, agricultura, ganadería o pesca, así como los organismos que los agrupen.
 
-Colegios de profesionales y los organismos que los agrupen.
+d) Colegios de profesionales y los organismos que los agrupen.
 
-Las instituciones privadas de asistencia social reguladas por la ley de materia, cuyos servicios sean gratuitos.
+e) Las instituciones privadas de asistencia social reguladas por la ley de materia, cuyos servicios sean gratuitos.
 
-Sociedades cooperativas de consumo.
+f) Sociedades cooperativas de consumo.
 
-Organismos que conforme a Ley agrupen las sociedades cooperativas ya sea de productores o de consumo.
+g) Organismos que conforme a Ley agrupen las sociedades cooperativas ya sea de productores o de consumo.
 
-Sociedades mutualistas que no operen con terceros, siempre que no realicen gastos para la adquisición de negocios, tales como premios, comisiones y otros semejantes.
+h) Sociedades mutualistas que no operen con terceros, siempre que no realicen gastos para la adquisición de negocios, tales como premios, comisiones y otros semejantes.
 
-Las asociaciones y sociedades civiles organizadas con fines políticos, religiosos y culturales o deportivos.
+i) Las asociaciones y sociedades civiles organizadas con fines políticos, religiosos y culturales o deportivos.
 
-Las instituciones o sociedades civiles constituidas únicamente con el objeto de administrar fondos o cajas de ahorro.
+j) Las instituciones o sociedades civiles constituidas únicamente con el objeto de administrar fondos o cajas de ahorro.
 
-Asociaciones de padres de familias constituidas y registradas en los términos del Reglamento de Asociaciones de Padres de Familia de la Ley General de Educación.
+k) Asociaciones de padres de familias constituidas y registradas en los términos del Reglamento de Asociaciones de Padres de Familia de la Ley General de Educación.
 
 #### Capítulo II · Del Impuesto Sobre Hospedaje
 
@@ -3511,15 +3511,15 @@ Es objeto de este impuesto el importe que se cause en el territorio del Estado p
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-El servicio de hospedaje que se reciba en hoteles, moteles, hospederías, villas, cabañas, campamentos y otros similares.
+I. El servicio de hospedaje que se reciba en hoteles, moteles, hospederías, villas, cabañas, campamentos y otros similares.
 
-El uso de servicios de campo destinados a estacionamiento de casas móviles o autotransportables.
+II. El uso de servicios de campo destinados a estacionamiento de casas móviles o autotransportables.
 
-Tiempos compartidos.
+III. Tiempos compartidos.
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-Servicio de hospedaje temporal en casas y departamentos, mediante aplicaciones y plataformas digitales.
+IV. Servicio de hospedaje temporal en casas y departamentos, mediante aplicaciones y plataformas digitales.
 
 Se consideran servicios de hospedaje, la prestación de alojamiento o albergue temporal de personas a cambio de una contraprestación.
 
@@ -3539,9 +3539,9 @@ Los contribuyentes del Impuesto Sobre Hospedaje pagarán conforme a lo siguiente
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-Sobre los ingresos que se liquiden por el servicio de hospedaje en hoteles, hospederías y otros similares, así como por el uso de servicios de campo destinados a estacionamiento de casas móviles o autotransportables, tiempos compartidos y aquellos que brinden hospedaje temporal en casas y departamentos mediante aplicaciones y plataformas digitales, la tasa del 2%.
+I. Sobre los ingresos que se liquiden por el servicio de hospedaje en hoteles, hospederías y otros similares, así como por el uso de servicios de campo destinados a estacionamiento de casas móviles o autotransportables, tiempos compartidos y aquellos que brinden hospedaje temporal en casas y departamentos mediante aplicaciones y plataformas digitales, la tasa del 2%.
 
-Sobre los ingresos que se liquiden por el servicio de hospedaje en moteles, la tasa del 5%.
+II. Sobre los ingresos que se liquiden por el servicio de hospedaje en moteles, la tasa del 5%.
 
 ###### Artículo 241.
 
@@ -3621,11 +3621,11 @@ Para la recaudación de este impuesto se observarán las reglas siguientes:
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2024*
 
-Los sujetos deberán presentar la documentación que acredite la propiedad del vehículo que para tal efecto determine la Secretaría, ante la autoridad hacendaria.
+I. Los sujetos deberán presentar la documentación que acredite la propiedad del vehículo que para tal efecto determine la Secretaría, ante la autoridad hacendaria.
 
-La autoridad hacendaria, al efectuar el cobro del impuesto, deberá expedir el recibo oficial, sellar y asentar el concepto del pago en la factura o documento que ampare la propiedad del vehículo.
+II. La autoridad hacendaria, al efectuar el cobro del impuesto, deberá expedir el recibo oficial, sellar y asentar el concepto del pago en la factura o documento que ampare la propiedad del vehículo.
 
-Cuando en la factura o documento que acredite la propiedad, se manifiesten dos o más endosos con adeudos, el pago se realizará en él más reciente.
+III. Cuando en la factura o documento que acredite la propiedad, se manifiesten dos o más endosos con adeudos, el pago se realizará en él más reciente.
 
 ###### Artículo 249.
 
@@ -3657,9 +3657,9 @@ El impuesto al que se refiere este artículo no dará lugar a incremento en los 
 
 Son sujetos de este impuesto:
 
-Las personas físicas o morales que enajenen boletos o billetes y demás comprobantes que permitan presenciar o participar en loterías, rifas, sorteos, concursos o cualquier otro juego permitido por la Ley de la materia.
+I. Las personas físicas o morales que enajenen boletos o billetes y demás comprobantes que permitan presenciar o participar en loterías, rifas, sorteos, concursos o cualquier otro juego permitido por la Ley de la materia.
 
-Las personas físicas o morales que resulten beneficiadas con los premios de las rifas, sorteos, loterías, concursos o cualquier otro juego permitido por la Ley de la materia.
+II. Las personas físicas o morales que resulten beneficiadas con los premios de las rifas, sorteos, loterías, concursos o cualquier otro juego permitido por la Ley de la materia.
 
 ###### Artículo 253.
 
@@ -3675,21 +3675,21 @@ La base de este impuesto será:
 
 *REFORMADA, P.O. 12 DE SEPTIEMBRE DE 2018*
 
-El ingreso percibido por los sujetos de este impuesto por la enajenación de boletos, billetes o demás comprobantes que permitan presenciar o participar en loterías, rifas, sorteos, concursos o cualquier otro juego permitido por la Ley de la materia, deduciéndose el valor del premio que se obtenga.
+I. El ingreso percibido por los sujetos de este impuesto por la enajenación de boletos, billetes o demás comprobantes que permitan presenciar o participar en loterías, rifas, sorteos, concursos o cualquier otro juego permitido por la Ley de la materia, deduciéndose el valor del premio que se obtenga.
 
-El valor de los premios que reciban los beneficiarios en loterías, rifas, sorteos, concursos o cualquier otro juego permitido por la Ley de la materia, sin deducción alguna.
+II. El valor de los premios que reciban los beneficiarios en loterías, rifas, sorteos, concursos o cualquier otro juego permitido por la Ley de la materia, sin deducción alguna.
 
 Los contribuyentes del Impuesto Sobre Juegos Permitidos, Rifas, Sorteos, Loterías y Concursos, pagarán conforme a lo siguiente:
 
 *REFORMADO, P.O. 12 DE SEPTIEMBRE DE 2018*
 
-El 6% sobre los ingresos que se obtengan por la enajenación de boletos, billetes y demás comprobantes que permitan presenciar o participar en loterías, rifas, sorteos, juegos con apuestas en general y concursos.
+a) El 6% sobre los ingresos que se obtengan por la enajenación de boletos, billetes y demás comprobantes que permitan presenciar o participar en loterías, rifas, sorteos, juegos con apuestas en general y concursos.
 
 *REFORMADO, P.O. 12 DE SEPTIEMBRE DE 2018*
 
-El 6% sobre el valor de los premios que reciban los beneficiarios en loterías, rifas, sorteos, juegos con apuestas en general y concursos, sin deducción alguna. Este impuesto se causará en el momento en que el premio sea pagado o entregado y deberá ser retenido y enterado por las personas físicas o morales que efectúen los pagos o premiaciones dentro de los quince días siguientes en que se realice la retención.
+b) El 6% sobre el valor de los premios que reciban los beneficiarios en loterías, rifas, sorteos, juegos con apuestas en general y concursos, sin deducción alguna. Este impuesto se causará en el momento en que el premio sea pagado o entregado y deberá ser retenido y enterado por las personas físicas o morales que efectúen los pagos o premiaciones dentro de los quince días siguientes en que se realice la retención.
 
-Los Organismos Públicos Descentralizados de la Administración Pública Federal aunque conforme a otras leyes o decretos no causen impuestos locales o estén exentos de ellos, deberán de efectuar las retenciones de este impuesto y enterarlo de acuerdo a la fracción anterior.
+c) Los Organismos Públicos Descentralizados de la Administración Pública Federal aunque conforme a otras leyes o decretos no causen impuestos locales o estén exentos de ellos, deberán de efectuar las retenciones de este impuesto y enterarlo de acuerdo a la fracción anterior.
 
 Queda suspendido el impuesto del 5% sobre el monto de las entradas a los lugares donde se celebren juegos, en tanto se mantenga vigente el Convenio de Adhesión del Sistema Nacional de Coordinación Fiscal celebrado por la Secretaría de Hacienda y Crédito Público y el Gobierno del Estado de Chiapas.
 
@@ -3697,9 +3697,9 @@ Queda suspendido el impuesto del 5% sobre el monto de las entradas a los lugares
 
 El pago de este impuesto se deberá realizar en el área de recaudación de ingresos correspondiente, de la manera siguiente:
 
-Dentro de los primeros tres días hábiles a partir de la realización del evento, en el caso a que se refiere la fracción I del artículo 252 de este Código, debiendo ser enterado por quien celebre el evento. Tratándose de contribuyentes que realicen operaciones en forma diaria podrán enterarlo en forma mensual, dentro de los quince días siguientes al mes de que se trate.
+I. Dentro de los primeros tres días hábiles a partir de la realización del evento, en el caso a que se refiere la fracción I del artículo 252 de este Código, debiendo ser enterado por quien celebre el evento. Tratándose de contribuyentes que realicen operaciones en forma diaria podrán enterarlo en forma mensual, dentro de los quince días siguientes al mes de que se trate.
 
-En el caso de la fracción II del artículo 252 de este Código, este impuesto se causará en el momento en que el premio sea pagado y deberá ser retenido y enterado por las personas físicas o morales que efectúen los pagos o premiaciones dentro de los quince días siguientes en que se realice la retención. Tratándose de retenedores que realicen operaciones en forma diaria podrán enterarlo en forma mensual dentro de los quince días siguientes al mes de que se trate.
+II. En el caso de la fracción II del artículo 252 de este Código, este impuesto se causará en el momento en que el premio sea pagado y deberá ser retenido y enterado por las personas físicas o morales que efectúen los pagos o premiaciones dentro de los quince días siguientes en que se realice la retención. Tratándose de retenedores que realicen operaciones en forma diaria podrán enterarlo en forma mensual dentro de los quince días siguientes al mes de que se trate.
 
 #### Capítulo IV Bis · Del Impuesto a las Erogaciones en Juegos con Apuestas y Concursos
 
@@ -3709,11 +3709,11 @@ En el caso de la fracción II del artículo 252 de este Código, este impuesto s
 
 Están obligados al pago de este impuesto, las personas físicas y morales que realicen erogaciones dentro del territorio del Estado de Chiapas para participar en juegos con apuestas y concursos, conforme a lo siguiente:
 
-Juegos y concursos con cruce de apuestas, independientemente del nombre con el que se designen.
+I. Juegos y concursos con cruce de apuestas, independientemente del nombre con el que se designen.
 
-Juegos y concursos en los que el premio se obtenga por el azar o la destreza del participante en el uso de máquinas, independientemente que en el desarrollo de los mismos se utilicen imágenes visuales electrónicas como números, cartas, símbolos, figuras u otras similares.
+II. Juegos y concursos en los que el premio se obtenga por el azar o la destreza del participante en el uso de máquinas, independientemente que en el desarrollo de los mismos se utilicen imágenes visuales electrónicas como números, cartas, símbolos, figuras u otras similares.
 
-Juegos en los que solo se reciban, crucen o exploten apuestas.
+III. Juegos en los que solo se reciban, crucen o exploten apuestas.
 
 ###### Artículo 255 B.
 
@@ -3735,11 +3735,11 @@ En la realización de juegos o sorteos en los que vaya implícita una apuesta, e
 
 Tratándose de juegos o sorteos en los que se apueste, se tendrán las siguientes obligaciones:
 
-Incluir como valor para calcular el impuesto, cualquier otra cantidad que se otorgue a los participantes con independencia de la denominación que se le dé (promociones, membresías, acceso a las instalaciones, entre otros).
+I. Incluir como valor para calcular el impuesto, cualquier otra cantidad que se otorgue a los participantes con independencia de la denominación que se le dé (promociones, membresías, acceso a las instalaciones, entre otros).
 
-No disminuir de las erogaciones para participar en juegos con apuestas, las promociones, membresías, acceso a las instalaciones, entre otros, por corresponder a la retribución que obtiene el ganador de un juego con apuestas y sorteos.
+II. No disminuir de las erogaciones para participar en juegos con apuestas, las promociones, membresías, acceso a las instalaciones, entre otros, por corresponder a la retribución que obtiene el ganador de un juego con apuestas y sorteos.
 
-No disminuir de la base del impuesto ninguno de los conceptos o importes que deban integrarla conforme a las disposiciones de este Código.
+III. No disminuir de la base del impuesto ninguno de los conceptos o importes que deban integrarla conforme a las disposiciones de este Código.
 
 ###### Artículo 255 C.
 
@@ -3789,13 +3789,13 @@ Los operadores de los establecimientos en los que se realicen los juegos con apu
 
 Serán responsables solidarios del pago de este impuesto, cualquiera de las siguientes personas físicas o morales:
 
-El organizador, supervisor, encargado, administrador, explotador y operador del establecimiento, independientemente de la denominación que reciban y que organicen, administren, exploten o patrocinen los juegos referidos en el artículo 255 A del presente Código.
+I. El organizador, supervisor, encargado, administrador, explotador y operador del establecimiento, independientemente de la denominación que reciban y que organicen, administren, exploten o patrocinen los juegos referidos en el artículo 255 A del presente Código.
 
-Los socios o accionistas de la empresa organizadora, respecto de las contribuciones no retenidas, en relación con las actividades realizadas por la sociedad cuando tenía tal calidad, en la parte del interés fiscal que no alcance a ser garantizada con los bienes de la misma, sin que la responsabilidad exceda de la participación que tenía en el capital social de la sociedad durante el período o a la fecha de que se trate.
+II. Los socios o accionistas de la empresa organizadora, respecto de las contribuciones no retenidas, en relación con las actividades realizadas por la sociedad cuando tenía tal calidad, en la parte del interés fiscal que no alcance a ser garantizada con los bienes de la misma, sin que la responsabilidad exceda de la participación que tenía en el capital social de la sociedad durante el período o a la fecha de que se trate.
 
-Los que reciban cantidades a fin de permitir a terceros la participación en los juegos objeto del presente impuesto.
+III. Los que reciban cantidades a fin de permitir a terceros la participación en los juegos objeto del presente impuesto.
 
-Los propietarios o legítimos poseedores de las máquinas de juegos a que se refiere este Capítulo.
+IV. Los propietarios o legítimos poseedores de las máquinas de juegos a que se refiere este Capítulo.
 
 ###### Artículo 255 J.
 
@@ -3803,13 +3803,13 @@ Los propietarios o legítimos poseedores de las máquinas de juegos a que se ref
 
 El organizador, supervisor, encargado, administrador, explotador y operador del establecimiento, independientemente de la denominación que reciban, en el que se realicen los juegos con apuestas o concursos, además de las obligaciones establecidas en este Código y demás disposiciones fiscales, están obligados a:
 
-Llevar contabilidad en registro específico de las operaciones relativas a este impuesto.
+I. Llevar contabilidad en registro específico de las operaciones relativas a este impuesto.
 
-Realizar la inscripción al padrón estatal de contribuyentes.
+II. Realizar la inscripción al padrón estatal de contribuyentes.
 
-Retener y enterar el impuesto de acuerdo a lo establecido en el artículo 255 A de este Código.
+III. Retener y enterar el impuesto de acuerdo a lo establecido en el artículo 255 A de este Código.
 
-Expedir y entregar comprobantes que amparen el monto de cada erogación que permita participar en los juegos con apuestas y concursos, así como conservar copia del mismo.
+IV. Expedir y entregar comprobantes que amparen el monto de cada erogación que permita participar en los juegos con apuestas y concursos, así como conservar copia del mismo.
 
 ###### Artículo 255 K.
 
@@ -3911,17 +3911,17 @@ El pago de este impuesto deberá efectuarse mediante declaración bimestral, a m
 
 Son obligaciones de los contribuyentes de este impuesto las siguientes:
 
-Inscribirse en el Registro Estatal de Contribuyentes y presentar la autorización de impacto ambiental expedida por la autoridad competente.
+I. Inscribirse en el Registro Estatal de Contribuyentes y presentar la autorización de impacto ambiental expedida por la autoridad competente.
 
-Las personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades objeto del impuesto, deberán registrar domicilio dentro del Estado.
+II. Las personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades objeto del impuesto, deberán registrar domicilio dentro del Estado.
 
-Llevar un registro de extracción en el que se hará constar diariamente la cantidad en metros cúbicos de material que se extraiga.
+III. Llevar un registro de extracción en el que se hará constar diariamente la cantidad en metros cúbicos de material que se extraiga.
 
-Presentar las declaraciones del impuesto, enterar y pagar el impuesto correspondiente en la forma y los términos previstos en esta Sección.
+IV. Presentar las declaraciones del impuesto, enterar y pagar el impuesto correspondiente en la forma y los términos previstos en esta Sección.
 
-Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto.
+V. Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto.
 
-Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, los informes, documentos, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto, así como del resto de las obligaciones a su cargo en términos de la presente Sección.
+VI. Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, los informes, documentos, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto, así como del resto de las obligaciones a su cargo en términos de la presente Sección.
 
 ##### Sección II · Del Impuesto por la Emisión de Contaminantes en el Suelo, Subsuelo y Agua
 
@@ -3943,9 +3943,9 @@ Son sujetos de este impuesto las personas físicas, las personas morales, así c
 
 Es base de este impuesto la cantidad en metros cuadrados de terreno o metros cúbicos de agua afectados, según corresponda, con sustancias contaminantes que se emitan o se viertan desde la o las instalaciones o fuentes fijas, expresadas en:
 
-Para suelo y subsuelo, en la cantidad de miligramos por kilogramo, base seca, obtenidos de muestras que se realicen conforme a las Normas Oficiales Mexicanas en cada cien metros cuadrados de terreno, de acuerdo con lo siguiente:
+I. Para suelo y subsuelo, en la cantidad de miligramos por kilogramo, base seca, obtenidos de muestras que se realicen conforme a las Normas Oficiales Mexicanas en cada cien metros cuadrados de terreno, de acuerdo con lo siguiente:
 
-Suelos contaminados por hidrocarburos:
+a) Suelos contaminados por hidrocarburos:
 
 Las muestras para determinar la cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno, se obtendrán conforme a la Norma Oficial Mexicana NOM-138- SEMARNAT/SSA1-2012: "Límites máximos permisibles de hidrocarburos en suelos y lineamientos para el muestreo en la caracterización y especificaciones para la remediación".
 
@@ -3971,7 +3971,7 @@ Benzo[k]fluoranteno 8
 
 Indeno (1,2,3-cd)pireno 2
 
-Suelos contaminados por: arsénico, bario, berilio, cadmio, cromo hexavalente, mercurio, níquel, plata, plomo, selenio, talio y vanadio.
+b) Suelos contaminados por: arsénico, bario, berilio, cadmio, cromo hexavalente, mercurio, níquel, plata, plomo, selenio, talio y vanadio.
 
 Las muestras para determinar la cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno, se obtendrán conforme a la Norma Oficial Mexicana NOM-147- SEMARNAT/SSA1-2004: "Que establece criterios para determinar las concentraciones de remediación de suelos contaminados por arsénico, bario, berilio, cadmio, cromo hexavalente, mercurio, níquel, plata, plomo, selenio, talio y vanadio".
 
@@ -4001,11 +4001,11 @@ Talio 5,2
 
 Vanadio 78
 
-Para agua en miligramos en litros, que se presenten por cada metro cúbico, con base en lo siguiente:
+II. Para agua en miligramos en litros, que se presenten por cada metro cúbico, con base en lo siguiente:
 
 Las muestras para determinar la cantidad de miligramos por litro por cada metro cubico de agua, se obtendrán conforme a la Norma Oficial Mexicana NOM-001-SEMARNAT-2021: "Que establece los límites máximos permisibles de contaminantes en las descargas residuales en aguas y bienes nacionales".
 
-Contaminantes en aguas residuales básicos:
+a) Contaminantes en aguas residuales básicos:
 
 Contaminante Cantidad de miligramos por litro, por metro cúbico
 
@@ -4019,7 +4019,7 @@ Nitrógeno Total 35
 
 Fósforo Total 21
 
-Contaminantes en aguas residuales, ocasionado por metales pesados y cianuros:
+b) Contaminantes en aguas residuales, ocasionado por metales pesados y cianuros:
 
 Contaminante Cantidad de miligramos por litro, por metro cúbico
 
@@ -4041,7 +4041,7 @@ Plomo 0.4
 
 Zinc 20
 
-Contaminantes en aguas residuales, ocasionado:
+c) Contaminantes en aguas residuales, ocasionado:
 
 Por la descarga líquida con presencia de residuos orgánicos de alta carga contaminante provenientes de procesos agroindustriales en territorio del Estado.
 
@@ -4051,9 +4051,9 @@ Por la descarga líquida con presencia de residuos orgánicos de alta carga cont
 
 El impuesto se causará aplicando las cuotas siguientes:
 
-Suelo y subsuelo: una cuota impositiva por el equivalente a 25 pesos por cada cien metros cuadrados afectados con las sustancias contaminantes señaladas en el artículo 260 H de este Código.
+I. Suelo y subsuelo: una cuota impositiva por el equivalente a 25 pesos por cada cien metros cuadrados afectados con las sustancias contaminantes señaladas en el artículo 260 H de este Código.
 
-Agua: Contaminantes en aguas residuales básicos y en aguas residuales, ocasionado por metales pesados y cianuros, una cuota impositiva por el equivalente a 100 pesos por cada metro cúbico afectado con las sustancias contaminantes señaladas en el artículo 260 H de este Código.
+II. Agua: Contaminantes en aguas residuales básicos y en aguas residuales, ocasionado por metales pesados y cianuros, una cuota impositiva por el equivalente a 100 pesos por cada metro cúbico afectado con las sustancias contaminantes señaladas en el artículo 260 H de este Código.
 
 Si el agua fue contaminada con dos o más sustancias de las mencionadas en este artículo la cuota se pagará por cada contaminante.
 
@@ -4069,17 +4069,17 @@ El pago de este impuesto deberá efectuarse mediante declaración bimestral, a m
 
 Son obligaciones de los sujetos del impuesto las siguientes:
 
-Inscribirse en el Registro Estatal de Contribuyentes.
+I. Inscribirse en el Registro Estatal de Contribuyentes.
 
-Las personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades objeto del impuesto, deberán registrar domicilio dentro del Estado.
+II. Las personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades objeto del impuesto, deberán registrar domicilio dentro del Estado.
 
-Llevar un registro específico de las sustancias contaminantes mencionadas en esta Sección, que sean adquiridas y utilizadas en los procesos de producción, su uso y destino, así como las cantidades que en estado físico sólido, semisólido o líquido se vertieron en el agua.
+III. Llevar un registro específico de las sustancias contaminantes mencionadas en esta Sección, que sean adquiridas y utilizadas en los procesos de producción, su uso y destino, así como las cantidades que en estado físico sólido, semisólido o líquido se vertieron en el agua.
 
-Presentar las declaraciones del impuesto, enterar y pagar el impuesto correspondiente en la forma y los términos previstos en esta Sección.
+IV. Presentar las declaraciones del impuesto, enterar y pagar el impuesto correspondiente en la forma y los términos previstos en esta Sección.
 
-Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto.
+V. Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto.
 
-Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, los informes, documentos, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto, así como del resto de las obligaciones a su cargo en términos de la presente Sección.
+VI. Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, los informes, documentos, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto, así como del resto de las obligaciones a su cargo en términos de la presente Sección.
 
 ##### Sección III · Del Impuesto al Depósito o Almacenamiento de Residuos
 
@@ -4099,27 +4099,27 @@ Para identificar que el residuo genera los efectos establecidos en el párrafo a
 
 Para efectos de esta Sección se considera lo siguiente:
 
-Co-procesamiento.- Integración ambientalmente segura de los residuos generados por una industria o fuente conocida, como insumo a otro proceso productivo.
+I. Co-procesamiento.- Integración ambientalmente segura de los residuos generados por una industria o fuente conocida, como insumo a otro proceso productivo.
 
-Disposición Final.- Acción de depositar o confinar permanentemente residuos en sitios e instalaciones cuyas características permitan prevenir su liberación al ambiente y las consecuentes afectaciones a la salud de la población y a los ecosistemas y sus elementos.
+II. Disposición Final.- Acción de depositar o confinar permanentemente residuos en sitios e instalaciones cuyas características permitan prevenir su liberación al ambiente y las consecuentes afectaciones a la salud de la población y a los ecosistemas y sus elementos.
 
-Evaluación del Riesgo Ambiental.- Proceso metodológico para determinar la probabilidad o posibilidad de que se produzcan efectos adversos, como consecuencia de la exposición de los seres vivos a las sustancias contenidas en los residuos peligrosos o agentes infecciosos que los forman.
+III. Evaluación del Riesgo Ambiental.- Proceso metodológico para determinar la probabilidad o posibilidad de que se produzcan efectos adversos, como consecuencia de la exposición de los seres vivos a las sustancias contenidas en los residuos peligrosos o agentes infecciosos que los forman.
 
-Inventario de Residuos Depositados o Almacenados.- Base de datos en la cual se asientan con orden y clasificación los volúmenes de generación de los diferentes residuos, que se integra a partir de la información proporcionada por los generadores en los formatos establecidos para tal fin, de conformidad con lo dispuesto Ley General para la Prevención y Gestión Integral de los Residuos.
+IV. Inventario de Residuos Depositados o Almacenados.- Base de datos en la cual se asientan con orden y clasificación los volúmenes de generación de los diferentes residuos, que se integra a partir de la información proporcionada por los generadores en los formatos establecidos para tal fin, de conformidad con lo dispuesto Ley General para la Prevención y Gestión Integral de los Residuos.
 
-Reciclado.- Transformación de los residuos a través de distintos procesos que permiten restituir su valor económico, evitando así su disposición final, siempre y cuando ésta restitución favorezca un ahorro de energía y materias primas sin perjuicio para la salud, los ecosistemas o sus elementos.
+V. Reciclado.- Transformación de los residuos a través de distintos procesos que permiten restituir su valor económico, evitando así su disposición final, siempre y cuando ésta restitución favorezca un ahorro de energía y materias primas sin perjuicio para la salud, los ecosistemas o sus elementos.
 
-Residuo.- Cualquier material o producto generado en los procesos de extracción, beneficio, transformación, producción, consumo, utilización, control o tratamiento cuya calidad no permita usarlo nuevamente en el proceso que lo generó, o que por sus características no pueda ser susceptible de ser valorizado o requiere sujetarse a tratamiento o disposición final conforme a lo dispuesto en la Ley General para la Prevención y Gestión Integral de los Residuos y demás ordenamientos que de ella deriven.
+VI. Residuo.- Cualquier material o producto generado en los procesos de extracción, beneficio, transformación, producción, consumo, utilización, control o tratamiento cuya calidad no permita usarlo nuevamente en el proceso que lo generó, o que por sus características no pueda ser susceptible de ser valorizado o requiere sujetarse a tratamiento o disposición final conforme a lo dispuesto en la Ley General para la Prevención y Gestión Integral de los Residuos y demás ordenamientos que de ella deriven.
 
-Tóxico.- Que la propiedad de una sustancia o mezcla de sustancias pueden provocar efectos adversos en la salud o en los ecosistemas.
+VII. Tóxico.- Que la propiedad de una sustancia o mezcla de sustancias pueden provocar efectos adversos en la salud o en los ecosistemas.
 
-Valorización.- Principio y conjunto de acciones asociadas cuyo objetivo es recuperar el valor remanente o el poder calorífico de los materiales que componen los residuos, mediante su reincorporación en procesos productivos, bajo criterios de responsabilidad compartida, manejo integral y eficiencia ambiental, tecnológica y económica.
+VIII. Valorización.- Principio y conjunto de acciones asociadas cuyo objetivo es recuperar el valor remanente o el poder calorífico de los materiales que componen los residuos, mediante su reincorporación en procesos productivos, bajo criterios de responsabilidad compartida, manejo integral y eficiencia ambiental, tecnológica y económica.
 
-Residuos Peligrosos.- Son aquellos que posean alguna de las características de corrosividad, reactividad, explosividad, toxicidad, inflamabilidad, o que contengan agentes infecciosos que les confieran peligrosidad, así como envases, recipientes, embalajes y suelos que hayan sido contaminados cuando se transfieran a otro sitio, de conformidad con lo que se establece en la Ley General para la Prevención y Gestión Integral de los Residuos.
+IX. Residuos Peligrosos.- Son aquellos que posean alguna de las características de corrosividad, reactividad, explosividad, toxicidad, inflamabilidad, o que contengan agentes infecciosos que les confieran peligrosidad, así como envases, recipientes, embalajes y suelos que hayan sido contaminados cuando se transfieran a otro sitio, de conformidad con lo que se establece en la Ley General para la Prevención y Gestión Integral de los Residuos.
 
-Reutilización.- El empleo de un material o residuo previamente usado, sin que medie un proceso de transformación.
+X. Reutilización.- El empleo de un material o residuo previamente usado, sin que medie un proceso de transformación.
 
-Riesgo.- Probabilidad o posibilidad de que el manejo, la liberación al ambiente y la exposición a un material o residuo, ocasionen efectos adversos en la salud humana, en los demás organismos vivos, en el agua, aire, suelo, en los ecosistemas, o en los bienes y propiedades pertenecientes a los sujetos obligados del impuesto establecido en esta sección.
+XI. Riesgo.- Probabilidad o posibilidad de que el manejo, la liberación al ambiente y la exposición a un material o residuo, ocasionen efectos adversos en la salud humana, en los demás organismos vivos, en el agua, aire, suelo, en los ecosistemas, o en los bienes y propiedades pertenecientes a los sujetos obligados del impuesto establecido en esta sección.
 
 ###### Artículo 260 N.
 
@@ -4135,9 +4135,9 @@ Es base gravable para este impuesto la cantidad en tonelada de residuos deposita
 
 No constituirá base del impuesto, la proporción del residuo depositado o almacenado, destinado a la reutilización, reciclado, co-procesamiento o valorización con excepción de lo siguiente:
 
-Cuando el residuo permanezca un año o más, depositado o almacenado, sin llevar a cabo el proceso de reutilización, de reciclado, de co-procesamiento o de valorización.
+I. Cuando el residuo permanezca un año o más, depositado o almacenado, sin llevar a cabo el proceso de reutilización, de reciclado, de co-procesamiento o de valorización.
 
-Cuando el residuo sea peligroso y permanezca seis meses o más, depositado o almacenado, sin llevar a cabo el proceso de reutilización, de reciclado, de coprocesamiento o de valorización.
+II. Cuando el residuo sea peligroso y permanezca seis meses o más, depositado o almacenado, sin llevar a cabo el proceso de reutilización, de reciclado, de coprocesamiento o de valorización.
 
 No existirá base del impuesto, cuando el residuo depositado o almacenado tenga las características técnicas de disposición final, con base en la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley General para la Prevención y Gestión Integral de los Residuos, o alguna de las Normas Oficiales Mexicanas establecidas en el artículo 260 L de este Código.
 
@@ -4159,23 +4159,23 @@ El pago de este impuesto deberá efectuarse mediante declaración bimestral, a m
 
 Son obligaciones de los sujetos del impuesto las siguientes:
 
-Inscribirse en el Registro Estatal de Contribuyentes.
+I. Inscribirse en el Registro Estatal de Contribuyentes.
 
-Las personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades objeto del impuesto, deberán registrar domicilio dentro del Estado.
+II. Las personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades objeto del impuesto, deberán registrar domicilio dentro del Estado.
 
-Llevar un Inventario de Residuos Depositados o Almacenados, en el que se identifique la cantidad en toneladas y el lugar de depósito o almacenamiento, fecha de depósito o almacenamiento, así como el señalamiento de si fue depositado o almacenado en un vertedero público o privado y su ubicación.
+III. Llevar un Inventario de Residuos Depositados o Almacenados, en el que se identifique la cantidad en toneladas y el lugar de depósito o almacenamiento, fecha de depósito o almacenamiento, así como el señalamiento de si fue depositado o almacenado en un vertedero público o privado y su ubicación.
 
-Llevar un registro específico de los residuos destinados a un proceso de reutilización, de reciclado, de co-procesamiento o de valorización, desde el día que inició el depósito o almacenaje, las fechas que se destinaron a esos procesos, y los residuos que tuviesen el retorno para depósito o almacenaje.
+IV. Llevar un registro específico de los residuos destinados a un proceso de reutilización, de reciclado, de co-procesamiento o de valorización, desde el día que inició el depósito o almacenaje, las fechas que se destinaron a esos procesos, y los residuos que tuviesen el retorno para depósito o almacenaje.
 
-Llevar un inventario de los residuos de disposición final.
+V. Llevar un inventario de los residuos de disposición final.
 
-Presentar un informe anual del inventario establecido en la fracción III de este artículo, con base en los lineamientos que para ello expida y publique la Secretaría de Finanzas mediante reglas de carácter general.
+VI. Presentar un informe anual del inventario establecido en la fracción III de este artículo, con base en los lineamientos que para ello expida y publique la Secretaría de Finanzas mediante reglas de carácter general.
 
-Presentar las declaraciones del impuesto, enterar y pagar el impuesto correspondiente en la forma y los términos previstos en esta Sección.
+VII. Presentar las declaraciones del impuesto, enterar y pagar el impuesto correspondiente en la forma y los términos previstos en esta Sección.
 
-Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto.
+VIII. Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto.
 
-Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, los informes, documentos, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto, así como del resto de las obligaciones a su cargo en términos de la presente Sección.
+IX. Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, los informes, documentos, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto, así como del resto de las obligaciones a su cargo en términos de la presente Sección.
 
 ###### Artículo 260 S.
 
@@ -4183,9 +4183,9 @@ Poner a disposición de las autoridades competentes, para los efectos del ejerci
 
 Para determinar la base gravable las autoridades fiscales podrán considerar:
 
-Los libros y el registro, sea cual fuera su denominación, que los sujetos obligados al pago del impuesto deban llevar conforme a las disposiciones legales sean de carácter fiscal, mercantil o para dar cumplimiento a las normas en materia de ecología y medio ambiente.
+I. Los libros y el registro, sea cual fuera su denominación, que los sujetos obligados al pago del impuesto deban llevar conforme a las disposiciones legales sean de carácter fiscal, mercantil o para dar cumplimiento a las normas en materia de ecología y medio ambiente.
 
-Cuando no sea posible determinar la base gravable en los términos de la fracción anterior las autoridades fiscales podrán estimar la cantidad de los residuos depositados o almacenados las cantidades de los mismos conforme a la información que se obtenga de otras autoridades, terceros, estudios científicos o tecnológicos, considerando el tipo de actividades realizadas por el contribuyente y la producción o venta del periodo en el que se causó la contribución.
+II. Cuando no sea posible determinar la base gravable en los términos de la fracción anterior las autoridades fiscales podrán estimar la cantidad de los residuos depositados o almacenados las cantidades de los mismos conforme a la información que se obtenga de otras autoridades, terceros, estudios científicos o tecnológicos, considerando el tipo de actividades realizadas por el contribuyente y la producción o venta del periodo en el que se causó la contribución.
 
 ##### Sección IV · Supletoriedad, Facultades y Responsabilidades
 
@@ -4205,9 +4205,9 @@ Las disposiciones a que se refiere este Capítulo se establecen sin perjuicio de
 
 Para efectos del presente Capítulo, para determinar la base gravable las autoridades fiscales podrán considerar:
 
-Los libros y registros, cualquiera que sea su denominación que los sujetos obligados al pago de los impuestos establecidos en este Capítulo deban llevar conforme a las disposiciones legales aplicables, ya sean de carácter fiscal, mercantil o destinadas a dar cumplimiento a las Normas Oficiales Mexicanas en materia de ecología y medio ambiente.
+I. Los libros y registros, cualquiera que sea su denominación que los sujetos obligados al pago de los impuestos establecidos en este Capítulo deban llevar conforme a las disposiciones legales aplicables, ya sean de carácter fiscal, mercantil o destinadas a dar cumplimiento a las Normas Oficiales Mexicanas en materia de ecología y medio ambiente.
 
-Cuando no sea posible determinar la base gravable en los términos de la fracción anterior, las autoridades fiscales podrán estimar los impuestos establecidos en este Capítulo, a partir de las Manifestaciones de Impacto Ambiental, Cédulas de Operación Anual y demás documentos de carácter ambiental que los contribuyentes se encuentren obligados a generar.
+II. Cuando no sea posible determinar la base gravable en los términos de la fracción anterior, las autoridades fiscales podrán estimar los impuestos establecidos en este Capítulo, a partir de las Manifestaciones de Impacto Ambiental, Cédulas de Operación Anual y demás documentos de carácter ambiental que los contribuyentes se encuentren obligados a generar.
 
 ### Título Tercero · Otros Impuestos
 
@@ -4277,11 +4277,11 @@ Esta contribución se causará aplicando a la base gravable la tasa del 6% y se 
 
 Quedan exceptuados del pago de esta contribución, quienes sean sujetos a las siguientes contribuciones:
 
-Contribución para la atención de salvamentos y servicios médicos prevista en el presente Código.
+I. Contribución para la atención de salvamentos y servicios médicos prevista en el presente Código.
 
-Impuesto Sobre Juegos Permitidos, Rifas, Sorteos, Loterías y Concursos previsto en el presente Código.
+II. Impuesto Sobre Juegos Permitidos, Rifas, Sorteos, Loterías y Concursos previsto en el presente Código.
 
-Los servicios establecidos en los artículos 44 Bis y 44 Ter de la Ley de Derechos del Estado de Chiapas.
+III. Los servicios establecidos en los artículos 44 Bis y 44 Ter de la Ley de Derechos del Estado de Chiapas.
 
 ### Título Cuarto · Título Cuarto
 
@@ -4293,9 +4293,9 @@ Son productos, los ingresos que obtiene el Estado por actividades que no corresp
 
 Quedan comprendidos dentro de esta clasificación y se pagarán conforme los siguientes criterios, los ingresos que obtiene el fisco por concepto de:
 
-La venta de bienes muebles e inmuebles del Estado:
+I. La venta de bienes muebles e inmuebles del Estado:
 
-Tratándose de bienes inmuebles:
+a) Tratándose de bienes inmuebles:
 
 El valor que resulte del inmueble de que se trate, determinado mediante avalúo técnico pericial que tendrá una vigencia de seis meses contados a partir de la fecha en que se realice y que deberá ser practicado por valuador autorizado por la Secretaría.
 
@@ -4307,47 +4307,47 @@ El resultado del avalúo del inmueble emitido por la Secretaría en sustitución
 
 3\. En la localidad no exista peritos a que se refiere la fracción I de este artículo.
 
-Tratándose de vehículos automotores, los valores que señale el tabulador de valores mínimos elaborado por la Secretaría y tomando en cuenta los valores comerciales en lo conducente a las marcas y modelos respectivos, publicado en el Periódico Oficial.
+b) Tratándose de vehículos automotores, los valores que señale el tabulador de valores mínimos elaborado por la Secretaría y tomando en cuenta los valores comerciales en lo conducente a las marcas y modelos respectivos, publicado en el Periódico Oficial.
 
-En los demás casos, el valor de operación del bien mueble de que se trate.
+c) En los demás casos, el valor de operación del bien mueble de que se trate.
 
-El arrendamiento de bienes muebles e inmuebles del Estado, conforme al valor señalado en los contratos respectivos que se celebren al efecto.
+II. El arrendamiento de bienes muebles e inmuebles del Estado, conforme al valor señalado en los contratos respectivos que se celebren al efecto.
 
-El uso de los bienes o instalaciones terrestres, aeroportuarias y portuarias del Estado, conforme a la tasa del 6.5% sobre el monto total de los ingresos obtenidos por los concesionarios, en la explotación de dichos bienes o instalaciones.
+III. El uso de los bienes o instalaciones terrestres, aeroportuarias y portuarias del Estado, conforme a la tasa del 6.5% sobre el monto total de los ingresos obtenidos por los concesionarios, en la explotación de dichos bienes o instalaciones.
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2017)
+IV. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2017)
 
-Por la venta de productos Geográficos y Estadísticos:
-
-Tarifa
-
-Agenda Estadística, anuario estadístico y carta geográfica de Chiapas. \$370.00
-
-Agenda Estadística Chiapas, estadísticas básicas municipales y perfiles municipales (CD) y mapas regionales. \$300.00
-
-Atlas de Chiapas (CD) y mapas municipales. \$220.00
-
-Agenda estadística ejecutiva. \$110.00
-
-Por rendimientos de establecimientos y empresas del Estado, conforme a los acuerdos tomados por el consejo de administración.
-
-Por utilidades en inversiones, acciones, créditos y valores que por algún título correspondan al Estado, conforme al mercado financiero.
-
-Por la venta de publicaciones oficiales, que edite el Gobierno del Estado (leyes, decretos, acuerdos y reglamentos), conforme al número de ejemplares y precio oficial contenido en cada una de ellas.
-
-Productos financieros, conforme al mercado financiero.
-
-Los costos de reproducción y envío de información solicitada en ejercicio del derecho consagrado en la legislación de transparencia y acceso a la información pública en el Estado, correrán a cargo del solicitante, cuando éste no proporcione los insumos necesarios para ello, en los siguientes términos:
+V. Por la venta de productos Geográficos y Estadísticos:
 
 Tarifa
 
-Copia simple, por hoja. \$ 01.00
+a) Agenda Estadística, anuario estadístico y carta geográfica de Chiapas. \$370.00
 
-Expedición de copia impresa a color, por hoja. \$ 10.00
+b) Agenda Estadística Chiapas, estadísticas básicas municipales y perfiles municipales (CD) y mapas regionales. \$300.00
 
-Fotografía o impresión de documento, por cada hoja. \$ 05.00
+c) Atlas de Chiapas (CD) y mapas municipales. \$220.00
 
-Medios magnéticos, por unidad:
+d) Agenda estadística ejecutiva. \$110.00
+
+VI. Por rendimientos de establecimientos y empresas del Estado, conforme a los acuerdos tomados por el consejo de administración.
+
+VII. Por utilidades en inversiones, acciones, créditos y valores que por algún título correspondan al Estado, conforme al mercado financiero.
+
+VIII. Por la venta de publicaciones oficiales, que edite el Gobierno del Estado (leyes, decretos, acuerdos y reglamentos), conforme al número de ejemplares y precio oficial contenido en cada una de ellas.
+
+IX. Productos financieros, conforme al mercado financiero.
+
+X. Los costos de reproducción y envío de información solicitada en ejercicio del derecho consagrado en la legislación de transparencia y acceso a la información pública en el Estado, correrán a cargo del solicitante, cuando éste no proporcione los insumos necesarios para ello, en los siguientes términos:
+
+Tarifa
+
+a) Copia simple, por hoja. \$ 01.00
+
+b) Expedición de copia impresa a color, por hoja. \$ 10.00
+
+c) Fotografía o impresión de documento, por cada hoja. \$ 05.00
+
+d) Medios magnéticos, por unidad:
 
 1\) Disco compacto (CD o DVD). \$ 12.00
 
@@ -4365,7 +4365,7 @@ Los gastos de envío se cobrarán conforme a las tarifas vigentes del Servicio P
 
 Los ingresos a que se refiere esta fracción, se destinará al Organismo Público que genere los mismos, excepto cuando dichos ingresos se encuentren presupuestados en el ejercicio que corresponda.
 
-Otros productos.
+XI. Otros productos.
 
 ###### Artículo 267.
 
@@ -4379,33 +4379,33 @@ Para la percepción de los productos, se estará a lo dispuesto según el caso, 
 
 Son aprovechamientos para el Estado los siguientes:
 
-Recargos.
+I. Recargos.
 
-Multas.
+II. Multas.
 
-Pagos por reparación del daño.
+III. Pagos por reparación del daño.
 
-Concesiones para la explotación de bienes patrimoniales.
+IV. Concesiones para la explotación de bienes patrimoniales.
 
-Restitución que por cualquier causa se haga al fisco.
+V. Restitución que por cualquier causa se haga al fisco.
 
-Donativos, herencias y legados a favor del Estado.
+VI. Donativos, herencias y legados a favor del Estado.
 
-Adjudicaciones de bienes vacantes.
+VII. Adjudicaciones de bienes vacantes.
 
-Tesoros.
+VIII. Tesoros.
 
-Indemnizaciones.
+IX. Indemnizaciones.
 
-Fianzas o cauciones que la autoridad administrativa ordene hacer efectivas.
+X. Fianzas o cauciones que la autoridad administrativa ordene hacer efectivas.
 
-Reintegros y alcances.
+XI. Reintegros y alcances.
 
-Aportaciones del Gobierno Federal y de terceros para obras y servicios de beneficio social a cargo del Gobierno del Estado.
+XII. Aportaciones del Gobierno Federal y de terceros para obras y servicios de beneficio social a cargo del Gobierno del Estado.
 
-Aportaciones de contratistas de obra pública para obras de beneficio social.
+XIII. Aportaciones de contratistas de obra pública para obras de beneficio social.
 
-Los demás que se encuentren en el supuesto que establece el artículo 6 fracción II de este Código.
+XIV. Los demás que se encuentren en el supuesto que establece el artículo 6 fracción II de este Código.
 
 ###### Artículo 269.
 
@@ -4419,9 +4419,9 @@ Serán aprovechamientos, además de los establecidos en las disposiciones fiscal
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2018*
 
-Presentación extemporánea de declaración inicial, de modificación de situación patrimonial o por conclusión del encargo ante la Secretaría de la Honestidad y la Función Pública, se impondrá una multa de \$80.00 a \$2,200.00 pesos por cada emisión.
+I. Presentación extemporánea de declaración inicial, de modificación de situación patrimonial o por conclusión del encargo ante la Secretaría de la Honestidad y la Función Pública, se impondrá una multa de \$80.00 a \$2,200.00 pesos por cada emisión.
 
-Las aportaciones de los contratistas de obra pública del Gobierno del Estado, para obras de beneficio social se calculan a la tasa del 1% sobre el costo total de la obra.
+II. Las aportaciones de los contratistas de obra pública del Gobierno del Estado, para obras de beneficio social se calculan a la tasa del 1% sobre el costo total de la obra.
 
 La Secretaría, tiene la facultad para cobrar y actualizar los montos de las multas establecidas como sanciones en la Ley de Catastro del Estado de Chiapas y su Reglamento.
 
@@ -4435,19 +4435,19 @@ La Secretaría, tiene la facultad para cobrar y actualizar los montos de las mul
 
 El presente libro tiene por objeto regular el Sistema de Coordinación Hacendaria del Estado de Chiapas, con la finalidad de:
 
-Coordinar las acciones en materia de hacienda entre el Gobierno del Estado de Chiapas y los municipios de la Entidad.
+I. Coordinar las acciones en materia de hacienda entre el Gobierno del Estado de Chiapas y los municipios de la Entidad.
 
-Fijar las reglas de colaboración administrativa en materia fiscal entre las autoridades fiscales estatales y municipales.
+II. Fijar las reglas de colaboración administrativa en materia fiscal entre las autoridades fiscales estatales y municipales.
 
-Establecer los mecanismos para la distribución de las participaciones federales y estatales que correspondan a las haciendas públicas municipales.
+III. Establecer los mecanismos para la distribución de las participaciones federales y estatales que correspondan a las haciendas públicas municipales.
 
-Determinar los métodos de distribución entre los municipios de las aportaciones federales que les correspondan.
+IV. Determinar los métodos de distribución entre los municipios de las aportaciones federales que les correspondan.
 
-Constituir los organismos en materia de coordinación hacendaria, así como establecer las bases de su organización y funcionamiento.
+V. Constituir los organismos en materia de coordinación hacendaria, así como establecer las bases de su organización y funcionamiento.
 
-Celebrar los convenios que regulen los mecanismos establecidos para el pago de las obligaciones contraídas, cuando las garantías consistan en la afectación de las participaciones.
+VI. Celebrar los convenios que regulen los mecanismos establecidos para el pago de las obligaciones contraídas, cuando las garantías consistan en la afectación de las participaciones.
 
-Establecer los lineamientos y mecanismos para afectar como fuente de pago o garantía de las obligaciones a cargo del Estado o los Municipios, los ingresos y/o los derechos provenientes de las aportaciones federales susceptibles de afectación, de conformidad con la Ley de Coordinación Fiscal.
+VII. Establecer los lineamientos y mecanismos para afectar como fuente de pago o garantía de las obligaciones a cargo del Estado o los Municipios, los ingresos y/o los derechos provenientes de las aportaciones federales susceptibles de afectación, de conformidad con la Ley de Coordinación Fiscal.
 
 #### Capítulo II · De las Participaciones Federales y Estatales a los Municipios
 
@@ -4465,39 +4465,39 @@ De conformidad con lo establecido en el artículo 6º de la Ley de Coordinación
 
 De las cantidades que perciba el Estado, por concepto de participaciones fiscales federales e incentivos por administración de ingresos federales previstos en la Ley de Coordinación Fiscal y en otras disposiciones de carácter federal que establezcan recursos participables a Municipios; así como, de las participaciones derivadas de las contribuciones locales, estos últimos recibirán:
 
-El 20% de las participaciones que perciba el Estado por concepto del Fondo General de Participaciones.
+I. El 20% de las participaciones que perciba el Estado por concepto del Fondo General de Participaciones.
 
-El 100% de las participaciones correspondientes al Fondo de Fomento Municipal.
+II. El 100% de las participaciones correspondientes al Fondo de Fomento Municipal.
 
-El 20% del Fondo de Fiscalización y Recaudación.
+III. El 20% del Fondo de Fiscalización y Recaudación.
 
-El 20% de la participación del Impuesto a la Venta Final de Gasolinas y Diésel.
+IV. El 20% de la participación del Impuesto a la Venta Final de Gasolinas y Diésel.
 
-El 20% del Fondo de Compensación.
+V. El 20% del Fondo de Compensación.
 
-El 20% del Fondo de Extracción de Hidrocarburos.
+VI. El 20% del Fondo de Extracción de Hidrocarburos.
 
-El 20% de las participaciones por el Impuesto Especial sobre Producción y Servicios
+VII. El 20% de las participaciones por el Impuesto Especial sobre Producción y Servicios
 
-El 20% de lo que corresponda al Estado por concepto del Impuesto sobre Automóviles Nuevos.
+VIII. El 20% de lo que corresponda al Estado por concepto del Impuesto sobre Automóviles Nuevos.
 
-El 20% del Fondo de Compensación del Impuesto Sobre Automóviles Nuevos.
+IX. El 20% del Fondo de Compensación del Impuesto Sobre Automóviles Nuevos.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2020*
 
-El 20% de la recaudación del Impuesto Sobre Tenencia o Uso de Vehículos (rezago federal).
+X. El 20% de la recaudación del Impuesto Sobre Tenencia o Uso de Vehículos (rezago federal).
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 31 DE DICIEMBRE DE 2020*
 
-El 20% del Impuesto sobre la Renta que se cause por la enajenación de bienes inmuebles, a que se refiere el artículo 126 de la Ley del Impuesto Sobre la Renta.
+XI. El 20% del Impuesto sobre la Renta que se cause por la enajenación de bienes inmuebles, a que se refiere el artículo 126 de la Ley del Impuesto Sobre la Renta.
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2020*
 
-El 100% del Impuesto sobre la Renta que enteren a la Federación, de conformidad con lo dispuesto por el artículo 3-B de la Ley de Coordinación Fiscal.
+XII. El 100% del Impuesto sobre la Renta que enteren a la Federación, de conformidad con lo dispuesto por el artículo 3-B de la Ley de Coordinación Fiscal.
 
 *ADICIONADA [N. DE E. REFORMADA], P.O. 31 DE DICIEMBRE DE 2020*
 
-De otros fondos que determine la Ley de Coordinación Fiscal y otras disposiciones de carácter federal que establezcan recursos participables a Municipios, en las proporciones que disponga.
+XIII. De otros fondos que determine la Ley de Coordinación Fiscal y otras disposiciones de carácter federal que establezcan recursos participables a Municipios, en las proporciones que disponga.
 
 Los recursos que correspondan a los Municipios por concepto de participaciones, se calcularán conforme lo dispuesto en el presente ordenamiento.
 
@@ -4519,9 +4519,9 @@ La fórmula anterior no será aplicable en el mes de cálculo, cuando las partic
 
 El Fondo de Fomento Municipal se constituirá con las cantidades que resulten de la fracción II, del artículo 272 de este Código y se distribuirá a los Municipios conforme al procedimiento y fórmula siguientes:
 
-Con la cantidad equivalente del Fondo de Fomento Municipal, asignada a los Municipios en el año 2015.
+I. Con la cantidad equivalente del Fondo de Fomento Municipal, asignada a los Municipios en el año 2015.
 
-El excedente del ejercicio actual con relación al 2015, se distribuirá con base en lo siguiente:
+II. El excedente del ejercicio actual con relación al 2015, se distribuirá con base en lo siguiente:
 
 *[N. DE E. VÉASE FÓRMULA EN EL P.O. 14 DE DICIEMBRE DE 2022, PÁGINAS DE LA 31 A LA 32.]*
 
@@ -4585,13 +4585,13 @@ El Estado enterará las participaciones en lo que se refiere la fracción I del 
 
 *REFORMADA, P.O. 10 DE JUNIO DE 2020*
 
-Dentro de los cinco días siguientes a aquel en el que (sic) Estado reciba el anticipo de las participaciones de este fondo, se pagará una cantidad equivalente al 40% de las participaciones que le correspondieron al Municipio en el mes inmediato anterior al que corresponde el pago, por concepto de anticipo a sus participaciones, monto que no debe exceder a la base mensual para cada Municipio, establecida en el artículo 273, fracción I, de este Código, de ser superior éste anticipo, se considerará hasta por el monto total de dicha base; a excepción del mes de diciembre, en el que se pagará una cantidad equivalente al 90%; siempre y cuando la Federación mantenga vigente el mecanismo de anticipos para el Estado.
+I. Dentro de los cinco días siguientes a aquel en el que (sic) Estado reciba el anticipo de las participaciones de este fondo, se pagará una cantidad equivalente al 40% de las participaciones que le correspondieron al Municipio en el mes inmediato anterior al que corresponde el pago, por concepto de anticipo a sus participaciones, monto que no debe exceder a la base mensual para cada Municipio, establecida en el artículo 273, fracción I, de este Código, de ser superior éste anticipo, se considerará hasta por el monto total de dicha base; a excepción del mes de diciembre, en el que se pagará una cantidad equivalente al 90%; siempre y cuando la Federación mantenga vigente el mecanismo de anticipos para el Estado.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-Dentro de los cinco días siguientes a aquel en que el Estado reciba las participaciones de este fondo, se efectuará la compensación entre la participación provisional del mes y el anticipo a que se refiere la fracción primera de este artículo, con la finalidad de determinar los saldos correspondientes. El entero a los Municipios de saldo a favor se realizará en los términos de esta fracción.
+II. Dentro de los cinco días siguientes a aquel en que el Estado reciba las participaciones de este fondo, se efectuará la compensación entre la participación provisional del mes y el anticipo a que se refiere la fracción primera de este artículo, con la finalidad de determinar los saldos correspondientes. El entero a los Municipios de saldo a favor se realizará en los términos de esta fracción.
 
-De los recursos que le corresponda al Gobierno del Estado, por concepto del Fondo General de Participaciones, una vez deducida la parte correspondiente a los municipios, se destinará para atender las acciones de prevención y contingencia provocadas por desastres naturales el equivalente al 1.5% de este monto, mismo que podrá cubrirse o completarse con éste u otras fuentes de financiamiento.
+III. De los recursos que le corresponda al Gobierno del Estado, por concepto del Fondo General de Participaciones, una vez deducida la parte correspondiente a los municipios, se destinará para atender las acciones de prevención y contingencia provocadas por desastres naturales el equivalente al 1.5% de este monto, mismo que podrá cubrirse o completarse con éste u otras fuentes de financiamiento.
 
 ###### Artículo 281.
 
@@ -4609,21 +4609,21 @@ Para efectuar el cálculo de los coeficientes de distribución de participacione
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-El número de habitantes de cada Municipio se tomará de la última información de población que dé a conocer oficialmente el Instituto Nacional de Estadística, Geografía e Informática, y que se encuentre disponible en el momento de la determinación de los coeficientes, tomando en consideración lo previsto en la fracción VIII del presente artículo.
+I. El número de habitantes de cada Municipio se tomará de la última información de población que dé a conocer oficialmente el Instituto Nacional de Estadística, Geografía e Informática, y que se encuentre disponible en el momento de la determinación de los coeficientes, tomando en consideración lo previsto en la fracción VIII del presente artículo.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-El índice de marginación de los Municipios, se tomará de la última información que dé a conocer oficialmente el Consejo Nacional de Población, y que se encuentre disponible en el momento de la determinación de los coeficientes.
+II. El índice de marginación de los Municipios, se tomará de la última información que dé a conocer oficialmente el Consejo Nacional de Población, y que se encuentre disponible en el momento de la determinación de los coeficientes.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-La recaudación de los ingresos asignados por impuesto predial y derechos por suministro de agua de los Municipios de la Entidad, se tomará de la información validada conforme a las disposiciones de la Ley de Coordinación Fiscal y demás normatividad del Sistema Nacional de Coordinación Fiscal, que la Secretaría de Hacienda y Crédito Público de a conocer al Estado.
+III. La recaudación de los ingresos asignados por impuesto predial y derechos por suministro de agua de los Municipios de la Entidad, se tomará de la información validada conforme a las disposiciones de la Ley de Coordinación Fiscal y demás normatividad del Sistema Nacional de Coordinación Fiscal, que la Secretaría de Hacienda y Crédito Público de a conocer al Estado.
 
-Los municipios ubicados en la zona petrolera, son los especificados para el Programa de Ordenamiento Ecológico y Territorial de la Zona Petrolera de la Región Norte de Chiapas; según la publicación en el Diario Oficial de la Federación, que se encuentre vigente al momento de la determinación de los coeficientes de participaciones.
+IV. Los municipios ubicados en la zona petrolera, son los especificados para el Programa de Ordenamiento Ecológico y Territorial de la Zona Petrolera de la Región Norte de Chiapas; según la publicación en el Diario Oficial de la Federación, que se encuentre vigente al momento de la determinación de los coeficientes de participaciones.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 31 DE DICIEMBRE DE 2019*
 
-Los Municipios que suscriban Convenio de Colaboración Administrativa para que el Estado cobre y administre el Impuesto Predial y sus Accesorios, una vez que se publiquen en el Periódico Oficial, serán incorporados en el componente de la fórmula del Fondo de Fomento Municipal, que incentiva la suscripción de dicho convenio.
+V. Los Municipios que suscriban Convenio de Colaboración Administrativa para que el Estado cobre y administre el Impuesto Predial y sus Accesorios, una vez que se publiquen en el Periódico Oficial, serán incorporados en el componente de la fórmula del Fondo de Fomento Municipal, que incentiva la suscripción de dicho convenio.
 
 *REFORMADA, P.O. 18 DE SEPTIEMBRE DE 2019*
 
@@ -4631,15 +4631,15 @@ La cancelación del Convenio a que hace referencia el párrafo que antecede, dar
 
 *REFORMADA, P.O. 9 DE DICIEMBRE DE 2025*
 
-Para el cálculo de las participaciones previstas en el presente Capítulo, deberán ser considerados los Municipios que se encuentren señalados en el artículo 2 de la Constitución Política del Estado Libre y Soberano de Chiapas, que cuenten con clave otorgada por el Instituto Nacional de Estadística y Geografía, encontrarse en pleno uso de sus atribuciones, sin litigios pendientes y con un gobierno legalmente constituido.
+VI. Para el cálculo de las participaciones previstas en el presente Capítulo, deberán ser considerados los Municipios que se encuentren señalados en el artículo 2 de la Constitución Política del Estado Libre y Soberano de Chiapas, que cuenten con clave otorgada por el Instituto Nacional de Estadística y Geografía, encontrarse en pleno uso de sus atribuciones, sin litigios pendientes y con un gobierno legalmente constituido.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 31 DE DICIEMBRE DE 2021*
 
-El Índice de Rezago Social de los Municipios se tomará de la última información que dé a conocer oficialmente el Consejo Nacional de Evaluación de la Política de Desarrollo Social, y que se encuentre disponible en el momento de la determinación de los coeficientes.
+VII. El Índice de Rezago Social de los Municipios se tomará de la última información que dé a conocer oficialmente el Consejo Nacional de Evaluación de la Política de Desarrollo Social, y que se encuentre disponible en el momento de la determinación de los coeficientes.
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 31 DE DICIEMBRE DE 2021*
 
-Las fórmulas establecidas en este capítulo, podrán complementarse con lo previsto en el reglamento del presente Código.
+VIII. Las fórmulas establecidas en este capítulo, podrán complementarse con lo previsto en el reglamento del presente Código.
 
 ###### Artículo 283.
 
@@ -4699,43 +4699,43 @@ Para La vigilancia, control y destino del Fondo de Productos Mineros (FOPROMIN),
 
 El Ejecutivo del Estado, por conducto de la Secretaría podrá celebrar convenios y contratos de Coordinación y Colaboración Administrativa con los municipios entre otras, sobre las siguientes materias:
 
-Registro de contribuyentes.
+I. Registro de contribuyentes.
 
-Recaudación, notificación y cobranza.
+II. Recaudación, notificación y cobranza.
 
-Informática.
+III. Informática.
 
-Asistencia al contribuyente.
+IV. Asistencia al contribuyente.
 
-Consultas y autorizaciones.
+V. Consultas y autorizaciones.
 
-Comprobación del cumplimiento de las disposiciones fiscales.
+VI. Comprobación del cumplimiento de las disposiciones fiscales.
 
-Determinación de impuestos y de sus accesorios.
+VII. Determinación de impuestos y de sus accesorios.
 
-Imposición y condonación de multas.
+VIII. Imposición y condonación de multas.
 
-Recursos administrativos.
+IX. Recursos administrativos.
 
-Intervención en juicios.
+X. Intervención en juicios.
 
-Administración de impuestos municipales.
+XI. Administración de impuestos municipales.
 
-Por la prestación de servicios catastrales.
+XII. Por la prestación de servicios catastrales.
 
-Para la realización de acciones conjuntas para abatir los rezagos sociales.
+XIII. Para la realización de acciones conjuntas para abatir los rezagos sociales.
 
-Para alcanzar el desarrollo social.
+XIV. Para alcanzar el desarrollo social.
 
-Para planificar, programar y ejecutar acciones para la aplicación de los recursos destinados al desarrollo social.
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
-
-Para otorgar mandatos para realizar pagos por cuenta del municipio, a través del esquema que para tal efecto se establezca.
+XV. Para planificar, programar y ejecutar acciones para la aplicación de los recursos destinados al desarrollo social.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
 
-Para la aplicación de recaudación de recursos en los municipios donde existan puentes de peaje.
+XVI. Para otorgar mandatos para realizar pagos por cuenta del municipio, a través del esquema que para tal efecto se establezca.
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
+
+XVII. Para la aplicación de recaudación de recursos en los municipios donde existan puentes de peaje.
 
 El ejercicio de las facultades que se convengan será exclusivamente en los ingresos federales coordinados, gravámenes estatales y municipales, servicios catastrales, así como los ingresos por concepto de multas administrativas impuestas por autoridades federales o estatales no fiscales.
 
@@ -4771,11 +4771,11 @@ El Gobernador del Estado, por sí o por conducto de la Secretaría; el Congreso 
 
 La intervención de dichas instancias se realizará a través de los siguientes órganos colegiados:
 
-Convención Financiera del Estado.
+I. Convención Financiera del Estado.
 
-Comisión Permanente de Tesoreros Municipales y Autoridades Financieras.
+II. Comisión Permanente de Tesoreros Municipales y Autoridades Financieras.
 
-Comisión de Desarrollo Financiero.
+III. Comisión de Desarrollo Financiero.
 
 ###### Artículo 296.
 
@@ -4789,11 +4789,11 @@ La Convención Financiera del Estado, se constituye como la instancia de coordin
 
 La Convención Financiera del Estado estará integrada por el Ejecutivo del Estado, el Congreso del Estado y los ayuntamientos, en los términos siguientes:
 
-Por parte del Ejecutivo del Estado: el Gobernador, el Secretario y las autoridades fiscales de la Secretaría competentes en la materia.
+I. Por parte del Ejecutivo del Estado: el Gobernador, el Secretario y las autoridades fiscales de la Secretaría competentes en la materia.
 
-Por parte del Congreso del Estado: la persona que, para tal efecto, se designe.
+II. Por parte del Congreso del Estado: la persona que, para tal efecto, se designe.
 
-Por parte de los Ayuntamientos: los Presidentes Municipales y los Tesoreros Municipales.
+III. Por parte de los Ayuntamientos: los Presidentes Municipales y los Tesoreros Municipales.
 
 La Convención Financiera del Estado será presidida de manera conjunta por el Gobernador del Estado y por el Presidente Municipal del ayuntamiento sede de la Convención.
 
@@ -4815,13 +4815,13 @@ Asimismo, dichas autoridades podrán convocar a sesiones extraordinarias cuando 
 
 Cuando la Convención Financiera del Estado, se celebre dentro de los dos últimos meses del año, conocerá, como mínimo, de los asuntos siguientes:
 
-El informe de la Secretaría sobre la distribución y pago a los municipios de participaciones en ingresos federales, aportaciones y demás ingresos federales.
+I. El informe de la Secretaría sobre la distribución y pago a los municipios de participaciones en ingresos federales, aportaciones y demás ingresos federales.
 
-El informe de la Secretaría respecto del comportamiento de los impuestos municipales administrados mediante convenio de colaboración.
+II. El informe de la Secretaría respecto del comportamiento de los impuestos municipales administrados mediante convenio de colaboración.
 
-El informe de la Secretaría sobre el desempeño y perspectivas del financiamiento a los municipios, así como de las acciones a su cargo, conforme a lo dispuesto en el Título Tercero del Libro Cuarto de este Código.
+III. El informe de la Secretaría sobre el desempeño y perspectivas del financiamiento a los municipios, así como de las acciones a su cargo, conforme a lo dispuesto en el Título Tercero del Libro Cuarto de este Código.
 
-La integración de la Comisión Permanente vigente.
+IV. La integración de la Comisión Permanente vigente.
 
 ###### Artículo 300.
 
@@ -4829,17 +4829,17 @@ La integración de la Comisión Permanente vigente.
 
 Son facultades de la Convención Financiera del Estado:
 
-Aprobar los reglamentos de funcionamiento de la propia Convención Financiera del Estado y de la Comisión de Desarrollo Financiero.
+I. Aprobar los reglamentos de funcionamiento de la propia Convención Financiera del Estado y de la Comisión de Desarrollo Financiero.
 
-Establecer las aportaciones ordinarias y extraordinarias que deban cubrir el Estado y los ayuntamientos para el sostenimiento de los organismos mencionados en la fracción anterior.
+II. Establecer las aportaciones ordinarias y extraordinarias que deban cubrir el Estado y los ayuntamientos para el sostenimiento de los organismos mencionados en la fracción anterior.
 
-Aprobar el informe anual de la Comisión Permanente.
+III. Aprobar el informe anual de la Comisión Permanente.
 
-Aprobar el programa anual de actividades y el presupuesto de la Comisión de Desarrollo Financiero.
+IV. Aprobar el programa anual de actividades y el presupuesto de la Comisión de Desarrollo Financiero.
 
-Fijar la política y las reglas que permitan actualizar y perfeccionar el Sistema de Coordinación Fiscal del Estado.
+V. Fijar la política y las reglas que permitan actualizar y perfeccionar el Sistema de Coordinación Fiscal del Estado.
 
-Las demás facultades que determine la propia Convención.
+VI. Las demás facultades que determine la propia Convención.
 
 ###### Artículo 301.
 
@@ -4847,49 +4847,49 @@ Las demás facultades que determine la propia Convención.
 
 La Comisión Permanente de Tesoreros Municipales y Autoridades Financieras se integrará y funcionará conforme a las disposiciones siguientes:
 
-La Comisión estará conformada por el Secretario, un representante del Congreso del Estado y catorce Tesoreros Municipales. Será presidida de manera conjunta por el Secretario quien podrá ser suplido por la Autoridad Financiera que éste designe y por el Coordinador electo por la propia Comisión Permanente de Tesoreros Municipales y Autoridades Financieras.
+I. La Comisión estará conformada por el Secretario, un representante del Congreso del Estado y catorce Tesoreros Municipales. Será presidida de manera conjunta por el Secretario quien podrá ser suplido por la Autoridad Financiera que éste designe y por el Coordinador electo por la propia Comisión Permanente de Tesoreros Municipales y Autoridades Financieras.
 
-El cargo de Coordinador de la Comisión Permanente deberá recaer, en todo caso, en un Tesorero Municipal. En su elección no participará funcionario alguno del Gobierno del Estado.
+II. El cargo de Coordinador de la Comisión Permanente deberá recaer, en todo caso, en un Tesorero Municipal. En su elección no participará funcionario alguno del Gobierno del Estado.
 
-El Tesorero Municipal que funja como Coordinador durará en su encargo un año, pudiendo ser ratificado por la propia Comisión Permanente. Continuará en funciones al término de su período hasta en tanto sea electo quien deba sustituirlo.
+III. El Tesorero Municipal que funja como Coordinador durará en su encargo un año, pudiendo ser ratificado por la propia Comisión Permanente. Continuará en funciones al término de su período hasta en tanto sea electo quien deba sustituirlo.
 
 En caso de ausencia del Coordinador, los Tesoreros Municipales integrantes de la Comisión elegirán de entre ellos a quien deba suplirlo.
 
-La Comisión Permanente celebrará sesiones ordinarias, por lo menos, cada tres meses, mediante convocatoria escrita emitida de manera conjunta por el Secretario y el Coordinador, en el lugar del territorio estatal que acuerden sus integrantes. Podrán celebrarse sesiones extraordinarias cuando así lo soliciten, al menos, las dos terceras partes de sus miembros.
+IV. La Comisión Permanente celebrará sesiones ordinarias, por lo menos, cada tres meses, mediante convocatoria escrita emitida de manera conjunta por el Secretario y el Coordinador, en el lugar del territorio estatal que acuerden sus integrantes. Podrán celebrarse sesiones extraordinarias cuando así lo soliciten, al menos, las dos terceras partes de sus miembros.
 
-Los municipios integrantes de la Comisión Permanente serán elegidos de manera rotativa, uno por cada grupo, conforme a la siguiente distribución:
+V. Los municipios integrantes de la Comisión Permanente serán elegidos de manera rotativa, uno por cada grupo, conforme a la siguiente distribución:
 
-Grupo Uno: Acala, Chiapa de Corzo, Chiapilla, Emiliano Zapata, Ixtapa, Nicolás Ruiz, Osumacinta, San Lucas, Soyaló, Suchiapa, Totolapa, Tuxtla Gutiérrez y Venustiano Carranza.
+a. Grupo Uno: Acala, Chiapa de Corzo, Chiapilla, Emiliano Zapata, Ixtapa, Nicolás Ruiz, Osumacinta, San Lucas, Soyaló, Suchiapa, Totolapa, Tuxtla Gutiérrez y Venustiano Carranza.
 
-Grupo Dos: Berriozábal, Cintalapa de Figueroa, Coapilla, Copainalá, Chicoasén, Jiquipilas, Mezcalapa, Ocotepec, Ocozocoautla de Espinosa, San Fernando y Tecpatán.
+b. Grupo Dos: Berriozábal, Cintalapa de Figueroa, Coapilla, Copainalá, Chicoasén, Jiquipilas, Mezcalapa, Ocotepec, Ocozocoautla de Espinosa, San Fernando y Tecpatán.
 
-Grupo Tres: Aldama, Chalchihuitán, Chamula, Chenalhó, Larráinzar, Mitontic, Pantelhó, San Cristóbal de Las Casas, Santiago El Pinar y Zinacantán.
+c. Grupo Tres: Aldama, Chalchihuitán, Chamula, Chenalhó, Larráinzar, Mitontic, Pantelhó, San Cristóbal de Las Casas, Santiago El Pinar y Zinacantán.
 
-Grupo Cuatro: Altamirano, Amatenango del Valle, Chanal, Huixtán, Oxchuc, Las Rosas, Tenejapa y Teopisca.
+d. Grupo Cuatro: Altamirano, Amatenango del Valle, Chanal, Huixtán, Oxchuc, Las Rosas, Tenejapa y Teopisca.
 
-Grupo Cinco: Comitán de Domínguez, Chicomuselo, Frontera Comalapa, La Independencia, Las Margaritas, Maravilla Tenejapa, Socoltenango, La Trinitaria y Tzimol.
+e. Grupo Cinco: Comitán de Domínguez, Chicomuselo, Frontera Comalapa, La Independencia, Las Margaritas, Maravilla Tenejapa, Socoltenango, La Trinitaria y Tzimol.
 
-Grupo Seis: Ángel Albino Corzo, La Concordia, Montecristo de Guerrero, Parral, Villa Corzo y Villaflores.
+f. Grupo Seis: Ángel Albino Corzo, La Concordia, Montecristo de Guerrero, Parral, Villa Corzo y Villaflores.
 
-Grupo Siete: Chapultenango, Francisco León, Ixtacomitán, Ixtapangajoya, Ixhuatán, Juárez, Ostuacán, Pichucalco, Reforma, Solosuchiapa y Sunuapa.
+g. Grupo Siete: Chapultenango, Francisco León, Ixtacomitán, Ixtapangajoya, Ixhuatán, Juárez, Ostuacán, Pichucalco, Reforma, Solosuchiapa y Sunuapa.
 
-Grupo Ocho: Amatán, Bochil, El Bosque, Huitiupán, Jitotol, Pantepec, Pueblo Nuevo Solistahuacán, Rayón, Rincón Chamula San Pedro, San Andrés Duraznal, Simojovel, Tapalapa y Tapilula.
+h. Grupo Ocho: Amatán, Bochil, El Bosque, Huitiupán, Jitotol, Pantepec, Pueblo Nuevo Solistahuacán, Rayón, Rincón Chamula San Pedro, San Andrés Duraznal, Simojovel, Tapalapa y Tapilula.
 
-Grupo Nueve: Benemérito de las Américas, Chilón, Marqués de Comillas, Ocosingo, San Juan Cancuc, Sitalá y Yajalón.
+i. Grupo Nueve: Benemérito de las Américas, Chilón, Marqués de Comillas, Ocosingo, San Juan Cancuc, Sitalá y Yajalón.
 
-Grupo Diez: Catazajá, La Libertad, Palenque, Sabanilla, Salto de Agua, Tila y Tumbalá.
+j. Grupo Diez: Catazajá, La Libertad, Palenque, Sabanilla, Salto de Agua, Tila y Tumbalá.
 
-Grupo Once: Amatenango de la Frontera, Bejucal de Ocampo, Bella Vista, Capitán Luis Ángel Vidal, Honduras de la Sierra, La Grandeza, Mazapa de Madero, Motozintla, El Porvenir y Siltepec.
+k. Grupo Once: Amatenango de la Frontera, Bejucal de Ocampo, Bella Vista, Capitán Luis Ángel Vidal, Honduras de la Sierra, La Grandeza, Mazapa de Madero, Motozintla, El Porvenir y Siltepec.
 
-Grupo Doce: Cacahoatán, Frontera Hidalgo, Mazatán, Metapa, Suchiate, Tapachula, Tuxtla Chico y Unión Juárez.
+l. Grupo Doce: Cacahoatán, Frontera Hidalgo, Mazatán, Metapa, Suchiate, Tapachula, Tuxtla Chico y Unión Juárez.
 
-Grupo Trece: Acacoyagua, Acapetahua, Escuintla, Huehuetán, Huixtla, Villa Comaltitlán y Tuzantán.
+m. Grupo Trece: Acacoyagua, Acapetahua, Escuintla, Huehuetán, Huixtla, Villa Comaltitlán y Tuzantán.
 
-Grupo Catorce: Arriaga, Mapastepec, Pijijiapan y Tonalá.
+n. Grupo Catorce: Arriaga, Mapastepec, Pijijiapan y Tonalá.
 
-La elección de los Tesoreros Municipales que integren la Comisión Permanente se llevará a cabo conforme al reglamento que para tal efecto expida la propia Comisión.
+VI. La elección de los Tesoreros Municipales que integren la Comisión Permanente se llevará a cabo conforme al reglamento que para tal efecto expida la propia Comisión.
 
-Los Tesoreros Municipales miembros de la Comisión Permanente durarán en funciones un año, pudiendo ser ratificados por los integrantes de sus respectivos grupos o, en su defecto, por la propia Comisión Permanente. Continuarán en funciones al concluir su período hasta que sean designados quienes deban sustituirlos.
+VII. Los Tesoreros Municipales miembros de la Comisión Permanente durarán en funciones un año, pudiendo ser ratificados por los integrantes de sus respectivos grupos o, en su defecto, por la propia Comisión Permanente. Continuarán en funciones al concluir su período hasta que sean designados quienes deban sustituirlos.
 
 ###### Artículo 302.
 
@@ -4897,25 +4897,25 @@ Los Tesoreros Municipales miembros de la Comisión Permanente durarán en funcio
 
 La Comisión Permanente tendrá las facultades siguientes:
 
-Preparar las reuniones de la Convención Financiera del Estado y determinar los asuntos que deban ser objeto de su deliberación.
+I. Preparar las reuniones de la Convención Financiera del Estado y determinar los asuntos que deban ser objeto de su deliberación.
 
-Formular los proyectos de distribución de las aportaciones ordinarias y extraordinarias que deban cubrir el Estado y los Municipios para el sostenimiento de los órganos de coordinación.
+II. Formular los proyectos de distribución de las aportaciones ordinarias y extraordinarias que deban cubrir el Estado y los Municipios para el sostenimiento de los órganos de coordinación.
 
-Fungir como Consejo Directivo de la Comisión de Desarrollo Financiero.
+III. Fungir como Consejo Directivo de la Comisión de Desarrollo Financiero.
 
-Revisar los informes de actividades de la Comisión de Desarrollo Financiero, así como elaborar los propios de la Comisión Permanente, mismos que someterá a la aprobación de la Convención Financiera del Estado.
+IV. Revisar los informes de actividades de la Comisión de Desarrollo Financiero, así como elaborar los propios de la Comisión Permanente, mismos que someterá a la aprobación de la Convención Financiera del Estado.
 
-Proponer a la Convención Financiera del Estado la política y reglas de coordinación fiscal en el Estado, así como los criterios normativos que faciliten la adecuada aplicación de las leyes fiscales locales.
+V. Proponer a la Convención Financiera del Estado la política y reglas de coordinación fiscal en el Estado, así como los criterios normativos que faciliten la adecuada aplicación de las leyes fiscales locales.
 
-Proponer a la Convención Financiera del Estado las modificaciones a los criterios de distribución de participaciones establecidos en este Código, así como las reformas o adiciones a la legislación fiscal vigente.
+VI. Proponer a la Convención Financiera del Estado las modificaciones a los criterios de distribución de participaciones establecidos en este Código, así como las reformas o adiciones a la legislación fiscal vigente.
 
-Vigilar que los convenios de coordinación y colaboración administrativa entre el Estado y los Municipios se ajusten a los términos previstos en este Código y demás disposiciones aplicables.
+VII. Vigilar que los convenios de coordinación y colaboración administrativa entre el Estado y los Municipios se ajusten a los términos previstos en este Código y demás disposiciones aplicables.
 
-Recibir las inconformidades que presenten el Estado o los Municipios respecto de los asuntos regulados por este Código.
+VIII. Recibir las inconformidades que presenten el Estado o los Municipios respecto de los asuntos regulados por este Código.
 
-Elegir al Coordinador de la propia Comisión Permanente.
+IX. Elegir al Coordinador de la propia Comisión Permanente.
 
-Ejercer las demás atribuciones que le confiera la Convención Financiera del Estado y aquellas que determine la propia Comisión.
+X. Ejercer las demás atribuciones que le confiera la Convención Financiera del Estado y aquellas que determine la propia Comisión.
 
 ###### Artículo 303.
 
@@ -4929,9 +4929,9 @@ La Comisión de Desarrollo Financiero se constituye como un órgano de consulta 
 
 La Comisión de Desarrollo Financiero se integrará de la siguiente manera:
 
-Por el Director de la Comisión de Desarrollo Financiero, quien será designado por el Secretario y ejercerá la Presidencia de la misma.
+I. Por el Director de la Comisión de Desarrollo Financiero, quien será designado por el Secretario y ejercerá la Presidencia de la misma.
 
-Por el Consejo Directivo, cuyas facultades se establecerán en el reglamento respectivo, y que será ejercido por la Comisión Permanente de Tesoreros Municipales y Autoridades Financieras.
+II. Por el Consejo Directivo, cuyas facultades se establecerán en el reglamento respectivo, y que será ejercido por la Comisión Permanente de Tesoreros Municipales y Autoridades Financieras.
 
 La Comisión de Desarrollo Financiero contará con el personal especializado que resulte necesario para el cumplimiento de sus fines, conforme a la estructura orgánica y al reglamento de funcionamiento que se aprueben.
 
@@ -4941,19 +4941,19 @@ La Comisión de Desarrollo Financiero contará con el personal especializado que
 
 La Comisión de Desarrollo Financiero tendrá las funciones siguientes:
 
-Realizar de manera permanente investigaciones y estudios relacionados con el Sistema de Coordinación Fiscal del Estado.
+I. Realizar de manera permanente investigaciones y estudios relacionados con el Sistema de Coordinación Fiscal del Estado.
 
-Proponer medidas orientadas a mejorar la colaboración administrativa en materia tributaria entre el Estado y los Municipios, así como entre estos últimos.
+II. Proponer medidas orientadas a mejorar la colaboración administrativa en materia tributaria entre el Estado y los Municipios, así como entre estos últimos.
 
-Actuar como órgano consultor técnico de las haciendas públicas municipales en asuntos de carácter hacendario.
+III. Actuar como órgano consultor técnico de las haciendas públicas municipales en asuntos de carácter hacendario.
 
-Impulsar la capacitación del personal técnico y de los funcionarios fiscales del Estado y de los Municipios.
+IV. Impulsar la capacitación del personal técnico y de los funcionarios fiscales del Estado y de los Municipios.
 
-Desarrollar los programas inherentes a sus funciones que apruebe la Convención Financiera.
+V. Desarrollar los programas inherentes a sus funciones que apruebe la Convención Financiera.
 
-Participar en programas y actividades de capacitación fiscal en coordinación con otras instituciones u organismos especializados en la materia.
+VI. Participar en programas y actividades de capacitación fiscal en coordinación con otras instituciones u organismos especializados en la materia.
 
-Ejercer las demás atribuciones que le confiera la Convención Financiera.
+VII. Ejercer las demás atribuciones que le confiera la Convención Financiera.
 
 ###### Artículo 306.
 
@@ -4987,25 +4987,25 @@ Para efectos de la ministración de los recursos de este fondo, no procederán l
 
 Las aportaciones federales que con cargo al Fondo de Aportaciones para la Infraestructura Social reciban el Estado y los Municipios podrán destinarse exclusivamente a financiar obras y acciones sociales básicas e inversiones que beneficien directamente a la población que se encuentre en condiciones de rezago social y de pobreza extrema, en cada uno de los rubros siguientes:
 
-Fondo de Aportaciones para la Infraestructura Social Municipal:
+I. Fondo de Aportaciones para la Infraestructura Social Municipal:
 
-Agua potable, drenaje, letrinas y alcantarillado;
+a) Agua potable, drenaje, letrinas y alcantarillado;
 
-Urbanización municipal;
+b) Urbanización municipal;
 
-Electrificación rural y de colonias pobres;
+c) Electrificación rural y de colonias pobres;
 
-Infraestructura básica de salud y educativa;
+d) Infraestructura básica de salud y educativa;
 
-Mejoramiento de vivienda;
+e) Mejoramiento de vivienda;
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2016)
+f) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2016)
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2016*
 
-Mantenimiento de Infraestructura.
+g) Mantenimiento de Infraestructura.
 
-Fondo de Infraestructura Social Estatal: Obras y Acciones de Beneficio Regional o Intermunicipal.
+II. Fondo de Infraestructura Social Estatal: Obras y Acciones de Beneficio Regional o Intermunicipal.
 
 Asimismo, el Estado y los Municipios podrán afectar los ingresos y/o el derecho a las aportaciones de este Fondo como fuente de pago, garantía o ambos de las obligaciones que contraigan en los términos y hasta el límite previsto en la legislación federal aplicable y las disposiciones de este Código.
 
@@ -5021,17 +5021,17 @@ La planeación, programación, presupuestación y aprobación de las obras que s
 
 Las aportaciones que con cargo al Fondo de Aportaciones para la Infraestructura Social correspondan al Estado y a los municipios, podrán afectarse como fuente de pago, garantía o ambas, de sus obligaciones, siempre y cuando dichas obligaciones:
 
-Se contraigan con personas físicas o morales, de nacionalidad mexicana.
+I. Se contraigan con personas físicas o morales, de nacionalidad mexicana.
 
-Se contraigan con la Federación.
+II. Se contraigan con la Federación.
 
-Se contraigan con Instituciones de Crédito que operen en territorio nacional.
+III. Se contraigan con Instituciones de Crédito que operen en territorio nacional.
 
-Cuenten con la autorización del Congreso del Estado.
+IV. Cuenten con la autorización del Congreso del Estado.
 
-Se inscriban en el Registro Público Único a cargo de la Secretaría de Hacienda y Crédito Público, de conformidad con el Capítulo VI del Título Tercero de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
+V. Se inscriban en el Registro Público Único a cargo de la Secretaría de Hacienda y Crédito Público, de conformidad con el Capítulo VI del Título Tercero de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
 
-Se inscriban a petición del Estado o los Municipios, según corresponda, en el registro de empréstitos y obligaciones del Estado.
+VI. Se inscriban a petición del Estado o los Municipios, según corresponda, en el registro de empréstitos y obligaciones del Estado.
 
 Los mecanismos de fuente de pago, garantía o ambos, a los que se afecten los ingresos y/o derechos del Fondo de Aportaciones para la Infraestructura Social, podrán ser fideicomisos, mandatos o cualquier otro medio legal que expresamente autorice el Congreso del Estado.
 
@@ -5157,15 +5157,15 @@ Por su parte, cuando el Órgano de Fiscalización Superior del Estado detecte qu
 
 Los municipios enviarán a la Secretaría de Hacienda y Crédito Público, por conducto de la Secretaría, a través del Sistema de Reporte de Recursos Federales Transferidos informes trimestrales sobre el ejercicio y destino de los recursos federales, subsidios y convenios; así como los resultados de las evaluaciones de los Fondos de Aportaciones Federales del Ramo 33, a más tardar los 20 días naturales posteriores a la terminación de cada trimestre del ejercicio fiscal. Los Municipios deberán:
 
-Realizar la captura dentro de los primeros 15 días naturales posteriores a la terminación del trimestre que se trate.
+I. Realizar la captura dentro de los primeros 15 días naturales posteriores a la terminación del trimestre que se trate.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2018*
 
-Atender las observaciones que la Secretaría emita a través del Sistema de Reporte de Recursos Federales Transferidos a efecto de asegurar la calidad de la información, dentro de los 5 días naturales posteriores al plazo señalado en el párrafo anterior.
+II. Atender las observaciones que la Secretaría emita a través del Sistema de Reporte de Recursos Federales Transferidos a efecto de asegurar la calidad de la información, dentro de los 5 días naturales posteriores al plazo señalado en el párrafo anterior.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2018*
 
-Responsabilizarse de la información que registren en el Sistema de Reporte de Recursos Federales Transferidos.
+III. Responsabilizarse de la información que registren en el Sistema de Reporte de Recursos Federales Transferidos.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
@@ -5201,89 +5201,89 @@ Las Dependencias, Entidades y Órganos Ejecutores que integran los Poderes Ejecu
 
 Para los efectos de lo establecido en este Libro, se entenderá por:
 
-Asociaciones Público-Privadas: A las previstas en la Ley de Asociaciones Público Privadas para el Estado de Chiapas o cualquier esquema similar de carácter local, independientemente de la denominación que se utilice.
+I. Asociaciones Público-Privadas: A las previstas en la Ley de Asociaciones Público Privadas para el Estado de Chiapas o cualquier esquema similar de carácter local, independientemente de la denominación que se utilice.
 
-Balance presupuestario: A la diferencia entre los ingresos totales incluidos en la Ley de Ingresos, y los gastos totales considerados en el Presupuesto de Egresos, con excepción de la amortización de la deuda.
+II. Balance presupuestario: A la diferencia entre los ingresos totales incluidos en la Ley de Ingresos, y los gastos totales considerados en el Presupuesto de Egresos, con excepción de la amortización de la deuda.
 
-Balance presupuestario de recursos disponibles: A la diferencia entre los ingresos de libre disposición, incluidos en la Ley de Ingresos, más el financiamiento neto y los gastos no etiquetados considerados en el Presupuesto de Egresos, con excepción de amortización de la deuda.
+III. Balance presupuestario de recursos disponibles: A la diferencia entre los ingresos de libre disposición, incluidos en la Ley de Ingresos, más el financiamiento neto y los gastos no etiquetados considerados en el Presupuesto de Egresos, con excepción de amortización de la deuda.
 
-Clasificadores Presupuestarios: A las Clasificaciones: Administrativa, Funcional del Gasto, Programática, Tipo de Gasto, Objeto del Gasto, Fuentes de Financiamientos, entre otros, que establezcan el marco legal aplicable, mediante los cuales se registra y controla el presupuesto y la contabilidad; que facilitan el análisis social, económico y administrativo.
+IV. Clasificadores Presupuestarios: A las Clasificaciones: Administrativa, Funcional del Gasto, Programática, Tipo de Gasto, Objeto del Gasto, Fuentes de Financiamientos, entre otros, que establezcan el marco legal aplicable, mediante los cuales se registra y controla el presupuesto y la contabilidad; que facilitan el análisis social, económico y administrativo.
 
-CONAC: Al Consejo Nacional de Armonización Contable.
+V. CONAC: Al Consejo Nacional de Armonización Contable.
 
-Cuenta ejecutora: A la cuenta bancaria donde el organismo público recibirá el recurso federal etiquetado para su ejecución.
+VI. Cuenta ejecutora: A la cuenta bancaria donde el organismo público recibirá el recurso federal etiquetado para su ejecución.
 
-Cuenta receptora: A la cuenta bancaria donde la Tesorería Única recibirá los recursos federales etiquetados radicados por la Tesorería de la Federación.
+VII. Cuenta receptora: A la cuenta bancaria donde la Tesorería Única recibirá los recursos federales etiquetados radicados por la Tesorería de la Federación.
 
-Dependencias: A las Secretarías que señala el artículo 28 de la Ley Orgánica de la Administración Pública del Estado de Chiapas.
+VIII. Dependencias: A las Secretarías que señala el artículo 28 de la Ley Orgánica de la Administración Pública del Estado de Chiapas.
 
-Deuda Contingente: A cualquier Financiamiento sin fuente o garantía de pago definida, que sea asumida de manera solidaria o subsidiaria por el Estado con los Municipios, organismos descentralizados y empresas de participación estatal mayoritaria y fideicomisos, locales o municipales y por los propios Municipios con sus respectivos organismos descentralizados y empresas de participación municipal mayoritaria.
+IX. Deuda Contingente: A cualquier Financiamiento sin fuente o garantía de pago definida, que sea asumida de manera solidaria o subsidiaria por el Estado con los Municipios, organismos descentralizados y empresas de participación estatal mayoritaria y fideicomisos, locales o municipales y por los propios Municipios con sus respectivos organismos descentralizados y empresas de participación municipal mayoritaria.
 
-Deuda Pública: A cualquier Financiamiento contratado por las Dependencias, Entidades y Órganos Ejecutores.
+X. Deuda Pública: A cualquier Financiamiento contratado por las Dependencias, Entidades y Órganos Ejecutores.
 
-Disciplina Financiera: A la observancia de los principios y las disposiciones en materia de responsabilidad hacendaria y financiera, la aplicación de reglas y criterios en el manejo de recursos y contratación de Obligaciones por los Organismos Públicos, que aseguren una gestión responsable y sostenible de sus finanzas públicas, generando condiciones favorables para el crecimiento económico y el empleo y la estabilidad del sistema financiero.
+XI. Disciplina Financiera: A la observancia de los principios y las disposiciones en materia de responsabilidad hacendaria y financiera, la aplicación de reglas y criterios en el manejo de recursos y contratación de Obligaciones por los Organismos Públicos, que aseguren una gestión responsable y sostenible de sus finanzas públicas, generando condiciones favorables para el crecimiento económico y el empleo y la estabilidad del sistema financiero.
 
-Disponibilidades: A los recursos provenientes de los ingresos que durante los ejercicios fiscales anteriores no fueron pagados ni devengados para algún rubro del gasto presupuestado, excluyendo a las Transferencias federales etiquetadas.
+XII. Disponibilidades: A los recursos provenientes de los ingresos que durante los ejercicios fiscales anteriores no fueron pagados ni devengados para algún rubro del gasto presupuestado, excluyendo a las Transferencias federales etiquetadas.
 
-Entidades: A los Organismos Descentralizados, Organismos Auxiliares, Empresas de Participación Estatal y los Fideicomisos Públicos que de conformidad con la Ley Orgánica de la Administración Pública del Estado de Chiapas sean considerados Entidades Paraestatales.
+XIII. Entidades: A los Organismos Descentralizados, Organismos Auxiliares, Empresas de Participación Estatal y los Fideicomisos Públicos que de conformidad con la Ley Orgánica de la Administración Pública del Estado de Chiapas sean considerados Entidades Paraestatales.
 
-Fideicomisos: A los Fideicomisos Públicos Estatales que constituya el Poder Ejecutivo del Estado.
+XIV. Fideicomisos: A los Fideicomisos Públicos Estatales que constituya el Poder Ejecutivo del Estado.
 
-Financiamiento: A toda operación constitutiva de un pasivo, directo o contingente, de corto, mediano o largo plazo, a cargo de los Organismos Públicos, derivada de un crédito, empréstito o préstamo, incluyendo arrendamientos y factorajes financieros o cadenas productivas, independientemente de la forma mediante la que se instrumente.
+XV. Financiamiento: A toda operación constitutiva de un pasivo, directo o contingente, de corto, mediano o largo plazo, a cargo de los Organismos Públicos, derivada de un crédito, empréstito o préstamo, incluyendo arrendamientos y factorajes financieros o cadenas productivas, independientemente de la forma mediante la que se instrumente.
 
-Financiamiento Neto: A la suma de las disposiciones realizadas de un Financiamiento, y las Disponibilidades, menos las amortizaciones efectuadas de la Deuda Pública.
+XVI. Financiamiento Neto: A la suma de las disposiciones realizadas de un Financiamiento, y las Disponibilidades, menos las amortizaciones efectuadas de la Deuda Pública.
 
-Gasto corriente: A las erogaciones que no tienen como contrapartida la creación de un activo, incluyendo, de manera enunciativa, el gasto en servicios personales, materiales y suministros, y los servicios generales, así como las transferencias, asignaciones subsidios, donativos y apoyos.
+XVII. Gasto corriente: A las erogaciones que no tienen como contrapartida la creación de un activo, incluyendo, de manera enunciativa, el gasto en servicios personales, materiales y suministros, y los servicios generales, así como las transferencias, asignaciones subsidios, donativos y apoyos.
 
-Gasto etiquetado: A las erogaciones que realizan las Dependencias, Entidades y Órganos Ejecutores con cargo a las Transferencias federales etiquetadas. En el caso de los Municipios, adicionalmente se incluyen las erogaciones que realizan con recursos del Estado con un destino específico.
+XVIII. Gasto etiquetado: A las erogaciones que realizan las Dependencias, Entidades y Órganos Ejecutores con cargo a las Transferencias federales etiquetadas. En el caso de los Municipios, adicionalmente se incluyen las erogaciones que realizan con recursos del Estado con un destino específico.
 
-Gasto no etiquetado: A las erogaciones que realizan las Dependencias, Entidades y Órganos Ejecutores con cargo a sus Ingresos de libre disposición y Financiamientos. En el caso de los Municipios, se excluye el gasto que realicen con recursos del Estado con un destino específico.
+XIX. Gasto no etiquetado: A las erogaciones que realizan las Dependencias, Entidades y Órganos Ejecutores con cargo a sus Ingresos de libre disposición y Financiamientos. En el caso de los Municipios, se excluye el gasto que realicen con recursos del Estado con un destino específico.
 
-Gasto total: A la totalidad de las erogaciones aprobadas en el Presupuesto de Egresos, con cargo a los ingresos previstos en la Ley de Ingresos, las cuales no incluyen las operaciones que darían lugar a la duplicidad en el registro del gasto.
+XX. Gasto total: A la totalidad de las erogaciones aprobadas en el Presupuesto de Egresos, con cargo a los ingresos previstos en la Ley de Ingresos, las cuales no incluyen las operaciones que darían lugar a la duplicidad en el registro del gasto.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 15 DE DICIEMBRE DE 2023*
 
-Información financiera: la información presupuestaria y contable expresada en unidades monetarias, sobre las transacciones que realiza un ente público y los eventos económicos identificables y cuantificables que lo afectan, la cual puede representarse por reportes, informes, estados y notas que expresan su situación financiera, los resultados de su operación y los cambios en su patrimonio.
+XXI. Información financiera: la información presupuestaria y contable expresada en unidades monetarias, sobre las transacciones que realiza un ente público y los eventos económicos identificables y cuantificables que lo afectan, la cual puede representarse por reportes, informes, estados y notas que expresan su situación financiera, los resultados de su operación y los cambios en su patrimonio.
 
-Ingresos de libre disposición: A los Ingresos locales y las participaciones federales, así como los recursos que, en su caso, reciban del Fondo de Estabilización de los Ingresos de las Entidades Federativas, en los términos del artículo 19 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria y cualquier otro recurso que no esté destinado a un fin específico.
+XXII. Ingresos de libre disposición: A los Ingresos locales y las participaciones federales, así como los recursos que, en su caso, reciban del Fondo de Estabilización de los Ingresos de las Entidades Federativas, en los términos del artículo 19 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria y cualquier otro recurso que no esté destinado a un fin específico.
 
-Ingresos estatales: Lo integran los recursos fiscales y los ingresos propios.
+XXIII. Ingresos estatales: Lo integran los recursos fiscales y los ingresos propios.
 
-Ingresos excedentes: A los recursos que durante el ejercicio fiscal se obtienen en exceso de los aprobados en la Ley de Ingresos.
+XXIV. Ingresos excedentes: A los recursos que durante el ejercicio fiscal se obtienen en exceso de los aprobados en la Ley de Ingresos.
 
-Ingresos locales: A aquellos percibidos por el Estado y los Municipios por impuestos, contribuciones de mejoras, derechos, productos y aprovechamientos, incluidos los recibidos por venta de bienes y prestación de servicios y los demás previstos en términos de las disposiciones aplicables.
+XXV. Ingresos locales: A aquellos percibidos por el Estado y los Municipios por impuestos, contribuciones de mejoras, derechos, productos y aprovechamientos, incluidos los recibidos por venta de bienes y prestación de servicios y los demás previstos en términos de las disposiciones aplicables.
 
-Ingresos Propios: A los Ingresos por Venta de Bienes, Prestación de Servicios y Otros Ingresos, que son obtenidos por las Instituciones Públicas de Seguridad Social, las Empresas Productivas del Estado, las Entidades de la Administración Pública Paraestatal, los Poderes Legislativo y Judicial, y los Órganos Autónomos, por sus actividades de producción, comercialización o prestación de servicios; así como otros ingresos por sus actividades diversas no inherentes a su operación, que generen recursos.
+XXVI. Ingresos Propios: A los Ingresos por Venta de Bienes, Prestación de Servicios y Otros Ingresos, que son obtenidos por las Instituciones Públicas de Seguridad Social, las Empresas Productivas del Estado, las Entidades de la Administración Pública Paraestatal, los Poderes Legislativo y Judicial, y los Órganos Autónomos, por sus actividades de producción, comercialización o prestación de servicios; así como otros ingresos por sus actividades diversas no inherentes a su operación, que generen recursos.
 
-Ingresos totales: A la totalidad de los Ingresos de libre disposición, las Transferencias federales etiquetadas y el Financiamiento Neto.
+XXVII. Ingresos totales: A la totalidad de los Ingresos de libre disposición, las Transferencias federales etiquetadas y el Financiamiento Neto.
 
-Inversión pública productiva: A toda erogación por la cual se genere, directa o indirectamente, un beneficio social, y adicionalmente, cuya finalidad específica sea: (I) la construcción, mejoramiento, rehabilitación y/o reposición de bienes de dominio público (II) la adquisición de bienes asociados al equipamiento de dichos bienes de dominio público, comprendidos de manera limitativa en los conceptos de mobiliario y equipo de administración, mobiliario y equipo educacional, equipo médico e instrumental médico y de laboratorio, equipo de defensa y seguridad, y maquinaria, de acuerdo al Clasificador por Objeto del Gasto emitido por el Consejo Nacional de Armonización Contable, o (III) la adquisición de bienes para la prestación de un servicio público específico, comprendidos de manera limitativa en los conceptos de vehículos de transporte público, terrenos y edificios no residenciales, de acuerdo al Clasificador por Objeto del Gasto emitido por el Consejo Nacional de Armonización Contable.
+XXVIII. Inversión pública productiva: A toda erogación por la cual se genere, directa o indirectamente, un beneficio social, y adicionalmente, cuya finalidad específica sea: (I) la construcción, mejoramiento, rehabilitación y/o reposición de bienes de dominio público (II) la adquisición de bienes asociados al equipamiento de dichos bienes de dominio público, comprendidos de manera limitativa en los conceptos de mobiliario y equipo de administración, mobiliario y equipo educacional, equipo médico e instrumental médico y de laboratorio, equipo de defensa y seguridad, y maquinaria, de acuerdo al Clasificador por Objeto del Gasto emitido por el Consejo Nacional de Armonización Contable, o (III) la adquisición de bienes para la prestación de un servicio público específico, comprendidos de manera limitativa en los conceptos de vehículos de transporte público, terrenos y edificios no residenciales, de acuerdo al Clasificador por Objeto del Gasto emitido por el Consejo Nacional de Armonización Contable.
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 15 DE DICIEMBRE DE 2023*
 
-Ley de Ingresos: A la Ley de Ingresos del Estado de Chiapas.
+XXVIII Bis. Ley de Ingresos: A la Ley de Ingresos del Estado de Chiapas.
 
-Obligaciones: A los compromisos de pago a cargo de los Organismos Públicos derivados de Financiamientos y de las Asociaciones Público-Privadas.
+XXIX. Obligaciones: A los compromisos de pago a cargo de los Organismos Públicos derivados de Financiamientos y de las Asociaciones Público-Privadas.
 
-Obligaciones a corto plazo: A cualquier Obligación contratada con Instituciones financieras a un plazo menor o igual a un año.
+XXX. Obligaciones a corto plazo: A cualquier Obligación contratada con Instituciones financieras a un plazo menor o igual a un año.
 
-Organismos Públicos: A las Dependencias, Entidades y Órganos Ejecutores que integran los Poderes Ejecutivo, Legislativo y Judicial; así como los Órganos Autónomos, de conformidad con lo que establezca el marco legal aplicable.
+XXXI. Organismos Públicos: A las Dependencias, Entidades y Órganos Ejecutores que integran los Poderes Ejecutivo, Legislativo y Judicial; así como los Órganos Autónomos, de conformidad con lo que establezca el marco legal aplicable.
 
-Organismos Públicos del Ejecutivo: A las Dependencias, Entidades y Órganos Ejecutores del Poder Ejecutivo, de conformidad con lo que establezca el marco legal aplicable.
+XXXII. Organismos Públicos del Ejecutivo: A las Dependencias, Entidades y Órganos Ejecutores del Poder Ejecutivo, de conformidad con lo que establezca el marco legal aplicable.
 
-Órganos Autónomos: A los organismos con autonomía en el ejercicio de sus funciones y en su administración, creados por disposición expresa en la Constitución Política del Estado Libre y Soberano de Chiapas, a los que se les asignen recursos en el Presupuesto de Egresos.
+XXXIII. Órganos Autónomos: A los organismos con autonomía en el ejercicio de sus funciones y en su administración, creados por disposición expresa en la Constitución Política del Estado Libre y Soberano de Chiapas, a los que se les asignen recursos en el Presupuesto de Egresos.
 
-Órganos Ejecutores: A las Unidades Administrativas o su equivalente, Órganos Desconcentrados, Unidades Responsables de Apoyo o cualquier otro organismo que integren a los Poderes Ejecutivo, Legislativo y Judicial; así como los Órganos Autónomos, de conformidad con lo que establezca el marco legal aplicable.
+XXXIV. Órganos Ejecutores: A las Unidades Administrativas o su equivalente, Órganos Desconcentrados, Unidades Responsables de Apoyo o cualquier otro organismo que integren a los Poderes Ejecutivo, Legislativo y Judicial; así como los Órganos Autónomos, de conformidad con lo que establezca el marco legal aplicable.
 
-Percepciones extraordinarias: A los estímulos, reconocimientos, recompensas, incentivos, y pagos equivalentes a los mismos, que se otorgan de manera excepcional a los servidores públicos, condicionados al cumplimiento de compromisos de resultados sujetos a evaluación; así como el pago de horas de trabajo extraordinarias y demás asignaciones de carácter excepcional autorizadas en los términos de las disposiciones aplicables. Las percepciones extraordinarias no constituyen un ingreso fijo, regular ni permanente, ya que su otorgamiento se encuentra sujeto a requisitos y condiciones variables. Dichos conceptos de pago en ningún caso podrán formar parte integrante de la base de cálculo para efectos de indemnización o liquidación o de prestaciones de seguridad social.
+XXXV. Percepciones extraordinarias: A los estímulos, reconocimientos, recompensas, incentivos, y pagos equivalentes a los mismos, que se otorgan de manera excepcional a los servidores públicos, condicionados al cumplimiento de compromisos de resultados sujetos a evaluación; así como el pago de horas de trabajo extraordinarias y demás asignaciones de carácter excepcional autorizadas en los términos de las disposiciones aplicables. Las percepciones extraordinarias no constituyen un ingreso fijo, regular ni permanente, ya que su otorgamiento se encuentra sujeto a requisitos y condiciones variables. Dichos conceptos de pago en ningún caso podrán formar parte integrante de la base de cálculo para efectos de indemnización o liquidación o de prestaciones de seguridad social.
 
-Percepciones ordinarias: A los pagos por sueldos y salarios, conforme a los tabuladores autorizados y las respectivas prestaciones, que se cubren a los servidores públicos de manera regular, como contraprestación por el desempeño de sus labores cotidianas en los Organismos Públicos, así como los montos correspondientes a los incrementos a las remuneraciones que, en su caso, se hayan aprobado para el ejercicio fiscal.
+XXXVI. Percepciones ordinarias: A los pagos por sueldos y salarios, conforme a los tabuladores autorizados y las respectivas prestaciones, que se cubren a los servidores públicos de manera regular, como contraprestación por el desempeño de sus labores cotidianas en los Organismos Públicos, así como los montos correspondientes a los incrementos a las remuneraciones que, en su caso, se hayan aprobado para el ejercicio fiscal.
 
-Presupuesto de Egresos: Al Presupuesto de Egresos del Estado de Chiapas para el Ejercicio Fiscal correspondiente, de conformidad con lo que establezca el marco legal aplicable.
+XXXVII. Presupuesto de Egresos: Al Presupuesto de Egresos del Estado de Chiapas para el Ejercicio Fiscal correspondiente, de conformidad con lo que establezca el marco legal aplicable.
 
-SIAFF: Al Sistema Integral de Administración Financiera Federal.
+XXXVIII. SIAFF: Al Sistema Integral de Administración Financiera Federal.
 
-Transferencias federales etiquetadas: A los recursos que reciben de la Federación el Estado y los Municipios, que están destinados a un fin específico, entre los cuales se encuentran las aportaciones federales a que se refiere el Capítulo V de la Ley de Coordinación Fiscal, la cuota social y la aportación solidaria federal previstas en el Título Tercero Bis de la Ley General de Salud, los subsidios, convenios de reasignación y demás recursos con destino específico que se otorguen en términos de la Ley Federal de Presupuesto y Responsabilidad Hacendaria y el Presupuesto de Egresos de la Federación.
+XXXIX. Transferencias federales etiquetadas: A los recursos que reciben de la Federación el Estado y los Municipios, que están destinados a un fin específico, entre los cuales se encuentran las aportaciones federales a que se refiere el Capítulo V de la Ley de Coordinación Fiscal, la cuota social y la aportación solidaria federal previstas en el Título Tercero Bis de la Ley General de Salud, los subsidios, convenios de reasignación y demás recursos con destino específico que se otorguen en términos de la Ley Federal de Presupuesto y Responsabilidad Hacendaria y el Presupuesto de Egresos de la Federación.
 
 ###### Artículo 336.
 
@@ -5291,15 +5291,15 @@ Transferencias federales etiquetadas: A los recursos que reciben de la Federaci�
 
 El gasto público comprende las erogaciones por concepto de gasto programable y no programable, y se asignan a los órganos ejecutores para el cumplimiento de sus funciones y atribuciones que integran:
 
-El Poder Ejecutivo.
+I. El Poder Ejecutivo.
 
-El Poder Legislativo.
+II. El Poder Legislativo.
 
-El Poder Judicial.
+III. El Poder Judicial.
 
-Los Órganos Autónomos.
+IV. Los Órganos Autónomos.
 
-Los Municipios.
+V. Los Municipios.
 
 Además el gasto público permite dar cumplimiento a los objetivos y estrategias del Plan Estatal de Desarrollo y programas sectoriales.
 
@@ -5337,41 +5337,41 @@ La información del ejercicio y destino del gasto federalizado así como, respec
 
 Con base a lo establecido en la Ley de Coordinación Fiscal, Ley Federal de Presupuesto y Responsabilidad Hacendaria, y Ley General de Contabilidad Gubernamental, relacionado con los recursos federalizados, debe observarse lo siguiente:
 
-Los Organismos Públicos dentro de los veinticinco días naturales posteriores a la terminación de cada trimestre del ejercicio fiscal, a través del Sistema de Reporte de Recursos Federales Transferidos, deben informar el ejercicio de los recursos federales que les sean transferidos, debiendo cumplir con lo siguiente:
+I. Los Organismos Públicos dentro de los veinticinco días naturales posteriores a la terminación de cada trimestre del ejercicio fiscal, a través del Sistema de Reporte de Recursos Federales Transferidos, deben informar el ejercicio de los recursos federales que les sean transferidos, debiendo cumplir con lo siguiente:
 
-Capturar, validar y enviar su información a más tardar a los quince días naturales posteriores a la terminación de cada trimestre; para tal efecto solicitarán la clave de acceso del Sistema.
+a) Capturar, validar y enviar su información a más tardar a los quince días naturales posteriores a la terminación de cada trimestre; para tal efecto solicitarán la clave de acceso del Sistema.
 
-La información que se registre en el Sistema, debe contener los rubros que señala el artículo 72 de la Ley General de Contabilidad Gubernamental.
+b) La información que se registre en el Sistema, debe contener los rubros que señala el artículo 72 de la Ley General de Contabilidad Gubernamental.
 
 *REFORMADO, P.O. 14 DE DICIEMBRE DE 2022*
 
-Atender las observaciones de la Secretaría, dentro de los cinco días naturales posteriores al plazo señalado en el inciso a) de esta fracción, para efectos de asegurar la calidad de la información.
+c) Atender las observaciones de la Secretaría, dentro de los cinco días naturales posteriores al plazo señalado en el inciso a) de esta fracción, para efectos de asegurar la calidad de la información.
 
-Atender las observaciones de las dependencias y entidades federales, debiendo ser subsanadas a más tardar dentro de los cinco días naturales posteriores a los veinte días naturales después de terminado el trimestre que corresponda.
+d) Atender las observaciones de las dependencias y entidades federales, debiendo ser subsanadas a más tardar dentro de los cinco días naturales posteriores a los veinte días naturales después de terminado el trimestre que corresponda.
 
-Enviar informes definitivos sobre el ejercicio, destino y resultados y, en su caso, reintegros de los recursos federales que les fueron transferidos durante el ejercicio fiscal, en los plazos que determine la Secretaría de Hacienda y Crédito Público.
+e) Enviar informes definitivos sobre el ejercicio, destino y resultados y, en su caso, reintegros de los recursos federales que les fueron transferidos durante el ejercicio fiscal, en los plazos que determine la Secretaría de Hacienda y Crédito Público.
 
-Resolver lo que corresponda en casos de observación o recomendación de las autoridades de fiscalización y control.
+f) Resolver lo que corresponda en casos de observación o recomendación de las autoridades de fiscalización y control.
 
-Responsabilizarse de la información que registren en el Sistema de Reporte de Recursos Federales Transferidos.
+g) Responsabilizarse de la información que registren en el Sistema de Reporte de Recursos Federales Transferidos.
 
-Informar de forma pormenorizada sobre el avance físico de las obras y acciones respectivas, y en su caso, la diferencia entre el monto de los recursos transferidos y aquellos erogados, así como los resultados de las evaluaciones que se hayan realizado.
+h) Informar de forma pormenorizada sobre el avance físico de las obras y acciones respectivas, y en su caso, la diferencia entre el monto de los recursos transferidos y aquellos erogados, así como los resultados de las evaluaciones que se hayan realizado.
 
-Generar y publicar en su respectiva página de Internet la información financiera conforme a las normas, estructura, formatos y contenido de la información que para tal efecto establezca el CONAC.
+i) Generar y publicar en su respectiva página de Internet la información financiera conforme a las normas, estructura, formatos y contenido de la información que para tal efecto establezca el CONAC.
 
-Presentar a la Secretaría, durante el primer cuatrimestre de cada año, el informe del avance de la implantación y operación del Presupuesto basado en Resultados y del Sistema de Evaluación del Desempeño, para cumplir con las normas, metodologías, lineamientos y con los formatos que establezca el CONAC, para armonizar la elaboración y presentación de la información financiera.
+j) Presentar a la Secretaría, durante el primer cuatrimestre de cada año, el informe del avance de la implantación y operación del Presupuesto basado en Resultados y del Sistema de Evaluación del Desempeño, para cumplir con las normas, metodologías, lineamientos y con los formatos que establezca el CONAC, para armonizar la elaboración y presentación de la información financiera.
 
-Publicar en sus respectivas páginas de Internet a más tardar el último día hábil de abril de cada año su programa anual de evaluaciones, así como las metodologías e indicadores de desempeño; asimismo publicar en Internet a más tardar a los 30 días posteriores a la conclusión de las evaluaciones, los resultados de las mismas e informar sobre las personas que realizaron dichas evaluaciones.
+k) Publicar en sus respectivas páginas de Internet a más tardar el último día hábil de abril de cada año su programa anual de evaluaciones, así como las metodologías e indicadores de desempeño; asimismo publicar en Internet a más tardar a los 30 días posteriores a la conclusión de las evaluaciones, los resultados de las mismas e informar sobre las personas que realizaron dichas evaluaciones.
 
-Administrar y registrar los recursos federales conforme a la normatividad correspondiente.
+l) Administrar y registrar los recursos federales conforme a la normatividad correspondiente.
 
-La Secretaría es responsable de:
+II. La Secretaría es responsable de:
 
-Remitir a la Secretaría de Hacienda y Crédito Público a través del Sistema de Reporte de Recursos Federales Transferidos, la información capturada por los Organismos Públicos de los avances, ejercicio y destino de los recursos federales y revisar de forma selectiva la información correspondiente, a más tardar a los cinco días naturales posteriores a la fecha señalada en el inciso a) de la fracción I de este artículo.
+a) Remitir a la Secretaría de Hacienda y Crédito Público a través del Sistema de Reporte de Recursos Federales Transferidos, la información capturada por los Organismos Públicos de los avances, ejercicio y destino de los recursos federales y revisar de forma selectiva la información correspondiente, a más tardar a los cinco días naturales posteriores a la fecha señalada en el inciso a) de la fracción I de este artículo.
 
-Publicar los informes trimestrales y ponerlos a disposición del público en general a través de su página electrónica de Internet o de otros medios locales de difusión, a más tardar a los cinco días hábiles posteriores que el Ejecutivo Federal lo entregue al Congreso de la Unión.
+b) Publicar los informes trimestrales y ponerlos a disposición del público en general a través de su página electrónica de Internet o de otros medios locales de difusión, a más tardar a los cinco días hábiles posteriores que el Ejecutivo Federal lo entregue al Congreso de la Unión.
 
-Cerrado el plazo de captura y revisión del Sistema de Reporte de Recursos Federales Transferidos, la Secretaría de Hacienda y Crédito Público retoma de este sistema, la información para ser integrada, y una vez revisada por las dependencias y entidades federales coordinadoras de los fondos, es entregada al Congreso de la Unión.
+III. Cerrado el plazo de captura y revisión del Sistema de Reporte de Recursos Federales Transferidos, la Secretaría de Hacienda y Crédito Público retoma de este sistema, la información para ser integrada, y una vez revisada por las dependencias y entidades federales coordinadoras de los fondos, es entregada al Congreso de la Unión.
 
 ###### Artículo 340.
 
@@ -5491,77 +5491,77 @@ El Proyecto de Presupuesto de Egresos del Estado, se deberá elaborar conforme a
 
 *REFORMADA, P.O. 20 DE JUNIO DE 2018*
 
-Objetivos anuales, estrategias y metas.
+I. Objetivos anuales, estrategias y metas.
 
 *REFORMADA, P.O. 20 DE JUNIO DE 2018*
 
-Proyecciones de finanzas públicas, considerando las premisas empleadas en los Criterios Generales de Política Económica.
+II. Proyecciones de finanzas públicas, considerando las premisas empleadas en los Criterios Generales de Política Económica.
 
 Las proyecciones se realizarán con base en los formatos que emita el CONAC y abarcarán un periodo de cinco años, en adición al ejercicio fiscal en cuestión, las que se revisarán y, en su caso, adecuarán anualmente en los ejercicios subsecuentes.
 
 *REFORMADA, P.O. 20 DE JUNIO DE 2018*
 
-Descripción de los riesgos relevantes para las finanzas públicas, incluyendo los montos de Deuda Contingente, acompañados de propuestas de acción para enfrentarlos.
+III. Descripción de los riesgos relevantes para las finanzas públicas, incluyendo los montos de Deuda Contingente, acompañados de propuestas de acción para enfrentarlos.
 
 *REFORMADA, P.O. 20 DE JUNIO DE 2018*
 
-Los resultados de las finanzas públicas que abarquen un periodo de los cinco últimos años y el ejercicio fiscal en cuestión, de acuerdo con los formatos que emita el CONAC para este fin.
+IV. Los resultados de las finanzas públicas que abarquen un periodo de los cinco últimos años y el ejercicio fiscal en cuestión, de acuerdo con los formatos que emita el CONAC para este fin.
 
 *REFORMADA, P.O. 20 DE JUNIO DE 2018*
 
-Un estudio actuarial de las pensiones de sus trabajadores, el cual como mínimo deberá actualizarse cada tres años. El estudio deberá incluir la población afiliada, la edad promedio, las características de las prestaciones otorgadas por la ley aplicable, el monto de reservas de pensiones, así como el periodo de suficiencia y el balance actuarial en valor presente.
+V. Un estudio actuarial de las pensiones de sus trabajadores, el cual como mínimo deberá actualizarse cada tres años. El estudio deberá incluir la población afiliada, la edad promedio, las características de las prestaciones otorgadas por la ley aplicable, el monto de reservas de pensiones, así como el periodo de suficiencia y el balance actuarial en valor presente.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-Descripción clara de las funciones, subfunciones, programas sectoriales y en su caso especiales que sean la base en la que se señalen objetivos, indicadores, metas y resultados de los Organismos Públicos, así como su costo estimado.
+VI. Descripción clara de las funciones, subfunciones, programas sectoriales y en su caso especiales que sean la base en la que se señalen objetivos, indicadores, metas y resultados de los Organismos Públicos, así como su costo estimado.
 
 *REFORMADA, P.O. 20 DE JUNIO DE 2018*
 
-Explicación y comentarios de los principales programas y proyectos; aquellos que abarquen dos o más ejercicios fiscales se deberán considerar con carácter plurianual.
+VII. Explicación y comentarios de los principales programas y proyectos; aquellos que abarquen dos o más ejercicios fiscales se deberán considerar con carácter plurianual.
 
 *REFORMADA, P.O. 20 DE JUNIO DE 2018*
 
-Estimación de ingresos y uso de los recursos del ejercicio fiscal para el que se propone, con la indicación del empleo que se hará de ellos.
+VIII. Estimación de ingresos y uso de los recursos del ejercicio fiscal para el que se propone, con la indicación del empleo que se hará de ellos.
 
 *REFORMADA, P.O. 20 DE JUNIO DE 2018*
 
-Ingresos y gastos del ejercicio fiscal anterior.
+IX. Ingresos y gastos del ejercicio fiscal anterior.
 
 *REFORMADA, P.O. 20 DE JUNIO DE 2018*
 
-Estimación de los ingresos y gastos del ejercicio fiscal en curso.
+X. Estimación de los ingresos y gastos del ejercicio fiscal en curso.
 
 *REFORMADA, P.O. 20 DE JUNIO DE 2018*
 
-Situación financiera del Estado.
+XI. Situación financiera del Estado.
 
 *REFORMADA, P.O. 20 DE JUNIO DE 2018*
 
-Situación de la deuda pública y estimado de la que se tendrá al final del ejercicio fiscal en curso e inmediato siguiente.
+XII. Situación de la deuda pública y estimado de la que se tendrá al final del ejercicio fiscal en curso e inmediato siguiente.
 
 *REFORMADA, P.O. 20 DE JUNIO DE 2018*
 
-Solicitud de endeudamiento neto para el ejercicio fiscal siguiente y el programa financiero respectivo, en estricto apego a las disposiciones jurídicas y normativas aplicables.
+XIII. Solicitud de endeudamiento neto para el ejercicio fiscal siguiente y el programa financiero respectivo, en estricto apego a las disposiciones jurídicas y normativas aplicables.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-Las prioridades de gasto, los programas y proyectos, así como la distribución del presupuesto, detallando el gasto en servicios personales, incluyendo el analítico de plazas y desglosando todas las remuneraciones; las contrataciones de servicios por honorarios, y en su caso, previsiones para personal eventual, pensiones, gastos de operación, incluyendo gastos en comunicación social, y gasto de inversión; así como gastos correspondientes a compromisos plurianuales, proyectos de asociaciones público privadas, financiamiento a partidos políticos, salud para el bienestar, subsidios y ayudas sociales, programas de atención a niños, niñas y adolescentes, acciones para mitigar el cambio climático, entre otros.
+XIV. Las prioridades de gasto, los programas y proyectos, así como la distribución del presupuesto, detallando el gasto en servicios personales, incluyendo el analítico de plazas y desglosando todas las remuneraciones; las contrataciones de servicios por honorarios, y en su caso, previsiones para personal eventual, pensiones, gastos de operación, incluyendo gastos en comunicación social, y gasto de inversión; así como gastos correspondientes a compromisos plurianuales, proyectos de asociaciones público privadas, financiamiento a partidos políticos, salud para el bienestar, subsidios y ayudas sociales, programas de atención a niños, niñas y adolescentes, acciones para mitigar el cambio climático, entre otros.
 
 *REFORMADA, P.O. 20 DE JUNIO DE 2018*
 
-El listado de programas, así como sus indicadores estratégicos y de gestión aprobados.
+XV. El listado de programas, así como sus indicadores estratégicos y de gestión aprobados.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2018*
 
-La aplicación de los recursos conforme a las Clasificaciones: Administrativa, Funcional (a nivel de Finalidad, Función y Subfunción), por Tipo de Gasto, Programática, Económica, Fuente de Financiamiento, Objeto del Gasto (a nivel de capítulo y concepto de gasto y, en su caso, por partida genérica y especifica de gasto), por unidad responsable y geográfica; así como las interrelaciones que faciliten el análisis para valorar la eficiencia y eficacia en el uso y destino de los recursos y sus resultados.
+XVI. La aplicación de los recursos conforme a las Clasificaciones: Administrativa, Funcional (a nivel de Finalidad, Función y Subfunción), por Tipo de Gasto, Programática, Económica, Fuente de Financiamiento, Objeto del Gasto (a nivel de capítulo y concepto de gasto y, en su caso, por partida genérica y especifica de gasto), por unidad responsable y geográfica; así como las interrelaciones que faciliten el análisis para valorar la eficiencia y eficacia en el uso y destino de los recursos y sus resultados.
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-Asignar los recursos para el impulso de acciones que promuevan el derecho de las mujeres a una vida libre de violencia y de la igualdad entre mujeres y hombres.
+XVII. Asignar los recursos para el impulso de acciones que promuevan el derecho de las mujeres a una vida libre de violencia y de la igualdad entre mujeres y hombres.
 
 *ADICIONADA, P.O. 15 DE DICIEMBRE DE 2023*
 
-Implementar dentro de sus respectivas atribuciones, políticas sociales y económicas, para fomentar los programas de desarrollo social del Estado.
+XVIII. Implementar dentro de sus respectivas atribuciones, políticas sociales y económicas, para fomentar los programas de desarrollo social del Estado.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
@@ -5587,7 +5587,7 @@ El Ejecutivo del Estado por conducto de la Secretaría, deberá generar balances
 
 Debido a razones excepcionales, las iniciativas de Ley de Ingresos y del Presupuesto de Egresos del Estado, podrán prever un Balance presupuestario de recursos disponibles negativo. En estos casos, el Ejecutivo del Estado, deberá dar cuenta al Congreso del Estado de los siguientes aspectos:
 
-Las razones excepcionales que justifiquen el balance presupuestario de recursos disponibles negativo, conforme a lo siguiente:
+a) Las razones excepcionales que justifiquen el balance presupuestario de recursos disponibles negativo, conforme a lo siguiente:
 
 a.1 Se presente una caída del Producto Interno Bruto nacional, que origine una caída en las participaciones federales aprobadas en el Presupuesto de Egresos de la Federación, y éste no logre compensarse con los recursos del Fondo de Estabilización de las Entidades Federativas.
 
@@ -5595,9 +5595,9 @@ a.2 Sea necesario cubrir el costo de la reconstrucción provocada por los desast
 
 a.3 Se tenga la necesidad de prever un costo mayor al 2 por ciento del gasto no etiquetado en el Presupuesto de Egresos en el ejercicio fiscal inmediato anterior, derivado de la implementación de ordenamientos jurídicos o medidas de política fiscal que, en ejercicios fiscales posteriores contribuyan a mejorar ampliamente el Balance Presupuestario de recursos disponibles negativo, ya sea porque generen mayores ingresos o menores gastos permanentes; es decir, que el valor presente neto de dicha medida, supere ampliamente el costo de la misma en el ejercicio fiscal que se implemente.
 
-Las fuentes de recursos necesarias y el monto específico para cubrir el balance presupuestario de recursos disponibles negativo.
+b) Las fuentes de recursos necesarias y el monto específico para cubrir el balance presupuestario de recursos disponibles negativo.
 
-El número de ejercicios fiscales y las acciones requeridas para que dicho balance presupuestario de recursos negativo sea eliminado y se restablezca el balance de recursos disponibles sostenible.
+c) El número de ejercicios fiscales y las acciones requeridas para que dicho balance presupuestario de recursos negativo sea eliminado y se restablezca el balance de recursos disponibles sostenible.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2021*
 
@@ -5633,11 +5633,11 @@ En general, toda la información que se considere útil, para explicar el Proyec
 
 En materia de servicios personales, se observará lo siguiente:
 
-La asignación global de recursos para servicios personales que se apruebe en el Presupuesto de Egresos, tendrá como límite, el producto que resulte de aplicar al monto aprobado en el Presupuesto de Egresos del ejercicio inmediato anterior, una tasa de crecimiento equivalente al valor que resulte menor entre:
+I. La asignación global de recursos para servicios personales que se apruebe en el Presupuesto de Egresos, tendrá como límite, el producto que resulte de aplicar al monto aprobado en el Presupuesto de Egresos del ejercicio inmediato anterior, una tasa de crecimiento equivalente al valor que resulte menor entre:
 
-El 3 por ciento de crecimiento real.
+a) El 3 por ciento de crecimiento real.
 
-El crecimiento real del Producto Interno Bruto señalado en los Criterios Generales de Política Económica para el ejercicio que se está presupuestando. En caso de que el Producto Interno Bruto presente una variación real negativa para el ejercicio que se está presupuestando, se deberá considerar un crecimiento real igual a cero.
+b) El crecimiento real del Producto Interno Bruto señalado en los Criterios Generales de Política Económica para el ejercicio que se está presupuestando. En caso de que el Producto Interno Bruto presente una variación real negativa para el ejercicio que se está presupuestando, se deberá considerar un crecimiento real igual a cero.
 
 Se exceptúa del cumplimiento a lo establecido en la presente fracción, el monto erogado por sentencias laborales definitivas emitidas por la autoridad competente.
 
@@ -5647,11 +5647,11 @@ Los gastos en servicios personales que sean estrictamente indispensables para la
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 31 DE DICIEMBRE DE 2018*
 
-En el Proyecto de Presupuesto de Egresos se deberán presentar en una sección específica, las erogaciones correspondientes al gasto en servicios personales, el cual comprende:
+II. En el Proyecto de Presupuesto de Egresos se deberán presentar en una sección específica, las erogaciones correspondientes al gasto en servicios personales, el cual comprende:
 
-Las remuneraciones de los servidores públicos, desglosando las percepciones ordinarias y extraordinarias, e incluyendo las erogaciones por concepto de obligaciones de carácter fiscal y de seguridad social inherentes a dichas remuneraciones.
+a) Las remuneraciones de los servidores públicos, desglosando las percepciones ordinarias y extraordinarias, e incluyendo las erogaciones por concepto de obligaciones de carácter fiscal y de seguridad social inherentes a dichas remuneraciones.
 
-Las previsiones salariales y económicas para cubrir los incrementos salariales, la creación de plazas y otras medidas económicas de índole laboral. Dichas previsiones serán incluidas en un capítulo específico del Presupuesto de Egresos.
+b) Las previsiones salariales y económicas para cubrir los incrementos salariales, la creación de plazas y otras medidas económicas de índole laboral. Dichas previsiones serán incluidas en un capítulo específico del Presupuesto de Egresos.
 
 ###### Artículo 349 B.
 
@@ -5659,15 +5659,15 @@ Las previsiones salariales y económicas para cubrir los incrementos salariales,
 
 En caso de que durante el ejercicio fiscal disminuyan los ingresos previstos en la Ley de Ingresos, el Ejecutivo del Estado, por conducto de la Secretaría, a efecto de cumplir con el principio de sostenibilidad del balance presupuestario y del balance presupuestario de recursos disponibles, deberá aplicar ajustes al Presupuesto de Egresos en los rubros de gasto en el siguiente orden:
 
-Gastos de comunicación social.
+I. Gastos de comunicación social.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2017*
 
-Gasto corriente que no constituya un subsidio entregado directamente a la población, en términos de lo dispuesto por el artículo 389-A fracción VI de este Código.
+II. Gasto corriente que no constituya un subsidio entregado directamente a la población, en términos de lo dispuesto por el artículo 389-A fracción VI de este Código.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2017*
 
-Gastos en servicios personales, prioritariamente las erogaciones por concepto de percepciones extraordinarias.
+III. Gastos en servicios personales, prioritariamente las erogaciones por concepto de percepciones extraordinarias.
 
 En caso de que los ajustes anteriores no sean suficientes para compensar la disminución de ingresos, podrán realizarse ajustes en otros conceptos de gasto, siempre y cuando se procure no afectar los programas sociales.
 
@@ -5775,15 +5775,15 @@ No se realizará pago alguno, ni reconocerán convenio u acuerdo que impliquen a
 
 Los Organismos Públicos podrán celebrar contratos que rebasen el ejercicio fiscal para servicios básicos, mantenimiento, conservación e instalación indispensables para la operatividad normal y en obras públicas, adquisiciones y arrendamientos durante un ejercicio fiscal presente, siempre que:
 
-Se trate de Proyectos Estratégicos y de impacto social.
+I. Se trate de Proyectos Estratégicos y de impacto social.
 
-Representen mejores términos, condiciones favorables o ventajas económicas.
+II. Representen mejores términos, condiciones favorables o ventajas económicas.
 
-Se justifique plenamente el plazo de la contratación y que no afecte negativamente la competencia económica en el sector de que se trate.
+III. Se justifique plenamente el plazo de la contratación y que no afecte negativamente la competencia económica en el sector de que se trate.
 
-Desglosen el gasto a precios del ejercicio fiscal presente, proyectando los subsecuentes.
+IV. Desglosen el gasto a precios del ejercicio fiscal presente, proyectando los subsecuentes.
 
-Validación del Organismo Público normativo y en su caso del Órgano de Gobierno.
+V. Validación del Organismo Público normativo y en su caso del Órgano de Gobierno.
 
 *REFORMADO, P.O. 20 DE JUNIO DE 2018*
 
@@ -5809,21 +5809,21 @@ Dentro de las Unidades Responsables de Apoyo, podrán crearse subunidades o subc
 
 El Gobernador del Estado, por conducto de la Secretaría, debe incrementar el Presupuesto de Egresos, en razón de los recursos que se obtengan como excedentes:
 
-De los previstos en la Ley de Ingresos del Estado de Chiapas para el ejercicio fiscal que corresponda.
+I. De los previstos en la Ley de Ingresos del Estado de Chiapas para el ejercicio fiscal que corresponda.
 
-De los ahorros, economías y remanentes del ejercicio fiscal inmediato anterior.
+II. De los ahorros, economías y remanentes del ejercicio fiscal inmediato anterior.
 
-Los remanentes de las aportaciones a los fideicomisos para la Instrumentación Financiera.
+III. Los remanentes de las aportaciones a los fideicomisos para la Instrumentación Financiera.
 
 Los ingresos excedentes derivados de ingresos de libre disposición, deberán ser destinados a los siguientes conceptos:
 
-Para la amortización anticipada de la Deuda Pública, el pago de adeudos de ejercicios fiscales anteriores, pasivos circulantes y otras obligaciones, en cuyos contratos se haya pactado el pago anticipado sin incurrir en penalidades y representen una disminución del saldo registrado en la cuenta pública del cierre del ejercicio inmediato anterior, así como el pago de sentencias definitivas emitidas por la autoridad competente, la aportación a fondos para desastres naturales y de pensiones, conforme a lo siguiente:
+a) Para la amortización anticipada de la Deuda Pública, el pago de adeudos de ejercicios fiscales anteriores, pasivos circulantes y otras obligaciones, en cuyos contratos se haya pactado el pago anticipado sin incurrir en penalidades y representen una disminución del saldo registrado en la cuenta pública del cierre del ejercicio inmediato anterior, así como el pago de sentencias definitivas emitidas por la autoridad competente, la aportación a fondos para desastres naturales y de pensiones, conforme a lo siguiente:
 
 a.1 Cuando el Estado se clasifique en un nivel de endeudamiento elevado, de acuerdo al Sistema de Alertas, cuando menos el 50 por ciento.
 
 a.2 Cuando el Estado se clasifique en un nivel de endeudamiento en observación, de acuerdo al Sistema de Alertas, cuando menos el 30 por ciento.
 
-En su caso, el remanente para:
+b) En su caso, el remanente para:
 
 b.1 Inversión pública productiva, a través de un fondo que se constituya para tal efecto, con el fin de que los recursos correspondientes se ejerzan a más tardar en el ejercicio inmediato siguiente.
 
@@ -5911,37 +5911,37 @@ Una vez concluido dicho proceso, oficialmente se le comunicará a los Organismos
 
 Las ministraciones de recursos a los Organismos Públicos, comprendidos en el Presupuesto de Egresos, se sujetarán a los calendarios de gasto autorizados de acuerdo con los programas, proyectos y metas correspondientes, en el número de radicaciones que ésta considere, misma que está facultada para suspender las ministraciones de recursos, cuando:
 
-No envíen la información que les sea requerida, entre otras, en relación con el ejercicio de su presupuesto, avance trimestral, informe final de cumplimiento, indicadores y metas señaladas en los programas y proyectos que tengan a su cargo.
+I. No envíen la información que les sea requerida, entre otras, en relación con el ejercicio de su presupuesto, avance trimestral, informe final de cumplimiento, indicadores y metas señaladas en los programas y proyectos que tengan a su cargo.
 
-Del análisis del ejercicio de su presupuesto y en el desarrollo de sus programas, resulte que no cumplan con los objetivos, indicadores y metas de los programas y proyectos autorizados o bien se detecten desviaciones en su ejecución o aplicación de los recursos correspondientes.
+II. Del análisis del ejercicio de su presupuesto y en el desarrollo de sus programas, resulte que no cumplan con los objetivos, indicadores y metas de los programas y proyectos autorizados o bien se detecten desviaciones en su ejecución o aplicación de los recursos correspondientes.
 
 *REFORMADA, P.O. 20 DE JUNIO DE 2018*
 
-En el ejercicio de recursos a través de transferencias, subsidios y ayudas no remitan la información financiera, presupuestaria, contable, funcional y de cualquier otra índole en los términos y fechas establecidos en la normatividad correspondiente.
+III. En el ejercicio de recursos a través de transferencias, subsidios y ayudas no remitan la información financiera, presupuestaria, contable, funcional y de cualquier otra índole en los términos y fechas establecidos en la normatividad correspondiente.
 
-En el manejo de sus disponibilidades financieras, no cumplan con las disposiciones generales que la Secretaría emita.
+IV. En el manejo de sus disponibilidades financieras, no cumplan con las disposiciones generales que la Secretaría emita.
 
 *REFORMADA, P.O. 15 DE DICIEMBRE DE 2023*
 
-Cuando en el sistema informático proporcionado por la Secretaría se determine que los Organismos Públicos tienen subejercicio, sin causa justificada.
+V. Cuando en el sistema informático proporcionado por la Secretaría se determine que los Organismos Públicos tienen subejercicio, sin causa justificada.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2018*
 
-No envíen el Anteproyecto de Presupuesto de Egresos del ejercicio fiscal siguiente en los términos y fechas establecidos.
+VI. No envíen el Anteproyecto de Presupuesto de Egresos del ejercicio fiscal siguiente en los términos y fechas establecidos.
 
-No cumplan con las obligaciones adquiridas en los convenios y bases de desempeño a que se refiere el artículo 366 de este Código.
+VII. No cumplan con las obligaciones adquiridas en los convenios y bases de desempeño a que se refiere el artículo 366 de este Código.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 31 DE DICIEMBRE DE 2019*
 
-No remitan para validación la nómina para el pago de servicios personales en los plazos que determine la Secretaría.
+VIII. No remitan para validación la nómina para el pago de servicios personales en los plazos que determine la Secretaría.
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 31 DE DICIEMBRE DE 2019*
 
-En general, no ejerzan sus presupuestos de conformidad con las disposiciones aplicables.
+IX. En general, no ejerzan sus presupuestos de conformidad con las disposiciones aplicables.
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-No soliciten sus recibos oficiales de saldos disponibles en las ministraciones del ejercicio inmediato anterior.
+X. No soliciten sus recibos oficiales de saldos disponibles en las ministraciones del ejercicio inmediato anterior.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2017*
 
@@ -5997,21 +5997,21 @@ Los Organismos Públicos que obtengan ahorros en el capítulo 1000 Servicios Per
 
 El Ejecutivo del Estado por conducto de la Secretaría, está facultado para Incrementar el Presupuesto de Egresos y autorizar erogaciones adicionales para aplicarlas a programas y proyectos prioritarios del Estado, así como amortizar deuda pública, conforme a lo siguiente:
 
-Los excedentes que resulten de los ingresos a que se refiera la Ley de Ingresos del Estado de Chiapas para cada ejercicio fiscal.
+I. Los excedentes que resulten de los ingresos a que se refiera la Ley de Ingresos del Estado de Chiapas para cada ejercicio fiscal.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2017*
 
-Los ahorros, economías y remanentes que tengan los Organismos Públicos, del ejercicio inmediato anterior.
+II. Los ahorros, economías y remanentes que tengan los Organismos Públicos, del ejercicio inmediato anterior.
 
-Los ingresos que se obtengan como consecuencia de la desincorporación de entidades, del retiro de aquéllas que no sean prioritarias;
+III. Los ingresos que se obtengan como consecuencia de la desincorporación de entidades, del retiro de aquéllas que no sean prioritarias;
 
-Los ingresos que se reciban del Gobierno Federal, y aquellos otorgados por personas físicas o morales, organismos nacionales e internacionales.
+IV. Los ingresos que se reciban del Gobierno Federal, y aquellos otorgados por personas físicas o morales, organismos nacionales e internacionales.
 
-Los ingresos extraordinarios que obtenga el Gobierno del Estado por concepto de empréstitos y financiamientos diversos.
+V. Los ingresos extraordinarios que obtenga el Gobierno del Estado por concepto de empréstitos y financiamientos diversos.
 
-Los recursos adicionales que reciba el Estado, por ingresos derivados de la coordinación fiscal, como son: participaciones, incentivos por administración de ingresos federales, subsidios y aportaciones, entre otros.
+VI. Los recursos adicionales que reciba el Estado, por ingresos derivados de la coordinación fiscal, como son: participaciones, incentivos por administración de ingresos federales, subsidios y aportaciones, entre otros.
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2017)
+VII. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2017)
 
 *REFORMADO, P.O. 14 DE DICIEMBRE DE 2022*
 
@@ -6113,13 +6113,13 @@ Los titulares de los Organismos Públicos son responsables de reducir selectiva 
 
 Para que los Organismos Públicos del Ejecutivo puedan realizar, la contratación de personas físicas y morales para asesorías, estudios e investigaciones, correspondiente al capítulo de gasto servicios generales, deben sujetarse a lo siguiente:
 
-Estar previsto en el Presupuesto autorizado por la Secretaría.
+I. Estar previsto en el Presupuesto autorizado por la Secretaría.
 
-Que los servicios profesionales sean indispensables para el cumplimiento de los programas y proyectos autorizados.
+II. Que los servicios profesionales sean indispensables para el cumplimiento de los programas y proyectos autorizados.
 
-Que se especifiquen los servicios profesionales, cuidando de no duplicar funciones.
+III. Que se especifiquen los servicios profesionales, cuidando de no duplicar funciones.
 
-Que las contrataciones se realicen, de acuerdo con las disposiciones aplicables.
+IV. Que las contrataciones se realicen, de acuerdo con las disposiciones aplicables.
 
 ###### Artículo 377.
 
@@ -6131,29 +6131,29 @@ Los recursos asignados a los Organismos Públicos, se destinan para la atención
 
 Los Organismos Públicos, podrán efectuar las erogaciones por concepto de servicios personales cuando:
 
-Se encuentren autorizadas en sus respectivos presupuestos.
+I. Se encuentren autorizadas en sus respectivos presupuestos.
 
-Cumplan con las disposiciones generales que emita la Secretaría.
+II. Cumplan con las disposiciones generales que emita la Secretaría.
 
-En el caso de las entidades, además de lo señalado en las fracciones anteriores, cuenten con la autorización de su órgano de gobierno.
+III. En el caso de las entidades, además de lo señalado en las fracciones anteriores, cuenten con la autorización de su órgano de gobierno.
 
 ###### Artículo 379.
 
 Los Organismos Públicos, en el ejercicio de su presupuesto por concepto de servicios personales, deberán sujetarse a las siguientes disposiciones:
 
-Cuando descentralicen sus funciones, traspasarán en forma preferente las plazas y recursos asignados en su presupuesto autorizado, entre sus unidades responsables de programas y proyectos, sin que ello implique la creación de nuevas plazas.
+I. Cuando descentralicen sus funciones, traspasarán en forma preferente las plazas y recursos asignados en su presupuesto autorizado, entre sus unidades responsables de programas y proyectos, sin que ello implique la creación de nuevas plazas.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-A los tabuladores de sueldos que emita la Secretaría y las asignaciones autorizadas por ésta, así como los mecanismos de validación y aprobación de categorías y tabuladores de sueldos. Los órganos ejecutores previa autorización de su Titular y de conformidad con las disposiciones jurídicas aplicables se sujetarán a esta disposición.
+II. A los tabuladores de sueldos que emita la Secretaría y las asignaciones autorizadas por ésta, así como los mecanismos de validación y aprobación de categorías y tabuladores de sueldos. Los órganos ejecutores previa autorización de su Titular y de conformidad con las disposiciones jurídicas aplicables se sujetarán a esta disposición.
 
-Las remuneraciones adicionales por jornadas u horas extraordinarias, los estímulos por productividad, eficiencia y calidad, así como otras prestaciones, se regulan con base en los lineamientos que emitan las dependencias normativas.
+III. Las remuneraciones adicionales por jornadas u horas extraordinarias, los estímulos por productividad, eficiencia y calidad, así como otras prestaciones, se regulan con base en los lineamientos que emitan las dependencias normativas.
 
 Tratándose de remuneraciones adicionales por jornadas, horas extraordinarias y otras prestaciones del personal que labora por contratos colectivos de trabajo, los pagos se efectuarán de acuerdo con las estipulaciones contractuales respectivas.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 31 DE DICIEMBRE DE 2017*
 
-Se abstendrán de cubrir gastos por concepto de honorarios, sólo procederá en casos específicos, debidamente justificados y siempre que no puedan satisfacer las necesidades de estos servicios con el personal y los recursos técnicos con que cuenten, los recursos deberán solicitarse a la Secretaría de manera indelegable, por el titular de los Organismos Públicos del Ejecutivo, previa opinión técnica que emita la Coordinación General de Recursos Humanos de la Secretaría.
+IV. Se abstendrán de cubrir gastos por concepto de honorarios, sólo procederá en casos específicos, debidamente justificados y siempre que no puedan satisfacer las necesidades de estos servicios con el personal y los recursos técnicos con que cuenten, los recursos deberán solicitarse a la Secretaría de manera indelegable, por el titular de los Organismos Públicos del Ejecutivo, previa opinión técnica que emita la Coordinación General de Recursos Humanos de la Secretaría.
 
 Lo anterior, en el entendido de que su autorización se sujetará a las disposiciones presupuestarias y únicamente dentro de los montos autorizados para servicios personales, sin que para estos efectos puedan hacerse traspasos de otros capítulos de gasto; ni ampliación presupuestaria.
 
@@ -6161,33 +6161,33 @@ Ningún servidor público podrá ser contratado para la prestación de servicios
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-Abstenerse de llevar a cabo cualquier traspaso de recursos del capítulo de servicios personales a otros capítulos de gasto y viceversa, salvo que se cuente con la autorización de la Secretaría.
+V. Abstenerse de llevar a cabo cualquier traspaso de recursos del capítulo de servicios personales a otros capítulos de gasto y viceversa, salvo que se cuente con la autorización de la Secretaría.
 
-El pago de las asignaciones de sueldos y gastos periódicos se ejercerá por quincenas vencidas.
+VI. El pago de las asignaciones de sueldos y gastos periódicos se ejercerá por quincenas vencidas.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-Las altas de personal o cualquier movimiento nominal que origine un pago, deben realizarse con fecha 1 ó 16 de cada mes; con respecto a las bajas, éstas se darán en la fecha en que se lleve a cabo la separación del empleo por cualquier causa.
+VII. Las altas de personal o cualquier movimiento nominal que origine un pago, deben realizarse con fecha 1 ó 16 de cada mes; con respecto a las bajas, éstas se darán en la fecha en que se lleve a cabo la separación del empleo por cualquier causa.
 
-Para que proceda el pago de las pensiones, durante los meses de febrero y agosto de cada año, la Secretaría realizará la revisión de supervivencia de los pensionados.
+VIII. Para que proceda el pago de las pensiones, durante los meses de febrero y agosto de cada año, la Secretaría realizará la revisión de supervivencia de los pensionados.
 
 Lo anterior no exime la obligación de las autoridades responsables o quienes tengan a su cargo dicho pago, de comprobar mensualmente la vigencia de las mismas y cancelarlas en su caso.
 
-Es incompatible la percepción de una pensión por jubilación, vejez o invalidez, con el desempeño de cualquier cargo, empleo o comisión remunerados por los Organismos Públicos, siempre que tales cargos y empleos impliquen la incorporación al mismo régimen de seguridad social que otorgó la pensión, incluyendo las otorgadas por el Gobierno del Estado; en su caso, el trabajador debe solicitar la suspensión provisional del pago de la pensión durante el tiempo que dure el desempeño del cargo como personal activo.
+IX. Es incompatible la percepción de una pensión por jubilación, vejez o invalidez, con el desempeño de cualquier cargo, empleo o comisión remunerados por los Organismos Públicos, siempre que tales cargos y empleos impliquen la incorporación al mismo régimen de seguridad social que otorgó la pensión, incluyendo las otorgadas por el Gobierno del Estado; en su caso, el trabajador debe solicitar la suspensión provisional del pago de la pensión durante el tiempo que dure el desempeño del cargo como personal activo.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-Abstenerse de contratar trabajadores eventuales e interinos, salvo que tales contrataciones se encuentren previstas en el presupuesto autorizado de los Organismos Públicos. Para el caso de la contratación de trabajadores eventuales de gasto de inversión, los Organismos Públicos deberán presentar la cédula de validación de acciones emitida por la Subsecretaría de Planeación, para ser autorizados por la Coordinación General de Recursos Humanos de la Secretaría.
+X. Abstenerse de contratar trabajadores eventuales e interinos, salvo que tales contrataciones se encuentren previstas en el presupuesto autorizado de los Organismos Públicos. Para el caso de la contratación de trabajadores eventuales de gasto de inversión, los Organismos Públicos deberán presentar la cédula de validación de acciones emitida por la Subsecretaría de Planeación, para ser autorizados por la Coordinación General de Recursos Humanos de la Secretaría.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-Las que emita la Secretaría en el desempeño de comisiones oficiales de los servidores públicos.
+XI. Las que emita la Secretaría en el desempeño de comisiones oficiales de los servidores públicos.
 
-Abstenerse de traspasar a otras partidas específicas de gasto, los recursos autorizados a programas de capacitación.
+XII. Abstenerse de traspasar a otras partidas específicas de gasto, los recursos autorizados a programas de capacitación.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-Informar a la Secretaría a través de la Coordinación General de Recursos Humanos, de las erogaciones que realicen por concepto de pago de servicios personales, para su validación y aprobación, así como el entero que realicen por concepto del Impuesto Sobre la Renta, Impuesto Sobre Nóminas, y cuotas y aportaciones de Seguridad Social.
+XIII. Informar a la Secretaría a través de la Coordinación General de Recursos Humanos, de las erogaciones que realicen por concepto de pago de servicios personales, para su validación y aprobación, así como el entero que realicen por concepto del Impuesto Sobre la Renta, Impuesto Sobre Nóminas, y cuotas y aportaciones de Seguridad Social.
 
 ###### Artículo 380.
 
@@ -6305,13 +6305,13 @@ Los Organismos Públicos deben presentar ante la Secretaría, sus cierres presup
 
 Una vez aprobado el Presupuesto de Egresos, para el ejercicio del gasto, los Organismos Públicos deberán observar las disposiciones siguientes:
 
-Sólo podrán comprometer recursos con cargo al presupuesto autorizado, contando previamente con la suficiencia presupuestaria, identificando la fuente de ingresos.
+I. Sólo podrán comprometer recursos con cargo al presupuesto autorizado, contando previamente con la suficiencia presupuestaria, identificando la fuente de ingresos.
 
-Podrán realizar erogaciones adicionales a las aprobadas en el Presupuesto de Egresos con cargo a los ingresos excedentes que obtengan y con la autorización previa de la Secretaría.
+II. Podrán realizar erogaciones adicionales a las aprobadas en el Presupuesto de Egresos con cargo a los ingresos excedentes que obtengan y con la autorización previa de la Secretaría.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 31 DE DICIEMBRE DE 2018*
 
-Con anterioridad al ejercicio o contratación de cualquier programa o proyecto de inversión cuyo monto rebase el equivalente a 10 millones de Unidades de Inversión, deberá realizarse un análisis costo y beneficio, en donde se muestre que dichos programas y proyectos son susceptibles de generar, en cada caso, un beneficio social neto bajo supuestos razonables. Dicho análisis no se requerirá en el caso del gasto de inversión que se destine a la atención prioritaria de desastres naturales declarados en los términos de la Ley General de Protección Civil.
+III. Con anterioridad al ejercicio o contratación de cualquier programa o proyecto de inversión cuyo monto rebase el equivalente a 10 millones de Unidades de Inversión, deberá realizarse un análisis costo y beneficio, en donde se muestre que dichos programas y proyectos son susceptibles de generar, en cada caso, un beneficio social neto bajo supuestos razonables. Dicho análisis no se requerirá en el caso del gasto de inversión que se destine a la atención prioritaria de desastres naturales declarados en los términos de la Ley General de Protección Civil.
 
 *REFORMADO, P.O. 20 DE JUNIO DE 2018*
 
@@ -6325,17 +6325,17 @@ Tratándose de proyectos de inversión pública productiva que se pretendan cont
 
 Dichas evaluaciones deberán ser públicas a través de la página oficial de internet de la Secretaría.
 
-Sólo procederá hacer pagos con base en el Presupuesto de Egresos autorizado, y por los conceptos efectivamente devengados, siempre que se hubieren registrado y contabilizado debida y oportunamente las operaciones consideradas en éste
+IV. Sólo procederá hacer pagos con base en el Presupuesto de Egresos autorizado, y por los conceptos efectivamente devengados, siempre que se hubieren registrado y contabilizado debida y oportunamente las operaciones consideradas en éste
 
-Deberán tomar medidas para racionalizar el Gasto corriente.
+V. Deberán tomar medidas para racionalizar el Gasto corriente.
 
 Los ahorros y economías generados como resultado de la aplicación de dichas medidas, así como los ahorros presupuestarios y las economías que resulten por concepto de un costo financiero de la Deuda Pública menor al presupuestado, deberán destinarse en primer lugar a corregir desviaciones del Balance presupuestario de recursos disponibles negativo, y en segundo lugar a los programas prioritarios.
 
-En materia de subsidios se deberá identificar la población objetivo, el propósito o destino principal y la temporalidad de su otorgamiento. Los mecanismos de distribución, operación y administración de los subsidios, deberán garantizar que los recursos se entreguen a la población objetivo y reduzcan los gastos administrativos del programa correspondiente.
+VI. En materia de subsidios se deberá identificar la población objetivo, el propósito o destino principal y la temporalidad de su otorgamiento. Los mecanismos de distribución, operación y administración de los subsidios, deberán garantizar que los recursos se entreguen a la población objetivo y reduzcan los gastos administrativos del programa correspondiente.
 
 La información señalada en el párrafo anterior deberá hacerse pública a través de las páginas de internet de los Organismos Públicos.
 
-Una vez concluida la vigencia del Presupuesto de Egresos, sólo procederá realizar pagos con base en dicho presupuesto, por los conceptos efectivamente devengados en el año que corresponda y que se hubieren registrado en el informe de cuentas por pagar y que integran el pasivo circulante al cierre del ejercicio. En el caso de las Transferencias federales etiquetadas, se estará a lo dispuesto en el artículo 389 de este Código.
+VII. Una vez concluida la vigencia del Presupuesto de Egresos, sólo procederá realizar pagos con base en dicho presupuesto, por los conceptos efectivamente devengados en el año que corresponda y que se hubieren registrado en el informe de cuentas por pagar y que integran el pasivo circulante al cierre del ejercicio. En el caso de las Transferencias federales etiquetadas, se estará a lo dispuesto en el artículo 389 de este Código.
 
 ###### Artículo 389 B.
 
@@ -6349,35 +6349,35 @@ Los Organismos Públicos que cuenten con disponibilidades de recursos federales 
 
 Los Organismos Públicos en el ejercicio de los recursos destinados a proyectos de inversión observarán las siguientes medidas:
 
-Aprovechar al máximo la mano de obra, insumos locales y la capacidad instalada en el Estado; por lo que, en igualdad de condiciones en cuanto a precio, calidad, financiamiento, oportunidad y demás circunstancias pertinentes; se deberá dar prioridad a los contratistas y proveedores locales.
+I. Aprovechar al máximo la mano de obra, insumos locales y la capacidad instalada en el Estado; por lo que, en igualdad de condiciones en cuanto a precio, calidad, financiamiento, oportunidad y demás circunstancias pertinentes; se deberá dar prioridad a los contratistas y proveedores locales.
 
-Se considera preferentemente la adquisición de productos y la utilización de tecnología estatal y nacional.
+II. Se considera preferentemente la adquisición de productos y la utilización de tecnología estatal y nacional.
 
-Obras y proyectos que den cumplimiento a las prioridades y objetivos del Plan Estatal de Desarrollo, y de los programas que de este se deriven, a los objetivos de Desarrollo Sostenible y a las vinculadas a la prestación de servicios orientados a satisfacer las necesidades de la población de bajos ingresos y a incrementar la oferta de bienes y servicios socialmente necesarios; así como mantenimiento de obras concluidas y a la terminación de proyectos y obras en proceso y complementarias.
+III. Obras y proyectos que den cumplimiento a las prioridades y objetivos del Plan Estatal de Desarrollo, y de los programas que de este se deriven, a los objetivos de Desarrollo Sostenible y a las vinculadas a la prestación de servicios orientados a satisfacer las necesidades de la población de bajos ingresos y a incrementar la oferta de bienes y servicios socialmente necesarios; así como mantenimiento de obras concluidas y a la terminación de proyectos y obras en proceso y complementarias.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2018*
 
-Para recursos extraordinarios, apegarse a los mecanismos y reglas del Fondo que se trate.
+IV. Para recursos extraordinarios, apegarse a los mecanismos y reglas del Fondo que se trate.
 
-A través de la estructura del Comité de Planeación para el Desarrollo, fomentar la mezcla de recursos con los Gobiernos Federal y Municipal, y la coinversión con los sectores social y privado para la ejecución de obras y acciones que promuevan el desarrollo integral del Estado;
+V. A través de la estructura del Comité de Planeación para el Desarrollo, fomentar la mezcla de recursos con los Gobiernos Federal y Municipal, y la coinversión con los sectores social y privado para la ejecución de obras y acciones que promuevan el desarrollo integral del Estado;
 
-Las inversiones financieras con cargo al presupuesto, serán aquellas estrictamente necesarias, y se realizaran previa autorización de la Secretaría y se orientarán a:
+VI. Las inversiones financieras con cargo al presupuesto, serán aquellas estrictamente necesarias, y se realizaran previa autorización de la Secretaría y se orientarán a:
 
-Fomentar y desarrollar selectivamente las actividades y ramas de producción consideradas como fundamentales para el desarrollo del Estado.
+a) Fomentar y desarrollar selectivamente las actividades y ramas de producción consideradas como fundamentales para el desarrollo del Estado.
 
-Al financiamiento y capitalización de empresas públicas que promuevan la producción y comercialización de productos y servicios básicos, así como de bienes de capital.
+b) Al financiamiento y capitalización de empresas públicas que promuevan la producción y comercialización de productos y servicios básicos, así como de bienes de capital.
 
-Estar vinculadas a proyectos de saneamiento financiero, productividad eficiencia y responder a las orientaciones de los programas sectoriales de mediano plazo.
+c) Estar vinculadas a proyectos de saneamiento financiero, productividad eficiencia y responder a las orientaciones de los programas sectoriales de mediano plazo.
 
-Se deberá considerar en todos los proyectos el cuidado especial al impacto ecológico y a la biodiversidad, evitando el desarraigo de personas.
+VII. Se deberá considerar en todos los proyectos el cuidado especial al impacto ecológico y a la biodiversidad, evitando el desarraigo de personas.
 
-Las plantillas de personal de proyectos de nueva creación, deben contar con dictamen emitido por la Secretaría, cuya autorización de recursos estará sujeta a la disponibilidad presupuestaria.
+VIII. Las plantillas de personal de proyectos de nueva creación, deben contar con dictamen emitido por la Secretaría, cuya autorización de recursos estará sujeta a la disponibilidad presupuestaria.
 
-Informar trimestralmente a la Secretaría, sobre el desarrollo de los proyectos de inversión incluyendo sus avances físico y financiero.
+IX. Informar trimestralmente a la Secretaría, sobre el desarrollo de los proyectos de inversión incluyendo sus avances físico y financiero.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2020*
 
-Es responsabilidad del Organismo Público ejecutor convocar, adjudicar y formalizar compromisos que les permitan iniciar o continuar aquellos programas y proyectos de inversión que por su importancia y características así lo requieran, observando lo dispuesto en el artículo 370 A de este Código.
+X. Es responsabilidad del Organismo Público ejecutor convocar, adjudicar y formalizar compromisos que les permitan iniciar o continuar aquellos programas y proyectos de inversión que por su importancia y características así lo requieran, observando lo dispuesto en el artículo 370 A de este Código.
 
 ###### Artículo 391.
 
@@ -6433,13 +6433,13 @@ Cuando los recursos autorizados no estén devengados ni comprometidos, a más ta
 
 El Gobernador del Estado, por conducto de la Secretaría, previo análisis correspondiente, autorizará erogaciones por concepto de transferencias, asignaciones, subsidios y ayudas con cargo al Presupuesto de Egresos, entendiéndose como:
 
-Transferencias: A las asignaciones de recursos que otorga el Gobierno del Estado en forma directa o a través de las Dependencias, destinadas a las Entidades y Municipios, o en su caso, a los órganos administrativos desconcentrados, para sufragar los gastos de operación y de capital.
+I. Transferencias: A las asignaciones de recursos que otorga el Gobierno del Estado en forma directa o a través de las Dependencias, destinadas a las Entidades y Municipios, o en su caso, a los órganos administrativos desconcentrados, para sufragar los gastos de operación y de capital.
 
-Asignaciones: A los recursos previstos en el Presupuesto de Egresos al Sector Público destinados a los Poderes Ejecutivo, Legislativo y Judicial; así como a los Órganos Autónomos, para financiar gastos inherentes a sus atribuciones.
+II. Asignaciones: A los recursos previstos en el Presupuesto de Egresos al Sector Público destinados a los Poderes Ejecutivo, Legislativo y Judicial; así como a los Órganos Autónomos, para financiar gastos inherentes a sus atribuciones.
 
-Subsidios: A las asignaciones que el Gobierno Estatal otorga para el desarrollo de actividades sociales o económicas prioritarias de interés general y que son de carácter temporal, a los diferentes sectores de la sociedad, en forma directa o a través de los Organismos Públicos del Ejecutivo.
+III. Subsidios: A las asignaciones que el Gobierno Estatal otorga para el desarrollo de actividades sociales o económicas prioritarias de interés general y que son de carácter temporal, a los diferentes sectores de la sociedad, en forma directa o a través de los Organismos Públicos del Ejecutivo.
 
-Ayudas: A las asignaciones que el Gobierno Estatal, otorga a diversos sectores de la población, personas, instituciones sin fines de lucro y al sector educativo público, para propósitos sociales, ya sea en forma directa o a través de los Organismos Públicos del Ejecutivo.
+IV. Ayudas: A las asignaciones que el Gobierno Estatal, otorga a diversos sectores de la población, personas, instituciones sin fines de lucro y al sector educativo público, para propósitos sociales, ya sea en forma directa o a través de los Organismos Públicos del Ejecutivo.
 
 Se podrán otorgar subsidios a actividades prioritarias, cuando sean generales, de carácter temporal y no afecten las finanzas del Estado.
 
@@ -6459,33 +6459,33 @@ La Secretaría está facultada para reducir, suspender o terminar las ministraci
 
 Los subsidios además de lo señalado en la fracción III del artículo anterior deberán sujetarse a los criterios de objetividad, equidad, transparencia, publicidad, selectividad y temporalidad, con base en lo siguiente:
 
-Identificar con precisión a la población a la que se destina, tanto por grupo específico como por región del Estado y Municipio.
+I. Identificar con precisión a la población a la que se destina, tanto por grupo específico como por región del Estado y Municipio.
 
-Asegurar que el mecanismo de distribución, operación y administración otorgue acceso equitativo a los grupos sociales; garantice que los recursos se canalicen exclusivamente a la población objetivo y asegure que el mismo facilite la obtención de información y la evaluación de los beneficios económicos y sociales de su asignación y aplicación, así como evitar que se destinen recursos a una administración costosa y excesiva.
+II. Asegurar que el mecanismo de distribución, operación y administración otorgue acceso equitativo a los grupos sociales; garantice que los recursos se canalicen exclusivamente a la población objetivo y asegure que el mismo facilite la obtención de información y la evaluación de los beneficios económicos y sociales de su asignación y aplicación, así como evitar que se destinen recursos a una administración costosa y excesiva.
 
-Asegurar la coordinación de acciones entre Organismos Públicos del Ejecutivo, para evitar duplicidad en el ejercicio de los recursos y reducir gastos administrativos.
+III. Asegurar la coordinación de acciones entre Organismos Públicos del Ejecutivo, para evitar duplicidad en el ejercicio de los recursos y reducir gastos administrativos.
 
-Procurar que sea el medio más eficaz y eficiente para alcanzar los objetivos y metas que se pretenden.
+IV. Procurar que sea el medio más eficaz y eficiente para alcanzar los objetivos y metas que se pretenden.
 
-Las que establezca la Secretaría y demás disposiciones aplicables.
+V. Las que establezca la Secretaría y demás disposiciones aplicables.
 
 ###### Artículo 398.
 
 Los subsidios que el Gobernador del Estado otorgue, a través de la Secretaría, serán destinados para:
 
-Promover y fomentar la producción y transformación de bienes, así como la prestación de servicios básicos estratégicos en los sectores económicos, a fin de apoyar su generación, sin alterar el precio del mercado.
+I. Promover y fomentar la producción y transformación de bienes, así como la prestación de servicios básicos estratégicos en los sectores económicos, a fin de apoyar su generación, sin alterar el precio del mercado.
 
-Apoyar la comercialización y distribución de los bienes y servicios básicos que realizan los sectores económicos, buscando que no impacten en el precio de los mismos.
+II. Apoyar la comercialización y distribución de los bienes y servicios básicos que realizan los sectores económicos, buscando que no impacten en el precio de los mismos.
 
-Mantener un menor nivel en los precios de los bienes y servicios de consumo básico que distribuyen los sectores económicos.
+III. Mantener un menor nivel en los precios de los bienes y servicios de consumo básico que distribuyen los sectores económicos.
 
-Mantener y promover la inversión de los sectores social y privado en actividades económicas estratégicas.
+IV. Mantener y promover la inversión de los sectores social y privado en actividades económicas estratégicas.
 
-Cubrir costos de operación en la generación de bienes y servicios de los sectores económicos, en los que el ingreso está condicionado al precio de mercado;
+V. Cubrir costos de operación en la generación de bienes y servicios de los sectores económicos, en los que el ingreso está condicionado al precio de mercado;
 
-Cubrir diferenciales generados en las operaciones financieras realizadas para el desarrollo y fomento de las actividades prioritarias, mediante la aplicación de tasas fijas en los créditos otorgados, cuando el fondeo se realiza a tasas de mercado.
+VI. Cubrir diferenciales generados en las operaciones financieras realizadas para el desarrollo y fomento de las actividades prioritarias, mediante la aplicación de tasas fijas en los créditos otorgados, cuando el fondeo se realiza a tasas de mercado.
 
-Cubrir desequilibrios en los gastos de operación y mantenimiento de los organismos descentralizados e instituciones para que cubran las remuneraciones al personal, permanente o temporal a su servicio, erogaciones para la adquisición de muebles e inmuebles que incrementen los activos reales, productividad y mantenimiento de sus instalaciones, así como para el desarrollo de sus programas.
+VII. Cubrir desequilibrios en los gastos de operación y mantenimiento de los organismos descentralizados e instituciones para que cubran las remuneraciones al personal, permanente o temporal a su servicio, erogaciones para la adquisición de muebles e inmuebles que incrementen los activos reales, productividad y mantenimiento de sus instalaciones, así como para el desarrollo de sus programas.
 
 ###### Artículo 399.
 
@@ -6499,9 +6499,9 @@ Se otorgarán preferentemente las ayudas para: funerales, becas, premios, organi
 
 La Secretaría no autorizará subsidios, a los Organismos Públicos cuando:
 
-No estén claramente especificados los objetivos, metas, beneficiarios, destino, temporalidad y condiciones de los mismos.
+I. No estén claramente especificados los objetivos, metas, beneficiarios, destino, temporalidad y condiciones de los mismos.
 
-No contribuyan a la consecución de objetivos de los programas y proyectos o no se consideren de beneficio social.
+II. No contribuyan a la consecución de objetivos de los programas y proyectos o no se consideren de beneficio social.
 
 ###### Artículo 402.
 
@@ -6515,21 +6515,21 @@ La Secretaría podrá emitir las disposiciones que considere necesarias sobre la
 
 Es facultad exclusiva del Gobernador del Estado:
 
-Autorizar con base en la reserva prevista en el Presupuesto de Egresos, incremento a los sueldos, salarios, remuneraciones y prestaciones a los servidores públicos.
+I. Autorizar con base en la reserva prevista en el Presupuesto de Egresos, incremento a los sueldos, salarios, remuneraciones y prestaciones a los servidores públicos.
 
-Autorizar transferencias, subsidios y ayudas, estímulos fiscales que tengan por objeto:
+II. Autorizar transferencias, subsidios y ayudas, estímulos fiscales que tengan por objeto:
 
-Impulsar a la industria, agroindustria y el desarrollo de actividades productivas.
+a) Impulsar a la industria, agroindustria y el desarrollo de actividades productivas.
 
-Defender los precios justos y remunerativos para los productores agropecuarios.
+b) Defender los precios justos y remunerativos para los productores agropecuarios.
 
-Promover la inversión de los sectores social y privado en actividades económicas.
+c) Promover la inversión de los sectores social y privado en actividades económicas.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2020*
 
-Autorizar el ejercicio de erogaciones, para cubrir necesidades urgentes que por su naturaleza no es posible prever.
+III. Autorizar el ejercicio de erogaciones, para cubrir necesidades urgentes que por su naturaleza no es posible prever.
 
-Elaborar el programa financiero estatal, que incluya los montos de endeudamiento neto necesarios para cubrir los requerimientos del ejercicio fiscal correspondiente, que deberá contener los elementos de juicio que lo sustenten, la mención expresa a las partidas del Presupuesto de Egresos destinados a la realización de pagos de capital e intereses.
+IV. Elaborar el programa financiero estatal, que incluya los montos de endeudamiento neto necesarios para cubrir los requerimientos del ejercicio fiscal correspondiente, que deberá contener los elementos de juicio que lo sustenten, la mención expresa a las partidas del Presupuesto de Egresos destinados a la realización de pagos de capital e intereses.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2016*
 
@@ -6575,9 +6575,9 @@ Los recursos que por cualquier concepto entreguen los fideicomisos para la instr
 
 La extinción de los fideicomisos públicos estatales, se sujetará a lo siguiente:
 
-Los fideicomisos que se constituyan a través del Congreso del Estado, requerirán la autorización expresa del mismo para su extinción.
+I. Los fideicomisos que se constituyan a través del Congreso del Estado, requerirán la autorización expresa del mismo para su extinción.
 
-Los fideicomisos creados mediante Acuerdo o Decreto del Ejecutivo del Estado, se sujetarán al propio instrumento de creación para su extinción.
+II. Los fideicomisos creados mediante Acuerdo o Decreto del Ejecutivo del Estado, se sujetarán al propio instrumento de creación para su extinción.
 
 Una vez que la extinción de los fideicomisos públicos estatales sea autorizada, se estará al procedimiento establecido en los lineamientos que para tal efecto emita la Secretaría.
 
@@ -6595,17 +6595,17 @@ Los Organismos Públicos del Ejecutivo, que requieran la constitución de fideic
 
 La solicitud para la constitución de fideicomisos, deberá contener lo siguiente:
 
-Los fines que el Organismo Público del Ejecutivo proponga, los cuales deberán estar enfocados a la contribución de los programas aprobados que impulsen las áreas prioritarias del desarrollo del Estado.
+I. Los fines que el Organismo Público del Ejecutivo proponga, los cuales deberán estar enfocados a la contribución de los programas aprobados que impulsen las áreas prioritarias del desarrollo del Estado.
 
-El monto de los recursos que se afectarán y la previsión presupuestal correspondiente, así como la forma en que se integrará el patrimonio del fideicomiso.
+II. El monto de los recursos que se afectarán y la previsión presupuestal correspondiente, así como la forma en que se integrará el patrimonio del fideicomiso.
 
-La constitución de un Comité Técnico, así como la integración y facultades que tendrá el mismo.
+III. La constitución de un Comité Técnico, así como la integración y facultades que tendrá el mismo.
 
-Las personas físicas o morales, públicas o privadas, que serán designadas sujetos de apoyo.
+IV. Las personas físicas o morales, públicas o privadas, que serán designadas sujetos de apoyo.
 
-Los responsables de vigilar el cumplimiento de los fines del fideicomiso.
+V. Los responsables de vigilar el cumplimiento de los fines del fideicomiso.
 
-La información detallada que acredite que no serán duplicadas funciones existentes en la Administración Pública Estatal.
+VI. La información detallada que acredite que no serán duplicadas funciones existentes en la Administración Pública Estatal.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2019*
 
@@ -6659,17 +6659,17 @@ Los fideicomisos públicos estatales, deberán ser sectorizados a los Organismos
 
 Las Dependencias Coordinadoras de Sector, tendrán las obligaciones siguientes:
 
-Vigilar el cumplimiento de los fines del fideicomiso.
+I. Vigilar el cumplimiento de los fines del fideicomiso.
 
-Ser responsables del funcionamiento operativo del fideicomiso.
+II. Ser responsables del funcionamiento operativo del fideicomiso.
 
-Presentar para aprobación del Comité Técnico dentro del primer trimestre del año, la programación anual de sus gastos y del ejercicio de los recursos fideicomitidos, evitando reprogramaciones constantes.
+III. Presentar para aprobación del Comité Técnico dentro del primer trimestre del año, la programación anual de sus gastos y del ejercicio de los recursos fideicomitidos, evitando reprogramaciones constantes.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-Proporcionar la información en materia de control, seguimiento y evaluación de los fideicomisos al titular de la Secretaría, al órgano administrativo competente o al servidor público que para tales efectos se designe.
+IV. Proporcionar la información en materia de control, seguimiento y evaluación de los fideicomisos al titular de la Secretaría, al órgano administrativo competente o al servidor público que para tales efectos se designe.
 
-Realizar los contratos con terceros, previa autorización del Comité Técnico y de conformidad con la normatividad Federal y/o Estatal aplicable.
+V. Realizar los contratos con terceros, previa autorización del Comité Técnico y de conformidad con la normatividad Federal y/o Estatal aplicable.
 
 ###### Artículo 416.
 
@@ -6677,13 +6677,13 @@ Realizar los contratos con terceros, previa autorización del Comité Técnico y
 
 En caso de probada necesidad y solo de manera excepcional, los fideicomisos públicos estatales a través de las Dependencias Coordinadoras de Sector, podrán contratar los servicios técnicos y profesionales externos, personas físicas o morales, que permitan el adecuado funcionamiento de los mismos, debiendo contar con lo siguiente:
 
-Suficiencia de recursos demostrado a través del documento certificado que refleje tal concepto.
+I. Suficiencia de recursos demostrado a través del documento certificado que refleje tal concepto.
 
-Obtención de la validación del gasto por parte de la Secretaría en su carácter de Fideicomitente, a través de su titular, del órgano administrativo competente o del servidor público que para tales efectos se designe, reuniendo los requisitos que se establecen en el procedimiento establecido para ello.
+II. Obtención de la validación del gasto por parte de la Secretaría en su carácter de Fideicomitente, a través de su titular, del órgano administrativo competente o del servidor público que para tales efectos se designe, reuniendo los requisitos que se establecen en el procedimiento establecido para ello.
 
-Cumplido lo anterior, someter a la autorización del Comité Técnico, la contratación, debiendo presentar la justificación que apruebe la necesidad y excepcionalidad del caso, anexando entre otros, el oficio de validación del gasto por parte de la Secretaría.
+III. Cumplido lo anterior, someter a la autorización del Comité Técnico, la contratación, debiendo presentar la justificación que apruebe la necesidad y excepcionalidad del caso, anexando entre otros, el oficio de validación del gasto por parte de la Secretaría.
 
-Validación de la Dependencia Coordinadora de Sector a través de su área jurídica, los términos y condiciones contractuales de los servicios externos a contratar.
+IV. Validación de la Dependencia Coordinadora de Sector a través de su área jurídica, los términos y condiciones contractuales de los servicios externos a contratar.
 
 Las Dependencias Coordinadoras de Sector, tendrán bajo su responsabilidad la formalización de los contratos de prestación de servicios y del cumplimiento de la normatividad aplicable, así como observar los términos y condiciones contractuales.
 
@@ -6749,11 +6749,11 @@ La Secretaría de la Honestidad y Función Pública dictará y aplicará las san
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2018*
 
-Visitas, auditorías o investigaciones que realice la Secretaría o la propia Secretaría de la Honestidad y la Función Pública.
+I. Visitas, auditorías o investigaciones que realice la Secretaría o la propia Secretaría de la Honestidad y la Función Pública.
 
-Pliegos preventivos que levanten los Organismos Públicos del Ejecutivo con motivo de la glosa, que de su propia contabilidad hagan.
+II. Pliegos preventivos que levanten los Organismos Públicos del Ejecutivo con motivo de la glosa, que de su propia contabilidad hagan.
 
-Pliegos de observaciones que emita el Congreso del Estado, en los términos de su Ley Orgánica.
+III. Pliegos de observaciones que emita el Congreso del Estado, en los términos de su Ley Orgánica.
 
 ###### Artículo 424.
 
@@ -6805,13 +6805,13 @@ Las responsabilidades a que se refiere este Código se constituirán y exigirán
 
 Este título regula la autorización y contratación de financiamiento y obligaciones, su registro y control a cargo de los entes públicos siguientes:
 
-Los Poderes Ejecutivo, Legislativo y Judicial.
+I. Los Poderes Ejecutivo, Legislativo y Judicial.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-Los Órganos Autónomos.
+II. Los Órganos Autónomos.
 
-Los municipios.
+III. Los municipios.
 
 Así como cualquier otro ente sobre el que el Estado y los municipios tengan control directo sobre sus decisiones o acciones.
 
@@ -6837,35 +6837,35 @@ En los casos de que trata el artículo 430 de este Código, son operaciones fina
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2024*
 
-La suscripción o emisión de títulos de crédito.
+I. La suscripción o emisión de títulos de crédito.
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2024)
+II. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2024)
 
-Los pasivos contingentes relacionados con los actos mencionados en las fracciones anteriores.
+III. Los pasivos contingentes relacionados con los actos mencionados en las fracciones anteriores.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
 
-Todas las operaciones del endeudamiento que comprendan obligaciones a corto y largo plazo, así como obligaciones de exigibilidad contingente derivadas de actos jurídicos independientemente de la forma en que se les documente, contraídas a través o a cargo de los Entes Públicos en términos del artículo 2de (sic) la Ley de Disciplina Financiera de las Entidades Federativas y Municipios.
+IV. Todas las operaciones del endeudamiento que comprendan obligaciones a corto y largo plazo, así como obligaciones de exigibilidad contingente derivadas de actos jurídicos independientemente de la forma en que se les documente, contraídas a través o a cargo de los Entes Públicos en términos del artículo 2de (sic) la Ley de Disciplina Financiera de las Entidades Federativas y Municipios.
 
 ###### Artículo 433.
 
 Se faculta al Ejecutivo del Estado, por conducto de la Secretaría para estudiar, analizar y otorgar en su caso el aval del Gobierno del Estado a los municipios que requieran créditos para financiar los programas de obra pública, siempre que se ajusten a los siguientes requisitos:
 
-Que se trate de obligaciones pagaderas en México, en moneda nacional, contraídas con instituciones de crédito y personas de nacionalidad mexicana, para inversiones de obras productivas o de servicios rentables socialmente, conforme a lo dispuesto en este capítulo, y demás normatividad vigente.
+I. Que se trate de obligaciones pagaderas en México, en moneda nacional, contraídas con instituciones de crédito y personas de nacionalidad mexicana, para inversiones de obras productivas o de servicios rentables socialmente, conforme a lo dispuesto en este capítulo, y demás normatividad vigente.
 
-Que cuando las obligaciones se hagan constar en títulos de crédito, se indique en el texto de los mismos, que sólo podrán ser negociados dentro del territorio nacional con instituciones de crédito o personas de nacionalidad mexicana.
+II. Que cuando las obligaciones se hagan constar en títulos de crédito, se indique en el texto de los mismos, que sólo podrán ser negociados dentro del territorio nacional con instituciones de crédito o personas de nacionalidad mexicana.
 
-Que las participaciones e ingresos federales del municipio solicitante, sean suficientes para garantizar el pago total de las obligaciones contraídas dentro del plazo concertado.
+III. Que las participaciones e ingresos federales del municipio solicitante, sean suficientes para garantizar el pago total de las obligaciones contraídas dentro del plazo concertado.
 
 Cuando las participaciones correspondientes a los municipios sean insuficientes para cubrir el monto de las obligaciones, el Estado otorgará garantía solidaria, para los efectos del registro de obligaciones de empréstitos a que se refiere la Ley de Coordinación Fiscal y su reglamento.
 
-Que el Congreso del Estado, haya aprobado previamente que se contraiga la obligación, afectando las participaciones en ingresos federales que correspondan al propio Estado o en su caso, al municipio correspondiente.
+IV. Que el Congreso del Estado, haya aprobado previamente que se contraiga la obligación, afectando las participaciones en ingresos federales que correspondan al propio Estado o en su caso, al municipio correspondiente.
 
-Que se acredite la publicación, en un diario de circulación local, de la información fiscal y financiera que la entidad solicitante considere relevante. Para tal efecto, al momento de entregar la solicitud, deberá presentarse la publicación de la información del año precedente al de la solicitud de inscripción y, de estar disponible, la del primer semestre del año en curso.
+V. Que se acredite la publicación, en un diario de circulación local, de la información fiscal y financiera que la entidad solicitante considere relevante. Para tal efecto, al momento de entregar la solicitud, deberá presentarse la publicación de la información del año precedente al de la solicitud de inscripción y, de estar disponible, la del primer semestre del año en curso.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-Que la Entidad solicitante acredite que se encuentra al corriente en el pago de los financiamientos y obligaciones que tenga contratados y que estén debidamente registrados en el Registro de Empréstitos y Obligaciones del Estado, y en el Registro Público Único de Financiamientos y Obligaciones de Entidades Federativas y Municipios, de la Secretaría de Hacienda y Crédito Público.
+VI. Que la Entidad solicitante acredite que se encuentra al corriente en el pago de los financiamientos y obligaciones que tenga contratados y que estén debidamente registrados en el Registro de Empréstitos y Obligaciones del Estado, y en el Registro Público Único de Financiamientos y Obligaciones de Entidades Federativas y Municipios, de la Secretaría de Hacienda y Crédito Público.
 
 #### Capítulo II · De las Facultades y Obligaciones de los Órganos en Materia de Deuda Pública
 
@@ -6879,25 +6879,25 @@ Son órganos en materia de deuda pública dentro de sus respectivas competencias
 
 Al Congreso del Estado corresponde:
 
-Solicitar los informes necesarios para analizar y aprobar en su caso, los programas financieros, estatales y municipales que incluyen los de sus organismos descentralizados, empresas de participación estatal y municipal mayoritaria y sus fideicomisos, cuando les suponga alguna obligación contingente.
+I. Solicitar los informes necesarios para analizar y aprobar en su caso, los programas financieros, estatales y municipales que incluyen los de sus organismos descentralizados, empresas de participación estatal y municipal mayoritaria y sus fideicomisos, cuando les suponga alguna obligación contingente.
 
 *REFORMADO [N. DE. ESTE PÁRRAFO], P.O. 31 DE DICIEMBRE DE 2021*
 
-Aprobar por las dos terceras partes de los presentes, los montos de endeudamiento neto anual a que se refieran la Ley de Ingresos y el Presupuesto de Egresos del Estado de Chiapas y de los Municipios, del ejercicio que corresponda, así como la autorización de los Financiamientos y Obligaciones, la cual deberá especificar por lo menos lo siguiente:
+II. Aprobar por las dos terceras partes de los presentes, los montos de endeudamiento neto anual a que se refieran la Ley de Ingresos y el Presupuesto de Egresos del Estado de Chiapas y de los Municipios, del ejercicio que corresponda, así como la autorización de los Financiamientos y Obligaciones, la cual deberá especificar por lo menos lo siguiente:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2019*
 
-Monto máximo a contratar.
+a) Monto máximo a contratar.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2019*
 
-Plazo máximo de amortización.
+b) Plazo máximo de amortización.
 
-Destino de los recursos.
+c) Destino de los recursos.
 
-En su caso, la fuente de pago o la contratación de una garantía de pago de la deuda pública u obligación.
+d) En su caso, la fuente de pago o la contratación de una garantía de pago de la deuda pública u obligación.
 
-En caso de autorizaciones específicas, establecer la vigencia de la autorización, en cuyo caso no podrá exceder el ejercicio fiscal siguiente. De no establecer una vigencia, se entenderá que la autorización sólo se podrá ejercer en el ejercicio fiscal en que fue aprobada.
+e) En caso de autorizaciones específicas, establecer la vigencia de la autorización, en cuyo caso no podrá exceder el ejercicio fiscal siguiente. De no establecer una vigencia, se entenderá que la autorización sólo se podrá ejercer en el ejercicio fiscal en que fue aprobada.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2019*
 
@@ -6905,21 +6905,21 @@ Es requisito indispensable para esta aprobacion, que el Congreso del Estado real
 
 Los requisitos antes señalados deberán cumplirse, en lo conducente, para la autorización de la Legislatura local en el otorgamiento de avales o Garantías que pretenda otorgar el Estado o Municipios, de conformidad con el artículo 24 de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
 
-Aprobar el monto anual a que se refieren las leyes de ingresos y presupuestos de egresos del Estado y de los municipios por endeudamiento del Estado como avalista o deudor solidario de los municipios, organismos descentralizados estatales, empresas de participación estatal y fideicomisos públicos.
+III. Aprobar el monto anual a que se refieren las leyes de ingresos y presupuestos de egresos del Estado y de los municipios por endeudamiento del Estado como avalista o deudor solidario de los municipios, organismos descentralizados estatales, empresas de participación estatal y fideicomisos públicos.
 
-Autorizar la afectación del derecho y/o los ingresos de las participaciones federales del Estado o los Municipios, como garantía, fuente de pago o ambos de las obligaciones a su cargo, así como de igual forma la afectación del derecho y/o los ingresos provenientes de las participaciones estatales en el caso de los Municipios.
+IV. Autorizar la afectación del derecho y/o los ingresos de las participaciones federales del Estado o los Municipios, como garantía, fuente de pago o ambos de las obligaciones a su cargo, así como de igual forma la afectación del derecho y/o los ingresos provenientes de las participaciones estatales en el caso de los Municipios.
 
-Autorizar montos de endeudamiento adicional al Estado y a los Municipios, en términos del artículo 435 de este Código.
+V. Autorizar montos de endeudamiento adicional al Estado y a los Municipios, en términos del artículo 435 de este Código.
 
-Autorizar la afectación de los ingresos y/o el derecho a las aportaciones federales susceptibles de afectación en términos de la legislación federal que correspondan al Estado y a los Municipios, como fuente de pago, garantía o ambos, de las obligaciones a su cargo.
+VI. Autorizar la afectación de los ingresos y/o el derecho a las aportaciones federales susceptibles de afectación en términos de la legislación federal que correspondan al Estado y a los Municipios, como fuente de pago, garantía o ambos, de las obligaciones a su cargo.
 
-Autorizar al Estado y a los Municipios la constitución de los mecanismos de fuente de pago, garantía o ambos a los que se afecten los ingresos y/o derechos a que se refiere este artículo, tales como fideicomisos, mandatos o cualquier otro medio legal que expresamente autorice el Congreso del Estado.
+VII. Autorizar al Estado y a los Municipios la constitución de los mecanismos de fuente de pago, garantía o ambos a los que se afecten los ingresos y/o derechos a que se refiere este artículo, tales como fideicomisos, mandatos o cualquier otro medio legal que expresamente autorice el Congreso del Estado.
 
-Autorizar, a dos o más Municipios, de manera conjunta, la constitución de los mecanismos a que se refiere la fracción anterior, sin que por ello los ingresos y/o derechos de un Municipio puedan afectarse para el pago de obligaciones de otro u otros. Para tales efectos, los Municipios deberán cumplir con los requisitos que se establezcan en la autorización respectiva, entre los que se encuentra la aprobación de los Ayuntamientos para cada afectación de los ingresos y/o derechos correspondientes, siempre de acuerdo con la autorización del Congreso y dentro del monto de endeudamiento aprobado.
+VIII. Autorizar, a dos o más Municipios, de manera conjunta, la constitución de los mecanismos a que se refiere la fracción anterior, sin que por ello los ingresos y/o derechos de un Municipio puedan afectarse para el pago de obligaciones de otro u otros. Para tales efectos, los Municipios deberán cumplir con los requisitos que se establezcan en la autorización respectiva, entre los que se encuentra la aprobación de los Ayuntamientos para cada afectación de los ingresos y/o derechos correspondientes, siempre de acuerdo con la autorización del Congreso y dentro del monto de endeudamiento aprobado.
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2025*
 
-Autorizar al Estado y a los Municipios la afectación de los ingresos que les correspondan o, en su caso, de los derechos al cobro derivados de los mismos, en términos del marco normativo aplicable, como fuente de pago, garantía o ambos, de todo tipo de obligaciones a su cargo.
+IX. Autorizar al Estado y a los Municipios la afectación de los ingresos que les correspondan o, en su caso, de los derechos al cobro derivados de los mismos, en términos del marco normativo aplicable, como fuente de pago, garantía o ambos, de todo tipo de obligaciones a su cargo.
 
 *DEROGADO ÚLTIMO PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2024*
 
@@ -6935,11 +6935,11 @@ Para efectos de lo dispuesto en este artículo y en el anterior, el Congreso del
 
 Al Gobernador del Estado le compete en materia de deuda:
 
-Autorizar y remitir anualmente el programa financiero estatal que incluya los montos de endeudamiento neto necesarios para cubrir los requerimientos del ejercicio fiscal correspondiente y que deberá contener los elementos de juicio que los sustenten y la mención expresa a las partidas del Presupuesto de Egresos destinadas a la realización de pagos de capital e intereses.
+I. Autorizar y remitir anualmente el programa financiero estatal que incluya los montos de endeudamiento neto necesarios para cubrir los requerimientos del ejercicio fiscal correspondiente y que deberá contener los elementos de juicio que los sustenten y la mención expresa a las partidas del Presupuesto de Egresos destinadas a la realización de pagos de capital e intereses.
 
-Remitir al Congreso del Estado los programas financieros de los municipios.
+II. Remitir al Congreso del Estado los programas financieros de los municipios.
 
-Informar al Congreso del Estado de la situación de la deuda pública, en forma previa a la remisión de la Ley de Ingresos del Estado y el Presupuesto de Egresos y de los movimientos en ella habidos al rendir la Cuenta de la Hacienda Pública anual.
+III. Informar al Congreso del Estado de la situación de la deuda pública, en forma previa a la remisión de la Ley de Ingresos del Estado y el Presupuesto de Egresos y de los movimientos en ella habidos al rendir la Cuenta de la Hacienda Pública anual.
 
 ###### Artículo 438.
 
@@ -6947,57 +6947,57 @@ Informar al Congreso del Estado de la situación de la deuda pública, en forma 
 
 Corresponde al Ejecutivo del Estado, en materia de deuda pública y obligaciones, por conducto de la Secretaría:
 
-Elaborar el Programa Financiero Estatal, incluyendo las obligaciones derivadas del otorgamiento de avales de los entes públicos señalados en el artículo 429 de este Código.
+I. Elaborar el Programa Financiero Estatal, incluyendo las obligaciones derivadas del otorgamiento de avales de los entes públicos señalados en el artículo 429 de este Código.
 
-Celebrar los contratos y convenios para la obtención de empréstitos, créditos y demás operaciones financieras de deuda pública, suscribiendo los documentos y títulos de crédito requeridos para tales efectos.
+II. Celebrar los contratos y convenios para la obtención de empréstitos, créditos y demás operaciones financieras de deuda pública, suscribiendo los documentos y títulos de crédito requeridos para tales efectos.
 
-Reestructurar los créditos adquiridos como deudor directo o responsable solidario, modificando tasas de interés, plazo y formas de pago de conformidad a lo establecido en la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
+III. Reestructurar los créditos adquiridos como deudor directo o responsable solidario, modificando tasas de interés, plazo y formas de pago de conformidad a lo establecido en la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
 
-Celebrar los contratos y convenios, así como suscribir los documentos y títulos de crédito necesarios para formalizar las operaciones de reestructuración de los créditos a que se refiere la fracción anterior.
+IV. Celebrar los contratos y convenios, así como suscribir los documentos y títulos de crédito necesarios para formalizar las operaciones de reestructuración de los créditos a que se refiere la fracción anterior.
 
-Afectar como fuente de pago, garantía o ambos de las obligaciones a su cargo, directamente o como avalista, el derecho y/o los ingresos a las participaciones federales, así como el derecho y/o el ingreso a las aportaciones federales que le correspondan al Estado, que sean susceptibles de afectación, de conformidad con la Ley de Coordinación Fiscal.
+V. Afectar como fuente de pago, garantía o ambos de las obligaciones a su cargo, directamente o como avalista, el derecho y/o los ingresos a las participaciones federales, así como el derecho y/o el ingreso a las aportaciones federales que le correspondan al Estado, que sean susceptibles de afectación, de conformidad con la Ley de Coordinación Fiscal.
 
-Afectar o disponer en garantía de la deuda pública y obligaciones inscritas en el Registro Público Único, en términos de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios y contraídas directamente por los Municipios, previa autorización del Ayuntamiento y del Congreso del Estado, y de la instrumentación de los contratos respectivos, del derecho y/o los ingresos que les correspondan sobre participaciones federales o estatales.
+VI. Afectar o disponer en garantía de la deuda pública y obligaciones inscritas en el Registro Público Único, en términos de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios y contraídas directamente por los Municipios, previa autorización del Ayuntamiento y del Congreso del Estado, y de la instrumentación de los contratos respectivos, del derecho y/o los ingresos que les correspondan sobre participaciones federales o estatales.
 
-Autorizar a los entes públicos señalados en el artículo 429, de este Código, para gestionar y contratar financiamientos, ajustándose a las medidas administrativas establecidas.
+VII. Autorizar a los entes públicos señalados en el artículo 429, de este Código, para gestionar y contratar financiamientos, ajustándose a las medidas administrativas establecidas.
 
-Asesorar a los municipios en la formulación de sus programas financieros y en todo lo relativo a la contratación de deuda pública y obligaciones, en términos de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
+VIII. Asesorar a los municipios en la formulación de sus programas financieros y en todo lo relativo a la contratación de deuda pública y obligaciones, en términos de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
 
-Consignar en el Presupuesto Anual de Egresos las amortizaciones y el costo financiero de la deuda y obligaciones, a que den lugar los empréstitos a cargo del estado.
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
-
-Analizar y, en su caso, otorgar el aval del Gobierno del Estado a los financiamientos u obligaciones que contraigan los Municipios y sus Entes Públicos que lo soliciten; inscribirlos en el Registro de Empréstitos y Obligaciones del Estado; así como, publicar en forma periódica, la información de Deuda Pública, en términos de la Ley General de Contabilidad Gubernamental y Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
-
-Emitir valores, formalizar y administrar la deuda pública y obligaciones del Gobierno del Estado, conforme a los planes y programas aprobados.
-
-Vigilar que se hagan oportunamente los pagos de amortizaciones, intereses y los que haya lugar, derivados de deuda pública y obligaciones contratados y debidamente formalizados.
-
-Vigilar que los recursos obtenidos por todas las operaciones a las que se refiere este ordenamiento, sean aplicados precisamente a los fines previstos en los programas financieros correspondientes o a las autorizaciones emitidas por el Congreso, en términos de los artículos 435 y 436 de este Código, según corresponda.
+IX. Consignar en el Presupuesto Anual de Egresos las amortizaciones y el costo financiero de la deuda y obligaciones, a que den lugar los empréstitos a cargo del estado.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-Vigilar que la capacidad de pago de los Municipios y sus Entes Públicos, que contraten financiamientos u obligaciones, sea suficiente para cubrir puntualmente los compromisos que contraigan y estén dentro de los parámetros establecidos en el Reglamento del Sistema de Alertas.
+X. Analizar y, en su caso, otorgar el aval del Gobierno del Estado a los financiamientos u obligaciones que contraigan los Municipios y sus Entes Públicos que lo soliciten; inscribirlos en el Registro de Empréstitos y Obligaciones del Estado; así como, publicar en forma periódica, la información de Deuda Pública, en términos de la Ley General de Contabilidad Gubernamental y Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
 
-Informar al Congreso del Estado, previa solicitud, acerca de las operaciones relativas a la deuda pública y obligaciones Estatales.
+XI. Emitir valores, formalizar y administrar la deuda pública y obligaciones del Gobierno del Estado, conforme a los planes y programas aprobados.
+
+XII. Vigilar que se hagan oportunamente los pagos de amortizaciones, intereses y los que haya lugar, derivados de deuda pública y obligaciones contratados y debidamente formalizados.
+
+XIII. Vigilar que los recursos obtenidos por todas las operaciones a las que se refiere este ordenamiento, sean aplicados precisamente a los fines previstos en los programas financieros correspondientes o a las autorizaciones emitidas por el Congreso, en términos de los artículos 435 y 436 de este Código, según corresponda.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-Llevar el Registro de Empréstitos y Obligaciones del Estado, por los Financiamientos y Obligaciones contratados por el Estado, los Municipios y sus Entes Públicos, registrando el monto, el destino y las características principales; emitiendo para tal efecto, la Constancia de Inscripción, Modificación o Cancelación del Financiamiento u Obligación, en términos de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios y de este Código.
+XIV. Vigilar que la capacidad de pago de los Municipios y sus Entes Públicos, que contraten financiamientos u obligaciones, sea suficiente para cubrir puntualmente los compromisos que contraigan y estén dentro de los parámetros establecidos en el Reglamento del Sistema de Alertas.
+
+XV. Informar al Congreso del Estado, previa solicitud, acerca de las operaciones relativas a la deuda pública y obligaciones Estatales.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-Efectuar el registro de la Deuda Pública del Estado en el Registro Público Único de Financiamientos y Obligaciones de Entidades Federativas y Municipios, de la Secretaría de Hacienda y Crédito Público, de conformidad con el Capítulo VI del Título Tercero de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
+XVI. Llevar el Registro de Empréstitos y Obligaciones del Estado, por los Financiamientos y Obligaciones contratados por el Estado, los Municipios y sus Entes Públicos, registrando el monto, el destino y las características principales; emitiendo para tal efecto, la Constancia de Inscripción, Modificación o Cancelación del Financiamiento u Obligación, en términos de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios y de este Código.
 
-Constituir, previa autorización del Congreso del Estado, los mecanismos de fuente de pago, garantía o ambos, de sus obligaciones, tales como fideicomisos, mandatos o cualquier otro medio legal que expresamente autorice el Congreso.
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-Promover esquemas de financiamiento para los municipios y, en su caso, gestionar la autorización del Congreso del Estado de dichas operaciones, para su posterior aprobación por los Ayuntamientos de los municipios que decidan adherirse a dichos esquemas.
+XVII. Efectuar el registro de la Deuda Pública del Estado en el Registro Público Único de Financiamientos y Obligaciones de Entidades Federativas y Municipios, de la Secretaría de Hacienda y Crédito Público, de conformidad con el Capítulo VI del Título Tercero de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
 
-Suscribir convenio con la Secretaría de Hacienda y Crédito Público para obtenerla (sic) garantía del Gobierno Federal a las Obligaciones constitutivas de Deuda Pública del Estado, de conformidad con el artículo 34 de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
+XVIII. Constituir, previa autorización del Congreso del Estado, los mecanismos de fuente de pago, garantía o ambos, de sus obligaciones, tales como fideicomisos, mandatos o cualquier otro medio legal que expresamente autorice el Congreso.
+
+XIX. Promover esquemas de financiamiento para los municipios y, en su caso, gestionar la autorización del Congreso del Estado de dichas operaciones, para su posterior aprobación por los Ayuntamientos de los municipios que decidan adherirse a dichos esquemas.
+
+XX. Suscribir convenio con la Secretaría de Hacienda y Crédito Público para obtenerla (sic) garantía del Gobierno Federal a las Obligaciones constitutivas de Deuda Pública del Estado, de conformidad con el artículo 34 de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
 
 *ADICIONADA, P.O. 10 DE DICIEMBRE DE 2025*
 
-Afectar, previa autorización del Congreso, los ingresos estatales como fuente o garantía de pago de las obligaciones que contraiga por sí o a través de fideicomisos para la instrumentación financiera o fideicomisos de garantía y fuente alterna de pago a que hace referencia el artículo 407 del presente Código.
+XXI. Afectar, previa autorización del Congreso, los ingresos estatales como fuente o garantía de pago de las obligaciones que contraiga por sí o a través de fideicomisos para la instrumentación financiera o fideicomisos de garantía y fuente alterna de pago a que hace referencia el artículo 407 del presente Código.
 
 ###### Artículo 439.
 
@@ -7023,15 +7023,15 @@ Existirá un Comité Técnico de Financiamiento que será órgano auxiliar de co
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2024*
 
-El Secretario de Finanzas.
+I. El Secretario de Finanzas.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2024*
 
-El Secretario General de Gobierno y Mediación.
+II. El Secretario General de Gobierno y Mediación.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2024*
 
-El Secretario de Anticorrupción y Buen Gobierno.
+III. El Secretario de Anticorrupción y Buen Gobierno.
 
 ###### Artículo 443.
 
@@ -7043,19 +7043,19 @@ Las actividades del comité técnico serán coordinadas por un secretario técni
 
 El Comité Técnico de Financiamiento tendrá las siguientes funciones:
 
-Conocer y evaluar las necesidades y capacidad de endeudamiento del Estado y municipios.
+I. Conocer y evaluar las necesidades y capacidad de endeudamiento del Estado y municipios.
 
-Evaluar y opinar en los programas de endeudamiento que presenten los entes públicos señalados en el artículo 429 de este Código.
+II. Evaluar y opinar en los programas de endeudamiento que presenten los entes públicos señalados en el artículo 429 de este Código.
 
-Evaluar y opinar respecto de la deuda pública y obligaciones que otorgue el Estado o de aquellos que requieran su garantía.
+III. Evaluar y opinar respecto de la deuda pública y obligaciones que otorgue el Estado o de aquellos que requieran su garantía.
 
-Otorgar asesoría a los Municipios y los entes públicos señalados en el artículo 429 de este Código, en materia de deuda pública y obligaciones.
+IV. Otorgar asesoría a los Municipios y los entes públicos señalados en el artículo 429 de este Código, en materia de deuda pública y obligaciones.
 
-Recabar y mantener información actualizada sobre la solvencia económica, técnica de contratistas y entidades financieras.
+V. Recabar y mantener información actualizada sobre la solvencia económica, técnica de contratistas y entidades financieras.
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-Verificar que el Proceso Competitivo para la contratación de los financiamientos u obligaciones, se realice en estricto apego a la metodología indicada en la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios y sus Reglamentos.
+VI. Verificar que el Proceso Competitivo para la contratación de los financiamientos u obligaciones, se realice en estricto apego a la metodología indicada en la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios y sus Reglamentos.
 
 #### Capítulo III · De la Contratación de Deuda Pública y Obligaciones
 
@@ -7131,15 +7131,15 @@ Cuando los municipios y las entidades, requieran de la autorización de la Secre
 
 Los Entes Públicos a que se refiere el artículo 429 de este Código, podrán contratar obligaciones a corto plazo sin autorización de la Legislatura Local, siempre y cuando se cumplan las condiciones siguientes:
 
-En todo momento, el saldo insoluto total del monto principal de estas obligaciones a corto plazo no exceda del 6% de los Ingresos totales aprobados en la Ley de Ingresos, sin incluir financiamiento neto, de la Entidad Federativa o del Municipio durante el ejercicio fiscal correspondiente.
+I. En todo momento, el saldo insoluto total del monto principal de estas obligaciones a corto plazo no exceda del 6% de los Ingresos totales aprobados en la Ley de Ingresos, sin incluir financiamiento neto, de la Entidad Federativa o del Municipio durante el ejercicio fiscal correspondiente.
 
-Las obligaciones a corto plazo queden totalmente pagadas, a más tardar tres meses antes de que concluya el periodo de gobierno de la administración correspondiente, no pudiendo contratar nuevas obligaciones a corto plazo durante esos últimos tres meses.
+II. Las obligaciones a corto plazo queden totalmente pagadas, a más tardar tres meses antes de que concluya el periodo de gobierno de la administración correspondiente, no pudiendo contratar nuevas obligaciones a corto plazo durante esos últimos tres meses.
 
-Las obligaciones a corto plazo deberán ser quirografarias.
+III. Las obligaciones a corto plazo deberán ser quirografarias.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-Ser inscritas en el Registro de Empréstitos y Obligaciones del Estado y en el Registro Público Único de Financiamientos y Obligaciones de Entidades Federativas y Municipios, de la Secretaría de Hacienda y Crédito Público, en términos de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, el Reglamento del Registro Público Único de Financiamientos y Obligaciones de Entidades Federativas y Municipios y de este Código.
+IV. Ser inscritas en el Registro de Empréstitos y Obligaciones del Estado y en el Registro Público Único de Financiamientos y Obligaciones de Entidades Federativas y Municipios, de la Secretaría de Hacienda y Crédito Público, en términos de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, el Reglamento del Registro Público Único de Financiamientos y Obligaciones de Entidades Federativas y Municipios y de este Código.
 
 El Ente Público deberá implementar un proceso competitivo, con por lo menos dos instituciones financieras y obtener únicamente una oferta irrevocable, de acuerdo a lo establecido en la fracción I del artículo 26 de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios. Asimismo, las Obligaciones a corto plazo que se contraten, quedarán sujetas a los requisitos de información previstos en la Ley antes señalada.
 
@@ -7167,23 +7167,23 @@ Los entes públicos señalados en el artículo 429 de este Código, tendrán las
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-Solicitar el registro de los financiamientos y obligaciones de su deuda pública, ante el Registro de Empréstitos y Obligaciones del Estado, que lleva la Secretaría, en términos de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, de este Código y su Reglamento.
+I. Solicitar el registro de los financiamientos y obligaciones de su deuda pública, ante el Registro de Empréstitos y Obligaciones del Estado, que lleva la Secretaría, en términos de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, de este Código y su Reglamento.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-Solicitar el registro de los financiamientos y obligaciones de su deuda pública, ante el Registro Público Único de Financiamientos y Obligaciones de Entidades Federativas y Municipios, de la Secretaría de Hacienda y Crédito Público, en términos de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
+II. Solicitar el registro de los financiamientos y obligaciones de su deuda pública, ante el Registro Público Único de Financiamientos y Obligaciones de Entidades Federativas y Municipios, de la Secretaría de Hacienda y Crédito Público, en términos de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
 
-Llevar los registros de la deuda pública y obligaciones que contraten, conforme lo que disponga la Secretaría.
+III. Llevar los registros de la deuda pública y obligaciones que contraten, conforme lo que disponga la Secretaría.
 
-Comunicar a la Secretaría mensualmente los datos de deuda pública y obligaciones contratados, así como de los movimientos realizados.
+IV. Comunicar a la Secretaría mensualmente los datos de deuda pública y obligaciones contratados, así como de los movimientos realizados.
 
-Proporcionar a la Secretaría toda la información necesaria para llevar a cabo la vigilancia a que se refiere la fracción XII del artículo 438 de este Código.
+V. Proporcionar a la Secretaría toda la información necesaria para llevar a cabo la vigilancia a que se refiere la fracción XII del artículo 438 de este Código.
 
-Presupuestar el pago de los financiamientos a su cargo, incluyendo principal, intereses, comisiones y demás gastos relacionados con la operación.
+VI. Presupuestar el pago de los financiamientos a su cargo, incluyendo principal, intereses, comisiones y demás gastos relacionados con la operación.
 
-Informar a la Legislatura Local sobre la celebración de Refinanciamientos o Reestructuración, en términos de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
+VII. Informar a la Legislatura Local sobre la celebración de Refinanciamientos o Reestructuración, en términos de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
 
-Enviar información relativa a deuda pública y obligaciones al área responsable de la publicación de la información de la Secretaría.
+VIII. Enviar información relativa a deuda pública y obligaciones al área responsable de la publicación de la información de la Secretaría.
 
 ###### Artículo 456.
 
@@ -7233,19 +7233,19 @@ La Secretaría, será la beneficiaria de todas las fianzas y demás garantías q
 
 La efectividad de las garantías se sujetará al cumplimiento de los siguientes requisitos:
 
-Existencia de la obligación garantizada.
+I. Existencia de la obligación garantizada.
 
-Incumplimiento de la obligación principal.
+II. Incumplimiento de la obligación principal.
 
-Vigencia de las garantías.
+III. Vigencia de las garantías.
 
-Exigibilidad de obligación garantizada.
+IV. Exigibilidad de obligación garantizada.
 
-Documento constitutivo de la garantía.
+V. Documento constitutivo de la garantía.
 
-Determinante del crédito u obligación garantizada.
+VI. Determinante del crédito u obligación garantizada.
 
-Cualquier otro que motive la exigibilidad de la garantía.
+VII. Cualquier otro que motive la exigibilidad de la garantía.
 
 Para evitar la actualización de la prescripción de la acción de cobro de la fianza, los Organismos Públicos del Ejecutivo, tienen la obligación de otorgar el debido cumplimiento a los requerimientos de información y documentación que formule la Procuraduría Fiscal, para hacer efectiva la fianza, dentro de los plazos señalados en el presente Código, y en las disposiciones administrativas que se expidan para tal efecto.
 
@@ -7291,11 +7291,11 @@ El Consejo de la Judicatura del Estado, fungirá como auxiliar de la Secretaría
 
 La Procuraduría Fiscal, determinará la procedencia de la cancelación de las fianzas, en los casos siguientes:
 
-Realizados los actos o cumplidas las obligaciones debidamente documentados.
+I. Realizados los actos o cumplidas las obligaciones debidamente documentados.
 
-Si se trata de depósitos constituidos por interesados en la venta de bienes o por contratos de obra pública, en concursos en los que no resulten beneficiados, con la adjudicación de los bienes o del contrato respectivo.
+II. Si se trata de depósitos constituidos por interesados en la venta de bienes o por contratos de obra pública, en concursos en los que no resulten beneficiados, con la adjudicación de los bienes o del contrato respectivo.
 
-En cualquier otro caso previsto en las disposiciones legales.
+III. En cualquier otro caso previsto en las disposiciones legales.
 
 Los Organismos Públicos del Ejecutivo, deberán requerir por escrito la cancelación de la fianza, acompañando en copia certificada por duplicado todos y cada uno de los documentos que acrediten el debido cumplimiento de la obligación afianzada, precisados en las disposiciones administrativas que al efecto se expidan.
 
@@ -7315,13 +7315,13 @@ Para la sustitución de las fianzas en los contratos de obra pública y de adqui
 
 Si las fianzas se otorgaron con motivo de obligaciones contractuales, concursos de obras y adquisiciones, autorizaciones, prórrogas, permisos o por otro tipo de obligaciones no fiscales, en caso de incumplimiento del deudor, la autoridad que tenga a su cargo el control o vigilancia de la obligación o adeudo garantizado, integrará debidamente el expediente relativo a la garantía para su efectividad, de conformidad con las reglas administrativas, con las originales o copias certificadas de los documentos que a continuación se indican:
 
-Determinante del crédito u obligación garantizada.
+I. Determinante del crédito u obligación garantizada.
 
-Constitutivo de la garantía.
+II. Constitutivo de la garantía.
 
-Justificación de la exigibilidad de la garantía.
+III. Justificación de la exigibilidad de la garantía.
 
-Cualquier otro que motive la efectividad de la garantía de conformidad con las normas de carácter administrativo que emita la Procuraduría Fiscal.
+IV. Cualquier otro que motive la efectividad de la garantía de conformidad con las normas de carácter administrativo que emita la Procuraduría Fiscal.
 
 ###### Artículo 470.
 
@@ -7335,9 +7335,9 @@ La Procuraduría Fiscal, ejecutará y vigilará que los requerimientos de pago p
 
 Para realizar el cobro de las fianzas, la Procuraduría Fiscal, podrá optar por cualquiera de los procedimientos que a continuación se señalan:
 
-Procedimiento Administrativo de Ejecución establecido en los artículo (sic) 282 y 283, de la Ley Federal de Instituciones de Seguros y Fianzas.
+I. Procedimiento Administrativo de Ejecución establecido en los artículo (sic) 282 y 283, de la Ley Federal de Instituciones de Seguros y Fianzas.
 
-Demanda ante los Tribunales Competentes.
+II. Demanda ante los Tribunales Competentes.
 
 ###### Artículo 473.
 
@@ -7393,17 +7393,17 @@ La Secretaría establecerá las normas en materia de Contabilidad Gubernamental 
 
 Los Organismos Públicos para la integración de la información financiera relativa a los recursos federales transferidos, deben observar lo siguiente:
 
-Mantener registros específicos de cada fondo, programa o convenio debidamente actualizados, identificados y controlados, así como la documentación original que justifique y compruebe el gasto incurrido. Dicha documentación se presentará a los órganos competentes de control y fiscalización que la soliciten.
+I. Mantener registros específicos de cada fondo, programa o convenio debidamente actualizados, identificados y controlados, así como la documentación original que justifique y compruebe el gasto incurrido. Dicha documentación se presentará a los órganos competentes de control y fiscalización que la soliciten.
 
-Cancelar la documentación comprobatoria del egreso, con la leyenda "Operado", identificándose con el nombre del fondo de aportaciones, programa o convenio respectivo.
+II. Cancelar la documentación comprobatoria del egreso, con la leyenda "Operado", identificándose con el nombre del fondo de aportaciones, programa o convenio respectivo.
 
-Realizar en términos de la normatividad que emita el CONAC, el registro contable, presupuestario y patrimonial de las operaciones realizadas con los recursos federales conforme a los momentos contables y clasificaciones de programas y fuentes de financiamiento.
+III. Realizar en términos de la normatividad que emita el CONAC, el registro contable, presupuestario y patrimonial de las operaciones realizadas con los recursos federales conforme a los momentos contables y clasificaciones de programas y fuentes de financiamiento.
 
-Dentro del registro contable a que se refiere la fracción anterior, concentrar en un solo apartado todas las obligaciones de garantía o pago causante de deuda pública u otros pasivos de cualquier naturaleza, con contrapartes, proveedores, contratistas y acreedores, incluyendo la disposición de bienes o expectativa de derechos sobre estos, contraídos directamente o a través de cualquier instrumento jurídico, considerado o no dentro de la estructura orgánica de la administración pública correspondiente, y la celebración de actos jurídicos análogos a los anteriores y sin perjuicio de que dichas obligaciones tengan como propósito canje o refinanciamiento de otras o de que sea considerado o no como deuda pública en los ordenamientos aplicables.
+IV. Dentro del registro contable a que se refiere la fracción anterior, concentrar en un solo apartado todas las obligaciones de garantía o pago causante de deuda pública u otros pasivos de cualquier naturaleza, con contrapartes, proveedores, contratistas y acreedores, incluyendo la disposición de bienes o expectativa de derechos sobre estos, contraídos directamente o a través de cualquier instrumento jurídico, considerado o no dentro de la estructura orgánica de la administración pública correspondiente, y la celebración de actos jurídicos análogos a los anteriores y sin perjuicio de que dichas obligaciones tengan como propósito canje o refinanciamiento de otras o de que sea considerado o no como deuda pública en los ordenamientos aplicables.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2017*
 
-Coadyuvar con la fiscalización de los recursos públicos federales, conforme a lo establecido en la Ley de Fiscalización y Rendición de Cuentas de la Federación. Para ello, (sic) Auditoría Superior de la Federación verificará que los recursos federales que se reciban el Estado y los Municipios, se ejerzan conforme a los calendarios previstos y de acuerdo con las disposiciones aplicables.
+V. Coadyuvar con la fiscalización de los recursos públicos federales, conforme a lo establecido en la Ley de Fiscalización y Rendición de Cuentas de la Federación. Para ello, (sic) Auditoría Superior de la Federación verificará que los recursos federales que se reciban el Estado y los Municipios, se ejerzan conforme a los calendarios previstos y de acuerdo con las disposiciones aplicables.
 
 ###### Artículo 478.
 
@@ -7471,19 +7471,19 @@ La Secretaría de la Honestidad y Función Pública y el Órgano de Fiscalizaci�
 
 Los Organismos Públicos que reciban recursos federalizados deben presentar información relativa al Fondo de Aportaciones para la Educación Tecnológica y de Adultos, conforme a lo siguiente:
 
-Entregar a la Secretaría de Educación Pública del Gobierno Federal, de manera trimestral, a más tardar dentro de los veinte días naturales siguientes a la terminación del trimestre correspondiente, así como publicar en su respectiva página de Internet, la siguiente información:
+I. Entregar a la Secretaría de Educación Pública del Gobierno Federal, de manera trimestral, a más tardar dentro de los veinte días naturales siguientes a la terminación del trimestre correspondiente, así como publicar en su respectiva página de Internet, la siguiente información:
 
-El número total del personal comisionado y con licencia, con nombres, tipo de plaza, número de horas, funciones específicas, claves de pago, fecha de inicio y conclusión de la comisión o licencia, así como el centro de trabajo de origen y destino.
+a) El número total del personal comisionado y con licencia, con nombres, tipo de plaza, número de horas, funciones específicas, claves de pago, fecha de inicio y conclusión de la comisión o licencia, así como el centro de trabajo de origen y destino.
 
-Los pagos realizados durante el período correspondiente por concepto de pagos retroactivos hasta por cuarenta y cinco días naturales, siempre y cuando se acredite la asistencia del personal beneficiario durante dicho período en la plaza respectiva, debiendo precisar el tipo de plaza y el período que comprende.
+b) Los pagos realizados durante el período correspondiente por concepto de pagos retroactivos hasta por cuarenta y cinco días naturales, siempre y cuando se acredite la asistencia del personal beneficiario durante dicho período en la plaza respectiva, debiendo precisar el tipo de plaza y el período que comprende.
 
-Las cifras de matrícula escolar, correspondiente al inicio del ciclo escolar, durante el primer semestre del año.
+c) Las cifras de matrícula escolar, correspondiente al inicio del ciclo escolar, durante el primer semestre del año.
 
-El número, tipo de plazas docentes, administrativas y directivas, y número de horas, de educación tecnológica y de adultos, por escuela, determinando aquéllas que cuentan con registro en la Secretaría de Educación Pública del Gobierno Federal y las que solo cuenten con registro en el Estado, y en su caso, aquéllas que tienen en ambas.
+d) El número, tipo de plazas docentes, administrativas y directivas, y número de horas, de educación tecnológica y de adultos, por escuela, determinando aquéllas que cuentan con registro en la Secretaría de Educación Pública del Gobierno Federal y las que solo cuenten con registro en el Estado, y en su caso, aquéllas que tienen en ambas.
 
-Actualizar, a más tardar el último día hábil de julio, el registro de la totalidad del personal federalizado, sin importar su situación de ocupación o vacante, por centro de trabajo, con el nombre de cada trabajador y su respectiva Clave Única de Registro de Población y Registro Federal de Contribuyentes con homoclave, así como la función que desempeña.
+e) Actualizar, a más tardar el último día hábil de julio, el registro de la totalidad del personal federalizado, sin importar su situación de ocupación o vacante, por centro de trabajo, con el nombre de cada trabajador y su respectiva Clave Única de Registro de Población y Registro Federal de Contribuyentes con homoclave, así como la función que desempeña.
 
-Y demás información en los términos del artículo 73 de la Ley General de Contabilidad Gubernamental.
+f) Y demás información en los términos del artículo 73 de la Ley General de Contabilidad Gubernamental.
 
 La Secretaría de Educación Pública del Gobierno Federal, dará acceso al sistema establecido para el registro del personal federalizado, para efectos de consulta a las instancias locales y federales de control, evaluación y fiscalización que así lo soliciten.
 
@@ -7493,15 +7493,15 @@ La Secretaría de Educación Pública del Gobierno Federal, analizará la inform
 
 Los Organismos Públicos que reciban recursos federalizados, deben presentar información relativa a las aportaciones federales en materia de salud, conforme a lo siguiente:
 
-Publicar en sus respectivas páginas de Internet y entregar a la Secretaría de Salud del Gobierno Federal, de manera trimestral la siguiente información:
+I. Publicar en sus respectivas páginas de Internet y entregar a la Secretaría de Salud del Gobierno Federal, de manera trimestral la siguiente información:
 
-El número total, nombres, códigos de plaza y funciones específicas del personal comisionado, centro de trabajo de la comisión, así como el período de duración de la comisión.
+a) El número total, nombres, códigos de plaza y funciones específicas del personal comisionado, centro de trabajo de la comisión, así como el período de duración de la comisión.
 
-Los pagos realizados durante el período correspondiente por concepto de pagos retroactivos, los cuales no podrán ser superiores a 45 días naturales, siempre y cuando se acredite la asistencia del personal beneficiario durante dicho período en la plaza respectiva, debiendo precisar el tipo de plaza y el período que comprende.
+b) Los pagos realizados durante el período correspondiente por concepto de pagos retroactivos, los cuales no podrán ser superiores a 45 días naturales, siempre y cuando se acredite la asistencia del personal beneficiario durante dicho período en la plaza respectiva, debiendo precisar el tipo de plaza y el período que comprende.
 
-Los pagos realizados, diferentes al costo asociado a la plaza, incluyendo nombres, códigos, unidad o centro de trabajo del personal al que se le cubren las remuneraciones con cargo al fondo federal respectivo.
+c) Los pagos realizados, diferentes al costo asociado a la plaza, incluyendo nombres, códigos, unidad o centro de trabajo del personal al que se le cubren las remuneraciones con cargo al fondo federal respectivo.
 
-Y demás información en los términos del artículo 74 de la Ley General de Contabilidad Gubernamental.
+d) Y demás información en los términos del artículo 74 de la Ley General de Contabilidad Gubernamental.
 
 La Secretaría de Salud del Gobierno Federal analizará la información proporcionada y comunicará sobre los casos en los que se encuentren diferencias, de tal manera que dichos órdenes de gobierno subsanen las mismas antes de terminar el primer mes del trimestre consecutivo al reportado.
 
@@ -7519,33 +7519,33 @@ Los municipios, y en su caso, la Secretaría, previo Convenio de Colaboración A
 
 Los Organismos Públicos incluirán en los reportes periódicos, a que se refiere el artículo 46 de la Ley General de Contabilidad Gubernamental y difundirán en Internet la información relativa a los fondos de ayuda federal para la seguridad pública, incluyendo lo siguiente:
 
-La información sobre el ejercicio, destino y cumplimiento de los indicadores de desempeño de los programas beneficiados con los recursos de los fondos.
+I. La información sobre el ejercicio, destino y cumplimiento de los indicadores de desempeño de los programas beneficiados con los recursos de los fondos.
 
-Las disponibilidades financieras con que, en su caso, cuenten con recursos de los fondos correspondientes a otros ejercicios fiscales.
+II. Las disponibilidades financieras con que, en su caso, cuenten con recursos de los fondos correspondientes a otros ejercicios fiscales.
 
-El presupuesto comprometido, devengado y pagado correspondiente al ejercicio fiscal. La información sobre el destino de los recursos debe estar claramente asociada con los objetivos de las estrategias definidas por el Consejo Nacional de Seguridad Pública.
+III. El presupuesto comprometido, devengado y pagado correspondiente al ejercicio fiscal. La información sobre el destino de los recursos debe estar claramente asociada con los objetivos de las estrategias definidas por el Consejo Nacional de Seguridad Pública.
 
 ###### Artículo 491.
 
 Los Organismos Públicos, y en su caso, la Secretaría observando lo establecido en el artículo 56 de la Ley General de Contabilidad Gubernamental, publicarán e incluirán en los informes trimestrales a que se refieren los artículos 48 de la Ley de Coordinación Fiscal, y 46 y 47 de la Ley General de Contabilidad Gubernamental, la información relativa a las características de las obligaciones a que se refieren los artículos 37, 47 fracción II y 50 de la Ley de Coordinación Fiscal, especificando lo siguiente:
 
-Tipo de obligación.
+I. Tipo de obligación.
 
-Fin, destino y objeto.
+II. Fin, destino y objeto.
 
-Acreedor, proveedor o contratista.
+III. Acreedor, proveedor o contratista.
 
-Importe total.
+IV. Importe total.
 
-Importe y porcentaje del total que se paga o garantiza con los recursos de dichos fondos.
+V. Importe y porcentaje del total que se paga o garantiza con los recursos de dichos fondos.
 
-Plazo.
+VI. Plazo.
 
-Tasa a la que, en su caso, esté sujeta.
+VII. Tasa a la que, en su caso, esté sujeta.
 
-Por cuanto hace a las obligaciones previstas en el artículo 47 fracción II de la Ley de Coordinación Fiscal, el Estado y los municipios, además deben especificar lo siguiente:
+VIII. Por cuanto hace a las obligaciones previstas en el artículo 47 fracción II de la Ley de Coordinación Fiscal, el Estado y los municipios, además deben especificar lo siguiente:
 
-En el caso de amortizaciones:
+a) En el caso de amortizaciones:
 
 1\. La reducción del saldo de su deuda pública bruta total con motivo de cada una de las amortizaciones a que se refiere este artículo, con relación al registrado al 31 de diciembre del ejercicio fiscal anterior.
 
@@ -7553,7 +7553,7 @@ En el caso de amortizaciones:
 
 3\. Un comparativo de la relación deuda pública bruta total a ingresos propios del Estado o municipio, según corresponda, entre el 31 de diciembre del ejercicio fiscal anterior y la fecha de la amortización.
 
-El tipo de operación de saneamiento financiero que en su caso, hayan realizado, incluyendo la relativa a la fracción III del artículo 47 de la Ley de Coordinación Fiscal.
+b) El tipo de operación de saneamiento financiero que en su caso, hayan realizado, incluyendo la relativa a la fracción III del artículo 47 de la Ley de Coordinación Fiscal.
 
 Los datos del producto interno bruto y los ingresos propios del Estado y municipios mencionados en la fracción anterior, que se utilicen como referencia, deben ser los más recientes a la fecha del informe, que hayan emitido el Instituto Nacional de Estadística y Geografía o la Secretaría de Hacienda y Crédito Público.
 

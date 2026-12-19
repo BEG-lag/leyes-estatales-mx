@@ -310,11 +310,11 @@ MAYORÍA DE EDAD. La mayoría de edad comienza a los dieciocho años cumplidos. 
 
 INCAPACIDAD NATURAL Y LEGAL. Tienen incapacidad natural y legal:
 
-Los menores de edad;
+I. Los menores de edad;
 
-Los mayores de edad disminuidos o perturbados en su inteligencia, aunque tengan intervalos lúcidos; y aquellos que padezcan alguna afección originada por enfermedad o deficiencia persistente de carácter físico, psicológico o sensorial o por la adicción a substancias tóxicas como el alcohol, los psicotrópicos o los estupefacientes; siempre que debido a la limitación, o la alteración en la inteligencia que esto les provoque, no puedan gobernarse por sí mismos, o manifestar su voluntad por algún medio; y
+II. Los mayores de edad disminuidos o perturbados en su inteligencia, aunque tengan intervalos lúcidos; y aquellos que padezcan alguna afección originada por enfermedad o deficiencia persistente de carácter físico, psicológico o sensorial o por la adicción a substancias tóxicas como el alcohol, los psicotrópicos o los estupefacientes; siempre que debido a la limitación, o la alteración en la inteligencia que esto les provoque, no puedan gobernarse por sí mismos, o manifestar su voluntad por algún medio; y
 
-Las demás personas que señala la Ley.
+III. Las demás personas que señala la Ley.
 
 ###### Artículo 7.
 
@@ -354,19 +354,19 @@ DOMICILIO LEGAL DE LA PERSONA INDIVIDUAL. El domicilio legal de una persona es e
 
 DIVERSAS CLASES DE DOMICILIO LEGAL. Se reputa domicilio legal:
 
-Del menor de edad no emancipado, el de la persona a cuya patria potestad está sujeto;
+I. Del menor de edad no emancipado, el de la persona a cuya patria potestad está sujeto;
 
-Del menor que no esté bajo la patria potestad y del mayor incapacitado, el de su tutor;
+II. Del menor que no esté bajo la patria potestad y del mayor incapacitado, el de su tutor;
 
-De los militares en servicio activo, el lugar en que están destinados;
+III. De los militares en servicio activo, el lugar en que están destinados;
 
-De los servidores públicos, el lugar donde desempeñan sus funciones por más de seis meses. Los que por tiempo menor desempeñen alguna comisión no adquirirán domicilio en el lugar donde la cumplen, sino que conservarán su domicilio anterior;
+IV. De los servidores públicos, el lugar donde desempeñan sus funciones por más de seis meses. Los que por tiempo menor desempeñen alguna comisión no adquirirán domicilio en el lugar donde la cumplen, sino que conservarán su domicilio anterior;
 
-De los sentenciados a sufrir una pena privativa de la libertad por más de seis meses, la población en que la extingan por lo que toca a las relaciones jurídicas posteriores a la condena; en cuanto a las relaciones anteriores, los sentenciados conservarán el último domicilio que hayan tenido;
+V. De los sentenciados a sufrir una pena privativa de la libertad por más de seis meses, la población en que la extingan por lo que toca a las relaciones jurídicas posteriores a la condena; en cuanto a las relaciones anteriores, los sentenciados conservarán el último domicilio que hayan tenido;
 
-En el caso de menores incapaces abandonados, el que resulte conforme a las circunstancias previstas en el artículo 9 de este Ordenamiento Legal; y
+VI. En el caso de menores incapaces abandonados, el que resulte conforme a las circunstancias previstas en el artículo 9 de este Ordenamiento Legal; y
 
-De los cónyuges, aquél en el cual éstos vivan de común acuerdo, sin perjuicio del derecho de cada cónyuge de fijar su domicilio en la forma prevista en el artículo 9 de este Código.
+VII. De los cónyuges, aquél en el cual éstos vivan de común acuerdo, sin perjuicio del derecho de cada cónyuge de fijar su domicilio en la forma prevista en el artículo 9 de este Código.
 
 ###### Artículo 12.
 
@@ -386,17 +386,17 @@ FORMACIÓN DEL NOMBRE DE LAS PERSONAS JURÍDICAS INDIVIDUALES. El nombre es el a
 
 Para la asignación del nombre propio, se observará lo siguiente:
 
-No podrá integrarse por más de tres sustantivos;
+I. No podrá integrarse por más de tres sustantivos;
 
-No podrá integrarse por adjetivos;
+II. No podrá integrarse por adjetivos;
 
-No se constituirá con palabras denigrantes de la personalidad;
+III. No se constituirá con palabras denigrantes de la personalidad;
 
-No se emplearán apodos;
+IV. No se emplearán apodos;
 
-No podrá constituirse con números, y
+V. No podrá constituirse con números, y
 
-No podrá constituirse con diminutivos.
+VI. No podrá constituirse con diminutivos.
 
 ###### Artículo 15.
 
@@ -562,11 +562,11 @@ En caso de disolución de concubinato o matrimonio, los alimentos se otorgarán 
 
 OBLIGACIÓN ALIMENTARIA DE LOS ASCENDIENTES.- Los padres están obligados a dar alimentos a sus hijos, se exceptúa de esta obligación a los padres y quienes ejerzan la patria potestad cuando se encuentren imposibilitados de otorgarlos, siempre que lo anterior este fehacientemente acreditado, cuando se acredite alguno de los siguientes supuestos:
 
-(SIC) Padezcan alguna enfermedad grave e incurable que les impida ejecutar un trabajo;
+IV. (SIC) Padezcan alguna enfermedad grave e incurable que les impida ejecutar un trabajo;
 
-Se encuentren inhabilitados físicamente para el trabajo, o
+V. Se encuentren inhabilitados físicamente para el trabajo, o
 
-Enfrenten un obstáculo absoluto para satisfacer las necesidades de los acreedores alimentarios. Para este supuesto, en ningún caso, la falta de trabajo se tendrá como obstáculo o imposibilidad absoluta.
+VI. Enfrenten un obstáculo absoluto para satisfacer las necesidades de los acreedores alimentarios. Para este supuesto, en ningún caso, la falta de trabajo se tendrá como obstáculo o imposibilidad absoluta.
 
 A falta o por imposibilidad de los padres, la obligación recae en los demás ascendientes por ambas líneas que estuvieren más próximos en grado.
 
@@ -662,15 +662,15 @@ Si sólo algunos tuvieren posibilidad, entre ellos se repartirá el importe de l
 
 PERSONAS FACULTADAS PARA EJERCITAR LA PRETENSIÓN DE ASEGURAMIENTO DE ALIMENTOS. Tienen pretensión para pedir el aseguramiento de alimentos:
 
-El acreedor alimentario;
+I. El acreedor alimentario;
 
-El ascendiente que le tenga bajo su patria potestad;
+II. El ascendiente que le tenga bajo su patria potestad;
 
-El tutor del acreedor alimentario;
+III. El tutor del acreedor alimentario;
 
-Los hermanos y demás parientes colaterales dentro del cuarto grado; y
+IV. Los hermanos y demás parientes colaterales dentro del cuarto grado; y
 
-El Ministerio Público.
+V. El Ministerio Público.
 
 ###### Artículo 52.
 
@@ -692,27 +692,27 @@ CESE DE LA OBLIGACIÓN ALIMENTARIA. Cesa la obligación de dar alimentos:
 
 *REFORMADA, P.O. 21 DE ABRIL DE 2021*
 
-En tanto el que la tiene se encuentre en imposibilidad absoluta para otorgarlos;
+I. En tanto el que la tiene se encuentre en imposibilidad absoluta para otorgarlos;
 
 *REFORMADA, P.O. 24 DE JUNIO DE 2015*
 
-Cuando el acreedor alimentario deja de necesitar los alimentos. La obligación subsiste en caso de incapacidad o por continuación de los estudios del acreedor alimentario, en este caso hasta los veinticinco años;
+II. Cuando el acreedor alimentario deja de necesitar los alimentos. La obligación subsiste en caso de incapacidad o por continuación de los estudios del acreedor alimentario, en este caso hasta los veinticinco años;
 
 *REFORMADA, P.O. 18 DE NOVIEMBRE DE 2020*
 
-En caso de delito, conducta antisocial, o daños graves, calificados por el juez inferidos intencionalmente por el acreedor alimentario contra el que deba prestarlos, el que haya incurrido en conductas de violencia familiar como lo marca el artículo 24 de este Código, debidamente demostradas ante la autoridad correspondiente.
+III. En caso de delito, conducta antisocial, o daños graves, calificados por el juez inferidos intencionalmente por el acreedor alimentario contra el que deba prestarlos, el que haya incurrido en conductas de violencia familiar como lo marca el artículo 24 de este Código, debidamente demostradas ante la autoridad correspondiente.
 
 *REFORMADA, P.O. 24 DE JUNIO DE 2015*
 
-Cuando la necesidad de los alimentos dependa de la conducta delictuosa, ilícita o viciosa del acreedor alimentario mientras subsistan esas causas;
+IV. Cuando la necesidad de los alimentos dependa de la conducta delictuosa, ilícita o viciosa del acreedor alimentario mientras subsistan esas causas;
 
 *REFORMADA, P.O. 24 DE JUNIO DE 2015*
 
-Si el acreedor alimentario, sin conocimiento del que deba dar los alimentos, abandona la casa de éste sin justificación, y
+V. Si el acreedor alimentario, sin conocimiento del que deba dar los alimentos, abandona la casa de éste sin justificación, y
 
 *REFORMADA, P.O. 24 DE JUNIO DE 2015*
 
-Por muerte del acreedor alimentario.
+VI. Por muerte del acreedor alimentario.
 
 *REFORMADO, P.O. 9 DE MARZO DE 2016*
 
@@ -752,13 +752,13 @@ CONTINUIDAD DE LA OBLIGACIÓN DE DAR ALIMENTOS A CARGO DEL CÓNYUGE SEPARADO. El
 
 SUJETOS DE LA EMANCIPACIÓN. Los varones y las mujeres mayores de dieciséis años y menores de dieciocho años, sujetos a patria potestad o a tutela, podrán emanciparse por las siguientes causas:
 
-(DEROGADA, P.O. 17 DE AGOSTO DE 2016)
+I. (DEROGADA, P.O. 17 DE AGOSTO DE 2016)
 
-A solicitud del menor, si demuestra su buena conducta y su aptitud para el buen manejo de sus intereses
+II. A solicitud del menor, si demuestra su buena conducta y su aptitud para el buen manejo de sus intereses
 
-Por concesión de los padres siempre que el sujeto demuestre su buena conducta y su aptitud para el buen manejo de sus intereses
+III. Por concesión de los padres siempre que el sujeto demuestre su buena conducta y su aptitud para el buen manejo de sus intereses
 
-Por concesión del tutor, siempre que el sujeto demuestre su buena conducta y su aptitud para el buen manejo de sus intereses.
+IV. Por concesión del tutor, siempre que el sujeto demuestre su buena conducta y su aptitud para el buen manejo de sus intereses.
 
 *ADICIONADO, P.O. 15 DE AGOSTO DE 2007*
 
@@ -880,75 +880,75 @@ CLASES DE IMPEDIMENTOS.
 
 Existen dos clases de impedimentos:
 
-Los dispensables que consisten en una prohibición de contraer matrimonio, pero si se celebra es susceptible de convalidación y confirmación.
+I. Los dispensables que consisten en una prohibición de contraer matrimonio, pero si se celebra es susceptible de convalidación y confirmación.
 
-Los no dispensables, prohíben gravemente contraer matrimonio e impiden su validez.
+II. Los no dispensables, prohíben gravemente contraer matrimonio e impiden su validez.
 
 ###### Artículo 77.
 
 IMPEDIMENTOS NO DISPENSABLES. Son impedimentos no dispensables:
 
-La incapacidad permanente.
+I. La incapacidad permanente.
 
-El parentesco de consanguinidad sin limitación de grado en la línea recta ascendente o descendente.
+II. El parentesco de consanguinidad sin limitación de grado en la línea recta ascendente o descendente.
 
-El parentesco en la línea colateral igual.
+III. El parentesco en la línea colateral igual.
 
-El parentesco por afinidad en la línea recta, ascendente o descendente.
+IV. El parentesco por afinidad en la línea recta, ascendente o descendente.
 
-Haber sido autor o cómplice de homicidio o atentado contra la vida de uno de los cónyuges, para casarse con el otro.
+V. Haber sido autor o cómplice de homicidio o atentado contra la vida de uno de los cónyuges, para casarse con el otro.
 
 *REFORMADA, P.O. 1 DE NOVIEMBRE DE 2017*
 
-El consentimiento obtenido por error;
+VI. El consentimiento obtenido por error;
 
-(DEROGADA, P.O. 24 DE ABRIL DE 2020)
+VII. (DEROGADA, P.O. 24 DE ABRIL DE 2020)
 
-El tutor no puede contraer matrimonio con su pupila.
+VIII. El tutor no puede contraer matrimonio con su pupila.
 
-El adoptante no puede contraer matrimonio con el adoptado.
+IX. El adoptante no puede contraer matrimonio con el adoptado.
 
-(DEROGADA, P.O. 1 DE NOVIEMBRE DE 2017)
+X. (DEROGADA, P.O. 1 DE NOVIEMBRE DE 2017)
 
-(DEROGADA, P.O. 27 DE MAYO DE 2015)
+XI. (DEROGADA, P.O. 27 DE MAYO DE 2015)
 
 *REFORMADA, P.O. 4 DE SEPTIEMBRE DE 2024*
 
-La Violencia, violencia familiar determinada por sentencia firme o miedo graves;
+XII. La Violencia, violencia familiar determinada por sentencia firme o miedo graves;
 
-La embriaguez habitual, o el uso ilegal y persistente de drogas estupefacientes y psicotrópicas;
+XIII. La embriaguez habitual, o el uso ilegal y persistente de drogas estupefacientes y psicotrópicas;
 
-(DEROGADA, P.O. 1 DE NOVIEMBRE DE 2017)
+XIV. (DEROGADA, P.O. 1 DE NOVIEMBRE DE 2017)
 
 *REFORMADA, P.O. 28 DE FEBRERO DE 2024*
 
-Encontrarse afectado por enfermedad mental incurable que lo prive del juicio o del uso de la razón;
+XV. Encontrarse afectado por enfermedad mental incurable que lo prive del juicio o del uso de la razón;
 
 *REFORMADA, P.O. 17 DE AGOSTO DE 2016*
 
-La falta de edad requerida por la Ley;
+XVI. La falta de edad requerida por la Ley;
 
-El matrimonio subsistente con persona distinta de aquella con quien se pretende contraer; y
+XVII. El matrimonio subsistente con persona distinta de aquella con quien se pretende contraer; y
 
-Las demás que señale este Código.
+XVIII. Las demás que señale este Código.
 
 ###### Artículo 78.
 
 IMPEDIMENTOS DISPENSABLES. Son impedimentos dispensables:
 
-(DEROGADA, P.O. 17 DE AGOSTO DE 2016)
+I. (DEROGADA, P.O. 17 DE AGOSTO DE 2016)
 
 *ADICIONADA, P.O. 4 DE SEPTIEMBRE DE 2024*
 
-Estar inscrito en el Registro Nacional de Obligaciones Alimentarias, ante lo cual, el oficial del Registro Civil solicitará a los contrayentes el certificado de no inscripción en dicho registro mencionando la situación que guardan respecto de las obligaciones que tiene y si, aun así, manifiesten su consentimiento para contraer matrimonio, se procederá a realizarlo;
+II. Estar inscrito en el Registro Nacional de Obligaciones Alimentarias, ante lo cual, el oficial del Registro Civil solicitará a los contrayentes el certificado de no inscripción en dicho registro mencionando la situación que guardan respecto de las obligaciones que tiene y si, aun así, manifiesten su consentimiento para contraer matrimonio, se procederá a realizarlo;
 
 *REFORMADA, P.O. 24 DE ABRIL DE 2020*
 
-El parentesco en la línea colateral desigual la cual comprende sólo a los tíos y sobrinos en el tercer grado, conforme a las reglas de los artículos 72 y 73 de este Código; y
+III. El parentesco en la línea colateral desigual la cual comprende sólo a los tíos y sobrinos en el tercer grado, conforme a las reglas de los artículos 72 y 73 de este Código; y
 
 *REFORMADA, P.O. 4 DE SEPTIEMBRE DE 2024*
 
-Padecer alguna enfermedad crónica e incurable que sea además contagiosa o hereditaria, cuando ambos contrayentes acrediten fehacientemente haber obtenido de institución o médico especialista, el conocimiento de los alcances, los efectos y la prevención de la enfermedad que sea motivo del impedimento y aun así, manifiesten su consentimiento para contraer matrimonio, se procederá a realizarlo.
+IV. Padecer alguna enfermedad crónica e incurable que sea además contagiosa o hereditaria, cuando ambos contrayentes acrediten fehacientemente haber obtenido de institución o médico especialista, el conocimiento de los alcances, los efectos y la prevención de la enfermedad que sea motivo del impedimento y aun así, manifiesten su consentimiento para contraer matrimonio, se procederá a realizarlo.
 
 ###### Artículo 79.
 
@@ -1102,41 +1102,41 @@ En este caso, la alteración que se haga de las capitulaciones deberá también 
 
 TERMINACIÓN DE LA SOCIEDAD CONYUGAL. La sociedad conyugal puede terminar durante el matrimonio:
 
-Por voluntad de los cónyuges;
+I. Por voluntad de los cónyuges;
 
-A petición de uno de ellos si el cónyuge administrador, por su notoria negligencia o torpe administración, amenaza arruinar al otro o disminuir considerablemente los bienes comunes. A menos que el cónyuge que se considere perjudicado pruebe su aptitud para administrar y solicite judicialmente tomarla a su cargo;
+II. A petición de uno de ellos si el cónyuge administrador, por su notoria negligencia o torpe administración, amenaza arruinar al otro o disminuir considerablemente los bienes comunes. A menos que el cónyuge que se considere perjudicado pruebe su aptitud para administrar y solicite judicialmente tomarla a su cargo;
 
-A solicitud de alguno de los cónyuges, cuando el consorte administrador haga cesión de sus bienes pertenecientes a la sociedad a sus acreedores personales o sea declarado en concurso o quiebra;
+III. A solicitud de alguno de los cónyuges, cuando el consorte administrador haga cesión de sus bienes pertenecientes a la sociedad a sus acreedores personales o sea declarado en concurso o quiebra;
 
-Por la disolución del matrimonio;
+IV. Por la disolución del matrimonio;
 
 *REFORMADA, P.O. 6 DE JULIO DE 2022*
 
-Por la sentencia de Declaración Especial de Ausencia del cónyuge a menos que se haya pactado lo contrario en las capitulaciones matrimoniales o regrese el cónyuge ausente; y,
+V. Por la sentencia de Declaración Especial de Ausencia del cónyuge a menos que se haya pactado lo contrario en las capitulaciones matrimoniales o regrese el cónyuge ausente; y,
 
-Por muerte de uno de los cónyuges o por sentencia que declare la presunción de muerte.
+VI. Por muerte de uno de los cónyuges o por sentencia que declare la presunción de muerte.
 
 ###### Artículo 105.
 
 CONTENIDO DE LAS CAPITULACIONES DE LA SOCIEDAD CONYUGAL. Las capitulaciones matrimoniales en que se establezca la sociedad conyugal, deben contener:
 
-La lista detallada de los bienes inmuebles que cada consorte lleve a la sociedad, con expresión de su valor, sus antecedentes registrales y de los gravámenes que reporten;
+I. La lista detallada de los bienes inmuebles que cada consorte lleve a la sociedad, con expresión de su valor, sus antecedentes registrales y de los gravámenes que reporten;
 
-La lista especificada de los bienes muebles que cada consorte introduzca a la sociedad, con expresión de los documentos que acrediten la propiedad;
+II. La lista especificada de los bienes muebles que cada consorte introduzca a la sociedad, con expresión de los documentos que acrediten la propiedad;
 
-Nota pormenorizada de las deudas que tenga cada esposo al otorgarse las capitulaciones con expresión de si la sociedad ha de responder de ellas, o únicamente de las que se contraigan durante la sociedad, ya sea por ambos consortes o por cualquiera de ellos;
+III. Nota pormenorizada de las deudas que tenga cada esposo al otorgarse las capitulaciones con expresión de si la sociedad ha de responder de ellas, o únicamente de las que se contraigan durante la sociedad, ya sea por ambos consortes o por cualquiera de ellos;
 
-La declaración expresa de si la sociedad conyugal ha de comprender todos los bienes de cada consorte o sólo parte de ellos, precisando en este último caso cuáles son los bienes que hayan de entrar a la sociedad;
+IV. La declaración expresa de si la sociedad conyugal ha de comprender todos los bienes de cada consorte o sólo parte de ellos, precisando en este último caso cuáles son los bienes que hayan de entrar a la sociedad;
 
-La declaración explícita de si la sociedad conyugal ha de comprender todos los bienes de los consortes, o solamente sus productos. En ambos casos se determinará con toda claridad la parte que en los bienes o en sus productos corresponda a cada cónyuge;
+V. La declaración explícita de si la sociedad conyugal ha de comprender todos los bienes de los consortes, o solamente sus productos. En ambos casos se determinará con toda claridad la parte que en los bienes o en sus productos corresponda a cada cónyuge;
 
-La declaración de si el producto del trabajo de cada consorte corresponde exclusivamente al que lo ejecutó, o si debe dar participación de ese producto al otro consorte y en qué proporción;
+VI. La declaración de si el producto del trabajo de cada consorte corresponde exclusivamente al que lo ejecutó, o si debe dar participación de ese producto al otro consorte y en qué proporción;
 
-La declaración terminante acerca de quién debe ser el administrador de la sociedad, expresándose con claridad las facultades que se le conceden;
+VII. La declaración terminante acerca de quién debe ser el administrador de la sociedad, expresándose con claridad las facultades que se le conceden;
 
-La declaración acerca de si los bienes futuros que adquieran los cónyuges durante el matrimonio, pertenecen exclusivamente al adquirente, o si deben repartirse entre ellos y en qué proporción; y
+VIII. La declaración acerca de si los bienes futuros que adquieran los cónyuges durante el matrimonio, pertenecen exclusivamente al adquirente, o si deben repartirse entre ellos y en qué proporción; y
 
-Las bases para liquidar la sociedad.
+IX. Las bases para liquidar la sociedad.
 
 ###### Artículo 106.
 
@@ -1320,19 +1320,19 @@ HIPÓTESIS DE NO REVOCACIÓN Y REDUCCIÓN DE LAS DONACIONES ENTRE CÓNYUGES. Las
 
 OBJETOS QUE INTEGRAN EL PATRIMONIO DE FAMILIA. Pueden ser objeto del patrimonio de la familia alguno o varios de los siguientes bienes:
 
-La casa habitación de la familia así como los muebles de uso ordinario que no sean suntuarios;
+I. La casa habitación de la familia así como los muebles de uso ordinario que no sean suntuarios;
 
-Un lote de parcela cultivable;
+II. Un lote de parcela cultivable;
 
-Tratándose de familias campesinas, las semillas, la maquinaria, instrumentos y animales propios para el cultivo agrícola;
+III. Tratándose de familias campesinas, las semillas, la maquinaria, instrumentos y animales propios para el cultivo agrícola;
 
-En el caso de familias de artesanos, el equipo de trabajo, considerándose como tal, los instrumentos o aparatos útiles necesarios para el arte u oficio;
+IV. En el caso de familias de artesanos, el equipo de trabajo, considerándose como tal, los instrumentos o aparatos útiles necesarios para el arte u oficio;
 
-Tratándose de trabajadores del volante, el vehículo de su propiedad en que preste el servicio público de alquiler y el derecho a la concesión o permiso relativo cuando constituya la única fuente de sus ingresos;
+V. Tratándose de trabajadores del volante, el vehículo de su propiedad en que preste el servicio público de alquiler y el derecho a la concesión o permiso relativo cuando constituya la única fuente de sus ingresos;
 
-Los derechos patrimoniales de socio en las sociedades cooperativas y mutualistas; y
+VI. Los derechos patrimoniales de socio en las sociedades cooperativas y mutualistas; y
 
-En el caso de quienes presten servicios independientes, el equipo de trabajo, considerándose como tal los libros, aparatos, instrumentos y útiles propios para su ejercicio o estudio.
+VII. En el caso de quienes presten servicios independientes, el equipo de trabajo, considerándose como tal los libros, aparatos, instrumentos y útiles propios para su ejercicio o estudio.
 
 ###### Artículo 137.
 
@@ -1372,15 +1372,15 @@ INSCRIPCIÓN DEL PATRIMONIO FAMILIAR EN EL REGISTRO PÚBLICO. El miembro de la f
 
 Además, comprobará lo siguiente:
 
-Que es mayor de edad o que está emancipado;
+I. Que es mayor de edad o que está emancipado;
 
-Que está domiciliado en el lugar donde se quiere constituir el patrimonio;
+II. Que está domiciliado en el lugar donde se quiere constituir el patrimonio;
 
-La existencia de la familia a cuyo favor se va a constituir el patrimonio. La comprobación de los vínculos familiares se hará con las copias certificadas de las actas del Registro Civil;
+III. La existencia de la familia a cuyo favor se va a constituir el patrimonio. La comprobación de los vínculos familiares se hará con las copias certificadas de las actas del Registro Civil;
 
-Que son propiedad del constituyente los bienes destinados al patrimonio y que no reportan gravámenes fuera de las servidumbres; y
+IV. Que son propiedad del constituyente los bienes destinados al patrimonio y que no reportan gravámenes fuera de las servidumbres; y
 
-Que el valor de los bienes que van a constituir el patrimonio no exceda del fijado en el artículo anterior, según avalúo que al efecto se practique.
+V. Que el valor de los bienes que van a constituir el patrimonio no exceda del fijado en el artículo anterior, según avalúo que al efecto se practique.
 
 Las anotaciones e inscripciones que hagan las oficinas del Registro Público de la Propiedad y del Comercio con motivo del patrimonio familiar serán hechas sin costo alguno para los interesados.
 
@@ -1404,9 +1404,9 @@ PETICIÓN JUDICIAL PARA LA CONSTITUCIÓN DEL PATRIMONIO FAMILIAR. Cuando haya pe
 
 MEDIDAS PARA FAVORECER LA CONSTITUCIÓN DEL PATRIMONIO DE FAMILIA. Con el objeto de favorecer la formación del patrimonio de familia, se venderán a las personas que tengan capacidad legal y patrimonial para constituirlo y que quieran hacerlo, las propiedades que a continuación se expresan:
 
-Las pertenecientes al Estado de Morelos o a los Ayuntamientos, que no estén destinadas a un servicio público, ni sean de uso común; y
+I. Las pertenecientes al Estado de Morelos o a los Ayuntamientos, que no estén destinadas a un servicio público, ni sean de uso común; y
 
-Las que mediante expropiación o por cualquiera otro título, adquiera el Gobierno del Estado o los Municipios para destinarlas a tal fin.
+II. Las que mediante expropiación o por cualquiera otro título, adquiera el Gobierno del Estado o los Municipios para destinarlas a tal fin.
 
 La constitución del patrimonio de que trata este artículo, se sujetará a la tramitación administrativa que fijan los reglamentos respectivos. Aprobada la constitución del patrimonio el Juez ordenará que se inscriba en el Registro Público de la Propiedad.
 
@@ -1422,15 +1422,15 @@ OBLIGACIÓN DE UTILIZAR EL PATRIMONIO FAMILIAR PARA CUMPLIR CON SU FINALIDAD. Co
 
 EXTINCIÓN DEL PATRIMONIO FAMILIAR. El patrimonio de la familia se extingue cuando:
 
-Todos los beneficiarios cesen de tener derecho de percibir alimentos;
+I. Todos los beneficiarios cesen de tener derecho de percibir alimentos;
 
-Sin causa justificada la familia deje de habitar por un año la casa que deba servirle de morada, de cultivar por su cuenta y por dos años consecutivos la parcela que le esté anexa con excepción de lo previsto en la parte final de artículo anterior;
+II. Sin causa justificada la familia deje de habitar por un año la casa que deba servirle de morada, de cultivar por su cuenta y por dos años consecutivos la parcela que le esté anexa con excepción de lo previsto en la parte final de artículo anterior;
 
-Se demuestre que hay gran necesidad o notoria utilidad para la familia, de que el patrimonio quede extinguido;
+III. Se demuestre que hay gran necesidad o notoria utilidad para la familia, de que el patrimonio quede extinguido;
 
-Por causa de utilidad pública se expropien los bienes que lo forman; y
+IV. Por causa de utilidad pública se expropien los bienes que lo forman; y
 
-Tratándose del patrimonio formado con los bienes vendidos por las autoridades mencionadas en el artículo 147 de este Código, se declare judicialmente nula o rescindida la venta de esos bienes por dichas autoridades.
+V. Tratándose del patrimonio formado con los bienes vendidos por las autoridades mencionadas en el artículo 147 de este Código, se declare judicialmente nula o rescindida la venta de esos bienes por dichas autoridades.
 
 ###### Artículo 151.
 
@@ -1464,11 +1464,11 @@ INTERVENCIÓN DEL MINISTERIO PUBLICO EN ASUNTOS RELATIVOS AL PATRIMONIO FAMILIAR
 
 CAUSAS GENÉRICAS DE NULIDAD DE MATRIMONIO. Serán causa de nulidad de matrimonio:
 
-El error acerca de la persona con quien se contrae cuando entendiendo un cónyuge celebrar matrimonio con persona determinada, lo contrae con otra;
+I. El error acerca de la persona con quien se contrae cuando entendiendo un cónyuge celebrar matrimonio con persona determinada, lo contrae con otra;
 
-Que el matrimonio se haya celebrado concurriendo alguno de los impedimentos enumerados en los artículos 77 y 78 de este Código; y
+II. Que el matrimonio se haya celebrado concurriendo alguno de los impedimentos enumerados en los artículos 77 y 78 de este Código; y
 
-Que se haya celebrado en contravención a lo dispuesto en los artículos 456, 457, 462, 463, y 465 de este Ordenamiento.
+III. Que se haya celebrado en contravención a lo dispuesto en los artículos 456, 457, 462, 463, y 465 de este Ordenamiento.
 
 ###### Artículo 156.
 
@@ -1504,11 +1504,11 @@ NULIDAD POR TENTATIVA DE HOMICIDIO CONTRA UNO DE LOS CÓNYUGES. La pretensión d
 
 NULIDAD POR MIEDO Y VIOLENCIA. El miedo y la violencia serán causa de nulidad del matrimonio si concurren las circunstancias siguientes:
 
-Las previstas en el artículo 24 de este código.
+I. Las previstas en el artículo 24 de este código.
 
-Que el miedo haya sido causado o la violencia hecha al cónyuge o a la persona o personas que le tienen bajo su patria potestad o tutela al celebrarse el matrimonio; y
+II. Que el miedo haya sido causado o la violencia hecha al cónyuge o a la persona o personas que le tienen bajo su patria potestad o tutela al celebrarse el matrimonio; y
 
-Que uno u otra hayan subsistido al tiempo de celebrarse el matrimonio.
+III. Que uno u otra hayan subsistido al tiempo de celebrarse el matrimonio.
 
 La pretensión que nace de esas causas de nulidad sólo puede deducirse por el cónyuge agraviado dentro de sesenta días, a partir de la fecha en que cesó la violencia o intimidación.
 
@@ -1552,13 +1552,13 @@ Si ha habido mala fe de parte de ambos consortes, el matrimonio produce efectos 
 
 EFECTOS DE LA NULIDAD DEL MATRIMONIO SOBRE LAS DONACIONES ANTENUPCIALES. Declarada la nulidad del matrimonio, se observarán respecto de las donaciones antenupciales las reglas siguientes:
 
-Las hechas por un tercero a los cónyuges podrán ser revocadas;
+I. Las hechas por un tercero a los cónyuges podrán ser revocadas;
 
-Las que hizo el cónyuge inocente al culpable quedarán sin efecto y las cosas que fueron objeto de ellas se devolverán al donante con todos sus productos;
+II. Las que hizo el cónyuge inocente al culpable quedarán sin efecto y las cosas que fueron objeto de ellas se devolverán al donante con todos sus productos;
 
-Las hechas al inocente por el cónyuge que obró de mala fe quedarán subsistentes; y
+III. Las hechas al inocente por el cónyuge que obró de mala fe quedarán subsistentes; y
 
-Si los dos cónyuges procedieron de mala fe, las donaciones que se hayan hecho quedarán en favor de sus hijos. Si no los tienen, no podrán hacer los donantes reclamación alguna con motivo de la liberalidad.
+IV. Si los dos cónyuges procedieron de mala fe, las donaciones que se hayan hecho quedarán en favor de sus hijos. Si no los tienen, no podrán hacer los donantes reclamación alguna con motivo de la liberalidad.
 
 ###### Artículo 172.
 
@@ -1568,9 +1568,9 @@ GRAVIDEZ DE LA MUJER AL DECLARARSE LA NULIDAD DEL MATRIMONIO. Si al declararse l
 
 ILICITUD Y NULIDAD DEL MATRIMONIO. Es ilícito y, podrá ser causa de nulidad del matrimonio:
 
-Cuando se ha contraído estando pendiente la decisión de un impedimento que sea susceptible de dispensa; y
+I. Cuando se ha contraído estando pendiente la decisión de un impedimento que sea susceptible de dispensa; y
 
-Cuando no se ha otorgado la previa dispensa que requiere el artículo 82 y cuando se celebre sin que hayan transcurrido los términos fijados en los artículos 81 y 180 de este Código.
+II. Cuando no se ha otorgado la previa dispensa que requiere el artículo 82 y cuando se celebre sin que hayan transcurrido los términos fijados en los artículos 81 y 180 de este Código.
 
 En los casos anteriores, la nulidad sólo podrá ser exigida por el Ministerio Público y dentro del plazo de noventa días de celebrado el matrimonio.
 
@@ -1638,51 +1638,51 @@ POSIBILIDAD DE LOS DIVORCIADOS PARA CONTRAER NUEVAS NUPCIAS. Una vez que haya ca
 
 DERECHOS Y DEBERES DE LOS PADRES PARA CON LOS HIJOS. Las facultades que la Ley atribuye a los padres respecto de la persona y bienes de los hijos se les confieren a través de su ejercicio para que cumplan plenamente con los deberes que les imponen la paternidad y la maternidad, entre los cuales se encuentran los de proporcionar a los hijos:
 
-Un ambiente familiar y social propicio para lograr en condiciones normales el desarrollo espiritual y físico de éstos;
+I. Un ambiente familiar y social propicio para lograr en condiciones normales el desarrollo espiritual y físico de éstos;
 
-Una educación en los términos del artículo 43 de este ordenamiento;
+II. Una educación en los términos del artículo 43 de este ordenamiento;
 
-Una conducta positiva y respetable que sirva de ejemplo a éstos y coadyuve a realizar las finalidades de la paternidad y de la maternidad;
-
-*REFORMADA, P.O. 9 DE MARZO DE 2016*
-
-Los alimentos, conforme a lo dispuesto en el Capítulo III, Título Único, Libro Segundo de este Código;
+III. Una conducta positiva y respetable que sirva de ejemplo a éstos y coadyuve a realizar las finalidades de la paternidad y de la maternidad;
 
 *REFORMADA, P.O. 9 DE MARZO DE 2016*
 
-Una familia estable y solidaria de manera que constituya un medio adecuado para el desarrollo del amor y atenciones que requiere el desenvolvimiento de la personalidad de los hijos;
+IV. Los alimentos, conforme a lo dispuesto en el Capítulo III, Título Único, Libro Segundo de este Código;
+
+*REFORMADA, P.O. 9 DE MARZO DE 2016*
+
+V. Una familia estable y solidaria de manera que constituya un medio adecuado para el desarrollo del amor y atenciones que requiere el desenvolvimiento de la personalidad de los hijos;
 
 *ADICIONADA, P.O. 9 DE MARZO DE 2016*
 
-Impartir en consonancia con la evolución de sus facultades, dirección y orientación apropiada a niñas, niños y adolescentes, sin que ello pueda justificar limitación, vulneración o restricción alguna en el ejercicio de sus derechos;
+VI. Impartir en consonancia con la evolución de sus facultades, dirección y orientación apropiada a niñas, niños y adolescentes, sin que ello pueda justificar limitación, vulneración o restricción alguna en el ejercicio de sus derechos;
 
 *ADICIONADA, P.O. 9 DE MARZO DE 2016*
 
-Asegurar un entorno afectivo, comprensivo y sin violencia para el pleno, armonioso y libre desarrollo de su personalidad;
+VII. Asegurar un entorno afectivo, comprensivo y sin violencia para el pleno, armonioso y libre desarrollo de su personalidad;
 
 *ADICIONADA, P.O. 9 DE MARZO DE 2016*
 
-Fomentar en niñas, niños y adolescentes el respeto a todas las personas, así como el cuidado de los bienes propios, de la familia y de la comunidad, y el aprovechamiento de los recursos que se dispongan para su desarrollo integral;
+VIII. Fomentar en niñas, niños y adolescentes el respeto a todas las personas, así como el cuidado de los bienes propios, de la familia y de la comunidad, y el aprovechamiento de los recursos que se dispongan para su desarrollo integral;
 
 *ADICIONADA, P.O. 9 DE MARZO DE 2016*
 
-Protegerles contra toda forma de violencia, maltrato, perjuicio, daño, agresión, abuso, venta, trata de personas y explotación;
+IX. Protegerles contra toda forma de violencia, maltrato, perjuicio, daño, agresión, abuso, venta, trata de personas y explotación;
 
 *ADICIONADA, P.O. 9 DE MARZO DE 2016*
 
-Abstenerse de cualquier atentado contra su integridad física, psicológica o actos que menoscaben su desarrollo integral. El ejercicio de la patria potestad, la tutela o la guarda y custodia de niñas, niños y adolescentes no podrá ser justificación para incumplir la obligación prevista en la presente fracción;
+X. Abstenerse de cualquier atentado contra su integridad física, psicológica o actos que menoscaben su desarrollo integral. El ejercicio de la patria potestad, la tutela o la guarda y custodia de niñas, niños y adolescentes no podrá ser justificación para incumplir la obligación prevista en la presente fracción;
 
 *ADICIONADA, P.O. 9 DE MARZO DE 2016*
 
-Evitar conductas que puedan vulnerar el ambiente de respeto y generar violencia o rechazo en las relaciones entre niñas, niños y adolescentes, y de éstos con quienes ejercen la patria potestad, tutela o guarda y custodia, así como con los demás miembros de su familia;
+XI. Evitar conductas que puedan vulnerar el ambiente de respeto y generar violencia o rechazo en las relaciones entre niñas, niños y adolescentes, y de éstos con quienes ejercen la patria potestad, tutela o guarda y custodia, así como con los demás miembros de su familia;
 
 *ADICIONADA, P.O. 9 DE MARZO DE 2016*
 
-Considerar la opinión y preferencia de las niñas, niños y adolescentes para la toma de decisiones que les conciernan de manera directa conforme a su edad, desarrollo evolutivo, cognoscitivo y madurez; y
+XII. Considerar la opinión y preferencia de las niñas, niños y adolescentes para la toma de decisiones que les conciernan de manera directa conforme a su edad, desarrollo evolutivo, cognoscitivo y madurez; y
 
 *ADICIONADA, P.O. 9 DE MARZO DE 2016*
 
-Educar en el conocimiento y uso responsable de las tecnologías de la información y comunicación.
+XIII. Educar en el conocimiento y uso responsable de las tecnologías de la información y comunicación.
 
 ###### Artículo 181 BIS.
 
@@ -1696,15 +1696,15 @@ Las autoridades judiciales, administrativas y de asistencia social deberán adop
 
 Para el cumplimiento de este derecho, se deberán considerar las siguientes disposiciones:
 
-En los procedimientos de guarda, custodia o tutela, las autoridades jurisdiccionales deberán procurar que las hermanas y los hermanos permanezcan juntos, así como que se preserve el vínculo y la convivencia con las abuelas, los abuelos y demás redes familiares, salvo que existan razones debidamente fundadas que lo impidan.
+I. En los procedimientos de guarda, custodia o tutela, las autoridades jurisdiccionales deberán procurar que las hermanas y los hermanos permanezcan juntos, así como que se preserve el vínculo y la convivencia con las abuelas, los abuelos y demás redes familiares, salvo que existan razones debidamente fundadas que lo impidan.
 
-Cuando por causas justificadas los hermanos deban residir separados, la autoridad jurisdiccional establecerá régimen de visitas, comunicación o convivencia, que garantice el mantenimiento regular y significativo del vínculo fraterno familiar, así como la vinculación afectiva.
+II. Cuando por causas justificadas los hermanos deban residir separados, la autoridad jurisdiccional establecerá régimen de visitas, comunicación o convivencia, que garantice el mantenimiento regular y significativo del vínculo fraterno familiar, así como la vinculación afectiva.
 
-Las instituciones públicas o privadas encargadas del cuidado, acogimiento o resguardo de niñas, niños y adolescentes deberán implementar mecanismos que promuevan y faciliten la convivencia fraterna, incluyendo acompañamiento psicosocial y seguimiento institucional.
+III. Las instituciones públicas o privadas encargadas del cuidado, acogimiento o resguardo de niñas, niños y adolescentes deberán implementar mecanismos que promuevan y faciliten la convivencia fraterna, incluyendo acompañamiento psicosocial y seguimiento institucional.
 
-El Sistema Estatal para el Desarrollo Integral de la Familia emitirá y aplicará protocolos de actuación, conciliación y reunificación familiar, orientados a preservar y fortalecer los vínculos afectivos entre hermanos, abuelas, abuelos y redes de apoyo familiar.
+IV. El Sistema Estatal para el Desarrollo Integral de la Familia emitirá y aplicará protocolos de actuación, conciliación y reunificación familiar, orientados a preservar y fortalecer los vínculos afectivos entre hermanos, abuelas, abuelos y redes de apoyo familiar.
 
-Las resoluciones judiciales o administrativas que impliquen separación de hermanos deberán fundarse y motivarse expresamente, valorando los efectos psicológicos, afectivos y sociales que dicha separación pueda generar, así como la opinión de las niñas, niños y adolescentes conforme a su edad, madurez y desarrollo evolutivo, quienes deberán ser escuchados de manera directa y con la asistencia de personal especializado en las áreas de psicología o trabajo social.
+V. Las resoluciones judiciales o administrativas que impliquen separación de hermanos deberán fundarse y motivarse expresamente, valorando los efectos psicológicos, afectivos y sociales que dicha separación pueda generar, así como la opinión de las niñas, niños y adolescentes conforme a su edad, madurez y desarrollo evolutivo, quienes deberán ser escuchados de manera directa y con la asistencia de personal especializado en las áreas de psicología o trabajo social.
 
 Para efectos de este artículo, se entenderá por redes de apoyo familiar a los ascendientes, parientes colaterales hasta el cuarto grado y personas que mantengan un vínculo afectivo previo, significativo y seguro con la niña, niño o adolescente, que no represente un riesgo para su integridad.
 
@@ -1716,9 +1716,9 @@ El derecho a la convivencia fraterna familiar forma parte del derecho a vivir en
 
 PRESUNCIÓN FILIAL EN EL MATRIMONIO. Se presumen hijos de los cónyuges:
 
-Los hijos nacidos después de ciento ochenta días contados desde la celebración del matrimonio; y
+I. Los hijos nacidos después de ciento ochenta días contados desde la celebración del matrimonio; y
 
-Los hijos nacidos dentro de los trescientos días siguientes a la disolución del matrimonio, ya provenga ésta de su nulidad, de muerte del marido o de divorcio.
+II. Los hijos nacidos dentro de los trescientos días siguientes a la disolución del matrimonio, ya provenga ésta de su nulidad, de muerte del marido o de divorcio.
 
 Este plazo se contará en los casos de divorcio o nulidad, desde que de hecho quedaron separados los cónyuges por orden judicial.
 
@@ -1736,21 +1736,21 @@ DESCONOCIMIENTO DE LOS HIJOS NACIDOS DESPUÉS DE LA SEPARACIÓN PROVISIONAL. El 
 
 IMPOSIBILIDAD DE DESCONOCER LA PATERNIDAD. El marido no podrá desconocer que es el padre del hijo nacido dentro de los ciento ochenta días siguientes a la celebración del matrimonio:
 
-Si se probare que supo antes de casarse el embarazo de su futura consorte; y
+I. Si se probare que supo antes de casarse el embarazo de su futura consorte; y
 
-Cuando el marido concurrió al levantamiento del acta de nacimiento del presunto hijo, o lo reconoció expresamente.
+II. Cuando el marido concurrió al levantamiento del acta de nacimiento del presunto hijo, o lo reconoció expresamente.
 
 ###### Artículo 186.
 
 FILIACIÓN DEL HIJO NACIDO EN SEGUNDAS NUPCIAS. Si la viuda, la divorciada, o la mujer cuyo matrimonio fuere declarado nulo, contrajere nuevas nupcias dentro del periodo prohibido por el artículo 81, la filiación del hijo que naciere después de celebrado el nuevo matrimonio, se establecerá conforme a las reglas siguientes:
 
-Se presume que el hijo es el del primer marido si nace dentro de los trescientos días siguientes a la disolución del primer matrimonio y antes de ciento ochenta días de la celebración del segundo;
+I. Se presume que el hijo es el del primer marido si nace dentro de los trescientos días siguientes a la disolución del primer matrimonio y antes de ciento ochenta días de la celebración del segundo;
 
-Se presume que el hijo es del segundo marido si nace después de ciento ochenta días de la celebración del segundo matrimonio, aunque el nacimiento tenga lugar dentro de los trescientos días posteriores a la disolución del primer matrimonio.
+II. Se presume que el hijo es del segundo marido si nace después de ciento ochenta días de la celebración del segundo matrimonio, aunque el nacimiento tenga lugar dentro de los trescientos días posteriores a la disolución del primer matrimonio.
 
 El que negare las presunciones establecidas en las dos fracciones que preceden, debe probar su dicho mediante la prueba pericial genética; y
 
-El hijo se presume nacido fuera del matrimonio si nace antes de ciento ochenta días de la celebración del segundo matrimonio y después de trescientos días de la disolución del primero.
+III. El hijo se presume nacido fuera del matrimonio si nace antes de ciento ochenta días de la celebración del segundo matrimonio y después de trescientos días de la disolución del primero.
 
 ###### Artículo 187.
 
@@ -1782,11 +1782,11 @@ PRUEBA DE LA FILIACIÓN POR FALTA DE ACTA DE MATRIMONIO DE LOS PADRES. Si hubier
 
 PRESUNCIÓN DE ESTADO DE HIJO DE MATRIMONIO. Si un individuo ha sido reconocido constantemente como hijo de matrimonio, por las familias de los cónyuges y en la sociedad, quedará probada la posesión de estado de hijo de matrimonio si además concurre alguna de las circunstancias siguientes:
 
-Que el hijo haya usado constantemente los apellidos de los que pretende son sus padres, con anuencia de estos;
+I. Que el hijo haya usado constantemente los apellidos de los que pretende son sus padres, con anuencia de estos;
 
-Que los padres lo hayan tratado como a hijo nacido de matrimonio, proveyendo a su subsistencia, educación y establecimiento; y
+II. Que los padres lo hayan tratado como a hijo nacido de matrimonio, proveyendo a su subsistencia, educación y establecimiento; y
 
-Que los presuntos padres tengan la edad exigida por el articulo 199 de este Código.
+III. Que los presuntos padres tengan la edad exigida por el articulo 199 de este Código.
 
 ###### Artículo 192.
 
@@ -1858,15 +1858,15 @@ En ningún caso procede impugnar el reconocimiento o admisión por causa de here
 
 FORMAS PARA HACER EL RECONOCIMIENTO O LA ADMISIÓN. El reconocimiento o la admisión de un hijo nacido fuera del matrimonio deberá hacerse por alguno de los modos siguientes:
 
-En la partida de nacimiento ante el Oficial del Registro Civil;
+I. En la partida de nacimiento ante el Oficial del Registro Civil;
 
-Por acta especial ante el mismo Oficial;
+II. Por acta especial ante el mismo Oficial;
 
-Por escritura pública;
+III. Por escritura pública;
 
-Por testamento; y
+IV. Por testamento; y
 
-Por confesión judicial directa y expresa.
+V. Por confesión judicial directa y expresa.
 
 ###### Artículo 204.
 
@@ -1912,21 +1912,21 @@ RECONOCIMIENTO Y ADMISIÓN SUCESIVOS POR LOS PADRES QUE NO VIVAN JUNTOS. En el c
 
 INVESTIGACIÓN PERMITIDA DE LA PATERNIDAD. La investigación de la paternidad de los hijos nacidos fuera del matrimonio está permitida:
 
-En los casos de rapto, estupro o violación, cuando la época del delito coincida con la de la concepción;
+I. En los casos de rapto, estupro o violación, cuando la época del delito coincida con la de la concepción;
 
-Cuando el hijo esté o haya estado en posesión de estado de hijo respecto al presunto padre. La posesión de estado se justificará demostrando, por los medios ordinarios de prueba, que el hijo ha sido tratado por el presunto padre o por su familia como hijo del primero, y que éste ha proveído a su subsistencia, educación y establecimiento;
+II. Cuando el hijo esté o haya estado en posesión de estado de hijo respecto al presunto padre. La posesión de estado se justificará demostrando, por los medios ordinarios de prueba, que el hijo ha sido tratado por el presunto padre o por su familia como hijo del primero, y que éste ha proveído a su subsistencia, educación y establecimiento;
 
-Cuando el hijo haya sido concebido durante el tiempo en que la madre hacía vida marital con el presunto padre; y
+III. Cuando el hijo haya sido concebido durante el tiempo en que la madre hacía vida marital con el presunto padre; y
 
-Cuando el hijo tenga a su favor un principio de prueba contra el pretendido padre.
+IV. Cuando el hijo tenga a su favor un principio de prueba contra el pretendido padre.
 
 ###### Artículo 213.
 
 PRESUNCIÓN DE HIJOS EN EL CONCUBINATO. Se presumen hijos de los concubinos:
 
-Los nacidos después de ciento ochenta días contados desde que comenzó el concubinato; y
+I. Los nacidos después de ciento ochenta días contados desde que comenzó el concubinato; y
 
-Los nacidos dentro de los trescientos días contados a partir de que cesó la vida común entre los concubinos.
+II. Los nacidos dentro de los trescientos días contados a partir de que cesó la vida común entre los concubinos.
 
 ###### Artículo 214.
 
@@ -1948,11 +1948,11 @@ PLAZO PARA EJERCITAR LAS PRETENSIONES DE PATERNIDAD O MATERNIDAD. Las pretension
 
 DERECHOS DE LOS HIJOS RECONOCIDOS O ADMITIDOS. El hijo reconocido por el padre o admitido por la madre o por ambos, mediante acta del registro civil de nacimiento, así como el que haya acreditado su filiación en los términos de los artículos precedentes, tienen derecho:
 
-Llevar el apellido del que lo reconoce o admite, o respecto del cual haya acreditado su filiación;
+I. Llevar el apellido del que lo reconoce o admite, o respecto del cual haya acreditado su filiación;
 
-Ser alimentado por quien lo reconoció o admitió y sus ascendientes; y
+II. Ser alimentado por quien lo reconoció o admitió y sus ascendientes; y
 
-Percibir la porción hereditaria que fije la Ley, o en su caso los alimentos correspondientes, si no fuere instituido heredero en el caso de sucesión testamentaria.
+III. Percibir la porción hereditaria que fije la Ley, o en su caso los alimentos correspondientes, si no fuere instituido heredero en el caso de sucesión testamentaria.
 
 ### Título SEGUNDO · DE LA PATRIA POTESTAD
 
@@ -2022,19 +2022,19 @@ OBLIGACIÓN DE RESPETO HACIA LOS PROGENITORES. Quien ejerza la patria potestad, 
 
 Se entenderá por “Síndrome de Alienación Parental”; la conducta de uno de los progenitores o integrantes del entorno familiar, tendiente a sugestionar o influir negativamente a los hijos, en contra del otro, provocándole a estos, sentimientos negativos, como rechazo o distanciamiento hacia él; serán consideradas como atentados en contra del vínculo de los hijos, con el progenitor ausente, las siguientes conductas:
 
-Impedir que el otro progenitor ejerza el derecho de convivencia con sus hijos;
+I. Impedir que el otro progenitor ejerza el derecho de convivencia con sus hijos;
 
-Desvalorizar e insultar al otro progenitor en presencia de los niños y en ausencia del mismo;
+II. Desvalorizar e insultar al otro progenitor en presencia de los niños y en ausencia del mismo;
 
-Ridiculizar los sentimientos de afecto de los niños hacia el otro progenitor;
+III. Ridiculizar los sentimientos de afecto de los niños hacia el otro progenitor;
 
-Provocar, promover o premiar las conductas despectivas y de rechazo hacia el otro progenitor;
+IV. Provocar, promover o premiar las conductas despectivas y de rechazo hacia el otro progenitor;
 
-Influenciar con mentiras o calumnias respecto de la figura del progenitor ausente, insinuando o afirmando al o los menores abiertamente, que pretende dañarlos;
+V. Influenciar con mentiras o calumnias respecto de la figura del progenitor ausente, insinuando o afirmando al o los menores abiertamente, que pretende dañarlos;
 
-Presentar falsas alegaciones de abuso en los juzgados para separar a los niños del otro progenitor y;
+VI. Presentar falsas alegaciones de abuso en los juzgados para separar a los niños del otro progenitor y;
 
-Cambiar de domicilio, con el único fin de impedir, obstruir, e incluso destruir la relación del progenitor ausente con sus hijos.
+VII. Cambiar de domicilio, con el único fin de impedir, obstruir, e incluso destruir la relación del progenitor ausente con sus hijos.
 
 *ADICIONADO, P.O. 9 DE DICIEMBRE DE 2015*
 
@@ -2062,11 +2062,11 @@ REGISTRO DE PERSONAS A CARGO DE LA GUARDA Y CUSTODIA. Se crea el Registro de Per
 
 Dicho registro deberá contener:
 
-Nombre, apellidos y Clave Única del Registro de Población de la Persona a cargo de la guarda y custodia de niñas, niños y adolescentes;
+I. Nombre, apellidos y Clave Única del Registro de Población de la Persona a cargo de la guarda y custodia de niñas, niños y adolescentes;
 
-Nombre apellidos y Clave Única del Registro de Población de la niñas, niños y adolescentes, y
+II. Nombre apellidos y Clave Única del Registro de Población de la niñas, niños y adolescentes, y
 
-Datos del juicio en el que se estableció la guarda y custodia;
+III. Datos del juicio en el que se estableció la guarda y custodia;
 
 ###### Artículo 225 TER.
 
@@ -2074,15 +2074,15 @@ Datos del juicio en el que se estableció la guarda y custodia;
 
 CERTIFICADO DE GUARDA Y CUSTODIA. El Certificado a que se refiere el artículo 222 Bis de este Código contendrá lo siguiente:
 
-Nombre, apellidos y Clave Única del Registro de Población de la Persona a cargo de la guarda y custodia de niñas, niños y adolescentes;
+I. Nombre, apellidos y Clave Única del Registro de Población de la Persona a cargo de la guarda y custodia de niñas, niños y adolescentes;
 
-Nombre apellidos y Clave Única del Registro de Población de la niñas, niños y adolescentes, y
+II. Nombre apellidos y Clave Única del Registro de Población de la niñas, niños y adolescentes, y
 
-Datos del juicio en el que se estableció la guarda y custodia;
+III. Datos del juicio en el que se estableció la guarda y custodia;
 
-Órgano jurisdiccional que ordenó el registro, y
+IV. Órgano jurisdiccional que ordenó el registro, y
 
-Datos del expediente o causa jurisdiccional de la que deriva su inscripción.
+V. Datos del expediente o causa jurisdiccional de la que deriva su inscripción.
 
 ###### Artículo 226.
 
@@ -2132,9 +2132,9 @@ AUTORIZACIÓN JUDICIAL DEL QUE EJERCE LA PATRIA POTESTAD. La persona que ejerza 
 
 CLASES DE BIENES DEL SUJETO A PATRIA POTESTAD. Los bienes del sujeto a patria potestad, mientras se encuentre bajo ésta, se clasifican en:
 
-Bienes que adquiera por su trabajo; y
+I. Bienes que adquiera por su trabajo; y
 
-Bienes que adquiera por cualquier otro título.
+II. Bienes que adquiera por cualquier otro título.
 
 Los bienes de la primera clase pertenecen en propiedad, administración y usufructo a quien esté sujeto a la patria potestad.
 
@@ -2154,21 +2154,21 @@ RÉDITOS Y RENTAS VENCIDAS A FAVOR DEL SUJETO A PATRIA POTESTAD. Los réditos y 
 
 OBLIGACIONES ALIMENTARIAS Y DEL USUFRUCTUARIO A CARGO DE LOS QUE EJERCEN LA PATRIA POTESTAD. El usufructo de los bienes concedido a las personas que ejerzan la patria potestad, lleva consigo las obligaciones alimentarias que expresa el Capítulo III del Título Único del Libro Segundo y además, las impuestas a los usufructuarios, con excepción de la obligación de dar caución, fuera de los casos siguientes:
 
-Cuando los que ejerzan la patria potestad han sido declarados en quiebra, o estén concursados;
+I. Cuando los que ejerzan la patria potestad han sido declarados en quiebra, o estén concursados;
 
-Cuando contraigan ulteriores nupcias; y
+II. Cuando contraigan ulteriores nupcias; y
 
-Cuando su administración sea notoriamente ruinosa para los sujetos a patria potestad.
+III. Cuando su administración sea notoriamente ruinosa para los sujetos a patria potestad.
 
 ###### Artículo 239.
 
 EXTINCIÓN DEL USUFRUCTO DE LOS QUE EJERCEN LA PATRIA POTESTAD. El derecho de usufructo concedido a las personas que ejercen la patria potestad, se extingue:
 
-Por la emancipación o la mayor edad de los sujetos a patria potestad o por la terminación de la incapacidad cuando sean mayores;
+I. Por la emancipación o la mayor edad de los sujetos a patria potestad o por la terminación de la incapacidad cuando sean mayores;
 
-Por la pérdida de la patria potestad; y
+II. Por la pérdida de la patria potestad; y
 
-Por renuncia.
+III. Por renuncia.
 
 ###### Artículo 240.
 
@@ -2204,13 +2204,13 @@ DEVOLUCIÓN DE BIENES Y FRUTOS AL TERMINAR LA PATRIA POTESTAD. Las personas que 
 
 TERMINACIÓN DE LA PATRIA POTESTAD. La patria potestad se acaba:
 
-Con la muerte del que la ejerce si no hay otra persona en quien recaiga;
+I. Con la muerte del que la ejerce si no hay otra persona en quien recaiga;
 
-Con la emancipación;
+II. Con la emancipación;
 
-Por la mayor edad del sujeto a patria potestad; y
+III. Por la mayor edad del sujeto a patria potestad; y
 
-Por cese de la incapacidad del mayor sujeto a ella.
+IV. Por cese de la incapacidad del mayor sujeto a ella.
 
 ###### Artículo 247.
 
@@ -2218,29 +2218,29 @@ Por cese de la incapacidad del mayor sujeto a ella.
 
 La patria potestad se pierde por cualquiera de las siguientes causas:
 
-Cuando el que la ejerza es condenado judicialmente a la pérdida de ese derecho, o cuando es condenado dos o más veces por delitos graves;
+I. Cuando el que la ejerza es condenado judicialmente a la pérdida de ese derecho, o cuando es condenado dos o más veces por delitos graves;
 
-(DEROGADA, P.O. 21 DE MARZO DE 2018)
+II. (DEROGADA, P.O. 21 DE MARZO DE 2018)
 
 *REFORMADA, P.O. 25 DE NOVIEMBRE DE 2020*
 
-Cuando el que la ejerza no cumpla, cualquiera que sea la causa, los deberes inherentes al cargo, sin perjuicio de las sanciones penales que procedan;
+III. Cuando el que la ejerza no cumpla, cualquiera que sea la causa, los deberes inherentes al cargo, sin perjuicio de las sanciones penales que procedan;
 
 *REFORMADA, P.O. 4 DE SEPTIEMBRE DE 2024*
 
-Por la exposición o el abandono que dure treinta días naturales en forma continua, del sujeto a patria potestad, por parte de quien ejerza ésta conforme a la Ley;
+IV. Por la exposición o el abandono que dure treinta días naturales en forma continua, del sujeto a patria potestad, por parte de quien ejerza ésta conforme a la Ley;
 
 *REFORMADA, P.O. 4 DE SEPTIEMBRE DE 2024*
 
-Por el abandono por parte de sus progenitores de una niña o niño recién nacido, cualquiera que sea el lapso; y
+V. Por el abandono por parte de sus progenitores de una niña o niño recién nacido, cualquiera que sea el lapso; y
 
 *REFORMADA, P.O. 29 DE ABRIL DE 2026*
 
-Cuando el que la ejerza es condenado judicialmente por los delitos de feminicidio o tentativa de feminicidio en contra de la madre de las niñas, niños y adolescentes sujetos a patria potestad; y
+VI. Cuando el que la ejerza es condenado judicialmente por los delitos de feminicidio o tentativa de feminicidio en contra de la madre de las niñas, niños y adolescentes sujetos a patria potestad; y
 
 *ADICIONADA, P.O. 29 DE ABRIL DE 2026*
 
-Por sentencia firme que declare la responsabilidad penal de quien ejerce la patria potestad por el delito de abuso sexual en contra de la niña, niño o adolescente sujeto a ella.
+VII. Por sentencia firme que declare la responsabilidad penal de quien ejerce la patria potestad por el delito de abuso sexual en contra de la niña, niño o adolescente sujeto a ella.
 
 ###### Artículo 248.
 
@@ -2250,27 +2250,27 @@ Por sentencia firme que declare la responsabilidad penal de quien ejerce la patr
 
 SUSPENSIÓN DEL EJERCICIO DE LA PATRIA POTESTAD. El ejercicio de la patria potestad se suspende:
 
-Por incapacidad declarada judicialmente;
+I. Por incapacidad declarada judicialmente;
 
 *REFORMADA, P.O. 6 DE JULIO DE 2022*
 
-Por la Declaración Especial de Ausencia declarada en forma;
+II. Por la Declaración Especial de Ausencia declarada en forma;
 
-Por la sentencia condenatoria que imponga como pena esta suspensión;
+III. Por la sentencia condenatoria que imponga como pena esta suspensión;
 
-En los casos de divorcio, teniendo en cuenta lo que dispone el artículo 439, del Código de (sic) Procesal Familiar; y
+IV. En los casos de divorcio, teniendo en cuenta lo que dispone el artículo 439, del Código de (sic) Procesal Familiar; y
 
-Cuando el que la ejerce incurra en conductas de violencia familiar prevista en el artículo 24 de este Código, en contra de las personas contra las cuales la ejerza.
+V. Cuando el que la ejerce incurra en conductas de violencia familiar prevista en el artículo 24 de este Código, en contra de las personas contra las cuales la ejerza.
 
 *REFORMADA, P.O. 4 DE SEPTIEMBRE DE 2024*
 
-Cuando exista la posibilidad de poner en riesgo la salud, el estado psicoemocional o incluso su vida del o de los descendientes menores por parte de quien conserva la custodia legal o de pariente por consanguinidad o afinidad hasta por el cuarto grado.
+VI. Cuando exista la posibilidad de poner en riesgo la salud, el estado psicoemocional o incluso su vida del o de los descendientes menores por parte de quien conserva la custodia legal o de pariente por consanguinidad o afinidad hasta por el cuarto grado.
 
-Por no permitir que se lleven a cabo las convivencias decretadas por autoridad competente o en convenio aprobado judicialmente.
+VII. Por no permitir que se lleven a cabo las convivencias decretadas por autoridad competente o en convenio aprobado judicialmente.
 
 *ADICIONADA, P.O. 4 DE SEPTIEMBRE DE 2024*
 
-Por auto de vinculación a proceso dictado por los delitos de feminicidio o tentativa de feminicidio, en contra de la madre de las niñas, niños y adolescentes sujetos a patria potestad del procesado.
+VIII. Por auto de vinculación a proceso dictado por los delitos de feminicidio o tentativa de feminicidio, en contra de la madre de las niñas, niños y adolescentes sujetos a patria potestad del procesado.
 
 ###### Artículo 250.
 
@@ -2402,13 +2402,13 @@ TUTOR TESTAMENTARIO DESIGNADO POR EL ADOPTANTE. El adoptante que ejerza la patri
 
 CAUCIÓN DEL TUTOR TESTAMENTARIO. Cuando el testador no releve expresamente al tutor de la obligación de garantizar su manejo, éste se caucionará conforme a las siguientes reglas:
 
-Por el importe de las rentas de los bienes raíces en los dos últimos años, y por los réditos de los capitales impuestos durante ese mismo tiempo;
+I. Por el importe de las rentas de los bienes raíces en los dos últimos años, y por los réditos de los capitales impuestos durante ese mismo tiempo;
 
-Por el valor de los bienes muebles;
+II. Por el valor de los bienes muebles;
 
-Por el de los productos de las fincas rústicas en dos años calculados por peritos, o por el término medio en un quinquenio, a elección del Juez; y
+III. Por el de los productos de las fincas rústicas en dos años calculados por peritos, o por el término medio en un quinquenio, a elección del Juez; y
 
-En las negociaciones mercantiles e industriales, por el veinte por ciento del importe de las mercancías y demás efectos muebles, calculado por los libros o a juicio de peritos.
+IV. En las negociaciones mercantiles e industriales, por el veinte por ciento del importe de las mercancías y demás efectos muebles, calculado por los libros o a juicio de peritos.
 
 ###### Artículo 272.
 
@@ -2420,9 +2420,9 @@ PROPORCIONALIDAD EN LA CAUCIÓN DEL TUTOR TESTAMENTARIO. Si los bienes del incap
 
 PROCEDENCIA DE LA TUTELA LEGÍTIMA. La tutela legítima tiene lugar:
 
-Cuando no haya quien ejerza la patria potestad, ni tutor testamentario; y
+I. Cuando no haya quien ejerza la patria potestad, ni tutor testamentario; y
 
-Cuando deba nombrarse tutor por causa de divorcio.
+II. Cuando deba nombrarse tutor por causa de divorcio.
 
 ###### Artículo 274.
 
@@ -2430,23 +2430,23 @@ SUJETOS PREFERENCIALES PARA EL DESEMPEÑO DE LA TUTELA LEGÍTIMA. La tutela leg�
 
 *REFORMADA, P.O. 29 DE NOVIEMBRE DE 2017*
 
-Al cónyuge, concubina o concubino si lo hubiere;
+I. Al cónyuge, concubina o concubino si lo hubiere;
 
-A los ascendientes inmediatos en línea recta;
+II. A los ascendientes inmediatos en línea recta;
 
-A los hijos mayores de edad cuando sus ascendientes estuvieren libres de matrimonio;
+III. A los hijos mayores de edad cuando sus ascendientes estuvieren libres de matrimonio;
 
 *REFORMADA, P.O. 29 DE NOVIEMBRE DE 2017*
 
-A los hermanos, prefiriéndose a los que sean por ambas líneas;
+IV. A los hermanos, prefiriéndose a los que sean por ambas líneas;
 
-A los demás parientes colaterales inmediatos hasta el cuarto grado inclusive;
+V. A los demás parientes colaterales inmediatos hasta el cuarto grado inclusive;
 
-A los hijos mayores de edad respecto de su padre o madre viudos incapaces;
+VI. A los hijos mayores de edad respecto de su padre o madre viudos incapaces;
 
-A las personas que hubieren acogido a los expósitos; y
+VII. A las personas que hubieren acogido a los expósitos; y
 
-A los directores de instituciones de beneficencia, asistencia o similares quienes no requerirán discernimiento del cargo.
+VIII. A los directores de instituciones de beneficencia, asistencia o similares quienes no requerirán discernimiento del cargo.
 
 ###### Artículo 275.
 
@@ -2464,9 +2464,9 @@ SUPLENCIA DE LA FALTA TEMPORAL DEL TUTOR LEGÍTIMO. La falta temporal del tutor 
 
 SUPUESTOS DE LA TUTELA DATIVA. La tutela dativa tiene lugar:
 
-Cuando no hay tutor testamentario ni persona a quien conforme a la Ley corresponda la tutela legítima; y
+I. Cuando no hay tutor testamentario ni persona a quien conforme a la Ley corresponda la tutela legítima; y
 
-Cuando el tutor testamentario esté impedido temporalmente de ejercer su cargo, y no hay ningún pariente de los designados en el artículo 274 de este Ordenamiento.
+II. Cuando el tutor testamentario esté impedido temporalmente de ejercer su cargo, y no hay ningún pariente de los designados en el artículo 274 de este Ordenamiento.
 
 ###### Artículo 278.
 
@@ -2516,37 +2516,37 @@ APLICACIÓN DE LA NORMATIVIDAD DE LA TUTELA TESTAMENTARIA A LA PREVENTIVA. Será
 
 PERSONAS CON IMPEDIMENTO PARA SER TUTORES. No pueden ser tutores, aunque estén anuentes en recibir el cargo:
 
-Los que tengan incapacidad legal o natural;
+I. Los que tengan incapacidad legal o natural;
 
-Los mayores de edad que se encuentren bajo tutela;
+II. Los mayores de edad que se encuentren bajo tutela;
 
-Los que hayan sido removidos de otra tutela por haberse conducido indebidamente, ya respecto de la persona, ya respecto de la administración de los bienes del incapacitado;
+III. Los que hayan sido removidos de otra tutela por haberse conducido indebidamente, ya respecto de la persona, ya respecto de la administración de los bienes del incapacitado;
 
-Los que por sentencia que cause ejecutoria hayan sido condenados a la privación de este cargo o a la inhabilitación para desempeñarlo;
+IV. Los que por sentencia que cause ejecutoria hayan sido condenados a la privación de este cargo o a la inhabilitación para desempeñarlo;
 
 *REFORMADA, P.O. 4 DE SEPTIEMBRE DE 2024*
 
-El que haya sido condenado por delitos contra la vida o la integridad corporal, feminicidio, delitos contra las personas en su patrimonio o delitos sexuales, o tentativa de estos delitos, con sentencia cuya penalidad sea mayor de un año;
+V. El que haya sido condenado por delitos contra la vida o la integridad corporal, feminicidio, delitos contra las personas en su patrimonio o delitos sexuales, o tentativa de estos delitos, con sentencia cuya penalidad sea mayor de un año;
 
-Los que no tengan oficio o modo honrado de vivir o sean notoriamente de mala conducta;
+VI. Los que no tengan oficio o modo honrado de vivir o sean notoriamente de mala conducta;
 
-Los que al deferirse la tutela, tengan pleito pendiente con el incapacitado;
+VII. Los que al deferirse la tutela, tengan pleito pendiente con el incapacitado;
 
-Los deudores del incapacitado;
+VIII. Los deudores del incapacitado;
 
-Los Magistrados y Jueces, y demás servidores públicos de la Administración de Justicia;
+IX. Los Magistrados y Jueces, y demás servidores públicos de la Administración de Justicia;
 
-El Ministerio Público;
+X. El Ministerio Público;
 
-El que no esté domiciliado en el lugar en que deba ejercer la tutela;
+XI. El que no esté domiciliado en el lugar en que deba ejercer la tutela;
 
-Los servidores públicos que por razón de su cargo tengan responsabilidad pecuniaria actual o la hayan tenido y no la hubieren cubierto;
+XII. Los servidores públicos que por razón de su cargo tengan responsabilidad pecuniaria actual o la hayan tenido y no la hubieren cubierto;
 
-El que padezca enfermedad crónica contagiosa grave;
+XIII. El que padezca enfermedad crónica contagiosa grave;
 
-Los acreedores del incapacitado y los que tengan intereses contrarios a este último en cualquier clase de juicios; y
+XIV. Los acreedores del incapacitado y los que tengan intereses contrarios a este último en cualquier clase de juicios; y
 
-Los demás a quienes lo prohíbe la Ley.
+XV. Los demás a quienes lo prohíbe la Ley.
 
 ###### Artículo 288.
 
@@ -2558,21 +2558,21 @@ PROHIBICIÓN PARA SER TUTOR DEL SUJETO A INTERDICCIÓN O INHABILITACION. No pued
 
 QUIENES PUEDEN EXCUSARSE DE SER TUTORES. Pueden excusarse de ser tutores:
 
-Los servidores públicos;
+I. Los servidores públicos;
 
-Los integrantes de las Instituciones Armadas de la Unión en servicio activo;
+II. Los integrantes de las Instituciones Armadas de la Unión en servicio activo;
 
-Los que tengan bajo su patria potestad dos o más descendientes;
+III. Los que tengan bajo su patria potestad dos o más descendientes;
 
-Los que por el mal estado habitual de su salud, o por su rudeza, ignorancia o inexperiencia en los negocios no puedan atender debidamente a la tutela;
+IV. Los que por el mal estado habitual de su salud, o por su rudeza, ignorancia o inexperiencia en los negocios no puedan atender debidamente a la tutela;
 
-Los que por su precaria condición económica, no puedan atender a la tutela sin menoscabo de su subsistencia;
+V. Los que por su precaria condición económica, no puedan atender a la tutela sin menoscabo de su subsistencia;
 
-Los que tengan sesenta años cumplidos;
+VI. Los que tengan sesenta años cumplidos;
 
-Los que tengan a su cargo otra tutela o curaduría; y
+VII. Los que tengan a su cargo otra tutela o curaduría; y
 
-Los que por su oficio, arte o profesión, tengan que salir de forma reiterada del lugar en que deba ejercerse la tutela.
+VIII. Los que por su oficio, arte o profesión, tengan que salir de forma reiterada del lugar en que deba ejercerse la tutela.
 
 ###### Artículo 290.
 
@@ -2602,23 +2602,23 @@ OBLIGACIÓN DE DAR AVISO DEL FALLECIMIENTO DEL TUTOR. Muerto el tutor que hubier
 
 SUJETOS A LA SEPARACIÓN DE LA TUTELA. Serán separados de la tutela:
 
-Los que sin haber caucionado su manejo conforme a la Ley, ejerzan la administración de la tutela;
+I. Los que sin haber caucionado su manejo conforme a la Ley, ejerzan la administración de la tutela;
 
-Los que se conduzcan indebidamente en el desempeño de la tutela, ya sea respecto de la persona, ya respecto de la administración de los bienes del incapacitado;
+II. Los que se conduzcan indebidamente en el desempeño de la tutela, ya sea respecto de la persona, ya respecto de la administración de los bienes del incapacitado;
 
-Los tutores que no rindan sus cuentas dentro del plazo fijado por el artículo 538 del Código Procesal Familiar;
+III. Los tutores que no rindan sus cuentas dentro del plazo fijado por el artículo 538 del Código Procesal Familiar;
 
-Los comprendidos en el artículo 287 de este Código, desde que sobrevenga o se averigüe su impedimento;
+IV. Los comprendidos en el artículo 287 de este Código, desde que sobrevenga o se averigüe su impedimento;
 
-El tutor que se encuentre en los casos previstos en los artículos 82 y 302, párrafo segundo de este Código;
+V. El tutor que se encuentre en los casos previstos en los artículos 82 y 302, párrafo segundo de este Código;
 
-El tutor que permanezca ausente por más de seis meses del lugar en que debe desempeñar la tutela;
+VI. El tutor que permanezca ausente por más de seis meses del lugar en que debe desempeñar la tutela;
 
-El tutor que caiga en incapacidad;
+VII. El tutor que caiga en incapacidad;
 
-El tutor que infrinja lo dispuesto por los artículos 523 y 536, fracción VII del Código Procesal Familiar; y
+VIII. El tutor que infrinja lo dispuesto por los artículos 523 y 536, fracción VII del Código Procesal Familiar; y
 
-Los que contravengan el artículo 324 de este Código.
+IX. Los que contravengan el artículo 324 de este Código.
 
 ###### Artículo 295.
 
@@ -2636,9 +2636,9 @@ Si es condenado a una pena que no lleve consigo la inhabilitación para desempe�
 
 EXTINCIÓN DE LA TUTELA. La tutela se extingue:
 
-Por la muerte del tutor o pupilo o porque desaparezca la incapacidad de éste; y
+I. Por la muerte del tutor o pupilo o porque desaparezca la incapacidad de éste; y
 
-Cuando el incapacitado sujeto a tutela entre a la patria potestad por admisión o reconocimiento, o por adopción.
+II. Cuando el incapacitado sujeto a tutela entre a la patria potestad por admisión o reconocimiento, o por adopción.
 
 #### Capítulo IX · DE LA GARANTÍA QUE DEBEN PRESTAR LOS TUTORES PARA ASEGURAR SU MANEJO
 
@@ -2668,19 +2668,19 @@ DESIGNACIÓN DE CURADOR CUANDO EL TUTOR ADMINISTRE BIENES Y SU RESPONSABILIDAD. 
 
 OBLIGACIONES DEL TUTOR. El tutor está obligado:
 
-A alimentar al incapacitado;
+I. A alimentar al incapacitado;
 
-A destinar de preferencia los recursos del incapacitado a su reintegración física y social;
+II. A destinar de preferencia los recursos del incapacitado a su reintegración física y social;
 
 *REFORMADA, P.O. 15 DE AGOSTO DE 2007*
 
-A formar inventario solemne y circunstanciado, anexando avalúo de los bienes que constituyen el patrimonio del incapaz, si dichos bienes producen frutos civiles, industriales o de otra naturaleza análoga, dentro del plazo que el juez designe con intervención del curador y del mismo incapacitado se (sic) ha cumplido dieciséis años de edad. El plazo para formar el inventario no podrá ser mayor de seis meses.
+III. A formar inventario solemne y circunstanciado, anexando avalúo de los bienes que constituyen el patrimonio del incapaz, si dichos bienes producen frutos civiles, industriales o de otra naturaleza análoga, dentro del plazo que el juez designe con intervención del curador y del mismo incapacitado se (sic) ha cumplido dieciséis años de edad. El plazo para formar el inventario no podrá ser mayor de seis meses.
 
-A administrar el caudal de los incapacitados. La propiedad, administración y usufructo de los bienes que el pupilo ha adquirido con su trabajo le corresponden a éste;
+IV. A administrar el caudal de los incapacitados. La propiedad, administración y usufructo de los bienes que el pupilo ha adquirido con su trabajo le corresponden a éste;
 
-A representar al incapacitado en juicio y fuera de él en todos los actos civiles, con excepción del matrimonio, del reconocimiento o admisión de hijos, del testamento y de otros estrictamente personales; y
+V. A representar al incapacitado en juicio y fuera de él en todos los actos civiles, con excepción del matrimonio, del reconocimiento o admisión de hijos, del testamento y de otros estrictamente personales; y
 
-A solicitar oportunamente la autorización judicial para todos los actos que legalmente no pueda realizar sin ella.
+VI. A solicitar oportunamente la autorización judicial para todos los actos que legalmente no pueda realizar sin ella.
 
 ###### Artículo 304.
 
@@ -2810,9 +2810,9 @@ OBLIGACIÓN DEL TUTOR DE ACEPTAR DONACIONES Y ACTOS POR CAUSA DE MUERTE EN FAVOR
 
 CÓNYUGE O CONCUBINO TUTOR DEL OTRO INCAPAZ. Cuando el tutor de un incapaz sea el cónyuge, concubina o concubino, continuará ejerciendo los derechos conyugales o inherentes al concubinato, con las siguientes modificaciones:
 
-En los casos en que conforme a derecho fuera necesario el consentimiento del consorte, concubina o concubino, se suplirá éste por el Juez, con audiencia del curador; y
+I. En los casos en que conforme a derecho fuera necesario el consentimiento del consorte, concubina o concubino, se suplirá éste por el Juez, con audiencia del curador; y
 
-En los casos en que el cónyuge, concubina o concubino incapaz pueda querellarse del otro, denunciarlo, o demandarlo para asegurar sus derechos violados o amenazados, será representado por un tutor interino que el Juez le nombrará. Es obligación del curador promover este nombramiento, y si no la cumple será responsable de los perjuicios que se sigan al incapacitado. También podrá promover ese nombramiento el Consejo Local de Tutelas.
+II. En los casos en que el cónyuge, concubina o concubino incapaz pueda querellarse del otro, denunciarlo, o demandarlo para asegurar sus derechos violados o amenazados, será representado por un tutor interino que el Juez le nombrará. Es obligación del curador promover este nombramiento, y si no la cumple será responsable de los perjuicios que se sigan al incapacitado. También podrá promover ese nombramiento el Consejo Local de Tutelas.
 
 ###### Artículo 330.
 
@@ -2944,13 +2944,13 @@ IMPEDIMENTO O EXCUSA DEL CURADOR. Lo dispuesto sobre impedimentos o excusas de l
 
 OBLIGACIONES DEL CURADOR. El curador está obligado:
 
-A defender los derechos del incapacitado en juicio o fuera de él, exclusivamente en el caso de que estén en oposición con los del tutor.
+I. A defender los derechos del incapacitado en juicio o fuera de él, exclusivamente en el caso de que estén en oposición con los del tutor.
 
-A vigilar la conducta del tutor y a poner en conocimiento del Juez todo aquello que considere que puede ser dañoso al incapacitado;
+II. A vigilar la conducta del tutor y a poner en conocimiento del Juez todo aquello que considere que puede ser dañoso al incapacitado;
 
-A dar aviso al Juez para que se haga el nombramiento de tutor, cuando éste faltare o abandonare la tutela; y
+III. A dar aviso al Juez para que se haga el nombramiento de tutor, cuando éste faltare o abandonare la tutela; y
 
-A cumplir los demás deberes que la ley le señale.
+IV. A cumplir los demás deberes que la ley le señale.
 
 Es también obligación del curador y del Consejo Local de Tutelas, vigilar el estado de las fincas hipotecadas por el tutor o de los bienes entregados en prenda, dando aviso al Juez de los deterioros y menoscabo que en ello hubiere, para que, si es notable la disminución del precio, se exija al tutor que asegure con otros bienes los intereses que administra.
 
@@ -2980,19 +2980,19 @@ Los miembros del Consejo no cesarán en sus funciones aun cuando haya transcurri
 
 OBLIGACIONES DEL CONSEJO LOCAL DE TUTELAS. El Consejo Local de Tutelas es un órgano de vigilancia y de información, que además de las funciones que expresamente le asigna la Ley tiene las obligaciones siguientes:
 
-Formar y remitir al Tribunal Superior de Justicia una lista de las personas de la localidad que por su actitud legal y moral, pueden desempeñar la tutela, para que de entre ellos se nombren los tutores y curadores, en los casos que estos nombramientos corresponda hacerlos al Juez;
+I. Formar y remitir al Tribunal Superior de Justicia una lista de las personas de la localidad que por su actitud legal y moral, pueden desempeñar la tutela, para que de entre ellos se nombren los tutores y curadores, en los casos que estos nombramientos corresponda hacerlos al Juez;
 
-Velar porque los tutores cumplan sus deberes, especialmente en lo que se refiere a la educación de los menores, dando aviso al Juez de lo Familiar de las faltas y omisiones que notare;
+II. Velar porque los tutores cumplan sus deberes, especialmente en lo que se refiere a la educación de los menores, dando aviso al Juez de lo Familiar de las faltas y omisiones que notare;
 
-Avisar al Juez de lo Familiar cuando tenga conocimiento de que los bienes del incapacitado están en peligro, a fin de que dicte las medidas correspondientes;
+III. Avisar al Juez de lo Familiar cuando tenga conocimiento de que los bienes del incapacitado están en peligro, a fin de que dicte las medidas correspondientes;
 
-Investigar y poner en conocimiento del Juez de lo Familiar qué incapacitados carecen de tutor, con el objeto de que se hagan los respectivos nombramientos;
+IV. Investigar y poner en conocimiento del Juez de lo Familiar qué incapacitados carecen de tutor, con el objeto de que se hagan los respectivos nombramientos;
 
-Cuidar particularmente que los tutores cumplan la obligación que les impone la fracción II del artículo 303 de este Código;
+V. Cuidar particularmente que los tutores cumplan la obligación que les impone la fracción II del artículo 303 de este Código;
 
-Vigilar el registro de tutelas, a fin de que sea llevado en forma debida, de acuerdo con lo dispuesto por los artículos 535 y 536 del Código de Procesal Familiar; y
+VI. Vigilar el registro de tutelas, a fin de que sea llevado en forma debida, de acuerdo con lo dispuesto por los artículos 535 y 536 del Código de Procesal Familiar; y
 
-En general, investigar, vigilar y fomentar cualquier medida protectora de las conductas del incapaz, no sólo ante los Juzgados de lo Familiar, sino ante cualquier otro organismo público o privado para procurar su protección integral coordinando también sus actividades para el propio efecto con las demás relacionadas.
+VII. En general, investigar, vigilar y fomentar cualquier medida protectora de las conductas del incapaz, no sólo ante los Juzgados de lo Familiar, sino ante cualquier otro organismo público o privado para procurar su protección integral coordinando también sus actividades para el propio efecto con las demás relacionadas.
 
 ### Título QUINTO · DE LA ADOPCIÓN
 
@@ -3014,17 +3014,17 @@ QUIENES PUEDEN ADOPTAR:
 
 *REFORMADA, P.O. 4 DE SEPTIEMBRE DE 2024*
 
-Las personas físicas solteras mayores de veintiocho años y menores de cincuenta años de edad, en pleno ejercicio de sus derechos, pueden adoptar a una o más personas menores de dieciocho o con discapacidad aun cuando sean mayores de edad, siempre que el adoptante tenga por lo menos quince años más que el adoptado y lo haga en forma personal y no por conducto de apoderado o representante;
+I. Las personas físicas solteras mayores de veintiocho años y menores de cincuenta años de edad, en pleno ejercicio de sus derechos, pueden adoptar a una o más personas menores de dieciocho o con discapacidad aun cuando sean mayores de edad, siempre que el adoptante tenga por lo menos quince años más que el adoptado y lo haga en forma personal y no por conducto de apoderado o representante;
 
 *REFORMADA, P.O. 4 DE SEPTIEMBRE DE 2024*
 
-Los mayores de veintiocho años y menores de cincuenta años de edad, unidos en matrimonio, en pleno ejercicio de sus derechos, pueden adoptar a uno o varios menores o incapaces aun cuando estos sean mayores de edad, siempre y cuando la adopción sea benéfica para este, acreditando:
+II. Los mayores de veintiocho años y menores de cincuenta años de edad, unidos en matrimonio, en pleno ejercicio de sus derechos, pueden adoptar a uno o varios menores o incapaces aun cuando estos sean mayores de edad, siempre y cuando la adopción sea benéfica para este, acreditando:
 
-Su identidad, antecedentes familiares, entorno social y motivos para adoptar, y
+III. Su identidad, antecedentes familiares, entorno social y motivos para adoptar, y
 
 *REFORMADA, P.O. 22 DE MAYO DE 2019*
 
-Que acepta expresamente, que el Sistema para el Desarrollo Integral de la Familia en Morelos, a través de la Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia, realice el seguimiento del otorgado en adopción, por el plazo establecido en el Reglamento para Adopción de Menores.
+IV. Que acepta expresamente, que el Sistema para el Desarrollo Integral de la Familia en Morelos, a través de la Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia, realice el seguimiento del otorgado en adopción, por el plazo establecido en el Reglamento para Adopción de Menores.
 
 *ADICIONADO, P.O. 15 DE AGOSTO DE 2007*
 
@@ -3066,7 +3066,7 @@ La adopción producirá sus efectos aunque sobrevengan hijos al adoptante.
 
 EFECTOS DE LA ADOPCIÓN. La adopción tiene los siguientes efectos:
 
-Podrán ser adoptados los menores de edad, abandonados, expósitos, acogidos o entregados a una institución de asistencia autorizada para promover su adopción, e incapacitados aún cuando sean mayores de edad siempre que la adopción sea benéfica.
+I. Podrán ser adoptados los menores de edad, abandonados, expósitos, acogidos o entregados a una institución de asistencia autorizada para promover su adopción, e incapacitados aún cuando sean mayores de edad siempre que la adopción sea benéfica.
 
 *REFORMADO, P.O. 21 DE ABRIL DE 2010*
 
@@ -3076,9 +3076,9 @@ Para efectos de este Código el menor expósito es aquél del que se desconoce q
 
 Se entiende por menor abandonado el acogido por una institución pública o privada de protección a menores, cuyos sujetos que ejercen patria potestad se han desinteresado de él durante treinta días naturales continuos, o aún cuando sea en períodos discontinuos, siempre que tales periodos queden comprendidos dentro de un lapso de noventa días naturales. En ambos supuestos se deberá declarar el estado de abandono.
 
-La patria potestad se ejercerá en los términos y por las personas señaladas en este Código para los hijos consanguíneos, y
+II. La patria potestad se ejercerá en los términos y por las personas señaladas en este Código para los hijos consanguíneos, y
 
-El adoptado se integrará a la familia de los adoptantes, adquiriendo; lazos de parentesco con todos los parientes de éstos, como si hubiera filiación consanguínea; correlativamente se extinguirá toda relación de parentesco con sus padres naturales.
+III. El adoptado se integrará a la familia de los adoptantes, adquiriendo; lazos de parentesco con todos los parientes de éstos, como si hubiera filiación consanguínea; correlativamente se extinguirá toda relación de parentesco con sus padres naturales.
 
 ###### Artículo 369.
 
@@ -3096,9 +3096,9 @@ EFECTOS DEL REGISTRO CIVIL. La resolución que apruebe la adopción ordenará al
 
 La resolución judicial se guardará en el apéndice del acta, quedando absolutamente prohibido dar información sobre ella, excepto en los siguientes casos:
 
-Para efectos de impedimento para contraer matrimonio, y
+I. Para efectos de impedimento para contraer matrimonio, y
 
-Cuando el adoptado desee conocer sus antecedentes familiares, deberá contar con al menos dieciséis años; si fuere menor de esa edad, se requerirá el consentimiento del o los adoptantes.
+II. Cuando el adoptado desee conocer sus antecedentes familiares, deberá contar con al menos dieciséis años; si fuere menor de esa edad, se requerirá el consentimiento del o los adoptantes.
 
 #### Capítulo II · DE LA ADOPCIÓN INTERNACIONAL
 
@@ -3120,17 +3120,17 @@ NACIONALIDAD DE LOS ADOPTANTES.- En igualdad de circunstancias se preferirá a l
 
 INTERVENCIÓN DEL SISTEMA PARA EL DESARROLLO INTEGRAL DE LA FAMILIA EN ADOPCIONES INTERNACIONALES.- Las adopciones internacionales promovidas por los ciudadanos originarios de los países que son parte de la Convención sobre Protección de Menores y Cooperación en Materia de Adopción Internacional, tendrán lugar cuando el Sistema para el Desarrollo Integral de la Familia del estado de Morelos, en su carácter de autoridad central, verifique y determine:
 
-Que el menor es adoptable;
+I. Que el menor es adoptable;
 
-Que después de haber examinado adecuadamente las posibilidades de colocación del menor, se vea que la adopción es una alternativa viable, segura para su formación integral y responde al interés superior del menor;
+II. Que después de haber examinado adecuadamente las posibilidades de colocación del menor, se vea que la adopción es una alternativa viable, segura para su formación integral y responde al interés superior del menor;
 
-Que las personas, instituciones y autoridades, cuyo consentimiento se requiera para la adopción, han sido técnicamente asesoradas por personal especializado y debidamente informadas de las consecuencias de su consentimiento, el cual debe otorgarse libremente, sin que medie pago o compensación de clase alguna y constar por escrito; y
+III. Que las personas, instituciones y autoridades, cuyo consentimiento se requiera para la adopción, han sido técnicamente asesoradas por personal especializado y debidamente informadas de las consecuencias de su consentimiento, el cual debe otorgarse libremente, sin que medie pago o compensación de clase alguna y constar por escrito; y
 
-Que las autoridades centrales del estado de origen de los solicitantes, acrediten que han constatado que los futuros padres adoptivos reúnen el perfil y características idóneas, están aptos para adoptar, y que el menor ha sido o será autorizado para entrar y residir permanentemente en ese país.
+IV. Que las autoridades centrales del estado de origen de los solicitantes, acrediten que han constatado que los futuros padres adoptivos reúnen el perfil y características idóneas, están aptos para adoptar, y que el menor ha sido o será autorizado para entrar y residir permanentemente en ese país.
 
 *REFORMADA, P.O. 22 DE MAYO DE 2019*
 
-Que aceptan expresamente, que el Sistema para el Desarrollo Integral de la Familia en Morelos a través de la Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia, realice el seguimiento de la adopción, por el plazo establecido en el Reglamento de Adopciones.
+V. Que aceptan expresamente, que el Sistema para el Desarrollo Integral de la Familia en Morelos a través de la Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia, realice el seguimiento de la adopción, por el plazo establecido en el Reglamento de Adopciones.
 
 ###### Artículo 374.
 
@@ -3158,13 +3158,13 @@ DE LOS REQUISITOS DE LA FAMILIA DE ACOGIDA.- La Procuraduría de Protección de 
 
 PROCEDENCIA DE LA FAMILIA DE ACOGIDA.- La Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia, podrá determinar la idoneidad para la incorporación de una niña, niño o adolescente a una Familia de Acogida, en los casos siguientes:
 
-Cuando, quienes ejerzan la patria potestad, consientan expresamente, mediante acuerdo celebrado ante la Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia;
+I. Cuando, quienes ejerzan la patria potestad, consientan expresamente, mediante acuerdo celebrado ante la Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia;
 
-En casos urgentes, dando aviso inmediato al Juez competente; o
+II. En casos urgentes, dando aviso inmediato al Juez competente; o
 
-Cuando conforme al dictamen del Consejo Técnico de Adopciones y Familia de Acogida del Sistema DIF Morelos, la incorporación a una familia de acogida resulta benéfico para la niña, niño o adolescente, atendiendo al interés superior de la niñez y para evitar la institucionalización prolongada, dando aviso inmediato al Juez competente o al Ministerio Público, y
+III. Cuando conforme al dictamen del Consejo Técnico de Adopciones y Familia de Acogida del Sistema DIF Morelos, la incorporación a una familia de acogida resulta benéfico para la niña, niño o adolescente, atendiendo al interés superior de la niñez y para evitar la institucionalización prolongada, dando aviso inmediato al Juez competente o al Ministerio Público, y
 
-Cuando el Ministerio Público le canalice a una niña, niño o adolescente para su cuidado y protección. En este caso la Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia deberá de hacerle de conocimiento al Ministerio Público los datos de la familia de acogida que cuidará de la niña, niño o adolescente.
+IV. Cuando el Ministerio Público le canalice a una niña, niño o adolescente para su cuidado y protección. En este caso la Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia deberá de hacerle de conocimiento al Ministerio Público los datos de la familia de acogida que cuidará de la niña, niño o adolescente.
 
 ###### Artículo 374 QUINQUIES.
 
@@ -3182,9 +3182,9 @@ La Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia pod
 
 DE LA EMISIÓN DE LA CERTIFICACIÓN.- La Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia, para que pueda evaluar si las familias solicitantes pueden obtener su certificación para constituirse en Familias de Acogida, deberá comprobar lo siguiente:
 
-Que la información presentada por la familia solicitante esté completa y en tiempo para integrar el expediente de la solicitud, y
+I. Que la información presentada por la familia solicitante esté completa y en tiempo para integrar el expediente de la solicitud, y
 
-La veracidad de la información proporcionada.
+II. La veracidad de la información proporcionada.
 
 ###### Artículo 374 SEPTIES.
 
@@ -3204,13 +3204,13 @@ RESPONSABILIDAD DE LOS INTEGRANTES DE LA FAMILIA DE ACOGIDA.- Quienes conforman 
 
 DE LA ASIGNACIÓN.- La asignación de niñas, niños y adolescentes sólo podrá otorgarse a una Familia de Acogida que cuente con certificado de idoneidad. Para tal efecto, se observará lo siguiente:
 
-Siempre que sea posible de acuerdo con su edad, desarrollo cognoscitivo y grado de madurez, serán escuchados y su opinión será fundamental para la determinación que adopte el Ministerio Público;
+I. Siempre que sea posible de acuerdo con su edad, desarrollo cognoscitivo y grado de madurez, serán escuchados y su opinión será fundamental para la determinación que adopte el Ministerio Público;
 
-Se tomará en cuenta que las condiciones en la Familia de Acogida sean adecuadas para el desarrollo integral de niñas, niños y adolescentes, de conformidad con el principio de interés superior de la niñez;
+II. Se tomará en cuenta que las condiciones en la Familia de Acogida sean adecuadas para el desarrollo integral de niñas, niños y adolescentes, de conformidad con el principio de interés superior de la niñez;
 
-Se tomará en consideración la relación de afinidad y de afectividad; el origen, la comunidad y las condiciones culturales en que se desarrollen niñas, niños y adolescentes, y
+III. Se tomará en consideración la relación de afinidad y de afectividad; el origen, la comunidad y las condiciones culturales en que se desarrollen niñas, niños y adolescentes, y
 
-La Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia, deberá garantizar que las hermanas y hermanos permanezcan juntos, pero si hubiere necesidad de separarlos, establecerá las medidas necesarias para que mantengan vínculos de convivencia, contacto y comunicación permanente, a menos que exista un riesgo evidente de abuso u otra justificación que responda al interés superior de la niñez.
+IV. La Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia, deberá garantizar que las hermanas y hermanos permanezcan juntos, pero si hubiere necesidad de separarlos, establecerá las medidas necesarias para que mantengan vínculos de convivencia, contacto y comunicación permanente, a menos que exista un riesgo evidente de abuso u otra justificación que responda al interés superior de la niñez.
 
 ###### Artículo 374 DECIES.
 
@@ -3224,13 +3224,13 @@ De la Suspensión.- La Procuraduría de Protección de Niñas, Niños, Adolescen
 
 De la Terminación.- Se dará por terminada la calidad de Familia de Acogida:
 
-Por reintegración familiar, cuando en opinión de la Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia; la familia de origen o extensa ha adquirido las habilidades parentales necesarias;
+I. Por reintegración familiar, cuando en opinión de la Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia; la familia de origen o extensa ha adquirido las habilidades parentales necesarias;
 
-Por emancipación legal o por adquirir la mayoría de edad;
+II. Por emancipación legal o por adquirir la mayoría de edad;
 
-Por la muerte de ambos miembros de la familia de acogida, o bien de la niña, niño o del adolescente objeto del acogimiento; o
+III. Por la muerte de ambos miembros de la familia de acogida, o bien de la niña, niño o del adolescente objeto del acogimiento; o
 
-Por adopción.
+IV. Por adopción.
 
 En los supuestos establecidos en las fracciones I, II, III y IV se deberá dar aviso al Ministerio Público.
 
@@ -3312,13 +3312,13 @@ APLICACIÓN DE LAS NORMAS CONDUCENTES DE LA TUTELA A LA CONDICIÓN JURIDICA DEL 
 
 TERMINACIÓN DEL CARGO DE REPRESENTANTE. El cargo de representante acaba:
 
-Con el regreso del desaparecido e ignorado;
+I. Con el regreso del desaparecido e ignorado;
 
-Con la presentación del representante legítimo;
+II. Con la presentación del representante legítimo;
 
-Con la muerte del ausente; y
+III. Con la muerte del ausente; y
 
-Con la posesión provisional de los herederos.
+IV. Con la posesión provisional de los herederos.
 
 ###### Artículo 386.
 
@@ -3342,11 +3342,11 @@ Por causa de ausencia no se suspenden los términos que fija la Ley para la pres
 
 PERSONAS QUE PUEDEN SOLICITAR LA DECLARACIÓN ESPECIAL DE AUSENCIA. Pueden pedir la declaración de ausencia:
 
-Los presuntos herederos del desaparecido;
+I. Los presuntos herederos del desaparecido;
 
-Los que tengan algún derecho u obligación que dependa de la vida, muerte o presencia del desaparecido; y
+II. Los que tengan algún derecho u obligación que dependa de la vida, muerte o presencia del desaparecido; y
 
-El Ministerio Público.
+III. El Ministerio Público.
 
 ###### Artículo 389.
 
@@ -3410,11 +3410,11 @@ Mientras no se dé la expresada garantía, no cesará la administración del rep
 
 QUIENES NO ESTAN OBLIGADOS A PRESTAR GARANTÍA. No están obligados a dar garantías:
 
-El cónyuge, los descendientes y los ascendientes que como herederos entren en la posesión de los bienes del ausente, por la parte que en ellos les corresponda;
+I. El cónyuge, los descendientes y los ascendientes que como herederos entren en la posesión de los bienes del ausente, por la parte que en ellos les corresponda;
 
 El cónyuge, los descendientes y ascendientes si hubiere legatarios, no darán la garantía legal por la parte de bienes que corresponda a aquéllos, si hubiere división y administrador general; y
 
-El ascendiente que en ejercicio de la patria potestad administre bienes que como herederos del ausente correspondan a sus descendientes.
+II. El ascendiente que en ejercicio de la patria potestad administre bienes que como herederos del ausente correspondan a sus descendientes.
 
 ###### Artículo 400.
 
@@ -3500,13 +3500,13 @@ PRESENTACIÓN DE PRETENDIENTES A HEREDEROS QUE DEBAN SER PREFERIDOS. Cuando hech
 
 TERMINACIÓN DE LA POSESIÓN DEFINITIVA. La posesión definitiva termina:
 
-Con el regreso del ausente;
+I. Con el regreso del ausente;
 
-Con la noticia cierta de su existencia, en este caso, los poseedores definitivos serán considerados como provisionales desde el día en que se tenga noticia cierta de la existencia del ausente;
+II. Con la noticia cierta de su existencia, en este caso, los poseedores definitivos serán considerados como provisionales desde el día en que se tenga noticia cierta de la existencia del ausente;
 
-Con la certidumbre de su muerte; y
+III. Con la certidumbre de su muerte; y
 
-Con la sentencia que cause ejecutoria, en el caso del artículo 414 de este Ordenamiento y de acuerdo con lo previsto por los artículos 549 y 550 del Código Procesal Familiar.
+IV. Con la sentencia que cause ejecutoria, en el caso del artículo 414 de este Ordenamiento y de acuerdo con lo previsto por los artículos 549 y 550 del Código Procesal Familiar.
 
 #### Capítulo VI · DE LOS EFECTOS DE LA PRESUNCIÓN DE MUERTE EN RELACIÓN CON LOS DERECHOS EVENTUALES DE AQUEL SOBRE EL QUE RECAE LA DECLARACIÓN
 
@@ -3802,11 +3802,11 @@ La omisión del Registro en el caso del párrafo que precede no quita los efecto
 
 CONTENIDO DE LA SOLICITUD PARA CONTRAER MATRIMONIO. Las personas que pretendan contraer matrimonio presentarán un escrito al Oficial del Registro Civil del domicilio de cualquiera de ellas, que exprese:
 
-Los nombres, apellidos, edad, nacionalidad, ocupación y domicilio de los pretendientes, así como de sus padres si fueren conocidos; cuando alguno de los pretendientes o los dos hayan sido casados, se expresará el nombre de la persona con quien se haya celebrado el anterior matrimonio, la causa de su disolución y la fecha de ésta;
+I. Los nombres, apellidos, edad, nacionalidad, ocupación y domicilio de los pretendientes, así como de sus padres si fueren conocidos; cuando alguno de los pretendientes o los dos hayan sido casados, se expresará el nombre de la persona con quien se haya celebrado el anterior matrimonio, la causa de su disolución y la fecha de ésta;
 
-Que no tienen impedimento legal para casarse; y
+II. Que no tienen impedimento legal para casarse; y
 
-Que es su libre voluntad unirse en matrimonio.
+III. Que es su libre voluntad unirse en matrimonio.
 
 Este escrito deberá ser firmado por los solicitantes y si alguno no pudiere o no supiere escribir, imprimirá su huella digital.
 
@@ -3820,35 +3820,35 @@ DOCUMENTOS QUE DEBEN ACOMPAÑARSE A LA SOLICITUD DE MATRIMONIO. Al escrito a que
 
 *REFORMADA [N. DE E. REPUBLICADA], P.O. 24 DE ABRIL DE 2020*
 
-Copia certificada del acta de nacimiento y documento de identificación personal de cada uno de los solicitantes, en el que se verifique que ambos son mayores de edad;
+I. Copia certificada del acta de nacimiento y documento de identificación personal de cada uno de los solicitantes, en el que se verifique que ambos son mayores de edad;
 
-(DEROGADA, P.O. 17 DE AGOSTO DE 2016) (REPUBLICADA, P.O. 24 DE ABRIL DE 2020)
+II. (DEROGADA, P.O. 17 DE AGOSTO DE 2016) (REPUBLICADA, P.O. 24 DE ABRIL DE 2020)
 
 *REFORMADA [N. DE E. REPUBLICADA], P.O. 24 DE ABRIL DE 2020*
 
-La declaración de dos testigos capaces de que conocen a los pretendientes y que no tienen impedimento legal alguno para unirse legalmente. Si no hubiere dos testigos que conozcan a ambos pretendientes, deberán presentarse dos testigos por cada uno de ellos;
+III. La declaración de dos testigos capaces de que conocen a los pretendientes y que no tienen impedimento legal alguno para unirse legalmente. Si no hubiere dos testigos que conozcan a ambos pretendientes, deberán presentarse dos testigos por cada uno de ellos;
 
 *REFORMADA, P.O. 24 DE ABRIL DE 2020*
 
-El convenio que los pretendientes deberán celebrar con relación a sus bienes presentes y a los que adquieran durante el matrimonio. En el convenio se expresará con toda claridad si el matrimonio se contrae bajo el régimen de sociedad conyugal o bajo el de separación de bienes. En el convenio se expresará a que régimen quedan sujetos los bienes adquiridos antes del matrimonio.
+IV. El convenio que los pretendientes deberán celebrar con relación a sus bienes presentes y a los que adquieran durante el matrimonio. En el convenio se expresará con toda claridad si el matrimonio se contrae bajo el régimen de sociedad conyugal o bajo el de separación de bienes. En el convenio se expresará a que régimen quedan sujetos los bienes adquiridos antes del matrimonio.
 
 Si de acuerdo con el artículo 103 de este Cuerpo de Leyes fuere necesario que las capitulaciones matrimoniales consten en escritura pública, se acompañará un testimonio de dicha escritura.
 
 *REFORMADA, P.O. 28 DE FEBRERO DE 2024*
 
-Un certificado médico prenupcial, que determine que los solicitantes no padecen alguna de las enfermedades consideradas como impedimento previstas en los artículos 77 y 78 del presente ordenamiento; y en el caso del impedimento contemplado en la fracción III del artículo 78 del presente Código, cumplir con lo requerido para su dispensa;
+V. Un certificado médico prenupcial, que determine que los solicitantes no padecen alguna de las enfermedades consideradas como impedimento previstas en los artículos 77 y 78 del presente ordenamiento; y en el caso del impedimento contemplado en la fracción III del artículo 78 del presente Código, cumplir con lo requerido para su dispensa;
 
 *REFORMADA, P.O. 4 DE SEPTIEMBRE DE 2024*
 
-Copia certificada del acta de defunción o de divorcio si alguno de los pretendientes es viudo o divorciado; o copia certificada de la sentencia firme de nulidad de matrimonio en caso de que alguno de los pretendientes declarase haber estado casado anteriormente;
+VI. Copia certificada del acta de defunción o de divorcio si alguno de los pretendientes es viudo o divorciado; o copia certificada de la sentencia firme de nulidad de matrimonio en caso de que alguno de los pretendientes declarase haber estado casado anteriormente;
 
 *REFORMADA, P.O. 4 DE SEPTIEMBRE DE 2024*
 
-Copia de la dispensa de impedimento, si lo hubo, y
+VII. Copia de la dispensa de impedimento, si lo hubo, y
 
 *ADICIONADA, P.O. 4 DE SEPTIEMBRE DE 2024*
 
-Certificado de no inscripción en el Registro Nacional de Obligaciones Alimentarias.
+VIII. Certificado de no inscripción en el Registro Nacional de Obligaciones Alimentarias.
 
 En el caso de que los pretendientes, por falta de conocimientos, no puedan redactar el convenio a que se refiere la fracción V, tendrá la obligación de redactarlo el Oficial de Registro Civil, con los datos que los mismos pretendientes le suministren.
 
@@ -3902,23 +3902,23 @@ Acto continuo, el Oficial del Registro Civil leerá en voz alta la solicitud de 
 
 LEVANTAMIENTO Y CONTENIDO DEL ACTA DE MATRIMONIO. Se levantará luego el acta de matrimonio en la cual se hará constar:
 
-Los nombres, apellidos, edad, ocupación, domicilio, nacionalidad y lugar de nacimiento de los contrayentes;
+I. Los nombres, apellidos, edad, ocupación, domicilio, nacionalidad y lugar de nacimiento de los contrayentes;
 
-(DEROGADA, P.O. 17 DE AGOSTO DE 2016)
+II. (DEROGADA, P.O. 17 DE AGOSTO DE 2016)
 
-Los nombres, apellidos, domicilio y nacionalidad de sus padres;
+III. Los nombres, apellidos, domicilio y nacionalidad de sus padres;
 
-(DEROGADA, P.O. 17 DE AGOSTO DE 2016)
+IV. (DEROGADA, P.O. 17 DE AGOSTO DE 2016)
 
-Que no hubo impedimento legal para el matrimonio, o en su caso, que éste se dispensó;
+V. Que no hubo impedimento legal para el matrimonio, o en su caso, que éste se dispensó;
 
-La declaración de los pretendientes de ser su voluntad unirse en matrimonio y la de haber quedado unidos, que hará el Oficial del Registro Civil en nombre de la Ley y de la sociedad;
+VI. La declaración de los pretendientes de ser su voluntad unirse en matrimonio y la de haber quedado unidos, que hará el Oficial del Registro Civil en nombre de la Ley y de la sociedad;
 
-La manifestación de los cónyuges de que contraen matrimonio bajo el régimen de sociedad conyugal o de separación de bienes;
+VII. La manifestación de los cónyuges de que contraen matrimonio bajo el régimen de sociedad conyugal o de separación de bienes;
 
-Los nombres, apellidos, edad, nacionalidad y domicilio de los testigos, declaración sobre si son o no parientes de los contrayentes; y
+VIII. Los nombres, apellidos, edad, nacionalidad y domicilio de los testigos, declaración sobre si son o no parientes de los contrayentes; y
 
-Que se cumplieron las solemnidades exigidas por el artículo anterior.
+IX. Que se cumplieron las solemnidades exigidas por el artículo anterior.
 
 *REFORMADO, P.O. 17 DE AGOSTO DE 2016*
 
@@ -3966,21 +3966,21 @@ CONTENIDO DEL ACTA DE DECESO. En el acta de defunción se asentarán los datos q
 
 Asimismo contendrá:
 
-El nombre, apellidos, edad, ocupación, domicilio y nacionalidad del fallecido;
+I. El nombre, apellidos, edad, ocupación, domicilio y nacionalidad del fallecido;
 
-El estado civil de éste; y si era casado o viudo, el nombre y apellidos de su cónyuge;
+II. El estado civil de éste; y si era casado o viudo, el nombre y apellidos de su cónyuge;
 
-Los nombres, apellidos, edad, nacionalidad y domicilio de los testigos y si fueren parientes del fallecido, el grado en que lo sean;
+III. Los nombres, apellidos, edad, nacionalidad y domicilio de los testigos y si fueren parientes del fallecido, el grado en que lo sean;
 
-Los nombres y apellidos de los padres del fallecido si se supieren;
+IV. Los nombres y apellidos de los padres del fallecido si se supieren;
 
-Las causas que determinaron la muerte, el destino, el nombre y ubicación del panteón o crematorio;
+V. Las causas que determinaron la muerte, el destino, el nombre y ubicación del panteón o crematorio;
 
-La hora, día, mes, año y lugar de la muerte y todos los informes que se obtengan en caso de muerte violenta;
+VI. La hora, día, mes, año y lugar de la muerte y todos los informes que se obtengan en caso de muerte violenta;
 
-El nombre, apellidos, edad, nacionalidad y domicilio del declarante y, en su caso, grado de parentesco con el fallecido; y
+VII. El nombre, apellidos, edad, nacionalidad y domicilio del declarante y, en su caso, grado de parentesco con el fallecido; y
 
-El nombre, apellidos, número de cédula profesional y domicilio del médico que certifique la defunción.
+VIII. El nombre, apellidos, número de cédula profesional y domicilio del médico que certifique la defunción.
 
 ###### Artículo 473.
 
@@ -4194,21 +4194,21 @@ IMPOSIBILIDAD DE UN TERCERO PARA UTILIZAR SU LIBRE ARBITRIO EN TESTAMENTO. Ni la
 
 CAPACIDAD GENERAL E INCAPACIDAD ESPECÍFICA PARA HEREDAR. Todos los habitantes del Estado de Morelos, de cualquier edad o condición, tienen capacidad para heredar y no pueden ser privados de ella de un modo absoluto; pero con relación a ciertas personas y a determinados bienes, pueden perderla por alguna de las causas siguientes:
 
-Por falta de personalidad;
+I. Por falta de personalidad;
 
-Por la comisión de un delito o de un acto ilícito;
+II. Por la comisión de un delito o de un acto ilícito;
 
-Presunción de influencia contraria o presión a la libertad del testador, o a la verdad o integridad del testamento;
+III. Presunción de influencia contraria o presión a la libertad del testador, o a la verdad o integridad del testamento;
 
-Por razón de orden público;
+IV. Por razón de orden público;
 
-Por falta de reciprocidad internacional;
+V. Por falta de reciprocidad internacional;
 
-Por utilidad pública;
+VI. Por utilidad pública;
 
-Por renuncia injustificada o remoción del algún cargo conferido en el testamento; y
+VII. Por renuncia injustificada o remoción del algún cargo conferido en el testamento; y
 
-Los parientes que teniendo obligación de cubrir alimentos abandonaren a los acreedores alimentarios y toda aquella persona que con parentesco o sin él prostituyere o corrompiere a menores.
+VIII. Los parientes que teniendo obligación de cubrir alimentos abandonaren a los acreedores alimentarios y toda aquella persona que con parentesco o sin él prostituyere o corrompiere a menores.
 
 ###### Artículo 504.
 
@@ -4224,31 +4224,31 @@ VALIDEZ DE DISPOSICIONES TESTAMENTARIAS. Será válida la disposición hecha en 
 
 INCAPACIDAD PARA HEREDAR POR LA COMISIÓN DE UN DELITO O ACTO ILÍCITO. Por razón de delito son incapaces de adquirir por testamento:
 
-El que haya sido condenado por haber dado, mandado o intentado dar muerte a la persona de cuya sucesión se trate, o a los padres, hijos, cónyuge, o hermanos de ella;
+I. El que haya sido condenado por haber dado, mandado o intentado dar muerte a la persona de cuya sucesión se trate, o a los padres, hijos, cónyuge, o hermanos de ella;
 
 *REFORMADA, P.O. 29 DE ABRIL DE 2026*
 
-El que haya presentado contra el autor de la sucesión, sus ascendientes, descendientes, hermanos o cónyuge, concubina o concubino, acusación de delito que merezca pena de prisión aun cuando aquélla sea fundada, siempre que la denuncia se presente en vida de éstos, a no ser que ese acto haya sido preciso para que el acusador salvara su vida, su honra, o de sus descendientes, ascendientes, hermanos, cónyuge, concubina o concubino; así como también cuando la acusación es declarada calumniosa.
+II. El que haya presentado contra el autor de la sucesión, sus ascendientes, descendientes, hermanos o cónyuge, concubina o concubino, acusación de delito que merezca pena de prisión aun cuando aquélla sea fundada, siempre que la denuncia se presente en vida de éstos, a no ser que ese acto haya sido preciso para que el acusador salvara su vida, su honra, o de sus descendientes, ascendientes, hermanos, cónyuge, concubina o concubino; así como también cuando la acusación es declarada calumniosa.
 
 *REFORMADA, P.O. 18 DE NOVIEMBRE DE 2020*
 
-El que haya incurrido en conductas de violencia familiar como lo marca el artículo 24 del presente Código, en contra del autor de la sucesión, debidamente demostradas ante la autoridad correspondiente.
+III. El que haya incurrido en conductas de violencia familiar como lo marca el artículo 24 del presente Código, en contra del autor de la sucesión, debidamente demostradas ante la autoridad correspondiente.
 
-(DEROGADA, P.O. 18 DE NOVIEMBRE DE 2020)
+IV. (DEROGADA, P.O. 18 DE NOVIEMBRE DE 2020)
 
-El que haya sido condenado por un delito que merezca pena de prisión, cometido contra el autor de la herencia, de sus hijos, de su cónyuge, de sus ascendientes o de sus hermanos;
+V. El que haya sido condenado por un delito que merezca pena de prisión, cometido contra el autor de la herencia, de sus hijos, de su cónyuge, de sus ascendientes o de sus hermanos;
 
-El padre o la madre respecto del hijo expuesto por ellos;
+VI. El padre o la madre respecto del hijo expuesto por ellos;
 
-Los padres que abandonaren o prostituyeren a sus hijos, o atentaren a su pudor respecto de los ofendidos;
+VII. Los padres que abandonaren o prostituyeren a sus hijos, o atentaren a su pudor respecto de los ofendidos;
 
-Los demás parientes del autor de la herencia que, teniendo obligación de darle alimentos, no la hubieren cumplido;
+VIII. Los demás parientes del autor de la herencia que, teniendo obligación de darle alimentos, no la hubieren cumplido;
 
-Los parientes del autor de la herencia que, hallándose éste imposibilitado para trabajar y sin recursos, no cuidaren de recogerlo, o de hacerlo acoger en establecimiento de beneficencia;
+IX. Los parientes del autor de la herencia que, hallándose éste imposibilitado para trabajar y sin recursos, no cuidaren de recogerlo, o de hacerlo acoger en establecimiento de beneficencia;
 
-El que usare de violencia, dolo o fraude con una persona que haga, deje de hacer o revoque su testamento; y
+X. El que usare de violencia, dolo o fraude con una persona que haga, deje de hacer o revoque su testamento; y
 
-El que, conforme al Código Penal, fuere culpable de supresión, substitución o suposición de infante, siempre que se trate de la herencia que debió corresponder a éste o a las personas a quienes se haya perjudicado o intentado perjudicar con esos actos.
+XI. El que, conforme al Código Penal, fuere culpable de supresión, substitución o suposición de infante, siempre que se trate de la herencia que debió corresponder a éste o a las personas a quienes se haya perjudicado o intentado perjudicar con esos actos.
 
 ###### Artículo 507.
 
@@ -4384,9 +4384,9 @@ Para juzgar de la capacidad del testador se atenderá especialmente al estado en
 
 INCAPACIDAD PARA TESTAR. Están incapacitados para testar:
 
-Los menores que no han cumplido dieciséis años de edad; y
+I. Los menores que no han cumplido dieciséis años de edad; y
 
-Los que constante o accidentalmente no disfruten de su cabal juicio.
+II. Los que constante o accidentalmente no disfruten de su cabal juicio.
 
 #### Capítulo IV · DE LAS CONDICIONES, TÉRMINOS O PLAZOS QUE PUEDEN ESTABLECERSE EN LOS TESTAMENTOS
 
@@ -4438,11 +4438,11 @@ En el caso final del párrafo que precede, corresponde al que debe pagar el lega
 
 CONDICIONES HEREDITARIAS QUE SE TENDRÁN POR NO PUESTAS. Se tendrán por no puestas:
 
-La condición de no dar o de no hacer;
+I. La condición de no dar o de no hacer;
 
-La condición de no impugnar el testamento o alguna de las disposiciones que contenga, so pena de perder el carácter de heredero o legatario; y
+II. La condición de no impugnar el testamento o alguna de las disposiciones que contenga, so pena de perder el carácter de heredero o legatario; y
 
-La condición impuesta al heredero o legatario, de tomar o dejar de tomar estado.
+III. La condición impuesta al heredero o legatario, de tomar o dejar de tomar estado.
 
 Podrán, sin embargo, dejarse a alguno el uso o habitación, una pensión alimenticia periódica o el usufructo que equivalga a ésta, por el tiempo que permanezca soltero o viudo. La pensión alimenticia se fijará de acuerdo con lo prevenido en el artículo 46 de este Código.
 
@@ -4464,29 +4464,29 @@ EFECTOS RETROACTIVOS CUANDO SE CUMPLE LA CONDICIÓN. La condición que se ha cum
 
 PERSONAS A LOS QUE EL TESTADOR DEBE PROPORCIONAR ALIMENTOS. El testador debe dejar alimentos a las personas que se mencionan en las fracciones siguientes:
 
-A los descendientes menores de edad respecto de los cuales tenga obligación legal de proporcionar alimentos al momento de la muerte;
+I. A los descendientes menores de edad respecto de los cuales tenga obligación legal de proporcionar alimentos al momento de la muerte;
 
-A los descendientes que estén imposibilitados de trabajar, cualquiera que sea su edad, cuando exista la obligación a que se refiere la fracción anterior;
-
-*REFORMADA, P.O. 18 DE SEPTIEMBRE DE 2017*
-
-Al cónyuge supérstite cuando esté impedido de trabajar y no tenga bienes suficientes. Salvo otra disposición expresa del testador, este derecho subsistirá en tanto se mantengan dichas circunstancias;
-
-A los ascendientes;
+II. A los descendientes que estén imposibilitados de trabajar, cualquiera que sea su edad, cuando exista la obligación a que se refiere la fracción anterior;
 
 *REFORMADA, P.O. 18 DE SEPTIEMBRE DE 2017*
 
-A la persona con quien el testador vivió como si fuere su cónyuge durante los dos años que precedieron inmediatamente a su muerte o con quien tuvo hijos, siempre que ambos hayan permanecido libres de matrimonio durante el concubinato y que el superviviente esté impedido de trabajar y no tenga bienes suficientes. Salvo otra disposición expresa del testador, este derecho subsistirá en tanto se mantengan dichas circunstancias. Si fueron varias las personas con quien el testador vivió como si fueran su cónyuge, ninguna de ellas tendrá derecho a alimentos, y
+III. Al cónyuge supérstite cuando esté impedido de trabajar y no tenga bienes suficientes. Salvo otra disposición expresa del testador, este derecho subsistirá en tanto se mantengan dichas circunstancias;
 
-A los hermanos y demás parientes colaterales dentro del cuarto grado, si están incapacitados o mientras que no cumplan dieciocho años, si no tienen bienes para subvenir a sus necesidades.
+IV. A los ascendientes;
+
+*REFORMADA, P.O. 18 DE SEPTIEMBRE DE 2017*
+
+V. A la persona con quien el testador vivió como si fuere su cónyuge durante los dos años que precedieron inmediatamente a su muerte o con quien tuvo hijos, siempre que ambos hayan permanecido libres de matrimonio durante el concubinato y que el superviviente esté impedido de trabajar y no tenga bienes suficientes. Salvo otra disposición expresa del testador, este derecho subsistirá en tanto se mantengan dichas circunstancias. Si fueron varias las personas con quien el testador vivió como si fueran su cónyuge, ninguna de ellas tendrá derecho a alimentos, y
+
+VI. A los hermanos y demás parientes colaterales dentro del cuarto grado, si están incapacitados o mientras que no cumplan dieciocho años, si no tienen bienes para subvenir a sus necesidades.
 
 ###### Artículo 546.
 
 CASOS EN QUE NO HAY OBLIGACIÓN DE DEJAR PENSIÓN ALIMENTICIA. El testador no está obligado a proporcionar alimentos, sino:
 
-A falta o por imposibilidad de los parientes más próximos en grado; y
+I. A falta o por imposibilidad de los parientes más próximos en grado; y
 
-Tampoco habrá obligación de dar alimentos a las personas que tengan bienes, pero si teniéndolos su producto no iguala a la pensión que debería corresponderles, la obligación se reducirá a lo que falte para completarla.
+II. Tampoco habrá obligación de dar alimentos a las personas que tengan bienes, pero si teniéndolos su producto no iguala a la pensión que debería corresponderles, la obligación se reducirá a lo que falte para completarla.
 
 ###### Artículo 547.
 
@@ -4500,13 +4500,13 @@ PROHIBICIÓN DE RENUNCIA O TRANSACCION A LA PENSIÓN ALIMENTICIA. El derecho de 
 
 REGLAS CUANDO EL CAUDAL HEREDITARIO ES INSUFICIENTE. Cuando el caudal hereditario no fuere suficiente para dar alimentos a todas las personas enumeradas en el artículo 545 de este Ordenamiento, se observarán las reglas siguientes:
 
-Se ministrarán a los descendientes y al cónyuge supérstite a prorrata;
+I. Se ministrarán a los descendientes y al cónyuge supérstite a prorrata;
 
-Cubiertas las pensiones a que se refiere la fracción anterior, se ministrarán a prorrata a los ascendientes;
+II. Cubiertas las pensiones a que se refiere la fracción anterior, se ministrarán a prorrata a los ascendientes;
 
-Después se ministrarán también a prorrata, a los hermanos y a la concubina o concubino; y
+III. Después se ministrarán también a prorrata, a los hermanos y a la concubina o concubino; y
 
-Por último, se ministrarán igualmente a prorrata, a los demás parientes colaterales dentro del cuarto grado.
+IV. Por último, se ministrarán igualmente a prorrata, a los demás parientes colaterales dentro del cuarto grado.
 
 ###### Artículo 550.
 
@@ -4666,15 +4666,15 @@ Quedan también sin efecto el legado, si el testador enajena la cosa legada, per
 
 PREFERENCIA EN EL PAGO DE LOS LEGADOS. Si los bienes de la herencia no alcanzan para cubrir todos los legados, el pago se hará en el siguiente orden:
 
-Legados remuneratorios;
+I. Legados remuneratorios;
 
-Legados que el testador o la Ley haya declarado preferentes;
+II. Legados que el testador o la Ley haya declarado preferentes;
 
-Legados de cosa cierta y determinada;
+III. Legados de cosa cierta y determinada;
 
-Legados de alimentos o de educación; y
+IV. Legados de alimentos o de educación; y
 
-Los demás a prorrata.
+V. Los demás a prorrata.
 
 ###### Artículo 582.
 
@@ -4974,13 +4974,13 @@ El testamento anterior recobrará, no obstante, su fuerza, si el testador revoca
 
 CADUCIDAD EN LOS TESTAMENTOS Y SUS EFECTOS. Las disposiciones testamentarias caducan y quedan sin efecto, en lo relativo a los herederos y legatarios:
 
-Si el heredero o legatario muere antes que el testador o antes de que se cumpla la condición de que dependa la herencia o legado;
+I. Si el heredero o legatario muere antes que el testador o antes de que se cumpla la condición de que dependa la herencia o legado;
 
-Si el heredero o legatario se hacen incapaces en los términos de los artículos 503 a 529 de este Código, para recibir la herencia o el legado;
+II. Si el heredero o legatario se hacen incapaces en los términos de los artículos 503 a 529 de este Código, para recibir la herencia o el legado;
 
-Si renuncian a sus respectivos derechos; y
+III. Si renuncian a sus respectivos derechos; y
 
-Si no llega a cumplirse la condición suspensiva que afecte la herencia o el legado, o aun cuando se cumpla, si el heredero o el legatario mueren antes de su realización.
+IV. Si no llega a cumplirse la condición suspensiva que afecte la herencia o el legado, o aun cuando se cumpla, si el heredero o el legatario mueren antes de su realización.
 
 ###### Artículo 637.
 
@@ -4998,43 +4998,43 @@ FORMA EN LOS TESTAMENTOS. El testamento, en cuanto a su forma, es ordinario y ex
 
 TIPOS DE TESTAMENTO ORDINARIO. El testamento ordinario puede ser:
 
-Público abierto;
+I. Público abierto;
 
-Público cerrado; y
+II. Público cerrado; y
 
-Ológrafo.
+III. Ológrafo.
 
 ###### Artículo 640.
 
 TIPOS DE TESTAMENTO EXTRAORDINARIO. El extraordinario puede ser:
 
-Privado;
+I. Privado;
 
-Militar;
+II. Militar;
 
-Marítimo; y
+III. Marítimo; y
 
-Hecho en país extranjero.
+IV. Hecho en país extranjero.
 
 ###### Artículo 641.
 
 IMPOSIBILIDAD PARA SER TESTIGO EN LOS TESTAMENTOS. No pueden ser testigos del testamento:
 
-Los amanuenses del Notario que lo autorice;
+I. Los amanuenses del Notario que lo autorice;
 
 *REFORMADA, P.O. 7 DE MARZO DE 2018*
 
-Los menores de dieciocho años;
+II. Los menores de dieciocho años;
 
-Los que no estén en su sano juicio;
+III. Los que no estén en su sano juicio;
 
-Los ciegos, sordos o mudos;
+IV. Los ciegos, sordos o mudos;
 
-Los que no entiendan el idioma que habla el testador;
+V. Los que no entiendan el idioma que habla el testador;
 
-Los herederos o legatarios; sus descendientes, ascendientes, cónyuge, o hermanos. El concurso como testigos de una de las personas a que se refiere esta fracción sólo produce como efecto la nulidad de la disposición que beneficie a sus mencionados parientes; y
+VI. Los herederos o legatarios; sus descendientes, ascendientes, cónyuge, o hermanos. El concurso como testigos de una de las personas a que se refiere esta fracción sólo produce como efecto la nulidad de la disposición que beneficie a sus mencionados parientes; y
 
-Los que hayan sido condenados por el delito de falsedad.
+VII. Los que hayan sido condenados por el delito de falsedad.
 
 ###### Artículo 642.
 
@@ -5236,25 +5236,25 @@ DUPLICADO DEL TESTAMENTO OLÓGRAFO Y SU DEPÓSITO EN EL REGISTRO PUBLICO DE LA P
 
 Cuando el Instituto de Servicios Registrales y Catastrales del Estado de Morelos reciba un testamento ológrafo, éste deberá dar de alta por medios electrónicos el aviso correspondiente a la base de datos del Registro Local de Avisos de Testamento a más tardar dentro de los dos días hábiles siguientes a la fecha de su depósito, en el que se expresarán, cuando menos, los datos siguientes:
 
-Del testador:
+I. Del testador:
 
-Nombre completo;
+a) Nombre completo;
 
-Nacionalidad;
+b) Nacionalidad;
 
-Lugar y fecha de nacimiento;
+c) Lugar y fecha de nacimiento;
 
-Clave Única del Registro Nacional de Población;
+d) Clave Única del Registro Nacional de Población;
 
-Estado civil, y
+e) Estado civil, y
 
-Nombre completo de los padres;
+f) Nombre completo de los padres;
 
-Del testamento:
+II. Del testamento:
 
-Tipo de testamento y lugar y fecha de su otorgamiento, y
+a) Tipo de testamento y lugar y fecha de su otorgamiento, y
 
-Datos de la autoridad encargada de los Servicios Registrales y Catastrales donde se depositó.
+b) Datos de la autoridad encargada de los Servicios Registrales y Catastrales donde se depositó.
 
 ###### Artículo 672.
 
@@ -5308,11 +5308,11 @@ PERSONAS A LAS QUE SE PUEDE INFORMAR DE LA EXISTENCIA DE TESTAMENTO OLÓGRAFO. E
 
 HIPÓTESIS EN LAS QUE PUEDE VERIFICARSE EL TESTAMENTO PRIVADO. El testamento privado está permitido en los casos siguientes:
 
-Cuando el testador es atacado de una enfermedad tan violenta y grave que no dé tiempo para otorgar cualquier testamento ordinario;
+I. Cuando el testador es atacado de una enfermedad tan violenta y grave que no dé tiempo para otorgar cualquier testamento ordinario;
 
-Cuando no haya notario en la población, y
+II. Cuando no haya notario en la población, y
 
-Cuando, aunque haya notario, sea imposible, o por lo menos muy difícil, que concurran al otorgamiento del testamento.
+III. Cuando, aunque haya notario, sea imposible, o por lo menos muy difícil, que concurran al otorgamiento del testamento.
 
 ###### Artículo 683.
 
@@ -5344,17 +5344,17 @@ La declaración a que se refiere el párrafo anterior será pedida por los inter
 
 CIRCUNSTANCIAS QUE DEBEN DECLARAR LOS TESTIGOS EN EL TESTAMENTO PRIVADO. Los testigos que concurren a un testamento privado deberán declarar circunstanciadamente:
 
-El lugar, la hora, el día, el mes y el año en que se otorgó el testamento;
+I. El lugar, la hora, el día, el mes y el año en que se otorgó el testamento;
 
-Si reconocieron, vieron y oyeron claramente al testador;
+II. Si reconocieron, vieron y oyeron claramente al testador;
 
-El tenor de la disposición;
+III. El tenor de la disposición;
 
-Si el testador estaba en su cabal juicio y libre de cualquier coacción;
+IV. Si el testador estaba en su cabal juicio y libre de cualquier coacción;
 
-El motivo por el que se otorgó el testamento privado; y
+V. El motivo por el que se otorgó el testamento privado; y
 
-Si saben que el testador falleció o no de la enfermedad o en el peligro en que se hallaba.
+VI. Si saben que el testador falleció o no de la enfermedad o en el peligro en que se hallaba.
 
 ###### Artículo 688.
 
@@ -5454,17 +5454,17 @@ El papel en que se extiendan los testamentos otorgados ante los agentes diplomá
 
 SUPUESTOS PARA LA APERTURA DE LA HERENCIA LEGÍTIMA. La herencia legítima se abre:
 
-Cuando no existe testamento, o éste es inexistente;
+I. Cuando no existe testamento, o éste es inexistente;
 
-Cuando el testamento es nulo. En los casos de nulidad tanto absoluta cuanto relativa, es necesario que así se declare por sentencia;
+II. Cuando el testamento es nulo. En los casos de nulidad tanto absoluta cuanto relativa, es necesario que así se declare por sentencia;
 
-Cuando el testamento ha sido revocado, sin haber sido substituido por otro;
+III. Cuando el testamento ha sido revocado, sin haber sido substituido por otro;
 
-Cuando determinada disposición testamentaria ha caducado en relación al heredero o legatario, o bien cuando sobreviene la caducidad de todas las disposiciones testamentarias. En el primer caso la sucesión legítima se abrirá en cuanto a los bienes correspondientes a una porción hereditaria o a un legado, en la medida que las disposiciones testamentarias a ello relativas hayan caducado con respecto al heredero o legatario, o en su caso estén afectadas de inexistencia, o hayan sido declaradas nulas.
+IV. Cuando determinada disposición testamentaria ha caducado en relación al heredero o legatario, o bien cuando sobreviene la caducidad de todas las disposiciones testamentarias. En el primer caso la sucesión legítima se abrirá en cuanto a los bienes correspondientes a una porción hereditaria o a un legado, en la medida que las disposiciones testamentarias a ello relativas hayan caducado con respecto al heredero o legatario, o en su caso estén afectadas de inexistencia, o hayan sido declaradas nulas.
 
 En el segundo caso, la sucesión legítima se abrirá respecto a todos los bienes de la herencia; y
 
-Cuando el testador dispone sólo de parte de sus bienes, por lo que se refiere a la parte no dispuesta.
+V. Cuando el testador dispone sólo de parte de sus bienes, por lo que se refiere a la parte no dispuesta.
 
 ###### Artículo 706.
 
@@ -5482,9 +5482,9 @@ Si el intestado no fuera absoluto, se deducirá del total de la herencia la part
 
 PERSONAS CON DERECHO A HEREDAR. Tienen derecho a heredar por sucesión legítima:
 
-Los descendientes cónyuges, ascendientes, parientes colaterales dentro del cuarto grado, salvo aquéllos cuya conducta quede comprendida conforme a la disposición de la fracción VIII del artículo 503 de este Código; y
+I. Los descendientes cónyuges, ascendientes, parientes colaterales dentro del cuarto grado, salvo aquéllos cuya conducta quede comprendida conforme a la disposición de la fracción VIII del artículo 503 de este Código; y
 
-A falta de los anteriores, el Estado de Morelos.
+II. A falta de los anteriores, el Estado de Morelos.
 
 No tendrán derecho a heredar por sucesión legítima las personas que hubieren sido condenadas por el delito de feminicidio cometido en contra de la de cujus.
 
@@ -5822,17 +5822,17 @@ CARACTERÍSTICAS DEL ALBACEA. Los albaceas son los órganos representativos de l
 
 PERSONAS QUE NO PUEDEN DESEMPEÑAR EL CARGO DE ALBACEA. No pueden ser albaceas, excepto en el caso de ser herederos únicos:
 
-Los Magistrados y Jueces que estén ejerciendo jurisdicción en el lugar en que se abre la sucesión;
+I. Los Magistrados y Jueces que estén ejerciendo jurisdicción en el lugar en que se abre la sucesión;
 
-Los que por sentencia hubieren sido removidos otra vez del cargo de albacea;
+II. Los que por sentencia hubieren sido removidos otra vez del cargo de albacea;
 
-Los que hayan sido condenados por delitos contra la propiedad;
+III. Los que hayan sido condenados por delitos contra la propiedad;
 
-Los que no tengan un modo honesto de vivir;
+IV. Los que no tengan un modo honesto de vivir;
 
-Los que no tengan la libre disposición de sus bienes; y
+V. Los que no tengan la libre disposición de sus bienes; y
 
-Los que sufran cualquier restricción en su capacidad de goce o de ejercicio, que los inhabilite total o parcialmente para desempeñar el cargo.
+VI. Los que sufran cualquier restricción en su capacidad de goce o de ejercicio, que los inhabilite total o parcialmente para desempeñar el cargo.
 
 ###### Artículo 776.
 
@@ -5902,17 +5902,17 @@ El albacea que estuviere presente mientras se decide sobre su excusa, debe desem
 
 PERSONAS QUE PUEDEN EXCUSARSE DEL CARGO DE ALBACEA. Pueden excusarse de ser albaceas:
 
-Los servidores públicos;
+I. Los servidores públicos;
 
-Los militares en servicio activo;
+II. Los militares en servicio activo;
 
-Los que fueren tan pobres que no puedan atender el albaceazgo sin menoscabo de su subsistencia;
+III. Los que fueren tan pobres que no puedan atender el albaceazgo sin menoscabo de su subsistencia;
 
-Los que por el mal estado habitual de salud, o por no saber leer ni escribir, no puedan atender debidamente el albaceazgo;
+IV. Los que por el mal estado habitual de salud, o por no saber leer ni escribir, no puedan atender debidamente el albaceazgo;
 
-Los que tengan sesenta años cumplidos; y
+V. Los que tengan sesenta años cumplidos; y
 
-Los que tengan a su cargo otro albaceazgo.
+VI. Los que tengan a su cargo otro albaceazgo.
 
 ###### Artículo 790.
 
@@ -5940,25 +5940,25 @@ PERSONAS A QUIENES CORRESPONDE LA TRANSMISIÓN DE LA POSESIÓN DE BIENES HEREDIT
 
 OBLIGACIONES DEL ALBACEA GENERAL. Son obligaciones del albacea general:
 
-La presentación del testamento;
+I. La presentación del testamento;
 
-El aseguramiento de los bienes de la herencia;
+II. El aseguramiento de los bienes de la herencia;
 
-La formación de inventarios;
+III. La formación de inventarios;
 
-La administración de los bienes y la rendición de cuentas del albaceazgo;
+IV. La administración de los bienes y la rendición de cuentas del albaceazgo;
 
-El pago de las deudas mortuorias, hereditarias y testamentarias;
+V. El pago de las deudas mortuorias, hereditarias y testamentarias;
 
-La partición y adjudicación de los bienes entre los herederos y legatarios;
+VI. La partición y adjudicación de los bienes entre los herederos y legatarios;
 
-Deducir todas las pretensiones que pertenezcan a la herencia;
+VII. Deducir todas las pretensiones que pertenezcan a la herencia;
 
-La defensa, en juicio y fuera de él, así de la herencia como de la validez del testamento;
+VIII. La defensa, en juicio y fuera de él, así de la herencia como de la validez del testamento;
 
-La de representar a la sucesión en todos los juicios que hubieren de promoverse en su nombre o que se promovieren contra ella; y
+IX. La de representar a la sucesión en todos los juicios que hubieren de promoverse en su nombre o que se promovieren contra ella; y
 
-Las demás que le imponga la Ley.
+X. Las demás que le imponga la Ley.
 
 ###### Artículo 796.
 
@@ -5974,13 +5974,13 @@ OBLIGACIÓN DEL ALBACEA A PRESENTACION MENSUAL DE LA DISTRIBUCIÓN PROVISIONAL. 
 
 GARANTÍA DEL CARGO DE ALBACEA. El albacea está obligado, dentro del mes siguiente a la aceptación de su encargo, a garantizar su manejo con fianza de una institución de fianzas legalmente autorizada para otorgarla, hipoteca o prenda, u otra garantía bastante, a criterio del Juez, conforme a las bases siguientes:
 
-Por el importe de las rentas de los bienes raíces en el último año y por los réditos de los capitales impuestos durante ese mismo tiempo;
+I. Por el importe de las rentas de los bienes raíces en el último año y por los réditos de los capitales impuestos durante ese mismo tiempo;
 
-Por el valor de los bienes muebles;
+II. Por el valor de los bienes muebles;
 
-Por el de los productos de las fincas rústicas en un año, calculados por peritos, o por el término medio de un quinquenio, a elección del Juez; y
+III. Por el de los productos de las fincas rústicas en un año, calculados por peritos, o por el término medio de un quinquenio, a elección del Juez; y
 
-En las negociaciones mercantiles e industriales por el veinte por ciento del importe de las mercancías y demás efectos muebles, calculado por los libros si están llevados en debida forma o a juicio de peritos.
+IV. En las negociaciones mercantiles e industriales por el veinte por ciento del importe de las mercancías y demás efectos muebles, calculado por los libros si están llevados en debida forma o a juicio de peritos.
 
 ###### Artículo 799.
 
@@ -6090,11 +6090,11 @@ Las funciones de este interventor se regirán, en lo conducente, por lo dispuest
 
 SUPUESTOS DE NOMBRAMIENTO DE INTERVENTOR. Debe nombrarse precisamente un interventor:
 
-Siempre que el heredero esté ausente o no sea conocido;
+I. Siempre que el heredero esté ausente o no sea conocido;
 
-Cuando la cuantía de los legados iguale o exceda a la porción del heredero albacea; y
+II. Cuando la cuantía de los legados iguale o exceda a la porción del heredero albacea; y
 
-Cuando se hagan los legados para objetos o establecimientos de Beneficencia Pública.
+III. Cuando se hagan los legados para objetos o establecimientos de Beneficencia Pública.
 
 ###### Artículo 823.
 
@@ -6146,25 +6146,25 @@ Si el testador legó conjuntamente a los albaceas alguna cosa por el desempeño 
 
 CAUSAS DE TERMINACIÓN DE LOS CARGOS DE ALBACEA E INTERVENTOR. Los cargos de albacea e interventor acaban:
 
-Por el término natural del encargo;
+I. Por el término natural del encargo;
 
-Por muerte del albacea o del interventor;
+II. Por muerte del albacea o del interventor;
 
-Por incapacidad legal declarada en forma, comprendiéndose en la misma los casos de quiebra o concurso del albacea o interventor;
+III. Por incapacidad legal declarada en forma, comprendiéndose en la misma los casos de quiebra o concurso del albacea o interventor;
 
-Por enfermedad o imposibilidad física que el Juez califique como impedimento bastante, tomando en cuenta el perjuicio que pudieren sufrir los herederos o legatarios;
+IV. Por enfermedad o imposibilidad física que el Juez califique como impedimento bastante, tomando en cuenta el perjuicio que pudieren sufrir los herederos o legatarios;
 
 *REFORMADA, P.O. 6 DE JULIO DE 2022*
 
-Por Declaración Especial de Ausencia declarada en forma, o cuando se ignore el paradero del albacea o interventor, o se ausenten de la República por más de seis meses;
+V. Por Declaración Especial de Ausencia declarada en forma, o cuando se ignore el paradero del albacea o interventor, o se ausenten de la República por más de seis meses;
 
-Por excusa que el Juez califique de legítima, con audiencia de los interesados;
+VI. Por excusa que el Juez califique de legítima, con audiencia de los interesados;
 
-Por terminar el plazo señalado por la ley y las prórrogas concedidas para desempeñar el cargo;
+VII. Por terminar el plazo señalado por la ley y las prórrogas concedidas para desempeñar el cargo;
 
-Por revocación de sus nombramientos, hecha por la mayoría de los herederos, o de los legatarios en el caso de que el valor de los bienes legados sea superior al de los bienes dejados en herencia. La mayoría se computará por personas e intereses a la vez; y
+VIII. Por revocación de sus nombramientos, hecha por la mayoría de los herederos, o de los legatarios en el caso de que el valor de los bienes legados sea superior al de los bienes dejados en herencia. La mayoría se computará por personas e intereses a la vez; y
 
-Por remoción.
+IX. Por remoción.
 
 En todos estos casos, mientras no se provea el nombramiento de albacea, la sucesión será representada por la unidad de herederos o legatarios, en cuanto a los actos jurídicos de dominio, o por la mayoría de personas y de intereses, para los actos de administración. En el caso de juicio dicha mayoría representará a la sucesión.
 
@@ -6380,15 +6380,15 @@ PARTICIÓN SOBRE USO O GOCE DE BIENES HEREDITARIOS. Los interesados pueden conve
 
 NULIDAD DE LA PARTICIÓN POR FALTA DE INTERVENCIÓN JUDICIAL. La partición será judicial, bajo pena de nulidad:
 
-Cuando haya incapaces, o menores emancipados interesados;
+I. Cuando haya incapaces, o menores emancipados interesados;
 
-Cuando el causante fue declarado ausente y se dio posesión definitiva de sus bienes a los herederos;
+II. Cuando el causante fue declarado ausente y se dio posesión definitiva de sus bienes a los herederos;
 
-Cuando hubiesen herederos o legatarios ausentes. Para los efectos de esta fracción se consideran ausentes los no presentes, aunque su existencia no sea dudosa;
+III. Cuando hubiesen herederos o legatarios ausentes. Para los efectos de esta fracción se consideran ausentes los no presentes, aunque su existencia no sea dudosa;
 
-Cuando terceros, fundándose en un interés jurídico, se opongan judicialmente a que se haga partición privada; y
+IV. Cuando terceros, fundándose en un interés jurídico, se opongan judicialmente a que se haga partición privada; y
 
-Cuando los herederos capaces no se pusieren de acuerdo en una partición privada.
+V. Cuando los herederos capaces no se pusieren de acuerdo en una partición privada.
 
 Los herederos capaces podrán en todo tiempo separarse de la partición judicial por resolución unánime.
 
@@ -6420,11 +6420,11 @@ La porción que deberá pagarse al que pierda su parte, no será la que represen
 
 CESACIÓN DE LAS INDEMNIZACIONES RECÍPROCAS. La obligación a que se refiere el artículo 881, sólo cesará en los casos siguientes:
 
-Cuando se hubieren dejado al heredero bienes individualmente determinados, de los cuales es privado;
+I. Cuando se hubieren dejado al heredero bienes individualmente determinados, de los cuales es privado;
 
-Cuando al hacerse la partición, los coherederos renuncien expresamente al derecho de ser indemnizados; y
+II. Cuando al hacerse la partición, los coherederos renuncien expresamente al derecho de ser indemnizados; y
 
-Cuando la pérdida fuere ocasionada por culpa del heredero que la sufre.
+III. Cuando la pérdida fuere ocasionada por culpa del heredero que la sufre.
 
 ###### Artículo 883.
 
@@ -6488,19 +6488,19 @@ DISPOSICIÓN DEL AUTOR DE LA HERENCIA SOBRE SUS EXEQUIAS Y SEPULCRO. El autor de
 
 En defecto de disposiciones expresas del testador o autor de la herencia, se observarán las reglas siguientes:
 
-Es carga de la masa hereditaria la sepultura del causante en la tumba de su familia, y en defecto de ésta, en el sepulcro que se construirá según las circunstancias y las capacidades de la herencia, determinando el Juez lo conducente en caso de desacuerdo entre los herederos o legatarios;
+I. Es carga de la masa hereditaria la sepultura del causante en la tumba de su familia, y en defecto de ésta, en el sepulcro que se construirá según las circunstancias y las capacidades de la herencia, determinando el Juez lo conducente en caso de desacuerdo entre los herederos o legatarios;
 
-El sepulcro que se haga, o que ya exista a la muerte del causante, no podrá ser objeto de enajenación o cesión, por título oneroso o gratuito;
+II. El sepulcro que se haga, o que ya exista a la muerte del causante, no podrá ser objeto de enajenación o cesión, por título oneroso o gratuito;
 
-Los herederos no tienen derecho para autorizar a que se sepulte en él a persona alguna que no sea cónyuge, pariente consanguíneo o por adopción del causante de la herencia;
+III. Los herederos no tienen derecho para autorizar a que se sepulte en él a persona alguna que no sea cónyuge, pariente consanguíneo o por adopción del causante de la herencia;
 
-Tampoco tendrán los herederos derecho para proceder a la exhumación de los cadáveres sepultados, a menos que lo hubiera sido con violación de la regla anterior;
+IV. Tampoco tendrán los herederos derecho para proceder a la exhumación de los cadáveres sepultados, a menos que lo hubiera sido con violación de la regla anterior;
 
-Las concesiones de sepultura y la exhumación quedarán regidas por las disposiciones administrativas conducentes;
+V. Las concesiones de sepultura y la exhumación quedarán regidas por las disposiciones administrativas conducentes;
 
-Los sepulcros no pueden ser divididos entre herederos o legatarios, ni son embargables; y
+VI. Los sepulcros no pueden ser divididos entre herederos o legatarios, ni son embargables; y
 
-Los objetos que constituyeren recuerdos de familia, los trofeos y las condecoraciones personales, los papeles y correspondencia del causante, no serán materia de división hereditaria y deberán quedar en depósito del heredero que por acuerdo unánime se determine. En su defecto, lo designará el Juez.
+VII. Los objetos que constituyeren recuerdos de familia, los trofeos y las condecoraciones personales, los papeles y correspondencia del causante, no serán materia de división hereditaria y deberán quedar en depósito del heredero que por acuerdo unánime se determine. En su defecto, lo designará el Juez.
 
 ###### Artículo 895.
 

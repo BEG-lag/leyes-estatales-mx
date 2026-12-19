@@ -32,11 +32,11 @@ La información pública, materia de este ordenamiento, es un bien del dominio p
 
 Se garantizará que dicha información:
 
-Sea veraz, completa, oportuna, accesible, confiable, verificable y en lenguaje sencillo.
+a) Sea veraz, completa, oportuna, accesible, confiable, verificable y en lenguaje sencillo.
 
-Atienda las necesidades del derecho de acceso a la información de toda persona.
+b) Atienda las necesidades del derecho de acceso a la información de toda persona.
 
-Se traduzca, de ser posible, a lenguas indígenas.
+c) Se traduzca, de ser posible, a lenguas indígenas.
 
 Solo en los casos previstos expresamente en la Ley General, en la Ley de Protección de Datos Personales del Estado de Chihuahua, así como en esta Ley, se limitará el acceso a dicha información.
 
@@ -44,29 +44,29 @@ Solo en los casos previstos expresamente en la Ley General, en la Ley de Protecc
 
 Esta Ley es de orden público e interés social y sus objetivos son:
 
-Transparentar el ejercicio de la función pública.
+I. Transparentar el ejercicio de la función pública.
 
-Establecer como obligatorio el principio de transparencia en la gestión pública gubernamental.
+II. Establecer como obligatorio el principio de transparencia en la gestión pública gubernamental.
 
-Establecer disposiciones que garanticen el ejercicio del derecho de acceso a la información, teniendo en cuenta los principios de máxima apertura y gratuidad.
+III. Establecer disposiciones que garanticen el ejercicio del derecho de acceso a la información, teniendo en cuenta los principios de máxima apertura y gratuidad.
 
-Establecer procedimientos para que los particulares tengan acceso a la información pública, privilegiando los principios de sencillez y rapidez.
+IV. Establecer procedimientos para que los particulares tengan acceso a la información pública, privilegiando los principios de sencillez y rapidez.
 
-Garantizar el principio democrático de rendición de cuentas.
+V. Garantizar el principio democrático de rendición de cuentas.
 
-Realizar actividades que redunden en la rendición de cuentas de los Sujetos Obligados.
+VI. Realizar actividades que redunden en la rendición de cuentas de los Sujetos Obligados.
 
-Impulsar el nivel de participación de la sociedad en la toma de decisiones públicas, conforme a indicadores democráticos reconocidos.
+VII. Impulsar el nivel de participación de la sociedad en la toma de decisiones públicas, conforme a indicadores democráticos reconocidos.
 
-Desagregar, por género, la información pública cuando así corresponda a su naturaleza, conforme al principio de equidad.
+VIII. Desagregar, por género, la información pública cuando así corresponda a su naturaleza, conforme al principio de equidad.
 
-Crear y operar el Sistema de Información Pública.
+IX. Crear y operar el Sistema de Información Pública.
 
-Contribuir a mejorar la calidad de vida de las personas y a consolidar la democracia, mediante el ejercicio del derecho de acceso a la información pública.
+X. Contribuir a mejorar la calidad de vida de las personas y a consolidar la democracia, mediante el ejercicio del derecho de acceso a la información pública.
 
-Difundir ampliamente la información que generen los Sujetos Obligados.
+XI. Difundir ampliamente la información que generen los Sujetos Obligados.
 
-Establecer los mecanismos para garantizar el cumplimiento y la efectiva aplicación de las medidas de apremio y las sanciones que correspondan, por el incumplimiento de esta Ley.
+XII. Establecer los mecanismos para garantizar el cumplimiento y la efectiva aplicación de las medidas de apremio y las sanciones que correspondan, por el incumplimiento de esta Ley.
 
 ###### Artículo 4.
 
@@ -76,115 +76,115 @@ En lo no previsto en esta Ley, se atenderá a lo establecido en la Ley General y
 
 Para los efectos de esta Ley se entenderá por:
 
-Ajustes Razonables. Modificaciones y adaptaciones que sin imponer una carga desproporcionada al Sujeto Obligado garantizan el derecho de acceso a la información a las personas con discapacidad.
+I. Ajustes Razonables. Modificaciones y adaptaciones que sin imponer una carga desproporcionada al Sujeto Obligado garantizan el derecho de acceso a la información a las personas con discapacidad.
 
-Áreas. Instancias comprendidas en la estructura orgánica del Sujeto Obligado que generen, adquieran, transformen o conserven por cualquier título, todo tipo de información.
+II. Áreas. Instancias comprendidas en la estructura orgánica del Sujeto Obligado que generen, adquieran, transformen o conserven por cualquier título, todo tipo de información.
 
-Clara. Atributo de la información que implica su fácil comprensión.
+III. Clara. Atributo de la información que implica su fácil comprensión.
 
-Comisionado (a). Cada uno de las y los Integrantes del Pleno del Instituto Chihuahuense para la Transparencia y Acceso a la Información Pública.
+IV. Comisionado (a). Cada uno de las y los Integrantes del Pleno del Instituto Chihuahuense para la Transparencia y Acceso a la Información Pública.
 
-Comité de Transparencia. Cuerpo colegiado del Sujeto Obligado encargado de vigilar que se cumpla, en la esfera de su competencia, con lo establecido en esta Ley y su reglamento.
+V. Comité de Transparencia. Cuerpo colegiado del Sujeto Obligado encargado de vigilar que se cumpla, en la esfera de su competencia, con lo establecido en esta Ley y su reglamento.
 
-Completa. Atributo de la información que implica que la misma no se encuentre sesgada.
+VI. Completa. Atributo de la información que implica que la misma no se encuentre sesgada.
 
-Confiable. Atributo de la información que genera certeza de su contenido.
+VII. Confiable. Atributo de la información que genera certeza de su contenido.
 
-Consejo Consultivo. Consejo Consultivo del Instituto Chihuahuense para la Transparencia y Acceso a la Información Pública.
+VIII. Consejo Consultivo. Consejo Consultivo del Instituto Chihuahuense para la Transparencia y Acceso a la Información Pública.
 
-Consejo Nacional. Consejo del Sistema Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales.
+IX. Consejo Nacional. Consejo del Sistema Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales.
 
-Datos abiertos. Los datos digitales de carácter público, accesibles en línea que pueden ser usados, reutilizados y redistribuidos, y que tienen las siguientes características:
+X. Datos abiertos. Los datos digitales de carácter público, accesibles en línea que pueden ser usados, reutilizados y redistribuidos, y que tienen las siguientes características:
 
-Accesibles: Los datos están disponibles para todos los usuarios y para cualquier propósito.
+a. Accesibles: Los datos están disponibles para todos los usuarios y para cualquier propósito.
 
-Integrales. Describen el tema a detalle y con los metadatos necesarios.
+b. Integrales. Describen el tema a detalle y con los metadatos necesarios.
 
-Gratuitos. Se obtienen sin contraprestación alguna.
+c. Gratuitos. Se obtienen sin contraprestación alguna.
 
-No discriminatorios. Los datos están disponibles para cualquier persona, sin necesidad de registro.
+d. No discriminatorios. Los datos están disponibles para cualquier persona, sin necesidad de registro.
 
-Oportunos. Son actualizados, periódicamente, conforme se generen.
+e. Oportunos. Son actualizados, periódicamente, conforme se generen.
 
-Permanentes. Se conservan en el tiempo, y las versiones históricas relevantes se mantendrán disponibles con identificadores adecuados al efecto.
+f. Permanentes. Se conservan en el tiempo, y las versiones históricas relevantes se mantendrán disponibles con identificadores adecuados al efecto.
 
-Primarios. Provienen de la fuente de origen con el máximo nivel de desagregación posible.
+g. Primarios. Provienen de la fuente de origen con el máximo nivel de desagregación posible.
 
-Legibles por máquinas. Aquellos datos estructurados, total o parcialmente, para ser procesados e interpretados por equipos electrónicos.
+h. Legibles por máquinas. Aquellos datos estructurados, total o parcialmente, para ser procesados e interpretados por equipos electrónicos.
 
-En formatos abiertos: Los datos estarán disponibles con el conjunto de características técnicas y de presentación que corresponden a la estructura lógica usada para almacenar datos en un archivo digital, cuyas especificaciones técnicas están disponibles públicamente, que no suponen una dificultad de acceso y que su aplicación y reproducción no estén condicionadas a contraprestación alguna.
+i. En formatos abiertos: Los datos estarán disponibles con el conjunto de características técnicas y de presentación que corresponden a la estructura lógica usada para almacenar datos en un archivo digital, cuyas especificaciones técnicas están disponibles públicamente, que no suponen una dificultad de acceso y que su aplicación y reproducción no estén condicionadas a contraprestación alguna.
 
-De libre uso. Citan la fuente de origen como único requerimiento para ser utilizados libremente.
+j. De libre uso. Citan la fuente de origen como único requerimiento para ser utilizados libremente.
 
-Datos Personales. La información de cualquier tipo concerniente a personas identificadas o identificables.
+XI. Datos Personales. La información de cualquier tipo concerniente a personas identificadas o identificables.
 
-Datos Sensibles o Información Personalísima. Los que corresponden a un particular en lo referente al credo religioso, origen étnico, preferencias sexuales, filiación o ideología políticas, afiliación sindical, salud física y mental, situación moral y familiar y otras cuestiones íntimas de similar naturaleza.
+XII. Datos Sensibles o Información Personalísima. Los que corresponden a un particular en lo referente al credo religioso, origen étnico, preferencias sexuales, filiación o ideología políticas, afiliación sindical, salud física y mental, situación moral y familiar y otras cuestiones íntimas de similar naturaleza.
 
-Documento. Los expedientes, reportes, estudios, actas, resoluciones, oficios, correspondencia, acuerdos, directivas, directrices, circulares, contratos, convenios, instructivos, notas, memorandos, estadísticas o bien, cualquier otro registro que documente el ejercicio de las facultades, funciones y competencias de los Sujetos Obligados, sin importar su fuente o fecha de elaboración. Los documentos podrán estar en cualquier medio, sea escrito, impreso, sonoro, visual, electrónico, informático u holográfico.
+XIII. Documento. Los expedientes, reportes, estudios, actas, resoluciones, oficios, correspondencia, acuerdos, directivas, directrices, circulares, contratos, convenios, instructivos, notas, memorandos, estadísticas o bien, cualquier otro registro que documente el ejercicio de las facultades, funciones y competencias de los Sujetos Obligados, sin importar su fuente o fecha de elaboración. Los documentos podrán estar en cualquier medio, sea escrito, impreso, sonoro, visual, electrónico, informático u holográfico.
 
-Expediente: Unidad documental constituida por uno o varios documentos de archivo, ordenados y relacionados por un mismo asunto, actividad o trámite de los Sujetos Obligados.
+XIV. Expediente: Unidad documental constituida por uno o varios documentos de archivo, ordenados y relacionados por un mismo asunto, actividad o trámite de los Sujetos Obligados.
 
-Formatos Abiertos: Conjunto de características técnicas y de presentación de la información que corresponden a la estructura lógica usada para almacenar datos de forma integral y facilitan su procesamiento digital, cuyas especificaciones están disponibles públicamente y que permiten el acceso sin restricción de uso por parte de los usuarios.
+XV. Formatos Abiertos: Conjunto de características técnicas y de presentación de la información que corresponden a la estructura lógica usada para almacenar datos de forma integral y facilitan su procesamiento digital, cuyas especificaciones están disponibles públicamente y que permiten el acceso sin restricción de uso por parte de los usuarios.
 
-Formatos Accesibles: Cualquier manera o forma alternativa que permita el acceso a la información.
+XVI. Formatos Accesibles: Cualquier manera o forma alternativa que permita el acceso a la información.
 
-Información Confidencial. La información clasificada como tal en los términos de esta Ley, relativa a datos personales y restringidos de manera indefinida al acceso público.
+XVII. Información Confidencial. La información clasificada como tal en los términos de esta Ley, relativa a datos personales y restringidos de manera indefinida al acceso público.
 
-Información de interés público: Es aquella, cuya divulgación resulta útil para comprender las actividades que llevan a cabo los Sujetos Obligados.
+XVIII. Información de interés público: Es aquella, cuya divulgación resulta útil para comprender las actividades que llevan a cabo los Sujetos Obligados.
 
-Información Pública. Todo archivo, registro o dato contenido en cualquier medio que los Sujetos Obligados generen, obtengan, adquieran, transformen o conserven por cualquier título.
+XIX. Información Pública. Todo archivo, registro o dato contenido en cualquier medio que los Sujetos Obligados generen, obtengan, adquieran, transformen o conserven por cualquier título.
 
-Información Reservada. La información restringida al acceso público de manera temporal.
+XX. Información Reservada. La información restringida al acceso público de manera temporal.
 
-Instituto. El Instituto Nacional de Transparencia y Acceso a la Información Pública.
+XXI. Instituto. El Instituto Nacional de Transparencia y Acceso a la Información Pública.
 
-Ley. La Ley de Transparencia y Acceso a la Información Pública del Estado de Chihuahua.
+XXII. Ley. La Ley de Transparencia y Acceso a la Información Pública del Estado de Chihuahua.
 
-Ley General. La Ley General de Transparencia y Acceso a la Información Pública.
+XXIII. Ley General. La Ley General de Transparencia y Acceso a la Información Pública.
 
-Oportuna. Atributo de la información que significa que su entrega debe ser en un momento óptimo determinado, dentro de los plazos establecidos en esta Ley.
+XXIV. Oportuna. Atributo de la información que significa que su entrega debe ser en un momento óptimo determinado, dentro de los plazos establecidos en esta Ley.
 
-Organismo Garante. El Instituto Chihuahuense para la Transparencia y Acceso a la Información Pública.
+XXV. Organismo Garante. El Instituto Chihuahuense para la Transparencia y Acceso a la Información Pública.
 
-Plataforma Nacional. La Plataforma Nacional de Transparencia a que hace referencia esta Ley.
+XXVI. Plataforma Nacional. La Plataforma Nacional de Transparencia a que hace referencia esta Ley.
 
-Reglamento. Conjunto de normas que desarrollan los contenidos generales de la Ley.
+XXVII. Reglamento. Conjunto de normas que desarrollan los contenidos generales de la Ley.
 
-Servidor Público. Toda persona física que desempeñe en un ente público, algún empleo, cargo o comisión de cualquier naturaleza, por elección, nombramiento o contrato.
+XXVIII. Servidor Público. Toda persona física que desempeñe en un ente público, algún empleo, cargo o comisión de cualquier naturaleza, por elección, nombramiento o contrato.
 
-Sistema de Información Pública. El integrado por el Organismo Garante, la información, los Sujetos Obligados, las personas facultadas para tener acceso a la información pública, la propia Ley, su reglamento y procedimientos que vinculan al Estado y los municipios con las personas facultadas.
+XXIX. Sistema de Información Pública. El integrado por el Organismo Garante, la información, los Sujetos Obligados, las personas facultadas para tener acceso a la información pública, la propia Ley, su reglamento y procedimientos que vinculan al Estado y los municipios con las personas facultadas.
 
-Sistema Nacional: Sistema Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales.
+XXX. Sistema Nacional: Sistema Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales.
 
-Sujeto Obligado. Los entes públicos, los partidos políticos, las agrupaciones políticas, así como los entes privados que reciban recursos públicos y los demás que disponga la Ley.
+XXXI. Sujeto Obligado. Los entes públicos, los partidos políticos, las agrupaciones políticas, así como los entes privados que reciban recursos públicos y los demás que disponga la Ley.
 
-Transparencia. Atributo de la información pública que consiste en que esta sea clara, oportuna, veraz, verificable y completa con perspectiva de género y suficiente, en los términos de Ley.
+XXXII. Transparencia. Atributo de la información pública que consiste en que esta sea clara, oportuna, veraz, verificable y completa con perspectiva de género y suficiente, en los términos de Ley.
 
-Unidad de Transparencia. Órgano encargado de operar el sistema de información, cuyas funciones son las de registrar y procesar la información pública.
+XXXIII. Unidad de Transparencia. Órgano encargado de operar el sistema de información, cuyas funciones son las de registrar y procesar la información pública.
 
-Veraz. Atributo de la información que denota su autenticidad.
+XXXIV. Veraz. Atributo de la información que denota su autenticidad.
 
-Verificable. Atributo de la información que permite comprobar su veracidad.
+XXXV. Verificable. Atributo de la información que permite comprobar su veracidad.
 
-Versión Pública. Documento que contiene información pública, sin que aparezca la información clasificada; es decir, en el que se testen las partes o secciones clasificadas, indicando su contenido de manera genérica, habiendo emitido el acuerdo, fundado y motivado, previo a su entrega.
+XXXVI. Versión Pública. Documento que contiene información pública, sin que aparezca la información clasificada; es decir, en el que se testen las partes o secciones clasificadas, indicando su contenido de manera genérica, habiendo emitido el acuerdo, fundado y motivado, previo a su entrega.
 
 ###### Artículo 6.
 
 El derecho de acceso a la información pública se interpretará, favoreciendo en todo tiempo la protección más amplia a las personas, conforme a:
 
-La Constitución Política de los Estados Unidos Mexicanos.
+a) La Constitución Política de los Estados Unidos Mexicanos.
 
-La Constitución Política del Estado.
+b) La Constitución Política del Estado.
 
-La Declaración Universal de los Derechos Humanos.
+c) La Declaración Universal de los Derechos Humanos.
 
-El Pacto Internacional de Derechos Civiles y Políticos.
+d) El Pacto Internacional de Derechos Civiles y Políticos.
 
-La Convención Americana sobre Derechos Humanos.
+e) La Convención Americana sobre Derechos Humanos.
 
-La Convención Sobre la Eliminación de Todas las Formas de Discriminación Contra la Mujer, y demás instrumentos internacionales suscritos y ratificados por el Estado Mexicano y la interpretación que de los mismos hayan realizado los órganos internacionales especializados.
+f) La Convención Sobre la Eliminación de Todas las Formas de Discriminación Contra la Mujer, y demás instrumentos internacionales suscritos y ratificados por el Estado Mexicano y la interpretación que de los mismos hayan realizado los órganos internacionales especializados.
 
-Las resoluciones y sentencias vinculantes que emitan los órganos nacionales e internacionales especializados.
+g) Las resoluciones y sentencias vinculantes que emitan los órganos nacionales e internacionales especializados.
 
 ###### Artículo 7.
 
@@ -224,23 +224,23 @@ El Organismo Garante ejercerá su competencia en el Estado de Chihuahua, sobre l
 
 El patrimonio del Organismo Garante estará constituido por:
 
-Los ingresos que perciba conforme al Presupuesto de Egresos del Estado.
+I. Los ingresos que perciba conforme al Presupuesto de Egresos del Estado.
 
-Bienes muebles e inmuebles y demás recursos que los gobiernos federal, estatal y municipal le aporten para la realización de su objeto.
+II. Bienes muebles e inmuebles y demás recursos que los gobiernos federal, estatal y municipal le aporten para la realización de su objeto.
 
-Los subsidios y aportaciones permanentes, periódicas o eventuales, que reciba de los gobiernos federal, estatal y municipal y, en general, los que obtenga de instituciones públicas, privadas o de particulares nacionales o internacionales.
+III. Los subsidios y aportaciones permanentes, periódicas o eventuales, que reciba de los gobiernos federal, estatal y municipal y, en general, los que obtenga de instituciones públicas, privadas o de particulares nacionales o internacionales.
 
-Las donaciones, herencias y legados que se hicieren a su favor.
+IV. Las donaciones, herencias y legados que se hicieren a su favor.
 
-Todos los demás ingresos y bienes que le correspondan o adquiera por cualquier otro medio legal.
+V. Todos los demás ingresos y bienes que le correspondan o adquiera por cualquier otro medio legal.
 
 ###### Artículo 15.
 
 El Organismo Garante administrará su patrimonio conforme a la presente Ley, su reglamento interior, y demás disposiciones que emita el Pleno, tomando en cuenta lo siguiente:
 
-El ejercicio del presupuesto deberá ajustarse a los principios de austeridad, honestidad, legalidad, racionalidad y optimización de recursos, prevaleciendo el interés público y social.
+I. El ejercicio del presupuesto deberá ajustarse a los principios de austeridad, honestidad, legalidad, racionalidad y optimización de recursos, prevaleciendo el interés público y social.
 
-De manera supletoria, en el ejercicio de su presupuesto, podrán aplicarse en la materia, los ordenamientos jurídicos estatales, en tanto no se opongan a la autonomía, naturaleza y funciones propias del Organismo Garante.
+II. De manera supletoria, en el ejercicio de su presupuesto, podrán aplicarse en la materia, los ordenamientos jurídicos estatales, en tanto no se opongan a la autonomía, naturaleza y funciones propias del Organismo Garante.
 
 Los recursos que lo integran serán ejercidos en forma directa por sus órganos o bien, por quien el Pleno autorice para ello, salvo lo dispuesto en la fracción IX del artículo 24.
 
@@ -270,15 +270,15 @@ Para dar cumplimiento a lo señalado anteriormente, se seguirán las reglas sigu
 
 3\. Las y los interesados en participar acudirán a presentar su solicitud y anexarán la anuencia de sujetarse a los resultados que se obtengan y su autorización para el tratamiento de sus datos personales, mediante el siguiente procedimiento:
 
-Se formará una comisión especial integrada por dos representantes del Poder Ejecutivo; dos del Poder Judicial y, en el caso del Poder Legislativo, por el (la) Presidente (a) del Congreso y los coordinadores de los Grupos Parlamentarios, o por quienes estos designen.
+a) Se formará una comisión especial integrada por dos representantes del Poder Ejecutivo; dos del Poder Judicial y, en el caso del Poder Legislativo, por el (la) Presidente (a) del Congreso y los coordinadores de los Grupos Parlamentarios, o por quienes estos designen.
 
-Dicha comisión realizará, con el apoyo de instituciones de educación superior del Estado, un examen de conocimientos a las y los aspirantes, en los términos de la convocatoria.
+b) Dicha comisión realizará, con el apoyo de instituciones de educación superior del Estado, un examen de conocimientos a las y los aspirantes, en los términos de la convocatoria.
 
 A su vez revisará los perfiles, celebrará una o varias entrevistas con las y los aspirantes, las cuales serán públicas y, en su caso, realizará las evaluaciones que considere pertinentes.
 
-La comisión, por consenso, integrará un listado con 20 candidatos de entre las y los aspirantes y lo turnará a la Junta de Coordinación Política, acompañado de un informe en el que se asienten los motivos por los cuales fueron seleccionados.
+c) La comisión, por consenso, integrará un listado con 20 candidatos de entre las y los aspirantes y lo turnará a la Junta de Coordinación Política, acompañado de un informe en el que se asienten los motivos por los cuales fueron seleccionados.
 
-La Junta de Coordinación Política, analizará el expediente, perfil y el resultado de la evaluación y de la entrevista de cada uno de los seleccionados, para integrar y enviar una relación de 10 candidatos a la consideración del Pleno, acompañado de un informe en el que se asienten los motivos por los cuales fueron seleccionados, con el propósito de que este designe a los (las) Comisionados (as) y determine quiénes serán propietarios (as) y suplentes.
+d) La Junta de Coordinación Política, analizará el expediente, perfil y el resultado de la evaluación y de la entrevista de cada uno de los seleccionados, para integrar y enviar una relación de 10 candidatos a la consideración del Pleno, acompañado de un informe en el que se asienten los motivos por los cuales fueron seleccionados, con el propósito de que este designe a los (las) Comisionados (as) y determine quiénes serán propietarios (as) y suplentes.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2019*
 
@@ -290,11 +290,11 @@ En el procedimiento de designación se garantizará la transparencia, independen
 
 El Organismo Garante tendrá su residencia y domicilio en la capital del Estado y ejercerá sus funciones conforme a la siguiente estructura:
 
-Un Pleno.
+I. Un Pleno.
 
-Un (a) Secretario (a) Ejecutivo (a).
+II. Un (a) Secretario (a) Ejecutivo (a).
 
-Las Direcciones y el personal que autorice el Pleno, de conformidad al presupuesto que se le asigne.
+III. Las Direcciones y el personal que autorice el Pleno, de conformidad al presupuesto que se le asigne.
 
 #### Capítulo II · DE LAS ATRIBUCIONES DEL ORGANISMO GARANTE
 
@@ -304,161 +304,161 @@ El Organismo Garante sesionará en público y:
 
 A. Regirá su funcionamiento de acuerdo a los siguientes principios:
 
-Certeza. Principio que garantiza que los procedimientos sean completamente verificables, fidedignos y confiables, otorgando seguridad y certidumbre jurídica a los particulares, además de comprobar que las actuaciones del Organismo Garante son apegadas a derecho.
+I. Certeza. Principio que garantiza que los procedimientos sean completamente verificables, fidedignos y confiables, otorgando seguridad y certidumbre jurídica a los particulares, además de comprobar que las actuaciones del Organismo Garante son apegadas a derecho.
 
-Eficacia. Obligación del Organismo Garante de tutelar, de manera efectiva, el derecho de acceso a la información.
+II. Eficacia. Obligación del Organismo Garante de tutelar, de manera efectiva, el derecho de acceso a la información.
 
-Imparcialidad. Cualidad del Organismo Garante respecto de sus actuaciones de ser ajenos o extraños a los intereses de las partes en controversia y resolver sin favorecer indebidamente a alguna de ellas.
+III. Imparcialidad. Cualidad del Organismo Garante respecto de sus actuaciones de ser ajenos o extraños a los intereses de las partes en controversia y resolver sin favorecer indebidamente a alguna de ellas.
 
-Independencia. Cualidad del Organismo Garante para actuar sin supeditarse a interés, autoridad o persona alguna.
+IV. Independencia. Cualidad del Organismo Garante para actuar sin supeditarse a interés, autoridad o persona alguna.
 
-Legalidad. Obligación del Organismo Garante de fundar y motivar sus resoluciones y, en general, ajustar su actuación a las normas aplicables.
+V. Legalidad. Obligación del Organismo Garante de fundar y motivar sus resoluciones y, en general, ajustar su actuación a las normas aplicables.
 
-Máxima Publicidad. Principio que impone la supremacía del acceso a la información con los atributos de pública, completa, oportuna y accesible, sujeta a un claro y definido régimen de excepciones.
+VI. Máxima Publicidad. Principio que impone la supremacía del acceso a la información con los atributos de pública, completa, oportuna y accesible, sujeta a un claro y definido régimen de excepciones.
 
-Objetividad. Obligación del Organismo Garante de prescindir de consideraciones y criterios personales, en el ejercicio de sus atribuciones.
+VII. Objetividad. Obligación del Organismo Garante de prescindir de consideraciones y criterios personales, en el ejercicio de sus atribuciones.
 
-Profesionalismo. Cualidad de las actuaciones del Organismo Garante basadas en conocimientos técnicos, teóricos y metodológicos que garantizan un desempeño eficiente y eficaz en el ejercicio de la función pública encomendada.
+VIII. Profesionalismo. Cualidad de las actuaciones del Organismo Garante basadas en conocimientos técnicos, teóricos y metodológicos que garantizan un desempeño eficiente y eficaz en el ejercicio de la función pública encomendada.
 
-Transparencia. Obligación del Organismo Garante de dar publicidad y acceso a las deliberaciones y demás actos relacionados con el ejercicio de sus atribuciones.
+IX. Transparencia. Obligación del Organismo Garante de dar publicidad y acceso a las deliberaciones y demás actos relacionados con el ejercicio de sus atribuciones.
 
 B. El Organismo Garante tendrá las siguientes atribuciones:
 
-Interpretar los ordenamientos que les resulten aplicables y que deriven de esta Ley y demás ordenamientos jurídicos.
+I. Interpretar los ordenamientos que les resulten aplicables y que deriven de esta Ley y demás ordenamientos jurídicos.
 
-Conocer y resolver los recursos de revisión interpuestos por los particulares, en contra de las resoluciones de los Sujetos Obligados.
+II. Conocer y resolver los recursos de revisión interpuestos por los particulares, en contra de las resoluciones de los Sujetos Obligados.
 
-Imponer las medidas de apremio para asegurar el cumplimiento de sus determinaciones.
+III. Imponer las medidas de apremio para asegurar el cumplimiento de sus determinaciones.
 
-Evaluar la actuación de los Sujetos Obligados, mediante la práctica de visitas de inspección periódicas o a través de los medios que considere adecuados.
+IV. Evaluar la actuación de los Sujetos Obligados, mediante la práctica de visitas de inspección periódicas o a través de los medios que considere adecuados.
 
-En materia de acceso a la información pública:
+V. En materia de acceso a la información pública:
 
-Emitir las políticas, resoluciones, instrucciones y recomendaciones que correspondan, para que los Sujetos Obligados cumplan con las disposiciones de esta Ley.
+a) Emitir las políticas, resoluciones, instrucciones y recomendaciones que correspondan, para que los Sujetos Obligados cumplan con las disposiciones de esta Ley.
 
-Supervisar que el Sistema de Información Pública opere conforme a la Ley, su reglamento y demás disposiciones aplicables, poniendo en práctica las medidas correctivas conducentes.
+b) Supervisar que el Sistema de Información Pública opere conforme a la Ley, su reglamento y demás disposiciones aplicables, poniendo en práctica las medidas correctivas conducentes.
 
-Desarrollar y administrar la Plataforma Nacional, en el ámbito de su competencia, de conformidad con la normatividad que emita el Sistema Nacional.
+c) Desarrollar y administrar la Plataforma Nacional, en el ámbito de su competencia, de conformidad con la normatividad que emita el Sistema Nacional.
 
-Requerir, recibir, analizar y sistematizar los informes que deberán enviarle los Sujetos Obligados.
+d) Requerir, recibir, analizar y sistematizar los informes que deberán enviarle los Sujetos Obligados.
 
-Proponer a los Sujetos Obligados, reducciones en el cobro por concepto de derechos que, en su caso, genere el otorgamiento de la información pública solicitada.
+e) Proponer a los Sujetos Obligados, reducciones en el cobro por concepto de derechos que, en su caso, genere el otorgamiento de la información pública solicitada.
 
-Ejercer las demás facultades previstas en esta Ley para salvaguardar el derecho de acceso a la información pública.
+f) Ejercer las demás facultades previstas en esta Ley para salvaguardar el derecho de acceso a la información pública.
 
-En materia de protección de datos personales, las previstas en la Ley de Protección de Datos Personales del Estado de Chihuahua, y demás normatividad aplicable.
+VI. En materia de protección de datos personales, las previstas en la Ley de Protección de Datos Personales del Estado de Chihuahua, y demás normatividad aplicable.
 
-En materia de cultura de transparencia, acceso a la información pública y protección de datos personales:
+VII. En materia de cultura de transparencia, acceso a la información pública y protección de datos personales:
 
-Promover y difundir de manera permanente el ejercicio del derecho de acceso a la información pública, la cultura de la transparencia, así como la protección de datos personales.
+a) Promover y difundir de manera permanente el ejercicio del derecho de acceso a la información pública, la cultura de la transparencia, así como la protección de datos personales.
 
-Establecer políticas de transparencia proactiva, dentro del marco del Sistema Nacional, que atiendan las condiciones económicas, sociales y culturales y promuevan, entre otros, la reutilización de la información y empleo de formatos accesibles.
+b) Establecer políticas de transparencia proactiva, dentro del marco del Sistema Nacional, que atiendan las condiciones económicas, sociales y culturales y promuevan, entre otros, la reutilización de la información y empleo de formatos accesibles.
 
-Promover la publicación de la información en datos abiertos y accesibles.
+c) Promover la publicación de la información en datos abiertos y accesibles.
 
-Coordinarse con las autoridades competentes para que en los procedimientos de acceso a la información, así como en los medios de impugnación, se contemple contar con la información necesaria en lenguas indígenas y formatos accesibles, para que sean sustanciados y atendidos en la misma lengua y, en su caso, se promuevan los ajustes razonables necesarios si se tratara de personas con discapacidad.
+d) Coordinarse con las autoridades competentes para que en los procedimientos de acceso a la información, así como en los medios de impugnación, se contemple contar con la información necesaria en lenguas indígenas y formatos accesibles, para que sean sustanciados y atendidos en la misma lengua y, en su caso, se promuevan los ajustes razonables necesarios si se tratara de personas con discapacidad.
 
-Capacitar, actualizar y brindar apoyo técnico a los Sujetos Obligados.
+e) Capacitar, actualizar y brindar apoyo técnico a los Sujetos Obligados.
 
-Elaborar guías que expliquen los procedimientos y trámites que deban realizarse ante los Sujetos Obligados y ante el Organismo Garante.
+f) Elaborar guías que expliquen los procedimientos y trámites que deban realizarse ante los Sujetos Obligados y ante el Organismo Garante.
 
-Proponer que en los programas y planes de estudio, libros y materiales que se utilicen en las instituciones educativas, de todos los niveles y modalidades del Estado, se incluyan contenidos y referencias a los derechos tutelados en esta Ley.
+g) Proponer que en los programas y planes de estudio, libros y materiales que se utilicen en las instituciones educativas, de todos los niveles y modalidades del Estado, se incluyan contenidos y referencias a los derechos tutelados en esta Ley.
 
-Promover que las instituciones de educación superior públicas y privadas incluyan asignaturas que ponderen los derechos tutelados en esta Ley, dentro de sus actividades académicas curriculares y extracurriculares.
+h) Promover que las instituciones de educación superior públicas y privadas incluyan asignaturas que ponderen los derechos tutelados en esta Ley, dentro de sus actividades académicas curriculares y extracurriculares.
 
-Elaborar y publicar estudios, investigaciones y, en general, apoyar cualquier medio que difunda el conocimiento de la materia.
+i) Elaborar y publicar estudios, investigaciones y, en general, apoyar cualquier medio que difunda el conocimiento de la materia.
 
-Orientar y auxiliar a las personas para ejercer los derechos de acceso a la información y protección de datos personales.
+j) Orientar y auxiliar a las personas para ejercer los derechos de acceso a la información y protección de datos personales.
 
-Impulsar, conjuntamente con instituciones de educación superior, la integración de centros de investigación, difusión y docencia sobre la transparencia, rendición de cuentas, el derecho de acceso a la información pública y la protección de datos personales, que promuevan el conocimiento sobre estos temas y coadyuven con el Organismo Garante en sus tareas sustantivas.
+k) Impulsar, conjuntamente con instituciones de educación superior, la integración de centros de investigación, difusión y docencia sobre la transparencia, rendición de cuentas, el derecho de acceso a la información pública y la protección de datos personales, que promuevan el conocimiento sobre estos temas y coadyuven con el Organismo Garante en sus tareas sustantivas.
 
-Participar, en conjunto con el Archivo General del Estado, en el establecimiento de las políticas de creación, clasificación, tratamiento, conservación y resguardo de la información contenida en todos y cada uno de los archivos públicos e históricos.
+l) Participar, en conjunto con el Archivo General del Estado, en el establecimiento de las políticas de creación, clasificación, tratamiento, conservación y resguardo de la información contenida en todos y cada uno de los archivos públicos e históricos.
 
-Promover, en las bibliotecas y entidades especializadas en materia de archivos, la instalación de módulos de información pública, que faciliten el ejercicio del derecho de acceso a la información y la consulta de la información derivada de las obligaciones de transparencia a que se refiere esta Ley.
+m) Promover, en las bibliotecas y entidades especializadas en materia de archivos, la instalación de módulos de información pública, que faciliten el ejercicio del derecho de acceso a la información y la consulta de la información derivada de las obligaciones de transparencia a que se refiere esta Ley.
 
-Promover la igualdad sustantiva.
+n) Promover la igualdad sustantiva.
 
-Garantizar condiciones de accesibilidad para que los grupos vulnerables puedan ejercer, en igualdad de circunstancias, su derecho de acceso a la información.
+o) Garantizar condiciones de accesibilidad para que los grupos vulnerables puedan ejercer, en igualdad de circunstancias, su derecho de acceso a la información.
 
-Promover, en coordinación con autoridades federales, estatales y municipales, la participación ciudadana y de organizaciones sociales en talleres, seminarios y actividades que tengan por objeto la difusión de los temas de transparencia y derecho de acceso a la información.
+p) Promover, en coordinación con autoridades federales, estatales y municipales, la participación ciudadana y de organizaciones sociales en talleres, seminarios y actividades que tengan por objeto la difusión de los temas de transparencia y derecho de acceso a la información.
 
-Desarrollar, con el apoyo de centros comunitarios digitales y bibliotecas públicas, universitarias, gubernamentales y especializadas programas de formación de usuarios del derecho de acceso a la información para promover su ejercicio y aprovechamiento, privilegiando a integrantes de sectores vulnerables o marginados de la población.
+q) Desarrollar, con el apoyo de centros comunitarios digitales y bibliotecas públicas, universitarias, gubernamentales y especializadas programas de formación de usuarios del derecho de acceso a la información para promover su ejercicio y aprovechamiento, privilegiando a integrantes de sectores vulnerables o marginados de la población.
 
-Impulsar estrategias que pongan al alcance, de los diversos sectores de la sociedad, los medios para el ejercicio del derecho de acceso a la información, acordes a su contexto sociocultural.
+r) Impulsar estrategias que pongan al alcance, de los diversos sectores de la sociedad, los medios para el ejercicio del derecho de acceso a la información, acordes a su contexto sociocultural.
 
-Fomentar los principios de gobierno abierto, la transparencia, la rendición de cuentas, la participación ciudadana, la accesibilidad y la innovación tecnológica.
+s) Fomentar los principios de gobierno abierto, la transparencia, la rendición de cuentas, la participación ciudadana, la accesibilidad y la innovación tecnológica.
 
-Emitir recomendaciones a los sujetos obligados para diseñar, implementar y evaluar acciones de apertura gubernamental que permitan orientar las políticas internas en la materia.
+t) Emitir recomendaciones a los sujetos obligados para diseñar, implementar y evaluar acciones de apertura gubernamental que permitan orientar las políticas internas en la materia.
 
-Las demás que resulten necesarias para lograr estos objetivos.
+u) Las demás que resulten necesarias para lograr estos objetivos.
 
-En materia normativa:
+VIII. En materia normativa:
 
-Iniciar, ante el H. Congreso del Estado, leyes o decretos en asuntos de su competencia.
+a) Iniciar, ante el H. Congreso del Estado, leyes o decretos en asuntos de su competencia.
 
-Proponer al Poder Ejecutivo, el reglamento de esta Ley y sus modificaciones.
+b) Proponer al Poder Ejecutivo, el reglamento de esta Ley y sus modificaciones.
 
-Expedir los lineamientos generales, para el mejor cumplimiento de esta Ley, mismos que serán de observancia obligatoria para todos los Sujetos Obligados.
+c) Expedir los lineamientos generales, para el mejor cumplimiento de esta Ley, mismos que serán de observancia obligatoria para todos los Sujetos Obligados.
 
-Expedir el Reglamento Interior del Organismo Garante y el del servicio profesional de carrera para los servidores públicos del mismo.
+d) Expedir el Reglamento Interior del Organismo Garante y el del servicio profesional de carrera para los servidores públicos del mismo.
 
-Implementar las medidas necesarias para la sistematización y la protección de los archivos en poder de los Sujetos Obligados.
+e) Implementar las medidas necesarias para la sistematización y la protección de los archivos en poder de los Sujetos Obligados.
 
-Interponer acciones de inconstitucionalidad en contra de leyes expedidas por el H. Congreso del Estado, que vulneren el derecho de acceso a la información pública y la protección de datos personales.
+f) Interponer acciones de inconstitucionalidad en contra de leyes expedidas por el H. Congreso del Estado, que vulneren el derecho de acceso a la información pública y la protección de datos personales.
 
-Conocer y resolver las denuncias interpuestas por particulares, por incumplimiento de las obligaciones de transparencia.
+g) Conocer y resolver las denuncias interpuestas por particulares, por incumplimiento de las obligaciones de transparencia.
 
-Hacer del conocimiento de la instancia competente la probable responsabilidad por el incumplimiento de las obligaciones previstas en la presente Ley y en las demás disposiciones aplicables.
+h) Hacer del conocimiento de la instancia competente la probable responsabilidad por el incumplimiento de las obligaciones previstas en la presente Ley y en las demás disposiciones aplicables.
 
-Determinar y ejecutar, según corresponda, las medidas de apremio y sanciones, de conformidad con lo señalado en la presente Ley.
+i) Determinar y ejecutar, según corresponda, las medidas de apremio y sanciones, de conformidad con lo señalado en la presente Ley.
 
-En materia de administración y gobierno interno:
+IX. En materia de administración y gobierno interno:
 
-Designar, a propuesta del (la) Comisionado (a) Presidente (a), al (la) Secretario (a) Ejecutivo (a) y demás directivos del Organismo Garante.
+a) Designar, a propuesta del (la) Comisionado (a) Presidente (a), al (la) Secretario (a) Ejecutivo (a) y demás directivos del Organismo Garante.
 
-Establecer la estructura administrativa del Organismo Garante y su jerarquización.
+b) Establecer la estructura administrativa del Organismo Garante y su jerarquización.
 
 Los servidores públicos del Organismo Garante estarán integrados en un servicio profesional de carrera, en los términos del reglamento que se expida para tal efecto.
 
-Examinar, discutir y, en su caso, aprobar o modificar los programas que someta a su consideración el (la) Secretario (a) Ejecutivo (a).
+c) Examinar, discutir y, en su caso, aprobar o modificar los programas que someta a su consideración el (la) Secretario (a) Ejecutivo (a).
 
-Conocer y, en su caso, aprobar los informes que rinda el (la) Secretario (a) Ejecutivo (a), sobre sus gestiones y los resultados de estas.
+d) Conocer y, en su caso, aprobar los informes que rinda el (la) Secretario (a) Ejecutivo (a), sobre sus gestiones y los resultados de estas.
 
-Aprobar el informe anual que presentará el (la) Comisionado (a) Presidente (a) al H. Congreso del Estado.
+e) Aprobar el informe anual que presentará el (la) Comisionado (a) Presidente (a) al H. Congreso del Estado.
 
-Establecer un sistema que garantice y haga efectivo el adecuado y pleno ejercicio de los derechos de acceso a la información pública y protección de datos personales, así como de rendición de cuentas del Organismo Garante.
+f) Establecer un sistema que garantice y haga efectivo el adecuado y pleno ejercicio de los derechos de acceso a la información pública y protección de datos personales, así como de rendición de cuentas del Organismo Garante.
 
-Dirimir cualquier tipo de conflicto competencial entre los órganos del Organismo Garante, resolviendo en definitiva.
+g) Dirimir cualquier tipo de conflicto competencial entre los órganos del Organismo Garante, resolviendo en definitiva.
 
-Aprobar el proyecto de presupuesto anual de egresos del Organismo Garante, a efecto de que el (la) Comisionado (a) Presidente (a) lo envíe al titular del Poder Ejecutivo del Estado, para que sin modificación alguna lo presente al H. Congreso del Estado.
+h) Aprobar el proyecto de presupuesto anual de egresos del Organismo Garante, a efecto de que el (la) Comisionado (a) Presidente (a) lo envíe al titular del Poder Ejecutivo del Estado, para que sin modificación alguna lo presente al H. Congreso del Estado.
 
-Resolver sobre la enajenación o gravamen de los bienes que integran el patrimonio del Organismo Garante.
+i) Resolver sobre la enajenación o gravamen de los bienes que integran el patrimonio del Organismo Garante.
 
-Aprobar la celebración de convenios que comprometan el patrimonio del Organismo Garante.
+j) Aprobar la celebración de convenios que comprometan el patrimonio del Organismo Garante.
 
-Establecer las normas, procedimientos y criterios para la administración de los recursos financieros y materiales del Organismo Garante.
+k) Establecer las normas, procedimientos y criterios para la administración de los recursos financieros y materiales del Organismo Garante.
 
-Enviar para su publicación en el Periódico Oficial del Estado, los reglamentos, acuerdos y demás disposiciones que requieran difusión.
+l) Enviar para su publicación en el Periódico Oficial del Estado, los reglamentos, acuerdos y demás disposiciones que requieran difusión.
 
-Dictar todas aquellas medidas para el mejor funcionamiento del Organismo Garante.
+m) Dictar todas aquellas medidas para el mejor funcionamiento del Organismo Garante.
 
 *ADICIONADO, P.O. 13 DE MARZO DE 2019*
 
-Conocer y opinar sobre los informes que rinda la persona titular del Órgano Interno de Control.
+n) Conocer y opinar sobre los informes que rinda la persona titular del Órgano Interno de Control.
 
-En materia de relaciones interinstitucionales:
+X. En materia de relaciones interinstitucionales:
 
-Participar en el Consejo Nacional.
+a) Participar en el Consejo Nacional.
 
-Celebrar convenios con los Sujetos Obligados que propicien la publicación de la información en el marco de las políticas de transparencia proactiva.
+b) Celebrar convenios con los Sujetos Obligados que propicien la publicación de la información en el marco de las políticas de transparencia proactiva.
 
-Celebrar convenios con Organismos Garantes, autoridades federales, estatales o municipales.
+c) Celebrar convenios con Organismos Garantes, autoridades federales, estatales o municipales.
 
-Celebrar convenios con organismos nacionales e internacionales, organismos de la sociedad civil, particulares o sectores de la sociedad, promoviendo la participación y colaboración para el análisis y mejores prácticas en materia de acceso a la información pública.
+d) Celebrar convenios con organismos nacionales e internacionales, organismos de la sociedad civil, particulares o sectores de la sociedad, promoviendo la participación y colaboración para el análisis y mejores prácticas en materia de acceso a la información pública.
 
-Celebrar convenios con organismos internacionales para allegarse de recursos financieros.
+e) Celebrar convenios con organismos internacionales para allegarse de recursos financieros.
 
-Mantener una efectiva colaboración y coordinación con los Sujetos Obligados, a fin de lograr el cumplimiento de esta Ley.
+f) Mantener una efectiva colaboración y coordinación con los Sujetos Obligados, a fin de lograr el cumplimiento de esta Ley.
 
 ###### Artículo 20.
 
@@ -474,29 +474,29 @@ Para ser Comisionado (a) del Organismo Garante se requiere:
 
 *REFORMADO, P.O. 15 DE ENERO DE 2020*
 
-Ciudadanía mexicana.
+a) Ciudadanía mexicana.
 
 *REFORMADO, P.O. 15 DE ENERO DE 2020*
 
-No haber recibido condena por la comisión de algún delito doloso.
+b) No haber recibido condena por la comisión de algún delito doloso.
 
 *REFORMADO, P.O. 15 DE ENERO DE 2020*
 
-Contar con grado de licenciatura.
+c) Contar con grado de licenciatura.
 
 *REFORMADO, P.O. 15 DE ENERO DE 2020*
 
-Contar con experiencia mínima de un año en materia de transparencia, acceso a la información pública y protección de datos personales.
+d) Contar con experiencia mínima de un año en materia de transparencia, acceso a la información pública y protección de datos personales.
 
 Dicha experiencia deberá ser comprobable mediante documentos expedidos por autoridades, organismos públicos u organizaciones en la materia.
 
 *REFORMADO, P.O. 15 DE ENERO DE 2020*
 
-No haber ocupado algún puesto de elección popular, la dirigencia de un partido o agrupación política, ministro de culto religioso, o la titularidad de la Fiscalía General del Estado, de alguna Secretaría de Estado, de organismos descentralizados y autónomos, o sus equivalentes en el orden federal, estatal o municipal, durante los dos años anteriores a su designación.
+e) No haber ocupado algún puesto de elección popular, la dirigencia de un partido o agrupación política, ministro de culto religioso, o la titularidad de la Fiscalía General del Estado, de alguna Secretaría de Estado, de organismos descentralizados y autónomos, o sus equivalentes en el orden federal, estatal o municipal, durante los dos años anteriores a su designación.
 
 *ADICIONADO, P.O. 10 DE ENERO DE 2024*
 
-No ser persona deudora alimentaria morosa, conforme a lo establecido en la Ley del Registro Estatal de Personas Deudoras Alimentarias Morosas de Chihuahua.
+f) No ser persona deudora alimentaria morosa, conforme a lo establecido en la Ley del Registro Estatal de Personas Deudoras Alimentarias Morosas de Chihuahua.
 
 Durante el tiempo que los (las) Comisionados (as) duren en su encargo no podrán tener ningún otro empleo, cargo o comisión, salvo en instituciones docentes o de beneficencia.
 
@@ -508,53 +508,53 @@ Los miembros del Pleno podrán ser removidos de sus cargos, por el H. Congreso d
 
 El (la) Presidente (a) del Pleno tendrá las atribuciones y obligaciones siguientes:
 
-Representar legalmente al Organismo Garante con facultades de mandatario para actos de administración, pleitos y cobranzas y de dominio, así como otorgar y sustituir poderes generales y especiales para estos actos, de conformidad con las disposiciones jurídicas aplicables y previa autorización del Pleno.
+I. Representar legalmente al Organismo Garante con facultades de mandatario para actos de administración, pleitos y cobranzas y de dominio, así como otorgar y sustituir poderes generales y especiales para estos actos, de conformidad con las disposiciones jurídicas aplicables y previa autorización del Pleno.
 
-Vigilar el correcto desempeño de las actividades del Organismo Garante.
+II. Vigilar el correcto desempeño de las actividades del Organismo Garante.
 
-Convocar a sesiones al Pleno y conducir las mismas, en los términos del reglamento respectivo.
+III. Convocar a sesiones al Pleno y conducir las mismas, en los términos del reglamento respectivo.
 
-Cumplir y hacer cumplir los acuerdos adoptados por el Pleno.
+IV. Cumplir y hacer cumplir los acuerdos adoptados por el Pleno.
 
-Rendir los informes ante las autoridades competentes, en representación del Organismo Garante.
+V. Rendir los informes ante las autoridades competentes, en representación del Organismo Garante.
 
-Emitir los acuerdos necesarios para el cumplimiento de sus funciones.
+VI. Emitir los acuerdos necesarios para el cumplimiento de sus funciones.
 
-Ejercer, en caso de empate, el voto de calidad razonado.
+VII. Ejercer, en caso de empate, el voto de calidad razonado.
 
-Presentar, por escrito, al H. Congreso del Estado, el informe anual aprobado por el Pleno, a más tardar en la sexta sesión ordinaria del segundo período ordinario de sesiones de cada año legislativo.
+VIII. Presentar, por escrito, al H. Congreso del Estado, el informe anual aprobado por el Pleno, a más tardar en la sexta sesión ordinaria del segundo período ordinario de sesiones de cada año legislativo.
 
-Ejercer por sí, a través del (la) Secretario (a) Ejecutivo (a), o de los órganos designados en el Reglamento, el presupuesto de egresos del Organismo Garante, bajo la supervisión del Pleno.
+IX. Ejercer por sí, a través del (la) Secretario (a) Ejecutivo (a), o de los órganos designados en el Reglamento, el presupuesto de egresos del Organismo Garante, bajo la supervisión del Pleno.
 
-Representar al Organismo Garante ante el Consejo Nacional.
+X. Representar al Organismo Garante ante el Consejo Nacional.
 
 En caso de ausencia, el Pleno designará a quien habrá de sustituirlo.
 
-Las demás que le confiera esta Ley y su reglamento.
+XI. Las demás que le confiera esta Ley y su reglamento.
 
 ###### Artículo 25.
 
 El (la) Secretario (a) Ejecutivo (a) del Organismo Garante deberá reunir los mismos requisitos que se exigen para ser Comisionado (a) y, además, tener título de Licenciado en Derecho y tendrá las siguientes facultades y obligaciones:
 
-Asistir y participar con voz, pero sin voto, en las sesiones del Pleno.
+I. Asistir y participar con voz, pero sin voto, en las sesiones del Pleno.
 
-Cumplir y hacer cumplir los acuerdos del Pleno, en el ámbito de su competencia.
+II. Cumplir y hacer cumplir los acuerdos del Pleno, en el ámbito de su competencia.
 
-Remitir al (la) Comisionado (a) Presidente (a) los informes mensuales sobre los asuntos de su competencia para su consideración y, en su caso, la aprobación del Pleno.
+III. Remitir al (la) Comisionado (a) Presidente (a) los informes mensuales sobre los asuntos de su competencia para su consideración y, en su caso, la aprobación del Pleno.
 
-Supervisar el funcionamiento técnico de los órganos del Organismo Garante y el desarrollo de sus actividades.
+IV. Supervisar el funcionamiento técnico de los órganos del Organismo Garante y el desarrollo de sus actividades.
 
-Supervisar los programas de reclutamiento, selección, formación y desarrollo del personal del Organismo Garante, en los términos del Reglamento del Servicio Profesional de Carrera.
+V. Supervisar los programas de reclutamiento, selección, formación y desarrollo del personal del Organismo Garante, en los términos del Reglamento del Servicio Profesional de Carrera.
 
-Aplicar las políticas, normas y procedimientos para la administración de los recursos humanos, financieros y materiales del Organismo Garante, en los términos de su Reglamento Interior.
+VI. Aplicar las políticas, normas y procedimientos para la administración de los recursos humanos, financieros y materiales del Organismo Garante, en los términos de su Reglamento Interior.
 
-Fijar, previo acuerdo con el (la) Comisionado (a) Presidente (a), las directrices que le permitan a cada órgano del Organismo Garante el cumplimiento de las funciones y atribuciones que les están conferidas de conformidad con lo establecido por el Reglamento Interior del Organismo Garante.
+VII. Fijar, previo acuerdo con el (la) Comisionado (a) Presidente (a), las directrices que le permitan a cada órgano del Organismo Garante el cumplimiento de las funciones y atribuciones que les están conferidas de conformidad con lo establecido por el Reglamento Interior del Organismo Garante.
 
-Sustanciar los procedimientos de responsabilidades instaurados en contra del personal del Organismo Garante.
+VIII. Sustanciar los procedimientos de responsabilidades instaurados en contra del personal del Organismo Garante.
 
-Expedir copias certificadas de los documentos que obren en los archivos del Organismo Garante, así como de las versiones públicas que, en su caso, se elaboren.
+IX. Expedir copias certificadas de los documentos que obren en los archivos del Organismo Garante, así como de las versiones públicas que, en su caso, se elaboren.
 
-Las demás que le confiera esta Ley y su reglamento.
+X. Las demás que le confiera esta Ley y su reglamento.
 
 ###### Artículo 26.
 
@@ -588,19 +588,19 @@ Cuando el Consejo Consultivo sesione, el Organismo Garante proporcionará las in
 
 El Consejo Consultivo tendrá las siguientes facultades:
 
-Opinar sobre el programa anual de trabajo del Organismo Garante y su cumplimiento.
+I. Opinar sobre el programa anual de trabajo del Organismo Garante y su cumplimiento.
 
-Opinar sobre el proyecto de presupuesto para el ejercicio del año siguiente.
+II. Opinar sobre el proyecto de presupuesto para el ejercicio del año siguiente.
 
-Conocer el informe del Organismo Garante sobre el presupuesto asignado a programas y el ejercicio presupuestal y emitir las observaciones correspondientes.
+III. Conocer el informe del Organismo Garante sobre el presupuesto asignado a programas y el ejercicio presupuestal y emitir las observaciones correspondientes.
 
-Emitir opiniones no vinculantes, a petición del Organismo Garante o por iniciativa propia, sobre temas relevantes en las materias de transparencia, acceso a la información, accesibilidad y protección de datos personales.
+IV. Emitir opiniones no vinculantes, a petición del Organismo Garante o por iniciativa propia, sobre temas relevantes en las materias de transparencia, acceso a la información, accesibilidad y protección de datos personales.
 
-Emitir opiniones técnicas para la mejora continua en el ejercicio de las funciones sustantivas del Organismo Garante.
+V. Emitir opiniones técnicas para la mejora continua en el ejercicio de las funciones sustantivas del Organismo Garante.
 
-Opinar sobre la adopción de criterios generales en materia sustantiva.
+VI. Opinar sobre la adopción de criterios generales en materia sustantiva.
 
-Analizar y proponer la ejecución de programas, proyectos y acciones relacionados con la materia de transparencia y acceso a la información y su accesibilidad, así como la protección de datos personales.
+VII. Analizar y proponer la ejecución de programas, proyectos y acciones relacionados con la materia de transparencia y acceso a la información y su accesibilidad, así como la protección de datos personales.
 
 #### Capítulo IV · DEL ÓRGANO INTERNO DE CONTROL
 
@@ -624,83 +624,83 @@ En el desempeño de su cargo, la persona titular del Órgano Interno de Control 
 
 El Órgano Interno de Control tendrá las siguientes atribuciones:
 
-Las que contempla la Ley General de Responsabilidades Administrativas.
+I. Las que contempla la Ley General de Responsabilidades Administrativas.
 
 *REFORMADA, P.O. 7 DE AGOSTO DE 2021*
 
-Fiscalizar y verificar que el ejercicio del gasto del Organismo Garante se realice conforme a la normatividad aplicable, los programas aprobados y los montos autorizados.
+II. Fiscalizar y verificar que el ejercicio del gasto del Organismo Garante se realice conforme a la normatividad aplicable, los programas aprobados y los montos autorizados.
 
-Presentar al Pleno los informes de las revisiones y auditorías que se realicen para verificar la correcta y legal aplicación de los recursos y bienes del Organismo Garante.
+III. Presentar al Pleno los informes de las revisiones y auditorías que se realicen para verificar la correcta y legal aplicación de los recursos y bienes del Organismo Garante.
 
-Revisar que las operaciones presupuestales que realice el Organismo Garante, se hagan con apego a las disposiciones legales y administrativas aplicables y, en su caso, determinar las irregularidades de las mismas y las causas que les dieron origen.
+IV. Revisar que las operaciones presupuestales que realice el Organismo Garante, se hagan con apego a las disposiciones legales y administrativas aplicables y, en su caso, determinar las irregularidades de las mismas y las causas que les dieron origen.
 
-Promover, ante las instancias correspondientes, las acciones administrativas y legales que se deriven de los resultados de las auditorías.
+V. Promover, ante las instancias correspondientes, las acciones administrativas y legales que se deriven de los resultados de las auditorías.
 
-Investigar, en el ámbito de su competencia, los actos u omisiones que impliquen alguna irregularidad o conducta ilícita en el ingreso, egreso, manejo, custodia y aplicación de fondos y recursos del Organismo Garante.
+VI. Investigar, en el ámbito de su competencia, los actos u omisiones que impliquen alguna irregularidad o conducta ilícita en el ingreso, egreso, manejo, custodia y aplicación de fondos y recursos del Organismo Garante.
 
-Evaluar los informes de avance de la gestión financiera respecto de los programas autorizados y los relativos a procesos concluidos.
+VII. Evaluar los informes de avance de la gestión financiera respecto de los programas autorizados y los relativos a procesos concluidos.
 
-Evaluar el cumplimiento de los objetivos y metas fijadas en los programas de naturaleza administrativa contenidos en el Presupuesto de Egresos del Organismo Garante, empleando la metodología que determine.
-
-*REFORMADA, P.O. 7 DE AGOSTO DE 2021*
-
-Recibir quejas y denuncias conforme a las leyes y competencia aplicables.
+VIII. Evaluar el cumplimiento de los objetivos y metas fijadas en los programas de naturaleza administrativa contenidos en el Presupuesto de Egresos del Organismo Garante, empleando la metodología que determine.
 
 *REFORMADA, P.O. 7 DE AGOSTO DE 2021*
 
-Solicitar la información, efectuar visitas de inspección e intervenciones de control a las áreas y órganos del Organismo Garante para el cumplimento de sus funciones. Las solicitudes y visitas a que se refiere esta fracción podrán realizarse por la persona titular del Órgano Interno de Control o por conducto de las diversas áreas del propio Órgano Interno de Control a las que se les asignen de forma concurrente las mismas.
-
-Recibir, tramitar y resolver las inconformidades, procedimientos y recursos administrativos que se promuevan en términos de la Ley de Adquisiciones, Arrendamientos y Contratación de Servicios del Estado, de la Ley de Obras Públicas y Servicios Relacionados con las Mismas del Estado de Chihuahua, y sus Reglamentos.
+IX. Recibir quejas y denuncias conforme a las leyes y competencia aplicables.
 
 *REFORMADA, P.O. 7 DE AGOSTO DE 2021*
 
-Intervenir en los actos de entrega-recepción de las personas servidoras públicas del Organismo Garante de mandos medios y superiores, así como de quienes, por la naturaleza e importancia de sus funciones, manejo de recursos públicos, personal a su cargo o resguardo de información, deban realizar la entrega recepción, por determinación de quien tenga superioridad jerárquica o del Órgano Interno de Control, en los términos de la normatividad aplicable.
+X. Solicitar la información, efectuar visitas de inspección e intervenciones de control a las áreas y órganos del Organismo Garante para el cumplimento de sus funciones. Las solicitudes y visitas a que se refiere esta fracción podrán realizarse por la persona titular del Órgano Interno de Control o por conducto de las diversas áreas del propio Órgano Interno de Control a las que se les asignen de forma concurrente las mismas.
+
+XI. Recibir, tramitar y resolver las inconformidades, procedimientos y recursos administrativos que se promuevan en términos de la Ley de Adquisiciones, Arrendamientos y Contratación de Servicios del Estado, de la Ley de Obras Públicas y Servicios Relacionados con las Mismas del Estado de Chihuahua, y sus Reglamentos.
 
 *REFORMADA, P.O. 7 DE AGOSTO DE 2021*
 
-Participar en los comités, subcomités y demás órganos colegiados de los que el Órgano Interno de Control forme parte e intervenir en los actos que se deriven de los mismos.
+XII. Intervenir en los actos de entrega-recepción de las personas servidoras públicas del Organismo Garante de mandos medios y superiores, así como de quienes, por la naturaleza e importancia de sus funciones, manejo de recursos públicos, personal a su cargo o resguardo de información, deban realizar la entrega recepción, por determinación de quien tenga superioridad jerárquica o del Órgano Interno de Control, en los términos de la normatividad aplicable.
 
 *REFORMADA, P.O. 7 DE AGOSTO DE 2021*
 
-Atender las solicitudes de las diferentes áreas administrativas del Organismo Garante en los asuntos de su competencia.
-
-Proponer los proyectos de modificación o actualización de su estructura orgánica o sus recursos.
-
-Formular el anteproyecto de presupuesto del Órgano Interno de Control.
+XIII. Participar en los comités, subcomités y demás órganos colegiados de los que el Órgano Interno de Control forme parte e intervenir en los actos que se deriven de los mismos.
 
 *REFORMADA, P.O. 7 DE AGOSTO DE 2021*
 
-Presentar de manera informativa al Pleno, en el mes de diciembre, un plan anual de trabajo para el siguiente ejercicio, el cual podrá ser modificado en atención a las circunstancias operativas del Órgano Interno de Control; así como un informe de gestión anual en el mes de febrero, respecto del ejercicio inmediato anterior al que se reporta.
+XIV. Atender las solicitudes de las diferentes áreas administrativas del Organismo Garante en los asuntos de su competencia.
 
-Presentar al Pleno los informes respecto de los expedientes relativos a las faltas administrativas y, en su caso, sobre la imposición de sanciones en materia de responsabilidades administrativas.
+XV. Proponer los proyectos de modificación o actualización de su estructura orgánica o sus recursos.
+
+XVI. Formular el anteproyecto de presupuesto del Órgano Interno de Control.
+
+*REFORMADA, P.O. 7 DE AGOSTO DE 2021*
+
+XVII. Presentar de manera informativa al Pleno, en el mes de diciembre, un plan anual de trabajo para el siguiente ejercicio, el cual podrá ser modificado en atención a las circunstancias operativas del Órgano Interno de Control; así como un informe de gestión anual en el mes de febrero, respecto del ejercicio inmediato anterior al que se reporta.
+
+XVIII. Presentar al Pleno los informes respecto de los expedientes relativos a las faltas administrativas y, en su caso, sobre la imposición de sanciones en materia de responsabilidades administrativas.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 7 DE AGOSTO DE 2021*
 
-Nombrar y remover libremente al personal del Órgano Interno de Control.
+XIX. Nombrar y remover libremente al personal del Órgano Interno de Control.
 
 *ADICIONADA, P.O. 7 DE AGOSTO DE 2021*
 
-Certificar las copias de los documentos que se encuentren en los archivos del Órgano Interno de Control, así como de aquellos que por las actividades que realiza, tenga acceso o tenga a la vista, para el cumplimiento de sus funciones.
+XX. Certificar las copias de los documentos que se encuentren en los archivos del Órgano Interno de Control, así como de aquellos que por las actividades que realiza, tenga acceso o tenga a la vista, para el cumplimiento de sus funciones.
 
 *ADICIONADA, P.O. 7 DE AGOSTO DE 2021*
 
-Llevar los registros y libros de gobierno de los asuntos de su competencia.
+XXI. Llevar los registros y libros de gobierno de los asuntos de su competencia.
 
 *ADICIONADA, P.O. 7 DE AGOSTO DE 2021*
 
-Emitir reglamentos, lineamientos, manuales, guías y disposiciones de carácter general que se requieran para la debida organización y funcionamiento del Órgano Interno de Control, así como para el ejercicio de las atribuciones que las leyes y demás ordenamientos jurídicos le otorgan; debiendo ordenar, en su caso, la publicación en el Periódico Oficial del Estado.
+XXII. Emitir reglamentos, lineamientos, manuales, guías y disposiciones de carácter general que se requieran para la debida organización y funcionamiento del Órgano Interno de Control, así como para el ejercicio de las atribuciones que las leyes y demás ordenamientos jurídicos le otorgan; debiendo ordenar, en su caso, la publicación en el Periódico Oficial del Estado.
 
 *ADICIONADA, P.O. 7 DE AGOSTO DE 2021*
 
-Presentar, a las diversas áreas administrativas del Órgano Garante, propuestas de mejora, diagnósticos, evaluaciones, programas, proyectos, sistemas tecnológicos o cualquier mecanismo para su mejor funcionamiento y operación del control interno institucional, incluyendo las del propio Órgano Interno de Control.
+XXIII. Presentar, a las diversas áreas administrativas del Órgano Garante, propuestas de mejora, diagnósticos, evaluaciones, programas, proyectos, sistemas tecnológicos o cualquier mecanismo para su mejor funcionamiento y operación del control interno institucional, incluyendo las del propio Órgano Interno de Control.
 
 *ADICIONADA, P.O. 7 DE AGOSTO DE 2021*
 
-Concertar y celebrar, en los casos que estime necesarios, convenios de coordinación con las instancias que requiera con el propósito de apoyar y hacer más eficiente la fiscalización, sin detrimento de sus atribuciones directas.
+XXIV. Concertar y celebrar, en los casos que estime necesarios, convenios de coordinación con las instancias que requiera con el propósito de apoyar y hacer más eficiente la fiscalización, sin detrimento de sus atribuciones directas.
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 7 DE AGOSTO DE 2021*
 
-Las demás que le confieran otros ordenamientos.
+XXV. Las demás que le confieran otros ordenamientos.
 
 ###### Artículo 31 C.
 
@@ -758,21 +758,21 @@ La persona titular del Órgano Interno de Control deberá remitir al Congreso de
 
 Para efectos de esta Ley, son Sujetos Obligados:
 
-El Poder Ejecutivo del Estado.
+I. El Poder Ejecutivo del Estado.
 
-El Poder Judicial del Estado.
+II. El Poder Judicial del Estado.
 
-El Poder Legislativo del Estado.
+III. El Poder Legislativo del Estado.
 
-Los Ayuntamientos o Concejos Municipales y la Administración Pública Municipal.
+IV. Los Ayuntamientos o Concejos Municipales y la Administración Pública Municipal.
 
-Los Organismos Descentralizados y Desconcentrados de la Administración Pública Estatal y Municipal, las Empresas de Participación Estatal y Municipal, los Fideicomisos Públicos y Fondos Públicos.
+V. Los Organismos Descentralizados y Desconcentrados de la Administración Pública Estatal y Municipal, las Empresas de Participación Estatal y Municipal, los Fideicomisos Públicos y Fondos Públicos.
 
-Los Organismos Públicos Autónomos del Estado.
+VI. Los Organismos Públicos Autónomos del Estado.
 
-Los Partidos Políticos y Agrupaciones Políticas.
+VII. Los Partidos Políticos y Agrupaciones Políticas.
 
-Los Sindicatos y las personas físicas y morales de derecho privado constituidas conforme a la ley correspondiente, que reciban recursos públicos, que ejerzan una función pública o realicen actos de autoridad.
+VIII. Los Sindicatos y las personas físicas y morales de derecho privado constituidas conforme a la ley correspondiente, que reciban recursos públicos, que ejerzan una función pública o realicen actos de autoridad.
 
 Quedan incluidos dentro de esta clasificación todos los órganos y dependencias de cada Sujeto Obligado.
 
@@ -782,65 +782,65 @@ En el caso de los fideicomisos y fondos públicos que no cuenten con estructura 
 
 Los Sujetos Obligados, en el ámbito de su competencia, deberán:
 
-Documentar todo acto que se emita en ejercicio de las facultades expresas que les otorguen los ordenamientos jurídicos aplicables, así como sistematizar la información.
+I. Documentar todo acto que se emita en ejercicio de las facultades expresas que les otorguen los ordenamientos jurídicos aplicables, así como sistematizar la información.
 
-Crear y administrar, en el ámbito de sus respectivas competencias, el Sistema de Información.
+II. Crear y administrar, en el ámbito de sus respectivas competencias, el Sistema de Información.
 
 Cuando por las características de la información y los sistemas informativos utilizados, los Sujetos Obligados no cuenten con la totalidad de la información, se elaborará un índice o catálogo donde se haga una reseña de la misma, así como sus características técnicas, la oficina, su ubicación y los responsables de su administración, archivo y resguardo.
 
-Constituir al Comité y designar a los responsables de las Unidades de Transparencia.
+III. Constituir al Comité y designar a los responsables de las Unidades de Transparencia.
 
-Proporcionar capacitación continua, en la materia, a los integrantes del Comité y Unidad de Transparencia.
+IV. Proporcionar capacitación continua, en la materia, a los integrantes del Comité y Unidad de Transparencia.
 
-Constituir y mantener actualizados sus sistemas de archivo y gestión documental, conforme a la normatividad aplicable.
+V. Constituir y mantener actualizados sus sistemas de archivo y gestión documental, conforme a la normatividad aplicable.
 
-Promover la generación, documentación y publicación de la información en formatos abiertos y accesibles.
+VI. Promover la generación, documentación y publicación de la información en formatos abiertos y accesibles.
 
-Proporcionar a los solicitantes información pública clara, veraz, oportuna, pertinente, verificable, completa, desagregada por género, en la forma y términos previstos por esta Ley.
+VII. Proporcionar a los solicitantes información pública clara, veraz, oportuna, pertinente, verificable, completa, desagregada por género, en la forma y términos previstos por esta Ley.
 
-Informar, en términos claros y sencillos, sobre los trámites, costos y procedimientos que deben efectuarse para el ejercicio del derecho de acceso a la información.
+VIII. Informar, en términos claros y sencillos, sobre los trámites, costos y procedimientos que deben efectuarse para el ejercicio del derecho de acceso a la información.
 
-Poner a disposición de las y los solicitantes los recursos humanos, medios administrativos, técnicos y materiales que permitan el efectivo acceso a la información pública procurando, de acuerdo a su capacidad técnica y financiera, la instalación de equipo de cómputo, sistemas informáticos y demás tecnologías de la información que faciliten el acceso a la misma.
+IX. Poner a disposición de las y los solicitantes los recursos humanos, medios administrativos, técnicos y materiales que permitan el efectivo acceso a la información pública procurando, de acuerdo a su capacidad técnica y financiera, la instalación de equipo de cómputo, sistemas informáticos y demás tecnologías de la información que faciliten el acceso a la misma.
 
-Proveer la información a las y los solicitantes por medios escritos, electrónicos, digitales y otros conducentes, tales como fotografías, gráficos, grabaciones o en cualquier otro medio o formato que se encuentre en su posesión, bajo su control o su resguardo.
+X. Proveer la información a las y los solicitantes por medios escritos, electrónicos, digitales y otros conducentes, tales como fotografías, gráficos, grabaciones o en cualquier otro medio o formato que se encuentre en su posesión, bajo su control o su resguardo.
 
-Proteger y resguardar la información clasificada como reservada o confidencial.
+XI. Proteger y resguardar la información clasificada como reservada o confidencial.
 
-Establecer las medidas necesarias para la protección de archivos y sistemas de archivo, para evitar su alteración, pérdida, tratamiento, modificación, afectación o acceso no autorizado, ya sea que los riesgos provengan de la acción humana, de hechos de la naturaleza o de medios técnicos utilizados.
+XII. Establecer las medidas necesarias para la protección de archivos y sistemas de archivo, para evitar su alteración, pérdida, tratamiento, modificación, afectación o acceso no autorizado, ya sea que los riesgos provengan de la acción humana, de hechos de la naturaleza o de medios técnicos utilizados.
 
-Contar con espacios físicos determinados para resguardar sus archivos, siguiendo en todo momento las especificaciones técnicas que la Ley de la materia establezca.
+XIII. Contar con espacios físicos determinados para resguardar sus archivos, siguiendo en todo momento las especificaciones técnicas que la Ley de la materia establezca.
 
-Capacitar y actualizar, de forma permanente, a sus servidores públicos en la cultura de la apertura informativa, el respeto al derecho a la intimidad y a la protección de los datos personales.
+XIV. Capacitar y actualizar, de forma permanente, a sus servidores públicos en la cultura de la apertura informativa, el respeto al derecho a la intimidad y a la protección de los datos personales.
 
-Atender las instrucciones que dicte el Organismo Garante y el Sistema Nacional en materia de información pública, así como informar sobre su cumplimiento.
+XV. Atender las instrucciones que dicte el Organismo Garante y el Sistema Nacional en materia de información pública, así como informar sobre su cumplimiento.
 
-Informar al Organismo Garante de la existencia de archivos de datos personales y la actualización que de los mismos se realice.
+XVI. Informar al Organismo Garante de la existencia de archivos de datos personales y la actualización que de los mismos se realice.
 
-Colaborar con el Organismo Garante en los programas de capacitación y en las acciones que este ponga en marcha.
+XVII. Colaborar con el Organismo Garante en los programas de capacitación y en las acciones que este ponga en marcha.
 
-Fomentar el uso de tecnologías de la información para garantizar la transparencia, el derecho de acceso a la información y la accesibilidad a estos.
+XVIII. Fomentar el uso de tecnologías de la información para garantizar la transparencia, el derecho de acceso a la información y la accesibilidad a estos.
 
-Cumplir las resoluciones y recomendaciones emitidas por el Organismo Garante.
+XIX. Cumplir las resoluciones y recomendaciones emitidas por el Organismo Garante.
 
-Publicar y mantener actualizada las obligaciones de transparencia, de conformidad con esta Ley y demás disposiciones aplicables.
+XX. Publicar y mantener actualizada las obligaciones de transparencia, de conformidad con esta Ley y demás disposiciones aplicables.
 
-Difundir aquella información de interés público.
+XXI. Difundir aquella información de interés público.
 
-Las demás que le confieran esta Ley y otras disposiciones aplicables.
+XXII. Las demás que le confieran esta Ley y otras disposiciones aplicables.
 
 ###### Artículo 34.
 
 En materia de cultura de la transparencia y acceso a la información, los Sujetos Obligados podrán desarrollar o adoptar, incluso mediante convenio, u otra forma jurídica equivalente, con otros Sujetos Obligados, prácticas que tengan por objeto:
 
-Elevar el nivel de cumplimiento de las disposiciones previstas en la presente Ley.
+I. Elevar el nivel de cumplimiento de las disposiciones previstas en la presente Ley.
 
-Armonizar el acceso a la información por sectores.
+II. Armonizar el acceso a la información por sectores.
 
-Facilitar el ejercicio del derecho de acceso a la información a las personas.
+III. Facilitar el ejercicio del derecho de acceso a la información a las personas.
 
-Procurar la accesibilidad de la información.
+IV. Procurar la accesibilidad de la información.
 
-Fomentar las prácticas de gobierno abierto.
+V. Fomentar las prácticas de gobierno abierto.
 
 #### Capítulo II · DEL COMITÉ DE TRANSPARENCIA
 
@@ -858,35 +858,35 @@ Tratándose de los Sujetos Obligados a que se refieren las fracciones VII y VIII
 
 Compete al Comité de Transparencia:
 
-Diseñar e implantar el Sistema de Información del Sujeto Obligado.
+I. Diseñar e implantar el Sistema de Información del Sujeto Obligado.
 
-Vigilar que el Sistema de Información del Sujeto Obligado se ajuste a la normatividad aplicable y, en su caso, efectuar los correctivos que procedan.
+II. Vigilar que el Sistema de Información del Sujeto Obligado se ajuste a la normatividad aplicable y, en su caso, efectuar los correctivos que procedan.
 
-Resolver en torno a la clasificación de información que realicen los titulares de áreas conforme a los criterios que al efecto expida el Sujeto Obligado, de conformidad con lo dispuesto en esta Ley, elaborando, en los casos procedentes, la versión pública de dicha información.
+III. Resolver en torno a la clasificación de información que realicen los titulares de áreas conforme a los criterios que al efecto expida el Sujeto Obligado, de conformidad con lo dispuesto en esta Ley, elaborando, en los casos procedentes, la versión pública de dicha información.
 
-Resolver sobre la ampliación el plazo de reserva de la información y presentarla para su autorización al Organismo Garante.
+IV. Resolver sobre la ampliación el plazo de reserva de la información y presentarla para su autorización al Organismo Garante.
 
-Resolver sobre la ampliación del plazo para la entrega de la información.
+V. Resolver sobre la ampliación del plazo para la entrega de la información.
 
-Acceder a la información del Sujeto Obligado para resolver sobre la clasificación realizada por los titulares de áreas, conforme a la normatividad previamente establecida para tal efecto y para opinar sobre las formas sobre su resguardo o salvaguarda.
+VI. Acceder a la información del Sujeto Obligado para resolver sobre la clasificación realizada por los titulares de áreas, conforme a la normatividad previamente establecida para tal efecto y para opinar sobre las formas sobre su resguardo o salvaguarda.
 
-Supervisar el registro, actualización y eficacia de la gestión de las solicitudes de acceso a la información, así como sus trámites, costos y resultados.
+VII. Supervisar el registro, actualización y eficacia de la gestión de las solicitudes de acceso a la información, así como sus trámites, costos y resultados.
 
-Confirmar, modificar o revocar las determinaciones que en materia de ampliación del plazo de respuesta, clasificación de la información y declaración de inexistencia o de incompetencia realicen los titulares de las áreas de los Sujetos Obligados.
+VIII. Confirmar, modificar o revocar las determinaciones que en materia de ampliación del plazo de respuesta, clasificación de la información y declaración de inexistencia o de incompetencia realicen los titulares de las áreas de los Sujetos Obligados.
 
-Ordenar, en su caso, a las áreas competentes que generen la información que derivado de sus facultades, competencias y funciones deban tener en posesión o que previa acreditación de la imposibilidad de su generación, exponga, de forma fundada y motivada, las razones por las cuales, en el caso particular, no ejercieron dichas facultades, competencias o funciones.
+IX. Ordenar, en su caso, a las áreas competentes que generen la información que derivado de sus facultades, competencias y funciones deban tener en posesión o que previa acreditación de la imposibilidad de su generación, exponga, de forma fundada y motivada, las razones por las cuales, en el caso particular, no ejercieron dichas facultades, competencias o funciones.
 
-Establecer políticas para facilitar la obtención de información y el ejercicio del derecho de acceso a la información.
+X. Establecer políticas para facilitar la obtención de información y el ejercicio del derecho de acceso a la información.
 
-Supervisar la aplicación de los lineamientos, criterios y recomendaciones expedidos por el Organismo Garante.
+XI. Supervisar la aplicación de los lineamientos, criterios y recomendaciones expedidos por el Organismo Garante.
 
-Enviar los datos necesarios para la elaboración del informe anual del Organismo Garante.
+XII. Enviar los datos necesarios para la elaboración del informe anual del Organismo Garante.
 
-Promover la capacitación y actualización del personal adscrito a la o las Unidades de Transparencia.
+XIII. Promover la capacitación y actualización del personal adscrito a la o las Unidades de Transparencia.
 
-Establecer programas de capacitación en materia de transparencia, acceso a la información, accesibilidad y protección de datos personales para todos los servidores públicos o integrantes del Sujeto Obligado.
+XIV. Establecer programas de capacitación en materia de transparencia, acceso a la información, accesibilidad y protección de datos personales para todos los servidores públicos o integrantes del Sujeto Obligado.
 
-Las demás que se desprendan de la normatividad aplicable.
+XV. Las demás que se desprendan de la normatividad aplicable.
 
 #### Capítulo III · DE LA UNIDAD DE TRANSPARENCIA
 
@@ -900,37 +900,37 @@ Quien funja como responsable, dependerá directamente del titular del Sujeto Obl
 
 Compete a la Unidad de Transparencia:
 
-Recabar y difundir la información, relativa a las obligaciones de transparencia, en posesión del Sujeto Obligado, así como propiciar que las áreas la actualicen periódicamente, conforme la normatividad aplicable.
+I. Recabar y difundir la información, relativa a las obligaciones de transparencia, en posesión del Sujeto Obligado, así como propiciar que las áreas la actualicen periódicamente, conforme la normatividad aplicable.
 
-Recibir y tramitar las solicitudes de información y darles seguimiento hasta la entrega de la misma.
+II. Recibir y tramitar las solicitudes de información y darles seguimiento hasta la entrega de la misma.
 
-Llevar el registro y actualizar mensualmente las solicitudes de acceso a la información, así como sus trámites, respuestas, costos y resultados.
+III. Llevar el registro y actualizar mensualmente las solicitudes de acceso a la información, así como sus trámites, respuestas, costos y resultados.
 
 Esta información deberá ser puesta a disposición del público, preferentemente, a través del portal de internet del Sujeto Obligado.
 
-Asesorar y orientar a quienes lo requieran, en la elaboración de las solicitudes de información, así como en los trámites para el efectivo ejercicio de su derecho de acceso a la misma.
+IV. Asesorar y orientar a quienes lo requieran, en la elaboración de las solicitudes de información, así como en los trámites para el efectivo ejercicio de su derecho de acceso a la misma.
 
-Garantizar las medidas y condiciones de accesibilidad para que toda persona pueda ejercer el derecho de acceso a la información, mediante solicitudes de información.
+V. Garantizar las medidas y condiciones de accesibilidad para que toda persona pueda ejercer el derecho de acceso a la información, mediante solicitudes de información.
 
-Efectuar las notificaciones correspondientes a las y los solicitantes.
+VI. Efectuar las notificaciones correspondientes a las y los solicitantes.
 
-Proponer al Comité los procedimientos internos que contribuyan a la mayor eficiencia en la atención de las solicitudes de acceso a la información.
+VII. Proponer al Comité los procedimientos internos que contribuyan a la mayor eficiencia en la atención de las solicitudes de acceso a la información.
 
-Proponer la habilitación de personal cuando sea necesario recibir y dar trámite a las solicitudes de acceso a la información.
+VIII. Proponer la habilitación de personal cuando sea necesario recibir y dar trámite a las solicitudes de acceso a la información.
 
-Verificar, en cada caso, que la información solicitada no esté clasificada como reservada o confidencial.
+IX. Verificar, en cada caso, que la información solicitada no esté clasificada como reservada o confidencial.
 
-Requerir a las áreas de los Sujetos Obligados, el índice de los expedientes clasificados, semestralmente.
+X. Requerir a las áreas de los Sujetos Obligados, el índice de los expedientes clasificados, semestralmente.
 
-Recibir los recursos de revisión, dándoles el seguimiento que corresponde.
+XI. Recibir los recursos de revisión, dándoles el seguimiento que corresponde.
 
-Promover e implementar políticas de transparencia proactiva procurando su accesibilidad.
+XII. Promover e implementar políticas de transparencia proactiva procurando su accesibilidad.
 
-Fomentar la transparencia y accesibilidad al interior del Sujeto Obligado.
+XIII. Fomentar la transparencia y accesibilidad al interior del Sujeto Obligado.
 
-Hacer del conocimiento de la instancia competente la probable responsabilidad por el incumplimiento de las obligaciones previstas en la presente Ley y en las demás disposiciones aplicables.
+XIV. Hacer del conocimiento de la instancia competente la probable responsabilidad por el incumplimiento de las obligaciones previstas en la presente Ley y en las demás disposiciones aplicables.
 
-Las demás que se desprendan de la normatividad aplicable.
+XV. Las demás que se desprendan de la normatividad aplicable.
 
 ###### Artículo 39.
 
@@ -962,17 +962,17 @@ Los Sujetos Obligados podrán celebrar convenios con instituciones públicas esp
 
 La solicitud de acceso a la información podrá presentarse a través de los siguientes medios:
 
-La Plataforma Nacional.
+I. La Plataforma Nacional.
 
-Vía correo electrónico.
+II. Vía correo electrónico.
 
-Correo postal, mensajería, telégrafo.
+III. Correo postal, mensajería, telégrafo.
 
-Verbalmente.
+IV. Verbalmente.
 
-Por escrito.
+V. Por escrito.
 
-A través de cualquier medio aprobado por el Sistema Nacional.
+VI. A través de cualquier medio aprobado por el Sistema Nacional.
 
 ###### Artículo 45.
 
@@ -984,19 +984,19 @@ En los demás casos, la Unidad de Transparencia tendrá que registrar y capturar
 
 Para presentar una solicitud únicamente se podrán exigir los requisitos siguientes:
 
-Nombre o, en su caso, los datos generales de su representante.
+I. Nombre o, en su caso, los datos generales de su representante.
 
 Esta información será opcional y, en ningún caso, podrá ser un requisito indispensable para la procedencia de la solicitud.
 
-Domicilio o medio para recibir notificaciones.
+II. Domicilio o medio para recibir notificaciones.
 
-La descripción de la información solicitada.
+III. La descripción de la información solicitada.
 
-Cualquier otro dato que facilite su búsqueda y eventual localización.
+IV. Cualquier otro dato que facilite su búsqueda y eventual localización.
 
 Esta información será opcional y, en ningún caso, podrá ser un requisito indispensable para la procedencia de la solicitud.
 
-La modalidad en la que prefiere se otorgue el acceso a la información, la cual podrá ser verbal, siempre y cuando sea para fines de orientación, mediante consulta directa, expedición de copias simples o certificadas, o la reproducción en cualquier otro medio, incluidos los electrónicos.
+V. La modalidad en la que prefiere se otorgue el acceso a la información, la cual podrá ser verbal, siempre y cuando sea para fines de orientación, mediante consulta directa, expedición de copias simples o certificadas, o la reproducción en cualquier otro medio, incluidos los electrónicos.
 
 En su caso, el solicitante señalará el formato accesible o la lengua indígena en la que se requiera la información de acuerdo a lo señalado en la presente Ley.
 
@@ -1008,9 +1008,9 @@ Cuando el particular presente su solicitud por medios electrónicos, a través d
 
 Se notificará por estrados en la oficina de la Unidad de Transparencia cuando:
 
-En las solicitudes presentadas por medios distintos al electrónico, no se hubiere señalado domicilio o medio para recibir la información.
+I. En las solicitudes presentadas por medios distintos al electrónico, no se hubiere señalado domicilio o medio para recibir la información.
 
-No haya sido posible practicar la notificación.
+II. No haya sido posible practicar la notificación.
 
 ###### Artículo 49.
 
@@ -1084,11 +1084,11 @@ En caso de que los Sujetos Obligados consideren que la información deba ser cla
 
 El área deberá remitir la solicitud, así como un escrito en el que funde y motive la clasificación al Comité de Transparencia, mismo que deberá resolver para:
 
-Confirmar la clasificación.
+a) Confirmar la clasificación.
 
-Modificar la clasificación y otorgar total o parcialmente el acceso a la información.
+b) Modificar la clasificación y otorgar total o parcialmente el acceso a la información.
 
-Revocar la clasificación y conceder el acceso a la información.
+c) Revocar la clasificación y conceder el acceso a la información.
 
 El Comité de Transparencia podrá tener acceso a la información que esté en poder del área correspondiente, de la cual se haya solicitado su clasificación.
 
@@ -1098,15 +1098,15 @@ La resolución del Comité de Transparencia será notificada al interesado en el
 
 Cuando la información no se encuentre en los archivos del Sujeto Obligado, el Comité de Transparencia:
 
-Analizará el caso y tomará las medidas necesarias para localizar la información.
+I. Analizará el caso y tomará las medidas necesarias para localizar la información.
 
-Expedirá una resolución que confirme la inexistencia de la información.
+II. Expedirá una resolución que confirme la inexistencia de la información.
 
-Ordenará, siempre que sea materialmente posible, que se genere o se reponga la información en caso de que esta tuviera que existir de acuerdo a sus facultades, competencias o funciones.
+III. Ordenará, siempre que sea materialmente posible, que se genere o se reponga la información en caso de que esta tuviera que existir de acuerdo a sus facultades, competencias o funciones.
 
 En su caso, y previa acreditación, fundada y motivada, de la imposibilidad de su generación, expondrá las razones por las cuales no ejerció dichas facultades, competencias o funciones, lo cual notificará al solicitante a través de la Unidad de Transparencia.
 
-Notificará al órgano interno de control o equivalente del Sujeto Obligado, quien, en su caso, deberá iniciar el procedimiento de responsabilidad administrativa que corresponda.
+IV. Notificará al órgano interno de control o equivalente del Sujeto Obligado, quien, en su caso, deberá iniciar el procedimiento de responsabilidad administrativa que corresponda.
 
 ###### Artículo 62.
 
@@ -1122,13 +1122,13 @@ El ejercicio del derecho de acceso a la información será gratuito.
 
 No obstante lo anterior, en caso de la reproducción de la información, el Sujeto Obligado cobrará:
 
-El costo de los materiales utilizados.
+I. El costo de los materiales utilizados.
 
-El costo de su envío.
+II. El costo de su envío.
 
-La certificación de documentos, cuando proceda.
+III. La certificación de documentos, cuando proceda.
 
-Los demás derechos correspondientes, en los términos de la Ley o normatividad respectiva.
+IV. Los demás derechos correspondientes, en los términos de la Ley o normatividad respectiva.
 
 No se considerarán en los costos de reproducción, los ajustes razonables que se realicen a la información.
 
@@ -1164,13 +1164,13 @@ La Plataforma Nacional es el medio electrónico que contiene los formatos para g
 
 La Plataforma Nacional de Transparencia estará conformada, al menos, por los siguientes sistemas:
 
-Sistema de solicitudes de acceso a la información.
+I. Sistema de solicitudes de acceso a la información.
 
-Sistema de gestión de medios de impugnación.
+II. Sistema de gestión de medios de impugnación.
 
-Sistema de portales de obligaciones de transparencia.
+III. Sistema de portales de obligaciones de transparencia.
 
-Sistema de comunicación entre Organismos Garantes y Sujetos Obligados.
+IV. Sistema de comunicación entre Organismos Garantes y Sujetos Obligados.
 
 ### Título QUINTO · DE LAS OBLIGACIONES DE TRANSPARENCIA
 
@@ -1194,15 +1194,15 @@ La página de inicio de los portales de Internet de los Sujetos Obligados tendr�
 
 La información a que se refiere este Título deberá:
 
-Señalar el Sujeto Obligado encargado de generarla.
+I. Señalar el Sujeto Obligado encargado de generarla.
 
-Indicar la fecha de su última actualización.
+II. Indicar la fecha de su última actualización.
 
-Difundirse con perspectiva de género, cuando así corresponda.
+III. Difundirse con perspectiva de género, cuando así corresponda.
 
-Facilitar el acceso y búsqueda de la información para personas con discapacidad.
+IV. Facilitar el acceso y búsqueda de la información para personas con discapacidad.
 
-Facilitar el acceso a personas que hablen alguna lengua indígena.
+V. Facilitar el acceso a personas que hablen alguna lengua indígena.
 
 ###### Artículo 75.
 
@@ -1222,99 +1222,99 @@ Los Sujetos Obligados, salvo disposición expresa en contrario, deberán mantene
 
 Los Sujetos Obligados deberán transparentar las siguientes obligaciones de transparencia:
 
-El marco normativo aplicable al Sujeto Obligado, en el que deberá incluirse leyes, códigos, reglamentos, decretos de creación, manuales administrativos, reglas de operación, criterios, políticas, entre otros.
+I. El marco normativo aplicable al Sujeto Obligado, en el que deberá incluirse leyes, códigos, reglamentos, decretos de creación, manuales administrativos, reglas de operación, criterios, políticas, entre otros.
 
-Su estructura orgánica completa, en un formato que permita vincular cada parte de la estructura, las atribuciones y responsabilidades que le corresponden a cada servidor público, prestador de servicios profesionales o miembro de los sujetos obligados, de conformidad con las disposiciones aplicables.
+II. Su estructura orgánica completa, en un formato que permita vincular cada parte de la estructura, las atribuciones y responsabilidades que le corresponden a cada servidor público, prestador de servicios profesionales o miembro de los sujetos obligados, de conformidad con las disposiciones aplicables.
 
-Las facultades de cada área.
+III. Las facultades de cada área.
 
-Las metas y objetivos de las áreas de conformidad con sus programas operativos.
+IV. Las metas y objetivos de las áreas de conformidad con sus programas operativos.
 
-Los indicadores relacionados con temas de interés público o trascendencia social que conforme a sus funciones, deban establecer.
+V. Los indicadores relacionados con temas de interés público o trascendencia social que conforme a sus funciones, deban establecer.
 
-Los indicadores que permitan rendir cuenta de sus objetivos y resultados.
+VI. Los indicadores que permitan rendir cuenta de sus objetivos y resultados.
 
-El directorio de todos los servidores públicos, a partir del nivel de jefe de departamento o su equivalente, o de menor nivel, cuando se brinde atención al público; manejen o apliquen recursos públicos; realicen actos de autoridad o presten servicios profesionales bajo el régimen de confianza u honorarios y personal de base.
+VII. El directorio de todos los servidores públicos, a partir del nivel de jefe de departamento o su equivalente, o de menor nivel, cuando se brinde atención al público; manejen o apliquen recursos públicos; realicen actos de autoridad o presten servicios profesionales bajo el régimen de confianza u honorarios y personal de base.
 
 El directorio deberá incluir, al menos el nombre, cargo o nombramiento asignado, nivel del puesto en la estructura orgánica, fecha de alta en el cargo, número telefónico, domicilio para recibir correspondencia y dirección de correo electrónico oficiales.
 
-La remuneración bruta y neta de todos los servidores públicos de base o de confianza, de todas las percepciones, incluyendo sueldos, prestaciones, gratificaciones, primas, comisiones, dietas, bonos, estímulos, ingresos y sistemas de compensación, señalando la periodicidad de dicha remuneración.
+VIII. La remuneración bruta y neta de todos los servidores públicos de base o de confianza, de todas las percepciones, incluyendo sueldos, prestaciones, gratificaciones, primas, comisiones, dietas, bonos, estímulos, ingresos y sistemas de compensación, señalando la periodicidad de dicha remuneración.
 
-Los gastos de representación y viáticos, así como el objeto e informe de comisión correspondiente.
+IX. Los gastos de representación y viáticos, así como el objeto e informe de comisión correspondiente.
 
-El número total de las plazas y del personal de base y confianza, especificando el total de las vacantes, por nivel de puesto, para cada unidad administrativa.
+X. El número total de las plazas y del personal de base y confianza, especificando el total de las vacantes, por nivel de puesto, para cada unidad administrativa.
 
-Las contrataciones de servicios profesionales por honorarios, señalando los nombres de los prestadores de servicios, los servicios contratados, el monto de los honorarios y el periodo de contratación.
+XI. Las contrataciones de servicios profesionales por honorarios, señalando los nombres de los prestadores de servicios, los servicios contratados, el monto de los honorarios y el periodo de contratación.
 
-La versión pública de las declaraciones patrimoniales de los servidores públicos que así lo determinen, en los sistemas habilitados para ello, de acuerdo a la normatividad aplicable.
+XII. La versión pública de las declaraciones patrimoniales de los servidores públicos que así lo determinen, en los sistemas habilitados para ello, de acuerdo a la normatividad aplicable.
 
-El domicilio de la Unidad de Transparencia, además de la dirección electrónica donde podrán recibirse las solicitudes para obtener la información.
+XIII. El domicilio de la Unidad de Transparencia, además de la dirección electrónica donde podrán recibirse las solicitudes para obtener la información.
 
-Las convocatorias a concursos para ocupar cargos públicos y los resultados de los mismos.
+XIV. Las convocatorias a concursos para ocupar cargos públicos y los resultados de los mismos.
 
-La información de los programas de subsidios, estímulos y apoyos, en el que se deberá informar respecto de los programas de transferencia, de servicios, de infraestructura social y de subsidio, en los que se deberá contener lo siguiente:
+XV. La información de los programas de subsidios, estímulos y apoyos, en el que se deberá informar respecto de los programas de transferencia, de servicios, de infraestructura social y de subsidio, en los que se deberá contener lo siguiente:
 
-Área.
+a) Área.
 
-Denominación del programa.
+b) Denominación del programa.
 
-Periodo de vigencia.
+c) Periodo de vigencia.
 
-Diseño, objetivos y alcances.
+d) Diseño, objetivos y alcances.
 
-Metas físicas.
+e) Metas físicas.
 
-Población beneficiada estimada.
+f) Población beneficiada estimada.
 
-Monto aprobado, modificado y ejercido, así como los calendarios de su programación presupuestal.
+g) Monto aprobado, modificado y ejercido, así como los calendarios de su programación presupuestal.
 
-Requisitos y procedimientos de acceso.
+h) Requisitos y procedimientos de acceso.
 
-Procedimiento de queja o inconformidad ciudadana.
+i) Procedimiento de queja o inconformidad ciudadana.
 
-Mecanismos de exigibilidad.
+j) Mecanismos de exigibilidad.
 
-Mecanismos de evaluación, informes de evaluación y seguimiento de recomendaciones.
+k) Mecanismos de evaluación, informes de evaluación y seguimiento de recomendaciones.
 
-Indicadores con nombre, definición, método de cálculo, unidad de medida, dimensión, frecuencia de medición, nombre de las bases de datos utilizadas para su cálculo.
+l) Indicadores con nombre, definición, método de cálculo, unidad de medida, dimensión, frecuencia de medición, nombre de las bases de datos utilizadas para su cálculo.
 
-Formas de participación social.
+m) Formas de participación social.
 
-Articulación con otros programas sociales.
+n) Articulación con otros programas sociales.
 
-Vínculo a las reglas de operación o documento equivalente.
+o) Vínculo a las reglas de operación o documento equivalente.
 
-Informes periódicos sobre la ejecución y los resultados de las evaluaciones realizadas.
+p) Informes periódicos sobre la ejecución y los resultados de las evaluaciones realizadas.
 
-Padrón de beneficiarios, mismo que deberá contener los siguientes datos: nombre de la persona física o denominación social de las personas morales beneficiarias, el monto, recurso, beneficio o apoyo otorgado para cada una de ellas, unidad territorial, en su caso, edad y sexo.
+q) Padrón de beneficiarios, mismo que deberá contener los siguientes datos: nombre de la persona física o denominación social de las personas morales beneficiarias, el monto, recurso, beneficio o apoyo otorgado para cada una de ellas, unidad territorial, en su caso, edad y sexo.
 
-Las condiciones generales de trabajo, contratos o convenios que regulen las relaciones laborales del personal de base o de confianza, así como los recursos públicos económicos, en especie o donativos, que sean entregados a los sindicatos y ejerzan como recursos públicos.
+XVI. Las condiciones generales de trabajo, contratos o convenios que regulen las relaciones laborales del personal de base o de confianza, así como los recursos públicos económicos, en especie o donativos, que sean entregados a los sindicatos y ejerzan como recursos públicos.
 
-La información curricular, desde el nivel de jefe de departamento o equivalente, hasta el titular del Sujeto Obligado, así como, en su caso, las sanciones administrativas de que haya sido objeto.
+XVII. La información curricular, desde el nivel de jefe de departamento o equivalente, hasta el titular del Sujeto Obligado, así como, en su caso, las sanciones administrativas de que haya sido objeto.
 
-El listado de servidores públicos con sanciones administrativas definitivas, especificando la causa de sanción y la disposición.
+XVIII. El listado de servidores públicos con sanciones administrativas definitivas, especificando la causa de sanción y la disposición.
 
-Los servicios que ofrecen señalando los requisitos para acceder a ellos.
+XIX. Los servicios que ofrecen señalando los requisitos para acceder a ellos.
 
-Los trámites, requisitos y formatos que ofrecen.
+XX. Los trámites, requisitos y formatos que ofrecen.
 
-La información financiera sobre el presupuesto asignado, así como los informes del ejercicio trimestral del gasto, en términos de la Ley General de Contabilidad Gubernamental y demás normatividad aplicable.
+XXI. La información financiera sobre el presupuesto asignado, así como los informes del ejercicio trimestral del gasto, en términos de la Ley General de Contabilidad Gubernamental y demás normatividad aplicable.
 
-La información relativa a la deuda pública, en términos de la normatividad aplicable.
+XXII. La información relativa a la deuda pública, en términos de la normatividad aplicable.
 
-Los montos destinados a gastos relativos a comunicación social y publicidad oficial desglosada por tipo de medio, proveedores, número de contrato y concepto o campaña.
+XXIII. Los montos destinados a gastos relativos a comunicación social y publicidad oficial desglosada por tipo de medio, proveedores, número de contrato y concepto o campaña.
 
-Los informes de resultados de las auditorías al ejercicio presupuestal de cada Sujeto Obligado que se realicen y, en su caso, las aclaraciones que correspondan.
+XXIV. Los informes de resultados de las auditorías al ejercicio presupuestal de cada Sujeto Obligado que se realicen y, en su caso, las aclaraciones que correspondan.
 
-El resultado de la dictaminación de los estados financieros.
+XXV. El resultado de la dictaminación de los estados financieros.
 
-Los montos, criterios, convocatorias y listado de personas físicas o morales a quienes, por cualquier motivo, se les asigne o permita usar recursos públicos o, en los términos de las disposiciones aplicables, realicen actos de autoridad. Asimismo, los informes que dichas personas les entreguen sobre el uso y destino de dichos recursos.
+XXVI. Los montos, criterios, convocatorias y listado de personas físicas o morales a quienes, por cualquier motivo, se les asigne o permita usar recursos públicos o, en los términos de las disposiciones aplicables, realicen actos de autoridad. Asimismo, los informes que dichas personas les entreguen sobre el uso y destino de dichos recursos.
 
-Las concesiones, contratos, convenios, permisos, licencias o autorizaciones otorgados, especificando los titulares de aquellos, debiendo publicarse su objeto, nombre o razón social del titular, vigencia, tipo, términos, condiciones, monto y modificaciones, así como si el procedimiento involucra el aprovechamiento de bienes, servicios y/o recursos públicos.
+XXVII. Las concesiones, contratos, convenios, permisos, licencias o autorizaciones otorgados, especificando los titulares de aquellos, debiendo publicarse su objeto, nombre o razón social del titular, vigencia, tipo, términos, condiciones, monto y modificaciones, así como si el procedimiento involucra el aprovechamiento de bienes, servicios y/o recursos públicos.
 
-La información sobre los resultados de los procedimientos de adjudicación directa, invitación restringida y licitación de cualquier naturaleza, incluyendo la versión pública del expediente respectivo y de los contratos celebrados, que deberá contener, por lo menos, lo siguiente:
+XXVIII. La información sobre los resultados de los procedimientos de adjudicación directa, invitación restringida y licitación de cualquier naturaleza, incluyendo la versión pública del expediente respectivo y de los contratos celebrados, que deberá contener, por lo menos, lo siguiente:
 
-De licitaciones públicas o procedimientos de invitación restringida:
+a) De licitaciones públicas o procedimientos de invitación restringida:
 
 1\. La convocatoria o invitación emitida, así como los fundamentos legales aplicados para llevarla a cabo.
 
@@ -1344,7 +1344,7 @@ De licitaciones públicas o procedimientos de invitación restringida:
 
 14\. El finiquito.
 
-De las adjudicaciones directas:
+b) De las adjudicaciones directas:
 
 1\. La propuesta enviada por el participante.
 
@@ -1368,45 +1368,45 @@ De las adjudicaciones directas:
 
 11\. El finiquito.
 
-Los informes que por disposición legal generen los Sujetos Obligados.
+XXIX. Los informes que por disposición legal generen los Sujetos Obligados.
 
-Las estadísticas que generen en cumplimiento de sus facultades, competencias o funciones con la mayor desagregación posible.
+XXX. Las estadísticas que generen en cumplimiento de sus facultades, competencias o funciones con la mayor desagregación posible.
 
-Informe de avances programáticos o presupuestales, balances generales y su estado financiero.
+XXXI. Informe de avances programáticos o presupuestales, balances generales y su estado financiero.
 
-Padrón de proveedores y contratistas.
+XXXII. Padrón de proveedores y contratistas.
 
-Los convenios de coordinación y de concertación con los sectores social y privado.
+XXXIII. Los convenios de coordinación y de concertación con los sectores social y privado.
 
-El inventario de bienes muebles e inmuebles en posesión y propiedad.
+XXXIV. El inventario de bienes muebles e inmuebles en posesión y propiedad.
 
-Las recomendaciones emitidas por los órganos públicos del Estado mexicano u organismos internacionales garantes de los derechos humanos, así como las acciones que han llevado a cabo para su atención.
+XXXV. Las recomendaciones emitidas por los órganos públicos del Estado mexicano u organismos internacionales garantes de los derechos humanos, así como las acciones que han llevado a cabo para su atención.
 
-Las resoluciones y laudos que se emitan en procesos o procedimientos seguidos en forma de juicio.
+XXXVI. Las resoluciones y laudos que se emitan en procesos o procedimientos seguidos en forma de juicio.
 
-Los mecanismos de participación ciudadana.
+XXXVII. Los mecanismos de participación ciudadana.
 
-Los programas que ofrecen, incluyendo información sobre la población, objetivo y destino, así como los trámites, tiempos de respuesta, requisitos y formatos para acceder a los mismos.
+XXXVIII. Los programas que ofrecen, incluyendo información sobre la población, objetivo y destino, así como los trámites, tiempos de respuesta, requisitos y formatos para acceder a los mismos.
 
-Las actas y resoluciones del Comité de Transparencia de los Sujetos Obligados.
+XXXIX. Las actas y resoluciones del Comité de Transparencia de los Sujetos Obligados.
 
-Todas las evaluaciones y encuestas que hagan los Sujetos Obligados a programas financiados con recursos públicos.
+XL. Todas las evaluaciones y encuestas que hagan los Sujetos Obligados a programas financiados con recursos públicos.
 
-Los estudios financiados con recursos públicos.
+XLI. Los estudios financiados con recursos públicos.
 
-El listado de jubilados y pensionados y el monto que reciben.
+XLII. El listado de jubilados y pensionados y el monto que reciben.
 
-Los ingresos recibidos por cualquier concepto señalando el nombre de los responsables de recibirlos, administrarlos y ejercerlos, así como su destino, indicando el destino de cada uno de ellos.
+XLIII. Los ingresos recibidos por cualquier concepto señalando el nombre de los responsables de recibirlos, administrarlos y ejercerlos, así como su destino, indicando el destino de cada uno de ellos.
 
-Donaciones hechas a terceros en dinero o en especie.
+XLIV. Donaciones hechas a terceros en dinero o en especie.
 
-El catálogo de disposición y guía de archivo documental.
+XLV. El catálogo de disposición y guía de archivo documental.
 
-Las actas de sesiones ordinarias y extraordinarias, así como las opiniones y recomendaciones que emitan, en su caso, los consejos consultivos.
+XLVI. Las actas de sesiones ordinarias y extraordinarias, así como las opiniones y recomendaciones que emitan, en su caso, los consejos consultivos.
 
-Para efectos estadísticos, el listado de solicitudes a las empresas concesionarias de telecomunicaciones y proveedores de servicios o aplicaciones de Internet para la intervención de comunicaciones privadas, el acceso al registro de comunicaciones y la localización geográfica en tiempo real de equipos de comunicación, que contenga exclusivamente el objeto, el alcance temporal y los fundamentos legales del requerimiento, así como, en su caso, la mención de que cuenta con la autorización judicial correspondiente.
+XLVII. Para efectos estadísticos, el listado de solicitudes a las empresas concesionarias de telecomunicaciones y proveedores de servicios o aplicaciones de Internet para la intervención de comunicaciones privadas, el acceso al registro de comunicaciones y la localización geográfica en tiempo real de equipos de comunicación, que contenga exclusivamente el objeto, el alcance temporal y los fundamentos legales del requerimiento, así como, en su caso, la mención de que cuenta con la autorización judicial correspondiente.
 
-Cualquier otra información que sea de utilidad o se considere relevante, además de la que, con base en la información estadística, responda a las preguntas hechas con más frecuencia por el público.
+XLVIII. Cualquier otra información que sea de utilidad o se considere relevante, además de la que, con base en la información estadística, responda a las preguntas hechas con más frecuencia por el público.
 
 ###### Artículo 78.
 
@@ -1418,87 +1418,87 @@ El Organismo Garante verificará que los Sujetos Obligados publiquen en sus port
 
 El Poder Ejecutivo, además, deberá transparentar:
 
-El plan estatal de desarrollo.
+I. El plan estatal de desarrollo.
 
-El presupuesto de egresos y las fórmulas de distribución de los recursos.
+II. El presupuesto de egresos y las fórmulas de distribución de los recursos.
 
-El listado de expropiaciones decretadas y ejecutadas que incluya, cuando menos, la fecha de expropiación, el domicilio y la causa de utilidad pública y las ocupaciones superficiales.
+III. El listado de expropiaciones decretadas y ejecutadas que incluya, cuando menos, la fecha de expropiación, el domicilio y la causa de utilidad pública y las ocupaciones superficiales.
 
-El nombre, denominación o razón social y clave del registro federal de los contribuyentes a los que se les hubiera cancelado o condonado algún crédito fiscal, así como los montos respectivos.
+IV. El nombre, denominación o razón social y clave del registro federal de los contribuyentes a los que se les hubiera cancelado o condonado algún crédito fiscal, así como los montos respectivos.
 
 Asimismo, la información estadística sobre las exenciones otorgadas conforme a las disposiciones fiscales.
 
-Los nombres de las personas de quienes ejercen la función de notarios públicos, así como sus datos de contacto, la información relacionada con el proceso de otorgamiento de la patente y las sanciones que se les hubieran aplicado.
+V. Los nombres de las personas de quienes ejercen la función de notarios públicos, así como sus datos de contacto, la información relacionada con el proceso de otorgamiento de la patente y las sanciones que se les hubieran aplicado.
 
-La información detallada que contengan los planes de desarrollo urbano, ordenamiento territorial y ecológico, los tipos y usos de suelo.
+VI. La información detallada que contengan los planes de desarrollo urbano, ordenamiento territorial y ecológico, los tipos y usos de suelo.
 
-Las disposiciones administrativas, directamente o a través de la autoridad competente, con el plazo de anticipación que prevean las disposiciones aplicables al Sujeto Obligado de que se trate, salvo que su difusión pueda comprometer los efectos que se pretenden lograr con la disposición o se trate de situaciones de emergencia, de conformidad con dichas disposiciones.
+VII. Las disposiciones administrativas, directamente o a través de la autoridad competente, con el plazo de anticipación que prevean las disposiciones aplicables al Sujeto Obligado de que se trate, salvo que su difusión pueda comprometer los efectos que se pretenden lograr con la disposición o se trate de situaciones de emergencia, de conformidad con dichas disposiciones.
 
-Las estadísticas e indicadores en la procuración de justicia, desagregada con perspectiva de género.
+VIII. Las estadísticas e indicadores en la procuración de justicia, desagregada con perspectiva de género.
 
 ###### Artículo 80.
 
 El Poder Legislativo, además, deberá transparentar:
 
-Agenda legislativa.
+I. Agenda legislativa.
 
-Gaceta Parlamentaria, en su caso.
+II. Gaceta Parlamentaria, en su caso.
 
-Las iniciativas de ley, de decreto, o de puntos de acuerdo, la fecha en que se recibieron, las Comisiones a las que se turnaron, y los dictámenes que, en su caso, recaigan sobre las mismas.
+III. Las iniciativas de ley, de decreto, o de puntos de acuerdo, la fecha en que se recibieron, las Comisiones a las que se turnaron, y los dictámenes que, en su caso, recaigan sobre las mismas.
 
-Las leyes, decretos y acuerdos aprobados por el Congreso del Estado o los acuerdos aprobados por la Diputación Permanente.
+IV. Las leyes, decretos y acuerdos aprobados por el Congreso del Estado o los acuerdos aprobados por la Diputación Permanente.
 
-Las convocatorias, actas, acuerdos, listas de asistencia y votación de las comisiones y comités y de las sesiones del Pleno, identificando el sentido del voto, en votación económica, y por cada legislador, en la votación nominal y el resultado de la votación por cédula, así como votos particulares y reservas de los dictámenes y acuerdos sometidos a consideración.
+V. Las convocatorias, actas, acuerdos, listas de asistencia y votación de las comisiones y comités y de las sesiones del Pleno, identificando el sentido del voto, en votación económica, y por cada legislador, en la votación nominal y el resultado de la votación por cédula, así como votos particulares y reservas de los dictámenes y acuerdos sometidos a consideración.
 
-Orden del Día.
+VI. Orden del Día.
 
-El diario de debates.
+VII. El diario de debates.
 
-Las versiones estenográficas, en su caso.
+VIII. Las versiones estenográficas, en su caso.
 
-La asistencia de las y los Diputados a cada una de las sesiones del Pleno y de las Comisiones y Comités.
+IX. La asistencia de las y los Diputados a cada una de las sesiones del Pleno y de las Comisiones y Comités.
 
-Los programas de trabajo e informes de cada una de las comisiones.
+X. Los programas de trabajo e informes de cada una de las comisiones.
 
-Los dictámenes de las cuentas públicas del Estado y de los Municipios, así como los estados financieros de los organismos públicos autónomos y demás entidades sujetas a fiscalización, en los términos de la ley de la materia.
+XI. Los dictámenes de las cuentas públicas del Estado y de los Municipios, así como los estados financieros de los organismos públicos autónomos y demás entidades sujetas a fiscalización, en los términos de la ley de la materia.
 
-Los montos asignados y los informes semestrales del ejercicio presupuestal del uso y destino de los recursos financieros otorgados a los Órganos de Gobierno, Comisiones, Comités, Grupos Parlamentarios, a cada uno de los Diputados, y centros de estudio u órganos de investigación.
+XII. Los montos asignados y los informes semestrales del ejercicio presupuestal del uso y destino de los recursos financieros otorgados a los Órganos de Gobierno, Comisiones, Comités, Grupos Parlamentarios, a cada uno de los Diputados, y centros de estudio u órganos de investigación.
 
-Los informes de las visitas que realizan las y los Diputados en el receso de la Legislatura, en los términos de la Constitución Política del Estado.
+XIII. Los informes de las visitas que realizan las y los Diputados en el receso de la Legislatura, en los términos de la Constitución Política del Estado.
 
-Las resoluciones definitivas sobre juicios políticos y declaratorias de procedencia.
+XIV. Las resoluciones definitivas sobre juicios políticos y declaratorias de procedencia.
 
-Las versiones públicas de la información entregada en las audiencias públicas, comparecencias y en los procedimientos de designación, ratificación, elección, reelección o cualquier otro.
+XV. Las versiones públicas de la información entregada en las audiencias públicas, comparecencias y en los procedimientos de designación, ratificación, elección, reelección o cualquier otro.
 
-Las contratos de servicios personales señalando el nombre del prestador del servicio, objeto, monto y vigencia del contrato de los Órganos de Gobierno, Comisiones, Comités, Grupos Parlamentarios y centros de estudio u órganos de investigación.
+XVI. Las contratos de servicios personales señalando el nombre del prestador del servicio, objeto, monto y vigencia del contrato de los Órganos de Gobierno, Comisiones, Comités, Grupos Parlamentarios y centros de estudio u órganos de investigación.
 
-Los resultados de los estudios o investigaciones de naturaleza económica, política y social que realicen los centros de estudio o investigación legislativa.
+XVII. Los resultados de los estudios o investigaciones de naturaleza económica, política y social que realicen los centros de estudio o investigación legislativa.
 
 ###### Artículo 81.
 
 El Poder Judicial, además, deberá transparentar:
 
-Resoluciones que hayan causado estado o ejecutoria, sin hacer públicos los datos personales de las partes, salvo consentimiento por escrito de las mismas.
+I. Resoluciones que hayan causado estado o ejecutoria, sin hacer públicos los datos personales de las partes, salvo consentimiento por escrito de las mismas.
 
-Los acuerdos del Pleno.
+II. Los acuerdos del Pleno.
 
-Las convocatorias a concursos de méritos de jueces y magistrados, así como los resultados de quienes resulten aprobados en los exámenes de oposición.
+III. Las convocatorias a concursos de méritos de jueces y magistrados, así como los resultados de quienes resulten aprobados en los exámenes de oposición.
 
-Lista de acuerdos.
+IV. Lista de acuerdos.
 
-Las cantidades recibidas por concepto de depósitos judiciales y fianzas, los nombres de quienes los reciben, administran y ejercen, así como el monto, aplicación y ejercicio del Fondo Auxiliar para la Administración de Justicia.
+V. Las cantidades recibidas por concepto de depósitos judiciales y fianzas, los nombres de quienes los reciben, administran y ejercen, así como el monto, aplicación y ejercicio del Fondo Auxiliar para la Administración de Justicia.
 
-Las tesis y ejecutorias publicadas a través del órgano o medio de difusión, en su caso.
+VI. Las tesis y ejecutorias publicadas a través del órgano o medio de difusión, en su caso.
 
 *REFORMADA, P.O. 14 DE AGOSTO DE 2021*
 
-Las versiones públicas de todas las sentencias emitidas.
+VII. Las versiones públicas de todas las sentencias emitidas.
 
-Las versiones estenográficas de las sesiones públicas, en su caso.
+VIII. Las versiones estenográficas de las sesiones públicas, en su caso.
 
-La relacionada con los procesos de designación de los jueces.
+IX. La relacionada con los procesos de designación de los jueces.
 
-La lista de acuerdos que diariamente se publiquen.
+X. La lista de acuerdos que diariamente se publiquen.
 
 ###### Artículo 81 BIS.
 
@@ -1506,63 +1506,63 @@ La lista de acuerdos que diariamente se publiquen.
 
 El Tribunal Estatal de Justicia Administrativa, además, deberá transparentar:
 
-Los acuerdos del Pleno.
+I. Los acuerdos del Pleno.
 
-El orden del día de sus sesiones.
+II. El orden del día de sus sesiones.
 
-Las versiones estenográficas de sus sesiones públicas y las actas de sesiones.
+III. Las versiones estenográficas de sus sesiones públicas y las actas de sesiones.
 
-Las versiones públicas de todas las sentencias definitivas.
+IV. Las versiones públicas de todas las sentencias definitivas.
 
-El calendario oficial de suspensión de labores.
+V. El calendario oficial de suspensión de labores.
 
-La información adicional que acuerde su Pleno.
+VI. La información adicional que acuerde su Pleno.
 
 ###### Artículo 82.
 
 Los Municipios, además, deberán transparentar:
 
-El contenido de las gacetas municipales, o de los medios a través de los cuales se dé publicidad a los resolutivos y acuerdos aprobados por los ayuntamientos.
+I. El contenido de las gacetas municipales, o de los medios a través de los cuales se dé publicidad a los resolutivos y acuerdos aprobados por los ayuntamientos.
 
-Las actas y los controles de asistencia a las sesiones de los integrantes del Ayuntamiento, así como el sentido de votación en los acuerdos aprobados en dichas sesiones.
+II. Las actas y los controles de asistencia a las sesiones de los integrantes del Ayuntamiento, así como el sentido de votación en los acuerdos aprobados en dichas sesiones.
 
-Los Planes Municipales de Desarrollo.
+III. Los Planes Municipales de Desarrollo.
 
-Estadísticas e indicadores de las faltas al Bando de Policía y Buen Gobierno.
+IV. Estadísticas e indicadores de las faltas al Bando de Policía y Buen Gobierno.
 
-Las cuotas y tarifas aplicables a impuestos, derechos, contribuciones de mejoras y las tablas de valores unitarios de suelo y construcciones, que sirvan de base para el cobro de las contribuciones sobre la propiedad inmobiliaria.
+V. Las cuotas y tarifas aplicables a impuestos, derechos, contribuciones de mejoras y las tablas de valores unitarios de suelo y construcciones, que sirvan de base para el cobro de las contribuciones sobre la propiedad inmobiliaria.
 
-Empréstitos, deudas contraídas, así como la enajenación de bienes.
+VI. Empréstitos, deudas contraídas, así como la enajenación de bienes.
 
 ###### Artículo 83.
 
 El Organismo Público Local Electoral, además, deberá transparentar:
 
-Los listados de partidos políticos, asociaciones y agrupaciones políticas o de ciudadanos registrados ante la autoridad electoral.
+I. Los listados de partidos políticos, asociaciones y agrupaciones políticas o de ciudadanos registrados ante la autoridad electoral.
 
-Los informes que presenten los partidos políticos, asociaciones y agrupaciones políticas o de ciudadanos.
+II. Los informes que presenten los partidos políticos, asociaciones y agrupaciones políticas o de ciudadanos.
 
-La geografía y cartografía electoral.
+III. La geografía y cartografía electoral.
 
-El registro de candidatos a cargos de elección popular.
+IV. El registro de candidatos a cargos de elección popular.
 
-El catálogo de estaciones de radio y canales de televisión, pautas de transmisión, versiones de spots de los institutos electorales y de los partidos políticos.
+V. El catálogo de estaciones de radio y canales de televisión, pautas de transmisión, versiones de spots de los institutos electorales y de los partidos políticos.
 
-Los montos de financiamiento público por actividades ordinarias, de campaña y específicas otorgadas a los partidos políticos, asociaciones y agrupaciones políticas o de ciudadanos y demás asociaciones políticas, así como los montos autorizados de financiamiento privado y los topes de los gastos de campañas.
+VI. Los montos de financiamiento público por actividades ordinarias, de campaña y específicas otorgadas a los partidos políticos, asociaciones y agrupaciones políticas o de ciudadanos y demás asociaciones políticas, así como los montos autorizados de financiamiento privado y los topes de los gastos de campañas.
 
-La metodología e informes sobre la publicación de encuestas por muestreo, encuestas de salida y conteos rápidos financiados por las autoridades electorales competentes.
+VII. La metodología e informes sobre la publicación de encuestas por muestreo, encuestas de salida y conteos rápidos financiados por las autoridades electorales competentes.
 
-Los cómputos totales de las elecciones y procesos de participación ciudadana.
+VIII. Los cómputos totales de las elecciones y procesos de participación ciudadana.
 
-Los resultados y declaraciones de validez de las elecciones.
+IX. Los resultados y declaraciones de validez de las elecciones.
 
-La información sobre votos de mexicanos residentes en el extranjero.
+X. La información sobre votos de mexicanos residentes en el extranjero.
 
-Los dictámenes, informes y resoluciones sobre pérdida de registro y liquidación del patrimonio de los partidos políticos locales.
+XI. Los dictámenes, informes y resoluciones sobre pérdida de registro y liquidación del patrimonio de los partidos políticos locales.
 
-Las quejas resueltas por violaciones a la Ley Electoral.
+XII. Las quejas resueltas por violaciones a la Ley Electoral.
 
-Los acuerdos del Pleno, en su caso.
+XIII. Los acuerdos del Pleno, en su caso.
 
 ###### Artículo 84.
 
@@ -1572,191 +1572,191 @@ El Tribunal Estatal Electoral, además, deberá transparentar sus sentencias def
 
 Los partidos políticos, las agrupaciones políticas y las personas morales constituidas en asociación civil creadas por los ciudadanos que pretendan postular su candidatura independiente, según corresponda, además, deberán transparentar:
 
-El padrón de afiliados o militantes que contendrá, exclusivamente: apellidos, nombre o nombres, fecha de afiliación y entidad de residencia.
+I. El padrón de afiliados o militantes que contendrá, exclusivamente: apellidos, nombre o nombres, fecha de afiliación y entidad de residencia.
 
-Los acuerdos y resoluciones de los órganos de dirección.
+II. Los acuerdos y resoluciones de los órganos de dirección.
 
-Los convenios de participación con organizaciones de la sociedad civil.
+III. Los convenios de participación con organizaciones de la sociedad civil.
 
-Contratos y convenios para la adquisición o arrendamiento de bienes y servicios.
+IV. Contratos y convenios para la adquisición o arrendamiento de bienes y servicios.
 
-Las minutas de las sesiones.
+V. Las minutas de las sesiones.
 
-Los responsables de los órganos internos de finanzas.
+VI. Los responsables de los órganos internos de finanzas.
 
-Las organizaciones sociales adherentes o similares a algún partido político.
+VII. Las organizaciones sociales adherentes o similares a algún partido político.
 
-Los montos de las cuotas ordinarias y extraordinarias aportadas por sus militantes.
+VIII. Los montos de las cuotas ordinarias y extraordinarias aportadas por sus militantes.
 
-Los montos autorizados de financiamiento privado, así como una relación de los nombres de los aportantes vinculados con los montos aportados.
+IX. Los montos autorizados de financiamiento privado, así como una relación de los nombres de los aportantes vinculados con los montos aportados.
 
-El listado de aportantes a las precampañas y campañas políticas.
+X. El listado de aportantes a las precampañas y campañas políticas.
 
-El acta de la asamblea constitutiva.
+XI. El acta de la asamblea constitutiva.
 
-Las demarcaciones electorales en las que participen.
+XII. Las demarcaciones electorales en las que participen.
 
-Los tiempos que les corresponden en canales de radio y televisión.
+XIII. Los tiempos que les corresponden en canales de radio y televisión.
 
-Sus documentos básicos, plataformas electorales y programas de gobierno y los mecanismos de designación de los órganos de dirección, en sus respectivos ámbitos.
+XIV. Sus documentos básicos, plataformas electorales y programas de gobierno y los mecanismos de designación de los órganos de dirección, en sus respectivos ámbitos.
 
-El directorio de sus órganos de dirección, estatales y municipales y, en su caso, regionales, delegacionales y distritales.
+XV. El directorio de sus órganos de dirección, estatales y municipales y, en su caso, regionales, delegacionales y distritales.
 
-El tabulador de remuneraciones que perciben los integrantes de los órganos a que se refiere la fracción anterior y de los demás funcionarios partidistas, que deberá vincularse con el directorio y estructura orgánica; así como cualquier persona que reciba ingresos por parte del partido político, independientemente de la función que desempeñe dentro o fuera del partido.
+XVI. El tabulador de remuneraciones que perciben los integrantes de los órganos a que se refiere la fracción anterior y de los demás funcionarios partidistas, que deberá vincularse con el directorio y estructura orgánica; así como cualquier persona que reciba ingresos por parte del partido político, independientemente de la función que desempeñe dentro o fuera del partido.
 
-El currículo con fotografía reciente de todos los precandidatos y candidatos a cargos de elección popular, con el cargo al que se postula, el distrito electoral y municipio.
+XVII. El currículo con fotografía reciente de todos los precandidatos y candidatos a cargos de elección popular, con el cargo al que se postula, el distrito electoral y municipio.
 
-El currículo de los dirigentes a nivel estatal y municipal.
+XVIII. El currículo de los dirigentes a nivel estatal y municipal.
 
-Los convenios de frente, coalición o fusión que celebren o de participación electoral que realicen con agrupaciones políticas estatales.
+XIX. Los convenios de frente, coalición o fusión que celebren o de participación electoral que realicen con agrupaciones políticas estatales.
 
-Las convocatorias que emitan para la elección de sus dirigentes o la postulación de sus candidatos a cargos de elección popular y, en su caso, el registro correspondiente.
+XX. Las convocatorias que emitan para la elección de sus dirigentes o la postulación de sus candidatos a cargos de elección popular y, en su caso, el registro correspondiente.
 
-Los responsables de los procesos internos de evaluación y selección de candidatos a cargos de elección popular, conforme a su normatividad interna.
+XXI. Los responsables de los procesos internos de evaluación y selección de candidatos a cargos de elección popular, conforme a su normatividad interna.
 
-Informes sobre el gasto del financiamiento público ordinario recibido para la capacitación, promoción y desarrollo del liderazgo político de las mujeres.
+XXII. Informes sobre el gasto del financiamiento público ordinario recibido para la capacitación, promoción y desarrollo del liderazgo político de las mujeres.
 
-Las resoluciones dictadas por los órganos de control.
+XXIII. Las resoluciones dictadas por los órganos de control.
 
-Los montos de financiamiento público otorgados mensualmente, en cualquier modalidad, a sus órganos estatales y municipales, así como los descuentos correspondientes a sanciones.
+XXIV. Los montos de financiamiento público otorgados mensualmente, en cualquier modalidad, a sus órganos estatales y municipales, así como los descuentos correspondientes a sanciones.
 
-El estado de situación financiera y patrimonial; el inventario de los bienes inmuebles de los que sean propietarios, así como los anexos que formen parte integrante de los documentos anteriores.
+XXV. El estado de situación financiera y patrimonial; el inventario de los bienes inmuebles de los que sean propietarios, así como los anexos que formen parte integrante de los documentos anteriores.
 
-Las resoluciones que emitan sus órganos disciplinarios de cualquier nivel, una vez que hayan causado estado.
+XXVI. Las resoluciones que emitan sus órganos disciplinarios de cualquier nivel, una vez que hayan causado estado.
 
-Los nombres de sus representantes ante la autoridad electoral competente.
+XXVII. Los nombres de sus representantes ante la autoridad electoral competente.
 
-Los mecanismos de control y supervisión aplicados a los procesos internos de selección de candidatos.
+XXVIII. Los mecanismos de control y supervisión aplicados a los procesos internos de selección de candidatos.
 
-El listado de fundaciones, asociaciones, centros o institutos de investigación o capacitación o cualquier otro que reciban apoyo económico de los partidos políticos, así como los montos destinados para tal efecto.
+XXIX. El listado de fundaciones, asociaciones, centros o institutos de investigación o capacitación o cualquier otro que reciban apoyo económico de los partidos políticos, así como los montos destinados para tal efecto.
 
-Las resoluciones que dicte la autoridad electoral competente respecto de los informes de ingresos y gastos.
+XXX. Las resoluciones que dicte la autoridad electoral competente respecto de los informes de ingresos y gastos.
 
 ###### Artículo 86.
 
 La Comisión Estatal de los Derechos Humanos, además, deberá transparentar:
 
-El listado y las versiones públicas de las recomendaciones emitidas, su destinatario o autoridad a la que se recomienda y el estado que guarda su atención, incluyendo, en su caso, las minutas de comparecencias de los titulares que se negaron a aceptar las recomendaciones.
+I. El listado y las versiones públicas de las recomendaciones emitidas, su destinatario o autoridad a la que se recomienda y el estado que guarda su atención, incluyendo, en su caso, las minutas de comparecencias de los titulares que se negaron a aceptar las recomendaciones.
 
-Las quejas y denuncias presentadas ante las autoridades administrativas y penales respectivas, señalando el estado procesal en que se encuentran y, en su caso, el sentido en el que se resolvieron.
+II. Las quejas y denuncias presentadas ante las autoridades administrativas y penales respectivas, señalando el estado procesal en que se encuentran y, en su caso, el sentido en el que se resolvieron.
 
-Las versiones públicas del acuerdo de conciliación, previo consentimiento del quejoso.
+III. Las versiones públicas del acuerdo de conciliación, previo consentimiento del quejoso.
 
-Listado de medidas precautorias, cautelares o equivalentes giradas, una vez concluido el expediente.
+IV. Listado de medidas precautorias, cautelares o equivalentes giradas, una vez concluido el expediente.
 
-Toda la información con que cuente, relacionada con hechos constitutivos de violaciones graves de derechos humanos o delitos de lesa humanidad, una vez determinados así por la autoridad competente, incluyendo, en su caso, las acciones de reparación del daño, atención a víctimas y de no repetición.
+V. Toda la información con que cuente, relacionada con hechos constitutivos de violaciones graves de derechos humanos o delitos de lesa humanidad, una vez determinados así por la autoridad competente, incluyendo, en su caso, las acciones de reparación del daño, atención a víctimas y de no repetición.
 
-La información relacionada con las acciones y resultados de defensa, promoción y protección de los derechos humanos.
+VI. La información relacionada con las acciones y resultados de defensa, promoción y protección de los derechos humanos.
 
-Las actas y versiones estenográficas, en su caso, de las sesiones del Consejo Consultivo, así como las opiniones que emita.
+VII. Las actas y versiones estenográficas, en su caso, de las sesiones del Consejo Consultivo, así como las opiniones que emita.
 
-Los resultados de los estudios, publicaciones o investigaciones que realicen.
+VIII. Los resultados de los estudios, publicaciones o investigaciones que realicen.
 
-Los programas de prevención y promoción en materia de derechos humanos.
+IX. Los programas de prevención y promoción en materia de derechos humanos.
 
-El estado que guardan los derechos humanos en el sistema penitenciario y de reinserción social del Estado.
+X. El estado que guardan los derechos humanos en el sistema penitenciario y de reinserción social del Estado.
 
-El seguimiento, evaluación y monitoreo, en materia de igualdad entre mujeres y hombres.
+XI. El seguimiento, evaluación y monitoreo, en materia de igualdad entre mujeres y hombres.
 
-Los programas y las acciones de coordinación con las dependencias competentes para impulsar el cumplimiento de tratados de los que el Estado mexicano sea parte, en materia de Derechos Humanos.
+XII. Los programas y las acciones de coordinación con las dependencias competentes para impulsar el cumplimiento de tratados de los que el Estado mexicano sea parte, en materia de Derechos Humanos.
 
-Los lineamientos generales de la actuación de la Comisión Estatal de los Derechos Humanos y recomendaciones emitidas por el Consejo Consultivo.
+XIII. Los lineamientos generales de la actuación de la Comisión Estatal de los Derechos Humanos y recomendaciones emitidas por el Consejo Consultivo.
 
 ###### Artículo 87.
 
 El Organismo Garante, además, deberá transparentar:
 
-La relación de observaciones y resoluciones emitidas y el seguimiento a cada una de ellas, incluyendo las respuestas entregadas por los Sujetos Obligados a los solicitantes en cumplimiento de las resoluciones.
+I. La relación de observaciones y resoluciones emitidas y el seguimiento a cada una de ellas, incluyendo las respuestas entregadas por los Sujetos Obligados a los solicitantes en cumplimiento de las resoluciones.
 
-Los criterios orientadores que deriven de sus resoluciones.
+II. Los criterios orientadores que deriven de sus resoluciones.
 
-Las actas de las sesiones del Pleno y las versiones estenográficas, en su caso.
+III. Las actas de las sesiones del Pleno y las versiones estenográficas, en su caso.
 
-Los resultados de la evaluación al cumplimiento de la presente Ley por parte de los Sujetos Obligados.
+IV. Los resultados de la evaluación al cumplimiento de la presente Ley por parte de los Sujetos Obligados.
 
-Los estudios que apoyan la resolución de los recursos de revisión.
+V. Los estudios que apoyan la resolución de los recursos de revisión.
 
-En su caso, las sentencias, ejecutorias o suspensiones judiciales que existan en contra de sus resoluciones.
+VI. En su caso, las sentencias, ejecutorias o suspensiones judiciales que existan en contra de sus resoluciones.
 
-El número de quejas, denuncias y recursos de revisión dirigidos a cada uno de los Sujetos Obligados.
+VII. El número de quejas, denuncias y recursos de revisión dirigidos a cada uno de los Sujetos Obligados.
 
 ###### Artículo 88.
 
 Las Instituciones Públicas de Educación Superior dotadas de autonomía, además deberán transparentar:
 
-Los planes y programas de estudio según el sistema que ofrecen, ya sea escolarizado o abierto, con las áreas de conocimiento, el perfil profesional de quien cursa el plan de estudios, la duración del programa con las asignaturas, su valor en créditos.
+I. Los planes y programas de estudio según el sistema que ofrecen, ya sea escolarizado o abierto, con las áreas de conocimiento, el perfil profesional de quien cursa el plan de estudios, la duración del programa con las asignaturas, su valor en créditos.
 
-Toda la información relacionada con sus procedimientos administrativos.
+II. Toda la información relacionada con sus procedimientos administrativos.
 
-La remuneración de los profesores, incluyendo los estímulos al desempeño, nivel y monto.
+III. La remuneración de los profesores, incluyendo los estímulos al desempeño, nivel y monto.
 
-La lista con los profesores con licencia o en año sabático.
+IV. La lista con los profesores con licencia o en año sabático.
 
-El listado de las becas y apoyos que otorgan, así como los procedimientos y requisitos para obtenerlos.
+V. El listado de las becas y apoyos que otorgan, así como los procedimientos y requisitos para obtenerlos.
 
-Las convocatorias de los concursos de oposición.
+VI. Las convocatorias de los concursos de oposición.
 
-La información relativa a los procesos de selección de los consejos.
+VII. La información relativa a los procesos de selección de los consejos.
 
-El Resultado de las evaluaciones del cuerpo docente.
+VIII. El Resultado de las evaluaciones del cuerpo docente.
 
-El listado de instituciones incorporadas y requisitos de incorporación.
+IX. El listado de instituciones incorporadas y requisitos de incorporación.
 
 ###### Artículo 89.
 
 Los fideicomisos, fondos públicos, mandatos o cualquier contrato análogo, además, deberán transparentar:
 
-El nombre del servidor público y de la persona física o moral que represente al fideicomitente, al fiduciario y al fideicomisario.
+I. El nombre del servidor público y de la persona física o moral que represente al fideicomitente, al fiduciario y al fideicomisario.
 
-La unidad administrativa responsable del fideicomiso.
+II. La unidad administrativa responsable del fideicomiso.
 
-El monto total, el uso y destino del patrimonio fideicomitido, distinguiendo las aportaciones públicas y fuente de los recursos, los subsidios, donaciones, transferencias, excedentes, inversiones realizadas y aportaciones o subvenciones que reciban.
+III. El monto total, el uso y destino del patrimonio fideicomitido, distinguiendo las aportaciones públicas y fuente de los recursos, los subsidios, donaciones, transferencias, excedentes, inversiones realizadas y aportaciones o subvenciones que reciban.
 
-El saldo total al cierre del ejercicio fiscal, sin perjuicio de los demás informes que deban presentarse en los términos de las disposiciones aplicables.
+IV. El saldo total al cierre del ejercicio fiscal, sin perjuicio de los demás informes que deban presentarse en los términos de las disposiciones aplicables.
 
-Las modificaciones que, en su caso, sufran los contratos o decretos de constitución del fideicomiso o del fondo público.
+V. Las modificaciones que, en su caso, sufran los contratos o decretos de constitución del fideicomiso o del fondo público.
 
-El padrón de beneficiarios, en su caso.
+VI. El padrón de beneficiarios, en su caso.
 
-Causas por las que, en su caso, se inicie el proceso de constitución o extinción del fideicomiso o fondo público, especificando, de manera detallada, los recursos financieros destinados para tal efecto.
+VII. Causas por las que, en su caso, se inicie el proceso de constitución o extinción del fideicomiso o fondo público, especificando, de manera detallada, los recursos financieros destinados para tal efecto.
 
-Los contratos de obras, adquisiciones y servicios que involucren recursos públicos del fideicomiso, así como los honorarios derivados de los servicios y operaciones que realice la institución de crédito o la fiduciaria.
+VIII. Los contratos de obras, adquisiciones y servicios que involucren recursos públicos del fideicomiso, así como los honorarios derivados de los servicios y operaciones que realice la institución de crédito o la fiduciaria.
 
 ###### Artículo 90.
 
 Las autoridades administrativas y jurisdiccionales en materia laboral, además, deberán transparentar:
 
-Los documentos del registro de los sindicatos, que deberán contener, entre otros:
+I. Los documentos del registro de los sindicatos, que deberán contener, entre otros:
 
-El domicilio.
+a. El domicilio.
 
-Número de registro.
+b. Número de registro.
 
-Nombre del sindicato.
+c. Nombre del sindicato.
 
-Nombre de los integrantes del comité ejecutivo y comisiones que ejerzan funciones de vigilancia.
+d. Nombre de los integrantes del comité ejecutivo y comisiones que ejerzan funciones de vigilancia.
 
-Fecha de vigencia del comité ejecutivo.
+e. Fecha de vigencia del comité ejecutivo.
 
-Número de socios.
+f. Número de socios.
 
-Centro de trabajo al que pertenezcan.
+g. Centro de trabajo al que pertenezcan.
 
-Central a la que pertenezcan, en su caso.
+h. Central a la que pertenezcan, en su caso.
 
-Las tomas de nota.
+II. Las tomas de nota.
 
-El estatuto.
+III. El estatuto.
 
-El padrón de socios.
+IV. El padrón de socios.
 
-Las actas de asamblea.
+V. Las actas de asamblea.
 
-Los reglamentos interiores de trabajo.
+VI. Los reglamentos interiores de trabajo.
 
-Los contratos colectivos, incluyendo el tabulador, convenios y las condiciones generales de trabajo.
+VII. Los contratos colectivos, incluyendo el tabulador, convenios y las condiciones generales de trabajo.
 
-Todos los documentos contenidos en el expediente de registro sindical y de contratos colectivos de trabajo.
+VIII. Todos los documentos contenidos en el expediente de registro sindical y de contratos colectivos de trabajo.
 
 Las autoridades administrativas y jurisdiccionales en materia laboral deberán expedir, a los solicitantes que los requieran, copias de los documentos que obren en los expedientes de los registros, de conformidad con el procedimiento de acceso a la información.
 
@@ -1766,13 +1766,13 @@ Por lo que se refiere a los documentos que obran en el expediente de registro de
 
 Los sindicatos que reciban y ejerzan recursos públicos deberán mantener actualizada y accesible, de forma impresa para consulta directa y en los respectivos sitios de Internet, la información aplicable del artículo 77 de esta Ley, la señalada en el artículo anterior y la siguiente:
 
-Contratos y convenios entre sindicatos y autoridades.
+I. Contratos y convenios entre sindicatos y autoridades.
 
-El directorio del Comité Ejecutivo.
+II. El directorio del Comité Ejecutivo.
 
-El padrón de socios.
+III. El padrón de socios.
 
-La relación detallada de los recursos públicos económicos, en especie, bienes o donativos que reciban y el informe detallado del ejercicio y destino final de los recursos públicos que ejerzan.
+IV. La relación detallada de los recursos públicos económicos, en especie, bienes o donativos que reciban y el informe detallado del ejercicio y destino final de los recursos públicos que ejerzan.
 
 Por lo que se refiere a los documentos que obran en el expediente de registro de las asociaciones, únicamente estará clasificada como información confidencial, los domicilios de los trabajadores señalados en los padrones de socios.
 
@@ -1796,11 +1796,11 @@ Para resolver sobre el cumplimento de lo señalado en el párrafo primero, el Or
 
 Para determinar la información que deberán hacer pública las personas físicas o morales que reciben y ejercen recursos públicos o realizan actos de autoridad, el Organismo Garante deberá:
 
-Solicitar a las personas físicas o morales que, atendiendo a los lineamientos emitidos por el Sistema Nacional, remitan el listado de información que consideren de interés público.
+I. Solicitar a las personas físicas o morales que, atendiendo a los lineamientos emitidos por el Sistema Nacional, remitan el listado de información que consideren de interés público.
 
-Revisar el listado que remitió la persona física o moral en la medida en que reciban y ejerzan recursos o realicen actos de autoridad que la normatividad aplicable le otorgue.
+II. Revisar el listado que remitió la persona física o moral en la medida en que reciban y ejerzan recursos o realicen actos de autoridad que la normatividad aplicable le otorgue.
 
-Determinar las obligaciones de transparencia que deben cumplir y los plazos para ello.
+III. Determinar las obligaciones de transparencia que deben cumplir y los plazos para ello.
 
 ###### Artículo 95.
 
@@ -1824,13 +1824,13 @@ La verificación tendrá por objeto revisar y constatar el debido cumplimiento a
 
 La verificación que realice el Organismo Garante se sujetará a lo siguiente:
 
-Constatar que la información esté completa, publicada y actualizada en tiempo y forma.
+I. Constatar que la información esté completa, publicada y actualizada en tiempo y forma.
 
-Emitir un dictamen que contenga: el resultado de dicha verificación, las omisiones detectadas, en su caso, las recomendaciones y el plazo para cumplirlas, que no deberá ser mayor a veinte días hábiles.
+II. Emitir un dictamen que contenga: el resultado de dicha verificación, las omisiones detectadas, en su caso, las recomendaciones y el plazo para cumplirlas, que no deberá ser mayor a veinte días hábiles.
 
-El Sujeto Obligado deberá informar al Organismo Garante sobre el cumplimento de los requerimientos contenidos en el dictamen referido.
+III. El Sujeto Obligado deberá informar al Organismo Garante sobre el cumplimento de los requerimientos contenidos en el dictamen referido.
 
-El Organismo Garante, una vez transcurrido el plazo o recibida la respuesta del Sujeto Obligado emitirá, el acuerdo de cumplimiento, en su caso.
+IV. El Organismo Garante, una vez transcurrido el plazo o recibida la respuesta del Sujeto Obligado emitirá, el acuerdo de cumplimiento, en su caso.
 
 El Organismo Garante podrá solicitar al Sujeto Obligado la información complementaria para llevar a cabo la verificación.
 
@@ -1852,13 +1852,13 @@ Cualquier persona podrá denunciar ante el Organismo Garante la falta de publica
 
 La denuncia deberá contener, al menos, lo siguiente:
 
-Nombre del Sujeto Obligado.
+I. Nombre del Sujeto Obligado.
 
-Descripción clara de la omisión.
+II. Descripción clara de la omisión.
 
-Los medios de prueba idóneos.
+III. Los medios de prueba idóneos.
 
-Domicilio en la jurisdicción que corresponda o la dirección de correo electrónico para recibir notificaciones, cuando la denuncia se presente por escrito.
+IV. Domicilio en la jurisdicción que corresponda o la dirección de correo electrónico para recibir notificaciones, cuando la denuncia se presente por escrito.
 
 En caso de que la denuncia se presente por medios electrónicos, se entenderá que se acepta que las notificaciones se efectúen por el mismo medio.
 
@@ -1870,37 +1870,37 @@ El denunciante proporcionará su nombre y cualquier otro dato sobre su perfil, s
 
 La denuncia podrá presentarse, por escrito libre, en los formatos proporcionados por el Organismo Garante, o a través de los siguientes medios:
 
-Electrónico:
+I. Electrónico:
 
-A través de la Plataforma Nacional.
+a. A través de la Plataforma Nacional.
 
-Por correo electrónico, dirigido a la dirección electrónica que al efecto se establezca.
+b. Por correo electrónico, dirigido a la dirección electrónica que al efecto se establezca.
 
-Por escrito, ante la Unidad de Transparencia del Organismo Garante.
+II. Por escrito, ante la Unidad de Transparencia del Organismo Garante.
 
 ###### Artículo 105.
 
 El procedimiento de denuncia se sustanciará de la siguiente manera:
 
-Se presentará la denuncia ante el Organismo Garante quien resolverá sobre su admisión dentro de los tres días hábiles siguientes.
+I. Se presentará la denuncia ante el Organismo Garante quien resolverá sobre su admisión dentro de los tres días hábiles siguientes.
 
-Admitida la denuncia, el Organismo Garante solicitará al Sujeto Obligado rinda informe, dentro de los tres días hábiles siguientes.
+II. Admitida la denuncia, el Organismo Garante solicitará al Sujeto Obligado rinda informe, dentro de los tres días hábiles siguientes.
 
-El Sujeto Obligado rendirá informe con justificación, dentro de los tres días hábiles siguientes a la notificación.
+III. El Sujeto Obligado rendirá informe con justificación, dentro de los tres días hábiles siguientes a la notificación.
 
 El Organismo Garante podrá realizar las verificaciones virtuales que estime necesarias, así como solicitar al Sujeto Obligado informes complementarios, para resolver la denuncia.
 
 En el caso de informes complementarios, el Sujeto Obligado deberá responder a los mismos, en el término de tres días hábiles siguientes a la notificación correspondiente.
 
-El Organismo Garante emitirá la resolución correspondiente dentro de los veinte días hábiles siguientes al término del plazo en que el Sujeto Obligado deba presentar su informe o, en su caso, los informes complementarios.
+IV. El Organismo Garante emitirá la resolución correspondiente dentro de los veinte días hábiles siguientes al término del plazo en que el Sujeto Obligado deba presentar su informe o, en su caso, los informes complementarios.
 
 Dicha resolución deberá estar fundada y motivada e invariablemente se pronunciará sobre el cumplimiento de la publicación de la información por parte del Sujeto Obligado.
 
-El Organismo Garante notificará la resolución al denunciante y al Sujeto Obligado, dentro de los tres días hábiles siguientes a su emisión.
+V. El Organismo Garante notificará la resolución al denunciante y al Sujeto Obligado, dentro de los tres días hábiles siguientes a su emisión.
 
-El Sujeto Obligado contará con un plazo de quince días hábiles, a partir del día hábil siguiente al en que se le notifique la misma, para informar sobre el cumplimiento de la resolución.
+VI. El Sujeto Obligado contará con un plazo de quince días hábiles, a partir del día hábil siguiente al en que se le notifique la misma, para informar sobre el cumplimiento de la resolución.
 
-Recibido el Informe, el Organismo Garante emitirá un acuerdo de cumplimiento y ordenará el cierre del expediente.
+VII. Recibido el Informe, el Organismo Garante emitirá un acuerdo de cumplimiento y ordenará el cierre del expediente.
 
 ###### Artículo 106.
 
@@ -1944,23 +1944,23 @@ En todo caso, el Sujeto Obligado deberá, en todo momento, aplicar la prueba de 
 
 En la aplicación de la prueba de daño, el Sujeto Obligado deberá justificar que:
 
-La divulgación de la información representa un riesgo real, demostrable e identificable de perjuicio significativo al interés público o a la seguridad nacional.
+I. La divulgación de la información representa un riesgo real, demostrable e identificable de perjuicio significativo al interés público o a la seguridad nacional.
 
-El riesgo de perjuicio que supondría la divulgación supera el interés público general de que se difunda.
+II. El riesgo de perjuicio que supondría la divulgación supera el interés público general de que se difunda.
 
-La limitación se ajusta al principio de proporcionalidad y representa el medio menos restrictivo disponible para evitar el perjuicio.
+III. La limitación se ajusta al principio de proporcionalidad y representa el medio menos restrictivo disponible para evitar el perjuicio.
 
 ###### Artículo 113.
 
 La información clasificada como reservada será pública cuando:
 
-Se extingan las causas que dieron origen a su clasificación.
+I. Se extingan las causas que dieron origen a su clasificación.
 
-Expire el plazo de clasificación.
+II. Expire el plazo de clasificación.
 
-Exista resolución de una autoridad competente que determine que existe una causa de interés público que prevalece sobre la reserva de la información.
+III. Exista resolución de una autoridad competente que determine que existe una causa de interés público que prevalece sobre la reserva de la información.
 
-El Comité de Transparencia considere pertinente la desclasificación, de conformidad con lo señalado en el presente Título.
+IV. El Comité de Transparencia considere pertinente la desclasificación, de conformidad con lo señalado en el presente Título.
 
 La información clasificada como reservada, según el artículo 124 de esta Ley, podrá permanecer con tal carácter hasta por un periodo de cinco años. El periodo de reserva correrá a partir de la fecha en que se clasifica el documento.
 
@@ -1974,25 +1974,25 @@ Cada área del Sujeto Obligado elaborará un índice de los expedientes clasific
 
 El índice deberá elaborarse:
 
-Semestralmente.
+a) Semestralmente.
 
-Publicarse en formatos abiertos al día siguiente de su elaboración.
+b) Publicarse en formatos abiertos al día siguiente de su elaboración.
 
-Indicar el área que generó la información,
+c) Indicar el área que generó la información,
 
-El nombre del documento.
+d) El nombre del documento.
 
-Señalar si se trata de una reserva total o parcial.
+e) Señalar si se trata de una reserva total o parcial.
 
-La fecha en que inicia y finaliza la reserva.
+f) La fecha en que inicia y finaliza la reserva.
 
-Justificación de la reserva.
+g) Justificación de la reserva.
 
-El plazo de reserva.
+h) El plazo de reserva.
 
-Las partes del documento que se reservan, en su caso.
+i) Las partes del documento que se reservan, en su caso.
 
-Señalar si se encuentra en prórroga.
+j) Señalar si se encuentra en prórroga.
 
 En ningún caso el índice será considerado como información reservada.
 
@@ -2004,11 +2004,11 @@ Los Sujetos Obligados deberán aplicar, de manera restrictiva y limitada, las ex
 
 La clasificación de la información se llevará a cabo en el momento en que:
 
-Se reciba una solicitud de acceso a la información.
+I. Se reciba una solicitud de acceso a la información.
 
-Se determine mediante resolución de autoridad competente.
+II. Se determine mediante resolución de autoridad competente.
 
-Se generen versiones públicas para dar cumplimiento a las obligaciones de transparencia previstas en esta Ley.
+III. Se generen versiones públicas para dar cumplimiento a las obligaciones de transparencia previstas en esta Ley.
 
 ###### Artículo 118.
 
@@ -2046,29 +2046,29 @@ La información contenida en las obligaciones de transparencia no podrá omitirs
 
 Podrá clasificarse como información reservada aquella cuya publicación:
 
-Comprometa la seguridad nacional, la seguridad pública o la defensa nacional.
+I. Comprometa la seguridad nacional, la seguridad pública o la defensa nacional.
 
-Pueda entorpecer u obstaculizar las negociaciones y relaciones internacionales.
+II. Pueda entorpecer u obstaculizar las negociaciones y relaciones internacionales.
 
-Se entregue al Estado expresamente con ese carácter o el de confidencial por otro u otros sujetos de derecho internacional, excepto cuando se trate de violaciones graves de derechos humanos o delitos de lesa humanidad de conformidad con el derecho internacional.
+III. Se entregue al Estado expresamente con ese carácter o el de confidencial por otro u otros sujetos de derecho internacional, excepto cuando se trate de violaciones graves de derechos humanos o delitos de lesa humanidad de conformidad con el derecho internacional.
 
-Pueda poner en riesgo la vida, seguridad o salud de una persona física.
+IV. Pueda poner en riesgo la vida, seguridad o salud de una persona física.
 
-Obstruya las actividades de verificación, inspección y auditoría relativas al cumplimiento de las leyes o afecte la recaudación de contribuciones.
+V. Obstruya las actividades de verificación, inspección y auditoría relativas al cumplimiento de las leyes o afecte la recaudación de contribuciones.
 
-Obstruya la prevención o persecución de los delitos.
+VI. Obstruya la prevención o persecución de los delitos.
 
-Contenga opiniones, recomendaciones o puntos de vista que formen parte del proceso deliberativo de los servidores públicos, hasta en tanto no sea adoptada la decisión definitiva.
+VII. Contenga opiniones, recomendaciones o puntos de vista que formen parte del proceso deliberativo de los servidores públicos, hasta en tanto no sea adoptada la decisión definitiva.
 
-Obstruya los procedimientos para fincar responsabilidad a los servidores públicos, en tanto no se haya dictado la resolución administrativa.
+VIII. Obstruya los procedimientos para fincar responsabilidad a los servidores públicos, en tanto no se haya dictado la resolución administrativa.
 
-Afecte el debido proceso.
+IX. Afecte el debido proceso.
 
-Vulnere la formación y trámite de los expedientes judiciales o de los procedimientos administrativos seguidos en forma de juicio, en tanto no hayan causado estado.
+X. Vulnere la formación y trámite de los expedientes judiciales o de los procedimientos administrativos seguidos en forma de juicio, en tanto no hayan causado estado.
 
-Se encuentre contenida dentro de las investigaciones de hechos que la ley señale como delitos y se tramiten ante el Ministerio Público.
+XI. Se encuentre contenida dentro de las investigaciones de hechos que la ley señale como delitos y se tramiten ante el Ministerio Público.
 
-Las que por disposición expresa de una ley tengan tal carácter, siempre que sean acordes con las bases, principios y disposiciones establecidos en esta Ley y no la contravengan; así como las previstas en tratados internacionales.
+XII. Las que por disposición expresa de una ley tengan tal carácter, siempre que sean acordes con las bases, principios y disposiciones establecidos en esta Ley y no la contravengan; así como las previstas en tratados internacionales.
 
 ###### Artículo 125.
 
@@ -2078,9 +2078,9 @@ Las causales de reserva previstas en el artículo anterior se deberán fundar y 
 
 No podrá invocarse el carácter de reservado cuando:
 
-Se trate de violaciones graves de derechos humanos o delitos de lesa humanidad.
+I. Se trate de violaciones graves de derechos humanos o delitos de lesa humanidad.
 
-Se trate de información relacionada con actos de corrupción de acuerdo con las leyes aplicables.
+II. Se trate de información relacionada con actos de corrupción de acuerdo con las leyes aplicables.
 
 ###### Artículo 127.
 
@@ -2118,17 +2118,17 @@ Para que los Sujetos Obligados puedan permitir el acceso a información confiden
 
 No se requerirá el consentimiento del titular de la información confidencial cuando:
 
-La información se encuentre en registros públicos o fuentes de acceso público.
+I. La información se encuentre en registros públicos o fuentes de acceso público.
 
-Por ley tenga el carácter de pública.
+II. Por ley tenga el carácter de pública.
 
-Exista una orden judicial.
+III. Exista una orden judicial.
 
-Por razones de seguridad nacional y salubridad general, o para proteger los derechos de terceros, se requiera su publicación.
+IV. Por razones de seguridad nacional y salubridad general, o para proteger los derechos de terceros, se requiera su publicación.
 
-Cuando se transmita entre Sujetos Obligados y entre estos y los sujetos de derecho internacional, en términos de los tratados y los acuerdos interinstitucionales, siempre y cuando la información se utilice para el ejercicio de facultades propias de los mismos.
+V. Cuando se transmita entre Sujetos Obligados y entre estos y los sujetos de derecho internacional, en términos de los tratados y los acuerdos interinstitucionales, siempre y cuando la información se utilice para el ejercicio de facultades propias de los mismos.
 
-Para efectos de la fracción IV del presente artículo, el Organismo Garante deberá aplicar la prueba de interés público, debiendo corroborarse una conexión patente entre la información confidencial y un tema de interés público y la proporcionalidad entre la invasión a la intimidad ocasionada por la divulgación de la información confidencial y el interés público de la información.
+VI. Para efectos de la fracción IV del presente artículo, el Organismo Garante deberá aplicar la prueba de interés público, debiendo corroborarse una conexión patente entre la información confidencial y un tema de interés público y la proporcionalidad entre la invasión a la intimidad ocasionada por la divulgación de la información confidencial y el interés público de la información.
 
 #### Capítulo IV · DE LOS DATOS PERSONALES
 
@@ -2158,33 +2158,33 @@ En el caso de que se interponga ante la Unidad de Transparencia, esta deberá re
 
 El recurso de revisión procederá en contra de:
 
-La clasificación de la información.
+I. La clasificación de la información.
 
-La declaración de inexistencia de información.
+II. La declaración de inexistencia de información.
 
-La declaración de incompetencia por el Sujeto Obligado.
+III. La declaración de incompetencia por el Sujeto Obligado.
 
-La entrega de información incompleta.
+IV. La entrega de información incompleta.
 
-La entrega de información que no corresponda con lo solicitado.
+V. La entrega de información que no corresponda con lo solicitado.
 
-La falta de respuesta a una solicitud de acceso a la información dentro de los plazos establecidos en la ley.
+VI. La falta de respuesta a una solicitud de acceso a la información dentro de los plazos establecidos en la ley.
 
-La notificación, entrega o puesta a disposición de información en una modalidad o formato distinto al solicitado.
+VII. La notificación, entrega o puesta a disposición de información en una modalidad o formato distinto al solicitado.
 
-La entrega o puesta a disposición de información en un formato incomprensible y/o no accesible para el solicitante.
+VIII. La entrega o puesta a disposición de información en un formato incomprensible y/o no accesible para el solicitante.
 
-Los costos, cuando estos no se ajusten a lo previsto en la presente Ley.
+IX. Los costos, cuando estos no se ajusten a lo previsto en la presente Ley.
 
-La falta de cumplimiento de los tiempos de entrega de la información.
+X. La falta de cumplimiento de los tiempos de entrega de la información.
 
-La falta de trámite a una solicitud.
+XI. La falta de trámite a una solicitud.
 
-La negativa a permitir la consulta directa de la información.
+XII. La negativa a permitir la consulta directa de la información.
 
-La falta, deficiencia o insuficiencia de la fundamentación y/o motivación en la respuesta.
+XIII. La falta, deficiencia o insuficiencia de la fundamentación y/o motivación en la respuesta.
 
-La orientación a un trámite específico.
+XIV. La orientación a un trámite específico.
 
 La respuesta que den los Sujetos Obligados derivada de la resolución a un recurso de revisión que proceda por las causales señaladas en las fracciones III, VI, VIII, IX, X y XI, es susceptible de ser impugnada de nueva cuenta, mediante recurso de revisión, ante el Organismo Garante.
 
@@ -2192,21 +2192,21 @@ La respuesta que den los Sujetos Obligados derivada de la resolución a un recur
 
 El recurso de revisión deberá contener:
 
-El Sujeto Obligado ante la cual se presentó la solicitud de información.
+I. El Sujeto Obligado ante la cual se presentó la solicitud de información.
 
-El nombre del recurrente o de su representante y, en su caso, del tercero interesado.
+II. El nombre del recurrente o de su representante y, en su caso, del tercero interesado.
 
-Dirección o medio para recibir notificaciones.
+III. Dirección o medio para recibir notificaciones.
 
-El número de folio de respuesta de la solicitud de acceso.
+IV. El número de folio de respuesta de la solicitud de acceso.
 
-La fecha en que fue notificada la respuesta al solicitante o tuvo conocimiento del acto reclamado, o de presentación de la solicitud, en caso de falta de respuesta.
+V. La fecha en que fue notificada la respuesta al solicitante o tuvo conocimiento del acto reclamado, o de presentación de la solicitud, en caso de falta de respuesta.
 
-El acto que se recurre.
+VI. El acto que se recurre.
 
-Las razones o motivos que sustenten la impugnación.
+VII. Las razones o motivos que sustenten la impugnación.
 
-Copia de la respuesta que se impugna y, en su caso, de la notificación correspondiente, salvo en el caso de respuesta de la solicitud.
+VIII. Copia de la respuesta que se impugna y, en su caso, de la notificación correspondiente, salvo en el caso de respuesta de la solicitud.
 
 Adicionalmente, se podrán anexar las pruebas y demás elementos que considere procedentes para lo cual los Sujetos Obligados expedirán, oportunamente, las copias o documentos que se les soliciten.
 
@@ -2240,9 +2240,9 @@ El acceso se dará de conformidad con la normatividad previamente establecida po
 
 La información reservada o confidencial que, en su caso, sea consultada por los (las) Comisionados (as), por resultar indispensable para resolver el asunto, deberá ser mantenida con ese carácter y no deberá estar disponible en el expediente, salvo en los siguientes casos:
 
-Si sobreviniera la desclasificación de dicha información y continuara bajo el resguardo del Sujeto Obligado, en el que originalmente se encontraba.
+I. Si sobreviniera la desclasificación de dicha información y continuara bajo el resguardo del Sujeto Obligado, en el que originalmente se encontraba.
 
-Por tratarse de violaciones graves a derechos humanos o delitos de lesa humanidad, de conformidad con el derecho nacional y los tratados internacionales de los que el Estado mexicano sea parte.
+II. Por tratarse de violaciones graves a derechos humanos o delitos de lesa humanidad, de conformidad con el derecho nacional y los tratados internacionales de los que el Estado mexicano sea parte.
 
 ###### Artículo 144.
 
@@ -2252,57 +2252,57 @@ El Organismo Garante, al resolver el recurso de revisión, deberá aplicar una p
 
 Para los efectos del artículo anterior, se entenderá por:
 
-Idoneidad. La legitimidad del derecho adoptado como preferente, que sea el adecuado para el logro de un fin constitucionalmente válido o apto para conseguir el fin pretendido.
+I. Idoneidad. La legitimidad del derecho adoptado como preferente, que sea el adecuado para el logro de un fin constitucionalmente válido o apto para conseguir el fin pretendido.
 
-Necesidad. La falta de un medio alternativo menos lesivo a la apertura de la información, para satisfacer el interés público.
+II. Necesidad. La falta de un medio alternativo menos lesivo a la apertura de la información, para satisfacer el interés público.
 
-Proporcionalidad. El equilibrio entre perjuicio y beneficio a favor del interés público, a fin de que la decisión tomada represente un beneficio mayor al perjuicio que podría causar a la población.
+III. Proporcionalidad. El equilibrio entre perjuicio y beneficio a favor del interés público, a fin de que la decisión tomada represente un beneficio mayor al perjuicio que podría causar a la población.
 
 ###### Artículo 146.
 
 El recurso de revisión se sustanciará de la siguiente manera:
 
-Interpuesto el recurso de revisión, el (la) Presidente (a) del Organismo Garante lo turnará al (a la) Comisionado (a) ponente que corresponda, quien deberá proceder a su análisis para que decrete su admisión o su desechamiento.
+I. Interpuesto el recurso de revisión, el (la) Presidente (a) del Organismo Garante lo turnará al (a la) Comisionado (a) ponente que corresponda, quien deberá proceder a su análisis para que decrete su admisión o su desechamiento.
 
-Admitido el recurso de revisión, el (la) Comisionado (a) ponente deberá integrar un expediente y ponerlo a disposición de las partes, para que, en un plazo máximo de siete días hábiles, manifiesten lo que a su derecho convenga.
+II. Admitido el recurso de revisión, el (la) Comisionado (a) ponente deberá integrar un expediente y ponerlo a disposición de las partes, para que, en un plazo máximo de siete días hábiles, manifiesten lo que a su derecho convenga.
 
-Las partes podrán ofrecer todo tipo de pruebas o alegatos, excepto la confesional, por parte de los Sujetos Obligados, y aquellas que sean contrarias a derecho, dentro del plazo señalado en la fracción anterior.
+III. Las partes podrán ofrecer todo tipo de pruebas o alegatos, excepto la confesional, por parte de los Sujetos Obligados, y aquellas que sean contrarias a derecho, dentro del plazo señalado en la fracción anterior.
 
-El (la) Comisionado (a) ponente podrá determinar la celebración de audiencias con las partes durante la sustanciación del recurso de revisión.
+IV. El (la) Comisionado (a) ponente podrá determinar la celebración de audiencias con las partes durante la sustanciación del recurso de revisión.
 
 Las audiencias serán públicas y se celebrarán con o sin la asistencia de las partes o de sus representantes legales.
 
 Abierta la audiencia se procederá a desahogar las pruebas; en primer término las presentadas por el recurrente y posteriormente las de los Sujetos Obligados. En caso de no haberse presentado los alegatos, estos se ofrecerán al final de la audiencia.
 
-Concluido el plazo señalado en la fracción II del presente artículo, el (la) Comisionado (a) ponente procederá a decretar el cierre de instrucción.
+V. Concluido el plazo señalado en la fracción II del presente artículo, el (la) Comisionado (a) ponente procederá a decretar el cierre de instrucción.
 
 El Organismo Garante no estará obligado a atender la información remitida por el Sujeto Obligado una vez decretado dicho cierre.
 
-Decretado el cierre de instrucción, el expediente pasará a resolución, en un plazo que no podrá exceder de veinte días hábiles.
+VI. Decretado el cierre de instrucción, el expediente pasará a resolución, en un plazo que no podrá exceder de veinte días hábiles.
 
 ###### Artículo 147.
 
 La resolución que emita el Organismo Garante podrá:
 
-Desechar o sobreseer el recurso.
+I. Desechar o sobreseer el recurso.
 
-Confirmar la respuesta del Sujeto Obligado.
+II. Confirmar la respuesta del Sujeto Obligado.
 
-Revocar o modificar la respuesta del Sujeto Obligado.
+III. Revocar o modificar la respuesta del Sujeto Obligado.
 
-Ordenar al Sujeto Obligado dar respuesta a la Solicitud de Información.
+IV. Ordenar al Sujeto Obligado dar respuesta a la Solicitud de Información.
 
 ###### Artículo 148.
 
 Las resoluciones deberán contener lo siguiente:
 
-Lugar, fecha en que se pronuncia, el nombre del recurrente, Sujeto Obligado y extracto breve de los hechos cuestionados.
+I. Lugar, fecha en que se pronuncia, el nombre del recurrente, Sujeto Obligado y extracto breve de los hechos cuestionados.
 
-Los preceptos que la fundamenten y las consideraciones que la sustenten.
+II. Los preceptos que la fundamenten y las consideraciones que la sustenten.
 
-Los alcances y efectos de la resolución, fijando con precisión, en su caso, el plazo y términos para su cumplimiento y los procedimientos para asegurar su ejecución, los cuales no podrán exceder de diez días hábiles para la entrega de información, pudiendo ampliarse, excepcionalmente, previa fundamentación y motivación, cuando el asunto así lo requiera.
+III. Los alcances y efectos de la resolución, fijando con precisión, en su caso, el plazo y términos para su cumplimiento y los procedimientos para asegurar su ejecución, los cuales no podrán exceder de diez días hábiles para la entrega de información, pudiendo ampliarse, excepcionalmente, previa fundamentación y motivación, cuando el asunto así lo requiera.
 
-Los puntos resolutivos.
+IV. Los puntos resolutivos.
 
 ###### Artículo 149.
 
@@ -2336,11 +2336,11 @@ Si el Organismo Garante considera que se dio cumplimiento a la resolución, emit
 
 En caso contrario, el Organismo Garante:
 
-Emitirá un acuerdo de incumplimiento.
+I. Emitirá un acuerdo de incumplimiento.
 
-Notificará al superior jerárquico del responsable de dar cumplimiento, para el efecto de que, en un plazo no mayor a cinco días hábiles, se dé cumplimiento a la resolución.
+II. Notificará al superior jerárquico del responsable de dar cumplimiento, para el efecto de que, en un plazo no mayor a cinco días hábiles, se dé cumplimiento a la resolución.
 
-Determinará las medidas de apremio o sanciones, según corresponda, que deberán imponerse o las acciones procedentes que deberán aplicarse, de conformidad con lo señalado en esta Ley.
+III. Determinará las medidas de apremio o sanciones, según corresponda, que deberán imponerse o las acciones procedentes que deberán aplicarse, de conformidad con lo señalado en esta Ley.
 
 ###### Artículo 155.
 
@@ -2350,33 +2350,33 @@ Cuando el Organismo Garante determine, durante la sustanciación del recurso de 
 
 El recurso será desechado por improcedente cuando:
 
-Sea extemporáneo por haber transcurrido el plazo establecido en el artículo 136 de la presente Ley.
+I. Sea extemporáneo por haber transcurrido el plazo establecido en el artículo 136 de la presente Ley.
 
-Se esté tramitando, ante el Poder Judicial, algún recurso o medio de defensa interpuesto por el recurrente.
+II. Se esté tramitando, ante el Poder Judicial, algún recurso o medio de defensa interpuesto por el recurrente.
 
-No actualice alguno de los supuestos previstos en el artículo 137 de la presente Ley.
+III. No actualice alguno de los supuestos previstos en el artículo 137 de la presente Ley.
 
-No se haya desahogado la prevención en los términos establecidos en el artículo 139 de la presente Ley.
+IV. No se haya desahogado la prevención en los términos establecidos en el artículo 139 de la presente Ley.
 
-Se impugne la veracidad de la información proporcionada.
+V. Se impugne la veracidad de la información proporcionada.
 
-Se trate de una consulta.
+VI. Se trate de una consulta.
 
-El recurrente amplíe su solicitud en el recurso de revisión, únicamente respecto de los nuevos contenidos.
+VII. El recurrente amplíe su solicitud en el recurso de revisión, únicamente respecto de los nuevos contenidos.
 
-Cuando haya conocido del recurso respectivo y resuelto en definitiva.
+VIII. Cuando haya conocido del recurso respectivo y resuelto en definitiva.
 
 ###### Artículo 157.
 
 El recurso será sobreseído, en todo o en parte, cuando, una vez admitido, se actualice alguno de los siguientes supuestos:
 
-El recurrente se desista.
+I. El recurrente se desista.
 
-El recurrente fallezca.
+II. El recurrente fallezca.
 
-El Sujeto Obligado responsable del acto lo modifique o revoque, de tal manera que el recurso de revisión quede sin materia.
+III. El Sujeto Obligado responsable del acto lo modifique o revoque, de tal manera que el recurso de revisión quede sin materia.
 
-Admitido el recurso de revisión, aparezca alguna causal de improcedencia en los términos del presente Capítulo.
+IV. Admitido el recurso de revisión, aparezca alguna causal de improcedencia en los términos del presente Capítulo.
 
 ###### Artículo 158.
 
@@ -2396,11 +2396,11 @@ Por lo que se refiere al recurso de revisión en materia de Seguridad Nacional y
 
 El Organismo Garante, podrá imponer al servidor público encargado de cumplir con la resolución, o a los miembros de los sindicatos, partidos políticos o a la persona física o moral responsable, las siguientes medidas de apremio para asegurar el cumplimiento de sus determinaciones:
 
-Amonestación pública.
+I. Amonestación pública.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 22 DE FEBRERO DE 2017*
 
-Multa, de ciento cincuenta hasta mil quinientas veces el valor diario de la Unidad de Medida y Actualización vigente.
+II. Multa, de ciento cincuenta hasta mil quinientas veces el valor diario de la Unidad de Medida y Actualización vigente.
 
 Dichas medidas tendrán estrecha relación con la gravedad de la infracción, las condiciones económicas del infractor y la reincidencia, por lo que el Organismo Garante fundará y motivará la imposición de las mismas.
 
@@ -2436,39 +2436,39 @@ El Organismo Garante, para hacer efectiva la medida de apremio consistente en la
 
 Son infracciones a la presente Ley, las siguientes:
 
-La falta de respuesta a las solicitudes de información en los plazos señalados en la normatividad aplicable.
+I. La falta de respuesta a las solicitudes de información en los plazos señalados en la normatividad aplicable.
 
-Actuar con negligencia, dolo o mala fe durante la sustanciación de las solicitudes en materia de acceso a la información.
+II. Actuar con negligencia, dolo o mala fe durante la sustanciación de las solicitudes en materia de acceso a la información.
 
-La falta de difusión de la información relativa a las obligaciones de transparencia previstas en esta Ley.
+III. La falta de difusión de la información relativa a las obligaciones de transparencia previstas en esta Ley.
 
-La falta de cumplimiento de los plazos de atención, previstas en esta Ley.
+IV. La falta de cumplimiento de los plazos de atención, previstas en esta Ley.
 
-Usar, sustraer, divulgar, ocultar, alterar, mutilar, destruir o inutilizar, total o parcialmente, sin causa justificada, la información que se encuentre bajo la custodia de los sujetos obligados.
+V. Usar, sustraer, divulgar, ocultar, alterar, mutilar, destruir o inutilizar, total o parcialmente, sin causa justificada, la información que se encuentre bajo la custodia de los sujetos obligados.
 
-Entregar información incomprensible, incompleta, en un formato no accesible, una modalidad de envío o de entrega diferente a la solicitada previamente por el usuario en su solicitud de acceso a la información, sin la debida motivación y fundamentación establecidas en esta Ley.
+VI. Entregar información incomprensible, incompleta, en un formato no accesible, una modalidad de envío o de entrega diferente a la solicitada previamente por el usuario en su solicitud de acceso a la información, sin la debida motivación y fundamentación establecidas en esta Ley.
 
-La falta de actualización de la información correspondiente a las obligaciones de transparencia en los plazos previstos en la presente Ley.
+VII. La falta de actualización de la información correspondiente a las obligaciones de transparencia en los plazos previstos en la presente Ley.
 
-Declarar, con dolo o negligencia, la inexistencia de información cuando el Sujeto Obligado deba generarla.
+VIII. Declarar, con dolo o negligencia, la inexistencia de información cuando el Sujeto Obligado deba generarla.
 
-Declarar la inexistencia de la información cuando exista total o parcialmente en sus archivos.
+IX. Declarar la inexistencia de la información cuando exista total o parcialmente en sus archivos.
 
-No documentar, con dolo o negligencia, el ejercicio de sus facultades, competencias, funciones o actos de autoridad, de conformidad con la normatividad aplicable.
+X. No documentar, con dolo o negligencia, el ejercicio de sus facultades, competencias, funciones o actos de autoridad, de conformidad con la normatividad aplicable.
 
-Realizar actos para intimidar a los solicitantes de información o inhibir el ejercicio del derecho.
+XI. Realizar actos para intimidar a los solicitantes de información o inhibir el ejercicio del derecho.
 
-Denegar, intencionalmente, información que no se encuentre clasificada como reservada o confidencial.
+XII. Denegar, intencionalmente, información que no se encuentre clasificada como reservada o confidencial.
 
-Clasificar como reservada, con dolo o negligencia, la información sin que se cumplan las características señaladas en la presente Ley.
+XIII. Clasificar como reservada, con dolo o negligencia, la información sin que se cumplan las características señaladas en la presente Ley.
 
 En este caso, la sanción procederá cuando exista una resolución previa del Organismo Garante, que haya quedado firme.
 
-No desclasificar la información como reservada cuando los motivos que le dieron origen ya no existan o haya fenecido el plazo, cuando el Organismo Garante determine que existe una causa de interés público que persiste o no se solicite la prórroga al Comité de Transparencia.
+XIV. No desclasificar la información como reservada cuando los motivos que le dieron origen ya no existan o haya fenecido el plazo, cuando el Organismo Garante determine que existe una causa de interés público que persiste o no se solicite la prórroga al Comité de Transparencia.
 
-La falta de atención de los requerimientos emitidos por el Organismo Garante.
+XV. La falta de atención de los requerimientos emitidos por el Organismo Garante.
 
-La falta de atención de las resoluciones emitidas por el Organismo Garante.
+XVI. La falta de atención de las resoluciones emitidas por el Organismo Garante.
 
 ###### Artículo 166.
 
@@ -2500,7 +2500,7 @@ El Organismo Garante conocerá y desahogará el procedimiento sancionatorio conf
 
 Las infracciones previstas en esta Ley, serán sancionadas con:
 
-Apercibimiento por escrito, tratándose de los supuestos previstos en las fracciones I, IV, VI, VII y XI del artículo 165 de esta Ley.
+I. Apercibimiento por escrito, tratándose de los supuestos previstos en las fracciones I, IV, VI, VII y XI del artículo 165 de esta Ley.
 
 *REFORMADO, P.O. 22 DE FEBRERO DE 2017*
 
@@ -2508,17 +2508,17 @@ De hacer caso omiso al apercibimiento, se aplicará multa de ciento cincuenta a 
 
 *REFORMADA, P.O. 22 DE FEBRERO DE 2017*
 
-Multa de doscientas cincuenta a ochocientas veces el valor diario de la Unidad de Medida y Actualización vigente, en los casos previstos en las fracciones II, III y V del artículo 165 de esta Ley.
+II. Multa de doscientas cincuenta a ochocientas veces el valor diario de la Unidad de Medida y Actualización vigente, en los casos previstos en las fracciones II, III y V del artículo 165 de esta Ley.
 
 *REFORMADA, P.O. 22 DE FEBRERO DE 2017*
 
-Multa de ochocientas a mil quinientas veces el valor diario de la Unidad de Medida y Actualización vigente, en los casos previstos en las fracciones VIII, IX, X, XII, XIII, XIV, XV y XVI del artículo 165 de esta Ley.
+III. Multa de ochocientas a mil quinientas veces el valor diario de la Unidad de Medida y Actualización vigente, en los casos previstos en las fracciones VIII, IX, X, XII, XIII, XIV, XV y XVI del artículo 165 de esta Ley.
 
-Separación temporal del cargo público hasta por seis meses.
+IV. Separación temporal del cargo público hasta por seis meses.
 
-Separación definitiva del cargo público.
+V. Separación definitiva del cargo público.
 
-Inhabilitación para el ejercicio de un cargo público, hasta por seis años.
+VI. Inhabilitación para el ejercicio de un cargo público, hasta por seis años.
 
 Las sanciones previstas en las fracciones IV, V y VI, se aplicarán a quienes, previamente, hubieren sido acreedores a las sanciones contempladas en las fracciones I, II y III y, de nueva cuenta, cometan las infracciones a que se refiere el artículo 165 de esta Ley.
 

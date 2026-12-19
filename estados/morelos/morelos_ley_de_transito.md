@@ -38,55 +38,55 @@ Son atribuciones del Titular del Poder Ejecutivo:
 
 *REFORMADA, P.O. 22 DE ABRIL DE 2015*
 
-Ordenar medidas de seguridad para prevenir daños con motivo de la circulación de vehículos, así como expedir programas en materia de prevención de delitos, incluidos, los derivados de la conducción de automotores en estado de ebriedad, conforme a las disposiciones jurídicas aplicables;
+I. Ordenar medidas de seguridad para prevenir daños con motivo de la circulación de vehículos, así como expedir programas en materia de prevención de delitos, incluidos, los derivados de la conducción de automotores en estado de ebriedad, conforme a las disposiciones jurídicas aplicables;
 
 *REFORMADA, P.O. 22 DE ABRIL DE 2015*
 
-Atender la apertura y construcción de nuevas vías de comunicación dentro de los límites del Estado;
+II. Atender la apertura y construcción de nuevas vías de comunicación dentro de los límites del Estado;
 
 *REFORMADA, P.O. 22 DE ABRIL DE 2015*
 
-Prestar originariamente el servicio público local de transporte, y en su caso concesionarlo;
+III. Prestar originariamente el servicio público local de transporte, y en su caso concesionarlo;
 
 *REFORMADA, P.O. 22 DE ABRIL DE 2015*
 
-Otorgar concesiones y permisos del servicio público de transporte de personas y de carga así como fijar las modalidades en la prestación del mismo en sus diferentes ramas;
+IV. Otorgar concesiones y permisos del servicio público de transporte de personas y de carga así como fijar las modalidades en la prestación del mismo en sus diferentes ramas;
 
 *REFORMADA, P.O. 22 DE ABRIL DE 2015*
 
-Expedir permisos para la circulación de vehículos de servicio particular;
+V. Expedir permisos para la circulación de vehículos de servicio particular;
 
 *REFORMADA, P.O. 22 DE ABRIL DE 2015*
 
-Celebrar convenios con las Autoridades Federales o de los Estados para coordinar los sistemas de Tránsito, de control de vehículos, de conductores y de Transportes cuando se trate de servicios en que tenga interés el Estado de Morelos y otras Entidades Federativas o la Federación;
+VI. Celebrar convenios con las Autoridades Federales o de los Estados para coordinar los sistemas de Tránsito, de control de vehículos, de conductores y de Transportes cuando se trate de servicios en que tenga interés el Estado de Morelos y otras Entidades Federativas o la Federación;
 
 *REFORMADA, P.O. 22 DE ABRIL DE 2015*
 
-Autorizar y en su caso ordenar, temporal o definitivamente, enlaces, combinación de equipos, enrolamiento o fusión del servicio de diferentes concesionarios cuando lo justifique la necesidad pública o tienda a mejorar el servicio en las diferentes ramas del Transporte;
+VII. Autorizar y en su caso ordenar, temporal o definitivamente, enlaces, combinación de equipos, enrolamiento o fusión del servicio de diferentes concesionarios cuando lo justifique la necesidad pública o tienda a mejorar el servicio en las diferentes ramas del Transporte;
 
 *REFORMADA, P.O. 22 DE ABRIL DE 2015*
 
-Decretar en los casos que establezca el reglamento, la cancelación de concesiones, permisos o autorizaciones;
+VIII. Decretar en los casos que establezca el reglamento, la cancelación de concesiones, permisos o autorizaciones;
 
 *REFORMADA, P.O. 22 DE ABRIL DE 2015*
 
-Vigilar y supervisar las empresas que operen medios de transporte concesionados dentro del Estado, con el objeto de asegurar una eficaz prestación del servicio;
+IX. Vigilar y supervisar las empresas que operen medios de transporte concesionados dentro del Estado, con el objeto de asegurar una eficaz prestación del servicio;
 
 *REFORMADA, P.O. 22 DE ABRIL DE 2015*
 
-Fijar o modificar, según el caso, las tarifas correspondientes y vigilar su cumplimiento;
+X. Fijar o modificar, según el caso, las tarifas correspondientes y vigilar su cumplimiento;
 
 *REFORMADA, P.O. 22 DE ABRIL DE 2015*
 
-Decretar la expropiación de dominio, servidumbre u ocupación temporal de los bienes que se requieran para la prestación del servicio público de Transporte;
+XI. Decretar la expropiación de dominio, servidumbre u ocupación temporal de los bienes que se requieran para la prestación del servicio público de Transporte;
 
 *REFORMADA, P.O. 22 DE ABRIL DE 2015*
 
-Fijar y aplicar las sanciones por los actos u omisiones en que incurran los conductores, propietarios, permisionarios o empresas de transporte, en violación a las disposiciones de esta Ley y de su Reglamento, y
+XII. Fijar y aplicar las sanciones por los actos u omisiones en que incurran los conductores, propietarios, permisionarios o empresas de transporte, en violación a las disposiciones de esta Ley y de su Reglamento, y
 
 *REFORMADA, P.O. 22 DE ABRIL DE 2015*
 
-Las demás que establezcan el Reglamento y otras disposiciones legales aplicables.
+XIII. Las demás que establezcan el Reglamento y otras disposiciones legales aplicables.
 
 ###### Artículo 5o.
 
@@ -146,21 +146,21 @@ A las personas que conduzcan automotores bajo el influjo de alcohol o drogas, se
 
 *REFORMADA, P.O. 1 DE MARZO DE 2017*
 
-Con multa equivalente de ciento cincuenta a doscientas veces el valor diario de la Unidad de Medida y Actualización, a la persona que conduzca un vehículo automotor y se le detecte una cantidad superior de 0.25 a 0.40 miligramos de alcohol por litro de aire espirado, o bajo el influjo de drogas;
+I. Con multa equivalente de ciento cincuenta a doscientas veces el valor diario de la Unidad de Medida y Actualización, a la persona que conduzca un vehículo automotor y se le detecte una cantidad superior de 0.25 a 0.40 miligramos de alcohol por litro de aire espirado, o bajo el influjo de drogas;
 
-Con arresto administrativo de doce a veinticuatro horas a la persona que conduzca un vehículo y se le detecte una cantidad de 0.41 a 0.65 miligramos de alcohol por litro de aire espirado. La calificación de la sanción estará sujeta a las reglas establecidas en la reglamentación correspondiente;
+II. Con arresto administrativo de doce a veinticuatro horas a la persona que conduzca un vehículo y se le detecte una cantidad de 0.41 a 0.65 miligramos de alcohol por litro de aire espirado. La calificación de la sanción estará sujeta a las reglas establecidas en la reglamentación correspondiente;
 
-A la persona que conduzca un vehículo y se le detecte una cantidad mayor de 0.65 miligramos de alcohol por litro de aire espirado, se sancionará con arresto administrativo de veinticuatro a treinta y seis horas;
+III. A la persona que conduzca un vehículo y se le detecte una cantidad mayor de 0.65 miligramos de alcohol por litro de aire espirado, se sancionará con arresto administrativo de veinticuatro a treinta y seis horas;
 
-Se cancelará temporalmente la licencia de conducir de la persona que, habiendo incurrido en una de las conductas sancionadas conforme a las dos fracciones anteriores, incurra nuevamente en una de dichas conductas, dentro de un período de dos años contados a partir de la fecha en que haya incurrido en falta por primera vez.
+IV. Se cancelará temporalmente la licencia de conducir de la persona que, habiendo incurrido en una de las conductas sancionadas conforme a las dos fracciones anteriores, incurra nuevamente en una de dichas conductas, dentro de un período de dos años contados a partir de la fecha en que haya incurrido en falta por primera vez.
 
 La persona que haya sido sancionada conforme al presente párrafo, sólo podrá obtener una nueva licencia satisfaciendo los mismos requisitos necesarios para una licencia nueva, hasta que hayan transcurrido dos años de la fecha de la cancelación correspondiente.
 
 Las autoridades municipales deberán notificar a la autoridad estatal correspondiente del registro de las personas sancionadas conforme al presente artículo para la aplicación de esta sanción;
 
-Si se trata de la conducción de una unidad del transporte público de pasajeros, de carga o de transporte de sustancias toxicas o peligrosas, la sanción será aplicable aun cuando al conductor se le detecte una cantidad de alcohol inferior a la señalada en las fracciones I y II del presente artículo, y
+V. Si se trata de la conducción de una unidad del transporte público de pasajeros, de carga o de transporte de sustancias toxicas o peligrosas, la sanción será aplicable aun cuando al conductor se le detecte una cantidad de alcohol inferior a la señalada en las fracciones I y II del presente artículo, y
 
-En caso de que a un conductor se le detecten de 0.41 a 0.65 miligramos de alcohol por litro de aire espirado, se procederá a retirar el vehículo de la circulación y trasladarlo a un depósito público, cuando no se acompañe de alguna persona que pueda hacerse cargo del vehículo, previa autorización de aquél, independientemente de la sanción a la que se refiere el primer párrafo del presente artículo.
+VI. En caso de que a un conductor se le detecten de 0.41 a 0.65 miligramos de alcohol por litro de aire espirado, se procederá a retirar el vehículo de la circulación y trasladarlo a un depósito público, cuando no se acompañe de alguna persona que pueda hacerse cargo del vehículo, previa autorización de aquél, independientemente de la sanción a la que se refiere el primer párrafo del presente artículo.
 
 Cuando éste se niegue a otorgar muestra de aire espirado se aplicará arresto administrativo de doce a treinta y seis horas, en los términos de la presente Ley y el depósito de su vehículo en términos de la presente fracción.
 

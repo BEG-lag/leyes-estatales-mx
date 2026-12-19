@@ -112,9 +112,9 @@ Las discapacidades establecidas por la ley son solo restricciones a la capacidad
 
 Son personas con discapacidad:
 
-Los menores de edad; y,
+I. Los menores de edad; y,
 
-Las personas físicas que, siendo mayores de edad, presenten una perturbación, afección, alteración o daño, que trastorne las capacidades y funciones de pensamiento, raciocinio y toma de decisiones, provocando que no puedan obligarse por sí mismas o manifestar su voluntad por algún medio.
+II. Las personas físicas que, siendo mayores de edad, presenten una perturbación, afección, alteración o daño, que trastorne las capacidades y funciones de pensamiento, raciocinio y toma de decisiones, provocando que no puedan obligarse por sí mismas o manifestar su voluntad por algún medio.
 
 Las personas con discapacidad podrán ejercer sus derechos y contraer obligaciones por medio de sus representantes.
 
@@ -136,9 +136,9 @@ Las personas mayores de edad pueden disponer de sí y de sus bienes con solo las
 
 La persona emancipada tiene la libre administración de sus bienes, pero siempre requiere:
 
-De la autorización judicial para la enajenación, gravamen o hipoteca de bienes raíces; y,
+I. De la autorización judicial para la enajenación, gravamen o hipoteca de bienes raíces; y,
 
-De un tutor para los negocios judiciales.
+II. De un tutor para los negocios judiciales.
 
 ###### Artículo 19.
 
@@ -172,27 +172,27 @@ En Michoacán estará a cargo de los Oficiales del Registro Civil, autorizar los
 
 Los Oficiales del Registro Civil, cuando hayan reunido doscientas actas del estado civil, las encuadernarán en libros por duplicado, de la siguiente manera:
 
-El primero, de actas de nacimiento;
+I. El primero, de actas de nacimiento;
 
-El segundo, de actas de reconocimiento de hijos;
+II. El segundo, de actas de reconocimiento de hijos;
 
-El tercero, de actas de adopción;
+III. El tercero, de actas de adopción;
 
 *REFORMADA, P.O. 22 DE JUNIO DE 2016*
 
-El cuarto, de actas de matrimonio y de sociedad de convivencia;
+IV. El cuarto, de actas de matrimonio y de sociedad de convivencia;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2020*
 
-El quinto, de actas de divorcio administrativo y divorcio notarial;
+V. El quinto, de actas de divorcio administrativo y divorcio notarial;
 
 *REFORMADA, P.O. 22 DE JUNIO DE 2016*
 
-El sexto, de actas de defunción; y,
+VI. El sexto, de actas de defunción; y,
 
 *REFORMADA, P.O. 22 DE JUNIO DE 2016*
 
-El séptimo, de la inscripción de las ejecutorias que declaren la ausencia, la presunción de muerte, el divorcio judicial, la nulidad de matrimonio, la disolución de la sociedad de convivencia, la tutela o que se ha perdido o limitado la capacidad legal para administrar bienes.
+VII. El séptimo, de la inscripción de las ejecutorias que declaren la ausencia, la presunción de muerte, el divorcio judicial, la nulidad de matrimonio, la disolución de la sociedad de convivencia, la tutela o que se ha perdido o limitado la capacidad legal para administrar bienes.
 
 ###### Artículo 24.
 
@@ -476,17 +476,17 @@ La omisión de inscripción no impide al tutor y curador entrar en el ejercicio 
 
 El acta de tutela contendrá:
 
-El nombre, apellidos y edad de la persona con discapacidad;
+I. El nombre, apellidos y edad de la persona con discapacidad;
 
-La clase de discapacidad por la que se haya discernido la tutela;
+II. La clase de discapacidad por la que se haya discernido la tutela;
 
-El nombre y demás generales de las personas que han tenido a la persona con discapacidad bajo su patria potestad antes del discernimiento de la tutela;
+III. El nombre y demás generales de las personas que han tenido a la persona con discapacidad bajo su patria potestad antes del discernimiento de la tutela;
 
-El nombre, apellido, edad, ocupación y domicilio del tutor y del curador;
+IV. El nombre, apellido, edad, ocupación y domicilio del tutor y del curador;
 
-La garantía dada por el tutor, expresando el nombre, apellido y demás generales del fiador, si la garantía consiste en fianza; o la ubicación y demás señas de los bienes, si la garantía consiste en hipoteca o prenda; o la expresión de que el juez dispensó la garantía en los casos en que la ley lo permita; y,
+V. La garantía dada por el tutor, expresando el nombre, apellido y demás generales del fiador, si la garantía consiste en fianza; o la ubicación y demás señas de los bienes, si la garantía consiste en hipoteca o prenda; o la expresión de que el juez dispensó la garantía en los casos en que la ley lo permita; y,
 
-El nombre del juez que pronunció tales resoluciones y la fecha de estas.
+VI. El nombre del juez que pronunció tales resoluciones y la fecha de estas.
 
 #### Capítulo V · ACTAS DE EMANCIPACIÓN Y HABILITACIÓN DE EDAD
 
@@ -502,13 +502,13 @@ El nombre del juez que pronunció tales resoluciones y la fecha de estas.
 
 Las personas que pretendan contraer matrimonio, deberán ser mayores de edad y presentarán solicitud al Oficial del Registro Civil, del domicilio de cualquiera de ellas, que exprese:
 
-Los nombres, apellidos, edad, ocupación, nacionalidad y domicilio, tanto de los pretendientes como de sus progenitores, si estos fueren conocidos;
+I. Los nombres, apellidos, edad, ocupación, nacionalidad y domicilio, tanto de los pretendientes como de sus progenitores, si estos fueren conocidos;
 
-Que no tienen impedimento legal para casarse;
+II. Que no tienen impedimento legal para casarse;
 
-Cuando alguno de los pretensos o los dos hayan sido casados, se expresará también el nombre de la persona con quien celebró el anterior matrimonio, la causa de su disolución y la fecha de esta; y,
+III. Cuando alguno de los pretensos o los dos hayan sido casados, se expresará también el nombre de la persona con quien celebró el anterior matrimonio, la causa de su disolución y la fecha de esta; y,
 
-Que es su voluntad unirse en matrimonio.
+IV. Que es su voluntad unirse en matrimonio.
 
 Este escrito deberá ser firmado por los solicitantes, y si alguno no pudiere o no supiere escribir, pondrá su huella dactilar y firmará a su ruego otra persona conocida, mayor de edad y vecina del lugar.
 
@@ -520,31 +520,31 @@ Al escrito a que se refiere el artículo anterior, se acompañará:
 
 *REFORMADA, P.O. 4 DE MAYO DE 2026*
 
-El acta de nacimiento de los pretendientes, en caso de no contar con acta de nacimiento podrá ser otro documento oficial que acredite la edad;
+I. El acta de nacimiento de los pretendientes, en caso de no contar con acta de nacimiento podrá ser otro documento oficial que acredite la edad;
 
 *REFORMADA, P.O. 25 DE ABRIL DE 2016*
 
-La constancia de que prestan su consentimiento para que el matrimonio se celebre;
+II. La constancia de que prestan su consentimiento para que el matrimonio se celebre;
 
-La declaración de dos testigos mayores de edad, por cada uno de los pretendientes, que los conozcan y les conste que no tienen impedimento legal para casarse;
+III. La declaración de dos testigos mayores de edad, por cada uno de los pretendientes, que los conozcan y les conste que no tienen impedimento legal para casarse;
 
-Un certificado médico sobre el estado de salud de los pretendientes. Para los indigentes, tienen obligación de expedir gratuitamente este certificado los médicos del sector de salud pública; y el Oficial del Registro Civil, les explicará su contenido;
+IV. Un certificado médico sobre el estado de salud de los pretendientes. Para los indigentes, tienen obligación de expedir gratuitamente este certificado los médicos del sector de salud pública; y el Oficial del Registro Civil, les explicará su contenido;
 
 *REFORMADA, P.O. 25 DE ABRIL DE 2016*
 
-El convenio mediante el cual se establezca el régimen patrimonial del matrimonio, ajustándose a las prescripciones de los artículos 171, 172 y 195 de este Código. Cuando los pretendientes, por falta de conocimientos no puedan elaborar el convenio, tendrá obligación de redactarlo el Oficial del Registro Civil, con los datos que los pretensos le suministren;
+V. El convenio mediante el cual se establezca el régimen patrimonial del matrimonio, ajustándose a las prescripciones de los artículos 171, 172 y 195 de este Código. Cuando los pretendientes, por falta de conocimientos no puedan elaborar el convenio, tendrá obligación de redactarlo el Oficial del Registro Civil, con los datos que los pretensos le suministren;
 
 *REFORMADA, P.O. 8 DE MARZO DE 2025*
 
-Copia del acta de defunción del cónyuge fallecido, si alguno de los pretendientes es viudo, o de la parte resolutiva de la sentencia de divorcio o de nulidad de matrimonio, en caso de que alguno de ellos hubiere sido casado anteriormente;
+VI. Copia del acta de defunción del cónyuge fallecido, si alguno de los pretendientes es viudo, o de la parte resolutiva de la sentencia de divorcio o de nulidad de matrimonio, en caso de que alguno de ellos hubiere sido casado anteriormente;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 8 DE MARZO DE 2025*
 
-Certificado de no Inscripción en el Registro Nacional de Obligaciones Alimentarias; y,
+VII. Certificado de no Inscripción en el Registro Nacional de Obligaciones Alimentarias; y,
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 8 DE MARZO DE 2025*
 
-Copia de la dispensa de impedimentos, si los hubo.
+VIII. Copia de la dispensa de impedimentos, si los hubo.
 
 ###### Artículo 79.
 
@@ -576,21 +576,21 @@ Acto continuo, el Oficial del Registro Civil, leerá en voz alta la solicitud de
 
 Se levantará luego el acta de matrimonio, en la cual se hará constar:
 
-Los nombres, apellidos, edad, nacionalidad, ocupación, domicilio y lugar de nacimiento de los contrayentes;
+I. Los nombres, apellidos, edad, nacionalidad, ocupación, domicilio y lugar de nacimiento de los contrayentes;
 
-(DEROGADA, P.O. 25 DE ABRIL DE 2016)
+II. (DEROGADA, P.O. 25 DE ABRIL DE 2016)
 
-Los nombres, apellidos, nacionalidad, ocupación y domicilio de los progenitores;
+III. Los nombres, apellidos, nacionalidad, ocupación y domicilio de los progenitores;
 
-El consentimiento de estos, de quien o quienes ejerzan la patria potestad o la tutela o del juez que deba suplirlos;
+IV. El consentimiento de estos, de quien o quienes ejerzan la patria potestad o la tutela o del juez que deba suplirlos;
 
-Que no hubo impedimento para el matrimonio o que este se dispensó;
+V. Que no hubo impedimento para el matrimonio o que este se dispensó;
 
-La declaración de los contrayentes de ser su voluntad unirse en matrimonio y de haber quedado unidos, que hará el Oficial del Registro Civil en nombre de la ley y de la sociedad;
+VI. La declaración de los contrayentes de ser su voluntad unirse en matrimonio y de haber quedado unidos, que hará el Oficial del Registro Civil en nombre de la ley y de la sociedad;
 
-Los nombres, apellidos, edad, estado civil, ocupación y domicilio de los testigos, su declaración sobre si son o no parientes de los contrayentes, y si lo son, en qué grado y en qué línea; y,
+VII. Los nombres, apellidos, edad, estado civil, ocupación y domicilio de los testigos, su declaración sobre si son o no parientes de los contrayentes, y si lo son, en qué grado y en qué línea; y,
 
-Que se cumplieron las formalidades exigidas por el artículo anterior.
+VIII. Que se cumplieron las formalidades exigidas por el artículo anterior.
 
 El acta será firmada por el Oficial del Registro Civil, los contrayentes, los testigos y las demás personas que hubieren intervenido, si supieren o pudieren hacerlo.
 
@@ -698,21 +698,21 @@ En el acta de defunción se asentarán los datos previstos en el artículo sigui
 
 En el acta de defunción se asentará:
 
-El nombre, apellido, edad, nacionalidad, estado civil, ocupación y domicilio que tuvo el difunto;
+I. El nombre, apellido, edad, nacionalidad, estado civil, ocupación y domicilio que tuvo el difunto;
 
-Si era casado deberá anotarse el nombre y apellidos del cónyuge, aunque este hubiere fallecido;
+II. Si era casado deberá anotarse el nombre y apellidos del cónyuge, aunque este hubiere fallecido;
 
 *REFORMADA, P.O. 22 DE JUNIO DE 2016*
 
-Nombre y apellidos del concubinario en su caso;
+III. Nombre y apellidos del concubinario en su caso;
 
-Los nombres, apellidos, edad, ocupación, nacionalidad y domicilio de los testigos;
+IV. Los nombres, apellidos, edad, ocupación, nacionalidad y domicilio de los testigos;
 
-Los nombres y apellidos de los progenitores del difunto, si se supieren;
+V. Los nombres y apellidos de los progenitores del difunto, si se supieren;
 
-La clase de enfermedad de que este hubiere fallecido y específicamente el lugar en que se le sepulte o creme; y,
+VI. La clase de enfermedad de que este hubiere fallecido y específicamente el lugar en que se le sepulte o creme; y,
 
-La hora de la muerte, si se supiere y todos los demás informes que se tengan en caso de muerte violenta.
+VII. La hora de la muerte, si se supiere y todos los demás informes que se tengan en caso de muerte violenta.
 
 ###### Artículo 102.
 
@@ -786,15 +786,15 @@ La rectificación, aclaración y levantamiento de una acta del estado civil, no 
 
 Ha lugar a pedir la rectificación:
 
-Por falsedad, cuando se alegue que el hecho registrado no pasó;
+I. Por falsedad, cuando se alegue que el hecho registrado no pasó;
 
-Por enmienda, cuando se solicite variar algún nombre u otro dato esencial que afecte el estado civil, la nacionalidad, el sexo o la identidad de la persona;
+II. Por enmienda, cuando se solicite variar algún nombre u otro dato esencial que afecte el estado civil, la nacionalidad, el sexo o la identidad de la persona;
 
-Por omisión de datos, siempre que su inserción no implique el establecimiento de filiación;
+III. Por omisión de datos, siempre que su inserción no implique el establecimiento de filiación;
 
-Para ajustar el nombre y apellidos, así como la fecha de nacimiento a la realidad jurídica y social; y,
+IV. Para ajustar el nombre y apellidos, así como la fecha de nacimiento a la realidad jurídica y social; y,
 
-Cuando el nombre asentado sea peyorativo, discriminatorio, infamante, denigrante o carente de significado.
+V. Cuando el nombre asentado sea peyorativo, discriminatorio, infamante, denigrante o carente de significado.
 
 ###### Artículo 117.
 
@@ -810,13 +810,13 @@ Los efectos de la nueva acta de nacimiento para identidad de género realizados,
 
 Para realizar el levantamiento de una nueva acta de nacimiento para el reconocimiento de identidad de género, el solicitante deberá presentar los siguientes documentos:
 
-Formato expedido por el Registro Civil, debidamente completado;
+I. Formato expedido por el Registro Civil, debidamente completado;
 
-Copia certificada del acta de nacimiento primigenia para efecto de que se haga la reserva correspondiente;
+II. Copia certificada del acta de nacimiento primigenia para efecto de que se haga la reserva correspondiente;
 
-Credencial para votar en original para cotejo y copia simple; y,
+III. Credencial para votar en original para cotejo y copia simple; y,
 
-Comprobante de domicilio.
+IV. Comprobante de domicilio.
 
 Los derechos y obligaciones contraídas (sic) con anterioridad al proceso administrativo para el reconocimiento de identidad de género y a la expedición de la nueva acta, no se modificarán ni se extinguen con la nueva identidad jurídica de la persona; incluidos los provenientes de las relaciones propias del derecho de familia en todos sus órdenes y grados, los que se mantendrán sin modificación.
 
@@ -840,13 +840,13 @@ Salvo excepción, cuando se trate de cadáveres o restos humanos identificados, 
 
 La acción para pedir la rectificación de un acta del estado civil o su levantamiento, compete:
 
-A las personas de cuyo estado civil se trate;
+I. A las personas de cuyo estado civil se trate;
 
-A las que se mencionen en el acta como relacionadas con el estado civil de alguno;
+II. A las que se mencionen en el acta como relacionadas con el estado civil de alguno;
 
-A los herederos o presuntos herederos de las personas a que se refieren los dos incisos anteriores; y,
+III. A los herederos o presuntos herederos de las personas a que se refieren los dos incisos anteriores; y,
 
-A las personas que según los artículos 359 y 360 de este Código pueden continuar o intentar la acción de que en esos artículos se trata.
+IV. A las personas que según los artículos 359 y 360 de este Código pueden continuar o intentar la acción de que en esos artículos se trata.
 
 ###### Artículo 120.
 
@@ -876,19 +876,19 @@ La aclaración de las actas del registro civil podrá solicitarse ante la Direcc
 
 Se podrá pedir la aclaración de cualquier acta del Registro Civil, en los casos siguientes:
 
-Cuando en las actas existan errores mecanográficos u ortográficos que no afecten los datos esenciales de aquellas;
+I. Cuando en las actas existan errores mecanográficos u ortográficos que no afecten los datos esenciales de aquellas;
 
-En caso de ilegibilidad de caracteres;
+II. En caso de ilegibilidad de caracteres;
 
-Cuando exista omisión en los datos de localización del documento;
+III. Cuando exista omisión en los datos de localización del documento;
 
-Cuando se omitan el lugar de nacimiento o la nacionalidad en el acta siempre que se deduzca de los apéndices del libro del Registro Civil;
+IV. Cuando se omitan el lugar de nacimiento o la nacionalidad en el acta siempre que se deduzca de los apéndices del libro del Registro Civil;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2020*
 
-En caso de errores o discordancias en las anotaciones ordenadas por la autoridad judicial, administrativa o notario público; y,
+V. En caso de errores o discordancias en las anotaciones ordenadas por la autoridad judicial, administrativa o notario público; y,
 
-Cuando existan abreviaturas de nombres y apellidos, siempre y cuando del mismo documento se puedan inferir.
+VI. Cuando existan abreviaturas de nombres y apellidos, siempre y cuando del mismo documento se puedan inferir.
 
 La persona interesada deberá acompañar a su solicitud, copia certificada del o las actas cuya aclaración se solicita, así como los documentos en que funde la procedencia de la aclaración.
 
@@ -944,13 +944,13 @@ El matrimonio celebrado en el extranjero por mexicanos entre sí, o con extranje
 
 Son requisitos esenciales para contraer matrimonio:
 
-Celebrarse ante el Oficial del Registro Civil, habiendo satisfecho las formalidades exigidas por este Código;
+I. Celebrarse ante el Oficial del Registro Civil, habiendo satisfecho las formalidades exigidas por este Código;
 
-Que ambos contrayentes sean mayores de edad;
+II. Que ambos contrayentes sean mayores de edad;
 
-Expresar su voluntad de unirse en matrimonio; y,
+III. Expresar su voluntad de unirse en matrimonio; y,
 
-Que no se encuentre unido en matrimonio u obligado por una sociedad de convivencia.
+IV. Que no se encuentre unido en matrimonio u obligado por una sociedad de convivencia.
 
 ###### Artículo 134.
 
@@ -982,9 +982,9 @@ Toda persona puede revelar al Oficial del Registro Civil antes de la celebració
 
 Los impedimentos para contraer matrimonio son:
 
-Los no dispensables, que prohíben contraer matrimonio e impiden su validez; y,
+I. Los no dispensables, que prohíben contraer matrimonio e impiden su validez; y,
 
-Los dispensables que consisten en una prohibición de contraer matrimonio, pero si se celebra es susceptible de convalidación y confirmación.
+II. Los dispensables que consisten en una prohibición de contraer matrimonio, pero si se celebra es susceptible de convalidación y confirmación.
 
 ###### Artículo 141.
 
@@ -992,23 +992,23 @@ Los dispensables que consisten en una prohibición de contraer matrimonio, pero 
 
 Son impedimentos no dispensables:
 
-El parentesco por consanguinidad sin limitación de grado en línea recta ascendente o descendente;
+I. El parentesco por consanguinidad sin limitación de grado en línea recta ascendente o descendente;
 
-El parentesco en línea colateral igual, que se extiende hasta los hermanos;
+II. El parentesco en línea colateral igual, que se extiende hasta los hermanos;
 
-El parentesco por afinidad en línea recta, sin limitación de grado;
+III. El parentesco por afinidad en línea recta, sin limitación de grado;
 
-La privación de la vida de alguno de los casados para contraer matrimonio con el otro, cuando el hecho no fue de su conocimiento al celebrarlo;
+IV. La privación de la vida de alguno de los casados para contraer matrimonio con el otro, cuando el hecho no fue de su conocimiento al celebrarlo;
 
-El estado de interdicción que haya sido decretado previo al matrimonio, con desconocimiento del otro cónyuge, siempre y cuando se haya resuelto por el juez al declarar la discapacidad, la imposibilidad para entender los derechos y obligaciones que surgen con la celebración del contrato del matrimonio;
+V. El estado de interdicción que haya sido decretado previo al matrimonio, con desconocimiento del otro cónyuge, siempre y cuando se haya resuelto por el juez al declarar la discapacidad, la imposibilidad para entender los derechos y obligaciones que surgen con la celebración del contrato del matrimonio;
 
-El matrimonio subsistente con persona distinta de aquella con quien se pretende contraer; y,
+VI. El matrimonio subsistente con persona distinta de aquella con quien se pretende contraer; y,
 
-El parentesco entre adoptante y adoptado o sus descendientes.
+VII. El parentesco entre adoptante y adoptado o sus descendientes.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 25 DE ABRIL DE 2016*
 
-La falta de edad requerida por la ley.
+VIII. La falta de edad requerida por la ley.
 
 ###### Artículo 142.
 
@@ -1016,17 +1016,17 @@ La falta de edad requerida por la ley.
 
 Son impedimentos dispensables:
 
-(DEROGADA, P.O. 25 DE ABRIL DE 2016)
+I. (DEROGADA, P.O. 25 DE ABRIL DE 2016)
 
-El parentesco por consanguinidad en línea colateral, en tercer grado, desigual entre tíos y sobrinos;
+II. El parentesco por consanguinidad en línea colateral, en tercer grado, desigual entre tíos y sobrinos;
 
-La impotencia incurable para la cópula, cuando es conocida y aceptada por el otro contrayente;
+III. La impotencia incurable para la cópula, cuando es conocida y aceptada por el otro contrayente;
 
-Padecer enfermedad crónica, incurable, contagiosa o hereditaria, cuando sea conocida y aceptada por el otro contrayente; y,
+IV. Padecer enfermedad crónica, incurable, contagiosa o hereditaria, cuando sea conocida y aceptada por el otro contrayente; y,
 
 *NOTA: EL 18 DE JUNIO DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO DÉCIMO, ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 107/2015 Y SU ACUMULADA 114/2015, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN V DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-EL MIEDO O LA VIOLENCIA FÍSICA O MORAL PARA LA CELEBRACIÓN DEL MATRIMONIO.
+V. EL MIEDO O LA VIOLENCIA FÍSICA O MORAL PARA LA CELEBRACIÓN DEL MATRIMONIO.
 
 ###### Artículo 143.
 
@@ -1166,21 +1166,21 @@ Salvo pacto en contrario, que conste en las capitulaciones matrimoniales, los bi
 
 En la sociedad conyugal son propios de cada cónyuge, salvo pacto en contrario que conste en las capitulaciones matrimoniales:
 
-Los bienes y derechos que le pertenezcan al tiempo de celebrarse el matrimonio, y los que posea antes de este, aunque no fuera dueño de ellos, si los adquiere por prescripción durante el matrimonio;
+I. Los bienes y derechos que le pertenezcan al tiempo de celebrarse el matrimonio, y los que posea antes de este, aunque no fuera dueño de ellos, si los adquiere por prescripción durante el matrimonio;
 
-Los bienes que adquiera después de contraído el matrimonio, por herencia, legado, donación o don de la fortuna;
+II. Los bienes que adquiera después de contraído el matrimonio, por herencia, legado, donación o don de la fortuna;
 
-Los bienes adquiridos por cualquier título propio que sea anterior al matrimonio, aunque la adjudicación se haya hecho después de la celebración de este; siempre que todas las erogaciones que se generen para hacerlo efectivo, corran a cargo del dueño;
+III. Los bienes adquiridos por cualquier título propio que sea anterior al matrimonio, aunque la adjudicación se haya hecho después de la celebración de este; siempre que todas las erogaciones que se generen para hacerlo efectivo, corran a cargo del dueño;
 
-Los bienes que se adquieran con el producto de la venta o permuta de bienes propios;
+IV. Los bienes que se adquieran con el producto de la venta o permuta de bienes propios;
 
-Objetos de uso personal;
+V. Objetos de uso personal;
 
-Los instrumentos necesarios para el ejercicio de la profesión, arte u oficio, salvo cuando estos integren o pertenezcan a un establecimiento o explotación de carácter común. No perderán el carácter de privativos por el hecho de haber sido adquiridos con fondos comunes, pero en este caso el cónyuge que los conserve, deberá pagar al otro en la proporción que corresponda;
+VI. Los instrumentos necesarios para el ejercicio de la profesión, arte u oficio, salvo cuando estos integren o pertenezcan a un establecimiento o explotación de carácter común. No perderán el carácter de privativos por el hecho de haber sido adquiridos con fondos comunes, pero en este caso el cónyuge que los conserve, deberá pagar al otro en la proporción que corresponda;
 
-Los bienes comprados a plazos por uno de los cónyuges antes de contraer matrimonio, tendrán el carácter de privativo cuando la totalidad o parte del precio aplazado se satisfaga con dinero propio del mismo cónyuge. Se exceptúan la vivienda, enseres y menaje familiares; y,
+VII. Los bienes comprados a plazos por uno de los cónyuges antes de contraer matrimonio, tendrán el carácter de privativo cuando la totalidad o parte del precio aplazado se satisfaga con dinero propio del mismo cónyuge. Se exceptúan la vivienda, enseres y menaje familiares; y,
 
-Los derechos de autor o de propiedad industrial que pertenezcan a uno de los cónyuges, así como las regalías, adquiridos con anterioridad a la celebración de matrimonio.
+VIII. Los derechos de autor o de propiedad industrial que pertenezcan a uno de los cónyuges, así como las regalías, adquiridos con anterioridad a la celebración de matrimonio.
 
 ###### Artículo 168.
 
@@ -1204,25 +1204,25 @@ Las capitulaciones matrimoniales en que se constituya la sociedad conyugal, cons
 
 Las capitulaciones matrimoniales en que se establezca la sociedad conyugal, deben contener:
 
-La lista detallada de los bienes inmuebles que cada consorte lleve a la sociedad conyugal, con expresión de su valor y de los gravámenes que reporten;
+I. La lista detallada de los bienes inmuebles que cada consorte lleve a la sociedad conyugal, con expresión de su valor y de los gravámenes que reporten;
 
-La lista especificada de los bienes muebles que cada consorte introduzca a la sociedad conyugal;
+II. La lista especificada de los bienes muebles que cada consorte introduzca a la sociedad conyugal;
 
-Nota pormenorizada de las deudas que tenga cada cónyuge al celebrar el matrimonio, con expresión de si la sociedad conyugal ha de responder de ellas, o únicamente de las que se contraigan durante el matrimonio, ya sea por ambos o por cualquiera de ellos;
+III. Nota pormenorizada de las deudas que tenga cada cónyuge al celebrar el matrimonio, con expresión de si la sociedad conyugal ha de responder de ellas, o únicamente de las que se contraigan durante el matrimonio, ya sea por ambos o por cualquiera de ellos;
 
-La declaración expresa de si la sociedad conyugal ha de comprender todos los bienes de cada cónyuge o solo parte de ellos, precisando en este último caso cuáles son los bienes que hayan de entrar a la sociedad;
+IV. La declaración expresa de si la sociedad conyugal ha de comprender todos los bienes de cada cónyuge o solo parte de ellos, precisando en este último caso cuáles son los bienes que hayan de entrar a la sociedad;
 
-La declaración explícita de si la sociedad conyugal ha de comprender todos los bienes de los cónyuges, o solamente sus productos. En uno y en otro caso se determinará con toda claridad la parte que en los bienes o en sus productos corresponda a cada cónyuge;
+V. La declaración explícita de si la sociedad conyugal ha de comprender todos los bienes de los cónyuges, o solamente sus productos. En uno y en otro caso se determinará con toda claridad la parte que en los bienes o en sus productos corresponda a cada cónyuge;
 
-La declaración de si el producto del trabajo de cada cónyuge corresponde exclusivamente al que lo ejecutó, o si debe dar participación de ese producto al otro cónyuge y en qué proporción;
+VI. La declaración de si el producto del trabajo de cada cónyuge corresponde exclusivamente al que lo ejecutó, o si debe dar participación de ese producto al otro cónyuge y en qué proporción;
 
-La declaración de si ambos cónyuges o solo uno de ellos administrará la sociedad conyugal, expresándose con claridad las facultades que en su caso se concedan;
+VII. La declaración de si ambos cónyuges o solo uno de ellos administrará la sociedad conyugal, expresándose con claridad las facultades que en su caso se concedan;
 
-La declaración de si los bienes futuros que adquieran los cónyuges durante el matrimonio, pertenecen exclusivamente al adquirente, o si deben repartirse entre ellos y en qué proporción;
+VIII. La declaración de si los bienes futuros que adquieran los cónyuges durante el matrimonio, pertenecen exclusivamente al adquirente, o si deben repartirse entre ellos y en qué proporción;
 
-La declaración expresa de si la sociedad conyugal ha de comprender o no los bienes adquiridos por herencia, legado, donación o don de la fortuna; y,
+IX. La declaración expresa de si la sociedad conyugal ha de comprender o no los bienes adquiridos por herencia, legado, donación o don de la fortuna; y,
 
-Las bases para liquidar la sociedad conyugal.
+X. Las bases para liquidar la sociedad conyugal.
 
 ###### Artículo 173.
 
@@ -1272,29 +1272,29 @@ El abandono injustificado del domicilio conyugal por uno de los cónyuges, hace 
 
 La sociedad conyugal termina:
 
-Por la disolución del matrimonio;
+I. Por la disolución del matrimonio;
 
 *REFORMADA, P.O. 25 DE ABRIL DE 2016*
 
-Por voluntad de los consortes, resolviendo lo conducente el juez del domicilio conyugal, siguiendo el trámite de la jurisdicción voluntaria; y,
+II. Por voluntad de los consortes, resolviendo lo conducente el juez del domicilio conyugal, siguiendo el trámite de la jurisdicción voluntaria; y,
 
-Por la sentencia que declare la presunción de muerte del cónyuge ausente.
+III. Por la sentencia que declare la presunción de muerte del cónyuge ausente.
 
 *ADICIONADO, P.O. 30 DE JUNIO DE 2020*
 
-Por finiquito o liquidación ante el notario público en el caso del divorcio notarial.
+IV. Por finiquito o liquidación ante el notario público en el caso del divorcio notarial.
 
 ###### Artículo 183.
 
 Puede también terminar la sociedad conyugal durante el matrimonio, a petición de alguno de los cónyuges, por los motivos siguientes:
 
-Si uno de los cónyuges por su notoria negligencia en la administración de los bienes, amenaza arruinar al otro o disminuir considerablemente los bienes comunes;
+I. Si uno de los cónyuges por su notoria negligencia en la administración de los bienes, amenaza arruinar al otro o disminuir considerablemente los bienes comunes;
 
-Cuando uno de los cónyuges, sin el consentimiento expreso del otro, hace cesión de bienes pertenecientes a la sociedad conyugal a sus acreedores;
+II. Cuando uno de los cónyuges, sin el consentimiento expreso del otro, hace cesión de bienes pertenecientes a la sociedad conyugal a sus acreedores;
 
-Si el socio administrador es declarado en quiebra o concurso; y,
+III. Si el socio administrador es declarado en quiebra o concurso; y,
 
-Por cualquier motivo que lo justifique a juicio del juez.
+IV. Por cualquier motivo que lo justifique a juicio del juez.
 
 Debiéndose seguir para tal efecto, las formalidades del juicio ordinario oral.
 
@@ -1302,25 +1302,25 @@ Debiéndose seguir para tal efecto, las formalidades del juicio ordinario oral.
 
 No son carga de la sociedad conyugal, sino de cada cónyuge y solo afectan los bienes propios de este, en los casos siguientes:
 
-Las deudas de cada cónyuge, anteriores al matrimonio, a menos que el otro estuviere personalmente obligado o se pruebe que las contrajo en provecho común.
+I. Las deudas de cada cónyuge, anteriores al matrimonio, a menos que el otro estuviere personalmente obligado o se pruebe que las contrajo en provecho común.
 
 Si no consta en forma auténtica la fecha en que fue contraída la obligación, se presumirá que es posterior a la celebración del matrimonio, salvo prueba en contrario;
 
-La reparación del daño proveniente de un delito y las multas generadas con motivo de un proceso penal, así como por infracciones administrativas;
+II. La reparación del daño proveniente de un delito y las multas generadas con motivo de un proceso penal, así como por infracciones administrativas;
 
-Las deudas que graven los bienes propios de los cónyuges, a menos que se hayan contraído en beneficio común, o que se trate de gastos de conservación o impuestos prediales, y las rentas o frutos que hayan entrado al patrimonio de la sociedad; y,
+III. Las deudas que graven los bienes propios de los cónyuges, a menos que se hayan contraído en beneficio común, o que se trate de gastos de conservación o impuestos prediales, y las rentas o frutos que hayan entrado al patrimonio de la sociedad; y,
 
-Las deudas contraídas por uno de los cónyuges durante la vigencia de la sociedad, por la adquisición u obtención de bienes o servicios suntuarios que beneficien únicamente a quien las contrajo.
+IV. Las deudas contraídas por uno de los cónyuges durante la vigencia de la sociedad, por la adquisición u obtención de bienes o servicios suntuarios que beneficien únicamente a quien las contrajo.
 
 ###### Artículo 185.
 
 En el caso de nulidad de matrimonio, se observará lo siguiente:
 
-Si los cónyuges procedieron de buena fe, la sociedad conyugal se considera subsistente hasta que se pronuncie sentencia ejecutoria y se liquidará conforme a lo establecido en las capitulaciones matrimoniales;
+I. Si los cónyuges procedieron de buena fe, la sociedad conyugal se considera subsistente hasta que se pronuncie sentencia ejecutoria y se liquidará conforme a lo establecido en las capitulaciones matrimoniales;
 
-Si los cónyuges procedieron de mala fe, la sociedad conyugal se considera nula desde la celebración del matrimonio, quedando en todo caso a salvo los derechos que un tercero tuviere contra el fondo común. Los bienes y productos se aplicarán a los acreedores alimentistas y si no los hubiere, se repartirán en proporción de lo que cada cónyuge aportó; y,
+II. Si los cónyuges procedieron de mala fe, la sociedad conyugal se considera nula desde la celebración del matrimonio, quedando en todo caso a salvo los derechos que un tercero tuviere contra el fondo común. Los bienes y productos se aplicarán a los acreedores alimentistas y si no los hubiere, se repartirán en proporción de lo que cada cónyuge aportó; y,
 
-Si uno solo de los cónyuges tuvo buena fe, la sociedad conyugal subsistirá hasta que cause ejecutoria la sentencia, si la continuación le es favorable; en caso contrario, se considerará nula desde un principio. El cónyuge que hubiere obrado de mala fe no tendrá derecho a los bienes y las utilidades; estas se aplicarán a los acreedores alimentistas y, si no los hubiere, al otro cónyuge.
+III. Si uno solo de los cónyuges tuvo buena fe, la sociedad conyugal subsistirá hasta que cause ejecutoria la sentencia, si la continuación le es favorable; en caso contrario, se considerará nula desde un principio. El cónyuge que hubiere obrado de mala fe no tendrá derecho a los bienes y las utilidades; estas se aplicarán a los acreedores alimentistas y, si no los hubiere, al otro cónyuge.
 
 ###### Artículo 186.
 
@@ -1394,9 +1394,9 @@ Los cónyuges que ejerzan la patria potestad se dividirán entre sí, por partes
 
 Los consortes que pretendan variar el régimen patrimonial, deberán cumplir con los siguientes requisitos:
 
-Allegar el acta de matrimonio; y,
+I. Allegar el acta de matrimonio; y,
 
-Acompañar el convenio en los términos de los artículos 171 y 172 de este ordenamiento legal.
+II. Acompañar el convenio en los términos de los artículos 171 y 172 de este ordenamiento legal.
 
 ###### Artículo 201.
 
@@ -1416,9 +1416,9 @@ Si los contrayentes no manifiestan expresamente su voluntad, acerca del régimen
 
 Son donaciones antenupciales:
 
-Las realizadas antes del matrimonio entre los futuros cónyuges, cualquiera que sea el nombre que la costumbre les haya dado; y,
+I. Las realizadas antes del matrimonio entre los futuros cónyuges, cualquiera que sea el nombre que la costumbre les haya dado; y,
 
-Las que un tercero hace a alguno o a ambos de los futuros cónyuges, en consideración al matrimonio.
+II. Las que un tercero hace a alguno o a ambos de los futuros cónyuges, en consideración al matrimonio.
 
 ###### Artículo 204.
 
@@ -1480,15 +1480,15 @@ Estas donaciones no se anularán por la superveniencia de los hijos, pero se red
 
 El matrimonio se disuelve:
 
-Por muerte de uno de los cónyuges;
+I. Por muerte de uno de los cónyuges;
 
-Por declaratoria de presunción de muerte de uno de los cónyuges;
+II. Por declaratoria de presunción de muerte de uno de los cónyuges;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2020*
 
-Por divorcio decretado por autoridad administrativa o judicial, o celebrado ante notario público; y,
+III. Por divorcio decretado por autoridad administrativa o judicial, o celebrado ante notario público; y,
 
-Por nulidad declarada por el juez.
+IV. Por nulidad declarada por el juez.
 
 #### Capítulo VIII · NULIDAD DEL MATRIMONIO
 
@@ -1514,21 +1514,21 @@ La nulidad absoluta es inconfirmable; inconvalidable; imprescriptible; e invocab
 
 Son causas de nulidad absoluta del matrimonio:
 
-El parentesco por consanguinidad sin limitación de grado en línea recta ascendente o descendente;
+I. El parentesco por consanguinidad sin limitación de grado en línea recta ascendente o descendente;
 
-El parentesco en línea colateral igual, que se extiende hasta los hermanos;
+II. El parentesco en línea colateral igual, que se extiende hasta los hermanos;
 
-El parentesco por afinidad en línea recta, sin limitación de grado;
+III. El parentesco por afinidad en línea recta, sin limitación de grado;
 
-La privación de la vida de alguno de los casados para contraer matrimonio con el otro, cuando el hecho no fue de su conocimiento al celebrarlo;
+IV. La privación de la vida de alguno de los casados para contraer matrimonio con el otro, cuando el hecho no fue de su conocimiento al celebrarlo;
 
-El estado de interdicción que haya sido decretado previo al matrimonio, con desconocimiento del otro cónyuge, siempre y cuando se haya resuelto por el juez al declarar la discapacidad, la imposibilidad para entender los derechos y obligaciones que surgen con la celebración del contrato del matrimonio;
+V. El estado de interdicción que haya sido decretado previo al matrimonio, con desconocimiento del otro cónyuge, siempre y cuando se haya resuelto por el juez al declarar la discapacidad, la imposibilidad para entender los derechos y obligaciones que surgen con la celebración del contrato del matrimonio;
 
-El matrimonio subsistente con otra persona;
+VI. El matrimonio subsistente con otra persona;
 
-El parentesco entre adoptante y adoptado o sus descendientes; y,
+VII. El parentesco entre adoptante y adoptado o sus descendientes; y,
 
-Cuando alguno de los contrayentes manifieste que el matrimonio fue celebrado como consecuencia de un intercambio de tipo material o económico.
+VIII. Cuando alguno de los contrayentes manifieste que el matrimonio fue celebrado como consecuencia de un intercambio de tipo material o económico.
 
 ###### Artículo 223.
 
@@ -1542,23 +1542,23 @@ La nulidad relativa es confirmable; convalidable; prescriptible; e invocable sol
 
 Son causas de nulidad relativa del matrimonio:
 
-La falta de edad requerida por la ley;
+I. La falta de edad requerida por la ley;
 
-El error acerca de la persona con quien se contrae, cuando creyendo celebrar matrimonio con determinada persona, se contrae con otra;
+II. El error acerca de la persona con quien se contrae, cuando creyendo celebrar matrimonio con determinada persona, se contrae con otra;
 
-El parentesco por consanguinidad en línea colateral desigual, entre tíos y sobrinos, siempre que estén hasta el tercer grado;
+III. El parentesco por consanguinidad en línea colateral desigual, entre tíos y sobrinos, siempre que estén hasta el tercer grado;
 
-La impotencia incurable para la cópula;
+IV. La impotencia incurable para la cópula;
 
-Padecer enfermedad crónica, incurable, contagiosa o hereditaria;
+V. Padecer enfermedad crónica, incurable, contagiosa o hereditaria;
 
 *NOTA: EL 18 DE JUNIO DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 107/2015 Y SU ACUMULADA 114/2015, DETERMINÓ QUE LA FRACCIÓN VI DE ESTE ARTÍCULO DEBERÁ INTERPRETARSE EN LOS TÉRMINOS SEÑALADOS EN EL CONSIDERANDO DÉCIMO QUINTO DE ESE FALLO Y DE QUE LAS NORMAS GENERALES DEL ORDEN JURÍDICO DEL ESTADO DE MICHOACÁN, QUE SE REFIEREN AL CONCEPTO DE DISCAPACIDAD, SE INTERPRETARÁN ATENDIENDO A LO DISPUESTO EN EL ARTÍCULO 12 DE LA CONVENCIÓN SOBRE LOS DERECHOS DE LAS PERSONAS CON DISCAPACIDAD Y AL ESQUEMA DE ASISTENCIA EN LA TOMA DE DECISIONES; EN TÉRMINOS DE LOS CONSIDERANDOS NOVENO, DÉCIMO, DÉCIMO SEGUNDO, DÉCIMO TERCERO Y DÉCIMO QUINTO DE DICHA RESOLUCIÓN, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-El miedo o la violencia física o moral para la celebración del matrimonio;
+VI. El miedo o la violencia física o moral para la celebración del matrimonio;
 
-Si se ha contraído estando pendiente la decisión de un impedimento impediente; y,
+VII. Si se ha contraído estando pendiente la decisión de un impedimento impediente; y,
 
-Si no se ha otorgado la previa dispensa que requiere el artículo 143 de este Código.
+VIII. Si no se ha otorgado la previa dispensa que requiere el artículo 143 de este Código.
 
 ###### Artículo 226.
 
@@ -1596,11 +1596,11 @@ En el mismo plazo, puede ser pedida la nulidad fundada en la fracción V del art
 
 El miedo y la violencia serán causa de la nulidad del matrimonio si concurren las circunstancias siguientes:
 
-Que una u otra importen peligro de perder la vida, la honra, la libertad, la salud o los bienes;
+I. Que una u otra importen peligro de perder la vida, la honra, la libertad, la salud o los bienes;
 
-Que el miedo haya sido causado por la violencia hecha al contrayente o a la persona o personas que al celebrarse el matrimonio lo tengan bajo su patria potestad o tutela; y,
+II. Que el miedo haya sido causado por la violencia hecha al contrayente o a la persona o personas que al celebrarse el matrimonio lo tengan bajo su patria potestad o tutela; y,
 
-Que tanto el miedo como la violencia hayan subsistido en los momentos de celebrarse el matrimonio.
+III. Que tanto el miedo como la violencia hayan subsistido en los momentos de celebrarse el matrimonio.
 
 Solo el cónyuge agraviado puede, dentro de los seis meses siguientes a la cesación de la violencia, ejercitar esta acción de nulidad.
 
@@ -1662,13 +1662,13 @@ Los jueces, al entablarse demanda de nulidad de matrimonio por uno solo de los c
 
 Declarada la nulidad del matrimonio se observarán respecto de las donaciones antenupciales las reglas siguientes:
 
-Las hechas por un tercero a los cónyuges, podrán ser revocadas;
+I. Las hechas por un tercero a los cónyuges, podrán ser revocadas;
 
-Las que hizo el cónyuge inocente al culpable quedarán sin efecto y las cosas que fueron objeto de ellas se devolverán al donante con sus productos;
+II. Las que hizo el cónyuge inocente al culpable quedarán sin efecto y las cosas que fueron objeto de ellas se devolverán al donante con sus productos;
 
-Las hechas al inocente por el que no lo fue quedarán subsistentes; y,
+III. Las hechas al inocente por el que no lo fue quedarán subsistentes; y,
 
-Cuando ambos cónyuges hayan procedido de mala fe, las donaciones que recíprocamente se hayan hecho, quedarán en favor de los hijos. Si no los tienen, ninguna reclamación podrán hacerse con motivo de la liberalidad.
+IV. Cuando ambos cónyuges hayan procedido de mala fe, las donaciones que recíprocamente se hayan hecho, quedarán en favor de los hijos. Si no los tienen, ninguna reclamación podrán hacerse con motivo de la liberalidad.
 
 ###### Artículo 249.
 
@@ -1680,13 +1680,13 @@ Se tomarán las precauciones a que se refiere el Libro Segundo, Título Quinto d
 
 El juez determinará atendiendo al interés superior de los hijos menores de edad o con discapacidad, la situación de estos, en los siguientes términos:
 
-Resolverá sobre los derechos y obligaciones inherentes a la patria potestad, pérdida, suspensión o limitación;
+I. Resolverá sobre los derechos y obligaciones inherentes a la patria potestad, pérdida, suspensión o limitación;
 
-Designará la persona que tendrá su guarda y custodia, durante el procedimiento y después de ejecutoriada la sentencia de nulidad;
+II. Designará la persona que tendrá su guarda y custodia, durante el procedimiento y después de ejecutoriada la sentencia de nulidad;
 
-Establecerá las modalidades bajo las cuales, el progenitor que no tenga la guarda y custodia, ejercerá el derecho de convivencia, tomando en cuenta los horarios de comidas, descanso, estudio y circunstancias personales de los hijos menores de edad o con discapacidad; y,
+III. Establecerá las modalidades bajo las cuales, el progenitor que no tenga la guarda y custodia, ejercerá el derecho de convivencia, tomando en cuenta los horarios de comidas, descanso, estudio y circunstancias personales de los hijos menores de edad o con discapacidad; y,
 
-El modo de subvenir a las necesidades de los hijos menores de edad o con discapacidad, así como la garantía que debe darse para asegurarlas, tanto durante el procedimiento, como después de declarada la nulidad del matrimonio y la forma de hacer el pago.
+IV. El modo de subvenir a las necesidades de los hijos menores de edad o con discapacidad, así como la garantía que debe darse para asegurarlas, tanto durante el procedimiento, como después de declarada la nulidad del matrimonio y la forma de hacer el pago.
 
 ###### Artículo 251.
 
@@ -1736,13 +1736,13 @@ De no aportarse, se requerirá al solicitante para que dentro del plazo de tres 
 
 La propuesta de convenio deberá contener:
 
-La designación sobre la guarda y custodia de los hijos menores de edad o con discapacidad durante el procedimiento y después de ejecutoriado el divorcio;
+I. La designación sobre la guarda y custodia de los hijos menores de edad o con discapacidad durante el procedimiento y después de ejecutoriado el divorcio;
 
-El régimen de visita y convivencia respecto del progenitor que no tenga la guarda y custodia de los hijos, tomando en cuenta los horarios de comidas, descanso, estudio, circunstancias personales e interés superior de estos, precisando los días y las horas;
+II. El régimen de visita y convivencia respecto del progenitor que no tenga la guarda y custodia de los hijos, tomando en cuenta los horarios de comidas, descanso, estudio, circunstancias personales e interés superior de estos, precisando los días y las horas;
 
-La cantidad que por concepto de alimentos se propone, para atender las necesidades de los hijos y en su caso del cónyuge a quien deba darse alimentos, la forma, lugar y temporalidad para hacerlo, los elementos que permitan al juez autorizarla, así como la garantía para asegurar su cumplimiento; y,
+III. La cantidad que por concepto de alimentos se propone, para atender las necesidades de los hijos y en su caso del cónyuge a quien deba darse alimentos, la forma, lugar y temporalidad para hacerlo, los elementos que permitan al juez autorizarla, así como la garantía para asegurar su cumplimiento; y,
 
-La manera de administrar los bienes de la sociedad conyugal durante el procedimiento y hasta que se liquide, así como la forma de liquidarla después de decretado el divorcio, exhibiendo para ese efecto las capitulaciones matrimoniales, el inventario, avalúo y el proyecto de partición.
+IV. La manera de administrar los bienes de la sociedad conyugal durante el procedimiento y hasta que se liquide, así como la forma de liquidarla después de decretado el divorcio, exhibiendo para ese efecto las capitulaciones matrimoniales, el inventario, avalúo y el proyecto de partición.
 
 De no ocuparse la propuesta de convenio de alguno de los puntos precitados o no ser clara y precisa, se requerirá al solicitante mediante notificación personal para que la complete o aclare dentro del término de tres días, apercibiéndole que de no hacerlo, se desechará de plano. Procediéndose de igual manera respecto a la contrapropuesta.
 
@@ -1754,11 +1754,11 @@ La garantía para asegurar el debido cumplimiento y subsistencia de la obligaci�
 
 Al solicitarse el divorcio o dentro de los dos años siguientes de su reclamación, los cónyuges podrán exigir una indemnización hasta del cincuenta por ciento del valor de los bienes que hubieran adquirido durante el matrimonio, siempre que:
 
-Hubieran estado casados bajo el régimen de separación de bienes;
+I. Hubieran estado casados bajo el régimen de separación de bienes;
 
-El reclamante se haya dedicado en el lapso en que duró el matrimonio, preponderantemente al desempeño del trabajo del hogar y, en su caso, al cuidado de los hijos; y,
+II. El reclamante se haya dedicado en el lapso en que duró el matrimonio, preponderantemente al desempeño del trabajo del hogar y, en su caso, al cuidado de los hijos; y,
 
-Durante el matrimonio el reclamante no haya adquirido bienes propios o habiéndolos adquirido, sean notoriamente menores a los de su cónyuge.
+III. Durante el matrimonio el reclamante no haya adquirido bienes propios o habiéndolos adquirido, sean notoriamente menores a los de su cónyuge.
 
 El juez oral, en la sentencia, habrá de resolver atendiendo a las circunstancias especiales de cada caso.
 
@@ -1768,9 +1768,9 @@ El juez oral, en la sentencia, habrá de resolver atendiendo a las circunstancia
 
 Al solicitarse el divorcio, se podrá exigir una indemnización compensatoria, proporcional al valor de los bienes que los cónyuges hubieran adquirido durante el matrimonio, siempre que:
 
-Hubieran estado casados bajo el régimen de separación de bienes; y,
+I. Hubieran estado casados bajo el régimen de separación de bienes; y,
 
-Haya desempeñado doble jornada. Se entiende por doble jornada, el desarrollo de una actividad económica remunerada además de las labores domésticas o de cuidado de hijos.
+II. Haya desempeñado doble jornada. Se entiende por doble jornada, el desarrollo de una actividad económica remunerada además de las labores domésticas o de cuidado de hijos.
 
 ###### Artículo 259.
 
@@ -1782,19 +1782,19 @@ Al admitirse la solicitud de divorcio, o antes, si hubiere urgencia, y solo mien
 
 *REFORMADA, P.O. 8 DE MARZO DE 2025*
 
-Separar a los cónyuges, considerando para tal efecto, las circunstancias personales de cada uno; en caso de que alguno de los cónyuges, haya infringido violencia familiar hacia el otro y éste haya impuesto una denuncia, el juez deberá coordinarse con las autoridades competentes, para girar la orden pertinente y que el agresor abandone el domicilio conyugal, garantizando en todo momento el derecho a la vivienda de las niñas y los niños;
+I. Separar a los cónyuges, considerando para tal efecto, las circunstancias personales de cada uno; en caso de que alguno de los cónyuges, haya infringido violencia familiar hacia el otro y éste haya impuesto una denuncia, el juez deberá coordinarse con las autoridades competentes, para girar la orden pertinente y que el agresor abandone el domicilio conyugal, garantizando en todo momento el derecho a la vivienda de las niñas y los niños;
 
-Fijar y asegurar los alimentos para el o los acreedores alimentistas;
+II. Fijar y asegurar los alimentos para el o los acreedores alimentistas;
 
-Determinar la guarda y custodia de los hijos menores de edad o con discapacidad;
+III. Determinar la guarda y custodia de los hijos menores de edad o con discapacidad;
 
-La forma en que el cónyuge que no tenga la guarda y custodia deberá convivir con sus hijos menores de edad o con discapacidad;
+IV. La forma en que el cónyuge que no tenga la guarda y custodia deberá convivir con sus hijos menores de edad o con discapacidad;
 
 *REFORMADA, P.O. 8 DE MARZO DE 2025*
 
-Las necesarias para que los cónyuges no puedan causar perjuicios en sus respectivos bienes ni en los de la sociedad conyugal en su caso. Asimismo, ordenar, cuando existan bienes que puedan pertenecer a ambos cónyuges, la anotación preventiva de la demanda de divorcio en el Instituto Registral y Catastral del Estado de Michoacán de aquellos lugares en que se conozca que tienen bienes; y,
+V. Las necesarias para que los cónyuges no puedan causar perjuicios en sus respectivos bienes ni en los de la sociedad conyugal en su caso. Asimismo, ordenar, cuando existan bienes que puedan pertenecer a ambos cónyuges, la anotación preventiva de la demanda de divorcio en el Instituto Registral y Catastral del Estado de Michoacán de aquellos lugares en que se conozca que tienen bienes; y,
 
-Las demás que considere necesarias el juez.
+VI. Las demás que considere necesarias el juez.
 
 *REFORMADO, P.O. 9 DE ENERO DE 2026*
 
@@ -1860,17 +1860,17 @@ El derecho a los alimentos subsistirá a favor del cónyuge acreedor, por el mis
 
 Cuando se soliciten alimentos entre cónyuges, sin que exista convenio al respecto, se fijarán tomando en cuenta las circunstancias del caso, además de las siguientes:
 
-La edad y el estado de salud de los cónyuges;
+I. La edad y el estado de salud de los cónyuges;
 
-Su calificación profesional y posibilidad de acceso a un empleo;
+II. Su calificación profesional y posibilidad de acceso a un empleo;
 
-Duración del matrimonio y dedicación pasada y futura a la familia;
+III. Duración del matrimonio y dedicación pasada y futura a la familia;
 
-Colaboración con su trabajo en las actividades del cónyuge;
+IV. Colaboración con su trabajo en las actividades del cónyuge;
 
-Medios económicos de uno y otro cónyuge, así como de sus necesidades; y,
+V. Medios económicos de uno y otro cónyuge, así como de sus necesidades; y,
 
-Las demás obligaciones que tenga el cónyuge deudor.
+VI. Las demás obligaciones que tenga el cónyuge deudor.
 
 ###### Artículo 274.
 
@@ -1900,13 +1900,13 @@ El divorcio administrativo y el celebrado ante notario público, divorcio notari
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2020*
 
-Que se haya liquidado la sociedad conyugal de bienes si contrajeron nupcias bajo ese régimen patrimonial, o se haya establecido el finiquito o liquidación ante el notario público que haya conocido del divorcio;
+I. Que se haya liquidado la sociedad conyugal de bienes si contrajeron nupcias bajo ese régimen patrimonial, o se haya establecido el finiquito o liquidación ante el notario público que haya conocido del divorcio;
 
-Que la mujer no esté embarazada;
+II. Que la mujer no esté embarazada;
 
-Que no tengan hijos en común, o teniéndolos, sean mayores de edad y no necesiten alimentos; y,
+III. Que no tengan hijos en común, o teniéndolos, sean mayores de edad y no necesiten alimentos; y,
 
-Que ninguno de los cónyuges requiera de alimentos.
+IV. Que ninguno de los cónyuges requiera de alimentos.
 
 ###### Artículo 279.
 
@@ -1930,21 +1930,21 @@ Si se comprueba que los cónyuges no cumplen con los supuestos exigidos, el divo
 
 Procede el divorcio voluntario por vía judicial, cuando los cónyuges por mutuo consentimiento así lo soliciten al juez de instrucción y acompañen un convenio que deberá contener las cláusulas siguientes:
 
-Designación de la persona que tendrá la guarda y custodia de los hijos menores de edad o con discapacidad, durante el procedimiento y después de ejecutoriado el divorcio;
+I. Designación de la persona que tendrá la guarda y custodia de los hijos menores de edad o con discapacidad, durante el procedimiento y después de ejecutoriado el divorcio;
 
-Las modalidades bajo las cuales, el progenitor que no tenga la guarda y custodia, ejercerá el derecho de convivencia, tomando en cuenta los horarios de comidas, descanso, estudio y circunstancias personales de los hijos menores de edad o con discapacidad; para tal efecto las partes deberán precisar los días y las horas, respetando su interés superior.
+II. Las modalidades bajo las cuales, el progenitor que no tenga la guarda y custodia, ejercerá el derecho de convivencia, tomando en cuenta los horarios de comidas, descanso, estudio y circunstancias personales de los hijos menores de edad o con discapacidad; para tal efecto las partes deberán precisar los días y las horas, respetando su interés superior.
 
-El modo de subvenir a las necesidades de los hijos menores de edad o con discapacidad, así como la garantía que debe darse para asegurarlas, tanto durante el procedimiento, como después de declarado el divorcio y la forma de hacer el pago;
+III. El modo de subvenir a las necesidades de los hijos menores de edad o con discapacidad, así como la garantía que debe darse para asegurarlas, tanto durante el procedimiento, como después de declarado el divorcio y la forma de hacer el pago;
 
-Designación del cónyuge al que corresponderá el uso del domicilio conyugal, en su caso, y de los enseres familiares, durante el procedimiento de divorcio;
+IV. Designación del cónyuge al que corresponderá el uso del domicilio conyugal, en su caso, y de los enseres familiares, durante el procedimiento de divorcio;
 
-La casa que les servirá de habitación durante el procedimiento y después de decretado el divorcio, obligándose ambos a comunicar los cambios de domicilio, si hay hijos menores de edad o con discapacidad u obligaciones alimentarias;
+V. La casa que les servirá de habitación durante el procedimiento y después de decretado el divorcio, obligándose ambos a comunicar los cambios de domicilio, si hay hijos menores de edad o con discapacidad u obligaciones alimentarias;
 
-La cantidad que a título de alimentos, en caso de así acordarlo, un cónyuge debe pagar al otro durante y después del procedimiento; el tiempo por el cual la otorgará, así como la forma de hacer el pago;
+VI. La cantidad que a título de alimentos, en caso de así acordarlo, un cónyuge debe pagar al otro durante y después del procedimiento; el tiempo por el cual la otorgará, así como la forma de hacer el pago;
 
-La manera de administrar los bienes de la sociedad conyugal durante el procedimiento y hasta que se liquide, así como la forma de liquidarla, después de decretado el divorcio, exhibiendo para ese efecto, las capitulaciones matrimoniales, el inventario, avalúo y el proyecto de partición; y,
+VII. La manera de administrar los bienes de la sociedad conyugal durante el procedimiento y hasta que se liquide, así como la forma de liquidarla, después de decretado el divorcio, exhibiendo para ese efecto, las capitulaciones matrimoniales, el inventario, avalúo y el proyecto de partición; y,
 
-La manifestación bajo protesta de decir verdad, de si se encuentra o no encinta la cónyuge.
+VIII. La manifestación bajo protesta de decir verdad, de si se encuentra o no encinta la cónyuge.
 
 ###### Artículo 282.
 
@@ -2032,13 +2032,13 @@ La Sociedad de Convivencia obliga a los convivientes, en razón de la voluntad d
 
 Son requisitos esenciales para constituir una Sociedad de Convivencia:
 
-Celebrarse ante el Oficial del Registro Civil, habiendo satisfecho las formalidades exigidas por este Código;
+I. Celebrarse ante el Oficial del Registro Civil, habiendo satisfecho las formalidades exigidas por este Código;
 
-Que ambos convivientes sean mayores de edad;
+II. Que ambos convivientes sean mayores de edad;
 
-Expresar su voluntad de unirse en Sociedad de Convivencia; y,
+III. Expresar su voluntad de unirse en Sociedad de Convivencia; y,
 
-Establecer por escrito las condiciones bajo las cuales se regirá su patrimonio.
+IV. Establecer por escrito las condiciones bajo las cuales se regirá su patrimonio.
 
 ###### Artículo 299.
 
@@ -2046,15 +2046,15 @@ Establecer por escrito las condiciones bajo las cuales se regirá su patrimonio.
 
 El documento por el que se constituye la Sociedad de Convivencia deberá contener los siguientes requisitos:
 
-El nombre de cada conviviente, su edad, domicilio y estado civil, así como, los nombres y domicilios de dos testigos mayores de edad;
+I. El nombre de cada conviviente, su edad, domicilio y estado civil, así como, los nombres y domicilios de dos testigos mayores de edad;
 
 *REFORMADA, P.O. 22 DE JUNIO DE 2016*
 
-La manifestación expresa de los convivientes de vivir juntos en el hogar común, con voluntad de permanencia, colaboración, asistencia, ayuda mutua y el establecimiento del hogar en común;
+II. La manifestación expresa de los convivientes de vivir juntos en el hogar común, con voluntad de permanencia, colaboración, asistencia, ayuda mutua y el establecimiento del hogar en común;
 
-Contener la forma en que las o los convivientes regularán la Sociedad de Convivencia y sus relaciones patrimoniales. La falta de éste requisito no será causa para negar el Registro de la Sociedad, por lo que a falta de este, se entenderá que cada conviviente conservará el dominio, uso y disfrute de sus bienes, así como su administración; y,
+III. Contener la forma en que las o los convivientes regularán la Sociedad de Convivencia y sus relaciones patrimoniales. La falta de éste requisito no será causa para negar el Registro de la Sociedad, por lo que a falta de este, se entenderá que cada conviviente conservará el dominio, uso y disfrute de sus bienes, así como su administración; y,
 
-Las firmas de las o los convivientes y de las o los testigos.
+IV. Las firmas de las o los convivientes y de las o los testigos.
 
 ###### Artículo 300.
 
@@ -2084,13 +2084,13 @@ Las relaciones patrimoniales que surjan entre los convivientes, se regirán conf
 
 La Sociedad de Convivencia termina:
 
-Por la voluntad de ambos o de cualquiera de los convivientes, el trámite deberá realizarse ante el Oficial del Registro Civil;
+I. Por la voluntad de ambos o de cualquiera de los convivientes, el trámite deberá realizarse ante el Oficial del Registro Civil;
 
-Por el cambio de régimen conyugal de cualquiera de sus integrantes;
+II. Por el cambio de régimen conyugal de cualquiera de sus integrantes;
 
-Por el abandono del hogar común de uno de los convivientes por más de tres meses, sin que haya causa justificada, deberá de realizarse el procedimiento jurisdiccional correspondiente; y,
+III. Por el abandono del hogar común de uno de los convivientes por más de tres meses, sin que haya causa justificada, deberá de realizarse el procedimiento jurisdiccional correspondiente; y,
 
-Por la defunción de alguno de los convivientes, el tramité deberá realizarse ante el Oficial del Registro Civil.
+IV. Por la defunción de alguno de los convivientes, el tramité deberá realizarse ante el Oficial del Registro Civil.
 
 ###### Artículo 305.
 
@@ -2112,9 +2112,9 @@ Dicho término no aplicará en el caso de que medien situaciones que pongan en r
 
 Concubinato es la unión de dos personas, siempre que sin impedimentos legales para contraer matrimonio, el cual se genera cuando:
 
-Hayan vivido en común, en forma constante y permanente por un periodo mínimo de dos años; o,
+I. Hayan vivido en común, en forma constante y permanente por un periodo mínimo de dos años; o,
 
-Hayan concebido un hijo en común.
+II. Hayan concebido un hijo en común.
 
 ###### Artículo 308.
 
@@ -2144,11 +2144,11 @@ El derecho que otorga este artículo podrá ejercitarse solo durante el año sig
 
 El concubinato termina:
 
-Por acuerdo mutuo entre las partes;
+I. Por acuerdo mutuo entre las partes;
 
-Por muerte de la concubina o el concubino; y,
+II. Por muerte de la concubina o el concubino; y,
 
-Por dejar de reunirse los requisitos legalmente previstos para su existencia.
+III. Por dejar de reunirse los requisitos legalmente previstos para su existencia.
 
 ### Título SÉPTIMO · Título SÉPTIMO
 
@@ -2186,11 +2186,11 @@ REFORMADO [N. DE E. ADICIONADO], P.O. 18 DE NOVIEMBRE DE 2016)
 
 La alienación parental surtirá los efectos siguientes:
 
-Antes de la sentencia que resuelva la situación jurídica del menor respecto de los padres, el Juez deberá valorar tal circunstancia;
+I. Antes de la sentencia que resuelva la situación jurídica del menor respecto de los padres, el Juez deberá valorar tal circunstancia;
 
-Una vez sentenciado, el Juez podrá restringir o impedir el contacto del alienante o modificar los regímenes de convivencia o visita, además de imponer al alienante la obligación de someterse a tratamiento especializado; y,
+II. Una vez sentenciado, el Juez podrá restringir o impedir el contacto del alienante o modificar los regímenes de convivencia o visita, además de imponer al alienante la obligación de someterse a tratamiento especializado; y,
 
-La alienación comprobada podrá tener como efecto la suspensión, inhabilitación o pérdida temporal o definitiva de la guardia y custodia.
+III. La alienación comprobada podrá tener como efecto la suspensión, inhabilitación o pérdida temporal o definitiva de la guardia y custodia.
 
 *ADICIONADO, P.O. 7 DE OCTUBRE DE 2026*
 
@@ -2200,9 +2200,9 @@ Para la toma de cualquier decisión, las personas juzgadoras tendrán por objeto
 
 Estas medidas serán tendientes a asegurar la protección del derecho de la niñez y adolescencia a mantener relaciones familiares, siempre y cuando se reúnan los siguientes requisitos:
 
-Se garantice el derecho de niñas, niños y adolescentes a ser oídos, que su opinión sea genuinamente tomada en cuenta y que su interés superior se aplique a la situación concreta de cada niño, niña o adolescente involucrados; y,
+a) Se garantice el derecho de niñas, niños y adolescentes a ser oídos, que su opinión sea genuinamente tomada en cuenta y que su interés superior se aplique a la situación concreta de cada niño, niña o adolescente involucrados; y,
 
-Se garantice el bienestar físico, mental, económico y el proyecto de vida de la niñez y adolescencia, según sea el caso.
+b) Se garantice el bienestar físico, mental, económico y el proyecto de vida de la niñez y adolescencia, según sea el caso.
 
 ###### Artículo 319.
 
@@ -2230,13 +2230,13 @@ El ministerio público, la Procuraduría para la Defensa del Menor y la Familia 
 
 Siempre que se haga del conocimiento del juez conductas de violencia familiar, deberá decretar las siguientes medidas:
 
-Ordenar la salida del agresor del domicilio donde habite el grupo familiar;
+I. Ordenar la salida del agresor del domicilio donde habite el grupo familiar;
 
-Prohibir al agresor ir a un lugar determinado, al domicilio donde habite el grupo familiar, al sitio donde trabajen o estudien los agraviados o a cualquier lugar que frecuenten;
+II. Prohibir al agresor ir a un lugar determinado, al domicilio donde habite el grupo familiar, al sitio donde trabajen o estudien los agraviados o a cualquier lugar que frecuenten;
 
-Prohibir al agresor se acerque a los agraviados a la distancia que el propio juez considere pertinente; y,
+III. Prohibir al agresor se acerque a los agraviados a la distancia que el propio juez considere pertinente; y,
 
-Fijar el monto de los alimentos que deban cubrirse en favor del o los agraviados, a cargo del agresor, en caso de que proceda.
+IV. Fijar el monto de los alimentos que deban cubrirse en favor del o los agraviados, a cargo del agresor, en caso de que proceda.
 
 ###### Artículo 325.
 
@@ -2290,9 +2290,9 @@ En la línea colateral los grados se cuentan por el número de generaciones, sub
 
 Cuando se trate de matrimonio heterosexual, se presumen hijos de los cónyuges:
 
-Los hijos nacidos después de ciento ochenta días contados desde la celebración del matrimonio; y,
+I. Los hijos nacidos después de ciento ochenta días contados desde la celebración del matrimonio; y,
 
-Los hijos nacidos dentro de los trescientos días siguientes a la disolución del matrimonio, ya provenga esta de nulidad del contrato, de divorcio o de muerte del marido. En los dos primeros casos el término se contará desde que de hecho quedaron separados los cónyuges por orden judicial.
+II. Los hijos nacidos dentro de los trescientos días siguientes a la disolución del matrimonio, ya provenga esta de nulidad del contrato, de divorcio o de muerte del marido. En los dos primeros casos el término se contará desde que de hecho quedaron separados los cónyuges por orden judicial.
 
 ###### Artículo 335.
 
@@ -2310,13 +2310,13 @@ El marido podrá desconocer al hijo nacido después de trescientos días contado
 
 El marido no podrá desconocer que es padre del hijo nacido dentro de los ciento ochenta días siguientes a la celebración del matrimonio:
 
-Si supo antes de casarse del embarazo de su futura consorte; siempre que esto se pruebe debidamente y haya principio de prueba por escrito;
+I. Si supo antes de casarse del embarazo de su futura consorte; siempre que esto se pruebe debidamente y haya principio de prueba por escrito;
 
-Si concurrió al levantamiento del acta de nacimiento y esta fue firmada por él, o contiene su declaración de no saber firmar;
+II. Si concurrió al levantamiento del acta de nacimiento y esta fue firmada por él, o contiene su declaración de no saber firmar;
 
-Si de una manera expresa reconoció como suyo al hijo de su cónyuge; y,
+III. Si de una manera expresa reconoció como suyo al hijo de su cónyuge; y,
 
-Si el hijo no nació capaz de vivir.
+IV. Si el hijo no nació capaz de vivir.
 
 ###### Artículo 339.
 
@@ -2346,11 +2346,11 @@ En los demás casos, si el marido muere dentro del término hábil sin hacer su 
 
 Si la viuda, la divorciada, o aquella cuyo matrimonio fuere declarado nulo, contrae nuevas nupcias, la filiación del hijo nacido después de celebrado el nuevo matrimonio, se regirá por las reglas que siguen:
 
-Se presumirá que el hijo es del primer matrimonio si nace dentro de los trescientos días siguientes a la disolución del primer matrimonio y antes de ciento ochenta días desde la celebración del segundo;
+I. Se presumirá que el hijo es del primer matrimonio si nace dentro de los trescientos días siguientes a la disolución del primer matrimonio y antes de ciento ochenta días desde la celebración del segundo;
 
-Si nace después de los ciento ochenta días de la celebración del segundo matrimonio, aunque el nacimiento tenga lugar dentro de los trescientos días posteriores a la disolución del primer matrimonio, se presumirá que lo es del segundo marido; y,
+II. Si nace después de los ciento ochenta días de la celebración del segundo matrimonio, aunque el nacimiento tenga lugar dentro de los trescientos días posteriores a la disolución del primer matrimonio, se presumirá que lo es del segundo marido; y,
 
-El hijo se presume nacido fuera de matrimonio si nace antes de ciento ochenta días contados desde la celebración del segundo matrimonio y después de trescientos días contados desde la disolución del primero.
+III. El hijo se presume nacido fuera de matrimonio si nace antes de ciento ochenta días contados desde la celebración del segundo matrimonio y después de trescientos días contados desde la disolución del primero.
 
 Quien negare las presunciones de las dos primeras fracciones, deberá probar plenamente la imposibilidad física de que el hijo sea del marido a quien se le atribuye.
 
@@ -2392,11 +2392,11 @@ Si hubiere hijos nacidos de dos personas que han vivido públicamente como marid
 
 Si un individuo ha sido reconocido constantemente como hijo de matrimonio por la familia del marido y en la sociedad, quedará probada la posesión de estado de hijo de matrimonio si además concurre alguna de las circunstancias siguientes:
 
-Que el hijo haya usado constantemente el apellido del que pretende que es su padre, con anuencia de este;
+I. Que el hijo haya usado constantemente el apellido del que pretende que es su padre, con anuencia de este;
 
-Que el padre lo haya tratado como hijo nacido de su matrimonio, proveyendo a su subsistencia, educación y establecimiento; y,
+II. Que el padre lo haya tratado como hijo nacido de su matrimonio, proveyendo a su subsistencia, educación y establecimiento; y,
 
-Que el presunto padre tenga la edad exigida por el artículo 370 de este Código.
+III. Que el presunto padre tenga la edad exigida por el artículo 370 de este Código.
 
 ###### Artículo 354.
 
@@ -2418,9 +2418,9 @@ La acción que compete al hijo para reclamar su estado es imprescriptible para �
 
 Los demás herederos de la persona de cuyo estado se trate podrán intentar la acción que prevé el artículo anterior:
 
-Si ha muerto antes de cumplir la mayoría de edad; y,
+I. Si ha muerto antes de cumplir la mayoría de edad; y,
 
-Si sufrió discapacidad intelectual total antes de cumplir la mayoría de edad y murió después en el mismo estado.
+II. Si sufrió discapacidad intelectual total antes de cumplir la mayoría de edad y murió después en el mismo estado.
 
 ###### Artículo 359.
 
@@ -2506,13 +2506,13 @@ En ningún caso procede impugnar el reconocimiento por causa de herencia para pr
 
 El reconocimiento de un hijo nacido fuera de matrimonio se hará de cualquiera de los modos siguientes:
 
-En la partida de nacimiento ante el Oficial del Registro Civil;
+I. En la partida de nacimiento ante el Oficial del Registro Civil;
 
-Por acta especial de reconocimiento ante el propio oficial;
+II. Por acta especial de reconocimiento ante el propio oficial;
 
-Por escritura pública; y,
+III. Por escritura pública; y,
 
-Por testamento.
+IV. Por testamento.
 
 ###### Artículo 377.
 
@@ -2588,19 +2588,19 @@ A fin de lograr el reconocimiento de hijo, las acciones de investigación de pat
 
 El hijo reconocido por el padre, por la madre, o por ambos, tiene derecho:
 
-A llevar el apellido del que lo reconoce;
+I. A llevar el apellido del que lo reconoce;
 
-A recibir alimentos; y,
+II. A recibir alimentos; y,
 
-A percibir la porción hereditaria.
+III. A percibir la porción hereditaria.
 
 ###### Artículo 394.
 
 Se presumen hijos del concubino y de la concubina:
 
-Los nacidos después de ciento ochenta días contados desde que comenzó el concubinato; y,
+I. Los nacidos después de ciento ochenta días contados desde que comenzó el concubinato; y,
 
-Los nacidos dentro de los trescientos días siguientes al en que cesó la vida común entre el concubino y la concubina.
+II. Los nacidos dentro de los trescientos días siguientes al en que cesó la vida común entre el concubino y la concubina.
 
 ###### Artículo 394 bis.
 
@@ -2632,9 +2632,9 @@ La patria potestad se ejerce sobre la persona y los bienes de los hijos.
 
 La patria potestad sobre los menores de edad se ejerce:
 
-Por el padre y la madre; y,
+I. Por el padre y la madre; y,
 
-Por el abuelo y abuela paternos, o por el abuelo y abuela maternos, tomando en consideración con quienes pueden tener mejor desarrollo moral, educativo, social, económico y familiar.
+II. Por el abuelo y abuela paternos, o por el abuelo y abuela maternos, tomando en consideración con quienes pueden tener mejor desarrollo moral, educativo, social, económico y familiar.
 
 ###### Artículo 399.
 
@@ -2692,9 +2692,9 @@ La persona que ejerza la patria potestad representará también a los menores de
 
 Los bienes del menor de edad que esté bajo la patria potestad, son de dos clases:
 
-Bienes que adquiera por su trabajo; y,
+I. Bienes que adquiera por su trabajo; y,
 
-Bienes que adquiera por cualquier otro título.
+II. Bienes que adquiera por cualquier otro título.
 
 ###### Artículo 411.
 
@@ -2718,11 +2718,11 @@ Los réditos y rentas que se hayan vencido antes de que los que ejercen la patri
 
 El usufructo de los bienes concedido a las personas que ejerzan la patria potestad, lleva consigo las obligaciones que expresa el Libro Primero, Título Décimo Tercero de este Código y además las impuestas a los usufructuarios, con excepción de la obligación de dar fianza, salvo en los casos siguientes:
 
-Cuando los que ejerzan la patria potestad han sido declarados en quiebra o estén concursados;
+I. Cuando los que ejerzan la patria potestad han sido declarados en quiebra o estén concursados;
 
-Cuando contraigan ulteriores nupcias; y,
+II. Cuando contraigan ulteriores nupcias; y,
 
-Cuando su administración fuere realmente ruinosa para los hijos.
+III. Cuando su administración fuere realmente ruinosa para los hijos.
 
 ###### Artículo 416.
 
@@ -2732,11 +2732,11 @@ El derecho de usufructo concedido a las personas que ejerzan la patria potestad 
 
 *REFORMADA, P.O. 25 DE ABRIL DE 2016*
 
-La emancipación derivada de la mayoría de edad;
+I. La emancipación derivada de la mayoría de edad;
 
-Pérdida de la patria potestad; o,
+II. Pérdida de la patria potestad; o,
 
-Renuncia.
+III. Renuncia.
 
 ###### Artículo 417.
 
@@ -2764,53 +2764,53 @@ Los que ejerzan la patria potestad deben entregar los bienes y frutos a las pers
 
 La patria potestad se acaba:
 
-Con la muerte del que la ejerce, si no hay otra persona en quien recaiga;
+I. Con la muerte del que la ejerce, si no hay otra persona en quien recaiga;
 
-(DEROGADA, P.O. 25 DE ABRIL DE 2016)
+II. (DEROGADA, P.O. 25 DE ABRIL DE 2016)
 
-Por la mayoría de edad del hijo.
+III. Por la mayoría de edad del hijo.
 
 ###### Artículo 422.
 
 La patria potestad se pierde cuando:
 
-Es privado de ese derecho mediante resolución judicial;
+I. Es privado de ese derecho mediante resolución judicial;
 
-Es condenado dos o más veces por delitos graves;
+II. Es condenado dos o más veces por delitos graves;
 
-Realice cualquier acción que, valorada por especialistas en la materia, atente contra la integridad, seguridad, desarrollo físico, psicológico, emocional o social del menor de edad;
+III. Realice cualquier acción que, valorada por especialistas en la materia, atente contra la integridad, seguridad, desarrollo físico, psicológico, emocional o social del menor de edad;
 
-Abandone o exponga al menor de edad, aun cuando no se comprometa su salud e integridad física y emocional.
+IV. Abandone o exponga al menor de edad, aun cuando no se comprometa su salud e integridad física y emocional.
 
 La patria potestad se perderá aun cuando los abandonados o expósitos hubieren sido acogidos por alguna persona o depositados en establecimientos de beneficencia, a menos que el acogimiento o depósito sobrevenga por caso fortuito o fuerza mayor;
 
 *REFORMADA, P.O. 8 DE MARZO DE 2025*
 
-Dejen de cumplir con su obligación alimentaria hasta por 90 días naturales sin causa justificada, sin que esto le exima de cumplir con las obligaciones posteriores;
+V. Dejen de cumplir con su obligación alimentaria hasta por 90 días naturales sin causa justificada, sin que esto le exima de cumplir con las obligaciones posteriores;
 
 *REFORMADA, P.O. 9 DE ENERO DE 2026*
 
-Cometan conductas de violencia familiar o violencia vicaria, en contra de quien se (sic) ejerce la patria potestad o contra quien ejerza la guarda y custodia de los menores de forma temporal o definitiva decretada por la autoridad competente;
+VI. Cometan conductas de violencia familiar o violencia vicaria, en contra de quien se (sic) ejerce la patria potestad o contra quien ejerza la guarda y custodia de los menores de forma temporal o definitiva decretada por la autoridad competente;
 
 *REFORMADA, P.O. 7 DE OCTUBRE DE 2026*
 
-Se genere alienación parental grave por uno de los cónyuges en contra del otro, de modo que, pese a que se hayan implementado las medidas reparatorias de restablecimiento de las relaciones familiares, la persona progenitora alienante continue ejerciendo actos de alineación e impida que sus hijas o hijos convivan con el otro progenitor; la pérdida de patria potestad por alienación parental se regirá por los principios de excepcionalidad, idoneidad, necesidad y proporcionalidad;
+VII. Se genere alienación parental grave por uno de los cónyuges en contra del otro, de modo que, pese a que se hayan implementado las medidas reparatorias de restablecimiento de las relaciones familiares, la persona progenitora alienante continue ejerciendo actos de alineación e impida que sus hijas o hijos convivan con el otro progenitor; la pérdida de patria potestad por alienación parental se regirá por los principios de excepcionalidad, idoneidad, necesidad y proporcionalidad;
 
-Quien o quienes teniendo el ejercicio de la patria potestad, dejen de convivir injustificadamente con sus hijos menores de edad;
+VIII. Quien o quienes teniendo el ejercicio de la patria potestad, dejen de convivir injustificadamente con sus hijos menores de edad;
 
-Se niegue injustificadamente el progenitor que ejerce la guarda y custodia material, a permitir la convivencia al otro progenitor;
+IX. Se niegue injustificadamente el progenitor que ejerce la guarda y custodia material, a permitir la convivencia al otro progenitor;
 
 *REFORMADA, P.O. 8 DE MARZO DE 2025*
 
-La adopción del menor de edad;
+X. La adopción del menor de edad;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 8 DE MARZO DE 2025*
 
-Cometan conductas de violencia familiar y otras violencias en contra la persona con quien se ejerce la patria potestad; y,
+XI. Cometan conductas de violencia familiar y otras violencias en contra la persona con quien se ejerce la patria potestad; y,
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 8 DE MARZO DE 2025*
 
-El que ejerza la patria potestad sea condenado mediante sentencia ejecutoriada por delito doloso, cometido contra la persona respecto de quien se ejerce o sus bienes.
+XII. El que ejerza la patria potestad sea condenado mediante sentencia ejecutoriada por delito doloso, cometido contra la persona respecto de quien se ejerce o sus bienes.
 
 ###### Artículo 423.
 
@@ -2824,21 +2824,21 @@ Los que ejercen la patria potestad aunque contraigan nuevas nupcias no pierden e
 
 La patria potestad se suspende por:
 
-Discapacidad declarada judicialmente, que temporalmente le impida su ejercicio;
+I. Discapacidad declarada judicialmente, que temporalmente le impida su ejercicio;
 
-Declaratoria de ausencia de la persona que la ejerce;
+II. Declaratoria de ausencia de la persona que la ejerce;
 
-Sentencia condenatoria que la imponga como pena; y,
+III. Sentencia condenatoria que la imponga como pena; y,
 
-Excusa aprobada por el juez.
+IV. Excusa aprobada por el juez.
 
 ###### Artículo 426.
 
 La patria potestad no es renunciable; pero aquellos a quienes corresponde ejercerla pueden excusarse:
 
-Cuando tengan sesenta y cinco años cumplidos y en atención a su condición no puedan ejercerla; y,
+I. Cuando tengan sesenta y cinco años cumplidos y en atención a su condición no puedan ejercerla; y,
 
-Cuando por su mal estado habitual de salud no pueden atender debidamente a su desempeño.
+II. Cuando por su mal estado habitual de salud no pueden atender debidamente a su desempeño.
 
 La causa de excusa se calificará de plano por el juez con audiencia del ministerio público, tomando en cuenta las pruebas que se alleguen para demostrarla.
 
@@ -2922,13 +2922,13 @@ Solo por mandato judicial podrá limitarse, suspenderse o perderse el derecho de
 
 El régimen de convivencia deberá determinarse, por convenio o resolución judicial, atendiendo a las circunstancias siguientes:
 
-La edad del menor;
+I. La edad del menor;
 
-Los horarios de sus actividades escolares y extraescolares, si las tuviere;
+II. Los horarios de sus actividades escolares y extraescolares, si las tuviere;
 
-Sus condiciones y necesidades particulares; y,
+III. Sus condiciones y necesidades particulares; y,
 
-La existencia o no de riesgo de sustracción del menor de edad o de la necesaria adaptación del mismo con el progenitor con quien va a convivir, a efecto de determinar si debe ser libre, asistida o supervisada; progresiva y evaluada por psicólogos, a fin de graduarla, precisando el lugar, días y horas en que deberá desarrollarse, dictando los apercibimientos y las providencias necesarias para su cumplimiento.
+IV. La existencia o no de riesgo de sustracción del menor de edad o de la necesaria adaptación del mismo con el progenitor con quien va a convivir, a efecto de determinar si debe ser libre, asistida o supervisada; progresiva y evaluada por psicólogos, a fin de graduarla, precisando el lugar, días y horas en que deberá desarrollarse, dictando los apercibimientos y las providencias necesarias para su cumplimiento.
 
 ###### Artículo 441.
 
@@ -2952,17 +2952,17 @@ La determinación judicial en torno a la convivencia puede ser objeto de modific
 
 Se reconoce a los alimentos como el derecho que tiene una persona, denominada acreedor alimentista, de recibir de otra, considerada deudor alimentario, lo siguiente:
 
-La comida, el vestido, la habitación, la atención médica y psicológica, la hospitalaria y en su caso, los gastos de embarazo y parto;
+I. La comida, el vestido, la habitación, la atención médica y psicológica, la hospitalaria y en su caso, los gastos de embarazo y parto;
 
 *REFORMADA, P.O. 12 DE FEBRERO DE 2026*
 
-Respecto de los hijos, además, los gastos para su educación y para proporcionarles oficio, arte o profesión adecuados a sus circunstancias personales; en este rubro se incluyen los gastos que se generen con motivo de la tramitación del título y cédula profesionales;
+II. Respecto de los hijos, además, los gastos para su educación y para proporcionarles oficio, arte o profesión adecuados a sus circunstancias personales; en este rubro se incluyen los gastos que se generen con motivo de la tramitación del título y cédula profesionales;
 
-Con relación a las personas con algún tipo de discapacidad o declarados en estado de interdicción, lo necesario para lograr, en lo posible, su habilitación o rehabilitación y su desarrollo; y, por lo que hace a los adultos mayores que carezcan de capacidad económica, además de todo lo necesario para su atención geriátrica, se procurará que los alimentos se les proporcionen, integrándolos a la familia, en caso de que el adulto mayor que solicite pensión alimenticia se encuentre inscrito en el Registro de Deudores Alimentarios, la solicitud de pensión no será admitida.
+III. Con relación a las personas con algún tipo de discapacidad o declarados en estado de interdicción, lo necesario para lograr, en lo posible, su habilitación o rehabilitación y su desarrollo; y, por lo que hace a los adultos mayores que carezcan de capacidad económica, además de todo lo necesario para su atención geriátrica, se procurará que los alimentos se les proporcionen, integrándolos a la familia, en caso de que el adulto mayor que solicite pensión alimenticia se encuentre inscrito en el Registro de Deudores Alimentarios, la solicitud de pensión no será admitida.
 
 *ADICIONADA, P.O. 12 DE FEBRERO DE 2026*
 
-Con respecto a los excónyuges o ex concubinos, además de lo señalado en la fracción I del presente artículo, los gastos médicos y hospitalarios posteriores al divorcio o disolución de la relación, siempre que la enfermedad del acreedor alimentista hubiere sido diagnosticada dentro del vínculo que les unía.
+IV. Con respecto a los excónyuges o ex concubinos, además de lo señalado en la fracción I del presente artículo, los gastos médicos y hospitalarios posteriores al divorcio o disolución de la relación, siempre que la enfermedad del acreedor alimentista hubiere sido diagnosticada dentro del vínculo que les unía.
 
 *ADICIONADO, P.O. 12 DE FEBRERO DE 2026*
 
@@ -2972,23 +2972,23 @@ En relación al trabajo de cuidado y asistencia en favor del acreedor alimentari
 
 La obligación alimentaria tiene las siguientes características:
 
-Es recíproca, puesto que el obligado a darla tiene a su vez el derecho de recibirla;
+I. Es recíproca, puesto que el obligado a darla tiene a su vez el derecho de recibirla;
 
-Es personalísima, toda vez que se asigna a determinada persona en razón de un derecho adquirido y obliga también a otra persona específica a proporcionarla, salvo los casos que en materia de sucesiones prevé la ley;
+II. Es personalísima, toda vez que se asigna a determinada persona en razón de un derecho adquirido y obliga también a otra persona específica a proporcionarla, salvo los casos que en materia de sucesiones prevé la ley;
 
-Es proporcional, debido a que los alimentos han de ser proporcionados conforme a la posibilidad del que los da y a la necesidad de quien los recibe;
+III. Es proporcional, debido a que los alimentos han de ser proporcionados conforme a la posibilidad del que los da y a la necesidad de quien los recibe;
 
-Es imprescriptible, en tanto que no se extingue, aunque el tiempo transcurra sin que se haya ejercido el derecho;
+IV. Es imprescriptible, en tanto que no se extingue, aunque el tiempo transcurra sin que se haya ejercido el derecho;
 
-Es irrenunciable, en tanto no puede ser objeto de renuncia;
+V. Es irrenunciable, en tanto no puede ser objeto de renuncia;
 
-Es innegociable, es decir, no es objeto de transacción entre las partes;
+VI. Es innegociable, es decir, no es objeto de transacción entre las partes;
 
-Es incompensable, ya que no es extinguible a partir de concesiones recíprocas;
+VII. Es incompensable, ya que no es extinguible a partir de concesiones recíprocas;
 
-Es inembargable, pues legalmente está constituida como uno de los bienes no susceptibles de embargo; y,
+VIII. Es inembargable, pues legalmente está constituida como uno de los bienes no susceptibles de embargo; y,
 
-Es intransferible, en virtud de que surge de una relación familiar específica.
+IX. Es intransferible, en virtud de que surge de una relación familiar específica.
 
 ###### Artículo 445.
 
@@ -3070,17 +3070,17 @@ Si solo algunos tuvieren posibilidad, entre ellos se repartirá el importe de lo
 
 Tienen acción para pedir la fijación y el aseguramiento de los alimentos:
 
-El acreedor alimentista;
+I. El acreedor alimentista;
 
-El que ejerza la patria potestad siempre y cuando tenga la guarda y custodia del menor de edad;
+II. El que ejerza la patria potestad siempre y cuando tenga la guarda y custodia del menor de edad;
 
-El tutor;
+III. El tutor;
 
-Los hermanos;
+IV. Los hermanos;
 
-La persona que tenga bajo su custodia al acreedor alimentista; y,
+V. La persona que tenga bajo su custodia al acreedor alimentista; y,
 
-El ministerio público, en tratándose de personas con discapacidad que carezcan de representante.
+VI. El ministerio público, en tratándose de personas con discapacidad que carezcan de representante.
 
 ###### Artículo 458.
 
@@ -3104,35 +3104,35 @@ Si el obligado mediante resolución judicial al pago de la pensión alimentaria,
 
 Se suspende o cesa, según el caso, la obligación de dar alimentos, por cualquiera de las causas siguientes:
 
-Cuando el que la tiene carece de medios para cumplirla, salvo que se trate de una persona con aptitudes, talento y cualidades para ocuparse en algo y, que con motivo de ello pueda generar recursos económicos;
+I. Cuando el que la tiene carece de medios para cumplirla, salvo que se trate de una persona con aptitudes, talento y cualidades para ocuparse en algo y, que con motivo de ello pueda generar recursos económicos;
 
-Cuando el alimentista deja de necesitar los alimentos;
+II. Cuando el alimentista deja de necesitar los alimentos;
 
-En caso de violencia familiar cometida por el acreedor alimentista contra el que debe prestarlos;
+III. En caso de violencia familiar cometida por el acreedor alimentista contra el que debe prestarlos;
 
-Cuando la necesidad de los alimentos dependa de la conducta viciosa del alimentista;
+IV. Cuando la necesidad de los alimentos dependa de la conducta viciosa del alimentista;
 
-Si el alimentista, sin consentimiento del que debe dar los alimentos, abandona la casa de este por causas injustificables;
+V. Si el alimentista, sin consentimiento del que debe dar los alimentos, abandona la casa de este por causas injustificables;
 
 *REFORMADA, P.O. 12 DE FEBRERO DE 2026*
 
-Cuando los hijos mayores no se encuentren estudiando acorde a su edad, no se hubieren titulado o iniciado los trámites de titulación y obtención de cédula profesional hasta por un periodo de un año posterior a la terminación de los estudios, salvo causa justificada;
+VI. Cuando los hijos mayores no se encuentren estudiando acorde a su edad, no se hubieren titulado o iniciado los trámites de titulación y obtención de cédula profesional hasta por un periodo de un año posterior a la terminación de los estudios, salvo causa justificada;
 
 *REFORMADA, P.O. 25 DE ABRIL DE 2016*
 
-Vivir en concubinato, tener una relación consensuada o procrear un hijo en forma voluntaria; y,
+VII. Vivir en concubinato, tener una relación consensuada o procrear un hijo en forma voluntaria; y,
 
-Las demás que señale este Código.
+VIII. Las demás que señale este Código.
 
 ###### Artículo 462.
 
 Para decretar alimentos a quien tenga derecho de exigirlos, se necesita:
 
-Que se demuestre cumplidamente el título en cuya virtud se pidan;
+I. Que se demuestre cumplidamente el título en cuya virtud se pidan;
 
-Que se justifique, aproximadamente cuando menos, el caudal del que deba darlos; y,
+II. Que se justifique, aproximadamente cuando menos, el caudal del que deba darlos; y,
 
-Que se acredite la urgencia y necesidad que haya de los alimentos.
+III. Que se acredite la urgencia y necesidad que haya de los alimentos.
 
 Lo dispuesto en la fracción III que antecede, solo aplicará a aquellas personas no contempladas en el artículo 452 del presente ordenamiento.
 
@@ -3148,21 +3148,21 @@ En el auto de admisión de la demanda, el juez de instrucción además, tomará 
 
 *REFORMADA, P.O. 12 DE ABRIL DE 2017*
 
-Fijará de inmediato una pensión provisional equivalente a una UMA diaria, por cada uno de los acreedores alimentistas, salvo que de las pruebas aportadas hasta ese momento, se deduzca una capacidad económica diferente; decisión contra la cual no se admitirá recurso alguno;
+I. Fijará de inmediato una pensión provisional equivalente a una UMA diaria, por cada uno de los acreedores alimentistas, salvo que de las pruebas aportadas hasta ese momento, se deduzca una capacidad económica diferente; decisión contra la cual no se admitirá recurso alguno;
 
-Enseguida lo comunicará a su fuente laboral, para que la deposite ante el juzgado del conocimiento o haga la entrega directa de la misma al que exige los alimentos a elección de este;
-
-*REFORMADA, P.O. 8 DE MARZO DE 2025*
-
-De no ser asalariado el deudor alimentario, se le requerirá inmediatamente del pago de la pensión provisional fijada, y de no satisfacerlo, se le embargarán bienes de su propiedad;
+II. Enseguida lo comunicará a su fuente laboral, para que la deposite ante el juzgado del conocimiento o haga la entrega directa de la misma al que exige los alimentos a elección de este;
 
 *REFORMADA, P.O. 8 DE MARZO DE 2025*
 
-Ordenará solicitar informes y demás trámites administrativos que considere necesarios para conocer los ingresos del obligado; y,
+III. De no ser asalariado el deudor alimentario, se le requerirá inmediatamente del pago de la pensión provisional fijada, y de no satisfacerlo, se le embargarán bienes de su propiedad;
+
+*REFORMADA, P.O. 8 DE MARZO DE 2025*
+
+IV. Ordenará solicitar informes y demás trámites administrativos que considere necesarios para conocer los ingresos del obligado; y,
 
 *ADICIONADA, P.O. 8 DE MARZO DE 2025*
 
-En caso de que el cónyuge tuviere uno o más bienes inmuebles, el juez solicitará al Instituto Registral y Catastral del Estado de Michoacán que realicé en Anotaciones Varias la providencia precautoria establecida en el artículo 844, fracción II inciso b de este Código.
+V. En caso de que el cónyuge tuviere uno o más bienes inmuebles, el juez solicitará al Instituto Registral y Catastral del Estado de Michoacán que realicé en Anotaciones Varias la providencia precautoria establecida en el artículo 844, fracción II inciso b de este Código.
 
 ###### Artículo 465.
 
@@ -3198,9 +3198,9 @@ En ella, se procederá al desahogo de las pruebas ya admitidas y que lo requiera
 
 La sentencia que decrete los alimentos:
 
-Fijará la pensión correspondiente, la cual tendrá el carácter de definitiva y sustituirá la provisional; debiendo condenar además a abonarse por adelantado; y,
+I. Fijará la pensión correspondiente, la cual tendrá el carácter de definitiva y sustituirá la provisional; debiendo condenar además a abonarse por adelantado; y,
 
-Apercibirá al deudor alimentario que en caso de incumplir con el pago, se dará vista al agente del ministerio público, para que proceda en términos de la legislación penal.
+II. Apercibirá al deudor alimentario que en caso de incumplir con el pago, se dará vista al agente del ministerio público, para que proceda en términos de la legislación penal.
 
 ###### Artículo 471.
 
@@ -3364,9 +3364,9 @@ El adoptante que ejerza la patria potestad tiene derecho de nombrar tutor testam
 
 Tiene lugar la tutela legítima de los menores de edad:
 
-Cuando no hay personas que ejerzan la patria potestad ni tutor testamentario; y,
+I. Cuando no hay personas que ejerzan la patria potestad ni tutor testamentario; y,
 
-Cuando deba nombrarse tutor por causa de divorcio.
+II. Cuando deba nombrarse tutor por causa de divorcio.
 
 ###### Artículo 505.
 
@@ -3410,9 +3410,9 @@ El tutor de la persona con discapacidad que tenga hijos menores de edad bajo su 
 
 El Sistema para el Desarrollo Integral de la Familia Michoacana, podrá desempeñar el cargo de tutor de forma directa e institucional:
 
-De los expósitos; y,
+I. De los expósitos; y,
 
-De los menores de edad no sujetos a patria potestad o a tutela.
+II. De los menores de edad no sujetos a patria potestad o a tutela.
 
 ###### Artículo 514.
 
@@ -3430,9 +3430,9 @@ Las instituciones públicas y privadas, tendrán la obligación de informar al S
 
 Tiene lugar la tutela dativa:
 
-Cuando no haya tutor testamentario ni persona a quien corresponda la tutela legítima, conforme a la ley; y,
+I. Cuando no haya tutor testamentario ni persona a quien corresponda la tutela legítima, conforme a la ley; y,
 
-Cuando temporalmente el tutor testamentario esté impedido para ejercer su cargo y no haya ningún pariente de los designados en el artículo 505 de este Código.
+II. Cuando temporalmente el tutor testamentario esté impedido para ejercer su cargo y no haya ningún pariente de los designados en el artículo 505 de este Código.
 
 ###### Artículo 516.
 
@@ -3484,43 +3484,43 @@ Serán aplicables a la tutela voluntaria las disposiciones previstas para la tut
 
 No pueden ser tutores:
 
-Los menores de edad;
+I. Los menores de edad;
 
-Los mayores de edad que estén bajo tutela;
+II. Los mayores de edad que estén bajo tutela;
 
-Los que por sentencia ejecutoriada hayan sido condenados a la privación de este cargo o a la inhabilitación para obtenerlo;
+III. Los que por sentencia ejecutoriada hayan sido condenados a la privación de este cargo o a la inhabilitación para obtenerlo;
 
-Los que hayan sido removidos de otra tutela por maltrato de la persona con discapacidad o indebida administración de sus bienes;
+IV. Los que hayan sido removidos de otra tutela por maltrato de la persona con discapacidad o indebida administración de sus bienes;
 
-Los que hayan sido condenados por algún delito doloso;
+V. Los que hayan sido condenados por algún delito doloso;
 
-Los que no tengan modo honesto de vivir;
+VI. Los que no tengan modo honesto de vivir;
 
-Los que al otorgarse la tutela hayan tenido o tengan juicio contra la persona con discapacidad;
+VII. Los que al otorgarse la tutela hayan tenido o tengan juicio contra la persona con discapacidad;
 
-Los deudores de la persona con discapacidad, a no ser que el que nombre tutor testamentario lo haya hecho con conocimiento de la deuda, declarándolo así expresamente al hacer el nombramiento;
+VIII. Los deudores de la persona con discapacidad, a no ser que el que nombre tutor testamentario lo haya hecho con conocimiento de la deuda, declarándolo así expresamente al hacer el nombramiento;
 
-Los magistrados, jueces y consejeros del Poder Judicial del Estado, salvo que no exista otra persona a quien corresponda ejercer la tutela legítima;
+IX. Los magistrados, jueces y consejeros del Poder Judicial del Estado, salvo que no exista otra persona a quien corresponda ejercer la tutela legítima;
 
-El que padezca enfermedad que le impida desempeñar el cargo; y,
+X. El que padezca enfermedad que le impida desempeñar el cargo; y,
 
-Los demás a quienes lo prohíbe la ley.
+XI. Los demás a quienes lo prohíbe la ley.
 
 ###### Artículo 526.
 
 Serán separados de la tutela:
 
-Los que sin haber caucionado su manejo conforme a la ley, ejerzan la administración de la tutela;
+I. Los que sin haber caucionado su manejo conforme a la ley, ejerzan la administración de la tutela;
 
-Los que incurran en maltrato respecto de la persona con discapacidad o indebida administración de sus bienes;
+II. Los que incurran en maltrato respecto de la persona con discapacidad o indebida administración de sus bienes;
 
-Los que no rindan sus cuentas dentro del término fijado por la ley;
+III. Los que no rindan sus cuentas dentro del término fijado por la ley;
 
-Los comprendidos en el artículo anterior, desde que sobrevenga o se tenga conocimiento de la causa que le impide ser tutor;
+IV. Los comprendidos en el artículo anterior, desde que sobrevenga o se tenga conocimiento de la causa que le impide ser tutor;
 
-El que abandone sin causa justificada el ejercicio del cargo; y,
+V. El que abandone sin causa justificada el ejercicio del cargo; y,
 
-Los que no acrediten dentro del término de treinta días naturales siguientes al en que hubieren aceptado el cargo, la publicación ordenada en el diario de mayor circulación, de las resoluciones declarando la interdicción y designando tutor, aceptación y discernimiento del cargo.
+VI. Los que no acrediten dentro del término de treinta días naturales siguientes al en que hubieren aceptado el cargo, la publicación ordenada en el diario de mayor circulación, de las resoluciones declarando la interdicción y designando tutor, aceptación y discernimiento del cargo.
 
 ###### Artículo 527.
 
@@ -3544,19 +3544,19 @@ En los casos de que trata el artículo anterior se designará tutor conforme a l
 
 Pueden excusarse de ser tutores:
 
-Los militares en servicio activo;
+I. Los militares en servicio activo;
 
-Los que tengan bajo su patria potestad tres o más descendientes;
+II. Los que tengan bajo su patria potestad tres o más descendientes;
 
-Los que económicamente no puedan atender la tutela;
+III. Los que económicamente no puedan atender la tutela;
 
-Los que por su mal estado habitual de salud, no puedan atender debidamente la tutela;
+IV. Los que por su mal estado habitual de salud, no puedan atender debidamente la tutela;
 
-Los que tengan sesenta y cinco años cumplidos;
+V. Los que tengan sesenta y cinco años cumplidos;
 
-Los que tengan a su cargo otra tutela o curatela; y,
+VI. Los que tengan a su cargo otra tutela o curatela; y,
 
-Los que a juicio del juez no estén en condiciones de desempeñarla convenientemente.
+VII. Los que a juicio del juez no estén en condiciones de desempeñarla convenientemente.
 
 ###### Artículo 532.
 
@@ -3590,11 +3590,11 @@ De no hacerlo, serán responsables de los daños y perjuicios que se causen con 
 
 El tutor, antes de que se le discierna el cargo, para asegurar su manejo, prestará caución que consistirá en:
 
-Prenda;
+I. Prenda;
 
-Hipoteca; o,
+II. Hipoteca; o,
 
-Fianza.
+III. Fianza.
 
 La prenda se constituirá depositando la cosa pignorada en una institución de crédito, cuando su naturaleza lo permita, en caso contrario, en poder de persona honorable y solvente.
 
@@ -3604,15 +3604,15 @@ Si los bienes que tenga el tutor no alcanzan a cubrir la cantidad que ha de aseg
 
 Están exentos de dar garantía:
 
-Los tutores testamentarios y voluntarios si quien los designa los releva de esa obligación;
+I. Los tutores testamentarios y voluntarios si quien los designa los releva de esa obligación;
 
-El tutor cuando no administre bienes;
+II. El tutor cuando no administre bienes;
 
-El padre, la madre y los abuelos, cuando sean llamados a desempeñar la tutela de sus descendientes;
+III. El padre, la madre y los abuelos, cuando sean llamados a desempeñar la tutela de sus descendientes;
 
-Los que acojan a un expósito, lo alimenten y eduquen convenientemente, a menos que hayan recibido retribución para cuidar de él; y,
+IV. Los que acojan a un expósito, lo alimenten y eduquen convenientemente, a menos que hayan recibido retribución para cuidar de él; y,
 
-Aquellos a quienes el juez dispense de dar tal garantía, atendiendo a que el patrimonio que van a administrar sea pequeño, a su honorabilidad, a la imposibilidad en que se encuentren de dar la garantía y a la necesidad de proveer cuanto antes de tutor a la persona con discapacidad.
+V. Aquellos a quienes el juez dispense de dar tal garantía, atendiendo a que el patrimonio que van a administrar sea pequeño, a su honorabilidad, a la imposibilidad en que se encuentren de dar la garantía y a la necesidad de proveer cuanto antes de tutor a la persona con discapacidad.
 
 ###### Artículo 539.
 
@@ -3642,9 +3642,9 @@ La garantía que presten los tutores no impedirá que el juez, a petición del m
 
 La hipoteca, prenda o fianza se darán hasta por:
 
-El equivalente al veinte por ciento del valor que tengan registrado los inmuebles en el catastro; o,
+I. El equivalente al veinte por ciento del valor que tengan registrado los inmuebles en el catastro; o,
 
-El valor de los bienes muebles.
+II. El valor de los bienes muebles.
 
 Cuando el patrimonio de la persona con discapacidad se integre tanto de bienes muebles como inmuebles, la garantía se deberá otorgar por lo que resulte de la suma de los dos factores precitados.
 
@@ -3692,19 +3692,19 @@ El tutor que entre a la administración de los bienes sin que se haya nombrado c
 
 El tutor está obligado a:
 
-Alimentar y educar a la persona con discapacidad;
+I. Alimentar y educar a la persona con discapacidad;
 
-Destinar de preferencia los recursos de la persona con discapacidad a la curación de sus enfermedades o a su rehabilitación cuando sea adicta a sustancias tóxicas como el alcohol, los psicotrópicos o los estupefacientes;
+II. Destinar de preferencia los recursos de la persona con discapacidad a la curación de sus enfermedades o a su rehabilitación cuando sea adicta a sustancias tóxicas como el alcohol, los psicotrópicos o los estupefacientes;
 
-Formar inventario circunstanciado del patrimonio de la persona con discapacidad, con intervención del curador y de aquella si es mayor de dieciséis años y no tiene alguna otra discapacidad que le impida razonar al respecto.
+III. Formar inventario circunstanciado del patrimonio de la persona con discapacidad, con intervención del curador y de aquella si es mayor de dieciséis años y no tiene alguna otra discapacidad que le impida razonar al respecto.
 
 El inventario se deberá formular dentro del plazo de treinta días naturales siguientes a la aceptación y discernimiento del cargo, mismo que podrá ampliarse cuando se justifique a consideración del juez;
 
-Administrar el caudal de la persona con discapacidad, quien será consultada para los actos importantes de la administración, cuando sea mayor de dieciséis años y la naturaleza de la discapacidad lo permita. La administración de los bienes adquiridos con motivo de su trabajo le corresponde a aquella y no al tutor, cuando se reúnan los requisitos precitados;
+IV. Administrar el caudal de la persona con discapacidad, quien será consultada para los actos importantes de la administración, cuando sea mayor de dieciséis años y la naturaleza de la discapacidad lo permita. La administración de los bienes adquiridos con motivo de su trabajo le corresponde a aquella y no al tutor, cuando se reúnan los requisitos precitados;
 
-Representar a la persona con discapacidad en juicio y fuera de el en todos los actos civiles que determine el juez, con excepción del matrimonio, del reconocimiento de hijos, del testamento y de otros estrictamente personales; y,
+V. Representar a la persona con discapacidad en juicio y fuera de el en todos los actos civiles que determine el juez, con excepción del matrimonio, del reconocimiento de hijos, del testamento y de otros estrictamente personales; y,
 
-Solicitar oportunamente la autorización judicial en todos los casos en que legalmente se requiera.
+VI. Solicitar oportunamente la autorización judicial en todos los casos en que legalmente se requiera.
 
 ###### Artículo 555.
 
@@ -3800,9 +3800,9 @@ El tutor tiene respecto del menor de edad las mismas facultades concedidas a los
 
 Cuando uno de los cónyuges sea tutor del otro, continuará ejerciendo los derechos derivados del matrimonio con las siguientes modificaciones:
 
-En los casos en que conforme a derecho fuere necesario el consentimiento de la persona con discapacidad, el juez lo suplirá, oyendo al curador; y,
+I. En los casos en que conforme a derecho fuere necesario el consentimiento de la persona con discapacidad, el juez lo suplirá, oyendo al curador; y,
 
-En los casos en que deba querellarse o demandar al tutor para asegurar derechos violados o amenazados, lo representará el tutor interino que el juez nombre. El curador tiene obligación de promover este nombramiento y si no lo cumple, responderá de los perjuicios que se causen a la persona con discapacidad.
+II. En los casos en que deba querellarse o demandar al tutor para asegurar derechos violados o amenazados, lo representará el tutor interino que el juez nombre. El curador tiene obligación de promover este nombramiento y si no lo cumple, responderá de los perjuicios que se causen a la persona con discapacidad.
 
 ###### Artículo 578.
 
@@ -3888,9 +3888,9 @@ Es nulo todo contrato entre el tutor y la persona con discapacidad o que salió 
 
 La tutela se extingue:
 
-Por la muerte de la persona con discapacidad o porque desaparezca su discapacidad; y,
+I. Por la muerte de la persona con discapacidad o porque desaparezca su discapacidad; y,
 
-Cuando la persona con discapacidad, sujeta a tutela, entre a la patria potestad por reconocimiento o por adopción.
+II. Cuando la persona con discapacidad, sujeta a tutela, entre a la patria potestad por reconocimiento o por adopción.
 
 #### Capítulo XIV · ENTREGA DE LOS BIENES
 
@@ -3968,9 +3968,9 @@ Los que tienen derecho de nombrar tutor, lo tienen también de nombrar curador.
 
 Designarán por sí mismos al curador, con aprobación judicial:
 
-Los mayores de dieciséis años; y,
+I. Los mayores de dieciséis años; y,
 
-(DEROGADA, P.O. 25 DE ABRIL DE 2016)
+II. (DEROGADA, P.O. 25 DE ABRIL DE 2016)
 
 ###### Artículo 613.
 
@@ -3980,13 +3980,13 @@ El curador de todos los demás individuos sujetos a tutela será nombrado por el
 
 El curador está obligado:
 
-A defender los derechos de la persona con discapacidad en juicio o fuera de él, exclusivamente en el caso de que estén en oposición con los del tutor;
+I. A defender los derechos de la persona con discapacidad en juicio o fuera de él, exclusivamente en el caso de que estén en oposición con los del tutor;
 
-A vigilar la conducta del tutor y a poner en conocimiento del juez todo aquello que considere que puede ser dañoso a la persona con discapacidad;
+II. A vigilar la conducta del tutor y a poner en conocimiento del juez todo aquello que considere que puede ser dañoso a la persona con discapacidad;
 
-A dar aviso al juez para que se haga el nombramiento de tutor, cuando este faltare o abandonare la tutela; y,
+III. A dar aviso al juez para que se haga el nombramiento de tutor, cuando este faltare o abandonare la tutela; y,
 
-Cumplir las demás obligaciones que la ley le señale.
+IV. Cumplir las demás obligaciones que la ley le señale.
 
 ###### Artículo 615.
 
@@ -4058,13 +4058,13 @@ Se nombrará representante en el siguiente orden:
 
 *REFORMADO, P.O. 16 DE DICIEMBRE DE 2016*
 
-Al cónyuge, concubina o concubino del ausente;
+I. Al cónyuge, concubina o concubino del ausente;
 
-A uno de los hijos mayores. Si hubiere varios, al que estos propongan, y si no hay consenso el juez elegirá al que considere más apto para la administración y defensa del patrimonio;
+II. A uno de los hijos mayores. Si hubiere varios, al que estos propongan, y si no hay consenso el juez elegirá al que considere más apto para la administración y defensa del patrimonio;
 
-Al ascendiente más próximo en grado al ausente; y,
+III. Al ascendiente más próximo en grado al ausente; y,
 
-A falta de los anteriores o cuando sea inconveniente que estos por su notoria mala conducta o por su ineptitud sean nombrados, el juez designará al heredero presuntivo y si hubiere varios con igual derecho, ellos mismos elegirán el que deba representarlo. Si no se ponen de acuerdo en la elección, la hará el juez, prefiriendo al que considere más apto para la administración y defensa del patrimonio.
+IV. A falta de los anteriores o cuando sea inconveniente que estos por su notoria mala conducta o por su ineptitud sean nombrados, el juez designará al heredero presuntivo y si hubiere varios con igual derecho, ellos mismos elegirán el que deba representarlo. Si no se ponen de acuerdo en la elección, la hará el juez, prefiriendo al que considere más apto para la administración y defensa del patrimonio.
 
 ###### Artículo 630.
 
@@ -4092,33 +4092,33 @@ El representante del ausente disfrutará la misma retribución que para los alba
 
 No pueden ser representantes de un ausente, excepto en el caso de ser heredero presuntivo único:
 
-Los jueces y magistrados que estén ejerciendo jurisdicción en el lugar en que se tramite el asunto;
+I. Los jueces y magistrados que estén ejerciendo jurisdicción en el lugar en que se tramite el asunto;
 
-Los que hubieren sido removidos del cargo de representante;
+II. Los que hubieren sido removidos del cargo de representante;
 
-Los que hayan sido condenados por delito contra la propiedad, fraude o falsificación de documentos;
+III. Los que hayan sido condenados por delito contra la propiedad, fraude o falsificación de documentos;
 
-Los que no tengan oficio o modo honesto de vivir conocido o sean notoriamente de mala conducta o ineptos para la conservación o defensa del patrimonio del ausente;
+IV. Los que no tengan oficio o modo honesto de vivir conocido o sean notoriamente de mala conducta o ineptos para la conservación o defensa del patrimonio del ausente;
 
-Los que padezcan enfermedad crónica o contagiosa que le impida el debido desempeño del cargo; y,
+V. Los que padezcan enfermedad crónica o contagiosa que le impida el debido desempeño del cargo; y,
 
-Los que tengan una acción que deducir contra el ausente o una obligación pendiente de cubrir.
+VI. Los que tengan una acción que deducir contra el ausente o una obligación pendiente de cubrir.
 
 ###### Artículo 635.
 
 Pueden excusarse de ser representantes:
 
-Los militares en servicio activo;
+I. Los militares en servicio activo;
 
-Los que económicamente no puedan atender el cargo;
+II. Los que económicamente no puedan atender el cargo;
 
-Los que tengan sesenta y cinco años cumplidos;
+III. Los que tengan sesenta y cinco años cumplidos;
 
-Los que por su mal estado de salud, no puedan atender debidamente el cargo;
+IV. Los que por su mal estado de salud, no puedan atender debidamente el cargo;
 
-Los que tengan a su cargo otra representación; y,
+V. Los que tengan a su cargo otra representación; y,
 
-Por causa grave a juicio del juez.
+VI. Por causa grave a juicio del juez.
 
 ###### Artículo 636.
 
@@ -4200,17 +4200,17 @@ El ministerio público velará por los intereses del ausente en las declaracione
 
 Cesarán los efectos de la declaración de ausencia y el cargo de representante acaba:
 
-Con el regreso del ausente;
+I. Con el regreso del ausente;
 
-Con la presentación del apoderado legítimo;
+II. Con la presentación del apoderado legítimo;
 
-Con la declaración de presunción de muerte del ausente;
+III. Con la declaración de presunción de muerte del ausente;
 
-Con la noticia cierta de su existencia;
+IV. Con la noticia cierta de su existencia;
 
-Con la certidumbre de su muerte; y,
+V. Con la certidumbre de su muerte; y,
 
-Con la aceptación del cargo de albacea en el juicio sucesorio correspondiente.
+VI. Con la aceptación del cargo de albacea en el juicio sucesorio correspondiente.
 
 #### Capítulo III · PRESUNCIÓN DE MUERTE DEL AUSENTE
 
@@ -4248,11 +4248,11 @@ Habiéndose publicado la resolución que decrete la presunción de muerte, los i
 
 Quedará sin efectos el trámite o se revocará la declaración de presunción de muerte cuando:
 
-Aparezca el que haya sido declarado presuntamente muerto;
+I. Aparezca el que haya sido declarado presuntamente muerto;
 
-Se tenga noticia cierta de su existencia; o,
+II. Se tenga noticia cierta de su existencia; o,
 
-Se tenga certidumbre de su muerte.
+III. Se tenga certidumbre de su muerte.
 
 En los dos primeros casos, podrá ejercitar la acción legal correspondiente, para reclamar los daños y perjuicios que el representante o el apoderado hayan causado por abuso en el ejercicio de sus facultades, culpa o negligencia.
 
@@ -4272,11 +4272,11 @@ El patrimonio familiar se constituye con la finalidad de garantizar la subsisten
 
 Son objeto del patrimonio de familia:
 
-La casa habitación en que more la familia;
+I. La casa habitación en que more la familia;
 
-El menaje de uso ordinario de la casa habitación, incluyendo los instrumentos, herramientas e implementos necesarios para el arte, oficio o profesión a que su titular esté dedicado, de cuya explotación obtenga lo indispensable para satisfacer sus necesidades de subsistencia; y,
+II. El menaje de uso ordinario de la casa habitación, incluyendo los instrumentos, herramientas e implementos necesarios para el arte, oficio o profesión a que su titular esté dedicado, de cuya explotación obtenga lo indispensable para satisfacer sus necesidades de subsistencia; y,
 
-Tratándose de familia campesina, además de los señalados en las fracciones anteriores, el terreno de cuya explotación se sostenga la familia, incluyendo los semovientes e instrumentos necesarios para el cultivo.
+III. Tratándose de familia campesina, además de los señalados en las fracciones anteriores, el terreno de cuya explotación se sostenga la familia, incluyendo los semovientes e instrumentos necesarios para el cultivo.
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
 
@@ -4294,13 +4294,13 @@ No podrá hacerse la fundación en finca que esté hipotecada, embargada o sujet
 
 Para la fundación se observará el siguiente procedimiento:
 
-El fundador presentará al juez competente, en cuya jurisdicción esté situado el inmueble, un escrito en el que hará constar: su voluntad de erigir el inmueble en patrimonio de familia; el carácter con que hace la fundación; la descripción de la finca, con expresión de su nombre, si lo tuviere, superficie, límites y colindancias; la relación de título o títulos de adquisición; la relación de bienes muebles que habrán también de conformar el patrimonio; y, los nombres de las personas que forman la familia beneficiaria. Tratándose de hijos de matrimonio no será necesario expresar sus nombres, bastará decir que se instituye en favor de los hijos.
+I. El fundador presentará al juez competente, en cuya jurisdicción esté situado el inmueble, un escrito en el que hará constar: su voluntad de erigir el inmueble en patrimonio de familia; el carácter con que hace la fundación; la descripción de la finca, con expresión de su nombre, si lo tuviere, superficie, límites y colindancias; la relación de título o títulos de adquisición; la relación de bienes muebles que habrán también de conformar el patrimonio; y, los nombres de las personas que forman la familia beneficiaria. Tratándose de hijos de matrimonio no será necesario expresar sus nombres, bastará decir que se instituye en favor de los hijos.
 
 Con el escrito se presentarán los siguientes documentos: Las actas del Registro Civil que justifiquen el parentesco del fundador, con las personas que forman la familia en cuyo beneficio se instituye; el título de adquisición de la finca; el certificado de estar libre de hipoteca, embargo u otro gravamen y de no estar sujeta a condición resolutoria; avalúo comercial pericial; en su caso, constancia que acredite la propiedad de los bienes muebles que formen parte del patrimonio a constituirse e información testimonial rendida ante el mismo juez, acerca de que la familia beneficiaria vive en la casa o de que el fundador cultiva el terreno;
 
-El juez examinará si se reúnen los requisitos anteriores y si así fuere, mandará publicar un extracto de la solicitud, por una vez, en uno de los periódicos de mayor circulación en el lugar en que se tramite; y,
+II. El juez examinará si se reúnen los requisitos anteriores y si así fuere, mandará publicar un extracto de la solicitud, por una vez, en uno de los periódicos de mayor circulación en el lugar en que se tramite; y,
 
-Quince días después de la publicación, el inmueble y los muebles accesorios, adquirirán el carácter de patrimonio de familia y el juez remitirá copia de la solicitud a la oficina del Registro Público de la Propiedad para que sea inscrita, la que servirá de título de la fundación.
+III. Quince días después de la publicación, el inmueble y los muebles accesorios, adquirirán el carácter de patrimonio de familia y el juez remitirá copia de la solicitud a la oficina del Registro Público de la Propiedad para que sea inscrita, la que servirá de título de la fundación.
 
 ###### Artículo 668.
 
@@ -4338,9 +4338,9 @@ Pueden embargar EL BIEN DE FAMILIA O sus frutos, no obstante lo dispuesto en el 
 
 Pueden embargar los frutos del patrimonio de familia:
 
-Los acreedores alimentistas; y,
+I. Los acreedores alimentistas; y,
 
-El Fisco por el impuesto sobre la propiedad raíz que cause el inmueble o por pensiones de agua destinada al mismo.
+II. El Fisco por el impuesto sobre la propiedad raíz que cause el inmueble o por pensiones de agua destinada al mismo.
 
 *NOTA: EL 18 DE JUNIO DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO DÉCIMO TERCERO, ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 107/2015 Y SU ACUMULADA 114/2015, DECLARÓ LA INVALIDEZ DEL ÚLTIMO PÁRRAFO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
@@ -4412,23 +4412,23 @@ Los inmuebles que se hayan constituido en patrimonio de familia o que se constit
 
 El patrimonio de familia dejará de tener ese carácter y la propiedad volverá a regirse en todo por el derecho común, en los siguientes casos:
 
-Por renuncia que haga ante el juez el titular con el consentimiento del cónyuge y la mayoría de los miembros de la familia;
+I. Por renuncia que haga ante el juez el titular con el consentimiento del cónyuge y la mayoría de los miembros de la familia;
 
-Por abandono efectivo durante un año continuado. El abandono consistirá en que la familia deje de habitar la casa o de trabajar el terreno por su cuenta. No habrá abandono cuando muerto el fundador y siendo personas con discapacidad los beneficiarios, estos no puedan vivir en la casa o cultivar el terreno.
+II. Por abandono efectivo durante un año continuado. El abandono consistirá en que la familia deje de habitar la casa o de trabajar el terreno por su cuenta. No habrá abandono cuando muerto el fundador y siendo personas con discapacidad los beneficiarios, estos no puedan vivir en la casa o cultivar el terreno.
 
 La declaración del abandono será hecha por el juez a pedimento del Fisco, de los acreedores o personas que tengan derecho a la herencia, siguiéndose el trámite incidental, en el que deberán ser oídos los integrantes de la familia.
 
 La acción para pedir la declaración de abandono, se podrá ejercitar a los seis meses siguientes a la fecha en que se tenga conocimiento de que se consumó el abandono;
 
-Por adquisición de otro patrimonio de familia aceptado por los beneficiarios;
+III. Por adquisición de otro patrimonio de familia aceptado por los beneficiarios;
 
-Cuando todos los beneficiarios cesen de tener derecho de percibir alimentos;
+IV. Cuando todos los beneficiarios cesen de tener derecho de percibir alimentos;
 
-Cuando se demuestre que hay gran necesidad o notoria utilidad para la familia, de que el patrimonio quede extinguido;
+V. Cuando se demuestre que hay gran necesidad o notoria utilidad para la familia, de que el patrimonio quede extinguido;
 
-Cuando por causa de utilidad pública se expropien los bienes que lo forman; y,
+VI. Cuando por causa de utilidad pública se expropien los bienes que lo forman; y,
 
-En caso de destrucción total o parcial de los bienes que lo constituyan.
+VII. En caso de destrucción total o parcial de los bienes que lo constituyan.
 
 Al declarar la extinción, el juez dará aviso al Director del Registro Público de la Propiedad, para que cancele la inscripción respectiva, quien a su vez informará lo conducente a la Oficina de Rentas que corresponda.
 
@@ -4452,27 +4452,27 @@ Las decisiones judiciales recaídas en el ejercicio de las acciones anteriores, 
 
 Las acciones del estado civil, en razón de su finalidad, son:
 
-De condena;
+I. De condena;
 
-Declarativas;
+II. Declarativas;
 
-Constitutivas; y,
+III. Constitutivas; y,
 
-Dispositivas.
+IV. Dispositivas.
 
 ###### Artículo 691.
 
 El ejercicio de las acciones del estado civil, requiere:
 
-La existencia real o presunta de un derecho;
+I. La existencia real o presunta de un derecho;
 
-La violación de un derecho o el desconocimiento de una obligación;
+II. La violación de un derecho o el desconocimiento de una obligación;
 
-La necesidad de declarar, preservar o constituir un derecho;
+III. La necesidad de declarar, preservar o constituir un derecho;
 
-La capacidad para ejercitar la acción por sí o por legítimo representante; y,
+IV. La capacidad para ejercitar la acción por sí o por legítimo representante; y,
 
-El interés del actor para deducirla.
+V. El interés del actor para deducirla.
 
 Falta el requisito del interés siempre que, aun cuando se obtuviere sentencia favorable, no se consiga beneficio o no se evite perjuicio.
 
@@ -4480,9 +4480,9 @@ Falta el requisito del interés siempre que, aun cuando se obtuviere sentencia f
 
 Ninguna acción puede ejercitarse sino por aquel a quien compete, o por su representante legítimo, salvo las excepciones siguientes:
 
-En los casos de ausencia y mandato; y,
+I. En los casos de ausencia y mandato; y,
 
-En los demás casos en que la ley conceda expresamente a un tercero la facultad de deducir en juicio las acciones que competen a otra persona.
+II. En los demás casos en que la ley conceda expresamente a un tercero la facultad de deducir en juicio las acciones que competen a otra persona.
 
 ###### Artículo 693.
 
@@ -4532,19 +4532,19 @@ Salvo la competencia del órgano jurisdiccional, las demás excepciones procesal
 
 Son excepciones procesales las siguientes:
 
-La incompetencia;
+I. La incompetencia;
 
-La litispendencia;
+II. La litispendencia;
 
-El litisconsorcio;
+III. El litisconsorcio;
 
-La falta de personalidad en el actor o en el demandado;
+IV. La falta de personalidad en el actor o en el demandado;
 
-La falta de cumplimiento del plazo a que esté sujeta la acción intentada;
+V. La falta de cumplimiento del plazo a que esté sujeta la acción intentada;
 
-La cosa juzgada; y,
+VI. La cosa juzgada; y,
 
-Las demás a que dieren ese carácter las leyes.
+VII. Las demás a que dieren ese carácter las leyes.
 
 ###### Artículo 704.
 
@@ -4766,17 +4766,17 @@ Además del caso a que se refiere el artículo 741 de este Código, se hará la 
 
 También se harán personalmente las notificaciones de:
 
-Los autos en que se deseche una demanda, reconvención o solicitud de jurisdicción voluntaria;
+I. Los autos en que se deseche una demanda, reconvención o solicitud de jurisdicción voluntaria;
 
-El requerimiento de un acto a la parte que deba cumplirlo;
+II. El requerimiento de un acto a la parte que deba cumplirlo;
 
-Cuando por cualquier causa se deje de actuar más de dos meses;
+III. Cuando por cualquier causa se deje de actuar más de dos meses;
 
-El primer auto emitido por el juez que conozca del negocio en caso de una recusación o excusa;
+IV. El primer auto emitido por el juez que conozca del negocio en caso de una recusación o excusa;
 
-Cuando el juez o magistrado lo estime necesario; y,
+V. Cuando el juez o magistrado lo estime necesario; y,
 
-Las demás que este Código expresamente determine.
+VI. Las demás que este Código expresamente determine.
 
 ###### Artículo 749.
 
@@ -4956,15 +4956,15 @@ Hay sumisión expresa cuando los interesados renuncian clara y terminantemente a
 
 Se entienden sometidos tácitamente:
 
-El demandante, por el hecho de ocurrir al juez entablando su demanda;
+I. El demandante, por el hecho de ocurrir al juez entablando su demanda;
 
-El demandado, por el hecho de contestar la demanda, o por reconvenir al actor, a no ser que oponga la declinatoria o se reserve el derecho de promover la inhibitoria;
+II. El demandado, por el hecho de contestar la demanda, o por reconvenir al actor, a no ser que oponga la declinatoria o se reserve el derecho de promover la inhibitoria;
 
-El demandado que habiendo sido legalmente emplazado, no opusiere la excepción de incompetencia dentro del término legal;
+III. El demandado que habiendo sido legalmente emplazado, no opusiere la excepción de incompetencia dentro del término legal;
 
-El que habiendo promovido la incompetencia del juez, se desista de ella; y,
+IV. El que habiendo promovido la incompetencia del juez, se desista de ella; y,
 
-El tercer opositor y el que por cualquier motivo viniere al juicio.
+V. El tercer opositor y el que por cualquier motivo viniere al juicio.
 
 ###### Artículo 789.
 
@@ -4980,11 +4980,11 @@ No se permitirá interponer incompetencia en la etapa de ejecución de sentencia
 
 Es nulo todo lo actuado por el juez que fuere declarado incompetente, salvo:
 
-Los (sic) dispuesto en el artículo 812 de este Código;
+I. Los (sic) dispuesto en el artículo 812 de este Código;
 
-Si se trata de incompetencia sobrevenida; y,
+II. Si se trata de incompetencia sobrevenida; y,
 
-En los casos que la ley lo exceptúa.
+III. En los casos que la ley lo exceptúa.
 
 ###### Artículo 792.
 
@@ -5036,19 +5036,19 @@ En las providencias precautorias regirá lo dispuesto en el artículo anterior, 
 
 En los trámites de jurisdicción voluntaria, se observarán las reglas siguientes:
 
-En la consignación de alimentos, será competente el juez de primera instancia, menor o comunal del domicilio del acreedor alimentista;
+I. En la consignación de alimentos, será competente el juez de primera instancia, menor o comunal del domicilio del acreedor alimentista;
 
-Para la acreditación de hechos, el de primera instancia del domicilio del promovente;
+II. Para la acreditación de hechos, el de primera instancia del domicilio del promovente;
 
-En los negocios relativos a la tutela de los menores de edad y personas con discapacidad, es competente el juez del lugar de la residencia de estos, para la designación de tutor y en los demás casos, el del domicilio de este;
+III. En los negocios relativos a la tutela de los menores de edad y personas con discapacidad, es competente el juez del lugar de la residencia de estos, para la designación de tutor y en los demás casos, el del domicilio de este;
 
-En lo relativo a la suplencia del consentimiento de quien ejerce la patria potestad o impedimentos para contraer matrimonio, es competente el juez de primera instancia dentro de cuya jurisdicción hayan hecho la solicitud de matrimonio los pretendientes;
+IV. En lo relativo a la suplencia del consentimiento de quien ejerce la patria potestad o impedimentos para contraer matrimonio, es competente el juez de primera instancia dentro de cuya jurisdicción hayan hecho la solicitud de matrimonio los pretendientes;
 
-En los trámites sobre autorización judicial para venta o gravamen de bienes de menores de edad; personas con discapacidad; o, ausentes, y transacción sobre sus derechos, será competente el juez del domicilio del solicitante; tratándose de bienes raíces, el del lugar donde se hallen estos;
+V. En los trámites sobre autorización judicial para venta o gravamen de bienes de menores de edad; personas con discapacidad; o, ausentes, y transacción sobre sus derechos, será competente el juez del domicilio del solicitante; tratándose de bienes raíces, el del lugar donde se hallen estos;
 
-En todo lo relativo a la adopción, será competente el juez del domicilio del menor de edad o persona con discapacidad que se pretenda adoptar o el de la institución que lo tenga bajo su resguardo; y,
+VI. En todo lo relativo a la adopción, será competente el juez del domicilio del menor de edad o persona con discapacidad que se pretenda adoptar o el de la institución que lo tenga bajo su resguardo; y,
 
-En los casos de declaración de ausencia y presunción de muerte, será competente el juez del último domicilio del desaparecido.
+VII. En los casos de declaración de ausencia y presunción de muerte, será competente el juez del último domicilio del desaparecido.
 
 ###### Artículo 804.
 
@@ -5138,37 +5138,37 @@ Cuando dos o más tribunales de diverso Estado, se nieguen o quieran conocer de 
 
 Todo magistrado, juez, secretario de acuerdos y actuario está impedido para conocer de los asuntos cuando:
 
-Tenga interés directo o indirecto;
+I. Tenga interés directo o indirecto;
 
-Interesen de la misma manera a su cónyuge o a sus parientes consanguíneos en línea recta sin limitación de grado, a los colaterales dentro del cuarto grado y a los afines dentro del segundo grado;
+II. Interesen de la misma manera a su cónyuge o a sus parientes consanguíneos en línea recta sin limitación de grado, a los colaterales dentro del cuarto grado y a los afines dentro del segundo grado;
 
-Entre el funcionario de que se trate, su cónyuge, sus ascendientes o sus descendientes y alguno de los interesados haya relación de intimidad nacida de algún acto civil o religioso, sancionado y respetado por la costumbre;
+III. Entre el funcionario de que se trate, su cónyuge, sus ascendientes o sus descendientes y alguno de los interesados haya relación de intimidad nacida de algún acto civil o religioso, sancionado y respetado por la costumbre;
 
-Fuere pariente por consanguinidad o afinidad, del abogado o procurador de alguna de las partes, en los mismos grados a que se refiere la fracción II de este artículo;
+IV. Fuere pariente por consanguinidad o afinidad, del abogado o procurador de alguna de las partes, en los mismos grados a que se refiere la fracción II de este artículo;
 
-Él, su cónyuge o alguno de sus hijos sea heredero, legatario, donante, donatario, socio, acreedor, deudor, fiador, fiado, arrendador, arrendatario, principal o dependiente de alguna de las partes, o administrador actual de sus bienes;
+V. Él, su cónyuge o alguno de sus hijos sea heredero, legatario, donante, donatario, socio, acreedor, deudor, fiador, fiado, arrendador, arrendatario, principal o dependiente de alguna de las partes, o administrador actual de sus bienes;
 
-Tenga amistad íntima, enemistad manifiesta o por medio de promesas, amenazas o de cualquier otro modo haya manifestado su odio o afecto por alguno de los litigantes;
+VI. Tenga amistad íntima, enemistad manifiesta o por medio de promesas, amenazas o de cualquier otro modo haya manifestado su odio o afecto por alguno de los litigantes;
 
-Asista a convites que especialmente para él diere o costeare alguno de los litigantes, después de comenzado el pleito, o si tiene mucha familiaridad con alguno de ellos, o vive con él, en una misma casa o a sus expensas;
+VII. Asista a convites que especialmente para él diere o costeare alguno de los litigantes, después de comenzado el pleito, o si tiene mucha familiaridad con alguno de ellos, o vive con él, en una misma casa o a sus expensas;
 
-Después de comenzado el pleito haya admitido él, su cónyuge, sus ascendientes o sus descendientes, dádivas o servicios de algunas de las partes;
+VIII. Después de comenzado el pleito haya admitido él, su cónyuge, sus ascendientes o sus descendientes, dádivas o servicios de algunas de las partes;
 
-Hubiere sido abogado o mandatario, perito o testigo en el negocio de que se trate, si lo ha recomendado o ha contribuido a sus gastos;
+IX. Hubiere sido abogado o mandatario, perito o testigo en el negocio de que se trate, si lo ha recomendado o ha contribuido a sus gastos;
 
-Haya conocido del negocio como juez, resolviendo algún punto que afecte la sustancia de la cuestión, en primera o segunda instancia o en cualquiera otra forma ha externado su opinión antes del fallo.
+X. Haya conocido del negocio como juez, resolviendo algún punto que afecte la sustancia de la cuestión, en primera o segunda instancia o en cualquiera otra forma ha externado su opinión antes del fallo.
 
 No significará expresión de opinión las resoluciones dictadas para fijar el procedimiento o para resolver cuestiones incidentales o de cualquier otra naturaleza, ajenas al conocimiento del fondo de la cuestión;
 
-Él, su cónyuge, o alguno de sus parientes consanguíneos en línea recta, sin limitación de grado, de los colaterales dentro del segundo, o de los afines en el primero, siga contra alguna de las partes, o no haya pasado un año de haber seguido un juicio civil o un asunto penal, como acusador, querellante o denunciante, o se haya constituido parte civil en el mismo;
+XI. Él, su cónyuge, o alguno de sus parientes consanguíneos en línea recta, sin limitación de grado, de los colaterales dentro del segundo, o de los afines en el primero, siga contra alguna de las partes, o no haya pasado un año de haber seguido un juicio civil o un asunto penal, como acusador, querellante o denunciante, o se haya constituido parte civil en el mismo;
 
-Alguno de los litigantes o de sus abogados, es o ha sido denunciante, querellante o acusador del funcionario de que se trate, de su cónyuge o de alguno de sus parientes mencionados en la fracción anterior o se haya constituido parte civil en asunto penal seguido contra cualquiera de ellos;
+XII. Alguno de los litigantes o de sus abogados, es o ha sido denunciante, querellante o acusador del funcionario de que se trate, de su cónyuge o de alguno de sus parientes mencionados en la fracción anterior o se haya constituido parte civil en asunto penal seguido contra cualquiera de ellos;
 
-Él, su cónyuge o alguno de sus parientes mencionados en la fracción XI, sea contrario a cualquiera de las partes en negocio administrativo que afecte a sus intereses;
+XIII. Él, su cónyuge o alguno de sus parientes mencionados en la fracción XI, sea contrario a cualquiera de las partes en negocio administrativo que afecte a sus intereses;
 
-Él, su cónyuge o alguno de los parientes expresados en la fracción XI, sigue algún proceso civil o penal en que sea juez, agente del ministerio público, árbitro o arbitrador, alguna de las partes; y,
+XIV. Él, su cónyuge o alguno de los parientes expresados en la fracción XI, sigue algún proceso civil o penal en que sea juez, agente del ministerio público, árbitro o arbitrador, alguna de las partes; y,
 
-Sea tutor o curador de alguno de los interesados, o no hayan pasado tres años de haberlo sido.
+XV. Sea tutor o curador de alguno de los interesados, o no hayan pasado tres años de haberlo sido.
 
 #### Capítulo II · EXCUSA
 
@@ -5208,15 +5208,15 @@ Las partes solo podrán recusar al magistrado, juez, secretario de acuerdos y ac
 
 No se admitirá recusación:
 
-En las medidas cautelares;
+I. En las medidas cautelares;
 
-Al cumplimentar exhortos o despachos;
+II. Al cumplimentar exhortos o despachos;
 
-En las demás diligencias cuya práctica se encomiende por otros jueces o tribunales;
+III. En las demás diligencias cuya práctica se encomiende por otros jueces o tribunales;
 
-En los demás actos que no impliquen controversia en atención a su naturaleza; y,
+IV. En los demás actos que no impliquen controversia en atención a su naturaleza; y,
 
-En las diligencias de ejecución de sentencia.
+V. En las diligencias de ejecución de sentencia.
 
 ###### Artículo 829.
 
@@ -5298,13 +5298,13 @@ Tratándose de alimentos, derechos de niñas, niños y adolescentes, controversi
 
 Se reconocen como medidas cautelares:
 
-Providencias precautorias;
+I. Providencias precautorias;
 
-Separación de personas;
+II. Separación de personas;
 
-Custodia provisional de menores de edad y personas con discapacidad; y,
+III. Custodia provisional de menores de edad y personas con discapacidad; y,
 
-Restitución de menores.
+IV. Restitución de menores.
 
 #### Capítulo II · PROVIDENCIAS PRECAUTORIAS
 
@@ -5312,13 +5312,13 @@ Restitución de menores.
 
 Las providencias precautorias podrán consistir en:
 
-Arraigo de persona, cuando hubiere temor fundado de que se ausente u oculte la persona contra quien se deba formular o se haya presentado demanda;
+I. Arraigo de persona, cuando hubiere temor fundado de que se ausente u oculte la persona contra quien se deba formular o se haya presentado demanda;
 
-Secuestro de bienes en cualquiera de los siguientes casos:
+II. Secuestro de bienes en cualquiera de los siguientes casos:
 
-Cuando exista temor fundado de que los bienes que sirvan de garantía o respecto de los cuales se vaya a ejercitar una acción, se dispongan, oculten, dilapiden, enajenen o sean insuficientes; y,
+a) Cuando exista temor fundado de que los bienes que sirvan de garantía o respecto de los cuales se vaya a ejercitar una acción, se dispongan, oculten, dilapiden, enajenen o sean insuficientes; y,
 
-Si la persona en contra de quien se pida no tuviere otros bienes que aquellos en que ha de practicarse la diligencia y exista temor fundado de que los disponga, oculte, dilapide o enajene.
+b) Si la persona en contra de quien se pida no tuviere otros bienes que aquellos en que ha de practicarse la diligencia y exista temor fundado de que los disponga, oculte, dilapide o enajene.
 
 Si los bienes consisten en dinero en efectivo, depósito en instituciones de crédito u otros bienes fungibles, se presumirá el riesgo de que los mismos sean dispuestos, ocultados o dilapidados, salvo que el afectado con la medida garantice el monto del adeudo.
 
@@ -5486,9 +5486,9 @@ Se entiende por sustracción, traslado o retención ilícita, cuando se afecten 
 
 Para los efectos de este capítulo:
 
-La custodia y guarda legal, comprenderán lo relativo al cuidado del menor de edad y el de decidir sobre su lugar de residencia, sin perjuicio de los demás derechos establecidos para estas instituciones; y,
+I. La custodia y guarda legal, comprenderán lo relativo al cuidado del menor de edad y el de decidir sobre su lugar de residencia, sin perjuicio de los demás derechos establecidos para estas instituciones; y,
 
-La convivencia, el llevar al menor de edad, por un período de tiempo limitado, a otro lugar diferente a aquel en que tiene su residencia habitual.
+II. La convivencia, el llevar al menor de edad, por un período de tiempo limitado, a otro lugar diferente a aquel en que tiene su residencia habitual.
 
 ###### Artículo 876.
 
@@ -5508,15 +5508,15 @@ El Sistema para el Desarrollo Integral de la Familia Michoacana, por conducto de
 
 La persona, institución u organismo que ejerza la custodia, guarda legal o convivencia de un menor de edad que haya sido sustraído, trasladado o retenido de modo ilícito en cualquier parte del Estado o en otra entidad federativa, podrá solicitar su restitución, la cual deberá contener:
 
-Nombre y fecha de nacimiento del menor, cuando sea posible obtenerla;
+I. Nombre y fecha de nacimiento del menor, cuando sea posible obtenerla;
 
-Información relativa a la identidad del solicitante, del menor y de la persona que lo ha sustraído o retenido;
+II. Información relativa a la identidad del solicitante, del menor y de la persona que lo ha sustraído o retenido;
 
-Los motivos para reclamar la restitución y la información disponible para localizarlo;
+III. Los motivos para reclamar la restitución y la información disponible para localizarlo;
 
-Documento que acredite el derecho de custodia, guarda legal o convivencia del solicitante; y,
+IV. Documento que acredite el derecho de custodia, guarda legal o convivencia del solicitante; y,
 
-Los medios de prueba con los que se acredite la residencia habitual del menor de edad.
+V. Los medios de prueba con los que se acredite la residencia habitual del menor de edad.
 
 ###### Artículo 880.
 
@@ -5682,15 +5682,15 @@ En el supuesto de que el juez ratifique la restitución, ordenará al tutor espe
 
 El juicio puede prepararse, pidiendo:
 
-La declaración bajo protesta, el que pretende demandar, de aquel contra quien se propone dirigir la demanda, acerca de algún hecho relativo a su personalidad o su solvencia;
+I. La declaración bajo protesta, el que pretende demandar, de aquel contra quien se propone dirigir la demanda, acerca de algún hecho relativo a su personalidad o su solvencia;
 
-La inspección judicial en los casos en que hubiere temor de que desaparezcan las huellas materiales, objeto o situaciones del lugar, que hayan de servir de fundamento a la acción que se va a ejercitar, o de prueba en el juicio correspondiente, pudiendo practicarse esta diligencia con asistencia del perito que designe el juez;
+II. La inspección judicial en los casos en que hubiere temor de que desaparezcan las huellas materiales, objeto o situaciones del lugar, que hayan de servir de fundamento a la acción que se va a ejercitar, o de prueba en el juicio correspondiente, pudiendo practicarse esta diligencia con asistencia del perito que designe el juez;
 
-El examen de testigos, cuando estos sean de edad avanzada o se hallen en peligro inminente de perder la vida, o próximos a ausentarse de un lugar a otro en el cual sean tardías o difíciles las comunicaciones, y no pueda deducirse aún la acción, por depender su ejercicio de un plazo o de una condición que no se haya cumplido todavía;
+III. El examen de testigos, cuando estos sean de edad avanzada o se hallen en peligro inminente de perder la vida, o próximos a ausentarse de un lugar a otro en el cual sean tardías o difíciles las comunicaciones, y no pueda deducirse aún la acción, por depender su ejercicio de un plazo o de una condición que no se haya cumplido todavía;
 
-El examen de testigos para probar alguna excepción, siempre que la prueba sea indispensable y los testigos se hallen en alguno de los casos señalados en la fracción anterior; y,
+IV. El examen de testigos para probar alguna excepción, siempre que la prueba sea indispensable y los testigos se hallen en alguno de los casos señalados en la fracción anterior; y,
 
-El reconocimiento de documentos privados y de su firma o solo de esta.
+V. El reconocimiento de documentos privados y de su firma o solo de esta.
 
 En los casos de las fracciones II, III y IV, también se podrá pedir una vez iniciado el juicio, si hubiere urgencia para ello y este todavía no se encontrare en la etapa de desahogo de pruebas.
 
@@ -5734,11 +5734,11 @@ El Pleno del Supremo Tribunal, su presidente, los magistrados y los jueces podr�
 
 Se entenderá corrección disciplinaria:
 
-El apercibimiento; y,
+I. El apercibimiento; y,
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2016*
 
-La multa, que no excederá de veinticinco veces el valor diario de la Unidad de Medida y Actualización, que se duplicará en caso de reincidencia.
+II. La multa, que no excederá de veinticinco veces el valor diario de la Unidad de Medida y Actualización, que se duplicará en caso de reincidencia.
 
 ###### Artículo 925.
 
@@ -5746,13 +5746,13 @@ Los tribunales, para hacer cumplir sus determinaciones, pueden emplear, a discre
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
 
-La multa hasta de veinticinco veces el valor diario de la Unidad de Medida y Actualización, que podrá duplicarse en caso de reincidencia;
+I. La multa hasta de veinticinco veces el valor diario de la Unidad de Medida y Actualización, que podrá duplicarse en caso de reincidencia;
 
-El auxilio de la fuerza pública;
+II. El auxilio de la fuerza pública;
 
-El cateo por orden escrita; y,
+III. El cateo por orden escrita; y,
 
-El arresto hasta por treinta y seis horas y por una sola ocasión.
+IV. El arresto hasta por treinta y seis horas y por una sola ocasión.
 
 Si fuere insuficiente el apremio, se procederá a dar vista al ministerio público para que, en el ámbito de su competencia persiga el desacato a la orden judicial de que se trate.
 
@@ -5796,11 +5796,11 @@ El juez tendrá las más amplias facultades de dirección procesal para decidir 
 
 *REFORMADA, P.O. 5 DE ABRIL DE 2021*
 
-Menores de edad; personas con discapacidad; adultos mayores; y, mujeres embarazadas;
+I. Menores de edad; personas con discapacidad; adultos mayores; y, mujeres embarazadas;
 
-Asuntos relativos a alimentos; y,
+II. Asuntos relativos a alimentos; y,
 
-Cuestiones relacionadas con violencia familiar.
+III. Cuestiones relacionadas con violencia familiar.
 
 Respecto de menores de edad, se deberá tomar en cuenta su interés superior.
 
@@ -5926,13 +5926,13 @@ Queda prohibido a las partes, terceros y autoridades, la difusión por cualquier
 
 Al finalizar las audiencias, el secretario levantará un acta que deberá contener, cuando menos:
 
-El lugar, la fecha, hora de inicio y término; y, el expediente al que corresponde;
+I. El lugar, la fecha, hora de inicio y término; y, el expediente al que corresponde;
 
-El nombre de quienes intervienen y la constancia de la inasistencia de los que debieron o no pudieron estar presentes, indicándose la causa de la ausencia si se conoce;
+II. El nombre de quienes intervienen y la constancia de la inasistencia de los que debieron o no pudieron estar presentes, indicándose la causa de la ausencia si se conoce;
 
-Una relación sucinta del desarrollo de la audiencia; y,
+III. Una relación sucinta del desarrollo de la audiencia; y,
 
-La firma del juez y secretario.
+IV. La firma del juez y secretario.
 
 ###### Artículo 958.
 
@@ -5946,17 +5946,17 @@ Una vez emitida la sentencia, aquel instrumento será resguardado por el juez de
 
 Se tramitarán en el procedimiento ordinario oral los asuntos relativos a:
 
-Divorcio sin expresión de causa;
+I. Divorcio sin expresión de causa;
 
-Acciones de nulidad;
+II. Acciones de nulidad;
 
-Investigación de la paternidad e investigación de la maternidad;
+III. Investigación de la paternidad e investigación de la maternidad;
 
-Desconocimiento de la paternidad y desconocimiento de la maternidad;
+IV. Desconocimiento de la paternidad y desconocimiento de la maternidad;
 
-Pérdida o suspensión de la patria potestad; y,
+V. Pérdida o suspensión de la patria potestad; y,
 
-Todos los demás que la ley prevea deben ser tramitados por esta vía, o que no tengan señalado un trámite especial.
+VI. Todos los demás que la ley prevea deben ser tramitados por esta vía, o que no tengan señalado un trámite especial.
 
 #### Capítulo IV · FIJACIÓN DE LA LITIS
 
@@ -5964,21 +5964,21 @@ Todos los demás que la ley prevea deben ser tramitados por esta vía, o que no 
 
 Salvo los casos en que este Código permite las peticiones verbales, toda contienda judicial iniciará con demanda, en la que deben expresarse:
 
-El tribunal ante el que se promueve;
+I. El tribunal ante el que se promueve;
 
-El nombre del actor y de las personas que lo representen en su caso, expresándose la naturaleza de la representación y el domicilio que señale para oír notificaciones;
+II. El nombre del actor y de las personas que lo representen en su caso, expresándose la naturaleza de la representación y el domicilio que señale para oír notificaciones;
 
-El nombre del demandado y su domicilio, precisándose las calles entre las que se encuentre y demás datos que se consideren necesarios para su localización;
+III. El nombre del demandado y su domicilio, precisándose las calles entre las que se encuentre y demás datos que se consideren necesarios para su localización;
 
-Las prestaciones que se reclamen, con sus accesorios;
+IV. Las prestaciones que se reclamen, con sus accesorios;
 
-Los hechos en que el actor funde su petición, exponiéndolos clara y sucintamente, en párrafos separados;
+V. Los hechos en que el actor funde su petición, exponiéndolos clara y sucintamente, en párrafos separados;
 
-Los fundamentos de derecho, procurando citar los preceptos legales o principios jurídicos aplicables; y,
+VI. Los fundamentos de derecho, procurando citar los preceptos legales o principios jurídicos aplicables; y,
 
 *REFORMADA, P.O. 8 DE MARZO DE 2025*
 
-En su caso, el valor de lo demandado que incluirá de manera prioritaria el monto de la totalidad de los alimentos que deberá cubrir el acreedor alimentario.
+VII. En su caso, el valor de lo demandado que incluirá de manera prioritaria el monto de la totalidad de los alimentos que deberá cubrir el acreedor alimentario.
 
 *ADICIONADO, P.O. 8 DE MARZO DE 2025*
 
@@ -5996,13 +5996,13 @@ Se requerirá a ambos cónyuges para que le exhiban, bajo protesta de decir verd
 
 A la demanda verbal o escrita deberán acompañarse necesariamente:
 
-El documento que acredite el carácter con que el litigante se presente en juicio, en el caso de tener la representación legal de alguna persona, o cuando el derecho que reclame provenga de habérsele transmitido por otra persona;
+I. El documento que acredite el carácter con que el litigante se presente en juicio, en el caso de tener la representación legal de alguna persona, o cuando el derecho que reclame provenga de habérsele transmitido por otra persona;
 
-El poder que acredite la personalidad del que comparece a nombre de otro;
+II. El poder que acredite la personalidad del que comparece a nombre de otro;
 
-El documento o documentos en que se funde la acción; y,
+III. El documento o documentos en que se funde la acción; y,
 
-Tantas copias en papel común del escrito y documentos, cuantas fueren las personas demandadas.
+IV. Tantas copias en papel común del escrito y documentos, cuantas fueren las personas demandadas.
 
 ###### Artículo 962.
 
@@ -6038,11 +6038,11 @@ Los efectos de la presentación de la demanda son señalar el principio de la in
 
 Los efectos del emplazamiento son:
 
-Prevenir el juicio a favor del juez que lo ordene;
+I. Prevenir el juicio a favor del juez que lo ordene;
 
-Sujetar al emplazado a seguir el juicio ante el juez que lo emplazó, siendo competente al tiempo de la citación, aunque después deje de serlo con relación al demandado, porque este cambie de domicilio o por otro motivo legal; y,
+II. Sujetar al emplazado a seguir el juicio ante el juez que lo emplazó, siendo competente al tiempo de la citación, aunque después deje de serlo con relación al demandado, porque este cambie de domicilio o por otro motivo legal; y,
 
-Obligar al demandado a contestar ante el juez que lo emplazó, salvo siempre el derecho de provocar la incompetencia.
+III. Obligar al demandado a contestar ante el juez que lo emplazó, salvo siempre el derecho de provocar la incompetencia.
 
 ###### Artículo 970.
 
@@ -6052,15 +6052,15 @@ La demanda, reconvención, contestación a estas y desahogo de vistas, deberán 
 
 En los escritos a que se refiere el artículo anterior, las partes ofrecerán sus pruebas, con arreglo a los lineamientos siguientes:
 
-En relación a la prueba testimonial, se proporcionará el nombre, apellidos y domicilio de los testigos que presentarán y, en el caso de estar imposibilitados para hacerlo, así lo manifestarán, pidiendo se les cite por conducto del órgano jurisdiccional;
+I. En relación a la prueba testimonial, se proporcionará el nombre, apellidos y domicilio de los testigos que presentarán y, en el caso de estar imposibilitados para hacerlo, así lo manifestarán, pidiendo se les cite por conducto del órgano jurisdiccional;
 
-De ofrecerse prueba pericial, se precisarán los puntos sobre los que versará la misma y las cuestiones que deba dictaminar el experto que será designado por el juez oral, del padrón de peritos que emite el Consejo del Poder Judicial del Estado, y de no existir en este, experto en la materia a dictaminar, lo hará de entre los que ejercen la profesión, arte, técnica, oficio o industria para el que se le propone, pudiendo el oferente de la prueba proponer perito de su parte, debiendo el juez de instrucción dar vista a la contraria, si la hubiere, por el término de tres días, para que proponga la ampliación de otros puntos y cuestiones, además de los formulados por el oferente, para que el perito dictamine; así como para que nombre uno de su parte, si lo cree conveniente, haciéndoles saber a las partes la obligación que tienen de presentar a sus peritos en la fecha señalada para la celebración de la audiencia preliminar, para que acepten el cargo conferido y protesten su fiel y legal desempeño, quienes además, deberán exhibir en el acto, copia de su cédula profesional o de los documentos que acrediten su calidad.
+II. De ofrecerse prueba pericial, se precisarán los puntos sobre los que versará la misma y las cuestiones que deba dictaminar el experto que será designado por el juez oral, del padrón de peritos que emite el Consejo del Poder Judicial del Estado, y de no existir en este, experto en la materia a dictaminar, lo hará de entre los que ejercen la profesión, arte, técnica, oficio o industria para el que se le propone, pudiendo el oferente de la prueba proponer perito de su parte, debiendo el juez de instrucción dar vista a la contraria, si la hubiere, por el término de tres días, para que proponga la ampliación de otros puntos y cuestiones, además de los formulados por el oferente, para que el perito dictamine; así como para que nombre uno de su parte, si lo cree conveniente, haciéndoles saber a las partes la obligación que tienen de presentar a sus peritos en la fecha señalada para la celebración de la audiencia preliminar, para que acepten el cargo conferido y protesten su fiel y legal desempeño, quienes además, deberán exhibir en el acto, copia de su cédula profesional o de los documentos que acrediten su calidad.
 
 Si se trata de la prueba pericial en genética molecular del ácido desoxirribonucleico (ADN), que deba ser practicada a un menor de edad, se hará saber a su representante para que lo presente el día y hora fijados para la celebración de la audiencia preliminar, así como al presunto progenitor, a efecto de que les sean tomadas las muestras correspondientes, con el apercibimiento de que, de no comparecer o negarse a que se les practiquen los exámenes, operará para el infante la presunción de certeza de los hechos narrados por su contraparte y si se trata del presunto ascendiente, no siendo quien accione, la de filiación controvertida, salvo prueba en contrario, en ambos casos;
 
-En caso del ofrecimiento de la inspección judicial, se deberán indicar los puntos a inspeccionar; y,
+III. En caso del ofrecimiento de la inspección judicial, se deberán indicar los puntos a inspeccionar; y,
 
-También deberán las partes exhibir las documentales que obren en su poder o el escrito mediante el cual hayan solicitado aquellas que no lo estén.
+IV. También deberán las partes exhibir las documentales que obren en su poder o el escrito mediante el cual hayan solicitado aquellas que no lo estén.
 
 ###### Artículo 972.
 
@@ -6124,19 +6124,19 @@ Una vez contestada la demanda y en su caso la reconvención, o transcurridos los
 
 Recibidos los autos, el juez oral se avocará a su conocimiento y de estar ofrecida la pericial o para el caso de que de oficio deba ser desahogada, hará el nombramiento del perito como corresponda; debiendo citarlo, así como a las partes y a sus peritos, a la audiencia preliminar, la que se celebrará dentro de los diez días siguientes, conforme a las etapas procesales:
 
-Enunciación de la litis;
+I. Enunciación de la litis;
 
-Fase de mediación y/o conciliación;
+II. Fase de mediación y/o conciliación;
 
-Sanción del convenio por el juez, en caso de mediación o conciliación de las partes;
+III. Sanción del convenio por el juez, en caso de mediación o conciliación de las partes;
 
-Fijación de acuerdos sobre hechos no controvertidos y sobre controvertidos;
+IV. Fijación de acuerdos sobre hechos no controvertidos y sobre controvertidos;
 
-Admisión y preparación de pruebas para la audiencia de juicio; únicamente sobre hechos controvertidos;
+V. Admisión y preparación de pruebas para la audiencia de juicio; únicamente sobre hechos controvertidos;
 
-Revisión de las medidas cautelares, de aseguramiento y precautorias ya decretadas, y decisión sobre las solicitadas en la audiencia; y,
+VI. Revisión de las medidas cautelares, de aseguramiento y precautorias ya decretadas, y decisión sobre las solicitadas en la audiencia; y,
 
-Citación para la audiencia de juicio.
+VII. Citación para la audiencia de juicio.
 
 ###### Artículo 986.
 
@@ -6210,15 +6210,15 @@ En la audiencia preliminar cuando no se hubieren ofrecido pruebas o las ofrecida
 
 La audiencia de juicio se llevará a cabo con o sin la asistencia de las partes, desarrollándose de la siguiente manera:
 
-El día y hora señalados, el juez se constituirá en la sala de audiencias correspondiente, verificará por conducto del secretario la presencia de las partes, testigos, peritos e intérpretes que deban participar en la audiencia, así como la existencia de las cosas que deban exhibirse y de los documentos que hayan sido presentados por las partes; se cerciorará que los peritos y testigos permanezcan separados entre sí mientras son llamados a declarar. Si asisten las partes, el juez procurará conciliarlas y en su caso, se celebrará el convenio correspondiente, mismo que será elevado a la categoría de cosa juzgada o sentencia ejecutoriada; de no llegar a un convenio, declarará abierta la audiencia de juicio;
+I. El día y hora señalados, el juez se constituirá en la sala de audiencias correspondiente, verificará por conducto del secretario la presencia de las partes, testigos, peritos e intérpretes que deban participar en la audiencia, así como la existencia de las cosas que deban exhibirse y de los documentos que hayan sido presentados por las partes; se cerciorará que los peritos y testigos permanezcan separados entre sí mientras son llamados a declarar. Si asisten las partes, el juez procurará conciliarlas y en su caso, se celebrará el convenio correspondiente, mismo que será elevado a la categoría de cosa juzgada o sentencia ejecutoriada; de no llegar a un convenio, declarará abierta la audiencia de juicio;
 
-Abierta la audiencia, se recibirán los medios de prueba, de preferencia, en el orden que fueron ofrecidos y los que el juez hubiere ordenado. Así como los relativos a la objeción de documentos.
+II. Abierta la audiencia, se recibirán los medios de prueba, de preferencia, en el orden que fueron ofrecidos y los que el juez hubiere ordenado. Así como los relativos a la objeción de documentos.
 
 Cuando se hayan solicitado informes de autoridades o particulares que no se hubieren rendido, el juez impondrá los medios de apremio que procedan y, en caso de que a su juicio resulten necesarios para la decisión del asunto, les requerirá para que a la brevedad los rindan; suspendiendo la audiencia, señalando nueva fecha para su reanudación.
 
-Desahogadas las probanzas, se formularán verbalmente alegatos, para lo cual se les concederá la palabra, primero al actor y después al demandado, por un tiempo prudente a juicio del juez, sin exceder de quince minutos, sin derecho a réplica; y,
+III. Desahogadas las probanzas, se formularán verbalmente alegatos, para lo cual se les concederá la palabra, primero al actor y después al demandado, por un tiempo prudente a juicio del juez, sin exceder de quince minutos, sin derecho a réplica; y,
 
-Enseguida el juez en la propia audiencia emitirá la sentencia por escrito y explicará brevemente su contenido. En aquellos asuntos que por su complejidad lo requiera, o que legalmente no sea factible, la sentencia deberá emitirse dentro del plazo de quince días, en una audiencia que para ese efecto se convocará, misma que quedará notificada en ese acto concurran o no las partes.
+IV. Enseguida el juez en la propia audiencia emitirá la sentencia por escrito y explicará brevemente su contenido. En aquellos asuntos que por su complejidad lo requiera, o que legalmente no sea factible, la sentencia deberá emitirse dentro del plazo de quince días, en una audiencia que para ese efecto se convocará, misma que quedará notificada en ese acto concurran o no las partes.
 
 #### Capítulo VII · JUICIO ESPECIAL ORAL
 
@@ -6226,17 +6226,17 @@ Enseguida el juez en la propia audiencia emitirá la sentencia por escrito y exp
 
 Se tramitarán en el procedimiento especial oral los asuntos relativos a:
 
-Alimentos;
+I. Alimentos;
 
-Diferencias que surjan entre cónyuges y concubinos, sobre administración de los bienes comunes y cuestiones relacionadas con los hijos;
+II. Diferencias que surjan entre cónyuges y concubinos, sobre administración de los bienes comunes y cuestiones relacionadas con los hijos;
 
-Custodia o convivencia;
+III. Custodia o convivencia;
 
-Rectificación, aclaración y levantamiento de actas del registro civil;
+IV. Rectificación, aclaración y levantamiento de actas del registro civil;
 
-Modificación o extinción de convenios; y,
+V. Modificación o extinción de convenios; y,
 
-Todos los demás que la ley prevea deben ser tramitados por esta vía.
+VI. Todos los demás que la ley prevea deben ser tramitados por esta vía.
 
 ###### Artículo 1001.
 
@@ -6260,15 +6260,15 @@ Transcurrido el plazo fijado, contestada o no la demanda y en su caso la vista d
 
 La audiencia de juicio, contendrá las siguientes etapas:
 
-Enunciación de la litis;
+I. Enunciación de la litis;
 
-Mediación o conciliación;
+II. Mediación o conciliación;
 
-Desahogo de pruebas;
+III. Desahogo de pruebas;
 
-Alegatos; y,
+IV. Alegatos; y,
 
-Sentencia.
+V. Sentencia.
 
 En esta audiencia se aplicarán, en lo que no se opongan al presente capítulo, lo señalado para el procedimiento ordinario oral.
 
@@ -6284,13 +6284,13 @@ En la audiencia el juez emitirá la sentencia por escrito y explicará brevement
 
 Los jueces podrán decretar en todo tiempo, siempre que sea conducente para el conocimiento de la verdad sobre los puntos controvertidos:
 
-Se traiga a la vista cualquier cosa o documento, ya sea que pertenezca a las partes o a un tercero;
+I. Se traiga a la vista cualquier cosa o documento, ya sea que pertenezca a las partes o a un tercero;
 
-Se pregunte a las partes sobre puntos o hechos y a los testigos cuando sus respuestas fueren evasivas, oscuras o dudosas;
+II. Se pregunte a las partes sobre puntos o hechos y a los testigos cuando sus respuestas fueren evasivas, oscuras o dudosas;
 
-Se traiga a la vista cualquier auto que tenga relación con la litis si su estado lo permite; y,
+III. Se traiga a la vista cualquier auto que tenga relación con la litis si su estado lo permite; y,
 
-En general, la práctica, aclaración o ampliación de cualquier diligencia probatoria, sin más limitación que las pruebas no estén prohibidas por la ley, ni sean contrarias a la moral y a las buenas costumbres.
+IV. En general, la práctica, aclaración o ampliación de cualquier diligencia probatoria, sin más limitación que las pruebas no estén prohibidas por la ley, ni sean contrarias a la moral y a las buenas costumbres.
 
 ###### Artículo 1007.
 
@@ -6302,21 +6302,21 @@ Por tanto, y sin demora, deberán otorgar las facilidades que sean necesarias pa
 
 La ley reconoce como medios de prueba, los siguientes:
 
-Confesional;
+I. Confesional;
 
-Testimonial;
+II. Testimonial;
 
-Instrumental;
+III. Instrumental;
 
-Pericial;
+IV. Pericial;
 
-Reconocimiento o inspección judicial;
+V. Reconocimiento o inspección judicial;
 
-Presuncional;
+VI. Presuncional;
 
-Fotografías, copias fotostáticas, registros dactiloscópicos, ópticos o magnéticos y, en general, todos aquellos elementos aportados por los descubrimientos de la ciencia; y,
+VII. Fotografías, copias fotostáticas, registros dactiloscópicos, ópticos o magnéticos y, en general, todos aquellos elementos aportados por los descubrimientos de la ciencia; y,
 
-Los demás medios que produzcan convicción en el juzgador.
+VIII. Los demás medios que produzcan convicción en el juzgador.
 
 #### Capítulo II · CONFESIONAL
 
@@ -6324,13 +6324,13 @@ Los demás medios que produzcan convicción en el juzgador.
 
 La prueba confesional será personalísima y se desahogará conforme a las siguientes reglas:
 
-El oferente de la prueba podrá pedir que la contraparte se presente a declarar sobre los interrogatorios que, en el acto de la audiencia se formulen. De no comparecer el oferente se declarará desierta.
+I. El oferente de la prueba podrá pedir que la contraparte se presente a declarar sobre los interrogatorios que, en el acto de la audiencia se formulen. De no comparecer el oferente se declarará desierta.
 
 En caso de personas mayores de setenta años y de aquellas que se encuentren imposibilitadas para trasladarse al local del tribunal en razón de padecer una enfermedad legalmente comprobada, el personal autorizado del juzgado se trasladará al lugar que proporcione el absolvente a fin de efectuar la diligencia, misma que podrá realizarse en presencia de la otra parte, si asistiere. Para demostrar la imposibilidad física de comparecer al tribunal, será suficiente certificado médico que reúna las exigencias de la Ley General de Salud;
 
-Los interrogatorios podrán formularse libremente por la parte oferente o por su mandatario legal que esté facultado para articular posiciones. El juez, en el acto de la audiencia, examinará y calificará las preguntas, cuidando que estén articuladas en términos precisos, se refieran a hechos propios del declarante, sean objeto del debate, no sean insidiosas y no contengan más de un hecho; y,
+II. Los interrogatorios podrán formularse libremente por la parte oferente o por su mandatario legal que esté facultado para articular posiciones. El juez, en el acto de la audiencia, examinará y calificará las preguntas, cuidando que estén articuladas en términos precisos, se refieran a hechos propios del declarante, sean objeto del debate, no sean insidiosas y no contengan más de un hecho; y,
 
-Previo el apercibimiento correspondiente, en caso de que la persona que deba declarar no asista sin justa causa o no conteste las preguntas que se le formulen, de oficio se hará efectivo el apercibimiento y se tendrán por ciertos los hechos que la contraparte pretenda acreditar, salvo prueba en contrario.
+III. Previo el apercibimiento correspondiente, en caso de que la persona que deba declarar no asista sin justa causa o no conteste las preguntas que se le formulen, de oficio se hará efectivo el apercibimiento y se tendrán por ciertos los hechos que la contraparte pretenda acreditar, salvo prueba en contrario.
 
 La causa justificada de inasistencia se deberá proponer y decidir en la misma audiencia o, bien, podrá hacerse valer a más tardar al día siguiente, para dar margen a ello, se suspenderá la etapa de emisión de la sentencia. En este caso, el juez fijará día y hora en la que se desahogarán las pruebas aportadas al respecto, con las cuales se tendrá o no por justificada la inasistencia. De resultar probada y habiendo cesado la causa, señalará fecha para reanudar la audiencia de juicio, procediendo al desahogo de la confesional, pronunciando enseguida la sentencia.
 
@@ -6402,29 +6402,29 @@ Lo anterior es aplicable para el caso de que deba escucharse al menor, aun cuand
 
 Son instrumentos públicos:
 
-Los testimonios de las escrituras públicas otorgadas con arreglo a derecho y las escrituras originales;
+I. Los testimonios de las escrituras públicas otorgadas con arreglo a derecho y las escrituras originales;
 
-Los documentos auténticos, libros de actas, estatutos, registros y catastros que se hallen en los archivos públicos dependientes del Gobierno Federal, o de los particulares de los Estados, de los Ayuntamientos y del Distrito Federal;
+II. Los documentos auténticos, libros de actas, estatutos, registros y catastros que se hallen en los archivos públicos dependientes del Gobierno Federal, o de los particulares de los Estados, de los Ayuntamientos y del Distrito Federal;
 
-Los expedidos por funcionarios que desempeñen cargos públicos, en lo que se refiere al ejercicio de sus atribuciones;
+III. Los expedidos por funcionarios que desempeñen cargos públicos, en lo que se refiere al ejercicio de sus atribuciones;
 
-Las certificaciones de constancias existentes en los archivos parroquiales cotejadas por notario público;
+IV. Las certificaciones de constancias existentes en los archivos parroquiales cotejadas por notario público;
 
-Las certificaciones de actas del Registro Civil;
+V. Las certificaciones de actas del Registro Civil;
 
-Las actuaciones judiciales de toda especie;
+VI. Las actuaciones judiciales de toda especie;
 
-Las certificaciones de constancias existentes en los archivos públicos expedidas por funcionarios a quienes compete;
+VII. Las certificaciones de constancias existentes en los archivos públicos expedidas por funcionarios a quienes compete;
 
-Las ordenanzas, estatutos, reglamentos y actas de sociedades o asociaciones, universidades, siempre que estas últimas estuvieren aprobadas por el Gobierno Federal o de los Estados;
+VIII. Las ordenanzas, estatutos, reglamentos y actas de sociedades o asociaciones, universidades, siempre que estas últimas estuvieren aprobadas por el Gobierno Federal o de los Estados;
 
-Las certificaciones que expidieren las bolsas mercantiles o mineras autorizadas por la ley y las expedidas por corredores titulados con arreglo al Código de Comercio;
+IX. Las certificaciones que expidieren las bolsas mercantiles o mineras autorizadas por la ley y las expedidas por corredores titulados con arreglo al Código de Comercio;
 
-El registro que contenga el procedimiento oral;
+X. El registro que contenga el procedimiento oral;
 
-Los provenientes del extranjero que así se consideren por la Convención por la que se Suprime el Registro de Legalización de Documentos Públicos Extranjeros; y,
+XI. Los provenientes del extranjero que así se consideren por la Convención por la que se Suprime el Registro de Legalización de Documentos Públicos Extranjeros; y,
 
-Los demás a los que se reconozca ese carácter por la ley.
+XII. Los demás a los que se reconozca ese carácter por la ley.
 
 ###### Artículo 1021.
 
@@ -6524,11 +6524,11 @@ Las diligencias de desahogo de la prueba de reconocimiento o inspección judicia
 
 Después de la demanda y contestación, reconvención y contestación a la reconvención en su caso, y vistas de estas, no se admitirán al actor ni al demandado, respectivamente, otros documentos que los que se hallen en alguno de los casos siguientes:
 
-Ser de fecha posterior a dichos escritos;
+I. Ser de fecha posterior a dichos escritos;
 
-Los anteriores respecto de los cuales, protestando decir verdad, asevere la parte que los presente no haber tenido antes conocimiento de su existencia; y,
+II. Los anteriores respecto de los cuales, protestando decir verdad, asevere la parte que los presente no haber tenido antes conocimiento de su existencia; y,
 
-Los que no hayan sido posible adquirir con anterioridad por causas que no sean imputables a la parte interesada.
+III. Los que no hayan sido posible adquirir con anterioridad por causas que no sean imputables a la parte interesada.
 
 ###### Artículo 1041.
 
@@ -6560,15 +6560,15 @@ Toda sentencia debe fundarse en la ley, en los tratados internacionales y en la 
 
 Las sentencias deberán reunir las siguientes características:
 
-Claridad;
+I. Claridad;
 
-Precisión;
+II. Precisión;
 
-Fundamentación;
+III. Fundamentación;
 
-Motivación; y,
+IV. Motivación; y,
 
-Exhaustividad.
+V. Exhaustividad.
 
 ###### Artículo 1047.
 
@@ -6610,21 +6610,21 @@ Hay cosa juzgada cuando la sentencia ha causado ejecutoria por ministerio de ley
 
 Causan ejecutoria por ministerio de ley:
 
-Las sentencias de los jueces que no admiten ningún recurso;
+I. Las sentencias de los jueces que no admiten ningún recurso;
 
-Las sentencias de segunda instancia; y,
+II. Las sentencias de segunda instancia; y,
 
-Las que dirimen o resuelven una competencia.
+III. Las que dirimen o resuelven una competencia.
 
 ###### Artículo 1056.
 
 Causan ejecutoria por declaración judicial:
 
-Las sentencias consentidas expresamente por las partes o por sus representantes legítimos o por sus mandatarios con poder o cláusula especial;
+I. Las sentencias consentidas expresamente por las partes o por sus representantes legítimos o por sus mandatarios con poder o cláusula especial;
 
-Las sentencias que notificadas en forma, no se impugnen en el término señalado por la ley; y,
+II. Las sentencias que notificadas en forma, no se impugnen en el término señalado por la ley; y,
 
-La sentencia contra la que se ha interpuesto recurso, si se declaró inadmisible, o se desistió de este la parte o su mandatario con poder o cláusula especial.
+III. La sentencia contra la que se ha interpuesto recurso, si se declaró inadmisible, o se desistió de este la parte o su mandatario con poder o cláusula especial.
 
 ###### Artículo 1057.
 
@@ -6718,13 +6718,13 @@ La resolución que se dicte en el caso del artículo anterior, será apelable en
 
 Si la sentencia condena a la ejecución de un hecho, la entrega de una persona o la prestación de alguna cosa, el juez señalará al que fue condenado un plazo prudente para el cumplimiento, atendidas las circunstancias, si no estuviere fijado en la sentencia. Si pasado el plazo, el obligado no cumpliere, se observarán las reglas siguientes:
 
-Si el hecho fuere personal del obligado y no pudiere prestarse por otro, se le compelerá empleando los medios de apremio más eficaces, sin perjuicio del derecho para exigirle la responsabilidad civil;
+I. Si el hecho fuere personal del obligado y no pudiere prestarse por otro, se le compelerá empleando los medios de apremio más eficaces, sin perjuicio del derecho para exigirle la responsabilidad civil;
 
-Si el hecho pudiere prestarse por otro, el juez nombrará persona que lo ejecute a costa del obligado, en el término que le fije;
+II. Si el hecho pudiere prestarse por otro, el juez nombrará persona que lo ejecute a costa del obligado, en el término que le fije;
 
-Si el hecho consiste en el otorgamiento de un documento, lo hará el tribunal, en rebeldía del ejecutado o de su causahabiente; y,
+III. Si el hecho consiste en el otorgamiento de un documento, lo hará el tribunal, en rebeldía del ejecutado o de su causahabiente; y,
 
-Si el hecho consistiere en la entrega de alguna persona, finca o cosas, documentos, libros o papeles, se hará uso de los medios de apremio para obtener la entrega. En su caso, el juez intervendrá en el acto de posesión sobre bienes raíces y en la entrega de personas.
+IV. Si el hecho consistiere en la entrega de alguna persona, finca o cosas, documentos, libros o papeles, se hará uso de los medios de apremio para obtener la entrega. En su caso, el juez intervendrá en el acto de posesión sobre bienes raíces y en la entrega de personas.
 
 ###### Artículo 1078.
 
@@ -6784,11 +6784,11 @@ En todos los procedimientos relacionados con derechos de menores, adultos mayore
 
 Pueden apelar:
 
-El litigante si creyere haber recibido algún agravio;
+I. El litigante si creyere haber recibido algún agravio;
 
-Los terceros que hayan salido al juicio; y,
+II. Los terceros que hayan salido al juicio; y,
 
-Los demás interesados a quienes perjudique la resolución judicial.
+III. Los demás interesados a quienes perjudique la resolución judicial.
 
 ###### Artículo 1090.
 
@@ -6900,27 +6900,27 @@ La acumulación de juicios orales en los casos que no se discutan derechos de me
 
 La acumulación procede:
 
-Cuando la sentencia que deba dictarse en uno de los juicios cuya acumulación se pida, produzca excepción de cosa juzgada en otro;
+I. Cuando la sentencia que deba dictarse en uno de los juicios cuya acumulación se pida, produzca excepción de cosa juzgada en otro;
 
-Cuando en juzgado competente exista pendiente asunto sobre lo mismo que sea objeto del que después se hubiere promovido; y,
+II. Cuando en juzgado competente exista pendiente asunto sobre lo mismo que sea objeto del que después se hubiere promovido; y,
 
-Cuando siguiéndose separadamente los juicios se divida la continencia de la causa.
+III. Cuando siguiéndose separadamente los juicios se divida la continencia de la causa.
 
 ###### Artículo 1112.
 
 Se considera dividida la continencia de la causa:
 
-Cuando exista entre los dos juicios, identidad de personas, cosas o acciones;
+I. Cuando exista entre los dos juicios, identidad de personas, cosas o acciones;
 
-Cuando exista identidad de personas y cosas, aun cuando la acción sea diversa;
+II. Cuando exista identidad de personas y cosas, aun cuando la acción sea diversa;
 
-Cuando exista identidad de personas y acciones, aun cuando las cosas sean distintas;
+III. Cuando exista identidad de personas y acciones, aun cuando las cosas sean distintas;
 
-Cuando las acciones provengan de una misma causa, aunque se den contra muchos y exista, por consiguiente, diversidad de personas;
+IV. Cuando las acciones provengan de una misma causa, aunque se den contra muchos y exista, por consiguiente, diversidad de personas;
 
-Cuando exista identidad de acciones y de cosas, aunque las personas sean diversas; y,
+V. Cuando exista identidad de acciones y de cosas, aunque las personas sean diversas; y,
 
-Cuando las acciones provengan de una misma causa, aunque sean diversas las cosas.
+VI. Cuando las acciones provengan de una misma causa, aunque sean diversas las cosas.
 
 ###### Artículo 1113.
 
@@ -6974,11 +6974,11 @@ A la solicitud promovida puede oponerse también cualquiera que tenga derecho, p
 
 Se oirá precisamente al ministerio público:
 
-Cuando se refiera a la persona, bienes o derechos de menores de edad o personas con discapacidad;
+I. Cuando se refiera a la persona, bienes o derechos de menores de edad o personas con discapacidad;
 
-Cuando tenga relación con los derechos o bienes de un ausente; y,
+II. Cuando tenga relación con los derechos o bienes de un ausente; y,
 
-En los demás casos que lo prevengan las leyes.
+III. En los demás casos que lo prevengan las leyes.
 
 ###### Artículo 1122.
 
@@ -6998,21 +6998,21 @@ El juez sobreseerá de plano las diligencias de jurisdicción voluntaria que se 
 
 Se tramitarán en jurisdicción voluntaria los asuntos relativos a:
 
-Consignación de alimentos;
+I. Consignación de alimentos;
 
-Acreditación de hechos;
+II. Acreditación de hechos;
 
-Estado de interdicción y nombramiento de tutores y curadores;
+III. Estado de interdicción y nombramiento de tutores y curadores;
 
-Suplencia del consentimiento de ascendientes o tutores para contraer matrimonio;
+IV. Suplencia del consentimiento de ascendientes o tutores para contraer matrimonio;
 
-Habilitaciones para comparecer a juicio;
+V. Habilitaciones para comparecer a juicio;
 
-Depósito de personas;
+VI. Depósito de personas;
 
-Venta de bienes de menores de edad, personas con discapacidad y ausentes y transacción sobre sus derechos; y,
+VII. Venta de bienes de menores de edad, personas con discapacidad y ausentes y transacción sobre sus derechos; y,
 
-Todos los demás asuntos que la ley prevea deben ser tramitados por esta vía.
+VIII. Todos los demás asuntos que la ley prevea deben ser tramitados por esta vía.
 
 ###### Artículo 1126.
 
@@ -7088,15 +7088,15 @@ Ninguna tutela puede conferirse sin que previamente se declare la minoría de ed
 
 La declaración de estado de minoría de edad o discapacidad puede pedirse:
 
-Por el mismo menor si ha cumplido dieciséis años;
+I. Por el mismo menor si ha cumplido dieciséis años;
 
-Por su cónyuge;
+II. Por su cónyuge;
 
-Por sus parientes;
+III. Por sus parientes;
 
-Por las personas con quienes haya vivido; y,
+IV. Por las personas con quienes haya vivido; y,
 
-Por el ministerio público.
+V. Por el ministerio público.
 
 De no hacerlo, serán responsables de los daños y perjuicios que se causen con motivo de su omisión.
 
@@ -7134,11 +7134,11 @@ En este será oída la persona con posible discapacidad a través del tutor inte
 
 En caso de oposición, el juez dictará las siguientes medidas:
 
-Nombrar tutor o curador interinos, sujetándose a las disposiciones de este capítulo;
+I. Nombrar tutor o curador interinos, sujetándose a las disposiciones de este capítulo;
 
-Poner los bienes de la persona con posible discapacidad bajo la administración del tutor interino; y los de la sociedad conyugal, bajo la administración del otro cónyuge; y,
+II. Poner los bienes de la persona con posible discapacidad bajo la administración del tutor interino; y los de la sociedad conyugal, bajo la administración del otro cónyuge; y,
 
-Proveer legalmente lo concerniente a la patria potestad o tutela de las personas que tuviere bajo su guarda la persona con posible discapacidad.
+III. Proveer legalmente lo concerniente a la patria potestad o tutela de las personas que tuviere bajo su guarda la persona con posible discapacidad.
 
 Las que subsistirán hasta en tanto se determine mediante sentencia firme si existe o no discapacidad y en su caso, se designe tutor y se le discierna en el cargo.
 
@@ -7146,17 +7146,17 @@ Las que subsistirán hasta en tanto se determine mediante sentencia firme si exi
 
 En el procedimiento especial oral, derivado de la oposición a la solicitud de declaración de minoría de edad o interdicción, se observarán las siguientes reglas:
 
-Mientras no se pronuncie sentencia irrevocable, la tutela interina debe limitarse a los actos de mera protección a la persona con discapacidad y conservación de sus bienes. Si ocurriere urgente necesidad de otros actos, el tutor interino podrá obrar prudentemente, previa autorización judicial;
+I. Mientras no se pronuncie sentencia irrevocable, la tutela interina debe limitarse a los actos de mera protección a la persona con discapacidad y conservación de sus bienes. Si ocurriere urgente necesidad de otros actos, el tutor interino podrá obrar prudentemente, previa autorización judicial;
 
-El estado de interdicción puede demostrarse con los diversos medios de prueba legalmente previstos; pero en todo caso, a petición de parte o de oficio, se desahogará prueba pericial. El tutor puede nombrar un médico para que lo asesore en el desahogo de la prueba;
+II. El estado de interdicción puede demostrarse con los diversos medios de prueba legalmente previstos; pero en todo caso, a petición de parte o de oficio, se desahogará prueba pericial. El tutor puede nombrar un médico para que lo asesore en el desahogo de la prueba;
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2016*
 
-El que promueva dolosamente la declaratoria de minoría de edad o de interdicción o se oponga de igual manera a esta, será sancionado penalmente por los delitos que resulten, y sin perjuicio de la responsabilidad civil en que incurra, deberá pagar además multa de cien a doscientas veces el valor diario de la Unidad de Medida y Actualización, que se distribuirá por mitad entre la persona presuntamente con discapacidad y el tutor interino, si se hubiere designado, en caso contrario, solamente a favor de aquella;
+III. El que promueva dolosamente la declaratoria de minoría de edad o de interdicción o se oponga de igual manera a esta, será sancionado penalmente por los delitos que resulten, y sin perjuicio de la responsabilidad civil en que incurra, deberá pagar además multa de cien a doscientas veces el valor diario de la Unidad de Medida y Actualización, que se distribuirá por mitad entre la persona presuntamente con discapacidad y el tutor interino, si se hubiere designado, en caso contrario, solamente a favor de aquella;
 
-La sentencia en que se decida lo correspondiente a la oposición, se ocupará a su vez de la declaratoria solicitada; y,
+IV. La sentencia en que se decida lo correspondiente a la oposición, se ocupará a su vez de la declaratoria solicitada; y,
 
-Luego que cause ejecutoria la sentencia que determine la minoría de edad o interdicción, se llamará al ejercicio de la tutela a la persona a quien corresponda, conforme a la ley, o se hará el nombramiento de tutor.
+V. Luego que cause ejecutoria la sentencia que determine la minoría de edad o interdicción, se llamará al ejercicio de la tutela a la persona a quien corresponda, conforme a la ley, o se hará el nombramiento de tutor.
 
 Cuando el cargo de tutor definitivo deba recaer en el tutor interino, bastará confirmar el nombramiento anterior; lo mismo se observará para el nombramiento de curador definitivo.
 
@@ -7236,15 +7236,15 @@ En los juzgados de primera instancia habrá un registro, al que se agregará cop
 
 El último día hábil de cada año, los jueces examinarán dicho registro y el expediente respectivo, y con base en la situación que guarde, de oficio y con audiencia del ministerio público, decretarán las medidas que correspondan, así como las siguientes:
 
-Si resultare haber fallecido algún tutor, harán que sea reemplazado con apego a la ley;
+I. Si resultare haber fallecido algún tutor, harán que sea reemplazado con apego a la ley;
 
-Si procedente de cualquier enajenación hubiere alguna suma depositada para darle destino determinado, harán que desde luego tengan cumplido efecto las prescripciones de este Código;
+II. Si procedente de cualquier enajenación hubiere alguna suma depositada para darle destino determinado, harán que desde luego tengan cumplido efecto las prescripciones de este Código;
 
-Exigirán también que rindan cuentas los tutores que deben darla y que por cualquier motivo no hayan cumplido con la prescripción expresa del artículo 580 de este Código;
+III. Exigirán también que rindan cuentas los tutores que deben darla y que por cualquier motivo no hayan cumplido con la prescripción expresa del artículo 580 de este Código;
 
-Obligarán a los tutores a que depositen en el establecimiento público destinado al efecto, el remanente de las rentas o productos del caudal de las personas con discapacidad, después de cubiertas las sumas señaladas en los artículos 555, 556 y 567 de este Código y de pagado el tanto por ciento de la administración; y,
+IV. Obligarán a los tutores a que depositen en el establecimiento público destinado al efecto, el remanente de las rentas o productos del caudal de las personas con discapacidad, después de cubiertas las sumas señaladas en los artículos 555, 556 y 567 de este Código y de pagado el tanto por ciento de la administración; y,
 
-Pedirán al efecto las noticias que estimen necesarias del estado en que se halle la gestión de la tutela, y adoptarán las medidas que juzguen convenientes para evitar los abusos y remediar los que puedan haberse cometido.
+V. Pedirán al efecto las noticias que estimen necesarias del estado en que se halle la gestión de la tutela, y adoptarán las medidas que juzguen convenientes para evitar los abusos y remediar los que puedan haberse cometido.
 
 ###### Artículo 1164.
 
@@ -7254,9 +7254,9 @@ Las cuentas de la tutela deben ser acompañadas de sus documentos justificativos
 
 Son justificantes del gasto:
 
-La autorización para hacer el gasto contenido en cada partida, sea la general dada al principio de la administración, o la especial; y,
+I. La autorización para hacer el gasto contenido en cada partida, sea la general dada al principio de la administración, o la especial; y,
 
-El documento que pruebe que realmente se hizo el gasto.
+II. El documento que pruebe que realmente se hizo el gasto.
 
 ###### Artículo 1165.
 
@@ -7360,11 +7360,11 @@ Toda situación que amerite contienda entre los interesados a que se refiere el 
 
 Se necesita la habilitación para iniciar un juicio, cuando a los menores de edad se les cause un grave perjuicio de no promoverse la demanda, siempre y cuando:
 
-Los que ejercen la patria potestad estén ausentes;
+I. Los que ejercen la patria potestad estén ausentes;
 
-Se ignore su paradero; o,
+II. Se ignore su paradero; o,
 
-Se nieguen a presentarla.
+III. Se nieguen a presentarla.
 
 ###### Artículo 1186.
 
@@ -7386,13 +7386,13 @@ La función de la persona autorizada, será exclusivamente intervenir en el juic
 
 Podrá decretarse el depósito de:
 
-Menores de edad o personas con discapacidad, que sean objeto de violencia familiar por sus padres, tutores o aquellos que los tengan bajo su cuidado, o reciban de ellos ejemplos perniciosos a juicio del juez, o los obliguen a cometer actos contrarios a las leyes;
+I. Menores de edad o personas con discapacidad, que sean objeto de violencia familiar por sus padres, tutores o aquellos que los tengan bajo su cuidado, o reciban de ellos ejemplos perniciosos a juicio del juez, o los obliguen a cometer actos contrarios a las leyes;
 
-Adultos mayores que sean víctimas de violencia familiar;
+II. Adultos mayores que sean víctimas de violencia familiar;
 
-Huérfanos menores de edad o personas con discapacidad que queden en el abandono por la muerte, ausencia o imposibilidad de quien los tenga a su cargo; y,
+III. Huérfanos menores de edad o personas con discapacidad que queden en el abandono por la muerte, ausencia o imposibilidad de quien los tenga a su cargo; y,
 
-(DEROGADA, P.O. 23 DE JUNIO DE 2016)
+IV. (DEROGADA, P.O. 23 DE JUNIO DE 2016)
 
 ###### Artículo 1190.
 
@@ -7454,15 +7454,15 @@ Inmediatamente que tuviere noticia el juez de que algún huérfano menor de edad
 
 Será necesaria licencia judicial para la venta de los bienes que pertenezcan a menores de edad y personas con discapacidad que correspondan a alguna de las clases siguientes:
 
-Bienes raíces;
+I. Bienes raíces;
 
-Derechos reales sobre muebles;
+II. Derechos reales sobre muebles;
 
-Derechos de copropiedad;
+III. Derechos de copropiedad;
 
-Alhajas y muebles preciosos; y,
+IV. Alhajas y muebles preciosos; y,
 
-Acciones o partes sociales de sociedades civiles o mercantiles y títulos de renta.
+V. Acciones o partes sociales de sociedades civiles o mercantiles y títulos de renta.
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2016*
 
@@ -7650,19 +7650,19 @@ Los efectos que produzcan estarán regidos por lo dispuesto en este Código y de
 
 Las sentencias y resoluciones judiciales en materia familiar dictadas en el extranjero, podrán tener fuerza de ejecución si cumplen con las siguientes condiciones:
 
-Que se hayan dictado a consecuencia del ejercicio de una acción del estado civil;
+I. Que se hayan dictado a consecuencia del ejercicio de una acción del estado civil;
 
-Que el juez o tribunal sentenciador haya tenido competencia para conocer y juzgar el asunto de acuerdo con las reglas reconocidas en la esfera internacional que sean compatibles con las adoptadas por este Código. El juez o tribunal sentenciador extranjero no tiene competencia cuando exista en los actos jurídicos de que devenga la resolución que se pretenda ejecutar, una cláusula de sometimiento únicamente a la jurisdicción de tribunales mexicanos;
+II. Que el juez o tribunal sentenciador haya tenido competencia para conocer y juzgar el asunto de acuerdo con las reglas reconocidas en la esfera internacional que sean compatibles con las adoptadas por este Código. El juez o tribunal sentenciador extranjero no tiene competencia cuando exista en los actos jurídicos de que devenga la resolución que se pretenda ejecutar, una cláusula de sometimiento únicamente a la jurisdicción de tribunales mexicanos;
 
-Que haya sido emplazado personalmente el demandado para ocurrir al juicio;
+III. Que haya sido emplazado personalmente el demandado para ocurrir al juicio;
 
-Que tenga el carácter de cosa juzgada en el país en que fueron dictadas, o que no exista recurso ordinario en su contra;
+IV. Que tenga el carácter de cosa juzgada en el país en que fueron dictadas, o que no exista recurso ordinario en su contra;
 
-Que la acción que le dio origen no sea materia de juicio que esté pendiente entre las mismas partes ante tribunales mexicanos y en el cual hubiere prevenido el tribunal mexicano o cuando menos que el exhorto o carta rogatoria para emplazar hubieren sido tramitados y entregados a la Secretaría de Relaciones Exteriores o a las autoridades del Estado donde deba practicarse el emplazamiento. La misma regla se aplicará cuando se hubiera dictado sentencia definitiva;
+V. Que la acción que le dio origen no sea materia de juicio que esté pendiente entre las mismas partes ante tribunales mexicanos y en el cual hubiere prevenido el tribunal mexicano o cuando menos que el exhorto o carta rogatoria para emplazar hubieren sido tramitados y entregados a la Secretaría de Relaciones Exteriores o a las autoridades del Estado donde deba practicarse el emplazamiento. La misma regla se aplicará cuando se hubiera dictado sentencia definitiva;
 
-Que lo resuelto no sea contrario al orden público en el Estado; y,
+VI. Que lo resuelto no sea contrario al orden público en el Estado; y,
 
-Que llenen los requisitos para ser considerados como auténticos.
+VII. Que llenen los requisitos para ser considerados como auténticos.
 
 No obstante el cumplimiento de las anteriores condiciones, el tribunal podrá negar la ejecución si se probara que en el país de origen no se ejecutan sentencias o resoluciones judiciales en casos análogos.
 
@@ -7670,13 +7670,13 @@ No obstante el cumplimiento de las anteriores condiciones, el tribunal podrá ne
 
 El exhorto del juez o tribunal requirente deberá acompañarse de la siguiente documentación:
 
-Copia auténtica de la sentencia o resolución jurisdiccional;
+I. Copia auténtica de la sentencia o resolución jurisdiccional;
 
-Copia auténtica de las constancias que acrediten que se cumplió con las condiciones previstas en las fracciones III y IV del artículo anterior;
+II. Copia auténtica de las constancias que acrediten que se cumplió con las condiciones previstas en las fracciones III y IV del artículo anterior;
 
-Las traducciones al idioma español que sean necesarias al efecto; y,
+III. Las traducciones al idioma español que sean necesarias al efecto; y,
 
-Que el ejecutante haya señalado domicilio para oír notificaciones en el lugar del tribunal de la ejecución.
+IV. Que el ejecutante haya señalado domicilio para oír notificaciones en el lugar del tribunal de la ejecución.
 
 ###### Artículo 1241.
 
@@ -7712,17 +7712,17 @@ Publíquese en el Periódico Oficial del Gobierno Constitucional del Estado de M
 
 El presente Código iniciará su vigencia, en la forma y términos que a continuación se precisan:
 
-El día hábil siguiente a los sesenta días naturales al de su publicación, en los distritos judiciales de Ario, Arteaga, Coahuayana, Coalcomán, Huetamo y Tanhuato;
+a) El día hábil siguiente a los sesenta días naturales al de su publicación, en los distritos judiciales de Ario, Arteaga, Coahuayana, Coalcomán, Huetamo y Tanhuato;
 
-El día hábil siguiente a los ciento veinte días naturales al de su publicación, en los distritos judiciales de Hidalgo, Jiquilpan, Puruándiro, Sahuayo, Tacámbaro, Zacapu y Zinapécuaro;
+b) El día hábil siguiente a los ciento veinte días naturales al de su publicación, en los distritos judiciales de Hidalgo, Jiquilpan, Puruándiro, Sahuayo, Tacámbaro, Zacapu y Zinapécuaro;
 
-El día hábil siguiente a los ciento ochenta días naturales al de su publicación, en los distritos judiciales de Apatzingán, La Piedad, Lázaro Cárdenas, Los Reyes, Maravatío, Pátzcuaro y Zitácuaro;
+c) El día hábil siguiente a los ciento ochenta días naturales al de su publicación, en los distritos judiciales de Apatzingán, La Piedad, Lázaro Cárdenas, Los Reyes, Maravatío, Pátzcuaro y Zitácuaro;
 
-El día hábil siguiente a los doscientos cuarenta días naturales al de su publicación, en el distrito judicial de Uruapan;
+d) El día hábil siguiente a los doscientos cuarenta días naturales al de su publicación, en el distrito judicial de Uruapan;
 
-El día hábil siguiente a los trescientos días naturales al de su publicación, en el distrito judicial de Zamora; y,
+e) El día hábil siguiente a los trescientos días naturales al de su publicación, en el distrito judicial de Zamora; y,
 
-El día hábil siguiente a los trescientos sesenta días naturales al de su publicación, en el distrito judicial de Morelia.
+f) El día hábil siguiente a los trescientos sesenta días naturales al de su publicación, en el distrito judicial de Morelia.
 
 **Transitorio TERCERO.**
 

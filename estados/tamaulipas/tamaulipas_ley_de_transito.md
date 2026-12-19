@@ -37,7 +37,7 @@ Asimismo, se entenderá por:
 
 *REFORMADO, P.O. 28 DE MAYO DE 2024*
 
-Agente de Tránsito.- La persona servidora pública municipal a cargo de la vigilancia del tránsito de vehículos y personas, en su calidad de Policía Preventivo de Tránsito, en términos de la Ley de Seguridad Pública para el Estado de Tamaulipas;
+a) Agente de Tránsito.- La persona servidora pública municipal a cargo de la vigilancia del tránsito de vehículos y personas, en su calidad de Policía Preventivo de Tránsito, en términos de la Ley de Seguridad Pública para el Estado de Tamaulipas;
 
 *ADICIONADO, P.O. 8 DE JULIO DE 2025*
 
@@ -45,11 +45,11 @@ aa) Depósito de vehículos.- Es el lugar para la guarda y custodia en locales a
 
 *ADICIONADO, P.O. 28 DE MAYO DE 2024*
 
-Guardia de Tránsito Estatal.- La persona integrante de la Dirección de Tránsito Estatal a cargo de la vigilancia del tránsito de vehículos y personas, autorizada para expedir y firmar las boletas de sanción con motivo de infracciones a las disposiciones en materia de tránsito, captadas mediante sistemas tecnológicos y equipos electrónicos portátiles;
+b) Guardia de Tránsito Estatal.- La persona integrante de la Dirección de Tránsito Estatal a cargo de la vigilancia del tránsito de vehículos y personas, autorizada para expedir y firmar las boletas de sanción con motivo de infracciones a las disposiciones en materia de tránsito, captadas mediante sistemas tecnológicos y equipos electrónicos portátiles;
 
 *REFORMADO, P.O. 28 DE MAYO DE 2024*
 
-Infracción.- Es la consecuencia directa e inmediata, imputable a un conductor, persona peatona o pasajero que trasgreda alguna disposición de Tránsito, por la que le deriva una sanción, que podrá ser registrada manualmente en una boleta oficial o en el dispositivo electrónico que se disponga para tal fin;
+c) Infracción.- Es la consecuencia directa e inmediata, imputable a un conductor, persona peatona o pasajero que trasgreda alguna disposición de Tránsito, por la que le deriva una sanción, que podrá ser registrada manualmente en una boleta oficial o en el dispositivo electrónico que se disponga para tal fin;
 
 *ADICIONADO, P.O. 8 DE JULIO DE 2025*
 
@@ -57,27 +57,27 @@ cc) Licencia digital.- Documento electrónico para consulta en línea, a través
 
 *REFORMADO, P.O. 28 DE MAYO DE 2024*
 
-Pasajero.- Persona que se encuentra a bordo de un vehículo automotor y no es el conductor;
+d) Pasajero.- Persona que se encuentra a bordo de un vehículo automotor y no es el conductor;
 
 *REFORMADO, P.O. 28 DE MAYO DE 2024*
 
-Persona Peatona.- Persona que transita por la vía, a pie o que por su condición de discapacidad o de movilidad limitada utilizan ayudas técnicas para desplazarse, incluye menores de 12 años a bordo de un vehículo no motorizado;
+e) Persona Peatona.- Persona que transita por la vía, a pie o que por su condición de discapacidad o de movilidad limitada utilizan ayudas técnicas para desplazarse, incluye menores de 12 años a bordo de un vehículo no motorizado;
 
 *ADICIONADO, P.O. 28 DE MAYO DE 2024*
 
-Persona usuaria.- La persona que realiza desplazamientos haciendo uso del sistema de movilidad;
+f) Persona usuaria.- La persona que realiza desplazamientos haciendo uso del sistema de movilidad;
 
 *ADICIONADO, P.O. 28 DE MAYO DE 2024*
 
-Personas usuarias de vehículos no motorizados.- Persona que realiza desplazamientos en vehículo no motorizado de tracción humana; incluye a aquellos asistidos por motor de baja potencia, que desarrolla velocidades no mayores a veinticinco kilómetros por hora, y los que son utilizados por personas con discapacidad;
+g) Personas usuarias de vehículos no motorizados.- Persona que realiza desplazamientos en vehículo no motorizado de tracción humana; incluye a aquellos asistidos por motor de baja potencia, que desarrolla velocidades no mayores a veinticinco kilómetros por hora, y los que son utilizados por personas con discapacidad;
 
 *REFORMADO, P.O. 28 DE MAYO DE 2024*
 
-Secretaría.- La Secretaría de Seguridad Pública;
+h) Secretaría.- La Secretaría de Seguridad Pública;
 
 *ADICIONADO, P.O. 28 DE MAYO DE 2024*
 
-Secretaría de Finanzas.- La Secretaría de Finanzas;
+i) Secretaría de Finanzas.- La Secretaría de Finanzas;
 
 *ADICIONADO, P.O. 8 DE JULIO DE 2025*
 
@@ -85,15 +85,15 @@ ii) Servicios auxiliares.- Al que hace referencia el artículo 4, fracción XXII
 
 *ADICIONADO, P.O. 28 DE MAYO DE 2024*
 
-Sistema de movilidad.- Conjunto de elementos y recursos relacionados directa o indirectamente con el tránsito y la movilidad, cuya estructura e interacción permiten el desplazamiento de personas, bienes y mercancías en el espacio público;
+j) Sistema de movilidad.- Conjunto de elementos y recursos relacionados directa o indirectamente con el tránsito y la movilidad, cuya estructura e interacción permiten el desplazamiento de personas, bienes y mercancías en el espacio público;
 
 *ADICIONADO, P.O. 28 DE MAYO DE 2024*
 
-Vías estatales de comunicación.- Los caminos, carreteras y puentes en términos de la Ley de Caminos del Estado de Tamaulipas; y
+k) Vías estatales de comunicación.- Los caminos, carreteras y puentes en términos de la Ley de Caminos del Estado de Tamaulipas; y
 
 *REFORMADO, P.O. 24 DE MARZO DE 2026*
 
-Zona privada de acceso público.- Son todos aquéllos sitios en los que aun siendo propiedad privada, es factible que pueda transitar por éste cualquier persona o vehículo automotor, de tracción humana o animal, incluidos los accesos, estacionamientos, camellones, glorietas, puentes, banquetas y toda aquella obra de infraestructura o instalación que sea susceptible de favorecer el tránsito de vehículos o personas, ya sea en tiendas departamentales, de autoservicio o en colonias, fraccionamientos o asentamientos humanos de índole reservada o privada, y respecto de los cuales exista convenio o autorización expresa del propietario para su regulación como vía pública.
+l) Zona privada de acceso público.- Son todos aquéllos sitios en los que aun siendo propiedad privada, es factible que pueda transitar por éste cualquier persona o vehículo automotor, de tracción humana o animal, incluidos los accesos, estacionamientos, camellones, glorietas, puentes, banquetas y toda aquella obra de infraestructura o instalación que sea susceptible de favorecer el tránsito de vehículos o personas, ya sea en tiendas departamentales, de autoservicio o en colonias, fraccionamientos o asentamientos humanos de índole reservada o privada, y respecto de los cuales exista convenio o autorización expresa del propietario para su regulación como vía pública.
 
 ###### Artículo 3º.
 
@@ -103,43 +103,43 @@ La aplicación de la presente ley compete al titular del Ejecutivo del Estado po
 
 Al efecto, al titular del Ejecutivo del Estado le compete:
 
-Establecer y ejecutar los lineamientos de tránsito y vialidad en los caminos y carreteras de circunscripción estatal;
+I. Establecer y ejecutar los lineamientos de tránsito y vialidad en los caminos y carreteras de circunscripción estatal;
 
-Transmitir a las autoridades municipales de tránsito, las órdenes y disposiciones que correspondan en términos del segundo párrafo del artículo 136 de la Constitución Política del Estado de Tamaulipas;
+II. Transmitir a las autoridades municipales de tránsito, las órdenes y disposiciones que correspondan en términos del segundo párrafo del artículo 136 de la Constitución Política del Estado de Tamaulipas;
 
 *REFORMADA, P.O. 9 DE ENERO DE 2019*
 
-Celebrar convenios con los municipios del Estado, con otros Estados o con la Federación, para el mejor cumplimiento de esta ley;
+III. Celebrar convenios con los municipios del Estado, con otros Estados o con la Federación, para el mejor cumplimiento de esta ley;
 
 *ADICIONADA, P.O. 9 DE ENERO DE 2019*
 
-Elaborar y colocar, de acuerdo con las Normas Oficiales Mexicanas aplicables, señalética vial preventiva en las zonas urbanas y rurales de su jurisdicción; y
+IV. Elaborar y colocar, de acuerdo con las Normas Oficiales Mexicanas aplicables, señalética vial preventiva en las zonas urbanas y rurales de su jurisdicción; y
 
 *REUBICADA, P.O. 9 DE ENERO DE 2019*
 
-Las demás atribuciones que ésta y otras disposiciones legales le asignen.
+V. Las demás atribuciones que ésta y otras disposiciones legales le asignen.
 
 A los Ayuntamientos del Estado les compete:
 
-Organizar y ejercer, en los términos de la Constitución General de la República, la propia del Estado de Tamaulipas y de esta ley, la función pública de tránsito y vialidad;
+I. Organizar y ejercer, en los términos de la Constitución General de la República, la propia del Estado de Tamaulipas y de esta ley, la función pública de tránsito y vialidad;
 
-Aprobar, en términos constitucionales y legales, los reglamentos, circulares y demás disposiciones legales de observancia general en materia de tránsito y vialidad, de aplicación en su propia circunscripción. Al efecto, considerará las circunstancias que imperen en su circunscripción, los medios y recursos para su atención responsable y la implementación de los dispositivos que considere necesarios para ello, tratando de privilegiar el orden y la seguridad de sus habitantes;
+II. Aprobar, en términos constitucionales y legales, los reglamentos, circulares y demás disposiciones legales de observancia general en materia de tránsito y vialidad, de aplicación en su propia circunscripción. Al efecto, considerará las circunstancias que imperen en su circunscripción, los medios y recursos para su atención responsable y la implementación de los dispositivos que considere necesarios para ello, tratando de privilegiar el orden y la seguridad de sus habitantes;
 
-Emitir los manuales y reglamentos internos de tránsito municipal que considere necesarios;
+III. Emitir los manuales y reglamentos internos de tránsito municipal que considere necesarios;
 
-Establecer y ejecutar los lineamientos de tránsito y vialidad en las vías públicas de comunicación de su circunscripción;
+IV. Establecer y ejecutar los lineamientos de tránsito y vialidad en las vías públicas de comunicación de su circunscripción;
 
 *REFORMADA, P.O. 9 DE ENERO DE 2019*
 
-Celebrar convenios con la Federación, con el Estado u otros municipios del Estado o de otros Estados, cumpliendo los términos constitucionales o legales que correspondan, para el mejor cumplimiento de esta ley o de sus disposiciones reglamentarias municipales;
+V. Celebrar convenios con la Federación, con el Estado u otros municipios del Estado o de otros Estados, cumpliendo los términos constitucionales o legales que correspondan, para el mejor cumplimiento de esta ley o de sus disposiciones reglamentarias municipales;
 
 *ADICIONADA, P.O. 9 DE ENERO DE 2019*
 
-Elaborar y colocar, de acuerdo con las Normas Oficiales Mexicanas aplicables, señalética vial preventiva en las áreas urbanas y rurales de su jurisdicción, de manera general, y en particular en las zonas escolares, hospitalarias o de salud, recreativas y comerciales; y
+VI. Elaborar y colocar, de acuerdo con las Normas Oficiales Mexicanas aplicables, señalética vial preventiva en las áreas urbanas y rurales de su jurisdicción, de manera general, y en particular en las zonas escolares, hospitalarias o de salud, recreativas y comerciales; y
 
 *REUBICADA, P.O. 9 DE ENERO DE 2019*
 
-Las demás atribuciones que ésta y otras disposiciones legales les asignen.
+VII. Las demás atribuciones que ésta y otras disposiciones legales les asignen.
 
 ###### Artículo 3° Bis.
 
@@ -147,47 +147,47 @@ Las demás atribuciones que ésta y otras disposiciones legales les asignen.
 
 A la persona titular de la Secretaría de Seguridad Pública a través de la Dirección de Tránsito Estatal, le compete:
 
-Vigilar la observancia y aplicación de la ley de la materia, de los acuerdos y convenios que se suscriban, así como de las disposiciones de carácter administrativo que emanen de esos ordenamientos en materia de competencia estatal;
+I. Vigilar la observancia y aplicación de la ley de la materia, de los acuerdos y convenios que se suscriban, así como de las disposiciones de carácter administrativo que emanen de esos ordenamientos en materia de competencia estatal;
 
-Dictar las medidas conducentes para la administración, vigilancia y control del tránsito en las vías públicas de jurisdicción estatal;
+II. Dictar las medidas conducentes para la administración, vigilancia y control del tránsito en las vías públicas de jurisdicción estatal;
 
-Proporcionar asesoría en materia de tránsito a los ayuntamientos que lo soliciten;
+III. Proporcionar asesoría en materia de tránsito a los ayuntamientos que lo soliciten;
 
-Ejecutar, supervisar y controlar las actividades de tránsito;
+IV. Ejecutar, supervisar y controlar las actividades de tránsito;
 
-Coordinar y supervisar las actividades de los elementos de la Guardia Estatal de Tránsito y de Vialidad;
+V. Coordinar y supervisar las actividades de los elementos de la Guardia Estatal de Tránsito y de Vialidad;
 
-En el ámbito de su competencia, aplicar infracciones derivadas de la Ley de Tránsito y su Reglamento, y supervisar el pago de las mismas y de los derechos por servicios al público;
+VI. En el ámbito de su competencia, aplicar infracciones derivadas de la Ley de Tránsito y su Reglamento, y supervisar el pago de las mismas y de los derechos por servicios al público;
 
-Controlar la vigilancia del tránsito vehicular en vías públicas de jurisdicción del Estado, así como en las convenidas y coordinadas con los municipios y la Federación;
+VII. Controlar la vigilancia del tránsito vehicular en vías públicas de jurisdicción del Estado, así como en las convenidas y coordinadas con los municipios y la Federación;
 
-Opinar respecto del señalamiento de tránsito en las vías públicas;
+VIII. Opinar respecto del señalamiento de tránsito en las vías públicas;
 
-Establecer las restricciones para el tránsito de vehículos en las vías públicas de jurisdicción estatal, así como proponer en las convenidas y coordinadas con los municipios y la Federación con el propósito de mejorar la circulación, preservar el ambiente y salvaguardar la seguridad de las personas, sus bienes y el orden público;
+IX. Establecer las restricciones para el tránsito de vehículos en las vías públicas de jurisdicción estatal, así como proponer en las convenidas y coordinadas con los municipios y la Federación con el propósito de mejorar la circulación, preservar el ambiente y salvaguardar la seguridad de las personas, sus bienes y el orden público;
 
-Inspeccionar y vigilar el salvamento, arrastre y traslado que realice el concesionario o permisionario que efectúe la prestación de los servicios auxiliares;
+X. Inspeccionar y vigilar el salvamento, arrastre y traslado que realice el concesionario o permisionario que efectúe la prestación de los servicios auxiliares;
 
-Proponer los depósitos de vehículos que cuenten con concesión o permiso como lo establece la Ley de Transporte del Estado para que (sic) prestar los servicios auxiliares, en los vehículos que tengan que ser retirados de la circulación por motivo de sanciones administrativas;
+XI. Proponer los depósitos de vehículos que cuenten con concesión o permiso como lo establece la Ley de Transporte del Estado para que (sic) prestar los servicios auxiliares, en los vehículos que tengan que ser retirados de la circulación por motivo de sanciones administrativas;
 
-Apoyar y supervisar la capacitación de los aspirantes y de los integrantes de la Guardia de Tránsito Estatal;
+XII. Apoyar y supervisar la capacitación de los aspirantes y de los integrantes de la Guardia de Tránsito Estatal;
 
-Programar, apoyar y encauzar la educación vial;
+XIII. Programar, apoyar y encauzar la educación vial;
 
-Auxiliar a las autoridades judiciales y administrativas, tanto federales como estatales y municipales, así como militares, para el cumplimiento de sus determinaciones, siempre que lo requieran y sean procedentes;
+XIV. Auxiliar a las autoridades judiciales y administrativas, tanto federales como estatales y municipales, así como militares, para el cumplimiento de sus determinaciones, siempre que lo requieran y sean procedentes;
 
-Cumplir y hacer cumplir en la esfera de su competencia, los ordenamientos federales y estatales en materia de protección del ambiente, del equilibrio ecológico y para prevención y control de la contaminación generada por vehículos automotores;
+XV. Cumplir y hacer cumplir en la esfera de su competencia, los ordenamientos federales y estatales en materia de protección del ambiente, del equilibrio ecológico y para prevención y control de la contaminación generada por vehículos automotores;
 
-Coordinar y ejecutar las acciones y medidas de auxilio que se adopten en relación con el tránsito de peatones y de vehículos en caso de terremoto, explosión, inundación o cualquier otro siniestro, asalto, actos de vandalismo, manifestaciones y marchas, accidentes graves o cualquier alteración del orden público;
+XVI. Coordinar y ejecutar las acciones y medidas de auxilio que se adopten en relación con el tránsito de peatones y de vehículos en caso de terremoto, explosión, inundación o cualquier otro siniestro, asalto, actos de vandalismo, manifestaciones y marchas, accidentes graves o cualquier alteración del orden público;
 
-Autorizar y ordenar el retiro de la vía pública de los vehículos, objetos, personas o animales que obstaculicen o pongan en peligro el tránsito, remitiéndolos a los depósitos correspondientes y presentando a las personas ante las autoridades competentes en caso de delito o falta grave;
+XVII. Autorizar y ordenar el retiro de la vía pública de los vehículos, objetos, personas o animales que obstaculicen o pongan en peligro el tránsito, remitiéndolos a los depósitos correspondientes y presentando a las personas ante las autoridades competentes en caso de delito o falta grave;
 
-Atender y resolver las quejas del público, sobre la prestación del servicio de tránsito en las vías de jurisdicción estatal, así como, en su caso, los que se presten conjuntamente con autoridades municipales y federales;
+XVIII. Atender y resolver las quejas del público, sobre la prestación del servicio de tránsito en las vías de jurisdicción estatal, así como, en su caso, los que se presten conjuntamente con autoridades municipales y federales;
 
-Autorizar la transferencia del servicio público de tránsito que soliciten los municipios de acuerdo con los requisitos establecidos para tales efectos;
+XIX. Autorizar la transferencia del servicio público de tránsito que soliciten los municipios de acuerdo con los requisitos establecidos para tales efectos;
 
-Verificar que los municipios que soliciten la transferencia del servicio público de tránsito, previo a su autorización, acrediten que su personal cuenta con los cursos de capacitación correspondientes impartidos por la Universidad de Seguridad y Justicia de Tamaulipas, así como, en los municipios que ya cuenten con la transferencia de referencia, para que los agentes de tránsito municipales que hayan asignado tomen los cursos de capacitación y actualización correspondientes; y
+XX. Verificar que los municipios que soliciten la transferencia del servicio público de tránsito, previo a su autorización, acrediten que su personal cuenta con los cursos de capacitación correspondientes impartidos por la Universidad de Seguridad y Justicia de Tamaulipas, así como, en los municipios que ya cuenten con la transferencia de referencia, para que los agentes de tránsito municipales que hayan asignado tomen los cursos de capacitación y actualización correspondientes; y
 
-Las demás que determinen la ley de la materia, y las que se justifiquen por las necesidades públicas.
+XXI. Las demás que determinen la ley de la materia, y las que se justifiquen por las necesidades públicas.
 
 ###### Artículo 4º.
 
@@ -201,11 +201,11 @@ Son autoridades de Tránsito:
 
 *REFORMADA, P.O. 28 DE MAYO DE 2024*
 
-La persona Titular del Poder Ejecutivo del Estado de Tamaulipas;
+I. La persona Titular del Poder Ejecutivo del Estado de Tamaulipas;
 
 *REFORMADA, P.O. 28 DE MAYO DE 2024*
 
-La persona Titular de la Secretaría de Seguridad Pública:
+II. La persona Titular de la Secretaría de Seguridad Pública:
 
 1\. La persona Titular de la Dirección de Tránsito Estatal; y
 
@@ -213,37 +213,37 @@ La persona Titular de la Secretaría de Seguridad Pública:
 
 *REFORMADA, P.O. 2 DE NOVIEMBRE DE 2010*
 
-Los Ayuntamientos del Estado, por cuanto hace a sus atribuciones propias y su circunscripción;
+III. Los Ayuntamientos del Estado, por cuanto hace a sus atribuciones propias y su circunscripción;
 
 *REFORMADA, P.O. 28 DE MAYO DE 2024*
 
-Las personas Titulares de las Direcciones de Seguridad Pública Municipal;
+IV. Las personas Titulares de las Direcciones de Seguridad Pública Municipal;
 
 *ADICIONADA, P.O. 8 DE JULIO DE 2025*
 
-La persona titular de la Secretaría de Finanzas;
+IV Bis. La persona titular de la Secretaría de Finanzas;
 
 *REFORMADA, P.O. 28 DE MAYO DE 2024*
 
-Las personas Titulares de las Direcciones o Delegaciones de Tránsito en los Municipios;
+V. Las personas Titulares de las Direcciones o Delegaciones de Tránsito en los Municipios;
 
-(DEROGADA, P.O. 8 DE JULIO DE 2025)
+VI. (DEROGADA, P.O. 8 DE JULIO DE 2025)
 
 *REFORMADA, P.O. 8 DE JULIO DE 2025*
 
-Las personas Agentes de Tránsito;
+VII. Las personas Agentes de Tránsito;
 
 *ADICIONADA, P.O. 8 DE JULIO DE 2025*
 
-La Secretaría General de Gobierno, a través de la Subsecretaría de Transporte Público;
+VIII. La Secretaría General de Gobierno, a través de la Subsecretaría de Transporte Público;
 
 *ADICIONADA, P.O. 8 DE JULIO DE 2025*
 
-La Secretaría de Desarrollo Urbano y Medio Ambiente, a través de la Subsecretaría de Desarrollo Urbano; y
+IX. La Secretaría de Desarrollo Urbano y Medio Ambiente, a través de la Subsecretaría de Desarrollo Urbano; y
 
 *REFORMADA, P.O. 2 DE NOVIEMBRE DE 2010*
 
-Las demás que con ese carácter prevean las disposiciones reglamentarias de la materia.
+X. Las demás que con ese carácter prevean las disposiciones reglamentarias de la materia.
 
 ###### Artículo 6º.
 
@@ -277,11 +277,11 @@ Los Ayuntamientos deberán establecer en sus reglamentos, de conformidad con las
 
 Para los efectos de esta Ley, los vehículos se clasifican en la forma siguiente:
 
-Por su peso;
+I. Por su peso;
 
-Por su tipo; y,
+II. Por su tipo; y,
 
-Por el servicio que prestan.
+III. Por el servicio que prestan.
 
 *REFORMADO, P.O. 2 DE NOVIEMBRE DE 2010*
 
@@ -299,15 +299,15 @@ Toda persona residente del Estado de Tamaulipas que sea propietaria de vehículo
 
 Para registrar un vehículo en la Secretaría de Finanzas se requiere:
 
-Solicitud por escrito conteniendo: Nombre y domicilio del propietario, descripción del vehículo (marca, modelo, modalidades, número de serie y número de motor), manifestación de responder solidariamente del pago de las multas que se impongan al conductor del vehículo; así como cualquier otra información relacionada con el mismo;
+I. Solicitud por escrito conteniendo: Nombre y domicilio del propietario, descripción del vehículo (marca, modelo, modalidades, número de serie y número de motor), manifestación de responder solidariamente del pago de las multas que se impongan al conductor del vehículo; así como cualquier otra información relacionada con el mismo;
 
-Documento que acredite la propiedad del vehículo;
+II. Documento que acredite la propiedad del vehículo;
 
-Constancia de inscripción en el Registro Público Vehicular;
+III. Constancia de inscripción en el Registro Público Vehicular;
 
-Comprobante de pago de los derechos de Registro; y
+IV. Comprobante de pago de los derechos de Registro; y
 
-En su caso, el comprobante de baja correspondiente, debiendo entregar las placas, tarjeta de circulación o cualquier otro documento que se encuentre en su poder o a su disposición, cuando se trate de vehículos registrados fuera del Estado de Tamaulipas. Tratándose de vehículos de servicio público de transporte, además de cumplir con los anteriores requisitos, deberán presentar el permiso o la concesión otorgada para la explotación del servicio público.
+V. En su caso, el comprobante de baja correspondiente, debiendo entregar las placas, tarjeta de circulación o cualquier otro documento que se encuentre en su poder o a su disposición, cuando se trate de vehículos registrados fuera del Estado de Tamaulipas. Tratándose de vehículos de servicio público de transporte, además de cumplir con los anteriores requisitos, deberán presentar el permiso o la concesión otorgada para la explotación del servicio público.
 
 ###### Artículo 10.
 
@@ -383,23 +383,23 @@ Las placas vehiculares que expida la dependencia competente del Ejecutivo estata
 
 *REFORMADA, P.O. 8 DE JULIO DE 2025*
 
-PARA SERVICIO PARTICULAR: Son las destinadas al vehículo para uso privado de su propietario;
+I. PARA SERVICIO PARTICULAR: Son las destinadas al vehículo para uso privado de su propietario;
 
 *REFORMADA, P.O. 8 DE JULIO DE 2025*
 
-PARA SERVICIO PÚBLICO DE TRANSPORTE: Son las otorgadas a los usufructuarios de una concesión o permiso de transporte público;
+II. PARA SERVICIO PÚBLICO DE TRANSPORTE: Son las otorgadas a los usufructuarios de una concesión o permiso de transporte público;
 
 *REFORMADA, P.O. 8 DE JULIO DE 2025*
 
-PARA USO OFICIAL: Son las destinadas a vehículos propiedad del Gobierno del Estado;
+III. PARA USO OFICIAL: Son las destinadas a vehículos propiedad del Gobierno del Estado;
 
 *REFORMADA, P.O. 8 DE JULIO DE 2025*
 
-PARA DEMOSTRACIÓN: Son las que se otorgan a los distribuidores para la demostración y comercialización de sus vehículos; y
+IV. PARA DEMOSTRACIÓN: Son las que se otorgan a los distribuidores para la demostración y comercialización de sus vehículos; y
 
 *ADICIONADA, P.O. 8 DE JULIO DE 2025*
 
-PARA USO EXCLUSIVO PARA PERSONAS CON DISCAPACIDAD: Son matriculas especiales que se pueden solicitar para facilitar la movilidad y seguridad de las personas con limitaciones físicas, mentales, intelectuales o sensoriales.
+V. PARA USO EXCLUSIVO PARA PERSONAS CON DISCAPACIDAD: Son matriculas especiales que se pueden solicitar para facilitar la movilidad y seguridad de las personas con limitaciones físicas, mentales, intelectuales o sensoriales.
 
 ###### Artículo 15 Bis.
 
@@ -407,9 +407,9 @@ PARA USO EXCLUSIVO PARA PERSONAS CON DISCAPACIDAD: Son matriculas especiales que
 
 Los permisos para circular sin placas en jurisdicción estatal o municipal, sólo podrán ser expedidos por la Secretaría de Finanzas, en los supuestos siguientes:
 
-Vehículos nuevos; y
+I. Vehículos nuevos; y
 
-Por cambio de entidad federativa.
+II. Por cambio de entidad federativa.
 
 #### Capítulo III · DE LOS PEATONES, PASAJEROS Y CONDUCTORES
 
@@ -425,15 +425,15 @@ Los peatones y las personas con discapacidad, tendrán preferencia en la circula
 
 Las disposiciones de esta ley y la Secretaría priorizan en todo momento a las personas, los grupos en situación de vulnerabilidad, garantizando el uso y disposición de las vías, de acuerdo a la jerarquía de movilidad, siguiente:
 
-Personas con discapacidad y movilidad limitada, y peatonas, con un enfoque equitativo diferenciado en razón de género;
+I. Personas con discapacidad y movilidad limitada, y peatonas, con un enfoque equitativo diferenciado en razón de género;
 
-Personas ciclistas y usuarias de vehículos no motorizadas;
+II. Personas ciclistas y usuarias de vehículos no motorizadas;
 
-Personas usuarias y prestadoras del servicio de transporte público de pasajeros, con un enfoque equitativo diferenciado;
+III. Personas usuarias y prestadoras del servicio de transporte público de pasajeros, con un enfoque equitativo diferenciado;
 
-Persona prestadora de servicios de transporte y distribución de bienes y mercancías; y
+IV. Persona prestadora de servicios de transporte y distribución de bienes y mercancías; y
 
-Personas usuarias de vehículos motorizados particulares.
+V. Personas usuarias de vehículos motorizados particulares.
 
 Las autoridades de tránsito estatal y municipal establecerán en sus respectivos reglamentos el uso prioritario de la vía a vehículos que presten servicios de emergencia, cuando la situación así lo requiera.
 
@@ -457,11 +457,11 @@ Al efecto, se deberá cumplir con los siguientes requisitos:
 
 *REFORMADA, P.O. 8 DE JULIO DE 2025*
 
-Tener dieciocho o más años de edad al momento de solicitar la expedición de la licencia. Los menores de dieciocho años y los mayores de dieciséis años podrán obtener licencia de aprendiz para conducir y operar vehículos automotores, previo escrito de los padres o representantes legales, mediante el cual expresen su aceptación de la responsabilidad civil solidaria;
+I. Tener dieciocho o más años de edad al momento de solicitar la expedición de la licencia. Los menores de dieciocho años y los mayores de dieciséis años podrán obtener licencia de aprendiz para conducir y operar vehículos automotores, previo escrito de los padres o representantes legales, mediante el cual expresen su aceptación de la responsabilidad civil solidaria;
 
-Acreditar el curso de manejo teórico y práctico en términos del presente artículo y de lo que establezca el Reglamento correspondiente; y
+II. Acreditar el curso de manejo teórico y práctico en términos del presente artículo y de lo que establezca el Reglamento correspondiente; y
 
-Igualmente, se consultará al interesado si es su intención registrase como donador de órganos. En caso afirmativo, se procederá a asentar tal circunstancia en el documento oficial que se expida, y se contestará el formulario para dichos efectos, dándose cuenta de ello a la instancia estatal competente.
+III. Igualmente, se consultará al interesado si es su intención registrase como donador de órganos. En caso afirmativo, se procederá a asentar tal circunstancia en el documento oficial que se expida, y se contestará el formulario para dichos efectos, dándose cuenta de ello a la instancia estatal competente.
 
 ###### Artículo 19 BIS.
 
@@ -471,21 +471,21 @@ Son obligaciones de los conductores:
 
 *REFORMADA, P.O. 14 DE JULIO DE 2016*
 
-Usar el cinturón de seguridad por todos los ocupantes de los vehículos de motor, a excepción de las motocicletas, y contar con seguro de responsabilidad civil de daños contra terceros;
+I. Usar el cinturón de seguridad por todos los ocupantes de los vehículos de motor, a excepción de las motocicletas, y contar con seguro de responsabilidad civil de daños contra terceros;
 
-Usar casco y lentes protectores para los ocupantes de motocicletas;
-
-*REFORMADA, P.O. 20 DE NOVIEMBRE DE 2026*
-
-Usar silla porta infantes, en los automóviles, para los menores de tres años;
+II. Usar casco y lentes protectores para los ocupantes de motocicletas;
 
 *REFORMADA, P.O. 20 DE NOVIEMBRE DE 2026*
 
-Ubicar a los menores de doce años, en el asiento posterior del vehículo; y
+III. Usar silla porta infantes, en los automóviles, para los menores de tres años;
+
+*REFORMADA, P.O. 20 DE NOVIEMBRE DE 2026*
+
+IV. Ubicar a los menores de doce años, en el asiento posterior del vehículo; y
 
 *ADICIONADA, P.O. 20 DE NOVIEMBRE DE 2026*
 
-Abstenerse de transportar como pasajeros en motocicletas a personas cuyas condiciones psicomotrices les impidan mantener el equilibrio, sujetarse de manera segura al vehículo o conservar una posición adecuada durante el trayecto, cuando dichas condiciones representen un riesgo para su integridad física, salvo que la motocicleta cuente con las adaptaciones y dispositivos de seguridad necesarios para atender las necesidades particulares de la persona pasajera y garantizar condiciones adecuadas para su traslado.
+V. Abstenerse de transportar como pasajeros en motocicletas a personas cuyas condiciones psicomotrices les impidan mantener el equilibrio, sujetarse de manera segura al vehículo o conservar una posición adecuada durante el trayecto, cuando dichas condiciones representen un riesgo para su integridad física, salvo que la motocicleta cuente con las adaptaciones y dispositivos de seguridad necesarios para atender las necesidades particulares de la persona pasajera y garantizar condiciones adecuadas para su traslado.
 
 ###### Artículo 19 Ter.
 
@@ -493,23 +493,23 @@ Abstenerse de transportar como pasajeros en motocicletas a personas cuyas condic
 
 Se prohíbe a los conductores de vehículos y motocicletas:
 
-Conducir en estado de ineptitud, en estado de ebriedad, en evidente estado de ebriedad, o bajo la influencia de estupefacientes u otras substancias tóxicas.
+I. Conducir en estado de ineptitud, en estado de ebriedad, en evidente estado de ebriedad, o bajo la influencia de estupefacientes u otras substancias tóxicas.
 
 Se considera:
 
-\- Estado de ineptitud para conducir: la condición física y mental ocasionada por la ingesta de alcohol etílico que se presenta en una persona cuando su organismo contiene cuando menos 0.8 gramos de alcohol por litro de sangre; o en aire expirado superior a mas de 0.4 miligramos por litro ó en ambos casos, su equivalente en algún otro sistema de medición;
+a). - Estado de ineptitud para conducir: la condición física y mental ocasionada por la ingesta de alcohol etílico que se presenta en una persona cuando su organismo contiene cuando menos 0.8 gramos de alcohol por litro de sangre; o en aire expirado superior a mas de 0.4 miligramos por litro ó en ambos casos, su equivalente en algún otro sistema de medición;
 
-\- Estado de ebriedad: la condición física y mental ocasionada por la ingesta de alcohol etílico que se presenta en una persona cuando su organismo contenga cuando menos 1.5 gramos de alcohol por litro de sangre o su equivalente en algún otro sistema de medición;
+b). - Estado de ebriedad: la condición física y mental ocasionada por la ingesta de alcohol etílico que se presenta en una persona cuando su organismo contenga cuando menos 1.5 gramos de alcohol por litro de sangre o su equivalente en algún otro sistema de medición;
 
-\- Evidente Estado de Ebriedad: cuando a través de los sentidos por las manifestaciones externas aparentes, se pueda apreciar razonablemente que la conducta o la condición física de una persona presenta alteraciones en la coordinación, en la respuesta de reflejos, en el equilibrio o en el lenguaje, con motivo del consumo de alcohol etílico y que además pueda ser confirmado por exámen de alcoholemia;
+c). - Evidente Estado de Ebriedad: cuando a través de los sentidos por las manifestaciones externas aparentes, se pueda apreciar razonablemente que la conducta o la condición física de una persona presenta alteraciones en la coordinación, en la respuesta de reflejos, en el equilibrio o en el lenguaje, con motivo del consumo de alcohol etílico y que además pueda ser confirmado por exámen de alcoholemia;
 
 *REFORMADA, P.O. 9 DE ENERO DE 2019*
 
-Conducir usando dispositivos de comunicación, tales como radios, teléfonos celulares y otros, que disminuyen la habilidad y capacidad de reacción al conductor de un vehículo, impidiendo la máxima seguridad en la conducción de los vehículos automotores. Las autoridades estatales y municipales, según corresponda, colocarán en sus respectivas jurisdicciones, con base en las normas oficiales mexicanas aplicables, señalética vial específica que indique la prohibición del uso de estos aparatos al conducir, y la colocarán sin excepción, en zonas escolares, hospitalarias, de salud, recreativas y comerciales; y
+II. Conducir usando dispositivos de comunicación, tales como radios, teléfonos celulares y otros, que disminuyen la habilidad y capacidad de reacción al conductor de un vehículo, impidiendo la máxima seguridad en la conducción de los vehículos automotores. Las autoridades estatales y municipales, según corresponda, colocarán en sus respectivas jurisdicciones, con base en las normas oficiales mexicanas aplicables, señalética vial específica que indique la prohibición del uso de estos aparatos al conducir, y la colocarán sin excepción, en zonas escolares, hospitalarias, de salud, recreativas y comerciales; y
 
 *REFORMADA, P.O. 2 DE NOVIEMBRE DE 2010*
 
-Conducir llevando en sus manos, brazos o regazo, a personas, animales o bultos. Asimismo, maquillándose o desmaquillándose, hacer uso de aparatos de comunicación celular, satelital o de radio comunicación, ya sea en su uso básico o en cualquier otra función de que esté previsto el sistema de éste; así como las demás prohibiciones que prevean las normas reglamentarias estatales o municipales correspondientes.
+III. Conducir llevando en sus manos, brazos o regazo, a personas, animales o bultos. Asimismo, maquillándose o desmaquillándose, hacer uso de aparatos de comunicación celular, satelital o de radio comunicación, ya sea en su uso básico o en cualquier otra función de que esté previsto el sistema de éste; así como las demás prohibiciones que prevean las normas reglamentarias estatales o municipales correspondientes.
 
 ###### Artículo 19 Quater.
 
@@ -517,21 +517,21 @@ Conducir llevando en sus manos, brazos o regazo, a personas, animales o bultos. 
 
 Los tipos de licencia para manejar que expida la Secretaría de Finanzas son:
 
-Chofer particular;
+I. Chofer particular;
 
-Automovilista;
+II. Automovilista;
 
-Motociclista; y
+III. Motociclista; y
 
-Aprendiz.
+IV. Aprendiz.
 
 *ADICIONADO [N. DE E. CON SUS FRACCIONES], P.O. 17 DE FEBRERO DE 2026*
 
 Para la expedición de licencia tipo motociclista, la autoridad competente deberá exigir, además de los requisitos generales aplicables, la aprobación de:
 
-Examen teórico sobre normas de tránsito, conducción segura y responsabilidades del conductor; y
+I. Examen teórico sobre normas de tránsito, conducción segura y responsabilidades del conductor; y
 
-Examen práctico de habilidades de manejo y control del vehículo.
+II. Examen práctico de habilidades de manejo y control del vehículo.
 
 *ADICIONADO, P.O. 17 DE FEBRERO DE 2026*
 
@@ -547,31 +547,31 @@ La aplicación de los exámenes podrá realizarse con el auxilio de personas fí
 
 Las licencias de manejo física o digital, deberán contener:
 
-Fotografía;
+I. Fotografía;
 
-Nombre completo;
+II. Nombre completo;
 
-Firma del interesado;
+III. Firma del interesado;
 
-Vigencia;
+IV. Vigencia;
 
-Número de licencia;
+V. Número de licencia;
 
-Tipo de licencia;
+VI. Tipo de licencia;
 
-Firma del titular de la Secretaría de Finanzas;
+VII. Firma del titular de la Secretaría de Finanzas;
 
-Código QR; y
+VIII. Código QR; y
 
-Las observaciones que la autoridad expedidora considere necesario incluir, en relación a la persona titular de la licencia, tales como:
+IX. Las observaciones que la autoridad expedidora considere necesario incluir, en relación a la persona titular de la licencia, tales como:
 
-Grupo sanguíneo y factor Rh;
+a) Grupo sanguíneo y factor Rh;
 
-Mención si se trata de donador altruista de órganos;
+b) Mención si se trata de donador altruista de órganos;
 
-Alergias; y
+c) Alergias; y
 
-Mención, en su caso, de que está obligado a usar lentes, prótesis u otros aparatos.
+d) Mención, en su caso, de que está obligado a usar lentes, prótesis u otros aparatos.
 
 ###### Artículo 19 Sexies.
 
@@ -579,27 +579,27 @@ Mención, en su caso, de que está obligado a usar lentes, prótesis u otros apa
 
 La Secretaría de Finanzas expedirá licencias de aprendiz para manejar automóviles de servicio particular, cuando se reúnan los requisitos siguientes:
 
-Presentar solicitud elaborada ante la oficina recaudadora o expendedora dependiente de la Secretaría de Finanzas, mediando declaración bajo protesta de decir verdad que los datos manifestados por el padre, madre o tutor o quien ejerza la patria potestad son correctos, mismos que asumirán plenamente la responsabilidad de las infracciones o delitos que en su caso se cometan. La solicitud señalara en forma precisa nombre, domicilio para oír y recibir notificaciones;
+I. Presentar solicitud elaborada ante la oficina recaudadora o expendedora dependiente de la Secretaría de Finanzas, mediando declaración bajo protesta de decir verdad que los datos manifestados por el padre, madre o tutor o quien ejerza la patria potestad son correctos, mismos que asumirán plenamente la responsabilidad de las infracciones o delitos que en su caso se cometan. La solicitud señalara en forma precisa nombre, domicilio para oír y recibir notificaciones;
 
-Comprobante de pago de los derechos correspondientes;
+II. Comprobante de pago de los derechos correspondientes;
 
-Identificación oficial del padre, madre, tutor o quien ejerza la patria potestad;
+III. Identificación oficial del padre, madre, tutor o quien ejerza la patria potestad;
 
-Comprobante de domicilio;
+IV. Comprobante de domicilio;
 
-Acta de nacimiento del menor;
+V. Acta de nacimiento del menor;
 
-Identificación del menor;
+VI. Identificación del menor;
 
-Ser mayor de 16 años;
+VII. Ser mayor de 16 años;
 
-Carta Responsiva del padre, madre, tutor o quien ejerza la patria potestad relativa al pago de daños que con motivo de la conducción del vehículo se lleguen a ocasionar;
+VIII. Carta Responsiva del padre, madre, tutor o quien ejerza la patria potestad relativa al pago de daños que con motivo de la conducción del vehículo se lleguen a ocasionar;
 
-Aprobar el examen de pericia y el examen médico determinados por la Autoridad;
+IX. Aprobar el examen de pericia y el examen médico determinados por la Autoridad;
 
-Esta licencia tendrá una vigencia a partir de la fecha de expedición hasta que cumpla la mayoría de edad; y
+X. Esta licencia tendrá una vigencia a partir de la fecha de expedición hasta que cumpla la mayoría de edad; y
 
-Contar con póliza de seguro de daños a terceros.
+XI. Contar con póliza de seguro de daños a terceros.
 
 Para el caso de la reposición de la licencia de aprendiz para conducir, deberán presentarse los documentos establecidos en las fracciones II, III, IV y VI del presente artículo.
 
@@ -609,19 +609,19 @@ Para el caso de la reposición de la licencia de aprendiz para conducir, deberá
 
 Los requisitos para la renovación de la licencia de conducir física o digital, son los siguientes:
 
-Acudir el interesado;
+a) Acudir el interesado;
 
-Licencia de conducir anterior (copia en caso de querer conservar la original);
+b) Licencia de conducir anterior (copia en caso de querer conservar la original);
 
-Comprobante de domicilio (recibo de agua o luz no mayor a tres meses de antigüedad);
+c) Comprobante de domicilio (recibo de agua o luz no mayor a tres meses de antigüedad);
 
-Debe estar a nombre de quien solicite el alta o familiar directo; si el contribuyente está rentando deberá presentar contrato de arrendamiento (si la persona no cuenta con contrato de arrendamiento, deberá presentar el comprobante de domicilio endosado por la persona de quien corresponda el comprobante, anexando copia de identificación oficial);
+d) Debe estar a nombre de quien solicite el alta o familiar directo; si el contribuyente está rentando deberá presentar contrato de arrendamiento (si la persona no cuenta con contrato de arrendamiento, deberá presentar el comprobante de domicilio endosado por la persona de quien corresponda el comprobante, anexando copia de identificación oficial);
 
-Identificación oficial con fotografía, Credencial de Elector, Licencia de conducir, Cédula Profesional (formato con fotografía) o Pasaporte;
+e) Identificación oficial con fotografía, Credencial de Elector, Licencia de conducir, Cédula Profesional (formato con fotografía) o Pasaporte;
 
-Cédula de Identificación Fiscal (R.F.C.) únicamente en caso de que el registro del contribuyente se encuentre incompleto o cuente con error; y
+f) Cédula de Identificación Fiscal (R.F.C.) únicamente en caso de que el registro del contribuyente se encuentre incompleto o cuente con error; y
 
-CURP obtenido de la página oficial de RENAPO (https://www.gob.mx/curp/).
+g) CURP obtenido de la página oficial de RENAPO (https://www.gob.mx/curp/).
 
 ###### Artículo 19 Octies.
 
@@ -629,13 +629,13 @@ CURP obtenido de la página oficial de RENAPO (https://www.gob.mx/curp/).
 
 Los requisitos para la reposición de la licencia de conducir son los siguientes:
 
-Acudir el interesado;
+a) Acudir el interesado;
 
-Identificación oficial con fotografía, Credencial de Elector, Licencia de conducir, Cédula Profesional (formato con fotografía) o Pasaporte;
+b) Identificación oficial con fotografía, Credencial de Elector, Licencia de conducir, Cédula Profesional (formato con fotografía) o Pasaporte;
 
-Comprobante de domicilio (recibo de agua o luz no mayor a tres meses de antigüedad). Debe estar a nombre de quien solicite el alta o familiar directo; si el contribuyente está rentando deberá presentar contrato de arrendamiento (si la persona no cuenta con contrato de arrendamiento, deberá presentar el comprobante de domicilio endosado por la persona de quien corresponda el comprobante, anexando copia de identificación oficial); y
+c) Comprobante de domicilio (recibo de agua o luz no mayor a tres meses de antigüedad). Debe estar a nombre de quien solicite el alta o familiar directo; si el contribuyente está rentando deberá presentar contrato de arrendamiento (si la persona no cuenta con contrato de arrendamiento, deberá presentar el comprobante de domicilio endosado por la persona de quien corresponda el comprobante, anexando copia de identificación oficial); y
 
-Constancia o documento extraviado emitido por la Fiscalía General de Justicia del Estado de Tamaulipas.
+d) Constancia o documento extraviado emitido por la Fiscalía General de Justicia del Estado de Tamaulipas.
 
 ###### Artículo 20.
 
@@ -707,43 +707,43 @@ Con relación al permiso especial para mujeres embarazadas y personas adultas ma
 
 *REFORMADA, P.O. 14 DE JULIO DE 2021*
 
-El permiso le permitirá estacionarse en los lugares reservados respectivamente para mujeres embarazadas y personas adultas mayores;
+I. El permiso le permitirá estacionarse en los lugares reservados respectivamente para mujeres embarazadas y personas adultas mayores;
 
 *REFORMADA, P.O. 14 DE JULIO DE 2021*
 
-El permiso será expedido por los Sistemas para el Desarrollo Integral de la Familia de los Municipios, una vez que se acredite plenamente el estado de embarazo, de quien acude a solicitarlo. En el caso de las personas adultas mayores deberán presentar copias de la credencial de elector vigente y del acta de nacimiento;
+II. El permiso será expedido por los Sistemas para el Desarrollo Integral de la Familia de los Municipios, una vez que se acredite plenamente el estado de embarazo, de quien acude a solicitarlo. En el caso de las personas adultas mayores deberán presentar copias de la credencial de elector vigente y del acta de nacimiento;
 
 *ADICIONADA, P.O. 21 DE DICIEMBRE DE 2010*
 
-Se acreditará el estado de embarazo mediante la constancia de gravidez oficial correspondiente.
+III. Se acreditará el estado de embarazo mediante la constancia de gravidez oficial correspondiente.
 
 *REFORMADA, P.O. 14 DE JULIO DE 2021*
 
-El permiso tendrá vigencia hasta que la solicitante haya dado a luz. Tratándose de las personas adultas mayores, la autoridad que lo expida determinará su vigencia sin que pueda exceder de tres años;
+IV. El permiso tendrá vigencia hasta que la solicitante haya dado a luz. Tratándose de las personas adultas mayores, la autoridad que lo expida determinará su vigencia sin que pueda exceder de tres años;
 
 *ADICIONADA, P.O. 21 DE DICIEMBRE DE 2010*
 
-El permiso se expedirá en forma gratuita.
+V. El permiso se expedirá en forma gratuita.
 
 *REFORMADA, P.O. 14 DE JULIO DE 2021*
 
-Este permiso solo será válido siempre y cuando el vehículo sea conducido por la persona titular o esta se traslade a bordo del mismo;
+VI. Este permiso solo será válido siempre y cuando el vehículo sea conducido por la persona titular o esta se traslade a bordo del mismo;
 
 *ADICIONADA, P.O. 21 DE DICIEMBRE DE 2010*
 
-El diseño del permiso queda sujeto a lo que dispongan los Sistemas para el Desarrollo Integral de la Familia de los Municipios, debiendo llevar siempre el sello y folio oficiales que permitan distinguir su autenticidad;
+VII. El diseño del permiso queda sujeto a lo que dispongan los Sistemas para el Desarrollo Integral de la Familia de los Municipios, debiendo llevar siempre el sello y folio oficiales que permitan distinguir su autenticidad;
 
 *ADICIONADA, P.O. 21 DE DICIEMBRE DE 2010*
 
-El permiso será único e intransferible;
+VIII. El permiso será único e intransferible;
 
 *ADICIONADA, P.O. 21 DE DICIEMBRE DE 2010*
 
-En caso de extravío del permiso durante el embarazo, la mujer deberá reportarlo a las oficinas del Sistema para el Desarrollo Integral de la Familia del Municipio que lo expidió, para que sea de su conocimiento y le puedan restituir el mismo; y
+IX. En caso de extravío del permiso durante el embarazo, la mujer deberá reportarlo a las oficinas del Sistema para el Desarrollo Integral de la Familia del Municipio que lo expidió, para que sea de su conocimiento y le puedan restituir el mismo; y
 
 *ADICIONADA, P.O. 21 DE DICIEMBRE DE 2010*
 
-En el supuesto de que el producto no se logre, deberá notificarse de este hecho al Sistema para el Desarrollo Integral de la Familia del Municipio que le compete, para los efectos administrativos correspondientes.
+X. En el supuesto de que el producto no se logre, deberá notificarse de este hecho al Sistema para el Desarrollo Integral de la Familia del Municipio que le compete, para los efectos administrativos correspondientes.
 
 ###### Artículo 25 TER.
 
@@ -785,11 +785,11 @@ Corresponde al Estado la prestación del servicio público de transporte, el cua
 
 El Servicio Público de Transporte Urbano, Suburbano y Foráneo podrá ser:
 
-De pasajeros;
+I. De pasajeros;
 
-De carga; y,
+II. De carga; y,
 
-Mixto.
+III. Mixto.
 
 ###### Artículo 30.
 
@@ -805,31 +805,31 @@ La concesión o permiso del servicio público de transporte de pasajeros, estar�
 
 Las concesiones y/o permisos para el servicio público de transporte, se ajustarán a las siguientes modalidades:
 
-De personas:
+I. De personas:
 
-\- Arrendamiento de vehículos sin chofer;
+a). - Arrendamiento de vehículos sin chofer;
 
-\- Vehículos de sitio;
-
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 1993*
-
-\- Vehículos de alquiler libres;
-
-\- Vehículos de ruta; y
-
-\- Servicio exclusivo de turismo.
-
-De carga:
-
-\- Servicio de carga en general;
-
-\- Servicio express; y
+b). - Vehículos de sitio;
 
 *ADICIONADO, P.O. 29 DE DICIEMBRE DE 1993*
 
-\- Vehículos en arrendamiento.
+c). - Vehículos de alquiler libres;
 
-\- Servicio especial.
+d). - Vehículos de ruta; y
+
+e). - Servicio exclusivo de turismo.
+
+II. De carga:
+
+a). - Servicio de carga en general;
+
+b). - Servicio express; y
+
+*ADICIONADO, P.O. 29 DE DICIEMBRE DE 1993*
+
+c). - Vehículos en arrendamiento.
+
+d). - Servicio especial.
 
 ###### Artículo 33.
 
@@ -849,11 +849,11 @@ Quedan prohibidas las transferencias de concesiones y/o permisos a personas o So
 
 El Gobernador del Estado podrá otorgar concesiones y/o permisos del Servicio Público de Transporte, cuando se reúnan los requisitos siguiente:
 
-Que los estudios técnicos y económicos efectuados por la Secretaría, declaren la existencia de una necesidad de transporte y su satisfacción mediante la prestación del servicio a que se refiera;
+I. Que los estudios técnicos y económicos efectuados por la Secretaría, declaren la existencia de una necesidad de transporte y su satisfacción mediante la prestación del servicio a que se refiera;
 
-Que los interesados formulen la solicitud correspondiente, que se garantice la prestación del servicio y se cumplan los demás requisitos previstos en el Reglamento;
+II. Que los interesados formulen la solicitud correspondiente, que se garantice la prestación del servicio y se cumplan los demás requisitos previstos en el Reglamento;
 
-Que la Secretaría declare justificada la aptitud legal y material del solicitante para la prestación del servicio.
+III. Que la Secretaría declare justificada la aptitud legal y material del solicitante para la prestación del servicio.
 
 ###### Artículo 37.
 
@@ -873,31 +873,31 @@ Las personas físicas o morales que realicen el servicio de transporte en las mo
 
 La concesión o permiso del servicio público de transporte otorga a su titular los derechos siguientes:
 
-Operar el servicio público en las condiciones y modalidades autorizadas;
+I. Operar el servicio público en las condiciones y modalidades autorizadas;
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 1993*
 
-Cobrar a los usuarios la retribución correspondiente por la prestación del servicio, en los términos señalados por la Ley;
+II. Cobrar a los usuarios la retribución correspondiente por la prestación del servicio, en los términos señalados por la Ley;
 
-Participar en la Comisión Consultiva de Tránsito y Transporte, cuando para ello sea convocado por el Coordinador General.
+III. Participar en la Comisión Consultiva de Tránsito y Transporte, cuando para ello sea convocado por el Coordinador General.
 
 ###### Artículo 40.
 
 Son obligaciones de los Concesionarios del Servicio Público de Transporte, las siguientes:
 
-Prestar el servicio en las condiciones y modalidades de la concesión;
+I. Prestar el servicio en las condiciones y modalidades de la concesión;
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 1993*
 
-Respetar las tarifas, horarios, rutas e itinerarios aprobados por la Secretaría, para el servicio público de transporte de pasajeros;
+II. Respetar las tarifas, horarios, rutas e itinerarios aprobados por la Secretaría, para el servicio público de transporte de pasajeros;
 
-Conservar los vehículos, terminales e instalaciones accesorias en condiciones que garanticen la seguridad, funcionalidad e higiene;
+III. Conservar los vehículos, terminales e instalaciones accesorias en condiciones que garanticen la seguridad, funcionalidad e higiene;
 
-Cubrir a los usuarios y a los terceros, los daños que se les pudiera causar con la prestación del servicio;
+IV. Cubrir a los usuarios y a los terceros, los daños que se les pudiera causar con la prestación del servicio;
 
-(DEROGADA, P.O. 29 DE DICIEMBRE DE 1993)
+V. (DEROGADA, P.O. 29 DE DICIEMBRE DE 1993)
 
-Otorgar las facilidades necesarias a las autoridades de la Secretaría, en la inspección de vehículos, instalaciones y documentos relacionados con la concesión.
+VI. Otorgar las facilidades necesarias a las autoridades de la Secretaría, en la inspección de vehículos, instalaciones y documentos relacionados con la concesión.
 
 #### Capítulo VIII · DE LA SUSPENSION Y CANCELACION DE LICENCIAS, CONCESIONES Y PERMISOS
 
@@ -907,47 +907,47 @@ Otorgar las facilidades necesarias a las autoridades de la Secretaría, en la in
 
 Las concesiones o permisos de servicio público de transporte se cancelarán por el Titular del Poder Ejecutivo por las siguientes causas:
 
-Por transferir la concesión sin autorización de la Secretaría;
+I. Por transferir la concesión sin autorización de la Secretaría;
 
-Por carecer de los vehículos, instalaciones y accesorios previstos en esta Ley y su Reglamento;
+II. Por carecer de los vehículos, instalaciones y accesorios previstos en esta Ley y su Reglamento;
 
-Por no iniciar la prestación del servicio dentro del plazo que fije la autoridad;
+III. Por no iniciar la prestación del servicio dentro del plazo que fije la autoridad;
 
-Por no cumplir con las condiciones y modalidades en la prestación del servicio, establecidas en la concesión;
-
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 1993*
-
-Por no reunir los vehículos los requisitos exigidos por esta Ley y su Reglamento, para garantizar una eficiente prestación del servicio;
+IV. Por no cumplir con las condiciones y modalidades en la prestación del servicio, establecidas en la concesión;
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 1993*
 
-Por no sujetarse a las tarifas e itinerarios autorizados para el servicio público de transporte de pasajeros;
+V. Por no reunir los vehículos los requisitos exigidos por esta Ley y su Reglamento, para garantizar una eficiente prestación del servicio;
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 1993*
 
-Por interrumpir la prestación del servicio concesionado durante treinta días, sin causa justificada, acumulados dentro de un período de ciento ochenta días;
+VI. Por no sujetarse a las tarifas e itinerarios autorizados para el servicio público de transporte de pasajeros;
 
-Por modificar sin autorización las características señaladas en la concesión o permiso;
+*REFORMADA, P.O. 29 DE DICIEMBRE DE 1993*
 
-*ADICIONADA, P.O. 29 DE DICIEMBRE DE 1993*
+VII. Por interrumpir la prestación del servicio concesionado durante treinta días, sin causa justificada, acumulados dentro de un período de ciento ochenta días;
 
-Por conducir el concesionario el vehículo utilizado para la prestación del servicio en estado de ebriedad o bajo la influencia de estupefacientes, drogas o sustancias similares; o permitir que se conduzca de manera reiterada en las mismas condiciones;
-
-*ADICIONADA, P.O. 29 DE DICIEMBRE DE 1993*
-
-Por conducir o permitir que se conduzca el vehículo utilizado en la prestación del servicio con exceso de velocidad en forma reiterada, según criterio de la Secretaría. Para este efecto, la Secretaría recabará las boletas de infracción correspondientes para integrar los expedientes respectivos; o,
+VIII. Por modificar sin autorización las características señaladas en la concesión o permiso;
 
 *ADICIONADA, P.O. 29 DE DICIEMBRE DE 1993*
 
-Impedir, por vías de hecho, la autonomía de los usuarios en la contratación de los servicios que requieran o, interrumpir el libre tránsito de vehículos o personas;
+IX. Por conducir el concesionario el vehículo utilizado para la prestación del servicio en estado de ebriedad o bajo la influencia de estupefacientes, drogas o sustancias similares; o permitir que se conduzca de manera reiterada en las mismas condiciones;
+
+*ADICIONADA, P.O. 29 DE DICIEMBRE DE 1993*
+
+X. Por conducir o permitir que se conduzca el vehículo utilizado en la prestación del servicio con exceso de velocidad en forma reiterada, según criterio de la Secretaría. Para este efecto, la Secretaría recabará las boletas de infracción correspondientes para integrar los expedientes respectivos; o,
+
+*ADICIONADA, P.O. 29 DE DICIEMBRE DE 1993*
+
+XI. Impedir, por vías de hecho, la autonomía de los usuarios en la contratación de los servicios que requieran o, interrumpir el libre tránsito de vehículos o personas;
 
 ###### Artículo 42.
 
 Los permisos se cancelarán:
 
-Por el incumplimiento de las condiciones y modalidades exigidas para su otorgamiento; y
+I. Por el incumplimiento de las condiciones y modalidades exigidas para su otorgamiento; y
 
-Por las causas previstas en el Artículo 41, que sean aplicables.
+II. Por las causas previstas en el Artículo 41, que sean aplicables.
 
 ###### Artículo 43.
 
@@ -955,11 +955,11 @@ Por las causas previstas en el Artículo 41, que sean aplicables.
 
 Procede la suspensión de licencia, concesión o permiso hasta por un término de 1 a 6 meses a juicio de la Secretaria:
 
-Por conducir o permitir que se conduzca el vehículo utilizado en la prestación del servicio con exceso de velocidad;
+I. Por conducir o permitir que se conduzca el vehículo utilizado en la prestación del servicio con exceso de velocidad;
 
-Por permitir que se conduzca el vehículo utilizado para la prestación del servicio de Transporte, en estado de ebriedad o bajo la influencia de estupefacientes, drogas o sustancias similares;
+II. Por permitir que se conduzca el vehículo utilizado para la prestación del servicio de Transporte, en estado de ebriedad o bajo la influencia de estupefacientes, drogas o sustancias similares;
 
-Al que habiendo cometido una infracción se dé a la fuga.
+III. Al que habiendo cometido una infracción se dé a la fuga.
 
 ###### Artículo 44.
 
@@ -967,11 +967,11 @@ Al que habiendo cometido una infracción se dé a la fuga.
 
 Para la cancelación de una concesión o permiso, se observará el procedimiento siguiente:
 
-La Secretaría deberá notificar al concesionario o permisionario las causas que motivan la iniciación del procedimiento, citándolo a una audiencia de pruebas y alegatos, con el apercibimiento de que en caso de que no comparezca sin motivo justificado, se le tendrán por ciertas las causas de cancelación materia del procedimiento.
+I. La Secretaría deberá notificar al concesionario o permisionario las causas que motivan la iniciación del procedimiento, citándolo a una audiencia de pruebas y alegatos, con el apercibimiento de que en caso de que no comparezca sin motivo justificado, se le tendrán por ciertas las causas de cancelación materia del procedimiento.
 
-La Secretaría valorará las pruebas aportadas y en un término de 10 días hábiles emitirá el Proyecto de resolución, turnándolo de inmediato al Ejecutivo para su sanción correspondiente.
+II. La Secretaría valorará las pruebas aportadas y en un término de 10 días hábiles emitirá el Proyecto de resolución, turnándolo de inmediato al Ejecutivo para su sanción correspondiente.
 
-El Ejecutivo, en caso de encontrar procedente la cancelación, emitirá el Acuerdo respectivo, ordenando la notificación al interesado y su publicación en el Periódico Oficial del Estado.
+III. El Ejecutivo, en caso de encontrar procedente la cancelación, emitirá el Acuerdo respectivo, ordenando la notificación al interesado y su publicación en el Periódico Oficial del Estado.
 
 Contra el Acuerdo que decrete la cancelación de la concesión o permiso no procede recurso alguno.
 
@@ -997,13 +997,13 @@ Cada comisión se integrará por un Coordinador General, que será el Presidente
 
 Las Comisiones Consultivas de Tránsito y Transporte tendrán las atribuciones siguientes:
 
-Realizar los estudios y emitir su opinión ante las autoridades competentes, en relación a las tarifas, rutas e itinerarios del Servicio Público de Transporte.
+I. Realizar los estudios y emitir su opinión ante las autoridades competentes, en relación a las tarifas, rutas e itinerarios del Servicio Público de Transporte.
 
-Promover programas y campañas sobre educación vial, a fin de fomentar la conciencia ciudadana para la estricta observancia de esta Ley y su Reglamento.
+II. Promover programas y campañas sobre educación vial, a fin de fomentar la conciencia ciudadana para la estricta observancia de esta Ley y su Reglamento.
 
-Recibir y canalizar ante las autoridades competentes, las quejas de la comunidad por anomalías de las autoridades de Tránsito; y
+III. Recibir y canalizar ante las autoridades competentes, las quejas de la comunidad por anomalías de las autoridades de Tránsito; y
 
-Las demás que a juicio de la Comisión Consultiva cumplan con sus objetivos, siempre que no contravengan las disposiciones de esta Ley y su Reglamento.
+IV. Las demás que a juicio de la Comisión Consultiva cumplan con sus objetivos, siempre que no contravengan las disposiciones de esta Ley y su Reglamento.
 
 #### Capítulo X · DE LAS SANCIONES Y MEDIOS DE IMPUGNACIÓN
 
@@ -1013,21 +1013,21 @@ Las demás que a juicio de la Comisión Consultiva cumplan con sus objetivos, si
 
 Al infractor de la presente ley o de las disposiciones reglamentarias del Estado o las de los municipios, según sea el caso, se deriven se le podrá aplicar, de acuerdo a la gravedad de la falta, una o varias de las sanciones siguientes:
 
-Suspensión, cancelación o retiro de licencia de conducir.
+I. Suspensión, cancelación o retiro de licencia de conducir.
 
-Detención del vehículo automotor y su remisión a las instituciones de resguardo que correspondan.
+II. Detención del vehículo automotor y su remisión a las instituciones de resguardo que correspondan.
 
-Amonestación o apercibimiento.
+III. Amonestación o apercibimiento.
 
-Multa.
+IV. Multa.
 
-Arresto hasta por 36 horas.
+V. Arresto hasta por 36 horas.
 
-Trabajo a favor de la comunidad.
+VI. Trabajo a favor de la comunidad.
 
 *ADICIONADA, P.O. 5 DE JULIO DE 2023*
 
-Asistencia a tres sesiones de centros asistenciales o instituciones para la rehabilitación de personas con problemas de adicciones.
+VII. Asistencia a tres sesiones de centros asistenciales o instituciones para la rehabilitación de personas con problemas de adicciones.
 
 ###### Artículo 49 BIS.
 
@@ -1035,57 +1035,57 @@ Asistencia a tres sesiones de centros asistenciales o instituciones para la reha
 
 Sin demérito del ejercicio de las atribuciones reglamentarias de los Ayuntamientos del Estado por cuanto hace a su circunscripción, así como la especificación de diversas infracciones, considerarán como mínimo las sanciones previstas en este artículo por las acciones referidas, pudiendo incrementarlas si así lo consideran, pero en ningún caso serán inferiores a lo aquí establecido. Al efecto, por las siguientes conductas se impondrán las siguientes sanciones:
 
-Multa equivalente a:
+I. Multa equivalente a:
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Desde dos veces el valor diario de la Unidad de Medida y Actualización, al menor de dieciocho años que conduzca vehículos de motor o motocicletas y no cuente con la licencia de manejo correspondiente, quien será remitido a la autoridad competente, la que deberá hacer del conocimiento de los padres o tutores, o de quienes ejerzan la patria potestad o tengan la custodia, de la infracción cometida y la sanción correspondiente;
+a). - Desde dos veces el valor diario de la Unidad de Medida y Actualización, al menor de dieciocho años que conduzca vehículos de motor o motocicletas y no cuente con la licencia de manejo correspondiente, quien será remitido a la autoridad competente, la que deberá hacer del conocimiento de los padres o tutores, o de quienes ejerzan la patria potestad o tengan la custodia, de la infracción cometida y la sanción correspondiente;
 
 *REFORMADO, P.O. 9 DE ENERO DE 2019*
 
-Desde una vez el valor diario de la Unidad de Medida y Actualización, a quien infrinja lo establecido en el artículo 19 Bis; y, desde diez veces el valor diario de la Unidad de Medida y Actualización a quien infrinja lo establecido en el artículo 19 Ter, fracciones II y III, la cual no podrá ser condonada ni reducida;
+b) Desde una vez el valor diario de la Unidad de Medida y Actualización, a quien infrinja lo establecido en el artículo 19 Bis; y, desde diez veces el valor diario de la Unidad de Medida y Actualización a quien infrinja lo establecido en el artículo 19 Ter, fracciones II y III, la cual no podrá ser condonada ni reducida;
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Desde cincuenta veces el valor diario de la Unidad de Medida y Actualización, a quien infrinja lo establecido en el artículo 19 Ter, fracción I, incisos a), b) y c) la cual no podrá ser condonada ni reducida, igual multa a los menores de dieciocho años, que cuenten con licencia provisional e infrinjan lo establecido en este artículo, los que serán remitidos a la autoridad correspondiente quien deberá hacer del conocimiento de los padres o tutores, o de quienes ejerzan la patria potestad o la custodia, de la infracción cometida y la sanción correspondiente. Los padres serán responsables solidarios por el pago de la multa impuesta; y,
+c). - Desde cincuenta veces el valor diario de la Unidad de Medida y Actualización, a quien infrinja lo establecido en el artículo 19 Ter, fracción I, incisos a), b) y c) la cual no podrá ser condonada ni reducida, igual multa a los menores de dieciocho años, que cuenten con licencia provisional e infrinjan lo establecido en este artículo, los que serán remitidos a la autoridad correspondiente quien deberá hacer del conocimiento de los padres o tutores, o de quienes ejerzan la patria potestad o la custodia, de la infracción cometida y la sanción correspondiente. Los padres serán responsables solidarios por el pago de la multa impuesta; y,
 
 *REFORMADO, P.O. 6 DE FEBRERO DE 2020*
 
-\- Desde cuarenta veces el valor diario de la Unidad de Medida y Actualización, a quien se estacione en lugar exclusivo para personas con discapacidad, sin acreditar fehacientemente que el conductor o alguno de sus ocupantes se encuentra en ese supuesto, sanción que no podrá ser condonada ni reducida, asimismo recibirá un taller de inducción relativo a los derechos de las personas con discapacidad que será impartido por el Sistema para el Desarrollo Integral de la Familia en su municipio. Los Ayuntamientos deberán establecer un procedimiento de servicio comunitario, que podrán realizar los infractores para cubrir la sanción impuesta, dicho servicio comunitario no será menor de diez horas y se prestará preferentemente al Sistema DIF municipal.
+d). - Desde cuarenta veces el valor diario de la Unidad de Medida y Actualización, a quien se estacione en lugar exclusivo para personas con discapacidad, sin acreditar fehacientemente que el conductor o alguno de sus ocupantes se encuentra en ese supuesto, sanción que no podrá ser condonada ni reducida, asimismo recibirá un taller de inducción relativo a los derechos de las personas con discapacidad que será impartido por el Sistema para el Desarrollo Integral de la Familia en su municipio. Los Ayuntamientos deberán establecer un procedimiento de servicio comunitario, que podrán realizar los infractores para cubrir la sanción impuesta, dicho servicio comunitario no será menor de diez horas y se prestará preferentemente al Sistema DIF municipal.
 
-Suspensión de licencia:
+II. Suspensión de licencia:
 
 *REFORMADO, P.O. 2 DE NOVIEMBRE DE 2010*
 
-\- Por orden de autoridad competente;
+a). - Por orden de autoridad competente;
 
 *REFORMADO, P.O. 8 DE JULIO DE 2025*
 
-\- Por la acumulación de infracciones cometidas en forma reiterada a esta ley o a su reglamento, ya sea estatal o el de algún municipio;
+b). - Por la acumulación de infracciones cometidas en forma reiterada a esta ley o a su reglamento, ya sea estatal o el de algún municipio;
 
 *REFORMADO, P.O. 8 DE JULIO DE 2025*
 
-\- A la persona que infrinja lo establecido en el artículo 19 Ter, fracciones I, inciso b), II y III de esta ley, o sus colectivos en el Reglamento estatal o municipal de que se trate, pudiendo suspenderse hasta por seis meses, independientemente de otras infracciones a que se haga acreedora;
+c). - A la persona que infrinja lo establecido en el artículo 19 Ter, fracciones I, inciso b), II y III de esta ley, o sus colectivos en el Reglamento estatal o municipal de que se trate, pudiendo suspenderse hasta por seis meses, independientemente de otras infracciones a que se haga acreedora;
 
 *ADICIONADO, P.O. 8 DE JULIO DE 2025*
 
-\- Cuando la persona titular cometa en el término de doce meses, tres infracciones, de las que se sancionen con más de 10 veces el valor diario de la Unidad de Medida y Actualización;
+d). - Cuando la persona titular cometa en el término de doce meses, tres infracciones, de las que se sancionen con más de 10 veces el valor diario de la Unidad de Medida y Actualización;
 
 *ADICIONADO, P.O. 8 DE JULIO DE 2025*
 
-\- Cuando la persona contraiga una enfermedad o le sobrevenga alguna discapacidad o lesión que lo inhabilite temporalmente para conducir y no acredite contar con certificado médico expedido por institución de salud pública en que se señale que es apto para conducir vehículos motorizados;
+e). - Cuando la persona contraiga una enfermedad o le sobrevenga alguna discapacidad o lesión que lo inhabilite temporalmente para conducir y no acredite contar con certificado médico expedido por institución de salud pública en que se señale que es apto para conducir vehículos motorizados;
 
 *ADICIONADO, P.O. 8 DE JULIO DE 2025*
 
-\- A los que incurran por 3 veces consecutivas, en un año calendario, en exceso de velocidad;
+f). - A los que incurran por 3 veces consecutivas, en un año calendario, en exceso de velocidad;
 
 *ADICIONADO, P.O. 8 DE JULIO DE 2025*
 
-\- Quienes habiendo cometido una infracción se den a la fuga y no obedezcan las indicaciones de las autoridades de tránsito para que se detengan empleando violencia física o moral; independientemente de la suspensión correspondiente, los guardias de tránsito estatal o agente (sic) autorizados procederán a su detención y puesta (sic) disposición ante el agente del ministerio público local de conformidad con el artículo 181 del Código Penal para el Estado de Tamaulipas; y
+g). - Quienes habiendo cometido una infracción se den a la fuga y no obedezcan las indicaciones de las autoridades de tránsito para que se detengan empleando violencia física o moral; independientemente de la suspensión correspondiente, los guardias de tránsito estatal o agente (sic) autorizados procederán a su detención y puesta (sic) disposición ante el agente del ministerio público local de conformidad con el artículo 181 del Código Penal para el Estado de Tamaulipas; y
 
 *ADICIONADO, P.O. 8 DE JULIO DE 2025*
 
-\- Quienes conduzcan vehículos motorizados con una cantidad de alcohol en la sangre conforme lo establecido en el artículo 19 Ter, fracción I, inciso a), de esta ley. Solo se levantará la suspensión cuando las personas conductoras que consuman algún tipo de droga comprueben haberse sometido a rehabilitación o terminado el tratamiento médico.
+h). - Quienes conduzcan vehículos motorizados con una cantidad de alcohol en la sangre conforme lo establecido en el artículo 19 Ter, fracción I, inciso a), de esta ley. Solo se levantará la suspensión cuando las personas conductoras que consuman algún tipo de droga comprueben haberse sometido a rehabilitación o terminado el tratamiento médico.
 
 *ADICIONADO, P.O. 8 DE JULIO DE 2025*
 
@@ -1093,49 +1093,49 @@ En el caso de instalarse, en el ámbito jurisdiccional estatal o municipal, los 
 
 *REFORMADA [N. DE E. CON SUS INCISOS], P.O. 8 DE JULIO DE 2025*
 
-Cancelación de licencia o Certificado Médico Toxicológico para operadores de transporte público:
+III. Cancelación de licencia o Certificado Médico Toxicológico para operadores de transporte público:
 
-\- Por orden de autoridad competente;
+a). - Por orden de autoridad competente;
 
-\- A los menores de dieciocho años por la infracción a lo establecido en el artículo 19 Ter, fracción I, inciso b) de esta ley, o sus relativos en el Reglamento estatal o municipal de que se trate, la que podrá solicitar nuevamente hasta su mayoría de edad, siempre y cuando haya transcurrido por lo menos un año posterior a la sanción.; (sic)
+b). - A los menores de dieciocho años por la infracción a lo establecido en el artículo 19 Ter, fracción I, inciso b) de esta ley, o sus relativos en el Reglamento estatal o municipal de que se trate, la que podrá solicitar nuevamente hasta su mayoría de edad, siempre y cuando haya transcurrido por lo menos un año posterior a la sanción.; (sic)
 
-\- Manejar bajo el efecto de drogas enervantes o psicotrópicos;
+c). - Manejar bajo el efecto de drogas enervantes o psicotrópicos;
 
-\- Conducir con una cantidad de alcohol en la sangre conforme lo establecido en el artículo 19 Ter, fracción I, inciso a), de esta ley. Las personas conductoras de vehículos de transporte público de pasajeros, de transporte de carga o de transporte de sustancias tóxicas o peligrosas, no deberán presentar ninguna cantidad de alcohol en la sangre o en aire espirado;
+d). - Conducir con una cantidad de alcohol en la sangre conforme lo establecido en el artículo 19 Ter, fracción I, inciso a), de esta ley. Las personas conductoras de vehículos de transporte público de pasajeros, de transporte de carga o de transporte de sustancias tóxicas o peligrosas, no deberán presentar ninguna cantidad de alcohol en la sangre o en aire espirado;
 
-\- Cuando la persona titular contraiga una enfermedad o le sobrevenga alguna discapacidad o lesión que lo imposibilite permanentemente para conducir y no acredite contar con certificado médico expedido por institución de salud pública en que se señale que es apto para conducir vehículos motorizados;
+e). - Cuando la persona titular contraiga una enfermedad o le sobrevenga alguna discapacidad o lesión que lo imposibilite permanentemente para conducir y no acredite contar con certificado médico expedido por institución de salud pública en que se señale que es apto para conducir vehículos motorizados;
 
-\- Cuando (sic) la persona titular se le sancione en 2 ocasiones con la suspensión de la licencia para conducir vehículos;
+f). - Cuando (sic) la persona titular se le sancione en 2 ocasiones con la suspensión de la licencia para conducir vehículos;
 
-\- Cuando se compruebe que la información o documentos proporcionados para su expedición sea falsa;
+g). - Cuando se compruebe que la información o documentos proporcionados para su expedición sea falsa;
 
-\- Por resolución judicial o administrativa firme;
+h). - Por resolución judicial o administrativa firme;
 
-\- Cuando la Dirección de Tránsito Estatal tenga conocimiento de que ha ocurrido cualquiera de los casos que motiven la suspensión o cancelación de licencias procederá, dentro de las 72 horas siguientes, a remitir el expediente correspondiente a la autoridad competente, para que esta tramité y determiné si procede o no la suspensión o la cancelación de la licencia; y
+i). - Cuando la Dirección de Tránsito Estatal tenga conocimiento de que ha ocurrido cualquiera de los casos que motiven la suspensión o cancelación de licencias procederá, dentro de las 72 horas siguientes, a remitir el expediente correspondiente a la autoridad competente, para que esta tramité y determiné si procede o no la suspensión o la cancelación de la licencia; y
 
-\- Cuando así lo determine la autoridad judicial, de manera fundada y motivada, por el tiempo que al efecto señale.
+j). - Cuando así lo determine la autoridad judicial, de manera fundada y motivada, por el tiempo que al efecto señale.
 
 *REFORMADA, P.O. 8 DE JULIO DE 2025*
 
-Arresto administrativo de 8 hasta por 16 horas, a quien infrinja lo establecido en el artículo 19 Ter, fracción I inciso b) de esta ley; en caso de reincidencia el arresto mínimo será de 16 a 36 horas.
+IV. Arresto administrativo de 8 hasta por 16 horas, a quien infrinja lo establecido en el artículo 19 Ter, fracción I inciso b) de esta ley; en caso de reincidencia el arresto mínimo será de 16 a 36 horas.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 2 DE NOVIEMBRE DE 2010*
 
-Trabajo a favor de la comunidad. Esta sanción se impondrá en jornadas máximas de 8 horas, sin afectar horarios de escuela o de labores, si se tratara de estudiantes o trabajadores, respectivamente.
+V. Trabajo a favor de la comunidad. Esta sanción se impondrá en jornadas máximas de 8 horas, sin afectar horarios de escuela o de labores, si se tratara de estudiantes o trabajadores, respectivamente.
 
 *ADICIONADA, P.O. 5 DE JULIO DE 2023*
 
-Asistencia a tres sesiones de centros asistenciales o instituciones para la rehabilitación de personas con problemas de adicciones, que esté debidamente acreditado, y que expida las constancias respectivas, mismas que deberá hacer llegar a la autoridad competente, a quien infrinja lo establecido en el artículo 19 Ter, fracción I de esta Ley, sin demérito de la multa a la que haya lugar.
+VI. Asistencia a tres sesiones de centros asistenciales o instituciones para la rehabilitación de personas con problemas de adicciones, que esté debidamente acreditado, y que expida las constancias respectivas, mismas que deberá hacer llegar a la autoridad competente, a quien infrinja lo establecido en el artículo 19 Ter, fracción I de esta Ley, sin demérito de la multa a la que haya lugar.
 
 *REFORMADA, P.O. 5 DE JULIO DE 2023*
 
-Detención del vehículo automotor y su remisión a las instituciones de resguardo que correspondan, de 24 hasta 72 horas y multa de hasta dos veces el valor diario de la Unidad de Medida y Actualización, a quien infrinja lo establecido en el artículo 20 Bis de esta Ley, o sus relativos en el Reglamento estatal o municipal de que se trate.
+VII. Detención del vehículo automotor y su remisión a las instituciones de resguardo que correspondan, de 24 hasta 72 horas y multa de hasta dos veces el valor diario de la Unidad de Medida y Actualización, a quien infrinja lo establecido en el artículo 20 Bis de esta Ley, o sus relativos en el Reglamento estatal o municipal de que se trate.
 
 No obstante lo establecido en la fracción VII del presente artículo, no será remitido a las instituciones de resguardo el vehículo en caso de que su propietario o el conductor del mismo retire el objeto que obstruya la visibilidad del conductor; o impida la visión al interior del vehículo, en el momento que la autoridad correspondiente se lo solicite, lo anterior sin demérito de la aplicación de la multa correspondiente.
 
 *ADICIONADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-Para el supuesto de que el vehículo o el poseedor del vehículo no exhiba o cuente con el seguro vehicular vigente, se aplicará una multa desde cuarenta hasta sesenta veces el valor diario de la Unidad de Medida y Actualización; y en el caso de que el vehículo no cuente con el engomado expedido por la Secretaría de Finanzas a vehículos que cuenten con seguro de responsabilidad civil por daños a terceros, bienes y personas y gastos médicos ocupantes, se procederá a la detención del vehículo automotor y se remitirá a las instituciones de resguardo que correspondan y además se aplicará la multa mencionada en este artículo.
+VIII. Para el supuesto de que el vehículo o el poseedor del vehículo no exhiba o cuente con el seguro vehicular vigente, se aplicará una multa desde cuarenta hasta sesenta veces el valor diario de la Unidad de Medida y Actualización; y en el caso de que el vehículo no cuente con el engomado expedido por la Secretaría de Finanzas a vehículos que cuenten con seguro de responsabilidad civil por daños a terceros, bienes y personas y gastos médicos ocupantes, se procederá a la detención del vehículo automotor y se remitirá a las instituciones de resguardo que correspondan y además se aplicará la multa mencionada en este artículo.
 
 Dichas multas no podrán ser condonadas ni reducidas.
 
@@ -1187,11 +1187,11 @@ Los interesados en participar como Agente Ciudadano Auxiliar de Tránsito, deber
 
 *REFORMADA, P.O. 28 DE MAYO DE 2024*
 
-Realizar solicitud por escrito ante las autoridades de Tránsito Estatal o Municipal de coadyuvar como Agente Ciudadano Auxiliar de Tránsito cumpliendo con los requisitos que señalen las leyes respectivas; y
+I. Realizar solicitud por escrito ante las autoridades de Tránsito Estatal o Municipal de coadyuvar como Agente Ciudadano Auxiliar de Tránsito cumpliendo con los requisitos que señalen las leyes respectivas; y
 
 *REFORMADA, P.O. 28 DE MAYO DE 2024*
 
-Recibir capacitación vial, impartida de las autoridades de Tránsito Estatal o Municipal.
+II. Recibir capacitación vial, impartida de las autoridades de Tránsito Estatal o Municipal.
 
 *REFORMADO, P.O. 28 DE MAYO DE 2024*
 
@@ -1205,15 +1205,15 @@ Son facultades de los Agentes Ciudadanos Auxiliares de Tránsito, coadyuvar con 
 
 *ADICIONADA, P.O. 13 DE MARZO DE 2007*
 
-Realizar acciones de coordinación y control del tráfico vial;
+I. Realizar acciones de coordinación y control del tráfico vial;
 
 *ADICIONADA, P.O. 13 DE MARZO DE 2007*
 
-Auxiliar a peatones; y
+II. Auxiliar a peatones; y
 
 *ADICIONADA, P.O. 13 DE MARZO DE 2007) (F. DE E., P.O. 29 DE MARZO DE 2007*
 
-Divulgar los reglamentos y educación vial.
+III. Divulgar los reglamentos y educación vial.
 
 *ADICIONADO, P.O. 13 DE MARZO DE 2007*
 
@@ -1239,25 +1239,25 @@ Las autoridades municipales de tránsito, llevarán a cabo en forma permanente c
 
 Las campañas y programas de educación vial deberán referirse cuando menos a los siguientes temas:
 
-Uso correcto y adecuado de las vialidades;
+I. Uso correcto y adecuado de las vialidades;
 
-Comportamiento y normatividad para el peatón;
+II. Comportamiento y normatividad para el peatón;
 
-Comportamiento y normatividad para el conductor;
+III. Comportamiento y normatividad para el conductor;
 
-De los riesgos, daños y sanciones por hablar por teléfono celular, textear o utilizar cualquier dispositivo móvil mientras se conduce vehículos motorizados y no motorizados;
+IV. De los riesgos, daños y sanciones por hablar por teléfono celular, textear o utilizar cualquier dispositivo móvil mientras se conduce vehículos motorizados y no motorizados;
 
-Prevención de accidentes y primeros auxilios;
+V. Prevención de accidentes y primeros auxilios;
 
-Dispositivos para el control de tránsito;
+VI. Dispositivos para el control de tránsito;
 
-Promoción del uso de medios de transporte no contaminantes como la bicicleta;
+VII. Promoción del uso de medios de transporte no contaminantes como la bicicleta;
 
-Conocimientos básicos de esta Ley, su reglamento y los reglamentos de tránsito de los municipios;
+VIII. Conocimientos básicos de esta Ley, su reglamento y los reglamentos de tránsito de los municipios;
 
-Educación ambiental en relación con el tránsito de vehículos; y
+IX. Educación ambiental en relación con el tránsito de vehículos; y
 
-Nociones básicas de mecánica automotriz.
+X. Nociones básicas de mecánica automotriz.
 
 Para garantizar la correcta implementación de lo anterior, las autoridades podrán coadyuvar con los Agentes Ciudadanos Auxiliares de Tránsito.
 
@@ -1317,17 +1317,17 @@ Los prestadores del servicio actuales deberán observar lo establecido en el art
 
 En dicho Programa, y a partir de que entre en vigor esta Ley, se deberá contemplar el inicio del proceso de renovación de las unidades, en los términos y plazos siguientes:
 
-Servicio de pasajeros:
+I. Servicio de pasajeros:
 
 La renovación de unidades será con vehículos de cuatro puertas y se contará con los siguientes plazos:
 
-De sitio.- Ciento ochenta días para unidades de modelo mil novecientos noventa y cinco y anteriores;
+a) De sitio.- Ciento ochenta días para unidades de modelo mil novecientos noventa y cinco y anteriores;
 
-Libre.- Ciento ochenta días para unidades de modelo mil novecientos noventa y ocho y anteriores; y
+b) Libre.- Ciento ochenta días para unidades de modelo mil novecientos noventa y ocho y anteriores; y
 
-De ruta.- En los términos y plazos establecidos en el Convenio que al efecto se suscriba o se encuentre vigente entre los representantes de los prestadores del servicio y el Estado.
+c) De ruta.- En los términos y plazos establecidos en el Convenio que al efecto se suscriba o se encuentre vigente entre los representantes de los prestadores del servicio y el Estado.
 
-Servicio especializado y de carga:
+II. Servicio especializado y de carga:
 
 Sujeto a las condiciones físicas y mecánicas que determine la Dirección.
 

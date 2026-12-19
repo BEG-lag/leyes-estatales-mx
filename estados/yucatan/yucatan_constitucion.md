@@ -188,19 +188,19 @@ Los actos o resoluciones administrativas de las autoridades del Estado, que teng
 
 Todos los habitantes del Estado están obligados a:
 
-Cumplir con las Leyes vigentes y a respetar y obedecer a las autoridades legítimamente constituidas;
+I. Cumplir con las Leyes vigentes y a respetar y obedecer a las autoridades legítimamente constituidas;
 
-Contribuir a los gastos públicos del Estado como del Municipio en que residan, de la manera proporcional y equitativa, que dispongan las leyes que establezcan contribuciones, que para tal efecto expida el Congreso del Estado;
+II. Contribuir a los gastos públicos del Estado como del Municipio en que residan, de la manera proporcional y equitativa, que dispongan las leyes que establezcan contribuciones, que para tal efecto expida el Congreso del Estado;
 
 *REFORMADA, D.O. 24 DE MAYO DE 2006*
 
-Prestar los servicios que las Leyes prescriban, considerándose como tales los servicios que las autoridades requieran, con arreglo a las Leyes, en casos de epidemia, guerra, siniestro o cualquiera otra contingencia grave;
+III. Prestar los servicios que las Leyes prescriban, considerándose como tales los servicios que las autoridades requieran, con arreglo a las Leyes, en casos de epidemia, guerra, siniestro o cualquiera otra contingencia grave;
 
-Inscribirse en el padrón de su municipalidad manifestando la propiedad que tengan, o la industria, profesión o trabajo de que subsistan; y
+IV. Inscribirse en el padrón de su municipalidad manifestando la propiedad que tengan, o la industria, profesión o trabajo de que subsistan; y
 
 *REFORMADA, D.O. 8 DE ABRIL DE 2026*
 
-Corresponsabilizarse con el Estado en la protección y vigilancia de los derechos de las niñas, niños y adolescentes, conforme a las leyes, así como ser responsables de que sus hijas, hijos o pupilos menores de dieciocho años concurran a las escuelas, para recibir la educación obligatoria en los términos que establezca la ley, así como participar en su proceso educativo, al revisar su progreso y desempeño, así como fomentar en ellos, hábitos de una vida saludable, velando siempre por su bienestar y desarrollo.
+V. Corresponsabilizarse con el Estado en la protección y vigilancia de los derechos de las niñas, niños y adolescentes, conforme a las leyes, así como ser responsables de que sus hijas, hijos o pupilos menores de dieciocho años concurran a las escuelas, para recibir la educación obligatoria en los términos que establezca la ley, así como participar en su proceso educativo, al revisar su progreso y desempeño, así como fomentar en ellos, hábitos de una vida saludable, velando siempre por su bienestar y desarrollo.
 
 ###### Artículo 4.
 
@@ -218,13 +218,13 @@ Nadie está obligado al pago de una contribución que no haya sido decretada pre
 
 Son Yucatecos:
 
-todos los nacidos dentro o fuera del territorio del Estado, de padres yucatecos;
+I. todos los nacidos dentro o fuera del territorio del Estado, de padres yucatecos;
 
 *REFORMADA, D.O. 19 DE DICIEMBRE DE 1989*
 
-Los nacionales originarios de las demás Entidades de la República Mexicana, que hubiesen residido en el Estado seis meses consecutivos; y
+II. Los nacionales originarios de las demás Entidades de la República Mexicana, que hubiesen residido en el Estado seis meses consecutivos; y
 
-los extranjeros que se naturalicen con arreglo a las Leyes de la República y que hubieren residido en el Estado seis meses consecutivos.
+III. los extranjeros que se naturalicen con arreglo a las Leyes de la República y que hubieren residido en el Estado seis meses consecutivos.
 
 #### Capítulo II · De los ciudadanos yucatecos
 
@@ -234,9 +234,9 @@ los extranjeros que se naturalicen con arreglo a las Leyes de la República y qu
 
 Son ciudadanos del Estado los varones y las mujeres, que teniendo la calidad de yucatecos, reunan, además, los requisitos siguientes:
 
-Haber cumplido dieciocho años y
+I. Haber cumplido dieciocho años y
 
-Tener un modo honesto de vivir.
+II. Tener un modo honesto de vivir.
 
 ###### Artículo 7.
 
@@ -246,23 +246,23 @@ Son derechos del ciudadano yucateco:
 
 *REFORMADA, D.O. 20 DE JUNIO DE 2014*
 
-Votar en los procedimientos de elección. Las leyes respectivas establecerán la forma de garantizar el acceso de las personas con discapacidad y de los residentes en el extranjero al derecho al sufragio;
+I. Votar en los procedimientos de elección. Las leyes respectivas establecerán la forma de garantizar el acceso de las personas con discapacidad y de los residentes en el extranjero al derecho al sufragio;
 
 *REFORMADA, D.O. 20 DE JUNIO DE 2014*
 
-Poder ser votado para todos los cargos de elección popular y nombrado para cualquier otro empleo o comisión, teniendo las cualidades que establezca la ley de la materia;
+II. Poder ser votado para todos los cargos de elección popular y nombrado para cualquier otro empleo o comisión, teniendo las cualidades que establezca la ley de la materia;
 
 *REFORMADA, D.O. 20 DE JUNIO DE 2014*
 
-Asociarse para tratar los asuntos políticos del Estado;
+III. Asociarse para tratar los asuntos políticos del Estado;
 
 *REFORMADA, D.O. 20 DE JUNIO DE 2014*
 
-Tomar las armas para la defensa del Estado o sus Instituciones, en los términos que prescriban las leyes, y
+IV. Tomar las armas para la defensa del Estado o sus Instituciones, en los términos que prescriban las leyes, y
 
 *ADICIONADA, D.O. 20 DE JUNIO DE 2014*
 
-Participar en los procedimientos de participación ciudadana en los términos previstos en la ley de la materia.
+V. Participar en los procedimientos de participación ciudadana en los términos previstos en la ley de la materia.
 
 ###### Artículo 7 Bis.
 
@@ -270,17 +270,17 @@ Participar en los procedimientos de participación ciudadana en los términos pr
 
 Se reconoce el derecho a la libre determinación del pueblo maya, bajo un marco autonómico en armonía con la unidad Estatal, conforme a las siguientes prerrogativas y atribuciones:
 
-Decidir sus formas internas de convivencia, organización social, económica, política y cultural;
+I. Decidir sus formas internas de convivencia, organización social, económica, política y cultural;
 
-Preservar y enriquecer el idioma maya peninsular, los conocimientos y todos los elementos que constituyan la cultura e identidad del pueblo maya yucateco; para tal efecto, el Estado garantizará, la promoción, difusión, preservación y desarrollo de la lengua maya, por lo que a través de los Poderes públicos y órdenes de gobierno, en el ámbito de sus respectivas competencias, reconocerá, protegerá y promoverá su preservación, uso y desarrollo, en los términos de ley.
+II. Preservar y enriquecer el idioma maya peninsular, los conocimientos y todos los elementos que constituyan la cultura e identidad del pueblo maya yucateco; para tal efecto, el Estado garantizará, la promoción, difusión, preservación y desarrollo de la lengua maya, por lo que a través de los Poderes públicos y órdenes de gobierno, en el ámbito de sus respectivas competencias, reconocerá, protegerá y promoverá su preservación, uso y desarrollo, en los términos de ley.
 
-Acceder al uso, disfrute y aprovechamiento sustentable de los recursos naturales, flora y fauna silvestre de los lugares y sitios que habiten o en los que se encuentren ubicadas las comunidades; la libre asociación, y los derechos adquiridos por terceros o integrantes de su comunidad, en los términos y formas que para la propiedad y tenencia de la tierra establece la Constitución Política de los Estados Unidos Mexicanos y demás leyes relativas de la materia; salvo los casos que correspondan a las áreas estratégicas que se encuentran determinadas por las leyes.
+III. Acceder al uso, disfrute y aprovechamiento sustentable de los recursos naturales, flora y fauna silvestre de los lugares y sitios que habiten o en los que se encuentren ubicadas las comunidades; la libre asociación, y los derechos adquiridos por terceros o integrantes de su comunidad, en los términos y formas que para la propiedad y tenencia de la tierra establece la Constitución Política de los Estados Unidos Mexicanos y demás leyes relativas de la materia; salvo los casos que correspondan a las áreas estratégicas que se encuentran determinadas por las leyes.
 
 *REFORMADA, D.O. 27 DE DICIEMBRE DE 2016*
 
-Elegir, de acuerdo con sus normas, procedimientos y prácticas tradicionales, a las autoridades o representantes para el ejercicio de sus formas propias de gobierno interno, garantizando que las mujeres y los hombres indígenas disfruten y ejerzan su derecho de votar y ser votados en condiciones de igualdad; así como a acceder y desempeñar los cargos públicos y de elección popular para los que hayan sido electos o designados. En ningún caso las prácticas comunitarias podrán limitar los derechos político-electorales de los ciudadanos en la elección de sus autoridades municipales.
+IV. Elegir, de acuerdo con sus normas, procedimientos y prácticas tradicionales, a las autoridades o representantes para el ejercicio de sus formas propias de gobierno interno, garantizando que las mujeres y los hombres indígenas disfruten y ejerzan su derecho de votar y ser votados en condiciones de igualdad; así como a acceder y desempeñar los cargos públicos y de elección popular para los que hayan sido electos o designados. En ningún caso las prácticas comunitarias podrán limitar los derechos político-electorales de los ciudadanos en la elección de sus autoridades municipales.
 
-Los integrantes del pueblo maya serán considerados como sujetos de derecho público, tendrán acceso pleno a la jurisdicción del estado, en todos los juicios y procedimientos en que sean parte, individual o colectivamente, por lo que se deberán tomar en cuenta sus prácticas jurídicas y especificidades culturales, respetando los preceptos de esta Constitución; con derecho a ser asistidos por intérprete y defensor, en su propio idioma y cultura.
+V. Los integrantes del pueblo maya serán considerados como sujetos de derecho público, tendrán acceso pleno a la jurisdicción del estado, en todos los juicios y procedimientos en que sean parte, individual o colectivamente, por lo que se deberán tomar en cuenta sus prácticas jurídicas y especificidades culturales, respetando los preceptos de esta Constitución; con derecho a ser asistidos por intérprete y defensor, en su propio idioma y cultura.
 
 Asimismo, compurgarán las penas preferentemente en los establecimientos más cercanos a su domicilio, de modo que se propicie su reintegración a la comunidad, como mecanismo esencial de rehabilitación social.
 
@@ -290,29 +290,29 @@ Asimismo, compurgarán las penas preferentemente en los establecimientos más ce
 
 Son obligaciones del ciudadano yucateco:
 
-inscribirse en los padrones electorales, en los términos que determinen las Leyes;
+I. inscribirse en los padrones electorales, en los términos que determinen las Leyes;
 
-desempeñar los cargos de elección popular del Estado que en ningún caso serán gratuitos;
+II. desempeñar los cargos de elección popular del Estado que en ningún caso serán gratuitos;
 
 *REFORMADA, D.O. 24 DE MAYO DE 2006*
 
-desempeñar los cargos concejales del municipio donde residan;
+III. desempeñar los cargos concejales del municipio donde residan;
 
 *REFORMADA, D.O. 16 DE DICIEMBRE DE 1994*
 
-desempeñar las funciones electorales y las de jurado en los términos de la (sic) leyes respectivas;
+IV. desempeñar las funciones electorales y las de jurado en los términos de la (sic) leyes respectivas;
 
 *REFORMADA, D.O. 24 DE MAYO DE 2006) (F. DE E., D.O. 28 DE SEPTIEMBRE DE 2006*
 
-inscribirse en las Juntas Municipales de Reclutamiento para el servicio de las armas;
+V. inscribirse en las Juntas Municipales de Reclutamiento para el servicio de las armas;
 
 *REFORMADA, D.O. 31 DE JULIO DE 2019*
 
-Votar en los procedimientos de elección, consulta popular y el de revocación de mandato, en los términos que señale la ley;
+VI. Votar en los procedimientos de elección, consulta popular y el de revocación de mandato, en los términos que señale la ley;
 
 *REFORMADA [N. DE E. ADICIONADA], D.O. 26 DE SEPTIEMBRE DE 2023*
 
-Respetar los símbolos patrios y los estatales.
+VII. Respetar los símbolos patrios y los estatales.
 
 ###### Artículo 9.
 
@@ -444,13 +444,13 @@ Apartado C. Del Financiamiento, acceso a medios de comunicación y propaganda.
 
 La ley garantizará que los partidos y agrupaciones políticas dispongan de los elementos para llevar a cabo sus actividades. Tendrán derecho en la forma que se establezca, al uso permanente de los medios de comunicación social y al financiamiento, garantizando en este caso, que los recursos públicos prevalezcan sobre los de origen privado; de igual modo, la ley establecerá las restricciones en los gastos de precampañas y campañas electorales.
 
-Financiamiento:
+I. Financiamiento:
 
 El financiamiento público de los partidos políticos se compondrá de los montos para el sostenimiento de sus actividades ordinarias permanentes, las tendientes a la obtención del voto durante los procesos electorales y las de carácter específico, se otorgará conforme a lo que disponga la ley y a lo siguiente:
 
 *REFORMADO, D.O. 30 DE MAYO DE 2017*
 
-Para actividades ordinarias permanentes, los montos se fijarán anualmente, multiplicando el número total de ciudadanos inscritos en el padrón electoral estatal por el 65% del valor diario de la unidad de medida y actualización.
+a) Para actividades ordinarias permanentes, los montos se fijarán anualmente, multiplicando el número total de ciudadanos inscritos en el padrón electoral estatal por el 65% del valor diario de la unidad de medida y actualización.
 
 (NOTA: EL 29 DE AGOSTO DE 2017, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 50/2017, DECLARÓ LA INVALIDEZ DEL PÁRRAFO SEGUNDO DEL INCISO A) DE LA FRACCIÓN I DEL APARTADO C DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 30 DE AGOSTO DE 2017 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).
 
@@ -460,17 +460,17 @@ EN LOS MESES Y AÑOS EN LOS QUE NO SE DESARROLLE PROCESO ELECTORAL, DICHO FINANC
 
 EN AMBOS CASOS, el 30% de la cantidad que resulte de acuerdo a lo señalado anteriormente, se distribuirá entre los partidos políticos en partes iguales y el 70% restante se distribuirá de acuerdo con el porcentaje de votos que hubieren obtenido en la elección inmediata anterior de diputados por el principio de mayoría relativa;
 
-Para actividades tendientes a la obtención del voto durante el año en el que se elija Gobernador, diputados y ayuntamientos equivaldrá al 60 % del financiamiento público que le corresponda a cada partido político por actividades ordinarias en ese mismo año. Cuando sólo se elijan diputados y ayuntamientos equivaldrá al 50 % de dicho financiamiento por actividades ordinarias, y
+b) Para actividades tendientes a la obtención del voto durante el año en el que se elija Gobernador, diputados y ayuntamientos equivaldrá al 60 % del financiamiento público que le corresponda a cada partido político por actividades ordinarias en ese mismo año. Cuando sólo se elijan diputados y ayuntamientos equivaldrá al 50 % de dicho financiamiento por actividades ordinarias, y
 
 *REFORMADO, D.O. 22 DE JULIO DE 2020*
 
-Para actividades específicas equivaldrá al 7% del monto total que corresponda cada año por actividades ordinarias. El 30% de la cantidad que resulte de acuerdo con lo señalado anteriormente se distribuirá entre los partidos políticos de forma igualitaria y el 70% restante de acuerdo con el porcentaje de votos que hubieren obtenido en la elección de diputados inmediata anterior. Los partidos políticos deberán destinar, entre el 25% hasta el 50%, del monto que les corresponda de las actividades específicas para la capacitación, promoción y el desarrollo del liderazgo político de las mujeres.
+c) Para actividades específicas equivaldrá al 7% del monto total que corresponda cada año por actividades ordinarias. El 30% de la cantidad que resulte de acuerdo con lo señalado anteriormente se distribuirá entre los partidos políticos de forma igualitaria y el 70% restante de acuerdo con el porcentaje de votos que hubieren obtenido en la elección de diputados inmediata anterior. Los partidos políticos deberán destinar, entre el 25% hasta el 50%, del monto que les corresponda de las actividades específicas para la capacitación, promoción y el desarrollo del liderazgo político de las mujeres.
 
 *REFORMADO, D.O. 30 DE MAYO DE 2017*
 
 La ley fijará los límites a las erogaciones en los procesos internos de selección de candidatos y las campañas electorales de los partidos políticos. El monto máximo que tendrán las aportaciones de sus simpatizantes no podrá exceder anualmente para cada partido del 8% del tope de gastos establecido en la última campaña electoral para Presidente de la República, siempre que dicho monto no rebase el financiamiento público; asimismo ordenará los procedimientos para el control y vigilancia del origen y uso de todos los recursos con que cuenten y dispondrá las sanciones que deban imponerse por el incumplimiento de estas disposiciones.
 
-Acceso a radio y televisión:
+II. Acceso a radio y televisión:
 
 Los partidos políticos y los candidatos independientes solo podrán acceder a la radio y a la televisión, conforme a lo dispuesto en el apartado B de la base III del artículo 41 de la Constitución Política de los Estados Unidos Mexicanos. El Instituto Nacional Electoral administrará los tiempos que correspondan al Estado en radio y televisión en las estaciones y canales de cobertura en la entidad, conforme a lo que determine la ley respectiva.
 
@@ -478,7 +478,7 @@ Los partidos políticos en ningún momento podrán contratar o adquirir, por sí
 
 Ninguna otra persona, física o moral, sea a título propio o por cuenta de terceros, podrá contratar propaganda en radio y televisión dirigida a influir en las preferencias electorales de los ciudadanos, ni a favor o en contra de partidos políticos o de candidatos a cargos de elección popular. Queda prohibida la transmisión en el Estado de este tipo de mensajes contratados en territorio nacional o en el extranjero.
 
-Propaganda Electoral:
+III. Propaganda Electoral:
 
 En la propaganda política o electoral que difundan los partidos o los candidatos independientes deberán abstenerse de expresiones que denigren a las instituciones y a los propios partidos, o que calumnien o difamen a las personas.
 
@@ -592,15 +592,15 @@ Para la asignación de diputados por el principio de representación proporciona
 
 *REFORMADA, D.O. 24 DE MAYO DE 2006*
 
-Deberá acreditar que participa con candidatos en la totalidad de los distritos electorales uninominales.
+I. Deberá acreditar que participa con candidatos en la totalidad de los distritos electorales uninominales.
 
 *REFORMADA, D.O. 24 DE MAYO DE 2006*
 
-Los principios de pluralidad, representatividad y equidad, y
+II. Los principios de pluralidad, representatividad y equidad, y
 
 *REFORMADA, D.O. 10 DE AGOSTO DE 2022*
 
-La obtención del 3% o más de la votación emitida en el Estado.
+III. La obtención del 3% o más de la votación emitida en el Estado.
 
 ###### Artículo 22.
 
@@ -610,51 +610,51 @@ Para ser diputada o diputado, se requiere:
 
 *REFORMADA, D.O. 2 DE FEBRERO 1984*
 
-Ser ciudadano mexicano por nacimiento y tener además la calidad de ciudadano yucateco en el ejercicio de sus derechos;
+I. Ser ciudadano mexicano por nacimiento y tener además la calidad de ciudadano yucateco en el ejercicio de sus derechos;
 
 *REFORMADA, D.O. 15 DE JUNIO DE 2023*
 
-Tener dieciocho años cumplidos el día de la elección;
+II. Tener dieciocho años cumplidos el día de la elección;
 
 *REFORMADA, D.O. 4 DE JULIO DE 2025*
 
-No ser Gobernador del Estado; Magistrado del Tribunal Superior de Justicia, del Tribunal de Disciplina Judicial, del Tribunal de Justicia Administrativa del Estado de Yucatán o del Tribunal de los Trabajadores al Servicio del Estado y de los Municipios; integrante del Órgano de Administración Judicial; regidor o síndico, durante el año calendario de la elección, a menos que se separe de sus funciones 90 días antes de la elección;
+III. No ser Gobernador del Estado; Magistrado del Tribunal Superior de Justicia, del Tribunal de Disciplina Judicial, del Tribunal de Justicia Administrativa del Estado de Yucatán o del Tribunal de los Trabajadores al Servicio del Estado y de los Municipios; integrante del Órgano de Administración Judicial; regidor o síndico, durante el año calendario de la elección, a menos que se separe de sus funciones 90 días antes de la elección;
 
 *REFORMADA, D.O. 24 DE MAYO DE 2006*
 
-No estar en servicio activo en el Ejército Nacional, ni tener el mando de corporación policíaca, cuando menos durante los 90 días anteriores a la fecha de la elección;
+IV. No estar en servicio activo en el Ejército Nacional, ni tener el mando de corporación policíaca, cuando menos durante los 90 días anteriores a la fecha de la elección;
 
 *REFORMADA, D.O. 13 DE MARZO DE 2020*
 
-No haber sido sentenciado con resolución firme de autoridad judicial competente, por la comisión de delito intencional, que amerite pena privativa de la libertad; o por actos de corrupción que ameriten la inhabilitación para ocupar cargos públicos.
+V. No haber sido sentenciado con resolución firme de autoridad judicial competente, por la comisión de delito intencional, que amerite pena privativa de la libertad; o por actos de corrupción que ameriten la inhabilitación para ocupar cargos públicos.
 
 *REFORMADA, D.O. 24 DE MAYO DE 2006*
 
-Residir en el Estado durante los dos años inmediatos anteriores a la fecha de la elección. La vecindad no se pierde ni se interrumpe por ausencias durante el desempeño de cargos públicos federales o de elección popular, ni por la ejecución o cumplimiento, fuera de la entidad, de comisiones oficiales otorgadas por el Gobierno del Estado o por alguno de los organismos e instituciones de los que forme parte el propio Gobierno;
+VI. Residir en el Estado durante los dos años inmediatos anteriores a la fecha de la elección. La vecindad no se pierde ni se interrumpe por ausencias durante el desempeño de cargos públicos federales o de elección popular, ni por la ejecución o cumplimiento, fuera de la entidad, de comisiones oficiales otorgadas por el Gobierno del Estado o por alguno de los organismos e instituciones de los que forme parte el propio Gobierno;
 
 *REFORMADA, D.O. 16 DE DICIEMBRE DE 1994*
 
-No ser ministro de culto religioso alguno, salvo que se haya separado definitivamente 5 años antes del día de la elección;
+VII. No ser ministro de culto religioso alguno, salvo que se haya separado definitivamente 5 años antes del día de la elección;
 
 *REFORMADA, D.O. 20 DE JUNIO DE 2014*
 
-No ser Magistrado o Secretario del Tribunal Electoral del Estado de Yucatán, Consejero, Secretario Ejecutivo o sus equivalentes, de los organismos electorales locales o federales, a menos que se separen de sus funciones 3 años antes de la fecha de la elección;
+VIII. No ser Magistrado o Secretario del Tribunal Electoral del Estado de Yucatán, Consejero, Secretario Ejecutivo o sus equivalentes, de los organismos electorales locales o federales, a menos que se separen de sus funciones 3 años antes de la fecha de la elección;
 
 *REFORMADA [N. DE E. ADICIONADA], D.O. 12 DE AGOSTO DE 2022*
 
-No ser deudor alimentario moroso;
+IX. No ser deudor alimentario moroso;
 
 *REFORMADA, D.O. 5 DE NOVIEMBRE DE 2026*
 
-No tener antecedentes penales por violencia familiar, delitos contra la intimidad personal, contra la imagen personal, violencia laboral contra las mujeres, violencia obstétrica, violencia por parentesco, violencia institucional, hostigamiento sexual, acoso sexual, abuso sexual, estupro, violación o feminicidio.
+X. No tener antecedentes penales por violencia familiar, delitos contra la intimidad personal, contra la imagen personal, violencia laboral contra las mujeres, violencia obstétrica, violencia por parentesco, violencia institucional, hostigamiento sexual, acoso sexual, abuso sexual, estupro, violación o feminicidio.
 
 *REFORMADA, D.O. 12 DE AGOSTO DE 2022*
 
-Estar inscrito en el Registro Federal de Electores y contar con Credencial para Votar vigente.
+XI. Estar inscrito en el Registro Federal de Electores y contar con Credencial para Votar vigente.
 
 *ADICIONADA, D.O. 5 DE NOVIEMBRE DE 2026*
 
-No tener o haber tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio o concubinato o relación de pareja, o de parentesco por consanguinidad o civil en línea recta sin limitación de grado y en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que está ejerciendo la titularidad de la diputación.
+XII. No tener o haber tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio o concubinato o relación de pareja, o de parentesco por consanguinidad o civil en línea recta sin limitación de grado y en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que está ejerciendo la titularidad de la diputación.
 
 ###### Artículo 23.
 
@@ -736,23 +736,23 @@ Son facultades y atribuciones del Congreso del Estado:
 
 *REFORMADA, D.O. 26 DE MAYO DE 2005*
 
-Crear nuevos municipios dentro del territorio del Estado, siendo necesario para el efecto, que:
+I. Crear nuevos municipios dentro del territorio del Estado, siendo necesario para el efecto, que:
 
 *REFORMADO, D.O. 1 DE ABRIL DE 2024*
 
-Los centros de población que soliciten erigirse en municipio cuenten por lo menos con quince mil habitantes;
+a) Los centros de población que soliciten erigirse en municipio cuenten por lo menos con quince mil habitantes;
 
-Acredite que cuenta con elementos suficientes para garantizar su permanencia;
+b) Acredite que cuenta con elementos suficientes para garantizar su permanencia;
 
-Los ayuntamientos de los municipios cuyo territorio se pretenda afectar, sean escuchados sobre la conveniencia en este aspecto; quedando obligados a remitir el acuerdo correspondiente, dentro de los doce días hábiles siguientes, al de la fecha en que reciban la prevención del Congreso;
+c) Los ayuntamientos de los municipios cuyo territorio se pretenda afectar, sean escuchados sobre la conveniencia en este aspecto; quedando obligados a remitir el acuerdo correspondiente, dentro de los doce días hábiles siguientes, al de la fecha en que reciban la prevención del Congreso;
 
-Se escuchen las comunidades indígenas, que resultaren afectadas.
+d) Se escuchen las comunidades indígenas, que resultaren afectadas.
 
 La ley determinará los términos en los cuales se ejercerá este derecho;
 
-Se tome el parecer del Ejecutivo del Estado, en los términos y condiciones dispuestos en el inciso c) de esta fracción, y
+e) Se tome el parecer del Ejecutivo del Estado, en los términos y condiciones dispuestos en el inciso c) de esta fracción, y
 
-La creación del nuevo municipio, se acuerde con el voto de las dos terceras partes de los integrantes del Congreso.
+f) La creación del nuevo municipio, se acuerde con el voto de las dos terceras partes de los integrantes del Congreso.
 
 *REFORMADO, D.O. 1 DE ABRIL DE 2024*
 
@@ -764,23 +764,23 @@ En la creación de nuevos municipios, los integrantes de las comunidades del pue
 
 *REFORMADA, D.O. 11 DE ABRIL DE 2007*
 
-Arreglar definitivamente los límites municipales, de conformidad con lo establecido por las leyes respectivas y las instancias técnico-normativas de la materia, tomando en consideración la opinión de las comunidades del pueblo maya, cuando resultaren afectados;
+II. Arreglar definitivamente los límites municipales, de conformidad con lo establecido por las leyes respectivas y las instancias técnico-normativas de la materia, tomando en consideración la opinión de las comunidades del pueblo maya, cuando resultaren afectados;
 
-(DEROGADA, D.O. 17 DE MAYO DE 2010)
+III. (DEROGADA, D.O. 17 DE MAYO DE 2010)
 
-(DEROGADA, D.O. 16 DE DICIEMBRE DE 1994)
+IV. (DEROGADA, D.O. 16 DE DICIEMBRE DE 1994)
 
 *ADICIONADA, D.O. 24 DE MAYO DE 2006*
 
-Someter a referéndum las leyes, decretos, y las reformas a esta Constitución, cuando sea procedente, de conformidad con la ley de la materia;
+IV Bis. Someter a referéndum las leyes, decretos, y las reformas a esta Constitución, cuando sea procedente, de conformidad con la ley de la materia;
 
 *REFORMADA, D.O. 4 DE JULIO DE 1938*
 
-dar, interpretar y derogar Leyes y Decretos;
+V. dar, interpretar y derogar Leyes y Decretos;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], D.O. 28 DE FEBRERO DE 2018*
 
-Aprobar, a más tardar, el 15 de diciembre de cada año, la ley de ingresos y el presupuesto de egresos del Gobierno del estado de Yucatán y las leyes de ingresos de los municipios, de conformidad con los requerimientos establecidos en las leyes en materia de presupuesto, contabilidad gubernamental, responsabilidad hacendaria y la demás legislación y normativa aplicable;
+VI. Aprobar, a más tardar, el 15 de diciembre de cada año, la ley de ingresos y el presupuesto de egresos del Gobierno del estado de Yucatán y las leyes de ingresos de los municipios, de conformidad con los requerimientos establecidos en las leyes en materia de presupuesto, contabilidad gubernamental, responsabilidad hacendaria y la demás legislación y normativa aplicable;
 
 *ADICIONADO, D.O. 31 DE AGOSTO DE 2012*
 
@@ -796,7 +796,7 @@ Determinar las bases, montos y plazos con que serán distribuidas las participac
 
 *REFORMADA, D.O. 20 DE ABRIL DE 2016*
 
-Revisar la cuenta pública del año anterior, con el objeto de evaluar los resultados de la gestión financiera, comprobar si se ha ajustado a los criterios señalados por el presupuesto y verificar el cumplimiento de los objetivos contenidos en los programas.
+VII. Revisar la cuenta pública del año anterior, con el objeto de evaluar los resultados de la gestión financiera, comprobar si se ha ajustado a los criterios señalados por el presupuesto y verificar el cumplimiento de los objetivos contenidos en los programas.
 
 La revisión de la cuenta pública la realizará el Congreso, a través de la Auditoría Superior del Estado, de conformidad con lo establecido en las leyes aplicables. Si del examen que esta realice aparecieran discrepancias entre las cantidades correspondientes a los ingresos o a los egresos, con relación a los conceptos y las partidas respectivas o no existiera exactitud o justificación en los ingresos obtenidos o en los gastos realizados, se determinarán las responsabilidades de acuerdo con la ley. En el caso de la revisión sobre el cumplimiento de los objetivos de los programas, dicha autoridad solo podrá emitir las recomendaciones para la mejora en el desempeño de estos, en los términos de la ley.
 
@@ -808,285 +808,285 @@ El Congreso concluirá la revisión de la cuenta pública a más tardar el 31 de
 
 El Congreso evaluará el desempeño de la Auditoria Superior del Estado y al efecto le podrá requerir que le informe sobre la evolución de sus trabajos de fiscalización;
 
-(DEROGADA, D.O. 17 DE MAYO DE 2010)
+VII Bis. (DEROGADA, D.O. 17 DE MAYO DE 2010)
 
 *REFORMADA, D.O. 20 DE ABRIL DE 2016*
 
-Coordinar y evaluar, sin perjuicio de su autonomía técnica, presupuestal y de gestión, el desempeño de las funciones de la Auditoría Superior del Estado, en los términos que disponga la ley de la materia;
+VII Ter. Coordinar y evaluar, sin perjuicio de su autonomía técnica, presupuestal y de gestión, el desempeño de las funciones de la Auditoría Superior del Estado, en los términos que disponga la ley de la materia;
 
 *REFORMADA, D.O. 28 DE FEBRERO DE 2018*
 
-Establecer las bases conforme a las cuales el Poder Ejecutivo y los municipios puedan contraer obligaciones o empréstitos, con las limitaciones impuestas por las leyes que establezcan las bases generales para incurrir en endeudamiento a que se refiere el numeral 3º de la fracción VIII del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos; así como por lo dispuesto en su artículo 117, fracción VIII;
+VIII. Establecer las bases conforme a las cuales el Poder Ejecutivo y los municipios puedan contraer obligaciones o empréstitos, con las limitaciones impuestas por las leyes que establezcan las bases generales para incurrir en endeudamiento a que se refiere el numeral 3º de la fracción VIII del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos; así como por lo dispuesto en su artículo 117, fracción VIII;
 
 *REFORMADA, D.O. 28 DE FEBRERO DE 2018*
 
-Autorizar por el voto de las dos terceras partes de sus miembros presentes, los montos máximos para que, en las mejores condiciones del mercado, el Poder Ejecutivo y los ayuntamientos contraten empréstitos y obligaciones, previo análisis de su destino, capacidad de pago y, en su caso, el otorgamiento de garantía o el establecimiento de la fuente de pago, con las excepciones previstas en la fracción VIII del artículo 117 de la Constitución Política de los Estados Unidos Mexicanos;
+VIII Bis. Autorizar por el voto de las dos terceras partes de sus miembros presentes, los montos máximos para que, en las mejores condiciones del mercado, el Poder Ejecutivo y los ayuntamientos contraten empréstitos y obligaciones, previo análisis de su destino, capacidad de pago y, en su caso, el otorgamiento de garantía o el establecimiento de la fuente de pago, con las excepciones previstas en la fracción VIII del artículo 117 de la Constitución Política de los Estados Unidos Mexicanos;
 
 *REFORMADA, D.O. 2 DE FEBRERO DE 2024*
 
-Aprobar los términos generales o límites y condiciones en que los entes públicos que señale la ley de la materia, celebren o garanticen proyectos integrales de inversión a largo plazo, las asignaciones presupuestarias plurianuales correspondientes, y en su caso, la aportación de bienes o derechos al proyecto, con sujeción a la legislación aplicable;
+VIII Ter. Aprobar los términos generales o límites y condiciones en que los entes públicos que señale la ley de la materia, celebren o garanticen proyectos integrales de inversión a largo plazo, las asignaciones presupuestarias plurianuales correspondientes, y en su caso, la aportación de bienes o derechos al proyecto, con sujeción a la legislación aplicable;
 
 *REFORMADA, D.O. 2 DE FEBRERO DE 2024*
 
-Autorizar la afectación de ingresos a los entes públicos previstos en la ley de la materia, respecto al cumplimiento de todo tipo de obligaciones que deriven de la contratación de financiamiento o de proyectos integrales de inversión a largo plazo y los términos y condiciones para su desafectación conforme a la legislación aplicable.
+VIII Quáter. Autorizar la afectación de ingresos a los entes públicos previstos en la ley de la materia, respecto al cumplimiento de todo tipo de obligaciones que deriven de la contratación de financiamiento o de proyectos integrales de inversión a largo plazo y los términos y condiciones para su desafectación conforme a la legislación aplicable.
 
 *ADICIONADA, D.O. 28 DE FEBRERO DE 2018*
 
-Autorizar por el voto de las dos terceras partes de sus miembros presentes, al Poder Ejecutivo y a los ayuntamientos la celebración de convenios con la federación para la contratación de deuda estatal garantizada, en los términos de las leyes que expida el Congreso de la Unión en esta materia;
+VIII Quinquies. Autorizar por el voto de las dos terceras partes de sus miembros presentes, al Poder Ejecutivo y a los ayuntamientos la celebración de convenios con la federación para la contratación de deuda estatal garantizada, en los términos de las leyes que expida el Congreso de la Unión en esta materia;
 
 *REFORMADA, D.O. 4 DE JULIO DE 1938*
 
-crear o suprimir empleos públicos, y señalar, aumentar o disminuir sus dotaciones;
+IX. crear o suprimir empleos públicos, y señalar, aumentar o disminuir sus dotaciones;
 
 *REFORMADA, D.O. 4 DE JULIO DE 1938*
 
-expedir los Reglamentos que correspondan para fijar y cubrir el contingente de hombres que corresponda dar al Estado para el ejército Nacional;
+X. expedir los Reglamentos que correspondan para fijar y cubrir el contingente de hombres que corresponda dar al Estado para el ejército Nacional;
 
 *REFORMADA, D.O. 4 DE JULIO DE 1938*
 
-autorizar la organización, disciplina e instrucción de la Guardia Nacional y de la Policía de los municipios;
+XI. autorizar la organización, disciplina e instrucción de la Guardia Nacional y de la Policía de los municipios;
 
 *REFORMADA, D.O. 4 DE JULIO DE 1938*
 
-dar reglas de colonización conforme a las bases que establezca el Congreso General;
+XII. dar reglas de colonización conforme a las bases que establezca el Congreso General;
 
 *REFORMADA, D.O. 4 DE JULIO DE 1938*
 
-conceder amnistías por los delitos cuyo conocimiento pertenezca exclusivamente a los Tribunales del Estado;
+XIII. conceder amnistías por los delitos cuyo conocimiento pertenezca exclusivamente a los Tribunales del Estado;
 
 *REFORMADA, D.O. 4 DE JULIO DE 1938*
 
-conceder premios y recompensas por servicios eminentes prestados al Estado;
+XIV. conceder premios y recompensas por servicios eminentes prestados al Estado;
 
 *REFORMADA, D.O. 11 DE MAYO DE 2007*
 
-Expedir leyes sobre Educación y Cultura, con sujeción a las bases constitucionales federales y las previstas en esta Constitución;
+XV. Expedir leyes sobre Educación y Cultura, con sujeción a las bases constitucionales federales y las previstas en esta Constitución;
 
-(DEROGADA, D.O. 20 DE JUNIO DE 2014)
+XVI. (DEROGADA, D.O. 20 DE JUNIO DE 2014)
 
 *REFORMADA, D.O. 22 DE FEBRERO DE 1988*
 
-Expedir y modificar la Ley que regule su estructura y funcionamiento internos. Esta Ley no podrá ser vetada ni necesita de promulgación del Ejecutivo Estatal para tener vigencia;
+XVII. Expedir y modificar la Ley que regule su estructura y funcionamiento internos. Esta Ley no podrá ser vetada ni necesita de promulgación del Ejecutivo Estatal para tener vigencia;
 
 *REFORMADA, D.O. 4 DE OCTUBRE DE 2010*
 
-Nombrar y remover al Auditor Superior del Estado, al Secretario General del Poder Legislativo, al Director General de Administración y Finanzas, al Director de Evaluación del Presupuesto y al Director del Instituto de Investigaciones Legislativas del Congreso;
+XVIII. Nombrar y remover al Auditor Superior del Estado, al Secretario General del Poder Legislativo, al Director General de Administración y Finanzas, al Director de Evaluación del Presupuesto y al Director del Instituto de Investigaciones Legislativas del Congreso;
 
 *REFORMADO, D.O. 4 DE JULIO DE 1990*
 
-autorizar al Ejecutivo del Estado, para enajenar bienes de la propiedad del Estado, en los casos que señale la Ley, que para tal efecto se expida;
+XIX. autorizar al Ejecutivo del Estado, para enajenar bienes de la propiedad del Estado, en los casos que señale la Ley, que para tal efecto se expida;
 
 *REFORMADA, D.O. 4 DE JULIO DE 1938*
 
-donar a las Instituciones de interés público o de beneficencia, cualquiera clase de bienes de la propiedad del Estado;
+XX. donar a las Instituciones de interés público o de beneficencia, cualquiera clase de bienes de la propiedad del Estado;
 
 *REFORMADA, D.O. 24 DE MAYO DE 2006*
 
-Respecto al cargo del Titular del Poder Ejecutivo:
+XXI. Respecto al cargo del Titular del Poder Ejecutivo:
 
-Expedir el bando solemne, para dar a conocer la declaración de Gobernador electo hecha por el Consejo General del Instituto de Procedimientos Electorales y Participación Ciudadana del Estado de Yucatán, en la forma que establezca la ley de la materia;
+a) Expedir el bando solemne, para dar a conocer la declaración de Gobernador electo hecha por el Consejo General del Instituto de Procedimientos Electorales y Participación Ciudadana del Estado de Yucatán, en la forma que establezca la ley de la materia;
 
 *REFORMADO, D.O. 17 DE MAYO DE 2010*
 
-Recibir el Compromiso Constitucional a que aluden los artículos 67 y 105 de esta Constitución;
+b) Recibir el Compromiso Constitucional a que aluden los artículos 67 y 105 de esta Constitución;
 
 *REFORMADO, D.O. 21 DE ABRIL DE 2023*
 
-Conceder la licencia para separarse de sus funciones, en términos de esta Constitución;
+c) Conceder la licencia para separarse de sus funciones, en términos de esta Constitución;
 
-Nombrar al interino o sustituto, en los casos de falta temporal o absoluta, erigiéndose en Colegio Electoral;
-
-*ADICIONADO, D.O. 21 DE ABRIL DE 2023*
-
-Notificar al Gobernador Interino de la reincorporación del Gobernador Constitucional de su licencia, y
+d) Nombrar al interino o sustituto, en los casos de falta temporal o absoluta, erigiéndose en Colegio Electoral;
 
 *ADICIONADO, D.O. 21 DE ABRIL DE 2023*
 
-Ratificar al Gobernador Interino, designado en términos del artículo 50, párrafo quinto, de esta Constitución, como Gobernador Sustituto en caso de ausencia absoluta del Gobernador Constitucional dentro de los últimos dos años del periodo constitucional;
+e) Notificar al Gobernador Interino de la reincorporación del Gobernador Constitucional de su licencia, y
 
-(DEROGADA, D.O. 5 DE NOVIEMBRE DE 2026)
+*ADICIONADO, D.O. 21 DE ABRIL DE 2023*
 
-*REFORMADA, D.O. 17 DE MAYO DE 2010*
+f) Ratificar al Gobernador Interino, designado en términos del artículo 50, párrafo quinto, de esta Constitución, como Gobernador Sustituto en caso de ausencia absoluta del Gobernador Constitucional dentro de los últimos dos años del periodo constitucional;
 
-Aceptar las renuncias de los Magistrados del Poder Judicial del Estado en los términos del artículo 68 de esta Constitución;
-
-(DEROGADA, D.O. 17 DE MAYO DE 2010)
-
-*REFORMADA, D.O. 4 DE JULIO DE 1938*
-
-hacer uso del derecho de iniciar Leyes que le concede la Constitución General, y aprobar o secundar, cuando lo crea conveniente, las de los Congresos de los otros Estados;
-
-*REFORMADA, D.O. 4 DE JULIO DE 1938*
-
-aprobar o no la formación o erección de nuevos Estados o Territorios;
+XXII. (DEROGADA, D.O. 5 DE NOVIEMBRE DE 2026)
 
 *REFORMADA, D.O. 17 DE MAYO DE 2010*
 
-Recibir el Compromiso Constitucional a los Magistrados del Poder Judicial del Estado a que alude el artículo 67 de esta Constitución;
+XXIII. Aceptar las renuncias de los Magistrados del Poder Judicial del Estado en los términos del artículo 68 de esta Constitución;
+
+XXIII Bis. (DEROGADA, D.O. 17 DE MAYO DE 2010)
+
+*REFORMADA, D.O. 4 DE JULIO DE 1938*
+
+XXIV. hacer uso del derecho de iniciar Leyes que le concede la Constitución General, y aprobar o secundar, cuando lo crea conveniente, las de los Congresos de los otros Estados;
+
+*REFORMADA, D.O. 4 DE JULIO DE 1938*
+
+XXV. aprobar o no la formación o erección de nuevos Estados o Territorios;
+
+*REFORMADA, D.O. 17 DE MAYO DE 2010*
+
+XXVI. Recibir el Compromiso Constitucional a los Magistrados del Poder Judicial del Estado a que alude el artículo 67 de esta Constitución;
 
 *REFORMADA, D.O. 4 DE OCTUBRE DE 2010*
 
-Resolver las peticiones de licencias para separarse de sus respectivos cargos y renuncias de sus integrantes, del Auditor Superior del Estado, Secretario General del Poder Legislativo, Director General de Administración y Finanzas, Director de Evaluación del Presupuesto y del Director del Instituto de Investigaciones Legislativas del Congreso;
+XXVII. Resolver las peticiones de licencias para separarse de sus respectivos cargos y renuncias de sus integrantes, del Auditor Superior del Estado, Secretario General del Poder Legislativo, Director General de Administración y Finanzas, Director de Evaluación del Presupuesto y del Director del Instituto de Investigaciones Legislativas del Congreso;
 
 *REFORMADA, D.O. 28 DE FEBRERO DE 2018*
 
-Presentar la cuenta pública en los términos y las formas que fijen las leyes en la materia;
+XXVII Bis. Presentar la cuenta pública en los términos y las formas que fijen las leyes en la materia;
 
-(DEROGADA, D.O. 24 DE MAYO DE 2006)
+XXVIII. (DEROGADA, D.O. 24 DE MAYO DE 2006)
 
 *REFORMADA, D.O. 4 DE JULIO DE 1938*
 
-arreglar los límites del Estado, por convenios amistosos, los cuales no se llevarán a efecto sin la aprobación del Congreso de la Unión;
+XXIX. arreglar los límites del Estado, por convenios amistosos, los cuales no se llevarán a efecto sin la aprobación del Congreso de la Unión;
 
-(DEROGADA, D.O. 24 DE MAYO DE 2006)
+XXIX Bis. (DEROGADA, D.O. 24 DE MAYO DE 2006)
 
 *REFORMADA, D.O. 4 DE OCTUBRE DE 2010*
 
-Nombrar a la Diputación Permanente que ha de funcionar en el receso del Congreso, antes de la clausura de cada período de sesiones ordinarias;
+XXX. Nombrar a la Diputación Permanente que ha de funcionar en el receso del Congreso, antes de la clausura de cada período de sesiones ordinarias;
 
 *REFORMADA, D.O. 22 DE ABRIL DE 2019*
 
-Designar por el voto de sus dos terceras partes, a la Presidenta o Presidente de la Comisión de Derechos Humanos y a los demás integrantes del Consejo Consultivo. Esta elección se ajustará a un procedimiento de consulta pública, que deberá ser transparente, en los términos y condiciones que determine la Ley;
+XXXI. Designar por el voto de sus dos terceras partes, a la Presidenta o Presidente de la Comisión de Derechos Humanos y a los demás integrantes del Consejo Consultivo. Esta elección se ajustará a un procedimiento de consulta pública, que deberá ser transparente, en los términos y condiciones que determine la Ley;
 
 *ADICIONADA, D.O. 26 DE JULIO DE 2013*
 
-Solicitar a la Comisión Nacional de los Derechos Humanos la investigación de hechos que constituyan violaciones graves de derechos humanos;
+XXXI Bis. Solicitar a la Comisión Nacional de los Derechos Humanos la investigación de hechos que constituyan violaciones graves de derechos humanos;
 
 *ADICIONADA, D.O. 26 DE JULIO DE 2013*
 
-Requerir, a solicitud de la Comisión de Derechos Humanos del Estado de Yucatán, la comparecencia de las autoridades o servidores públicos cuando se hayan negado a aceptar o cumplir alguna recomendación emitida por dicho organismo autónomo, a efecto de que expliquen el motivo de su negativa;
+XXXI Ter. Requerir, a solicitud de la Comisión de Derechos Humanos del Estado de Yucatán, la comparecencia de las autoridades o servidores públicos cuando se hayan negado a aceptar o cumplir alguna recomendación emitida por dicho organismo autónomo, a efecto de que expliquen el motivo de su negativa;
 
 *ADICIONADA, D.O. 26 DE JULIO DE 2013*
 
-Analizar el Informe Anual presentado por la Comisión de Derechos Humanos del Estado de Yucatán y hacer público el resultado del mismo;
+XXXI Quáter. Analizar el Informe Anual presentado por la Comisión de Derechos Humanos del Estado de Yucatán y hacer público el resultado del mismo;
 
-(DEROGADA, D.O. 21 DE JULIO DE 2025)
+XXXII. (DEROGADA, D.O. 21 DE JULIO DE 2025)
 
 *ADICIONADA, D.O. 20 DE ABRIL DE 2016*
 
-Designar, por el voto de las dos terceras partes de sus miembros integrantes, a los titulares de los órganos internos de control de los organismos constitucionales autónomos del estado de Yucatán;
+XXXII Bis. Designar, por el voto de las dos terceras partes de sus miembros integrantes, a los titulares de los órganos internos de control de los organismos constitucionales autónomos del estado de Yucatán;
 
 *REFORMADA, D.O. 4 DE JULIO DE 1938*
 
-erigirse en Jurado de Acusación para los altos funcionarios de que tratan los artículos 97 y 98;
+XXXIII. erigirse en Jurado de Acusación para los altos funcionarios de que tratan los artículos 97 y 98;
 
 *REFORMADA, D.O. 29 DE ENERO 1982*
 
-Solicitar al Ejecutivo la comparecencia de cualquier funcionario de la administración pública estatal, para que informe u oriente cuando se discuta una ley o se estudie un negocio, que se relacione con la función de éste;
+XXXIV. Solicitar al Ejecutivo la comparecencia de cualquier funcionario de la administración pública estatal, para que informe u oriente cuando se discuta una ley o se estudie un negocio, que se relacione con la función de éste;
 
 *REFORMADA, D.O. 26 DE MAYO DE 2005*
 
-Expedir las leyes que establezcan las bases para la organización de la administración pública municipal.
+XXXV. Expedir las leyes que establezcan las bases para la organización de la administración pública municipal.
 
 Los ayuntamientos se sujetarán a dichas bases para la elaboración y aprobación de los bandos de policía y gobierno, los reglamentos, circulares y demás disposiciones administrativas de observancia, dentro de sus respectivas jurisdicciones;
 
 *ADICIONADA, D.O. 26 DE MAYO DE 2005*
 
-Formular las disposiciones aplicables, en aquellos municipios que no cuenten con los bandos o reglamentos correspondientes;
+XXXV Bis. Formular las disposiciones aplicables, en aquellos municipios que no cuenten con los bandos o reglamentos correspondientes;
 
 *REFORMADA, D.O. 26 DE MAYO DE 2005*
 
-Expedir la ley que organiza y reglamenta la estructura y funcionamiento de los ayuntamientos, la que tendrá por objeto establecer lo dispuesto en los incisos b), c), d), y e) de la fracción II del artículo 115 de la Constitución Política de los Estados Unidos Mexicanos;
+XXXVI. Expedir la ley que organiza y reglamenta la estructura y funcionamiento de los ayuntamientos, la que tendrá por objeto establecer lo dispuesto en los incisos b), c), d), y e) de la fracción II del artículo 115 de la Constitución Política de los Estados Unidos Mexicanos;
 
 *REFORMADA, D.O. 4 DE JULIO DE 1938*
 
-pedir, si no lo hubiese hecho antes el Ejecutivo del Estado, en caso de trastorno o sublevación interior, la protección de los Poderes de la Unión;
+XXXVII. pedir, si no lo hubiese hecho antes el Ejecutivo del Estado, en caso de trastorno o sublevación interior, la protección de los Poderes de la Unión;
 
 *ADICIONADA, D.O. 26 DE MAYO DE 2005*
 
-Autorizar la celebración de los convenios de coordinación, dispuestos en el párrafo tercero del inciso i) fracción III, del artículo 115 de la Constitución Política de los Estados Unidos Mexicanos;
+XXXVII Bis. Autorizar la celebración de los convenios de coordinación, dispuestos en el párrafo tercero del inciso i) fracción III, del artículo 115 de la Constitución Política de los Estados Unidos Mexicanos;
 
 *REFORMADA, D.O. 2 DE FEBRERO 1984*
 
-Fijar las modalidades que a la propiedad privada deban imponerse para beneficio público; ejercer los derechos que le confieren los artículos 27 y 28 de la Constitución Federal;
+XXXVIII. Fijar las modalidades que a la propiedad privada deban imponerse para beneficio público; ejercer los derechos que le confieren los artículos 27 y 28 de la Constitución Federal;
 
 *REFORMADA, D.O. 26 DE MAYO DE 2005*
 
-Conocer y resolver los desacuerdos que surjan por los convenios que suscriban los Ayuntamientos con el Ejecutivo, conforme a los artículos 115 y 116 de la Constitución Política de los Estados Unidos Mexicanos;
+XXXIX. Conocer y resolver los desacuerdos que surjan por los convenios que suscriban los Ayuntamientos con el Ejecutivo, conforme a los artículos 115 y 116 de la Constitución Política de los Estados Unidos Mexicanos;
 
 *REFORMADA, D.O. 26 DE MAYO DE 2005*
 
-Declarar desaparecido un Ayuntamiento, así como revocar el mandato de sus integrantes, mediante el acuerdo de las dos terceras partes de los Diputados que integran el Congreso, previo el cumplimiento del procedimiento respectivo.
+XL. Declarar desaparecido un Ayuntamiento, así como revocar el mandato de sus integrantes, mediante el acuerdo de las dos terceras partes de los Diputados que integran el Congreso, previo el cumplimiento del procedimiento respectivo.
 
 Para el ejercicio de las facultades señaladas en esta fracción, se deberá garantizar en todo momento, que él Regidor afectado tenga oportunidad para ofrecer pruebas y alegar en su defensa;
 
 *ADICIONADA, D.O. 26 DE MAYO DE 2005*
 
-Designar un Concejo Municipal de entre los ciudadanos y vecinos del municipio de que se trate, en caso de falta absoluta de la totalidad de los integrantes del Ayuntamiento. Dicho Concejo podrá ser:
+XL Bis. Designar un Concejo Municipal de entre los ciudadanos y vecinos del municipio de que se trate, en caso de falta absoluta de la totalidad de los integrantes del Ayuntamiento. Dicho Concejo podrá ser:
 
-Provisional, si su designación se lleva a cabo en el lapso de los primeros seis meses del ejercicio de la gestión, y
+a) Provisional, si su designación se lleva a cabo en el lapso de los primeros seis meses del ejercicio de la gestión, y
 
-Definitivo, si se realiza con posterioridad al mencionado período de tiempo.
+b) Definitivo, si se realiza con posterioridad al mencionado período de tiempo.
 
 Cada Concejo Municipal será conformado con un número de integrantes en proporción al número de habitantes, conforme a lo establecido en la ley de la materia. También estará investido de personalidad jurídica; con las facultades y atribuciones que las leyes determinen.
 
 Sus integrantes no podrán ser electos para el período constitucional inmediato;
 
-(DEROGADA, D.O. 5 DE NOVIEMBRE DE 2026)
+XLI. (DEROGADA, D.O. 5 DE NOVIEMBRE DE 2026)
 
-(DEROGADA, D.O. 16 DE DICIEMBRE DE 1994)
+XLII. (DEROGADA, D.O. 16 DE DICIEMBRE DE 1994)
 
 *REFORMADA, D.O. 12 DE MARZO DE 1993*
 
-Convocar a elecciones extraordinarias en el Distrito Electoral que fuera necesario, con objeto de cubrir las vacantes de sus miembros propietarios y suplentes electos por el principio de mayoría relativa, en los plazos y términos que disponga la ley y la convocatoria respectiva;
+XLIII. Convocar a elecciones extraordinarias en el Distrito Electoral que fuera necesario, con objeto de cubrir las vacantes de sus miembros propietarios y suplentes electos por el principio de mayoría relativa, en los plazos y términos que disponga la ley y la convocatoria respectiva;
 
 *REFORMADA, D.O. 24 DE MAYO DE 2006*
 
-Convocar a elecciones extraordinarias, cuando se declare la nulidad de una elección o la desaparición de un Ayuntamiento, en el plazo y condiciones que dispongan las leyes;
+XLIII Bis. Convocar a elecciones extraordinarias, cuando se declare la nulidad de una elección o la desaparición de un Ayuntamiento, en el plazo y condiciones que dispongan las leyes;
 
-(DEROGADA, D.O. 26 DE MAYO DE 2005)
+XLIV. (DEROGADA, D.O. 26 DE MAYO DE 2005)
 
-(DEROGADA, D.O. 26 DE MAYO DE 2005)
+XLV. (DEROGADA, D.O. 26 DE MAYO DE 2005)
 
 *REFORMADA, D.O. 24 DE MAYO DE 2006*
 
-Formular el proyecto de Presupuesto de Egresos del Poder Legislativo, atendiendo las posibilidades del ingreso y gasto público del Estado, y remitirlo al titular del Poder Ejecutivo, a más tardar el 15 de octubre de cada año; a fin de que éste, considere su incorporación al proyecto de Presupuesto de Egresos del Estado;
+XLVI. Formular el proyecto de Presupuesto de Egresos del Poder Legislativo, atendiendo las posibilidades del ingreso y gasto público del Estado, y remitirlo al titular del Poder Ejecutivo, a más tardar el 15 de octubre de cada año; a fin de que éste, considere su incorporación al proyecto de Presupuesto de Egresos del Estado;
 
 *REFORMADA, D.O. 15 DE SEPTIEMBRE DE 1988*
 
-Determinar los servicios públicos que tendrán a su cargo los municipios según las condiciones territoriales y socioeconómicas de los mismos, así como su capacidad administrativa y financiera;
+XLVII. Determinar los servicios públicos que tendrán a su cargo los municipios según las condiciones territoriales y socioeconómicas de los mismos, así como su capacidad administrativa y financiera;
 
 *REFORMADA, D.O. 5 DE NOVIEMBRE DE 2026*
 
-Ratificar el nombramiento de la persona titular de la dependencia responsable del control interno del Poder Ejecutivo que haga la Gobernadora o Gobernador.
+XLVIII. Ratificar el nombramiento de la persona titular de la dependencia responsable del control interno del Poder Ejecutivo que haga la Gobernadora o Gobernador.
 
 *REFORMADA, D.O. 12 DE SEPTIEMBRE DE 2022*
 
-Designar a la o el Fiscal Especializado en Combate a la Corrupción, a través del mismo procedimiento dispuesto en esta constitución para la o el fiscal general del estado;
+XLIX. Designar a la o el Fiscal Especializado en Combate a la Corrupción, a través del mismo procedimiento dispuesto en esta constitución para la o el fiscal general del estado;
 
 *REFORMADA, D.O. 21 DE ABRIL DE 2023*
 
-Designar por el voto de las dos terceras partes de sus miembros presentes en la sesión respectiva a la persona Titular de la Agencia de Transporte de Yucatán, conforme al procedimiento previsto en esta Constitución;
+L. Designar por el voto de las dos terceras partes de sus miembros presentes en la sesión respectiva a la persona Titular de la Agencia de Transporte de Yucatán, conforme al procedimiento previsto en esta Constitución;
 
 *REFORMADA, D.O. 21 DE ABRIL DE 2023*
 
-Designar y, en su caso, remover al Fiscal General del Estado conforme al procedimiento dispuesto en esta Constitución;
+LI. Designar y, en su caso, remover al Fiscal General del Estado conforme al procedimiento dispuesto en esta Constitución;
 
 *ADICIONADA, D.O. 2 DE FEBRERO DE 2024*
 
-Ratificar, por el voto favorable de la mayoría de sus integrantes presentes, la designación del nombramiento por un plazo de diez años de la persona titular de la Dirección General de la empresa pública Operadora Energética y Marítima de Yucatán, Sociedad Anónima de Capital Variable de Participación Estatal Mayoritaria que realice la persona titular del Poder Ejecutivo Estatal, en términos de la legislación aplicable; así como la prórroga de dicho nombramiento por un único período de igual duración y, en su caso, la remoción de dicho nombramiento por la mayoría absoluta de sus integrantes.
+LI Bis. Ratificar, por el voto favorable de la mayoría de sus integrantes presentes, la designación del nombramiento por un plazo de diez años de la persona titular de la Dirección General de la empresa pública Operadora Energética y Marítima de Yucatán, Sociedad Anónima de Capital Variable de Participación Estatal Mayoritaria que realice la persona titular del Poder Ejecutivo Estatal, en términos de la legislación aplicable; así como la prórroga de dicho nombramiento por un único período de igual duración y, en su caso, la remoción de dicho nombramiento por la mayoría absoluta de sus integrantes.
 
 *ADICIONADA, D.O. 2 DE FEBRERO DE 2024*
 
-Ratificar, por el voto favorable de la mayoría de sus integrantes presentes, la designación del nombramiento por un plazo de seis a diez años de las personas consejeras independientes integrantes del Consejo de Administración de la empresa pública Operadora Energética y Marítima de Yucatán, Sociedad Anónima de Capital Variable de Participación Estatal Mayoritaria, que realice por la persona titular del Poder Ejecutivo del estado, conforme a lo que establezca la ley respectiva; así como la prórroga de dicho nombramiento por un único periodo igual y, en su caso, la remoción de dicho nombramiento por la mayoría absoluta de sus integrantes.
+LI Ter. Ratificar, por el voto favorable de la mayoría de sus integrantes presentes, la designación del nombramiento por un plazo de seis a diez años de las personas consejeras independientes integrantes del Consejo de Administración de la empresa pública Operadora Energética y Marítima de Yucatán, Sociedad Anónima de Capital Variable de Participación Estatal Mayoritaria, que realice por la persona titular del Poder Ejecutivo del estado, conforme a lo que establezca la ley respectiva; así como la prórroga de dicho nombramiento por un único periodo igual y, en su caso, la remoción de dicho nombramiento por la mayoría absoluta de sus integrantes.
 
 *REFORMADA, D.O. 9 DE OCTUBRE DE 2023*
 
-Designar y, en su caso, remover a la persona Titular de la Agencia de Inteligencia Patrimonial y Económica del Estado de Yucatán, conforme al procedimiento previsto en esta Constitución;
+LII. Designar y, en su caso, remover a la persona Titular de la Agencia de Inteligencia Patrimonial y Económica del Estado de Yucatán, conforme al procedimiento previsto en esta Constitución;
 
 *REFORMADA, D.O. 1 DE ABRIL DE 2024*
 
-Designar y, en su caso, remover a la persona Titular de la Secretaría Técnica de la Agencia de Inteligencia Patrimonial y Económica del Estado de Yucatán, conforme al procedimiento previsto en la ley orgánica de esta última;
+LIII. Designar y, en su caso, remover a la persona Titular de la Secretaría Técnica de la Agencia de Inteligencia Patrimonial y Económica del Estado de Yucatán, conforme al procedimiento previsto en la ley orgánica de esta última;
 
 *REFORMADA, D.O. 27 DE JUNIO DE 2024*
 
-Designar, por el voto de las dos terceras partes de sus integrantes, a la persona titular de la Procuraduría de Justicia Ambiental y Urbana del Estado de Yucatán, en los términos establecidos en esta Constitución y en las Leyes aplicables;
+LIV. Designar, por el voto de las dos terceras partes de sus integrantes, a la persona titular de la Procuraduría de Justicia Ambiental y Urbana del Estado de Yucatán, en los términos establecidos en esta Constitución y en las Leyes aplicables;
 
-(DEROGADA, D.O. 4 DE JULIO DE 2025)
+LV. (DEROGADA, D.O. 4 DE JULIO DE 2025)
 
 *ADICIONADA, D.O. 20 DE ABRIL DE 2016*
 
-Las demás que le confiera la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y las leyes que de ella emanen.
+LVI. Las demás que le confiera la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y las leyes que de ella emanen.
 
 ###### Artículo 31.
 
@@ -1126,27 +1126,27 @@ El derecho de iniciar Leyes o Decretos, compete:
 
 *REFORMADA, D.O. 22 DE ABRIL DE 2019*
 
-A las Diputadas y Diputados;
+I. A las Diputadas y Diputados;
 
 *REFORMADA, D.O. 22 DE ABRIL DE 2019*
 
-A la Gobernadora o Gobernador del Estado;
+II. A la Gobernadora o Gobernador del Estado;
 
 *REFORMADA, D.O. 17 DE MAYO DE 2010*
 
-al Tribunal Superior de Justicia en los asuntos de la competencia del Poder Judicial del Estado;
+III. al Tribunal Superior de Justicia en los asuntos de la competencia del Poder Judicial del Estado;
 
 *REFORMADA, D.O. 2 DE FEBRERO 1984*
 
-a los Ayuntamientos o Concejos Municipales que conforme a las Leyes en vigor hagan y realicen sus funciones, tratándose de cuestiones municipales;
+IV. a los Ayuntamientos o Concejos Municipales que conforme a las Leyes en vigor hagan y realicen sus funciones, tratándose de cuestiones municipales;
 
 *ADICIONADA, D.O. 21 DE ABRIL DE 2023*
 
-A las personas titulares de los organismos constitucionales autónomos del estado de Yucatán, exclusivamente sobre temas de su materia o función, y
+V. A las personas titulares de los organismos constitucionales autónomos del estado de Yucatán, exclusivamente sobre temas de su materia o función, y
 
 *REFORMADA, D.O. 22 DE ABRIL DE 2019*
 
-A las y los Ciudadanos, conforme a las modalidades que dispongan las leyes.
+VI. A las y los Ciudadanos, conforme a las modalidades que dispongan las leyes.
 
 ###### Artículo 36.
 
@@ -1202,39 +1202,39 @@ Las atribuciones de la Diputación Permanente son:
 
 *REFORMADA, D.O. 4 DE JULIO DE 1938*
 
-acordar por sí sola, cuando a su juicio lo exijan el bien o la seguridad del Estado, o a petición del Ejecutivo, la convocación del Congreso a sesiones extraordinarias, señalando el objeto u objetos de esas sesiones, y no pudiendo el Congreso ocuparse de más asuntos que aquellos para los que fue convocado;
+I. acordar por sí sola, cuando a su juicio lo exijan el bien o la seguridad del Estado, o a petición del Ejecutivo, la convocación del Congreso a sesiones extraordinarias, señalando el objeto u objetos de esas sesiones, y no pudiendo el Congreso ocuparse de más asuntos que aquellos para los que fue convocado;
 
 *REFORMADA, D.O. 17 DE MAYO DE 2010*
 
-recibir el Compromiso Constitucional a los funcionarios que deban prestarla ante el Congreso;
+II. recibir el Compromiso Constitucional a los funcionarios que deban prestarla ante el Congreso;
 
 *REFORMADA, D.O. 4 DE OCTUBRE DE 2010*
 
-Recibir durante los recesos del Congreso, las iniciativas de Ley, Decreto o Acuerdo, proposiciones y demás asuntos dirigidos a éste y turnarlos para su estudio y dictamen a las comisiones respectivas del Congreso conforme a lo dispuesto en la Ley de Gobierno del Poder Legislativo del Estado de Yucatán, a fin de que se les dé el trámite que corresponda en el inmediato período de sesiones.
+III. Recibir durante los recesos del Congreso, las iniciativas de Ley, Decreto o Acuerdo, proposiciones y demás asuntos dirigidos a éste y turnarlos para su estudio y dictamen a las comisiones respectivas del Congreso conforme a lo dispuesto en la Ley de Gobierno del Poder Legislativo del Estado de Yucatán, a fin de que se les dé el trámite que corresponda en el inmediato período de sesiones.
 
 *REFORMADA, D.O. 4 DE JULIO DE 2025*
 
-Resolver sobre las peticiones de licencia de sus miembros, del Auditor Superior del Estado, del Secretario General del Poder Legislativo, Director General de Administración y Finanzas, Director de Evaluación del Presupuesto y del Director del Instituto de Investigaciones Legislativas del Congreso, cuando traten de separarse temporalmente de sus respectivos encargos; resolver sobre las renuncias de los Magistrados e integrantes del Órgano de Administración Judicial del Poder Judicial del Estado, en los términos de esta Constitución; resolver sobre las renuncias colectivas de los miembros de los Ayuntamientos y acerca de la desintegración de estos, nombrando Concejos en los términos de la fracción XL del artículo 30 de esta Constitución;
+IV. Resolver sobre las peticiones de licencia de sus miembros, del Auditor Superior del Estado, del Secretario General del Poder Legislativo, Director General de Administración y Finanzas, Director de Evaluación del Presupuesto y del Director del Instituto de Investigaciones Legislativas del Congreso, cuando traten de separarse temporalmente de sus respectivos encargos; resolver sobre las renuncias de los Magistrados e integrantes del Órgano de Administración Judicial del Poder Judicial del Estado, en los términos de esta Constitución; resolver sobre las renuncias colectivas de los miembros de los Ayuntamientos y acerca de la desintegración de estos, nombrando Concejos en los términos de la fracción XL del artículo 30 de esta Constitución;
 
 *REFORMADA, D.O. 4 DE OCTUBRE DE 2010*
 
-Nombrar al Auditor Superior del Estado, Secretario General del Poder Legislativo, Director General de Administración y Finanzas, Director de Evaluación del Presupuesto y al Director del Instituto de Investigaciones Legislativas del Congreso, con el carácter de interinos, por falta absoluta o temporal de los propietarios;
+V. Nombrar al Auditor Superior del Estado, Secretario General del Poder Legislativo, Director General de Administración y Finanzas, Director de Evaluación del Presupuesto y al Director del Instituto de Investigaciones Legislativas del Congreso, con el carácter de interinos, por falta absoluta o temporal de los propietarios;
 
 *REFORMADA, D.O. 4 DE JULIO DE 1938*
 
-acordar el pago de los gastos indispensables para la Secretaría;
+VI. acordar el pago de los gastos indispensables para la Secretaría;
 
 *REFORMADA, D.O. 4 DE JULIO DE 1938*
 
-conceder, en su caso, a los Diputados propietarios o suplentes en ejercicio, licencias para separarse de sus funciones o para aceptar algún empleo de nombramiento del Ejecutivo;
+VII. conceder, en su caso, a los Diputados propietarios o suplentes en ejercicio, licencias para separarse de sus funciones o para aceptar algún empleo de nombramiento del Ejecutivo;
 
 *REFORMADA, D.O. 4 DE JULIO DE 1938*
 
-convocar inmediatamente al Congreso, a sesiones extraordinarias, que se efectuarán dentro de los ocho días siguientes, para el nombramiento de Gobernador interino; y
+VIII. convocar inmediatamente al Congreso, a sesiones extraordinarias, que se efectuarán dentro de los ocho días siguientes, para el nombramiento de Gobernador interino; y
 
 *REFORMADA, D.O. 4 DE JULIO DE 1938*
 
-las demás que le confiere esta Constitución.
+IX. las demás que le confiere esta Constitución.
 
 #### Capítulo VI · De la Auditoría Superior del Estado
 
@@ -1262,7 +1262,7 @@ La Auditoría Superior del Estado tendrá a su cargo:
 
 *REFORMADA, D.O. 20 DE ABRIL DE 2016*
 
-Fiscalizar en forma posterior los ingresos, egresos y deuda pública; el manejo, la custodia y la aplicación de los fondos y recursos públicos estatales y municipales, así como realizar auditorías sobre el desempeño en el cumplimiento de los objetivos contenidos en los programas estatales y municipales, a través de los informes que se rendirán en los términos que disponga la ley.
+I. Fiscalizar en forma posterior los ingresos, egresos y deuda pública; el manejo, la custodia y la aplicación de los fondos y recursos públicos estatales y municipales, así como realizar auditorías sobre el desempeño en el cumplimiento de los objetivos contenidos en los programas estatales y municipales, a través de los informes que se rendirán en los términos que disponga la ley.
 
 En el caso de que el estado y sus municipios celebren empréstitos y obligaciones de pago con independencia del origen de los recursos afectados como garantía, la Auditoría Superior del Estado podrá fiscalizar el destino y ejercicio de los recursos correspondientes. Asimismo, fiscalizará los recursos estatales y municipales que se destinen y se ejerzan por cualquier entidad, persona física o moral, pública o privada, y los transferidos a fideicomisos, fondos y mandatos, públicos o privados, o cualquier otra figura jurídica, de conformidad con los procedimientos establecidos en las leyes y sin perjuicio de la competencia de otras autoridades y de los derechos de los usuarios del sistema financiero.
 
@@ -1274,7 +1274,7 @@ Sin perjuicio de lo previsto en el párrafo anterior, en las situaciones y térm
 
 *REFORMADA, D.O. 20 DE ABRIL DE 2016*
 
-Entregar al Congreso el último día hábil de los meses de junio y octubre, así como el 20 de febrero del año siguiente al de la presentación de la cuenta pública, los informes individuales de auditoría que concluya durante el periodo respectivo. Asimismo, en esta última fecha, deberá entregar el Informe General Ejecutivo del Resultado de la Fiscalización Superior de la cuenta pública estatal, el cual se someterá a la consideración del Pleno del Congreso. El informe general ejecutivo y los informes individuales serán de carácter público y tendrán el contenido que determine la ley; estos últimos incluirán como mínimo el dictamen de su revisión, un apartado específico con las observaciones de la Auditoría Superior del Estado, así como las justificaciones y aclaraciones que, en su caso, las entidades fiscalizadas hayan presentado sobre estas.
+II. Entregar al Congreso el último día hábil de los meses de junio y octubre, así como el 20 de febrero del año siguiente al de la presentación de la cuenta pública, los informes individuales de auditoría que concluya durante el periodo respectivo. Asimismo, en esta última fecha, deberá entregar el Informe General Ejecutivo del Resultado de la Fiscalización Superior de la cuenta pública estatal, el cual se someterá a la consideración del Pleno del Congreso. El informe general ejecutivo y los informes individuales serán de carácter público y tendrán el contenido que determine la ley; estos últimos incluirán como mínimo el dictamen de su revisión, un apartado específico con las observaciones de la Auditoría Superior del Estado, así como las justificaciones y aclaraciones que, en su caso, las entidades fiscalizadas hayan presentado sobre estas.
 
 Para tal efecto, de manera previa a la presentación del informe general ejecutivo y de los informes individuales de auditoría, se darán a conocer a las entidades fiscalizadas la parte que les corresponda de los resultados de su revisión, para que estas presenten las justificaciones y aclaraciones que correspondan, las cuales deberán ser valoradas por la Auditoría Superior del Estado para la elaboración de los informes individuales de auditoría.
 
@@ -1290,11 +1290,11 @@ La Auditoría Superior del Estado deberá guardar reserva de sus actuaciones y o
 
 *REFORMADA, D.O. 20 DE ABRIL DE 2016*
 
-Investigar los actos u omisiones que impliquen alguna irregularidad o conducta ilícita en el ingreso, egreso, manejo, custodia y aplicación de fondos y recursos estatales y municipales, y efectuar visitas domiciliarias, para solicitar la exhibición de libros, papeles o archivos indispensables para la realización de sus investigaciones, sujetándose a las leyes y a las formalidades establecidas para los cateos.
+III. Investigar los actos u omisiones que impliquen alguna irregularidad o conducta ilícita en el ingreso, egreso, manejo, custodia y aplicación de fondos y recursos estatales y municipales, y efectuar visitas domiciliarias, para solicitar la exhibición de libros, papeles o archivos indispensables para la realización de sus investigaciones, sujetándose a las leyes y a las formalidades establecidas para los cateos.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], D.O. 14 DE NOVIEMBRE DE 2019*
 
-Promover y denunciar, derivado de sus investigaciones, las responsabilidades administrativas o penales que sean procedentes ante el Tribunal de Justicia Administrativa del Estado de Yucatán y la Fiscalía Especializada en Combate a la Corrupción, para la imposición de las sanciones que correspondan a los servidores públicos y a los particulares.
+IV. Promover y denunciar, derivado de sus investigaciones, las responsabilidades administrativas o penales que sean procedentes ante el Tribunal de Justicia Administrativa del Estado de Yucatán y la Fiscalía Especializada en Combate a la Corrupción, para la imposición de las sanciones que correspondan a los servidores públicos y a los particulares.
 
 *REFORMADO, D.O. 20 DE ABRIL DE 2016*
 
@@ -1312,23 +1312,23 @@ Los servidores públicos estatales y municipales, así como cualquier entidad, p
 
 Para ser titular de la Auditoría Superior del Estado se requiere cumplir, además de los requisitos previstos en la ley, los siguientes:
 
-Ser persona ciudadana mexicana y estar en pleno goce y ejercicio de sus derechos civiles y políticos;
+I. Ser persona ciudadana mexicana y estar en pleno goce y ejercicio de sus derechos civiles y políticos;
 
-Tener cuando menos treinta años cumplidos el día de su designación;
+II. Tener cuando menos treinta años cumplidos el día de su designación;
 
-Contar, al día de su designación, con título y cédula profesional;
+III. Contar, al día de su designación, con título y cédula profesional;
 
-Acreditar, al menos, cinco años de experiencia en materia de control, auditoría financiera y de responsabilidades de los servidores públicos;
+IV. Acreditar, al menos, cinco años de experiencia en materia de control, auditoría financiera y de responsabilidades de los servidores públicos;
 
-Gozar de buena reputación;
+V. Gozar de buena reputación;
 
-No estar cumpliendo sentencia firme emitida por una autoridad judicial competente, que imponga pena privativa de la libertad, por la comisión de un delito intencional o actos de corrupción, que amerite la inhabilitación para ocupar cargos públicos;
+VI. No estar cumpliendo sentencia firme emitida por una autoridad judicial competente, que imponga pena privativa de la libertad, por la comisión de un delito intencional o actos de corrupción, que amerite la inhabilitación para ocupar cargos públicos;
 
-No ser titular del Poder Ejecutivo del Estado, de alguna de las dependencias o entidades de la Administración Pública del Estado de Yucatán, de un organismo autónomo, Senador, Diputado Federal, Diputado Local o Presidente Municipal, a menos que se separe del cargo un año antes de la designación;
+VII. No ser titular del Poder Ejecutivo del Estado, de alguna de las dependencias o entidades de la Administración Pública del Estado de Yucatán, de un organismo autónomo, Senador, Diputado Federal, Diputado Local o Presidente Municipal, a menos que se separe del cargo un año antes de la designación;
 
-No tener antecedentes penales por violencia familiar, delitos contra la intimidad personal, contra la imagen personal, violencia laboral contra las mujeres, violencia obstétrica, violencia por parentesco, violencia institucional, hostigamiento sexual, acoso sexual, abuso sexual, estupro, violación o feminicidio, y
+VIII. No tener antecedentes penales por violencia familiar, delitos contra la intimidad personal, contra la imagen personal, violencia laboral contra las mujeres, violencia obstétrica, violencia por parentesco, violencia institucional, hostigamiento sexual, acoso sexual, abuso sexual, estupro, violación o feminicidio, y
 
-No ser deudor alimentario moroso.
+IX. No ser deudor alimentario moroso.
 
 Durante el ejercicio de su encargo, la persona titular de la Auditoría Superior del Estado no podrá formar parte de ningún partido político, ni desempeñar otro empleo, cargo o comisión, salvo los no remunerados en asociaciones científicas, docentes, artísticas o de beneficencia.
 
@@ -1364,63 +1364,63 @@ Para ser Gobernadora o Gobernador del Estado se requiere, además de lo dispuest
 
 *REFORMADA, D.O. 16 DE DICIEMBRE DE 1994*
 
-ser ciudadano mexicano por nacimiento y tener además la calidad de ciudadano yucateco en el ejercicio de sus derechos;
+I. ser ciudadano mexicano por nacimiento y tener además la calidad de ciudadano yucateco en el ejercicio de sus derechos;
 
 *REFORMADA, D.O. 24 DE MAYO DE 2006) (F. DE E., D.O. 28 DE SEPTIEMBRE DE 2006*
 
-haber nacido en el Estado y con vecindad no menor de un año inmediatamente anterior al día de la elección. La vecindad no se pierde por desempeñar el cargo de Diputado Federal o Senador;
+II. haber nacido en el Estado y con vecindad no menor de un año inmediatamente anterior al día de la elección. La vecindad no se pierde por desempeñar el cargo de Diputado Federal o Senador;
 
 *REFORMADA, D.O. 24 DE MAYO DE 2006*
 
-en caso de no haber nacido en el Estado, tener residencia efectiva en él no menor de 5 años inmediatamente anteriores al día de la elección;
+III. en caso de no haber nacido en el Estado, tener residencia efectiva en él no menor de 5 años inmediatamente anteriores al día de la elección;
 
 *REFORMADA, D.O. 30 DE SEPTIEMBRE DE 1974*
 
-tener treinta años cumplidos el día de la elección;
+IV. tener treinta años cumplidos el día de la elección;
 
 *REFORMADA, D.O. 16 DE DICIEMBRE DE 1994*
 
-no ser ministro de culto religioso alguno, salvo que se haya separado definitivamente 5 años antes del día de la elección;
+V. no ser ministro de culto religioso alguno, salvo que se haya separado definitivamente 5 años antes del día de la elección;
 
 *REFORMADA, D.O. 24 DE MAYO DE 2006) (F. DE E., D.O. 28 DE SEPTIEMBRE DE 2006*
 
-no estar en servicio activo, en caso de pertenecer al Ejército o corporación similar, 90 días antes de la fecha de la elección;
+VI. no estar en servicio activo, en caso de pertenecer al Ejército o corporación similar, 90 días antes de la fecha de la elección;
 
 *REFORMADA, D.O. 24 DE MAYO DE 2006*
 
-no ser titular o encargado del despacho de alguna de las dependencias a que se refiere la Ley Orgánica de la Administración Pública del Estado, a menos que se separe de su puesto 90 días antes de la fecha de la elección;
+VII. no ser titular o encargado del despacho de alguna de las dependencias a que se refiere la Ley Orgánica de la Administración Pública del Estado, a menos que se separe de su puesto 90 días antes de la fecha de la elección;
 
 *REFORMADA, D.O. 22 DE SEPTIEMBRE DE 1987*
 
-no estar comprendido en alguna de las causas de incapacidad establecidas en el artículo 53; y
+VIII. no estar comprendido en alguna de las causas de incapacidad establecidas en el artículo 53; y
 
 *REFORMADA, D.O. 13 DE MARZO DE 2020*
 
-No haber sido sentenciado con resolución firme de autoridad judicial competente, por la comisión de delito intencional, que amerite pena privativa de la libertad; o por actos de corrupción que ameriten la inhabilitación para ocupar cargos públicos.
+IX. No haber sido sentenciado con resolución firme de autoridad judicial competente, por la comisión de delito intencional, que amerite pena privativa de la libertad; o por actos de corrupción que ameriten la inhabilitación para ocupar cargos públicos.
 
 *REFORMADA, D.O. 4 DE JULIO DE 2025*
 
-No ser Magistrado del Tribunal Superior de Justicia, del Tribunal de Disciplina Judicial, del Tribunal de Justicia Administrativa o del Tribunal de los Trabajadores al Servicio del Estado y de los Municipios, integrante del Órgano de Administración Judicial, Diputado local, Regidor o Síndico, a menos que se separe de su cargo ciento veinte días antes de la fecha de la elección;
+X. No ser Magistrado del Tribunal Superior de Justicia, del Tribunal de Disciplina Judicial, del Tribunal de Justicia Administrativa o del Tribunal de los Trabajadores al Servicio del Estado y de los Municipios, integrante del Órgano de Administración Judicial, Diputado local, Regidor o Síndico, a menos que se separe de su cargo ciento veinte días antes de la fecha de la elección;
 
 *REFORMADA, D.O. 20 DE JUNIO DE 2014*
 
-No ser Magistrado o Secretario del Tribunal Electoral del Estado de Yucatán, Consejero, Secretario Ejecutivo o sus equivalentes, de los órganos electorales locales o nacionales, a menos que se separen de sus funciones 3 años antes de la fecha de la elección;
+XI. No ser Magistrado o Secretario del Tribunal Electoral del Estado de Yucatán, Consejero, Secretario Ejecutivo o sus equivalentes, de los órganos electorales locales o nacionales, a menos que se separen de sus funciones 3 años antes de la fecha de la elección;
 
 *REFORMADA [N. DE E. ADICIONADA], D.O. 12 DE AGOSTO DE 2022*
 
-No ser deudor alimentario moroso;
+XII. No ser deudor alimentario moroso;
 
 *REFORMADA, D.O. 5 DE NOVIEMBRE DE 2026*
 
-No tener antecedentes penales por violencia familiar, delitos contra la intimidad personal, contra la imagen personal, violencia laboral contra las mujeres, violencia obstétrica, violencia por parentesco, violencia institucional, hostigamiento sexual, acoso sexual, abuso sexual, estupro, violación o feminicidio.
+XIII. No tener antecedentes penales por violencia familiar, delitos contra la intimidad personal, contra la imagen personal, violencia laboral contra las mujeres, violencia obstétrica, violencia por parentesco, violencia institucional, hostigamiento sexual, acoso sexual, abuso sexual, estupro, violación o feminicidio.
 
 *REFORMADA, D.O. 12 DE AGOSTO DE 2022*
 
-Estar inscrito en el Registro Federal de Electores y contar con Credencial para Votar vigente.
+XIV. Estar inscrito en el Registro Federal de Electores y contar con Credencial para Votar vigente.
 
 *ADICIONADA, D.O. 5 DE NOVIEMBRE DE 2026*
 
-No tener o haber tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio o concubinato o relación de pareja, o de parentesco por consanguinidad o civil en línea recta sin limitación de grado y en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que está ejerciendo la titularidad del Ejecutivo Estatal.
+XV. No tener o haber tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio o concubinato o relación de pareja, o de parentesco por consanguinidad o civil en línea recta sin limitación de grado y en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que está ejerciendo la titularidad del Ejecutivo Estatal.
 
 ###### Artículo 47.
 
@@ -1500,9 +1500,9 @@ El Gobernador del Estado, cuyo origen sea la elección popular, ordinaria o extr
 
 Nunca podrá ser electo para el período inmediato:
 
-El Gobernador sustituto Constitucional, o el designado para concluir el período en caso de falta absoluta del Constitucional, aún cuando tenga distinta denominación.
+A) El Gobernador sustituto Constitucional, o el designado para concluir el período en caso de falta absoluta del Constitucional, aún cuando tenga distinta denominación.
 
-El Gobernador Interino, el provisional o el Ciudadano que bajo cualquiera denominación, supla las faltas temporales del Gobernador, siempre que desempeñe el cargo los dos últimos años del período.
+B) El Gobernador Interino, el provisional o el Ciudadano que bajo cualquiera denominación, supla las faltas temporales del Gobernador, siempre que desempeñe el cargo los dos últimos años del período.
 
 ###### Artículo 54.
 
@@ -1518,49 +1518,49 @@ Siempre que ocurra una falta absoluta o temporal del Gobernador y mientras se re
 
 Son facultades y obligaciones del Gobernador del Estado:
 
-publicar y hacer cumplir las Leyes federales;
+I. publicar y hacer cumplir las Leyes federales;
 
 *REFORMADA, D.O. 26 DE MAYO DE 2005*
 
-promulgar, publicar y ejecutar las leyes que expida el Congreso, proveer en su esfera administrativa, exacta observancia. Publicar los bandos y reglamentos que acuerden los ayuntamientos, siempre y cuando, éstos no cuenten con sus propios órganos de difusión oficial;
+II. promulgar, publicar y ejecutar las leyes que expida el Congreso, proveer en su esfera administrativa, exacta observancia. Publicar los bandos y reglamentos que acuerden los ayuntamientos, siempre y cuando, éstos no cuenten con sus propios órganos de difusión oficial;
 
 *REFORMADA, D.O. 17 DE MAYO DE 2010*
 
-nombrar y remover a los titulares de las dependencias que señala el Código de la Administración Pública de Yucatán, cuyo nombramiento o remoción no estén determinados de otro modo en la Constitución o en las leyes;
+III. nombrar y remover a los titulares de las dependencias que señala el Código de la Administración Pública de Yucatán, cuyo nombramiento o remoción no estén determinados de otro modo en la Constitución o en las leyes;
 
-(DEROGADA, D.O. 21 DE JULIO DE 2025)
-
-*REFORMADA, D.O. 26 DE MAYO DE 2005*
-
-disponer de la Guardia Nacional;
+III Bis. (DEROGADA, D.O. 21 DE JULIO DE 2025)
 
 *REFORMADA, D.O. 26 DE MAYO DE 2005*
 
-disponer de las policías municipales, en aquellos casos que considere como causa de fuerza mayor, o alteración grave del orden público;
+IV. disponer de la Guardia Nacional;
+
+*REFORMADA, D.O. 26 DE MAYO DE 2005*
+
+V. disponer de las policías municipales, en aquellos casos que considere como causa de fuerza mayor, o alteración grave del orden público;
 
 *REFORMADA, D.O. 29 DE ENERO 1982*
 
-nombrar uno o más apoderados para asuntos judiciales, dentro o fuera del Estado;
+VI. nombrar uno o más apoderados para asuntos judiciales, dentro o fuera del Estado;
 
-(DEROGADA, D.O. 9 DE SEPTIEMBRE DE 1988)
+VII. (DEROGADA, D.O. 9 DE SEPTIEMBRE DE 1988)
 
-pedir a la Diputación Permanente que convoque al Congreso a sesiones extraordinarias. En este caso, a la apertura de sesiones deberá concurrir para exponer las razones o causas que hicieron necesaria su convocación, y el asunto o asuntos que ameriten una resolución perentoria;
+VIII. pedir a la Diputación Permanente que convoque al Congreso a sesiones extraordinarias. En este caso, a la apertura de sesiones deberá concurrir para exponer las razones o causas que hicieron necesaria su convocación, y el asunto o asuntos que ameriten una resolución perentoria;
 
-facilitar al Poder Judicial los auxilios que necesite para el ejercicio expedito de sus funciones;
+IX. facilitar al Poder Judicial los auxilios que necesite para el ejercicio expedito de sus funciones;
 
-hacer observaciones a las Leyes y a los Decretos, en los términos que establece el artículo 38 de esta Constitución;
+X. hacer observaciones a las Leyes y a los Decretos, en los términos que establece el artículo 38 de esta Constitución;
 
-hacer uso del derecho de iniciar Leyes que le concede el artículo 35 de la presente Constitución;
+XI. hacer uso del derecho de iniciar Leyes que le concede el artículo 35 de la presente Constitución;
 
-cumplir con lo dispuesto en el artículo 28 de esta Constitución;
+XII. cumplir con lo dispuesto en el artículo 28 de esta Constitución;
 
 *REFORMADA, D.O. 19 DE DICIEMBRE DE 1989*
 
-expedir la convocatoria para las elecciones ordinarias;
+XIII. expedir la convocatoria para las elecciones ordinarias;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], D.O. 28 DE FEBRERO DE 2018*
 
-Presentar ante el Congreso del Estado, a más tardar el 25 de noviembre de cada año, las iniciativas relativas a la ley de ingresos y al presupuesto de egresos del Gobierno del Estado de Yucatán, que regirán durante el año inmediato siguiente, de conformidad con los requerimientos establecidos en las leyes en materia de presupuesto, contabilidad gubernamental, responsabilidad hacendaria y la demás legislación y normativa aplicable.
+XIV. Presentar ante el Congreso del Estado, a más tardar el 25 de noviembre de cada año, las iniciativas relativas a la ley de ingresos y al presupuesto de egresos del Gobierno del Estado de Yucatán, que regirán durante el año inmediato siguiente, de conformidad con los requerimientos establecidos en las leyes en materia de presupuesto, contabilidad gubernamental, responsabilidad hacendaria y la demás legislación y normativa aplicable.
 
 *ADICIONADO, D.O. 31 DE AGOSTO DE 2012*
 
@@ -1570,55 +1570,55 @@ Cuando inicie una administración gubernamental estatal en la fecha prevista en 
 
 Asimismo, deberá incluir en el Presupuesto de Egresos del ejercicio fiscal que corresponda, las partidas necesarias para solventar las obligaciones adquiridas en ejercicios fiscales anteriores y pagaderas en dicho ejercicio, siempre que:
 
-\- Constituyan deuda pública del Estado, o de las entidades paraestatales garantizadas por el Poder Ejecutivo, conforme a lo autorizado por las leyes y los decretos correspondientes, o
+a). - Constituyan deuda pública del Estado, o de las entidades paraestatales garantizadas por el Poder Ejecutivo, conforme a lo autorizado por las leyes y los decretos correspondientes, o
 
-\- Deriven de contratos relativos a proyectos para la prestación de servicios aprobados por el H. Congreso, conforme a la ley de la materia.
+b). - Deriven de contratos relativos a proyectos para la prestación de servicios aprobados por el H. Congreso, conforme a la ley de la materia.
 
 *REFORMADA, D.O. 17 DE MAYO DE 2010*
 
-resolver definitivamente por sí o por conducto del funcionario que al efecto señale el Código de la Administración Pública de Yucatán, sobre las sanciones que las autoridades administrativas apliquen por infracciones a los reglamentos gubernativos, de policía y de los demás recursos que conforme a las Leyes competan;
+XV. resolver definitivamente por sí o por conducto del funcionario que al efecto señale el Código de la Administración Pública de Yucatán, sobre las sanciones que las autoridades administrativas apliquen por infracciones a los reglamentos gubernativos, de policía y de los demás recursos que conforme a las Leyes competan;
 
-(DEROGADA, D.O. 17 DE MAYO DE 2010)
+XVI. (DEROGADA, D.O. 17 DE MAYO DE 2010)
 
-practicar visitas oficiales, cuando lo crea conveniente, a los municipios del Estado;
+XVII. practicar visitas oficiales, cuando lo crea conveniente, a los municipios del Estado;
 
 *REFORMADA, D.O. 29 DE ENERO 1982*
 
-concurrir al Congreso, cuando lo juzgue conveniente, para presentar o sostener alguna Iniciativa del Ejecutivo o autorizar a cualquier funcionario del mismo para dicho objeto;
+XVIII. concurrir al Congreso, cuando lo juzgue conveniente, para presentar o sostener alguna Iniciativa del Ejecutivo o autorizar a cualquier funcionario del mismo para dicho objeto;
 
 *REFORMADA, D.O. 17 DE MAYO DE 2010*
 
-conceder licencia a los servidores públicos y empleados de la Administración Pública Estatal en el ejercicio de su cargo, en términos de la ley;
+XIX. conceder licencia a los servidores públicos y empleados de la Administración Pública Estatal en el ejercicio de su cargo, en términos de la ley;
 
-pedir la protección de los Poderes de la Unión en caso de sublevación o trastorno interior; y
+XX. pedir la protección de los Poderes de la Unión en caso de sublevación o trastorno interior; y
 
 *ADICIONADA, D.O. 26 DE JULIO DE 2013*
 
-Solicitar a la Comisión Nacional de los Derechos Humanos la investigación de hechos que constituyan violaciones graves de derechos humanos;
+XX Bis. Solicitar a la Comisión Nacional de los Derechos Humanos la investigación de hechos que constituyan violaciones graves de derechos humanos;
 
 *REFORMADA, D.O. 20 DE AGOSTO DE 1964*
 
-conceder primas y subsidios a los que establezcan en el Estado, industrias y cultivos nuevos, necesarios o ampliados;
+XXI. conceder primas y subsidios a los que establezcan en el Estado, industrias y cultivos nuevos, necesarios o ampliados;
 
 *REFORMADA, D.O. 31 DE MARZO DE 1988*
 
-establecer los procedimientos de participación y consulta popular en el Sistema Estatal de Planeación Integral y los criterios para la formulación, instrumentación, control y evaluación del plan y los programas sectoriales, especiales, institucionales y operativos;
+XXII. establecer los procedimientos de participación y consulta popular en el Sistema Estatal de Planeación Integral y los criterios para la formulación, instrumentación, control y evaluación del plan y los programas sectoriales, especiales, institucionales y operativos;
 
 *REFORMADA [N. DE E. ADICIONADA], D.O. 24 DE MAYO DE 2006*
 
-disponer lo necesario, en los términos de la ley respectiva, para garantizar el resultado de los plebiscitos;
+XXII Bis. disponer lo necesario, en los términos de la ley respectiva, para garantizar el resultado de los plebiscitos;
 
 *REFORMADA, D.O. 17 DE MAYO DE 2010*
 
-elaborar y remitir el Plan Estatal de Desarrollo, sus actualizaciones, los programas mencionados en la fracción XXII de este Artículo, así como los criterios que le sirven de base al Congreso del Estado para su conocimiento y consideración al ejercer sus atribuciones constitucionales;
+XXIII. elaborar y remitir el Plan Estatal de Desarrollo, sus actualizaciones, los programas mencionados en la fracción XXII de este Artículo, así como los criterios que le sirven de base al Congreso del Estado para su conocimiento y consideración al ejercer sus atribuciones constitucionales;
 
 *REFORMADA, D.O. 10 DE AGOSTO DE 2022*
 
-Presentar la cuenta pública con la documentación respectiva, en los términos y las formas que fijen las leyes en la materia;
+XXIV. Presentar la cuenta pública con la documentación respectiva, en los términos y las formas que fijen las leyes en la materia;
 
 *ADICIONADA, D.O. 10 DE AGOSTO DE 2022*
 
-Optar, en cualquier momento, por la conformación de un gobierno de coalición con uno o varios de los partidos políticos representados en el Congreso del Estado.
+XXV. Optar, en cualquier momento, por la conformación de un gobierno de coalición con uno o varios de los partidos políticos representados en el Congreso del Estado.
 
 *REFORMADO, D.O. 28 DE JUNIO DE 2023*
 
@@ -1628,19 +1628,19 @@ En el caso de que opte por un gobierno de coalición, éste se regulará por el 
 
 El convenio establecerá las bases para su conformación, causas de la disolución del gobierno de coalición, programa de gobierno y la agenda de modernización del marco normativo estatal donde se establezca el programa de trabajo legislativo, conforme las siguientes bases:
 
-Los objetivos comunes en el gobierno de coalición, que podrán quedar registrados en la plataforma electoral.
+a) Los objetivos comunes en el gobierno de coalición, que podrán quedar registrados en la plataforma electoral.
 
-Los cargos públicos objeto del gobierno de coalición a los cuales tendrán acceso los partidos políticos que postulen la candidatura común o en coalición electoral.
+b) Los cargos públicos objeto del gobierno de coalición a los cuales tendrán acceso los partidos políticos que postulen la candidatura común o en coalición electoral.
 
-La proporción de cargos públicos a la que podrán tener acceso los partidos políticos que suscriban el convenio de gobierno de coalición y hayan postulado la candidatura común o en coalición electoral.
+c) La proporción de cargos públicos a la que podrán tener acceso los partidos políticos que suscriban el convenio de gobierno de coalición y hayan postulado la candidatura común o en coalición electoral.
 
-El porcentaje de votación que cada partido político aporte a la candidatura común o de coalición electoral se deberá impactar en el acceso proporcional de cargos públicos que por nivel, importancia o jerarquía disponga el convenio de gobierno de coalición.
+d) El porcentaje de votación que cada partido político aporte a la candidatura común o de coalición electoral se deberá impactar en el acceso proporcional de cargos públicos que por nivel, importancia o jerarquía disponga el convenio de gobierno de coalición.
 
-El mecanismo político de cumplimiento de los términos del convenio de gobierno de coalición; y en su caso, las sanciones por su incumplimiento.
+e) El mecanismo político de cumplimiento de los términos del convenio de gobierno de coalición; y en su caso, las sanciones por su incumplimiento.
 
 *REFORMADA, D.O. 10 DE AGOSTO DE 2022*
 
-Las demás que le confieren esta Constitución y otras Leyes.
+XXVI. Las demás que le confieren esta Constitución y otras Leyes.
 
 #### Capítulo III · Restricciones a las facultades del Gobernador
 
@@ -1652,35 +1652,35 @@ El Gobernador no puede:
 
 *REFORMADA, D.O. 21 DE ABRIL DE 2023*
 
-Renunciar a su cargo sin causa justificada, ni ausentarse del territorio del Estado o separarse del ejercicio de sus funciones por hasta noventa días naturales sin dar aviso o por más de noventa días naturales sin pedir licencia al Congreso, en los términos que establece esta Constitución;
+I. Renunciar a su cargo sin causa justificada, ni ausentarse del territorio del Estado o separarse del ejercicio de sus funciones por hasta noventa días naturales sin dar aviso o por más de noventa días naturales sin pedir licencia al Congreso, en los términos que establece esta Constitución;
 
 *REFORMADA, D.O. 4 DE JULIO DE 1938*
 
-imponer contribuciones;
+II. imponer contribuciones;
 
 *REFORMADA, D.O. 4 DE JULIO DE 1938*
 
-impedir ni retardar la instalación del Congreso;
+III. impedir ni retardar la instalación del Congreso;
 
 *REFORMADA, D.O. 4 DE JULIO DE 1938*
 
-impedir ni retardar las elecciones populares, ni intervenir en ellas para que recaigan en determinada persona, ya sea por sí o por medio de otras autoridades o agentes, siendo esto motivo de responsabilidad y nulidad de la elección;
+IV. impedir ni retardar las elecciones populares, ni intervenir en ellas para que recaigan en determinada persona, ya sea por sí o por medio de otras autoridades o agentes, siendo esto motivo de responsabilidad y nulidad de la elección;
 
 *ADICIONADA, D.O. 24 DE MAYO DE 2006*
 
-impedir o intervenir en los procesos de plebiscito o referéndum, con el objeto de influir en el resultado de los mismos;
+IV Bis. impedir o intervenir en los procesos de plebiscito o referéndum, con el objeto de influir en el resultado de los mismos;
 
 *REFORMADA, D.O. 4 DE JULIO DE 1938*
 
-mezclarse en las causas pendientes, ni disponer durante el juicio de las personas de los reos;
+V. mezclarse en las causas pendientes, ni disponer durante el juicio de las personas de los reos;
 
 *REFORMADA, D.O. 4 DE JULIO DE 1938*
 
-remitir deudas, mandando hacer cortes de cuenta respecto de los deudores del Estado, para dejar insolutos los créditos de la Hacienda Pública; y
+VI. remitir deudas, mandando hacer cortes de cuenta respecto de los deudores del Estado, para dejar insolutos los créditos de la Hacienda Pública; y
 
 *REFORMADA, D.O. 4 DE JULIO DE 1938*
 
-permitir o tolerar que se establezcan en el Estado casas de juegos ilícitos o espectáculos inmorales.
+VII. permitir o tolerar que se establezcan en el Estado casas de juegos ilícitos o espectáculos inmorales.
 
 #### Capítulo IV · De la Organización del Poder Ejecutivo
 
@@ -1808,21 +1808,21 @@ Si el Congreso del estado, nuevamente, no designara a la persona Titular de la P
 
 Para ser Titular de la Procuraduría de Justicia Ambiental y Urbana se requiere:
 
-Ser ciudadano mexicano;
+I. Ser ciudadano mexicano;
 
-Tener cuando menos treinta y cinco años cumplidos el día de la designación;
+II. Tener cuando menos treinta y cinco años cumplidos el día de la designación;
 
-Contar con título profesional de licenciado en derecho, urbanismo, ingeniería civil o arquitectura, biología, medio ambiente, recursos naturales o forestal, con antigüedad mínima de diez años;
+III. Contar con título profesional de licenciado en derecho, urbanismo, ingeniería civil o arquitectura, biología, medio ambiente, recursos naturales o forestal, con antigüedad mínima de diez años;
 
-Acreditar experiencia mínima de cinco años en las materias relacionadas con las atribuciones y objeto de la procuraduría, así como conocimiento comprobable en el marco normativo vigente en el estado de Yucatán y de la procuración o impartición de justicia;
+IV. Acreditar experiencia mínima de cinco años en las materias relacionadas con las atribuciones y objeto de la procuraduría, así como conocimiento comprobable en el marco normativo vigente en el estado de Yucatán y de la procuración o impartición de justicia;
 
-No estar cumpliendo sentencia firme emitida por una autoridad judicial competente, que imponga pena privativa de la libertad por la comisión de un delito de robo, fraude, falsificación, abuso de confianza, peculado, cohecho u otro hecho de corrupción;
+V. No estar cumpliendo sentencia firme emitida por una autoridad judicial competente, que imponga pena privativa de la libertad por la comisión de un delito de robo, fraude, falsificación, abuso de confianza, peculado, cohecho u otro hecho de corrupción;
 
-No estar inhabilitado para desempeñar un empleo, cargo o comisión en el servicio público al momento de la designación;
+VI. No estar inhabilitado para desempeñar un empleo, cargo o comisión en el servicio público al momento de la designación;
 
-No ser persona deudora alimentaria morosa, salvo que acredite estar al corriente del pago, cancele esa deuda, o bien, tramite el descuento correspondiente. y
+VII. No ser persona deudora alimentaria morosa, salvo que acredite estar al corriente del pago, cancele esa deuda, o bien, tramite el descuento correspondiente. y
 
-No tener antecedentes penales por violencia familiar, delitos contra la intimidad personal, contra la imagen personal, violencia laboral contra las mujeres, violencia obstétrica, violencia por parentesco, violencia institucional, hostigamiento sexual, acoso sexual, abuso sexual, estupro, violación o feminicidio.
+VIII. No tener antecedentes penales por violencia familiar, delitos contra la intimidad personal, contra la imagen personal, violencia laboral contra las mujeres, violencia obstétrica, violencia por parentesco, violencia institucional, hostigamiento sexual, acoso sexual, abuso sexual, estupro, violación o feminicidio.
 
 La persona titular de la Procuraduría de Justicia Ambiental y Urbana no podrá tener otro empleo, cargo o comisión, con excepción de los no remunerados en actividades docentes, científicas, culturales, de investigación o de beneficencia. Tampoco podrá asumir un cargo público en las dependencias y entidades estatales ni en los organismos constitucionales autónomos.
 
@@ -1930,43 +1930,43 @@ Para ser electo Magistrada o Magistrado o Jueza o Juez del Poder Judicial del Es
 
 *REFORMADA, D.O. 5 DE MARZO DE 2025*
 
-Ser persona ciudadana mexicana por nacimiento y, además, la calidad de ciudadanía yucateca;
+I. Ser persona ciudadana mexicana por nacimiento y, además, la calidad de ciudadanía yucateca;
 
 *REFORMADA, D.O. 4 DE MAYO DE 2022*
 
-Estar en ejercicio de sus derechos políticos y civiles y gozar de buena reputación, para lo cual se tomará en cuenta no ser deudor alimentario moroso y contar con una trayectoria laboral respetable a través de un estudio minucioso de los antecedentes del postulante en el que se pueda evaluar su conducta ética;
+II. Estar en ejercicio de sus derechos políticos y civiles y gozar de buena reputación, para lo cual se tomará en cuenta no ser deudor alimentario moroso y contar con una trayectoria laboral respetable a través de un estudio minucioso de los antecedentes del postulante en el que se pueda evaluar su conducta ética;
 
 *REFORMADA, D.O. 5 DE MARZO DE 2025*
 
-Contar el día de la elección de personas magistradas y jueces con título y cédula profesional de licenciatura en derecho expedido legalmente y haber obtenido un promedio general de calificación de cuando menos ocho puntos o su equivalente. Cuando se trate del cargo al que se postula, deberá contar con nueve puntos o su equivalente en las materias relacionadas a dicho cargo dentro de la licenciatura, especialidad, maestría o doctorado, asimismo, deberá contar con práctica profesional de al menos tres años en un área jurídica afín a su candidatura;
+III. Contar el día de la elección de personas magistradas y jueces con título y cédula profesional de licenciatura en derecho expedido legalmente y haber obtenido un promedio general de calificación de cuando menos ocho puntos o su equivalente. Cuando se trate del cargo al que se postula, deberá contar con nueve puntos o su equivalente en las materias relacionadas a dicho cargo dentro de la licenciatura, especialidad, maestría o doctorado, asimismo, deberá contar con práctica profesional de al menos tres años en un área jurídica afín a su candidatura;
 
 *REFORMADA, D.O. 5 DE MARZO DE 2025*
 
-Cumplir con lo dispuesto en la fracción IV del artículo 95 de la Constitución Política de los Estados Unidos Mexicanos, y no haber sido sentenciado con resolución firme de la autoridad judicial competente o por actos de corrupción que ameriten la inhabilitación para ocupar cargos públicos;
+IV. Cumplir con lo dispuesto en la fracción IV del artículo 95 de la Constitución Política de los Estados Unidos Mexicanos, y no haber sido sentenciado con resolución firme de la autoridad judicial competente o por actos de corrupción que ameriten la inhabilitación para ocupar cargos públicos;
 
 *REFORMADA, D.O. 5 DE MARZO DE 2025*
 
-Gozar de buena reputación y no haber sido condenado por delito doloso con sanción privativa de la libertad;
+V. Gozar de buena reputación y no haber sido condenado por delito doloso con sanción privativa de la libertad;
 
 *REFORMADA, D.O. 5 DE MARZO DE 2025*
 
-Haber residido en el Estado durante el año anterior al día de la publicación de la convocatoria de elección de magistraturas y juzgadores;
+VI. Haber residido en el Estado durante el año anterior al día de la publicación de la convocatoria de elección de magistraturas y juzgadores;
 
 *REFORMADA, D.O. 5 DE MARZO DE 2025*
 
-No haber sido titular del Poder Ejecutivo del Estado, de alguna de las dependencias o entidades de la Administración Pública del Estado de Yucatán, de un organismo autónomo, Senador, Diputado Federal, Diputado Local, Presidente Municipal o ministro de culto, durante un año previo al día de la convocatoria de elección de magistraturas y juzgadores;
+VII. No haber sido titular del Poder Ejecutivo del Estado, de alguna de las dependencias o entidades de la Administración Pública del Estado de Yucatán, de un organismo autónomo, Senador, Diputado Federal, Diputado Local, Presidente Municipal o ministro de culto, durante un año previo al día de la convocatoria de elección de magistraturas y juzgadores;
 
 *ADICIONADA, D.O. 12 DE AGOSTO DE 2022*
 
-No tener antecedentes penales por violencia familiar, delitos contra la intimidad personal, contra la imagen personal, violencia laboral contra las mujeres, violencia obstétrica, violencia por parentesco, violencia institucional, hostigamiento sexual, acoso sexual, abuso sexual, estupro, violación o feminicidio.
+VIII. No tener antecedentes penales por violencia familiar, delitos contra la intimidad personal, contra la imagen personal, violencia laboral contra las mujeres, violencia obstétrica, violencia por parentesco, violencia institucional, hostigamiento sexual, acoso sexual, abuso sexual, estupro, violación o feminicidio.
 
 *ADICIONADA, D.O. 5 DE MARZO DE 2025*
 
-No ser deudor alimentario moroso.
+IX. No ser deudor alimentario moroso.
 
 *ADICIONADA, D.O. 5 DE NOVIEMBRE DE 2026*
 
-No tener o haber tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio o concubinato o relación de pareja, o de parentesco por consanguinidad o civil en línea recta sin limitación de grado y en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que está ejerciendo la titularidad de la magistratura o del cargo de jueza o juez.
+X. No tener o haber tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio o concubinato o relación de pareja, o de parentesco por consanguinidad o civil en línea recta sin limitación de grado y en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que está ejerciendo la titularidad de la magistratura o del cargo de jueza o juez.
 
 *REFORMADO, D.O. 17 DE MAYO DE 2010*
 
@@ -1990,17 +1990,17 @@ Los Magistrados, Magistradas y Juezas y Jueces del Poder Judicial del Estado de 
 
 *REFORMADO PRIMER PÁRRAFO, D.O. 4 DE SEPTIEMBRE DE 2026*
 
-El Congreso del Estado, publicará la convocatoria para la integración del listado de candidaturas a más tardar el treinta de abril del año anterior al de la elección judicial que corresponda, que contendrá las etapas completas del procedimiento, sus fechas y plazos improrrogables y los cargos a elegir.
+I. El Congreso del Estado, publicará la convocatoria para la integración del listado de candidaturas a más tardar el treinta de abril del año anterior al de la elección judicial que corresponda, que contendrá las etapas completas del procedimiento, sus fechas y plazos improrrogables y los cargos a elegir.
 
 El órgano de administración judicial hará del conocimiento del Congreso Estatal los cargos sujetos a elección, la especialización por materia, el departamento, distrito o circuito judicial respectivo y demás información que requiera.
 
-Los Poderes Públicos locales postularán el número de candidaturas que corresponda a cada cargo conforme a los párrafos segundo y tercero del presente artículo. Para la evaluación y selección de sus postulaciones, observarán lo siguiente:
+II. Los Poderes Públicos locales postularán el número de candidaturas que corresponda a cada cargo conforme a los párrafos segundo y tercero del presente artículo. Para la evaluación y selección de sus postulaciones, observarán lo siguiente:
 
-Los Poderes establecerán mecanismos públicos, abiertos, transparentes, inclusivos y accesibles que permitan la participación de todas las personas interesadas que acrediten los requisitos establecidos en esta Constitución y en las leyes, presenten un ensayo de tres cuartillas donde justifiquen los motivos de su postulación y remitan cinco cartas de referencia de sus vecinos, colegas o personas que respalden su idoneidad para desempeñar el cargo.
+a) Los Poderes establecerán mecanismos públicos, abiertos, transparentes, inclusivos y accesibles que permitan la participación de todas las personas interesadas que acrediten los requisitos establecidos en esta Constitución y en las leyes, presenten un ensayo de tres cuartillas donde justifiquen los motivos de su postulación y remitan cinco cartas de referencia de sus vecinos, colegas o personas que respalden su idoneidad para desempeñar el cargo.
 
 *REFORMADO, D.O. 4 DE SEPTIEMBRE DE 2026*
 
-Cada Poder integrará un Comité de Evaluación conformado por tres personas reconocidas en la actividad jurídica, quienes elegirán de entre sus integrantes a la persona que coordine sus trabajos.
+b) Cada Poder integrará un Comité de Evaluación conformado por tres personas reconocidas en la actividad jurídica, quienes elegirán de entre sus integrantes a la persona que coordine sus trabajos.
 
 Las personas coordinadoras de los tres Comités integrarán una Comisión Coordinadora, responsable de verificar el cumplimiento de los requisitos constitucionales y legales de las personas participantes, establecer criterios y metodologías homologadas de evaluación, selección y exámenes de conocimientos, y emitir acuerdos que regulen los trabajos de los tres Comités.
 
@@ -2008,19 +2008,19 @@ Cada Comité seleccionará, conforme a los criterios definidos por la Comisión 
 
 *REFORMADO, D.O. 4 DE SEPTIEMBRE DE 2026*
 
-Los Comités de Evaluación integrarán un listado de las cuatro personas mejor evaluadas para cada cargo. Posteriormente, depurarán dicho listado mediante insaculación pública para ajustarlo a dos personas para cada cargo. Los Comités garantizarán la paridad de género en el listado de personas a insacular por especialidad y departamento y/o distrito judicial, de ser aplicable. Asimismo, observarán la paridad de género en el listado de propuestas posterior a la insaculación. Ajustados los listados, los Comités los remitirán a la autoridad que represente a cada Poder Público local para su aprobación y envío al Congreso del Estado.
+c) Los Comités de Evaluación integrarán un listado de las cuatro personas mejor evaluadas para cada cargo. Posteriormente, depurarán dicho listado mediante insaculación pública para ajustarlo a dos personas para cada cargo. Los Comités garantizarán la paridad de género en el listado de personas a insacular por especialidad y departamento y/o distrito judicial, de ser aplicable. Asimismo, observarán la paridad de género en el listado de propuestas posterior a la insaculación. Ajustados los listados, los Comités los remitirán a la autoridad que represente a cada Poder Público local para su aprobación y envío al Congreso del Estado.
 
 Para los efectos del párrafo anterior, cada uno de los Poderes postulará dos personas para cada cargo: el Poder Ejecutivo lo hará por conducto de la persona titular de la Gubernatura del Estado; el Poder Legislativo por votación calificada de dos tercios de sus integrantes presentes; y el Poder Judicial, por conducto del Pleno del Tribunal Superior de Justicia del Estado, por mayoría de diez votos.
 
 *REFORMADO PRIMER PÁRRAFO, D.O. 4 DE SEPTIEMBRE DE 2026*
 
-El Congreso del Estado recibirá las postulaciones y remitirá los listados al Instituto Electoral y de Participación Ciudadana de Yucatán en los plazos que refiera la convocatoria, a efecto de que organice el proceso electivo.
+III. El Congreso del Estado recibirá las postulaciones y remitirá los listados al Instituto Electoral y de Participación Ciudadana de Yucatán en los plazos que refiera la convocatoria, a efecto de que organice el proceso electivo.
 
 Las personas candidatas podrán ser postuladas simultáneamente por uno o varios Poderes Públicos locales, siempre que aspiren al mismo cargo. Los Poderes que no remitan sus postulaciones al término del plazo previsto en la convocatoria no podrán hacerlo posteriormente.
 
 *REFORMADO PRIMER PÁRRAFO, D.O. 4 DE SEPTIEMBRE DE 2026*
 
-El Instituto Electoral y de Participación Ciudadana de Yucatán efectuará los cómputos de la elección, publicará los resultados y entregará las constancias de mayoría a las candidaturas que obtengan el mayor número de votos. También declarará la validez de la elección y enviará sus resultados al Tribunal Electoral del Estado. El Tribunal Electoral del Estado resolverá las impugnaciones antes de que el Congreso del Estado instale el primer periodo ordinario de sesiones del año de la elección que corresponda, fecha en que las personas aspirantes electas tomarán protesta de su encargo ante dicho órgano legislativo. Las autoridades electorales no podrán modificar los resultados de la elección ni la asignación de cargos después de esa fecha.
+IV. El Instituto Electoral y de Participación Ciudadana de Yucatán efectuará los cómputos de la elección, publicará los resultados y entregará las constancias de mayoría a las candidaturas que obtengan el mayor número de votos. También declarará la validez de la elección y enviará sus resultados al Tribunal Electoral del Estado. El Tribunal Electoral del Estado resolverá las impugnaciones antes de que el Congreso del Estado instale el primer periodo ordinario de sesiones del año de la elección que corresponda, fecha en que las personas aspirantes electas tomarán protesta de su encargo ante dicho órgano legislativo. Las autoridades electorales no podrán modificar los resultados de la elección ni la asignación de cargos después de esa fecha.
 
 *DEROGADO SEGUNDO PÁRRAFO, D.O. 4 DE SEPTIEMBRE DE 2026*
 
@@ -2098,37 +2098,37 @@ Los impedimentos previstos en este artículo serán aplicables a los servidores 
 
 Corresponde al Pleno del Tribunal Superior de Justicia:
 
-Hacer uso del derecho de iniciar leyes que le confiere esta Constitución;
+I. Hacer uso del derecho de iniciar leyes que le confiere esta Constitución;
 
 *REFORMADA, D.O. 5 DE MARZO DE 2025*
 
-Revisar las decisiones del Órgano de Administración del Poder Judicial respecto de la creación de Departamentos Judiciales y juzgados, modificar su competencia y jurisdicción territorial, en términos de la ley;
+II. Revisar las decisiones del Órgano de Administración del Poder Judicial respecto de la creación de Departamentos Judiciales y juzgados, modificar su competencia y jurisdicción territorial, en términos de la ley;
 
-Resolver las contradicciones entre los criterios que emitan sus Salas, las cuales tendrán carácter obligatorio en los términos que señale la ley;
+III. Resolver las contradicciones entre los criterios que emitan sus Salas, las cuales tendrán carácter obligatorio en los términos que señale la ley;
 
-Expedir el Reglamento Interior, Acuerdos Generales y demás normas administrativas que sean necesarias para el cumplimiento de sus fines;
+IV. Expedir el Reglamento Interior, Acuerdos Generales y demás normas administrativas que sean necesarias para el cumplimiento de sus fines;
 
-Remitir a los poderes, Legislativo y Ejecutivo, del Estado los informes sobre administración de justicia que le soliciten, en los términos de la ley;
+V. Remitir a los poderes, Legislativo y Ejecutivo, del Estado los informes sobre administración de justicia que le soliciten, en los términos de la ley;
 
 *REFORMADA, D.O. 5 DE MARZO DE 2025*
 
-Formular, en conjunto con el órgano de administración del Poder Judicial, el proyecto anual de Presupuesto de Egresos del Tribunal Superior de Justicia, y remitirlo al Poder Ejecutivo para su inclusión en el Proyecto de Presupuesto de Egresos del Gobierno del Estado.
+VI. Formular, en conjunto con el órgano de administración del Poder Judicial, el proyecto anual de Presupuesto de Egresos del Tribunal Superior de Justicia, y remitirlo al Poder Ejecutivo para su inclusión en el Proyecto de Presupuesto de Egresos del Gobierno del Estado.
 
 *REFORMADA, D.O. 1 DE ABRIL DE 2024*
 
-Presentar la cuenta pública, con la documentación respectiva y en los términos establecidos en la Ley de la materia;
+VII. Presentar la cuenta pública, con la documentación respectiva y en los términos establecidos en la Ley de la materia;
 
 *REFORMADA, D.O. 5 DE MARZO DE 2025*
 
-Proponer a las personas para ocupar los cargos en términos del artículo 66 de esta Constitución.
+VIII. Proponer a las personas para ocupar los cargos en términos del artículo 66 de esta Constitución.
 
-(DEROGADA, D.O. 5 DE MARZO DE 2025)
+IX. (DEROGADA, D.O. 5 DE MARZO DE 2025)
 
-(DEROGADA, D.O. 5 DE MARZO DE 2025)
+X. (DEROGADA, D.O. 5 DE MARZO DE 2025)
 
-(DEROGADA, D.O. 5 DE MARZO DE 2025)
+XI. (DEROGADA, D.O. 5 DE MARZO DE 2025)
 
-Las demás que le confieran esta Constitución y otras leyes.
+XII. Las demás que le confieran esta Constitución y otras leyes.
 
 #### Capítulo IV · Del Tribunal de Disciplina del Poder Judicial
 
@@ -2180,23 +2180,23 @@ En su integración deberá privilegiarse el principio de paridad de género.
 
 Para ser integrante del Órgano de Administración del Poder Judicial, se requiere:
 
-Ser persona ciudadana mexicana por nacimiento, y, además, la calidad de ciudadanía yucateca;
+I. Ser persona ciudadana mexicana por nacimiento, y, además, la calidad de ciudadanía yucateca;
 
-Estar en ejercicio de sus derechos políticos y civiles;
+II. Estar en ejercicio de sus derechos políticos y civiles;
 
-Poseer al día de la designación título y cédula profesional de licenciado en administración pública, en finanzas públicas, en economía, en derecho, contador público o alguna carrera afín a tales materias, expedido por autoridad o institución legalmente facultada para ello con antigüedad mínima de 5 años;
+III. Poseer al día de la designación título y cédula profesional de licenciado en administración pública, en finanzas públicas, en economía, en derecho, contador público o alguna carrera afín a tales materias, expedido por autoridad o institución legalmente facultada para ello con antigüedad mínima de 5 años;
 
-Cumplir con lo dispuesto en la fracción IV del artículo 95 de la Constitución Política de los Estados Unidos Mexicanos;
+IV. Cumplir con lo dispuesto en la fracción IV del artículo 95 de la Constitución Política de los Estados Unidos Mexicanos;
 
-Tener cuando menos treinta y cinco años cumplidos el día de la designación y menos de sesenta y cinco;
+V. Tener cuando menos treinta y cinco años cumplidos el día de la designación y menos de sesenta y cinco;
 
-Haber residido en el Estado durante los dos años anteriores al día de la designación;
+VI. Haber residido en el Estado durante los dos años anteriores al día de la designación;
 
-No haber sido titular del Poder Ejecutivo del Estado, de alguna de las dependencias o entidades de la Administración Pública del Estado de Yucatán, de un organismo autónomo, Senador, Diputado Federal, Diputado Local, Presidente Municipal o ministro de culto, durante un año previo al día de la designación;
+VII. No haber sido titular del Poder Ejecutivo del Estado, de alguna de las dependencias o entidades de la Administración Pública del Estado de Yucatán, de un organismo autónomo, Senador, Diputado Federal, Diputado Local, Presidente Municipal o ministro de culto, durante un año previo al día de la designación;
 
-No ser deudor alimentario moroso, y
+VIII. No ser deudor alimentario moroso, y
 
-No tener antecedentes penales por violencia familiar, delitos contra la intimidad personal, contra la imagen personal, violencia laboral contra las mujeres, violencia obstétrica, violencia por parentesco, violencia institucional, hostigamiento sexual, acoso sexual, abuso sexual, estupro, violación o feminicidio.
+IX. No tener antecedentes penales por violencia familiar, delitos contra la intimidad personal, contra la imagen personal, violencia laboral contra las mujeres, violencia obstétrica, violencia por parentesco, violencia institucional, hostigamiento sexual, acoso sexual, abuso sexual, estupro, violación o feminicidio.
 
 Todos los integrantes del Órgano de Administración del Poder Judicial deberán ser personas que se hayan distinguido por su capacidad profesional y administrativa, honestidad y honorabilidad en el ejercicio de sus actividades.
 
@@ -2266,39 +2266,39 @@ El internamiento se utilizará como medida extrema, en el menor tiempo posible, 
 
 Son organismos constitucionales autónomos del Estado de Yucatán:
 
-La Comisión de Derechos Humanos del Estado de Yucatán;
+I. La Comisión de Derechos Humanos del Estado de Yucatán;
 
-(DEROGADA, D.O. 21 DE JULIO DE 2025)
+II. (DEROGADA, D.O. 21 DE JULIO DE 2025)
 
 *REFORMADA, D.O. 20 DE ABRIL DE 2016*
 
-El Instituto Electoral y de Participación Ciudadana de Yucatán;
+III. El Instituto Electoral y de Participación Ciudadana de Yucatán;
 
 *REFORMADA, D.O. 14 DE NOVIEMBRE DE 2019*
 
-El Tribunal Electoral del Estado de Yucatán;
+IV. El Tribunal Electoral del Estado de Yucatán;
 
 *REFORMADA, D.O. 12 DE SEPTIEMBRE DE 2022*
 
-El Tribunal de Justicia Administrativa del Estado de Yucatán;
+V. El Tribunal de Justicia Administrativa del Estado de Yucatán;
 
 *REFORMADA, D.O. 21 DE ABRIL DE 2023*
 
-La Fiscalía Especializada en Combate a la Corrupción del Estado de Yucatán;
+VI. La Fiscalía Especializada en Combate a la Corrupción del Estado de Yucatán;
 
 *REFORMADA, D.O. 21 DE ABRIL DE 2023*
 
-La Agencia de Transporte de Yucatán;
+VII. La Agencia de Transporte de Yucatán;
 
 *REFORMADA, D.O. 27 DE JUNIO DE 2024*
 
-La Fiscalía General del Estado de Yucatán;
+VIII. La Fiscalía General del Estado de Yucatán;
 
 *REFORMADA, D.O. 27 DE JUNIO DE 2024*
 
-La Agencia de Inteligencia Patrimonial y Económica del Estado de Yucatán, y
+IX. La Agencia de Inteligencia Patrimonial y Económica del Estado de Yucatán, y
 
-(DEROGADA, D.O. 4 DE JULIO DE 2025)
+X. (DEROGADA, D.O. 4 DE JULIO DE 2025)
 
 Los organismos autónomos reconocidos por esta Constitución deberán enviar al Poder Ejecutivo del Estado su proyecto de Presupuesto de Egresos, a más tardar el 15 de octubre de cada año. Asimismo, rendirán informe de su cuenta pública en los términos que señale la ley en la materia.
 
@@ -2384,23 +2384,23 @@ El Tribunal de Justicia Administrativa del Estado de Yucatán estará integrado 
 
 Para ser designado Magistrado del Tribunal de Justicia Administrativa del Estado de Yucatán se requiere cumplir con los siguientes requisitos:
 
-Ser persona ciudadana mexicana y estar en pleno goce y ejercicio de sus derechos civiles y políticos;
+I. Ser persona ciudadana mexicana y estar en pleno goce y ejercicio de sus derechos civiles y políticos;
 
-Tener cuando menos treinta años cumplidos el día de su designación;
+II. Tener cuando menos treinta años cumplidos el día de su designación;
 
-Contar al día de su designación, con título y cédula profesional de abogado o licenciado en derecho;
+III. Contar al día de su designación, con título y cédula profesional de abogado o licenciado en derecho;
 
-Acreditar, al menos, cinco años de experiencia en materia de derecho administrativo y responsabilidades de los servidores públicos;
+IV. Acreditar, al menos, cinco años de experiencia en materia de derecho administrativo y responsabilidades de los servidores públicos;
 
-Gozar de buena reputación;
+V. Gozar de buena reputación;
 
-No estar cumpliendo sentencia firme emitida por una autoridad judicial competente, que imponga pena privativa de la libertad, por la comisión de un delito intencional o actos de corrupción, que amerite la inhabilitación para ocupar cargos públicos;
+VI. No estar cumpliendo sentencia firme emitida por una autoridad judicial competente, que imponga pena privativa de la libertad, por la comisión de un delito intencional o actos de corrupción, que amerite la inhabilitación para ocupar cargos públicos;
 
-No ser titular del Poder Ejecutivo del Estado, de alguna de las dependencias o entidades de la Administración Pública del Estado de Yucatán, de un organismo autónomo, Senador, Diputado Federal, Diputado Local o Presidente Municipal, a menos que se separe del cargo un año antes de la designación;
+VII. No ser titular del Poder Ejecutivo del Estado, de alguna de las dependencias o entidades de la Administración Pública del Estado de Yucatán, de un organismo autónomo, Senador, Diputado Federal, Diputado Local o Presidente Municipal, a menos que se separe del cargo un año antes de la designación;
 
-No tener antecedentes penales por violencia familiar, delitos contra la intimidad personal, contra la imagen personal, violencia laboral contra las mujeres, violencia obstétrica, violencia por parentesco, violencia institucional, hostigamiento sexual, acoso sexual, abuso sexual, estupro, violación o feminicidio, y
+VIII. No tener antecedentes penales por violencia familiar, delitos contra la intimidad personal, contra la imagen personal, violencia laboral contra las mujeres, violencia obstétrica, violencia por parentesco, violencia institucional, hostigamiento sexual, acoso sexual, abuso sexual, estupro, violación o feminicidio, y
 
-No ser deudor alimentario moroso.
+IX. No ser deudor alimentario moroso.
 
 *ADICIONADO, D.O. 4 DE JULIO DE 2025*
 
@@ -2434,11 +2434,11 @@ La persona titular de la Agencia de Transporte de Yucatán solo podrá ser remov
 
 Para ser titular de la Agencia de Transporte de Yucatán se deberán cumplir los siguientes requisitos:
 
-Ser persona ciudadana mexicana y estar en pleno goce y ejercicio de sus derechos civiles y políticos;
+I. Ser persona ciudadana mexicana y estar en pleno goce y ejercicio de sus derechos civiles y políticos;
 
-Contar con estudios de maestría o posgrado al día de su elección, expedido por autoridad e institución legalmente facultada para ello, en materia de diseño de políticas públicas, desarrollo económico o afines a la materia de transporte, y
+II. Contar con estudios de maestría o posgrado al día de su elección, expedido por autoridad e institución legalmente facultada para ello, en materia de diseño de políticas públicas, desarrollo económico o afines a la materia de transporte, y
 
-Acreditar tener experiencia comprobable en materia de transporte, de planeación o diseño de políticas públicas en entidades federativas o municipios o haber cursado diplomados o talleres en dichas materias.
+III. Acreditar tener experiencia comprobable en materia de transporte, de planeación o diseño de políticas públicas en entidades federativas o municipios o haber cursado diplomados o talleres en dichas materias.
 
 La persona titular de la Agencia de Transporte de Yucatán será designada mediante el siguiente procedimiento: la persona titular del Poder Ejecutivo someterá una terna a consideración del Congreso del estado, quien designará a quien deba ocupar el cargo, mediante el voto de las dos terceras partes de sus integrantes presentes en la sesión de que se trate. En caso de que no se alcance la votación requerida, la persona titular del Poder Ejecutivo someterá otra terna a la consideración del Congreso. En caso de que nuevamente no se alcance la votación requerida, ocupará el cargo la persona que designe la persona titular del Poder Ejecutivo, que deberá ser integrante de la segunda terna propuesta.
 
@@ -2468,19 +2468,19 @@ Para efectos de lo previsto en el párrafo anterior, serán consideradas como ca
 
 Para ser Titular de la Agencia de Inteligencia Patrimonial y Económica del Estado de Yucatán, se requiere cumplir los siguientes requisitos:
 
-Ser persona ciudadana mexicana y estar en pleno goce y ejercicio de sus derechos civiles y políticos;
+I. Ser persona ciudadana mexicana y estar en pleno goce y ejercicio de sus derechos civiles y políticos;
 
-Tener cuando menos treinta años cumplidos el día de su designación;
+II. Tener cuando menos treinta años cumplidos el día de su designación;
 
-Contar al día de su designación, con estudios de licenciatura y cédula profesional en derecho, finanzas, tecnologías de la información o carrera afín a esas materias;
+III. Contar al día de su designación, con estudios de licenciatura y cédula profesional en derecho, finanzas, tecnologías de la información o carrera afín a esas materias;
 
-Gozar de buena reputación;
+IV. Gozar de buena reputación;
 
-No estar cumpliendo sentencia firme emitida por una autoridad judicial competente, que imponga pena privativa de la libertad, por la comisión de un delito intencional o actos de corrupción, que amerite la inhabilitación para ocupar cargos públicos;
+V. No estar cumpliendo sentencia firme emitida por una autoridad judicial competente, que imponga pena privativa de la libertad, por la comisión de un delito intencional o actos de corrupción, que amerite la inhabilitación para ocupar cargos públicos;
 
-No ser deudor alimentario moroso, y
+VI. No ser deudor alimentario moroso, y
 
-No tener antecedentes penales por violencia familiar, delitos contra la intimidad personal, contra la imagen personal, violencia laboral contra las mujeres, violencia por parentesco, violencia institucional, hostigamiento sexual, acoso sexual, abuso sexual, estupro, violación o feminicidio.
+VII. No tener antecedentes penales por violencia familiar, delitos contra la intimidad personal, contra la imagen personal, violencia laboral contra las mujeres, violencia por parentesco, violencia institucional, hostigamiento sexual, acoso sexual, abuso sexual, estupro, violación o feminicidio.
 
 La persona Titular de la Agencia de Inteligencia Patrimonial y Económica del Estado de Yucatán será designada mediante el siguiente procedimiento: la persona Titular del Poder Ejecutivo someterá una terna a consideración del Congreso del Estado, quien designará a quien deba ocupar el cargo, por el voto de las dos terceras partes de las y los integrantes del Congreso. En caso de que no se alcance la votación requerida, la persona Titular del Poder Ejecutivo someterá otra terna a la consideración del Congreso. Si nuevamente no se obtiene la votación requerida, ocupará el cargo la persona que designe la persona Titular del Poder Ejecutivo.
 
@@ -2560,15 +2560,15 @@ El gobierno de coalición se regulará por un convenio y el programa de gobierno
 
 El convenio a que se refiere el párrafo anterior, establecerá las bases para su conformación, causas de su disolución del gobierno (sic) coalición y programa de gobierno, conforme las bases siguientes:
 
-Los objetivos comunes en el gobierno de coalición deberán quedar plasmados en la plataforma electoral.
+I. Los objetivos comunes en el gobierno de coalición deberán quedar plasmados en la plataforma electoral.
 
-Los cargos públicos objeto del gobierno de coalición a los cuales tendrán acceso los partidos políticos.
+II. Los cargos públicos objeto del gobierno de coalición a los cuales tendrán acceso los partidos políticos.
 
-La proporción de cargos públicos a la que podrán tener acceso los partidos políticos que suscriban el convenio de gobierno de coalición.
+III. La proporción de cargos públicos a la que podrán tener acceso los partidos políticos que suscriban el convenio de gobierno de coalición.
 
-El porcentaje de votación que cada partido político aporte a la candidatura común o en coalición electoral se deberá impactar en el acceso proporcional de cargos públicos objeto del convenio de gobierno de coalición.
+IV. El porcentaje de votación que cada partido político aporte a la candidatura común o en coalición electoral se deberá impactar en el acceso proporcional de cargos públicos objeto del convenio de gobierno de coalición.
 
-El mecanismo político de cumplimiento de los términos del convenio de gobierno de coalición; y en su caso, las sanciones por su incumplimiento.
+V. El mecanismo político de cumplimiento de los términos del convenio de gobierno de coalición; y en su caso, las sanciones por su incumplimiento.
 
 *ADICIONADO, D.O. 28 DE JUNIO DE 2023*
 
@@ -2642,67 +2642,67 @@ Para ser regidora o regidor o integrante de un Concejo Municipal, se requiere:
 
 *REFORMADA, D.O. 26 DE MAYO DE 2005*
 
-Ser ciudadano mexicano por nacimiento y tener además la calidad de ciudadano yucateco, en el ejercicio de sus derechos políticos y civiles, y con una residencia efectiva en el Municipio de que se trate, no menor de cinco años. La vecindad no se pierde por desempeñar los cargos de Diputado Federal, Senador de la República, o Gobernador del Estado, y Diputado Estatal, así como Funcionario Público Federal, o Estatal.
+I. Ser ciudadano mexicano por nacimiento y tener además la calidad de ciudadano yucateco, en el ejercicio de sus derechos políticos y civiles, y con una residencia efectiva en el Municipio de que se trate, no menor de cinco años. La vecindad no se pierde por desempeñar los cargos de Diputado Federal, Senador de la República, o Gobernador del Estado, y Diputado Estatal, así como Funcionario Público Federal, o Estatal.
 
 De ser oriundo del propio municipio, éste plazo deberá reducirse a un año;
 
 *REFORMADA, D.O. 26 DE MAYO DE 2005*
 
-Tener dieciocho años cumplidos el día de la elección, con excepción del Presidente Municipal que deberá tener veintiún años;
+II. Tener dieciocho años cumplidos el día de la elección, con excepción del Presidente Municipal que deberá tener veintiún años;
 
 *REFORMADA, D.O. 26 DE MAYO DE 2005*
 
-Saber leer y escribir;
+III. Saber leer y escribir;
 
 *REFORMADA, D.O. 26 DE MAYO DE 2005*
 
-No ser ministro de culto religioso, salvo que se separe definitivamente de su encargo, cinco años antes de la elección, de conformidad con lo establecido en la Constitución Política de los Estados Unidos Mexicanos y en la Ley de la materia;
+IV. No ser ministro de culto religioso, salvo que se separe definitivamente de su encargo, cinco años antes de la elección, de conformidad con lo establecido en la Constitución Política de los Estados Unidos Mexicanos y en la Ley de la materia;
 
 *REFORMADA, D.O. 4 DE JULIO DE 2025*
 
-No ser Gobernador del Estado, Magistrado del Tribunal Superior de Justicia, del Tribunal de los Trabajadores al Servicio del Estado y de los Municipios o del Tribunal de Disciplina Judicial o integrante del Órgano de Administración Judicial, durante el año calendario de la elección, a menos que se separe de sus funciones ciento veinte días antes de la elección;
+V. No ser Gobernador del Estado, Magistrado del Tribunal Superior de Justicia, del Tribunal de los Trabajadores al Servicio del Estado y de los Municipios o del Tribunal de Disciplina Judicial o integrante del Órgano de Administración Judicial, durante el año calendario de la elección, a menos que se separe de sus funciones ciento veinte días antes de la elección;
 
 *REFORMADA, D.O. 26 DE MAYO DE 2005*
 
-No estar en servicio activo en el Ejército Nacional, ni tener el mando de corporación policíaca alguna en el Municipio en que pretenda su elección, cuando menos durante los noventa días anteriores a ella;
+VI. No estar en servicio activo en el Ejército Nacional, ni tener el mando de corporación policíaca alguna en el Municipio en que pretenda su elección, cuando menos durante los noventa días anteriores a ella;
 
 *REFORMADA, D.O. 13 DE MARZO DE 2020*
 
-No haber sido sentenciado con resolución firme de autoridad judicial competente, por la comisión de delito intencional, que amerite pena privativa de la libertad; o por actos de corrupción que ameriten la inhabilitación para ocupar cargos públicos.
+VII. No haber sido sentenciado con resolución firme de autoridad judicial competente, por la comisión de delito intencional, que amerite pena privativa de la libertad; o por actos de corrupción que ameriten la inhabilitación para ocupar cargos públicos.
 
 *REFORMADA, D.O. 20 DE JUNIO DE 2014*
 
-No ser Magistrado o Secretario del Tribunal Electoral del Estado de Yucatán, ni Consejero, Secretario Ejecutivo o sus equivalentes, de los organismos electorales locales o nacionales, a menos que se separe de sus funciones tres años antes de la fecha de la elección;
+VIII. No ser Magistrado o Secretario del Tribunal Electoral del Estado de Yucatán, ni Consejero, Secretario Ejecutivo o sus equivalentes, de los organismos electorales locales o nacionales, a menos que se separe de sus funciones tres años antes de la fecha de la elección;
 
 *REFORMADA, D.O. 26 DE MAYO DE 2005*
 
-No ser Consejero ciudadano electoral, local o federal, a menos que se separe de sus funciones tres años antes de la fecha de la elección;
+IX. No ser Consejero ciudadano electoral, local o federal, a menos que se separe de sus funciones tres años antes de la fecha de la elección;
 
 *REFORMADA, D.O. 12 DE AGOSTO DE 2022*
 
-Estar inscrito en el Registro Federal de Electores y contar con Credencial para Votar vigente.
+X. Estar inscrito en el Registro Federal de Electores y contar con Credencial para Votar vigente.
 
 Los cargos de Presidente Municipal y Síndico son incompatibles con cualquier otro u otra, comisión o empleo público del Estado o la Federación;
 
 *ADICIONADA, D.O. 12 DE AGOSTO DE 2022*
 
-No ser deudor alimentario moroso;
+XI. No ser deudor alimentario moroso;
 
 *REFORMADA, D.O. 5 DE NOVIEMBRE DE 2026*
 
-No tener antecedentes penales por violencia familiar, delitos contra la intimidad personal, contra la imagen personal, violencia laboral contra las mujeres, violencia obstétrica, violencia por parentesco, violencia institucional, hostigamiento sexual, acoso sexual, abuso sexual, estupro, violación o feminicidio.
+XII. No tener antecedentes penales por violencia familiar, delitos contra la intimidad personal, contra la imagen personal, violencia laboral contra las mujeres, violencia obstétrica, violencia por parentesco, violencia institucional, hostigamiento sexual, acoso sexual, abuso sexual, estupro, violación o feminicidio.
 
 *ADICIONADA, D.O. 5 DE NOVIEMBRE DE 2026*
 
-No tener o haber tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio o concubinato o relación de pareja, o de parentesco por consanguinidad o civil en línea recta sin limitación de grado y en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que está ejerciendo la titularidad del cargo para el que se postula, y
+XIII. No tener o haber tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio o concubinato o relación de pareja, o de parentesco por consanguinidad o civil en línea recta sin limitación de grado y en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que está ejerciendo la titularidad del cargo para el que se postula, y
 
 *REFORMADA, D.O. 26 DE MAYO DE 2005*
 
-Para ser Síndico se requiere, además de lo anterior:
+XIV. Para ser Síndico se requiere, además de lo anterior:
 
-Contar al día de la elección con el nivel escolar que establezca la ley, en cada caso, y
+a) Contar al día de la elección con el nivel escolar que establezca la ley, en cada caso, y
 
-No ser directivo de algún partido político, o haberlo sido, un año antes de la elección.
+b) No ser directivo de algún partido político, o haberlo sido, un año antes de la elección.
 
 Los síndicos tendrán el carácter de mandatarios de los ayuntamientos y desempeñarán las funciones que establezca la Ley.
 
@@ -2736,15 +2736,15 @@ En los municipios que no cuenten con un Tribunal de lo Contencioso Administrativ
 
 La ley que reglamenta el funcionamiento y organización de los ayuntamientos, contendrá los lineamientos siguientes:
 
-Los municipios manejarán su patrimonio conforme a la ley. Para afectarlo, requerirán el voto de las dos terceras partes de los integrantes del Ayuntamiento, en los casos siguientes:
+I. Los municipios manejarán su patrimonio conforme a la ley. Para afectarlo, requerirán el voto de las dos terceras partes de los integrantes del Ayuntamiento, en los casos siguientes:
 
-Para la realización de cualquier acto que implique la enajenación de bienes del patrimonio inmobiliario, y
+a) Para la realización de cualquier acto que implique la enajenación de bienes del patrimonio inmobiliario, y
 
-La desincorporación de algún bien de dominio público y su conversión al dominio privado.
+b) La desincorporación de algún bien de dominio público y su conversión al dominio privado.
 
 *REFORMADA, D.O. 28 DE JULIO DE 2026*
 
-La presentación para su aprobación ante el Congreso del Estado de las iniciativas de reformas y leyes fiscales municipales, las cuales, para el caso de las iniciativas de reformas o nuevas leyes de hacienda, se deberán presentar a más tardar el día 15 de octubre de cada año, y deberán contemplar los conceptos de contribuciones a percibir con sus elementos esenciales que son: objeto, sujeto, base, cuota y tarifa; respecto de las iniciativas, exclusivamente, de las leyes de ingresos que regirán en sus municipios durante el año inmediato siguiente se deberán presentar hasta el 15 de noviembre de cada año, las cuales establecerán únicamente los pronósticos de ingresos a recaudar en dicho año fiscal. Las iniciativas señaladas en este párrafo serán elaboradas de conformidad con los requerimientos establecidos en las leyes en materia de presupuesto, contabilidad gubernamental, responsabilidad hacendaria y la demás legislación y normativa aplicable.
+II. La presentación para su aprobación ante el Congreso del Estado de las iniciativas de reformas y leyes fiscales municipales, las cuales, para el caso de las iniciativas de reformas o nuevas leyes de hacienda, se deberán presentar a más tardar el día 15 de octubre de cada año, y deberán contemplar los conceptos de contribuciones a percibir con sus elementos esenciales que son: objeto, sujeto, base, cuota y tarifa; respecto de las iniciativas, exclusivamente, de las leyes de ingresos que regirán en sus municipios durante el año inmediato siguiente se deberán presentar hasta el 15 de noviembre de cada año, las cuales establecerán únicamente los pronósticos de ingresos a recaudar en dicho año fiscal. Las iniciativas señaladas en este párrafo serán elaboradas de conformidad con los requerimientos establecidos en las leyes en materia de presupuesto, contabilidad gubernamental, responsabilidad hacendaria y la demás legislación y normativa aplicable.
 
 Cuando inicie una administración municipal, la persona titular de la presidencia municipal podrá presentar las iniciativas señaladas en el párrafo anterior hasta el día 30 de octubre cuando se trate de reformas o nuevas leyes de hacienda y, hasta el 25 de noviembre de cada año cuando se trate de las iniciativas relativas a las leyes de ingresos que regirán en sus municipios durante el año inmediato siguiente.
 
@@ -2752,35 +2752,35 @@ Los municipios se deberán ajustar al acuerdo de práctica parlamentaria que la 
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], D.O. 28 DE FEBRERO DE 2018*
 
-Los presupuestos de egresos serán aprobados por cada Ayuntamiento de conformidad con los requerimientos establecidos en las leyes en materia de presupuesto, contabilidad gubernamental, responsabilidad hacendaria y la demás legislación y normativa aplicable.
+III. Los presupuestos de egresos serán aprobados por cada Ayuntamiento de conformidad con los requerimientos establecidos en las leyes en materia de presupuesto, contabilidad gubernamental, responsabilidad hacendaria y la demás legislación y normativa aplicable.
 
 *REFORMADO [N. DE E. CON SUS INCISOS], D.O. 6 DE DICIEMBRE DE 2010*
 
 El Ayuntamiento deberá aprobar en el Presupuesto de Egresos del ejercicio fiscal que corresponda, las partidas necesarias para solventar las obligaciones adquiridas en ejercicios fiscales anteriores y pagaderas en dicho ejercicio, siempre que:
 
-\- Constituyan deuda pública del Municipio, o de las entidades paramunicipales garantizadas por el Ayuntamiento o el Poder Ejecutivo del Estado, conforme a lo autorizado por las leyes y los decretos correspondientes, o
+a). - Constituyan deuda pública del Municipio, o de las entidades paramunicipales garantizadas por el Ayuntamiento o el Poder Ejecutivo del Estado, conforme a lo autorizado por las leyes y los decretos correspondientes, o
 
-\- Deriven de contratos relativos a proyectos para la prestación de servicios aprobados por el Ayuntamiento conforme a la ley de la materia.
+b). - Deriven de contratos relativos a proyectos para la prestación de servicios aprobados por el Ayuntamiento conforme a la ley de la materia.
 
-Los Ayuntamientos percibirán las contribuciones, incluyendo tasas adicionales, que establezcan los estados sobre la propiedad inmobiliaria, de su funcionamiento, división, consolidación, traslación y mejora, así como las que tengan por base el cambio del valor de los inmuebles;
+IV. Los Ayuntamientos percibirán las contribuciones, incluyendo tasas adicionales, que establezcan los estados sobre la propiedad inmobiliaria, de su funcionamiento, división, consolidación, traslación y mejora, así como las que tengan por base el cambio del valor de los inmuebles;
 
-También percibirán ingresos por participaciones, aportaciones de los otros niveles de gobierno, ingresos por la prestación de servicios públicos a su cargo, donaciones, subsidios y los demás que determine a su favor el Congreso del Estado;
+V. También percibirán ingresos por participaciones, aportaciones de los otros niveles de gobierno, ingresos por la prestación de servicios públicos a su cargo, donaciones, subsidios y los demás que determine a su favor el Congreso del Estado;
 
-Los municipios cuando fuere necesario, podrán celebrar convenios con el Gobierno del Estado, para que éste se haga cargo de la administración de contribuciones y los demás ingresos que se consideren;
+VI. Los municipios cuando fuere necesario, podrán celebrar convenios con el Gobierno del Estado, para que éste se haga cargo de la administración de contribuciones y los demás ingresos que se consideren;
 
-En materia de participación ciudadana, como forma de expresión social, la ley reglamentará su implementación a través de la iniciativa popular, el plebiscito y el referéndum, entre otras;
+VII. En materia de participación ciudadana, como forma de expresión social, la ley reglamentará su implementación a través de la iniciativa popular, el plebiscito y el referéndum, entre otras;
 
-Las leyes no establecerán exenciones o subsidios en favor de persona alguna, respecto de contribuciones municipales. Sólo los bienes del dominio público, estarán exentos de dichas contribuciones, salvo que se utilicen por entidades paraestatales, o los particulares, bajo cualquier título, para fines administrativos distintos a los de su objeto público;
+VIII. Las leyes no establecerán exenciones o subsidios en favor de persona alguna, respecto de contribuciones municipales. Sólo los bienes del dominio público, estarán exentos de dichas contribuciones, salvo que se utilicen por entidades paraestatales, o los particulares, bajo cualquier título, para fines administrativos distintos a los de su objeto público;
 
-Para el cobro de sus percepciones fiscales, los ayuntamientos tendrán la facultad económico-coactiva, aplicando el procedimiento administrativo de ejecución, en los términos que establezca el Código Fiscal del Estado;
+IX. Para el cobro de sus percepciones fiscales, los ayuntamientos tendrán la facultad económico-coactiva, aplicando el procedimiento administrativo de ejecución, en los términos que establezca el Código Fiscal del Estado;
 
 *REFORMADA, D.O. 28 DE FEBRERO DE 2018*
 
-Los Ayuntamientos deberán rendir su cuenta pública a la Auditoría Superior del Estado, con la documentación respectiva y términos y las formas que fijen las leyes en la materia;
+X. Los Ayuntamientos deberán rendir su cuenta pública a la Auditoría Superior del Estado, con la documentación respectiva y términos y las formas que fijen las leyes en la materia;
 
-Celebrar actos, convenios o empréstitos que comprometan al municipio por un plazo mayor al período de su gestión gubernamental, siempre que éstos fueren aprobados por las dos terceras partes de los integrantes del Ayuntamiento respectivo, sujetándose a las modalidades que establezcan las leyes, y
+XI. Celebrar actos, convenios o empréstitos que comprometan al municipio por un plazo mayor al período de su gestión gubernamental, siempre que éstos fueren aprobados por las dos terceras partes de los integrantes del Ayuntamiento respectivo, sujetándose a las modalidades que establezcan las leyes, y
 
-Resolver los asuntos que conciernan exclusivamente al municipio; y las demás que las leyes le confieran.
+XII. Resolver los asuntos que conciernan exclusivamente al municipio; y las demás que las leyes le confieran.
 
 ###### Artículo 83.
 
@@ -2788,31 +2788,31 @@ Resolver los asuntos que conciernan exclusivamente al municipio; y las demás qu
 
 Los Municipios, a través de sus Ayuntamientos, y de conformidad con los acuerdos aprobados por los mismos, en los términos de las leyes Federales y Estatales, tendrán las siguientes facultades:
 
-Formular, aprobar y administrar la zonificación y planes de desarrollo urbano municipal;
+I. Formular, aprobar y administrar la zonificación y planes de desarrollo urbano municipal;
 
-Participar en la creación y administración de sus reservas territoriales;
+II. Participar en la creación y administración de sus reservas territoriales;
 
-Participar en la formulación de planes de desarrollo regional, los cuales deberán estar en concordancia con los planes generales de la materia. Cuando el Estado junto con la Federación elabore proyectos de desarrollo regional deberán asegurar la participación de los municipios que resultaren involucrados;
+III. Participar en la formulación de planes de desarrollo regional, los cuales deberán estar en concordancia con los planes generales de la materia. Cuando el Estado junto con la Federación elabore proyectos de desarrollo regional deberán asegurar la participación de los municipios que resultaren involucrados;
 
-Autorizar, controlar y vigilar el uso del suelo en el ámbito de su competencia, en sus jurisdicciones territoriales;
+IV. Autorizar, controlar y vigilar el uso del suelo en el ámbito de su competencia, en sus jurisdicciones territoriales;
 
-Intervenir en la regularización de la tenencia de la tierra urbana;
+V. Intervenir en la regularización de la tenencia de la tierra urbana;
 
-Otorgar licencias y permisos para construcciones;
+VI. Otorgar licencias y permisos para construcciones;
 
-Participar en la creación y administración de reservas ecológicas, y en la elaboración y aplicación de programas de ordenamiento en esta materia;
+VII. Participar en la creación y administración de reservas ecológicas, y en la elaboración y aplicación de programas de ordenamiento en esta materia;
 
-Intervenir en la formulación y aplicación de programas de transporte público de pasajeros, cuando aquellos afecten su ámbito territorial;
+VIII. Intervenir en la formulación y aplicación de programas de transporte público de pasajeros, cuando aquellos afecten su ámbito territorial;
 
-Celebrar convenios para la administración y custodia de las zonas federales;
+IX. Celebrar convenios para la administración y custodia de las zonas federales;
 
-Formular y conducir la política ambiental en el ámbito de su competencia;
+X. Formular y conducir la política ambiental en el ámbito de su competencia;
 
-Expedir los reglamentos y disposiciones administrativas que fueren necesarios, de conformidad con los fines señalados en el párrafo tercero del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos;
+XI. Expedir los reglamentos y disposiciones administrativas que fueren necesarios, de conformidad con los fines señalados en el párrafo tercero del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos;
 
-Ejercer las funciones que le encomienda la Ley en materia de culto público, y
+XII. Ejercer las funciones que le encomienda la Ley en materia de culto público, y
 
-Las demás que le confiera esta Constitución y las leyes.
+XIII. Las demás que le confiera esta Constitución y las leyes.
 
 ###### Artículo 84.
 
@@ -2840,31 +2840,31 @@ Tratándose de asociación con municipios de otras entidades federativas, deber�
 
 Los municipios tendrán a su cargo de manera exclusiva en el ámbito de sus respectivas jurisdicciones, las siguientes funciones y servicios públicos:
 
-Agua Potable, drenaje, alcantarillado, tratamiento y disposición de sus aguas residuales;
+I. Agua Potable, drenaje, alcantarillado, tratamiento y disposición de sus aguas residuales;
 
-Alumbrado público;
+II. Alumbrado público;
 
-Limpia, recolección, traslado, tratamiento y disposición final de residuos;
+III. Limpia, recolección, traslado, tratamiento y disposición final de residuos;
 
-Mercados y Centrales de Abasto;
+IV. Mercados y Centrales de Abasto;
 
-Panteones;
+V. Panteones;
 
-Rastro;
+VI. Rastro;
 
-Calles, parques y jardines y su equipamiento;
+VII. Calles, parques y jardines y su equipamiento;
 
 *REFORMADA, D.O. 17 DE MAYO DE 2010*
 
-Seguridad pública, en los términos del artículo 21 de la Constitución Política de los Estados Unidos Mexicanos, policía preventiva municipal y tránsito, que estarán al mando del Presidente Municipal, en los términos de la ley en materia de seguridad pública del Estado y demás disposiciones aplicables;
+VIII. Seguridad pública, en los términos del artículo 21 de la Constitución Política de los Estados Unidos Mexicanos, policía preventiva municipal y tránsito, que estarán al mando del Presidente Municipal, en los términos de la ley en materia de seguridad pública del Estado y demás disposiciones aplicables;
 
-(DEROGADA, D.O. 31 DE AGOSTO DE 2006)
+IX. (DEROGADA, D.O. 31 DE AGOSTO DE 2006)
 
 *REFORMADA, D.O. 1 DE ABRIL DE 2024*
 
-Recaudación de contribuciones municipales, y
+X. Recaudación de contribuciones municipales, y
 
-La autorización del uso del suelo y funcionamiento de establecimientos mercantiles.
+XI. La autorización del uso del suelo y funcionamiento de establecimientos mercantiles.
 
 Por acuerdo de las dos terceras partes de sus integrantes, los ayuntamientos podrán convenir que el Gobierno del Estado se haga cargo temporalmente de alguno de los servicios que son de su competencia exclusiva o que éstos se presten de manera coordinada. Los convenios no podrán exceder del período constitucional del Ayuntamiento, pudiendo ser renovados hasta que el municipio esté en aptitud de asumir su competencia exclusiva, reservándose al municipio, en todo caso, la facultad reglamentaria en la materia del servicio de que se trate.
 
@@ -2874,43 +2874,43 @@ Por acuerdo de las dos terceras partes de sus integrantes, los ayuntamientos pod
 
 Los municipios, en el ámbito de sus respectivas jurisdicciones, concurrirán con las autoridades estatales y federales, de acuerdo con lo que establezcan las leyes respectivas, en las siguientes materias:
 
-Salud;
+I. Salud;
 
-Educación;
+II. Educación;
 
-Población;
+III. Población;
 
-Preservación y promoción de los derechos y desarrollo integral de la etnia maya;
+IV. Preservación y promoción de los derechos y desarrollo integral de la etnia maya;
 
-Patrimonio y promoción cultural;
+V. Patrimonio y promoción cultural;
 
-Regulación y fomento al deporte;
+VI. Regulación y fomento al deporte;
 
-Protección Civil;
+VII. Protección Civil;
 
-Turismo;
+VIII. Turismo;
 
-Protección al medio ambiente;
-
-*REFORMADA, D.O. 1 DE ABRIL DE 2024*
-
-Planeación y coordinación del desarrollo metropolitano y regional;
-
-Creación y Administración de Reservas Territoriales;
+IX. Protección al medio ambiente;
 
 *REFORMADA, D.O. 1 DE ABRIL DE 2024*
 
-Desarrollo Económico, en todas sus vertientes;
+X. Planeación y coordinación del desarrollo metropolitano y regional;
+
+XI. Creación y Administración de Reservas Territoriales;
 
 *REFORMADA, D.O. 1 DE ABRIL DE 2024*
 
-Desarrollo Social;
+XII. Desarrollo Económico, en todas sus vertientes;
+
+*REFORMADA, D.O. 1 DE ABRIL DE 2024*
+
+XIII. Desarrollo Social;
 
 *[N. DE E. DEL ANÁLISIS SE ADVIERTE QUE CON LA MODIFICACIÓN PUBLICADA EN EL D.O. DE 27 DE JUNIO DE 2024, SE REGRESA EL TEXTO DE LA PRESENTE FRACCIÓN AL DE LA ADICIÓN DE FECHA 29 DE SEPTIEMBRE DE 2023.]*
 
 *ADICIONADA, D.O. 29 DE SEPTIEMBRE DE 2023*
 
-Igualdad entre mujeres y hombres y acceso de las mujeres a una vida libre de violencia.
+XIV. Igualdad entre mujeres y hombres y acceso de las mujeres a una vida libre de violencia.
 
 *[N. DE E. DEL ANÁLISIS SE ADVIERTE QUE EL CONTENIDO DE LA PRESENTE FRACCIÓN ES DE LA ANTERIOR FRACCIÓN XIV DE FECHA 1 DE ABRIL DE 2024.]*
 
@@ -2920,11 +2920,11 @@ XIV bis.- Asentamientos humanos, ordenamiento territorial y desarrollo urbano;
 
 *ADICIONADA, D.O. 1 DE ABRIL DE 2024*
 
-Movilidad y seguridad vial, y
+XV. Movilidad y seguridad vial, y
 
 *ADICIONADA, D.O. 1 DE ABRIL DE 2024*
 
-Catastro.
+XVI. Catastro.
 
 Los municipios podrán celebrar convenios con el Ejecutivo del Estado, a fin de que éstos asuman alguna de las funciones o los servicios cuya responsabilidad sea originaria del Estado, trasladándose a favor del municipio los medios para su adecuada prestación así como la contraprestación a cargo de los usuarios del servicio o función de que se trate.
 
@@ -2950,15 +2950,15 @@ El Estado, por medio de sus Poderes Públicos, garantizará el respeto al derech
 
 *REFORMADA, D.O. 26 DE JULIO DE 2013*
 
-Las personas en el Estado tienen derecho a vivir en un ambiente saludable que les permita una vida digna, y a hacer uso racional de los recursos naturales con que cuenta la Entidad, para alcanzar el desarrollo sostenido, en los términos que señale la Ley de la materia;
+I. Las personas en el Estado tienen derecho a vivir en un ambiente saludable que les permita una vida digna, y a hacer uso racional de los recursos naturales con que cuenta la Entidad, para alcanzar el desarrollo sostenido, en los términos que señale la Ley de la materia;
 
 *ADICIONADA, D.O. 17 DE MAYO DE 2010*
 
-A ninguna persona se le puede obligar a llevar a cabo actividades que ocasionen o puedan ocasionar deterioro al ambiente, en los términos que señale la Ley de la materia; y
+II. A ninguna persona se le puede obligar a llevar a cabo actividades que ocasionen o puedan ocasionar deterioro al ambiente, en los términos que señale la Ley de la materia; y
 
 *REFORMADA, D.O. 26 DE JULIO DE 2013*
 
-Las personas en el Estado tienen derecho a conocer y tener acceso a la información actualizada acerca del estado del ambiente y de los recursos naturales de la Entidad, así como a participar en las actividades destinadas a su conservación y mejoramiento.
+III. Las personas en el Estado tienen derecho a conocer y tener acceso a la información actualizada acerca del estado del ambiente y de los recursos naturales de la Entidad, así como a participar en las actividades destinadas a su conservación y mejoramiento.
 
 *ADICIONADO, D.O. 1 DE ABRIL DE 2024*
 
@@ -2970,83 +2970,83 @@ El Gobierno del Estado y los municipios serán responsables de la administració
 
 Son funciones específicas del Estado:
 
-armonizar las diferentes actividades individuales, encauzándolas en el sentido de cooperar al bienestar colectivo;
+I. armonizar las diferentes actividades individuales, encauzándolas en el sentido de cooperar al bienestar colectivo;
 
-imponer a la actividad individual las limitaciones que sea menester para evitar conflictos o fricciones que debiliten o pongan en peligro el principio de solidaridad que debe prevalecer en la convivencia social;
+II. imponer a la actividad individual las limitaciones que sea menester para evitar conflictos o fricciones que debiliten o pongan en peligro el principio de solidaridad que debe prevalecer en la convivencia social;
 
-reintegrar la actividad individual, cuando ésta se encuentre menoscabada por el egoísmo, u otra manifestación análoga, de elementos inadaptados a la estructura social;
+III. reintegrar la actividad individual, cuando ésta se encuentre menoscabada por el egoísmo, u otra manifestación análoga, de elementos inadaptados a la estructura social;
 
 *REFORMADA, D.O. 26 DE JULIO DE 2013*
 
-Prevenir, investigar, sancionar y reparar las violaciones a los derechos humanos, en los términos que establezca la Ley;
+IV. Prevenir, investigar, sancionar y reparar las violaciones a los derechos humanos, en los términos que establezca la Ley;
 
 *ADICIONADA, D.O. 26 DE JULIO DE 2013*
 
-Garantizar el cumplimiento del principio de presunción de inocencia, por el cual toda persona acusada de algún delito será inocente hasta que se demuestre su culpabilidad mediante un juicio;
+IV Bis. Garantizar el cumplimiento del principio de presunción de inocencia, por el cual toda persona acusada de algún delito será inocente hasta que se demuestre su culpabilidad mediante un juicio;
 
 (REPUBLICADA, D.O. 9 DE SEPTIEMBRE DE 2005)
 
-ordenar las relaciones sociales hacia el fin de que la convivencia deje de ser pesada carga para la mayoría y fuente de bienandanza para una minoría, adoptando como principio de justicia el de que cada quien debe cooperar al bienestar colectivo, en la medida de sus fuerzas físicas e intelectuales, y recibir en cambio, de la sociedad, lo bastante para satisfacer sus necesidades;
+V. ordenar las relaciones sociales hacia el fin de que la convivencia deje de ser pesada carga para la mayoría y fuente de bienandanza para una minoría, adoptando como principio de justicia el de que cada quien debe cooperar al bienestar colectivo, en la medida de sus fuerzas físicas e intelectuales, y recibir en cambio, de la sociedad, lo bastante para satisfacer sus necesidades;
 
 *REFORMADA, D.O. 17 DE MAYO DE 2010*
 
-operar el sistema procesal penal acusatorio, caracterizado por su oralidad y basado en los principios de publicidad, contradicción, concentración, continuidad e inmediación, salvo las excepciones que establezca la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y la ley, el cual tiene por objeto esclarecer los hechos, proteger al inocente, procurar que el hecho delictivo no quede impune y que los daños causados por el mismo sean reparados.
+VI. operar el sistema procesal penal acusatorio, caracterizado por su oralidad y basado en los principios de publicidad, contradicción, concentración, continuidad e inmediación, salvo las excepciones que establezca la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y la ley, el cual tiene por objeto esclarecer los hechos, proteger al inocente, procurar que el hecho delictivo no quede impune y que los daños causados por el mismo sean reparados.
 
 La ley establecerá el procedimiento que deberá seguirse ante los tribunales penales y las demás instituciones que formarán parte del sistema acusatorio, y deberá garantizar que el juicio se efectúe ante un juez o tribunal que no haya conocido del caso previamente;
 
 *ADICIONADA, D.O. 17 DE MAYO DE 2010*
 
-proporcionar y promover mecanismos alternativos para la solución de controversias a través de vías colaborativas y pacíficas, en las que se privilegie el dialogo entre los particulares, creando las instancias y emitiendo las disposiciones que correspondan para la consecución de ese fin;
+VI Bis. proporcionar y promover mecanismos alternativos para la solución de controversias a través de vías colaborativas y pacíficas, en las que se privilegie el dialogo entre los particulares, creando las instancias y emitiendo las disposiciones que correspondan para la consecución de ese fin;
 
 *REFORMADA, D.O. 26 DE JULIO DE 2013*
 
-Organizar el sistema penitenciario sobre la base del respeto a los derechos humanos, del trabajo, la capacitación para el mismo, la educación, la salud y el deporte como medios para lograr la reinserción social del sentenciado a la sociedad y procurar que no vuelva a delinquir, al observar los beneficios que para él prevea la Ley;
+VI Ter. Organizar el sistema penitenciario sobre la base del respeto a los derechos humanos, del trabajo, la capacitación para el mismo, la educación, la salud y el deporte como medios para lograr la reinserción social del sentenciado a la sociedad y procurar que no vuelva a delinquir, al observar los beneficios que para él prevea la Ley;
 
 (REPUBLICADA, D.O. 9 DE SEPTIEMBRE DE 2005)
 
-evitar que por el acaparamiento de las fuentes o instrumentos de producción, sea posible en la estructura social, la explotación de los frutos del esfuerzo ajeno; y
+VII. evitar que por el acaparamiento de las fuentes o instrumentos de producción, sea posible en la estructura social, la explotación de los frutos del esfuerzo ajeno; y
 
 (REPUBLICADA, D.O. 9 DE SEPTIEMBRE DE 2005)
 
-propugnar el mejoramiento de los trabajadores a su servicio a fin de que alcancen metas de superación intelectual y beneficios de seguridad social y pensiones en los cauces del Estatuto de los Trabajadores al Servicio del Estado, que es la norma legal que rige las relaciones laborales sobre la materia;
+VIII. propugnar el mejoramiento de los trabajadores a su servicio a fin de que alcancen metas de superación intelectual y beneficios de seguridad social y pensiones en los cauces del Estatuto de los Trabajadores al Servicio del Estado, que es la norma legal que rige las relaciones laborales sobre la materia;
 
 *REFORMADA, D.O. 28 DE OCTUBRE DE 2024*
 
-Participar en lo concerniente a su régimen interior al desarrollo nacional, conforme a los principios que establece el Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos.
+IX. Participar en lo concerniente a su régimen interior al desarrollo nacional, conforme a los principios que establece el Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos.
 
 Las autoridades del orden estatal y municipal, en sus respectivos ámbitos de competencia, deberán diseñar y generar de manera continua, coordinada y permanente políticas públicas que permitan crear los instrumentos necesarios para la implementación de la mejora regulatoria, promoviendo con ello, un gobierno competente, que fomente la transparencia, la simplificación de regulaciones, trámites y servicios, la digitalización de procesos, el desarrollo económico y la generación de normas claras que garanticen un máximo bienestar de la sociedad.
 
 (REPUBLICADA, D.O. 9 DE SEPTIEMBRE DE 2005)
 
-organizar un sistema de Planeación del Desarrollo Integral que imprima solidez, dinamismo, permanencia y equidad al crecimiento de la economía, de acuerdo con los lineamientos del Sistema Nacional de Planeación Democrática, sobre bases que aseguren la conservación y uso racional de los recursos naturales, la salud del ambiente y el desarrollo sostenido;
+X. organizar un sistema de Planeación del Desarrollo Integral que imprima solidez, dinamismo, permanencia y equidad al crecimiento de la economía, de acuerdo con los lineamientos del Sistema Nacional de Planeación Democrática, sobre bases que aseguren la conservación y uso racional de los recursos naturales, la salud del ambiente y el desarrollo sostenido;
 
 (REPUBLICADA, D.O. 9 DE SEPTIEMBRE DE 2005)
 
-coadyuvar con la Federación promoviendo las condiciones para el desarrollo rural integral, con el propósito de generar empleos y de garantizar el acceso de la población campesina al bienestar y justa incorporación y participación en el desarrollo del Estado;
+XI. coadyuvar con la Federación promoviendo las condiciones para el desarrollo rural integral, con el propósito de generar empleos y de garantizar el acceso de la población campesina al bienestar y justa incorporación y participación en el desarrollo del Estado;
 
 *REFORMADA, D.O. 8 DE ABRIL DE 2026*
 
-Fomentar la actividad agropecuaria, forestal, agrícola, agroindustrial, turismo rural comunitario y apícola con visión de un desarrollo social y para el mejor aprovechamiento de los recursos naturales con obras de infraestructura, créditos y servicios públicos de capacitación y extensionismo, integrando la participación y la articulación efectiva del sector productivo, políticas, autoridades, así como en los procesos de producción, distribución y comercialización;
+XII. Fomentar la actividad agropecuaria, forestal, agrícola, agroindustrial, turismo rural comunitario y apícola con visión de un desarrollo social y para el mejor aprovechamiento de los recursos naturales con obras de infraestructura, créditos y servicios públicos de capacitación y extensionismo, integrando la participación y la articulación efectiva del sector productivo, políticas, autoridades, así como en los procesos de producción, distribución y comercialización;
 
 *ADICIONADA, D.O. 27 DE JUNIO DE 2024*
 
-Fomentar y promover la actividad artesanal del Estado, con el objetivo de garantizarles el derecho para acceder y realizar sus actividades en condiciones dignas para el aprovechamiento de sus capacidades culturales y económicas; y así, contribuir a la generación de un mayor ingreso familiar de las y los artesanos, mediante su desarrollo humano, social y económico.
+XII Bis. Fomentar y promover la actividad artesanal del Estado, con el objetivo de garantizarles el derecho para acceder y realizar sus actividades en condiciones dignas para el aprovechamiento de sus capacidades culturales y económicas; y así, contribuir a la generación de un mayor ingreso familiar de las y los artesanos, mediante su desarrollo humano, social y económico.
 
 *REFORMADA, D.O. 8 DE ABRIL DE 2026*
 
-Apoyar e impulsar al sector productivo, así como a las empresas del sector social y las del sector privado propiedad de nacionales, impulsando redes de cooperativas y de cooperación, siempre y cuando contribuyan, en el marco de la planeación del desarrollo económico estatal, a los objetivos que en su caso se establezcan;
+XIII. Apoyar e impulsar al sector productivo, así como a las empresas del sector social y las del sector privado propiedad de nacionales, impulsando redes de cooperativas y de cooperación, siempre y cuando contribuyan, en el marco de la planeación del desarrollo económico estatal, a los objetivos que en su caso se establezcan;
 
 *REFORMADA, D.O. 5 DE ENERO DE 2012*
 
-Garantizar la libre opinión ciudadana, a través de los procesos de participación ciudadana que establezcan las leyes; así como el ejercicio del derecho de acceso a la información, y
+XIV. Garantizar la libre opinión ciudadana, a través de los procesos de participación ciudadana que establezcan las leyes; así como el ejercicio del derecho de acceso a la información, y
 
 *ADICIONADA, D.O. 5 DE ENERO DE 2012*
 
-Establecer políticas públicas dirigidas a fomentar una alimentación nutritiva, suficiente y de calidad con el fin de combatir la obesidad y los trastornos de la conducta alimentaria en los habitantes del Estado.
+XV. Establecer políticas públicas dirigidas a fomentar una alimentación nutritiva, suficiente y de calidad con el fin de combatir la obesidad y los trastornos de la conducta alimentaria en los habitantes del Estado.
 
 *ADICIONADA, D.O. 13 DE DICIEMBRE DE 2019*
 
-Establecer en el sistema educativo básico las condiciones y los procedimientos para rescatar, fomentar y preservar la lengua nativa de la entidad.
+XVI. Establecer en el sistema educativo básico las condiciones y los procedimientos para rescatar, fomentar y preservar la lengua nativa de la entidad.
 
 ###### Artículo 88.
 
@@ -3100,93 +3100,93 @@ Son bases de la Educación que se imparta en el Estado, las siguientes:
 
 *REFORMADO PRIMER PÁRRAFO, D.O. 8 DE ABRIL DE 2026*
 
-Será obligatoria, universal, inclusiva, pública, gratuita, progresista, con contenido nacional y regional, democrática y tenderá a la igualdad entre las personas, procurará siempre desarrollar de manera armónica las facultades del ser humano hasta el máximo de sus posibilidades, fomentará la no discriminación, el civismo, la identidad nacional, el máximo aprovechamiento sustentable de los recursos naturales y la protección del medio ambiente, promoverá los hábitos para una alimentación nutritiva, suficiente y de calidad, y promoverá la enseñanza de la lengua de señas mexicana, en la educación básica, el respeto a todos los derechos humanos, las libertades, la cultura de paz y la conciencia de la solidaridad internacional, en la independencia y en la justicia, la honestidad, los valores y la mejora continua del proceso de enseñanza aprendizaje;
+I. Será obligatoria, universal, inclusiva, pública, gratuita, progresista, con contenido nacional y regional, democrática y tenderá a la igualdad entre las personas, procurará siempre desarrollar de manera armónica las facultades del ser humano hasta el máximo de sus posibilidades, fomentará la no discriminación, el civismo, la identidad nacional, el máximo aprovechamiento sustentable de los recursos naturales y la protección del medio ambiente, promoverá los hábitos para una alimentación nutritiva, suficiente y de calidad, y promoverá la enseñanza de la lengua de señas mexicana, en la educación básica, el respeto a todos los derechos humanos, las libertades, la cultura de paz y la conciencia de la solidaridad internacional, en la independencia y en la justicia, la honestidad, los valores y la mejora continua del proceso de enseñanza aprendizaje;
 
 *REFORMADO [N. DE E. ADICIONADO CON SUS INCISOS], D.O. 9 DE JUNIO DE 2020*
 
 Además:
 
-Será laica, combatirá la ignorancia, el fanatismo y los prejuicios, preparando desde la infancia, para asumir una vida responsable, basada en la comprensión, armonía, tolerancia, equidad de género, inclusión, la no discriminación y cooperación entre todos los pueblos;
+a) Será laica, combatirá la ignorancia, el fanatismo y los prejuicios, preparando desde la infancia, para asumir una vida responsable, basada en la comprensión, armonía, tolerancia, equidad de género, inclusión, la no discriminación y cooperación entre todos los pueblos;
 
 *REFORMADO, D.O. 26 DE SEPTIEMBRE DE 2023*
 
-Coadyuvará con la nación, en la defensa de nuestra independencia política y económica, fomentando el sentido de pertenencia, compromiso solidario e identidad como mexicanos y yucatecos; así como el conocimiento de la historia del estado, el compromiso con los valores y respeto a los símbolos estatales;
+b) Coadyuvará con la nación, en la defensa de nuestra independencia política y económica, fomentando el sentido de pertenencia, compromiso solidario e identidad como mexicanos y yucatecos; así como el conocimiento de la historia del estado, el compromiso con los valores y respeto a los símbolos estatales;
 
-Priorizará el interés superior de niñas, niños, adolescentes y jóvenes en el acceso, permanencia y participación en los servicios educativos;
+c) Priorizará el interés superior de niñas, niños, adolescentes y jóvenes en el acceso, permanencia y participación en los servicios educativos;
 
-Contribuirá a la mejor convivencia humana, a fin de fortalecer el aprecio y respeto por la diversidad cultural, la dignidad de la persona, la integridad de las familias, la convicción del interés general de la sociedad, los ideales de fraternidad e igualdad de derechos de todos, evitando los privilegios de razas, de religión, de grupos, de sexos o de individuos;
+d) Contribuirá a la mejor convivencia humana, a fin de fortalecer el aprecio y respeto por la diversidad cultural, la dignidad de la persona, la integridad de las familias, la convicción del interés general de la sociedad, los ideales de fraternidad e igualdad de derechos de todos, evitando los privilegios de razas, de religión, de grupos, de sexos o de individuos;
 
-Será equitativa, para lo cual el Estado implementará medidas que favorezcan el ejercicio pleno del derecho a la educación de las personas y combatan las desigualdades socioeconómicas y de género en el acceso, tránsito y permanencia en los servicios educativos.
+e) Será equitativa, para lo cual el Estado implementará medidas que favorezcan el ejercicio pleno del derecho a la educación de las personas y combatan las desigualdades socioeconómicas y de género en el acceso, tránsito y permanencia en los servicios educativos.
 
 En las escuelas de educación básica de alta marginación, se impulsarán acciones que mejoren las condiciones de vida de los educandos, con énfasis en las de carácter alimentario. Asimismo, se respaldará a estudiantes en vulnerabilidad social, mediante el establecimiento de políticas incluyentes y transversales.
 
 En educación para personas adultas, se aplicarán estrategias que aseguren su derecho a ingresar a las instituciones educativas en sus distintos tipos y modalidades;
 
-Será inclusiva, al tomar en cuenta las diversas capacidades, circunstancias y necesidades de los educandos. Con base en el principio de accesibilidad se realizarán ajustes razonables y se implementarán medidas específicas con el objetivo de eliminar las barreras para el aprendizaje y la participación;
+f) Será inclusiva, al tomar en cuenta las diversas capacidades, circunstancias y necesidades de los educandos. Con base en el principio de accesibilidad se realizarán ajustes razonables y se implementarán medidas específicas con el objetivo de eliminar las barreras para el aprendizaje y la participación;
 
-Será intercultural, al promover la convivencia armónica entre personas y comunidades para el respeto y reconocimiento de sus diferencias y derechos, en un marco de inclusión social;
+g) Será intercultural, al promover la convivencia armónica entre personas y comunidades para el respeto y reconocimiento de sus diferencias y derechos, en un marco de inclusión social;
 
-Será integral, educará para la vida, con el objeto de desarrollar en las personas capacidades cognitivas, socioemocionales y físicas que les permitan alcanzar su bienestar, y
+h) Será integral, educará para la vida, con el objeto de desarrollar en las personas capacidades cognitivas, socioemocionales y físicas que les permitan alcanzar su bienestar, y
 
-Será de excelencia, entendida como el mejoramiento integral constante que promueve el máximo logro de aprendizaje de los educandos, para el desarrollo de su pensamiento crítico y el fortalecimiento de los lazos entre escuela y comunidad.
+i) Será de excelencia, entendida como el mejoramiento integral constante que promueve el máximo logro de aprendizaje de los educandos, para el desarrollo de su pensamiento crítico y el fortalecimiento de los lazos entre escuela y comunidad.
 
 *REFORMADA [N. DE E. ADICIONADA], D.O. 9 DE JUNIO DE 2020*
 
-Los planes y programas de estudio tendrán perspectiva de género y una orientación integral, por lo que se incluirá el conocimiento de las ciencias y humanidades: la enseñanza de las matemáticas, lecto-escritura y la literacidad, la historia, la geografía, el civismo, la filosofía, la tecnología, la innovación, las lenguas indígenas de nuestro país, las lenguas extranjeras, la educación física, el deporte, las artes, en especial la música, la promoción de estilos de vida saludables, la educación sexual y reproductiva y el cuidado al medio ambiente, entre otras;
+II. Los planes y programas de estudio tendrán perspectiva de género y una orientación integral, por lo que se incluirá el conocimiento de las ciencias y humanidades: la enseñanza de las matemáticas, lecto-escritura y la literacidad, la historia, la geografía, el civismo, la filosofía, la tecnología, la innovación, las lenguas indígenas de nuestro país, las lenguas extranjeras, la educación física, el deporte, las artes, en especial la música, la promoción de estilos de vida saludables, la educación sexual y reproductiva y el cuidado al medio ambiente, entre otras;
 
 *REFORMADA, D.O. 9 DE JUNIO DE 2020*
 
-Respecto a la educación del pueblo maya, será objeto de atención especial por parte del Estado; su acceso se garantizará mediante leyes y programas que contribuyan a su propio desarrollo, de manera equitativa y sustentable, así como, la educación plurilingüe e intercultural, basada en el respeto, promoción y preservación del patrimonio histórico y cultural y el principio de equidad entre las comunidades; estableciendo los mecanismos que permitan el fomento, subsistencia, enriquecimiento, defensa y orgullo de la cultura maya, así como el respeto por otras culturas.
+III. Respecto a la educación del pueblo maya, será objeto de atención especial por parte del Estado; su acceso se garantizará mediante leyes y programas que contribuyan a su propio desarrollo, de manera equitativa y sustentable, así como, la educación plurilingüe e intercultural, basada en el respeto, promoción y preservación del patrimonio histórico y cultural y el principio de equidad entre las comunidades; estableciendo los mecanismos que permitan el fomento, subsistencia, enriquecimiento, defensa y orgullo de la cultura maya, así como el respeto por otras culturas.
 
 Cuando se tratare de programas educativos de contenido regional, el Estado deberá consultar al pueblo maya para su definición y desarrollo;
 
 *REFORMADA, D.O. 9 DE JUNIO DE 2020*
 
-La educación inicial, preescolar, primaria, secundaria, conforman la educación básica, esta y la media superior serán obligatorias; asimismo el Estado promoverá todos los tipos y modalidades educativas;
+IV. La educación inicial, preescolar, primaria, secundaria, conforman la educación básica, esta y la media superior serán obligatorias; asimismo el Estado promoverá todos los tipos y modalidades educativas;
 
 *REFORMADA, D.O. 9 DE JUNIO DE 2020*
 
-La educación superior será obligatoria en los términos que emanen de la Constitución Política de los Estados Unidos Mexicanos, así como de las que emanen de esta Constitución.
+V. La educación superior será obligatoria en los términos que emanen de la Constitución Política de los Estados Unidos Mexicanos, así como de las que emanen de esta Constitución.
 
 El Estado establecerá las políticas para fomentar su inclusión, permanencia y continuidad, en los términos que la ley señale;
 
 *REFORMADA, D.O. 9 DE JUNIO DE 2020*
 
-Reconocerá a las maestras y maestros como agentes fundamentales del proceso educativo y su contribución a la transformación social;
+VI. Reconocerá a las maestras y maestros como agentes fundamentales del proceso educativo y su contribución a la transformación social;
 
 *REFORMADA, D.O. 9 DE JUNIO DE 2020*
 
-El Estado garantizará materiales didácticos, la infraestructura educativa, su mantenimiento y que las condiciones del entorno, sean idóneas y contribuyan a los fines de la educación, reconociendo que los planteles escolares constituyen un espacio fundamental para el proceso de enseñanza aprendizaje;
+VII. El Estado garantizará materiales didácticos, la infraestructura educativa, su mantenimiento y que las condiciones del entorno, sean idóneas y contribuyan a los fines de la educación, reconociendo que los planteles escolares constituyen un espacio fundamental para el proceso de enseñanza aprendizaje;
 
 *REFORMADA, D.O. 9 DE JUNIO DE 2020*
 
-El Estado apoyará la investigación e innovación científica, tecnológica y humanística, su resultado será sustento de la actividad educativa en concordancia con las leyes reglamentarias de carácter federal, estatal y municipal que así lo dispongan;
+VIII. El Estado apoyará la investigación e innovación científica, tecnológica y humanística, su resultado será sustento de la actividad educativa en concordancia con las leyes reglamentarias de carácter federal, estatal y municipal que así lo dispongan;
 
 *REFORMADA, D.O. 9 DE JUNIO DE 2020*
 
-Las Instituciones Educativas particulares no funcionarán y los estudios que impartan no tendrán validez, sin que previamente cuenten con autorización oficial; estas podrán ser de todos los tipos y modalidades, con sujeción a lo dispuesto en esta Constitución.
+IX. Las Instituciones Educativas particulares no funcionarán y los estudios que impartan no tendrán validez, sin que previamente cuenten con autorización oficial; estas podrán ser de todos los tipos y modalidades, con sujeción a lo dispuesto en esta Constitución.
 
 El Estado será quien otorgue y retire los reconocimientos de validez, con apego a lo que indique la normativa reglamentaria, y
 
 *REFORMADA [N. DE E. REUBICADA CON SUS INCISOS], D.O. 9 DE JUNIO DE 2020*
 
-Las universidades y demás instituciones de educación superior, a las que la Ley otorgue autonomía, se regirán conforme a lo siguiente:
+X. Las universidades y demás instituciones de educación superior, a las que la Ley otorgue autonomía, se regirán conforme a lo siguiente:
 
-Tendrán la facultad de gobernarse a sí mismas;
+a) Tendrán la facultad de gobernarse a sí mismas;
 
-Realizarán sus fines de educar, investigar y difundir la cultura, de acuerdo con los principios de este artículo;
+b) Realizarán sus fines de educar, investigar y difundir la cultura, de acuerdo con los principios de este artículo;
 
-Garantizarán la libertad de cátedra e investigación y el libre pensamiento y discusión de las ideas;
+c) Garantizarán la libertad de cátedra e investigación y el libre pensamiento y discusión de las ideas;
 
-Determinarán sus planes y programas;
+d) Determinarán sus planes y programas;
 
-Fijarán los términos de ingreso, promoción y permanencia de su personal académico;
+e) Fijarán los términos de ingreso, promoción y permanencia de su personal académico;
 
-Administrarán su patrimonio, y
+f) Administrarán su patrimonio, y
 
 *REFORMADO, D.O. 9 DE JUNIO DE 2020*
 
-Regirán sus relaciones, con el personal académico y administrativo, por el apartado A del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, en los términos de la Ley Federal del Trabajo, conforme a las características propias de un trabajo especial.
+g) Regirán sus relaciones, con el personal académico y administrativo, por el apartado A del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, en los términos de la Ley Federal del Trabajo, conforme a las características propias de un trabajo especial.
 
 *REFORMADO, D.O. 11 DE MAYO DE 2007*
 
@@ -3208,23 +3208,23 @@ La ciencia, la tecnología y la innovación tendrán como base la solidaridad in
 
 El acceso a la ciencia, la tecnología y la innovación deberá considerar lo siguiente:
 
-Establecer políticas de largo plazo e implementar mecanismos que fomenten el desarrollo científico y tecnológico de la entidad, que permitan elevar el nivel de vida de la población, combatir la pobreza y proporcionar igualdad de oportunidades;
+a) Establecer políticas de largo plazo e implementar mecanismos que fomenten el desarrollo científico y tecnológico de la entidad, que permitan elevar el nivel de vida de la población, combatir la pobreza y proporcionar igualdad de oportunidades;
 
-El Estado coordinará los esfuerzos para fortalecer y potenciar las capacidades científicas y de innovación tecnológica con las que cuenta el Estado;
+b) El Estado coordinará los esfuerzos para fortalecer y potenciar las capacidades científicas y de innovación tecnológica con las que cuenta el Estado;
 
-Ofrecer condiciones favorables a quienes efectivamente realizan actividades de investigación y desarrollo experimental en ciencia y tecnología, teniendo en cuenta las responsabilidades inherentes a esa labor, los derechos necesarios para su realización, y las garantías para desarrollarlos como carrera, con perspectivas razonables y un grado equitativo de seguridad;
+c) Ofrecer condiciones favorables a quienes efectivamente realizan actividades de investigación y desarrollo experimental en ciencia y tecnología, teniendo en cuenta las responsabilidades inherentes a esa labor, los derechos necesarios para su realización, y las garantías para desarrollarlos como carrera, con perspectivas razonables y un grado equitativo de seguridad;
 
-Considerar la investigación científica y el desarrollo experimental como una forma de inversión pública cuyo rendimiento, en su mayor parte, sea necesariamente a largo plazo;
+d) Considerar la investigación científica y el desarrollo experimental como una forma de inversión pública cuyo rendimiento, en su mayor parte, sea necesariamente a largo plazo;
 
-Fomentar las actividades creadoras de la investigación científica guardando el máximo respeto a la autonomía y a la libertad de investigación necesarias para el progreso científico;
+e) Fomentar las actividades creadoras de la investigación científica guardando el máximo respeto a la autonomía y a la libertad de investigación necesarias para el progreso científico;
 
-Apoyar todas las iniciativas educacionales destinadas a promover el espíritu investigador;
+f) Apoyar todas las iniciativas educacionales destinadas a promover el espíritu investigador;
 
-Favorecer el surgimiento y desarrollo de investigadores científicos de alta calidad, entre los propios ciudadanos, incentivando a los que aspiran a desarrollarse profesionalmente en el ramo;
+g) Favorecer el surgimiento y desarrollo de investigadores científicos de alta calidad, entre los propios ciudadanos, incentivando a los que aspiran a desarrollarse profesionalmente en el ramo;
 
-Fomentar que todos los habitantes interesados en realizar investigación científica y desarrollo tecnológico disfruten de las mismas oportunidades para conseguirlo; asimismo, que tengan igual acceso a los empleos disponibles en la investigación científica y desarrollo tecnológico, y
+h) Fomentar que todos los habitantes interesados en realizar investigación científica y desarrollo tecnológico disfruten de las mismas oportunidades para conseguirlo; asimismo, que tengan igual acceso a los empleos disponibles en la investigación científica y desarrollo tecnológico, y
 
-Mantener informada a la sociedad sobre los avances en ciencia y tecnología que se desarrolla en el Estado, pero sobre todo enfocándola a su disfrute y al mejoramiento de su calidad de vida.
+i) Mantener informada a la sociedad sobre los avances en ciencia y tecnología que se desarrolla en el Estado, pero sobre todo enfocándola a su disfrute y al mejoramiento de su calidad de vida.
 
 ###### Artículo 91.
 
@@ -3278,17 +3278,17 @@ Las autoridades competentes en el Estado adoptarán las medidas necesarias para 
 
 El Estado garantizará, protegerá y promoverá el desarrollo social, económico, político y cultural del pueblo maya. El Estado y sus municipios, dentro del ámbito de sus respectivas competencias, con la participación de las comunidades mayas y en coordinación con las mismas, deberán:
 
-Procurar la incorporación de las mujeres mayas al desarrollo, mediante programas de capacitación y apoyo a los proyectos productivos, la protección de su salud, el otorgamiento de estímulos para favorecer su educación y participación en la toma de decisiones relacionadas con la vida comunitaria;
+I. Procurar la incorporación de las mujeres mayas al desarrollo, mediante programas de capacitación y apoyo a los proyectos productivos, la protección de su salud, el otorgamiento de estímulos para favorecer su educación y participación en la toma de decisiones relacionadas con la vida comunitaria;
 
-Establecer las politicas, medidas, programas y proyectos específicos, para promover los productos y servicios que generen las comunidades mayas, asi como estimular y fortalecer la asociación de éstas para la comercialización y la creación de infraestructura, que permita elevar su capacidad competitiva en los mercados;
+II. Establecer las politicas, medidas, programas y proyectos específicos, para promover los productos y servicios que generen las comunidades mayas, asi como estimular y fortalecer la asociación de éstas para la comercialización y la creación de infraestructura, que permita elevar su capacidad competitiva en los mercados;
 
-Crear, con base en un programa de desarrollo comunitario, los proyectos, las obras o los servicios prioritarios, en las partidas presupuestales que les sean asignados;
+III. Crear, con base en un programa de desarrollo comunitario, los proyectos, las obras o los servicios prioritarios, en las partidas presupuestales que les sean asignados;
 
-En los planes de desarrollo municipal y programas que de ellos se deriven, los Municipios darán participación a los integrantes de las comunidades mayas, situadas en sus respectivas jurisdicciones, en los términos que establezca la ley, con el fin de impulsar su desarrollo integral, fortalecer las economías locales y mejorar sus condiciones de vida, mediante acciones coordinadas entre los tres órdenes de gobierno, con la participación activa de las comunidades mayas.
+IV. En los planes de desarrollo municipal y programas que de ellos se deriven, los Municipios darán participación a los integrantes de las comunidades mayas, situadas en sus respectivas jurisdicciones, en los términos que establezca la ley, con el fin de impulsar su desarrollo integral, fortalecer las economías locales y mejorar sus condiciones de vida, mediante acciones coordinadas entre los tres órdenes de gobierno, con la participación activa de las comunidades mayas.
 
-Instituir las políticas necesarias para garantizar que en los poderes públicos del Estado, sus organismos autónomos y en los municipios, existan funcionarios conocedores de la cultura maya y sean maya-hablantes.
+V. Instituir las políticas necesarias para garantizar que en los poderes públicos del Estado, sus organismos autónomos y en los municipios, existan funcionarios conocedores de la cultura maya y sean maya-hablantes.
 
-Implementar las políticas necesarias para garantizar la vigencia de los derechos del pueblo maya y el desarrollo integral de sus comunidades.
+VI. Implementar las políticas necesarias para garantizar la vigencia de los derechos del pueblo maya y el desarrollo integral de sus comunidades.
 
 En cada municipio se establecerán mecanismos de participación ciudadana para coadyuvar con los ayuntamientos en la programación, ejercicio, evaluación y control de los recursos, que se destinen al desarrollo social.
 
@@ -3350,11 +3350,11 @@ Para proceder penalmente en contra de los magistrados del Tribunal Superior de J
 
 Los servidores públicos y particulares que incurran en responsabilidad frente al Estado, serán sancionados conforme a lo siguiente:
 
-Se impondrán mediante juicio político, las sanciones indicadas en el artículo 99 de esta Constitución a los servidores públicos señalados en el propio precepto, cuando en el ejercicio de sus funciones incurran en actos u omisiones que redunden en perjuicio de los intereses públicos o de su buen despacho.
+I. Se impondrán mediante juicio político, las sanciones indicadas en el artículo 99 de esta Constitución a los servidores públicos señalados en el propio precepto, cuando en el ejercicio de sus funciones incurran en actos u omisiones que redunden en perjuicio de los intereses públicos o de su buen despacho.
 
 No procede el juicio político por la mera expresión de ideas.
 
-La comisión de delitos por parte de cualquier servidor público o particulares, será perseguida y sancionada en los términos de la legislación penal aplicable.
+II. La comisión de delitos por parte de cualquier servidor público o particulares, será perseguida y sancionada en los términos de la legislación penal aplicable.
 
 *REFORMADO, D.O. 13 DE MARZO DE 2020*
 
@@ -3362,7 +3362,7 @@ Las leyes determinarán los casos y las circunstancias en los que se deba sancio
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], D.O. 13 DE MARZO DE 2020*
 
-Se aplicarán sanciones administrativas a los servidores públicos por los actos u omisiones que afecten la legalidad, honradez, lealtad, imparcialidad y eficiencia que deban observar en el desempeño de sus empleos, cargos o comisiones, o por intervenir en actos de corrupción. Dichas sanciones consistirán en amonestación, suspensión, destitución e inhabilitación, así como en sanciones económicas, y deberán establecerse de acuerdo con los beneficios económicos que, en su caso, haya obtenido el responsable y con los daños y perjuicios patrimoniales causados por los actos u omisiones. La ley establecerá los procedimientos para la investigación y sanción de dichos actos u omisiones.
+III. Se aplicarán sanciones administrativas a los servidores públicos por los actos u omisiones que afecten la legalidad, honradez, lealtad, imparcialidad y eficiencia que deban observar en el desempeño de sus empleos, cargos o comisiones, o por intervenir en actos de corrupción. Dichas sanciones consistirán en amonestación, suspensión, destitución e inhabilitación, así como en sanciones económicas, y deberán establecerse de acuerdo con los beneficios económicos que, en su caso, haya obtenido el responsable y con los daños y perjuicios patrimoniales causados por los actos u omisiones. La ley establecerá los procedimientos para la investigación y sanción de dichos actos u omisiones.
 
 Las faltas administrativas graves serán investigadas y substanciadas por la Auditoría Superior del Estado y los órganos internos de control, según corresponda, y serán resueltas por el Tribunal de Justicia Administrativa del Estado de Yucatán. Las demás faltas y sanciones administrativas, serán conocidas y resueltas por los órganos internos de control.
 
@@ -3376,7 +3376,7 @@ Los entes públicos estatales y municipales tendrán órganos internos de contro
 
 *REFORMADA, D.O. 13 DE MARZO DE 2020*
 
-El Tribunal de Justicia Administrativa del Estado de Yucatán impondrá a los particulares que intervengan en actos de corrupción o vinculados con faltas administrativas graves, con independencia de otro tipo de responsabilidades, las sanciones económicas; inhabilitación para participar en adquisiciones, arrendamientos, servicios u obras públicas; así como el resarcimiento de los daños y perjuicios ocasionados a la Hacienda Pública o a los entes públicos estatales o municipales. Las personas morales serán sancionadas en los términos de esta fracción cuando los actos vinculados con hechos de corrupción o con faltas administrativas graves sean realizados por personas físicas que actúen a nombre o representación de la persona moral y en beneficio de ella. También podrá ordenarse la suspensión de actividades, disolución o intervención de la sociedad respectiva cuando se trate de actos de corrupción o faltas administrativas graves que causen perjuicio a la Hacienda Pública o a los entes públicos estatales o municipales, siempre que dicha sociedad obtenga un beneficio económico y se acredite participación de sus órganos de administración, de vigilancia o de sus socios, o en aquellos casos que se advierta que la sociedad es utilizada de manera sistemática para vincularse con actos de corrupción o faltas administrativas graves; en estos supuestos la sanción se ejecutará hasta que la resolución sea definitiva. Las leyes establecerán los procedimientos para la investigación e imposición de las sanciones aplicables de dichos actos u omisiones.
+IV. El Tribunal de Justicia Administrativa del Estado de Yucatán impondrá a los particulares que intervengan en actos de corrupción o vinculados con faltas administrativas graves, con independencia de otro tipo de responsabilidades, las sanciones económicas; inhabilitación para participar en adquisiciones, arrendamientos, servicios u obras públicas; así como el resarcimiento de los daños y perjuicios ocasionados a la Hacienda Pública o a los entes públicos estatales o municipales. Las personas morales serán sancionadas en los términos de esta fracción cuando los actos vinculados con hechos de corrupción o con faltas administrativas graves sean realizados por personas físicas que actúen a nombre o representación de la persona moral y en beneficio de ella. También podrá ordenarse la suspensión de actividades, disolución o intervención de la sociedad respectiva cuando se trate de actos de corrupción o faltas administrativas graves que causen perjuicio a la Hacienda Pública o a los entes públicos estatales o municipales, siempre que dicha sociedad obtenga un beneficio económico y se acredite participación de sus órganos de administración, de vigilancia o de sus socios, o en aquellos casos que se advierta que la sociedad es utilizada de manera sistemática para vincularse con actos de corrupción o faltas administrativas graves; en estos supuestos la sanción se ejecutará hasta que la resolución sea definitiva. Las leyes establecerán los procedimientos para la investigación e imposición de las sanciones aplicables de dichos actos u omisiones.
 
 Los procedimientos para la aplicación de las sanciones mencionadas en las fracciones anteriores se desarrollarán autónomamente. No podrán imponerse dos veces por una sola conducta sanciones de la misma naturaleza.
 
@@ -3462,21 +3462,21 @@ Para el cumplimiento de su objeto se sujetará a las siguientes bases mínimas:
 
 *REFORMADA, D.O. 21 DE JULIO DE 2025*
 
-El sistema contará con un comité coordinador que estará integrado por los titulares de la Auditoría Superior del Estado; de la Fiscalía Especializada en Combate a la Corrupción; de la secretaría del Ejecutivo estatal responsable del control interno; por el presidente del Tribunal de Justicia Administrativa del Estado de Yucatán; un representante del Tribunal de Disciplina del Poder Judicial; así como por un representante del comité de participación ciudadana.
+I. El sistema contará con un comité coordinador que estará integrado por los titulares de la Auditoría Superior del Estado; de la Fiscalía Especializada en Combate a la Corrupción; de la secretaría del Ejecutivo estatal responsable del control interno; por el presidente del Tribunal de Justicia Administrativa del Estado de Yucatán; un representante del Tribunal de Disciplina del Poder Judicial; así como por un representante del comité de participación ciudadana.
 
-El comité de participación ciudadana deberá integrarse por cinco ciudadanos que se hayan destacado por su contribución a la transparencia, la rendición de cuentas o el combate a la corrupción y serán designados en los términos que establezca la ley.
+II. El comité de participación ciudadana deberá integrarse por cinco ciudadanos que se hayan destacado por su contribución a la transparencia, la rendición de cuentas o el combate a la corrupción y serán designados en los términos que establezca la ley.
 
-Corresponderá al comité coordinador del sistema, en los términos que determine la ley:
+III. Corresponderá al comité coordinador del sistema, en los términos que determine la ley:
 
-El establecimiento de mecanismos de coordinación entre el estado, los municipios y entre estos con la federación.
+a) El establecimiento de mecanismos de coordinación entre el estado, los municipios y entre estos con la federación.
 
-El diseño y promoción de políticas integrales en materia de fiscalización y control de recursos públicos, de prevención, control y disuasión de faltas administrativas y hechos de corrupción, en especial sobre las causas que los generan.
+b) El diseño y promoción de políticas integrales en materia de fiscalización y control de recursos públicos, de prevención, control y disuasión de faltas administrativas y hechos de corrupción, en especial sobre las causas que los generan.
 
-La determinación de los mecanismos de suministro, intercambio, sistematización y actualización de la información que sobre estas materias generen las instituciones competentes del estado y sus municipios.
+c) La determinación de los mecanismos de suministro, intercambio, sistematización y actualización de la información que sobre estas materias generen las instituciones competentes del estado y sus municipios.
 
-El establecimiento de bases y principios para la efectiva coordinación de las autoridades del estado y sus municipios en materia de fiscalización y control de los recursos públicos.
+d) El establecimiento de bases y principios para la efectiva coordinación de las autoridades del estado y sus municipios en materia de fiscalización y control de los recursos públicos.
 
-La elaboración de un informe anual que contenga los avances y resultados del ejercicio de sus funciones y de la aplicación de políticas y programas en la materia.
+e) La elaboración de un informe anual que contenga los avances y resultados del ejercicio de sus funciones y de la aplicación de políticas y programas en la materia.
 
 Derivado de este informe, podrá emitir recomendaciones no vinculantes a las autoridades, con el objeto de que adopten medidas dirigidas al fortalecimiento institucional para la prevención de faltas administrativas y hechos de corrupción, así como al mejoramiento de su desempeño y del control interno. Las autoridades destinatarias de las recomendaciones informarán al comité sobre la atención que brinden a estas, en los términos previstos en la ley.
 
@@ -4712,13 +4712,13 @@ Se abroga la Ley Orgánica del Poder Legislativo del Estado de Yucatán, conteni
 
 Cualquier referencia que en otras disposiciones jurídicas y administrativas se realicen de las siguientes denominaciones, se entenderán como:
 
-Gran Comisión: Junta de Gobierno y Coordinación Política.
+I. Gran Comisión: Junta de Gobierno y Coordinación Política.
 
-Comisión Permanente de Hacienda Pública, Inspección de la Contaduría Mayor de Hacienda y Patrimonio Estatal y Municipal en relación a Cuenta Pública: Vigilancia de la Cuenta Pública y Transparencia.
+II. Comisión Permanente de Hacienda Pública, Inspección de la Contaduría Mayor de Hacienda y Patrimonio Estatal y Municipal en relación a Cuenta Pública: Vigilancia de la Cuenta Pública y Transparencia.
 
-Oficialía Mayor del Congreso: Secretaría General del Poder Legislativo.
+III. Oficialía Mayor del Congreso: Secretaría General del Poder Legislativo.
 
-Tesorería del Congreso: Dirección General de Administración y Finanzas.
+IV. Tesorería del Congreso: Dirección General de Administración y Finanzas.
 
 **Artículo CUARTO.**
 
@@ -5304,7 +5304,7 @@ D. O. 26 DE MARZO DE 2019.
 
 *[N. DE E. DEBIDO A SU IMPORTANCIA SE TRANSCRIBE LA "NOTA ACLARATORIA" DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE YUCATÁN PUBLICADA EN EDICIÓN ESPECIAL DEL D.O. DE 26 DE MARZO DE 2019.]*
 
-MAURICIO TAPPAN SILVEIRA.
+LIC. MAURICIO TAPPAN SILVEIRA.
 
 CONSEJERO JURÍDICO DEL
 
@@ -6506,15 +6506,15 @@ Designación de las personas consejeras independientes
 
 Por única ocasión, para garantizar el nombramiento escalonado, la persona titular del Poder Ejecutivo deberá designar a las personas consejeras independientes del Consejo de Administración de la Operadora Energética y Marítima de Yucatán, Sociedad Anónima de Capital Variable de Participación Estatal Mayoritaria y remitir los expedientes al Congreso del estado para su ratificación, dentro de un plazo de treinta días naturales, contado a partir de la entrada en vigor de este decreto, de conformidad con lo siguiente:
 
-Designará un consejero independiente que durará seis años en el cargo, con posibilidad de ratificación, hasta por otro periodo de diez años.
+I. Designará un consejero independiente que durará seis años en el cargo, con posibilidad de ratificación, hasta por otro periodo de diez años.
 
-Designará un consejero independiente que durará siete años en el cargo, con posibilidad de ratificación, hasta por otro periodo de diez años.
+II. Designará un consejero independiente que durará siete años en el cargo, con posibilidad de ratificación, hasta por otro periodo de diez años.
 
-Designará un consejero independiente que durará ocho años en el cargo, con posibilidad de ratificación, hasta por otro periodo de diez años.
+III. Designará un consejero independiente que durará ocho años en el cargo, con posibilidad de ratificación, hasta por otro periodo de diez años.
 
-Designará un consejero independiente que durará nueve años en el cargo, con posibilidad de ratificación, hasta por otro periodo de diez años.
+IV. Designará un consejero independiente que durará nueve años en el cargo, con posibilidad de ratificación, hasta por otro periodo de diez años.
 
-Designará un consejero independiente que durará diez años en el cargo, con posibilidad de ratificación, hasta por otro periodo de diez años.
+V. Designará un consejero independiente que durará diez años en el cargo, con posibilidad de ratificación, hasta por otro periodo de diez años.
 
 **Artículo Cuarto.**
 

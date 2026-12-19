@@ -38,155 +38,155 @@ Para los efectos exclusivos de la presente Ley, se entenderá por:
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Autoridades: Autoridades de los tres órdenes de gobierno en materia de movilidad, seguridad vial y transporte público.
+I. Autoridades: Autoridades de los tres órdenes de gobierno en materia de movilidad, seguridad vial y transporte público.
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Banqueta: Área pavimentada entre las edificaciones y las calles o avenidas, destinadas principalmente a la circulación de personas peatonas, la cual debe incluir arbolado, con o sin desnivel respecto al de la vialidad de tránsito vehicular.
+II. Banqueta: Área pavimentada entre las edificaciones y las calles o avenidas, destinadas principalmente a la circulación de personas peatonas, la cual debe incluir arbolado, con o sin desnivel respecto al de la vialidad de tránsito vehicular.
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Calle: Vía pública ubicada en un centro de población.
+III. Calle: Vía pública ubicada en un centro de población.
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Calle completa: Aquella diseñada para facilitar el tránsito seguro de las personas usuarias de las vías, de conformidad con la jerarquía de la movilidad, que propicia la convivencia y los desplazamientos accesibles y eficientes. Consideran criterios de diseño universal, la ampliación de banquetas o espacios compartidos de circulación peatonal y vehicular libres de obstáculos, el redimensionamiento de carriles para promover velocidades seguras, carriles exclusivos para el transporte público, infraestructura ciclista y señalética adecuada y visible en todo momento.
+IV. Calle completa: Aquella diseñada para facilitar el tránsito seguro de las personas usuarias de las vías, de conformidad con la jerarquía de la movilidad, que propicia la convivencia y los desplazamientos accesibles y eficientes. Consideran criterios de diseño universal, la ampliación de banquetas o espacios compartidos de circulación peatonal y vehicular libres de obstáculos, el redimensionamiento de carriles para promover velocidades seguras, carriles exclusivos para el transporte público, infraestructura ciclista y señalética adecuada y visible en todo momento.
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Ciclovía: Carril confinado exclusivo para la circulación ciclista, físicamente segregado del tránsito automotor.
+V. Ciclovía: Carril confinado exclusivo para la circulación ciclista, físicamente segregado del tránsito automotor.
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Congestión vehicular: La condición de un tramo de vía cuando la demanda vehicular supera su capacidad.
+VI. Congestión vehicular: La condición de un tramo de vía cuando la demanda vehicular supera su capacidad.
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Consejos Consultivos: Los Consejos Consultivos de Tránsito y/o Vialidad.
+VII. Consejos Consultivos: Los Consejos Consultivos de Tránsito y/o Vialidad.
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Dispositivo de seguridad: Aditamento, sistema o mecanismo dispuesto para las personas en favor de la seguridad de la vida, la salud y la integridad durante sus traslados.
+VIII. Dispositivo de seguridad: Aditamento, sistema o mecanismo dispuesto para las personas en favor de la seguridad de la vida, la salud y la integridad durante sus traslados.
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Dispositivos de control del tránsito: Conjunto de señales, marcas, dispositivos diversos y demás elementos que se colocan en las vías con el objeto de prevenir, regular y guiar la circulación de personas peatonas y vehículos que cumplan con el criterio de diseño universal, garantizando su adecuada visibilidad en todo momento.
+IX. Dispositivos de control del tránsito: Conjunto de señales, marcas, dispositivos diversos y demás elementos que se colocan en las vías con el objeto de prevenir, regular y guiar la circulación de personas peatonas y vehículos que cumplan con el criterio de diseño universal, garantizando su adecuada visibilidad en todo momento.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Dispositivos de seguridad vehicular: Autopartes, partes, sistemas, diseños y mecanismos en un vehículo dispuesto para producir una acción de protección en favor de la seguridad, la vida, la salud e integridad de las personas usuarias, de conformidad con lo establecido en las Normas Oficiales Mexicanas correspondientes.
+X. Dispositivos de seguridad vehicular: Autopartes, partes, sistemas, diseños y mecanismos en un vehículo dispuesto para producir una acción de protección en favor de la seguridad, la vida, la salud e integridad de las personas usuarias, de conformidad con lo establecido en las Normas Oficiales Mexicanas correspondientes.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Estacionamiento: Lugar de propiedad pública o privada, que se destina a la estancia transitoria o permanente de vehículos.
+XI. Estacionamiento: Lugar de propiedad pública o privada, que se destina a la estancia transitoria o permanente de vehículos.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Juezas y Jueces: Juezas Cívicas y Jueces Cívicos.
+XII. Juezas y Jueces: Juezas Cívicas y Jueces Cívicos.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Lesión grave: Aquella derivada de un siniestro de tránsito que amerite una hospitalización superior a veinticuatro horas.
+XIII. Lesión grave: Aquella derivada de un siniestro de tránsito que amerite una hospitalización superior a veinticuatro horas.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Ley: Ley de Vialidad y Tránsito para el Estado de Chihuahua.
+XIV. Ley: Ley de Vialidad y Tránsito para el Estado de Chihuahua.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Ley de Movilidad: La Ley de Movilidad y Seguridad Vial del Estado de Chihuahua.
+XV. Ley de Movilidad: La Ley de Movilidad y Seguridad Vial del Estado de Chihuahua.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Licencia de conducir: Documento expedido por la Secretaría de Seguridad Pública del Estado mediante acto administrativo, que autoriza a una persona física que demuestre condiciones psicofísicas y legales necesarias; además de aptitudes respectivas y conocimiento regulatorio para conducir un vehículo motorizado.
+XVI. Licencia de conducir: Documento expedido por la Secretaría de Seguridad Pública del Estado mediante acto administrativo, que autoriza a una persona física que demuestre condiciones psicofísicas y legales necesarias; además de aptitudes respectivas y conocimiento regulatorio para conducir un vehículo motorizado.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Motocicleta: Vehículo motorizado de dos o más ruedas utilizado para el transporte de pasajeros o de carga, propulsado por cualquier motor que de combustión tenga un volumen desplazado mayor a 49 centímetros cúbicos. Sin ser limitativo sino enunciativo, una motocicleta puede incluir denominaciones de bicimoto, motoneta, motocicleta con sidecar, trimoto y cuatrimoto, con capacidad de operar, tanto en zonas pavimentadas como en otras superficies.
+XVII. Motocicleta: Vehículo motorizado de dos o más ruedas utilizado para el transporte de pasajeros o de carga, propulsado por cualquier motor que de combustión tenga un volumen desplazado mayor a 49 centímetros cúbicos. Sin ser limitativo sino enunciativo, una motocicleta puede incluir denominaciones de bicimoto, motoneta, motocicleta con sidecar, trimoto y cuatrimoto, con capacidad de operar, tanto en zonas pavimentadas como en otras superficies.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Municipio: Cualquiera de los sesenta y siete municipios del Estado de Chihuahua, que presten el servicio público de Tránsito.
+XVIII. Municipio: Cualquiera de los sesenta y siete municipios del Estado de Chihuahua, que presten el servicio público de Tránsito.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Persona conductora novel: Aquella persona que, sin importar la edad, comienza a conducir.
+XIX. Persona conductora novel: Aquella persona que, sin importar la edad, comienza a conducir.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Persona peatona: Persona que transita por la vía a pie o que por su condición de discapacidad o de movilidad limitada, utiliza ayudas técnicas para desplazarse; incluye a personas menores de doce años a bordo de un vehículo no motorizado.
+XX. Persona peatona: Persona que transita por la vía a pie o que por su condición de discapacidad o de movilidad limitada, utiliza ayudas técnicas para desplazarse; incluye a personas menores de doce años a bordo de un vehículo no motorizado.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Secretaría: Secretaría de Seguridad Pública del Estado.
+XXI. Secretaría: Secretaría de Seguridad Pública del Estado.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Seguridad vehicular: Medidas enfocadas en el desempeño y protección que brinda un vehículo motorizado a las personas pasajeras y usuarias de la vía contra el riesgo de muerte o lesiones graves en caso de un siniestro de tránsito.
+XXII. Seguridad vehicular: Medidas enfocadas en el desempeño y protección que brinda un vehículo motorizado a las personas pasajeras y usuarias de la vía contra el riesgo de muerte o lesiones graves en caso de un siniestro de tránsito.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Seguridad vial: Conjunto de políticas y sistemas orientados a controlar los factores de riesgo, con el fin de prevenir y reducir las muertes y lesiones graves ocasionadas por siniestros de tránsito.
+XXIII. Seguridad vial: Conjunto de políticas y sistemas orientados a controlar los factores de riesgo, con el fin de prevenir y reducir las muertes y lesiones graves ocasionadas por siniestros de tránsito.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Señalización: Conjunto integrado de dispositivos, marcas y señales que indican la geometría de las vías, sus acotamientos, las velocidades máximas, la dirección de tránsito, así como sus bifurcaciones, cruces y pasos a nivel, garantizando su adecuada visibilidad de manera permanente.
+XXIV. Señalización: Conjunto integrado de dispositivos, marcas y señales que indican la geometría de las vías, sus acotamientos, las velocidades máximas, la dirección de tránsito, así como sus bifurcaciones, cruces y pasos a nivel, garantizando su adecuada visibilidad de manera permanente.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Siniestro de tránsito: Cualquier suceso, hecho, accidente o evento en la vía pública derivado del tránsito vehicular y de personas, en el que interviene por lo menos un vehículo y en el cual se causan la muerte, lesiones, incluidas en las que se adquiere alguna discapacidad, o daños materiales, que deben prevenirse y sus efectos adversos atenuarse.
+XXV. Siniestro de tránsito: Cualquier suceso, hecho, accidente o evento en la vía pública derivado del tránsito vehicular y de personas, en el que interviene por lo menos un vehículo y en el cual se causan la muerte, lesiones, incluidas en las que se adquiere alguna discapacidad, o daños materiales, que deben prevenirse y sus efectos adversos atenuarse.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Sistemas de retención infantil: Dispositivos de seguridad para limitar la movilidad del cuerpo para personas menores de doce años, a fin de disminuir el riesgo de lesiones en caso de colisión o desaceleración brusca del vehículo.
+XXVI. Sistemas de retención infantil: Dispositivos de seguridad para limitar la movilidad del cuerpo para personas menores de doce años, a fin de disminuir el riesgo de lesiones en caso de colisión o desaceleración brusca del vehículo.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Subsecretaría: La Subsecretaría de Movilidad del Estado.
+XXVII. Subsecretaría: La Subsecretaría de Movilidad del Estado.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Vehículo: Todo medio autopropulsado que se usa para transportar personas o bienes.
+XXVIII. Vehículo: Todo medio autopropulsado que se usa para transportar personas o bienes.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Vehículo motorizado: Vehículo de transporte terrestre de personas o de carga, que para su tracción dependen de un motor de combustión interna, o eléctrica o de cualquier otra tecnología que les proporciona velocidad superior a los veinticinco kilómetros por hora.
+XXIX. Vehículo motorizado: Vehículo de transporte terrestre de personas o de carga, que para su tracción dependen de un motor de combustión interna, o eléctrica o de cualquier otra tecnología que les proporciona velocidad superior a los veinticinco kilómetros por hora.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Vehículo no motorizado: Vehículo de tracción humana, incluye a aquellos asistidos por motor eléctrico de baja potencia, no susceptible de alcanzar velocidades mayores a veinticinco kilómetros por hora, y los que son utilizados por personas con discapacidad.
+XXX. Vehículo no motorizado: Vehículo de tracción humana, incluye a aquellos asistidos por motor eléctrico de baja potencia, no susceptible de alcanzar velocidades mayores a veinticinco kilómetros por hora, y los que son utilizados por personas con discapacidad.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Vehículo todoterreno.- Todo aquel vehículo de tres o cuatro ruedas, con motor a gasolina de hasta 1000 centímetros cúbicos o motor eléctrico no mayor a 750 Kilovoltio, destinado específicamente para ser utilizado en actividades deportivas, recreativas, turísticas, de seguridad o laborales en terrenos abruptos, que pueden ser designados ATV, UTV o QUAD por su construcción, o siendo vehículos regulares modificados con estas características, incluidos los diseñados y fabricados en una o varias fases, y a los sistemas, componentes y unidades técnicas independientes, así como a las piezas y equipos diseñados y fabricados para tales vehículos.
+XXXI. Vehículo todoterreno.- Todo aquel vehículo de tres o cuatro ruedas, con motor a gasolina de hasta 1000 centímetros cúbicos o motor eléctrico no mayor a 750 Kilovoltio, destinado específicamente para ser utilizado en actividades deportivas, recreativas, turísticas, de seguridad o laborales en terrenos abruptos, que pueden ser designados ATV, UTV o QUAD por su construcción, o siendo vehículos regulares modificados con estas características, incluidos los diseñados y fabricados en una o varias fases, y a los sistemas, componentes y unidades técnicas independientes, así como a las piezas y equipos diseñados y fabricados para tales vehículos.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Velocidad de operación: Rango de velocidad establecida por las autoridades correspondientes en los reglamentos de tránsito.
+XXXII. Velocidad de operación: Rango de velocidad establecida por las autoridades correspondientes en los reglamentos de tránsito.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Vehículo pesado y/o de carga: Se consideran vehículos pesados, aquellos de servicio particular o público con un peso bruto vehicular mayor a 3.5 toneladas.
+XXXIII. Vehículo pesado y/o de carga: Se consideran vehículos pesados, aquellos de servicio particular o público con un peso bruto vehicular mayor a 3.5 toneladas.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Vía: Espacio físico destinado al tránsito de personas peatonas y vehículos.
+XXXIV. Vía: Espacio físico destinado al tránsito de personas peatonas y vehículos.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Vía pública: Todo espacio de dominio público y uso común destinado al tránsito de personas peatonas y vehículos, así como a la prestación de servicios públicos y la instalación de infraestructura y mobiliario.
+XXXV. Vía pública: Todo espacio de dominio público y uso común destinado al tránsito de personas peatonas y vehículos, así como a la prestación de servicios públicos y la instalación de infraestructura y mobiliario.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Vía recreativa: Vía pública con acceso temporalmente restringido a la circulación de vehículos motorizados para formar una red de vías libres y seguras, donde personas peatonas y ciclistas realicen actividad física, deporte o participen en actividades recreativas y/o culturales.
+XXXVI. Vía recreativa: Vía pública con acceso temporalmente restringido a la circulación de vehículos motorizados para formar una red de vías libres y seguras, donde personas peatonas y ciclistas realicen actividad física, deporte o participen en actividades recreativas y/o culturales.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Vialidad: Conjunto integrado de vías de uso común que conforman la traza urbana.
+XXXVII. Vialidad: Conjunto integrado de vías de uso común que conforman la traza urbana.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Víctima de siniestro de tránsito: Personas físicas que hayan sufrido algún daño físico, mental o emocional, como consecuencia de un siniestro de tránsito. Se considerarán víctimas indirectas a los familiares o aquellas personas físicas a cargo de la víctima directa que tengan una relación inmediata con ella.
+XXXVIII. Víctima de siniestro de tránsito: Personas físicas que hayan sufrido algún daño físico, mental o emocional, como consecuencia de un siniestro de tránsito. Se considerarán víctimas indirectas a los familiares o aquellas personas físicas a cargo de la víctima directa que tengan una relación inmediata con ella.
 
 ###### Artículo 3.
 
@@ -228,27 +228,27 @@ Son autoridades de vialidad y/o tránsito, para los efectos de la presente Ley y
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Quien ocupe la Gubernatura del Estado, dentro del ámbito de su competencia, en los términos del convenio de coordinación que celebre con los ayuntamientos.
+I. Quien ocupe la Gubernatura del Estado, dentro del ámbito de su competencia, en los términos del convenio de coordinación que celebre con los ayuntamientos.
 
 *REFORMADA, P.O. 1 DE ENERO DE 2020*
 
-La persona titular de la Secretaría.
+II. La persona titular de la Secretaría.
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-La Subsecretaría de Movilidad del Estado.
+III. La Subsecretaría de Movilidad del Estado.
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Quienes ocupen la titularidad de las Presidencias Municipales.
+IV. Quienes ocupen la titularidad de las Presidencias Municipales.
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Delegadas y Delegados de vialidad y/o tránsito y la corporación de tránsito.
+V. Delegadas y Delegados de vialidad y/o tránsito y la corporación de tránsito.
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Las juezas y jueces y demás personas servidoras públicas dependientes de la Subsecretaría de Movilidad del Estado o de los ayuntamientos a quienes esta Ley y sus reglamentos o los convenios respectivos les otorguen facultades.
+VI. Las juezas y jueces y demás personas servidoras públicas dependientes de la Subsecretaría de Movilidad del Estado o de los ayuntamientos a quienes esta Ley y sus reglamentos o los convenios respectivos les otorguen facultades.
 
 ###### Artículo 10.
 
@@ -258,31 +258,31 @@ Son autoridades auxiliares de la Subsecretaría de Movilidad del Estado:
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Las personas designadas como peritos en vialidad;
+I. Las personas designadas como peritos en vialidad;
 
-El personal del Servicio Médico Oficial, autorizado por la Dirección, en materia de Vialidad;
+II. El personal del Servicio Médico Oficial, autorizado por la Dirección, en materia de Vialidad;
 
 *REFORMADA, P.O. 12 DE ENERO DE 2013*
 
-La Secretaría de Hacienda;
+III. La Secretaría de Hacienda;
 
-Las Tesorerías Municipales de aquellos municipios que presten el servicio de Tránsito;
+IV. Las Tesorerías Municipales de aquellos municipios que presten el servicio de Tránsito;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Los Consejos Consultivos;
+V. Los Consejos Consultivos;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 21 DE NOVIEMBRE DE 2026*
 
-Los Observatorios de Movilidad y Seguridad Vial;
+VI. Los Observatorios de Movilidad y Seguridad Vial;
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-La Secretaría de Salud con apoyo del Secretariado Técnico del Consejo Estatal para la Prevención de Accidentes;
+VII. La Secretaría de Salud con apoyo del Secretariado Técnico del Consejo Estatal para la Prevención de Accidentes;
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 21 DE NOVIEMBRE DE 2026*
 
-Las demás autoridades a las que la presente Ley les otorgue facultades para lograr su cumplimiento.
+VIII. Las demás autoridades a las que la presente Ley les otorgue facultades para lograr su cumplimiento.
 
 ###### Artículo 11.
 
@@ -290,11 +290,11 @@ Las demás autoridades a las que la presente Ley les otorgue facultades para log
 
 Son atribuciones de quien ocupe la Gubernatura, en materia de Movilidad y Seguridad Vial, dentro del ámbito de su competencia:
 
-Dictar las medidas necesarias para el cumplimiento efectivo de la presente Ley; y
+I. Dictar las medidas necesarias para el cumplimiento efectivo de la presente Ley; y
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Las demás que le confieran la Constitución Política de los Estados Unidos Mexicanos, la particular del Estado, la Ley de Movilidad y Seguridad Vial del Estado de Chihuahua y otras normas de carácter general, convenios y acuerdos.
+II. Las demás que le confieran la Constitución Política de los Estados Unidos Mexicanos, la particular del Estado, la Ley de Movilidad y Seguridad Vial del Estado de Chihuahua y otras normas de carácter general, convenios y acuerdos.
 
 ###### Artículo 12.
 
@@ -302,43 +302,43 @@ Las demás que le confieran la Constitución Política de los Estados Unidos Mex
 
 La persona titular de la Secretaría se encuentra investida de las siguientes atribuciones dentro de su ámbito de competencia:
 
-Ejecutar las medidas dictadas por el Gobernador del Estado en todo lo que se refiere al tránsito de vehículos y de personas, de conformidad a la presente Ley y sus reglamentos;
+I. Ejecutar las medidas dictadas por el Gobernador del Estado en todo lo que se refiere al tránsito de vehículos y de personas, de conformidad a la presente Ley y sus reglamentos;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Planear, aprobar, coordinar y evaluar las políticas y programas en materia de tránsito, dentro de las disposiciones legales y previo acuerdo con el Estado; contando con el apoyo del consejo consultivo de vialidad y/o tránsito;
+II. Planear, aprobar, coordinar y evaluar las políticas y programas en materia de tránsito, dentro de las disposiciones legales y previo acuerdo con el Estado; contando con el apoyo del consejo consultivo de vialidad y/o tránsito;
 
 *REFORMADA, P.O. 1 DE ENERO DE 2020*
 
-Autorizar el uso de vehículos de paso preferencial o de emergencia cuando estos cumplen funciones de Seguridad o de Asistencia Social de conformidad a lo que establezca el Reglamento respectivo.
+III. Autorizar el uso de vehículos de paso preferencial o de emergencia cuando estos cumplen funciones de Seguridad o de Asistencia Social de conformidad a lo que establezca el Reglamento respectivo.
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Disponer de los recursos humanos, económicos y materiales que estén a su alcance, necesarios para el correcto funcionamiento administrativo y operativo de la Subsecretaría de Movilidad del Estado, considerando lo anterior en la elaboración del anteproyecto de presupuesto de Egresos correspondiente, mismo que deberá contemplar una partida específica y progresiva para el área de ingeniería vial;
+IV. Disponer de los recursos humanos, económicos y materiales que estén a su alcance, necesarios para el correcto funcionamiento administrativo y operativo de la Subsecretaría de Movilidad del Estado, considerando lo anterior en la elaboración del anteproyecto de presupuesto de Egresos correspondiente, mismo que deberá contemplar una partida específica y progresiva para el área de ingeniería vial;
 
-Proponer al titular del Poder Ejecutivo del Estado la modificación, reformas o adiciones que requiera la presente Ley o sus reglamentos;
-
-*REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
-
-Proponer a quien ocupe la Gubernatura, a la persona, que habrá de fungir como titular de la Subsecretaría de Movilidad del Estado;
-
-Promover, en coordinación con los municipios, la instalación de oficinas y módulos de orientación y recepción de quejas, a efecto de facilitar a la ciudadanía la presentación de sugerencias, quejas y denuncias, a fin de propiciar el mejoramiento de las funciones;
+V. Proponer al titular del Poder Ejecutivo del Estado la modificación, reformas o adiciones que requiera la presente Ley o sus reglamentos;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Coadyuvar, por conducto de la Subsecretaría de Movilidad del Estado, en la elaboración de los planes y programas que establezca cada municipio en materia de vialidad, previa solicitud del mismo y, en su caso, sugerir las recomendaciones pertinentes para la adecuada prestación de la función pública de tránsito;
+VI. Proponer a quien ocupe la Gubernatura, a la persona, que habrá de fungir como titular de la Subsecretaría de Movilidad del Estado;
 
-Resolver las controversias administrativas que se susciten sobre la interpretación o cumplimiento de esta Ley;
+VII. Promover, en coordinación con los municipios, la instalación de oficinas y módulos de orientación y recepción de quejas, a efecto de facilitar a la ciudadanía la presentación de sugerencias, quejas y denuncias, a fin de propiciar el mejoramiento de las funciones;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Expedir a particulares la licencia que les autorice para conducir vehículos por las vías públicas; y diseñar y aplicar exámenes teóricos prácticos;
+VIII. Coadyuvar, por conducto de la Subsecretaría de Movilidad del Estado, en la elaboración de los planes y programas que establezca cada municipio en materia de vialidad, previa solicitud del mismo y, en su caso, sugerir las recomendaciones pertinentes para la adecuada prestación de la función pública de tránsito;
+
+IX. Resolver las controversias administrativas que se susciten sobre la interpretación o cumplimiento de esta Ley;
+
+*REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
+
+X. Expedir a particulares la licencia que les autorice para conducir vehículos por las vías públicas; y diseñar y aplicar exámenes teóricos prácticos;
 
 *ADICIONADA, P.O. 6 DE FEBRERO DE 2010*
 
-Celebrar convenios de colaboración con las instituciones autorizadas por la Secretaría de Salud en la Entidad, a fin de que se brinde el tratamiento o rehabilitación a quienes violenten el presente ordenamiento legal, y
+XI. Celebrar convenios de colaboración con las instituciones autorizadas por la Secretaría de Salud en la Entidad, a fin de que se brinde el tratamiento o rehabilitación a quienes violenten el presente ordenamiento legal, y
 
-Las demás que establezcan los ordenamientos legales correspondientes.
+XII. Las demás que establezcan los ordenamientos legales correspondientes.
 
 *REFORMADO, P.O. 21 DE NOVIEMBRE DE 2026*
 
@@ -350,41 +350,41 @@ Estas facultades podrá ejercerlas directamente, o delegarlas parcial o totalmen
 
 Quien ocupe la titularidad de las presidencias municipales, dentro de su ámbito de competencia, tendrán las siguientes facultades en materia de vialidad:
 
-Proponer a los ayuntamientos, atendiendo a su ámbito de competencia, los reglamentos necesarios para la efectiva regulación del tránsito de vehículos y de peatones;
+I. Proponer a los ayuntamientos, atendiendo a su ámbito de competencia, los reglamentos necesarios para la efectiva regulación del tránsito de vehículos y de peatones;
 
-Nombrar al personal que labore en la Delegación (sic) Tránsito y/o de Vialidad Municipal, cuando así le corresponda;
+II. Nombrar al personal que labore en la Delegación (sic) Tránsito y/o de Vialidad Municipal, cuando así le corresponda;
 
-Elaborar los estudios técnicos necesarios que requiere el servicio de tránsito dentro de su jurisdicción y competencia;
+III. Elaborar los estudios técnicos necesarios que requiere el servicio de tránsito dentro de su jurisdicción y competencia;
 
-Mantener la disciplina y la moralidad en el personal de la Delegación de Tránsito y/o Vialidad;
+IV. Mantener la disciplina y la moralidad en el personal de la Delegación de Tránsito y/o Vialidad;
 
-Cumplir y hacer cumplir la presente Ley y sus reglamentos, así como los decretos, acuerdos y demás disposiciones emitidas sobre la materia, pudiendo solicitar para estos efectos la colaboración de otras autoridades en los términos de su respectiva competencia;
+V. Cumplir y hacer cumplir la presente Ley y sus reglamentos, así como los decretos, acuerdos y demás disposiciones emitidas sobre la materia, pudiendo solicitar para estos efectos la colaboración de otras autoridades en los términos de su respectiva competencia;
 
-Imponer, reducir y condonar las sanciones que resulten aplicables a los infractores de esta Ley y de sus reglamentos, de conformidad con los mismos;
+VI. Imponer, reducir y condonar las sanciones que resulten aplicables a los infractores de esta Ley y de sus reglamentos, de conformidad con los mismos;
 
 *REFORMADA, P.O. 6 DE FEBRERO DE 2010*
 
-Con observancia de las disposiciones legales aplicables, celebrar los convenios que fueren necesarios para el cumplimiento del objeto de la presente Ley con autoridades federales, estatales y municipales, personas físicas o morales, públicas o privadas; así como de colaboración con las instituciones autorizadas por la Secretaría de Salud, a fin de que se brinde el tratamiento o rehabilitación a quienes violenten el presente ordenamiento legal;
+VII. Con observancia de las disposiciones legales aplicables, celebrar los convenios que fueren necesarios para el cumplimiento del objeto de la presente Ley con autoridades federales, estatales y municipales, personas físicas o morales, públicas o privadas; así como de colaboración con las instituciones autorizadas por la Secretaría de Salud, a fin de que se brinde el tratamiento o rehabilitación a quienes violenten el presente ordenamiento legal;
 
-Promover la integración del Consejo Consultivo de Tránsito y/o Vialidad, impulsando la participación de los sectores sociales y privados que coadyuven en la efectiva realización de las funciones propias de la dependencia, en los términos de la presente ley;
+VIII. Promover la integración del Consejo Consultivo de Tránsito y/o Vialidad, impulsando la participación de los sectores sociales y privados que coadyuven en la efectiva realización de las funciones propias de la dependencia, en los términos de la presente ley;
 
-Verificar periódicamente las condiciones físicas, mecánicas y eléctricas de los vehículos, pudiendo inclusive suscribir convenios con particulares a efecto de que por conducto de éstos se realicen las verificaciones vehiculares;
+IX. Verificar periódicamente las condiciones físicas, mecánicas y eléctricas de los vehículos, pudiendo inclusive suscribir convenios con particulares a efecto de que por conducto de éstos se realicen las verificaciones vehiculares;
 
-Implementar programas de educación vial que garanticen la seguridad en las vías públicas, de las personas y de su patrimonio, estableciendo los centros de instrucción que sean necesarios para tal efecto;
+X. Implementar programas de educación vial que garanticen la seguridad en las vías públicas, de las personas y de su patrimonio, estableciendo los centros de instrucción que sean necesarios para tal efecto;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Ordenar y regular el tránsito de personas peatonas y de vehículos, dictando las providencias necesarias para hacer fluida, ordenada y segura la circulación;
+XI. Ordenar y regular el tránsito de personas peatonas y de vehículos, dictando las providencias necesarias para hacer fluida, ordenada y segura la circulación;
 
-Tramitar y resolver los recursos legales promovidos por los particulares de conformidad con la presente Ley;
+XII. Tramitar y resolver los recursos legales promovidos por los particulares de conformidad con la presente Ley;
 
-Realizar los estudios técnicos requeridos para satisfacer las necesidades en materia de Tránsito y Vialidad;
+XIII. Realizar los estudios técnicos requeridos para satisfacer las necesidades en materia de Tránsito y Vialidad;
 
-Dictar toda clase de acuerdos, circulares o instrucciones necesarias para el mejor cumplimiento de esta Ley;
+XIV. Dictar toda clase de acuerdos, circulares o instrucciones necesarias para el mejor cumplimiento de esta Ley;
 
-Planear, promover y ejecutar campañas de difusión de las disposiciones contenidas en esta Ley; y
+XV. Planear, promover y ejecutar campañas de difusión de las disposiciones contenidas en esta Ley; y
 
-Las demás que expresamente le confiera esta Ley y sus reglamentos.
+XVI. Las demás que expresamente le confiera esta Ley y sus reglamentos.
 
 Estas facultades podrán ejercerlas directamente o delegarlas parcial o totalmente.
 
@@ -402,41 +402,41 @@ La Subsecretaría de Movilidad del Estado estará integrada por comandantes y of
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Vigilar el cumplimiento de la Ley y sus reglamentos, interviniendo en la prevención y conocimiento de las infracciones a los mismos, observando siempre un trato respetuoso con las personas, absteniéndose de todo acto arbitrario;
+I. Vigilar el cumplimiento de la Ley y sus reglamentos, interviniendo en la prevención y conocimiento de las infracciones a los mismos, observando siempre un trato respetuoso con las personas, absteniéndose de todo acto arbitrario;
 
-Hacer constar las infracciones a la Ley y sus reglamentos, levantando las boletas correspondientes para efectos de la aplicación de las sanciones procedentes;
+II. Hacer constar las infracciones a la Ley y sus reglamentos, levantando las boletas correspondientes para efectos de la aplicación de las sanciones procedentes;
 
-Dirigir el tránsito en las vías públicas;
-
-*REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
-
-Dar oportuna asistencia a las víctimas de siniestros de tránsito que resulten lesionadas en accidentes de tránsito;
+III. Dirigir el tránsito en las vías públicas;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Proporcionar a las personas turistas toda clase de facilidades e informes inherentes al tránsito por las vías públicas;
-
-Observar estricta disciplina en el desempeño de sus funciones;
+IV. Dar oportuna asistencia a las víctimas de siniestros de tránsito que resulten lesionadas en accidentes de tránsito;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Solicitar la exhibición de documentos inherentes a la conducción y tránsito de vehículos, retirar los vehículos de circulación; así como ordenar la detención de personas conductoras en los casos en que así lo disponga esta Ley y sus reglamentos;
+V. Proporcionar a las personas turistas toda clase de facilidades e informes inherentes al tránsito por las vías públicas;
+
+VI. Observar estricta disciplina en el desempeño de sus funciones;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Oponerse, rechazar y denunciar cualquier acto de corrupción;
+VII. Solicitar la exhibición de documentos inherentes a la conducción y tránsito de vehículos, retirar los vehículos de circulación; así como ordenar la detención de personas conductoras en los casos en que así lo disponga esta Ley y sus reglamentos;
+
+*REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
+
+VIII. Oponerse, rechazar y denunciar cualquier acto de corrupción;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 21 DE NOVIEMBRE DE 2026*
 
-Realizar su actividad a través de un patrullaje preventivo en el área de adscripción asignada, evitando a toda costa la molestia innecesaria a las personas conductoras, por lo que deberá, al realizarlo, permanecer en todo momento en lugares visibles con las torretas encendidas;
+IX. Realizar su actividad a través de un patrullaje preventivo en el área de adscripción asignada, evitando a toda costa la molestia innecesaria a las personas conductoras, por lo que deberá, al realizarlo, permanecer en todo momento en lugares visibles con las torretas encendidas;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Portar durante toda su jornada, adherida a su uniforme, la videocámara portátil que le sea asignada;
+X. Portar durante toda su jornada, adherida a su uniforme, la videocámara portátil que le sea asignada;
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 21 DE NOVIEMBRE DE 2026*
 
-Las demás que les impongan la presente Ley o los reglamentos respectivos.
+XI. Las demás que les impongan la presente Ley o los reglamentos respectivos.
 
 ###### Artículo 16.
 
@@ -446,13 +446,13 @@ Las juezas y jueces serán los responsables de conocer las infracciones cometida
 
 Para ejercer dicho cargo, se deberán cumplir con los siguientes requisitos:
 
-Tener la ciudadanía mexicana.
+I. Tener la ciudadanía mexicana.
 
-No contar con antecedentes penales.
+II. No contar con antecedentes penales.
 
-Tener título con grado de licenciatura en Derecho o carrera afín, con cédula profesional y registrado ante la Dirección Estatal de Profesiones y contar con los conocimientos necesarios para desempeñar adecuadamente tal función.
+III. Tener título con grado de licenciatura en Derecho o carrera afín, con cédula profesional y registrado ante la Dirección Estatal de Profesiones y contar con los conocimientos necesarios para desempeñar adecuadamente tal función.
 
-No tener ningún conflicto de interés que impida el desempeño de su función.
+IV. No tener ningún conflicto de interés que impida el desempeño de su función.
 
 Las juezas y jueces serán nombrados y removidos libremente por quien ocupe la titularidad de la Subsecretaría de Movilidad del Estado o quien ocupe la Presidencia Municipal, según se trate del nivel de gobierno que preste la función pública de tránsito.
 
@@ -466,25 +466,25 @@ Son atribuciones de las juezas y jueces:
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Conocer las infracciones cometidas a esta Ley y sus reglamentos, las señaladas en la Ley Estatal de Justicia Cívica y demás relativas, así como dictar las medidas y sanciones que conforme a estos sean aplicables, siempre y cuando estas facultades no estén expresamente encomendadas a otras autoridades.
+I. Conocer las infracciones cometidas a esta Ley y sus reglamentos, las señaladas en la Ley Estatal de Justicia Cívica y demás relativas, así como dictar las medidas y sanciones que conforme a estos sean aplicables, siempre y cuando estas facultades no estén expresamente encomendadas a otras autoridades.
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Ejercer funciones de conciliación, cuando por motivo de las faltas a la presente Ley o su reglamento, se causen daños y los interesados estén de acuerdo en someterse a su decisión, siempre y cuando no se trate de la comisión de un delito que se persiga de oficio.
+II. Ejercer funciones de conciliación, cuando por motivo de las faltas a la presente Ley o su reglamento, se causen daños y los interesados estén de acuerdo en someterse a su decisión, siempre y cuando no se trate de la comisión de un delito que se persiga de oficio.
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Poner a disposición de las autoridades competentes a las personas detenidas, cuando se trate de la comisión de un delito.
+III. Poner a disposición de las autoridades competentes a las personas detenidas, cuando se trate de la comisión de un delito.
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Auxiliar a la Subsecretaría de Movilidad del Estado, a quien ocupe la Presidencia Municipal, o a la delegada o delegado para la ratificación, reducción y condonación de las multas a que se hagan acreedoras las personas infractoras de este ordenamiento, conforme al procedimiento señalado.
+IV. Auxiliar a la Subsecretaría de Movilidad del Estado, a quien ocupe la Presidencia Municipal, o a la delegada o delegado para la ratificación, reducción y condonación de las multas a que se hagan acreedoras las personas infractoras de este ordenamiento, conforme al procedimiento señalado.
 
 Para la reducción o condonación de las multas se requiere de la aprobación de las autoridades a que se refiere esta fracción, según corresponda.
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Llevar el registro de reincidencias en la comisión de infracciones e informar a quien ocupe la titularidad de la Subsecretaría de Movilidad del Estado, acerca de los casos en que se amerite la suspensión o cancelación de las licencias de conducir, a efecto de que se proceda según corresponda.
+V. Llevar el registro de reincidencias en la comisión de infracciones e informar a quien ocupe la titularidad de la Subsecretaría de Movilidad del Estado, acerca de los casos en que se amerite la suspensión o cancelación de las licencias de conducir, a efecto de que se proceda según corresponda.
 
 *ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2026*
 
@@ -502,15 +502,15 @@ Actuarán también como conciliadores entre las partes involucradas en los accid
 
 El Servicio Médico Oficial estará integrado por personal calificado, quien deberá contar con título y cédula profesional o autorización legal que lo acredite como profesional de la medicina, debiendo revalidar cada año dicha autorización ante la Subsecretaría, además de contar cuando menos con el siguiente equipo proporcionado por la propia dependencia:
 
-Escala Optométrica;
+I. Escala Optométrica;
 
-Baumanómetro y Estetoscopio;
+II. Baumanómetro y Estetoscopio;
 
-Documentación y Sello Oficial;
+III. Documentación y Sello Oficial;
 
-Material para la práctica de exámenes toxicológicos no invasivos; y
+IV. Material para la práctica de exámenes toxicológicos no invasivos; y
 
-Alcoholímetro.
+V. Alcoholímetro.
 
 *REFORMADO, P.O. 21 DE NOVIEMBRE DE 2026*
 
@@ -520,23 +520,23 @@ Todo instrumental del Servicio Médico Oficial deberá ser verificado con regula
 
 Son facultades del Servicio Médico oficial:
 
-La realización del examen de alcoholemia, diagnóstico y certificación del estado de ebriedad o intoxicación por drogas, enervantes, sicotrópicos u otras sustancias igualmente tóxicas.
+I. La realización del examen de alcoholemia, diagnóstico y certificación del estado de ebriedad o intoxicación por drogas, enervantes, sicotrópicos u otras sustancias igualmente tóxicas.
 
-Expedir la constancia de certificación de discapacidad neuromotriz permanente e invidentes para la dotación de placas y permisos especiales a personas con una discapacidad permanente e invidentes;
+II. Expedir la constancia de certificación de discapacidad neuromotriz permanente e invidentes para la dotación de placas y permisos especiales a personas con una discapacidad permanente e invidentes;
 
-Practicar y valorar del examen médico correspondiente para el trámite de licencia de conducir, tipo y Rh sanguíneo evidencial;
+III. Practicar y valorar del examen médico correspondiente para el trámite de licencia de conducir, tipo y Rh sanguíneo evidencial;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Expedir el Certificado de Lesiones;
+IV. Expedir el Certificado de Lesiones;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 21 DE NOVIEMBRE DE 2026*
 
-Realizar la revalorización médica a las personas que fueron diagnosticadas y certificadas con un estado de ebriedad o intoxicación por drogas, enervantes, psicotrópicos u otras sustancias igualmente tóxicas, a fin de establecer mediante una base médica científica la capacidad de dichas personas para presentarse a la audiencia correspondiente ante la jueza o juez, esto en relación con lo señalado en el artículo 35 de la Ley Estatal de Justicia Cívica;
+V. Realizar la revalorización médica a las personas que fueron diagnosticadas y certificadas con un estado de ebriedad o intoxicación por drogas, enervantes, psicotrópicos u otras sustancias igualmente tóxicas, a fin de establecer mediante una base médica científica la capacidad de dichas personas para presentarse a la audiencia correspondiente ante la jueza o juez, esto en relación con lo señalado en el artículo 35 de la Ley Estatal de Justicia Cívica;
 
 *ADICIONADA [N. DE E. REFORMADA], P.O. 21 DE NOVIEMBRE DE 2026*
 
-Brindar los primeros auxilios y atención médica prehospitalaria a las personas conductoras remitidas a la delegación de tránsito y/o vialidad, cuando sea necesario.
+VI. Brindar los primeros auxilios y atención médica prehospitalaria a las personas conductoras remitidas a la delegación de tránsito y/o vialidad, cuando sea necesario.
 
 ###### Artículo 21.
 
@@ -546,27 +546,27 @@ Compete a la Secretaría de Hacienda:
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Expedir y entregar a las personas propietarias o legítimas poseedoras de vehículos, las placas metálicas, tarjeta de circulación, Constancia del Registro Público Vehicular y demás signos de identificación que, por la naturaleza de los vehículos y condiciones de prestación de los servicios, se requieren una vez que hayan cumplido con los requisitos que para tal efecto establecen las disposiciones aplicables.
+I. Expedir y entregar a las personas propietarias o legítimas poseedoras de vehículos, las placas metálicas, tarjeta de circulación, Constancia del Registro Público Vehicular y demás signos de identificación que, por la naturaleza de los vehículos y condiciones de prestación de los servicios, se requieren una vez que hayan cumplido con los requisitos que para tal efecto establecen las disposiciones aplicables.
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Mantener actualizado el padrón vehicular estatal en coordinación con la Subsecretaría.
+II. Mantener actualizado el padrón vehicular estatal en coordinación con la Subsecretaría.
 
-Recaudar las contribuciones del orden federal o local que se establezcan en la presente Ley, en sus reglamentos o en cualquier otra norma general aplicable que deban ser cubiertas en relación con el tránsito, propiedad o posesión de vehículos.
+III. Recaudar las contribuciones del orden federal o local que se establezcan en la presente Ley, en sus reglamentos o en cualquier otra norma general aplicable que deban ser cubiertas en relación con el tránsito, propiedad o posesión de vehículos.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Prever una partida presupuestal, por lo que corresponde al Estado, para la conformación y funcionamiento de los Consejos Consultivos de Tránsito y/o Vialidad y las atribuciones que les son conferidas en el artículo 27 de la presente Ley.
+IV. Prever una partida presupuestal, por lo que corresponde al Estado, para la conformación y funcionamiento de los Consejos Consultivos de Tránsito y/o Vialidad y las atribuciones que les son conferidas en el artículo 27 de la presente Ley.
 
 ###### Artículo 22.
 
 Son atribuciones de la tesorería municipal, del ayuntamiento que corresponda:
 
-Recaudar las contribuciones de orden local que se establezcan en la presente Ley, en sus reglamentos o en cualquier otra norma general aplicable que deban ser cubiertas en relación con el tránsito de vehículos.
+I. Recaudar las contribuciones de orden local que se establezcan en la presente Ley, en sus reglamentos o en cualquier otra norma general aplicable que deban ser cubiertas en relación con el tránsito de vehículos.
 
 *ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Prever una partida presupuestal, por lo que corresponde al ámbito municipal, para la conformación y funcionamiento de los Consejos Consultivos de Tránsito y/o Vialidad y las atribuciones que les son conferidas en el artículo 27 de la presente Ley.
+II. Prever una partida presupuestal, por lo que corresponde al ámbito municipal, para la conformación y funcionamiento de los Consejos Consultivos de Tránsito y/o Vialidad y las atribuciones que les son conferidas en el artículo 27 de la presente Ley.
 
 ###### Artículo 23.
 
@@ -582,13 +582,13 @@ Los integrantes del Consejo Consultivo de Tránsito y/o Vialidad, por mayoría d
 
 Para ser miembro del Consejo Consultivo de Tránsito y/o Vialidad, se deberán reunir los siguientes requisitos:
 
-Ser ciudadano mexicano en pleno ejercicio de sus derechos;
+I. Ser ciudadano mexicano en pleno ejercicio de sus derechos;
 
-Tener domicilio en el municipio que corresponda, con una antigüedad mínima de un año;
+II. Tener domicilio en el municipio que corresponda, con una antigüedad mínima de un año;
 
-No haber sido condenado por delito que amerite pena corporal;
+III. No haber sido condenado por delito que amerite pena corporal;
 
-No ser funcionario o empleado público, salvo las representaciones sindicales de maestros y trabajadores al servicio del Estado.
+IV. No ser funcionario o empleado público, salvo las representaciones sindicales de maestros y trabajadores al servicio del Estado.
 
 ###### Artículo 26.
 
@@ -606,31 +606,31 @@ El Consejo Consultivo de Vialidad y/o Tránsito, como órgano de colaboración m
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Coadyuvar al mejoramiento de la función pública encomendada a la Subsecretaría de Movilidad o a la Delegación competente en el municipio;
+I. Coadyuvar al mejoramiento de la función pública encomendada a la Subsecretaría de Movilidad o a la Delegación competente en el municipio;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Hacer observaciones de carácter vinculante, en relación con las medidas administrativas y de servicio acordadas por la Subsecretaría de Movilidad o a la Delegación competente en el municipio;
+II. Hacer observaciones de carácter vinculante, en relación con las medidas administrativas y de servicio acordadas por la Subsecretaría de Movilidad o a la Delegación competente en el municipio;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Realizar estudios y programas relacionados con la vialidad, seguridad, prevención de accidentes y, en general, respecto de todas aquellas actividades que tiendan a la mejoría de funciones de la Subsecretaría de Movilidad o de la delegación competente en el municipio;
+III. Realizar estudios y programas relacionados con la vialidad, seguridad, prevención de accidentes y, en general, respecto de todas aquellas actividades que tiendan a la mejoría de funciones de la Subsecretaría de Movilidad o de la delegación competente en el municipio;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Hacer del conocimiento de las autoridades competentes las deficiencias administrativas y de servicio que adviertan en el trámite de los asuntos, así como la conducta indebida de personas funcionarias y empleadas, las cuales deberán obtener respuesta en un término de 5 días hábiles; la omisión de esta respuesta podrá derivar en responsabilidad administrativa;
+IV. Hacer del conocimiento de las autoridades competentes las deficiencias administrativas y de servicio que adviertan en el trámite de los asuntos, así como la conducta indebida de personas funcionarias y empleadas, las cuales deberán obtener respuesta en un término de 5 días hábiles; la omisión de esta respuesta podrá derivar en responsabilidad administrativa;
 
-Participar en los programas que de manera especial deben formularse para la atención y orientación del turismo;
+V. Participar en los programas que de manera especial deben formularse para la atención y orientación del turismo;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Promover la difusión de los estudios y programas elaborados por el propio Consejo Consultivo, por la Subsecretaría de Movilidad, o por la delegación competente en el municipio;
+VI. Promover la difusión de los estudios y programas elaborados por el propio Consejo Consultivo, por la Subsecretaría de Movilidad, o por la delegación competente en el municipio;
 
-Celebrar convenios inherentes a su actuación con instituciones públicas o privadas;
+VII. Celebrar convenios inherentes a su actuación con instituciones públicas o privadas;
 
-Promover programas de participación ciudadana y denuncia de la corrupción; y
+VIII. Promover programas de participación ciudadana y denuncia de la corrupción; y
 
-Las demás que le confieran los ordenamientos correspondientes.
+IX. Las demás que le confieran los ordenamientos correspondientes.
 
 ### Título II · Título II
 
@@ -640,11 +640,11 @@ Las demás que le confieran los ordenamientos correspondientes.
 
 Para los efectos de la presente Ley, atendiendo al uso o destino que se les otorga, los vehículos se clasifican en:
 
-Particulares;
+I. Particulares;
 
-De servicio público de transporte; y
+II. De servicio público de transporte; y
 
-De paso preferencial o emergencia.
+III. De paso preferencial o emergencia.
 
 ###### Artículo 29.
 
@@ -678,17 +678,17 @@ Los vehículos que circulan por las vías públicas y que no se encuentren regis
 
 Todo vehículo que transite por vías públicas deberá contar con las placas, tarjeta de circulación, Constancia del Registro Público Vehicular, así como la póliza de seguro vigente, las cuales acreditarán su registro en el Padrón Vehicular Estatal, previo cumplimiento de los siguientes requisitos:
 
-Exhibir el documento que acredite la propiedad o posesión legítima del vehículo;
+I. Exhibir el documento que acredite la propiedad o posesión legítima del vehículo;
 
-Acreditar el pago de los impuestos y derechos que establezcan las disposiciones fiscales aplicables;
+II. Acreditar el pago de los impuestos y derechos que establezcan las disposiciones fiscales aplicables;
 
-Tratándose de vehículos destinados a la prestación del servicio público de transporte, exhibir el documento donde conste la concesión o el permiso correspondiente, en los términos de la ley de la materia;
+III. Tratándose de vehículos destinados a la prestación del servicio público de transporte, exhibir el documento donde conste la concesión o el permiso correspondiente, en los términos de la ley de la materia;
 
-Si existe un registro anterior, acreditar su cancelación y, en su caso, el cambio de propietario;
+IV. Si existe un registro anterior, acreditar su cancelación y, en su caso, el cambio de propietario;
 
-Presentar póliza de seguro vigente que ampare los daños a terceros en sus personas y bienes; que se pudieran ocasionar con motivo de la conducción del vehículo; y
+V. Presentar póliza de seguro vigente que ampare los daños a terceros en sus personas y bienes; que se pudieran ocasionar con motivo de la conducción del vehículo; y
 
-Las demás que disponga esta Ley y sus reglamentos.
+VI. Las demás que disponga esta Ley y sus reglamentos.
 
 ###### Artículo 34.
 
@@ -708,7 +708,7 @@ En la tramitación correspondiente, la autoridad competente podrá requerir, dur
 
 Los vehículos registrados en otros países podrán circular en las vías públicas cuando satisfagan los siguientes requisitos:
 
-Contar con el permiso de importación o internación temporal otorgado por las autoridades competentes, además de contar con las placas y la tarjeta de circulación vigentes en su lugar de origen, y seguro vigente en los términos de la fracción V del artículo 33 de este ordenamiento.
+I. Contar con el permiso de importación o internación temporal otorgado por las autoridades competentes, además de contar con las placas y la tarjeta de circulación vigentes en su lugar de origen, y seguro vigente en los términos de la fracción V del artículo 33 de este ordenamiento.
 
 #### Capítulo SEGUNDO · DEL ACONDICIONAMIENTO VEHICULAR
 
@@ -716,29 +716,29 @@ Contar con el permiso de importación o internación temporal otorgado por las a
 
 Sin perjuicio de lo dispuesto en las demás disposiciones contenidas en esta Ley y en sus reglamentos, los vehículos que transiten por las vías públicas por lo menos deberán poseer en correcto funcionamiento los siguientes sistemas, dispositivos, equipo y accesorios de seguridad:
 
-Dos faros frontales que proyecten luz blanca, o uno tratándose de motocicletas;
+I. Dos faros frontales que proyecten luz blanca, o uno tratándose de motocicletas;
 
-Dos luces traseras cubiertas con micas de color rojo, o una tratándose de motocicletas, para efecto de ser visualizadas durante la noche;
+II. Dos luces traseras cubiertas con micas de color rojo, o una tratándose de motocicletas, para efecto de ser visualizadas durante la noche;
 
-Dos luces direccionales de color ámbar o rojo, por lo menos, en la parte trasera y dos luces direccionales de color ámbar en la parte delantera del vehículo;
+III. Dos luces direccionales de color ámbar o rojo, por lo menos, en la parte trasera y dos luces direccionales de color ámbar en la parte delantera del vehículo;
 
-Un espejo retrovisor interior y, al menos, un espejo retrovisor lateral izquierdo;
+IV. Un espejo retrovisor interior y, al menos, un espejo retrovisor lateral izquierdo;
 
-Cinturones de seguridad para el conductor y los pasajeros;
+V. Cinturones de seguridad para el conductor y los pasajeros;
 
-Claxon;
+VI. Claxon;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-En el caso de transportar niñas o niños, con una estatura menor a 1.35 metros, o cualquier persona que por su constitución física lo requiera, deberá contar con silla especial que cumpla con los requisitos establecidos en la Norma Oficial Mexicana aplicable y viajar en el asiento posterior;
+VII. En el caso de transportar niñas o niños, con una estatura menor a 1.35 metros, o cualquier persona que por su constitución física lo requiera, deberá contar con silla especial que cumpla con los requisitos establecidos en la Norma Oficial Mexicana aplicable y viajar en el asiento posterior;
 
-Los demás que ordenen la presente Ley y sus reglamentos.
+VIII. Los demás que ordenen la presente Ley y sus reglamentos.
 
 En el caso de las bicicletas deberán contar con:
 
-Un faro frontal de luz blanca; y,
+I. Un faro frontal de luz blanca; y,
 
-Reflejantes y una luz cubierta con mica de color rojo en la parte posterior, para efecto de ser visualizadas durante la noche.
+II. Reflejantes y una luz cubierta con mica de color rojo en la parte posterior, para efecto de ser visualizadas durante la noche.
 
 *REFORMADO, P.O. 21 DE NOVIEMBRE DE 2026*
 
@@ -802,15 +802,15 @@ El otorgamiento del permiso provisional a que se refiere el párrafo anterior, n
 
 La Secretaría de Hacienda expedirá las placas de circulación que correspondan de acuerdo al tipo de vehículo de que se trate, de conformidad a las disposiciones de esta Ley y reglamento correspondiente. Estas se clasifican en:
 
-Servicio particular;
+I. Servicio particular;
 
-Servicio público;
+II. Servicio público;
 
-Servicio de seguridad y asistencia social;
+III. Servicio de seguridad y asistencia social;
 
-De demostración; y
+IV. De demostración; y
 
-Para motocicletas.
+V. Para motocicletas.
 
 ###### Artículo 45.
 
@@ -818,11 +818,11 @@ Para motocicletas.
 
 Podrán obtener placas de servicio particular con indicación especial de discapacidad y hacer uso de los cajones especiales en estacionamientos públicos y privados, siempre y cuando cumplan con los requisitos necesarios para la expedición del certificado de discapacidad otorgado por el servicio médico oficial, las personas que conduzcan o sean transportados en vehículos particulares que:
 
-Tengan una discapacidad neuromotriz permanente;
+I. Tengan una discapacidad neuromotriz permanente;
 
-Sean invidentes, y
+II. Sean invidentes, y
 
-Hayan donado o recibido un órgano vital.
+III. Hayan donado o recibido un órgano vital.
 
 En el caso de la fracción III, las placas de servicio particular con indicación especial de discapacidad, tendrán una vigencia de un año.
 
@@ -852,23 +852,23 @@ Queda prohibida la circulación de los vehículos todoterreno dentro de zonas ur
 
 En vías públicas, su uso deberá limitarse a brechas, terrecería, arroyos secos o a aquellas áreas ubicadas en zonas públicas definidas por las autoridades en materia de vialidad, siempre y cuando cumplan con las siguientes características:
 
-Estar registrados ante la Secretaría.
+I. Estar registrados ante la Secretaría.
 
-Faros frontales que proyecten luz blanca en alta y baja intensidad.
+II. Faros frontales que proyecten luz blanca en alta y baja intensidad.
 
-Luces traseras cubiertas con micas de color rojo.
+III. Luces traseras cubiertas con micas de color rojo.
 
-Cinturones de seguridad para el total de sus ocupantes, mismos que deberán utilizarse estando en circulación.
+IV. Cinturones de seguridad para el total de sus ocupantes, mismos que deberán utilizarse estando en circulación.
 
-Extintor en buenas condiciones de uso.
+V. Extintor en buenas condiciones de uso.
 
-Silenciador en el sistema de escape.
+VI. Silenciador en el sistema de escape.
 
-Velocímetro en buen estado de funcionamiento, y con iluminación nocturna en el tablero.
+VII. Velocímetro en buen estado de funcionamiento, y con iluminación nocturna en el tablero.
 
-Tapón o tapa del tanque del combustible.
+VIII. Tapón o tapa del tanque del combustible.
 
-Las demás que dispongan las autoridades de vialidad y/o tránsito en sus reglamentos.
+IX. Las demás que dispongan las autoridades de vialidad y/o tránsito en sus reglamentos.
 
 *REFORMADO, P.O. 21 DE NOVIEMBRE DE 2026*
 
@@ -882,19 +882,19 @@ Tratándose de cuatrimotos, quedarán exentas de cumplir con lo dispuesto en las
 
 Queda prohibido que los vehículos todoterreno porten los accesorios, características o artículos siguientes:
 
-Faros encendidos o reflejantes de color diferente al blanco.
+I. Faros encendidos o reflejantes de color diferente al blanco.
 
-Radios o dispositivos de cualquier índole que utilicen la frecuencia de la dependencia de seguridad pública.
+II. Radios o dispositivos de cualquier índole que utilicen la frecuencia de la dependencia de seguridad pública.
 
-Sirenas, aparatos que emitan sonidos semejantes, torretas, así como accesorios o distintivos de uso exclusivo para vehículos policiales, de emergencia y del Ejército.
+III. Sirenas, aparatos que emitan sonidos semejantes, torretas, así como accesorios o distintivos de uso exclusivo para vehículos policiales, de emergencia y del Ejército.
 
-Luces estroboscópicas en la parte delantera, así como blanca en la parte posterior.
+IV. Luces estroboscópicas en la parte delantera, así como blanca en la parte posterior.
 
-Artículos u objetos que impidan u obstaculicen la visibilidad del conductor.
+V. Artículos u objetos que impidan u obstaculicen la visibilidad del conductor.
 
-Mofles directos, rotos o que emitan un ruido excesivo.
+VI. Mofles directos, rotos o que emitan un ruido excesivo.
 
-Aparatos de sonido en unidades móviles, que rebasen los límites permitidos por las Normas Oficiales Mexicanas.
+VII. Aparatos de sonido en unidades móviles, que rebasen los límites permitidos por las Normas Oficiales Mexicanas.
 
 ###### Artículo 47 Quater.
 
@@ -904,21 +904,21 @@ Solo pueden conducir vehículos todoterreno las personas mayores edad, o las may
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Respetar a las personas peatonas, ciclistas, vida silvestre, ganado y demás personas conductoras de vehículos motorizados.
+I. Respetar a las personas peatonas, ciclistas, vida silvestre, ganado y demás personas conductoras de vehículos motorizados.
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Ser acompañadas, en su caso, solo por el número de personas de acuerdo a los asientos con los que cuente el vehículo.
+II. Ser acompañadas, en su caso, solo por el número de personas de acuerdo a los asientos con los que cuente el vehículo.
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Llevar el casco debidamente colocado, gafas protectoras adecuadas y cinturón de seguridad, tanto la persona conductora como en su caso las personas tripulantes, siempre que el vehículo esté en movimiento.
+III. Llevar el casco debidamente colocado, gafas protectoras adecuadas y cinturón de seguridad, tanto la persona conductora como en su caso las personas tripulantes, siempre que el vehículo esté en movimiento.
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Contar con la póliza o constancia de seguro vigente, impresa o digital, que garantice por lo menos los daños a terceros.
+IV. Contar con la póliza o constancia de seguro vigente, impresa o digital, que garantice por lo menos los daños a terceros.
 
-Acatar estrictamente las demás disposiciones emitidas por las autoridades competentes.
+V. Acatar estrictamente las demás disposiciones emitidas por las autoridades competentes.
 
 ###### Artículo 47 Quinquies.
 
@@ -926,17 +926,17 @@ Acatar estrictamente las demás disposiciones emitidas por las autoridades compe
 
 Queda estrictamente prohibido a los conductores de los vehículos todoterreno, lo siguiente:
 
-Conducir bajo el influjo del alcohol o cualquier sustancia psicotrópica.
+I. Conducir bajo el influjo del alcohol o cualquier sustancia psicotrópica.
 
-Transportar un mayor número de personas al número de asientos con el que cuenta el vehículo.
+II. Transportar un mayor número de personas al número de asientos con el que cuenta el vehículo.
 
-Transportar animales sin los dispositivos adecuados de sujeción, entendiéndose por estos correas o pecheras con adaptador especial para el cinturón de seguridad, cajas transportadoras y barreras que imposibiliten el acceso del animal al asiento del conductor.
+III. Transportar animales sin los dispositivos adecuados de sujeción, entendiéndose por estos correas o pecheras con adaptador especial para el cinturón de seguridad, cajas transportadoras y barreras que imposibiliten el acceso del animal al asiento del conductor.
 
-Utilizar teléfonos celulares o cualquier otro que propicien distracciones al conducir.
+IV. Utilizar teléfonos celulares o cualquier otro que propicien distracciones al conducir.
 
-Utilizar, o facilitar para su uso, los medios de identificación vehicular en vehículos distintos a los que les fueron expedidos.
+V. Utilizar, o facilitar para su uso, los medios de identificación vehicular en vehículos distintos a los que les fueron expedidos.
 
-Realizar actividades ruidosas provenientes de aparatos de sonido en unidades móviles, que rebasen los límites permitidos por las Normas Oficiales Mexicanas.
+VI. Realizar actividades ruidosas provenientes de aparatos de sonido en unidades móviles, que rebasen los límites permitidos por las Normas Oficiales Mexicanas.
 
 ###### Artículo 47 Sexies.
 
@@ -954,29 +954,29 @@ La identificación y registro de los vehículos todoterreno deberá ser anual, e
 
 Queda prohibido a las personas conductoras o a pasajeras, según corresponda:
 
-Tirar o arrojar basura u objetos desde el interior del vehículo hacia el exterior;
+I. Tirar o arrojar basura u objetos desde el interior del vehículo hacia el exterior;
 
-Transportar un número de personas superior al número de plazas o asientos cuya capacidad posea el vehículo;
+II. Transportar un número de personas superior al número de plazas o asientos cuya capacidad posea el vehículo;
 
-Abordar o descender de los vehículos cuando se encuentren en movimiento; en todo caso el ascenso o descenso del vehículo lo efectuarán del lado que se encuentre más cercano a la banqueta una vez que éste haya detenido totalmente su marcha;
+III. Abordar o descender de los vehículos cuando se encuentren en movimiento; en todo caso el ascenso o descenso del vehículo lo efectuarán del lado que se encuentre más cercano a la banqueta una vez que éste haya detenido totalmente su marcha;
 
-Viajar en las salpicaderas, estribos o defensas de los vehículos;
-
-*REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
-
-Cargar sobre sus piernas niñas o niños, mascotas u objetos, o consumir bebidas o alimentos al conducir;
+IV. Viajar en las salpicaderas, estribos o defensas de los vehículos;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Manipular teléfonos celulares o cualquier otro aparato mecánico o electrónico al conducir mientras los vehículos se encuentren en movimiento, con excepción de las personas conductoras de vehículos de los servicios de emergencia. Solo se permite la visualización, mas no la manipulación, de aparatos de geolocalización, siempre y cuando dicho dispositivo se encuentre debidamente colocado en un implemento adecuado que lo sujete y no obstaculice la visibilidad al conducir, ni que implique una distracción al manejo seguro.
+V. Cargar sobre sus piernas niñas o niños, mascotas u objetos, o consumir bebidas o alimentos al conducir;
+
+*REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
+
+VI. Manipular teléfonos celulares o cualquier otro aparato mecánico o electrónico al conducir mientras los vehículos se encuentren en movimiento, con excepción de las personas conductoras de vehículos de los servicios de emergencia. Solo se permite la visualización, mas no la manipulación, de aparatos de geolocalización, siempre y cuando dicho dispositivo se encuentre debidamente colocado en un implemento adecuado que lo sujete y no obstaculice la visibilidad al conducir, ni que implique una distracción al manejo seguro.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 8 DE AGOSTO DE 2026*
 
-Transportar sin una silla especial que cumpla con los requisitos establecidos en la Norma Oficial Mexicana aplicable a niñas, niños o adolescentes, con una estatura menor a 1.35 metros, o cualquier persona que por su constitución física lo requiera; y
+VII. Transportar sin una silla especial que cumpla con los requisitos establecidos en la Norma Oficial Mexicana aplicable a niñas, niños o adolescentes, con una estatura menor a 1.35 metros, o cualquier persona que por su constitución física lo requiera; y
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 8 DE AGOSTO DE 2026*
 
-Las demás que establezcan esta Ley y sus reglamentos.
+VIII. Las demás que establezcan esta Ley y sus reglamentos.
 
 ###### Artículo 49.
 
@@ -988,19 +988,19 @@ Los estados de ebriedad se clasifican de la siguiente manera:
 
 *REFORMADO, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Aliento Alcohólico: De.001 a.025 % BAC (Miligramos por litro de concentración de alcohol en sangre);
+a) Aliento Alcohólico: De.001 a.025 % BAC (Miligramos por litro de concentración de alcohol en sangre);
 
 *REFORMADO, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Primer Grado de Intoxicación Alcohólica: De.026 a.114 % BAC (Miligramos por litro de concentración de alcohol en sangre);
+b) Primer Grado de Intoxicación Alcohólica: De.026 a.114 % BAC (Miligramos por litro de concentración de alcohol en sangre);
 
 *REFORMADO, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Segundo Grado de Intoxicación Alcohólica: De.115 a.204 % BAC (Miligramos por litro de concentración de alcohol en sangre);
+c) Segundo Grado de Intoxicación Alcohólica: De.115 a.204 % BAC (Miligramos por litro de concentración de alcohol en sangre);
 
 *REFORMADO, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Tercer Grado de Intoxicación Alcohólica: A partir de 0.205 % BAC (Miligramos por litro de concentración de alcohol en sangre).
+d) Tercer Grado de Intoxicación Alcohólica: A partir de 0.205 % BAC (Miligramos por litro de concentración de alcohol en sangre).
 
 *REFORMADO, P.O. 21 DE NOVIEMBRE DE 2026*
 
@@ -1018,43 +1018,43 @@ Son obligaciones de las personas conductoras:
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Utilizar los dispositivos de seguridad vehicular y los cinturones de seguridad del vehículo de manera correcta. Esta disposición se hará extensiva también a las personas pasajeras;
+I. Utilizar los dispositivos de seguridad vehicular y los cinturones de seguridad del vehículo de manera correcta. Esta disposición se hará extensiva también a las personas pasajeras;
 
-Disminuir su velocidad o detenerse, dando preferencia peatonal en los casos que determinen los reglamentos aplicables;
+II. Disminuir su velocidad o detenerse, dando preferencia peatonal en los casos que determinen los reglamentos aplicables;
 
-Conducir dentro de los límites de velocidad observando las disposiciones que para tal efecto señale el ordenamiento legal correspondiente;
+III. Conducir dentro de los límites de velocidad observando las disposiciones que para tal efecto señale el ordenamiento legal correspondiente;
 
-Obedecer las luces de los semáforos y todos los señalamientos viales existentes en las vías públicas;
-
-*REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
-
-Obedecer las señales manuales y atender las medidas de seguridad que hagan agentes de la policía vial;
-
-Utilizar el claxon únicamente cuando se haga necesario;
-
-Contar con licencia de conducir vigente que le haya sido otorgada para la clase de vehículo que conduzca, así como traer en el vehículo la tarjeta de circulación vigente del mismo, y la póliza de seguro vigente con cobertura de daños a terceros que garantice su responsabilidad civil en caso de accidente.
-
-Obedecer las señales manuales que en los términos de la presente Ley realicen las personas autorizadas por los centros escolares dentro de su perímetro;
+IV. Obedecer las luces de los semáforos y todos los señalamientos viales existentes en las vías públicas;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Presentarse ante las autoridades de vialidad y tránsito cuando así sea requerido;
+V. Obedecer las señales manuales y atender las medidas de seguridad que hagan agentes de la policía vial;
+
+VI. Utilizar el claxon únicamente cuando se haga necesario;
+
+VII. Contar con licencia de conducir vigente que le haya sido otorgada para la clase de vehículo que conduzca, así como traer en el vehículo la tarjeta de circulación vigente del mismo, y la póliza de seguro vigente con cobertura de daños a terceros que garantice su responsabilidad civil en caso de accidente.
+
+VIII. Obedecer las señales manuales que en los términos de la presente Ley realicen las personas autorizadas por los centros escolares dentro de su perímetro;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Entregar la documentación inherente a la conducción de tránsito de vehículos, cuando le sea solicitada por las autoridades de vialidad y tránsito;
+IX. Presentarse ante las autoridades de vialidad y tránsito cuando así sea requerido;
+
+*REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
+
+X. Entregar la documentación inherente a la conducción de tránsito de vehículos, cuando le sea solicitada por las autoridades de vialidad y tránsito;
 
 *REFORMADA, P.O. 8 DE AGOSTO DE 2026*
 
-Utilizar casco protector, tanto los conductores como sus acompañantes, en el caso de que los vehículos fuesen motocicletas;
+XI. Utilizar casco protector, tanto los conductores como sus acompañantes, en el caso de que los vehículos fuesen motocicletas;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 8 DE AGOSTO DE 2026*
 
-Cuando se transporte a niñas, niños o adolescentes, con una estatura menor a 1.35 metros, o cualquier persona que por su constitución física lo requiera, hacerlo en una silla especial que cumpla con los requisitos establecidos en la Norma Oficial Mexicana aplicable, asegurada en el asiento posterior; y
+XII. Cuando se transporte a niñas, niños o adolescentes, con una estatura menor a 1.35 metros, o cualquier persona que por su constitución física lo requiera, hacerlo en una silla especial que cumpla con los requisitos establecidos en la Norma Oficial Mexicana aplicable, asegurada en el asiento posterior; y
 
 *ADICIONADA [N. DE E. REFORMADA], P.O. 8 DE AGOSTO DE 2026*
 
-Las demás que establezcan esta Ley y sus reglamentos.
+XIII. Las demás que establezcan esta Ley y sus reglamentos.
 
 ###### Artículo 51.
 
@@ -1124,25 +1124,25 @@ Las licencias de conducir se clasifican en: De servicio particular y de chofer d
 
 De Servicio Particular:
 
-De motociclista, que autoriza al interesado a manejar cualquier tipo de motocicleta;
+I. De motociclista, que autoriza al interesado a manejar cualquier tipo de motocicleta;
 
-De automovilista, que autoriza al interesado a conducir vehículos particulares hasta de doce plazas, o de carga particular cuyo peso máximo autorizado no exceda de 3.5 toneladas; y
+II. De automovilista, que autoriza al interesado a conducir vehículos particulares hasta de doce plazas, o de carga particular cuyo peso máximo autorizado no exceda de 3.5 toneladas; y
 
-De chofer, que autoriza al interesado a conducir vehículos particulares destinados al transporte hasta de veintidós plazas y con peso máximo de diez toneladas;
+III. De chofer, que autoriza al interesado a conducir vehículos particulares destinados al transporte hasta de veintidós plazas y con peso máximo de diez toneladas;
 
 La licencia de la fracción III de esta clasificación, ampara también la conducción de los vehículos que requieren licencia de la fracción II de esta misma clasificación.
 
 De Chofer de Servicio Público:
 
-Taxista, que autoriza a la persona a conducir vehículos destinados al transporte en autos de alquiler;
+I. Taxista, que autoriza a la persona a conducir vehículos destinados al transporte en autos de alquiler;
 
-Pasajeros, que autoriza a la persona a conducir vehículos destinados al transporte colectivo de personas;
+II. Pasajeros, que autoriza a la persona a conducir vehículos destinados al transporte colectivo de personas;
 
 Este tipo de licencia ampara también la conducción de vehículos a que se refiere la fracción I de esta misma clasificación;
 
-Carga, que autoriza a la persona a conducir vehículos destinados al transporte de productos agropecuarios, maquinaria, materiales para la construcción, todo tipo de mercancías, objetos y grúas, así como materiales y residuos peligrosos.
+III. Carga, que autoriza a la persona a conducir vehículos destinados al transporte de productos agropecuarios, maquinaria, materiales para la construcción, todo tipo de mercancías, objetos y grúas, así como materiales y residuos peligrosos.
 
-Paso Preferencial, que autoriza a conducir vehículos destinados al paso preferencial, ampara también la conducción de vehículos que requieran licencia categoría II y III de la clasificación del servicio particular;
+IV. Paso Preferencial, que autoriza a conducir vehículos destinados al paso preferencial, ampara también la conducción de vehículos que requieran licencia categoría II y III de la clasificación del servicio particular;
 
 *REFORMADO, P.O. 28 DE SEPTIEMBRE DE 2016*
 
@@ -1184,29 +1184,29 @@ Son causas de suspensión de la licencia de conducir hasta por dos años:
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Por dos o más violaciones a la presente Ley o sus reglamentos dentro del periodo que comprende un año, si el titular fuese menor de 18 años;
+I. Por dos o más violaciones a la presente Ley o sus reglamentos dentro del periodo que comprende un año, si el titular fuese menor de 18 años;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Si en un solo hecho se acumulan dos o más infracciones consideradas graves;
+II. Si en un solo hecho se acumulan dos o más infracciones consideradas graves;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Por acumular dos infracciones, de las consideradas graves, a esta Ley o sus reglamentos, en ocasiones distintas dentro del periodo que comprendan tres meses. Si la infracción considerada grave es por manejar bajo el influjo del alcohol o cualquier droga, psicotrópico o estupefaciente, el término contemplado para ser suspendida en caso de reincidencia por la misma causa es dentro del periodo que comprendan 12 meses;
+III. Por acumular dos infracciones, de las consideradas graves, a esta Ley o sus reglamentos, en ocasiones distintas dentro del periodo que comprendan tres meses. Si la infracción considerada grave es por manejar bajo el influjo del alcohol o cualquier droga, psicotrópico o estupefaciente, el término contemplado para ser suspendida en caso de reincidencia por la misma causa es dentro del periodo que comprendan 12 meses;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Por negarse a someterse a la práctica de un examen médico o químico solicitado por la Subsecretaría o el Municipio;
+IV. Por negarse a someterse a la práctica de un examen médico o químico solicitado por la Subsecretaría o el Municipio;
 
-Por conducir vehículos con licencia que no corresponda al tipo de vehículo;
+V. Por conducir vehículos con licencia que no corresponda al tipo de vehículo;
 
-Por permitir que otra persona utilice la licencia de conducir que le haya sido otorgada; y
+VI. Por permitir que otra persona utilice la licencia de conducir que le haya sido otorgada; y
 
-Por violar alguna restricción que haya sido impuesta en la licencia de conducir expedida.
+VII. Por violar alguna restricción que haya sido impuesta en la licencia de conducir expedida.
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Cuando la persona conductora prestadora de servicio público, taxista, de plataforma digital o de transporte colectivo de personas pasajeras, que en ejercicio de sus funciones o con motivo de ellas, conduzca, maneje o maniobre vehículos en estado de intoxicación por cualquier cantidad de alcohol o bajo el influjo de drogas u otras sustancias igualmente tóxicas que produzcan efectos similares, sin que medie prescripción médica que certifique su capacidad.
+VIII. Cuando la persona conductora prestadora de servicio público, taxista, de plataforma digital o de transporte colectivo de personas pasajeras, que en ejercicio de sus funciones o con motivo de ellas, conduzca, maneje o maniobre vehículos en estado de intoxicación por cualquier cantidad de alcohol o bajo el influjo de drogas u otras sustancias igualmente tóxicas que produzcan efectos similares, sin que medie prescripción médica que certifique su capacidad.
 
 ###### Artículo 59.
 
@@ -1214,27 +1214,27 @@ Cuando la persona conductora prestadora de servicio público, taxista, de plataf
 
 Son causas de cancelación definitiva de licencias de conducir:
 
-Cuando se compruebe que su titular ha dejado de tener la aptitud física o mental necesaria para conducir los vehículos de motor de la categoría por la cual se le haya otorgado la licencia;
+I. Cuando se compruebe que su titular ha dejado de tener la aptitud física o mental necesaria para conducir los vehículos de motor de la categoría por la cual se le haya otorgado la licencia;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Cuando la persona titular de la misma cometa tres infracciones de las consideradas graves dentro del periodo que comprende un año, en ocasiones distintas;
+II. Cuando la persona titular de la misma cometa tres infracciones de las consideradas graves dentro del periodo que comprende un año, en ocasiones distintas;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 21 DE NOVIEMBRE DE 2026*
 
-Cuando la persona titular provoque un siniestro de tránsito bajo el influjo del alcohol o cualquier droga, psicotrópico o estupefaciente que cause la muerte de una persona;
+III. Cuando la persona titular provoque un siniestro de tránsito bajo el influjo del alcohol o cualquier droga, psicotrópico o estupefaciente que cause la muerte de una persona;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Que se compruebe que la información proporcionada o alguno de los documentos o constancias exhibidos por la persona interesada para la obtención de la licencia son falsos o han sido falsificados;
+IV. Que se compruebe que la información proporcionada o alguno de los documentos o constancias exhibidos por la persona interesada para la obtención de la licencia son falsos o han sido falsificados;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Cuando se compruebe que tiene dos o más licencias de la misma categoría. En este caso, si se acreditare la obtención dolosa de la persona solicitante, se cancelarán todas; de lo contrario, quedará vigente únicamente la última de ellas;
+V. Cuando se compruebe que tiene dos o más licencias de la misma categoría. En este caso, si se acreditare la obtención dolosa de la persona solicitante, se cancelarán todas; de lo contrario, quedará vigente únicamente la última de ellas;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-La reincidencia dentro del periodo que comprenden tres años en cualquiera de las conductas establecidas en la fracción VIII del artículo 58 de esta Ley.
+VI. La reincidencia dentro del periodo que comprenden tres años en cualquiera de las conductas establecidas en la fracción VIII del artículo 58 de esta Ley.
 
 *REFORMADO, P.O. 12 DE ENERO DE 2013*
 
@@ -1270,17 +1270,17 @@ Si la causa de la suspensión es la contemplada en el artículo anterior, no pod
 
 La preferencia en el uso de la vía pública, será de las personas peatonas y personas con discapacidad. En calles y avenidas tendrán prioridad, en los diferentes modos de desplazamiento y conforme a lo que disponga esta Ley y sus reglamentos, las personas en el siguiente orden:
 
-Personas peatonas y personas con discapacidad.
+I. Personas peatonas y personas con discapacidad.
 
-Personas ciclistas y personas usuarias de vehículos no motorizados.
+II. Personas ciclistas y personas usuarias de vehículos no motorizados.
 
-Personas usuarias y prestadoras del servicio de transporte público de personas pasajeras, priorizando a los grupos en situación de vulnerabilidad y sus necesidades con un enfoque equitativo pero diferenciado.
+III. Personas usuarias y prestadoras del servicio de transporte público de personas pasajeras, priorizando a los grupos en situación de vulnerabilidad y sus necesidades con un enfoque equitativo pero diferenciado.
 
-Personas prestadoras de servicios de transporte y distribución de bienes y mercancías.
+IV. Personas prestadoras de servicios de transporte y distribución de bienes y mercancías.
 
-Personas usuarias de vehículos motorizados particulares.
+V. Personas usuarias de vehículos motorizados particulares.
 
-Personas usuarias y prestadoras del servicio de transporte de carga.
+VI. Personas usuarias y prestadoras del servicio de transporte de carga.
 
 Las personas peatonas, las personas con discapacidad, las personas conductoras de vehículos y usuarias de los mismos, están obligadas a cumplir las disposiciones contenidas en esta Ley y sus reglamentos, así como acatar las disposiciones, señalamientos e indicaciones de oficiales de vialidad, para el control y seguridad del tránsito.
 
@@ -1290,11 +1290,11 @@ Las personas peatonas, las personas con discapacidad, las personas conductoras d
 
 Las personas peatonas y las personas con discapacidad gozarán de los siguientes derechos:
 
-De paso preferencial en todas las intersecciones viales que cuenten con el señalamiento respectivo, y en aquellas en que el tránsito vehicular esté controlado por oficiales de tránsito;
+I. De paso preferencial en todas las intersecciones viales que cuenten con el señalamiento respectivo, y en aquellas en que el tránsito vehicular esté controlado por oficiales de tránsito;
 
-De señalamiento vial visual, auditivo y táctil, de conformidad con lo que dispone el artículo 61 de la Ley para la Atención de las Personas con Discapacidad en el Estado de Chihuahua.
+II. De señalamiento vial visual, auditivo y táctil, de conformidad con lo que dispone el artículo 61 de la Ley para la Atención de las Personas con Discapacidad en el Estado de Chihuahua.
 
-Los demás que establezcan esta Ley y sus reglamentos.
+III. Los demás que establezcan esta Ley y sus reglamentos.
 
 *REFORMADO, P.O. 21 DE NOVIEMBRE DE 2026*
 
@@ -1416,31 +1416,31 @@ La Subsecretaría o la autoridad vial del municipio correspondiente podrán impe
 
 Se podrá utilizar cualquier espacio de la vía pública para estacionamiento de vehículos, excepto:
 
-En las zonas reservadas para personas con discapacidad o frente a rampas especiales de acceso a las banquetas diseñadas especialmente para dichas personas;
+I. En las zonas reservadas para personas con discapacidad o frente a rampas especiales de acceso a las banquetas diseñadas especialmente para dichas personas;
 
-Los destinados para sitios de automóviles de alquiler, paradas de autobuses de tipo colectivo urbano o foráneo o terminales de servicio público, entradas y salidas de ambulancias en hospitales, funerarias, en zonas de carga y descarga o en establecimientos bancarios que manejen valores;
+II. Los destinados para sitios de automóviles de alquiler, paradas de autobuses de tipo colectivo urbano o foráneo o terminales de servicio público, entradas y salidas de ambulancias en hospitales, funerarias, en zonas de carga y descarga o en establecimientos bancarios que manejen valores;
 
-En doble fila o frente al acceso de cocheras, patios, excepción hecha del propio domicilio;
+III. En doble fila o frente al acceso de cocheras, patios, excepción hecha del propio domicilio;
 
-En vías de circulación continua, o frente a sus accesos o salidas;
-
-*REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
-
-A menos de cuatro metros de los cruceros, esquinas o en lugares donde se obstruya la visibilidad de señales de tránsito a las demás personas conductoras;
+IV. En vías de circulación continua, o frente a sus accesos o salidas;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Sobre aceras, camellones, andadores u otras vías y espacios reservados al tránsito peatonal y ciclista;
+V. A menos de cuatro metros de los cruceros, esquinas o en lugares donde se obstruya la visibilidad de señales de tránsito a las demás personas conductoras;
 
-En cualquier puente o estructura elevada o en el interior de túneles;
+*REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-A menos de diez metros del riel más cercano de un cruce ferroviario;
+VI. Sobre aceras, camellones, andadores u otras vías y espacios reservados al tránsito peatonal y ciclista;
 
-A menos de cien metros de una curva o cima sin visibilidad;
+VII. En cualquier puente o estructura elevada o en el interior de túneles;
 
-En sentido contrario o frente a tomas de agua para bomberos; y
+VIII. A menos de diez metros del riel más cercano de un cruce ferroviario;
 
-En zonas o vías públicas donde exista un señalamiento expreso para tal efecto.
+IX. A menos de cien metros de una curva o cima sin visibilidad;
+
+X. En sentido contrario o frente a tomas de agua para bomberos; y
+
+XI. En zonas o vías públicas donde exista un señalamiento expreso para tal efecto.
 
 Para efectos de este artículo, las vías públicas que se ubiquen frente a bienes inmuebles propiedad de particulares serán susceptibles de utilizarse para estacionamiento de vehículos por cualquier persona, atendiendo las excepciones señaladas en el mismo.
 
@@ -1518,17 +1518,17 @@ Es obligación de la Subsecretaría de Movilidad o la autoridad vial de los muni
 
 Con el objeto de reducir el número de accidentes viales, el Departamento de Educación y Seguridad Vial diseñará los programas necesarios para difundir el contenido de esta Ley y sus reglamentos, destacando la importancia de su cumplimiento, incluyendo además los temas relativos a:
 
-El conocimiento de las señales y dispositivos de control de tránsito;
+I. El conocimiento de las señales y dispositivos de control de tránsito;
 
-El manejo de cortesía y a la defensiva;
+II. El manejo de cortesía y a la defensiva;
 
-La normatividad de los peatones, pasajeros y conductores en la vía pública y en los medios de transporte; y
+III. La normatividad de los peatones, pasajeros y conductores en la vía pública y en los medios de transporte; y
 
-Otras disciplinas auxiliares útiles en el logro de los objetivos de estas disposiciones.
+IV. Otras disciplinas auxiliares útiles en el logro de los objetivos de estas disposiciones.
 
 *ADICIONADA, P.O. 15 DE JULIO DE 2017*
 
-Privilegiar la seguridad vial.
+V. Privilegiar la seguridad vial.
 
 ###### Artículo 89.
 
@@ -1536,39 +1536,39 @@ El Departamento de Educación y Seguridad Vial deberá:
 
 *REFORMADA, P.O. 15 DE JULIO DE 2017*
 
-Implementar las acciones necesarias para impulsar la educación vial y cultura de la movilidad, en coordinación con las instituciones educativas, en los términos del artículo 13, fracción XXVIII de la Ley Estatal de Educación vigente en el Estado.
+I. Implementar las acciones necesarias para impulsar la educación vial y cultura de la movilidad, en coordinación con las instituciones educativas, en los términos del artículo 13, fracción XXVIII de la Ley Estatal de Educación vigente en el Estado.
 
 *REFORMADA, P.O. 15 DE JULIO DE 2017*
 
-Colaborar de manera activa en los consejos escolares de participación social a los que alude el artículo 138, fracción V de la Ley Estatal de Educación, a través de la educación y capacitación de brigadas viales escolares que se integrarán con padres de familia, en los planteles de niveles preescolar y primaria, o con alumnos de los niveles medio, medio superior y superior y en ambos casos con autoridades escolares en coordinación con la administración pública municipal, a fin de mejorar la seguridad vial en el entorno de las instituciones educativas e impulsar el uso de medios alternativos al transporte particular.
+II. Colaborar de manera activa en los consejos escolares de participación social a los que alude el artículo 138, fracción V de la Ley Estatal de Educación, a través de la educación y capacitación de brigadas viales escolares que se integrarán con padres de familia, en los planteles de niveles preescolar y primaria, o con alumnos de los niveles medio, medio superior y superior y en ambos casos con autoridades escolares en coordinación con la administración pública municipal, a fin de mejorar la seguridad vial en el entorno de las instituciones educativas e impulsar el uso de medios alternativos al transporte particular.
 
 *REFORMADA, P.O. 15 DE JULIO DE 2017*
 
-Impartir cursos teórico-prácticos a solicitantes de licencias para conducir.
+III. Impartir cursos teórico-prácticos a solicitantes de licencias para conducir.
 
 *REFORMADA, P.O. 15 DE JULIO DE 2017*
 
-Brindar cursos de actualización y especialización en la materia al personal operativo y administrativo, cuando el desempeño de sus actividades así lo amerite o lo requiera.
+IV. Brindar cursos de actualización y especialización en la materia al personal operativo y administrativo, cuando el desempeño de sus actividades así lo amerite o lo requiera.
 
 *REFORMADA, P.O. 15 DE JULIO DE 2017*
 
-Impartir cursos al personal de empresas e instituciones y particulares que lo soliciten, así como implementar programas sobre educación vial y de cultura de la movilidad.
+V. Impartir cursos al personal de empresas e instituciones y particulares que lo soliciten, así como implementar programas sobre educación vial y de cultura de la movilidad.
 
 *ADICIONADA, P.O. 15 DE JULIO DE 2017*
 
-Promover el respeto por los señalamientos existentes en las vías públicas, así como de los derechos de personas, peatones y ciclistas, con énfasis en las personas con discapacidad y movilidad reducida.
+VI. Promover el respeto por los señalamientos existentes en las vías públicas, así como de los derechos de personas, peatones y ciclistas, con énfasis en las personas con discapacidad y movilidad reducida.
 
 *ADICIONADA, P.O. 15 DE JULIO DE 2017*
 
-Implementar cursos de sensibilización para choferes del transporte público y privado de pasajeros, relativos al adecuado trato a personas con discapacidad, con movilidad reducida, peatones y ciclistas.
+VII. Implementar cursos de sensibilización para choferes del transporte público y privado de pasajeros, relativos al adecuado trato a personas con discapacidad, con movilidad reducida, peatones y ciclistas.
 
 *ADICIONADA, P.O. 15 DE JULIO DE 2017*
 
-Difundir los protocolos de reacción en situaciones de emergencia vial.
+VIII. Difundir los protocolos de reacción en situaciones de emergencia vial.
 
 *ADICIONADA, P.O. 15 DE JULIO DE 2017*
 
-Las demás necesarias para el cumplimiento de la presente Ley y su reglamento.
+IX. Las demás necesarias para el cumplimiento de la presente Ley y su reglamento.
 
 ### Título VII · Título VII
 
@@ -1578,49 +1578,49 @@ Las demás necesarias para el cumplimiento de la presente Ley y su reglamento.
 
 Las sanciones que se impondrán a las personas que infrinjan las disposiciones de esta Ley o de sus reglamentos serán las siguientes:
 
-Amonestación verbal o escrita;
+I. Amonestación verbal o escrita;
 
-Multa;
+II. Multa;
 
-Suspensión de la licencia de conducir;
+III. Suspensión de la licencia de conducir;
 
-Cancelación de la licencia de conducir;
+IV. Cancelación de la licencia de conducir;
 
 *REFORMADA, P.O. 23 DE AGOSTO DE 2008*
 
-Arresto hasta por treinta y seis horas;
+V. Arresto hasta por treinta y seis horas;
 
 *ADICIONADA, P.O. 23 DE AGOSTO DE 2008*
 
-Retención del vehículo automotor, en los términos del artículo 101 de la presente Ley;
+VI. Retención del vehículo automotor, en los términos del artículo 101 de la presente Ley;
 
 *REFORMADA, P.O. 12 DE ENERO DE 2013*
 
-Asistencia a institución pública, social o privada, dedicada a la prevención y tratamiento de adicciones para su deshabituación.
+VII. Asistencia a institución pública, social o privada, dedicada a la prevención y tratamiento de adicciones para su deshabituación.
 
 *ADICIONADA, P.O. 12 DE ENERO DE 2013*
 
-Trabajo a favor de la comunidad.
+VIII. Trabajo a favor de la comunidad.
 
 *ADICIONADA, P.O. 12 DE ENERO DE 2013*
 
-Asistencia a cursos de sensibilización y prevención de accidentes.
+IX. Asistencia a cursos de sensibilización y prevención de accidentes.
 
 *ADICIONADA, P.O. 12 DE ENERO DE 2013*
 
-Retención de la licencia de conducir en los términos del artículo 90 Bis.
+X. Retención de la licencia de conducir en los términos del artículo 90 Bis.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 6 DE FEBRERO DE 2010*
 
 Para aplicar las sanciones a que se refieren las fracciones III, IV, V y VII de este artículo, se tomarán en cuenta las siguientes circunstancias:
 
-El riesgo o peligro en que puedan haberse encontrado las personas;
+A) El riesgo o peligro en que puedan haberse encontrado las personas;
 
-El daño que se hubiere causado o pudiere causarse en propiedad ajena;
+B) El daño que se hubiere causado o pudiere causarse en propiedad ajena;
 
-Que se haya perturbado la normalidad en la circulación de los vehículos; y
+C) Que se haya perturbado la normalidad en la circulación de los vehículos; y
 
-Los antecedentes de tránsito en los últimos doce meses del conductor en la comisión de infracciones de la misma naturaleza.
+D) Los antecedentes de tránsito en los últimos doce meses del conductor en la comisión de infracciones de la misma naturaleza.
 
 ###### Artículo 90 Bis.
 
@@ -1634,49 +1634,49 @@ En todos los casos, la licencia para conducir quedará suspendida en tanto no se
 
 Tienen el carácter de infracciones graves a este Ordenamiento:
 
-El conducir, maniobrar o manejar un vehículo en estado de intoxicación por alcohol, drogas u otras sustancias igualmente tóxicas que alteren su capacidad;
+A) El conducir, maniobrar o manejar un vehículo en estado de intoxicación por alcohol, drogas u otras sustancias igualmente tóxicas que alteren su capacidad;
 
-El atropello, la volcadura y el choque, cuando el conductor del vehículo que haya participado en el mismo, se retire del lugar de los hechos;
+B) El atropello, la volcadura y el choque, cuando el conductor del vehículo que haya participado en el mismo, se retire del lugar de los hechos;
 
-El darse a la fuga. Se entiende por ésta, al hecho de que el conductor que, habiendo recibido la indicación de detener la marcha de su vehículo haga caso omiso y con ello implique la comisión de una o más faltas a la presente Ley o sus reglamentos. Así mismo, también se considerará como fuga, el conductor que habiendo detenido su vehículo a petición del Oficial de Tránsito, no espere la notificación de las infracciones cometidas y emprenda la marcha de su vehículo; y
+C) El darse a la fuga. Se entiende por ésta, al hecho de que el conductor que, habiendo recibido la indicación de detener la marcha de su vehículo haga caso omiso y con ello implique la comisión de una o más faltas a la presente Ley o sus reglamentos. Así mismo, también se considerará como fuga, el conductor que habiendo detenido su vehículo a petición del Oficial de Tránsito, no espere la notificación de las infracciones cometidas y emprenda la marcha de su vehículo; y
 
-Estacionarse en las zonas reservadas para personas con discapacidad, cuando en el vehículo no se transporte a persona con discapacidad neuromotriz permanente o invidentes y que aun contando con la autorización correspondiente, haga mal uso de ella; o frente a rampas especiales de acceso a las banquetas diseñadas especialmente para personas con discapacidad.
+D) Estacionarse en las zonas reservadas para personas con discapacidad, cuando en el vehículo no se transporte a persona con discapacidad neuromotriz permanente o invidentes y que aun contando con la autorización correspondiente, haga mal uso de ella; o frente a rampas especiales de acceso a las banquetas diseñadas especialmente para personas con discapacidad.
 
 *ADICIONADO, P.O. 12 DE ENERO DE 2013*
 
-Agredir físicamente a comandantes, oficiales o demás personal de las corporaciones de vialidad y tránsito.
+E) Agredir físicamente a comandantes, oficiales o demás personal de las corporaciones de vialidad y tránsito.
 
 *ADICIONADO, P.O. 1 DE FEBRERO DE 2020*
 
-Abandonar en el interior de cualquier vehículo automotor a una persona incapaz de valerse por sí misma.
+F) Abandonar en el interior de cualquier vehículo automotor a una persona incapaz de valerse por sí misma.
 
 *ADICIONADO, P.O. 8 DE AGOSTO DE 2026*
 
-En el caso de motocicletas, la conducción deliberadamente riesgosa de las mismas. Así mismo, que se exceda el número de tripulantes para el cual están específicamente diseñadas y equipadas, o la circulación sin placas.
+G) En el caso de motocicletas, la conducción deliberadamente riesgosa de las mismas. Así mismo, que se exceda el número de tripulantes para el cual están específicamente diseñadas y equipadas, o la circulación sin placas.
 
 *ADICIONADO, P.O. 8 DE AGOSTO DE 2026*
 
-Cualquier siniestro de tránsito, cuando sea derivado de no respetar el paso peatonal o rebasar el límite de velocidad establecido en el supuesto del numeral 85 de esta Ley.
+H) Cualquier siniestro de tránsito, cuando sea derivado de no respetar el paso peatonal o rebasar el límite de velocidad establecido en el supuesto del numeral 85 de esta Ley.
 
 *ADICIONADO, P.O. 8 DE AGOSTO DE 2026*
 
-Participar en carreras o realizar maniobras peligrosas o efectuar intencionalmente emisiones por fricción de rodadura de neumáticos, en vehículos de motor en la vía pública.
+I) Participar en carreras o realizar maniobras peligrosas o efectuar intencionalmente emisiones por fricción de rodadura de neumáticos, en vehículos de motor en la vía pública.
 
 *ADICIONADO, P.O. 8 DE AGOSTO DE 2026*
 
-Conducir 25 kilómetros por hora sobre el límite de velocidad permitido.
+J) Conducir 25 kilómetros por hora sobre el límite de velocidad permitido.
 
 *ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Falta de casco de la persona conductora y tripulantes de motocicletas o vehículos contemplados en el Título II, Capítulo Cuarto de esta Ley.
+K) Falta de casco de la persona conductora y tripulantes de motocicletas o vehículos contemplados en el Título II, Capítulo Cuarto de esta Ley.
 
 *ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Incurrir en la prohibición prevista por el artículo 48, fracción VII de esta Ley.
+L) Incurrir en la prohibición prevista por el artículo 48, fracción VII de esta Ley.
 
 *ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Falta de uso de cinturón de seguridad.
+M) Falta de uso de cinturón de seguridad.
 
 Tratándose de estas infracciones se podrán aplicar conjuntamente dos o más sanciones mencionadas en el artículo 90.
 
@@ -1700,25 +1700,25 @@ La persona probable responsable de una infracción a la Ley de Vialidad y Tráns
 
 *ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Interrogar a la probable persona infractora en torno a los hechos que se le imputan, cerciorándose plenamente de su identidad;
+a) Interrogar a la probable persona infractora en torno a los hechos que se le imputan, cerciorándose plenamente de su identidad;
 
 *REFORMADO, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Recabar, en su caso, el parte informativo del oficial de tránsito que constató los hechos que motivaron la infracción o infracciones a esta Ley o sus reglamentos;
+b) Recabar, en su caso, el parte informativo del oficial de tránsito que constató los hechos que motivaron la infracción o infracciones a esta Ley o sus reglamentos;
 
 *REFORMADO, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Recibir los elementos de prueba que llegaren a aportarse, así como ordenar la práctica de cualquier diligencia que le permita esclarecer la verdad del caso a su conocimiento;
+c) Recibir los elementos de prueba que llegaren a aportarse, así como ordenar la práctica de cualquier diligencia que le permita esclarecer la verdad del caso a su conocimiento;
 
 *REFORMADO, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Formular las preguntas que estime pertinentes, tanto a las personas que se hubiesen presentado como a los testigos que asistan a la audiencia;
+d) Formular las preguntas que estime pertinentes, tanto a las personas que se hubiesen presentado como a los testigos que asistan a la audiencia;
 
 *REFORMADO, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Dictar y notificar la resolución en que a derecho corresponda. Tratándose de cancelación o calificación de multas, remitirá para su firma el proyecto de dicha resolución a la persona titular de la Subsecretaría de Movilidad del Estado o la autoridad municipal competente.
+e) Dictar y notificar la resolución en que a derecho corresponda. Tratándose de cancelación o calificación de multas, remitirá para su firma el proyecto de dicha resolución a la persona titular de la Subsecretaría de Movilidad del Estado o la autoridad municipal competente.
 
-(DEROGADO, P.O. 21 DE NOVIEMBRE DE 2026)
+f) (DEROGADO, P.O. 21 DE NOVIEMBRE DE 2026)
 
 La audiencia deberá de ser en todos lo (sic) casos pública, oral y continua, brindándole certeza jurídica mediante la transparencia, la legalidad e imparcialidad en la actuación de los funcionarios.
 
@@ -1740,11 +1740,11 @@ Presente el infractor ante el oficial calificador, si este advierte que los hech
 
 Si los hechos no se consideran delictuosos, se procederá conforme a lo siguiente:
 
-Se hará saber al infractor que tiene derecho a comunicarse con persona que lo asista y defienda y se le darán todas las facilidades para que lo haga.
+a) Se hará saber al infractor que tiene derecho a comunicarse con persona que lo asista y defienda y se le darán todas las facilidades para que lo haga.
 
 *REFORMADO, P.O. 21 DE NOVIEMBRE DE 2026*
 
-El procedimiento se substanciará en una sola audiencia en la que la o el juez cívico, recibirá los elementos de prueba y escuchará a la persona infractora, por sí o por conducto de su defensa, para finalmente fundar y motivar su resolución conforme a las disposiciones de este y otros ordenamientos, la que notificará personalmente. Las audiencias serán videograbadas, y se podrá solicitar copia del audio y video a costa de la parte interesada.
+b) El procedimiento se substanciará en una sola audiencia en la que la o el juez cívico, recibirá los elementos de prueba y escuchará a la persona infractora, por sí o por conducto de su defensa, para finalmente fundar y motivar su resolución conforme a las disposiciones de este y otros ordenamientos, la que notificará personalmente. Las audiencias serán videograbadas, y se podrá solicitar copia del audio y video a costa de la parte interesada.
 
 *REFORMADO, P.O. 21 DE NOVIEMBRE DE 2026*
 
@@ -1756,11 +1756,11 @@ Las juezas y los jueces estarán impedidos para resolver las infracciones a esta
 
 Las juezas y jueces, para hacer cumplir sus determinaciones o imponer su autoridad, harán uso de los medios de apremio en el siguiente orden de prelación:
 
-Apercibimiento;
+I. Apercibimiento;
 
-Multa;
+II. Multa;
 
-Arresto.
+III. Arresto.
 
 ###### Artículo 95.
 
@@ -1802,15 +1802,15 @@ En las infracciones de tránsito, las autoridades del ramo notificarán a la pro
 
 Para que las boletas de infracciones de tránsito sean válidas, se requiere además que contengan:
 
-Nombre y domicilio del conductor, este requisito se exceptuará cuando el conductor se niegue a proporcionarlo o no se encuentre en el vehículo;
+I. Nombre y domicilio del conductor, este requisito se exceptuará cuando el conductor se niegue a proporcionarlo o no se encuentre en el vehículo;
 
-Marca, línea, color y matrícula de circulación del vehículo;
+II. Marca, línea, color y matrícula de circulación del vehículo;
 
-Día, hora y lugar en que se cometió la infracción;
+III. Día, hora y lugar en que se cometió la infracción;
 
-Nombre y número de identificación del oficial de tránsito que la elaboró; y
+IV. Nombre y número de identificación del oficial de tránsito que la elaboró; y
 
-La información de si se retuvo algún documento, y en su caso indicar cuál.
+V. La información de si se retuvo algún documento, y en su caso indicar cuál.
 
 ###### Artículo 99 Bis.
 
@@ -1834,25 +1834,25 @@ Los vehículos solo podrán ser retirados de la circulación por la Subsecretar�
 
 *REFORMADA, P.O. 22 DE JUNIO DE 2013*
 
-Con ellos se cometa alguna colisión o volcadura;
+I. Con ellos se cometa alguna colisión o volcadura;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Se omita exhibir dos o más documentos de los enumerados en el artículo anterior, o no se cumpla con los requisitos legales para su circulación;
+II. Se omita exhibir dos o más documentos de los enumerados en el artículo anterior, o no se cumpla con los requisitos legales para su circulación;
 
 *REFORMADA, P.O. 21 DE NOVIEMBRE DE 2026*
 
-En los casos en que se incurra en una infracción grave que ponga en riesgo su integridad o propiedad de otras personas, o se incumpla con lo previsto en el Capítulo Cuarto del Título II, de esta Ley.
+III. En los casos en que se incurra en una infracción grave que ponga en riesgo su integridad o propiedad de otras personas, o se incumpla con lo previsto en el Capítulo Cuarto del Título II, de esta Ley.
 
-Conduzca, maniobre o maneje sin contar con dos de los siguientes documentos: Licencia de conducir vigente que le haya sido otorgada para la clase de vehículo que conduzca; no lleve en el vehículo la tarjeta de circulación del mismo, y la póliza de seguro vigente con cobertura de daños a terceros que garantice su responsabilidad civil en caso de accidente. Para el efecto, el oficial de vialidad y/o tránsito que realice el acto de molestia deberá expresar por escrito el precepto legal en que lo funda y motive el acto.
+IV. Conduzca, maniobre o maneje sin contar con dos de los siguientes documentos: Licencia de conducir vigente que le haya sido otorgada para la clase de vehículo que conduzca; no lleve en el vehículo la tarjeta de circulación del mismo, y la póliza de seguro vigente con cobertura de daños a terceros que garantice su responsabilidad civil en caso de accidente. Para el efecto, el oficial de vialidad y/o tránsito que realice el acto de molestia deberá expresar por escrito el precepto legal en que lo funda y motive el acto.
 
 *REFORMADA, P.O. 23 DE AGOSTO DE 2008*
 
-Por orden judicial;
+V. Por orden judicial;
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 21 DE NOVIEMBRE DE 2026*
 
-Por conducir, maniobrar o manejar en estado de intoxicación por alcohol, drogas u otras sustancias igualmente tóxicas, que alteren su capacidad para conducir, maniobrar o manejar. En este caso la retención del vehículo será por un plazo máximo de doce horas en la delegación de tránsito y/o vialidad, tiempo en el cual el vehículo queda bajo el resguardo de la delegación, y en la cual la persona infractora a través de un familiar o conocido podrá recoger el vehículo, una vez que presente la documentación que le sea solicitada para acreditar la propiedad de dicho vehículo. Si transcurrido el plazo anterior el vehículo no es recuperado, este será remitido al corralón que determine la delegación.
+VI. Por conducir, maniobrar o manejar en estado de intoxicación por alcohol, drogas u otras sustancias igualmente tóxicas, que alteren su capacidad para conducir, maniobrar o manejar. En este caso la retención del vehículo será por un plazo máximo de doce horas en la delegación de tránsito y/o vialidad, tiempo en el cual el vehículo queda bajo el resguardo de la delegación, y en la cual la persona infractora a través de un familiar o conocido podrá recoger el vehículo, una vez que presente la documentación que le sea solicitada para acreditar la propiedad de dicho vehículo. Si transcurrido el plazo anterior el vehículo no es recuperado, este será remitido al corralón que determine la delegación.
 
 *ADICIONADO, P.O. 15 DE ENERO DE 2020*
 
@@ -1860,7 +1860,7 @@ Cuando la persona infractora venga acompañada de alguien que se encuentre en co
 
 *ADICIONADA, P.O. 23 DE AGOSTO DE 2008*
 
-En el caso de menores de edad, sin perjuicio de lo señalado en la fracción IV de este artículo, cuando conduzcan un vehículo que no traiga adherido el holograma de identificación previsto en esta Ley, o cuando conduzcan un vehículo diverso para el que fueron autorizados.
+VII. En el caso de menores de edad, sin perjuicio de lo señalado en la fracción IV de este artículo, cuando conduzcan un vehículo que no traiga adherido el holograma de identificación previsto en esta Ley, o cuando conduzcan un vehículo diverso para el que fueron autorizados.
 
 *ADICIONADO, P.O. 23 DE AGOSTO DE 2008*
 
@@ -1876,13 +1876,13 @@ Las resoluciones o sanciones que dicten las autoridades en la aplicación de est
 
 Para los efectos de esta Ley, el cómputo de los plazos se sujetará a las reglas siguientes:
 
-Comenzará a correr a partir del día siguiente a aquel en que surta sus efectos la notificación correspondiente;
+I. Comenzará a correr a partir del día siguiente a aquel en que surta sus efectos la notificación correspondiente;
 
-Si los plazos están fijados en días, se computarán sólo los hábiles, conforme al calendario oficial del Estado;
+II. Si los plazos están fijados en días, se computarán sólo los hábiles, conforme al calendario oficial del Estado;
 
-Si están señalados en semanas, meses o años, o tienen una fecha determinada para su extinción, se comprenderán los días inhábiles; no obstante, si el último día de plazo o la fecha determinada fuere inhábil, el término se prorrogará hasta el día siguiente hábil; y
+III. Si están señalados en semanas, meses o años, o tienen una fecha determinada para su extinción, se comprenderán los días inhábiles; no obstante, si el último día de plazo o la fecha determinada fuere inhábil, el término se prorrogará hasta el día siguiente hábil; y
 
-Para fijar la duración de los términos, los meses se regularán por el número de días que les correspondan de acuerdo al calendario, y los días se entenderán de veinticuatro horas naturales, contadas de las veinticuatro a las veinticuatro.
+IV. Para fijar la duración de los términos, los meses se regularán por el número de días que les correspondan de acuerdo al calendario, y los días se entenderán de veinticuatro horas naturales, contadas de las veinticuatro a las veinticuatro.
 
 #### Capítulo TERCERO · DE LOS RECURSOS
 
@@ -1896,13 +1896,13 @@ Contra las resoluciones de las autoridades señaladas en las fracciones III, V y
 
 La interposición del recurso, no suspende la ejecución del acto; sin embargo podrá decretarse la suspensión del mismo cuando concurran los siguientes requisitos.
 
-Que lo solicite el agraviado;
+I. Que lo solicite el agraviado;
 
-Que no se cause perjuicio al interés social; y
+II. Que no se cause perjuicio al interés social; y
 
 (F. DE E., P.O. 14 DE OCTUBRE DE 2006)
 
-Que sean de difícil reparación los daños y perjuicios que se le causen al agraviado con la ejecución del acto.
+III. Que sean de difícil reparación los daños y perjuicios que se le causen al agraviado con la ejecución del acto.
 
 En tratándose de multas por infracciones a esta Ley o su reglamento, se suspenderá la ejecución del acto cuando el interesado garantice el crédito fiscal y demás recargos que se originen en alguna de las formas previstas en el Código Fiscal del Estado.
 
@@ -1918,21 +1918,21 @@ Contra las resoluciones de la persona titular de la Secretaría que resulten de 
 
 La tramitación del recurso se sujetará al procedimiento siguiente:
 
-Se interpondrá por sí o por representante legalmente investido y por escrito expresando: El nombre del recurrente, domicilio para ser notificado en la ciudad de Chihuahua; señalamiento del acto impugnado; los agravios que el mismo le cause y el ofrecimiento de las pruebas que pretenda reunir.
+I. Se interpondrá por sí o por representante legalmente investido y por escrito expresando: El nombre del recurrente, domicilio para ser notificado en la ciudad de Chihuahua; señalamiento del acto impugnado; los agravios que el mismo le cause y el ofrecimiento de las pruebas que pretenda reunir.
 
 *REFORMADA, P.O. 1 DE ENERO DE 2020*
 
-Interpuesto el recurso, la Secretaría recabará de oficio los informes y constancias necesarias para determinar la existencia del acto impugnado, las razones que lo justifiquen y la fecha de su notificación; en vista de lo anterior, acordará si es de admitirse o desecharse el recurso.
+II. Interpuesto el recurso, la Secretaría recabará de oficio los informes y constancias necesarias para determinar la existencia del acto impugnado, las razones que lo justifiquen y la fecha de su notificación; en vista de lo anterior, acordará si es de admitirse o desecharse el recurso.
 
 *REFORMADA, P.O. 1 DE ENERO DE 2020*
 
-La persona titular de la Secretaría proveerá la recepción y desahogo de las pruebas ofrecidas, dentro del término de quince días hábiles, desechando aquellas en las que se considere que el interesado tuvo oportunidad razonable de rendirlas ante la autoridad que emitió la resolución, así como la confesional de la propia autoridad emisora del acto.
+III. La persona titular de la Secretaría proveerá la recepción y desahogo de las pruebas ofrecidas, dentro del término de quince días hábiles, desechando aquellas en las que se considere que el interesado tuvo oportunidad razonable de rendirlas ante la autoridad que emitió la resolución, así como la confesional de la propia autoridad emisora del acto.
 
-Desahogadas las pruebas, se abrirá un período de alegatos por tres días.
+IV. Desahogadas las pruebas, se abrirá un período de alegatos por tres días.
 
 *REFORMADA, P.O. 1 DE ENERO DE 2020*
 
-Formulados los alegatos o transcurrido el término que para el efecto se concedió, la persona titular de la Secretaría dictará su resolución.
+V. Formulados los alegatos o transcurrido el término que para el efecto se concedió, la persona titular de la Secretaría dictará su resolución.
 
 ###### Artículo 107.
 
@@ -1946,9 +1946,9 @@ En la tramitación de los recursos regulados en este Capítulo, se aplicarán su
 
 Los consejos consultivos de vialidad y/o tránsito, Instalarán en sus respectivas delegaciones, Módulos de Atención Ciudadana y Recepción de Quejas, los cuales tendrán las siguientes atribuciones:
 
-Recibir las quejas y denuncias que se formulen en contra de los servidores públicos por el incumplimiento de sus obligaciones;
+I. Recibir las quejas y denuncias que se formulen en contra de los servidores públicos por el incumplimiento de sus obligaciones;
 
-Implementar mecanismos e instancias de participación ciudadana con el propósito de establecer procesos que faciliten la presentación de quejas y denuncias, así como lograr acuerdos y compromisos concretos con sectores de la sociedad tendientes a una mayor transparencia en la actividad de la Administración Pública Estatal y Municipal.
+II. Implementar mecanismos e instancias de participación ciudadana con el propósito de establecer procesos que faciliten la presentación de quejas y denuncias, así como lograr acuerdos y compromisos concretos con sectores de la sociedad tendientes a una mayor transparencia en la actividad de la Administración Pública Estatal y Municipal.
 
 #### Capítulo CUARTO · DE LA PRESCRIPCIÓN
 
@@ -2020,11 +2020,11 @@ En la Ciudad de Chihuahua, Palacio de Gobierno del Estado, a los doce días del 
 
 EL GOBERNADOR CONSTITUCIONAL DEL ESTADO
 
-JOSE REYES BAEZA TERRAZAS.
+LIC. JOSE REYES BAEZA TERRAZAS.
 
 EL SECRETARIO GENERAL DE GOBIERNO
 
-FERNANDO RODRIGUEZ MORENO.
+LIC. FERNANDO RODRIGUEZ MORENO.
 
 *[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.]*
 

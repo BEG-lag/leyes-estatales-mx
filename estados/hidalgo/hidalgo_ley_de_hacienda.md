@@ -42,9 +42,9 @@ El pago de los impuestos, derechos, aprovechamientos, contribuciones de mejoras 
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2015*
 
-Tratándose de contribuciones que se causen de manera mensual o bimestral, los pagos se efectuarán, a más tardar, el día 17 del mes de calendario siguiente a aquél en que se causaron;
+I. Tratándose de contribuciones que se causen de manera mensual o bimestral, los pagos se efectuarán, a más tardar, el día 17 del mes de calendario siguiente a aquél en que se causaron;
 
-Fuera de los casos anteriores y a falta de disposición expresa, las demás contribuciones se causarán al efectuarse el acto que causa el tributo o al solicitarse o recibirse el servicio respectivo.
+II. Fuera de los casos anteriores y a falta de disposición expresa, las demás contribuciones se causarán al efectuarse el acto que causa el tributo o al solicitarse o recibirse el servicio respectivo.
 
 ### Título SEGUNDO · DE LOS IMPUESTOS
 
@@ -60,11 +60,11 @@ Son objeto de este Impuesto, los ingresos que perciban las personas físicas, de
 
 Para los efectos de este impuesto, se considera percibido el ingreso dentro del territorio del Estado:
 
-Cuando en él se realicen o surtan efectos de hecho o de derecho las actividades a que se refiere el párrafo primero de este Artículo;
+I. Cuando en él se realicen o surtan efectos de hecho o de derecho las actividades a que se refiere el párrafo primero de este Artículo;
 
-Cuando quien cubra los ingresos gravables resida en el Estado; y
+II. Cuando quien cubra los ingresos gravables resida en el Estado; y
 
-Cuando el domicilio de quien ejerza la actividad gravada se encuentre en el Estado.
+III. Cuando el domicilio de quien ejerza la actividad gravada se encuentre en el Estado.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2012*
 
@@ -90,11 +90,11 @@ Es base de este impuesto el monto total de los ingresos a que se refiere el Art�
 
 La Secretaría de Hacienda podrá determinar presuntivamente la base de este impuesto, en los siguientes casos:
 
-Cuando no se presenten las declaraciones, no lleven los libros de registros o no expidan la documentación comprobatoria a que están obligados por las disposiciones federales o las establecidas en este capítulo;
+I. Cuando no se presenten las declaraciones, no lleven los libros de registros o no expidan la documentación comprobatoria a que están obligados por las disposiciones federales o las establecidas en este capítulo;
 
-Cuando por los informes o documentos de los que se disponga, se ponga de manifiesto la obtención de un ingreso superior cuando menos en un cinco por ciento, al declarado por el causante, en cualquiera de los bimestres del periodo declarado; y
+II. Cuando por los informes o documentos de los que se disponga, se ponga de manifiesto la obtención de un ingreso superior cuando menos en un cinco por ciento, al declarado por el causante, en cualquiera de los bimestres del periodo declarado; y
 
-Cuando los contribuyentes se opongan u obstaculicen el inicio o desarrollo de las facultades de comprobación de las autoridades fiscales.
+III. Cuando los contribuyentes se opongan u obstaculicen el inicio o desarrollo de las facultades de comprobación de las autoridades fiscales.
 
 Para la determinación presuntiva de la base del impuesto, se considerarán las actividades realizadas, los honorarios obtenidos de forma usual por servicios similares, los pagos por la renta del local que se ocupe para el ejercicio de su actividad, sueldo y honorarios pagados, gastos fijos y otros datos que puedan utilizarse, así como lo dispuesto en el Código Fiscal del Estado en lo conducente.
 
@@ -148,23 +148,23 @@ Los sujetos de este impuesto están obligados a:
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
 
-Inscribirse en el Padrón Estatal de Contribuyentes, vía internet o mediante las formas oficiales aprobadas por la Secretaría de Hacienda en los Centros Regionales de Hacienda de su jurisdicción dentro del mes siguiente a la fecha del inicio de sus operaciones;
+I. Inscribirse en el Padrón Estatal de Contribuyentes, vía internet o mediante las formas oficiales aprobadas por la Secretaría de Hacienda en los Centros Regionales de Hacienda de su jurisdicción dentro del mes siguiente a la fecha del inicio de sus operaciones;
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
 
-Dar aviso al Centro Regional de Hacienda de su jurisdicción, en los casos de cambio de domicilio, actualización de actividades económicas y obligaciones, así como de suspensión de actividades, dentro del mismo plazo señalado en la fracción I, el que se contará a partir de la fecha en que ocurra el movimiento, vía internet o mediante las formas oficiales aprobadas por la Secretaría de Hacienda;
+II. Dar aviso al Centro Regional de Hacienda de su jurisdicción, en los casos de cambio de domicilio, actualización de actividades económicas y obligaciones, así como de suspensión de actividades, dentro del mismo plazo señalado en la fracción I, el que se contará a partir de la fecha en que ocurra el movimiento, vía internet o mediante las formas oficiales aprobadas por la Secretaría de Hacienda;
 
-Presentar los avisos, documentos, datos e información que les soliciten las Autoridades Fiscales en relación con este impuesto, dentro de los plazos y en los lugares que éstas señalen para tal efecto;
+III. Presentar los avisos, documentos, datos e información que les soliciten las Autoridades Fiscales en relación con este impuesto, dentro de los plazos y en los lugares que éstas señalen para tal efecto;
 
-Expedir recibo por cada ingreso conforme a los requisitos y formalidades que establecen las leyes fiscales aplicables;
+IV. Expedir recibo por cada ingreso conforme a los requisitos y formalidades que establecen las leyes fiscales aplicables;
 
-Llevar el registro de sus ingresos y conservar documentación comprobatoria correspondiente, conforme a las disposiciones del Código Fiscal del Estado;
+V. Llevar el registro de sus ingresos y conservar documentación comprobatoria correspondiente, conforme a las disposiciones del Código Fiscal del Estado;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2015*
 
-Presentar las declaraciones bimestrales con carácter de definitivas y efectuar el pago que corresponda conforme a lo dispuesto por los artículos 8 y 9 de este Capítulo; y
+VI. Presentar las declaraciones bimestrales con carácter de definitivas y efectuar el pago que corresponda conforme a lo dispuesto por los artículos 8 y 9 de este Capítulo; y
 
-Recibir las visitas de inspección y revisión, y proporcionar a las autoridades fiscales comisionadas para el efecto, todos los informes y documentos que soliciten en el desempeño de sus funciones.
+VII. Recibir las visitas de inspección y revisión, y proporcionar a las autoridades fiscales comisionadas para el efecto, todos los informes y documentos que soliciten en el desempeño de sus funciones.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2012*
 
@@ -178,13 +178,13 @@ No causan este impuesto:
 
 *REFORMADA, P.O. 28 DE JULIO DE 2021*
 
-Los ingresos que perciban los artesanos;
+I. Los ingresos que perciban los artesanos;
 
 *ADICIONADA, P.O. 28 DE JULIO DE 2021*
 
-Los servicios médicos profesionales, cuando su prestación requiera título de médico conforme a las leyes aplicables, y
+II. Los servicios médicos profesionales, cuando su prestación requiera título de médico conforme a las leyes aplicables, y
 
-Las personas físicas que causen el Impuesto al Valor Agregado, conforme a la Ley de la materia.
+III. Las personas físicas que causen el Impuesto al Valor Agregado, conforme a la Ley de la materia.
 
 #### Capítulo SEGUNDO · IMPUESTO SOBRE ADQUISICIÓN DE VEHÍCULOS USADOS DEL OBJETO
 
@@ -198,11 +198,11 @@ Para los efectos del presente artículo, se entiende por adquisición todo acto 
 
 Se entiende que la adquisición se realiza cuando:
 
-Se transmite total o parcialmente la propiedad del vehículo usado;
+I. Se transmite total o parcialmente la propiedad del vehículo usado;
 
-Se entrega el vehículo usado al adquirente del mismo; o
+II. Se entrega el vehículo usado al adquirente del mismo; o
 
-Se endose la factura o documento que ampare la propiedad, o se celebre el contrato respectivo.
+III. Se endose la factura o documento que ampare la propiedad, o se celebre el contrato respectivo.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2012*
 
@@ -224,9 +224,9 @@ DE LA BASE
 
 Se considera como base gravable de este Impuesto, la que resulte mayor entre las siguientes:
 
-La contraprestación pactada por la realización de cualquiera de las operaciones referidas en el artículo 13 de esta Ley; o
+I. La contraprestación pactada por la realización de cualquiera de las operaciones referidas en el artículo 13 de esta Ley; o
 
-El valor que sirva o hubiese servido de base para el cálculo del Impuesto Sobre Tenencia o Uso de Vehículos a que se refieren los artículos 36 a 43 de la presente Ley.
+II. El valor que sirva o hubiese servido de base para el cálculo del Impuesto Sobre Tenencia o Uso de Vehículos a que se refieren los artículos 36 a 43 de la presente Ley.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2012*
 
@@ -260,11 +260,11 @@ Para la recaudación de este impuesto, se observarán las siguientes reglas:
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
 
-Las personas que lleven a cabo las operaciones objeto de este impuesto, deberán presentar en el Centro Regional de Hacienda de su jurisdicción, en formato oficial aprobado por la Secretaría de Hacienda, los datos y documentos relativos de las operaciones; y
+I. Las personas que lleven a cabo las operaciones objeto de este impuesto, deberán presentar en el Centro Regional de Hacienda de su jurisdicción, en formato oficial aprobado por la Secretaría de Hacienda, los datos y documentos relativos de las operaciones; y
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
 
-Los Centros Regionales de Hacienda se cerciorarán de que se haya efectuado el pago de este impuesto mediante la exhibición, por parte del contribuyente, del comprobante expedido por la institución bancaria autorizada, de los datos del pago efectuado vía internet o la forma aprobada por la Secretaría de Hacienda en la que conste el pago efectuado.
+II. Los Centros Regionales de Hacienda se cerciorarán de que se haya efectuado el pago de este impuesto mediante la exhibición, por parte del contribuyente, del comprobante expedido por la institución bancaria autorizada, de los datos del pago efectuado vía internet o la forma aprobada por la Secretaría de Hacienda en la que conste el pago efectuado.
 
 ###### Artículo 19.
 
@@ -272,15 +272,15 @@ Los Centros Regionales de Hacienda se cerciorarán de que se haya efectuado el p
 
 Son solidariamente responsables del pago de este impuesto.
 
-Los enajenantes;
+I. Los enajenantes;
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
 
-Los comisionistas, consignatarios o cualquiera otra persona que intervenga en las operaciones, salvo que demuestren fehacientemente que presentaron el aviso y anexos respectivos en las formas oficiales aprobadas por la Secretaría de Hacienda; y
+II. Los comisionistas, consignatarios o cualquiera otra persona que intervenga en las operaciones, salvo que demuestren fehacientemente que presentaron el aviso y anexos respectivos en las formas oficiales aprobadas por la Secretaría de Hacienda; y
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Los empleados o funcionarios públicos que autoricen cualesquiera de los trámites referidos en este Capítulo sin haber verificado y exigido el pago de este impuesto.
+III. Los empleados o funcionarios públicos que autoricen cualesquiera de los trámites referidos en este Capítulo sin haber verificado y exigido el pago de este impuesto.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2012*
 
@@ -294,9 +294,9 @@ Quedan exceptuadas del pago de este impuesto:
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Las operaciones sobre vehículos usados adquiridos por personas físicas o morales que trasladen en forma expresa y por separado el Impuesto al Valor Agregado; y
+I. Las operaciones sobre vehículos usados adquiridos por personas físicas o morales que trasladen en forma expresa y por separado el Impuesto al Valor Agregado; y
 
-Las adquisiciones que realicen la Federación, el Estado y los Municipios, cuando se demuestre que los vehículos se dedicarán al desempeño de sus funciones de derecho público.
+II. Las adquisiciones que realicen la Federación, el Estado y los Municipios, cuando se demuestre que los vehículos se dedicarán al desempeño de sus funciones de derecho público.
 
 #### Capítulo TERCERO · DEL IMPUESTO SOBRE NOMINAS DEL OBJETO
 
@@ -314,21 +314,21 @@ Constituyen también el objeto del impuesto, los rendimientos o anticipos que ob
 
 Para los efectos de este impuesto, se consideran erogaciones destinadas a remunerar el trabajo personal subordinado, todas las contraprestaciones cualesquiera que sean los nombres con los que se les designe, ya sean ordinarias o extraordinarias, en las que se incluyen los pagos realizados por:
 
-Sueldos y salarios;
+I. Sueldos y salarios;
 
-Tiempo extraordinario de trabajo;
+II. Tiempo extraordinario de trabajo;
 
-Premios, primas, bonos, estímulos e incentivos;
+III. Premios, primas, bonos, estímulos e incentivos;
 
-Compensaciones;
+IV. Compensaciones;
 
-Gratificaciones y aguinaldos;
+V. Gratificaciones y aguinaldos;
 
-Primas de antigüedad; y
+VI. Primas de antigüedad; y
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Las comisiones que se paguen a las personas por los servicios que presten a un empleador, siempre que dichos servicios se lleven a cabo en las instalaciones o por cuenta de este último, por las que se deba pagar el Impuesto al Valor Agregado.
+VII. Las comisiones que se paguen a las personas por los servicios que presten a un empleador, siempre que dichos servicios se lleven a cabo en las instalaciones o por cuenta de este último, por las que se deba pagar el Impuesto al Valor Agregado.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2012*
 
@@ -384,11 +384,11 @@ El impuesto, se causará en el momento en que se realicen las erogaciones por el
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
 
-Los contribuyentes que se encuentren en los supuestos establecidos en el artículo anterior, deberán realizar la declaración vía internet o a través de las formas oficiales aprobadas por la Secretaría de Hacienda, de manera mensual, dentro del término que no rebase el día 17 del mes calendario siguiente al período de su causación.
+I. Los contribuyentes que se encuentren en los supuestos establecidos en el artículo anterior, deberán realizar la declaración vía internet o a través de las formas oficiales aprobadas por la Secretaría de Hacienda, de manera mensual, dentro del término que no rebase el día 17 del mes calendario siguiente al período de su causación.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-Para el caso de que durante el periodo a declarar, el contribuyente no cuente con base gravable, deberá presentar la declaración correspondiente a través de los medios señalados en la fracción anterior.
+II. Para el caso de que durante el periodo a declarar, el contribuyente no cuente con base gravable, deberá presentar la declaración correspondiente a través de los medios señalados en la fracción anterior.
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
 
@@ -406,7 +406,7 @@ Los contribuyentes de este impuesto tienen las obligaciones siguientes:
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
 
-Inscribirse en el Padrón Estatal de Contribuyentes de la Secretaría de Hacienda, dentro del mes siguiente a la fecha de inicio de sus operaciones, vía internet o mediante las formas oficiales aprobadas por la misma Secretaría en el Centro Regional de Hacienda de su jurisdicción;
+I. Inscribirse en el Padrón Estatal de Contribuyentes de la Secretaría de Hacienda, dentro del mes siguiente a la fecha de inicio de sus operaciones, vía internet o mediante las formas oficiales aprobadas por la misma Secretaría en el Centro Regional de Hacienda de su jurisdicción;
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2017*
 
@@ -414,21 +414,21 @@ Para efectos de la inscripción a través de medios electrónicos, el contribuye
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-Las personas físicas o morales, cuya casa matriz y sucursales operen en diferentes lugares dentro del territorio del Estado, deberán presentar una sola declaración conforme a lo dispuesto por el Artículo 25 de esta Ley, en la que se acumulará a la base gravable, el número de trabajadores y el impuesto a pagar por cada una de sus negociaciones; así como deberán registrar el domicilio de las sucursales que operen dentro del Territorio del Estado;
+II. Las personas físicas o morales, cuya casa matriz y sucursales operen en diferentes lugares dentro del territorio del Estado, deberán presentar una sola declaración conforme a lo dispuesto por el Artículo 25 de esta Ley, en la que se acumulará a la base gravable, el número de trabajadores y el impuesto a pagar por cada una de sus negociaciones; así como deberán registrar el domicilio de las sucursales que operen dentro del Territorio del Estado;
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
 
-Las personas físicas o morales cuya matriz se encuentre ubicada fuera del territorio del Estado y cuenten con sucursales dentro del mismo, deberán dar aviso al Centro Regional de Hacienda correspondiente, respecto de las sucursales que realicen sus operaciones dentro de esta Entidad Federativa, así como del lugar en el que se presentará la declaración que corresponda conforme a lo dispuesto en el Artículo 25 de esta Ley, en la que acumulará la base gravable del impuesto y el número de trabajadores que tengan en todas las sucursales citadas; así mismo deberán registrar el domicilio de las sucursales que operen dentro del Territorio del Estado, así como el domicilio de la casa matriz ubicado fuera del Territorio del Estado; y
+III. Las personas físicas o morales cuya matriz se encuentre ubicada fuera del territorio del Estado y cuenten con sucursales dentro del mismo, deberán dar aviso al Centro Regional de Hacienda correspondiente, respecto de las sucursales que realicen sus operaciones dentro de esta Entidad Federativa, así como del lugar en el que se presentará la declaración que corresponda conforme a lo dispuesto en el Artículo 25 de esta Ley, en la que acumulará la base gravable del impuesto y el número de trabajadores que tengan en todas las sucursales citadas; así mismo deberán registrar el domicilio de las sucursales que operen dentro del Territorio del Estado, así como el domicilio de la casa matriz ubicado fuera del Territorio del Estado; y
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
 
-Presentar, vía internet o a través de los Centros Regionales de Hacienda mediante las formas oficiales aprobadas por la Secretaría de Hacienda, los avisos que correspondan, conforme al Código Fiscal del Estado de Hidalgo.
+IV. Presentar, vía internet o a través de los Centros Regionales de Hacienda mediante las formas oficiales aprobadas por la Secretaría de Hacienda, los avisos que correspondan, conforme al Código Fiscal del Estado de Hidalgo.
 
 Así mismo, presentar ante cualquier Centro Regional de Hacienda, las declaraciones informativas, manifiestos y cualquier otro documento de naturaleza análoga que dispongan las leyes fiscales del Estado, en las formas oficiales, con los requisitos y en los plazos que en las mismas se establezcan.
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
 
-Las personas físicas o morales que subcontraten servicios especializados o la ejecución de obras especializadas, deberán presentar ante la Secretaría de Hacienda un aviso dentro del mes siguiente a aquél en que se celebre el contrato o se realicen modificaciones al mismo, mismo que deberá señalar el número de trabajadores que presten los servicios correspondientes, la denominación o razón social, el Registro Federal de Contribuyentes y el domicilio del contratista, así como anexar copia certificada del contrato respectivo.
+V. Las personas físicas o morales que subcontraten servicios especializados o la ejecución de obras especializadas, deberán presentar ante la Secretaría de Hacienda un aviso dentro del mes siguiente a aquél en que se celebre el contrato o se realicen modificaciones al mismo, mismo que deberá señalar el número de trabajadores que presten los servicios correspondientes, la denominación o razón social, el Registro Federal de Contribuyentes y el domicilio del contratista, así como anexar copia certificada del contrato respectivo.
 
 *[N. DE E. PERTENECE A LA FRACCIÓN V, P.O. 29 DE DICIEMBRE DE 2023.]*
 
@@ -444,35 +444,35 @@ DE LAS EXCEPCIONES
 
 No causarán este impuesto:
 
-Las erogaciones que se cubran por concepto de:
+I. Las erogaciones que se cubran por concepto de:
 
-\- Indemnizaciones derivadas de la rescisión o terminación de las relaciones de trabajo, ya sean de manera voluntaria o por resolución de autoridad competente;
+a). - Indemnizaciones derivadas de la rescisión o terminación de las relaciones de trabajo, ya sean de manera voluntaria o por resolución de autoridad competente;
 
-\- Participaciones de los trabajadores en las utilidades de las empresas;
+b). - Participaciones de los trabajadores en las utilidades de las empresas;
 
-\- Indemnizaciones por riesgos o enfermedades profesionales, que se concedan de acuerdo con las leyes o contratos respectivos;
+c). - Indemnizaciones por riesgos o enfermedades profesionales, que se concedan de acuerdo con las leyes o contratos respectivos;
 
-\- Pensiones y jubilaciones en los casos de invalidez, vejez, cesantía y muerte;
+d). - Pensiones y jubilaciones en los casos de invalidez, vejez, cesantía y muerte;
 
-\- Pagos por gastos funerarios;
+e). - Pagos por gastos funerarios;
 
-\- Aportaciones a las instituciones de seguridad social o de fondos para el retiro, constituidas conforme a las Leyes de la materia;
-
-(F. DE E., P.O. 19 DE MARZO DE 2012)
-
-\- Contra prestaciones cubiertas a trabajadores domésticos;
+f). - Aportaciones a las instituciones de seguridad social o de fondos para el retiro, constituidas conforme a las Leyes de la materia;
 
 (F. DE E., P.O. 19 DE MARZO DE 2012)
 
-\- El Fondo de ahorro, cuando se integre por un depósito de cantidad semanaria, quincenal o mensual igual del trabajador y de la empresa; en los casos en que el patrón rebase el monto señalado, éste se pagará de manera proporcional al excedente;
+g). - Contra prestaciones cubiertas a trabajadores domésticos;
 
 (F. DE E., P.O. 19 DE MARZO DE 2012)
 
-\- Despensas, alimentación y transporte: cuando en su conjunto no rebase el 40% del total del salario y se hayan otorgado de manera general a la totalidad de los trabajadores.
+h). - El Fondo de ahorro, cuando se integre por un depósito de cantidad semanaria, quincenal o mensual igual del trabajador y de la empresa; en los casos en que el patrón rebase el monto señalado, éste se pagará de manera proporcional al excedente;
 
-Las erogaciones que efectúen:
+(F. DE E., P.O. 19 DE MARZO DE 2012)
 
-\- Las personas morales, cuando en su Acta Constitutiva conste expresamente que no persiguen fines de lucro, y que promuevan o realicen las actividades siguientes:
+i). - Despensas, alimentación y transporte: cuando en su conjunto no rebase el 40% del total del salario y se hayan otorgado de manera general a la totalidad de los trabajadores.
+
+II. Las erogaciones que efectúen:
+
+a). - Las personas morales, cuando en su Acta Constitutiva conste expresamente que no persiguen fines de lucro, y que promuevan o realicen las actividades siguientes:
 
 1.- Asistencia social en cualquiera de sus formas;
 
@@ -484,21 +484,21 @@ Las erogaciones que efectúen:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-\- Las asociaciones religiosas, constituidas conforme a la Ley de la materia;
+b). - Las asociaciones religiosas, constituidas conforme a la Ley de la materia;
 
-\- Las uniones o asociaciones de agricultores, ganaderos, piscicultores, silvicultores o comunidades;
+c). - Las uniones o asociaciones de agricultores, ganaderos, piscicultores, silvicultores o comunidades;
 
-\- Las asociaciones rurales de interés colectivo;
+d). - Las asociaciones rurales de interés colectivo;
 
-\- De ejidos;
+e). - De ejidos;
 
-\- Cámaras de comercio e industria, así como los organismos que las reúnan;
+f). - Cámaras de comercio e industria, así como los organismos que las reúnan;
 
-\- Sindicatos obreros y los organismos que los agrupen;
+g). - Sindicatos obreros y los organismos que los agrupen;
 
-\- Asociaciones patronales; y
+h). - Asociaciones patronales; y
 
-\- Colegios de profesionales y los organismos que los agrupen.
+i). - Colegios de profesionales y los organismos que los agrupen.
 
 #### Capítulo CUARTO · DEL IMPUESTO POR LA PRESTACION DE SERVICIOS DE HOSPEDAJE DEL OBJETO
 
@@ -530,9 +530,9 @@ Son sujetos al pago de este impuesto, las personas físicas o morales que paguen
 
 Son solidariamente responsables del pago de este impuesto en su calidad de retenedores:
 
-Los prestadores de servicios de hospedaje; y
+I. Los prestadores de servicios de hospedaje; y
 
-La persona física o moral que opera en su carácter de gestor, intermediario, promotor, facilitador o cualquier otra actividad análoga para permitir a los usuarios contratar servicios de hospedaje a través de plataformas digitales.
+II. La persona física o moral que opera en su carácter de gestor, intermediario, promotor, facilitador o cualquier otra actividad análoga para permitir a los usuarios contratar servicios de hospedaje a través de plataformas digitales.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2012*
 
@@ -608,7 +608,7 @@ Además de las obligaciones señaladas en los artículos que anteceden, los rete
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
 
-Inscribirse en el Padrón Estatal de Contribuyentes de la Secretaría de Hacienda, dentro del mes siguiente a la fecha de inicio de sus operaciones, vía internet o mediante las formas oficiales aprobadas por la misma secretaría;
+I. Inscribirse en el Padrón Estatal de Contribuyentes de la Secretaría de Hacienda, dentro del mes siguiente a la fecha de inicio de sus operaciones, vía internet o mediante las formas oficiales aprobadas por la misma secretaría;
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2025*
 
@@ -616,27 +616,27 @@ La Secretaría (sic) Hacienda podrá de oficio inscribir a los responsables soli
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2011*
 
-Trasladar el impuesto en forma expresa y por separado, en los comprobantes que señale el Código Fiscal del Estado;
+II. Trasladar el impuesto en forma expresa y por separado, en los comprobantes que señale el Código Fiscal del Estado;
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
 
-Presentar, vía internet o a través de los Centros Regionales de Hacienda mediante las formas oficiales aprobadas por la Secretaría de Hacienda, los avisos que correspondan, conforme al Código Fiscal del Estado de Hidalgo;
+III. Presentar, vía internet o a través de los Centros Regionales de Hacienda mediante las formas oficiales aprobadas por la Secretaría de Hacienda, los avisos que correspondan, conforme al Código Fiscal del Estado de Hidalgo;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2011*
 
-Expedir facturas desglosadas en las que se señale el monto del impuesto por la prestación del servicio de hospedaje;
+IV. Expedir facturas desglosadas en las que se señale el monto del impuesto por la prestación del servicio de hospedaje;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2011*
 
-Llevar un registro contable de los servicios que presten, de las contraprestaciones que reciban o se hagan exigibles y de los comprobantes de pago que expidan;
+V. Llevar un registro contable de los servicios que presten, de las contraprestaciones que reciban o se hagan exigibles y de los comprobantes de pago que expidan;
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
 
-Presentar declaraciones mensuales con carácter de definitivas, vía internet o mediante las formas oficiales aprobadas por la Secretaría de Hacienda y efectuar los pagos que correspondan conforme a lo dispuesto por el artículo 32 de este capítulo;
+VI. Presentar declaraciones mensuales con carácter de definitivas, vía internet o mediante las formas oficiales aprobadas por la Secretaría de Hacienda y efectuar los pagos que correspondan conforme a lo dispuesto por el artículo 32 de este capítulo;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2019*
 
-En los casos en que las personas físicas o morales, cuya casa matriz y sucursales operen en diferentes lugares dentro del Territorio del Estado, deberán presentar una sola declaración en la que se acumulará la base gravable e impuestos a pagar por cada una de ellas.
+VII. En los casos en que las personas físicas o morales, cuya casa matriz y sucursales operen en diferentes lugares dentro del Territorio del Estado, deberán presentar una sola declaración en la que se acumulará la base gravable e impuestos a pagar por cada una de ellas.
 
 *DEROGADO ÚLTIMO PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2025*
 
@@ -652,37 +652,37 @@ No se causará el impuesto por la prestación de servicios de hospedaje por el a
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2011*
 
-Hospitales;
+I. Hospitales;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2011*
 
-Clínicas;
+II. Clínicas;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2011*
 
-Sanatorios;
+III. Sanatorios;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2011*
 
-Asilos;
+IV. Asilos;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2011*
 
-Conventos;
+V. Conventos;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2011*
 
-Seminarios;
+VI. Seminarios;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2011*
 
-Internados;
+VII. Internados;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2011*
 
-Instituciones de asistencia o beneficencia autorizadas por las Leyes correspondientes, ya sean públicas o privadas; y
+VIII. Instituciones de asistencia o beneficencia autorizadas por las Leyes correspondientes, ya sean públicas o privadas; y
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
+IX. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2012*
 
@@ -702,13 +702,13 @@ El ingreso que perciba el Estado proveniente del impuesto a que se refiere este 
 
 Están obligadas al pago del impuesto previsto en este Capítulo, las personas físicas y morales tenedoras o usuarias de los vehículos a que el mismo se refiere, en cualquiera de los siguientes supuestos:
 
-Cuando el domicilio fiscal manifestado por el tenedor o usuario del vehículo ante el Registro Federal de Contribuyentes o ante los padrones de contribuyentes de carácter estatal, se encuentre en el Estado de Hidalgo;
+I. Cuando el domicilio fiscal manifestado por el tenedor o usuario del vehículo ante el Registro Federal de Contribuyentes o ante los padrones de contribuyentes de carácter estatal, se encuentre en el Estado de Hidalgo;
 
-Cuando el vehículo se encuentre incorporado en el Registro Vehicular Estatal;
+II. Cuando el vehículo se encuentre incorporado en el Registro Vehicular Estatal;
 
-Cuando se hayan tramitado placas de transporte público federal ante las autoridades competentes ubicadas en el Estado de Hidalgo; y
+III. Cuando se hayan tramitado placas de transporte público federal ante las autoridades competentes ubicadas en el Estado de Hidalgo; y
 
-Cuando se hayan tramitado los certificados de aeronavegabilidad ante las autoridades federales competentes con circunscripción territorial en el Estado de Hidalgo.
+IV. Cuando se hayan tramitado los certificados de aeronavegabilidad ante las autoridades federales competentes con circunscripción territorial en el Estado de Hidalgo.
 
 El impuesto se determinará en forma anual, desde el momento en que el vehículo es adquirido por el propietario, o su uso o goce es otorgado al usuario.
 
@@ -724,19 +724,19 @@ Para los efectos de este Capítulo, se presume salvo prueba en contrario, que el
 
 Son solidariamente responsables del pago del impuesto establecido en este Capítulo:
 
-Quienes por cualquier título adquieran la propiedad, tenencia o uso del vehículo, por el adeudo del impuesto previsto en este Capítulo, que en su caso existiera, aun cuando se trate de personas que no están obligadas al pago de dicha contribución;
+I. Quienes por cualquier título adquieran la propiedad, tenencia o uso del vehículo, por el adeudo del impuesto previsto en este Capítulo, que en su caso existiera, aun cuando se trate de personas que no están obligadas al pago de dicha contribución;
 
-Quienes reciban vehículos en consignación o comisión, para su enajenación, por el adeudo del impuesto previsto en este Capítulo, que en su caso existiera;
+II. Quienes reciban vehículos en consignación o comisión, para su enajenación, por el adeudo del impuesto previsto en este Capítulo, que en su caso existiera;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2017*
 
-Los servidores públicos competentes que autoricen la incorporación, actualización, refrendo y desincorporación al Registro Vehicular Estatal de vehículos objeto de este impuesto, así como la expedición de permisos provisionales, placas metálicas, tarjetas de circulación y engomados, sin haberse cerciorado que no existan adeudos por el impuesto previsto en este Capítulo, a favor del Estado de Hidalgo, correspondientes a los últimos cinco años, salvo en los supuestos en que el contribuyente acredite con los medios idóneos que se encuentra liberado de la obligación que corresponda;
+III. Los servidores públicos competentes que autoricen la incorporación, actualización, refrendo y desincorporación al Registro Vehicular Estatal de vehículos objeto de este impuesto, así como la expedición de permisos provisionales, placas metálicas, tarjetas de circulación y engomados, sin haberse cerciorado que no existan adeudos por el impuesto previsto en este Capítulo, a favor del Estado de Hidalgo, correspondientes a los últimos cinco años, salvo en los supuestos en que el contribuyente acredite con los medios idóneos que se encuentra liberado de la obligación que corresponda;
 
-Los copropietarios del vehículo.
+IV. Los copropietarios del vehículo.
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2016*
 
-Quienes transmitan la propiedad, tenencia o uso del vehículo sin previamente realizar la baja o cambio de propietario ante el Registro Vehicular Estatal, serán obligados solidarios hasta en tanto el nuevo propietario, usuario o poseedor, no realice dicho trámite ante la autoridad estatal.
+V. Quienes transmitan la propiedad, tenencia o uso del vehículo sin previamente realizar la baja o cambio de propietario ante el Registro Vehicular Estatal, serán obligados solidarios hasta en tanto el nuevo propietario, usuario o poseedor, no realice dicho trámite ante la autoridad estatal.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2012*
 
@@ -808,19 +808,19 @@ El pago del impuesto se realizará de manera simultánea con los derechos por lo
 
 Para los efectos de este Capítulo se considera como:
 
-Año Modelo.- El año de fabricación o ejercicio automotriz comprendido por el periodo entre el 1 de octubre del año anterior y el 30 de septiembre del año que transcurra;
+I. Año Modelo.- El año de fabricación o ejercicio automotriz comprendido por el periodo entre el 1 de octubre del año anterior y el 30 de septiembre del año que transcurra;
 
-Años de Antigüedad.- Los transcurridos a partir del año modelo al que corresponda el vehículo y hasta el año de calendario de que se trate;
+II. Años de Antigüedad.- Los transcurridos a partir del año modelo al que corresponda el vehículo y hasta el año de calendario de que se trate;
 
-Valor total del vehículo.- El precio del vehículo consignado en la enajenación que, por primera ocasión y en forma directa al consumidor final, realicen los fabricantes, ensambladores, distribuidores o comerciantes de vehículos con registro ante la Secretaría de Economía como empresa para importar autos usados o comerciantes en el ramo de vehículos, según sea el caso, incluyendo el equipo que provenga de fábrica o el que el enajenante le adicione a solicitud del consumidor, así como las contribuciones que se deban pagar con motivo de la importación, a excepción del Impuesto al Valor Agregado. En el valor total del vehículo a que hace referencia el párrafo anterior, no se incluirán los intereses derivados de créditos otorgados para la adquisición del mismo.
+III. Valor total del vehículo.- El precio del vehículo consignado en la enajenación que, por primera ocasión y en forma directa al consumidor final, realicen los fabricantes, ensambladores, distribuidores o comerciantes de vehículos con registro ante la Secretaría de Economía como empresa para importar autos usados o comerciantes en el ramo de vehículos, según sea el caso, incluyendo el equipo que provenga de fábrica o el que el enajenante le adicione a solicitud del consumidor, así como las contribuciones que se deban pagar con motivo de la importación, a excepción del Impuesto al Valor Agregado. En el valor total del vehículo a que hace referencia el párrafo anterior, no se incluirán los intereses derivados de créditos otorgados para la adquisición del mismo.
 
 Cuando no se cuente con documento idóneo para determinar el valor del vehículo o su antigüedad, el precio y los años a considerar serán los que la autoridad tenga registrados para vehículos de similares características;
 
-Vehículo.- Los que conforme a la Ley de la materia sean considerados como tales;
+IV. Vehículo.- Los que conforme a la Ley de la materia sean considerados como tales;
 
-Vehículo Nuevo.- Los que conforme a la Ley de la materia sean considerados como tales; y
+V. Vehículo Nuevo.- Los que conforme a la Ley de la materia sean considerados como tales; y
 
-Motocicletas.- Las que conforme a la Ley de la materia sean consideradas como tales, así como las motonetas, trimotos y cuatrimotos.
+VI. Motocicletas.- Las que conforme a la Ley de la materia sean consideradas como tales, así como las motonetas, trimotos y cuatrimotos.
 
 ###### Artículo 39.
 
@@ -838,23 +838,23 @@ No se causará el Impuesto a que se refiere este Capítulo, por la tenencia o us
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2015*
 
-Los eléctricos, con motor accionado por hidrógeno y, en general, que utilicen como medio de propulsión cualquier combustible no fósil;
+I. Los eléctricos, con motor accionado por hidrógeno y, en general, que utilicen como medio de propulsión cualquier combustible no fósil;
 
-Los importados temporalmente, en los términos de la legislación aduanera;
+II. Los importados temporalmente, en los términos de la legislación aduanera;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2017*
 
-Los vehículos de la Federación, de las Entidades Federativas, de la Ciudad de México, del Estado, municipios, sus organismos descentralizados y organismos autónomos, que sean utilizados para la prestación de los servicios públicos de rescate, patrullas, transportes de limpia, pipas de agua o servicios funerarios; las ambulancias dependientes de esas entidades o de instituciones de beneficencia autorizadas por las leyes de la materia, y los vehículos destinados a los cuerpos de bomberos;
+III. Los vehículos de la Federación, de las Entidades Federativas, de la Ciudad de México, del Estado, municipios, sus organismos descentralizados y organismos autónomos, que sean utilizados para la prestación de los servicios públicos de rescate, patrullas, transportes de limpia, pipas de agua o servicios funerarios; las ambulancias dependientes de esas entidades o de instituciones de beneficencia autorizadas por las leyes de la materia, y los vehículos destinados a los cuerpos de bomberos;
 
-Los que tengan para su venta los fabricantes, las plantas ensambladoras, sus distribuidores y los comerciantes en el ramo de vehículos, siempre y cuando no se asignen dichos vehículos a su servicio o al de sus funcionarios o empleados y carezcan de placas de Circulación;
+IV. Los que tengan para su venta los fabricantes, las plantas ensambladoras, sus distribuidores y los comerciantes en el ramo de vehículos, siempre y cuando no se asignen dichos vehículos a su servicio o al de sus funcionarios o empleados y carezcan de placas de Circulación;
 
-Las embarcaciones dedicadas al transporte acuático;
+V. Las embarcaciones dedicadas al transporte acuático;
 
-Las aeronaves monomotoras de una plaza, fabricadas o adaptadas para fumigar, rociar o esparcir líquidos o sólidos, con tolva de carga;
+VI. Las aeronaves monomotoras de una plaza, fabricadas o adaptadas para fumigar, rociar o esparcir líquidos o sólidos, con tolva de carga;
 
-Las aeronaves que presten servicio al público de transporte aéreo concesionado por la federación; y
+VII. Las aeronaves que presten servicio al público de transporte aéreo concesionado por la federación; y
 
-La maquinaria y equipo destinado a las actividades agrícolas.
+VIII. La maquinaria y equipo destinado a las actividades agrícolas.
 
 Cuando por cualquier motivo un vehículo deje de estar comprendido en los supuestos a que se refieren las fracciones anteriores, el tenedor o usuario del mismo deberá pagar el impuesto correspondiente dentro de los 15 días siguientes a aquel en que tenga lugar el hecho de que se trate.
 
@@ -870,9 +870,9 @@ Sin perjuicio de lo anterior, los vehículos comprendidos en este artículo debe
 
 El impuesto se determinará de la siguiente manera para todo tipo de vehículos. Contando con un monto exento de doscientos mil pesos. Cuando el valor total del vehículo sea superior al monto exento, el impuesto causado será la cantidad que resulte de disminuir a dicho valor el monto exento y aplicar al excedente la tasa del 2.7%.
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2024)
+I. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2024)
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2024)
+II. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2024)
 
 *ADICIONADO [N. DE E. CON SU TABLA], P.O. 31 DE DICIEMBRE DE 2024*
 
@@ -1108,21 +1108,21 @@ Quienes entreguen los premios a que se refiere este capítulo, además de efectu
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
 
-Solicitar su inscripción vía internet en el Registro Estatal de Contribuyentes de la Secretaría de Hacienda en su carácter de retenedor, mediante las formas autorizadas por la misma Dependencia;
+I. Solicitar su inscripción vía internet en el Registro Estatal de Contribuyentes de la Secretaría de Hacienda en su carácter de retenedor, mediante las formas autorizadas por la misma Dependencia;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-Presentar declaraciones mensuales a más tardar el día 17 del mes siguiente a aquel al que corresponda el impuesto causado, en la forma establecida por el artículo 65 de este Capítulo;
+II. Presentar declaraciones mensuales a más tardar el día 17 del mes siguiente a aquel al que corresponda el impuesto causado, en la forma establecida por el artículo 65 de este Capítulo;
 
-Proporcionar, a las personas a quienes efectúen el pago por los conceptos a que se refiere este Capítulo, constancia de ingreso y retención del impuesto;
+III. Proporcionar, a las personas a quienes efectúen el pago por los conceptos a que se refiere este Capítulo, constancia de ingreso y retención del impuesto;
 
-Conservar, de conformidad con lo previsto en el Código Fiscal del Estado, la documentación relacionada con las constancias y retenciones de este impuesto;
+IV. Conservar, de conformidad con lo previsto en el Código Fiscal del Estado, la documentación relacionada con las constancias y retenciones de este impuesto;
 
-Señalar en los boletos, billetes, contraseñas o instrumentos que permitan participar en los actos o actividades, el valor de los premios aun cuando estos sean en especie; y
+V. Señalar en los boletos, billetes, contraseñas o instrumentos que permitan participar en los actos o actividades, el valor de los premios aun cuando estos sean en especie; y
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
 
-Presentar, vía internet o a través de los Centros Regionales de Hacienda, los avisos que correspondan, conforme al Código Fiscal del Estado de Hidalgo.
+VI. Presentar, vía internet o a través de los Centros Regionales de Hacienda, los avisos que correspondan, conforme al Código Fiscal del Estado de Hidalgo.
 
 ###### Artículo 67.
 
@@ -1260,25 +1260,25 @@ DE LAS OBLIGACIONES
 
 Los contribuyentes de este impuesto tienen las siguientes obligaciones:
 
-Inscribirse en el Padrón Estatal de Contribuyentes de la Secretaría de Hacienda, dentro del mes siguiente a la fecha de inicio de sus operaciones, vía internet o mediante las formas oficiales aprobadas por la misma Secretaría en el Centro Regional de Hacienda de su jurisdicción.
+I. Inscribirse en el Padrón Estatal de Contribuyentes de la Secretaría de Hacienda, dentro del mes siguiente a la fecha de inicio de sus operaciones, vía internet o mediante las formas oficiales aprobadas por la misma Secretaría en el Centro Regional de Hacienda de su jurisdicción.
 
 Para efectos de la inscripción a través de medios electrónicos, el contribuyente deberá contar con su Firma Electrónica, expedida por el Servicio de Administración Tributaria.
 
 La Secretaría podrá de oficio inscribir a los sujetos de este impuesto cuando tenga a su disposición informes o documentos que demuestren que realizan actividades por las que deban enterar este impuesto;
 
-Las personas físicas o morales, cuya casa matriz y sucursales operen en diferentes lugares dentro del territorio del Estado, deberán presentar una sola declaración en la que se acumulará la base gravable, e impuestos a pagar por cada una de ellas; así como deberán registrar el domicilio de las sucursales que operen dentro del territorio del Estado;
+II. Las personas físicas o morales, cuya casa matriz y sucursales operen en diferentes lugares dentro del territorio del Estado, deberán presentar una sola declaración en la que se acumulará la base gravable, e impuestos a pagar por cada una de ellas; así como deberán registrar el domicilio de las sucursales que operen dentro del territorio del Estado;
 
-Las personas físicas o morales cuya matriz se encuentre ubicada fuera del territorio del Estado y cuenten con sucursales dentro del mismo, deberán dar aviso al Centro Regional de Hacienda correspondiente, respecto de las sucursales que realicen sus operaciones dentro de esta Entidad Federativa, así como del lugar en el que se presentará la declaración que corresponda, en la que acumulará la base gravable del impuesto que tengan en todas las sucursales citadas; así mismo deberán registrar el domicilio de las sucursales que operen dentro del territorio del Estado, así como el domicilio de la casa matriz ubicado fuera del territorio del Estado;
+III. Las personas físicas o morales cuya matriz se encuentre ubicada fuera del territorio del Estado y cuenten con sucursales dentro del mismo, deberán dar aviso al Centro Regional de Hacienda correspondiente, respecto de las sucursales que realicen sus operaciones dentro de esta Entidad Federativa, así como del lugar en el que se presentará la declaración que corresponda, en la que acumulará la base gravable del impuesto que tengan en todas las sucursales citadas; así mismo deberán registrar el domicilio de las sucursales que operen dentro del territorio del Estado, así como el domicilio de la casa matriz ubicado fuera del territorio del Estado;
 
-Presentar, vía internet o a través de los Centros Regionales de Hacienda mediante las formas oficiales aprobadas por la Secretaría de Hacienda, los avisos que correspondan, conforme al Código Fiscal del Estado de Hidalgo;
+IV. Presentar, vía internet o a través de los Centros Regionales de Hacienda mediante las formas oficiales aprobadas por la Secretaría de Hacienda, los avisos que correspondan, conforme al Código Fiscal del Estado de Hidalgo;
 
-Las personas físicas y morales que realicen la venta de los bienes a que se refiere el artículo 74 BIS, trasladarán el impuesto materia del presente Capítulo a los adquirentes de dichos bienes.
+V. Las personas físicas y morales que realicen la venta de los bienes a que se refiere el artículo 74 BIS, trasladarán el impuesto materia del presente Capítulo a los adquirentes de dichos bienes.
 
 El impuesto deberá incluirse en el precio de venta final, sin que se considere que forma parte del precio correspondiente ni se entienda violatorio de los precios o tarifas, incluyendo los oficiales, por lo que no se desglosará en el comprobante que al efecto se emita;
 
-Expedir comprobantes que reúnan los requisitos establecidos en el Código Fiscal de la Federación por cada una de sus operaciones, sin que el impuesto establecido en este apartado se traslade en forma expresa y por separado;
+VI. Expedir comprobantes que reúnan los requisitos establecidos en el Código Fiscal de la Federación por cada una de sus operaciones, sin que el impuesto establecido en este apartado se traslade en forma expresa y por separado;
 
-Llevar un registro pormenorizado de las ventas a que se refiere el artículo 74 BIS de esta Ley, por cada establecimiento, local, agencia o sucursal en que se efectúen, identificando los montos de cada una de dichas operaciones y las cantidades que integran la base del impuesto;
+VII. Llevar un registro pormenorizado de las ventas a que se refiere el artículo 74 BIS de esta Ley, por cada establecimiento, local, agencia o sucursal en que se efectúen, identificando los montos de cada una de dichas operaciones y las cantidades que integran la base del impuesto;
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2025*
 
@@ -1290,9 +1290,9 @@ DE LAS EXCEPCIONES
 
 No causaran este impuesto:
 
-La venta de cerveza en todas sus presentaciones, aguamiel y productos de su fermentación.
+I. La venta de cerveza en todas sus presentaciones, aguamiel y productos de su fermentación.
 
-La venta de bebidas alcohólicas cuando éstas se realicen en botellas abiertas o por copeo, para su consumo en el mismo lugar o establecimiento en el que se enajenen.
+II. La venta de bebidas alcohólicas cuando éstas se realicen en botellas abiertas o por copeo, para su consumo en el mismo lugar o establecimiento en el que se enajenen.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2025*
 
@@ -1304,11 +1304,11 @@ DE LA APLICACIÓN
 
 El ingreso que perciba el Estado proveniente del impuesto a que se refiere este capítulo, se destinará de la siguiente forma:
 
-El 60% a impulsar la educación;
+I. El 60% a impulsar la educación;
 
-El 20% al sector salud de la Entidad; y
+II. El 20% al sector salud de la Entidad; y
 
-El 20% se distribuirá entre los Municipios del Estado.
+III. El 20% se distribuirá entre los Municipios del Estado.
 
 ### Título TERCERO · DE LOS DERECHOS
 
@@ -1538,23 +1538,23 @@ Los ingresos por derechos estarán regulados por la Ley específica de la materi
 
 Quedan comprendidos dentro de este capítulo, los Ingresos que obtengan el Estado por los siguientes conceptos:
 
-Por la venta de bienes muebles e inmuebles propiedad del Estado;
+I. Por la venta de bienes muebles e inmuebles propiedad del Estado;
 
-Por el importe de los arrendamientos de bienes muebles e inmuebles propiedad del Estado;
+II. Por el importe de los arrendamientos de bienes muebles e inmuebles propiedad del Estado;
 
-Por los rendimientos de capitales y valores del Estado;
+III. Por los rendimientos de capitales y valores del Estado;
 
-Conceptos, montos y partidas relativas a ingresos derivadas de montos de endeudamiento correspondientes a emisiones de valores;
+IV. Conceptos, montos y partidas relativas a ingresos derivadas de montos de endeudamiento correspondientes a emisiones de valores;
 
-Por las operaciones realizadas por establecimientos y empresas del Estado;
+V. Por las operaciones realizadas por establecimientos y empresas del Estado;
 
-Por la venta de impresiones;
+VI. Por la venta de impresiones;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Los productos por conceptos diversos de los señalados en este Artículo, se pagarán conforme a las estipulaciones que se acuerden en los contratos celebrados al respecto o en los términos de las concesiones respectivas y de conformidad con las leyes o disposiciones aplicables; y
+VII. Los productos por conceptos diversos de los señalados en este Artículo, se pagarán conforme a las estipulaciones que se acuerden en los contratos celebrados al respecto o en los términos de las concesiones respectivas y de conformidad con las leyes o disposiciones aplicables; y
 
-Por la venta de artesanías.
+VIII. Por la venta de artesanías.
 
 ### Título QUINTO · DE LOS APROVECHAMIENTOS
 
@@ -1566,23 +1566,23 @@ Por la venta de artesanías.
 
 Quedan comprendidos dentro de este Capítulo, los ingresos ordinarios que obtengan del Estado y que no sean clasificados como impuestos, derechos, productos e ingresos extraordinarios, catalogándose como tales, los siguientes:
 
-Las multas;
+I. Las multas;
 
-Los recargos;
+II. Los recargos;
 
-Los reintegros por responsabilidad oficial;
+III. Los reintegros por responsabilidad oficial;
 
-Las cauciones y fianzas cuya pérdida se declare firme a favor del Estado, por resolución judicial o administrativa;
+IV. Las cauciones y fianzas cuya pérdida se declare firme a favor del Estado, por resolución judicial o administrativa;
 
-Los intereses;
+V. Los intereses;
 
-Los bienes y herencias vacantes;
+VI. Los bienes y herencias vacantes;
 
-Los tesoros ocultos;
+VII. Los tesoros ocultos;
 
-Las herencias legales y donaciones que sean a favor del Estado; y
+VIII. Las herencias legales y donaciones que sean a favor del Estado; y
 
-Las indemnizaciones.
+IX. Las indemnizaciones.
 
 ### Título SEXTO · DE LAS PARTICIPACIONES Y APORTACIONES
 
@@ -1610,17 +1610,17 @@ Son ingresos extraordinarios, todos aquellos que la Hacienda Pública del Estado
 
 Los ingresos a que se refiere el artículo que antecede, serán por los conceptos siguientes:
 
-Empréstitos;
+I. Empréstitos;
 
-Expropiaciones;
+II. Expropiaciones;
 
-Impuestos y derechos extraordinarios;
+III. Impuestos y derechos extraordinarios;
 
-Aportaciones para obras de beneficencia social;
+IV. Aportaciones para obras de beneficencia social;
 
-Apoyos financieros federales;
+V. Apoyos financieros federales;
 
-Otras participaciones extraordinarias.
+VI. Otras participaciones extraordinarias.
 
 ###### Artículo 116.
 
@@ -1662,7 +1662,7 @@ DADO EN LA RESIDENCIA DEL PODER EJECUTIVO DEL ESTADO LIBRE Y SOBERANO DE HIDALGO
 
 EL GOBERNADOR CONSTITUCIONAL DEL ESTADO DE HIDALGO
 
-MANUEL ANGEL NUÑEZ SOTO.
+LIC. MANUEL ANGEL NUÑEZ SOTO.
 
 N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.
 

@@ -46,9 +46,9 @@ Las agencias encargadas de la expedición de licencias deberán estar vinculadas
 
 Son autoridades competentes para aplicar la presente Ley:
 
-El Ejecutivo del Estado, y
+I. El Ejecutivo del Estado, y
 
-Los Ayuntamientos de los Municipios del Estado.
+II. Los Ayuntamientos de los Municipios del Estado.
 
 ###### Artículo 4o.
 
@@ -56,17 +56,17 @@ Los Ayuntamientos de los Municipios del Estado.
 
 Compete al Gobernador del Estado:
 
-Establecer y ejecutar las políticas de vialidad en las carreteras y caminos de jurisdicción estatal.
+I. Establecer y ejecutar las políticas de vialidad en las carreteras y caminos de jurisdicción estatal.
 
 La Coordinación Estatal de Seguridad Pública y Tránsito, inspeccionará, verificará y vigilará en las carreteras de jurisdicción estatal que los vehículos destinados al servicio público o privado de transporte cumplan con las condiciones de peso, dimensiones, capacidad y otras especificaciones en los términos que establezcan las normas legales y reglamentarias respectivas.
 
-Transmitir a las policías de tránsito municipales, cuando éstas realicen las funciones de policía preventiva municipal, las órdenes necesarias en aquellos casos que, bajo su responsabilidad, califique como de fuerza mayor o alteración grave del orden público, de acuerdo con lo establecido en la Ley de Seguridad Pública.
+II. Transmitir a las policías de tránsito municipales, cuando éstas realicen las funciones de policía preventiva municipal, las órdenes necesarias en aquellos casos que, bajo su responsabilidad, califique como de fuerza mayor o alteración grave del orden público, de acuerdo con lo establecido en la Ley de Seguridad Pública.
 
-Celebrar convenios con los municipios del Estado y con las autoridades federales o de otras entidades federativas, para el mejor cumplimiento de los fines de esta Ley.
+III. Celebrar convenios con los municipios del Estado y con las autoridades federales o de otras entidades federativas, para el mejor cumplimiento de los fines de esta Ley.
 
-Ordenar la ejecución de sus decisiones mediante el uso de la fuerza pública, cuando el caso lo amerite.
+IV. Ordenar la ejecución de sus decisiones mediante el uso de la fuerza pública, cuando el caso lo amerite.
 
-Lo demás que esta y otras disposiciones legales le señalen.
+V. Lo demás que esta y otras disposiciones legales le señalen.
 
 ###### Artículo 5o.
 
@@ -74,85 +74,85 @@ Compete a los Ayuntamientos de los respectivos Municipios:
 
 *REFORMADA, B.O. 8 DE JULIO DE 2002*
 
-Organizar y ejercer, en los términos de esta Ley, la función pública de tránsito.
+I. Organizar y ejercer, en los términos de esta Ley, la función pública de tránsito.
 
 *REFORMADA, B.O. 8 DE JULIO DE 2002*
 
-Aprobar, con sujeción a la presente Ley, los reglamentos, las circulares y las demás disposiciones administrativas de observancia general dentro de sus respectivas jurisdicciones, en materia de tránsito.
+II. Aprobar, con sujeción a la presente Ley, los reglamentos, las circulares y las demás disposiciones administrativas de observancia general dentro de sus respectivas jurisdicciones, en materia de tránsito.
 
 *REFORMADA B.O. 3 DE SEPTIEMBRE DE 1987*
 
-Emitir los manuales de organización, de procedimientos y de servicios al público de las Policías de Tránsito Municipales;
+III. Emitir los manuales de organización, de procedimientos y de servicios al público de las Policías de Tránsito Municipales;
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *REFORMADA, B.O. 21 DE NOVIEMBRE DE 2013*
 
-Establecer y ejecutar las políticas de vialidad en las zonas urbanas y rurales del municipio de que se trate. Dichas políticas deberán contener la estructura vial primaria, secundaria, local, peatonal y de ciclo vías, dando prioridad a la seguridad de los usuarios peatonales y ciclistas, así como las características y normas técnicas respecto a estacionamientos, señalamientos y demás dispositivos e indicadores para el control del tránsito;
+IV. Establecer y ejecutar las políticas de vialidad en las zonas urbanas y rurales del municipio de que se trate. Dichas políticas deberán contener la estructura vial primaria, secundaria, local, peatonal y de ciclo vías, dando prioridad a la seguridad de los usuarios peatonales y ciclistas, así como las características y normas técnicas respecto a estacionamientos, señalamientos y demás dispositivos e indicadores para el control del tránsito;
 
-(DEROGADA, B.O. 8 DE JULIO DE 2002)
+V. (DEROGADA, B.O. 8 DE JULIO DE 2002)
 
 *REFORMADA, B.O. 8 DE JULIO DE 2002*
 
-Celebrar convenios con el Estado, con autoridades de la Federación o de otras Entidades Federativas para el mejor cumplimiento de los fines que previene esta Ley.
+VI. Celebrar convenios con el Estado, con autoridades de la Federación o de otras Entidades Federativas para el mejor cumplimiento de los fines que previene esta Ley.
 
-Establecer el calendario para el revisado de vehículos registrados en su Departamento de Tránsito Municipal.
+VII. Establecer el calendario para el revisado de vehículos registrados en su Departamento de Tránsito Municipal.
 
-Organizar los escuadrones de educación vial.
+VIII. Organizar los escuadrones de educación vial.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADA [N. DE E. REFORMADA], B.O. 21 DE NOVIEMBRE DE 2013*
 
-Establecer programas permanentes para la prevención de accidentes y orientación de los conductores sobre la forma adecuada para desplazarse en las vías públicas, garantizando el tránsito seguro de peatones, ciclistas y pasajeros.
+IX. Establecer programas permanentes para la prevención de accidentes y orientación de los conductores sobre la forma adecuada para desplazarse en las vías públicas, garantizando el tránsito seguro de peatones, ciclistas y pasajeros.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *REFORMADA, B.O. 21 DE NOVIEMBRE DE 2013*
 
-Dictar las normas conforme a las cuales se establecerán las nomenclaturas de las calzadas, boulevares, avenidas, calles y callejones de su jurisdicción.
+X. Dictar las normas conforme a las cuales se establecerán las nomenclaturas de las calzadas, boulevares, avenidas, calles y callejones de su jurisdicción.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *REFORMADA, B.O. 21 DE NOVIEMBRE DE 2013*
 
-Resolver los recursos de inconformidad de la materia.
+XI. Resolver los recursos de inconformidad de la materia.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *REFORMADA, B.O. 21 DE NOVIEMBRE DE 2013*
 
-Ordenar la ejecución de sus decisiones mediante el uso de la fuerza pública cuando el caso lo amerite.
+XII. Ordenar la ejecución de sus decisiones mediante el uso de la fuerza pública cuando el caso lo amerite.
 
 *REFORMADA, B.O. 11 DE DICIEMBRE DE 2014*
 
-Elaborar y mantener permanentemente actualizadas las estadísticas que resulten necesarias para el mejor ejercicio de la función pública de tránsito;
+XIII. Elaborar y mantener permanentemente actualizadas las estadísticas que resulten necesarias para el mejor ejercicio de la función pública de tránsito;
 
 *REFORMADA, B.O. 11 DE DICIEMBRE DE 2014*
 
-Establecer las normas técnicas respecto a estacionamientos de bicicletas; y
+XIV. Establecer las normas técnicas respecto a estacionamientos de bicicletas; y
 
 *ADICIONADA, B.O. 11 DE DICIEMBRE DE 2014*
 
-Lo demás que esta y otras disposiciones legales le señalen.
+XV. Lo demás que esta y otras disposiciones legales le señalen.
 
 ###### Artículo 6o.
 
 Son atribuciones de los Jefes de Tránsito Municipal:
 
-Ejercer en su jurisdicción, el mando directo de la policía de tránsito municipal, coordinando sus actuaciones de manera que desarrolle sus funciones con la mayor eficacia.
+I. Ejercer en su jurisdicción, el mando directo de la policía de tránsito municipal, coordinando sus actuaciones de manera que desarrolle sus funciones con la mayor eficacia.
 
-Imponer correcciones disciplinarias a los elementos que integran la policía de tránsito a sus órdenes.
+II. Imponer correcciones disciplinarias a los elementos que integran la policía de tránsito a sus órdenes.
 
 *REFORMADA, B.O. 30 DE DICIEMBRE DE 1996*
 
-Presentar, al Ayuntamiento de que dependan, informes trimestrales de las actividades realizadas por la policía de tránsito a sus órdenes, así como un inventario de los recursos humanos y materiales con que se preste el servicio.
+III. Presentar, al Ayuntamiento de que dependan, informes trimestrales de las actividades realizadas por la policía de tránsito a sus órdenes, así como un inventario de los recursos humanos y materiales con que se preste el servicio.
 
 *REFORMADA, B.O. 8 DE JULIO DE 2002*
 
-Entregar un instructivo a los choferes al solicitar el revisado de sus unidades, referente al auxilio y preferencia de los ciudadanos que se identifiquen como ciegos con el bastón blanco, los sordos con el brazalete amarillo y demás personas con discapacidad que resulten de obvia observancia.
+IV. Entregar un instructivo a los choferes al solicitar el revisado de sus unidades, referente al auxilio y preferencia de los ciudadanos que se identifiquen como ciegos con el bastón blanco, los sordos con el brazalete amarillo y demás personas con discapacidad que resulten de obvia observancia.
 
-Cumplir y hacer cumplir esta Ley y las disposiciones que de ella emanen.
+V. Cumplir y hacer cumplir esta Ley y las disposiciones que de ella emanen.
 
 ###### Artículo 7o.
 
@@ -168,19 +168,19 @@ Serán oficiales superiores de las policías de tránsito municipales, los subje
 
 Para los efectos de la disciplina y del mando, los integrantes de las Policías de Tránsito Municipales ostentarán los siguientes grados jerárquicos:
 
-JEFE;
+I. JEFE;
 
-SUBJEFE;
+II. SUBJEFE;
 
-COMANDANTE DE UNIDAD;
+III. COMANDANTE DE UNIDAD;
 
-OFICIAL PRIMERO;
+IV. OFICIAL PRIMERO;
 
-OFICIAL SEGUNDO;
+V. OFICIAL SEGUNDO;
 
-SUBOFICIAL; y
+VI. SUBOFICIAL; y
 
-AGENTE DE TRANSITO.
+VII. AGENTE DE TRANSITO.
 
 Todo lo relativo a uniformes, insignias, divisas, manifestación, posesión y portación de armas, deberes y prohibiciones que, para los integrantes de las Policías Preventivas, señala la Ley de Seguridad Pública para el Estado de Sonora, será aplicable para los integrantes de las Policías de Tránsito Municipales.
 
@@ -264,19 +264,19 @@ En el caso de las licencias de conducir, los ordenamientos fiscales estatales co
 
 Para el manejo en la vía pública de vehículos de propulsión automotriz, se requiere de las siguientes licencias:
 
-Licencia de automovilista, para manejar automóviles de cualquier clase, pero sin que tal manejo constituya un oficio o empleo.
+I. Licencia de automovilista, para manejar automóviles de cualquier clase, pero sin que tal manejo constituya un oficio o empleo.
 
-Licencia de chofer, para manejar automóviles de cualquier clase en el ejercicio de este oficio o como empleado. Los operarios de talleres, de maquinaria agrícola y de construcción, no están excluídos de cumplir con este requisito, cuando conduzcan estos vehículos o maquinaria en la vía pública.
+II. Licencia de chofer, para manejar automóviles de cualquier clase en el ejercicio de este oficio o como empleado. Los operarios de talleres, de maquinaria agrícola y de construcción, no están excluídos de cumplir con este requisito, cuando conduzcan estos vehículos o maquinaria en la vía pública.
 
-Licencia de operador de servicio público de transporte, quien podrá manejar todo tipo de vehículos.
+III. Licencia de operador de servicio público de transporte, quien podrá manejar todo tipo de vehículos.
 
-Licencia de motociclista.
+IV. Licencia de motociclista.
 
-Licencia provisional, expedida durante el trámite de licencias definitivas.
+V. Licencia provisional, expedida durante el trámite de licencias definitivas.
 
 *ADICIONADA [N. DE E. REFORMADA], B.O. 27 DE DICIEMBRE DE 2019*
 
-Licencia provisional de chofer.
+VI. Licencia provisional de chofer.
 
 *ADICIONADO, B.O. 27 DE DICIEMBRE DE 2019*
 
@@ -400,7 +400,7 @@ Cuando se recoja una licencia en los términos del Artículo 34, Fracción III d
 
 Los vehículos, para los efectos de esta Ley se clasifican:
 
-Por el servicio a que están destinados:
+I. Por el servicio a que están destinados:
 
 1.- Particulares, para uso exclusivo de sus propietarios, así como para el transporte de sus empleados o la carga de sus negocios.
 
@@ -412,57 +412,57 @@ Por el servicio a que están destinados:
 
 5.- De emergencia, destinados exclusivamente al servicio de bomberos, hospitales y de policía federal, estatal y municipal.
 
-Por su peso:
+II. Por su peso:
 
 1.- Ligeros hasta 3,500 kilogramos
 
-Bicicletas y triciclos
+a) Bicicletas y triciclos
 
-Motocicletas
+b) Motocicletas
 
-Automóviles
+c) Automóviles
 
-Pick up
+d) Pick up
 
 2.- Pesados con más de 3,500 kilogramos:
 
-Autobuses, camiones de 2 o más ejes
+a) Autobuses, camiones de 2 o más ejes
 
-Tractores con semirremolque
+b) Tractores con semirremolque
 
-Vehículos agrícolas
+c) Vehículos agrícolas
 
-Camiones con remolque
+d) Camiones con remolque
 
-Equipo especial movible.
+e) Equipo especial movible.
 
 *ADICIONADO, B.O. 6 DE JULIO DE 1995*
 
 En las vías de jurisdicción estatal, los vehículos destinados al servicio público o privado de transporte, deberán cumplir con las condiciones de peso en los términos que establezca el Reglamento correspondiente.
 
-Por su tipo:
+III. Por su tipo:
 
 1.- Motocicletas de más de 50 centímetros cúbicos
 
 2.- Automóviles
 
-Convertibles
+a) Convertibles
 
-Deportivo
+b) Deportivo
 
-Sedán (2 y 4 puertas)
+c) Sedán (2 y 4 puertas)
 
-(sic) Vagoneta (hasta 9 plazas)
+e) (sic) Vagoneta (hasta 9 plazas)
 
-Panel
+f) Panel
 
-Otros
+g) Otros
 
 3.- Pick up
 
-De caja abierta
+a) De caja abierta
 
-De caja cerrada (furgoneta)
+b) De caja cerrada (furgoneta)
 
 4.- Minibuses (de 30 pasajeros en adelante)
 
@@ -470,65 +470,65 @@ De caja cerrada (furgoneta)
 
 6.- Camiones unitarios
 
-De caja
+a) De caja
 
-De plataforma
+b) De plataforma
 
-De redilas
+c) De redilas
 
-Refrigerador
+d) Refrigerador
 
-Tanque
+e) Tanque
 
-Tractor
+f) Tractor
 
-De volteo
+g) De volteo
 
-Otros
+h) Otros
 
 7.- Remolque y Semirremolque
 
-Con caja
+a) Con caja
 
-De cama baja
+b) De cama baja
 
-Habitación
+c) Habitación
 
-Jaula
+d) Jaula
 
-Plataforma
+e) Plataforma
 
-Para postes
+f) Para postes
 
-Refrigerador
+g) Refrigerador
 
-Tanque
+h) Tanque
 
-Tolva
+i) Tolva
 
-Góndola
+j) Góndola
 
-Otros
+k) Otros
 
 8.- Diversos
 
-Ambulancias
+a) Ambulancias
 
-Carrozas
+b) Carrozas
 
-Grúas
+c) Grúas
 
-Transporte de automóviles
+d) Transporte de automóviles
 
-Con otro equipo especial
+e) Con otro equipo especial
 
-Por su agrupamiento:
+IV. Por su agrupamiento:
 
 1.- Sencillos
 
 2.- Combinados
 
-Por el número de ejes:
+V. Por el número de ejes:
 
 1.- Unidad sencilla de 2 ejes
 
@@ -546,17 +546,17 @@ N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE A
 
 *REFORMADA [N. DE E. ADICIONADA], B.O. 21 DE NOVIEMBRE DE 2013*
 
-Por el tipo de propulsión:
+VI. Por el tipo de propulsión:
 
-\- De propulsión mecánica.
+a). - De propulsión mecánica.
 
-\- De propulsión eléctrica.
+b). - De propulsión eléctrica.
 
-\- De propulsión animal.
+c). - De propulsión animal.
 
-\- De propulsión humana
+d). - De propulsión humana
 
-\- Otros de propulsión sin motor.
+e). - Otros de propulsión sin motor.
 
 ##### Sección II · DE LOS REQUISITOS PARA LA CIRCULACION DE LOS VEHICULOS
 
@@ -566,31 +566,31 @@ Para circular en el Estado de Sonora, todo vehículo debe reunir los siguientes 
 
 *REFORMADA [N. DE E. CON SUS INCISOS], B.O. 27 DE DICIEMBRE DE 2019*
 
-Portar los elementos de identificación vehicular a que hace referencia la Ley de Control Vehicular para el Estado de Sonora.
+I. Portar los elementos de identificación vehicular a que hace referencia la Ley de Control Vehicular para el Estado de Sonora.
 
-\- De los expedidos por la Secretaría de Hacienda del Estado, tratándose de vehículos de propulsión mecánica.
+a). - De los expedidos por la Secretaría de Hacienda del Estado, tratándose de vehículos de propulsión mecánica.
 
 La Secretaría de Hacienda del Estado cuando las circunstancias lo justifiquen, podrá expedir a los propietarios de los vehículos, permisos por tiempo determinado para transitar sin los elementos de identificación vehicular.
 
-\- De las expedidas por otros Estados de la República, siempre y cuando se encuentren vigentes.
+b). - De las expedidas por otros Estados de la República, siempre y cuando se encuentren vigentes.
 
-\- De las expedidas anualmente por los ayuntamientos de los municipios del Estado, a través de sus respectivas Tesorerías municipales, en el caso de vehículos de propulsión sin motor.
+c). - De las expedidas anualmente por los ayuntamientos de los municipios del Estado, a través de sus respectivas Tesorerías municipales, en el caso de vehículos de propulsión sin motor.
 
 Las tesorerías municipales estarán facultadas para expedir a los propietarios de los vehículos a que se refiere el párrafo anterior, justificadamente, permisos por tiempo determinado para transitar sin los elementos de identificación vehicular.
 
 *REFORMADA, B.O. 26 DE DICIEMBRE DE 1986*
 
-Ostentar adheridas en el cristal, las calcomanías correspondientes a la revalidación anual de placas y al revisado del vehículo.
+II. Ostentar adheridas en el cristal, las calcomanías correspondientes a la revalidación anual de placas y al revisado del vehículo.
 
 *REFORMADA, B.O. 27 DE DICIEMBRE DE 2019*
 
-Los vehículos de emergencia y oficiales, aun cuando ostenten los signos que los identifiquen plenamente como tales, están obligados a transitar al amparo de portar los elementos de identificación vehicular.
+III. Los vehículos de emergencia y oficiales, aun cuando ostenten los signos que los identifiquen plenamente como tales, están obligados a transitar al amparo de portar los elementos de identificación vehicular.
 
-Los señalados en el Artículo 52 de esta Ley.
+IV. Los señalados en el Artículo 52 de esta Ley.
 
 *ADICIONADA, B.O. 7 DE MAYO DE 1992*
 
-Haber aprobado, en el caso de los vehículos de propulsión mecánica, el examen de verificación de emisiones contaminantes, en los términos de la ley de la materia, debiendo portar en lugar visible la calcomanía que por este efecto se expida.
+V. Haber aprobado, en el caso de los vehículos de propulsión mecánica, el examen de verificación de emisiones contaminantes, en los términos de la ley de la materia, debiendo portar en lugar visible la calcomanía que por este efecto se expida.
 
 *REFORMADO, B.O. 27 DE DICIEMBRE DE 2019*
 
@@ -686,7 +686,7 @@ Así también estarán obligados a presentar los vehículos para la verificació
 
 Faros principales delanteros:
 
-\- Los vehículos de motor de 4 o más ruedas deberán estar provistos cuando menos de 2 faros principales delanteros que cuando estén encendidos, emitan una luz blanca, colocados simétricamente y al mismo nivel, uno a cada lado del frente del vehículo y lo más alejado posible de la línea del centro.
+a). - Los vehículos de motor de 4 o más ruedas deberán estar provistos cuando menos de 2 faros principales delanteros que cuando estén encendidos, emitan una luz blanca, colocados simétricamente y al mismo nivel, uno a cada lado del frente del vehículo y lo más alejado posible de la línea del centro.
 
 Estos faros deberán estar de tal manera conectados, que el conductor pueda seleccionar con facilidad y en forma automática dos distribuciones de luz, proyectadas a elevaciones distintas y que satisfagan los siguientes requisitos:
 
@@ -694,7 +694,7 @@ Luz baja, deberá hacer una distribución de tal manera compuesta que permita ve
 
 Luz alta, deberá hacer una distribución de tal modo y de tal intensidad, que bajo todas las condiciones de carga permitan ver personas y vehículos a una distancia no menor de 100 metros hacia el frente.
 
-\- Los vehículos estarán equipados con un indicador de luces que deberá prenderse siempre que esté en uso la luz alta y permanecer apagado bajo cualquiera otra circunstancia. Este indicador deberá estar de tal manera colocado en el tablero, que sea fácilmente visible por el conductor del vehículo y que no lo deslumbre.
+b). - Los vehículos estarán equipados con un indicador de luces que deberá prenderse siempre que esté en uso la luz alta y permanecer apagado bajo cualquiera otra circunstancia. Este indicador deberá estar de tal manera colocado en el tablero, que sea fácilmente visible por el conductor del vehículo y que no lo deslumbre.
 
 ###### Artículo 55.
 
@@ -714,15 +714,15 @@ Estos dispositivos no deberán ser utilizados en ninguna otra clase de servicio.
 
 Lámparas posteriores y reflectantes:
 
-\- Todo vehículo automotor de 4 o más ruedas, deberá estar provisto cuando menos de 2 lámparas posteriores montadas de tal manera que cuando estén encendidas emitan una luz roja claramente visible desde una distancia de 300 metros atrás. En las combinaciones de vehículos, las únicas luces posteriores que deberán ser visibles, son las del vehículo colocadas en el último lugar. Estas luces deberán ir montadas simétricamente a un mismo nivel con la mayor separación que sea posible, con respecto a la línea del centro del vehículo.
+a). - Todo vehículo automotor de 4 o más ruedas, deberá estar provisto cuando menos de 2 lámparas posteriores montadas de tal manera que cuando estén encendidas emitan una luz roja claramente visible desde una distancia de 300 metros atrás. En las combinaciones de vehículos, las únicas luces posteriores que deberán ser visibles, son las del vehículo colocadas en el último lugar. Estas luces deberán ir montadas simétricamente a un mismo nivel con la mayor separación que sea posible, con respecto a la línea del centro del vehículo.
 
-\- Una de las lámparas posteriores o un dispositivo aparte, deberá estar construído y colocado de tal manera, que ilumine con luz blanca la placa posterior de identificación y que la haga claramente visible desde una distancia de 15 metros atrás. Las lámparas rojas posteriores y la luz blanca, deberán estar conectadas de tal manera que enciendan simultáneamente con los faros principales delanteros o las luces de estacionamiento;
+b). - Una de las lámparas posteriores o un dispositivo aparte, deberá estar construído y colocado de tal manera, que ilumine con luz blanca la placa posterior de identificación y que la haga claramente visible desde una distancia de 15 metros atrás. Las lámparas rojas posteriores y la luz blanca, deberán estar conectadas de tal manera que enciendan simultáneamente con los faros principales delanteros o las luces de estacionamiento;
 
-\- Todo vehículo automotor de cuatro o más ruedas, deberá estar provisto en su parte posterior de 2 o más reflectores rojos, ya sea que formen parte de las lámparas posteriores o independientemente de las mismas.
+c). - Todo vehículo automotor de cuatro o más ruedas, deberá estar provisto en su parte posterior de 2 o más reflectores rojos, ya sea que formen parte de las lámparas posteriores o independientemente de las mismas.
 
 Dichos reflectantes deberán ser visibles por la noche desde cualquier vehículo que se encuentre a una distancia comprendida entre 30 y 100 metros, y la luz alta de los faros principales de dicho vehículo se proyecten directamente sobre ellos.
 
-\- Todo vehículo automotor de 4 o más ruedas deberá estar provisto de un número par de lámparas indicadoras de frenaje que emitan una luz roja o ámbar al aplicar los frenos de servicio y visible bajo la luz solar normal desde una distancia no menor de 90 metros atrás, excepto los vehículos que fueron fabricados solamente con una de éstas lámparas. En combinaciones de vehículos solamente será necesario que las luces indicadoras de frenaje sean visibles en la parte posterior del último vehículo.
+d). - Todo vehículo automotor de 4 o más ruedas deberá estar provisto de un número par de lámparas indicadoras de frenaje que emitan una luz roja o ámbar al aplicar los frenos de servicio y visible bajo la luz solar normal desde una distancia no menor de 90 metros atrás, excepto los vehículos que fueron fabricados solamente con una de éstas lámparas. En combinaciones de vehículos solamente será necesario que las luces indicadoras de frenaje sean visibles en la parte posterior del último vehículo.
 
 ###### Artículo 57.
 
@@ -736,7 +736,7 @@ Equipo adicional de lámparas y reflectores obligatorios para determinados vehí
 
 Además del equipo que exigen los artículos anteriores, los vehículos que se mencionan a continuación, deberán estar equipados en la forma que aquí se especifica:
 
-Autobuses y camiones de 2 metros o más de ancho total:
+a) Autobuses y camiones de 2 metros o más de ancho total:
 
 En el frente, 2 lámparas de gálibo una de cada lado y 3 lámparas de identificación.
 
@@ -748,11 +748,11 @@ A cada lado, 2 reflectores, uno cerca del frente y otro cerca de la parte poster
 
 En la parte posterior, 2 reflectantes de gálibo, uno a cada lado sobre la carrocería simétricamente lo más alejado posible de la línea del centro del vehículo.
 
-\- Vehículos escolares:
+b). - Vehículos escolares:
 
 Deberán estar provistos de 2 lámparas delanteras que proyecten luz ámbar intermitente y 2 lámparas posteriores que emitan luz roja intermitente, que funcionen en todo tiempo cuando el vehículo escolar se encuentre detenido para recibir o dejar escolares. Estas lámparas, deberán estar colocadas simétricamente lo más alto y alejado posible de la línea del centro del vehículo.
 
-\- Remolques y Semirremolques:
+c). - Remolques y Semirremolques:
 
 En el frente, 2 lámparas de gálibo, una de cada lado.
 
@@ -764,15 +764,15 @@ A cada lado, 2 reflectantes, uno cerca del frente y otro cerca de la parte poste
 
 En la parte posterior, 2 reflectantes de gálibo uno a cada lado sobre la carrocería simétricamente lo más alejado posible de la línea del centro del vehículo.
 
-\- Camiones:
+d). - Camiones:
 
 En el frente 2 lámparas de gálibo colocadas una en cada extremo de la cabina y 3 lámparas de identificación que cumplan con las especificaciones señaladas en el último párrafo de este Artículo;
 
-\- Vehículos agrícolas y de la construcción:
+e). - Vehículos agrícolas y de la construcción:
 
 Todo tractor agrícola, implemento de labranza auto propulsado o remolcado y maquinaria para construcción, deberán estar provistos de 2 lámparas delanteras que cumplan con los requisitos del primer párrafo del inciso a) del Artículo 54 de esta Ley y también, cuando menos de 2 lámparas posteriores que al estar encendidas emitan una luz roja que satisfaga los requisitos del inciso a) del Artículo 56 de esta Ley, igualmente deberán estar provistos en su parte posterior de 2 o más reflectantes rojos. Tales lámparas y reflectantes deberán estar colocadas de tal modo que indiquen lo más aproximadamente posible visto desde atrás, el ancho máximo de la unidad o del conjunto;
 
-\- Vehículos de tracción animal:
+f). - Vehículos de tracción animal:
 
 Los vehículos de tracción animal, para circular por la noche, deberán estar provistos de 2 lámparas sordas o de combustión y de 2 reflectantes color ámbar, en la parte delantera; y de 2 reflectantes color rojo, en la parte posterior visibles a una distancia no menor de 100 metros.
 
@@ -790,33 +790,33 @@ Siempre que se haga transporte en combinación de vehículos de motor remolcando
 
 Equipo opcional de lámparas:
 
-\- Cualquier vehículo automotor puede ir provisto con no más de 2 faros buscadores y sólo podrán dirigirlos cuando el vehículo esté parado de tal manera que, cuando cada uno de éstos faros buscadores esté encendido, deberá orientarse de modo que ninguna parte de haz luminoso vaya a dar al parabrisas, ventanas, espejo o alguno de los ocupantes de otro vehículo en circulación.
+a). - Cualquier vehículo automotor puede ir provisto con no más de 2 faros buscadores y sólo podrán dirigirlos cuando el vehículo esté parado de tal manera que, cuando cada uno de éstos faros buscadores esté encendido, deberá orientarse de modo que ninguna parte de haz luminoso vaya a dar al parabrisas, ventanas, espejo o alguno de los ocupantes de otro vehículo en circulación.
 
-\- Cualquier vehículo de motor, puede ir provisto de no más de 2 faros de niebla montados al frente. Los faros de niebla encendidos, podrán utilizarse con las luces bajas de los faros principales delanteros.
+b). - Cualquier vehículo de motor, puede ir provisto de no más de 2 faros de niebla montados al frente. Los faros de niebla encendidos, podrán utilizarse con las luces bajas de los faros principales delanteros.
 
-\- Cualquier vehículo de motor puede ir provisto de no más de 2 lámparas auxiliares de conducción montadas en el frente, pero en ningún momento deberán estar situadas arriba del nivel normal de los faros principales.
+c). - Cualquier vehículo de motor puede ir provisto de no más de 2 lámparas auxiliares de conducción montadas en el frente, pero en ningún momento deberán estar situadas arriba del nivel normal de los faros principales.
 
-\- Cualquier vehículo de motor puede ir provisto de no más de 2 lámparas laterales delanteras colocadas simétricamente y cuya altura no sobrepase la altura de los faros principales, que emitan una luz ámbar o blanca que no deslumbre.
+d). - Cualquier vehículo de motor puede ir provisto de no más de 2 lámparas laterales delanteras colocadas simétricamente y cuya altura no sobrepase la altura de los faros principales, que emitan una luz ámbar o blanca que no deslumbre.
 
-\- Cualquier vehículo de motor podrá ir provisto de no más de 1 lámpara de cortesía en el estribo a cada lado del vehículo, que emita una luz blanca o ámbar que no deslumbre.
+e). - Cualquier vehículo de motor podrá ir provisto de no más de 1 lámpara de cortesía en el estribo a cada lado del vehículo, que emita una luz blanca o ámbar que no deslumbre.
 
-\- Cualquier vehículo de motor puede ir provisto de una o más lámparas de retroceso o reversa, ya sea separada o en combinación con otras lámparas, siempre y cuando éstas no enciendan cuando el vehículo avance hacia el frente.
+f). - Cualquier vehículo de motor puede ir provisto de una o más lámparas de retroceso o reversa, ya sea separada o en combinación con otras lámparas, siempre y cuando éstas no enciendan cuando el vehículo avance hacia el frente.
 
-\- Cualquier vehículo podrá ir provisto de lámparas que se puedan utilizar con el fin de advertir a los conductores de otros vehículos, de la presencia de un peligro para el tránsito de vehículos, que reclame o ejerza un cuidado inusitado al acercarse, alcanzar o adelantar y cuando el vehículo esté equipado de ese modo, deberá mostrar esta luz de advertencia además de cualquier otra señal requerida por esta Ley. Las lámparas que iluminen hacia el frente, deberán ir montadas a un mismo nivel y tan separadas lateralmente como sea posible y dejarán ver luces simultáneamente intermitentes, blancas o de color ámbar o cualquier tono de color entre blanco y ámbar. Las lámparas que se utilicen para advertencias hacia atrás, deberán estar montadas a un mismo nivel y tan separadas lateralmente como sea posible y deberán emitir luces simultáneamente intermitentes de color ámbar o rojo o cualquier otro tono de color entre ámbar y rojo.
+g). - Cualquier vehículo podrá ir provisto de lámparas que se puedan utilizar con el fin de advertir a los conductores de otros vehículos, de la presencia de un peligro para el tránsito de vehículos, que reclame o ejerza un cuidado inusitado al acercarse, alcanzar o adelantar y cuando el vehículo esté equipado de ese modo, deberá mostrar esta luz de advertencia además de cualquier otra señal requerida por esta Ley. Las lámparas que iluminen hacia el frente, deberán ir montadas a un mismo nivel y tan separadas lateralmente como sea posible y dejarán ver luces simultáneamente intermitentes, blancas o de color ámbar o cualquier tono de color entre blanco y ámbar. Las lámparas que se utilicen para advertencias hacia atrás, deberán estar montadas a un mismo nivel y tan separadas lateralmente como sea posible y deberán emitir luces simultáneamente intermitentes de color ámbar o rojo o cualquier otro tono de color entre ámbar y rojo.
 
 Cuando las condiciones atmosféricas por la noche sean normales, éstas luces de advertencia deberán ser visibles desde una distancia no menor de 500 metros.
 
-\- Cualquier vehículo de 2 metros o menos de ancho total puede ir provisto de no más de 3 lámparas de identificación que emitan hacia adelante una luz ámbar que no deslumbre y de no más de 3 lámparas de identificación que emitan una luz roja hacia atrás que no deslumbre como se indica en el Artículo 58, inciso e) de esta Ley.
+h). - Cualquier vehículo de 2 metros o menos de ancho total puede ir provisto de no más de 3 lámparas de identificación que emitan hacia adelante una luz ámbar que no deslumbre y de no más de 3 lámparas de identificación que emitan una luz roja hacia atrás que no deslumbre como se indica en el Artículo 58, inciso e) de esta Ley.
 
 ###### Artículo 61.
 
 Dispositivos acústicos y ópticos en vehículos de emergencia.
 
-\- Todo vehículo de emergencia autorizado, además del equipo y dispositivos obligatorios, deberá estar provisto de una sirena y/o campana capaces de dar una señal acústica audible, a una distancia no menor de 150 metros.
+a). - Todo vehículo de emergencia autorizado, además del equipo y dispositivos obligatorios, deberá estar provisto de una sirena y/o campana capaces de dar una señal acústica audible, a una distancia no menor de 150 metros.
 
-\- Además deberá estar provisto de una torreta con lámparas giratorias a 360 grados que proyecten una luz roja visible a una distancia no menor de 150 metros bajo la luz solar normal montada sobre la línea de centro del vehículo en su posición más alta posible, o de luces integradas a la sirena que emitan una luz roja intermitente hacia adelante y hacia atrás, visibles a la misma distancia; en este caso, el montaje de la sirena deberá ajustarse a lo anotado para la torreta o bien deberá estar provisto de 2 lámparas que emitan luz roja intermitente adelante y atrás, cuya intensidad sea suficiente para que sea visible bajo las condiciones anotadas para la torreta y deberán estar montadas tan arriba y tan ampliamente separadas lateralmente como sea posible sin sobresalir del vehículo.
+b). - Además deberá estar provisto de una torreta con lámparas giratorias a 360 grados que proyecten una luz roja visible a una distancia no menor de 150 metros bajo la luz solar normal montada sobre la línea de centro del vehículo en su posición más alta posible, o de luces integradas a la sirena que emitan una luz roja intermitente hacia adelante y hacia atrás, visibles a la misma distancia; en este caso, el montaje de la sirena deberá ajustarse a lo anotado para la torreta o bien deberá estar provisto de 2 lámparas que emitan luz roja intermitente adelante y atrás, cuya intensidad sea suficiente para que sea visible bajo las condiciones anotadas para la torreta y deberán estar montadas tan arriba y tan ampliamente separadas lateralmente como sea posible sin sobresalir del vehículo.
 
-\- Estos dispositivos no los utilizarán otros vehículos que no sean los de emergencia autorizados.
+c). - Estos dispositivos no los utilizarán otros vehículos que no sean los de emergencia autorizados.
 
 ###### Artículo 62.
 
@@ -864,17 +864,17 @@ Todo vehículo deberá estar provisto cuando menos de 2 lámparas delanteras de 
 
 Todo vehículo automotor, remolque, semirremolque o combinación de éstos vehículos, que transiten por la vía pública, deberán estar provistos de frenos que puedan ser fácilmente accionados por el conductor del vehículo automotor desde su asiento, los cuales deben conservarse en buen estado de funcionamiento, estar ajustados de modo que actúen uniformemente en todas las ruedas y que satisfagan los siguientes requisitos:
 
-\- Vehículos automotores de 2 ejes:
+a). - Vehículos automotores de 2 ejes:
 
 Frenos de servicio, que permitan aminorar la marcha del vehículo e inmovilizarlo de modo seguro, rápido y eficaz, cualesquiera que sean las condiciones de carga y la pendiente ascendente o descendente de la vía por la que circula;
 
 Frenos de estacionamiento, que permitan mantener al vehículo inmóvil, cualesquiera que sean las condiciones de carga y la pendiente ascendente o descendente de la vía por la que circule, quedando las superficies activas del freno en posición tal, que mediante un dispositivo de acción puramente mecánico, y una vez aplicado, seguirán actuando con la efectividad necesaria, independientemente del agotamiento de la fuente de energía o fugas de cualquier especie. Los frenos de estacionamiento deberán actuar sobre todas las ruedas, o cuando menos sobre una rueda de cada lado del plano longitudinal medio del vehículo;
 
-\- Vehículos automotores de más de 2 ejes:
+b). - Vehículos automotores de más de 2 ejes:
 
 Estos vehículos deberán satisfacer los requisitos sobre frenos, exigidos en el inciso a) de este artículo, excepto que las ruedas de uno de los ejes podrán estar exentas de la acción de los frenos de servicio.
 
-\- Remolques y Semirremolques:
+c). - Remolques y Semirremolques:
 
 Frenos de servicio, que deberán actuar sobre todas las ruedas del vehículo, satisfaciendo los requisitos exigidos en el inciso a) de este artículo, los que serán accionados por el mando del freno de servicio del vehículo principal.
 
@@ -882,7 +882,7 @@ Frenos de estacionamiento que satisfagan los requisitos exigidos en el inciso b)
 
 Cuando el remolque acoplado a un vehículo ligero, tal como automóvil, guayín, panel o pick up, no exceda en su peso bruto total del 50% del peso del vehículo remolcador, podrá no tener frenos de servicio. En ambos casos deberán estar provistos de un enganche auxiliado por cadenas o cable que limite el desplazamiento lateral del remolque e impida la caída de la barra de enganche al pavimento en caso de ruptura del dispositivo principal de acoplamiento.
 
-\- Conjuntos de vehículos:
+d). - Conjuntos de vehículos:
 
 Además de lo establecido en los incisos anteriores para unidades, cuando circulen acopladas deberán aplicarse a estas combinaciones las siguientes normas:
 
@@ -890,7 +890,7 @@ Los dispositivos y sistemas de frenado de cada uno de los vehículos que forman 
 
 La acción del freno de servicio, convenientemente sincronizada, se distribuirá en forma adecuada entre los vehículos que forman la combinación.
 
-\- Frenos especiales:
+e). - Frenos especiales:
 
 Todo vehículo que utilice aire comprimido para el funcionamiento de sus propios frenos o de los frenos de cualquier vehículo remolcado, deberá estar provisto de una señal de advertencia, que no sea un manómetro, fácilmente audible o visible por el conductor, que entrará en funcionamiento en todo momento en que la presión del depósito de aire del vehículo esté por debajo del 50% de la presión dada por el regulador del compresor. Además, deberá estar provisto de un manómetro visible por el conductor, que indique en kilogramos por centímetro cuadrado la presión para el frenado o su equivalente.
 
@@ -950,11 +950,11 @@ Los automóviles deberán estar provistos de cinturones de seguridad para el con
 
 Dispositivos mejoradores del ambiente especialmente obligatorios en zonas urbanas y suburbanas:
 
-\- Todo vehículo de motor deberá estar provisto permanentemente de un silenciador de escape, en buen estado de funcionamiento, para evitar ruidos excesivos y nadie deberá utilizar válvulas de escape, derivaciones y otros dispositivos similares.
+a). - Todo vehículo de motor deberá estar provisto permanentemente de un silenciador de escape, en buen estado de funcionamiento, para evitar ruidos excesivos y nadie deberá utilizar válvulas de escape, derivaciones y otros dispositivos similares.
 
-\- El motor de todo vehículo deberá estar equipado y ajustado de modo tal, que impida el escape de humo en cantidad excesiva.
+b). - El motor de todo vehículo deberá estar equipado y ajustado de modo tal, que impida el escape de humo en cantidad excesiva.
 
-\- Queda estrictamente prohibido tirar basura en la vía pública.
+c). - Queda estrictamente prohibido tirar basura en la vía pública.
 
 Los vehículos destinados al comercio ambulante, los particulares y los de servicio público, deberán estar dotados de depósitos para basura. En los casos en que éstos depósitos no sean suficientes, o se carezca de ellos, la basura deberá conservarse en el interior del vehículo, sin que pueda arrojarse a la vía pública.
 
@@ -990,7 +990,7 @@ Los cristales del parabrisas deberán estar hechos de una sustancia cuya transpa
 
 Dispositivos de advertencia:
 
-\- Nadie conducirá ningún camión, autobús de pasajeros o tractor camionero, ni tampoco vehículo que arrastre un remolque habitación, por la carretera fuera de los límites urbanos a menos que en tal vehículo se porte el equipo que se indica a continuación:
+a). - Nadie conducirá ningún camión, autobús de pasajeros o tractor camionero, ni tampoco vehículo que arrastre un remolque habitación, por la carretera fuera de los límites urbanos a menos que en tal vehículo se porte el equipo que se indica a continuación:
 
 1.- 3 linternas eléctricas rojas o tres reflectores rojos portátiles de emergencia o 3 antorchas de manera que cada uno de estos elementos sea capaz de que, durante las horas de la noche y en condiciones atmosféricas normales, se le vea o distinga a una distancia no menos de 180 metros.
 
@@ -1000,25 +1000,25 @@ Dispositivos de advertencia:
 
 4.- Que el autobús tenga una puerta trasera para casos de emergencia.
 
-\- Los conductores de vehículos ligeros tales como automóviles, guayines, pick up, páneles, etc., deberán portar en el vehículo que conducen por carretera, cuando menos 2 banderolas que cumplan con los requisitos marcados con el punto tres del inciso a) de este Artículo y además 2 linternas que emitan una luz roja, ya sea fija o intermitente o 2 reflectantes rojos portátiles de emergencia.
+b). - Los conductores de vehículos ligeros tales como automóviles, guayines, pick up, páneles, etc., deberán portar en el vehículo que conducen por carretera, cuando menos 2 banderolas que cumplan con los requisitos marcados con el punto tres del inciso a) de este Artículo y además 2 linternas que emitan una luz roja, ya sea fija o intermitente o 2 reflectantes rojos portátiles de emergencia.
 
-\- En los vehículos de motor que se empleen para el transporte de explosivos, camiones cisterna de carga que se empleen para el transporte de líquidos inflamables o gases comprimidos, o vehículos de motor que utilicen como combustible gas comprimido, no se llevarán luces de bengala, antorchas, ni señales producidas por medio de llama.
+c). - En los vehículos de motor que se empleen para el transporte de explosivos, camiones cisterna de carga que se empleen para el transporte de líquidos inflamables o gases comprimidos, o vehículos de motor que utilicen como combustible gas comprimido, no se llevarán luces de bengala, antorchas, ni señales producidas por medio de llama.
 
-\- No se utilizará ninguna antorcha, luz de bengala, linterna eléctrica o banderola de tela para fines de advertencia con objeto de cumplir con los requisitos de este Artículo, a menos que el equipo sea de un tipo que haya sido probado por la autoridad. No se empleará unidad reflectora portátil alguna con el fin de cumplir con los requisitos señalados, a menos que esté diseñada y construida de modo que incluya 2 elementos reflectantes, uno encima del otro y cada uno de los cuales sea capaz de reflejar una luz roja claramente visible por la noche en condiciones atmosféricas normales, en todas las distancias comprendidas entre 30 y 180 metros cuando se encuentre directamente frente a la luz alta de unos faros delanteros y que sea un tipo aprobado por la autoridad.
+d). - No se utilizará ninguna antorcha, luz de bengala, linterna eléctrica o banderola de tela para fines de advertencia con objeto de cumplir con los requisitos de este Artículo, a menos que el equipo sea de un tipo que haya sido probado por la autoridad. No se empleará unidad reflectora portátil alguna con el fin de cumplir con los requisitos señalados, a menos que esté diseñada y construida de modo que incluya 2 elementos reflectantes, uno encima del otro y cada uno de los cuales sea capaz de reflejar una luz roja claramente visible por la noche en condiciones atmosféricas normales, en todas las distancias comprendidas entre 30 y 180 metros cuando se encuentre directamente frente a la luz alta de unos faros delanteros y que sea un tipo aprobado por la autoridad.
 
 ###### Artículo 74.
 
 Equipo de llantas:
 
-\- Todo vehículo automotor, remolques, semirremolques o bicicletas, que transiten por carretera, deberán llevar llantas de tipo neumático, en condiciones tales que garanticen la seguridad del vehículo, sobre todo en lo referente a las bandas de rodamiento, las que deben proveer una adecuada adherencia sobre el pavimento, aún cuando éste se encuentre mojado.
+a). - Todo vehículo automotor, remolques, semirremolques o bicicletas, que transiten por carretera, deberán llevar llantas de tipo neumático, en condiciones tales que garanticen la seguridad del vehículo, sobre todo en lo referente a las bandas de rodamiento, las que deben proveer una adecuada adherencia sobre el pavimento, aún cuando éste se encuentre mojado.
 
 Además deberá llevarse una llanta de refacción inflada a la presión adecuada y en condiciones tales que garantice la sustitución de otra llanta que sufra daños durante el recorrido, con excepción de bicicletas y motocicletas a condición de llevar elementos para reparación de ponchaduras.
 
-\- Queda prohibida la conducción sobre vías pavimentadas de todo vehículo que tenga llantas metálicas o llantas de hule macizo en contacto con la vía.
+b). - Queda prohibida la conducción sobre vías pavimentadas de todo vehículo que tenga llantas metálicas o llantas de hule macizo en contacto con la vía.
 
-\- Ninguna llanta de un vehículo que transite por vías pavimentadas deberá tener en su periferia bloque, clavo, saliente, listón o punta alguna ni ninguna otra protuberancia de cualquier materia, que no sea caucho que sobresalga de la huella de la superficie de tracción de la llanta; exceptuando cuando se trate de empleo de cadenas para llantas, cuya (sic) proporciones sean razonables, colocada en cualquier vehículo cuando sea necesario para la seguridad debida a presencia de nieve, hielo y otras condiciones que tiendan a hacer que el vehículo patine.
+c). - Ninguna llanta de un vehículo que transite por vías pavimentadas deberá tener en su periferia bloque, clavo, saliente, listón o punta alguna ni ninguna otra protuberancia de cualquier materia, que no sea caucho que sobresalga de la huella de la superficie de tracción de la llanta; exceptuando cuando se trate de empleo de cadenas para llantas, cuya (sic) proporciones sean razonables, colocada en cualquier vehículo cuando sea necesario para la seguridad debida a presencia de nieve, hielo y otras condiciones que tiendan a hacer que el vehículo patine.
 
-\- Los vehículos de servicio público de transporte no deberán de circular con llantas recubiertas en el eje delantero.
+d). - Los vehículos de servicio público de transporte no deberán de circular con llantas recubiertas en el eje delantero.
 
 #### Capítulo V · DE LAS REGLAS QUE DEBEN OBSERVAR LOS CONDUCTORES DE VEHICULOS PARA LA CIRCULACION DE LOS MISMOS
 
@@ -1104,31 +1104,31 @@ N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE A
 
 *REFORMADA [N. DE E. ADICIONADA], B.O. 21 DE NOVIEMBRE DE 2013*
 
-60 kilómetros por hora en bulevares.
+I. 60 kilómetros por hora en bulevares.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *REFORMADA [N. DE E. ADICIONADA], B.O. 21 DE NOVIEMBRE DE 2013*
 
-45 kilómetros por hora en pares viales.
+II. 45 kilómetros por hora en pares viales.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *REFORMADA [N. DE E. ADICIONADA], B.O. 21 DE NOVIEMBRE DE 2013*
 
-30 kilómetros por hora en calles o avenidas.
+III. 30 kilómetros por hora en calles o avenidas.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *REFORMADA [N. DE E. ADICIONADA], B.O. 21 DE NOVIEMBRE DE 2013*
 
-20 kilómetros por hora en zonas escolares.
+IV. 20 kilómetros por hora en zonas escolares.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *REFORMADA [N. DE E. ADICIONADA], B.O. 21 DE NOVIEMBRE DE 2013*
 
-80 kilómetros por hora en zonas fuera de los perímetros urbanos.
+V. 80 kilómetros por hora en zonas fuera de los perímetros urbanos.
 
 ###### Artículo 89.
 
@@ -1170,13 +1170,13 @@ Los vehículos deberán circular con sus puertas cerradas y queda prohibido tran
 
 La carga de un vehículo deberá estar acomodada, sujeta y cubierta en tal forma que:
 
-No ponga en peligro la integridad física de las personas ni cause daños materiales a terceros.
+I. No ponga en peligro la integridad física de las personas ni cause daños materiales a terceros.
 
-No arrastre en la vía, ni caiga sobre ésta.
+II. No arrastre en la vía, ni caiga sobre ésta.
 
-No estorbe la visibilidad del conductor ni comprometa la estabilidad o la conducción del vehículo.
+III. No estorbe la visibilidad del conductor ni comprometa la estabilidad o la conducción del vehículo.
 
-No oculte las luces, incluidas las del frenado, las direccionales, las de posición y las de gálibo, los dispositivos reflectantes, ni las placas de circulación.
+IV. No oculte las luces, incluidas las del frenado, las direccionales, las de posición y las de gálibo, los dispositivos reflectantes, ni las placas de circulación.
 
 ###### Artículo 99.
 
@@ -1186,13 +1186,13 @@ La carga de mal olor o repugnante a la vista, debe transportarse en caja cerrada
 
 Carga sobresaliente:
 
-Queda prohibido el tránsito de vehículos con carga que sobresalga lateralmente de la carrocería.
+I. Queda prohibido el tránsito de vehículos con carga que sobresalga lateralmente de la carrocería.
 
-Sólo se permitirá carga sobresaliente por atrás a los vehículos de carga, cuando no exceda de la tercera parte de la longitud de la plataforma y a condición de que no sobrepase las dimensiones máximas reglamentarias.
+II. Sólo se permitirá carga sobresaliente por atrás a los vehículos de carga, cuando no exceda de la tercera parte de la longitud de la plataforma y a condición de que no sobrepase las dimensiones máximas reglamentarias.
 
-Se exceptúan de lo dispuesto en el párrafo anterior, los casos en que a juicio de la autoridad, se justifique la expedición de autorizaciones especiales señalándose en las mismas, las medidas de protección que deban adoptarse.
+III. Se exceptúan de lo dispuesto en el párrafo anterior, los casos en que a juicio de la autoridad, se justifique la expedición de autorizaciones especiales señalándose en las mismas, las medidas de protección que deban adoptarse.
 
-En todo caso, las cargas sobresalientes deberán ser debidamente demarcadas con banderolas rojas durante el día y lámparas rojas durante la noche.
+IV. En todo caso, las cargas sobresalientes deberán ser debidamente demarcadas con banderolas rojas durante el día y lámparas rojas durante la noche.
 
 ###### Artículo 101.
 
@@ -1240,27 +1240,27 @@ N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ART
 
 Para efectos del artículo anterior se considera:
 
-Conducción temeraria:
+I. Conducción temeraria:
 
-Conducir a exceso de velocidad en una zona escolar.
+a. Conducir a exceso de velocidad en una zona escolar.
 
-Conducir duplicando el límite de velocidad establecido.
+b. Conducir duplicando el límite de velocidad establecido.
 
-Cometer dos o más infracciones consideradas como graves, vinculadas a un mismo acto.
+c. Cometer dos o más infracciones consideradas como graves, vinculadas a un mismo acto.
 
-Conducir un vehículo de servicio público de transporte, de carga o pasaje, presentando cualquier porcentaje de alcohol en sangre o aire espirado.
+d. Conducir un vehículo de servicio público de transporte, de carga o pasaje, presentando cualquier porcentaje de alcohol en sangre o aire espirado.
 
-Conducción negligente:
+II. Conducción negligente:
 
-Conducir de noche sin luces funcionales.
+a. Conducir de noche sin luces funcionales.
 
-Conducir sin luces posteriores de frenado funcionales.
+b. Conducir sin luces posteriores de frenado funcionales.
 
-Transportar personas en la parte exterior de la carrocería.
+c. Transportar personas en la parte exterior de la carrocería.
 
-Trasportar a menores de seis años, contraviniendo lo dispuesto en el tercer párrafo del artículo 108 de la presente ley.
+d. Trasportar a menores de seis años, contraviniendo lo dispuesto en el tercer párrafo del artículo 108 de la presente ley.
 
-Conducir realizando acciones que impliquen simultáneamente la utilización de una mano y provoquen distracción visual.
+e. Conducir realizando acciones que impliquen simultáneamente la utilización de una mano y provoquen distracción visual.
 
 ###### Artículo 108.
 
@@ -1452,13 +1452,13 @@ Toda persona que conduzca una motocicleta, así como sus acompañantes, están o
 
 Todo vehículo en tránsito debe conservar su distancia, respecto al que va adelante, como a continuación se indica:
 
-Debe ir a una distancia de seguridad tal, que garantice la detención oportuna cuando el que lo precede frene intempestivamente, tomando en cuenta la velocidad, las condiciones de la vía y la del propio vehículo.
+I. Debe ir a una distancia de seguridad tal, que garantice la detención oportuna cuando el que lo precede frene intempestivamente, tomando en cuenta la velocidad, las condiciones de la vía y la del propio vehículo.
 
-Debe ir a una distancia de seguridad tal, que permita que otro vehículo que intente adelantarlo puede hacerlo sin peligro, excepto cuando a su vez trate de adelantar al que lo precede.
+II. Debe ir a una distancia de seguridad tal, que permita que otro vehículo que intente adelantarlo puede hacerlo sin peligro, excepto cuando a su vez trate de adelantar al que lo precede.
 
-Los vehículos que circulen en caravana o comboy transitarán de manera que haya espacio suficiente entre ellos, para que otro pueda ocuparlo sin peligro. Se exceptúa cuando se trate de columnas militares o cortejos fúnebres.
+III. Los vehículos que circulen en caravana o comboy transitarán de manera que haya espacio suficiente entre ellos, para que otro pueda ocuparlo sin peligro. Se exceptúa cuando se trate de columnas militares o cortejos fúnebres.
 
-Las disposiciones de las Fracciones I y II de este Artículo no se aplicarán en casos de congestionamiento de tránsito.
+IV. Las disposiciones de las Fracciones I y II de este Artículo no se aplicarán en casos de congestionamiento de tránsito.
 
 ###### Artículo 125.
 
@@ -1482,13 +1482,13 @@ En las vías de acceso controlados, se prohibe la entrada y salida de vehículos
 
 Los vehículos deberán ser conducidos por la mitad derecha de la vía, salvo los siguientes casos:
 
-Cuando adelanten a otro vehículo.
+I. Cuando adelanten a otro vehículo.
 
-Cuando la vía no tenga el ancho suficiente para dos carriles.
+II. Cuando la vía no tenga el ancho suficiente para dos carriles.
 
-Cuando la mitad derecha estuviere obstruida y fuere necesario transitar por la izquierda del centro de la vía. En este caso los conductores deberán ceder el paso a los vehículos que se acerquen en sentido opuesto.
+III. Cuando la mitad derecha estuviere obstruida y fuere necesario transitar por la izquierda del centro de la vía. En este caso los conductores deberán ceder el paso a los vehículos que se acerquen en sentido opuesto.
 
-Cuando la vía sea para el tránsito en un solo sentido.
+IV. Cuando la vía sea para el tránsito en un solo sentido.
 
 ###### Artículo 129 BIS.
 
@@ -1506,9 +1506,9 @@ Cuando un vehículo circule en una vía de 2 carriles con circulación en ambos 
 
 En vías de tres o más carriles, con circulación en ambos sentidos, ningún vehículo deberá ser conducido por el carril central, el que solamente podrá utilizarse en los siguientes casos:
 
-Para adelantar a otro vehículo, siempre y cuando el carril central esté libre de vehículos en sentido opuesto en un tramo que le permita ejecutar la maniobra con seguridad.
+I. Para adelantar a otro vehículo, siempre y cuando el carril central esté libre de vehículos en sentido opuesto en un tramo que le permita ejecutar la maniobra con seguridad.
 
-Para dar vuelta a la izquierda.
+II. Para dar vuelta a la izquierda.
 
 El carril central se reserva para circulación de vehículos considerados como de emergencia y el carril de la extrema derecha de la vía para circulación de vehículos destinados al servicio público.
 
@@ -1568,15 +1568,15 @@ Ningún conductor de vehículos deberá frenar bruscamente a menos que razones d
 
 Todo conductor que pretenda detenerse, reducir considerablemente su velocidad, hacer viraje para dar vuelta o cambiar de carril, sólo iniciará la maniobra, cuando se cerciore de que puede ejecutarla con seguridad, avisando previamente al que le siga de la siguiente manera:
 
-Para hacer alto o reducir la velocidad; en defecto de la luz de freno o para reforzar esta indicación, sacará por el lado izquierdo del vehículo el brazo extendido hacia abajo.
+I. Para hacer alto o reducir la velocidad; en defecto de la luz de freno o para reforzar esta indicación, sacará por el lado izquierdo del vehículo el brazo extendido hacia abajo.
 
-Para hacer un viraje: deberá usar la luz direccional correspondiente; en su defecto o para reforzar esta indicación, hará alguno de los siguientes ademanes:
+II. Para hacer un viraje: deberá usar la luz direccional correspondiente; en su defecto o para reforzar esta indicación, hará alguno de los siguientes ademanes:
 
 Viraje a la derecha: el brazo extendido hacia arriba, formando un ángulo de 90 grados.
 
 Viraje a la izquierda: el brazo extendido horizontalmente.
 
-Queda prohibido a los conductores hacer las indicaciones anteriores cuando no vayan a efectuar la maniobra correspondiente. En todo caso, hecho el ademán deberán hacer el viraje.
+III. Queda prohibido a los conductores hacer las indicaciones anteriores cuando no vayan a efectuar la maniobra correspondiente. En todo caso, hecho el ademán deberán hacer el viraje.
 
 En las vías públicas que comuniquen zonas urbanas con suburbanas y rurales, todo conductor para cambiar de dirección a la izquierda, deberá abandonar el arroyo de circulación hacia la derecha, a fin de que los demás vehículos continúen su tránsito, debiendo reanudar la circulación una vez que pueda hacerlo con la seguridad debida.
 
@@ -1584,29 +1584,29 @@ En las vías públicas que comuniquen zonas urbanas con suburbanas y rurales, to
 
 Para dar vuelta en una intersección, los conductores lo harán con precaución, cediendo el paso a los peatones y procediendo como sigue:
 
-Vuelta a la derecha:
+I. Vuelta a la derecha:
 
 Tanto el movimiento para colocarse en posición como la propia maniobra se harán tomando el extremo derecho del carril adyacente a la acera o a la orilla de la vía;
 
-Vuelta a la izquierda:
+II. Vuelta a la izquierda:
 
-\- En cualquier intersección donde el tránsito sea permitido en ambos sentidos en cada una de las vías que se cruzan:
+a). - En cualquier intersección donde el tránsito sea permitido en ambos sentidos en cada una de las vías que se cruzan:
 
 La aproximación del vehículo deberá hacerse sobre la mitad derecha de la vía, junto a la raya central y, después de entrar a la intersección cediendo el paso a los vehículos que circulen en sentido contrario por la vía que abandona, dará vuelta a la izquierda de tal manera que al salir de la intersección se coloque inmediatamente a la derecha de la raya central de la vía a la que se ha incorporado;
 
-\- En vías con circulación en un solo sentido:
+b). - En vías con circulación en un solo sentido:
 
 Tanto el movimiento para colocarse en posición como la vuelta, se harán tomando el extremo del carril izquierdo adyacente a la acera o a la orilla de la vía;
 
-\- De una vía de un sentido a otra de doble sentido:
+c). - De una vía de un sentido a otra de doble sentido:
 
 Se hará la aproximación tomando el extremo del carril izquierdo adyacente a la acera o a la orilla de la vía y, después de entrar a la intersección, dará vuelta a la izquierda de tal manera que al salir de aquella se coloque inmediatamente a la derecha de la raya central de la vía a la que se ha incorporado;
 
-\- Una vía de doble sentido a otra de un solo sentido:
+d). - Una vía de doble sentido a otra de un solo sentido:
 
 La aproximación deberá hacerse sobre la mitad derecha de la vía junto a la raya central y después de entrar a la intersección dará vuelta a (sic) izquierda de tal manera que al salir de aquella se coloque en el extremo del carril izquierdo adyacente a la acera o a la orilla de la vía a la que se ha incorporado.
 
-\- Cuando sea practicable, la vuelta a la izquierda deberá efectuarse dejando a la derecha el centro de la intersección.
+e). - Cuando sea practicable, la vuelta a la izquierda deberá efectuarse dejando a la derecha el centro de la intersección.
 
 ###### Artículo 143.
 
@@ -1620,39 +1620,39 @@ No se permitirá la vuelta en "U" en las arterias de tráfico intensivo.
 
 Durante la noche o cuando por las circunstancias que prevalezcan no haya suficiente visibilidad, todo vehículo deberá llevar encendidas sus lámparas de acuerdo con las reglas siguientes:
 
-Faros principales:
+I. Faros principales:
 
-\- Todo vehículo en tránsito deberá llevar encendidos los faros principales;
+a). - Todo vehículo en tránsito deberá llevar encendidos los faros principales;
 
-\- En zonas suficientemente iluminadas deberá usarse la "luz baja";
+b). - En zonas suficientemente iluminadas deberá usarse la "luz baja";
 
-\- En zonas que no estén suficientemente iluminadas deberá usarse la "luz alta", comprobando que funcionan simultáneamente la luz indicadora en el tablero;
+c). - En zonas que no estén suficientemente iluminadas deberá usarse la "luz alta", comprobando que funcionan simultáneamente la luz indicadora en el tablero;
 
-\- La "luz alta" deberá ser sustituída por la "luz baja", tan pronto como se aproxime un vehículo en sentido opuesto para evitar deslumbramiento;
+d). - La "luz alta" deberá ser sustituída por la "luz baja", tan pronto como se aproxime un vehículo en sentido opuesto para evitar deslumbramiento;
 
-\- Tampoco deberá emplearse la "luz alta" cuando se siga otro vehículo a una distancia que la haga innecesaria, para evitar deslumbrar al conductor del vehículo que le precede. Sin embargo, puede emplearse la "luz alta" alternando con la "luz baja", para anunciar la intención de adelantar, en cuyo caso el conductor del otro vehículo deberá sustituir la "luz alta" a la "luz baja" en cuanto haya sido adelantado.
+e). - Tampoco deberá emplearse la "luz alta" cuando se siga otro vehículo a una distancia que la haga innecesaria, para evitar deslumbrar al conductor del vehículo que le precede. Sin embargo, puede emplearse la "luz alta" alternando con la "luz baja", para anunciar la intención de adelantar, en cuyo caso el conductor del otro vehículo deberá sustituir la "luz alta" a la "luz baja" en cuanto haya sido adelantado.
 
-Luces de estacionamiento:
+II. Luces de estacionamiento:
 
 Deberán emplearse cuando el vehículo se encuentre parado o estacionado de acuerdo con lo dispuesto en el Artículo 65 de la presente Ley;
 
-Luces posteriores:
+III. Luces posteriores:
 
 Los conductores deberán comprobar que las luces rojas posteriores y las blancas que iluminan las placas de circulación aparecen al encender los faros principales o los de estacionamiento. Asimismo, deberán comprobar que las luces de reversa únicamente encienden cuando se está efectuando este movimiento.
 
-Los omnibuses o camiones deberán llevar encendidas las demás lámparas reglamentarias;
+IV. Los omnibuses o camiones deberán llevar encendidas las demás lámparas reglamentarias;
 
-Faros buscadores:
+V. Faros buscadores:
 
 Su empleo sólo está permitido cuando el vehículo esté parado momentáneamente y de modo que el haz luminoso no se proyecte sobre otro vehículo en circulación;
 
-Faros de niebla:
+VI. Faros de niebla:
 
 Sólo podrán encenderse cuando sea necesario por la presencia de niebla y podrá utilizarse simultáneamente con la luz baja de los faros principales;
 
-Los vehículos agrícolas y otros especiales deberán llevar encendidas las lámparas reglamentarias;
+VII. Los vehículos agrícolas y otros especiales deberán llevar encendidas las lámparas reglamentarias;
 
-Queda prohibido el empleo de luces rojas visibles por el frente del vehículo y luces blancas visibles por atrás excepto las que iluminan la placa de identificación o la de reversa.
+VIII. Queda prohibido el empleo de luces rojas visibles por el frente del vehículo y luces blancas visibles por atrás excepto las que iluminan la placa de identificación o la de reversa.
 
 ###### Artículo 145.
 
@@ -1694,31 +1694,31 @@ Queda prohibido invadir un carril de sentido opuesto a la circulación, para reb
 
 El conductor de un vehículo que circule en el mismo sentido que otro, por una vía de 2 carriles y circulación en ambos sentidos, podrán rebasarlo por la izquierda sujetándose a las reglas siguientes:
 
-Deberá anunciar su intención con luz direccional y además, con señal audible durante el día y cambio de luces durante la noche; lo pasará por la izquierda a una distancia segura y tratará de volver al carril de la derecha tan pronto como le sea posible, pero hasta alcanzar una distancia razonable y sin obstruir la marcha del vehículo rebasado;
+I. Deberá anunciar su intención con luz direccional y además, con señal audible durante el día y cambio de luces durante la noche; lo pasará por la izquierda a una distancia segura y tratará de volver al carril de la derecha tan pronto como le sea posible, pero hasta alcanzar una distancia razonable y sin obstruir la marcha del vehículo rebasado;
 
-Sin perjuicio de lo dispuesto en la Fracción anterior, todo conductor debe, antes de efectuar un rebase, cerciorarse de que ningún conductor que le siga ha iniciado la misma maniobra.
+II. Sin perjuicio de lo dispuesto en la Fracción anterior, todo conductor debe, antes de efectuar un rebase, cerciorarse de que ningún conductor que le siga ha iniciado la misma maniobra.
 
-El conductor de un vehículo que vaya a ser rebasado por la izquierda, deberá tomar su extrema derecha en favor del vehículo que lo rebasa ya sea por habérselo anunciado con señal audible, luz direccional o cambio de luces o por haber advertido su intención y no podrá aumentar la velocidad en su vehículo hasta que haya sido completamente rebasado por el vehículo que lo pasó.
+III. El conductor de un vehículo que vaya a ser rebasado por la izquierda, deberá tomar su extrema derecha en favor del vehículo que lo rebasa ya sea por habérselo anunciado con señal audible, luz direccional o cambio de luces o por haber advertido su intención y no podrá aumentar la velocidad en su vehículo hasta que haya sido completamente rebasado por el vehículo que lo pasó.
 
 Cuando la anchura insuficiente de la superficie de rodamiento, su perfil o su estado, no permitan, teniendo en cuenta la densidad de la circulación en sentido contrario, rebasar con facilidad y sin peligro de un vehículo lento, de grandes dimensiones u obligado a respetar un límite de velocidad, el conductor de este último vehículo deberá aminorar su marcha y, si fuera necesario apartarse cuanto antes para dejar paso a los vehículos que le siguen;
 
-Ningún vehículo deberá ser conducido por el carril a la izquierda del centro de la vía para rebasar a otro, excepto cuando el carril de la izquierda ofrezca clara visibilidad y esté libre de tránsito proveniente del sentido opuesto, en una longitud suficiente que permita la maniobra de rebasar sin impedir la marcha normal del vehículo que pudiera venir en sentido opuesto al del vehículo que se pretenda rebasar. Bajo estas condiciones, el vehículo que rebasare a otro, deberá volver al carril de la derecha tan pronto como le sea posible, a una distancia razonable y sin obstruir la marcha del vehículo rebasado.
+IV. Ningún vehículo deberá ser conducido por el carril a la izquierda del centro de la vía para rebasar a otro, excepto cuando el carril de la izquierda ofrezca clara visibilidad y esté libre de tránsito proveniente del sentido opuesto, en una longitud suficiente que permita la maniobra de rebasar sin impedir la marcha normal del vehículo que pudiera venir en sentido opuesto al del vehículo que se pretenda rebasar. Bajo estas condiciones, el vehículo que rebasare a otro, deberá volver al carril de la derecha tan pronto como le sea posible, a una distancia razonable y sin obstruir la marcha del vehículo rebasado.
 
 ###### Artículo 153.
 
 Ningún vehículo podrá rebasar a otro por la izquierda del centro de la vía de 2 carriles en circulación en ambos en las condiciones siguientes:
 
-Cuando el vehículo esté subiendo una pendiente o entre en una curva, donde el conductor tenga obstruída la visibilidad en una distancia que signifique un riesgo si viniere otro vehículo en sentido opuesto;
+I. Cuando el vehículo esté subiendo una pendiente o entre en una curva, donde el conductor tenga obstruída la visibilidad en una distancia que signifique un riesgo si viniere otro vehículo en sentido opuesto;
 
-Cuando el vehículo llegue a una distancia de cualquier intersección o de un crucero de ferrocarril, de un puente, túnel, o paso de desnivel, que signifique riesgo.
+II. Cuando el vehículo llegue a una distancia de cualquier intersección o de un crucero de ferrocarril, de un puente, túnel, o paso de desnivel, que signifique riesgo.
 
 ###### Artículo 154.
 
 El conductor de un vehículo podrá rebasar por la derecha a otro que transite en el mismo sentido, sólo en los siguientes casos y extremando las precauciones:
 
-Cuando el vehículo alcanzado esté a punto de dar vuelta a la izquierda;
+I. Cuando el vehículo alcanzado esté a punto de dar vuelta a la izquierda;
 
-En vías de 2 o más carriles que tengan el mismo sentido.
+II. En vías de 2 o más carriles que tengan el mismo sentido.
 
 ###### Artículo 155.
 
@@ -1734,7 +1734,7 @@ No será considerado como rebase, cuando cubiertos todos los carriles de circula
 
 Cuando se estaciona un vehículo deberán observarse las siguientes reglas:
 
-El vehículo deberá quedar orientado en el sentido de circulación, con las ruedas paralelas a la orilla de la vía excepto cuando se disponga el estacionamiento en ángulo.
+I. El vehículo deberá quedar orientado en el sentido de circulación, con las ruedas paralelas a la orilla de la vía excepto cuando se disponga el estacionamiento en ángulo.
 
 1.- En zonas urbanas, las ruedas contiguas a la acera deberán quedar a no más de 30 centímetros de ésta.
 
@@ -1748,7 +1748,7 @@ N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE A
 
 *REFORMADA, B.O. 21 DE NOVIEMBRE DE 2013*
 
-Cuando el conductor se retire del vehículo, apagará el encendido del motor, recogerá la llave, aplicará el freno de estacionamiento, cerrará las puertas con llave y no dejará sin supervisión de un adulto, a personas menores de 8 años de edad o personas con limitaciones en sus capacidades mentales en el interior del vehículo ni animales.
+II. Cuando el conductor se retire del vehículo, apagará el encendido del motor, recogerá la llave, aplicará el freno de estacionamiento, cerrará las puertas con llave y no dejará sin supervisión de un adulto, a personas menores de 8 años de edad o personas con limitaciones en sus capacidades mentales en el interior del vehículo ni animales.
 
 ###### Artículo 158.
 
@@ -1762,13 +1762,13 @@ Todo conductor, al alcanzar o encontrar un vehículo de transporte escolar deten
 
 El conductor que por causa de fuerza mayor tuviere que parar en la superficie de rodamiento de una carretera, lo hará procurando ocupar el mínimo posible de dicha superficie dejando una distancia de visibilidad suficiente en ambos sentidos. De inmediato colocará sobre la vía los dispositivos de advertencia reglamentarios como a continuación se indica:
 
-Si la vía es de un solo sentido, se colocará un dispositivo a 30.00 metros hacia atrás, en el centro del carril que ocupa el vehículo.
+I. Si la vía es de un solo sentido, se colocará un dispositivo a 30.00 metros hacia atrás, en el centro del carril que ocupa el vehículo.
 
-Si la vía es de circulación en ambos sentidos, se colocará, además, otro dispositivo a 30.00 metros hacia adelante, en el centro del carril que ocupa el vehículo.
+II. Si la vía es de circulación en ambos sentidos, se colocará, además, otro dispositivo a 30.00 metros hacia adelante, en el centro del carril que ocupa el vehículo.
 
-Si el vehículo tiene más de 2.00 metros de ancho, deberá colocarse atrás un dispositivo adicional a no menos de 3.00 metros del vehículo y a una distancia tal de la orilla derecha de la superficie de rodamiento que indique la parte que de ésta esté ocupando el vehículo.
+III. Si el vehículo tiene más de 2.00 metros de ancho, deberá colocarse atrás un dispositivo adicional a no menos de 3.00 metros del vehículo y a una distancia tal de la orilla derecha de la superficie de rodamiento que indique la parte que de ésta esté ocupando el vehículo.
 
-Cuando no hubiere sido posible estacionarse a más de 150.00 metros de una curva, cima o cualquiera otra obstrucción para la visibilidad, el dispositivo de advertencia hacia la curva, u obstrucción se colocará a una distancia de 30.00 a 150.00 metros del vehículo, de modo que advierta a los demás conductores del peligro.
+IV. Cuando no hubiere sido posible estacionarse a más de 150.00 metros de una curva, cima o cualquiera otra obstrucción para la visibilidad, el dispositivo de advertencia hacia la curva, u obstrucción se colocará a una distancia de 30.00 a 150.00 metros del vehículo, de modo que advierta a los demás conductores del peligro.
 
 De día deberá usarse las banderolas o su equivalente.
 
@@ -1782,53 +1782,53 @@ Las mismas reglas señaladas en el artículo anterior deben observar los conduct
 
 Ninguna persona estacionará un vehículo en los siguientes lugares:
 
-Sobre la acera.
+I. Sobre la acera.
 
-Al lado de un vehículo estacionado a la orilla de la vía.
+II. Al lado de un vehículo estacionado a la orilla de la vía.
 
-Frente a una entrada de vehículos.
+III. Frente a una entrada de vehículos.
 
-Entre una zona de seguridad y la acera adyacente o a menos de 10.00 metros atrás o adelante de ese lugar.
+IV. Entre una zona de seguridad y la acera adyacente o a menos de 10.00 metros atrás o adelante de ese lugar.
 
-A menos de 5.00 metros atrás o adelante de un hidrante.
+V. A menos de 5.00 metros atrás o adelante de un hidrante.
 
-A menos de 5.00 metros de la entrada de una estación de bomberos o en la orilla opuesta a menos de 25.00 metros.
+VI. A menos de 5.00 metros de la entrada de una estación de bomberos o en la orilla opuesta a menos de 25.00 metros.
 
-A menos de 10.00 metros antes de una señal de alto o semáforo.
+VII. A menos de 10.00 metros antes de una señal de alto o semáforo.
 
-En una zona de cruce de peatones o a menos de 5.00 metros de ella.
+VIII. En una zona de cruce de peatones o a menos de 5.00 metros de ella.
 
-En una zona de parada de vehículos de servicio público de pasajeros o a menos de 5.00 metros de ella.
+IX. En una zona de parada de vehículos de servicio público de pasajeros o a menos de 5.00 metros de ella.
 
-En una intersección o a menos de 5.00 metros de la misma.
+X. En una intersección o a menos de 5.00 metros de la misma.
 
-Frente a una vía de acceso.
+XI. Frente a una vía de acceso.
 
-En los lugares en los que, al estacionarse el vehículo, se impida a los usuarios la visibilidad de las señales de la carretera.
+XII. En los lugares en los que, al estacionarse el vehículo, se impida a los usuarios la visibilidad de las señales de la carretera.
 
-Junto a una excavación u obstáculo de tal modo que al hacerlo dificulte el tránsito.
+XIII. Junto a una excavación u obstáculo de tal modo que al hacerlo dificulte el tránsito.
 
-Sobre cualquier puente u otra estructura elevada de una carretera o en el interior de un túnel.
+XIV. Sobre cualquier puente u otra estructura elevada de una carretera o en el interior de un túnel.
 
-Sobre una vía férrea, o tan cerca de ella que constituya un riesgo.
+XV. Sobre una vía férrea, o tan cerca de ella que constituya un riesgo.
 
-A menos de 5.00 metros del riel más cercano de un cruce ferroviario.
+XVI. A menos de 5.00 metros del riel más cercano de un cruce ferroviario.
 
-A menos de 50.00 metros de un vehículo estacionado en el lado opuesto de una carretera de 2 carriles con circulación de doble sentido.
+XVII. A menos de 50.00 metros de un vehículo estacionado en el lado opuesto de una carretera de 2 carriles con circulación de doble sentido.
 
-A menos de 150.00 metros de una curva o cima.
+XVIII. A menos de 150.00 metros de una curva o cima.
 
-Frente a las puertas de escuelas, hospitales, hoteles, centros de espectáculos, iglesias, zonas peligrosas y otras zonas generadoras de público.
+XIX. Frente a las puertas de escuelas, hospitales, hoteles, centros de espectáculos, iglesias, zonas peligrosas y otras zonas generadoras de público.
 
-Sobre los carriles de las vías públicas que conforme a las políticas de vialidad dictadas en los términos de la Fracción IV del Artículo 4o. de esta Ley sean consideradas como rápidas.
+XX. Sobre los carriles de las vías públicas que conforme a las políticas de vialidad dictadas en los términos de la Fracción IV del Artículo 4o. de esta Ley sean consideradas como rápidas.
 
-En las calles de un solo sentido, salvo cuando el Ayuntamiento, conforme a las políticas de vialidad, lo autorice.
+XXI. En las calles de un solo sentido, salvo cuando el Ayuntamiento, conforme a las políticas de vialidad, lo autorice.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADA, B.O. 21 DE NOVIEMBRE DE 2013*
 
-En zonas exclusivas para personas con algún tipo de discapacidad.
+XXII. En zonas exclusivas para personas con algún tipo de discapacidad.
 
 ###### Artículo 163.
 
@@ -1854,19 +1854,19 @@ Todo conductor al aproximarse a un cruce de ferrocarril, deberá hacerlo a veloc
 
 Es obligación de parar antes de un cruce de ferrocarril; el conductor que se aproxime a un cruce ferroviario deberá, en los siguientes casos, detenerse a una distancia no menor de 5.00 metros del riel más cercano y no reanudará su marcha, hasta que pueda hacerlo con seguridad:
 
-\- Cuando haya una señal mecánica o eléctrica que dé aviso de que se acerca un tren.
+a). - Cuando haya una señal mecánica o eléctrica que dé aviso de que se acerca un tren.
 
-\- Cuando una barrera se baje o un banderero haga señal de alto.
+b). - Cuando una barrera se baje o un banderero haga señal de alto.
 
 Ningún conductor deberá franquear una barrera de cruce de ferrocarril mientras esté cerrado o en proceso de cerrarse.
 
-\- Cuando un tren en marcha se encuentre aproximadamente a 500.00 metros de cruce, emita una señal audible y, a causa de su velocidad, constituya un riesgo.
+c). - Cuando un tren en marcha se encuentre aproximadamente a 500.00 metros de cruce, emita una señal audible y, a causa de su velocidad, constituya un riesgo.
 
-\- Cuando haya obstrucciones que impidan ver si se aproxima un tren.
+d). - Cuando haya obstrucciones que impidan ver si se aproxima un tren.
 
-\- Cuando haya una señal de alto.
+e). - Cuando haya una señal de alto.
 
-\- Cuando el vehículo que conduzca sea de servicio público o privado de pasajeros, o cuando transporte substancias explosivas o inflamables. En este caso, deberá proseguir de modo que no tenga que hacer cambio de velocidad al cruzar los rieles.
+f). - Cuando el vehículo que conduzca sea de servicio público o privado de pasajeros, o cuando transporte substancias explosivas o inflamables. En este caso, deberá proseguir de modo que no tenga que hacer cambio de velocidad al cruzar los rieles.
 
 ###### Artículo 169.
 
@@ -1888,19 +1888,19 @@ Es obligación de las instituciones públicas, contar con la infraestructura nec
 
 Los conductores de vehículos de emergencia pueden hacer uso de los siguientes privilegios:
 
-Estacionarse o detenerse en contra de las reglas de tránsito.
+I. Estacionarse o detenerse en contra de las reglas de tránsito.
 
-Pasarse la luz roja de los semáforos o señales de alto, pero tomando la precaución de reducir la velocidad.
+II. Pasarse la luz roja de los semáforos o señales de alto, pero tomando la precaución de reducir la velocidad.
 
-Exceder los límites de velocidad.
+III. Exceder los límites de velocidad.
 
-Desatender las indicaciones relativas a las vueltas en determinada dirección.
+IV. Desatender las indicaciones relativas a las vueltas en determinada dirección.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADA, B.O. 21 DE NOVIEMBRE DE 2013*
 
-Hacer uso de instrumentos de comunicación al conducir.
+V. Hacer uso de instrumentos de comunicación al conducir.
 
 ###### Artículo 172.
 
@@ -2040,33 +2040,33 @@ Queda prohibida la colocación de placas, carteles, marcas o instalaciones que p
 
 Cuando el tránsito sea dirigido por policías y sean fácilmente visibles a distancia, tanto de noche como de día, éstos lo harán a base de ademanes combinados con toques de silbato reglamentario, en la siguiente forma:
 
-El frente o la espalda del policía:
+I. El frente o la espalda del policía:
 
-\- Indica a los conductores que deben detenerse antes de entrar en la zona de cruce de peatones; en defecto de ésta antes de entrar en la intersección.
+a). - Indica a los conductores que deben detenerse antes de entrar en la zona de cruce de peatones; en defecto de ésta antes de entrar en la intersección.
 
-\- Indica a los peatones que deben abstenerse de cruzar la vía.
+b). - Indica a los peatones que deben abstenerse de cruzar la vía.
 
-Los costados del policía:
+II. Los costados del policía:
 
-\- Indica a los conductores que pueden seguir de frente o dar vuelta a la derecha, si no existe prohibición en contrario. También indica vuelta a la izquierda en vías de un solo sentido, cuando dicha vuelta esté permitida.
+a). - Indica a los conductores que pueden seguir de frente o dar vuelta a la derecha, si no existe prohibición en contrario. También indica vuelta a la izquierda en vías de un solo sentido, cuando dicha vuelta esté permitida.
 
-\- Indica a los peatones que pueden cruzar la vía.
+b). - Indica a los peatones que pueden cruzar la vía.
 
-Cuando el policía se encuentre en posición de "siga" y levante un brazo horizontalmente con la mano extendida hacia arriba del lado de donde procede la circulación, o ambos, si éste se verifica en dos sentidos:
+III. Cuando el policía se encuentre en posición de "siga" y levante un brazo horizontalmente con la mano extendida hacia arriba del lado de donde procede la circulación, o ambos, si éste se verifica en dos sentidos:
 
-\- Advierte a los conductores que está a punto de hacerse el cambio de "siga" a "alto" y que deben tomar sus precauciones.
+a). - Advierte a los conductores que está a punto de hacerse el cambio de "siga" a "alto" y que deben tomar sus precauciones.
 
-\- Indica a los peatones que deben abstenerse de iniciar el cruce.
+b). - Indica a los peatones que deben abstenerse de iniciar el cruce.
 
-Cuando el policía haga el ademán de "preventiva" con un brazo y de "siga" con el otro:
+IV. Cuando el policía haga el ademán de "preventiva" con un brazo y de "siga" con el otro:
 
-\- Advierte a unos que deben detener la marcha y a otros que pueden continuar en el sentido que indica el ademán.
+a). - Advierte a unos que deben detener la marcha y a otros que pueden continuar en el sentido que indica el ademán.
 
-Cuando el policía levante el brazo derecho en posición vertical:
+V. Cuando el policía levante el brazo derecho en posición vertical:
 
-Indica a los conductores y peatones una situación de emergencia, motivada por la aproximación de vehículos de emergencia o algún otro servicio especial y que por lo tanto, deben despejar la vía e impedir su cruce.
+a) Indica a los conductores y peatones una situación de emergencia, motivada por la aproximación de vehículos de emergencia o algún otro servicio especial y que por lo tanto, deben despejar la vía e impedir su cruce.
 
-Al hacer las señales a que se refieren las anteriores fracciones, los policías emplearán toques de silbato en la siguiente forma: ALTO, un toque corto; ADELANTE, dos toques cortos; PREVENTIVA, un toque largo; ALTO GENERAL, tres toques largos. En los casos de congestionamiento de vehículos, darán una serie de toques cortos a fin de activar el tránsito.
+VI. Al hacer las señales a que se refieren las anteriores fracciones, los policías emplearán toques de silbato en la siguiente forma: ALTO, un toque corto; ADELANTE, dos toques cortos; PREVENTIVA, un toque largo; ALTO GENERAL, tres toques largos. En los casos de congestionamiento de vehículos, darán una serie de toques cortos a fin de activar el tránsito.
 
 ###### Artículo 196.
 
@@ -2074,9 +2074,9 @@ Cuando los policías encargados de dirigir el tránsito no sean claramente visib
 
 Las posiciones del policía son las indicadas en el Artículo anterior y la linterna indicará:
 
-\- Con movimiento pendular por el frente del policía indica Alto a los vehículos que circulen en dirección transversal a dicho movimiento y Siga a los que circulen en la misma dirección del movimiento.
+a). - Con movimiento pendular por el frente del policía indica Alto a los vehículos que circulen en dirección transversal a dicho movimiento y Siga a los que circulen en la misma dirección del movimiento.
 
-\- La lámpara sostenida con el brazo extendido hacia ella, en posición fija es indicación preventiva.
+b). - La lámpara sostenida con el brazo extendido hacia ella, en posición fija es indicación preventiva.
 
 ##### Sección III · SEÑALES
 
@@ -2086,17 +2086,17 @@ Las señales gráficas se clasifican en: PREVENTIVAS, RESTRICTIVAS e INFORMATIVA
 
 Las señales se aplican a toda la superficie de rodamiento, no obstante, su aplicación podrá limitarse a uno o más carriles demarcados mediante rayas longitudinales o suspendiendo las señales sobre el carril en que se aplica.
 
-SEÑALES PREVENTIVAS.- Tienen por objeto advertir la existencia y naturaleza de un riesgo en el camino, son tableros de forma cuadrada, colocados con una de sus diagonales verticalmente, pintados de amarillo, con símbolos, caracteres y filete en negro. Entre otras, las gráficas de la Tabla número 1.
+I. SEÑALES PREVENTIVAS.- Tienen por objeto advertir la existencia y naturaleza de un riesgo en el camino, son tableros de forma cuadrada, colocados con una de sus diagonales verticalmente, pintados de amarillo, con símbolos, caracteres y filete en negro. Entre otras, las gráficas de la Tabla número 1.
 
-SEÑALES RESTRICTIVAS.- Tienen por objeto indicar la existencia de ciertas limitaciones o prohibiciones que regulan el tránsito. A excepción de las de Alto y Ceda el Paso, son tableros de forma circular pintados de color blanco y letras, números y símbolos de color negro inscritos en un anillo de color rojo. Entre otras, las gráficas de la Tabla número 2.
+II. SEÑALES RESTRICTIVAS.- Tienen por objeto indicar la existencia de ciertas limitaciones o prohibiciones que regulan el tránsito. A excepción de las de Alto y Ceda el Paso, son tableros de forma circular pintados de color blanco y letras, números y símbolos de color negro inscritos en un anillo de color rojo. Entre otras, las gráficas de la Tabla número 2.
 
 Cuando indican una prohibición, la señal lleva una franja diametral, inclinada a 45 grados bajando hacia la derecha:
 
-La señal "ALTO" es de forma octagonal, pintada de rojo, con letras y filetes blancos.
+a) La señal "ALTO" es de forma octagonal, pintada de rojo, con letras y filetes blancos.
 
 El conductor que se acerque a una señal de "ALTO", deberá detener la marcha antes de entrar en la zona de peatones; en defecto de ésta, antes de entrar a la intersección; podrá proseguir después de ceder el paso a cualquier vehículo que se acerque de modo que represente un riesgo.
 
-La señal de "CEDA EL PASO" tiene forma de triángulo equilátero, con un vértice hacia abajo, pintado de blanco, franja perimetral roja y leyenda negra.
+b) La señal de "CEDA EL PASO" tiene forma de triángulo equilátero, con un vértice hacia abajo, pintado de blanco, franja perimetral roja y leyenda negra.
 
 El conductor que se aproxime a una señal de "CEDA EL PASO", deberá disminuir la velocidad o detenerse, si es necesario, para ceder el paso a cualquier vehículo que se acerque de modo que represente un riesgo.
 
@@ -2104,23 +2104,23 @@ N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE INCISO, VÉASE ARTÍC
 
 *REFORMADO, B.O. 21 DE NOVIEMBRE DE 2013*
 
-Señal indicativa de zona exclusiva para personas con algún tipo de discapacidad, consistente en señal de fondo azul y silueta blanca.
+c) Señal indicativa de zona exclusiva para personas con algún tipo de discapacidad, consistente en señal de fondo azul y silueta blanca.
 
-SEÑALES INFORMATIVAS.- Tienen por objeto guiar al usuario a lo largo de su ruta e informarle sobre las calles o caminos que encuentre y los nombres de poblaciones, lugares de interés y sus distancias. Entre otras, Tabla número 3. Se dividen en cuatro grupos:
+III. SEÑALES INFORMATIVAS.- Tienen por objeto guiar al usuario a lo largo de su ruta e informarle sobre las calles o caminos que encuentre y los nombres de poblaciones, lugares de interés y sus distancias. Entre otras, Tabla número 3. Se dividen en cuatro grupos:
 
-De identificación de la carretera.
+a) De identificación de la carretera.
 
 Indican los caminos según el número que les haya sido asignado. Tienen forma de escudo, se usan flechas complementarias para indicar la dirección que sigue el camino. Su color es blanco con caracteres, símbolos y filetes negros.
 
-(sic) De destino.
+d) (sic) De destino.
 
 Indican las vías que pueden seguirse para llevar a determinados lugares y en algunos casos las distancias a que estos se encuentran. Son de forma rectangular con su mayor dimensión, horizontal de color blanco, con caracteres, símbolos y filetes negros. A excepción de las elevadas que son verdes con caracteres, símbolos y filetes blancos.
 
-De servicio.
+c) De servicio.
 
 Indican los lugares donde pueden obtenerse ciertos servicios. Tienen forma rectangular con la mayor dimensión vertical, su color azul y símbolo negro dentro de un cuadro blanco, excepto la señal "PUESTO DE SOCORRO", que lleva símbolo rojo. Además, pueden llevar caracteres o flechas; éstas son de color blanco.
 
-De información general.
+d) De información general.
 
 Indican lugares, nombres de calles y avenidas, sentidos de circulación de tránsito de vehículos, límites del Municipio y Entidades, postes de kilometraje y otros.
 
@@ -2302,15 +2302,15 @@ SI-20 La señal de MONTAJE TUBULAR se usará en zona urbana y representa un sist
 
 SI-21 Las SEÑALES ELEVADAS se emplearan cuando se estima que las señales laterales no son debidamente eficientes:
 
-Cuando se desea controlar el tránsito en determinado carril.
+a) Cuando se desea controlar el tránsito en determinado carril.
 
-En arterias de dos ó más carriles en un solo sentido con alto volumen de tránsito.
+b) En arterias de dos ó más carriles en un solo sentido con alto volumen de tránsito.
 
-En vías de alta velocidad, en donde no haya espacio para el señalamiento a los lados ó bien, donde la iluminación de la zona lo hagan poco efectivo.
+c) En vías de alta velocidad, en donde no haya espacio para el señalamiento a los lados ó bien, donde la iluminación de la zona lo hagan poco efectivo.
 
-En las intersecciones de caminos importantes.
+d) En las intersecciones de caminos importantes.
 
-En autopistas, en entronques con otras carreteras.
+e) En autopistas, en entronques con otras carreteras.
 
 SI-22 Las señales NOMENCLATURA con los nombres de calles y avenidas, serán colocadas por las autoridades locales.
 
@@ -2358,61 +2358,61 @@ SI-41 La señal CAMPAMENTO se usará para informar a los excursionistas la exist
 
 Las marcas son rayas, símbolos de color blanco, que se pintan y colocan sobre el pavimento, estructuras, guarniciones u objetos dentro o adyacentes a las vías de circulación, a fin de indicar ciertos riesgos, regular o canalizar el tránsito o complementar las indicaciones de otras señales.
 
-Marcas en el pavimento.
+I. Marcas en el pavimento.
 
-Rayas longitudinales. Delimitan los carriles de circulación y guía a los conductores dentro de los mismos.
+a) Rayas longitudinales. Delimitan los carriles de circulación y guía a los conductores dentro de los mismos.
 
-Raya longitudinal continua sencilla, no debe ser rebasada.
+b) Raya longitudinal continua sencilla, no debe ser rebasada.
 
-Raya longitudinal discontinua sencilla, puede ser rebasada para cambiar de carril o adelantar otros vehículos si las condiciones del tráfico lo permiten.
+c) Raya longitudinal discontinua sencilla, puede ser rebasada para cambiar de carril o adelantar otros vehículos si las condiciones del tráfico lo permiten.
 
-Rayas longitudinales dobles, una continua y otra discontinua. Conservan la significación de la más próxima al vehículo al tiempo de iniciar la maniobra. No deben ser rebasadas, si la línea continua está al lado del vehículo.
+d) Rayas longitudinales dobles, una continua y otra discontinua. Conservan la significación de la más próxima al vehículo al tiempo de iniciar la maniobra. No deben ser rebasadas, si la línea continua está al lado del vehículo.
 
 En caso contrario, pueden ser rebasadas sólo durante el tiempo que dure la maniobra.
 
-Rayas transversales. Indican el límite de parada de los vehículos o delimitan la zona de cruce de peatones. No deben ser rebasadas mientras subsista el motivo de la detención del vehículo. En cualquier caso, los cruces de peatones protegidos por estas rayas deberán franquearse con precaución.
+e) Rayas transversales. Indican el límite de parada de los vehículos o delimitan la zona de cruce de peatones. No deben ser rebasadas mientras subsista el motivo de la detención del vehículo. En cualquier caso, los cruces de peatones protegidos por estas rayas deberán franquearse con precaución.
 
-Rayas oblicuas. Advierten la proximidad de un obstáculo y los conductores deben extremar sus precauciones.
+f) Rayas oblicuas. Advierten la proximidad de un obstáculo y los conductores deben extremar sus precauciones.
 
-Rayas para estacionamiento. Delimitan los espacios donde es permitido el estacionamiento.
+g) Rayas para estacionamiento. Delimitan los espacios donde es permitido el estacionamiento.
 
-Marcas en guarniciones.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE INCISO, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
-*REFORMADO, B.O. 21 DE NOVIEMBRE DE 2013*
-
-Guarniciones pintadas de rojo: Indican estacionamiento prohibido.
+II. Marcas en guarniciones.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE INCISO, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *REFORMADO, B.O. 21 DE NOVIEMBRE DE 2013*
 
-Guarniciones pintadas de amarillo: Indican estacionamiento exclusivo.
+a) Guarniciones pintadas de rojo: Indican estacionamiento prohibido.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE INCISO, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *REFORMADO, B.O. 21 DE NOVIEMBRE DE 2013*
 
-Guarniciones pintadas de blanco o sin pintar: Indican estacionamiento permitido.
+b) Guarniciones pintadas de amarillo: Indican estacionamiento exclusivo.
+
+N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE INCISO, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+
+*REFORMADO, B.O. 21 DE NOVIEMBRE DE 2013*
+
+c) Guarniciones pintadas de blanco o sin pintar: Indican estacionamiento permitido.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE INCISO, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *REFORMADO [N. DE E. ADICIONADO], B.O. 21 DE NOVIEMBRE DE 2013*
 
-Guarniciones pintadas de azul: Indican estacionamiento exclusivo para personas con algún tipo de discapacidad.
+d) Guarniciones pintadas de azul: Indican estacionamiento exclusivo para personas con algún tipo de discapacidad.
 
-Letras y símbolos.
+III. Letras y símbolos.
 
-Cruce de ferrocarril el símbolo "FXC" advierte la proximidad de un cruce de ferrocarril.
+a) Cruce de ferrocarril el símbolo "FXC" advierte la proximidad de un cruce de ferrocarril.
 
-Para uso de carriles direccionales en intersecciones. Indican al conductor el carril que debe tomar al aproximarse a una intersección según la dirección que pretenda seguir. Cuando un vehículo tome ese carril, estará obligado a continuar en la dirección indicada por las marcas.
+b) Para uso de carriles direccionales en intersecciones. Indican al conductor el carril que debe tomar al aproximarse a una intersección según la dirección que pretenda seguir. Cuando un vehículo tome ese carril, estará obligado a continuar en la dirección indicada por las marcas.
 
-Marcas en obstáculos.
+IV. Marcas en obstáculos.
 
-Indicadores de peligro. Advierten a los conductores la presencia de obstáculos y son tableros con franjas oblicuas de color blanco y negro alteradas. Las franjas pueden estar pintadas directamente sobre el obstáculo.
+a) Indicadores de peligro. Advierten a los conductores la presencia de obstáculos y son tableros con franjas oblicuas de color blanco y negro alteradas. Las franjas pueden estar pintadas directamente sobre el obstáculo.
 
-Indicadores de alineamiento o fantasmas. Son postes cortos de color blanco y material reflectante. Delinean la orilla de los acotamientos.
+b) Indicadores de alineamiento o fantasmas. Son postes cortos de color blanco y material reflectante. Delinean la orilla de los acotamientos.
 
 ##### Sección V · ISLETAS
 
@@ -2442,9 +2442,9 @@ Consisten, desde un simple abanderamiento, señales manuales con bandera roja, b
 
 Las señales manuales con bandera roja indican:
 
-SEÑAL DE ALTO.- La bandera sostenida en posición fija con el brazo horizontal.
+a) SEÑAL DE ALTO.- La bandera sostenida en posición fija con el brazo horizontal.
 
-SIGA CON PRECAUCION.- La bandera sostenida en posición fija con el brazo extendido hacia abajo y moviendo el otro brazo en el sentido de la circulación.
+b) SIGA CON PRECAUCION.- La bandera sostenida en posición fija con el brazo extendido hacia abajo y moviendo el otro brazo en el sentido de la circulación.
 
 ##### Sección IX · SEMAFOROS
 
@@ -2456,13 +2456,13 @@ Los lentes de los semáforos estarán dispuestos verticalmente en el siguiente o
 
 Dichas luces indican a los conductores y peatones que las observen de frente, que deben obedecerlas en los siguientes términos:
 
-Luz roja fija y sola "ALTO".
+I. Luz roja fija y sola "ALTO".
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *REFORMADO PRIMER PÁRRAFO, B.O. 21 DE NOVIEMBRE DE 2013*
 
-\- El tránsito vehicular deberá detenerse antes de entrar en la zona de peatones; en defecto de ésta, antes de entrar en la intersección. Los vehículos no deberán seguir de frente ni dar vuelta a la izquierda, a menos que una señal permita dichas maniobras.
+a). - El tránsito vehicular deberá detenerse antes de entrar en la zona de peatones; en defecto de ésta, antes de entrar en la intersección. Los vehículos no deberán seguir de frente ni dar vuelta a la izquierda, a menos que una señal permita dichas maniobras.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
@@ -2470,33 +2470,33 @@ N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ART�
 
 La vuelta a la derecha en rojo será permitida después de detener totalmente su marcha, cediendo el paso a cualquier vehículo o peatón que pueda representar un riesgo.
 
-Los peatones deberán abstenerse de cruzar la vía.
+b) Los peatones deberán abstenerse de cruzar la vía.
 
-Luz ámbar fija "PREVENTIVA".
+II. Luz ámbar fija "PREVENTIVA".
 
-Advierten a los conductores que está a punto de aparecer la luz roja y deben tomar las precauciones necesarias.
+a) Advierten a los conductores que está a punto de aparecer la luz roja y deben tomar las precauciones necesarias.
 
-Los peatones son advertidos de que no les queda tiempo suficiente para cruzar la vía, antes que aparezca la luz roja y debe abstenerse de iniciar el cruce.
+b) Los peatones son advertidos de que no les queda tiempo suficiente para cruzar la vía, antes que aparezca la luz roja y debe abstenerse de iniciar el cruce.
 
-Luz verde "SIGA".
+III. Luz verde "SIGA".
 
-Los vehículos deberán seguir de frente o dar vuelta a la derecha o a la izquierda a menos que una señal prohiba dicha maniobra.
+a) Los vehículos deberán seguir de frente o dar vuelta a la derecha o a la izquierda a menos que una señal prohiba dicha maniobra.
 
-Los peatones podrán cruzar la vía.
+b) Los peatones podrán cruzar la vía.
 
-Flecha verde sola en combinación con otra luz.
+IV. Flecha verde sola en combinación con otra luz.
 
-Los vehículos deberán continuar la marcha en la dirección marcada por la flecha o hacer cualquier movimiento permitido por otras indicaciones simultáneas.
+a) Los vehículos deberán continuar la marcha en la dirección marcada por la flecha o hacer cualquier movimiento permitido por otras indicaciones simultáneas.
 
-Cuando la flecha aparezca en combinación con otra luz, los peatones obedecerán la indicación de dicha luz.
+b) Cuando la flecha aparezca en combinación con otra luz, los peatones obedecerán la indicación de dicha luz.
 
-Cuando la flecha aparezca sola y en posición vertical los peatones podrán cruzar la vía.
+c) Cuando la flecha aparezca sola y en posición vertical los peatones podrán cruzar la vía.
 
-Luz roja intermitente.
+V. Luz roja intermitente.
 
 El tránsito vehicular frente a la luz roja intermitente deberá detenerse antes de entrar en la zona de peatones, en defecto de ésta, antes de la intersección, y podrá continuar la marcha después de cerciorarse de que no hay riesgo.
 
-Luz amarilla intermitente.
+VI. Luz amarilla intermitente.
 
 Los conductores reducirán la velocidad y podrán continuar la marcha tomando las precauciones necesarias.
 
@@ -2504,17 +2504,17 @@ Los conductores reducirán la velocidad y podrán continuar la marcha tomando la
 
 Donde haya semáforos para peatones, éstos atenderán exclusivamente sus indicaciones en la siguiente forma:
 
-Pase o siga en leyenda o símbolo con luz verde fija, los peatones podrán cruzar la vía.
+I. Pase o siga en leyenda o símbolo con luz verde fija, los peatones podrán cruzar la vía.
 
-No pase o no siga en leyenda o símbolo con luz anaranjada fija o intermitente. Los peatones se abstendrán de iniciar el cruce de la vía. Los peatones se abstendrán de la indicación pase, continuarán hasta situarse en la acera o zona de seguridad inmediata.
+II. No pase o no siga en leyenda o símbolo con luz anaranjada fija o intermitente. Los peatones se abstendrán de iniciar el cruce de la vía. Los peatones se abstendrán de la indicación pase, continuarán hasta situarse en la acera o zona de seguridad inmediata.
 
 ###### Artículo 207.
 
 Los semáforos para el control de circulación en carriles, colocados sobre el centro de cada uno de ellos indican:
 
-Equis (X) mayúscula roja. Los vehículos no pueden proseguir por el carril correspondiente.
+I. Equis (X) mayúscula roja. Los vehículos no pueden proseguir por el carril correspondiente.
 
-Flecha verde vertical. Los vehículos pueden proseguir por el carril correspondiente.
+II. Flecha verde vertical. Los vehículos pueden proseguir por el carril correspondiente.
 
 ###### Artículo 208.
 
@@ -2556,19 +2556,19 @@ Los vehículos destinados al servicio particular para el transporte colectivo de
 
 Los Municipios que implementen operativos de alcoholimetría para determinar el grado de alcoholemia de conductores de vehículos deberán cumplir, como mínimo, con los siguientes requisitos:
 
-Establecerse en lugares de máxima visibilidad y seguridad adecuada para los conductores y el personal de los operativos;
+I. Establecerse en lugares de máxima visibilidad y seguridad adecuada para los conductores y el personal de los operativos;
 
-Contar con iluminación necesaria para mantener la seguridad para los conductores y para el personal de los operativos;
+II. Contar con iluminación necesaria para mantener la seguridad para los conductores y para el personal de los operativos;
 
-Contar con un área de acercamiento inicial o primer contacto;
+III. Contar con un área de acercamiento inicial o primer contacto;
 
-Contar con un área de prueba de alcoholimetría;
+IV. Contar con un área de prueba de alcoholimetría;
 
-Contar con la presencia por lo menos de un médico legista y un juez calificador autorizado por el ayuntamiento, así como personal de Organizaciones de la Sociedad Civil y de personal autorizado por la Comisión Estatal de los Derechos Humanos;
+V. Contar con la presencia por lo menos de un médico legista y un juez calificador autorizado por el ayuntamiento, así como personal de Organizaciones de la Sociedad Civil y de personal autorizado por la Comisión Estatal de los Derechos Humanos;
 
-Se deberá imprimir el resultado de la prueba de alcoholemia; y
+VI. Se deberá imprimir el resultado de la prueba de alcoholemia; y
 
-Contar con todos los recursos materiales establecidos en el Programa Nacional del (sic) Alcoholimetría.
+VII. Contar con todos los recursos materiales establecidos en el Programa Nacional del (sic) Alcoholimetría.
 
 #### Capítulo VIII · DE LOS ACCIDENTES
 
@@ -2596,9 +2596,9 @@ Si a consecuencia de un accidente del que no resulten muertos, ni lesionados, se
 
 El propietario, el conductor o los ocupantes de un vehículo implicado en un accidente de tránsito con saldo de víctimas o daños materiales en bienes de dominio público, deberán dar aviso inmediato de lo ocurrido a la Oficina de Tránsito más cercana o bien, a un representante de esa autoridad:
 
-Cuando el conductor esté físicamente incapacitado para dar el aviso anterior y haya otra persona ocupando el vehículo en el momento del accidente, con capacidad para hacerlo, el ocupante deberá dar aviso del accidente ocurrido.
+a) Cuando el conductor esté físicamente incapacitado para dar el aviso anterior y haya otra persona ocupando el vehículo en el momento del accidente, con capacidad para hacerlo, el ocupante deberá dar aviso del accidente ocurrido.
 
-Cuando el propietario de un vehículo que tenga conocimiento de que éste, ha participado en un accidente, estará obligado solidariamente con su conductor a dar el aviso correspondiente.
+b) Cuando el propietario de un vehículo que tenga conocimiento de que éste, ha participado en un accidente, estará obligado solidariamente con su conductor a dar el aviso correspondiente.
 
 ###### Artículo 219.
 
@@ -2622,17 +2622,17 @@ Los Agentes de Tránsito actuarán en los términos del Artículo 223 de la pres
 
 Las infracciones a la presente Ley se sancionarán con:
 
-Multa.
+I. Multa.
 
-Arresto hasta por 36 horas.
+II. Arresto hasta por 36 horas.
 
-Detención de vehículos.
+III. Detención de vehículos.
 
-Suspensión y cancelación de licencias.
+IV. Suspensión y cancelación de licencias.
 
 *ADICIONADA, B.O. 7 DE MAYO DE 1992*
 
-Retención de la tarjeta de circulación.
+V. Retención de la tarjeta de circulación.
 
 Podrá también recogerse la licencia de operador de servicio público de transporte por las causas y en los términos señalados en la Ley de Transporte del Estado.
 
@@ -2648,63 +2648,63 @@ Las autoridades administrativas competentes, en la aplicación de las sanciones 
 
 Al darse cuenta o al tener conocimiento de una infracción, los Agentes de Tránsito, acudirán inmediatamente al lugar donde ocurra y tomarán las siguientes medidas según el caso:
 
-Las que sean necesarias para mantener la fluidez de la circulación.
+I. Las que sean necesarias para mantener la fluidez de la circulación.
 
-Las tendientes a impedir daños a personas y a las propiedades.
+II. Las tendientes a impedir daños a personas y a las propiedades.
 
 *REFORMADA, B.O. 30 DE DICIEMBRE DE 1994*
 
-En caso de flagrante delito, pondrán a los detenidos a disposición de la jefatura de policía o de la autoridad inmediata, y ésta, con la misma prontitud, a la del Ministerio Público.
+III. En caso de flagrante delito, pondrán a los detenidos a disposición de la jefatura de policía o de la autoridad inmediata, y ésta, con la misma prontitud, a la del Ministerio Público.
 
-Si hubiere lesionados, llamarán al servicio médico.
+IV. Si hubiere lesionados, llamarán al servicio médico.
 
-Si las circunstancias lo ameritan, se solicitará el auxilio de otros elementos de policía.
+V. Si las circunstancias lo ameritan, se solicitará el auxilio de otros elementos de policía.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADA [N. DE E. REFORMADA], B.O. 21 DE NOVIEMBRE DE 2013*
 
-Cuando la infracción sea causada por un error o una situación inevitable, siempre y cuando la conducta no sea reiterada, los agentes de tránsito podrán hacer constar, por escrito, una amonestación oficial en sus libretas de infracciones, la cual no llevará carga punitiva pero quedará constancia en el registro respectivo.
+VI. Cuando la infracción sea causada por un error o una situación inevitable, siempre y cuando la conducta no sea reiterada, los agentes de tránsito podrán hacer constar, por escrito, una amonestación oficial en sus libretas de infracciones, la cual no llevará carga punitiva pero quedará constancia en el registro respectivo.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *REFORMADA, B.O. 21 DE NOVIEMBRE DE 2013*
 
-Harán constar la infracción en la boleta oficial impresa en sus libretas de infracciones.
+VII. Harán constar la infracción en la boleta oficial impresa en sus libretas de infracciones.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *REFORMADA SU NUMERACIÓN, B.O. 21 DE NOVIEMBRE DE 2013*
 
-Los agentes de tránsito, además de levantar la infracción, deberán impedir que el vehículo continúe transitando y remitirlo al Departamento de Tránsito exclusivamente en los siguientes casos:
+VIII. Los agentes de tránsito, además de levantar la infracción, deberán impedir que el vehículo continúe transitando y remitirlo al Departamento de Tránsito exclusivamente en los siguientes casos:
 
-Conducir en estado de ebriedad o bajo el efecto de enervantes.
+a) Conducir en estado de ebriedad o bajo el efecto de enervantes.
 
-No portar el vehículo, placas de circulación o portar placas alteradas o vencidas.
+b) No portar el vehículo, placas de circulación o portar placas alteradas o vencidas.
 
-En caso de accidente o comisión de algún delito.
+c) En caso de accidente o comisión de algún delito.
 
-Cuando se preste un servicio público de transporte sin tener concesión o permiso.
+d) Cuando se preste un servicio público de transporte sin tener concesión o permiso.
 
 *ADICIONADO, B.O. 7 DE MAYO DE 1992*
 
-\- Cuando se aprecie en forma ostensible que las sustancias contaminantes que emiten pueden rebasar los límites máximos permisibles, determinados por las normas técnicas ecológicas aplicables. En este caso, el Departamento de Tránsito ordenará la remisión inmediata del vehículo a un centro de verificación autorizado, quien emitirá su dictamen de la revisión que efectúe.
+e). - Cuando se aprecie en forma ostensible que las sustancias contaminantes que emiten pueden rebasar los límites máximos permisibles, determinados por las normas técnicas ecológicas aplicables. En este caso, el Departamento de Tránsito ordenará la remisión inmediata del vehículo a un centro de verificación autorizado, quien emitirá su dictamen de la revisión que efectúe.
 
 *ADICIONADO, B.O. 21 DE NOVIEMBRE DE 2013*
 
-Conducir sin portar su licencia o permiso de conducir, o cuando éstos se encuentren cancelados.
+f) Conducir sin portar su licencia o permiso de conducir, o cuando éstos se encuentren cancelados.
 
 *ADICIONADO, B.O. 21 DE NOVIEMBRE DE 2013*
 
-Por estacionarse en zonas prohibidas.
+g) Por estacionarse en zonas prohibidas.
 
 *ADICIONADO, B.O. 21 DE NOVIEMBRE DE 2013*
 
-Por orden de autoridad judicial.
+h) Por orden de autoridad judicial.
 
 *ADICIONADO, B.O. 21 DE NOVIEMBRE DE 2013*
 
-Por realizar maniobras de carga y descarga sin el permiso correspondiente o fuera del horario establecido.
+i) Por realizar maniobras de carga y descarga sin el permiso correspondiente o fuera del horario establecido.
 
 *ADICIONADO, B.O. 7 DE MAYO DE 1992*
 
@@ -2740,29 +2740,29 @@ N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ART
 
 Se consideran infracciones graves las siguientes:
 
-Conducir en estado de ebriedad o bajo la acción de drogas o sustancias que disminuyan su aptitud para conducir.
+I. Conducir en estado de ebriedad o bajo la acción de drogas o sustancias que disminuyan su aptitud para conducir.
 
-Conducir en exceso de velocidad;
+II. Conducir en exceso de velocidad;
 
-No obedecer las indicaciones de semáforos y altos;
+III. No obedecer las indicaciones de semáforos y altos;
 
-No respetar la preferencia de paso de vehículos, peatones o ciclistas;
+IV. No respetar la preferencia de paso de vehículos, peatones o ciclistas;
 
-Hacer uso de teléfonos celulares al conducir;
+V. Hacer uso de teléfonos celulares al conducir;
 
-Transportar a menores de 6 años sin reunir los requisitos de seguridad establecidos en el tercer párrafo del artículo 108 de la presente ley;
+VI. Transportar a menores de 6 años sin reunir los requisitos de seguridad establecidos en el tercer párrafo del artículo 108 de la presente ley;
 
-Transportar personas en el exterior de la carrocería;
+VII. Transportar personas en el exterior de la carrocería;
 
-No obedecer las indicaciones del personal de seguridad pública;
+VIII. No obedecer las indicaciones del personal de seguridad pública;
 
-Cambiar intempestivamente de un carril a otro, cruzando la trayectoria de otro vehículo;
+IX. Cambiar intempestivamente de un carril a otro, cruzando la trayectoria de otro vehículo;
 
-Salir intempestivamente y sin precaución del lugar de estacionamiento;
+X. Salir intempestivamente y sin precaución del lugar de estacionamiento;
 
-Estacionarse en carril de circulación, cuando el vehículo no sea visible a distancia, exceptuando cuando esto se derive de una falla mecánica;
+XI. Estacionarse en carril de circulación, cuando el vehículo no sea visible a distancia, exceptuando cuando esto se derive de una falla mecánica;
 
-Detenerse en carril de circulación a consecuencia de una falla mecánica sin instalar los dispositivos de advertencia correspondientes.
+XII. Detenerse en carril de circulación a consecuencia de una falla mecánica sin instalar los dispositivos de advertencia correspondientes.
 
 *ADICIONADO, B.O. 26 DE DICIEMBRE DE 2017*
 
@@ -2808,15 +2808,15 @@ En ambos casos, el término de la prescripción corre a partir de la fecha en qu
 
 Se impondrá multa que habrá de determinarse en las Leyes de Ingresos de los Ayuntamientos, de conformidad con las bases establecidas en esta Ley:
 
-Por transportar en los vehículos, explosivos o productos altamente inflamables sin el permiso correspondiente.
+a) Por transportar en los vehículos, explosivos o productos altamente inflamables sin el permiso correspondiente.
 
-Por prestar servicio público de transporte sin estar concesionado, por cada ocasión. En este caso, además se detendrá hasta por 72 horas el vehículo, impidiendo que continúe circulando y se remitirá al Departamento de Tránsito. A la vez, se comunicará tal situación a la Dirección de Transporte del Estado.
+b) Por prestar servicio público de transporte sin estar concesionado, por cada ocasión. En este caso, además se detendrá hasta por 72 horas el vehículo, impidiendo que continúe circulando y se remitirá al Departamento de Tránsito. A la vez, se comunicará tal situación a la Dirección de Transporte del Estado.
 
-Por prestar el servicio público de transporte con las unidades de emergencia simultáneamente con las autorizadas, independientemente de la sanción de cancelación que establece la Ley de Transporte del Estado de Sonora.
+c) Por prestar el servicio público de transporte con las unidades de emergencia simultáneamente con las autorizadas, independientemente de la sanción de cancelación que establece la Ley de Transporte del Estado de Sonora.
 
 *REFORMADO, B.O. 8 DE JULIO DE 2002*
 
-Por no presentar los vehículos para la verificación de emisiones contaminantes en los términos del artículo 53, último párrafo, de esta Ley, así como por no portar la calcomanía correspondiente vigente o, portándola, ser evidente que el vehículo emite sustancias contaminantes que puedan rebasar los límites permisibles señalados por la normatividad aplicable. En este último caso, se estará a lo establecido por el inciso e) del artículo 223 de esta Ley.
+d) Por no presentar los vehículos para la verificación de emisiones contaminantes en los términos del artículo 53, último párrafo, de esta Ley, así como por no portar la calcomanía correspondiente vigente o, portándola, ser evidente que el vehículo emite sustancias contaminantes que puedan rebasar los límites permisibles señalados por la normatividad aplicable. En este último caso, se estará a lo establecido por el inciso e) del artículo 223 de esta Ley.
 
 *REFORMADO, B.O. 3 DE AGOSTO DE 2017*
 
@@ -2828,19 +2828,19 @@ En los casos en que se compruebe que el vehículo no aprobó el examen de verifi
 
 Se impondrá multa que habrá de determinarse en las Leyes de Ingresos de los Ayuntamientos, de conformidad con las bases establecidas en esta Ley:
 
-Por conducir vehículos en estado de ebriedad o bajo influencia de estupefacientes y arresto hasta por 36 horas, siempre que no constituya delito, procediendo conforme al Artículo 223, Fracción VII de esta Ley.
+a) Por conducir vehículos en estado de ebriedad o bajo influencia de estupefacientes y arresto hasta por 36 horas, siempre que no constituya delito, procediendo conforme al Artículo 223, Fracción VII de esta Ley.
 
-Por circular con un vehículo al que le falten las dos placas de circulación, con placas alteradas, vencidas o que no le correspondan, procediéndose además a impedir la circulación del vehículo y debiéndose remitir al Departamento de Tránsito.
+b) Por circular con un vehículo al que le falten las dos placas de circulación, con placas alteradas, vencidas o que no le correspondan, procediéndose además a impedir la circulación del vehículo y debiéndose remitir al Departamento de Tránsito.
 
-Por permitir el propietario o poseedor de un vehículo que lo conduzcan por personas menores de 18 años o que carezcan éstos de permiso respectivo, debiéndose además impedir la circulación del vehículo.
+c) Por permitir el propietario o poseedor de un vehículo que lo conduzcan por personas menores de 18 años o que carezcan éstos de permiso respectivo, debiéndose además impedir la circulación del vehículo.
 
 Si el automóvil es propiedad de un menor de 18 años y éste es quien lo conduce sin permiso correspondiente, la multa se aplicará a los padres, tutores o quienes ejerzan la patria potestad.
 
-Por hacer sitio los automóviles de alquiler en lugar no autorizado.
+d) Por hacer sitio los automóviles de alquiler en lugar no autorizado.
 
-Por prestar el servicio público de pasaje fuera de la ruta o del horario autorizados.
+e) Por prestar el servicio público de pasaje fuera de la ruta o del horario autorizados.
 
-Por hacer terminal sobre la vía pública o en lugares no autorizados a los vehículos de servicio público de pasaje.
+f) Por hacer terminal sobre la vía pública o en lugares no autorizados a los vehículos de servicio público de pasaje.
 
 ###### Artículo 233.
 
@@ -2848,11 +2848,11 @@ Por hacer terminal sobre la vía pública o en lugares no autorizados a los veh�
 
 Se impondrá multa que habrá de determinarse en las Leyes de Ingresos de los Ayuntamientos, de conformidad con las bases establecidas en esta Ley:
 
-Por hacer uso cualquier vehículo de sirenas y luces reservadas a los vehículos de emergencia, debiéndose además obligar al conductor a que retire del vehículo dichos dispositivos.
+a) Por hacer uso cualquier vehículo de sirenas y luces reservadas a los vehículos de emergencia, debiéndose además obligar al conductor a que retire del vehículo dichos dispositivos.
 
-Por causar daños a la vía pública o bienes del Estado o del Municipio, con motivo del tránsito de vehículos.
+b) Por causar daños a la vía pública o bienes del Estado o del Municipio, con motivo del tránsito de vehículos.
 
-Por falta de permiso para circular con equipo especial movible.
+c) Por falta de permiso para circular con equipo especial movible.
 
 ###### Artículo 234.
 
@@ -2860,29 +2860,29 @@ Por falta de permiso para circular con equipo especial movible.
 
 Se impondrá multa que habrá de determinarse en las Leyes de Ingresos de los Ayuntamientos, de conformidad con las bases establecidas en esta Ley:
 
-Realizar competencias de velocidades o aceleración de vehículo, en las vías públicas.
+a) Realizar competencias de velocidades o aceleración de vehículo, en las vías públicas.
 
-Circular vehículos de transporte de pasaje colectivo, en doble fila.
+b) Circular vehículos de transporte de pasaje colectivo, en doble fila.
 
-No portar en lugar visible al usuario, los vehículos de servicio público de transporte de pasaje y carga, la tarifa autorizada, así como alterarla.
+c) No portar en lugar visible al usuario, los vehículos de servicio público de transporte de pasaje y carga, la tarifa autorizada, así como alterarla.
 
-Falta de colocación de banderolas en el día, o de lámparas en la noche, en caso de estacionamiento o detención de vehículos sobre el arroyo de circulación, en lugares de escasa visibilidad.
+d) Falta de colocación de banderolas en el día, o de lámparas en la noche, en caso de estacionamiento o detención de vehículos sobre el arroyo de circulación, en lugares de escasa visibilidad.
 
-Por circular en sentido contrario.
+e) Por circular en sentido contrario.
 
-Por negarse a prestar el servicio público sin causa justificada, así como abastecerse de combustible los vehículos de servicio público de transporte colectivo con pasajeros a bordo.
+f) Por negarse a prestar el servicio público sin causa justificada, así como abastecerse de combustible los vehículos de servicio público de transporte colectivo con pasajeros a bordo.
 
-Por circular los vehículos de servicio público de pasaje, sin puertas o con puertas abiertas.
+g) Por circular los vehículos de servicio público de pasaje, sin puertas o con puertas abiertas.
 
-Por no respetar la preferencia de paso de los vehículos considerados como de emergencia.
+h) Por no respetar la preferencia de paso de los vehículos considerados como de emergencia.
 
-Por no respetar la preferencia de paso a otros vehículos en avenidas y vías rápidas o de mayor volumen.
+i) Por no respetar la preferencia de paso a otros vehículos en avenidas y vías rápidas o de mayor volumen.
 
-Por circular en las vías públicas a velocidades superiores a las autorizadas.
+j) Por circular en las vías públicas a velocidades superiores a las autorizadas.
 
-Por no realizar la limpieza, tanto interior como exterior de vehículos de servicio público de pasaje.
+k) Por no realizar la limpieza, tanto interior como exterior de vehículos de servicio público de pasaje.
 
-Por efectuar reparaciones que no sean de urgencia, así como lavados de vehículos en las vías públicas.
+l) Por efectuar reparaciones que no sean de urgencia, así como lavados de vehículos en las vías públicas.
 
 ###### Artículo 235.
 
@@ -2890,33 +2890,33 @@ Por efectuar reparaciones que no sean de urgencia, así como lavados de vehícul
 
 Se impondrá multa que habrá de determinarse en las Leyes de Ingresos de los Ayuntamientos, de conformidad con las bases establecidas en esta Ley:
 
-Por permitir el ascenso y descenso de pasaje en los vehículos de servicio público de transporte, en las vías públicas, sin tomar para ello precauciones de seguridad, así como realizarlas en las zonas o paradas no autorizadas.
+a) Por permitir el ascenso y descenso de pasaje en los vehículos de servicio público de transporte, en las vías públicas, sin tomar para ello precauciones de seguridad, así como realizarlas en las zonas o paradas no autorizadas.
 
-Por circular y estacionar en las aceras y zonas de seguridad.
+b) Por circular y estacionar en las aceras y zonas de seguridad.
 
-Por no reducir la velocidad en zonas escolares. Así como no dar preferencia de paso a los peatones en las áreas respectivas.
+c) Por no reducir la velocidad en zonas escolares. Así como no dar preferencia de paso a los peatones en las áreas respectivas.
 
-Por no obedecer cuando lo indique un semáforo, otro señalamiento o indicación del Agente de Tránsito, los altos en los cruceros de ferrocarril.
+d) Por no obedecer cuando lo indique un semáforo, otro señalamiento o indicación del Agente de Tránsito, los altos en los cruceros de ferrocarril.
 
-Por circular cualquier vehículo con el escape abierto, o produciendo por acondicionamiento, defecto, desperfecto o malas condiciones, humo excesivo o ruidos inmoderados, así como no tener colocado verticalmente los escapes los vehículos que consumen diesel. Además, deberá impedirse que continúe circulando y deberán remitirse al Departamento de Tránsito.
+e) Por circular cualquier vehículo con el escape abierto, o produciendo por acondicionamiento, defecto, desperfecto o malas condiciones, humo excesivo o ruidos inmoderados, así como no tener colocado verticalmente los escapes los vehículos que consumen diesel. Además, deberá impedirse que continúe circulando y deberán remitirse al Departamento de Tránsito.
 
 *REFORMADO, B.O. 6 DE JULIO DE 1995*
 
-Por circular vehículos que excedan en los límites autorizados en el largo, ancho y alto de la unidad, así como transportar carga excediéndose en la altura permitida o que sobresalga la carga por la parte posterior y lateral, sin el señalamiento correspondiente.
+f) Por circular vehículos que excedan en los límites autorizados en el largo, ancho y alto de la unidad, así como transportar carga excediéndose en la altura permitida o que sobresalga la carga por la parte posterior y lateral, sin el señalamiento correspondiente.
 
 *REFORMADO, B.O. 8 DE JULIO DE 2002*
 
 Tratándose de los vehículos de transporte de carga pesada que no cuenten con el permiso del departamento de tránsito para circular en las vías de jurisdicción de cualquier municipio, se sancionarán conforme a la multa que se determine en las Leyes de Ingresos de los Ayuntamientos.
 
-Por realizar sin causa justificada una frenada brusca, sin hacer la señal correspondiente, provocando con ello un accidente o connato de él.
+g) Por realizar sin causa justificada una frenada brusca, sin hacer la señal correspondiente, provocando con ello un accidente o connato de él.
 
-Por diseminar carga en la vía pública, no cubrirla con lona cuando sea susceptible de esparcirse, o se transporten objetos repugnantes a la vista o al olfato, así como arrojar basura en la vía pública, el conductor o permitir o no advertirlo a sus pasajeros.
+h) Por diseminar carga en la vía pública, no cubrirla con lona cuando sea susceptible de esparcirse, o se transporten objetos repugnantes a la vista o al olfato, así como arrojar basura en la vía pública, el conductor o permitir o no advertirlo a sus pasajeros.
 
-Por no conservar una distancia lateral de seguridad con otros vehículos o pasar tan cerca de las personas o vehículos que constituyen un riesgo.
+i) Por no conservar una distancia lateral de seguridad con otros vehículos o pasar tan cerca de las personas o vehículos que constituyen un riesgo.
 
-Por falta de herramientas, indicadores o llantas de repuesto en vehículos destinados al servicio sea de pasaje o carga tanto público como privado.
+j) Por falta de herramientas, indicadores o llantas de repuesto en vehículos destinados al servicio sea de pasaje o carga tanto público como privado.
 
-Por circular los vehículos de servicio público de pasaje:
+k) Por circular los vehículos de servicio público de pasaje:
 
 1.- Sin el número económico en lugar visible y conforme a las dimensiones, color de la unidad e indicaciones que al efecto establezca la Dirección de Transporte del Estado.
 
@@ -2928,65 +2928,65 @@ Por circular los vehículos de servicio público de pasaje:
 
 Se impondrá multa que habrá de determinarse en las Leyes de Ingresos de los Ayuntamientos, de conformidad con las bases establecidas en esta Ley:
 
-Por no tomar el carril correspondiente para dar vuelta a la izquierda, o conservar el carril izquierdo entorpeciendo la circulación rápida de él, excepto para efectuar rebase.
+a) Por no tomar el carril correspondiente para dar vuelta a la izquierda, o conservar el carril izquierdo entorpeciendo la circulación rápida de él, excepto para efectuar rebase.
 
-Cambiar intempestivamente de un carril a otro, cruzando la trayectoria de otro vehículo y provocando ya sea, un accidente, una frenada brusca o la desviación de otro vehículo.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE INCISO, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
-*REFORMADO, B.O. 21 DE NOVIEMBRE DE 2013*
-
-No utilizar el cinturón de seguridad, transportar a menores de 6 años en los asientos delanteros sin cumplir con los requisitos de seguridad, contraviniendo lo dispuesto en el artículo 108 de esta Ley y transitar con cualquier clase de vehículos que no reúnan las condiciones mínimas de funcionamiento y los dispositivos de seguridad exigidos por esta Ley.
-
-No guardar la distancia conveniente con el vehículo de adelante.
-
-Salir intempestivamente y sin precaución del lugar de estacionamiento.
-
-Estacionarse en entrada de vehículos, lugares prohibidos o peligrosos, en sentido contrario o en doble fila; independientemente de que la autoridad proceda a movilizar el vehículo.
-
-Estacionar habitualmente por la noche los vehículos en la vía pública, siempre que perjudique o incomode ostensiblemente. Si una vez requerido el propietario o conductor del vehículo persiste, la autoridad procederá a movilizarlo.
-
-Entorpecer los desfiles, cortejos fúnebres y manifestaciones permitidas.
-
-Conducir vehículos, sin cumplir con las condiciones fijadas en las licencias.
+b) Cambiar intempestivamente de un carril a otro, cruzando la trayectoria de otro vehículo y provocando ya sea, un accidente, una frenada brusca o la desviación de otro vehículo.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE INCISO, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *REFORMADO, B.O. 21 DE NOVIEMBRE DE 2013*
 
-Conducir vehículos automotrices sin los limpiadores del parabrisas o estando inservibles o que el parabrisas esté deformado u obstruido, deliberada o accidentalmente, de tal manera que se reste visibilidad.
+c) No utilizar el cinturón de seguridad, transportar a menores de 6 años en los asientos delanteros sin cumplir con los requisitos de seguridad, contraviniendo lo dispuesto en el artículo 108 de esta Ley y transitar con cualquier clase de vehículos que no reúnan las condiciones mínimas de funcionamiento y los dispositivos de seguridad exigidos por esta Ley.
 
-Circular faltándole al vehículo una o varias de las luces reglamentarias o teniendo éstas deficiencias.
+d) No guardar la distancia conveniente con el vehículo de adelante.
 
-Circular los vehículos con personas fuera de cabina.
+e) Salir intempestivamente y sin precaución del lugar de estacionamiento.
 
-Circular con un vehículo que lleve parcialmente ocultas las placas.
+f) Estacionarse en entrada de vehículos, lugares prohibidos o peligrosos, en sentido contrario o en doble fila; independientemente de que la autoridad proceda a movilizar el vehículo.
 
-No disminuir la velocidad en intersecciones, puentes y lugares de gran afluencia de peatones.
+g) Estacionar habitualmente por la noche los vehículos en la vía pública, siempre que perjudique o incomode ostensiblemente. Si una vez requerido el propietario o conductor del vehículo persiste, la autoridad procederá a movilizarlo.
 
-Dar vuelta a la izquierda, sin respetar el derecho de paso de los vehículos que circulen en sentido opuesto, efectuando esta maniobra sin tomar las precauciones debidas.
+h) Entorpecer los desfiles, cortejos fúnebres y manifestaciones permitidas.
 
-Permitir el acceso de animales en vehículos de servicio público de transporte de pasaje colectivo, exceptuando los utilizados por los invidentes, así como objetos voluminosos y no manuables que obstruyan la visibilidad de los operadores.
+i) Conducir vehículos, sin cumplir con las condiciones fijadas en las licencias.
 
-Por falta de protectores en las llantas traseras de camiones remolques y semirremolques que tengan por finalidad evitar que éstos arrojen pequeños objetos hacia atrás.
+N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE INCISO, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
-Falta de aseo y cortesía de los operadores de los vehículos de servicio público de transporte de pasaje.
+*REFORMADO, B.O. 21 DE NOVIEMBRE DE 2013*
 
-Falta de aviso de baja de un vehículo que circule con placas de demostración.
+j) Conducir vehículos automotrices sin los limpiadores del parabrisas o estando inservibles o que el parabrisas esté deformado u obstruido, deliberada o accidentalmente, de tal manera que se reste visibilidad.
 
-Falta de calcamonía (sic) de revisado y calcamonía (sic) de placas fuera de los calendarios para su obtención.
+k) Circular faltándole al vehículo una o varias de las luces reglamentarias o teniendo éstas deficiencias.
 
-Dar vuelta lateralmente o en "U" cuando esté prohibido mediante señalamiento expreso, o dar vuelta en "U" a mitad de cuadra.
+l) Circular los vehículos con personas fuera de cabina.
 
-Falta de señalamiento de la razón social, nombre del propietario o de la institución en los vehículos destinados al servicio particular sea de persona o cosas.
+m) Circular con un vehículo que lleve parcialmente ocultas las placas.
 
-Circular careciendo de tarjeta de circulación o con una que no corresponda al vehículo o a sus características.
+n) No disminuir la velocidad en intersecciones, puentes y lugares de gran afluencia de peatones.
+
+ñ) Dar vuelta a la izquierda, sin respetar el derecho de paso de los vehículos que circulen en sentido opuesto, efectuando esta maniobra sin tomar las precauciones debidas.
+
+o) Permitir el acceso de animales en vehículos de servicio público de transporte de pasaje colectivo, exceptuando los utilizados por los invidentes, así como objetos voluminosos y no manuables que obstruyan la visibilidad de los operadores.
+
+p) Por falta de protectores en las llantas traseras de camiones remolques y semirremolques que tengan por finalidad evitar que éstos arrojen pequeños objetos hacia atrás.
+
+q) Falta de aseo y cortesía de los operadores de los vehículos de servicio público de transporte de pasaje.
+
+r) Falta de aviso de baja de un vehículo que circule con placas de demostración.
+
+s) Falta de calcamonía (sic) de revisado y calcamonía (sic) de placas fuera de los calendarios para su obtención.
+
+t) Dar vuelta lateralmente o en "U" cuando esté prohibido mediante señalamiento expreso, o dar vuelta en "U" a mitad de cuadra.
+
+u) Falta de señalamiento de la razón social, nombre del propietario o de la institución en los vehículos destinados al servicio particular sea de persona o cosas.
+
+v) Circular careciendo de tarjeta de circulación o con una que no corresponda al vehículo o a sus características.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE INCISO, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, B.O. 21 DE NOVIEMBRE DE 2013*
 
-Por dejar niños menores de 8 años de edad o animales, sin supervisión adulta al estacionarse.
+w) Por dejar niños menores de 8 años de edad o animales, sin supervisión adulta al estacionarse.
 
 ###### Artículo 237.
 
@@ -2998,39 +2998,39 @@ N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE INCISO, VÉASE ARTÍC
 
 *REFORMADO, B.O. 21 DE NOVIEMBRE DE 2013*
 
-Viajar un mayor número de personas en las bicicletas que para el efecto fueran diseñadas; transitar en bicicleta entre los carriles de tránsito y entre hileras adyacentes; al existir ciclo vía, transitar una bicicleta en lugar distinto a ésta; o utilizar en la vía pública una bicicleta infantil.
+a) Viajar un mayor número de personas en las bicicletas que para el efecto fueran diseñadas; transitar en bicicleta entre los carriles de tránsito y entre hileras adyacentes; al existir ciclo vía, transitar una bicicleta en lugar distinto a ésta; o utilizar en la vía pública una bicicleta infantil.
 
-Circular en bicicletas o motocicletas en grupos de más de una fila, no guardando su extrema derecha o llevando carga sin la autorización respectiva o circular sobre las banquetas y zonas prohibidas o sin llenar las condiciones de seguridad exigidas para los conductores.
+b) Circular en bicicletas o motocicletas en grupos de más de una fila, no guardando su extrema derecha o llevando carga sin la autorización respectiva o circular sobre las banquetas y zonas prohibidas o sin llenar las condiciones de seguridad exigidas para los conductores.
 
-Conducir vehículos que no tengan o no funcione el claxón, corneta, timbre o cualquier dispositivo similar.
+c) Conducir vehículos que no tengan o no funcione el claxón, corneta, timbre o cualquier dispositivo similar.
 
-Manejar bicicletas, siendo menor de 14 años en las vías de tránsito intenso. La infracción se impondrá en este caso a los padres, tutores o quien ejerza la patria potestad, debiéndose impedir además la circulación por dichas vías.
+d) Manejar bicicletas, siendo menor de 14 años en las vías de tránsito intenso. La infracción se impondrá en este caso a los padres, tutores o quien ejerza la patria potestad, debiéndose impedir además la circulación por dichas vías.
 
-Falta de espejo retrovisor.
+e) Falta de espejo retrovisor.
 
-Conducir vehículos careciendo de licencia, por olvido, sin justificación o careciendo ésta de los requisitos necesarios o que no corresponda a la clase de vehículo para la cual fue expedida.
+f) Conducir vehículos careciendo de licencia, por olvido, sin justificación o careciendo ésta de los requisitos necesarios o que no corresponda a la clase de vehículo para la cual fue expedida.
 
-Falta de luces en el interior de vehículos de servicio público de transporte de pasaje colectivo.
+g) Falta de luces en el interior de vehículos de servicio público de transporte de pasaje colectivo.
 
-Uso de la luz roja en la parte delantera de los vehículos no autorizados para tal efecto.
+h) Uso de la luz roja en la parte delantera de los vehículos no autorizados para tal efecto.
 
-Conducir en zig-zag, con falta de precaución o rebasar por la derecha.
+i) Conducir en zig-zag, con falta de precaución o rebasar por la derecha.
 
-Permitir el acceso en vehículos de servicio público de pasaje a individuos en estado de ebriedad o que por su falta de aseo o estado de salud perjudique o moleste al resto de los pasajeros.
+j) Permitir el acceso en vehículos de servicio público de pasaje a individuos en estado de ebriedad o que por su falta de aseo o estado de salud perjudique o moleste al resto de los pasajeros.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE INCISO, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *REFORMADO, B.O. 21 DE NOVIEMBRE DE 2013*
 
-\- Circular faltando la placa trasera o no colocar las placas en el lugar destinado al efecto, según el diseño del vehículo.
+k). - Circular faltando la placa trasera o no colocar las placas en el lugar destinado al efecto, según el diseño del vehículo.
 
-Falta de timbre interior en vehículos de transporte público de pasaje colectivo.
+l) Falta de timbre interior en vehículos de transporte público de pasaje colectivo.
 
-Circular a velocidad inferior a la obligatoria en los lugares en que así se encuentre indicado.
+m) Circular a velocidad inferior a la obligatoria en los lugares en que así se encuentre indicado.
 
-Permitir el acceso a los vehículos de servicio público de transporte de servicio colectivo de vendedores de cualquier artículo o servicio o de limosneros, así como detener su circulación para que el conductor o los pasajeros sean abordados por estos.
+n) Permitir el acceso a los vehículos de servicio público de transporte de servicio colectivo de vendedores de cualquier artículo o servicio o de limosneros, así como detener su circulación para que el conductor o los pasajeros sean abordados por estos.
 
-Dar vuelta a la izquierda o derecha sin hacer la señal correspondiente con la mano o con el indicador mecánico, así como indicar la maniobra y no realizarla.
+ñ) Dar vuelta a la izquierda o derecha sin hacer la señal correspondiente con la mano o con el indicador mecánico, así como indicar la maniobra y no realizarla.
 
 ###### Artículo 238.
 
@@ -3038,15 +3038,15 @@ Dar vuelta a la izquierda o derecha sin hacer la señal correspondiente con la m
 
 Las sanciones a esta Ley en que incurran personas que no sean conductores de vehículos, se sancionarán conforme se determine en las Leyes de Ingresos de los Ayuntamientos, de conformidad con las bases establecidas en esta Ley:
 
-\- Abanderamiento: por no abanderar los obstáculos o zanjas peligrosas a la circulación de vehículos y peatones, así como no colocar señales luminosas para indicar su existencia por la noche.
+a). - Abanderamiento: por no abanderar los obstáculos o zanjas peligrosas a la circulación de vehículos y peatones, así como no colocar señales luminosas para indicar su existencia por la noche.
 
-\- Animales: por trasladar o permitir el traslado de ganado por la vía pública sin permiso o cabalgar fuera de las calzadas o lugares autorizados para tal fin.
+b). - Animales: por trasladar o permitir el traslado de ganado por la vía pública sin permiso o cabalgar fuera de las calzadas o lugares autorizados para tal fin.
 
-\- Vías públicas: utilizarlas para fines distintos a la circulación de vehículos y peatones, salvo casos de fuerza mayor o previa autorización del Departamento de Tránsito.
+c). - Vías públicas: utilizarlas para fines distintos a la circulación de vehículos y peatones, salvo casos de fuerza mayor o previa autorización del Departamento de Tránsito.
 
-\- Basura: por arrojar basura en las vías públicas.
+d). - Basura: por arrojar basura en las vías públicas.
 
-\- Carretillas: por usarlas para fines distintos al de simple auxilio en las maniobras de carga y descarga fuera de la zona autorizada en las obras de construcción.
+e). - Carretillas: por usarlas para fines distintos al de simple auxilio en las maniobras de carga y descarga fuera de la zona autorizada en las obras de construcción.
 
 ###### Artículo 239.
 

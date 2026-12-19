@@ -86,15 +86,15 @@ Se exceptúa de lo dispuesto en este artículo, la enajenación de vehículos de
 
 Para los efectos del Impuesto a que se refiere este Capítulo, se considera enajenación de vehículos:
 
-Toda transmisión de la propiedad sobre vehículos de motor, aún en la que el enajenante se reserve el dominio;
+I. Toda transmisión de la propiedad sobre vehículos de motor, aún en la que el enajenante se reserve el dominio;
 
-La donación y la sucesión;
+II. La donación y la sucesión;
 
-La aportación a una sociedad o asociación;
+III. La aportación a una sociedad o asociación;
 
-La dación en pago; y,
+IV. La dación en pago; y,
 
-La permuta.
+V. La permuta.
 
 En las permutas se considerará que se efectúan dos enajenaciones.
 
@@ -106,13 +106,13 @@ En este caso, deberán de entregar la constancia de retención correspondiente a
 
 Para los efectos del Impuesto a que se refiere este Capítulo, se considera, salvo prueba en contrario, que la enajenación se efectuó en el Estado de Michoacán de Ocampo, cuando al realizar las funciones y actividades de registro y control de vehículos a que se refiere el título de esta Ley relativo a los Derechos, se compruebe al menos alguno de los supuestos siguientes:
 
-Que así conste en el endoso que aparece en el documento que ampare la propiedad del vehículo de que se trate;
+I. Que así conste en el endoso que aparece en el documento que ampare la propiedad del vehículo de que se trate;
 
-Que el endoso a que se refiere la fracción anterior, no contenga lugar de operación;
+II. Que el endoso a que se refiere la fracción anterior, no contenga lugar de operación;
 
-Que al vehículo de que se trate se le hayan asignado placas del Estado de Michoacán de Ocampo, aun cuando el endoso haya sido fechado en otra Entidad Federativa; y,
+III. Que al vehículo de que se trate se le hayan asignado placas del Estado de Michoacán de Ocampo, aun cuando el endoso haya sido fechado en otra Entidad Federativa; y,
 
-Que la documentación comprobatoria de pago de otros impuestos o derechos a que esté afecto el propietario del vehículo de que se trate, haya sido expedida por autoridades estatales.
+IV. Que la documentación comprobatoria de pago de otros impuestos o derechos a que esté afecto el propietario del vehículo de que se trate, haya sido expedida por autoridades estatales.
 
 ##### Sección II · DE LOS RESPONSABLES SOLIDARIOS
 
@@ -120,9 +120,9 @@ Que la documentación comprobatoria de pago de otros impuestos o derechos a que 
 
 Son responsables solidarios del pago del Impuesto a que se refiere este Capítulo:
 
-El adquirente, tanto por el endoso a su favor, como por los anteriores, si no comprueba el pago de este Impuesto, mediante la exhibición de los recibos oficiales correspondientes; y,
+I. El adquirente, tanto por el endoso a su favor, como por los anteriores, si no comprueba el pago de este Impuesto, mediante la exhibición de los recibos oficiales correspondientes; y,
 
-Los servidores públicos que autoricen cualquier trámite de registro y control de vehículos a que se refiere el título de esta Ley relativo a los Derechos, sin haberse cerciorado del pago correspondiente.
+II. Los servidores públicos que autoricen cualquier trámite de registro y control de vehículos a que se refiere el título de esta Ley relativo a los Derechos, sin haberse cerciorado del pago correspondiente.
 
 ##### Sección III · DE LA BASE Y DE LA TASA
 
@@ -226,13 +226,13 @@ El acreditamiento a que se refiere el párrafo anterior, podrá efectuarse siemp
 
 Los obligados al pago de este impuesto, además de las obligaciones señaladas en otros artículos de este Capítulo, tienen las siguientes:
 
-Inscribirse en la oficina recaudadora que corresponda a su domicilio, dentro de los treinta días hábiles siguientes a la fecha de iniciación de las actividades objeto de este impuesto, proporcionando copia de inscripción en el Registro Federal de Contribuyentes, presentada ante la Secretaría de Hacienda y Crédito Público, en que conste la información relacionada con su identidad, domicilio, nombre comercial y ubicación de cada establecimiento y en general sobre los demás datos que permitan su identificación precisa, para los efectos de este impuesto, debiendo presentar asimismo, copia de la cédula de identificación fiscal que le haya sido expedida; así como copia del acta constitutiva donde conste el nombre del representante legal de la persona moral. En caso de no estar especificado en dicha acta, anexar copia del poder notarial expedido al representante legal, así como copia fotostática legible del documento donde conste el Número de Registro Patronal, expedido por el Instituto Mexicano del Seguro Social;
+I. Inscribirse en la oficina recaudadora que corresponda a su domicilio, dentro de los treinta días hábiles siguientes a la fecha de iniciación de las actividades objeto de este impuesto, proporcionando copia de inscripción en el Registro Federal de Contribuyentes, presentada ante la Secretaría de Hacienda y Crédito Público, en que conste la información relacionada con su identidad, domicilio, nombre comercial y ubicación de cada establecimiento y en general sobre los demás datos que permitan su identificación precisa, para los efectos de este impuesto, debiendo presentar asimismo, copia de la cédula de identificación fiscal que le haya sido expedida; así como copia del acta constitutiva donde conste el nombre del representante legal de la persona moral. En caso de no estar especificado en dicha acta, anexar copia del poder notarial expedido al representante legal, así como copia fotostática legible del documento donde conste el Número de Registro Patronal, expedido por el Instituto Mexicano del Seguro Social;
 
-Presentar ante las mismas oficinas a que se refiere la fracción anterior, dentro del plazo señalado, los avisos de cambio de denominación o razón social, cambio de domicilio fiscal, suspensión o reanudación de actividades, apertura o cierre de establecimientos, de liquidación o apertura de sucesión y de cancelación en el Registro Federal de Contribuyentes. Para efectos de lo dispuesto en esta fracción, se aplicarán supletoriamente las disposiciones que regulan esta materia, establecidas en el Código Fiscal de la Federación y su Reglamento;
+II. Presentar ante las mismas oficinas a que se refiere la fracción anterior, dentro del plazo señalado, los avisos de cambio de denominación o razón social, cambio de domicilio fiscal, suspensión o reanudación de actividades, apertura o cierre de establecimientos, de liquidación o apertura de sucesión y de cancelación en el Registro Federal de Contribuyentes. Para efectos de lo dispuesto en esta fracción, se aplicarán supletoriamente las disposiciones que regulan esta materia, establecidas en el Código Fiscal de la Federación y su Reglamento;
 
-Presentar los avisos, datos, documentos e informes que le sean requeridos por la autoridad fiscal, en relación con este impuesto, en los términos que se señalen en el documento respectivo; y,
+III. Presentar los avisos, datos, documentos e informes que le sean requeridos por la autoridad fiscal, en relación con este impuesto, en los términos que se señalen en el documento respectivo; y,
 
-Registrar en la contabilidad que están obligados a llevar conforme al Código Fiscal de la Federación y su Reglamento, por cada uno de los establecimientos, cada operación de prestación de servicios por la que se deba pagar este impuesto y sus características, relacionándolas con la documentación comprobatoria, de tal forma que se pueda identificar claramente la base y el impuesto que corresponda en cada caso.
+IV. Registrar en la contabilidad que están obligados a llevar conforme al Código Fiscal de la Federación y su Reglamento, por cada uno de los establecimientos, cada operación de prestación de servicios por la que se deba pagar este impuesto y sus características, relacionándolas con la documentación comprobatoria, de tal forma que se pueda identificar claramente la base y el impuesto que corresponda en cada caso.
 
 *ADICIONADO, P.O. 20 DE DICIEMBRE DE 2023*
 
@@ -246,11 +246,11 @@ Las personas físicas o morales que en su carácter de intermediarias, promotora
 
 No se pagará el impuesto por la prestación de los servicios siguientes:
 
-Hospedaje para estudiantes en domicilios familiares;
+I. Hospedaje para estudiantes en domicilios familiares;
 
-Alojamiento en hospitales, clínicas, asilos, conventos e internados; y,
+II. Alojamiento en hospitales, clínicas, asilos, conventos e internados; y,
 
-Albergue a personas damnificadas por desastres naturales.
+III. Albergue a personas damnificadas por desastres naturales.
 
 ###### Artículo 19.
 
@@ -302,11 +302,11 @@ Los contribuyentes de este impuesto, además de las obligaciones establecidas en
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2023*
 
-Registrarse ante el Servicio de Administración Tributaria del Estado de Michoacán de Ocampo, mediante aviso que será presentado en las formas o medios electrónicos, que para tal efecto autorice dicha entidad;
+I. Registrarse ante el Servicio de Administración Tributaria del Estado de Michoacán de Ocampo, mediante aviso que será presentado en las formas o medios electrónicos, que para tal efecto autorice dicha entidad;
 
-Llevar un registro pormenorizado de las ventas a que se refiere el artículo 20 de esta Ley, por cada establecimiento, local, agencia o sucursal en que se efectúen, identificando los montos de cada una de dichas operaciones y las cantidades que integran la base del impuesto; y,
+II. Llevar un registro pormenorizado de las ventas a que se refiere el artículo 20 de esta Ley, por cada establecimiento, local, agencia o sucursal en que se efectúen, identificando los montos de cada una de dichas operaciones y las cantidades que integran la base del impuesto; y,
 
-Expedir comprobante por cada una de las operaciones, sin que el impuesto establecido en este Capítulo se traslade en forma expresa y por separado.
+III. Expedir comprobante por cada una de las operaciones, sin que el impuesto establecido en este Capítulo se traslade en forma expresa y por separado.
 
 ###### Artículo 27.
 
@@ -328,15 +328,15 @@ Están obligados al pago del impuesto a las erogaciones en juegos con apuestas, 
 
 Se considera objeto de este impuesto, las erogaciones en dinero o en especie que se realicen para participar en juegos de apuesta, siendo estos los siguientes:
 
-Aquellos en los que el premio se pueda obtener por la destreza del participante en el uso de máquinas, que en su desarrollo utilicen imágenes visuales electrónicas como números, cartas, símbolos, figuras u otras similares, independientemente de que en alguna etapa de su desarrollo intervenga directa o indirectamente el azar;
+I. Aquellos en los que el premio se pueda obtener por la destreza del participante en el uso de máquinas, que en su desarrollo utilicen imágenes visuales electrónicas como números, cartas, símbolos, figuras u otras similares, independientemente de que en alguna etapa de su desarrollo intervenga directa o indirectamente el azar;
 
-Aquellos en los que el participante deba estar presente en el juego, activamente o como espectador, y aquellos juegos en los que el participante haga uso de máquinas que utilicen algoritmos desarrollados en sistemas electrónicos o cualquier otro método mecánico, electrónico o electromagnético en el que el resultado no dependa de factores controlables o susceptibles de ser conocidos o dominados por el participante;
+II. Aquellos en los que el participante deba estar presente en el juego, activamente o como espectador, y aquellos juegos en los que el participante haga uso de máquinas que utilicen algoritmos desarrollados en sistemas electrónicos o cualquier otro método mecánico, electrónico o electromagnético en el que el resultado no dependa de factores controlables o susceptibles de ser conocidos o dominados por el participante;
 
-Los de apuestas remotas, también conocidos como libros foráneos, autorizados por autoridad competente, para captar y operar cruces de apuestas en eventos, competencias deportivas y juegos permitidos por la Ley, realizados en el extranjero o en territorio nacional, transmitidos en tiempo real y de forma simultánea en video o audio o ambos;
+III. Los de apuestas remotas, también conocidos como libros foráneos, autorizados por autoridad competente, para captar y operar cruces de apuestas en eventos, competencias deportivas y juegos permitidos por la Ley, realizados en el extranjero o en territorio nacional, transmitidos en tiempo real y de forma simultánea en video o audio o ambos;
 
-Aquellos establecimientos autorizados por autoridad competente, en los que se reciban, capten, crucen o exploten apuestas; y,
+IV. Aquellos establecimientos autorizados por autoridad competente, en los que se reciban, capten, crucen o exploten apuestas; y,
 
-Aquellas que se entreguen a operadores de los establecimientos por concepto de acceso y utilización de máquinas o instalaciones relacionados con los juegos con apuestas y sorteos.
+V. Aquellas que se entreguen a operadores de los establecimientos por concepto de acceso y utilización de máquinas o instalaciones relacionados con los juegos con apuestas y sorteos.
 
 Lo señalado en las citadas fracciones, es con independencia del nombre con el que se les designe.
 
@@ -374,13 +374,13 @@ Los operadores de los establecimientos en los que se realicen los juegos con apu
 
 Serán responsables solidarios del impuesto, en adición al operador del establecimiento en el que se realicen los juegos y concursos o en los que se instalen las máquinas de juegos, cualquiera de las siguientes personas físicas o morales, cuando no sean ellas quienes reciban los pagos del contribuyente:
 
-Las que organicen, administren, exploten o patrocinen los juegos referidos en el artículo 28;
+I. Las que organicen, administren, exploten o patrocinen los juegos referidos en el artículo 28;
 
-Los arrendatarios de los establecimientos en los que se realicen los juegos o concursos a que se refiere el artículo 29 de esta Ley;
+II. Los arrendatarios de los establecimientos en los que se realicen los juegos o concursos a que se refiere el artículo 29 de esta Ley;
 
-Las que reciban cantidades a fin de permitir a terceros la participación en los juegos objeto del presente impuesto; y,
+III. Las que reciban cantidades a fin de permitir a terceros la participación en los juegos objeto del presente impuesto; y,
 
-Los propietarios o legítimos poseedores de las máquinas de juegos a que se refiere este Capítulo.
+IV. Los propietarios o legítimos poseedores de las máquinas de juegos a que se refiere este Capítulo.
 
 ##### Sección IV · DE LAS OBLIGACIONES
 
@@ -390,17 +390,17 @@ Quienes efectúen las retenciones del impuesto a que se refiere este Capítulo, 
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2023*
 
-Inscribirse en el Registro Estatal de Contribuyentes, a través de la oficina recaudadora que corresponda a su domicilio, dentro de los 15 días hábiles siguientes a la fecha de inicio de sus actividades, mediante la presentación de la forma que al efecto autorice el Servicio de Administración Tributaria del Estado de Michoacán de Ocampo, debiendo adjuntar a la misma, copia de la solicitud de inscripción al Registro Federal de Contribuyentes de la Secretaría de Hacienda y Crédito Público, en la que conste información relacionada con su identidad, que podrá comprender, entre otros datos, nombre, denominación o razón social, actividad, domicilio o ubicación de cada establecimiento u oficina central cuando se trate de instituciones oficiales y en general, los demás datos que permitan su identificación precisa para los efectos de este impuesto;
+I. Inscribirse en el Registro Estatal de Contribuyentes, a través de la oficina recaudadora que corresponda a su domicilio, dentro de los 15 días hábiles siguientes a la fecha de inicio de sus actividades, mediante la presentación de la forma que al efecto autorice el Servicio de Administración Tributaria del Estado de Michoacán de Ocampo, debiendo adjuntar a la misma, copia de la solicitud de inscripción al Registro Federal de Contribuyentes de la Secretaría de Hacienda y Crédito Público, en la que conste información relacionada con su identidad, que podrá comprender, entre otros datos, nombre, denominación o razón social, actividad, domicilio o ubicación de cada establecimiento u oficina central cuando se trate de instituciones oficiales y en general, los demás datos que permitan su identificación precisa para los efectos de este impuesto;
 
-Presentar ante las mismas oficinas a que se refiere el párrafo anterior, dentro del plazo señalado, los avisos de cambio de denominación o razón social, cambio de domicilio fiscal, suspensión o reanudación de actividades, apertura o cierre de establecimientos, de liquidación o apertura de sucesión y de cancelación en el Registro Estatal de Contribuyentes.
+II. Presentar ante las mismas oficinas a que se refiere el párrafo anterior, dentro del plazo señalado, los avisos de cambio de denominación o razón social, cambio de domicilio fiscal, suspensión o reanudación de actividades, apertura o cierre de establecimientos, de liquidación o apertura de sucesión y de cancelación en el Registro Estatal de Contribuyentes.
 
 Para efectos de lo dispuesto en esta fracción, se aplicarán supletoriamente las disposiciones que regulan esta materia, establecidas en el Código Fiscal de la Federación y su Reglamento, así como el Código Fiscal del Estado;
 
-Presentar los avisos, datos, documentos e informes que le sean requeridos por la autoridad fiscal, en relación con este impuesto, en los términos que se señalen en el documento respectivo;
+III. Presentar los avisos, datos, documentos e informes que le sean requeridos por la autoridad fiscal, en relación con este impuesto, en los términos que se señalen en el documento respectivo;
 
-Registrar y conservar la documentación relacionada con las constancias, comprobantes fiscales y las retenciones de este impuesto así como la contabilidad que están obligados a llevar conforme al Código Fiscal de la Federación y su Reglamento, por cada uno de los establecimientos, por cada operación por la que se deba pagar este impuesto y sus características, relacionándolas con la documentación comprobatoria, de tal forma que se pueda identificar claramente la base y el impuesto que corresponda en cada caso; y,
+IV. Registrar y conservar la documentación relacionada con las constancias, comprobantes fiscales y las retenciones de este impuesto así como la contabilidad que están obligados a llevar conforme al Código Fiscal de la Federación y su Reglamento, por cada uno de los establecimientos, por cada operación por la que se deba pagar este impuesto y sus características, relacionándolas con la documentación comprobatoria, de tal forma que se pueda identificar claramente la base y el impuesto que corresponda en cada caso; y,
 
-Proporcionar, a las personas a quienes les efectúen pagos por los conceptos a que se refiere este Capítulo, comprobante fiscal en el que conste el monto de la operación, y el impuesto retenido que fue enterado.
+V. Proporcionar, a las personas a quienes les efectúen pagos por los conceptos a que se refiere este Capítulo, comprobante fiscal en el que conste el monto de la operación, y el impuesto retenido que fue enterado.
 
 #### Capítulo VI · DEL IMPUESTO A LOS PREMIOS GENERADOS EN JUEGOS CON APUESTAS
 
@@ -418,13 +418,13 @@ Es objeto de este impuesto, la obtención de premios en los términos del párra
 
 Es base de este Impuesto el valor del premio, el cual se constituye con el valor en dinero o en especie que resulte de restar al monto del recurso obtenido en los juegos a los que se refiere este artículo, la erogación total realizada para la obtención del premio, incluyendo el impuesto pagado por concepto de erogaciones en juegos con apuestas:
 
-Tratándose de premios en efectivo, el monto total del ingreso por los premios obtenidos.
+I. Tratándose de premios en efectivo, el monto total del ingreso por los premios obtenidos.
 
-Tratándose de premios en especie, el valor con que se promocione cada uno de los premios o en su defecto:
+II. Tratándose de premios en especie, el valor con que se promocione cada uno de los premios o en su defecto:
 
-El valor de la facturación de compra tratándose de bienes muebles; y
+a) El valor de la facturación de compra tratándose de bienes muebles; y
 
-El valor comercial vigente en el momento de su entrega tratándose de bienes inmuebles.
+b) El valor comercial vigente en el momento de su entrega tratándose de bienes inmuebles.
 
 ##### Sección II · DE LA TASA
 
@@ -458,17 +458,17 @@ Quienes entreguen los premios a que se refiere este Capítulo, además de efectu
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2023*
 
-Inscribirse en el Registro Estatal de Contribuyentes, a través de la oficina recaudadora que corresponda a su domicilio, dentro de los 30 días hábiles siguientes a la fecha de inicio de sus actividades, mediante la presentación de la forma que al efecto autorice el Servicio de Administración Tributaria del Estado de Michoacán de Ocampo, debiendo adjuntar a la misma, copia de la solicitud de inscripción al Registro Federal de Contribuyentes de la Secretaría de Hacienda y Crédito Público, en la que conste información relacionada con su identidad, que podrá comprender, entre otros datos, nombre, denominación o razón social, actividad, domicilio o ubicación de cada establecimiento u oficina central cuando se trate de instituciones oficiales y en general, los demás datos que permitan su identificación precisa para los efectos de este impuesto;
+I. Inscribirse en el Registro Estatal de Contribuyentes, a través de la oficina recaudadora que corresponda a su domicilio, dentro de los 30 días hábiles siguientes a la fecha de inicio de sus actividades, mediante la presentación de la forma que al efecto autorice el Servicio de Administración Tributaria del Estado de Michoacán de Ocampo, debiendo adjuntar a la misma, copia de la solicitud de inscripción al Registro Federal de Contribuyentes de la Secretaría de Hacienda y Crédito Público, en la que conste información relacionada con su identidad, que podrá comprender, entre otros datos, nombre, denominación o razón social, actividad, domicilio o ubicación de cada establecimiento u oficina central cuando se trate de instituciones oficiales y en general, los demás datos que permitan su identificación precisa para los efectos de este impuesto;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2023*
 
-Presentar ante las mismas oficinas a que se refiere el párrafo anterior, dentro del plazo señalado, los avisos de cambio de denominación o razón social, cambio de domicilio fiscal, suspensión o reanudación de actividades, apertura o cierre de establecimientos, de liquidación o apertura de sucesión y de cancelación en el Registro Estatal de Contribuyentes.
+II. Presentar ante las mismas oficinas a que se refiere el párrafo anterior, dentro del plazo señalado, los avisos de cambio de denominación o razón social, cambio de domicilio fiscal, suspensión o reanudación de actividades, apertura o cierre de establecimientos, de liquidación o apertura de sucesión y de cancelación en el Registro Estatal de Contribuyentes.
 
 Para efectos de lo dispuesto en esta fracción, se aplicarán supletoriamente las disposiciones que regulan esta materia, establecidas en el Código Fiscal de la Federación y su Reglamento, así como el Código Fiscal del Estado;
 
-Presentar los avisos, datos, documentos e informes que le sean requeridos por la autoridad fiscal, en relación con este impuesto, en los términos que se señalen en el documento respectivo; y,
+III. Presentar los avisos, datos, documentos e informes que le sean requeridos por la autoridad fiscal, en relación con este impuesto, en los términos que se señalen en el documento respectivo; y,
 
-Registrar y conservar la documentación relacionada con las constancias, comprobantes fiscales y las retenciones de este impuesto, así como la contabilidad que están obligados a llevar conforme al Código Fiscal de la Federación y su Reglamento, por cada uno de los establecimientos, por cada premio obtenido por la que se deba pagar este impuesto y sus características, relacionándolas con la documentación comprobatoria, de tal forma que se pueda identificar claramente la base y el impuesto que corresponda en cada caso.
+IV. Registrar y conservar la documentación relacionada con las constancias, comprobantes fiscales y las retenciones de este impuesto, así como la contabilidad que están obligados a llevar conforme al Código Fiscal de la Federación y su Reglamento, por cada uno de los establecimientos, por cada premio obtenido por la que se deba pagar este impuesto y sus características, relacionándolas con la documentación comprobatoria, de tal forma que se pueda identificar claramente la base y el impuesto que corresponda en cada caso.
 
 #### Capítulo VII · DEL IMPUESTO SOBRE EROGACIONES POR REMUNERACIÓN AL TRABAJO PERSONAL, PRESTADO BAJO LA DIRECCIÓN Y DEPENDENCIA DE UN PATRÓN
 
@@ -494,35 +494,35 @@ Para los efectos de este impuesto, se considerará remuneración al trabajo pers
 
 No se consideran como parte de la remuneración al trabajo personal subordinado, las prestaciones siguientes:
 
-Los instrumentos de trabajo tales como herramientas, ropa y otros similares;
+I. Los instrumentos de trabajo tales como herramientas, ropa y otros similares;
 
-El ahorro, cuando se integre por depósito semanal, quincenal o mensual, por cantidades iguales que aporten trabajador y patrón o cuando se constituya en forma diversa a la señalada, aun cuando el trabajador pueda retirarlo más de dos veces al año;
+II. El ahorro, cuando se integre por depósito semanal, quincenal o mensual, por cantidades iguales que aporten trabajador y patrón o cuando se constituya en forma diversa a la señalada, aun cuando el trabajador pueda retirarlo más de dos veces al año;
 
-Las cantidades otorgadas por el patrón para fines sociales de carácter sindical;
+III. Las cantidades otorgadas por el patrón para fines sociales de carácter sindical;
 
-Las aportaciones que el patrón pague a sus trabajadores por concepto de cuotas de seguro de retiro, cesantía en edad avanzada y vejez, adicionales a las establecidas en las disposiciones de seguridad social que le sean aplicables;
+IV. Las aportaciones que el patrón pague a sus trabajadores por concepto de cuotas de seguro de retiro, cesantía en edad avanzada y vejez, adicionales a las establecidas en las disposiciones de seguridad social que le sean aplicables;
 
-Las participaciones en las utilidades de la empresa;
+V. Las participaciones en las utilidades de la empresa;
 
-La alimentación y la habitación cuando se entreguen en forma onerosa a los trabajadores, entendiéndose que son onerosas estas prestaciones cuando el trabajador pague por cada una de ellas, como mínimo, el 20% del valor diario de la Unidad de Medida y Actualización;
+VI. La alimentación y la habitación cuando se entreguen en forma onerosa a los trabajadores, entendiéndose que son onerosas estas prestaciones cuando el trabajador pague por cada una de ellas, como mínimo, el 20% del valor diario de la Unidad de Medida y Actualización;
 
-Las despensas en especie o en dinero, siempre y cuando su importe no rebase el 40% del valor diario de la Unidad de Medida y Actualización;
+VII. Las despensas en especie o en dinero, siempre y cuando su importe no rebase el 40% del valor diario de la Unidad de Medida y Actualización;
 
-Los premios por asistencia y puntualidad siempre que el importe por cada uno de estos conceptos no rebase el 10% del salario;
+VIII. Los premios por asistencia y puntualidad siempre que el importe por cada uno de estos conceptos no rebase el 10% del salario;
 
-Las cantidades aportadas para fines sociales, considerándose como tales las entregas para constituir fondos de algún plan de pensiones establecido por el patrón o derivado de contratación colectiva. Los planes de pensiones serán sólo los que reúnan los requisitos que establezca la Comisión Nacional del Sistema de Ahorro para el Retiro;
+IX. Las cantidades aportadas para fines sociales, considerándose como tales las entregas para constituir fondos de algún plan de pensiones establecido por el patrón o derivado de contratación colectiva. Los planes de pensiones serán sólo los que reúnan los requisitos que establezca la Comisión Nacional del Sistema de Ahorro para el Retiro;
 
-Las remuneraciones por tiempo extraordinario dentro de los márgenes señalados en la Ley Federal del Trabajo;
+X. Las remuneraciones por tiempo extraordinario dentro de los márgenes señalados en la Ley Federal del Trabajo;
 
-El pago de becas para trabajadores o para sus hijos, seguro de vida y seguro de gastos médicos, cuando en este último caso se contrate de manera general y sea distinto al de las instituciones de seguridad social;
+XI. El pago de becas para trabajadores o para sus hijos, seguro de vida y seguro de gastos médicos, cuando en este último caso se contrate de manera general y sea distinto al de las instituciones de seguridad social;
 
-Los viáticos y gastos de representación efectivamente erogados por cuenta del patrón y que hayan sido debidamente comprobados en los mismos términos que, para su deducibilidad requiere la Ley del Impuesto Sobre la Renta;
+XII. Los viáticos y gastos de representación efectivamente erogados por cuenta del patrón y que hayan sido debidamente comprobados en los mismos términos que, para su deducibilidad requiere la Ley del Impuesto Sobre la Renta;
 
-Las aportaciones a cargo del patrón al Instituto Mexicano del Seguro Social (IMSS), al Instituto del Fondo Nacional para la Vivienda de los Trabajadores (INFONAVIT), al Instituto de Seguridad y Servicios Sociales para los Trabajadores al Servicio del Estado (ISSSTE), a la Dirección de Pensiones Civiles del Estado y al Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas (ISSFAM);
+XIII. Las aportaciones a cargo del patrón al Instituto Mexicano del Seguro Social (IMSS), al Instituto del Fondo Nacional para la Vivienda de los Trabajadores (INFONAVIT), al Instituto de Seguridad y Servicios Sociales para los Trabajadores al Servicio del Estado (ISSSTE), a la Dirección de Pensiones Civiles del Estado y al Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas (ISSFAM);
 
-Las pensiones y jubilaciones en caso de invalidez, vejez, cesantía en edad avanzada y muerte; y,
+XIV. Las pensiones y jubilaciones en caso de invalidez, vejez, cesantía en edad avanzada y muerte; y,
 
-Las vacaciones.
+XV. Las vacaciones.
 
 Tampoco formarán parte de las remuneraciones afectas al pago de este Impuesto, las prestaciones que se paguen a los trabajadores, como consecuencia de terminación de la relación laboral, así como las indemnizaciones por incapacidad física.
 
@@ -550,11 +550,11 @@ El impuesto se causará en el momento en que se realicen las erogaciones por el 
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2023*
 
-Se harán pagos provisionales mensuales a más tardar el 17 del mes siguiente a aquel en que se cause, mediante declaración provisional que deberá presentarse en la oficina recaudadora que corresponda al domicilio del contribuyente, o a través de los medios electrónicos en los sitios de internet o en las sucursales de las instituciones autorizadas por el Servicio de Administración Tributaria del Estado de Michoacán de Ocampo; y,
+I. Se harán pagos provisionales mensuales a más tardar el 17 del mes siguiente a aquel en que se cause, mediante declaración provisional que deberá presentarse en la oficina recaudadora que corresponda al domicilio del contribuyente, o a través de los medios electrónicos en los sitios de internet o en las sucursales de las instituciones autorizadas por el Servicio de Administración Tributaria del Estado de Michoacán de Ocampo; y,
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2024*
 
-El impuesto correspondiente al ejercicio fiscal de que se trate, disminuidos los pagos provisionales, se pagará mediante declaración anual que se presentará en las oficinas señaladas en la fracción I anterior, deberá efectuarse mediante declaración anual, a más tardar el 31 de marzo del año siguiente a aquel en que se cause el impuesto.
+II. El impuesto correspondiente al ejercicio fiscal de que se trate, disminuidos los pagos provisionales, se pagará mediante declaración anual que se presentará en las oficinas señaladas en la fracción I anterior, deberá efectuarse mediante declaración anual, a más tardar el 31 de marzo del año siguiente a aquel en que se cause el impuesto.
 
 Cuando los días 17 y 31, a que se refieren las fracciones I y II anteriores, sean un día inhábil o las oficinas de la autoridad se encuentren cerradas; el plazo se prorrogará al día hábil siguiente.
 
@@ -592,15 +592,15 @@ Los obligados al pago de este impuesto, además de las obligaciones señaladas e
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2023*
 
-Inscribirse en el Registro Estatal de Contribuyentes, a través de la oficina recaudadora que corresponda a su domicilio, dentro de los 30 días hábiles siguientes a la fecha de inicio de sus actividades, mediante la presentación de la forma que al efecto autorice el Servicio de Administración Tributaria del Estado de Michoacán de Ocampo, debiendo adjuntar a la misma, copia de la solicitud de inscripción al Registro Federal de Contribuyentes de la Secretaría de Hacienda y Crédito Público, en la que conste la información relacionada con su identidad, que podrá comprender, entre otros datos, nombre, denominación o razón social, actividad, domicilio o ubicación de cada establecimiento u oficina central cuando se trate de instituciones oficiales y en general, los demás datos que permitan su identificación precisa para los efectos de este impuesto.
+I. Inscribirse en el Registro Estatal de Contribuyentes, a través de la oficina recaudadora que corresponda a su domicilio, dentro de los 30 días hábiles siguientes a la fecha de inicio de sus actividades, mediante la presentación de la forma que al efecto autorice el Servicio de Administración Tributaria del Estado de Michoacán de Ocampo, debiendo adjuntar a la misma, copia de la solicitud de inscripción al Registro Federal de Contribuyentes de la Secretaría de Hacienda y Crédito Público, en la que conste la información relacionada con su identidad, que podrá comprender, entre otros datos, nombre, denominación o razón social, actividad, domicilio o ubicación de cada establecimiento u oficina central cuando se trate de instituciones oficiales y en general, los demás datos que permitan su identificación precisa para los efectos de este impuesto.
 
 Asimismo, deberán presentar copia de la cédula de identificación fiscal expedida por la Secretaría de Hacienda y Crédito Público, así como copia del acta constitutiva donde conste el nombre del representante legal de la persona moral. En caso de no estar especificado en dicha acta, anexar copia del poder notarial expedido al representante legal, así como copia fotostática legible del documento donde conste el Número de Registro Patronal, expedido por el Instituto Mexicano del Seguro Social;
 
-Presentar ante la misma oficina a la que se refiere la fracción anterior, dentro del plazo señalado, los avisos de cambio de denominación o razón social, de domicilio o ubicación de establecimientos u oficinas, de suspensión o reanudación de actividades, de apertura o cierre de establecimientos, de liquidación o apertura de sucesión y de cancelación en el Registro Federal de Contribuyentes.
+II. Presentar ante la misma oficina a la que se refiere la fracción anterior, dentro del plazo señalado, los avisos de cambio de denominación o razón social, de domicilio o ubicación de establecimientos u oficinas, de suspensión o reanudación de actividades, de apertura o cierre de establecimientos, de liquidación o apertura de sucesión y de cancelación en el Registro Federal de Contribuyentes.
 
 Para los efectos de lo dispuesto en este artículo se aplicarán supletoriamente las disposiciones que regulan la materia del Registro Federal de Contribuyentes, establecidas en el Código Fiscal de la Federación y su Reglamento; y,
 
-Presentar los avisos, datos, documentos e informes que le sean requeridos por la autoridad fiscal, en relación con este impuesto, en los términos de lo dispuesto por el Código Fiscal del Estado de Michoacán de Ocampo.
+III. Presentar los avisos, datos, documentos e informes que le sean requeridos por la autoridad fiscal, en relación con este impuesto, en los términos de lo dispuesto por el Código Fiscal del Estado de Michoacán de Ocampo.
 
 ###### Artículo 51.
 
@@ -662,13 +662,13 @@ Cuando no se compruebe que el pago de derechos se ha efectuado previamente a la 
 
 Cuando no se presente el recibo de pago o una vez recibido el mismo se observe que el pago del derecho de que se trate no se efectuó por la totalidad de la cuota que corresponda, el encargado de la prestación de los servicios públicos o del otorgamiento del uso, goce, explotación o aprovechamiento de los bienes de dominio público del Estado, procederá como sigue:
 
-Requerirá al contribuyente para que en un plazo no mayor a 10 días hábiles presente copia del recibo o, en su caso, efectúe la aclaración correspondiente;
+I. Requerirá al contribuyente para que en un plazo no mayor a 10 días hábiles presente copia del recibo o, en su caso, efectúe la aclaración correspondiente;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2023*
 
-Una vez transcurrido el plazo a que se refiere la fracción anterior, si el contribuyente no hubiere presentado la declaración o aclaración correspondiente o de haberla presentado subsistan las diferencias, sin perjuicio de otros procedimientos de aclaración que se señalen en esta Ley, el encargado de la prestación de los servicios públicos o del otorgamiento del uso, goce, explotación o aprovechamiento de los bienes de dominio público del Estado, procederá a determinar los adeudos en el pago de los derechos y remitirá dicha determinación a la Dirección de Recaudación del Servicio de Administración Tributaria del Estado de Michoacán de Ocampo, a fin de que éste último realice la notificación del adeudo y, en su caso, el requerimiento de pago correspondiente; y,
+II. Una vez transcurrido el plazo a que se refiere la fracción anterior, si el contribuyente no hubiere presentado la declaración o aclaración correspondiente o de haberla presentado subsistan las diferencias, sin perjuicio de otros procedimientos de aclaración que se señalen en esta Ley, el encargado de la prestación de los servicios públicos o del otorgamiento del uso, goce, explotación o aprovechamiento de los bienes de dominio público del Estado, procederá a determinar los adeudos en el pago de los derechos y remitirá dicha determinación a la Dirección de Recaudación del Servicio de Administración Tributaria del Estado de Michoacán de Ocampo, a fin de que éste último realice la notificación del adeudo y, en su caso, el requerimiento de pago correspondiente; y,
 
-Deberá suspender el servicio o interrumpir el uso, goce, explotación o aprovechamiento del bien de que se trate.
+III. Deberá suspender el servicio o interrumpir el uso, goce, explotación o aprovechamiento del bien de que se trate.
 
 Al servidor público encargado de la prestación de los servicios o del otorgamiento del uso, goce, explotación o aprovechamiento de los bienes de dominio público del Estado que incumpla con lo dispuesto en este artículo se le impondrán las sanciones que correspondan de acuerdo con la Ley de Responsabilidades Administrativas para el Estado de Michoacán de Ocampo.
 
@@ -704,15 +704,15 @@ Las dependencias y entidades del Poder Ejecutivo del Estado deberán informar a 
 
 Se consideran servicios periódicos por los que se deben pagar derechos, los servicios de control vehicular, tanto para vehículos de servicio particular como público, por los conceptos que se relacionan a continuación:
 
-Por expedición de placas de circulación, incluyendo tarjeta de circulación para vehículos automotores;
+I. Por expedición de placas de circulación, incluyendo tarjeta de circulación para vehículos automotores;
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2022*
 
-Por refrendo anual de circulación;
+II. Por refrendo anual de circulación;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2023*
 
-Por revalidación o refrendo anual de concesiones de servicio público.
+III. Por revalidación o refrendo anual de concesiones de servicio público.
 
 La expedición de permisos provisionales para circular sin placas, procederá únicamente tratándose de vehículos, que tengan que ser trasladados de la localidad donde se adquieran, a la localidad donde el adquirente realice el trámite de obtención de placas, en función de su domicilio.
 
@@ -726,13 +726,13 @@ Queda estrictamente prohibido la venta de permisos de otras entidades dentro del
 
 Los servicios a que se refieren las fracciones I, II y III del artículo anterior, se prestarán por el Servicio de Administración Tributaria del Estado de Michoacán de Ocampo, en los siguientes plazos:
 
-La expedición original de placas de circulación para los vehículos, dentro de los quince días hábiles siguientes a la fecha de adquisición del vehículo.
+I. La expedición original de placas de circulación para los vehículos, dentro de los quince días hábiles siguientes a la fecha de adquisición del vehículo.
 
 Tratándose de vehículos de servicio público, en la misma fecha en que se expida la concesión; y,
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2023*
 
-El refrendo anual de circulación, se cubrirá dentro de los primeros cuatro meses del año calendario de que se trate;
+II. El refrendo anual de circulación, se cubrirá dentro de los primeros cuatro meses del año calendario de que se trate;
 
 En los ejercicios fiscales en que, por disposición de la autoridad competente, se realice canje general de placas, el trámite se realizará en los mismos plazos a que se refieren la fracción anterior, o en su caso, cuando así lo disponga la Ley de Ingresos del Estado, para el Ejercicio Fiscal respectivo.
 
@@ -772,17 +772,17 @@ La autoridad de tránsito municipal y en su caso, por virtud de los convenios qu
 
 El Servicio de Administración Tributaria del Estado de Michoacán de Ocampo, simultáneamente a la recaudación de los "Derechos por Servicios de Transporte Público", llevará el registro y control de vehículos, para lo cual deberá establecer y mantener actualizado el "Registro Estatal Vehicular" para su integración a la "Red Nacional del Sistema Automatizado del Registro Público Vehicular" mediante la realización de las siguientes actividades:
 
-Efectuar los trámites de altas, bajas, cambios y rectificaciones que procedan en el registro, conforme a las reglas generales que expida la Secretaría de Hacienda y Crédito Público;
+I. Efectuar los trámites de altas, bajas, cambios y rectificaciones que procedan en el registro, conforme a las reglas generales que expida la Secretaría de Hacienda y Crédito Público;
 
-Realizar actos de verificación y comprobación para mantener actualizado el «Registro Estatal Vehicular», conforme a los lineamientos y normatividad correspondientes;
+II. Realizar actos de verificación y comprobación para mantener actualizado el «Registro Estatal Vehicular», conforme a los lineamientos y normatividad correspondientes;
 
-Recibir y en su caso requerir los avisos, manifestaciones y demás documentos, que, conforme a las diversas disposiciones legales aplicables, deban presentarse;
+III. Recibir y en su caso requerir los avisos, manifestaciones y demás documentos, que, conforme a las diversas disposiciones legales aplicables, deban presentarse;
 
-Diseñar y emitir los formatos para control vehicular, que deberán contener como mínimo los requisitos que al efecto señale la Secretaría de Hacienda y Crédito Público, o cualquier otra dependencia o entidad federal, mediante la normatividad correspondiente;
+IV. Diseñar y emitir los formatos para control vehicular, que deberán contener como mínimo los requisitos que al efecto señale la Secretaría de Hacienda y Crédito Público, o cualquier otra dependencia o entidad federal, mediante la normatividad correspondiente;
 
-Proporcionar a la Secretaría de Hacienda y Crédito Público, así como a cualquier dependencia o entidad estatal o federal, de conformidad con la normatividad correspondiente, la información actualizada de los registros efectuados en el «Registro Estatal Vehicular», en la forma y términos de la normatividad respectiva; y,
+V. Proporcionar a la Secretaría de Hacienda y Crédito Público, así como a cualquier dependencia o entidad estatal o federal, de conformidad con la normatividad correspondiente, la información actualizada de los registros efectuados en el «Registro Estatal Vehicular», en la forma y términos de la normatividad respectiva; y,
 
-Independientemente de que la Secretaría de Hacienda y Crédito Público, así como cualquier dependencia o entidad estatal o federal no lo establezca en la normativa correspondiente, los propietarios de vehículos solicitarán la baja de las placas anteriores y dotación de nuevas, dentro de los quince días hábiles siguientes a la fecha de presentación de la denuncia ante la autoridad competente, por la pérdida de una o ambas placas, por robo o destrucción total del vehículo; por cambio de servicio y por restricción de circulación en otra Entidad Federativa.
+VI. Independientemente de que la Secretaría de Hacienda y Crédito Público, así como cualquier dependencia o entidad estatal o federal no lo establezca en la normativa correspondiente, los propietarios de vehículos solicitarán la baja de las placas anteriores y dotación de nuevas, dentro de los quince días hábiles siguientes a la fecha de presentación de la denuncia ante la autoridad competente, por la pérdida de una o ambas placas, por robo o destrucción total del vehículo; por cambio de servicio y por restricción de circulación en otra Entidad Federativa.
 
 Para la dotación de placas a los vehículos a que se refieren los supuestos enunciados en el párrafo que antecede, la documentación que se solicite como requisito por la autoridad fiscal estatal, será únicamente para efectos de inscripción de los vehículos, en el «Registro Estatal Vehicular», sin que dicho registro implique el reconocimiento de la autenticidad de los documentos, siendo responsabilidad de los particulares, demostrar la misma, cuando así se requiera por parte de las autoridades competentes.
 
@@ -796,7 +796,7 @@ No se pagarán derechos por los servicios que se presten a Dependencias del Pode
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2024*
 
-Los derechos por la prestación de servicios públicos, por los conceptos referidos a continuación:
+I. Los derechos por la prestación de servicios públicos, por los conceptos referidos a continuación:
 
 1\. Por expedición de placas de circulación, incluyendo tarjeta de circulación para vehículos automotores.
 
@@ -806,51 +806,51 @@ Los derechos por la prestación de servicios públicos, por los conceptos referi
 
 4\. Por holograma de circulación o refrendo anual de calcomanía de circulación; siempre y cuando sean utilizados para la prestación de servicios públicos de:
 
-Rescate;
+A) Rescate;
 
-Patrullas;
+B) Patrullas;
 
-Transportes de limpia del municipio, cuyo servicio no esté concesionado a particulares;
+C) Transportes de limpia del municipio, cuyo servicio no esté concesionado a particulares;
 
-Pipas de agua;
+D) Pipas de agua;
 
-Servicios funerarios;
+E) Servicios funerarios;
 
-Las ambulancias dependientes de cualquiera de esas entidades, de organismos descentralizados de ellas, que presten servicios de seguridad social o de instituciones de beneficencia autorizadas por las leyes de la materia;
+F) Las ambulancias dependientes de cualquiera de esas entidades, de organismos descentralizados de ellas, que presten servicios de seguridad social o de instituciones de beneficencia autorizadas por las leyes de la materia;
 
-Los destinados a cuerpos de bomberos.
+G) Los destinados a cuerpos de bomberos.
 
 La exención anterior, aplicará también a los vehículos de la Federación y de los Municipios; y,
 
-Los vehículos oficiales registrados en el sistema estatal vehicular destinados a servicio social.
+H) Los vehículos oficiales registrados en el sistema estatal vehicular destinados a servicio social.
 
-Tampoco se pagarán derechos por los servicios del Registro Civil siguientes:
+II. Tampoco se pagarán derechos por los servicios del Registro Civil siguientes:
 
-Registro de nacimiento de menores de un año, cuando se hagan en las propias oficinas;
+A) Registro de nacimiento de menores de un año, cuando se hagan en las propias oficinas;
 
-Por reconocimiento de hijos ante el oficial del registro civil, después de registrado el nacimiento;
+B) Por reconocimiento de hijos ante el oficial del registro civil, después de registrado el nacimiento;
 
-Por inscripción de actas de defunción;
+C) Por inscripción de actas de defunción;
 
-Por expedición de certificados, copias certificadas o constancias de reconocimiento de hijos ante el oficial del registro civil y de defunción;
+D) Por expedición de certificados, copias certificadas o constancias de reconocimiento de hijos ante el oficial del registro civil y de defunción;
 
-Por autorización de actas de matrimonio celebrados en forma colectiva; y,
+E) Por autorización de actas de matrimonio celebrados en forma colectiva; y,
 
-Registro de nacimiento y reconocimiento de hijos con motivo de la celebración de matrimonios en forma colectiva.
+F) Registro de nacimiento y reconocimiento de hijos con motivo de la celebración de matrimonios en forma colectiva.
 
-La expedición de copias certificadas, o certificaciones a solicitud de:
+III. La expedición de copias certificadas, o certificaciones a solicitud de:
 
-Los núcleos de población, para asuntos ejidales o comunales;
+A) Los núcleos de población, para asuntos ejidales o comunales;
 
-Los alumnos, respecto de estudios de cualquier grado;
+B) Los alumnos, respecto de estudios de cualquier grado;
 
-Los trabajadores de alguna entidad pública, para acreditar sus servicios o su buena conducta;
+C) Los trabajadores de alguna entidad pública, para acreditar sus servicios o su buena conducta;
 
-Los servidores públicos fiscales del Poder Ejecutivo del Estado, para acreditar la solvencia de sus fiadores;
+D) Los servidores públicos fiscales del Poder Ejecutivo del Estado, para acreditar la solvencia de sus fiadores;
 
-Los acusados, para que surtan sus efectos en los procesos penales que se les instruyan; y,
+E) Los acusados, para que surtan sus efectos en los procesos penales que se les instruyan; y,
 
-Los obreros, para asuntos laborales.
+F) Los obreros, para asuntos laborales.
 
 #### Capítulo III · ACCESORIOS DE DERECHOS
 
@@ -866,29 +866,29 @@ De conformidad con lo previsto por el Código Fiscal del Estado de Michoacán de
 
 Los productos son las contraprestaciones por los servicios que preste el Estado en sus funciones de derecho privado, así como por el uso, aprovechamiento o enajenación de bienes del dominio privado del Estado, como son, entre otros:
 
-Rendimiento o intereses de capital y valores del Estado;
+I. Rendimiento o intereses de capital y valores del Estado;
 
-Venta de publicaciones del Periódico Oficial del Estado;
+II. Venta de publicaciones del Periódico Oficial del Estado;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2023*
 
-Venta de publicaciones oficiales, leyes y reglamentos que edite el Poder Ejecutivo del Estado, conforme al costo señalado por la Dependencia respectiva;
+III. Venta de publicaciones oficiales, leyes y reglamentos que edite el Poder Ejecutivo del Estado, conforme al costo señalado por la Dependencia respectiva;
 
 *REFORMADA, P.O. 23 DE MARZO DE 2026*
 
-Suministro de calcomanías u hologramas y certificados para verificación vehicular de emisiones contaminantes;
+IV. Suministro de calcomanías u hologramas y certificados para verificación vehicular de emisiones contaminantes;
 
 *REFORMADA, P.O. 23 DE MARZO DE 2026*
 
-Otros Productos, como resultado de establecimientos y empresas del Estado, venta de impresos y papel especial; y los demás que señalen las disposiciones aplicables;
+V. Otros Productos, como resultado de establecimientos y empresas del Estado, venta de impresos y papel especial; y los demás que señalen las disposiciones aplicables;
 
 *ADICIONADA, P.O. 23 DE MARZO DE 2026*
 
-Enajenación de Bienes Muebles e Inmuebles; y,
+VI. Enajenación de Bienes Muebles e Inmuebles; y,
 
 *ADICIONADA, P.O. 23 DE MARZO DE 2026*
 
-Arrendamiento y Explotación de Bienes Muebles e Inmuebles.
+VII. Arrendamiento y Explotación de Bienes Muebles e Inmuebles.
 
 ### Título SEXTO · DE LOS APROVECHAMIENTOS
 
@@ -898,57 +898,57 @@ Arrendamiento y Explotación de Bienes Muebles e Inmuebles.
 
 Son los ingresos que percibe el Estado por funciones de derecho público distintos de las contribuciones, de los ingresos derivados de financiamientos y de los que obtengan los organismos descentralizados y las empresas de participación estatal, multas e indemnizaciones no fiscales, reintegros, donativos y otros, así como por uso o enajenación de bienes muebles, inmuebles e intangibles, por recuperaciones de capital o en su caso patrimonio invertido, de conformidad con la legislación aplicable en la materia, como son entre otros:
 
-Por Venta de Bases de Licitación:
+I. Por Venta de Bases de Licitación:
 
-Bases de invitación restringida; y,
+A) Bases de invitación restringida; y,
 
-Bases de Licitación Pública.
+B) Bases de Licitación Pública.
 
-Multas: Multas por infracciones a leyes, reglamentos y demás disposiciones normativas de carácter Estatal;
+II. Multas: Multas por infracciones a leyes, reglamentos y demás disposiciones normativas de carácter Estatal;
 
-Reintegros de Recursos Financieros no devengados por Dependencias y Entidades paraestatales de la Administración Pública Estatal;
+III. Reintegros de Recursos Financieros no devengados por Dependencias y Entidades paraestatales de la Administración Pública Estatal;
 
-Donaciones de cualquier naturaleza, distintas a las que se establezcan en las disposiciones de Desarrollo Urbano del Estado;
+IV. Donaciones de cualquier naturaleza, distintas a las que se establezcan en las disposiciones de Desarrollo Urbano del Estado;
 
-Indemnizaciones por cheques no pagados por las instituciones bancarias, en los términos de lo dispuesto por el Código Fiscal del Estado de Michoacán de Ocampo, y otras indemnizaciones a favor del Erario Estatal, independientemente de su origen;
+V. Indemnizaciones por cheques no pagados por las instituciones bancarias, en los términos de lo dispuesto por el Código Fiscal del Estado de Michoacán de Ocampo, y otras indemnizaciones a favor del Erario Estatal, independientemente de su origen;
 
-Recuperación de los costos por la realización de los procedimientos de adjudicación de contratos para la adquisición de bienes o servicios, o ejecución de obras públicas, ya sea por licitación pública o por invitación restringida, de conformidad con las leyes y demás disposiciones aplicables en cada materia, como sigue:
+VI. Recuperación de los costos por la realización de los procedimientos de adjudicación de contratos para la adquisición de bienes o servicios, o ejecución de obras públicas, ya sea por licitación pública o por invitación restringida, de conformidad con las leyes y demás disposiciones aplicables en cada materia, como sigue:
 
-Conforme al monto que determine el Comité de Adquisiciones del Poder Ejecutivo, el cual debe resultar suficiente para recuperar el costo de la elaboración de las bases de licitación y de la publicación de la convocatoria respectiva, para la adquisición de bienes o servicios; y,
+A) Conforme al monto que determine el Comité de Adquisiciones del Poder Ejecutivo, el cual debe resultar suficiente para recuperar el costo de la elaboración de las bases de licitación y de la publicación de la convocatoria respectiva, para la adquisición de bienes o servicios; y,
 
-Conforme al monto que determine la dependencia o entidad de que se trate, el cual debe resultar suficiente para recuperar el costo de la elaboración de las bases de licitación y de la publicación de la convocatoria respectiva o envío de las cartas de invitación, para la ejecución de obra pública.
+B) Conforme al monto que determine la dependencia o entidad de que se trate, el cual debe resultar suficiente para recuperar el costo de la elaboración de las bases de licitación y de la publicación de la convocatoria respectiva o envío de las cartas de invitación, para la ejecución de obra pública.
 
 *REFORMADO, P.O. 20 DE DICIEMBRE DE 2023*
 
 Independientemente de la Dependencia, o Entidad de la Administración pública que realice la adjudicación de contratos a que se refieren los incisos anteriores, el importe que se cobre a los proveedores de bienes y servicios y contratistas de obra, deberá enterarse en la caja del Servicio de Administración Tributaria del Estado de Michoacán de Ocampo;
 
-Cuotas de Recuperación de los Centros de Comercialización y Abasto Popular;
+VII. Cuotas de Recuperación de los Centros de Comercialización y Abasto Popular;
 
-Incentivos por Administración de contribuciones municipales coordinadas, en los términos de los convenios respectivos;
+VIII. Incentivos por Administración de contribuciones municipales coordinadas, en los términos de los convenios respectivos;
 
-Ingresos provenientes de lo dispuesto por la Ley de Extinción de Dominio del Estado de Michoacán de Ocampo;
+IX. Ingresos provenientes de lo dispuesto por la Ley de Extinción de Dominio del Estado de Michoacán de Ocampo;
 
-Herencias vacantes, inmuebles mostrencos y legados en favor del Estado;
+X. Herencias vacantes, inmuebles mostrencos y legados en favor del Estado;
 
-Herencias derivadas de juicios sucesorios, distintas de bienes inmuebles que deriven de juicios de la misma naturaleza, que se incorporen directamente al patrimonio del Estado;
+XI. Herencias derivadas de juicios sucesorios, distintas de bienes inmuebles que deriven de juicios de la misma naturaleza, que se incorporen directamente al patrimonio del Estado;
 
-Fianzas que se hagan efectivas a favor del Gobierno del Estado, distintas a las que se otorguen en garantía de créditos fiscales;
+XII. Fianzas que se hagan efectivas a favor del Gobierno del Estado, distintas a las que se otorguen en garantía de créditos fiscales;
 
-Reintegros por responsabilidades de servidores públicos, de conformidad con la Ley de la Materia;
+XIII. Reintegros por responsabilidades de servidores públicos, de conformidad con la Ley de la Materia;
 
-Tesoros ocultos, en un equivalente al 15 por ciento del valor de los bienes, determinado por perito especializado en la materia;
+XIV. Tesoros ocultos, en un equivalente al 15 por ciento del valor de los bienes, determinado por perito especializado en la materia;
 
-Recuperación de Patrimonio Fideicomitido por Liquidación de Fideicomisos;
+XV. Recuperación de Patrimonio Fideicomitido por Liquidación de Fideicomisos;
 
-Recuperación de Primas de Seguro por Siniestros de vehículos terrestres y aéreos;
+XVI. Recuperación de Primas de Seguro por Siniestros de vehículos terrestres y aéreos;
 
-Recuperación de Primas de Seguro por Siniestros Catastróficos (Secretaría de Agricultura y Desarrollo Rural);
+XVII. Recuperación de Primas de Seguro por Siniestros Catastróficos (Secretaría de Agricultura y Desarrollo Rural);
 
-(DEROGADA, P.O. 23 DE MARZO DE 2026)
+XVIII. (DEROGADA, P.O. 23 DE MARZO DE 2026)
 
-(DEROGADA, P.O. 23 DE MARZO DE 2026)
+XIX. (DEROGADA, P.O. 23 DE MARZO DE 2026)
 
-Los contratistas con quienes se celebren contratos de obra pública o de servicios relacionados con la misma, cubrirán un cinco al millar sobre el importe de cada una de las estimaciones de trabajo, para los servicios de vigilancia, inspección y control necesarios para su ejecución. De conformidad con lo dispuesto por el Artículo 43 de la Ley de Obra Pública y Servicios Relacionados con la misma para el Estado de Michoacán de Ocampo y sus Municipios, y al Acuerdo de Coordinación que celebran la Secretaría de la Función Pública y el Estado de Michoacán de Ocampo, cuyo objeto es la realización de un programa de coordinación especial denominado Fortalecimiento del Sistema Estatal de Control y Evaluación de la Gestión Pública, y Colaboración en materia de Transparencia y Combate a la Corrupción, publicado en el Diario Oficial de la Federación el 1 de noviembre del año 2012.
+XX. Los contratistas con quienes se celebren contratos de obra pública o de servicios relacionados con la misma, cubrirán un cinco al millar sobre el importe de cada una de las estimaciones de trabajo, para los servicios de vigilancia, inspección y control necesarios para su ejecución. De conformidad con lo dispuesto por el Artículo 43 de la Ley de Obra Pública y Servicios Relacionados con la misma para el Estado de Michoacán de Ocampo y sus Municipios, y al Acuerdo de Coordinación que celebran la Secretaría de la Función Pública y el Estado de Michoacán de Ocampo, cuyo objeto es la realización de un programa de coordinación especial denominado Fortalecimiento del Sistema Estatal de Control y Evaluación de la Gestión Pública, y Colaboración en materia de Transparencia y Combate a la Corrupción, publicado en el Diario Oficial de la Federación el 1 de noviembre del año 2012.
 
 *REFORMADO, P.O. 20 DE DICIEMBRE DE 2023*
 
@@ -956,9 +956,9 @@ El Servicio de Administración Tributaria del Estado de Michoacán de Ocampo, y 
 
 Las dependencias u organismos públicos federales, estatales o municipales que suscriban convenios o contratos con alguna de las dependencias o entidades paraestatales de la Administración Pública del Estado, por los actos a que se refiere el primer párrafo de esta Fracción, estarán obligados a realizar el pago de los Derechos por los servicios a que se refiere la misma;
 
-Otros Aprovechamientos:
+XXI. Otros Aprovechamientos:
 
-Comité de Adquisiciones del Poder Ejecutivo del Estado
+A) Comité de Adquisiciones del Poder Ejecutivo del Estado
 
 1\. Por inscripción en el Registro de Padrón de Proveedores o ampliación de claves de suministro, para personas físicas o morales residentes en el Estado.
 
@@ -982,17 +982,17 @@ Comité de Adquisiciones del Poder Ejecutivo del Estado
 
 11\. Ampliación de Claves de Suministro para personas físicas o morales residentes en el exterior del Estado de Michoacán de Ocampo.
 
-Servicios para tramitar el Pasaporte ante la Secretaría de Relaciones Exteriores:
+B) Servicios para tramitar el Pasaporte ante la Secretaría de Relaciones Exteriores:
 
-Por los servicios y documentos necesarios para tramitar el Pasaporte en oficinas estatales que funcionan como enlace de la Secretaría de Relaciones Exteriores. (No incluye fotografías).
+I. Por los servicios y documentos necesarios para tramitar el Pasaporte en oficinas estatales que funcionan como enlace de la Secretaría de Relaciones Exteriores. (No incluye fotografías).
 
 *REFORMADO, P.O. 20 DE DICIEMBRE DE 2023*
 
-Cuando los predios que deban donarse a favor del Gobierno del Estado, en términos de lo establecido por el artículo 329 del Código de Desarrollo Urbano del Estado de Michoacán de Ocampo, fueren muy pequeñas de difícil aprovechamiento, el Servicio de Administración Tributaria del Estado de Michoacán de Ocampo, recaudará su equivalente en moneda nacional, conforme a los valores que se determinen.
+C) Cuando los predios que deban donarse a favor del Gobierno del Estado, en términos de lo establecido por el artículo 329 del Código de Desarrollo Urbano del Estado de Michoacán de Ocampo, fueren muy pequeñas de difícil aprovechamiento, el Servicio de Administración Tributaria del Estado de Michoacán de Ocampo, recaudará su equivalente en moneda nacional, conforme a los valores que se determinen.
 
 Cuando se trate de donaciones a favor del Gobierno del Estado, en cumplimiento de la obligación establecida en el citado artículo 329 del Código de Desarrollo Urbano del Estado de Michoacán de Ocampo, el Instituto Registral y Catastral del Estado de Michoacán de Ocampo, vigilará el cumplimiento de dicha obligación, al momento de que se le solicite el servicio de desglose a que se refiere el Capítulo III del Título IV de la Ley de la Función Registral y Catastral del Estado de Michoacán de Ocampo; y,
 
-Otros no especificados.
+XXII. Otros no especificados.
 
 ###### Artículo 72.
 
@@ -1036,25 +1036,25 @@ Son los recursos que recibe el Estado y los Municipios por concepto de participa
 
 Son los ingresos que recibe el Estado que se derivan de la adhesión al Sistema Nacional de Coordinación Fiscal, así como las que correspondan a sistemas estatales de coordinación fiscal, determinados por las leyes correspondientes, como son los siguientes:
 
-Fondo General;
+I. Fondo General;
 
-Fondo de Fomento Municipal;
+II. Fondo de Fomento Municipal;
 
-ISR Participable;
+III. ISR Participable;
 
-Fondo de Compensación en la Exención del Impuesto sobre Automóviles Nuevos;
+IV. Fondo de Compensación en la Exención del Impuesto sobre Automóviles Nuevos;
 
-Impuesto Especial sobre Producción y Servicios;
+V. Impuesto Especial sobre Producción y Servicios;
 
-Incentivo por la Administración del Impuesto sobre Automóviles Nuevos;
+VI. Incentivo por la Administración del Impuesto sobre Automóviles Nuevos;
 
-Fondo de Fiscalización y Recaudación;
+VII. Fondo de Fiscalización y Recaudación;
 
-Fondo de Compensación, derivado del Impuesto Especial sobre Producción y Servicios a la Venta Final de Gasolinas y Diésel;
+VIII. Fondo de Compensación, derivado del Impuesto Especial sobre Producción y Servicios a la Venta Final de Gasolinas y Diésel;
 
-Impuesto Especial sobre Producción y Servicios a la Venta Final de Gasolinas y Diésel; y,
+IX. Impuesto Especial sobre Producción y Servicios a la Venta Final de Gasolinas y Diésel; y,
 
-Derechos de Peaje Puente La Piedad (Capuce).
+X. Derechos de Peaje Puente La Piedad (Capuce).
 
 #### Capítulo II · APORTACIONES
 
@@ -1062,43 +1062,43 @@ Derechos de Peaje Puente La Piedad (Capuce).
 
 Son los ingresos que recibe el Estado y Municipios previstos en la Ley de Coordinación Fiscal, cuyo gasto está condicionado a la consecución y cumplimiento de los objetivos que para cada tipo de aportación que establece la legislación en la materia, como son los siguientes:
 
-Fondo de Aportaciones para la Nómina Educativa y Gasto Operativo:
+I. Fondo de Aportaciones para la Nómina Educativa y Gasto Operativo:
 
-Servicios Personales.
+A) Servicios Personales.
 
-Otros de Gasto Corriente.
+B) Otros de Gasto Corriente.
 
-Gastos de Operación;
+C) Gastos de Operación;
 
-Para los Servicios de Salud;
+II. Para los Servicios de Salud;
 
-Para la Infraestructura Social Estatal;
+III. Para la Infraestructura Social Estatal;
 
-De Aportaciones Múltiples:
+IV. De Aportaciones Múltiples:
 
-Para Alimentación y Asistencia Social;
+A) Para Alimentación y Asistencia Social;
 
-De Aportaciones Múltiples para Infraestructura Educativa Básica;
+B) De Aportaciones Múltiples para Infraestructura Educativa Básica;
 
-De Aportaciones Múltiples para Infraestructura Educativa Media Superior; y,
+C) De Aportaciones Múltiples para Infraestructura Educativa Media Superior; y,
 
-De Aportaciones Múltiples para Infraestructura Educativa Superior;
+D) De Aportaciones Múltiples para Infraestructura Educativa Superior;
 
-Para Educación:
+V. Para Educación:
 
-Tecnológica; y,
+A) Tecnológica; y,
 
-De Adultos;
+B) De Adultos;
 
-Para la Seguridad Pública de los Estados;
+VI. Para la Seguridad Pública de los Estados;
 
-Para el Fortalecimiento de las Entidades Federativas; y,
+VII. Para el Fortalecimiento de las Entidades Federativas; y,
 
-Aportaciones para municipios:
+VIII. Aportaciones para municipios:
 
-Para la Infraestructura Social Municipal y las Demarcaciones Territoriales de la Ciudad de México; y,
+A) Para la Infraestructura Social Municipal y las Demarcaciones Territoriales de la Ciudad de México; y,
 
-Para el Fortalecimiento de los Municipios y las Demarcaciones Territoriales de la Ciudad de México.
+B) Para el Fortalecimiento de los Municipios y las Demarcaciones Territoriales de la Ciudad de México.
 
 #### Capítulo III · CONVENIOS
 
@@ -1106,17 +1106,17 @@ Para el Fortalecimiento de los Municipios y las Demarcaciones Territoriales de l
 
 Son los ingresos que recibe el Estado derivados de convenios de coordinación, colaboración, reasignación o descentralización según corresponda, los cuales se acuerdan entre la Federación y el Estado, como son entre otros los de:
 
-Educación;
+I. Educación;
 
-Salud;
+II. Salud;
 
-Materia Hidráulica;
+III. Materia Hidráulica;
 
-Desarrollo Urbano;
+IV. Desarrollo Urbano;
 
-Grupos vulnerables; y,
+V. Grupos vulnerables; y,
 
-Impartición y procuración de justicia.
+VI. Impartición y procuración de justicia.
 
 #### Capítulo IV · INCENTIVOS DERIVADOS DE LA COLABORACIÓN FISCAL
 
@@ -1124,33 +1124,33 @@ Impartición y procuración de justicia.
 
 Son los ingresos que recibe el Estado, derivados del ejercicio de facultades delegadas por la Federación mediante la celebración de convenios de colaboración administrativa en materia fiscal; que comprenden las funciones de recaudación, fiscalización y Administración de ingresos federales y por las que a cambio reciben incentivos económicos que implican la retribución de su colaboración, como son entre otros, los siguientes:
 
-Incentivos por la Administración del Impuesto Sobre la Renta de Contribuyentes Intermedios;
+I. Incentivos por la Administración del Impuesto Sobre la Renta de Contribuyentes Intermedios;
 
-Incentivos por la Administración del Impuesto Sobre la Renta por Enajenación de Bienes Inmuebles;
+II. Incentivos por la Administración del Impuesto Sobre la Renta por Enajenación de Bienes Inmuebles;
 
-Incentivos por la Administración de Multas Federales no Fiscales y Multas Federales Fiscales;
+III. Incentivos por la Administración de Multas Federales no Fiscales y Multas Federales Fiscales;
 
-Incentivos por la Administración de Derechos por el Otorgamiento de Concesiones, para el Uso o Goce de la Zona Federal Marítimo Terrestre;
+IV. Incentivos por la Administración de Derechos por el Otorgamiento de Concesiones, para el Uso o Goce de la Zona Federal Marítimo Terrestre;
 
-Incentivos provenientes del Régimen de Incorporación Fiscal;
+V. Incentivos provenientes del Régimen de Incorporación Fiscal;
 
-Incentivos por el Fondo de Compensación de Repecos y Régimen de Intermedios;
+VI. Incentivos por el Fondo de Compensación de Repecos y Régimen de Intermedios;
 
-Incentivos por la Administración del Impuesto Sobre la Renta, Impuesto al Valor Agregado, e Impuesto Especial sobre Producción y Servicios de Pequeños Contribuyentes;
+VII. Incentivos por la Administración del Impuesto Sobre la Renta, Impuesto al Valor Agregado, e Impuesto Especial sobre Producción y Servicios de Pequeños Contribuyentes;
 
-Por actos de Fiscalización Concurrente a Contribuyentes de Impuesto al Valor Agregado;
+VIII. Por actos de Fiscalización Concurrente a Contribuyentes de Impuesto al Valor Agregado;
 
-Por Actos de Fiscalización Concurrente a Contribuyentes de Impuesto Sobre la Renta;
+IX. Por Actos de Fiscalización Concurrente a Contribuyentes de Impuesto Sobre la Renta;
 
-Incentivos por Actos de Fiscalización Concurrente a Contribuyentes del Impuesto Especial Sobre Producción y Servicios;
+X. Incentivos por Actos de Fiscalización Concurrente a Contribuyentes del Impuesto Especial Sobre Producción y Servicios;
 
-Incentivos por Vigilancia del Cumplimiento de Obligaciones Fiscales del Impuesto al Valor Agregado;
+XI. Incentivos por Vigilancia del Cumplimiento de Obligaciones Fiscales del Impuesto al Valor Agregado;
 
-Incentivos por Vigilancia del Cumplimiento de Obligaciones Fiscales del Impuesto sobre la Renta;
+XII. Incentivos por Vigilancia del Cumplimiento de Obligaciones Fiscales del Impuesto sobre la Renta;
 
-Incentivos por Vigilancia del Cumplimiento de Obligaciones Fiscales del Impuesto Especial sobre Producción y Servicios; y,
+XIII. Incentivos por Vigilancia del Cumplimiento de Obligaciones Fiscales del Impuesto Especial sobre Producción y Servicios; y,
 
-Por Actos de Fiscalización del cumplimiento de las obligaciones fiscales y aduaneras, derivadas de la introducción de mercancías y vehículos de procedencia extranjera.
+XIV. Por Actos de Fiscalización del cumplimiento de las obligaciones fiscales y aduaneras, derivadas de la introducción de mercancías y vehículos de procedencia extranjera.
 
 #### Capítulo V · FONDOS DISTINTOS DE APORTACIONES
 
@@ -1174,11 +1174,11 @@ Son los recursos que reciben en forma directa o indirecta los entes públicos co
 
 Se consideran ingresos derivados de financiamientos, los siguientes:
 
-Los de corto plazo, de conformidad con lo dispuesto por la Ley de Deuda Pública para el Estado de Michoacán de Ocampo y sus Municipios y la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios;
+I. Los de corto plazo, de conformidad con lo dispuesto por la Ley de Deuda Pública para el Estado de Michoacán de Ocampo y sus Municipios y la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios;
 
-Los de largo plazo, de conformidad con los dispuesto por la Ley de Deuda Pública para el Estado de Michoacán de Ocampo y sus Municipios, la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, así como el decreto Legislativo por el que se constituya el correspondiente empréstito; y,
+II. Los de largo plazo, de conformidad con los dispuesto por la Ley de Deuda Pública para el Estado de Michoacán de Ocampo y sus Municipios, la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, así como el decreto Legislativo por el que se constituya el correspondiente empréstito; y,
 
-En general, todas las operaciones de endeudamiento que comprendan obligaciones a plazos, así como obligaciones de exigibilidad contingente derivadas de actos jurídicos, independientemente de la forma en que se les documente.
+III. En general, todas las operaciones de endeudamiento que comprendan obligaciones a plazos, así como obligaciones de exigibilidad contingente derivadas de actos jurídicos, independientemente de la forma en que se les documente.
 
 ## TRANSITORIOS
 
@@ -1196,39 +1196,39 @@ Los procedimientos que hasta antes de la entrada en vigor del presente Decreto s
 
 Respecto a la Ley de Ingresos contenida en el Apartado Tercero del presente Decreto:
 
-Los ingresos de origen federal que percibirá el Gobierno del Estado, referidos en el artículo 1° codificación numeral 8.1, 8.2, 8.3, 8.4 y 8.5, podrán modificarse conforme a lo siguiente:
+a) Los ingresos de origen federal que percibirá el Gobierno del Estado, referidos en el artículo 1° codificación numeral 8.1, 8.2, 8.3, 8.4 y 8.5, podrán modificarse conforme a lo siguiente:
 
-Los montos de Participaciones en Ingresos Federales referidos en el numeral 8.1, estarán sujetos a lo que se publique en el Decreto de Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2022;
+I. Los montos de Participaciones en Ingresos Federales referidos en el numeral 8.1, estarán sujetos a lo que se publique en el Decreto de Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2022;
 
-Los montos de los Fondos de Aportaciones Federales referidos en el numeral 8.2, estarán sujetos a lo que señale el Decreto de Presupuesto de Egresos de la Federación para el Año 2022;
+II. Los montos de los Fondos de Aportaciones Federales referidos en el numeral 8.2, estarán sujetos a lo que señale el Decreto de Presupuesto de Egresos de la Federación para el Año 2022;
 
-Los montos de los Convenios de Reasignación de Recursos, referidos en el numeral 8.3, se sujetarán a los importes que efectivamente se acuerde por las partes y se consignen en los convenios que en su oportunidad suscriba el Gobierno del Estado de Michoacán de Ocampo, con las dependencias y entidades de la Administración Pública Federal sujetos por a los montos previstos para tal efecto. Dichos montos fueron determinados de conformidad con lo dispuesto por el Artículo 5° de la Ley de Disciplina Financiera para las Entidades Federativas y los Municipios;
+III. Los montos de los Convenios de Reasignación de Recursos, referidos en el numeral 8.3, se sujetarán a los importes que efectivamente se acuerde por las partes y se consignen en los convenios que en su oportunidad suscriba el Gobierno del Estado de Michoacán de Ocampo, con las dependencias y entidades de la Administración Pública Federal sujetos por a los montos previstos para tal efecto. Dichos montos fueron determinados de conformidad con lo dispuesto por el Artículo 5° de la Ley de Disciplina Financiera para las Entidades Federativas y los Municipios;
 
-Los montos de los Incentivos derivados de la Colaboración Fiscal, referidos en el numeral 8.4, se sujetarán a los importes que efectivamente se determinen y recauden;
+IV. Los montos de los Incentivos derivados de la Colaboración Fiscal, referidos en el numeral 8.4, se sujetarán a los importes que efectivamente se determinen y recauden;
 
-Los montos de los Fondos Distintos de Aportaciones, referidos en el numeral 8.5, se sujetarán a los importes que efectivamente se consignen en los convenios que en su oportunidad suscriba el Gobierno del Estado de Michoacán de Ocampo, con las dependencias y entidades de la Administración Pública Federal.
+V. Los montos de los Fondos Distintos de Aportaciones, referidos en el numeral 8.5, se sujetarán a los importes que efectivamente se consignen en los convenios que en su oportunidad suscriba el Gobierno del Estado de Michoacán de Ocampo, con las dependencias y entidades de la Administración Pública Federal.
 
 Al conocerse los montos referidos, la Secretaría de Finanzas y Administración los incorporará en el trimestre fiscal respectivo, que formará parte de la Cuenta Pública de la Hacienda Estatal, para el Ejercicio Fiscal del Año 2022.
 
-Con respecto a los ingresos, de ser necesario, el Titular del Ejecutivo Estatal, a través de la Secretaría de Finanzas y Administración, podrá emitir disposiciones administrativas de carácter general, las cuales tendrán como propósito facilitar y simplificar el cumplimiento de las obligaciones establecidas en la presente Ley;
+b) Con respecto a los ingresos, de ser necesario, el Titular del Ejecutivo Estatal, a través de la Secretaría de Finanzas y Administración, podrá emitir disposiciones administrativas de carácter general, las cuales tendrán como propósito facilitar y simplificar el cumplimiento de las obligaciones establecidas en la presente Ley;
 
-Cuando algún gravamen no se encuentre previsto en esta ley, pero se establezca en alguna ley, acuerdo, o reglamento estatal respectivamente, éste se causará, liquidará y pagará conforme a lo señalado por estos últimos. Asimismo, cuando en alguna ley, acuerdo o reglamento se establezca alguno de los ingresos previstos en esta ley, y además los primeros señalen otros ingresos no considerados en esta última, se podrán aplicar con las cuotas relativas a los servicios con los que guarden mayor semejanza;
+c) Cuando algún gravamen no se encuentre previsto en esta ley, pero se establezca en alguna ley, acuerdo, o reglamento estatal respectivamente, éste se causará, liquidará y pagará conforme a lo señalado por estos últimos. Asimismo, cuando en alguna ley, acuerdo o reglamento se establezca alguno de los ingresos previstos en esta ley, y además los primeros señalen otros ingresos no considerados en esta última, se podrán aplicar con las cuotas relativas a los servicios con los que guarden mayor semejanza;
 
-El 35 por ciento de honorarios referidos en esta ley, se determinarán y pagarán conforme al mecanismo que señale la Secretaría de Finanzas y Administración a través de su Dirección de Contabilidad;
+d) El 35 por ciento de honorarios referidos en esta ley, se determinarán y pagarán conforme al mecanismo que señale la Secretaría de Finanzas y Administración a través de su Dirección de Contabilidad;
 
-Por lo que corresponde a las tres primeras columnas (lado izquierdo) del Artículo 1° de esta Ley, la misma corresponde a la estructura de codificación considerada en el Clasificador por Rubro de Ingresos del Gobierno del Estado de Michoacán, el cual tiene su base en el Clasificador por Rubro de Ingresos, expedido por el Consejo Nacional de Armonización Contable. Por lo que la falta de continuidad en la numeración de la referida codificación, obedece a que alguna numeración se destina a los Ingresos de los Municipios y que no es aplicable al Estado;
+e) Por lo que corresponde a las tres primeras columnas (lado izquierdo) del Artículo 1° de esta Ley, la misma corresponde a la estructura de codificación considerada en el Clasificador por Rubro de Ingresos del Gobierno del Estado de Michoacán, el cual tiene su base en el Clasificador por Rubro de Ingresos, expedido por el Consejo Nacional de Armonización Contable. Por lo que la falta de continuidad en la numeración de la referida codificación, obedece a que alguna numeración se destina a los Ingresos de los Municipios y que no es aplicable al Estado;
 
-Con motivo del Canje General de placas que se llevará a cabo durante el ejercicio fiscal del año 2022, se hace del conocimiento a los propietarios de los vehículos de servicio público, particular y de motocicletas, que el plazo para llevar a cabo dicho canje, y todos aquellos pagos relacionados con la posesión de su vehículo de servicio público, particular y motocicleta, será de seis meses, a partir del 1° de enero hasta el 30 de junio del año 2022.
+f) Con motivo del Canje General de placas que se llevará a cabo durante el ejercicio fiscal del año 2022, se hace del conocimiento a los propietarios de los vehículos de servicio público, particular y de motocicletas, que el plazo para llevar a cabo dicho canje, y todos aquellos pagos relacionados con la posesión de su vehículo de servicio público, particular y motocicleta, será de seis meses, a partir del 1° de enero hasta el 30 de junio del año 2022.
 
 El plazo referido en el párrafo inmediato anterior, tratándose de vehículos de transporte público, considera también todos aquellos derechos señalados en el Artículo 19 de esta Ley, relativos a los Derechos por Servicios de Transporte Público;
 
-A partir del primero de enero del 2022 y hasta el treinta y uno de enero del mismo año, el Titular del Poder Ejecutivo del Estado a través de la Secretaría de Finanzas y Administración, aplicará un descuento del 30 treinta por ciento al pago de derechos por canje general de placas, incluyendo tarjeta de circulación. Durante el mes de febrero, el descuento en la misma materia será del 20 veinte por ciento, y durante el mes de marzo el 10 por ciento, todos del año 2022.
+g) A partir del primero de enero del 2022 y hasta el treinta y uno de enero del mismo año, el Titular del Poder Ejecutivo del Estado a través de la Secretaría de Finanzas y Administración, aplicará un descuento del 30 treinta por ciento al pago de derechos por canje general de placas, incluyendo tarjeta de circulación. Durante el mes de febrero, el descuento en la misma materia será del 20 veinte por ciento, y durante el mes de marzo el 10 por ciento, todos del año 2022.
 
 Se condonan los derechos que se causen por la expedición de permisos de circulación, para vehículos del servicio particular, público y motocicletas, en el supuesto de que al hacer el pago referido en el párrafo anterior, la Secretaría de Finanzas y Administración carezca de láminas con las cuales se pueda concretar la prestación de dicho servicio;
 
-Los propietarios y poseedores de vehículos extranjeros que se encuentren circulando en el estado, en los términos del segundo párrafo del artículo 42 de la Ley de Tránsito y Vialidad del Estado de Michoacán de Ocampo, pagarán por única ocasión, los derechos por inscripción al Registro Único de Vehículos Extranjeros ante la Secretaría de Finanzas y Administración y serán por la cuota equivalente al derecho por concepto de holograma de circulación; y,
+h) Los propietarios y poseedores de vehículos extranjeros que se encuentren circulando en el estado, en los términos del segundo párrafo del artículo 42 de la Ley de Tránsito y Vialidad del Estado de Michoacán de Ocampo, pagarán por única ocasión, los derechos por inscripción al Registro Único de Vehículos Extranjeros ante la Secretaría de Finanzas y Administración y serán por la cuota equivalente al derecho por concepto de holograma de circulación; y,
 
-Durante el mes de enero de 2022, adicional al descuento establecido en el inciso g) en materia de reemplacamiento y tarjeta de circulación, se hará un descuento en la misma materia: del 10% a los autos cuyo valor sea menor a los 100 mil pesos y mayor a 80 mil pesos; del 20% a los autos cuyo valor se (sic) menor a 80 mil pesos y mayor a 60 mil pesos; del 30% a los autos cuyo valor sea menor a 60 mil pesos y mayor a 50 mil pesos; y del 50 % a los autos con valor menor a 50 mil pesos; todos tomando como referencia el precio correspondiente a cada auto contenido en el libro azul del mes de diciembre de 2021. En caso de que el automóvil de que se trate no se encuentre en dicho libro, se tomará como referencia el auto de la misma marca más similar en tipo y más cercano al año o modelo.
+i) Durante el mes de enero de 2022, adicional al descuento establecido en el inciso g) en materia de reemplacamiento y tarjeta de circulación, se hará un descuento en la misma materia: del 10% a los autos cuyo valor sea menor a los 100 mil pesos y mayor a 80 mil pesos; del 20% a los autos cuyo valor se (sic) menor a 80 mil pesos y mayor a 60 mil pesos; del 30% a los autos cuyo valor sea menor a 60 mil pesos y mayor a 50 mil pesos; y del 50 % a los autos con valor menor a 50 mil pesos; todos tomando como referencia el precio correspondiente a cada auto contenido en el libro azul del mes de diciembre de 2021. En caso de que el automóvil de que se trate no se encuentre en dicho libro, se tomará como referencia el auto de la misma marca más similar en tipo y más cercano al año o modelo.
 
 **Transitorio CUARTO.**
 
@@ -1288,15 +1288,15 @@ El presente Decreto entrará en vigor el día 1º de enero de 2023, previa publi
 
 Los Ingresos de Origen Federal que percibirá el Gobierno del Estado, referidos en el artículo 1º codificación numeral 8.1, 8.2, 8.3, 8.4 y 8.5 de la Ley de Ingresos contenida en el presente Decreto, podrán modificarse conforme a lo siguiente:
 
-Los montos de Participaciones en Ingresos Federales referidos en el numeral 8.1, estarán sujetos a lo que se publique en el Decreto de Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2023;
+I. Los montos de Participaciones en Ingresos Federales referidos en el numeral 8.1, estarán sujetos a lo que se publique en el Decreto de Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2023;
 
-Los montos de los Fondos de Aportaciones Federales referidos en el numeral 8.2, estarán sujetos a lo que señale el Decreto de Presupuesto de Egresos de la Federación para el Año 2023;
+II. Los montos de los Fondos de Aportaciones Federales referidos en el numeral 8.2, estarán sujetos a lo que señale el Decreto de Presupuesto de Egresos de la Federación para el Año 2023;
 
-Los montos de los Convenios de Reasignación de Recursos, referidos en el numeral 8.3, se sujetarán a los importes que efectivamente se acuerde por las partes y se consignen en los convenios que en su oportunidad suscriba el Gobierno del Estado de Michoacán de Ocampo, con las dependencias y entidades de la Administración Pública Federal sujetos por a (sic) los montos previstos para tal efecto. Dichos montos fueron determinados de conformidad con lo dispuesto por el artículo 5° de la Ley de Disciplina Financiera para las Entidades Federativas y los Municipios;
+III. Los montos de los Convenios de Reasignación de Recursos, referidos en el numeral 8.3, se sujetarán a los importes que efectivamente se acuerde por las partes y se consignen en los convenios que en su oportunidad suscriba el Gobierno del Estado de Michoacán de Ocampo, con las dependencias y entidades de la Administración Pública Federal sujetos por a (sic) los montos previstos para tal efecto. Dichos montos fueron determinados de conformidad con lo dispuesto por el artículo 5° de la Ley de Disciplina Financiera para las Entidades Federativas y los Municipios;
 
-Los montos de los Incentivos derivados de la Colaboración Fiscal, referidos en el numeral 8.4, se sujetarán a los importes que efectivamente se determinen y recauden;
+IV. Los montos de los Incentivos derivados de la Colaboración Fiscal, referidos en el numeral 8.4, se sujetarán a los importes que efectivamente se determinen y recauden;
 
-Los montos de los Fondos Distintos de Aportaciones, referidos en el numeral 8.5, se sujetarán a los importes que efectivamente se consignen en los convenios que en su oportunidad suscriba el Gobierno del Estado de Michoacán de Ocampo, con las dependencias y entidades de la Administración Pública Federal.
+V. Los montos de los Fondos Distintos de Aportaciones, referidos en el numeral 8.5, se sujetarán a los importes que efectivamente se consignen en los convenios que en su oportunidad suscriba el Gobierno del Estado de Michoacán de Ocampo, con las dependencias y entidades de la Administración Pública Federal.
 
 Al conocerse los montos referidos en este artículo, la Secretaría de Finanzas y Administración los incorporará en el trimestre fiscal respectivo, que formará parte de la Cuenta Pública de la Hacienda Estatal, para el Ejercicio Fiscal del Año 2023.
 
@@ -1320,23 +1320,23 @@ Por lo que corresponde a las tres primeras columnas (lado izquierdo) del artícu
 
 Se implementará el Programa "Apoyo de Escrituración Social" por parte del Gobierno del Estado a través del Instituto Registral y Catastral del Estado de Michoacán de Ocampo durante todo el Ejercicio Fiscal 2023, en materia de Derechos por Servicios de la Dirección del Registro Público de la Propiedad y Derechos por Servicios de Catastro, que consiste en otorgar un estímulo fiscal del 100% de los Derechos que estén obligados a pagar los contribuyentes en materia de inscripción de documentos de propiedad, certificado de libertad de gravamen, desglose de predios, valuación, revisión de aviso y/o cancelación (traslado de dominio) y certificados catastrales siempre y cuando se dé cumplimiento a lo siguiente:
 
-Tengan como objetivo la Regularización de Asentamientos Humanos a través de la Secretaría de Desarrollo Urbano y Movilidad del Estado de Michoacán, el Registro Agrario Nacional y el Instituto Nacional del Suelo Sustentable;
+I. Tengan como objetivo la Regularización de Asentamientos Humanos a través de la Secretaría de Desarrollo Urbano y Movilidad del Estado de Michoacán, el Registro Agrario Nacional y el Instituto Nacional del Suelo Sustentable;
 
-Se hayan cubierto en especie o en pago las Áreas de donación a las que están obligados los interesados al momento de fraccionar;
+II. Se hayan cubierto en especie o en pago las Áreas de donación a las que están obligados los interesados al momento de fraccionar;
 
-Los beneficiarios no cuenten con vivienda propia;
+III. Los beneficiarios no cuenten con vivienda propia;
 
-La familia que ocupe un predio no sea propietaria de otro inmueble o tenga posesión de terrenos en otros asentamientos irregulares y no sea beneficiada por la regulación de más de un lote, cuya superficie no podrá exceder de la extensión determinada por la reglamentación y los programas de desarrollo urbano;
+IV. La familia que ocupe un predio no sea propietaria de otro inmueble o tenga posesión de terrenos en otros asentamientos irregulares y no sea beneficiada por la regulación de más de un lote, cuya superficie no podrá exceder de la extensión determinada por la reglamentación y los programas de desarrollo urbano;
 
-Se encuentren dentro de los municipios de alta y muy alta marginación;
+V. Se encuentren dentro de los municipios de alta y muy alta marginación;
 
-En ningún caso el estímulo fiscal a que se refiere este artículo dará lugar a devolución, compensación, acreditación o saldo a favor alguno;
+VI. En ningún caso el estímulo fiscal a que se refiere este artículo dará lugar a devolución, compensación, acreditación o saldo a favor alguno;
 
-La solicitud del estímulo fiscal a que se refiere el presente programa no constituirá instancia y las resoluciones que dicte la autoridad fiscal al respecto, no podrán ser impugnadas por los medios de defensa;
+VII. La solicitud del estímulo fiscal a que se refiere el presente programa no constituirá instancia y las resoluciones que dicte la autoridad fiscal al respecto, no podrán ser impugnadas por los medios de defensa;
 
-La Secretaría de Finanzas y Administración del Gobierno del Estado de Michoacán deberá expedir las disposiciones de carácter general que sean necesarias para la correcta y debida aplicación del programa de estímulo fiscal; y,
+VIII. La Secretaría de Finanzas y Administración del Gobierno del Estado de Michoacán deberá expedir las disposiciones de carácter general que sean necesarias para la correcta y debida aplicación del programa de estímulo fiscal; y,
 
-Los demás que considere necesarios el Instituto Registral y Catastral del Estado de Michoacán de Ocampo.
+IX. Los demás que considere necesarios el Instituto Registral y Catastral del Estado de Michoacán de Ocampo.
 
 **Transitorio OCTAVO.**
 

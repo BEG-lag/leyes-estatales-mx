@@ -63,19 +63,19 @@ El pago de las contribuciones o aprovechamientos a que se refiere esta Ley se po
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2013*
 
-En las cajas de la Secretaría de Finanzas del Estado.
+a) En las cajas de la Secretaría de Finanzas del Estado.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2013*
 
-En las cajas de las instituciones de banca y crédito autorizadas para ello por la Secretaría de Finanzas del Estado.
+b) En las cajas de las instituciones de banca y crédito autorizadas para ello por la Secretaría de Finanzas del Estado.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2013*
 
-Mediante transferencia electrónica a través de las instituciones de banca y crédito autorizadas para ello por la Secretaría de Finanzas del Estado.
+c) Mediante transferencia electrónica a través de las instituciones de banca y crédito autorizadas para ello por la Secretaría de Finanzas del Estado.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2013*
 
-En las cajas de las empresas comerciales autorizadas para ello por la Secretaría de Finanzas del Estado.
+d) En las cajas de las empresas comerciales autorizadas para ello por la Secretaría de Finanzas del Estado.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2013*
 
@@ -99,9 +99,9 @@ Estas aportaciones no se considerarán ingresos públicos ni generarán obligaci
 
 Con el propósito de garantizar la correcta administración de los recursos obtenidos mediante aportaciones voluntarias, se observarán las siguientes disposiciones:
 
-Las aportaciones voluntarias deberán registrarse en cuentas específicas y mantenerse separadas de los ingresos ordinarios del Estado.
+I. Las aportaciones voluntarias deberán registrarse en cuentas específicas y mantenerse separadas de los ingresos ordinarios del Estado.
 
-La aplicación de dichos recursos se realizará conforme a los fines estipulados en los convenios celebrados con la institución beneficiaria o a las instrucciones del aportante, siempre que no contravengan el interés público ni disposiciones legales aplicables.
+II. La aplicación de dichos recursos se realizará conforme a los fines estipulados en los convenios celebrados con la institución beneficiaria o a las instrucciones del aportante, siempre que no contravengan el interés público ni disposiciones legales aplicables.
 
 ###### Artículo 5º QUINQUIES.
 
@@ -123,35 +123,35 @@ Son objeto de este impuesto la celebración, realización o ejecución en el Est
 
 Se causará el impuesto por los siguientes actos:
 
-La realización de los siguientes negocios jurídicos:
+I. La realización de los siguientes negocios jurídicos:
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2014)
+a) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2014)
 
-Fusión de sociedades civiles y mercantiles;
+b) Fusión de sociedades civiles y mercantiles;
 
-Aumentos de capital de sociedades civiles y mercantiles;
+c) Aumentos de capital de sociedades civiles y mercantiles;
 
-Disolución y liquidación de sociedades;
+d) Disolución y liquidación de sociedades;
 
-Cualquier otra modificación a escrituras constitutivas de sociedades;
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2014*
-
-Contratos de mutuo entre particulares con o sin garantía, así como la constitución de garantías, para el cumplimiento de cualquier otra obligación.
-
-Cesión de los derechos derivados de los actos y contratos a que se refiere el inciso f) anterior;
-
-Otorgamiento, sustitución, renuncia o revocación de poderes;
-
-Rectificaciones o ratificaciones de cualquier acto o contrato;
-
-Celebración de instrumentos privados; y
+e) Cualquier otra modificación a escrituras constitutivas de sociedades;
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2014*
 
-Celebración de contratos de arrendamiento puro o financiero en todas sus modalidades, entre personas de derecho privado.
+f) Contratos de mutuo entre particulares con o sin garantía, así como la constitución de garantías, para el cumplimiento de cualquier otra obligación.
 
-Cualquier otro tipo de acto o contrato que represente o no intereses pecuniarios para los otorgantes, siempre que el acto contenido en éstos no esté gravado por otro impuesto previsto en la presente Ley, así como las actas notariales que contengan certificación de hechos;
+g) Cesión de los derechos derivados de los actos y contratos a que se refiere el inciso f) anterior;
+
+h) Otorgamiento, sustitución, renuncia o revocación de poderes;
+
+i) Rectificaciones o ratificaciones de cualquier acto o contrato;
+
+j) Celebración de instrumentos privados; y
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2014*
+
+k) Celebración de contratos de arrendamiento puro o financiero en todas sus modalidades, entre personas de derecho privado.
+
+II. Cualquier otro tipo de acto o contrato que represente o no intereses pecuniarios para los otorgantes, siempre que el acto contenido en éstos no esté gravado por otro impuesto previsto en la presente Ley, así como las actas notariales que contengan certificación de hechos;
 
 Cuando en un instrumento jurídico se consignen dos o más negocios de los previstos en los incisos anteriores, se cubrirá el impuesto que corresponda a cada uno de ellos.
 
@@ -187,49 +187,49 @@ En el caso de que no exista o no pudiera ser determinable una obligación pecuni
 
 El impuesto se causará de conformidad con las siguientes cuotas o tarifas:
 
-(DEROGADA, P.O. 31 DE DICIEMBRE DE 2014)
+I. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2014)
 
-Por la fusión de sociedades civiles y mercantiles la base del impuesto será la diferencia entre el capital social de la fusionante antes y después de la fusión y sobre dicho monto se causará el impuesto a razón de seis al millar;
+II. Por la fusión de sociedades civiles y mercantiles la base del impuesto será la diferencia entre el capital social de la fusionante antes y después de la fusión y sobre dicho monto se causará el impuesto a razón de seis al millar;
 
-Por los aumentos de capital de sociedades civiles y mercantiles la base será el importe del capital aumentado y sobre dicho monto se causará el impuesto a razón de seis al millar;
-
-*REFORMADA, P.O. 3 DE JULIO DE 2017*
-
-Por la disolución y liquidación de sociedades, se causará el impuesto a razón de una vez el valor diario de la unidad de medida y actualización, por cada acto;
+III. Por los aumentos de capital de sociedades civiles y mercantiles la base será el importe del capital aumentado y sobre dicho monto se causará el impuesto a razón de seis al millar;
 
 *REFORMADA, P.O. 3 DE JULIO DE 2017*
 
-Por cualquier otra modificación a escrituras constitutivas de sociedades, se causará el impuesto a razón de una vez el valor diario de la unidad de medida y actualización, por cada acto;
+IV. Por la disolución y liquidación de sociedades, se causará el impuesto a razón de una vez el valor diario de la unidad de medida y actualización, por cada acto;
+
+*REFORMADA, P.O. 3 DE JULIO DE 2017*
+
+V. Por cualquier otra modificación a escrituras constitutivas de sociedades, se causará el impuesto a razón de una vez el valor diario de la unidad de medida y actualización, por cada acto;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-Por los contratos de mutuo entre particulares con o sin garantía, así como la constitución de garantías, para el cumplimiento de cualquier otra obligación, la base del impuesto será el importe del contrato y sobre dicho monto se causará el impuesto a razón de 6 al millar;
+VI. Por los contratos de mutuo entre particulares con o sin garantía, así como la constitución de garantías, para el cumplimiento de cualquier otra obligación, la base del impuesto será el importe del contrato y sobre dicho monto se causará el impuesto a razón de 6 al millar;
 
-Por la cesión de los derechos derivados de los actos y contratos previsto en la Fracción inmediata anterior la base del impuesto será el monto de los actos jurídicos y sobre dicho monto se causará el impuesto a razón de seis al millar;
-
-*REFORMADA, P.O. 3 DE JULIO DE 2017*
-
-Por el otorgamiento, sustitución, renuncia o revocación de poderes, se causará el impuesto a razón de una vez el valor diario de la unidad de medida y actualización, por cada acto;
+VII. Por la cesión de los derechos derivados de los actos y contratos previsto en la Fracción inmediata anterior la base del impuesto será el monto de los actos jurídicos y sobre dicho monto se causará el impuesto a razón de seis al millar;
 
 *REFORMADA, P.O. 3 DE JULIO DE 2017*
 
-Por las rectificaciones o ratificaciones de cualquier acto o contrato, se causará el impuesto a razón de una vez el valor diario de la unidad de medida y actualización, por cada acto;
+VIII. Por el otorgamiento, sustitución, renuncia o revocación de poderes, se causará el impuesto a razón de una vez el valor diario de la unidad de medida y actualización, por cada acto;
 
 *REFORMADA, P.O. 3 DE JULIO DE 2017*
 
-Por la celebración de instrumentos privados, se causará el impuesto a razón de una vez el valor diario de la unidad de medida y actualización, por cada acto;
+IX. Por las rectificaciones o ratificaciones de cualquier acto o contrato, se causará el impuesto a razón de una vez el valor diario de la unidad de medida y actualización, por cada acto;
+
+*REFORMADA, P.O. 3 DE JULIO DE 2017*
+
+X. Por la celebración de instrumentos privados, se causará el impuesto a razón de una vez el valor diario de la unidad de medida y actualización, por cada acto;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-Por la celebración de contratos de arrendamiento puro o financiero en todas sus modalidades, entre personas de derecho privado, la base será el monto del contrato y sobre dicho monto se causará el impuesto, a razón de seis al millar;
+XI. Por la celebración de contratos de arrendamiento puro o financiero en todas sus modalidades, entre personas de derecho privado, la base será el monto del contrato y sobre dicho monto se causará el impuesto, a razón de seis al millar;
 
 *REFORMADA, P.O. 3 DE JULIO DE 2017*
 
-Por cualquier otro tipo de acto o contrato que represente o no intereses pecuniarios para los otorgantes, siempre que el acto contenido en éstos no esté gravado por otro impuesto estatal, así como las actas notariales que contengan certificación de hechos, se causará el impuesto a razón de una vez el valor diario de la unidad de medida y actualización, por cada acto;
+XII. Por cualquier otro tipo de acto o contrato que represente o no intereses pecuniarios para los otorgantes, siempre que el acto contenido en éstos no esté gravado por otro impuesto estatal, así como las actas notariales que contengan certificación de hechos, se causará el impuesto a razón de una vez el valor diario de la unidad de medida y actualización, por cada acto;
 
 *REFORMADA, P.O. 3 DE JULIO DE 2017*
 
-Cuando no exista o no pudiera ser determinable una obligación pecuniaria derivada de los contratos y/o actos jurídicos y notariales objeto de la presente contribución, se causará el impuesto a razón de una vez el valor diario de la unidad de medida y actualización, por cada acto.
+XIII. Cuando no exista o no pudiera ser determinable una obligación pecuniaria derivada de los contratos y/o actos jurídicos y notariales objeto de la presente contribución, se causará el impuesto a razón de una vez el valor diario de la unidad de medida y actualización, por cada acto.
 
 ##### Sección QUINTA · Del Pago
 
@@ -275,15 +275,15 @@ Para el caso en el que el contribuyente opte por efectuar el pago directamente a
 
 De conformidad con el Artículo anterior, los notarios, corredores, fedatarios públicos o quienes hagan sus veces, tendrán las obligaciones siguientes:
 
-Expedir el documento oficial en el que conste sello y firma del notario, corredor, fedatario público o quienes hagan sus veces, que para tal efecto apruebe la Secretaría de Finanzas del Estado, en el que se haga constar el impuesto causado a cargo del contribuyente, con motivo de la celebración del acto, contrato o documento público o privado, por el que deba expedirse testimonio, registrarse o darse trámite diverso, cuando se opte por aplicar lo dispuesto en el primer párrafo del Artículo 11 BIS de la presente Ley;
+I. Expedir el documento oficial en el que conste sello y firma del notario, corredor, fedatario público o quienes hagan sus veces, que para tal efecto apruebe la Secretaría de Finanzas del Estado, en el que se haga constar el impuesto causado a cargo del contribuyente, con motivo de la celebración del acto, contrato o documento público o privado, por el que deba expedirse testimonio, registrarse o darse trámite diverso, cuando se opte por aplicar lo dispuesto en el primer párrafo del Artículo 11 BIS de la presente Ley;
 
-Expedir el documento oficial en el que conste sello y firma del notario, corredor, fedatario público o quienes hagan sus veces, que para tal efecto apruebe la Secretaría de Finanzas del Estado, en el que se haga constar la cantidad restante del impuesto causado a cargo del contribuyente, con motivo de la celebración del acto, contrato o documento público o privado, por el que deba expedirse el testimonio, registrarse o darse trámite diverso, cuando se actualice el supuesto previsto por el párrafo segundo del Artículo 11 BIS de esta Ley;
+II. Expedir el documento oficial en el que conste sello y firma del notario, corredor, fedatario público o quienes hagan sus veces, que para tal efecto apruebe la Secretaría de Finanzas del Estado, en el que se haga constar la cantidad restante del impuesto causado a cargo del contribuyente, con motivo de la celebración del acto, contrato o documento público o privado, por el que deba expedirse el testimonio, registrarse o darse trámite diverso, cuando se actualice el supuesto previsto por el párrafo segundo del Artículo 11 BIS de esta Ley;
 
-Expedir el documento oficial en el que conste sello y firma del notario, corredor, fedatario público o quienes hagan sus veces, que para tal afecto apruebe la Secretaría de Finanzas del Estado, en el que se haga constar la cantidad a devolver del impuesto causado a cargo del contribuyente, con motivo de la celebración del acto, contrato o documento público o privado, por el que deba expedirse testimonio, registrarse o darse trámite diverso, cuando se actualice el supuesto previsto por el tercer párrafo del Artículo 11 BIS de la presente Ley, aun cuando no sea solicitado por parte del contribuyente;
+III. Expedir el documento oficial en el que conste sello y firma del notario, corredor, fedatario público o quienes hagan sus veces, que para tal afecto apruebe la Secretaría de Finanzas del Estado, en el que se haga constar la cantidad a devolver del impuesto causado a cargo del contribuyente, con motivo de la celebración del acto, contrato o documento público o privado, por el que deba expedirse testimonio, registrarse o darse trámite diverso, cuando se actualice el supuesto previsto por el tercer párrafo del Artículo 11 BIS de la presente Ley, aun cuando no sea solicitado por parte del contribuyente;
 
-Efectuar el pago dentro del plazo previsto por el Artículo 10 de esta Ley, cuando se opte por aplicar lo dispuesto por el primer párrafo del Artículo 11 del propio ordenamiento; y
+IV. Efectuar el pago dentro del plazo previsto por el Artículo 10 de esta Ley, cuando se opte por aplicar lo dispuesto por el primer párrafo del Artículo 11 del propio ordenamiento; y
 
-Presentar las declaraciones en tiempo y forma en las oficinas autorizadas, dentro del plazo previsto en el Artículo 10 de la presente Ley, cuando se esté obligado a ello.
+V. Presentar las declaraciones en tiempo y forma en las oficinas autorizadas, dentro del plazo previsto en el Artículo 10 de la presente Ley, cuando se esté obligado a ello.
 
 ###### Artículo 11 QUATER.
 
@@ -291,13 +291,13 @@ Presentar las declaraciones en tiempo y forma en las oficinas autorizadas, dentr
 
 Se sancionará a los notarios, corredores, fedatarios públicos o quienes hagan sus veces, que incumplan con las obligaciones previstas por el Artículo 11 TER, conforme a lo siguiente:
 
-Con 10 a 100 unidades de medida y actualización diaria, por no sellar o firmar los documentos oficiales que refrieren las fracciones I, II y III del Artículo 11 TER de la presente Ley, cuando se opte por la opción de pago a cargo del contribuyente;
+I. Con 10 a 100 unidades de medida y actualización diaria, por no sellar o firmar los documentos oficiales que refrieren las fracciones I, II y III del Artículo 11 TER de la presente Ley, cuando se opte por la opción de pago a cargo del contribuyente;
 
-Con 10 a 150 unidades de medida y actualización diaria, por no expedir documento oficial cuando se esté obligado a ello, según lo dispuesto por las fracciones I, II y III del Artículo 11 TER;
+II. Con 10 a 150 unidades de medida y actualización diaria, por no expedir documento oficial cuando se esté obligado a ello, según lo dispuesto por las fracciones I, II y III del Artículo 11 TER;
 
-Con 10 a 200 unidades de medida y actualización diaria, por no efectuar el pago dentro del plazo previsto en el presente capítulo, cuando no se siga el procedimiento a que refiere el Artículo 11 BIS; o
+III. Con 10 a 200 unidades de medida y actualización diaria, por no efectuar el pago dentro del plazo previsto en el presente capítulo, cuando no se siga el procedimiento a que refiere el Artículo 11 BIS; o
 
-Con 10 a 200 unidades de medida y actualización diaria, por no presentar la declaración en tiempo y forma ante las oficinas autorizadas, dentro del plazo a que refiere el presente Capítulo.
+IV. Con 10 a 200 unidades de medida y actualización diaria, por no presentar la declaración en tiempo y forma ante las oficinas autorizadas, dentro del plazo a que refiere el presente Capítulo.
 
 ###### Artículo 12.
 
@@ -319,43 +319,43 @@ En los casos en que se protocolicen actos de aumentos de capital de sociedades c
 
 Están exentos del pago de este impuesto:
 
-Los contratos, actos jurídicos e instrumentos celebrados ante fedatario público en que intervengan como partes contratantes el Gobierno Federal, el Estado y los municipios;
+I. Los contratos, actos jurídicos e instrumentos celebrados ante fedatario público en que intervengan como partes contratantes el Gobierno Federal, el Estado y los municipios;
 
-Los actos jurídicos o contratos en los que intervengan como partes contratantes los organismos públicos de seguridad social, órganos autónomos y partidos políticos;
+II. Los actos jurídicos o contratos en los que intervengan como partes contratantes los organismos públicos de seguridad social, órganos autónomos y partidos políticos;
 
-Los contratos o convenios celebrados con instituciones de crédito y sociedades de seguros;
+III. Los contratos o convenios celebrados con instituciones de crédito y sociedades de seguros;
 
-Los contratos de financiamiento relativos a la adquisición de viviendas de interés social, popular o unifamiliar;
+IV. Los contratos de financiamiento relativos a la adquisición de viviendas de interés social, popular o unifamiliar;
 
-Los contratos de arrendamiento de casa habitación;
+V. Los contratos de arrendamiento de casa habitación;
 
-La manifestación de voluntad que realicen las personas para donar sus órganos o tejidos para fines terapéuticos o de investigación;
+VI. La manifestación de voluntad que realicen las personas para donar sus órganos o tejidos para fines terapéuticos o de investigación;
 
-Los actos del estado civil de las personas;
+VII. Los actos del estado civil de las personas;
 
-Los actos que consignen fianzas que se extiendan para excarcelación de presos insolventes y para caucionar el manejo de fondos de empleados públicos;
+VIII. Los actos que consignen fianzas que se extiendan para excarcelación de presos insolventes y para caucionar el manejo de fondos de empleados públicos;
 
-Los actos relativos a la asistencia pública y de la beneficencia privada;
+IX. Los actos relativos a la asistencia pública y de la beneficencia privada;
 
-Los actos relativos a la adquisición de muebles destinados a escuelas, colegios o bibliotecas públicas;
+X. Los actos relativos a la adquisición de muebles destinados a escuelas, colegios o bibliotecas públicas;
 
-Los actos mediante los cuales se reduzca el capital social o se disuelvan sociedades conyugales;
+XI. Los actos mediante los cuales se reduzca el capital social o se disuelvan sociedades conyugales;
 
-Los actos en que se consignen disposiciones testamentarias, así como las adjudicaciones provenientes de disposiciones testamentarias o intestamentarias, así como aquellos actos en donde se constituya o se cancele el régimen de patrimonio familiar;
+XII. Los actos en que se consignen disposiciones testamentarias, así como las adjudicaciones provenientes de disposiciones testamentarias o intestamentarias, así como aquellos actos en donde se constituya o se cancele el régimen de patrimonio familiar;
 
-Los actos que contengan operaciones gravadas con algún otro impuesto establecido por esta Ley o por el Impuesto sobre Adquisición de Inmuebles;
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
-
-Los contratos individuales o colectivos de trabajo;
+XIII. Los actos que contengan operaciones gravadas con algún otro impuesto establecido por esta Ley o por el Impuesto sobre Adquisición de Inmuebles;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-Adjudicación de bienes a víctimas por reparación del daño en términos de la Ley de Ejecución de Sanciones Penales del Estado de Aguascalientes; y
+XIV. Los contratos individuales o colectivos de trabajo;
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
+
+XV. Adjudicación de bienes a víctimas por reparación del daño en términos de la Ley de Ejecución de Sanciones Penales del Estado de Aguascalientes; y
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-La constitución de sociedades civiles y mercantiles.
+XVI. La constitución de sociedades civiles y mercantiles.
 
 ###### Artículo 14.
 
@@ -381,7 +381,7 @@ El objeto de este impuesto son los ingresos provenientes de la realización o ex
 
 Para efectos de este impuesto se entiende por:
 
-Espectáculo público: La realización de eventos a los que se asiste con el propósito de esparcimiento y en los cuales el asistente es espectador pudiendo participar en el desarrollo de los mismos.
+a) Espectáculo público: La realización de eventos a los que se asiste con el propósito de esparcimiento y en los cuales el asistente es espectador pudiendo participar en el desarrollo de los mismos.
 
 Para efectos de este inciso, los eventos generadores de los ingresos gravados por este impuesto se mencionan de manera enunciativa más no limitativa:
 
@@ -409,9 +409,9 @@ Para efectos de este inciso, los eventos generadores de los ingresos gravados po
 
 12\. Eventos de cualquier tipo;
 
-Boleto: Pase, acto o comprobante que permita el acceso a la diversión o espectáculo público, con costo o de cortesía; y
+b) Boleto: Pase, acto o comprobante que permita el acceso a la diversión o espectáculo público, con costo o de cortesía; y
 
-Autoridad Fiscal Estatal: la Secretaría de Finanzas del Estado.
+c) Autoridad Fiscal Estatal: la Secretaría de Finanzas del Estado.
 
 Para efecto del inciso a) de este Artículo, no se consideran espectáculos públicos, los juegos o apuestas a que se refiere el capítulo V del Título Segundo de la presente Ley.
 
@@ -433,15 +433,15 @@ Son responsables solidarios del pago del impuesto:
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2021*
 
-Los propietarios o poseedores de establecimientos e instalaciones en los que por cualquier acto se permita la realización de espectáculos públicos, hasta por el valor del inmueble en el que se lleve a cabo el evento, salvo que den aviso por escrito informando acerca de la celebración del contrato o del acto correspondiente a la Autoridad Fiscal Estatal previamente a la realización de los espectáculos públicos, dando a conocer de manera simultánea dicho acto;
+I. Los propietarios o poseedores de establecimientos e instalaciones en los que por cualquier acto se permita la realización de espectáculos públicos, hasta por el valor del inmueble en el que se lleve a cabo el evento, salvo que den aviso por escrito informando acerca de la celebración del contrato o del acto correspondiente a la Autoridad Fiscal Estatal previamente a la realización de los espectáculos públicos, dando a conocer de manera simultánea dicho acto;
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2021*
 
-Los Servidores Públicos que tengan a su cargo el otorgamiento de permisos o licencias para la celebración de espectáculos públicos, si no expiden el informe a que se refiere el Artículo 27 de esta Ley; y
+II. Los Servidores Públicos que tengan a su cargo el otorgamiento de permisos o licencias para la celebración de espectáculos públicos, si no expiden el informe a que se refiere el Artículo 27 de esta Ley; y
 
 *ADICIONADA, P.O. 29 DE DICIEMBRE DE 2021*
 
-Los demás que señale el Código Fiscal del Estado.
+III. Los demás que señale el Código Fiscal del Estado.
 
 ##### Sección CUARTA · De la Base
 
@@ -483,19 +483,19 @@ Los pagos del impuesto sobre espectáculos públicos, se harán de la siguiente 
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2018*
 
-Al concluir el evento y por conducto del interventor que designe la Autoridad Fiscal Estatal, previa autodeterminación por el contribuyente del Impuesto a pagar.
+I. Al concluir el evento y por conducto del interventor que designe la Autoridad Fiscal Estatal, previa autodeterminación por el contribuyente del Impuesto a pagar.
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2021*
 
-Si los contribuyentes de este impuesto no realizan el pago oportunamente, se hará efectiva la garantía previamente constituida en términos del Código Fiscal del Estado y se hará acreedor a alguna de las sanciones establecidas en el artículo 25 de la presente Ley;
+II. Si los contribuyentes de este impuesto no realizan el pago oportunamente, se hará efectiva la garantía previamente constituida en términos del Código Fiscal del Estado y se hará acreedor a alguna de las sanciones establecidas en el artículo 25 de la presente Ley;
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2018*
 
-Cuando a la conclusión del evento, no hubiera concurrido el interventor designado por la Autoridad Fiscal Estatal, el contribuyente presentará declaración con autodeterminación del impuesto, al siguiente día hábil, pudiendo pagar en cualquiera de las formas establecidas en el Artículo 5° Bis de la presente Ley; o
+III. Cuando a la conclusión del evento, no hubiera concurrido el interventor designado por la Autoridad Fiscal Estatal, el contribuyente presentará declaración con autodeterminación del impuesto, al siguiente día hábil, pudiendo pagar en cualquiera de las formas establecidas en el Artículo 5° Bis de la presente Ley; o
 
 *REFORMADA, P.O. 8 DE AGOSTO DE 2005*
 
-Cuando la venta de boletos se efectúe a través de un tercero que preste el servicio al organizador del evento de que se trate, el pago deberá hacerse a más tardar dentro de los cuatro días hábiles posteriores al evento, siempre y cuando el organizador otorgue garantía a favor de la Secretaría de Finanzas en los términos de este Capítulo.
+IV. Cuando la venta de boletos se efectúe a través de un tercero que preste el servicio al organizador del evento de que se trate, el pago deberá hacerse a más tardar dentro de los cuatro días hábiles posteriores al evento, siempre y cuando el organizador otorgue garantía a favor de la Secretaría de Finanzas en los términos de este Capítulo.
 
 En caso de no otorgarse la garantía señalada en el párrafo anterior, el pago deberá efectuarse en términos de lo dispuesto por la fracción I de este artículo.
 
@@ -509,55 +509,55 @@ Los sujetos de este impuesto, tendrán las siguientes obligaciones:
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Inscribirse en el Padrón Estatal de Contribuyentes, a más tardar tres días antes al en que vayan a dar principio las actividades gravadas. La inscripción podrá hacerse por escrito en las formas autorizadas por la Secretaría de Finanzas del Estado, o en las formas precodificadas correspondientes o a través de medios electrónicos con firma electrónica certificada.
+I. Inscribirse en el Padrón Estatal de Contribuyentes, a más tardar tres días antes al en que vayan a dar principio las actividades gravadas. La inscripción podrá hacerse por escrito en las formas autorizadas por la Secretaría de Finanzas del Estado, o en las formas precodificadas correspondientes o a través de medios electrónicos con firma electrónica certificada.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Presentar los avisos de cambio de domicilio o suspensión de actividades, ante la Autoridad Fiscal Estatal, dentro de los 3 días siguientes a la fecha en que ocurran tales hechos o circunstancias. Tales avisos podrán hacerse por escrito en las formas autorizadas por la Secretaría de Finanzas del Estado o en las forma (sic) precodificadas correspondientes o a través de medios electrónicos con firma electrónica certificada.
+II. Presentar los avisos de cambio de domicilio o suspensión de actividades, ante la Autoridad Fiscal Estatal, dentro de los 3 días siguientes a la fecha en que ocurran tales hechos o circunstancias. Tales avisos podrán hacerse por escrito en las formas autorizadas por la Secretaría de Finanzas del Estado o en las forma (sic) precodificadas correspondientes o a través de medios electrónicos con firma electrónica certificada.
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2018*
 
-Dar aviso por escrito a la Autoridad Fiscal Estatal de los permisos o autorizaciones que les otorguen las autoridades competentes para la realización de espectáculos públicos, a más tardar el día anterior a su realización. Tales avisos podrán hacerse por escrito en las formas autorizadas por la Secretaría de Finanzas o en las formas precodificadas correspondientes o a través de medios electrónicos con firma electrónica certificada.
+III. Dar aviso por escrito a la Autoridad Fiscal Estatal de los permisos o autorizaciones que les otorguen las autoridades competentes para la realización de espectáculos públicos, a más tardar el día anterior a su realización. Tales avisos podrán hacerse por escrito en las formas autorizadas por la Secretaría de Finanzas o en las formas precodificadas correspondientes o a través de medios electrónicos con firma electrónica certificada.
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2018*
 
-Amparar la cuota de admisión con boleto o comprobante de entrada. Dicho comprobante debe contener folio, denominación o razón social del contribuyente, espectáculo de que se trate, precio, fecha, precisar si se trata de boleto de cortesía y contar con el sello de validación por parte de las autoridades fiscales competentes.
+IV. Amparar la cuota de admisión con boleto o comprobante de entrada. Dicho comprobante debe contener folio, denominación o razón social del contribuyente, espectáculo de que se trate, precio, fecha, precisar si se trata de boleto de cortesía y contar con el sello de validación por parte de las autoridades fiscales competentes.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2003*
 
-Conservar los talonarios de boletos, pases o cualquier otro comprobante de admisión.
+V. Conservar los talonarios de boletos, pases o cualquier otro comprobante de admisión.
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2018*
 
-Dar aviso a la Autoridad Fiscal Estatal, de cualquier cambio en los precios fijados para los boletos de entrada o en los programas que correspondan a cada función del espectáculo público, a más tardar el mismo día de la celebración del evento, pero antes de que se lleve a cabo el mismo. Tal aviso podrá hacerse por escrito en las formas autorizadas por la Secretaría de Finanzas del Estado, en las formas precodificadas correspondientes o a través de medios electrónicos con firma electrónica certificada.
+VI. Dar aviso a la Autoridad Fiscal Estatal, de cualquier cambio en los precios fijados para los boletos de entrada o en los programas que correspondan a cada función del espectáculo público, a más tardar el mismo día de la celebración del evento, pero antes de que se lleve a cabo el mismo. Tal aviso podrá hacerse por escrito en las formas autorizadas por la Secretaría de Finanzas del Estado, en las formas precodificadas correspondientes o a través de medios electrónicos con firma electrónica certificada.
 
-(DEROGADA, P.O. 29 DE DICIEMBRE DE 2021)
+VII. (DEROGADA, P.O. 29 DE DICIEMBRE DE 2021)
 
-(DEROGADA, P.O. 29 DE DICIEMBRE DE 2021)
+VIII. (DEROGADA, P.O. 29 DE DICIEMBRE DE 2021)
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2003*
 
-Permitir en los eventos la presencia de los verificadores que hayan sido designados por la Autoridad Fiscal Estatal, quienes darán cuenta de los ingresos obtenidos por la venta de boletos pudiendo éstos recaudar y expedir el recibo oficial al final del evento, respecto de los impuestos autodeterminados por el contribuyente al suscribir la declaración correspondiente, la cual tendrá carácter de definitiva.
+IX. Permitir en los eventos la presencia de los verificadores que hayan sido designados por la Autoridad Fiscal Estatal, quienes darán cuenta de los ingresos obtenidos por la venta de boletos pudiendo éstos recaudar y expedir el recibo oficial al final del evento, respecto de los impuestos autodeterminados por el contribuyente al suscribir la declaración correspondiente, la cual tendrá carácter de definitiva.
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2018*
 
-Presentar declaración del impuesto a pagar respecto a cada evento. Tal declaración podrá hacerse por escrito en las formas autorizadas por la Secretaría de Finanzas del Estado o en las formas precodificadas correspondientes o a través de medios electrónicos con firma electrónica certificada.
+X. Presentar declaración del impuesto a pagar respecto a cada evento. Tal declaración podrá hacerse por escrito en las formas autorizadas por la Secretaría de Finanzas del Estado o en las formas precodificadas correspondientes o a través de medios electrónicos con firma electrónica certificada.
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2021*
 
-Previa solicitud del contribuyente, la Secretaría de Finanzas del Estado podrá autorizar la utilización de sistemas electrónicos alternos de control, para la emisión de boletos de las diversiones y espectáculos públicos que se realicen en el Estado, verificando que dichos sistemas cuenten con niveles de seguridad que garanticen su confiabilidad, respecto a los boletos vendidos y no vendidos.
+XI. Previa solicitud del contribuyente, la Secretaría de Finanzas del Estado podrá autorizar la utilización de sistemas electrónicos alternos de control, para la emisión de boletos de las diversiones y espectáculos públicos que se realicen en el Estado, verificando que dichos sistemas cuenten con niveles de seguridad que garanticen su confiabilidad, respecto a los boletos vendidos y no vendidos.
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Constituir garantía del interés fiscal en alguna de las formas previstas en el Código Fiscal del Estado ante la Autoridad Fiscal Estatal, previamente a la realización del evento, por un monto equivalente al veinte por ciento de los boletos emitidos.
+XII. Constituir garantía del interés fiscal en alguna de las formas previstas en el Código Fiscal del Estado ante la Autoridad Fiscal Estatal, previamente a la realización del evento, por un monto equivalente al veinte por ciento de los boletos emitidos.
 
 *ADICIONADA, P.O. 10 DE DICIEMBRE DE 2018*
 
-Dar aviso por escrito en los casos de ampliación del período en que se realizarán los espectáculos públicos, ante la Secretaría de Finanzas, a más tardar el último día que comprenda el aviso cuya vigencia se vaya a ampliar, y
+XIII. Dar aviso por escrito en los casos de ampliación del período en que se realizarán los espectáculos públicos, ante la Secretaría de Finanzas, a más tardar el último día que comprenda el aviso cuya vigencia se vaya a ampliar, y
 
 *ADICIONADA, P.O. 10 DE DICIEMBRE DE 2018*
 
-Permitir el libre acceso a los interventores designados por la autoridad Recaudadora de la Secretaría de Finanzas, durante la realización del evento.
+XIV. Permitir el libre acceso a los interventores designados por la autoridad Recaudadora de la Secretaría de Finanzas, durante la realización del evento.
 
 ###### Artículo 24.
 
@@ -573,61 +573,61 @@ A quien cometa las infracciones contenidas en el apartado A de este artículo, s
 
 A.- Son infracciones:
 
-No inscribirse en el padrón fiscal de la Autoridad Fiscal Estatal o hacerlo fuera de los plazos legales.
+I. No inscribirse en el padrón fiscal de la Autoridad Fiscal Estatal o hacerlo fuera de los plazos legales.
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2018*
 
-No presentar, no proporcionar o presentar extemporáneamente, los documentos señalados en esta Ley.
+II. No presentar, no proporcionar o presentar extemporáneamente, los documentos señalados en esta Ley.
 
-Presentar los documentos, informes y datos señalados en esta Ley, incompletos o con errores o en forma distinta a lo señalado en esta Ley.
+III. Presentar los documentos, informes y datos señalados en esta Ley, incompletos o con errores o en forma distinta a lo señalado en esta Ley.
 
-Presentar los avisos, declaraciones y los demás documentos señalados en esta Ley, alterados o falsificados.
+IV. Presentar los avisos, declaraciones y los demás documentos señalados en esta Ley, alterados o falsificados.
 
-No expedir el boleto o comprobante de entrada con los requisitos señalados en esta Ley.
+V. No expedir el boleto o comprobante de entrada con los requisitos señalados en esta Ley.
 
-(DEROGADA, P.O. 10 DE DICIEMBRE DE 2018)
-
-*REFORMADA, P.O. 10 DE DICIEMBRE DE 2018*
-
-No pagar el impuesto en términos de esta Ley, salvo que se realice de manera espontánea;
+VI. (DEROGADA, P.O. 10 DE DICIEMBRE DE 2018)
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2018*
 
-Resistirse por cualquier medio a la verificación del cumplimiento de sus obligaciones fiscales; no suministrar los datos, informes y documentos que legalmente puedan exigir los verificadores o impedir el acceso al lugar en donde se lleve a cabo el evento; y
+VII. No pagar el impuesto en términos de esta Ley, salvo que se realice de manera espontánea;
+
+*REFORMADA, P.O. 10 DE DICIEMBRE DE 2018*
+
+VIII. Resistirse por cualquier medio a la verificación del cumplimiento de sus obligaciones fiscales; no suministrar los datos, informes y documentos que legalmente puedan exigir los verificadores o impedir el acceso al lugar en donde se lleve a cabo el evento; y
 
 *ADICIONADA, P.O. 10 DE DICIEMBRE DE 2018*
 
-Los propietarios o poseedores de bienes inmuebles donde se realicen los eventos en su carácter de terceros relacionados que no den aviso a la Autoridad Fiscal Estatal sobre la realización de algún evento para el que fueron contratados.
+IX. Los propietarios o poseedores de bienes inmuebles donde se realicen los eventos en su carácter de terceros relacionados que no den aviso a la Autoridad Fiscal Estatal sobre la realización de algún evento para el que fueron contratados.
 
 B.- Se sancionarán las infracciones señaladas en el apartado anterior con las siguientes multas:
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2018*
 
-De \$5,000.00 a \$10,000.00 a las comprendidas en las fracciones I y II, procediendo las autoridades fiscales a inscribir al Padrón de Contribuyentes al infractor.
+I. De \$5,000.00 a \$10,000.00 a las comprendidas en las fracciones I y II, procediendo las autoridades fiscales a inscribir al Padrón de Contribuyentes al infractor.
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2018*
 
-De \$5,000.00 a \$10,000.00 a la comprendida en la fracción III.
+II. De \$5,000.00 a \$10,000.00 a la comprendida en la fracción III.
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2018*
 
-De \$10,000.00 a \$20,000.00 a la comprendida en la fracción IV.
+III. De \$10,000.00 a \$20,000.00 a la comprendida en la fracción IV.
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2018*
 
-De \$10,000.00 a \$20,000.00 a la comprendida en la fracción V. Lo anterior no libera al contribuyente de pagar el impuesto que se hubiese causado.
+IV. De \$10,000.00 a \$20,000.00 a la comprendida en la fracción V. Lo anterior no libera al contribuyente de pagar el impuesto que se hubiese causado.
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
 
-Del 50% al 90% del impuesto omitido, a la comprendida en la fracción VII;
+V. Del 50% al 90% del impuesto omitido, a la comprendida en la fracción VII;
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2018*
 
-De \$10,000.00 a \$25,000.00 a la comprendida en la fracción VIII. Lo anterior no exime a la autoridad de llevar a cabo la determinación presuntiva de los ingresos acumulables, y
+VI. De \$10,000.00 a \$25,000.00 a la comprendida en la fracción VIII. Lo anterior no exime a la autoridad de llevar a cabo la determinación presuntiva de los ingresos acumulables, y
 
 *ADICIONADA, P.O. 10 DE DICIEMBRE DE 2018*
 
-De \$4,000.00 a \$8,000.00 a la comprendida en la Fracción IX.
+VII. De \$4,000.00 a \$8,000.00 a la comprendida en la Fracción IX.
 
 *REFORMADO, P.O. 10 DE DICIEMBRE DE 2018*
 
@@ -643,13 +643,13 @@ La suspensión a que refiere el párrafo anterior consistirá en el diferimiento
 
 Cuando no se cumplan las obligaciones previstas en esta Ley, la autoridad Fiscal Estatal mediante mandamiento escrito y en uso del ejercicio de sus facultades de comprobación establecidas en el Código Fiscal del Estado de Aguascalientes, discrecionalmente estará facultada para:
 
-Requerir a los contribuyentes, responsables solidarios y/o a los terceros con ellos relacionados, los libros, registros y documentos relacionados con el o los eventos, así como los boletos que no hayan sido vendidos, los cuales deberán tener todas sus secciones y estar adheridos a los talonarios respectivos. Esta obligación podrá cumplirse en forma física o a través de medios electrónicos si los libros, registros o documentos, se conservaran en archivos electrónicos, dentro de un plazo de quince días hábiles siguientes a aquél en que le hayan sido requeridos.
+I. Requerir a los contribuyentes, responsables solidarios y/o a los terceros con ellos relacionados, los libros, registros y documentos relacionados con el o los eventos, así como los boletos que no hayan sido vendidos, los cuales deberán tener todas sus secciones y estar adheridos a los talonarios respectivos. Esta obligación podrá cumplirse en forma física o a través de medios electrónicos si los libros, registros o documentos, se conservaran en archivos electrónicos, dentro de un plazo de quince días hábiles siguientes a aquél en que le hayan sido requeridos.
 
-En caso de que los contribuyentes, responsables solidarios y/o terceros con ellos relacionados no presenten la documentación descrita en la fracción anterior o la presenten incompleta dentro del plazo establecido en dicha fracción, la Autoridad Fiscal Estatal podrá determinar presuntivamente, salvo prueba en contrario, que fueron vendidos todos aquéllos boletos que no sean exhibidos ante la Autoridad Fiscal Estatal, para lo cual podrán considerar la capacidad de aforo del lugar o establecimiento en el que se realice la diversión o espectáculo público, de conformidad con la autorización emitida por la autoridad municipal competente.
+II. En caso de que los contribuyentes, responsables solidarios y/o terceros con ellos relacionados no presenten la documentación descrita en la fracción anterior o la presenten incompleta dentro del plazo establecido en dicha fracción, la Autoridad Fiscal Estatal podrá determinar presuntivamente, salvo prueba en contrario, que fueron vendidos todos aquéllos boletos que no sean exhibidos ante la Autoridad Fiscal Estatal, para lo cual podrán considerar la capacidad de aforo del lugar o establecimiento en el que se realice la diversión o espectáculo público, de conformidad con la autorización emitida por la autoridad municipal competente.
 
-Suspender temporalmente el evento cuando se haya omitido cumplir con las obligaciones previstas en las fracciones I, II, III, IV, V, VI, IX, X y XII del Artículo 23 de la presente Ley.
+III. Suspender temporalmente el evento cuando se haya omitido cumplir con las obligaciones previstas en las fracciones I, II, III, IV, V, VI, IX, X y XII del Artículo 23 de la presente Ley.
 
-Clausurar cuando no cuente con la autorización establecida en la fracción XI del Artículo 23 de la presente Ley o cuando el contribuyente no atienda el requerimiento que refiere la fracción I de este artículo.
+IV. Clausurar cuando no cuente con la autorización establecida en la fracción XI del Artículo 23 de la presente Ley o cuando el contribuyente no atienda el requerimiento que refiere la fracción I de este artículo.
 
 ###### Artículo 27.
 
@@ -673,15 +673,15 @@ Se exenta del pago del Impuesto a:
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-La Federación, el Estado y los Municipios, cuando el objeto del impuesto a que se refiere este Capítulo corresponda a sus funciones de derecho público;
+I. La Federación, el Estado y los Municipios, cuando el objeto del impuesto a que se refiere este Capítulo corresponda a sus funciones de derecho público;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2022*
 
-Las personas morales sin fines de lucro, que cuenten con autorización vigente para recibir donativos deducibles en términos de la Ley del Impuesto Sobre la Renta, que cuenten con domicilio o sucursal en el Estado de Aguascalientes.
+II. Las personas morales sin fines de lucro, que cuenten con autorización vigente para recibir donativos deducibles en términos de la Ley del Impuesto Sobre la Renta, que cuenten con domicilio o sucursal en el Estado de Aguascalientes.
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2018*
 
-Los Partidos Políticos Nacionales con registro, cuando acrediten a satisfacción de la Autoridad Fiscal Estatal que los eventos se realizaron con objeto de allegarse recursos para el cumplimiento de sus fines en período electoral.
+III. Los Partidos Políticos Nacionales con registro, cuando acrediten a satisfacción de la Autoridad Fiscal Estatal que los eventos se realizaron con objeto de allegarse recursos para el cumplimiento de sus fines en período electoral.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
@@ -709,31 +709,31 @@ A. La petición deberá contener los siguientes requisitos en los supuestos señ
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Dirigido a la Dirección General de Recaudación, adscrita a la Subsecretaría de Ingresos de la Secretaría.
+a) Dirigido a la Dirección General de Recaudación, adscrita a la Subsecretaría de Ingresos de la Secretaría.
 
-Firmado por el funcionario público o persona legalmente facultada para hacerlo o el representante legal según sea el caso.
+b) Firmado por el funcionario público o persona legalmente facultada para hacerlo o el representante legal según sea el caso.
 
-Señalar lugar y fecha de expedición de la petición que formula.
+c) Señalar lugar y fecha de expedición de la petición que formula.
 
-Señalar domicilio para oír y recibir notificaciones.
+d) Señalar domicilio para oír y recibir notificaciones.
 
-Señalar nombre de las personas autorizadas para recibir notificaciones.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
-
-Señalar la petición de exención del Impuesto, citando el nombre del evento por el cual la solicita, fecha de realización del mismo, así como el domicilio donde se llevó a cabo.
+e) Señalar nombre de las personas autorizadas para recibir notificaciones.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Señalar el Registro Federal de Contribuyentes de la persona que solicita la exención.
-
-Señalar que el evento corresponde a sus funciones de derecho público, demostrando para que causa fue destinado el monto recaudado, exclusivamente en el supuesto que establece la Fracción I del Artículo 29 de la Ley.
+f) Señalar la petición de exención del Impuesto, citando el nombre del evento por el cual la solicita, fecha de realización del mismo, así como el domicilio donde se llevó a cabo.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Señalar que los fondos recaudados por la realización del evento serán destinados a sus actividades por las que se le autorizó como donataria para recibir donativos deducibles en términos de la Ley del Impuesto Sobre la Renta solo en el supuesto establecido en la fracción II del Artículo 29 de la Ley.
+g) Señalar el Registro Federal de Contribuyentes de la persona que solicita la exención.
 
-Señalar que el evento se realizó con objeto de allegarse recursos para el cumplimiento de sus fines exclusivamente en el supuesto que establece la Fracción III del Artículo 29 de la Ley.
+h) Señalar que el evento corresponde a sus funciones de derecho público, demostrando para que causa fue destinado el monto recaudado, exclusivamente en el supuesto que establece la Fracción I del Artículo 29 de la Ley.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
+
+i) Señalar que los fondos recaudados por la realización del evento serán destinados a sus actividades por las que se le autorizó como donataria para recibir donativos deducibles en términos de la Ley del Impuesto Sobre la Renta solo en el supuesto establecido en la fracción II del Artículo 29 de la Ley.
+
+j) Señalar que el evento se realizó con objeto de allegarse recursos para el cumplimiento de sus fines exclusivamente en el supuesto que establece la Fracción III del Artículo 29 de la Ley.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 31 DE DICIEMBRE DE 2022*
 
@@ -741,27 +741,27 @@ B. Al escrito de petición de exención del impuesto a que se refiere el Artícu
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 10 DE DICIEMBRE DE 2018*
 
-Para lo establecido en las Fracciones I y III del Artículo 29 de esta Ley:
+I. Para lo establecido en las Fracciones I y III del Artículo 29 de esta Ley:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Copia del nombramiento oficial de la persona que promueve, previo cotejo con el original.
+a) Copia del nombramiento oficial de la persona que promueve, previo cotejo con el original.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Copia de la identificación oficial de la persona que promueve, previo cotejo con el original.
+b) Copia de la identificación oficial de la persona que promueve, previo cotejo con el original.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-En su caso, copia del contrato de prestación de servicios del evento de que se trate, previo cotejo con el original, o copia del acuerdo de su órgano colegiado que lo autorice.
+c) En su caso, copia del contrato de prestación de servicios del evento de que se trate, previo cotejo con el original, o copia del acuerdo de su órgano colegiado que lo autorice.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Copia de la Constancia de Situación Fiscal expedida por el Servicio de Administración Tributaria, de la persona con quien celebró el contrato de prestación de servicios a que se refiere el inciso anterior.
+d) Copia de la Constancia de Situación Fiscal expedida por el Servicio de Administración Tributaria, de la persona con quien celebró el contrato de prestación de servicios a que se refiere el inciso anterior.
 
-Acuse de recibo de la Secretaría del aviso presentado ante la misma sobre la realización del evento que se lleve a cabo en el Estado, con diez días hábiles de anticipación a la fecha de realización del mismo, señalando fecha, hora y domicilio en que se llevará a cabo así como el número de boletos y precio, con la descripción correspondiente.
+e) Acuse de recibo de la Secretaría del aviso presentado ante la misma sobre la realización del evento que se lleve a cabo en el Estado, con diez días hábiles de anticipación a la fecha de realización del mismo, señalando fecha, hora y domicilio en que se llevará a cabo así como el número de boletos y precio, con la descripción correspondiente.
 
-Original del comprobante de pago correspondiente a la verificación del evento de que se trate expedido por concepto de derechos por la Secretaría.
+f) Original del comprobante de pago correspondiente a la verificación del evento de que se trate expedido por concepto de derechos por la Secretaría.
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 31 DE DICIEMBRE DE 2022*
 
@@ -771,47 +771,47 @@ Se exime de los requisitos previstos en los incisos c) y d) de la presente fracc
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 10 DE DICIEMBRE DE 2018*
 
-Para lo establecido en la Fracción II del Artículo 29 de esta Ley:
+II. Para lo establecido en la Fracción II del Artículo 29 de esta Ley:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Copia de la escritura pública mediante la cual se demuestre la representación legal de quien promueve, previo cotejo con el original.
+a) Copia de la escritura pública mediante la cual se demuestre la representación legal de quien promueve, previo cotejo con el original.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Copia de los estados de cuenta o recibos bancarios previo cotejo con los originales que indiquen las transferencias sobre lo recaudado y lo destinado a la beneficencia.
+b) Copia de los estados de cuenta o recibos bancarios previo cotejo con los originales que indiquen las transferencias sobre lo recaudado y lo destinado a la beneficencia.
 
 No será necesario el cotejo con los documentos originales, si estos son una representación impresa de un CFDI (comprobante fiscal digital por internet), expedido con los requisitos de la legislación fiscal vigente.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Escrito mediante el cual el representante legal señale bajo protesta de decir verdad que los fondos recaudados por el evento serán destinados a sus actividades por las que se le autorizó como donataria (sic) para recibir donativos deducibles en términos de la Ley del Impuesto Sobre la Renta.
+c) Escrito mediante el cual el representante legal señale bajo protesta de decir verdad que los fondos recaudados por el evento serán destinados a sus actividades por las que se le autorizó como donataria (sic) para recibir donativos deducibles en términos de la Ley del Impuesto Sobre la Renta.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Copia de la autorización vigente que demuestre la calidad de donataria autorizada previo cotejo con la original por la Secretaría de Hacienda y Crédito Público para recibir donativos o bien la copia del Diario Oficial de la Federación donde se haya publicado como donataria autorizada y se encuentre vigente.
+d) Copia de la autorización vigente que demuestre la calidad de donataria autorizada previo cotejo con la original por la Secretaría de Hacienda y Crédito Público para recibir donativos o bien la copia del Diario Oficial de la Federación donde se haya publicado como donataria autorizada y se encuentre vigente.
 
 No será necesario el cotejo con la autorización original, si esta consta en un documento digital, bastará que cuente con los elementos para la validación de su autenticidad en el portal de internet oficial de la autoridad que la emite.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Copia de la identificación oficial del representante legal de la sociedad o asociación, previo cotejo con la original.
+e) Copia de la identificación oficial del representante legal de la sociedad o asociación, previo cotejo con la original.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-En su caso, copia del contrato de prestación de servicios del evento de que se trate, previo cotejo con el original.
+f) En su caso, copia del contrato de prestación de servicios del evento de que se trate, previo cotejo con el original.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Copia de la Constancia de Situación Fiscal expedida por el Servicio de Administración Tributaria, de la persona con quien celebró el contrato de prestación de servicios a que se refiere el inciso anterior.
+g) Copia de la Constancia de Situación Fiscal expedida por el Servicio de Administración Tributaria, de la persona con quien celebró el contrato de prestación de servicios a que se refiere el inciso anterior.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Acuse de recibo de la Secretaría del aviso presentado ante la misma sobre la realización del evento que se lleve a cabo en el Estado, con diez días hábiles de anticipación a la fecha de su realización, señalando fecha, hora y domicilio en que se llevará a cabo, así como el número de boletos y precio, con la descripción correspondiente.
+h) Acuse de recibo de la Secretaría del aviso presentado ante la misma sobre la realización del evento que se lleve a cabo en el Estado, con diez días hábiles de anticipación a la fecha de su realización, señalando fecha, hora y domicilio en que se llevará a cabo, así como el número de boletos y precio, con la descripción correspondiente.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Original del comprobante de pago correspondiente a la verificación del evento de que se trate expedido por concepto de derechos por la Secretaría
+i) Original del comprobante de pago correspondiente a la verificación del evento de que se trate expedido por concepto de derechos por la Secretaría
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 31 DE DICIEMBRE DE 2022*
 
@@ -843,15 +843,15 @@ Es objeto de este impuesto, la tenencia o uso de los siguientes vehículos autom
 
 Para los efectos de este Artículo, se consideran:
 
-Automóviles: vehículos destinados para el transporte de hasta diez pasajeros accionados con motores de combustión interna sin importar el número de cilindros, energía eléctrica y/o híbridos;
+a) Automóviles: vehículos destinados para el transporte de hasta diez pasajeros accionados con motores de combustión interna sin importar el número de cilindros, energía eléctrica y/o híbridos;
 
-Motocicletas: vehículos accionados con motores de combustión interna y/o energía eléctrica y/o híbridos sin importar el número de cilindros, en cualquier denominación que se les dé;
+b) Motocicletas: vehículos accionados con motores de combustión interna y/o energía eléctrica y/o híbridos sin importar el número de cilindros, en cualquier denominación que se les dé;
 
-Ómnibus: vehículos destinados para el transporte de más de diez pasajeros, accionados con motores de combustión interna sin importar el número de cilindros;
+c) Ómnibus: vehículos destinados para el transporte de más de diez pasajeros, accionados con motores de combustión interna sin importar el número de cilindros;
 
-Camiones: vehículos destinados para el transporte de bienes o personas y bienes cuando la ley de la materia lo permita, accionados con motores de combustión interna sin importar el número de cilindros; y
+d) Camiones: vehículos destinados para el transporte de bienes o personas y bienes cuando la ley de la materia lo permita, accionados con motores de combustión interna sin importar el número de cilindros; y
 
-Tractocamiones: vehículos fabricados para arrastrar remolques enganchados mediante sistemas mecánicos o hidráulicos, accionados por motores de combustión interna sin importar el número de cilindros.
+e) Tractocamiones: vehículos fabricados para arrastrar remolques enganchados mediante sistemas mecánicos o hidráulicos, accionados por motores de combustión interna sin importar el número de cilindros.
 
 ###### Artículo 32.
 
@@ -913,23 +913,23 @@ N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE D
 
 Para efectos de este impuesto son responsables solidarios:
 
-Quienes por cualquier título adquieran la propiedad, tenencia o uso de vehículos automotores objeto de este impuesto, sin cerciorarse con la documentación comprobatoria correspondiente de su pago, la responsabilidad solidaria no excederá del monto del impuesto y los accesorios adeudados;
+I. Quienes por cualquier título adquieran la propiedad, tenencia o uso de vehículos automotores objeto de este impuesto, sin cerciorarse con la documentación comprobatoria correspondiente de su pago, la responsabilidad solidaria no excederá del monto del impuesto y los accesorios adeudados;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Las personas físicas o morales con actividad permanente o temporal de compraventa de vehículos automotores, o que los reciban en consignación o comisión, la responsabilidad solidaria no excederá del monto del impuesto y los accesorios adeudados;
+II. Las personas físicas o morales con actividad permanente o temporal de compraventa de vehículos automotores, o que los reciban en consignación o comisión, la responsabilidad solidaria no excederá del monto del impuesto y los accesorios adeudados;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-Los servidores públicos que en ejercicio de sus funciones, autoricen movimientos al padrón vehicular del Estado de Aguascalientes, sin haberse cerciorado que no existan adeudos por este impuesto, correspondiente a los últimos cinco años, salvo en los casos en que el contribuyente acredite que se encuentra liberado de ésta obligación. La responsabilidad solidaria no excederá del monto del impuesto y los accesorios adeudados. Lo anterior, sin perjuicio de las responsabilidades de los servidores públicos del Estado de Aguascalientes.
+III. Los servidores públicos que en ejercicio de sus funciones, autoricen movimientos al padrón vehicular del Estado de Aguascalientes, sin haberse cerciorado que no existan adeudos por este impuesto, correspondiente a los últimos cinco años, salvo en los casos en que el contribuyente acredite que se encuentra liberado de ésta obligación. La responsabilidad solidaria no excederá del monto del impuesto y los accesorios adeudados. Lo anterior, sin perjuicio de las responsabilidades de los servidores públicos del Estado de Aguascalientes.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Quien aparezca como propietario en el Registro del Padrón Vehicular del Estado de Aguascalientes, mientras el nuevo adquirente, o el nuevo tenedor o usuario, no hayan realizado el pago del Impuesto correspondiente; y
+IV. Quien aparezca como propietario en el Registro del Padrón Vehicular del Estado de Aguascalientes, mientras el nuevo adquirente, o el nuevo tenedor o usuario, no hayan realizado el pago del Impuesto correspondiente; y
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-El que enajene un vehículo, cuando a la fecha de la enajenación no se haya realizado el cambio de propietario.
+V. El que enajene un vehículo, cuando a la fecha de la enajenación no se haya realizado el cambio de propietario.
 
 ###### Artículo 35.
 
@@ -939,15 +939,15 @@ N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE D
 
 Se exceptúan del pago de este impuesto los vehículos:
 
-Cuyo usuario o tenedor a que se refiere este Apartado sea una persona con discapacidad permanente, pensionado, jubilado o de personas adultas mayores en términos de la Ley para la Protección Especial de los Adultos Mayores del Estado de Aguascalientes, siempre y cuando acrediten de conformidad con el Reglamento del Padrón Vehicular esta condición ante la Secretaría de Finanzas del Estado.
+I. Cuyo usuario o tenedor a que se refiere este Apartado sea una persona con discapacidad permanente, pensionado, jubilado o de personas adultas mayores en términos de la Ley para la Protección Especial de los Adultos Mayores del Estado de Aguascalientes, siempre y cuando acrediten de conformidad con el Reglamento del Padrón Vehicular esta condición ante la Secretaría de Finanzas del Estado.
 
 Esta excepción se limita a un vehículo por persona.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-Cuyo usuario o tenedor a que se refiere este Apartado, pague los derechos por servicios de control vehicular por el refrendo anual del registro del vehículo en el Padrón Vehicular del Estado, a más tardar el 31 de marzo del ejercicio fiscal que trascurra, de conformidad con la Ley de Ingresos del Estado de Aguascalientes del ejercicio fiscal correspondiente y además, al momento del pago, el contribuyente interesado compruebe ante la Secretaría de Finanzas del Estado no tener adeudos por contribuciones federales y/o estatales derivadas del uso o tenencia del vehículo de que se trate.
+II. Cuyo usuario o tenedor a que se refiere este Apartado, pague los derechos por servicios de control vehicular por el refrendo anual del registro del vehículo en el Padrón Vehicular del Estado, a más tardar el 31 de marzo del ejercicio fiscal que trascurra, de conformidad con la Ley de Ingresos del Estado de Aguascalientes del ejercicio fiscal correspondiente y además, al momento del pago, el contribuyente interesado compruebe ante la Secretaría de Finanzas del Estado no tener adeudos por contribuciones federales y/o estatales derivadas del uso o tenencia del vehículo de que se trate.
 
-Tractores destinados a actividades agrícolas.
+III. Tractores destinados a actividades agrícolas.
 
 ##### Sección SEPTIMA · Del Padrón Vehicular del Estado de Aguascalientes
 
@@ -985,27 +985,27 @@ Los propietarios de los vehículos tienen la obligación de refrendar su registr
 
 Los propietarios de los vehículos, además de las obligaciones señaladas en párrafos anteriores, deberán cumplir con lo siguiente:
 
-Si el vehículo es de procedencia extranjera, deberá acreditar la legal estancia en el país en los términos de la Ley Aduanera.
+I. Si el vehículo es de procedencia extranjera, deberá acreditar la legal estancia en el país en los términos de la Ley Aduanera.
 
-Presentar los avisos siguientes:
+II. Presentar los avisos siguientes:
 
-Alta por inscripción.
+a) Alta por inscripción.
 
-Por cambio de propietario.
+b) Por cambio de propietario.
 
-Por cambio de domicilio.
+c) Por cambio de domicilio.
 
-Por cambio en el servicio a que se encuentra destinado.
+d) Por cambio en el servicio a que se encuentra destinado.
 
-Baja por venta.
+e) Baja por venta.
 
-Baja por robo o destrucción.
+f) Baja por robo o destrucción.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
-Alta por recuperación del vehículo robado, reparado o destruido.
+g) Alta por recuperación del vehículo robado, reparado o destruido.
 
-Canje de placas.
+h) Canje de placas.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2022*
 
@@ -1033,21 +1033,21 @@ Los interesados en llevar a cabo el registro de vehículos, por concepto de insc
 
 Para efectos del Padrón Vehicular del Estado y de esta Ley, se consideran:
 
-Automóviles: Vehículos destinados para el transporte de hasta diez pasajeros accionados con motores de combustión interna sin importar el número de cilindros, energía eléctrica y/o híbridos;
+I. Automóviles: Vehículos destinados para el transporte de hasta diez pasajeros accionados con motores de combustión interna sin importar el número de cilindros, energía eléctrica y/o híbridos;
 
-Motocicletas: Vehículos accionados con motores de combustión interna y/o energía eléctrica y/o híbridos sin importar el número de cilindros, en cualquier denominación que se les dé;
+II. Motocicletas: Vehículos accionados con motores de combustión interna y/o energía eléctrica y/o híbridos sin importar el número de cilindros, en cualquier denominación que se les dé;
 
-Ómnibus: Vehículos destinados para el transporte de más de diez pasajeros, accionados con motores de combustión interna sin importar el número de cilindros;
+III. Ómnibus: Vehículos destinados para el transporte de más de diez pasajeros, accionados con motores de combustión interna sin importar el número de cilindros;
 
-Camiones: Vehículos destinados para el transporte de bienes, o personas y bienes cuando la ley de la materia lo permita, accionados con motores de combustión interna sin importar el número de cilindros; y
+IV. Camiones: Vehículos destinados para el transporte de bienes, o personas y bienes cuando la ley de la materia lo permita, accionados con motores de combustión interna sin importar el número de cilindros; y
 
-Tractocamiones: Vehículos fabricados para arrastrar remolques enganchados mediante sistemas mecánicos o hidráulicos, accionados por motores de combustión interna sin importar el número de cilindros y tractocamiones tipo quinta rueda.
+V. Tractocamiones: Vehículos fabricados para arrastrar remolques enganchados mediante sistemas mecánicos o hidráulicos, accionados por motores de combustión interna sin importar el número de cilindros y tractocamiones tipo quinta rueda.
 
-Vehículo nuevo:
+VI. Vehículo nuevo:
 
-El que se enajena por primera vez al consumidor por el fabricante, ensamblador, distribuidor o comerciantes en el ramo de vehículos.
+a) El que se enajena por primera vez al consumidor por el fabricante, ensamblador, distribuidor o comerciantes en el ramo de vehículos.
 
-El importado definitivamente al País que corresponda al año modelo posterior al ejercicio fiscal que transcurra, al año modelo del ejercicio fiscal que transcurra, o a los nueve años modelos inmediatos anteriores al año de la importación definitiva.
+b) El importado definitivamente al País que corresponda al año modelo posterior al ejercicio fiscal que transcurra, al año modelo del ejercicio fiscal que transcurra, o a los nueve años modelos inmediatos anteriores al año de la importación definitiva.
 
 *ADICIONADA, P.O. 29 DE DICIEMBRE DE 2021*
 
@@ -1055,7 +1055,7 @@ VI-A. Vehículos recreativos todo terreno: vehículos accionados con motores de 
 
 Para efecto de las contribuciones a que se refiere esta Ley, la clasificación contenida en esta fracción, queda excluida de aquellos vehículos que en razón de sus características sean considerados por otras disposiciones legales, como automóviles.
 
-Valor total del vehículo: El precio de enajenación del fabricante, ensamblador, distribuidor autorizado, importador, empresas comerciales con registro ante la Secretaría de Economía como empresa para importar autos usados o comerciantes en el ramo de vehículos, según sea el caso, al consumidor, incluyendo el equipo que provenga de fábrica o el que el enajenante le adicione a solicitud del consumidor, incluyendo las contribuciones que se deban pagar con motivo de la importación, consignado en la primera facturación, a excepción del impuesto al valor agregado.
+VII. Valor total del vehículo: El precio de enajenación del fabricante, ensamblador, distribuidor autorizado, importador, empresas comerciales con registro ante la Secretaría de Economía como empresa para importar autos usados o comerciantes en el ramo de vehículos, según sea el caso, al consumidor, incluyendo el equipo que provenga de fábrica o el que el enajenante le adicione a solicitud del consumidor, incluyendo las contribuciones que se deban pagar con motivo de la importación, consignado en la primera facturación, a excepción del impuesto al valor agregado.
 
 En el valor total del vehículo a que hace referencia el párrafo anterior, no se incluirán los intereses derivados de créditos otorgados para la adquisición del mismo.
 
@@ -1063,39 +1063,39 @@ En el valor total del vehículo a que hace referencia el párrafo anterior, no s
 
 Tratándose de vehículos de procedencia extranjera, o bien, en caso de que no sea posible conocer el valor consignado en la factura de la primera enajenación, se considerará como valor total del vehículo la del promedio del valor de los vehículos de las mismas características y modelo, registrados en el Padrón Vehicular del Estado de Aguascalientes, el cual se llevará a cabo sumando todos los importes de facturas de la primera enajenación al primer consumidor de los vehículos registrados con la misma clave vehicular otorgada por la autoridad competente, de año modelo igual y se divide entre el número de ellas.
 
-Marca: Los signos distintivos consistentes en denominaciones, diseños o formas tridimensionales, que los fabricantes de automóviles y camiones dan a sus vehículos para diferenciarlos de los demás.
+VIII. Marca: Los signos distintivos consistentes en denominaciones, diseños o formas tridimensionales, que los fabricantes de automóviles y camiones dan a sus vehículos para diferenciarlos de los demás.
 
-Año modelo: El año de fabricación o ejercicio automotriz comprendido, por el periodo entre el 1° de octubre del año anterior y el 30 de septiembre del año que transcurra.
+IX. Año modelo: El año de fabricación o ejercicio automotriz comprendido, por el periodo entre el 1° de octubre del año anterior y el 30 de septiembre del año que transcurra.
 
-Modelo: Todas aquellas versiones de la carrocería básica con dos, tres, cuatro o cinco puertas que se deriven de una misma línea. Por carrocería básica se entenderá, el conjunto de piezas metálicas o de plástico, que configuran externamente a un vehículo y de la que derivan los diversos modelos.
+X. Modelo: Todas aquellas versiones de la carrocería básica con dos, tres, cuatro o cinco puertas que se deriven de una misma línea. Por carrocería básica se entenderá, el conjunto de piezas metálicas o de plástico, que configuran externamente a un vehículo y de la que derivan los diversos modelos.
 
-Versión: Cada una de las distintas presentaciones comerciales que tiene un modelo.
+XI. Versión: Cada una de las distintas presentaciones comerciales que tiene un modelo.
 
-Línea:
+XII. Línea:
 
-Automóviles con motor de gasolina o gas sin importar el número de cilindros.
+a) Automóviles con motor de gasolina o gas sin importar el número de cilindros.
 
-Automóviles con motor diesel.
+b) Automóviles con motor diesel.
 
-Camiones con motor de gasolina, gas o diesel.
+c) Camiones con motor de gasolina, gas o diesel.
 
-Tractocamiones tipo quinta rueda.
+d) Tractocamiones tipo quinta rueda.
 
-Autobuses integrales.
+e) Autobuses integrales.
 
-Automóviles eléctricos.
+f) Automóviles eléctricos.
 
-Automóviles híbridos.
+g) Automóviles híbridos.
 
-Motocicletas.
+h) Motocicletas.
 
 *ADICIONADO, P.O. 29 DE DICIEMBRE DE 2021*
 
-Vehículos recreativos todo terreno.
+i) Vehículos recreativos todo terreno.
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2021*
 
-Comerciantes en el ramo de vehículos: Personas físicas o morales, cuya actividad sea la importación y/o venta de vehículos nuevos o usados.
+XIII. Comerciantes en el ramo de vehículos: Personas físicas o morales, cuya actividad sea la importación y/o venta de vehículos nuevos o usados.
 
 APARTADO B
 
@@ -1143,57 +1143,57 @@ Es objeto de este impuesto, la tenencia o uso de los siguientes vehículos autom
 
 Para los efectos de este Apartado, se consideran:
 
-Automóviles: vehículos destinados para el transporte de hasta diez pasajeros accionados con motores de combustión interna sin importar el número de cilindros, energía eléctrica y/o híbridos.
+a) Automóviles: vehículos destinados para el transporte de hasta diez pasajeros accionados con motores de combustión interna sin importar el número de cilindros, energía eléctrica y/o híbridos.
 
-Motocicletas: vehículos accionados con motores de combustión interna y/o energía eléctrica y/o híbridos sin importar el número de cilindros, en cualquier denominación que se les dé;
+b) Motocicletas: vehículos accionados con motores de combustión interna y/o energía eléctrica y/o híbridos sin importar el número de cilindros, en cualquier denominación que se les dé;
 
-Ómnibus: vehículos destinados para el transporte de más de diez pasajeros, accionados con motores de combustión interna sin importar el número de cilindros;
+c) Ómnibus: vehículos destinados para el transporte de más de diez pasajeros, accionados con motores de combustión interna sin importar el número de cilindros;
 
-Camiones: vehículos destinados para el transporte de bienes o personas y bienes cuando la ley de la materia lo permita, accionados con motores de combustión interna sin importar el número de cilindros; y
+d) Camiones: vehículos destinados para el transporte de bienes o personas y bienes cuando la ley de la materia lo permita, accionados con motores de combustión interna sin importar el número de cilindros; y
 
-Tractocamiones: vehículos fabricados para arrastrar remolques enganchados mediante sistemas mecánicos o hidráulicos, accionados por motores de combustión interna sin importar el número de cilindros y tractocamiones tipo quinta rueda.
+e) Tractocamiones: vehículos fabricados para arrastrar remolques enganchados mediante sistemas mecánicos o hidráulicos, accionados por motores de combustión interna sin importar el número de cilindros y tractocamiones tipo quinta rueda.
 
 Para efectos de este Apartado se entiende por:
 
-Vehículo nuevo:
+I. Vehículo nuevo:
 
-El que se enajena por primera vez al consumidor por el fabricante, ensamblador, distribuidor o comerciantes en el ramo de vehículos.
+a) El que se enajena por primera vez al consumidor por el fabricante, ensamblador, distribuidor o comerciantes en el ramo de vehículos.
 
-El importado definitivamente al país que corresponda al año modelo posterior al de aplicación de la ley, al año modelo en que se efectúe la importación, o a los nueve años modelos inmediatos anteriores al año de la importación definitiva.
+b) El importado definitivamente al país que corresponda al año modelo posterior al de aplicación de la ley, al año modelo en que se efectúe la importación, o a los nueve años modelos inmediatos anteriores al año de la importación definitiva.
 
-Valor total del vehículo, el precio de enajenación del fabricante, ensamblador, distribuidor autorizado, importador, empresas comerciales con registro ante la Secretaría de Economía como empresa para importar autos usados o comerciantes en el ramo de vehículos, según sea el caso, al consumidor, incluyendo el equipo que provenga de fábrica o el que el enajenante le adicione a solicitud del consumidor, incluyendo las contribuciones que se deban pagar con motivo de la importación, consignado en la primera facturación, a excepción del impuesto al valor agregado.
+II. Valor total del vehículo, el precio de enajenación del fabricante, ensamblador, distribuidor autorizado, importador, empresas comerciales con registro ante la Secretaría de Economía como empresa para importar autos usados o comerciantes en el ramo de vehículos, según sea el caso, al consumidor, incluyendo el equipo que provenga de fábrica o el que el enajenante le adicione a solicitud del consumidor, incluyendo las contribuciones que se deban pagar con motivo de la importación, consignado en la primera facturación, a excepción del impuesto al valor agregado.
 
 En el valor total del vehículo a que hace referencia el párrafo anterior, no se incluirán los intereses derivados de créditos otorgados para la adquisición del mismo.
 
 Tratándose de vehículos de procedencia extranjera, se considerará como valor total la del promedio del valor de los vehículos de las mismas características y modelo, registrados en el Padrón Vehicular del Estado de Aguascalientes, el cual se llevará a cabo sumando todos los importes de facturas de la primera enajenación al primer consumidor de los vehículos registrados con la misma clave vehicular otorgada por el Servicio de Administración Tributaria, de año y modelo igual y se divide entre el número de ellas.
 
-Marca, los signos distintivos consistentes en denominaciones, diseños o formas tridimensionales, que los fabricantes de automóviles y camiones dan a sus vehículos para diferenciarlos de los demás.
+III. Marca, los signos distintivos consistentes en denominaciones, diseños o formas tridimensionales, que los fabricantes de automóviles y camiones dan a sus vehículos para diferenciarlos de los demás.
 
-Año modelo, el año de fabricación o ejercicio automotriz comprendido, por el periodo entre el 1° de octubre del año anterior y el 30 de septiembre del año que transcurra.
+IV. Año modelo, el año de fabricación o ejercicio automotriz comprendido, por el periodo entre el 1° de octubre del año anterior y el 30 de septiembre del año que transcurra.
 
-Modelo, todas aquellas versiones de la carrocería básica con dos, tres, cuatro o cinco puertas que se deriven de una misma línea. Por carrocería básica se entenderá, el conjunto de piezas metálicas o de plástico, que configuran externamente a un vehículo y de la que derivan los diversos modelos.
+V. Modelo, todas aquellas versiones de la carrocería básica con dos, tres, cuatro o cinco puertas que se deriven de una misma línea. Por carrocería básica se entenderá, el conjunto de piezas metálicas o de plástico, que configuran externamente a un vehículo y de la que derivan los diversos modelos.
 
-Versión, cada una de las distintas presentaciones comerciales que tiene un modelo.
+VI. Versión, cada una de las distintas presentaciones comerciales que tiene un modelo.
 
-Línea:
+VII. Línea:
 
-Automóviles con motor de gasolina o gas sin importar el número de cilindros.
+a) Automóviles con motor de gasolina o gas sin importar el número de cilindros.
 
-Automóviles con motor diesel.
+b) Automóviles con motor diesel.
 
-Camiones con motor de gasolina, gas o diesel.
+c) Camiones con motor de gasolina, gas o diesel.
 
-Tractocamiones tipo quinta rueda.
+d) Tractocamiones tipo quinta rueda.
 
-Autobuses integrales.
+e) Autobuses integrales.
 
-Automóviles eléctricos.
+f) Automóviles eléctricos.
 
-Automóviles híbridos.
+g) Automóviles híbridos.
 
-Motocicletas.
+h) Motocicletas.
 
-Comerciantes en el ramo de vehículos: a las personas físicas y morales cuya actividad sea la importación y venta de vehículos nuevos o usados.
+VIII. Comerciantes en el ramo de vehículos: a las personas físicas y morales cuya actividad sea la importación y venta de vehículos nuevos o usados.
 
 ###### Artículo 36 C.
 
@@ -1223,7 +1223,7 @@ Los contribuyentes comprobarán el pago del impuesto a que se refiere este Apart
 
 El impuesto a que se refiere el presente Apartado, se calculará como a continuación se indica:
 
-En caso de automóviles nuevos destinados al transporte hasta de quince pasajeros, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo, la siguiente:
+I. En caso de automóviles nuevos destinados al transporte hasta de quince pasajeros, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo, la siguiente:
 
 TARIFA
 
@@ -1241,9 +1241,9 @@ Inferior \$ Superior \$ Fija \$ sobre el excedente del límite inferior %
 
 1,711,052.63 En adelante 163,135.16 19.10
 
-Tratándose de automóviles blindados, excepto camiones, la tarifa a que se refiere esta Fracción, se aplicará sobre el valor total del vehículo, sin incluir el valor del material utilizado para el blindaje. En ningún caso, el impuesto que se tenga que pagar por dichos vehículos, será mayor al que tendrían que pagarse por la versión de mayor precio de enajenación de un automóvil sin blindaje del mismo modelo y año. Cuando no exista vehículo sin blindar que corresponda al mismo modelo, año o versión del automóvil blindado, el impuesto para este último, será la cantidad que resulte de aplicar al valor total del vehículo, la tarifa establecida en esta Fracción, multiplicando el resultado por el factor de 0.80;
+II. Tratándose de automóviles blindados, excepto camiones, la tarifa a que se refiere esta Fracción, se aplicará sobre el valor total del vehículo, sin incluir el valor del material utilizado para el blindaje. En ningún caso, el impuesto que se tenga que pagar por dichos vehículos, será mayor al que tendrían que pagarse por la versión de mayor precio de enajenación de un automóvil sin blindaje del mismo modelo y año. Cuando no exista vehículo sin blindar que corresponda al mismo modelo, año o versión del automóvil blindado, el impuesto para este último, será la cantidad que resulte de aplicar al valor total del vehículo, la tarifa establecida en esta Fracción, multiplicando el resultado por el factor de 0.80;
 
-Para automóviles nuevos destinados al transporte de más de quince pasajeros o efectos cuyo peso bruto vehicular sea menor a 15 toneladas y para automóviles nuevos que cuenten con placas de servicio público de transporte de pasajeros y los denominados "taxis", el impuesto será la cantidad que resulte de aplicar el 0.245% al valor total del automóvil. Cuando el peso bruto vehicular sea de 15 a 35 toneladas, el impuesto se calculará multiplicando, la cantidad que resulte de aplicar el 0.50% al valor total del automóvil, por el factor fiscal que resulte de dividir el peso bruto máximo vehicular expresado en toneladas, entre 30. En el caso de que el peso sea mayor de 35 toneladas se tomará como peso bruto máximo vehicular esta cantidad.
+III. Para automóviles nuevos destinados al transporte de más de quince pasajeros o efectos cuyo peso bruto vehicular sea menor a 15 toneladas y para automóviles nuevos que cuenten con placas de servicio público de transporte de pasajeros y los denominados "taxis", el impuesto será la cantidad que resulte de aplicar el 0.245% al valor total del automóvil. Cuando el peso bruto vehicular sea de 15 a 35 toneladas, el impuesto se calculará multiplicando, la cantidad que resulte de aplicar el 0.50% al valor total del automóvil, por el factor fiscal que resulte de dividir el peso bruto máximo vehicular expresado en toneladas, entre 30. En el caso de que el peso sea mayor de 35 toneladas se tomará como peso bruto máximo vehicular esta cantidad.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2012*
 
@@ -1317,9 +1317,9 @@ El resultado obtenido conforme al párrafo anterior, se actualizará de acuerdo 
 
 Tratándose de automóviles de servicio particular que pasen a ser de servicio público de transporte denominados “Taxis”, el impuesto sobre el uso o tenencia de vehículos se calculará, para el ejercicio fiscal siguiente a aquél en el que se dé esta circunstancia, conforme al siguiente procedimiento:
 
-El valor total del automóvil se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la tabla establecida en este Artículo; y
+I. El valor total del automóvil se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la tabla establecida en este Artículo; y
 
-La cantidad obtenida conforme a la fracción anterior se actualizará de conformidad con lo dispuesto en el presente Apartado; el resultado obtenido se multiplicará por 0.245%.
+II. La cantidad obtenida conforme a la fracción anterior se actualizará de conformidad con lo dispuesto en el presente Apartado; el resultado obtenido se multiplicará por 0.245%.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2012*
 
@@ -1329,7 +1329,7 @@ Para los efectos de este Artículo, los años de antigüedad se calcularán con 
 
 Tratándose de automóviles destinados al transporte de hasta quince pasajeros de fabricación nacional o importados de hasta nueve años modelo anteriores al de aplicación de esta Ley, el impuesto será el que resulte de aplicar el procedimiento siguiente:
 
-El valor total del automóvil se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la siguiente:
+a) El valor total del automóvil se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la siguiente:
 
 TABLA
 
@@ -1353,7 +1353,7 @@ Años de antigüedad Factor de depreciación
 
 9 0.075
 
-La cantidad obtenida conforme al inciso anterior, se actualizará de conformidad con lo dispuesto en el presente Apartado, y al resultado se le aplicará la tarifa a que se hace referencia en el mismo.
+b) La cantidad obtenida conforme al inciso anterior, se actualizará de conformidad con lo dispuesto en el presente Apartado, y al resultado se le aplicará la tarifa a que se hace referencia en el mismo.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2012*
 
@@ -1407,19 +1407,19 @@ N. DE E. DE CONFORMIDAD CON EL ARTÍCULO SEGUNDO TRANSITORIO DEL P.O. DE 31 DE D
 
 Son solidariamente responsables del pago de este impuesto:
 
-Quienes por cualquier título, adquieran el uso o tenencia del vehículo, por el adeudo del impuesto que en su caso existiera, aún cuando se trate de personas que no están obligadas al pago del mismo.
+I. Quienes por cualquier título, adquieran el uso o tenencia del vehículo, por el adeudo del impuesto que en su caso existiera, aún cuando se trate de personas que no están obligadas al pago del mismo.
 
-Quienes reciban en consignación o comisión para su enajenación vehículos, por el adeudo del impuesto que en su caso existiera.
+II. Quienes reciban en consignación o comisión para su enajenación vehículos, por el adeudo del impuesto que en su caso existiera.
 
-Las autoridades estatales o municipales competentes, que autoricen el registro de vehículos, permisos provisionales para circulación en traslado, matriculas, altas, cambios o bajas de placas o efectúen la renovación de los mismos, sin haberse cerciorado que no existan adeudos por este impuesto, correspondiente a los últimos cinco años, salvo en los casos en que el contribuyente acredite que se encuentra liberado de ésta obligación.
+III. Las autoridades estatales o municipales competentes, que autoricen el registro de vehículos, permisos provisionales para circulación en traslado, matriculas, altas, cambios o bajas de placas o efectúen la renovación de los mismos, sin haberse cerciorado que no existan adeudos por este impuesto, correspondiente a los últimos cinco años, salvo en los casos en que el contribuyente acredite que se encuentra liberado de ésta obligación.
 
 Las autoridades municipales competentes, solamente registrarán vehículos cuyos usuarios o tenedores se encuentren domiciliados en su territorio.
 
-Quien aparezca como propietario en el Registro del Padrón Vehicular del Estado de Aguascalientes, mientras el nuevo adquirente, o el nuevo tenedor o usuario, no hayan realizado el pago del Impuesto correspondiente.
+IV. Quien aparezca como propietario en el Registro del Padrón Vehicular del Estado de Aguascalientes, mientras el nuevo adquirente, o el nuevo tenedor o usuario, no hayan realizado el pago del Impuesto correspondiente.
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-El que enajene un vehículo, cuando a la fecha de la enajenación no se haya realizado el cambio de propietario.
+V. El que enajene un vehículo, cuando a la fecha de la enajenación no se haya realizado el cambio de propietario.
 
 ##### Sección SEGUNDA · Del Objeto
 
@@ -1433,31 +1433,31 @@ No se pagará el impuesto por el uso o la tenencia de los siguientes vehículos:
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Los eléctricos utilizados para el transporte público de personas;
+I. Los eléctricos utilizados para el transporte público de personas;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Los importados temporalmente en los términos de la Ley Aduanera;
+II. Los importados temporalmente en los términos de la Ley Aduanera;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Los de la Federación, Estados, Municipios y Distrito Federal que sean utilizados para la prestación de los servicios públicos de rescate, patrullas, transporte de limpia, pipas de agua, servicios funerarios y las ambulancias dependientes de cualquiera de estas entidades o de instituciones de beneficencia autorizadas por las leyes de la materia y los destinados a los cuerpos de bomberos;
+III. Los de la Federación, Estados, Municipios y Distrito Federal que sean utilizados para la prestación de los servicios públicos de rescate, patrullas, transporte de limpia, pipas de agua, servicios funerarios y las ambulancias dependientes de cualquiera de estas entidades o de instituciones de beneficencia autorizadas por las leyes de la materia y los destinados a los cuerpos de bomberos;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Los encomendados al servicio de misiones Diplomáticas y Consulares de carrera extranjeras y de sus agentes diplomáticos y consulares de carrera, excluyendo a los cónsules generales honorarios, cónsules y vicecónsules honorarios, siempre que sea exclusivamente para uso oficial y exista reciprocidad;
+IV. Los encomendados al servicio de misiones Diplomáticas y Consulares de carrera extranjeras y de sus agentes diplomáticos y consulares de carrera, excluyendo a los cónsules generales honorarios, cónsules y vicecónsules honorarios, siempre que sea exclusivamente para uso oficial y exista reciprocidad;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Los que tengan para su venta los fabricantes, las plantas ensambladoras, distribuidoras y los comerciantes del ramo de vehículos, siempre y cuando carezcan de placas de circulación;
+V. Los que tengan para su venta los fabricantes, las plantas ensambladoras, distribuidoras y los comerciantes del ramo de vehículos, siempre y cuando carezcan de placas de circulación;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2014*
 
-Los vehículos destinados para el transporte de hasta quince pasajeros, pick up y motocicletas accionados con motores de combustión interna sin importar el número de cilindros, energía eléctrica y/o híbridos cuando el valor total del vehículo y el Impuesto al Valor Agregado consignados en su factura de primera enajenación, sumados den como resultado la cantidad de hasta \$300,000.00. Para que la presente excepción surta efectos, será necesario que el usuario tenedor a que se refiere este apartado, deberá pagar los derechos por servidos de control vehicular por el refrendo anual del vehículo en el Padrón Vehicular del Estado, a más tardar el 31 de marzo del ejercicio fiscal que transcurra, de conformidad con la Ley de Ingresos del Estado de Aguascalientes correspondiente y además, al momento del pago, el contribuyente interesado compruebe ante la Secretaría de Finanzas del Estado no tener adeudos por contribuciones federales y/o estatales derivadas del uso o tenencia del vehículo de que se trate; y, tratándose de vehículos nuevos adquiridos a partir del 1 de marzo del ejercicio fiscal que transcurra, para que la excepción surta efectos, será necesario que el usuario o tenedor a que se refiere este apartado, lo registre dentro del plazo que la Secretaría de Finanzas del Estado al efecto determine en reglas de carácter general; y
+VI. Los vehículos destinados para el transporte de hasta quince pasajeros, pick up y motocicletas accionados con motores de combustión interna sin importar el número de cilindros, energía eléctrica y/o híbridos cuando el valor total del vehículo y el Impuesto al Valor Agregado consignados en su factura de primera enajenación, sumados den como resultado la cantidad de hasta \$300,000.00. Para que la presente excepción surta efectos, será necesario que el usuario tenedor a que se refiere este apartado, deberá pagar los derechos por servidos de control vehicular por el refrendo anual del vehículo en el Padrón Vehicular del Estado, a más tardar el 31 de marzo del ejercicio fiscal que transcurra, de conformidad con la Ley de Ingresos del Estado de Aguascalientes correspondiente y además, al momento del pago, el contribuyente interesado compruebe ante la Secretaría de Finanzas del Estado no tener adeudos por contribuciones federales y/o estatales derivadas del uso o tenencia del vehículo de que se trate; y, tratándose de vehículos nuevos adquiridos a partir del 1 de marzo del ejercicio fiscal que transcurra, para que la excepción surta efectos, será necesario que el usuario o tenedor a que se refiere este apartado, lo registre dentro del plazo que la Secretaría de Finanzas del Estado al efecto determine en reglas de carácter general; y
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Tratándose de tractores destinados a actividades agrícolas.
+VII. Tratándose de tractores destinados a actividades agrícolas.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2012*
 
@@ -1557,9 +1557,9 @@ El intermediario deberá inscribirse en el padrón del impuesto correspondiente 
 
 Son responsables solidarios del pago de este impuesto:
 
-Los servidores públicos encargados de dar permiso o licencia permanente o temporal para el funcionamiento de los establecimientos que presten servicios de hospedaje, sin que se cumplan los requisitos establecidos en ley.
+I. Los servidores públicos encargados de dar permiso o licencia permanente o temporal para el funcionamiento de los establecimientos que presten servicios de hospedaje, sin que se cumplan los requisitos establecidos en ley.
 
-Los demás que señale el Código Fiscal del Estado.
+II. Los demás que señale el Código Fiscal del Estado.
 
 ##### Sección CUARTA · De la Base
 
@@ -1633,9 +1633,9 @@ Tratándose de intermediarios que reciban el pago por el Impuesto Sobre la Prest
 
 Se tiene obligación de pagar este impuesto:
 
-Cuando sean exigibles las contraprestaciones; y
+I. Cuando sean exigibles las contraprestaciones; y
 
-En caso de anticipos por reservaciones, cuando se reciba total o parcialmente su importe.
+II. En caso de anticipos por reservaciones, cuando se reciba total o parcialmente su importe.
 
 ##### Sección SEXTA · De las Obligaciones de los Contribuyentes
 
@@ -1647,29 +1647,29 @@ Los contribuyentes de este impuesto tienen las siguientes obligaciones:
 
 *REFORMADA, P.O. 8 DE AGOSTO DE 2005*
 
-Solicitar su inscripción al Padrón de Contribuyentes del Estado de Aguascalientes en las formas aprobadas por la Secretaría de Finanzas del Estado.
+I. Solicitar su inscripción al Padrón de Contribuyentes del Estado de Aguascalientes en las formas aprobadas por la Secretaría de Finanzas del Estado.
 
 La Secretaría de Finanzas del Estado estará a cargo del Padrón de Contribuyentes del Estado de Aguascalientes, el cual se conformará con la clave del Registro Federal de Contribuyentes que asigne la Secretaría de Hacienda y Crédito Público a los contribuyentes de impuestos Federales;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
 
-Presentar en las fechas establecidas las declaraciones mensuales en las formas autorizadas por la Secretaría de Finanzas del Estado;
+II. Presentar en las fechas establecidas las declaraciones mensuales en las formas autorizadas por la Secretaría de Finanzas del Estado;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-Llevar contabilidad, conforme a las disposiciones fiscales federales.
+III. Llevar contabilidad, conforme a las disposiciones fiscales federales.
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Los contribuyentes del impuesto que cuenten con dos o más inmuebles para servicios de hospedaje, deberán presentar en las declaraciones a que se refiere el Artículo 43 anterior, la información de los ingresos percibidos en cada uno de los establecimientos;
+IV. Los contribuyentes del impuesto que cuenten con dos o más inmuebles para servicios de hospedaje, deberán presentar en las declaraciones a que se refiere el Artículo 43 anterior, la información de los ingresos percibidos en cada uno de los establecimientos;
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Los contribuyentes del impuesto deberán formular declaraciones y realizar los pagos correspondientes hasta en tanto no presenten el aviso de baja al padrón o de suspensión temporal de actividades, sin que dicho aviso los libere de obligaciones cuyo cumplimiento se encuentre pendiente.
+V. Los contribuyentes del impuesto deberán formular declaraciones y realizar los pagos correspondientes hasta en tanto no presenten el aviso de baja al padrón o de suspensión temporal de actividades, sin que dicho aviso los libere de obligaciones cuyo cumplimiento se encuentre pendiente.
 
 *ADICIONADO, P.O. 10 DE DICIEMBRE DE 2018*
 
-Los intermediarios, además de la obligación establecida en la Fracción I del presente Artículo, estarán obligados (sic) recaudar y enterar el impuesto, así como a informar a las autoridades fiscales en las mismas fechas en que realicen los pagos, los datos de las personas a quienes efectuaron dichas retenciones, en los formatos que para tal efecto establezca la Secretaría de Finanzas del Estado.
+VI. Los intermediarios, además de la obligación establecida en la Fracción I del presente Artículo, estarán obligados (sic) recaudar y enterar el impuesto, así como a informar a las autoridades fiscales en las mismas fechas en que realicen los pagos, los datos de las personas a quienes efectuaron dichas retenciones, en los formatos que para tal efecto establezca la Secretaría de Finanzas del Estado.
 
 ##### Sección SEPTIMA · De las Facultades de las Autoridades
 
@@ -1681,39 +1681,39 @@ La Secretaría de Finanzas del Estado tendrá las siguientes facultades:
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Ordenar y practicar revisiones de las declaraciones de los contribuyentes, solicitando exhiban en sus oficinas o en el domicilio fiscal del contribuyente, la documentación comprobatoria física o electrónica que ampare los conceptos en ellas asentados;
+I. Ordenar y practicar revisiones de las declaraciones de los contribuyentes, solicitando exhiban en sus oficinas o en el domicilio fiscal del contribuyente, la documentación comprobatoria física o electrónica que ampare los conceptos en ellas asentados;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2003*
 
-Determinar presuntivamente el valor de las contraprestaciones sujetas al pago de este impuesto, cuando:
+II. Determinar presuntivamente el valor de las contraprestaciones sujetas al pago de este impuesto, cuando:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2013*
 
-El contribuyente no presente las declaraciones previstas en el Artículo 43 de esta Ley;
+a) El contribuyente no presente las declaraciones previstas en el Artículo 43 de esta Ley;
 
 *REFORMADO, P.O. 8 DE AGOSTO DE 2005*
 
-\- Se oponga u obstaculice al ejercicio de las facultades señaladas por la Secretaría de Finanzas del Estado.
+b). - Se oponga u obstaculice al ejercicio de las facultades señaladas por la Secretaría de Finanzas del Estado.
 
-\- No efectúe los registros contables en los términos de las disposiciones fiscales aplicables; y
+c). - No efectúe los registros contables en los términos de las disposiciones fiscales aplicables; y
 
-\- Exista discrepancia superior al 3% entre los datos asentados en las declaraciones y los de la contabilidad.
+d). - Exista discrepancia superior al 3% entre los datos asentados en las declaraciones y los de la contabilidad.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 8 DE AGOSTO DE 2005*
 
-Para la determinación presuntiva a que se refiere la fracción anterior, la Secretaría de Finanzas del Estado, utilizará los siguientes elementos:
+III. Para la determinación presuntiva a que se refiere la fracción anterior, la Secretaría de Finanzas del Estado, utilizará los siguientes elementos:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2003*
 
-\- Los datos y documentación comprobatoria propiedad del contribuyente.
+a). - Los datos y documentación comprobatoria propiedad del contribuyente.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2003*
 
-\- Los datos proporcionados por los beneficiarios de los servicios; y
+b). - Los datos proporcionados por los beneficiarios de los servicios; y
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2003*
 
-\- Los informes proporcionados por las autoridades encargadas de normar la actividad realizada por el contribuyente.
+c). - Los informes proporcionados por las autoridades encargadas de normar la actividad realizada por el contribuyente.
 
 ###### Artículo 46 BIS.
 
@@ -1721,15 +1721,15 @@ Para la determinación presuntiva a que se refiere la fracción anterior, la Sec
 
 En caso de que los contribuyentes se coloquen en alguna de las causales de estimativa previstas en el Artículo anterior o alguna (sic) de los supuestos a que se refiere el Artículo 141 del Código Fiscal del Estado de Aguascalientes, se presumirá salvo que comprueben su ingreso por el período respectivo, que el ingreso es igual al resultado de alguna de las siguientes operaciones:
 
-Si con base en la contabilidad y documentación del contribuyente, información de terceros y cualquier otro medio pudieran reconstruirse las operaciones correspondientes cuando menos a treinta días, el ingreso diario promedio que resulte se multiplicará por el número de días que corresponda al período objeto de la revisión, y
+I. Si con base en la contabilidad y documentación del contribuyente, información de terceros y cualquier otro medio pudieran reconstruirse las operaciones correspondientes cuando menos a treinta días, el ingreso diario promedio que resulte se multiplicará por el número de días que corresponda al período objeto de la revisión, y
 
-Si la contabilidad y documentación del contribuyente no permite reconstruir las operaciones de treinta días, la Secretaría de Finanzas del Estado tomará como base los ingresos que observe durante siete días cuando menos de operaciones normales y el promedio diario resultante se multiplicará por el número de días que comprende el período objeto de revisión.
+II. Si la contabilidad y documentación del contribuyente no permite reconstruir las operaciones de treinta días, la Secretaría de Finanzas del Estado tomará como base los ingresos que observe durante siete días cuando menos de operaciones normales y el promedio diario resultante se multiplicará por el número de días que comprende el período objeto de revisión.
 
 Con la finalidad de verificar los ingresos que se reciban durante el citado periodo, el verificador designado por la Autoridad Fiscal Estatal, podrá acudir e ingresar a las instalaciones del contribuyente, debiendo esté último permitir su entrada al establecimiento.
 
 Cuando la autoridad fiscal ejerza las facultades de determinación estimativa previstas en las Fracciones I y II anteriores, la base para la determinación del ingreso percibido por el contribuyente, deberá considerar el valor de las contraprestaciones que el contribuyente haya recibido en el periodo sujeto a revisión y no el valor de las contraprestaciones que reciba en el momento en el que se ejerzan las facultades de determinación presuntiva. En caso de que la Autoridad Fiscal Estatal no pueda determinar el valor de las contraprestaciones en el periodo sujeto a revisión, aplicará el factor deflacionario al valor de las contraprestaciones que perciba en el momento en que se ejerzan las facultades de determinación estimativa hasta el periodo sujeto a revisión, conforme al factor de actualización a que se refiere la Ley de Ingresos del Estado vigente en el ejercicio fiscal en (sic) se determine estimativamente el ingreso correspondiente. Dicho factor se obtendrá dividendo el Índice Nacional de Precios al Consumidor del mes anterior al en que se apliquen las facultades de determinación estimativa entre el citado índice correspondiente a cada mes del periodo sujeto a revisión.
 
-Si la contabilidad y documentación del contribuyente no permite reconstruir ninguna de las operaciones realizadas, la Secretaría de Finanzas del Estado además de la facultad prevista en la Fracción inmediata anterior, podrá optar por considerar como base del impuesto los ingresos que correspondan a una ocupación promedio del 60% durante el periodo sujeto a revisión, de conformidad con las tarifas utilizadas por el prestador de servicios de hospedaje en dicho periodo. En caso de que la Autoridad Fiscal Estatal no pueda determinar el valor de las contraprestaciones en el periodo sujeto a revisión, aplicará el factor deflacionario al valor de las contraprestaciones que perciba en el momento en que se ejerzan las facultades de determinación estimativa hasta el periodo sujeto a revisión, conforme al valor de actualización a que se refiere la Ley de Ingresos del Estado vigente en el ejercicio fiscal en que se determine estimativamente el ingreso correspondiente. Dicho factor se obtendrá dividiendo el Índice Nacional de Precios al Consumidor del mes anterior al en que se apliquen las facultades de determinación estimativa entre el citado índice correspondiente a cada mes del periodo sujeto a revisión.
+III. Si la contabilidad y documentación del contribuyente no permite reconstruir ninguna de las operaciones realizadas, la Secretaría de Finanzas del Estado además de la facultad prevista en la Fracción inmediata anterior, podrá optar por considerar como base del impuesto los ingresos que correspondan a una ocupación promedio del 60% durante el periodo sujeto a revisión, de conformidad con las tarifas utilizadas por el prestador de servicios de hospedaje en dicho periodo. En caso de que la Autoridad Fiscal Estatal no pueda determinar el valor de las contraprestaciones en el periodo sujeto a revisión, aplicará el factor deflacionario al valor de las contraprestaciones que perciba en el momento en que se ejerzan las facultades de determinación estimativa hasta el periodo sujeto a revisión, conforme al valor de actualización a que se refiere la Ley de Ingresos del Estado vigente en el ejercicio fiscal en que se determine estimativamente el ingreso correspondiente. Dicho factor se obtendrá dividiendo el Índice Nacional de Precios al Consumidor del mes anterior al en que se apliquen las facultades de determinación estimativa entre el citado índice correspondiente a cada mes del periodo sujeto a revisión.
 
 Al ingreso determinado estimativamente por alguno de los procedimientos anteriores, se le aplicará la tasa o tarifa impositiva que corresponda.
 
@@ -1779,9 +1779,9 @@ Son sujetos de este impuesto las personas físicas y morales residentes en el Es
 
 Son solidarios responsables del pago de este impuesto:
 
-Los organizadores del evento de cuyo resultado dependa el pago del premio aún y cuando su domicilio fiscal se encuentre fuera del territorio del Estado.
+I. Los organizadores del evento de cuyo resultado dependa el pago del premio aún y cuando su domicilio fiscal se encuentre fuera del territorio del Estado.
 
-Los demás que señale el Código Fiscal del Estado.
+II. Los demás que señale el Código Fiscal del Estado.
 
 ##### Sección CUARTA · De la Base
 
@@ -1911,9 +1911,9 @@ El impuesto se calculará mensualmente y se pagará a más tardar el día 17 del
 
 No se pagará el impuesto a que se refiere el Artículo 54 A, tratándose de sorteos, cuando todos los participantes obtengan dicha calidad a título gratuito por el solo hecho de adquirir un bien o contratar un servicio, siempre que el realizador cumpla los requisitos siguientes:
 
-No obtengan más de diez permisos para celebrar sorteos en un año de calendario.
+a) No obtengan más de diez permisos para celebrar sorteos en un año de calendario.
 
-El monto total de los premios ofrecidos en un año de calendario no exceda el 3% de los ingresos obtenidos en el año inmediato anterior.
+b) El monto total de los premios ofrecidos en un año de calendario no exceda el 3% de los ingresos obtenidos en el año inmediato anterior.
 
 Quienes realicen sorteos en el ejercicio de inicio de actividades, podrán estimar sus ingresos en dicho ejercicio para los efectos de lo dispuesto en este inciso. En el supuesto de que el monto de los premios ofrecidos exceda el porcentaje a que se refiere el párrafo anterior, se pagará el impuesto que corresponda de conformidad con lo dispuesto en este capítulo con la actualización y los recargos respectivos.
 
@@ -1925,21 +1925,21 @@ Quienes realicen sorteos en el ejercicio de inicio de actividades, podrán estim
 
 Serán responsables solidarios del impuesto, las siguientes personas físicas o morales, cuando no sean ellas quienes reciban los pagos del contribuyente:
 
-Las que organicen, supervisen, sean encargados, administren, exploten o patrocinen los juegos referidos en el Artículo 54 A;
+I. Las que organicen, supervisen, sean encargados, administren, exploten o patrocinen los juegos referidos en el Artículo 54 A;
 
-Los arrendadores de los establecimientos en los que se realicen los juegos o concursos a que se refiere el Artículo 54 A;
-
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2021*
-
-Las personas físicas o morales que reciban cantidades a fin de permitir la participación en los juegos objeto del presente impuesto;
+II. Los arrendadores de los establecimientos en los que se realicen los juegos o concursos a que se refiere el Artículo 54 A;
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2021*
 
-Los propietarios o legítimos poseedores de las máquinas de juegos a que se refiere esta Sección; y
+III. Las personas físicas o morales que reciban cantidades a fin de permitir la participación en los juegos objeto del presente impuesto;
+
+*REFORMADA, P.O. 29 DE DICIEMBRE DE 2021*
+
+IV. Los propietarios o legítimos poseedores de las máquinas de juegos a que se refiere esta Sección; y
 
 *ADICIONADA, P.O. 29 DE DICIEMBRE DE 2021*
 
-Los demás que señale el Código Fiscal del Estado.
+V. Los demás que señale el Código Fiscal del Estado.
 
 *ADICIONADO CON LAS SECCIONES Y LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 10 DE DICIEMBRE DE 2018*
 
@@ -2029,21 +2029,21 @@ El impuesto previsto en esta Sección se causará y pagará con independencia de
 
 Serán responsables solidarios del impuesto, las siguientes personas físicas o morales, cuando no sean ellas quienes reciban los pagos del contribuyente:
 
-Las que organicen, supervisen, sean encargados, administren, exploten o patrocinen los juegos referidos en el Articulo 54 H;
+I. Las que organicen, supervisen, sean encargados, administren, exploten o patrocinen los juegos referidos en el Articulo 54 H;
 
-Los propietarios o poseedores de los establecimientos en los que se realicen los juegos o concursos a que se refiere el Artículo 54 H, siempre que no dé aviso a las autoridades sobre la realización del acto o contrato mediante el cual se conceda su uso, dentro de los 10 días siguientes a su firma;
-
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2021*
-
-Las personas físicas o morales que reciban cantidades a fin de permitir la participación en los juegos objeto del presente impuesto;
+II. Los propietarios o poseedores de los establecimientos en los que se realicen los juegos o concursos a que se refiere el Artículo 54 H, siempre que no dé aviso a las autoridades sobre la realización del acto o contrato mediante el cual se conceda su uso, dentro de los 10 días siguientes a su firma;
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2021*
 
-Los propietarios o legítimos poseedores de las máquinas de juegos a que se refiere esta Sección cuando den en arrendamiento o concedan el uso de las mismas para eventos privados, sin dar el aviso correspondiente a las autoridades fiscales a que hace referencia la Fracción II del presente Artículo; y
+III. Las personas físicas o morales que reciban cantidades a fin de permitir la participación en los juegos objeto del presente impuesto;
+
+*REFORMADA, P.O. 29 DE DICIEMBRE DE 2021*
+
+IV. Los propietarios o legítimos poseedores de las máquinas de juegos a que se refiere esta Sección cuando den en arrendamiento o concedan el uso de las mismas para eventos privados, sin dar el aviso correspondiente a las autoridades fiscales a que hace referencia la Fracción II del presente Artículo; y
 
 *ADICIONADA, P.O 29 DE DICIEMBRE DE 2021*
 
-Los demás que señale el Código Fiscal del Estado.
+V. Los demás que señale el Código Fiscal del Estado.
 
 ##### Sección NOVENA · De las exenciones
 
@@ -2053,13 +2053,13 @@ Los demás que señale el Código Fiscal del Estado.
 
 No se pagará el impuesto cuando los sujetos se ubiquen en cualquier de los siguientes supuestos:
 
-Tratándose de sorteos, cuando todos los participantes obtengan dicha calidad a título gratuito por el solo hecho de adquirir un bien o contratar un servicio.
+I. Tratándose de sorteos, cuando todos los participantes obtengan dicha calidad a título gratuito por el solo hecho de adquirir un bien o contratar un servicio.
 
-Tratándose de sorteos, cuando todos los participantes obtengan dicha calidad sin sujetarse a pago, a la adquisición de un bien o a la contratación de un servicio, cuando por causas fortuitas adquieren la calidad de participante.
+II. Tratándose de sorteos, cuando todos los participantes obtengan dicha calidad sin sujetarse a pago, a la adquisición de un bien o a la contratación de un servicio, cuando por causas fortuitas adquieren la calidad de participante.
 
-Cuando por situaciones jurídicas que se tengan como cargas impuestas por ministerio de ley o por resolución judicial se obtenga la condición de participante.
+III. Cuando por situaciones jurídicas que se tengan como cargas impuestas por ministerio de ley o por resolución judicial se obtenga la condición de participante.
 
-En la lotería fiscal, cuando, se ubiquen en los supuestos del Artículo 33·B del Código Fiscal de la Federación.
+IV. En la lotería fiscal, cuando, se ubiquen en los supuestos del Artículo 33·B del Código Fiscal de la Federación.
 
 *ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 10 DE DICIEMBRE DE 2018*
 
@@ -2077,15 +2077,15 @@ Los organizadores, supervisores, encargados, administradores, explotadores u ope
 
 Además de lo anterior, tendrán las siguientes obligaciones:
 
-Solicitar su inscripción en el Registro Estatal de Contribuyentes de la Secretaría de Finanzas del Estado; utilizando para el efecto la forma aprobada. La Secretaría de Finanzas del Estado podrá inscribir de oficio a los contribuyentes, cuando tenga a su disposición informes o documentos que demuestren que realizan actividades gravadas con este impuesto;
+I. Solicitar su inscripción en el Registro Estatal de Contribuyentes de la Secretaría de Finanzas del Estado; utilizando para el efecto la forma aprobada. La Secretaría de Finanzas del Estado podrá inscribir de oficio a los contribuyentes, cuando tenga a su disposición informes o documentos que demuestren que realizan actividades gravadas con este impuesto;
 
-Llevar contabilidad en un registro especifico· de las operaciones por las que se cause este impuesto;
+II. Llevar contabilidad en un registro especifico· de las operaciones por las que se cause este impuesto;
 
-Calcular y retener el impuesto que corresponda, así como proporcionar la constancia respectiva;
+III. Calcular y retener el impuesto que corresponda, así como proporcionar la constancia respectiva;
 
-Presentar declaración mensual informativa dentro de los primeros 10 días del mes siguiente al en que se realizaron los eventos respecto de las personas físicas y morales, incluidas las asociaciones en participación, que obtuvieron premios derivados de loterías, rifas, sorteos o juegos con apuestas, conforme a las reglas de carácter general que emitirá la Secretaría de Finanzas del Estado; y
+IV. Presentar declaración mensual informativa dentro de los primeros 10 días del mes siguiente al en que se realizaron los eventos respecto de las personas físicas y morales, incluidas las asociaciones en participación, que obtuvieron premios derivados de loterías, rifas, sorteos o juegos con apuestas, conforme a las reglas de carácter general que emitirá la Secretaría de Finanzas del Estado; y
 
-Conservar a disposición de las autoridades fiscales y exhibir cuando se les solicite, la documentación comprobatoria de las operaciones realizadas y del pago del impuesto que corresponda, en los términos del Código Fiscal del Estado.
+V. Conservar a disposición de las autoridades fiscales y exhibir cuando se les solicite, la documentación comprobatoria de las operaciones realizadas y del pago del impuesto que corresponda, en los términos del Código Fiscal del Estado.
 
 #### Capítulo VI · Del Impuesto Sobre Adquisición de Vehículos Usados de Motor
 
@@ -2123,7 +2123,7 @@ Son responsables solidarios del pago de este impuesto:
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2018*
 
-El último adquiriente registrado en el Padrón Vehicular, así como el enajenante.
+I. El último adquiriente registrado en el Padrón Vehicular, así como el enajenante.
 
 *REFORMADO, P.O. 8 DE AGOSTO DE 2005*
 
@@ -2131,15 +2131,15 @@ El enajenante está obligado a presentar aviso de la enajenación a la Secretar�
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2021*
 
-Los Servidores Públicos que autoricen y realicen cualquier trámite relacionado con la adquisición de vehículos usados de motor, en que se hubiere omitido el pago del impuesto;
+II. Los Servidores Públicos que autoricen y realicen cualquier trámite relacionado con la adquisición de vehículos usados de motor, en que se hubiere omitido el pago del impuesto;
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2021*
 
-Los intermediarios respecto de las adquisiciones gravadas por este impuesto; y
+III. Los intermediarios respecto de las adquisiciones gravadas por este impuesto; y
 
 *ADICIONADA, P.O. 29 DE DICIEMBRE DE 2021*
 
-Los demás que señale el Código Fiscal del Estado.
+IV. Los demás que señale el Código Fiscal del Estado.
 
 ##### Sección CUARTA · De la Base
 
@@ -2151,7 +2151,7 @@ El impuesto se causará y pagará de acuerdo a lo siguiente:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 29 DE DICIEMBRE DE 2021*
 
-En caso de automóviles y de vehículos recreativos todo terreno de modelo del ejercicio fiscal que transcurre que sean destinados al transporte hasta de quince pasajeros, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo, la siguiente:
+I. En caso de automóviles y de vehículos recreativos todo terreno de modelo del ejercicio fiscal que transcurre que sean destinados al transporte hasta de quince pasajeros, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo, la siguiente:
 
 TARIFA
 
@@ -2169,15 +2169,15 @@ Límite inferior Límite superior Cuota fija Tasa para aplicarse sobre el
 
 1, 846, 571.01 En adelante 88, 027.88 9.55
 
-Tratándose de automóviles blindados, excepto camiones, la tarifa a que se refiere la Fracción anterior, se aplicará sobre el valor total del vehículo, sin incluir el valor del material utilizado para el blindaje. En ningún caso, el impuesto que se tenga que pagar por dichos vehículos, será mayor al que tendrían que pagarse por la versión de mayor precio de enajenación de un automóvil sin blindaje del mismo modelo y año. Cuando no exista vehículo sin blindar que corresponda al mismo modelo, año o versión del automóvil blindado, el impuesto para este último, será la cantidad que resulte de aplicar al valor total del vehículo, la tarifa establecida en esta fracción, multiplicando el resultado por el factor de 0.80;
+II. Tratándose de automóviles blindados, excepto camiones, la tarifa a que se refiere la Fracción anterior, se aplicará sobre el valor total del vehículo, sin incluir el valor del material utilizado para el blindaje. En ningún caso, el impuesto que se tenga que pagar por dichos vehículos, será mayor al que tendrían que pagarse por la versión de mayor precio de enajenación de un automóvil sin blindaje del mismo modelo y año. Cuando no exista vehículo sin blindar que corresponda al mismo modelo, año o versión del automóvil blindado, el impuesto para este último, será la cantidad que resulte de aplicar al valor total del vehículo, la tarifa establecida en esta fracción, multiplicando el resultado por el factor de 0.80;
 
-Para automóviles de modelo del ejercicio fiscal que transcurre destinados al transporte de más de quince pasajeros o efectos cuyo peso bruto vehicular sea menor a 15 toneladas y para automóviles nuevos que cuenten con placas de servicio público de transporte de pasajeros y los denominados “taxis”, el impuesto será la cantidad que resulte de aplicar el 0.1225% al valor total del automóvil. Cuando el peso bruto vehicular sea de 15 a 35 toneladas, el impuesto se calculará multiplicando, la cantidad que resulte de aplicar el 0.25% al valor total del automóvil, por el factor fiscal que resulte de dividir el peso bruto máximo vehicular expresado en toneladas, entre 30. En el caso de que el peso sea mayor de 35 toneladas se tomará como peso bruto máximo vehicular esta cantidad.
+III. Para automóviles de modelo del ejercicio fiscal que transcurre destinados al transporte de más de quince pasajeros o efectos cuyo peso bruto vehicular sea menor a 15 toneladas y para automóviles nuevos que cuenten con placas de servicio público de transporte de pasajeros y los denominados “taxis”, el impuesto será la cantidad que resulte de aplicar el 0.1225% al valor total del automóvil. Cuando el peso bruto vehicular sea de 15 a 35 toneladas, el impuesto se calculará multiplicando, la cantidad que resulte de aplicar el 0.25% al valor total del automóvil, por el factor fiscal que resulte de dividir el peso bruto máximo vehicular expresado en toneladas, entre 30. En el caso de que el peso sea mayor de 35 toneladas se tomará como peso bruto máximo vehicular esta cantidad.
 
 Para los efectos de esta Fracción, peso bruto vehicular es el peso del vehículo totalmente equipado incluyendo chasis, cabina, carrocería, unidad de arrastre con el equipo y carga útil transportable.
 
 Para los efectos de este Artículo, se entiende por vehículos destinados a transporte de más de quince pasajeros o para el transporte de efectos, los camiones, vehículos Pick Up sin importar el peso bruto vehicular, tractocamiones tipo quinta rueda, así como los minibuses, microbuses y autobuses, cualquiera que sea su tipo y peso bruto vehicular.
 
-Tratándose de motocicletas de modelo del ejercicio fiscal que transcurre, el impuesto se calculará aplicando al valor total de la motocicleta, la siguiente:
+IV. Tratándose de motocicletas de modelo del ejercicio fiscal que transcurre, el impuesto se calculará aplicando al valor total de la motocicleta, la siguiente:
 
 TARIFA
 
@@ -2193,9 +2193,9 @@ Límite inferior Límite superior Cuota fija Tasa para aplicarse sobre
 
 440,187.98 En adelante 14,953.24 8.40
 
-Tratándose de vehículos de fabricación nacional o importados, de hasta nueve años modelo anteriores al ejercicio fiscal que transcurra, el impuesto será el que resulte de aplicar el procedimiento siguiente:
+V. Tratándose de vehículos de fabricación nacional o importados, de hasta nueve años modelo anteriores al ejercicio fiscal que transcurra, el impuesto será el que resulte de aplicar el procedimiento siguiente:
 
-El valor total del vehículo se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la siguiente:
+a) El valor total del vehículo se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la siguiente:
 
 TABLA
 
@@ -2219,7 +2219,7 @@ Años de antigüedad Factor de depreciación
 
 9 0.075
 
-La cantidad obtenida conforme al inciso anterior, se actualizará por el factor de actualización. Dicho factor se obtendrá dividiendo el Índice Nacional de Precios al Consumidor del mes noviembre del ejercicio inmediato anterior entre el citado índice correspondiente al mes de noviembre del ejercicio anterior al año modelo del vehículo, y al resultado se le aplicará la tarifa o tasa de conformidad a la Fracción de este Artículo que corresponda.
+b) La cantidad obtenida conforme al inciso anterior, se actualizará por el factor de actualización. Dicho factor se obtendrá dividiendo el Índice Nacional de Precios al Consumidor del mes noviembre del ejercicio inmediato anterior entre el citado índice correspondiente al mes de noviembre del ejercicio anterior al año modelo del vehículo, y al resultado se le aplicará la tarifa o tasa de conformidad a la Fracción de este Artículo que corresponda.
 
 Para efectos de la depreciación y actualización a que se refiere este Artículo, los años de antigüedad se calcularán con base en el número de años transcurridos a partir del año modelo al que corresponda el vehículo.
 
@@ -2251,21 +2251,21 @@ Están exentas del pago de este impuesto:
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Las adquisiciones efectuadas cuyo enajenante sea persona física o moral con actividad empresarial, y que su finalidad sea la de compra venta de vehículos de forma exclusiva.
+I. Las adquisiciones efectuadas cuyo enajenante sea persona física o moral con actividad empresarial, y que su finalidad sea la de compra venta de vehículos de forma exclusiva.
 
 Se considera que realizan una actividad exclusiva por la compra venta de vehículos aquellos cuyos ingresos por dicha actividad representen cuando menos el 90 por ciento de sus ingresos totales, sin incluir los ingresos por enajenación de activos fijos.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2003*
 
-Las adquisiciones que por causa de muerte del titular del vehículo usado, se realicen a favor de los parientes en línea recta o al cónyuge en términos de las disposiciones legales aplicables.
+II. Las adquisiciones que por causa de muerte del titular del vehículo usado, se realicen a favor de los parientes en línea recta o al cónyuge en términos de las disposiciones legales aplicables.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2003*
 
-Las adquisiciones que realicen la Federación, el Estado y los Municipios que sean utilizados para la prestación de servicios públicos.
+III. Las adquisiciones que realicen la Federación, el Estado y los Municipios que sean utilizados para la prestación de servicios públicos.
 
 *ADICIONADA, P.O. 29 DE DICIEMBRE DE 2021*
 
-Las adquisiciones que realicen las instituciones de beneficencia autorizadas por la Secretaría de Hacienda y Crédito Público para recibir donativos deducibles, siempre que los destinen a la prestación de servicios de rescate, transporte de limpia, pipas de agua, los cuerpos de bomberos, las ambulancias y acrediten estar autorizadas para prestar dichos servicios conforme la legislación aplicable.
+IV. Las adquisiciones que realicen las instituciones de beneficencia autorizadas por la Secretaría de Hacienda y Crédito Público para recibir donativos deducibles, siempre que los destinen a la prestación de servicios de rescate, transporte de limpia, pipas de agua, los cuerpos de bomberos, las ambulancias y acrediten estar autorizadas para prestar dichos servicios conforme la legislación aplicable.
 
 #### Capítulo VII · Del Impuesto Sobre Nóminas
 
@@ -2281,61 +2281,61 @@ Son objeto de este impuesto todas las erogaciones efectuadas en dinero, en espec
 
 No se causará este impuesto por las erogaciones que se realicen por concepto de:
 
-Participaciones de los trabajadores en las utilidades de las empresas;
+I. Participaciones de los trabajadores en las utilidades de las empresas;
 
-Indemnizaciones por riesgos o enfermedades profesionales;
+II. Indemnizaciones por riesgos o enfermedades profesionales;
 
-Pensiones y jubilaciones en casos de invalidez, vejez, cesantía y muerte;
+III. Pensiones y jubilaciones en casos de invalidez, vejez, cesantía y muerte;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2020*
 
-Indemnizaciones y primas de retiro por rescisión o terminación de la relación laboral que corresponden a las que se obtengan por concepto de primas de antigüedad, retiro e indemnización u otros pagos, así como los obtenidos con cargo a la subcuenta del seguro de retiro o a la subcuenta de retiro, cesantía en edad avanzada y vejez, previstas en la ley del Seguro Social y los que obtengan los trabajadores al servicio del Estado con cargo a la cuenta individual del sistema de ahorro para el retiro, prevista en la Ley de Seguridad y Servicios Sociales para los Servidores Públicos del Estado de Aguascalientes, hasta por el equivalente a noventa veces el salario mínimo general del área geográfica del contribuyente por cada año de servicio o de contribución en el caso de la subcuenta del seguro del retiro, de la subcuenta de retiro, cesantía en edad avanzada y vejez de la cuenta individual del sistema de ahorro para el retiro. Los años de servicio serán los que hubiera considerado para el cálculo de los conceptos mencionados. Toda fracción de más de seis meses se considerará un año completo, por el excedente se pagará el impuesto en los términos de la ley de Hacienda;
+IV. Indemnizaciones y primas de retiro por rescisión o terminación de la relación laboral que corresponden a las que se obtengan por concepto de primas de antigüedad, retiro e indemnización u otros pagos, así como los obtenidos con cargo a la subcuenta del seguro de retiro o a la subcuenta de retiro, cesantía en edad avanzada y vejez, previstas en la ley del Seguro Social y los que obtengan los trabajadores al servicio del Estado con cargo a la cuenta individual del sistema de ahorro para el retiro, prevista en la Ley de Seguridad y Servicios Sociales para los Servidores Públicos del Estado de Aguascalientes, hasta por el equivalente a noventa veces el salario mínimo general del área geográfica del contribuyente por cada año de servicio o de contribución en el caso de la subcuenta del seguro del retiro, de la subcuenta de retiro, cesantía en edad avanzada y vejez de la cuenta individual del sistema de ahorro para el retiro. Los años de servicio serán los que hubiera considerado para el cálculo de los conceptos mencionados. Toda fracción de más de seis meses se considerará un año completo, por el excedente se pagará el impuesto en los términos de la ley de Hacienda;
 
-Pagos por gastos funerarios;
+V. Pagos por gastos funerarios;
 
-Gastos de representación y viáticos erogados por cuenta del patrón, comprobados en los mismos términos que para su deducibilidad exija la Ley del Impuesto sobre la Renta;
+VI. Gastos de representación y viáticos erogados por cuenta del patrón, comprobados en los mismos términos que para su deducibilidad exija la Ley del Impuesto sobre la Renta;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
 
-Aportaciones al Sistema de Ahorro para el Retiro, al Instituto del Fondo Nacional para la Vivienda de los Trabajadores del Estado, al Instituto de Seguridad y Servicios Sociales de los Servidores Públicos del Estado de Aguascalientes, al Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas, las Cuotas al Instituto Mexicano del Seguro Social a cargo del patrón, las cuotas que en términos de ley le corresponde cubrir al patrón al Instituto del Fondo Nacional de la Vivienda para los Trabajadores (INFONAVIT) y las aportaciones al Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado (ISSSTE).
+VII. Aportaciones al Sistema de Ahorro para el Retiro, al Instituto del Fondo Nacional para la Vivienda de los Trabajadores del Estado, al Instituto de Seguridad y Servicios Sociales de los Servidores Públicos del Estado de Aguascalientes, al Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas, las Cuotas al Instituto Mexicano del Seguro Social a cargo del patrón, las cuotas que en términos de ley le corresponde cubrir al patrón al Instituto del Fondo Nacional de la Vivienda para los Trabajadores (INFONAVIT) y las aportaciones al Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado (ISSSTE).
 
 Para efectos de la presente regla, el salario base corresponde al total de las percepciones que reciban los trabajadores por la aportación de su trabajo personal;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-El ahorro, cuando se integre por un depósito de cantidad semanal, quincenal o mensual igual del trabajador y de la empresa; si se constituye en forma diversa o puede el trabajador retirarlo más de dos veces al año, será parte de su salario base;
+VIII. El ahorro, cuando se integre por un depósito de cantidad semanal, quincenal o mensual igual del trabajador y de la empresa; si se constituye en forma diversa o puede el trabajador retirarlo más de dos veces al año, será parte de su salario base;
 
 Para efectos de la presente regla, el salario base corresponde al total de las percepciones que reciban los trabajadores por la aportación de su trabajo personal.
 
 Las aportaciones otorgadas por el patrón para fines sociales o sindicales, en ningún caso podrán exceder del 20% del salario del trabajador. En caso de que sea mayor la aportación, solamente se integrara el excedente;
 
-Los premios por asistencia y puntualidad, siempre que el importe de cada uno no rebase el 10% del salario base;
+IX. Los premios por asistencia y puntualidad, siempre que el importe de cada uno no rebase el 10% del salario base;
 
-Los pagos por tiempo extraordinario, cuando éste no rebase tres horas diarias ni tres veces por semana de trabajo, y tampoco cuando estos servicios se pacten en forma de tiempo fijo;
+X. Los pagos por tiempo extraordinario, cuando éste no rebase tres horas diarias ni tres veces por semana de trabajo, y tampoco cuando estos servicios se pacten en forma de tiempo fijo;
 
-La alimentación y habitación, cuando se otorguen con cargo al salario del trabajador;
+XI. La alimentación y habitación, cuando se otorguen con cargo al salario del trabajador;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
 
-Las prestaciones de servicio de comedor, bono de transporte, uniformes de trabajo, becas para los trabajadores o sus familiares directos, siempre y cuando las prestaciones se otorguen de forma general a los trabajadores, de acuerdo con las leyes o por contratos de trabajo, estén amparadas con los comprobantes fiscales digitales que cumplan con los requisitos establecidos en la legislación fiscal federal aplicable, y cuenten con la documentación comprobatoria que respalde la materialidad de las prestaciones.
+XII. Las prestaciones de servicio de comedor, bono de transporte, uniformes de trabajo, becas para los trabajadores o sus familiares directos, siempre y cuando las prestaciones se otorguen de forma general a los trabajadores, de acuerdo con las leyes o por contratos de trabajo, estén amparadas con los comprobantes fiscales digitales que cumplan con los requisitos establecidos en la legislación fiscal federal aplicable, y cuenten con la documentación comprobatoria que respalde la materialidad de las prestaciones.
 
 Las prestaciones previstas en esta fracción solo estarán exentas hasta el 15% del salario mínimo general mensual, vigente en el estado, por cada trabajador;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2008*
 
-Primas de seguros por gastos médicos o de vida;
+XIII. Primas de seguros por gastos médicos o de vida;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2012*
 
-las despensas en dinero o en especie, hasta el 40% del salario mínimo general vigente en el Estado.
+XIV. las despensas en dinero o en especie, hasta el 40% del salario mínimo general vigente en el Estado.
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2008*
 
-Instrumentos y materiales necesarios para la ejecución del trabajo; y
+XV. Instrumentos y materiales necesarios para la ejecución del trabajo; y
 
 *REFORMADA, P.O. 6 DE NOVIEMBRE DE 2017*
 
-Remuneraciones a favor de trabajadores con discapacidad.
+XVI. Remuneraciones a favor de trabajadores con discapacidad.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2014*
 
@@ -2445,21 +2445,21 @@ Cuando así lo autorice el Congreso del Estado, sin exceder el plazo que señale
 
 Los sujetos a que se refiere este Capítulo tendrán las obligaciones siguientes:
 
-Solicitar su empadronamiento en el Registro de Contribuyentes del Estado, dentro del plazo de 30 días contados a partir en que inicien actividades por las cuales deban efectuar los pagos a que se refiere el Artículo 63 de esta Ley;
+I. Solicitar su empadronamiento en el Registro de Contribuyentes del Estado, dentro del plazo de 30 días contados a partir en que inicien actividades por las cuales deban efectuar los pagos a que se refiere el Artículo 63 de esta Ley;
 
 Tratándose de personas morales o asociaciones en participación con residencia en el Estado, la solicitud de empadronamiento deberá presentarse dentro de los 30 días siguientes al día en que se firme su acta constitutiva;
 
-Llevar la contabilidad de conformidad con el Código Fiscal del Estado de Aguascalientes, así como un registro acorde con sus sistemas de contabilidad, en el que consignarán tanto el monto de las erogaciones realizadas para remunerar el trabajo personal en el Estado, como los conceptos por los cuales se efectuaron tales erogaciones;
+II. Llevar la contabilidad de conformidad con el Código Fiscal del Estado de Aguascalientes, así como un registro acorde con sus sistemas de contabilidad, en el que consignarán tanto el monto de las erogaciones realizadas para remunerar el trabajo personal en el Estado, como los conceptos por los cuales se efectuaron tales erogaciones;
 
-Presentar declaraciones;
+III. Presentar declaraciones;
 
-(DEROGADA, P.O. 29 DE DICIEMBRE DE 2021)
+IV. (DEROGADA, P.O. 29 DE DICIEMBRE DE 2021)
 
-Presentar ante las mismas autoridades y dentro del plazo que señala la Fracción I anterior, los avisos de cambio de nombre, razón social, domicilio, traslado, traspaso o suspensión de actividades de conformidad con las disposiciones jurídicas aplicables;
+V. Presentar ante las mismas autoridades y dentro del plazo que señala la Fracción I anterior, los avisos de cambio de nombre, razón social, domicilio, traslado, traspaso o suspensión de actividades de conformidad con las disposiciones jurídicas aplicables;
 
-Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto; y
+VI. Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto; y
 
-Los contribuyentes deberán presentar aviso de apertura o cierre de sucursales, bodegas, agencias u otras dependencias de la matriz, en la forma física o electrónica que autorice la Secretaría de Finanzas del Estado, dentro del plazo de 30 días contados a partir del momento en el que se realicen los actos descritos anteriormente. Cuando la matriz se encuentre fuera del territorio del Estado, deberá inscribirse una de las sucursales, para efectos del pago del impuesto correspondiente al territorio del Estado.
+VII. Los contribuyentes deberán presentar aviso de apertura o cierre de sucursales, bodegas, agencias u otras dependencias de la matriz, en la forma física o electrónica que autorice la Secretaría de Finanzas del Estado, dentro del plazo de 30 días contados a partir del momento en el que se realicen los actos descritos anteriormente. Cuando la matriz se encuentre fuera del territorio del Estado, deberá inscribirse una de las sucursales, para efectos del pago del impuesto correspondiente al territorio del Estado.
 
 ###### Artículo 70.
 
@@ -2467,17 +2467,17 @@ Los contribuyentes deberán presentar aviso de apertura o cierre de sucursales, 
 
 La Secretaría de finanzas podrá estimar las erogaciones de los sujetos de este impuesto en los siguientes casos:
 
-Cuando no presenten sus declaraciones, no lleven los libros o registros a que legalmente están obligados;
+I. Cuando no presenten sus declaraciones, no lleven los libros o registros a que legalmente están obligados;
 
-Cuando por los informes que se obtengan se pongan de manifiesto que se han efectuado erogaciones gravadas que exceden del 3% de las declaradas por el causante.
+II. Cuando por los informes que se obtengan se pongan de manifiesto que se han efectuado erogaciones gravadas que exceden del 3% de las declaradas por el causante.
 
 Para practicar las estimaciones a que se refiere este artículo, se tendrán en cuenta:
 
-\- Las erogaciones realizadas, declaradas en los últimos doce meses;
+a). - Las erogaciones realizadas, declaradas en los últimos doce meses;
 
-\- Las manifestaciones presentadas por concepto de Impuesto sobre la Renta, sobre Productos del Trabajo en los últimos doce meses; y
+b). - Las manifestaciones presentadas por concepto de Impuesto sobre la Renta, sobre Productos del Trabajo en los últimos doce meses; y
 
-\- Las actividades realizadas por el causante y otros datos que puedan utilizarse, obtenidos a través de las facultades de comprobación de la autoridad fiscal.
+c). - Las actividades realizadas por el causante y otros datos que puedan utilizarse, obtenidos a través de las facultades de comprobación de la autoridad fiscal.
 
 ###### Artículo 70 BIS.
 
@@ -2485,19 +2485,19 @@ Para practicar las estimaciones a que se refiere este artículo, se tendrán en 
 
 Cuando se den los supuestos previstos en el Artículo anterior, la determinación estimativa se hará a través de cualquiera de los siguientes procedimientos:
 
-Utilizando los registros, contabilidad o documentación que obre en poder del contribuyente;
+I. Utilizando los registros, contabilidad o documentación que obre en poder del contribuyente;
 
-Tomando como base los datos contenidos en declaraciones formuladas por el contribuyente presentadas ante las autoridades fiscales federales;
+II. Tomando como base los datos contenidos en declaraciones formuladas por el contribuyente presentadas ante las autoridades fiscales federales;
 
-Con base en cualquier otra información obtenida por las autoridades fiscales en ejercicio de sus facultades, con aquélla proporcionada por terceros o por cualquier dependencia o entidad gubernamental;
+III. Con base en cualquier otra información obtenida por las autoridades fiscales en ejercicio de sus facultades, con aquélla proporcionada por terceros o por cualquier dependencia o entidad gubernamental;
 
-Calculando el monto de las erogaciones correspondientes a cuando menos 30 días, los más cercanos posibles al período revisado, cuando ello pueda llevarse a cabo con base en la documentación que obra en poder del contribuyente, en su contabilidad, en la información de tercero o en la de cualquier dependencia o entidad gubernamental;
+IV. Calculando el monto de las erogaciones correspondientes a cuando menos 30 días, los más cercanos posibles al período revisado, cuando ello pueda llevarse a cabo con base en la documentación que obra en poder del contribuyente, en su contabilidad, en la información de tercero o en la de cualquier dependencia o entidad gubernamental;
 
-Observando las erogaciones realizadas por el contribuyente durante un lapso de siete días cuando menos, incluyendo los inhábiles;
+V. Observando las erogaciones realizadas por el contribuyente durante un lapso de siete días cuando menos, incluyendo los inhábiles;
 
 Para efectos de las fracciones IV y V anteriores, se obtendrá el promedio diario de erogaciones correspondientes al período calculado u observado, el cual se multiplicará por el número de días del período sujeto a revisión, respecto del cual no se acreditó el pago del impuesto en los términos de esta Ley; y
 
-Cuando el contribuyente omita llevar el registro a que se refiere la Fracción II del Artículo 69 de esta Ley, o llevándolo no sea posible identificar las erogaciones que llevó a cabo en el Estado, así como los conceptos por los que se realizaron dichas erogaciones, se considerará, salvo prueba en contrario, como monto de las erogaciones gravadas a su cargo, el total de aquéllas que hubiese realizado en dinero o en especie, por concepto de remuneración al trabajo personal, en el período sujeto a revisión.
+VI. Cuando el contribuyente omita llevar el registro a que se refiere la Fracción II del Artículo 69 de esta Ley, o llevándolo no sea posible identificar las erogaciones que llevó a cabo en el Estado, así como los conceptos por los que se realizaron dichas erogaciones, se considerará, salvo prueba en contrario, como monto de las erogaciones gravadas a su cargo, el total de aquéllas que hubiese realizado en dinero o en especie, por concepto de remuneración al trabajo personal, en el período sujeto a revisión.
 
 Cuando la autoridad fiscal ejerza las facultades de determinación estimativa previstas en esta Fracción, deberá aplicar el factor deflacionario al valor de las erogaciones correspondientes a los treinta días revisados y hasta el periodo sujeto a revisión, conforme al factor de actualización a que se refiere la Ley de Ingresos del Estado del ejercicio fiscal vigente al momento de la determinación estimativa. Dicho factor se obtendrá dividiendo el Índice Nacional de Precios al Consumidor del mes anterior al en que se apliquen las facultades de determinación estimativa entre el citado índice correspondiente a cada mes del periodo sujeto a revisión.
 
@@ -2657,13 +2657,13 @@ Cuando la contraprestación que perciba el contribuyente por la venta de las beb
 
 Los contribuyentes a que se refiere este Capítulo, además de las obligaciones señaladas en los otros artículos del mismo y en las demás disposiciones fiscales, deberá cumplir con lo siguiente:
 
-Empadronarse para los efectos de este impuesto dentro de los diez días hábiles siguientes a la fecha de inicio de sus operaciones, ante la Secretaría de Finanzas del Estado, mediante aviso que será presentado en las formas y ante las oficinas que para tal efecto autorice dicha autoridad.
+a) Empadronarse para los efectos de este impuesto dentro de los diez días hábiles siguientes a la fecha de inicio de sus operaciones, ante la Secretaría de Finanzas del Estado, mediante aviso que será presentado en las formas y ante las oficinas que para tal efecto autorice dicha autoridad.
 
-Llevar un registro pormenorizado de las ventas que realice respecto de los bienes a que se refiere el presente capítulo, por cada establecimiento, local, agencia o sucursal en que se efectúen, identificando los montos de cada una de dichas operaciones y las cantidades que integran la base del impuesto.
+b) Llevar un registro pormenorizado de las ventas que realice respecto de los bienes a que se refiere el presente capítulo, por cada establecimiento, local, agencia o sucursal en que se efectúen, identificando los montos de cada una de dichas operaciones y las cantidades que integran la base del impuesto.
 
-Expedir comprobantes que reúnan los requisitos establecidos en el Código Fiscal del Estado de Aguascalientes, sin que se traslade en forma expresa y por separado el impuesto establecido en este Capítulo.
+c) Expedir comprobantes que reúnan los requisitos establecidos en el Código Fiscal del Estado de Aguascalientes, sin que se traslade en forma expresa y por separado el impuesto establecido en este Capítulo.
 
-Pagar el impuesto determinado a su cargo, mediante declaración que será presentada ante la oficina que para tales efectos autorice la Secretaría de Finanzas del Estado, a más tardar el día diecisiete del mes siguiente a aquel a que corresponda el impuesto.
+d) Pagar el impuesto determinado a su cargo, mediante declaración que será presentada ante la oficina que para tales efectos autorice la Secretaría de Finanzas del Estado, a más tardar el día diecisiete del mes siguiente a aquel a que corresponda el impuesto.
 
 ###### Artículo 70 G.
 
@@ -2739,13 +2739,13 @@ La dependencia, funcionario o empleado que preste el servicio por el cual se pag
 
 Cuando las leyes fijen plazos o periodos de pago distintos al establecido en el artículo que antecede, se observarán las siguientes reglas:
 
-Cuando los derechos deban pagarse por anualidades, mensualidades o periodos de meses menores al anual, dichos pagos deberán realizarse previamente a la prestación del servicio correspondiente, excepto en los casos en que por la naturaleza del servicio el pago no pueda determinarse con anterioridad a la prestación del mismo. En estos últimos casos el contribuyente efectuará el entero del decreto dentro de los cinco días siguientes a aquél que se inicie la prestación del servicio y deberá presentar el comprobante de pago a la dependencia correspondiente dentro de los diez días siguientes a aquél en que se efectúe el pago;
+I. Cuando los derechos deban pagarse por anualidades, mensualidades o periodos de meses menores al anual, dichos pagos deberán realizarse previamente a la prestación del servicio correspondiente, excepto en los casos en que por la naturaleza del servicio el pago no pueda determinarse con anterioridad a la prestación del mismo. En estos últimos casos el contribuyente efectuará el entero del decreto dentro de los cinco días siguientes a aquél que se inicie la prestación del servicio y deberá presentar el comprobante de pago a la dependencia correspondiente dentro de los diez días siguientes a aquél en que se efectúe el pago;
 
-Cuando el servicio se preste después de iniciado el periodo de que se trate, el pago correspondiente a la fracción de dicho periodo, se efectuará en forma proporcional a los días en que se otorgue el servicio, en el plazo que resulte aplicable en términos de la fracción que antecede;
+II. Cuando el servicio se preste después de iniciado el periodo de que se trate, el pago correspondiente a la fracción de dicho periodo, se efectuará en forma proporcional a los días en que se otorgue el servicio, en el plazo que resulte aplicable en términos de la fracción que antecede;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2020*
 
-En los casos en los que el derecho deba determinarse con base en la medición o duración del servicio, el importe que determine la autoridad prestadora del servicio deberá pagarse dentro de los cinco días siguientes a aquél en que sea notificado al contribuyente. En estos casos si el derecho se compone además con una cuota fija, ésta se pagará previamente a la prestación del servicio. La dependencia prestadora del servicio deberá remitir a la Secretaría de Finanzas del Estado las constancias respectivas a la determinación del derecho, en la misma fecha en que se notifique al contribuyente, para los efectos del cobro correspondiente.
+III. En los casos en los que el derecho deba determinarse con base en la medición o duración del servicio, el importe que determine la autoridad prestadora del servicio deberá pagarse dentro de los cinco días siguientes a aquél en que sea notificado al contribuyente. En estos casos si el derecho se compone además con una cuota fija, ésta se pagará previamente a la prestación del servicio. La dependencia prestadora del servicio deberá remitir a la Secretaría de Finanzas del Estado las constancias respectivas a la determinación del derecho, en la misma fecha en que se notifique al contribuyente, para los efectos del cobro correspondiente.
 
 ###### Artículo 77.
 
@@ -2785,23 +2785,23 @@ Por acuerdo del Titular del Poder Ejecutivo, o por disposición expresa de la Le
 
 Quedan comprendidos dentro de esta clasificación los ingresos que obtiene la Hacienda Pública del Estado por concepto de:
 
-La venta de bienes muebles e inmuebles propiedad del Estado;
+I. La venta de bienes muebles e inmuebles propiedad del Estado;
 
-El Importe del arrendamiento de bienes muebles e inmuebles propiedad del Estado;
+II. El Importe del arrendamiento de bienes muebles e inmuebles propiedad del Estado;
 
-La Explotación o enajenación de cualquier naturaleza de los bienes y recursos propiedad del Estado;
+III. La Explotación o enajenación de cualquier naturaleza de los bienes y recursos propiedad del Estado;
 
-El rendimiento o intereses de capitales y valores del Estado;
+IV. El rendimiento o intereses de capitales y valores del Estado;
 
-Los bienes de beneficencia;
+V. Los bienes de beneficencia;
 
-Los resultados de establecimientos y empresas del Estado;
+VI. Los resultados de establecimientos y empresas del Estado;
 
-La venta y publicaciones del Periódico Oficial del Estado;
+VII. La venta y publicaciones del Periódico Oficial del Estado;
 
-Los productos provenientes de la venta de materiales impresos y papel especial;
+VIII. Los productos provenientes de la venta de materiales impresos y papel especial;
 
-Los productos de archivo;
+IX. Los productos de archivo;
 
 X- Productos diversos.
 
@@ -2821,27 +2821,27 @@ Para la percepción de estos ingresos se estará a lo dispuesto, según el caso,
 
 Se consideran aprovechamientos los ingresos que percibe el Estado por funciones de derecho público distintos de las contribuciones, ingresos derivados de financiamientos y de los que obtengan los organismos públicos descentralizados y las empresas de participación estatal mayoritaria, por concepto de:
 
-Multas;
+I. Multas;
 
-Indemnizaciones no fiscales;
+II. Indemnizaciones no fiscales;
 
-Reintegros;
+III. Reintegros;
 
-Donativos;
+IV. Donativos;
 
-Herencias y legados;
+V. Herencias y legados;
 
-Bienes vacantes;
+VI. Bienes vacantes;
 
-Tesoros ocultos;
+VII. Tesoros ocultos;
 
-Fianzas carcelarias que se hagan efectivas;
+VIII. Fianzas carcelarias que se hagan efectivas;
 
-Uso o enajenación de bienes muebles, inmuebles e intangibles;
+IX. Uso o enajenación de bienes muebles, inmuebles e intangibles;
 
-Administración de Impuestos Municipales; y
+X. Administración de Impuestos Municipales; y
 
-Otros no especificados.
+XI. Otros no especificados.
 
 ### Título SEXTO · DE LOS INGRESOS EXTRAORDINARIOS
 
@@ -2859,15 +2859,15 @@ Son ingresos extraordinarios, aquellos que la hacienda pública del Estado perci
 
 Los ingresos a que se refiere el artículo anterior, serán los siguientes:
 
-Empréstitos;
+I. Empréstitos;
 
-Impuestos extraordinarios;
+II. Impuestos extraordinarios;
 
-Derechos extraordinarios;
+III. Derechos extraordinarios;
 
-Expropiaciones; y
+IV. Expropiaciones; y
 
-Apoyos extraordinarios del Fondo Federal a zonas de desastre.
+V. Apoyos extraordinarios del Fondo Federal a zonas de desastre.
 
 ### Título SEPTIMO · DE OTROS INGRESOS
 
@@ -2879,13 +2879,13 @@ Apoyos extraordinarios del Fondo Federal a zonas de desastre.
 
 Otros ingresos son aquellos provenientes de:
 
-Impuestos, derechos y demás ingresos causados en ejercicios fiscales anteriores, pendientes de liquidación y/o pago;
+I. Impuestos, derechos y demás ingresos causados en ejercicios fiscales anteriores, pendientes de liquidación y/o pago;
 
-Saldo del ejercicio fiscal anterior.
+II. Saldo del ejercicio fiscal anterior.
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Los que perciba el Estado por concepto de los accesorios de las contribuciones y de los aprovechamientos, los recargos, las sanciones, los gastos de ejecución y la indemnización a que se refiere el Artículo 43 del Código Fiscal del Estado, los cuales participan de la naturaleza de la suerte principal, cuando se encuentren vinculados directamente a la misma.
+III. Los que perciba el Estado por concepto de los accesorios de las contribuciones y de los aprovechamientos, los recargos, las sanciones, los gastos de ejecución y la indemnización a que se refiere el Artículo 43 del Código Fiscal del Estado, los cuales participan de la naturaleza de la suerte principal, cuando se encuentren vinculados directamente a la misma.
 
 ### Título OCTAVO · INGRESOS POR VENTA DE BIENES Y SERVICIOS
 
@@ -2899,19 +2899,19 @@ La hacienda estatal percibirá los ingresos por venta de bienes, prestación de 
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Ingresos por ventas de bienes y servicios producidos por organismos descentralizados;
+I. Ingresos por ventas de bienes y servicios producidos por organismos descentralizados;
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2013*
 
-Ingresos de operación de entidades paraestatales empresariales;
+II. Ingresos de operación de entidades paraestatales empresariales;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 27 DE DICIEMBRE DE 2024*
 
-La operación de resultados de establecimientos, empresas del Estado, organismos públicos descentralizados, órganos autónomos y órganos desconcentrados que realicen funciones de derecho privado; y
+III. La operación de resultados de establecimientos, empresas del Estado, organismos públicos descentralizados, órganos autónomos y órganos desconcentrados que realicen funciones de derecho privado; y
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
 
-Los otros ingresos que se perciban de conformidad con la legislación aplicable.
+IV. Los otros ingresos que se perciban de conformidad con la legislación aplicable.
 
 ### Título NOVENO · DE LAS PARTICIPACIONES, APORTACIONES, CONVENIOS, INCENTIVOS DERIVADOS DE LA COLABORACIÓN FISCAL Y FONDOS DISTINTOS DE APORTACIONES
 
@@ -2925,15 +2925,15 @@ Son los ingresos que recibe el Estado y los Municipios por concepto de participa
 
 Quedan comprendidos dentro de esta clasificación, lo (sic) siguientes:
 
-Participaciones: Son los ingresos que recibe el Estado y los Municipios que derivan de la adhesión al Sistema Nacional de Coordinación Fiscal, así como las que correspondan a sistemas estatales de coordinación fiscal, determinados por las leyes correspondientes.
+I. Participaciones: Son los ingresos que recibe el Estado y los Municipios que derivan de la adhesión al Sistema Nacional de Coordinación Fiscal, así como las que correspondan a sistemas estatales de coordinación fiscal, determinados por las leyes correspondientes.
 
-Aportaciones: Son los ingresos que recibe el Estado y los Municipios previstos en la Ley de Coordinación Fiscal, cuyo gasto está condicionado a la consecución y cumplimiento de los objetivos que para cada tipo de aportación establece la legislación aplicable en la materia.
+II. Aportaciones: Son los ingresos que recibe el Estado y los Municipios previstos en la Ley de Coordinación Fiscal, cuyo gasto está condicionado a la consecución y cumplimiento de los objetivos que para cada tipo de aportación establece la legislación aplicable en la materia.
 
-Convenios: Son los ingresos que reciben el Estado y los Municipios derivados de convenios de coordinación, colaboración, reasignación o descentralización según corresponda, los cuales se acuerdan entre la Federación, el Estado y los Municipios.
+III. Convenios: Son los ingresos que reciben el Estado y los Municipios derivados de convenios de coordinación, colaboración, reasignación o descentralización según corresponda, los cuales se acuerdan entre la Federación, el Estado y los Municipios.
 
-Incentivos Derivados de la Colaboración Fiscal: Son los ingresos que recibe el Estado y los Municipios derivado del ejercicio de facultades delegadas por la Federación mediante la celebración de convenios de colaboración administrativa en materia fiscal; que comprenden las funciones de recaudación, fiscalización y administración de ingresos federales y por las que a cambio reciben incentivos económicos que implican la retribución de su colaboración.
+IV. Incentivos Derivados de la Colaboración Fiscal: Son los ingresos que recibe el Estado y los Municipios derivado del ejercicio de facultades delegadas por la Federación mediante la celebración de convenios de colaboración administrativa en materia fiscal; que comprenden las funciones de recaudación, fiscalización y administración de ingresos federales y por las que a cambio reciben incentivos económicos que implican la retribución de su colaboración.
 
-Fondos Distintos de Aportaciones: Son los ingresos que recibe el Estado y los Municipios derivados de fondos distintos de aportaciones y previstos en disposiciones específicas.
+V. Fondos Distintos de Aportaciones: Son los ingresos que recibe el Estado y los Municipios derivados de fondos distintos de aportaciones y previstos en disposiciones específicas.
 
 ## TRANSITORIOS
 

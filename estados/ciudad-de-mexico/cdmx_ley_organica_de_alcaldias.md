@@ -29,51 +29,51 @@ La presente Ley es reglamentaria del Título Quinto, Capítulo VI de la Constitu
 
 Para los efectos de la presente ley se entenderá por:
 
-Alcaldesa o Alcalde: Persona titular de la Alcaldía.
+I. Alcaldesa o Alcalde: Persona titular de la Alcaldía.
 
-Alcaldía: El órgano político administrativo de cada demarcación territorial de la Ciudad de México.
+II. Alcaldía: El órgano político administrativo de cada demarcación territorial de la Ciudad de México.
 
-Asuntos públicos: los relacionados con el interés general, la administración de recursos públicos, así como las garantías y mecanismos de realización de los derechos humanos, en el ámbito de competencia de las Alcaldías.
+III. Asuntos públicos: los relacionados con el interés general, la administración de recursos públicos, así como las garantías y mecanismos de realización de los derechos humanos, en el ámbito de competencia de las Alcaldías.
 
-Ciudad: La Ciudad de México.
+IV. Ciudad: La Ciudad de México.
 
-Código Electoral: El Código de Instituciones y Procedimientos Electorales de la Ciudad de México.
+V. Código Electoral: El Código de Instituciones y Procedimientos Electorales de la Ciudad de México.
 
-Código Fiscal: El Código Fiscal de la Ciudad de México.
+VI. Código Fiscal: El Código Fiscal de la Ciudad de México.
 
-Concejal: La persona integrante del Concejo de la Alcaldía.
+VII. Concejal: La persona integrante del Concejo de la Alcaldía.
 
-Concejo: El Concejo de cada Alcaldía.
+VIII. Concejo: El Concejo de cada Alcaldía.
 
-Congreso: El Congreso de la Ciudad de México.
+IX. Congreso: El Congreso de la Ciudad de México.
 
-Constitución Federal: La Constitución Política de los Estados Unidos Mexicanos.
+X. Constitución Federal: La Constitución Política de los Estados Unidos Mexicanos.
 
-Constitución Local: La Constitución Política de la Ciudad de México.
+XI. Constitución Local: La Constitución Política de la Ciudad de México.
 
-Coordinación: Acciones implementadas por los Servidores Públicos de la alcaldía de manera conjunta con autoridades federales o del gobierno local, a fin de dar cumplimiento a las obligaciones, facultades y atribuciones que otorga la Constitución Local y demás normatividad vigente.
+XII. Coordinación: Acciones implementadas por los Servidores Públicos de la alcaldía de manera conjunta con autoridades federales o del gobierno local, a fin de dar cumplimiento a las obligaciones, facultades y atribuciones que otorga la Constitución Local y demás normatividad vigente.
 
-Habitante: La persona que reside en la Ciudad.
+XIII. Habitante: La persona que reside en la Ciudad.
 
-Ingresos de aplicación automática: Los recursos por concepto de productos y aprovechamientos que recaudan y administran las Alcaldías.
+XIV. Ingresos de aplicación automática: Los recursos por concepto de productos y aprovechamientos que recaudan y administran las Alcaldías.
 
-Ley Procesal Electoral: La Ley Procesal Electoral de la Ciudad de México.
+XV. Ley Procesal Electoral: La Ley Procesal Electoral de la Ciudad de México.
 
 *ADICIONADA, G.O. 13 DE JULIO DE 2026*
 
-Ley de Transparencia: Ley de Transparencia para el Acceso y Socialización de la Información de la Ciudad de México;
+XV Bis. Ley de Transparencia: Ley de Transparencia para el Acceso y Socialización de la Información de la Ciudad de México;
 
-Programa de Ordenamiento territorial de la alcaldía: El que es elaborado por la alcaldía con opinión del concejo, de conformidad a lo establecido por la Constitución Local.
+XVI. Programa de Ordenamiento territorial de la alcaldía: El que es elaborado por la alcaldía con opinión del concejo, de conformidad a lo establecido por la Constitución Local.
 
-Reglamento: El Reglamento de la Ley Orgánica de las Alcaldías de la Ciudad de México.
+XVII. Reglamento: El Reglamento de la Ley Orgánica de las Alcaldías de la Ciudad de México.
 
-Servicio Público: La actividad que realizan las Alcaldías por conducto de su titular en forma regular y permanente.
+XVIII. Servicio Público: La actividad que realizan las Alcaldías por conducto de su titular en forma regular y permanente.
 
-Sistema Integral de Información, Diagnóstico, Monitoreo y Evaluación del Desarrollo Urbano: Herramienta digital basada en un sistema de información, con referencia geográfica, mediante el cual se concentrará la información referente a la planeación y el desarrollo urbano, así como las políticas de orden ambiental, incluyendo la tramitología para las licencias y permisos necesarios para cualquier construcción.
+XIX. Sistema Integral de Información, Diagnóstico, Monitoreo y Evaluación del Desarrollo Urbano: Herramienta digital basada en un sistema de información, con referencia geográfica, mediante el cual se concentrará la información referente a la planeación y el desarrollo urbano, así como las políticas de orden ambiental, incluyendo la tramitología para las licencias y permisos necesarios para cualquier construcción.
 
-Unidad Administrativa: Área a cuya estructura se le confieren atribuciones específicas en esta Ley, su reglamento y manuales administrativos.
+XX. Unidad Administrativa: Área a cuya estructura se le confieren atribuciones específicas en esta Ley, su reglamento y manuales administrativos.
 
-Vecina: Persona que reside en la Ciudad por más de seis meses.
+XXI. Vecina: Persona que reside en la Ciudad por más de seis meses.
 
 ###### Artículo 3.
 
@@ -105,19 +105,19 @@ En términos de lo establecido en la Constitución Local, las demarcaciones terr
 
 De conformidad con las previsiones de la Constitución Local, la modificación en el número, denominación y límites de las demarcaciones territoriales tendrá por objeto:
 
-Alcanzar un equilibrio demográfico, respetando la identidad histórica de sus colonias, pueblos y barrios originarios existentes entre las demarcaciones territoriales;
+I. Alcanzar un equilibrio demográfico, respetando la identidad histórica de sus colonias, pueblos y barrios originarios existentes entre las demarcaciones territoriales;
 
-El equilibrio en el desarrollo urbano, rural, ecológico, social, económico y cultural de la ciudad;
+II. El equilibrio en el desarrollo urbano, rural, ecológico, social, económico y cultural de la ciudad;
 
-La integración territorial y la cohesión social;
+III. La integración territorial y la cohesión social;
 
-La mayor oportunidad, eficacia y cobertura de los servicios públicos y los actos de gobierno;
+IV. La mayor oportunidad, eficacia y cobertura de los servicios públicos y los actos de gobierno;
 
-El incremento de la eficacia gubernativa;
+V. El incremento de la eficacia gubernativa;
 
-La mayor participación social; y
+VI. La mayor participación social; y
 
-Otros elementos que convengan a los intereses de la población.
+VII. Otros elementos que convengan a los intereses de la población.
 
 ###### Artículo 9.
 
@@ -127,11 +127,11 @@ Las Alcaldías son parte de la administración pública de la Ciudad de México 
 
 El territorio de las demarcaciones podrá subdividirse para los siguientes fines:
 
-La delimitación del ámbito de las coordinaciones territoriales en los términos de la presente ley;
+I. La delimitación del ámbito de las coordinaciones territoriales en los términos de la presente ley;
 
-La delimitación de las unidades territoriales que agrupen a las colonias, los pueblos, los barrios originarios, las comunidades indígenas o las unidades habitacionales que conforman la base de la democracia directa; y
+II. La delimitación de las unidades territoriales que agrupen a las colonias, los pueblos, los barrios originarios, las comunidades indígenas o las unidades habitacionales que conforman la base de la democracia directa; y
 
-Los demás de carácter administrativo que establezcan las leyes.
+III. Los demás de carácter administrativo que establezcan las leyes.
 
 Las autoridades cuidarán que las subdivisiones a que se refiere este artículo no promuevan la segregación social en las demarcaciones.
 
@@ -149,27 +149,27 @@ La población de las demarcaciones territoriales se compone por las personas hab
 
 Son derechos de la población de la Ciudad y sus demarcaciones territoriales:
 
-Utilizar los servicios públicos que presten las autoridades de la demarcación territorial, de acuerdo con los requisitos que establezca esta Ley, las disposiciones generales con carácter de bando respectivas y las demás disposiciones jurídicas aplicables;
+I. Utilizar los servicios públicos que presten las autoridades de la demarcación territorial, de acuerdo con los requisitos que establezca esta Ley, las disposiciones generales con carácter de bando respectivas y las demás disposiciones jurídicas aplicables;
 
-Ser atendida por las autoridades de la demarcación territorial en todo asunto relacionado con su calidad de habitante;
+II. Ser atendida por las autoridades de la demarcación territorial en todo asunto relacionado con su calidad de habitante;
 
-Recibir los beneficios de la obra pública de interés colectivo que realicen las autoridades de la demarcación territorial;
+III. Recibir los beneficios de la obra pública de interés colectivo que realicen las autoridades de la demarcación territorial;
 
-Participar en los mecanismos de democracia directa y participativa previstos en la Constitución Local y la ley respectiva; y
+IV. Participar en los mecanismos de democracia directa y participativa previstos en la Constitución Local y la ley respectiva; y
 
-Los demás que otorguen las leyes y demás disposiciones aplicables.
+V. Los demás que otorguen las leyes y demás disposiciones aplicables.
 
 ###### Artículo 14.
 
 Sin perjuicio de lo establecido en el artículo 23 de la Constitución Local, son deberes de la población de las demarcaciones territoriales:
 
-Acatar las leyes, reglamentos, disposiciones generales con carácter de bando y demás normas jurídicas vigentes en la demarcación;
+I. Acatar las leyes, reglamentos, disposiciones generales con carácter de bando y demás normas jurídicas vigentes en la demarcación;
 
-Contribuir para los gastos públicos en la forma que lo dispongan las leyes y demás disposiciones jurídicas aplicables;
+II. Contribuir para los gastos públicos en la forma que lo dispongan las leyes y demás disposiciones jurídicas aplicables;
 
-Prestar auxilio a las autoridades, cuando para ello sean requeridos legalmente; y
+III. Prestar auxilio a las autoridades, cuando para ello sean requeridos legalmente; y
 
-Las demás que dispongan las leyes, reglamentos y disposiciones administrativas de observancia general.
+IV. Las demás que dispongan las leyes, reglamentos y disposiciones administrativas de observancia general.
 
 ### Título II · DE LAS ALCALDÍAS
 
@@ -197,11 +197,11 @@ Las personas integrantes de la Alcaldía se elegirán en los términos que estab
 
 Para determinar el total de miembros de las Alcaldías, se estará a lo dispuesto por la Constitución Local, tomando como base el número de habitantes del último instrumento oficial de medición de la población, de acuerdo a lo siguiente:
 
-En las demarcaciones con hasta 300 mil habitantes, las Alcaldías se integrarán por la persona titular de la misma y diez Concejales;
+I. En las demarcaciones con hasta 300 mil habitantes, las Alcaldías se integrarán por la persona titular de la misma y diez Concejales;
 
-En las demarcaciones con más de 300 mil habitantes y hasta 500 mil, las Alcaldías se integrarán por la persona titular de la misma y doce Concejales; y
+II. En las demarcaciones con más de 300 mil habitantes y hasta 500 mil, las Alcaldías se integrarán por la persona titular de la misma y doce Concejales; y
 
-En las demarcaciones con más de 500 mil habitantes, las Alcaldías se integrarán por la persona titular de la misma y quince Concejales.
+III. En las demarcaciones con más de 500 mil habitantes, las Alcaldías se integrarán por la persona titular de la misma y quince Concejales.
 
 #### Capítulo III · (SIC)
 
@@ -209,83 +209,83 @@ En las demarcaciones con más de 500 mil habitantes, las Alcaldías se integrar�
 
 Son finalidades de las Alcaldías:
 
-Ser representantes de los intereses de la población en su ámbito territorial;
+I. Ser representantes de los intereses de la población en su ámbito territorial;
 
-Promover una relación de proximidad y cercanía del Gobierno con la población;
+II. Promover una relación de proximidad y cercanía del Gobierno con la población;
 
-Promover la convivencia, la economía, la seguridad y el desarrollo de la comunidad que habita en la demarcación;
+III. Promover la convivencia, la economía, la seguridad y el desarrollo de la comunidad que habita en la demarcación;
 
-Facilitar la participación ciudadana en el proceso de toma de decisiones y en el control de los asuntos públicos;
-
-*REFORMADA, G.O. 29 DE MAYO DE 2023*
-
-Garantizar la igualdad sustantiva, la paridad entre mujeres y hombres, así como la diversidad e inclusión entre las personas, en los altos mandos de la Alcaldía;
+IV. Facilitar la participación ciudadana en el proceso de toma de decisiones y en el control de los asuntos públicos;
 
 *REFORMADA, G.O. 29 DE MAYO DE 2023*
 
-Impulsar en las políticas públicas y los programas, la transversalidad de género, así como el estudio y fomento de nuevas masculinidades para erradicar la desigualdad, discriminación y violencia contra las mujeres; encaminada a promover su autonomía y privilegiando las acciones que contribuyan a fortalecer su desarrollo y empoderamiento;
+V. Garantizar la igualdad sustantiva, la paridad entre mujeres y hombres, así como la diversidad e inclusión entre las personas, en los altos mandos de la Alcaldía;
+
+*REFORMADA, G.O. 29 DE MAYO DE 2023*
+
+VI. Impulsar en las políticas públicas y los programas, la transversalidad de género, así como el estudio y fomento de nuevas masculinidades para erradicar la desigualdad, discriminación y violencia contra las mujeres; encaminada a promover su autonomía y privilegiando las acciones que contribuyan a fortalecer su desarrollo y empoderamiento;
 
 *ADICIONADA, G.O. 29 DE MAYO DE 2023*
 
-Promover, desde la perspectiva de género, acciones coordinadas con los tres niveles de gobierno y organismos autónomos constitucionales que incidan en la construcción de paz en su demarcación territorial, para contribuir a su desarrollo, fomentando la solidaridad, la seguridad en el cuidado de las personas, el respeto a los derechos humanos, la promoción de la resolución pacífica de conflictos, con la finalidad de fortalecer el tejido social;
+VI Bis. Promover, desde la perspectiva de género, acciones coordinadas con los tres niveles de gobierno y organismos autónomos constitucionales que incidan en la construcción de paz en su demarcación territorial, para contribuir a su desarrollo, fomentando la solidaridad, la seguridad en el cuidado de las personas, el respeto a los derechos humanos, la promoción de la resolución pacífica de conflictos, con la finalidad de fortalecer el tejido social;
 
-Propiciar la democracia directa y consolidar la cultura democrática participativa;
+VII. Propiciar la democracia directa y consolidar la cultura democrática participativa;
 
-Promover la participación efectiva de niñas, niños y personas jóvenes, así como de las personas con discapacidad y las personas mayores en la vida social, política y cultural de las demarcaciones;
+VIII. Promover la participación efectiva de niñas, niños y personas jóvenes, así como de las personas con discapacidad y las personas mayores en la vida social, política y cultural de las demarcaciones;
 
-Promover la participación de los pueblos y barrios originarios y comunidades indígenas residentes en los asuntos públicos de la demarcación territorial, reconociendo así los derechos político-culturales otorgados por la Constitución Local;
+IX. Promover la participación de los pueblos y barrios originarios y comunidades indígenas residentes en los asuntos públicos de la demarcación territorial, reconociendo así los derechos político-culturales otorgados por la Constitución Local;
 
-Garantizar la gobernabilidad, la seguridad ciudadana, la planeación, la convivencia y la civilidad en el ámbito local;
+X. Garantizar la gobernabilidad, la seguridad ciudadana, la planeación, la convivencia y la civilidad en el ámbito local;
 
-Garantizar la equidad, eficacia y transparencia de los programas y acciones de gobierno;
+XI. Garantizar la equidad, eficacia y transparencia de los programas y acciones de gobierno;
 
-Mejorar el acceso y calidad de los servicios públicos;
+XII. Mejorar el acceso y calidad de los servicios públicos;
 
-Implementar medidas para que progresivamente se erradiquen las desigualdades y la pobreza y se promueva el desarrollo sustentable, que permita alcanzar una justa distribución de la riqueza y el ingreso, en los términos previstos en la Constitución Local;
+XIII. Implementar medidas para que progresivamente se erradiquen las desigualdades y la pobreza y se promueva el desarrollo sustentable, que permita alcanzar una justa distribución de la riqueza y el ingreso, en los términos previstos en la Constitución Local;
 
 *REFORMADA [N. DE E. ADICIONADA], G.O. 4 DE MARZO DE 2020*
 
-Instrumentar acciones encaminadas a promover el desarrollo económico y la generación de empleo, que permita la inclusión laboral de las personas jóvenes en su ámbito de competencia.
+XIV. Instrumentar acciones encaminadas a promover el desarrollo económico y la generación de empleo, que permita la inclusión laboral de las personas jóvenes en su ámbito de competencia.
 
 *REUBICADA, G.O. 4 DE MARZO DE 2020*
 
-Preservar el patrimonio, las culturas, identidades, festividades y la representación democrática de los pueblos, comunidades, barrios y colonias asentadas en las demarcaciones; así como el respeto y promoción de los derechos de los pueblos y barrios originarios y de las comunidades indígenas residentes en la demarcación territorial.
+XV. Preservar el patrimonio, las culturas, identidades, festividades y la representación democrática de los pueblos, comunidades, barrios y colonias asentadas en las demarcaciones; así como el respeto y promoción de los derechos de los pueblos y barrios originarios y de las comunidades indígenas residentes en la demarcación territorial.
 
 *REUBICADA, G.O. 4 DE MARZO DE 2020*
 
-Tratándose de la representación democrática, las Alcaldías reconocerán a las autoridades y representantes tradicionales elegidos en los pueblos y barrios originarios y comunidades indígenas residentes, de conformidad con sus sistemas normativos y se garantizará su independencia y legitimidad, de acuerdo con la Constitución Política Local y la legislación en la materia;
+XVI. Tratándose de la representación democrática, las Alcaldías reconocerán a las autoridades y representantes tradicionales elegidos en los pueblos y barrios originarios y comunidades indígenas residentes, de conformidad con sus sistemas normativos y se garantizará su independencia y legitimidad, de acuerdo con la Constitución Política Local y la legislación en la materia;
 
 *REUBICADA, G.O. 4 DE MARZO DE 2020*
 
-Conservar, en coordinación con las autoridades competentes, las zonas patrimonio de la humanidad mediante acciones de gobierno, desarrollo económico, cultural, social, urbano y rural, conforme a las disposiciones que se establezcan;
+XVII. Conservar, en coordinación con las autoridades competentes, las zonas patrimonio de la humanidad mediante acciones de gobierno, desarrollo económico, cultural, social, urbano y rural, conforme a las disposiciones que se establezcan;
 
 *REUBICADA, G.O. 4 DE MARZO DE 2020*
 
-Garantizar el acceso de la población a los espacios públicos y a la infraestructura social, deportiva, recreativa y cultural dentro de su territorio, los cuales no podrán enajenarse ni concesionarse de forma alguna;
+XVIII. Garantizar el acceso de la población a los espacios públicos y a la infraestructura social, deportiva, recreativa y cultural dentro de su territorio, los cuales no podrán enajenarse ni concesionarse de forma alguna;
 
 *REUBICADA, G.O. 4 DE MARZO DE 2020*
 
-Promover la creación, ampliación, cuidado, mejoramiento, uso, goce, recuperación, mantenimiento y defensa del espacio público;
+XIX. Promover la creación, ampliación, cuidado, mejoramiento, uso, goce, recuperación, mantenimiento y defensa del espacio público;
 
 *REUBICADA, G.O. 4 DE MARZO DE 2020*
 
-Proteger y ampliar el patrimonio ecológico;
+XX. Proteger y ampliar el patrimonio ecológico;
 
 *REFORMADA, G.O. 20 DE MARZO DE 2020*
 
-Establecer instrumentos de cooperación local, así como celebrar acuerdos interinstitucionales con las Alcaldías y los municipios de las entidades federativas, entidades gubernamentales de otras naciones y organizaciones internacionales, en coordinación con el órgano encargado de las relaciones internacionales del Gobierno de la Ciudad de México, los cuales sean informados al Congreso y dando la intervención correspondiente a la autoridad competente, de conformidad con la legislación aplicable. Además, podrán designar un enlace de alto nivel para el vínculo, seguimiento, monitoreo y cumplimiento de esos acuerdos;
+XXI. Establecer instrumentos de cooperación local, así como celebrar acuerdos interinstitucionales con las Alcaldías y los municipios de las entidades federativas, entidades gubernamentales de otras naciones y organizaciones internacionales, en coordinación con el órgano encargado de las relaciones internacionales del Gobierno de la Ciudad de México, los cuales sean informados al Congreso y dando la intervención correspondiente a la autoridad competente, de conformidad con la legislación aplicable. Además, podrán designar un enlace de alto nivel para el vínculo, seguimiento, monitoreo y cumplimiento de esos acuerdos;
 
 *REUBICADA, G.O. 4 DE MARZO DE 2020*
 
-Establecer instrumentos de cooperación local, así como celebrar acuerdos interinstitucionales con las Alcaldías y los municipios de las entidades federativas. Además, en coordinación con el órgano encargado de las relaciones internacionales del Gobierno de la Ciudad de México, formularán mecanismos de cooperación internacional y regional con entidades gubernamentales equivalentes de otras naciones y organismos internacionales los cuales sean informados al Congreso y al Gobierno Federal. Además podrán designar un enlace de alto nivel para el vínculo, seguimiento, monitoreo y cumplimiento de esos acuerdos;
+XXII. Establecer instrumentos de cooperación local, así como celebrar acuerdos interinstitucionales con las Alcaldías y los municipios de las entidades federativas. Además, en coordinación con el órgano encargado de las relaciones internacionales del Gobierno de la Ciudad de México, formularán mecanismos de cooperación internacional y regional con entidades gubernamentales equivalentes de otras naciones y organismos internacionales los cuales sean informados al Congreso y al Gobierno Federal. Además podrán designar un enlace de alto nivel para el vínculo, seguimiento, monitoreo y cumplimiento de esos acuerdos;
 
 *REUBICADA, G.O. 4 DE MARZO DE 2020*
 
-Procurar y promover la calidad estética de los espacios públicos para favorecer la integración, arraigo y encuentro de los miembros de la comunidad; y
+XXIII. Procurar y promover la calidad estética de los espacios públicos para favorecer la integración, arraigo y encuentro de los miembros de la comunidad; y
 
 *REUBICADA, G.O. 4 DE MARZO DE 2020*
 
-Las demás que no estén reservadas a otra autoridad de la Ciudad y las que determinen diversas disposiciones legales.
+XXIV. Las demás que no estén reservadas a otra autoridad de la Ciudad y las que determinen diversas disposiciones legales.
 
 #### Capítulo IV · DE LAS ALCALDESAS Y LOS ALCALDES
 
@@ -297,15 +297,15 @@ La administración pública de las Alcaldías corresponde a las Alcaldesas y los
 
 Para ser Alcaldesa o Alcalde se requiere:
 
-Tener la ciudadanía mexicana en el ejercicio de sus derechos;
+I. Tener la ciudadanía mexicana en el ejercicio de sus derechos;
 
-Tener por lo menos veinticinco años al día de la elección;
+II. Tener por lo menos veinticinco años al día de la elección;
 
-Tener residencia efectiva en la demarcación territorial correspondiente a su candidatura, por lo menos de seis meses ininterrumpidos inmediatamente anteriores al día de la elección;
+III. Tener residencia efectiva en la demarcación territorial correspondiente a su candidatura, por lo menos de seis meses ininterrumpidos inmediatamente anteriores al día de la elección;
 
-No ser legisladora o legislador en el Congreso de la Unión o en el Congreso de la Ciudad, juez, magistrada o magistrado, consejera o consejero de la Judicatura del Poder Judicial, no ejercer un mando medio o superior en la administración pública federal, local o de las Alcaldías, militar o miembro de las fuerzas de seguridad ciudadana de la Ciudad, a menos que se separen de sus respectivos cargos por lo menos 60 días antes de la elección; y
+IV. No ser legisladora o legislador en el Congreso de la Unión o en el Congreso de la Ciudad, juez, magistrada o magistrado, consejera o consejero de la Judicatura del Poder Judicial, no ejercer un mando medio o superior en la administración pública federal, local o de las Alcaldías, militar o miembro de las fuerzas de seguridad ciudadana de la Ciudad, a menos que se separen de sus respectivos cargos por lo menos 60 días antes de la elección; y
 
-No ocupar el cargo de ministra o ministro de algún culto religioso, a no ser que hubiere dejado de serlo con cinco años de anticipación y en la forma que establece la Ley en la materia.
+V. No ocupar el cargo de ministra o ministro de algún culto religioso, a no ser que hubiere dejado de serlo con cinco años de anticipación y en la forma que establece la Ley en la materia.
 
 #### Capítulo V · DE LA INSTALACIÓN DE LA ALCALDÍA
 
@@ -319,11 +319,11 @@ La Alcaldía electa se instalará solemne y públicamente el día primero de oct
 
 Para la instalación de la Alcaldía se observará lo siguiente:
 
-Protesta de Ley de la Alcaldesa o el Alcalde electo ante el Congreso;
+I. Protesta de Ley de la Alcaldesa o el Alcalde electo ante el Congreso;
 
-Toma de protesta a las personas integrantes del Concejo por la Alcaldesa o el Alcalde en funciones; y
+II. Toma de protesta a las personas integrantes del Concejo por la Alcaldesa o el Alcalde en funciones; y
 
-Declaración de Instalación formal de la Alcaldía por la Alcaldesa o el Alcalde en funciones.
+III. Declaración de Instalación formal de la Alcaldía por la Alcaldesa o el Alcalde en funciones.
 
 ###### Artículo 25.
 
@@ -355,45 +355,45 @@ Si la instalación no fuera posible en términos del párrafo anterior, el Congr
 
 Las Alcaldías tendrán competencia, dentro de sus respectivas jurisdicciones, en las siguientes materias:
 
-Gobierno y régimen interior;
+I. Gobierno y régimen interior;
 
-Obra pública y desarrollo urbano;
+II. Obra pública y desarrollo urbano;
 
-Servicios públicos;
+III. Servicios públicos;
 
-Movilidad;
+IV. Movilidad;
 
-Vía pública;
+V. Vía pública;
 
-Espacio público;
+VI. Espacio público;
 
-Seguridad ciudadana;
+VII. Seguridad ciudadana;
 
-Desarrollo económico y social;
+VIII. Desarrollo económico y social;
 
-Educación, cultura y deporte;
+IX. Educación, cultura y deporte;
 
-Protección al medio ambiente;
+X. Protección al medio ambiente;
 
-Asuntos jurídicos;
+XI. Asuntos jurídicos;
 
-Rendición de cuentas y participación social;
+XII. Rendición de cuentas y participación social;
 
-Reglamentos, circulares y disposiciones administrativas de observancia general;
+XIII. Reglamentos, circulares y disposiciones administrativas de observancia general;
 
-Alcaldía digital;
+XIV. Alcaldía digital;
 
 *REFORMADA [N. DE E. ADICIONADA], G.O. 20 DE MARZO DE 2020*
 
-Acción internacional de gobierno local;
+XV. Acción internacional de gobierno local;
 
 *REFORMADA [N. DE E. REPUBLICADA Y REUBICADA], G.O. 20 DE MARZO DE 2020*
 
-La delegación de atribuciones será en términos de lo que establezca el reglamento; y
+XVI. La delegación de atribuciones será en términos de lo que establezca el reglamento; y
 
 *REFORMADA [N. DE E. REPUBLICADA Y REUBICADA], G.O. 20 DE MARZO DE 2020*
 
-Las demás que señalen las leyes.
+XVII. Las demás que señalen las leyes.
 
 #### Capítulo VII · DE LAS ATRIBUCIONES EXCLUSIVAS DE LAS PERSONAS TITULARES DE LAS ALCALDÍAS
 
@@ -405,97 +405,97 @@ Las personas titulares de las Alcaldías tienen atribuciones exclusivas en las s
 
 Las atribuciones exclusivas de las personas titulares de las Alcaldías en materia de gobierno y régimen interior, son las siguientes:
 
-Dirigir la administración pública de la Alcaldía;
+I. Dirigir la administración pública de la Alcaldía;
 
-Someter a la aprobación del Concejo, propuestas de disposiciones generales con el carácter de bando, únicamente sobre materias que sean de su competencia exclusiva;
+II. Someter a la aprobación del Concejo, propuestas de disposiciones generales con el carácter de bando, únicamente sobre materias que sean de su competencia exclusiva;
 
-Velar por el cumplimiento de las leyes, reglamentos, decretos, acuerdos, circulares y demás disposiciones jurídicas y administrativas, e imponer las sanciones que corresponda, excepto las de carácter fiscal;
+III. Velar por el cumplimiento de las leyes, reglamentos, decretos, acuerdos, circulares y demás disposiciones jurídicas y administrativas, e imponer las sanciones que corresponda, excepto las de carácter fiscal;
 
-Presentar iniciativas ante el Congreso de la Ciudad;
+IV. Presentar iniciativas ante el Congreso de la Ciudad;
 
-Formular el proyecto de presupuesto de la demarcación territorial y someterlo a la aprobación del Concejo;
+V. Formular el proyecto de presupuesto de la demarcación territorial y someterlo a la aprobación del Concejo;
 
-Participar en todas las sesiones del Concejo, con voz y voto con excepción de aquéllas que prevea ésta la (sic) ley;
+VI. Participar en todas las sesiones del Concejo, con voz y voto con excepción de aquéllas que prevea ésta la (sic) ley;
 
-Proponer, formular y ejecutar los mecanismos de simplificación administrativa, gobierno electrónico y políticas de datos abiertos que permitan atender de manera efectiva las demandas de la ciudadanía;
+VII. Proponer, formular y ejecutar los mecanismos de simplificación administrativa, gobierno electrónico y políticas de datos abiertos que permitan atender de manera efectiva las demandas de la ciudadanía;
 
 *REFORMADA, G.O. 12 DE OCTUBRE DE 2018*
 
-Establecer la estructura, integración y organización de las unidades administrativas de las Alcaldías, en función de las características y necesidades de su demarcación territorial, así como su presupuesto, conforme a lo dispuesto en el Artículo 71 de la presente ley.
+VIII. Establecer la estructura, integración y organización de las unidades administrativas de las Alcaldías, en función de las características y necesidades de su demarcación territorial, así como su presupuesto, conforme a lo dispuesto en el Artículo 71 de la presente ley.
 
-Expedir un certificado de residencia de la demarcación para aquellos que cumplan con los requisitos señalados por el artículo 22 de la Constitución Local;
+IX. Expedir un certificado de residencia de la demarcación para aquellos que cumplan con los requisitos señalados por el artículo 22 de la Constitución Local;
 
-Planear, programar, organizar, dirigir, controlar y evaluar el funcionamiento de las unidades administrativas adscritas a las Alcaldías;
+X. Planear, programar, organizar, dirigir, controlar y evaluar el funcionamiento de las unidades administrativas adscritas a las Alcaldías;
 
-Administrar con autonomía los recursos materiales y los bienes muebles e inmuebles de la Ciudad asignados a la Alcaldía, sujetándose a los mecanismos de rendición de cuentas establecidos en la Constitución Local;
+XI. Administrar con autonomía los recursos materiales y los bienes muebles e inmuebles de la Ciudad asignados a la Alcaldía, sujetándose a los mecanismos de rendición de cuentas establecidos en la Constitución Local;
 
 *REFORMADA, G.O. 4 DE MARZO DE 2020*
 
-Establecer la Unidad de Igualdad Sustantiva como parte de la estructura de la Alcaldía, la cual deberá contar con un programa rector en la materia;
+XII. Establecer la Unidad de Igualdad Sustantiva como parte de la estructura de la Alcaldía, la cual deberá contar con un programa rector en la materia;
 
 *REFORMADA, G.O. 29 DE MAYO DE 2023*
 
-Designar a las personas servidoras públicas de la Alcaldía, sujetándose a las disposiciones del servicio profesional de carrera, procurando la inclusión de las personas jóvenes que residan en la demarcación, así como el cumplimiento a los criterios de paridad y diversidad. En todo caso, los funcionarios de confianza, mandos medios y superiores, serán designados y removidos libremente por la Alcaldesa o el Alcalde;
+XIII. Designar a las personas servidoras públicas de la Alcaldía, sujetándose a las disposiciones del servicio profesional de carrera, procurando la inclusión de las personas jóvenes que residan en la demarcación, así como el cumplimiento a los criterios de paridad y diversidad. En todo caso, los funcionarios de confianza, mandos medios y superiores, serán designados y removidos libremente por la Alcaldesa o el Alcalde;
 
 *REFORMADA, G.O. 29 DE MAYO DE 2023*
 
-Verificar que, la asignación de cargos correspondientes a los mandos medios y superiores de la administración pública de la Alcaldía respete los criterios de igualdad, diversidad, inclusión y paridad de género, considerando que las eventuales sustituciones no rompan estos principios;
+XIV. Verificar que, la asignación de cargos correspondientes a los mandos medios y superiores de la administración pública de la Alcaldía respete los criterios de igualdad, diversidad, inclusión y paridad de género, considerando que las eventuales sustituciones no rompan estos principios;
 
-Legalizar las firmas de sus subalternos, y certificar y expedir copias y constancias de los documentos que obren en los archivos de la demarcación territorial;
+XV. Legalizar las firmas de sus subalternos, y certificar y expedir copias y constancias de los documentos que obren en los archivos de la demarcación territorial;
 
-El Titular de la Alcaldía asumirá la representación jurídica de la Alcaldía y de las dependencias de la demarcación territorial, en los litigios en que sean parte, así como la gestión de los actos necesarios para la consecución de los fines de la Alcaldía; facultándolo para otorgar y revocar poderes generales y especiales a terceros o delegando facultades mediante oficio para la debida representación jurídica; y
+XVI. El Titular de la Alcaldía asumirá la representación jurídica de la Alcaldía y de las dependencias de la demarcación territorial, en los litigios en que sean parte, así como la gestión de los actos necesarios para la consecución de los fines de la Alcaldía; facultándolo para otorgar y revocar poderes generales y especiales a terceros o delegando facultades mediante oficio para la debida representación jurídica; y
 
-Adoptar las medidas necesarias para impedir la discriminación y garantizar el trato paritario, progresivo y culturalmente pertinente de su población.
+XVII. Adoptar las medidas necesarias para impedir la discriminación y garantizar el trato paritario, progresivo y culturalmente pertinente de su población.
 
-Elaborar el Programa de Ordenamiento Territorial de la alcaldía, sometiéndolo a opinión del Concejo. Deberá remitirlo al Congreso para su aprobación dentro de los primeros tres meses de la administración correspondiente. El Programa estará sujeto al Plan General de Desarrollo a (sic) la Ciudad de México y a lo que establezca el Instituto de Planeación Democrática y Prospectiva.
+XVIII. Elaborar el Programa de Ordenamiento Territorial de la alcaldía, sometiéndolo a opinión del Concejo. Deberá remitirlo al Congreso para su aprobación dentro de los primeros tres meses de la administración correspondiente. El Programa estará sujeto al Plan General de Desarrollo a (sic) la Ciudad de México y a lo que establezca el Instituto de Planeación Democrática y Prospectiva.
 
 ###### Artículo 32.
 
 Las atribuciones exclusivas de las personas titulares de las Alcaldías en materia de obra pública, desarrollo urbano y servicios públicos, son las siguientes:
 
-Supervisar y revocar permisos sobre aquellos bienes otorgados a su cargo con esas facultades siguiendo un procedimiento de verificación, calificación de infracciones y sanción;
+I. Supervisar y revocar permisos sobre aquellos bienes otorgados a su cargo con esas facultades siguiendo un procedimiento de verificación, calificación de infracciones y sanción;
 
-Registrar las manifestaciones de obra y expedir las autorizaciones, permisos, licencias de construcción de demoliciones, instalaciones aéreas o subterráneas en vía pública, edificaciones en suelo de conservación, estaciones repetidoras de comunicación celular o inalámbrica y demás, correspondiente a su demarcación territorial, conforme a la normativa aplicable;
+II. Registrar las manifestaciones de obra y expedir las autorizaciones, permisos, licencias de construcción de demoliciones, instalaciones aéreas o subterráneas en vía pública, edificaciones en suelo de conservación, estaciones repetidoras de comunicación celular o inalámbrica y demás, correspondiente a su demarcación territorial, conforme a la normativa aplicable;
 
-Otorgar licencias de fusión, subdivisión, relotificación, de conjunto y de condominios; así como autorizar los números oficiales y alineamientos, con apego a la normatividad correspondiente;
+III. Otorgar licencias de fusión, subdivisión, relotificación, de conjunto y de condominios; así como autorizar los números oficiales y alineamientos, con apego a la normatividad correspondiente;
 
-Prestar los siguientes servicios públicos: alumbrado público en las vialidades; limpia y recolección de basura; poda de árboles, regulación de mercados; y pavimentación, de conformidad con la normatividad aplicable;
+IV. Prestar los siguientes servicios públicos: alumbrado público en las vialidades; limpia y recolección de basura; poda de árboles, regulación de mercados; y pavimentación, de conformidad con la normatividad aplicable;
 
-Las Alcaldías no podrán concesionar a particulares en cualquier forma o circunstancia el servicio público de barrido, recolección, transportación y destino final de la basura.
+V. Las Alcaldías no podrán concesionar a particulares en cualquier forma o circunstancia el servicio público de barrido, recolección, transportación y destino final de la basura.
 
-Autorizar los horarios para el acceso a las diversiones y espectáculos públicos, vigilar su desarrollo y, en general, el cumplimiento de disposiciones jurídicas aplicables;
+VI. Autorizar los horarios para el acceso a las diversiones y espectáculos públicos, vigilar su desarrollo y, en general, el cumplimiento de disposiciones jurídicas aplicables;
 
 *REFORMADA, G.O. 29 DE MAYO DE 2023*
 
-Autorizar la ubicación, el funcionamiento y las tarifas que se aplicarán para los estacionamientos públicos de la demarcación territorial.
+VII. Autorizar la ubicación, el funcionamiento y las tarifas que se aplicarán para los estacionamientos públicos de la demarcación territorial.
 
 Las Alcaldías deberán contar con un sistema único de registro de estacionamientos públicos existentes en su demarcación territorial, cuya información deberá ser remitida a la Secretaría de Movilidad. Dicho registro, además de su ubicación, deberá contener lo siguiente:
 
-Nombre y domicilio de los responsables y administradores del establecimiento;
+a) Nombre y domicilio de los responsables y administradores del establecimiento;
 
-La tarifa autorizada para el estacionamiento;
+b) La tarifa autorizada para el estacionamiento;
 
-Póliza de seguro de responsabilidad civil vigente, en términos de las disposiciones aplicables;
+c) Póliza de seguro de responsabilidad civil vigente, en términos de las disposiciones aplicables;
 
-Número de cajones de estacionamiento para automóviles;
+d) Número de cajones de estacionamiento para automóviles;
 
-Número de cajones de estacionamiento de motocicletas;
+e) Número de cajones de estacionamiento de motocicletas;
 
-Número de cajones de estacionamiento (sic) bicicletas, y
+f) Número de cajones de estacionamiento (sic) bicicletas, y
 
-Información del predio, a partir de la información catastral registrada del establecimiento.
+g) Información del predio, a partir de la información catastral registrada del establecimiento.
 
-Vigilar y verificar administrativamente el cumplimiento de las disposiciones, así como aplicar las sanciones que correspondan en materia de establecimientos mercantiles, estacionamientos públicos, construcciones, edificaciones, mercados públicos, protección civil, protección ecológica, anuncios, uso de suelo, cementerios, servicios funerarios, servicios de alojamiento, protección de no fumadores, y desarrollo urbano.
+VIII. Vigilar y verificar administrativamente el cumplimiento de las disposiciones, así como aplicar las sanciones que correspondan en materia de establecimientos mercantiles, estacionamientos públicos, construcciones, edificaciones, mercados públicos, protección civil, protección ecológica, anuncios, uso de suelo, cementerios, servicios funerarios, servicios de alojamiento, protección de no fumadores, y desarrollo urbano.
 
 El procedimiento mediante el cual la Alcaldía ordene, ejecute y substancie el procedimiento de verificación, calificación de infracciones e imposición de sanciones se establecerá en el ordenamiento específico que para tal efecto se expida;
 
-Elaborar, digitalizar y mantener actualizado el padrón de los giros mercantiles que funcionen en su jurisdicción y otorgar los permisos, licencias y autorizaciones de funcionamiento de los giros y avisos, con sujeción a las leyes y reglamentos aplicables;
+IX. Elaborar, digitalizar y mantener actualizado el padrón de los giros mercantiles que funcionen en su jurisdicción y otorgar los permisos, licencias y autorizaciones de funcionamiento de los giros y avisos, con sujeción a las leyes y reglamentos aplicables;
 
-La persona titular de la Alcaldía vigilará que la prestación de los servicios públicos, se realice en igualdad de condiciones para todos los habitantes de la demarcación territorial, de forma eficaz y eficiente atendiendo a los principios de generalidad, uniformidad, regularidad, continuidad, calidad y uso de las tecnologías de la información y la comunicación, así como con un bajo impacto de la huella ecológica;
+X. La persona titular de la Alcaldía vigilará que la prestación de los servicios públicos, se realice en igualdad de condiciones para todos los habitantes de la demarcación territorial, de forma eficaz y eficiente atendiendo a los principios de generalidad, uniformidad, regularidad, continuidad, calidad y uso de las tecnologías de la información y la comunicación, así como con un bajo impacto de la huella ecológica;
 
-La prestación de servicios se sujetará al sistema de índices de calidad basado en criterios técnicos y atendiendo a los principios señalados en el párrafo que antecede; y
+XI. La prestación de servicios se sujetará al sistema de índices de calidad basado en criterios técnicos y atendiendo a los principios señalados en el párrafo que antecede; y
 
-Promover la consulta ciudadana y la participación social bajo el principio de planeación participativa en los programas de ordenamiento territorial;
+XII. Promover la consulta ciudadana y la participación social bajo el principio de planeación participativa en los programas de ordenamiento territorial;
 
 ###### Artículo 33.
 
@@ -505,47 +505,47 @@ Es responsabilidad de las Alcaldías, rehabilitar y mantener las vialidades, as�
 
 Las atribuciones exclusivas de las personas titulares de las Alcaldías en materia de movilidad, y vía pública, son las siguientes:
 
-Diseñar e instrumentar acciones, programas y obras que garanticen la accesibilidad y el diseño universal;
+I. Diseñar e instrumentar acciones, programas y obras que garanticen la accesibilidad y el diseño universal;
 
-Diseñar e instrumentar medidas que contribuyan a la movilidad peatonal sin riesgo, así como al fomento y protección del transporte no motorizado;
+II. Diseñar e instrumentar medidas que contribuyan a la movilidad peatonal sin riesgo, así como al fomento y protección del transporte no motorizado;
 
-Garantizar que la utilización de la vía pública y espacios públicos por eventos y acciones gubernamentales que afecten su destino y naturaleza, sea mínima;
+III. Garantizar que la utilización de la vía pública y espacios públicos por eventos y acciones gubernamentales que afecten su destino y naturaleza, sea mínima;
 
-Otorgar permisos para el uso de la vía pública, sin que se afecte su naturaleza y destino, en los términos de las disposiciones jurídicas aplicables;
+IV. Otorgar permisos para el uso de la vía pública, sin que se afecte su naturaleza y destino, en los términos de las disposiciones jurídicas aplicables;
 
-Otorgar autorizaciones para la instalación de anuncios en vía pública, construcciones y edificaciones en los términos de las disposiciones jurídicas aplicables;
+V. Otorgar autorizaciones para la instalación de anuncios en vía pública, construcciones y edificaciones en los términos de las disposiciones jurídicas aplicables;
 
-Construir, rehabilitar y mantener los espacios públicos que se encuentren a su cargo, de conformidad con la normatividad aplicable;
+VI. Construir, rehabilitar y mantener los espacios públicos que se encuentren a su cargo, de conformidad con la normatividad aplicable;
 
-Administrar los centros sociales, instalaciones recreativas, de capacitación para el trabajo y centros deportivos, cuya administración no corresponda a otro orden de gobierno;
+VII. Administrar los centros sociales, instalaciones recreativas, de capacitación para el trabajo y centros deportivos, cuya administración no corresponda a otro orden de gobierno;
 
-Para el rescate del espacio público se podrán ejecutar programas a través de mecanismos de autogestión y participación ciudadana, sujetándose a lo dispuesto en la normatividad aplicable; y
+VIII. Para el rescate del espacio público se podrán ejecutar programas a través de mecanismos de autogestión y participación ciudadana, sujetándose a lo dispuesto en la normatividad aplicable; y
 
-Ordenar y ejecutar las medidas administrativas encaminadas a mantener o recuperar la posesión de bienes del dominio público que detenten particulares, pudiendo ordenar el retiro de obstáculos que impidan su adecuado uso.
+IX. Ordenar y ejecutar las medidas administrativas encaminadas a mantener o recuperar la posesión de bienes del dominio público que detenten particulares, pudiendo ordenar el retiro de obstáculos que impidan su adecuado uso.
 
 ###### Artículo 35.
 
 Las atribuciones exclusivas de las personas titulares de las Alcaldías en materia de Desarrollo económico y social, son las siguientes:
 
-Ejecutar en su demarcación territorial programas de desarrollo social, tomando en consideración la participación ciudadana, así como políticas y lineamientos que emita el Gobierno de la Ciudad;
+I. Ejecutar en su demarcación territorial programas de desarrollo social, tomando en consideración la participación ciudadana, así como políticas y lineamientos que emita el Gobierno de la Ciudad;
 
-Diseñar e instrumentar políticas públicas y proyectos comunitarios encaminados a promover el progreso económico, el desarrollo de las personas, la generación de empleo y el desarrollo turístico sustentable y accesible dentro de la demarcación territorial;
+II. Diseñar e instrumentar políticas públicas y proyectos comunitarios encaminados a promover el progreso económico, el desarrollo de las personas, la generación de empleo y el desarrollo turístico sustentable y accesible dentro de la demarcación territorial;
 
-Instrumentar políticas y programas de manera permanente dirigidas a la promoción y fortalecimiento del deporte;
+III. Instrumentar políticas y programas de manera permanente dirigidas a la promoción y fortalecimiento del deporte;
 
-Diseñar e instrumentar políticas y acciones sociales, encaminadas a la promoción de la cultura, la inclusión, la convivencia social y la igualdad sustantiva; así como desarrollar estrategias de mejoramiento urbano y territorial, que promueva una ciudad sostenible y resiliente dirigidas a la juventud y los diversos sectores sociales, con el propósito de avanzar en la reconstrucción del tejido social, el bienestar y el ejercicio pleno de los derechos sociales. Lo anterior se regirá bajo los principios de transparencia, objetividad, universalidad, integralidad, igualdad, territorialidad, efectividad, participación y no discriminación.
+IV. Diseñar e instrumentar políticas y acciones sociales, encaminadas a la promoción de la cultura, la inclusión, la convivencia social y la igualdad sustantiva; así como desarrollar estrategias de mejoramiento urbano y territorial, que promueva una ciudad sostenible y resiliente dirigidas a la juventud y los diversos sectores sociales, con el propósito de avanzar en la reconstrucción del tejido social, el bienestar y el ejercicio pleno de los derechos sociales. Lo anterior se regirá bajo los principios de transparencia, objetividad, universalidad, integralidad, igualdad, territorialidad, efectividad, participación y no discriminación.
 
 Por ningún motivo serán utilizadas para fines de promoción personal o política de las personas servidoras públicas, ni para influir de manera indebida en los procesos electorales o mecanismos de participación ciudadana. La ley de la materia establecerá la prohibición de crear nuevos programas sociales en año electoral; y
 
-Prestar en forma gratuita, servicios funerarios cuando se trate de personas en situación de calle, y no hubiera quien reclame el cadáver, o sus deudos carezcan de recursos económicos. En el ejercicio de las atribuciones señaladas en este artículo, las personas titulares de las Alcaldías deberán de tomar en cuenta los principios y reglas contenidas en el artículo 17 de la Constitución Local; y deberán ajustarse al Programa de Derechos Humanos previsto en el artículo 5, Apartado A, Numeral 6 de dicha Constitución.
+V. Prestar en forma gratuita, servicios funerarios cuando se trate de personas en situación de calle, y no hubiera quien reclame el cadáver, o sus deudos carezcan de recursos económicos. En el ejercicio de las atribuciones señaladas en este artículo, las personas titulares de las Alcaldías deberán de tomar en cuenta los principios y reglas contenidas en el artículo 17 de la Constitución Local; y deberán ajustarse al Programa de Derechos Humanos previsto en el artículo 5, Apartado A, Numeral 6 de dicha Constitución.
 
 ###### Artículo 36.
 
 Las atribuciones exclusivas de las personas titulares de las Alcaldías en materia de Cultura, Recreación y Educación son las siguientes:
 
-Diseñar e instrumentar políticas públicas que promuevan la educación, la ciencia, la innovación tecnológica, el conocimiento y la cultura dentro de la demarcación; y
+I. Diseñar e instrumentar políticas públicas que promuevan la educación, la ciencia, la innovación tecnológica, el conocimiento y la cultura dentro de la demarcación; y
 
-Desarrollar, de manera permanente, programas dirigidos al fortalecimiento de la cultura cívica, la democracia participativa, y los derechos humanos en la demarcación territorial;
+II. Desarrollar, de manera permanente, programas dirigidos al fortalecimiento de la cultura cívica, la democracia participativa, y los derechos humanos en la demarcación territorial;
 
 ###### Artículo 36 Bis.
 
@@ -553,25 +553,25 @@ Desarrollar, de manera permanente, programas dirigidos al fortalecimiento de la 
 
 Las atribuciones exclusivas de las personas titulares de las Alcaldías en materia de Juventud, son las siguientes:
 
-Contribuir al desarrollo integral de la juventud en su demarcación;
+I. Contribuir al desarrollo integral de la juventud en su demarcación;
 
-Vincular las políticas públicas, programas, planes, proyectos y acciones del Gobierno dirigidas a las personas jóvenes, en coordinación con las distintas instancias de gobierno y la sociedad en general mediante convenios, tomando en cuenta la situación que vive en ese momento la juventud en cada demarcación territorial;
+II. Vincular las políticas públicas, programas, planes, proyectos y acciones del Gobierno dirigidas a las personas jóvenes, en coordinación con las distintas instancias de gobierno y la sociedad en general mediante convenios, tomando en cuenta la situación que vive en ese momento la juventud en cada demarcación territorial;
 
-Diseñar el Plan General de Trabajo Territorial en materia de Juventud desde una perspectiva transversal e incluyente en su demarcación y que deberá sujetarse a lo que establezca el Plan Estratégico en materia de juventud.
+III. Diseñar el Plan General de Trabajo Territorial en materia de Juventud desde una perspectiva transversal e incluyente en su demarcación y que deberá sujetarse a lo que establezca el Plan Estratégico en materia de juventud.
 
 *REFORMADA, G.O. 24 DE DICIEMBRE DE 2025*
 
-Deberán procurar en el ámbito de sus atribuciones, los derechos de las personas jóvenes en materia de: salud física, salud mental, salud sexual y reproductiva, recreación, deporte, participación política, acceso a la cultura, ciencia, empleo y demás derechos que se expresen en la Constitución Política de la Ciudad de México, así como la Ley de los Derechos de las Personas Jóvenes en la Ciudad de México.
+IV. Deberán procurar en el ámbito de sus atribuciones, los derechos de las personas jóvenes en materia de: salud física, salud mental, salud sexual y reproductiva, recreación, deporte, participación política, acceso a la cultura, ciencia, empleo y demás derechos que se expresen en la Constitución Política de la Ciudad de México, así como la Ley de los Derechos de las Personas Jóvenes en la Ciudad de México.
 
 ###### Artículo 37.
 
 Las atribuciones exclusivas de las personas titulares de las Alcaldías en materia de asuntos jurídicos, son las siguientes:
 
-Prestar asesoría jurídica gratuita en materia civil, penal, administrativa y del trabajo, con ajustes razonables si se requiere, en beneficio de los habitantes de la respectiva demarcación territorial;
+I. Prestar asesoría jurídica gratuita en materia civil, penal, administrativa y del trabajo, con ajustes razonables si se requiere, en beneficio de los habitantes de la respectiva demarcación territorial;
 
-Presentar quejas por infracciones cívicas y afectaciones al desarrollo urbano, y dar seguimiento al procedimiento hasta la ejecución de la sanción; y
+II. Presentar quejas por infracciones cívicas y afectaciones al desarrollo urbano, y dar seguimiento al procedimiento hasta la ejecución de la sanción; y
 
-Realizar acciones de conciliación en conflictos vecinales que permitan a las y los ciudadanos dirimir sus conflictos de manera pacífica y la promoción de medios alternos de solución de controversias.
+III. Realizar acciones de conciliación en conflictos vecinales que permitan a las y los ciudadanos dirimir sus conflictos de manera pacífica y la promoción de medios alternos de solución de controversias.
 
 ###### Artículo 38.
 
@@ -579,15 +579,15 @@ Las atribuciones exclusivas de las personas titulares de las Alcaldías en mater
 
 *REFORMADA, G.O. 13 DE JULIO DE 2026*
 
-Cumplir con sus obligaciones en materia de transparencia, acceso a la información pública, protección de datos personales, gestión documental y archivo, de conformidad con la Constitución Política de la Ciudad de México y la Ley de Transparencia para el Acceso y Socialización de la Información de la Ciudad de México y la legislación en materia de protección de datos personales.
+I. Cumplir con sus obligaciones en materia de transparencia, acceso a la información pública, protección de datos personales, gestión documental y archivo, de conformidad con la Constitución Política de la Ciudad de México y la Ley de Transparencia para el Acceso y Socialización de la Información de la Ciudad de México y la legislación en materia de protección de datos personales.
 
 *REFORMADA, G.O. 13 DE JULIO DE 2026*
 
-Participar en el Sistema Local Anticorrupción y establecer una estrategia anual en la materia con indicadores públicos de evaluación y mecanismos de participación ciudadana; e implementar controles institucionales para prevenir actos de corrupción; mecanismos de seguimiento, evaluación y observación pública de las licitaciones, contrataciones y concesiones que realicen; y adopción de tabuladores de precios máximos, sujetándose a lo dispuesto en las leyes generales de la materia; y
+II. Participar en el Sistema Local Anticorrupción y establecer una estrategia anual en la materia con indicadores públicos de evaluación y mecanismos de participación ciudadana; e implementar controles institucionales para prevenir actos de corrupción; mecanismos de seguimiento, evaluación y observación pública de las licitaciones, contrataciones y concesiones que realicen; y adopción de tabuladores de precios máximos, sujetándose a lo dispuesto en las leyes generales de la materia; y
 
 *REFORMADA [N. DE E. ADICIONADA], G.O. 13 DE JULIO DE 2026*
 
-Participar, a través de su órgano interno de control, en el Comité del Subsistema de Transparencia de la Ciudad de México, en los términos que establezca la legislación aplicable, sin que ello implique el ejercicio de funciones como autoridad garante.
+III. Participar, a través de su órgano interno de control, en el Comité del Subsistema de Transparencia de la Ciudad de México, en los términos que establezca la legislación aplicable, sin que ello implique el ejercicio de funciones como autoridad garante.
 
 ###### Artículo 39.
 
@@ -609,67 +609,67 @@ Las atribuciones de las personas titulares de las Alcaldías en materia de gobie
 
 Las atribuciones de las personas titulares de las Alcaldías en materia de obra pública, desarrollo urbano y servicios públicos, coordinadas con el Gobierno de la Ciudad u otras autoridades, son las siguientes:
 
-Construir, rehabilitar y mantener puentes, pasos peatonales y reductores de velocidad en las vialidades primarias y secundarias de su demarcación, con base en los lineamientos que determinen las dependencias centrales;
+I. Construir, rehabilitar y mantener puentes, pasos peatonales y reductores de velocidad en las vialidades primarias y secundarias de su demarcación, con base en los lineamientos que determinen las dependencias centrales;
 
-Vigilar y verificar administrativamente el cumplimiento de las disposiciones, así como aplicar las sanciones que correspondan en materia de medio ambiente, mobiliario urbano, desarrollo urbano y turismo. Lo anterior se hará en coordinación con las autoridades competentes de acuerdo con sus atribuciones vigentes previo a la emisión de la presente ley;
+II. Vigilar y verificar administrativamente el cumplimiento de las disposiciones, así como aplicar las sanciones que correspondan en materia de medio ambiente, mobiliario urbano, desarrollo urbano y turismo. Lo anterior se hará en coordinación con las autoridades competentes de acuerdo con sus atribuciones vigentes previo a la emisión de la presente ley;
 
-Dar mantenimiento a los monumentos, plazas públicas y obras de ornato, propiedad de la Ciudad, así como participar en el mantenimiento de aquéllos de propiedad federal que se encuentren dentro de su demarcación territorial, sujeto a la autorización de las autoridades competentes, y respetando las leyes, los acuerdos y convenios que les competan;
+III. Dar mantenimiento a los monumentos, plazas públicas y obras de ornato, propiedad de la Ciudad, así como participar en el mantenimiento de aquéllos de propiedad federal que se encuentren dentro de su demarcación territorial, sujeto a la autorización de las autoridades competentes, y respetando las leyes, los acuerdos y convenios que les competan;
 
-Rehabilitar y mantener escuelas, así como construir, rehabilitar y mantener bibliotecas, museos y demás centros de servicio social, cultural y deportivo a su cargo, de conformidad con la normatividad correspondiente;
+IV. Rehabilitar y mantener escuelas, así como construir, rehabilitar y mantener bibliotecas, museos y demás centros de servicio social, cultural y deportivo a su cargo, de conformidad con la normatividad correspondiente;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 30 DE SEPTIEMBRE DE 2022*
 
-Construir, rehabilitar, mantener y, en su caso, administrar y mantener en buen estado los mercados públicos, de conformidad con la normatividad que al efecto expida el Congreso de la Ciudad.
+V. Construir, rehabilitar, mantener y, en su caso, administrar y mantener en buen estado los mercados públicos, de conformidad con la normatividad que al efecto expida el Congreso de la Ciudad.
 
 *ADICIONADO, G.O. 30 DE SEPTIEMBRE DE 2022*
 
 Las Alcaldías deberán elaborar e implementar el Programa Interno de Protección Civil para los Mercados Públicos de su demarcación territorial, de conformidad con los Términos de Referencia y los Programas Específicos emitidos por la Secretaría de Gestión Integral de Riesgos y Protección Civil local, así como las demás disposiciones aplicables;
 
-Proponer y ejecutar las obras tendientes a la regeneración de barrios y, en su caso, promover su incorporación al patrimonio cultural, en coordinación con las autoridades competentes;
+VI. Proponer y ejecutar las obras tendientes a la regeneración de barrios y, en su caso, promover su incorporación al patrimonio cultural, en coordinación con las autoridades competentes;
 
 *REFORMADA, G.O. 24 DE DICIEMBRE DE 2019*
 
-Ejecutar dentro de su demarcación territorial los programas de obras públicas para el abastecimiento de agua potable y servicio de drenaje y alcantarillado y las demás obras y equipamiento urbano en coordinación con el organismo público encargado del abasto de agua y saneamiento de la Ciudad; así como realizar las acciones necesarias para procurar el abastecimiento y suministro de agua potable en la demarcación.
+VII. Ejecutar dentro de su demarcación territorial los programas de obras públicas para el abastecimiento de agua potable y servicio de drenaje y alcantarillado y las demás obras y equipamiento urbano en coordinación con el organismo público encargado del abasto de agua y saneamiento de la Ciudad; así como realizar las acciones necesarias para procurar el abastecimiento y suministro de agua potable en la demarcación.
 
 Para coadyuvar en el cumplimiento de los criterios técnicos del organismo público competente para el abasto de agua, se constituirá un Consejo Hídrico en la demarcación, integrado por las personas titulares de la Alcaldía, quien lo presidirá, además de las unidades de Servicios Urbanos, Obras y Desarrollo Urbano y de Gestión Integral de Riesgos y Protección Civil;
 
-Prestar el servicio de tratamiento de residuos sólidos en la demarcación territorial en los términos de la legislación aplicable;
+VIII. Prestar el servicio de tratamiento de residuos sólidos en la demarcación territorial en los términos de la legislación aplicable;
 
 *ADICIONADA, G.O. 21 DE OCTUBRE DE 2022*
 
-Colocar conforme a las necesidades de la demarcación territorial, contenedores diferenciados para depositar las heces de animales de compañía y mascotas, en parques y jardines, a efecto de ser tratadas y manejadas de manera adecuada;
+VIII Bis. Colocar conforme a las necesidades de la demarcación territorial, contenedores diferenciados para depositar las heces de animales de compañía y mascotas, en parques y jardines, a efecto de ser tratadas y manejadas de manera adecuada;
 
-Formular y presentar ante el Gobierno de la Ciudad las propuestas de programas de ordenamiento territorial de la demarcación con base en el procedimiento que establece la Constitución Local y la ley en la materia;
+IX. Formular y presentar ante el Gobierno de la Ciudad las propuestas de programas de ordenamiento territorial de la demarcación con base en el procedimiento que establece la Constitución Local y la ley en la materia;
 
-Intervenir en coordinación con la autoridad competente, en el otorgamiento de certificaciones de uso de suelo, en los términos de las disposiciones aplicables;
+X. Intervenir en coordinación con la autoridad competente, en el otorgamiento de certificaciones de uso de suelo, en los términos de las disposiciones aplicables;
 
-Vigilar, coordinadamente con el Gobierno de la Ciudad, la utilización del suelo en sus jurisdicciones territoriales, en los términos de la Ley de la materia y los Planes de Desarrollo Urbano correspondientes.
+XI. Vigilar, coordinadamente con el Gobierno de la Ciudad, la utilización del suelo en sus jurisdicciones territoriales, en los términos de la Ley de la materia y los Planes de Desarrollo Urbano correspondientes.
 
-Promover la consulta ciudadana y la participación social bajo el principio de planeación participativa en los programas de ordenamiento territorial;
+XII. Promover la consulta ciudadana y la participación social bajo el principio de planeación participativa en los programas de ordenamiento territorial;
 
-Colaborar en la evaluación de los proyectos que requiere el Estudio de Impacto Urbano, con base en los mecanismos previstos en la ley de la materia cuyo resultado tendrá carácter vinculante;
+XIII. Colaborar en la evaluación de los proyectos que requiere el Estudio de Impacto Urbano, con base en los mecanismos previstos en la ley de la materia cuyo resultado tendrá carácter vinculante;
 
-Coordinar con las autoridades correspondientes la operación de los mercados públicos de su demarcación.
+XIV. Coordinar con las autoridades correspondientes la operación de los mercados públicos de su demarcación.
 
 ###### Artículo 43.
 
 Las atribuciones de las personas titulares de las Alcaldías en materia de desarrollo económico y social, coordinadas con el Gobierno de la Ciudad u otras autoridades, son las siguientes:
 
-Presentar a las instancias gubernamentales competentes, los programas de vivienda que beneficien a la población de su demarcación territorial, así como realizar su promoción y gestión;
+I. Presentar a las instancias gubernamentales competentes, los programas de vivienda que beneficien a la población de su demarcación territorial, así como realizar su promoción y gestión;
 
-Realizar campañas de salud pública, en coordinación con las autoridades federales y locales que correspondan;
+II. Realizar campañas de salud pública, en coordinación con las autoridades federales y locales que correspondan;
 
-Coordinar con otras dependencias oficiales, instituciones públicas o privadas y con los particulares, la prestación de los servicios médicos asistenciales;
+III. Coordinar con otras dependencias oficiales, instituciones públicas o privadas y con los particulares, la prestación de los servicios médicos asistenciales;
 
-Establecer y ejecutar en coordinación con el Gobierno de la Ciudad las acciones que permitan coadyuvar a la modernización de las micro, pequeñas y medianas empresas de la demarcación territorial;
+IV. Establecer y ejecutar en coordinación con el Gobierno de la Ciudad las acciones que permitan coadyuvar a la modernización de las micro, pequeñas y medianas empresas de la demarcación territorial;
 
-Elaborar, promover, fomentar y ejecutar los proyectos productivos que, en el ámbito de su jurisdicción, protejan e incentiven el empleo, de acuerdo a los programas, lineamientos y políticas que, en materia de fomento, desarrollo e inversión económica, emitan las dependencias correspondientes;
+V. Elaborar, promover, fomentar y ejecutar los proyectos productivos que, en el ámbito de su jurisdicción, protejan e incentiven el empleo, de acuerdo a los programas, lineamientos y políticas que, en materia de fomento, desarrollo e inversión económica, emitan las dependencias correspondientes;
 
-Fomentar y formular políticas y programas de agricultura urbana, periurbana y de traspatio que promuevan la utilización de espacios disponibles para el desarrollo de esa actividad, incluida la herbolaria, que permitan el cultivo, uso y comercialización de los productos que generen mediante prácticas orgánicas y agroecológicas;
+VI. Fomentar y formular políticas y programas de agricultura urbana, periurbana y de traspatio que promuevan la utilización de espacios disponibles para el desarrollo de esa actividad, incluida la herbolaria, que permitan el cultivo, uso y comercialización de los productos que generen mediante prácticas orgánicas y agroecológicas;
 
-Adoptar las medidas necesarias para prevenir la migración forzada de los habitantes de la Ciudad; y
+VII. Adoptar las medidas necesarias para prevenir la migración forzada de los habitantes de la Ciudad; y
 
-Formular y ejecutar programas de apoyo a la participación de las mujeres en los diversos ámbitos del desarrollo, pudiendo coordinarse con otras instituciones públicas o privadas, para la implementación de los mismos. Estos programas deberán ser formulados observando las políticas generales que al efecto determine el Gobierno de la Ciudad de México.
+VIII. Formular y ejecutar programas de apoyo a la participación de las mujeres en los diversos ámbitos del desarrollo, pudiendo coordinarse con otras instituciones públicas o privadas, para la implementación de los mismos. Estos programas deberán ser formulados observando las políticas generales que al efecto determine el Gobierno de la Ciudad de México.
 
 ###### Artículo 44.
 
@@ -719,55 +719,55 @@ Es responsabilidad de las Alcaldías vigilar y verificar administrativamente el 
 
 Las atribuciones de las personas titulares de las Alcaldías en materia de protección al medio ambiente, coordinadas con el Gobierno de la Ciudad u otras autoridades, son las siguientes:
 
-Participar en la creación y administración de sus reservas territoriales;
+I. Participar en la creación y administración de sus reservas territoriales;
 
-Implementar acciones de protección, preservación y restauración del equilibrio ecológico que garanticen la conservación, integridad y mejora de los recursos naturales, suelo de conservación, áreas naturales protegidas, parques urbanos y áreas verdes de la demarcación territorial;
+II. Implementar acciones de protección, preservación y restauración del equilibrio ecológico que garanticen la conservación, integridad y mejora de los recursos naturales, suelo de conservación, áreas naturales protegidas, parques urbanos y áreas verdes de la demarcación territorial;
 
-Diseñar e implementar, en coordinación con el Gobierno de la Ciudad, acciones que promuevan la innovación científica y tecnológica en materia de preservación y mejoramiento del medio ambiente;
+III. Diseñar e implementar, en coordinación con el Gobierno de la Ciudad, acciones que promuevan la innovación científica y tecnológica en materia de preservación y mejoramiento del medio ambiente;
 
-Vigilar, en coordinación con el Gobierno de la Ciudad, que no sean ocupadas de manera ilegal las áreas naturales protegidas y el suelo de conservación;
+IV. Vigilar, en coordinación con el Gobierno de la Ciudad, que no sean ocupadas de manera ilegal las áreas naturales protegidas y el suelo de conservación;
 
 *REFORMADA, G.O. 24 DE DICIEMBRE DE 2019*
 
-Promover la educación y participación comunitaria, social y privada para la preservación y restauración de los recursos naturales y la protección al ambiente;
+V. Promover la educación y participación comunitaria, social y privada para la preservación y restauración de los recursos naturales y la protección al ambiente;
 
 *REFORMADA [N. DE E. ADICIONADA], G.O. 24 DE DICIEMBRE DE 2019*
 
-Diseñar e implementar programas de reforestación de especies arbóreas idóneas para el entorno y la infraestructura urbana en las vías secundarias de las demarcaciones territoriales;
+VI. Diseñar e implementar programas de reforestación de especies arbóreas idóneas para el entorno y la infraestructura urbana en las vías secundarias de las demarcaciones territoriales;
 
 *REFORMADA [N. DE E. ADICIONADA], G.O. 24 DE DICIEMBRE DE 2019*
 
-Promover y fomentar entre las personas el cuidado de las áreas verdes en el entorno inmediato a su domicilio, y
+VII. Promover y fomentar entre las personas el cuidado de las áreas verdes en el entorno inmediato a su domicilio, y
 
 *REFORMADA [N. DE E. REUBICADA], G.O. 24 DE DICIEMBRE DE 2019*
 
-Las demás que le confieren esta y otras disposiciones jurídicas en la materia.
+VIII. Las demás que le confieren esta y otras disposiciones jurídicas en la materia.
 
 ###### Artículo 53.
 
 Las atribuciones de las personas titulares de las Alcaldías en materia de asuntos jurídicos, coordinadas con el Gobierno de la Ciudad u otras autoridades, son las siguientes:
 
-Administrar los Juzgados Cívicos y de Registro Civil;
+I. Administrar los Juzgados Cívicos y de Registro Civil;
 
-Solicitar a la Jefatura de Gobierno de la Ciudad, por considerarlo causa de utilidad pública, la expropiación o la ocupación total o parcial de bienes de propiedad privada, en los términos de las disposiciones jurídicas aplicables;
+II. Solicitar a la Jefatura de Gobierno de la Ciudad, por considerarlo causa de utilidad pública, la expropiación o la ocupación total o parcial de bienes de propiedad privada, en los términos de las disposiciones jurídicas aplicables;
 
-Coordinar con los organismos competentes las acciones que les soliciten para el proceso de regularización de la tenencia de la tierra;
+III. Coordinar con los organismos competentes las acciones que les soliciten para el proceso de regularización de la tenencia de la tierra;
 
-Proporcionar los servicios de filiación para identificar a los habitantes de la demarcación territorial y expedir certificados de residencia a persona (sic) que tengan su domicilio dentro de los límites de la demarcación territorial;
+IV. Proporcionar los servicios de filiación para identificar a los habitantes de la demarcación territorial y expedir certificados de residencia a persona (sic) que tengan su domicilio dentro de los límites de la demarcación territorial;
 
-Coordinar acciones con el Gobierno de la Ciudad para aplicar las políticas demográficas que fijen la Secretaría de Gobernación; y
+V. Coordinar acciones con el Gobierno de la Ciudad para aplicar las políticas demográficas que fijen la Secretaría de Gobernación; y
 
-Intervenir en las juntas de reclutamiento del Servicio Militar Nacional.
+VI. Intervenir en las juntas de reclutamiento del Servicio Militar Nacional.
 
 ###### Artículo 54.
 
 Las atribuciones de las personas titulares de las Alcaldías en materia de alcaldía digital, coordinadas con el Gobierno de la Ciudad u otras autoridades, son las siguientes:
 
-Participar con la Jefatura de Gobierno en el diseño y despliegue de una agenda digital incluyente para la Ciudad;
+I. Participar con la Jefatura de Gobierno en el diseño y despliegue de una agenda digital incluyente para la Ciudad;
 
-Contribuir con la infraestructura de comunicaciones, cómputo y dispositivos para el acceso a internet gratuito en espacios públicos; y
+II. Contribuir con la infraestructura de comunicaciones, cómputo y dispositivos para el acceso a internet gratuito en espacios públicos; y
 
-Ofrecer servicios y trámites digitales simplificados a la ciudadanía.
+III. Ofrecer servicios y trámites digitales simplificados a la ciudadanía.
 
 ###### Artículo 54 Bis.
 
@@ -777,17 +777,17 @@ Las Alcaldías, en el ámbito de sus competencias y de manera coordinada con el 
 
 Para llevar a cabo lo anterior, podrán:
 
-Coadyuvar en la proyección de la Ciudad de México en el exterior, de conformidad con el numeral 7 del artículo 20, de la Constitución Local;
+I. Coadyuvar en la proyección de la Ciudad de México en el exterior, de conformidad con el numeral 7 del artículo 20, de la Constitución Local;
 
-Celebrar acuerdos interinstitucionales, así como formular mecanismos de cooperación internacional y regional con entidades gubernamentales equivalentes de otras naciones y con organizaciones internacionales que favorezcan la cooperación internacional y las relaciones de amistad, los cuales sean informados al Congreso, de conformidad con el numeral 8 del artículo 20 de la Constitución Local, y al Gobierno Federal;
+II. Celebrar acuerdos interinstitucionales, así como formular mecanismos de cooperación internacional y regional con entidades gubernamentales equivalentes de otras naciones y con organizaciones internacionales que favorezcan la cooperación internacional y las relaciones de amistad, los cuales sean informados al Congreso, de conformidad con el numeral 8 del artículo 20 de la Constitución Local, y al Gobierno Federal;
 
-Celebrar acuerdos de hermanamiento con entidades locales extranjeras estratégicas para impulsar la cooperación y los lazos de amistad;
+III. Celebrar acuerdos de hermanamiento con entidades locales extranjeras estratégicas para impulsar la cooperación y los lazos de amistad;
 
-Participar en foros multilaterales regionales temáticos y bilaterales internacionales, informado al Congreso Local y al Gobierno Federal;
+IV. Participar en foros multilaterales regionales temáticos y bilaterales internacionales, informado al Congreso Local y al Gobierno Federal;
 
-Promover el intercambio y la difusión cultural e histórica de su demarcación con entidades gubernamentales, organizaciones internacionales, instituciones académicas y de la sociedad civil en el exterior; y
+V. Promover el intercambio y la difusión cultural e histórica de su demarcación con entidades gubernamentales, organizaciones internacionales, instituciones académicas y de la sociedad civil en el exterior; y
 
-Mantener relaciones de colaboración con las embajadas, consulados, representaciones de organizaciones internacionales, cámaras de industria o del comercio e institutos culturales extranjeros que se encuentren dentro de su territorio, a fin de promover la cooperación y el intercambio social y cultural.
+VI. Mantener relaciones de colaboración con las embajadas, consulados, representaciones de organizaciones internacionales, cámaras de industria o del comercio e institutos culturales extranjeros que se encuentren dentro de su territorio, a fin de promover la cooperación y el intercambio social y cultural.
 
 ###### Artículo 55.
 
@@ -797,13 +797,13 @@ Las controversias que se susciten por el ejercicio de las facultades coordinadas
 
 Las atribuciones de las personas titulares de las alcaldías en materia de Derechos Humanos coordinadas con el Gobierno de la Ciudad de México u otras autoridades, son las siguientes
 
-Asignar a la Comisión de Derechos Humanos de la Ciudad de México en el territorio de la demarcación territorial condiciones necesarias para el establecimiento de delegaciones, a fin de favorecer la proximidad de los servicios de este Organismo Público Autónomo.
+I. Asignar a la Comisión de Derechos Humanos de la Ciudad de México en el territorio de la demarcación territorial condiciones necesarias para el establecimiento de delegaciones, a fin de favorecer la proximidad de los servicios de este Organismo Público Autónomo.
 
-Promover, respetar, proteger y garantizar los derechos humanos.
+II. Promover, respetar, proteger y garantizar los derechos humanos.
 
-Adoptar medidas para la disponibilidad, accesibilidad, diseño universal, aceptabilidad, adaptabilidad y calidad de los bienes, servicios e infraestructura públicos necesarios para que las personas que habitan en la Ciudad puedan ejercer sus derechos y elevar los niveles de bienestar, mediante la distribución más justa del ingreso y la erradicación de la desigualdad.
+III. Adoptar medidas para la disponibilidad, accesibilidad, diseño universal, aceptabilidad, adaptabilidad y calidad de los bienes, servicios e infraestructura públicos necesarios para que las personas que habitan en la Ciudad puedan ejercer sus derechos y elevar los niveles de bienestar, mediante la distribución más justa del ingreso y la erradicación de la desigualdad.
 
-Prevenir, investigar, sancionar y reparar las violaciones a los derechos humanos.
+IV. Prevenir, investigar, sancionar y reparar las violaciones a los derechos humanos.
 
 ###### Artículo 57.
 
@@ -819,9 +819,9 @@ Las personas titulares de las Alcaldías tienen atribuciones en forma subordinad
 
 Las atribuciones de las personas titulares de las Alcaldías, en forma subordinada con el Gobierno de la Ciudad en materia de Gobierno y régimen interior, son las siguientes:
 
-Participar en la elaboración, planeación y ejecución de los programas del Gobierno de la Ciudad, que tengan impacto en la demarcación territorial; y
+I. Participar en la elaboración, planeación y ejecución de los programas del Gobierno de la Ciudad, que tengan impacto en la demarcación territorial; y
 
-Participar en la instancia de coordinación metropolitana, de manera particular aquellas demarcaciones territoriales que colindan con los municipios conurbados de la Zona Metropolitana del Valle de México.
+II. Participar en la instancia de coordinación metropolitana, de manera particular aquellas demarcaciones territoriales que colindan con los municipios conurbados de la Zona Metropolitana del Valle de México.
 
 ###### Artículo 60.
 
@@ -831,29 +831,29 @@ Las atribuciones de las personas titulares de las Alcaldías, en forma subordina
 
 Las atribuciones de las personas titulares de las Alcaldías, en forma subordinada con el Gobierno de la Ciudad en materia de seguridad ciudadana y protección civil, son las siguientes:
 
-Ejecutar las políticas de seguridad ciudadana en la demarcación territorial, de conformidad con la ley de la materia;
+I. Ejecutar las políticas de seguridad ciudadana en la demarcación territorial, de conformidad con la ley de la materia;
 
-En materia de seguridad ciudadana podrá realizar funciones de proximidad vecinal y vigilancia;
+II. En materia de seguridad ciudadana podrá realizar funciones de proximidad vecinal y vigilancia;
 
-Podrá disponer de la fuerza pública básica en tareas de vigilancia. Para tal efecto, el Gobierno de la Ciudad siempre atenderá las solicitudes de las Alcaldías con pleno respeto a los derechos humanos;
+III. Podrá disponer de la fuerza pública básica en tareas de vigilancia. Para tal efecto, el Gobierno de la Ciudad siempre atenderá las solicitudes de las Alcaldías con pleno respeto a los derechos humanos;
 
-Proponer y opinar previamente ante la Jefatura de Gobierno de la Ciudad, respecto de la designación, desempeño y/o remoción de los mandos policiales que correspondan a la demarcación territorial;
+IV. Proponer y opinar previamente ante la Jefatura de Gobierno de la Ciudad, respecto de la designación, desempeño y/o remoción de los mandos policiales que correspondan a la demarcación territorial;
 
-Ejercer funciones de supervisión de los mandos de la policía preventiva, dentro de su demarcación territorial, de conformidad a lo dispuesto en la normatividad aplicable;
+V. Ejercer funciones de supervisión de los mandos de la policía preventiva, dentro de su demarcación territorial, de conformidad a lo dispuesto en la normatividad aplicable;
 
-Presentar ante la dependencia competente, los informes o quejas sobre la actuación y comportamiento de las y los miembros de los cuerpos de seguridad, respecto de actos que presuntamente contravengan las disposiciones, para su remoción conforme a los procedimientos legalmente establecidos;
+VI. Presentar ante la dependencia competente, los informes o quejas sobre la actuación y comportamiento de las y los miembros de los cuerpos de seguridad, respecto de actos que presuntamente contravengan las disposiciones, para su remoción conforme a los procedimientos legalmente establecidos;
 
-Establecer y organizar un comité de seguridad ciudadana como instancia colegiada da (sic) de consulta y participación ciudadana, en los términos de las disposiciones jurídicas aplicables;
+VII. Establecer y organizar un comité de seguridad ciudadana como instancia colegiada da (sic) de consulta y participación ciudadana, en los términos de las disposiciones jurídicas aplicables;
 
-Elaborar el atlas de riesgo y el programa de protección civil de la demarcación territorial, y ejecutarlo de manera coordinada con el órgano público garante de la gestión integral de riesgos de conformidad con la normatividad aplicable;
+VIII. Elaborar el atlas de riesgo y el programa de protección civil de la demarcación territorial, y ejecutarlo de manera coordinada con el órgano público garante de la gestión integral de riesgos de conformidad con la normatividad aplicable;
 
-Coadyuvar con el organismo público garante de la gestión integral de riesgos de la Ciudad, para la prevención y extinción de incendios y otros siniestros que pongan en peligro la vida y el patrimonio de los habitantes; y
+IX. Coadyuvar con el organismo público garante de la gestión integral de riesgos de la Ciudad, para la prevención y extinción de incendios y otros siniestros que pongan en peligro la vida y el patrimonio de los habitantes; y
 
-Solicitar, en su caso, a la Jefatura de Gobierno de la Ciudad, la emisión de la declaratoria de emergencia o la declaratoria de desastre en los términos de la ley; y
+X. Solicitar, en su caso, a la Jefatura de Gobierno de la Ciudad, la emisión de la declaratoria de emergencia o la declaratoria de desastre en los términos de la ley; y
 
-Las demás que le otorguen otras disposiciones.
+XI. Las demás que le otorguen otras disposiciones.
 
-Previa la disponibilidad presupuestal y el establecimiento del convenio de colaboración correspondiente, las Alcaldías de la Ciudad de México podrán construir, establecer y operar con plena autonomía, escuelas de arte en los términos de la normatividad aplicable expedida por el Instituto Nacional de Bellas Artes.
+XII. Previa la disponibilidad presupuestal y el establecimiento del convenio de colaboración correspondiente, las Alcaldías de la Ciudad de México podrán construir, establecer y operar con plena autonomía, escuelas de arte en los términos de la normatividad aplicable expedida por el Instituto Nacional de Bellas Artes.
 
 #### Capítulo X · DE LA ASOCIACIÓN DE ALCALDÍAS Y LA COORDINACIÓN METROPOLITANA
 
@@ -947,47 +947,47 @@ Las Alcaldías deberán contar por lo menos con las siguientes Unidades Administ
 
 *ADICIONADA, G.O. 12 DE OCTUBRE DE 2018*
 
-Gobierno;
+I. Gobierno;
 
 *REFORMADA, G.O. 12 DE OCTUBRE DE 2018*
 
-Asuntos Jurídicos;
+II. Asuntos Jurídicos;
 
-Administración;
+III. Administración;
 
-Obras y Desarrollo Urbano;
+IV. Obras y Desarrollo Urbano;
 
-Servicios Urbanos;
+V. Servicios Urbanos;
 
-Planeación del Desarrollo;
-
-*REFORMADA, G.O. 8 DE MAYO DE 2019*
-
-Desarrollo Social;
-
-Desarrollo y Fomento Económico;
-
-Protección Civil;
-
-Participación Ciudadana;
-
-Sustentabilidad;
+VI. Planeación del Desarrollo;
 
 *REFORMADA, G.O. 8 DE MAYO DE 2019*
 
-Derechos Culturales, Recreativos y Educativos;
+VII. Desarrollo Social;
+
+VIII. Desarrollo y Fomento Económico;
+
+IX. Protección Civil;
+
+X. Participación Ciudadana;
+
+XI. Sustentabilidad;
+
+*REFORMADA, G.O. 8 DE MAYO DE 2019*
+
+XII. Derechos Culturales, Recreativos y Educativos;
 
 *REFORMADA, G.O. 12 DE JULIO DE 2019*
 
-De Igualdad Sustantiva.
+XIII. De Igualdad Sustantiva.
 
 *REFORMADA, G.O. 13 DE ABRIL DE 2022*
 
-Juventud; y
+XIV. Juventud; y
 
 *ADICIONADA, G.O. 13 DE ABRIL DE 2022*
 
-Educación Física y Deporte.
+XV. Educación Física y Deporte.
 
 *REFORMADO, G.O. 12 DE OCTUBRE DE 2018*
 
@@ -1007,81 +1007,81 @@ Para ocupar los cargos de titulares de las unidades administrativas se deberán 
 
 *REFORMADA, G.O. 6 DE OCTUBRE DE 2023*
 
-Ser persona ciudadana en pleno uso de sus derechos;
+I. Ser persona ciudadana en pleno uso de sus derechos;
 
-No estar inhabilitado para desempeñar cargo, empleo, o comisión pública.
+II. No estar inhabilitado para desempeñar cargo, empleo, o comisión pública.
 
-No haber sido condenado en proceso penal, por delito intencional que amerite pena privativa de libertad;
-
-*ADICIONADA, G.O. 6 DE OCTUBRE DE 2023*
-
-No contar con sentencia firme por la comisión intencional de delitos contra la libertad y seguridad sexual y el normal desarrollo psicosexual establecidos en la legislación penal aplicable;
+III. No haber sido condenado en proceso penal, por delito intencional que amerite pena privativa de libertad;
 
 *ADICIONADA, G.O. 6 DE OCTUBRE DE 2023*
 
-No estar condenada o condenado con sentencia firme por el delito de violencia familiar; violencia familiar equiparada o doméstica violación a la intimidad sexual; por violencia política contra las mujeres en razón de género, en cualquiera de sus modalidades y tipos, establecidos en la legislación penal aplicable, y
+IV. No contar con sentencia firme por la comisión intencional de delitos contra la libertad y seguridad sexual y el normal desarrollo psicosexual establecidos en la legislación penal aplicable;
 
 *ADICIONADA, G.O. 6 DE OCTUBRE DE 2023*
 
-No encontrarse inscrito en el Registro de Deudores Alimentarios Morosos, a menos que se acredite estar al corriente del pago, cancele esa deuda o se tramite el descuento correspondiente.
+V. No estar condenada o condenado con sentencia firme por el delito de violencia familiar; violencia familiar equiparada o doméstica violación a la intimidad sexual; por violencia política contra las mujeres en razón de género, en cualquiera de sus modalidades y tipos, establecidos en la legislación penal aplicable, y
+
+*ADICIONADA, G.O. 6 DE OCTUBRE DE 2023*
+
+VI. No encontrarse inscrito en el Registro de Deudores Alimentarios Morosos, a menos que se acredite estar al corriente del pago, cancele esa deuda o se tramite el descuento correspondiente.
 
 ###### Artículo 73.
 
 Adicional a los requisitos señalados en el artículo anterior, para el nombramiento de los titulares de las Unidades Administrativas que se señalan a continuación, las Alcaldesas y los Alcaldes deberán verificar que las personas consideradas para ser designadas, cumplan, como mínimo, con el siguiente perfil:
 
-El titular de la unidad administrativa de Administración:
+I. El titular de la unidad administrativa de Administración:
 
 *REFORMADO, G.O. 12 DE OCTUBRE DE 2018*
 
-Tener título o contar con cédula profesional respectiva para el ejercicio de la profesión en las áreas de Contaduría, Administración Pública, Administración de Empresas, Finanzas, Economía, Derecho, Actuario, Ingeniería o ciencias en las áreas afines a la administración; o
+a) Tener título o contar con cédula profesional respectiva para el ejercicio de la profesión en las áreas de Contaduría, Administración Pública, Administración de Empresas, Finanzas, Economía, Derecho, Actuario, Ingeniería o ciencias en las áreas afines a la administración; o
 
-Contar con una experiencia mínima de 2 años en el ejercicio de un cargo dentro de la Administración Pública Federal, Estatal, de la Ciudad o Municipal, relacionada con las ramas de presupuesto, administración, auditoría o similares; o bien 2 años en el ejercicio de la profesión como administrador, contador, contralor o auditor en la iniciativa privada, y
+b) Contar con una experiencia mínima de 2 años en el ejercicio de un cargo dentro de la Administración Pública Federal, Estatal, de la Ciudad o Municipal, relacionada con las ramas de presupuesto, administración, auditoría o similares; o bien 2 años en el ejercicio de la profesión como administrador, contador, contralor o auditor en la iniciativa privada, y
 
-(DEROGADO, G.O. 12 DE OCTUBRE DE 2018)
+c) (DEROGADO, G.O. 12 DE OCTUBRE DE 2018)
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 12 DE OCTUBRE DE 2018*
 
-El titular de la Unidad Administrativa de Asuntos Jurídicos:
+II. El titular de la Unidad Administrativa de Asuntos Jurídicos:
 
 *REFORMADO, G.O. 12 DE OCTUBRE DE 2018*
 
-Tener título o contar con cédula profesional respectiva para el ejercicio de la profesión en el área de Derecho; o
+a) Tener título o contar con cédula profesional respectiva para el ejercicio de la profesión en el área de Derecho; o
 
-Contar con una experiencia mínima de 2 años en el ejercicio de un cargo dentro de la Administración Pública Federal, Estatal, de la Ciudad o Municipal, relacionada con el área, jurídica, contenciosa o de gobierno; o bien 2 años en el ejercicio de la profesión como abogado litigante, administrador, contralor o auditor en la iniciativa privada, y
+b) Contar con una experiencia mínima de 2 años en el ejercicio de un cargo dentro de la Administración Pública Federal, Estatal, de la Ciudad o Municipal, relacionada con el área, jurídica, contenciosa o de gobierno; o bien 2 años en el ejercicio de la profesión como abogado litigante, administrador, contralor o auditor en la iniciativa privada, y
 
-(DEROGADO, G.O. 12 DE OCTUBRE DE 2018)
+c) (DEROGADO, G.O. 12 DE OCTUBRE DE 2018)
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 12 DE OCTUBRE DE 2018*
 
-El titular de la Unidad Administrativa de Obras y Desarrollo Urbano:
+III. El titular de la Unidad Administrativa de Obras y Desarrollo Urbano:
 
 *REFORMADO, G.O. 12 DE OCTUBRE DE 2018*
 
-Ser Ingeniero, Arquitecto, Urbanista u otras áreas administrativas afines al encargo con cedula profesional para el ejercicio de la profesión; o
+a) Ser Ingeniero, Arquitecto, Urbanista u otras áreas administrativas afines al encargo con cedula profesional para el ejercicio de la profesión; o
 
-Contar con una experiencia mínima de 2 años en el ejercicio de un cargo dentro de la Administración Pública Federal, Estatal, de la Ciudad o Municipal, relacionada con las ramas de construcción, desarrollo urbano, uso de suelo, planeación urbana e infraestructura urbana; y
+b) Contar con una experiencia mínima de 2 años en el ejercicio de un cargo dentro de la Administración Pública Federal, Estatal, de la Ciudad o Municipal, relacionada con las ramas de construcción, desarrollo urbano, uso de suelo, planeación urbana e infraestructura urbana; y
 
-(DEROGADO, G.O. 12 DE OCTUBRE DE 2018)
-
-*ADICIONADA [N. DE E. CON SU INCISO], G.O. 12 DE OCTUBRE DE 2018*
-
-El titular de la Unidad Administrativa de Gobierno:
-
-Contar con una experiencia mínima de 2 años en el ejercicio de un cargo similar, dentro de la Administración Pública Federal, Estatal, de la Ciudad o Municipal.
+c) (DEROGADO, G.O. 12 DE OCTUBRE DE 2018)
 
 *ADICIONADA [N. DE E. CON SU INCISO], G.O. 12 DE OCTUBRE DE 2018*
 
-El titular de la Unidad Administrativa de Servicios Urbanos:
+IV. El titular de la Unidad Administrativa de Gobierno:
 
-Contar con una experiencia mínima de 2 años en el ejercicio de un cargo similar, dentro de la Administración Pública Federal, Estatal, de la Ciudad o Municipal.
+a) Contar con una experiencia mínima de 2 años en el ejercicio de un cargo similar, dentro de la Administración Pública Federal, Estatal, de la Ciudad o Municipal.
+
+*ADICIONADA [N. DE E. CON SU INCISO], G.O. 12 DE OCTUBRE DE 2018*
+
+V. El titular de la Unidad Administrativa de Servicios Urbanos:
+
+a) Contar con una experiencia mínima de 2 años en el ejercicio de un cargo similar, dentro de la Administración Pública Federal, Estatal, de la Ciudad o Municipal.
 
 *ADICIONADO [N. DE E. CON SUS INCISOS], G.O. 27 DE MAYO DE 2022*
 
-La persona titular de la Unidad Administrativa encargada de Derechos Culturales, o su equivalente:
+VI. La persona titular de la Unidad Administrativa encargada de Derechos Culturales, o su equivalente:
 
-Tener título o contar con cédula profesional respectiva para el ejercicio de la profesión en las áreas de Ciencias Políticas y Administración Pública, Ciencias Sociales, Administración, Comunicación, Humanidades, Antropología, Educación, Historia, Sociología, o disciplinas en las áreas afines a la recreación, las artes, la garantía y defensa de derechos culturales y ámbitos educativos, o
+a) Tener título o contar con cédula profesional respectiva para el ejercicio de la profesión en las áreas de Ciencias Políticas y Administración Pública, Ciencias Sociales, Administración, Comunicación, Humanidades, Antropología, Educación, Historia, Sociología, o disciplinas en las áreas afines a la recreación, las artes, la garantía y defensa de derechos culturales y ámbitos educativos, o
 
-Contar con una experiencia comprobable de mínimo 2 años en el ejercicio de un cargo en la Administración Pública Federal, Estatal, de la Ciudad o Municipal, relacionada con las ramas de educación, cultura, administración en las artes o similares; o 2 años en el ejercicio de la profesión como gestor cultural, o administrador cultural, en la iniciativa privada o social.
+b) Contar con una experiencia comprobable de mínimo 2 años en el ejercicio de un cargo en la Administración Pública Federal, Estatal, de la Ciudad o Municipal, relacionada con las ramas de educación, cultura, administración en las artes o similares; o 2 años en el ejercicio de la profesión como gestor cultural, o administrador cultural, en la iniciativa privada o social.
 
 Las atribuciones de las unidades administrativas serán ejercidas en la materia que según su denominación les corresponda, en coincidencia con la distribución de competencias establecida en el artículo 53, Apartado B, Numeral 3 de la Constitución Local.
 
@@ -1097,31 +1097,31 @@ Las personas titulares de la Alcaldía, tendrán la facultad de delegar en las U
 
 A los titulares de las Direcciones Generales de las alcaldías, corresponden las siguientes atribuciones genéricas:
 
-Acordar con la persona titular de la alcaldía el trámite y resolución de los asuntos de su competencia;
+I. Acordar con la persona titular de la alcaldía el trámite y resolución de los asuntos de su competencia;
 
-Certificar y expedir copias, así como otorgar constancias de los documentos que obren en sus archivos;
+II. Certificar y expedir copias, así como otorgar constancias de los documentos que obren en sus archivos;
 
-Legalizar las firmas de sus subalternos, cuando así sea necesario;
+III. Legalizar las firmas de sus subalternos, cuando así sea necesario;
 
-Planear, programar, organizar, controlar, evaluar y supervisar el desempeño de las labores encomendadas a las Unidades Administrativas y Unidades Administrativas de Apoyo Técnico-Operativo que le estén adscritas;
+IV. Planear, programar, organizar, controlar, evaluar y supervisar el desempeño de las labores encomendadas a las Unidades Administrativas y Unidades Administrativas de Apoyo Técnico-Operativo que le estén adscritas;
 
-Formular dictámenes, opiniones e informes que les sean solicitados por la persona titular de la alcaldía, o por cualquier Dependencia, Unidad Administrativa, alcaldía y los Órganos Desconcentrados de la Administración Pública, en aquellos asuntos que resulten de su competencia;
+V. Formular dictámenes, opiniones e informes que les sean solicitados por la persona titular de la alcaldía, o por cualquier Dependencia, Unidad Administrativa, alcaldía y los Órganos Desconcentrados de la Administración Pública, en aquellos asuntos que resulten de su competencia;
 
-Ejecutar las acciones tendientes a la elaboración de los anteproyectos de presupuesto que les correspondan;
+VI. Ejecutar las acciones tendientes a la elaboración de los anteproyectos de presupuesto que les correspondan;
 
-Asegurar la correcta utilización de los artículos de consumo, así como del mobiliario y equipo que les estén asignados a las Unidades Administrativas y Unidades Administrativas de Apoyo Técnico-Operativo a su cargo;
+VII. Asegurar la correcta utilización de los artículos de consumo, así como del mobiliario y equipo que les estén asignados a las Unidades Administrativas y Unidades Administrativas de Apoyo Técnico-Operativo a su cargo;
 
-Proponer a la persona titular de la alcaldía, modificaciones al programa de gobierno de la alcaldía y a los programas parciales en el ámbito de su competencia;
+VIII. Proponer a la persona titular de la alcaldía, modificaciones al programa de gobierno de la alcaldía y a los programas parciales en el ámbito de su competencia;
 
-Presentar propuestas en el ámbito de su competencia ante la persona titular de la alcaldía, las que podrán incorporarse en la elaboración del Programa General de Desarrollo de la Ciudad de México y en los programas especiales que se discutan y elaboren en el seno del Instituto de Planeación Democrática y Prospectiva de la Ciudad de México;
+IX. Presentar propuestas en el ámbito de su competencia ante la persona titular de la alcaldía, las que podrán incorporarse en la elaboración del Programa General de Desarrollo de la Ciudad de México y en los programas especiales que se discutan y elaboren en el seno del Instituto de Planeación Democrática y Prospectiva de la Ciudad de México;
 
-Formular los planes y programas de trabajo de las Unidades Administrativas y Unidades Administrativas de Apoyo Técnico-Operativo a su cargo, considerando en ellos las necesidades y expectativas de los ciudadanos, así como mejorar los sistemas de atención al público;
+X. Formular los planes y programas de trabajo de las Unidades Administrativas y Unidades Administrativas de Apoyo Técnico-Operativo a su cargo, considerando en ellos las necesidades y expectativas de los ciudadanos, así como mejorar los sistemas de atención al público;
 
-Proponer a la persona titular de la alcaldía, la celebración de convenios en el ámbito de su competencia, para el mejor ejercicio de las atribuciones que les son conferidas, con apoyo en los lineamientos generales correspondientes;
+XI. Proponer a la persona titular de la alcaldía, la celebración de convenios en el ámbito de su competencia, para el mejor ejercicio de las atribuciones que les son conferidas, con apoyo en los lineamientos generales correspondientes;
 
-Prestar el servicio de información actualizada en materia de planificación, contenida en el programa de gobierno de la alcaldía; y
+XII. Prestar el servicio de información actualizada en materia de planificación, contenida en el programa de gobierno de la alcaldía; y
 
-Las demás que les atribuyan expresamente los ordenamientos jurídicos y administrativos correspondientes, así como los que de manera directa les asigne la persona titular de la alcaldía y las que se establezcan en las disposiciones generales aprobadas por la alcaldía y manuales administrativos, que versen sobre la organización administrativa de la propia alcaldía.
+XIII. Las demás que les atribuyan expresamente los ordenamientos jurídicos y administrativos correspondientes, así como los que de manera directa les asigne la persona titular de la alcaldía y las que se establezcan en las disposiciones generales aprobadas por la alcaldía y manuales administrativos, que versen sobre la organización administrativa de la propia alcaldía.
 
 #### Capítulo II · (SIC)
 
@@ -1147,11 +1147,11 @@ En cualquier caso, las personas titulares de las coordinaciones territoriales se
 
 Para ser titular de una coordinación territorial se requiere:
 
-Ser ciudadano o ciudadana mexicana en pleno ejercicio de sus derechos políticos y civiles;
+I. Ser ciudadano o ciudadana mexicana en pleno ejercicio de sus derechos políticos y civiles;
 
-Preferentemente ser habitante del sector geográfico que para cada coordinación territorial delimite la disposición general con carácter de bando correspondiente, dentro de la demarcación territorial respectiva; y
+II. Preferentemente ser habitante del sector geográfico que para cada coordinación territorial delimite la disposición general con carácter de bando correspondiente, dentro de la demarcación territorial respectiva; y
 
-No haber sido condenado o condenada en proceso penal, por delito intencional que amerite pena privativa de libertad.
+III. No haber sido condenado o condenada en proceso penal, por delito intencional que amerite pena privativa de libertad.
 
 ### Título IV · Título IV
 
@@ -1211,11 +1211,11 @@ En caso de licencia temporal, definitiva o ausencia de la persona Titular de la 
 
 Las decisiones del Concejo deberán resolver los asuntos de su competencia de manera colegiada y al efecto, celebrarán las sesiones siguientes:
 
-Ordinarias, se llevarán a cabo por lo menos una vez por mes. El orden del día y los documentos a tratar en este tipo de sesiones, se deberán entregar a los Concejales con cuando menos setenta y dos horas de anticipación a la fecha en que se celebre la sesión correspondiente;
+I. Ordinarias, se llevarán a cabo por lo menos una vez por mes. El orden del día y los documentos a tratar en este tipo de sesiones, se deberán entregar a los Concejales con cuando menos setenta y dos horas de anticipación a la fecha en que se celebre la sesión correspondiente;
 
-Extraordinarias, cuando la importancia o urgencia del asunto que se trate, lo requiera y tratarán exclusivamente los asuntos que las hayan motivado. El orden del día y los documentos a tratar en este tipo de sesiones, se deberán entregar a los Concejales con cuando menos veinticuatro horas de anticipación a la fecha en que se celebre la sesión correspondiente; y
+II. Extraordinarias, cuando la importancia o urgencia del asunto que se trate, lo requiera y tratarán exclusivamente los asuntos que las hayan motivado. El orden del día y los documentos a tratar en este tipo de sesiones, se deberán entregar a los Concejales con cuando menos veinticuatro horas de anticipación a la fecha en que se celebre la sesión correspondiente; y
 
-Solemnes, las sesiones en que se instale la Alcaldía, se rinda el informe de la administración de la Alcaldía y aquellas que acuerde el Concejo. En estas sesiones no habrá lugar a interpelaciones.
+III. Solemnes, las sesiones en que se instale la Alcaldía, se rinda el informe de la administración de la Alcaldía y aquellas que acuerde el Concejo. En estas sesiones no habrá lugar a interpelaciones.
 
 *REFORMADO, G.O. 31 DE MARZO DE 2025*
 
@@ -1263,11 +1263,11 @@ Cuando se requiera convocar a la Alcaldesa o al Alcalde, así como a los titular
 
 Los Concejos podrán revocar sus acuerdos y resoluciones, en los casos siguientes:
 
-Cuando se hayan dictado en contravención de la ley;
+I. Cuando se hayan dictado en contravención de la ley;
 
-Por error u omisión probado; y
+II. Por error u omisión probado; y
 
-Cuando las circunstancias que los motivaran hayan cambiado;
+III. Cuando las circunstancias que los motivaran hayan cambiado;
 
 ###### Artículo 91.
 
@@ -1275,17 +1275,17 @@ El contenido del orden del día y de los acuerdos del Concejo deberán difundirs
 
 El desarrollo de las sesiones del Concejo, se llevará conforme al orden del día que contenga como mínimo:
 
-Lista de Asistencia y en su caso declaración del quórum legal;
+I. Lista de Asistencia y en su caso declaración del quórum legal;
 
-Lectura, discusión y en su caso aprobación del acta de la sesión anterior;
+II. Lectura, discusión y en su caso aprobación del acta de la sesión anterior;
 
-Aprobación del orden del día;
+III. Aprobación del orden del día;
 
-Presentación de asuntos y turno a Comisiones;
+IV. Presentación de asuntos y turno a Comisiones;
 
-Lectura, discusión y en su caso, aprobación de los acuerdos; y
+V. Lectura, discusión y en su caso, aprobación de los acuerdos; y
 
-Asuntos generales.
+VI. Asuntos generales.
 
 ###### Artículo 92.
 
@@ -1317,31 +1317,31 @@ Las funciones y atribuciones de la Secretaría Técnica del Concejo podrán ser 
 
 Las atribuciones de la secretaría técnica son las siguientes:
 
-Asistir a las sesiones del Concejo y levantar las actas correspondientes;
+I. Asistir a las sesiones del Concejo y levantar las actas correspondientes;
 
-Emitir los citatorios para la celebración de las sesiones del Concejo;
+II. Emitir los citatorios para la celebración de las sesiones del Concejo;
 
-Llevar y conservar los libros de actas del Concejo, obteniendo las firmas de los asistentes a las sesiones;
+III. Llevar y conservar los libros de actas del Concejo, obteniendo las firmas de los asistentes a las sesiones;
 
-Organizar y llevar el archivo general del Concejo;
+IV. Organizar y llevar el archivo general del Concejo;
 
-Organizar y llevar un control sobre la correspondencia oficial del Concejo; y
+V. Organizar y llevar un control sobre la correspondencia oficial del Concejo; y
 
-Las demás que le otorguen la presente Ley y otras disposiciones aplicables.
+VI. Las demás que le otorguen la presente Ley y otras disposiciones aplicables.
 
 ###### Artículo 96.
 
 Para ser titular de la secretaría técnica del Concejo se requiere:
 
-Ser ciudadano mexicano, en pleno uso de sus derechos;
+I. Ser ciudadano mexicano, en pleno uso de sus derechos;
 
-No estar inhabilitado para desempeñar cargo, empleo, o comisión pública;
+II. No estar inhabilitado para desempeñar cargo, empleo, o comisión pública;
 
-No haber sido condenado en proceso penal, por delito intencional que amerite pena privativa de libertad; y
+III. No haber sido condenado en proceso penal, por delito intencional que amerite pena privativa de libertad; y
 
 *REFORMADA, G.O. 12 DE OCTUBRE DE 2018*
 
-Acreditar ante el Concejo tener los conocimientos suficientes para poder desempeñar el cargo.
+IV. Acreditar ante el Concejo tener los conocimientos suficientes para poder desempeñar el cargo.
 
 ###### Artículo 97.
 
@@ -1353,11 +1353,11 @@ Para atender y resolver los asuntos de su competencia, el Concejo funcionará en
 
 Se requerirá mayoría simple de votos presentes de las y los integrantes del Concejo para aprobar:
 
-El Proyecto de Presupuesto de Egresos de la Alcaldía correspondiente; y
+I. El Proyecto de Presupuesto de Egresos de la Alcaldía correspondiente; y
 
 *REFORMADA, G.O. 12 DE OCTUBRE DE 2018*
 
-La ratificación de la persona titular de la secretaría técnica del Concejo.
+II. La ratificación de la persona titular de la secretaría técnica del Concejo.
 
 ###### Artículo 99.
 
@@ -1383,69 +1383,69 @@ Los requisitos para ser Concejal serán los mismos que para las personas titular
 
 Son obligaciones de los Concejales:
 
-Asistir a las sesiones del Concejo, debiendo justificar por escrito las ausencias en aquéllas a las que no asista;
+I. Asistir a las sesiones del Concejo, debiendo justificar por escrito las ausencias en aquéllas a las que no asista;
 
-Emitir voz y voto en cada sesión del Concejo, asentando en el acta los argumentos en favor o en contra y anexando, en su caso, las pruebas documentales que considere pertinentes;
-
-*REFORMADA, G.O. 27 DE OCTUBRE DE 2022*
-
-Presentar el informe anual de sus actividades que será difundido y publicado para conocimiento de las y los ciudadanos, que deberá ser incluido en el informe anual del Concejo, en términos del reglamento del Concejo;
+II. Emitir voz y voto en cada sesión del Concejo, asentando en el acta los argumentos en favor o en contra y anexando, en su caso, las pruebas documentales que considere pertinentes;
 
 *REFORMADA, G.O. 27 DE OCTUBRE DE 2022*
 
-Asistir a los cursos, talleres y seminarios básicos de formación, actualización y profesionalización que imparta la Escuela de Administración Pública de la Ciudad de México u otras instituciones académicas con validez oficial;
+III. Presentar el informe anual de sus actividades que será difundido y publicado para conocimiento de las y los ciudadanos, que deberá ser incluido en el informe anual del Concejo, en términos del reglamento del Concejo;
+
+*REFORMADA, G.O. 27 DE OCTUBRE DE 2022*
+
+IV. Asistir a los cursos, talleres y seminarios básicos de formación, actualización y profesionalización que imparta la Escuela de Administración Pública de la Ciudad de México u otras instituciones académicas con validez oficial;
 
 *ADICIONADA, G.O. 27 DE OCTUBRE DE 2022*
 
-Mantener un vínculo próximo y permanente con las personas habitantes de las demarcaciones territoriales; y
+V. Mantener un vínculo próximo y permanente con las personas habitantes de las demarcaciones territoriales; y
 
 *ADICIONADA, G.O. 27 DE OCTUBRE DE 2022*
 
-Dar respuesta a las solicitudes que las personas habitantes de la demarcación territorial les formulen y realizar las gestiones que se requieran dentro del ámbito de su competencia ante las distintas autoridades.
+VI. Dar respuesta a las solicitudes que las personas habitantes de la demarcación territorial les formulen y realizar las gestiones que se requieran dentro del ámbito de su competencia ante las distintas autoridades.
 
 ###### Artículo 104.
 
 Las atribuciones del Concejo, como órgano colegiado, son las siguientes:
 
-Discutir, y en su caso aprobar con el carácter de bandos, las propuestas que sobre disposiciones generales presente la persona titular de la Alcaldía;
+I. Discutir, y en su caso aprobar con el carácter de bandos, las propuestas que sobre disposiciones generales presente la persona titular de la Alcaldía;
 
-Aprobar, sujeto a las previsiones de ingresos de la hacienda pública de la Ciudad, el Proyecto de Presupuesto de Egresos de sus demarcaciones que enviarán al Ejecutivo local para su integración al proyecto de presupuesto de la Ciudad para ser remitido al Congreso de la Ciudad;
+II. Aprobar, sujeto a las previsiones de ingresos de la hacienda pública de la Ciudad, el Proyecto de Presupuesto de Egresos de sus demarcaciones que enviarán al Ejecutivo local para su integración al proyecto de presupuesto de la Ciudad para ser remitido al Congreso de la Ciudad;
 
-Aprobar el programa de gobierno de la Alcaldía, así como los programas específicos de la demarcación territorial;
+III. Aprobar el programa de gobierno de la Alcaldía, así como los programas específicos de la demarcación territorial;
 
-Emitir opinión respecto a los cambios de uso de suelo y construcciones dentro de la demarcación territorial;
+IV. Emitir opinión respecto a los cambios de uso de suelo y construcciones dentro de la demarcación territorial;
 
-Revisar el informe anual de la Alcaldía, así como los informes parciales sobre el ejercicio del gasto público y de gobierno, en los términos establecidos por las leyes de la materia;
+V. Revisar el informe anual de la Alcaldía, así como los informes parciales sobre el ejercicio del gasto público y de gobierno, en los términos establecidos por las leyes de la materia;
 
-Opinar sobre la concesión de servicios públicos que tengan efectos sobre la demarcación territorial;
+VI. Opinar sobre la concesión de servicios públicos que tengan efectos sobre la demarcación territorial;
 
-Opinar sobre los convenios que se suscriban entre la Alcaldía, la Ciudad, la federación, los estados o municipios limítrofes;
+VII. Opinar sobre los convenios que se suscriban entre la Alcaldía, la Ciudad, la federación, los estados o municipios limítrofes;
 
-Emitir su reglamento interno;
+VIII. Emitir su reglamento interno;
 
-Nombrar comisiones de seguimiento vinculadas con la supervisión y evaluación de las acciones de gobierno y el control del ejercicio del gasto público, garantizando que en su integración se respete el principio de paridad entre los géneros;
+IX. Nombrar comisiones de seguimiento vinculadas con la supervisión y evaluación de las acciones de gobierno y el control del ejercicio del gasto público, garantizando que en su integración se respete el principio de paridad entre los géneros;
 
-Convocar a la persona titular de la Alcaldía y a las personas directivas de la administración para que concurran a rendir informes ante el pleno o comisiones, en los términos que establezca su reglamento;
+X. Convocar a la persona titular de la Alcaldía y a las personas directivas de la administración para que concurran a rendir informes ante el pleno o comisiones, en los términos que establezca su reglamento;
 
-Solicitar la revisión de otorgamiento de licencias y permisos en la demarcación territorial;
+XI. Solicitar la revisión de otorgamiento de licencias y permisos en la demarcación territorial;
 
-Convocar a las autoridades de los pueblos y barrios originarios y comunidades indígenas residentes en la demarcación territorial, quienes podrán participar en las sesiones del Concejo, con voz, pero sin voto, sobre los asuntos públicos vinculados a sus territorialidades;
+XII. Convocar a las autoridades de los pueblos y barrios originarios y comunidades indígenas residentes en la demarcación territorial, quienes podrán participar en las sesiones del Concejo, con voz, pero sin voto, sobre los asuntos públicos vinculados a sus territorialidades;
 
-Remitir a los órganos del Sistema Anticorrupción de la Ciudad los resultados del informe anual de la Alcaldía, dentro de los treinta días hábiles siguientes a que se haya recibido el mismo;
+XIII. Remitir a los órganos del Sistema Anticorrupción de la Ciudad los resultados del informe anual de la Alcaldía, dentro de los treinta días hábiles siguientes a que se haya recibido el mismo;
 
-Solicitar a la contraloría interna de la Alcaldía la revisión o supervisión de algún procedimiento administrativo, en los términos de la ley de la materia;
+XIV. Solicitar a la contraloría interna de la Alcaldía la revisión o supervisión de algún procedimiento administrativo, en los términos de la ley de la materia;
 
-Celebrar audiencias públicas, en los términos que establezca su reglamento;
+XV. Celebrar audiencias públicas, en los términos que establezca su reglamento;
 
-Presenciar las audiencias públicas que organice la Alcaldía, a fin de conocer las necesidades reales de los vecinos de la demarcación;
+XVI. Presenciar las audiencias públicas que organice la Alcaldía, a fin de conocer las necesidades reales de los vecinos de la demarcación;
 
-Supervisar y evaluar el desempeño de cualquier unidad administrativa, plan y programa de la Alcaldía;
+XVII. Supervisar y evaluar el desempeño de cualquier unidad administrativa, plan y programa de la Alcaldía;
 
-Cuando se trate de obras de alto impacto en la demarcación podrá solicitar a la Alcaldía convocar a los mecanismos de participación ciudadana previstos en la Constitución Local;
+XVIII. Cuando se trate de obras de alto impacto en la demarcación podrá solicitar a la Alcaldía convocar a los mecanismos de participación ciudadana previstos en la Constitución Local;
 
-Aprobar los programas parciales, previo dictamen del Instituto de Planeación Democrática y Prospectiva, y serán enviados a la o al jefe de gobierno para que sea remitido al congreso de la ciudad; y
+XIX. Aprobar los programas parciales, previo dictamen del Instituto de Planeación Democrática y Prospectiva, y serán enviados a la o al jefe de gobierno para que sea remitido al congreso de la ciudad; y
 
-Las demás que establecen la Constitución Local y la Ley.
+XX. Las demás que establecen la Constitución Local y la Ley.
 
 ### Título V · PROCEDIMIENTOS DE LEGALIDAD
 
@@ -1463,13 +1463,13 @@ Para la expedición de bandos, las Alcaldías deberán observar el procedimiento
 
 *REFORMADA, G.O. 12 DE OCTUBRE DE 2018*
 
-Las Unidades Administrativas de las Alcaldías, integrarán la información bajo la directriz de la Unidad Administrativa de Asuntos Jurídicos, quien elaborará el anteproyecto de bando;
+I. Las Unidades Administrativas de las Alcaldías, integrarán la información bajo la directriz de la Unidad Administrativa de Asuntos Jurídicos, quien elaborará el anteproyecto de bando;
 
 *REFORMADA, G.O. 12 DE OCTUBRE DE 2018*
 
-La Unidad Administrativa de Asuntos Jurídicos, remitirá a la persona titular de la Alcaldía el Proyecto a fin de (sic) sea sancionado y remitido al Concejo para su discusión y en su caso, aprobación.
+II. La Unidad Administrativa de Asuntos Jurídicos, remitirá a la persona titular de la Alcaldía el Proyecto a fin de (sic) sea sancionado y remitido al Concejo para su discusión y en su caso, aprobación.
 
-Una vez discutido y aprobado por el Concejo, éste deberá ser publicado en la Gaceta Oficial de la Ciudad y atendiendo a los principios de legalidad y máxima publicidad en los sitios de internet de las propias Alcaldías.
+III. Una vez discutido y aprobado por el Concejo, éste deberá ser publicado en la Gaceta Oficial de la Ciudad y atendiendo a los principios de legalidad y máxima publicidad en los sitios de internet de las propias Alcaldías.
 
 #### Capítulo II · DE LAS INICIATIVAS
 
@@ -1537,11 +1537,11 @@ La Unidad Administrativa especializada en la planeación del desarrollo de las A
 
 Las Alcaldías, en el ámbito de sus competencias y de conformidad con los términos que señale la ley de la materia:
 
-Elaborarán planes y programas para su período de gobierno, en concurrencia con los sectores social y privado, para desarrollo, inversión y operación de infraestructura hidráulica, agua y saneamiento y movilidad, en concurrencia con los sectores social y privado;
+I. Elaborarán planes y programas para su período de gobierno, en concurrencia con los sectores social y privado, para desarrollo, inversión y operación de infraestructura hidráulica, agua y saneamiento y movilidad, en concurrencia con los sectores social y privado;
 
-Formularán planes y programas para su período de gobierno, en materia de equipamiento urbano, entendiéndose por éste los inmuebles e instalaciones para prestar a la población servicios públicos de administración, educación y cultura, abasto y comercio, salud y asistencia, deporte y recreación, movilidad, transporte y otros; y
+II. Formularán planes y programas para su período de gobierno, en materia de equipamiento urbano, entendiéndose por éste los inmuebles e instalaciones para prestar a la población servicios públicos de administración, educación y cultura, abasto y comercio, salud y asistencia, deporte y recreación, movilidad, transporte y otros; y
 
-Proveerán el mobiliario urbano para la Ciudad, entendiéndose por ello los elementos complementarios al equipamiento urbano, ya sean fijos, móviles, permanentes o temporales, ubicados en la vía pública o en espacios públicos que forman parte de la imagen de la Ciudad, de acuerdo con lo que determinen las leyes correspondientes.
+III. Proveerán el mobiliario urbano para la Ciudad, entendiéndose por ello los elementos complementarios al equipamiento urbano, ya sean fijos, móviles, permanentes o temporales, ubicados en la vía pública o en espacios públicos que forman parte de la imagen de la Ciudad, de acuerdo con lo que determinen las leyes correspondientes.
 
 ###### Artículo 120.
 
@@ -1561,15 +1561,15 @@ Las Alcaldías en términos de la presente ley, participarán con la jefatura de
 
 Para garantizar de forma completa, actualizada y verificable la transparencia, la rendición de cuentas y el acceso a la información, las Alcaldías deberán establecer y mantener sistemas institucionales integrales que permitan:
 
-La publicación permanente y actualizada de las obligaciones de transparencia comunes y específicas;
+I. La publicación permanente y actualizada de las obligaciones de transparencia comunes y específicas;
 
-La generación y difusión de información en formatos abiertos, accesibles y reutilizables;
+II. La generación y difusión de información en formatos abiertos, accesibles y reutilizables;
 
-La implementación de mecanismos de transparencia proactiva y gobierno abierto;
+III. La implementación de mecanismos de transparencia proactiva y gobierno abierto;
 
-La interoperabilidad con la Plataforma Nacional de Transparencia y demás sistemas previstos en la ley;
+IV. La interoperabilidad con la Plataforma Nacional de Transparencia y demás sistemas previstos en la ley;
 
-La accesibilidad universal, incluyendo ajustes razonables para personas con discapacidad.
+V. La accesibilidad universal, incluyendo ajustes razonables para personas con discapacidad.
 
 Para efectos de lo dispuesto en el presente artículo, las Alcaldías actuarán en coordinación con el Gobierno de la Ciudad y con las instancias competentes del Sistema Nacional y Local de Transparencia.
 
@@ -1583,13 +1583,13 @@ Las acciones y políticas públicas orientadas a la apertura gubernamental a fin
 
 Las Alcaldías elaborarán mecanismos y acciones de gobierno abierto, que permita:
 
-La toma de decisiones atendiendo a necesidades de las personas;
+I. La toma de decisiones atendiendo a necesidades de las personas;
 
-Tomar en cuenta sus preferencias;
+II. Tomar en cuenta sus preferencias;
 
-Facilitar la colaboración entre ciudadanas, ciudadanos y funcionarios públicos en la realización de los servicios a cargo de las Alcaldías; y
+III. Facilitar la colaboración entre ciudadanas, ciudadanos y funcionarios públicos en la realización de los servicios a cargo de las Alcaldías; y
 
-Comunicar toda decisión y acción de forma abierta, transparente y accesible.
+IV. Comunicar toda decisión y acción de forma abierta, transparente y accesible.
 
 La Alcaldía implementará los mecanismos electrónicos necesarios en materia de trámites y servicios administrativos ágiles, pertinentes, sencillos y de fácil comprensión para los usuarios, que permitan la prestación de un servicio más eficiente y se eliminarán los trámites innecesarios que obstaculicen los procesos administrativos, que incrementen el costo operacional e impidan la prestación de servicios públicos de forma eficiente.
 
@@ -1607,15 +1607,15 @@ A efecto de garantizar el derecho de las personas a relacionarse y comunicarse, 
 
 Sujeto a las previsiones de ingresos de la hacienda pública de la Ciudad, las Alcaldías contarán con los recursos públicos siguientes:
 
-Las participaciones, aportaciones y demás ingresos de procedencia federal, de conformidad con las leyes de la materia;
+I. Las participaciones, aportaciones y demás ingresos de procedencia federal, de conformidad con las leyes de la materia;
 
-Los recursos de aplicación automática que generen;
+II. Los recursos de aplicación automática que generen;
 
-Las asignaciones determinadas para sus presupuestos, contempladas en el Presupuesto de Egresos de la Ciudad de México; y
+III. Las asignaciones determinadas para sus presupuestos, contempladas en el Presupuesto de Egresos de la Ciudad de México; y
 
-Los ingresos provenientes del Fondo Adicional de Financiamiento de las Alcaldías previsto en el artículo 55 de la Constitución Local.
+IV. Los ingresos provenientes del Fondo Adicional de Financiamiento de las Alcaldías previsto en el artículo 55 de la Constitución Local.
 
-(SIC)
+V. (SIC)
 
 #### Capítulo II · DE LOS PRESUPUESTOS DE LAS ALCALDÍAS
 
@@ -1627,21 +1627,21 @@ Las Alcaldías ejercerán los presupuestos que el Congreso apruebe para las dema
 
 Los presupuestos de las Alcaldías estarán conformados por:
 
-Las participaciones, fondos federales y demás ingresos provenientes de la federación a que se tengan derecho, mismos que serán transferidos conforme a las leyes en la materia;
+I. Las participaciones, fondos federales y demás ingresos provenientes de la federación a que se tengan derecho, mismos que serán transferidos conforme a las leyes en la materia;
 
-Las asignaciones determinadas a partir de los procedimientos y mecanismos de coordinación fiscal.
+II. Las asignaciones determinadas a partir de los procedimientos y mecanismos de coordinación fiscal.
 
-Los recursos aprobados por el Congreso de la Ciudad;
+III. Los recursos aprobados por el Congreso de la Ciudad;
 
-Los recursos que deriven de actos y convenios que suscriba la alcaldía con opinión de su concejo;
+IV. Los recursos que deriven de actos y convenios que suscriba la alcaldía con opinión de su concejo;
 
-Los recursos por concepto de ingresos de aplicación automática, generadas por las mismas, por el uso de bienes del dominio público que le estén asignados, o por servicios prestados en el ejercicio de sus funciones de derecho público, u otros;
+V. Los recursos por concepto de ingresos de aplicación automática, generadas por las mismas, por el uso de bienes del dominio público que le estén asignados, o por servicios prestados en el ejercicio de sus funciones de derecho público, u otros;
 
-Los recursos del Fondo Adicional de Financiamiento de las Alcaldías que le serán asignados en cada ejercicio fiscal, considerando para su distribución los criterios de población, marginación, infraestructura y equipamiento urbano.
+VI. Los recursos del Fondo Adicional de Financiamiento de las Alcaldías que le serán asignados en cada ejercicio fiscal, considerando para su distribución los criterios de población, marginación, infraestructura y equipamiento urbano.
 
-Los recursos del Fondo Adicional de Financiamiento de las Alcaldías serán aplicados al gasto bajo los principios de solidaridad, subsidiariedad y cooperación, el cual tendrá como objetivo el desarrollo integral y equilibrado de las demarcaciones territoriales a fin de erradicar la desigualdad económica y social. Dichos recursos deberán destinarse en su totalidad a la inversión en materia de infraestructura dentro de la demarcación territorial. La transferencia directa de los recursos correspondientes al Fondo Adicional de Financiamiento de las Alcaldías, no podrá ser condicionada; y
+VII. Los recursos del Fondo Adicional de Financiamiento de las Alcaldías serán aplicados al gasto bajo los principios de solidaridad, subsidiariedad y cooperación, el cual tendrá como objetivo el desarrollo integral y equilibrado de las demarcaciones territoriales a fin de erradicar la desigualdad económica y social. Dichos recursos deberán destinarse en su totalidad a la inversión en materia de infraestructura dentro de la demarcación territorial. La transferencia directa de los recursos correspondientes al Fondo Adicional de Financiamiento de las Alcaldías, no podrá ser condicionada; y
 
-El fondo de cuidado al patrimonio, establecido en la Constitución Local, según su artículo 18, apartado A, numeral 3, segundo párrafo. Este fondo otorgará recursos a todas las Alcaldías, destinado únicamente a la creación de infraestructura y obra pública, y al cuidado y rescate del patrimonio de la demarcación territorial, su distribución será sujeta a los criterios considerados en la ley de coordinación fiscal de la Ciudad.
+VIII. El fondo de cuidado al patrimonio, establecido en la Constitución Local, según su artículo 18, apartado A, numeral 3, segundo párrafo. Este fondo otorgará recursos a todas las Alcaldías, destinado únicamente a la creación de infraestructura y obra pública, y al cuidado y rescate del patrimonio de la demarcación territorial, su distribución será sujeta a los criterios considerados en la ley de coordinación fiscal de la Ciudad.
 
 ###### Artículo 128.
 
@@ -1671,19 +1671,19 @@ En los casos en los que participe un testigo social, este deberá ser informado 
 
 En el ejercicio de sus presupuestos, las Alcaldías gozarán de las facultades siguientes:
 
-Elaborar el presupuesto de egresos de sus demarcaciones, el cual será aprobado por su respectivo Concejo, y se enviará a la o el Jefe de Gobierno para su integración al proyecto de presupuesto de egresos de la Ciudad;
+I. Elaborar el presupuesto de egresos de sus demarcaciones, el cual será aprobado por su respectivo Concejo, y se enviará a la o el Jefe de Gobierno para su integración al proyecto de presupuesto de egresos de la Ciudad;
 
-Administrar y ejercer con autonomía sus presupuestos, sujetándose a las leyes y reglamentos de la materia;
+II. Administrar y ejercer con autonomía sus presupuestos, sujetándose a las leyes y reglamentos de la materia;
 
-Elaborar y programar los calendarios presupuestales;
+III. Elaborar y programar los calendarios presupuestales;
 
-Disponer de los recursos asignados en sus presupuestos y efectuar los pagos con cargo a los mismos, conforme a las ministraciones de recursos que reciban, debiendo registrar y contabilizar sus operaciones en el sistema de contabilidad gubernamental, de acuerdo con la normatividad federal y local de la materia;
+IV. Disponer de los recursos asignados en sus presupuestos y efectuar los pagos con cargo a los mismos, conforme a las ministraciones de recursos que reciban, debiendo registrar y contabilizar sus operaciones en el sistema de contabilidad gubernamental, de acuerdo con la normatividad federal y local de la materia;
 
-Autorizar las adecuaciones presupuestarias, de conformidad con la Ley, según mandato de la Constitución Local, en su artículo 21, apartado D, fracción III, numeral 1, inciso e);
+V. Autorizar las adecuaciones presupuestarias, de conformidad con la Ley, según mandato de la Constitución Local, en su artículo 21, apartado D, fracción III, numeral 1, inciso e);
 
-Determinar, en los casos de aumento o disminución de ingresos en el presupuesto, los ajustes que correspondan sujetándose a la normatividad aplicable; y
+VI. Determinar, en los casos de aumento o disminución de ingresos en el presupuesto, los ajustes que correspondan sujetándose a la normatividad aplicable; y
 
-Captar, registrar, administrar y ejercer los recursos de aplicación automática que generen.
+VII. Captar, registrar, administrar y ejercer los recursos de aplicación automática que generen.
 
 ###### Artículo 134.
 
@@ -1741,23 +1741,23 @@ Los pagos que afecten el presupuesto de egresos de las Alcaldías sólo podrán 
 
 Las Alcaldías deberán cuidar, bajo su responsabilidad, que los pagos que autoricen con cargo a sus presupuestos aprobados se realicen con sujeción a los siguientes requisitos:
 
-Que correspondan a compromisos efectivamente devengados con excepción de los anticipos previstos en esta Ley y en otros ordenamientos aplicables;
+I. Que correspondan a compromisos efectivamente devengados con excepción de los anticipos previstos en esta Ley y en otros ordenamientos aplicables;
 
-Que se efectúen dentro de los límites de los calendarios presupuestales autorizados; y
+II. Que se efectúen dentro de los límites de los calendarios presupuestales autorizados; y
 
-Que se encuentren debidamente justificados y comprobados con los documentos originales respectivos, entendiéndose por justificantes los documentos legales que determinen la obligación de hacer un pago y, por comprobantes, los documentos que demuestren la entrega de las sumas de dinero correspondientes.
+III. Que se encuentren debidamente justificados y comprobados con los documentos originales respectivos, entendiéndose por justificantes los documentos legales que determinen la obligación de hacer un pago y, por comprobantes, los documentos que demuestren la entrega de las sumas de dinero correspondientes.
 
 ###### Artículo 145.
 
 Para cubrir los compromisos que efectivamente se hayan cumplido y no hubieren sido cubiertos al 31 de diciembre de cada año, las Alcaldías deberán atender a lo siguiente para su trámite de pago:
 
-Que se encuentren debidamente contabilizados al 31 de diciembre del ejercicio correspondiente;
+I. Que se encuentren debidamente contabilizados al 31 de diciembre del ejercicio correspondiente;
 
-Que exista suficiencia presupuestal para esos compromisos en el año en que se cumplieron;
+II. Que exista suficiencia presupuestal para esos compromisos en el año en que se cumplieron;
 
-Que se informe a la Secretaría de Finanzas, a más tardar el día 10 de enero de cada año, en los términos de la norma aplicable, el monto y características de su pasivo circulante; y
+III. Que se informe a la Secretaría de Finanzas, a más tardar el día 10 de enero de cada año, en los términos de la norma aplicable, el monto y características de su pasivo circulante; y
 
-Que se informen en la Secretaría de Finanzas los documentos que permitan efectuar los pagos respectivos, a más tardar el último día de enero del año siguiente al del ejercicio al que corresponda el gasto. De no cumplir con los requisitos antes señalados, dichos compromisos se pagarán con cargo al presupuesto del año siguiente, sin que esto implique una ampliación al mismo.
+IV. Que se informen en la Secretaría de Finanzas los documentos que permitan efectuar los pagos respectivos, a más tardar el último día de enero del año siguiente al del ejercicio al que corresponda el gasto. De no cumplir con los requisitos antes señalados, dichos compromisos se pagarán con cargo al presupuesto del año siguiente, sin que esto implique una ampliación al mismo.
 
 ###### Artículo 146.
 
@@ -1771,11 +1771,11 @@ De los movimientos que se efectúen en los términos de este artículo, el titul
 
 Solamente se podrán efectuar pagos por anticipo en los siguientes casos:
 
-Los establecidos en la normatividad respectiva de la Ciudad, cuando las Alcaldías celebren contratos de adquisiciones o de obra pública;
+I. Los establecidos en la normatividad respectiva de la Ciudad, cuando las Alcaldías celebren contratos de adquisiciones o de obra pública;
 
-En casos excepcionales, podrá anticiparse el pago de viáticos, sin que excedan del importe que el empleado vaya a devengar en un periodo de 30 días, mediante justificación previa y autorización expresa por acuerdo del Concejo; y
+II. En casos excepcionales, podrá anticiparse el pago de viáticos, sin que excedan del importe que el empleado vaya a devengar en un periodo de 30 días, mediante justificación previa y autorización expresa por acuerdo del Concejo; y
 
-Los demás que establezcan otros ordenamientos legales. Los anticipos que se otorguen en términos de este artículo, deberán informarse a la Secretaría de Finanzas a fin de llevar a cabo el registro presupuestal correspondiente. Los interesados reintegrarán en todo caso las cantidades anticipadas que no hubieran devengado o erogado.
+III. Los demás que establezcan otros ordenamientos legales. Los anticipos que se otorguen en términos de este artículo, deberán informarse a la Secretaría de Finanzas a fin de llevar a cabo el registro presupuestal correspondiente. Los interesados reintegrarán en todo caso las cantidades anticipadas que no hubieran devengado o erogado.
 
 ###### Artículo 148.
 
@@ -1803,19 +1803,19 @@ Las reglas de carácter general para la integración de los anteproyectos de pre
 
 En materia del régimen interno, la programación y presupuestación del gasto público de la demarcación territorial comprenderá como mínimo:
 
-Las actividades que deberán realizar las Alcaldías para dar cumplimiento a los objetivos, políticas, estrategias, prioridades, metas y resultados con base en indicadores de desempeño, contenidos en los programas de desarrollo de las demarcaciones territoriales, que se derivan del Programa General de la Ciudad de México y, en su caso, de sus directrices; y
+I. Las actividades que deberán realizar las Alcaldías para dar cumplimiento a los objetivos, políticas, estrategias, prioridades, metas y resultados con base en indicadores de desempeño, contenidos en los programas de desarrollo de las demarcaciones territoriales, que se derivan del Programa General de la Ciudad de México y, en su caso, de sus directrices; y
 
-Las previsiones de gasto público para cubrir los recursos humanos, materiales, financieros y de otra índole, necesarios para el desarrollo de las actividades señaladas en la fracción anterior.
+II. Las previsiones de gasto público para cubrir los recursos humanos, materiales, financieros y de otra índole, necesarios para el desarrollo de las actividades señaladas en la fracción anterior.
 
 ###### Artículo 152.
 
 La integración de la programación y presupuestación anual del gasto público de la Alcaldía se realizará para cada ejercicio fiscal y con base en:
 
-Las políticas del Plan General, los programas sectoriales y las condiciones generales que establezca la ley en la materia;
+I. Las políticas del Plan General, los programas sectoriales y las condiciones generales que establezca la ley en la materia;
 
-Las políticas de gasto público que determine la o el Jefe de Gobierno, a través de la Secretaría de Finanzas; y
+II. Las políticas de gasto público que determine la o el Jefe de Gobierno, a través de la Secretaría de Finanzas; y
 
-La evaluación de los avances logrados en el cumplimiento de los objetivos y metas del programa de desarrollo de la Alcaldía y los avances que a nivel sectorial y general se hayan registrado, con base en los indicadores de metas y avances físicos financieros del ejercicio fiscal anterior y los pretendidos para el siguiente ejercicio. El anteproyecto se elaborará con los costos para alcanzar los resultados cuantitativos y cualitativos previstos en las metas, así como los indicadores necesarios para medir su cumplimiento.
+III. La evaluación de los avances logrados en el cumplimiento de los objetivos y metas del programa de desarrollo de la Alcaldía y los avances que a nivel sectorial y general se hayan registrado, con base en los indicadores de metas y avances físicos financieros del ejercicio fiscal anterior y los pretendidos para el siguiente ejercicio. El anteproyecto se elaborará con los costos para alcanzar los resultados cuantitativos y cualitativos previstos en las metas, así como los indicadores necesarios para medir su cumplimiento.
 
 ###### Artículo 153.
 
@@ -1861,13 +1861,13 @@ En caso de que el Congreso de la Ciudad apruebe recursos adicionales para las Al
 
 En materia de proyectos de inversión, las Alcaldías tendrán la responsabilidad de llevar a cabo:
 
-La vinculación de estos proyectos con lo establecido en su programa de Gobierno;
+I. La vinculación de estos proyectos con lo establecido en su programa de Gobierno;
 
-Los estudios de la demanda social, el grado de cobertura o avance de las acciones institucionales respecto del total de las necesidades sociales correspondientes, diagnóstico sobre los beneficios que se esperan obtener con la ejecución del programa de inversión física y la generación de empleos directos e indirectos;
+II. Los estudios de la demanda social, el grado de cobertura o avance de las acciones institucionales respecto del total de las necesidades sociales correspondientes, diagnóstico sobre los beneficios que se esperan obtener con la ejecución del programa de inversión física y la generación de empleos directos e indirectos;
 
-Informar al Gobierno de la Ciudad, el periodo total de ejecución del proyecto, los responsables del mismo, fecha de inicio y conclusión, monto total de dicho proyecto y lo previsto para el ejercicio presupuestal correspondiente, así como los importes considerados para la operación y mantenimiento de dicho proyecto, a realizar en años posteriores; y
+III. Informar al Gobierno de la Ciudad, el periodo total de ejecución del proyecto, los responsables del mismo, fecha de inicio y conclusión, monto total de dicho proyecto y lo previsto para el ejercicio presupuestal correspondiente, así como los importes considerados para la operación y mantenimiento de dicho proyecto, a realizar en años posteriores; y
 
-Para el caso de los proyectos en proceso, el total de la inversión realizada, las metas y resultados obtenidos al término del ejercicio inmediato anterior.
+IV. Para el caso de los proyectos en proceso, el total de la inversión realizada, las metas y resultados obtenidos al término del ejercicio inmediato anterior.
 
 ###### Artículo 160.
 
@@ -1923,9 +1923,9 @@ La ministración de las aportaciones a las Alcaldías, se hará como complemento
 
 Para autorizar la ministración de recursos por concepto de subsidios, aportaciones y transferencias a las Alcaldías, éstas y la Secretaría de Finanzas deberán:
 
-Verificar que el monto correspondiente sea congruente con el calendario presupuestal respectivo; y
+I. Verificar que el monto correspondiente sea congruente con el calendario presupuestal respectivo; y
 
-Analizar el estado presupuestal para determinar los niveles de disponibilidad de recursos que hagan procedente el monto de estos en el momento en que se otorguen, de conformidad con los calendarios presupuestales autorizados.
+II. Analizar el estado presupuestal para determinar los niveles de disponibilidad de recursos que hagan procedente el monto de estos en el momento en que se otorguen, de conformidad con los calendarios presupuestales autorizados.
 
 El manejo financiero de los recursos recibidos por concepto de transferencias y aportaciones deberá ser congruente con los objetivos y metas de los programas a cargo de las Alcaldías, debiendo éstas destinar dichos recursos para cubrir precisamente las obligaciones para las cuales fueron autorizados.
 
@@ -2069,17 +2069,17 @@ Las Alcaldías garantizarán los espacios públicos, así como su calidad estét
 
 En materia de espacios públicos es responsabilidad de las Alcaldías:
 
-Promover la creación, ampliación, cuidado, mejoramiento, uso, goce, recuperación, mantenimiento, defensa de la calidad estética y uso adecuado del espacio público;
+I. Promover la creación, ampliación, cuidado, mejoramiento, uso, goce, recuperación, mantenimiento, defensa de la calidad estética y uso adecuado del espacio público;
 
-Construir, rehabilitar y mantener los espacios públicos que se encuentren a su cargo, de conformidad con la normatividad aplicable;
+II. Construir, rehabilitar y mantener los espacios públicos que se encuentren a su cargo, de conformidad con la normatividad aplicable;
 
-Ejecutar programas a través de mecanismos de autogestión y participación ciudadana para el rescate y mejora de la calidad del espacio público, sujetándose a lo dispuesto en la normatividad aplicable;
+III. Ejecutar programas a través de mecanismos de autogestión y participación ciudadana para el rescate y mejora de la calidad del espacio público, sujetándose a lo dispuesto en la normatividad aplicable;
 
-Garantizar que la utilización de la vía pública y espacios públicos por eventos y acciones gubernamentales que afecten su destino y naturaleza, sea mínima;
+IV. Garantizar que la utilización de la vía pública y espacios públicos por eventos y acciones gubernamentales que afecten su destino y naturaleza, sea mínima;
 
-Administrar los centros sociales, instalaciones recreativas, de capacitación para el trabajo y centros deportivos, cuya administración no corresponda a otro orden de gobierno; y
+V. Administrar los centros sociales, instalaciones recreativas, de capacitación para el trabajo y centros deportivos, cuya administración no corresponda a otro orden de gobierno; y
 
-Ordenar y ejecutar las medidas administrativas encaminadas a mantener o recuperar la posesión de bienes del dominio público que detenten particulares, pudiendo ordenar el retiro de obstáculos que impidan su adecuado uso.
+VI. Ordenar y ejecutar las medidas administrativas encaminadas a mantener o recuperar la posesión de bienes del dominio público que detenten particulares, pudiendo ordenar el retiro de obstáculos que impidan su adecuado uso.
 
 #### Capítulo III · DE LAS ACCIONES DE CUIDADO Y PROTECCIÓN ANIMAL
 
@@ -2097,19 +2097,19 @@ De igual forma, en coordinación con la Secretaría de Salud del gobierno de la 
 
 Sin perjuicio de las atribuciones que se determinen en los ordenamientos respectivos las Alcaldías contarán con las atribuciones siguientes:
 
-Implementar mecanismos de difusión de las medidas de protección de las que gozan los animales como seres sintientes;
+I. Implementar mecanismos de difusión de las medidas de protección de las que gozan los animales como seres sintientes;
 
-En la vigilancia y verificación del manejo, producción y venta de animales, deberá dar cumplimiento, en coordinación con las autoridades locales, a las disposiciones locales y federales de protección a los animales;
+II. En la vigilancia y verificación del manejo, producción y venta de animales, deberá dar cumplimiento, en coordinación con las autoridades locales, a las disposiciones locales y federales de protección a los animales;
 
 *REFORMADA, G.O. 20 DE AGOSTO DE 2026*
 
-Implementar mecanismos en coordinación con las autoridades competentes para la adecuada disposición final de los cadáveres de animales, conforme a la normatividad aplicable; y habilitar centros de incineración;
+III. Implementar mecanismos en coordinación con las autoridades competentes para la adecuada disposición final de los cadáveres de animales, conforme a la normatividad aplicable; y habilitar centros de incineración;
 
 *ADICIONADA, G.O. 20 DE AGOSTO DE 2026*
 
-Promoverán, organizarán y difundirán campañas permanentes de adopción responsable de animales de compañía en coordinación con autoridades competentes, organizaciones de la sociedad civil, instituciones académicas y asociaciones protectoras de animales, de conformidad con la legislación aplicable; y
+III BIS. Promoverán, organizarán y difundirán campañas permanentes de adopción responsable de animales de compañía en coordinación con autoridades competentes, organizaciones de la sociedad civil, instituciones académicas y asociaciones protectoras de animales, de conformidad con la legislación aplicable; y
 
-Las demás que los ordenamientos jurídicos aplicables en la materia le confieran.
+IV. Las demás que los ordenamientos jurídicos aplicables en la materia le confieran.
 
 ### Título XII · DE LA PARTICIPACIÓN CIUDADANA EN LAS ALCALDÍAS
 
@@ -2139,31 +2139,31 @@ Las Alcaldías establecerán una contraloría ciudadana, como un espacio para qu
 
 Las y los integrantes de las Alcaldías deberán:
 
-Informar y consultar a los habitantes de la demarcación territorial, mediante los mecanismos y procedimientos de participación que establezca la ley de la materia;
+I. Informar y consultar a los habitantes de la demarcación territorial, mediante los mecanismos y procedimientos de participación que establezca la ley de la materia;
 
-Promover la participación de la ciudadanía en los programas, generales y específicos, de desarrollo de la demarcación; en la ejecución de programas y acciones públicas territoriales; en el presupuesto participativo; uso del suelo, obras públicas y la realización de todo proyecto de impacto territorial, social y ambiental en la demarcación;
+II. Promover la participación de la ciudadanía en los programas, generales y específicos, de desarrollo de la demarcación; en la ejecución de programas y acciones públicas territoriales; en el presupuesto participativo; uso del suelo, obras públicas y la realización de todo proyecto de impacto territorial, social y ambiental en la demarcación;
 
-Actuar con transparencia y rendir cuentas a los habitantes de la demarcación territorial, a través de informes generales y específicos acerca de su gestión, de conformidad con lo establecido en la ley;
+III. Actuar con transparencia y rendir cuentas a los habitantes de la demarcación territorial, a través de informes generales y específicos acerca de su gestión, de conformidad con lo establecido en la ley;
 
-Hacer prevalecer la calidad en los trámites y servicios administrativos, y la veracidad de la información y el desarrollo institucional progresivo;
+IV. Hacer prevalecer la calidad en los trámites y servicios administrativos, y la veracidad de la información y el desarrollo institucional progresivo;
 
-Facilitar el acceso de los habitantes de la demarcación territorial a mecanismos de colaboración ciudadana, tomando en cuenta todas las características de la población, para la ejecución de obras o la prestación de un servicio público, colectivo o comunitario;
+V. Facilitar el acceso de los habitantes de la demarcación territorial a mecanismos de colaboración ciudadana, tomando en cuenta todas las características de la población, para la ejecución de obras o la prestación de un servicio público, colectivo o comunitario;
 
-Garantizar el reconocimiento, respeto, apertura y colaboración de las diversas formas de organización social, sectorial, gremial, temática y cultural que adopten los pueblos y barrios originarios y las comunidades indígenas residentes en la demarcación territorial;
+VI. Garantizar el reconocimiento, respeto, apertura y colaboración de las diversas formas de organización social, sectorial, gremial, temática y cultural que adopten los pueblos y barrios originarios y las comunidades indígenas residentes en la demarcación territorial;
 
-Establecer los mecanismos para la recepción y atención de peticiones, propuestas o quejas, en formatos accesibles para todos, relacionadas con la administración pública de la Alcaldía;
+VII. Establecer los mecanismos para la recepción y atención de peticiones, propuestas o quejas, en formatos accesibles para todos, relacionadas con la administración pública de la Alcaldía;
 
-Realizar recorridos barriales a fin de recabar opiniones y propuestas de mejora o solución, sobre la forma y las condiciones en que se prestan los servicios públicos y el estado en que se encuentren los sitios, obras e instalaciones en que la comunidad tenga interés;
+VIII. Realizar recorridos barriales a fin de recabar opiniones y propuestas de mejora o solución, sobre la forma y las condiciones en que se prestan los servicios públicos y el estado en que se encuentren los sitios, obras e instalaciones en que la comunidad tenga interés;
 
-La persona titular de la Alcaldía y las y los Concejales deberán presentar un informe público sobre el avance en el cumplimiento de su plataforma electoral registrada;
+IX. La persona titular de la Alcaldía y las y los Concejales deberán presentar un informe público sobre el avance en el cumplimiento de su plataforma electoral registrada;
 
-Recibir las peticiones de los órganos de representación ciudadana en su demarcación al menos trimestralmente y en un período no mayor a 15 días, cuando el Concejo lo defina como de urgencia;
+X. Recibir las peticiones de los órganos de representación ciudadana en su demarcación al menos trimestralmente y en un período no mayor a 15 días, cuando el Concejo lo defina como de urgencia;
 
-Proveer de información a las y los ciudadanos sobre obras, propuestas de cambio de uso de suelo, presupuesto programado y gasto a ejercer en sus respectivas unidades territoriales;
+XI. Proveer de información a las y los ciudadanos sobre obras, propuestas de cambio de uso de suelo, presupuesto programado y gasto a ejercer en sus respectivas unidades territoriales;
 
-Garantizar el derecho de los ciudadanos a participar en la resolución de problemas y temas de interés general en el mejoramiento de las normas que regulan las relaciones en la comunidad; y
+XII. Garantizar el derecho de los ciudadanos a participar en la resolución de problemas y temas de interés general en el mejoramiento de las normas que regulan las relaciones en la comunidad; y
 
-Garantizar el derecho de las personas a incidir, individual o colectivamente, en las decisiones públicas y en la formulación, ejecución, evaluación y control del ejercicio de la función pública.
+XIII. Garantizar el derecho de las personas a incidir, individual o colectivamente, en las decisiones públicas y en la formulación, ejecución, evaluación y control del ejercicio de la función pública.
 
 ###### Artículo 208.
 
@@ -2247,25 +2247,25 @@ Las Alcaldías, conforme los términos señalados en la Constitución Local, deb
 
 Las Alcaldías, en su correspondiente demarcación territorial, deberán:
 
-Promoverán y coadyuvarán con la preservación, el rescate y el desarrollo de las técnicas y prácticas tradicionales y originarias en la medicina, así como el desarrollo de la investigación científica para su rescate y promoción. En dicha perspectiva, establecerán programas de apoyo a la preservación, cuidado y desarrollo de la fauna, minerales y de las especies vegetales y plantas que se utilizan en las prácticas de la medicina tradicional;
+I. Promoverán y coadyuvarán con la preservación, el rescate y el desarrollo de las técnicas y prácticas tradicionales y originarias en la medicina, así como el desarrollo de la investigación científica para su rescate y promoción. En dicha perspectiva, establecerán programas de apoyo a la preservación, cuidado y desarrollo de la fauna, minerales y de las especies vegetales y plantas que se utilizan en las prácticas de la medicina tradicional;
 
-Promoverán y coadyuvarán con la prestación de los servicios de salud pública, en el ámbito correspondiente a su competencia, incorporando los servicios de salud que aporten las prácticas y los conocimientos de la medicina tradicional;
+II. Promoverán y coadyuvarán con la prestación de los servicios de salud pública, en el ámbito correspondiente a su competencia, incorporando los servicios de salud que aporten las prácticas y los conocimientos de la medicina tradicional;
 
-Promover, apoyar y acompañar, dentro del ámbito de sus competencias, la formación y el desarrollo de centros de salud comunitaria.
+III. Promover, apoyar y acompañar, dentro del ámbito de sus competencias, la formación y el desarrollo de centros de salud comunitaria.
 
-Promover, dentro del ámbito de su competencia, en materia docente, la incorporación de contenidos de la medicina tradicional y sus elementos de la práctica, que sirvan al mejoramiento de la salud pública; y
+IV. Promover, dentro del ámbito de su competencia, en materia docente, la incorporación de contenidos de la medicina tradicional y sus elementos de la práctica, que sirvan al mejoramiento de la salud pública; y
 
-Promover y proteger los conocimientos y prácticas tradicionales que los pueblos y barrios originarios y comunidades indígenas residentes realizan para la preservación de su medio ambiente.
+V. Promover y proteger los conocimientos y prácticas tradicionales que los pueblos y barrios originarios y comunidades indígenas residentes realizan para la preservación de su medio ambiente.
 
 ###### Artículo 226.
 
 Las Alcaldías establecerán mecanismos y acciones, dentro del ámbito de sus competencias, para:
 
-Favorecer que los pueblos y barrios originarios y comunidades indígenas residentes puedan proteger y desarrollar su patrimonio cultural, sus conocimientos tradicionales, sus ciencias y tecnologías, y llevar a cabo a plenitud las festividades que forman parte de sus usos y costumbres y de sus manifestaciones culturales.
+I. Favorecer que los pueblos y barrios originarios y comunidades indígenas residentes puedan proteger y desarrollar su patrimonio cultural, sus conocimientos tradicionales, sus ciencias y tecnologías, y llevar a cabo a plenitud las festividades que forman parte de sus usos y costumbres y de sus manifestaciones culturales.
 
-Contar con un cronista de la demarcación territorial, en coordinación, acompañamiento y coadyuvancia con las autoridades de la Ciudad, y cuando así se requiera, con los cronistas de pueblos y barrios originarios y comunidades indígenas residentes, de los cuales deberá llevar un registro actualizado.
+II. Contar con un cronista de la demarcación territorial, en coordinación, acompañamiento y coadyuvancia con las autoridades de la Ciudad, y cuando así se requiera, con los cronistas de pueblos y barrios originarios y comunidades indígenas residentes, de los cuales deberá llevar un registro actualizado.
 
-Facilitar la difusión, a través de sus espacios físicos y electrónicos, del acervo cultural y documentos históricos de los pueblos y barrios originarios y comunidades indígenas residentes.
+III. Facilitar la difusión, a través de sus espacios físicos y electrónicos, del acervo cultural y documentos históricos de los pueblos y barrios originarios y comunidades indígenas residentes.
 
 ###### Artículo 227.
 
@@ -2325,11 +2325,11 @@ Dicha participación tendrá por objeto fortalecer la armonización normativa, l
 
 Para el cumplimiento de sus obligaciones como sujetos obligados, las Alcaldías deberán contar, cuando menos, con:
 
-Unidad de Transparencia, como instancia responsable de la recepción, trámite y seguimiento de solicitudes de acceso a la información y de derechos en materia de datos personales, en los términos previstos por la legislación aplicable;
+I. Unidad de Transparencia, como instancia responsable de la recepción, trámite y seguimiento de solicitudes de acceso a la información y de derechos en materia de datos personales, en los términos previstos por la legislación aplicable;
 
-Comité de Transparencia, como órgano colegiado competente para confirmar, modificar o revocar la clasificación de la información, declarar inexistencias y ordenar medidas para la adecuada gestión documental, en los términos de la legislación aplicable; y
+II. Comité de Transparencia, como órgano colegiado competente para confirmar, modificar o revocar la clasificación de la información, declarar inexistencias y ordenar medidas para la adecuada gestión documental, en los términos de la legislación aplicable; y
 
-Mecanismos y herramientas institucionales que aseguren la accesibilidad y la atención a personas en situación de vulnerabilidad, conforme a las disposiciones y lineamientos aplicables.
+III. Mecanismos y herramientas institucionales que aseguren la accesibilidad y la atención a personas en situación de vulnerabilidad, conforme a las disposiciones y lineamientos aplicables.
 
 #### Capítulo III · DE LA INTEGRACIÓN AL COMITÉ DEL SUBSISTEMA DE TRANSPARENCIA DE LA CIUDAD DE MÉXICO
 
@@ -2391,13 +2391,13 @@ La persona titular de la Alcaldía, remitirá a los órganos del sistema anticor
 
 En materia de prevención y anticorrupción, la persona titular de la Alcaldía promoverá:
 
-Una estrategia anual en materia de combate a la corrupción con indicadores públicos de evaluación y mecanismos de participación ciudadana;
+I. Una estrategia anual en materia de combate a la corrupción con indicadores públicos de evaluación y mecanismos de participación ciudadana;
 
-Controles institucionales para prevenir actos de corrupción;
+II. Controles institucionales para prevenir actos de corrupción;
 
-Mecanismos de seguimiento, evaluación y observación pública de las licitaciones, contrataciones y concesiones que realicen; y
+III. Mecanismos de seguimiento, evaluación y observación pública de las licitaciones, contrataciones y concesiones que realicen; y
 
-La implementación de medidas de prevención y combate a la corrupción que se aprueben en los sistemas nacional o local anticorrupción.
+IV. La implementación de medidas de prevención y combate a la corrupción que se aprueben en los sistemas nacional o local anticorrupción.
 
 Para el diseño y planeación de los mismos, las Alcaldías deberán ajustarse al sistema local anticorrupción.
 

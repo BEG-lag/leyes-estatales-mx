@@ -29,9 +29,9 @@ Las disposiciones de esta ley son de orden público, de observancia general y ob
 
 Para los efectos de esta Ley, se consideran sujetos las personas físicas y morales siguientes:
 
-Residentes en México, con domicilio fiscal o establecimientos en el Estado, respecto de sus operaciones, actos, convenios o contratos, que sean objeto de los gravámenes que dispone la presente ley; y
+I. Residentes en México, con domicilio fiscal o establecimientos en el Estado, respecto de sus operaciones, actos, convenios o contratos, que sean objeto de los gravámenes que dispone la presente ley; y
 
-Los residentes en el extranjero que tengan un establecimiento permanente en el Estado, respecto de las operaciones, actos, convenios o contratos, atribuibles a dicho establecimiento permanente, que sean objeto de los gravámenes que establece esta ley, sin que se contravengan los convenios para evitar la doble tributación internacional.
+II. Los residentes en el extranjero que tengan un establecimiento permanente en el Estado, respecto de las operaciones, actos, convenios o contratos, atribuibles a dicho establecimiento permanente, que sean objeto de los gravámenes que establece esta ley, sin que se contravengan los convenios para evitar la doble tributación internacional.
 
 A falta de disposición expresa en esta ley, se tomarán en consideración las disposiciones fiscales vigentes en el Estado, los principios generales que deriven de dichos ordenamientos, los principios generales del derecho, la jurisprudencia, la costumbre y la equidad.
 
@@ -59,71 +59,71 @@ La Ley de Ingresos de cada municipio deberá sujetarse a las disposiciones fisca
 
 La Ley de Ingresos de los Municipios deberá circunscribirse a los siguientes conceptos.
 
-Impuestos:
+I. Impuestos:
 
-Sobre propiedad urbana, suburbana y rústica;
+a) Sobre propiedad urbana, suburbana y rústica;
 
-Sobre Adquisición de Inmuebles, ajustándose a los términos de la Coordinación Fiscal con la Federación;
+b) Sobre Adquisición de Inmuebles, ajustándose a los términos de la Coordinación Fiscal con la Federación;
 
-Sobre plusvalía y mejora de la propiedad particular; y
+c) Sobre plusvalía y mejora de la propiedad particular; y
 
-Sobre Espectáculos Públicos.
+d) Sobre Espectáculos Públicos.
 
-Derechos:
+II. Derechos:
 
-Por expedición de certificados, certificaciones, copias certificadas, búsqueda y cotejo de documentos;
+a) Por expedición de certificados, certificaciones, copias certificadas, búsqueda y cotejo de documentos;
 
-Servicios de planificación, urbanización, pavimentación y peritajes oficiales;
+b) Servicios de planificación, urbanización, pavimentación y peritajes oficiales;
 
-Servicio de panteones;
+c) Servicio de panteones;
 
-Servicio de Rastro;
+d) Servicio de Rastro;
 
-Estacionamiento de vehículos en la vía pública;
+e) Estacionamiento de vehículos en la vía pública;
 
-Uso de la vía pública por comerciantes ambulantes o con puestos fijos y semifijos;
+f) Uso de la vía pública por comerciantes ambulantes o con puestos fijos y semifijos;
 
-Servicio de alumbrado público;
+g) Servicio de alumbrado público;
 
-Servicios de limpieza, recolección y recepción de residuos sólidos no tóxicos; y
+h) Servicios de limpieza, recolección y recepción de residuos sólidos no tóxicos; y
 
-De cooperación para la ejecución de obras de interés público;
+i) De cooperación para la ejecución de obras de interés público;
 
-Por expedición de licencias, permisos o autorizaciones, para la colocación de anuncios y carteles o la realización de publicidad excepto los que se realicen por medio de la televisión, radio, periódicos y revistas.
+j) Por expedición de licencias, permisos o autorizaciones, para la colocación de anuncios y carteles o la realización de publicidad excepto los que se realicen por medio de la televisión, radio, periódicos y revistas.
 
-Los demás que la Legislatura Local determine a propuesta de los Ayuntamientos, siempre y cuando no se opongan a la coordinación en derechos pactada por el Estado con la Federación.
+k) Los demás que la Legislatura Local determine a propuesta de los Ayuntamientos, siempre y cuando no se opongan a la coordinación en derechos pactada por el Estado con la Federación.
 
 Los importes que se cobrarán por los derechos a que se refiere esta fracción serán autorizados, en su caso, por el Congreso a propuesta justificada de los Ayuntamientos, que considere el costo del servicio prestado.
 
-Productos: que son las contraprestaciones por los servicios que preste el Municipio en sus funciones de derecho privado, así como por el uso, aprovechamiento o enajenación de sus bienes del dominio privado.
+III. Productos: que son las contraprestaciones por los servicios que preste el Municipio en sus funciones de derecho privado, así como por el uso, aprovechamiento o enajenación de sus bienes del dominio privado.
 
 Los importes que se cobrarán por los productos a que se refiere esta fracción, serán determinados por los Ayuntamientos.
 
-Participaciones: que son los ingresos que por este concepto le corresponden, en los términos de esta Ley.
+IV. Participaciones: que son los ingresos que por este concepto le corresponden, en los términos de esta Ley.
 
-Aprovechamientos:
+V. Aprovechamientos:
 
-Donativos;
+a) Donativos;
 
-Reintegros, de acuerdo con los contratos o convenios que celebren los Ayuntamientos; y
+b) Reintegros, de acuerdo con los contratos o convenios que celebren los Ayuntamientos; y
 
-Reintegros con cargo al fisco del Estado o de otros Municipios.
+c) Reintegros con cargo al fisco del Estado o de otros Municipios.
 
-Accesorios:
+VI. Accesorios:
 
-Recargos, gastos de ejecución y cobranza por falta de pago oportuno de los impuestos y derechos; y
+a) Recargos, gastos de ejecución y cobranza por falta de pago oportuno de los impuestos y derechos; y
 
-Multas impuestas por las autoridades municipales.
+b) Multas impuestas por las autoridades municipales.
 
-Financiamientos: que son los créditos que obtienen los Municipios en los términos de la legislación vigente.
+VII. Financiamientos: que son los créditos que obtienen los Municipios en los términos de la legislación vigente.
 
-Aportaciones y Reasignaciones de Recursos Federales:
+VIII. Aportaciones y Reasignaciones de Recursos Federales:
 
-Aportaciones federales que les corresponden conforme a lo dispuesto en la Ley de Coordinación Fiscal; y
+a) Aportaciones federales que les corresponden conforme a lo dispuesto en la Ley de Coordinación Fiscal; y
 
-Reasignaciones del gasto derivadas del Presupuesto de Egresos de la Federación que se determinen por convenios o acuerdos.
+b) Reasignaciones del gasto derivadas del Presupuesto de Egresos de la Federación que se determinen por convenios o acuerdos.
 
-Otros ingresos que conforme a las disposiciones legales, convenios y acuerdos les correspondan.
+IX. Otros ingresos que conforme a las disposiciones legales, convenios y acuerdos les correspondan.
 
 ### Título II · DE LOS IMPUESTOS
 
@@ -133,21 +133,21 @@ Otros ingresos que conforme a las disposiciones legales, convenios y acuerdos le
 
 Son objeto de este impuesto, todos los actos, convenios o contratos de carácter civil, que se efectúen o surtan efectos dentro del Estado, por los siguientes conceptos:
 
-Enajenación de bienes muebles;
+I. Enajenación de bienes muebles;
 
-La adjudicación o dación en pago de bienes muebles; o
+II. La adjudicación o dación en pago de bienes muebles; o
 
-Cualquier otro de naturaleza análoga.
+III. Cualquier otro de naturaleza análoga.
 
 ###### Artículo 7.
 
 Se presume que se ha realizado un acto gravado por este impuesto dentro del Estado, cuando:
 
-El enajenante, cedente u otorgante, residen en el Estado;
+I. El enajenante, cedente u otorgante, residen en el Estado;
 
-El acto, convenio o contrato se celebre o surta sus efectos en el Estado, sin importar el domicilio de los bienes o contratantes o lugar donde se firme; y
+II. El acto, convenio o contrato se celebre o surta sus efectos en el Estado, sin importar el domicilio de los bienes o contratantes o lugar donde se firme; y
 
-Los bienes objeto del acto gravado se encuentren dentro del Estado.
+III. Los bienes objeto del acto gravado se encuentren dentro del Estado.
 
 ###### Artículo 8.
 
@@ -161,7 +161,7 @@ La base de este impuesto será:
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2013*
 
-Tratándose de vehículos, la base del impuesto se determinará de la siguiente manera:
+I. Tratándose de vehículos, la base del impuesto se determinará de la siguiente manera:
 
 Al valor total del vehículo se le aplicará el factor de actualización, mismo que se obtendrá dividiendo el índice nacional de precios al consumidor del mes inmediato anterior a aquél en que se efectúe el acto gravado por este impuesto, entre el citado índice correspondiente al mes de la adquisición del vehículo.
 
@@ -169,7 +169,7 @@ Al valor resultante de la operación señalada en el párrafo anterior, se le di
 
 Para los efectos de lo dispuesto en el presente artículo, se entiende como mes de adquisición, cuando se realice la enajenación por primera vez al consumidor por el fabricante, ensamblador o distribuidor.
 
-Tratándose de otros bienes muebles, el valor de la operación. Cuando este valor sea inferior al que rija en el mercado o no se tenga la documentación que acredite su valor, la Secretaría de Finanzas, podrá efectuar el avalúo de los bienes motivo del acto o convenio, objeto de este impuesto para efectos de determinar la base.
+II. Tratándose de otros bienes muebles, el valor de la operación. Cuando este valor sea inferior al que rija en el mercado o no se tenga la documentación que acredite su valor, la Secretaría de Finanzas, podrá efectuar el avalúo de los bienes motivo del acto o convenio, objeto de este impuesto para efectos de determinar la base.
 
 ###### Artículo 10.
 
@@ -199,45 +199,45 @@ Los sujetos habituales de este impuesto tendrán las siguientes obligaciones:
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-Solicitar su inscripción en el Registro de Contribuyentes de la Secretaría de Finanzas, utilizando al efecto las formas aprobadas. La Secretaría de Finanzas podrá de oficio inscribir a los contribuyentes cuando tenga a su disposición informes o documentos que demuestren que realizan actividades gravadas con este impuesto. Las sucursales u otras dependencias de la matriz deberán inscribirse por separado;
+I. Solicitar su inscripción en el Registro de Contribuyentes de la Secretaría de Finanzas, utilizando al efecto las formas aprobadas. La Secretaría de Finanzas podrá de oficio inscribir a los contribuyentes cuando tenga a su disposición informes o documentos que demuestren que realizan actividades gravadas con este impuesto. Las sucursales u otras dependencias de la matriz deberán inscribirse por separado;
 
-Presentar declaración en las oficinas autorizadas, junto con la documentación o contratos de este impuesto;
+II. Presentar declaración en las oficinas autorizadas, junto con la documentación o contratos de este impuesto;
 
-Conservar a disposición de las autoridades fiscales y exhibir cuando se les solicite, la documentación comprobatoria de las operaciones realizadas y del pago del impuesto; y
+III. Conservar a disposición de las autoridades fiscales y exhibir cuando se les solicite, la documentación comprobatoria de las operaciones realizadas y del pago del impuesto; y
 
-Permitir y facilitar a las autoridades fiscales, el acceso e inspección que se requiera para comprobar los datos e información presentada.
+IV. Permitir y facilitar a las autoridades fiscales, el acceso e inspección que se requiera para comprobar los datos e información presentada.
 
 ###### Artículo 14.
 
 Tienen responsabilidad solidaria para el pago del impuesto:
 
-Quien celebre con el sujeto directamente obligado al pago del impuesto, cualesquiera de los actos, convenios o contratos, objeto de éste; y
+I. Quien celebre con el sujeto directamente obligado al pago del impuesto, cualesquiera de los actos, convenios o contratos, objeto de éste; y
 
-Los Notarios o Fedatarios Públicos, cuando intervengan en actos, convenios o contratos que causen este impuesto y no se cercioren o asienten que tuvieron a la vista y dieron fe del pago correspondiente.
+II. Los Notarios o Fedatarios Públicos, cuando intervengan en actos, convenios o contratos que causen este impuesto y no se cercioren o asienten que tuvieron a la vista y dieron fe del pago correspondiente.
 
 Los responsables solidarios estarán obligados a retener y enterar el impuesto, en los siguientes casos:
 
-Cuando el enajenante, cedente, u otorgante resida fuera del Estado; y
+a) Cuando el enajenante, cedente, u otorgante resida fuera del Estado; y
 
-Cuando el adquiriente, cesionario o beneficiario, no se cerciore del pago del impuesto.
+b) Cuando el adquiriente, cesionario o beneficiario, no se cerciore del pago del impuesto.
 
 ###### Artículo 15.
 
 Se exime del pago de este impuesto:
 
-Los actos, convenios o contratos de carácter civil, si se causa y se paga por dichos conceptos el Impuesto al Valor Agregado;
+a) Los actos, convenios o contratos de carácter civil, si se causa y se paga por dichos conceptos el Impuesto al Valor Agregado;
 
-La donación y la transmisión por herencia realizada entre los cónyuges o sus ascendientes y descendientes en línea recta;
+b) La donación y la transmisión por herencia realizada entre los cónyuges o sus ascendientes y descendientes en línea recta;
 
-La aportación de bienes a una sociedad o asociación;
+c) La aportación de bienes a una sociedad o asociación;
 
-La transmisión de bienes entre dependencias y organismos públicos descentralizados del Gobierno del Estado de Tamaulipas;
+d) La transmisión de bienes entre dependencias y organismos públicos descentralizados del Gobierno del Estado de Tamaulipas;
 
-La donación de bienes a instituciones de asistencia social con reconocimiento oficial, así como a Dependencias y Organismos Públicos Descentralizados del Gobierno del Estado de Tamaulipas;
+e) La donación de bienes a instituciones de asistencia social con reconocimiento oficial, así como a Dependencias y Organismos Públicos Descentralizados del Gobierno del Estado de Tamaulipas;
 
-En un 50 por ciento, la enajenación de bienes muebles efectuada por los adultos mayores, así como por los jubilados y pensionados domiciliados en el Estado; y
+f) En un 50 por ciento, la enajenación de bienes muebles efectuada por los adultos mayores, así como por los jubilados y pensionados domiciliados en el Estado; y
 
-La enajenación de vehículos efectuada por personas domiciliadas en el Estado, cuyo modelo sea de veinte o más años, anteriores al de aplicación de esta ley.
+g) La enajenación de vehículos efectuada por personas domiciliadas en el Estado, cuyo modelo sea de veinte o más años, anteriores al de aplicación de esta ley.
 
 #### Capítulo II · DEL IMPUESTO SOBRE JUEGOS PERMITIDOS
 
@@ -249,13 +249,13 @@ Están obligados al pago del impuesto sobre juegos permitidos, las personas fís
 
 *REFORMADA, P.O. 22 DE NOVIEMBRE DE 2018*
 
-Que organicen o celebren rifas, sorteos, loterías, y concursos de toda clase, aun cuando por dichos eventos no se cobre la cantidad alguna que represente el derecho de participar en los mismos, exceptuando los que se obsequien para promover la venta de bienes y la prestación de servicios. No se consideran incluidos en los concursos los torneos en los que únicamente participen deportistas no profesionales;
+I. Que organicen o celebren rifas, sorteos, loterías, y concursos de toda clase, aun cuando por dichos eventos no se cobre la cantidad alguna que represente el derecho de participar en los mismos, exceptuando los que se obsequien para promover la venta de bienes y la prestación de servicios. No se consideran incluidos en los concursos los torneos en los que únicamente participen deportistas no profesionales;
 
-Que obtengan ingresos o premios derivados o relacionados con las actividades a que se refiere la fracción anterior, incluyendo las participaciones de bolsas formadas con el importe de las inscripciones o cuotas que se distribuyan en función del resultado de las propias actividades.
+II. Que obtengan ingresos o premios derivados o relacionados con las actividades a que se refiere la fracción anterior, incluyendo las participaciones de bolsas formadas con el importe de las inscripciones o cuotas que se distribuyan en función del resultado de las propias actividades.
 
 No se considera como ingreso o premio el reintegro correspondiente al billete que permitió participar en loterías;
 
-Que organicen o celebren las actividades a que se refiere la fracción I de este artículo u obtenga los premios derivados de las mismas, independientemente del lugar donde se realice el evento.
+III. Que organicen o celebren las actividades a que se refiere la fracción I de este artículo u obtenga los premios derivados de las mismas, independientemente del lugar donde se realice el evento.
 
 Las personas o instituciones que organicen o celebren los eventos señalados en la fracción I y III de éste artículo, les deberán retener el impuesto que se cause.
 
@@ -267,7 +267,7 @@ Para determinar la base del impuesto se tomarán en cuenta las siguientes dispos
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 22 DE NOVIEMBRE DE 2018*
 
-Para los sujetos de este impuesto que organicen o celebren loterías, rifas, sorteos, o concursos de toda clase, se considera el valor total de la emisión de los boletos, billetes, contraseñas o cualquier otro comprobante que permita participar en cualquiera de los eventos objeto de este impuesto, disminuyendo aquellos no enajenados y que no participen en la posibilidad de obtener premios.
+I. Para los sujetos de este impuesto que organicen o celebren loterías, rifas, sorteos, o concursos de toda clase, se considera el valor total de la emisión de los boletos, billetes, contraseñas o cualquier otro comprobante que permita participar en cualquiera de los eventos objeto de este impuesto, disminuyendo aquellos no enajenados y que no participen en la posibilidad de obtener premios.
 
 Para los sujetos de este impuesto que realicen las actividades señaladas en el párrafo anterior fuera del territorio del Estado, se considerará únicamente el valor de los boletos, billetes, contraseñas y cualquier otro comprobante que se hayan vendido dentro del Estado;
 
@@ -275,7 +275,7 @@ Cuando los comprobantes que permitan participar en cualquiera de los eventos obj
 
 Cuando los boletos se distribuyan en varias entidades federativas, para determinar la base se considerará la proporción que representen los boletos o cualquier tipo de comprobantes distribuidos en el Estado del total que los mismos se emitan.
 
-Para los sujetos en este impuesto que obtengan los ingresos o premios entregados o cobrados en el territorio del Estado, será el valor determinado o determinable que se obtenga.
+II. Para los sujetos en este impuesto que obtengan los ingresos o premios entregados o cobrados en el territorio del Estado, será el valor determinado o determinable que se obtenga.
 
 Tratándose de premios en especie, será base del impuesto el valor con el que se promocione cada uno de los premios, o en su defecto, el valor de su facturación, siempre y cuando dichos valores coincidan con el valor de mercado de artículos idénticos o semejantes al momento de su causación.
 
@@ -289,9 +289,9 @@ El pago de este impuesto no libera de la obligación de obtener los permisos o a
 
 Para efectuar el cálculo de este impuesto se estará a las siguientes reglas:
 
-Se aplicará una tasa del 6 por ciento a la base gravable contemplada en la fracción I del artículo 17; y
+I. Se aplicará una tasa del 6 por ciento a la base gravable contemplada en la fracción I del artículo 17; y
 
-Se aplicará una tasa del 6 por ciento a la base gravable contemplada en la fracción II del artículo 17.
+II. Se aplicará una tasa del 6 por ciento a la base gravable contemplada en la fracción II del artículo 17.
 
 ###### Artículo 20.
 
@@ -313,23 +313,23 @@ Tratándose de los organizadores eventuales, se pagará el día siguiente a aque
 
 Quienes organicen o celebren rifas, sorteos, loterías, y concursos de toda clase tendrán las siguientes obligaciones:
 
-Tratándose de organizadores habituales:
+I. Tratándose de organizadores habituales:
 
-Solicitar su inscripción en el Registro de contribuyentes de la Secretaría de Finanzas del Estado, utilizando para el efecto las formas aprobadas; las personas morales estarán obligadas a entregar una copia del acta o documento constitutivo.
+a) Solicitar su inscripción en el Registro de contribuyentes de la Secretaría de Finanzas del Estado, utilizando para el efecto las formas aprobadas; las personas morales estarán obligadas a entregar una copia del acta o documento constitutivo.
 
 La Secretaría de Finanzas del Estado podrá inscribir de oficio a los contribuyentes cuando tenga a su disposición informes o documentos que demuestren que realizan actividades gravadas con este impuesto;
 
-Retener el impuesto que corresponda a los premios pagados o entregados y enterarlo, en las oficinas autorizadas mediante las formas aprobadas dentro de los primeros quince días del mes inmediato posterior al de su causación;
+b) Retener el impuesto que corresponda a los premios pagados o entregados y enterarlo, en las oficinas autorizadas mediante las formas aprobadas dentro de los primeros quince días del mes inmediato posterior al de su causación;
 
-Proporcionar al interesado, constancia de retención del impuesto cuando así lo solicite la persona que obtenga el premio;
+c) Proporcionar al interesado, constancia de retención del impuesto cuando así lo solicite la persona que obtenga el premio;
 
-Presentar declaraciones mensualmente en las oficinas autorizadas mediante las formas aprobadas, en las que se incluirán el impuesto retenido y en su caso, el que corresponda por su propia actividad;
+d) Presentar declaraciones mensualmente en las oficinas autorizadas mediante las formas aprobadas, en las que se incluirán el impuesto retenido y en su caso, el que corresponda por su propia actividad;
 
-Cuando los sujetos realicen eventos en varios establecimientos acumularán la información de todos ellos en la declaración que corresponda a su domicilio fiscal en el Estado;
+e) Cuando los sujetos realicen eventos en varios establecimientos acumularán la información de todos ellos en la declaración que corresponda a su domicilio fiscal en el Estado;
 
 *REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 17 DE DICIEMBRE DE 2020*
 
-Presentar a más tardar cinco días hábiles antes de la celebración de la rifa, sorteo, lotería o concurso de que se trate, sin contar el día de la presentación del aviso ni el día en que se lleve a cabo la actividad, un aviso mediante las formas aprobadas, a través del cual deberán informar lo siguiente:
+f). Presentar a más tardar cinco días hábiles antes de la celebración de la rifa, sorteo, lotería o concurso de que se trate, sin contar el día de la presentación del aviso ni el día en que se lleve a cabo la actividad, un aviso mediante las formas aprobadas, a través del cual deberán informar lo siguiente:
 
 1\. La descripción y el valor de los premios, así como el precio y la cantidad de los boletos, billetes, contraseñas o cualquier otro tipo de comprobante que se pretendan entregar a los participantes.
 
@@ -339,17 +339,17 @@ Presentar a más tardar cinco días hábiles antes de la celebración de la rifa
 
 4\. El método de comercialización de la actividad en el Estado de Tamaulipas.
 
-Conservar a disposición de las autoridades fiscales y exhibir cuando se les solicite, la documentación comprobatoria de los eventos realizados y del pago del impuesto que corresponda;
+g) Conservar a disposición de las autoridades fiscales y exhibir cuando se les solicite, la documentación comprobatoria de los eventos realizados y del pago del impuesto que corresponda;
 
-Si los premios ofrecidos consisten en bienes distintos de dinero, señalarán en moneda nacional el valor de los mismos;
+h) Si los premios ofrecidos consisten en bienes distintos de dinero, señalarán en moneda nacional el valor de los mismos;
 
-Tratándose de organizadores eventuales tendrán las obligaciones señaladas en los incisos c), f), g) y h) de la fracción anterior, además de las siguientes:
+II. Tratándose de organizadores eventuales tendrán las obligaciones señaladas en los incisos c), f), g) y h) de la fracción anterior, además de las siguientes:
 
-Retener el impuesto que corresponda a los premios y enterarlo en las oficinas autorizadas mediante las formas aprobadas, el día siguiente hábil al de su causación;
+a) Retener el impuesto que corresponda a los premios y enterarlo en las oficinas autorizadas mediante las formas aprobadas, el día siguiente hábil al de su causación;
 
-Garantizar el interés fiscal por el importe estimado de los impuestos que se puedan causar. Para este efecto el jefe de la Oficina Fiscal fijará bajo su responsabilidad, el importe de la garantía; y
+b) Garantizar el interés fiscal por el importe estimado de los impuestos que se puedan causar. Para este efecto el jefe de la Oficina Fiscal fijará bajo su responsabilidad, el importe de la garantía; y
 
-Presentar declaración el día siguiente hábil al de la realización ó celebración de la actividad gravada.
+c) Presentar declaración el día siguiente hábil al de la realización ó celebración de la actividad gravada.
 
 ###### Artículo 23.
 
@@ -375,9 +375,9 @@ Será objeto del impuesto sobre juegos con cruce de apuestas, las percepciones q
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2020*
 
-Las personas físicas o morales que, en el Estado, operen establecimientos en los que se realicen juegos con cruce o captación de apuestas incluidos sorteos, independientemente de la denominación que se les dé, así como apuestas remotas para eventos o competencias deportivas, conforme a lo dispuesto por la Ley Federal de Juegos y Sorteos y su Reglamento, quienes estarán obligadas a pagar el impuesto sobre juegos con cruce de apuestas a una tasa del seis por ciento sobre la base gravable del mismo; y
+I. Las personas físicas o morales que, en el Estado, operen establecimientos en los que se realicen juegos con cruce o captación de apuestas incluidos sorteos, independientemente de la denominación que se les dé, así como apuestas remotas para eventos o competencias deportivas, conforme a lo dispuesto por la Ley Federal de Juegos y Sorteos y su Reglamento, quienes estarán obligadas a pagar el impuesto sobre juegos con cruce de apuestas a una tasa del seis por ciento sobre la base gravable del mismo; y
 
-Quienes obtengan ingresos o premios como consecuencia de participar en juegos con cruce o captación de apuestas, los que estarán obligados a pagar el impuesto sobre juegos con cruce de apuestas a una tasa del seis por ciento sobre la base gravable del mismo.
+II. Quienes obtengan ingresos o premios como consecuencia de participar en juegos con cruce o captación de apuestas, los que estarán obligados a pagar el impuesto sobre juegos con cruce de apuestas a una tasa del seis por ciento sobre la base gravable del mismo.
 
 ###### Artículo 24 Ter.
 
@@ -385,19 +385,19 @@ Quienes obtengan ingresos o premios como consecuencia de participar en juegos co
 
 Para determinar la base del impuesto conforme al artículo precedente, se tomarán en cuenta las siguientes disposiciones:
 
-Para efectos de la fracción I del artículo precedente:
+I. Para efectos de la fracción I del artículo precedente:
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2020*
 
-\- Por juegos con cruce o captación de apuestas incluidos sorteos, se entienden todos aquellos juegos, independientemente del nombre con el que se les designe, en los que se apuesta. También se entiende por juegos con cruce o captación de apuestas, incluidos sorteos, todos aquellos juegos en los que el premio se obtenga por la destreza del participante en el uso de máquinas que en su funcionamiento utilicen imágenes visuales electrónicas y con independencia de que en alguna etapa de su desarrollo intervenga el azar, incluidos aquellos en que el participante deba estar presente en el desarrollo de la actividad o como espectador, así como en los casos en que el operador se encuentre fuera de la entidad, en los casos de juegos con cruce o captación de apuestas remotas, y para eventos o competencias deportivas;
+a). - Por juegos con cruce o captación de apuestas incluidos sorteos, se entienden todos aquellos juegos, independientemente del nombre con el que se les designe, en los que se apuesta. También se entiende por juegos con cruce o captación de apuestas, incluidos sorteos, todos aquellos juegos en los que el premio se obtenga por la destreza del participante en el uso de máquinas que en su funcionamiento utilicen imágenes visuales electrónicas y con independencia de que en alguna etapa de su desarrollo intervenga el azar, incluidos aquellos en que el participante deba estar presente en el desarrollo de la actividad o como espectador, así como en los casos en que el operador se encuentre fuera de la entidad, en los casos de juegos con cruce o captación de apuestas remotas, y para eventos o competencias deportivas;
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2020*
 
-\- En los juegos con cruce o captación de apuestas incluidos sorteos se tomará como base gravable el monto total apostado por los participantes, deduciéndose de dicha cantidad únicamente el valor de los premios efectivamente pagados o entregados, y las cantidades efectivamente devueltas a los participantes, siempre que las devoluciones se encuentren debidamente registradas en cada uno de los sistemas de cómputo a que se refiere la fracción II del artículo 24 Quater de esta ley. Cuando el premio incluya la devolución de la cantidad efectivamente percibida del participante como apuesta, dicho concepto se disminuirá únicamente como premio;
+b). - En los juegos con cruce o captación de apuestas incluidos sorteos se tomará como base gravable el monto total apostado por los participantes, deduciéndose de dicha cantidad únicamente el valor de los premios efectivamente pagados o entregados, y las cantidades efectivamente devueltas a los participantes, siempre que las devoluciones se encuentren debidamente registradas en cada uno de los sistemas de cómputo a que se refiere la fracción II del artículo 24 Quater de esta ley. Cuando el premio incluya la devolución de la cantidad efectivamente percibida del participante como apuesta, dicho concepto se disminuirá únicamente como premio;
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2020*
 
-\- Por apuesta para participar en juegos con cruce o captación de apuestas incluidos sorteos, así como las apuestas remotas para eventos o competencias deportivas, se entienden la acción de arriesgar cantidades de dinero por los participantes en dichas actividades y que son entregadas a los operadores de los establecimientos para el acceso y utilización de máquinas o instalaciones relacionados con los juegos con apuestas y sorteos, incluida toda recarga adicional que se realice mediante cualquier tipo de dispositivo que permita participar en los juegos con apuestas, con la posibilidad de obtener o ganar un premio, cuyo monto, sumado a la cantidad arriesgada deberá de ser superior a ésta. Todas las cantidades que se entreguen al operador del establecimiento se considerarán el monto que se fija como apuesta, y no podrá presentarse en ninguna forma distinta a la descrita, ni tener ningún destino diferente sino el participar en los juegos con cruce o captación de apuestas.
+c). - Por apuesta para participar en juegos con cruce o captación de apuestas incluidos sorteos, así como las apuestas remotas para eventos o competencias deportivas, se entienden la acción de arriesgar cantidades de dinero por los participantes en dichas actividades y que son entregadas a los operadores de los establecimientos para el acceso y utilización de máquinas o instalaciones relacionados con los juegos con apuestas y sorteos, incluida toda recarga adicional que se realice mediante cualquier tipo de dispositivo que permita participar en los juegos con apuestas, con la posibilidad de obtener o ganar un premio, cuyo monto, sumado a la cantidad arriesgada deberá de ser superior a ésta. Todas las cantidades que se entreguen al operador del establecimiento se considerarán el monto que se fija como apuesta, y no podrá presentarse en ninguna forma distinta a la descrita, ni tener ningún destino diferente sino el participar en los juegos con cruce o captación de apuestas.
 
 El monto total apostado por los participantes incluirá en todo momento el efectivo percibido por el operador en los términos que indican los párrafos que anteceden, así como cualquier otra cantidad o beneficio que se otorgue a los participantes con fines promocionales, con independencia de la denominación que se les dé (tales como bonos, promociones, descuentos, gratificaciones, membresías, acceso a las instalaciones), en virtud de que dichos conceptos también pueden ser apostados por los participantes.
 
@@ -405,11 +405,11 @@ El impuesto se causará en el momento en que los participantes entreguen por cua
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2020*
 
-\- Las cantidades o beneficios que los contribuyentes otorguen a los participantes con fines promocionales, con independencia de la denominación que se les dé (tales como bonos, promociones, descuentos, gratificaciones, membresías, acceso a las instalaciones), ya sea que el beneficio otorgado se estime en dinero o en cualquier otro tipo de unidad de medida empleada para participar en los juegos, así sea dicha unidad de medida de desarrollo propio del establecimiento, no serán deducibles de la base gravable, y en consecuencia no se podrá disminuir del monto total apostado por los participantes para el cálculo del impuesto.
+d). - Las cantidades o beneficios que los contribuyentes otorguen a los participantes con fines promocionales, con independencia de la denominación que se les dé (tales como bonos, promociones, descuentos, gratificaciones, membresías, acceso a las instalaciones), ya sea que el beneficio otorgado se estime en dinero o en cualquier otro tipo de unidad de medida empleada para participar en los juegos, así sea dicha unidad de medida de desarrollo propio del establecimiento, no serán deducibles de la base gravable, y en consecuencia no se podrá disminuir del monto total apostado por los participantes para el cálculo del impuesto.
 
-Para efectos de la fracción II del artículo precedente:
+II. Para efectos de la fracción II del artículo precedente:
 
-\- Para los sujetos a este impuesto que obtengan los ingresos o premios entregados o cobrados en el territorio del Estado, la base gravable será el valor determinado o determinable que obtenga de ingresos o premios como consecuencia de participar en juegos con cruce o captación de apuestas; y
+a). - Para los sujetos a este impuesto que obtengan los ingresos o premios entregados o cobrados en el territorio del Estado, la base gravable será el valor determinado o determinable que obtenga de ingresos o premios como consecuencia de participar en juegos con cruce o captación de apuestas; y
 
 *ADICIONADO, P.O. 17 DE DICIEMBRE DE 2020*
 
@@ -421,13 +421,13 @@ Para efecto de determinar el valor de los ingresos o premios que los sujetos del
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2020*
 
-\- Tratándose de las personas que obtengan premios, el impuesto se causará en el momento que los mismos les sean pagados o entregados por los operadores de los establecimientos en los que se realicen juegos con cruce o captación de apuestas incluidos sorteos, independientemente de la denominación que se les dé, así como apuestas remotas para eventos o competencias deportivas.
+b). - Tratándose de las personas que obtengan premios, el impuesto se causará en el momento que los mismos les sean pagados o entregados por los operadores de los establecimientos en los que se realicen juegos con cruce o captación de apuestas incluidos sorteos, independientemente de la denominación que se les dé, así como apuestas remotas para eventos o competencias deportivas.
 
 *ADICIONADO, P.O. 17 DE DICIEMBRE DE 2020*
 
 Se considerará que los premios son pagados a los sujetos del impuesto cuando éstos realicen un retiro, que en términos del inciso que antecede, deberá ser total.
 
-Las personas físicas o morales que se actualicen en la hipótesis prevista en la fracción I del artículo 24 Bis de esta Ley, estarán obligados a enterar el importe del impuesto sobre juegos con cruce de apuestas mensualmente, a más tardar el día quince del mes siguiente y en caso de que este último sea inhábil, el día hábil siguiente. El mismo plazo será aplicable para el entero de las retenciones que efectúen del impuesto sobre juegos con cruce de apuestas causado conforme a la fracción II del artículo 24 Bis de esta Ley.
+III. Las personas físicas o morales que se actualicen en la hipótesis prevista en la fracción I del artículo 24 Bis de esta Ley, estarán obligados a enterar el importe del impuesto sobre juegos con cruce de apuestas mensualmente, a más tardar el día quince del mes siguiente y en caso de que este último sea inhábil, el día hábil siguiente. El mismo plazo será aplicable para el entero de las retenciones que efectúen del impuesto sobre juegos con cruce de apuestas causado conforme a la fracción II del artículo 24 Bis de esta Ley.
 
 ###### Artículo 24 Quater.
 
@@ -437,17 +437,17 @@ Las personas físicas o morales que operen establecimientos en el Estado en los 
 
 *ADICIONADA, P.O. 22 DE NOVIEMBRE DE 2018*
 
-Entregar a la Secretaría de Finanzas junto a la declaración de impuestos mensual, reporte de identificación de los participantes en los juegos de apuestas y sorteos que ingresen cantidades mensuales superiores a los doscientos cincuenta mil pesos, así como aquellos que obtengan las mismas cantidades como resultado de premios obtenidos por participar en la actividad;
+I. Entregar a la Secretaría de Finanzas junto a la declaración de impuestos mensual, reporte de identificación de los participantes en los juegos de apuestas y sorteos que ingresen cantidades mensuales superiores a los doscientos cincuenta mil pesos, así como aquellos que obtengan las mismas cantidades como resultado de premios obtenidos por participar en la actividad;
 
 *REFORMADA [N. DE E. CON SUS INCISOS Y PÁRRAFOS], P.O. 17 DE DICIEMBRE DE 2020*
 
-Llevar los sistemas de cómputo siguientes:
+II. Llevar los sistemas de cómputo siguientes:
 
-\- Sistema central de apuestas en el que se registren y totalicen las transacciones efectuadas con motivo de los juegos con cruce o captación de apuestas o sorteos que se realicen.
+a). - Sistema central de apuestas en el que se registren y totalicen las transacciones efectuadas con motivo de los juegos con cruce o captación de apuestas o sorteos que se realicen.
 
-\- Sistema de caja y control de efectivo en el que se registren cada una de las cantidades efectivamente percibidas de los participantes por concepto de apuestas, las cantidades otorgadas a los participantes con fines promocionales, con independencia de la denominación que se les dé, y las cantidades entregadas a los participantes por concepto de premios y de devoluciones.
+b). - Sistema de caja y control de efectivo en el que se registren cada una de las cantidades efectivamente percibidas de los participantes por concepto de apuestas, las cantidades otorgadas a los participantes con fines promocionales, con independencia de la denominación que se les dé, y las cantidades entregadas a los participantes por concepto de premios y de devoluciones.
 
-\- Un Sistema de Cómputo mediante el cual se proporcione a la Secretaría de Finanzas, en forma permanente, continuada e ininterrumpida, la información de los sistemas de cómputo mencionados en los incisos a) y b) que anteceden, mismo que deberá contar con las características técnicas, de seguridad y requerimientos de información que establezca la Secretaría de Finanzas a través de las reglas de carácter general que al efecto emita, y ser contratado a un proveedor que reúna los requisitos técnicos que establezca la Secretaría de Finanzas.
+c). - Un Sistema de Cómputo mediante el cual se proporcione a la Secretaría de Finanzas, en forma permanente, continuada e ininterrumpida, la información de los sistemas de cómputo mencionados en los incisos a) y b) que anteceden, mismo que deberá contar con las características técnicas, de seguridad y requerimientos de información que establezca la Secretaría de Finanzas a través de las reglas de carácter general que al efecto emita, y ser contratado a un proveedor que reúna los requisitos técnicos que establezca la Secretaría de Finanzas.
 
 Los contribuyentes deberán configurar el Sistema de Cómputo para compartir o proporcionar la información que permita el acceso a la Secretaría de Finanzas, y proporcionar a ésta las herramientas tecnológicas, de conectividad y seguridad necesarias para efectivamente permitir y garantizar a la Secretaría de Finanzas dicho acceso. Los contribuyentes también deberán proporcionar a la Secretaría las herramientas tecnológicas, de conectividad y seguridad necesarias para acceder, en un modo solo lectura, a la información del Sistema de Cómputo para compartir la información a través de dispositivos móviles, fijos y/o remotos.
 
@@ -461,31 +461,31 @@ En todo establecimiento en el que se realicen los juegos a que se refiere este a
 
 *ADICIONADA, P.O. 22 DE NOVIEMBRE DE 2018*
 
-Entregar a la Secretaría de Finanzas los estados financieros trimestrales y anuales, dentro de los 20 días hábiles posteriores al cierre del trimestre y dentro de los seis meses posteriores al cierre del año fiscal a reportar, respectivamente;
+III. Entregar a la Secretaría de Finanzas los estados financieros trimestrales y anuales, dentro de los 20 días hábiles posteriores al cierre del trimestre y dentro de los seis meses posteriores al cierre del año fiscal a reportar, respectivamente;
 
 *ADICIONADA, P.O. 22 DE NOVIEMBRE DE 2018*
 
-Integrar y enterar mensualmente a la Secretaría de Finanzas, un reporte que contenga información estadística de clientes registrados;
+IV. Integrar y enterar mensualmente a la Secretaría de Finanzas, un reporte que contenga información estadística de clientes registrados;
 
 *ADICIONADA, P.O. 22 DE NOVIEMBRE DE 2018*
 
-Informar a la Secretaría de Finanzas sobre la enajenación de las acciones o partes sociales representativas de su capital social o la modificación del porcentaje de participación de sus socios o accionistas personas físicas o morales o los accionistas de éstas hasta el último beneficiario, así como cualquier modificación a sus estatutos sociales. La presente disposición es aplicable a cualquier cambio en la composición accionaria del permisionario o de los accionistas o socios de éste, sea que se realice mediante capitalizaciones, disminuciones de capital, escisiones, fusiones u otra práctica corporativa en la que medien otras sociedades entre la permisionaria, accionistas, socios, últimos beneficiarios, salvo que se trate de operaciones efectuadas a través de bolsa de valores, en la que la transacción no implique un cambio de control en el permisionario;
+V. Informar a la Secretaría de Finanzas sobre la enajenación de las acciones o partes sociales representativas de su capital social o la modificación del porcentaje de participación de sus socios o accionistas personas físicas o morales o los accionistas de éstas hasta el último beneficiario, así como cualquier modificación a sus estatutos sociales. La presente disposición es aplicable a cualquier cambio en la composición accionaria del permisionario o de los accionistas o socios de éste, sea que se realice mediante capitalizaciones, disminuciones de capital, escisiones, fusiones u otra práctica corporativa en la que medien otras sociedades entre la permisionaria, accionistas, socios, últimos beneficiarios, salvo que se trate de operaciones efectuadas a través de bolsa de valores, en la que la transacción no implique un cambio de control en el permisionario;
 
 *ADICIONADA, P.O. 22 DE NOVIEMBRE DE 2018*
 
-Retener el impuesto sobre juegos con cruce de apuestas causado conforme a la fracción II del artículo 24 Bis de esta Ley, para su posterior entero conforme a la fracción III del artículo 24 Ter de esta Ley.
+VI. Retener el impuesto sobre juegos con cruce de apuestas causado conforme a la fracción II del artículo 24 Bis de esta Ley, para su posterior entero conforme a la fracción III del artículo 24 Ter de esta Ley.
 
 *REFORMADA [N. DE E. CON SUS INCISOS Y PÁRRAFOS], P.O. 17 DE DICIEMBRE DE 2020*
 
-Realizar la inscripción de las máquinas, equipos, terminales electrónicas, y en general cualquier artefacto empleado directamente en el desarrollo de la actividad en el Registro Estatal de Máquinas, Equipos y Terminales Electrónicas utilizadas para el Cruce de Apuestas, así como permitir la revisión y supervisión periódica de los mismos por la autoridad.
+VII. Realizar la inscripción de las máquinas, equipos, terminales electrónicas, y en general cualquier artefacto empleado directamente en el desarrollo de la actividad en el Registro Estatal de Máquinas, Equipos y Terminales Electrónicas utilizadas para el Cruce de Apuestas, así como permitir la revisión y supervisión periódica de los mismos por la autoridad.
 
 Para todo efecto legal, se considerarán como máquinas, equipos y terminales electrónicas a que se refiere este capítulo, todos los equipos, terminales electrónicas, artefactos o dispositivos de cualquier naturaleza, incluyendo los equipos de cómputo conformados por pantalla táctil, pantalla, teclado, ratón y/o botones, o cualquier combinación de los elementos anteriores, a través de los cuales el usuario, sujeto al azar, a la destreza o a una combinación de ambas, realiza una apuesta, mediante la inserción de un billete, moneda, ficha o cualquier dispositivo semejante, o a través de medios magnéticos, con la finalidad de obtener un premio, con independencia de que la operación de juego sea hecha en la máquina misma, o sea conectada a través de redes locales o internet a uno o más servidores locales o en el extranjero. También se considerarán como máquinas, equipos y terminales electrónicas a que se refiere este capítulo todos aquellos equipos, terminales electrónicas, artefactos o dispositivos de cualquier naturaleza que permitan, directamente o a través de un tercero, realizar apuestas remotas en eventos o competencias deportivas.
 
 Al inscribirse las máquinas, equipos, terminales electrónicas o artefactos empleados en el desarrollo de la actividad, cada uno de éstos deberá ser marcada con dos engomados de seguridad que contengan los folios de identificación y código de barras bidimensional correspondiente, los cuales serán aplicados de la siguiente manera:
 
-\- Un engomado de seguridad colocado de modo que abarque parcialmente a la placa de identificación de marca, modelo y número de serie colocada por el fabricante, y parcialmente a la estructura del objeto, sobre la cual se encuentre montada la placa de identificación referida; y
+a). - Un engomado de seguridad colocado de modo que abarque parcialmente a la placa de identificación de marca, modelo y número de serie colocada por el fabricante, y parcialmente a la estructura del objeto, sobre la cual se encuentre montada la placa de identificación referida; y
 
-\- Otro engomado de seguridad colocado sobre la placa base, también conocida como tarjeta madre, al interior del artefacto.
+b). - Otro engomado de seguridad colocado sobre la placa base, también conocida como tarjeta madre, al interior del artefacto.
 
 Queda prohibido reproducir, desprender, modificar, mover, remover y/o destruir total o parcialmente, así como alterar de cualquier modo, los engomados de seguridad a que se refiere la presente fracción, así como sus códigos de barras bidimensionales.
 
@@ -503,11 +503,11 @@ Cuando en el desarrollo de los juegos con cruce o captación de apuestas se util
 
 *ADICIONADA, P.O. 17 DE DICIEMBRE DE 2020*
 
-Cuando un contribuyente pretenda otorgar cantidades o beneficios a los participantes con fines promocionales, con independencia de la denominación que se les dé, deberán presentar a más tardar el último día hábil de cada mes, un aviso ante la Secretaría de Finanzas de conformidad con las formas aprobadas para tal efecto, a través del cual informarán a ésta las condiciones generales bajo las cuales se otorgarán las cantidades o beneficios referidos durante el mes calendario siguiente; y,
+VIII. Cuando un contribuyente pretenda otorgar cantidades o beneficios a los participantes con fines promocionales, con independencia de la denominación que se les dé, deberán presentar a más tardar el último día hábil de cada mes, un aviso ante la Secretaría de Finanzas de conformidad con las formas aprobadas para tal efecto, a través del cual informarán a ésta las condiciones generales bajo las cuales se otorgarán las cantidades o beneficios referidos durante el mes calendario siguiente; y,
 
 *ADICIONADA, P.O. 17 DE DICIEMBRE DE 2020*
 
-Cuando un contribuyente otorgue cantidades o beneficios a uno o más participantes con fines promocionales, con independencia de la denominación que se les dé, deberá presentar ante la Secretaría de Finanzas, junto a la declaración de impuestos mensual, un aviso de conformidad con las formas aprobadas para tal efecto, a través del cual informen las cantidades que por concepto de promociones hayan entregado a los participantes, y en su caso, su equivalencia en pesos.
+IX. Cuando un contribuyente otorgue cantidades o beneficios a uno o más participantes con fines promocionales, con independencia de la denominación que se les dé, deberá presentar ante la Secretaría de Finanzas, junto a la declaración de impuestos mensual, un aviso de conformidad con las formas aprobadas para tal efecto, a través del cual informen las cantidades que por concepto de promociones hayan entregado a los participantes, y en su caso, su equivalencia en pesos.
 
 Sin perjuicio de la aplicación de las sanciones que correspondan, el incumplimiento a cualquiera de las obligaciones que establece este artículo conllevará la clausura del establecimiento, salvo cuando se deba a fallas en los sistemas de cómputo, cuyas causas no sean imputables a los contribuyentes y siempre que éstos presenten un aviso a la Secretaría de Finanzas dentro del plazo de doce horas contadas a partir de que se presente la falla, de conformidad con las formas aprobadas por la Secretaría de Finanzas, a través del cual informen detalladamente la falla que originó el incumplimiento de las obligaciones de que se trate.
 
@@ -553,11 +553,11 @@ Es objeto de este impuesto, la percepción de ingresos derivados del libre ejerc
 
 Se considera que la actividad se realiza dentro del territorio del Estado cuando:
 
-La persona que realiza la actividad gravada reside en el Estado;
+a) La persona que realiza la actividad gravada reside en el Estado;
 
-Cuando la actividad gravada se realice dentro del territorio del Estado, sin importar el domicilio del que lo presta, comprendiendo el caso que se preste por personal a su servicio o por interpósita persona; y
+b) Cuando la actividad gravada se realice dentro del territorio del Estado, sin importar el domicilio del que lo presta, comprendiendo el caso que se preste por personal a su servicio o por interpósita persona; y
 
-Cuando la persona que recibe el servicio reside en el Estado.
+c) Cuando la persona que recibe el servicio reside en el Estado.
 
 ###### Artículo 26.
 
@@ -575,11 +575,11 @@ Tratándose de los sujetos del impuesto a que se refiere el segundo párrafo del
 
 La Secretaría de Finanzas del Estado podrá determinar presuntivamente la base de este impuesto, en los siguientes casos:
 
-Cuando no se presenten las declaraciones, no lleven los libros o registros o no expidan la documentación comprobatoria a que están obligados por las disposiciones federales o las establecidas en este Capítulo;
+I. Cuando no se presenten las declaraciones, no lleven los libros o registros o no expidan la documentación comprobatoria a que están obligados por las disposiciones federales o las establecidas en este Capítulo;
 
-Cuando por los informes o documentación que se disponga se conozca la obtención de un ingreso superior al declarado en un cinco por ciento, cuando menos; y
+II. Cuando por los informes o documentación que se disponga se conozca la obtención de un ingreso superior al declarado en un cinco por ciento, cuando menos; y
 
-Cuando los contribuyentes se opongan u obstaculicen el inicio o desarrollo de las facultades de comprobación de las autoridades fiscales.
+III. Cuando los contribuyentes se opongan u obstaculicen el inicio o desarrollo de las facultades de comprobación de las autoridades fiscales.
 
 Para la determinación presuntiva de la base del impuesto, se tendrá en cuenta las actividades realizadas, los honorarios usuales por servicios similares, la renta del local que ocupa, sueldos y honorarios pagados, gastos fijos y otros datos que puedan utilizarse. Se aplicará en lo conducente lo dispuesto en el Código Fiscal del Estado.
 
@@ -603,25 +603,25 @@ Los sujetos de este impuesto están obligados a:
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2013*
 
-Solicitar su inscripción en el Registro de Contribuyentes de la Secretaría de Finanzas del Estado, utilizando para el efecto las formas aprobadas. La Secretaría de Finanzas del Estado podrá de oficio inscribir a los contribuyentes cuando tenga a su disposición informes o documentos que demuestren que realizan actividades gravadas con este impuesto;
+I. Solicitar su inscripción en el Registro de Contribuyentes de la Secretaría de Finanzas del Estado, utilizando para el efecto las formas aprobadas. La Secretaría de Finanzas del Estado podrá de oficio inscribir a los contribuyentes cuando tenga a su disposición informes o documentos que demuestren que realizan actividades gravadas con este impuesto;
 
 *REFORMADA, P.O. 19 DE DICIEMBRE DE 2012*
 
-Presentar declaraciones mensuales, en los lugares, medios y formatos electrónicos señalados para tal efecto;
+II. Presentar declaraciones mensuales, en los lugares, medios y formatos electrónicos señalados para tal efecto;
 
-Proporcionar a las autoridades fiscales los datos e informes que les sean solicitados dentro del plazo que para ello se fije;
-
-*REFORMADA, P.O. 19 DE DICIEMBRE DE 2012*
-
-Recibir las visitas de inspección y proporcionar a los auditores fiscales comisionados para el efecto, todos los informes y documentos que soliciten en el desempeño de sus funciones;
+III. Proporcionar a las autoridades fiscales los datos e informes que les sean solicitados dentro del plazo que para ello se fije;
 
 *REFORMADA, P.O. 19 DE DICIEMBRE DE 2012*
 
-Llevar libros o registros y expedir la documentación comprobatoria, tanto de sus ingresos como del pago del impuesto; y
+IV. Recibir las visitas de inspección y proporcionar a los auditores fiscales comisionados para el efecto, todos los informes y documentos que soliciten en el desempeño de sus funciones;
+
+*REFORMADA, P.O. 19 DE DICIEMBRE DE 2012*
+
+V. Llevar libros o registros y expedir la documentación comprobatoria, tanto de sus ingresos como del pago del impuesto; y
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2013*
 
-Presentar declaración anual informativa a más tardar en el mes de mayo del siguiente año, en las formas aprobadas que dé a conocer la autoridad.
+VI. Presentar declaración anual informativa a más tardar en el mes de mayo del siguiente año, en las formas aprobadas que dé a conocer la autoridad.
 
 ###### Artículo 33.
 
@@ -631,11 +631,11 @@ Los retenedores de este impuesto y en general quienes hagan pagos a los sujetos 
 
 Están exentos del pago de este impuesto:
 
-Los ingresos que perciben los artesanos;
+I. Los ingresos que perciben los artesanos;
 
-Los ingresos que perciban los agentes de instituciones de crédito, de seguros y de fianzas; y
+II. Los ingresos que perciban los agentes de instituciones de crédito, de seguros y de fianzas; y
 
-Los ingresos a que se refiere este Capítulo, cuando por ellos se cause y se pague el Impuesto al Valor Agregado.
+III. Los ingresos a que se refiere este Capítulo, cuando por ellos se cause y se pague el Impuesto al Valor Agregado.
 
 #### Capítulo IV · DEL IMPUESTO SOBRE TENENCIA O USO DE VEHÍCULOS
 
@@ -745,45 +745,45 @@ Son objeto de este impuesto, los pagos y erogaciones que representen ingresos en
 
 Para los efectos de este gravamen se consideran remuneraciones al trabajo personal subordinado, entre otras, las siguientes:
 
-Pagos de sueldos y salarios;
+I. Pagos de sueldos y salarios;
 
-Pagos de tiempo extraordinario de trabajo;
+II. Pagos de tiempo extraordinario de trabajo;
 
-Pagos de premios, primas, bonos, estímulos e incentivos;
+III. Pagos de premios, primas, bonos, estímulos e incentivos;
 
-Pagos de compensaciones;
+IV. Pagos de compensaciones;
 
-Pagos de gratificaciones y aguinaldos;
+V. Pagos de gratificaciones y aguinaldos;
 
-Pagos de participación patronal al fondo de ahorros;
+VI. Pagos de participación patronal al fondo de ahorros;
 
-Pagos de primas de antigüedad;
+VII. Pagos de primas de antigüedad;
 
-Pagos de participación de los trabajadores en las utilidades;
+VIII. Pagos de participación de los trabajadores en las utilidades;
 
-Pagos de comisiones;
+IX. Pagos de comisiones;
 
-Pagos realizados a administradores, comisarios o miembros de los consejos directivos de vigilancia o de administración de sociedades o asociaciones;
+X. Pagos realizados a administradores, comisarios o miembros de los consejos directivos de vigilancia o de administración de sociedades o asociaciones;
 
-Pagos de servicios de comedor y comida proporcionados a los trabajadores;
+XI. Pagos de servicios de comedor y comida proporcionados a los trabajadores;
 
-Pagos de vales de despensa;
+XII. Pagos de vales de despensa;
 
-Pagos de servicio de transporte;
+XIII. Pagos de servicio de transporte;
 
-Pagos de primas de seguros para gastos médicos o de vida;
+XIV. Pagos de primas de seguros para gastos médicos o de vida;
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2025*
 
-Pagos realizados a las personas por los servicios que presten a un prestatario, cuando sean asimilados a salarios de conformidad al Capítulo I del Título IV de la Ley del Impuesto sobre la Renta, siempre que dichos servicios se lleven a cabo en las instalaciones o por cuenta de este último; y
+XV. Pagos realizados a las personas por los servicios que presten a un prestatario, cuando sean asimilados a salarios de conformidad al Capítulo I del Título IV de la Ley del Impuesto sobre la Renta, siempre que dichos servicios se lleven a cabo en las instalaciones o por cuenta de este último; y
 
-(DEROGADA, P.O. 16 DE DICIEMBRE DE 2025)
+XVI. (DEROGADA, P.O. 16 DE DICIEMBRE DE 2025)
 
-(DEROGADA, P.O. 23 DE MAYO DE 2017)
+XVII. (DEROGADA, P.O. 23 DE MAYO DE 2017)
 
 *ADICIONADA, P.O. 17 DE DICIEMBRE DE 2013*
 
-Cualquier otra erogación realizada por concepto de trabajo personal subordinado.
+XVIII. Cualquier otra erogación realizada por concepto de trabajo personal subordinado.
 
 ###### Artículo 46.
 
@@ -815,17 +815,17 @@ La Secretaría de Finanzas del Estado podrá determinar presuntivamente la base 
 
 Para este efecto, la Secretaría de Finanzas del Estado presumirá como base del impuesto:
 
-El número de trabajadores y las erogaciones correspondientes a los mismos, declarados para los efectos del Instituto Mexicano del Seguro Social o del Instituto para el Fondo Nacional de la Vivienda de los Trabajadores;
+a) El número de trabajadores y las erogaciones correspondientes a los mismos, declarados para los efectos del Instituto Mexicano del Seguro Social o del Instituto para el Fondo Nacional de la Vivienda de los Trabajadores;
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-La que resulte de considerar, por cada trabajador a su servicio, el importe de cuatro veces el valor diario de la Unidad de Medida y Actualización multiplicado por el número de días cada uno de los meses sujeto a revisión;
+b) La que resulte de considerar, por cada trabajador a su servicio, el importe de cuatro veces el valor diario de la Unidad de Medida y Actualización multiplicado por el número de días cada uno de los meses sujeto a revisión;
 
 *REFORMADO, P.O. 19 DE DICIEMBRE DE 2012*
 
-La que resulte de aplicar el 40 por ciento a los importes consignados en las estimaciones de obra o en los comprobantes que esté obligado a expedir en los términos de las disposiciones fiscales federales, tratándose de contribuyentes que realicen obras de construcción, aún en los casos en que no hubieran celebrado los contratos correspondientes. El porcentaje mencionado podrá ser menor cuando el contribuyente compruebe que el tipo de obra realizada implica una menor proporción de mano de obra; y
+c) La que resulte de aplicar el 40 por ciento a los importes consignados en las estimaciones de obra o en los comprobantes que esté obligado a expedir en los términos de las disposiciones fiscales federales, tratándose de contribuyentes que realicen obras de construcción, aún en los casos en que no hubieran celebrado los contratos correspondientes. El porcentaje mencionado podrá ser menor cuando el contribuyente compruebe que el tipo de obra realizada implica una menor proporción de mano de obra; y
 
-(DEROGADO, P.O. 16 DE DICIEMBRE DE 2025)
+d) (DEROGADO, P.O. 16 DE DICIEMBRE DE 2025)
 
 ###### Artículo 49.
 
@@ -839,15 +839,15 @@ Para los efectos de este Capítulo, el impuesto se causará cuando se realice cu
 
 *REFORMADA, P.O. 10 DE SEPTIEMBRE DE 2009*
 
-Se pague total o parcialmente el monto de las erogaciones por concepto de remuneraciones al trabajo personal subordinado a que se refiere el artículo 47 de esta ley;
+I. Se pague total o parcialmente el monto de las erogaciones por concepto de remuneraciones al trabajo personal subordinado a que se refiere el artículo 47 de esta ley;
 
 *REFORMADA, P.O. 10 DE SEPTIEMBRE DE 2009*
 
-Se expida el comprobante que ampare la prestación del servicio; o
+II. Se expida el comprobante que ampare la prestación del servicio; o
 
 *REFORMADA, P.O. 10 DE SEPTIEMBRE DE 2009*
 
-Se otorgue la relación de trabajo o cualquier acto que dé origen a la prestación de un trabajo personal subordinado.
+III. Se otorgue la relación de trabajo o cualquier acto que dé origen a la prestación de un trabajo personal subordinado.
 
 ###### Artículo 50.
 
@@ -879,37 +879,37 @@ Son obligaciones de los sujetos de este impuesto:
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 21 DE DICIEMBRE DE 2016*
 
-Solicitar su inscripción en el Registro de Contribuyentes de la Secretaría de Finanzas del Estado, utilizando para el efecto las formas o medios aprobados; las personas físicas o morales estarán obligadas a exhibir originales y entregar una copia de sus documentos de identidad: clave única de registro de población y credencial para votar con fotografía o licencia de conducir expedida por esta Entidad vigentes, en el caso de personas físicas; acta constitutiva, así como el documento que acredite la representación legal, en el caso de personas morales y, en el caso de los extranjeros, original del documento migratorio vigente con la debida autorización del Instituto Nacional de Migración; y comprobante de domicilio para los tres supuestos.
+I. Solicitar su inscripción en el Registro de Contribuyentes de la Secretaría de Finanzas del Estado, utilizando para el efecto las formas o medios aprobados; las personas físicas o morales estarán obligadas a exhibir originales y entregar una copia de sus documentos de identidad: clave única de registro de población y credencial para votar con fotografía o licencia de conducir expedida por esta Entidad vigentes, en el caso de personas físicas; acta constitutiva, así como el documento que acredite la representación legal, en el caso de personas morales y, en el caso de los extranjeros, original del documento migratorio vigente con la debida autorización del Instituto Nacional de Migración; y comprobante de domicilio para los tres supuestos.
 
 La Secretaría de Finanzas del Estado de oficio podrá inscribir a los contribuyentes cuando tenga a su disposición informes o documentos que demuestren que realizan actividades gravadas con este impuesto. Las sucursales u otras dependencias de la matriz deberán inscribirse por separado;
 
-Presentar ante las mismas autoridades los avisos de cambios de datos contenidos en su solicitud de inscripción en los términos del Código Fiscal del Estado;
+II. Presentar ante las mismas autoridades los avisos de cambios de datos contenidos en su solicitud de inscripción en los términos del Código Fiscal del Estado;
 
-Presentar declaraciones, así como los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto; y
+III. Presentar declaraciones, así como los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto; y
 
-Cuando los sujetos operen con varios establecimientos deberán acumular la información de todos ellos en la declaración que corresponda su domicilio fiscal en el Estado.
+IV. Cuando los sujetos operen con varios establecimientos deberán acumular la información de todos ellos en la declaración que corresponda su domicilio fiscal en el Estado.
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2015*
 
-Llevar la contabilidad de conformidad con el Código Fiscal del Estado de Tamaulipas, registrando en ella los pagos sujetos de este Capítulo debidamente clasificados, a excepción de los contribuyentes que se encuentren en el supuesto previsto en el Título IV, Capítulo II, Sección II, de la Ley del Impuesto sobre la Renta, quienes tendrán las obligaciones ahí señaladas;
+V. Llevar la contabilidad de conformidad con el Código Fiscal del Estado de Tamaulipas, registrando en ella los pagos sujetos de este Capítulo debidamente clasificados, a excepción de los contribuyentes que se encuentren en el supuesto previsto en el Título IV, Capítulo II, Sección II, de la Ley del Impuesto sobre la Renta, quienes tendrán las obligaciones ahí señaladas;
 
 *ADICIONADA, P.O. 20 DE DICIEMBRE DE 2011*
 
-Conservar la documentación comprobatoria del pago de las remuneraciones objeto de este Impuesto;
+VI. Conservar la documentación comprobatoria del pago de las remuneraciones objeto de este Impuesto;
 
 *ADICIONADA, P.O. 20 DE DICIEMBRE DE 2011*
 
-Registrar su calidad de contribuyentes, para efectos de pago y control, según sea el caso, si la administración principal de su empresa está fuera del Estado, pero establezcan sucursales, bodegas, agencias, oficinas u otras dependencias dentro del territorio del propio Estado, cuando se encuentren gravadas por este impuesto o cuando sólo tengan las otras obligaciones;
+VII. Registrar su calidad de contribuyentes, para efectos de pago y control, según sea el caso, si la administración principal de su empresa está fuera del Estado, pero establezcan sucursales, bodegas, agencias, oficinas u otras dependencias dentro del territorio del propio Estado, cuando se encuentren gravadas por este impuesto o cuando sólo tengan las otras obligaciones;
 
-(DEROGADA, P.O. 16 DE DICIEMBRE DE 2025)
+VIII. (DEROGADA, P.O. 16 DE DICIEMBRE DE 2025)
 
-(DEROGADA, P.O. 16 DE DICIEMBRE DE 2025)
+IX. (DEROGADA, P.O. 16 DE DICIEMBRE DE 2025)
 
 *REFORMADO, P.O. 23 DE DICIEMBRE DE 2023*
 
-Presentar declaración anual informativa a más tardar en el mes de mayo del siguiente año, en las formas aprobadas que dé a conocer la autoridad. Esta declaración deberá presentarse en todos los casos, incluyendo a las personas físicas o morales que contraten, subcontraten o reciban la prestación del trabajo personal subordinado así como aquellos en que no se estuvo obligado a efectuar el pago de este impuesto; y
+X. Presentar declaración anual informativa a más tardar en el mes de mayo del siguiente año, en las formas aprobadas que dé a conocer la autoridad. Esta declaración deberá presentarse en todos los casos, incluyendo a las personas físicas o morales que contraten, subcontraten o reciban la prestación del trabajo personal subordinado así como aquellos en que no se estuvo obligado a efectuar el pago de este impuesto; y
 
-(DEROGADA, P.O. 16 DE DICIEMBRE DE 2025)
+XI. (DEROGADA, P.O. 16 DE DICIEMBRE DE 2025)
 
 ###### Artículo 51 Bis.
 
@@ -933,7 +933,7 @@ Presentar declaración anual informativa a más tardar en el mes de mayo del sig
 
 Las personas físicas o morales que contraten o subcontraten servicios especializados o de ejecución de obras especializadas proporcionadas por un contratista señaladas en la fracción X del artículo que antecede, tendrán las siguientes obligaciones:
 
-Solicitar su registro ante la Secretaría de Finanzas, presentando el aviso señalado en el artículo 46, párrafo tercero de la presente ley, el cual, deberá contener como anexo el original o copia certificada del contrato respectivo, informando el número de trabajadores que presten los servicios correspondientes, así como la denominación o razón social, Registro Federal de Contribuyentes y domicilio del contratista.
+I. Solicitar su registro ante la Secretaría de Finanzas, presentando el aviso señalado en el artículo 46, párrafo tercero de la presente ley, el cual, deberá contener como anexo el original o copia certificada del contrato respectivo, informando el número de trabajadores que presten los servicios correspondientes, así como la denominación o razón social, Registro Federal de Contribuyentes y domicilio del contratista.
 
 La Secretaría podrá requerir a las personas físicas o morales a que se refiere el primer párrafo del presente artículo, la presentación del aviso antes citado, a fin de que den cumplimiento en un plazo de 15 días hábiles.
 
@@ -941,73 +941,73 @@ La Secretaría podrá requerir a las personas físicas o morales a que se refier
 
 Están exentos del pago de este impuesto:
 
-Las erogaciones que se cubran por concepto de:
+I. Las erogaciones que se cubran por concepto de:
 
 *REFORMADO, P.O. 19 DE DICIEMBRE DE 2012*
 
-La participación de los trabajadores en las utilidades de las empresas, que reciban de sus patrones durante un año de calendario, hasta el equivalente del salario mínimo general del área geográfica de la Capital del Estado, elevado a 15 días, por cada uno de los trabajadores que recibieron su pago;
+a) La participación de los trabajadores en las utilidades de las empresas, que reciban de sus patrones durante un año de calendario, hasta el equivalente del salario mínimo general del área geográfica de la Capital del Estado, elevado a 15 días, por cada uno de los trabajadores que recibieron su pago;
 
-Indemnizaciones por riesgos o enfermedades profesionales, que se conceden de acuerdo con las leyes o contratos respectivos;
+b) Indemnizaciones por riesgos o enfermedades profesionales, que se conceden de acuerdo con las leyes o contratos respectivos;
 
-Pensiones y jubilaciones en los casos de invalidez, vejez, cesantía y muerte;
-
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2012*
-
-Primas de antigüedad, retiro e indemnizaciones, por la terminación de una relación laboral, hasta por el equivalente a noventa veces el salario mínimo general del área geográfica de la capital del Estado por cada año de servicio. Toda fracción de más de seis meses se considerará un año completo. Por el excedente se pagará el impuesto en los términos de éste Capítulo;
-
-(DEROGADO, P.O. 19 DE DICIEMBRE DE 2012)
-
-Pagos por gastos funerarios;
+c) Pensiones y jubilaciones en los casos de invalidez, vejez, cesantía y muerte;
 
 *REFORMADO, P.O. 19 DE DICIEMBRE DE 2012*
 
-Los viáticos efectivamente erogados en servicio y por cuenta del patrón y debidamente comprobados, en los mismos términos que para su deducibilidad requiere la Ley del Impuesto sobre la Renta;
+d) Primas de antigüedad, retiro e indemnizaciones, por la terminación de una relación laboral, hasta por el equivalente a noventa veces el salario mínimo general del área geográfica de la capital del Estado por cada año de servicio. Toda fracción de más de seis meses se considerará un año completo. Por el excedente se pagará el impuesto en los términos de éste Capítulo;
 
-Las aportaciones de seguridad social;
+e) (DEROGADO, P.O. 19 DE DICIEMBRE DE 2012)
+
+f) Pagos por gastos funerarios;
 
 *REFORMADO, P.O. 19 DE DICIEMBRE DE 2012*
 
-El ahorro, cuando se integre por un depósito de cantidad igual del trabajador y del patrón, y las cantidades otorgadas por el patrón para fines sociales y sindicales; siempre que reúnan los requisitos de deducibilidad del Título II de la Ley de Impuesto sobre la Renta;
+g) Los viáticos efectivamente erogados en servicio y por cuenta del patrón y debidamente comprobados, en los mismos términos que para su deducibilidad requiere la Ley del Impuesto sobre la Renta;
+
+h) Las aportaciones de seguridad social;
+
+*REFORMADO, P.O. 19 DE DICIEMBRE DE 2012*
+
+i) El ahorro, cuando se integre por un depósito de cantidad igual del trabajador y del patrón, y las cantidades otorgadas por el patrón para fines sociales y sindicales; siempre que reúnan los requisitos de deducibilidad del Título II de la Ley de Impuesto sobre la Renta;
 
 *REFORMADO, P.O. 22 DE FEBRERO DE 2022*
 
-La alimentación y la habitación cuando se entreguen en forma onerosa a trabajadores. Se entiende que son onerosas estas prestaciones, cuando el cobro de cada una de ellas represente, como mínimo, el 20 por ciento de un día de salario mínimo, por cada día de trabajo;
+j) La alimentación y la habitación cuando se entreguen en forma onerosa a trabajadores. Se entiende que son onerosas estas prestaciones, cuando el cobro de cada una de ellas represente, como mínimo, el 20 por ciento de un día de salario mínimo, por cada día de trabajo;
 
 *REFORMADO, P.O. 16 DE DICIEMBRE DE 2025*
 
-Las despensas en especie, siempre que reúnan los requisitos de deducibilidad del Título II de la Ley de Impuesto sobre la Renta. No se considerarán incluidos los vales, bonos u otros de naturaleza análoga;
+k) Las despensas en especie, siempre que reúnan los requisitos de deducibilidad del Título II de la Ley de Impuesto sobre la Renta. No se considerarán incluidos los vales, bonos u otros de naturaleza análoga;
 
 *REFORMADO, P.O. 16 DE DICIEMBRE DE 2025*
 
-Los pagos de primas por seguros de vida de Técnicos o Dirigentes, a que se refiere el segundo párrafo de la fracción XII del artículo 27 de la Ley del Impuesto sobre la Renta; y
+l) Los pagos de primas por seguros de vida de Técnicos o Dirigentes, a que se refiere el segundo párrafo de la fracción XII del artículo 27 de la Ley del Impuesto sobre la Renta; y
 
 *ADICIONADO, P.O. 16 DE DICIEMBRE DE 2025*
 
-Remuneraciones pagadas a personas con discapacidad.
+m) Remuneraciones pagadas a personas con discapacidad.
 
 *ADICIONADO, P.O. 19 DE DICIEMBRE DE 2012*
 
 Para que las erogaciones mencionadas en esta fracción se excluyan de la base gravable, deberán estar debidamente comprobadas y registradas en la contabilidad del contribuyente y manifestarse en la declaración anual informativa del ejercicio que corresponda.
 
-Las erogaciones que efectúen:
+II. Las erogaciones que efectúen:
 
-Las asociaciones de asistencia social;
+a) Las asociaciones de asistencia social;
 
-Instituciones sin fines de lucro que realicen o promuevan asistencia social en cualquiera de sus formas y que se encuentren registradas ante las autoridades estatales competentes del ramo;
+b) Instituciones sin fines de lucro que realicen o promuevan asistencia social en cualquiera de sus formas y que se encuentren registradas ante las autoridades estatales competentes del ramo;
 
 *REFORMADO, P.O. 23 DE DICIEMBRE DE 2023*
 
-\- Las asociaciones religiosas debidamente registradas ante la Secretaría de Gobernación y ante las autoridades estatales competentes del ramo;
+c). - Las asociaciones religiosas debidamente registradas ante la Secretaría de Gobernación y ante las autoridades estatales competentes del ramo;
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 21 DE DICIEMBRE DE 2017*
 
-Las asociaciones civiles que impartan educación en cualquiera de sus niveles y que cuenten con autorización o reconocimiento de validez oficial y con planes de estudio autorizados por las autoridades competentes, y las federales por cooperación; y
+d). Las asociaciones civiles que impartan educación en cualquiera de sus niveles y que cuenten con autorización o reconocimiento de validez oficial y con planes de estudio autorizados por las autoridades competentes, y las federales por cooperación; y
 
-Clubes de servicio.
+e) Clubes de servicio.
 
 *ADICIONADA, P.O. 10 DE ENERO DE 2023*
 
-Las erogaciones que efectúen las personas físicas titulares de un máximo de 2 concesiones individuales del servicio público de transporte de personas, sean en el mismo o en diferentes servicios.
+III. Las erogaciones que efectúen las personas físicas titulares de un máximo de 2 concesiones individuales del servicio público de transporte de personas, sean en el mismo o en diferentes servicios.
 
 *ADICIONADO, P.O. 23 DE DICIEMBRE DE 2023*
 
@@ -1027,19 +1027,19 @@ El objeto de este impuesto es la prestación de servicios de hospedaje recibidos
 
 Para efecto de este impuesto, se entenderá como servicios de hospedaje, además de los citados en el artículo anterior los siguientes:
 
-La prestación de servicios, bajo el sistema de tiempo compartido o de cualquier otra denominación, mediante el que se conceda el uso o goce y demás derechos que se convengan sobre un bien o parte del mismo, ya sea una unidad cierta, considerada en lo individual, o una unidad variable dentro de una clase determinada, durante un período específico, a intervalos determinados o determinables;
+I. La prestación de servicios, bajo el sistema de tiempo compartido o de cualquier otra denominación, mediante el que se conceda el uso o goce y demás derechos que se convengan sobre un bien o parte del mismo, ya sea una unidad cierta, considerada en lo individual, o una unidad variable dentro de una clase determinada, durante un período específico, a intervalos determinados o determinables;
 
 *REFORMADA, P.O. 23 DE DICIEMBRE DE 2023*
 
-La prestación de servicios de hoteles, moteles, multipropiedad, campamentos, hosterías, posadas, mesones, suites, villas, bungalows, cabañas, paraderos de casas rodantes, móviles o autotransportables, mediante los que se otorgue el espacio e instalaciones para el establecimiento temporal de estas;
+II. La prestación de servicios de hoteles, moteles, multipropiedad, campamentos, hosterías, posadas, mesones, suites, villas, bungalows, cabañas, paraderos de casas rodantes, móviles o autotransportables, mediante los que se otorgue el espacio e instalaciones para el establecimiento temporal de estas;
 
 *REFORMADA, P.O. 23 DE DICIEMBRE DE 2023*
 
-Los servicios de campamento a través de los que se otorguen espacios para acampar; y
+III. Los servicios de campamento a través de los que se otorguen espacios para acampar; y
 
 *ADICIONADA, P.O. 23 DE DICIEMBRE DE 2023*
 
-Casas o departamentos amueblados para hospedaje con fines turísticos y otros establecimientos que brinden servicios de hospedaje de naturaleza turística.
+IV. Casas o departamentos amueblados para hospedaje con fines turísticos y otros establecimientos que brinden servicios de hospedaje de naturaleza turística.
 
 *ADICIONADO, P.O. 23 DE DICIEMBRE DE 2023*
 
@@ -1087,11 +1087,11 @@ Para los efectos de este capítulo, el impuesto se causará cuando se realice cu
 
 (F. DE E., P.O. 16 DE FEBRERO DE 2017)
 
-Se pague parcial o totalmente el servicio a que se refiere el artículo 52 Quinquies de esta Ley;
+I. Se pague parcial o totalmente el servicio a que se refiere el artículo 52 Quinquies de esta Ley;
 
-Se expida el comprobante que ampare el servicio recibido; y
+II. Se expida el comprobante que ampare el servicio recibido; y
 
-Cuando el servicio sea prestado.
+III. Cuando el servicio sea prestado.
 
 ###### Artículo 52 Octies.
 
@@ -1105,23 +1105,23 @@ El impuesto deberá pagarse mensualmente, a más tardar el día quince del mes s
 
 Los sujetos de este impuesto tendrán las siguientes obligaciones:
 
-Al solicitar su inscripción en el Registro de Contribuyentes de la Secretaría de Finanzas del Estado, utilizando para el efecto las formas aprobadas. La Secretaría de Finanzas podrá inscribir a los contribuyentes cuando tenga a su disposición informes o documentos por este impuesto.
+I. Al solicitar su inscripción en el Registro de Contribuyentes de la Secretaría de Finanzas del Estado, utilizando para el efecto las formas aprobadas. La Secretaría de Finanzas podrá inscribir a los contribuyentes cuando tenga a su disposición informes o documentos por este impuesto.
 
 Las sucursales u otras dependencias de la matriz deberán inscribirse por separado;
 
-Retener a los usuarios de los servicios de hospedaje, el impuesto correspondiente y enterarlo a las oficinas autorizadas dentro del plazo señalado en este capítulo. Los retenedores de este impuesto están obligados a enterarlo, aún cuando no hubieren hecho la referida retención, pero si hubiesen prestado el servicio;
+II. Retener a los usuarios de los servicios de hospedaje, el impuesto correspondiente y enterarlo a las oficinas autorizadas dentro del plazo señalado en este capítulo. Los retenedores de este impuesto están obligados a enterarlo, aún cuando no hubieren hecho la referida retención, pero si hubiesen prestado el servicio;
 
-Presentar ante las mismas autoridades, los avisos de cambios de datos contenidos en su solicitud de inscripción en los términos del Código Fiscal del Estado;
+III. Presentar ante las mismas autoridades, los avisos de cambios de datos contenidos en su solicitud de inscripción en los términos del Código Fiscal del Estado;
 
-Presentar declaraciones, así como los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto;
+IV. Presentar declaraciones, así como los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto;
 
-Trasladar, en forma expresa y por separado, a los usuarios de los servicios de hospedaje, el impuesto correspondiente;
+V. Trasladar, en forma expresa y por separado, a los usuarios de los servicios de hospedaje, el impuesto correspondiente;
 
-Conservar, a disposición de las autoridades fiscales y exhibir cuando se les solicite, la documentación comprobatoria de las operaciones realizadas y del pago del impuesto;
+VI. Conservar, a disposición de las autoridades fiscales y exhibir cuando se les solicite, la documentación comprobatoria de las operaciones realizadas y del pago del impuesto;
 
-Cuando los sujetos operen con varios establecimientos, deberán acumular la información de todos ellos en la declaración que corresponda a su domicilio fiscal en el Estado; y
+VII. Cuando los sujetos operen con varios establecimientos, deberán acumular la información de todos ellos en la declaración que corresponda a su domicilio fiscal en el Estado; y
 
-Llevar la contabilidad y expedir comprobantes por las contraprestaciones que obtenga, de conformidad con el Código Fiscal del Estado. Deberá conservar una copia de los comprobantes a disposición de las autoridades fiscales.
+VIII. Llevar la contabilidad y expedir comprobantes por las contraprestaciones que obtenga, de conformidad con el Código Fiscal del Estado. Deberá conservar una copia de los comprobantes a disposición de las autoridades fiscales.
 
 ###### Artículo 52 Decies.
 
@@ -1133,15 +1133,15 @@ Para este efecto, la Secretaría de Finanzas del Estado, presumirá como base gr
 
 *REFORMADO, P.O. 23 DE DICIEMBRE DE 2023*
 
-\- El monto total de las contraprestaciones recibidas a cambio del servicio de hospedaje, en el mismo mes del año anterior, actualizándolas con el factor a que se refiere el artículo 18-A del Código Fiscal del Estado, desde el mes del año anterior y hasta el mes a que se refiere la determinación presuntiva. En caso de haber aumentado la capacidad de servicio, se incrementará la base en la misma proporción;
+a). - El monto total de las contraprestaciones recibidas a cambio del servicio de hospedaje, en el mismo mes del año anterior, actualizándolas con el factor a que se refiere el artículo 18-A del Código Fiscal del Estado, desde el mes del año anterior y hasta el mes a que se refiere la determinación presuntiva. En caso de haber aumentado la capacidad de servicio, se incrementará la base en la misma proporción;
 
 *REFORMADO, P.O. 23 DE DICIEMBRE DE 2023*
 
-\- La que resulte del monto total de las contraprestaciones por el servicio de hospedaje que observen durante siete días incluyendo los inhábiles cuando menos, y el promedio diario resultante se multiplicará por el número de días que comprende el período objeto de revisión; y
+b). - La que resulte del monto total de las contraprestaciones por el servicio de hospedaje que observen durante siete días incluyendo los inhábiles cuando menos, y el promedio diario resultante se multiplicará por el número de días que comprende el período objeto de revisión; y
 
 *ADICIONADO, P.O. 23 DE DICIEMBRE DE 2023*
 
-\- La derivada por parte de los anfitriones que se le asigna a la persona física o moral que brinda servicios de hospedaje en inmuebles de su propiedad, posesión o administración, en forma total o parcial, de manera permanente o eventual, a través de una plataforma tecnológica o digital.
+c). - La derivada por parte de los anfitriones que se le asigna a la persona física o moral que brinda servicios de hospedaje en inmuebles de su propiedad, posesión o administración, en forma total o parcial, de manera permanente o eventual, a través de una plataforma tecnológica o digital.
 
 ###### Artículo 52 Undecies.
 
@@ -1165,7 +1165,7 @@ Se considerarán bebidas con contenido alcohólico Y TABACOS LABRADOS aquellas d
 
 *NOTA: EL 6 DE JULIO DE 2023 EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VII Y VIII, ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 21/2020, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DE LA FRACCIÓN I DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 14 DE JULIO DE 2023 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
 
-Para los efectos de éste impuesto se entiende por bebidas con contenido alcohólico Y TABACOS LABRADOS, de acuerdo con lo siguiente:
+I. Para los efectos de éste impuesto se entiende por bebidas con contenido alcohólico Y TABACOS LABRADOS, de acuerdo con lo siguiente:
 
 (NOTA: EL 6 DE JULIO DE 2023 EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VII Y VIII, ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 21/2020, DECLARÓ LA INVALIDEZ DEL INCISO 1) DE LA FRACCIÓN I DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 14 DE JULIO DE 2023 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
 
@@ -1187,7 +1187,7 @@ Para los efectos de éste impuesto se entiende por bebidas con contenido alcohó
 
 *NOTA: EL 6 DE JULIO DE 2023 EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VII Y VIII, ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 21/2020, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN II DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 14 DE JULIO DE 2023 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
 
-POR TABACOS LABRADOS, SE ENTIENDE LO SIGUIENTE:
+II. POR TABACOS LABRADOS, SE ENTIENDE LO SIGUIENTE:
 
 1\) CIGARRILLO: CIGARRO PEQUEÑO DE PICADURA ENVUELTA EN UN PAPEL DE FUMAR.
 
@@ -1199,7 +1199,7 @@ POR TABACOS LABRADOS, SE ENTIENDE LO SIGUIENTE:
 
 5\) TABACO: LA PLANTA “NICOTINA TABACUM” Y SUS SUCEDÁNEOS, EN SU FORMA NATURAL O MODIFICADA, EN LAS DIFERENTES PRESENTACIONES, QUE SE UTILICEN PARA SER FUMADO, CHUPADO, MASCADO O UTILIZADO COMO RAPÉ.
 
-Venta final. La que realice cualquiera persona física o moral de los bienes a que se refiere éste artículo, el último adquirente, para su consumo o posterior comercialización.
+III. Venta final. La que realice cualquiera persona física o moral de los bienes a que se refiere éste artículo, el último adquirente, para su consumo o posterior comercialización.
 
 *NOTA: EL 6 DE JULIO DE 2023 EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VII Y VIII, ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 21/2020, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DEL PÁRRAFO SEGUNDO DE LA FRACCIÓN III DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 14 DE JULIO DE 2023 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
 
@@ -1255,15 +1255,15 @@ Si un contribuyente tuviera varios establecimientos, locales o sucursales en el 
 
 Los contribuyentes a que se refiere este Capítulo, además de las obligaciones señaladas en los otros artículos del mismo y en las demás disposiciones fiscales, deberá cumplir con lo siguiente:
 
-Presentar aviso de inscripción para efectos de control ante la Secretaría de Finanzas del Estado, utilizando las formas y medios aprobados por las oficinas autorizadas por dicha autoridad. La Secretaría podrá inscribir a los retenedores cuando por informes o documentos que tenga a su disposición o que tenga conocimiento por otros medios presuma que han llevado a cabo actos o actividades que causen el impuesto de referencia;
+I. Presentar aviso de inscripción para efectos de control ante la Secretaría de Finanzas del Estado, utilizando las formas y medios aprobados por las oficinas autorizadas por dicha autoridad. La Secretaría podrá inscribir a los retenedores cuando por informes o documentos que tenga a su disposición o que tenga conocimiento por otros medios presuma que han llevado a cabo actos o actividades que causen el impuesto de referencia;
 
-Retener al consumidor final de los bienes objeto de este gravamen, el impuesto correspondiente y enterarlo dentro del plazo estipulado con anterioridad; los retenedores de éste impuesto están obligados a enterarlo, aún cuando no hubieren hecho la referida retención;
+II. Retener al consumidor final de los bienes objeto de este gravamen, el impuesto correspondiente y enterarlo dentro del plazo estipulado con anterioridad; los retenedores de éste impuesto están obligados a enterarlo, aún cuando no hubieren hecho la referida retención;
 
-Expedir los comprobantes que reúnan los requisitos establecidos en el Código Fiscal de la Federación, sin que se traslade en forma expresa y por separado el impuesto establecido en este Capítulo;
+III. Expedir los comprobantes que reúnan los requisitos establecidos en el Código Fiscal de la Federación, sin que se traslade en forma expresa y por separado el impuesto establecido en este Capítulo;
 
-Declarar y enterar el impuesto retenido, en los lugares, medios y formas autorizados por la Secretaría de Finanzas de Gobierno del Estado, mediante declaración mensual, a más tardar el día quince del mes siguiente a aquel a que corresponda el impuesto; y
+IV. Declarar y enterar el impuesto retenido, en los lugares, medios y formas autorizados por la Secretaría de Finanzas de Gobierno del Estado, mediante declaración mensual, a más tardar el día quince del mes siguiente a aquel a que corresponda el impuesto; y
 
-Llevar un registro pormenorizado de las ventas que realice respecto de los bienes a que se refiere el presente Capítulo, por cada establecimiento, local, agencia o sucursal en que se efectúen, identificando los montos de cada una de dichas operaciones y las cantidades que integran la base del impuesto.
+V. Llevar un registro pormenorizado de las ventas que realice respecto de los bienes a que se refiere el presente Capítulo, por cada establecimiento, local, agencia o sucursal en que se efectúen, identificando los montos de cada una de dichas operaciones y las cantidades que integran la base del impuesto.
 
 #### Capítulo VIII · DEL IMPUESTO A LAS TARIFAS EFECTIVAMENTE COBRADAS POR LAS EMPRESAS DE REDES DE TRANSPORTE
 
@@ -1313,15 +1313,15 @@ Para efectos de este Capítulo serán aplicables de manera supletoria el Código
 
 Para determinar la base gravable, las autoridades fiscales podrán considerar:
 
-Los libros y registros sea cual fuera su denominación, que los sujetos obligados al pago del impuesto deban llevar conforme a las disposiciones legales, sean de carácter fiscal, mercantil o para dar cumplimiento a las normas en materia de ecología y medio ambiente;
+I. Los libros y registros sea cual fuera su denominación, que los sujetos obligados al pago del impuesto deban llevar conforme a las disposiciones legales, sean de carácter fiscal, mercantil o para dar cumplimiento a las normas en materia de ecología y medio ambiente;
 
-La información de sus emisiones sujetas a reporte en el Registro de Emisiones y Transferencias de contaminantes (RETC) y el Registro Nacional de Emisiones (RENE) de la Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT) del Gobierno Federal, y en el Registro Estatal Ambiental a cargo de la Secretaría de Desarrollo Urbano y Medio Ambiente del Gobierno del Estado de Tamaulipas;
+II. La información de sus emisiones sujetas a reporte en el Registro de Emisiones y Transferencias de contaminantes (RETC) y el Registro Nacional de Emisiones (RENE) de la Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT) del Gobierno Federal, y en el Registro Estatal Ambiental a cargo de la Secretaría de Desarrollo Urbano y Medio Ambiente del Gobierno del Estado de Tamaulipas;
 
-La información contenida en las facturas o comprobantes fiscales, sobre la adquisición de combustibles utilizados en los procesos productivos que generan las emisiones gravadas por el impuesto;
+III. La información contenida en las facturas o comprobantes fiscales, sobre la adquisición de combustibles utilizados en los procesos productivos que generan las emisiones gravadas por el impuesto;
 
-La información obtenida mediante visita domiciliaria, de verificación, auditoría o inspección que realicen las autoridades fiscales, sobre los equipos, maquinaria, actividades o procesos productivos del sujeto obligado para estimar sus emisiones de compuestos y gases de efecto invernadero; o
+IV. La información obtenida mediante visita domiciliaria, de verificación, auditoría o inspección que realicen las autoridades fiscales, sobre los equipos, maquinaria, actividades o procesos productivos del sujeto obligado para estimar sus emisiones de compuestos y gases de efecto invernadero; o
 
-Cuando no sea posible determinar la base gravable en los términos de la fracción anterior, las autoridades fiscales podrán estimar la cantidad con base en la información que se obtenga de otras autoridades, terceros, estudios científicos o tecnológicos, considerando el tipo de actividades realizadas por el contribuyente y la producción o venta del periodo en el que se causó la contribución.
+V. Cuando no sea posible determinar la base gravable en los términos de la fracción anterior, las autoridades fiscales podrán estimar la cantidad con base en la información que se obtenga de otras autoridades, terceros, estudios científicos o tecnológicos, considerando el tipo de actividades realizadas por el contribuyente y la producción o venta del periodo en el que se causó la contribución.
 
 ##### Sección II · DEL IMPUESTO POR LA EMISIÓN DE COMPUESTOS Y GASES DE EFECTO INVERNADERO A LA ATMÓSFERA DEL OBJETO
 
@@ -1427,15 +1427,15 @@ Los contribuyentes estarán obligados a llevar un Libro de Registro de Emisiones
 
 En el Libro de Registro de Emisiones se consignarán los datos siguientes:
 
-Volumen y tipología del combustible, así como materias primas consumidas y/o producidas;
+I. Volumen y tipología del combustible, así como materias primas consumidas y/o producidas;
 
-Composición química básica del combustible consumido y/o producido;
+II. Composición química básica del combustible consumido y/o producido;
 
-Cálculo de las emisiones de compuestos y gases de efecto invernadero a la atmósfera realizado en cumplimiento de lo dispuesto en la presente Ley;
+III. Cálculo de las emisiones de compuestos y gases de efecto invernadero a la atmósfera realizado en cumplimiento de lo dispuesto en la presente Ley;
 
-En su caso, datos de concentración resultantes de los monitores o mecanismos de control o de medición instalados; y
+IV. En su caso, datos de concentración resultantes de los monitores o mecanismos de control o de medición instalados; y
 
-Cualquier otro que se establezca mediante publicación reglamentaria por parte de la Secretaría o de la Secretaría de Desarrollo Urbano y Medio Ambiente.
+V. Cualquier otro que se establezca mediante publicación reglamentaria por parte de la Secretaría o de la Secretaría de Desarrollo Urbano y Medio Ambiente.
 
 *ADICIONADO, P.O. 23 DE DICIEMBRE DE 2023*
 
@@ -1447,11 +1447,11 @@ DE LOS ESTÍMULOS
 
 Para efectos de lo establecido en la Sección I de este Capítulo, los contribuyentes gozarán de un estímulo fiscal de conformidad con lo siguiente:
 
-Cuando exista una disminución de los compuestos y gases de efecto invernadero objeto de este impuesto y esta sea equivalente a un 20% o más entre un ejercicio fiscal y otro, se otorgará un estímulo fiscal a los contribuyentes que consistirá en una reducción en un 15% del impuesto que le corresponda pagar en el ejercicio inmediato siguiente en el que se observe la disminución.
+I. Cuando exista una disminución de los compuestos y gases de efecto invernadero objeto de este impuesto y esta sea equivalente a un 20% o más entre un ejercicio fiscal y otro, se otorgará un estímulo fiscal a los contribuyentes que consistirá en una reducción en un 15% del impuesto que le corresponda pagar en el ejercicio inmediato siguiente en el que se observe la disminución.
 
-Los contribuyentes podrán reducir de la base gravable hasta el 25% de las toneladas de bióxido de carbono equivalente, a través de la adquisición de reducciones certificadas de emisiones, que certifiquen la compensación de dichas emisiones a través de proyectos de reducción o absorción de emisiones de compuestos y gases de efecto invernadero.
+II. Los contribuyentes podrán reducir de la base gravable hasta el 25% de las toneladas de bióxido de carbono equivalente, a través de la adquisición de reducciones certificadas de emisiones, que certifiquen la compensación de dichas emisiones a través de proyectos de reducción o absorción de emisiones de compuestos y gases de efecto invernadero.
 
-En el caso que se demuestre que el contribuyente ha alcanzado la neutralidad de carbono, se podrá exentar en su totalidad el pago del impuesto.
+III. En el caso que se demuestre que el contribuyente ha alcanzado la neutralidad de carbono, se podrá exentar en su totalidad el pago del impuesto.
 
 *DEROGADO SEGUNDO PÁRRAFO, P.O. 16 DE DICIEMBRE DE 2025*
 
@@ -1577,7 +1577,7 @@ Los derechos por concepto de constancias, certificaciones, cotejo, búsqueda y c
 
 *REFORMADO [N. DE.E ESTE PÁRRAFO], P.O. 21 DE DICIEMBRE DE 2017*
 
-Búsqueda de expedientes y documentos, tres veces el valor diario de la Unidad de Medida y Actualización.
+I. Búsqueda de expedientes y documentos, tres veces el valor diario de la Unidad de Medida y Actualización.
 
 *ADICIONADO, P.O. 21 DE DICIEMBRE DE 2017*
 
@@ -1589,79 +1589,79 @@ Tratándose de certificación de expedientes de procedimientos judiciales o admi
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Legalización o ratificación de firmas, por cada firma, tres veces el valor diario de la Unidad de Medida y Actualización;
+II. Legalización o ratificación de firmas, por cada firma, tres veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Resoluciones u opiniones administrativas, sobre documentos, operaciones o trámites y regularizaciones, tres veces el valor diario de la Unidad de Medida y Actualización;
+III. Resoluciones u opiniones administrativas, sobre documentos, operaciones o trámites y regularizaciones, tres veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Apostillamiento de documentos, cinco veces el valor diario de la Unidad de Medida y Actualización;
+IV. Apostillamiento de documentos, cinco veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Otorgamiento de constancia por el registro de título profesional ante el Poder Judicial del Estado, tres veces el valor diario de la Unidad de Medida y Actualización;
+V. Otorgamiento de constancia por el registro de título profesional ante el Poder Judicial del Estado, tres veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2014*
 
-Impresión de copias de traslado en los emplazamientos por exhorto en los que se utilice la Comunicación Procesal electrónica, 60 centavos por hoja;
+VI. Impresión de copias de traslado en los emplazamientos por exhorto en los que se utilice la Comunicación Procesal electrónica, 60 centavos por hoja;
 
 *REFORMADA, P.O. 22 DE NOVIEMBRE DE 2018*
 
-Copia certificada o simple de los registros electrónicos de las audiencias que se llevan a cabo en los procedimientos, una vez el valor diario de la Unidad de Medida y Actualización, por cada disco que expida;
+VII. Copia certificada o simple de los registros electrónicos de las audiencias que se llevan a cabo en los procedimientos, una vez el valor diario de la Unidad de Medida y Actualización, por cada disco que expida;
 
 *REFORMADA, P.O. 22 DE NOVIEMBRE DE 2018*
 
-Registro de Valuador Profesional, seis veces el valor diario de la Unidad de Medida y Actualización;
+VIII. Registro de Valuador Profesional, seis veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2024*
 
-Dictamen de viabilidad financiera para la instalación de establecimientos operadores de cruces y captación de apuestas, el valor anual de la Unidad de Medida y Actualización;
+IX. Dictamen de viabilidad financiera para la instalación de establecimientos operadores de cruces y captación de apuestas, el valor anual de la Unidad de Medida y Actualización;
 
 *ADICIONADA, P.O. 22 DE NOVIEMBRE DE 2018*
 
-Opinión de la entidad para la instalación de establecimientos operadores de cruces y captación de apuestas, el valor anual de la Unidad de Medida y Actualización.
+X. Opinión de la entidad para la instalación de establecimientos operadores de cruces y captación de apuestas, el valor anual de la Unidad de Medida y Actualización.
 
 *ADICIONADA, P.O. 21 DE SEPTIEMBRE DE 2021*
 
-Los servicios prestados por la Fiscalía General de Justicia, causarán conforme a la siguiente tarifa:
+XI. Los servicios prestados por la Fiscalía General de Justicia, causarán conforme a la siguiente tarifa:
 
-\- (DEROGADO, P.O. 1 DE DICIEMBRE DE 2021)
+a). - (DEROGADO, P.O. 1 DE DICIEMBRE DE 2021)
 
-\- (DEROGADO, P.O. 1 DE DICIEMBRE DE 2021)
+b). - (DEROGADO, P.O. 1 DE DICIEMBRE DE 2021)
 
-\- (DEROGADO, P.O. 1 DE DICIEMBRE DE 2021)
+c). - (DEROGADO, P.O. 1 DE DICIEMBRE DE 2021)
 
-\- Traslado de motocicleta, automóvil, SUV o camioneta al depósito oficial de vehículos asegurados o puestos a disposición, con equipo de grúa, con maniobra simple, ocho veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADO, P.O. 1 DE JULIO DE 2022*
-
-\- Resguardo de motocicleta, automóvil, SUV o camioneta, en encierros de la Fiscalía General del Estado, se pagará diariamente 0.5 veces el valor diario de la Unidad de Medida y Actualización;
+d). - Traslado de motocicleta, automóvil, SUV o camioneta al depósito oficial de vehículos asegurados o puestos a disposición, con equipo de grúa, con maniobra simple, ocho veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO, P.O. 1 DE JULIO DE 2022*
 
-\- Constancia de Antecedentes Penales, tres veces el valor diario de la Unidad de Medida y Actualización; y
+e). - Resguardo de motocicleta, automóvil, SUV o camioneta, en encierros de la Fiscalía General del Estado, se pagará diariamente 0.5 veces el valor diario de la Unidad de Medida y Actualización;
 
-\- (DEROGADO, P.O. 22 DE DICIEMBRE DE 2022).
+*REFORMADO, P.O. 1 DE JULIO DE 2022*
 
-*ADICIONADA, P.O. 20 DE DICIEMBRE DE 2024*
+f). - Constancia de Antecedentes Penales, tres veces el valor diario de la Unidad de Medida y Actualización; y
 
-La adquisición de bases de licitación pública para obtener el derecho de participar en los procedimientos de licitación, dieciocho veces el valor diario de la Unidad de Medida y Actualización;
-
-*ADICIONADA, P.O. 20 DE DICIEMBRE DE 2024*
-
-Tratándose de expedientes dentro de procedimientos de responsabilidades administrativas, se causarán conforme a lo siguiente:
-
-\- Por la expedición de copia simple, se pagará el cuatro por ciento del valor diario de la Unidad de Medida y Actualización, por hoja;
-
-\- Por la expedición de copia certificada, se pagará el seis por ciento del valor diario de la Unidad de Medida y Actualización, por hoja;
-
-\- Por cada imagen digitalizada, se pagará el dos por ciento del valor diario de la Unidad de Medida y Actualización, y el solicitante deberá proporcionar el medio magnético de almacenamiento; y
+g). - (DEROGADO, P.O. 22 DE DICIEMBRE DE 2022).
 
 *ADICIONADA, P.O. 20 DE DICIEMBRE DE 2024*
 
-Por la expedición de la constancia de cumplimiento de obligaciones fiscales, el importe de tres veces el valor de la Unidad de Medida y Actualización.
+XII. La adquisición de bases de licitación pública para obtener el derecho de participar en los procedimientos de licitación, dieciocho veces el valor diario de la Unidad de Medida y Actualización;
+
+*ADICIONADA, P.O. 20 DE DICIEMBRE DE 2024*
+
+XIII. Tratándose de expedientes dentro de procedimientos de responsabilidades administrativas, se causarán conforme a lo siguiente:
+
+a). - Por la expedición de copia simple, se pagará el cuatro por ciento del valor diario de la Unidad de Medida y Actualización, por hoja;
+
+b). - Por la expedición de copia certificada, se pagará el seis por ciento del valor diario de la Unidad de Medida y Actualización, por hoja;
+
+c). - Por cada imagen digitalizada, se pagará el dos por ciento del valor diario de la Unidad de Medida y Actualización, y el solicitante deberá proporcionar el medio magnético de almacenamiento; y
+
+*ADICIONADA, P.O. 20 DE DICIEMBRE DE 2024*
+
+XIV. Por la expedición de la constancia de cumplimiento de obligaciones fiscales, el importe de tres veces el valor de la Unidad de Medida y Actualización.
 
 *REFORMADO, P.O. 16 DE DICIEMBRE DE 2025*
 
@@ -1679,131 +1679,131 @@ Los derechos por concepto de adscripción de aspirante, exámenes para obtener l
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Por el examen para obtener la patente de aspirante de Notario Público, trescientas veces el valor diario de la Unidad de Medida y Actualización;
+I. Por el examen para obtener la patente de aspirante de Notario Público, trescientas veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Por el examen para obtener el fíat de Notario Público, cuatrocientas cincuenta veces el valor diario de la Unidad de Medida y Actualización;
+II. Por el examen para obtener el fíat de Notario Público, cuatrocientas cincuenta veces el valor diario de la Unidad de Medida y Actualización;
 
-(DEROGADA, P.O. 21 DE DICIEMBRE DE 2017)
+III. (DEROGADA, P.O. 21 DE DICIEMBRE DE 2017)
 
-(DEROGADA, P.O. 21 DE SEPTIEMBRE DE 2021)
+IV. (DEROGADA, P.O. 21 DE SEPTIEMBRE DE 2021)
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2019*
 
-En los términos de la Ley del Notariado para el Estado de Tamaulipas, por la adscripción de un aspirante a una Notaría Pública, doscientas cincuenta veces el valor diario de la Unidad de Medida y Actualización;
+V. En los términos de la Ley del Notariado para el Estado de Tamaulipas, por la adscripción de un aspirante a una Notaría Pública, doscientas cincuenta veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Por la integración del expediente del aspirante a Notario Público, se pagarán ocho veces el valor diario de la Unidad de Medida y Actualización; e
+VI. Por la integración del expediente del aspirante a Notario Público, se pagarán ocho veces el valor diario de la Unidad de Medida y Actualización; e
 
 *ADICIONADA, P.O. 17 DE DICIEMBRE DE 2014*
 
-Inscripción en la Dirección de Asuntos Notariales:
+VII. Inscripción en la Dirección de Asuntos Notariales:
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Por el registro de la patente notarial, cien veces el valor diario de la Unidad de Medida y Actualización;
+a). - Por el registro de la patente notarial, cien veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2019*
 
-\- Por el registro o actualización de la firma y sello del notario, quince veces el valor diario de la Unidad de Medida y Actualización;
+b). - Por el registro o actualización de la firma y sello del notario, quince veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Por el registro de la patente de aspirantes a notarios públicos, diez veces el valor diario de la Unidad de Medida y Actualización;
+c). - Por el registro de la patente de aspirantes a notarios públicos, diez veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2019*
 
-\- Por la autorización de cada libro del protocolo notarial, ocho veces y media el valor diario de la Unidad de Medida y Actualización;
+d). - Por la autorización de cada libro del protocolo notarial, ocho veces y media el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2019*
 
-\- Por la conservación de cada libro, apéndice e índice del protocolo notarial, diez veces el valor diario de la Unidad de Medida y Actualización, por cada uno;
+e). - Por la conservación de cada libro, apéndice e índice del protocolo notarial, diez veces el valor diario de la Unidad de Medida y Actualización, por cada uno;
 
-\- (DEROGADO, P.O. 21 DE DICIEMBRE DE 2017)
+f). - (DEROGADO, P.O. 21 DE DICIEMBRE DE 2017)
 
-\- (DEROGADO, P.O. 21 DE DICIEMBRE DE 2017)
+g). - (DEROGADO, P.O. 21 DE DICIEMBRE DE 2017)
 
-\- (DEROGADO, P.O. 21 DE DICIEMBRE DE 2017)
-
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2019*
-
-\- Recepción de avisos notariales relacionados con testamentos o poderes de conformidad con la Ley de Notariado del Estado de Tamaulipas, tres veces el valor diario de la Unidad de Medida y Actualización, por cada uno;
+h). - (DEROGADO, P.O. 21 DE DICIEMBRE DE 2017)
 
 *ADICIONADO, P.O. 18 DE DICIEMBRE DE 2019*
 
-\- Autorización de licencia para estar separado del cargo de Notario Público hasta por el término de un año, o por cargo público ciento cincuenta veces el valor diario de la Unidad de Medida y Actualización; y
+i). - Recepción de avisos notariales relacionados con testamentos o poderes de conformidad con la Ley de Notariado del Estado de Tamaulipas, tres veces el valor diario de la Unidad de Medida y Actualización, por cada uno;
 
 *ADICIONADO, P.O. 18 DE DICIEMBRE DE 2019*
 
-\- Por los avisos derivados de las prácticas notariales, se pagarán seis veces el valor diario de la Unidad de Medida y Actualización; por cada uno.
+j). - Autorización de licencia para estar separado del cargo de Notario Público hasta por el término de un año, o por cargo público ciento cincuenta veces el valor diario de la Unidad de Medida y Actualización; y
+
+*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2019*
+
+k). - Por los avisos derivados de las prácticas notariales, se pagarán seis veces el valor diario de la Unidad de Medida y Actualización; por cada uno.
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2019*
 
-Por la expedición de constancia de funciones notariales solicitadas por los notarios y adscritos del Estado de Tamaulipas, ocho veces el valor diario de la Unidad de Medida y Actualización;
+VIII. Por la expedición de constancia de funciones notariales solicitadas por los notarios y adscritos del Estado de Tamaulipas, ocho veces el valor diario de la Unidad de Medida y Actualización;
 
 *ADICIONADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-Los servicios prestados por la Dirección de Asuntos Notariales, se causarán conforme a lo siguiente:
+IX. Los servicios prestados por la Dirección de Asuntos Notariales, se causarán conforme a lo siguiente:
 
-\- Localización de instrumento inscrito en los protocolos, tres veces el valor diario de la Unidad de Medida y Actualización por año de búsqueda; expedición de copia certificada de los mismos, dos veces el valor diario de la Unidad de Medida y Actualización si las hojas del documento no exceden de 15; de 16 a 30 hojas cuatro veces el valor diario de la Unidad de Medida y Actualización; de 31 a 50 hojas seis veces el valor diario de la Unidad de Medida y Actualización; de 51 en adelante siete veces el valor diario de la Unidad de Medida y Actualización; certificado con reserva de prioridad 10 veces el valor diario de la Unidad de Medida y Actualización; certificado informativo, de no propiedad, de única propiedad, índice de titulares e informes, con el importe de seis veces el valor diario de la Unidad de Medida y Actualización;
+a). - Localización de instrumento inscrito en los protocolos, tres veces el valor diario de la Unidad de Medida y Actualización por año de búsqueda; expedición de copia certificada de los mismos, dos veces el valor diario de la Unidad de Medida y Actualización si las hojas del documento no exceden de 15; de 16 a 30 hojas cuatro veces el valor diario de la Unidad de Medida y Actualización; de 31 a 50 hojas seis veces el valor diario de la Unidad de Medida y Actualización; de 51 en adelante siete veces el valor diario de la Unidad de Medida y Actualización; certificado con reserva de prioridad 10 veces el valor diario de la Unidad de Medida y Actualización; certificado informativo, de no propiedad, de única propiedad, índice de titulares e informes, con el importe de seis veces el valor diario de la Unidad de Medida y Actualización;
 
-\- Expedición de testimonios, diez veces el valor diario de la Unidad de Medida y Actualización, despacho de copias certificadas para elaboración de testimonios, se cobrará hasta 15 hojas, una vez el valor diario de la Unidad de Medida y Actualización; hasta 40 hojas, dos veces el valor diario de la Unidad de Medida y Actualización; hasta 70 hojas, tres veces el valor diario de la Unidad de Medida y Actualización; hasta 105 hojas, cuatro veces el valor diario de la Unidad de Medida y Actualización; y de 106 hojas en adelante, cinco veces el valor diario de la Unidad de Medida y Actualización;
+b). - Expedición de testimonios, diez veces el valor diario de la Unidad de Medida y Actualización, despacho de copias certificadas para elaboración de testimonios, se cobrará hasta 15 hojas, una vez el valor diario de la Unidad de Medida y Actualización; hasta 40 hojas, dos veces el valor diario de la Unidad de Medida y Actualización; hasta 70 hojas, tres veces el valor diario de la Unidad de Medida y Actualización; hasta 105 hojas, cuatro veces el valor diario de la Unidad de Medida y Actualización; y de 106 hojas en adelante, cinco veces el valor diario de la Unidad de Medida y Actualización;
 
-\- Por la búsqueda de aviso de testamento en el Registro Local de Avisos de Testamento y en su caso la expedición de constancia de existencia o inexistencia de disposición testamentaria, solicitadas por particulares que acrediten su interés legítimo, cinco veces el valor diario de la Unidad de Medida y Actualización; y
+c). - Por la búsqueda de aviso de testamento en el Registro Local de Avisos de Testamento y en su caso la expedición de constancia de existencia o inexistencia de disposición testamentaria, solicitadas por particulares que acrediten su interés legítimo, cinco veces el valor diario de la Unidad de Medida y Actualización; y
 
-\- Por la búsqueda de aviso de poder en el Registro Local y/o Nacional de Avisos de Poderes y en su caso la expedición de constancia de existencia o inexistencia del mismo, solicitadas por particulares que acrediten su interés legítimo, cinco veces el valor diario de la Unidad de Medida y Actualización.
-
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2023*
-
-\- Por la expedición, cambio o actualización de contraseña en el Registro Local de Avisos de Testamentos o en el Registro Nacional de Poderes, ocho veces el valor diario de la Unidad de Medida y Actualización;
+d). - Por la búsqueda de aviso de poder en el Registro Local y/o Nacional de Avisos de Poderes y en su caso la expedición de constancia de existencia o inexistencia del mismo, solicitadas por particulares que acrediten su interés legítimo, cinco veces el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADO, P.O. 23 DE DICIEMBRE DE 2023*
 
-\- Por el aviso derivado de la ausencia temporal del Notario público, se pagarán seis veces el valor diario de la Unidad de Medida y Actualización, por cada uno;
+e). - Por la expedición, cambio o actualización de contraseña en el Registro Local de Avisos de Testamentos o en el Registro Nacional de Poderes, ocho veces el valor diario de la Unidad de Medida y Actualización;
+
+*REFORMADO, P.O. 23 DE DICIEMBRE DE 2023*
+
+f). - Por el aviso derivado de la ausencia temporal del Notario público, se pagarán seis veces el valor diario de la Unidad de Medida y Actualización, por cada uno;
 
 *ADICIONADO, P.O. 23 DE DICIEMBRE DE 2023*
 
-\- Por la expedición o reimpresión de credenciales impresas y/o digitales de identificación con vigencia de dos años, para Notarios y Adscritos en funciones de Notario, diez veces el valor diario de la Unidad de Medida y Actualización; y
+g). - Por la expedición o reimpresión de credenciales impresas y/o digitales de identificación con vigencia de dos años, para Notarios y Adscritos en funciones de Notario, diez veces el valor diario de la Unidad de Medida y Actualización; y
 
 *ADICIONADO, P.O. 23 DE DICIEMBRE DE 2023*
 
-\- Por la autorización anual para el uso de los medios electrónicos de los portales de aviso local de testamentos y registro nacional de avisos de poderes, para Notarios y Adscritos en funciones de Notario, tres veces el valor diario de la Unidad de Medida y Actualización.
+h). - Por la autorización anual para el uso de los medios electrónicos de los portales de aviso local de testamentos y registro nacional de avisos de poderes, para Notarios y Adscritos en funciones de Notario, tres veces el valor diario de la Unidad de Medida y Actualización.
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2019*
 
-Por el registro de cambio de domicilio de la Notaría Pública, cinco veces el valor diario de la Unidad de Medida y Actualización.
+X. Por el registro de cambio de domicilio de la Notaría Pública, cinco veces el valor diario de la Unidad de Medida y Actualización.
 
 ###### Artículo 61.
 
 No causarán los derechos establecidos en el artículo 59 de esta ley:
 
-Las certificaciones, busca, cotejo y copias de documentos, así como la legalización y ratificación de firmas, comprendidas en otros capítulos de este Título;
+I. Las certificaciones, busca, cotejo y copias de documentos, así como la legalización y ratificación de firmas, comprendidas en otros capítulos de este Título;
 
-Las certificaciones y copias certificadas expedidas a quejosos para ser exhibidas en juicios de amparo promovidos contra actos del Gobierno del Estado. En estos casos deberá expresarse que su expedición se efectúa para ser presentada en el juicio de amparo respectivo;
-
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2021*
-
-Las legalizaciones de firmas solicitadas oficiosamente por las autoridades judiciales en causas criminales y las solicitudes también de oficio por otras autoridades a condición, en este último caso, de que no sean para beneficio directo del solicitante o de otro particular;
+II. Las certificaciones y copias certificadas expedidas a quejosos para ser exhibidas en juicios de amparo promovidos contra actos del Gobierno del Estado. En estos casos deberá expresarse que su expedición se efectúa para ser presentada en el juicio de amparo respectivo;
 
 *REFORMADA, P.O. 1 DE DICIEMBRE DE 2021*
 
-Las copias certificadas, certificaciones, ratificaciones, cotejo, legalización de firmas, busca de copias de documentos solicitados oficiosamente, por servidores públicos del Gobierno del Estado, de los Municipios o de la Federación en ejercicio y en cumplimiento de sus funciones;
+III. Las legalizaciones de firmas solicitadas oficiosamente por las autoridades judiciales en causas criminales y las solicitudes también de oficio por otras autoridades a condición, en este último caso, de que no sean para beneficio directo del solicitante o de otro particular;
 
 *REFORMADA, P.O. 1 DE DICIEMBRE DE 2021*
 
-Las certificaciones y copias certificadas de los documentos solicitados por las víctimas del delito dentro de procesos penales, de conformidad con los principios establecidos y definidos en la Ley General de Víctimas y el Código Nacional de Procedimientos Penales;
+IV. Las copias certificadas, certificaciones, ratificaciones, cotejo, legalización de firmas, busca de copias de documentos solicitados oficiosamente, por servidores públicos del Gobierno del Estado, de los Municipios o de la Federación en ejercicio y en cumplimiento de sus funciones;
+
+*REFORMADA, P.O. 1 DE DICIEMBRE DE 2021*
+
+V. Las certificaciones y copias certificadas de los documentos solicitados por las víctimas del delito dentro de procesos penales, de conformidad con los principios establecidos y definidos en la Ley General de Víctimas y el Código Nacional de Procedimientos Penales;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2024*
 
-La expedición de copias simples, certificadas o autenticadas de averiguaciones previas y carpetas de investigación.
+VI. La expedición de copias simples, certificadas o autenticadas de averiguaciones previas y carpetas de investigación.
 
 Por la primera expedición de copias simples, certificadas o autenticadas de expedientes de procedimientos de responsabilidades administrativas.
 
 *ADICIONADA [N. DE E. CON SUS NUMERALES], P.O. 1 DE DICIEMBRE DE 2021*
 
-Emisión de dictámenes periciales, en las siguientes materias:
+VII. Emisión de dictámenes periciales, en las siguientes materias:
 
 1\. Construcción o topografía,
 
@@ -1821,7 +1821,7 @@ Emisión de dictámenes periciales, en las siguientes materias:
 
 *ADICIONADA, P.O. 1 DE DICIEMBRE DE 2021*
 
-Emisión de dictamen de paternidad o prueba para determinación de perfiles genéticos.
+VIII. Emisión de dictamen de paternidad o prueba para determinación de perfiles genéticos.
 
 #### Capítulo II · DE LOS SERVICIOS DE REGISTRO
 
@@ -1833,7 +1833,7 @@ Los derechos por actas del Registro Civil se causarán conforme a la siguiente t
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 22 DE SEPTIEMBRE DE 2023*
 
-INSCRIPCIONES.
+I. INSCRIPCIONES.
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2020*
 
@@ -1851,15 +1851,15 @@ El trámite de Reposición de Acta, que corresponde a incorporar un Registro de 
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2019*
 
-\- Expedidas en la República Mexicana, ocho veces el valor diario de la Unidad de Medida y Actualización;
+a). - Expedidas en la República Mexicana, ocho veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2019*
 
-\- Expedidas en el extranjero, diez veces el valor diario de la Unidad de Medida y Actualización; y
+b). - Expedidas en el extranjero, diez veces el valor diario de la Unidad de Medida y Actualización; y
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Por el registro de divorcio tramitado en sede Notarial, ocho veces el valor diario de la Unidad de Medida y Actualización.
+c). - Por el registro de divorcio tramitado en sede Notarial, ocho veces el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADO, P.O. 23 DE DICIEMBRE DE 2023*
 
@@ -1869,45 +1869,45 @@ El trámite de Reposición de Acta, que corresponde a incorporar un Registro de 
 
 5.- El registro de actos celebrados en el extranjero causarán una cuota igual al importe de diez veces el valor diario de la Unidad de Medida y Actualización.
 
-REGULARIZACIONES Y CANCELACIONES.
+II. REGULARIZACIONES Y CANCELACIONES.
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- La inscripción de las resoluciones judiciales de cancelación o rectificación de actas del estado civil causarán la cuota igual al importe de dos veces el valor diario de la Unidad de Medida y Actualización;
+a). - La inscripción de las resoluciones judiciales de cancelación o rectificación de actas del estado civil causarán la cuota igual al importe de dos veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO, P.O. 22 DE SEPTIEMBRE DE 2023*
 
-\- La corrección de errores en inscripciones causará la cuota igual al importe de tres veces el valor diario de la Unidad de Medida y Actualización;
+b). - La corrección de errores en inscripciones causará la cuota igual al importe de tres veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO, P.O. 22 DE SEPTIEMBRE DE 2023*
 
-\- Por la anotación del cambio de régimen patrimonial del matrimonio, efectuado por la vía judicial o ante Notario Público, diez veces el valor diario de la Unidad de Medida y Actualización; y
+c). - Por la anotación del cambio de régimen patrimonial del matrimonio, efectuado por la vía judicial o ante Notario Público, diez veces el valor diario de la Unidad de Medida y Actualización; y
 
 *ADICIONADO, P.O. 22 DE SEPTIEMBRE DE 2023*
 
-\- Por la cancelación de constancia de concubinato el importe a una vez el valor diario de la Unidad de Medida y Actualización.
+d). - Por la cancelación de constancia de concubinato el importe a una vez el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2015*
 
-CERTIFICACIONES.
+III. CERTIFICACIONES.
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2017*
 
-\- Por la expedición de certificaciones de actas y constancias que obren en los libros del Registro Civil, causarán la cuota igual al importe de una vez el valor diario de la Unidad de Medida y Actualización por hoja, así mismo por la expedición de certificaciones de actas de manera digital, causarán la cuota igual al importe de una vez el valor diario de la Unidad de Medida y Actualización por hoja.
+a). - Por la expedición de certificaciones de actas y constancias que obren en los libros del Registro Civil, causarán la cuota igual al importe de una vez el valor diario de la Unidad de Medida y Actualización por hoja, así mismo por la expedición de certificaciones de actas de manera digital, causarán la cuota igual al importe de una vez el valor diario de la Unidad de Medida y Actualización por hoja.
 
 *REFORMADO, P.O. 23 DE DICIEMBRE DE 2023*
 
-\- Las certificaciones de firmas, inscripciones, anotaciones, índices o apéndices que obren en los libros o en la base de datos de cualquier Oficialía o del archivo central del Registro Civil, causarán la cuota igual al importe de una vez el valor diario de la Unidad de Medida y Actualización, por hoja;
+b). - Las certificaciones de firmas, inscripciones, anotaciones, índices o apéndices que obren en los libros o en la base de datos de cualquier Oficialía o del archivo central del Registro Civil, causarán la cuota igual al importe de una vez el valor diario de la Unidad de Medida y Actualización, por hoja;
 
 *REFORMADO, P.O. 23 DE DICIEMBRE DE 2023*
 
-\- Por la expedición de copias certificadas de actas que obren en la base de datos del Registro Civil, en lugar distinto al de su registro, por medio de la conexión estatal entre la Coordinación General, Oficialías y Cajeros Automatizados, el importe igual a una vez el valor diario de la Unidad de Medida y Actualización, así mismo por la expedición de certificaciones de actas de manera digital, causarán la cuota igual al importe de una vez el valor diario de la Unidad de Medida y Actualización por hoja; y
+c). - Por la expedición de copias certificadas de actas que obren en la base de datos del Registro Civil, en lugar distinto al de su registro, por medio de la conexión estatal entre la Coordinación General, Oficialías y Cajeros Automatizados, el importe igual a una vez el valor diario de la Unidad de Medida y Actualización, así mismo por la expedición de certificaciones de actas de manera digital, causarán la cuota igual al importe de una vez el valor diario de la Unidad de Medida y Actualización por hoja; y
 
 *ADICIONADO, P.O. 23 DE DICIEMBRE DE 2023*
 
-\- Por la expedición de la certificación de la constancia de no deudor alimentario que obren en la Coordinación del Registro Civil y/o Oficialías, el importe de dos veces el valor diario de la Unidad de Medida y Actualización por hoja.
+d). - Por la expedición de la certificación de la constancia de no deudor alimentario que obren en la Coordinación del Registro Civil y/o Oficialías, el importe de dos veces el valor diario de la Unidad de Medida y Actualización por hoja.
 
-DIVORCIO ADMINISTRATIVO.
+IV. DIVORCIO ADMINISTRATIVO.
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2017*
 
@@ -1915,31 +1915,31 @@ Por la realización del trámite para la obtención de divorcio administrativo q
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2014*
 
-DIVERSOS.
+V. DIVERSOS.
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Por la búsqueda de actas, actos o documentos en los libros del archivo respectivo, y en su caso, la expedición de la constancia que previo a su búsqueda se determine que no obran asentados o no existen en los libros, dos veces el valor diario de la Unidad de Medida y Actualización; la búsqueda comprenderá periodos de diez años o fracción del registro que corresponda, si la búsqueda se solicita ante la Coordinación General, ésta se hará por municipio y, si se solicita ante alguna de las oficialías del Registro Civil, ésta se realizará únicamente en el acervo con que cuente la oficialía;
+a). - Por la búsqueda de actas, actos o documentos en los libros del archivo respectivo, y en su caso, la expedición de la constancia que previo a su búsqueda se determine que no obran asentados o no existen en los libros, dos veces el valor diario de la Unidad de Medida y Actualización; la búsqueda comprenderá periodos de diez años o fracción del registro que corresponda, si la búsqueda se solicita ante la Coordinación General, ésta se hará por municipio y, si se solicita ante alguna de las oficialías del Registro Civil, ésta se realizará únicamente en el acervo con que cuente la oficialía;
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- La búsqueda de actas o registros en la base de datos del sistema del Registro Civil, se realizará de manera gratuita y, en su caso, la expedición de la constancia de inexistencia tendrá un costo de dos veces el valor diario de la Unidad de Medida y Actualización; la búsqueda comprenderá cualquier periodo que la base de datos contenga;
+b). - La búsqueda de actas o registros en la base de datos del sistema del Registro Civil, se realizará de manera gratuita y, en su caso, la expedición de la constancia de inexistencia tendrá un costo de dos veces el valor diario de la Unidad de Medida y Actualización; la búsqueda comprenderá cualquier periodo que la base de datos contenga;
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Por la emisión de constancias de registros extemporáneos, una vez el valor diario de la Unidad de Medida y Actualización;
+c). - Por la emisión de constancias de registros extemporáneos, una vez el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Por el trámite de actas foráneas inscritas en otros Estados de la República; así como por prestar el servicio de trámite de actas o constancias diversas, inscritas en el Estado, solicitadas de lugar distinto al de su inscripción, dos veces el valor diario de la Unidad de Medida y Actualización;
+d). - Por el trámite de actas foráneas inscritas en otros Estados de la República; así como por prestar el servicio de trámite de actas o constancias diversas, inscritas en el Estado, solicitadas de lugar distinto al de su inscripción, dos veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Por la expedición de copias certificadas de actas, de distinto Estado del país, a través de la Conexión Interestatal entre la Coordinación General y la base nacional de datos de (sic) Registro Nacional de Población, el importe igual a tres veces el valor diario de la Unidad de Medida y Actualización; y
+e). - Por la expedición de copias certificadas de actas, de distinto Estado del país, a través de la Conexión Interestatal entre la Coordinación General y la base nacional de datos de (sic) Registro Nacional de Población, el importe igual a tres veces el valor diario de la Unidad de Medida y Actualización; y
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Por el trámite y expedición de constancias diversas derivadas de la actividad del registro civil, distintas a las enunciadas en las fracciones del presente artículo, una vez el valor diario de la Unidad de Medida y Actualización.
+f). - Por el trámite y expedición de constancias diversas derivadas de la actividad del registro civil, distintas a las enunciadas en las fracciones del presente artículo, una vez el valor diario de la Unidad de Medida y Actualización.
 
 ###### Artículo 63.
 
@@ -1957,13 +1957,13 @@ Los servicios que se presten en el Instituto Registral y Catastral del Estado de
 
 *REFORMADO [N. DE E ESTE PÁRRAFO], P.O. 23 DE DICIEMBRE DE 2023*
 
-La inscripción o registro de títulos, ya se trate de documentos públicos o privados, protocolización de informaciones ad-perpetuam, resoluciones judiciales, administrativas, o de cualquier otra clase por virtud de las cuales se adquiera, transmita, modifique o extinga el dominio o la posesión de bienes inmuebles, o de contratos no mercantiles de enajenación de bienes inmuebles, sobre el valor 8 al millar; por lo que hace a la inscripción de Cancelaciones de cualquier índole, se pagará el importe de diez veces el valor diario de la Unidad de Medida y Actualización por inscripción practicada; en ningún caso la cantidad a pagar será mayor a quinientas veces el valor diario de la Unidad de Medida y Actualización.
+I. La inscripción o registro de títulos, ya se trate de documentos públicos o privados, protocolización de informaciones ad-perpetuam, resoluciones judiciales, administrativas, o de cualquier otra clase por virtud de las cuales se adquiera, transmita, modifique o extinga el dominio o la posesión de bienes inmuebles, o de contratos no mercantiles de enajenación de bienes inmuebles, sobre el valor 8 al millar; por lo que hace a la inscripción de Cancelaciones de cualquier índole, se pagará el importe de diez veces el valor diario de la Unidad de Medida y Actualización por inscripción practicada; en ningún caso la cantidad a pagar será mayor a quinientas veces el valor diario de la Unidad de Medida y Actualización.
 
 *DEROGADO SEGUNDO PÁRRAFO, P.O. 16 DE DICIEMBRE DE 2025*
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 17 DE DICIEMBRE DE 2020*
 
-Por la calificación de todo documento que fue pasado ante la Fe del Fedatario Público y sea devuelto al mismo, denegado y/o con defecto, por carecer u omitir requisitos de forma, en lo que a continuación se menciona: Falta de firma y/o sello del Fedatario en el instrumento público o privado a Inscribir; omisión de datos de registro y/o datos de registro incorrectos; no acompañar en los Instrumentos Públicos traslativos de dominio los requisitos a que hace referencia el artículo 142 de la Ley del Registro Público de la Propiedad Inmueble y del Comercio y/o al presentarlos, éstos se encuentren con discrepancia a lo señalado en el Instrumento; omitir realizar las aclaraciones inherentes al estado civil y régimen conyugal; falta del duplicado del documento a inscribir; omitir dar cumplimiento al artículo 104 de la Ley Registral; por pago de derechos incompleto; incumplimiento a lo establecido en el artículo 96, fracción VI de la Ley del Notariado para el Estado de Tamaulipas; inconsistencias en los documentos ingresados para su inscripción por cuanto hace a la descripción del Bien Inmueble; para su reingreso por alguna de las causas ya descritas, se deberá cubrir el importe de una vez el valor diario de la Unidad de Medida y Actualización; si para su primer reingreso no se cubre la Unidad de Medida y Actualización señalada, se sumará a su siguiente reingreso.
+II. Por la calificación de todo documento que fue pasado ante la Fe del Fedatario Público y sea devuelto al mismo, denegado y/o con defecto, por carecer u omitir requisitos de forma, en lo que a continuación se menciona: Falta de firma y/o sello del Fedatario en el instrumento público o privado a Inscribir; omisión de datos de registro y/o datos de registro incorrectos; no acompañar en los Instrumentos Públicos traslativos de dominio los requisitos a que hace referencia el artículo 142 de la Ley del Registro Público de la Propiedad Inmueble y del Comercio y/o al presentarlos, éstos se encuentren con discrepancia a lo señalado en el Instrumento; omitir realizar las aclaraciones inherentes al estado civil y régimen conyugal; falta del duplicado del documento a inscribir; omitir dar cumplimiento al artículo 104 de la Ley Registral; por pago de derechos incompleto; incumplimiento a lo establecido en el artículo 96, fracción VI de la Ley del Notariado para el Estado de Tamaulipas; inconsistencias en los documentos ingresados para su inscripción por cuanto hace a la descripción del Bien Inmueble; para su reingreso por alguna de las causas ya descritas, se deberá cubrir el importe de una vez el valor diario de la Unidad de Medida y Actualización; si para su primer reingreso no se cubre la Unidad de Medida y Actualización señalada, se sumará a su siguiente reingreso.
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2019*
 
@@ -1975,15 +1975,15 @@ Por la solicitud de rectificación que realice el Fedatario Público a los Certi
 
 *REFORMADA, P.O. 22 DE FEBRERO DE 2022*
 
-La inscripción de la escritura constitutiva, cualquier modificación a la misma, aumento de capital social de sociedades civiles o asociaciones civiles sobre el capital, 4 al millar, si no se consigna el monto del capital social con el importe de diez veces el valor diario de la Unidad de Medida y Actualización; en ningún caso la cantidad a pagar será mayor a quinientas veces el valor diario de la Unidad de Medida y Actualización;
+III. La inscripción de la escritura constitutiva, cualquier modificación a la misma, aumento de capital social de sociedades civiles o asociaciones civiles sobre el capital, 4 al millar, si no se consigna el monto del capital social con el importe de diez veces el valor diario de la Unidad de Medida y Actualización; en ningún caso la cantidad a pagar será mayor a quinientas veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2019*
 
-Por la inscripción, revocación o renuncia de los poderes en materia inmobiliaria, por cada apoderado se cobrará cinco veces el valor diario de la Unidad de Medida y Actualización;
+IV. Por la inscripción, revocación o renuncia de los poderes en materia inmobiliaria, por cada apoderado se cobrará cinco veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 20 DE DICIEMBRE DE 2024*
 
-La inscripción o anotación de embargos, servidumbres, fianzas o de gravámenes o limitaciones a la propiedad y a la posesión de bienes inmuebles, como consecuencia de contratos, resolución judicial o disposición testamentaria, cuatro al millar; en ningún caso la cantidad a pagar será mayor a quinientas veces el valor diario de la Unidad de Medida y Actualización. En el caso de las autoridades fiscales federales, la base para el cálculo del derecho será el avalúo del bien inmueble embargado a través del Procedimiento Administrativo de Ejecución.
+V. La inscripción o anotación de embargos, servidumbres, fianzas o de gravámenes o limitaciones a la propiedad y a la posesión de bienes inmuebles, como consecuencia de contratos, resolución judicial o disposición testamentaria, cuatro al millar; en ningún caso la cantidad a pagar será mayor a quinientas veces el valor diario de la Unidad de Medida y Actualización. En el caso de las autoridades fiscales federales, la base para el cálculo del derecho será el avalúo del bien inmueble embargado a través del Procedimiento Administrativo de Ejecución.
 
 *ADICIONADO, P.O. 20 DE DICIEMBRE DE 2024*
 
@@ -1995,33 +1995,33 @@ En el caso de ampliación de embargo previamente registrado y tratándose de div
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2020*
 
-La inscripción de créditos hipotecarios, refaccionarios y de habilitación o avío otorgados por instituciones de crédito, de seguros o de fianzas sobre el importe de la operación, 4 al millar.
+VI. La inscripción de créditos hipotecarios, refaccionarios y de habilitación o avío otorgados por instituciones de crédito, de seguros o de fianzas sobre el importe de la operación, 4 al millar.
 
 *REFORMADO, P.O. 22 DE FEBRERO DE 2022*
 
 En ningún caso la cantidad a pagar será mayor a quinientas veces el valor diario de la Unidad de Medida y Actualización;
 
-(DEROGADA, P.O. 17 DE DICIEMBRE DE 2020)
+VII. (DEROGADA, P.O. 17 DE DICIEMBRE DE 2020)
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-La inscripción de testamentos y de constancias relativas a actuaciones en juicios sucesorios, independientemente de los derechos por depósito de la inscripción de transmisiones a que haya lugar, con el importe de diez veces el valor diario de la Unidad de Medida y Actualización;
+VIII. La inscripción de testamentos y de constancias relativas a actuaciones en juicios sucesorios, independientemente de los derechos por depósito de la inscripción de transmisiones a que haya lugar, con el importe de diez veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-La inscripción de la condición de resolutoria sobre bienes inmuebles en los casos de venta, de pacto de reserva de dominio, de la prenda en general, de la prenda de frutos pendientes de bienes raíces y de la prenda de títulos de créditos, el 75 por ciento de las cuotas que establece la fracción I de este artículo y al practicarse la inscripción complementaria se cobrará el 25 por ciento restante;
+IX. La inscripción de la condición de resolutoria sobre bienes inmuebles en los casos de venta, de pacto de reserva de dominio, de la prenda en general, de la prenda de frutos pendientes de bienes raíces y de la prenda de títulos de créditos, el 75 por ciento de las cuotas que establece la fracción I de este artículo y al practicarse la inscripción complementaria se cobrará el 25 por ciento restante;
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 17 DE DICIEMBRE DE 2015*
 
-La inscripción de fraccionamientos de terrenos, así como de actos, contratos, convenios o resoluciones judiciales o administrativas por las que se lotifique, relotifique, divida, subdivida o fusione un inmueble por cada lote que resulte, causarán los derechos de inscripción siguientes:
+X. La inscripción de fraccionamientos de terrenos, así como de actos, contratos, convenios o resoluciones judiciales o administrativas por las que se lotifique, relotifique, divida, subdivida o fusione un inmueble por cada lote que resulte, causarán los derechos de inscripción siguientes:
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2017*
 
-\- Lote urbano, siete veces el valor diario de la Unidad de Medida y Actualización;
+a). - Lote urbano, siete veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2017*
 
-\- Lote rústico y/o campestre, cinco veces el valor diario de la Unidad de Medida y Actualización;
+b). - Lote rústico y/o campestre, cinco veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2020*
 
@@ -2033,23 +2033,23 @@ En el caso de las fusiones, el pago de derechos se hará, en los términos citad
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-El depósito de testamentos, búsqueda de testamento y expedición de constancias respectivas, por cada una seis veces el valor diario de la Unidad de Medida y Actualización;
+XI. El depósito de testamentos, búsqueda de testamento y expedición de constancias respectivas, por cada una seis veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-La cancelación del registro de cada sociedad civil o asociación civil por extinción de las mismas con el importe de diez veces el valor diario de la Unidad de Medida y Actualización;
+XII. La cancelación del registro de cada sociedad civil o asociación civil por extinción de las mismas con el importe de diez veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA [N. DE E. REPUBLICADA], P.O. 21 DE DICIEMBRE DE 2016*
 
-La cancelación de las inscripciones en los casos a que se refieren las fracciones V, VI, VII, XXII, XXIII y XXIV con el importe de diez veces el valor diario de la Unidad de Medida y Actualización, por cada anotación y por cada finca;
+XIII. La cancelación de las inscripciones en los casos a que se refieren las fracciones V, VI, VII, XXII, XXIII y XXIV con el importe de diez veces el valor diario de la Unidad de Medida y Actualización, por cada anotación y por cada finca;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-La cancelación de las inscripciones relativas a los casos comprendidos en la fracción IX de este artículo, con el importe de diez veces el valor diario de la Unidad de Medida y Actualización;
+XIV. La cancelación de las inscripciones relativas a los casos comprendidos en la fracción IX de este artículo, con el importe de diez veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2019*
 
-Expedición de copia certificada, dos veces el valor diario de la Unidad de Medida y Actualización si el documento no excede de 15 hojas; de 16 a 30 hojas cuatro veces el valor diario de la Unidad de Medida y Actualización; de 31 a 50 hojas seis veces el valor diario de la Unidad de Medida y Actualización; de 51 en adelante siete veces el valor diario de la Unidad de Medida y Actualización.
+XV. Expedición de copia certificada, dos veces el valor diario de la Unidad de Medida y Actualización si el documento no excede de 15 hojas; de 16 a 30 hojas cuatro veces el valor diario de la Unidad de Medida y Actualización; de 31 a 50 hojas seis veces el valor diario de la Unidad de Medida y Actualización; de 51 en adelante siete veces el valor diario de la Unidad de Medida y Actualización.
 
 Expedición de copia simples, una vez el valor diario de la Unidad de Medida y Actualización si el documento no excede de 15 hojas; de 16 a 30 hojas dos veces el valor diario de la Unidad de Medida y Actualización; de 31 a 50 hojas tres veces el valor diario de la Unidad de Medida y Actualización; de 51 en adelante cuatro veces el valor diario de la Unidad de Medida y Actualización.
 
@@ -2073,39 +2073,39 @@ Consulta del historial registral de la finca e inscripciones generadas a partir 
 
 Por la búsqueda de antecedentes registrales de propiedad por nombre del titular que correspondan a personas físicas y/o morales (civiles) realizadas desde el Portal de Servicios Telemáticos del Instituto Registral y Catastral de Tamaulipas, el importe de tres veces el valor diario de la Unidad de Medida y Actualización.
 
-(DEROGADA, P.O. 17 DE DICIEMBRE DE 2014)
+XVI. (DEROGADA, P.O. 17 DE DICIEMBRE DE 2014)
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-Por la expedición de Certificados con Reserva de Prioridad y/o avisos preventivos en los cuales se adquiera, trasmita, modifique o extinga el dominio o la posesión total o parcial de bienes inmuebles, o de contratos no mercantiles de enajenación de bienes inmuebles, el importe de diez veces el valor diario de la Unidad de Medida y Actualización, por cada propiedad;
+XVII. Por la expedición de Certificados con Reserva de Prioridad y/o avisos preventivos en los cuales se adquiera, trasmita, modifique o extinga el dominio o la posesión total o parcial de bienes inmuebles, o de contratos no mercantiles de enajenación de bienes inmuebles, el importe de diez veces el valor diario de la Unidad de Medida y Actualización, por cada propiedad;
 
 *DEROGADO SEGUNDO PÁRRAFO, P.O. 16 DE DICIEMBRE DE 2025*
 
 *REFORMADA [N. DE E. REPUBLICADA], P.O. 21 DE DICIEMBRE DE 2016*
 
-Por la inscripción de contratos de mutuo con garantía hipotecaria celebrados entre particulares, diez veces el valor diario de la Unidad de Medida y Actualización;
+XVIII. Por la inscripción de contratos de mutuo con garantía hipotecaria celebrados entre particulares, diez veces el valor diario de la Unidad de Medida y Actualización;
 
-(DEROGADA, P.O. 21 DE DICIEMBRE DE 2016)
+XIX. (DEROGADA, P.O. 21 DE DICIEMBRE DE 2016)
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-Por la inscripción de aclaración de actos, contratantes, bienes, derechos, y demás datos consagrados en el documento previamente inscrito en el Instituto Registral y Catastral del Estado, o por cualquier tipo de anotación, ocho veces el valor diario de la Unidad de Medida y Actualización;
+XX. Por la inscripción de aclaración de actos, contratantes, bienes, derechos, y demás datos consagrados en el documento previamente inscrito en el Instituto Registral y Catastral del Estado, o por cualquier tipo de anotación, ocho veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Por la inscripción de los títulos expedidos por el Registro Agrario Nacional tres veces el valor diario de la Unidad de Medida y Actualización;
+XXI. Por la inscripción de los títulos expedidos por el Registro Agrario Nacional tres veces el valor diario de la Unidad de Medida y Actualización;
 
 *ADICIONADA [N. DE E. REPUBLICADA], P.O. 21 DE DICIEMBRE DE 2016*
 
-Por la inscripción de contratos de arrendamiento, 4 al millar;
+XXII. Por la inscripción de contratos de arrendamiento, 4 al millar;
 
 *REFORMADA, P.O. 22 DE FEBRERO DE 2022*
 
-Por la inscripción de Contratos de Comodato, con el importe de diez veces el valor diario de la Unidad de Medida y Actualización;
+XXIII. Por la inscripción de Contratos de Comodato, con el importe de diez veces el valor diario de la Unidad de Medida y Actualización;
 
 *ADICIONADA [N. DE E. REPUBLICADA], P.O. 21 DE DICIEMBRE DE 2016*
 
-Por la inscripción de Contratos de Promesa de Compra-Venta, con el importe de diez veces el valor diario de la Unidad de Medida y Actualización.
+XXIV. Por la inscripción de Contratos de Promesa de Compra-Venta, con el importe de diez veces el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
@@ -2117,55 +2117,55 @@ Cuando los servicios se presten a través de telefax o cualquier otro medio de c
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2019*
 
-Por la reimpresión de un Certificado de Reserva de Prioridad, Certificado de Aviso Preventivo o Certificación de Inscripción expedido por alguna de las oficinas registrales dependientes del Instituto Registral y Catastral, se cobrará el importe de tres veces el valor diario de la Unidad de Medida y Actualización por finca a reimprimir, del cual deberá de proporcionar el número de entrada;
+XXV. Por la reimpresión de un Certificado de Reserva de Prioridad, Certificado de Aviso Preventivo o Certificación de Inscripción expedido por alguna de las oficinas registrales dependientes del Instituto Registral y Catastral, se cobrará el importe de tres veces el valor diario de la Unidad de Medida y Actualización por finca a reimprimir, del cual deberá de proporcionar el número de entrada;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 17 DE DICIEMBRE DE 2020*
 
-Por la expedición de una Constancia de Historial Registral en la que se describan sus antecedentes y/o tracto sucesivo por lo que hace únicamente a sus transmisiones de propiedad, respecto de un bien inmueble en los siguientes casos:
+XXVI. Por la expedición de una Constancia de Historial Registral en la que se describan sus antecedentes y/o tracto sucesivo por lo que hace únicamente a sus transmisiones de propiedad, respecto de un bien inmueble en los siguientes casos:
 
 *ADICIONADO, P.O. 18 DE DICIEMBRE DE 2019*
 
-\- De uno a cinco años, se cobrará el importe de ocho veces el valor diario de la Unidad de Medida y Actualización;
+a). - De uno a cinco años, se cobrará el importe de ocho veces el valor diario de la Unidad de Medida y Actualización;
 
 *ADICIONADO, P.O. 18 DE DICIEMBRE DE 2019*
 
-\- De uno a diez años, se cobrará el importe de trece veces el valor diario de la Unidad de Medida y Actualización; y
+b). - De uno a diez años, se cobrará el importe de trece veces el valor diario de la Unidad de Medida y Actualización; y
 
 *ADICIONADO, P.O. 18 DE DICIEMBRE DE 2019*
 
-\- De uno a más de diez años, se cobrará el importe de dieciocho veces el valor diario de la Unidad de Medida y Actualización.
+c). - De uno a más de diez años, se cobrará el importe de dieciocho veces el valor diario de la Unidad de Medida y Actualización.
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 18 DE DICIEMBRE DE 2019*
 
-Por la solicitud de Inscripción al Programa Alerta Patrimonial Tam, la cual tendrá una vigencia anual en los siguientes términos:
+XXVII. Por la solicitud de Inscripción al Programa Alerta Patrimonial Tam, la cual tendrá una vigencia anual en los siguientes términos:
 
-\- De una finca, se pagará el importe de tres veces el valor diario de la Unidad de Medida y Actualización;
+a). - De una finca, se pagará el importe de tres veces el valor diario de la Unidad de Medida y Actualización;
 
-\- De una a tres fincas, se pagará el importe de nueve veces el valor diario de la Unidad de Medida y Actualización;
+b). - De una a tres fincas, se pagará el importe de nueve veces el valor diario de la Unidad de Medida y Actualización;
 
-\- De cuatro a siete fincas, se pagará el importe de catorce veces el valor diario de la Unidad de Medida y Actualización;
+c). - De cuatro a siete fincas, se pagará el importe de catorce veces el valor diario de la Unidad de Medida y Actualización;
 
-\- De ocho a once fincas, se pagará el importe de diecinueve veces el valor diario de la Unidad de Medida y Actualización;
+d). - De ocho a once fincas, se pagará el importe de diecinueve veces el valor diario de la Unidad de Medida y Actualización;
 
-\- De doce a quince fincas, se pagará el importe de veinticinco veces el valor diario de la Unidad de Medida y Actualización;
+e). - De doce a quince fincas, se pagará el importe de veinticinco veces el valor diario de la Unidad de Medida y Actualización;
 
-\- De dieciséis a veinte fincas, se pagará el importe de treinta y un veces el valor diario de la Unidad de Medida y Actualización;
+f). - De dieciséis a veinte fincas, se pagará el importe de treinta y un veces el valor diario de la Unidad de Medida y Actualización;
 
-\- De veintiún a veinticinco fincas, se pagará el importe de treinta y siete veces el valor diario de la Unidad de Medida y Actualización; y
+g). - De veintiún a veinticinco fincas, se pagará el importe de treinta y siete veces el valor diario de la Unidad de Medida y Actualización; y
 
-\- De más de veintiséis fincas, se pagará el importe de cincuenta veces el valor diario de la Unidad de Medida y Actualización.
+h). - De más de veintiséis fincas, se pagará el importe de cincuenta veces el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADA, P.O. 22 DE FEBRERO DE 2022*
 
-Por la impresión de asientos registrales, se pagará el importe de tres veces el valor diario de la Unidad de Medida y Actualización;
+XXVIII. Por la impresión de asientos registrales, se pagará el importe de tres veces el valor diario de la Unidad de Medida y Actualización;
 
 *ADICIONADA, P.O. 22 DE FEBRERO DE 2022*
 
-La adquisición de hojas de papel seguridad mediante paquetes de 25 hojas por un pago de recuperación, tres veces el valor diario de la Unidad de Medida y Actualización; y
+XXIX. La adquisición de hojas de papel seguridad mediante paquetes de 25 hojas por un pago de recuperación, tres veces el valor diario de la Unidad de Medida y Actualización; y
 
 *ADICIONADA, P.O. 22 DE FEBRERO DE 2022*
 
-Por la revisión previa de cualquier tipo de documentos que en lo subsecuente se solicite su inscripción, el importe de diez veces el valor diario de la Unidad de Medida y Actualización.
+XXX. Por la revisión previa de cualquier tipo de documentos que en lo subsecuente se solicite su inscripción, el importe de diez veces el valor diario de la Unidad de Medida y Actualización.
 
 *[N. DE E. ESTE PÁRRAFO PERTENECE A LA FRACCIÓN XXX, P.O. 22 DE FEBRERO DE 2022.]*
 
@@ -2181,7 +2181,7 @@ Para la determinación y cobro de los derechos que establece el artículo anteri
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2019*
 
-Se tendrá como base de cálculo para los efectos de la aplicación del pago de derechos de registro, y en los casos relativos a la enajenación de los bienes inmuebles, el valor más alto entre el precio pactado y el del avalúo pericial que al efecto expida la Dirección de Catastro del municipio correspondiente.
+I. Se tendrá como base de cálculo para los efectos de la aplicación del pago de derechos de registro, y en los casos relativos a la enajenación de los bienes inmuebles, el valor más alto entre el precio pactado y el del avalúo pericial que al efecto expida la Dirección de Catastro del municipio correspondiente.
 
 Tratándose de herencias y donaciones entre ascendientes y descendientes en línea recta, se tomará como base para el pago de derechos de registro, el resultado del valor del avalúo pericial expedido por la autoridad catastral municipal, al cual se le realizará la multiplicación por el veinticinco por ciento en caso de no estar determinado en el avalúo, de su resultado cubrirá lo correspondiente del ocho al millar.
 
@@ -2189,21 +2189,21 @@ Por lo que hace a la adquisición de herencias y donaciones entre cónyuges, se 
 
 Para efectos de determinar la vigencia del avalúo que sea expedido por la autoridad catastral municipal y el cual servirá de referencia para el cálculo del pago de derechos, tendrá que ser de fecha de expedición anterior a aquella en que el fedatario público autorice definitivamente la escritura, además debe ser del mismo año de elaboración del instrumento público.
 
-(DEROGADA, P.O. 17 DE DICIEMBRE DE 2015)
+II. (DEROGADA, P.O. 17 DE DICIEMBRE DE 2015)
 
-En toda transmisión de bienes o derechos reales que se realice por contrato o por resolución judicial, cuando en ella quedan comprendidos varios bienes, se pagará sobre el valor de cada uno de ellos. Si la transmisión comprende varios bienes y se realiza por una suma alzada, los interesados determinarán el valor que corresponda a cada uno de dichos bienes, a efecto de que sirva de base para el cobro de los derechos, debiendo observarse lo dispuesto en la fracción I de este artículo;
+III. En toda transmisión de bienes o derechos reales que se realice por contrato o por resolución judicial, cuando en ella quedan comprendidos varios bienes, se pagará sobre el valor de cada uno de ellos. Si la transmisión comprende varios bienes y se realiza por una suma alzada, los interesados determinarán el valor que corresponda a cada uno de dichos bienes, a efecto de que sirva de base para el cobro de los derechos, debiendo observarse lo dispuesto en la fracción I de este artículo;
 
-En las operaciones sobre bienes inmuebles, sujetos a condición suspensiva, resolutoria, reserva de dominio o cualquiera otra que deba originar una inscripción complementaria para su perfeccionamiento, se pagará de acuerdo a la tasa establecida en la fracción I del artículo 64 de esta ley;
+IV. En las operaciones sobre bienes inmuebles, sujetos a condición suspensiva, resolutoria, reserva de dominio o cualquiera otra que deba originar una inscripción complementaria para su perfeccionamiento, se pagará de acuerdo a la tasa establecida en la fracción I del artículo 64 de esta ley;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2015*
 
-Para la aplicación de los derechos comprendidos en la fracción I del artículo 64 de esta ley, en su caso, la nuda propiedad y el usufructo se considerará el 50 por ciento de cada uno, del valor del inmueble consignado en el avalúo pericial expedido por la autoridad catastral correspondiente. De la misma manera se procederá cuando se trate de derechos de uso, rentas vitalicias y otros casos similares;
+V. Para la aplicación de los derechos comprendidos en la fracción I del artículo 64 de esta ley, en su caso, la nuda propiedad y el usufructo se considerará el 50 por ciento de cada uno, del valor del inmueble consignado en el avalúo pericial expedido por la autoridad catastral correspondiente. De la misma manera se procederá cuando se trate de derechos de uso, rentas vitalicias y otros casos similares;
 
-Cuando se trate de contratos, demandas o resoluciones que se refieren a prestaciones periódicas, el valor se determinará en la suma de estas, si se puede determinar exactamente su cuantía, en caso contrario se tomará como base, la cantidad que resulte, haciendo el cómputo por un año; y
+VI. Cuando se trate de contratos, demandas o resoluciones que se refieren a prestaciones periódicas, el valor se determinará en la suma de estas, si se puede determinar exactamente su cuantía, en caso contrario se tomará como base, la cantidad que resulte, haciendo el cómputo por un año; y
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-En los casos en que los servicios que preste el Instituto Registral y Catastral del Estado de Tamaulipas, no se encuentren expresamente previstos en esta Sección, los derechos que a ellos corresponda se causarán por asimilación, aplicando las disposiciones relativas a casos con los que guarden semejanza, y; si por la naturaleza del acto no fuera susceptible asimilarlo a los actos comprendidos en esta Sección, causará derechos por su anotación a razón de siete veces el valor diario de la unidad de medida y actualización.
+VII. En los casos en que los servicios que preste el Instituto Registral y Catastral del Estado de Tamaulipas, no se encuentren expresamente previstos en esta Sección, los derechos que a ellos corresponda se causarán por asimilación, aplicando las disposiciones relativas a casos con los que guarden semejanza, y; si por la naturaleza del acto no fuera susceptible asimilarlo a los actos comprendidos en esta Sección, causará derechos por su anotación a razón de siete veces el valor diario de la unidad de medida y actualización.
 
 ###### Artículo 66.
 
@@ -2213,7 +2213,7 @@ Se exime del pago de los derechos a que se refiere el artículo 64 de esta ley, 
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 17 DE DICIEMBRE DE 2020*
 
-Por la inscripción de las escrituras, de terrenos que no excedan de 250 metros cuadrados y que hayan sido adquiridos a través de programas que implemente el Gobierno del Estado, por sí o a través de sus entidades; y a aquellos terrenos que excedan de los 250 metros cuadrados, siempre que se hayan adquirido en virtud de los procesos y/o programas de regularización que implemente el Gobierno del Estado, por sí o a través de sus entidades.
+I. Por la inscripción de las escrituras, de terrenos que no excedan de 250 metros cuadrados y que hayan sido adquiridos a través de programas que implemente el Gobierno del Estado, por sí o a través de sus entidades; y a aquellos terrenos que excedan de los 250 metros cuadrados, siempre que se hayan adquirido en virtud de los procesos y/o programas de regularización que implemente el Gobierno del Estado, por sí o a través de sus entidades.
 
 *REFORMADO, P.O. 20 DE DICIEMBRE DE 2011*
 
@@ -2221,39 +2221,39 @@ Para que se otorgue el beneficio señalado, el contribuyente debe acreditar no s
 
 *ADICIONADA, P.O. 16 DE DICIEMBRE DE 2025*
 
-Así como la adquisición de bienes inmuebles a través de los programas de apoyo a la vivienda que se instrumenten por el Gobierno Federal, Estatal, Municipal y Organismos Públicos Descentralizados, instituciones financieras o concedidas por los patrones a sus trabajadores pagará por derechos de registro el monto de tres veces el valor diario de la Unidad de Medida y Actualización cuando la superficie de terreno sea de 250 metros cuadrados de terreno o menor;
+I Bis. Así como la adquisición de bienes inmuebles a través de los programas de apoyo a la vivienda que se instrumenten por el Gobierno Federal, Estatal, Municipal y Organismos Públicos Descentralizados, instituciones financieras o concedidas por los patrones a sus trabajadores pagará por derechos de registro el monto de tres veces el valor diario de la Unidad de Medida y Actualización cuando la superficie de terreno sea de 250 metros cuadrados de terreno o menor;
 
-(DEROGADA, P.O. 16 DE DICIEMBRE DE 2025)
+II. (DEROGADA, P.O. 16 DE DICIEMBRE DE 2025)
 
-Por la inscripción de la cancelación de reserva de dominio solicitada por los organismos citados en la fracción anterior;
+III. Por la inscripción de la cancelación de reserva de dominio solicitada por los organismos citados en la fracción anterior;
 
 *REFORMADA [N. DE E. REPUBLICADA], P.O. 21 DE DICIEMBRE DE 2016*
 
-Por la inscripción de bienes inmuebles o derechos reales pertenecientes a la Nación, al Gobierno de Tamaulipas, sus Municipios y Organismos Públicos Descentralizados;
+IV. Por la inscripción de bienes inmuebles o derechos reales pertenecientes a la Nación, al Gobierno de Tamaulipas, sus Municipios y Organismos Públicos Descentralizados;
 
-Por la inscripción de títulos dentro del Programa de Regularización de la Tenencia de la Tierra en propiedad o posesión particular en el territorio del Estado, que permita la reinscripción al programa de Apoyos Directos al Campo, de los predios rurales privados, con superficies elegibles, carentes de documentación y libre de toda litis, que ya estén inscritos en dicho Programa, sin importar el nombre de éste;
+V. Por la inscripción de títulos dentro del Programa de Regularización de la Tenencia de la Tierra en propiedad o posesión particular en el territorio del Estado, que permita la reinscripción al programa de Apoyos Directos al Campo, de los predios rurales privados, con superficies elegibles, carentes de documentación y libre de toda litis, que ya estén inscritos en dicho Programa, sin importar el nombre de éste;
 
-(DEROGADA, P.O. 21 DE DICIEMBRE DE 2017)
+VI. (DEROGADA, P.O. 21 DE DICIEMBRE DE 2017)
 
 *REFORMADA, P.O. 24 DE SEPTIEMBRE DE 2024*
 
-Por la inscripción de fraccionamiento de terrenos, así como los actos, contratos, convenios o resoluciones por las que se lotifique o relotifique, divida o subdivida un inmueble, que por cualquier medio los organismos encargados de regularización de la tenencia de la tierra, federales, estatales o municipales, realicen o efectúen para regularizar la tenencia de la tierra a sus ocupantes, mediante su enajenación;
+VII. Por la inscripción de fraccionamiento de terrenos, así como los actos, contratos, convenios o resoluciones por las que se lotifique o relotifique, divida o subdivida un inmueble, que por cualquier medio los organismos encargados de regularización de la tenencia de la tierra, federales, estatales o municipales, realicen o efectúen para regularizar la tenencia de la tierra a sus ocupantes, mediante su enajenación;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2024*
 
-Por la inscripción de títulos de predios urbanos en tierras ejidales, tramitados a través de un organismo gubernamental;
+VIII. Por la inscripción de títulos de predios urbanos en tierras ejidales, tramitados a través de un organismo gubernamental;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2024*
 
-Por la inscripción del embargo de un inmueble cuando deriva de una sentencia laboral; o de un inmueble adjudicado al trabajador en ejecución de laudos o sentencias laborales;
+IX. Por la inscripción del embargo de un inmueble cuando deriva de una sentencia laboral; o de un inmueble adjudicado al trabajador en ejecución de laudos o sentencias laborales;
 
 *ADICIONADA, P.O. 20 DE DICIEMBRE DE 2024*
 
-Por la inscripción del acta constitutiva de las asociaciones civiles sin fines de lucro que contribuyan al desarrollo de programas sociales del Gobierno del Estado, a solicitud de la dependencia promotora; y
+X. Por la inscripción del acta constitutiva de las asociaciones civiles sin fines de lucro que contribuyan al desarrollo de programas sociales del Gobierno del Estado, a solicitud de la dependencia promotora; y
 
 *ADICIONADA, P.O. 20 DE DICIEMBRE DE 2024*
 
-Por la inscripción del embargo de un bien inmueble por resolución judicial en favor del acreedor alimentario.
+XI. Por la inscripción del embargo de un bien inmueble por resolución judicial en favor del acreedor alimentario.
 
 ###### Artículo 67.
 
@@ -2277,87 +2277,87 @@ Los servicios que se presten en el Instituto Registral y Catastral del Estado de
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-El examen de todo documento, sea público o privado, que se presente al Registro para su inscripción, cuando se rehúse éste por no ser inscribible o cuando por otros motivos se devuelva sin inscribir, dos veces el valor diario de la Unidad de Medida y Actualización;
+I. El examen de todo documento, sea público o privado, que se presente al Registro para su inscripción, cuando se rehúse éste por no ser inscribible o cuando por otros motivos se devuelva sin inscribir, dos veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-La inscripción de documentos cuyo tenor y autenticidad deban hacerse notorios en los términos que lo dispone el artículo 16 fracción II del Código de Comercio, con el importe de cien veces el valor diario de la Unidad de Medida y Actualización;
+II. La inscripción de documentos cuyo tenor y autenticidad deban hacerse notorios en los términos que lo dispone el artículo 16 fracción II del Código de Comercio, con el importe de cien veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 22 DE FEBRERO DE 2022*
 
-La inscripción de las escrituras constitutivas de Sociedades Mercantiles, o de las relativas a aumento de su capital social, se cobrarán sobre el monto del capital social o de los aumentos del mismo 8 al millar; en ningún caso la cantidad a pagar será mayor a quinientas veces el valor diario de la Unidad de Medida y Actualización;
+III. La inscripción de las escrituras constitutivas de Sociedades Mercantiles, o de las relativas a aumento de su capital social, se cobrarán sobre el monto del capital social o de los aumentos del mismo 8 al millar; en ningún caso la cantidad a pagar será mayor a quinientas veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-La inscripción de las modificaciones a la escritura constitutiva de Sociedades Mercantiles, siempre que no se refiera a aumento de capital social, con el importe de seis veces el valor diario de la Unidad de Medida y Actualización;
+IV. La inscripción de las modificaciones a la escritura constitutiva de Sociedades Mercantiles, siempre que no se refiera a aumento de capital social, con el importe de seis veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-La inscripción de actas de asamblea de socios o de juntas de administradores con el importe de diez veces el valor diario de la Unidad de Medida y Actualización;
+V. La inscripción de actas de asamblea de socios o de juntas de administradores con el importe de diez veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-El depósito del programa a que se refiere el artículo 92 de la Ley General de Sociedades Mercantiles con el importe de cuatro veces el valor diario de la Unidad de Medida y Actualización;
+VI. El depósito del programa a que se refiere el artículo 92 de la Ley General de Sociedades Mercantiles con el importe de cuatro veces el valor diario de la Unidad de Medida y Actualización;
 
-Por la inscripción del acta de emisión de bonos y obligaciones de Sociedades Anónimas, se cobrarán las cuotas que correspondan, conforme a la fracción III de esta Tarifa;
-
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2017*
-
-La inscripción de los acuerdos de fusión o escisión de sociedades, con el importe de cuatro veces el valor diario de la Unidad de Medida y Actualización;
+VII. Por la inscripción del acta de emisión de bonos y obligaciones de Sociedades Anónimas, se cobrarán las cuotas que correspondan, conforme a la fracción III de esta Tarifa;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-La inscripción de los acuerdos de disolución o liquidación de sociedades mercantiles con el importe de cuatro veces el valor diario de la Unidad de Medida y Actualización, aún en el caso en que se lleven a cabo en un solo acto;
-
-En los casos de las fracciones VIII y IX de este artículo, si como consecuencia de la liquidación, fusión o escisión de la sociedad, se adjudican bienes inmuebles, los derechos se causarán conforme a lo dispuesto en los artículos 65 fracción I y 66 fracción I de esta Ley;
+VIII. La inscripción de los acuerdos de fusión o escisión de sociedades, con el importe de cuatro veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-La inscripción de poderes mercantiles y sustitución de los mismos, otorgados dentro o fuera del Estado, con el equivalente a diez veces el valor diario de la Unidad de Medida y Actualización si un solo poderdante designa un solo apoderado; por cada poderdante o apoderado adicional se cobrará además tres veces el valor diario de la Unidad de Medida y Actualización.
+IX. La inscripción de los acuerdos de disolución o liquidación de sociedades mercantiles con el importe de cuatro veces el valor diario de la Unidad de Medida y Actualización, aún en el caso en que se lleven a cabo en un solo acto;
+
+X. En los casos de las fracciones VIII y IX de este artículo, si como consecuencia de la liquidación, fusión o escisión de la sociedad, se adjudican bienes inmuebles, los derechos se causarán conforme a lo dispuesto en los artículos 65 fracción I y 66 fracción I de esta Ley;
+
+*REFORMADA, P.O. 21 DE DICIEMBRE DE 2017*
+
+XI. La inscripción de poderes mercantiles y sustitución de los mismos, otorgados dentro o fuera del Estado, con el equivalente a diez veces el valor diario de la Unidad de Medida y Actualización si un solo poderdante designa un solo apoderado; por cada poderdante o apoderado adicional se cobrará además tres veces el valor diario de la Unidad de Medida y Actualización.
 
 Por la revocación o renuncia de los poderes, por cada una se cobrará diez veces el valor diario de la Unidad de Medida y Actualización. No se causarán los derechos previstos en esta fracción cuando los poderes que se otorguen a los administradores o gerentes de sociedades mercantiles, consten en las escrituras constitutivas o modificatorias de dichas sociedades.
 
-(DEROGADA, P.O. 22 DE FEBRERO DE 2022)
+XII. (DEROGADA, P.O. 22 DE FEBRERO DE 2022)
 
-(DEROGADA, P.O. 21 DE DICIEMBRE DE 2016)
-
-*REFORMADA, P.O. 22 DE FEBRERO DE 2022*
-
-La inscripción de contratos mercantiles de cualquier clase, derivados de los actos enumerados en el artículo 75 del Código de Comercio, sobre el valor 8 al millar; en ningún caso la cantidad a pagar será mayor a quinientas veces el valor diario de la Unidad de Medida y Actualización;
+XIII. (DEROGADA, P.O. 21 DE DICIEMBRE DE 2016)
 
 *REFORMADA, P.O. 22 DE FEBRERO DE 2022*
 
-Por inscripción de créditos hipotecarios, refaccionarios y de habilitación o avío, otorgados por instituciones de crédito, de seguros, de fianzas, sobre el importe de la operación 4 al millar.
+XIV. La inscripción de contratos mercantiles de cualquier clase, derivados de los actos enumerados en el artículo 75 del Código de Comercio, sobre el valor 8 al millar; en ningún caso la cantidad a pagar será mayor a quinientas veces el valor diario de la Unidad de Medida y Actualización;
+
+*REFORMADA, P.O. 22 DE FEBRERO DE 2022*
+
+XV. Por inscripción de créditos hipotecarios, refaccionarios y de habilitación o avío, otorgados por instituciones de crédito, de seguros, de fianzas, sobre el importe de la operación 4 al millar.
 
 En ningún caso la cantidad a pagar será mayor a quinientas veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-La inscripción de resoluciones judiciales en que se declare una quiebra o se admita una liquidación judicial, con el importe de diez veces el valor diario de la Unidad de Medida y Actualización;
+XVI. La inscripción de resoluciones judiciales en que se declare una quiebra o se admita una liquidación judicial, con el importe de diez veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2022*
 
-Por la expedición de Certificado de existencia o inexistencia de gravamen, certificado de inscripción, certificado de no inscripción, seis veces el valor diario de la Unidad de Medida y Actualización, Certificado de inscripción con historial, siete veces el valor diario de la Unidad de Medida y Actualización; y copia certificada, una vez el valor diario de la Unidad de Medida y Actualización;
+XVII. Por la expedición de Certificado de existencia o inexistencia de gravamen, certificado de inscripción, certificado de no inscripción, seis veces el valor diario de la Unidad de Medida y Actualización, Certificado de inscripción con historial, siete veces el valor diario de la Unidad de Medida y Actualización; y copia certificada, una vez el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-Anotaciones de fianzas, contra-fianzas, u obligaciones solidarias con el fiador, para el solo efecto de comprobar la solvencia del fiador, con fiador u obligado solidario, el importe de diez veces el valor diario de la Unidad de Medida y Actualización;
+XVIII. Anotaciones de fianzas, contra-fianzas, u obligaciones solidarias con el fiador, para el solo efecto de comprobar la solvencia del fiador, con fiador u obligado solidario, el importe de diez veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-Por el registro del sello y firma que deben efectuar los corredores públicos en los términos de la Ley Federal de Correduría Pública, diez veces el valor diario de la Unidad de Medida y Actualización;
+XIX. Por el registro del sello y firma que deben efectuar los corredores públicos en los términos de la Ley Federal de Correduría Pública, diez veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 22 DE FEBRERO DE 2022*
 
-Por la aclaración de los actos realizados por el Instituto Registral y Catastral del Estado de Tamaulipas ocho veces el valor diario de la Unidad de Medida y Actualización;
+XX. Por la aclaración de los actos realizados por el Instituto Registral y Catastral del Estado de Tamaulipas ocho veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 22 DE FEBRERO DE 2022*
 
-Por la cancelación de los actos realizados por el Instituto Registral y Catastral del Estado de Tamaulipas cinco veces el valor diario de la Unidad de Medida y Actualización; y
+XXI. Por la cancelación de los actos realizados por el Instituto Registral y Catastral del Estado de Tamaulipas cinco veces el valor diario de la Unidad de Medida y Actualización; y
 
 *ADICIONADA, P.O. 22 DE FEBRERO DE 2022*
 
-Por la revisión de instrumentos previo a la calificación a su inscripción de, actas constitutivas, poderes adicionales a persona diversa del administrador, asamblea de aumento de capital parte fija o parte variable, transmisión de acciones, otorgamiento de poderes, sesiones de consejo y poderes, el importe de diez veces el valor diario de la Unidad de Medida y Actualización.
+XXII. Por la revisión de instrumentos previo a la calificación a su inscripción de, actas constitutivas, poderes adicionales a persona diversa del administrador, asamblea de aumento de capital parte fija o parte variable, transmisión de acciones, otorgamiento de poderes, sesiones de consejo y poderes, el importe de diez veces el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADO, P.O. 22 DE FEBRERO DE 2022*
 
@@ -2367,19 +2367,19 @@ El importe de los derechos señalados en las fracciones III, VII, XIII y XIV, de
 
 Para la determinación y cobro de los derechos que establece el artículo anterior, se observarán las reglas siguientes:
 
-Cuando un mismo título origine dos o más inscripciones, los derechos se causarán por cada una de ellas;
+I. Cuando un mismo título origine dos o más inscripciones, los derechos se causarán por cada una de ellas;
 
-En los casos en que un título tenga que inscribirse en varias ocasiones, la cotización se hará separadamente por cada una de ellas;
+II. En los casos en que un título tenga que inscribirse en varias ocasiones, la cotización se hará separadamente por cada una de ellas;
 
-En los contratos en los que medie condición suspensiva resolutoria, reserva de propiedad o cualquier otra modalidad que deba originar una inscripción complementaria para su perfeccionamiento, se pagará el 75 por ciento de lo que corresponda de acuerdo con el artículo anterior, y al practicarse la inscripción complementaria, el 25 por ciento restante;
+III. En los contratos en los que medie condición suspensiva resolutoria, reserva de propiedad o cualquier otra modalidad que deba originar una inscripción complementaria para su perfeccionamiento, se pagará el 75 por ciento de lo que corresponda de acuerdo con el artículo anterior, y al practicarse la inscripción complementaria, el 25 por ciento restante;
 
-Cuando deban hacerse inscripciones de distintas operaciones que se derivan de la constitución o disolución de una Sociedad Mercantil, salvo el caso previsto en la fracción X del Artículo 68, se deberán cobrar derechos exclusivamente por la inscripción que se haga en la Sección de Comercio;
+IV. Cuando deban hacerse inscripciones de distintas operaciones que se derivan de la constitución o disolución de una Sociedad Mercantil, salvo el caso previsto en la fracción X del Artículo 68, se deberán cobrar derechos exclusivamente por la inscripción que se haga en la Sección de Comercio;
 
-Los contratos que tengan prestaciones periódicas se valuarán en la suma de éstos, si se puede determinar exactamente su cuantía; en caso contrario por lo que resultare, haciendo el cómputo por un año; y
+V. Los contratos que tengan prestaciones periódicas se valuarán en la suma de éstos, si se puede determinar exactamente su cuantía; en caso contrario por lo que resultare, haciendo el cómputo por un año; y
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-En los casos no previstos expresamente en el artículo anterior, los derechos por servicios, que se presten en el Instituto Registral y Catastral del Estado de Tamaulipas, se causarán por asimilación, en los términos de las fracciones relativas, a casos con los que guarden semejanza.
+VI. En los casos no previstos expresamente en el artículo anterior, los derechos por servicios, que se presten en el Instituto Registral y Catastral del Estado de Tamaulipas, se causarán por asimilación, en los términos de las fracciones relativas, a casos con los que guarden semejanza.
 
 ###### Artículo 70.
 
@@ -2393,7 +2393,7 @@ No se causarán los derechos a que se refiere el artículo 68 por las inscripcio
 
 Los trámites que prestan las autoridades educativas del Estado causarán derechos conforme a la siguiente tarifa:
 
-Trámites del tipo de Educación Básica:
+I. Trámites del tipo de Educación Básica:
 
 1.- Ampliación de domicilio del plantel educativo particular del tipo de Educación Básica; treinta veces el valor diario de la Unidad de Medida y Actualización;
 
@@ -2427,7 +2427,7 @@ Trámites del tipo de Educación Básica:
 
 16.- Revalidación de estudios del tipo de Educación Básica, Nivel Secundaria; cincuenta por ciento de una vez el valor diario de la Unidad de Medida y Actualización.
 
-Trámites del tipo de Educación Media Superior:
+II. Trámites del tipo de Educación Media Superior:
 
 1.- Cambio al plan y programa de estudio del tipo de Educación Media Superior; setenta y tres veces el valor diario de la Unidad de Medida y Actualización;
 
@@ -2455,7 +2455,7 @@ Trámites del tipo de Educación Media Superior:
 
 13.- Validación y registro de título profesional de Nivel Técnico para generación de cédula profesional; cinco veces el valor diario de la Unidad de Medida y Actualización.
 
-Trámites del tipo de Educación Superior:
+III. Trámites del tipo de Educación Superior:
 
 1.- Cambio al plan y programas de estudio del tipo de Educación Superior; setenta y tres veces el valor diario de la Unidad de Medida y Actualización;
 
@@ -2485,7 +2485,7 @@ Trámites del tipo de Educación Superior:
 
 14.- Validación y registro de título profesional del tipo de Educación Superior para generación de cédula profesional; cinco veces el valor diario de la Unidad de Medida y Actualización.
 
-Trámites para Instituciones Particulares Formadoras de Docentes:
+IV. Trámites para Instituciones Particulares Formadoras de Docentes:
 
 1.- Autorización de planes y programas de estudio de licenciatura para la Formación de Docentes; ciento setenta y tres veces el valor diario de la Unidad de Medida y Actualización;
 
@@ -2529,11 +2529,11 @@ Trámites para Instituciones Particulares Formadoras de Docentes:
 
 Las multas impuestas por la Secretaría de Educación, derivadas de las infracciones a las disposiciones de la Ley de Educación para el Estado de Tamaulipas, en los términos previstos por el artículo 137 de dicho ordenamiento, se harán efectivas por la Secretaría de Finanzas del Estado como créditos fiscales, y se calcularán y aplicarán conforme a las siguientes bases:
 
-Tratándose de infracciones cometidas por particulares que presten servicios educativos con autorización o reconocimiento de validez oficial de estudios, la multa será por el equivalente de 100 hasta 15,000 veces el valor diario de la Unidad de Medida y Actualización (UMA), atendiendo a la gravedad de la infracción y a la capacidad económica del infractor;
+I. Tratándose de infracciones cometidas por particulares que presten servicios educativos con autorización o reconocimiento de validez oficial de estudios, la multa será por el equivalente de 100 hasta 15,000 veces el valor diario de la Unidad de Medida y Actualización (UMA), atendiendo a la gravedad de la infracción y a la capacidad económica del infractor;
 
-En caso de reincidencia, el monto de la multa podrá duplicarse, sin que exceda del doble del máximo establecido en la fracción anterior; y
+II. En caso de reincidencia, el monto de la multa podrá duplicarse, sin que exceda del doble del máximo establecido en la fracción anterior; y
 
-Los ingresos recaudados por concepto de estas multas se destinarán a fortalecer a las áreas específicas que llevan a cabo las supervisiones a instituciones educativas particulares en los niveles de educación básica, media superior y superior, pertenecientes a la Secretaría de Educación del Estado, conforme lo determine el presupuesto de egresos correspondiente.
+III. Los ingresos recaudados por concepto de estas multas se destinarán a fortalecer a las áreas específicas que llevan a cabo las supervisiones a instituciones educativas particulares en los niveles de educación básica, media superior y superior, pertenecientes a la Secretaría de Educación del Estado, conforme lo determine el presupuesto de egresos correspondiente.
 
 La Secretaría de Educación notificará los créditos fiscales a la Secretaría de Finanzas para su cobro y ejecución mediante el procedimiento administrativo de ejecución, cuando los infractores no cumplan con el pago voluntario dentro de los plazos legales establecidos.
 
@@ -2545,37 +2545,37 @@ Los servicios que se presten por las autoridades catastrales del Estado, causar�
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 18 DE DICIEMBRE DE 2019*
 
-REGISTROS CATASTRALES. Registro de planos de colonias, fraccionamientos o relotificaciones, diez veces el valor diario de la Unidad de Medida y Actualización.
+I. REGISTROS CATASTRALES. Registro de planos de colonias, fraccionamientos o relotificaciones, diez veces el valor diario de la Unidad de Medida y Actualización.
 
 1.- (DEROGADO, P.O. 18 DE DICIEMBRE DE 2019)
 
-\- (DEROGADO, P.O. 18 DE DICIEMBRE DE 2019)
+a). - (DEROGADO, P.O. 18 DE DICIEMBRE DE 2019)
 
-\- (DEROGADO, P.O. 18 DE DICIEMBRE DE 2019)
+b). - (DEROGADO, P.O. 18 DE DICIEMBRE DE 2019)
 
-\- (DEROGADO, P.O. 18 DE DICIEMBRE DE 2019)
+c). - (DEROGADO, P.O. 18 DE DICIEMBRE DE 2019)
 
 2.- (DEROGADO, P.O. 18 DE DICIEMBRE DE 2019)
 
-\- (DEROGADO, P.O. 18 DE DICIEMBRE DE 2019)
+a). - (DEROGADO, P.O. 18 DE DICIEMBRE DE 2019)
 
-\- (DEROGADO, P.O. 18 DE DICIEMBRE DE 2019)
+b). - (DEROGADO, P.O. 18 DE DICIEMBRE DE 2019)
 
-\- (DEROGADO, P.O. 18 DE DICIEMBRE DE 2019)
+c). - (DEROGADO, P.O. 18 DE DICIEMBRE DE 2019)
 
 3.- (DEROGADO, P.O. 18 DE DICIEMBRE DE 2019)
 
 *REFORMADA [N. DE E. CON SUS NUMERALES], P.O. 18 DE DICIEMBRE DE 2019*
 
-CERTIFICACIONES CATASTRALES.
+II. CERTIFICACIONES CATASTRALES.
 
 1\. Copia certificada de plano de predio:
 
-\- Tamaño carta y oficio, cuatro veces el valor diario de la Unidad de Medida y Actualización;
+a). - Tamaño carta y oficio, cuatro veces el valor diario de la Unidad de Medida y Actualización;
 
-\- Tamaño doble carta, seis veces el valor diario de la Unidad de Medida y Actualización; y
+b). - Tamaño doble carta, seis veces el valor diario de la Unidad de Medida y Actualización; y
 
-\- Tamaño mayor a doble carta, ocho veces el valor diario de la Unidad de Medida y Actualización.
+c). - Tamaño mayor a doble carta, ocho veces el valor diario de la Unidad de Medida y Actualización.
 
 2\. Copia certificada de plano de una manzana catastral, diez veces el valor diario de la Unidad de Medida y Actualización.
 
@@ -2589,19 +2589,19 @@ CERTIFICACIONES CATASTRALES.
 
 6.- Búsqueda de datos y/o documentos catastrales, seis veces el valor diario de la Unidad de Medida y Actualización.
 
-(DEROGADA, P.O. 18 DE DICIEMBRE DE 2019)
+III. (DEROGADA, P.O. 18 DE DICIEMBRE DE 2019)
 
 *REFORMADA [N. DE E. CON SUS NUMERALES], P.O. 18 DE DICIEMBRE DE 2019*
 
-SERVICIOS TOPOGRÁFICOS.
+IV. SERVICIOS TOPOGRÁFICOS.
 
 1\. Deslinde de predios:
 
-\- Urbanos, por metro cuadrado, diez por ciento de una vez el valor diario de la Unidad de Medida y Actualización;
+a). - Urbanos, por metro cuadrado, diez por ciento de una vez el valor diario de la Unidad de Medida y Actualización;
 
-\- Suburbanos, por metro cuadrado, uno por ciento de una vez el valor diario de la Unidad de Medida y Actualización; y
+b). - Suburbanos, por metro cuadrado, uno por ciento de una vez el valor diario de la Unidad de Medida y Actualización; y
 
-\- Rústicos, por hectárea, diez veces el valor diario de la Unidad de Medida y Actualización.
+c). - Rústicos, por hectárea, diez veces el valor diario de la Unidad de Medida y Actualización.
 
 El importe de los derechos referidos en los incisos anteriores no podrá ser inferior a diez veces el valor diario de la Unidad de Medida y Actualización.
 
@@ -2611,27 +2611,27 @@ El importe de los derechos referidos en los incisos anteriores, aplicará a los 
 
 2.1. Urbanos:
 
-\- Predios de hasta 200.00 metros cuadrados, cinco veces el valor diario de la Unidad de Medida y Actualización;
+a). - Predios de hasta 200.00 metros cuadrados, cinco veces el valor diario de la Unidad de Medida y Actualización;
 
-\- Predios de 200.01 y hasta 500.00 metros cuadrados, siete veces el valor diario de la Unidad de Medida y Actualización; y
+b). - Predios de 200.01 y hasta 500.00 metros cuadrados, siete veces el valor diario de la Unidad de Medida y Actualización; y
 
-\- Predios mayores de 500.01 metros cuadrados, diez veces el valor diario de la Unidad de Medida y Actualización.
+c). - Predios mayores de 500.01 metros cuadrados, diez veces el valor diario de la Unidad de Medida y Actualización.
 
 2.2. Suburbanos:
 
-\- Predios de hasta 10,000.00 metros cuadrados, cinco veces el valor diario de la Unidad de Medida y Actualización;
+a). - Predios de hasta 10,000.00 metros cuadrados, cinco veces el valor diario de la Unidad de Medida y Actualización;
 
-\- Predios de 10,000.01 y hasta 50,000.00 metros cuadrados, siete veces el valor diario de la Unidad de Medida y Actualización; y
+b). - Predios de 10,000.01 y hasta 50,000.00 metros cuadrados, siete veces el valor diario de la Unidad de Medida y Actualización; y
 
-\- Predios mayores de 50,000.01 metros cuadrados, diez veces el valor diario de la Unidad de Medida y Actualización.
+c). - Predios mayores de 50,000.01 metros cuadrados, diez veces el valor diario de la Unidad de Medida y Actualización.
 
 2.3. Rústicos:
 
-\- Predios de hasta 10-00-00 hectáreas, cinco veces el valor diario de la Unidad de Medida y Actualización;
+a). - Predios de hasta 10-00-00 hectáreas, cinco veces el valor diario de la Unidad de Medida y Actualización;
 
-\- Predios de 10-00-00.01 hectáreas y hasta 50-00-00 hectáreas, siete veces el valor diario de la Unidad de Medida y Actualización; y
+b). - Predios de 10-00-00.01 hectáreas y hasta 50-00-00 hectáreas, siete veces el valor diario de la Unidad de Medida y Actualización; y
 
-\- Predios mayores de 50-00-00.01 hectáreas, diez veces el valor diario de la Unidad de Medida y Actualización.
+c). - Predios mayores de 50-00-00.01 hectáreas, diez veces el valor diario de la Unidad de Medida y Actualización.
 
 Si el dibujo de los planos a que se refiere este inciso, se requiere sobre fotografía aérea o satelital, se agregará un costo de diez veces el valor diario de la Unidad de Medida y Actualización.
 
@@ -2639,11 +2639,11 @@ Si el dibujo de los planos a que se refiere este inciso, se requiere con coorden
 
 3\. Localización y ubicación de un predio, tres veces el valor diario de la Unidad de Medida y Actualización.
 
-(DEROGADA, P.O. 18 DE DICIEMBRE DE 2019)
+V. (DEROGADA, P.O. 18 DE DICIEMBRE DE 2019)
 
 *ADICIONADA, P.O. 17 DE DICIEMBRE DE 2020*
 
-Se eximen de pago de derechos, por los servicios solicitados en las fracciones I, II y IV de este artículo, por las autoridades respecto de bienes inmuebles y/o derechos reales pertenecientes a la Nación, al Gobierno de Tamaulipas, sus Municipios y Organismos Públicos Descentralizados.
+VI. Se eximen de pago de derechos, por los servicios solicitados en las fracciones I, II y IV de este artículo, por las autoridades respecto de bienes inmuebles y/o derechos reales pertenecientes a la Nación, al Gobierno de Tamaulipas, sus Municipios y Organismos Públicos Descentralizados.
 
 #### Capítulo V · DE LOS SERVICIOS PARA EL CONTROL VEHICULAR
 
@@ -2655,15 +2655,15 @@ Con base en las tarifas previstas en este precepto, el Ejecutivo del Estado, por
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2011*
 
-Servicios de control vehicular, que se prestan:
+I. Servicios de control vehicular, que se prestan:
 
 *REFORMADO, P.O. 16 DE DICIEMBRE DE 2025*
 
-\- Por el ingreso o refrendo anual en el padrón de vehículos de motor de combustión interna, eléctricos, híbridos o remolques, veinte veces el valor diario de la Unidad de Medida y Actualización; y
+a). - Por el ingreso o refrendo anual en el padrón de vehículos de motor de combustión interna, eléctricos, híbridos o remolques, veinte veces el valor diario de la Unidad de Medida y Actualización; y
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 16 DE DICIEMBRE DE 2025*
 
-\- Por expedición, reposición o canje de placas de vehículos de motor de combustión interna, eléctricos, híbridos o remolques, de servicio particular y de servicio público de transporte, cinco veces el valor diario de la Unidad de Medida y Actualización;
+b). - Por expedición, reposición o canje de placas de vehículos de motor de combustión interna, eléctricos, híbridos o remolques, de servicio particular y de servicio público de transporte, cinco veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO, P.O. 16 DE DICIEMBRE DE 2025*
 
@@ -2679,7 +2679,7 @@ Para efectos de lo anterior, los distribuidores autorizados de venta de motocicl
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 21 DE DICIEMBRE DE 2017*
 
-La asignación del número de control vehicular y de la documentación correspondiente a vehículos del servicio público de transporte y de los servicios auxiliares del transporte de arrastre o traslado y salvamento:
+II. La asignación del número de control vehicular y de la documentación correspondiente a vehículos del servicio público de transporte y de los servicios auxiliares del transporte de arrastre o traslado y salvamento:
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2011*
 
@@ -2687,15 +2687,15 @@ La asignación del número de control vehicular y de la documentación correspon
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Sitio, treinta y seis veces el valor diario de la Unidad de Medida y Actualización;
+a). - Sitio, treinta y seis veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Libre, treinta y seis veces el valor diario de la Unidad de Medida y Actualización; y
+b). - Libre, treinta y seis veces el valor diario de la Unidad de Medida y Actualización; y
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- De ruta, treinta y seis veces el valor diario de la Unidad de Medida y Actualización.
+c). - De ruta, treinta y seis veces el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2011*
 
@@ -2703,23 +2703,23 @@ La asignación del número de control vehicular y de la documentación correspon
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Escolar, treinta y seis veces el valor diario de la Unidad de Medida y Actualización;
+a). - Escolar, treinta y seis veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Personal, sesenta y cuatro veces el valor diario de la Unidad de Medida y Actualización;
+b). - Personal, sesenta y cuatro veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Turístico y diversiones, treinta y seis veces el valor diario de la Unidad de Medida y Actualización;
+c). - Turístico y diversiones, treinta y seis veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Servicio (sic) de emergencia particulares, treinta y seis veces el valor diario de la Unidad de Medida y Actualización; y
+d). - Servicio (sic) de emergencia particulares, treinta y seis veces el valor diario de la Unidad de Medida y Actualización; y
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Funerarios, treinta y seis veces el valor diario de la Unidad de Medida y Actualización.
+e). - Funerarios, treinta y seis veces el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2011*
 
@@ -2727,21 +2727,21 @@ La asignación del número de control vehicular y de la documentación correspon
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Materiales y sustancias, treinta y seis veces el valor diario de la Unidad de Medida y Actualización;
+a). - Materiales y sustancias, treinta y seis veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Mudanzas, treinta y seis veces el valor diario de la Unidad de Medida y Actualización;
+b). - Mudanzas, treinta y seis veces el valor diario de la Unidad de Medida y Actualización;
 
-\- (DEROGADO, P.O. 21 DE DICIEMBRE DE 2017)
-
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
-
-\- Mensajería y valores, cien veces el valor diario de la Unidad de Medida y Actualización; y
+c). - (DEROGADO, P.O. 21 DE DICIEMBRE DE 2017)
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Reparto de productos o servicios, treinta y seis veces el valor diario de la Unidad de Medida y Actualización.
+d). - Mensajería y valores, cien veces el valor diario de la Unidad de Medida y Actualización; y
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
+
+e). - Reparto de productos o servicios, treinta y seis veces el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADO, P.O. 19 DE DICIEMBRE DE 2012*
 
@@ -2751,77 +2751,77 @@ Los derechos comprendidos en esta fracción y la anterior, deberán pagarse dent
 
 4.- Servicios auxiliares del transporte público:
 
-\- Arrastre o traslado, cien veces el valor diario de la Unidad de Medida y Actualización; y
+a). - Arrastre o traslado, cien veces el valor diario de la Unidad de Medida y Actualización; y
 
-\- Salvamento, cien veces el valor diario de la Unidad de Medida y Actualización.
-
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2017*
-
-El cambio de características y de modalidad de los vehículos que prestan el servicio público de transporte y los servicios auxiliares, causan los derechos previstos en la fracción II de este artículo y deberán pagarse en el momento de su autorización;
+b). - Salvamento, cien veces el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-Por la expedición de placas de demostración, cincuenta veces el valor diario de la Unidad de Medida y Actualización. Estas placas solo podrán expedirse a empresas que demuestren operar como comercializadoras habituales de vehículos;
-
-(DEROGADA, P.O. 20 DE DICIEMBRE DE 2011)
+III. El cambio de características y de modalidad de los vehículos que prestan el servicio público de transporte y los servicios auxiliares, causan los derechos previstos en la fracción II de este artículo y deberán pagarse en el momento de su autorización;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-Por la expedición de la constancia de cumplimiento de requisitos para la obtención de concesiones para la prestación del servicio público del transporte y de permisos para los servicios auxiliares, así como para la prórroga de su vigencia, cien veces el valor diario de la Unidad de Medida y Actualización, por cada unidad o depósito de vehículos en el cual se presten los servicios auxiliares de guarda y custodia, respectivamente;
+IV. Por la expedición de placas de demostración, cincuenta veces el valor diario de la Unidad de Medida y Actualización. Estas placas solo podrán expedirse a empresas que demuestren operar como comercializadoras habituales de vehículos;
+
+V. (DEROGADA, P.O. 20 DE DICIEMBRE DE 2011)
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-Por la autorización para la cesión de derechos y obligaciones derivados de una concesión para la prestación del servicio público de transporte y de un permiso para la prestación de los servicios auxiliares, doscientos veces el valor diario de la Unidad de Medida y Actualización, por cada unidad o depósito de vehículos en el cual se presten los servicios auxiliares de guarda y custodia, respectivamente;
+VI. Por la expedición de la constancia de cumplimiento de requisitos para la obtención de concesiones para la prestación del servicio público del transporte y de permisos para los servicios auxiliares, así como para la prórroga de su vigencia, cien veces el valor diario de la Unidad de Medida y Actualización, por cada unidad o depósito de vehículos en el cual se presten los servicios auxiliares de guarda y custodia, respectivamente;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-Por el otorgamiento de concesión para la prestación del servicio privado de transporte de pasajeros, especializado y de carga en el Estado, treinta veces el valor diario de la Unidad de Medida y Actualización, por cada unidad;
+VII. Por la autorización para la cesión de derechos y obligaciones derivados de una concesión para la prestación del servicio público de transporte y de un permiso para la prestación de los servicios auxiliares, doscientos veces el valor diario de la Unidad de Medida y Actualización, por cada unidad o depósito de vehículos en el cual se presten los servicios auxiliares de guarda y custodia, respectivamente;
+
+*REFORMADA, P.O. 21 DE DICIEMBRE DE 2017*
+
+VIII. Por el otorgamiento de concesión para la prestación del servicio privado de transporte de pasajeros, especializado y de carga en el Estado, treinta veces el valor diario de la Unidad de Medida y Actualización, por cada unidad;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Por el otorgamiento de permisos ocasionales para el transporte de carga, diez veces el valor diario de la Unidad de Medida y Actualización, por cada vehículo, por día;
+IX. Por el otorgamiento de permisos ocasionales para el transporte de carga, diez veces el valor diario de la Unidad de Medida y Actualización, por cada vehículo, por día;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Por la certificación de los términos de referencia para realizar estudios técnicos para la autorización de modificaciones de recorrido y nuevas rutas, doscientas veces el valor diario de la Unidad de Medida y Actualización;
+X. Por la certificación de los términos de referencia para realizar estudios técnicos para la autorización de modificaciones de recorrido y nuevas rutas, doscientas veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2019*
 
-Por la expedición de licencia de operador para conducir vehículos en los que se preste el servicio público del transporte, doce veces el valor diario de la Unidad de Medida y Actualización, dicha licencia tendrá una vigencia de dos años, contados a partir de la fecha de su expedición;
+XI. Por la expedición de licencia de operador para conducir vehículos en los que se preste el servicio público del transporte, doce veces el valor diario de la Unidad de Medida y Actualización, dicha licencia tendrá una vigencia de dos años, contados a partir de la fecha de su expedición;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Por la expedición del tarjetón de identidad del conductor de vehículos de servicio público, cuatro veces el valor diario de la Unidad de Medida y Actualización;
+XII. Por la expedición del tarjetón de identidad del conductor de vehículos de servicio público, cuatro veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Por la autorización de modificaciones de recorrido y de nuevas rutas del servicio público de transporte de pasajeros, doscientos (sic) cincuenta veces el valor diario de la Unidad de Medida y Actualización;
+XIII. Por la autorización de modificaciones de recorrido y de nuevas rutas del servicio público de transporte de pasajeros, doscientos (sic) cincuenta veces el valor diario de la Unidad de Medida y Actualización;
 
-Por la aplicación de exámenes a los choferes del servicio público de transporte se cobrará lo siguiente:
-
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
-
-\- Certificación de exámenes de conocimiento, aptitud y pericia, diez veces el valor diario de la Unidad de Medida y Actualización;
+XIV. Por la aplicación de exámenes a los choferes del servicio público de transporte se cobrará lo siguiente:
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Examen físico, médico y psicológico, cinco veces el valor diario de la Unidad de Medida y Actualización; y
+a). - Certificación de exámenes de conocimiento, aptitud y pericia, diez veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Examen toxicológico, diez veces el valor diario de la Unidad de Medida y Actualización;
+b). - Examen físico, médico y psicológico, cinco veces el valor diario de la Unidad de Medida y Actualización; y
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
+
+c). - Examen toxicológico, diez veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Por reposición de la tarjeta de circulación y por el trámite de la solicitud de baja, en el control vehicular, en cada caso seis veces el valor diario de la Unidad de Medida y Actualización; si la solicitud de baja en el control vehicular corresponde a un vehículo con placas de otra entidad federativa, se pagarán diez veces el valor diario de la Unidad de Medida y Actualización;
+XV. Por reposición de la tarjeta de circulación y por el trámite de la solicitud de baja, en el control vehicular, en cada caso seis veces el valor diario de la Unidad de Medida y Actualización; si la solicitud de baja en el control vehicular corresponde a un vehículo con placas de otra entidad federativa, se pagarán diez veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 23 DE DICIEMBRE DE 2023*
 
-Por la expedición del permiso provisional para circular sin placas, tarjeta de circulación y engomado por 30 días para el servicio particular, diez veces el valor diario de la Unidad de Medida y Actualización;
+XVI. Por la expedición del permiso provisional para circular sin placas, tarjeta de circulación y engomado por 30 días para el servicio particular, diez veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 23 DE DICIEMBRE DE 2023*
 
-Por la expedición de licencia de conducir para:
+XVII. Por la expedición de licencia de conducir para:
 
 *REFORMADO [N. DE E. CON SUS INCISOS], P.O. 18 DE DICIEMBRE DE 2019*
 
@@ -2829,15 +2829,15 @@ Por la expedición de licencia de conducir para:
 
 *REFORMADO, P.O. 16 DE DICIEMBRE DE 2025*
 
-\- Vigencia Permanente, diecisiete veces el valor diario de la Unidad de Medida y Actualización.
+a). - Vigencia Permanente, diecisiete veces el valor diario de la Unidad de Medida y Actualización.
 
-\- (DEROGADO, P.O. 19 DE JULIO DE 2022)
+b). - (DEROGADO, P.O. 19 DE JULIO DE 2022)
 
-\- (DEROGADO, P.O. 19 DE JULIO DE 2022)
+c). - (DEROGADO, P.O. 19 DE JULIO DE 2022)
 
 *ADICIONADO, P.O. 16 DE DICIEMBRE DE 2025*
 
-\- Vigencia de 2 años, diez veces el valor diario de la Unidad de Medida y Actualización.
+d). - Vigencia de 2 años, diez veces el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2014*
 
@@ -2845,15 +2845,15 @@ Por la expedición de licencia de conducir para:
 
 *REFORMADO, P.O. 16 DE DICIEMBRE DE 2025*
 
-\- Vigencia Permanente, catorce veces el valor diario de la Unidad de Medida y Actualización.
+a). - Vigencia Permanente, catorce veces el valor diario de la Unidad de Medida y Actualización.
 
-\- (DEROGADO, P.O. 19 DE JULIO DE 2022)
+b). - (DEROGADO, P.O. 19 DE JULIO DE 2022)
 
-\- (DEROGADO, P.O. 19 DE JULIO DE 2022)
+c). - (DEROGADO, P.O. 19 DE JULIO DE 2022)
 
 *ADICIONADO, P.O. 16 DE DICIEMBRE DE 2025*
 
-\- Vigencia de 2 años, ocho veces el valor diario de la Unidad de Medida y Actualización.
+d). - Vigencia de 2 años, ocho veces el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2014*
 
@@ -2861,15 +2861,15 @@ Por la expedición de licencia de conducir para:
 
 *REFORMADO, P.O. 16 DE DICIEMBRE DE 2025*
 
-\- Vigencia Permanente, catorce veces el valor diario de la Unidad de Medida y Actualización.
+a). - Vigencia Permanente, catorce veces el valor diario de la Unidad de Medida y Actualización.
 
-\- (DEROGADO, P.O. 19 DE JULIO DE 2022)
+b). - (DEROGADO, P.O. 19 DE JULIO DE 2022)
 
-\- (DEROGADO, P.O. 19 DE JULIO DE 2022)
+c). - (DEROGADO, P.O. 19 DE JULIO DE 2022)
 
 *ADICIONADO, P.O. 16 DE DICIEMBRE DE 2025*
 
-\- Vigencia de 2 años, ocho veces el valor diario de la Unidad de Medida y Actualización.
+d). - Vigencia de 2 años, ocho veces el valor diario de la Unidad de Medida y Actualización.
 
 *ADICIONADO, P.O. 18 DE DICIEMBRE DE 2019*
 
@@ -2885,71 +2885,71 @@ Tratándose de extranjeros la vigencia de la licencia de conducir, no podrá ser
 
 Los ciudadanos que cuenten con licencia de conducir con vigencia permanente deberán acudir a la Oficina Fiscal cada 5 años contados a partir de la expedición inicial de la misma a efecto de realizar el examen de valoración integral, sin que por ello pierda la calidad de permanente, debiendo pagar únicamente el costo de reposición.
 
-(DEROGADA, P.O. 16 DE DICIEMBRE DE 2025)
+XVII Bis. (DEROGADA, P.O. 16 DE DICIEMBRE DE 2025)
 
 *ADICIONADA, P.O. 16 DE DICIEMBRE DE 2025*
 
-Por la expedición de licencia de conducir digital se pagará el importe de dos veces el valor diario de la Unidad de Medida y Actualización;
+XVII Ter. Por la expedición de licencia de conducir digital se pagará el importe de dos veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 20 DE DICIEMBRE DE 2024*
 
-Por el envío de documentación oficial a domicilio, enviada a municipio distinto al de registro dentro del Estado o a un Estado diferente, se cobrará lo siguiente:
+XVIII. Por el envío de documentación oficial a domicilio, enviada a municipio distinto al de registro dentro del Estado o a un Estado diferente, se cobrará lo siguiente:
 
 *REFORMADO, P.O. 20 DE DICIEMBRE DE 2024*
 
-\- Envío de documentación de hasta 5 vehículos, tres veces la Unidad de Medida y Actualización;
+a). - Envío de documentación de hasta 5 vehículos, tres veces la Unidad de Medida y Actualización;
 
 *REFORMADO, P.O. 20 DE DICIEMBRE DE 2024*
 
-\- Envío de documentación de 6 a 10 vehículos, cuatro veces la Unidad de Medida y Actualización; y
+b). - Envío de documentación de 6 a 10 vehículos, cuatro veces la Unidad de Medida y Actualización; y
 
 *ADICIONADO, P.O. 20 DE DICIEMBRE DE 2024*
 
-\- Envío de documentación de 11 a 25 vehículos, cinco veces la Unidad de Medida y Actualización.
+c). - Envío de documentación de 11 a 25 vehículos, cinco veces la Unidad de Medida y Actualización.
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Búsqueda de registro vehicular en otras entidades federativas, tres veces el valor diario de la Unidad de Medida y Actualización, por cada búsqueda;
+XIX. Búsqueda de registro vehicular en otras entidades federativas, tres veces el valor diario de la Unidad de Medida y Actualización, por cada búsqueda;
 
 *REFORMADA, P.O. 22 DE FEBRERO DE 2022*
 
-Por la expedición de Cédula de Inspección Vehicular, documental y mecánica, tres veces el valor diario de la Unidad de Medida y Actualización;
+XX. Por la expedición de Cédula de Inspección Vehicular, documental y mecánica, tres veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 22 DE FEBRERO DE 2022*
 
-Por la expedición de la cédula de emisión de gases contaminantes, cuatro veces el valor diario de la Unidad de Medida y Actualización;
+XXI. Por la expedición de la cédula de emisión de gases contaminantes, cuatro veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 27 DE NOVIEMBRE DE 2023*
 
-Por la expedición del engomado a vehículos que cuenten con seguro de responsabilidad civil por daños a terceros, bienes y personas y gastos médicos ocupantes, que efectúe la Secretaría de Finanzas, quince veces el valor diario de la Unidad de Medida y Actualización; la vigencia del documento referido comprenderá de la fecha de su expedición al 31 de diciembre del año calendario de que se trate;
+XXII. Por la expedición del engomado a vehículos que cuenten con seguro de responsabilidad civil por daños a terceros, bienes y personas y gastos médicos ocupantes, que efectúe la Secretaría de Finanzas, quince veces el valor diario de la Unidad de Medida y Actualización; la vigencia del documento referido comprenderá de la fecha de su expedición al 31 de diciembre del año calendario de que se trate;
 
 *REFORMADA, P.O. 27 DE NOVIEMBRE DE 2023*
 
-Por la expedición anual de la Constancia de Vehículo Registrado en las empresas con plataformas tecnológicas de redes de transporte, con el importe de veinte veces el valor diario de la Unidad de Medida y Actualización;
+XXIII. Por la expedición anual de la Constancia de Vehículo Registrado en las empresas con plataformas tecnológicas de redes de transporte, con el importe de veinte veces el valor diario de la Unidad de Medida y Actualización;
 
 *ADICIONADA, P.O. 27 DE NOVIEMBRE DE 2023*
 
-Por la expedición de la Constancia de Registro de las Empresas de Redes de Transporte, para realizar actividades de mediación, administración o promoción en el Estado, con el importe de quinientas veces el valor diario de la Unidad de Medida y Actualización;
+XXIV. Por la expedición de la Constancia de Registro de las Empresas de Redes de Transporte, para realizar actividades de mediación, administración o promoción en el Estado, con el importe de quinientas veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 23 DE DICIEMBRE DE 2023*
 
-Por el refrendo anual de la Constancia de Registro de las Empresas de Redes de Transporte, para realizar actividades de mediación, administración o promoción en el Estado, con el importe de trescientas veces el valor diario de la Unidad de Medida y Actualización;
+XXV. Por el refrendo anual de la Constancia de Registro de las Empresas de Redes de Transporte, para realizar actividades de mediación, administración o promoción en el Estado, con el importe de trescientas veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 16 DE ENERO DE 2025*
 
-Por la expedición anual del Certificado de Persona Operadora Titular o Adhesiva de las Empresas de Redes de Transporte, con el importe de veinte veces el valor diario de la Unidad de Medida de Actualización;
+XXVI. Por la expedición anual del Certificado de Persona Operadora Titular o Adhesiva de las Empresas de Redes de Transporte, con el importe de veinte veces el valor diario de la Unidad de Medida de Actualización;
 
 *ADICIONADA, P.O. 16 DE ENERO DE 2025*
 
-Por ingreso en el Padrón de Maquinaria Pesada, con vigencia de 2 años, 5 veces el valor diario de la Unidad de Medida y Actualización;
+XXVII. Por ingreso en el Padrón de Maquinaria Pesada, con vigencia de 2 años, 5 veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2025*
 
-Por el refrendo en el Padrón de Maquinaria Pesada, con vigencia de 2 años, 3 veces el valor diario de la Unidad de Medida y Actualización;
+XXVIII. Por el refrendo en el Padrón de Maquinaria Pesada, con vigencia de 2 años, 3 veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2024*
 
-Los distribuidores autorizados de venta de vehículos y motocicletas, así como los comerciantes en el ramo de vehículos y motocicletas, tendrán la obligación de presentar durante el mes de mayo de cada año, declaración anual informativa sobre las enajenaciones de vehículos y motocicletas nuevos o seminuevos realizadas en territorio del Estado en el ejercicio inmediato anterior.
+XXIX. Los distribuidores autorizados de venta de vehículos y motocicletas, así como los comerciantes en el ramo de vehículos y motocicletas, tendrán la obligación de presentar durante el mes de mayo de cada año, declaración anual informativa sobre las enajenaciones de vehículos y motocicletas nuevos o seminuevos realizadas en territorio del Estado en el ejercicio inmediato anterior.
 
 *[N. DE E. PERTENECE A LA FRACCIÓN XXIX, P.O. 20 DE DICIEMBRE DE 2024]*
 
@@ -2965,7 +2965,7 @@ El incumplimiento de esta obligación se considerará infracción conforme lo es
 
 *ADICIONADA, P.O. 16 DE DICIEMBRE DE 2025*
 
-Por la expedición del certificado de autenticidad de auto antiguo para la obtención de placas del mismo con vigencia de tres años, que emita la Secretaría de Finanzas, doce veces el valor diario de la Unidad de Medida y Actualización.
+XXX. Por la expedición del certificado de autenticidad de auto antiguo para la obtención de placas del mismo con vigencia de tres años, que emita la Secretaría de Finanzas, doce veces el valor diario de la Unidad de Medida y Actualización.
 
 ###### Artículo 74.
 
@@ -2975,23 +2975,23 @@ Se exime del pago de los derechos previstos en el artículo anterior, en los sig
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-De un 50 por ciento a los comprendidos en la fracción I, incisos a) y b), en una sola ocasión por año, tratándose de vehículos cuyos propietarios sean adultos mayores, así como jubilados y pensionados domiciliados en el Estado;
+I. De un 50 por ciento a los comprendidos en la fracción I, incisos a) y b), en una sola ocasión por año, tratándose de vehículos cuyos propietarios sean adultos mayores, así como jubilados y pensionados domiciliados en el Estado;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2024*
 
-De un 50 por ciento, a los comprendidos en las fracciones XVII y XVII Bis; tratándose de adultos mayores, así como a los jubilados y pensionados domiciliados en el Estado;
+II. De un 50 por ciento, a los comprendidos en las fracciones XVII y XVII Bis; tratándose de adultos mayores, así como a los jubilados y pensionados domiciliados en el Estado;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-De un 100 por ciento a los comprendidos en la fracción I, incisos a) y b), en una sola ocasión por año, tratándose de vehículos con la necesidad de asignación de placas de circulación con identificación de "discapacidad", cuyos propietarios cumplan con la normatividad vigente establecida por el Sistema para el Desarrollo Integral de la Familia del Estado de Tamaulipas, y que reúnan los siguientes requisitos:
+III. De un 100 por ciento a los comprendidos en la fracción I, incisos a) y b), en una sola ocasión por año, tratándose de vehículos con la necesidad de asignación de placas de circulación con identificación de "discapacidad", cuyos propietarios cumplan con la normatividad vigente establecida por el Sistema para el Desarrollo Integral de la Familia del Estado de Tamaulipas, y que reúnan los siguientes requisitos:
 
-\- En el caso de personas físicas:
+a). - En el caso de personas físicas:
 
 1.- Vehículos cuyos propietarios sean personas con discapacidad motora y neuromotora permanente, y que utilicen algún tipo de aditamento para desplazarse, como muletas, andador, bastón, silla sobre ruedas, órtesis o prótesis; y
 
 2.- Vehículos cuyos propietarios sean padres o tutores de hijos con discapacidad motora y neuromotora permanente, y que utilicen algún tipo de aditamento para desplazarse, como muletas, andador, bastón, silla sobre ruedas, silla sobre ruedas especial tipo carriola, órtesis o prótesis;
 
-\- En el caso de personas morales:
+b). - En el caso de personas morales:
 
 1.- Vehículos a nombre de Centros Especializados en Rehabilitación debidamente constituidos para personas con discapacidad motora y neuromotora y que utilicen algún tipo de aditamento para desplazarse, como muletas, andador, bastón, silla sobre ruedas, silla sobre ruedas especial tipo carriola, órtesis o prótesis;
 
@@ -3009,7 +3009,7 @@ En todos los casos, se podrá asignar hasta un segundo juego de placas de circul
 
 *ADICIONADA, P.O. 2 DE MARZO DE 2022*
 
-De un 50 por ciento a los comprendidos en la fracción I, incisos a) y b), en una sola ocasión por año, tratándose de vehículos eléctricos o híbridos adquiridos en el Estado, cuyos propietarios estén domiciliados en la entidad.
+IV. De un 50 por ciento a los comprendidos en la fracción I, incisos a) y b), en una sola ocasión por año, tratándose de vehículos eléctricos o híbridos adquiridos en el Estado, cuyos propietarios estén domiciliados en la entidad.
 
 #### Capítulo VI · DE LOS DERECHOS POR SERVICIOS DE PREVENCION Y CONTROL DE LA CONTAMINACION DEL MEDIO AMBIENTE
 
@@ -3029,7 +3029,7 @@ Pequeña 11-50 11-30 11-50
 
 Mediana 51-250 31-100 51-100
 
-Por los servicios de registro de descarga de aguas residuales, conforme a la siguiente tarifa:
+I. Por los servicios de registro de descarga de aguas residuales, conforme a la siguiente tarifa:
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2008*
 
@@ -3037,19 +3037,19 @@ Por los servicios de registro de descarga de aguas residuales, conforme a la sig
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Microempresa, doce veces el valor diario de la Unidad de Medida y Actualización;
+a). - Microempresa, doce veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Pequeña empresa, noventa y seis veces el valor diario de la Unidad de Medida y Actualización;
+b). - Pequeña empresa, noventa y seis veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Mediana empresa, ciento cincuenta y cinco veces el valor diario de la Unidad de Medida y Actualización; y
+c). - Mediana empresa, ciento cincuenta y cinco veces el valor diario de la Unidad de Medida y Actualización; y
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Gran empresa, ciento noventa y ocho veces el valor diario de la Unidad de Medida y Actualización.
+d). - Gran empresa, ciento noventa y ocho veces el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2008*
 
@@ -3057,19 +3057,19 @@ Por los servicios de registro de descarga de aguas residuales, conforme a la sig
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Microempresa, una vez el valor diario de la Unidad de Medida y Actualización por parámetro a exentar;
+a). - Microempresa, una vez el valor diario de la Unidad de Medida y Actualización por parámetro a exentar;
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Pequeña empresa, dos veces el valor diario de la Unidad de Medida y Actualización por parámetro a exentar;
+b). - Pequeña empresa, dos veces el valor diario de la Unidad de Medida y Actualización por parámetro a exentar;
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Mediana empresa, tres veces el valor diario de la Unidad de Medida y Actualización por parámetro a exentar; y
+c). - Mediana empresa, tres veces el valor diario de la Unidad de Medida y Actualización por parámetro a exentar; y
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Gran empresa, cuatro veces el valor diario de la Unidad de Medida y Actualización por parámetro a exentar.
+d). - Gran empresa, cuatro veces el valor diario de la Unidad de Medida y Actualización por parámetro a exentar.
 
 3.- (DEROGADO, P.O. 17 DE DICIEMBRE DE 2020)
 
@@ -3085,7 +3085,7 @@ Por los servicios de registro de descarga de aguas residuales, conforme a la sig
 
 6.- Por el análisis de las descargas de aguas residuales, hasta noventa y seis veces el valor diario de la Unidad de Medida y Actualización;
 
-Por los servicios que a continuación se señalan, se pagarán las siguientes cuotas:
+II. Por los servicios que a continuación se señalan, se pagarán las siguientes cuotas:
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
@@ -3115,7 +3115,7 @@ Por los servicios que a continuación se señalan, se pagarán las siguientes cu
 
 7.- Por la realización de las visitas técnicas en los procesos de evaluación de informes preventivos, estudios de riesgo, daño e impacto ambiental, así como, visitas técnicas de verificación para autorizar, modificar o dar de baja una obra o actividad estatal que haya solicitado permiso de: Disposición Final de Residuos de Manejo Especial, Centro de Acopio, Reciclaje, Reutilización, Plan de Manejo, Recolección y Transporte de Residuos de Manejo Especial, Operación para Fuentes Fijas y Estacionarias emisoras de contaminantes, Registro Estatal Ambiental (REA/COA), o para verificar el cumplimiento de términos y condicionantes establecidas en las autorizaciones ambientales de competencia del Estado, cuarenta veces el valor diario de la Unidad de Medida de Actualización.
 
-Por el derecho de ingreso de visitantes ecoturistas a las áreas naturales protegidas, declaradas por el Titular del Ejecutivo Estatal:
+III. Por el derecho de ingreso de visitantes ecoturistas a las áreas naturales protegidas, declaradas por el Titular del Ejecutivo Estatal:
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
@@ -3129,19 +3129,19 @@ Por el derecho de ingreso de visitantes ecoturistas a las áreas naturales prote
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Automóviles y motocicletas, una vez el valor diario de la Unidad de Medida y Actualización;
+a). - Automóviles y motocicletas, una vez el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Camionetas, tres veces el valor diario de la Unidad de Medida y Actualización; y
+b). - Camionetas, tres veces el valor diario de la Unidad de Medida y Actualización; y
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
-\- Camiones y ómnibus, cinco veces el valor diario de la Unidad de Medida y Actualización.
+c). - Camiones y ómnibus, cinco veces el valor diario de la Unidad de Medida y Actualización.
 
 Tratándose de profesores, estudiantes e investigadores pagarán el 50 por ciento del derecho correspondiente.
 
-Por el uso de instalaciones del Gobierno del Estado en áreas naturales protegidas, por cada día y por persona:
+IV. Por el uso de instalaciones del Gobierno del Estado en áreas naturales protegidas, por cada día y por persona:
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
@@ -3153,15 +3153,15 @@ Por el uso de instalaciones del Gobierno del Estado en áreas naturales protegid
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Por el uso de áreas destinadas a campismo, dentro de las áreas naturales protegidas, una vez el valor diario de la Unidad de Medida y Actualización por persona y por cada día;
+V. Por el uso de áreas destinadas a campismo, dentro de las áreas naturales protegidas, una vez el valor diario de la Unidad de Medida y Actualización por persona y por cada día;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Por la concesión de servicios en áreas ecológicas protegidas, hasta cuatrocientas quince veces el valor diario de la Unidad de Medida y Actualización;
+VI. Por la concesión de servicios en áreas ecológicas protegidas, hasta cuatrocientas quince veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 23 DE DICIEMBRE DE 2023*
 
-Por la emisión de dictamen de conveniencia, el cincuenta por ciento de una vez el valor diario de la Unidad de Medida y Actualización por hectárea.
+VII. Por la emisión de dictamen de conveniencia, el cincuenta por ciento de una vez el valor diario de la Unidad de Medida y Actualización por hectárea.
 
 *ADICIONADO, P.O. 23 DE DICIEMBRE DE 2023*
 
@@ -3169,11 +3169,11 @@ Para el caso de que el promovente sea un Núcleo Ejidal, el cinco por ciento de 
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Por la evaluación de los estudios de daños ambientales, quinientas veces el valor diario de la Unidad de Medida y Actualización, sin perjuicio de las multas u otras sanciones a que se hiciera acreedor;
+VIII. Por la evaluación de los estudios de daños ambientales, quinientas veces el valor diario de la Unidad de Medida y Actualización, sin perjuicio de las multas u otras sanciones a que se hiciera acreedor;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 17 DE DICIEMBRE DE 2020*
 
-Por la autorización y prórroga para la recolección y transporte de residuos de manejo especial para empresas prestadoras de servicios, por unidad motora y capacidad de carga siguientes:
+IX. Por la autorización y prórroga para la recolección y transporte de residuos de manejo especial para empresas prestadoras de servicios, por unidad motora y capacidad de carga siguientes:
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
@@ -3187,7 +3187,7 @@ Por la autorización y prórroga para la recolección y transporte de residuos d
 
 3.- Más de 15 toneladas de capacidad de carga, cincuenta y dos veces el valor diario de la Unidad de Medida y Actualización;
 
-Por la inscripción en el Registro Estatal Ambiental, se pagarán las siguientes cuotas:
+X. Por la inscripción en el Registro Estatal Ambiental, se pagarán las siguientes cuotas:
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
@@ -3205,7 +3205,7 @@ Por la inscripción en el Registro Estatal Ambiental, se pagarán las siguientes
 
 4.- Gran empresa, noventa veces el valor diario de la Unidad de Medida y Actualización.
 
-Por el cambio de Registro Estatal Ambiental, se pagarán las siguientes cuotas:
+XI. Por el cambio de Registro Estatal Ambiental, se pagarán las siguientes cuotas:
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
@@ -3233,11 +3233,11 @@ En el caso de la evaluación de Cédulas de Operación Anual de las que no se ha
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Por el otorgamiento de licencia, autorización o concesión para el establecimiento y funcionamiento de un centro de verificación de contaminantes atmosféricos generados por fuentes móviles, así como por cada unidad móvil, mil veces el valor diario de la Unidad de Medida y Actualización, según se trate. Dicho cobro se realizará anualmente durante la vigencia de la licencia, autorización o concesión otorgada;
+XII. Por el otorgamiento de licencia, autorización o concesión para el establecimiento y funcionamiento de un centro de verificación de contaminantes atmosféricos generados por fuentes móviles, así como por cada unidad móvil, mil veces el valor diario de la Unidad de Medida y Actualización, según se trate. Dicho cobro se realizará anualmente durante la vigencia de la licencia, autorización o concesión otorgada;
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2008*
 
-Por los servicios de verificación vehicular de medición de los niveles de contaminación por vehículos automotores:
+XIII. Por los servicios de verificación vehicular de medición de los niveles de contaminación por vehículos automotores:
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
@@ -3261,65 +3261,65 @@ Por los servicios de verificación vehicular de medición de los niveles de cont
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-Por la explotación y aprovechamiento de recursos minerales o sustancias no reservadas a la Federación, un veinte por ciento de una vez el valor diario de la Unidad de Medida y Actualización por metro cúbico proyectado a utilizarse;
+XIV. Por la explotación y aprovechamiento de recursos minerales o sustancias no reservadas a la Federación, un veinte por ciento de una vez el valor diario de la Unidad de Medida y Actualización por metro cúbico proyectado a utilizarse;
 
 *REFORMADA [N. DE E. CON SUS INCISOS], P.O. 17 DE DICIEMBRE DE 2020*
 
-Por los Servicios en el Padrón de Prestadores de Servicios Técnicos en Materia Ambiental:
+XV. Por los Servicios en el Padrón de Prestadores de Servicios Técnicos en Materia Ambiental:
 
-\- Por el Registro en el Padrón como Prestador de Servicios Técnicos en Materia Ambiental, mismo que incluye la capacitación y validación, ciento ochenta veces el valor diario de la Unidad de Medida y Actualización; y,
+a). - Por el Registro en el Padrón como Prestador de Servicios Técnicos en Materia Ambiental, mismo que incluye la capacitación y validación, ciento ochenta veces el valor diario de la Unidad de Medida y Actualización; y,
 
-\- Por el Refrendo anual en el Padrón como Prestador de Servicios Técnicos en materia ambiental, noventa veces el valor diario de la Unidad de Medida y Actualización.
-
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
-
-Por la recepción, evaluación y resolución de los permisos de operación de fuentes fijas y estacionarias emisoras de contaminantes de competencia estatal, veinte veces el valor diario de la Unidad de Medida y Actualización;
+b). - Por el Refrendo anual en el Padrón como Prestador de Servicios Técnicos en materia ambiental, noventa veces el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Por la actualización o modificación en el permiso de operación de fuentes fijas y estacionarias emisoras de contaminantes de competencia estatal, diez veces el valor diario de la Unidad de Medida y Actualización;
+XVI. Por la recepción, evaluación y resolución de los permisos de operación de fuentes fijas y estacionarias emisoras de contaminantes de competencia estatal, veinte veces el valor diario de la Unidad de Medida y Actualización;
+
+*REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
+
+XVII. Por la actualización o modificación en el permiso de operación de fuentes fijas y estacionarias emisoras de contaminantes de competencia estatal, diez veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA [N. DE E. CON SUS INCISOS], P.O. 22 DE FEBRERO DE 2022*
 
-Por los servicios de la autorización para un almacenamiento temporal o para un centro de acopio de residuos de manejo especial:
+XVIII. Por los servicios de la autorización para un almacenamiento temporal o para un centro de acopio de residuos de manejo especial:
 
-\- Por la recepción, evaluación y en su caso la emisión de la resolución de la autorización, veinte veces el valor diario de la Unidad de Medida y Actualización; y
+a). - Por la recepción, evaluación y en su caso la emisión de la resolución de la autorización, veinte veces el valor diario de la Unidad de Medida y Actualización; y
 
-\- Por la recepción, evaluación y en su caso la emisión de la prórroga de la resolución de la autorización, veinte veces el valor diario de la Unidad de Medida y Actualización.
+b). - Por la recepción, evaluación y en su caso la emisión de la prórroga de la resolución de la autorización, veinte veces el valor diario de la Unidad de Medida y Actualización.
 
-(DEROGADA, P.O. 17 DE DICIEMBRE DE 2020)
-
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2017*
-
-Por el registro en el Padrón de Auditor Ambiental Externo, doscientas veces el valor diario de la Unidad de Medida de Actualización.
+XIX. (DEROGADA, P.O. 17 DE DICIEMBRE DE 2020)
 
 *ADICIONADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-Por los Servicios del Laboratorio Ambiental, hasta dos mil veces el valor diario de la Unidad de Medida de Actualización.
+XX. Por el registro en el Padrón de Auditor Ambiental Externo, doscientas veces el valor diario de la Unidad de Medida de Actualización.
 
 *ADICIONADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-Los residentes en el extranjero por el derecho de contratar un prestador de servicios registrado para realizar aprovechamiento de vida silvestre mediante la caza deportiva, veinte veces el valor diario de la Unidad de Medida y Actualización.
+XXI. Por los Servicios del Laboratorio Ambiental, hasta dos mil veces el valor diario de la Unidad de Medida de Actualización.
+
+*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2017*
+
+XXII. Los residentes en el extranjero por el derecho de contratar un prestador de servicios registrado para realizar aprovechamiento de vida silvestre mediante la caza deportiva, veinte veces el valor diario de la Unidad de Medida y Actualización.
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 17 DE DICIEMBRE DE 2020*
 
-Por el Registro como Generador de Residuos de Manejo Especial conforme a lo siguiente:
+XXIII. Por el Registro como Generador de Residuos de Manejo Especial conforme a lo siguiente:
 
-\- Por recepción, evaluación y expedición del Registro como Generador de Residuos de Manejo Especial, veinticinco veces el valor diario de la Unidad de Medida y Actualización; y
+a). - Por recepción, evaluación y expedición del Registro como Generador de Residuos de Manejo Especial, veinticinco veces el valor diario de la Unidad de Medida y Actualización; y
 
-\- Por la Actualización al Registro como Generador de Residuos de Manejo Especial, quince veces el valor diario de la Unidad de Medida y Actualización.
+b). - Por la Actualización al Registro como Generador de Residuos de Manejo Especial, quince veces el valor diario de la Unidad de Medida y Actualización.
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 17 DE DICIEMBRE DE 2020*
 
-Registro del Plan de Manejo de Residuos de Manejo Especial conforme a lo siguiente:
+XXIV. Registro del Plan de Manejo de Residuos de Manejo Especial conforme a lo siguiente:
 
-\- Por recepción, evaluación de la Solicitud del Registro del Plan de Manejo de Residuos de Manejo Especial, treinta veces el valor diario de la Unidad de Medida y Actualización; y
+a). - Por recepción, evaluación de la Solicitud del Registro del Plan de Manejo de Residuos de Manejo Especial, treinta veces el valor diario de la Unidad de Medida y Actualización; y
 
-\- Por la actualización anual del Plan de Manejo, quince veces el valor diario de la Unidad de Medida y Actualización.
+b). - Por la actualización anual del Plan de Manejo, quince veces el valor diario de la Unidad de Medida y Actualización.
 
 *ADICIONADA, P.O. 20 DE DICIEMBRE DE 2024*
 
-Por la obtención del sello bajo en carbono del Estado de Tamaulipas en cualquiera de sus modalidades, treinta y cinco veces la Unidad de Medida de Actualización vigente y tendrá una vigencia de un año.
+XXV. Por la obtención del sello bajo en carbono del Estado de Tamaulipas en cualquiera de sus modalidades, treinta y cinco veces la Unidad de Medida de Actualización vigente y tendrá una vigencia de un año.
 
 *ADICIONADO, P.O. 16 DE DICIEMBRE DE 2025*
 
@@ -3387,7 +3387,7 @@ Por los servicios prestados en las fracciones I, numeral I, IX, X, XI numerales 
 
 Los servicios prestados por administración y control del desarrollo urbano se causarán, por certificación, conforme a lo siguiente:
 
-Expedición de certificados de uso de suelo:
+I. Expedición de certificados de uso de suelo:
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
@@ -3399,13 +3399,13 @@ Expedición de certificados de uso de suelo:
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Expedición de certificados de destino, dos veces el valor diario de la Unidad de Medida y Actualización.
+II. Expedición de certificados de destino, dos veces el valor diario de la Unidad de Medida y Actualización.
 
 ###### Artículo 78.
 
 Por la revisión y, en su caso, aprobación de anteproyectos de fraccionamientos, se causarán, por metro cuadrado o fracción del área vendible:
 
-Habitacional Residencial:
+I. Habitacional Residencial:
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
@@ -3415,7 +3415,7 @@ Habitacional Residencial:
 
 2.- Relotificaciones, 5 por ciento el valor diario de la Unidad de Medida y Actualización.
 
-Habitacional Medio:
+II. Habitacional Medio:
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
@@ -3425,7 +3425,7 @@ Habitacional Medio:
 
 2.- Relotificaciones, 3 por ciento el valor diario de la Unidad de Medida y Actualización.
 
-Habitacional Popular:
+III. Habitacional Popular:
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
@@ -3437,11 +3437,11 @@ Habitacional Popular:
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Agropecuario, 2 por ciento el valor diario de la Unidad de Medida y Actualización; y
+IV. Agropecuario, 2 por ciento el valor diario de la Unidad de Medida y Actualización; y
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Régimen de propiedad en condominio habitacional, 4 por ciento el valor diario de la Unidad de Medida y Actualización.
+V. Régimen de propiedad en condominio habitacional, 4 por ciento el valor diario de la Unidad de Medida y Actualización.
 
 #### Capítulo VIII · DERECHOS DE COOPERACION
 
@@ -3461,71 +3461,71 @@ Por la expedición de licencias para el funcionamiento de establecimientos o loc
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2024*
 
-Restaurantes, centros recreativos y deportivos, cines VIP, club social, salones de fiestas y eventos, billares y boliches, con el importe de cuatrocientas cuarenta veces el valor diario de la Unidad de Medida y Actualización;
+I. Restaurantes, centros recreativos y deportivos, cines VIP, club social, salones de fiestas y eventos, billares y boliches, con el importe de cuatrocientas cuarenta veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2024*
 
-Los hoteles y moteles, con el importe de seiscientas veces el valor diario de la Unidad de Medida y Actualización;
+II. Los hoteles y moteles, con el importe de seiscientas veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2024*
 
-Los centros nocturnos y discotecas con el importe de mil seiscientas cincuenta veces el valor diario de la Unidad de Medida y Actualización;
+III. Los centros nocturnos y discotecas con el importe de mil seiscientas cincuenta veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2024*
 
-Los centros de espectáculos y establecimientos con cruce o captación de apuestas, con el importe de mil seiscientas cincuenta veces el valor diario de la Unidad de Medida y Actualización;
+IV. Los centros de espectáculos y establecimientos con cruce o captación de apuestas, con el importe de mil seiscientas cincuenta veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2024*
 
-Fondas, taquerías o coctelerías y otros establecimientos similares que tengan por giro la venta y consumo de alimentos no comprendidos en la fracción anterior, con el importe de ciento sesenta y cinco veces el valor diario de la Unidad de Medida y Actualización;
+V. Fondas, taquerías o coctelerías y otros establecimientos similares que tengan por giro la venta y consumo de alimentos no comprendidos en la fracción anterior, con el importe de ciento sesenta y cinco veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2024*
 
-Cafeterías con el importe de ciento ochenta y cinco veces el valor diario de la Unidad de Medida y Actualización;
+VI. Cafeterías con el importe de ciento ochenta y cinco veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA [N. DE E. REUBICADA ANTES FRACCIÓN III], P.O. 20 DE DICIEMBRE DE 2024*
 
-Supermercados y tiendas de conveniencia, con el importe de cuatrocientas noventa y cinco veces el valor diario de la Unidad de Medida y Actualización;
+VII. Supermercados y tiendas de conveniencia, con el importe de cuatrocientas noventa y cinco veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2024*
 
-Minisúper y abarrotes, con el importe de doscientas veinte veces el valor diario de la Unidad de Medida y Actualización;
+VIII. Minisúper y abarrotes, con el importe de doscientas veinte veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2024*
 
-Licorerías y depósitos, con el importe de cuatrocientas cuarenta veces el valor diario de la Unidad de Medida y Actualización;
+IX. Licorerías y depósitos, con el importe de cuatrocientas cuarenta veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 20 DE DICIEMBRE DE 2024*
 
-Las agencias, agencias distribuidoras, almacenes, envasadoras y fábricas con el importe de mil seiscientas cincuenta veces el valor diario de la Unidad de Medida y Actualización;
+X. Las agencias, agencias distribuidoras, almacenes, envasadoras y fábricas con el importe de mil seiscientas cincuenta veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 20 DE DICIEMBRE DE 2024*
 
-Cantinas, cervecerías, bares y otros establecimientos similares no comprendidos en las fracciones III y IV de este artículo, con el importe de setecientas setenta veces el valor diario de la Unidad de Medida y Actualización;
+XI. Cantinas, cervecerías, bares y otros establecimientos similares no comprendidos en las fracciones III y IV de este artículo, con el importe de setecientas setenta veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 20 DE DICIEMBRE DE 2024*
 
-Restaurantes bar con el importe de quinientas setenta veces el valor diario de la Unidad de Medida y Actualización.
+XII. Restaurantes bar con el importe de quinientas setenta veces el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 20 DE DICIEMBRE DE 2024*
 
-Permisos para eventuales, como los que se instalan en ferias, bailes, kermeses, salones de baile y eventos deportivos; únicamente para consumo de bebidas en el establecimiento se cobrarán diez veces el valor diario de la Unidad de Medida y Actualización; en caso de que en el evento se considere la venta de bebidas alcohólicas se cobrarán cincuenta veces el valor diario de la Unidad de Medida y Actualización, por fecha;
+XIII. Permisos para eventuales, como los que se instalan en ferias, bailes, kermeses, salones de baile y eventos deportivos; únicamente para consumo de bebidas en el establecimiento se cobrarán diez veces el valor diario de la Unidad de Medida y Actualización; en caso de que en el evento se considere la venta de bebidas alcohólicas se cobrarán cincuenta veces el valor diario de la Unidad de Medida y Actualización, por fecha;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 20 DE DICIEMBRE DE 2024*
 
-Por el trámite de la solicitud de expedición de licencia que se devuelva sin otorgar por carencia u omisión de requisitos o impedimento legal, diez veces el valor diario de la Unidad de Medida y Actualización.
+XIV. Por el trámite de la solicitud de expedición de licencia que se devuelva sin otorgar por carencia u omisión de requisitos o impedimento legal, diez veces el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 20 DE DICIEMBRE DE 2024*
 
-Salas de degustación para la venta exclusiva de cerveza artesanal y tiendas de cerveza artesanal, con el importe de doscientas veinte veces el valor diario de la Unidad de Medida y Actualización;
+XV. Salas de degustación para la venta exclusiva de cerveza artesanal y tiendas de cerveza artesanal, con el importe de doscientas veinte veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 20 DE DICIEMBRE DE 2024*
 
-Microfábricas con el importe de quinientas setenta veces el valor diario de la Unidad de Medida y Actualización; y
+XVI. Microfábricas con el importe de quinientas setenta veces el valor diario de la Unidad de Medida y Actualización; y
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 20 DE DICIEMBRE DE 2024*
 
-Palapas o salones con alberca, con el importe de ciento noventa y dos veces el valor diario de la Unidad de Medida y Actualización.
+XVII. Palapas o salones con alberca, con el importe de ciento noventa y dos veces el valor diario de la Unidad de Medida y Actualización.
 
 *ADICIONADO, P.O. 23 DE DICIEMBRE DE 2023*
 
@@ -3541,11 +3541,11 @@ Los servicios prestados en materia de Desarrollo Urbano se causaran, conforme a 
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 18 DE DICIEMBRE DE 2019*
 
-Por la expedición del Dictamen de Impacto Urbano para:
+I. Por la expedición del Dictamen de Impacto Urbano para:
 
 *ADICIONADO [N. DE E. CON SUS NUMERALES], P.O. 23 DE DICIEMBRE DE 2023*
 
-\- Cualquier fraccionamiento que resulte procedente en los siguientes casos, se pagará:
+a). - Cualquier fraccionamiento que resulte procedente en los siguientes casos, se pagará:
 
 1.- Hasta 1 Ha.100 UMA´s.
 
@@ -3559,29 +3559,29 @@ Por la expedición del Dictamen de Impacto Urbano para:
 
 *REFORMADO, P.O. 23 DE DICIEMBRE DE 2023*
 
-\- El uso o aprovechamiento de un determinado predio o inmueble, para aquellas obras que por sus características en su desarrollo, produce un impacto significativo y regional sobre la infraestructura, equipamiento urbano y servicios públicos, previstos para una región o para un centro de población que lo impactan y que son motivo de un control urbano, como lo son: Gasolineras, Estaciones de Carburación, Estaciones de expendio al público de gas L.P.; Equipamientos Educativos de Salud, Abasto y Recreación, que brinden servicios regionales o cualquiera que supongan la concentración en un mismo momento de más de 300 personas, Centrales de carga, Terminales Multimodales, Centrales de Autobuses, Ferrocarriles y Aeropuertos, Construcción de industrias que utilicen o generen residuos peligrosos, siendo todas las anteriormente descritas tanto en su contexto para servicio público o privado; se pagarán por el dictamen, quinientas veces el valor diario de la Unidad de Medida y Actualización; y
+b). - El uso o aprovechamiento de un determinado predio o inmueble, para aquellas obras que por sus características en su desarrollo, produce un impacto significativo y regional sobre la infraestructura, equipamiento urbano y servicios públicos, previstos para una región o para un centro de población que lo impactan y que son motivo de un control urbano, como lo son: Gasolineras, Estaciones de Carburación, Estaciones de expendio al público de gas L.P.; Equipamientos Educativos de Salud, Abasto y Recreación, que brinden servicios regionales o cualquiera que supongan la concentración en un mismo momento de más de 300 personas, Centrales de carga, Terminales Multimodales, Centrales de Autobuses, Ferrocarriles y Aeropuertos, Construcción de industrias que utilicen o generen residuos peligrosos, siendo todas las anteriormente descritas tanto en su contexto para servicio público o privado; se pagarán por el dictamen, quinientas veces el valor diario de la Unidad de Medida y Actualización; y
 
-\- Parques Eólicos, los derechos causados serán por aerogenerador y se pagarán mil veces el valor diario de la Unidad de Medida y Actualización.
-
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2017*
-
-Por los servicios para el control en el Sistema Estatal de Planeación e Información Geográfica para el Desarrollo Urbano, se pagará 1.50 por ciento de una vez el valor diario de la Unidad de Medida de Actualización, por metro cuadrado de la superficie total del predio.
+c). - Parques Eólicos, los derechos causados serán por aerogenerador y se pagarán mil veces el valor diario de la Unidad de Medida y Actualización.
 
 *ADICIONADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-Por la expedición de Constancias para dar respuesta de emisión por derecho de preferencia o derecho de tanto, tres veces el valor diario de la Unidad de Medida de Actualización.
+II. Por los servicios para el control en el Sistema Estatal de Planeación e Información Geográfica para el Desarrollo Urbano, se pagará 1.50 por ciento de una vez el valor diario de la Unidad de Medida de Actualización, por metro cuadrado de la superficie total del predio.
 
 *ADICIONADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-Por la expedición de Constancias de Dictamen de congruencia a los Ayuntamientos para emisión de modificaciones o cambios de uso de suelo para el proceso de insertar este en el Programa Municipal a que refiera, cincuenta veces el valor diario de la Unidad de Medida de Actualización.
+III. Por la expedición de Constancias para dar respuesta de emisión por derecho de preferencia o derecho de tanto, tres veces el valor diario de la Unidad de Medida de Actualización.
 
 *ADICIONADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-Por la expedición de Constancia de No Inconveniente para la inscripción en el Sistema Estatal de Planeación e Información Geográfica para el Desarrollo Urbano y continuar con el proceso ante el Instituto Registral y Catastral referente a tramites de divisiones, subdivisiones y fusiones, tres veces el valor diario de la Unidad de Medida de Actualización.
+IV. Por la expedición de Constancias de Dictamen de congruencia a los Ayuntamientos para emisión de modificaciones o cambios de uso de suelo para el proceso de insertar este en el Programa Municipal a que refiera, cincuenta veces el valor diario de la Unidad de Medida de Actualización.
+
+*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2017*
+
+V. Por la expedición de Constancia de No Inconveniente para la inscripción en el Sistema Estatal de Planeación e Información Geográfica para el Desarrollo Urbano y continuar con el proceso ante el Instituto Registral y Catastral referente a tramites de divisiones, subdivisiones y fusiones, tres veces el valor diario de la Unidad de Medida de Actualización.
 
 *ADICIONADA, P.O. 20 DE DICIEMBRE DE 2024*
 
-Por la expedición del Dictamen de Impacto de Movilidad, el diez por ciento del valor total del Dictamen de Impacto Urbano aplicable.
+VI. Por la expedición del Dictamen de Impacto de Movilidad, el diez por ciento del valor total del Dictamen de Impacto Urbano aplicable.
 
 ###### Artículo 83.
 
@@ -3589,15 +3589,15 @@ Por el levantamiento geográfico y posicionamiento satelital en la red geodésic
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Zona Norte, los municipios de Nuevo Laredo, Mier, Camargo, Miguel Alemán, Díaz Ordaz, Matamoros, Reynosa, Río Bravo, Valle Hermoso y San Fernando, sesenta veces el valor diario de la Unidad de Medida y Actualización, por vértice;
+I. Zona Norte, los municipios de Nuevo Laredo, Mier, Camargo, Miguel Alemán, Díaz Ordaz, Matamoros, Reynosa, Río Bravo, Valle Hermoso y San Fernando, sesenta veces el valor diario de la Unidad de Medida y Actualización, por vértice;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Zona Centro, el municipio de Victoria, quince veces el valor diario de la Unidad de Medida y Actualización, por vértice; y
+II. Zona Centro, el municipio de Victoria, quince veces el valor diario de la Unidad de Medida y Actualización, por vértice; y
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Zona Sur, los municipios de Tampico, Ciudad Madero y Altamira, cuarenta y cinco veces el valor diario de la Unidad de Medida y Actualización, por vértice.
+III. Zona Sur, los municipios de Tampico, Ciudad Madero y Altamira, cuarenta y cinco veces el valor diario de la Unidad de Medida y Actualización, por vértice.
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
@@ -3609,29 +3609,29 @@ Por la expedición de los documentos siguientes:
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Compendios de planes que componen el Sistema Estatal de Planeación e Información Geográfica para el Desarrollo Urbano, en archivos digitales, se pagarán doscientas diez veces el valor diario de la Unidad de Medida y Actualización;
+I. Compendios de planes que componen el Sistema Estatal de Planeación e Información Geográfica para el Desarrollo Urbano, en archivos digitales, se pagarán doscientas diez veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Plan o Programa que forme parte del Sistema Estatal de Planeación e Información Geográfica para el Desarrollo Urbano, en archivos digitales, se pagarán catorce veces el valor diario de la Unidad de Medida y Actualización, si se proporciona en impresión a color, en papel esencial, tamaño.90 x 1.20 m.; se pagarán setenta veces el valor diario de la Unidad de Medida y Actualización por hoja o cara impresa;
+II. Plan o Programa que forme parte del Sistema Estatal de Planeación e Información Geográfica para el Desarrollo Urbano, en archivos digitales, se pagarán catorce veces el valor diario de la Unidad de Medida y Actualización, si se proporciona en impresión a color, en papel esencial, tamaño.90 x 1.20 m.; se pagarán setenta veces el valor diario de la Unidad de Medida y Actualización por hoja o cara impresa;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Los que integran el Registro Estatal del Patrimonio Histórico, Artístico, Edificado, versión estatal completa, en archivos digitales, se pagarán doscientas diez veces el valor diario de la Unidad de Medida y Actualización;
+III. Los que integran el Registro Estatal del Patrimonio Histórico, Artístico, Edificado, versión estatal completa, en archivos digitales, se pagarán doscientas diez veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Los que integran el Registro Estatal del Patrimonio Histórico, Artístico, Edificado, en archivos digitales, de cada municipio, se pagarán catorce veces el valor diario de la Unidad de Medida y Actualización; y
+IV. Los que integran el Registro Estatal del Patrimonio Histórico, Artístico, Edificado, en archivos digitales, de cada municipio, se pagarán catorce veces el valor diario de la Unidad de Medida y Actualización; y
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Impresión a color de cartografía con valor histórico, artístico y cultural en papel especial, tamaño.90 x 1.20 m., se pagarán sesenta veces el valor diario de la Unidad de Medida y Actualización por hoja o cara impresa.
+V. Impresión a color de cartografía con valor histórico, artístico y cultural en papel especial, tamaño.90 x 1.20 m., se pagarán sesenta veces el valor diario de la Unidad de Medida y Actualización por hoja o cara impresa.
 
 ###### Artículo 85.
 
 Los servicios proporcionados en materia de protección civil y de seguridad privada, causarán derechos conforme a lo siguiente:
 
-Por la prestación de servicios por la elaboración de estudios y/o manifestaciones de:
+I. Por la prestación de servicios por la elaboración de estudios y/o manifestaciones de:
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
@@ -3643,47 +3643,47 @@ Por la prestación de servicios por la elaboración de estudios y/o manifestacio
 
 *REFORMADA [N. DE E. CON SUS INCISOS], P.O. 22 DE FEBRERO DE 2022*
 
-Por la emisión de dictámenes y/o resoluciones de análisis de riesgo:
+II. Por la emisión de dictámenes y/o resoluciones de análisis de riesgo:
 
-\- Evaluación del análisis de vulnerabilidad y riesgo de inmuebles, así como la incorporación de información cualitativa del subsistema afectable identificado en el atlas estatal de riesgos, de treinta hasta trescientas veces el valor diario de la Unidad de Medida y Actualización;
+a). - Evaluación del análisis de vulnerabilidad y riesgo de inmuebles, así como la incorporación de información cualitativa del subsistema afectable identificado en el atlas estatal de riesgos, de treinta hasta trescientas veces el valor diario de la Unidad de Medida y Actualización;
 
-\- Revisión y validación de planos arquitectónicos para edificaciones habitacionales, industriales, comerciales y de servicios, de treinta hasta trescientas veces el valor diario de la Unidad de Medida y Actualización; y
+b). - Revisión y validación de planos arquitectónicos para edificaciones habitacionales, industriales, comerciales y de servicios, de treinta hasta trescientas veces el valor diario de la Unidad de Medida y Actualización; y
 
-\- Revisión de empresas que se dediquen a la fabricación, transporte, almacenamiento, consumo y venta de material explosivo y/o sustancias peligrosas, de treinta hasta trescientas veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 22 DE FEBRERO DE 2022*
-
-Por la certificación de los programas internos de protección civil, programas especiales y/o específicos y las inspecciones en la materia, que se lleven a cabo en los establecimientos o instalaciones en que se reúnan personas que puedan correr riesgos en eventos por emergencia, de treinta hasta trescientas veces el valor diario de la Unidad de Medida y Actualización;
+c). - Revisión de empresas que se dediquen a la fabricación, transporte, almacenamiento, consumo y venta de material explosivo y/o sustancias peligrosas, de treinta hasta trescientas veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 22 DE FEBRERO DE 2022*
 
-Capacitación en materia de protección civil a empresas e instituciones públicas, privadas o sociales, de treinta hasta trescientas veces el valor diario de la Unidad de Medida y Actualización;
+III. Por la certificación de los programas internos de protección civil, programas especiales y/o específicos y las inspecciones en la materia, que se lleven a cabo en los establecimientos o instalaciones en que se reúnan personas que puedan correr riesgos en eventos por emergencia, de treinta hasta trescientas veces el valor diario de la Unidad de Medida y Actualización;
+
+*REFORMADA, P.O. 22 DE FEBRERO DE 2022*
+
+IV. Capacitación en materia de protección civil a empresas e instituciones públicas, privadas o sociales, de treinta hasta trescientas veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 22 DE FEBRERO DE 2022*
 
-Por la evaluación, certificación y/o renovación de la capacidad técnica y práctica de personas físicas o morales prestadoras de servicios de consultoría o capacitación en materia de protección civil, de treinta hasta trescientas veces el valor diario de la (sic) Medida y Actualización;
+V. Por la evaluación, certificación y/o renovación de la capacidad técnica y práctica de personas físicas o morales prestadoras de servicios de consultoría o capacitación en materia de protección civil, de treinta hasta trescientas veces el valor diario de la (sic) Medida y Actualización;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 22 DE FEBRERO DE 2022*
 
-Multas y sanciones a establecimientos por incumplimiento a la Ley de Protección Civil para el Estado de Tamaulipas, de veinte hasta dos mil veces el valor diario de la Unidad de Medida y Actualización;
+VI. Multas y sanciones a establecimientos por incumplimiento a la Ley de Protección Civil para el Estado de Tamaulipas, de veinte hasta dos mil veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA [N. DE E. REUBICADA], P.O. 22 DE FEBRERO DE 2022*
 
-Por la capacitación, actualización, especialización y profesionalización de integrantes de empresas privadas de protección y vigilancia, se pagarán, diariamente por cada elemento, el importe equivalente a seis veces el valor diario de la Unidad de Medida y Actualización;
+VII. Por la capacitación, actualización, especialización y profesionalización de integrantes de empresas privadas de protección y vigilancia, se pagarán, diariamente por cada elemento, el importe equivalente a seis veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2025*
 
-Por la certificación anual a empresas privadas que presten servicios de protección y vigilancia, se pagará el importe equivalente a ciento cuarenta y cinco veces el valor diario de la Unidad de Medida y Actualización;
+VIII. Por la certificación anual a empresas privadas que presten servicios de protección y vigilancia, se pagará el importe equivalente a ciento cuarenta y cinco veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2025*
 
-Por la aplicación de cada examen que las Instituciones de Seguridad Privada requieran para evaluar a los elementos que las conforman a razón de veinticinco veces el valor diario de la Unidad de Medida y Actualización, por cada evaluación, y
+IX. Por la aplicación de cada examen que las Instituciones de Seguridad Privada requieran para evaluar a los elementos que las conforman a razón de veinticinco veces el valor diario de la Unidad de Medida y Actualización, por cada evaluación, y
 
 *ADICIONADA [N. DE E. CON SU INCISO], P.O. 16 DE DICIEMBRE DE 2025*
 
-Por los servicios de seguridad, custodia, traslado de valores y vigilancia a personas físicas o morales, públicas o privadas prestados por la Policía Auxiliar de la Secretaría de Seguridad Pública del Estado, se causarán derechos conforme a lo siguiente:
+X. Por los servicios de seguridad, custodia, traslado de valores y vigilancia a personas físicas o morales, públicas o privadas prestados por la Policía Auxiliar de la Secretaría de Seguridad Pública del Estado, se causarán derechos conforme a lo siguiente:
 
-Por hora, por cada elemento se pagará el importe equivalente a una vez el valor diario de la Unidad de Medida y Actualización.
+a) Por hora, por cada elemento se pagará el importe equivalente a una vez el valor diario de la Unidad de Medida y Actualización.
 
 ###### Artículo 85 BIS.
 
@@ -3697,41 +3697,41 @@ Por los servicios de evaluación que presta el Centro Estatal de Evaluación y C
 
 El servicio de alineación, evaluación y certificación, proporcionados en materia de evaluación de competencias laborales para el sector público, causarán derechos conforme a lo siguiente:
 
-Por la alineación:
+I. Por la alineación:
 
-\- En primer nivel, cinco veces el valor diario de la Unidad de Medida y Actualización;
+a). - En primer nivel, cinco veces el valor diario de la Unidad de Medida y Actualización;
 
-\- En segundo nivel, ocho veces el valor diario de la Unidad de Medida y Actualización;
+b). - En segundo nivel, ocho veces el valor diario de la Unidad de Medida y Actualización;
 
-\- En tercer nivel, once veces el valor diario de la Unidad de Medida y Actualización;
+c). - En tercer nivel, once veces el valor diario de la Unidad de Medida y Actualización;
 
-\- En cuarto nivel, trece veces el valor diario de la Unidad de Medida y Actualización; y
+d). - En cuarto nivel, trece veces el valor diario de la Unidad de Medida y Actualización; y
 
-\- En quinto nivel, catorce veces el valor diario de la Unidad de Medida y Actualización.
+e). - En quinto nivel, catorce veces el valor diario de la Unidad de Medida y Actualización.
 
-Por la evaluación:
+II. Por la evaluación:
 
-\- En primer nivel, ocho veces el valor diario de la Unidad de Medida y Actualización;
+a). - En primer nivel, ocho veces el valor diario de la Unidad de Medida y Actualización;
 
-\- En segundo nivel, nueve veces el valor diario de la Unidad de Medida y Actualización;
+b). - En segundo nivel, nueve veces el valor diario de la Unidad de Medida y Actualización;
 
-\- En tercer nivel, once veces el valor diario de la Unidad de Medida y Actualización;
+c). - En tercer nivel, once veces el valor diario de la Unidad de Medida y Actualización;
 
-\- En cuarto nivel, trece veces el valor diario de la Unidad de Medida y Actualización; y
+d). - En cuarto nivel, trece veces el valor diario de la Unidad de Medida y Actualización; y
 
-\- En quinto nivel, dieciséis veces el valor diario de la Unidad de Medida y Actualización.
+e). - En quinto nivel, dieciséis veces el valor diario de la Unidad de Medida y Actualización.
 
-Por la certificación:
+III. Por la certificación:
 
-\- En primer nivel, cinco veces el valor diario de la Unidad de Medida y Actualización;
+a). - En primer nivel, cinco veces el valor diario de la Unidad de Medida y Actualización;
 
-\- En segundo nivel, cinco veces el valor diario de la Unidad de Medida y Actualización;
+b). - En segundo nivel, cinco veces el valor diario de la Unidad de Medida y Actualización;
 
-\- En tercer nivel, cinco veces el valor diario de la Unidad de Medida y Actualización;
+c). - En tercer nivel, cinco veces el valor diario de la Unidad de Medida y Actualización;
 
-\- En cuarto nivel, cinco veces el valor diario de la Unidad de Medida y Actualización; y
+d). - En cuarto nivel, cinco veces el valor diario de la Unidad de Medida y Actualización; y
 
-\- En quinto nivel, cinco veces el valor diario de la Unidad de Medida y Actualización.
+e). - En quinto nivel, cinco veces el valor diario de la Unidad de Medida y Actualización.
 
 ###### Artículo 85 Quater.
 
@@ -3739,41 +3739,41 @@ Por la certificación:
 
 El servicio de alineación, evaluación y certificación, proporcionados en materia de evaluación de competencias laborales para el sector privado, causarán derechos conforme a lo siguiente:
 
-Por la alineación:
+I. Por la alineación:
 
-\- En primer nivel, once veces el valor diario de la Unidad de Medida y Actualización;
+a). - En primer nivel, once veces el valor diario de la Unidad de Medida y Actualización;
 
-\- En segundo nivel, diecisiete veces el valor diario de la Unidad de Medida y Actualización;
+b). - En segundo nivel, diecisiete veces el valor diario de la Unidad de Medida y Actualización;
 
-\- En tercer nivel, veintitrés veces el valor diario de la Unidad de Medida y Actualización;
+c). - En tercer nivel, veintitrés veces el valor diario de la Unidad de Medida y Actualización;
 
-\- En cuarto nivel, veintiséis veces el valor diario de la Unidad de Medida y Actualización; y
+d). - En cuarto nivel, veintiséis veces el valor diario de la Unidad de Medida y Actualización; y
 
-\- En quinto nivel, veintiocho veces el valor diario de la Unidad de Medida y Actualización.
+e). - En quinto nivel, veintiocho veces el valor diario de la Unidad de Medida y Actualización.
 
-Por la evaluación:
+II. Por la evaluación:
 
-\- En primer nivel, quince veces el valor diario de la Unidad de Medida y Actualización;
+a). - En primer nivel, quince veces el valor diario de la Unidad de Medida y Actualización;
 
-\- En segundo nivel, diecinueve veces el valor diario de la Unidad de Medida y Actualización;
+b). - En segundo nivel, diecinueve veces el valor diario de la Unidad de Medida y Actualización;
 
-\- En tercer nivel, veintidós veces el valor diario de la Unidad de Medida y Actualización;
+c). - En tercer nivel, veintidós veces el valor diario de la Unidad de Medida y Actualización;
 
-\- En cuarto nivel, veinticinco veces el valor diario de la Unidad de Medida y Actualización; y
+d). - En cuarto nivel, veinticinco veces el valor diario de la Unidad de Medida y Actualización; y
 
-\- En quinto nivel, treinta y tres veces el valor diario de la Unidad de Medida y Actualización.
+e). - En quinto nivel, treinta y tres veces el valor diario de la Unidad de Medida y Actualización.
 
-Por la certificación:
+III. Por la certificación:
 
-\- En primer nivel, diez veces el valor diario de la Unidad de Medida y Actualización;
+a). - En primer nivel, diez veces el valor diario de la Unidad de Medida y Actualización;
 
-\- En segundo nivel, diez veces el valor diario de la Unidad de Medida y Actualización;
+b). - En segundo nivel, diez veces el valor diario de la Unidad de Medida y Actualización;
 
-\- En tercer nivel, diez veces el valor diario de la Unidad de Medida y Actualización;
+c). - En tercer nivel, diez veces el valor diario de la Unidad de Medida y Actualización;
 
-\- En cuarto nivel, diez veces el valor diario de la Unidad de Medida y Actualización; y
+d). - En cuarto nivel, diez veces el valor diario de la Unidad de Medida y Actualización; y
 
-\- En quinto nivel, diez veces el valor diario de la Unidad de Medida y Actualización.
+e). - En quinto nivel, diez veces el valor diario de la Unidad de Medida y Actualización.
 
 ###### Artículo 86.
 
@@ -3793,23 +3793,23 @@ El servicio por publicaciones en el Periódico Oficial del Estado, causará dere
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 21 DE DICIEMBRE DE 2017*
 
-Precio del Periódico Oficial.
+I. Precio del Periódico Oficial.
 
 *REFORMADO [N. DE E. CON SUS INCISOS], P.O. 16 DE DICIEMBRE DE 2025*
 
 1.- Por ejemplar del Periódico Oficial de sección legislativa o judicial, se pagará lo siguiente:
 
-\- Hasta 20 páginas, una vez el valor diario de la Unidad de Medida y Actualización;
+a). - Hasta 20 páginas, una vez el valor diario de la Unidad de Medida y Actualización;
 
-\- De 21 a 30 páginas, dos veces el valor diario de la Unidad de Medida y Actualización;
+b). - De 21 a 30 páginas, dos veces el valor diario de la Unidad de Medida y Actualización;
 
-\- De 31 a 50 páginas, tres veces el valor diario de la Unidad de Medida y Actualización;
+c). - De 31 a 50 páginas, tres veces el valor diario de la Unidad de Medida y Actualización;
 
-\- De 51 a 200 páginas, cuatro veces el valor diario de la Unidad de Medida y Actualización;
+d). - De 51 a 200 páginas, cuatro veces el valor diario de la Unidad de Medida y Actualización;
 
-\- De 201 a 600 páginas, seis veces el valor diario de la Unidad de Medida y Actualización; y
+e). - De 201 a 600 páginas, seis veces el valor diario de la Unidad de Medida y Actualización; y
 
-\- De 601 páginas en adelante, siete veces el valor diario de la Unidad de Medida y Actualización.
+f). - De 601 páginas en adelante, siete veces el valor diario de la Unidad de Medida y Actualización.
 
 2.- (DEROGADO, P.O. 16 DE DICIEMBRE DE 2025)
 
@@ -3821,7 +3821,7 @@ Precio del Periódico Oficial.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 21 DE DICIEMBRE DE 2017*
 
-Publicaciones.
+II. Publicaciones.
 
 *REFORMADO, P.O. 17 DE DICIEMBRE DE 2020*
 
@@ -3851,23 +3851,23 @@ Por los servicios prestados por los sujetos obligados señalados en el artículo
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Por la expedición de copia simple, se pagará 3 por ciento de una vez el valor diario de la Unidad de Medida y Actualización, por hoja;
+I. Por la expedición de copia simple, se pagará 3 por ciento de una vez el valor diario de la Unidad de Medida y Actualización, por hoja;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Por expedición de copia certificada, se pagará 5 por ciento de una vez el valor diario de la Unidad de Medida y Actualización, por hoja;
+II. Por expedición de copia certificada, se pagará 5 por ciento de una vez el valor diario de la Unidad de Medida y Actualización, por hoja;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Por expedición de copia a color, se pagará 40 por ciento de una vez el valor diario de la Unidad de Medida y Actualización por hoja;
+III. Por expedición de copia a color, se pagará 40 por ciento de una vez el valor diario de la Unidad de Medida y Actualización por hoja;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-Por cada dispositivo de almacenamiento que contenga la información requerida, se pagará una vez y media el valor diario de la Unidad de Medida y Actualización; y
+IV. Por cada dispositivo de almacenamiento que contenga la información requerida, se pagará una vez y media el valor diario de la Unidad de Medida y Actualización; y
 
-(DEROGADA, P.O. 21 DE DICIEMBRE DE 2017)
+V. (DEROGADA, P.O. 21 DE DICIEMBRE DE 2017)
 
-Por expedición de copia simple de planos o por la expedición de copia certificada de planos, se pagarán los derechos establecidos en el artículo 72 de esta ley.
+VI. Por expedición de copia simple de planos o por la expedición de copia certificada de planos, se pagarán los derechos establecidos en el artículo 72 de esta ley.
 
 Las personas obligadas al pago de los derechos a que se refiere el presente artículo, deberán cubrir, en su caso, los gastos de envío que se generen.
 
@@ -3877,31 +3877,31 @@ El envío de la información solicitada podrá realizarse por correo simple, cor
 
 Por los servicios proporcionados en materia de protección contra riesgos sanitarios, se causarán derechos conforme a lo siguiente:
 
-(DEROGADA, P.O. 23 DE DICIEMBRE DE 2023)
+I. (DEROGADA, P.O. 23 DE DICIEMBRE DE 2023)
 
-(DEROGADA, P.O. 23 DE DICIEMBRE DE 2023)
+II. (DEROGADA, P.O. 23 DE DICIEMBRE DE 2023)
 
-(DEROGADA, P.O. 23 DE DICIEMBRE DE 2023)
+III. (DEROGADA, P.O. 23 DE DICIEMBRE DE 2023)
 
-(DEROGADA, P.O. 18 DE DICIEMBRE DE 2019)
+IV. (DEROGADA, P.O. 18 DE DICIEMBRE DE 2019)
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2017*
 
-Por la aprobación de planos de construcción de ingeniería sanitaria para casa - habitación unifamiliar, se pagará el diez por ciento de una vez el valor diario de la Unidad de Medida y Actualización, por metro cuadrado; únicamente en aquellas áreas donde se encuentren ubicados los servicios sanitarios;
+V. Por la aprobación de planos de construcción de ingeniería sanitaria para casa - habitación unifamiliar, se pagará el diez por ciento de una vez el valor diario de la Unidad de Medida y Actualización, por metro cuadrado; únicamente en aquellas áreas donde se encuentren ubicados los servicios sanitarios;
 
-(DEROGADA, P.O. 23 DE DICIEMBRE DE 2023)
-
-*REFORMADA, P.O. 23 DE DICIEMBRE DE 2023*
-
-Por la aprobación de planos de construcción de todo tipo, se pagará el catorce por ciento de una vez el valor diario de la Unidad de Medida y Actualización por metros cuadrados totales de la construcción en todas sus plantas o niveles;
+V. (DEROGADA, P.O. 23 DE DICIEMBRE DE 2023)
 
 *REFORMADA, P.O. 23 DE DICIEMBRE DE 2023*
 
-Por la expedición del permiso sanitario de construcción, remodelación o modificación, de cada plano de construcción aprobado y revisado, se pagará cinco veces el valor diario de la Unidad de Medida y Actualización;
+VI. Por la aprobación de planos de construcción de todo tipo, se pagará el catorce por ciento de una vez el valor diario de la Unidad de Medida y Actualización por metros cuadrados totales de la construcción en todas sus plantas o niveles;
+
+*REFORMADA, P.O. 23 DE DICIEMBRE DE 2023*
+
+VII. Por la expedición del permiso sanitario de construcción, remodelación o modificación, de cada plano de construcción aprobado y revisado, se pagará cinco veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 20 DE DICIEMBRE DE 2011*
 
-Para los distintos giros sanitarios que requieren de licencia:
+VIII. Para los distintos giros sanitarios que requieren de licencia:
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
 
@@ -4043,87 +4043,87 @@ Para los distintos giros sanitarios que requieren de licencia:
 
 40.- Por los vehículos que se utilicen para el traslado de cadáveres o sus partes, pagarán cinco veces el valor diario de la Unidad de Medida y Actualización.
 
-(DEROGADA, P.O. 18 DE DICIEMBRE DE 2019)
+IX. (DEROGADA, P.O. 18 DE DICIEMBRE DE 2019)
 
 *REFORMADA, P.O. 23 DE DICIEMBRE DE 2023*
 
-Por visita a petición de parte para la verificación sanitaria de:
+X. Por visita a petición de parte para la verificación sanitaria de:
 
-\- Establecimientos sujetos a control sanitario, se pagarán diez veces el valor diario de la Unidad de Medida y Actualización;
+a). - Establecimientos sujetos a control sanitario, se pagarán diez veces el valor diario de la Unidad de Medida y Actualización;
 
-\- (DEROGADO, P.O. 20 DE DICIEMBRE DE 2024)
+b). - (DEROGADO, P.O. 20 DE DICIEMBRE DE 2024)
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Por solicitud de muestreo a petición del prestador de servicios y/o el representante legal del establecimiento, se pagarán cinco veces el valor diario de la Unidad de Medida y Actualización;
+XI. Por solicitud de muestreo a petición del prestador de servicios y/o el representante legal del establecimiento, se pagarán cinco veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 8 DE JULIO DE 2020*
 
-Por permiso sanitario para la inhumación, reacomodo, exhumación y traslado de restos áridos, restos humanos y cadáveres; y la cremación y traslado de cenizas, se pagarán diez veces el valor diario de la Unidad de Medida y Actualización;
+XII. Por permiso sanitario para la inhumación, reacomodo, exhumación y traslado de restos áridos, restos humanos y cadáveres; y la cremación y traslado de cenizas, se pagarán diez veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 23 DE DICIEMBRE DE 2023*
 
-Por la expedición de la Constancia Sanitaria para establecimientos que comercialicen bebidas alcohólicas en envase cerrado o al copeo, se pagarán veinticinco veces el valor diario de la Unidad de Medida y Actualización.
+XIII. Por la expedición de la Constancia Sanitaria para establecimientos que comercialicen bebidas alcohólicas en envase cerrado o al copeo, se pagarán veinticinco veces el valor diario de la Unidad de Medida y Actualización.
 
 Por la expedición de la Constancia Sanitaria para eventos instalados en centros de espectáculos, centros recreativos y deportivos o clubs y ferias, en los que se comercialicen bebidas alcohólicas, se pagarán veinticinco veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 23 DE DICIEMBRE DE 2023*
 
-Por la expedición del comprobante de Aviso de Responsable Sanitario de Insumos para la Salud, del establecimiento que opera con licencia sanitaria, así como de cambio de responsable, se pagarán cinco veces el valor diario de la Unidad de Medida y Actualización; con excepción de la Federación, los municipios, organismos estatales y descentralizados.
+XIV. Por la expedición del comprobante de Aviso de Responsable Sanitario de Insumos para la Salud, del establecimiento que opera con licencia sanitaria, así como de cambio de responsable, se pagarán cinco veces el valor diario de la Unidad de Medida y Actualización; con excepción de la Federación, los municipios, organismos estatales y descentralizados.
 
 Por la modificación o actualización del comprobante de Aviso, se pagarán cuatro veces el valor diario de la Unidad de Medida y Actualización;
 
-(DEROGADA, P.O. 17 DE DICIEMBRE DE 2020)
+XV. (DEROGADA, P.O. 17 DE DICIEMBRE DE 2020)
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Por la expedición de aviso de responsable sanitario de establecimientos de bancos de sangre y servicios de transfusión sanguínea, así como de cambio de responsable, se pagarán cinco veces el valor diario de la Unidad de Medida y Actualización;
+XVI. Por la expedición de aviso de responsable sanitario de establecimientos de bancos de sangre y servicios de transfusión sanguínea, así como de cambio de responsable, se pagarán cinco veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Por la autorización de cada uno de los libros de control para bancos de sangre y servicios de transfusión, se pagarán cinco veces el valor diario de la Unidad de Medida y Actualización;
+XVII. Por la autorización de cada uno de los libros de control para bancos de sangre y servicios de transfusión, se pagarán cinco veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Por concepto de desinfección, desinsectación, desratización en embarcaciones y demás actividades que establezca el Reglamento Sanitario Internacional, y los tratados o convenciones internacionales, se pagarán ciento diez veces el valor diario de la Unidad de Medida y Actualización;
+XVIII. Por concepto de desinfección, desinsectación, desratización en embarcaciones y demás actividades que establezca el Reglamento Sanitario Internacional, y los tratados o convenciones internacionales, se pagarán ciento diez veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 23 DE DICIEMBRE DE 2023*
 
-Por la solicitud de libros para el registro de antibióticos, ante la gestión del permiso de libros para el control de antibióticos, se pagarán cinco veces el valor diario de la Unidad de Medida y Actualización; con excepción de la Federación, municipios, organismos estatales y descentralizados.
+XIX. Por la solicitud de libros para el registro de antibióticos, ante la gestión del permiso de libros para el control de antibióticos, se pagarán cinco veces el valor diario de la Unidad de Medida y Actualización; con excepción de la Federación, municipios, organismos estatales y descentralizados.
 
 Por la modificación o actualización de la solicitud de libros, se pagarán cuatro veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 23 DE DICIEMBRE DE 2023*
 
-Por la expedición de comprobante del aviso de previsiones de compra-venta de medicamentos que contengan estupefacientes para farmacias, droguerías y boticas, se pagará cinco veces el valor diario de la Unidad de Medida y Actualización; con excepción de la Federación, municipios, organismos estatales y descentralizados.
+XX. Por la expedición de comprobante del aviso de previsiones de compra-venta de medicamentos que contengan estupefacientes para farmacias, droguerías y boticas, se pagará cinco veces el valor diario de la Unidad de Medida y Actualización; con excepción de la Federación, municipios, organismos estatales y descentralizados.
 
 Por la modificación o actualización del comprobante de Aviso, se pagarán cuatro veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2014*
 
-Se pagarán multas, actualizaciones y recargos, según sea el caso, por el atraso en el trámite de revalidación de licencia, permiso, avisos, registro y/o autorización de los giros que así lo requieran y que se encuentran mencionados en el presente artículo;
+XXI. Se pagarán multas, actualizaciones y recargos, según sea el caso, por el atraso en el trámite de revalidación de licencia, permiso, avisos, registro y/o autorización de los giros que así lo requieran y que se encuentran mencionados en el presente artículo;
 
 *REFORMADA, P.O. 17 DE DICIEMBRE DE 2014*
 
-Por las cuotas de recuperación por servicio médico proporcionado por los centros hospitalarios del Estado, conforme el tabulador vigente que se publique en el Periódico Oficial del Estado;
+XXII. Por las cuotas de recuperación por servicio médico proporcionado por los centros hospitalarios del Estado, conforme el tabulador vigente que se publique en el Periódico Oficial del Estado;
 
 *REFORMADA, P.O. 22 DE FEBRERO DE 2022*
 
-Por la certificación y/o expedición de certificado de salud para manejadores de alimentos, se pagará tres veces el valor diario de la Unidad de Medida y Actualización;
+XXIII. Por la certificación y/o expedición de certificado de salud para manejadores de alimentos, se pagará tres veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
 
-Por concepto de fumigación, desinfección, desinsectación y/o desratización para control de fauna nociva en materia de sanidad internacional terrestre, en vehículos en tránsito en los puentes internacionales, tipo sedán y pickups, se pagará cuatro veces el valor diario de la Unidad de Medida y Actualización; para camiones, autobuses o transporte de carga, se pagará cinco veces el valor diario de la Unidad de Medida y Actualización.
+XXIV. Por concepto de fumigación, desinfección, desinsectación y/o desratización para control de fauna nociva en materia de sanidad internacional terrestre, en vehículos en tránsito en los puentes internacionales, tipo sedán y pickups, se pagará cuatro veces el valor diario de la Unidad de Medida y Actualización; para camiones, autobuses o transporte de carga, se pagará cinco veces el valor diario de la Unidad de Medida y Actualización.
 
-(DEROGADA, P.O. 23 DE DICIEMBRE DE 2023)
-
-*ADICIONADA, P.O. 18 DE DICIEMBRE DE 2019*
-
-Por reimpresión y/o corrección de documentos por error atribuible al solicitante, se pagará una vez el valor diario de la Unidad de Medida y Actualización; y
+XXV. (DEROGADA, P.O. 23 DE DICIEMBRE DE 2023)
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2019*
 
-Por aplicación de la vacuna contra fiebre amarilla, se pagará catorce veces el valor diario de la Unidad de Medida y Actualización.
+XXVI. Por reimpresión y/o corrección de documentos por error atribuible al solicitante, se pagará una vez el valor diario de la Unidad de Medida y Actualización; y
+
+*ADICIONADA, P.O. 18 DE DICIEMBRE DE 2019*
+
+XXVII. Por aplicación de la vacuna contra fiebre amarilla, se pagará catorce veces el valor diario de la Unidad de Medida y Actualización.
 
 ###### Artículo 93 BIS.
 
@@ -4199,79 +4199,79 @@ Para efecto de los servicios prestados por la Secretaría de Desarrollo Rural, P
 
 *REFORMADA [N. DE E. CON SUS INCISOS], P.O. 18 DE DICIEMBRE DE 2019*
 
-Por la obtención del registro, refrendo o baja del registro de fierro, señal de sangre, tatuaje y cualquier otro medio de identificación, así como autorizar la traslación de dominio de los derechos que amparan estos documentos, se determinará conforme a lo siguiente:
+I. Por la obtención del registro, refrendo o baja del registro de fierro, señal de sangre, tatuaje y cualquier otro medio de identificación, así como autorizar la traslación de dominio de los derechos que amparan estos documentos, se determinará conforme a lo siguiente:
 
 *REFORMADO, P.O. 23 DE DICIEMBRE DE 2023*
 
-\- Registro entre 1 a 50 unidades animal se pagará el importe equivalente a cuatro veces el valor diario de la Unidad de Medida y Actualización;
+a). - Registro entre 1 a 50 unidades animal se pagará el importe equivalente a cuatro veces el valor diario de la Unidad de Medida y Actualización;
 
-\- Registro entre 51 a 200 unidades animal se pagará el importe equivalente a dieciséis veces el valor diario de la Unidad de Medida y Actualización; y
+b). - Registro entre 51 a 200 unidades animal se pagará el importe equivalente a dieciséis veces el valor diario de la Unidad de Medida y Actualización; y
 
-\- Registro entre 201 o más unidades animal se pagará el importe equivalente a treinta y dos veces el valor diario de la Unidad de Medida y Actualización.
+c). - Registro entre 201 o más unidades animal se pagará el importe equivalente a treinta y dos veces el valor diario de la Unidad de Medida y Actualización.
 
-(DEROGADA, P.O. 22 DE FEBRERO DE 2022)
+II. (DEROGADA, P.O. 22 DE FEBRERO DE 2022)
 
-(DEROGADA, P.O. 18 DE DICIEMBRE DE 2019)
+III. (DEROGADA, P.O. 18 DE DICIEMBRE DE 2019)
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 23 DE DICIEMBRE DE 2023*
 
-Por el registro ante la Secretaría de Desarrollo Rural, Pesca y Acuacultura, pagarán el importe equivalente a:
+IV. Por el registro ante la Secretaría de Desarrollo Rural, Pesca y Acuacultura, pagarán el importe equivalente a:
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2019*
 
-Sesenta y cuatro veces el valor diario de la Unidad de Medida y Actualización, los introductores y acopiadores de especies pecuarias;
+a) Sesenta y cuatro veces el valor diario de la Unidad de Medida y Actualización, los introductores y acopiadores de especies pecuarias;
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2019*
 
-Treinta veces el valor diario de la Unidad de Medida y Actualización, las empresas dedicadas al comercio de productos y subproductos cárnicos, lácteos y pieles;
+b) Treinta veces el valor diario de la Unidad de Medida y Actualización, las empresas dedicadas al comercio de productos y subproductos cárnicos, lácteos y pieles;
 
 *REFORMADO, P.O. 23 DE DICIEMBRE DE 2023*
 
-\- Doscientos sesenta y cuatro veces el valor diario de la Unidad de Medida y Actualización, los mayoristas y tiendas departamentales de autoservicio; y
+c). - Doscientos sesenta y cuatro veces el valor diario de la Unidad de Medida y Actualización, los mayoristas y tiendas departamentales de autoservicio; y
 
 *ADICIONADO, P.O. 22 DE FEBRERO DE 2022*
 
-Cien veces el valor diario de la Unidad de Medida y Actualización, a corrales de acopio para exportación de ganado bovino y de fierro limpio.
+d) Cien veces el valor diario de la Unidad de Medida y Actualización, a corrales de acopio para exportación de ganado bovino y de fierro limpio.
 
-(DEROGADA, P.O. 22 DE FEBRERO DE 2022)
+V. (DEROGADA, P.O. 22 DE FEBRERO DE 2022)
 
 *REFORMADA [N. DE E. CON SUS INCISOS], P.O. 18 DE DICIEMBRE DE 2019*
 
-Por la obtención del certificado de inspección de carne, en canal, productos y subproductos de origen animal en diversas presentaciones, con motivo de verificación de sanidad, comprobación de la propiedad y procedencia de la misma:
+VI. Por la obtención del certificado de inspección de carne, en canal, productos y subproductos de origen animal en diversas presentaciones, con motivo de verificación de sanidad, comprobación de la propiedad y procedencia de la misma:
 
-\- Vehículos hasta 3 toneladas, una vez el valor diario de la Unidad de Medida y Actualización;
+a). - Vehículos hasta 3 toneladas, una vez el valor diario de la Unidad de Medida y Actualización;
 
-\- Vehículos de más de 3 toneladas y hasta 6 toneladas, tres veces el valor diario de la Unidad de Medida y Actualización;
+b). - Vehículos de más de 3 toneladas y hasta 6 toneladas, tres veces el valor diario de la Unidad de Medida y Actualización;
 
-\- Vehículos de más de 6 toneladas y hasta 10 toneladas, seis veces el valor diario de la Unidad de Medida y Actualización; y
+c). - Vehículos de más de 6 toneladas y hasta 10 toneladas, seis veces el valor diario de la Unidad de Medida y Actualización; y
 
-\- Vehículos de más de 10 toneladas, catorce veces el valor diario de la Unidad de Medida y Actualización.
+d). - Vehículos de más de 10 toneladas, catorce veces el valor diario de la Unidad de Medida y Actualización.
 
-(DEROGADA, P.O. 18 DE DICIEMBRE DE 2019)
+VII. (DEROGADA, P.O. 18 DE DICIEMBRE DE 2019)
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 17 DE JUNIO DE 2025*
 
-Por la verificación, revisión e inspección física y documental de Ganado en pie y otras especies se pagará:
+VIII. Por la verificación, revisión e inspección física y documental de Ganado en pie y otras especies se pagará:
 
 *REFORMADO, P.O. 17 DE JUNIO DE 2025*
 
-De ganado bovino, cero punto cuarenta y ocho veces el valor diario de la Unidad de Medida y Actualización;
+a) De ganado bovino, cero punto cuarenta y ocho veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO, P.O. 17 DE JUNIO DE 2025*
 
-De ganado bovino de Prestador de Servicios Ganaderos, cero punto veintitrés veces el valor diario de la Unidad de Medida y Actualización;
+b) De ganado bovino de Prestador de Servicios Ganaderos, cero punto veintitrés veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO, P.O. 17 DE JUNIO DE 2025*
 
-De ganado bovino que ingresa al Estado, cero punto sesenta y cinco veces el valor diario de la Unidad de Medida y Actualización;
+c) De ganado bovino que ingresa al Estado, cero punto sesenta y cinco veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADO, P.O. 17 DE JUNIO DE 2025*
 
-De ganado bovino que pasa por el Estado, cero punto cuarenta y seis veces el valor diario de la Unidad de Medida y Actualización;
+d) De ganado bovino que pasa por el Estado, cero punto cuarenta y seis veces el valor diario de la Unidad de Medida y Actualización;
 
 *ADICIONADO, P.O. 23 DE DICIEMBRE DE 2023*
 
-Ganado equino, cero punto cuarenta y tres veces el valor diario de la Unidad de Medida y Actualización;
+e) Ganado equino, cero punto cuarenta y tres veces el valor diario de la Unidad de Medida y Actualización;
 
 *ADICIONADO, P.O. 23 DE DICIEMBRE DE 2023*
 
@@ -4279,29 +4279,29 @@ f ) Ganado caprino, ovino y porcino, cero punto doce veces el valor diario de la
 
 *ADICIONADO, P.O. 23 DE DICIEMBRE DE 2023*
 
-Aves de corral, cero punto cero cero cero tres veces el valor diario de la Unidad de Medida y Actualización; y
+g) Aves de corral, cero punto cero cero cero tres veces el valor diario de la Unidad de Medida y Actualización; y
 
 *ADICIONADO, P.O. 23 DE DICIEMBRE DE 2023*
 
-Abejas por alzas, cero punto quince veces el valor diario de la Unidad de Medida y Actualización.
+h) Abejas por alzas, cero punto quince veces el valor diario de la Unidad de Medida y Actualización.
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 23 DE DICIEMBRE DE 2023*
 
-Por la realización de los procesos sanitarios y de seguridad en materia Agropecuaria se pagará por:
+IX. Por la realización de los procesos sanitarios y de seguridad en materia Agropecuaria se pagará por:
 
-Procesos sanitarios para controlar y/o erradicar plagas y enfermedades agropecuarias, el importe equivalente a una vez el valor diario de la Unidad de Medida y Actualización; y
+a) Procesos sanitarios para controlar y/o erradicar plagas y enfermedades agropecuarias, el importe equivalente a una vez el valor diario de la Unidad de Medida y Actualización; y
 
-La obtención o reposición de fleje por vehículo, el importe de cero punto cincuenta veces el valor diario de la Unidad de Medida y Actualización.
+b) La obtención o reposición de fleje por vehículo, el importe de cero punto cincuenta veces el valor diario de la Unidad de Medida y Actualización.
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 23 DE DICIEMBRE DE 2023*
 
-Por la obtención del certificado de inspección y verificación de productos y subproductos de origen vegetal:
+X. Por la obtención del certificado de inspección y verificación de productos y subproductos de origen vegetal:
 
-Vehículos de 1 tonelada y hasta 3 toneladas, cero punto setenta y siete veces el valor diario de la Unidad de Medida y Actualización;
+a) Vehículos de 1 tonelada y hasta 3 toneladas, cero punto setenta y siete veces el valor diario de la Unidad de Medida y Actualización;
 
-Vehículo de más de 3 toneladas y hasta 16 toneladas, uno punto cuarenta y cinco veces el valor diario de la Unidad de Medida y Actualización; y
+b) Vehículo de más de 3 toneladas y hasta 16 toneladas, uno punto cuarenta y cinco veces el valor diario de la Unidad de Medida y Actualización; y
 
-Vehículo de más de 16 toneladas, cuatro punto ochenta y dos veces el valor diario de la Unidad de Medida y Actualización.
+c) Vehículo de más de 16 toneladas, cuatro punto ochenta y dos veces el valor diario de la Unidad de Medida y Actualización.
 
 ###### Artículo 100 TER.
 
@@ -4315,13 +4315,13 @@ Vehículo de más de 16 toneladas, cuatro punto ochenta y dos veces el valor dia
 
 Los derechos por los servicios a que se refiere éste capítulo, se pagaran conforme a lo siguiente:
 
-Por la expedición del permiso para la instalación y funcionamiento correspondiente y por la inscripción en el registro estatal de casas de empeño, se pagará el importe equivalente a cien veces el valor diario de la Unidad de Medida y Actualización;
+I. Por la expedición del permiso para la instalación y funcionamiento correspondiente y por la inscripción en el registro estatal de casas de empeño, se pagará el importe equivalente a cien veces el valor diario de la Unidad de Medida y Actualización;
 
-Por la revalidación anual del permiso correspondiente, se pagará el importe equivalente a cien veces el valor diario de la Unidad de Medida y Actualización;
+II. Por la revalidación anual del permiso correspondiente, se pagará el importe equivalente a cien veces el valor diario de la Unidad de Medida y Actualización;
 
-Por la modificación que se solicite del permiso, debido a cambios en la información proporcionada al expedirse el permiso original se pagará el importe equivalente a quince veces el valor diario de la Unidad de Medida y Actualización; y
+III. Por la modificación que se solicite del permiso, debido a cambios en la información proporcionada al expedirse el permiso original se pagará el importe equivalente a quince veces el valor diario de la Unidad de Medida y Actualización; y
 
-Por la reposición del permiso correspondiente, se pagará el importe equivalente a cinco veces el valor diario de la Unidad de Medida y Actualización.
+IV. Por la reposición del permiso correspondiente, se pagará el importe equivalente a cinco veces el valor diario de la Unidad de Medida y Actualización.
 
 Los derechos se pagarán ante las oficinas autorizadas previamente al inicio del trámite de las solicitudes de permiso, revalidación, modificación o reposición antes descritas.
 
@@ -4335,15 +4335,15 @@ Los derechos se pagarán ante las oficinas autorizadas previamente al inicio del
 
 Son sujetos de la contribución a que se refiere este Título:
 
-Por responsabilidad directa:
+I. Por responsabilidad directa:
 
-\- Las personas físicas o morales que originen un gasto público por el ejercicio de una determinada actividad.
+a). - Las personas físicas o morales que originen un gasto público por el ejercicio de una determinada actividad.
 
-Por responsabilidad solidaria:
+II. Por responsabilidad solidaria:
 
-\- La persona o personas, cualquiera que sea el nombre con que se les designe, que tengan conferida la representación legal, la Dirección General, la Gerencia General o la administración única de las personas morales sujeto de esta contribución; y
+a). - La persona o personas, cualquiera que sea el nombre con que se les designe, que tengan conferida la representación legal, la Dirección General, la Gerencia General o la administración única de las personas morales sujeto de esta contribución; y
 
-\- Quienes ejerzan la patria potestad o tutela, por las contribuciones a cargo de su representado.
+b). - Quienes ejerzan la patria potestad o tutela, por las contribuciones a cargo de su representado.
 
 ###### Artículo 102.
 
@@ -4385,19 +4385,19 @@ En lo no previsto en este Capítulo, la aplicación y recaudación de las contri
 
 Los aprovechamientos se percibirán por:
 
-Recargos, indemnizaciones por cheques no pagados por instituciones de crédito;
+I. Recargos, indemnizaciones por cheques no pagados por instituciones de crédito;
 
-Multas y rezagos;
+II. Multas y rezagos;
 
-Herencias, legados y donaciones;
+III. Herencias, legados y donaciones;
 
-Cauciones, fianzas y depósitos;
+IV. Cauciones, fianzas y depósitos;
 
-Reintegros, honorarios y gastos de ejecución;
+V. Reintegros, honorarios y gastos de ejecución;
 
-Contraprestación de concesiones; y
+VI. Contraprestación de concesiones; y
 
-Otros aprovechamientos no especificados que por su naturaleza se sitúen conforme a la definición contemplada en el Código Fiscal del Estado de Tamaulipas.
+VII. Otros aprovechamientos no especificados que por su naturaleza se sitúen conforme a la definición contemplada en el Código Fiscal del Estado de Tamaulipas.
 
 ###### Artículo 108.
 
@@ -4415,17 +4415,17 @@ Los aprovechamientos se determinarán conforme a su naturaleza, y lo dispuesto e
 
 Los productos que puede percibir la hacienda pública, son los derivados de:
 
-El arrendamiento, venta, explotación o enajenación de bienes de su propiedad; se originarán en los contratos que celebren o en las concesiones que se otorguen al efecto por el Ejecutivo del Estado en uso de las atribuciones legales y sobre las bases que en los mismos se establezcan;
+I. El arrendamiento, venta, explotación o enajenación de bienes de su propiedad; se originarán en los contratos que celebren o en las concesiones que se otorguen al efecto por el Ejecutivo del Estado en uso de las atribuciones legales y sobre las bases que en los mismos se establezcan;
 
-Los rendimientos e intereses de capitales e inversiones del Estado;
+II. Los rendimientos e intereses de capitales e inversiones del Estado;
 
-La operación de resultados de establecimientos, empresas del estado y organismos públicos descentralizados que realicen funciones de derecho privado;
+III. La operación de resultados de establecimientos, empresas del estado y organismos públicos descentralizados que realicen funciones de derecho privado;
 
-La venta de códigos, leyes o reglamentos, formatos oficiales y formas valoradas;
+IV. La venta de códigos, leyes o reglamentos, formatos oficiales y formas valoradas;
 
-Almacenaje; y
+V. Almacenaje; y
 
-Otros productos no especificados que por su naturaleza se sitúen conforme a la definición contemplada en el Código Fiscal del Estado de Tamaulipas.
+VI. Otros productos no especificados que por su naturaleza se sitúen conforme a la definición contemplada en el Código Fiscal del Estado de Tamaulipas.
 
 Los productos se determinarán conforme a su naturaleza, y de conformidad con el costo que represente proporcionarlo.
 

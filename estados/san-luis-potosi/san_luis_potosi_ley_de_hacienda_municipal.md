@@ -39,19 +39,19 @@ El patrimonio de los municipios se compone de los bienes muebles e inmuebles de 
 
 La hacienda pública municipal se integra con los siguientes conceptos:
 
-Las contribuciones, consistentes en impuestos, derechos, contribuciones de mejoras, así como sus accesorios;
+I. Las contribuciones, consistentes en impuestos, derechos, contribuciones de mejoras, así como sus accesorios;
 
-Los productos y rendimientos de su propio patrimonio;
+II. Los productos y rendimientos de su propio patrimonio;
 
-Los aprovechamientos y sus accesorios;
+III. Los aprovechamientos y sus accesorios;
 
-Las transferencias de recursos por parte del Estado y la Federación;
+IV. Las transferencias de recursos por parte del Estado y la Federación;
 
-Las participaciones provenientes del Estado y la Federación;
+V. Las participaciones provenientes del Estado y la Federación;
 
-Los ingresos derivados de financiamiento, y
+VI. Los ingresos derivados de financiamiento, y
 
-Los bienes y derechos que formen su patrimonio.
+VII. Los bienes y derechos que formen su patrimonio.
 
 ###### Artículo 5º.
 
@@ -135,17 +135,17 @@ Las cédulas de empadronamiento no serán transferidas.
 
 Es objeto de este impuesto:
 
-La propiedad o posesión de predios urbanos, suburbanos y rústicos que comprenden:
+I. La propiedad o posesión de predios urbanos, suburbanos y rústicos que comprenden:
 
-La tierra, y
+a). La tierra, y
 
-Las construcciones y mejoras sobre ella existentes;
+b). Las construcciones y mejoras sobre ella existentes;
 
-La propiedad o concesión de plantas de beneficio y establecimientos metalúrgicos;
+II. La propiedad o concesión de plantas de beneficio y establecimientos metalúrgicos;
 
-La propiedad ejidal o comunal en cualquiera de las modalidades, y
+III. La propiedad ejidal o comunal en cualquiera de las modalidades, y
 
-La propiedad ejidal derivada de la asignación individual de parcelas y sobre derechos de las tierras de uso común, en los términos de la Ley Agraria.
+IV. La propiedad ejidal derivada de la asignación individual de parcelas y sobre derechos de las tierras de uso común, en los términos de la Ley Agraria.
 
 Tampoco serán objeto del cobro de este impuesto los predios rústicos en que por factores climatológicos y otras circunstancias ajenas a la voluntad de los productores, se haya originado la pérdida total de la producción.
 
@@ -153,21 +153,21 @@ Tampoco serán objeto del cobro de este impuesto los predios rústicos en que po
 
 Son sujetos de este impuesto los propietarios o poseedores de bienes inmuebles ubicados dentro de la jurisdicción de los municipios del Estado, independientemente del nombre que se les dé o carácter con que actúen; además, serán también sujetos del impuesto:
 
-Los copropietarios o condóminos, tanto en la proporción que les corresponda en la tierra, como en las construcciones y mejoras;
+I. Los copropietarios o condóminos, tanto en la proporción que les corresponda en la tierra, como en las construcciones y mejoras;
 
-Los titulares de certificados de participación inmobiliaria no reembolsables, o de cualquier otro título similar;
+II. Los titulares de certificados de participación inmobiliaria no reembolsables, o de cualquier otro título similar;
 
-Los usuarios a título gratuito y los poseedores o detentadores cuando el propietario se encuentre substraído a la tenencia material del predio o éste no sea legalmente conocido;
+III. Los usuarios a título gratuito y los poseedores o detentadores cuando el propietario se encuentre substraído a la tenencia material del predio o éste no sea legalmente conocido;
 
-Los ejidatarios;
+IV. Los ejidatarios;
 
-Los comuneros;
+V. Los comuneros;
 
-Los propietarios o poseedores de predios rústicos, cuya propiedad o posesión se haya derivado directamente de la asignación individual que al titular de derechos agrarios haga la asamblea en su modalidad de parcela individual y derechos sobre la zona de uso común;
+VI. Los propietarios o poseedores de predios rústicos, cuya propiedad o posesión se haya derivado directamente de la asignación individual que al titular de derechos agrarios haga la asamblea en su modalidad de parcela individual y derechos sobre la zona de uso común;
 
-Los dueños o concesionarios de plantas de beneficio y establecimientos metalúrgicos, y
+VII. Los dueños o concesionarios de plantas de beneficio y establecimientos metalúrgicos, y
 
-Los fideicomitentes mientras el fiduciario no transmita la propiedad del predio al fideicomisario o a terceras personas en ejecución del fideicomiso o de los fideicomisarios que estén en posesión del predio o predios fideicomitidos, aun cuando no se les haya transmitido la propiedad.
+VIII. Los fideicomitentes mientras el fiduciario no transmita la propiedad del predio al fideicomisario o a terceras personas en ejecución del fideicomiso o de los fideicomisarios que estén en posesión del predio o predios fideicomitidos, aun cuando no se les haya transmitido la propiedad.
 
 ###### Artículo 18.
 
@@ -179,13 +179,13 @@ Están exentos de este impuesto los predios propiedad de la Federación, el Esta
 
 El impuesto se causará sobre el valor catastral del inmueble determinado de acuerdo a lo establecido en la Ley del Registro Público de la Propiedad y del Catastro para el Estado y Municipios de San Luis Potosí; y la tasa del impuesto será la que se determine anualmente en la Ley de Ingresos de cada Municipio para cada tipo de predio, a saber:
 
-Urbanos y suburbanos habitacionales;
+a). Urbanos y suburbanos habitacionales;
 
-Urbanos y suburbanos destinados a comercio o servicios;
+b). Urbanos y suburbanos destinados a comercio o servicios;
 
-Urbanos o suburbanos destinados a uso industrial, y
+c). Urbanos o suburbanos destinados a uso industrial, y
 
-Rústicos.
+d). Rústicos.
 
 ###### Artículo 20.
 
@@ -247,29 +247,29 @@ Es objeto de este impuesto la adquisición que se realice por cualquier título,
 
 Se entiende por adquisición para efectos de este impuesto:
 
-Todo acto por el que se adquiera la propiedad, incluyendo la compraventa, aun cuando exista reserva de dominio;
+I. Todo acto por el que se adquiera la propiedad, incluyendo la compraventa, aun cuando exista reserva de dominio;
 
-Las donaciones, herencias y legados;
+II. Las donaciones, herencias y legados;
 
-La aportación a sociedades o asociaciones;
+III. La aportación a sociedades o asociaciones;
 
-La promesa de adquirir, cuando se pacte que el futuro adquirente entrará en posesión de los bienes o el futuro enajenante recibirá el precio o parte de éste, antes de que se celebre el contrato objeto de la promesa;
+IV. La promesa de adquirir, cuando se pacte que el futuro adquirente entrará en posesión de los bienes o el futuro enajenante recibirá el precio o parte de éste, antes de que se celebre el contrato objeto de la promesa;
 
-La que derive de adjudicación, aun cuando sea a favor del acreedor;
+V. La que derive de adjudicación, aun cuando sea a favor del acreedor;
 
-La cesión de derechos del adquirente o futuro adquirente;
+VI. La cesión de derechos del adquirente o futuro adquirente;
 
-La dación en pago;
+VII. La dación en pago;
 
-La que derive de fusión, escisión, liquidación o reducción de capital, así como el pago en especie de utilidades, dividendos o aportaciones de toda clase de sociedades o asociaciones;
+VIII. La que derive de fusión, escisión, liquidación o reducción de capital, así como el pago en especie de utilidades, dividendos o aportaciones de toda clase de sociedades o asociaciones;
 
-La que derive de la constitución del usufructo, la transmisión de éste o de la nuda propiedad, así como la extinción del usufructo temporal. Para la determinación de la base del impuesto se considerará en este caso, que el valor de la nuda propiedad y el del usufructo representan el 50%, cada uno;
+IX. La que derive de la constitución del usufructo, la transmisión de éste o de la nuda propiedad, así como la extinción del usufructo temporal. Para la determinación de la base del impuesto se considerará en este caso, que el valor de la nuda propiedad y el del usufructo representan el 50%, cada uno;
 
-La prescripción positiva o las informaciones ad-perpetuam;
+X. La prescripción positiva o las informaciones ad-perpetuam;
 
-La que se realiza a través del fideicomiso, de conformidad con la legislación fiscal federal;
+XI. La que se realiza a través del fideicomiso, de conformidad con la legislación fiscal federal;
 
-La que se realiza a través de arrendamiento financiero, y
+XII. La que se realiza a través de arrendamiento financiero, y
 
 La permuta, en la que se considerará que se realizan dos adquisiciones.
 
@@ -277,11 +277,11 @@ La permuta, en la que se considerará que se realizan dos adquisiciones.
 
 No se pagará este impuesto en los siguientes casos:
 
-Por la primera asignación o titulación que se derive del "Programa de Certificación de Derechos Ejidales y Titulación de Solares Urbanos", en los términos de la Ley Agraria; así como por las titulaciones derivadas de programas de regularización de tenencia de la tierra realizados por dependencias o instituciones competentes;
+I. Por la primera asignación o titulación que se derive del "Programa de Certificación de Derechos Ejidales y Titulación de Solares Urbanos", en los términos de la Ley Agraria; así como por las titulaciones derivadas de programas de regularización de tenencia de la tierra realizados por dependencias o instituciones competentes;
 
-Por las donaciones, herencias y legados entre cónyuges, ascendientes o descendientes en línea recta, y
+II. Por las donaciones, herencias y legados entre cónyuges, ascendientes o descendientes en línea recta, y
 
-Por las aportaciones a la sociedad conyugal.
+III. Por las aportaciones a la sociedad conyugal.
 
 ###### Artículo 28.
 
@@ -363,19 +363,19 @@ La tasa del impuesto será la que se determine anualmente en la Ley de Ingresos 
 
 Son obras públicas de cuya realización puede derivar el incremento en el valor de los predios para efectos de este Capítulo, las consistentes en alguno o algunos de los siguientes rubros:
 
-Pavimentación;
+I. Pavimentación;
 
-Alumbrado y electrificación;
+II. Alumbrado y electrificación;
 
-Drenaje y alcantarillado;
+III. Drenaje y alcantarillado;
 
-Agua potable;
+IV. Agua potable;
 
-Urbanización;
+V. Urbanización;
 
-Caminos y carreteras, y
+VI. Caminos y carreteras, y
 
-Puentes.
+VII. Puentes.
 
 ###### Artículo 39.
 
@@ -419,9 +419,9 @@ La tasa del impuesto será la que se establezca anualmente en las respectivas le
 
 Son responsables solidarios en el pago de este impuesto:
 
-Los propietarios de los inmuebles en los que se presente o celebre el espectáculo público, y
+I. Los propietarios de los inmuebles en los que se presente o celebre el espectáculo público, y
 
-Los propietarios, poseedores, arrendatarios, concesionarios o comodatarios de los bienes muebles que se utilicen en el espectáculo público.
+II. Los propietarios, poseedores, arrendatarios, concesionarios o comodatarios de los bienes muebles que se utilicen en el espectáculo público.
 
 ###### Artículo 47.
 
@@ -437,21 +437,21 @@ La autoridad fiscal tiene la facultad de solicitar al sujeto del impuesto, el ot
 
 Los sujetos de este impuesto tienen las siguientes obligaciones, además de la de pago:
 
-Si se dedican en forma habitual o permanente a la organización o promoción de espectáculos, deberán:
+A). Si se dedican en forma habitual o permanente a la organización o promoción de espectáculos, deberán:
 
-Registrarse ante la Tesorería Municipal de su domicilio de residencia;
+I. Registrarse ante la Tesorería Municipal de su domicilio de residencia;
 
-Presentar los avisos que correspondan en términos del Código Fiscal del Estado;
+II. Presentar los avisos que correspondan en términos del Código Fiscal del Estado;
 
-Presentar, por cada nuevo espectáculo que se pretenda presentar o celebrar, solicitud por escrito ante la autoridad fiscal correspondiente al domicilio donde se llevará a cabo éste, y
+III. Presentar, por cada nuevo espectáculo que se pretenda presentar o celebrar, solicitud por escrito ante la autoridad fiscal correspondiente al domicilio donde se llevará a cabo éste, y
 
-Presentar una declaración mensual de pago del impuesto, de conformidad con lo dispuesto por el artículo 47 de esta Ley;
+IV. Presentar una declaración mensual de pago del impuesto, de conformidad con lo dispuesto por el artículo 47 de esta Ley;
 
-Si la organización o promoción del espectáculo es accidental o esporádica, deberán:
+B). Si la organización o promoción del espectáculo es accidental o esporádica, deberán:
 
-Presentar por escrito ante la autoridad fiscal, al menos con diez días de anticipación, solicitud de autorización del espectáculo, acompañando la documentación relativa a las características del espectáculo, lugar donde se realizará y capacidad o aforo de éste, medidas de seguridad, boletaje emitido y, la que en forma particular le requiera la autoridad, y
+I. Presentar por escrito ante la autoridad fiscal, al menos con diez días de anticipación, solicitud de autorización del espectáculo, acompañando la documentación relativa a las características del espectáculo, lugar donde se realizará y capacidad o aforo de éste, medidas de seguridad, boletaje emitido y, la que en forma particular le requiera la autoridad, y
 
-Presentar declaración de pago una vez concluido el espectáculo.
+II. Presentar declaración de pago una vez concluido el espectáculo.
 
 ###### Artículo 50.
 
@@ -603,21 +603,21 @@ Es objeto de esta contribución la ejecución de obras públicas o la prestació
 
 Son sujetos de esta contribución:
 
-Para obras públicas, los propietarios de los predios beneficiados directamente con ellas, y
+I. Para obras públicas, los propietarios de los predios beneficiados directamente con ellas, y
 
-Para servicios públicos, las personas que sean beneficiadas directamente con ellos.
+II. Para servicios públicos, las personas que sean beneficiadas directamente con ellos.
 
 ###### Artículo 75.
 
 Corresponde al poseedor ser sujeto de las contribuciones:
 
-Cuando el predio no tenga propietario;
+I. Cuando el predio no tenga propietario;
 
-Cuando la propiedad se encuentre en litigio;
+II. Cuando la propiedad se encuentre en litigio;
 
-Cuando el propietario se obligue a transmitir el dominio del inmueble y entregue al adquirente la posesión desde luego, y
+III. Cuando el propietario se obligue a transmitir el dominio del inmueble y entregue al adquirente la posesión desde luego, y
 
-Cuando el poseedor sea distinto del propietario de la tierra.
+IV. Cuando el poseedor sea distinto del propietario de la tierra.
 
 ###### Artículo 76.
 
@@ -633,59 +633,59 @@ La parte del gravamen a cargo de cada propietario se determinará dividiendo el 
 
 Los municipios podrán establecer contribuciones para las siguientes obras y servicios públicos:
 
-La rectificación, ampliación, prolongación, alineación y mejoramiento de las vías públicas existentes;
+I. La rectificación, ampliación, prolongación, alineación y mejoramiento de las vías públicas existentes;
 
-La apertura de nuevas vías públicas, como las calles, bulevares, calzadas, avenidas y otras similares;
+II. La apertura de nuevas vías públicas, como las calles, bulevares, calzadas, avenidas y otras similares;
 
-El trazo de nuevos centros de población y ampliación de los existentes, y
+III. El trazo de nuevos centros de población y ampliación de los existentes, y
 
-La construcción de:
+IV. La construcción de:
 
-Plazas, parques y jardines;
+a) Plazas, parques y jardines;
 
-Fuentes públicas, monumentos conmemorativos y de ornato;
+b) Fuentes públicas, monumentos conmemorativos y de ornato;
 
-Campos de juego;
+c) Campos de juego;
 
-Atarjeas;
+d) Atarjeas;
 
-Tuberías de distribución de agua potable y plantas de tratamiento de agua;
+e) Tuberías de distribución de agua potable y plantas de tratamiento de agua;
 
-Pavimentación;
+f) Pavimentación;
 
-Banquetas;
+g) Banquetas;
 
-Alumbrado público ornamental;
+h) Alumbrado público ornamental;
 
-Carreteras;
+i) Carreteras;
 
-Instalaciones destinadas a la educación, deporte y desarrollo comunitario, y
+j) Instalaciones destinadas a la educación, deporte y desarrollo comunitario, y
 
-Las demás que establezcan las leyes especiales que para el efecto se expidan.
+k) Las demás que establezcan las leyes especiales que para el efecto se expidan.
 
 ###### Artículo 79.
 
 Para los efectos de este Capítulo se consideran:
 
-Atarjea, la tubería de descarga de desechos que instale en la vía pública para que se conecten a ella directamente los drenajes o albañales de los inmuebles para el desalojo de aguas negras y pluviales;
+I. Atarjea, la tubería de descarga de desechos que instale en la vía pública para que se conecten a ella directamente los drenajes o albañales de los inmuebles para el desalojo de aguas negras y pluviales;
 
-Tubería de distribución de agua potable, la que se instale en las vías públicas para derivar de ellas las tomas domiciliarias que abastezcan a cada inmueble;
+II. Tubería de distribución de agua potable, la que se instale en las vías públicas para derivar de ellas las tomas domiciliarias que abastezcan a cada inmueble;
 
-Arroyo, la parte de la vía pública comprendida entre las banquetas y que sirva para el tránsito de vehículos, incluyendo los camellones e isletas;
+III. Arroyo, la parte de la vía pública comprendida entre las banquetas y que sirva para el tránsito de vehículos, incluyendo los camellones e isletas;
 
-Andador de banqueta, la faja de ésta que se encuentra pavimentada para el tránsito de peatones, y
+IV. Andador de banqueta, la faja de ésta que se encuentra pavimentada para el tránsito de peatones, y
 
-Obra de construcción, la que se ejecuta por primera vez.
+V. Obra de construcción, la que se ejecuta por primera vez.
 
 ###### Artículo 80.
 
 Los municipios del Estado, previos los estudios y avalúos de sus dependencias y entidades involucradas, determinarán:
 
-El costo total de la obra;
+I. El costo total de la obra;
 
-Si los sujetos de la contribución deben cubrir el costo total o solamente parte de éste, y
+II. Si los sujetos de la contribución deben cubrir el costo total o solamente parte de éste, y
 
-El plazo para el pago, el que empezará a correr a partir del día siguiente de la fecha en que se notifique al contribuyente la terminación de la obra.
+III. El plazo para el pago, el que empezará a correr a partir del día siguiente de la fecha en que se notifique al contribuyente la terminación de la obra.
 
 ###### Artículo 81.
 
@@ -697,33 +697,33 @@ El costo de una obra de planificación comprenderá todas las erogaciones que de
 
 Estas erogaciones incluirán:
 
-Honorarios de asesores técnicos;
+I. Honorarios de asesores técnicos;
 
-Gastos que demanden los estudios preliminares, levantamiento de planos y proyectos;
+II. Gastos que demanden los estudios preliminares, levantamiento de planos y proyectos;
 
-Gastos topográficos y de valuación;
+III. Gastos topográficos y de valuación;
 
-Importe de maquetas;
+IV. Importe de maquetas;
 
-Precio de la superficie de terreno que sea necesario adquirir o expropiar para la ejecución de la obra;
+V. Precio de la superficie de terreno que sea necesario adquirir o expropiar para la ejecución de la obra;
 
-Pago de indemnizaciones diversas;
+VI. Pago de indemnizaciones diversas;
 
-Gastos generales para la ejecución de la obra, y
+VII. Gastos generales para la ejecución de la obra, y
 
-Cualquier otro gasto necesario.
+VIII. Cualquier otro gasto necesario.
 
 ###### Artículo 83.
 
 Del costo de la obra de planificación se deducirá:
 
-El precio en que se estime que se venderán las fracciones de predios adquiridos que no se utilicen para la obra;
+I. El precio en que se estime que se venderán las fracciones de predios adquiridos que no se utilicen para la obra;
 
-El precio en que se estime se venderán las superficies de la vía pública que se retirarán del servicio con motivo de la ejecución de la obra;
+II. El precio en que se estime se venderán las superficies de la vía pública que se retirarán del servicio con motivo de la ejecución de la obra;
 
-El precio en que se estime que se venderán los terrenos que se ganen a los cauces, márgenes o lechos de los ríos, vasos, lagos, lagunas o esteros y depósitos naturales de aguas, y
+III. El precio en que se estime que se venderán los terrenos que se ganen a los cauces, márgenes o lechos de los ríos, vasos, lagos, lagunas o esteros y depósitos naturales de aguas, y
 
-Las aportaciones voluntarias de particulares o entidades públicas destinadas a la ejecución de la obra.
+IV. Las aportaciones voluntarias de particulares o entidades públicas destinadas a la ejecución de la obra.
 
 ###### Artículo 84.
 
@@ -733,45 +733,45 @@ Para estimar el precio en que se venderán las fracciones de predios que no se u
 
 Quedan facultados los municipios para celebrar convenios con las organizaciones representativas de contribuyentes para determinar:
 
-La parte del costo de la obra que deben cubrir los particulares cuyos inmuebles se localicen dentro del área geográfica que se defina mediante Acuerdo Administrativo del Gobernador del Estado, como zona que recibe el beneficio de la obra o servicio de que se trate;
+I. La parte del costo de la obra que deben cubrir los particulares cuyos inmuebles se localicen dentro del área geográfica que se defina mediante Acuerdo Administrativo del Gobernador del Estado, como zona que recibe el beneficio de la obra o servicio de que se trate;
 
-La forma de hacer la determinación de las cuotas individuales, y
+II. La forma de hacer la determinación de las cuotas individuales, y
 
-Los plazos para el pago de la contribución.
+III. Los plazos para el pago de la contribución.
 
 ###### Artículo 86.
 
 La cuota a cargo de cada contribuyente será determinada teniendo en cuenta:
 
-Si la construcción es para obras públicas:
+I. Si la construcción es para obras públicas:
 
-El beneficio directo que reciba el inmueble con la mejora;
+a) El beneficio directo que reciba el inmueble con la mejora;
 
-El beneficio indirecto en su caso, y
+b) El beneficio indirecto en su caso, y
 
-Si la construcción es para servicios públicos la cuota será general y equitativa.
+II. Si la construcción es para servicios públicos la cuota será general y equitativa.
 
 ###### Artículo 87.
 
 Determinados el costo total de la obra, la cantidad que deberán cubrir los contribuyentes y la cuota que cada uno deba pagar, las tesorerías municipales formularán y notificarán las liquidaciones correspondientes que contendrán:
 
-Un resumen descriptivo de la obra pública realizada;
+I. Un resumen descriptivo de la obra pública realizada;
 
-Determinación de los predios que reciban beneficio directo y los que lo reciban en forma indirecta;
+II. Determinación de los predios que reciban beneficio directo y los que lo reciban en forma indirecta;
 
-La ubicación del predio del contribuyente;
+III. La ubicación del predio del contribuyente;
 
-El costo total de la obra;
+IV. El costo total de la obra;
 
-La cantidad total que deban aportar los contribuyentes;
+V. La cantidad total que deban aportar los contribuyentes;
 
-La cantidad que le corresponda pagar a cada contribuyente;
+VI. La cantidad que le corresponda pagar a cada contribuyente;
 
-Término en que deba hacerse el pago, si es al contado o en parcialidades;
+VII. Término en que deba hacerse el pago, si es al contado o en parcialidades;
 
-Constancia de que la obra ha quedado terminada, y
+VIII. Constancia de que la obra ha quedado terminada, y
 
-Esta notificación se hará dentro del plazo de treinta días siguientes a la fecha de terminación de la obra.
+IX. Esta notificación se hará dentro del plazo de treinta días siguientes a la fecha de terminación de la obra.
 
 ###### Artículo 88.
 
@@ -781,11 +781,11 @@ Recibida la notificación de que habla el artículo anterior, el contribuyente t
 
 Tratándose de las construcciones o reconstrucciones de atarjeas y de la instalación o reposición de tuberías de distribución de agua potable, la determinación de las cuotas que a cada contribuyente correspondan se hará conforme a las siguientes normas:
 
-Tratándose de una sola tubería instalada en el eje de la vía pública, se considerarán beneficiadas ambas aceras; y la cuota correspondiente al costo por metro lineal se aplicará por partes iguales a los inmuebles con frente a los diferentes lados de la calle o calles;
+I. Tratándose de una sola tubería instalada en el eje de la vía pública, se considerarán beneficiadas ambas aceras; y la cuota correspondiente al costo por metro lineal se aplicará por partes iguales a los inmuebles con frente a los diferentes lados de la calle o calles;
 
-Tratándose de una sola tubería instalada en uno solo de los lados de la calle, que preste servicio únicamente a los inmuebles del lado más cercano, la cuota se cobrará solamente a éstos; si la misma tubería beneficia a los inmuebles del lado opuesto, la cuota se aplicará por mitades a los inmuebles con frente a cada lado de la calle, y
+II. Tratándose de una sola tubería instalada en uno solo de los lados de la calle, que preste servicio únicamente a los inmuebles del lado más cercano, la cuota se cobrará solamente a éstos; si la misma tubería beneficia a los inmuebles del lado opuesto, la cuota se aplicará por mitades a los inmuebles con frente a cada lado de la calle, y
 
-Si son dos o más las tuberías que se instalen a ambos lados del arroyo, los inmuebles de cada uno se considerarán beneficiados por la obra de su lado y se pagarán las cuotas que por ello les correspondan. Lo dispuesto en este artículo se hará independientemente de los ordenamientos municipales o sanitarios aplicables.
+III. Si son dos o más las tuberías que se instalen a ambos lados del arroyo, los inmuebles de cada uno se considerarán beneficiados por la obra de su lado y se pagarán las cuotas que por ello les correspondan. Lo dispuesto en este artículo se hará independientemente de los ordenamientos municipales o sanitarios aplicables.
 
 ###### Artículo 90.
 
@@ -797,13 +797,13 @@ Todos los predios edificados con frente a las calles por donde pasen tuberías d
 
 La contribución para obras de pavimentación se causará por metros cuadrados, conforme a las reglas siguientes:
 
-Si la pavimentación cubre la totalidad del arroyo, la contribución será a cargo de los propietarios o poseedores de los inmuebles beneficiados en ambas aceras de la vía pública;
+I. Si la pavimentación cubre la totalidad del arroyo, la contribución será a cargo de los propietarios o poseedores de los inmuebles beneficiados en ambas aceras de la vía pública;
 
-La contribución se determinará multiplicando la cuota unitaria correspondiente por el número de metros lineales comprendidos desde la guarnición de la banqueta hasta el eje del ancho del arroyo, y este producto por el número de metros lineales de frente de cada inmueble;
+II. La contribución se determinará multiplicando la cuota unitaria correspondiente por el número de metros lineales comprendidos desde la guarnición de la banqueta hasta el eje del ancho del arroyo, y este producto por el número de metros lineales de frente de cada inmueble;
 
-Si la pavimentación cubre únicamente una franja igual o menor a la mitad del ancho del arroyo, la contribución la pagarán sólo los propietarios o poseedores de los inmuebles que tengan frente a la acera más cercana a la parte del arroyo que se haya pavimentado. En este caso, la contribución se liquidará multiplicando la cuota unitaria que corresponda por la medida en metros lineales del ancho de la franja pavimentada que, a su vez, se multiplicará por el número de metros lineales del frente de cada inmueble; el producto así obtenido será el monto de la contribución que deberá cubrir el propietario de cada inmueble, y
+III. Si la pavimentación cubre únicamente una franja igual o menor a la mitad del ancho del arroyo, la contribución la pagarán sólo los propietarios o poseedores de los inmuebles que tengan frente a la acera más cercana a la parte del arroyo que se haya pavimentado. En este caso, la contribución se liquidará multiplicando la cuota unitaria que corresponda por la medida en metros lineales del ancho de la franja pavimentada que, a su vez, se multiplicará por el número de metros lineales del frente de cada inmueble; el producto así obtenido será el monto de la contribución que deberá cubrir el propietario de cada inmueble, y
 
-Si la pavimentación cubre una franja que comprenda ambos lados del eje del arroyo, pero no la totalidad del ancho de éste, la contribución será a cargo de los propietarios o poseedores de los inmuebles situados en ambas aceras, proporcionalmente al ancho de la franja pavimentada de cada una de las mitades del arroyo. La contribución correspondiente a cada inmueble se liquidará en los términos establecidos por la fracción II de este artículo, aplicando el procedimiento separadamente a cada una de las franjas comprendidas en cada lado del ancho del arroyo.
+IV. Si la pavimentación cubre una franja que comprenda ambos lados del eje del arroyo, pero no la totalidad del ancho de éste, la contribución será a cargo de los propietarios o poseedores de los inmuebles situados en ambas aceras, proporcionalmente al ancho de la franja pavimentada de cada una de las mitades del arroyo. La contribución correspondiente a cada inmueble se liquidará en los términos establecidos por la fracción II de este artículo, aplicando el procedimiento separadamente a cada una de las franjas comprendidas en cada lado del ancho del arroyo.
 
 ###### Artículo 92.
 
@@ -829,9 +829,9 @@ Cuando por error en las medidas de los frentes de los inmuebles la determinació
 
 En caso de construcción de carreteras para liquidar la cuota correspondiente, se procederá en la siguiente forma:
 
-Se fijará una cuota sobre los productos agropecuarios que se obtengan en los predios cultivados, teniendo en cuenta el beneficio directo que recibirá el propietario del predio o, en su caso, el beneficio indirecto, y
+I. Se fijará una cuota sobre los productos agropecuarios que se obtengan en los predios cultivados, teniendo en cuenta el beneficio directo que recibirá el propietario del predio o, en su caso, el beneficio indirecto, y
 
-La cuota correspondiente a predios no explotados se fijará estimativamente en forma razonada.
+II. La cuota correspondiente a predios no explotados se fijará estimativamente en forma razonada.
 
 ###### Artículo 96.
 
@@ -849,17 +849,17 @@ Los municipios podrán obtener productos del uso o explotación de sus bienes de
 
 Son productos los ingresos que pueden obtener los municipios por:
 
-Enajenación de bienes muebles de dominio privado;
+I. Enajenación de bienes muebles de dominio privado;
 
-Enajenación de bienes inmuebles de dominio privado;
+II. Enajenación de bienes inmuebles de dominio privado;
 
-Venta de publicaciones;
+III. Venta de publicaciones;
 
-Arrendamiento de inmuebles, locales y espacios físicos;
+IV. Arrendamiento de inmuebles, locales y espacios físicos;
 
-Rendimiento de capitales, y
+V. Rendimiento de capitales, y
 
-Concesiones a particulares de servicios que no le corresponda prestar directamente al Municipio.
+VI. Concesiones a particulares de servicios que no le corresponda prestar directamente al Municipio.
 
 ###### Artículo 99.
 
@@ -875,27 +875,27 @@ Lo anterior, sin perjuicio de la obligación de llevar a cabo las enajenaciones 
 
 Los municipios podrán obtener ingresos por su actividad de derecho público no clasificables en otro concepto, señalándose en forma enunciativa y no limitativa, los siguientes:
 
-Multas administrativas no fiscales;
+I. Multas administrativas no fiscales;
 
-Donaciones;
+II. Donaciones;
 
-Indemnizaciones;
+III. Indemnizaciones;
 
-Reintegros y reembolsos, y
+IV. Reintegros y reembolsos, y
 
-Cooperaciones.
+V. Cooperaciones.
 
 ###### Artículo 101.
 
 Las multas administrativas no fiscales son las establecidas en las leyes y reglamentos respectivos, y para su determinación la autoridad competente deberá tomar en consideración los siguientes elementos:
 
-La gravedad de la infracción cometida;
+I. La gravedad de la infracción cometida;
 
-El perjuicio causado a la comunidad o, al patrimonio o administración municipal;
+II. El perjuicio causado a la comunidad o, al patrimonio o administración municipal;
 
-La condición económica del infractor, y
+III. La condición económica del infractor, y
 
-La reincidencia, en su caso.
+IV. La reincidencia, en su caso.
 
 El monto de estas multas será el que establezcan las propias disposiciones aplicables o, en su defecto, las que se señalen anualmente en las leyes de ingresos de cada municipio.
 
@@ -943,13 +943,13 @@ DADO en el Palacio de Gobierno, Sede del Poder Ejecutivo del Estado Libre y Sobe
 
 El Gobernador Constitucional del Estado
 
-FERNANDO SILVA NIETO
+LIC. FERNANDO SILVA NIETO
 
 (Rúbrica)
 
 El Secretario General de Gobierno del Estado
 
-JORGE DANIEL HERNANDEZ DELGADILLO
+LIC. JORGE DANIEL HERNANDEZ DELGADILLO
 
 (Rúbrica)
 

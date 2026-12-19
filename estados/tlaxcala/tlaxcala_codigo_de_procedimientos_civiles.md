@@ -60,29 +60,29 @@ Se llama acción el medio de hacer valer ante los Tribunales los derechos establ
 
 Por razón de su objeto, son las acciones:
 
-Reales;
+I. Reales;
 
-Personales;
+II. Personales;
 
-De estado civil.
+III. De estado civil.
 
 ###### Artículo 10.
 
 Son reales:
 
-Las que tienen por objeto la reclamación de un bien de la propiedad del demandante;
+I. Las que tienen por objeto la reclamación de un bien de la propiedad del demandante;
 
-Las que tienen por objeto la reclamación de una servidumbre, o la declaración de que un predio está libre de ella;
+II. Las que tienen por objeto la reclamación de una servidumbre, o la declaración de que un predio está libre de ella;
 
-Las que tienen por objeto la reclamación de los derechos de usufructo, uso y habitación;
+III. Las que tienen por objeto la reclamación de los derechos de usufructo, uso y habitación;
 
-Las hipotecarias;
+IV. Las hipotecarias;
 
-Las de prenda;
+V. Las de prenda;
 
-Las de herencia;
+VI. Las de herencia;
 
-Las de posesión.
+VII. Las de posesión.
 
 ###### Artículo 11.
 
@@ -100,9 +100,9 @@ La acción personal sólo puede ejercitarse contra el mismo obligado, o contra s
 
 Pueden entablarse separada o simultáneamente, respecto de un mismo asunto, una acción personal y una acción real:
 
-Cuando para garantía de una obligación personal se ha constituido hipoteca o prenda;
+I. Cuando para garantía de una obligación personal se ha constituido hipoteca o prenda;
 
-Cuando al que entabla una acción real le compete igualmente el derecho para exigir indemnizaciones e intereses.
+II. Cuando al que entabla una acción real le compete igualmente el derecho para exigir indemnizaciones e intereses.
 
 ###### Artículo 15.
 
@@ -120,9 +120,9 @@ Para deducir las acciones solidarias, sean reales o personales, se considera par
 
 En las acciones solidarias por título de herencia o legado, sean reales o personales, se observarán las reglas siguientes:
 
-Si no se ha nombrado interventor ni albacea, puede ejercitarlas cualquiera de los herederos o legatarios;
+I. Si no se ha nombrado interventor ni albacea, puede ejercitarlas cualquiera de los herederos o legatarios;
 
-Si se ha nombrado interventor o albacea, sólo a éstos compete la facultad de deducirlas en juicio; y sólo podrán hacerlo los herederos o legatarios cuando excitados por ellos el albacea o interventor, se rehusen a hacerlo.
+II. Si se ha nombrado interventor o albacea, sólo a éstos compete la facultad de deducirlas en juicio; y sólo podrán hacerlo los herederos o legatarios cuando excitados por ellos el albacea o interventor, se rehusen a hacerlo.
 
 ###### Artículo 19.
 
@@ -132,9 +132,9 @@ El copropietario y el comunero podrán ejercitar las acciones e interdictos rela
 
 Son principales todas las acciones, excepto las siguientes que son incidentales:
 
-Las acciones que nacen de una obligación que garantiza otra;
+I. Las acciones que nacen de una obligación que garantiza otra;
 
-Las que tienen por objeto reclamar la responsabilidad civil por daños y perjuicios moratorios.
+II. Las que tienen por objeto reclamar la responsabilidad civil por daños y perjuicios moratorios.
 
 ###### Artículo 21.
 
@@ -218,31 +218,31 @@ Son excepciones las defensas que puede emplear el demandado para impedir el curs
 
 Son excepciones dilatorias:
 
-La falta de personalidad en el actor o en el demandado;
+I. La falta de personalidad en el actor o en el demandado;
 
-Las demás que tengan el efecto de impedir el curso de la acción.
+II. Las demás que tengan el efecto de impedir el curso de la acción.
 
 ###### Artículo 41.
 
 A la personalidad de los litigantes se aplicarán las siguientes reglas:
 
-Puede impugnarse en cualquier momento;
+I. Puede impugnarse en cualquier momento;
 
-La impugnación se tramitará en incidente, por cuerda separada, oyendo a las partes en una audiencia, en la que se recibirán las pruebas que ellas ofrezcan y que el Juez o Tribunal crea necesarias;
+II. La impugnación se tramitará en incidente, por cuerda separada, oyendo a las partes en una audiencia, en la que se recibirán las pruebas que ellas ofrezcan y que el Juez o Tribunal crea necesarias;
 
-Este incidente no suspende el procedimiento;
+III. Este incidente no suspende el procedimiento;
 
-Si antes de resolverse ejecutoriadamente el incidente se cita para sentencia en el principal, ésta se dictará hasta que en el incidente también se cite para sentencia;
+IV. Si antes de resolverse ejecutoriadamente el incidente se cita para sentencia en el principal, ésta se dictará hasta que en el incidente también se cite para sentencia;
 
-En el caso previsto en la fracción anterior, tanto la cuestión principal como la incidental se resolverán en una sola sentencia;
+V. En el caso previsto en la fracción anterior, tanto la cuestión principal como la incidental se resolverán en una sola sentencia;
 
-Si se declara procedente la falta de personalidad, se declarará también no estar el principal en estado de dictar sentencia;
+VI. Si se declara procedente la falta de personalidad, se declarará también no estar el principal en estado de dictar sentencia;
 
-La sentencia que decide el incidente de falta de personalidad no es recurrible, cuando sea dictada por el Tribunal Superior;
+VII. La sentencia que decide el incidente de falta de personalidad no es recurrible, cuando sea dictada por el Tribunal Superior;
 
 (F. DE E., P.O. 26 DE NOVIEMBRE DE 1980)
 
-Contra la sentencia que decida en primera instancia sobre la personalidad procede el recurso de queja; pero cuando esa resolución decida también la cuestión principal en una sola sentencia, ésta es apelable y el recurso versará sobre ambas cuestiones.
+VIII. Contra la sentencia que decida en primera instancia sobre la personalidad procede el recurso de queja; pero cuando esa resolución decida también la cuestión principal en una sola sentencia, ésta es apelable y el recurso versará sobre ambas cuestiones.
 
 ###### Artículo 42.
 
@@ -308,17 +308,17 @@ La ley reconoce como parte al que en juicio ejercita una acción u opone una exc
 
 Siempre que dos o más personas ejerciten una misma acción u opongan una misma excepción, se aplicarán las reglas siguientes:
 
-Deberán litigar unidas y tener un solo representante común que elegirán ellas mismas.
+I. Deberán litigar unidas y tener un solo representante común que elegirán ellas mismas.
 
-Si dentro de los tres días siguientes a su primera promoción no hicieren el nombramiento, lo hará el juez designando a cualquiera de los mismos interesados.
+II. Si dentro de los tres días siguientes a su primera promoción no hicieren el nombramiento, lo hará el juez designando a cualquiera de los mismos interesados.
 
-El representante nombrado tendrá todas las facultades necesarias para cumplir su encargo.
+III. El representante nombrado tendrá todas las facultades necesarias para cumplir su encargo.
 
-Los demás interesados podrán ofrecer por separado, las pruebas que les sean propias, las que se desahogarán, en su caso, por ellos mismos.
+IV. Los demás interesados podrán ofrecer por separado, las pruebas que les sean propias, las que se desahogarán, en su caso, por ellos mismos.
 
-Igualmente podrán los demás interesados recurrir la sentencia.
+V. Igualmente podrán los demás interesados recurrir la sentencia.
 
-El auto que mande abrir el juicio a prueba, así como la sentencia se notificarán a todos los interesados, además de notificarse al representante común.
+VI. El auto que mande abrir el juicio a prueba, así como la sentencia se notificarán a todos los interesados, además de notificarse al representante común.
 
 ###### Artículo 56.
 
@@ -332,13 +332,13 @@ La substitución personal de las partes en el procedimiento judicial, a que se r
 
 Al primer escrito se acompañarán precisamente:
 
-El documento o documentos que acrediten el carácter con que el litigante se presenta en juicio, en el caso de tener representación legal de alguna persona, o corporación, o cuando el derecho que reclame provenga de habérsele transmitido por otra persona;
+I. El documento o documentos que acrediten el carácter con que el litigante se presenta en juicio, en el caso de tener representación legal de alguna persona, o corporación, o cuando el derecho que reclame provenga de habérsele transmitido por otra persona;
 
-El poder que acredite la personalidad del mandatario, cuando éste intervenga;
+II. El poder que acredite la personalidad del mandatario, cuando éste intervenga;
 
 *REFORMADA, P.O. 3 DE MAYO DE 2013*
 
-De los escritos y documentos referidos, se acompañarán tantas copias como partes existan; con el objeto de que se corra traslado a todos los interesados; y si éstos excedieren de veinticinco fojas quedarán en la Secretaría para que se instruyan las partes.
+III. De los escritos y documentos referidos, se acompañarán tantas copias como partes existan; con el objeto de que se corra traslado a todos los interesados; y si éstos excedieren de veinticinco fojas quedarán en la Secretaría para que se instruyan las partes.
 
 ###### Artículo 59.
 
@@ -408,13 +408,13 @@ Si el Juez o Tribunal lo estima conveniente, mandará ratificar los escritos ant
 
 Una vez presentando un escrito, se aplicarán las siguientes disposiciones:
 
-El Secretario hará constar el día y hora de su presentación;
+I. El Secretario hará constar el día y hora de su presentación;
 
-Autorizará el Secretario con la firma de él y el sello del Juzgado o Tribunal, por vía de recibo, una copia del mismo escrito, si el interesado lo pidiere;
+II. Autorizará el Secretario con la firma de él y el sello del Juzgado o Tribunal, por vía de recibo, una copia del mismo escrito, si el interesado lo pidiere;
 
-Dará cuenta con el escrito dentro de veinticuatro horas;
+III. Dará cuenta con el escrito dentro de veinticuatro horas;
 
-En caso de urgencia, dará cuenta inmediatamente con el escrito, aun en horas inhábiles.
+IV. En caso de urgencia, dará cuenta inmediatamente con el escrito, aun en horas inhábiles.
 
 ###### Artículo 74.
 
@@ -450,31 +450,31 @@ La frase "correr traslado" significa que los autos quedan en la Secretaría, par
 
 Cuando se perdiere un expediente se aplicarán las disposiciones siguientes:
 
-Será repuesto a costa del que fuere responsable de la pérdida;
+I. Será repuesto a costa del que fuere responsable de la pérdida;
 
-El responsable pagará además los daños y perjuicios;
+II. El responsable pagará además los daños y perjuicios;
 
-La reposición la ordenará de oficio la autoridad que estuviere conociendo del negocio; y
+III. La reposición la ordenará de oficio la autoridad que estuviere conociendo del negocio; y
 
-Contra las resoluciones que se dicten en el procedimiento de reposición no procede ningún recurso.
+IV. Contra las resoluciones que se dicten en el procedimiento de reposición no procede ningún recurso.
 
 ###### Artículo 82.
 
 Las copias o testimonios de los documentos existentes en los archivos y protocolos, se sujetarán a las siguientes reglas:
 
-Para sacarlas se requiere resolución judicial, que se dictará con conocimiento de causa y audiencia de parte, y si no la hay, con la del Ministerio Público;
+I. Para sacarlas se requiere resolución judicial, que se dictará con conocimiento de causa y audiencia de parte, y si no la hay, con la del Ministerio Público;
 
-En el caso de la fracción anterior, la resolución se dictará de plano, cuando no pueda demandarse de nuevo la obligación que contenga el documento o copia de que se trate;
+II. En el caso de la fracción anterior, la resolución se dictará de plano, cuando no pueda demandarse de nuevo la obligación que contenga el documento o copia de que se trate;
 
-Cuando el documento o copia se mande expedir con audiencia de la contraparte del solicitante, aquella tiene derecho a que la copia se adicione con las constancias que se encuentren en el mismo archivo y que el Juez estime conducentes;
+III. Cuando el documento o copia se mande expedir con audiencia de la contraparte del solicitante, aquella tiene derecho a que la copia se adicione con las constancias que se encuentren en el mismo archivo y que el Juez estime conducentes;
 
-Las copias certificadas serán autorizadas por el Secretario del Juzgado o Tribunal que las expida;
+IV. Las copias certificadas serán autorizadas por el Secretario del Juzgado o Tribunal que las expida;
 
-Los testimonios de escrituras que se expidan por mandato judicial serán certificados por el Notario en cuya oficina se encuentre el libro respectivo;
+V. Los testimonios de escrituras que se expidan por mandato judicial serán certificados por el Notario en cuya oficina se encuentre el libro respectivo;
 
 (F. DE E., P.O. 26 DE NOVIEMBRE DE 1980)
 
-Las certificaciones expedidas por el Jefe del Archivo Judicial, en virtud también de mandato judicial, serán autorizadas por el mismo jefe de esa oficina.
+VI. Las certificaciones expedidas por el Jefe del Archivo Judicial, en virtud también de mandato judicial, serán autorizadas por el mismo jefe de esa oficina.
 
 ###### Artículo 83.
 
@@ -556,49 +556,49 @@ Si un litigante no cumpliere con lo dispuesto en el artículo 94, no se dará cu
 
 Independientemente de lo dispuesto en el artículo 95 de este Código, únicamente la notificación de las siguientes resoluciones deberá realizarse de manera personal:
 
-El emplazamiento y la primera notificación que se haga a la persona contra quien se siga el procedimiento;
+I. El emplazamiento y la primera notificación que se haga a la persona contra quien se siga el procedimiento;
 
-La primera resolución que se dicte cuando haya existido suspensión o interrupción del procedimiento;
+II. La primera resolución que se dicte cuando haya existido suspensión o interrupción del procedimiento;
 
-Los requerimientos a quienes deban cumplirlos;
+III. Los requerimientos a quienes deban cumplirlos;
 
-Las sentencias;
+IV. Las sentencias;
 
-Las determinaciones por las que se desechen recursos o incidentes, y
+V. Las determinaciones por las que se desechen recursos o incidentes, y
 
-En los demás casos en que a criterio del titular del órgano jurisdiccional deba realizarse en forma personal, haciéndolo constar fehacientemente en la parte conducente de la resolución respectiva.
+VI. En los demás casos en que a criterio del titular del órgano jurisdiccional deba realizarse en forma personal, haciéndolo constar fehacientemente en la parte conducente de la resolución respectiva.
 
 ###### Artículo 97.
 
 En la primera notificación se aplicarán las siguientes disposiciones:
 
-Se hará personalmente al interesado por el Secretario del Juzgado o quien lo substituya, en su caso;
+I. Se hará personalmente al interesado por el Secretario del Juzgado o quien lo substituya, en su caso;
 
-Quien haga la notificación debe cerciorarse, previamente, que en la casa designada para hacerla, vive la persona que ha de ser notificada;
+II. Quien haga la notificación debe cerciorarse, previamente, que en la casa designada para hacerla, vive la persona que ha de ser notificada;
 
-Si el interesado no se encuentra en la primera busca, se le dejará citatorio para hora fija dentro de las veinticuatro horas siguientes;
+III. Si el interesado no se encuentra en la primera busca, se le dejará citatorio para hora fija dentro de las veinticuatro horas siguientes;
 
-Si la persona citada conforme a la fracción anterior no espera, se le hará la notificación por instructivo;
+IV. Si la persona citada conforme a la fracción anterior no espera, se le hará la notificación por instructivo;
 
-En el instructivo se hará constar:
+V. En el instructivo se hará constar:
 
-El nombre y apellido del promovente;
+a) El nombre y apellido del promovente;
 
-El Juez o Tribunal que mande practicar la diligencia;
+b) El Juez o Tribunal que mande practicar la diligencia;
 
-La determinación que se mande notificar individualizándola por su fecha y por la mención del negocio y expediente en que se dictó;
+c) La determinación que se mande notificar individualizándola por su fecha y por la mención del negocio y expediente en que se dictó;
 
-La fecha y la hora en que se deja; y
+d) La fecha y la hora en que se deja; y
 
-El nombre y apellido de la persona a quien se entrega.
+e) El nombre y apellido de la persona a quien se entrega.
 
-El instructivo se entregará a los parientes o domésticos del interesado o a cualquiera otra persona que viva en la casa.
+VI. El instructivo se entregará a los parientes o domésticos del interesado o a cualquiera otra persona que viva en la casa.
 
-Si en la casa designada para la notificación, se negasen a recibir el instructivo correspondiente, el secretario hará la notificación por medio de cédula que se fijará en las puertas de esa casa y en los estrados del Juzgado o Tribunal.
+VII. Si en la casa designada para la notificación, se negasen a recibir el instructivo correspondiente, el secretario hará la notificación por medio de cédula que se fijará en las puertas de esa casa y en los estrados del Juzgado o Tribunal.
 
-Lo dispuesto en la fracción anterior se observará también, cuando en la casa designada para la notificación, no se encontrase persona que reciba el instructivo; y
+VIII. Lo dispuesto en la fracción anterior se observará también, cuando en la casa designada para la notificación, no se encontrase persona que reciba el instructivo; y
 
-En autos se asentará razón de haber cumplido lo que disponen las fracciones anteriores.
+IX. En autos se asentará razón de haber cumplido lo que disponen las fracciones anteriores.
 
 ###### Artículo 97 Bis.
 
@@ -608,21 +608,21 @@ La lista de notificación deberá ser fijada diariamente en los estrados del Tri
 
 La lista de notificación deberá contener:
 
-Número de expediente;
+a) Número de expediente;
 
-Nombre de las partes;
+b) Nombre de las partes;
 
-Persona a la que se notifica;
+c) Persona a la que se notifica;
 
-La naturaleza del juicio;
+d) La naturaleza del juicio;
 
-Extracto de la resolución que se notifique;
+e) Extracto de la resolución que se notifique;
 
-La fecha en que se dictó;
+f) La fecha en que se dictó;
 
-La fecha en que se fija y retira la lista, y
+g) La fecha en que se fija y retira la lista, y
 
-El sello, nombre y firma del diligenciario.
+h) El sello, nombre y firma del diligenciario.
 
 ###### Artículo 98.
 
@@ -644,15 +644,15 @@ Si durante el juicio se justifica que al iniciarse éste, el actor conocía el d
 
 Cuando haya de notificarse o citarse a una persona residente fuera del lugar del juicio se seguirán las siguientes reglas:
 
-El Juez que conozca del negocio puede ordenar que haga la notificación el Secretario con el que actúa, o encomendarla, por medio de oficio, al Juez del Distrito Judicial que corresponda, si la población en que residiese la persona que haya de notificarse se encuentra dentro del Estado de Tlaxcala.
+I. El Juez que conozca del negocio puede ordenar que haga la notificación el Secretario con el que actúa, o encomendarla, por medio de oficio, al Juez del Distrito Judicial que corresponda, si la población en que residiese la persona que haya de notificarse se encuentra dentro del Estado de Tlaxcala.
 
-Se hará la notificación por medio de exhorto, dirigido al Juez que corresponda, si la persona que ha de ser notificada o citada reside fuera del Estado de Tlaxcala, pero dentro de la República;
+II. Se hará la notificación por medio de exhorto, dirigido al Juez que corresponda, si la persona que ha de ser notificada o citada reside fuera del Estado de Tlaxcala, pero dentro de la República;
 
-Cuando el exhorto haya de remitirse a un Juez o Tribunal de una Entidad Federativa, cuya legislación exija la legalización de firmas, se hará ésta por quien corresponda;
+III. Cuando el exhorto haya de remitirse a un Juez o Tribunal de una Entidad Federativa, cuya legislación exija la legalización de firmas, se hará ésta por quien corresponda;
 
-Si la notificación o citación debe hacerse en el extranjero, se dirigirá el exhorto cumpliendo lo que al respecto disponga la legislación federal;
+IV. Si la notificación o citación debe hacerse en el extranjero, se dirigirá el exhorto cumpliendo lo que al respecto disponga la legislación federal;
 
-La notificación o citación en el caso de la fracción anterior, quedará comprobada por medio de los documentos exigidos por la ley del país en que se haga.
+V. La notificación o citación en el caso de la fracción anterior, quedará comprobada por medio de los documentos exigidos por la ley del país en que se haga.
 
 ###### Artículo 103.
 
@@ -682,21 +682,21 @@ La autorización al abogado, para recibir notificaciones, no implica la facultad
 
 Las notificaciones que se hicieren en forma distinta a la prevenida en este capítulo serán nulas; y son aplicables a ellas las reglas siguientes:
 
-La parte agraviada podrá promover ante el Juez o Tribunal que conozca del negocio, incidente sobre declaración de nulidad de lo actuado, a partir de la notificación hecha indebidamente;
+I. La parte agraviada podrá promover ante el Juez o Tribunal que conozca del negocio, incidente sobre declaración de nulidad de lo actuado, a partir de la notificación hecha indebidamente;
 
-Son aplicables a este incidente, lo dispuesto por las fracciones II a V del artículo 41.
+II. Son aplicables a este incidente, lo dispuesto por las fracciones II a V del artículo 41.
 
-Si se declara nulo lo actuado, se declarará también que el principal no se encuentra en estado de dictar sentencia;
+III. Si se declara nulo lo actuado, se declarará también que el principal no se encuentra en estado de dictar sentencia;
 
-De igual manera se procederá en caso de omisión o falsedad de las notificaciones;
+IV. De igual manera se procederá en caso de omisión o falsedad de las notificaciones;
 
-El secretario que hubiere hecho mal u omitido la notificación será civil y penalmente responsable, independientemente de la sanción disciplinaria que le imponga el Juez o Tribunal;
+V. El secretario que hubiere hecho mal u omitido la notificación será civil y penalmente responsable, independientemente de la sanción disciplinaria que le imponga el Juez o Tribunal;
 
-La sentencia que decida el incidente de nulidad de notificaciones no es recurrible cuando sea dictada por el Tribunal Superior;
+VI. La sentencia que decida el incidente de nulidad de notificaciones no es recurrible cuando sea dictada por el Tribunal Superior;
 
 (F. DE E., P.O. 26 DE NOVIEMBRE DE 1980)
 
-Contra la sentencia que decida, en primera instancia, sobre la nulidad de notificaciones procede el recurso de queja; pero cuando esa resolución decida también la cuestión principal en una sola sentencia; ésta es apelable y el recurso versará sobre ambas cuestiones.
+VII. Contra la sentencia que decida, en primera instancia, sobre la nulidad de notificaciones procede el recurso de queja; pero cuando esa resolución decida también la cuestión principal en una sola sentencia; ésta es apelable y el recurso versará sobre ambas cuestiones.
 
 ###### Artículo 110.
 
@@ -770,15 +770,15 @@ Los magistrados y jueces no admitirán promociones notoriamente improcedentes; l
 
 Los jueces y el Tribunal Superior podrán, para mejor proveer:
 
-Decretar que se traiga a la vista cualquier documento que crean conveniente para esclarecer el derecho de las partes, si no hubiere en ello inconveniente legal;
+I. Decretar que se traiga a la vista cualquier documento que crean conveniente para esclarecer el derecho de las partes, si no hubiere en ello inconveniente legal;
 
-Decretar la práctica de cualquier reconocimiento, peritaje o avalúo que se estime necesario;
+II. Decretar la práctica de cualquier reconocimiento, peritaje o avalúo que se estime necesario;
 
-Traer a la vista cualesquiera autos que tengan relación con el pleito, si el estado de éstos lo permite;
+III. Traer a la vista cualesquiera autos que tengan relación con el pleito, si el estado de éstos lo permite;
 
-Carear a las partes entre sí o con los testigos y a éstos unos con otros;
+IV. Carear a las partes entre sí o con los testigos y a éstos unos con otros;
 
-Citar a las partes a las juntas que se estimen convenientes para procurar su avenencia o esclarecer algún punto.
+V. Citar a las partes a las juntas que se estimen convenientes para procurar su avenencia o esclarecer algún punto.
 
 ###### Artículo 126.
 
@@ -794,11 +794,11 @@ También podrán el Tribunal Superior y los jueces imponer, por resolución escr
 
 Se entenderá por corrección disciplinaria:
 
-El apercibimiento o prevención;
+I. El apercibimiento o prevención;
 
-La multa que no exceda del importe de diez días de salario mínimo;
+II. La multa que no exceda del importe de diez días de salario mínimo;
 
-La suspensión que no exceda de un mes.
+III. La suspensión que no exceda de un mes.
 
 ###### Artículo 129.
 
@@ -814,13 +814,13 @@ La audiencia se verificará en el Tribunal o Juzgado que hubiere impuesto la cor
 
 Los jueces y el Tribunal, para hacer cumplir sus determinaciones, pueden emplear cualquiera de los siguientes medios de apremio:
 
-La multa hasta de diez días del importe del salario mínimo, que se duplicará en caso de reincidencia;
+I. La multa hasta de diez días del importe del salario mínimo, que se duplicará en caso de reincidencia;
 
-El cateo por orden escrita;
+II. El cateo por orden escrita;
 
 *REFORMADA, P.O. 29 DE MAYO DE 1996*
 
-El arresto hasta por treinta y seis horas.
+III. El arresto hasta por treinta y seis horas.
 
 #### Capítulo VII · Honorarios y gastos judiciales
 
@@ -844,13 +844,13 @@ No habrá condenación en costas ni en primera instancia ni en el recurso ante e
 
 Las costas judiciales comprenderán:
 
-Los honorarios del abogado cuyos servicios profesionales utilicen las partes;
+I. Los honorarios del abogado cuyos servicios profesionales utilicen las partes;
 
-Los honorarios de los depositarios, intérpretes, traductores, peritos y árbitros que hayan tenido que intervenir en el negocio;
+II. Los honorarios de los depositarios, intérpretes, traductores, peritos y árbitros que hayan tenido que intervenir en el negocio;
 
-Los honorarios de los contadores que hayan prestado servicios profesionales en el juicio, por nombramiento expreso del Juez o Tribunal, o de las partes.
+III. Los honorarios de los contadores que hayan prestado servicios profesionales en el juicio, por nombramiento expreso del Juez o Tribunal, o de las partes.
 
-Los gastos por agencias y diligencias que hubiesen sido indispensables en la tramitación del juicio.
+IV. Los gastos por agencias y diligencias que hubiesen sido indispensables en la tramitación del juicio.
 
 ###### Artículo 137.
 
@@ -868,15 +868,15 @@ Los gastos se liquidarán, según las constancias del expediente, y deben estar 
 
 A la regulación en costas se aplicarán las siguientes disposiciones:
 
-Presentada la regulación se dará vista de ella por tres días a la parte condenada, para que exprese su conformidad o inconformidad.
+I. Presentada la regulación se dará vista de ella por tres días a la parte condenada, para que exprese su conformidad o inconformidad.
 
-Si nada expusiere la parte condenada, dentro del término fijado, se decretará el pago.
+II. Si nada expusiere la parte condenada, dentro del término fijado, se decretará el pago.
 
-Si en el término referido expresare no estar conforme, se dará vista de las razones que alegue a la otra parte que presentó la regulación, la que dentro de igual término contestará las observaciones hechas.
+III. Si en el término referido expresare no estar conforme, se dará vista de las razones que alegue a la otra parte que presentó la regulación, la que dentro de igual término contestará las observaciones hechas.
 
-En vista de lo que las partes hubieren expuesto, el Juez o Tribunal fallará dentro de tres días.
+IV. En vista de lo que las partes hubieren expuesto, el Juez o Tribunal fallará dentro de tres días.
 
-Contra la resolución que decide sobre la regulación de costas, procede el recurso de queja, cuando sea dictada por el Juez y el de revocación, cuando sea dictado por el Tribunal.
+V. Contra la resolución que decide sobre la regulación de costas, procede el recurso de queja, cuando sea dictada por el Juez y el de revocación, cuando sea dictado por el Tribunal.
 
 ###### Artículo 141.
 
@@ -916,15 +916,15 @@ Hay sumisión expresa, cuando los interesados renuncian clara y terminantemente 
 
 Se entienden sometidos tácitamente:
 
-El demandante, por el hecho de ocurrir al Juez entablando su demanda;
+I. El demandante, por el hecho de ocurrir al Juez entablando su demanda;
 
-El demandado, por contestar la demanda o por reconvenir al actor;
+II. El demandado, por contestar la demanda o por reconvenir al actor;
 
-El que habiendo promovido una cuestión de competencia se desiste de ella;
+III. El que habiendo promovido una cuestión de competencia se desiste de ella;
 
-El que por cualquier motivo viniere al juicio;
+IV. El que por cualquier motivo viniere al juicio;
 
-El que interpusiere algún recurso, salvo el caso del artículo 900.
+V. El que interpusiere algún recurso, salvo el caso del artículo 900.
 
 ###### Artículo 149.
 
@@ -938,9 +938,9 @@ El Juez que reconozca la jurisdicción de otro en alguna resolución expresa, no
 
 Es Juez competente:
 
-El del lugar que el deudor haya designado para ser requerido judicialmente de pago;
+I. El del lugar que el deudor haya designado para ser requerido judicialmente de pago;
 
-El del lugar designado en el contrato para el cumplimiento de la obligación.
+II. El del lugar designado en el contrato para el cumplimiento de la obligación.
 
 ###### Artículo 152.
 
@@ -966,13 +966,13 @@ Para cualquiera demanda relativa al contrato de arrendamiento, será competente,
 
 Es Juez competente para conocer de los juicios hereditarios, haya o no testamento:
 
-El del lugar del último domicilio del autor de la herencia;
+I. El del lugar del último domicilio del autor de la herencia;
 
-A falta de domicilio fijo, el del lugar donde estuvieren situados los bienes raíces que formen la herencia;
+II. A falta de domicilio fijo, el del lugar donde estuvieren situados los bienes raíces que formen la herencia;
 
-Si hubiere bienes raíces en diversos lugares, el de aquél en que se halle la mayor parte de ellos, calculada por el pago de mayor suma de contribuciones directas;
+III. Si hubiere bienes raíces en diversos lugares, el de aquél en que se halle la mayor parte de ellos, calculada por el pago de mayor suma de contribuciones directas;
 
-A falta de domicilio y de bienes raíces, el del lugar donde hubiere fallecido el autor de la herencia.
+IV. A falta de domicilio y de bienes raíces, el del lugar donde hubiere fallecido el autor de la herencia.
 
 ###### Artículo 158.
 
@@ -1006,9 +1006,9 @@ Para los actos prejudiciales, es competente el Juez que lo fuere para el negocio
 
 En los negocios de los menores e incapacitados se observarán las reglas establecidas en este capítulo, con las excepciones siguientes:
 
-En lo relativo a tutela, será competente el Juez del domicilio del incapaz;
+I. En lo relativo a tutela, será competente el Juez del domicilio del incapaz;
 
-Para la aprobación de las cuentas, será competente el Juez del lugar en donde se desempeñe la tutela; a no ser que el menor o quien lo represente prefiera el lugar del domicilio del tutor.
+II. Para la aprobación de las cuentas, será competente el Juez del lugar en donde se desempeñe la tutela; a no ser que el menor o quien lo represente prefiera el lugar del domicilio del tutor.
 
 ###### Artículo 166.
 
@@ -1090,25 +1090,25 @@ El conflicto de competencia que se suscite entre jueces del Estado se decidirá 
 
 A solicitud de parte, el Tribunal Superior de Justicia pedirá informes con justificación y los autos a ambos jueces, quienes le rendirán aquél y remitirán éstos, en cualquiera de los tres casos siguientes:
 
-Cuando del Juez a quien se pida remitir el oficio inhibitorio no acepte ser competente;
+I. Cuando del Juez a quien se pida remitir el oficio inhibitorio no acepte ser competente;
 
-Cuando del Juez requerido no reconozca la competencia del requirente;
+II. Cuando del Juez requerido no reconozca la competencia del requirente;
 
-Cuando el Juez requerido reconozca la competencia del requirente.
+III. Cuando el Juez requerido reconozca la competencia del requirente.
 
 ###### Artículo 184.
 
 En el conflicto de competencia entre jueces del Estado de Tlaxcala son además aplicables, las siguientes reglas:
 
-La solicitud de parte a que se refiere el artículo 183 debe presentarse al Tribunal Superior, dentro de los seis días siguientes a la notificación de la resolución de cualquiera de los dos jueces, con la que no se esté conforme;
+I. La solicitud de parte a que se refiere el artículo 183 debe presentarse al Tribunal Superior, dentro de los seis días siguientes a la notificación de la resolución de cualquiera de los dos jueces, con la que no se esté conforme;
 
-Las partes pueden presentar alegatos ante el Tribunal Superior dentro de los ocho días siguientes a la recepción de los autos;
+II. Las partes pueden presentar alegatos ante el Tribunal Superior dentro de los ocho días siguientes a la recepción de los autos;
 
-El Tribunal resolverá quien es el Juez competente dentro de quince días a partir de esa misma recepción;
+III. El Tribunal resolverá quien es el Juez competente dentro de quince días a partir de esa misma recepción;
 
-Contra las resoluciones del Tribunal Superior de Justicia como dirimente no cabe recurso alguno; y
+IV. Contra las resoluciones del Tribunal Superior de Justicia como dirimente no cabe recurso alguno; y
 
-El Tribual Superior remitirá los autos al Juez que haya declarado competente, y testimonio de la sentencia a ambos jueces.
+V. El Tribual Superior remitirá los autos al Juez que haya declarado competente, y testimonio de la sentencia a ambos jueces.
 
 ### Título TERCERO · IMPEDIMENTOS, RECUSACIONES Y EXCUSAS
 
@@ -1118,29 +1118,29 @@ El Tribual Superior remitirá los autos al Juez que haya declarado competente, y
 
 Los magistrados, jueces, secretarios y peritos se tendrán por forzosamente impedidos en los casos siguientes:
 
-En negocios en que tengan interés directo o indirecto;
+I. En negocios en que tengan interés directo o indirecto;
 
-En los que se interesen de la misma manera su cónyuge, concubinario o concubina, sus parientes consanguíneos en línea recta sin limitación de grados, los colaterales dentro del cuarto grado y los afines dentro del segundo;
+II. En los que se interesen de la misma manera su cónyuge, concubinario o concubina, sus parientes consanguíneos en línea recta sin limitación de grados, los colaterales dentro del cuarto grado y los afines dentro del segundo;
 
-Cuando tengan pendiente el juez o sus expresados parientes, un pleito semejante al de que se trate;
+III. Cuando tengan pendiente el juez o sus expresados parientes, un pleito semejante al de que se trate;
 
-Siempre que entre el juez y algunos de los interesados haya relaciones de intimidad, nacida de algún acto religioso o civil, sancionado y respetado por la costumbre;
+IV. Siempre que entre el juez y algunos de los interesados haya relaciones de intimidad, nacida de algún acto religioso o civil, sancionado y respetado por la costumbre;
 
-Cuando sean socios, arrendatarios o dependientes de alguna de las partes;
+V. Cuando sean socios, arrendatarios o dependientes de alguna de las partes;
 
-Cuando hayan sido tutores o curadores de alguno de los interesados, o administren sus bienes;
+VI. Cuando hayan sido tutores o curadores de alguno de los interesados, o administren sus bienes;
 
-Cuando sean herederos, legatarios o donatarios de alguna de las partes;
+VII. Cuando sean herederos, legatarios o donatarios de alguna de las partes;
 
-Cuando ellos, su cónyuge, concubinario o concubina, o sus hijos sean acreedores, deudores o fiadores de alguna de las partes;
+VIII. Cuando ellos, su cónyuge, concubinario o concubina, o sus hijos sean acreedores, deudores o fiadores de alguna de las partes;
 
-Cuando hayan sido abogados, procuradores, peritos o testigos en el negocio de que se trate;
+IX. Cuando hayan sido abogados, procuradores, peritos o testigos en el negocio de que se trate;
 
-Cuando hayan conocido del negocio como jueces o árbitros, resolviendo algún punto que afecte a la substancia del negocio;
+X. Cuando hayan conocido del negocio como jueces o árbitros, resolviendo algún punto que afecte a la substancia del negocio;
 
-Cuando por cualquier motivo hayan externado su opinión antes del fallo;
+XI. Cuando por cualquier motivo hayan externado su opinión antes del fallo;
 
-Si fueren parientes por consanguinidad o afinidad del abogado o apoderado de alguna de las partes en los mismos grados que expresa la fracción II de este artículo.
+XII. Si fueren parientes por consanguinidad o afinidad del abogado o apoderado de alguna de las partes en los mismos grados que expresa la fracción II de este artículo.
 
 ###### Artículo 186.
 
@@ -1176,37 +1176,37 @@ Antes del nombramiento del síndico o del albacea definitivo, se observará lo d
 
 Las personas que se encuentran en el caso del artículo 55, antes del nombramiento del representante común, se tendrán como una sola para el efecto de la recusación y se aplicarán las siguientes disposiciones:
 
-Se admitirá la recusación cuando la proponga la mayoría de los interesados en cantidad;
+I. Se admitirá la recusación cuando la proponga la mayoría de los interesados en cantidad;
 
-Si entre los interesados hubiere empate, decidirá la mayoría de las personas; y
+II. Si entre los interesados hubiere empate, decidirá la mayoría de las personas; y
 
-Si entre las personas no hubiere mayoría, se desechará la recusación.
+III. Si entre las personas no hubiere mayoría, se desechará la recusación.
 
 ###### Artículo 193.
 
 Son justas causas de recusación para las personas a que se refiere el artículo 185, las que constituyen impedimento con arreglo al mismo artículo y, además las siguientes:
 
-Estar interesado el juzgador en algún proceso en que sea juez, secretario, perito, árbitro o arbitrador alguno de los litigantes;
+I. Estar interesado el juzgador en algún proceso en que sea juez, secretario, perito, árbitro o arbitrador alguno de los litigantes;
 
-Haber seguido el Juez o las personas que menciona la fracción II del artículo 185, una causa criminal contra alguna de las partes;
+II. Haber seguido el Juez o las personas que menciona la fracción II del artículo 185, una causa criminal contra alguna de las partes;
 
-Seguir actualmente con alguna de las partes, el Juez o las personas citadas en la fracción anterior, un juicio civil, o no llevar un año de terminado el que antes hubieren seguido;
+III. Seguir actualmente con alguna de las partes, el Juez o las personas citadas en la fracción anterior, un juicio civil, o no llevar un año de terminado el que antes hubieren seguido;
 
-Ser el Juez, su cónyuge, concubinario o concubina o sus hijos acreedores o deudores de alguna de las partes;
+IV. Ser el Juez, su cónyuge, concubinario o concubina o sus hijos acreedores o deudores de alguna de las partes;
 
-Ser actualmente acreedor, deudor, arrendador, comensal o principal de alguna de las partes;
+V. Ser actualmente acreedor, deudor, arrendador, comensal o principal de alguna de las partes;
 
-Haber sido el Juez administrador de alguna institución o compañía que sea parte en el juicio;
+VI. Haber sido el Juez administrador de alguna institución o compañía que sea parte en el juicio;
 
-Haber conocido del negocio en otra instancia, fallando como Juez;
+VII. Haber conocido del negocio en otra instancia, fallando como Juez;
 
-Haber gestionado en el juicio, haberlo recomendado, o contribuido a los gastos que ocasione;
+VIII. Haber gestionado en el juicio, haberlo recomendado, o contribuido a los gastos que ocasione;
 
-Asistir a convites que diere o costeare alguno de los litigantes después de comenzar el negocio, o tener mucha familiaridad con alguno de ellos, o vivir con él en su compañía en una misma casa;
+IX. Asistir a convites que diere o costeare alguno de los litigantes después de comenzar el negocio, o tener mucha familiaridad con alguno de ellos, o vivir con él en su compañía en una misma casa;
 
-Admitir dádivas, servicios o beneficios de alguna de las partes;
+X. Admitir dádivas, servicios o beneficios de alguna de las partes;
 
-Hacer promesas, amenazas o manifestar de otro modo su afección o su odio por alguno de los litigantes.
+XI. Hacer promesas, amenazas o manifestar de otro modo su afección o su odio por alguno de los litigantes.
 
 ###### Artículo 194.
 
@@ -1226,17 +1226,17 @@ El Ministerio Público, cuando la ley le dé intervención en negocios civiles, 
 
 No son recusables los jueces:
 
-En las diligencias preparatorias del juicio;
+I. En las diligencias preparatorias del juicio;
 
-Al cumplimentar exhortos;
+II. Al cumplimentar exhortos;
 
-En las demás diligencias que les encomienden otros jueces o tribunales;
+III. En las demás diligencias que les encomienden otros jueces o tribunales;
 
-En las diligencias de ejecución;
+IV. En las diligencias de ejecución;
 
-En los demás actos que no radiquen jurisdicción ni importen conocimiento de causa;
+V. En los demás actos que no radiquen jurisdicción ni importen conocimiento de causa;
 
-En los procedimientos de apremio.
+VI. En los procedimientos de apremio.
 
 ###### Artículo 198.
 
@@ -1366,9 +1366,9 @@ Si la segunda recusación fuere declarada ilegal, se duplicará la multa o la pe
 
 De las recusaciones conocerán:
 
-El Magistrado en turno, cuando se trate de jueces de primera instancia;
+I. El Magistrado en turno, cuando se trate de jueces de primera instancia;
 
-El Tribunal Superior, sin concurrencia del Magistrado recusado y legalmente integrado, cuando se trate de magistrados del Tribunal Superior.
+II. El Tribunal Superior, sin concurrencia del Magistrado recusado y legalmente integrado, cuando se trate de magistrados del Tribunal Superior.
 
 ###### Artículo 221.
 
@@ -1504,21 +1504,21 @@ Los documentos que se presenten con la demanda o con la contestación serán ten
 
 La Ley reconoce como medios de prueba:
 
-La confesión;
+I. La confesión;
 
-La declaración de las partes;
+II. La declaración de las partes;
 
-Los documentos públicos y privados;
+III. Los documentos públicos y privados;
 
-El dictamen pericial;
+IV. El dictamen pericial;
 
-La inspección judicial;
+V. La inspección judicial;
 
-Los testigos;
+VI. Los testigos;
 
-Las fotografías, copias fotostáticas, registros dactiloscópicos y, en general, todos aquellos elementos aportados por la ciencia;
+VII. Las fotografías, copias fotostáticas, registros dactiloscópicos y, en general, todos aquellos elementos aportados por la ciencia;
 
-Las presunciones.
+VIII. Las presunciones.
 
 ###### Artículo 252.
 
@@ -1548,21 +1548,21 @@ El término extraordinario procede en todo juicio, menos en aquellos que versen 
 
 El término extraordinario será:
 
-De sesenta días si hubiere de rendirse la prueba dentro del territorio nacional.
+I. De sesenta días si hubiere de rendirse la prueba dentro del territorio nacional.
 
-De ciento veinte días, si hubiere de rendirse la prueba en el extranjero.
+II. De ciento veinte días, si hubiere de rendirse la prueba en el extranjero.
 
 ###### Artículo 259.
 
 Para que pueda otorgarse el término extraordinario se requiere:
 
-Que se solicite dentro de los ocho días siguientes a aquél en que se notifique el auto que concede el término de prueba;
+I. Que se solicite dentro de los ocho días siguientes a aquél en que se notifique el auto que concede el término de prueba;
 
-Que se indiquen los nombres y la residencia de los testigos que hayan de ser examinados, cuando la prueba sea testimonial;
+II. Que se indiquen los nombres y la residencia de los testigos que hayan de ser examinados, cuando la prueba sea testimonial;
 
-Que se designen, en caso de ser la prueba instrumental, los archivos públicos o particulares en donde se hallan los documentos que han de testimoniarse o presentarse originales;
+III. Que se designen, en caso de ser la prueba instrumental, los archivos públicos o particulares en donde se hallan los documentos que han de testimoniarse o presentarse originales;
 
-Que se exhiba el billete de depósito de la cantidad que como multa fije el juez conforme al artículo 264.
+IV. Que se exhiba el billete de depósito de la cantidad que como multa fije el juez conforme al artículo 264.
 
 ###### Artículo 260.
 
@@ -1664,19 +1664,19 @@ El cedente debe absolver posiciones, cuando el cesionario ignore los hechos.
 
 Las posiciones deberán reunir los siguientes requisitos:
 
-Han de articularse en términos precisos;
+I. Han de articularse en términos precisos;
 
-No han de ser insidiosas;
+II. No han de ser insidiosas;
 
-Se referirán a hechos materiales;
+III. Se referirán a hechos materiales;
 
-Los hechos a que se refieren han de ser propios del absolvente;
+IV. Los hechos a que se refieren han de ser propios del absolvente;
 
-El absolvente ha de afirmar esos hechos;
+V. El absolvente ha de afirmar esos hechos;
 
-Cada posición contendrá un solo hecho, a menos que no pueda afirmarse o negarse uno sin afirmar o negar otro.
+VI. Cada posición contendrá un solo hecho, a menos que no pueda afirmarse o negarse uno sin afirmar o negar otro.
 
-Los hechos contenidos en las posiciones deben tener relación con el negocio que se ventila.
+VII. Los hechos contenidos en las posiciones deben tener relación con el negocio que se ventila.
 
 ###### Artículo 284.
 
@@ -1828,23 +1828,23 @@ Son aplicables a la declaración de las partes, en lo conducente, las disposicio
 
 Son documentos públicos:
 
-Los testimonios de escrituras y documentos autorizados por notarios públicos, jueces y otros funcionarios conforme a las Leyes del lugar de su expedición u otorgamiento;
+I. Los testimonios de escrituras y documentos autorizados por notarios públicos, jueces y otros funcionarios conforme a las Leyes del lugar de su expedición u otorgamiento;
 
-Los expedidos por Funcionarios Públicos en el ejercicio de sus funciones;
+II. Los expedidos por Funcionarios Públicos en el ejercicio de sus funciones;
 
-Los libros de actas, registros, catastros y demás documentos que se hallen en los archivos públicos;
+III. Los libros de actas, registros, catastros y demás documentos que se hallen en los archivos públicos;
 
-Las certificaciones de constancias existentes en los mismos archivos;
+IV. Las certificaciones de constancias existentes en los mismos archivos;
 
-Las certificaciones de constancias existentes en los archivos parroquiales que se refieran a actos del estado civil, y que hubiesen sido expedidas con anterioridad al establecimiento del Registro Civil;
+V. Las certificaciones de constancias existentes en los archivos parroquiales que se refieran a actos del estado civil, y que hubiesen sido expedidas con anterioridad al establecimiento del Registro Civil;
 
-Las certificaciones de los encargados de los archivos parroquiales, expedidas con posteridad al establecimiento del Registro Civil, y relativas a asientos hechos en esos archivos, antes de tal establecimiento, si están cotejadas por Notario Público.
+VI. Las certificaciones de los encargados de los archivos parroquiales, expedidas con posteridad al establecimiento del Registro Civil, y relativas a asientos hechos en esos archivos, antes de tal establecimiento, si están cotejadas por Notario Público.
 
-Las certificaciones de actas del estado civil dadas por los encargados del Registro, respecto de constancias existentes en los libros del mismo;
+VII. Las certificaciones de actas del estado civil dadas por los encargados del Registro, respecto de constancias existentes en los libros del mismo;
 
-Las actuaciones judiciales;
+VIII. Las actuaciones judiciales;
 
-Las certificaciones que expidan las Cámaras de Comercio, de Industria, o de Minería, autorizadas por la Ley.
+IX. Las certificaciones que expidan las Cámaras de Comercio, de Industria, o de Minería, autorizadas por la Ley.
 
 ###### Artículo 320.
 
@@ -1940,15 +1940,15 @@ La persona que pida el cotejo designará el documento o documentos indubitados c
 
 Se consideran indubitados para el cotejo:
 
-Los documentos que las partes reconozcan como tales, y de común acuerdo;
+I. Los documentos que las partes reconozcan como tales, y de común acuerdo;
 
-Los documentos privados cuya letra o firma hayan sido reconocidas en el juicio por aquél a quien se atribuya la dudosa;
+II. Los documentos privados cuya letra o firma hayan sido reconocidas en el juicio por aquél a quien se atribuya la dudosa;
 
 (F. DE E., P.O. 26 DE NOVIEMBRE DE 1980)
 
-El escrito impugnado, en la parte que reconozca la letra como suya aquél a quien perjudique;
+III. El escrito impugnado, en la parte que reconozca la letra como suya aquél a quien perjudique;
 
-Las firmas puestas en documentos públicos o en actuaciones judiciales, en presencia del Secretario por la persona cuya firma y letra se trata de comprobar.
+IV. Las firmas puestas en documentos públicos o en actuaciones judiciales, en presencia del Secretario por la persona cuya firma y letra se trata de comprobar.
 
 ###### Artículo 342.
 
@@ -2088,33 +2088,33 @@ Todo el que no tenga impedimento legal está obligado a declarar como testigo.
 
 No pueden ser testigos:
 
-El menor de catorce años, sino en casos de imprescindible necesidad, a juicio del juez;
+I. El menor de catorce años, sino en casos de imprescindible necesidad, a juicio del juez;
 
-Los dementes y los idiotas;
+II. Los dementes y los idiotas;
 
-Los ebrios consuetudinarios y los que habitualmente hagan uso no terapéutico de enervantes, estupefacientes, psicotrópicos o de cualquiera otra substancia que altere la conducta y que produzca farmacodependencia;
+III. Los ebrios consuetudinarios y los que habitualmente hagan uso no terapéutico de enervantes, estupefacientes, psicotrópicos o de cualquiera otra substancia que altere la conducta y que produzca farmacodependencia;
 
-El que haya sido declarado testigo falso y falsificador de letra, sello o moneda;
+IV. El que haya sido declarado testigo falso y falsificador de letra, sello o moneda;
 
-El tahúr;
+V. El tahúr;
 
-Los parientes por consanguinidad dentro del cuarto grado y por afinidad dentro del segundo, a no ser que el juicio verse sobre edad, parentesco, filiación, divorcio o nulidad de matrimonio;
+VI. Los parientes por consanguinidad dentro del cuarto grado y por afinidad dentro del segundo, a no ser que el juicio verse sobre edad, parentesco, filiación, divorcio o nulidad de matrimonio;
 
-Un cónyuge o un concubinario a favor del otro;
+VII. Un cónyuge o un concubinario a favor del otro;
 
-Los que tengan interés directo o indirecto en el pleito;
+VIII. Los que tengan interés directo o indirecto en el pleito;
 
-Los que vivan a expensas o sueldo del que los presente, a excepción de los juicios de divorcio, en los que es admisible su testimonio, quedando reservada al Juez la calificación de la fe que deba darse a sus dichos según las circunstancias;
+IX. Los que vivan a expensas o sueldo del que los presente, a excepción de los juicios de divorcio, en los que es admisible su testimonio, quedando reservada al Juez la calificación de la fe que deba darse a sus dichos según las circunstancias;
 
-El enemigo manifiesto;
+X. El enemigo manifiesto;
 
-El Juez en el pleito en que haya resuelto algún punto substancial;
+XI. El Juez en el pleito en que haya resuelto algún punto substancial;
 
-El abogado y el procurador en el negocio en que lo sean o lo hayan sido;
+XII. El abogado y el procurador en el negocio en que lo sean o lo hayan sido;
 
-El tutor y el curador por los menores, y éstos por aquéllos, mientras no fueren aprobadas las cuentas de la tutela;
+XIII. El tutor y el curador por los menores, y éstos por aquéllos, mientras no fueren aprobadas las cuentas de la tutela;
 
-El sordomudo, a no ser que sepa leer y escribir, pues entonces podrá dar su declaración por escrito;
+XIV. El sordomudo, a no ser que sepa leer y escribir, pues entonces podrá dar su declaración por escrito;
 
 ###### Artículo 373.
 
@@ -2160,9 +2160,9 @@ A los Diputados, al Gobernador, a los Magistrados del Tribunal Superior, al Proc
 
 Si el testigo reside en el Estado de Tlaxcala, pero no en el lugar del juicio, puede el Juez del conocimiento previa citación de la parte contraria:
 
-Trasladarse al lugar donde se encuentre el testigo, para examinarlo, o
+I. Trasladarse al lugar donde se encuentre el testigo, para examinarlo, o
 
-Girar oficio al Juez que corresponda, para que proceda al examen de dicho testigo.
+II. Girar oficio al Juez que corresponda, para que proceda al examen de dicho testigo.
 
 ###### Artículo 384.
 
@@ -2208,9 +2208,9 @@ Cuando no fuere posible terminar el examen de los testigos en un solo día, la d
 
 En el momento de recibir la prueba testimonial, el Juez puede:
 
-Hacer a los testigos las preguntas que estime conveniente y que se refieran a los hechos contenidos en los interrogatorios;
+I. Hacer a los testigos las preguntas que estime conveniente y que se refieran a los hechos contenidos en los interrogatorios;
 
-Carear a los testigos con las partes, cuando haya discrepancia en el dicho de aquéllos y éstas.
+II. Carear a los testigos con las partes, cuando haya discrepancia en el dicho de aquéllos y éstas.
 
 ###### Artículo 395.
 
@@ -2256,13 +2256,13 @@ El testigo debe identificarse a satisfacción del Juez y en el acta se hará con
 
 Siempre se preguntará a los testigos sobre los puntos siguientes, aunque no se comprendan en el interrogatorio:
 
-Su nombre, apellido, edad, estado, profesión y domicilio;
+I. Su nombre, apellido, edad, estado, profesión y domicilio;
 
-Si son parientes consanguíneos o afines de alguno de los litigantes, y en qué grado;
+II. Si son parientes consanguíneos o afines de alguno de los litigantes, y en qué grado;
 
-Si tienen interés directo o indirecto en el pleito o en otro semejante;
+III. Si tienen interés directo o indirecto en el pleito o en otro semejante;
 
-Si son amigos íntimos o enemigos de alguno de los litigantes.
+IV. Si son amigos íntimos o enemigos de alguno de los litigantes.
 
 ###### Artículo 406.
 
@@ -2312,9 +2312,9 @@ Presunción es la consecuencia que la ley o el Juez deducen de un hecho conocido
 
 Hay presunción legal:
 
-Cuando la ley la establece expresamente;
+I. Cuando la ley la establece expresamente;
 
-Cuando la consecuencia nace inmediata y directamente de la ley.
+II. Cuando la consecuencia nace inmediata y directamente de la ley.
 
 ###### Artículo 417.
 
@@ -2328,9 +2328,9 @@ El que tiene a su favor una presunción legal sólo está obligado a probar el h
 
 No se admite prueba contra la presunción legal:
 
-Cuando la ley lo prohíbe expresamente;
+I. Cuando la ley lo prohíbe expresamente;
 
-Cuando el efecto de la presunción es anular un acto o negar una acción, salvo el caso en que la ley haya reservado el derecho de probar.
+II. Cuando el efecto de la presunción es anular un acto o negar una acción, salvo el caso en que la ley haya reservado el derecho de probar.
 
 ###### Artículo 420.
 
@@ -2358,15 +2358,15 @@ Si fueren varios los hechos en que se funde una presunción, además del requisi
 
 La confesión judicial hace prueba plena cuando concurren en ella las circunstancias siguientes:
 
-Que sea hecha por persona capaz de obligarse;
+I. Que sea hecha por persona capaz de obligarse;
 
-Que sea hecho con pleno conocimiento y sin coacción ni violencia;
+II. Que sea hecho con pleno conocimiento y sin coacción ni violencia;
 
-Que sea de hecho propio y concerniente al negocio;
+III. Que sea de hecho propio y concerniente al negocio;
 
 (F. DE E., P.O. 26 DE NOVIEMBRE DE 1980)
 
-Que se haya hecho conforme a las prescripciones del capítulo II de este título.
+IV. Que se haya hecho conforme a las prescripciones del capítulo II de este título.
 
 Los hechos propios del actor, los propios del demandado y los aseverados por ambos en cualquier escrito o diligencia, harán prueba plena en contra de quien los exponga, sin necesidad de pedir que el escrito o diligencia se tengan como prueba en el término correspondiente.
 
@@ -2382,11 +2382,11 @@ Si no se confiesa toda la demanda, no se admitirá prueba en contrario sobre el 
 
 Para que la confesión ficta haga prueba, se requiere:
 
-Que el interesado sea capaz de obligarse;
+I. Que el interesado sea capaz de obligarse;
 
-Que los hechos sean suyos y concernientes al pleito;
+II. Que los hechos sean suyos y concernientes al pleito;
 
-Que la declaración sea legal.
+III. Que la declaración sea legal.
 
 ###### Artículo 429.
 
@@ -2396,9 +2396,9 @@ El declarado confeso puede rendir prueba en contrario.
 
 La confesión extrajudicial hará prueba plena:
 
-Si el juez incompetente ante quien se hizo, era reputado competente por las dos partes en el acto de la confesión;
+I. Si el juez incompetente ante quien se hizo, era reputado competente por las dos partes en el acto de la confesión;
 
-En los casos previstos por los artículos 201 y 2733 del Código civil.
+II. En los casos previstos por los artículos 201 y 2733 del Código civil.
 
 Fuera de los casos expresados en este artículo, la confesión extrajudicial no hace prueba.
 
@@ -2466,25 +2466,25 @@ El valor probatorio de los demás dictámenes periciales será estimado por el J
 
 El valor de la prueba testimonial queda al arbitrio del Juez quien nunca considerará probados los hechos sobre los cuales verse, cuando no haya por lo menos dos testigos en quienes concurran las siguientes condiciones.
 
-Que sean mayores de toda excepción:
+I. Que sean mayores de toda excepción:
 
-Que convengan en lo esencial del acto que refieren, aun cuando difieran en los accidentes;
+II. Que convengan en lo esencial del acto que refieren, aun cuando difieran en los accidentes;
 
-Que declaren haber oído pronunciar las palabras, presenciado el acto o visto el hecho material sobre que deponen o que, de alguna otra manera, den razón fundada de su dicho.
+III. Que declaren haber oído pronunciar las palabras, presenciado el acto o visto el hecho material sobre que deponen o que, de alguna otra manera, den razón fundada de su dicho.
 
 ###### Artículo 446.
 
 El Juez, para estimar la prueba testimonial tendrá en cuenta las circunstancias siguientes:
 
-Que el testigo no sea inhábil por cualquiera de las causas señaladas en el artículo 372;
+I. Que el testigo no sea inhábil por cualquiera de las causas señaladas en el artículo 372;
 
-Que por su edad, su capacidad y su instrucción tenga el criterio necesario para apreciar el acto;
+II. Que por su edad, su capacidad y su instrucción tenga el criterio necesario para apreciar el acto;
 
-Que por su probidad, por la independencia de su posición y por sus antecedentes personales, pueda presumirse su completa imparcialidad;
+III. Que por su probidad, por la independencia de su posición y por sus antecedentes personales, pueda presumirse su completa imparcialidad;
 
-Que el testigo conozca por sí mismo el hecho de que se trate, y no por inducciones ni referencias de otras personas;
+IV. Que el testigo conozca por sí mismo el hecho de que se trate, y no por inducciones ni referencias de otras personas;
 
-Que la declaración sea clara y precisa, sin dudas ni reticencias, sobre la substancia del hecho y sus circunstancias esenciales.
+V. Que la declaración sea clara y precisa, sin dudas ni reticencias, sobre la substancia del hecho y sus circunstancias esenciales.
 
 ###### Artículo 447.
 
@@ -2642,15 +2642,15 @@ Las sentencias deberán contener:
 
 (F. DE E., P.O. 26 DE NOVIEMBRE DE 1980)
 
-La fecha en que se dicten;
+I. La fecha en que se dicten;
 
-Los nombres de las partes y los de sus representantes o patronos;
+II. Los nombres de las partes y los de sus representantes o patronos;
 
-Una relación sucinta del negocio por resolver;
+III. Una relación sucinta del negocio por resolver;
 
-Los fundamentos y consideraciones legales y doctrinales en que se apoye el fallo; y
+IV. Los fundamentos y consideraciones legales y doctrinales en que se apoye el fallo; y
 
-Los puntos resolutivos.
+V. Los puntos resolutivos.
 
 ###### Artículo 483.
 
@@ -2660,9 +2660,9 @@ La sentencia debe ser fundada en la ley, salvo lo dispuesto en el artículo 14 d
 
 No puede el Juez:
 
-Estudiar en la sentencia la competencia del mismo Juez o la personalidad de las partes, si aquella competencia o esta personalidad fueron ya objeto de una resolución judicial ejecutoriada;
+I. Estudiar en la sentencia la competencia del mismo Juez o la personalidad de las partes, si aquella competencia o esta personalidad fueron ya objeto de una resolución judicial ejecutoriada;
 
-Apoyar la sentencia en consideraciones doctrinarias, o en teorías que no se refieran a las acciones deducidas o las excepciones opuestas.
+II. Apoyar la sentencia en consideraciones doctrinarias, o en teorías que no se refieran a las acciones deducidas o las excepciones opuestas.
 
 ###### Artículo 485.
 
@@ -2880,37 +2880,37 @@ El Juez hará constar en el expediente de primera instancia, por certificación 
 
 Llegados los autos al Tribunal Superior de Justicia, éste los examinará y declarará de oficio:
 
-Si la resolución recurrida es o no apelable;
+I. Si la resolución recurrida es o no apelable;
 
-Si el recurso se interpuso en tiempo;
+II. Si el recurso se interpuso en tiempo;
 
-Si el apelante, y en su caso el que se adhirió a la apelación, expresaron agravios;
+III. Si el apelante, y en su caso el que se adhirió a la apelación, expresaron agravios;
 
-(DEROGADA, P.O. 3 DE MAYO DE 2013)
+IV. (DEROGADA, P.O. 3 DE MAYO DE 2013)
 
-Si se admiten o no las pruebas ofrecidas por las partes.
+V. Si se admiten o no las pruebas ofrecidas por las partes.
 
 ###### Artículo 532.
 
 El Tribunal Superior de Justicia desechará el recurso de apelación en los siguientes casos:
 
-Cuando la resolución recurrida no sea apelable;
+I. Cuando la resolución recurrida no sea apelable;
 
-Si no se interpuso en tiempo la apelación;
+II. Si no se interpuso en tiempo la apelación;
 
-Si el apelante no expresó agravios; y
+III. Si el apelante no expresó agravios; y
 
-(DEROGADA, P.O. 3 DE MAYO DE 2013)
+IV. (DEROGADA, P.O. 3 DE MAYO DE 2013)
 
 ###### Artículo 533.
 
 La adhesión a la apelación se desechará:
 
-Si la resolución recurrida no es apelable;
+I. Si la resolución recurrida no es apelable;
 
-Si la adhesión no se hizo al contestar los agravios de la apelación;
+II. Si la adhesión no se hizo al contestar los agravios de la apelación;
 
-(DEROGADA, P.O. 3 DE MAYO DE 2013)
+III. (DEROGADA, P.O. 3 DE MAYO DE 2013)
 
 ###### Artículo 534.
 
@@ -2950,9 +2950,9 @@ La sentencia de segunda instancia no tomará en consideración ningún agravio q
 
 No puede el Tribunal de apelación:
 
-Ocuparse, en la sentencia que decida el recurso, de cuestiones doctrinales o teóricas, ni fundarse en teorías o en doctrinas que no hayan sido propuestas o discutidas por las partes, en los agravios y en su contestación;
+I. Ocuparse, en la sentencia que decida el recurso, de cuestiones doctrinales o teóricas, ni fundarse en teorías o en doctrinas que no hayan sido propuestas o discutidas por las partes, en los agravios y en su contestación;
 
-Decidir en la misma sentencia sobre la competencia del Juez de Primera Instancia, o sobre la personalidad de las partes, si de estas cuestiones no se ocupó la resolución recurrida o si no fueron materia de los agravios y de su contestación.
+II. Decidir en la misma sentencia sobre la competencia del Juez de Primera Instancia, o sobre la personalidad de las partes, si de estas cuestiones no se ocupó la resolución recurrida o si no fueron materia de los agravios y de su contestación.
 
 ###### Artículo 543.
 
@@ -3004,11 +3004,11 @@ Todos los magistrados, aunque no estuvieren conformes, deberán firmar la senten
 
 Procede el recurso de queja:
 
-Contra la resolución del Juez de Primera Instancia que niegue correr traslado, con el escrito en el que se interponga apelación.
+I. Contra la resolución del Juez de Primera Instancia que niegue correr traslado, con el escrito en el que se interponga apelación.
 
-(DEROGADA POR EL ARTÍCULO DÉCIMO SEGUNDO TRANSITORIO DE LA LEY ORGÁNICA DEL PODER JUDICIAL DEL ESTADO DE TLAXCALA, P.O. 10 DE ENERO DE 2002)
+II. (DEROGADA POR EL ARTÍCULO DÉCIMO SEGUNDO TRANSITORIO DE LA LEY ORGÁNICA DEL PODER JUDICIAL DEL ESTADO DE TLAXCALA, P.O. 10 DE ENERO DE 2002)
 
-En los casos en que expresamente conceda este recurso la ley.
+III. En los casos en que expresamente conceda este recurso la ley.
 
 ###### Artículo 555.
 
@@ -3042,11 +3042,11 @@ El Tribunal Superior de Justicia, al recibir el expediente de la queja, examinar
 
 El Tribunal desechará el recurso de queja:
 
-Cuando no sea procedente;
+I. Cuando no sea procedente;
 
-Cuando se haya interpuesto extemporáneamente; y
+II. Cuando se haya interpuesto extemporáneamente; y
 
-Cuando no se hayan expresado agravios en tiempo y forma.
+III. Cuando no se hayan expresado agravios en tiempo y forma.
 
 ###### Artículo 563.
 
@@ -3070,17 +3070,17 @@ En el caso de la fracción III del artículo 554 si el Tribunal revocare o enman
 
 Causan ejecutoria:
 
-Las resoluciones expresamente consentidas por las partes;
+I. Las resoluciones expresamente consentidas por las partes;
 
-Las resoluciones contra las que la ley no concede recurso;
+II. Las resoluciones contra las que la ley no concede recurso;
 
-Las resoluciones que no hayan sido recurridas;
+III. Las resoluciones que no hayan sido recurridas;
 
-Las resoluciones que hayan sido recurridas cuando el recurso se declare improcedente o se deseche;
+IV. Las resoluciones que hayan sido recurridas cuando el recurso se declare improcedente o se deseche;
 
-Las resoluciones que hubieren sido recurridas, cuando el Tribunal las declare firmes por haber caducado el recurso;
+V. Las resoluciones que hubieren sido recurridas, cuando el Tribunal las declare firmes por haber caducado el recurso;
 
-Las resoluciones que decidan los recursos de apelación o de queja.
+VI. Las resoluciones que decidan los recursos de apelación o de queja.
 
 ### Título OCTAVO · EJECUCION DE SENTENCIAS
 
@@ -3106,11 +3106,11 @@ Si la sentencia cuya ejecución se pide, condena a hacer alguna cosa, el Juez se
 
 Si pasado el plazo el obligado no cumpliere, se observarán las reglas siguientes:
 
-Si el hecho fuere personal del obligado y no pudiere prestarse por otro, se le apremiará por los medios establecidos en el artículo 131, sin perjuicio del derecho para reclamar la responsabilidad civil;
+I. Si el hecho fuere personal del obligado y no pudiere prestarse por otro, se le apremiará por los medios establecidos en el artículo 131, sin perjuicio del derecho para reclamar la responsabilidad civil;
 
-Si el hecho pudiere prestarse por otro, el Juez nombrará persona que lo ejecute a costa del obligado, en el término que le fije;
+II. Si el hecho pudiere prestarse por otro, el Juez nombrará persona que lo ejecute a costa del obligado, en el término que le fije;
 
-Si el hecho consiste en el otorgamiento de alguna escritura u otro instrumento, lo ejecutará el Juez, expresándose en el mismo que se otorga en rebeldía.
+III. Si el hecho consiste en el otorgamiento de alguna escritura u otro instrumento, lo ejecutará el Juez, expresándose en el mismo que se otorga en rebeldía.
 
 ###### Artículo 573.
 
@@ -3140,11 +3140,11 @@ Cuando se pida la ejecución de sentencia, una vez determinado su importe en una
 
 Contra la ejecución de la sentencia o convenio sólo se admitirán las siguientes excepciones:
 
-La de pago si la ejecución se pide dentro de ciento ochenta días;
+I. La de pago si la ejecución se pide dentro de ciento ochenta días;
 
-Las de transacción, compensación y compromiso en árbitros si se pide dentro de un año, pero después de ciento ochenta días;
+II. Las de transacción, compensación y compromiso en árbitros si se pide dentro de un año, pero después de ciento ochenta días;
 
-Las de novación, comprendiéndose en ésta la espera, la quita, el pacto de no pedir y cualquier otro arreglo que modifique la obligación, si la ejecución se pide después de transcurrido un año.
+III. Las de novación, comprendiéndose en ésta la espera, la quita, el pacto de no pedir y cualquier otro arreglo que modifique la obligación, si la ejecución se pide después de transcurrido un año.
 
 ###### Artículo 580.
 
@@ -3310,11 +3310,11 @@ Si los muebles depositados sufren un deterioro o demérito, o corren el riesgo d
 
 Cuando el secuestro recaiga sobre bienes raíces, se aplicarán las siguientes reglas:
 
-Se comunicará al Registro Público de la Propiedad, la ejecución efectuada, para que se hagan las anotaciones correspondientes, a fin de impedir que dichos bienes se enajenen o graven ocultándose el embargo existente;
+I. Se comunicará al Registro Público de la Propiedad, la ejecución efectuada, para que se hagan las anotaciones correspondientes, a fin de impedir que dichos bienes se enajenen o graven ocultándose el embargo existente;
 
-Se tomará razón del embargo, en la oficina del Registro Público de la Propiedad, librándose al efecto por duplicado copia certificada de la diligencia de embargo; y
+II. Se tomará razón del embargo, en la oficina del Registro Público de la Propiedad, librándose al efecto por duplicado copia certificada de la diligencia de embargo; y
 
-Uno de los ejemplares después de registrado, se unirá a los autos, y el otro quedará en la expresada oficina.
+III. Uno de los ejemplares después de registrado, se unirá a los autos, y el otro quedará en la expresada oficina.
 
 ###### Artículo 619.
 
@@ -3324,25 +3324,25 @@ Si los bienes inmuebles asegurados consistieren en créditos garantizados con gr
 
 Si el secuestro recayere en finca urbana y sus rentas, o sobre éstas solamente, el depositario tendrá el carácter de administrador con las facultades y obligaciones siguientes:
 
-Podrá contratar los arrendamientos tomando en consideración lo siguiente:
+I. Podrá contratar los arrendamientos tomando en consideración lo siguiente:
 
-Las rentas no serán menores de las que al tiempo de verificarse el secuestro rindiere la finca o departamento de ésta que estuviere arrendado.
+a) Las rentas no serán menores de las que al tiempo de verificarse el secuestro rindiere la finca o departamento de ésta que estuviere arrendado.
 
-Si el depositario ignora cual era la renta al secuestrarse la finca, lo pondrá en conocimiento del Juez y éste la fijará discrecionalmente, oyendo cuando lo creyere necesario, el dictamen de un perito;
+b) Si el depositario ignora cual era la renta al secuestrarse la finca, lo pondrá en conocimiento del Juez y éste la fijará discrecionalmente, oyendo cuando lo creyere necesario, el dictamen de un perito;
 
-Exigirá, para asegurar el arrendamiento, las garantías de estilo bajo su responsabilidad y si no quiere aceptar ésta recabará autorización judicial.
+c) Exigirá, para asegurar el arrendamiento, las garantías de estilo bajo su responsabilidad y si no quiere aceptar ésta recabará autorización judicial.
 
-Recaudará las pensiones que por arrendamiento rinda la finca, al vencimiento de las mismas;
+II. Recaudará las pensiones que por arrendamiento rinda la finca, al vencimiento de las mismas;
 
-Procederá contra los inquilinos morosos, con arreglo a la ley;
+III. Procederá contra los inquilinos morosos, con arreglo a la ley;
 
-Hará, sin previa autorización, los gastos necesarios de mera conservación, servicio y aseo, cuando su monto no sea excesivo;
+IV. Hará, sin previa autorización, los gastos necesarios de mera conservación, servicio y aseo, cuando su monto no sea excesivo;
 
-Pagará las contribuciones que cause la finca;
+V. Pagará las contribuciones que cause la finca;
 
-Pagará, previa autorización judicial, los réditos de los capitales reconocidos sobre la misma finca;
+VI. Pagará, previa autorización judicial, los réditos de los capitales reconocidos sobre la misma finca;
 
-Hará los gastos de reparación o construcción que autorice el Juez.
+VII. Hará los gastos de reparación o construcción que autorice el Juez.
 
 ###### Artículo 621.
 
@@ -3352,21 +3352,21 @@ Pedida la autorización a que se refieren las fracciones I, inciso b), VI y VII 
 
 Si el secuestro se efectúa en finca rústica o en negociación mercantil o industrial, el depositario será interventor con cargo a la caja, vigilando la contabilidad, con las siguientes atribuciones:
 
-Inspeccionará el manejo de la negociación o finca rústica, en su caso, y las operaciones que en ellas, respectivamente, se hagan, a fin de que produzcan el mejor rendimiento posible;
+I. Inspeccionará el manejo de la negociación o finca rústica, en su caso, y las operaciones que en ellas, respectivamente, se hagan, a fin de que produzcan el mejor rendimiento posible;
 
-Vigilará en las fincas rústicas la recolección de los frutos y su venta, y recogerá el producto de ésta;
+II. Vigilará en las fincas rústicas la recolección de los frutos y su venta, y recogerá el producto de ésta;
 
-Vigilará la compra y venta en las negociaciones mercantiles, recogiendo, bajo su responsabilidad, el numerario;
+III. Vigilará la compra y venta en las negociaciones mercantiles, recogiendo, bajo su responsabilidad, el numerario;
 
-Vigilará la compra de materias primas, su elaboración y la venta de los productos en las negociaciones industriales, recogiendo el numerario y efectos de comercio para hacerlos efectivos a su vencimiento;
+IV. Vigilará la compra de materias primas, su elaboración y la venta de los productos en las negociaciones industriales, recogiendo el numerario y efectos de comercio para hacerlos efectivos a su vencimiento;
 
-Ministrará los fondos para los gastos necesarios y ordinarios de la negociación, o finca rústica en su caso, en los que no deberá comprender los gastos personales del deudor, a no ser los alimentos que judicialmente se le hayan decretado;
+V. Ministrará los fondos para los gastos necesarios y ordinarios de la negociación, o finca rústica en su caso, en los que no deberá comprender los gastos personales del deudor, a no ser los alimentos que judicialmente se le hayan decretado;
 
-Cuidará de que la inversión de los fondos que suministre, se haga cumplida y convenientemente;
+VI. Cuidará de que la inversión de los fondos que suministre, se haga cumplida y convenientemente;
 
-Depositará en alguna institución de crédito, debidamente autorizada, el dinero que resultare sobrante después de cubiertos los gastos a que se refiere la fracción V;
+VII. Depositará en alguna institución de crédito, debidamente autorizada, el dinero que resultare sobrante después de cubiertos los gastos a que se refiere la fracción V;
 
-Tomará provisionalmente las medidas que la prudencia aconseje, para evitar abusos y malos manejos de los administradores propios de la negociación, dando inmediatamente cuenta al Juez, para que determine lo conducente.
+VIII. Tomará provisionalmente las medidas que la prudencia aconseje, para evitar abusos y malos manejos de los administradores propios de la negociación, dando inmediatamente cuenta al Juez, para que determine lo conducente.
 
 ###### Artículo 623.
 
@@ -3392,19 +3392,19 @@ Cuando conforme a la ley puedan embargarse los salarios y las pensiones, el Juez
 
 Los bienes que pueden ser embargados son los siguientes:
 
-Dinero;
+I. Dinero;
 
-Alhajas;
+II. Alhajas;
 
-Frutos y rentas de toda especie;
+III. Frutos y rentas de toda especie;
 
-Bienes muebles no comprendidos en las fracciones anteriores;
+IV. Bienes muebles no comprendidos en las fracciones anteriores;
 
-Bienes raíces;
+V. Bienes raíces;
 
-Sueldos y pensiones;
+VI. Sueldos y pensiones;
 
-Créditos.
+VII. Créditos.
 
 ###### Artículo 629.
 
@@ -3422,39 +3422,39 @@ En el caso previsto en el artículo anterior, si los bienes hipotecados o empeñ
 
 Quedan exceptuados de embargo:
 
-El moblaje del deudor indispensable para el uso de éste y de los miembros de su familia, a juicio del Secretario que practique la diligencia.
+I. El moblaje del deudor indispensable para el uso de éste y de los miembros de su familia, a juicio del Secretario que practique la diligencia.
 
 Entre los muebles exceptuados de embargo por esta fracción, necesariamente se comprenderá un aparato de televisión, si lo hay en la casa del deudor y en ésta habitan menores de edad.
 
 La inembargabilidad a que se refiere esta fracción no existe cuando la deuda provenga de la adquisición de los muebles mencionados.
 
-Los instrumentos, utensilios y demás objetos necesarios para el arte, profesión, oficio o trabajo a que el deudor esté dedicado;
+II. Los instrumentos, utensilios y demás objetos necesarios para el arte, profesión, oficio o trabajo a que el deudor esté dedicado;
 
-Los efectos propios para el fomento de las negociaciones industriales, en cuanto fueren necesarios para su servicio y movimiento a juicio del Juez, quien oirá el informe de un perito nombrado por él, para ese fin;
+III. Los efectos propios para el fomento de las negociaciones industriales, en cuanto fueren necesarios para su servicio y movimiento a juicio del Juez, quien oirá el informe de un perito nombrado por él, para ese fin;
 
-Las mieses antes de la cosecha; pero no los derechos sobre las siembras;
+IV. Las mieses antes de la cosecha; pero no los derechos sobre las siembras;
 
-El derecho de usufructo, pero no los frutos de éste;
+V. El derecho de usufructo, pero no los frutos de éste;
 
-Los derechos de uso y habitación;
+VI. Los derechos de uso y habitación;
 
-Las pensiones de alimentos;
+VII. Las pensiones de alimentos;
 
-Las servidumbres, a no ser que se embargue el fundo a cuyo favor estén constituidas; pero en la de aguas pueden ser embargadas éstas, cuando ya estén en el predio dominante;
+VIII. Las servidumbres, a no ser que se embargue el fundo a cuyo favor estén constituidas; pero en la de aguas pueden ser embargadas éstas, cuando ya estén en el predio dominante;
 
-La renta vitalicia, en los términos establecidos en el Código Civil;
+IX. La renta vitalicia, en los términos establecidos en el Código Civil;
 
-El patrimonio de familia;
+X. El patrimonio de familia;
 
-Los animales propios para la labranza en cuanto fueren necesarios para el servicio de la finca a que estén destinados;
+XI. Los animales propios para la labranza en cuanto fueren necesarios para el servicio de la finca a que estén destinados;
 
-Los predios rústicos menores conforme a la clasificación de las leyes fiscales, siempre que estén explotados agrícolamente por sus propietarios, así como los animales domésticos que se encuentren en ellos;
+XII. Los predios rústicos menores conforme a la clasificación de las leyes fiscales, siempre que estén explotados agrícolamente por sus propietarios, así como los animales domésticos que se encuentren en ellos;
 
-Los predios urbanos menores conforme a la clasificación de las leyes fiscales, habitados por el propietario y la familia de éste;
+XIII. Los predios urbanos menores conforme a la clasificación de las leyes fiscales, habitados por el propietario y la familia de éste;
 
-Las asignaciones de los pensionistas del erario;
+XIV. Las asignaciones de los pensionistas del erario;
 
-Los salarios y sueldos de acuerdo con la Ley del Trabajo.
+XV. Los salarios y sueldos de acuerdo con la Ley del Trabajo.
 
 ###### Artículo 633.
 
@@ -3476,11 +3476,11 @@ Lo dispuesto en el artículo 634, comprende al donante que fuere demandado por e
 
 Procede la ampliación del embargo a petición del actor:
 
-Cuando, a juicio del juez no basten los bienes embargados para cubrir la deuda y las costas;
+I. Cuando, a juicio del juez no basten los bienes embargados para cubrir la deuda y las costas;
 
-Cuando no se embarguen bienes suficientes, por no tenerlos el deudor, y después aparezcan o se adquieran;
+II. Cuando no se embarguen bienes suficientes, por no tenerlos el deudor, y después aparezcan o se adquieran;
 
-En los casos de tercerías conforme a lo dispuesto en el Capítulo XXVIII del Libro I.
+III. En los casos de tercerías conforme a lo dispuesto en el Capítulo XXVIII del Libro I.
 
 ###### Artículo 638.
 
@@ -3522,13 +3522,13 @@ El Juez, con audiencia de las partes, aprobará o reprobará la cuenta mensual y
 
 Sólo podrán ser separados los depositarios:
 
-Cuando no cumplan con lo dispuesto en el artículo 611;
+I. Cuando no cumplan con lo dispuesto en el artículo 611;
 
-Cuando infrinjan la disposición contenida en el artículo 613;
+II. Cuando infrinjan la disposición contenida en el artículo 613;
 
-Cuando no rindan la cuenta mensual, o ésta fuere reprobada;
+III. Cuando no rindan la cuenta mensual, o ésta fuere reprobada;
 
-Por causas graves, a juicio del Juez, a petición de cualquiera de las partes.
+IV. Por causas graves, a juicio del Juez, a petición de cualquiera de las partes.
 
 ###### Artículo 648.
 
@@ -3602,11 +3602,11 @@ Si del certificado expedido por el Registrador Público de la Propiedad aparecie
 
 Los acreedores citados conforme al artículo anterior tendrán derecho:
 
-Para presentar dictamen pericial del avalúo;
+I. Para presentar dictamen pericial del avalúo;
 
-Para intervenir en el acto del remate, pudiendo hacer al Juez las observaciones que estimen oportunas para garantizar sus derechos;
+II. Para intervenir en el acto del remate, pudiendo hacer al Juez las observaciones que estimen oportunas para garantizar sus derechos;
 
-Para recurrir el auto que apruebe o no, el remate.
+III. Para recurrir el auto que apruebe o no, el remate.
 
 ###### Artículo 665.
 
@@ -3664,17 +3664,17 @@ La postura deberá pagarse íntegramente de contado, aunque exceda de la totalid
 
 Las posturas se formularán por escrito, expresando el mismo postor o su representante con poder jurídico:
 
-El nombre, edad, capacidad legal, estado, profesión y domicilio del postor;
+I. El nombre, edad, capacidad legal, estado, profesión y domicilio del postor;
 
-Las mismas circunstancias respecto del abonador;
+II. Las mismas circunstancias respecto del abonador;
 
-La cantidad que se ofrezca por la finca;
+III. La cantidad que se ofrezca por la finca;
 
-La que se dé al contado y los términos en que el resto haya de pagarse;
+IV. La que se dé al contado y los términos en que el resto haya de pagarse;
 
-El interés que deba causar la suma que se quede reconociendo;
+V. El interés que deba causar la suma que se quede reconociendo;
 
-La sumisión expresa al Juez que conozca del negocio, para que haga cumplir el contrato.
+VI. La sumisión expresa al Juez que conozca del negocio, para que haga cumplir el contrato.
 
 ###### Artículo 679.
 
@@ -3870,39 +3870,39 @@ La acumulación de autos sólo podrá decretarse a instancia de parte legítima,
 
 La acumulación procede:
 
-Cuando la sentencia que haya de dictarse en uno de los pleitos cuya acumulación se pida, produzca excepción de cosa juzgada en el otro;
+I. Cuando la sentencia que haya de dictarse en uno de los pleitos cuya acumulación se pida, produzca excepción de cosa juzgada en el otro;
 
-Cuando en juzgado competente haya pendiente pleito sobre lo mismo que sea objeto del que después se hubiere promovido;
+II. Cuando en juzgado competente haya pendiente pleito sobre lo mismo que sea objeto del que después se hubiere promovido;
 
-En los juicios de concurso;
+III. En los juicios de concurso;
 
-Tratándose de acciones deducidas contra una sucesión, por cualquiera persona con el carácter de heredera o de legataria;
+IV. Tratándose de acciones deducidas contra una sucesión, por cualquiera persona con el carácter de heredera o de legataria;
 
-Cuando haya entre los dos pleitos identidad de personas, bienes y acciones;
+V. Cuando haya entre los dos pleitos identidad de personas, bienes y acciones;
 
-Cuando haya identidad de personas y bienes, aun cuando las acciones sean diversas;
+VI. Cuando haya identidad de personas y bienes, aun cuando las acciones sean diversas;
 
-Cuando haya identidad de personas y acciones aun cuando los bienes sean distintos;
+VII. Cuando haya identidad de personas y acciones aun cuando los bienes sean distintos;
 
-Cuando las acciones provengan de una misma causa, aunque se den contra muchos y haya por consiguiente diversidad de personas;
+VIII. Cuando las acciones provengan de una misma causa, aunque se den contra muchos y haya por consiguiente diversidad de personas;
 
-Cuando haya identidad de acciones y de bienes, aunque las personas sean diversas;
+IX. Cuando haya identidad de acciones y de bienes, aunque las personas sean diversas;
 
-Cuando las acciones provengan de una misma causa, aunque sean diversos los bienes.
+X. Cuando las acciones provengan de una misma causa, aunque sean diversos los bienes.
 
 ###### Artículo 726.
 
 La acumulación puede pedirse en cualquier estado del juicio, antes de pronunciarse sentencia y la petición especificará:
 
-El juzgado en que se sigan los autos que deben acumularse;
+I. El juzgado en que se sigan los autos que deben acumularse;
 
-El objeto de cada uno de los juicios;
+II. El objeto de cada uno de los juicios;
 
-La acción que en cada uno de ellos se ejercite;
+III. La acción que en cada uno de ellos se ejercite;
 
-Las personas que en ellos sean interesadas;
+IV. Las personas que en ellos sean interesadas;
 
-Los fundamentos legales en que se apoye la acumulación.
+V. Los fundamentos legales en que se apoye la acumulación.
 
 ###### Artículo 727.
 
@@ -4070,17 +4070,17 @@ Seis días después de publicado el edicto sin haber comparecido el representant
 
 El juicio podrá prepararse:
 
-Pidiendo declaración bajo protesta el que pretende demandar, a aquél contra quien se propone dirigir la demanda, acerca de algún hecho relativo a su personalidad;
+I. Pidiendo declaración bajo protesta el que pretende demandar, a aquél contra quien se propone dirigir la demanda, acerca de algún hecho relativo a su personalidad;
 
-Pidiendo la exhibición del bien mueble que en su caso haya de ser objeto de la acción real que se trate de entablar;
+II. Pidiendo la exhibición del bien mueble que en su caso haya de ser objeto de la acción real que se trate de entablar;
 
-Pidiendo el legatario o cualquiera otro que tenga el derecho de elegir uno o más bienes entre varios, la exhibición de ellos;
+III. Pidiendo el legatario o cualquiera otro que tenga el derecho de elegir uno o más bienes entre varios, la exhibición de ellos;
 
-Pidiendo el que se crea heredero, coheredero o legatario, la exhibición del testamento;
+IV. Pidiendo el que se crea heredero, coheredero o legatario, la exhibición del testamento;
 
-Pidiendo el comprador al vendedor, o el vendedor al comprador, en caso de evicción, la exhibición de títulos u otros documentos que se refieran al bien vendido;
+V. Pidiendo el comprador al vendedor, o el vendedor al comprador, en caso de evicción, la exhibición de títulos u otros documentos que se refieran al bien vendido;
 
-Pidiendo un socio o comunero la presentación de los documentos y cuenta de la sociedad o comunidad, al consocio o condueño que los tenga en su poder.
+VI. Pidiendo un socio o comunero la presentación de los documentos y cuenta de la sociedad o comunidad, al consocio o condueño que los tenga en su poder.
 
 ###### Artículo 765.
 
@@ -4118,11 +4118,11 @@ La acción, que puede ejercitarse conforme a las fracciones II, III y IV del art
 
 Las diligencias preparatorias de que tratan las fracciones II, III y IV del artículo 764, y las que autorizan los artículos 765 y 767, se practicarán con citación de la parte contraria, a quien se dará copia de la solicitud y quien podrá:
 
-Presentar interrogatorios de repreguntas antes del examen de los testigos;
+I. Presentar interrogatorios de repreguntas antes del examen de los testigos;
 
-Asistir al acto en que sean interrogados los testigos;
+II. Asistir al acto en que sean interrogados los testigos;
 
-Tachar a los testigos, por causas que éstos no hayan expresado en sus declaraciones.
+III. Tachar a los testigos, por causas que éstos no hayan expresado en sus declaraciones.
 
 ###### Artículo 774.
 
@@ -4170,15 +4170,15 @@ El reconocimiento sólo de la firma no implica el del resto del documento.
 
 Antes de iniciarse el juicio o durante él, para garantizar su resultado o mantener la situación de hecho existente, pueden decretarse las siguientes medidas:
 
-Arraigo de la persona contra quien deba entablarse la demanda o se haya entablado, cuando hubiere temor de que se ausente u oculte;
+I. Arraigo de la persona contra quien deba entablarse la demanda o se haya entablado, cuando hubiere temor de que se ausente u oculte;
 
 *REFORMADA, P.O. 20 DE MAYO DE 2004*
 
-Embargo cuando el deudor no tuviere otros bienes que aquellos en que ha de practicarse la diligencia, se tema que los oculte o enajene y la acción sea personal, y
+II. Embargo cuando el deudor no tuviere otros bienes que aquellos en que ha de practicarse la diligencia, se tema que los oculte o enajene y la acción sea personal, y
 
 *ADICIONADA, P.O. 20 DE MAYO DE 2004*
 
-Las medidas de protección familiar a que se refiere el artículo 130 del Código Civil y las que estime necesarias, para la salvaguarda de los integrantes de la familia.
+III. Las medidas de protección familiar a que se refiere el artículo 130 del Código Civil y las que estime necesarias, para la salvaguarda de los integrantes de la familia.
 
 ###### Artículo 785.
 
@@ -4236,21 +4236,21 @@ Ejecutada la sentencia definitiva, el tercero no podrá reclamar en la forma que
 
 El juicio comenzará por demanda escrita, que expresará:
 
-El Juez ante el que se promueve;
+I. El Juez ante el que se promueve;
 
-El nombre y domicilio del actor;
+II. El nombre y domicilio del actor;
 
-El nombre y domicilio del apoderado o representante legal y carácter con que promueve, en su caso;
+III. El nombre y domicilio del apoderado o representante legal y carácter con que promueve, en su caso;
 
-El nombre y domicilio del demandado, o en su caso, manifestación del actor, bajo protesta de decir verdad, que ignora ese domicilio o que es persona incierta o desconocida;
+IV. El nombre y domicilio del demandado, o en su caso, manifestación del actor, bajo protesta de decir verdad, que ignora ese domicilio o que es persona incierta o desconocida;
 
-La relación clara y sucinta de los hechos en que el actor funde su demanda;
+V. La relación clara y sucinta de los hechos en que el actor funde su demanda;
 
-Los fundamentos de derecho, citando los preceptos legales, principios jurídicos o doctrina aplicables;
+VI. Los fundamentos de derecho, citando los preceptos legales, principios jurídicos o doctrina aplicables;
 
-La jurisprudencia que se estime aplicable, citando la página y el Tomo del Semanario Judicial de la Federación en que esté publicada; y
+VII. La jurisprudencia que se estime aplicable, citando la página y el Tomo del Semanario Judicial de la Federación en que esté publicada; y
 
-Las peticiones, que se expresarán clara y concretamente.
+VIII. Las peticiones, que se expresarán clara y concretamente.
 
 ###### Artículo 798.
 
@@ -4268,11 +4268,11 @@ Se entiende que el actor tiene a su disposición los documentos en que funde su 
 
 Con la demanda deberá acompañarse además:
 
-El o los documentos que acrediten la personalidad del demandante, en caso de que éste comparezca en nombre de otra persona;
+I. El o los documentos que acrediten la personalidad del demandante, en caso de que éste comparezca en nombre de otra persona;
 
-Copia simple del escrito de demanda;
+II. Copia simple del escrito de demanda;
 
-Una copia simple de los documentos que se acompañen a la demanda.
+III. Una copia simple de los documentos que se acompañen a la demanda.
 
 ###### Artículo 802.
 
@@ -4322,13 +4322,13 @@ Contra el auto que deseche la demanda procede el recurso de queja.
 
 Los efectos de emplazamiento son:
 
-Prevenir el juicio en favor del Juez que lo hace;
+I. Prevenir el juicio en favor del Juez que lo hace;
 
-Sujetar al demandado a seguir el juicio ante el Juez que lo emplazó, salvo el derecho de provocar la inhibitoria;
+II. Sujetar al demandado a seguir el juicio ante el Juez que lo emplazó, salvo el derecho de provocar la inhibitoria;
 
-Producir todas las consecuencias de la interpelación judicial;
+III. Producir todas las consecuencias de la interpelación judicial;
 
-Imponer al actor y al demandado el deber de presentarse ante el Juez, cuando durante el juicio sean citados por él.
+IV. Imponer al actor y al demandado el deber de presentarse ante el Juez, cuando durante el juicio sean citados por él.
 
 #### Capítulo II · Contestación
 
@@ -4352,9 +4352,9 @@ La negación pura y simple del derecho importa la confesión de los hechos; la c
 
 Con la contestación, el demandado acompañará:
 
-El o los documentos que acrediten la personalidad de quien conteste la demanda, en caso de que ésta lo haga en nombre de otra persona;
+I. El o los documentos que acrediten la personalidad de quien conteste la demanda, en caso de que ésta lo haga en nombre de otra persona;
 
-Los documentos fundatorios de la excepción.
+II. Los documentos fundatorios de la excepción.
 
 ###### Artículo 819.
 
@@ -4458,9 +4458,9 @@ Al mandar emplazar al demandado, podrá el Juez ordenar las medidas necesarias, 
 
 A falta de documentos ofrecerá el actor información supletoria de testigos; y, en todo caso, rendirá información sobre los dos puntos siguientes:
 
-Que se halla en posesión del bien o derecho objeto del interdicto; y
+I. Que se halla en posesión del bien o derecho objeto del interdicto; y
 
-Que se le ha perturbado o amenazado ilegalmente en dicha posesión, expresando en uno y otro caso cuáles son los actos que importen perturbación o amenaza.
+II. Que se le ha perturbado o amenazado ilegalmente en dicha posesión, expresando en uno y otro caso cuáles son los actos que importen perturbación o amenaza.
 
 ###### Artículo 840.
 
@@ -4472,9 +4472,9 @@ La sentencia condenatoria dispondrá lo que corresponda, para que no se siga per
 
 Puede usar del interdicto de recuperar:
 
-Todo el que ha poseído por más de seis meses en nombre propio o en nombre ajeno;
+I. Todo el que ha poseído por más de seis meses en nombre propio o en nombre ajeno;
 
-Todo el que haya poseído por menos de seis meses, si fue despojado por violencia o vías de hecho y salvo lo dispuesto en el artículo 1141 del Código civil.
+II. Todo el que haya poseído por menos de seis meses, si fue despojado por violencia o vías de hecho y salvo lo dispuesto en el artículo 1141 del Código civil.
 
 ###### Artículo 842.
 
@@ -4552,11 +4552,11 @@ No puede usar del interdicto de obra nueva, el que posee la cosa con título pre
 
 El interdicto de obra peligrosa puede tener por objeto:
 
-La adopción de medidas urgentes para evitar los riesgos que pueda ofrecer el mal estado de una construcción o de cualquier otro objeto;
+I. La adopción de medidas urgentes para evitar los riesgos que pueda ofrecer el mal estado de una construcción o de cualquier otro objeto;
 
-La adopción de las mismas medidas para evitar el daño que cause o pueda causar una obra, aun en buen estado, ya terminada;
+II. La adopción de las mismas medidas para evitar el daño que cause o pueda causar una obra, aun en buen estado, ya terminada;
 
-La demolición, reparación o reforma de la obra, o la destrucción del objeto que ofrece riesgo.
+III. La demolición, reparación o reforma de la obra, o la destrucción del objeto que ofrece riesgo.
 
 ###### Artículo 859.
 
@@ -4632,11 +4632,11 @@ Las demandas sobre división de un bien común, o de rescisión de un condominio
 
 Si el derecho a la división o rescisión no es cuestionado por las partes, la división podrá hacerse:
 
-Judicialmente, siguiendo las reglas establecidas para la partición hereditaria; o
+I. Judicialmente, siguiendo las reglas establecidas para la partición hereditaria; o
 
-Extrajudicialmente ante notario; o
+II. Extrajudicialmente ante notario; o
 
-Ante un partidor que de común acuerdo designen las partes.
+III. Ante un partidor que de común acuerdo designen las partes.
 
 ###### Artículo 876.
 
@@ -4656,7 +4656,7 @@ Si fuere necesario proceder a la venta de bienes muebles o inmuebles que no admi
 
 El deslinde procede:
 
-Siempre que fundadamente se crea que no son exactos los límites que separan los fundos, porque:
+I. Siempre que fundadamente se crea que no son exactos los límites que separan los fundos, porque:
 
 1, se hayan confundido naturalmente, o
 
@@ -4672,13 +4672,13 @@ Tienen derecho para promover el deslinde el propietario, el poseedor con título
 
 La petición de deslinde debe contener:
 
-El nombre y la posición de la finca que debe deslindarse;
+I. El nombre y la posición de la finca que debe deslindarse;
 
-El lugar o los lugares donde el acto deba ejecutarse;
+II. El lugar o los lugares donde el acto deba ejecutarse;
 
-Los nombres de los colindantes que puedan tener interés en el deslinde;
+III. Los nombres de los colindantes que puedan tener interés en el deslinde;
 
-El sitio donde estén y donde deban colocarse las señales; y si éstas no existen el lugar donde estuvieron.
+IV. El sitio donde estén y donde deban colocarse las señales; y si éstas no existen el lugar donde estuvieron.
 
 ###### Artículo 882.
 
@@ -4758,23 +4758,23 @@ La acción que tiene por objeto la declaración de que un predio está libre de 
 
 La acción negatoria tiene también por objeto:
 
-La demolición de obras o señales que importen la existencia de una servidumbre;
+I. La demolición de obras o señales que importen la existencia de una servidumbre;
 
-La declaración de libertad de gravámenes de un predio;
+II. La declaración de libertad de gravámenes de un predio;
 
-La reducción de los gravámenes que soporte un predio;
+III. La reducción de los gravámenes que soporte un predio;
 
-La tildación en el Registro Público de la Propiedad de la inscripción relativa o, en su caso, la anotación correspondiente.
+IV. La tildación en el Registro Público de la Propiedad de la inscripción relativa o, en su caso, la anotación correspondiente.
 
 ###### Artículo 901.
 
 Compete la acción confesoria:
 
-Al propietario del inmueble;
+I. Al propietario del inmueble;
 
-Al poseedor civil;
+II. Al poseedor civil;
 
-Al titular de un derecho real sobre el inmueble.
+III. Al titular de un derecho real sobre el inmueble.
 
 ###### Artículo 902.
 
@@ -4784,9 +4784,9 @@ Si el inmueble pertenece en propiedad pro indiviso a varios dueños, cualquiera 
 
 La acción negatoria debe entablarse:
 
-Contra el dueño o los dueños del predio dominante;
+I. Contra el dueño o los dueños del predio dominante;
 
-Contra el que pretende ser titular de los derechos reales.
+II. Contra el que pretende ser titular de los derechos reales.
 
 ###### Artículo 904.
 
@@ -4828,17 +4828,17 @@ Las perturbaciones o despojos violentos o que impliquen un daño, pueden combati
 
 El juicio de usucapión se seguirá como disponen los artículos 1119 y 1200 del Código Civil, pero si el demandado no opone excepciones, se aplicarán las siguientes disposiciones:
 
-Si el actor solicita que se abra el juicio a prueba, éste será por el término de diez días;
+I. Si el actor solicita que se abra el juicio a prueba, éste será por el término de diez días;
 
 (F. DE E., P.O. 30 DE JULIO DE 1985)
 
-El vencimiento del término de prueba surtirá efectos de citación para sentencia;
+II. El vencimiento del término de prueba surtirá efectos de citación para sentencia;
 
-Las partes podrán presentar alegatos por escrito, dentro de los dos días siguientes al vencimiento del término de prueba, y se engrosarán a los autos sin necesidad de que se dicte acuerdo en ese sentido; y
+III. Las partes podrán presentar alegatos por escrito, dentro de los dos días siguientes al vencimiento del término de prueba, y se engrosarán a los autos sin necesidad de que se dicte acuerdo en ese sentido; y
 
 (F. DE E., P.O. 30 DE JULIO DE 1985)
 
-La sentencia se dictará dentro de los cinco días siguientes al vencimiento del término probatorio o la conclusión del desahogo de las pruebas.
+IV. La sentencia se dictará dentro de los cinco días siguientes al vencimiento del término probatorio o la conclusión del desahogo de las pruebas.
 
 ###### Artículo 913.
 
@@ -4856,11 +4856,11 @@ La acción reivindicatoria puede ejercitarse contra el poseedor civil o precario
 
 Para que proceda la acción reivindicatoria, el actor debe probar:
 
-Que es propietario del bien que reclama;
+I. Que es propietario del bien que reclama;
 
-Que el demandado es poseedor o detentador del bien;
+II. Que el demandado es poseedor o detentador del bien;
 
-La identidad del bien de la propiedad del actor con el poseído o detentado por el demandado.
+III. La identidad del bien de la propiedad del actor con el poseído o detentado por el demandado.
 
 ###### Artículo 917.
 
@@ -4884,13 +4884,13 @@ El juicio de desocupación procede cuando se funda:
 
 (F. DE E., P.O. 26 DE NOVIEMBRE DE 1980)
 
-En la falta de pago de una sola de las pensiones o de las que se hubieren convenido expresamente, si el arrendamiento tiene por objeto el establecimiento de una industria, comercio o finca rústica; y en la falta de dos mensualidades de renta si el contrato de arrendamiento se celebró para casa habitación;
+I. En la falta de pago de una sola de las pensiones o de las que se hubieren convenido expresamente, si el arrendamiento tiene por objeto el establecimiento de una industria, comercio o finca rústica; y en la falta de dos mensualidades de renta si el contrato de arrendamiento se celebró para casa habitación;
 
-En el cumplimiento del plazo estipulado en el contrato;
+II. En el cumplimiento del plazo estipulado en el contrato;
 
-En el cumplimiento del plazo que por el Código civil se fija para la terminación del contrato por tiempo indefinido;
+III. En el cumplimiento del plazo que por el Código civil se fija para la terminación del contrato por tiempo indefinido;
 
-En la infracción de cualquiera de las condiciones que con arreglo al Código civil motivan la rescisión del contrato.
+IV. En la infracción de cualquiera de las condiciones que con arreglo al Código civil motivan la rescisión del contrato.
 
 ###### Artículo 921.
 
@@ -4902,9 +4902,9 @@ Los juicios sobre desocupación que se funden en las causas expresadas en las fr
 
 El juicio de desocupación que se funde en la fracción I del artículo 920 tiene dos secciones:
 
-La de lanzamiento, que se ajustará a las reglas generales que marcan los artículos siguientes; y
+I. La de lanzamiento, que se ajustará a las reglas generales que marcan los artículos siguientes; y
 
-La de juicio, cuyo procedimiento se ajustará a las disposiciones sobre el juicio ordinario.
+II. La de juicio, cuyo procedimiento se ajustará a las disposiciones sobre el juicio ordinario.
 
 ###### Artículo 923.
 
@@ -5022,17 +5022,17 @@ Para que el juicio ejecutivo tenga lugar, la acción deberá fundarse en un tít
 
 Son títulos que traen aparejada ejecución:
 
-La primera copia de una escritura pública expedida por el Juez o por el Notario ante quien se otorgó;
+I. La primera copia de una escritura pública expedida por el Juez o por el Notario ante quien se otorgó;
 
-Las ulteriores copias dadas por mandato judicial, con citación de la persona a quien interesan;
+II. Las ulteriores copias dadas por mandato judicial, con citación de la persona a quien interesan;
 
-Los documentos públicos que conforme al artículo 431 hacen prueba plena;
+III. Los documentos públicos que conforme al artículo 431 hacen prueba plena;
 
-Los documentos privados reconocidos ante la Autoridad Judicial competente, o dados por reconocidos de acuerdo con el artículo 779;
+IV. Los documentos privados reconocidos ante la Autoridad Judicial competente, o dados por reconocidos de acuerdo con el artículo 779;
 
-La confesión hecha conforme al artículo 306;
+V. La confesión hecha conforme al artículo 306;
 
-Los convenios celebrados durante el curso de un juicio, aprobados judicialmente.
+VI. Los convenios celebrados durante el curso de un juicio, aprobados judicialmente.
 
 ###### Artículo 950.
 
@@ -5046,11 +5046,11 @@ Si el título ejecutivo contiene obligaciones recíprocas, la parte que solicite
 
 La ejecución podrá despacharse:
 
-Por cantidad líquida en dinero efectivo, o que pueda liquidarse conforme al artículo 1694 del Código Civil;
+I. Por cantidad líquida en dinero efectivo, o que pueda liquidarse conforme al artículo 1694 del Código Civil;
 
-Por cantidad líquida en especie;
+II. Por cantidad líquida en especie;
 
-Por la entrega de un bien determinado.
+III. Por la entrega de un bien determinado.
 
 ###### Artículo 953.
 
@@ -5086,11 +5086,11 @@ Si el título ejecutivo contiene obligación de hacer, se observarán las reglas
 
 (F. DE E., P.O. 26 DE NOVIEMBRE DE 1980)
 
-Si el actor exige la aplicación del hecho por el obligado o por un tercero, conforme al artículo 1528 del Código Civil, el Juez, atendidas las circunstancias del mismo hecho, señalará un término prudente para que se cumpla la obligación;
+I. Si el actor exige la aplicación del hecho por el obligado o por un tercero, conforme al artículo 1528 del Código Civil, el Juez, atendidas las circunstancias del mismo hecho, señalará un término prudente para que se cumpla la obligación;
 
-Si en el contrato se estableció alguna pena, por el importe de ésta se decretará la ejecución;
+II. Si en el contrato se estableció alguna pena, por el importe de ésta se decretará la ejecución;
 
-El importe de los perjuicios será fijado por el actor a reserva de comprobarlos en el juicio.
+III. El importe de los perjuicios será fijado por el actor a reserva de comprobarlos en el juicio.
 
 ###### Artículo 961.
 
@@ -5174,11 +5174,11 @@ Si el deudor señalare bienes que no le pertenezcan, o el actor designare alguno
 
 El actor puede señalar los bienes que se han de embargar, sin sujetarse al orden establecido en el artículo 628:
 
-Si para hacerlo estuviere autorizado por el demandado en virtud de convenio expreso;
+I. Si para hacerlo estuviere autorizado por el demandado en virtud de convenio expreso;
 
-Si el demandado no presenta ningunos bienes;
+II. Si el demandado no presenta ningunos bienes;
 
-Si los bienes estuvieren en distintos lugares; en este caso pueden escoger los que estuvieren en el lugar del juicio.
+III. Si los bienes estuvieren en distintos lugares; en este caso pueden escoger los que estuvieren en el lugar del juicio.
 
 ###### Artículo 981.
 
@@ -5188,17 +5188,17 @@ Cuando la acción ejecutiva se ejercite sobre un bien determinado o en especie, 
 
 Si el bien ya no existe, son aplicables las siguientes disposiciones:
 
-Se embargarán bienes que cubran su valor, fijado por el ejecutante, y los intereses y perjuicios, como en las demás ejecuciones.
+I. Se embargarán bienes que cubran su valor, fijado por el ejecutante, y los intereses y perjuicios, como en las demás ejecuciones.
 
-El ejecutado puede oponerse a los valores fijados y rendir las pruebas que juzgue conveniente, siguiéndose el curso del juicio.
+II. El ejecutado puede oponerse a los valores fijados y rendir las pruebas que juzgue conveniente, siguiéndose el curso del juicio.
 
 ###### Artículo 983.
 
 Si el bien se halla en poder de un tercero, la acción ejecutiva no podrá ejercitarse contra éste sino en los casos siguientes:
 
-Cuando la acción sea real;
+I. Cuando la acción sea real;
 
-Cuando se haya declarado judicialmente que la enajenación por la que adquirió un tercero está en los casos de los artículos 1530 y 1757 del Código Civil, y los demás en que expresamente establezca esa responsabilidad el mismo Código.
+II. Cuando se haya declarado judicialmente que la enajenación por la que adquirió un tercero está en los casos de los artículos 1530 y 1757 del Código Civil, y los demás en que expresamente establezca esa responsabilidad el mismo Código.
 
 ##### Sección Tercera · .- Substanciación del Juicio
 
@@ -5250,11 +5250,11 @@ Las disposiciones de este capítulo son aplicables, únicamente, a las cuestione
 
 La responsabilidad civil, que comprende la reparación del daño económico y moral, y la indemnización de los perjuicios causados al ofendido, puede exigirse:
 
-Al autor o autores del delito;
+I. Al autor o autores del delito;
 
-A las personas distintas del autor o autores del delito, a quienes imponen esa obligación los artículos 1382 a 1390 del Código civil;
+II. A las personas distintas del autor o autores del delito, a quienes imponen esa obligación los artículos 1382 a 1390 del Código civil;
 
-Al Estado, en el caso del artículo 1394 del Código civil.
+III. Al Estado, en el caso del artículo 1394 del Código civil.
 
 ###### Artículo 995.
 
@@ -5304,15 +5304,15 @@ El juicio de responsabilidad civil proveniente de delito deberá continuarse ant
 
 Deberá iniciarse y seguirse el juicio de responsabilidad civil proveniente de delito, ante el Juez civil:
 
-Cuando el Ministerio Público no haya ejercitado la acción penal;
+I. Cuando el Ministerio Público no haya ejercitado la acción penal;
 
-Cuando habiendo ejercitado el Ministerio Público la acción penal, se haya desistido de ella;
+II. Cuando habiendo ejercitado el Ministerio Público la acción penal, se haya desistido de ella;
 
-Cuando se haya resuelto por sentencia el proceso en primera instancia, sin que se hubiere presentado durante la instrucción la demanda;
+III. Cuando se haya resuelto por sentencia el proceso en primera instancia, sin que se hubiere presentado durante la instrucción la demanda;
 
-Cuando se haya extinguido la acción penal por una causa que no afecte o extinga la responsabilidad civil:
+IV. Cuando se haya extinguido la acción penal por una causa que no afecte o extinga la responsabilidad civil:
 
-Cuando el proceso se haya tramitado en el procedimiento sumario establecido por los artículos 440 a 451 del Código de Procedimientos Penales.
+V. Cuando el proceso se haya tramitado en el procedimiento sumario establecido por los artículos 440 a 451 del Código de Procedimientos Penales.
 
 ###### Artículo 1007.
 
@@ -5614,27 +5614,27 @@ En los casos de concurso, necesario o voluntario, el Juez examinará la document
 
 En la misma resolución, el Juez dictará las siguientes medidas:
 
-Ordenará notificar al deudor la formación de su concurso:
+I. Ordenará notificar al deudor la formación de su concurso:
 
-personalmente o por cédula si es voluntario el concurso; y
+a) personalmente o por cédula si es voluntario el concurso; y
 
-por edictos y cédula, cuando se trate de concurso necesario.
+b) por edictos y cédula, cuando se trate de concurso necesario.
 
-Mandará hacer saber a los acreedores la formación del concurso;
+II. Mandará hacer saber a los acreedores la formación del concurso;
 
-Designará síndico provisional;
+III. Designará síndico provisional;
 
-Decretará el embargo y aseguramiento de los bienes, libros y correspondencia del deudor;
+IV. Decretará el embargo y aseguramiento de los bienes, libros y correspondencia del deudor;
 
-Mandará hacer saber a los deudores del concursado, la prohibición de hacer pagos o entregar efectos de éste, bajo el apercibimiento de segunda paga, en caso de desobediencia;
+V. Mandará hacer saber a los deudores del concursado, la prohibición de hacer pagos o entregar efectos de éste, bajo el apercibimiento de segunda paga, en caso de desobediencia;
 
-Ordenará que el concursado haga entrega de sus bienes al Síndico, bajo el apercibimiento de procederse en su contra, si ocultare alguno de ellos;
+VI. Ordenará que el concursado haga entrega de sus bienes al Síndico, bajo el apercibimiento de procederse en su contra, si ocultare alguno de ellos;
 
-Señalará un término hasta de veinte días; pero no menor de ocho, para que los acreedores presenten en el juzgado los títulos justificativos de sus créditos, con copias de los mismos;
+VII. Señalará un término hasta de veinte días; pero no menor de ocho, para que los acreedores presenten en el juzgado los títulos justificativos de sus créditos, con copias de los mismos;
 
-Señalará día y hora para la junta de rectificación y graduación de créditos, que se celebrará dentro de los veinte días siguientes al en que expire el término fijado en la fracción anterior; y
+VIII. Señalará día y hora para la junta de rectificación y graduación de créditos, que se celebrará dentro de los veinte días siguientes al en que expire el término fijado en la fracción anterior; y
 
-Mandará pedir a los jueces ante quienes se tramiten pleitos contra el concursado, los envíen para su acumulación al juicio de concurso, salvo las excepciones establecidas en el artículo 1084.
+IX. Mandará pedir a los jueces ante quienes se tramiten pleitos contra el concursado, los envíen para su acumulación al juicio de concurso, salvo las excepciones establecidas en el artículo 1084.
 
 ###### Artículo 1080.
 
@@ -5656,13 +5656,13 @@ El día y horas señalados para la junta, a que se refiere en la fracción VIII 
 
 No se acumularán al concurso:
 
-Los juicios hipotecarios en trámite y los que se promuevan después;
+a) Los juicios hipotecarios en trámite y los que se promuevan después;
 
-Los juicios que procedan de créditos prendarios;
+b) Los juicios que procedan de créditos prendarios;
 
-Los juicios que no se refieran a negocios patrimoniales;
+c) Los juicios que no se refieran a negocios patrimoniales;
 
-Los juicios relativos exclusivamente a bienes o derechos cuya administración o posesión conserve el concursado.
+d) Los juicios relativos exclusivamente a bienes o derechos cuya administración o posesión conserve el concursado.
 
 ###### Artículo 1085.
 
@@ -5676,15 +5676,15 @@ Los concursos de las sociedades civiles determinan que los socios, que respondan
 
 La declaración de concurso produce, además, los siguientes efectos:
 
-Incapacita al deudor para seguir administrando sus bienes, así como para cualquiera otra administración que por la ley le corresponda;
+I. Incapacita al deudor para seguir administrando sus bienes, así como para cualquiera otra administración que por la ley le corresponda;
 
-Hace que dejen de devengar intereses las deudas del concursado, salvo los créditos hipotecarios y prendarios hasta donde alcance el valor de los bienes que lo garantiese.
+II. Hace que dejen de devengar intereses las deudas del concursado, salvo los créditos hipotecarios y prendarios hasta donde alcance el valor de los bienes que lo garantiese.
 
-Impone al deudor las siguientes obligaciones:
+III. Impone al deudor las siguientes obligaciones:
 
-De entregar todos los bienes de su propiedad, excepto los que conforme a la ley sean inalienables o no embargables; y
+a) De entregar todos los bienes de su propiedad, excepto los que conforme a la ley sean inalienables o no embargables; y
 
-De presentar, dentro de los cinco días de la notificación del auto que declaró el concurso necesario, un estudio detallado de su activo y de su pasivo, con nombres y domicilios de los acreedores y deudores, e indicación de si estos créditos son privilegiados.
+b) De presentar, dentro de los cinco días de la notificación del auto que declaró el concurso necesario, un estudio detallado de su activo y de su pasivo, con nombres y domicilios de los acreedores y deudores, e indicación de si estos créditos son privilegiados.
 
 ###### Artículo 1088.
 
@@ -5744,21 +5744,21 @@ En la junta de acreedores, éstos pueden nombrar Síndico definitivo.
 
 La junta de acreedores será presidida por el Juez, y en ella se aplicarán las siguientes reglas:
 
-El Síndico exhibirá:
+I. El Síndico exhibirá:
 
-Un inventario completo de los bienes del deudor susceptibles de embargo, con indicación de sus valores;
+a) Un inventario completo de los bienes del deudor susceptibles de embargo, con indicación de sus valores;
 
-Un balance practicado hasta el día anterior que muestre el pasivo y el activo del concursado.
+b) Un balance practicado hasta el día anterior que muestre el pasivo y el activo del concursado.
 
-Se procederá al examen de los créditos, pudiéndose leer los documentos que señalen los interesados, así como el informe que respecto a cada crédito debe rendir el Síndico;
+II. Se procederá al examen de los créditos, pudiéndose leer los documentos que señalen los interesados, así como el informe que respecto a cada crédito debe rendir el Síndico;
 
-Se examinará el proyecto de graduación y rectificación de créditos formulado por el Síndico;
+III. Se examinará el proyecto de graduación y rectificación de créditos formulado por el Síndico;
 
-Los créditos no objetados se tendrán por buenos;
+IV. Los créditos no objetados se tendrán por buenos;
 
-Las objeciones a los créditos se ventilarán por cuerda separada en la que se decidirá sobre su legitimidad;
+V. Las objeciones a los créditos se ventilarán por cuerda separada en la que se decidirá sobre su legitimidad;
 
-El deudor puede celebrar con sus acreedores los convenios que estimen oportunos.
+VI. El deudor puede celebrar con sus acreedores los convenios que estimen oportunos.
 
 ###### Artículo 1102.
 
@@ -5898,9 +5898,9 @@ El deudor tiene derecho a alimentos.
 
 El concursado quedará rehabilitado:
 
-Cuando hubiere celebrado convenio con sus acreedores;
+I. Cuando hubiere celebrado convenio con sus acreedores;
 
-Cuando se pague íntegramente a los acreedores.
+II. Cuando se pague íntegramente a los acreedores.
 
 ###### Artículo 1135.
 
@@ -5936,23 +5936,23 @@ Puede celebrarse el convenio antes de que haya juicio, durante éste, y después
 
 El convenio sobre el procedimiento debe contener:
 
-Los nombres de los otorgantes;
+I. Los nombres de los otorgantes;
 
-Su capacidad para obligarse;
+II. Su capacidad para obligarse;
 
-El carácter con que contraen;
+III. El carácter con que contraen;
 
-Su domicilio;
+IV. Su domicilio;
 
-El negocio o negocios en que se ha de observar el procedimiento convenido;
+V. El negocio o negocios en que se ha de observar el procedimiento convenido;
 
-La substanciación que debe observarse;
+VI. La substanciación que debe observarse;
 
-Los medios de prueba que renuncien los interesados, cuando convengan en excluir alguno de los que la ley permite;
+VII. Los medios de prueba que renuncien los interesados, cuando convengan en excluir alguno de los que la ley permite;
 
-Los recursos legales que renuncien, cuando convengan en que no sea admisible alguno de los que concede la ley;
+VIII. Los recursos legales que renuncien, cuando convengan en que no sea admisible alguno de los que concede la ley;
 
-El Juez que debe conocer del litigio para el cual se conviene el procedimiento.
+IX. El Juez que debe conocer del litigio para el cual se conviene el procedimiento.
 
 ###### Artículo 1143.
 
@@ -5970,11 +5970,11 @@ Las obligaciones que se contraen sobre procedimiento convencional no obligan a l
 
 No se puede estipular el procedimiento convencional:
 
-En los negocios concernientes al estado civil de las personas;
+I. En los negocios concernientes al estado civil de las personas;
 
-En los relativos al derecho de percibir alimentos;
+II. En los relativos al derecho de percibir alimentos;
 
-En aquéllos en que deba ser oído el Ministerio Público.
+III. En aquéllos en que deba ser oído el Ministerio Público.
 
 ###### Artículo 1147.
 
@@ -5988,11 +5988,11 @@ En el procedimiento convencional siempre deberá haber demanda y contestación; 
 
 No es permitido a las partes:
 
-Señalar como pruebas admisibles aquéllas que no lo sean conforme a las leyes;
+I. Señalar como pruebas admisibles aquéllas que no lo sean conforme a las leyes;
 
-Disminuir los términos que las leyes conceden a los Jueces y Tribunales para pronunciar sus resoluciones;
+II. Disminuir los términos que las leyes conceden a los Jueces y Tribunales para pronunciar sus resoluciones;
 
-Convenir en que el negocio tenga más recursos o diferentes recursos de los que las leyes establecen conforme a su naturaleza.
+III. Convenir en que el negocio tenga más recursos o diferentes recursos de los que las leyes establecen conforme a su naturaleza.
 
 ###### Artículo 1150.
 
@@ -6018,13 +6018,13 @@ Ninguna renuncia sobre cualquier punto del procedimiento es válida, sino se hac
 
 Es Juez competente para conocer de los juicios hereditarios, haya o no testamento:
 
-El del lugar del último domicilio del autor de la herencia;
+I. El del lugar del último domicilio del autor de la herencia;
 
-A falta de domicilio fijo, el del lugar donde estuvieren situados los bienes raíces que formen la herencia;
+II. A falta de domicilio fijo, el del lugar donde estuvieren situados los bienes raíces que formen la herencia;
 
-Si hubiere bienes raíces en diversos lugares, el de aquél en que se halle la mayor parte de ellos, calculada por el pago de mayor suma de contribuciones directas;
+III. Si hubiere bienes raíces en diversos lugares, el de aquél en que se halle la mayor parte de ellos, calculada por el pago de mayor suma de contribuciones directas;
 
-A falta de domicilio y de bienes raíces, el del lugar donde hubiere fallecido el autor de la herencia.
+IV. A falta de domicilio y de bienes raíces, el del lugar donde hubiere fallecido el autor de la herencia.
 
 ###### Artículo 1155.
 
@@ -6032,23 +6032,23 @@ A falta de domicilio y de bienes raíces, el del lugar donde hubiere fallecido e
 
 Inmediatamente después de la muerte del autor de la herencia, mientras se presenten los interesados, y sin perjuicio de lo prevenido en el artículo 70, fracción XIX, del Código civil, el Juez dictará, con audiencia del Ministerio Público, las providencias necesarias para asegurar los bienes, aun el nombramiento de un interventor:
 
-Si el difunto no era conocido o estaba de transeúnte en el lugar;
+I. Si el difunto no era conocido o estaba de transeúnte en el lugar;
 
-Cuando haya menores interesados;
+II. Cuando haya menores interesados;
 
-Cuando haya peligro de que se oculten o dilapiden los bienes.
+III. Cuando haya peligro de que se oculten o dilapiden los bienes.
 
 ###### Artículo 1156.
 
 El interventor que se nombre conforme al artículo anterior, deberá tener los requisitos siguientes:
 
-Ser mayor de edad;
+I. Ser mayor de edad;
 
-Ser de notoria buena conducta;
+II. Ser de notoria buena conducta;
 
-Estar domiciliado en el lugar en donde se abra la sucesión;
+III. Estar domiciliado en el lugar en donde se abra la sucesión;
 
-Tener bienes con que asegurar su manejo y el resultado de su administración; o a falta de ellos, dar fianza, conforme al artículo 644.
+IV. Tener bienes con que asegurar su manejo y el resultado de su administración; o a falta de ellos, dar fianza, conforme al artículo 644.
 
 ###### Artículo 1157.
 
@@ -6098,15 +6098,15 @@ Las reglas que los testadores hayan establecido para el inventario, avalúo, liq
 
 El juicio sucesorio por testamentaria, cuando todos los herederos sean mayores de edad, menores emancipados o personas jurídicas, se podrá tramitar mediante procedimiento especial ante Notario Público observando lo que establece el presente artículo y demás disposiciones aplicables a este caso:
 
-En las testamentarias, el albacea, si lo hubiere, los herederos o en su caso los legatarios instituidos, exhibirán al Notario Público copia certificada del acta de defunción del de cujus, un testimonio del testamento haciendo constar el reconocimiento de la validez de éste y de sus derechos hereditarios, la aceptación de la herencia o legado, la aceptación al cargo del albacea que fue instituido por el de cujus y que va a proceder a formar el inventario de los bienes de la herencia;
+I. En las testamentarias, el albacea, si lo hubiere, los herederos o en su caso los legatarios instituidos, exhibirán al Notario Público copia certificada del acta de defunción del de cujus, un testimonio del testamento haciendo constar el reconocimiento de la validez de éste y de sus derechos hereditarios, la aceptación de la herencia o legado, la aceptación al cargo del albacea que fue instituido por el de cujus y que va a proceder a formar el inventario de los bienes de la herencia;
 
-El Notario Público, mediante dos publicaciones hechas en el Periódico Oficial y en un diario de mayor circulación en el Estado que se efectuarán dentro del término de treinta días, dará a conocer las declaraciones formuladas por los herederos o legatarios, pidiendo informe al Director de Notarias y Registros Públicos del Estado sobre la existencia de testamento formulado por el de cujus que sea distinto al presentado por los herederos o legatarios;
+II. El Notario Público, mediante dos publicaciones hechas en el Periódico Oficial y en un diario de mayor circulación en el Estado que se efectuarán dentro del término de treinta días, dará a conocer las declaraciones formuladas por los herederos o legatarios, pidiendo informe al Director de Notarias y Registros Públicos del Estado sobre la existencia de testamento formulado por el de cujus que sea distinto al presentado por los herederos o legatarios;
 
-Realizado el inventario por el albacea y encontrándose conformes con él, los herederos y legatarios, lo presentarán para su protocolización compareciendo ante el Notario Público para la firma del acta correspondiente;
+III. Realizado el inventario por el albacea y encontrándose conformes con él, los herederos y legatarios, lo presentarán para su protocolización compareciendo ante el Notario Público para la firma del acta correspondiente;
 
-La partición y adjudicación de bienes se hará conforme lo haya prevenido el testador y a falta de ello, conforme lo convengan los herederos, y
+IV. La partición y adjudicación de bienes se hará conforme lo haya prevenido el testador y a falta de ello, conforme lo convengan los herederos, y
 
-Si durante la substanciación del procedimiento especial existiera controversia, el Notario Público suspenderá su intervención y remitirá todo lo actuado al Tribunal Superior de Justicia del Estado, para que éste lo turne al Juzgado competente para conocer del asunto o en su caso al juez de origen que lo requiera.
+V. Si durante la substanciación del procedimiento especial existiera controversia, el Notario Público suspenderá su intervención y remitirá todo lo actuado al Tribunal Superior de Justicia del Estado, para que éste lo turne al Juzgado competente para conocer del asunto o en su caso al juez de origen que lo requiera.
 
 ###### Artículo 1166 Ter.
 
@@ -6114,15 +6114,15 @@ Si durante la substanciación del procedimiento especial existiera controversia,
 
 Tratándose de sucesiones intestamentarias, éstas se podrán tramitar en procedimiento especial ante Notario Publico, conforme lo dispone el presente artículo y demás disposiciones aplicables a este caso:
 
-(DEROGADA, P.O. 17 DE SEPTIEMBRE DE 2009)
+I. (DEROGADA, P.O. 17 DE SEPTIEMBRE DE 2009)
 
-(DEROGADA, P.O. 17 DE SEPTIEMBRE DE 2009)
+II. (DEROGADA, P.O. 17 DE SEPTIEMBRE DE 2009)
 
-(DEROGADA, P.O. 17 DE SEPTIEMBRE DE 2009)
+III. (DEROGADA, P.O. 17 DE SEPTIEMBRE DE 2009)
 
 *REFORMADA, P.O. 17 DE SEPTIEMBRE DE 2009*
 
-Si durante la sustanciación del procedimiento especial surgiere controversia entre los interesados, el Notario se excusará de seguir conociendo de dicho procedimiento, remitiendo todo lo actuado al Tribunal Superior de Justicia del Estado para que éste lo turne al Juzgado competente para conocer del asunto, o, en su caso, al juez competente que lo requiera.
+IV. Si durante la sustanciación del procedimiento especial surgiere controversia entre los interesados, el Notario se excusará de seguir conociendo de dicho procedimiento, remitiendo todo lo actuado al Tribunal Superior de Justicia del Estado para que éste lo turne al Juzgado competente para conocer del asunto, o, en su caso, al juez competente que lo requiera.
 
 ###### Artículo 1166 Quater.
 
@@ -6138,57 +6138,57 @@ En todo juicio hereditario se formarán cuatro secciones, compuestas de los cuad
 
 La primera sección se llamará "de sucesión", y contendrá, en sus respectivos casos:
 
-El testamento o el testimonio de su protocolización;
+I. El testamento o el testimonio de su protocolización;
 
-La denuncia del intestado;
+II. La denuncia del intestado;
 
-Las citaciones de los herederos y la convocación de los que se crean con derecho a la herencia;
+III. Las citaciones de los herederos y la convocación de los que se crean con derecho a la herencia;
 
-Las actas de las juntas relativas a nombramiento y remoción de albaceas, declaración de herederos, albaceas o interventores, y el reconocimiento de derechos hereditarios;
+IV. Las actas de las juntas relativas a nombramiento y remoción de albaceas, declaración de herederos, albaceas o interventores, y el reconocimiento de derechos hereditarios;
 
-Los incidentes que se promuevan sobre nombramiento de tutores;
+V. Los incidentes que se promuevan sobre nombramiento de tutores;
 
-Testimonio de las sentencias que se pronuncien sobre validez del testamento, capacidad legal para heredar, preferencia de derechos y calidad de herederos.
+VI. Testimonio de las sentencias que se pronuncien sobre validez del testamento, capacidad legal para heredar, preferencia de derechos y calidad de herederos.
 
 ###### Artículo 1169.
 
 La segunda sección se llamará "de inventarios", y contendrá, en sus casos:
 
-La solicitud en que se pida la licencia para formación de inventarios, si no estuviere ya concedida, o el escrito acompañando éstos;
+I. La solicitud en que se pida la licencia para formación de inventarios, si no estuviere ya concedida, o el escrito acompañando éstos;
 
-Los inventarios provisionales y los definitivos;
+II. Los inventarios provisionales y los definitivos;
 
-Los avalúos;
+III. Los avalúos;
 
-Los incidentes y las resoluciones relativas a los mismos;
+IV. Los incidentes y las resoluciones relativas a los mismos;
 
-El auto aprobatorio del inventario y avalúo.
+V. El auto aprobatorio del inventario y avalúo.
 
 ###### Artículo 1170.
 
 La tercera sección se llamará "de administración", y contendrá:
 
-Todo lo relativo a la administración, tanto de los interventores, como de los albaceas;
+I. Todo lo relativo a la administración, tanto de los interventores, como de los albaceas;
 
-Las cuentas, su glosa y calificación;
+II. Las cuentas, su glosa y calificación;
 
-Los comprobantes de pago de las contribuciones y cargas hereditarias que se causen;
+III. Los comprobantes de pago de las contribuciones y cargas hereditarias que se causen;
 
-La resolución o resoluciones que aprueben las cuentas.
+IV. La resolución o resoluciones que aprueben las cuentas.
 
 ###### Artículo 1171.
 
 La cuarta sección se llamará "de partición", y contendrá:
 
-El proyecto de partición;
+I. El proyecto de partición;
 
-Los incidentes que sobre él se promuevan;
+II. Los incidentes que sobre él se promuevan;
 
-Los arreglos relativos;
+III. Los arreglos relativos;
 
-Las sentencias;
+IV. Las sentencias;
 
-La aplicación de los bienes.
+V. La aplicación de los bienes.
 
 ###### Artículo 1172.
 
@@ -6228,13 +6228,13 @@ Cumplidos los requisitos expresados en los artículos anteriores, el Juez radica
 
 Puede promover el juicio:
 
-Cualquier heredero o el albacea nombrado en el testamento;
+I. Cualquier heredero o el albacea nombrado en el testamento;
 
-El cónyuge;
+II. El cónyuge;
 
-El partícipe o legatario de parte alícuota;
+III. El partícipe o legatario de parte alícuota;
 
-Cualquiera de los acreedores del autor de la herencia.
+IV. Cualquiera de los acreedores del autor de la herencia.
 
 ###### Artículo 1181.
 
@@ -6404,13 +6404,13 @@ Si los bienes se hallaren repartidos o ubicados a grandes distancias, o si por l
 
 El inventario se formará con intervención del Ministerio Público y del Secretario del Juzgado, en los casos siguientes:
 
-Si la mayoría de los herederos o legatarios lo exige;
+I. Si la mayoría de los herederos o legatarios lo exige;
 
-Si los acreedores hereditarios piden separación de patrimonio, conforme a los artículos 1832 y 1833 del Código civil;
+II. Si los acreedores hereditarios piden separación de patrimonio, conforme a los artículos 1832 y 1833 del Código civil;
 
-En el caso del artículo 1161;
+III. En el caso del artículo 1161;
 
-Siempre que un Establecimiento Publico tenga interés en la herencia como heredero o legatario.
+IV. Siempre que un Establecimiento Publico tenga interés en la herencia como heredero o legatario.
 
 ###### Artículo 1221.
 
@@ -6420,13 +6420,13 @@ El Juez podrá concurrir a la formación del inventario, si lo estima necesario.
 
 Para la formación del inventario serán citados:
 
-Los herederos;
+I. Los herederos;
 
-El cónyuge que sobreviva;
+II. El cónyuge que sobreviva;
 
-Los legatarios y acreedores del difunto;
+III. Los legatarios y acreedores del difunto;
 
-El Ministerio Público, cuando conforme a la Ley, tenga que ejercer sus funciones.
+IV. El Ministerio Público, cuando conforme a la Ley, tenga que ejercer sus funciones.
 
 ###### Artículo 1223.
 
@@ -6438,25 +6438,25 @@ La falta de concurrencia de las personas citadas en el artículo anterior, no im
 
 En la formación de los inventarios se observará el orden siguiente:
 
-Dinero efectivo;
+I. Dinero efectivo;
 
-Alhajas;
+II. Alhajas;
 
-Efectos de comercio o industria;
+III. Efectos de comercio o industria;
 
-Semovientes;
+IV. Semovientes;
 
-Frutos;
+V. Frutos;
 
-Bienes muebles;
+VI. Bienes muebles;
 
-Bienes raíces;
+VII. Bienes raíces;
 
-Créditos activos y pasivos;
+VIII. Créditos activos y pasivos;
 
-Los documentos, escrituras y papeles de importancia que se encuentren;
+IX. Los documentos, escrituras y papeles de importancia que se encuentren;
 
-Los bienes que señala el artículo 1230.
+X. Los bienes que señala el artículo 1230.
 
 ###### Artículo 1225.
 
@@ -6570,11 +6570,11 @@ El avalúo se hará al mismo tiempo que el inventario. El albacea, al promover l
 
 Para los efectos del artículo anterior, se reputan interesados:
 
-El cónyuge supérstite;
+I. El cónyuge supérstite;
 
-Los demás herederos;
+II. Los demás herederos;
 
-El legatario o los legatarios de parte alícuota.
+III. El legatario o los legatarios de parte alícuota.
 
 ###### Artículo 1252.
 
@@ -6640,9 +6640,9 @@ Ejecutoriados que sean los pleitos sobre inclusión de bienes en los inventarios
 
 A los avalúos sólo puede hacerse oposición por dos causas:
 
-Por error en la cosa objeto del avalúo o en sus condiciones y circunstancias esenciales;
+I. Por error en la cosa objeto del avalúo o en sus condiciones y circunstancias esenciales;
 
-Por cohecho de los peritos o inteligencias fraudulentas entre ellos y alguno de los interesados para aumentar o disminuir el valor de cualesquiera bienes.
+II. Por cohecho de los peritos o inteligencias fraudulentas entre ellos y alguno de los interesados para aumentar o disminuir el valor de cualesquiera bienes.
 
 #### Capítulo VI · Administración de la herencia
 
@@ -6756,11 +6756,11 @@ Sea quien fuere el administrador de los bienes, se cumplirán exactamente las di
 
 Durante la sustanciación del juicio hereditario no se podrán enajenar los bienes inventariados, sino en los casos previstos en el artículo 3042 del Código civil y en los siguientes:
 
-Cuando los bienes puedan deteriorarse;
+I. Cuando los bienes puedan deteriorarse;
 
-Cuando sean de difícil y costosa conservación;
+II. Cuando sean de difícil y costosa conservación;
 
-Cuando para la enajenación de los frutos, se presenten condiciones ventajosas.
+III. Cuando para la enajenación de los frutos, se presenten condiciones ventajosas.
 
 ###### Artículo 1294.
 
@@ -6774,11 +6774,11 @@ Los albaceas definitivos tendrán obligación de rendir cuentas de su administra
 
 El albacea definitivo será removido a petición de parte:
 
-Cuando dentro de los diez días siguientes, a cada uno de los plazos a que se refiere el artículo anterior, no presentare la cuenta de su administración;
+I. Cuando dentro de los diez días siguientes, a cada uno de los plazos a que se refiere el artículo anterior, no presentare la cuenta de su administración;
 
-Cuando no cumpliere con los deberes que el artículo 2991 del Código civil impone al albacea general; y
+II. Cuando no cumpliere con los deberes que el artículo 2991 del Código civil impone al albacea general; y
 
-Cuando no acreditare haber depositado las cantidades que recibió en virtud de su encargo, deducidas las que deben quedar en su poder para los gastos de administración.
+III. Cuando no acreditare haber depositado las cantidades que recibió en virtud de su encargo, deducidas las que deben quedar en su poder para los gastos de administración.
 
 ###### Artículo 1297.
 
@@ -6906,11 +6906,11 @@ El contador separará en primer lugar la parte que corresponde al cónyuge que s
 
 El proyecto de partición se sujetará a las reglas siguientes:
 
-Si el testador hizo designación de partes, el contador la observará estrictamente, anotando el exceso o defecto del precio del bien designado, respecto del bien legado o de la porción del heredero;
+I. Si el testador hizo designación de partes, el contador la observará estrictamente, anotando el exceso o defecto del precio del bien designado, respecto del bien legado o de la porción del heredero;
 
-Si no hay designación de parte en bien determinado, se incluirán en cada porción bienes de la misma especie, en cuanto fuere posible;
+II. Si no hay designación de parte en bien determinado, se incluirán en cada porción bienes de la misma especie, en cuanto fuere posible;
 
-Si los inmuebles de la herencia reportan gravámenes, se especificarán, indicándose el modo de redimirlos o de dividirlos entre los herederos.
+III. Si los inmuebles de la herencia reportan gravámenes, se especificarán, indicándose el modo de redimirlos o de dividirlos entre los herederos.
 
 ###### Artículo 1327.
 
@@ -7046,17 +7046,17 @@ A cada uno de los herederos o legatarios, si lo solicita, se expedirá copia de 
 
 La copia o testimonio de la partición deberá contener:
 
-El nombre y apellido de todos los herederos y legatarios;
+I. El nombre y apellido de todos los herederos y legatarios;
 
-Los nombres, extensión y linderos de los predios adjudicados, expresándose la parte que cada heredero adjudicatario tenga obligación de devolver, si el precio del bien excede de su porción hereditaria, o lo que deba recibir si falta;
+II. Los nombres, extensión y linderos de los predios adjudicados, expresándose la parte que cada heredero adjudicatario tenga obligación de devolver, si el precio del bien excede de su porción hereditaria, o lo que deba recibir si falta;
 
-La garantía especial que para la devolución del exceso constituya el heredero en el caso de la fracción que precede;
+III. La garantía especial que para la devolución del exceso constituya el heredero en el caso de la fracción que precede;
 
-La enumeración de los muebles o cantidades repartidas;
+IV. La enumeración de los muebles o cantidades repartidas;
 
-Noticia de la entrega de los títulos de las propiedades adjudicadas o repartidas;
+V. Noticia de la entrega de los títulos de las propiedades adjudicadas o repartidas;
 
-Expresión de las cantidades que algún heredero quede reconociendo a otro, y de la garantía que se haya constituido.
+VI. Expresión de las cantidades que algún heredero quede reconociendo a otro, y de la garantía que se haya constituido.
 
 ###### Artículo 1360.
 
@@ -7104,11 +7104,11 @@ A instancia de parte podrá elevarse a escritura pública el testamento privado,
 
 Son partes para los efectos del artículo anterior:
 
-El que tuviere interés en el testamento;
+I. El que tuviere interés en el testamento;
 
-El que hubiere recibido en él, cualquier encargo del testador;
+II. El que hubiere recibido en él, cualquier encargo del testador;
 
-El que, con arreglo a las leyes, pueda representar sin poder a cualquiera de los que se encuentren en los casos que expresan las dos fracciones anteriores.
+III. El que, con arreglo a las leyes, pueda representar sin poder a cualquiera de los que se encuentren en los casos que expresan las dos fracciones anteriores.
 
 ###### Artículo 1371.
 
@@ -7242,11 +7242,11 @@ En la decisión de las cuestiones comprendidas en este Libro, el Juez tomará en
 
 En los juicios que versen sobre incumplimiento de esponsales puede exigirse:
 
-El pago de los gastos que hubiere hecho el actor con motivo del matrimonio proyectado;
+I. El pago de los gastos que hubiere hecho el actor con motivo del matrimonio proyectado;
 
-La devolución de los bienes que se hubieren donado por tal motivo; y
+II. La devolución de los bienes que se hubieren donado por tal motivo; y
 
-La indemnización del daño moral causado.
+III. La indemnización del daño moral causado.
 
 ###### Artículo 1397.
 
@@ -7326,35 +7326,35 @@ Celebrada la audiencia a que se refiere el artículo anterior, el Juez resolver�
 
 Se aplicarán las disposiciones de este Capítulo cuando surja alguna diferencia entre los cónyuges sobre:
 
-Las cuestiones que deben decidir de común acuerdo, a que se refieren los artículos 56 y 70, fracción XI del Código civil;
+I. Las cuestiones que deben decidir de común acuerdo, a que se refieren los artículos 56 y 70, fracción XI del Código civil;
 
-Oposición para que uno de ellos desempeñe una actividad remunerada; y
+II. Oposición para que uno de ellos desempeñe una actividad remunerada; y
 
 *ADICIONADA, P.O. 20 DE MAYO DE 2004*
 
-Actos u omisiones que constituyan violencia familiar; y
+III. Actos u omisiones que constituyan violencia familiar; y
 
 *REFORMADO, P.O. 20 DE MAYO DE 2004*
 
-Cualquier otra relativa a cuestiones económicas, matrimoniales y familiares.
+IV. Cualquier otra relativa a cuestiones económicas, matrimoniales y familiares.
 
 ###### Artículo 1414.
 
 En el caso del artículo anterior, son aplicables las siguientes disposiciones:
 
-Recibida la petición de uno de los cónyuges, el Juez citará a ambos a una audiencia en la que los oirá y procurará avenirlos.
+I. Recibida la petición de uno de los cónyuges, el Juez citará a ambos a una audiencia en la que los oirá y procurará avenirlos.
 
-Podrá recibir las pruebas que ofrezcan los cónyuges.
+II. Podrá recibir las pruebas que ofrezcan los cónyuges.
 
-Independientemente de las pruebas ofrecidas por las partes, puede el Juez decretar los medios de investigación que estime oportunos.
+III. Independientemente de las pruebas ofrecidas por las partes, puede el Juez decretar los medios de investigación que estime oportunos.
 
 *REFORMADA, P.O. 20 DE MAYO DE 2004*
 
-El Juez resolverá lo que fuese más conveniente a los hijos menores si los hubiere, o para ambos consortes en caso contrario; y
+IV. El Juez resolverá lo que fuese más conveniente a los hijos menores si los hubiere, o para ambos consortes en caso contrario; y
 
 *ADICIONADA, P.O. 20 DE MAYO DE 2004*
 
-El Juez, en caso de violencia familiar, ordenará el tratamiento de ambos cónyuges ante las instituciones que designe el Organismo Público Descentralizado denominado Desarrollo Integral de la Familia.
+V. El Juez, en caso de violencia familiar, ordenará el tratamiento de ambos cónyuges ante las instituciones que designe el Organismo Público Descentralizado denominado Desarrollo Integral de la Familia.
 
 #### Capítulo VII · Autorización a los cónyuges para la realización de determinados actos
 
@@ -7506,11 +7506,11 @@ Los alimentos provisionales podrán solicitarse por escrito o por comparecencia,
 
 Para decretar alimentos provisionales a favor de quien tenga derecho de exigirlos se necesita:
 
-Que se acredite cumplidamente el título en cuya virtud se piden;
+I. Que se acredite cumplidamente el título en cuya virtud se piden;
 
-Que se justifique la posibilidad económica del demandado;
+II. Que se justifique la posibilidad económica del demandado;
 
-Que se justifique la necesidad que haya de los alimentos.
+III. Que se justifique la necesidad que haya de los alimentos.
 
 ###### Artículo 1447.
 
@@ -7636,13 +7636,13 @@ El divorcio voluntario se tramitará conforme a lo dispuesto por el Código civi
 
 En la demanda de divorcio incausado se acompañará lo siguiente:
 
-Acta de matrimonio.
+I. Acta de matrimonio.
 
-Actas de nacimientos del solicitante y de los hijos menores.
+II. Actas de nacimientos del solicitante y de los hijos menores.
 
-Las pruebas que sean necesarias para justificar la solicitud de medidas provisionales o urgentes y en su caso la manifestación bajo protesta de decir verdad de los hechos por los cuales solicita dichas medidas.
+III. Las pruebas que sean necesarias para justificar la solicitud de medidas provisionales o urgentes y en su caso la manifestación bajo protesta de decir verdad de los hechos por los cuales solicita dichas medidas.
 
-La Propuesta de convenio de divorcio, deberá contener los requisitos previstos en el artículo 116 del Código Civil:
+IV. La Propuesta de convenio de divorcio, deberá contener los requisitos previstos en el artículo 116 del Código Civil:
 
 ###### Artículo 1465 Bis.
 
@@ -7650,17 +7650,17 @@ La Propuesta de convenio de divorcio, deberá contener los requisitos previstos 
 
 El divorcio se tramitará de acuerdo con las reglas siguientes:
 
-El juez, recibida la demanda de divorcio, examinará si satisface los requisitos de los artículos 123 y 125 del Código Civil; así como lo relativo al artículo anterior, en caso de no ser así, el Juez prevendrá al promovente para que subsane las deficiencias en el plazo de tres días contados al día siguiente al de la notificación, en caso de no cumplir con el requerimiento el promovente, la demanda se tendrá por no interpuesta.
+I. El juez, recibida la demanda de divorcio, examinará si satisface los requisitos de los artículos 123 y 125 del Código Civil; así como lo relativo al artículo anterior, en caso de no ser así, el Juez prevendrá al promovente para que subsane las deficiencias en el plazo de tres días contados al día siguiente al de la notificación, en caso de no cumplir con el requerimiento el promovente, la demanda se tendrá por no interpuesta.
 
-Una vez satisfechos los requisitos de ley, admitirá a trámite la solicitud y emplazará al cónyuge que no pidió el divorcio, haciéndole saber los términos de la misma. De igual manera se le concederá el plazo de diez días a fin de que manifieste su conformidad con el convenio exhibido o, en su caso, presente su contrapropuesta, en la que expondrá los hechos en que la funde y deberá ofrecer las pruebas respectivas relacionadas con la misma.
+II. Una vez satisfechos los requisitos de ley, admitirá a trámite la solicitud y emplazará al cónyuge que no pidió el divorcio, haciéndole saber los términos de la misma. De igual manera se le concederá el plazo de diez días a fin de que manifieste su conformidad con el convenio exhibido o, en su caso, presente su contrapropuesta, en la que expondrá los hechos en que la funde y deberá ofrecer las pruebas respectivas relacionadas con la misma.
 
 En el mismo auto dará vista al Ministerio Público para su intervención de acuerdo a sus atribuciones.
 
-En el proveído inicial, el juzgador decretará las medidas provisionales que fueren procedentes.
+III. En el proveído inicial, el juzgador decretará las medidas provisionales que fueren procedentes.
 
-El juez decretará el divorcio mediante resolución una vez desahogadas las vistas anteriores o cuando haya transcurrido el plazo para ello.
+IV. El juez decretará el divorcio mediante resolución una vez desahogadas las vistas anteriores o cuando haya transcurrido el plazo para ello.
 
-En el caso de que ambos cónyuges lleguen a un acuerdo total o parcial respecto del convenio señalado en el artículo 116 del Código Civil o que no se hubiere suscitado controversia respecto de su contenido, y éste no contravenga ninguna disposición legal y que no se afecte el interés superior de los menores, el juez aprobará lo conducente en la misma resolución de divorcio.
+V. En el caso de que ambos cónyuges lleguen a un acuerdo total o parcial respecto del convenio señalado en el artículo 116 del Código Civil o que no se hubiere suscitado controversia respecto de su contenido, y éste no contravenga ninguna disposición legal y que no se afecte el interés superior de los menores, el juez aprobará lo conducente en la misma resolución de divorcio.
 
 De no haber acuerdo, luego de decretar el divorcio el juez, de oficio, correrá traslado personal al solicitante con la contrapropuesta, la expresión de los hechos en que se funda y las pruebas ofrecidas, por un plazo de nueve días para que manifieste lo que a su interés convenga y ofrezca las pruebas de su intención.
 
@@ -7670,11 +7670,11 @@ Desahogadas las vistas correspondientes o transcurrido el plazo de ley para ello
 
 El juicio continuará conforme a las reglas del juicio ordinario civil, tomando en consideración las especiales que rigen a los procedimientos del orden familiar.
 
-Sin perjuicio de decretar el divorcio en los términos de la fracción anterior, si de las vistas a que se refiere la fracción II de este artículo aparecieren cuestiones relativas a los presupuestos procesales, se dará vista al solicitante con las mismas por el plazo de tres días, siguiendo las reglas de los incidentes.
+VI. Sin perjuicio de decretar el divorcio en los términos de la fracción anterior, si de las vistas a que se refiere la fracción II de este artículo aparecieren cuestiones relativas a los presupuestos procesales, se dará vista al solicitante con las mismas por el plazo de tres días, siguiendo las reglas de los incidentes.
 
-El acuerdo de las partes, su allanamiento o rebeldía no vincula al juzgador respecto de los términos del convenio o su contrapropuesta.
+VII. El acuerdo de las partes, su allanamiento o rebeldía no vincula al juzgador respecto de los términos del convenio o su contrapropuesta.
 
-Se notificará personalmente la resolución que decrete el divorcio.
+VIII. Se notificará personalmente la resolución que decrete el divorcio.
 
 ###### Artículo 1465 Ter.
 
@@ -7766,15 +7766,15 @@ El extracto de la demanda se publicará también, durante diez días, en la Ofic
 
 La declaración de estado de minoridad puede pedirse:
 
-Por el mismo menor, si tiene más de catorce años cumplidos;
+I. Por el mismo menor, si tiene más de catorce años cumplidos;
 
-Por su cónyuge;
+II. Por su cónyuge;
 
-Por sus presuntos herederos legítimos;
+III. Por sus presuntos herederos legítimos;
 
-Por el albacea;
+IV. Por el albacea;
 
-Por el Ministerio Público.
+V. Por el Ministerio Público.
 
 ###### Artículo 1476.
 
@@ -7790,27 +7790,27 @@ La declaración de estado de los menores emancipados se hará en vista de las ac
 
 Podrán pedir la declaración de interdicción de las personas comprendidas en las fracciones II a IV del artículo 293 del Código civil:
 
-El cónyuge;
+I. El cónyuge;
 
-Los presuntos herederos legítimos;
+II. Los presuntos herederos legítimos;
 
-El albacea de la sucesión en la que sea heredero la persona de cuya incapacidad se trate;
+III. El albacea de la sucesión en la que sea heredero la persona de cuya incapacidad se trate;
 
-El Ministerio Público;
+IV. El Ministerio Público;
 
 ###### Artículo 1479.
 
 La demanda, en el juicio de interdicción, debe contener los siguientes datos:
 
-Nombre, edad, domicilio, estado civil y actual residencia de la persona de que se trate;
+I. Nombre, edad, domicilio, estado civil y actual residencia de la persona de que se trate;
 
-Nombre, apellido y domicilio del cónyuge y parientes, dentro del quinto grado de la misma persona;
+II. Nombre, apellido y domicilio del cónyuge y parientes, dentro del quinto grado de la misma persona;
 
-Los hechos en que se funda la demanda;
+III. Los hechos en que se funda la demanda;
 
-Lista de los bienes propiedad del incapaz;
+IV. Lista de los bienes propiedad del incapaz;
 
-Indicación del parentesco que una al promovente con la persona cuya interdicción se pide;
+V. Indicación del parentesco que una al promovente con la persona cuya interdicción se pide;
 
 ###### Artículo 1480.
 
@@ -7824,11 +7824,11 @@ Presentada la demanda de interdicción, el Juez nombrará, cuando menos, dos mé
 
 Si del dictamen pericial resultare comprobada la denuncia, o por lo menos que hay duda fundada acerca de la incapacidad de la persona cuya interdicción se pide, el Juez dictará las siguientes medidas:
 
-Nombrará tutor y curador interino, sin que pueda ser nombrado para ninguno de esos cargos la persona que pidió la interdicción; y exigirá al primero la fianza correspondiente si hubiese de administrar bienes;
+I. Nombrará tutor y curador interino, sin que pueda ser nombrado para ninguno de esos cargos la persona que pidió la interdicción; y exigirá al primero la fianza correspondiente si hubiese de administrar bienes;
 
-Pondrá los bienes del presunto incapacitado bajo la administración del tutor interino, y los de la sociedad conyugal, si fuere casado bajo el régimen de sociedad voluntaria, al cuidado y administración del otro cónyuge;
+II. Pondrá los bienes del presunto incapacitado bajo la administración del tutor interino, y los de la sociedad conyugal, si fuere casado bajo el régimen de sociedad voluntaria, al cuidado y administración del otro cónyuge;
 
-Proveerá legalmente a la patria potestad o a la tutela de las personas que tuviere bajo su guarda el presunto incapacitado.
+III. Proveerá legalmente a la patria potestad o a la tutela de las personas que tuviere bajo su guarda el presunto incapacitado.
 
 ###### Artículo 1483.
 
@@ -8014,17 +8014,17 @@ En los juzgados de primera instancia habrá un registro en que se tomará copia 
 
 El día último de enero de cada año, los jueces examinarán dichos registros y en vista de ellos dictarán de las medidas siguientes, las que correspondan según las circunstancias:
 
-Si apareciere que ha fallecido algún tutor, harán que sea reemplazado con arreglo a la ley;
+I. Si apareciere que ha fallecido algún tutor, harán que sea reemplazado con arreglo a la ley;
 
-Si, procedente de cualquiera enajenación, hubiere como producto de ella alguna suma depositada para darle determinado destino, harán que desde luego se cumpla con las prescripciones respectivas;
+II. Si, procedente de cualquiera enajenación, hubiere como producto de ella alguna suma depositada para darle determinado destino, harán que desde luego se cumpla con las prescripciones respectivas;
 
-Exigirán también que rindan cuenta los tutores que deban darla y que por cualquier motivo no hayan cumplido con lo que expresa el artículo 433 del Código civil;
+III. Exigirán también que rindan cuenta los tutores que deban darla y que por cualquier motivo no hayan cumplido con lo que expresa el artículo 433 del Código civil;
 
-Obligarán a los tutores a que depositen en el establecimiento público destinado al efecto, los sobrantes de las rentas o productos del caudal de los menores, después de cubiertas las sumas señaladas con arreglo a los artículos 387, 388 y 404 del Código civil y de pagado el tanto por ciento de administración;
+IV. Obligarán a los tutores a que depositen en el establecimiento público destinado al efecto, los sobrantes de las rentas o productos del caudal de los menores, después de cubiertas las sumas señaladas con arreglo a los artículos 387, 388 y 404 del Código civil y de pagado el tanto por ciento de administración;
 
-Si los jueces lo creyeren conveniente, decretarán el depósito cuando se presenten dificultades insuperables para el cumplimiento inmediato de lo que mandan los artículos 407 y 410 del mismo Código civil;
+V. Si los jueces lo creyeren conveniente, decretarán el depósito cuando se presenten dificultades insuperables para el cumplimiento inmediato de lo que mandan los artículos 407 y 410 del mismo Código civil;
 
-Pedirán las noticias que estimen necesarias, del estado en que se halle la gestión de la tutela y adoptarán las medidas que juzguen convenientes para evitar los abusos y remediar los que pudieren haberse cometido.
+VI. Pedirán las noticias que estimen necesarias, del estado en que se halle la gestión de la tutela y adoptarán las medidas que juzguen convenientes para evitar los abusos y remediar los que pudieren haberse cometido.
 
 ###### Artículo 1527.
 
@@ -8038,9 +8038,9 @@ Las cuentas de la tutela deberán presentarse acompañadas de sus documentos jus
 
 Son justificantes de gastos:
 
-La autorización para hacer el gasto contenido en cada partida, ya sea la general dada al principio de la administración ya la especial posterior.
+I. La autorización para hacer el gasto contenido en cada partida, ya sea la general dada al principio de la administración ya la especial posterior.
 
-El documento que compruebe que realmente se ha hecho el gasto.
+II. El documento que compruebe que realmente se ha hecho el gasto.
 
 ###### Artículo 1530.
 
@@ -8144,15 +8144,15 @@ La venta de bienes que pertenezcan a menores sujetos a tutela o incapacitados, s
 
 Para decretar la venta de bienes a que se refiere el artículo anterior, se necesita:
 
-Que la pida por escrito el tutor;
+I. Que la pida por escrito el tutor;
 
-Que se expresen el motivo de la enajenación y el objeto a que se debe aplicarse la suma que se obtenga;
+II. Que se expresen el motivo de la enajenación y el objeto a que se debe aplicarse la suma que se obtenga;
 
-Que se propongan las bases del remate, en cuanto a la cantidad que deba darse de contado, y a la que pueda reconocerse, su plazo, sus intereses y sus garantías;
+III. Que se propongan las bases del remate, en cuanto a la cantidad que deba darse de contado, y a la que pueda reconocerse, su plazo, sus intereses y sus garantías;
 
-Que se compruebe la necesidad o utilidad de la enajenación, si esto no constare de autos;
+IV. Que se compruebe la necesidad o utilidad de la enajenación, si esto no constare de autos;
 
-Que sean oídos el curador y el Ministerio Público.
+V. Que sean oídos el curador y el Ministerio Público.
 
 ###### Artículo 1555.
 
@@ -8186,9 +8186,9 @@ La venta de inmuebles, de alhajas y muebles preciosos del incapacitado, así com
 
 La subasta no es necesaria:
 
-En el supuesto del artículo 413 del Código civil, salvo el caso previsto por esta misma disposición;
+I. En el supuesto del artículo 413 del Código civil, salvo el caso previsto por esta misma disposición;
 
-Cuando el Juez estime que no conviene la subasta. En este caso la venta deberá hacerse en el precio a que se refiere el primer párrafo del artículo 412 del Código civil.
+II. Cuando el Juez estime que no conviene la subasta. En este caso la venta deberá hacerse en el precio a que se refiere el primer párrafo del artículo 412 del Código civil.
 
 ###### Artículo 1563.
 
@@ -8232,11 +8232,11 @@ Cuando quien o quienes ejerzan la patria potestad pretendan la enajenación o gr
 
 En el caso del artículo anterior se aplicarán las siguientes disposiciones:
 
-Se recibirá al ascendiente o ascendientes la justificación que ofrezcan para probar la necesidad o la utilidad de la venta;
+I. Se recibirá al ascendiente o ascendientes la justificación que ofrezcan para probar la necesidad o la utilidad de la venta;
 
-Nombrará el Juez un perito o dos que practiquen el avalúo;
+II. Nombrará el Juez un perito o dos que practiquen el avalúo;
 
-Si el Juez estima conveniente o necesaria para el menor la enajenación, autorizará la venta fuera de subasta, al precio de avalúo, con una disminución hasta el veinte por ciento de dicho avalúo.
+III. Si el Juez estima conveniente o necesaria para el menor la enajenación, autorizará la venta fuera de subasta, al precio de avalúo, con una disminución hasta el veinte por ciento de dicho avalúo.
 
 ###### Artículo 1573.
 
@@ -8300,11 +8300,11 @@ El Juez podrá variar o modificar las providencias que dictare, sin sujeción es
 
 Se oirá al Ministerio Público:
 
-Cuando la solicitud promovida afecte al orden público;
+I. Cuando la solicitud promovida afecte al orden público;
 
-Cuando lo solicitado tenga relación con derechos o bienes de un establecimiento público, sin que por esto deje de oírse al representante de éste, si lo hubiere;
+II. Cuando lo solicitado tenga relación con derechos o bienes de un establecimiento público, sin que por esto deje de oírse al representante de éste, si lo hubiere;
 
-Cuando del negocio promovido en jurisdicción voluntaria se relacione con bienes de un ausente.
+III. Cuando del negocio promovido en jurisdicción voluntaria se relacione con bienes de un ausente.
 
 ###### Artículo 1587.
 
@@ -8340,9 +8340,9 @@ El Juez debe hacer a los testigos las preguntas necesarias para cerciorarse de l
 
 Puede el Ministerio Público:
 
-Solicitar la práctica de alguna diligencia;
+I. Solicitar la práctica de alguna diligencia;
 
-Opinar que de la información puede seguirse perjuicio a persona cierta y determinada.
+II. Opinar que de la información puede seguirse perjuicio a persona cierta y determinada.
 
 ###### Artículo 1595.
 

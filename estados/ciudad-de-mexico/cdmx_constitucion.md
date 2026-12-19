@@ -59,11 +59,11 @@ De los principios rectores
 
 *REFORMADO, G.O. 20 DE MAYO DE 2026*
 
-El respeto a los derechos humanos, la defensa del Estado democrático y social, el diálogo social, la cultura de la paz y la no violencia, el desarrollo económico sustentable y solidario con visión metropolitana, la más justa distribución del ingreso, la dignificación del trabajo y el salario, la erradicación de la pobreza, el respeto a la propiedad en los mismos términos del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos, la igualdad sustantiva, el reconocimiento del valor social y económico de los cuidados, la no discriminación, la inclusión, la accesibilidad, el diseño universal, la preservación del equilibrio ecológico, la protección al ambiente, la protección y conservación del patrimonio cultural y natural. Se reconoce la propiedad de la Ciudad sobre sus bienes del dominio público, de uso común y del dominio privado; asimismo, la propiedad ejidal y comunal;
+a) El respeto a los derechos humanos, la defensa del Estado democrático y social, el diálogo social, la cultura de la paz y la no violencia, el desarrollo económico sustentable y solidario con visión metropolitana, la más justa distribución del ingreso, la dignificación del trabajo y el salario, la erradicación de la pobreza, el respeto a la propiedad en los mismos términos del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos, la igualdad sustantiva, el reconocimiento del valor social y económico de los cuidados, la no discriminación, la inclusión, la accesibilidad, el diseño universal, la preservación del equilibrio ecológico, la protección al ambiente, la protección y conservación del patrimonio cultural y natural. Se reconoce la propiedad de la Ciudad sobre sus bienes del dominio público, de uso común y del dominio privado; asimismo, la propiedad ejidal y comunal;
 
-La rectoría del ejercicio de la función pública apegada a la ética, la austeridad, la racionalidad, la transparencia, la apertura, la responsabilidad, la participación ciudadana y la rendición de cuentas con control de la gestión y evaluación, en los términos que fije la ley; y
+b) La rectoría del ejercicio de la función pública apegada a la ética, la austeridad, la racionalidad, la transparencia, la apertura, la responsabilidad, la participación ciudadana y la rendición de cuentas con control de la gestión y evaluación, en los términos que fije la ley; y
 
-La función social de la Ciudad, a fin de garantizar el bienestar de sus habitantes, en armonía con la naturaleza.
+c) La función social de la Ciudad, a fin de garantizar el bienestar de sus habitantes, en armonía con la naturaleza.
 
 3\. El ejercicio del poder se organizará conforme a las figuras de democracia directa, representativa y participativa, con base en los principios de interés social, subsidiariedad, la proximidad gubernamental y el derecho a la buena administración.
 
@@ -207,7 +207,7 @@ Toda persona tiene derecho a acceder a la justicia, a la tutela judicial efectiv
 
 Los órganos de impartición de justicia implementarán los mecanismos que permitan el derecho de acceso a la justicia, mediante el uso de las tecnologías de la información y comunicación, a efecto de tramitar los procesos jurisdiccionales en todas sus instancias de manera alternativa y adicional a su tramitación escrita, de acuerdo con su naturaleza y formalidades esenciales. Para ello, todos los órganos jurisdiccionales contarán con un Sistema de Justicia Electrónica, que garantice la interoperabilidad e interconexión entre los sistemas que utilicen, en los términos que señalen esta Constitución y las leyes.
 
-Libertad de creencias
+I. Libertad de creencias
 
 Toda persona tiene derecho a la libertad de pensamiento, conciencia, y religión. Este derecho implica la libertad de tenerla o no, así como de conservarla o cambiarla. Toda persona tiene derecho a actuar de acuerdo a sus convicciones éticas.
 
@@ -369,25 +369,25 @@ D. Derechos culturales
 
 1\. Toda persona, grupo o comunidad gozan del derecho irrestricto de acceso a la cultura. El arte y la ciencia son libres y queda prohibida toda forma de censura. De manera enunciativa y no limitativa, tienen derecho a:
 
-Elegir y que se respete su identidad cultural, en la diversidad de sus modos de expresión;
+a) Elegir y que se respete su identidad cultural, en la diversidad de sus modos de expresión;
 
-Conocer y que se respete su propia cultura, como también las culturas que, en su diversidad, constituyen el patrimonio común de la humanidad;
+b) Conocer y que se respete su propia cultura, como también las culturas que, en su diversidad, constituyen el patrimonio común de la humanidad;
 
-Una formación que contribuya al libre y pleno desarrollo de su identidad cultural;
+c) Una formación que contribuya al libre y pleno desarrollo de su identidad cultural;
 
-Acceder al patrimonio cultural que constituye las expresiones de las diferentes culturas;
+d) Acceder al patrimonio cultural que constituye las expresiones de las diferentes culturas;
 
-Acceder y participar en la vida cultural a través de las actividades que libremente elija y a los espacios públicos para el ejercicio de sus expresiones culturales y artísticas, sin contravenir la reglamentación en la materia;
+e) Acceder y participar en la vida cultural a través de las actividades que libremente elija y a los espacios públicos para el ejercicio de sus expresiones culturales y artísticas, sin contravenir la reglamentación en la materia;
 
-Ejercer las propias prácticas culturales y seguir un modo de vida asociado a sus formas tradicionales de conocimiento, organización y representación, siempre y cuando no se opongan a los principios y disposiciones de la Constitución Política de los Estados Unidos Mexicanos, de los tratados internacionales y de esta Constitución;
+f) Ejercer las propias prácticas culturales y seguir un modo de vida asociado a sus formas tradicionales de conocimiento, organización y representación, siempre y cuando no se opongan a los principios y disposiciones de la Constitución Política de los Estados Unidos Mexicanos, de los tratados internacionales y de esta Constitución;
 
-Ejercer en libertad su derecho a emprender proyectos, iniciativas y propuestas culturales y artísticas;
+g) Ejercer en libertad su derecho a emprender proyectos, iniciativas y propuestas culturales y artísticas;
 
-Constituir espacios colectivos, autogestivos, independientes y comunitarios de arte y cultura que contarán con una regulación específica para el fortalecimiento y desarrollo de sus actividades;
+h) Constituir espacios colectivos, autogestivos, independientes y comunitarios de arte y cultura que contarán con una regulación específica para el fortalecimiento y desarrollo de sus actividades;
 
-Ejercer la libertad creativa, cultural, artística, de opinión e información; y
+i) Ejercer la libertad creativa, cultural, artística, de opinión e información; y
 
-Participar, por medios democráticos, en el desarrollo cultural de las comunidades a las que pertenece y en la elaboración, la puesta en práctica y la evaluación de las políticas culturales.
+j) Participar, por medios democráticos, en el desarrollo cultural de las comunidades a las que pertenece y en la elaboración, la puesta en práctica y la evaluación de las políticas culturales.
 
 2\. Toda persona tiene derecho al acceso a los bienes y servicios que presta el Gobierno de la Ciudad de México en materia de arte y cultura.
 
@@ -407,13 +407,13 @@ E. Derecho al deporte
 
 Toda persona tiene derecho pleno al deporte. El Gobierno de la Ciudad garantizará este derecho, para lo cual:
 
-Promoverá la práctica del deporte individual y colectivo y de toda actividad física que ayude a promover la salud y el desarrollo integral de la persona, tanto en las escuelas como en las comunidades.
+a) Promoverá la práctica del deporte individual y colectivo y de toda actividad física que ayude a promover la salud y el desarrollo integral de la persona, tanto en las escuelas como en las comunidades.
 
-Establecerá instalaciones deportivas apropiadas, en las escuelas y en espacios públicos seguros, suficientes y amigables con el medio ambiente, próximos a las comunidades y que permitan el acceso al deporte a las personas con discapacidad.
+b) Establecerá instalaciones deportivas apropiadas, en las escuelas y en espacios públicos seguros, suficientes y amigables con el medio ambiente, próximos a las comunidades y que permitan el acceso al deporte a las personas con discapacidad.
 
-Asignará instructores profesionales para que la práctica del deporte y el acondicionamiento físico se desarrolle en forma adecuada; y
+c) Asignará instructores profesionales para que la práctica del deporte y el acondicionamiento físico se desarrolle en forma adecuada; y
 
-Otorgará a las y los deportistas de alto rendimiento apoyo técnico, material y económico para su mejor desempeño.
+d) Otorgará a las y los deportistas de alto rendimiento apoyo técnico, material y económico para su mejor desempeño.
 
 ###### Artículo 9.
 
@@ -469,17 +469,17 @@ D. Derecho a la salud
 
 3\. Las autoridades de la Ciudad de México asegurarán progresivamente, de conformidad con la Constitución Política de los Estados Unidos Mexicanos y las leyes generales aplicables:
 
-La cobertura universal de los servicios e infraestructura médica y hospitalaria, de manera prioritaria en las zonas que enfrentan mayores rezagos y el abasto gratuito y oportuno de medicamentos esenciales;
+a) La cobertura universal de los servicios e infraestructura médica y hospitalaria, de manera prioritaria en las zonas que enfrentan mayores rezagos y el abasto gratuito y oportuno de medicamentos esenciales;
 
-Las condiciones necesarias para asegurar que en las instituciones de salud pública local existan los servicios de salud, asistencia social y atención médica, la disponibilidad, accesibilidad, seguridad e higiene en las instalaciones de los centros de salud y hospitales, así como la suficiencia de personal y profesionales de la salud capacitados, equipamiento, insumos y medicamentos;
+b) Las condiciones necesarias para asegurar que en las instituciones de salud pública local existan los servicios de salud, asistencia social y atención médica, la disponibilidad, accesibilidad, seguridad e higiene en las instalaciones de los centros de salud y hospitales, así como la suficiencia de personal y profesionales de la salud capacitados, equipamiento, insumos y medicamentos;
 
-La existencia de entornos salubres y seguros, espacios públicos, actividades sociales, culturales y deportivas que mejoren la calidad de vida y la convivencia, propicien modos de vida saludables, desincentiven las violencias, las adicciones y las prácticas sedentarias;
+c) La existencia de entornos salubres y seguros, espacios públicos, actividades sociales, culturales y deportivas que mejoren la calidad de vida y la convivencia, propicien modos de vida saludables, desincentiven las violencias, las adicciones y las prácticas sedentarias;
 
-La prevención, el tratamiento y el control de las enfermedades transmisibles, no transmisibles, crónicas e infecciosas;
+d) La prevención, el tratamiento y el control de las enfermedades transmisibles, no transmisibles, crónicas e infecciosas;
 
-El desarrollo de investigación científica para rescate y promoción de la medicina tradicional indígena; y
+e) El desarrollo de investigación científica para rescate y promoción de la medicina tradicional indígena; y
 
-La prestación de los servicios locales de salud pública es competencia del Gobierno de la Ciudad y en lo que corresponda a las alcaldías.
+f) La prestación de los servicios locales de salud pública es competencia del Gobierno de la Ciudad y en lo que corresponda a las alcaldías.
 
 4\. Las personas usuarias de los servicios de salud tienen derecho a un trato digno, con calidad y calidez, a una atención médica oportuna y eficaz, a que se realicen los estudios y diagnósticos para determinar las intervenciones estrictamente necesarias y debidamente justificadas, a gozar de los beneficios del progreso científico y de sus aplicaciones, a recibir información sobre su condición, a contar con alternativas de tratamiento, así como a expresar su consentimiento para la realización de procedimientos médicos y a solicitar una segunda opinión.
 
@@ -517,21 +517,21 @@ F. Derecho al agua y a su saneamiento
 
 2\. La Ciudad garantizará la cobertura universal del agua, su acceso diario, continuo, equitativo y sustentable, aplicando los recursos administrativos, financieros y tecnológicos disponibles, conforme las siguientes bases:
 
-Una política de uso y aprovechamiento del agua pluvial, consistente en la implementación y promoción de un sistema amplio de captación de agua de lluvia, priorizando aquellas zonas que no cuenten con infraestructura que les permita acceder a la red hidráulica de la Ciudad, aquellas en donde se presenten condiciones de marginación económica y pobreza urbana, así como centros educativos;
+a) Una política de uso y aprovechamiento del agua pluvial, consistente en la implementación y promoción de un sistema amplio de captación de agua de lluvia, priorizando aquellas zonas que no cuenten con infraestructura que les permita acceder a la red hidráulica de la Ciudad, aquellas en donde se presenten condiciones de marginación económica y pobreza urbana, así como centros educativos;
 
-La obligación de contar con mecanismos de captación, tratamiento, disposición y uso de aguas servidas;
+b) La obligación de contar con mecanismos de captación, tratamiento, disposición y uso de aguas servidas;
 
-Instrumentos que regulen el uso de sistemas para infiltración de agua al manto freático;
+c) Instrumentos que regulen el uso de sistemas para infiltración de agua al manto freático;
 
-La implementación de programas que contribuyan a fortalecer la conciencia pública y la cultura sobre el ahorro y uso sustentable del agua y la reducción de la contaminación mediante la disminución del uso de productos químicos y materiales altamente contaminantes;
+d) La implementación de programas que contribuyan a fortalecer la conciencia pública y la cultura sobre el ahorro y uso sustentable del agua y la reducción de la contaminación mediante la disminución del uso de productos químicos y materiales altamente contaminantes;
 
 Una cultura que considere a los recursos hídricos como finitos, vulnerables y valorables y que incluya las habilidades técnicas para su uso, el conocimiento de los múltiples beneficios y servicios ambientales que prestan a los ecosistemas y el ambiente;
 
-El desarrollo de estudios sobre las cuencas hidrográficas, el diseño de materiales y nuevas tecnologías para la gestión integral del agua, la minimización de la huella hídrica, la formulación de estrategias para la reducción de la demanda de agua, el mejor aprovechamiento de las mismas y la planeación urbana con un enfoque de sustentabilidad;
+e) El desarrollo de estudios sobre las cuencas hidrográficas, el diseño de materiales y nuevas tecnologías para la gestión integral del agua, la minimización de la huella hídrica, la formulación de estrategias para la reducción de la demanda de agua, el mejor aprovechamiento de las mismas y la planeación urbana con un enfoque de sustentabilidad;
 
 *ADICIONADO, G.O. 16 DE MAYO DE 2024*
 
-Se incentivará la captación de agua pluvial.
+f) Se incentivará la captación de agua pluvial.
 
 3\. El agua es un bien público, social y cultural. Es inalienable, inembargable, irrenunciable y esencial para la vida. La gestión del agua será pública y sin fines de lucro.
 
@@ -571,33 +571,33 @@ Las personas trabajadoras en modalidad de teletrabajo tienen derecho a la descon
 
 4\. Las autoridades de la Ciudad, de conformidad con la Constitución Política de los Estados Unidos Mexicanos, con las leyes aplicables y en el ámbito de sus competencias, promoverán:
 
-El cumplimiento de los programas que tengan por objeto identificar y erradicar el trabajo infantil esclavo y forzado, así como la discriminación laboral;
+a) El cumplimiento de los programas que tengan por objeto identificar y erradicar el trabajo infantil esclavo y forzado, así como la discriminación laboral;
 
 *REFORMADO, G.O. 27 DE AGOSTO DE 2025*
 
-La igualdad sustantiva en el trabajo y el salario, así como para erradicar la brecha salarial en razón de género;
+b) La igualdad sustantiva en el trabajo y el salario, así como para erradicar la brecha salarial en razón de género;
 
-La generación de condiciones para el pleno empleo, el salario remunerador, el aumento de los ingresos reales de las personas trabajadoras y el incremento de los empleos formales;
+c) La generación de condiciones para el pleno empleo, el salario remunerador, el aumento de los ingresos reales de las personas trabajadoras y el incremento de los empleos formales;
 
-La realización de las tareas de inspección del trabajo. Las autoridades deberán otorgar los medios idóneos para su adecuado funcionamiento; y
+d) La realización de las tareas de inspección del trabajo. Las autoridades deberán otorgar los medios idóneos para su adecuado funcionamiento; y
 
-La protección eficaz de las personas trabajadoras frente a los riesgos de trabajo, incluyendo los riesgos psicosociales y ergonómicos, y el desarrollo de las labores productivas en un ambiente que garantice la seguridad, salud, higiene y bienestar.
+e) La protección eficaz de las personas trabajadoras frente a los riesgos de trabajo, incluyendo los riesgos psicosociales y ergonómicos, y el desarrollo de las labores productivas en un ambiente que garantice la seguridad, salud, higiene y bienestar.
 
 5\. Las autoridades de la Ciudad establecerán, de conformidad con las leyes aplicables y en el ámbito de sus competencias, programas de:
 
-Capacitación, adiestramiento, formación profesional y de acceso al empleo y a otras actividades productivas, así como servicios de asesoría y defensoría gratuitos, necesarios para que las personas trabajadoras y sus organizaciones conozcan y ejerzan sus derechos a través de la autoridad competente. La realización de las tareas de inspección del trabajo atenderá los requerimientos de la defensoría laboral.
+a) Capacitación, adiestramiento, formación profesional y de acceso al empleo y a otras actividades productivas, así como servicios de asesoría y defensoría gratuitos, necesarios para que las personas trabajadoras y sus organizaciones conozcan y ejerzan sus derechos a través de la autoridad competente. La realización de las tareas de inspección del trabajo atenderá los requerimientos de la defensoría laboral.
 
-Seguro de desempleo, proporcionando a las personas beneficiarias los recursos y las condiciones necesarias para una vida digna, en tanto encuentran una actividad productiva;
+b) Seguro de desempleo, proporcionando a las personas beneficiarias los recursos y las condiciones necesarias para una vida digna, en tanto encuentran una actividad productiva;
 
-Fomento a la formalización de los empleos;
+c) Fomento a la formalización de los empleos;
 
-Protección efectiva de los derechos de las personas trabajadoras del hogar, así como de los cuidadores de enfermos, promoviendo la firma de contratos entre éstas y sus empleadores. Su acceso a la seguridad social se realizará en los términos y condiciones que establezcan los programas, leyes y demás disposiciones de carácter federal aplicables en la materia;
+d) Protección efectiva de los derechos de las personas trabajadoras del hogar, así como de los cuidadores de enfermos, promoviendo la firma de contratos entre éstas y sus empleadores. Su acceso a la seguridad social se realizará en los términos y condiciones que establezcan los programas, leyes y demás disposiciones de carácter federal aplicables en la materia;
 
-Protección especial de grupos de atención prioritaria y personas trabajadoras que por su condición de vulnerabilidad requieren de una atención especial;
+e) Protección especial de grupos de atención prioritaria y personas trabajadoras que por su condición de vulnerabilidad requieren de una atención especial;
 
-Reconocimiento del trabajo del hogar y de cuidados como generadores de bienes y servicios para la producción y reproducción social, y
+f) Reconocimiento del trabajo del hogar y de cuidados como generadores de bienes y servicios para la producción y reproducción social, y
 
-Promoción de mecanismos de conciliación entre trabajo y familia, incluyendo la movilidad geográfica voluntaria en razón de la proximidad del centro de trabajo y el domicilio de la persona trabajadora, con el acuerdo de los patrones o empleadores.
+g) Promoción de mecanismos de conciliación entre trabajo y familia, incluyendo la movilidad geográfica voluntaria en razón de la proximidad del centro de trabajo y el domicilio de la persona trabajadora, con el acuerdo de los patrones o empleadores.
 
 6\. Las autoridades, en el ámbito de sus competencias y en los términos de la legislación aplicable, deben salvaguardar el derecho de asociación sindical a las personas trabajadoras y empleadores, así como la protección contra todo acto de discriminación tendiente a menoscabar la libertad sindical, incluyendo la injerencia de las autoridades o los empleadores en la vida sindical.
 
@@ -661,11 +661,11 @@ C. De las relaciones de las instituciones públicas de la Ciudad, con sus person
 
 11\. Ninguna persona que se encuentre en los siguientes supuestos podrá ejercer un empleo, cargo o comisión en el servicio público, ni podrá registrarse como candidata a cargos de elección popular:
 
-Cuente con sentencia firme por la comisión intencional de delitos contra la vida y la integridad corporal; contra la libertad y seguridad sexuales, el normal desarrollo psicosexual;
+a) Cuente con sentencia firme por la comisión intencional de delitos contra la vida y la integridad corporal; contra la libertad y seguridad sexuales, el normal desarrollo psicosexual;
 
-Cuente con sentencia firme por delitos de violencia familiar, violencia familiar equiparada o doméstica, violación a la intimidad sexual; por violencia política contra las mujeres en razón de género, en cualquiera de sus modalidades y tipos, o
+b) Cuente con sentencia firme por delitos de violencia familiar, violencia familiar equiparada o doméstica, violación a la intimidad sexual; por violencia política contra las mujeres en razón de género, en cualquiera de sus modalidades y tipos, o
 
-Se encuentre inscrita en el Registro de Deudores Alimentarios Morosos, a menos que acredite estar al corriente del pago, cancele esa deuda o se tramite el descuento correspondiente.
+c) Se encuentre inscrita en el Registro de Deudores Alimentarios Morosos, a menos que acredite estar al corriente del pago, cancele esa deuda o se tramite el descuento correspondiente.
 
 D. Inversión social productiva
 
@@ -697,23 +697,23 @@ B. Disposiciones comunes
 
 2\. La Ciudad garantizará:
 
-Su participación en la adopción de medidas legislativas, administrativas, presupuestales, judiciales y de cualquier otra índole, para hacer efectivos sus derechos;
+a) Su participación en la adopción de medidas legislativas, administrativas, presupuestales, judiciales y de cualquier otra índole, para hacer efectivos sus derechos;
 
-El derecho a una vida libre de todo tipo de violencia o discriminación, motivada por su condición;
+b) El derecho a una vida libre de todo tipo de violencia o discriminación, motivada por su condición;
 
-La no criminalización, represión o reclusión, motivada por características específicas de su condición; y
+c) La no criminalización, represión o reclusión, motivada por características específicas de su condición; y
 
-Su capacidad para decidir sobre su persona y su patrimonio, así como para el ejercicio de sus libertades, independencia, privacidad, intimidad y autonomía personal.
+d) Su capacidad para decidir sobre su persona y su patrimonio, así como para el ejercicio de sus libertades, independencia, privacidad, intimidad y autonomía personal.
 
 3\. Se promoverán:
 
-Medidas de nivelación con enfoque de atención diferencial, atendiendo las causas multifactoriales de la discriminación;
+a) Medidas de nivelación con enfoque de atención diferencial, atendiendo las causas multifactoriales de la discriminación;
 
-Estrategias para su visibilización y la sensibilización de la población sobre sus derechos;
+b) Estrategias para su visibilización y la sensibilización de la población sobre sus derechos;
 
-La creación, desarrollo y fortalecimiento de organizaciones de la sociedad civil dedicadas a la defensa de sus derechos; y
+c) La creación, desarrollo y fortalecimiento de organizaciones de la sociedad civil dedicadas a la defensa de sus derechos; y
 
-Condiciones de buen trato, convivencia armónica y cuidado, por parte de sus familiares y la sociedad.
+d) Condiciones de buen trato, convivencia armónica y cuidado, por parte de sus familiares y la sociedad.
 
 4\. Las autoridades deberán actuar con debida diligencia para prevenir, investigar, sancionar y reparar las violaciones a los derechos humanos, tomando en cuenta la situación y condiciones de vulnerabilidad de cada grupo.
 
@@ -765,7 +765,7 @@ H. Derechos de las personas LGBTTTI
 
 3\. Las autoridades establecerán políticas públicas y adoptarán las medidas necesarias para la atención y erradicación de conductas y actitudes de exclusión o discriminación por orientación sexual, preferencia sexual, identidad de género, expresión de género o características sexuales.
 
-Derechos de las personas migrantes y sujetas de protección internacional
+I. Derechos de las personas migrantes y sujetas de protección internacional
 
 Las personas migrantes y las personas sujetas de protección internacional y en otro contexto de movilidad humana, así como sus familiares, independientemente de su situación jurídica, tendrán la protección de la ley y no serán criminalizadas por su condición de migrantes. Las autoridades adoptarán las medidas necesarias para la protección efectiva de sus derechos, bajo criterios de hospitalidad, solidaridad, interculturalidad e inclusión.
 
@@ -845,17 +845,17 @@ B. Protección a los animales
 
 3\. La ley garantizará la protección, el trato adecuado, la conservación y el cuidado de los animales y determinará:
 
-Las medidas de protección de los animales en espectáculos públicos, así como en otras actividades, de acuerdo a su naturaleza, características y vínculos con la persona;
+a) Las medidas de protección de los animales en espectáculos públicos, así como en otras actividades, de acuerdo a su naturaleza, características y vínculos con la persona;
 
-Las conductas prohibidas con objeto de proteger a los animales y las sanciones aplicables por los actos de maltrato y crueldad;
+b) Las conductas prohibidas con objeto de proteger a los animales y las sanciones aplicables por los actos de maltrato y crueldad;
 
 *REFORMADO, G.O. 24 DE DICIEMBRE DE 2025*
 
-Las bases para promover la protección, el trato digno, la conservación y el cuidado; así como prevenir y evitar maltratos en la crianza y el aprovechamiento de animales de consumo humano;
+c) Las bases para promover la protección, el trato digno, la conservación y el cuidado; así como prevenir y evitar maltratos en la crianza y el aprovechamiento de animales de consumo humano;
 
-Las medidas necesarias para atender el control de plagas y riesgos sanitarios, y
+d) Las medidas necesarias para atender el control de plagas y riesgos sanitarios, y
 
-Las facilidades para quienes busquen dar albergue y resguardo a animales en abandono.
+e) Las facilidades para quienes busquen dar albergue y resguardo a animales en abandono.
 
 C. Derecho a la vía pública
 
@@ -873,15 +873,15 @@ Se entiende por espacio público al conjunto de bienes de uso común destinados 
 
 Son objetivos del espacio público:
 
-Generar símbolos que sean fuente de pertenencia, herencia e identidad para la población
+a) Generar símbolos que sean fuente de pertenencia, herencia e identidad para la población
 
-Mejorar la calidad de vida de las personas
+b) Mejorar la calidad de vida de las personas
 
-Fortalecer el tejido social, a través de su uso, disfrute y aprovechamiento bajo condiciones dignas, seguras, asequible, de inclusión, libre accesibilidad, circulación y traslación
+c) Fortalecer el tejido social, a través de su uso, disfrute y aprovechamiento bajo condiciones dignas, seguras, asequible, de inclusión, libre accesibilidad, circulación y traslación
 
-Garantizar el pleno disfrute y ejercicio del Derecho a la Ciudad
+d) Garantizar el pleno disfrute y ejercicio del Derecho a la Ciudad
 
-Permitir la convivencia, el esparcimiento, descanso, disfrute del ocio, la movilidad y el desarrollo de actividades físicas y de expresiones artísticas y culturales.
+e) Permitir la convivencia, el esparcimiento, descanso, disfrute del ocio, la movilidad y el desarrollo de actividades físicas y de expresiones artísticas y culturales.
 
 2\. Las autoridades de la Ciudad garantizarán el carácter colectivo, comunitario y participativo de los espacios públicos y promoverán su creación y regeneración en condiciones de calidad, de igualdad, de inclusión, accesibilidad y diseño universal, así como de apertura y de seguridad que favorezcan la construcción de la ciudadanía y eviten su privatización.
 
@@ -973,13 +973,13 @@ D. Instituto de Planeación Democrática y Prospectiva de la Ciudad de México
 
 *REFORMADO, G.O. 27 DE AGOSTO DE 2025*
 
-La Junta de Gobierno será el Órgano rector del Instituto, de carácter plural e interdisciplinario, que se integrará por la o el Jefe de Gobierno, en carácter de presidente, siete representantes del gabinete, tres representantes del Cabildo de la Ciudad de México, siete consejeras y consejeros ciudadanos;
+a) La Junta de Gobierno será el Órgano rector del Instituto, de carácter plural e interdisciplinario, que se integrará por la o el Jefe de Gobierno, en carácter de presidente, siete representantes del gabinete, tres representantes del Cabildo de la Ciudad de México, siete consejeras y consejeros ciudadanos;
 
-La o el Director General deberá ser un experto reconocido en planeación del desarrollo. Será designado por mayoría calificada del Congreso a partir de una terna propuesta por un comité de selección, conforme a los requisitos y métodos previstos por la ley. Durará en su encargo cinco años y podrá ser reelecto por otro periodo de tres años bajo el mismo procedimiento previsto para su nombramiento;
+b) La o el Director General deberá ser un experto reconocido en planeación del desarrollo. Será designado por mayoría calificada del Congreso a partir de una terna propuesta por un comité de selección, conforme a los requisitos y métodos previstos por la ley. Durará en su encargo cinco años y podrá ser reelecto por otro periodo de tres años bajo el mismo procedimiento previsto para su nombramiento;
 
-El Directorio Técnico será un órgano multidisciplinario y especializado encargado de la integración, operación, verificación y seguimiento del sistema de planeación. Se integrará por, cuando menos, quince expertos en temas de relevancia estratégica para la sustentabilidad de la ciudad, incluyendo a las y los siete integrantes ciudadanos que forman parte de la Junta de Gobierno. Durarán en su cargo tres años con posibilidad de reelegirse, con un mecanismo de escalonamiento en la sustitución; y
+c) El Directorio Técnico será un órgano multidisciplinario y especializado encargado de la integración, operación, verificación y seguimiento del sistema de planeación. Se integrará por, cuando menos, quince expertos en temas de relevancia estratégica para la sustentabilidad de la ciudad, incluyendo a las y los siete integrantes ciudadanos que forman parte de la Junta de Gobierno. Durarán en su cargo tres años con posibilidad de reelegirse, con un mecanismo de escalonamiento en la sustitución; y
 
-El Consejo Ciudadano fungirá como un órgano de consulta obligatoria y diálogo público, con carácter consultivo y propositivo en materia económica, social, cultural, territorial, ambiental y las demás relacionadas con la planeación para el desarrollo y la ordenación territorial. Verificará el cumplimiento progresivo de los derechos. Tendrá el número de integrantes determinado por la ley, para asegurar la participación y representación igualitaria de los sectores público, social, privado y académico. La ley establecerá su funcionamiento.
+d) El Consejo Ciudadano fungirá como un órgano de consulta obligatoria y diálogo público, con carácter consultivo y propositivo en materia económica, social, cultural, territorial, ambiental y las demás relacionadas con la planeación para el desarrollo y la ordenación territorial. Verificará el cumplimiento progresivo de los derechos. Tendrá el número de integrantes determinado por la ley, para asegurar la participación y representación igualitaria de los sectores público, social, privado y académico. La ley establecerá su funcionamiento.
 
 4\. Las y los ciudadanos que integren la Junta de Gobierno y del Directorio Técnico deberán gozar de buena reputación y contar con reconocido mérito y trayectoria profesional y pública, en las materias relacionadas con la planeación del desarrollo.
 
@@ -987,23 +987,23 @@ Las y los ciudadanos que integren la Junta de Gobierno, el Directorio Técnico y
 
 5\. El Instituto tendrá las siguientes funciones:
 
-Formular el Plan General de Desarrollo y el Programa General de Ordenamiento Territorial, y sus actualizaciones;
+I. Formular el Plan General de Desarrollo y el Programa General de Ordenamiento Territorial, y sus actualizaciones;
 
-Integrar un sistema de información estadística y geográfica científico, público, accesible y transparente y elaborar los diagnósticos y estudios requeridos por los procesos de planeación y prospectiva. La información generada deberá estar disponible en formato abierto;
+II. Integrar un sistema de información estadística y geográfica científico, público, accesible y transparente y elaborar los diagnósticos y estudios requeridos por los procesos de planeación y prospectiva. La información generada deberá estar disponible en formato abierto;
 
-Elaborar el sistema de indicadores de la Ciudad de México a utilizar en las diversas etapas del proceso de planeación. Este sistema dará prioridad a la definición y actualización de los indicadores para la fijación de metas y el cumplimiento progresivo en materia de derechos humanos;
+III. Elaborar el sistema de indicadores de la Ciudad de México a utilizar en las diversas etapas del proceso de planeación. Este sistema dará prioridad a la definición y actualización de los indicadores para la fijación de metas y el cumplimiento progresivo en materia de derechos humanos;
 
-Elaborar los dictámenes técnicos para la actualización de los usos del suelo conforme a los principios y lineamientos previstos en esta Constitución y las leyes en la materia;
+IV. Elaborar los dictámenes técnicos para la actualización de los usos del suelo conforme a los principios y lineamientos previstos en esta Constitución y las leyes en la materia;
 
-Participar en la integración de los instrumentos de planeación para la Zona Metropolitana del Valle de México y en los acuerdos regionales en los que participe la Ciudad de México;
+V. Participar en la integración de los instrumentos de planeación para la Zona Metropolitana del Valle de México y en los acuerdos regionales en los que participe la Ciudad de México;
 
-Promover, convocar y capacitar a la ciudadanía y organizaciones sociales para participar en todas las etapas de los procesos de planeación y transparentar y difundir el conocimiento sobre la ciudad, mediante observatorios ciudadanos y otros mecanismos de participación ciudadana establecidos en esta Constitución y las leyes;
+VI. Promover, convocar y capacitar a la ciudadanía y organizaciones sociales para participar en todas las etapas de los procesos de planeación y transparentar y difundir el conocimiento sobre la ciudad, mediante observatorios ciudadanos y otros mecanismos de participación ciudadana establecidos en esta Constitución y las leyes;
 
-Verificar la congruencia y alineación entre la asignación presupuestal del gasto, las estrategias y acciones establecidas en el Plan General de Desarrollo y los demás planes y programas aprobados; así como generar recomendaciones, en caso de incongruencias;
+VII. Verificar la congruencia y alineación entre la asignación presupuestal del gasto, las estrategias y acciones establecidas en el Plan General de Desarrollo y los demás planes y programas aprobados; así como generar recomendaciones, en caso de incongruencias;
 
-Definir los lineamientos de los instrumentos de planeación de las alcaldías, asesorarlas y apoyarlas técnicamente en su elaboración; y
+VIII. Definir los lineamientos de los instrumentos de planeación de las alcaldías, asesorarlas y apoyarlas técnicamente en su elaboración; y
 
-Las demás que determinen esta Constitución y las leyes.
+IX. Las demás que determinen esta Constitución y las leyes.
 
 6\. El Instituto contará con una oficina especializada de consulta pública y participación social.
 
@@ -1063,29 +1063,29 @@ B. Gestión sustentable del agua
 
 3\. La política hídrica garantizará:
 
-La preservación, restauración y viabilidad del ciclo del agua;
+a) La preservación, restauración y viabilidad del ciclo del agua;
 
-La conservación, protección y recuperación de las zonas de recarga de los acuíferos, de los cuerpos de agua, humedales, ríos, presas y canales, así como la inyección de aguas al subsuelo;
+b) La conservación, protección y recuperación de las zonas de recarga de los acuíferos, de los cuerpos de agua, humedales, ríos, presas y canales, así como la inyección de aguas al subsuelo;
 
-La satisfacción de las necesidades de orden social, garantizando el acceso básico vital a todas las personas. El Gobierno de la Ciudad abastecerá el agua sin cargos a las viviendas en zonas urbanas que carezcan de conexión a la red pública;
+c) La satisfacción de las necesidades de orden social, garantizando el acceso básico vital a todas las personas. El Gobierno de la Ciudad abastecerá el agua sin cargos a las viviendas en zonas urbanas que carezcan de conexión a la red pública;
 
-El establecimiento de tarifas diferenciadas y progresivas de acuerdo a su consumo;
+d) El establecimiento de tarifas diferenciadas y progresivas de acuerdo a su consumo;
 
-La reducción de las pérdidas por fugas en las redes de distribución, para lo cual será prioritario invertir en la renovación, mantenimiento y reparación de la infraestructura hidráulica;
-
-*REFORMADO, G.O. 16 DE MAYO DE 2024*
-
-Una política pública de captación de agua pluvial, aprovechamiento y tratamiento de aguas grises y residuales, así como la explotación sustentable de acuíferos.
+e) La reducción de las pérdidas por fugas en las redes de distribución, para lo cual será prioritario invertir en la renovación, mantenimiento y reparación de la infraestructura hidráulica;
 
 *REFORMADO, G.O. 16 DE MAYO DE 2024*
 
-La elaboración y aplicación de un plan de infraestructura para el aprovechamiento, tratamiento y preservación del agua, así como para la captación y aprovechamiento de aguas pluviales, grises y residuales y la recuperación de los acuíferos;
-
-El acceso gratuito al agua potable para beber en espacios públicos, e
+f) Una política pública de captación de agua pluvial, aprovechamiento y tratamiento de aguas grises y residuales, así como la explotación sustentable de acuíferos.
 
 *REFORMADO, G.O. 16 DE MAYO DE 2024*
 
-El uso de materiales favorables en la construcción y rehabilitación de espacios públicos, incluyendo obras de pavimentación para captación y aprovechamiento de agua pluvial, aguas grises y aguas servidas, así como para la prevención de inundaciones y, si es el caso, también para su infiltración.
+g) La elaboración y aplicación de un plan de infraestructura para el aprovechamiento, tratamiento y preservación del agua, así como para la captación y aprovechamiento de aguas pluviales, grises y residuales y la recuperación de los acuíferos;
+
+h) El acceso gratuito al agua potable para beber en espacios públicos, e
+
+*REFORMADO, G.O. 16 DE MAYO DE 2024*
+
+i) El uso de materiales favorables en la construcción y rehabilitación de espacios públicos, incluyendo obras de pavimentación para captación y aprovechamiento de agua pluvial, aguas grises y aguas servidas, así como para la prevención de inundaciones y, si es el caso, también para su infiltración.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 3 DE OCTUBRE DE 2024*
 
@@ -1123,11 +1123,11 @@ C. Regulación del suelo.
 
 *REFORMADO, G.O. 7 DE AGOSTO DE 2023*
 
-Se establecerán principios e instrumentos asociados al desarrollo sustentable en el suelo de conservación, otorgándole al menos el mismo monto anual de presupuesto previsto en el año anterior y se promoverá la compensación o pagos por servicios ambientales y se evitará su ocupación irregular;
+a) Se establecerán principios e instrumentos asociados al desarrollo sustentable en el suelo de conservación, otorgándole al menos el mismo monto anual de presupuesto previsto en el año anterior y se promoverá la compensación o pagos por servicios ambientales y se evitará su ocupación irregular;
 
-Se promoverá el uso equitativo y eficiente del suelo urbano, privilegiando la vivienda, la densificación sujeta a las capacidades de equipamiento e infraestructura, de acuerdo a las características de la imagen urbana y la utilización de predios baldíos, con estricta observancia al Plan General de Desarrollo y el Programa General de Ordenamiento Territorial; y
+b) Se promoverá el uso equitativo y eficiente del suelo urbano, privilegiando la vivienda, la densificación sujeta a las capacidades de equipamiento e infraestructura, de acuerdo a las características de la imagen urbana y la utilización de predios baldíos, con estricta observancia al Plan General de Desarrollo y el Programa General de Ordenamiento Territorial; y
 
-Se definirán las áreas estratégicas para garantizar la viabilidad de los servicios ambientales.
+c) Se definirán las áreas estratégicas para garantizar la viabilidad de los servicios ambientales.
 
 6\. El Gobierno de la Ciudad regulará los cambios de uso de suelo, con la participación que corresponda al Congreso en los casos de alto impacto. La ley definirá los procedimientos para las modificaciones a los usos de suelo solicitados por un particular, dependencia u órgano de la administración pública local o federal ante el Gobierno de la Ciudad. En todos los casos se integrará un expediente para dictamen del Instituto de Planeación Democrática y Prospectiva, con la opinión de las alcaldías.
 
@@ -1139,23 +1139,23 @@ La ley deberá prever sanciones penales para aquellas personas servidoras públi
 
 7\. La regulación del uso del suelo considerará:
 
-La dotación de reservas territoriales en áreas urbanas consolidadas para destinarlas a la producción social del hábitat y la vivienda, infraestructura, equipamiento y servicios, espacio público, revitalización urbana, movilidad y transformación económica;
+a) La dotación de reservas territoriales en áreas urbanas consolidadas para destinarlas a la producción social del hábitat y la vivienda, infraestructura, equipamiento y servicios, espacio público, revitalización urbana, movilidad y transformación económica;
 
-La promoción de la regularización de los asentamientos precarios que no estén ubicados en zonas de alto riesgo, de preservación ecológica o en propiedad privada;
+b) La promoción de la regularización de los asentamientos precarios que no estén ubicados en zonas de alto riesgo, de preservación ecológica o en propiedad privada;
 
-La situación de los posesionarios de buena fe y el impulso de su regularización para promover su acceso a créditos para el acceso a subsidios o créditos para la producción social de la vivienda, sin demérito de que accedan a otros programas que puedan beneficiarlos;
+c) La situación de los posesionarios de buena fe y el impulso de su regularización para promover su acceso a créditos para el acceso a subsidios o créditos para la producción social de la vivienda, sin demérito de que accedan a otros programas que puedan beneficiarlos;
 
-La ley regulará la obligación de los propietarios de desarrollos inmobiliarios de pagar una compensación monetaria para mitigar el impacto urbano y ambiental, a fin de contribuir al desarrollo y mejoramiento del equipamiento urbano, la infraestructura vial e hidráulica y el espacio público. La ley establecerá las fórmula (sic) y criterios para la aplicación de dichos ingresos en las zonas de influencia o de afectación, en condiciones de equidad, transparencia y rendición de cuentas.
+d) La ley regulará la obligación de los propietarios de desarrollos inmobiliarios de pagar una compensación monetaria para mitigar el impacto urbano y ambiental, a fin de contribuir al desarrollo y mejoramiento del equipamiento urbano, la infraestructura vial e hidráulica y el espacio público. La ley establecerá las fórmula (sic) y criterios para la aplicación de dichos ingresos en las zonas de influencia o de afectación, en condiciones de equidad, transparencia y rendición de cuentas.
 
 *REFORMADO, G.O. 7 DE AGOSTO DE 2023*
 
-Los cambios de uso del suelo de público a privado se permitirán sólo en los casos que especifique la ley y el ordenamiento territorial;
+e) Los cambios de uso del suelo de público a privado se permitirán sólo en los casos que especifique la ley y el ordenamiento territorial;
 
-La vigencia de los cambios de uso del suelo, considerando el tiempo de ejecución de las obras y las circunstancias de su cancelación;
+f) La vigencia de los cambios de uso del suelo, considerando el tiempo de ejecución de las obras y las circunstancias de su cancelación;
 
-La improcedencia de la afirmativa ficta en los cambios de uso del suelo y certificados de zonificación; y
+g) La improcedencia de la afirmativa ficta en los cambios de uso del suelo y certificados de zonificación; y
 
-Los programas y planes parciales contemplarán cambios o actualizaciones de usos del suelo cuando se disponga de la dotación suficiente de infraestructura y servicios públicos.
+h) Los programas y planes parciales contemplarán cambios o actualizaciones de usos del suelo cuando se disponga de la dotación suficiente de infraestructura y servicios públicos.
 
 *[N. DE E. VÉASE G.O. DE 5 DE FEBRERO DE 2017, PÁGINA 32.]*
 
@@ -1191,33 +1191,33 @@ Esta Constitución reconoce la producción social y privada de vivienda.
 
 2\. Las autoridades establecerán una política habitacional acorde con el ordenamiento territorial, el desarrollo urbano y el uso del suelo, a fin de garantizar a sus habitantes el derecho a la vivienda adecuada que favorezca la integración social. Para ello:
 
-Procurarán la construcción de la vivienda adecuada que atienda a la población de menores ingresos;
+a) Procurarán la construcción de la vivienda adecuada que atienda a la población de menores ingresos;
 
-Determinarán la ubicación, densidad y normas de construcción para el desarrollo de vivienda, en colaboración con los organismos federales y locales y con los promotores privados y sociales, con base en las políticas de suelo urbano y reservas territoriales;
+b) Determinarán la ubicación, densidad y normas de construcción para el desarrollo de vivienda, en colaboración con los organismos federales y locales y con los promotores privados y sociales, con base en las políticas de suelo urbano y reservas territoriales;
 
-Establecerán programas que cubran al conjunto de sectores sociales que enfrentan carencias habitacionales, favoreciendo a las personas en situación de pobreza y a los grupos de atención prioritaria, sin condicionamiento político;
+c) Establecerán programas que cubran al conjunto de sectores sociales que enfrentan carencias habitacionales, favoreciendo a las personas en situación de pobreza y a los grupos de atención prioritaria, sin condicionamiento político;
 
-Asegurarán que las políticas en la materia contemplen la vivienda nueva terminada, la progresiva, el mejoramiento y consolidación de viviendas en proceso, así como el mantenimiento, rehabilitación y adaptación para personas con discapacidad, de las viviendas y unidades habitacionales que lo requieran.
+d) Asegurarán que las políticas en la materia contemplen la vivienda nueva terminada, la progresiva, el mejoramiento y consolidación de viviendas en proceso, así como el mantenimiento, rehabilitación y adaptación para personas con discapacidad, de las viviendas y unidades habitacionales que lo requieran.
 
 Es de interés público la promoción, recuperación y reciclaje de inmuebles en riesgo estructural, físico y social, en abandono o en extrema degradación para el desarrollo de vivienda, preferentemente popular de interés social;
 
-Adoptarán medidas que contribuyan a la sustentabilidad ambiental;
+e) Adoptarán medidas que contribuyan a la sustentabilidad ambiental;
 
-Con el fin de promover la cohesión social y la disminución de las desigualdades, el Gobierno de la Ciudad deberá inhibir la exclusión y segmentación social en las colonias;
+f) Con el fin de promover la cohesión social y la disminución de las desigualdades, el Gobierno de la Ciudad deberá inhibir la exclusión y segmentación social en las colonias;
 
-Establecerán mecanismos que promuevan la vivienda de arrendamiento pública, social y privada; y
+g) Establecerán mecanismos que promuevan la vivienda de arrendamiento pública, social y privada; y
 
-En los casos que requieran el desplazamiento de personas por razones de interés público, se indemnizará y reubicará inmediatamente a sus residentes en lugares seguros, cercanos y en condiciones iguales o mejores a la vivienda de origen. En caso de no ser esto posible, se ofrecerá protección legal y opciones para la reposición de la vivienda afectada.
+h) En los casos que requieran el desplazamiento de personas por razones de interés público, se indemnizará y reubicará inmediatamente a sus residentes en lugares seguros, cercanos y en condiciones iguales o mejores a la vivienda de origen. En caso de no ser esto posible, se ofrecerá protección legal y opciones para la reposición de la vivienda afectada.
 
 3\. El Gobierno de la Ciudad protegerá y apoyará la producción social de la vivienda y del hábitat que realizan sus habitantes en forma individual u organizada, sin fines de lucro. Para tales efectos:
 
-Asignará recursos y formulará los instrumentos jurídicos, financieros y administrativos de inducción y fomento adecuados a esta forma de producción en sus diversas modalidades;
+a) Asignará recursos y formulará los instrumentos jurídicos, financieros y administrativos de inducción y fomento adecuados a esta forma de producción en sus diversas modalidades;
 
-Fomentará la vivienda cooperativa en sus diversas modalidades. La ley en la materia regulará su constitución, funcionamiento y formas de tenencia;
+b) Fomentará la vivienda cooperativa en sus diversas modalidades. La ley en la materia regulará su constitución, funcionamiento y formas de tenencia;
 
-Promoverá la asesoría integral para el desarrollo de estos proyectos; y
+c) Promoverá la asesoría integral para el desarrollo de estos proyectos; y
 
-Dará prioridad en el acceso al suelo a quienes impulsen proyectos que integren áreas de convivencia social, servicios educativos, espacios públicos, productivos y otros servicios.
+d) Dará prioridad en el acceso al suelo a quienes impulsen proyectos que integren áreas de convivencia social, servicios educativos, espacios públicos, productivos y otros servicios.
 
 4\. La política de vivienda será ejecutada por un organismo público descentralizado que facilite el acceso a las personas, familias y grupos sociales a una vivienda adecuada, con las condiciones previstas en esta Constitución, para el beneficio individual, el fortalecimiento del patrimonio familiar y la convivencia social.
 
@@ -1227,31 +1227,31 @@ F. Infraestructura física y tecnológica
 
 2\. En materia de infraestructura, el Plan General de Desarrollo precisará:
 
-El impacto de la inversión para mejorar, de manera específica tanto la entrega de los servicios públicos, como el buen funcionamiento e imagen pública de la ciudad;
+a) El impacto de la inversión para mejorar, de manera específica tanto la entrega de los servicios públicos, como el buen funcionamiento e imagen pública de la ciudad;
 
-Las características etarias, de género o discapacidad y aquellas otras que se justifiquen, así como criterios de accesibilidad y diseño universal para mejorar las condiciones de equidad y funcionalidad en la provisión de los servicios públicos;
+b) Las características etarias, de género o discapacidad y aquellas otras que se justifiquen, así como criterios de accesibilidad y diseño universal para mejorar las condiciones de equidad y funcionalidad en la provisión de los servicios públicos;
 
-Los criterios de aprovechamiento óptimo de la infraestructura, equipamiento y mobiliario para incorporar servicios múltiples;
+c) Los criterios de aprovechamiento óptimo de la infraestructura, equipamiento y mobiliario para incorporar servicios múltiples;
 
-La importancia de las niñas, niños y adolescentes como parámetro y garantía para las necesidades de todas las personas en la ciudad;
+d) La importancia de las niñas, niños y adolescentes como parámetro y garantía para las necesidades de todas las personas en la ciudad;
 
-La integración de sistemas propios de generación y abasto de energía, así como la incorporación progresiva de energías limpias;
+e) La integración de sistemas propios de generación y abasto de energía, así como la incorporación progresiva de energías limpias;
 
-La elaboración de los criterios de intervención para los programas anuales del Gobierno de la Ciudad y de las alcaldías;
+f) La elaboración de los criterios de intervención para los programas anuales del Gobierno de la Ciudad y de las alcaldías;
 
-Las medidas necesarias y suficientes para cubrir el financiamiento de la operación y la inversión en los sistemas, y para que las tarifas de los servicios públicos sean accesibles, asequibles y progresivas en función del consumo; y
+g) Las medidas necesarias y suficientes para cubrir el financiamiento de la operación y la inversión en los sistemas, y para que las tarifas de los servicios públicos sean accesibles, asequibles y progresivas en función del consumo; y
 
-Los mecanismos que garanticen la conectividad en la ciudad, especialmente en el espacio público.
+h) Los mecanismos que garanticen la conectividad en la ciudad, especialmente en el espacio público.
 
 3\. La planeación financiera de la Ciudad y de las alcaldías preverá los recursos para la infraestructura, equipamiento y mobiliario urbanos de conformidad con la situación de la hacienda pública de la entidad.
 
 4\. El Gobierno de la Ciudad y las alcaldías, en el ámbito de sus competencias:
 
-Elaborarán planes y programas de corto y mediano plazo, en concurrencia con los sectores social y privado, para desarrollo, inversión y operación de infraestructura hidráulica, agua y saneamiento, movilidad, abasto de energía y telecomunicaciones, en concurrencia con los sectores social y privado;
+a) Elaborarán planes y programas de corto y mediano plazo, en concurrencia con los sectores social y privado, para desarrollo, inversión y operación de infraestructura hidráulica, agua y saneamiento, movilidad, abasto de energía y telecomunicaciones, en concurrencia con los sectores social y privado;
 
-Formularán planes y programas de corto y de mediano plazo de equipamiento urbano, entendiéndose por éste los inmuebles e instalaciones para prestar a la población servicios públicos de administración, educación y cultura, abasto y comercio, salud y asistencia, deporte y recreación, movilidad, transporte y otros; y
+b) Formularán planes y programas de corto y de mediano plazo de equipamiento urbano, entendiéndose por éste los inmuebles e instalaciones para prestar a la población servicios públicos de administración, educación y cultura, abasto y comercio, salud y asistencia, deporte y recreación, movilidad, transporte y otros; y
 
-Proveerán el mobiliario urbano para la ciudad, entendiéndose por ello los elementos complementarios al equipamiento urbano, ya sean fijos, móviles, permanentes o temporales, ubicados en la vía pública o en espacios públicos que forman parte de la imagen de la ciudad, de acuerdo con lo que determinen las leyes correspondientes.
+c) Proveerán el mobiliario urbano para la ciudad, entendiéndose por ello los elementos complementarios al equipamiento urbano, ya sean fijos, móviles, permanentes o temporales, ubicados en la vía pública o en espacios públicos que forman parte de la imagen de la ciudad, de acuerdo con lo que determinen las leyes correspondientes.
 
 5\. Toda intervención en la vía pública o el equipamiento urbano cumplirá con los requisitos que establezca la ley correspondiente, para garantizar la realización de la obra y la reparación de eventuales daños.
 
@@ -1305,25 +1305,25 @@ H. Movilidad y accesibilidad
 
 3\. Las autoridades de la Ciudad desarrollarán y ejecutarán políticas de movilidad, para lo cual deberán:
 
-Impulsar, a través de un plan de movilidad, la transición gradual hacia patrones donde predominen formas de movilidad colectivas, no motorizadas, motorizadas no contaminantes, peatonales, así como a base de nuevas tecnologías;
+a) Impulsar, a través de un plan de movilidad, la transición gradual hacia patrones donde predominen formas de movilidad colectivas, no motorizadas, motorizadas no contaminantes, peatonales, así como a base de nuevas tecnologías;
 
-Privilegiar el desarrollo y la consolidación del transporte público colectivo;
+b) Privilegiar el desarrollo y la consolidación del transporte público colectivo;
 
-Estimular el uso de vehículos no contaminantes o de bajas emisiones a la atmósfera, y la creación de infraestructura conectada y segura para peatones y ciclistas;
+c) Estimular el uso de vehículos no contaminantes o de bajas emisiones a la atmósfera, y la creación de infraestructura conectada y segura para peatones y ciclistas;
 
-Promover el uso de sistemas inteligentes y tecnologías que permitan mayor fluidez a la circulación del tránsito vehicular, así como el mantenimiento óptimo de las vialidades, y regular los estacionamientos;
+d) Promover el uso de sistemas inteligentes y tecnologías que permitan mayor fluidez a la circulación del tránsito vehicular, así como el mantenimiento óptimo de las vialidades, y regular los estacionamientos;
 
-Promover y desarrollar paraderos y centros especializados de transferencia modal con el equipamiento requerido para garantizar la seguridad y el confort de los usuarios;
+e) Promover y desarrollar paraderos y centros especializados de transferencia modal con el equipamiento requerido para garantizar la seguridad y el confort de los usuarios;
 
-Regular el equipamiento adecuado en las vías y edificaciones de uso público para permitir la accesibilidad de las personas;
+f) Regular el equipamiento adecuado en las vías y edificaciones de uso público para permitir la accesibilidad de las personas;
 
-Realizar campañas de educación en favor de una nueva cultura cívica de la movilidad, fomentar la fluidez, seguridad vial y prevención de incidentes y accidentes de tránsito, así como el carácter público de las calles y de las vialidades;
+g) Realizar campañas de educación en favor de una nueva cultura cívica de la movilidad, fomentar la fluidez, seguridad vial y prevención de incidentes y accidentes de tránsito, así como el carácter público de las calles y de las vialidades;
 
-Impulsar una participación corresponsable y equitativa de las y los ciudadanos en las políticas públicas;
+h) Impulsar una participación corresponsable y equitativa de las y los ciudadanos en las políticas públicas;
 
-Promover, bajo con criterios de equidad, la coordinación con otras entidades en los sistemas de movilidad metropolitana; y
+i) Promover, bajo con criterios de equidad, la coordinación con otras entidades en los sistemas de movilidad metropolitana; y
 
-Los demás que establezca la ley.
+j) Los demás que establezca la ley.
 
 4\. Corresponde al Gobierno de la Ciudad autorizar y regular la prestación de servicios públicos de transporte de personas por particulares y las tarifas correspondientes, en los términos que establezca la ley.
 
@@ -1333,25 +1333,25 @@ Las autorizaciones o concesiones para el servicio de transporte público colecti
 
 El Gobierno de la Ciudad establecerá mecanismos de apoyo financiero directo a los sistemas de movilidad y transporte colectivo para asegurar su cobertura, eficiencia y confort, los cuales serán fondeados con instrumentos fiscales y económicos de interiorización de costos ambientales.
 
-Vulnerabilidad, resiliencia, prevención y mitigación de riesgos
+I. Vulnerabilidad, resiliencia, prevención y mitigación de riesgos
 
 1\. El Gobierno de la Ciudad garantizará la seguridad de las personas, estableciendo medidas de prevención, mitigación y gestión integral de riesgos que reduzcan la vulnerabilidad ante eventos originados por fenómenos naturales y por la actividad humana. Asimismo:
 
-Deberá informar y prevenir a la población, en formatos accesibles para todos, ante los riesgos que amenacen su existencia mediante la elaboración de diagnósticos y atlas de riesgos, instrumentos de monitoreo, pronósticos, alerta temprana y los demás que establezca la ley;
+a) Deberá informar y prevenir a la población, en formatos accesibles para todos, ante los riesgos que amenacen su existencia mediante la elaboración de diagnósticos y atlas de riesgos, instrumentos de monitoreo, pronósticos, alerta temprana y los demás que establezca la ley;
 
-Implantará la coordinación interinstitucional para la prevención, mitigación, auxilio, atención, recuperación y reconstrucción ante la ocurrencia de una emergencia, siniestro o desastre, privilegiando la integridad de las personas, su patrimonio y la protección de los animales en su calidad de seres sintientes;
+b) Implantará la coordinación interinstitucional para la prevención, mitigación, auxilio, atención, recuperación y reconstrucción ante la ocurrencia de una emergencia, siniestro o desastre, privilegiando la integridad de las personas, su patrimonio y la protección de los animales en su calidad de seres sintientes;
 
-Realizará programas participativos de reubicación de las personas y familias de escasos recursos que habiten en zonas y edificaciones de riesgo en condiciones que compensen sus pérdidas patrimoniales, mantengan sus redes sociales de apoyo y mejoren su calidad de vida;
+c) Realizará programas participativos de reubicación de las personas y familias de escasos recursos que habiten en zonas y edificaciones de riesgo en condiciones que compensen sus pérdidas patrimoniales, mantengan sus redes sociales de apoyo y mejoren su calidad de vida;
 
-Establecerá los mecanismos necesarios para garantizar dichas compensaciones en los casos de responsabilidad de las empresas inmobiliarias, y podrá expropiar, demoler y rehabilitar inmuebles riesgosos;
+d) Establecerá los mecanismos necesarios para garantizar dichas compensaciones en los casos de responsabilidad de las empresas inmobiliarias, y podrá expropiar, demoler y rehabilitar inmuebles riesgosos;
 
-En situaciones de emergencia o desastre, garantizará la seguridad ciudadana, implementando medidas que tomen en cuenta todas las características de la población, brindará atención médica prehospitalaria y hospitalaria, y garantizará la infraestructura disponible;
+e) En situaciones de emergencia o desastre, garantizará la seguridad ciudadana, implementando medidas que tomen en cuenta todas las características de la población, brindará atención médica prehospitalaria y hospitalaria, y garantizará la infraestructura disponible;
 
-Desarrollará la cultura de la seguridad y la resiliencia, promoviendo la participación ciudadana, el voluntariado, la autoprotección, la corresponsabilidad, la ayuda mutua y el auxilio a la población;
+f) Desarrollará la cultura de la seguridad y la resiliencia, promoviendo la participación ciudadana, el voluntariado, la autoprotección, la corresponsabilidad, la ayuda mutua y el auxilio a la población;
 
-A través de un organismo público garante de la gestión integral de riesgos, diseñará y ejecutará, con base en los principios de diseño universal y accesibilidad, la preparación y respuesta para la reducción del riesgo y la prevención y atención de desastres, fortaleciendo el cuerpo de primera respuesta, conforme a lo que determine la ley en la materia; y
+g) A través de un organismo público garante de la gestión integral de riesgos, diseñará y ejecutará, con base en los principios de diseño universal y accesibilidad, la preparación y respuesta para la reducción del riesgo y la prevención y atención de desastres, fortaleciendo el cuerpo de primera respuesta, conforme a lo que determine la ley en la materia; y
 
-Llevará a cabo las demás acciones que establezca la ley.
+h) Llevará a cabo las demás acciones que establezca la ley.
 
 2\. El Gobierno de la Ciudad desarrollará un plan a largo plazo de adaptación al cambio climático.
 
@@ -1369,19 +1369,19 @@ A. De la política social
 
 1\. Se establecerá y operará un sistema general de bienestar social, articulado, incluyente, participativo y transparente vinculado a la estrategia de desarrollo redistributivo, al que concurrirán las instancias encargadas de las materias correspondientes. El sistema considerará al menos los siguientes elementos:
 
-Las políticas y programas del sistema se diseñarán, ejecutarán y evaluarán de acuerdo a los indicadores, metodologías y metas de progresividad que definan el Instituto de Planeación Democrática y Prospectiva y el Consejo de Evaluación de la Ciudad de México; en el ámbito de sus respectivas competencias;
+a) Las políticas y programas del sistema se diseñarán, ejecutarán y evaluarán de acuerdo a los indicadores, metodologías y metas de progresividad que definan el Instituto de Planeación Democrática y Prospectiva y el Consejo de Evaluación de la Ciudad de México; en el ámbito de sus respectivas competencias;
 
-La ampliación del acceso, la mejoría en la calidad y la actualización de los servicios públicos que incidan en la calidad de vida de los habitantes de la Ciudad;
+b) La ampliación del acceso, la mejoría en la calidad y la actualización de los servicios públicos que incidan en la calidad de vida de los habitantes de la Ciudad;
 
-La ampliación, actualización, recuperación y mantenimiento de la infraestructura y los equipamientos correspondientes, en igualdad de condiciones de calidad y proporcionalidad en todo el territorio de la Ciudad de México, en tanto son la base material para la prestación de los servicios;
+c) La ampliación, actualización, recuperación y mantenimiento de la infraestructura y los equipamientos correspondientes, en igualdad de condiciones de calidad y proporcionalidad en todo el territorio de la Ciudad de México, en tanto son la base material para la prestación de los servicios;
 
-El desarrollo y la operación eficiente y transparente de los sistemas de educación, salud, asistencia social, cuidados, cultura y deporte en forma articulada en todo el territorio de la Ciudad;
+d) El desarrollo y la operación eficiente y transparente de los sistemas de educación, salud, asistencia social, cuidados, cultura y deporte en forma articulada en todo el territorio de la Ciudad;
 
-La inclusión de la perspectiva de los grupos de atención prioritaria en la planeación y ejecución de todas las políticas y programas del gobierno y las alcaldías de la Ciudad de México, y el desarrollo de los sistemas especializados para su atención;
+e) La inclusión de la perspectiva de los grupos de atención prioritaria en la planeación y ejecución de todas las políticas y programas del gobierno y las alcaldías de la Ciudad de México, y el desarrollo de los sistemas especializados para su atención;
 
-La promoción de sistemas de aseguramiento social de los habitantes de la Ciudad; y
+f) La promoción de sistemas de aseguramiento social de los habitantes de la Ciudad; y
 
-Los mecanismos para hacer efectivo el derecho al mínimo vital para una vida digna, dando prioridad a las personas en situación de pobreza, que se establecerán de conformidad con los criterios de progresividad, con los indicadores que determine el organismo constitucional federal competente y las metas evaluables que fije el organismo local correspondiente.
+g) Los mecanismos para hacer efectivo el derecho al mínimo vital para una vida digna, dando prioridad a las personas en situación de pobreza, que se establecerán de conformidad con los criterios de progresividad, con los indicadores que determine el organismo constitucional federal competente y las metas evaluables que fije el organismo local correspondiente.
 
 La legislación en la materia contendrá los criterios y procedimientos para los programas sociales públicos, las transferencias monetarias y los demás instrumentos que se apliquen, asegurando el uso eficaz y transparente de los mecanismos financieros que para el efecto se dispongan.
 
@@ -1401,15 +1401,15 @@ B. De la política económica
 
 3\. Las instituciones gubernamentales proveerán, bajo las modalidades que dicte el interés público, lo necesario para que:
 
-La actividad económica sea objeto de protección y apoyo;
+a) La actividad económica sea objeto de protección y apoyo;
 
-La empresa, la acción comunitaria y de cooperativas, las organizaciones sociales y colectivas de productores, comerciantes y consumidores sean objeto de fomento y apoyo;
+b) La empresa, la acción comunitaria y de cooperativas, las organizaciones sociales y colectivas de productores, comerciantes y consumidores sean objeto de fomento y apoyo;
 
-Se promueva el intercambio justo y equitativo, apegado a las leyes y procurando el beneficio entre las zonas rurales y urbanas de la ciudad;
+c) Se promueva el intercambio justo y equitativo, apegado a las leyes y procurando el beneficio entre las zonas rurales y urbanas de la ciudad;
 
-Se impulse al sector social y solidario de la economía a través de políticas para su constitución, desarrollo y fortalecimiento de sus capacidades y competencias; y
+d) Se impulse al sector social y solidario de la economía a través de políticas para su constitución, desarrollo y fortalecimiento de sus capacidades y competencias; y
 
-Se promueva el desarrollo rural integral y sustentable que garantice a los núcleos de población comunal y ejidal, el bienestar e incorporación al desarrollo de la ciudad, fomentando las actividades económicas en el ámbito rural, con obras de infraestructura, financiamiento, capacitación y asistencia técnica.
+e) Se promueva el desarrollo rural integral y sustentable que garantice a los núcleos de población comunal y ejidal, el bienestar e incorporación al desarrollo de la ciudad, fomentando las actividades económicas en el ámbito rural, con obras de infraestructura, financiamiento, capacitación y asistencia técnica.
 
 4\. Las autoridades de la Ciudad promoverán activamente la economía innovadora y del conocimiento, compatible con la generación de mayor valor agregado, mejores remuneraciones, la protección de los ecosistemas y las demás prioritarias para el desarrollo de la ciudad.
 
@@ -1609,27 +1609,27 @@ C. Egresos
 
 D. Alcaldías
 
-De los ingresos
+I. De los ingresos
 
 Sujeto a las previsiones de ingresos de la hacienda pública de la Ciudad de México, las alcaldías contarán con los recursos públicos siguientes:
 
-Las participaciones, aportaciones y demás ingresos de procedencia federal, de conformidad con las leyes de la materia;
+a) Las participaciones, aportaciones y demás ingresos de procedencia federal, de conformidad con las leyes de la materia;
 
-Los recursos de aplicación automática que generen;
+b) Los recursos de aplicación automática que generen;
 
-Las asignaciones determinadas para sus presupuestos, contempladas en el Presupuesto de Egresos de la Ciudad de México; y
+c) Las asignaciones determinadas para sus presupuestos, contempladas en el Presupuesto de Egresos de la Ciudad de México; y
 
-Los ingresos provenientes del fondo establecido en el artículo 55 de esta Constitución.
+d) Los ingresos provenientes del fondo establecido en el artículo 55 de esta Constitución.
 
-Bases para la determinación de criterios y fórmulas
+II. Bases para la determinación de criterios y fórmulas
 
 1\. El Congreso de la Ciudad de México expedirá las normas correspondientes en materia hacendaria, las cuales establecerán los criterios y fórmulas para la asignación presupuestal a las demarcaciones territoriales, de conformidad con lo siguiente:
 
-Para la asignación del gasto público se considerará: población residente y flotante; población en situación de pobreza; marginación y rezago social; extensión territorial, áreas verdes y suelo de conservación; inversión en infraestructura, servicios públicos y equipamiento urbano, así como su mantenimiento;
+a) Para la asignación del gasto público se considerará: población residente y flotante; población en situación de pobreza; marginación y rezago social; extensión territorial, áreas verdes y suelo de conservación; inversión en infraestructura, servicios públicos y equipamiento urbano, así como su mantenimiento;
 
-Las participaciones federales se aplicarán conforme a los porcentajes y criterios establecidos en la normatividad aplicable;
+b) Las participaciones federales se aplicarán conforme a los porcentajes y criterios establecidos en la normatividad aplicable;
 
-El presupuesto asignado a las alcaldías, proveniente de los recursos señalados en el inciso c), fracción I del presente apartado, no podrá ser menor en términos porcentuales, a lo que éste representó en el ejercicio fiscal inmediato anterior, respecto al presupuesto total de la Ciudad de México, salvo los casos excepcionales que la ley determine.
+c) El presupuesto asignado a las alcaldías, proveniente de los recursos señalados en el inciso c), fracción I del presente apartado, no podrá ser menor en términos porcentuales, a lo que éste representó en el ejercicio fiscal inmediato anterior, respecto al presupuesto total de la Ciudad de México, salvo los casos excepcionales que la ley determine.
 
 2\. El Fondo establecido en el artículo 55, de la presente Constitución será adicional al monto que reciban las alcaldías por los conceptos de los incisos a), b) y c) de la fracción I del presente apartado, a la fecha de entrada en vigor de las disposiciones contenidas en este precepto.
 
@@ -1641,23 +1641,23 @@ El presupuesto asignado a las alcaldías, proveniente de los recursos señalados
 
 En ningún caso los recursos de este fondo podrán transferirse a otros rubros o partidas de gasto.
 
-De la autonomía del ejercicio presupuestal
+III. De la autonomía del ejercicio presupuestal
 
 1\. En el ejercicio de sus presupuestos, las alcaldías gozarán de las facultades siguientes:
 
-Elaborar el Presupuesto de Egresos de sus demarcaciones, el cual será aprobado por su respectivo concejo, y se enviará a la o el Jefe de Gobierno para su integración al proyecto de Presupuesto de Egresos de la Ciudad;
+a) Elaborar el Presupuesto de Egresos de sus demarcaciones, el cual será aprobado por su respectivo concejo, y se enviará a la o el Jefe de Gobierno para su integración al proyecto de Presupuesto de Egresos de la Ciudad;
 
-Administrar y ejercer con autonomía sus presupuestos, sujetándose a las leyes y reglamentos de la materia;
+b) Administrar y ejercer con autonomía sus presupuestos, sujetándose a las leyes y reglamentos de la materia;
 
-Elaborar y programar los calendarios presupuestales;
+c) Elaborar y programar los calendarios presupuestales;
 
-Disponer de los recursos asignados en sus presupuestos y efectuar los pagos con cargo a los mismos, conforme a las ministraciones de recursos que reciban, debiendo registrar y contabilizar sus operaciones en el sistema de contabilidad gubernamental, de acuerdo con la normatividad federal y local de la materia;
+d) Disponer de los recursos asignados en sus presupuestos y efectuar los pagos con cargo a los mismos, conforme a las ministraciones de recursos que reciban, debiendo registrar y contabilizar sus operaciones en el sistema de contabilidad gubernamental, de acuerdo con la normatividad federal y local de la materia;
 
-Autorizar las adecuaciones presupuestarias, de conformidad con la ley;
+e) Autorizar las adecuaciones presupuestarias, de conformidad con la ley;
 
-Determinar, en los casos de aumento o disminución de ingresos en el presupuesto, los ajustes que correspondan sujetándose a la normatividad aplicable; y
+f) Determinar, en los casos de aumento o disminución de ingresos en el presupuesto, los ajustes que correspondan sujetándose a la normatividad aplicable; y
 
-Captar, registrar, administrar y ejercer los recursos de aplicación automática que generen.
+g) Captar, registrar, administrar y ejercer los recursos de aplicación automática que generen.
 
 2\. Del presupuesto que el Congreso de la Ciudad les autorice en el correspondiente Decreto de Presupuesto de Egresos, cada una de las alcaldías deberá destinar al menos el 22% a proyectos de inversión en Infraestructura, equipamiento urbano y servicios públicos en todas las colonias, pueblos, barrios originarios y comunidades indígenas de la demarcación territorial. Dentro de este porcentaje se incluyen los recursos que la Alcaldía ejerza con cargo al fondo referido al apartado D, fracción II de este artículo.
 
@@ -1675,13 +1675,13 @@ De las y los originarios, habitantes, vecinos y transeúntes
 
 En la Ciudad de México se entiende por:
 
-Originarias, a las personas nacidas en su territorio, así como a sus hijos e hijas;
+a) Originarias, a las personas nacidas en su territorio, así como a sus hijos e hijas;
 
-Habitantes, a las personas que residan en la Ciudad;
+b) Habitantes, a las personas que residan en la Ciudad;
 
-Vecinas, a las personas que residen por más de seis meses. Esta calidad no se perderá en los casos que la ley establezca; y
+c) Vecinas, a las personas que residen por más de seis meses. Esta calidad no se perderá en los casos que la ley establezca; y
 
-Transeúntes, a las personas que no cumplan con las características anteriores y transitan por su territorio.
+d) Transeúntes, a las personas que no cumplan con las características anteriores y transitan por su territorio.
 
 ###### Artículo 23.
 
@@ -1691,31 +1691,31 @@ Deberes de las personas en la ciudad
 
 2\. Son deberes de las personas en la Ciudad de México:
 
-Ejercer y respetar los derechos reconocidos en esta Constitución y contribuir al acceso universal de los mismos, así como tratar a todas las personas con dignidad y sin discriminación;
+a) Ejercer y respetar los derechos reconocidos en esta Constitución y contribuir al acceso universal de los mismos, así como tratar a todas las personas con dignidad y sin discriminación;
 
-Conocer y cumplir las disposiciones de la presente Constitución y las leyes que de ella emanen;
+b) Conocer y cumplir las disposiciones de la presente Constitución y las leyes que de ella emanen;
 
-Respetar y coadyuvar en el desarrollo integral de los miembros de las familias;
+c) Respetar y coadyuvar en el desarrollo integral de los miembros de las familias;
 
-Proteger, preservar y generar un medio ambiente sano y utilizar los recursos naturales de modo racional y sustentable;
+d) Proteger, preservar y generar un medio ambiente sano y utilizar los recursos naturales de modo racional y sustentable;
 
 *REFORMADO, G.O. 24 DE DICIEMBRE DE 2025*
 
-Respetar la vida y la integridad de los animales como seres sintientes, brindarles un trato digno y respetuoso, quedando prohibido su maltrato en los términos que dispone esta Constitución;
+e) Respetar la vida y la integridad de los animales como seres sintientes, brindarles un trato digno y respetuoso, quedando prohibido su maltrato en los términos que dispone esta Constitución;
 
-Contribuir al gasto público, conforme lo dispongan las leyes;
+f) Contribuir al gasto público, conforme lo dispongan las leyes;
 
-Denunciar conductas que pudieran ser constitutivas de un delito, particularmente actos de corrupción;
+g) Denunciar conductas que pudieran ser constitutivas de un delito, particularmente actos de corrupción;
 
-Promover la defensa del interés general por encima del interés particular;
+h) Promover la defensa del interés general por encima del interés particular;
 
-Ser solidario con la comunidad y ayudar a otras personas en caso de un accidente o desastre natural, así como prestar a las autoridades el auxilio para el que fueren legalmente requeridos;
+i) Ser solidario con la comunidad y ayudar a otras personas en caso de un accidente o desastre natural, así como prestar a las autoridades el auxilio para el que fueren legalmente requeridos;
 
-Conocer, valorar y conservar el patrimonio cultural, natural y rural de la ciudad, así como cuidar y respetar los bienes públicos;
+j) Conocer, valorar y conservar el patrimonio cultural, natural y rural de la ciudad, así como cuidar y respetar los bienes públicos;
 
-Participar en la vida política, cívica y comunitaria, de manera honesta y transparente; y
+k) Participar en la vida política, cívica y comunitaria, de manera honesta y transparente; y
 
-Promover los valores comunitarios.
+l) Promover los valores comunitarios.
 
 ###### Artículo 24.
 
@@ -1767,9 +1767,9 @@ C. Referéndum
 
 1\. Se reconoce el derecho ciudadano a aprobar mediante referéndum las reformas a esta Constitución conforme a lo establecido en el artículo 69 de esta Constitución, así como a las demás disposiciones normativas de carácter general que sean competencia del Congreso de la Ciudad de México, a solicitud de:
 
-Al menos el cero punto cuatro por ciento de las y los ciudadanos inscritos en la lista nominal de electores de la Ciudad; y
+a) Al menos el cero punto cuatro por ciento de las y los ciudadanos inscritos en la lista nominal de electores de la Ciudad; y
 
-Dos terceras partes de las y los integrantes del Congreso de la Ciudad.
+b) Dos terceras partes de las y los integrantes del Congreso de la Ciudad.
 
 2\. Las decisiones legislativas en las materias de derechos humanos, penal o tributaria, no serán sometidas a referéndum.
 
@@ -1779,13 +1779,13 @@ D. Plebiscito
 
 1\. Las y los ciudadanos tienen derecho a ser consultados en plebiscito para aprobar o rechazar decisiones públicas que sean competencia del Poder Ejecutivo de la Ciudad o de las alcaldías, a solicitud de:
 
-Al menos el cero punto cuatro por ciento de las personas inscritas en la lista nominal de electores del ámbito respectivo;
+a) Al menos el cero punto cuatro por ciento de las personas inscritas en la lista nominal de electores del ámbito respectivo;
 
-La persona titular de la Jefatura de Gobierno;
+b) La persona titular de la Jefatura de Gobierno;
 
-Una tercera parte de las y los integrantes del Congreso de la Ciudad de México; y
+c) Una tercera parte de las y los integrantes del Congreso de la Ciudad de México; y
 
-Las dos terceras partes de las alcaldías.
+d) Las dos terceras partes de las alcaldías.
 
 2\. Las decisiones en materia de derechos humanos, penal, tributaria y fiscal no podrán ser sometidas a plebiscito.
 
@@ -1799,17 +1799,17 @@ F. Consulta popular
 
 1\. Las y los ciudadanos tienen derecho a la consulta popular sobre temas de trascendencia de la Ciudad. El Congreso de la Ciudad de México convocará a la consulta, a solicitud de:
 
-Al menos el dos por ciento de las personas inscritas en la lista nominal de electores de la Ciudad;
+a) Al menos el dos por ciento de las personas inscritas en la lista nominal de electores de la Ciudad;
 
-La persona titular de la Jefatura de Gobierno;
+b) La persona titular de la Jefatura de Gobierno;
 
-Una tercera parte de las y los integrantes del Congreso de la Ciudad de México;
+c) Una tercera parte de las y los integrantes del Congreso de la Ciudad de México;
 
-Un tercio de las alcaldías;
+d) Un tercio de las alcaldías;
 
-El equivalente al diez por ciento de los Comités Ciudadanos o las Asambleas Ciudadanas; y
+e) El equivalente al diez por ciento de los Comités Ciudadanos o las Asambleas Ciudadanas; y
 
-El equivalente al diez por ciento de los pueblos y barrios originarios y comunidades indígenas residentes.
+f) El equivalente al diez por ciento de los pueblos y barrios originarios y comunidades indígenas residentes.
 
 *REFORMADO, G.O. 23 DE DICIEMBRE DE 2024*
 
@@ -1887,31 +1887,31 @@ B. Partidos políticos
 
 7\. La ley señalará:
 
-El contenido mínimo de los documentos básicos que rijan la vida interna de los partidos políticos locales y garantizará que estos sean democráticos, respeten los derechos de las y los militantes, candidatos y ciudadanos y contribuyan a la difusión de la cultura cívica democrática;
+I. El contenido mínimo de los documentos básicos que rijan la vida interna de los partidos políticos locales y garantizará que estos sean democráticos, respeten los derechos de las y los militantes, candidatos y ciudadanos y contribuyan a la difusión de la cultura cívica democrática;
 
 *ADICIONADO, G.O. 24 DE NOVIEMBRE DE 2023*
 
 Asimismo, deberá establecer los mecanismos necesarios para que los partidos políticos garanticen la prevención, atención, sanción y erradicación de la violencia política en razón de género en sus procedimientos;
 
-Las obligaciones y prerrogativas a que se encuentran sujetos los partidos políticos en la Ciudad;
+II. Las obligaciones y prerrogativas a que se encuentran sujetos los partidos políticos en la Ciudad;
 
-Su derecho a recibir, en forma equitativa, financiamiento público para sus actividades ordinarias permanentes, las tendientes a la obtención del voto durante los procesos electorales y por actividades específicas como entidades de interés público, así como a contar con financiamiento privado al que puedan acceder. En ambas formas de financiamiento, se atenderán los criterios establecidos en la Constitución Política de los Estados Unidos Mexicanos;
+III. Su derecho a recibir, en forma equitativa, financiamiento público para sus actividades ordinarias permanentes, las tendientes a la obtención del voto durante los procesos electorales y por actividades específicas como entidades de interés público, así como a contar con financiamiento privado al que puedan acceder. En ambas formas de financiamiento, se atenderán los criterios establecidos en la Constitución Política de los Estados Unidos Mexicanos;
 
-El monto total del financiamiento de origen público a distribuir entre los partidos políticos, que será determinado anualmente por el Instituto Electoral de la Ciudad de México;
+IV. El monto total del financiamiento de origen público a distribuir entre los partidos políticos, que será determinado anualmente por el Instituto Electoral de la Ciudad de México;
 
-Su derecho a conformar frentes, coaliciones y candidaturas comunes, conforme lo señale la ley;
+V. Su derecho a conformar frentes, coaliciones y candidaturas comunes, conforme lo señale la ley;
 
-Las reglas para las precampañas y campañas electorales. Las campañas electorales durarán noventa días para la elección de Jefa o Jefe de Gobierno, y sesenta días cuando se elijan diputadas o diputados al Congreso y las alcaldías. Las precampañas electorales no podrán abarcar más de las dos terceras partes de la duración de las respectivas campañas. El Instituto Electoral de la Ciudad de México garantizará para cualquier tipo de elección la organización de al menos tres debates públicos entre las y los candidatos, mismos que deberán tener formatos abiertos y flexibles y ser difundidos ampliamente;
+VI. Las reglas para las precampañas y campañas electorales. Las campañas electorales durarán noventa días para la elección de Jefa o Jefe de Gobierno, y sesenta días cuando se elijan diputadas o diputados al Congreso y las alcaldías. Las precampañas electorales no podrán abarcar más de las dos terceras partes de la duración de las respectivas campañas. El Instituto Electoral de la Ciudad de México garantizará para cualquier tipo de elección la organización de al menos tres debates públicos entre las y los candidatos, mismos que deberán tener formatos abiertos y flexibles y ser difundidos ampliamente;
 
-La obligación de que en la propaganda política o electoral que difundan, se abstengan de expresiones que calumnien a las personas;
+VII. La obligación de que en la propaganda política o electoral que difundan, se abstengan de expresiones que calumnien a las personas;
 
-La información que deberán hacer pública para transparentar sus actividades y el origen, monto y destino de sus recursos; así como el procedimiento para que las y los ciudadanos les soliciten información y puedan presentar recursos, en caso de inconformidad;
+VIII. La información que deberán hacer pública para transparentar sus actividades y el origen, monto y destino de sus recursos; así como el procedimiento para que las y los ciudadanos les soliciten información y puedan presentar recursos, en caso de inconformidad;
 
-El procedimiento para la liquidación de los partidos políticos locales que pierdan su registro y el destino de sus bienes y remanentes;
+IX. El procedimiento para la liquidación de los partidos políticos locales que pierdan su registro y el destino de sus bienes y remanentes;
 
-Los mecanismos de verificación para garantizar que sus documentos básicos y demás normatividad que rija su vida interna se apegue a los principios constitucionales, legales y sean democráticos. Asimismo, revisará la integración paritaria de sus órganos directivos, pudiendo negar el registro de estos cuando no se cumpla con ello; y
+X. Los mecanismos de verificación para garantizar que sus documentos básicos y demás normatividad que rija su vida interna se apegue a los principios constitucionales, legales y sean democráticos. Asimismo, revisará la integración paritaria de sus órganos directivos, pudiendo negar el registro de estos cuando no se cumpla con ello; y
 
-Las demás bases para la contribución de los partidos al fortalecimiento de la democracia y la construcción de ciudadanía a través de los procesos electorales en la Ciudad.
+XI. Las demás bases para la contribución de los partidos al fortalecimiento de la democracia y la construcción de ciudadanía a través de los procesos electorales en la Ciudad.
 
 C. De las agrupaciones políticas locales
 
@@ -1987,11 +1987,11 @@ B. De la elección e instalación del Congreso
 
 2\. Para la asignación de curules por el principio de representación proporcional se observarán las siguientes reglas:
 
-Ningún partido podrá contar con más de cuarenta diputaciones electas por ambos principios;
+a) Ningún partido podrá contar con más de cuarenta diputaciones electas por ambos principios;
 
-Todo partido que alcance por lo menos el tres por ciento del total de la votación válida emitida tendrá derecho a que le sean asignados diputadas y diputados, según el principio de representación proporcional; y
+b) Todo partido que alcance por lo menos el tres por ciento del total de la votación válida emitida tendrá derecho a que le sean asignados diputadas y diputados, según el principio de representación proporcional; y
 
-En ningún caso, un partido político podrá contar con un número de diputaciones por ambos principios que represente un porcentaje del total del Congreso que exceda en ocho puntos a su votación válida emitida. Lo anterior no será aplicable al partido político que, por sus triunfos en distritos uninominales, obtenga un porcentaje de curules del total del Congreso, superior a la suma del porcentaje de su votación válida emitida más el ocho por ciento. Asimismo, el porcentaje de representación de un partido político no podrá ser menor al porcentaje de su votación válida emitida menos ocho puntos porcentuales.
+c) En ningún caso, un partido político podrá contar con un número de diputaciones por ambos principios que represente un porcentaje del total del Congreso que exceda en ocho puntos a su votación válida emitida. Lo anterior no será aplicable al partido político que, por sus triunfos en distritos uninominales, obtenga un porcentaje de curules del total del Congreso, superior a la suma del porcentaje de su votación válida emitida más el ocho por ciento. Asimismo, el porcentaje de representación de un partido político no podrá ser menor al porcentaje de su votación válida emitida menos ocho puntos porcentuales.
 
 *NOTA: EL 17 DE AGOSTO DE 2017, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO SEXTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 15/2017 Y SUS ACUMULADAS 16/2017, 18/2017 Y 19/2017, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DEL NUMERAL 3 DEL APARTADO B DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 18 DE AGOSTO DE 2017 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
@@ -2005,31 +2005,31 @@ C. De los requisitos de elegibilidad
 
 Para ser diputada o diputado se requiere:
 
-Tener la ciudadanía mexicana en el ejercicio de sus derechos;
+a) Tener la ciudadanía mexicana en el ejercicio de sus derechos;
 
-Tener dieciocho años cumplidos el día de la elección;
+b) Tener dieciocho años cumplidos el día de la elección;
 
 *REFORMADO, G.O. 30 DE NOVIEMBRE DE 2022*
 
-Ser originario o contar con al menos dos años de vecindad efectiva en la Ciudad, anteriores al día de la elección, salvo en el caso de candidaturas de las personas originarias de la Ciudad de México residentes en el extranjero. La residencia no se interrumpe por haber ocupado cargos públicos fuera de la entidad;
+c) Ser originario o contar con al menos dos años de vecindad efectiva en la Ciudad, anteriores al día de la elección, salvo en el caso de candidaturas de las personas originarias de la Ciudad de México residentes en el extranjero. La residencia no se interrumpe por haber ocupado cargos públicos fuera de la entidad;
 
-No estar en servicio activo en el Ejército Federal ni tener mando en la policía de la Ciudad de México, cuando menos antes del inicio del proceso electoral local correspondiente;
-
-*REFORMADO, G.O. 23 DE DICIEMBRE DE 2024*
-
-No ser secretario, subsecretario de Estado, Fiscal General de la República a menos que se separe de sus funciones 120 días antes de la jornada electoral. No ser ministro de la Suprema Corte de Justicia de la Nación, integrante del Tribunal de Disciplina Judicial o del órgano de administración del Poder Judicial de la Federación, salvo que se hubiere separado de su cargo, de manera definitiva, dos años antes del día (sic) la elección.
-
-No ser magistrada o magistrado de Circuito o Juez de Distrito en la Ciudad de México, a menos que se haya separado definitivamente de sus funciones antes del inicio del proceso electoral local correspondiente;
+d) No estar en servicio activo en el Ejército Federal ni tener mando en la policía de la Ciudad de México, cuando menos antes del inicio del proceso electoral local correspondiente;
 
 *REFORMADO, G.O. 23 DE DICIEMBRE DE 2024*
 
-No ser magistrada o magistrado del Poder Judicial, del Tribunal de Justicia Administrativa o integrante del Órgano de Administración o del Tribunal de Disciplina Judicial de la Ciudad de México, a menos que se haya separado definitivamente de sus funciones antes del inicio del proceso electoral local correspondiente;
+e) No ser secretario, subsecretario de Estado, Fiscal General de la República a menos que se separe de sus funciones 120 días antes de la jornada electoral. No ser ministro de la Suprema Corte de Justicia de la Nación, integrante del Tribunal de Disciplina Judicial o del órgano de administración del Poder Judicial de la Federación, salvo que se hubiere separado de su cargo, de manera definitiva, dos años antes del día (sic) la elección.
 
-No ser Jefa o Jefe de Gobierno de la Ciudad de México, ni titular de una alcaldía, dependencia, unidad administrativa, órgano desconcentrado, organismo autónomo o entidad paraestatal de la administración pública o de la Fiscalía General de Justicia de la Ciudad de México, a menos que se haya separado de sus funciones 120 días antes de la jornada electoral local correspondiente;
+f) No ser magistrada o magistrado de Circuito o Juez de Distrito en la Ciudad de México, a menos que se haya separado definitivamente de sus funciones antes del inicio del proceso electoral local correspondiente;
 
-No ser ministro de culto religioso, a menos que hubiere dejado de serlo con cinco años de anticipación y en la forma que establezca la ley; y
+*REFORMADO, G.O. 23 DE DICIEMBRE DE 2024*
 
-No haber sido consejera o consejero, magistrada o magistrado electoral, a menos que haya concluido su encargo o se haya separado del mismo, tres años antes del inicio del proceso electoral local correspondiente.
+g) No ser magistrada o magistrado del Poder Judicial, del Tribunal de Justicia Administrativa o integrante del Órgano de Administración o del Tribunal de Disciplina Judicial de la Ciudad de México, a menos que se haya separado definitivamente de sus funciones antes del inicio del proceso electoral local correspondiente;
+
+h) No ser Jefa o Jefe de Gobierno de la Ciudad de México, ni titular de una alcaldía, dependencia, unidad administrativa, órgano desconcentrado, organismo autónomo o entidad paraestatal de la administración pública o de la Fiscalía General de Justicia de la Ciudad de México, a menos que se haya separado de sus funciones 120 días antes de la jornada electoral local correspondiente;
+
+i) No ser ministro de culto religioso, a menos que hubiere dejado de serlo con cinco años de anticipación y en la forma que establezca la ley; y
+
+j) No haber sido consejera o consejero, magistrada o magistrado electoral, a menos que haya concluido su encargo o se haya separado del mismo, tres años antes del inicio del proceso electoral local correspondiente.
 
 (REPUBLICADO [N. DE E. ESTE PÁRRAFO], G.O. 8 DE OCTUBRE DE 2026)
 
@@ -2037,67 +2037,67 @@ D. De las competencias del Congreso de la Ciudad de México
 
 El Congreso de la Ciudad de México tendrá las siguientes competencias legislativas:
 
-Expedir y reformar las leyes aplicables a la Ciudad de México en las materias conferidas al ámbito local, por la Constitución Política de los Estados Unidos Mexicanos en las que se ejerzan facultades concurrentes, coincidentes o de coordinación con los poderes federales y las que no estén reservadas a la Federación, así como las que deriven del cumplimiento de los tratados internacionales en materia de derechos humanos y todas aquellas que sean necesarias, a objeto de hacer efectivas las facultades concedidas a las autoridades de la Ciudad;
+a) Expedir y reformar las leyes aplicables a la Ciudad de México en las materias conferidas al ámbito local, por la Constitución Política de los Estados Unidos Mexicanos en las que se ejerzan facultades concurrentes, coincidentes o de coordinación con los poderes federales y las que no estén reservadas a la Federación, así como las que deriven del cumplimiento de los tratados internacionales en materia de derechos humanos y todas aquellas que sean necesarias, a objeto de hacer efectivas las facultades concedidas a las autoridades de la Ciudad;
 
-Legislar sobre los poderes de la Ciudad y las alcaldías en cuerpos normativos que tendrán el carácter de leyes constitucionales. La ley reglamentaria en materia de derechos humanos y sus garantías tendrá el mismo carácter;
+b) Legislar sobre los poderes de la Ciudad y las alcaldías en cuerpos normativos que tendrán el carácter de leyes constitucionales. La ley reglamentaria en materia de derechos humanos y sus garantías tendrá el mismo carácter;
 
-Iniciar leyes y decretos ante el Congreso de la Unión, en los términos previstos por la Constitución Política de los Estados Unidos Mexicanos;
+c) Iniciar leyes y decretos ante el Congreso de la Unión, en los términos previstos por la Constitución Política de los Estados Unidos Mexicanos;
 
-Aprobar o rechazar las reformas a la Constitución Política de los Estados Unidos Mexicanos remitidas por el Congreso de la Unión;
+d) Aprobar o rechazar las reformas a la Constitución Política de los Estados Unidos Mexicanos remitidas por el Congreso de la Unión;
 
-Designar a la persona titular de la Jefatura de Gobierno, en el caso de falta absoluta, en los términos previstos por esta Constitución;
+e) Designar a la persona titular de la Jefatura de Gobierno, en el caso de falta absoluta, en los términos previstos por esta Constitución;
 
-Expedir las disposiciones legales para organizar la hacienda pública, la entidad de fiscalización, el presupuesto y el gasto público de la Ciudad en los términos de lo dispuesto por la Constitución Política de los Estados Unidos Mexicanos y esta Constitución;
+f) Expedir las disposiciones legales para organizar la hacienda pública, la entidad de fiscalización, el presupuesto y el gasto público de la Ciudad en los términos de lo dispuesto por la Constitución Política de los Estados Unidos Mexicanos y esta Constitución;
 
-Examinar, discutir y aprobar anualmente la Ley de Ingresos y el Presupuesto de Egresos, aprobando primero las contribuciones, así como otros ingresos necesarios para financiar el gasto;
+g) Examinar, discutir y aprobar anualmente la Ley de Ingresos y el Presupuesto de Egresos, aprobando primero las contribuciones, así como otros ingresos necesarios para financiar el gasto;
 
-Revisar la cuenta pública del año anterior, por conducto de su entidad de fiscalización en los términos previstos por la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y las leyes en la materia;
+h) Revisar la cuenta pública del año anterior, por conducto de su entidad de fiscalización en los términos previstos por la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y las leyes en la materia;
 
-Aprobar y reformar la ley constitucional del Congreso de la Ciudad de México y las normas que rigen su vida interior; incluyendo la garantía de los derechos humanos y laborales de sus personas trabajadoras;
+i) Aprobar y reformar la ley constitucional del Congreso de la Ciudad de México y las normas que rigen su vida interior; incluyendo la garantía de los derechos humanos y laborales de sus personas trabajadoras;
 
-Ratificar a las personas titulares de las dependencias de la Administración Pública de la Ciudad de México, en los términos de lo dispuesto por esta Constitución y las leyes;
+j) Ratificar a las personas titulares de las dependencias de la Administración Pública de la Ciudad de México, en los términos de lo dispuesto por esta Constitución y las leyes;
 
-Solicitar información por escrito, a través del pleno o comisiones, y llamar a comparecer a la persona titular de la Jefatura de Gobierno, a las y los titulares de las secretarías del gabinete, de las dependencias, entidades u organismos autónomos y de las alcaldías para informar sobre asuntos de su competencia, así como participar en la discusión de los informes periódicos de los mismos que contemple esta Constitución. Las personas servidoras públicas tendrán la obligación de proporcionar información al Congreso de la Ciudad de México en los términos de la ley; si no lo hicieren, estarán sujetos a las responsabilidades que la misma establezca;
+k) Solicitar información por escrito, a través del pleno o comisiones, y llamar a comparecer a la persona titular de la Jefatura de Gobierno, a las y los titulares de las secretarías del gabinete, de las dependencias, entidades u organismos autónomos y de las alcaldías para informar sobre asuntos de su competencia, así como participar en la discusión de los informes periódicos de los mismos que contemple esta Constitución. Las personas servidoras públicas tendrán la obligación de proporcionar información al Congreso de la Ciudad de México en los términos de la ley; si no lo hicieren, estarán sujetos a las responsabilidades que la misma establezca;
 
-Analizar y aprobar las disposiciones e instrumentos en materia de planeación y ordenamiento territorial en los términos establecidos por esta Constitución y las leyes;
+l) Analizar y aprobar las disposiciones e instrumentos en materia de planeación y ordenamiento territorial en los términos establecidos por esta Constitución y las leyes;
 
 *REFORMADO, G.O. 5 DE JUNIO DE 2026*
 
-Aprobar su presupuesto sujetándose a las disposiciones de austeridad y políticas de racionalidad del gasto público que establezca la ley. El monto anual no podrá ser mayor al cero punto setenta por ciento del Presupuesto de Egresos de la Ciudad; y el incremento del presupuesto anual que solicite y apruebe, no podrá ser superior a la inflación del ejercicio que concluye, de conformidad con los datos que publique la autoridad competente;
+m) Aprobar su presupuesto sujetándose a las disposiciones de austeridad y políticas de racionalidad del gasto público que establezca la ley. El monto anual no podrá ser mayor al cero punto setenta por ciento del Presupuesto de Egresos de la Ciudad; y el incremento del presupuesto anual que solicite y apruebe, no podrá ser superior a la inflación del ejercicio que concluye, de conformidad con los datos que publique la autoridad competente;
 
-Autorizar las salidas oficiales del territorio nacional de la persona titular de la Jefatura de Gobierno, quien deberá informar y hacer públicas las actividades realizadas, en un periodo no mayor a quince días naturales posteriores a su regreso al país;
+n) Autorizar las salidas oficiales del territorio nacional de la persona titular de la Jefatura de Gobierno, quien deberá informar y hacer públicas las actividades realizadas, en un periodo no mayor a quince días naturales posteriores a su regreso al país;
 
-Aprobar e integrar a solicitud de una cuarta parte de sus miembros, comisiones para investigar el funcionamiento y la gestión de las dependencias y entidades de la administración pública o los organismos constitucionales autónomos. Las comisiones podrán realizar audiencias y comparecencias en los términos que establezca la ley. Sus resultados serán públicos;
+o) Aprobar e integrar a solicitud de una cuarta parte de sus miembros, comisiones para investigar el funcionamiento y la gestión de las dependencias y entidades de la administración pública o los organismos constitucionales autónomos. Las comisiones podrán realizar audiencias y comparecencias en los términos que establezca la ley. Sus resultados serán públicos;
 
-Elaborar un sistema de evaluación de resultados de su trabajo legislativo, así como su impacto en la sociedad. Dicho sistema deberá presentar sus resultados anualmente, los cuales deberán ser difundidos bajo los principios de transparencia y rendición de cuentas;
+p) Elaborar un sistema de evaluación de resultados de su trabajo legislativo, así como su impacto en la sociedad. Dicho sistema deberá presentar sus resultados anualmente, los cuales deberán ser difundidos bajo los principios de transparencia y rendición de cuentas;
 
-Promover la conformación del Parlamento Metropolitano; y
+q) Promover la conformación del Parlamento Metropolitano; y
 
 (REPUBLICADO [N. DE E. ESTE PÁRRAFO], G.O. 8 DE OCTUBRE DE 2026)
 
-Con relación a la elección de personas titulares de magistraturas y juzgados integrantes del Poder Judicial de la Ciudad de México:
+r) Con relación a la elección de personas titulares de magistraturas y juzgados integrantes del Poder Judicial de la Ciudad de México:
 
-Nombrar por el voto de las dos terceras partes de los miembros presentes, a una persona integrante del órgano de administración del poder judicial;
-
-*REFORMADA, G.O. 8 DE OCTUBRE DE 2026*
-
-Publicar la convocatoria para la integración del listado de candidaturas a más tardar el 30 de abril del año anterior al de la elección judicial que corresponda, que contendrá las etapas completas del procedimiento, sus fechas, plazos improrrogables y los cargos a elegir. La Presidencia del Órgano de Administración Judicial hará del conocimiento del Congreso de la Ciudad de México los cargos sujetos a elección, la especialización por materia y demás información que se requiera;
+I. Nombrar por el voto de las dos terceras partes de los miembros presentes, a una persona integrante del órgano de administración del poder judicial;
 
 *REFORMADA, G.O. 8 DE OCTUBRE DE 2026*
 
-Integrar el Comité de Evaluación del Poder Legislativo en términos de lo previsto por esta Constitución;
+II. Publicar la convocatoria para la integración del listado de candidaturas a más tardar el 30 de abril del año anterior al de la elección judicial que corresponda, que contendrá las etapas completas del procedimiento, sus fechas, plazos improrrogables y los cargos a elegir. La Presidencia del Órgano de Administración Judicial hará del conocimiento del Congreso de la Ciudad de México los cargos sujetos a elección, la especialización por materia y demás información que se requiera;
 
 *REFORMADA, G.O. 8 DE OCTUBRE DE 2026*
 
-Recibir las candidaturas de los Poderes Ejecutivo y Judicial e integrar las del Poder Legislativo y remitirlas al Instituto Electoral de la Ciudad de México en los plazos que refiera la convocatoria; y
+III. Integrar el Comité de Evaluación del Poder Legislativo en términos de lo previsto por esta Constitución;
 
 *REFORMADA, G.O. 8 DE OCTUBRE DE 2026*
 
-Otorgar o negar las solicitudes de licencia o separación definitiva de las personas juzgadoras del Poder Judicial en los términos que establezcan la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y las leyes aplicables;
+IV. Recibir las candidaturas de los Poderes Ejecutivo y Judicial e integrar las del Poder Legislativo y remitirlas al Instituto Electoral de la Ciudad de México en los plazos que refiera la convocatoria; y
+
+*REFORMADA, G.O. 8 DE OCTUBRE DE 2026*
+
+V. Otorgar o negar las solicitudes de licencia o separación definitiva de las personas juzgadoras del Poder Judicial en los términos que establezcan la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y las leyes aplicables;
 
 *ADICIONADO [N. DE E. REUBICADO], G.O. 23 DE DICIEMBRE DE 2024*
 
-Las demás que establezcan esta Constitución y las leyes.
+s) Las demás que establezcan esta Constitución y las leyes.
 
 E. Del funcionamiento del Congreso de la Ciudad de México
 
@@ -2125,27 +2125,27 @@ De la iniciativa y formación de las leyes
 
 1\. La facultad de iniciar leyes o decretos compete a:
 
-La o el Jefe de Gobierno de la Ciudad de México;
+a) La o el Jefe de Gobierno de la Ciudad de México;
 
-Las diputadas y diputados al Congreso de la Ciudad de México;
+b) Las diputadas y diputados al Congreso de la Ciudad de México;
 
-Las alcaldías;
+c) Las alcaldías;
 
 *REFORMADO, G.O. 27 DE NOVIEMBRE DE 2019*
 
-El Tribunal Superior de Justicia de la Ciudad de México, en las materias de su competencia;
+d) El Tribunal Superior de Justicia de la Ciudad de México, en las materias de su competencia;
 
 *REFORMADO [N. DE E. ADICIONADO], G.O. 27 DE NOVIEMBRE DE 2019*
 
-El Tribunal de Justicia Administrativa de la Ciudad de México, en las materias de su competencia;
+e) El Tribunal de Justicia Administrativa de la Ciudad de México, en las materias de su competencia;
 
 *REFORMADO, G.O. 27 DE NOVIEMBRE DE 2019*
 
-Las y los ciudadanos que reúnan al menos el cero punto trece por ciento de la lista nominal de electores vigente en los términos previstos por esta Constitución y las leyes. Para que la iniciativa ciudadana sea considerada preferente deberá cumplir con lo establecido en el numeral 4 del apartado B del artículo 25 de esta Constitución, y
+f) Las y los ciudadanos que reúnan al menos el cero punto trece por ciento de la lista nominal de electores vigente en los términos previstos por esta Constitución y las leyes. Para que la iniciativa ciudadana sea considerada preferente deberá cumplir con lo establecido en el numeral 4 del apartado B del artículo 25 de esta Constitución, y
 
 *REFORMADO [N. DE E. REUBICADO], G.O. 27 DE NOVIEMBRE DE 2019*
 
-Los organismos autónomos, en las materias de su competencia.
+g) Los organismos autónomos, en las materias de su competencia.
 
 (F. DE E., P.O. 4 DE DICIEMBRE DE 2019)
 
@@ -2211,83 +2211,83 @@ B. De los requisitos para ser titular de la Jefatura de Gobierno
 
 Para acceder a la Jefatura de Gobierno se requiere:
 
-Ser ciudadana o ciudadano originario de la Ciudad de México en pleno goce de sus derechos;
+a) Ser ciudadana o ciudadano originario de la Ciudad de México en pleno goce de sus derechos;
 
-Para las personas no nacidas en la Ciudad, se requerirá vecindad de al menos 5 años. La ausencia de la Ciudad hasta por seis meses no interrumpe la vecindad, así como la ausencia por cumplimiento de un encargo del servicio público;
+b) Para las personas no nacidas en la Ciudad, se requerirá vecindad de al menos 5 años. La ausencia de la Ciudad hasta por seis meses no interrumpe la vecindad, así como la ausencia por cumplimiento de un encargo del servicio público;
 
-Tener 30 años cumplidos al día de la elección;
+c) Tener 30 años cumplidos al día de la elección;
 
-No haber recibido sentencia por delito doloso;
+d) No haber recibido sentencia por delito doloso;
 
-No ser titular de una Secretaría o Subsecretaría en el Ejecutivo local o federal, a menos que se separe definitivamente de su puesto al menos 180 días antes de la jornada electoral local correspondiente;
+e) No ser titular de una Secretaría o Subsecretaría en el Ejecutivo local o federal, a menos que se separe definitivamente de su puesto al menos 180 días antes de la jornada electoral local correspondiente;
 
-No tener mando en instituciones militares o policiales, a menos que se separe del cargo antes de la fecha de inicio del proceso electoral local correspondiente;
+f) No tener mando en instituciones militares o policiales, a menos que se separe del cargo antes de la fecha de inicio del proceso electoral local correspondiente;
 
-No ejercer una magistratura de Circuito o ser Juez de Distrito en la Ciudad de México, a menos que se haya separado definitivamente de sus funciones antes de la fecha de inicio del proceso electoral local correspondiente;
+g) No ejercer una magistratura de Circuito o ser Juez de Distrito en la Ciudad de México, a menos que se haya separado definitivamente de sus funciones antes de la fecha de inicio del proceso electoral local correspondiente;
 
 *REFORMADO, G.O. 23 DE DICIEMBRE DE 2024*
 
-No ejercer una magistratura en el Poder Judicial, el Tribunal de Justicia Administrativa ni ser integrante de alguno de los órganos que integran el Tribunal Superior de Justicia, a menos que se haya separado definitivamente de sus funciones antes de la fecha de inicio del proceso electoral local correspondiente;
+h) No ejercer una magistratura en el Poder Judicial, el Tribunal de Justicia Administrativa ni ser integrante de alguno de los órganos que integran el Tribunal Superior de Justicia, a menos que se haya separado definitivamente de sus funciones antes de la fecha de inicio del proceso electoral local correspondiente;
 
-No ser legislador local o federal, ni ser titular o concejal de una alcaldía, dependencia, unidad administrativa, órgano desconcentrado, organismo autónomo o entidad paraestatal de la Administración Pública de la Ciudad de México o de la Fiscalía General de Justicia de la Ciudad de México, a menos que se haya separado definitivamente de sus funciones al menos 180 días antes de la jornada electoral local correspondiente;
+i) No ser legislador local o federal, ni ser titular o concejal de una alcaldía, dependencia, unidad administrativa, órgano desconcentrado, organismo autónomo o entidad paraestatal de la Administración Pública de la Ciudad de México o de la Fiscalía General de Justicia de la Ciudad de México, a menos que se haya separado definitivamente de sus funciones al menos 180 días antes de la jornada electoral local correspondiente;
 
-No ser ministro de culto religioso, a menos que hubiere dejado de serlo con cinco años de anticipación y en la forma que establezca la ley; y
+j) No ser ministro de culto religioso, a menos que hubiere dejado de serlo con cinco años de anticipación y en la forma que establezca la ley; y
 
-No haber sido consejera o consejero, magistrada o magistrado electorales, a menos que haya concluido su encargo o se haya separado del mismo, al menos tres años antes de la fecha de inicio del proceso electoral local correspondiente.
+k) No haber sido consejera o consejero, magistrada o magistrado electorales, a menos que haya concluido su encargo o se haya separado del mismo, al menos tres años antes de la fecha de inicio del proceso electoral local correspondiente.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 8 DE OCTUBRE DE 2026*
 
-De las competencias
+C) De las competencias
 
 (REPUBLICADO [N. DE E. ESTE PÁRRAFO], G.O. 8 DE OCTUBRE DE 2026)
 
 1\. La persona titular de la Jefatura de Gobierno tiene las siguientes competencias:
 
-Promulgar y ejecutar las leyes y decretos expedidos por el Congreso de la Ciudad de México, proveyendo en la esfera administrativa a su exacta observancia;
+a) Promulgar y ejecutar las leyes y decretos expedidos por el Congreso de la Ciudad de México, proveyendo en la esfera administrativa a su exacta observancia;
 
-Cumplir y hacer cumplir la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y las leyes generales expedidas por el Congreso de la Unión y por el Congreso de la Ciudad de México;
+b) Cumplir y hacer cumplir la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y las leyes generales expedidas por el Congreso de la Unión y por el Congreso de la Ciudad de México;
 
-Nombrar y remover libremente a su gabinete o proponer ante el Congreso de la Ciudad de México a las y los integrantes del mismo para su ratificación, en caso de gobierno de coalición. La o el Jefe de Gobierno deberá garantizar la paridad de género en su gabinete;
+c) Nombrar y remover libremente a su gabinete o proponer ante el Congreso de la Ciudad de México a las y los integrantes del mismo para su ratificación, en caso de gobierno de coalición. La o el Jefe de Gobierno deberá garantizar la paridad de género en su gabinete;
 
-Presentar al Congreso de la Ciudad de México la iniciativa de Ley de Ingresos y el Proyecto de Presupuesto de Egresos en los términos previstos por esta Constitución;
+d) Presentar al Congreso de la Ciudad de México la iniciativa de Ley de Ingresos y el Proyecto de Presupuesto de Egresos en los términos previstos por esta Constitución;
 
-Proponer al Congreso a la persona titular encargada del control interno de la Ciudad de México observando lo dispuesto en el numeral 3 del artículo 61 de esta Constitución;
+e) Proponer al Congreso a la persona titular encargada del control interno de la Ciudad de México observando lo dispuesto en el numeral 3 del artículo 61 de esta Constitución;
 
 (REPUBLICADO [N. DE E. ESTE PÁRRAFO], G.O. 8 DE OCTUBRE DE 2026)
 
-Con relación a la elección de personas integrantes del Poder Judicial:
+f) Con relación a la elección de personas integrantes del Poder Judicial:
 
-Nombrar una persona integrante del Órgano de Administración del Poder Judicial;
+I. Nombrar una persona integrante del Órgano de Administración del Poder Judicial;
 
 *REFORMADA, G.O. 8 DE OCTUBRE DE 2026*
 
-Integrar el Comité de Evaluación para el Proceso de Selección de personas candidatas del Poder Judicial, en términos de lo previsto por esta Constitución;
+II. Integrar el Comité de Evaluación para el Proceso de Selección de personas candidatas del Poder Judicial, en términos de lo previsto por esta Constitución;
 
-Postular a las personas candidatas para la elección de las personas integrantes del Poder Judicial de la Ciudad de México, conforme al procedimiento previsto en la presente constitución y la ley;
+III. Postular a las personas candidatas para la elección de las personas integrantes del Poder Judicial de la Ciudad de México, conforme al procedimiento previsto en la presente constitución y la ley;
 
-Remitir en los términos que establezca la Constitución Política de los Estados Unidos Mexicanos la propuesta de los montos de endeudamiento necesarios para el financiamiento del Presupuesto de Egresos de la Ciudad e informar sobre el ejercicio de los recursos correspondientes, en los términos que disponga la ley en la materia;
+g) Remitir en los términos que establezca la Constitución Política de los Estados Unidos Mexicanos la propuesta de los montos de endeudamiento necesarios para el financiamiento del Presupuesto de Egresos de la Ciudad e informar sobre el ejercicio de los recursos correspondientes, en los términos que disponga la ley en la materia;
 
-Realizar estudios, análisis e investigaciones apropiadas que permitan proponer al Gobierno Federal la implementación de políticas de recuperación de los salarios mínimos históricos de las personas trabajadoras de la Ciudad de México;
+h) Realizar estudios, análisis e investigaciones apropiadas que permitan proponer al Gobierno Federal la implementación de políticas de recuperación de los salarios mínimos históricos de las personas trabajadoras de la Ciudad de México;
 
-Presentar la Cuenta de la hacienda pública de la Ciudad;
+i) Presentar la Cuenta de la hacienda pública de la Ciudad;
 
-Rendir al Congreso de la Ciudad los informes anuales sobre la ejecución y cumplimiento de los planes, programas y presupuestos;
+j) Rendir al Congreso de la Ciudad los informes anuales sobre la ejecución y cumplimiento de los planes, programas y presupuestos;
 
-Presentar observaciones a las leyes y decretos expedidos por el Congreso de la Ciudad, en los plazos y bajo las condiciones señaladas en las leyes;
+k) Presentar observaciones a las leyes y decretos expedidos por el Congreso de la Ciudad, en los plazos y bajo las condiciones señaladas en las leyes;
 
-Dirigir las instituciones de seguridad ciudadana de la entidad, así como nombrar y remover libremente a la persona servidora pública que ejerza el mando directo de la fuerza pública;
+l) Dirigir las instituciones de seguridad ciudadana de la entidad, así como nombrar y remover libremente a la persona servidora pública que ejerza el mando directo de la fuerza pública;
 
-Expedir las patentes de Notario para el ejercicio de la función notarial en favor de las personas que resulten triunfadoras en el examen público de oposición correspondiente y acrediten los demás requisitos que al efecto establezca la ley de la materia, misma que invariablemente será desempeñada por profesionales del Derecho independientes económica y jerárquicamente del poder público;
+m) Expedir las patentes de Notario para el ejercicio de la función notarial en favor de las personas que resulten triunfadoras en el examen público de oposición correspondiente y acrediten los demás requisitos que al efecto establezca la ley de la materia, misma que invariablemente será desempeñada por profesionales del Derecho independientes económica y jerárquicamente del poder público;
 
-(DEROGADO, G.O. 26 DE JULIO DE 2019)
+n) (DEROGADO, G.O. 26 DE JULIO DE 2019)
 
-Informar de manera permanente y completa mediante el sistema de gobierno abierto;
+o) Informar de manera permanente y completa mediante el sistema de gobierno abierto;
 
-Garantizar los derechos laborales de las personas trabajadoras del Poder Ejecutivo y de sus alcaldías;
+p) Garantizar los derechos laborales de las personas trabajadoras del Poder Ejecutivo y de sus alcaldías;
 
-Las que señala la Constitución Política de los Estados Unidos Mexicanos; y
+q) Las que señala la Constitución Política de los Estados Unidos Mexicanos; y
 
-Las demás expresamente conferidas en la presente Constitución y las leyes.
+r) Las demás expresamente conferidas en la presente Constitución y las leyes.
 
 2\. La persona titular de la Jefatura de Gobierno deberá remitir al Congreso de la Ciudad de México los convenios generales suscritos con otras entidades federativas para su ratificación. El Congreso contará con un plazo de noventa días para su análisis y votación; de no ratificarse dentro de este plazo, el convenio se tendrá por aprobado.
 
@@ -2363,9 +2363,9 @@ El derecho a la buena administración de justicia de los habitantes de la Ciudad
 
 Al Tribunal Superior de Justicia corresponde administrar justicia a los habitantes de la Ciudad de México, para lo cual tendrá, entre otras, las siguientes funciones:
 
-Ejercer el control de constitucionalidad, convencionalidad y legalidad en los términos que establece la Constitución Política de los Estados Unidos Mexicanos, y determinar la inaplicación de las leyes o decretos contrarios a esta Constitución, en las materias de sus respectivas competencias; y
+a) Ejercer el control de constitucionalidad, convencionalidad y legalidad en los términos que establece la Constitución Política de los Estados Unidos Mexicanos, y determinar la inaplicación de las leyes o decretos contrarios a esta Constitución, en las materias de sus respectivas competencias; y
 
-Proteger y salvaguardar los derechos humanos y sus garantías reconocidos por esta Constitución y por los tratados internacionales.
+b) Proteger y salvaguardar los derechos humanos y sus garantías reconocidos por esta Constitución y por los tratados internacionales.
 
 *ADICIONADO, G.O. 6 DE SEPTIEMBRE DE 2024*
 
@@ -2453,9 +2453,9 @@ C. De la elección de personas Magistradas y Jueces
 
 La elección de las personas juzgadoras adscritas al Poder Judicial se sujetará estrictamente a las bases, etapas, procedimientos, términos, modalidades, requisitos, duración de los cargos y demás disposiciones que señalan la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y demás leyes aplicables, para la elección de las personas juzgadoras adscritas al Poder Judicial de la Federación, en lo que resulte aplicable.
 
-(DEROGADO, G.O. 8 DE OCTUBRE DE 2026)
+a) (DEROGADO, G.O. 8 DE OCTUBRE DE 2026)
 
-(DEROGADO, G.O. 8 DE OCTUBRE DE 2026)
+b) (DEROGADO, G.O. 8 DE OCTUBRE DE 2026)
 
 *ADICIONADO [N. DE E. CON SUS INCISOS], G.O. 23 DE DICIEMBRE DE 2024*
 
@@ -2463,13 +2463,13 @@ La elección de las personas juzgadoras adscritas al Poder Judicial se sujetará
 
 *REFORMADO, G.O. 8 DE OCTUBRE DE 2026*
 
-El Congreso de la Ciudad de México publicará la convocatoria para la integración del listado de candidaturas a más tardar el treinta de abril del año anterior al de la elección que corresponda, que contendrá las etapas completas del proceso, sus fechas y plazos improrrogables y los cargos a elegir. El Órgano de Administración Judicial informará al Congreso los cargos sujetos a elección, la especialización por materia y la demás información que se requiera.
+a) El Congreso de la Ciudad de México publicará la convocatoria para la integración del listado de candidaturas a más tardar el treinta de abril del año anterior al de la elección que corresponda, que contendrá las etapas completas del proceso, sus fechas y plazos improrrogables y los cargos a elegir. El Órgano de Administración Judicial informará al Congreso los cargos sujetos a elección, la especialización por materia y la demás información que se requiera.
 
-Cada Poder de la Ciudad de México postulará un listado de personas candidatas conforme a lo establecido en el presente apartado. Para la evaluación y selección de sus postulaciones, se observará lo siguiente:
+b) Cada Poder de la Ciudad de México postulará un listado de personas candidatas conforme a lo establecido en el presente apartado. Para la evaluación y selección de sus postulaciones, se observará lo siguiente:
 
 *REFORMADA, G.O. 8 DE OCTUBRE DE 2026*
 
-Los Poderes establecen mecanismos públicos, abiertos, trasparentes, inclusivos, accesibles y paritarios de evaluación y selección que garanticen la participación de las personas interesadas que acrediten los requisitos establecidos en la Constitución Política de los Estados Unidos Mexicanos, en esta Constitución y en las leyes;
+i. Los Poderes establecen mecanismos públicos, abiertos, trasparentes, inclusivos, accesibles y paritarios de evaluación y selección que garanticen la participación de las personas interesadas que acrediten los requisitos establecidos en la Constitución Política de los Estados Unidos Mexicanos, en esta Constitución y en las leyes;
 
 *REFORMADA, G.O. 8 DE OCTUBRE DE 2026*
 
@@ -2593,15 +2593,15 @@ D. Medios Alternativos de Solución de Controversias.
 
 *REFORMADO, G.O. 23 DE DICIEMBRE DE 2024*
 
-Facilitar los métodos alternativos de solución de controversias, para controversias civiles, mercantiles, familiares, penales cuando se trate de delitos no graves y de justicia para adolescentes;
+a) Facilitar los métodos alternativos de solución de controversias, para controversias civiles, mercantiles, familiares, penales cuando se trate de delitos no graves y de justicia para adolescentes;
 
 *REFORMADO, G.O. 23 DE DICIEMBRE DE 2024*
 
-Certificar a facilitadores privados y negociadores colaborativos, debiendo proporcionar la información relacionada con éstos y sus servicios a quienes acudan al Centro de Justicia Alternativa;
+b) Certificar a facilitadores privados y negociadores colaborativos, debiendo proporcionar la información relacionada con éstos y sus servicios a quienes acudan al Centro de Justicia Alternativa;
 
-Coordinar con las instancias de acción comunitaria establecidas por la ley para la mediación y resolución de conflictos vecinales, comunitarios, de barrios y pueblos; y
+c) Coordinar con las instancias de acción comunitaria establecidas por la ley para la mediación y resolución de conflictos vecinales, comunitarios, de barrios y pueblos; y
 
-Las demás que prevea la ley.
+d) Las demás que prevea la ley.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 23 DE DICIEMBRE DE 2024*
 
@@ -2693,9 +2693,9 @@ En coordinación con el Instituto de Estudios Judiciales del Poder Judicial de l
 
 7\. La ley señalará las áreas intervinientes en los procesos de evaluación y seguimiento de resultados, garantizando la imparcialidad y objetividad de las personas evaluadoras, así como los procedimientos para ordenar las siguientes medidas correctivas o sancionadoras cuando la evaluación resulte insatisfactoria:
 
-Medidas de fortalecimiento, consistentes en actividades de capacitación y otras tendientes a reforzar los conocimientos o competencias de la persona evaluada, a cuyo término se aplicará una nueva evaluación, y
+a) Medidas de fortalecimiento, consistentes en actividades de capacitación y otras tendientes a reforzar los conocimientos o competencias de la persona evaluada, a cuyo término se aplicará una nueva evaluación, y
 
-Cuando la persona servidora pública no acredite favorablemente la evaluación que derive de las medidas correctivas ordenadas o se niegue a acatarlas, el Tribunal podrá ordenar su suspensión de hasta un año y determinar las acciones y condiciones para su restitución. Transcurrido el año de suspensión sin acreditar satisfactoriamente la evaluación, el Tribunal resolverá de manera fundada y motivada la destitución de la persona servidora pública, sin responsabilidad para el Poder Judicial.
+b) Cuando la persona servidora pública no acredite favorablemente la evaluación que derive de las medidas correctivas ordenadas o se niegue a acatarlas, el Tribunal podrá ordenar su suspensión de hasta un año y determinar las acciones y condiciones para su restitución. Transcurrido el año de suspensión sin acreditar satisfactoriamente la evaluación, el Tribunal resolverá de manera fundada y motivada la destitución de la persona servidora pública, sin responsabilidad para el Poder Judicial.
 
 8\. Las Magistradas y los Magistrados del Tribunal de Disciplina ejercerán su función con independencia e imparcialidad. Durante su encargo, sólo podrán ser removidos en los términos del Título Cuarto de la Constitución general o del Título Sexto de esta Constitución.
 
@@ -2717,39 +2717,39 @@ B. Competencia
 
 1\. La Sala Constitucional tendrá las siguientes atribuciones:
 
-Garantizar la supremacía y control de esta Constitución;
+a) Garantizar la supremacía y control de esta Constitución;
 
-Declarar la procedencia, periodicidad y validez del referéndum en los términos previstos por esta Constitución y las leyes en la materia;
+b) Declarar la procedencia, periodicidad y validez del referéndum en los términos previstos por esta Constitución y las leyes en la materia;
 
-Conocer y resolver las acciones de inconstitucionalidad que le sean presentadas dentro de los treinta días naturales siguientes a la promulgación y publicación de normas locales de carácter general que se consideren total o parcialmente contrarias a esta Constitución o de aquéllas que, aun siendo normas constitucionales, hubieren presentado vicios o violaciones en los procedimientos de su formación;
+c) Conocer y resolver las acciones de inconstitucionalidad que le sean presentadas dentro de los treinta días naturales siguientes a la promulgación y publicación de normas locales de carácter general que se consideren total o parcialmente contrarias a esta Constitución o de aquéllas que, aun siendo normas constitucionales, hubieren presentado vicios o violaciones en los procedimientos de su formación;
 
-Conocer y resolver sobre las controversias constitucionales que se susciten entre los entes legitimados de conformidad con esta Constitución;
+d) Conocer y resolver sobre las controversias constitucionales que se susciten entre los entes legitimados de conformidad con esta Constitución;
 
-Conocer y resolver las acciones por omisión legislativa cuando el Legislativo o el Ejecutivo no hayan aprobado alguna ley, decreto o norma de carácter general o reglamentaria de esta Constitución, o habiéndolas aprobado se estime que no cumplen con los preceptos constitucionales;
+e) Conocer y resolver las acciones por omisión legislativa cuando el Legislativo o el Ejecutivo no hayan aprobado alguna ley, decreto o norma de carácter general o reglamentaria de esta Constitución, o habiéndolas aprobado se estime que no cumplen con los preceptos constitucionales;
 
-Conocer y resolver las acciones de cumplimiento en contra de las personas titulares de los poderes públicos, los organismos autónomos y las alcaldías cuando se muestren renuentes a cumplir con sus obligaciones constitucionales y con las resoluciones judiciales. Estas acciones podrán ser interpuestas por cualquier persona cuando se trate de derechos humanos; y
+f) Conocer y resolver las acciones de cumplimiento en contra de las personas titulares de los poderes públicos, los organismos autónomos y las alcaldías cuando se muestren renuentes a cumplir con sus obligaciones constitucionales y con las resoluciones judiciales. Estas acciones podrán ser interpuestas por cualquier persona cuando se trate de derechos humanos; y
 
-Las demás que determine la ley.
+g) Las demás que determine la ley.
 
 2\. La Sala Constitucional no tendrá competencia respecto de recursos ordinarios en contra de resoluciones judiciales definitivas emitidas por otras Salas del propio Tribunal Superior de Justicia.
 
 3\. Las y los jueces de tutela de derechos humanos de la Ciudad de México conocerán de la acción de protección efectiva de derechos, la cual se sujetará a las siguientes bases:
 
-Se interpondrá para reclamar la violación a los derechos previstos en esta Constitución, sin mayores formalidades y a través de solicitud oral o escrita. Se suplirá siempre la deficiencia de la queja;
+a) Se interpondrá para reclamar la violación a los derechos previstos en esta Constitución, sin mayores formalidades y a través de solicitud oral o escrita. Se suplirá siempre la deficiencia de la queja;
 
-a (sic) ley determinará los sujetos legitimados y establecerá los supuestos de procedencia de la acción;
+b) a (sic) ley determinará los sujetos legitimados y establecerá los supuestos de procedencia de la acción;
 
-Las resoluciones deberán emitirse en un plazo no mayor a diez días naturales y serán de inmediato cumplimiento para las autoridades de la Ciudad de México. La ley establecerá medidas cautelares y de apremio, así como las sanciones aplicables a las personas servidoras públicas en caso de incumplimiento;
+c) Las resoluciones deberán emitirse en un plazo no mayor a diez días naturales y serán de inmediato cumplimiento para las autoridades de la Ciudad de México. La ley establecerá medidas cautelares y de apremio, así como las sanciones aplicables a las personas servidoras públicas en caso de incumplimiento;
 
-La o el quejoso podrá impugnar ante la Sala Constitucional las resoluciones de las o los jueces de tutela, en los plazos y conforme a los procedimientos previstos en la ley;
+d) La o el quejoso podrá impugnar ante la Sala Constitucional las resoluciones de las o los jueces de tutela, en los plazos y conforme a los procedimientos previstos en la ley;
 
-Cualquier magistrado o magistrada del Tribunal Superior, de la Sala Constitucional o la persona titular del Instituto de Defensoría Pública podrá solicitar que se revise algún criterio contenido en una resolución o para resolver contradicciones en la interpretación constitucional, para aclarar el alcance de un derecho o evitar un perjuicio grave;
+e) Cualquier magistrado o magistrada del Tribunal Superior, de la Sala Constitucional o la persona titular del Instituto de Defensoría Pública podrá solicitar que se revise algún criterio contenido en una resolución o para resolver contradicciones en la interpretación constitucional, para aclarar el alcance de un derecho o evitar un perjuicio grave;
 
-Los criterios de las resoluciones de la Sala Constitucional con relación a la acción de protección efectiva de derechos humanos serán vinculantes para las y los jueces de tutela; y
+f) Los criterios de las resoluciones de la Sala Constitucional con relación a la acción de protección efectiva de derechos humanos serán vinculantes para las y los jueces de tutela; y
 
 *REFORMADO, G.O. 23 DE DICIEMBRE DE 2024*
 
-El Órgano de Administración Judicial local a través de acuerdos generales, establecerá juzgados de tutela en las demarcaciones territoriales.
+g) El Órgano de Administración Judicial local a través de acuerdos generales, establecerá juzgados de tutela en las demarcaciones territoriales.
 
 4\. (DEROGADO, G.O. 26 DE JULIO DE 2019)
 
@@ -2759,43 +2759,43 @@ C. Legitimación
 
 1\. Las acciones de inconstitucionalidad podrán ser interpuestas por:
 
-La o el Jefe de Gobierno de la Ciudad de México;
+a) La o el Jefe de Gobierno de la Ciudad de México;
 
-Cuando menos el treinta y tres por ciento de las y los diputados del Congreso;
+b) Cuando menos el treinta y tres por ciento de las y los diputados del Congreso;
 
-Cualquier organismo constitucional autónomo en la materia de su competencia;
+c) Cualquier organismo constitucional autónomo en la materia de su competencia;
 
-La o el Fiscal General de Justicia;
+d) La o el Fiscal General de Justicia;
 
-Los partidos políticos en materia electoral; y
+e) Los partidos políticos en materia electoral; y
 
-La ciudadanía que considere afectados sus derechos por la vigencia de dicha ley, siempre que la solicitud cuente con al menos cinco mil firmas de las personas inscritas en la lista nominal de electores de la Ciudad.
+f) La ciudadanía que considere afectados sus derechos por la vigencia de dicha ley, siempre que la solicitud cuente con al menos cinco mil firmas de las personas inscritas en la lista nominal de electores de la Ciudad.
 
 2\. Las controversias constitucionales serán las que se susciten entre:
 
-La persona titular de una alcaldía y el concejo;
+a) La persona titular de una alcaldía y el concejo;
 
-Dos o más alcaldías;
+b) Dos o más alcaldías;
 
-Una o más alcaldías y el Poder Ejecutivo o Legislativo o algún organismo constitucional autónomo de la Ciudad;
+c) Una o más alcaldías y el Poder Ejecutivo o Legislativo o algún organismo constitucional autónomo de la Ciudad;
 
-Los Poderes Legislativo y Ejecutivo de la Ciudad; y
+d) Los Poderes Legislativo y Ejecutivo de la Ciudad; y
 
-Los organismos constitucionales autónomos y el Poder Ejecutivo o Legislativo de la Ciudad.
+e) Los organismos constitucionales autónomos y el Poder Ejecutivo o Legislativo de la Ciudad.
 
 3\. Las acciones por omisión legislativa podrán interponerse por:
 
-La o el Jefe de Gobierno de la Ciudad de México;
+a) La o el Jefe de Gobierno de la Ciudad de México;
 
-Cualquier organismo constitucional autónomo en la materia de su competencia;
+b) Cualquier organismo constitucional autónomo en la materia de su competencia;
 
-El o la Fiscal General;
+c) El o la Fiscal General;
 
-Las alcaldías;
+d) Las alcaldías;
 
-El equivalente al quince por ciento de los integrantes del Congreso; y
+e) El equivalente al quince por ciento de los integrantes del Congreso; y
 
-La ciudadanía, siempre que la solicitud cuente con al menos cinco mil firmas de las personas inscritas en la lista nominal de electores de la Ciudad.
+f) La ciudadanía, siempre que la solicitud cuente con al menos cinco mil firmas de las personas inscritas en la lista nominal de electores de la Ciudad.
 
 D. De las declaratorias de inconstitucionalidad
 
@@ -2819,11 +2819,11 @@ Del Consejo Judicial Ciudadano
 
 3\. Las atribuciones del Consejo Judicial Ciudadano serán:
 
-(DEROGADO, G.O. 10 DE DICIEMBRE DE 2019)
+a) (DEROGADO, G.O. 10 DE DICIEMBRE DE 2019)
 
-Proponer, con la aprobación de las dos terceras partes de sus integrantes, a la o el Jefe de Gobierno una terna de candidatos, a fin de que éste someta al Congreso la designación de la o el titular de la Fiscalía General de Justicia de la Ciudad de México; y
+b) Proponer, con la aprobación de las dos terceras partes de sus integrantes, a la o el Jefe de Gobierno una terna de candidatos, a fin de que éste someta al Congreso la designación de la o el titular de la Fiscalía General de Justicia de la Ciudad de México; y
 
-Proponer al Congreso las ternas para elegir a las y los fiscales especializados en materia electoral y de combate a la corrupción.
+c) Proponer al Congreso las ternas para elegir a las y los fiscales especializados en materia electoral y de combate a la corrupción.
 
 ###### Artículo 38.
 
@@ -2863,17 +2863,17 @@ Tribunal de Justicia Administrativa
 
 2\. El Tribunal tendrá a su cargo:
 
-Dirimir las controversias que se susciten entre la administración pública de la Ciudad de México, las alcaldías y los particulares;
+I. Dirimir las controversias que se susciten entre la administración pública de la Ciudad de México, las alcaldías y los particulares;
 
-Imponer, en los términos que disponga la ley, las sanciones a las personas servidoras públicas locales y de las alcaldías por responsabilidades administrativas graves;
+II. Imponer, en los términos que disponga la ley, las sanciones a las personas servidoras públicas locales y de las alcaldías por responsabilidades administrativas graves;
 
-Imponer, en los términos que disponga la ley, las sanciones a los particulares que incurran en actos vinculados con faltas administrativas graves;
+III. Imponer, en los términos que disponga la ley, las sanciones a los particulares que incurran en actos vinculados con faltas administrativas graves;
 
-Fincar a las personas responsables el pago de las indemnizaciones y sanciones pecuniarias que deriven de los daños y perjuicios que afecten a la hacienda pública de la Ciudad de México o de las alcaldías, o al patrimonio de los entes públicos de dichos ámbitos de gobierno;
+IV. Fincar a las personas responsables el pago de las indemnizaciones y sanciones pecuniarias que deriven de los daños y perjuicios que afecten a la hacienda pública de la Ciudad de México o de las alcaldías, o al patrimonio de los entes públicos de dichos ámbitos de gobierno;
 
-Recibir y resolver los recursos que interpongan las y los ciudadanos por incumplimiento de los principios y medidas del debido proceso relativos al derecho a la buena administración, bajo las reservas de ley que hayan sido establecidas; para tal efecto, el Tribunal contará con una sala especializada en dirimir las controversias en materia de derecho a la buena administración; y
+V. Recibir y resolver los recursos que interpongan las y los ciudadanos por incumplimiento de los principios y medidas del debido proceso relativos al derecho a la buena administración, bajo las reservas de ley que hayan sido establecidas; para tal efecto, el Tribunal contará con una sala especializada en dirimir las controversias en materia de derecho a la buena administración; y
 
-Conocer y resolver sobre las faltas administrativas graves cometidas por personas servidoras públicas de los Poderes Ejecutivo y Legislativo, de las alcaldías y de los organismos autónomos en el ámbito local.
+VI. Conocer y resolver sobre las faltas administrativas graves cometidas por personas servidoras públicas de los Poderes Ejecutivo y Legislativo, de las alcaldías y de los organismos autónomos en el ámbito local.
 
 3\. La ley regulará y garantizará la transparencia en el proceso de nombramiento de las y los magistrados que integren el Tribunal y sus respectivas salas. Para garantizar el desempeño profesional de sus integrantes, el Tribunal, por conducto del órgano que señale la ley, tendrá a su cargo la capacitación y especialización de su personal. Para garantizar el desempeño profesional y el reconocimiento a sus méritos, la ley establecerá el servicio civil de carrera, determinará sus derechos y obligaciones, así como el régimen disciplinario al que estarán sujetos.
 
@@ -2935,27 +2935,27 @@ Modelo de policías de proximidad y de investigación
 
 3\. Se establecerá un modelo de policías ciudadanas orientado a garantizar:
 
-El Estado de Derecho, la vida, la protección física y de los bienes de las personas;
+a) El Estado de Derecho, la vida, la protección física y de los bienes de las personas;
 
-La prevención y contención de las violencias;
+b) La prevención y contención de las violencias;
 
-La prevención del delito y el combate a la delincuencia;
+c) La prevención del delito y el combate a la delincuencia;
 
-Los derechos humanos de todas las personas;
+d) Los derechos humanos de todas las personas;
 
-El funcionamiento adecuado de instituciones de seguridad y justicia;
+e) El funcionamiento adecuado de instituciones de seguridad y justicia;
 
-La objetividad y legalidad de sus actuaciones, por medio de un mecanismo de control y transparencia; y
+f) La objetividad y legalidad de sus actuaciones, por medio de un mecanismo de control y transparencia; y
 
-El buen trato y los derechos de las personas.
+g) El buen trato y los derechos de las personas.
 
 4\. Para llevar a cabo sus tareas contará con:
 
-Un servicio civil de carrera que defina las normas de acceso, promoción, permanencia y separación. La ley garantizará condiciones laborales y prestaciones suficientes y dignas;
+a) Un servicio civil de carrera que defina las normas de acceso, promoción, permanencia y separación. La ley garantizará condiciones laborales y prestaciones suficientes y dignas;
 
-Una institución de formación policial técnica y superior responsable de la capacitación y de la evaluación permanente de los miembros de las corporaciones policiacas; y
+b) Una institución de formación policial técnica y superior responsable de la capacitación y de la evaluación permanente de los miembros de las corporaciones policiacas; y
 
-Un órgano interno de defensa de los derechos de las y los agentes policiales, respecto de actos y omisiones que menoscaben su dignidad o les impidan el adecuado ejercicio de sus funciones.
+c) Un órgano interno de defensa de los derechos de las y los agentes policiales, respecto de actos y omisiones que menoscaben su dignidad o les impidan el adecuado ejercicio de sus funciones.
 
 ###### Artículo 44.
 
@@ -2977,19 +2977,19 @@ A. Fiscalía General de Justicia
 
 5\. Para ser Titular de la Fiscalía de la Ciudad de México se requiere que al momento de su designación la persona, cumpla con los siguientes requisitos:
 
-Tener ciudadanía Mexicana;
+a) Tener ciudadanía Mexicana;
 
-Tener cuando menos treinta y cinco años de edad;
+b) Tener cuando menos treinta y cinco años de edad;
 
-Contar con Título y Cédula de Licenciatura en Derecho, con experiencia mínima de 5 años;
+c) Contar con Título y Cédula de Licenciatura en Derecho, con experiencia mínima de 5 años;
 
-No haber sido condenada por delito doloso;
+d) No haber sido condenada por delito doloso;
 
-Someterse y acreditar en los términos de la ley, las evaluaciones y certificación de confianza;
+e) Someterse y acreditar en los términos de la ley, las evaluaciones y certificación de confianza;
 
-Presentar y hacer pública en los términos de la ley su declaración patrimonial, fiscal y de intereses;
+f) Presentar y hacer pública en los términos de la ley su declaración patrimonial, fiscal y de intereses;
 
-No haber desempeñado un cargo de elección popular, o cargo de dirección de un Partido Político, un año previo.
+g) No haber desempeñado un cargo de elección popular, o cargo de dirección de un Partido Político, un año previo.
 
 *ADICIONADO, G.O. 28 DE OCTUBRE DE 2019*
 
@@ -2999,43 +2999,43 @@ B. Competencia
 
 1\. La Fiscalía General de Justicia tendrá las siguientes atribuciones:
 
-(DEROGADO, G.O. 26 DE JULIO DE 2019)
+a) (DEROGADO, G.O. 26 DE JULIO DE 2019)
 
-Establecer una política de persecución criminal que le permita gestionar, de manera estratégica los delitos del fuero común; aquellos en los que, por disposición de las leyes generales, exista competencia concurrente, así como federales cuando lo determine la ley. Para tales efectos tendrá bajo su mando inmediato a la policía de investigación;
+b) Establecer una política de persecución criminal que le permita gestionar, de manera estratégica los delitos del fuero común; aquellos en los que, por disposición de las leyes generales, exista competencia concurrente, así como federales cuando lo determine la ley. Para tales efectos tendrá bajo su mando inmediato a la policía de investigación;
 
-(DEROGADO, G.O. 26 DE JULIO DE 2019)
+c) (DEROGADO, G.O. 26 DE JULIO DE 2019)
 
-(DEROGADO, G.O. 26 DE JULIO DE 2019)
+d) (DEROGADO, G.O. 26 DE JULIO DE 2019)
 
-(DEROGADO, G.O. 26 DE JULIO DE 2019)
+e) (DEROGADO, G.O. 26 DE JULIO DE 2019)
 
-(DEROGADO, G.O. 26 DE JULIO DE 2019)
+f) (DEROGADO, G.O. 26 DE JULIO DE 2019)
 
-(DEROGADO, G.O. 26 DE JULIO DE 2019)
+g) (DEROGADO, G.O. 26 DE JULIO DE 2019)
 
-(DEROGADO, G.O. 26 DE JULIO DE 2019)
+h) (DEROGADO, G.O. 26 DE JULIO DE 2019)
 
-Crear una unidad interna de estadística y transparencia que garantice la publicación oportuna de información;
+i) Crear una unidad interna de estadística y transparencia que garantice la publicación oportuna de información;
 
-Crear una unidad interna de combate a la corrupción y la infiltración de la delincuencia organizada;
+j) Crear una unidad interna de combate a la corrupción y la infiltración de la delincuencia organizada;
 
-Expedir reglas para la administración eficiente de los recursos materiales y humanos de la institución;
+k) Expedir reglas para la administración eficiente de los recursos materiales y humanos de la institución;
 
-Instituir mecanismos de asistencia con las instituciones de seguridad ciudadana, en las formas y modalidades que establezca la ley para la colaboración y autorización de sus actuaciones;
+l) Instituir mecanismos de asistencia con las instituciones de seguridad ciudadana, en las formas y modalidades que establezca la ley para la colaboración y autorización de sus actuaciones;
 
-Establecer un servicio profesional de carrera, con reglas para la selección, ingreso, formación, promoción y permanencia de las personas servidoras públicas;
+m) Establecer un servicio profesional de carrera, con reglas para la selección, ingreso, formación, promoción y permanencia de las personas servidoras públicas;
 
-Solicitar el apoyo de las instituciones de seguridad ciudadana, en las formas y modalidades que establezca la ley para la colaboración y autorización de sus actuaciones;
+n) Solicitar el apoyo de las instituciones de seguridad ciudadana, en las formas y modalidades que establezca la ley para la colaboración y autorización de sus actuaciones;
 
-(DEROGADO, G.O. 26 DE JULIO DE 2019)
+o) (DEROGADO, G.O. 26 DE JULIO DE 2019)
 
-Fungir como representante social y de la Ciudad, cuando la ley lo disponga;
+p) Fungir como representante social y de la Ciudad, cuando la ley lo disponga;
 
-Participar en las instancias relacionadas con los sistemas local, regional y nacional de seguridad;
+q) Participar en las instancias relacionadas con los sistemas local, regional y nacional de seguridad;
 
-Establecer vínculos de coordinación interinstitucional con las alcaldías y demás dependencias del gobierno para el mejor desempeño de sus funciones; y
+r) Establecer vínculos de coordinación interinstitucional con las alcaldías y demás dependencias del gobierno para el mejor desempeño de sus funciones; y
 
-Las demás que determine la ley en la materia.
+s) Las demás que determine la ley en la materia.
 
 2\. La o el Fiscal General deberá presentar un plan de política criminal cada año al Congreso, el primer día del segundo periodo de sesiones. Dicho plan consistirá en un diagnóstico de la criminalidad y la calidad del trabajo del Ministerio Público; criterios sobre los delitos que se atenderán de manera prioritaria, y metas de desempeño para el siguiente año.
 
@@ -3083,19 +3083,19 @@ A. Naturaleza jurídico-política
 
 Los organismos autónomos son de carácter especializado e imparcial; tienen personalidad jurídica y patrimonios propios; cuentan con plena autonomía técnica y de gestión, capacidad para decidir sobre el ejercicio de su presupuesto y para determinar su organización interna de conformidad con lo previsto en las leyes correspondientes. Estos serán:
 
-Consejo de Evaluación de la Ciudad de México;
+a) Consejo de Evaluación de la Ciudad de México;
 
-Comisión de Derechos Humanos de la Ciudad de México;
+b) Comisión de Derechos Humanos de la Ciudad de México;
 
-Fiscalía General de Justicia;
+c) Fiscalía General de Justicia;
 
-(DEROGADO, G.O. 19 DE DICIEMBRE DE 2025)
+d) (DEROGADO, G.O. 19 DE DICIEMBRE DE 2025)
 
-Instituto Electoral de la Ciudad de México;
+e) Instituto Electoral de la Ciudad de México;
 
-Instituto de Defensoría Pública; y
+f) Instituto de Defensoría Pública; y
 
-Tribunal Electoral de la Ciudad de México
+g) Tribunal Electoral de la Ciudad de México
 
 B. Disposiciones comunes
 
@@ -3157,33 +3157,33 @@ Comisión de Derechos Humanos de la Ciudad de México
 
 4\. Son atribuciones y obligaciones de la Comisión de Derechos Humanos:
 
-Promover el respeto de los derechos humanos de toda persona;
+a) Promover el respeto de los derechos humanos de toda persona;
 
-Definir los supuestos en los que las violaciones a los derechos humanos se considerarán graves;
+b) Definir los supuestos en los que las violaciones a los derechos humanos se considerarán graves;
 
 *REFORMADO, G.O. 27 DE NOVIEMBRE DE 2019*
 
-Iniciar e investigar, de oficio o a petición de parte, cualquier hecho o queja conducente al esclarecimiento de presuntas violaciones a los derechos reconocidos por esta Constitución; y con base en ellas y la participación de las víctimas sugerir las medidas de reparación integral del daño para las víctimas de esas violaciones;
+c) Iniciar e investigar, de oficio o a petición de parte, cualquier hecho o queja conducente al esclarecimiento de presuntas violaciones a los derechos reconocidos por esta Constitución; y con base en ellas y la participación de las víctimas sugerir las medidas de reparación integral del daño para las víctimas de esas violaciones;
 
-Formular recomendaciones públicas y dar seguimiento a las mismas, de conformidad con la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y las leyes de la materia. Cuando las recomendaciones no sean aceptadas por las autoridades o las personas servidoras públicas, éstas deberán fundar, motivar y hacer pública su negativa;
+d) Formular recomendaciones públicas y dar seguimiento a las mismas, de conformidad con la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y las leyes de la materia. Cuando las recomendaciones no sean aceptadas por las autoridades o las personas servidoras públicas, éstas deberán fundar, motivar y hacer pública su negativa;
 
-(DEROGADO, G.O. 26 DE JULIO DE 2019)
+e) (DEROGADO, G.O. 26 DE JULIO DE 2019)
 
-Asistir, acompañar y asesorar a las víctimas de violaciones a derechos humanos ante las autoridades correspondientes en el ámbito de su competencia, a través de abogados, abogadas y otros profesionales;
+f) Asistir, acompañar y asesorar a las víctimas de violaciones a derechos humanos ante las autoridades correspondientes en el ámbito de su competencia, a través de abogados, abogadas y otros profesionales;
 
-Propiciar procesos de mediación y de justicia restaurativa en las comunidades para prevenir violaciones a derechos humanos;
+g) Propiciar procesos de mediación y de justicia restaurativa en las comunidades para prevenir violaciones a derechos humanos;
 
-Ejercer al máximo sus facultades de publicidad para dar a conocer la situación de los derechos humanos en la Ciudad, así como para divulgar el conocimiento de los derechos de las personas;
+h) Ejercer al máximo sus facultades de publicidad para dar a conocer la situación de los derechos humanos en la Ciudad, así como para divulgar el conocimiento de los derechos de las personas;
 
-Interponer acciones de inconstitucionalidad por normas locales de carácter general que contravengan los derechos reconocidos por esta Constitución;
+i) Interponer acciones de inconstitucionalidad por normas locales de carácter general que contravengan los derechos reconocidos por esta Constitución;
 
-Elaborar y publicar informes, dictámenes, estudios y propuestas sobre políticas públicas en las materias de su competencia;
+j) Elaborar y publicar informes, dictámenes, estudios y propuestas sobre políticas públicas en las materias de su competencia;
 
-Establecer delegaciones en cada una de las demarcaciones territoriales para favorecer la proximidad de sus servicios, promover la educación en derechos humanos, propiciar acciones preventivas y dar seguimiento al cumplimiento de sus recomendaciones;
+k) Establecer delegaciones en cada una de las demarcaciones territoriales para favorecer la proximidad de sus servicios, promover la educación en derechos humanos, propiciar acciones preventivas y dar seguimiento al cumplimiento de sus recomendaciones;
 
-Rendir informes anuales ante el Congreso y la sociedad sobre sus actividades y gestiones, así como del seguimiento de sus recomendaciones; y
+l) Rendir informes anuales ante el Congreso y la sociedad sobre sus actividades y gestiones, así como del seguimiento de sus recomendaciones; y
 
-Las demás que determinen esta Constitución y la ley.
+m) Las demás que determinen esta Constitución y la ley.
 
 ###### Artículo 49.
 
@@ -3217,15 +3217,15 @@ Instituto de Defensoría Pública
 
 5\. La persona titular del Instituto será electa cada cuatro años por un Consejo Ciudadano mediante concurso público de conformidad con el procedimiento establecido en esta Constitución. La ley establecerá la estructura y organización del Instituto, mismo que tendrá entre sus atribuciones, las siguientes:
 
-Representar a las personas justiciables ante toda clase de procedimientos y dar seguimiento a las quejas contra las y los integrantes del Poder Judicial local;
+a) Representar a las personas justiciables ante toda clase de procedimientos y dar seguimiento a las quejas contra las y los integrantes del Poder Judicial local;
 
-Interponer denuncias ante las autoridades respectivas por la violación de derechos humanos;
+b) Interponer denuncias ante las autoridades respectivas por la violación de derechos humanos;
 
-Propiciar procesos de mediación y de justicia restaurativa en las comunidades para prevenir violaciones a derechos humanos;
+c) Propiciar procesos de mediación y de justicia restaurativa en las comunidades para prevenir violaciones a derechos humanos;
 
-Solicitar medidas provisionales al Poder Judicial local en caso de violaciones graves y urgentes de derechos humanos, y cuando sean necesarias para evitar daños irreparables de las personas; y
+d) Solicitar medidas provisionales al Poder Judicial local en caso de violaciones graves y urgentes de derechos humanos, y cuando sean necesarias para evitar daños irreparables de las personas; y
 
-Las demás que establezca la ley.
+e) Las demás que establezca la ley.
 
 #### Capítulo VI · DE LAS DEMARCACIONES TERRITORIALES Y SUS ALCALDÍAS
 
@@ -3239,25 +3239,25 @@ Demarcaciones territoriales
 
 3\. Las demarcaciones de la Ciudad de México, su denominación y límites territoriales serán los que señale la ley en la materia, considerando los siguientes elementos:
 
-Población;
+I. Población;
 
-Configuración geográfica;
+II. Configuración geográfica;
 
-Identidades culturales de las y los habitantes;
+III. Identidades culturales de las y los habitantes;
 
-Reconocimiento a los pueblos y barrios originarios y comunidades indígenas residentes;
+IV. Reconocimiento a los pueblos y barrios originarios y comunidades indígenas residentes;
 
-Factores históricos;
+V. Factores históricos;
 
-Infraestructura y equipamiento urbano;
+VI. Infraestructura y equipamiento urbano;
 
-Número y extensión de colonias, barrios, pueblos o unidades habitacionales;
+VII. Número y extensión de colonias, barrios, pueblos o unidades habitacionales;
 
-Directrices de conformación o reclasificación de asentamientos humanos con categoría de colonias;
+VIII. Directrices de conformación o reclasificación de asentamientos humanos con categoría de colonias;
 
-Previsión de los redimensionamientos estructurales y funcionales, incluyendo áreas forestales y reservas hídricas; y
+IX. Previsión de los redimensionamientos estructurales y funcionales, incluyendo áreas forestales y reservas hídricas; y
 
-Presupuesto de egresos y previsiones de ingresos de la entidad.
+X. Presupuesto de egresos y previsiones de ingresos de la entidad.
 
 4\. La Ciudad de México está integrada por las siguientes demarcaciones territoriales: Álvaro Obregón, Azcapotzalco, Benito Juárez, Coyoacán, Cuajimalpa de Morelos, Cuauhtémoc, Gustavo A. Madero, Iztacalco, Iztapalapa, Magdalena Contreras, Miguel Hidalgo, Milpa Alta, Tláhuac, Tlalpan, Venustiano Carranza y Xochimilco.
 
@@ -3265,29 +3265,29 @@ Las demarcaciones territoriales podrán ser modificadas en los términos estable
 
 5\. La modificación en el número, denominación y límites de las demarcaciones territoriales, tendrá por objeto:
 
-Alcanzar un equilibrio demográfico, respetando la identidad histórica de sus colonias y pueblos y barrios originarios, existentes entre las demarcaciones territoriales;
+I. Alcanzar un equilibrio demográfico, respetando la identidad histórica de sus colonias y pueblos y barrios originarios, existentes entre las demarcaciones territoriales;
 
-El equilibrio en el desarrollo urbano, rural, ecológico, social, económico y cultural de la ciudad;
+II. El equilibrio en el desarrollo urbano, rural, ecológico, social, económico y cultural de la ciudad;
 
-La integración territorial y la cohesión social;
+III. La integración territorial y la cohesión social;
 
-La mayor oportunidad, eficacia y cobertura de los servicios públicos y los actos de gobierno;
+IV. La mayor oportunidad, eficacia y cobertura de los servicios públicos y los actos de gobierno;
 
-El incremento de la eficacia gubernativa;
+V. El incremento de la eficacia gubernativa;
 
-La mayor participación social; y
+VI. La mayor participación social; y
 
-Otros elementos que convengan a los intereses de la población.
+VII. Otros elementos que convengan a los intereses de la población.
 
 6\. Cualquier modificación en el número, denominación y límites de las demarcaciones territoriales deberá ser presentada ante el Congreso de la Ciudad de México a propuesta de:
 
-La persona titular de la Jefatura de Gobierno de la Ciudad de México;
+I. La persona titular de la Jefatura de Gobierno de la Ciudad de México;
 
-De un tercio de las y los diputados que integran el Congreso de la Ciudad de México;
+II. De un tercio de las y los diputados que integran el Congreso de la Ciudad de México;
 
-De la alcaldía o alcaldías, cuyas demarcaciones territoriales resulten sujetas a análisis para su modificación; o
+III. De la alcaldía o alcaldías, cuyas demarcaciones territoriales resulten sujetas a análisis para su modificación; o
 
-Una iniciativa ciudadana.
+IV. Una iniciativa ciudadana.
 
 En todos los casos, deberá ser aprobada por las dos terceras partes del Congreso de la Ciudad de México. Las propuestas deberán incluir el estudio que satisfaga los criterios de extensión y delimitación establecidos en el numeral 3.
 
@@ -3313,49 +3313,49 @@ Las alcaldías son parte de la administración pública de la Ciudad de México 
 
 2\. Son finalidades de las alcaldías:
 
-Ser representantes de los intereses de la población en su ámbito territorial;
+I. Ser representantes de los intereses de la población en su ámbito territorial;
 
-Promover una relación de proximidad y cercanía del gobierno con la población;
+II. Promover una relación de proximidad y cercanía del gobierno con la población;
 
-Promover la convivencia, la economía, la seguridad y el desarrollo de la comunidad que habita en la demarcación;
+III. Promover la convivencia, la economía, la seguridad y el desarrollo de la comunidad que habita en la demarcación;
 
-Facilitar la participación ciudadana en el proceso de toma de decisiones y en el control de los asuntos públicos;
+IV. Facilitar la participación ciudadana en el proceso de toma de decisiones y en el control de los asuntos públicos;
 
-Garantizar la igualdad sustantiva y la paridad entre mujeres y hombres en los altos mandos de la alcaldía;
+V. Garantizar la igualdad sustantiva y la paridad entre mujeres y hombres en los altos mandos de la alcaldía;
 
-Impulsar en las políticas públicas y los programas, la transversalidad de género para erradicar la desigualdad, discriminación y violencia contra las mujeres;
+VI. Impulsar en las políticas públicas y los programas, la transversalidad de género para erradicar la desigualdad, discriminación y violencia contra las mujeres;
 
-Propiciar la democracia directa y consolidar la cultura democrática participativa;
+VII. Propiciar la democracia directa y consolidar la cultura democrática participativa;
 
-Promover la participación efectiva de niñas, niños y personas jóvenes, así como de las personas con discapacidad y las personas mayores en la vida social, política y cultural de las demarcaciones;
+VIII. Promover la participación efectiva de niñas, niños y personas jóvenes, así como de las personas con discapacidad y las personas mayores en la vida social, política y cultural de las demarcaciones;
 
-Promover la participación de los pueblos y barrios originarios y comunidades indígenas residentes en los asuntos públicos de la demarcación territorial;
+IX. Promover la participación de los pueblos y barrios originarios y comunidades indígenas residentes en los asuntos públicos de la demarcación territorial;
 
-Garantizar la gobernabilidad, la seguridad ciudadana, la planeación, la convivencia y la civilidad en el ámbito local;
+X. Garantizar la gobernabilidad, la seguridad ciudadana, la planeación, la convivencia y la civilidad en el ámbito local;
 
-Garantizar la equidad, eficacia y transparencia de los programas y acciones de gobierno;
+XI. Garantizar la equidad, eficacia y transparencia de los programas y acciones de gobierno;
 
-Mejorar el acceso y calidad de los servicios públicos;
+XII. Mejorar el acceso y calidad de los servicios públicos;
 
-Implementar medidas para que progresivamente se erradiquen las desigualdades y la pobreza y se promueva el desarrollo sustentable, que permita alcanzar una justa distribución de la riqueza y el ingreso, en los términos previstos en esta Constitución;
+XIII. Implementar medidas para que progresivamente se erradiquen las desigualdades y la pobreza y se promueva el desarrollo sustentable, que permita alcanzar una justa distribución de la riqueza y el ingreso, en los términos previstos en esta Constitución;
 
-Preservar el patrimonio, las culturas, identidades, festividades y la representación democrática de los pueblos, comunidades, barrios y colonias asentadas en las demarcaciones; así como el respeto y promoción de los derechos de los pueblos y barrios originarios y de las comunidades indígenas residentes en la demarcación territorial.
+XIV. Preservar el patrimonio, las culturas, identidades, festividades y la representación democrática de los pueblos, comunidades, barrios y colonias asentadas en las demarcaciones; así como el respeto y promoción de los derechos de los pueblos y barrios originarios y de las comunidades indígenas residentes en la demarcación territorial.
 
 Tratándose de la representación democrática, las alcaldías reconocerán a las autoridades y representantes tradicionales elegidos en los pueblos y barrios originarios y comunidades indígenas residentes, de conformidad con sus sistemas normativos y se garantizará su independencia y legitimidad, de acuerdo con esta Constitución y la legislación en la materia;
 
-Conservar, en coordinación con las autoridades competentes, las zonas patrimonio de la humanidad mediante acciones de gobierno, desarrollo económico, cultural, social, urbano y rural, conforme a las disposiciones que se establezcan;
+XV. Conservar, en coordinación con las autoridades competentes, las zonas patrimonio de la humanidad mediante acciones de gobierno, desarrollo económico, cultural, social, urbano y rural, conforme a las disposiciones que se establezcan;
 
-Garantizar el acceso de la población a los espacios públicos y a la infraestructura social, deportiva, recreativa y cultural dentro de su territorio, los cuales no podrán enajenarse ni concesionarse de forma alguna;
+XVI. Garantizar el acceso de la población a los espacios públicos y a la infraestructura social, deportiva, recreativa y cultural dentro de su territorio, los cuales no podrán enajenarse ni concesionarse de forma alguna;
 
-Promover la creación, ampliación, cuidado, mejoramiento, uso, goce, recuperación, mantenimiento y defensa del espacio público;
+XVII. Promover la creación, ampliación, cuidado, mejoramiento, uso, goce, recuperación, mantenimiento y defensa del espacio público;
 
-Proteger y ampliar el patrimonio ecológico;
+XVIII. Proteger y ampliar el patrimonio ecológico;
 
-Promover el interés general de la Ciudad y asegurar el desarrollo sustentable;
+XIX. Promover el interés general de la Ciudad y asegurar el desarrollo sustentable;
 
-Establecer instrumentos de cooperación local con las alcaldías y los municipios de las entidades federativas. Además, coordinarán con el Gobierno de la Ciudad de México y Gobierno Federal, la formulación de mecanismos de cooperación internacional y regional con entidades gubernamentales equivalentes de otras naciones y organismos internacionales; y
+XX. Establecer instrumentos de cooperación local con las alcaldías y los municipios de las entidades federativas. Además, coordinarán con el Gobierno de la Ciudad de México y Gobierno Federal, la formulación de mecanismos de cooperación internacional y regional con entidades gubernamentales equivalentes de otras naciones y organismos internacionales; y
 
-Las demás que no estén reservadas a otra autoridad de la Ciudad y las que determinen diversas disposiciones legales.
+XXI. Las demás que no estén reservadas a otra autoridad de la Ciudad y las que determinen diversas disposiciones legales.
 
 3\. Las personas integrantes de la alcaldía se elegirán por planillas de entre siete y diez candidatos, según corresponda, ordenadas en forma progresiva, iniciando con la persona candidata a alcalde o alcaldesa y después con las y los concejales y sus respectivos suplentes, donde cada uno representará una circunscripción dentro de la demarcación territorial. Las fórmulas estarán integradas por personas del mismo género, de manera alternada, y deberán incluir personas jóvenes con edad entre los 18 y 29 años de edad, de conformidad con la ley de la materia.
 
@@ -3383,45 +3383,45 @@ La o el concejal propietario podrá asumir nuevamente sus funciones en el moment
 
 10\. Las alcaldías reúnen la voluntad colectiva y la diversidad política y social de las demarcaciones y se integrarán a partir de las siguientes bases:
 
-En las demarcaciones con hasta 300 mil habitantes, las alcaldías se integrarán por la persona titular de la misma y diez Concejales;
+I. En las demarcaciones con hasta 300 mil habitantes, las alcaldías se integrarán por la persona titular de la misma y diez Concejales;
 
-En las demarcaciones con más de 300 mil habitantes y hasta 500 mil, las alcaldías se integrarán por la persona titular de la misma y doce Concejales;
+II. En las demarcaciones con más de 300 mil habitantes y hasta 500 mil, las alcaldías se integrarán por la persona titular de la misma y doce Concejales;
 
-En las demarcaciones con más de 500 mil habitantes, las alcaldías se integrarán por la persona titular de la misma y quince Concejales.
+III. En las demarcaciones con más de 500 mil habitantes, las alcaldías se integrarán por la persona titular de la misma y quince Concejales.
 
 11\. Las alcaldesas, alcaldes, concejales e integrantes de la administración pública de las alcaldías se sujetarán a los principios de buena administración, buen gobierno, y gobierno abierto con plena accesibilidad basado en la honestidad, transparencia, rendición de cuentas, integridad pública, atención y participación ciudadana y sustentabilidad. Para ello adoptarán instrumentos de gobierno electrónico y abierto, innovación social y modernización, en los términos que señalan esta Constitución y las leyes.
 
 12\. Las alcaldías tendrán competencia, dentro de sus respectivas jurisdicciones, en las siguientes materias:
 
-Gobierno y régimen interior;
+I. Gobierno y régimen interior;
 
-Obra pública y desarrollo urbano;
+II. Obra pública y desarrollo urbano;
 
-Servicios públicos;
+III. Servicios públicos;
 
-Movilidad;
+IV. Movilidad;
 
-Vía pública;
+V. Vía pública;
 
-Espacio público;
+VI. Espacio público;
 
-Seguridad ciudadana;
+VII. Seguridad ciudadana;
 
-Desarrollo económico y social;
+VIII. Desarrollo económico y social;
 
-Educación, cultura y deporte;
+IX. Educación, cultura y deporte;
 
-Protección al medio ambiente;
+X. Protección al medio ambiente;
 
-Asuntos jurídicos;
+XI. Asuntos jurídicos;
 
-Rendición de cuentas y participación social;
+XII. Rendición de cuentas y participación social;
 
-Reglamentos, circulares y disposiciones administrativas de observancia general;
+XIII. Reglamentos, circulares y disposiciones administrativas de observancia general;
 
-Alcaldía digital; y
+XIV. Alcaldía digital; y
 
-Las demás que señalen las leyes.
+XV. Las demás que señalen las leyes.
 
 El ejercicio de tales competencias se realizará siempre de conformidad con las leyes y demás disposiciones normativas aplicables en cada materia y respetando las asignaciones presupuestales.
 
@@ -3435,251 +3435,251 @@ B. De las personas titulares de las alcaldías
 
 2\. Para ser alcalde o alcaldesa se requiere:
 
-Tener la ciudadanía mexicana en el ejercicio de sus derechos;
+I. Tener la ciudadanía mexicana en el ejercicio de sus derechos;
 
-Tener por lo menos veinticinco años al día de la elección;
+II. Tener por lo menos veinticinco años al día de la elección;
 
-Tener residencia efectiva en la demarcación territorial correspondiente a su candidatura, por lo menos de seis meses ininterrumpidos inmediatamente anteriores al día de la elección;
+III. Tener residencia efectiva en la demarcación territorial correspondiente a su candidatura, por lo menos de seis meses ininterrumpidos inmediatamente anteriores al día de la elección;
 
-No ser legislador o legisladora en el Congreso de la Unión o en el Congreso de la Ciudad; juez, magistrada o magistrado, consejera o consejero de la Judicatura del Poder Judicial; no ejercer un mando medio o superior en la administración pública federal, local o de las alcaldías; militar o miembro de las fuerzas de seguridad ciudadana de la Ciudad, a menos que se separen de sus respectivos cargos por lo menos 60 días antes de la elección; y
+IV. No ser legislador o legisladora en el Congreso de la Unión o en el Congreso de la Ciudad; juez, magistrada o magistrado, consejera o consejero de la Judicatura del Poder Judicial; no ejercer un mando medio o superior en la administración pública federal, local o de las alcaldías; militar o miembro de las fuerzas de seguridad ciudadana de la Ciudad, a menos que se separen de sus respectivos cargos por lo menos 60 días antes de la elección; y
 
-No ocupar el cargo de ministra o ministro de algún culto religioso, a no ser que hubiere dejado de serlo con cinco años de anticipación y en la forma que establezca la ley.
+V. No ocupar el cargo de ministra o ministro de algún culto religioso, a no ser que hubiere dejado de serlo con cinco años de anticipación y en la forma que establezca la ley.
 
 3\. Las personas titulares de las alcaldías tendrán las siguientes atribuciones:
 
-De manera exclusiva:
+a) De manera exclusiva:
 
 GOBIERNO Y RÉGIMEN INTERIOR
 
-Dirigir la administración pública de la alcaldía;
+I. Dirigir la administración pública de la alcaldía;
 
-Someter a la aprobación del concejo, propuestas de disposiciones generales con el carácter de bando, únicamente sobre materias que sean de su competencia exclusiva;
+II. Someter a la aprobación del concejo, propuestas de disposiciones generales con el carácter de bando, únicamente sobre materias que sean de su competencia exclusiva;
 
-Velar por el cumplimiento de las leyes, reglamentos, decretos, acuerdos, circulares y demás disposiciones jurídicas y administrativas, e imponer las sanciones que corresponda, excepto las de carácter fiscal;
+III. Velar por el cumplimiento de las leyes, reglamentos, decretos, acuerdos, circulares y demás disposiciones jurídicas y administrativas, e imponer las sanciones que corresponda, excepto las de carácter fiscal;
 
-Presentar iniciativas ante el Congreso de la Ciudad de México;
+IV. Presentar iniciativas ante el Congreso de la Ciudad de México;
 
-Formular el proyecto de presupuesto de la demarcación territorial y someterlo a la aprobación del concejo;
+V. Formular el proyecto de presupuesto de la demarcación territorial y someterlo a la aprobación del concejo;
 
-Participar en todas las sesiones del concejo, con voz y voto con excepción de aquellas que establezca la ley de la materia;
+VI. Participar en todas las sesiones del concejo, con voz y voto con excepción de aquellas que establezca la ley de la materia;
 
-Proponer, formular y ejecutar los mecanismos de simplificación administrativa, gobierno electrónico y políticas de datos abiertos que permitan atender de manera efectiva las demandas de la ciudadanía;
+VII. Proponer, formular y ejecutar los mecanismos de simplificación administrativa, gobierno electrónico y políticas de datos abiertos que permitan atender de manera efectiva las demandas de la ciudadanía;
 
-Establecer la estructura organizacional de la alcaldía, conforme a las disposiciones aplicables;
+VIII. Establecer la estructura organizacional de la alcaldía, conforme a las disposiciones aplicables;
 
-Expedir un certificado de residencia de la demarcación para aquellos que cumplan con los requisitos señalados por el artículo 22 de esta Constitución;
+IX. Expedir un certificado de residencia de la demarcación para aquellos que cumplan con los requisitos señalados por el artículo 22 de esta Constitución;
 
-Planear, programar, organizar, dirigir, controlar y evaluar el funcionamiento de las unidades administrativas adscritas a ellas;
+X. Planear, programar, organizar, dirigir, controlar y evaluar el funcionamiento de las unidades administrativas adscritas a ellas;
 
-Administrar con autonomía los recursos materiales y los bienes muebles e inmuebles de la Ciudad de México asignados a la alcaldía, sujetándose a los mecanismos de rendición de cuentas establecidos en esta Constitución;
+XI. Administrar con autonomía los recursos materiales y los bienes muebles e inmuebles de la Ciudad de México asignados a la alcaldía, sujetándose a los mecanismos de rendición de cuentas establecidos en esta Constitución;
 
-Establecer la Unidad de Género como parte de la estructura de la alcaldía;
+XII. Establecer la Unidad de Género como parte de la estructura de la alcaldía;
 
-Designar a las personas servidoras públicas de la alcaldía, sujetándose a las disposiciones del servicio profesional de carrera. En todo caso, los funcionarios de confianza, mandos medios y superiores, serán designados y removidos libremente por el alcalde o alcaldesa;
+XIII. Designar a las personas servidoras públicas de la alcaldía, sujetándose a las disposiciones del servicio profesional de carrera. En todo caso, los funcionarios de confianza, mandos medios y superiores, serán designados y removidos libremente por el alcalde o alcaldesa;
 
-Verificar que, de manera progresiva, la asignación de cargos correspondientes a la administración pública de la alcaldía, responda a criterios de igualdad de género;
+XIV. Verificar que, de manera progresiva, la asignación de cargos correspondientes a la administración pública de la alcaldía, responda a criterios de igualdad de género;
 
-Legalizar las firmas de sus subalternos, y certificar y expedir copias y constancias de los documentos que obren en los archivos de la demarcación territorial;
+XV. Legalizar las firmas de sus subalternos, y certificar y expedir copias y constancias de los documentos que obren en los archivos de la demarcación territorial;
 
 OBRA PÚBLICA, DESARROLLO URBANO Y SERVICIOS PÚBLICOS
 
-Supervisar y revocar permisos sobre aquellos bienes otorgados a su cargo con esas facultades;
+XVI. Supervisar y revocar permisos sobre aquellos bienes otorgados a su cargo con esas facultades;
 
 *[N. DE E. VÉASE G.O. DE 5 DE FEBRERO DE 2017, PÁGINA 88.]*
 
-Registrar las manifestaciones de obra y expedir las autorizaciones, permisos, licencias de construcción de demoliciones, instalaciones aéreas o subterráneas en vía pública, edificaciones en suelo de conservación, estaciones repetidoras de comunicación celular o inalámbrica y demás, correspondiente a su demarcación territorial, conforme a la normativa aplicable;
+XVII. Registrar las manifestaciones de obra y expedir las autorizaciones, permisos, licencias de construcción de demoliciones, instalaciones aéreas o subterráneas en vía pública, edificaciones en suelo de conservación, estaciones repetidoras de comunicación celular o inalámbrica y demás, correspondiente a su demarcación territorial, conforme a la normativa aplicable;
 
-Otorgar licencias de fusión, subdivisión, relotificación, de conjunto y de condominios; así como autorizar los números oficiales y alineamientos, con apego a la normatividad correspondiente;
+XVIII. Otorgar licencias de fusión, subdivisión, relotificación, de conjunto y de condominios; así como autorizar los números oficiales y alineamientos, con apego a la normatividad correspondiente;
 
-Prestar los siguientes servicios públicos: alumbrado público en las vialidades; limpia y recolección de basura; poda de árboles; regulación de mercados; y pavimentación, de conformidad con la normatividad aplicable;
+XIX. Prestar los siguientes servicios públicos: alumbrado público en las vialidades; limpia y recolección de basura; poda de árboles; regulación de mercados; y pavimentación, de conformidad con la normatividad aplicable;
 
-Autorizar los horarios para el acceso a las diversiones y espectáculos públicos, vigilar su desarrollo y, en general, el cumplimiento de disposiciones jurídicas aplicables;
+XX. Autorizar los horarios para el acceso a las diversiones y espectáculos públicos, vigilar su desarrollo y, en general, el cumplimiento de disposiciones jurídicas aplicables;
 
-Autorizar la ubicación, el funcionamiento y las tarifas que se aplicarán para los estacionamientos públicos de la demarcación territorial;
+XXI. Autorizar la ubicación, el funcionamiento y las tarifas que se aplicarán para los estacionamientos públicos de la demarcación territorial;
 
-Vigilar y verificar administrativamente el cumplimiento de las disposiciones, así como aplicar las sanciones que correspondan en materia de establecimientos mercantiles, estacionamientos públicos, construcciones, edificaciones, mercados públicos, protección civil, protección ecológica, anuncios, uso de suelo, cementerios, servicios funerarios, servicios de alojamiento, protección de no fumadores, y desarrollo urbano;
+XXII. Vigilar y verificar administrativamente el cumplimiento de las disposiciones, así como aplicar las sanciones que correspondan en materia de establecimientos mercantiles, estacionamientos públicos, construcciones, edificaciones, mercados públicos, protección civil, protección ecológica, anuncios, uso de suelo, cementerios, servicios funerarios, servicios de alojamiento, protección de no fumadores, y desarrollo urbano;
 
-Elaborar, digitalizar y mantener actualizado el padrón de los giros mercantiles que funcionen en su jurisdicción y otorgar los permisos, licencias y autorizaciones de funcionamiento de los giros y avisos, con sujeción a las leyes y reglamentos aplicables;
+XXIII. Elaborar, digitalizar y mantener actualizado el padrón de los giros mercantiles que funcionen en su jurisdicción y otorgar los permisos, licencias y autorizaciones de funcionamiento de los giros y avisos, con sujeción a las leyes y reglamentos aplicables;
 
 MOVILIDAD, VÍA PÚBLICA Y ESPACIOS PÚBLICOS
 
-Diseñar e instrumentar acciones, programas y obras que garanticen la accesibilidad y el diseño universal;
+XXIV. Diseñar e instrumentar acciones, programas y obras que garanticen la accesibilidad y el diseño universal;
 
-Diseñar e instrumentar medidas que contribuyan a la movilidad peatonal sin riesgo, así como al fomento y protección del transporte no motorizado;
+XXV. Diseñar e instrumentar medidas que contribuyan a la movilidad peatonal sin riesgo, así como al fomento y protección del transporte no motorizado;
 
-Garantizar que la utilización de la vía pública y espacios públicos por eventos y acciones gubernamentales que afecten su destino y naturaleza, sea mínima;
+XXVI. Garantizar que la utilización de la vía pública y espacios públicos por eventos y acciones gubernamentales que afecten su destino y naturaleza, sea mínima;
 
-Otorgar permisos para el uso de la vía pública, sin que se afecte su naturaleza y destino, en los términos de las disposiciones jurídicas aplicables;
+XXVII. Otorgar permisos para el uso de la vía pública, sin que se afecte su naturaleza y destino, en los términos de las disposiciones jurídicas aplicables;
 
-Otorgar autorizaciones para la instalación de anuncios en vía pública, construcciones y edificaciones en los términos de las disposiciones jurídicas aplicables;
+XXVIII. Otorgar autorizaciones para la instalación de anuncios en vía pública, construcciones y edificaciones en los términos de las disposiciones jurídicas aplicables;
 
-Construir, rehabilitar y mantener los espacios públicos que se encuentren a su cargo, de conformidad con la normatividad aplicable;
+XXIX. Construir, rehabilitar y mantener los espacios públicos que se encuentren a su cargo, de conformidad con la normatividad aplicable;
 
-Construir, rehabilitar y mantener las vialidades, así como las guarniciones y banquetas requeridas en su demarcación, con base en los principios de diseño universal y accesibilidad;
+XXX. Construir, rehabilitar y mantener las vialidades, así como las guarniciones y banquetas requeridas en su demarcación, con base en los principios de diseño universal y accesibilidad;
 
-Administrar los centros sociales, instalaciones recreativas, de capacitación para el trabajo y centros deportivos, cuya administración no corresponda a otro orden de gobierno;
+XXXI. Administrar los centros sociales, instalaciones recreativas, de capacitación para el trabajo y centros deportivos, cuya administración no corresponda a otro orden de gobierno;
 
-Para el rescate del espacio público se podrán ejecutar programas a través de mecanismos de autogestión y participación ciudadana, sujetándose a lo dispuesto en la normatividad aplicable;
+XXXII. Para el rescate del espacio público se podrán ejecutar programas a través de mecanismos de autogestión y participación ciudadana, sujetándose a lo dispuesto en la normatividad aplicable;
 
-Ordenar y ejecutar las medidas administrativas encaminadas a mantener o recuperar la posesión de bienes del dominio público que detenten particulares, pudiendo ordenar el retiro de obstáculos que impidan su adecuado uso;
+XXXIII. Ordenar y ejecutar las medidas administrativas encaminadas a mantener o recuperar la posesión de bienes del dominio público que detenten particulares, pudiendo ordenar el retiro de obstáculos que impidan su adecuado uso;
 
 DESARROLLO ECONÓMICO Y SOCIAL
 
-Ejecutar en su demarcación territorial programas de desarrollo social, tomando en consideración la participación ciudadana, así como políticas y lineamientos que emita el Gobierno de la Ciudad de México;
+XXXIV. Ejecutar en su demarcación territorial programas de desarrollo social, tomando en consideración la participación ciudadana, así como políticas y lineamientos que emita el Gobierno de la Ciudad de México;
 
-Diseñar e instrumentar políticas públicas y proyectos comunitarios encaminados a promover el progreso económico, el desarrollo de las personas, la generación de empleo y el desarrollo turístico sustentable y accesible dentro de la demarcación territorial;
+XXXV. Diseñar e instrumentar políticas públicas y proyectos comunitarios encaminados a promover el progreso económico, el desarrollo de las personas, la generación de empleo y el desarrollo turístico sustentable y accesible dentro de la demarcación territorial;
 
-Instrumentar políticas y programas de manera permanente dirigidas a la promoción y fortalecimiento del deporte;
+XXXVI. Instrumentar políticas y programas de manera permanente dirigidas a la promoción y fortalecimiento del deporte;
 
-Diseñar e instrumentar políticas y acciones sociales, encaminadas a la promoción de la cultura, la inclusión, la convivencia social y la igualdad sustantiva; así como desarrollar estrategias de mejoramiento urbano y territorial, dirigidas a la juventud y los diversos sectores sociales, con el propósito de avanzar en la reconstrucción del tejido social, el bienestar y el ejercicio pleno de los derechos sociales.
+XXXVII. Diseñar e instrumentar políticas y acciones sociales, encaminadas a la promoción de la cultura, la inclusión, la convivencia social y la igualdad sustantiva; así como desarrollar estrategias de mejoramiento urbano y territorial, dirigidas a la juventud y los diversos sectores sociales, con el propósito de avanzar en la reconstrucción del tejido social, el bienestar y el ejercicio pleno de los derechos sociales.
 
 Lo anterior se regirá bajo los principios de transparencia, objetividad, universalidad, integralidad, igualdad, territorialidad, efectividad, participación y no discriminación. Por ningún motivo serán utilizadas para fines de promoción personal o política de las personas servidoras públicas, ni para influir de manera indebida en los procesos electorales o mecanismos de participación ciudadana. La ley de la materia establecerá la prohibición de crear nuevos programas sociales en año electoral;
 
-Prestar en forma gratuita, servicios funerarios cuando se trate de personas en situación de calle, y no hubiera quien reclame el cadáver, o sus deudos carezcan de recursos económicos;
+XXXVIII. Prestar en forma gratuita, servicios funerarios cuando se trate de personas en situación de calle, y no hubiera quien reclame el cadáver, o sus deudos carezcan de recursos económicos;
 
 EDUCACIÓN Y CULTURA
 
-Diseñar e instrumentar políticas públicas que promuevan la educación, la ciencia, la innovación tecnológica, el conocimiento y la cultura dentro de la demarcación;
+XXXIX. Diseñar e instrumentar políticas públicas que promuevan la educación, la ciencia, la innovación tecnológica, el conocimiento y la cultura dentro de la demarcación;
 
-Desarrollar, de manera permanente, programas dirigidos al fortalecimiento de la cultura cívica, la democracia participativa, y los derechos humanos en la demarcación territorial;
+XL. Desarrollar, de manera permanente, programas dirigidos al fortalecimiento de la cultura cívica, la democracia participativa, y los derechos humanos en la demarcación territorial;
 
 ASUNTOS JURÍDICOS
 
-Prestar asesoría jurídica gratuita en materia civil, penal, administrativa y del trabajo, con ajustes razonables si se requiere, en beneficio de los habitantes de la respectiva demarcación territorial;
+XLI. Prestar asesoría jurídica gratuita en materia civil, penal, administrativa y del trabajo, con ajustes razonables si se requiere, en beneficio de los habitantes de la respectiva demarcación territorial;
 
-Presentar quejas por infracciones cívicas y dar seguimiento al procedimiento hasta la ejecución de la sanción;
+XLII. Presentar quejas por infracciones cívicas y dar seguimiento al procedimiento hasta la ejecución de la sanción;
 
-Realizar acciones de conciliación en conflictos vecinales que permitan a las y los ciudadanos dirimir sus conflictos de manera pacífica y la promoción de medios alternos de solución de controversias;
+XLIII. Realizar acciones de conciliación en conflictos vecinales que permitan a las y los ciudadanos dirimir sus conflictos de manera pacífica y la promoción de medios alternos de solución de controversias;
 
 RENDICIÓN DE CUENTAS
 
-Cumplir con sus obligaciones en materia de transparencia y acceso a la información, de conformidad con la ley aplicable;
+XLIV. Cumplir con sus obligaciones en materia de transparencia y acceso a la información, de conformidad con la ley aplicable;
 
-Participar en el sistema local contra la corrupción y establecer una estrategia anual en la materia con indicadores públicos de evaluación y mecanismos de participación ciudadana, así como implementar controles institucionales para prevenir actos de corrupción; mecanismos de seguimiento, evaluación y observación pública de las licitaciones, contrataciones y concesiones que realicen; y adopción de tabuladores de precios máximos, sujetándose a lo dispuesto en las leyes generales de la materia; y
+XLV. Participar en el sistema local contra la corrupción y establecer una estrategia anual en la materia con indicadores públicos de evaluación y mecanismos de participación ciudadana, así como implementar controles institucionales para prevenir actos de corrupción; mecanismos de seguimiento, evaluación y observación pública de las licitaciones, contrataciones y concesiones que realicen; y adopción de tabuladores de precios máximos, sujetándose a lo dispuesto en las leyes generales de la materia; y
 
 SEGURIDAD CIUDADANA Y PROTECCIÓN CIVIL
 
-Recibir, evaluar y en su caso, aprobar los programas internos y especiales de protección civil en los términos de las disposiciones jurídicas aplicables.
+XLVI. Recibir, evaluar y en su caso, aprobar los programas internos y especiales de protección civil en los términos de las disposiciones jurídicas aplicables.
 
-En forma coordinada con el Gobierno de la Ciudad de México u otras autoridades:
+b) En forma coordinada con el Gobierno de la Ciudad de México u otras autoridades:
 
 GOBIERNO Y RÉGIMEN INTERIOR
 
-Elaborar los proyectos de Presupuesto de Egresos de la demarcación y de calendario de ministraciones y someterlos a la aprobación del concejo;
+I. Elaborar los proyectos de Presupuesto de Egresos de la demarcación y de calendario de ministraciones y someterlos a la aprobación del concejo;
 
 OBRA PÚBLICA, DESARROLLO URBANO Y SERVICIOS PÚBLICOS
 
-Construir, rehabilitar y mantener puentes, pasos peatonales y reductores de velocidad en las vialidades primarias y secundarias de su demarcación, con base en los lineamientos que determinen las dependencias centrales;
+II. Construir, rehabilitar y mantener puentes, pasos peatonales y reductores de velocidad en las vialidades primarias y secundarias de su demarcación, con base en los lineamientos que determinen las dependencias centrales;
 
-Vigilar y verificar administrativamente el cumplimiento de las disposiciones, así como aplicar las sanciones que correspondan en materia de medio ambiente, mobiliario urbano, desarrollo urbano y turismo;
+III. Vigilar y verificar administrativamente el cumplimiento de las disposiciones, así como aplicar las sanciones que correspondan en materia de medio ambiente, mobiliario urbano, desarrollo urbano y turismo;
 
-Dar mantenimiento a los monumentos, plazas públicas y obras de ornato, propiedad de la Ciudad de México, así como participar en el mantenimiento de aquéllos de propiedad federal que se encuentren dentro de su demarcación territorial, sujeto a la autorización de las autoridades competentes, y respetando las leyes, los acuerdos y convenios que les competan;
+IV. Dar mantenimiento a los monumentos, plazas públicas y obras de ornato, propiedad de la Ciudad de México, así como participar en el mantenimiento de aquéllos de propiedad federal que se encuentren dentro de su demarcación territorial, sujeto a la autorización de las autoridades competentes, y respetando las leyes, los acuerdos y convenios que les competan;
 
-Rehabilitar y mantener escuelas, así como construir, rehabilitar y mantener bibliotecas, museos y demás centros de servicio social, cultural y deportivo a su cargo, de conformidad con la normatividad correspondiente;
+V. Rehabilitar y mantener escuelas, así como construir, rehabilitar y mantener bibliotecas, museos y demás centros de servicio social, cultural y deportivo a su cargo, de conformidad con la normatividad correspondiente;
 
-Construir, rehabilitar, mantener y, en su caso, administrar y mantener en buen estado los mercados públicos, de conformidad con la normatividad que al efecto expida el Congreso de la Ciudad de México;
+VI. Construir, rehabilitar, mantener y, en su caso, administrar y mantener en buen estado los mercados públicos, de conformidad con la normatividad que al efecto expida el Congreso de la Ciudad de México;
 
-Proponer y ejecutar las obras tendientes a la regeneración de barrios y, en su caso, promover su incorporación al patrimonio cultural, en coordinación con las autoridades competentes;
+VII. Proponer y ejecutar las obras tendientes a la regeneración de barrios y, en su caso, promover su incorporación al patrimonio cultural, en coordinación con las autoridades competentes;
 
-Ejecutar dentro de su demarcación territorial los programas de obras públicas para el abastecimiento de agua potable y servicio de drenaje y alcantarillado y las demás obras y equipamiento urbano en coordinación con el organismo público encargado del abasto de agua y saneamiento de la Ciudad de México; así como realizar las acciones necesarias para procurar el abastecimiento y suministro de agua potable en la demarcación;
+VIII. Ejecutar dentro de su demarcación territorial los programas de obras públicas para el abastecimiento de agua potable y servicio de drenaje y alcantarillado y las demás obras y equipamiento urbano en coordinación con el organismo público encargado del abasto de agua y saneamiento de la Ciudad de México; así como realizar las acciones necesarias para procurar el abastecimiento y suministro de agua potable en la demarcación;
 
-Prestar el servicio de tratamiento de residuos sólidos en la demarcación territorial;
+IX. Prestar el servicio de tratamiento de residuos sólidos en la demarcación territorial;
 
-Formular y presentar ante el Gobierno de la Ciudad de México las propuestas de programas de ordenamiento territorial de la demarcación, con base en el procedimiento que establece esta Constitución y la ley en la materia;
+X. Formular y presentar ante el Gobierno de la Ciudad de México las propuestas de programas de ordenamiento territorial de la demarcación, con base en el procedimiento que establece esta Constitución y la ley en la materia;
 
-Intervenir en coordinación con la autoridad competente, en el otorgamiento de certificaciones de uso de suelo, en los términos de las disposiciones aplicables;
+XI. Intervenir en coordinación con la autoridad competente, en el otorgamiento de certificaciones de uso de suelo, en los términos de las disposiciones aplicables;
 
-Promover la consulta ciudadana y la participación social bajo el principio de planeación participativa en los programas de ordenamiento territorial;
+XII. Promover la consulta ciudadana y la participación social bajo el principio de planeación participativa en los programas de ordenamiento territorial;
 
-Colaborar en la evaluación de los proyectos que requiere el Estudio de Impacto Urbano, con base en los mecanismos previstos en la ley de la materia cuyo resultado tendrá carácter vinculante;
+XIII. Colaborar en la evaluación de los proyectos que requiere el Estudio de Impacto Urbano, con base en los mecanismos previstos en la ley de la materia cuyo resultado tendrá carácter vinculante;
 
 DESARROLLO ECONÓMICO Y SOCIAL
 
-Presentar a las instancias gubernamentales competentes, los programas de vivienda que beneficien a la población de su demarcación territorial, así como realizar su promoción y gestión;
+XIV. Presentar a las instancias gubernamentales competentes, los programas de vivienda que beneficien a la población de su demarcación territorial, así como realizar su promoción y gestión;
 
-Realizar campañas de salud pública, en coordinación con las autoridades federales y locales que correspondan;
+XV. Realizar campañas de salud pública, en coordinación con las autoridades federales y locales que correspondan;
 
-Coordinar con otras dependencias oficiales, instituciones públicas o privadas y con los particulares, la prestación de los servicios médicos asistenciales;
+XVI. Coordinar con otras dependencias oficiales, instituciones públicas o privadas y con los particulares, la prestación de los servicios médicos asistenciales;
 
-Establecer y ejecutar en coordinación con el Gobierno de la Ciudad de México las acciones que permitan coadyuvar a la modernización de las micro, pequeñas y medianas empresas de la demarcación territorial;
+XVII. Establecer y ejecutar en coordinación con el Gobierno de la Ciudad de México las acciones que permitan coadyuvar a la modernización de las micro, pequeñas y medianas empresas de la demarcación territorial;
 
-Elaborar, promover, fomentar y ejecutar los proyectos productivos que, en el ámbito de su jurisdicción, protejan e incentiven el empleo, de acuerdo a los programas, lineamientos y políticas que en materia de fomento, desarrollo e inversión económica, emitan las dependencias correspondientes;
+XVIII. Elaborar, promover, fomentar y ejecutar los proyectos productivos que, en el ámbito de su jurisdicción, protejan e incentiven el empleo, de acuerdo a los programas, lineamientos y políticas que en materia de fomento, desarrollo e inversión económica, emitan las dependencias correspondientes;
 
-Formular y ejecutar programas de apoyo a la participación de las mujeres en los diversos ámbitos del desarrollo, pudiendo coordinarse con otras instituciones públicas o privadas, para la implementación de los mismos. Estos programas deberán ser formulados observando las políticas generales que al efecto determine el Gobierno de la Ciudad de México;
+XIX. Formular y ejecutar programas de apoyo a la participación de las mujeres en los diversos ámbitos del desarrollo, pudiendo coordinarse con otras instituciones públicas o privadas, para la implementación de los mismos. Estos programas deberán ser formulados observando las políticas generales que al efecto determine el Gobierno de la Ciudad de México;
 
 EDUCACIÓN Y CULTURA
 
-Efectuar ceremonias cívicas para conmemorar acontecimientos históricos de carácter nacional o local, y organizar actos culturales, artísticos y sociales;
+XX. Efectuar ceremonias cívicas para conmemorar acontecimientos históricos de carácter nacional o local, y organizar actos culturales, artísticos y sociales;
 
 PROTECCIÓN AL MEDIO AMBIENTE
 
-Participar en la creación y administración de sus reservas territoriales;
+XXI. Participar en la creación y administración de sus reservas territoriales;
 
-Implementar acciones de protección, preservación y restauración del equilibrio ecológico que garanticen la conservación, integridad y mejora de los recursos naturales, suelo de conservación, áreas naturales protegidas, parques urbanos y áreas verdes de la demarcación territorial;
+XXII. Implementar acciones de protección, preservación y restauración del equilibrio ecológico que garanticen la conservación, integridad y mejora de los recursos naturales, suelo de conservación, áreas naturales protegidas, parques urbanos y áreas verdes de la demarcación territorial;
 
-Diseñar e implementar, en coordinación con el Gobierno de la Ciudad de México, acciones que promuevan la innovación científica y tecnológica en materia de preservación y mejoramiento del medio ambiente;
+XXIII. Diseñar e implementar, en coordinación con el Gobierno de la Ciudad de México, acciones que promuevan la innovación científica y tecnológica en materia de preservación y mejoramiento del medio ambiente;
 
-Vigilar, en coordinación con el Gobierno de la Ciudad de México, que no sean ocupadas de manera ilegal las áreas naturales protegidas y el suelo de conservación;
+XXIV. Vigilar, en coordinación con el Gobierno de la Ciudad de México, que no sean ocupadas de manera ilegal las áreas naturales protegidas y el suelo de conservación;
 
-Promover la educación y participación comunitaria, social y privada para la preservación y restauración de los recursos naturales y la protección al ambiente;
+XXV. Promover la educación y participación comunitaria, social y privada para la preservación y restauración de los recursos naturales y la protección al ambiente;
 
 ASUNTOS JURÍDICOS
 
-Administrar los Juzgados Cívicos y de Registro Civil;
+XXVI. Administrar los Juzgados Cívicos y de Registro Civil;
 
-Solicitar a la Jefatura de Gobierno de la Ciudad de México, por considerarlo causa de utilidad pública, la expropiación o la ocupación total o parcial de bienes de propiedad privada, en los términos de las disposiciones jurídicas aplicables;
+XXVII. Solicitar a la Jefatura de Gobierno de la Ciudad de México, por considerarlo causa de utilidad pública, la expropiación o la ocupación total o parcial de bienes de propiedad privada, en los términos de las disposiciones jurídicas aplicables;
 
-Coordinar con los organismos competentes las acciones que les soliciten para el proceso de regularización de la tenencia de la tierra;
+XXVIII. Coordinar con los organismos competentes las acciones que les soliciten para el proceso de regularización de la tenencia de la tierra;
 
-Proporcionar los servicios de filiación para identificar a los habitantes de la demarcación territorial y expedir certificados de residencia a persona (sic) que tengan su domicilio dentro de los límites de la demarcación territorial;
+XXIX. Proporcionar los servicios de filiación para identificar a los habitantes de la demarcación territorial y expedir certificados de residencia a persona (sic) que tengan su domicilio dentro de los límites de la demarcación territorial;
 
-Coordinar acciones con el Gobierno de la Ciudad de México para aplicar las políticas demográficas que fijen la Secretaría de Gobernación; y
+XXX. Coordinar acciones con el Gobierno de la Ciudad de México para aplicar las políticas demográficas que fijen la Secretaría de Gobernación; y
 
-Intervenir en las juntas de reclutamiento del Servicio Militar Nacional;
+XXXI. Intervenir en las juntas de reclutamiento del Servicio Militar Nacional;
 
 ALCALDÍA DIGITAL
 
-Participar con la Jefatura de Gobierno en el diseño y despliegue de una agenda digital incluyente para la Ciudad de México;
+XXXII. Participar con la Jefatura de Gobierno en el diseño y despliegue de una agenda digital incluyente para la Ciudad de México;
 
-Contribuir con la infraestructura de comunicaciones, cómputo y dispositivos para el acceso a internet gratuito en espacios públicos; y
+XXXIII. Contribuir con la infraestructura de comunicaciones, cómputo y dispositivos para el acceso a internet gratuito en espacios públicos; y
 
-Ofrecer servicios y trámites digitales a la ciudadanía.
+XXXIV. Ofrecer servicios y trámites digitales a la ciudadanía.
 
-En forma subordinada con el Gobierno de la Ciudad de México:
+c) En forma subordinada con el Gobierno de la Ciudad de México:
 
 GOBIERNO Y RÉGIMEN INTERIOR
 
-Participar en la elaboración, planeación y ejecución de los programas del Gobierno de la Ciudad de México, que tengan impacto en la demarcación territorial;
+I. Participar en la elaboración, planeación y ejecución de los programas del Gobierno de la Ciudad de México, que tengan impacto en la demarcación territorial;
 
-Participar en la instancia de coordinación metropolitana, de manera particular aquellas demarcaciones territoriales que colindan con los municipios conurbados de la Zona Metropolitana del Valle de México;
+II. Participar en la instancia de coordinación metropolitana, de manera particular aquellas demarcaciones territoriales que colindan con los municipios conurbados de la Zona Metropolitana del Valle de México;
 
 MOVILIDAD, VÍA PÚBLICA Y ESPACIOS PÚBLICOS
 
-Proponer a la Jefatura de Gobierno de la Ciudad de México la aplicación de las medidas para mejorar la vialidad, circulación y seguridad de vehículos y peatones;
+III. Proponer a la Jefatura de Gobierno de la Ciudad de México la aplicación de las medidas para mejorar la vialidad, circulación y seguridad de vehículos y peatones;
 
 SEGURIDAD CIUDADANA Y PROTECCIÓN CIVIL
 
-Ejecutar las políticas de seguridad ciudadana en la demarcación territorial, de conformidad con la ley de la materia;
+IV. Ejecutar las políticas de seguridad ciudadana en la demarcación territorial, de conformidad con la ley de la materia;
 
-En materia de seguridad ciudadana podrá realizar funciones de proximidad vecinal y vigilancia;
+V. En materia de seguridad ciudadana podrá realizar funciones de proximidad vecinal y vigilancia;
 
-Podrá disponer de la fuerza pública básica en tareas de vigilancia. Para tal efecto, el Gobierno de la Ciudad de México siempre atenderá las solicitudes de las alcaldías con pleno respeto a los derechos humanos;
+VI. Podrá disponer de la fuerza pública básica en tareas de vigilancia. Para tal efecto, el Gobierno de la Ciudad de México siempre atenderá las solicitudes de las alcaldías con pleno respeto a los derechos humanos;
 
-Proponer y opinar previamente ante la Jefatura de Gobierno de la Ciudad de México, respecto de la designación, desempeño y/o remoción de los mandos policiales que correspondan a la demarcación territorial;
+VII. Proponer y opinar previamente ante la Jefatura de Gobierno de la Ciudad de México, respecto de la designación, desempeño y/o remoción de los mandos policiales que correspondan a la demarcación territorial;
 
-Ejercer funciones de supervisión de los mandos de la policía preventiva, dentro de su demarcación territorial, de conformidad a lo dispuesto en la normatividad aplicable;
+VIII. Ejercer funciones de supervisión de los mandos de la policía preventiva, dentro de su demarcación territorial, de conformidad a lo dispuesto en la normatividad aplicable;
 
-Presentar ante la dependencia competente, los informes o quejas sobre la actuación y comportamiento de las y los miembros de los cuerpos de seguridad, respecto de actos que presuntamente contravengan las disposiciones, para su remoción conforme a los procedimientos legalmente establecidos;
+IX. Presentar ante la dependencia competente, los informes o quejas sobre la actuación y comportamiento de las y los miembros de los cuerpos de seguridad, respecto de actos que presuntamente contravengan las disposiciones, para su remoción conforme a los procedimientos legalmente establecidos;
 
 *[N. DE E. VÉASE G.O. DE 5 DE FEBRERO DE 2017, PÁGINA 93.]*
 
-Establecer y organizar un comité de seguridad ciudadana como instancia colegiada da (sic) de consulta y participación ciudadana, en los términos de las disposiciones jurídicas aplicables;
+X. Establecer y organizar un comité de seguridad ciudadana como instancia colegiada da (sic) de consulta y participación ciudadana, en los términos de las disposiciones jurídicas aplicables;
 
-Elaborar el atlas de riesgo y el programa de protección civil de la demarcación territorial, y ejecutarlo de manera coordinada con el órgano público garante de la gestión integral de riesgos, de conformidad con la normatividad aplicable;
+XI. Elaborar el atlas de riesgo y el programa de protección civil de la demarcación territorial, y ejecutarlo de manera coordinada con el órgano público garante de la gestión integral de riesgos, de conformidad con la normatividad aplicable;
 
-Coadyuvar con el organismo público garante de la gestión integral de riesgos de la Ciudad de México, para la prevención y extinción de incendios y otros siniestros que pongan en peligro la vida y el patrimonio de los habitantes; y
+XII. Coadyuvar con el organismo público garante de la gestión integral de riesgos de la Ciudad de México, para la prevención y extinción de incendios y otros siniestros que pongan en peligro la vida y el patrimonio de los habitantes; y
 
-Solicitar, en su caso, a la Jefatura de Gobierno de la Ciudad de México, la emisión de la declaratoria de emergencia o la declaratoria de desastre en los términos de la ley.
+XIII. Solicitar, en su caso, a la Jefatura de Gobierno de la Ciudad de México, la emisión de la declaratoria de emergencia o la declaratoria de desastre en los términos de la ley.
 
 C. De los Concejos
 
@@ -3693,41 +3693,41 @@ Serán presididos por la persona titular de la alcaldía, y en ningún caso ejer
 
 3\. Son atribuciones del concejo, como órgano colegiado:
 
-Discutir, y en su caso aprobar, con el carácter de bandos, las propuestas que sobre disposiciones generales presente la persona titular de la alcaldía;
+I. Discutir, y en su caso aprobar, con el carácter de bandos, las propuestas que sobre disposiciones generales presente la persona titular de la alcaldía;
 
-Aprobar, sujeto a las previsiones de ingresos de la hacienda pública de la Ciudad de México, el Proyecto de Presupuesto de Egresos de sus demarcaciones que enviarán al Ejecutivo local para su integración al proyecto de presupuesto de la Ciudad de México para ser remitido al Congreso de la Ciudad;
+II. Aprobar, sujeto a las previsiones de ingresos de la hacienda pública de la Ciudad de México, el Proyecto de Presupuesto de Egresos de sus demarcaciones que enviarán al Ejecutivo local para su integración al proyecto de presupuesto de la Ciudad de México para ser remitido al Congreso de la Ciudad;
 
-Aprobar el programa de gobierno de la alcaldía, así como los programas específicos de la demarcación territorial;
+III. Aprobar el programa de gobierno de la alcaldía, así como los programas específicos de la demarcación territorial;
 
-Emitir opinión respecto a los cambios de uso de suelo y construcciones dentro de la demarcación territorial;
+IV. Emitir opinión respecto a los cambios de uso de suelo y construcciones dentro de la demarcación territorial;
 
-Revisar el informe anual de la alcaldía, así como los informes parciales sobre el ejercicio del gasto público y de gobierno, en los términos establecidos por las leyes de la materia;
+V. Revisar el informe anual de la alcaldía, así como los informes parciales sobre el ejercicio del gasto público y de gobierno, en los términos establecidos por las leyes de la materia;
 
-Opinar sobre la concesión de servicios públicos que tengan efectos sobre la demarcación territorial y sobre los convenios que se suscriban entre la alcaldía, la Ciudad de México, la Federación, los estados o municipios limítrofes;
+VI. Opinar sobre la concesión de servicios públicos que tengan efectos sobre la demarcación territorial y sobre los convenios que se suscriban entre la alcaldía, la Ciudad de México, la Federación, los estados o municipios limítrofes;
 
-Emitir su reglamento interno;
+VII. Emitir su reglamento interno;
 
-Nombrar comisiones de seguimiento vinculadas con la supervisión y evaluación de las acciones de gobierno y el control del ejercicio del gasto público, garantizando que en su integración se respete el principio de paridad entre los géneros;
+VIII. Nombrar comisiones de seguimiento vinculadas con la supervisión y evaluación de las acciones de gobierno y el control del ejercicio del gasto público, garantizando que en su integración se respete el principio de paridad entre los géneros;
 
-Convocar a la persona titular de la alcaldía y a las personas directivas de la administración para que concurran a rendir informes ante el pleno o comisiones, en los términos que establezca su reglamento;
+IX. Convocar a la persona titular de la alcaldía y a las personas directivas de la administración para que concurran a rendir informes ante el pleno o comisiones, en los términos que establezca su reglamento;
 
-Solicitar la revisión de otorgamiento de licencias y permisos en la demarcación territorial;
+X. Solicitar la revisión de otorgamiento de licencias y permisos en la demarcación territorial;
 
-Convocar a las autoridades de los pueblos y barrios originarios y comunidades indígenas residentes en la demarcación territorial, quienes podrán participar en las sesiones del concejo, con voz pero sin voto, sobre los asuntos públicos vinculados a sus territorialidades;
+XI. Convocar a las autoridades de los pueblos y barrios originarios y comunidades indígenas residentes en la demarcación territorial, quienes podrán participar en las sesiones del concejo, con voz pero sin voto, sobre los asuntos públicos vinculados a sus territorialidades;
 
-Remitir a los órganos del Sistema Anticorrupción de la Ciudad de México los resultados del informe anual de la alcaldía, dentro de los treinta días hábiles siguientes a que se haya recibido el mismo;
+XII. Remitir a los órganos del Sistema Anticorrupción de la Ciudad de México los resultados del informe anual de la alcaldía, dentro de los treinta días hábiles siguientes a que se haya recibido el mismo;
 
-Solicitar a la contraloría interna de la alcaldía la revisión o supervisión de algún procedimiento administrativo, en los términos de la ley de la materia.
+XIII. Solicitar a la contraloría interna de la alcaldía la revisión o supervisión de algún procedimiento administrativo, en los términos de la ley de la materia.
 
-Celebrar audiencias públicas, en los términos que establezca su reglamento;
+XIV. Celebrar audiencias públicas, en los términos que establezca su reglamento;
 
-Presenciar las audiencias públicas que organice la alcaldía, a fin de conocer las necesidades reales de los vecinos de la demarcación;
+XV. Presenciar las audiencias públicas que organice la alcaldía, a fin de conocer las necesidades reales de los vecinos de la demarcación;
 
-Supervisar y evaluar el desempeño de cualquier unidad administrativa, plan y programa de la alcaldía;
+XVI. Supervisar y evaluar el desempeño de cualquier unidad administrativa, plan y programa de la alcaldía;
 
-Cuando se trate de obras de alto impacto en la demarcación podrá solicitar a la alcaldía convocar a los mecanismos de participación ciudadana previstos en esta Constitución; y
+XVII. Cuando se trate de obras de alto impacto en la demarcación podrá solicitar a la alcaldía convocar a los mecanismos de participación ciudadana previstos en esta Constitución; y
 
-Las demás que establezcan esta Constitución y la ley.
+XVIII. Las demás que establezcan esta Constitución y la ley.
 
 ###### Artículo 54.
 
@@ -3737,9 +3737,9 @@ Del Cabildo de la Ciudad de México
 
 2\. El Cabildo será integrado por:
 
-La persona titular de la Jefatura de Gobierno, quien lo presidirá; y
+I. La persona titular de la Jefatura de Gobierno, quien lo presidirá; y
 
-Las personas titulares de las alcaldías.
+II. Las personas titulares de las alcaldías.
 
 El Cabildo sesionará de manera ordinaria bimestralmente, en los términos que establezca su reglamento interior.
 
@@ -3751,31 +3751,31 @@ El Cabildo sesionará de manera ordinaria bimestralmente, en los términos que e
 
 6\. El Cabildo de la Ciudad de México tiene las siguientes funciones:
 
-Establecer acuerdos generales sobre los asuntos de la administración pública de la Ciudad y de las demarcaciones territoriales que se sometan a su consideración;
+I. Establecer acuerdos generales sobre los asuntos de la administración pública de la Ciudad y de las demarcaciones territoriales que se sometan a su consideración;
 
-Opinar sobre los proyectos de iniciativas de ley y de cualquier otra norma que promueva la persona titular de la Jefatura de Gobierno de la Ciudad de México y que tengan un impacto en el ámbito específico de las demarcaciones territoriales;
+II. Opinar sobre los proyectos de iniciativas de ley y de cualquier otra norma que promueva la persona titular de la Jefatura de Gobierno de la Ciudad de México y que tengan un impacto en el ámbito específico de las demarcaciones territoriales;
 
-Acordar políticas, programas y acciones para el desarrollo de infraestructura, servicios, y otras actividades de interés para la ciudad;
+III. Acordar políticas, programas y acciones para el desarrollo de infraestructura, servicios, y otras actividades de interés para la ciudad;
 
-Acordar inversiones respecto a las obras y acciones que realice el Gobierno de la Ciudad de México en las demarcaciones territoriales;
+IV. Acordar inversiones respecto a las obras y acciones que realice el Gobierno de la Ciudad de México en las demarcaciones territoriales;
 
-Opinar y proponer los proyectos de obra de los fondos metropolitanos;
+V. Opinar y proponer los proyectos de obra de los fondos metropolitanos;
 
-Establecer la política hídrica de la Ciudad;
+VI. Establecer la política hídrica de la Ciudad;
 
-Adoptar acuerdos en materia de seguridad ciudadana y prevención social del delito;
+VII. Adoptar acuerdos en materia de seguridad ciudadana y prevención social del delito;
 
-Fomentar el intercambio de experiencias en cuanto a la administración de las alcaldías con la finalidad de hacerla más eficiente;
+VIII. Fomentar el intercambio de experiencias en cuanto a la administración de las alcaldías con la finalidad de hacerla más eficiente;
 
-Fungir como una instancia de deliberación y acuerdo sobre políticas de ingreso y gasto público, así como componentes y destino de recursos del Fondo de Capitalidad de la Ciudad;
+IX. Fungir como una instancia de deliberación y acuerdo sobre políticas de ingreso y gasto público, así como componentes y destino de recursos del Fondo de Capitalidad de la Ciudad;
 
-Establecer esquemas de coordinación entre alcaldías, así como entre éstas y la administración pública, lo anterior a efecto de ejecutar, en el ámbito de sus respectivas atribuciones, acciones de gobierno;
+X. Establecer esquemas de coordinación entre alcaldías, así como entre éstas y la administración pública, lo anterior a efecto de ejecutar, en el ámbito de sus respectivas atribuciones, acciones de gobierno;
 
-Proponer alternativas de conciliación para solucionar las controversias que en el ejercicio de la función pública se suscitaren entre las alcaldías, y entre éstas y la administración pública centralizada;
+XI. Proponer alternativas de conciliación para solucionar las controversias que en el ejercicio de la función pública se suscitaren entre las alcaldías, y entre éstas y la administración pública centralizada;
 
-Emitir su reglamento interno; y
+XII. Emitir su reglamento interno; y
 
-Acordar las acciones complementarias para su adecuado funcionamiento, así como para el cumplimiento de los acuerdos que adopte.
+XIII. Acordar las acciones complementarias para su adecuado funcionamiento, así como para el cumplimiento de los acuerdos que adopte.
 
 7\. El Cabildo celebrará sesiones ordinarias y extraordinarias. La organización y desarrollo de las sesiones, se determinarán en su reglamento.
 
@@ -3795,13 +3795,13 @@ Las alcaldías deberán integrar la información presupuestal y financiera en la
 
 Los presupuestos de las alcaldías estarán conformados por:
 
-Las participaciones, fondos federales y demás ingresos provenientes de la federación a que se tengan derecho, mismos que serán transferidos conforme a las leyes en la materia;
+I. Las participaciones, fondos federales y demás ingresos provenientes de la federación a que se tengan derecho, mismos que serán transferidos conforme a las leyes en la materia;
 
-Los ingresos generados por el pago de los actos que realicen las alcaldías en el ejercicio de sus atribuciones;
+II. Los ingresos generados por el pago de los actos que realicen las alcaldías en el ejercicio de sus atribuciones;
 
-Los recursos aprobados por el Congreso de la Ciudad de México; y
+III. Los recursos aprobados por el Congreso de la Ciudad de México; y
 
-Los recursos de aplicación automática generados por las mismas, que corresponderán a todas las instalaciones asignadas a la alcaldía propiedad del Gobierno de la Ciudad de México, ubicadas dentro de la demarcación territorial de la alcaldía correspondiente.
+IV. Los recursos de aplicación automática generados por las mismas, que corresponderán a todas las instalaciones asignadas a la alcaldía propiedad del Gobierno de la Ciudad de México, ubicadas dentro de la demarcación territorial de la alcaldía correspondiente.
 
 3\. Las alcaldías no podrán, en ningún caso, contraer directa o indirectamente obligaciones o empréstitos.
 
@@ -3823,25 +3823,25 @@ En las sesiones de los concejos de las alcaldías existirá una silla ciudadana 
 
 2\. Las y los integrantes de las alcaldías deberán:
 
-Informar y consultar a los habitantes de la demarcación territorial, mediante los mecanismos y procedimientos de participación que establezca la ley de la materia;
+I. Informar y consultar a los habitantes de la demarcación territorial, mediante los mecanismos y procedimientos de participación que establezca la ley de la materia;
 
-Promover la participación de la ciudadanía en los programas, generales y específicos, de desarrollo de la demarcación; en la ejecución de programas y acciones públicas territoriales; en el presupuesto participativo; uso del suelo, obras públicas y la realización de todo proyecto de impacto territorial, social y ambiental en la demarcación;
+II. Promover la participación de la ciudadanía en los programas, generales y específicos, de desarrollo de la demarcación; en la ejecución de programas y acciones públicas territoriales; en el presupuesto participativo; uso del suelo, obras públicas y la realización de todo proyecto de impacto territorial, social y ambiental en la demarcación;
 
-Actuar con transparencia y rendir cuentas a los habitantes de la demarcación territorial, a través de informes generales y específicos acerca de su gestión, de conformidad con lo establecido en la ley;
+III. Actuar con transparencia y rendir cuentas a los habitantes de la demarcación territorial, a través de informes generales y específicos acerca de su gestión, de conformidad con lo establecido en la ley;
 
-Facilitar el acceso de los habitantes de la demarcación territorial a mecanismos de colaboración ciudadana, tomando en cuenta todas las características de la población, para la ejecución de obras o la prestación de un servicio público, colectivo o comunitario;
+IV. Facilitar el acceso de los habitantes de la demarcación territorial a mecanismos de colaboración ciudadana, tomando en cuenta todas las características de la población, para la ejecución de obras o la prestación de un servicio público, colectivo o comunitario;
 
-Garantizar el reconocimiento, respeto, apertura y colaboración de las diversas formas de organización social, sectorial, gremial, temática y cultural que adopten los pueblos y barrios originarios y las comunidades indígenas residentes en la demarcación territorial;
+V. Garantizar el reconocimiento, respeto, apertura y colaboración de las diversas formas de organización social, sectorial, gremial, temática y cultural que adopten los pueblos y barrios originarios y las comunidades indígenas residentes en la demarcación territorial;
 
-Establecer los mecanismos para la recepción y atención de peticiones, propuestas o quejas, en formatos accesibles para todos, relacionadas con la administración pública de la alcaldía;
+VI. Establecer los mecanismos para la recepción y atención de peticiones, propuestas o quejas, en formatos accesibles para todos, relacionadas con la administración pública de la alcaldía;
 
-Realizar recorridos barriales a fin de recabar opiniones y propuestas de mejora o solución, sobre la forma y las condiciones en que se prestan los servicios públicos y el estado en que se encuentren los sitios, obras e instalaciones en que la comunidad tenga interés;
+VII. Realizar recorridos barriales a fin de recabar opiniones y propuestas de mejora o solución, sobre la forma y las condiciones en que se prestan los servicios públicos y el estado en que se encuentren los sitios, obras e instalaciones en que la comunidad tenga interés;
 
-La persona titular de la alcaldía y las y los concejales deberán presentar un informe público sobre el avance en el cumplimiento de su plataforma electoral registrada;
+VIII. La persona titular de la alcaldía y las y los concejales deberán presentar un informe público sobre el avance en el cumplimiento de su plataforma electoral registrada;
 
-Recibir las peticiones de los órganos de representación ciudadana en su demarcación al menos trimestralmente y en un período no mayor a 15 días, cuando el Concejo lo defina como de urgencia; y
+IX. Recibir las peticiones de los órganos de representación ciudadana en su demarcación al menos trimestralmente y en un período no mayor a 15 días, cuando el Concejo lo defina como de urgencia; y
 
-Proveer de información a las y los ciudadanos sobre obras, propuestas de cambio de uso de suelo, presupuesto programado y gasto a ejercer en sus respectivas unidades territoriales.
+X. Proveer de información a las y los ciudadanos sobre obras, propuestas de cambio de uso de suelo, presupuesto programado y gasto a ejercer en sus respectivas unidades territoriales.
 
 3\. El organismo público electoral local establecerá la división de las demarcaciones en unidades territoriales para efectos de participación y representación ciudadana, basada en la identidad cultural, social, étnica, política, económica, geográfica y demográfica. La ley determinará los criterios para tales efectos.
 
@@ -3867,9 +3867,9 @@ Composición pluricultural, plurilingüe y pluriétnica de la Ciudad de México
 
 2\. Se entenderá por pueblos y barrios originarios y comunidades indígenas residentes lo siguiente:
 
-Los pueblos y barrios originarios son aquellos que descienden de poblaciones asentadas en el territorio actual de la Ciudad de México desde antes de la colonización y del establecimiento de las fronteras actuales y que conservan sus propias instituciones sociales, económicas, culturales y políticas, sistemas normativos propios, tradición histórica, territorialidad y cosmovisión, o parte de ellas; y
+a) Los pueblos y barrios originarios son aquellos que descienden de poblaciones asentadas en el territorio actual de la Ciudad de México desde antes de la colonización y del establecimiento de las fronteras actuales y que conservan sus propias instituciones sociales, económicas, culturales y políticas, sistemas normativos propios, tradición histórica, territorialidad y cosmovisión, o parte de ellas; y
 
-Las comunidades indígenas residentes son una unidad social, económica y cultural de personas que forman parte de pueblos indígenas de otras regiones del país, que se han asentado en la Ciudad de México y que en forma comunitaria reproducen total o parcialmente sus instituciones y tradiciones.
+b) Las comunidades indígenas residentes son una unidad social, económica y cultural de personas que forman parte de pueblos indígenas de otras regiones del país, que se han asentado en la Ciudad de México y que en forma comunitaria reproducen total o parcialmente sus instituciones y tradiciones.
 
 3\. Se reconoce el derecho a la autoadscripción de los pueblos y barrios originarios y comunidades indígenas residentes y de sus integrantes. La conciencia de su identidad colectiva e individual, deberá ser criterio fundamental para determinar a los sujetos que se aplicarán las disposiciones en la materia contenidas en ésta Constitución.
 
@@ -3903,35 +3903,35 @@ B. Libre determinación y autonomía
 
 8\. Para garantizar el ejercicio de la libre determinación y autonomía, esta Constitución reconoce a los pueblos y barrios originarios las siguientes facultades:
 
-Promover y reforzar sus propios sistemas, instituciones y formas de organización política, económica, social, jurídica y cultural, así como fortalecer y enriquecer sus propias identidades y prácticas culturales;
+I. Promover y reforzar sus propios sistemas, instituciones y formas de organización política, económica, social, jurídica y cultural, así como fortalecer y enriquecer sus propias identidades y prácticas culturales;
 
-Organizar las consultas en torno a las medidas legislativas, administrativas o de cualquier otro tipo susceptibles de afectación de los derechos de los pueblos y barrios originarios;
+II. Organizar las consultas en torno a las medidas legislativas, administrativas o de cualquier otro tipo susceptibles de afectación de los derechos de los pueblos y barrios originarios;
 
-Administrar justicia en su jurisdicción a través de sus propias instituciones y sistemas normativos en la regulación y solución de los conflictos internos, respetando la interpretación intercultural de los derechos humanos y los principios generales de esta Constitución. La ley determinará las materias en las que administrarán justicia y los casos en que sea necesaria la coordinación de las autoridades de los pueblos con los tribunales de la Ciudad de México;
+III. Administrar justicia en su jurisdicción a través de sus propias instituciones y sistemas normativos en la regulación y solución de los conflictos internos, respetando la interpretación intercultural de los derechos humanos y los principios generales de esta Constitución. La ley determinará las materias en las que administrarán justicia y los casos en que sea necesaria la coordinación de las autoridades de los pueblos con los tribunales de la Ciudad de México;
 
-Decidir sus propias prioridades en lo que atañe al proceso de desarrollo y de controlar su propio desarrollo económico, social y cultural;
+IV. Decidir sus propias prioridades en lo que atañe al proceso de desarrollo y de controlar su propio desarrollo económico, social y cultural;
 
-Participar en la formulación, aplicación y evaluación de los planes y programas de la Ciudad de México;
+V. Participar en la formulación, aplicación y evaluación de los planes y programas de la Ciudad de México;
 
-Diseñar, gestionar y ejecutar los programas de restauración, preservación, uso, aprovechamiento de los bosques, lagos, acuíferos, ríos, cañadas de su ámbito territorial; así como de reproducción de la flora y fauna silvestre, y de sus recursos y conocimientos biológicos;
+VI. Diseñar, gestionar y ejecutar los programas de restauración, preservación, uso, aprovechamiento de los bosques, lagos, acuíferos, ríos, cañadas de su ámbito territorial; así como de reproducción de la flora y fauna silvestre, y de sus recursos y conocimientos biológicos;
 
-Administrar sus bienes comunitarios;
+VII. Administrar sus bienes comunitarios;
 
-Salvaguardar los espacios públicos y de convivencia comunitaria, edificios e instalaciones, así como la imagen urbana de sus pueblos y barrios originarios;
+VIII. Salvaguardar los espacios públicos y de convivencia comunitaria, edificios e instalaciones, así como la imagen urbana de sus pueblos y barrios originarios;
 
-Administrar y formular planes para preservar, controlar, reconstituir y desarrollar su patrimonio cultural, arquitectónico, biológico, natural, artístico, lingüístico, saberes, conocimientos y sus expresiones culturales tradicionales, así como la propiedad intelectual colectiva de los mismos;
+IX. Administrar y formular planes para preservar, controlar, reconstituir y desarrollar su patrimonio cultural, arquitectónico, biológico, natural, artístico, lingüístico, saberes, conocimientos y sus expresiones culturales tradicionales, así como la propiedad intelectual colectiva de los mismos;
 
-Concurrir con el Ejecutivo de la Ciudad de México en la elaboración y determinación de los planes de salud, educación, vivienda y demás acciones económicas y sociales de su competencia, así como en la ejecución y vigilancia colectiva de su cumplimiento;
+X. Concurrir con el Ejecutivo de la Ciudad de México en la elaboración y determinación de los planes de salud, educación, vivienda y demás acciones económicas y sociales de su competencia, así como en la ejecución y vigilancia colectiva de su cumplimiento;
 
-Participar colectivamente en el diseño, ejecución y evaluación de los programas económicos en sus ámbitos territoriales, así como participar, a través de sus autoridades o representantes, en la planeación de las políticas económicas de la Ciudad de México;
+XI. Participar colectivamente en el diseño, ejecución y evaluación de los programas económicos en sus ámbitos territoriales, así como participar, a través de sus autoridades o representantes, en la planeación de las políticas económicas de la Ciudad de México;
 
-Acceder al uso, gestión y protección de sus lugares religiosos, ceremoniales y culturales, encargándose de la seguridad y el respeto hacia los mismos, con la salvaguarda que prevean las disposiciones jurídicas aplicables de carácter federal o local;
+XII. Acceder al uso, gestión y protección de sus lugares religiosos, ceremoniales y culturales, encargándose de la seguridad y el respeto hacia los mismos, con la salvaguarda que prevean las disposiciones jurídicas aplicables de carácter federal o local;
 
-Mantener, proteger y enriquecer las manifestaciones pasadas y presentes de su cultura e identidad, su patrimonio arquitectónico e histórico, objetos, diseños, tecnologías, artes visuales e interpretativas, idioma, tradiciones orales, filosofía y cosmogonía, historia y literatura, y transmitirlas a las generaciones futuras;
+XIII. Mantener, proteger y enriquecer las manifestaciones pasadas y presentes de su cultura e identidad, su patrimonio arquitectónico e histórico, objetos, diseños, tecnologías, artes visuales e interpretativas, idioma, tradiciones orales, filosofía y cosmogonía, historia y literatura, y transmitirlas a las generaciones futuras;
 
-Establecer programas de investigación, rescate y aprendizaje de su lengua, cultura y artesanías; y
+XIV. Establecer programas de investigación, rescate y aprendizaje de su lengua, cultura y artesanías; y
 
-Las demás que señale la ley correspondiente y otros ordenamientos aplicables cuyos principios y contenidos atenderán a lo establecido en esta Constitución.
+XV. Las demás que señale la ley correspondiente y otros ordenamientos aplicables cuyos principios y contenidos atenderán a lo establecido en esta Constitución.
 
 9\. Se garantiza a los pueblos y barrios originarios el efectivo acceso a la jurisdicción de la Ciudad de México, así como su derecho a procedimientos equitativos y justos para el arreglo de controversias con el Gobierno de la Ciudad y las alcaldías y a una pronta decisión sobre estos conflictos.
 
@@ -3987,7 +3987,7 @@ H. Derecho a la salud
 
 3\. La Ciudad de México apoyará la formación de médicos tradicionales a través de escuelas de medicina y partería, así como la libre circulación de sus plantas medicinales y de todos sus recursos curativos.
 
-Derechos de acceso a la justicia
+I. Derechos de acceso a la justicia
 
 1\. Los integrantes de los pueblos y barrios originarios y comunidades indígenas residentes, tienen derecho a acceder a la jurisdicción de la Ciudad de México en sus lenguas, por lo que tendrán en todo tiempo el derecho de ser asistidos por intérpretes, a través de la organización y preparación de traductores e intérpretes interculturales y con perspectiva de género. En las resoluciones y razonamientos del Poder Judicial de la Ciudad de México que involucren a los indígenas se deberán retomar los principios, garantías y derechos consignados en los convenios internacionales en la materia.
 
@@ -4085,15 +4085,15 @@ De la fiscalización y el control interno en la Ciudad de México
 
 1\. Todos los entes públicos de la Ciudad de México contarán con órganos internos de control y tendrán los siguientes objetivos:
 
-Prevenir, corregir e investigar actos u omisiones que pudieran constituir responsabilidades administrativas;
+I. Prevenir, corregir e investigar actos u omisiones que pudieran constituir responsabilidades administrativas;
 
-Sancionar e imponer las obligaciones resarcitorias distintas a las que son competencia del Tribunal de Justicia Administrativa de la Ciudad de México; así como sustanciar las responsabilidades relativas a faltas administrativas graves, turnándolas a dicho Tribunal para su resolución;
+II. Sancionar e imponer las obligaciones resarcitorias distintas a las que son competencia del Tribunal de Justicia Administrativa de la Ciudad de México; así como sustanciar las responsabilidades relativas a faltas administrativas graves, turnándolas a dicho Tribunal para su resolución;
 
-Revisar y auditar el ingreso, egreso, manejo, custodia y aplicación de recursos públicos, con especial atención a los contratos de obra pública, servicios, adquisiciones y la subrogación de funciones de los entes públicos en particulares, incluyendo sus términos contractuales y estableciendo un programa de auditorías especiales en los procesos electorales;
+III. Revisar y auditar el ingreso, egreso, manejo, custodia y aplicación de recursos públicos, con especial atención a los contratos de obra pública, servicios, adquisiciones y la subrogación de funciones de los entes públicos en particulares, incluyendo sus términos contractuales y estableciendo un programa de auditorías especiales en los procesos electorales;
 
-Recibir, dar curso e informar el trámite recaído a las denuncias presentadas por la ciudadanía o por las Contralorías Ciudadanas en un plazo que no deberá exceder de veinte días hábiles; y
+IV. Recibir, dar curso e informar el trámite recaído a las denuncias presentadas por la ciudadanía o por las Contralorías Ciudadanas en un plazo que no deberá exceder de veinte días hábiles; y
 
-Recurrir las determinaciones de la fiscalía y del Tribunal de Justicia Administrativa, siempre que contravengan el interés público, en los términos que disponga la ley.
+V. Recurrir las determinaciones de la fiscalía y del Tribunal de Justicia Administrativa, siempre que contravengan el interés público, en los términos que disponga la ley.
 
 2\. Los órganos internos de control serán independientes de los entes públicos ante las que ejerzan sus funciones y su titularidad será ocupada de manera rotativa. Las personas titulares de dichos órganos internos de control serán seleccionados y formados a través de un sistema de profesionalización y rendirán cuentas ante el Sistema Local Anticorrupción. La ley establecerá sus facultades e integración. Los titulares de los órganos internos de control de los organismos constitucionales autónomos serán designados de conformidad al artículo 46, apartado B, numeral 3 de esta Constitución.
 
@@ -4125,61 +4125,61 @@ En el ejercicio de su función fiscalizadora, no le serán oponibles las disposi
 
 6\. Los candidatos a ser integrantes de la directiva de la entidad de fiscalización de la Ciudad de México deberán cumplir con los siguientes requisitos:
 
-Contar con una experiencia mínima de cinco años en materias de control, auditoría financiera y de responsabilidades administrativas;
+I. Contar con una experiencia mínima de cinco años en materias de control, auditoría financiera y de responsabilidades administrativas;
 
-Ser ciudadana o ciudadano mexicano y estar en pleno goce de sus derechos civiles y políticos;
+II. Ser ciudadana o ciudadano mexicano y estar en pleno goce de sus derechos civiles y políticos;
 
-Gozar de buena reputación y no haber sido condenado por delito doloso;
+III. Gozar de buena reputación y no haber sido condenado por delito doloso;
 
-Haber residido en la Ciudad de México durante los dos años anteriores al día de la designación;
+IV. Haber residido en la Ciudad de México durante los dos años anteriores al día de la designación;
 
-No haber sido titular de una secretaría ni legislador federal o de las entidades federativas, ni haber sido titular de una alcaldía o municipio en los tres años previos al inicio del proceso de examinación; y
+V. No haber sido titular de una secretaría ni legislador federal o de las entidades federativas, ni haber sido titular de una alcaldía o municipio en los tres años previos al inicio del proceso de examinación; y
 
-Los demás requisitos que señale la ley.
+VI. Los demás requisitos que señale la ley.
 
 7\. La entidad de fiscalización de la Ciudad de México tendrá a su cargo:
 
-Fiscalizar en forma posterior o mediando denuncia específica, en cualquier momento:
+I. Fiscalizar en forma posterior o mediando denuncia específica, en cualquier momento:
 
-Los ingresos, egresos y deuda de la Ciudad de México; y
+a) Los ingresos, egresos y deuda de la Ciudad de México; y
 
-El manejo, la custodia y la aplicación de fondos y recursos de los entes públicos de la Ciudad;
+b) El manejo, la custodia y la aplicación de fondos y recursos de los entes públicos de la Ciudad;
 
-Realizar auditorías sobre el desempeño en el cumplimiento de los objetivos contenidos en los programas de la Ciudad de México, a través de los informes que se rendirán en los términos que disponga la ley;
+II. Realizar auditorías sobre el desempeño en el cumplimiento de los objetivos contenidos en los programas de la Ciudad de México, a través de los informes que se rendirán en los términos que disponga la ley;
 
-Coadyuvar con la Auditoría Superior de la Federación para la adecuada y eficiente realización de sus facultades de fiscalización de recursos federales en la Ciudad;
+III. Coadyuvar con la Auditoría Superior de la Federación para la adecuada y eficiente realización de sus facultades de fiscalización de recursos federales en la Ciudad;
 
-Fiscalizar los recursos locales que se destinen y se ejerzan por cualquier entidad, persona física o moral, pública o privada, y los transferidos a fideicomisos, fondos y mandatos, públicos o privados, o cualquier otra figura jurídica, de conformidad con los procedimientos establecidos en las leyes y sin perjuicio de la competencia de otras autoridades de los derechos de los usuarios del sistema financiero;
+IV. Fiscalizar los recursos locales que se destinen y se ejerzan por cualquier entidad, persona física o moral, pública o privada, y los transferidos a fideicomisos, fondos y mandatos, públicos o privados, o cualquier otra figura jurídica, de conformidad con los procedimientos establecidos en las leyes y sin perjuicio de la competencia de otras autoridades de los derechos de los usuarios del sistema financiero;
 
-Auditar la estricta observancia de la ley en la asignación por cualquier medio jurídico y en cualquiera de sus etapas, de obra pública, de obra asociada a proyectos de infraestructura, de servicios públicos, de adquisiciones o de subrogación de funciones y obligaciones que involucren a algún ente público, así como los compromisos plurianuales de gasto que puedan derivar de éstos;
+V. Auditar la estricta observancia de la ley en la asignación por cualquier medio jurídico y en cualquiera de sus etapas, de obra pública, de obra asociada a proyectos de infraestructura, de servicios públicos, de adquisiciones o de subrogación de funciones y obligaciones que involucren a algún ente público, así como los compromisos plurianuales de gasto que puedan derivar de éstos;
 
-Solicitar y revisar información de ejercicios anteriores al de la cuenta pública en revisión, sin que por este motivo se entienda, para todos los efectos legales, abierta nuevamente la cuenta pública del ejercicio al que pertenece la información solicitada; exclusivamente cuando el programa, proyecto o la erogación contenidos en el presupuesto en revisión abarque diversos ejercicios fiscales o se trate de revisiones sobre el cumplimiento de los objetivos en las aplicaciones de los recursos de la Ciudad de los entes públicos y cualquier otra institución de carácter público o privado que maneje o aplique recursos públicos. Las observaciones y recomendaciones que emita la entidad de fiscalización se referirán al ejercicio de los recursos públicos de la cuenta pública en revisión;
+VI. Solicitar y revisar información de ejercicios anteriores al de la cuenta pública en revisión, sin que por este motivo se entienda, para todos los efectos legales, abierta nuevamente la cuenta pública del ejercicio al que pertenece la información solicitada; exclusivamente cuando el programa, proyecto o la erogación contenidos en el presupuesto en revisión abarque diversos ejercicios fiscales o se trate de revisiones sobre el cumplimiento de los objetivos en las aplicaciones de los recursos de la Ciudad de los entes públicos y cualquier otra institución de carácter público o privado que maneje o aplique recursos públicos. Las observaciones y recomendaciones que emita la entidad de fiscalización se referirán al ejercicio de los recursos públicos de la cuenta pública en revisión;
 
-Sin perjuicio de lo anterior, en las situaciones que determine la ley derivado de denuncias, la entidad de fiscalización revisará el ejercicio fiscal en curso o anteriores de las entidades fiscalizadas. La entidad de fiscalización de la Ciudad de México rendirá un informe específico al Congreso de la Ciudad y promoverá las acciones que correspondan ante el Tribunal de Justicia Administrativa de la Ciudad de México, la Fiscalía Especializada en Combate a la Corrupción o las autoridades competentes;
+VII. Sin perjuicio de lo anterior, en las situaciones que determine la ley derivado de denuncias, la entidad de fiscalización revisará el ejercicio fiscal en curso o anteriores de las entidades fiscalizadas. La entidad de fiscalización de la Ciudad de México rendirá un informe específico al Congreso de la Ciudad y promoverá las acciones que correspondan ante el Tribunal de Justicia Administrativa de la Ciudad de México, la Fiscalía Especializada en Combate a la Corrupción o las autoridades competentes;
 
-Las entidades fiscalizadas proporcionarán la información que se solicite para la revisión, en los plazos y términos señalados por la ley y en caso de incumplimiento, serán aplicables las sanciones previstas en la misma;
+VIII. Las entidades fiscalizadas proporcionarán la información que se solicite para la revisión, en los plazos y términos señalados por la ley y en caso de incumplimiento, serán aplicables las sanciones previstas en la misma;
 
-Entregar al Congreso de la Ciudad, el último día hábil de los meses de junio y octubre, así como el 20 de febrero del año siguiente al de la presentación de la cuenta pública, los informes individuales de auditoría que concluya durante el periodo respectivo. Asimismo, en esta última fecha, entregar el Informe General Ejecutivo del Resultado de la Fiscalización Superior de la Cuenta Pública, el cual se someterá a la consideración del pleno del Congreso de la Ciudad. El Informe General Ejecutivo y los informes individuales serán de carácter público en formato de datos abiertos y tendrán el contenido que determine la ley; estos últimos incluirán como mínimo el dictamen de su revisión, un apartado específico con las observaciones de la entidad de fiscalización de la Ciudad de México, así como el informe justificado y las aclaraciones que las entidades fiscalizadas hayan presentado sobre las mismas;
+IX. Entregar al Congreso de la Ciudad, el último día hábil de los meses de junio y octubre, así como el 20 de febrero del año siguiente al de la presentación de la cuenta pública, los informes individuales de auditoría que concluya durante el periodo respectivo. Asimismo, en esta última fecha, entregar el Informe General Ejecutivo del Resultado de la Fiscalización Superior de la Cuenta Pública, el cual se someterá a la consideración del pleno del Congreso de la Ciudad. El Informe General Ejecutivo y los informes individuales serán de carácter público en formato de datos abiertos y tendrán el contenido que determine la ley; estos últimos incluirán como mínimo el dictamen de su revisión, un apartado específico con las observaciones de la entidad de fiscalización de la Ciudad de México, así como el informe justificado y las aclaraciones que las entidades fiscalizadas hayan presentado sobre las mismas;
 
-Investigar los actos u omisiones que impliquen alguna irregularidad o conducta ilícita en el ingreso, egreso, manejo, custodia, aplicación, asignación, transferencia y licitación de fondos y recursos públicos y efectuar visitas domiciliarias únicamente para exigir la exhibición de libros, papeles o archivos indispensables para la realización de sus investigaciones. Así mismo podrá ordenar comparecencias y citaciones a personas servidoras públicas y particulares, salvaguardando los principios del debido proceso;
+X. Investigar los actos u omisiones que impliquen alguna irregularidad o conducta ilícita en el ingreso, egreso, manejo, custodia, aplicación, asignación, transferencia y licitación de fondos y recursos públicos y efectuar visitas domiciliarias únicamente para exigir la exhibición de libros, papeles o archivos indispensables para la realización de sus investigaciones. Así mismo podrá ordenar comparecencias y citaciones a personas servidoras públicas y particulares, salvaguardando los principios del debido proceso;
 
-Investigar y substanciar, dentro del ámbito de su competencia, el procedimiento correspondiente y promover las responsabilidades ante el Tribunal de Justicia Administrativa de la Ciudad de México y la Fiscalía Especializada en Combate a la Corrupción. El Poder Ejecutivo local aplicará el procedimiento administrativo de ejecución para el cobro de las indemnizaciones y sanciones pecuniarias de conformidad con la ley de la materia; y
+XI. Investigar y substanciar, dentro del ámbito de su competencia, el procedimiento correspondiente y promover las responsabilidades ante el Tribunal de Justicia Administrativa de la Ciudad de México y la Fiscalía Especializada en Combate a la Corrupción. El Poder Ejecutivo local aplicará el procedimiento administrativo de ejecución para el cobro de las indemnizaciones y sanciones pecuniarias de conformidad con la ley de la materia; y
 
-Investigar, substanciar e informar de la comisión de faltas administrativas y presentar las denuncias ante las autoridades responsables de ejercer la acción penal, aportando los datos de prueba que la sustenten.
+XII. Investigar, substanciar e informar de la comisión de faltas administrativas y presentar las denuncias ante las autoridades responsables de ejercer la acción penal, aportando los datos de prueba que la sustenten.
 
 8\. Los entes públicos fiscalizados deberán llevar el control y registro contable, patrimonial y presupuestario de los recursos de la Ciudad de México que les sean transferidos y asignados, de acuerdo con los criterios que establezca la ley.
 
 9\. El procedimiento del Informe General Ejecutivo del Resultado de la Fiscalización Superior de la Cuenta Pública y de los informes individuales, será el siguiente:
 
-De manera previa a la presentación del Informe General Ejecutivo y de los informes individuales de auditoría, se darán a conocer a las entidades fiscalizadas la parte que les corresponda de los resultados de su revisión, a efecto de que éstas presenten las justificaciones y aclaraciones que correspondan, las cuales deberán ser valoradas por la entidad de fiscalización de la Ciudad de México para la elaboración de los informes individuales de auditoría;
+I. De manera previa a la presentación del Informe General Ejecutivo y de los informes individuales de auditoría, se darán a conocer a las entidades fiscalizadas la parte que les corresponda de los resultados de su revisión, a efecto de que éstas presenten las justificaciones y aclaraciones que correspondan, las cuales deberán ser valoradas por la entidad de fiscalización de la Ciudad de México para la elaboración de los informes individuales de auditoría;
 
-La persona titular de la entidad de fiscalización de la Ciudad de México enviará a las entidades fiscalizadas, los informes individuales que les correspondan, a más tardar a los 10 días hábiles posteriores a que haya sido entregado el informe individual de auditoría respectivo al Congreso de la Ciudad, mismos que contendrán recomendaciones y acciones para que, en un plazo de hasta 30 días hábiles, presenten la información y realicen las consideraciones que estimen pertinentes; en caso de no hacerlo se harán acreedores a las sanciones establecidas en ley. Lo anterior no aplicará a las promociones de responsabilidades ante el Tribunal de Justicia Administrativa de la Ciudad de México, las cuales se sujetarán a los procedimientos y términos que establezca la ley;
+II. La persona titular de la entidad de fiscalización de la Ciudad de México enviará a las entidades fiscalizadas, los informes individuales que les correspondan, a más tardar a los 10 días hábiles posteriores a que haya sido entregado el informe individual de auditoría respectivo al Congreso de la Ciudad, mismos que contendrán recomendaciones y acciones para que, en un plazo de hasta 30 días hábiles, presenten la información y realicen las consideraciones que estimen pertinentes; en caso de no hacerlo se harán acreedores a las sanciones establecidas en ley. Lo anterior no aplicará a las promociones de responsabilidades ante el Tribunal de Justicia Administrativa de la Ciudad de México, las cuales se sujetarán a los procedimientos y términos que establezca la ley;
 
-La entidad de fiscalización de la Ciudad de México deberá pronunciarse en un plazo de 120 días hábiles sobre las respuestas emitidas por las entidades fiscalizadas. En caso de no hacerlo, se estará a lo señalado en la ley de la materia;
+III. La entidad de fiscalización de la Ciudad de México deberá pronunciarse en un plazo de 120 días hábiles sobre las respuestas emitidas por las entidades fiscalizadas. En caso de no hacerlo, se estará a lo señalado en la ley de la materia;
 
-La entidad de fiscalización de la Ciudad de México deberá entregar al Congreso de la Ciudad, los días 1 de los meses de mayo y noviembre de cada año, un informe sobre la situación que guardan las observaciones, recomendaciones y acciones promovidas, correspondientes a cada uno de los informes individuales de auditoría que haya presentado en los términos de este artículo. En dicho informe, el cual tendrá carácter público, la entidad de fiscalización se incluirán los montos efectivamente resarcidos a la hacienda pública de la Ciudad o al patrimonio de los entes públicos locales, como consecuencia de sus acciones de fiscalización, las denuncias penales presentadas y los procesos iniciados ante el Tribunal de Justicia Administrativa de la Ciudad de México; y
+IV. La entidad de fiscalización de la Ciudad de México deberá entregar al Congreso de la Ciudad, los días 1 de los meses de mayo y noviembre de cada año, un informe sobre la situación que guardan las observaciones, recomendaciones y acciones promovidas, correspondientes a cada uno de los informes individuales de auditoría que haya presentado en los términos de este artículo. En dicho informe, el cual tendrá carácter público, la entidad de fiscalización se incluirán los montos efectivamente resarcidos a la hacienda pública de la Ciudad o al patrimonio de los entes públicos locales, como consecuencia de sus acciones de fiscalización, las denuncias penales presentadas y los procesos iniciados ante el Tribunal de Justicia Administrativa de la Ciudad de México; y
 
-La entidad de fiscalización de la Ciudad de México deberá guardar reserva de sus actuaciones y observaciones hasta que rinda los informes individuales de auditoría y el Informe General Ejecutivo al Congreso de la Ciudad; la ley establecerá las sanciones aplicables a quienes infrinjan esta disposición.
+V. La entidad de fiscalización de la Ciudad de México deberá guardar reserva de sus actuaciones y observaciones hasta que rinda los informes individuales de auditoría y el Informe General Ejecutivo al Congreso de la Ciudad; la ley establecerá las sanciones aplicables a quienes infrinjan esta disposición.
 
 ###### Artículo 63.
 
@@ -4193,37 +4193,37 @@ Del Sistema Anticorrupción de la Ciudad de México
 
 Corresponderá al Comité Coordinador del Sistema, sin perjuicio de las facultades otorgadas a cada uno de los órganos que lo integran:
 
-El establecimiento de mecanismos de coordinación con el Sistema Nacional Anticorrupción y con los entes públicos;
+I. El establecimiento de mecanismos de coordinación con el Sistema Nacional Anticorrupción y con los entes públicos;
 
-El diseño y promoción de políticas públicas en materia de fiscalización y control de los recursos públicos, del ejercicio de las atribuciones de las personas servidoras públicas así como de prevención, control y disuasión de faltas administrativas y hechos de corrupción;
+II. El diseño y promoción de políticas públicas en materia de fiscalización y control de los recursos públicos, del ejercicio de las atribuciones de las personas servidoras públicas así como de prevención, control y disuasión de faltas administrativas y hechos de corrupción;
 
-La formulación de diagnósticos que permitan identificar el origen y causas de corrupción;
+III. La formulación de diagnósticos que permitan identificar el origen y causas de corrupción;
 
-La determinación de mecanismos de suministro, intercambio, sistematización y actualización de la información que sobre estas materias generen las instituciones públicas, académicas, sociales y privadas;
+IV. La determinación de mecanismos de suministro, intercambio, sistematización y actualización de la información que sobre estas materias generen las instituciones públicas, académicas, sociales y privadas;
 
-El establecimiento de bases y principios para la efectiva coordinación de las autoridades de la Ciudad en materia de responsabilidades, fiscalización, control de bienes, servicios y recursos públicos;
+V. El establecimiento de bases y principios para la efectiva coordinación de las autoridades de la Ciudad en materia de responsabilidades, fiscalización, control de bienes, servicios y recursos públicos;
 
-La vinculación con los mecanismos de participación ciudadana destinados al combate a la corrupción y el seguimiento a las denuncias ciudadanas;
+VI. La vinculación con los mecanismos de participación ciudadana destinados al combate a la corrupción y el seguimiento a las denuncias ciudadanas;
 
-La elaboración de informes públicos que contengan los avances y resultados del ejercicio de sus funciones, de la aplicación de las políticas y los programas destinados a combatir la corrupción, de las recomendaciones emitidas, su aceptación o rechazo, su estado de cumplimiento y las respuestas correspondientes; y
+VII. La elaboración de informes públicos que contengan los avances y resultados del ejercicio de sus funciones, de la aplicación de las políticas y los programas destinados a combatir la corrupción, de las recomendaciones emitidas, su aceptación o rechazo, su estado de cumplimiento y las respuestas correspondientes; y
 
-La formulación, a propuesta del Comité de Participación Ciudadana, de recomendaciones a los entes públicos, destinadas a eliminar las causas institucionales que generan hechos de corrupción, tanto en las normas como en los procesos administrativos, así como en los vínculos entre los poderes públicos y los particulares. Las autoridades destinatarias estarán obligadas a emitir respuesta fundada y motivada.
+VIII. La formulación, a propuesta del Comité de Participación Ciudadana, de recomendaciones a los entes públicos, destinadas a eliminar las causas institucionales que generan hechos de corrupción, tanto en las normas como en los procesos administrativos, así como en los vínculos entre los poderes públicos y los particulares. Las autoridades destinatarias estarán obligadas a emitir respuesta fundada y motivada.
 
 3\. El Comité de Participación Ciudadana estará integrado por cinco personas que se hayan destacado por su contribución a la transparencia, la rendición de cuentas, el combate a la corrupción y su independencia del Gobierno de la Ciudad; durarán en su encargo cinco años, sin posibilidad de reelección, serán renovados de manera escalonada y podrán ser removidos por las causas establecidas en la ley.
 
 Son funciones del Comité de Participación Ciudadana:
 
-Elaborar anualmente su programa de trabajo y presentar su informe anual;
+I. Elaborar anualmente su programa de trabajo y presentar su informe anual;
 
-Establecer mecanismos de vinculación, cooperación y colaboración con la ciudadanía;
+II. Establecer mecanismos de vinculación, cooperación y colaboración con la ciudadanía;
 
-Coordinarse con las contralorías ciudadanas, contralorías sociales, testigos sociales y demás mecanismos de participación ciudadana previstos en esta Constitución;
+III. Coordinarse con las contralorías ciudadanas, contralorías sociales, testigos sociales y demás mecanismos de participación ciudadana previstos en esta Constitución;
 
-Recibir las denuncias de cualquier ciudadano sobre hechos de corrupción, en los términos que establezca la ley;
+IV. Recibir las denuncias de cualquier ciudadano sobre hechos de corrupción, en los términos que establezca la ley;
 
-Realizar observaciones al proyecto de informe anual del Sistema Anticorrupción de la Ciudad de México; y
+V. Realizar observaciones al proyecto de informe anual del Sistema Anticorrupción de la Ciudad de México; y
 
-Presentar denuncias sobre hechos de corrupción en los términos de lo que establezca la ley.
+VI. Presentar denuncias sobre hechos de corrupción en los términos de lo que establezca la ley.
 
 4\. El sistema contará con el auxilio técnico y administrativo de un secretariado ejecutivo que será designado por el Comité Coordinador a propuesta de su presidente, en los términos que determine la ley y dependerá del mismo. El secretariado ejecutivo tendrá el carácter de órgano descentralizado del Gobierno de la Ciudad.
 
@@ -4627,21 +4627,21 @@ En tanto en la Ciudad de México no se emitan las disposiciones legales para la 
 
 TRIGÉSIMO SEXTO.- El Congreso de la Ciudad de México deberá expedir la Ley de transparencia en remuneraciones, prestaciones y ejercicio de recursos en la Ciudad de México, a que hace referencia el numeral 3 del artículo 60 de esta Constitución a más tardar un año después de su instalación y deberá prever al menos lo siguiente:
 
-La descripción y componentes de las retribuciones nominales de las personas servidoras públicas, que comprenderá la suma de toda prestación, sueldo, salario, dieta, honorario, contraprestación, apoyo o beneficio que perciba en dinero por el desempeño de una o más funciones en el servicio público;
+I. La descripción y componentes de las retribuciones nominales de las personas servidoras públicas, que comprenderá la suma de toda prestación, sueldo, salario, dieta, honorario, contraprestación, apoyo o beneficio que perciba en dinero por el desempeño de una o más funciones en el servicio público;
 
-La remuneración de la persona titular de la Jefatura de Gobierno, cuantificada en salarios mínimos;
+II. La remuneración de la persona titular de la Jefatura de Gobierno, cuantificada en salarios mínimos;
 
-La prohibición a percibir una remuneración mayor a la establecida para su superior jerárquico, observando las excepciones previstas en el artículo 127 de la Constitución Política de los Estados Unidos Mexicanos;
+III. La prohibición a percibir una remuneración mayor a la establecida para su superior jerárquico, observando las excepciones previstas en el artículo 127 de la Constitución Política de los Estados Unidos Mexicanos;
 
-La prohibición a establecer o cubrir con recursos públicos haberes de retiro o regímenes especiales de jubilación o pensión;
+IV. La prohibición a establecer o cubrir con recursos públicos haberes de retiro o regímenes especiales de jubilación o pensión;
 
-La prohibición a cubrir con recursos públicos viajes en primera clase, gastos de representación y la contratación de seguros de gastos médicos y de vida, con excepción de las personas servidoras públicas cuya función sea de alto riesgo;
+V. La prohibición a cubrir con recursos públicos viajes en primera clase, gastos de representación y la contratación de seguros de gastos médicos y de vida, con excepción de las personas servidoras públicas cuya función sea de alto riesgo;
 
-Las normas de austeridad a las que deberán sujetarse los entes públicos de la Ciudad de México;
+VI. Las normas de austeridad a las que deberán sujetarse los entes públicos de la Ciudad de México;
 
-La manera en la que se hará la compra de bienes consolidada cuando más de una entidad, institución u organismo requieran del mismo bien; y
+VII. La manera en la que se hará la compra de bienes consolidada cuando más de una entidad, institución u organismo requieran del mismo bien; y
 
-Los tipos penales y faltas administrativas correspondientes a las conductas que impliquen el incumplimiento o la elusión por simulación de lo establecido en dicha ley.
+VIII. Los tipos penales y faltas administrativas correspondientes a las conductas que impliquen el incumplimiento o la elusión por simulación de lo establecido en dicha ley.
 
 Las remuneraciones que a la entrada en vigor de esta Constitución sean superiores a las máximas establecidas en la ley, deberán ser ajustadas o disminuidas en el Presupuesto de Egresos correspondiente al ejercicio fiscal del año siguiente.
 
@@ -4835,15 +4835,15 @@ El Congreso de la Ciudad de México, contará con un plazo de ciento ochenta dí
 
 El Poder Judicial a través del Consejo de la Judicatura, el Tribunal Electoral y el Tribunal de Justicia Administrativa, todos de la Ciudad de México, deberán implementar las plataformas, sistemas y herramientas tecnológicas necesarias para la modernización y adecuado funcionamiento del Sistema de Justicia Digital, de manera paulatina y de acuerdo a su propia suficiencia presupuestal, atendiendo enunciativa, pero no limitativamente las siguientes características:
 
-Implementación del expediente electrónico;
+I. Implementación del expediente electrónico;
 
-Empleo de firma electrónica;
+II. Empleo de firma electrónica;
 
-Uso de sellos y documentos electrónicos;
+III. Uso de sellos y documentos electrónicos;
 
-Instauración de una Oficialía de Partes Virtual; y
+IV. Instauración de una Oficialía de Partes Virtual; y
 
-Admisión en el desahogo de comunicaciones, exhortos, oficios, audiencias, notificaciones y demás diligencias judiciales mediante el uso del correo electrónico, mensaje de datos, videograbación, videoconferencia o cualquier otro formato electrónico que lo permita;
+V. Admisión en el desahogo de comunicaciones, exhortos, oficios, audiencias, notificaciones y demás diligencias judiciales mediante el uso del correo electrónico, mensaje de datos, videograbación, videoconferencia o cualquier otro formato electrónico que lo permita;
 
 Los sistemas y herramientas electrónicas que a la entrada en vigor de la reforma se hayan implementado serán válidos y, en su caso, se ajustarán al presente Decreto.
 
@@ -5155,9 +5155,9 @@ Las boletas electorales contendrán, entre otros datos, los nombres completos nu
 
 La boleta garantizará que las y los votantes asienten la candidatura de su elección conforme a lo siguiente:
 
-Para Magistradas y Magistrados del Tribunal de Disciplina Judicial podrán elegir hasta 3 mujeres y hasta 2 hombres;
+a) Para Magistradas y Magistrados del Tribunal de Disciplina Judicial podrán elegir hasta 3 mujeres y hasta 2 hombres;
 
-Para Magistradas, Magistrados, Juezas y Jueces podrán elegir hasta 5 mujeres y hasta 5 hombres para cada cargo.
+b) Para Magistradas, Magistrados, Juezas y Jueces podrán elegir hasta 5 mujeres y hasta 5 hombres para cada cargo.
 
 La etapa de preparación de la elección extraordinaria del año 2025 iniciará con la primera sesión que el Consejo General del Instituto Electoral de la Ciudad de México celebre dentro de los siete días posteriores a que se emita el presente Decreto.
 

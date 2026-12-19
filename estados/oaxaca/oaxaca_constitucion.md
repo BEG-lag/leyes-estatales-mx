@@ -107,11 +107,11 @@ Para el ejercicio del derecho de acceso a la información, el Estado y los munic
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Es publica toda la información en posesión de cualquier autoridad, entidad u organismo de los Poderes Ejecutivo, Legislativo y Judicial, órganos autónomos del Estado, partidos políticos, fideicomisos y fondos públicos, así como, de cualquier persona física, moral o sindicato que reciba y ejerza recursos públicos o realice actos de autoridad en el ámbito estatal y municipal. Sólo podrá ser reservada temporalmente por razones de interés público y seguridad nacional, en los términos que fijen las leyes.
+I. Es publica toda la información en posesión de cualquier autoridad, entidad u organismo de los Poderes Ejecutivo, Legislativo y Judicial, órganos autónomos del Estado, partidos políticos, fideicomisos y fondos públicos, así como, de cualquier persona física, moral o sindicato que reciba y ejerza recursos públicos o realice actos de autoridad en el ámbito estatal y municipal. Sólo podrá ser reservada temporalmente por razones de interés público y seguridad nacional, en los términos que fijen las leyes.
 
 *ADICIONADA, P.O. 10 DE NOVIEMBRE DE 2007*
 
-La información que se refiere a la vida privada y los datos personales, será protegida en los términos y con las excepciones que fijen las leyes;
+II. La información que se refiere a la vida privada y los datos personales, será protegida en los términos y con las excepciones que fijen las leyes;
 
 *ADICIONADO, P.O. 1 DE AGOSTO DE 2025*
 
@@ -119,27 +119,27 @@ Para tal efecto, los sujetos obligados contarán con las facultades suficientes 
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Toda persona tiene derecho a la protección de sus datos personales, al acceso, rectificación y cancelación de los mismos, así como a manifestar su oposición, en los términos que fije la ley, la cual establecerá los supuestos de excepción.
+III. Toda persona tiene derecho a la protección de sus datos personales, al acceso, rectificación y cancelación de los mismos, así como a manifestar su oposición, en los términos que fije la ley, la cual establecerá los supuestos de excepción.
 
 *REFORMADA, P.O. 1 DE AGOSTO DE 2025*
 
-Se establecerán mecanismos de acceso a la información pública y procedimientos de revisión expeditos que se sustanciarán ante las instancias competentes en los términos que fije la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y la legislación aplicable de la materia;
+IV. Se establecerán mecanismos de acceso a la información pública y procedimientos de revisión expeditos que se sustanciarán ante las instancias competentes en los términos que fije la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y la legislación aplicable de la materia;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Los sujetos obligados deberán preservar sus documentos en archivos administrativos actualizados y publicarán, a través de los medios electrónicos disponibles en formatos abiertos, accesibles y reutilizables, la información completa y actualizada sobre el ejercicio de los recursos públicos y los indicadores que permitan rendir cuenta del cumplimiento de sus objetivos y de los resultados obtenidos;
+V. Los sujetos obligados deberán preservar sus documentos en archivos administrativos actualizados y publicarán, a través de los medios electrónicos disponibles en formatos abiertos, accesibles y reutilizables, la información completa y actualizada sobre el ejercicio de los recursos públicos y los indicadores que permitan rendir cuenta del cumplimiento de sus objetivos y de los resultados obtenidos;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Las leyes determinarán la manera en que los sujetos obligados deberán hacer pública la información relativa a los recursos públicos que entreguen a personas físicas o morales;
+VI. Las leyes determinarán la manera en que los sujetos obligados deberán hacer pública la información relativa a los recursos públicos que entreguen a personas físicas o morales;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-La inobservancia a las disposiciones en materia de acceso a la información pública, será sancionada en los términos que dispongan las leyes, y
+VII. La inobservancia a las disposiciones en materia de acceso a la información pública, será sancionada en los términos que dispongan las leyes, y
 
 *ADICIONADA, P.O. 30 DE JUNIO DE 2015*
 
-En la interpretación de este derecho deberá prevalecer el principio de máxima publicidad. Los sujetos obligados deberán documentar todo acto que derive del ejercicio de sus facultades, competencias o funciones, la ley determinará los supuestos específicos bajo los cuales procederá la declaración de inexistencia de la información.
+VIII. En la interpretación de este derecho deberá prevalecer el principio de máxima publicidad. Los sujetos obligados deberán documentar todo acto que derive del ejercicio de sus facultades, competencias o funciones, la ley determinará los supuestos específicos bajo los cuales procederá la declaración de inexistencia de la información.
 
 ###### Artículo 4°.
 
@@ -179,21 +179,21 @@ En los decretos que se expidan, no podrá restringirse ni suspenderse el ejercic
 
 No se considerará confiscación la aplicación de bienes de una persona cuando sea decretada para el pago de multas o impuestos, ni cuando la decrete una autoridad judicial para el pago de responsabilidad civil derivada de la comisión de un delito. Tampoco se considera confiscación el decomiso que ordene la autoridad judicial de los bienes en caso de enriquecimiento ilícito y delitos derivados de actos de corrupción, en los términos del artículo 116 de esta Constitución y de la legislación secundaria, los que se destinarán para el uso social; la aplicación a favor del Estado de bienes asegurados que causen abandono en los términos de las disposiciones aplicables, ni la de aquellos bienes cuyo dominio se declare extinto en sentencia. En el caso de extinción se establecerá un procedimiento que se regirá por las siguientes reglas:
 
-Será jurisdiccional y autónomo del de materia penal;
+I. Será jurisdiccional y autónomo del de materia penal;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 15 DE MAYO DE 2019*
 
-Procederá en los casos de delitos de secuestro, robo de vehículos, trata de personas, enriquecimiento ilícito, peculado, cohecho, ejercicio ilícito de atribuciones y facultades, abuso de autoridad, coalición de servidores públicos, tráfico de influencias, concusión, intimidación, ejercicio abusivo de funciones y delitos contra la salud en su modalidad de narcomenudeo respecto de los bienes siguientes:
+II. Procederá en los casos de delitos de secuestro, robo de vehículos, trata de personas, enriquecimiento ilícito, peculado, cohecho, ejercicio ilícito de atribuciones y facultades, abuso de autoridad, coalición de servidores públicos, tráfico de influencias, concusión, intimidación, ejercicio abusivo de funciones y delitos contra la salud en su modalidad de narcomenudeo respecto de los bienes siguientes:
 
-Aquellos que sean instrumento, objeto o producto del delito, aún cuando no se haya dictado la sentencia que determine la responsabilidad penal, pero existan elementos suficientes para determinar que el hecho ilícito sucedió.
+a) Aquellos que sean instrumento, objeto o producto del delito, aún cuando no se haya dictado la sentencia que determine la responsabilidad penal, pero existan elementos suficientes para determinar que el hecho ilícito sucedió.
 
-Aquellos que no sean instrumento, objeto o producto del delito, pero que hayan sido utilizados o destinados a ocultar o mezclar bienes producto del delito, siempre y cuando se reúnan los extremos del inciso anterior.
+b) Aquellos que no sean instrumento, objeto o producto del delito, pero que hayan sido utilizados o destinados a ocultar o mezclar bienes producto del delito, siempre y cuando se reúnan los extremos del inciso anterior.
 
-Aquellos que estén siendo utilizados para la comisión de delitos por un tercero, si su dueño tuvo conocimiento de ello y no lo notificó a la autoridad o hizo algo para impedirlo.
+c) Aquellos que estén siendo utilizados para la comisión de delitos por un tercero, si su dueño tuvo conocimiento de ello y no lo notificó a la autoridad o hizo algo para impedirlo.
 
-Aquellos que estén intitulados a nombre de terceros, pero existan suficientes elementos para determinar que son producto de delitos patrimoniales, y el acusado por estos delitos se comporte como dueño.
+d) Aquellos que estén intitulados a nombre de terceros, pero existan suficientes elementos para determinar que son producto de delitos patrimoniales, y el acusado por estos delitos se comporte como dueño.
 
-Toda persona que se considere afectada podrá interponer los recursos respectivos para demostrar la procedencia lícita de los bienes y su actuación de buena fe, así como que estaba impedida para conocer la utilización ilícita de sus bienes.
+III. Toda persona que se considere afectada podrá interponer los recursos respectivos para demostrar la procedencia lícita de los bienes y su actuación de buena fe, así como que estaba impedida para conocer la utilización ilícita de sus bienes.
 
 ###### Artículo 7°.
 
@@ -223,63 +223,63 @@ A. De los principios generales:
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-El proceso penal tendrá por objeto el esclarecimiento de los hechos, proteger al inocente, resolver el conflicto que surja con motivo de la comisión del delito, sancionar al culpable y que los daños causados por el delito se reparen;
+I. El proceso penal tendrá por objeto el esclarecimiento de los hechos, proteger al inocente, resolver el conflicto que surja con motivo de la comisión del delito, sancionar al culpable y que los daños causados por el delito se reparen;
 
-Toda audiencia se desarrollará en presencia del juez, sin que pueda delegar en ninguna persona el desahogo y la valoración de las pruebas, la cual deberá realizarse de manera libre y lógica;
+II. Toda audiencia se desarrollará en presencia del juez, sin que pueda delegar en ninguna persona el desahogo y la valoración de las pruebas, la cual deberá realizarse de manera libre y lógica;
 
-Para los efectos de la sentencia sólo se considerarán como prueba aquellas que hayan sido desahogadas en la audiencia de juicio. La ley establecerá las excepciones y los requisitos para admitir en juicio la prueba anticipada, que por su naturaleza requiera desahogo previo;
+III. Para los efectos de la sentencia sólo se considerarán como prueba aquellas que hayan sido desahogadas en la audiencia de juicio. La ley establecerá las excepciones y los requisitos para admitir en juicio la prueba anticipada, que por su naturaleza requiera desahogo previo;
 
-El juicio se celebrará ante un juez que no haya conocido del caso previamente. La presentación de los argumentos y los elementos probatorios se desarrollará de manera pública, contradictoria y oral;
+IV. El juicio se celebrará ante un juez que no haya conocido del caso previamente. La presentación de los argumentos y los elementos probatorios se desarrollará de manera pública, contradictoria y oral;
 
-La carga de la prueba para demostrar la culpabilidad corresponde a la parte acusadora. Las partes tendrán igualdad procesal para sostener la acusación o la defensa, respectivamente;
+V. La carga de la prueba para demostrar la culpabilidad corresponde a la parte acusadora. Las partes tendrán igualdad procesal para sostener la acusación o la defensa, respectivamente;
 
-Ningún juzgador podrá tratar asuntos que estén sujetos a proceso con cualquiera de las partes sin que esté presente la otra, respetando en todo momento el principio de contradicción, salvo las excepciones que establecen esta Constitución o la ley;
-
-*REFORMADA, P.O. 30 DE JUNIO DE 2015*
-
-Una vez iniciado el proceso penal, siempre y cuando no exista oposición del imputado, se podrá decretar su terminación anticipada en los supuestos y bajo las modalidades que determine la ley. Si el imputado reconoce ante la autoridad judicial, voluntariamente y con conocimiento de las consecuencias, su participación en el hecho o hechos y si existen medios de convicción suficientes para corroborar la imputación, el juez citará a audiencia de sentencia. La ley establecerá los beneficios que se podrán otorgar al imputado cuando acepte su responsabilidad;
+VI. Ningún juzgador podrá tratar asuntos que estén sujetos a proceso con cualquiera de las partes sin que esté presente la otra, respetando en todo momento el principio de contradicción, salvo las excepciones que establecen esta Constitución o la ley;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-El juez sólo condenará cuando exista convicción más allá de la duda razonable sobre la culpabilidad del acusado;
+VII. Una vez iniciado el proceso penal, siempre y cuando no exista oposición del imputado, se podrá decretar su terminación anticipada en los supuestos y bajo las modalidades que determine la ley. Si el imputado reconoce ante la autoridad judicial, voluntariamente y con conocimiento de las consecuencias, su participación en el hecho o hechos y si existen medios de convicción suficientes para corroborar la imputación, el juez citará a audiencia de sentencia. La ley establecerá los beneficios que se podrán otorgar al imputado cuando acepte su responsabilidad;
 
-Cualquier prueba obtenida con violación de derechos fundamentales será nula, y
+*REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Los principios previstos en este artículo, se observarán también en las audiencias preliminares al juicio.
+VIII. El juez sólo condenará cuando exista convicción más allá de la duda razonable sobre la culpabilidad del acusado;
+
+IX. Cualquier prueba obtenida con violación de derechos fundamentales será nula, y
+
+X. Los principios previstos en este artículo, se observarán también en las audiencias preliminares al juicio.
 
 B. De los derechos de toda persona imputada:
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-A que se presuma su inocencia mientras no se declare su responsabilidad mediante sentencia firme;
+I. A que se presuma su inocencia mientras no se declare su responsabilidad mediante sentencia firme;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-A declarar o a guardar silencio. Desde el momento de su detención se le harán saber los motivos de la misma y su derecho a guardar silencio, el cual no podrá ser utilizado en su perjuicio. Queda prohibida y será sancionada por la ley penal, toda incomunicación, intimidación o tortura. La declaración rendida sin la comunicación previa y asistencia del defensor o ante autoridad distinta del Ministerio Público o del juez, carecerá de todo valor probatorio;
+II. A declarar o a guardar silencio. Desde el momento de su detención se le harán saber los motivos de la misma y su derecho a guardar silencio, el cual no podrá ser utilizado en su perjuicio. Queda prohibida y será sancionada por la ley penal, toda incomunicación, intimidación o tortura. La declaración rendida sin la comunicación previa y asistencia del defensor o ante autoridad distinta del Ministerio Público o del juez, carecerá de todo valor probatorio;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-A que se le informe, tanto en el momento de su detención como en su comparecencia ante el Ministerio Público o del juez, los derechos que le asisten, los hechos que se le imputan y los datos de prueba que obren en la investigación;
+III. A que se le informe, tanto en el momento de su detención como en su comparecencia ante el Ministerio Público o del juez, los derechos que le asisten, los hechos que se le imputan y los datos de prueba que obren en la investigación;
 
-Se le recibirán los testigos y demás pruebas pertinentes que ofrezca; concediéndosele el tiempo que la ley estime necesario al efecto y auxiliándosele para obtener la comparecencia de las personas cuyo testimonio solicite, en los términos que señale la ley;
+IV. Se le recibirán los testigos y demás pruebas pertinentes que ofrezca; concediéndosele el tiempo que la ley estime necesario al efecto y auxiliándosele para obtener la comparecencia de las personas cuyo testimonio solicite, en los términos que señale la ley;
 
-Será juzgado en audiencia pública por un juez o tribunal. La publicidad sólo podrá restringirse en los casos de excepción que determine la ley, por razones de seguridad nacional, seguridad pública, protección de las víctimas, testigos y menores, cuando se ponga en riesgo la revelación de datos legalmente protegidos, o cuando el tribunal estime que existen razones fundadas para justificarlo;
+V. Será juzgado en audiencia pública por un juez o tribunal. La publicidad sólo podrá restringirse en los casos de excepción que determine la ley, por razones de seguridad nacional, seguridad pública, protección de las víctimas, testigos y menores, cuando se ponga en riesgo la revelación de datos legalmente protegidos, o cuando el tribunal estime que existen razones fundadas para justificarlo;
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2015*
 
-Le serán facilitados todos los datos que solicite para su defensa y que consten en el proceso.
+VI. Le serán facilitados todos los datos que solicite para su defensa y que consten en el proceso.
 
 El imputado y su defensor tendrán acceso a los registros de la investigación cuando el primero se encuentre detenido y cuando pretenda recibírsele declaración o entrevistarlo. Asimismo, antes de su primera comparecencia ante juez podrán consultar dichos registros, con la oportunidad debida para preparar la defensa. A partir de este momento no podrán mantenerse en reserva las actuaciones de la investigación, salvo los casos excepcionales expresamente señalados en la ley cuando ello sea imprescindible para salvaguardar el éxito de la investigación y siempre que sean oportunamente revelados para no afectar el derecho de defensa;
 
-Será juzgado antes de cuatro meses si se tratare de delitos cuya pena máxima no exceda de dos años de prisión, y antes de un año si la pena excediere de ese tiempo, salvo que solicite mayor plazo para su defensa;
+VII. Será juzgado antes de cuatro meses si se tratare de delitos cuya pena máxima no exceda de dos años de prisión, y antes de un año si la pena excediere de ese tiempo, salvo que solicite mayor plazo para su defensa;
 
 *ADICIONADO, P.O. 14 DE MARZO DE 2025*
 
 En caso de cumplirse con los plazos señalados en el párrafo anterior y que no se haya dictado sentencia, el imputado o el órgano jurisdiccional que conozca del asunto deberá dar aviso inmediato al Tribunal de Disciplina Judicial y justificar las razones de dicha demora, en los términos que establezca la ley;
 
-Tendrá derecho a una defensa adecuada por abogado, el cual elegirá libremente incluso desde el momento de su detención. Si no quiere o no puede nombrar un abogado, después de haber sido requerido para hacerlo, el Juez le designará un defensor público. También tendrá derecho a que su defensor comparezca en todos los actos del proceso y éste tendrá obligación de hacerlo cuantas veces se le requiera; y
+VIII. Tendrá derecho a una defensa adecuada por abogado, el cual elegirá libremente incluso desde el momento de su detención. Si no quiere o no puede nombrar un abogado, después de haber sido requerido para hacerlo, el Juez le designará un defensor público. También tendrá derecho a que su defensor comparezca en todos los actos del proceso y éste tendrá obligación de hacerlo cuantas veces se le requiera; y
 
-En ningún caso podrá prolongarse la prisión o detención, por falta de pago de honorarios de defensores o por cualquiera otra prestación de dinero, por causa de responsabilidad civil o algún otro motivo análogo.
+IX. En ningún caso podrá prolongarse la prisión o detención, por falta de pago de honorarios de defensores o por cualquiera otra prestación de dinero, por causa de responsabilidad civil o algún otro motivo análogo.
 
 La prisión preventiva no podrá exceder del tiempo que como máximo de pena fije la ley al delito que motivare el proceso y en ningún caso será superior a dos años, salvo que su prolongación se deba al ejercicio del derecho de defensa del imputado. Si cumplido este término no se ha pronunciado sentencia, el imputado será puesto en libertad de inmediato mientras se sigue el proceso, sin que ello obste para imponer otras medidas cautelares.
 
@@ -289,35 +289,35 @@ Toda pena de prisión que imponga una sentencia, se computará el tiempo de la d
 
 C. De los derechos de la víctima o del ofendido:
 
-Recibir asesoría jurídica; ser informado de los derechos que en su favor establece la Constitución; y, cuando lo solicite, ser informado del desarrollo del procedimiento penal;
+I. Recibir asesoría jurídica; ser informado de los derechos que en su favor establece la Constitución; y, cuando lo solicite, ser informado del desarrollo del procedimiento penal;
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2015*
 
-Coadyuvar con el Ministerio Público; a que se le reciban todos los datos o elementos de prueba con los que cuente, tanto en la investigación como en el proceso, a que se desahoguen las diligencias correspondientes, y a intervenir en el juicio e interponer los recursos en los términos que prevea la ley;
+II. Coadyuvar con el Ministerio Público; a que se le reciban todos los datos o elementos de prueba con los que cuente, tanto en la investigación como en el proceso, a que se desahoguen las diligencias correspondientes, y a intervenir en el juicio e interponer los recursos en los términos que prevea la ley;
 
 Cuando el Ministerio Público considere que no es necesario el desahogo de la diligencia, deberá fundar y motivar su negativa;
 
-Recibir, desde la comisión del delito, atención médica y psicológica de urgencia;
+III. Recibir, desde la comisión del delito, atención médica y psicológica de urgencia;
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2015*
 
-Que se le repare el daño. En los casos en que sea procedente, el Ministerio Público estará obligado a solicitar la reparación del daño, sin menoscabo de que la víctima u ofendido lo pueda solicitar directamente y el juzgador no podrá absolver al sentenciado de dicha reparación si ha emitido una sentencia condenatoria.
+IV. Que se le repare el daño. En los casos en que sea procedente, el Ministerio Público estará obligado a solicitar la reparación del daño, sin menoscabo de que la víctima u ofendido lo pueda solicitar directamente y el juzgador no podrá absolver al sentenciado de dicha reparación si ha emitido una sentencia condenatoria.
 
 La Ley fijará procedimientos ágiles para ejecutar las sentencias en materia de reparación del daño;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 28 DE OCTUBRE DE 2023*
 
-Al resguardo de su identidad y otros datos personales en los siguientes casos: cuando sean menores de edad; cuando se trate de delitos de índole sexual, trata de personas o secuestro; y cuando a juicio del juzgador sea necesario para su protección, salvaguardando en todo caso los derechos de la defensa.
+V. Al resguardo de su identidad y otros datos personales en los siguientes casos: cuando sean menores de edad; cuando se trate de delitos de índole sexual, trata de personas o secuestro; y cuando a juicio del juzgador sea necesario para su protección, salvaguardando en todo caso los derechos de la defensa.
 
 El Ministerio Público deberá garantizar la protección de víctimas, ofendidos, testigos y en general todas los sujetos que intervengan en el proceso. Los jueces deberán vigilar el buen cumplimiento de esta obligación;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Solicitar las medidas cautelares y providencias precautorias necesarias para la protección y restitución de sus derechos, y
+VI. Solicitar las medidas cautelares y providencias precautorias necesarias para la protección y restitución de sus derechos, y
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Impugnar ante autoridad judicial las omisiones del Ministerio Público en la investigación de los delitos, así como las resoluciones de archivo temporal, criterios de oportunidad, facultad de abstención, no ejercicio de la acción penal, desistimiento de la acción penal o suspensión del procedimiento cuando no esté satisfecha la reparación del daño.
+VII. Impugnar ante autoridad judicial las omisiones del Ministerio Público en la investigación de los delitos, así como las resoluciones de archivo temporal, criterios de oportunidad, facultad de abstención, no ejercicio de la acción penal, desistimiento de la acción penal o suspensión del procedimiento cuando no esté satisfecha la reparación del daño.
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 30 DE JUNIO DE 2015*
 
@@ -505,27 +505,27 @@ Los niños y las niñas, adolescentes y juventudes, tienen derecho a la vida san
 
 El menor de edad tiene derecho:
 
-\- A conocer a sus padres y ser respetado en su integridad física y psíquica por parte de ellos y de la sociedad;
+a). - A conocer a sus padres y ser respetado en su integridad física y psíquica por parte de ellos y de la sociedad;
 
 *REFORMADO, P.O. 30 DE JUNIO DE 2015*
 
-\- A qué se le proporcione alimentación, a la educación básica, media superior y a la especial, en los casos que se requiera, procurando que ésta sea bilingüe en los pueblos y comunidades indígenas, a efecto de preservar la lengua materna de su localidad.
+b). - A qué se le proporcione alimentación, a la educación básica, media superior y a la especial, en los casos que se requiera, procurando que ésta sea bilingüe en los pueblos y comunidades indígenas, a efecto de preservar la lengua materna de su localidad.
 
 *REFORMADO, P.O. 16 DE OCTUBRE DE 2021*
 
-\- A que se le proteja con las medidas de seguridad o que se garantice, en su caso, su reinserción y la reintegración social y familiar, así como el pleno desarrollo de su persona y capacidades.
+c). - A que se le proteja con las medidas de seguridad o que se garantice, en su caso, su reinserción y la reintegración social y familiar, así como el pleno desarrollo de su persona y capacidades.
 
-\- A no ser explotado en el trabajo;
+d). - A no ser explotado en el trabajo;
 
-\- A no ser separado del hogar, sino en los casos excepcionales que las leyes secundarias determinen.
+e). - A no ser separado del hogar, sino en los casos excepcionales que las leyes secundarias determinen.
 
 *ADICIONADO, P.O. 7 DE AGOSTO DE 2021*
 
-\- Ser escuchado en los procesos jurisdiccionales o administrativos.
+f). - Ser escuchado en los procesos jurisdiccionales o administrativos.
 
 *ADICIONADO, P.O. 28 DE OCTUBRE DE 2023*
 
-A no ser coaccionado o presionado, para contraer matrimonio o cualquier otro tipo de unión equivalente de hecho o de derecho.
+g) A no ser coaccionado o presionado, para contraer matrimonio o cualquier otro tipo de unión equivalente de hecho o de derecho.
 
 *REFORMADO, P.O. 30 DE JUNIO DE 2015*
 
@@ -549,23 +549,23 @@ Toda persona tiene derecho al acceso, a la disposición y saneamiento de agua po
 
 El Estado de Oaxaca y los Municipios, garantizarán la cobertura universal del agua, su acceso continuo, equitativo y sustentable. Se incentivará la captación del agua pluvial y la política hídrica, aplicando los recursos administrativos, financieros y tecnológicos disponibles, conforme a las siguientes bases:
 
-Una política pública de sostenibilidad para el uso y aprovechamiento del agua pluvial, consistente en la implementación de un sistema amplio de captación de agua de lluvia.
+a) Una política pública de sostenibilidad para el uso y aprovechamiento del agua pluvial, consistente en la implementación de un sistema amplio de captación de agua de lluvia.
 
-La obligación de contar con mecanismos de captación, tratamiento, disposición y uso de aguas servidas.
+b) La obligación de contar con mecanismos de captación, tratamiento, disposición y uso de aguas servidas.
 
-Instrumentos que regulen el uso de sistemas para infiltración del agua al manto freático.
+c) Instrumentos que regulen el uso de sistemas para infiltración del agua al manto freático.
 
-La implementación de programas que contribuyan a fortalecer la conciencia pública y la cultura sobre el ahorro y uso sustentable del agua y la reducción de la contaminación mediante la disminución de uso de productos químicos y materiales altamente contaminantes. Una cultura que considere a los recursos hídricos como finitos, vulnerables y valorizables y que incluye las habilidades técnicas para su uso, el conocimiento de los múltiples beneficios y servicios ambientales que prestan a los ecosistemas y el ambiente.
+d) La implementación de programas que contribuyan a fortalecer la conciencia pública y la cultura sobre el ahorro y uso sustentable del agua y la reducción de la contaminación mediante la disminución de uso de productos químicos y materiales altamente contaminantes. Una cultura que considere a los recursos hídricos como finitos, vulnerables y valorizables y que incluye las habilidades técnicas para su uso, el conocimiento de los múltiples beneficios y servicios ambientales que prestan a los ecosistemas y el ambiente.
 
-El desarrollo de estudios sobre las cuencas hidrográficas, el diseño de materiales y nuevas tecnologías para la gestión integral del agua, la formación de estrategias para la reducción de la demanda de agua, su mejor aprovechamiento y la planeación urbana con un enfoque de sustentabilidad.
+e) El desarrollo de estudios sobre las cuencas hidrográficas, el diseño de materiales y nuevas tecnologías para la gestión integral del agua, la formación de estrategias para la reducción de la demanda de agua, su mejor aprovechamiento y la planeación urbana con un enfoque de sustentabilidad.
 
-En las infraestructuras y comunicaciones se ponderará el uso de materiales y diseños en vialidades que permitan la infiltración para la reducción de inundaciones y la recarga de mantos freáticos y/o acuíferos donde sea factible. En los casos y sitios que sean posible, como zanjas de infiltración, jardines de lluvia, materiales permeables, entre otros.
+f) En las infraestructuras y comunicaciones se ponderará el uso de materiales y diseños en vialidades que permitan la infiltración para la reducción de inundaciones y la recarga de mantos freáticos y/o acuíferos donde sea factible. En los casos y sitios que sean posible, como zanjas de infiltración, jardines de lluvia, materiales permeables, entre otros.
 
-El diseño de la red de infraestructura hidráulica se ajustará a una política de observancia progresiva y gobernanza, que permita la separación del agua tratada y el agua potable, para diferenciar los usos en el hogar y que las lógicas de tratamiento de las aguas servidas obedezcan al enfoque de agua por diseño. La infraestructura para el tratamiento de las aguas servidas deberá integrar y/o considerar en sus enfoques las soluciones basadas en la naturaleza.
+g) El diseño de la red de infraestructura hidráulica se ajustará a una política de observancia progresiva y gobernanza, que permita la separación del agua tratada y el agua potable, para diferenciar los usos en el hogar y que las lógicas de tratamiento de las aguas servidas obedezcan al enfoque de agua por diseño. La infraestructura para el tratamiento de las aguas servidas deberá integrar y/o considerar en sus enfoques las soluciones basadas en la naturaleza.
 
-El enfoque de gestión hídrica se basará en datos, mediante sistemas de captación de información y dispositivos para la detección de fugas, que permitan disminuir paulatinamente la pérdida de agua y el incremento del uso eficiente y la disminución per cápita.
+h) El enfoque de gestión hídrica se basará en datos, mediante sistemas de captación de información y dispositivos para la detección de fugas, que permitan disminuir paulatinamente la pérdida de agua y el incremento del uso eficiente y la disminución per cápita.
 
-Los desarrollos residenciales y aquellas obras que por su magnitud, particularidades y actividades que desarrollen, deberán adaptar mecanismos de captación de agua de lluvia y la red necesaria para su reúso.
+i) Los desarrollos residenciales y aquellas obras que por su magnitud, particularidades y actividades que desarrollen, deberán adaptar mecanismos de captación de agua de lluvia y la red necesaria para su reúso.
 
 *ADICIONADO, P.O. 24 DE AGOSTO DE 2019*
 
@@ -617,15 +617,15 @@ Las autoridades de los órdenes Estatal y Municipal garantizarán la protección
 
 La ley determinará lo siguiente:
 
-Las actividades, de acuerdo a su naturaleza, características y vínculos con la persona;
+a) Las actividades, de acuerdo a su naturaleza, características y vínculos con la persona;
 
-Las conductas prohibidas con objeto de proteger a los animales y las sanciones aplicables por los actos de maltrato y crueldad;
+b) Las conductas prohibidas con objeto de proteger a los animales y las sanciones aplicables por los actos de maltrato y crueldad;
 
-Las bases para promover la conservación, así como prevenir y evitar maltratos en la crianza y el aprovechamiento de animales de consumo;
+c) Las bases para promover la conservación, así como prevenir y evitar maltratos en la crianza y el aprovechamiento de animales de consumo;
 
-Las medidas necesarias para atender el control de plagas y riesgos sanitarios, y
+d) Las medidas necesarias para atender el control de plagas y riesgos sanitarios, y
 
-Las facilidades para quienes busquen dar albergue y resguardo a animales en estado de abandono y los que hayan sido objeto de maltrato.
+e) Las facilidades para quienes busquen dar albergue y resguardo a animales en estado de abandono y los que hayan sido objeto de maltrato.
 
 *ADICIONADO, P.O. 23 DE OCTUBRE DE 2021*
 
@@ -853,15 +853,15 @@ Las instituciones de seguridad pública serán de carácter civil, disciplinado 
 
 El Sistema Estatal de Seguridad Pública estará sujeto a las siguientes bases mínimas:
 
-La regulación de la selección, ingreso, formación, permanencia, evaluación, reconocimiento y certificación de los integrantes de las instituciones de seguridad pública. La operación y desarrollo de estas acciones será competencia del Estado y los municipios en el ámbito de sus respectivas atribuciones.
+a) La regulación de la selección, ingreso, formación, permanencia, evaluación, reconocimiento y certificación de los integrantes de las instituciones de seguridad pública. La operación y desarrollo de estas acciones será competencia del Estado y los municipios en el ámbito de sus respectivas atribuciones.
 
-El establecimiento de las bases de datos criminalísticos y de personal para las instituciones de seguridad pública. Ninguna persona podrá ingresar a las instituciones de seguridad pública si no ha sido debidamente certificado y registrado en el sistema.
+b) El establecimiento de las bases de datos criminalísticos y de personal para las instituciones de seguridad pública. Ninguna persona podrá ingresar a las instituciones de seguridad pública si no ha sido debidamente certificado y registrado en el sistema.
 
-La formulación de políticas públicas tendientes a prevenir la comisión de delitos.
+c) La formulación de políticas públicas tendientes a prevenir la comisión de delitos.
 
-Se determinará la participación de la comunidad que coadyuvará, entre otros, en los procesos de evaluación de las políticas de prevención del delito así como de las instituciones de seguridad pública.
+d) Se determinará la participación de la comunidad que coadyuvará, entre otros, en los procesos de evaluación de las políticas de prevención del delito así como de las instituciones de seguridad pública.
 
-Los fondos de ayuda aportado por la Federación al Estado y Municipios deberá (sic) ser destinados exclusivamente a estos fines.
+e) Los fondos de ayuda aportado por la Federación al Estado y Municipios deberá (sic) ser destinados exclusivamente a estos fines.
 
 *ADICIONADO, P.O. 16 DE OCTUBRE DE 2021*
 
@@ -893,25 +893,25 @@ Son obligaciones de los habitantes del Estado:
 
 *REFORMADA, P.O. 27 DE NOVIEMBRE DE 2013*
 
-Hacer que sus hijos o pupilos concurran a las escuelas públicas o privadas, para obtener la educación preescolar, primaria, secundaria, media superior y reciban la militar, en los términos que establezca la ley;
+I. Hacer que sus hijos o pupilos concurran a las escuelas públicas o privadas, para obtener la educación preescolar, primaria, secundaria, media superior y reciban la militar, en los términos que establezca la ley;
 
-Inscribirse en el padrón de la localidad en que residan, manifestando la propiedad que tengan, la industria, profesión o trabajo de que subsistan;
+II. Inscribirse en el padrón de la localidad en que residan, manifestando la propiedad que tengan, la industria, profesión o trabajo de que subsistan;
 
-Contribuir para los gastos públicos de la Federación, del Estado y del Municipio, de la manera proporcional y equitativa que dispongan las leyes.
+III. Contribuir para los gastos públicos de la Federación, del Estado y del Municipio, de la manera proporcional y equitativa que dispongan las leyes.
 
-(DEROGADA, P.O. 30 DE JUNIO DE 2015)
+IV. (DEROGADA, P.O. 30 DE JUNIO DE 2015)
 
 *ADICIONADA, P.O. 30 DE JUNIO DE 2015*
 
-Tratándose de los pueblos y comunidades indígenas, cumplir con las obligaciones, contribuciones y los cargos que la comunidad les señale conforme a los sistemas normativos indígenas.
+V. Tratándose de los pueblos y comunidades indígenas, cumplir con las obligaciones, contribuciones y los cargos que la comunidad les señale conforme a los sistemas normativos indígenas.
 
 *REFORMADA, P.O. 18 DE SEPTIEMBRE DE 2021*
 
-Preservar, respetar y cuidar la naturaleza, el medio ambiente y la biodiversidad del Estado; y
+VI. Preservar, respetar y cuidar la naturaleza, el medio ambiente y la biodiversidad del Estado; y
 
 *ADICIONADA, P.O. 18 DE SEPTIEMBRE DE 2021*
 
-Auspiciar la sana alimentación, la práctica de algún deporte y la sana recreación en familia.
+VII. Auspiciar la sana alimentación, la práctica de algún deporte y la sana recreación en familia.
 
 ### Título SEGUNDO · De los Ciudadanos, de las Elecciones, de los Partidos Políticos, de los Mecanismos de la Participación Ciudadana, de los Medios de Impugnación y de los Candidatos Independientes
 
@@ -931,23 +931,23 @@ Son obligaciones de las ciudadanas y los ciudadanos oaxaqueños del Estado:
 
 *REFORMADA, P.O. 28 DE AGOSTO DE 2021*
 
-Votar en las elecciones populares y participar en los procesos de plebiscito, referéndum, consulta ciudadana sobre revocación de mandato, audiencia pública, cabildo en sesión abierta, consejos consultivos y en los que establezcan las leyes;
+I. Votar en las elecciones populares y participar en los procesos de plebiscito, referéndum, consulta ciudadana sobre revocación de mandato, audiencia pública, cabildo en sesión abierta, consejos consultivos y en los que establezcan las leyes;
 
 *REFORMADA, P.O. 7 DE OCTUBRE DE 1978*
 
-Inscribirse en los padrones electorales;
+II. Inscribirse en los padrones electorales;
 
 *REFORMADA, P.O. 7 DE OCTUBRE DE 1978*
 
-Desempeñar los cargos de elección popular, las funciones electorales y las de jurado que determinan la Ley y las autoridades competentes;
+III. Desempeñar los cargos de elección popular, las funciones electorales y las de jurado que determinan la Ley y las autoridades competentes;
 
 *REFORMADA, P.O. 7 DE OCTUBRE DE 1978*
 
-Dar la información verídica al Ejecutivo del Estado de las necesidades de la comunidad y proponer soluciones que mejoren el desarrollo económico del Municipio y del Estado;
+IV. Dar la información verídica al Ejecutivo del Estado de las necesidades de la comunidad y proponer soluciones que mejoren el desarrollo económico del Municipio y del Estado;
 
 *REFORMADA, P.O. 7 DE OCTUBRE DE 1978*
 
-Formar parte del Ejército Nacional para la defensa del territorio, de las instituciones de la República y del Estado, en los términos que prescriben las leyes.
+V. Formar parte del Ejército Nacional para la defensa del territorio, de las instituciones de la República y del Estado, en los términos que prescriben las leyes.
 
 ###### Artículo 24.
 
@@ -957,43 +957,43 @@ Son prerrogativas de las ciudadanas y los ciudadanos oaxaqueños habitantes en e
 
 *REFORMADA, P.O. 28 DE AGOSTO DE 2021*
 
-Votar en las elecciones populares y participar en los procesos de plebiscito, referéndum, consulta ciudadana sobre revocación de mandato, audiencia pública, cabildo en sesión abierta, consejos consultivos y en los que establezcan las leyes;
+I. Votar en las elecciones populares y participar en los procesos de plebiscito, referéndum, consulta ciudadana sobre revocación de mandato, audiencia pública, cabildo en sesión abierta, consejos consultivos y en los que establezcan las leyes;
 
 *REFORMADA, P.O. 9 DE NOVIEMBRE DE 2019*
 
-Ser votadas y votados, para todos los cargos de elección popular, como candidatas o candidatos independientes o por los partidos políticos, de conformidad con las disposiciones normativas aplicables;
+II. Ser votadas y votados, para todos los cargos de elección popular, como candidatas o candidatos independientes o por los partidos políticos, de conformidad con las disposiciones normativas aplicables;
 
 *REFORMADO, P.O. 13 DE NOVIEMBRE DE 2021*
 
-Las personas ciudadanas tendrán derecho a ser nombradas para cualquier empleo o comisión del servicio público, teniendo las calidades que establezca la ley;
+III. Las personas ciudadanas tendrán derecho a ser nombradas para cualquier empleo o comisión del servicio público, teniendo las calidades que establezca la ley;
 
 *REFORMADA, P.O. 9 DE NOVIEMBRE DE 2019*
 
-Asociarse individual y libremente para tomar parte en forma pacífica en los asuntos políticos del Estado;
+IV. Asociarse individual y libremente para tomar parte en forma pacífica en los asuntos políticos del Estado;
 
 *REFORMADA, P.O. 9 DE NOVIEMBRE DE 2019*
 
-Alistarse en la guardia nacional para la defensa del territorio y de las instituciones de la República y del Estado, en los términos que prescriben las leyes;
+V. Alistarse en la guardia nacional para la defensa del territorio y de las instituciones de la República y del Estado, en los términos que prescriben las leyes;
 
 *REFORMADA, P.O. 28 DE AGOSTO DE 2021*
 
-Colaborar voluntariamente en los trabajos gratuitos para beneficio de la comunidad a la que pertenecen, establecidos de manera colectiva bajo el principio de solidaridad, así como las tareas solicitadas por las autoridades para hacer frente a catástrofes como terremotos, inundaciones, incendios y otras causas que requieran su participación;
+VI. Colaborar voluntariamente en los trabajos gratuitos para beneficio de la comunidad a la que pertenecen, establecidos de manera colectiva bajo el principio de solidaridad, así como las tareas solicitadas por las autoridades para hacer frente a catástrofes como terremotos, inundaciones, incendios y otras causas que requieran su participación;
 
 *REFORMADA, P.O. 28 DE AGOSTO DE 2021*
 
-Acceder en igualdad de circunstancias a cualquier empleo, cargo o comisión;
+VII. Acceder en igualdad de circunstancias a cualquier empleo, cargo o comisión;
 
 *ADICIONADA, P.O. 30 DE JUNIO DE 2015*
 
-Presentar iniciativas de Ley, en los términos y con los requisitos que señalen esta Constitución y la Ley de la materia;
+VIII. Presentar iniciativas de Ley, en los términos y con los requisitos que señalen esta Constitución y la Ley de la materia;
 
 *REFORMADA, P.O. 28 DE AGOSTO DE 2021*
 
-Participar en la observación de los procesos electorales y en los mecanismos de participación ciudadana, de conformidad con las leyes; y
+IX. Participar en la observación de los procesos electorales y en los mecanismos de participación ciudadana, de conformidad con las leyes; y
 
 *ADICIONADA, P.O. 28 DE AGOSTO DE 2021*
 
-Participar en la organización y desarrollo de los procesos electorales y de los mecanismos de participación ciudadana a que le convoque el Instituto Estatal Electoral y de Participación Ciudadana.
+X. Participar en la organización y desarrollo de los procesos electorales y de los mecanismos de participación ciudadana a que le convoque el Instituto Estatal Electoral y de Participación Ciudadana.
 
 *REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2021*
 
@@ -1023,11 +1023,11 @@ En el ejercicio de la función electoral, a cargo de las autoridades electorales
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2023*
 
-Las elecciones de Gobernador del Estado, Diputados Locales y de los Ayuntamientos por el régimen de partidos políticos y de candidatos independientes, se celebrarán de manera concurrente con los comicios federales, mediante sufragio universal, efectivo, libre, secreto y directo, el primer domingo de junio del año que corresponda.
+I. Las elecciones de Gobernador del Estado, Diputados Locales y de los Ayuntamientos por el régimen de partidos políticos y de candidatos independientes, se celebrarán de manera concurrente con los comicios federales, mediante sufragio universal, efectivo, libre, secreto y directo, el primer domingo de junio del año que corresponda.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO, P.O. 9 DE NOVIEMBRE DE 2019*
 
-La ley protegerá y garantizará los Derechos Humanos reconocidos en la Constitución Política de los Estados Unidos Mexicanos y en los tratados internacionales de los que el Estado Mexicano sea parte, así como las prácticas democráticas en todas las comunidades del Estado de Oaxaca, para la elección de sus Ayuntamientos, en los términos establecidos por el artículo 2º Apartado A, fracciones III y VII de la Constitución Política de los Estados Unidos Mexicanos y 16 de la Constitución Política del Estado Libre y Soberano de Oaxaca; establecerá los mecanismos para garantizar la plena y total participación en condiciones de igualdad de las mujeres en dichos procesos electorales, y el ejercicio de su derecho a votar y ser votada garantizando la paridad entre las mujeres y hombres, así como el acceso a los cargos para los que fueron electas o designadas y sancionará su contravención.
+II. La ley protegerá y garantizará los Derechos Humanos reconocidos en la Constitución Política de los Estados Unidos Mexicanos y en los tratados internacionales de los que el Estado Mexicano sea parte, así como las prácticas democráticas en todas las comunidades del Estado de Oaxaca, para la elección de sus Ayuntamientos, en los términos establecidos por el artículo 2º Apartado A, fracciones III y VII de la Constitución Política de los Estados Unidos Mexicanos y 16 de la Constitución Política del Estado Libre y Soberano de Oaxaca; establecerá los mecanismos para garantizar la plena y total participación en condiciones de igualdad de las mujeres en dichos procesos electorales, y el ejercicio de su derecho a votar y ser votada garantizando la paridad entre las mujeres y hombres, así como el acceso a los cargos para los que fueron electas o designadas y sancionará su contravención.
 
 *REFORMADO, P.O. 9 DE NOVIEMBRE DE 2019*
 
@@ -1051,19 +1051,19 @@ La contravención a estos derechos, será sancionada en los términos de la legi
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-La comisión de delitos electorales será sancionada conforme a la Ley General de Delitos Electorales y demás disposiciones normativas.
+III. La comisión de delitos electorales será sancionada conforme a la Ley General de Delitos Electorales y demás disposiciones normativas.
 
 *REFORMADA, P.O. 15 DE ABRIL DE 2011*
 
-La ley regulará la forma y términos en que se realicen el plebiscito, referéndum, revocación de mandato, audiencia pública, cabildo en sesión abierta, consejos consultivos ciudadanos y demás instrumentos de consulta que establezcan esta Constitución y las leyes;
+IV. La ley regulará la forma y términos en que se realicen el plebiscito, referéndum, revocación de mandato, audiencia pública, cabildo en sesión abierta, consejos consultivos ciudadanos y demás instrumentos de consulta que establezcan esta Constitución y las leyes;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Las mesas directivas de casilla estarán integradas por ciudadanos, en los términos previstos por la Constitución Política de los Estados Unidos Mexicanos, esta Constitución Política, la Ley General de Instituciones y Procedimientos Electorales y la legislación aplicable.
+V. Las mesas directivas de casilla estarán integradas por ciudadanos, en los términos previstos por la Constitución Política de los Estados Unidos Mexicanos, esta Constitución Política, la Ley General de Instituciones y Procedimientos Electorales y la legislación aplicable.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 30 DE JUNIO DE 2015*
 
-La Ley establecerá las reglas de los procedimientos sancionadores, tomando en cuenta lo previsto en la Ley General de Instituciones y Procedimientos Electorales.
+VI. La Ley establecerá las reglas de los procedimientos sancionadores, tomando en cuenta lo previsto en la Ley General de Instituciones y Procedimientos Electorales.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 28 DE SEPTIEMBRE DE 2017*
 
@@ -1079,13 +1079,13 @@ Los partidos políticos tienen derecho a participar en las elecciones estatales 
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Solo las y los ciudadanos podrán formar partidos políticos o afiliarse libre e individualmente a estos, sin intervención de organizaciones gremiales, o con objeto social diferente y sin que haya afiliación corporativa. Asimismo, a los Partidos Políticos se les reconoce el derecho para solicitar el registro de candidatos a cargos de elección popular, con excepción de lo dispuesto en el artículo 2, apartado A, fracciones III y VII de la Constitución Política de los Estados Unidos Mexicanos.
+I. Solo las y los ciudadanos podrán formar partidos políticos o afiliarse libre e individualmente a estos, sin intervención de organizaciones gremiales, o con objeto social diferente y sin que haya afiliación corporativa. Asimismo, a los Partidos Políticos se les reconoce el derecho para solicitar el registro de candidatos a cargos de elección popular, con excepción de lo dispuesto en el artículo 2, apartado A, fracciones III y VII de la Constitución Política de los Estados Unidos Mexicanos.
 
 Las autoridades electorales solamente podrán intervenir en los asuntos internos de los partidos políticos en los términos que señalen la Ley General de Partidos Políticos y la legislación correspondiente;
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2015*
 
-Los partidos políticos recibirán el financiamiento público para el sostenimiento de sus actividades ordinarias permanentes, las tendientes a la obtención del voto durante los procesos electorales y las de carácter específico, en los términos de la Legislación correspondiente.
+II. Los partidos políticos recibirán el financiamiento público para el sostenimiento de sus actividades ordinarias permanentes, las tendientes a la obtención del voto durante los procesos electorales y las de carácter específico, en los términos de la Legislación correspondiente.
 
 *REFORMADO, P.O. 30 DE JUNIO DE 2015*
 
@@ -1103,11 +1103,11 @@ El Consejo General del Instituto Estatal Electoral y de Participación Ciudadana
 
 *REFORMADA, P.O. 28 DE SEPTIEMBRE DE 2017*
 
-Los partidos políticos registrarán fórmulas completas de candidatos a diputados según los principios de mayoría relativa y de representación proporcional, así como planillas de candidaturas a concejales municipales, de acuerdo con lo establecido en el párrafo tercero del apartado B de este artículo, mismas que deberán ser compuestas cada una por una persona propietaria y una suplente, ambas del mismo sexo, garantizando la paridad entre mujeres y hombres. La ley establecerá las garantías para el cumplimiento de esta disposición;
+III. Los partidos políticos registrarán fórmulas completas de candidatos a diputados según los principios de mayoría relativa y de representación proporcional, así como planillas de candidaturas a concejales municipales, de acuerdo con lo establecido en el párrafo tercero del apartado B de este artículo, mismas que deberán ser compuestas cada una por una persona propietaria y una suplente, ambas del mismo sexo, garantizando la paridad entre mujeres y hombres. La ley establecerá las garantías para el cumplimiento de esta disposición;
 
 *REFORMADA, P.O. 16 DE AGOSTO DE 2008*
 
-La ley establecerá las reglas a las que se sujetará el financiamiento.
+IV. La ley establecerá las reglas a las que se sujetará el financiamiento.
 
 *REFORMADO, P.O. 30 DE JUNIO DE 2015*
 
@@ -1115,7 +1115,7 @@ Para efecto de los tiempos de acceso a radio y televisión que correspondan a lo
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2015*
 
-Los partidos políticos y los candidatos en ningún momento podrán contratar o adquirir, por sí o por terceras personas, tiempos en cualquier modalidad de radio y televisión.
+V. Los partidos políticos y los candidatos en ningún momento podrán contratar o adquirir, por sí o por terceras personas, tiempos en cualquier modalidad de radio y televisión.
 
 *REFORMADO, P.O. 30 DE JUNIO DE 2015*
 
@@ -1127,53 +1127,53 @@ Queda prohibida la transmisión en territorio estatal de mensajes contratados en
 
 *REFORMADA, P.O. 28 DE SEPTIEMBRE DE 2017*
 
-En la propaganda política o electoral que difundan los partidos deberán abstenerse de expresiones que constituyan violencia política en razón de género ni expresiones que denigren a las instituciones y a los propios partidos; o que calumnien a las personas;
+VI. En la propaganda política o electoral que difundan los partidos deberán abstenerse de expresiones que constituyan violencia política en razón de género ni expresiones que denigren a las instituciones y a los propios partidos; o que calumnien a las personas;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Durante el tiempo que comprendan las campañas electorales locales y hasta la conclusión de la jornada electoral, deberá suspenderse la difusión en los medios de comunicación social de toda propaganda gubernamental de los poderes federales, estatales, municipios y de cualquier otro ente público. Las únicas excepciones, son las previstas en el artículo 41, Base III, Apartado C, segundo párrafo, de la Constitución Política de los Estados Unidos Mexicanos.
+VII. Durante el tiempo que comprendan las campañas electorales locales y hasta la conclusión de la jornada electoral, deberá suspenderse la difusión en los medios de comunicación social de toda propaganda gubernamental de los poderes federales, estatales, municipios y de cualquier otro ente público. Las únicas excepciones, son las previstas en el artículo 41, Base III, Apartado C, segundo párrafo, de la Constitución Política de los Estados Unidos Mexicanos.
 
 La Ley sancionará las infracciones a lo establecido en esta disposición.
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-La Ley señalará y fijará las reglas para las precampañas y las campañas electorales de partidos políticos y candidatos, así como las sanciones para quienes las infrinjan y, fijará los criterios para establecer los límites a las erogaciones de los partidos políticos en sus precampañas y campañas electorales, así como los montos máximos que tengan las aportaciones de sus militantes y simpatizantes, cuya suma total, no excederá el diez por ciento del tope de gastos de campaña determinado para la última elección de Gobernador.
+VIII. La Ley señalará y fijará las reglas para las precampañas y las campañas electorales de partidos políticos y candidatos, así como las sanciones para quienes las infrinjan y, fijará los criterios para establecer los límites a las erogaciones de los partidos políticos en sus precampañas y campañas electorales, así como los montos máximos que tengan las aportaciones de sus militantes y simpatizantes, cuya suma total, no excederá el diez por ciento del tope de gastos de campaña determinado para la última elección de Gobernador.
 
 Los procedimientos para el control, fiscalización y vigilancia del origen y uso de todos los recursos con que cuenten los partidos políticos y las sanciones que se establezcan por el incumplimiento estarán a cargo del Instituto Nacional Electoral, conforme a lo establecido en la Ley General de Partidos Políticos y la Ley General de Instituciones y Procedimientos Electorales;
 
 *ADICIONADA, P.O. 16 DE AGOSTO DE 2008*
 
-La Ley establecerá el procedimiento para la liquidación de las obligaciones de los partidos políticos que pierdan su registro y los supuestos en los que sus bienes y remanentes sean adjudicados al patrimonio estatal;
+IX. La Ley establecerá el procedimiento para la liquidación de las obligaciones de los partidos políticos que pierdan su registro y los supuestos en los que sus bienes y remanentes sean adjudicados al patrimonio estatal;
 
 *REFORMADA, P.O. 1 DE NOVIEMBRE DE 2008*
 
-El periodo de campaña electoral para Gobernadora o Gobernador, tendrá una duración de sesenta días, para Diputadas y Diputados cuarenta días y para Concejales Municipales por el régimen de partidos políticos treinta días;
+X. El periodo de campaña electoral para Gobernadora o Gobernador, tendrá una duración de sesenta días, para Diputadas y Diputados cuarenta días y para Concejales Municipales por el régimen de partidos políticos treinta días;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-En ningún caso las precampañas excederán las dos terceras partes del tiempo previsto para las campañas electorales;
+XI. En ningún caso las precampañas excederán las dos terceras partes del tiempo previsto para las campañas electorales;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Se prohíbe el uso de propaganda electoral que impacte negativamente al medio ambiente. Las modalidades para el uso de la propaganda electoral, serán reguladas por las leyes. Las leyes respectivas sancionarán la contravención a las disposiciones contenidas en este artículo.
+XII. Se prohíbe el uso de propaganda electoral que impacte negativamente al medio ambiente. Las modalidades para el uso de la propaganda electoral, serán reguladas por las leyes. Las leyes respectivas sancionarán la contravención a las disposiciones contenidas en este artículo.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 30 DE JUNIO DE 2015*
 
-Todo partido político que alcance por lo menos el tres por ciento de la votación válida emitida para la lista de candidatos plurinominales, tendrá derecho a que le sean atribuidos diputados según el principio de representación proporcional;
+XIII. Todo partido político que alcance por lo menos el tres por ciento de la votación válida emitida para la lista de candidatos plurinominales, tendrá derecho a que le sean atribuidos diputados según el principio de representación proporcional;
 
 *NOTA: EL 5 DE OCTUBRE DE 2015, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, TEMAS 1, 3 Y 4, ASÍ COMO EN EL RESOLUTIVO OCTAVO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 53/2015 Y SUS ACUMULADAS 57/2015, 59/2015, 61/2015, 62/2015 Y 63/2015, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN XIV DEL APARTADO B DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 6 DE OCTUBRE DE 2015 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/expedientes/).*
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 30 DE JUNIO DE 2015*
 
-EL PARTIDO POLÍTICO LOCAL CON REGISTRO ESTATAL Y RECONOCIMIENTO INDÍGENA QUE NO OBTENGA, AL MENOS, EL DOS POR CIENTO DE LA VOTACIÓN VÁLIDA EMITIDA EN CUALQUIERA DE LAS ELECCIONES QUE SE CELEBREN PARA LA RENOVACIÓN DEL PODER EJECUTIVO O LEGISLATIVO, LE SERÁ CANCELADO SU REGISTRO.
+XIV. EL PARTIDO POLÍTICO LOCAL CON REGISTRO ESTATAL Y RECONOCIMIENTO INDÍGENA QUE NO OBTENGA, AL MENOS, EL DOS POR CIENTO DE LA VOTACIÓN VÁLIDA EMITIDA EN CUALQUIERA DE LAS ELECCIONES QUE SE CELEBREN PARA LA RENOVACIÓN DEL PODER EJECUTIVO O LEGISLATIVO, LE SERÁ CANCELADO SU REGISTRO.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 30 DE JUNIO DE 2015*
 
-Es derecho de los partidos políticos locales con registro estatal solicitar al Instituto Estatal Electoral y de Participación Ciudadana de Oaxaca, con cargo a sus prerrogativas y en los términos previstos por la legislación correspondiente, la organización de las elecciones de sus dirigentes;
+XV. Es derecho de los partidos políticos locales con registro estatal solicitar al Instituto Estatal Electoral y de Participación Ciudadana de Oaxaca, con cargo a sus prerrogativas y en los términos previstos por la legislación correspondiente, la organización de las elecciones de sus dirigentes;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 30 DE JUNIO DE 2015*
 
-Es derecho de los partidos políticos participar en las elecciones, a través de coaliciones totales, parciales o flexibles y por medio de candidaturas comunes, conforme a lo establecido en la Ley General de Partidos Políticos y la Ley;
+XVI. Es derecho de los partidos políticos participar en las elecciones, a través de coaliciones totales, parciales o flexibles y por medio de candidaturas comunes, conforme a lo establecido en la Ley General de Partidos Políticos y la Ley;
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 30 DE JUNIO DE 2015*
 
@@ -1189,7 +1189,7 @@ Se reconocen como mecanismos de participación ciudadana: el voto libre y secret
 
 *REFORMADA, P.O. 28 DE AGOSTO DE 2021*
 
-El plebiscito es el instrumento mediante el cual las ciudadanas y los ciudadanos oaxaqueños, por medio del sufragio libre, directo, secreto y universal, podrán aprobar o rechazar las decisiones que sean competencia del Poder Ejecutivo del Estado.
+I. El plebiscito es el instrumento mediante el cual las ciudadanas y los ciudadanos oaxaqueños, por medio del sufragio libre, directo, secreto y universal, podrán aprobar o rechazar las decisiones que sean competencia del Poder Ejecutivo del Estado.
 
 No podrán someterse a plebiscito asuntos en materia tributaria o fiscal.
 
@@ -1197,9 +1197,9 @@ El Instituto Estatal Electoral y de Participación Ciudadana convocará y organi
 
 El plebiscito surtirá efecto y su resultado será obligatorio para el Poder Ejecutivo del Estado cuando se cumplan dos condiciones:
 
-La participación de un número de ciudadanas y ciudadanos oaxaqueños superior al cincuenta por ciento de la lista nominal de electores del Estado, y
+a) La participación de un número de ciudadanas y ciudadanos oaxaqueños superior al cincuenta por ciento de la lista nominal de electores del Estado, y
 
-La aprobación de la mayoría simple de los votos emitidos.
+b) La aprobación de la mayoría simple de los votos emitidos.
 
 El Poder Ejecutivo del Estado difundirá la convocatoria y la información pertinente al asunto que se someterá a plebiscito, a través de los medios, mecanismos y recursos de comunicación social con que cuente, bajo el principio de máxima publicidad, con el fin de que la población esté en posibilidad de ejercer su derecho de participar de manera libre e informada.
 
@@ -1209,13 +1209,13 @@ El resultado del plebiscito será publicado por el Instituto Estatal Electoral y
 
 El plebiscito se llevará a cabo cuando:
 
-En el proceso electoral local inmediato, una vez cubiertos los requisitos de ley ante el Instituto Estatal Electoral y de Participación Ciudadana, o
+a) En el proceso electoral local inmediato, una vez cubiertos los requisitos de ley ante el Instituto Estatal Electoral y de Participación Ciudadana, o
 
-En los siguientes seis meses a la resolución del Instituto Estatal Electoral y de Participación Ciudadana en la que certifique el cumplimiento de los requisitos legales, dentro del Presupuesto de Egresos correspondiente se establecerá una partida para su promoción y realización;
+b) En los siguientes seis meses a la resolución del Instituto Estatal Electoral y de Participación Ciudadana en la que certifique el cumplimiento de los requisitos legales, dentro del Presupuesto de Egresos correspondiente se establecerá una partida para su promoción y realización;
 
 *REFORMADA, P.O. 28 DE AGOSTO DE 2021*
 
-El referéndum es el mecanismo por el cual las ciudadanas y los ciudadanos oaxaqueños realizan por medio del sufragio libre, directo, secreto y universal, la expresión de su voluntad sobre la creación o reforma de normas o preceptos constitucionales, de carácter general o secundarias que sean competencia del Congreso del Estado de Oaxaca.
+II. El referéndum es el mecanismo por el cual las ciudadanas y los ciudadanos oaxaqueños realizan por medio del sufragio libre, directo, secreto y universal, la expresión de su voluntad sobre la creación o reforma de normas o preceptos constitucionales, de carácter general o secundarias que sean competencia del Congreso del Estado de Oaxaca.
 
 No podrán ser sometidas a referéndum la disminución o eliminación de garantías señaladas en esta Constitución, y leyes hacendarias o fiscales.
 
@@ -1227,15 +1227,15 @@ El referéndum se llevará a cabo en el proceso estatal electoral inmediato, una
 
 Para que el referéndum surta efecto y sus resultados sean obligatorios para el Congreso del Estado, se requieren dos condiciones:
 
-La participación de una cantidad de ciudadanos superior al cincuenta por ciento de la lista nominal de electores del Estado, y
+a) La participación de una cantidad de ciudadanos superior al cincuenta por ciento de la lista nominal de electores del Estado, y
 
-La aprobación de la mayoría simple de los votos emitidos.
+b) La aprobación de la mayoría simple de los votos emitidos.
 
 El resultado del referéndum será publicado por el Instituto Estatal Electoral y de Participación Ciudadana en el Periódico Oficial del Gobierno del Estado. El Poder Legislativo del Estado dará a conocer el resultado del referéndum mediante los medios, mecanismos y recursos de comunicación social con los que cuente, bajo el principio de máxima publicidad.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 27 DE DICIEMBRE DE 2022*
 
-La revocación de mandato de la persona titular de la Gubernatura:
+III. La revocación de mandato de la persona titular de la Gubernatura:
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2022*
 
@@ -1245,7 +1245,7 @@ El proceso de revocación de mandato de la persona titular de la Gubernatura del
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 10 DE SEPTIEMBRE DE 2025*
 
-Será convocado por el Instituto Estatal Electoral y de Participación Ciudadana de Oaxaca a petición de la Ciudadanía, en un número equivalente, al menos, al diez por ciento de la lista nominal de electores del Estado, en la mitad más uno de los municipios Y QUE REPRESENTE, COMO MÍNIMO EL DIEZ POR CIENTO DE LA LISTA NOMINAL DE ELECTORES DE CADA UNO DE ELLOS.
+a) Será convocado por el Instituto Estatal Electoral y de Participación Ciudadana de Oaxaca a petición de la Ciudadanía, en un número equivalente, al menos, al diez por ciento de la lista nominal de electores del Estado, en la mitad más uno de los municipios Y QUE REPRESENTE, COMO MÍNIMO EL DIEZ POR CIENTO DE LA LISTA NOMINAL DE ELECTORES DE CADA UNO DE ELLOS.
 
 *DEROGADO SEGUNDO PÁRRAFO, P.O. 10 DE SEPTIEMBRE DE 2025*
 
@@ -1253,7 +1253,7 @@ Será convocado por el Instituto Estatal Electoral y de Participación Ciudadana
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 10 DE SEPTIEMBRE DE 2025*
 
-Se podrá solicitar en una sola ocasión y durante EL MES POSTERIOR a la conclusión del tercer año del periodo Constitucional.
+b) Se podrá solicitar en una sola ocasión y durante EL MES POSTERIOR a la conclusión del tercer año del periodo Constitucional.
 
 (NOTA: EL 25 DE NOVIEMBRE DE 2025, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS RESOLUTIVOS CUARTO Y QUINTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 116/2025 Y SU ACUMULADA 118/2025, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA "EL MES POSTERIOR" Y POR EXTENSIÓN DE LAS PORCIONES NORMATIVAS “LAS Y LOS CIUDADANOS INTERESADOS EN QUE SE INICIE EL PROCESO, PRESENTARÁN UNA SOLICITUD AL INSTITUTO DURANTE” Y “A LA CONCLUSIÓN DEL TERCER AÑO DEL PERIODO CONSTITUCIONAL DE LA PERSONA QUE OSTENTE LA TITULARIDAD DE LA GUBERNATURA DEL ESTADO” DEL PÁRRAFO SEGUNDO DEL INCISO b) DE LA FRACCIÓN III DEL APARTADO C DE ESTE ARTÍCULO INDICADAS CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 28 DE NOVIEMBRE DE 2025, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA ENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
 
@@ -1271,23 +1271,23 @@ Una vez recibida la solicitud, el Instituto calificará su legalidad dentro de l
 
 *REFORMADO, P.O. 10 DE SEPTIEMBRE DE 2025*
 
-Se realizará mediante votación libre, directa y secreta de ciudadanas y ciudadanos inscritos en la lista nominal, el domingo siguiente a los treinta días posteriores a la convocatoria y en fecha no coincidente con las jornadas electorales, federal o locales.
+c) Se realizará mediante votación libre, directa y secreta de ciudadanas y ciudadanos inscritos en la lista nominal, el domingo siguiente a los treinta días posteriores a la convocatoria y en fecha no coincidente con las jornadas electorales, federal o locales.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2022*
 
-Para que el proceso de revocación de mandato sea válido deberá haber una participación de, por lo menos, el cuarenta por ciento de las personas inscritas en la lista nominal de electores. La revocación de mandato sólo procederá por mayoría absoluta.
+d) Para que el proceso de revocación de mandato sea válido deberá haber una participación de, por lo menos, el cuarenta por ciento de las personas inscritas en la lista nominal de electores. La revocación de mandato sólo procederá por mayoría absoluta.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2022*
 
-El Instituto Estatal Electoral y de Participación Ciudadana de Oaxaca dentro del ámbito de sus respectivas competencias tendrán a su cargo, en forma directa, la organización, desarrollo y cómputo de la votación. Emitirá los resultados de los procesos de revocación de mandato de la persona titular del Poder Ejecutivo Local, los cuales podrán ser impugnados ante el Tribunal Electoral del Estado de Oaxaca, en los términos de lo dispuesto en los artículos 25 apartado D, y 114 BIS fracción I, de esta Constitución.
+e) El Instituto Estatal Electoral y de Participación Ciudadana de Oaxaca dentro del ámbito de sus respectivas competencias tendrán a su cargo, en forma directa, la organización, desarrollo y cómputo de la votación. Emitirá los resultados de los procesos de revocación de mandato de la persona titular del Poder Ejecutivo Local, los cuales podrán ser impugnados ante el Tribunal Electoral del Estado de Oaxaca, en los términos de lo dispuesto en los artículos 25 apartado D, y 114 BIS fracción I, de esta Constitución.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2022*
 
-El Tribunal Electoral del Estado de Oaxaca, realizará el cómputo final del proceso de revocación de mandato, una vez resueltas las impugnaciones que se hubieren interpuesto. En su caso, emitirá la declaratoria de revocación y se estará a lo dispuesto en el artículo 72 de esta Constitución.
+f) El Tribunal Electoral del Estado de Oaxaca, realizará el cómputo final del proceso de revocación de mandato, una vez resueltas las impugnaciones que se hubieren interpuesto. En su caso, emitirá la declaratoria de revocación y se estará a lo dispuesto en el artículo 72 de esta Constitución.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2022*
 
-Queda prohibido el uso de recursos públicos para la recolección de firmas, así como con fines de promoción y propaganda relacionados con los procesos de revocación de mandato.
+g) Queda prohibido el uso de recursos públicos para la recolección de firmas, así como con fines de promoción y propaganda relacionados con los procesos de revocación de mandato.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2022*
 
@@ -1305,21 +1305,21 @@ Durante el tiempo que comprende el proceso de revocación de mandato, desde la c
 
 Los poderes públicos, los órganos autónomos, las dependencias y entidades de la administración pública y cualquier otro ente de los tres órdenes de gobierno, sólo podrán difundir las campañas de información relativas a los servicios educativos y de salud o las necesarias para la protección civil.
 
-Las autoridades administrativas estatales y municipales, en el ámbito de su competencia, establecerán obligatoriamente audiencias públicas y periódicas para que los ciudadanos del Estado, de manera directa, les planteen asuntos de interés público en los términos que determine la Ley.
+IV. Las autoridades administrativas estatales y municipales, en el ámbito de su competencia, establecerán obligatoriamente audiencias públicas y periódicas para que los ciudadanos del Estado, de manera directa, les planteen asuntos de interés público en los términos que determine la Ley.
 
 La Ley Orgánica del Congreso y su Reglamento Interior definirán procedimientos de audiencia y consulta ciudadana del Poder Legislativo;
 
-Los ayuntamientos y en su caso los consejos municipales están obligados a celebrar sesiones de Cabildo con carácter público, en las que los ciudadanos del municipio podrán expresar su opinión sobre los problemas que observen y apuntar posibles soluciones.
+V. Los ayuntamientos y en su caso los consejos municipales están obligados a celebrar sesiones de Cabildo con carácter público, en las que los ciudadanos del municipio podrán expresar su opinión sobre los problemas que observen y apuntar posibles soluciones.
 
 En dichas sesiones los ciudadanos no tendrán derecho a voto. La Ley determinará la forma y términos en que se lleve a cabo la comparecencia de los ciudadanos;
 
-Los órganos autónomos del Estado deberán contar con consejos consultivos ciudadanos de carácter honorífico. En los mismos términos, los Ayuntamientos y la administración pública estatal podrán constituir consejos consultivos cuando se requiera la colaboración, participación, asesoría especializada, consulta y enlace ciudadano.
+VI. Los órganos autónomos del Estado deberán contar con consejos consultivos ciudadanos de carácter honorífico. En los mismos términos, los Ayuntamientos y la administración pública estatal podrán constituir consejos consultivos cuando se requiera la colaboración, participación, asesoría especializada, consulta y enlace ciudadano.
 
 La ley determinará los casos en los que la integración de un consejo consultivo ciudadano sea obligatoria así como su organización y funcionamiento.
 
 *ADICIONADA, P.O. 13 DE NOVIEMBRE DE 2021*
 
-La planeación participativa es el mecanismo a través del cual la ciudadania se involucra en la creación de los instrumentos de planeación del desarrollo.
+VII. La planeación participativa es el mecanismo a través del cual la ciudadania se involucra en la creación de los instrumentos de planeación del desarrollo.
 
 *[N. DE E. PERTENECE A LA FRACCIÓN VII.]*
 
@@ -1511,33 +1511,33 @@ El Congreso del Estado estará integrado por 25 diputados electos según el prin
 
 *REFORMADA, P.O. 28 DE SEPTIEMBRE DE 2017*
 
-Para obtener el registro de su lista estatal, el partido político que lo solicite, deberá acreditar que participa con candidatos a Diputados de mayoría relativa en por los (sic) menos doce distritos uninominales garantizando la paridad entre mujeres y hombres;
+I. Para obtener el registro de su lista estatal, el partido político que lo solicite, deberá acreditar que participa con candidatos a Diputados de mayoría relativa en por los (sic) menos doce distritos uninominales garantizando la paridad entre mujeres y hombres;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Tendrá derecho a que le sean atribuidos diputados electos según el principio de representación proporcional, todo aquel partido nacional que alcance el tres por ciento de la votación valida emitida. Con excepción de los partidos políticos locales con registro estatal y reconocimiento indígena que alcancen por lo menos el dos por ciento de la votación valida emitida.
+II. Tendrá derecho a que le sean atribuidos diputados electos según el principio de representación proporcional, todo aquel partido nacional que alcance el tres por ciento de la votación valida emitida. Con excepción de los partidos políticos locales con registro estatal y reconocimiento indígena que alcancen por lo menos el dos por ciento de la votación valida emitida.
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-El Partido que cumpla con los supuestos señalados en las fracciones I y II de este artículo, le serán asignados por el principio de representación proporcional, el número de diputados de su lista estatal que corresponda al porcentaje de votos obtenidos, de acuerdo con su votación estatal valida emitida, en la asignación se seguirá el orden que tuviesen las y los candidatos en la lista, bajo el principio de paridad y alternancia de género.
+III. El Partido que cumpla con los supuestos señalados en las fracciones I y II de este artículo, le serán asignados por el principio de representación proporcional, el número de diputados de su lista estatal que corresponda al porcentaje de votos obtenidos, de acuerdo con su votación estatal valida emitida, en la asignación se seguirá el orden que tuviesen las y los candidatos en la lista, bajo el principio de paridad y alternancia de género.
 
 *REFORMADA, P.O. 10 DE FEBRERO DE 1992*
 
-La Ley determinará la fórmula electoral y los procedimientos que se observarán en dicha asignación, en la que se seguirá el orden que tuviesen los candidatos en la lista correspondiente.
+IV. La Ley determinará la fórmula electoral y los procedimientos que se observarán en dicha asignación, en la que se seguirá el orden que tuviesen los candidatos en la lista correspondiente.
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-La legislatura del Estado se integrará por diputados y diputadas electos, según los principios de mayoría relativa y de representación proporcional. En ningún caso, un partido político podrá contar con un número de diputados por ambos principios que representen un porcentaje del total de la legislatura que exceda en ocho puntos su porcentaje de votación valida emitida.
+V. La legislatura del Estado se integrará por diputados y diputadas electos, según los principios de mayoría relativa y de representación proporcional. En ningún caso, un partido político podrá contar con un número de diputados por ambos principios que representen un porcentaje del total de la legislatura que exceda en ocho puntos su porcentaje de votación valida emitida.
 
 Esta base no se aplicará al partido político que por sus triunfos en distritos uninominales obtenga un porcentaje de curules del total de la legislatura, superior a la suma del porcentaje de su votación valida emitida más el ocho por ciento. Asimismo, en la integración de la legislatura, el porcentaje de representación de un partido político no podrá ser menor al porcentaje de votación que hubiere recibido menos ocho puntos porcentuales.
 
 *REFORMADA, P.O. 10 DE FEBRERO DE 1992*
 
-Los Diputados de mayoría relativa y de representación proporcional, como representantes del pueblo tienen la misma categoría e iguales derechos y obligaciones.
+VI. Los Diputados de mayoría relativa y de representación proporcional, como representantes del pueblo tienen la misma categoría e iguales derechos y obligaciones.
 
 *ADICIONADA, P.O. 30 DE JUNIO DE 2015*
 
-Para los procesos electorales que se celebren en la entidad, se estará a la delimitación del Instituto Nacional Electoral en cuanto a los distritos electorales y la división del territorio en secciones electorales, en los términos de la Base V del artículo 41 de la Constitución Política de los Estados Unidos Mexicanos y la legislación aplicable.
+VII. Para los procesos electorales que se celebren en la entidad, se estará a la delimitación del Instituto Nacional Electoral en cuanto a los distritos electorales y la división del territorio en secciones electorales, en los términos de la Base V del artículo 41 de la Constitución Política de los Estados Unidos Mexicanos y la legislación aplicable.
 
 ###### Artículo 34.
 
@@ -1547,35 +1547,35 @@ Para ser diputado propietario o suplente se requiere:
 
 *REFORMADA, P.O. 13 DE MAYO DE 1995*
 
-Ser nativo del Estado de Oaxaca con residencia mínima de un año, o vecino de él con residencia mínima de cinco años inmediatamente anteriores a la fecha de la elección;
+I. Ser nativo del Estado de Oaxaca con residencia mínima de un año, o vecino de él con residencia mínima de cinco años inmediatamente anteriores a la fecha de la elección;
 
 *REFORMADA, P.O. 15 DE ENERO DE 1983*
 
-Tener más de 21 años cumplidos en la fecha de la postulación;
+II. Tener más de 21 años cumplidos en la fecha de la postulación;
 
 *REFORMADA, P.O. 15 DE ENERO DE 1983*
 
-Estar en pleno ejercicio de sus derechos civiles y jurídicos;
+III. Estar en pleno ejercicio de sus derechos civiles y jurídicos;
 
 *REFORMADA, P.O. 15 DE ENERO DE 1983*
 
-No haber tomado participación directa ni indirecta en asonadas, motines o cuartelazos;
+IV. No haber tomado participación directa ni indirecta en asonadas, motines o cuartelazos;
 
 *REFORMADA, P.O. 15 DE ENERO DE 1983*
 
-No haber sido condenado por delitos intencionales; y
+V. No haber sido condenado por delitos intencionales; y
 
 *REFORMADA, P.O. 15 DE ENERO DE 1983*
 
-Tener un modo honesto de vivir.
+VI. Tener un modo honesto de vivir.
 
 *ADICIONADA, P.O. 25 DE SEPTIEMBRE DE 2021*
 
-En caso de ser migrante, acreditar la residencia binacional, en los términos estipulados en la ley.
+VII. En caso de ser migrante, acreditar la residencia binacional, en los términos estipulados en la ley.
 
 *ADICIONADA, P.O. 20 DE FEBRERO DE 2023*
 
-No haber sido condenada o condenado mediante resolución firme por delitos de género; por violencia familiar; por delitos cometidos por razones de género y no estar inscrito como persona deudora alimentaria morosa en cualquier registro oficial a menos que acredite estar al corriente del pago, cancele en su totalidad la deuda o bien, tramite el descuento pertinente ante las instancias que así correspondan, en términos de lo dispuesto en la ley de la materia.
+VIII. No haber sido condenada o condenado mediante resolución firme por delitos de género; por violencia familiar; por delitos cometidos por razones de género y no estar inscrito como persona deudora alimentaria morosa en cualquier registro oficial a menos que acredite estar al corriente del pago, cancele en su totalidad la deuda o bien, tramite el descuento pertinente ante las instancias que así correspondan, en términos de lo dispuesto en la ley de la materia.
 
 *REFORMADO, P.O. 15 DE ENERO DE 1983*
 
@@ -1703,29 +1703,29 @@ Toda resolución de la Legislatura tendrá el carácter de Ley, Decreto, Iniciat
 
 La facultad, atribución y derecho de iniciar leyes y decretos corresponde:
 
-A los Diputados;
+I. A los Diputados;
 
-Al Gobernador del Estado;
+II. Al Gobernador del Estado;
 
 *REFORMADA, P.O. 20 DE SEPTIEMBRE DE 1999*
 
-Al Tribunal Superior de Justicia en todo lo relativo a la Administración de Justicia y Orgánico Judicial;
+III. Al Tribunal Superior de Justicia en todo lo relativo a la Administración de Justicia y Orgánico Judicial;
 
 *ADICIONADA, P.O. 15 DE ABRIL DE 2011*
 
-A los órganos autónomos del Estado, en el ámbito de su competencia;
+IV. A los órganos autónomos del Estado, en el ámbito de su competencia;
 
 *REFORMADA, P.O. 15 DE ABRIL DE 2011*
 
-A los Ayuntamientos;
+V. A los Ayuntamientos;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-A los ciudadanos del Estado; y
+VI. A los ciudadanos del Estado; y
 
 *ADICIONADA, P.O. 30 DE JUNIO DE 2015*
 
-A los pueblos y comunidades indígenas y afromexicanas.
+VII. A los pueblos y comunidades indígenas y afromexicanas.
 
 ###### Artículo 51.
 
@@ -1751,25 +1751,25 @@ En el proceso de elaboración, promulgación y publicación de las leyes o decre
 
 *ADICIONADA, P.O. 15 DE ABRIL DE 2011*
 
-El estudio, dictaminación, discusión y aprobación de una iniciativa se realizará conforme a esta Constitución y la normatividad del Congreso;
+I. El estudio, dictaminación, discusión y aprobación de una iniciativa se realizará conforme a esta Constitución y la normatividad del Congreso;
 
 *REFORMADA, P.O. 15 DE ABRIL DE 2011*
 
-Aprobado un proyecto de ley o decreto, se remitirá al Ejecutivo, quien, si no tuviere observaciones, lo publicará inmediatamente, en el Periódico Oficial del Gobierno del Estado;
+II. Aprobado un proyecto de ley o decreto, se remitirá al Ejecutivo, quien, si no tuviere observaciones, lo publicará inmediatamente, en el Periódico Oficial del Gobierno del Estado;
 
 *REFORMADA, P.O. 15 DE ABRIL DE 2011*
 
-Si las tuviere lo devolverá dentro del término de 15 días. De no hacerlo procederá a la promulgación y publicación inmediatas.
+III. Si las tuviere lo devolverá dentro del término de 15 días. De no hacerlo procederá a la promulgación y publicación inmediatas.
 
-(DEROGADA, P.O. 15 DE ABRIL DE 2011)
-
-*REFORMADA, P.O. 30 DE JUNIO DE 2015*
-
-Los proyectos de leyes o decretos vetados por el Gobernador del Estado serán devueltos con observaciones para ser nuevamente discutidos por el Congreso, el cual tendrá hasta quince días hábiles improrrogables para manifestar su aprobación o rechazo. Si dentro del plazo prescrito se aprueban las partes vetadas, el Ejecutivo procederá a su promulgación y publicación.
+IV. (DEROGADA, P.O. 15 DE ABRIL DE 2011)
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Dentro del plazo citado en la fracción anterior, en tanto el Congreso resuelve la aprobación o rechazo de las observaciones presentadas con el veto, el Ejecutivo deberá promulgar y publicar las partes no vetadas.
+V. Los proyectos de leyes o decretos vetados por el Gobernador del Estado serán devueltos con observaciones para ser nuevamente discutidos por el Congreso, el cual tendrá hasta quince días hábiles improrrogables para manifestar su aprobación o rechazo. Si dentro del plazo prescrito se aprueban las partes vetadas, el Ejecutivo procederá a su promulgación y publicación.
+
+*REFORMADA, P.O. 30 DE JUNIO DE 2015*
+
+VI. Dentro del plazo citado en la fracción anterior, en tanto el Congreso resuelve la aprobación o rechazo de las observaciones presentadas con el veto, el Ejecutivo deberá promulgar y publicar las partes no vetadas.
 
 En caso de que el Congreso del Estado no resuelva en el plazo establecido en la fracción V de este artículo, se tendrán como aprobadas las observaciones que fueron presentadas con el veto por el Ejecutivo, para surtir inmediatamente los efectos conducentes de promulgación y publicación.
 
@@ -1779,7 +1779,7 @@ El Ejecutivo del Estado no podrá vetar las resoluciones del Congreso cuando és
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 12 DE NOVIEMBRE DE 2024*
 
-En caso de que los proyectos de Ley de Ingresos y/o Presupuesto de egresos del Estado no se aprobaron por el congreso a más tardar el 10 de diciembre, o no se hubiese superado el veto del Ejecutivo, se tendrá por extendida la vigencia de la última Ley de Ingresos y Presupuesto de Egresos publicados en el Periódico Oficial del Gobierno del Estado, al Ejercicio Fiscal siguiente.
+VII. En caso de que los proyectos de Ley de Ingresos y/o Presupuesto de egresos del Estado no se aprobaron por el congreso a más tardar el 10 de diciembre, o no se hubiese superado el veto del Ejecutivo, se tendrá por extendida la vigencia de la última Ley de Ingresos y Presupuesto de Egresos publicados en el Periódico Oficial del Gobierno del Estado, al Ejercicio Fiscal siguiente.
 
 *ADICIONADO, P.O. 12 DE NOVIEMBRE DE 2024*
 
@@ -1845,41 +1845,41 @@ Son facultades del Congreso del Estado:
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2019*
 
-Dictar leyes para la administración del Gobierno interior del Estado, en todos los ramos; interpretarlas, aclararlas en el ámbito de sus funciones, reformarlas, derogarlas y abrogarlas, en los que se observarán los mismos trámites establecidos para su formación;
+I. Dictar leyes para la administración del Gobierno interior del Estado, en todos los ramos; interpretarlas, aclararlas en el ámbito de sus funciones, reformarlas, derogarlas y abrogarlas, en los que se observarán los mismos trámites establecidos para su formación;
 
 *REFORMADA, P.O. 29 DE OCTUBRE DE 1990*
 
-Expedir leyes reglamentarias y ejercer las facultades que le otorga la Constitución General de la República;
+II. Expedir leyes reglamentarias y ejercer las facultades que le otorga la Constitución General de la República;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2018*
 
-Autorizar al Gobernador del Estado la firma de convenios, a fin de arreglar y fijar los límites del territorio del Estado y ratificar los mismos mediante el Decreto correspondiente.
+III. Autorizar al Gobernador del Estado la firma de convenios, a fin de arreglar y fijar los límites del territorio del Estado y ratificar los mismos mediante el Decreto correspondiente.
 
 Consecuentemente solicitar la aprobación de la Cámara de Senadores, para los efectos del párrafo primero del artículo 46 de la Constitución Federal y de acuerdo con la Ley respectiva;
 
 *REFORMADA, P.O. 18 DE SEPTIEMBRE DE 2021*
 
-Iniciar leyes y decretos ante el Congreso de la Unión y dictaminar las Minutas Federales para los efectos del artículo 135 de la Constitución Política de los Estados Unidos Mexicanos;
+IV. Iniciar leyes y decretos ante el Congreso de la Unión y dictaminar las Minutas Federales para los efectos del artículo 135 de la Constitución Política de los Estados Unidos Mexicanos;
 
 *REFORMADA, P.O. 29 DE OCTUBRE DE 1990*
 
-Informar al Congreso de la Unión en los casos a que se refiere el inciso tercero de la fracción III del artículo setenta y tres de la Constitución General, y resolver lo conducente sobre la determinación del propio Congreso, de acuerdo con el inciso sexto de la misma fracción;
+V. Informar al Congreso de la Unión en los casos a que se refiere el inciso tercero de la fracción III del artículo setenta y tres de la Constitución General, y resolver lo conducente sobre la determinación del propio Congreso, de acuerdo con el inciso sexto de la misma fracción;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Elegir al Contralor General del Instituto Estatal Electoral y de Participación Ciudadana de Oaxaca;
+VI. Elegir al Contralor General del Instituto Estatal Electoral y de Participación Ciudadana de Oaxaca;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Erigir nuevos Municipios dentro de los ya existentes, siempre que los interesados comprueben debidamente que la nueva institución contará con los elementos suficientes para su sostenimiento, administración y desarrollo, y con una población no menor de quince mil habitantes. En este caso la Legislatura oirá la opinión de los Ayuntamientos interesados;
+VII. Erigir nuevos Municipios dentro de los ya existentes, siempre que los interesados comprueben debidamente que la nueva institución contará con los elementos suficientes para su sostenimiento, administración y desarrollo, y con una población no menor de quince mil habitantes. En este caso la Legislatura oirá la opinión de los Ayuntamientos interesados;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Suprimir Municipios, siempre que sus rentas no alcancen a cubrir sus Presupuestos de Egresos o carezcan de capacidad para manejarse por sí mismos y administrarse a través de sus respectivos Ayuntamientos o cuando los núcleos de población que los integran no lleguen a los 15 mil habitantes;
+VIII. Suprimir Municipios, siempre que sus rentas no alcancen a cubrir sus Presupuestos de Egresos o carezcan de capacidad para manejarse por sí mismos y administrarse a través de sus respectivos Ayuntamientos o cuando los núcleos de población que los integran no lleguen a los 15 mil habitantes;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-La Legislatura Local, por acuerdo de las dos terceras partes de sus integrantes, podrá suspender Ayuntamientos, declarar que estos han desaparecido y suspender o revocar el mandato a alguno de sus miembros por alguna de las causas graves que la ley reglamentaria prevenga, siempre y cuando sus miembros hayan tenido oportunidad suficiente para rendir pruebas y hacer los alegatos que a su juicio convengan.
+IX. La Legislatura Local, por acuerdo de las dos terceras partes de sus integrantes, podrá suspender Ayuntamientos, declarar que estos han desaparecido y suspender o revocar el mandato a alguno de sus miembros por alguna de las causas graves que la ley reglamentaria prevenga, siempre y cuando sus miembros hayan tenido oportunidad suficiente para rendir pruebas y hacer los alegatos que a su juicio convengan.
 
 *REFORMADO, P.O. 12 DE MAYO DE 2017*
 
@@ -1891,59 +1891,59 @@ Los integrantes de los Concejos Municipales se elegirán entre los vecinos y est
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Emitir la Ley Municipal y las bases generales para su reglamentación;
+X. Emitir la Ley Municipal y las bases generales para su reglamentación;
 
 *REFORMADA, P.O. 10 DE NOVIEMBRE DE 2018*
 
-Aprobar los convenios amistosos que celebren los Municipios para fijar sus límites territoriales, de acuerdo con la Ley respectiva.
+XI. Aprobar los convenios amistosos que celebren los Municipios para fijar sus límites territoriales, de acuerdo con la Ley respectiva.
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Resolver en la vía conciliatoria, los conflictos que surjan entre los Municipios entre sí y entre estos y los Poderes Ejecutivo y Judicial del Estado;
+XII. Resolver en la vía conciliatoria, los conflictos que surjan entre los Municipios entre sí y entre estos y los Poderes Ejecutivo y Judicial del Estado;
 
-(DEROGADA, P.O. 12 DE MAYO DE 2017)
-
-*REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
-
-Señalar por una ley general los ingresos que deben constituir la Hacienda Municipal, sin perjuicio de decretar las cuotas y tarifas de impuestos, derechos y contribuciones de mejoras que cada Ayuntamiento proponga de acuerdo con las necesidades locales de sus respectivos Municipios;
+XIII. (DEROGADA, P.O. 12 DE MAYO DE 2017)
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Determinar mediante leyes los casos en que se requiera el acuerdo de las dos terceras partes de los miembros de los Ayuntamientos para dictar resoluciones que afecten el patrimonio inmobiliario municipal o para celebrar actos o convenios que comprometan al Municipio por un plazo mayor al periodo del Ayuntamiento;
+XIV. Señalar por una ley general los ingresos que deben constituir la Hacienda Municipal, sin perjuicio de decretar las cuotas y tarifas de impuestos, derechos y contribuciones de mejoras que cada Ayuntamiento proponga de acuerdo con las necesidades locales de sus respectivos Municipios;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Establecer las normas de aplicación general para celebrar los convenios a que se refiere la fracción III del Artículo 113 de esta Constitución;
+XV. Determinar mediante leyes los casos en que se requiera el acuerdo de las dos terceras partes de los miembros de los Ayuntamientos para dictar resoluciones que afecten el patrimonio inmobiliario municipal o para celebrar actos o convenios que comprometan al Municipio por un plazo mayor al periodo del Ayuntamiento;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Disponer, a través de las leyes correspondientes, el procedimiento y condiciones para que el Gobierno Estatal asuma una función o servicio municipal, cuando al no existir el convenio correspondiente, la Legislatura del Estado considere que el Municipio de que se trate, esté imposibilitado para ejercerlos o prestarlos; en este caso, será necesaria solicitud previa del Ayuntamiento respectivo, aprobada por cuando menos las dos terceras partes de sus integrantes;
+XVI. Establecer las normas de aplicación general para celebrar los convenios a que se refiere la fracción III del Artículo 113 de esta Constitución;
+
+*REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
+
+XVII. Disponer, a través de las leyes correspondientes, el procedimiento y condiciones para que el Gobierno Estatal asuma una función o servicio municipal, cuando al no existir el convenio correspondiente, la Legislatura del Estado considere que el Municipio de que se trate, esté imposibilitado para ejercerlos o prestarlos; en este caso, será necesaria solicitud previa del Ayuntamiento respectivo, aprobada por cuando menos las dos terceras partes de sus integrantes;
 
 *ADICIONADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Determinar mediante leyes las disposiciones aplicables en aquellos Municipios que no cuenten con los bandos o reglamentos correspondientes o usos y costumbres;
+XVIII. Determinar mediante leyes las disposiciones aplicables en aquellos Municipios que no cuenten con los bandos o reglamentos correspondientes o usos y costumbres;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Emitir las normas que establezcan los procedimientos mediante los cuales se resolverán los conflictos que se presenten entre los Municipios y el Gobierno del Estado o entre aquellos, con motivo de los actos derivados de las fracciones XVI y XVII de este Artículo;
+XIX. Emitir las normas que establezcan los procedimientos mediante los cuales se resolverán los conflictos que se presenten entre los Municipios y el Gobierno del Estado o entre aquellos, con motivo de los actos derivados de las fracciones XVI y XVII de este Artículo;
 
 *REFORMADA, P.O. 15 DE ABRIL DE 2011*
 
-Legislar en lo relativo a justicia administrativa, comprendiendo códigos administrativos, de procedimientos y recursos administrativos que resuelvan las controversias que se susciten entre la administración pública estatal o municipal y los particulares, así como las que se susciten entre los municipios entre sí, o entre éstos y las dependencias o entidades de la administración pública estatal, como consecuencia de los convenios que celebren para el ejercicio de funciones, ejecución de obras o prestación de servicios públicos, estableciendo las normas para su organización y funcionamiento, el procedimiento y los recursos contra sus resoluciones; con sujeción a los principios de igualdad, publicidad, audiencia y legalidad;
+XX. Legislar en lo relativo a justicia administrativa, comprendiendo códigos administrativos, de procedimientos y recursos administrativos que resuelvan las controversias que se susciten entre la administración pública estatal o municipal y los particulares, así como las que se susciten entre los municipios entre sí, o entre éstos y las dependencias o entidades de la administración pública estatal, como consecuencia de los convenios que celebren para el ejercicio de funciones, ejecución de obras o prestación de servicios públicos, estableciendo las normas para su organización y funcionamiento, el procedimiento y los recursos contra sus resoluciones; con sujeción a los principios de igualdad, publicidad, audiencia y legalidad;
 
 *REFORMADA, P.O. 12 DE NOVIEMBRE DE 2024*
 
-A iniciativa del Ejecutivo analizar, discutir y decretar anualmente, en primer lugar, la Ley de Ingresos del Estado, imponiendo las contribuciones indispensables, determinando su cuota, duración y modo de recaudarlas, y posteriormente el Presupuesto de Egresos y, en su caso, las reformas legales relativas a las fuentes de ingresos y las relacionadas con la programación, presupuestación y ejercicio del gasto para el Ejercicio Fiscal siguiente.
+XXI. A iniciativa del Ejecutivo analizar, discutir y decretar anualmente, en primer lugar, la Ley de Ingresos del Estado, imponiendo las contribuciones indispensables, determinando su cuota, duración y modo de recaudarlas, y posteriormente el Presupuesto de Egresos y, en su caso, las reformas legales relativas a las fuentes de ingresos y las relacionadas con la programación, presupuestación y ejercicio del gasto para el Ejercicio Fiscal siguiente.
 
 Tratándose del año que corresponda la renovación del titular del Poder Ejecutivo Estatal o Federal, los ordenamientos y las reformas legales relativas a las fuentes de ingresos y las relacionadas con la programación, presupuestación y ejercicio del gasto, citados en el párrafo anterior, se aprobarán a más tardar el treinta de diciembre.
 
 *REFORMADA, P.O. 9 DE FEBRERO DE 2013*
 
-Autorizar al Titular del Poder Ejecutivo, la ejecución de los proyectos de inversión en infraestructura pública o de prestación de servicios públicos, así como las erogaciones plurianuales para el cumplimiento de las obligaciones de pago derivadas de dichos proyectos en los Presupuestos de Egresos del Estado, en términos de lo dispuesto por la Ley reglamentaria. Las erogaciones autorizadas deberán incluirse en los subsecuentes Presupuestos de Egresos durante la vigencia de los contratos correspondientes.
+XXI Bis. Autorizar al Titular del Poder Ejecutivo, la ejecución de los proyectos de inversión en infraestructura pública o de prestación de servicios públicos, así como las erogaciones plurianuales para el cumplimiento de las obligaciones de pago derivadas de dichos proyectos en los Presupuestos de Egresos del Estado, en términos de lo dispuesto por la Ley reglamentaria. Las erogaciones autorizadas deberán incluirse en los subsecuentes Presupuestos de Egresos durante la vigencia de los contratos correspondientes.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 15 DE DICIEMBRE DE 2022*
 
-Revisar, fiscalizar y dictaminar las Cuentas Públicas de los entes fiscalizables del año anterior, con el apoyo de la Auditoría Superior de Fiscalización del Estado de Oaxaca, de conformidad con lo establecido en las leyes aplicables, con el objeto de evaluar los resultados de su gestión financiera, comprobar si se ha ajustado a los criterios señalados por el presupuesto y verificar el cumplimiento de los objetivos contenidos en los programas.
+XXII. Revisar, fiscalizar y dictaminar las Cuentas Públicas de los entes fiscalizables del año anterior, con el apoyo de la Auditoría Superior de Fiscalización del Estado de Oaxaca, de conformidad con lo establecido en las leyes aplicables, con el objeto de evaluar los resultados de su gestión financiera, comprobar si se ha ajustado a los criterios señalados por el presupuesto y verificar el cumplimiento de los objetivos contenidos en los programas.
 
 *ADICIONADO, P.O. 15 DE DICIEMBRE DE 2022*
 
@@ -1987,15 +1987,15 @@ En caso de ser necesario, para la dictaminación de los Informes de Resultados c
 
 *REFORMADA, P.O. 15 DE DICIEMBRE DE 2022*
 
-Coordinar y evaluar, sin perjuicio de la autonomía técnica y de gestión, el desempeño en las acciones y funciones de la Auditoría Superior de Fiscalización del Estado de Oaxaca, en términos de la ley respectiva;
+XXIII. Coordinar y evaluar, sin perjuicio de la autonomía técnica y de gestión, el desempeño en las acciones y funciones de la Auditoría Superior de Fiscalización del Estado de Oaxaca, en términos de la ley respectiva;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Legislar acerca de la administración, conservación y enajenación de los bienes del Estado, y de la inversión de los capitales que a éste pertenezcan;
+XXIV. Legislar acerca de la administración, conservación y enajenación de los bienes del Estado, y de la inversión de los capitales que a éste pertenezcan;
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2016*
 
-Autorizar por el voto de las dos terceras partes de sus miembros presentes, los montos máximos para contraer financiamiento u obligaciones cuando se destinen a inversiones público productivas, mismas que deberán realizarse bajo las mejores condiciones de mercado, previo análisis de su destino, capacidad de pago y, en su caso, el otorgamiento de garantía o el establecimiento de la fuente de pago.
+XXV. Autorizar por el voto de las dos terceras partes de sus miembros presentes, los montos máximos para contraer financiamiento u obligaciones cuando se destinen a inversiones público productivas, mismas que deberán realizarse bajo las mejores condiciones de mercado, previo análisis de su destino, capacidad de pago y, en su caso, el otorgamiento de garantía o el establecimiento de la fuente de pago.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2015*
 
@@ -2007,219 +2007,219 @@ En ningún caso podrán destinarse empréstitos para cubrir gasto corriente.
 
 *ADICIONADA [N. DE E. REFORMADA], P.O. 9 DE FEBRERO DE 2013*
 
-Dictar las disposiciones necesarias para liquidar y amortizar las deudas que tuviere el Estado;
+XXVI. Dictar las disposiciones necesarias para liquidar y amortizar las deudas que tuviere el Estado;
 
 Aprobar al Titular del Poder Ejecutivo y a los Ayuntamientos la afectación, como fuente o garantía de pago, de los ingresos que les correspondan y sean susceptibles de afectación conforme a la legislación aplicable, o en su caso, de los derechos al cobro de los mismos, respecto al cumplimiento de todo tipo de obligaciones que deriven de procesos de bursatilización, deuda pública o de proyectos de asociación pública privada, que contrate el estado o en su caso los municipios, no podrán destinar más de lo que establezcan las leyes respectivas. Así mismo autorizar la desafectación de esos ingresos en términos de la legislación aplicable.
 
 *REFORMADA, P.O. 14 DE MARZO DE 2025*
 
-Expedir el Decreto correspondiente para que el Instituto Estatal Electoral y de Participación Ciudadana de Oaxaca, convoque a elecciones de Gobernador o Gobernadora, Diputados y Diputadas y Ayuntamientos; así como de Magistradas y Magistrados del Tribunal Superior de Justicia y del Tribunal de Disciplina Judicial; Juezas y Jueces de primera instancia del Poder Judicial; de acuerdo a las disposiciones o períodos constitucionales o cuando por cualquier causa hubiere falta absoluta de estos servidores públicos;
+XXVII. Expedir el Decreto correspondiente para que el Instituto Estatal Electoral y de Participación Ciudadana de Oaxaca, convoque a elecciones de Gobernador o Gobernadora, Diputados y Diputadas y Ayuntamientos; así como de Magistradas y Magistrados del Tribunal Superior de Justicia y del Tribunal de Disciplina Judicial; Juezas y Jueces de primera instancia del Poder Judicial; de acuerdo a las disposiciones o períodos constitucionales o cuando por cualquier causa hubiere falta absoluta de estos servidores públicos;
 
 *ADICIONADA, P.O. 15 DE ABRIL DE 2011*
 
-Formular la solicitud ante el Instituto Estatal Electoral y de Participación Ciudadana para la realización del plebiscito;
+XXVII Bis. Formular la solicitud ante el Instituto Estatal Electoral y de Participación Ciudadana para la realización del plebiscito;
 
 *REFORMADA, P.O. 14 DE MARZO DE 2025*
 
-Autorizar o negar las solicitudes de licencia o renuncia de las personas servidoras públicas del Poder Judicial del Estado conforme al Artículo 104 de esta Constitución y en los términos que establezcan las leyes;
+XXVIII. Autorizar o negar las solicitudes de licencia o renuncia de las personas servidoras públicas del Poder Judicial del Estado conforme al Artículo 104 de esta Constitución y en los términos que establezcan las leyes;
 
 *REFORMADA, P.O. 10 DE SEPTIEMBRE DE 2024*
 
-Ratificar las designaciones de los Magistrados del Tribunal de Justicia Administrativa y Combate a la Corrupción del Estado de Oaxaca, de conformidad con lo establecido por el artículo 114 QUINQUIES de esta Constitución.
+XXVIII Bis. Ratificar las designaciones de los Magistrados del Tribunal de Justicia Administrativa y Combate a la Corrupción del Estado de Oaxaca, de conformidad con lo establecido por el artículo 114 QUINQUIES de esta Constitución.
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Elegir al Gobernador sustituto o interino en los casos determinados por esta Constitución;
+XXIX. Elegir al Gobernador sustituto o interino en los casos determinados por esta Constitución;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Recibir la protesta de los Diputados, Gobernador y de los demás servidores públicos que ella elija o nombre;
+XXX. Recibir la protesta de los Diputados, Gobernador y de los demás servidores públicos que ella elija o nombre;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Conceder licencias a sus propios miembros, al Gobernador y a los demás servidores públicos que ella elija o nombre;
+XXXI. Conceder licencias a sus propios miembros, al Gobernador y a los demás servidores públicos que ella elija o nombre;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Resolver sobre las renuncias de sus propios miembros, del Gobernador y a los demás servidores públicos que ella elija o nombre;
+XXXII. Resolver sobre las renuncias de sus propios miembros, del Gobernador y a los demás servidores públicos que ella elija o nombre;
 
 *REFORMADA, P.O. 3 DE MAYO DE 2017*
 
-Elegir al Fiscal General del Estado de Oaxaca, al Fiscal Especializado en Delitos Electorales y al Fiscal Especial en Materia de Combate a la Corrupción.
+XXXIII. Elegir al Fiscal General del Estado de Oaxaca, al Fiscal Especializado en Delitos Electorales y al Fiscal Especial en Materia de Combate a la Corrupción.
 
 *REFORMADA [N. DE E. ADICIONADA, P.O. 30 DE NOVIEMBRE DE 2017*
 
-Ratificar los nombramientos que el Gobernador del Estado haga de los Secretarios de Despacho en caso de que se opte por un gobierno de coalición;
+XXXIV. Ratificar los nombramientos que el Gobernador del Estado haga de los Secretarios de Despacho en caso de que se opte por un gobierno de coalición;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Llamar a los Diputados suplentes conforme a las prevenciones relativas de esta Constitución;
+XXXV. Llamar a los Diputados suplentes conforme a las prevenciones relativas de esta Constitución;
 
 *REFORMADA, P.O. 15 DE DICIEMBRE DE 2022*
 
-Elegir y remover a la persona Titular de la Auditoría Superior de Fiscalización del Estado de Oaxaca;
+XXXVI. Elegir y remover a la persona Titular de la Auditoría Superior de Fiscalización del Estado de Oaxaca;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Cambiar la sede de los Poderes del Estado;
+XXXVII. Cambiar la sede de los Poderes del Estado;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Crear y suprimir, con las limitaciones que establezcan las leyes, empleos públicos del Estado, y señalar, aumentar o disminuir sus dotaciones;
+XXXVIII. Crear y suprimir, con las limitaciones que establezcan las leyes, empleos públicos del Estado, y señalar, aumentar o disminuir sus dotaciones;
 
 *REFORMADA, P.O. 15 DE NOVIEMBRE DE 2008*
 
-Legislar en los ramos de educación, cultura y salubridad pública;
+XXXIX. Legislar en los ramos de educación, cultura y salubridad pública;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Expedir leyes sobre vías de comunicación, aprovechamiento de las aguas y bosques que no sean de jurisdicción federal;
+XL. Expedir leyes sobre vías de comunicación, aprovechamiento de las aguas y bosques que no sean de jurisdicción federal;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Expedir leyes que establezcan la concurrencia del Gobierno del Estado y de los Municipios en el ámbito de sus respectivas competencias, en materia de protección, perduración, aprovechamiento y restauración del patrimonio natural de la entidad;
+XLI. Expedir leyes que establezcan la concurrencia del Gobierno del Estado y de los Municipios en el ámbito de sus respectivas competencias, en materia de protección, perduración, aprovechamiento y restauración del patrimonio natural de la entidad;
 
 *ADICIONADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Autorizar la formación de asociaciones o sociedades cooperativas de productores para que vendan directamente en los mercados extranjeros los productos naturales o industriales de determinada región del Estado siempre que no se trate de artículos de primera necesidad; y para derogar dichas autorizaciones cuando las necesidades públicas así lo exijan;
+XLII. Autorizar la formación de asociaciones o sociedades cooperativas de productores para que vendan directamente en los mercados extranjeros los productos naturales o industriales de determinada región del Estado siempre que no se trate de artículos de primera necesidad; y para derogar dichas autorizaciones cuando las necesidades públicas así lo exijan;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Expedir leyes encaminadas a combatir el alcoholismo y el abuso de las drogas denominadas heroicas;
+XLIII. Expedir leyes encaminadas a combatir el alcoholismo y el abuso de las drogas denominadas heroicas;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Expedir las leyes que regulen las relaciones de trabajo entre el Estado y sus trabajadores, así como las de los Ayuntamientos del mismo Estado con sus respectivos trabajadores, con base en lo dispuesto en los artículos 115 y 116 de la Constitución Política de los Estados Unidos Mexicanos y sus disposiciones reglamentarias;
+XLIV. Expedir las leyes que regulen las relaciones de trabajo entre el Estado y sus trabajadores, así como las de los Ayuntamientos del mismo Estado con sus respectivos trabajadores, con base en lo dispuesto en los artículos 115 y 116 de la Constitución Política de los Estados Unidos Mexicanos y sus disposiciones reglamentarias;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Conceder premios y recompensas por servicios eminentes prestados a la humanidad, a la Patria o al Estado;
+XLV. Conceder premios y recompensas por servicios eminentes prestados a la humanidad, a la Patria o al Estado;
 
-(DEROGADA, P.O. 11 DE AGOSTO DE 2017)
+XLVI. (DEROGADA, P.O. 11 DE AGOSTO DE 2017)
 
 *ADICIONADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Ejercer las facultades que le otorga la Constitución de la República en relación a la Guardia Nacional;
+XLVII. Ejercer las facultades que le otorga la Constitución de la República en relación a la Guardia Nacional;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Establecer tropas permanentes dentro del territorio del Estado; imponer derechos de tonelaje o de importación y exportación marítima, previo consentimiento del Congreso de la Unión;
+XLVIII. Establecer tropas permanentes dentro del territorio del Estado; imponer derechos de tonelaje o de importación y exportación marítima, previo consentimiento del Congreso de la Unión;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Excitar a los Poderes de la Unión a que presten protección al Estado en los casos señalados en el Artículo 119 de la Constitución Federal, aún en el caso de que los perturbadores del orden interior del Estado declaren que su acción no va en contra del Gobierno Federal;
+XLIX. Excitar a los Poderes de la Unión a que presten protección al Estado en los casos señalados en el Artículo 119 de la Constitución Federal, aún en el caso de que los perturbadores del orden interior del Estado declaren que su acción no va en contra del Gobierno Federal;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Cumplir con las obligaciones legislativas que le impone la Constitución Federal y las que le impongan las leyes generales;
+L. Cumplir con las obligaciones legislativas que le impone la Constitución Federal y las que le impongan las leyes generales;
 
 *REFORMADA, P.O. 12 DE MAYO DE 2017*
 
-Requerir la comparecencia de los secretario (sic) de despacho del Gobierno del Estado, Consejero Jurídico, Fiscal General del Estado de Oaxaca, titulares de los órganos constitucionales autónomos, directores o administradores de las dependencias y entidades de la Administración Pública Estatal, concejos municipales y comisionados municipales que se consideren pertinente (sic), para que informen cuando se discuta o estudie un asunto relativo a su ramo o actividades, así como, para que respondan a preguntas que se les formulen;
+LI. Requerir la comparecencia de los secretario (sic) de despacho del Gobierno del Estado, Consejero Jurídico, Fiscal General del Estado de Oaxaca, titulares de los órganos constitucionales autónomos, directores o administradores de las dependencias y entidades de la Administración Pública Estatal, concejos municipales y comisionados municipales que se consideren pertinente (sic), para que informen cuando se discuta o estudie un asunto relativo a su ramo o actividades, así como, para que respondan a preguntas que se les formulen;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Expedir todas las leyes orgánicas que se deriven de los artículos 27 y 123 de la Constitución Federal;
+LII. Expedir todas las leyes orgánicas que se deriven de los artículos 27 y 123 de la Constitución Federal;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Legislar sobre todos los servicios públicos, oficiales y particulares dentro del Estado;
+LIII. Legislar sobre todos los servicios públicos, oficiales y particulares dentro del Estado;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Determinar las características y el uso del escudo estatal;
+LIV. Determinar las características y el uso del escudo estatal;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Legislar sobre todo aquello que la Constitución General y la particular del Estado, no someten expresamente a las facultades de cualquier otro poder;
+LV. Legislar sobre todo aquello que la Constitución General y la particular del Estado, no someten expresamente a las facultades de cualquier otro poder;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Elegir la Diputación Permanente;
+LVI. Elegir la Diputación Permanente;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Expedir su Ley Orgánica y el reglamento interior;
+LVII. Expedir su Ley Orgánica y el reglamento interior;
 
 *REFORMADA, P.O. 18 DE ABRIL DE 2008*
 
-Expedir la Ley de Fiscalización Superior del Estado de Oaxaca;
+LVIII. Expedir la Ley de Fiscalización Superior del Estado de Oaxaca;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Autorizar al Gobernador para celebrar convenio con la Federación;
+LIX. Autorizar al Gobernador para celebrar convenio con la Federación;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Autorizar al Gobernador para que enajene, traspase, hipoteque, grave o ejerza cualquier otro acto de dominio sobre bienes muebles o inmuebles pertenecientes al Estado cuando su valor sea superior a 6,300 salarios mínimos diarios, previo avalúo de la Secretaría de Finanzas. El Gobernador dará cuenta al Congreso del Estado del uso que hiciere de esta facultad;
+LX. Autorizar al Gobernador para que enajene, traspase, hipoteque, grave o ejerza cualquier otro acto de dominio sobre bienes muebles o inmuebles pertenecientes al Estado cuando su valor sea superior a 6,300 salarios mínimos diarios, previo avalúo de la Secretaría de Finanzas. El Gobernador dará cuenta al Congreso del Estado del uso que hiciere de esta facultad;
 
 *REFORMADA, P.O. 21 DE MARZO DE 2026*
 
-Legislar sobre seguridad social, protección al medio ambiente, preservación y restauración del equilibrio ecológico y protección de los animales, procurando la superación del nivel de vida de la población y mejoramiento de la salud pública;
+LXI. Legislar sobre seguridad social, protección al medio ambiente, preservación y restauración del equilibrio ecológico y protección de los animales, procurando la superación del nivel de vida de la población y mejoramiento de la salud pública;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Legislar en materia de seguridad pública, en los términos del Artículo 21 de la Constitución General de la República, así como en materia de protección civil;
+LXII. Legislar en materia de seguridad pública, en los términos del Artículo 21 de la Constitución General de la República, así como en materia de protección civil;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 20 DE MARZO DE 2004*
 
-Legislar en materia de turismo en los términos de la fracción XXIX-K del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos y leyes de carácter federal;
+LXIII. Legislar en materia de turismo en los términos de la fracción XXIX-K del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos y leyes de carácter federal;
 
 *REFORMADA, P.O. 20 DE MARZO DE 2004*
 
-Decretar amnistías cuando se trate de delitos de la competencia de los tribunales del Estado;
+LXIV. Decretar amnistías cuando se trate de delitos de la competencia de los tribunales del Estado;
 
 *REFORMADA, P.O. 6 DE ABRIL DE 2019*
 
-Autorizar y en su caso solicitar que se modifique el Plan Estatal de Desarrollo;
+LXV. Autorizar y en su caso solicitar que se modifique el Plan Estatal de Desarrollo;
 
 *REFORMADA, P.O. 15 DE ABRIL DE 2011*
 
-Recibir los informes que anualmente presenten los órganos autónomos ante el pleno, y a través de las comisiones respectivas, discutirlos y dictaminarlos;
+LXVI. Recibir los informes que anualmente presenten los órganos autónomos ante el pleno, y a través de las comisiones respectivas, discutirlos y dictaminarlos;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Expedir la convocatoria para la integración de los órganos establecidos en los artículos 65 Bis y 114 de conformidad con la legislación aplicable;
+LXVII. Expedir la convocatoria para la integración de los órganos establecidos en los artículos 65 Bis y 114 de conformidad con la legislación aplicable;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Aprobar, mediante el voto de la mayoría de los diputados presentes, el convenio y el programa de gobierno de coalición que, en su caso, celebre el Gobernador con uno o varios partidos políticos representados en el Congreso del Estado;
+LXVIII. Aprobar, mediante el voto de la mayoría de los diputados presentes, el convenio y el programa de gobierno de coalición que, en su caso, celebre el Gobernador con uno o varios partidos políticos representados en el Congreso del Estado;
 
 *REFORMADA, P.O. 1 DE JUNIO DE 2021*
 
-Expedir la Ley del Sistema Estatal de Combate a la Corrupción del Estado de Oaxaca.
+LXIX. Expedir la Ley del Sistema Estatal de Combate a la Corrupción del Estado de Oaxaca.
 
 *REFORMADA, P.O. 1 DE AGOSTO DE 2025*
 
-Elegir al titular del Centro de Conciliación Laboral del Estado de Oaxaca, conforme al artículo 21 Bis de esta Constitución.
+LXX. Elegir al titular del Centro de Conciliación Laboral del Estado de Oaxaca, conforme al artículo 21 Bis de esta Constitución.
 
 *ADICIONADA, P.O. 30 DE JUNIO DE 2015*
 
-Realizar consultas a los pueblos y comunidades indígenas y afromexicanas, garantizando el principio de consentimiento libre, previo e informado, antes de adoptar medidas legislativas y de otra índole, que les afecten o sean susceptibles de afectarles, en términos del artículo 2 de la Constitución Política de los Estados Unidos Mexicanos;
+LXXI. Realizar consultas a los pueblos y comunidades indígenas y afromexicanas, garantizando el principio de consentimiento libre, previo e informado, antes de adoptar medidas legislativas y de otra índole, que les afecten o sean susceptibles de afectarles, en términos del artículo 2 de la Constitución Política de los Estados Unidos Mexicanos;
 
 *ADICIONADA, P.O. 30 DE JUNIO DE 2015*
 
-Legislar en materia indígena.
+LXXII. Legislar en materia indígena.
 
 *REFORMADA, P.O. 23 DE MARZO DE 2018*
 
-Legislar en materia de responsabilidades de los servidores públicos del Estado y Municipios;
+LXXIII. Legislar en materia de responsabilidades de los servidores públicos del Estado y Municipios;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 23 DE MARZO DE 2018*
 
-Expedir leyes que establezcan la concurrencia del Gobierno del Estado y de los Municipios, en el ámbito de sus competencias, en materia de alimentación; y
+LXXIV. Expedir leyes que establezcan la concurrencia del Gobierno del Estado y de los Municipios, en el ámbito de sus competencias, en materia de alimentación; y
 
 *REFORMADA, P.O. 25 DE JULIO DE 2020*
 
-Designar por el voto de las dos terceras partes de sus miembros a los Titulares de Órganos de Control Interno de los Órganos Autónomos reconocidos en esta Constitución que ejerzan recursos del Presupuesto de Egresos del Estado.
+LXXV. Designar por el voto de las dos terceras partes de sus miembros a los Titulares de Órganos de Control Interno de los Órganos Autónomos reconocidos en esta Constitución que ejerzan recursos del Presupuesto de Egresos del Estado.
 
 *ADICIONADA, P.O. 6 DE AGOSTO DE 2022*
 
-Emitir declaratorias de patrimonio del Estado de Oaxaca en materia de cultura, gastronomía, medio ambiente y lingüística.
+LXXVI. Emitir declaratorias de patrimonio del Estado de Oaxaca en materia de cultura, gastronomía, medio ambiente y lingüística.
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 10 DE NOVIEMBRE DE 2018*
 
-Todas aquellas que deriven a su favor de la Constitución Política de los Estados Unidos Mexicanos, los tratados internacionales, las leyes federales, esta Constitución Política y las que sean necesarias para hacer efectivas sus facultades y atribuciones.
+LXXVII. Todas aquellas que deriven a su favor de la Constitución Política de los Estados Unidos Mexicanos, los tratados internacionales, las leyes federales, esta Constitución Política y las que sean necesarias para hacer efectivas sus facultades y atribuciones.
 
 ###### Artículo 60.
 
@@ -2263,39 +2263,39 @@ Son atribuciones de la Diputación Permanente:
 
 *REFORMADA, P.O. 8 DE AGOSTO DE 1998*
 
-Acordar por propia iniciativa o a petición del ejecutivo, la convocación de la Legislatura a periodo extraordinario de sesiones.
+I. Acordar por propia iniciativa o a petición del ejecutivo, la convocación de la Legislatura a periodo extraordinario de sesiones.
 
-Ampliar por una sola vez el número de asuntos contenidos en la convocatoria, a petición de quien haya solicitado el período extraordinario de sesiones.
+II. Ampliar por una sola vez el número de asuntos contenidos en la convocatoria, a petición de quien haya solicitado el período extraordinario de sesiones.
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Publicar la convocatoria y su ampliación por medio de su presidente siempre que después de tres días de comunicada al Ejecutivo, éste no le hubiere dado la debida publicidad;
+III. Publicar la convocatoria y su ampliación por medio de su presidente siempre que después de tres días de comunicada al Ejecutivo, éste no le hubiere dado la debida publicidad;
 
 *REFORMADA, P.O. 18 DE NOVIEMBRE DE 1985*
 
-Recibir la protesta de ley de los Servidores Públicos que deban otorgarla ante la Legislatura, durante los recesos de ésta.
+IV. Recibir la protesta de ley de los Servidores Públicos que deban otorgarla ante la Legislatura, durante los recesos de ésta.
 
 *REFORMADA, P.O. 18 DE NOVIEMBRE DE 1985*
 
-Conceder Licencias a los mismos Servidores Públicos a que se refiere la fracción anterior, hasta por el tiempo que dure el receso.
+V. Conceder Licencias a los mismos Servidores Públicos a que se refiere la fracción anterior, hasta por el tiempo que dure el receso.
 
 *REFORMADA, P.O. 8 DE AGOSTO DE 1998*
 
-Resolver todas las renuncias que por causa de urgencia presenten los funcionarios que deban hacerlo ante la Legislatura, en los recesos de ésta.
+VI. Resolver todas las renuncias que por causa de urgencia presenten los funcionarios que deban hacerlo ante la Legislatura, en los recesos de ésta.
 
 *REFORMADA, P.O. 18 DE NOVIEMBRE DE 1985*
 
-Nombrar provisionalmente a los sustitutos de los Servidores Públicos cuyas renuncias hubiere aceptado.
+VII. Nombrar provisionalmente a los sustitutos de los Servidores Públicos cuyas renuncias hubiere aceptado.
 
 *ADICIONADA, P.O. 30 DE JUNIO DE 2015*
 
-Convocar de inmediato al Pleno del Congreso, a un periodo extraordinario de sesión para la elección o formulación de objeción a la remoción del Fiscal General del Estado de Oaxaca;
+VIII. Convocar de inmediato al Pleno del Congreso, a un periodo extraordinario de sesión para la elección o formulación de objeción a la remoción del Fiscal General del Estado de Oaxaca;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Calificar las excusas que presente el Fiscal General del Estado de Oaxaca para intervenir en determinado negocio.
+IX. Calificar las excusas que presente el Fiscal General del Estado de Oaxaca para intervenir en determinado negocio.
 
-Dictaminar sobre todos los asuntos que queden sin resolución, a efecto de que sigan tramitándose en el período ordinario siguiente.
+X. Dictaminar sobre todos los asuntos que queden sin resolución, a efecto de que sigan tramitándose en el período ordinario siguiente.
 
 ##### Sección SEXTA · De la Auditoría Superior de Fiscalización del Estado de Oaxaca
 
@@ -2339,7 +2339,7 @@ Sin perjuicio de lo anterior, la Auditoría Superior de Fiscalización del Estad
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 15 DE DICIEMBRE DE 2022*
 
-Revisar y fiscalizar en forma posterior, salvo las excepciones establecidas en este artículo, los ingresos, egresos, la deuda pública, el manejo, la custodia, la administración y la aplicación de fondos y recursos públicos y, en general la gestión financiera y las Cuentas Públicas de las entidades fiscalizables a que se hace referencia en el primer párrafo de este artículo, de conformidad con los procedimientos establecidos en las leyes y sin perjuicio de la competencia de otras autoridades y de los derechos de los usuarios del sistema financiero; así como el cumplimiento de los objetivos contenidos en sus programas en la forma y términos que disponga la ley reglamentaria. Quedando facultada la Auditoría Superior de Fiscalización del Estado de Oaxaca, para solicitar y revisar, de manera casuística y concreta, información de ejercicios anteriores al de la Cuenta Pública en revisión, sin que por este motivo se entienda, para todos los efectos legales, abierta nuevamente la Cuenta Pública del ejercicio al que pertenece la información solicitada, exclusivamente cuando el programa, proyecto o la erogación, contenidos en el presupuesto en revisión abarque para su ejecución y pagos diversos ejercicios fiscales o se trate de revisiones sobre el cumplimiento de los objetivos de los programas. Las observaciones y recomendaciones que, respectivamente, la Auditoria Superior de Fiscalización del Estado de Oaxaca emita, sólo podrán referirse al ejercicio de los recursos públicos de la Cuenta Pública en revisión.
+I. Revisar y fiscalizar en forma posterior, salvo las excepciones establecidas en este artículo, los ingresos, egresos, la deuda pública, el manejo, la custodia, la administración y la aplicación de fondos y recursos públicos y, en general la gestión financiera y las Cuentas Públicas de las entidades fiscalizables a que se hace referencia en el primer párrafo de este artículo, de conformidad con los procedimientos establecidos en las leyes y sin perjuicio de la competencia de otras autoridades y de los derechos de los usuarios del sistema financiero; así como el cumplimiento de los objetivos contenidos en sus programas en la forma y términos que disponga la ley reglamentaria. Quedando facultada la Auditoría Superior de Fiscalización del Estado de Oaxaca, para solicitar y revisar, de manera casuística y concreta, información de ejercicios anteriores al de la Cuenta Pública en revisión, sin que por este motivo se entienda, para todos los efectos legales, abierta nuevamente la Cuenta Pública del ejercicio al que pertenece la información solicitada, exclusivamente cuando el programa, proyecto o la erogación, contenidos en el presupuesto en revisión abarque para su ejecución y pagos diversos ejercicios fiscales o se trate de revisiones sobre el cumplimiento de los objetivos de los programas. Las observaciones y recomendaciones que, respectivamente, la Auditoria Superior de Fiscalización del Estado de Oaxaca emita, sólo podrán referirse al ejercicio de los recursos públicos de la Cuenta Pública en revisión.
 
 *ADICIONADO, P.O. 15 DE DICIEMBRE DE 2022*
 
@@ -2367,31 +2367,31 @@ El hecho de no presentar las cuentas públicas, no impide el ejercicio de las at
 
 *REFORMADA, P.O. 21 DE SEPTIEMBRE DE 2017*
 
-Fiscalizar los recursos provenientes de las aportaciones que en términos de la Constitución Política de los Estados Unidos Mexicanos y de los Convenios de Coordinación Fiscal, administren y ejerzan los entes públicos fiscalizables mencionados en la fracción anterior, conforme a lo establecido en la ley;
+II. Fiscalizar los recursos provenientes de las aportaciones que en términos de la Constitución Política de los Estados Unidos Mexicanos y de los Convenios de Coordinación Fiscal, administren y ejerzan los entes públicos fiscalizables mencionados en la fracción anterior, conforme a lo establecido en la ley;
 
 *REFORMADA, P.O. 21 DE SEPTIEMBRE DE 2017*
 
-Investigar los actos u omisiones que impliquen alguna irregularidad o conducta ilícita en el ingreso, egreso, manejo, custodia y aplicación de fondos y recursos estatales y federales; así como efectuar visitas domiciliarias, con el único objeto de exigir la exhibición de libros, papeles o archivos indispensables, sujetándose a las leyes y a las formalidades establecidas para los cateos;
+III. Investigar los actos u omisiones que impliquen alguna irregularidad o conducta ilícita en el ingreso, egreso, manejo, custodia y aplicación de fondos y recursos estatales y federales; así como efectuar visitas domiciliarias, con el único objeto de exigir la exhibición de libros, papeles o archivos indispensables, sujetándose a las leyes y a las formalidades establecidas para los cateos;
 
 *REFORMADA, P.O. 22 DE JULIO DE 2023*
 
-Ejercer las facultades y atribuciones que le otorguen otras leyes generales y locales en materia de Contabilidad Gubernamental, Combate a la Corrupción y Responsabilidades Administrativas. Además, si derivado de sus investigaciones, en caso de que existan elementos de presunción de violaciones a la ley, promover los procedimientos de responsabilidades que sean procedentes ante el Tribunal de Justicia Administrativa y Combate a la Corrupción del Estado de Oaxaca.
+IV. Ejercer las facultades y atribuciones que le otorguen otras leyes generales y locales en materia de Contabilidad Gubernamental, Combate a la Corrupción y Responsabilidades Administrativas. Además, si derivado de sus investigaciones, en caso de que existan elementos de presunción de violaciones a la ley, promover los procedimientos de responsabilidades que sean procedentes ante el Tribunal de Justicia Administrativa y Combate a la Corrupción del Estado de Oaxaca.
 
 *REFORMADA, P.O. 21 DE SEPTIEMBRE DE 2017*
 
-Entregar al Congreso del Estado, los informes de resultados de la revisión de la Cuenta Pública de los poderes del Estado, órganos autónomos y municipios, así como de la revisión y fiscalización practicada a los informes periódicos que le presenten los entes fiscalizables del Estado, en los plazos y con las modalidades que la ley señale;
+V. Entregar al Congreso del Estado, los informes de resultados de la revisión de la Cuenta Pública de los poderes del Estado, órganos autónomos y municipios, así como de la revisión y fiscalización practicada a los informes periódicos que le presenten los entes fiscalizables del Estado, en los plazos y con las modalidades que la ley señale;
 
 *REFORMADA, P.O. 15 DE DICIEMBRE DE 2022*
 
-Presentar a través de la Comisión Permanente que corresponda a sus funciones o denominación, las iniciativas de leyes en las materias de su competencia;
+VI. Presentar a través de la Comisión Permanente que corresponda a sus funciones o denominación, las iniciativas de leyes en las materias de su competencia;
 
 *REFORMADA, P.O. 21 DE SEPTIEMBRE DE 2017*
 
-Fiscalizar las acciones del Estado y Municipios, en materia de deuda pública.
+VII. Fiscalizar las acciones del Estado y Municipios, en materia de deuda pública.
 
 *ADICIONADA, P.O. 15 DE DICIEMBRE DE 2022*
 
-La Auditoría Superior de Fiscalización del Estado de Oaxaca, impondrá las sanciones administrativas que la Ley establezca y, en su caso, promoverá las acciones y ejecutará los procedimientos legales correspondientes, para hacer efectivo su cobro a las entidades fiscalizables, en términos del Código Fiscal del Estado y de las demás disposiciones que resulten aplicables;
+VIII. La Auditoría Superior de Fiscalización del Estado de Oaxaca, impondrá las sanciones administrativas que la Ley establezca y, en su caso, promoverá las acciones y ejecutará los procedimientos legales correspondientes, para hacer efectivo su cobro a las entidades fiscalizables, en términos del Código Fiscal del Estado y de las demás disposiciones que resulten aplicables;
 
 *REFORMADO, P.O. 15 DE DICIEMBRE DE 2022*
 
@@ -2435,17 +2435,17 @@ Para ser Gobernadora o Gobernador del Estado, se requiere:
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Ser mexicana o mexicano por nacimiento y nativa o nativo del Estado O VECINO CON RESIDENCIA EFECTIVA NO MENOR DE TRES AÑOS INMEDIATAMENTE ANTERIORES AL DÍA DE LOS COMICIOS.
+I. Ser mexicana o mexicano por nacimiento y nativa o nativo del Estado O VECINO CON RESIDENCIA EFECTIVA NO MENOR DE TRES AÑOS INMEDIATAMENTE ANTERIORES AL DÍA DE LOS COMICIOS.
 
 La vecindad no se pierde por ausencia en el desempeño de cargo público de elección popular o de otros cargos públicos.
 
 *REFORMADA, P.O. 1 DE NOVIEMBRE DE 2008*
 
-Tener treinta años cumplidos el día de la elección;
+II. Tener treinta años cumplidos el día de la elección;
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2015*
 
-No ser Presidenta o Presidente de la República, Secretaria o Secretario Estatal o Federal, Magistrada o Magistrado del Tribunal Superior de Justicia del Estado y Tribunales Especializados, integrantes del máximo órgano de dirección en los Órganos Constitucionales Autónomos o Fiscal General o Especial del Estado, ni Directora o Director de organismo descentralizado, empresa de participación estatal o fideicomiso público, a menos que se separe del cargo, en forma definitiva seis meses antes del día de la elección, conforme a lo señalado en la Constitución Política de los Estados Unidos Mexicanos, en esta Constitución y en las leyes de la materia;
+III. No ser Presidenta o Presidente de la República, Secretaria o Secretario Estatal o Federal, Magistrada o Magistrado del Tribunal Superior de Justicia del Estado y Tribunales Especializados, integrantes del máximo órgano de dirección en los Órganos Constitucionales Autónomos o Fiscal General o Especial del Estado, ni Directora o Director de organismo descentralizado, empresa de participación estatal o fideicomiso público, a menos que se separe del cargo, en forma definitiva seis meses antes del día de la elección, conforme a lo señalado en la Constitución Política de los Estados Unidos Mexicanos, en esta Constitución y en las leyes de la materia;
 
 *NOTA: EL 5 DE OCTUBRE DE 2015, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, TEMAS 1, 3 Y 4, ASÍ COMO EN EL RESOLUTIVO OCTAVO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 53/2015 Y SUS ACUMULADAS 57/2015, 59/2015, 61/2015, 62/2015 Y 63/2015, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DEL SEGUNDO PÁRRAFO DE LA FRACCIÓN III DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 6 DE OCTUBRE DE 2015 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/expedientes/).*
 
@@ -2455,21 +2455,21 @@ LAS MAGISTRADAS Y MAGISTRADOS DEL TRIBUNAL ESTATAL ELECTORAL DE OAXACA, Secretar
 
 *REFORMADA, P.O. 1 DE NOVIEMBRE DE 2008*
 
-No ser servidora o servidor público judicial de la Federación con jurisdicción en el Estado, a no ser que renuncie a su cargo ciento veinte días antes de la fecha de la elección;
+IV. No ser servidora o servidor público judicial de la Federación con jurisdicción en el Estado, a no ser que renuncie a su cargo ciento veinte días antes de la fecha de la elección;
 
-No haber intervenido directa ni indirectamente en alguna asonada, motín o cuartelazo;
+V. No haber intervenido directa ni indirectamente en alguna asonada, motín o cuartelazo;
 
-No tener parentesco de consanguinidad en los cuatro primeros grados, ni de afinidad en los dos primeros, con el Gobernador saliente;
+VI. No tener parentesco de consanguinidad en los cuatro primeros grados, ni de afinidad en los dos primeros, con el Gobernador saliente;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Separarse del servicio activo con ciento veinte días de anticipación al día de la elección si se trata de miembros del Ejército Nacional, o de las fuerzas de seguridad pública del Estado, y
+VII. Separarse del servicio activo con ciento veinte días de anticipación al día de la elección si se trata de miembros del Ejército Nacional, o de las fuerzas de seguridad pública del Estado, y
 
-Tener un modo honesto de vivir.
+VIII. Tener un modo honesto de vivir.
 
 *ADICIONADA, P.O. 20 DE FEBRERO DE 2023*
 
-No haber sido condenada o condenado mediante resolución firme por delitos cometidos por razones de género; por violencia familiar; por delitos sexuales y no estar inscrito como persona deudora alimentaria morosa en cualquier registro oficial a menos que acredite estar al corriente del pago, cancele en su totalidad la deuda o bien, tramite el descuento pertinente ante las instancias que así correspondan, en términos de lo dispuesto en la ley de la materia.
+IX. No haber sido condenada o condenado mediante resolución firme por delitos cometidos por razones de género; por violencia familiar; por delitos sexuales y no estar inscrito como persona deudora alimentaria morosa en cualquier registro oficial a menos que acredite estar al corriente del pago, cancele en su totalidad la deuda o bien, tramite el descuento pertinente ante las instancias que así correspondan, en términos de lo dispuesto en la ley de la materia.
 
 ###### Artículo 69.
 
@@ -2501,39 +2501,39 @@ Las faltas absolutas del Gobernador serán cubiertas con arreglo a las disposici
 
 *REFORMADA, P.O. 7 DE OCTUBRE DE 1978*
 
-Si la falta ocurriere estando reunido el Congreso en período ordinario o extraordinario de sesiones, inmediatamente procederá a la elección de Gobernador Interino Constitucional por el voto de las dos terceras partes de la Asamblea. Se considerarán, como falta absoluta, los siguientes casos:
+I. Si la falta ocurriere estando reunido el Congreso en período ordinario o extraordinario de sesiones, inmediatamente procederá a la elección de Gobernador Interino Constitucional por el voto de las dos terceras partes de la Asamblea. Se considerarán, como falta absoluta, los siguientes casos:
 
-Muerte, incapacidad grave y abandono del cargo por más de treinta días;
+A). Muerte, incapacidad grave y abandono del cargo por más de treinta días;
 
 *REFORMADO, P.O. 15 DE ABRIL DE 2011*
 
-Cargos de responsabilidad oficial, revocación de mandato o delitos del orden común calificados por el Congreso del Estado, erigido en Gran Jurado;
+B). Cargos de responsabilidad oficial, revocación de mandato o delitos del orden común calificados por el Congreso del Estado, erigido en Gran Jurado;
 
-Haber solicitado licencia por más de seis meses, salvo que ocupe otra función en el Gobierno Federal;
+C). Haber solicitado licencia por más de seis meses, salvo que ocupe otra función en el Gobierno Federal;
 
-Renuncia expresa por causa grave que será calificada por el Congreso del Estado;
+D). Renuncia expresa por causa grave que será calificada por el Congreso del Estado;
 
 *ADICIONADO, P.O. 15 DE ABRIL DE 2011*
 
-Por virtud de una resolución de destitución emitida por la Cámara de Senadores del Congreso de la Unión;
+E). Por virtud de una resolución de destitución emitida por la Cámara de Senadores del Congreso de la Unión;
 
-Si la falta ocurriere estando la Legislatura en receso, se reunirá a más tardar dentro de los siete días siguientes, sin necesidad de convocatoria, y sólo para el efecto de hacer la elección en los términos de la fracción anterior; presidirá las sesiones el Presidente de la Diputación Permanente;
-
-*REFORMADA, P.O. 7 DE OCTUBRE DE 1978*
-
-El Gobernador Constitucional Electo conforme a la fracción I, convocará a elecciones de manera que el nuevamente electo para completar el término legal, tome posesión a más tardar a los seis meses de ocurrida la falta;
+II. Si la falta ocurriere estando la Legislatura en receso, se reunirá a más tardar dentro de los siete días siguientes, sin necesidad de convocatoria, y sólo para el efecto de hacer la elección en los términos de la fracción anterior; presidirá las sesiones el Presidente de la Diputación Permanente;
 
 *REFORMADA, P.O. 7 DE OCTUBRE DE 1978*
 
-Si la falta se presentare en los últimos tres años del período constitucional, se elegirá Gobernador Constitucional en los términos de la Fracción Primera, el que deberá terminar el período respectivo;
+III. El Gobernador Constitucional Electo conforme a la fracción I, convocará a elecciones de manera que el nuevamente electo para completar el término legal, tome posesión a más tardar a los seis meses de ocurrida la falta;
 
-Si por cualquiera circunstancia, no pudieren reunirse la Legislatura o la Diputación Permanente y desaparecieren los Poderes Legislativo y Ejecutivo, el Presidente del Tribunal Superior de Justicia o el Magistrado que lo substituya, se hará cargo del Ejecutivo del Estado y convocará a elecciones de diputados y Gobernador, las cuales se efectuarán a los treinta días de que se haya producido la desaparición; los diputados electos instalarán la Legislatura a los quince días de efectuadas las elecciones, y el Gobernador tomará posesión a los quince días de instalada la Legislatura;
+*REFORMADA, P.O. 7 DE OCTUBRE DE 1978*
+
+IV. Si la falta se presentare en los últimos tres años del período constitucional, se elegirá Gobernador Constitucional en los términos de la Fracción Primera, el que deberá terminar el período respectivo;
+
+V. Si por cualquiera circunstancia, no pudieren reunirse la Legislatura o la Diputación Permanente y desaparecieren los Poderes Legislativo y Ejecutivo, el Presidente del Tribunal Superior de Justicia o el Magistrado que lo substituya, se hará cargo del Ejecutivo del Estado y convocará a elecciones de diputados y Gobernador, las cuales se efectuarán a los treinta días de que se haya producido la desaparición; los diputados electos instalarán la Legislatura a los quince días de efectuadas las elecciones, y el Gobernador tomará posesión a los quince días de instalada la Legislatura;
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 1940*
 
-Si hubiere completa desaparición de Poderes del Estado, asumirá el cargo de Gobernador Provisional cualquiera de los dos Senadores, en funciones, electos por el Estado, a juicio de la Cámara de Senadores del Congreso de la Unión, en los términos de la parte conducente de la fracción V del artículo 76 de la Constitución General de la República. El Gobernador Provisional electo tomará posesión del cargo tan pronto como tenga conocimiento de su designación y procederá a la integración de los Poderes en la forma establecida en la fracción anterior, debiendo tomar posesión los Magistrados del Tribunal Superior de Justicia, el mismo día en que lo haga el Gobernador;
+VI. Si hubiere completa desaparición de Poderes del Estado, asumirá el cargo de Gobernador Provisional cualquiera de los dos Senadores, en funciones, electos por el Estado, a juicio de la Cámara de Senadores del Congreso de la Unión, en los términos de la parte conducente de la fracción V del artículo 76 de la Constitución General de la República. El Gobernador Provisional electo tomará posesión del cargo tan pronto como tenga conocimiento de su designación y procederá a la integración de los Poderes en la forma establecida en la fracción anterior, debiendo tomar posesión los Magistrados del Tribunal Superior de Justicia, el mismo día en que lo haga el Gobernador;
 
-Si no obstante las prevenciones anteriores, se presentare el caso previsto por la fracción V del artículo 76 de la Constitución Federal, el Gobernador Provisional que nombre el Senado deberá convocar a elecciones de diputados al día siguiente de que tome posesión del cargo; estas elecciones deberán efectuarse a los treinta días de la convocatoria, y la Legislatura deberá quedar instalada dentro de los veinte días siguientes; y una vez en funciones la Legislatura, procederá como está prevenido en la fracción primera de este artículo.
+VII. Si no obstante las prevenciones anteriores, se presentare el caso previsto por la fracción V del artículo 76 de la Constitución Federal, el Gobernador Provisional que nombre el Senado deberá convocar a elecciones de diputados al día siguiente de que tome posesión del cargo; estas elecciones deberán efectuarse a los treinta días de la convocatoria, y la Legislatura deberá quedar instalada dentro de los veinte días siguientes; y una vez en funciones la Legislatura, procederá como está prevenido en la fracción primera de este artículo.
 
 ###### Artículo 73.
 
@@ -2581,59 +2581,59 @@ Son facultades del Gobernador:
 
 *REFORMADA, P.O. 15 DE ABRIL DE 2011*
 
-Presentar iniciativas de ley ante la Legislatura del Estado. Podrá presentar con carácter preferente una iniciativa de reforma constitucional y hasta dos iniciativas de ley o decreto durante los primeros quince días naturales de cada período ordinario de sesiones;
+I. Presentar iniciativas de ley ante la Legislatura del Estado. Podrá presentar con carácter preferente una iniciativa de reforma constitucional y hasta dos iniciativas de ley o decreto durante los primeros quince días naturales de cada período ordinario de sesiones;
 
 *REFORMADA, P.O. 15 DE ABRIL DE 2011*
 
-Vetar, total o parcialmente, los proyectos de ley o decretos que le envíe el Congreso del Estado, salvo aquellos establecidos por el artículo 53 de esta Constitución;
+II. Vetar, total o parcialmente, los proyectos de ley o decretos que le envíe el Congreso del Estado, salvo aquellos establecidos por el artículo 53 de esta Constitución;
 
-Pedir a la Diputación Permanente la convocación de la Legislatura a período extraordinario de sesiones, expresando el objeto de ellas;
+III. Pedir a la Diputación Permanente la convocación de la Legislatura a período extraordinario de sesiones, expresando el objeto de ellas;
 
 *REFORMADA, P.O. 15 DE ABRIL DE 2011*
 
-Instruir, cada vez que le sea solicitado por el Poder Legislativo, al Secretario o titular de la entidad, órgano desconcentrado u órgano auxiliar correspondiente, para que exponga lo relativo a sus responsabilidades y argumente lo conducente en las comisiones en las que se discutan leyes, decretos, planes, programas o proyectos relativos a sus respectivos ramos, así como cuando sean citados para responder a preguntas que se les formulen. En todo caso los integrantes del Ejecutivo no asistirán a las deliberaciones y votaciones de las comisiones legislativas;
+IV. Instruir, cada vez que le sea solicitado por el Poder Legislativo, al Secretario o titular de la entidad, órgano desconcentrado u órgano auxiliar correspondiente, para que exponga lo relativo a sus responsabilidades y argumente lo conducente en las comisiones en las que se discutan leyes, decretos, planes, programas o proyectos relativos a sus respectivos ramos, así como cuando sean citados para responder a preguntas que se les formulen. En todo caso los integrantes del Ejecutivo no asistirán a las deliberaciones y votaciones de las comisiones legislativas;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 9 DE ABRIL DE 2022*
 
-Nombrar y remover en los términos del artículo 88 de esta Constitución a las o los titulares de las Secretarías, de la Consejería Jurídica y a las y los servidores públicos del Gobierno del Estado, cuyas designaciones o destituciones no estén determinadas de otro modo por esta Constitución y las leyes que de ella deriven; dicha designación deberá garantizar el principio de paridad de género en los nombramientos de las personas titulares; y, si ello no fuere posible porque el número de nombramientos a expedir sea impar, será lo más cercano al equilibrio numérico, aplicando el principio de alternancia; y procurará la inclusión de personas con discapacidad.
+V. Nombrar y remover en los términos del artículo 88 de esta Constitución a las o los titulares de las Secretarías, de la Consejería Jurídica y a las y los servidores públicos del Gobierno del Estado, cuyas designaciones o destituciones no estén determinadas de otro modo por esta Constitución y las leyes que de ella deriven; dicha designación deberá garantizar el principio de paridad de género en los nombramientos de las personas titulares; y, si ello no fuere posible porque el número de nombramientos a expedir sea impar, será lo más cercano al equilibrio numérico, aplicando el principio de alternancia; y procurará la inclusión de personas con discapacidad.
 
 *ADICIONADO, P.O. 9 DE NOVIEMBRE DE 2019*
 
 En la integración de los órganos autónomos se observara el mismo principio.
 
-Decretar la expropiación por causa de utilidad pública, de acuerdo con lo prevenido en los artículos 27 y 11 transitorio de la Constitución Federal, ajustando sus procedimientos a las leyes vigentes;
+VI. Decretar la expropiación por causa de utilidad pública, de acuerdo con lo prevenido en los artículos 27 y 11 transitorio de la Constitución Federal, ajustando sus procedimientos a las leyes vigentes;
 
-Fijar en cada caso la extensión de terreno que pueden poseer y adquirir las compañías comerciales por acciones, para los establecimientos o servicios que sean objeto de su institución, conforme a la fracción IV del párrafo séptimo del artículo 27 de la Constitución Federal;
+VII. Fijar en cada caso la extensión de terreno que pueden poseer y adquirir las compañías comerciales por acciones, para los establecimientos o servicios que sean objeto de su institución, conforme a la fracción IV del párrafo séptimo del artículo 27 de la Constitución Federal;
 
 *REFORMADA, P.O. 29 DE OCTUBRE DE 1990*
 
-Conceder indulto a reos sentenciados por delitos del orden común;
+VIII. Conceder indulto a reos sentenciados por delitos del orden común;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Excitar a los Poderes de la Unión a que presten su protección al Estado en los términos de la Fracción XLIX del Artículo 59 de esta Constitución, siempre que la Legislatura no estuviere reunida;
+IX. Excitar a los Poderes de la Unión a que presten su protección al Estado en los términos de la Fracción XLIX del Artículo 59 de esta Constitución, siempre que la Legislatura no estuviere reunida;
 
-(DEROGADA, P.O. 14 DE MARZO DE 2025)
+X. (DEROGADA, P.O. 14 DE MARZO DE 2025)
 
 *REFORMADA, P.O. 29 DE OCTUBRE DE 1990*
 
-Nombrar a los miembros del Consejo Tutelar para Menores en los términos que disponga la Ley;
+XI. Nombrar a los miembros del Consejo Tutelar para Menores en los términos que disponga la Ley;
 
 *ADICIONADA, P.O. 29 DE OCTUBRE DE 1990*
 
-Nombrar a los miembros de la Junta de Conciliación Agraria;
+XII. Nombrar a los miembros de la Junta de Conciliación Agraria;
 
 *REFORMADA, P.O. 22 DE JULIO DE 2023*
 
-Recibir las renuncias de los Magistrados del Tribunal Superior de Justicia y de los Magistrados del Tribunal de Justicia Administrativa y Combate a la Corrupción del Estado de Oaxaca, haciéndolas del conocimiento del Congreso del Estado o de la Diputación Permanente, para la aprobación, en su caso;
+XIII. Recibir las renuncias de los Magistrados del Tribunal Superior de Justicia y de los Magistrados del Tribunal de Justicia Administrativa y Combate a la Corrupción del Estado de Oaxaca, haciéndolas del conocimiento del Congreso del Estado o de la Diputación Permanente, para la aprobación, en su caso;
 
 *ADICIONADA, P.O. 29 DE OCTUBRE DE 1990*
 
-Pedir la destitución de los funcionarios judiciales en los casos que proceda conforme a esta Constitución y a las Leyes de la materia;
+XIV. Pedir la destitución de los funcionarios judiciales en los casos que proceda conforme a esta Constitución y a las Leyes de la materia;
 
 *REFORMADA, P.O. 12 DE MAYO DE 2017*
 
-Proponer al Congreso del Estado o a la Diputación Permanente en su caso, la integración de los Concejos Municipales, así como designar directamente al comisionado municipal provisional, cuando por cualquier circunstancia especial no se verificare la elección de algún ayuntamiento o se hubiere declarado nula o no válida, o bien se hubiese declarado la suspensión o desaparición del mismo, en los términos y plazos que señala esta Constitución. La función de los comisionados en ningún caso podrá exceder de sesenta días naturales. Estos servidores públicos serán responsables de atender exclusivamente los servicios básicos de los municipios.
+XV. Proponer al Congreso del Estado o a la Diputación Permanente en su caso, la integración de los Concejos Municipales, así como designar directamente al comisionado municipal provisional, cuando por cualquier circunstancia especial no se verificare la elección de algún ayuntamiento o se hubiere declarado nula o no válida, o bien se hubiese declarado la suspensión o desaparición del mismo, en los términos y plazos que señala esta Constitución. La función de los comisionados en ningún caso podrá exceder de sesenta días naturales. Estos servidores públicos serán responsables de atender exclusivamente los servicios básicos de los municipios.
 
 La ley determinará los requisitos que deberán reunir los referidos servidores públicos.
 
@@ -2643,15 +2643,15 @@ XVVI (SIC). Representar al Estado en las comisiones federales y en las comisione
 
 *ADICIONADA, P.O. 29 DE OCTUBRE DE 1990*
 
-Ejercer actos de dominio sobre el patrimonio del Estado en los términos de esta Constitución;
+XVII. Ejercer actos de dominio sobre el patrimonio del Estado en los términos de esta Constitución;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
 
-Contratar financiamientos u obligaciones, en los términos del artículo 59 fracción XXV de esta Constitución.
+XVIII. Contratar financiamientos u obligaciones, en los términos del artículo 59 fracción XXV de esta Constitución.
 
 *ADICIONADA, P.O. 29 DE OCTUBRE DE 1990*
 
-Celebrar convenios con el Gobierno Federal o con los ayuntamientos para coordinar sus atribuciones en materias concurrentes;
+XIX. Celebrar convenios con el Gobierno Federal o con los ayuntamientos para coordinar sus atribuciones en materias concurrentes;
 
 *ADICIONADO, P.O. 10 DE NOVIEMBRE DE 2018*
 
@@ -2659,47 +2659,47 @@ Previa autorización del Congreso del Estado, celebrar convenios amistosos para 
 
 *ADICIONADA, P.O. 7 DE SEPTIEMBRE DE 2019*
 
-Promover la suscripción de convenios amistosos para el reconocimiento de límites territoriales entre los municipios del Estado de Oaxaca, y brindar el apoyo técnico, en términos de la ley de la materia.
+XIX BIS. Promover la suscripción de convenios amistosos para el reconocimiento de límites territoriales entre los municipios del Estado de Oaxaca, y brindar el apoyo técnico, en términos de la ley de la materia.
 
 *ADICIONADA, P.O. 29 DE OCTUBRE DE 1990*
 
-Conceder licencia a funcionarios y empleados;
+XX. Conceder licencia a funcionarios y empleados;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Emitir el decreto para que el Instituto Estatal Electoral y de Participación Ciudadana de Oaxaca convoque a elecciones extraordinarias de Diputados, cuando haya desaparecido el Poder Legislativo, de conformidad con lo señalado en la Constitución Política del Estado;
+XXI. Emitir el decreto para que el Instituto Estatal Electoral y de Participación Ciudadana de Oaxaca convoque a elecciones extraordinarias de Diputados, cuando haya desaparecido el Poder Legislativo, de conformidad con lo señalado en la Constitución Política del Estado;
 
 *ADICIONADA, P.O. 29 DE OCTUBRE DE 1990*
 
-Otorgar patentes de notario, con sujeción a la Ley respectiva;
+XXII. Otorgar patentes de notario, con sujeción a la Ley respectiva;
 
 *ADICIONADA, P.O. 29 DE OCTUBRE DE 1990*
 
-Actuar como árbitro en los conflictos que se susciten entre los municipios y miembros del ayuntamiento;
+XXIII. Actuar como árbitro en los conflictos que se susciten entre los municipios y miembros del ayuntamiento;
 
 *[N. DE E. DE CONFORMIDAD CON EL ARTÍCULO PRIMERO DEL DECRETO NO. 633 PUBLICADO EN EL P.O. DE 4 DE MAYO DE 2019 QUE DEJÓ SIN EFECTO AL DECRETO 1539 DE FECHA 31 DE JULIO DEL AÑO 2018, EL TEXTO DE LA PRESENTE FRACCIÓN FUE RESTITUIDO POR EL TEXTO DE LA REFORMA INMEDIATA ANTERIOR AL DECRETO 1539.]*
 
 *REFORMADA, P.O. 15 DE ABRIL DE 2011*
 
-Solicitar ante el Consejo de la Judicatura y con causa justificada, la destitución de jueces y funcionarios judiciales;
+XXIV. Solicitar ante el Consejo de la Judicatura y con causa justificada, la destitución de jueces y funcionarios judiciales;
 
 *ADICIONADA, P.O. 15 DE ABRIL DE 2011*
 
-Solicitar al Instituto Estatal Electoral y de Participación Ciudadana, la realización del referéndum en los términos de esta Constitución y las leyes aplicables en la materia; y
+XXV. Solicitar al Instituto Estatal Electoral y de Participación Ciudadana, la realización del referéndum en los términos de esta Constitución y las leyes aplicables en la materia; y
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-En cualquier momento, optar por un gobierno de coalición con uno o varios de los partidos políticos representados en el Congreso del Estado.
+XXVI. En cualquier momento, optar por un gobierno de coalición con uno o varios de los partidos políticos representados en el Congreso del Estado.
 
 El gobierno de coalición se regulará por el convenio y el programa respectivos, los cuales deberán ser aprobados por mayoría de los miembros presentes en el Congreso del Estado. El convenio establecerá las causas de la disolución del gobierno de coalición;
 
 *REFORMADA, P.O. 13 DE FEBRERO DE 2021*
 
-Intervenir en la designación del Fiscal General del Estado de Oaxaca y removerlo en términos de lo dispuesto en el apartado D del Artículo 114, de esta Constitución y proponer la terna para la elección del titular del Centro de Conciliación Laboral, en términos de lo dispuesto en el artículo 21 Bis de esta Constitución.
+XXVII. Intervenir en la designación del Fiscal General del Estado de Oaxaca y removerlo en términos de lo dispuesto en el apartado D del Artículo 114, de esta Constitución y proponer la terna para la elección del titular del Centro de Conciliación Laboral, en términos de lo dispuesto en el artículo 21 Bis de esta Constitución.
 
 *ADICIONADA, P.O. 30 DE JUNIO DE 2015*
 
-Todas las demás que le asignen las leyes.
+XXVIII. Todas las demás que le asignen las leyes.
 
 ###### Artículo 80.
 
@@ -2707,17 +2707,17 @@ Todas las demás que le asignen las leyes.
 
 Son obligaciones de la gobernadora o el gobernador:
 
-Cuidar del exacto cumplimiento de la Constitución General y de las leyes y decretos de la Federación, expidiendo al efecto las órdenes correspondientes;
+I. Cuidar del exacto cumplimiento de la Constitución General y de las leyes y decretos de la Federación, expidiendo al efecto las órdenes correspondientes;
 
-Cuidar del puntual cumplimiento de esta Constitución y de las leyes, decretos, reglamentos, acuerdos y demás disposiciones que de ella emanen, expidiendo al efecto las órdenes correspondientes;
+II. Cuidar del puntual cumplimiento de esta Constitución y de las leyes, decretos, reglamentos, acuerdos y demás disposiciones que de ella emanen, expidiendo al efecto las órdenes correspondientes;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 9 DE NOVIEMBRE DE 2019*
 
-Garantizar la paridad entre mujeres y hombres en los nombramientos que realice en uso de la facultad contenida en la fracción V del artículo 79 de esta Constitución; y si no fuese posible por qué el número de nombramientos a expedir sea impar, se observará que no haya más hombres que mujeres. La paridad deberá cumplirse por separado en cada nivel administrativo.
+III. Garantizar la paridad entre mujeres y hombres en los nombramientos que realice en uso de la facultad contenida en la fracción V del artículo 79 de esta Constitución; y si no fuese posible por qué el número de nombramientos a expedir sea impar, se observará que no haya más hombres que mujeres. La paridad deberá cumplirse por separado en cada nivel administrativo.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 12 DE NOVIEMBRE DE 2024*
 
-Presentar al Congreso a más tardar el diecisiete de noviembre de cada año, la iniciativa de Ley de Ingresos, el proyecto de Presupuesto de Egresos del Estado con el contenido y los anexos que determine la Ley reglamentaria y, en su caso, las reformas legales relativas a las fuentes de ingresos y las relacionadas con la programación, presupuestación y ejercicio del gasto para el Ejercicio Fiscal siguiente.
+IV. Presentar al Congreso a más tardar el diecisiete de noviembre de cada año, la iniciativa de Ley de Ingresos, el proyecto de Presupuesto de Egresos del Estado con el contenido y los anexos que determine la Ley reglamentaria y, en su caso, las reformas legales relativas a las fuentes de ingresos y las relacionadas con la programación, presupuestación y ejercicio del gasto para el Ejercicio Fiscal siguiente.
 
 *ADICIONADO, P.O. 12 DE NOVIEMBRE DE 2024*
 
@@ -2725,7 +2725,7 @@ Tratándose del año que corresponda a la renovación del titular del Poder Ejec
 
 *REFORMADA, P.O. 18 DE ABRIL DE 2008*
 
-Presentar a la Legislatura a más tardar el 30 de abril de cada año, la Cuenta Pública del Estado, correspondiente al año inmediato anterior;
+V. Presentar a la Legislatura a más tardar el 30 de abril de cada año, la Cuenta Pública del Estado, correspondiente al año inmediato anterior;
 
 *ADICIONADO, P.O. 23 DE MARZO DE 2012*
 
@@ -2733,79 +2733,79 @@ En el año que concluya su mandato, la presentará al Congreso conforme a los pl
 
 *REFORMADA, P.O. 18 DE SEPTIEMBRE DE 2021*
 
-Proponer a la Legislatura del Estado la Ley General de Ingresos Municipales;
+VI. Proponer a la Legislatura del Estado la Ley General de Ingresos Municipales;
 
-Presentar a la Legislatura, al terminar su período constitucional, una memoria sobre el estado que guarden los asuntos públicos, expresando cuáles sean las deficiencias que note en la administración y cuáles las medidas que en su concepto deben aplicarse para subsanarlas;
+VII. Presentar a la Legislatura, al terminar su período constitucional, una memoria sobre el estado que guarden los asuntos públicos, expresando cuáles sean las deficiencias que note en la administración y cuáles las medidas que en su concepto deben aplicarse para subsanarlas;
 
 *REFORMADA, P.O. 15 DE ABRIL DE 2011*
 
-Informar al Congreso cuando ésta (sic) lo solicite y en la forma que lo indique, por conducto del Secretario o del titular del órgano desconcentrado u órgano auxiliar que tenga a su cargo el asunto que motive la solicitud, con toda la amplitud y precisión necesarias;
+VIII. Informar al Congreso cuando ésta (sic) lo solicite y en la forma que lo indique, por conducto del Secretario o del titular del órgano desconcentrado u órgano auxiliar que tenga a su cargo el asunto que motive la solicitud, con toda la amplitud y precisión necesarias;
 
-Promulgar sin demora, ejecutar y hacer que se ejecuten las leyes, decretos y acuerdos de la Legislatura del Estado, proveyendo en la esfera administrativa a su exacta observancia;
+IX. Promulgar sin demora, ejecutar y hacer que se ejecuten las leyes, decretos y acuerdos de la Legislatura del Estado, proveyendo en la esfera administrativa a su exacta observancia;
 
-Formar y aplicar los reglamentos que juzgue necesarios para la ejecución y cumplimiento de las leyes y decretos expedidos por la Legislatura, siempre que ésta no disponga otra cosa en la misma ley o decreto;
+X. Formar y aplicar los reglamentos que juzgue necesarios para la ejecución y cumplimiento de las leyes y decretos expedidos por la Legislatura, siempre que ésta no disponga otra cosa en la misma ley o decreto;
 
-Cuidar de la recaudación y buena administración de las rentas generales del Estado;
+XI. Cuidar de la recaudación y buena administración de las rentas generales del Estado;
 
-Declarar la causa de utilidad pública para los efectos de expropiación conforme a las leyes;
+XII. Declarar la causa de utilidad pública para los efectos de expropiación conforme a las leyes;
 
-Dictar las medidas urgentes que estime necesarias para la conservación de la salubridad pública del Estado. Las medidas de salubridad que se dicten serán fielmente observadas y ejecutadas por todos los Ayuntamientos del Estado;
+XIII. Dictar las medidas urgentes que estime necesarias para la conservación de la salubridad pública del Estado. Las medidas de salubridad que se dicten serán fielmente observadas y ejecutadas por todos los Ayuntamientos del Estado;
 
-Dictar las disposiciones conducentes para que surtan todos sus efectos las sentencias ejecutoriadas que pronuncien los Tribunales del Estado en materia penal, sin perjuicio de la facultad que le concede la fracción VIII del artículo anterior;
+XIV. Dictar las disposiciones conducentes para que surtan todos sus efectos las sentencias ejecutoriadas que pronuncien los Tribunales del Estado en materia penal, sin perjuicio de la facultad que le concede la fracción VIII del artículo anterior;
 
-Prestar al Poder Judicial los auxilios que necesite para el ejercicio expedito de sus funciones;
+XV. Prestar al Poder Judicial los auxilios que necesite para el ejercicio expedito de sus funciones;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 13 DE FEBRERO DE 2021*
 
-Remitir al Congreso la terna para la elección de la persona titular del Centro de Conciliación Laboral del Estado de Oaxaca, en términos del artículo 21 Bis de esta Constitución.
+XVI. Remitir al Congreso la terna para la elección de la persona titular del Centro de Conciliación Laboral del Estado de Oaxaca, en términos del artículo 21 Bis de esta Constitución.
 
-Formar la estadística y organizar el catastro del Estado;
-
-*REFORMADA, P.O. 28 DE DICIEMBRE DE 1940*
-
-Intervenir, de acuerdo con la ley, en la dirección técnica de todos los establecimientos oficiales de Educación Pública en el Estado, los que funcionarán con arreglo a las leyes respectivas;
+XVII. Formar la estadística y organizar el catastro del Estado;
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 1940*
 
-Intervenir, de acuerdo con la ley, en la dirección administrativa de los establecimientos de enseñanza cuyos gastos deben hacerse total o parcialmente con fondos del Estado;
+XVIII. Intervenir, de acuerdo con la ley, en la dirección técnica de todos los establecimientos oficiales de Educación Pública en el Estado, los que funcionarán con arreglo a las leyes respectivas;
+
+*REFORMADA, P.O. 28 DE DICIEMBRE DE 1940*
+
+XIX. Intervenir, de acuerdo con la ley, en la dirección administrativa de los establecimientos de enseñanza cuyos gastos deben hacerse total o parcialmente con fondos del Estado;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Transmitir ordenes a la Policía Preventiva Municipal en los casos que juzgue como de fuerza mayor o alteración grave del orden público, de conformidad con lo dispuesto por la Fracción VII del artículo 113 de esta Constitución;
+XX. Transmitir ordenes a la Policía Preventiva Municipal en los casos que juzgue como de fuerza mayor o alteración grave del orden público, de conformidad con lo dispuesto por la Fracción VII del artículo 113 de esta Constitución;
 
-Nombrar instructores de la Guardia Nacional del Estado;
+XXI. Nombrar instructores de la Guardia Nacional del Estado;
 
 *REFORMADA, P.O. 15 DE ENERO DE 1983*
 
-Visitar continuamente las regiones del Estado y procurar resolver los problemas socio-económicos y administrativos que afecten a las mismas y que por su naturaleza merezcan la atención preferente del Poder Público;
+XXII. Visitar continuamente las regiones del Estado y procurar resolver los problemas socio-económicos y administrativos que afecten a las mismas y que por su naturaleza merezcan la atención preferente del Poder Público;
 
 *REFORMADA, P.O. 3 DE AGOSTO DE 2019*
 
-En la cabecera de cada Distrito rentístico o judicial, según proceda, el Gobernador establecerá una Oficina permanente para atender los asuntos que sean sometidos a su autoridad. Procurando que la atención a las autoridades municipales, agrarias y comunitarias, cuando así se requiera, sea en su lengua materna, con el objeto de garantizar el diálogo y la preservación de las lenguas originarias.
+XXIII. En la cabecera de cada Distrito rentístico o judicial, según proceda, el Gobernador establecerá una Oficina permanente para atender los asuntos que sean sometidos a su autoridad. Procurando que la atención a las autoridades municipales, agrarias y comunitarias, cuando así se requiera, sea en su lengua materna, con el objeto de garantizar el diálogo y la preservación de las lenguas originarias.
 
 *ADICIONADA, P.O. 29 DE OCTUBRE DE 1990*
 
-Promover el desarrollo económico del Estado procurando siempre que sea compartido y equilibrado entre los centros urbanos y los rurales;
+XXIV. Promover el desarrollo económico del Estado procurando siempre que sea compartido y equilibrado entre los centros urbanos y los rurales;
 
 *ADICIONADA, P.O. 29 DE OCTUBRE DE 1990*
 
-Fomentar la creación de industrias y empresas rurales buscando la participación armónica de los factores de la producción;
+XXV. Fomentar la creación de industrias y empresas rurales buscando la participación armónica de los factores de la producción;
 
 *ADICIONADA, P.O. 29 DE OCTUBRE DE 1990*
 
-Impulsar las artesanías; tratando de conseguir su expansión en los mercados nacionales e internacionales y que ellas, sean fuente de mejoramiento constante para los artesanos y para todo el Estado;
+XXVI. Impulsar las artesanías; tratando de conseguir su expansión en los mercados nacionales e internacionales y que ellas, sean fuente de mejoramiento constante para los artesanos y para todo el Estado;
 
 *ADICIONADA, P.O. 29 DE OCTUBRE DE 1990*
 
-Promover el desarrollo de la actividad turística, mediante el debido aprovechamiento de los atractivos con que cuenta el Estado;
+XXVII. Promover el desarrollo de la actividad turística, mediante el debido aprovechamiento de los atractivos con que cuenta el Estado;
 
 *ADICIONADA, P.O. 29 DE OCTUBRE DE 1990*
 
-Cuidar el acervo de las obras artísticas, históricas y arqueológicas del Estado de conformidad con las Leyes Federales en la materia en coordinación con los ayuntamientos para su conservación y restauración;
+XXVIII. Cuidar el acervo de las obras artísticas, históricas y arqueológicas del Estado de conformidad con las Leyes Federales en la materia en coordinación con los ayuntamientos para su conservación y restauración;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Respetar y garantizar la implementación de los derechos de los pueblos y comunidades indígenas y afromexicanas reconocidos en la Constitución Política de los Estados Unidos Mexicanos, los instrumentos jurídicos internacionales y esta Constitución; en particular, el fortalecimiento de su libre determinación y autonomía, patrimonio cultural, desarrollo económico y social que posibiliten sus aspiraciones y formas propias de vida, así como la protección y conservación de sus tierras, territorios y recursos o bienes naturales; y
+XXIX. Respetar y garantizar la implementación de los derechos de los pueblos y comunidades indígenas y afromexicanas reconocidos en la Constitución Política de los Estados Unidos Mexicanos, los instrumentos jurídicos internacionales y esta Constitución; en particular, el fortalecimiento de su libre determinación y autonomía, patrimonio cultural, desarrollo económico y social que posibiliten sus aspiraciones y formas propias de vida, así como la protección y conservación de sus tierras, territorios y recursos o bienes naturales; y
 
 *REFORMADO, P.O. 13 DE NOVIEMBRE DE 2021*
 
@@ -2817,19 +2817,19 @@ Deberá prever y proveer los recursos que de manera trasversal serán invertidos
 
 *REFORMADA, P.O. 23 DE OCTUBRE DE 2021*
 
-Establecer las medidas necesarias para preservar el medio ambiente y procurar el equilibrio ecológico;
+XXX. Establecer las medidas necesarias para preservar el medio ambiente y procurar el equilibrio ecológico;
 
 *REFORMADA, P.O. 23 DE OCTUBRE DE 2021*
 
-Elaborar, publicar y actualizar el Atlas Estatal de Riesgos de forma periódica en un termino máximo de cinco años, conforme a los criterios emitidos por la Federación; y
+XXXI. Elaborar, publicar y actualizar el Atlas Estatal de Riesgos de forma periódica en un termino máximo de cinco años, conforme a los criterios emitidos por la Federación; y
 
 *ADICIONADA, P.O. 23 DE OCTUBRE DE 2021*
 
-Preservar la Guelaguetza como la principal festividad tradicional de los pueblos y comunidades del Estado de Oaxaca y como patrimonio cultural intangible de los pueblos y comunidades indígenas de Oaxaca; así como garantizar su protección, difusión y fomento, conforme a la legislación de la materia.
+XXXII. Preservar la Guelaguetza como la principal festividad tradicional de los pueblos y comunidades del Estado de Oaxaca y como patrimonio cultural intangible de los pueblos y comunidades indígenas de Oaxaca; así como garantizar su protección, difusión y fomento, conforme a la legislación de la materia.
 
 *ADICIONADA, P.O. 12 DE NOVIEMBRE DE 2024*
 
-Presentar en Sesión Solemne ante el Congreso del Estado el primero de diciembre de cada año, un informe por escrito sobre el estado que guarda la Administración Pública del Estado, con excepción del año en que se asume el cargo.
+XXXIII. Presentar en Sesión Solemne ante el Congreso del Estado el primero de diciembre de cada año, un informe por escrito sobre el estado que guarda la Administración Pública del Estado, con excepción del año en que se asume el cargo.
 
 *[N. DE E. ESTE PÁRRAFO PERTENECE A LA FRACCIÓN XXXIII, P.O. 12 DE NOVIEMBRE DE 2024]*
 
@@ -2843,55 +2843,55 @@ El Gobernador no deberá:
 
 *REFORMADA, P.O. 10 DE FEBRERO DE 1992*
 
-Dejar de promulgar alguna ley o decreto que habiendo sido devuelto a la Legislatura con observaciones, ésta lo ratificare en los términos del artículo 53 de esta Constitución. Si el Ejecutivo no hiciere la promulgación a los cinco días de que la Legislatura le hubiere devuelto la ley o decreto ratificado, lo hará el Presidente de la Cámara, y la ley o decreto así promulgados surtirán todos sus efectos legales.
+I. Dejar de promulgar alguna ley o decreto que habiendo sido devuelto a la Legislatura con observaciones, ésta lo ratificare en los términos del artículo 53 de esta Constitución. Si el Ejecutivo no hiciere la promulgación a los cinco días de que la Legislatura le hubiere devuelto la ley o decreto ratificado, lo hará el Presidente de la Cámara, y la ley o decreto así promulgados surtirán todos sus efectos legales.
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Dejar de observar las leyes o decretos que la Legislatura expidiere ejerciendo las facultades de Colegio Electoral o de Gran Jurado, ni los que expidiere a virtud de las facultades que le conceden las fracciones IX, X, XII y XXII del Artículo 59 y el Artículo 62.
+II. Dejar de observar las leyes o decretos que la Legislatura expidiere ejerciendo las facultades de Colegio Electoral o de Gran Jurado, ni los que expidiere a virtud de las facultades que le conceden las fracciones IX, X, XII y XXII del Artículo 59 y el Artículo 62.
 
 *REFORMADA, P.O. 19 DE SEPTIEMBRE DE 1936*
 
-Impedir que las elecciones se efectúen en los días señalados y con las formalidades exigidas por la ley.
+III. Impedir que las elecciones se efectúen en los días señalados y con las formalidades exigidas por la ley.
 
 *REFORMADA, P.O. 19 DE SEPTIEMBRE DE 1936*
 
-Impedir por motivo alguno, directa ni indirectamente, el libre ejercicio de las funciones de la Legislatura.
+IV. Impedir por motivo alguno, directa ni indirectamente, el libre ejercicio de las funciones de la Legislatura.
 
 *REFORMADA, P.O. 15 DE ENERO DE 1983*
 
-Intervenir en las funciones del Poder Judicial, ni dictar providencia alguna que retarde e impida tales funciones.
+V. Intervenir en las funciones del Poder Judicial, ni dictar providencia alguna que retarde e impida tales funciones.
 
 *REFORMADA, P.O. 17 DE OCTUBRE DE 2016*
 
-Salir del Territorio del Estado por un lapso mayor de 20 días, sin permiso de la Legislatura y en sus recesos de la Diputación Permanente. Cuando las necesidades de la administración lo requieran, puede ausentarse de la Capital para trasladarse a cualquier punto del Estado, por el tiempo que estime conveniente;
+VI. Salir del Territorio del Estado por un lapso mayor de 20 días, sin permiso de la Legislatura y en sus recesos de la Diputación Permanente. Cuando las necesidades de la administración lo requieran, puede ausentarse de la Capital para trasladarse a cualquier punto del Estado, por el tiempo que estime conveniente;
 
 *REFORMADA, P.O. 17 DE OCTUBRE DE 2016*
 
-Ordenar de manera dolosa la distracción de las rentas públicas del Estado de los objetos a que estén destinadas por las leyes;
+VII. Ordenar de manera dolosa la distracción de las rentas públicas del Estado de los objetos a que estén destinadas por las leyes;
 
 *REFORMADA, P.O. 17 DE OCTUBRE DE 2016*
 
-Ordenar disponer de manera dolosa de las rentas municipales;
+VIII. Ordenar disponer de manera dolosa de las rentas municipales;
 
 *REFORMADA, P.O. 27 DE NOVIEMBRE DE 1948*
 
-Enajenar o gravar los bienes raíces pertenecientes al Estado, sin autorización de la Legislatura, mediante la expedición del decreto respectivo.
+IX. Enajenar o gravar los bienes raíces pertenecientes al Estado, sin autorización de la Legislatura, mediante la expedición del decreto respectivo.
 
 *REFORMADA, P.O. 19 DE SEPTIEMBRE DE 1936*
 
-Disponer en ningún caso y por ningún motivo de los bienes que son propios de los Municipios.
+X. Disponer en ningún caso y por ningún motivo de los bienes que son propios de los Municipios.
 
 *REFORMADA, P.O. 19 DE SEPTIEMBRE DE 1936*
 
-Ordenar la aprehensión o la detención de persona alguna, sino en los casos que la Constitución Federal lo autorice, poniéndola inmediatamente sin excusa alguna a disposición de la autoridad competente.
+XI. Ordenar la aprehensión o la detención de persona alguna, sino en los casos que la Constitución Federal lo autorice, poniéndola inmediatamente sin excusa alguna a disposición de la autoridad competente.
 
 *ADICIONADA, P.O. 28 DE SEPTIEMBRE DE 2006*
 
-Realizar alusiones u otras formas de comunicación, que incidan de algún modo sobre posiciones políticas que correspondan a los partidos y candidatos contendientes en el proceso electoral o emitir mensajes indirectos o implícitos que puedan tener efectos a favor o en contra de alguna opción política contendiente, desde el inicio de las campañas hasta concluida la jornada electoral;
+XII. Realizar alusiones u otras formas de comunicación, que incidan de algún modo sobre posiciones políticas que correspondan a los partidos y candidatos contendientes en el proceso electoral o emitir mensajes indirectos o implícitos que puedan tener efectos a favor o en contra de alguna opción política contendiente, desde el inicio de las campañas hasta concluida la jornada electoral;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Realizar cualquier tipo de campaña publicitaria de programas sociales, de obra pública y gubernamentales, durante el tiempo que comprendan las campañas electorales federales y locales, hasta la conclusión de la jornada comicial.
+XIII. Realizar cualquier tipo de campaña publicitaria de programas sociales, de obra pública y gubernamentales, durante el tiempo que comprendan las campañas electorales federales y locales, hasta la conclusión de la jornada comicial.
 
 *REFORMADO, P.O. 19 DE SEPTIEMBRE DE 1936*
 
@@ -2937,19 +2937,19 @@ Los secretarios así como los titulares de las entidades, órganos desconcentrad
 
 *REFORMADA, P.O. 15 DE ENERO DE 1983*
 
-Cuando el Gobernador concurra a los actos oficiales que determina esta Constitución.
+I. Cuando el Gobernador concurra a los actos oficiales que determina esta Constitución.
 
 *REFORMADA, P.O. 15 DE ABRIL DE 2011*
 
-Cuando el Congreso del Estado los convoque a presentar informes y comentarios ante las comisiones correspondientes, en el proceso de discusión de las leyes y decretos.
+II. Cuando el Congreso del Estado los convoque a presentar informes y comentarios ante las comisiones correspondientes, en el proceso de discusión de las leyes y decretos.
 
 *REFORMADA, P.O. 15 DE ABRIL DE 2011*
 
-Cuando a solicitud del Congreso del Estado, los funcionarios del Poder Ejecutivo del Estado tengan que informar sobre algún asunto.
+III. Cuando a solicitud del Congreso del Estado, los funcionarios del Poder Ejecutivo del Estado tengan que informar sobre algún asunto.
 
 *ADICIONADA, P.O. 15 DE ABRIL DE 2011*
 
-Cuando sea necesario informar o aclarar asuntos que se consideren relevantes para el gobierno.
+IV. Cuando sea necesario informar o aclarar asuntos que se consideren relevantes para el gobierno.
 
 ###### Artículo 88.
 
@@ -2987,13 +2987,13 @@ La Ley Orgánica del Poder Ejecutivo del Estado se sujetará a las siguientes di
 
 *REFORMADA, P.O. 15 DE ABRIL DE 2011*
 
-Establecerá los requisitos para ser titular de las dependencias y órganos auxiliares del Ejecutivo;
+I. Establecerá los requisitos para ser titular de las dependencias y órganos auxiliares del Ejecutivo;
 
-Asignará las atribuciones, obligaciones y competencias de cada una de aquellas.
+II. Asignará las atribuciones, obligaciones y competencias de cada una de aquellas.
 
-Definirá los sistemas de organización, comunicación, coordinación, planeación, programación, control y evaluación de las actividades de las dependencias del Ejecutivo y,
+III. Definirá los sistemas de organización, comunicación, coordinación, planeación, programación, control y evaluación de las actividades de las dependencias del Ejecutivo y,
 
-Establecerá el esquema operativo del sector paraestatal, el cual se integrará con organismos descentralizados, empresas de participación estatal, comisiones, comités, juntas y patronatos.
+IV. Establecerá el esquema operativo del sector paraestatal, el cual se integrará con organismos descentralizados, empresas de participación estatal, comisiones, comités, juntas y patronatos.
 
 ###### Artículo 90 BIS.
 
@@ -3101,13 +3101,13 @@ El cargo de Magistradas y Magistrados, no generará derecho a Jubilación.
 
 La Ley Orgánica del Poder Judicial del Estado determinará:
 
-El funcionamiento del mismo; garantizará la independencia de las Magistradas y los Magistrados, las Juezas y los Jueces en el ejercicio de sus funciones y establecerá las condiciones para su elección por voto libre, directo y secreto de la ciudadanía conforme a las bases, procedimientos, términos, modalidades y requisitos que señala la Constitución Federal para el Poder Judicial de la Federación en lo que resulte aplicable y esta Constitución, y las leyes correspondientes;
+I. El funcionamiento del mismo; garantizará la independencia de las Magistradas y los Magistrados, las Juezas y los Jueces en el ejercicio de sus funciones y establecerá las condiciones para su elección por voto libre, directo y secreto de la ciudadanía conforme a las bases, procedimientos, términos, modalidades y requisitos que señala la Constitución Federal para el Poder Judicial de la Federación en lo que resulte aplicable y esta Constitución, y las leyes correspondientes;
 
-Los mecanismos públicos, abiertos, transparentes, inclusivos, accesibles y paritarios de evaluación y selección que garanticen la participación de personas que cuenten con los conocimientos técnicos necesarios para el desempeño del cargo de Magistradas o Magistrados, Juezas o Jueces y se hayan distinguido por su honestidad, buena fama pública, competencia y antecedentes profesionales y académicos en el ejercicio de la actividad jurídica;
+II. Los mecanismos públicos, abiertos, transparentes, inclusivos, accesibles y paritarios de evaluación y selección que garanticen la participación de personas que cuenten con los conocimientos técnicos necesarios para el desempeño del cargo de Magistradas o Magistrados, Juezas o Jueces y se hayan distinguido por su honestidad, buena fama pública, competencia y antecedentes profesionales y académicos en el ejercicio de la actividad jurídica;
 
-Las funciones del Tribunal de Disciplina Judicial y del órgano de administración judicial, garantizará su independencia técnica, de gestión y para emitir sus resoluciones, conforme a las bases establecidas en esta Constitución; y
+III. Las funciones del Tribunal de Disciplina Judicial y del órgano de administración judicial, garantizará su independencia técnica, de gestión y para emitir sus resoluciones, conforme a las bases establecidas en esta Constitución; y
 
-El ingreso, formación, permanencia y especialización de las personas que integran al Poder Judicial; garantizará en todo momento el principio de paridad entre mujeres y hombres, si esto no fuere posible el número de nombramientos a expedir será impar, lo más cercano al equilibrio numérico en todos los casos.
+IV. El ingreso, formación, permanencia y especialización de las personas que integran al Poder Judicial; garantizará en todo momento el principio de paridad entre mujeres y hombres, si esto no fuere posible el número de nombramientos a expedir será impar, lo más cercano al equilibrio numérico en todos los casos.
 
 ###### Artículo 101.
 
@@ -3117,27 +3117,27 @@ Para ser Magistrada o Magistrado del Tribunal Superior de Justicia del Estado, s
 
 *REFORMADA, P.O. 9 DE NOVIEMBRE DE 2019*
 
-Ser ciudadana o ciudadano mexicano por nacimiento, en pleno ejercicio de sus derechos políticos y civiles;
+I. Ser ciudadana o ciudadano mexicano por nacimiento, en pleno ejercicio de sus derechos políticos y civiles;
 
 *REFORMADA, P.O. 14 DE MARZO DE 2025*
 
-Reunir los requisitos señalados por las fracciones I a IV del párrafo segundo del artículo 97 de la Constitución Federal y los demás que establezca esta Constitución y la Ley Orgánica del Poder Judicial.
+II. Reunir los requisitos señalados por las fracciones I a IV del párrafo segundo del artículo 97 de la Constitución Federal y los demás que establezca esta Constitución y la Ley Orgánica del Poder Judicial.
 
 *REFORMADA, P.O. 14 DE MARZO DE 2025*
 
-Poseer el día de la publicación de la convocatoria señalada en la fracción I del artículo 102 de esta Constitución, título profesional de licenciado en derecho expedido legalmente, un promedio general de calificación de cuando menos ocho puntos o su equivalente y de nueve puntos o su equivalente en las materias relacionadas con el cargo al que se postula en la licenciatura, especialidad, maestría o doctorado, y práctica profesional de cuando menos cinco años en el ejercicio de la actividad jurídica;
+III. Poseer el día de la publicación de la convocatoria señalada en la fracción I del artículo 102 de esta Constitución, título profesional de licenciado en derecho expedido legalmente, un promedio general de calificación de cuando menos ocho puntos o su equivalente y de nueve puntos o su equivalente en las materias relacionadas con el cargo al que se postula en la licenciatura, especialidad, maestría o doctorado, y práctica profesional de cuando menos cinco años en el ejercicio de la actividad jurídica;
 
 *REFORMADA, P.O. 20 DE FEBRERO DE 2023*
 
-Gozar de buena reputación y no haber sido condenado mediante resolución firme por delitos intencionales o que ameriten pena corporal de más de un año de prisión; pero si se trata de robo, fraude, falsificación, abuso de confianza y otro que lastime seriamente la buena fama en el concepto público, inhabilitará para el cargo cualquiera que haya sido la pena; así mismo, será requisito el no haber sido condenada o condenado mediante resolución firme por delitos cometidos por razones de género; por violencia familiar; por delitos sexuales y no estar inscrito como persona deudora alimentaria morosa en cualquier registro oficial a menos que acredite estar al corriente del pago, cancele en su totalidad la deuda o bien, tramite el descuento pertinente ante las instancia (sic) que así correspondan, en términos de lo dispuesto en la ley de la materia.
+IV. Gozar de buena reputación y no haber sido condenado mediante resolución firme por delitos intencionales o que ameriten pena corporal de más de un año de prisión; pero si se trata de robo, fraude, falsificación, abuso de confianza y otro que lastime seriamente la buena fama en el concepto público, inhabilitará para el cargo cualquiera que haya sido la pena; así mismo, será requisito el no haber sido condenada o condenado mediante resolución firme por delitos cometidos por razones de género; por violencia familiar; por delitos sexuales y no estar inscrito como persona deudora alimentaria morosa en cualquier registro oficial a menos que acredite estar al corriente del pago, cancele en su totalidad la deuda o bien, tramite el descuento pertinente ante las instancia (sic) que así correspondan, en términos de lo dispuesto en la ley de la materia.
 
 *REFORMADA, P.O. 14 DE MARZO DE 2025*
 
-Haber residido en el país durante los dos años anteriores al día de la publicación de la convocatoria señalada en la fracción I del artículo 102 de esta Constitución.
+V. Haber residido en el país durante los dos años anteriores al día de la publicación de la convocatoria señalada en la fracción I del artículo 102 de esta Constitución.
 
 *REFORMADA, P.O. 14 DE MARZO DE 2025*
 
-No haber sido Secretaria o Secretario de Despacho o su equivalente, Fiscal General o Especializado, Senador, diputado federal ni Diputada o Diputado Local, durante el año previo al día de la publicación de la convocatoria señalada en la fracción I del artículo 102 de esta Constitución.
+VI. No haber sido Secretaria o Secretario de Despacho o su equivalente, Fiscal General o Especializado, Senador, diputado federal ni Diputada o Diputado Local, durante el año previo al día de la publicación de la convocatoria señalada en la fracción I del artículo 102 de esta Constitución.
 
 *DEROGADO SEGUNDO PÁRRAFO, P.O. 14 DE MARZO DE 2025*
 
@@ -3153,15 +3153,15 @@ Durante el ejercicio de su encargo no podrán ocupar cargo en partidos político
 
 Las Magistradas y los Magistrados del Tribunal Superior de Justicia, las Juezas y los Jueces de primera instancia y en materia laboral, las Magistradas y los Magistrados del Tribunal de Disciplina Judicial y las y los integrantes del Pleno del órgano de administración judicial, así como las Magistradas y los Magistrados del Tribunal Electoral, no podrán, en ningún caso:
 
-Durante el ejercicio de su cargo, aceptar ni desempeñar empleo o encargo de la Federación, de entidades federativas o de particulares, salvo los cargos no remunerados en asociaciones científicas, docentes, literarias o de beneficencia;
+I. Durante el ejercicio de su cargo, aceptar ni desempeñar empleo o encargo de la Federación, de entidades federativas o de particulares, salvo los cargos no remunerados en asociaciones científicas, docentes, literarias o de beneficencia;
 
-Dentro de los dos años siguientes a la fecha de la culminación de su encargo:
+II. Dentro de los dos años siguientes a la fecha de la culminación de su encargo:
 
-Ocupar los cargos señalados en la fracción VI de este artículo;
+a) Ocupar los cargos señalados en la fracción VI de este artículo;
 
-Actuar como patronos, abogados o representantes en cualquier proceso ante los órganos del Poder Judicial, y
+b) Actuar como patronos, abogados o representantes en cualquier proceso ante los órganos del Poder Judicial, y
 
-Tratándose de Juezas y Jueces de primera instancia, este impedimento aplicará respecto del distrito judicial de su adscripción al momento de dejar el cargo, en los términos que establezca la ley.
+c) Tratándose de Juezas y Jueces de primera instancia, este impedimento aplicará respecto del distrito judicial de su adscripción al momento de dejar el cargo, en los términos que establezca la ley.
 
 *ADICIONADO, P.O. 15 DE ABRIL DE 2011*
 
@@ -3177,21 +3177,21 @@ Las propuestas de candidaturas y la elección de los magistrados y Jueces integr
 
 Las Magistradas y Magistrados del Tribunal Superior de Justicia, las Magistradas y los Magistrados del Tribunal de Disciplina Judicial, las Juezas y los Jueces de primera instancia, serán elegidos de manera libre, directa y secreta por la ciudadanía el día que se realicen las elecciones federales o estatales ordinarias o extraordinarias del año que corresponda conforme al siguiente procedimiento:
 
-El Congreso del Estado publicará la convocatoria para la integración del listado de candidaturas dentro de los treinta días naturales siguientes a la instalación del primer periodo ordinario de sesiones del año anterior al de la elección que corresponda, que contendrá las etapas completas del procedimiento, sus fechas y plazos improrrogables y los cargos a elegir. El Órgano de Administración Judicial hará del conocimiento del Congreso del Estado los cargos sujetos a elección, la especialización por materia, el distrito judicial respectivo y demás información que requiera;
+I. El Congreso del Estado publicará la convocatoria para la integración del listado de candidaturas dentro de los treinta días naturales siguientes a la instalación del primer periodo ordinario de sesiones del año anterior al de la elección que corresponda, que contendrá las etapas completas del procedimiento, sus fechas y plazos improrrogables y los cargos a elegir. El Órgano de Administración Judicial hará del conocimiento del Congreso del Estado los cargos sujetos a elección, la especialización por materia, el distrito judicial respectivo y demás información que requiera;
 
-Los Poderes del Estado postularán el número de candidaturas que corresponda a cada cargo conforme a los párrafos segundo y tercero del presente artículo. Para la evaluación y selección de sus postulaciones, observarán lo siguiente:
+II. Los Poderes del Estado postularán el número de candidaturas que corresponda a cada cargo conforme a los párrafos segundo y tercero del presente artículo. Para la evaluación y selección de sus postulaciones, observarán lo siguiente:
 
-Los Poderes del Estado establecerán mecanismos públicos, abiertos, transparentes, inclusivos y accesibles que permitan la participación de todas las personas interesadas que acrediten los requisitos establecidos en esta Constitución y en las leyes, presenten un ensayo de tres cuartillas donde justifiquen los motivos de su postulación y remitan cinco cartas de referencia de sus vecinos, colegas o personas que respalden su idoneidad para desempeñar el cargo;
+a) Los Poderes del Estado establecerán mecanismos públicos, abiertos, transparentes, inclusivos y accesibles que permitan la participación de todas las personas interesadas que acrediten los requisitos establecidos en esta Constitución y en las leyes, presenten un ensayo de tres cuartillas donde justifiquen los motivos de su postulación y remitan cinco cartas de referencia de sus vecinos, colegas o personas que respalden su idoneidad para desempeñar el cargo;
 
-Cada Poder integrará un Comité de Evaluación conformado por cinco personas reconocidas en la actividad jurídica, que recibirá los expedientes de las personas aspirantes, evaluará el cumplimiento de los requisitos constitucionales y legales e identificará a las personas mejor evaluadas que cuenten con los conocimientos técnicos necesarios para el desempeño del cargo y se hayan distinguido por su honestidad, buena fama pública, competencia y antecedentes académicos y profesionales en el ejercicio de la actividad jurídica, y
+b) Cada Poder integrará un Comité de Evaluación conformado por cinco personas reconocidas en la actividad jurídica, que recibirá los expedientes de las personas aspirantes, evaluará el cumplimiento de los requisitos constitucionales y legales e identificará a las personas mejor evaluadas que cuenten con los conocimientos técnicos necesarios para el desempeño del cargo y se hayan distinguido por su honestidad, buena fama pública, competencia y antecedentes académicos y profesionales en el ejercicio de la actividad jurídica, y
 
-Los Comités de Evaluación integrarán un listado de las diez personas mejor evaluadas para cada cargo en los casos de Magistradas y Magistrados del Tribunal Superior de Justicia, Magistradas y Magistrados, y de las seis personas mejor evaluadas para Juezas y Jueces de primera instancia. Posteriormente, depurarán dicho listado mediante insaculación pública para ajustarlo al número de postulaciones para cada cargo, observando la paridad de género. Ajustados los listados, los Comités los remitirán a la autoridad que represente a cada Poder del Estado para su aprobación y envío al Congreso del Estado.
+c) Los Comités de Evaluación integrarán un listado de las diez personas mejor evaluadas para cada cargo en los casos de Magistradas y Magistrados del Tribunal Superior de Justicia, Magistradas y Magistrados, y de las seis personas mejor evaluadas para Juezas y Jueces de primera instancia. Posteriormente, depurarán dicho listado mediante insaculación pública para ajustarlo al número de postulaciones para cada cargo, observando la paridad de género. Ajustados los listados, los Comités los remitirán a la autoridad que represente a cada Poder del Estado para su aprobación y envío al Congreso del Estado.
 
-El Congreso del Estado recibirá las postulaciones y remitirá los listados al Instituto Estatal Electoral y de Participación Ciudadana de Oaxaca a más tardar el 12 de febrero del año de la elección que corresponda, a efecto de que organice el proceso electivo.
+III. El Congreso del Estado recibirá las postulaciones y remitirá los listados al Instituto Estatal Electoral y de Participación Ciudadana de Oaxaca a más tardar el 12 de febrero del año de la elección que corresponda, a efecto de que organice el proceso electivo.
 
 Las personas candidatas podrán ser postuladas simultáneamente por uno o varios Poderes del Estado, siempre que aspiren al mismo cargo. Los Poderes que no remitan sus postulaciones al término del plazo previsto en la convocatoria no podrán hacerlo posteriormente, y
 
-El Instituto Estatal Electoral y de Participación Ciudadana de Oaxaca efectuará los cómputos de la elección, publicará los resultados y entregará las constancias de mayoría a las candidaturas que obtengan el mayor número de votos, asignando los cargos alternadamente entre mujeres y hombres. También declarará la validez de la elección y enviará sus resultados al Tribunal Electoral del Estado de Oaxaca, quienes resolverán las impugnaciones antes de que el Congreso del Estado instale el primer periodo ordinario de sesiones del año de la elección que corresponda, fecha en que las personas aspirantes electas tomarán protesta de su encargo ante dicho órgano legislativo.
+IV. El Instituto Estatal Electoral y de Participación Ciudadana de Oaxaca efectuará los cómputos de la elección, publicará los resultados y entregará las constancias de mayoría a las candidaturas que obtengan el mayor número de votos, asignando los cargos alternadamente entre mujeres y hombres. También declarará la validez de la elección y enviará sus resultados al Tribunal Electoral del Estado de Oaxaca, quienes resolverán las impugnaciones antes de que el Congreso del Estado instale el primer periodo ordinario de sesiones del año de la elección que corresponda, fecha en que las personas aspirantes electas tomarán protesta de su encargo ante dicho órgano legislativo.
 
 Para el caso de Magistradas y Magistrados del Tribunal Superior de Justicia, Magistradas e integrantes del Tribunal de Disciplina Judicial, la elección se realizará a nivel estatal conforme al procedimiento anterior y en los términos que dispongan las leyes. El Poder Ejecutivo postulará por conducto del Gobernador o Gobernadora del Estado hasta tres personas aspirantes; el Poder Legislativo postulará hasta tres personas, mediante votación calificada de dos tercios de sus integrantes presentes de la legislatura, y el Poder Judicial, por conducto del Pleno, postulará hasta tres personas mediante votación calificada de dos tercios de sus integrantes.
 
@@ -3213,15 +3213,15 @@ La duración de las campañas para los cargos señalados en el presente artícul
 
 Para ser electo Jueza o Juez de primera instancia, se necesita:
 
-Tener ciudadanía mexicana por nacimiento, en pleno ejercicio de sus derechos civiles y políticos;
+I. Tener ciudadanía mexicana por nacimiento, en pleno ejercicio de sus derechos civiles y políticos;
 
-Contar el día de la publicación de la convocatoria señalada en la fracción I del artículo 102 de esta Constitución con título de licenciatura en derecho expedido legalmente y haber obtenido un promedio general de calificación de cuando menos ocho puntos o su equivalente y de nueve puntos o equivalente en las materias relacionadas con el cargo al que se postula en la licenciatura, especialidad, maestría o doctorado. Con práctica profesional de al menos tres años en un área jurídica afín a su candidatura.
+II. Contar el día de la publicación de la convocatoria señalada en la fracción I del artículo 102 de esta Constitución con título de licenciatura en derecho expedido legalmente y haber obtenido un promedio general de calificación de cuando menos ocho puntos o su equivalente y de nueve puntos o equivalente en las materias relacionadas con el cargo al que se postula en la licenciatura, especialidad, maestría o doctorado. Con práctica profesional de al menos tres años en un área jurídica afín a su candidatura.
 
-Gozar de buena reputación y no haber sido condenado por delito doloso con sanción privativa de la libertad;
+III. Gozar de buena reputación y no haber sido condenado por delito doloso con sanción privativa de la libertad;
 
-Haber residido en el país durante el año anterior al día de la publicación de la convocatoria señalada en la fracción 1 del artículo 102 de esta Constitución, y
+IV. Haber residido en el país durante el año anterior al día de la publicación de la convocatoria señalada en la fracción 1 del artículo 102 de esta Constitución, y
 
-No haber sido persona titular de una Secretaría de Estado, Fiscal General o Especializado, Senadora o Senador, Diputada o Diputado federal, Diputada o Diputado local, durante el año previo al día de la publicación de la convocatoria señalada en la fracción I del artículo 102 de esta Constitución.
+V. No haber sido persona titular de una Secretaría de Estado, Fiscal General o Especializado, Senadora o Senador, Diputada o Diputado federal, Diputada o Diputado local, durante el año previo al día de la publicación de la convocatoria señalada en la fracción I del artículo 102 de esta Constitución.
 
 El ingreso, formación y permanencia del personal de la carrera judicial del Poder Judicial del Estado se sujetará a la regulación establecida en las disposiciones aplicables.
 
@@ -3243,25 +3243,25 @@ Las licencias de las personas servidoras públicas cuando no excedan de un mes, 
 
 El Tribunal Superior de Justicia funcionará en Pleno o en Salas y tendrá las siguientes facultades y atribuciones:
 
-Garantizar la supremacía y control de esta Constitución;
+I. Garantizar la supremacía y control de esta Constitución;
 
-Proteger y salvaguardar los derechos humanos y garantías individuales reconocidos en esta Constitución;
+II. Proteger y salvaguardar los derechos humanos y garantías individuales reconocidos en esta Constitución;
 
-Interpretar y aplicar las leyes del fuero común y las federales en jurisdicción concurrente;
+III. Interpretar y aplicar las leyes del fuero común y las federales en jurisdicción concurrente;
 
-Conocer en segunda instancia de los negocios y causas que determinen las leyes;
-
-*REFORMADA, P.O. 30 DE JUNIO DE 2015*
-
-Hacer la revisión de todos los procesos del orden penal que designen las leyes;
+IV. Conocer en segunda instancia de los negocios y causas que determinen las leyes;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Garantizar los derechos de los pueblos indígenas y afromexicano y, cuando así corresponda, adecuar las normas del Estado con las normas indígenas, en el marco del pluralismo jurídico; y
+V. Hacer la revisión de todos los procesos del orden penal que designen las leyes;
+
+*REFORMADA, P.O. 30 DE JUNIO DE 2015*
+
+VI. Garantizar los derechos de los pueblos indígenas y afromexicano y, cuando así corresponda, adecuar las normas del Estado con las normas indígenas, en el marco del pluralismo jurídico; y
 
 *ADICIONADA, P.O. 30 DE JUNIO DE 2015*
 
-Las demás atribuciones que le confieran esta Constitución y la ley.
+VII. Las demás atribuciones que le confieran esta Constitución y la ley.
 
 ###### Artículo 106.
 
@@ -3271,41 +3271,41 @@ Corresponde al Pleno del Tribunal Superior de Justicia:
 
 A. En competencia exclusiva:
 
-Iniciar y presentar a nombre y representación del Poder Judicial leyes en todo lo relativo a la Administración de Justicia y estructura orgánica del Poder Judicial;
+I. Iniciar y presentar a nombre y representación del Poder Judicial leyes en todo lo relativo a la Administración de Justicia y estructura orgánica del Poder Judicial;
 
-Establecer jurisprudencia de conformidad con los criterios que establezca la ley de la materia;
+II. Establecer jurisprudencia de conformidad con los criterios que establezca la ley de la materia;
 
-Iniciar anualmente las reformas a las leyes que difieran de su propia jurisprudencia y de las consultas u observaciones que formulen los Jueces de Primera Instancia;
+III. Iniciar anualmente las reformas a las leyes que difieran de su propia jurisprudencia y de las consultas u observaciones que formulen los Jueces de Primera Instancia;
 
-Resolver como Jurado de sentencia en las causas de responsabilidad por delitos oficiales que hayan de formarse contra los servidores públicos del Estado, en los términos que fija esta Constitución;
+IV. Resolver como Jurado de sentencia en las causas de responsabilidad por delitos oficiales que hayan de formarse contra los servidores públicos del Estado, en los términos que fija esta Constitución;
 
-Dirimir las competencias de jurisdicción que se susciten entre los Jueces de Primera Instancia del Estado, o entre el Alcalde de un distrito judicial y otro Alcalde o Juez de Primera Instancia de otro distrito;
-
-*REFORMADA, P.O. 30 DE JUNIO DE 2015*
-
-Establecer y ponderar criterios de homologación y adecuación en la aplicación de las normas estatales y las normas indígenas en el marco del pluralismo jurídico; así como resolver los conflictos derivados de los ámbitos de competencia entre la jurisdicción indígena y la jurisdicción estatal;
+V. Dirimir las competencias de jurisdicción que se susciten entre los Jueces de Primera Instancia del Estado, o entre el Alcalde de un distrito judicial y otro Alcalde o Juez de Primera Instancia de otro distrito;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Formar y aprobar el Reglamento Interior del Tribunal; y
+VI. Establecer y ponderar criterios de homologación y adecuación en la aplicación de las normas estatales y las normas indígenas en el marco del pluralismo jurídico; así como resolver los conflictos derivados de los ámbitos de competencia entre la jurisdicción indígena y la jurisdicción estatal;
+
+*REFORMADA, P.O. 30 DE JUNIO DE 2015*
+
+VII. Formar y aprobar el Reglamento Interior del Tribunal; y
 
 *ADICIONADA, P.O. 30 DE JUNIO DE 2015*
 
-Las demás atribuciones que le confieran esta Constitución y la ley.
+VIII. Las demás atribuciones que le confieran esta Constitución y la ley.
 
 B. Corresponde a la Sala Constitucional, en los términos que señale la ley:
 
-Conocer de las controversias constitucionales que se susciten entre,
+I. Conocer de las controversias constitucionales que se susciten entre,
 
-Dos o más municipios;
+a) Dos o más municipios;
 
-Uno o más municipios y el Poder Legislativo;
+b) Uno o más municipios y el Poder Legislativo;
 
-Uno o más municipios y el Poder Ejecutivo;
+c) Uno o más municipios y el Poder Ejecutivo;
 
-El Poder Ejecutivo y el Legislativo; y
+d) El Poder Ejecutivo y el Legislativo; y
 
-Entre Órganos Autónomos, o entre éstos y el Poder Ejecutivo, Poder Legislativo, o los Municipios.
+e) Entre Órganos Autónomos, o entre éstos y el Poder Ejecutivo, Poder Legislativo, o los Municipios.
 
 *REFORMADO, P.O. 14 DE MARZO DE 2025*
 
@@ -3313,13 +3313,13 @@ Cuando las controversias versen sobre disposiciones generales de los Poderes Eje
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2015*
 
-Conocer, con excepción de las acciones de inconstitucionalidad contra leyes electorales locales, de las acciones de inconstitucionalidad contra una norma de carácter general que se considere contraria a esta Constitución y que dentro de los treinta días siguientes a su publicación, se ejerciten por:
+II. Conocer, con excepción de las acciones de inconstitucionalidad contra leyes electorales locales, de las acciones de inconstitucionalidad contra una norma de carácter general que se considere contraria a esta Constitución y que dentro de los treinta días siguientes a su publicación, se ejerciten por:
 
-Cuando menos treinta por ciento de los Diputados,
+a) Cuando menos treinta por ciento de los Diputados,
 
-El Gobernador del Estado, y
+b) El Gobernador del Estado, y
 
-Los órganos autónomos del Estado, en las materias de sus respectivas competencias.
+c) Los órganos autónomos del Estado, en las materias de sus respectivas competencias.
 
 *REFORMADO, P.O. 6 DE SEPTIEMBRE DE 2013*
 
@@ -3327,17 +3327,17 @@ Las resoluciones dictadas tendrán efectos generales cuando hubieren sido aproba
 
 *REFORMADA, P.O. 6 DE SEPTIEMBRE DE 2013*
 
-Conocer de las peticiones formuladas por los demás Tribunales y Jueces del Estado, cuando tengan duda sobre la constitucionalidad o aplicación de una ley local, en el proceso sobre el cual tengan conocimiento, en los términos que disponga la Ley. Las resoluciones dictadas por las dos terceras partes de los miembros del Pleno del Tribunal Superior de Justicia tendrán efectos de criterios orientadores no vinculantes;
+III. Conocer de las peticiones formuladas por los demás Tribunales y Jueces del Estado, cuando tengan duda sobre la constitucionalidad o aplicación de una ley local, en el proceso sobre el cual tengan conocimiento, en los términos que disponga la Ley. Las resoluciones dictadas por las dos terceras partes de los miembros del Pleno del Tribunal Superior de Justicia tendrán efectos de criterios orientadores no vinculantes;
 
 *REFORMADA, P.O. 6 DE SEPTIEMBRE DE 2013*
 
-Conocer de las peticiones formuladas por el Gobernador del Estado, por treinta por ciento de los Diputados al Congreso del Estado o por los órganos autónomos en el ámbito de sus respectivas competencias, sobre la constitucionalidad de un proyecto de ley o decreto aprobado por el Congreso previo a su promulgación y publicación. El Tribunal Superior de Justicia deberá resolver en un plazo máximo de quince días naturales, mediante la aprobación de las dos terceras partes de sus miembros;
+IV. Conocer de las peticiones formuladas por el Gobernador del Estado, por treinta por ciento de los Diputados al Congreso del Estado o por los órganos autónomos en el ámbito de sus respectivas competencias, sobre la constitucionalidad de un proyecto de ley o decreto aprobado por el Congreso previo a su promulgación y publicación. El Tribunal Superior de Justicia deberá resolver en un plazo máximo de quince días naturales, mediante la aprobación de las dos terceras partes de sus miembros;
 
 *REFORMADA, P.O. 6 DE SEPTIEMBRE DE 2013*
 
-Sustanciar y resolver el juicio para la protección de los derechos humanos, por incumplimiento de las recomendaciones hechas a la autoridad por la Defensoría de los Derechos Humanos del Pueblo de Oaxaca, y;
+V. Sustanciar y resolver el juicio para la protección de los derechos humanos, por incumplimiento de las recomendaciones hechas a la autoridad por la Defensoría de los Derechos Humanos del Pueblo de Oaxaca, y;
 
-(DEROGADA, P.O. 27 DE DICIEMBRE DE 2022)
+VI. (DEROGADA, P.O. 27 DE DICIEMBRE DE 2022)
 
 *ADICIONADO, P.O. 14 DE MARZO DE 2025*
 
@@ -3381,11 +3381,11 @@ El cargo de Jueza o Juez de Primera Instancia es renunciable, por causa justific
 
 El Tribunal de Disciplina Judicial será un órgano del Poder Judicial con independencia técnica, de gestión, para investigar, resolver, evaluar y emitir sus resoluciones. Le corresponderá:
 
-La investigación, substanciación y sanción de las responsabilidades administrativas de las personas que integran el Poder Judicial, sin perjuicio de las atribuciones de las entidades encargadas de la fiscalización sobre el manejo, la custodia y aplicación de recursos públicos;
+I. La investigación, substanciación y sanción de las responsabilidades administrativas de las personas que integran el Poder Judicial, sin perjuicio de las atribuciones de las entidades encargadas de la fiscalización sobre el manejo, la custodia y aplicación de recursos públicos;
 
-Resolver los conflictos entre el Poder Judicial y sus servidores públicos, así como los que se susciten entre el Tribunal Superior de Justicia y sus empleados, y
+II. Resolver los conflictos entre el Poder Judicial y sus servidores públicos, así como los que se susciten entre el Tribunal Superior de Justicia y sus empleados, y
 
-Evaluar el desempeño de Magistradas y Magistrados, Juezas y Jueces de primera instancia.
+III. Evaluar el desempeño de Magistradas y Magistrados, Juezas y Jueces de primera instancia.
 
 El Tribunal de Disciplina se integrará por tres personas electas por la ciudadanía a nivel estatal conforme al procedimiento establecido en el artículo 102 de esta Constitución.
 
@@ -3411,9 +3411,9 @@ El Tribunal de Disciplina Judicial evaluará el desempeño de las Magistradas y 
 
 La ley señalará las áreas intervinientes en los procesos de evaluación y seguimiento de resultados, garantizando la imparcialidad y objetividad de las personas evaluadoras, así como los procedimientos para ordenar las siguientes medidas correctivas o sancionadoras cuando la evaluación resulte insatisfactoria:
 
-Medidas de fortalecimiento, consistentes en actividades de capacitación y otras tendientes a reforzar los conocimientos o competencias de la persona evaluada, a cuyo término se aplicará una nueva evaluación, y
+a) Medidas de fortalecimiento, consistentes en actividades de capacitación y otras tendientes a reforzar los conocimientos o competencias de la persona evaluada, a cuyo término se aplicará una nueva evaluación, y
 
-Cuando la persona servidora pública no acredite favorablemente la evaluación que derive de las medidas correctivas ordenadas o se niegue a acatarlas, el Tribunal de Disciplina Judicial podrá ordenar su suspensión de hasta un año y determinar las acciones y condiciones para su restitución. Transcurrido el año de suspensión sin acreditar satisfactoriamente la evaluación, el Tribunal de Disciplina Judicial resolverá de manera fundada y motivada la destitución de la persona servidora pública, sin responsabilidad para el Poder Judicial.
+b) Cuando la persona servidora pública no acredite favorablemente la evaluación que derive de las medidas correctivas ordenadas o se niegue a acatarlas, el Tribunal de Disciplina Judicial podrá ordenar su suspensión de hasta un año y determinar las acciones y condiciones para su restitución. Transcurrido el año de suspensión sin acreditar satisfactoriamente la evaluación, el Tribunal de Disciplina Judicial resolverá de manera fundada y motivada la destitución de la persona servidora pública, sin responsabilidad para el Poder Judicial.
 
 ###### Artículo 110 TER.
 
@@ -3481,7 +3481,7 @@ Los Municipios tienen personalidad jurídica propia y constituyen un nivel de go
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 21 DE MAYO DE 2026*
 
-Cada Municipio será gobernado por un Ayuntamiento de elección popular directa, integrado por una persona Presidenta Municipal, una persona Síndica Municipal y el número de regidurías que la ley determine, garantizándose la paridad y alternancia entre mujeres y hombres, conforme a la ley reglamentaria.
+I. Cada Municipio será gobernado por un Ayuntamiento de elección popular directa, integrado por una persona Presidenta Municipal, una persona Síndica Municipal y el número de regidurías que la ley determine, garantizándose la paridad y alternancia entre mujeres y hombres, conforme a la ley reglamentaria.
 
 *REFORMADO, P.O. 30 DE JUNIO DE 2015*
 
@@ -3491,31 +3491,31 @@ Los servidores públicos antes mencionados podrán ser reelectos en los término
 
 Para ser miembro de un Ayuntamiento se requiere:
 
-Ser ciudadano en ejercicio de sus derechos políticos;
+a) Ser ciudadano en ejercicio de sus derechos políticos;
 
-(DEROGADO, P.O. 30 DE JUNIO DE 2015)
+b) (DEROGADO, P.O. 30 DE JUNIO DE 2015)
 
-Estar avecindado en el municipio, por un período no menor de un año inmediato anterior al día de la elección;
+c) Estar avecindado en el municipio, por un período no menor de un año inmediato anterior al día de la elección;
 
-No pertenecer a las fuerzas armadas permanentes federales, a las fuerzas de seguridad pública estatales o de la seguridad pública municipal;
+d) No pertenecer a las fuerzas armadas permanentes federales, a las fuerzas de seguridad pública estatales o de la seguridad pública municipal;
 
 *REFORMADO, P.O. 1 DE NOVIEMBRE DE 2008*
 
-No ser servidora o servidor público municipal, del Estado o de la Federación, con facultades ejecutivas;
+e) No ser servidora o servidor público municipal, del Estado o de la Federación, con facultades ejecutivas;
 
-No pertenecer al estado eclesiástico ni ser ministro de algún culto;
+f) No pertenecer al estado eclesiástico ni ser ministro de algún culto;
 
-No haber sido sentenciado por delitos intencionales; y
+g) No haber sido sentenciado por delitos intencionales; y
 
-Tener un modo honesto de vivir.
+h) Tener un modo honesto de vivir.
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 30 DE JUNIO DE 2015*
 
-En los municipios indígenas, además de lo establecido en los incisos anteriores, se requerirá haber cumplido con las obligaciones comunitarias establecidas en sus sistemas normativos.
+i) En los municipios indígenas, además de lo establecido en los incisos anteriores, se requerirá haber cumplido con las obligaciones comunitarias establecidas en sus sistemas normativos.
 
 *ADICIONADO, P.O. 20 DE FEBRERO DE 2023*
 
-No haber sido condenada o condenado mediante resolución firme por delitos cometidos por razones de género; por violencia familiar; por delitos sexuales y no estar inscrito como persona deudora alimentaria morosa en cualquier registro oficial a menos que acredite estar al corriente del pago, cancele en su totalidad la deuda o bien, tramite el descuento pertinente ante las instancias que así correspondan, en términos de lo dispuesto en la ley de la materia.
+j) No haber sido condenada o condenado mediante resolución firme por delitos cometidos por razones de género; por violencia familiar; por delitos sexuales y no estar inscrito como persona deudora alimentaria morosa en cualquier registro oficial a menos que acredite estar al corriente del pago, cancele en su totalidad la deuda o bien, tramite el descuento pertinente ante las instancias que así correspondan, en términos de lo dispuesto en la ley de la materia.
 
 *REFORMADO, P.O. 30 DE JUNIO DE 2015*
 
@@ -3569,15 +3569,15 @@ La organización y regulación del funcionamiento de los Municipios, estará det
 
 La representación política y administrativa de los Municipios fuera del territorio del Estado, corresponde al Ejecutivo, como representante de toda la Entidad.
 
-Los Municipios a través de sus Ayuntamientos, administrarán libremente su hacienda, la cual se compondrá de sus bienes propios y de los rendimientos que éstos produzcan, así como de las contribuciones e ingresos que la Legislatura del Estado establezca a su favor y en todo caso:
+II. Los Municipios a través de sus Ayuntamientos, administrarán libremente su hacienda, la cual se compondrá de sus bienes propios y de los rendimientos que éstos produzcan, así como de las contribuciones e ingresos que la Legislatura del Estado establezca a su favor y en todo caso:
 
-\- Percibirán las contribuciones, incluyendo tasas adicionales que establezca el Estado sobre la propiedad inmobiliaria, de su fraccionamiento, división, consolidación, traslación y mejoras, así como las que tengan por base el cambio de valor de los inmuebles.
+a). - Percibirán las contribuciones, incluyendo tasas adicionales que establezca el Estado sobre la propiedad inmobiliaria, de su fraccionamiento, división, consolidación, traslación y mejoras, así como las que tengan por base el cambio de valor de los inmuebles.
 
 Los Municipios podrán celebrar convenios con el Estado para que éste se haga cargo de algunas de las funciones relacionadas con la administración de esas contribuciones.
 
-\- Las participaciones federales, que serán cubiertas por la Federación a los Municipios, con arreglo a las bases, montos y plazos que anualmente se determinen por las Legislaturas de los Estados, y
+b). - Las participaciones federales, que serán cubiertas por la Federación a los Municipios, con arreglo a las bases, montos y plazos que anualmente se determinen por las Legislaturas de los Estados, y
 
-\- Los ingresos derivados de la prestación de servicios públicos a su cargo.
+c). - Los ingresos derivados de la prestación de servicios públicos a su cargo.
 
 Las leyes locales no establecerán exenciones o subsidios respecto de las mismas contribuciones, a favor de personas físicas o morales, ni a instituciones oficiales o privadas. Solo los bienes del dominio público de la Federación, de los Estados o de los Municipios estarán exentos de dichas contribuciones, salvo que tales bienes sean utilizados por entidades paraestatales o por particulares, bajo cualquier título, para fines administrativos o propósitos distintos a los de su objeto público.
 
@@ -3595,79 +3595,79 @@ Los ayuntamientos por conducto del Presidente Municipal, presentarán a la Audit
 
 En el año que concluya su mandato, los Ayuntamientos presentarán dicha Cuenta Pública a la Auditoria Superior de Fiscalización del Estado de Oaxaca, conforme a los plazos y procedimientos que se establezcan legalmente;
 
-Los Municipios tendrán a su cargo las funciones y servicios públicos siguientes:
+III. Los Municipios tendrán a su cargo las funciones y servicios públicos siguientes:
 
 *REFORMADO, P.O. 9 DE MAYO DE 2020*
 
-\- Agua potable, drenaje, alcantarillado, así como el tratamiento de aguas residuales municipales, industriales, agrícolas y de servicios.
+a). - Agua potable, drenaje, alcantarillado, así como el tratamiento de aguas residuales municipales, industriales, agrícolas y de servicios.
 
-\- Alumbrado público.
+b). - Alumbrado público.
 
-\- Limpia, recolección, traslado, tratamiento y disposición final de residuos.
+c). - Limpia, recolección, traslado, tratamiento y disposición final de residuos.
 
-\- Mercados y centrales de abasto.
+d). - Mercados y centrales de abasto.
 
-\- Panteones.
+e). - Panteones.
 
-\- Rastro.
+f). - Rastro.
 
-\- Calles, parques y jardines y su equipamiento.
+g). - Calles, parques y jardines y su equipamiento.
 
-\- Seguridad pública, en los términos del Artículo 21 de la Constitución General de la República, policía preventiva municipal y tránsito; así como protección civil.
+h). - Seguridad pública, en los términos del Artículo 21 de la Constitución General de la República, policía preventiva municipal y tránsito; así como protección civil.
 
-\- Los demás que la Legislatura Local determine según las condiciones territoriales y socioeconómicas de los Municipios; así como su capacidad administrativa y financiera.
+i). - Los demás que la Legislatura Local determine según las condiciones territoriales y socioeconómicas de los Municipios; así como su capacidad administrativa y financiera.
 
 Sin perjuicio de su competencia constitucional y de la forma de su integración en el desempeño de sus funciones o la prestación de los servicios a su cargo, todos los municipios observarán lo dispuesto por las leyes federales y estatales.
 
 Los Municipios del Estado de Oaxaca, previo acuerdo entre sus Ayuntamientos y con sujeción a la ley, podrán coordinarse y asociarse para la más eficaz prestación de los servicios públicos o el mejor ejercicio de las funciones que les corresponda. En este caso y tratándose de la asociación de Municipios de dos o más Estados, cada Ayuntamiento deberá de contar con la aprobación de la Legislatura del Estado. Asimismo, cuando a juicio del Ayuntamiento respectivo sea necesario, podrán celebrar convenios con el Estado para que éste de manera directa o a través del organismo correspondiente, se haga cargo en forma temporal de alguno de ellos o bien se presten o ejerzan coordinadamente por el Estado y el propio Municipio. Y a falta de convenio, se sujetarán a lo dispuesto por las fracciones XVI y XVII del Artículo 59 de esta Constitución.
 
-Los Municipios, en los términos de las leyes federales y estatales relativas, estarán facultados para:
+IV. Los Municipios, en los términos de las leyes federales y estatales relativas, estarán facultados para:
 
-\- Formular, aprobar y administrar la zonificación y planes de desarrollo urbano municipal;
+a). - Formular, aprobar y administrar la zonificación y planes de desarrollo urbano municipal;
 
-\- Participar en la creación y administración de sus reservas territoriales;
+b). - Participar en la creación y administración de sus reservas territoriales;
 
-\- Participar en la formulación de planes de desarrollo regional, los cuales deberán estar en concordancia con los planes generales de la materia. Cuando la Federación o el Estado elaboren proyectos de desarrollo regional deberán asegurar la participación de los Municipios;
+c). - Participar en la formulación de planes de desarrollo regional, los cuales deberán estar en concordancia con los planes generales de la materia. Cuando la Federación o el Estado elaboren proyectos de desarrollo regional deberán asegurar la participación de los Municipios;
 
-\- Autorizar, controlar y vigilar la utilización del suelo, en el ámbito de su competencia, en sus jurisdicciones territoriales;
+d). - Autorizar, controlar y vigilar la utilización del suelo, en el ámbito de su competencia, en sus jurisdicciones territoriales;
 
-\- Intervenir en la regularización de la tenencia de la tierra urbana;
+e). - Intervenir en la regularización de la tenencia de la tierra urbana;
 
-\- Otorgar licencias y permisos para construcciones;
+f). - Otorgar licencias y permisos para construcciones;
 
-\- Participar en la creación y administración de zonas de reserva ecológica y en la elaboración y aplicación de programas de ordenamiento en esta materia;
+g). - Participar en la creación y administración de zonas de reserva ecológica y en la elaboración y aplicación de programas de ordenamiento en esta materia;
 
-\- Intervenir en la formulación y aplicación de programas de transporte público de pasajeros cuando aquellos afecten su ámbito territorial; e
+h). - Intervenir en la formulación y aplicación de programas de transporte público de pasajeros cuando aquellos afecten su ámbito territorial; e
 
-\- Celebrar convenios para la administración y custodia de las zonas federales.
+i). - Celebrar convenios para la administración y custodia de las zonas federales.
 
 En lo conducente y de conformidad a los fines señalados en el Párrafo tercero del Artículo 27 de la Constitución General, expedirán los reglamentos y disposiciones administrativas que fueren necesarios.
 
 Cuando dos o más centros urbanos situados en territorios municipales de dos o más entidades federativas, formen o tiendan a formar una continuidad demográfica, la Federación, las Entidades Federativas y los Municipios respectivos, en el ámbito de sus competencias, planearán y regularán de manera conjunta y coordinada el desarrollo de dichos centros con apego a la ley federal de la materia.
 
-Los Municipios del Estado y las Comunidades Indígenas del mismo, podrán asociarse libremente, tomando en consideración su filiación étnica e histórica, para formar asociaciones de Pueblos y Comunidades Indígenas que tengan por objeto:
+V. Los Municipios del Estado y las Comunidades Indígenas del mismo, podrán asociarse libremente, tomando en consideración su filiación étnica e histórica, para formar asociaciones de Pueblos y Comunidades Indígenas que tengan por objeto:
 
-\- El estudio de los problemas locales.
+a). - El estudio de los problemas locales.
 
-\- La realización de programas de desarrollo común.
+b). - La realización de programas de desarrollo común.
 
-\- El establecimiento de cuerpos de asesoramiento técnicos.
+c). - El establecimiento de cuerpos de asesoramiento técnicos.
 
-\- La capacitación de sus funcionarios y empleados.
+d). - La capacitación de sus funcionarios y empleados.
 
-\- La instrumentación de programas de urbanismo, y
+e). - La instrumentación de programas de urbanismo, y
 
-\- Las demás que tiendan a promover el bienestar y progreso de sus respectivas comunidades y pueblos.
+f). - Las demás que tiendan a promover el bienestar y progreso de sus respectivas comunidades y pueblos.
 
-Los conflictos que se susciten entre los diversos Municipios del Estado, serán resueltos por convenios que éstos celebren, con aprobación del Congreso Local. Cuando dichos conflictos tengan carácter contencioso, serán resueltos por el Tribunal Superior de Justicia del Estado.
+VI. Los conflictos que se susciten entre los diversos Municipios del Estado, serán resueltos por convenios que éstos celebren, con aprobación del Congreso Local. Cuando dichos conflictos tengan carácter contencioso, serán resueltos por el Tribunal Superior de Justicia del Estado.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 21 DE SEPTIEMBRE DE 2009*
 
-La Policía Preventiva Municipal estará al mando del Presidente Municipal, en los términos de la Ley de Seguridad Pública y reglamentos correspondientes. Aquella acatará las órdenes que el Gobernador del Estado le transmita en aquellos casos que éste juzgue como de fuerza mayor o alteración grave del orden público.
+VII. La Policía Preventiva Municipal estará al mando del Presidente Municipal, en los términos de la Ley de Seguridad Pública y reglamentos correspondientes. Aquella acatará las órdenes que el Gobernador del Estado le transmita en aquellos casos que éste juzgue como de fuerza mayor o alteración grave del orden público.
 
 El Ejecutivo Federal tendrá el mando de la fuerza pública en los lugares donde resida habitual o transitoriamente.
 
-La administración de justicia de cada Municipio estará a cargo de uno o más servidores públicos que se llamarán Alcaldes, por cada Alcalde Propietario habrá dos Suplentes que llevarán su respectivo número de orden, durarán en su cargo un año, y serán designados por la mayoría de los integrantes del Ayuntamiento.
+VIII. La administración de justicia de cada Municipio estará a cargo de uno o más servidores públicos que se llamarán Alcaldes, por cada Alcalde Propietario habrá dos Suplentes que llevarán su respectivo número de orden, durarán en su cargo un año, y serán designados por la mayoría de los integrantes del Ayuntamiento.
 
 *ADICIONADO [N. DE E. REFORMADO], P.O. 24 DE AGOSTO DE 2019*
 
@@ -3679,7 +3679,7 @@ Los Alcaldes son auxiliares de los Jueces y Tribunales del Estado, la Ley Orgán
 
 *REFORMADA, P.O. 23 DE OCTUBRE DE 2021*
 
-Cada Ayuntamiento procurará contar con una Regiduría de Derechos Humanos encargada de la protección, defensa, promoción, estudio, divulgación y vigilancia de los derechos humanos. Asimismo, deberá contar con una Regiduría de Igualdad de Género, que tendrá como objetivo promover la participación igualitaria de las mujeres en los ámbitos de la vida social, económica, política, cultural y familiar de la comunidad y la eliminación de todo acto discriminatorio que contravenga la igualdad de género, y los derechos humanos de las mujeres; y
+IX. Cada Ayuntamiento procurará contar con una Regiduría de Derechos Humanos encargada de la protección, defensa, promoción, estudio, divulgación y vigilancia de los derechos humanos. Asimismo, deberá contar con una Regiduría de Igualdad de Género, que tendrá como objetivo promover la participación igualitaria de las mujeres en los ámbitos de la vida social, económica, política, cultural y familiar de la comunidad y la eliminación de todo acto discriminatorio que contravenga la igualdad de género, y los derechos humanos de las mujeres; y
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE ENERO DE 2026*
 
@@ -3687,7 +3687,7 @@ Los Municipios, deberán crear un área específica de atención integral a las 
 
 *ADICIONADA, P.O. 23 DE OCTUBRE DE 2021*
 
-Los Ayuntamientos del Estado deberán elaborar, publicar y actualizar sus respectivos Atlas Municipales de Riesgos, de forma periódica, en un término máximo de cinco años, conforme a los criterios emitidos por la Federación.
+X. Los Ayuntamientos del Estado deberán elaborar, publicar y actualizar sus respectivos Atlas Municipales de Riesgos, de forma periódica, en un término máximo de cinco años, conforme a los criterios emitidos por la Federación.
 
 ### Título SEXTO · DE LOS ÓRGANOS AUTÓNOMOS DEL ESTADO
 
@@ -3713,9 +3713,9 @@ La protección y promoción de los derechos humanos en el Estado Libre y soberan
 
 La Defensoría tendrá las siguientes atribuciones:
 
-Conocer de las quejas que presente cualquier persona, sobre actos u omisiones de naturaleza administrativa que se consideren violatorios de los derechos humanos y provengan de cualquier servidor público del Estado o los Municipios, con excepción de los actos u omisiones del Poder Judicial del Estado;
+I. Conocer de las quejas que presente cualquier persona, sobre actos u omisiones de naturaleza administrativa que se consideren violatorios de los derechos humanos y provengan de cualquier servidor público del Estado o los Municipios, con excepción de los actos u omisiones del Poder Judicial del Estado;
 
-Formular recomendaciones públicas no vinculatorias, propuestas, informes, así como denuncias y quejas a las autoridades respectivas. No tendrá competencia para intervenir o conocer de quejas referentes a asuntos, laborales, electorales y jurisdiccionales;
+II. Formular recomendaciones públicas no vinculatorias, propuestas, informes, así como denuncias y quejas a las autoridades respectivas. No tendrá competencia para intervenir o conocer de quejas referentes a asuntos, laborales, electorales y jurisdiccionales;
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 30 DE JUNIO DE 2015*
 
@@ -3723,19 +3723,19 @@ Antes de emitir sus recomendaciones, conocer, adecuar y coordinar los sistemas n
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Conocer de las quejas que presenten los pueblos y comunidades indígenas y afromexicanas, sobre actos u omisiones de naturaleza administrativa que se consideren violatorios de los derechos colectivos y provengan de cualquier servidor público del Estado o los Municipios, con excepción de los actos u omisiones del Poder Judicial del Estado;
+III. Conocer de las quejas que presenten los pueblos y comunidades indígenas y afromexicanas, sobre actos u omisiones de naturaleza administrativa que se consideren violatorios de los derechos colectivos y provengan de cualquier servidor público del Estado o los Municipios, con excepción de los actos u omisiones del Poder Judicial del Estado;
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-Todo servidor público está obligado a responder las recomendaciones que les presenten estos órganos. Cuando las recomendaciones emitidas no sean aceptadas o cumplidas por las autoridades o servidores públicos, éstos deberán fundar, motivar y hacer pública su negativa. Ante el incumplimiento reiterado de sus recomendaciones, la Defensoría podrá hacerlas del conocimiento del Congreso y de la autoridad que estime pertinente para los efectos procedentes; y
+IV. Todo servidor público está obligado a responder las recomendaciones que les presenten estos órganos. Cuando las recomendaciones emitidas no sean aceptadas o cumplidas por las autoridades o servidores públicos, éstos deberán fundar, motivar y hacer pública su negativa. Ante el incumplimiento reiterado de sus recomendaciones, la Defensoría podrá hacerlas del conocimiento del Congreso y de la autoridad que estime pertinente para los efectos procedentes; y
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2017*
 
-A la Defensoría de los Derechos Humanos del Pueblo de Oaxaca le corresponde velar en el establecimiento de sus políticas públicas, así como en los actos que realice; salvaguarde y promueva la correcta aplicación y cumplimiento del principio del Interés Superior de la niñez, así como observar que se respeten y garanticen los Derechos de las Niñas, Niños y Adolescentes;
+V. A la Defensoría de los Derechos Humanos del Pueblo de Oaxaca le corresponde velar en el establecimiento de sus políticas públicas, así como en los actos que realice; salvaguarde y promueva la correcta aplicación y cumplimiento del principio del Interés Superior de la niñez, así como observar que se respeten y garanticen los Derechos de las Niñas, Niños y Adolescentes;
 
 *ADICIONADA, P.O. 8 DE DICIEMBRE DE 2017*
 
-Las demás que le atribuyan esta Constitución y las leyes.
+VI. Las demás que le atribuyan esta Constitución y las leyes.
 
 *REFORMADO, P.O. 20 DE FEBRERO DE 2023*
 
@@ -3767,15 +3767,15 @@ Para ser Fiscal General del Estado de Oaxaca, se requiere: ser ciudadana o ciuda
 
 El cargo de Fiscal General del Estado de Oaxaca durará siete años, y cada periodo será desempeñado de manera alternada entre una mujer y un hombre. Su designación y remoción será conforme a lo siguiente:
 
-A partir de la ausencia definitiva del Fiscal General del Estado de Oaxaca, el Congreso del Estado, contará con veinte días para integrar una lista de al menos diez candidatos al cargo, aprobada por las dos terceras partes de los Diputados presentes, la cual enviará al Ejecutivo del Estado.
+I. A partir de la ausencia definitiva del Fiscal General del Estado de Oaxaca, el Congreso del Estado, contará con veinte días para integrar una lista de al menos diez candidatos al cargo, aprobada por las dos terceras partes de los Diputados presentes, la cual enviará al Ejecutivo del Estado.
 
 En sus recesos, la Diputación Permanente convocará a un período extraordinario.
 
 Si el Ejecutivo del Estado, no recibe la lista en el plazo antes señalado, enviará libremente al Congreso del Estado una terna y designará provisionalmente al Fiscal General del Estado de Oaxaca, quien ejercerá sus funciones hasta en tanto se realice la designación definitiva conforme a lo establecido en este artículo. En este caso, el Fiscal General designado podrá formar parte de la terna.
 
-Recibida la lista a que se refiere la fracción anterior, dentro de los diez días siguientes el Titular del Ejecutivo del Estado formulará una terna y la enviará a la consideración del Congreso del Estado.
+II. Recibida la lista a que se refiere la fracción anterior, dentro de los diez días siguientes el Titular del Ejecutivo del Estado formulará una terna y la enviará a la consideración del Congreso del Estado.
 
-El Congreso, con base en la terna y previa comparecencia de las personas propuestas, designará al Fiscal General del Estado de Oaxaca con el voto de las dos terceras partes de los miembros presentes dentro del plazo de diez días.
+III. El Congreso, con base en la terna y previa comparecencia de las personas propuestas, designará al Fiscal General del Estado de Oaxaca con el voto de las dos terceras partes de los miembros presentes dentro del plazo de diez días.
 
 En caso de que el ejecutivo no envíe la terna a la que se refiere la fracción anterior, el Congreso del Estado tendrá diez días para designar al Fiscal General del Estado de Oaxaca de entre los candidatos de la lista que señala la fracción I, mismo que será designado por el voto de las dos terceras partes de los miembros presentes.
 
@@ -3809,45 +3809,45 @@ El Tribunal Electoral del Estado de Oaxaca, es un órgano especializado, autóno
 
 *REFORMADA, P.O. 14 DE MARZO DE 2025*
 
-Conocer de los recursos y medios de impugnación que se interpongan respecto de las elecciones de Gobernador o Gobernadora del Estado, Diputados o Diputadas, Magistradas o Magistrados, Juezas o Jueces de primera instancia y laborales, y Concejales de los Ayuntamientos por los regímenes de partidos políticos y de sistemas normativos indígenas, de la revocación de mandato del Gobernador del Estado, así como de todas las demás controversias que determine la ley respectiva;
+I. Conocer de los recursos y medios de impugnación que se interpongan respecto de las elecciones de Gobernador o Gobernadora del Estado, Diputados o Diputadas, Magistradas o Magistrados, Juezas o Jueces de primera instancia y laborales, y Concejales de los Ayuntamientos por los regímenes de partidos políticos y de sistemas normativos indígenas, de la revocación de mandato del Gobernador del Estado, así como de todas las demás controversias que determine la ley respectiva;
 
-Resolver en única instancia las impugnaciones que se presenten en contra de la elección de Gobernador del Estado;
+II. Resolver en única instancia las impugnaciones que se presenten en contra de la elección de Gobernador del Estado;
 
-Realizar el cómputo final y la calificación de la elección de Gobernador del Estado, una vez resueltas las impugnaciones que se hubieren interpuesto sobre la misma, o cuando se tenga constancia de que no se presentó ningún recurso, procediendo a formular la declaratoria de Gobernador electo, respecto del candidato que hubiese obtenido el mayor número de votos, comunicándolo a la Legislatura para difundirlo mediante Bando Solemne y por otros medios idóneos;
+III. Realizar el cómputo final y la calificación de la elección de Gobernador del Estado, una vez resueltas las impugnaciones que se hubieren interpuesto sobre la misma, o cuando se tenga constancia de que no se presentó ningún recurso, procediendo a formular la declaratoria de Gobernador electo, respecto del candidato que hubiese obtenido el mayor número de votos, comunicándolo a la Legislatura para difundirlo mediante Bando Solemne y por otros medios idóneos;
 
-Resolver los procedimientos especiales sancionadores instruidos por el Instituto Estatal Electoral y de Participación Ciudadana de Oaxaca, en los términos previstos en la Ley General de Instituciones y Procedimientos Electorales y la ley;
+IV. Resolver los procedimientos especiales sancionadores instruidos por el Instituto Estatal Electoral y de Participación Ciudadana de Oaxaca, en los términos previstos en la Ley General de Instituciones y Procedimientos Electorales y la ley;
 
-Se preverán los plazos convenientes para el desahogo de todas las instancias de impugnación, tomando en cuenta el principio de definitividad de los procesos electorales.
+V. Se preverán los plazos convenientes para el desahogo de todas las instancias de impugnación, tomando en cuenta el principio de definitividad de los procesos electorales.
 
-Podrá decretar la nulidad de una elección de conformidad con el sistema de nulidades de las elecciones locales por violaciones graves, dolosas y determinantes en los siguientes casos:
+VI. Podrá decretar la nulidad de una elección de conformidad con el sistema de nulidades de las elecciones locales por violaciones graves, dolosas y determinantes en los siguientes casos:
 
-Se exceda el gasto de campaña en un cinco por ciento del monto total autorizado;
+a) Se exceda el gasto de campaña en un cinco por ciento del monto total autorizado;
 
-Se compre o adquiera cobertura informativa o tiempos en radio y televisión, fuera de los supuestos previstos en la Ley.
+b) Se compre o adquiera cobertura informativa o tiempos en radio y televisión, fuera de los supuestos previstos en la Ley.
 
 *REFORMADO, P.O. 30 DE MAYO DE 2020*
 
-Se reciban o utilicen recursos de procedencia ilícita o recursos públicos en las campañas;
+c) Se reciban o utilicen recursos de procedencia ilícita o recursos públicos en las campañas;
 
 *REFORMADO, P.O. 27 DE JUNIO DE 2026*
 
-Se acredite violencia política contra las mujeres en razón de género;
+d) Se acredite violencia política contra las mujeres en razón de género;
 
 *ADICIONADO, P.O. 27 DE JUNIO DE 2026*
 
-Se acrediten actos de intervención o injerencia extranjera que influyan en los resultados electorales; y
+e) Se acrediten actos de intervención o injerencia extranjera que influyan en los resultados electorales; y
 
 *REFORMADO, P.O. 27 DE JUNIO DE 2026*
 
-Las demás causas previstas en esta Constitución y las causas expresamente establecidas en la Ley.
+f) Las demás causas previstas en esta Constitución y las causas expresamente establecidas en la Ley.
 
-Dichas violaciones deberán acreditarse de manera objetiva y material. Se presumirá que las violaciones son determinantes cuando la diferencia entre la votación obtenida entre el primero y el segundo lugar sea menor al cinco por ciento. En caso de nulidad de la elección, se convocará a una elección extraordinaria, en la que no podrá participar la persona sancionada.
+VII. Dichas violaciones deberán acreditarse de manera objetiva y material. Se presumirá que las violaciones son determinantes cuando la diferencia entre la votación obtenida entre el primero y el segundo lugar sea menor al cinco por ciento. En caso de nulidad de la elección, se convocará a una elección extraordinaria, en la que no podrá participar la persona sancionada.
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2022*
 
-Resolver los medios de impugnación que se presenten para controvertir los resultados de los procesos de revocación de mandato, así como las determinaciones del Instituto Estatal Electoral y de Participación Ciudadana de Oaxaca, sobre la misma materia, de acuerdo con lo previsto en los artículos. 25 apartado D, y 114 BIS fracción I, de esta Constitución; realizar el cómputo final de la votación del proceso de revocación de mandato, una vez resueltas todas las impugnaciones que se hubieren interpuesto; emitir la declaratoria de validez de la revocación de mandato, y las demás que disponga la ley de la materia; y
+VIII. Resolver los medios de impugnación que se presenten para controvertir los resultados de los procesos de revocación de mandato, así como las determinaciones del Instituto Estatal Electoral y de Participación Ciudadana de Oaxaca, sobre la misma materia, de acuerdo con lo previsto en los artículos. 25 apartado D, y 114 BIS fracción I, de esta Constitución; realizar el cómputo final de la votación del proceso de revocación de mandato, una vez resueltas todas las impugnaciones que se hubieren interpuesto; emitir la declaratoria de validez de la revocación de mandato, y las demás que disponga la ley de la materia; y
 
-Las demás atribuciones que le confieran esta Constitución, y las leyes.
+IX. Las demás atribuciones que le confieran esta Constitución, y las leyes.
 
 *REFORMADO, P.O. 20 DE FEBRERO DE 2023*
 
@@ -3883,45 +3883,45 @@ Los concejeros electorales y demás servidores públicos que establezca la ley, 
 
 El Instituto Estatal Electoral y de Participación Ciudadana de Oaxaca ejercerá funciones en las siguientes materias:
 
-Derechos y el acceso a las prerrogativas de los candidatos y partidos políticos;
+a). Derechos y el acceso a las prerrogativas de los candidatos y partidos políticos;
 
-Educación cívica en el fortalecimiento de la vida democrática en la entidad y la promoción de la participación política en igualdad de condiciones con los varones.
+b). Educación cívica en el fortalecimiento de la vida democrática en la entidad y la promoción de la participación política en igualdad de condiciones con los varones.
 
-Preparación de la jornada electoral;
+c). Preparación de la jornada electoral;
 
-Impresión de documentos y la producción de materiales electorales;
+d). Impresión de documentos y la producción de materiales electorales;
 
-Escrutinios y cómputos en los términos que señale la ley;
+e). Escrutinios y cómputos en los términos que señale la ley;
 
-Declaración de validez y el otorgamiento de constancias;
+f). Declaración de validez y el otorgamiento de constancias;
 
-Cómputo de la elección del Gobernador;
+g). Cómputo de la elección del Gobernador;
 
-Resultados preliminares; encuestas o sondeos de opinión; observación electoral, y en conteos rápidos, conforme a los lineamientos a los que se refiere el apartado B de la base V del artículo 41, de la Constitución Política de los Estados Unidos Mexicanos;
+h). Resultados preliminares; encuestas o sondeos de opinión; observación electoral, y en conteos rápidos, conforme a los lineamientos a los que se refiere el apartado B de la base V del artículo 41, de la Constitución Política de los Estados Unidos Mexicanos;
 
-Organización, desarrollo, cómputo y declaración de resultados en los mecanismos de participación ciudadana;
+i). Organización, desarrollo, cómputo y declaración de resultados en los mecanismos de participación ciudadana;
 
-Todas las no reservadas al Instituto Nacional Electoral, y
+j). Todas las no reservadas al Instituto Nacional Electoral, y
 
-Las que determine la ley.
+k). Las que determine la ley.
 
 *ADICIONADO [N. DE E. CON SUS FRACCIONES], P.O. 30 DE JUNIO DE 2015*
 
 El Instituto contará con las siguientes facultades:
 
-Celebrar convenios con el Instituto Nacional Electoral en los términos y condiciones que indiquen la Constitución Política de los Estados Unidos Mexicanos y la ley de la materia;
+I. Celebrar convenios con el Instituto Nacional Electoral en los términos y condiciones que indiquen la Constitución Política de los Estados Unidos Mexicanos y la ley de la materia;
 
-Desempeñar las actividades relativas a la educación cívica, la impresión de documentos y la producción de materiales electorales, impresos y electrónicos, la preparación de la jornada electoral y los procesos de plebiscito, referéndum y, en su caso, revocación de mandato, la realización de cómputos, la calificación y, en su caso, la declaración de validez de las elecciones y el otorgamiento de constancias, así como la remisión del expediente del cómputo al Tribunal Estatal Electoral, para los efectos constitucionales. Asimismo, atenderá lo relativo a los derechos y prerrogativas de los partidos políticos; y ejercerá funciones en materia de resultados preliminares, encuestas o sondeos de opinión, observación electoral, y conteos rápidos, de conformidad con los lineamientos establecidos por el Instituto Nacional Electoral;
+II. Desempeñar las actividades relativas a la educación cívica, la impresión de documentos y la producción de materiales electorales, impresos y electrónicos, la preparación de la jornada electoral y los procesos de plebiscito, referéndum y, en su caso, revocación de mandato, la realización de cómputos, la calificación y, en su caso, la declaración de validez de las elecciones y el otorgamiento de constancias, así como la remisión del expediente del cómputo al Tribunal Estatal Electoral, para los efectos constitucionales. Asimismo, atenderá lo relativo a los derechos y prerrogativas de los partidos políticos; y ejercerá funciones en materia de resultados preliminares, encuestas o sondeos de opinión, observación electoral, y conteos rápidos, de conformidad con los lineamientos establecidos por el Instituto Nacional Electoral;
 
-Integrar y certificar los requisitos de las solicitudes de plebiscito y referéndum para someterlas a consideración ciudadana durante la elección estatal, siempre y cuando la solicitud se realice en un plazo no menor a ciento veinte días previos a la elección de que se trate;
+III. Integrar y certificar los requisitos de las solicitudes de plebiscito y referéndum para someterlas a consideración ciudadana durante la elección estatal, siempre y cuando la solicitud se realice en un plazo no menor a ciento veinte días previos a la elección de que se trate;
 
-Contar con servidores públicos investidos de fe pública para actos de naturaleza electoral, cuyas atribuciones y funcionamiento serán reguladas por la ley.
+IV. Contar con servidores públicos investidos de fe pública para actos de naturaleza electoral, cuyas atribuciones y funcionamiento serán reguladas por la ley.
 
-Presentar iniciativas relativas a la materia electoral;
+V. Presentar iniciativas relativas a la materia electoral;
 
-Garantizar el respeto y fortalecimiento de los sistemas e instituciones políticas de los pueblos indígenas y afromexicano, en particular lo relativo a su libre determinación y autonomía para decidir sus formas de organización política, los procesos de elección y el nombramiento de sus autoridades y representantes en las instancias de gobierno y participación reconocidas en esta Constitución; y
+VI. Garantizar el respeto y fortalecimiento de los sistemas e instituciones políticas de los pueblos indígenas y afromexicano, en particular lo relativo a su libre determinación y autonomía para decidir sus formas de organización política, los procesos de elección y el nombramiento de sus autoridades y representantes en las instancias de gobierno y participación reconocidas en esta Constitución; y
 
-Las demás que le atribuyan la Constitución Política de los Estados Unidos Mexicanos, la Ley General de Partidos Políticos, la Ley General de Instituciones y Procedimientos Electorales, esta Constitución y las leyes.
+VII. Las demás que le atribuyan la Constitución Política de los Estados Unidos Mexicanos, la Ley General de Partidos Políticos, la Ley General de Instituciones y Procedimientos Electorales, esta Constitución y las leyes.
 
 #### Capítulo III · DEL TRIBUNAL DE JUSTICIA ADMINISTRATIVA Y COMBATE A LA CORRUPCIÓN DEL ESTADO DE OAXACA
 
@@ -3987,7 +3987,7 @@ Los Servidores Públicos y particulares que incurran en responsabilidad frente a
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Se impondrán mediante juicio político, las sanciones indicadas en el Artículo 117 de esta Constitución a los servidores públicos señalados en ella, cuando en ejercicio de sus funciones incurran en actos u omisiones que redunden en perjuicio de los intereses públicos fundamentales o de su buen despacho.
+I. Se impondrán mediante juicio político, las sanciones indicadas en el Artículo 117 de esta Constitución a los servidores públicos señalados en ella, cuando en ejercicio de sus funciones incurran en actos u omisiones que redunden en perjuicio de los intereses públicos fundamentales o de su buen despacho.
 
 No procede el juicio político por la mera expresión de ideas;
 
@@ -3997,7 +3997,7 @@ Cualquier ciudadano bajo su más estricta responsabilidad, podrá formular denun
 
 *REFORMADA, P.O. 30 DE JUNIO DE 2015*
 
-La comisión de delitos por parte de cualquier servidor público o particulares que incurran en hechos de corrupción será sancionada en los términos de la legislación penal aplicable.
+II. La comisión de delitos por parte de cualquier servidor público o particulares que incurran en hechos de corrupción será sancionada en los términos de la legislación penal aplicable.
 
 *REFORMADO, P.O. 30 DE NOVIEMBRE DE 2017*
 
@@ -4005,7 +4005,7 @@ La ley determinará los casos y las circunstancias en los que se deban sancionar
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2000*
 
-Se aplicarán sanciones administrativas a los servidores públicos por los actos u omisiones que afecten la legalidad, honradez, lealtad, imparcialidad y eficiencia que deban observar en el desempeño de sus empleos, cargos o comisiones.
+III. Se aplicarán sanciones administrativas a los servidores públicos por los actos u omisiones que afecten la legalidad, honradez, lealtad, imparcialidad y eficiencia que deban observar en el desempeño de sus empleos, cargos o comisiones.
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 30 DE JUNIO DE 2015*
 
@@ -4085,19 +4085,19 @@ El Sistema Estatal de Combate a la Corrupción es la instancia local con equival
 
 *REFORMADA, P.O. 14 DE MARZO DE 2025*
 
-El Sistema Estatal de Combate a la Corrupción del Estado de Oaxaca, contará con un comité coordinador integrado por las personas titulares del órgano encargado de la fiscalización a que se refiere el artículo 65 Bis de esta Constitución; de la Fiscalía Especializada en Materia de Combate a la Corrupción del Estado de Oaxaca; de la Secretaría de Honestidad, Transparencia y Función Pública quien presida el Tribunal de Justicia Administrativa y Combate a la Corrupción del Estado de Oaxaca; un representante del Tribunal de Disciplina Judicial; y otro del Comité de Participación Ciudadana.
+I. El Sistema Estatal de Combate a la Corrupción del Estado de Oaxaca, contará con un comité coordinador integrado por las personas titulares del órgano encargado de la fiscalización a que se refiere el artículo 65 Bis de esta Constitución; de la Fiscalía Especializada en Materia de Combate a la Corrupción del Estado de Oaxaca; de la Secretaría de Honestidad, Transparencia y Función Pública quien presida el Tribunal de Justicia Administrativa y Combate a la Corrupción del Estado de Oaxaca; un representante del Tribunal de Disciplina Judicial; y otro del Comité de Participación Ciudadana.
 
-El Comité de Participación Ciudadana del Sistema deberá integrarse de forma paritaria por cinco ciudadanas o ciudadanos que se hayan destacado por su contribución a la transparencia, la rendición de cuentas o el combate a la corrupción y serán designados en los términos que establezca la ley y,
+II. El Comité de Participación Ciudadana del Sistema deberá integrarse de forma paritaria por cinco ciudadanas o ciudadanos que se hayan destacado por su contribución a la transparencia, la rendición de cuentas o el combate a la corrupción y serán designados en los términos que establezca la ley y,
 
-Corresponderá al Comité Coordinador del Sistema, en los términos que determine la ley:
+III. Corresponderá al Comité Coordinador del Sistema, en los términos que determine la ley:
 
-El diseño y promoción de políticas integrales en materia de fiscalización y control de recursos públicos, de prevención, control y disuasión de faltas administrativas y hechos de corrupción, en especial sobre las causas que los generan;
+a) El diseño y promoción de políticas integrales en materia de fiscalización y control de recursos públicos, de prevención, control y disuasión de faltas administrativas y hechos de corrupción, en especial sobre las causas que los generan;
 
-La determinación de mecanismos de suministro, intercambio, sistematización y actualización de la información que sobre estas materias generen las instituciones competentes de los órdenes de gobierno;
+b) La determinación de mecanismos de suministro, intercambio, sistematización y actualización de la información que sobre estas materias generen las instituciones competentes de los órdenes de gobierno;
 
-El establecimiento de bases y principios para la efectiva coordinación de las autoridades de los órdenes de gobierno en materia de fiscalización y control de los recursos públicos;
+c) El establecimiento de bases y principios para la efectiva coordinación de las autoridades de los órdenes de gobierno en materia de fiscalización y control de los recursos públicos;
 
-La elaboración de un informe anual que contenga los avances y resultados del ejercicio de sus funciones y de la aplicación de políticas y programas en la materia.
+d) La elaboración de un informe anual que contenga los avances y resultados del ejercicio de sus funciones y de la aplicación de políticas y programas en la materia.
 
 Derivado de este informe, podrá emitir recomendaciones no vinculantes a las autoridades, con el objeto de que adopten medidas dirigidas al fortalecimiento institucional para la prevención de faltas administrativas y hechos de corrupción, así como al mejoramiento de su desempeño y del control interno. Las autoridades destinatarias de las recomendaciones informarán al Comité sobre la atención que brinden a las mismas.
 
@@ -4193,33 +4193,33 @@ La educación de los alumnos para ser integral comprenderá además de la enseñ
 
 En las comunidades indígenas bilingües la enseñanza tenderá a conservar el idioma español y las lenguas indígenas de la región.
 
-Garantizada por el Artículo 24 la libertad de creencias, dicha educación será laica y, por tanto, se mantendrá por completo ajena a cualquier doctrina religiosa.
+I. Garantizada por el Artículo 24 la libertad de creencias, dicha educación será laica y, por tanto, se mantendrá por completo ajena a cualquier doctrina religiosa.
 
-El criterio que orientará a esa educación se basará en los resultados del progreso científico, luchará contra la ignorancia y sus efectos, las servidumbres, los fanatismos y los prejuicios. Además:
+II. El criterio que orientará a esa educación se basará en los resultados del progreso científico, luchará contra la ignorancia y sus efectos, las servidumbres, los fanatismos y los prejuicios. Además:
 
-Será democrática, considerando la democracia no sólo como una estructura jurídica y un régimen político, sino como un sistema de vida fundado en el constante mejoramiento económico, social y cultural del pueblo.
+a) Será democrática, considerando la democracia no sólo como una estructura jurídica y un régimen político, sino como un sistema de vida fundado en el constante mejoramiento económico, social y cultural del pueblo.
 
-Será nacional, en cuanto sin hostilidades ni exclusivismos, atenderá a la comprensión de nuestros problemas, al aprovechamiento de nuestros recursos, a la defensa de nuestra independencia política, al aseguramiento de nuestra independencia económica y a la continuidad y acrecentamiento de nuestra cultura, y
+b) Será nacional, en cuanto sin hostilidades ni exclusivismos, atenderá a la comprensión de nuestros problemas, al aprovechamiento de nuestros recursos, a la defensa de nuestra independencia política, al aseguramiento de nuestra independencia económica y a la continuidad y acrecentamiento de nuestra cultura, y
 
 *REFORMADO, P.O. 27 DE NOVIEMBRE DE 2013*
 
-Contribuirá a la mejor convivencia humana, a fin de fortalecer el aprecio y respeto por la diversidad cultural, la dignidad de la persona, la integridad de la familia, la convicción del interés general de la sociedad, los ideales de fraternidad e igualdad de derechos de todos, evitando los privilegios de razas, de religión, de grupos, de sexos o de individuos.
+c) Contribuirá a la mejor convivencia humana, a fin de fortalecer el aprecio y respeto por la diversidad cultural, la dignidad de la persona, la integridad de la familia, la convicción del interés general de la sociedad, los ideales de fraternidad e igualdad de derechos de todos, evitando los privilegios de razas, de religión, de grupos, de sexos o de individuos.
 
-Para dar cumplimiento al tercer Párrafo y fracción II de este Artículo, el Ejecutivo Estatal, en coordinación con la Federación, determinarán los planes y programas de estudio de la educación primaria, secundaria y normal. Para tales efectos, considerará la opinión de los diversos sectores sociales involucrados en la educación, en los términos que la ley señale.
+III. Para dar cumplimiento al tercer Párrafo y fracción II de este Artículo, el Ejecutivo Estatal, en coordinación con la Federación, determinarán los planes y programas de estudio de la educación primaria, secundaria y normal. Para tales efectos, considerará la opinión de los diversos sectores sociales involucrados en la educación, en los términos que la ley señale.
 
-Toda la educación que el Estado imparta será gratuita.
+IV. Toda la educación que el Estado imparta será gratuita.
 
 *REFORMADA, P.O. 27 DE NOVIEMBRE DE 2013*
 
-Además de impartir la educación preescolar, primaria, secundaria y media superior, señaladas en el primer párrafo, el Estado promoverá y atenderá todos los tipos y modalidades educativos incluyendo la educación inicial y la educación superior necesarios para el desarrollo de la Nación, y el Estado, apoyará la investigación científica y tecnológica y alentará el fortalecimiento y difusión de nuestra cultura.
+V. Además de impartir la educación preescolar, primaria, secundaria y media superior, señaladas en el primer párrafo, el Estado promoverá y atenderá todos los tipos y modalidades educativos incluyendo la educación inicial y la educación superior necesarios para el desarrollo de la Nación, y el Estado, apoyará la investigación científica y tecnológica y alentará el fortalecimiento y difusión de nuestra cultura.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 3 DE ABRIL DE 2004*
 
-Los particulares podrán impartir educación en todos sus tipos y modalidades. En los términos que establece la Ley, el Estado otorgará y retirará el reconocimiento de validez oficial a los estudios que se realicen en planteles particulares. En el caso de la educación preescolar, primaria, secundaria y normal, los particulares deberán:
+VI. Los particulares podrán impartir educación en todos sus tipos y modalidades. En los términos que establece la Ley, el Estado otorgará y retirará el reconocimiento de validez oficial a los estudios que se realicen en planteles particulares. En el caso de la educación preescolar, primaria, secundaria y normal, los particulares deberán:
 
-\- Impartir la educación con apego a los mismos fines y criterios que establece el segundo Párrafo y la fracción II, así como cumplir los planes y programas a que se refiere la fracción III, y
+a). - Impartir la educación con apego a los mismos fines y criterios que establece el segundo Párrafo y la fracción II, así como cumplir los planes y programas a que se refiere la fracción III, y
 
-\- Obtener previamente, en cada caso, la autorización expresa del poder público, en los términos que establezca la ley.
+b). - Obtener previamente, en cada caso, la autorización expresa del poder público, en los términos que establezca la ley.
 
 ###### Artículo 127.
 
@@ -4373,11 +4373,11 @@ Dicha remuneración será determinada anual y equitativamente en los Presupuesto
 
 *REFORMADA, P.O. 2 DE NOVIEMBRE DE 2019*
 
-Se considera remuneración o retribución toda percepción en efectivo o en especie, incluyendo dietas, aguinaldos, gratificaciones, premios, recompensas, bonos, estímulos, comisiones, compensaciones y cualquier otra que el servidor público del Estado o del Municipio tenga derecho a percibir, con excepción de los apoyos y los gastos sujetos a comprobación que sean propios del desarrollo del trabajo y los gastos de viaje en actividades oficiales.
+I. Se considera remuneración o retribución toda percepción en efectivo o en especie, incluyendo dietas, aguinaldos, gratificaciones, premios, recompensas, bonos, estímulos, comisiones, compensaciones y cualquier otra que el servidor público del Estado o del Municipio tenga derecho a percibir, con excepción de los apoyos y los gastos sujetos a comprobación que sean propios del desarrollo del trabajo y los gastos de viaje en actividades oficiales.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 2 DE NOVIEMBRE DE 2019*
 
-Ningún servidor público podrá recibir remuneración, en términos de la fracción anterior, por el desempeño de su función, empleo, cargo o comisión, mayor a la establecida para el Gobernador del Estado o Presidente Municipal en el presupuesto público estatal o municipal que corresponda.
+II. Ningún servidor público podrá recibir remuneración, en términos de la fracción anterior, por el desempeño de su función, empleo, cargo o comisión, mayor a la establecida para el Gobernador del Estado o Presidente Municipal en el presupuesto público estatal o municipal que corresponda.
 
 *REFORMADO, P.O. 21 DE MAYO DE 2026*
 
@@ -4385,15 +4385,15 @@ Lo dispuesto en el párrafo anterior es aplicable a todos los poderes del Estado
 
 *REFORMADA, P.O. 2 DE NOVIEMBRE DE 2019*
 
-Ningún servidor público podrá tener una remuneración igual o mayor que su superior jerárquico autorizado en el presupuesto público, salvo que el excedente sea consecuencia del desempeño de varios empleos públicos en los términos del artículo 136 de esta Constitución, que su remuneración sea producto de las condiciones generales de trabajo, derivado de un trabajo técnico calificado o por especialización en su función, la suma de dichas retribuciones no deberá exceder la mitad de la remuneración establecida para el Gobernador del Estado o Presidente Municipal en el presupuesto correspondiente.
+III. Ningún servidor público podrá tener una remuneración igual o mayor que su superior jerárquico autorizado en el presupuesto público, salvo que el excedente sea consecuencia del desempeño de varios empleos públicos en los términos del artículo 136 de esta Constitución, que su remuneración sea producto de las condiciones generales de trabajo, derivado de un trabajo técnico calificado o por especialización en su función, la suma de dichas retribuciones no deberá exceder la mitad de la remuneración establecida para el Gobernador del Estado o Presidente Municipal en el presupuesto correspondiente.
 
 *REFORMADA, P.O. 2 DE NOVIEMBRE DE 2019*
 
-No se concederán ni cubrirán jubilaciones, pensiones o haberes de retiro, ni liquidaciones por servicios prestados, como tampoco préstamos o créditos, sin que estas se encuentren asignadas por la Ley, decreto legislativo, contrato colectivo o condiciones generales de trabajo legalmente pactadas. Estos conceptos no formarán parte de la remuneración. Quedan excluidos los servicios de seguridad que requieran los servidores públicos por razón del cargo desempeñado.
+IV. No se concederán ni cubrirán jubilaciones, pensiones o haberes de retiro, ni liquidaciones por servicios prestados, como tampoco préstamos o créditos, sin que estas se encuentren asignadas por la Ley, decreto legislativo, contrato colectivo o condiciones generales de trabajo legalmente pactadas. Estos conceptos no formarán parte de la remuneración. Quedan excluidos los servicios de seguridad que requieran los servidores públicos por razón del cargo desempeñado.
 
 *REFORMADA, P.O. 2 DE NOVIEMBRE DE 2019*
 
-Las remuneraciones por servicios personales y sus tabuladores serán públicos y deberán especificar y diferenciar la totalidad de sus elementos fijos y variables, tanto en efectivo como en especie.
+V. Las remuneraciones por servicios personales y sus tabuladores serán públicos y deberán especificar y diferenciar la totalidad de sus elementos fijos y variables, tanto en efectivo como en especie.
 
 *REFORMADO, P.O. 16 DE OCTUBRE DE 2021*
 
@@ -5691,9 +5691,9 @@ El Congreso del Estado deberá adecuar la legislación secundaria en material (s
 
 Para efectos de cumplir con lo dispuesto en el artículo 116, fracción IV, inciso n), de la Constitución Política de los Estados Unidos Mexicanos, en el sentido de verificar, al menos, una elección local en la misma fecha en que tenga lugar alguna de las elecciones federales:
 
-Por única ocasión las y los diputados al Congreso del Estado que se elijan el primer domingo de junio de 2016, iniciaran su periodo el 13 de noviembre de 2016 y concluirán el 13 de noviembre de 2018.
+a) Por única ocasión las y los diputados al Congreso del Estado que se elijan el primer domingo de junio de 2016, iniciaran su periodo el 13 de noviembre de 2016 y concluirán el 13 de noviembre de 2018.
 
-Por única ocasión, los integrantes de los ayuntamientos electos por el sistema de partidos políticos y candidatos independientes en el proceso electoral del año 2016, iniciaran su periodo el primero de enero de 2017 y concluirán el 31 de diciembre de 2018.
+b) Por única ocasión, los integrantes de los ayuntamientos electos por el sistema de partidos políticos y candidatos independientes en el proceso electoral del año 2016, iniciaran su periodo el primero de enero de 2017 y concluirán el 31 de diciembre de 2018.
 
 **Transitorio NOVENO.**
 
@@ -5757,11 +5757,11 @@ TERCERO. El Congreso del Estado procederá en un plazo máximo de sesenta días 
 
 Para asegurar la renovación escalonada de los Comisionados en los primeros nombramientos, el Congreso del Estado especificará el periodo de ejercicio para cada comisionado tomando en consideración lo siguiente:
 
-Nombrará a un nuevo comisionado, cuyo mandato concluirá el 1 de septiembre de 2018.
+a) Nombrará a un nuevo comisionado, cuyo mandato concluirá el 1 de septiembre de 2018.
 
-Nombrará a un nuevo comisionado, cuyo mandato concluirá el 1 de septiembre de 2019.
+b) Nombrará a un nuevo comisionado, cuyo mandato concluirá el 1 de septiembre de 2019.
 
-Nombrará a un nuevo comisionado, cuyo mandato concluirá el 1 de septiembre de 2020.
+c) Nombrará a un nuevo comisionado, cuyo mandato concluirá el 1 de septiembre de 2020.
 
 Los actuales Comisionados de la Comisión de Transparencia, Acceso a la Información Pública y Protección de Datos Personales, que en virtud del presente Decreto concluyen sus funciones, tendrán derecho a participar en el proceso de designación de los nuevos comisionados del Instituto de Acceso a la Información Pública y Protección de Datos Personales.
 
@@ -6851,61 +6851,61 @@ Se derogan todas las disposiciones de igual o menor jerarquía que se opongan al
 
 Las y los integrantes del Consejo de Participación Ciudadana serán nombrados conforme al siguiente procedimiento:
 
-En cuanto a la designación de la Comisión de Selección del Consejo de Participación Ciudadana del Sistema Estatal de Combate a la Corrupción, se retoma, hasta el estado en que se encuentre, el proceso iniciado mediante la CONVOCATORIA PÚBLICA PARA LA DESIGNACIÓN DE LAS Y LOS INTEGRANTES DE LA COMISIÓN DE SELECCIÓN DEL COMITÉ DE PARTICIPACIÓN CIUDADANA DEL SISTEMA ESTATAL DE COMBATE A LA CORRUPCIÓN DEL ESTADO DE OAXACA, aprobada mediante el acuerdo número 002 de fecha 24 de febrero de 2021, emitido por la Comisión Permanente de Vigilancia del Sistema Estatal de Combate a la Corrupción de este H. Congreso del Estado, con sustento en el articulo 18 fracción I de la Ley del Sistema Estatal de Combate a la Corrupción expedida mediante el Decreto Número 602 de la Sexagesimal Tercera Legislatura Constitucional del Congreso del Estado de Oaxaca, publicado en el Periódico Oficial del Gobierno del Estado el día veinte de mayo de dos mil diecisiete. En el entendido que las y los Comisionados que designe el Pleno de este Congreso, serán denominados: "Integrantes de la Comisión de Selección del Consejo de Participación Ciudadana del Sistema Estatal de Combate a la Corrupción".
+l. En cuanto a la designación de la Comisión de Selección del Consejo de Participación Ciudadana del Sistema Estatal de Combate a la Corrupción, se retoma, hasta el estado en que se encuentre, el proceso iniciado mediante la CONVOCATORIA PÚBLICA PARA LA DESIGNACIÓN DE LAS Y LOS INTEGRANTES DE LA COMISIÓN DE SELECCIÓN DEL COMITÉ DE PARTICIPACIÓN CIUDADANA DEL SISTEMA ESTATAL DE COMBATE A LA CORRUPCIÓN DEL ESTADO DE OAXACA, aprobada mediante el acuerdo número 002 de fecha 24 de febrero de 2021, emitido por la Comisión Permanente de Vigilancia del Sistema Estatal de Combate a la Corrupción de este H. Congreso del Estado, con sustento en el articulo 18 fracción I de la Ley del Sistema Estatal de Combate a la Corrupción expedida mediante el Decreto Número 602 de la Sexagesimal Tercera Legislatura Constitucional del Congreso del Estado de Oaxaca, publicado en el Periódico Oficial del Gobierno del Estado el día veinte de mayo de dos mil diecisiete. En el entendido que las y los Comisionados que designe el Pleno de este Congreso, serán denominados: "Integrantes de la Comisión de Selección del Consejo de Participación Ciudadana del Sistema Estatal de Combate a la Corrupción".
 
-La Comisión de Selección, una vez instalada, y dentro del plazo de quince días posteriores a dicho acto, deberá emitir una convocatoria, con el objeto de realizar una amplia consulta publica estatal dirigida a toda la sociedad en general, para que presenten sus postulaciones de aspirantes a ocupar el cargo de integrante de (sic) Consejo de Participación Ciudadana del Sistema Estatal de Combate a la Corrupción. La Comisión de Selección deberá designar a cinco integrantes del citado Consejo de Participación Ciudadana. Para ello, definirá la metodología, plazos y criterios de selección de los integrantes del Consejo de Participación Ciudadana y deberá hacerlos públicos; en donde deberá considerar al menos las siguientes características:
+II. La Comisión de Selección, una vez instalada, y dentro del plazo de quince días posteriores a dicho acto, deberá emitir una convocatoria, con el objeto de realizar una amplia consulta publica estatal dirigida a toda la sociedad en general, para que presenten sus postulaciones de aspirantes a ocupar el cargo de integrante de (sic) Consejo de Participación Ciudadana del Sistema Estatal de Combate a la Corrupción. La Comisión de Selección deberá designar a cinco integrantes del citado Consejo de Participación Ciudadana. Para ello, definirá la metodología, plazos y criterios de selección de los integrantes del Consejo de Participación Ciudadana y deberá hacerlos públicos; en donde deberá considerar al menos las siguientes características:
 
-El método de registro y evaluación de los aspirantes;
+a) El método de registro y evaluación de los aspirantes;
 
-Hacer pública la lista de las y los aspirantes;
+b) Hacer pública la lista de las y los aspirantes;
 
-Hacer públicos los documentos que hayan sido entregados para su inscripción en versiones públicas;
+c) Hacer públicos los documentos que hayan sido entregados para su inscripción en versiones públicas;
 
-Hacer publico el cronograma de audiencias;
+d) Hacer publico el cronograma de audiencias;
 
-Deberán efectuarse audiencias publicas en las que se invitará a participar a investigadores, académicos y a organizaciones de la sociedad civil, especialistas en la materia;
+e) Deberán efectuarse audiencias publicas en las que se invitará a participar a investigadores, académicos y a organizaciones de la sociedad civil, especialistas en la materia;
 
-El plazo en que se deberá hacer la designación que al efecto se determine, y que se tomará, en sesión pública, por el voto de la mayoría de sus miembros.
+f) El plazo en que se deberá hacer la designación que al efecto se determine, y que se tomará, en sesión pública, por el voto de la mayoría de sus miembros.
 
 Las y los integrantes del Consejo de Participación Ciudadana del Sistema Estatal de Combate a la Corrupción, para ser designados, deberán reunir los requisitos siguientes:
 
-Ser ciudadano mexicano, residente del Estado y estar en pleno goce y ejercicio de sus derechos civiles;
+a) Ser ciudadano mexicano, residente del Estado y estar en pleno goce y ejercicio de sus derechos civiles;
 
-Experiencia verificable de al menos cinco años en materias de transparencia, evaluación, fiscalización, rendición de cuentas o combate a la corrupción;
+b) Experiencia verificable de al menos cinco años en materias de transparencia, evaluación, fiscalización, rendición de cuentas o combate a la corrupción;
 
-Tener mas de treinta años de edad, al día de la designación;
+c) Tener mas de treinta años de edad, al día de la designación;
 
-Poseer al día de la designación, titulo profesional de nivel licenciatura y contar con los conocimientos y experiencia relacionadas (sic) con la materia de esta Ley que le permitan el desempeño de sus funciones;
+d) Poseer al día de la designación, titulo profesional de nivel licenciatura y contar con los conocimientos y experiencia relacionadas (sic) con la materia de esta Ley que le permitan el desempeño de sus funciones;
 
-Gozar de buena reputación y no haber sido condenado por algún delito;
+e) Gozar de buena reputación y no haber sido condenado por algún delito;
 
-Presentar sus declaraciones de intereses, patrimonial y fiscal cuando proceda, de forma previa a su nombramiento;
+f) Presentar sus declaraciones de intereses, patrimonial y fiscal cuando proceda, de forma previa a su nombramiento;
 
-No haber sido registrado como candidato, ni haber desempeñado cargo alguno de elección popular en los últimos cuatro años anteriores a la designación;
+g) No haber sido registrado como candidato, ni haber desempeñado cargo alguno de elección popular en los últimos cuatro años anteriores a la designación;
 
-No desempeñar ni haber desempeñado cargo de dirección nacional, estatal o municipal en algún partido político en los últimos cuatro años anteriores a la designación;
+h) No desempeñar ni haber desempeñado cargo de dirección nacional, estatal o municipal en algún partido político en los últimos cuatro años anteriores a la designación;
 
-No haber sido miembro, adherente o afiliado a algún partido político, durante los cuatro años anteriores a la fecha de emisión de la convocatoria;
+i) No haber sido miembro, adherente o afiliado a algún partido político, durante los cuatro años anteriores a la fecha de emisión de la convocatoria;
 
-No ser Secretario de Despacho o equivalente, Fiscal General del Estado, Fiscal Especial, Subsecretario o equivalente, Oficial Mayor en la Administración Estatal, Consejero de la Judicatura, o Concejal, a menos que se haya separado de su cargo con un año antes del día de su designación
+j) No ser Secretario de Despacho o equivalente, Fiscal General del Estado, Fiscal Especial, Subsecretario o equivalente, Oficial Mayor en la Administración Estatal, Consejero de la Judicatura, o Concejal, a menos que se haya separado de su cargo con un año antes del día de su designación
 
 Las y los integrantes del Consejo de Participación Ciudadana del Sistema Estatal de Combate a la Corrupción, deberán designarse a más tardar dentro de los cuarenta y cinco días naturales posteriores a la emisión de la convocatoria respectiva.
 
-Por única ocasión las y los integrantes del Consejo de Participación Ciudadana, serán elegidos en los términos siguientes:
+III. Por única ocasión las y los integrantes del Consejo de Participación Ciudadana, serán elegidos en los términos siguientes:
 
-Un integrante que durará en su encargo un año.
+a) Un integrante que durará en su encargo un año.
 
-Un integrante que durará en su encargo dos años.
+b) Un integrante que durará en su encargo dos años.
 
-Un integrante que durará en su encargo tres años.
+c) Un integrante que durará en su encargo tres años.
 
-Un integrante que durará en su encargo cuatro años
+d) Un integrante que durará en su encargo cuatro años
 
-Un integrante que durará en su encargo cinco años
+e) Un integrante que durará en su encargo cinco años
 
-Una vez integrado el Consejo de Participación Ciudadana, estos deberán llevar a cabo la sesión de instalación del Consejo citado, dentro del plazo de veinte días naturales
+IV. Una vez integrado el Consejo de Participación Ciudadana, estos deberán llevar a cabo la sesión de instalación del Consejo citado, dentro del plazo de veinte días naturales
 
-La Presidencia del Consejo de Participación Ciudadana, será determinada por la votación mayoritaria de los miembros del propio Consejo, en observancia al principio de rotación del cargo. Dicha presidencia será determinada en la sesión de instalación del Consejo.
+V. La Presidencia del Consejo de Participación Ciudadana, será determinada por la votación mayoritaria de los miembros del propio Consejo, en observancia al principio de rotación del cargo. Dicha presidencia será determinada en la sesión de instalación del Consejo.
 
 **Transitorio CUARTO.**
 
@@ -7929,9 +7929,9 @@ Se faculta (sic) la Secretaría de Administración, Secretaría de Finanzas y Se
 
 El Honorable Congreso del Estado Libre y Soberano de Oaxaca, con fundamento en el último párrafo del artículo 113 de la Constitución Política de los Estados Unidos Mexicanos, por única ocasión nombrará a un total de nueve ciudadanas y ciudadanos que integrarán una Comisión de Selección por un período de tres años, de la siguiente manera:
 
-Mediante acuerdo parlamentario se deberá aprobar la expedición de una convocatoria en la que las instituciones de educación superior y de investigación, podrán proponer candidatos y candidatas a fin de integrar una Comisión de Selección, para lo cual deberán enviar los documentos que acrediten el perfil solicitado en la convocatoria, en un plazo no mayor a quince días, para seleccionar a cinco integrantes basándose para ello en elementos decisorios que se hayan plasmado en la convocatoria, tomando en cuenta que se hayan destacado por su contribución en materia de fiscalización, de rendición de cuentas y combate a la corrupción.
+a) Mediante acuerdo parlamentario se deberá aprobar la expedición de una convocatoria en la que las instituciones de educación superior y de investigación, podrán proponer candidatos y candidatas a fin de integrar una Comisión de Selección, para lo cual deberán enviar los documentos que acrediten el perfil solicitado en la convocatoria, en un plazo no mayor a quince días, para seleccionar a cinco integrantes basándose para ello en elementos decisorios que se hayan plasmado en la convocatoria, tomando en cuenta que se hayan destacado por su contribución en materia de fiscalización, de rendición de cuentas y combate a la corrupción.
 
-Convocará a organizaciones de la sociedad civil especializadas en materia de fiscalización, de rendición de cuentas y combate a la corrupción, y que demuestran tener experiencia comprobada en dichas materias, para seleccionar a cuatro integrantes, en los mismos términos del inciso anterior.
+b) Convocará a organizaciones de la sociedad civil especializadas en materia de fiscalización, de rendición de cuentas y combate a la corrupción, y que demuestran tener experiencia comprobada en dichas materias, para seleccionar a cuatro integrantes, en los mismos términos del inciso anterior.
 
 El cargo de integrante de la Comisión de Selección será honorario. Quienes funjan como integrantes no podrán ser designados como parte del Comité de Participación Ciudadana por un período de seis años contados a partir de la disolución de la Comisión de Selección.
 
@@ -8091,13 +8091,13 @@ El Órgano Provisional de Administración Judicial tendrá a su cargo la adminis
 
 Quienes integren el Órgano de Administración deberán cumplir los siguientes requisitos:
 
-Ser mexicanos por nacimiento, en pleno ejercicio de sus derechos civiles y políticos;
+a) Ser mexicanos por nacimiento, en pleno ejercicio de sus derechos civiles y políticos;
 
-Contar con experiencia profesional mínima de cinco años;
+b) Contar con experiencia profesional mínima de cinco años;
 
-Contar con título de licenciatura en derecho, economía, actuaría, administración, contabilidad o cualquier título profesional relacionado con las actividades del órgano de administración judicial, con antigüedad mínima de cinco años; y
+c) Contar con título de licenciatura en derecho, economía, actuaría, administración, contabilidad o cualquier título profesional relacionado con las actividades del órgano de administración judicial, con antigüedad mínima de cinco años; y
 
-No estar inhabilitados para desempeñar un cargo o comisión en el servicio público, ni haber sido condenados por delito doloso con sanción privativa de la libertad.
+d) No estar inhabilitados para desempeñar un cargo o comisión en el servicio público, ni haber sido condenados por delito doloso con sanción privativa de la libertad.
 
 Durante el periodo de transición referido en el párrafo anterior, el Consejo de la Judicatura del Poder Judicial del Estado de Oaxaca elaborará de manera conjunta con las Magistradas y Magistrados designados para integrar el Órgano Provisional de Disciplina Judicial, un plan de trabajo que señale de manera detallada la transferencia de los recursos materiales, humanos, financieros y presupuestales al Tribunal de Disciplina Judicial en lo que respecta a las funciones de disciplina y control interno de los integrantes del Poder Judicial; y con los integrantes del órgano de administración judicial, un plan que señale de manera detallada lo que corresponde a sus funciones administrativas y de carrera judicial a que haya lugar.
 

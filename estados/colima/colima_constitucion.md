@@ -46,49 +46,49 @@ Toda persona tiene derecho:
 
 *REFORMADA, P.O. 24 DE NOVIEMBRE DE 2021*
 
-A la vida.
+I. A la vida.
 
 El Estado protegerá y garantizará este derecho en condiciones de dignidad;
 
-A la identidad y a ser registrada de manera inmediata a su nacimiento.
+II. A la identidad y a ser registrada de manera inmediata a su nacimiento.
 
 La autoridad competente expedirá gratuitamente la primera copia certificada del acta de registro de nacimiento;
 
-Al libre acceso a información plural y oportuna, así como a buscar, recibir y difundir información e ideas de toda índole por cualquier medio de expresión;
+III. Al libre acceso a información plural y oportuna, así como a buscar, recibir y difundir información e ideas de toda índole por cualquier medio de expresión;
 
-Al trabajo;
+IV. Al trabajo;
 
-A la protección de la salud;
+V. A la protección de la salud;
 
 *REFORMADA, P.O. 30 DE MAYO DE 2026*
 
-A disfrutar de vivienda adecuada. La Ley establecerá los instrumentos apoyos necesarios a fin de alcanzar tal objetivo.
+VI. A disfrutar de vivienda adecuada. La Ley establecerá los instrumentos apoyos necesarios a fin de alcanzar tal objetivo.
 
 *REFORMADA, P.O. 20 DE OCTUBRE DE 2018*
 
-A que se le administre justicia por los tribunales del Estado.
+VII. A que se le administre justicia por los tribunales del Estado.
 
 En los juicios y procedimientos seguidos en forma de juicio en los que se establezca como regla la oralidad, bastará con que quede constancia de ellos en cualquier medio que dé certeza de su contenido y del cumplimiento de lo previsto en este párrafo.
 
 Siempre que no se afecte la igualdad entre las partes, el debido proceso u otros derechos en los juicios o procedimientos seguidos en forma de juicio, las autoridades deberán privilegiar la solución del conflicto sobre los formalismos procedimentales;
 
-A resolver sus controversias de carácter jurídico a través de la justicia alternativa, mediante procedimientos no jurisdiccionales, en la forma y los términos que establezca la ley;
+VIII. A resolver sus controversias de carácter jurídico a través de la justicia alternativa, mediante procedimientos no jurisdiccionales, en la forma y los términos que establezca la ley;
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 3 DE AGOSTO DE 2019*
 
-A vivir en un medio ambiente sano y seguro para su desarrollo y bienestar:
+IX. A vivir en un medio ambiente sano y seguro para su desarrollo y bienestar:
 
 *ADICIONADO, P.O. 3 DE AGOSTO DE 2019*
 
-La naturaleza, conformada por todos sus ecosistemas y especies como un ente colectivo sujeto de derechos, deberá ser respetada en su existencia, en su restauración y en la regeneración de sus ciclos naturales, así como la conservación de su estructura y funciones ecológicas, en los términos que la ley lo establezca;
+a) La naturaleza, conformada por todos sus ecosistemas y especies como un ente colectivo sujeto de derechos, deberá ser respetada en su existencia, en su restauración y en la regeneración de sus ciclos naturales, así como la conservación de su estructura y funciones ecológicas, en los términos que la ley lo establezca;
 
 *ADICIONADO, P.O. 3 DE AGOSTO DE 2019*
 
-La biodiversidad, los ecosistemas naturales, el patrimonio genético y las especies nativas son bienes comunes y de interés público, por lo que su aprovechamiento será en los términos que la ley lo señale; su protección, preservación y recuperación es corresponsabilidad entre los sectores público, privado y social; y
+b) La biodiversidad, los ecosistemas naturales, el patrimonio genético y las especies nativas son bienes comunes y de interés público, por lo que su aprovechamiento será en los términos que la ley lo señale; su protección, preservación y recuperación es corresponsabilidad entre los sectores público, privado y social; y
 
 *ADICIONADO, P.O. 3 DE AGOSTO DE 2019*
 
-El Estado promoverá el derecho al uso y acceso a las ecotecnologías aplicadas que garanticen el uso de los recursos naturales de manera limpia y cuyo objetivo sea satisfacer las necesidades humanas minimizando el impacto ambiental.
+c) El Estado promoverá el derecho al uso y acceso a las ecotecnologías aplicadas que garanticen el uso de los recursos naturales de manera limpia y cuyo objetivo sea satisfacer las necesidades humanas minimizando el impacto ambiental.
 
 El daño y deterioro ambiental generará responsabilidad para quien lo provoque, en términos de lo dispuesto por la ley;
 
@@ -96,9 +96,9 @@ El daño y deterioro ambiental generará responsabilidad para quien lo provoque,
 
 El Estado generará acciones para garantizar a toda persona el goce de un medio ambiente sano y seguro, conservarlo óptimo para el desarrollo y bienestar de la población, realizando labores de protección, defensa, preservación, restauración y mejoramiento ambiental, garantizando así la calidad de vida, los derechos humanos, y los derechos de la naturaleza.
 
-A que se le prevenga y proteja ante la eventualidad de un riesgo o de un desastre provocado por agentes naturales y humanos, y a recibir auxilio en caso de consumarse el siniestro;
+X. A que se le prevenga y proteja ante la eventualidad de un riesgo o de un desastre provocado por agentes naturales y humanos, y a recibir auxilio en caso de consumarse el siniestro;
 
-A ser indemnizada, en forma equitativa, y conforme a las bases y procedimientos que establezca la ley, cuando sufra lesión en sus bienes y derechos, con motivo de la actividad administrativa irregular del Estado y de los municipios.
+XI. A ser indemnizada, en forma equitativa, y conforme a las bases y procedimientos que establezca la ley, cuando sufra lesión en sus bienes y derechos, con motivo de la actividad administrativa irregular del Estado y de los municipios.
 
 *REFORMADO, P.O. 20 DE OCTUBRE DE 2018*
 
@@ -106,21 +106,21 @@ La obligación del Estado y de los Municipios de resarcir los daños y perjuicio
 
 *REFORMADA, P.O. 18 DE MAYO DE 2019*
 
-A un medio ambiente social que le permita vivir en paz y en armonía con todos los demás seres humanos;
+XII. A un medio ambiente social que le permita vivir en paz y en armonía con todos los demás seres humanos;
 
 *REFORMADA, P.O. 18 DE ABRIL DE 2026*
 
-A acceder a un transporte público de calidad, digno y eficiente el Estado proveerá lo necesario para garantizar dicho acceso;
+XIII. A acceder a un transporte público de calidad, digno y eficiente el Estado proveerá lo necesario para garantizar dicho acceso;
 
 *REFORMADA, P.O. 18 DE ABRIL DE 2026*
 
-Al acceso, disposición y saneamiento de agua para consumo personal y doméstico en forma suficiente, salubre, aceptable y asequible. La ley establecerá la forma, términos y condiciones en que se ejercerá este derecho;
+XIV. Al acceso, disposición y saneamiento de agua para consumo personal y doméstico en forma suficiente, salubre, aceptable y asequible. La ley establecerá la forma, términos y condiciones en que se ejercerá este derecho;
 
 Bajo ninguna circunstancia podrá suspenderse de forma absoluta el acceso y disposición de agua en casas habitación, el Estado tiene la obligación inalienable de garantizar el acceso al mínimo vital de agua potable como un derecho humano. La Ley establecerá la forma, términos y condiciones en que se ejercerá este derecho; y
 
 *ADICIONADA, P.O. 18 DE ABRIL DE 2026*
 
-A vivir una vida libre de violencias, el Estado tiene deberes reforzados de protección con las mujeres, adolescentes, niñas y niños.
+XV. A vivir una vida libre de violencias, el Estado tiene deberes reforzados de protección con las mujeres, adolescentes, niñas y niños.
 
 ###### Artículo 3°.
 
@@ -164,19 +164,19 @@ Las autoridades del estado y de los municipios:
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Fomentarán la participación de la juventud en las actividades sociales y culturales;
+I. Fomentarán la participación de la juventud en las actividades sociales y culturales;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Establecerán un sistema permanente de apoyo e integración social de las personas adultas mayores, para permitirles una vida digna y decorosa:
+II. Establecerán un sistema permanente de apoyo e integración social de las personas adultas mayores, para permitirles una vida digna y decorosa:
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Promoverán el tratamiento, la rehabilitación y la integración de las personas con discapacidad, con el objeto de facilitar su pleno desarrollo; y
+III. Promoverán el tratamiento, la rehabilitación y la integración de las personas con discapacidad, con el objeto de facilitar su pleno desarrollo; y
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Auspiciarán la difusión del deporte, la recreación y la cultura entre la población.
+IV. Auspiciarán la difusión del deporte, la recreación y la cultura entre la población.
 
 *ADICIONADO, P.O. 29 DE ABRIL DE 2023*
 
@@ -196,13 +196,13 @@ B. Toda persona, sin necesidad de acreditar interés alguno o justificar su util
 
 En la interpretación del derecho de acceso a la información deberá prevalecer el principio de máxima publicidad y su ejercicio se regirá por los siguientes principios y bases:
 
-Toda la información en posesión de cualquier autoridad, entidad, órgano u organismo de los poderes Ejecutivo, Legislativo y Judicial del Estado, de los municipios, órganos autónomos, partidos políticos, fideicomisos y fondos públicos, así como de cualquier persona física, moral o sindicato, que reciba y ejerza recursos públicos o realice actos de autoridad en el ámbito del Estado y los municipios, es pública y sólo podrá ser reservada temporalmente por razones de interés público y seguridad, en los términos que fijen las leyes;
+I. Toda la información en posesión de cualquier autoridad, entidad, órgano u organismo de los poderes Ejecutivo, Legislativo y Judicial del Estado, de los municipios, órganos autónomos, partidos políticos, fideicomisos y fondos públicos, así como de cualquier persona física, moral o sindicato, que reciba y ejerza recursos públicos o realice actos de autoridad en el ámbito del Estado y los municipios, es pública y sólo podrá ser reservada temporalmente por razones de interés público y seguridad, en los términos que fijen las leyes;
 
 *REFORMADA, P.O. 16 DE AGOSTO DE 2025*
 
-La información que se refiere a la vida privada y a los datos personales será protegida en los términos y con las excepciones que fijen las leyes. Para tal efecto, los sujetos obligados contarán con las facultades suficientes para su atención.
+II. La información que se refiere a la vida privada y a los datos personales será protegida en los términos y con las excepciones que fijen las leyes. Para tal efecto, los sujetos obligados contarán con las facultades suficientes para su atención.
 
-Los sujetos obligados deberán documentar todo acto que derive del ejercicio de sus facultades, competencias y funciones; la ley determinará los supuestos específicos bajo los cuales procederá la declaración de inexistencia de la información.
+III. Los sujetos obligados deberán documentar todo acto que derive del ejercicio de sus facultades, competencias y funciones; la ley determinará los supuestos específicos bajo los cuales procederá la declaración de inexistencia de la información.
 
 Asimismo, deberán preservar sus documentos en archivos administrativos actualizados, y publicarán, a través de los medios electrónicos disponibles, la información completa y actualizada sobre el ejercicio de los recursos públicos y los indicadores que permitan rendir cuenta del cumplimiento de sus objetivos y de los resultados obtenidos.
 
@@ -214,19 +214,19 @@ La ley establecerá mecanismos de acceso a la información pública y a los dato
 
 *ADICIONADO, P.O. 16 DE AGOSTO DE 2025*
 
-Del Poder Ejecutivo, por conducto de la Contraloría General del Estado, por sí o a través del ente que se determine en la ley respectiva, quien también conocerá de los asuntos en materia de transparencia de los municipios de la entidad y las dependencias y entidades de la administración pública paramunicipal;
+a) Del Poder Ejecutivo, por conducto de la Contraloría General del Estado, por sí o a través del ente que se determine en la ley respectiva, quien también conocerá de los asuntos en materia de transparencia de los municipios de la entidad y las dependencias y entidades de la administración pública paramunicipal;
 
 *ADICIONADO, P.O. 16 DE AGOSTO DE 2025*
 
-Del Poder Judicial, a través del órgano de control y disciplina, por conducto del ente que determinen mediante la ley, reglamento o acuerdo correspondiente, quien conocerá de los asuntos en materia de transparencia de su competencia;
+b) Del Poder Judicial, a través del órgano de control y disciplina, por conducto del ente que determinen mediante la ley, reglamento o acuerdo correspondiente, quien conocerá de los asuntos en materia de transparencia de su competencia;
 
 *ADICIONADO, P.O. 16 DE AGOSTO DE 2025*
 
-Del Poder Legislativo, a través de la contraloría interna, por sí o a través del ente que se determine en la ley o reglamento correspondiente, quien conocerá de los asuntos en materia de transparencia de su competencia; y
+c) Del Poder Legislativo, a través de la contraloría interna, por sí o a través del ente que se determine en la ley o reglamento correspondiente, quien conocerá de los asuntos en materia de transparencia de su competencia; y
 
 *ADICIONADO, P.O. 16 DE AGOSTO DE 2025*
 
-De cada uno de los órganos autónomos previstos en esta Constitución, a través de su órgano interno de control, por conducto del ente que determinen mediante la ley, reglamento o acuerdo correspondiente, quien conocerá de los asuntos en materia de transparencia de su competencia.
+d) De cada uno de los órganos autónomos previstos en esta Constitución, a través de su órgano interno de control, por conducto del ente que determinen mediante la ley, reglamento o acuerdo correspondiente, quien conocerá de los asuntos en materia de transparencia de su competencia.
 
 La inobservancia a las disposiciones en materia de acceso a la información pública será sancionada en los términos que dispongan las leyes.
 
@@ -430,51 +430,51 @@ Son obligaciones de las personas habitantes del Estado:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 4 DE NOVIEMBRE DE 2023*
 
-Si son mexicanas, además de las que determina el artículo 31 de la Constitución Federal:
+I. Si son mexicanas, además de las que determina el artículo 31 de la Constitución Federal:
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2017*
 
-Inscribirse en el Registro Civil;
+a) Inscribirse en el Registro Civil;
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2017*
 
-Presentar el espíritu de solidaridad humana; y
+b) Presentar el espíritu de solidaridad humana; y
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2017*
 
-Respetar los valores cívicos y culturales;
+c) Respetar los valores cívicos y culturales;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 4 DE NOVIEMBRE DE 2023*
 
-Si son extrajeras (sic):
+II. Si son extrajeras (sic):
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2017*
 
-Acatar puntualmente lo establecido en la Constitución Federal, en la presente Constitución y en las disposiciones legales que de ellas emanen;
+a) Acatar puntualmente lo establecido en la Constitución Federal, en la presente Constitución y en las disposiciones legales que de ellas emanen;
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2017*
 
-Contribuir para los gastos públicos que dispongan las leyes; y
+b) Contribuir para los gastos públicos que dispongan las leyes; y
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Obedecer y respetar las instituciones, leyes y autoridades del Estado, sujetándose a los fallos y sentencias de los tribunales, sin intentar otros recursos que los que se conceden a las y los mexicanos; y
+c) Obedecer y respetar las instituciones, leyes y autoridades del Estado, sujetándose a los fallos y sentencias de los tribunales, sin intentar otros recursos que los que se conceden a las y los mexicanos; y
 
 *ADICIONADO [N. DE E. ESTE PÁRRAFO], P.O. 3 DE AGOSTO DE 2019*
 
-Proteger, respetar, defender y contribuir al mejoramiento del medio ambiente, a través de:
+III. Proteger, respetar, defender y contribuir al mejoramiento del medio ambiente, a través de:
 
 *ADICIONADO, P.O. 3 DE AGOSTO DE 2019*
 
-La participación en la toma de decisiones públicas que generen impactos ambientales;
+a) La participación en la toma de decisiones públicas que generen impactos ambientales;
 
 *ADICIONADO, P.O. 3 DE AGOSTO DE 2019*
 
-La salvaguarda de los recursos naturales y su aprovechamiento de manera sostenible; y
+b) La salvaguarda de los recursos naturales y su aprovechamiento de manera sostenible; y
 
 *ADICIONADO, P.O. 3 DE AGOSTO DE 2019*
 
-El respeto a la integridad de los animales como seres sintientes; su protección, cuidado y conservación son de responsabilidad común.
+c) El respeto a la integridad de los animales como seres sintientes; su protección, cuidado y conservación son de responsabilidad común.
 
 #### Capítulo V · DE COLIMENSES Y LA CIUDADANÍA DEL ESTADO
 
@@ -484,13 +484,13 @@ El respeto a la integridad de los animales como seres sintientes; su protección
 
 Son colimenses:
 
-Por nacimiento:
+I. Por nacimiento:
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Los varones y las mujeres nacidos en territorio del Estado, sea cual fuere la nacionalidad de su padre y madre; y
+a) Los varones y las mujeres nacidos en territorio del Estado, sea cual fuere la nacionalidad de su padre y madre; y
 
-Los varones y las mujeres nacidos fuera del territorio del Estado, de padre o madre colimense por nacimiento;
+b) Los varones y las mujeres nacidos fuera del territorio del Estado, de padre o madre colimense por nacimiento;
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
@@ -498,7 +498,7 @@ Ninguna persona colimense por nacimiento podrá ser privada de dicha calidad.
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Por adopción, los varones y las mujeres mexicanas que, habiendo nacido fuera de territorio del estado, tengan en el residencia ininterrumpida de cuando menos tres años.
+II. Por adopción, los varones y las mujeres mexicanas que, habiendo nacido fuera de territorio del estado, tengan en el residencia ininterrumpida de cuando menos tres años.
 
 ###### Artículo 18.
 
@@ -516,11 +516,11 @@ Los derechos de la ciudadanía del Estado de Colima se suspenden:
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-En los casos determinados en el artículo 38 de la Constitución Federal; y
+I. En los casos determinados en el artículo 38 de la Constitución Federal; y
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-En caso de interdicción o incapacidad declarada conforme a la ley.
+II. En caso de interdicción o incapacidad declarada conforme a la ley.
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2017*
 
@@ -536,17 +536,17 @@ La vecindad se adquiere por residir habitualmente en un lugar durante un año o 
 
 A. La vecindad se pierde:
 
-Por dejar de residir habitualmente en un lugar por más de un año; y
+I. Por dejar de residir habitualmente en un lugar por más de un año; y
 
-Desde el momento de separarse de un lugar, siempre que se manifieste ante la autoridad municipal respectiva que se va a cambiar de vecindad.
+II. Desde el momento de separarse de un lugar, siempre que se manifieste ante la autoridad municipal respectiva que se va a cambiar de vecindad.
 
 B. La vecindad no se pierde cuando la ausencia tenga por motivo:
 
-Una comisión de servicio público del Estado o de la Federación;
+I. Una comisión de servicio público del Estado o de la Federación;
 
-Persecución política, si el hecho que la origina no implica la comisión de un delito; o
+II. Persecución política, si el hecho que la origina no implica la comisión de un delito; o
 
-Fines educativos.
+III. Fines educativos.
 
 ### Título SEGUNDO · Título SEGUNDO
 
@@ -586,21 +586,21 @@ Los representantes de los órganos autónomos comparecerán ante el Congreso del
 
 En el Estado de Colima se reconoce como órganos autónomos a los siguientes:
 
-Comisión de Derechos Humanos;
+I. Comisión de Derechos Humanos;
 
-Fiscalía General;
+II. Fiscalía General;
 
-Instituto Electoral;
+III. Instituto Electoral;
 
-(DEROGADA, P.O. 16 DE AGOSTO DE 2025)
+IV. (DEROGADA, P.O. 16 DE AGOSTO DE 2025)
 
-Órgano Superior de Auditoría y Fiscalización Gubernamental;
+V. Órgano Superior de Auditoría y Fiscalización Gubernamental;
 
-Tribunal Electoral;
+VI. Tribunal Electoral;
 
-Tribunal de Arbitraje y Escalafón; y
+VII. Tribunal de Arbitraje y Escalafón; y
 
-Tribunal de Justicia Administrativa.
+VIII. Tribunal de Justicia Administrativa.
 
 ### Título TERCERO · Título TERCERO
 
@@ -658,35 +658,35 @@ Para ser diputada o diputado se requiere:
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Ser ciudadano o ciudadana mexicana, en pleno goce de sus derechos, y tener residencia en el estado no menor a cinco años, antes del día de la elección;
+I. Ser ciudadano o ciudadana mexicana, en pleno goce de sus derechos, y tener residencia en el estado no menor a cinco años, antes del día de la elección;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Tener inscripción en la lista nominal de electores;
+II. Tener inscripción en la lista nominal de electores;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-No estar en servicio activo de las Fuerzas Armadas o de los cuerpos de seguridad pública, a menos que se separe de él por lo menos un día antes del inicio del registro de candidatura;
+III. No estar en servicio activo de las Fuerzas Armadas o de los cuerpos de seguridad pública, a menos que se separe de él por lo menos un día antes del inicio del registro de candidatura;
 
 *REFORMADA, P.O. 30 DE MAYO DE 2026*
 
-No ser Magistrada o Magistrado del Tribunal Superior de Justicia; Titular de una Secretaría o Subsecretaría de la Administración Pública, de la Consejería Jurídica, de la Fiscalía General del Estado, ni desempeñarse como Juez o Jueza Federal de Distrito en el estado, a menos que se separe del cargo por lo menos un día antes del inicio de registro de candidaturas;
+IV. No ser Magistrada o Magistrado del Tribunal Superior de Justicia; Titular de una Secretaría o Subsecretaría de la Administración Pública, de la Consejería Jurídica, de la Fiscalía General del Estado, ni desempeñarse como Juez o Jueza Federal de Distrito en el estado, a menos que se separe del cargo por lo menos un día antes del inicio de registro de candidaturas;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-No ser Presidenta o Presidente Municipal en el lugar donde se realicen las elecciones, a menos que se separe del cargo, dentro de los cinco días anteriores del periodo de registro de candidaturas;
+V. No ser Presidenta o Presidente Municipal en el lugar donde se realicen las elecciones, a menos que se separe del cargo, dentro de los cinco días anteriores del periodo de registro de candidaturas;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-No ser Ministro o Ministra de algún culto religioso.
+VI. No ser Ministro o Ministra de algún culto religioso.
 
 *ADICIONADA, P.O. 30 DE MAYO DE 2026*
 
-No estar comprendido en alguno de los impedimentos que señala el penúltimo párrafo del presente artículo; y
+VII. No estar comprendido en alguno de los impedimentos que señala el penúltimo párrafo del presente artículo; y
 
 *ADICIONADA, P.O. 30 DE MAYO DE 2026*
 
-No tener o haber tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio o concubinato o unión de hecho, o de parentesco por consanguinidad o civil en línea recta sin limitación de grado y en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que está ejerciendo la titularidad de la diputación.
+VIII. No tener o haber tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio o concubinato o unión de hecho, o de parentesco por consanguinidad o civil en línea recta sin limitación de grado y en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que está ejerciendo la titularidad de la diputación.
 
 *REFORMADO, P.O. 30 DE MAYO DE 2026*
 
@@ -778,53 +778,53 @@ La Ley Orgánica del Poder Legislativo, sus reformas y adiciones, así como su R
 
 El Congreso del Estado tiene facultad para:
 
-Reformar esta Constitución, previo cumplimiento de los requisitos que ella misma establece, así como también para reformar, abrogar y derogar las leyes que expida;
+I. Reformar esta Constitución, previo cumplimiento de los requisitos que ella misma establece, así como también para reformar, abrogar y derogar las leyes que expida;
 
-Legislar sobre todo (sic) los ramos de la administración o gobierno interiores que sean de la competencia del Estado, conforme a la Constitución Federal;
+II. Legislar sobre todo (sic) los ramos de la administración o gobierno interiores que sean de la competencia del Estado, conforme a la Constitución Federal;
 
-Legislar sobre la organización y funcionamiento del Municipio Libre, en los términos establecidos por la Constitución Federal y esta Constitución;
+III. Legislar sobre la organización y funcionamiento del Municipio Libre, en los términos establecidos por la Constitución Federal y esta Constitución;
 
-Legislar en materia de salubridad, servicios de salud y asistencia social, en términos del artículo 4° de la Constitución Federal y de conformidad a la legislación federal correspondiente;
+IV. Legislar en materia de salubridad, servicios de salud y asistencia social, en términos del artículo 4° de la Constitución Federal y de conformidad a la legislación federal correspondiente;
 
-Expedir leyes sobre planeación del desarrollo económico y social del Estado;
+V. Expedir leyes sobre planeación del desarrollo económico y social del Estado;
 
-Legislar sobre expropiación por causa de utilidad pública;
+VI. Legislar sobre expropiación por causa de utilidad pública;
 
-Legislar en materia educativa en los términos del artículo 3° de la Constitución Federal y conforme a lo dispuesto por la legislación correspondiente;
+VII. Legislar en materia educativa en los términos del artículo 3° de la Constitución Federal y conforme a lo dispuesto por la legislación correspondiente;
 
-Expedir leyes electorales conforme a la presente Constitución;
+VIII. Expedir leyes electorales conforme a la presente Constitución;
 
 *ADICIONADA, P.O. 18 DE MAYO DE 2019*
 
-Legislar en materia de participación ciudadana y democracia directa;
+IX. Legislar en materia de participación ciudadana y democracia directa;
 
 *REFORMADA, P.O. 18 DE MAYO DE 2019*
 
-Expedir Leyes para preservar y restaurar el equilibrio ecológico y proteger el ambiente.
+X. Expedir Leyes para preservar y restaurar el equilibrio ecológico y proteger el ambiente.
 
 Dichas Leyes establecerán la concurrencia de los gobiernos del Estado y de los municipios, en el ámbito de sus respectivas competencias, conforme a la Constitución Federal y la Ley general reglamentaria correspondiente;
 
-Expedir leyes relativas al servicio de agua potable y saneamiento, así como para su cuidado, preservación, extracción sustentable y tratamiento, a fin de fomentar entre la población una cultura del uso y aprovechamiento racional del mismo;
+XI. Expedir leyes relativas al servicio de agua potable y saneamiento, así como para su cuidado, preservación, extracción sustentable y tratamiento, a fin de fomentar entre la población una cultura del uso y aprovechamiento racional del mismo;
 
 *REFORMADA, P.O. 18 DE MAYO DE 2019*
 
-Expedir Leyes para regular las relaciones de trabajo entre el gobierno del Estado, los municipios, los organismos descentralizados y sus trabajadores, ajustándose a las bases del artículo 123, Apartado B, de la Constitución Federal;
+XII. Expedir Leyes para regular las relaciones de trabajo entre el gobierno del Estado, los municipios, los organismos descentralizados y sus trabajadores, ajustándose a las bases del artículo 123, Apartado B, de la Constitución Federal;
 
 *REFORMADA, P.O. 18 DE MAYO DE 2019*
 
-Expedir la Ley que instituya el Tribunal de Justicia Administrativa del Estado;
+XIII. Expedir la Ley que instituya el Tribunal de Justicia Administrativa del Estado;
 
 *REFORMADA, P.O. 17 DE NOVIEMBRE DE 2018*
 
-Expedir la Ley que establezca las bases de coordinación del Sistema Estatal Anticorrupción, así como la Ley que distribuya competencias para establecer las responsabilidades administrativas de los servidores públicos del Estado y los municipios, sus obligaciones, las sanciones aplicables por los actos u omisiones en que incurran y las que correspondan a los particulares vinculados con faltas administrativas graves que al efecto prevea, así como los procedimientos para su aplicación;
+XIV. Expedir la Ley que establezca las bases de coordinación del Sistema Estatal Anticorrupción, así como la Ley que distribuya competencias para establecer las responsabilidades administrativas de los servidores públicos del Estado y los municipios, sus obligaciones, las sanciones aplicables por los actos u omisiones en que incurran y las que correspondan a los particulares vinculados con faltas administrativas graves que al efecto prevea, así como los procedimientos para su aplicación;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Expedir la ley que establezca los principios, bases y reglas en materia de pensiones de las y los servidores públicos del Estado y los municipios, así como fijar la organización y funcionamiento del organismo público rector en la materia dotado de facultades exclusivas para el otorgamiento de las pensiones que correspondan; y
+XV. Expedir la ley que establezca los principios, bases y reglas en materia de pensiones de las y los servidores públicos del Estado y los municipios, así como fijar la organización y funcionamiento del organismo público rector en la materia dotado de facultades exclusivas para el otorgamiento de las pensiones que correspondan; y
 
 *REFORMADA, P.O. 17 DE NOVIEMBRE DE 2018*
 
-Expedir todas las Leyes que sean necesarias, a objeto de hacer efectivas las facultades anteriores, las enunciadas en los artículos siguientes, y todas las demás que le concedan la Constitución Federal y la Constitución del Estado.
+XVI. Expedir todas las Leyes que sean necesarias, a objeto de hacer efectivas las facultades anteriores, las enunciadas en los artículos siguientes, y todas las demás que le concedan la Constitución Federal y la Constitución del Estado.
 
 ###### Artículo 34.
 
@@ -834,109 +834,109 @@ Expedir todas las Leyes que sean necesarias, a objeto de hacer efectivas las fac
 
 El Congreso del Estado tendrá en el orden federal las facultades que determinen la Constitución Federal y demás leyes que de ella emanen. Asimismo, tendrá facultad para:
 
-Someter a la aprobación del Congreso de la Unión los convenios relativos a cuestiones de límites que se susciten con los Estados vecinos, salvo lo dispuesto en la fracción I del artículo 117 de la Constitución Federal;
+I. Someter a la aprobación del Congreso de la Unión los convenios relativos a cuestiones de límites que se susciten con los Estados vecinos, salvo lo dispuesto en la fracción I del artículo 117 de la Constitución Federal;
 
-Cambiar provisionalmente, en caso necesario, la residencia de los poderes del Estado;
+II. Cambiar provisionalmente, en caso necesario, la residencia de los poderes del Estado;
 
-Fijar y notificar la división política, administrativa y judicial del Estado;
+III. Fijar y notificar la división política, administrativa y judicial del Estado;
 
-Convocar a elecciones extraordinarias y fijar días extraordinarios para que se verifiquen las elecciones que por cualquier motivo no se hayan celebrado en los que señala la ley de la materia;
+IV. Convocar a elecciones extraordinarias y fijar días extraordinarios para que se verifiquen las elecciones que por cualquier motivo no se hayan celebrado en los que señala la ley de la materia;
 
-Crear y suprimir empleos públicos en el Estado según lo demanden las necesidades del servicio, y señalar, aumentar o disminuir las respectivas dotaciones, teniendo en cuenta las circunstancias del erario;
-
-*REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
-
-Expedir el Bando Solemne para dar a conocer en todo el Estado la declaración de Gobernadora o Gobernador electo que haga el Tribunal Electoral del Estado;
+V. Crear y suprimir empleos públicos en el Estado según lo demanden las necesidades del servicio, y señalar, aumentar o disminuir las respectivas dotaciones, teniendo en cuenta las circunstancias del erario;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Nombrar Gobernadora o Gobernador interino cuando la falta del constitucional sea temporal, o designar quien le sustituya si la falta es absoluta, mediante los procedimientos establecidos en esta Constitución;
+VI. Expedir el Bando Solemne para dar a conocer en todo el Estado la declaración de Gobernadora o Gobernador electo que haga el Tribunal Electoral del Estado;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Aprobar cuando lo juzgue conveniente, los convenios de carácter financiero que celebre la Gobernadora o Gobernador con la Federación;
+VII. Nombrar Gobernadora o Gobernador interino cuando la falta del constitucional sea temporal, o designar quien le sustituya si la falta es absoluta, mediante los procedimientos establecidos en esta Constitución;
 
-Aprobar los convenios celebrados con los gobiernos de los Estados en materia de conurbación y límites;
+*REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
+
+VIII. Aprobar cuando lo juzgue conveniente, los convenios de carácter financiero que celebre la Gobernadora o Gobernador con la Federación;
+
+IX. Aprobar los convenios celebrados con los gobiernos de los Estados en materia de conurbación y límites;
 
 *REFORMADA, P.O. 24 DE NOVIEMBRE DE 2021*
 
-Autorizar, en los términos de las leyes respectivas, las enajenaciones que deba hacer la persona titular del Poder Ejecutivo de los bienes inmuebles propiedad de la Administración Pública Centralizada del Estado; asimismo, autorizar las donaciones a instituciones de interés público o de beneficencia, en los términos y condiciones que fije el mismo Congreso;
+X. Autorizar, en los términos de las leyes respectivas, las enajenaciones que deba hacer la persona titular del Poder Ejecutivo de los bienes inmuebles propiedad de la Administración Pública Centralizada del Estado; asimismo, autorizar las donaciones a instituciones de interés público o de beneficencia, en los términos y condiciones que fije el mismo Congreso;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Otorgar permiso a la Gobernadora o Gobernador para salir del territorio del estado cuando su ausencia sea mayor de treinta días;
+XI. Otorgar permiso a la Gobernadora o Gobernador para salir del territorio del estado cuando su ausencia sea mayor de treinta días;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Investir a la Gobernadora o Gobernador de facultades extraordinarias en los ramos de hacienda y gobernación en caso de perturbación grave del orden público y aprobar o reprobar los actos emanados del ejercicio de dichas facultades; ante una situación de guerra o invasión extrajera (sic) se estará a lo dispuesto por la Constitución Federal;
+XII. Investir a la Gobernadora o Gobernador de facultades extraordinarias en los ramos de hacienda y gobernación en caso de perturbación grave del orden público y aprobar o reprobar los actos emanados del ejercicio de dichas facultades; ante una situación de guerra o invasión extrajera (sic) se estará a lo dispuesto por la Constitución Federal;
 
-Presentar bases, conforme a las cuales el Ejecutivo pueda celebrar empréstitos sobre el crédito del Estado, con la limitación que establece la fracción VIII del Artículo 117 de la Constitución Federal, y aprobar los contratos respectivos, así como reconocer y mandar pagar las deudas que contraiga el Estado;
+XIII. Presentar bases, conforme a las cuales el Ejecutivo pueda celebrar empréstitos sobre el crédito del Estado, con la limitación que establece la fracción VIII del Artículo 117 de la Constitución Federal, y aprobar los contratos respectivos, así como reconocer y mandar pagar las deudas que contraiga el Estado;
 
-(DEROGADA, P.O. 26 DE SEPTIEMBRE DE 2018)
+XIV. (DEROGADA, P.O. 26 DE SEPTIEMBRE DE 2018)
 
-Otorgar distinciones u honores por servicios distinguidos prestados al Estado, bien se trate personalmente de los merecedores, de sus viudas, de sus hijos o de sus padres;
+XV. Otorgar distinciones u honores por servicios distinguidos prestados al Estado, bien se trate personalmente de los merecedores, de sus viudas, de sus hijos o de sus padres;
 
-Condonar contribuciones de acuerdo con el Ejecutivo, cuando se considere necesario, justo y equitativo;
+XVI. Condonar contribuciones de acuerdo con el Ejecutivo, cuando se considere necesario, justo y equitativo;
 
-Declarar que los ayuntamientos han desaparecido o se han desintegrado, y suspender y revocar el mandato a cualesquiera de sus miembros, de conformidad con lo dispuesto en la fracción I del artículo 90 de esta Constitución;
+XVII. Declarar que los ayuntamientos han desaparecido o se han desintegrado, y suspender y revocar el mandato a cualesquiera de sus miembros, de conformidad con lo dispuesto en la fracción I del artículo 90 de esta Constitución;
 
-Nombrar al Concejo Municipal de acuerdo con las bases establecidas por esta Constitución y en los términos de la ley respectiva;
+XVIII. Nombrar al Concejo Municipal de acuerdo con las bases establecidas por esta Constitución y en los términos de la ley respectiva;
 
-Crear municipios conforme a las bases que fija esta Constitución, cuando lo aprueben más de las dos terceras partes de los vecinos que voten en el procedimiento plebiscitario, siempre que participe por lo menos el cincuenta y uno por ciento de los inscritos en la lista nominal de electores respectiva;
+XIX. Crear municipios conforme a las bases que fija esta Constitución, cuando lo aprueben más de las dos terceras partes de los vecinos que voten en el procedimiento plebiscitario, siempre que participe por lo menos el cincuenta y uno por ciento de los inscritos en la lista nominal de electores respectiva;
 
-Dirimir las cuestiones que sobre límites se susciten entre municipios, de conformidad con la ley respectiva;
+XX. Dirimir las cuestiones que sobre límites se susciten entre municipios, de conformidad con la ley respectiva;
 
 *REFORMADA, P.O. 16 DE AGOSTO DE 2025*
 
-Elegir en los términos que determinen esta Constitución y las leyes de la materia, a la presidencia y a las consejerías de la Comisión de Derechos Humanos del Estado;
+XXI. Elegir en los términos que determinen esta Constitución y las leyes de la materia, a la presidencia y a las consejerías de la Comisión de Derechos Humanos del Estado;
 
 *REFORMADA, P.O. 14 DE ENERO DE 2025*
 
-Otorgar o negar su aprobación a la propuesta de Fiscal General del Estado que haga el Ejecutivo, en los términos que establece esta Constitución;
+XXII. Otorgar o negar su aprobación a la propuesta de Fiscal General del Estado que haga el Ejecutivo, en los términos que establece esta Constitución;
 
 *REFORMADA, P.O. 24 DE NOVIEMBRE DE 2021*
 
-Aprobar el nombramiento de la magistrada o magistrado que integre y presida el Tribunal de Arbitraje y Escalafón en los términos que establece esta Constitución;
+XXIII. Aprobar el nombramiento de la magistrada o magistrado que integre y presida el Tribunal de Arbitraje y Escalafón en los términos que establece esta Constitución;
 
 *REFORMADA, P.O. 24 DE NOVIEMBRE DE 2021*
 
-Aprobar el nombramiento de las magistradas y magistrados del Tribunal de Justicia Administrativa en los términos que establece esta Constitución;
+XXIV. Aprobar el nombramiento de las magistradas y magistrados del Tribunal de Justicia Administrativa en los términos que establece esta Constitución;
 
-Elegir al titular del Órgano Superior de Auditoría y Fiscalización Gubernamental del Estado en los términos previstos en esta Constitución y la ley de la materia;
+XXV. Elegir al titular del Órgano Superior de Auditoría y Fiscalización Gubernamental del Estado en los términos previstos en esta Constitución y la ley de la materia;
 
-Nombrar a persona o personas idóneas que representen al Estado en las controversias que se susciten con motivo de leyes o actos de la autoridad o poderes federales que vulneren o restrinjan la soberanía del Estado;
+XXVI. Nombrar a persona o personas idóneas que representen al Estado en las controversias que se susciten con motivo de leyes o actos de la autoridad o poderes federales que vulneren o restrinjan la soberanía del Estado;
 
 *REFORMADA, P.O. 20 DE AGOSTO DE 2022*
 
-Nombrar y remover libremente a los empleados de la Secretaría General del Congreso;
+XXVII. Nombrar y remover libremente a los empleados de la Secretaría General del Congreso;
 
-Recibir la protesta de los servidores públicos a que se refieren las fracciones VII, XXI a XXIV y XXVII del presente artículo, así como al Auditor Superior del Estado, en los términos del artículo 133 de esta Constitución;
+XXVIII. Recibir la protesta de los servidores públicos a que se refieren las fracciones VII, XXI a XXIV y XXVII del presente artículo, así como al Auditor Superior del Estado, en los términos del artículo 133 de esta Constitución;
 
-Conocer de las renuncias y licencias de los diputados y del Gobernador;
-
-*REFORMADA, P.O. 14 DE ENERO DE 2025*
-
-Otorgar o negar su aprobación a la renuncia o a las solicitudes de licencia por más de un mes de las y los Magistrados del Tribunal Superior de Justicia, del Tribunal de Disciplina Judicial y de las Juezas y Jueces del Poder Judicial del Estado que le sometan directamente las y los interesados, o le hagan llegar los órganos antes señalados;
-
-*REFORMADA [N. DE E. ADICIONADA], P.O. 14 DE ENERO DE 2025*
-
-Designar a una persona integrante del órgano de administración judicial, de conformidad con el artículo 72 de esta Constitución;
-
-*REFORMADA [N. DE E. ADICIONADA], P.O. 14 DE ENERO DE 2025*
-
-Designar a las personas integrantes del Comité de Evaluación a que hace referencia el artículo 70 de esta Constitución;
+XXIX. Conocer de las renuncias y licencias de los diputados y del Gobernador;
 
 *REFORMADA, P.O. 14 DE ENERO DE 2025*
 
-Dirimir las competencias y resolver las controversias que se susciten entre el Ejecutivo y el Tribunal Superior de Justicia, salvo lo prevenido en el artículo 105 de la Constitución Federal;
+XXX. Otorgar o negar su aprobación a la renuncia o a las solicitudes de licencia por más de un mes de las y los Magistrados del Tribunal Superior de Justicia, del Tribunal de Disciplina Judicial y de las Juezas y Jueces del Poder Judicial del Estado que le sometan directamente las y los interesados, o le hagan llegar los órganos antes señalados;
+
+*REFORMADA [N. DE E. ADICIONADA], P.O. 14 DE ENERO DE 2025*
+
+XXXI. Designar a una persona integrante del órgano de administración judicial, de conformidad con el artículo 72 de esta Constitución;
+
+*REFORMADA [N. DE E. ADICIONADA], P.O. 14 DE ENERO DE 2025*
+
+XXXII. Designar a las personas integrantes del Comité de Evaluación a que hace referencia el artículo 70 de esta Constitución;
+
+*REFORMADA, P.O. 14 DE ENERO DE 2025*
+
+XXXIII. Dirimir las competencias y resolver las controversias que se susciten entre el Ejecutivo y el Tribunal Superior de Justicia, salvo lo prevenido en el artículo 105 de la Constitución Federal;
 
 *REFORMADA [N. DE E. REPUBLICADA], P.O. 14 DE ENERO DE 2025*
 
-Erigirse en jurado de acusación en los casos que señala el artículo 121 de esta Constitución; y
+XXXIV. Erigirse en jurado de acusación en los casos que señala el artículo 121 de esta Constitución; y
 
 *REFORMADA, P.O. 14 DE ENERO DE 2025*
 
-Conceder amnistía por los delitos cuyo conocimiento corresponda a la jurisdicción de los tribunales del Estado.
+XXXV. Conceder amnistía por los delitos cuyo conocimiento corresponda a la jurisdicción de los tribunales del Estado.
 
 ###### Artículo 35.
 
@@ -944,13 +944,13 @@ Conceder amnistía por los delitos cuyo conocimiento corresponda a la jurisdicci
 
 En materia hacendaria, corresponde al Congreso del Estado:
 
-Decretar, en todo tiempo, las contribuciones que basten a cubrir los egresos de los gobiernos del Estado y de los municipios;
+I. Decretar, en todo tiempo, las contribuciones que basten a cubrir los egresos de los gobiernos del Estado y de los municipios;
 
-Aprobar anualmente la Ley de Ingresos y el Presupuesto de Egresos del Estado, a más tardar el 30 de noviembre, y hasta el 15 de diciembre de cada seis años para el caso del cambio de (sic) Ejecutivo del Estado.
+II. Aprobar anualmente la Ley de Ingresos y el Presupuesto de Egresos del Estado, a más tardar el 30 de noviembre, y hasta el 15 de diciembre de cada seis años para el caso del cambio de (sic) Ejecutivo del Estado.
 
 El Congreso podrá autorizar erogaciones plurianuales para aquellos proyectos de inversión en infraestructura que se determinen conforme a lo dispuesto en la ley; las erogaciones correspondientes deberán incluirse en los subsecuentes presupuestos de egresos; y
 
-Aprobar anualmente, a más tardar el 30 de noviembre y, en su caso, hasta el 15 de diciembre de cada tres años para el caso de cambio de gobierno municipal, las leyes de ingresos de los municipios para el año siguiente.
+III. Aprobar anualmente, a más tardar el 30 de noviembre y, en su caso, hasta el 15 de diciembre de cada tres años para el caso de cambio de gobierno municipal, las leyes de ingresos de los municipios para el año siguiente.
 
 Si en las fechas mencionadas no se han aprobado los ordenamientos referidos, quedarán en vigor, en forma provisional y sin modificaciones, los del año en curso, hasta en tanto sean aprobados los nuevos.
 
@@ -998,21 +998,21 @@ La Comisión Permanente no podrá tener acuerdos sin la concurrencia de cinco de
 
 Son atribuciones de la Comisión Permanente:
 
-Vigilar la observancia de la Constitución Federal, la particular del Estado y demás leyes, dando cuenta al Congreso de las infracciones que note;
+I. Vigilar la observancia de la Constitución Federal, la particular del Estado y demás leyes, dando cuenta al Congreso de las infracciones que note;
 
-Recibir la documentación que le remita el Tribunal Electoral del Estado, y convocar al Congreso a sesión extraordinaria, para el efecto de expedir el bando solemne a que se refiere el artículo 34, fracción VI, de esta Constitución;
+II. Recibir la documentación que le remita el Tribunal Electoral del Estado, y convocar al Congreso a sesión extraordinaria, para el efecto de expedir el bando solemne a que se refiere el artículo 34, fracción VI, de esta Constitución;
 
-Convocar al Congreso a sesión o periodo extraordinarios cuando lo crea necesario o lo pida el Ejecutivo;
+III. Convocar al Congreso a sesión o periodo extraordinarios cuando lo crea necesario o lo pida el Ejecutivo;
 
-Instalar la junta previa de la nueva Legislatura;
+IV. Instalar la junta previa de la nueva Legislatura;
 
-Recibir las iniciativas de ley y proposiciones dirigidas al Congreso, y turnarlas a las comisiones correspondientes, a fin de que éstas las dictaminen;
+V. Recibir las iniciativas de ley y proposiciones dirigidas al Congreso, y turnarlas a las comisiones correspondientes, a fin de que éstas las dictaminen;
 
-Ejercer en su caso y en forma provisional las facultades a que se refieren las fracciones XXVI y XXVII del artículo 34 de esta Constitución;
+VI. Ejercer en su caso y en forma provisional las facultades a que se refieren las fracciones XXVI y XXVII del artículo 34 de esta Constitución;
 
-Fijar días extraordinarios para que se verifiquen las elecciones de ayuntamientos foráneos, cuando por cualquier motivo no se hayan celebrado en los que señala la ley electoral respectiva; y
+VII. Fijar días extraordinarios para que se verifiquen las elecciones de ayuntamientos foráneos, cuando por cualquier motivo no se hayan celebrado en los que señala la ley electoral respectiva; y
 
-Acordar el llamamiento de los suplentes en caso de muerte, separación o impedimento que no sea transitorio, de los diputados que hayan de funcionar en las sesiones próximas.
+VIII. Acordar el llamamiento de los suplentes en caso de muerte, separación o impedimento que no sea transitorio, de los diputados que hayan de funcionar en las sesiones próximas.
 
 #### Capítulo V · DE LA INICIATIVA Y FORMACIÓN DE LAS LEYES
 
@@ -1024,27 +1024,27 @@ El derecho de iniciar leyes corresponde:
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-A las diputadas y diputados;
+I. A las diputadas y diputados;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-A la Gobernadora o Gobernador;
+II. A la Gobernadora o Gobernador;
 
 *REFORMADA, P.O. 18 DE ABRIL DE 2026*
 
-Al Tribunal Superior de Justicia en asuntos del ramo de justicia;
+III. Al Tribunal Superior de Justicia en asuntos del ramo de justicia;
 
-A los ayuntamientos;
+IV. A los ayuntamientos;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-A los órganos autónomos, en las materias de competencia.
+V. A los órganos autónomos, en las materias de competencia.
 
 La iniciativa se presentará por conducto de su presidenta, presidente o titular, previo acuerdo de sus integrantes cuando se trate de un órgano colegiado; y
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 4 DE NOVIEMBRE DE 2023*
 
-A la ciudadanía colimense debidamente identificada, mediante iniciativa popular presentada en forma, suscrita por un número que sea cuando menos el 0.13 por ciento de las y los inscritos en el listado nominal de electores. Esta facultad será reglamentada en los términos de la Ley respectiva.
+VI. A la ciudadanía colimense debidamente identificada, mediante iniciativa popular presentada en forma, suscrita por un número que sea cuando menos el 0.13 por ciento de las y los inscritos en el listado nominal de electores. Esta facultad será reglamentada en los términos de la Ley respectiva.
 
 *[N. DE E. PERTENECE A LA FRACCIÓN VI, P.O. 7 DE JULIO DE 2018]*
 
@@ -1146,43 +1146,43 @@ Para ser Gobernadora o Gobernador se requiere:
 
 *REFORMADA, P.O. 3 DE AGOSTO DE 2019*
 
-Ser colimense por nacimiento con residencia inmediata anterior al día de la elección de cinco años ininterrumpidos en el Estado; o ser hija o hijo de padre o madre mexicanos y haber residido en el Estado al menos durante doce años anteriores al día de la elección;
+I. Ser colimense por nacimiento con residencia inmediata anterior al día de la elección de cinco años ininterrumpidos en el Estado; o ser hija o hijo de padre o madre mexicanos y haber residido en el Estado al menos durante doce años anteriores al día de la elección;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Tener por lo menos treinta años cumplidos al día de la elección;
+II. Tener por lo menos treinta años cumplidos al día de la elección;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Estar en pleno goce de sus derechos, con inscripción en la lista nominal de electores, y no poseer otra nacionalidad;
+III. Estar en pleno goce de sus derechos, con inscripción en la lista nominal de electores, y no poseer otra nacionalidad;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Tener un modo honesto de vivir;
+IV. Tener un modo honesto de vivir;
 
 *REFORMADA, P.O. 3 DE AGOSTO DE 2019*
 
-No ser Ministra o Ministro de algún culto religioso;
+V. No ser Ministra o Ministro de algún culto religioso;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-No estar en servicio activo de las Fuerzas Armadas y de los cuerpos de seguridad pública, a menos que se separe de la función por lo menos un día antes del inicio del registro de candidaturas.
+VI. No estar en servicio activo de las Fuerzas Armadas y de los cuerpos de seguridad pública, a menos que se separe de la función por lo menos un día antes del inicio del registro de candidaturas.
 
 *REFORMADA, P.O. 30 DE MAYO DE 2026*
 
-No ocupar la titularidad de una secretaría o subsecretaría de la Administración Pública, de la Consejería Jurídica, de la Fiscalía General, Magistratura del Tribunal Superior de Justicia o Presidencia Municipal, a menos que se separe del cargo por lo menos un día antes del inicio del registro de candidaturas;
+VII. No ocupar la titularidad de una secretaría o subsecretaría de la Administración Pública, de la Consejería Jurídica, de la Fiscalía General, Magistratura del Tribunal Superior de Justicia o Presidencia Municipal, a menos que se separe del cargo por lo menos un día antes del inicio del registro de candidaturas;
 
 *REFORMADA, P.O. 3 DE AGOSTO DE 2019*
 
-No haberse desempeñado como Gobernadora o Gobernador del Estado de Colima electo popularmente, o de otra entidad federativa, ni como Jefa o Jefe de Gobierno de la Ciudad de México, o haber ejercido cualquier otra atribución relacionada con las mismas funciones.
+VIII. No haberse desempeñado como Gobernadora o Gobernador del Estado de Colima electo popularmente, o de otra entidad federativa, ni como Jefa o Jefe de Gobierno de la Ciudad de México, o haber ejercido cualquier otra atribución relacionada con las mismas funciones.
 
 *ADICIONADA, P.O. 30 DE MAYO DE 2026*
 
-No estar comprendido en alguno de los impedimentos previstos en el artículo 54 de esta Constitución; y
+IX. No estar comprendido en alguno de los impedimentos previstos en el artículo 54 de esta Constitución; y
 
 *ADICIONADA, P.O. 30 DE MAYO DE 2026*
 
-No tener o haber tenido en los últimos tres años anteriores al día de la elección, un vínculo de matrimonio o concubinato o unión de hecho, o de parentesco por consanguinidad o civil en línea recta sin limitación de grado y en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que está ejerciendo la titularidad del Ejecutivo del Estado.
+X. No tener o haber tenido en los últimos tres años anteriores al día de la elección, un vínculo de matrimonio o concubinato o unión de hecho, o de parentesco por consanguinidad o civil en línea recta sin limitación de grado y en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que está ejerciendo la titularidad del Ejecutivo del Estado.
 
 ###### Artículo 52.
 
@@ -1214,11 +1214,11 @@ Nunca podrán ser elegidos para el periodo inmediato:
 
 *REFORMADA, P.O. 3 DE AGOSTO DE 2019*
 
-La Gobernadora o Gobernador sustituto o el designado para concluir el periodo en caso de falta absoluta del constitucional, aun cuando tenga distinta denominación; y
+I. La Gobernadora o Gobernador sustituto o el designado para concluir el periodo en caso de falta absoluta del constitucional, aun cuando tenga distinta denominación; y
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-La Gobernadora o Gobernador interino, el provisional o, la ciudadana o ciudadano que bajo cualquiera denominación supla las faltas temporales de la Gobernadora o Gobernador, siempre que desempeñe el cargo en los últimos dos años del periodo.
+II. La Gobernadora o Gobernador interino, el provisional o, la ciudadana o ciudadano que bajo cualquiera denominación supla las faltas temporales de la Gobernadora o Gobernador, siempre que desempeñe el cargo en los últimos dos años del periodo.
 
 ###### Artículo 55.
 
@@ -1262,181 +1262,181 @@ Son facultades y obligaciones de la Gobernadora o Gobernador:
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-En el orden federal, las que determinen la Constitución y las leyes federales;
+I. En el orden federal, las que determinen la Constitución y las leyes federales;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Mantener relaciones políticas con el Gobierno Federal y con los órganos de gobierno de las demás entidades federativas;
+II. Mantener relaciones políticas con el Gobierno Federal y con los órganos de gobierno de las demás entidades federativas;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Promulgar, publicar, ejecutar y hacer que se ejecuten las leyes y los decretos, haciendo uso, en su caso, de todas las facultades que le concede esta Constitución;
+III. Promulgar, publicar, ejecutar y hacer que se ejecuten las leyes y los decretos, haciendo uso, en su caso, de todas las facultades que le concede esta Constitución;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Formar los reglamentos y dictar las providencias que demande la mejor ejecución de las leyes;
+IV. Formar los reglamentos y dictar las providencias que demande la mejor ejecución de las leyes;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Nombrar y remover libremente a las Secretarias y Secretarios de la Administración Pública del Estado, a la Consejera o Consejero Jurídico y demás servidoras y servidores públicos cuyo nombramiento y remoción no correspondan, conforme a la ley, a otra autoridad. En el nombramiento de quienes hayan de ocupar la titularidad de los cargos antes mencionados, se atenderá el principio de paridad de género;
+V. Nombrar y remover libremente a las Secretarias y Secretarios de la Administración Pública del Estado, a la Consejera o Consejero Jurídico y demás servidoras y servidores públicos cuyo nombramiento y remoción no correspondan, conforme a la ley, a otra autoridad. En el nombramiento de quienes hayan de ocupar la titularidad de los cargos antes mencionados, se atenderá el principio de paridad de género;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Suspender, cuando falten a sus deberes, a las personas empleadas nombradas por ella o él y promover, conforme a la Ley, la responsabilidad consiguiente;
+VI. Suspender, cuando falten a sus deberes, a las personas empleadas nombradas por ella o él y promover, conforme a la Ley, la responsabilidad consiguiente;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Conceder licencias con goce de sueldo o sin él, y aceptar las renuncias de las personas funcionarias y empleadas a que se refiere la fracción V de este artículo;
+VII. Conceder licencias con goce de sueldo o sin él, y aceptar las renuncias de las personas funcionarias y empleadas a que se refiere la fracción V de este artículo;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Proponer a la persona Titular de la Fiscalía General del Estado para su aprobación al Congreso y, en su caso, removerla en los términos prescritos por esta Constitución;
+VIII. Proponer a la persona Titular de la Fiscalía General del Estado para su aprobación al Congreso y, en su caso, removerla en los términos prescritos por esta Constitución;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Pedir a la Comisión Permanente convoque al Congreso a sesión o periodo extraordinario;
+IX. Pedir a la Comisión Permanente convoque al Congreso a sesión o periodo extraordinario;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Convocar al Congreso al desempeño de sus funciones cuando por algún motivo no haya Comisión Permanente;
+X. Convocar al Congreso al desempeño de sus funciones cuando por algún motivo no haya Comisión Permanente;
 
 *REFORMADA, P.O. 14 DE ENERO DE 2025*
 
-Designar a una persona integrante del órgano de administración judicial, de conformidad con el artículo 72 de esta Constitución;
+XI. Designar a una persona integrante del órgano de administración judicial, de conformidad con el artículo 72 de esta Constitución;
 
 *REFORMADA, P.O. 14 DE ENERO DE 2025*
 
-Designar a las personas integrantes del Comité de Evaluación a que hace referencia el artículo 70 de esta Constitución;
+XII. Designar a las personas integrantes del Comité de Evaluación a que hace referencia el artículo 70 de esta Constitución;
 
 *REFORMADA, P.O. 24 DE NOVIEMBRE DE 2021*
 
-Proponer al Congreso del Estado, en los términos previstos en esta Constitución, los nombramientos de las magistradas y magistrados del Tribunal de Justicia Administrativa;
+XIII. Proponer al Congreso del Estado, en los términos previstos en esta Constitución, los nombramientos de las magistradas y magistrados del Tribunal de Justicia Administrativa;
 
 *REFORMADA, P.O. 24 DE NOVIEMBRE DE 2021*
 
-Proponer al Congreso del Estado, en los términos previstos en esta Constitución, a la magistrada o magistrado que integre y presida el Tribunal de Arbitraje y Escalafón;
+XIV. Proponer al Congreso del Estado, en los términos previstos en esta Constitución, a la magistrada o magistrado que integre y presida el Tribunal de Arbitraje y Escalafón;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Facilitar al Poder Judicial el auxilio que necesite para el ejercicio de sus funciones, y hacer que se cumplan las sentencias de los tribunales;
+XV. Facilitar al Poder Judicial el auxilio que necesite para el ejercicio de sus funciones, y hacer que se cumplan las sentencias de los tribunales;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Tener el mando de la fuerza pública del Estado y transmitir órdenes a las policías preventivas municipales sólo en aquellos casos que juzgue como de fuerza mayor o alteración grave del orden público;
+XVI. Tener el mando de la fuerza pública del Estado y transmitir órdenes a las policías preventivas municipales sólo en aquellos casos que juzgue como de fuerza mayor o alteración grave del orden público;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Conceder indultos conforme a la ley;
+XVII. Conceder indultos conforme a la ley;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Celebrar convenios con los gobiernos Federal y las demás entidades federativas, para que las y los reos sentenciados por delitos del orden común puedan cumplir sus sanciones privativas de libertad en establecimientos ubicados fuera de la Entidad;
+XVIII. Celebrar convenios con los gobiernos Federal y las demás entidades federativas, para que las y los reos sentenciados por delitos del orden común puedan cumplir sus sanciones privativas de libertad en establecimientos ubicados fuera de la Entidad;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Remitir cada año para su aprobación al Congreso del Estado, a más tardar el 31 de octubre, y en su caso hasta el 15 de noviembre de cada seis años, con motivo del cambio del Ejecutivo, los proyectos de Ley de Ingresos y Presupuesto de Egresos del Estado;
+XIX. Remitir cada año para su aprobación al Congreso del Estado, a más tardar el 31 de octubre, y en su caso hasta el 15 de noviembre de cada seis años, con motivo del cambio del Ejecutivo, los proyectos de Ley de Ingresos y Presupuesto de Egresos del Estado;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Vigilar la recaudación de los impuestos y contribuciones, y disponer su inversión según lo determinen las leyes;
+XX. Vigilar la recaudación de los impuestos y contribuciones, y disponer su inversión según lo determinen las leyes;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Cuidar de que el manejo de los fondos públicos se asegure conforme a las leyes y de que las personas empleadas rindan cuenta en la forma y tiempo prescritos por las mismas;
+XXI. Cuidar de que el manejo de los fondos públicos se asegure conforme a las leyes y de que las personas empleadas rindan cuenta en la forma y tiempo prescritos por las mismas;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Presentar al Congreso del Estado, para su revisión y fiscalización, el resultado de la cuenta pública anual del Gobierno, a más tardar el 30 de abril del ejercicio siguiente.
+XXII. Presentar al Congreso del Estado, para su revisión y fiscalización, el resultado de la cuenta pública anual del Gobierno, a más tardar el 30 de abril del ejercicio siguiente.
 
 Dichos resultados se elaborarán por los meses comprendidos de enero a diciembre de cada año, debiendo integrar las cifras consolidadas anuales de los resultados de la gestión;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Dirigir y fomentar, por todos los medios lícitos posibles, la educación pública, de acuerdo con esta Constitución y la Federal; y procurar el adelanto y mejoramiento social en todos los órdenes;
+XXIII. Dirigir y fomentar, por todos los medios lícitos posibles, la educación pública, de acuerdo con esta Constitución y la Federal; y procurar el adelanto y mejoramiento social en todos los órdenes;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Expedir títulos profesionales a quienes hayan justificado haber sido aprobados en los exámenes correspondientes, conforme a los reglamentos vigentes en las escuelas profesionales establecidas en el Estado;
+XXIV. Expedir títulos profesionales a quienes hayan justificado haber sido aprobados en los exámenes correspondientes, conforme a los reglamentos vigentes en las escuelas profesionales establecidas en el Estado;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Visitar el Estado en sus correspondientes municipios, ya sea personalmente o por medio de servidores públicos en los que delegue su representación, realizando recorridos o reuniones de consulta y diálogo popular, así como el inicio o puesta en servicio de acciones y obras públicas;
+XXV. Visitar el Estado en sus correspondientes municipios, ya sea personalmente o por medio de servidores públicos en los que delegue su representación, realizando recorridos o reuniones de consulta y diálogo popular, así como el inicio o puesta en servicio de acciones y obras públicas;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Inspeccionar las obras de mejoras materiales costeadas por los ingresos del Estado, cuidando de que no se dilapiden los mismos;
+XXVI. Inspeccionar las obras de mejoras materiales costeadas por los ingresos del Estado, cuidando de que no se dilapiden los mismos;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Celebrar, con aprobación del Congreso, los convenios de carácter financiero con la Federación; y con los Estados en materia de conurbación y límites, en términos de las fracciones VIII y IX del artículo 34 de esta Constitución;
+XXVII. Celebrar, con aprobación del Congreso, los convenios de carácter financiero con la Federación; y con los Estados en materia de conurbación y límites, en términos de las fracciones VIII y IX del artículo 34 de esta Constitución;
 
 *REFORMADA, P.O. 24 DE NOVIEMBRE DE 2021*
 
-Desincorporar y enajenar los bienes que constituyen el patrimonio inmobiliario a cargo de la Administración Pública Centralizada del Estado, con la autorización del Congreso, en los términos que dispongan las leyes y disposiciones jurídicas de la materia;
+XXVIII. Desincorporar y enajenar los bienes que constituyen el patrimonio inmobiliario a cargo de la Administración Pública Centralizada del Estado, con la autorización del Congreso, en los términos que dispongan las leyes y disposiciones jurídicas de la materia;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Recibir la protesta de la totalidad de personas funcionarias y empleadas nombradas por ella o él, que conforme a las leyes, no deban otorgarla ante otra autoridad;
+XXIX. Recibir la protesta de la totalidad de personas funcionarias y empleadas nombradas por ella o él, que conforme a las leyes, no deban otorgarla ante otra autoridad;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Ejercitar los derechos a que se refieren los artículos 41 y 44 de esta Constitución;
+XXX. Ejercitar los derechos a que se refieren los artículos 41 y 44 de esta Constitución;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Otorgar a particulares, mediante concesión, la explotación de bienes propiedad del Estado o la prestación de servicios públicos, cuando así proceda con arreglo a la legislación aplicable;
+XXXI. Otorgar a particulares, mediante concesión, la explotación de bienes propiedad del Estado o la prestación de servicios públicos, cuando así proceda con arreglo a la legislación aplicable;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Rendir ante el Congreso del Estado el informe a que se refiere el artículo 31 de esta Constitución;
+XXXII. Rendir ante el Congreso del Estado el informe a que se refiere el artículo 31 de esta Constitución;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Asistir a la apertura del primer periodo ordinario de sesiones del Congreso;
+XXXIII. Asistir a la apertura del primer periodo ordinario de sesiones del Congreso;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Autorizar, expedir y cancelar patentes para el desempeño de la función notarial en los términos de la legislación respectiva;
+XXXIV. Autorizar, expedir y cancelar patentes para el desempeño de la función notarial en los términos de la legislación respectiva;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Presidir todas las reuniones oficiales a que concurra, a excepción de las del Congreso y tribunales;
+XXXV. Presidir todas las reuniones oficiales a que concurra, a excepción de las del Congreso y tribunales;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Prestar, previa solicitud de las autoridades electorales, el auxilio de la fuerza pública, así como los apoyos que requieran para la preservación del orden público en los procesos electorales;
+XXXVI. Prestar, previa solicitud de las autoridades electorales, el auxilio de la fuerza pública, así como los apoyos que requieran para la preservación del orden público en los procesos electorales;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Participar, en los términos que establezcan las leyes de la materia, en acciones de desarrollo urbano y asentamientos humanos;
+XXXVII. Participar, en los términos que establezcan las leyes de la materia, en acciones de desarrollo urbano y asentamientos humanos;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Asumir facultades especiales o extraordinarias conforme a la fracción XII del artículo 34 de esta Constitución, cuando, en virtud de las circunstancias, no se pueda recabar la autorización del Congreso, a quien dará cuenta de lo que haga, para su aprobación o reprobación;
+XXXVIII. Asumir facultades especiales o extraordinarias conforme a la fracción XII del artículo 34 de esta Constitución, cuando, en virtud de las circunstancias, no se pueda recabar la autorización del Congreso, a quien dará cuenta de lo que haga, para su aprobación o reprobación;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Decretar la expropiación por causa de utilidad pública, en la forma que determinen las leyes;
+XXXIX. Decretar la expropiación por causa de utilidad pública, en la forma que determinen las leyes;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Siempre que esté en goce de facultades extraordinarias en el ramo de hacienda, condonar contribuciones cuando lo considere justo y equitativo;
+XL. Siempre que esté en goce de facultades extraordinarias en el ramo de hacienda, condonar contribuciones cuando lo considere justo y equitativo;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Organizar y conducir la planeación democrática del desarrollo del Estado, y establecer los medios para la participación ciudadana y la consulta popular;
+XLI. Organizar y conducir la planeación democrática del desarrollo del Estado, y establecer los medios para la participación ciudadana y la consulta popular;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Promover el desarrollo del Estado en materia económica, social y cultural;
+XLII. Promover el desarrollo del Estado en materia económica, social y cultural;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Solicitar al Instituto Electoral del Estado someta a plebiscito, en los términos que disponga la ley, propuestas de actos o decisiones de gobierno considerados como trascendentes para la vida pública del Estado; y
+XLIII. Solicitar al Instituto Electoral del Estado someta a plebiscito, en los términos que disponga la ley, propuestas de actos o decisiones de gobierno considerados como trascendentes para la vida pública del Estado; y
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Las demás que le confiera esta Constitución.
+XLIV. Las demás que le confiera esta Constitución.
 
 ###### Artículo 59.
 
@@ -1446,35 +1446,35 @@ La Gobernadora o Gobernador no puede:
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Negarse a publicar las leyes y los decretos del Congreso sólo en el caso de que le parezcan contrarios a la Constitución del Estado, a la Federal, o restrinjan las facultades del Ejecutivo, notificándolo a la Legislatura para que se proceda en los términos del artículo 41 de esta Constitución;
+I. Negarse a publicar las leyes y los decretos del Congreso sólo en el caso de que le parezcan contrarios a la Constitución del Estado, a la Federal, o restrinjan las facultades del Ejecutivo, notificándolo a la Legislatura para que se proceda en los términos del artículo 41 de esta Constitución;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Distraer los caudales públicos de los objetos a que están destinados por la ley;
+II. Distraer los caudales públicos de los objetos a que están destinados por la ley;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Imponer contribución alguna, a no ser que esté extraordinariamente facultado para ello;
+III. Imponer contribución alguna, a no ser que esté extraordinariamente facultado para ello;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Ocupar la propiedad de persona alguna, ni perturbarla en la posesión, uso o aprovechamiento, sino en los términos que prevenga la ley;
+IV. Ocupar la propiedad de persona alguna, ni perturbarla en la posesión, uso o aprovechamiento, sino en los términos que prevenga la ley;
 
 *REFORMADA, P.O. 30 DE MAYO DE 2026*
 
-Intervenir en las elecciones para que recaigan en determinada persona, siendo este motivo de nulidad de la elección y causa de responsabilidad;
+V. Intervenir en las elecciones para que recaigan en determinada persona, siendo este motivo de nulidad de la elección y causa de responsabilidad;
 
 *REFORMADA, P.O. 18 DE MAYO DE 2019*
 
-Mezclarse en los asuntos judiciales ni disponer, durante el juicio, de las cosas que en él se versen o de las personas que estén bajo la acción de la justicia;
+VI. Mezclarse en los asuntos judiciales ni disponer, durante el juicio, de las cosas que en él se versen o de las personas que estén bajo la acción de la justicia;
 
 *REFORMADA, P.O. 18 DE MAYO DE 2019*
 
-Ausentarse del territorio del Estado por más de treinta días sin licencia del Congreso; y
+VII. Ausentarse del territorio del Estado por más de treinta días sin licencia del Congreso; y
 
 *ADICIONADA, P.O. 18 DE MAYO DE 2019*
 
-Negarse a entregar la administración pública estatal dentro de un plazo improrrogable de treinta días naturales, cuando hubiese sido removido del cargo, por revocación de mandato.
+VIII. Negarse a entregar la administración pública estatal dentro de un plazo improrrogable de treinta días naturales, cuando hubiese sido removido del cargo, por revocación de mandato.
 
 #### Capítulo II · DE LA ADMINISTRACIÓN PÚBLICA DEL ESTADO
 
@@ -1578,15 +1578,15 @@ La buena marcha del Poder Judicial del Estado corresponde de manera coordinada, 
 
 Para ser Magistrada o Magistrado del Tribunal Superior de Justicia y Jueza o Juez de Primera Instancia del Poder Judicial del Estado, se requiere:
 
-Tener ciudadanía mexicana por nacimiento, en pleno ejercicio de sus derechos políticos y civiles;
+I. Tener ciudadanía mexicana por nacimiento, en pleno ejercicio de sus derechos políticos y civiles;
 
-Contar el día de la publicación de la convocatoria señalada en la fracción I del artículo 70 de esta Constitución, con título de licenciatura en derecho expedido por autoridad o institución legalmente facultada para ello, y haber obtenido un promedio general de calificación de cuando menos ocho puntos, o su equivalente, y de nueve puntos, o equivalente, en las materias relacionadas con el cargo al que se postula en la licenciatura, especialidad, maestría o doctorado, y acreditar práctica profesional de al menos tres años en un área jurídica afín a su candidatura;
+II. Contar el día de la publicación de la convocatoria señalada en la fracción I del artículo 70 de esta Constitución, con título de licenciatura en derecho expedido por autoridad o institución legalmente facultada para ello, y haber obtenido un promedio general de calificación de cuando menos ocho puntos, o su equivalente, y de nueve puntos, o equivalente, en las materias relacionadas con el cargo al que se postula en la licenciatura, especialidad, maestría o doctorado, y acreditar práctica profesional de al menos tres años en un área jurídica afín a su candidatura;
 
-Gozar de buena reputación y no haber sido condenada o condenado por delito doloso con sanción privativa de la libertad;
+III. Gozar de buena reputación y no haber sido condenada o condenado por delito doloso con sanción privativa de la libertad;
 
-Haber residido en el país durante el año anterior al día de la publicación de la convocatoria señalada en la fracción I del artículo 70 de esta Constitución; y
+IV. Haber residido en el país durante el año anterior al día de la publicación de la convocatoria señalada en la fracción I del artículo 70 de esta Constitución; y
 
-No haber sido titular de una Secretaría de Estado, Fiscalía General de la República, Senaduría, Diputación federal, ni titular del Poder Ejecutivo, de una Secretaria de Estado local, de una Diputación local, o de la Fiscalía General local en la entidad, durante el año previo al día de la publicación de la convocatoria señalada en la fracción I del artículo 70 de esta Constitución.
+V. No haber sido titular de una Secretaría de Estado, Fiscalía General de la República, Senaduría, Diputación federal, ni titular del Poder Ejecutivo, de una Secretaria de Estado local, de una Diputación local, o de la Fiscalía General local en la entidad, durante el año previo al día de la publicación de la convocatoria señalada en la fracción I del artículo 70 de esta Constitución.
 
 Las Magistradas, Magistrados, Juezas y Jueces, al entrar a ejercer su encargo, protestarán ante el Congreso del Estado, ajustado a su género, en la siguiente forma:
 
@@ -1606,15 +1606,15 @@ Las Magistradas y Magistrados del Tribunal Superior de Justicia y del Tribunal d
 
 *REFORMADA, P.O. 31 DE AGOSTO DE 2026*
 
-El Congreso del Estado publicará la convocatoria para la integración del listado de candidaturas a más tardar el treinta de abril del año anterior al de la elección judicial que corresponda, que contendrá las etapas completas del procedimiento, sus fechas y plazos improrrogables y los cargos a elegir. El órgano de administración judicial hará del conocimiento del Congreso los cargos sujetos a elección, la especialización por materia y la demás información que se requiera;
+I. El Congreso del Estado publicará la convocatoria para la integración del listado de candidaturas a más tardar el treinta de abril del año anterior al de la elección judicial que corresponda, que contendrá las etapas completas del procedimiento, sus fechas y plazos improrrogables y los cargos a elegir. El órgano de administración judicial hará del conocimiento del Congreso los cargos sujetos a elección, la especialización por materia y la demás información que se requiera;
 
-Los Poderes del Estado postularán el número de candidaturas que corresponda a cada cargo conforme a los párrafos segundo y tercero del presente artículo. Para la evaluación y selección de sus postulaciones, observarán lo siguiente:
+II. Los Poderes del Estado postularán el número de candidaturas que corresponda a cada cargo conforme a los párrafos segundo y tercero del presente artículo. Para la evaluación y selección de sus postulaciones, observarán lo siguiente:
 
-Los Poderes establecerán mecanismos públicos, abiertos, transparentes, inclusivos y accesibles que permitan la participación de todas las personas interesadas que acrediten los requisitos establecidos en esta Constitución y en las leyes, presenten un ensayo de tres cuartillas donde justifiquen los motivos de su postulación y remitan cinco cartas de referencia de sus vecinos, colegas o personas que respalden su idoneidad para desempeñar el cargo;
+a) Los Poderes establecerán mecanismos públicos, abiertos, transparentes, inclusivos y accesibles que permitan la participación de todas las personas interesadas que acrediten los requisitos establecidos en esta Constitución y en las leyes, presenten un ensayo de tres cuartillas donde justifiquen los motivos de su postulación y remitan cinco cartas de referencia de sus vecinos, colegas o personas que respalden su idoneidad para desempeñar el cargo;
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 31 DE AGOSTO DE 2026*
 
-Cada Poder integrará un Comité de Evaluación conformado por cinco personas reconocidas en la actividad jurídica, quienes elegirán de entre sus integrantes a la persona que coordine sus trabajos.
+b) Cada Poder integrará un Comité de Evaluación conformado por cinco personas reconocidas en la actividad jurídica, quienes elegirán de entre sus integrantes a la persona que coordine sus trabajos.
 
 *ADICIONADO, P.O. 31 DE AGOSTO DE 2026*
 
@@ -1626,7 +1626,7 @@ Cada Comité seleccionará, conforme a los criterios definidos por la Comisión 
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 31 DE AGOSTO DE 2026*
 
-Los Comités de Evaluación integrarán un listado de las cuatro personas mejor evaluadas para cada cargo. Posteriormente, depurarán dicho listado mediante insaculación pública para ajustarlo a dos personas para cada cargo. Los Comités garantizarán la paridad de género en el listado de personas a insacular por especialidad. Asimismo, observarán la paridad de género en el listado de propuestas posterior a la insaculación. Ajustados los listados, los Comités los remitirán a la autoridad que represente a cada Poder del Estado para su aprobación y envío al Congreso.
+c) Los Comités de Evaluación integrarán un listado de las cuatro personas mejor evaluadas para cada cargo. Posteriormente, depurarán dicho listado mediante insaculación pública para ajustarlo a dos personas para cada cargo. Los Comités garantizarán la paridad de género en el listado de personas a insacular por especialidad. Asimismo, observarán la paridad de género en el listado de propuestas posterior a la insaculación. Ajustados los listados, los Comités los remitirán a la autoridad que represente a cada Poder del Estado para su aprobación y envío al Congreso.
 
 *ADICIONADO, P.O. 31 DE AGOSTO DE 2026*
 
@@ -1634,13 +1634,13 @@ Para los efectos del párrafo anterior, cada uno de los Poderes del Estado postu
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 31 DE AGOSTO DE 2026*
 
-El Congreso del Estado recibirá las postulaciones y remitirá los listados al Instituto Electoral del Estado en los plazos que refiera la convocatoria, a efecto de que organice el proceso electivo.
+III. El Congreso del Estado recibirá las postulaciones y remitirá los listados al Instituto Electoral del Estado en los plazos que refiera la convocatoria, a efecto de que organice el proceso electivo.
 
 Las personas candidatas podrán ser postuladas simultáneamente por uno o varios Poderes del Estado, siempre que aspiren al mismo cargo. Los Poderes que no remitan sus postulaciones al término del plazo previsto en la convocatoria, no podrán hacerlo posteriormente; y
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 31 DE AGOSTO DE 2026*
 
-El Instituto Electoral del Estado efectuará los cómputos de la elección, publicará los resultados y entregará las constancias de mayoría a las candidaturas que obtengan el mayor número de votos. También declarará la validez de la elección y enviará sus resultados al Tribunal Electoral del Estado, quien resolverá las impugnaciones antes de que el Congreso del Estado instale el primer periodo ordinario de sesiones, fecha en que las personas aspirantes electas tomarán protesta de su encargo ante dicha Soberanía. Las autoridades electorales no podrán modificar los resultados de la elección ni la asignación de cargos después de esa fecha.
+IV. El Instituto Electoral del Estado efectuará los cómputos de la elección, publicará los resultados y entregará las constancias de mayoría a las candidaturas que obtengan el mayor número de votos. También declarará la validez de la elección y enviará sus resultados al Tribunal Electoral del Estado, quien resolverá las impugnaciones antes de que el Congreso del Estado instale el primer periodo ordinario de sesiones, fecha en que las personas aspirantes electas tomarán protesta de su encargo ante dicha Soberanía. Las autoridades electorales no podrán modificar los resultados de la elección ni la asignación de cargos después de esa fecha.
 
 *REFORMADO [N. DE E. PERTENECE AL ARTÍCULO], P.O. 31 DE AGOSTO DE 2026*
 
@@ -1700,9 +1700,9 @@ El Tribunal de Disciplina Judicial evaluará el desempeño de las Magistradas y 
 
 La ley señalará los criterios, metodologías, etapas, áreas intervinientes en los procesos de evaluación y seguimiento de resultados, garantizando la transparencia, imparcialidad y objetividad de los procesos de evaluación y de las personas evaluadoras, así como los procedimientos para ordenar las siguientes medidas correctivas o sancionadoras cuando la evaluación correspondiente resulte insatisfactoria:
 
-Medidas de fortalecimiento, consistentes en actividades de capacitación y otras tendientes a reforzar los conocimientos o competencias de la persona evaluada, a cuyo término se aplicará una nueva evaluación, y
+a) Medidas de fortalecimiento, consistentes en actividades de capacitación y otras tendientes a reforzar los conocimientos o competencias de la persona evaluada, a cuyo término se aplicará una nueva evaluación, y
 
-Cuando la persona servidora pública no acredite favorablemente la evaluación que derive de las medidas correctivas ordenadas o se niegue a acatarlas, el Tribunal de Disciplina Judicial podrá ordenar su suspensión de hasta un año y determinar las acciones y condiciones para su restitución. Transcurrido el año de suspensión sin acreditar satisfactoriamente la evaluación, el Tribunal de Disciplina Judicial resolverá de manera fundada y motivada la destitución de la persona servidora pública, sin responsabilidad para el Poder Judicial.
+b) Cuando la persona servidora pública no acredite favorablemente la evaluación que derive de las medidas correctivas ordenadas o se niegue a acatarlas, el Tribunal de Disciplina Judicial podrá ordenar su suspensión de hasta un año y determinar las acciones y condiciones para su restitución. Transcurrido el año de suspensión sin acreditar satisfactoriamente la evaluación, el Tribunal de Disciplina Judicial resolverá de manera fundada y motivada la destitución de la persona servidora pública, sin responsabilidad para el Poder Judicial.
 
 Las Magistradas y los Magistrados del Tribunal de Disciplina Judicial ejercerán su función con independencia e imparcialidad. Durante su encargo, sólo podrán ser removidos en los términos del Título Undécimo de esta Constitución.
 
@@ -1762,27 +1762,27 @@ Las razones que justifiquen las decisiones contenidas en las sentencias o determ
 
 Corresponde exclusivamente al Tribunal Superior de Justicia actuando en Pleno:
 
-Defender la soberanía del Estado en lo concerniente a la administración de justicia;
+I. Defender la soberanía del Estado en lo concerniente a la administración de justicia;
 
-Velar por la autonomía del Poder Judicial, garantizando siempre su independencia, inviolabilidad e imparcialidad;
+II. Velar por la autonomía del Poder Judicial, garantizando siempre su independencia, inviolabilidad e imparcialidad;
 
-Iniciar leyes ante el Congreso del Estado en asuntos del orden judicial y nombrar, en su caso, al representante a que se refiere el artículo 45 de esta Constitución;
+III. Iniciar leyes ante el Congreso del Estado en asuntos del orden judicial y nombrar, en su caso, al representante a que se refiere el artículo 45 de esta Constitución;
 
-Expedir su reglamento interior y reformarlo cuando lo estime conveniente;
+IV. Expedir su reglamento interior y reformarlo cuando lo estime conveniente;
 
-Recibir el informe anual de labores de las presidencias del Tribunal Superior de Justicia, del Tribunal de Disciplina Judicial y del órgano de administración judicial, en los términos marcados por la Ley Orgánica;
+V. Recibir el informe anual de labores de las presidencias del Tribunal Superior de Justicia, del Tribunal de Disciplina Judicial y del órgano de administración judicial, en los términos marcados por la Ley Orgánica;
 
-Dirimir, sin perjuicio de lo dispuesto en el artículo 105 de la Constitución Federal, los conflictos que surjan entre los municipios, los órganos autónomos, los poderes Legislativo y Ejecutivo del Estado, o entre cualquiera de los anteriores, que no sean de los previstos por la fracción XX del artículo 34 de esta Constitución.
+VI. Dirimir, sin perjuicio de lo dispuesto en el artículo 105 de la Constitución Federal, los conflictos que surjan entre los municipios, los órganos autónomos, los poderes Legislativo y Ejecutivo del Estado, o entre cualquiera de los anteriores, que no sean de los previstos por la fracción XX del artículo 34 de esta Constitución.
 
-Nombrar y remover, así como resolver sobre sus renuncias, licencias y suplencias, de las personas servidoras públicas adscritas al Pleno, a la Presidencia y a las Salas del Tribunal Superior de Justicia, en los términos que establezca la Ley Orgánica;
+VII. Nombrar y remover, así como resolver sobre sus renuncias, licencias y suplencias, de las personas servidoras públicas adscritas al Pleno, a la Presidencia y a las Salas del Tribunal Superior de Justicia, en los términos que establezca la Ley Orgánica;
 
-Designar a tres personas integrantes del órgano de administración judicial, de conformidad con el artículo 72 de esta Constitución;
+VIII. Designar a tres personas integrantes del órgano de administración judicial, de conformidad con el artículo 72 de esta Constitución;
 
-Designar a las personas integrantes del Comité de Evaluación a que hace referencia el artículo 70 de esta Constitución;
+IX. Designar a las personas integrantes del Comité de Evaluación a que hace referencia el artículo 70 de esta Constitución;
 
-Salvaguardar, aún con el uso de la fuerza pública, la inviolabilidad de los recintos del Poder Judicial; y
+X. Salvaguardar, aún con el uso de la fuerza pública, la inviolabilidad de los recintos del Poder Judicial; y
 
-Las demás que le confiera esta Constitución y las leyes.
+XI. Las demás que le confiera esta Constitución y las leyes.
 
 ###### Artículo 75.
 
@@ -1800,9 +1800,9 @@ La forma y términos en que deberán cubrirse las ausencias temporales que no ex
 
 Será causa de retiro forzoso en los cargos de Magistradas y Magistrados del Tribunal Superior de Justicia, así como de Juezas y Jueces del Poder Judicial, cuando:
 
-(DEROGADA, P.O. 31 DE AGOSTO DE 2026)
+I. (DEROGADA, P.O. 31 DE AGOSTO DE 2026)
 
-Padezcan incapacidad física o mental permanente que les imposibilite el desempeño de su encargo con independencia de su edad.
+II. Padezcan incapacidad física o mental permanente que les imposibilite el desempeño de su encargo con independencia de su edad.
 
 A la Magistrada, Magistrado, Jueza o Juez cuyo retiro forzoso le haya sido aprobado, tendrá derecho a un haber de retiro en los términos que disponga la Ley Orgánica, sin embargo, en el caso de que cumpla con los requisitos para ser acreedor a una pensión, en las modalidades y coberturas establecidas por la Ley de la materia, será ésta última la que se le otorgue.
 
@@ -1844,27 +1844,27 @@ El Tribunal será colegiado y estará integrado por cinco magistraturas. Las per
 
 *ADICIONADA, P.O. 15 DE FEBRERO DE 2025*
 
-Tener ciudadanía mexicana y encontrarse en pleno ejercicio de sus derechos políticos y civiles;
+I. Tener ciudadanía mexicana y encontrarse en pleno ejercicio de sus derechos políticos y civiles;
 
 *ADICIONADA, P.O. 15 DE FEBRERO DE 2025*
 
-Tener por lo menos treinta y cinco años de edad el día de su designación;
+II. Tener por lo menos treinta y cinco años de edad el día de su designación;
 
 *ADICIONADA, P.O. 15 DE FEBRERO DE 2025*
 
-Poseer al día de su designación, con antigüedad mínima de diez años, título y cédula profesional de licenciatura en derecho, expedidos por autoridad o institución legalmente facultada para ello;
+III. Poseer al día de su designación, con antigüedad mínima de diez años, título y cédula profesional de licenciatura en derecho, expedidos por autoridad o institución legalmente facultada para ello;
 
 *ADICIONADA, P.O. 15 DE FEBRERO DE 2025*
 
-Gozar de buena reputación y no haber sido condenada o condenado por delito que amerite pena de más de un año de prisión, pero si se tratare de robo, fraude, falsificación, abuso de confianza u otro que lastime seriamente la buena fama en el concepto público, inhabilitará para el cargo, cualquiera que haya sido la pena;
+IV. Gozar de buena reputación y no haber sido condenada o condenado por delito que amerite pena de más de un año de prisión, pero si se tratare de robo, fraude, falsificación, abuso de confianza u otro que lastime seriamente la buena fama en el concepto público, inhabilitará para el cargo, cualquiera que haya sido la pena;
 
 *ADICIONADA, P.O. 15 DE FEBRERO DE 2025*
 
-Haber residido en el país durante los dos años anteriores al día de su designación; y
+V. Haber residido en el país durante los dos años anteriores al día de su designación; y
 
 *ADICIONADA, P.O. 15 DE FEBRERO DE 2025*
 
-Acreditar, en atención de sus antecedentes profesionales y curriculares, que cuenta con experiencia en materia administrativa, fiscal, de fiscalización, responsabilidades administrativas, hechos de corrupción o rendición de cuentas.
+VI. Acreditar, en atención de sus antecedentes profesionales y curriculares, que cuenta con experiencia en materia administrativa, fiscal, de fiscalización, responsabilidades administrativas, hechos de corrupción o rendición de cuentas.
 
 *DEROGADO QUINTO PÁRRAFO, P.O. 15 DE FEBRERO DE 2025*
 
@@ -1894,63 +1894,63 @@ B. Las Magistradas y Magistrados del Tribunal Electoral serán elegidos por la C
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Tener la ciudadanía mexicana y vecindad de la Entidad, con una residencia acreditada de por lo menos cinco años anteriores a su elección;
+I. Tener la ciudadanía mexicana y vecindad de la Entidad, con una residencia acreditada de por lo menos cinco años anteriores a su elección;
 
-No tener menos de treinta años de edad al día de la elección;
+II. No tener menos de treinta años de edad al día de la elección;
 
-Estar en pleno ejercicio de sus derechos civiles y políticos;
-
-*REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
-
-Gozar de buena reputación y no haber sido persona condenada por delito que amerite pena por más de un año de prisión, pero si se trata de robo, fraude, falsificación, abuso de confianza u otro que lastime seriamente la buena fama en el concepto público, inhabilitará para el cargo, cualquiera que haya sido la pena;
+III. Estar en pleno ejercicio de sus derechos civiles y políticos;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Tener inscripción en el Padrón Electoral y contar con credencial para votar con fotografía que expida la autoridad electoral competente;
+IV. Gozar de buena reputación y no haber sido persona condenada por delito que amerite pena por más de un año de prisión, pero si se trata de robo, fraude, falsificación, abuso de confianza u otro que lastime seriamente la buena fama en el concepto público, inhabilitará para el cargo, cualquiera que haya sido la pena;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Poseer al día de la elección, título profesional de licenciatura en derecho expedido por una institución de educación superior legalmente facultada para ello, con una antigüedad mínima de cinco años;
+V. Tener inscripción en el Padrón Electoral y contar con credencial para votar con fotografía que expida la autoridad electoral competente;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-No haber tenido cargo alguno de elección popular ni haber sido postulada en alguna candidatura en los cinco años anteriores a su nombramiento;
-
-No haber desempeñado cargo de dirección en los órganos nacionales, estatales o municipales de algún partido político o de algún otro organismo, institución, colegio o agrupación ciudadana afiliada a algún partido político, en los últimos tres años anteriores a su elección;
+VI. Poseer al día de la elección, título profesional de licenciatura en derecho expedido por una institución de educación superior legalmente facultada para ello, con una antigüedad mínima de cinco años;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-No ser ni haber sido titular de una delegación o representación del Gobierno Federal o de Organismo Descentralizado de la Federación en la Entidad, ni de alguna Secretaría de Gobierno o Titular de la Fiscalía General de Estado, ni de Presidencia Municipal, Secretaría, Tesorería, Oficialía Mayor o Contraloría de un Municipio, en el año anterior a su designación; y
+VII. No haber tenido cargo alguno de elección popular ni haber sido postulada en alguna candidatura en los cinco años anteriores a su nombramiento;
+
+VIII. No haber desempeñado cargo de dirección en los órganos nacionales, estatales o municipales de algún partido político o de algún otro organismo, institución, colegio o agrupación ciudadana afiliada a algún partido político, en los últimos tres años anteriores a su elección;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-No ser ni haber sido ministra o ministro de culto religioso alguno en los últimos cinco años anteriores a su nombramiento.
+IX. No ser ni haber sido titular de una delegación o representación del Gobierno Federal o de Organismo Descentralizado de la Federación en la Entidad, ni de alguna Secretaría de Gobierno o Titular de la Fiscalía General de Estado, ni de Presidencia Municipal, Secretaría, Tesorería, Oficialía Mayor o Contraloría de un Municipio, en el año anterior a su designación; y
+
+*REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
+
+X. No ser ni haber sido ministra o ministro de culto religioso alguno en los últimos cinco años anteriores a su nombramiento.
 
 C. El Tribunal Electoral del Estado tendrá competencia para:
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Realizar el cómputo final de elección de la Gubernatura del Estado, una vez resueltas, en su caso, las impugnaciones que se hayan interpuesto sobre la misma, procediendo a formular la declaración de validez de la elección y la de Gobernadora o Gobernador Electo respecto de la candidatura que haya obtenido el mayor número de votos;
+I. Realizar el cómputo final de elección de la Gubernatura del Estado, una vez resueltas, en su caso, las impugnaciones que se hayan interpuesto sobre la misma, procediendo a formular la declaración de validez de la elección y la de Gobernadora o Gobernador Electo respecto de la candidatura que haya obtenido el mayor número de votos;
 
 *REFORMADA, P.O. 18 DE MAYO DE 2019*
 
-Substanciar y resolver en forma definitiva y firme, en los términos de esta Constitución y el Código o la Ley respectivos, las impugnaciones que se susciten en materia electoral, de elección de autoridades auxiliares municipales, de referéndum, plebiscito y revocación de mandato.
+II. Substanciar y resolver en forma definitiva y firme, en los términos de esta Constitución y el Código o la Ley respectivos, las impugnaciones que se susciten en materia electoral, de elección de autoridades auxiliares municipales, de referéndum, plebiscito y revocación de mandato.
 
-Dirimir los conflictos o diferencias laborales entre el Tribunal y sus servidores, así como entre el Instituto Electoral del Estado y los suyos;
+III. Dirimir los conflictos o diferencias laborales entre el Tribunal y sus servidores, así como entre el Instituto Electoral del Estado y los suyos;
 
-Determinar e imponer sanciones en la materia;
+IV. Determinar e imponer sanciones en la materia;
 
 *REFORMADA, P.O. 14 DE ENERO DE 2025*
 
-Expedir su reglamento interior;
+V. Expedir su reglamento interior;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 14 DE ENERO DE 2025*
 
-Conocer y resolver las impugnaciones sobre el resultado de las elecciones a los cargos de Magistrada o Magistrado del Tribunal Superior de Justicia, del Tribunal de Disciplina Judicial, o de una Jueza o Juez del Poder Judicial del Estado; y
+VI. Conocer y resolver las impugnaciones sobre el resultado de las elecciones a los cargos de Magistrada o Magistrado del Tribunal Superior de Justicia, del Tribunal de Disciplina Judicial, o de una Jueza o Juez del Poder Judicial del Estado; y
 
 *REFORMADA [N. DE E. REPUBLICADA], P.O. 14 DE ENERO DE 2025*
 
-Realizar las demás atribuciones que le confiera la ley.
+VII. Realizar las demás atribuciones que le confiera la ley.
 
 ##### Sección III · DE LA JURISDICCIÓN EN MATERIA LABORAL
 
@@ -1982,27 +1982,27 @@ El Tribunal será unitario y estará integrado por una magistrada o magistrado q
 
 *ADICIONADA, P.O. 15 DE FEBRERO DE 2025*
 
-Tener ciudadanía mexicana y encontrarse en pleno ejercicio de sus derechos políticos y civiles;
+I. Tener ciudadanía mexicana y encontrarse en pleno ejercicio de sus derechos políticos y civiles;
 
 *ADICIONADA, P.O. 15 DE FEBRERO DE 2025*
 
-Tener por lo menos treinta y cinco años de edad el día de su designación;
+II. Tener por lo menos treinta y cinco años de edad el día de su designación;
 
 *ADICIONADA, P.O. 15 DE FEBRERO DE 2025*
 
-Poseer al día de su designación, con antigüedad mínima de diez años, título y cédula profesional de licenciatura en derecho, expedidos por autoridad o institución legalmente facultada para ello;
+III. Poseer al día de su designación, con antigüedad mínima de diez años, título y cédula profesional de licenciatura en derecho, expedidos por autoridad o institución legalmente facultada para ello;
 
 *ADICIONADA, P.O. 15 DE FEBRERO DE 2025*
 
-Gozar de buena reputación y no haber sido condenada o condenado por delito que amerite pena de más de un año de prisión, pero si se tratare de robo, fraude, falsificación, abuso de confianza u otro que lastime seriamente la buena fama en el concepto público, inhabilitará para el cargo, cualquiera que haya sido la pena;
+IV. Gozar de buena reputación y no haber sido condenada o condenado por delito que amerite pena de más de un año de prisión, pero si se tratare de robo, fraude, falsificación, abuso de confianza u otro que lastime seriamente la buena fama en el concepto público, inhabilitará para el cargo, cualquiera que haya sido la pena;
 
 *ADICIONADA, P.O. 15 DE FEBRERO DE 2025*
 
-Haber residido en el país durante los dos años anteriores al día de su designación; y
+V. Haber residido en el país durante los dos años anteriores al día de su designación; y
 
 *ADICIONADA, P.O. 15 DE FEBRERO DE 2025*
 
-Acreditar, en atención de sus antecedentes profesionales y curriculares, que cuenta con experiencia en materia laboral.
+VI. Acreditar, en atención de sus antecedentes profesionales y curriculares, que cuenta con experiencia en materia laboral.
 
 *DEROGADO QUINTO PÁRRAFO, P.O. 15 DE FEBRERO DE 2025*
 
@@ -2066,11 +2066,11 @@ Al mando de la Fiscalía General del Estado estará una o un Fiscal General que 
 
 *REFORMADA, P.O. 3 DE AGOSTO DE 2019*
 
-La Gobernadora o Gobernador del Estado propondrá al Congreso del Estado a la persona que considere idónea para ocupar el cargo de Fiscal General, quien deberá cumplir con los requisitos señalados en el siguiente artículo; y
+I. La Gobernadora o Gobernador del Estado propondrá al Congreso del Estado a la persona que considere idónea para ocupar el cargo de Fiscal General, quien deberá cumplir con los requisitos señalados en el siguiente artículo; y
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-El Congreso, previa comparecencia de la persona propuesta, designará al Fiscal General con el voto de las dos terceras partes de sus miembros presentes, dentro del plazo de diez días hábiles.
+II. El Congreso, previa comparecencia de la persona propuesta, designará al Fiscal General con el voto de las dos terceras partes de sus miembros presentes, dentro del plazo de diez días hábiles.
 
 *REFORMADO, P.O. 3 DE AGOSTO DE 2019*
 
@@ -2104,27 +2104,27 @@ Para ser Titular de la Fiscalía General del estado se requiere:
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Tener la ciudadanía mexicana en ejercicio de sus derechos;
+I. Tener la ciudadanía mexicana en ejercicio de sus derechos;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Tener, cuando menos, treinta años cumplidos al día de su designación y no más de setenta y cinco;
+II. Tener, cuando menos, treinta años cumplidos al día de su designación y no más de setenta y cinco;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Contar con título profesional o de licenciatura en derecho, con antigüedad mínima de cinco años, expedido por autoridad o institución legalmente facultada para ello;
+III. Contar con título profesional o de licenciatura en derecho, con antigüedad mínima de cinco años, expedido por autoridad o institución legalmente facultada para ello;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-No haber sido persona condenada por delito doloso;
+IV. No haber sido persona condenada por delito doloso;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Gozar de buena reputación; y
+V. Gozar de buena reputación; y
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Tener perfil idóneo para el cargo en razón de sus antecedentes laborales y profesionales.
+VI. Tener perfil idóneo para el cargo en razón de sus antecedentes laborales y profesionales.
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
@@ -2138,23 +2138,23 @@ La persona Titular de la Fiscalía General del Estado podrá ser removida por la
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Incapacidad total o permanente sobrevenida que le impida el correcto ejercicio de su cargo, por más de treinta días;
+I. Incapacidad total o permanente sobrevenida que le impida el correcto ejercicio de su cargo, por más de treinta días;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Incumplimiento, durante su desempeño, de alguno de los requisitos establecidos para su designación, previstos en el artículo 83 de esta Constitución;
+II. Incumplimiento, durante su desempeño, de alguno de los requisitos establecidos para su designación, previstos en el artículo 83 de esta Constitución;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-No aprobación de los exámenes y evaluaciones de control de confianza a cargo de las instituciones de seguridad pública competentes en términos de las leyes de la materia;
+III. No aprobación de los exámenes y evaluaciones de control de confianza a cargo de las instituciones de seguridad pública competentes en términos de las leyes de la materia;
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Abuso o ejercicio indebido del cargo; y
+IV. Abuso o ejercicio indebido del cargo; y
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Realización de actos u omisiones que ocasionen la suspensión o deficiencia del servicio público o el incumplimiento de las disposiciones jurídicas relacionadas con sus funciones.
+V. Realización de actos u omisiones que ocasionen la suspensión o deficiencia del servicio público o el incumplimiento de las disposiciones jurídicas relacionadas con sus funciones.
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2017*
 
@@ -2198,7 +2198,7 @@ Las percepciones de defensores públicos y asesores jurídicos no podrán ser in
 
 A. La renovación de los poderes Legislativo, Ejecutivo y Judicial del Estado, así como de los ayuntamientos, se realizará mediante elecciones libres, auténticas y periódicas, las cuales deberán celebrarse ordinariamente el primer domingo del mes de junio del año que corresponda, conforme a las siguientes bases:
 
-La libertad de expresión y el derecho a la información en el contexto del debate político serán invariablemente garantizados por las autoridades electorales.
+I. La libertad de expresión y el derecho a la información en el contexto del debate político serán invariablemente garantizados por las autoridades electorales.
 
 *REFORMADO, P.O. 14 DE ENERO DE 2025*
 
@@ -2208,7 +2208,7 @@ Durante el tiempo que comprendan las campañas electorales locales y hasta la co
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 4 DE NOVIEMBRE DE 2023*
 
-La ley establecerá los plazos para la realización de los procesos partidistas de selección y postulación de candidaturas a cargos de elección popular, así como las reglas para las precampañas y las campañas electorales, además de las sanciones para quienes las infrinjan.
+II. La ley establecerá los plazos para la realización de los procesos partidistas de selección y postulación de candidaturas a cargos de elección popular, así como las reglas para las precampañas y las campañas electorales, además de las sanciones para quienes las infrinjan.
 
 *REFORMADO, P.O. 30 DE MAYO DE 2026*
 
@@ -2216,9 +2216,9 @@ La duración de las campañas no deberá exceder de sesenta días para la elecci
 
 La violación de estas disposiciones por los partidos o cualquier otra persona física o moral será sancionada conforme a la ley;
 
-La ley señalará los supuestos y las reglas para la realización, en los ámbitos administrativo y jurisdiccional, de recuentos totales o parciales de votación;
+III. La ley señalará los supuestos y las reglas para la realización, en los ámbitos administrativo y jurisdiccional, de recuentos totales o parciales de votación;
 
-Los partidos políticos tienen derecho al uso permanente de los medios de comunicación social, en los términos que establecen la Constitución Federal, esta Constitución y las demás leyes de la materia.
+IV. Los partidos políticos tienen derecho al uso permanente de los medios de comunicación social, en los términos que establecen la Constitución Federal, esta Constitución y las demás leyes de la materia.
 
 *REFORMADO, P.O. 14 DE ENERO DE 2025*
 
@@ -2240,15 +2240,15 @@ B. Para garantizar los principios de constitucionalidad y legalidad de los actos
 
 La ley establecerá el sistema de nulidades de las elecciones por violaciones graves, dolosas y determinantes en los siguientes casos:
 
-Se exceda el gasto de campaña en un cinco por ciento del monto total autorizado;
+I. Se exceda el gasto de campaña en un cinco por ciento del monto total autorizado;
 
-Se compre cobertura informativa o tiempos en radio y televisión, fuera de los supuestos previstos en la ley; o
+II. Se compre cobertura informativa o tiempos en radio y televisión, fuera de los supuestos previstos en la ley; o
 
-Se reciban o utilicen recursos de procedencia ilícita o recursos públicos en las campañas.
+III. Se reciban o utilicen recursos de procedencia ilícita o recursos públicos en las campañas.
 
 *ADICIONADA, P.O. 4 DE JULIO DE 2026*
 
-Se acrediten actos de intervención o injerencia extranjera que influyan en los resultados electorales.
+IV. Se acrediten actos de intervención o injerencia extranjera que influyan en los resultados electorales.
 
 Dichas violaciones deberán acreditarse de manera objetiva y material. Se presumirá que las violaciones son determinantes cuando la diferencia de la votación obtenida entre el primero y el segundo lugares sea menor al cinco por ciento.
 
@@ -2306,13 +2306,13 @@ El financiamiento público para los partidos políticos que mantengan su registr
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-El financiamiento público se fijará anualmente y será el resultado de multiplicar el número de ciudadanas y ciudadanos que figuren en las listas nominales de electores al 30 de abril del año de la elección, por el cincuenta por ciento del valor diario de la Medida de Unidad y Actualización vigente en esa fecha.
+I. El financiamiento público se fijará anualmente y será el resultado de multiplicar el número de ciudadanas y ciudadanos que figuren en las listas nominales de electores al 30 de abril del año de la elección, por el cincuenta por ciento del valor diario de la Medida de Unidad y Actualización vigente en esa fecha.
 
 El cincuenta por ciento de la cantidad que resulte de acuerdo con lo señalado anteriormente, se distribuirá entre los partidos políticos en partes iguales, y el cincuenta por ciento restante de acuerdo con el porcentaje de votos que hayan obtenido cada uno en la elección de diputaciones inmediata anterior;
 
-El financiamiento público para las actividades tendientes a la obtención del voto durante el año en que se realicen las elecciones, equivaldrá hasta un setenta por ciento adicional al monto del financiamiento público que le corresponda a cada partido político por actividades ordinarias en ese mismo año; y
+II. El financiamiento público para las actividades tendientes a la obtención del voto durante el año en que se realicen las elecciones, equivaldrá hasta un setenta por ciento adicional al monto del financiamiento público que le corresponda a cada partido político por actividades ordinarias en ese mismo año; y
 
-El financiamiento público por actividades específicas, relativas a la educación, capacitación, investigación socioeconómica y política, así como a las tareas editoriales, equivaldrán hasta un veinticinco por ciento adicional al monto del financiamiento público que corresponda en cada año por actividades ordinarias.
+III. El financiamiento público por actividades específicas, relativas a la educación, capacitación, investigación socioeconómica y política, así como a las tareas editoriales, equivaldrán hasta un veinticinco por ciento adicional al monto del financiamiento público que corresponda en cada año por actividades ordinarias.
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
@@ -2350,9 +2350,9 @@ El Consejo General será su órgano superior de dirección y se integrará por s
 
 Las y los consejeros electorales no podrán:
 
-Tener otro empleo, cargo o comisión, con excepción de los no remunerados en actividades docentes, científicas, culturales, de investigación o de beneficencia; y
+I. Tener otro empleo, cargo o comisión, con excepción de los no remunerados en actividades docentes, científicas, culturales, de investigación o de beneficencia; y
 
-Asumir un cargo público en los órganos emanados de las elecciones en cuya organización y desarrollo hayan participado, ni ser postulados para un cargo de elección popular o asumir un cargo de dirigencia partidista, durante los dos años posteriores al término de su encargo.
+II. Asumir un cargo público en los órganos emanados de las elecciones en cuya organización y desarrollo hayan participado, ni ser postulados para un cargo de elección popular o asumir un cargo de dirigencia partidista, durante los dos años posteriores al término de su encargo.
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
@@ -2402,7 +2402,7 @@ El Estado de Colima adopta para su régimen interior la forma de gobierno republ
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2026*
 
-Cada Municipio será gobernado por un Ayuntamiento de elección popular directa, integrado por una Presidenta o Presidente Municipal, una Síndica o Síndico y Regidoras y Regidores propietarios y suplentes, en los términos de esta Constitución, electos y electas de conformidad con la ley electoral, y con los principios de paridad de género vertical y horizontal, perspectiva de género e igualdad sustantiva en el acceso, integración y ejercicio del poder público municipal.
+I. Cada Municipio será gobernado por un Ayuntamiento de elección popular directa, integrado por una Presidenta o Presidente Municipal, una Síndica o Síndico y Regidoras y Regidores propietarios y suplentes, en los términos de esta Constitución, electos y electas de conformidad con la ley electoral, y con los principios de paridad de género vertical y horizontal, perspectiva de género e igualdad sustantiva en el acceso, integración y ejercicio del poder público municipal.
 
 La competencia que la Constitución Federal y esta Constitución otorgan al gobierno municipal, será ejercida exclusivamente por el Ayuntamiento y no habrá autoridad intermedia alguna entre éste y el Gobierno del Estado.
 
@@ -2434,15 +2434,15 @@ Los consejos municipales se integrarán por una presidencia, una sindicatura y t
 
 Quienes integren los ayuntamientos podrán ser suspendidos de los cargos para los cuales fueron electos en los siguientes casos:
 
-Incumplimiento reiterado de sus facultades y obligaciones sin causa justificada;
+a) Incumplimiento reiterado de sus facultades y obligaciones sin causa justificada;
 
 *REFORMADO, P.O. 30 DE JULIO DE 2022*
 
-Inasistencia consecutiva a tres sesiones de cabildo sin causa justificada;
+b) Inasistencia consecutiva a tres sesiones de cabildo sin causa justificada;
 
-Incapacidad física o legal permanente; y
+c) Incapacidad física o legal permanente; y
 
-Cuando se susciten entre ellos conflictos que impidan el cumplimiento de los fines del Ayuntamiento o el ejercicio de sus funciones.
+d) Cuando se susciten entre ellos conflictos que impidan el cumplimiento de los fines del Ayuntamiento o el ejercicio de sus funciones.
 
 El mandato otorgado a alguno de los miembros del Ayuntamiento sólo podrá ser revocado cuando no reúna los requisitos de elegibilidad previstos para tal caso; cuando se le imponga como sanción la inhabilitación por sentencia judicial que haya causado estado, o cuando la pena impuesta exceda del término de su ejercicio.
 
@@ -2458,7 +2458,7 @@ Las faltas temporales de la o el Presidente Municipal, hasta por quince días, s
 
 Cualquier persona con ciudadanía y residencia de un Municipio, bajo su más estricta responsabilidad y mediante la presentación de elementos de prueba, podrá denunciar ante el Congreso cualquier circunstancia que incida en la actuación de los munícipes y pueda ser causa de aplicación de lo dispuesto en esta fracción.
 
-Los municipios estarán investidos de personalidad jurídica y manejarán su patrimonio conforme a la ley.
+II. Los municipios estarán investidos de personalidad jurídica y manejarán su patrimonio conforme a la ley.
 
 Los ayuntamientos tendrán la facultad exclusiva para decidir sobre la afectación, uso y destino de sus bienes, que podrán enajenar cuando así lo justifique el interés público y quede debidamente documentado en el dictamen respectivo
 
@@ -2466,15 +2466,15 @@ Los ayuntamientos tendrán facultades para aprobar, de acuerdo con las leyes en 
 
 El objeto de las leyes a que se refiere el párrafo anterior será establecer:
 
-Las bases generales de la administración pública municipal y del procedimiento administrativo, incluyendo los medios de impugnación y los órganos para dirimir las controversias entre dicha administración y los particulares, con sujeción a los principios de igualdad, publicidad, audiencia y legalidad;
+a) Las bases generales de la administración pública municipal y del procedimiento administrativo, incluyendo los medios de impugnación y los órganos para dirimir las controversias entre dicha administración y los particulares, con sujeción a los principios de igualdad, publicidad, audiencia y legalidad;
 
 Las resoluciones emitidas en los procedimientos administrativos municipales, señalados en el inciso anterior, podrán ser impugnadas por los afectados mediante el recurso de revisión ante el Tribunal de Justicia Administrativa del Estado;
 
-Las normas generales para celebrar convenios de coordinación y de asociación de municipios o entre éstos con el Estado en materia de prestación de funciones y servicios públicos;
+b) Las normas generales para celebrar convenios de coordinación y de asociación de municipios o entre éstos con el Estado en materia de prestación de funciones y servicios públicos;
 
-El procedimiento y las condiciones para que el Gobierno del Estado asuma una función o servicio municipal cuando, al no existir el convenio correspondiente, el Congreso considere que el Municipio está imposibilitado para ejercerla o prestarlo, respectivamente; en este caso, será necesaria la solicitud previa del Ayuntamiento respectivo, y
+c) El procedimiento y las condiciones para que el Gobierno del Estado asuma una función o servicio municipal cuando, al no existir el convenio correspondiente, el Congreso considere que el Municipio está imposibilitado para ejercerla o prestarlo, respectivamente; en este caso, será necesaria la solicitud previa del Ayuntamiento respectivo, y
 
-Las disposiciones aplicables en aquellos municipios que no cuenten con los bandos o reglamentos correspondientes.
+d) Las disposiciones aplicables en aquellos municipios que no cuenten con los bandos o reglamentos correspondientes.
 
 *REFORMADO, P.O. 18 DE ABRIL DE 2026*
 
@@ -2482,25 +2482,25 @@ El Tribunal Superior de Justicia, de conformidad con el procedimiento que establ
 
 La enajenación de los inmuebles que formen parte del patrimonio inmobiliario del Municipio, el otorgamiento de concesiones para que los particulares operen una función o presten un servicio público municipal, la suscripción de empréstitos o créditos, la autorización para que la hacienda pública municipal sea ejercida por persona distinta al Ayuntamiento, la celebración de actos o suscripción de convenios que comprometan al Municipio por un plazo mayor al periodo del Ayuntamiento, así como la solicitud para que el Gobierno del Estado asuma una función o servicio municipal, requerirán del acuerdo de cuando menos las dos terceras partes del total de los miembros del cabildo respectivo;
 
-Los municipios tendrán a su cargo las funciones y los servicios públicos siguientes:
+III. Los municipios tendrán a su cargo las funciones y los servicios públicos siguientes:
 
-Agua potable, drenaje, alcantarillado, tratamiento y disposición de sus aguas residuales;
+a) Agua potable, drenaje, alcantarillado, tratamiento y disposición de sus aguas residuales;
 
-Alumbrado público;
+b) Alumbrado público;
 
-Limpia, recolección, traslado, tratamiento y disposición final de residuos;
+c) Limpia, recolección, traslado, tratamiento y disposición final de residuos;
 
-Mercados y centrales de abasto;
+d) Mercados y centrales de abasto;
 
-Panteones;
+e) Panteones;
 
-Rastro;
+f) Rastro;
 
-Calles, parques y jardines, y su equipamiento;
+g) Calles, parques y jardines, y su equipamiento;
 
-Seguridad pública, en los términos del artículo 21 de la Constitución Federal, policía preventiva municipal y tránsito; e
+h) Seguridad pública, en los términos del artículo 21 de la Constitución Federal, policía preventiva municipal y tránsito; e
 
-Los demás que el Congreso determine, según las condiciones territoriales y socioeconómicas de los municipios, y su capacidad administrativa y financiera.
+i) Los demás que el Congreso determine, según las condiciones territoriales y socioeconómicas de los municipios, y su capacidad administrativa y financiera.
 
 Sin perjuicio de su competencia constitucional, en el desempeño de las funciones o la prestación de los servicios a su cargo, los municipios observarán lo dispuesto por las leyes federales y las que deriven de esta Constitución.
 
@@ -2508,15 +2508,15 @@ Los municipios, previo acuerdo entre sus cabildos, podrán coordinarse y asociar
 
 Asimismo, cuando a juicio del Ayuntamiento respectivo sea necesario, podrán celebrar convenios con el gobierno del Estado para que éste, de manera directa o a través del organismo correspondiente, se haga cargo en forma temporal de alguna función o servicio municipal, o bien, se ejerza o preste coordinadamente entre aquél y el propio Municipio;
 
-Los municipios administrarán libremente su hacienda, la cual se formará de los rendimientos de los bienes que les pertenezcan, así como de las contribuciones y otros ingresos que el Congreso establezca a su favor y, en todo caso:
+IV. Los municipios administrarán libremente su hacienda, la cual se formará de los rendimientos de los bienes que les pertenezcan, así como de las contribuciones y otros ingresos que el Congreso establezca a su favor y, en todo caso:
 
-Percibirán las contribuciones, incluyendo tasas adicionales, que establezca el Congreso sobre la propiedad inmobiliaria, su fraccionamiento, división y consolidación, traslación y mejoras, así como las que tengan por base el cambio de valor de los inmuebles.
+a) Percibirán las contribuciones, incluyendo tasas adicionales, que establezca el Congreso sobre la propiedad inmobiliaria, su fraccionamiento, división y consolidación, traslación y mejoras, así como las que tengan por base el cambio de valor de los inmuebles.
 
 Los municipios, previo acuerdo de sus cabildos, podrán celebrar convenios con el Gobierno del Estado para que éste se haga cargo de alguna de las funciones relacionadas con la administración de esas contribuciones;
 
-Las participaciones federales, que serán cubiertas por la Federación a los municipios con arreglo a las bases, montos y plazos que anualmente determine el Congreso; y
+b) Las participaciones federales, que serán cubiertas por la Federación a los municipios con arreglo a las bases, montos y plazos que anualmente determine el Congreso; y
 
-Los ingresos derivados de la prestación de servicios públicos a su cargo.
+c) Los ingresos derivados de la prestación de servicios públicos a su cargo.
 
 Por ningún medio se podrán establecer exenciones o subsidios en favor de persona o institución alguna respecto de dichas contribuciones. Sólo estarán exentos los bienes de dominio público de la Federación, del Gobierno del Estado y los municipios, salvo que sean utilizados por entidades paraestatales, paramunicipales o por particulares, bajo cualquier título, con fines administrativos o propósitos distintos a su objeto público.
 
@@ -2526,37 +2526,37 @@ El Congreso aprobará las leyes de ingresos de los municipios y revisará y fisc
 
 Los recursos que integran la hacienda municipal serán ejercidos en forma directa por los ayuntamientos o por quien éstos autoricen conforme a la ley;
 
-Los municipios, en los términos de las leyes federales y estatales relativas, estarán facultados para:
+V. Los municipios, en los términos de las leyes federales y estatales relativas, estarán facultados para:
 
-Formular, aprobar y administrar la zonificación y los planes de desarrollo urbano municipal;
+a) Formular, aprobar y administrar la zonificación y los planes de desarrollo urbano municipal;
 
-Participar en la creación y administración de sus reservas territoriales;
+b) Participar en la creación y administración de sus reservas territoriales;
 
-Participar en la formulación de planes de desarrollo regional, los cuales deberán estar en concordancia con los planes generales de la materia.
+c) Participar en la formulación de planes de desarrollo regional, los cuales deberán estar en concordancia con los planes generales de la materia.
 
 Cuando en el Estado se elaboren proyectos de desarrollo regional, se deberá asegurar la participación de los municipios;
 
-Autorizar, controlar y vigilar la utilización del suelo, en el ámbito de su competencia, en sus jurisdicciones territoriales;
+d) Autorizar, controlar y vigilar la utilización del suelo, en el ámbito de su competencia, en sus jurisdicciones territoriales;
 
-Intervenir en la regularización de la tenencia de la tierra urbana;
+e) Intervenir en la regularización de la tenencia de la tierra urbana;
 
-Otorgar licencias y permisos para construcciones;
+f) Otorgar licencias y permisos para construcciones;
 
-Participar en la creación y administración de zonas de reserva ecológica y en la elaboración y aplicación de programas de ordenamiento en esta materia;
+g) Participar en la creación y administración de zonas de reserva ecológica y en la elaboración y aplicación de programas de ordenamiento en esta materia;
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
-intervenir en la formulación y aplicación de programas de transporte público de pasaje cuando aquellos afecten su ámbito territorial; y
+h) intervenir en la formulación y aplicación de programas de transporte público de pasaje cuando aquellos afecten su ámbito territorial; y
 
-Celebrar convenios para la administración de las zonas federales.
+i) Celebrar convenios para la administración de las zonas federales.
 
 En lo conducente y de conformidad con los fines señalados en el párrafo tercero del artículo 27 de la Constitución Federal, los municipios expedirán los reglamentos y disposiciones administrativas que sean necesarios;
 
-Cuando dos o más centros urbanos situados en territorio de dos o más municipios, tanto del Estado como de las entidades federativas colindantes, formen o tiendan a formar una continuidad demográfica, la Federación, las entidades federativas y los municipios respectivos, en el ámbito de sus competencias, planearán y regularán de manera conjunta y coordinada el desarrollo de dichos centros, con apego a las leyes de la materia;
+VI. Cuando dos o más centros urbanos situados en territorio de dos o más municipios, tanto del Estado como de las entidades federativas colindantes, formen o tiendan a formar una continuidad demográfica, la Federación, las entidades federativas y los municipios respectivos, en el ámbito de sus competencias, planearán y regularán de manera conjunta y coordinada el desarrollo de dichos centros, con apego a las leyes de la materia;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-La policía preventiva municipal estará bajo el mando de la o el Presidente Municipal, en los términos del reglamento correspondiente, pero acatará las órdenes que la Gobernadora o el Gobernador del Estado le trasmita en los casos que este juzgue como de fuerza mayor o alteración grave del orden público.
+VII. La policía preventiva municipal estará bajo el mando de la o el Presidente Municipal, en los términos del reglamento correspondiente, pero acatará las órdenes que la Gobernadora o el Gobernador del Estado le trasmita en los casos que este juzgue como de fuerza mayor o alteración grave del orden público.
 
 La persona Titular del Poder Ejecutivo Federal tendrá el mando de la fuerza pública en los municipios donde resida habitual o transitoriamente.
 
@@ -2564,9 +2564,9 @@ Las y los presidentes municipales quedan obligados a prestar, previa solicitud d
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Las relaciones de trabajo entre los municipios y sus trabajadores y trabajadoras, se regirán por la ley que expida el Congreso, con base en lo dispuesto por el artículo 123 apartado B, de la Constitución Federal y sus disposiciones reglamentarias;
+VIII. Las relaciones de trabajo entre los municipios y sus trabajadores y trabajadoras, se regirán por la ley que expida el Congreso, con base en lo dispuesto por el artículo 123 apartado B, de la Constitución Federal y sus disposiciones reglamentarias;
 
-Los municipios podrán convenir con el Gobierno del Estado asumir la prestación de los servicios o el ejercicio de las funciones a las que se refiere el párrafo segundo de la fracción VII del artículo 116 de la Constitución Federal.
+IX. Los municipios podrán convenir con el Gobierno del Estado asumir la prestación de los servicios o el ejercicio de las funciones a las que se refiere el párrafo segundo de la fracción VII del artículo 116 de la Constitución Federal.
 
 ###### Artículo 91.
 
@@ -2592,23 +2592,23 @@ Los ayuntamientos se integrarán de acuerdo con las normas que establezca la ley
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 3 DE AGOSTO DE 2019*
 
-Además de la Presidenta o Presidente Municipal y una Síndica o Síndico, los ayuntamientos contarán con el siguiente número de regidoras o regidores:
+I. Además de la Presidenta o Presidente Municipal y una Síndica o Síndico, los ayuntamientos contarán con el siguiente número de regidoras o regidores:
 
-En municipios con población hasta veinticinco mil habitantes, cuatro de mayoría relativa y cuatro de representación proporcional;
+a) En municipios con población hasta veinticinco mil habitantes, cuatro de mayoría relativa y cuatro de representación proporcional;
 
-En municipios con población entre veinticinco mil uno y cincuenta mil habitantes, cinco de mayoría relativa y cuatro de representación proporcional;
+b) En municipios con población entre veinticinco mil uno y cincuenta mil habitantes, cinco de mayoría relativa y cuatro de representación proporcional;
 
-En municipios con población entre cincuenta mil uno y cien mil habitantes, cinco de mayoría relativa y cinco de representación proporcional; y
+c) En municipios con población entre cincuenta mil uno y cien mil habitantes, cinco de mayoría relativa y cinco de representación proporcional; y
 
 *REFORMADO, P.O. 3 DE AGOSTO DE 2019*
 
-En municipios con población superior a cien mil habitantes, seis de mayoría relativa y cinco de representación proporcional.
+d) En municipios con población superior a cien mil habitantes, seis de mayoría relativa y cinco de representación proporcional.
 
 La determinación del número de regidoras o regidores que corresponda a cada Municipio se hará de conformidad con el último Censo General de Población.
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Todo partido político, coalición o planilla de candidaturas independientes, que alcance por lo menos tres por ciento de la votación emitida en el Municipio respectivo, tendrá derecho a participar en la asignación de regidurías de representación proporcional, a excepción del partido, coalición o planilla de candidaturas independientes que haya obtenido el triunfo por mayoría relativa.
+II. Todo partido político, coalición o planilla de candidaturas independientes, que alcance por lo menos tres por ciento de la votación emitida en el Municipio respectivo, tendrá derecho a participar en la asignación de regidurías de representación proporcional, a excepción del partido, coalición o planilla de candidaturas independientes que haya obtenido el triunfo por mayoría relativa.
 
 ###### Artículo 93.
 
@@ -2618,41 +2618,41 @@ Para ser integrante de un Ayuntamiento se requiere:
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Tener la ciudadanía mexicana;
+I. Tener la ciudadanía mexicana;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Ser persona originaria del Municipio de que se trate, con una residencia inmediata anterior al día de la elección de un año ininterrumpido, o contar con residencia no menor de tres años antes del día de la elección.
+II. Ser persona originaria del Municipio de que se trate, con una residencia inmediata anterior al día de la elección de un año ininterrumpido, o contar con residencia no menor de tres años antes del día de la elección.
 
-Estar en pleno ejercicio de sus derechos civiles y políticos;
-
-*REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
-
-Tener inscripción en la lista nominal de electores;
+III. Estar en pleno ejercicio de sus derechos civiles y políticos;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-No estar en servicio activo de las Fuerzas Armadas o de los cuerpos de seguridad pública, a menos que se separe de él por lo menos un día antes del inicio del periodo de registro de candidaturas;
+IV. Tener inscripción en la lista nominal de electores;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-No ser ministra o ministro de algún culto religioso en los términos que establezcan las leyes respectivas;
+V. No estar en servicio activo de las Fuerzas Armadas o de los cuerpos de seguridad pública, a menos que se separe de él por lo menos un día antes del inicio del periodo de registro de candidaturas;
 
-No ser integrante de los organismos electorales, en los términos que señale la ley de la materia;
+*REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-(DEROGADA, P.O. 30 DE MAYO DE 2026)
+VI. No ser ministra o ministro de algún culto religioso en los términos que establezcan las leyes respectivas;
+
+VII. No ser integrante de los organismos electorales, en los términos que señale la ley de la materia;
+
+VIII. (DEROGADA, P.O. 30 DE MAYO DE 2026)
 
 *REFORMADA, P.O. 30 DE MAYO DE 2026*
 
-No ser servidora o servidor público en ejercicio de la Federación, el estado o los organismos descentralizados y empresas de participación estatal o municipal, en las categorías a que se refiere la ley, a menos que se separe del cargo por lo menos un día antes del inicio del periodo de registro de candidaturas;
+IX. No ser servidora o servidor público en ejercicio de la Federación, el estado o los organismos descentralizados y empresas de participación estatal o municipal, en las categorías a que se refiere la ley, a menos que se separe del cargo por lo menos un día antes del inicio del periodo de registro de candidaturas;
 
 *ADICIONADA, P.O. 30 DE MAYO DE 2026*
 
-No estar comprendido en alguno de los impedimentos que señala el párrafo tercero de la fracción I, del artículo 90 de esta Constitución; y
+X. No estar comprendido en alguno de los impedimentos que señala el párrafo tercero de la fracción I, del artículo 90 de esta Constitución; y
 
 *ADICIONADA, P.O. 30 DE MAYO DE 2026*
 
-No tener o haber tenido en los últimos tres años anteriores al día de la elección, un vínculo de matrimonio o concubinato o unión de hecho, o de parentesco por consanguinidad o civil en línea recta sin limitación de grado y en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que está ejerciendo la titularidad del cargo para el que se postula.
+XI. No tener o haber tenido en los últimos tres años anteriores al día de la elección, un vínculo de matrimonio o concubinato o unión de hecho, o de parentesco por consanguinidad o civil en línea recta sin limitación de grado y en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que está ejerciendo la titularidad del cargo para el que se postula.
 
 *REFORMADO [N. DE E. REPUBLICADO], P.O. 4 DE NOVIEMBRE DE 2023*
 
@@ -2672,13 +2672,13 @@ El reglamento de cada cabildo regulará su funcionamiento interior.
 
 Los ayuntamientos crearán las comisiones que se requieran para el adecuado cumplimiento de sus atribuciones, las cuales tendrán las siguientes facultades y obligaciones:
 
-Proponer, discutir y dictaminar los asuntos municipales;
+I. Proponer, discutir y dictaminar los asuntos municipales;
 
-Vigilar que se ejecuten las disposiciones y acuerdos del cabildo;
+II. Vigilar que se ejecuten las disposiciones y acuerdos del cabildo;
 
-Supervisar el adecuado funcionamiento de la administración municipal, formulando al cabildo las observaciones sobre las irregularidades que se detecten;
+III. Supervisar el adecuado funcionamiento de la administración municipal, formulando al cabildo las observaciones sobre las irregularidades que se detecten;
 
-Las demás que señalen los reglamentos municipales.
+IV. Las demás que señalen los reglamentos municipales.
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2017*
 
@@ -2748,9 +2748,9 @@ En el caso de la educación inicial, preescolar, primaria, secundaria y normal, 
 
 *REFORMADA, P.O. 29 DE AGOSTO DE 2020*
 
-Impartir la educación con apego a los mismos fines y criterios, así como cumplir los planes y programas a que se refieren los párrafos cuarto, décimo primero y décimo segundo, así como la fracción II, del artículo 3o. de la Constitución Federal, y
+I. Impartir la educación con apego a los mismos fines y criterios, así como cumplir los planes y programas a que se refieren los párrafos cuarto, décimo primero y décimo segundo, así como la fracción II, del artículo 3o. de la Constitución Federal, y
 
-Obtener previamente, en cada caso, la autorización expresa del poder público, en los términos que establezca la ley.
+II. Obtener previamente, en cada caso, la autorización expresa del poder público, en los términos que establezca la ley.
 
 ###### Artículo 99.
 
@@ -2812,13 +2812,13 @@ Las localidades que tengan más de dos mil habitantes tendrán la categoría de 
 
 La hacienda pública tiene por objeto atender los gastos del Estado y se formará por:
 
-Los bienes públicos y privados propiedad del Estado;
+I. Los bienes públicos y privados propiedad del Estado;
 
-Los ingresos previstos anualmente en la Ley de Ingresos del Estado y otras disposiciones legales;
+II. Los ingresos previstos anualmente en la Ley de Ingresos del Estado y otras disposiciones legales;
 
-El gasto público, que estará contenido en el Presupuesto de Egresos del Estado que se expida anualmente; y
+III. El gasto público, que estará contenido en el Presupuesto de Egresos del Estado que se expida anualmente; y
 
-Las obligaciones a cargo del Estado, derivadas de empréstitos, garantías, avales, contratos de asociación público-privada y demás actos jurídicos.
+IV. Las obligaciones a cargo del Estado, derivadas de empréstitos, garantías, avales, contratos de asociación público-privada y demás actos jurídicos.
 
 ###### Artículo 107.
 
@@ -2896,27 +2896,27 @@ El Órgano Superior de Auditoría y Fiscalización Gubernamental podrá iniciar 
 
 El Órgano Superior de Auditoría y Fiscalización Gubernamental tendrá a su cargo:
 
-Fiscalizar en forma posterior los ingresos, egresos y deuda, así como el manejo, la custodia y la aplicación de fondos y recursos locales de los entes públicos a que se refiere el artículo 36 de esta Constitución, así como realizar auditorías sobre el desempeño en el cumplimiento de los objetivos contenidos en los planes y programas, a través de los informes que se rendirán en los términos que disponga la ley.
+I. Fiscalizar en forma posterior los ingresos, egresos y deuda, así como el manejo, la custodia y la aplicación de fondos y recursos locales de los entes públicos a que se refiere el artículo 36 de esta Constitución, así como realizar auditorías sobre el desempeño en el cumplimiento de los objetivos contenidos en los planes y programas, a través de los informes que se rendirán en los términos que disponga la ley.
 
 En los términos que establezca la ley, fiscalizará también, en coordinación con la Auditoría Superior de la Federación, las participaciones federales que correspondan al Estado y sus municipios;
 
-Solicitar y revisar, de manera casuística y concreta, información de ejercicios anteriores al de la cuenta pública de las entidades en revisión, sin que por este motivo se entienda, para todos los efectos legales, abierta nuevamente la cuenta pública del ejercicio al que pertenece la información solicitada, exclusivamente cuando el programa, proyecto o la erogación contenidos en el presupuesto en revisión, abarque para su ejecución y pago, diversos ejercicios fiscales o se trate de revisiones sobre el cumplimiento de los objetivos de los planes o programas estatales o municipales.
+II. Solicitar y revisar, de manera casuística y concreta, información de ejercicios anteriores al de la cuenta pública de las entidades en revisión, sin que por este motivo se entienda, para todos los efectos legales, abierta nuevamente la cuenta pública del ejercicio al que pertenece la información solicitada, exclusivamente cuando el programa, proyecto o la erogación contenidos en el presupuesto en revisión, abarque para su ejecución y pago, diversos ejercicios fiscales o se trate de revisiones sobre el cumplimiento de los objetivos de los planes o programas estatales o municipales.
 
 Las observaciones y recomendaciones que, respectivamente, emita dicho Órgano, sólo podrán referirse al ejercicio de los recursos públicos de la cuenta pública en revisión;
 
-Evaluar el manejo y ejercicio de los recursos económicos de que dispongan el Estado y los municipios de conformidad con las bases dispuestas en el artículo 134 de la Constitución Federal y en los términos que dispongan las leyes de la materia;
+III. Evaluar el manejo y ejercicio de los recursos económicos de que dispongan el Estado y los municipios de conformidad con las bases dispuestas en el artículo 134 de la Constitución Federal y en los términos que dispongan las leyes de la materia;
 
 *REFORMADA, P.O. 30 DE OCTUBRE DE 2021*
 
-Presentar al Congreso del Estado el Informe del resultado de la revisión de la Cuenta Pública a que se refiere el párrafo quinto del artículo 36 de esta Constitución, a más tardar el último día del mes de febrero del año siguiente al de la presentación de Cuenta Pública, en los términos de la ley de la materia, el cual tendrá carácter público;
+IV. Presentar al Congreso del Estado el Informe del resultado de la revisión de la Cuenta Pública a que se refiere el párrafo quinto del artículo 36 de esta Constitución, a más tardar el último día del mes de febrero del año siguiente al de la presentación de Cuenta Pública, en los términos de la ley de la materia, el cual tendrá carácter público;
 
-Derivado de sus investigaciones, promover las responsabilidades que sean procedentes ante el Tribunal de Justicia Administrativa del Estado y la Fiscalía Especializada en Combate a la Corrupción, para la imposición de las sanciones que correspondan a los servidores públicos estatales o municipales, y a los particulares; y
+V. Derivado de sus investigaciones, promover las responsabilidades que sean procedentes ante el Tribunal de Justicia Administrativa del Estado y la Fiscalía Especializada en Combate a la Corrupción, para la imposición de las sanciones que correspondan a los servidores públicos estatales o municipales, y a los particulares; y
 
-Rendir un informe anual pormenorizado al Congreso del Estado de las actividades realizadas en ejercicio de sus funciones de control, auditoría y fiscalización, en los términos que determine la ley de la materia.
+VI. Rendir un informe anual pormenorizado al Congreso del Estado de las actividades realizadas en ejercicio de sus funciones de control, auditoría y fiscalización, en los términos que determine la ley de la materia.
 
 *ADICIONADA, P.O. 30 DE OCTUBRE DE 2021*
 
-Solicitar al Congreso del Estado la suspensión de la revisión y fiscalización de las cuentas públicas y/o cualquier otro procedimiento de revisión y fiscalización que tenga a su cargo o que sea parte de sus atribuciones, por causas de fuerza mayor o imposibilidad material, en las formas que establezca la ley de la materia. El Congreso del Estado dispondrá de cinco días hábiles para pronunciarse sobre la suspensión.
+VII. Solicitar al Congreso del Estado la suspensión de la revisión y fiscalización de las cuentas públicas y/o cualquier otro procedimiento de revisión y fiscalización que tenga a su cargo o que sea parte de sus atribuciones, por causas de fuerza mayor o imposibilidad material, en las formas que establezca la ley de la materia. El Congreso del Estado dispondrá de cinco días hábiles para pronunciarse sobre la suspensión.
 
 Sin perjuicio de lo previsto en la fracción II, en las situaciones que determine la ley, derivado de denuncias o indicios de irregularidades, el Órgano Superior de Auditoría y Fiscalización Gubernamental, previa autorización de su titular, podrá revisar durante el ejercicio fiscal en curso a las entidades fiscalizadas, así como respecto de ejercicios anteriores. Las entidades fiscalizadas proporcionarán la información que se solicite para la revisión, en los términos y plazos señalados por la ley y, en caso de incumplimiento, serán aplicables las sanciones previstas en la misma. El Órgano Superior de Auditoría y Fiscalización Gubernamental rendirá un informe específico al Congreso del Estado y, en su caso, promoverá las acciones que correspondan ante el Tribunal de Justicia Administrativa del Estado, la Fiscalía Especializada en Combate a la Corrupción o las autoridades competentes.
 
@@ -2934,17 +2934,17 @@ El Congreso del Estado, previa convocatoria pública y con la participación de 
 
 Para ser titular del Órgano Superior de Auditoría y Fiscalización Gubernamental se requiere:
 
-Cumplir con requisitos que se encuentran previstos en las fracciones I, II, IV, V y VI del artículo 83 de esta Constitución;
+I. Cumplir con requisitos que se encuentran previstos en las fracciones I, II, IV, V y VI del artículo 83 de esta Constitución;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Contar al día de su designación, con antigüedad mínima de diez años, con título profesional de contaduría pública, licenciatura en derecho o abogacía, licenciatura en economía o en administración, o con cualquier otro título profesional relacionado con las actividades de fiscalización, expedido por autoridad o institución legalmente facultada para ello.
+II. Contar al día de su designación, con antigüedad mínima de diez años, con título profesional de contaduría pública, licenciatura en derecho o abogacía, licenciatura en economía o en administración, o con cualquier otro título profesional relacionado con las actividades de fiscalización, expedido por autoridad o institución legalmente facultada para ello.
 
-Contar con experiencia de cinco años en materia de control, auditoría financiera y de responsabilidades; y
+III. Contar con experiencia de cinco años en materia de control, auditoría financiera y de responsabilidades; y
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-No haber tenido cargo de Titular de Secretaría o su equivalente en el Poder Ejecutivo del Estado, Consejería Jurídica, Fiscalía General del Estado, Contraloría del Estado, o del Municipio, Presidencia Municipal, Senaduría, Diputación federal o local, Sindicatura o Regiduría de algún Ayuntamiento o dirigente de partido político, durante los cuatro años previos al de su designación, y que en el ejercicio de la función pública no haya sido sancionado por hechos de corrupción.
+IV. No haber tenido cargo de Titular de Secretaría o su equivalente en el Poder Ejecutivo del Estado, Consejería Jurídica, Fiscalía General del Estado, Contraloría del Estado, o del Municipio, Presidencia Municipal, Senaduría, Diputación federal o local, Sindicatura o Regiduría de algún Ayuntamiento o dirigente de partido político, durante los cuatro años previos al de su designación, y que en el ejercicio de la función pública no haya sido sancionado por hechos de corrupción.
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
@@ -2990,7 +2990,7 @@ Las y los servidores públicos y particulares que incurran en responsabilidad fr
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 4 DE NOVIEMBRE DE 2023*
 
-Se impondrán, mediante juicio político, las sanciones indicadas en el artículo 121 a las y los servidores públicos señalados en el mismo precepto, cuando en el ejercicio de sus funciones incurran en actos u omisiones que redunden en perjuicio de los intereses públicos fundamentales o de su bien (sic) despacho.
+I. Se impondrán, mediante juicio político, las sanciones indicadas en el artículo 121 a las y los servidores públicos señalados en el mismo precepto, cuando en el ejercicio de sus funciones incurran en actos u omisiones que redunden en perjuicio de los intereses públicos fundamentales o de su bien (sic) despacho.
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2017*
 
@@ -3002,7 +3002,7 @@ El procedimiento de juicio político solo podrá iniciarse durante el periodo en
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-La comisión de delitos por parte de cualquier servidor público o particulares que incurran en hechos de corrupción, será sancionada en los términos de la legislación penal aplicable.
+II. La comisión de delitos por parte de cualquier servidor público o particulares que incurran en hechos de corrupción, será sancionada en los términos de la legislación penal aplicable.
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
@@ -3026,7 +3026,7 @@ La responsabilidad por delitos cometidos durante el tiempo del encargo por cualq
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 4 DE NOVIEMBRE DE 2023*
 
-Se aplicarán sanciones administrativas a las y los servidores públicos por los actos u omisiones que afecten la legalidad, honradez, lealtad, imparcialidad y eficiencia que deban observar en el desempeño de sus empleos, cargos o comisiones.
+III. Se aplicarán sanciones administrativas a las y los servidores públicos por los actos u omisiones que afecten la legalidad, honradez, lealtad, imparcialidad y eficiencia que deban observar en el desempeño de sus empleos, cargos o comisiones.
 
 *REFORMADO, P.O. 4 DE NOVIEMBRE DE 2023*
 
@@ -3054,7 +3054,7 @@ La ley señalará los casos de prescripción de la responsabilidad administrativ
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 4 DE NOVIEMBRE DE 2023*
 
-El Tribunal de Justicia Administrativa del Estado impondrá a particulares que intervengan en actos vinculados con faltas administrativas graves, con independencia de otro tipo de responsabilidades, sanciones económicas, inhabilitación para participar en adquisiciones, arrendamientos, servicios u obras públicas, así como el resarcimiento de los daños y perjuicios ocasionados a la Hacienda Pública o a los entes públicos estatales o municipales.
+IV. El Tribunal de Justicia Administrativa del Estado impondrá a particulares que intervengan en actos vinculados con faltas administrativas graves, con independencia de otro tipo de responsabilidades, sanciones económicas, inhabilitación para participar en adquisiciones, arrendamientos, servicios u obras públicas, así como el resarcimiento de los daños y perjuicios ocasionados a la Hacienda Pública o a los entes públicos estatales o municipales.
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2017*
 
@@ -3126,23 +3126,23 @@ El Sistema Estatal Anticorrupción es la instancia de coordinación entre las au
 
 *REFORMADA, P.O. 16 DE AGOSTO DE 2025*
 
-El Sistema contará con un Comité Coordinador que estará integrado por una representación del Comité de Participación Ciudadana, quien lo presidirá; las personas titulares del Órgano Superior de Auditoría y Fiscalización Gubernamental; de la Fiscalía Especializada en Combate a la Corrupción; de la Contraloría General del Estado en su carácter de órgano interno de control del Poder Ejecutivo; por el magistrado o la magistrada que presida el Tribunal de Disciplina Judicial y el Tribunal de Justicia Administrativa del Estado;
+I. El Sistema contará con un Comité Coordinador que estará integrado por una representación del Comité de Participación Ciudadana, quien lo presidirá; las personas titulares del Órgano Superior de Auditoría y Fiscalización Gubernamental; de la Fiscalía Especializada en Combate a la Corrupción; de la Contraloría General del Estado en su carácter de órgano interno de control del Poder Ejecutivo; por el magistrado o la magistrada que presida el Tribunal de Disciplina Judicial y el Tribunal de Justicia Administrativa del Estado;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-El Comité de Participación Ciudadana del Sistema deberá integrarse por cinco ciudadanas o ciudadanos que se hayan destacado por su contribución a la transparencia, la rendición de cuentas o el combate a la corrupción, y su designación será en los términos que establezca la ley;
+II. El Comité de Participación Ciudadana del Sistema deberá integrarse por cinco ciudadanas o ciudadanos que se hayan destacado por su contribución a la transparencia, la rendición de cuentas o el combate a la corrupción, y su designación será en los términos que establezca la ley;
 
-Corresponderá al Comité Coordinador del Sistema, en los términos que determine la ley:
+III. Corresponderá al Comité Coordinador del Sistema, en los términos que determine la ley:
 
-El establecimiento de mecanismos de coordinación entre el Sistema Estatal y el Sistema Nacional Anticorrupción;
+a) El establecimiento de mecanismos de coordinación entre el Sistema Estatal y el Sistema Nacional Anticorrupción;
 
-El diseño y promoción de políticas integrales en materia de fiscalización y control de recursos públicos, de prevención, control y disuasión de faltas administrativas y hechos de corrupción, en especial sobre las causas que los generan;
+b) El diseño y promoción de políticas integrales en materia de fiscalización y control de recursos públicos, de prevención, control y disuasión de faltas administrativas y hechos de corrupción, en especial sobre las causas que los generan;
 
-La determinación de los mecanismos de suministro, intercambio, sistematización y actualización de la información que sobre estas materias generen las instituciones competentes de los órdenes de gobierno;
+c) La determinación de los mecanismos de suministro, intercambio, sistematización y actualización de la información que sobre estas materias generen las instituciones competentes de los órdenes de gobierno;
 
-El establecimiento de bases y principios para la efectiva coordinación de las autoridades en materia de fiscalización y control de los recursos públicos; y
+d) El establecimiento de bases y principios para la efectiva coordinación de las autoridades en materia de fiscalización y control de los recursos públicos; y
 
-La elaboración de un informe anual que contenga los avances y resultados del ejercicio de sus funciones y de la aplicación de políticas y programas en la materia.
+e) La elaboración de un informe anual que contenga los avances y resultados del ejercicio de sus funciones y de la aplicación de políticas y programas en la materia.
 
 Derivado de este informe, podrá emitir recomendaciones no vinculantes a las autoridades, con el objeto de que adopten medidas dirigidas al fortalecimiento institucional para la prevención de faltas administrativas y hechos de corrupción, así como al mejoramiento de su desempeño y del control interno. Las autoridades destinatarias de las recomendaciones informarán al Comité Coordinador sobre la atención que brinden a las mismas.
 
@@ -3170,15 +3170,15 @@ El Estado no reconoce más ley fundamental para su gobierno interior que la pres
 
 Esta Constitución puede ser adicionada o reformada, pero para que las adiciones o reformas lleguen (sic) formar parte de ella se necesita que:
 
-Iniciadas las adiciones o reformas, el Congreso del Estado las admita a su discusión;
+I. Iniciadas las adiciones o reformas, el Congreso del Estado las admita a su discusión;
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Sean aprobadas dichas adiciones o reformas por las dos terceras partes del número total de diputados y diputadas que forman la Cámara; y
+II. Sean aprobadas dichas adiciones o reformas por las dos terceras partes del número total de diputados y diputadas que forman la Cámara; y
 
 *REFORMADA, P.O. 4 DE NOVIEMBRE DE 2023*
 
-Aprobadas las adiciones o reformas por los diputados y diputadas, se pase a los ayuntamientos del Estado el proyecto que las contenga juntamente con los debates que haya provocado, y si entre estos cuerpos son también aprobadas, se declararán por el Congreso parte de esta Constitución y se publicará en la forma legal.
+III. Aprobadas las adiciones o reformas por los diputados y diputadas, se pase a los ayuntamientos del Estado el proyecto que las contenga juntamente con los debates que haya provocado, y si entre estos cuerpos son también aprobadas, se declararán por el Congreso parte de esta Constitución y se publicará en la forma legal.
 
 La aprobación o reprobación de parte de los ayuntamientos será presentada dentro de los treinta días siguientes a la fecha en que reciban el proyecto de ley, y si transcurre este término sin que aquéllos remitan al Congreso el resultado de la votación, se entenderá que aceptan las adiciones o reformas.
 
@@ -3288,33 +3288,33 @@ A. Las personas servidoras públicas de los poderes del Estado, los órganos aut
 
 El régimen de remuneraciones será determinado anual y equitativamente en los presupuestos de egresos del Estado y de los municipios, bajo las bases siguientes:
 
-Se considera remuneración o retribución toda percepción en efectivo o en especie, incluyendo dietas, aguinaldos, gratificaciones, premios, recompensas, bonos, estímulos, comisiones, compensaciones y cualquier otra, con excepción de los gastos sujetos a comprobación, los gastos propios del desarrollo del trabajo y los gastos de viaje en actividades oficiales.
+I. Se considera remuneración o retribución toda percepción en efectivo o en especie, incluyendo dietas, aguinaldos, gratificaciones, premios, recompensas, bonos, estímulos, comisiones, compensaciones y cualquier otra, con excepción de los gastos sujetos a comprobación, los gastos propios del desarrollo del trabajo y los gastos de viaje en actividades oficiales.
 
 No forman parte de la remuneración los recursos que perciban las personas servidoras públicas, en términos de ley, decreto legislativo, contrato colectivo o condiciones generales de trabajo, relacionados con jubilaciones, pensiones o haberes de retiro, liquidaciones por servicios prestados, préstamos o créditos, ni los servicios de seguridad y protección especial que requieran las personas servidoras públicas por razón del tipo de cargo que desempeñen;
 
 *REFORMADA, P.O. 30 DE MAYO DE 2026*
 
-Ninguna persona servidora pública podrá recibir remuneración o retribución, en términos de la fracción anterior, por el desempeño de su función, empleo, cargo o comisión, mayor a la que tenga derecho a recibir la persona titular del Poder Ejecutivo Estatal por concepto de percepciones ordinarias, sin considerar las prestaciones de seguridad social a las que tenga derecho conforme a la legislación en la materia;
+II. Ninguna persona servidora pública podrá recibir remuneración o retribución, en términos de la fracción anterior, por el desempeño de su función, empleo, cargo o comisión, mayor a la que tenga derecho a recibir la persona titular del Poder Ejecutivo Estatal por concepto de percepciones ordinarias, sin considerar las prestaciones de seguridad social a las que tenga derecho conforme a la legislación en la materia;
 
-Ninguna persona servidora pública podrá tener una remuneración igual o mayor que su superior jerárquico, excepto en los casos siguientes:
+III. Ninguna persona servidora pública podrá tener una remuneración igual o mayor que su superior jerárquico, excepto en los casos siguientes:
 
-Cuando el excedente sea consecuencia del desempeño de varios empleos públicos y exista norma jurídica aplicable que lo permita y se cuente además con un dictamen de compatibilidad de puestos favorable que expedirá el órgano interno de control del ente público respectivo;
+a) Cuando el excedente sea consecuencia del desempeño de varios empleos públicos y exista norma jurídica aplicable que lo permita y se cuente además con un dictamen de compatibilidad de puestos favorable que expedirá el órgano interno de control del ente público respectivo;
 
-Cuando su remuneración sea producto de las condiciones generales de trabajo; o
+b) Cuando su remuneración sea producto de las condiciones generales de trabajo; o
 
-Cuando sea derivado de un trabajo técnico calificado o de alta especialización en su función.
+c) Cuando sea derivado de un trabajo técnico calificado o de alta especialización en su función.
 
 La suma de dichas retribuciones no deberá exceder la mitad de la remuneración establecida para la persona titular del Poder Ejecutivo Federal en el presupuesto correspondiente;
 
-No se concederán ni cubrirán jubilaciones, pensiones, haberes de retiro o pagos de semejante naturaleza por servicios prestados en el desempeño de la función pública sin que estas se encuentren asignadas por la ley, decreto legislativo, contrato colectivo o condiciones generales de trabajo, conforme a lo prescrito en la fracción IV del artículo 127 de la Constitución Federal;
+IV. No se concederán ni cubrirán jubilaciones, pensiones, haberes de retiro o pagos de semejante naturaleza por servicios prestados en el desempeño de la función pública sin que estas se encuentren asignadas por la ley, decreto legislativo, contrato colectivo o condiciones generales de trabajo, conforme a lo prescrito en la fracción IV del artículo 127 de la Constitución Federal;
 
-Las liquidaciones al término de la relación de trabajo en el servicio público solo serán las que se otorguen en términos de lo que establezcan los instrumentos jurídicos señalados en la fracción anterior y no podrán concederse por el solo acuerdo de los titulares de los entes públicos ni de sus órganos de gobierno;
+V. Las liquidaciones al término de la relación de trabajo en el servicio público solo serán las que se otorguen en términos de lo que establezcan los instrumentos jurídicos señalados en la fracción anterior y no podrán concederse por el solo acuerdo de los titulares de los entes públicos ni de sus órganos de gobierno;
 
-Los créditos y préstamos solo podrán concederse cuando una ley o decreto, contrato colectivo o condiciones generales de trabajo así lo permitan;
+VI. Los créditos y préstamos solo podrán concederse cuando una ley o decreto, contrato colectivo o condiciones generales de trabajo así lo permitan;
 
-Las remuneraciones y sus tabuladores serán públicos y deberán especificar y diferenciar la totalidad de sus elementos fijos y variables, tanto en efectivo como en especie;
+VII. Las remuneraciones y sus tabuladores serán públicos y deberán especificar y diferenciar la totalidad de sus elementos fijos y variables, tanto en efectivo como en especie;
 
-Las conductas que impliquen el incumplimiento o la elusión por simulación a lo establecido en este artículo serán sancionadas conforme al tipo de responsabilidad que corresponda con apego a las leyes de la materia.
+VIII. Las conductas que impliquen el incumplimiento o la elusión por simulación a lo establecido en este artículo serán sancionadas conforme al tipo de responsabilidad que corresponda con apego a las leyes de la materia.
 
 B. Con independencia de las indemnizaciones o prestaciones a las que tengan derecho a recibir las personas servidoras públicas que por resolución jurisdiccional se haya determinado que su despido es injustificado o, en su caso, el ente público patronal no haya acreditado la causa de rescisión, cualquiera que hubiese sido la acción intentada, la persona trabajadora tendrá derecho además a que se le paguen los salarios vencidos o caídos computados desde la fecha del despido o de la rescisión hasta por un periodo máximo de doce meses, a razón del salario que corresponda a la fecha en que se realice el pago.
 
@@ -4350,11 +4350,11 @@ La designación de los tres comisionados que conforman el Instituto de Transpare
 
 Con objeto de garantizar la renovación escalonada con motivo de los nombramientos que se realizarán por única ocasión, el Congreso del Estado de Colima, a propuesta del Titular del Poder Ejecutivo, elegirá a los comisionados conforme a lo siguiente:
 
-Nombrará a una o un Comisionado, cuyo encargo concluirá el último día del mes de junio de 2018;
+a) Nombrará a una o un Comisionado, cuyo encargo concluirá el último día del mes de junio de 2018;
 
-Nombrará a una o un Comisionado, cuyo encargo concluirá el último día del mes de junio de 2020; y
+b) Nombrará a una o un Comisionado, cuyo encargo concluirá el último día del mes de junio de 2020; y
 
-Nombrará a una o un Comisionado, cuyo encargo concluirá el último día del mes de junio de 2022.
+c) Nombrará a una o un Comisionado, cuyo encargo concluirá el último día del mes de junio de 2022.
 
 Un mes antes de concluir cada uno de los comisionados sus respectivos períodos, el Congreso del Estado deberá designar al Comisionado que fungirá en el encargo, por un período de seis años, que invariablemente terminará el último día del mes de junio del año en que se cumpla dicho período.
 
@@ -4364,11 +4364,11 @@ La designación de los tres Consejeros que integraran el Consejo Consultivo, deb
 
 Para garantizar la renovación escalonada con motivo de los nombramientos que se realizarán, por única ocasión el Congreso del Estado, elegirá a los consejeros conforme a lo siguiente:
 
-Nombrará a una o un Consejero, cuyo encargo concluirá el último día del mes de agosto de 2018;
+a) Nombrará a una o un Consejero, cuyo encargo concluirá el último día del mes de agosto de 2018;
 
-Nombrará a una o un Consejero, cuyo encargo concluirá el último día del mes de agosto de 2020; y
+b) Nombrará a una o un Consejero, cuyo encargo concluirá el último día del mes de agosto de 2020; y
 
-Nombrará a una o un Consejero, cuyo encargo concluirá el último día del mes de agosto de 2022.
+c) Nombrará a una o un Consejero, cuyo encargo concluirá el último día del mes de agosto de 2022.
 
 Un mes antes de concluir cada uno de los consejeros sus respectivos períodos, el Congreso del Estado deberá designar al Consejero que fungirá en el encargo, por un período de seis años, que invariablemente terminará el último día del mes de agosto del año en que se cumpla dicho período.
 
@@ -4800,13 +4800,13 @@ Considerando que la elección en cuestión se estima necesario que sea congruent
 
 Por lo que se refiere a los demás cargos, se establece que, por única ocasión, los periodos de vigencia de los nombramientos que sean sujetos a elección popular en el 2025, duren los siguientes periodos:
 
-Dos Magistradas del Tribunal de Disciplina Judicial durarán en su encargo ocho años;
+a) Dos Magistradas del Tribunal de Disciplina Judicial durarán en su encargo ocho años;
 
-Un Magistrado del Tribunal de Disciplina Judicial durará en su encargo ocho años;
+b) Un Magistrado del Tribunal de Disciplina Judicial durará en su encargo ocho años;
 
-Una Magistrada del Tribunal de Disciplina Judicial durará en su encargo cinco años;
+c) Una Magistrada del Tribunal de Disciplina Judicial durará en su encargo cinco años;
 
-Un Magistrado del Tribunal de Disciplina Judicial durará en su encargo cinco años;
+d) Un Magistrado del Tribunal de Disciplina Judicial durará en su encargo cinco años;
 
 Los periodos que correspondan a cada cargo se determinarán en función del número de votos que obtenga cada candidatura, correspondiendo un periodo mayor a quienes alcancen mayor votación.
 
@@ -4814,11 +4814,11 @@ El Consejo General del Instituto Electoral del Estado en el ejercicio de su comp
 
 Las boletas electorales contendrán, entre otros datos, el cargo, la entidad federativa que nos ocupa y, en su caso, el partido judicial que corresponda a la adscripción sujeta a elección; llevarán impresos los nombres completos numerados de las personas candidatas distribuidos por orden alfabético y progresivo iniciando por el apellido paterno, e indicando la especialización por materia cuando corresponda. El listado de personas candidatas distinguirá la autoridad postulante y las candidaturas de las personas juzgadoras que estén en funciones en los cargos a renovar y deseen participar en la elección. La boleta garantizará que las y los votantes asienten la candidatura de su elección conforme a lo siguiente:
 
-Para Magistradas y Magistrados del Tribunal Superior de Justicia podrán elegir hasta cinco mujeres y hasta cinco hombres;
+a) Para Magistradas y Magistrados del Tribunal Superior de Justicia podrán elegir hasta cinco mujeres y hasta cinco hombres;
 
-Para Magistradas y Magistrados del Tribunal de Disciplina Judicial podrán elegir hasta tres mujeres y hasta dos hombres;
+b) Para Magistradas y Magistrados del Tribunal de Disciplina Judicial podrán elegir hasta tres mujeres y hasta dos hombres;
 
-Para Juezas y Jueces del Poder Judicial podrán elegir hasta el cincuenta por ciento de mujeres y hasta el cincuenta por ciento de hombres; y si el número total de cargos a elegir corresponde a un número impar, la fracción restante que sea a ese porcentaje, corresponderá a mujeres.
+c) Para Juezas y Jueces del Poder Judicial podrán elegir hasta el cincuenta por ciento de mujeres y hasta el cincuenta por ciento de hombres; y si el número total de cargos a elegir corresponde a un número impar, la fracción restante que sea a ese porcentaje, corresponderá a mujeres.
 
 La etapa de preparación de la elección extraordinaria del año 2025 iniciará con la primera sesión que el Consejo General del Instituto Electoral del Estado celebre dentro de los siete días posteriores a la entrada en vigor del presente Decreto.
 

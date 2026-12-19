@@ -121,27 +121,27 @@ Los sujetos de este impuesto, estarán obligados a:
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
 
-Solicitar su inscripción en el Registro Estatal de Contribuyentes ante la oficina recaudadora correspondiente a su domicilio fiscal, dentro del mes siguiente al día en que inicien sus operaciones o en la fecha en que se coloquen en las hipótesis de causación del impuesto, mediante los formularios que para el efecto apruebe y publique el Servicio de Administración Fiscal del Estado de Campeche, con los datos y documentos que en él se exijan;
+I. Solicitar su inscripción en el Registro Estatal de Contribuyentes ante la oficina recaudadora correspondiente a su domicilio fiscal, dentro del mes siguiente al día en que inicien sus operaciones o en la fecha en que se coloquen en las hipótesis de causación del impuesto, mediante los formularios que para el efecto apruebe y publique el Servicio de Administración Fiscal del Estado de Campeche, con los datos y documentos que en él se exijan;
 
-Presentar ante la oficina recaudadora que corresponda a su domicilio fiscal en los términos del Código Fiscal del Estado, los avisos respectivos de cambio de nombre, domicilio, denominación o razón social, domicilio fiscal, traspaso, clausura, fusión, escisión, liquidación; así como suspensión o reanudación de actividades u obligaciones, así como cuando se abra o cierre un local, bodega, oficina, establecimiento, agencia, sucursal o instalaciones dentro de los cuales se realicen los actos o actividades objeto de este impuesto o cualquiera otra circunstancia que modifique los datos aportados por el contribuyente, contenidos en el documento de inscripción, en los plazos señalados por el citado Código Fiscal del Estado;
+II. Presentar ante la oficina recaudadora que corresponda a su domicilio fiscal en los términos del Código Fiscal del Estado, los avisos respectivos de cambio de nombre, domicilio, denominación o razón social, domicilio fiscal, traspaso, clausura, fusión, escisión, liquidación; así como suspensión o reanudación de actividades u obligaciones, así como cuando se abra o cierre un local, bodega, oficina, establecimiento, agencia, sucursal o instalaciones dentro de los cuales se realicen los actos o actividades objeto de este impuesto o cualquiera otra circunstancia que modifique los datos aportados por el contribuyente, contenidos en el documento de inscripción, en los plazos señalados por el citado Código Fiscal del Estado;
 
-Expedir comprobantes, señalando en los mismos los requisitos que establece el Código Fiscal del Estado;
+III. Expedir comprobantes, señalando en los mismos los requisitos que establece el Código Fiscal del Estado;
 
-Presentar las declaraciones del impuesto y enterar y pagar el impuesto en la forma y términos establecidos en este capítulo;
+IV. Presentar las declaraciones del impuesto y enterar y pagar el impuesto en la forma y términos establecidos en este capítulo;
 
-Llevar un registro de sus ingresos diarios;
+V. Llevar un registro de sus ingresos diarios;
 
-Conservar la documentación comprobatoria de las compras, erogaciones y contraprestaciones relacionadas con la actividad objeto de este impuesto durante el plazo al que se refiere el Código Fiscal del Estado;
+VI. Conservar la documentación comprobatoria de las compras, erogaciones y contraprestaciones relacionadas con la actividad objeto de este impuesto durante el plazo al que se refiere el Código Fiscal del Estado;
 
-Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto;
+VII. Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto;
 
-En cuanto a su domicilio principal, sucursales, bodegas, agencias, establecimientos, oficinas u otras dependencias, instalaciones o locales establecidos dentro del Estado, deberán solicitar su inscripción al Registro Estatal de Contribuyentes por separado, el domicilio principal para efectuar el pago y las demás para efectos de control;
+VIII. En cuanto a su domicilio principal, sucursales, bodegas, agencias, establecimientos, oficinas u otras dependencias, instalaciones o locales establecidos dentro del Estado, deberán solicitar su inscripción al Registro Estatal de Contribuyentes por separado, el domicilio principal para efectuar el pago y las demás para efectos de control;
 
-En cuanto a las sucursales, bodegas, oficinas, agencias, locales u otras dependencias cuyo domicilio principal, no se encuentre dentro del Estado, deberán efectuar su pago en el Estado, dentro de los plazos y lugares señalados al efecto. En caso de que dos ó más establecimientos de un mismo domicilio principal ubicado fuera del Estado de Campeche, se encuentren ubicados dentro del Estado, uno deberá registrarse para efectuar el pago y los otros para efectos de control;
+IX. En cuanto a las sucursales, bodegas, oficinas, agencias, locales u otras dependencias cuyo domicilio principal, no se encuentre dentro del Estado, deberán efectuar su pago en el Estado, dentro de los plazos y lugares señalados al efecto. En caso de que dos ó más establecimientos de un mismo domicilio principal ubicado fuera del Estado de Campeche, se encuentren ubicados dentro del Estado, uno deberá registrarse para efectuar el pago y los otros para efectos de control;
 
-Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, los informes, documentos, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto, así como del resto de las obligaciones a su cargo en términos del presente Capítulo; y
+X. Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, los informes, documentos, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto, así como del resto de las obligaciones a su cargo en términos del presente Capítulo; y
 
-Las demás que señale esta Ley y los ordenamientos fiscales aplicables.
+XI. Las demás que señale esta Ley y los ordenamientos fiscales aplicables.
 
 ##### Sección SÉPTIMA · DE LAS EXENCIONES
 
@@ -201,19 +201,19 @@ Los contribuyentes deberán proporcionar la información que se les solicite en 
 
 Son obligaciones de los contribuyentes de este impuesto, además de las establecidas en el Código Fiscal del Estado, las siguientes:
 
-Las personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades a que se refiere este capítulo, deberán registrar como domicilio fiscal estatal, el lugar en donde se originen sus actos;
+I. Las personas físicas y morales o unidades económicas que para efecto de impuestos federales tengan su domicilio fiscal en otras entidades, pero que realicen las actividades a que se refiere este capítulo, deberán registrar como domicilio fiscal estatal, el lugar en donde se originen sus actos;
 
-Presentar las declaraciones del impuesto y enterar y pagar el impuesto correspondiente en la forma y los términos previstos en este capítulo;
+II. Presentar las declaraciones del impuesto y enterar y pagar el impuesto correspondiente en la forma y los términos previstos en este capítulo;
 
-Registrarse o empadronarse en la oficina recaudadora que corresponda al lugar de la ubicación de los terrenos explotados;
+III. Registrarse o empadronarse en la oficina recaudadora que corresponda al lugar de la ubicación de los terrenos explotados;
 
-Llevar un libro de registros de extracción en el que se hará constar diariamente la cantidad en metros cúbicos de material que se extraiga del suelo y subsuelo;
+IV. Llevar un libro de registros de extracción en el que se hará constar diariamente la cantidad en metros cúbicos de material que se extraiga del suelo y subsuelo;
 
-Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto;
+V. Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto;
 
-Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, los informes, documentos, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto, así como del resto de las obligaciones a su cargo en términos del presente Capítulo; y
+VI. Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, los informes, documentos, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto, así como del resto de las obligaciones a su cargo en términos del presente Capítulo; y
 
-Las demás que señale la ley y los ordenamientos fiscales aplicables.
+VII. Las demás que señale la ley y los ordenamientos fiscales aplicables.
 
 #### Capítulo III · DEL IMPUESTO SOBRE NÓMINAS
 
@@ -237,11 +237,11 @@ Son sujetos y están obligados al pago de este impuesto, las personas físicas, 
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2018*
 
-Los residentes en el Estado de Campeche, de todas las erogaciones o pagos que realicen; y
+I. Los residentes en el Estado de Campeche, de todas las erogaciones o pagos que realicen; y
 
 *REFORMADA, P.O. 24 DE DICIEMBRE DE 2014*
 
-Los residentes fuera del Estado de Campeche, de todas las erogaciones o pagos que realicen de los servicios prestados en forma habitual o accidentalmente en el Estado de Campeche, independientemente del lugar en donde se realicen dichas erogaciones o pagos.
+II. Los residentes fuera del Estado de Campeche, de todas las erogaciones o pagos que realicen de los servicios prestados en forma habitual o accidentalmente en el Estado de Campeche, independientemente del lugar en donde se realicen dichas erogaciones o pagos.
 
 También quedan comprendidos como sujetos de este impuesto, la Federación, el Estado y los Municipios, los organismos descentralizados federales, estatales y municipales, las empresas de participación estatal mayoritaria de carácter federal y estatal, las empresas de participación municipal mayoritaria, los fideicomisos constituidos por dependencias y entidades de la administración pública federal, por el Estado y por los Municipios, así como las personas de derecho público con autonomía derivada de la Constitución Federal o del Estado.
 
@@ -285,15 +285,15 @@ El pago del impuesto tiene el carácter de pago definitivo y deberá efectuarse 
 
 Los sujetos de este impuesto tendrán las obligaciones siguientes:
 
-Solicitar su inscripción en el Registro Estatal de Contribuyentes;
+I. Solicitar su inscripción en el Registro Estatal de Contribuyentes;
 
-Llevar la contabilidad de conformidad con lo establecido en el Código Fiscal del Estado y en las reglas de carácter general que emita para tal efecto el Servicio de Administración Fiscal del Estado de Campeche;
+II. Llevar la contabilidad de conformidad con lo establecido en el Código Fiscal del Estado y en las reglas de carácter general que emita para tal efecto el Servicio de Administración Fiscal del Estado de Campeche;
 
-Presentar las declaraciones de este impuesto y pagar el mismo en la forma y términos establecidos en este Capítulo;
+III. Presentar las declaraciones de este impuesto y pagar el mismo en la forma y términos establecidos en este Capítulo;
 
-Expedir los comprobantes fiscales digitales por Internet que acrediten las erogaciones o pagos que se efectúen por concepto de este impuesto, cumpliendo con los requisitos establecidos en las disposiciones legales; y
+IV. Expedir los comprobantes fiscales digitales por Internet que acrediten las erogaciones o pagos que se efectúen por concepto de este impuesto, cumpliendo con los requisitos establecidos en las disposiciones legales; y
 
-Las demás que señale esta Ley, el Código Fiscal del Estado y otros ordenamientos fiscales.
+V. Las demás que señale esta Ley, el Código Fiscal del Estado y otros ordenamientos fiscales.
 
 ###### Artículo 27.
 
@@ -301,9 +301,9 @@ Las demás que señale esta Ley, el Código Fiscal del Estado y otros ordenamien
 
 Las personas físicas, las personas morales y las unidades económicas que, en el ejercicio fiscal de que se trate, estén obligadas al pago de Impuesto Sobre Nóminas en términos del Título Segundo, Capítulo III de esta Ley, estarán obligadas a dictaminar el correcto cumplimiento de las disposiciones fiscales de este impuesto, cuando en el año de calendario inmediato anterior, se ubiquen en cualquiera de los siguientes supuestos:
 
-Que hayan realizado erogaciones o pagos, en efectivo o especie, por concepto de remuneraciones al servicio personal subordinado, a un promedio mensual de cien o más trabajadores, o
+I. Que hayan realizado erogaciones o pagos, en efectivo o especie, por concepto de remuneraciones al servicio personal subordinado, a un promedio mensual de cien o más trabajadores, o
 
-Que hayan realizado erogaciones o pagos, en efectivo o especie, por concepto de remuneraciones al servicio personal subordinado, en un promedio mensual de un millón de pesos o más.
+II. Que hayan realizado erogaciones o pagos, en efectivo o especie, por concepto de remuneraciones al servicio personal subordinado, en un promedio mensual de un millón de pesos o más.
 
 Las personas físicas, las personas morales y las unidades económicas obligadas al pago del Impuesto sobre Nóminas, en términos del Título Segundo, Capítulo III de esta Ley, que no se encuentren obligadas a presentar el dictamen mencionado en el párrafo anterior, podrán optar por dictaminarse respecto del año de calendario inmediato anterior, presentando el aviso correspondiente, y aplicando, para ello, los términos y las condiciones que establezcan el Código Fiscal del Estado de Campeche y las reglas de carácter general que emita el Servicio de Administración Fiscal del Estado de Campeche.
 
@@ -321,35 +321,35 @@ No se encuentran gravadas por este impuesto, las erogaciones efectuadas o pagos 
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2018*
 
-Indemnizaciones por terminación de relaciones laborales y por riesgo o enfermedades profesionales, que sean otorgadas de acuerdo con las leyes de la materia o contratos de trabajo respectivos;
+I. Indemnizaciones por terminación de relaciones laborales y por riesgo o enfermedades profesionales, que sean otorgadas de acuerdo con las leyes de la materia o contratos de trabajo respectivos;
 
-Pensiones y jubilaciones en los casos de invalidez, vejez, cesantía y muerte;
+II. Pensiones y jubilaciones en los casos de invalidez, vejez, cesantía y muerte;
 
-Gastos funerarios en los mismos términos que para su deducibilidad requiere la Ley del Impuesto Sobre la Renta;
+III. Gastos funerarios en los mismos términos que para su deducibilidad requiere la Ley del Impuesto Sobre la Renta;
 
-Las contraprestaciones a que se refiere el artículo 20 de este Capítulo cubiertas por:
+IV. Las contraprestaciones a que se refiere el artículo 20 de este Capítulo cubiertas por:
 
-Instituciones que agrupen sindicatos obreros y patronales;
+A) Instituciones que agrupen sindicatos obreros y patronales;
 
-Agrupaciones políticas debidamente registradas conforme a la ley de la materia;
+B) Agrupaciones políticas debidamente registradas conforme a la ley de la materia;
 
-Instituciones de beneficencia reconocidas como tales por el Ejecutivo del Estado; y
+C) Instituciones de beneficencia reconocidas como tales por el Ejecutivo del Estado; y
 
-Las contraprestaciones cubiertas a trabajadores domésticos, a trabajadores con discapacidad y a los trabajadores que sean adultos mayores de sesenta y cinco años.
+D) Las contraprestaciones cubiertas a trabajadores domésticos, a trabajadores con discapacidad y a los trabajadores que sean adultos mayores de sesenta y cinco años.
 
-Cuotas patronales pagadas al Instituto Mexicano del Seguro Social y las aportaciones efectuadas por el patrón al Instituto del Fondo Nacional de la Vivienda para los Trabajadores o al Instituto de Seguridad y Servicios Sociales de los Trabajadores al Servicio del Estado, Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado de Campeche y al Sistema de Ahorro para el Retiro. Para que los conceptos que se mencionan en esta fracción queden exentos, deberán estar debidamente registrados en la contabilidad del patrón en términos de la legislación fiscal correspondiente;
+V. Cuotas patronales pagadas al Instituto Mexicano del Seguro Social y las aportaciones efectuadas por el patrón al Instituto del Fondo Nacional de la Vivienda para los Trabajadores o al Instituto de Seguridad y Servicios Sociales de los Trabajadores al Servicio del Estado, Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado de Campeche y al Sistema de Ahorro para el Retiro. Para que los conceptos que se mencionan en esta fracción queden exentos, deberán estar debidamente registrados en la contabilidad del patrón en términos de la legislación fiscal correspondiente;
 
 *REFORMADA, P.O. 24 DE DICIEMBRE DE 2014*
 
-Viáticos efectivamente erogados por cuenta del patrón, debidamente comprobados, en los mismos términos que para su deducibilidad requiere la Ley del Impuesto Sobre la Renta;
+VI. Viáticos efectivamente erogados por cuenta del patrón, debidamente comprobados, en los mismos términos que para su deducibilidad requiere la Ley del Impuesto Sobre la Renta;
 
-Aportaciones patronales al fondo de ahorro, cuando sea igual o menor al aportado por el trabajador y la entrega del mismo al beneficiario se realice anualmente;
+VII. Aportaciones patronales al fondo de ahorro, cuando sea igual o menor al aportado por el trabajador y la entrega del mismo al beneficiario se realice anualmente;
 
-Las prestaciones por concepto de servicio de comedor proporcionado por los empleadores a sus trabajadores;
+VIII. Las prestaciones por concepto de servicio de comedor proporcionado por los empleadores a sus trabajadores;
 
-Las herramientas y uniformes para el trabajo y deportivos; y
+IX. Las herramientas y uniformes para el trabajo y deportivos; y
 
-Las becas educacionales otorgadas por los empleadores a sus trabajadores y sus familias.
+X. Las becas educacionales otorgadas por los empleadores a sus trabajadores y sus familias.
 
 *ADICIONADO, P.O. 28 DE DICIEMBRE DE 2018*
 
@@ -367,13 +367,13 @@ Es objeto de este impuesto la prestación de servicios de hospedaje, siempre que
 
 Para los efectos de este impuesto se consideran servicios de hospedaje, entre otros, los siguientes:
 
-El alojamiento o albergue temporal de personas en hoteles y moteles; casas de huéspedes, suites, villas, casas, departamentos, departamentos amueblados, albergues, bungalows, y todo tipo de construcción en que se proporcione alojamiento, así como en todo tipo o clase de establecimientos de naturaleza análoga;
+I. El alojamiento o albergue temporal de personas en hoteles y moteles; casas de huéspedes, suites, villas, casas, departamentos, departamentos amueblados, albergues, bungalows, y todo tipo de construcción en que se proporcione alojamiento, así como en todo tipo o clase de establecimientos de naturaleza análoga;
 
-La prestación de servicios mediante el sistema de tiempo compartido o de operación hotelera en hoteles, moteles, suites, villas o bungalows, así como en complejos turísticos y demás establecimientos de naturaleza análoga, independientemente del nombre con el que se les designe o denomine, mediante el que se conceda el uso, goce y demás derechos que se convengan sobre un bien o parte del mismo, ya sea sobre una sola unidad o sobre una diversidad de unidades a opción del prestatario, durante un período específico, a intervalos previamente establecidos, determinados o determinables;
+II. La prestación de servicios mediante el sistema de tiempo compartido o de operación hotelera en hoteles, moteles, suites, villas o bungalows, así como en complejos turísticos y demás establecimientos de naturaleza análoga, independientemente del nombre con el que se les designe o denomine, mediante el que se conceda el uso, goce y demás derechos que se convengan sobre un bien o parte del mismo, ya sea sobre una sola unidad o sobre una diversidad de unidades a opción del prestatario, durante un período específico, a intervalos previamente establecidos, determinados o determinables;
 
-La prestación de servicios de paraderos de casas rodantes, móviles o autotransportables, mediante los cuales se otorga el espacio e instalaciones para el estacionamiento temporal de éstas; y
+III. La prestación de servicios de paraderos de casas rodantes, móviles o autotransportables, mediante los cuales se otorga el espacio e instalaciones para el estacionamiento temporal de éstas; y
 
-Los servicios de campamento a través de los que se otorga espacio para acampar.
+IV. Los servicios de campamento a través de los que se otorga espacio para acampar.
 
 Para los efectos de este impuesto, no se considerará la prestación de servicios de albergue o alojamiento prestados por hospitales, clínicas, asilos, internados, casas de beneficencia pública o asistencia social, conventos, seminarios e instituciones religiosas, siempre que se trate de servicios propios de su objeto o fin.
 
@@ -441,27 +441,27 @@ En caso de que las personas físicas o morales intermediarias, promotoras o faci
 
 Los sujetos de este impuesto, estarán obligados a:
 
-Solicitar su inscripción en el Registro Estatal de Contribuyentes ante la oficina recaudadora correspondiente a su domicilio fiscal, dentro del mes siguiente al inicio de sus operaciones, o en la fecha en que se coloquen en las hipótesis de causación del impuesto, mediante formulario oficial autorizado para tal efecto y con los datos y documentos que en él se exijan;
+I. Solicitar su inscripción en el Registro Estatal de Contribuyentes ante la oficina recaudadora correspondiente a su domicilio fiscal, dentro del mes siguiente al inicio de sus operaciones, o en la fecha en que se coloquen en las hipótesis de causación del impuesto, mediante formulario oficial autorizado para tal efecto y con los datos y documentos que en él se exijan;
 
-Presentar ante la oficina recaudadora que corresponda a su domicilio fiscal en los términos del Código Fiscal del Estado, los avisos respectivos de cambio de nombre, domicilio, denominación o razón social, domicilio fiscal, traspaso, clausura, fusión, escisión, liquidación; así como suspensión o reanudación de actividades u obligaciones, así como cuando se abra o cierre un local, establecimiento, oficina, bodegas, agencia, sucursal u otras instalaciones dentro de los cuales se presten los servicios objeto de este impuesto o cualquiera otra circunstancia que modifique los datos aportados por el contribuyente, contenidos en el documento de inscripción, en los plazos señalados por el citado Código Fiscal del Estado;
+II. Presentar ante la oficina recaudadora que corresponda a su domicilio fiscal en los términos del Código Fiscal del Estado, los avisos respectivos de cambio de nombre, domicilio, denominación o razón social, domicilio fiscal, traspaso, clausura, fusión, escisión, liquidación; así como suspensión o reanudación de actividades u obligaciones, así como cuando se abra o cierre un local, establecimiento, oficina, bodegas, agencia, sucursal u otras instalaciones dentro de los cuales se presten los servicios objeto de este impuesto o cualquiera otra circunstancia que modifique los datos aportados por el contribuyente, contenidos en el documento de inscripción, en los plazos señalados por el citado Código Fiscal del Estado;
 
-En cuanto a las sucursales, bodegas, oficinas, agencias, locales u otras dependencias cuyo domicilio principal, no se encuentre dentro del Estado, deberán efectuar su pago en el Estado, dentro de los plazos y lugares señalados al efecto. En caso de que dos ó más establecimientos de un mismo domicilio principal ubicado fuera del Estado de Campeche, se encuentren ubicados dentro del Estado, uno deberá registrarse para efectuar el pago y los otros para efectos de control;
+III. En cuanto a las sucursales, bodegas, oficinas, agencias, locales u otras dependencias cuyo domicilio principal, no se encuentre dentro del Estado, deberán efectuar su pago en el Estado, dentro de los plazos y lugares señalados al efecto. En caso de que dos ó más establecimientos de un mismo domicilio principal ubicado fuera del Estado de Campeche, se encuentren ubicados dentro del Estado, uno deberá registrarse para efectuar el pago y los otros para efectos de control;
 
-Expedir comprobantes, señalando en los mismos además de los requisitos que establece el Código Fiscal del Estado, el impuesto sobre servicios de hospedaje que se traslada expresamente y por separado a quien reciba los servicios;
+IV. Expedir comprobantes, señalando en los mismos además de los requisitos que establece el Código Fiscal del Estado, el impuesto sobre servicios de hospedaje que se traslada expresamente y por separado a quien reciba los servicios;
 
-Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto;
+V. Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto;
 
-En cuanto a su domicilio principal, sucursales, bodegas, agencias, establecimientos, oficinas u otras dependencias, instalaciones o locales establecidos dentro del Estado, deberán solicitar su inscripción al Registro Estatal de Contribuyentes por separado, el domicilio principal para efectuar el pago y las demás para efectos de control;
+VI. En cuanto a su domicilio principal, sucursales, bodegas, agencias, establecimientos, oficinas u otras dependencias, instalaciones o locales establecidos dentro del Estado, deberán solicitar su inscripción al Registro Estatal de Contribuyentes por separado, el domicilio principal para efectuar el pago y las demás para efectos de control;
 
-Presentar las declaraciones del impuesto y enterar y pagar el impuesto en la forma y términos establecidos en este capítulo;
+VII. Presentar las declaraciones del impuesto y enterar y pagar el impuesto en la forma y términos establecidos en este capítulo;
 
-Llevar contabilidad, de conformidad con el Código Fiscal del Estado así como los registros y controles necesarios que acrediten en forma fehaciente las operaciones por las que deba pagarse este impuesto, incluyendo, cuota diaria y total de días en que se prestó el servicio;
+VIII. Llevar contabilidad, de conformidad con el Código Fiscal del Estado así como los registros y controles necesarios que acrediten en forma fehaciente las operaciones por las que deba pagarse este impuesto, incluyendo, cuota diaria y total de días en que se prestó el servicio;
 
-Conservar la documentación comprobatoria de las operaciones de prestación de servicios objeto de este impuesto durante el plazo al que se refiere el Código Fiscal del Estado;
+IX. Conservar la documentación comprobatoria de las operaciones de prestación de servicios objeto de este impuesto durante el plazo al que se refiere el Código Fiscal del Estado;
 
-Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, los informes, documentos, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto, así como del resto de las obligaciones a su cargo en términos del presente Capítulo; y
+X. Poner a disposición de las autoridades competentes, para los efectos del ejercicio de sus facultades de comprobación, los informes, documentos, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto, así como del resto de las obligaciones a su cargo en términos del presente Capítulo; y
 
-Las demás que señale esta Ley y los ordenamientos fiscales aplicables.
+XI. Las demás que señale esta Ley y los ordenamientos fiscales aplicables.
 
 *ADICIONADO, P.O. 26 DE DICIEMBRE DE 2023*
 
@@ -491,13 +491,13 @@ Están obligados al pago de este impuesto las personas físicas y morales que en
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2011*
 
-Organicen, administren, exploten o patrocinen loterías, rifas, sorteos, concursos y juegos con cruce de apuestas legalmente permitidos, incluyendo los que se realicen de forma manual, mecánica o utilizando medios y aparatos electrónicos; asimismo las que obtengan o cobren premios en efectivo, en especie o en el valor de los servicios;
+I. Organicen, administren, exploten o patrocinen loterías, rifas, sorteos, concursos y juegos con cruce de apuestas legalmente permitidos, incluyendo los que se realicen de forma manual, mecánica o utilizando medios y aparatos electrónicos; asimismo las que obtengan o cobren premios en efectivo, en especie o en el valor de los servicios;
 
-Reciban o registren apuestas dentro del Estado, independientemente de que el organizador del evento esté fuera del Estado y/o el desarrollo del evento sea fuera del mismo Estado;
+II. Reciban o registren apuestas dentro del Estado, independientemente de que el organizador del evento esté fuera del Estado y/o el desarrollo del evento sea fuera del mismo Estado;
 
-Cobren los premios derivados de las actividades enunciadas en la fracción primera de este artículo, cuando los billetes, boletos o contraseñas sean cobrados en el Estado, independientemente del lugar en que se realice el evento, y
+III. Cobren los premios derivados de las actividades enunciadas en la fracción primera de este artículo, cuando los billetes, boletos o contraseñas sean cobrados en el Estado, independientemente del lugar en que se realice el evento, y
 
-Reciban o cobren premios en el territorio del Estado, sin importar que el evento se hubiere celebrado fuera de éste.
+IV. Reciban o cobren premios en el territorio del Estado, sin importar que el evento se hubiere celebrado fuera de éste.
 
 ##### Sección TERCERA · DE LA BASE
 
@@ -527,29 +527,29 @@ Cuando no exista una contraprestación para participar en una lotería, rifa, so
 
 Este impuesto se determinará y recaudará aplicando a la base gravable la tasa que para cada evento se establece:
 
-El 6% al valor nominal de la suma de los billetes, boletos, contraseñas, documentos, objetos, registros distribuidos para participar en loterías, rifas y sorteos, incluyendo los que se realicen de forma manual, mecánica o utilizando medios y aparatos electrónicos. Cuando los billetes, boletos, contraseñas, documentos, objetos o registros sean distribuidos gratuitamente o no se exprese su valor o la suma, del valor de éstos sea inferior al monto de los premios, el impuesto se calculará sobre el valor total de los premios;
+I. El 6% al valor nominal de la suma de los billetes, boletos, contraseñas, documentos, objetos, registros distribuidos para participar en loterías, rifas y sorteos, incluyendo los que se realicen de forma manual, mecánica o utilizando medios y aparatos electrónicos. Cuando los billetes, boletos, contraseñas, documentos, objetos o registros sean distribuidos gratuitamente o no se exprese su valor o la suma, del valor de éstos sea inferior al monto de los premios, el impuesto se calculará sobre el valor total de los premios;
 
-En el caso de organización, realización o explotación de juegos permitidos con cruce y/o captación de apuestas, incluyendo los que se realicen de forma manual, mecánica o utilizando medios y aparatos electrónicos, el impuesto de (sic) determinará aplicándola tasa del 6% sobre el monto total de los ingresos obtenidos, sin deducción alguna por quien organice, realice o explote el juego permitido o por quien reciba, registre, cruce o capte las apuestas;
+II. En el caso de organización, realización o explotación de juegos permitidos con cruce y/o captación de apuestas, incluyendo los que se realicen de forma manual, mecánica o utilizando medios y aparatos electrónicos, el impuesto de (sic) determinará aplicándola tasa del 6% sobre el monto total de los ingresos obtenidos, sin deducción alguna por quien organice, realice o explote el juego permitido o por quien reciba, registre, cruce o capte las apuestas;
 
-En el caso de concursos, incluyendo los que se realicen de forma manual, mecánica o utilizando medios y aparatos electrónicos el impuesto se determinará aplicando la tasa del 6% sobre el monto total de los ingresos obtenidos por las inscripciones que permitan participar en el evento;
+III. En el caso de concursos, incluyendo los que se realicen de forma manual, mecánica o utilizando medios y aparatos electrónicos el impuesto se determinará aplicando la tasa del 6% sobre el monto total de los ingresos obtenidos por las inscripciones que permitan participar en el evento;
 
-Quienes obtengan premios derivados de las loterías, rifas, sorteos o concursos incluyendo los que se realicen de forma manual, mecánica o utilizando medios y aparatos electrónicos a que se refiere esta sección, pagarán el impuesto que resulte de aplicar la tasa del 6% al valor del premio, mismo que será retenido y enterado por el organizador, o por quien organice, realice o explote los eventos, debiendo proporcionar la constancia de retención;
+IV. Quienes obtengan premios derivados de las loterías, rifas, sorteos o concursos incluyendo los que se realicen de forma manual, mecánica o utilizando medios y aparatos electrónicos a que se refiere esta sección, pagarán el impuesto que resulte de aplicar la tasa del 6% al valor del premio, mismo que será retenido y enterado por el organizador, o por quien organice, realice o explote los eventos, debiendo proporcionar la constancia de retención;
 
-Quienes obtengan premios derivados de juegos permitidos con cruce o captación de apuestas, incluyendo los que se realicen de forma manual, mecánica o utilizando medios y aparatos electrónicos pagarán el impuesto que resulte de aplicar la tasa del 6% al valor del premio, mismo que será retenido y enterado por quien organice, realice o explote los eventos, o por quien reciba, registre, cruce o capte las apuestas, debiendo proporcionar la constancia de retención correspondiente.
-
-*ADICIONADA, P.O. 26 DE DICIEMBRE DE 2013*
-
-En el caso de juegos en los que la apuesta se realice mediante fichas, tarjetas, contraseñas o cualquier otro comprobante, así como a través de bandas magnéticas, dispositivos electrónicos u objetos similares que se utilicen para apostar en sustitución de cantidades de dinero sean aceptadas para esos fines por la persona que realice el juego de que se trate, la tasa del 6% se aplicará sobre el monto total de las cantidades equivalentes en moneda nacional que amparen dichos medios.
+V. Quienes obtengan premios derivados de juegos permitidos con cruce o captación de apuestas, incluyendo los que se realicen de forma manual, mecánica o utilizando medios y aparatos electrónicos pagarán el impuesto que resulte de aplicar la tasa del 6% al valor del premio, mismo que será retenido y enterado por quien organice, realice o explote los eventos, o por quien reciba, registre, cruce o capte las apuestas, debiendo proporcionar la constancia de retención correspondiente.
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2013*
 
-Tratándose de sorteos en los que los participantes obtengan dicha calidad, incluso a título gratuito, por el hecho de adquirir un bien o contratar un servicio, recibiendo para ello un comprobante, se considerará como base para el cálculo del impuesto, el valor nominal por el que se entregue cada comprobante que otorgue el derecho a participar, conforme a las condiciones del sorteo establecidas en el permiso otorgado por la autoridad competente.
+VI. En el caso de juegos en los que la apuesta se realice mediante fichas, tarjetas, contraseñas o cualquier otro comprobante, así como a través de bandas magnéticas, dispositivos electrónicos u objetos similares que se utilicen para apostar en sustitución de cantidades de dinero sean aceptadas para esos fines por la persona que realice el juego de que se trate, la tasa del 6% se aplicará sobre el monto total de las cantidades equivalentes en moneda nacional que amparen dichos medios.
+
+*ADICIONADA, P.O. 26 DE DICIEMBRE DE 2013*
+
+VII. Tratándose de sorteos en los que los participantes obtengan dicha calidad, incluso a título gratuito, por el hecho de adquirir un bien o contratar un servicio, recibiendo para ello un comprobante, se considerará como base para el cálculo del impuesto, el valor nominal por el que se entregue cada comprobante que otorgue el derecho a participar, conforme a las condiciones del sorteo establecidas en el permiso otorgado por la autoridad competente.
 
 Cuando además de adquirir un bien o contratar un servicio, se pague una cantidad adicional para participar en el sorteo de que se trate, el impuesto además de calcularse en los términos ya señalados también se calculará sobre dicha cantidad.
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2013*
 
-Cuando en alguna lotería, rifa, sorteo, concurso o juego, el premio ofrecido se encuentre contenido de manera referenciada y oculta en bienes cuya adquisición otorgue el derecho a participar en cualquiera de ellos, se considerará como valor el precio en el que la persona que lo realice haya enajenado todos los bienes que participen en esa lotería, rifa, sorteo, concurso o juego.
+VIII. Cuando en alguna lotería, rifa, sorteo, concurso o juego, el premio ofrecido se encuentre contenido de manera referenciada y oculta en bienes cuya adquisición otorgue el derecho a participar en cualquiera de ellos, se considerará como valor el precio en el que la persona que lo realice haya enajenado todos los bienes que participen en esa lotería, rifa, sorteo, concurso o juego.
 
 ##### Sección QUINTA · DEL PAGO
 
@@ -561,11 +561,11 @@ El pago de este impuesto deberá efectuarse dentro de los plazos siguientes:
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2011*
 
-Cuando las loterías, rifas, sorteos, concursos y juegos con cruce de apuestas legalmente permitidos se realicen por contribuyentes habituales, se pagará el impuesto a más tardar el día veinte del mes siguiente a aquel en que éste se cause, conjuntamente con el importe del impuesto retenido, a cargo de quien o quienes hayan obtenido el premio, y
+I. Cuando las loterías, rifas, sorteos, concursos y juegos con cruce de apuestas legalmente permitidos se realicen por contribuyentes habituales, se pagará el impuesto a más tardar el día veinte del mes siguiente a aquel en que éste se cause, conjuntamente con el importe del impuesto retenido, a cargo de quien o quienes hayan obtenido el premio, y
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
 
-Cuando se trate de contribuyentes eventuales, previo al evento deberán otorgar un depósito equivalente al cincuenta por ciento del impuesto correspondiente al total del boletaje emitido, en efectivo o mediante fianza expedida por institución legalmente autorizada, ante el Servicio de Administración Fiscal del Estado de Campeche; debiendo presentarse ante las autoridades fiscales al día hábil siguiente de la realización del evento o actividad con el boletaje sobrante en su caso, a fin de determinar los boletos vendidos y como consecuencia, la diferencia a cargo o a favor del contribuyente, con base en los porcentajes establecidos en este capítulo, debiendo enterar en ese mismo día el impuesto o cargo que resulte.
+II. Cuando se trate de contribuyentes eventuales, previo al evento deberán otorgar un depósito equivalente al cincuenta por ciento del impuesto correspondiente al total del boletaje emitido, en efectivo o mediante fianza expedida por institución legalmente autorizada, ante el Servicio de Administración Fiscal del Estado de Campeche; debiendo presentarse ante las autoridades fiscales al día hábil siguiente de la realización del evento o actividad con el boletaje sobrante en su caso, a fin de determinar los boletos vendidos y como consecuencia, la diferencia a cargo o a favor del contribuyente, con base en los porcentajes establecidos en este capítulo, debiendo enterar en ese mismo día el impuesto o cargo que resulte.
 
 *REFORMADO, P.O. 22 DE DICIEMBRE DE 2010*
 
@@ -589,21 +589,21 @@ El pago de este impuesto se cubrirá mediante declaración que presentarán en l
 
 Los sujetos obligados a la retención de este impuesto tendrán las siguientes obligaciones:
 
-Presentar ante las autoridades fiscales competentes, los avisos y declaraciones que correspondan, dentro de los plazos y los lugares señalados para tal efecto;
+I. Presentar ante las autoridades fiscales competentes, los avisos y declaraciones que correspondan, dentro de los plazos y los lugares señalados para tal efecto;
 
-Retener y enterar, en su caso, el impuesto que se cause conforme a estas disposiciones y proporcionar cuando así lo solicite el interesado, constancia de retención del impuesto a la persona que obtenga el premio;
-
-*REFORMADA, P.O. 26 DE DICIEMBRE DE 2013*
-
-Conservar a disposición de las autoridades fiscales y exhibir cuando se les solicite, la documentación comprobatoria del pago del impuesto que corresponda;
+II. Retener y enterar, en su caso, el impuesto que se cause conforme a estas disposiciones y proporcionar cuando así lo solicite el interesado, constancia de retención del impuesto a la persona que obtenga el premio;
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2013*
 
-Conservar la documentación comprobatoria relacionada con el objeto de este impuesto durante el plazo a que se refiere el Código Fiscal del Estado; y
+III. Conservar a disposición de las autoridades fiscales y exhibir cuando se les solicite, la documentación comprobatoria del pago del impuesto que corresponda;
+
+*REFORMADA, P.O. 26 DE DICIEMBRE DE 2013*
+
+IV. Conservar la documentación comprobatoria relacionada con el objeto de este impuesto durante el plazo a que se refiere el Código Fiscal del Estado; y
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 26 DE DICIEMBRE DE 2013*
 
-Llevar un registro de los clientes y usuarios con quienes realicen las actividades, que permita identificar en forma diaria el monto de los billetes, boletos o contraseñas, apuestas y los premios obtenidos en efectivo, en especie o el valor de los servicios que se obtengan por la celebración de lotería, rifas, sorteos, concursos y juegos con cruce de apuestas legalmente permitidos incluyendo los que se realicen de forma manual, mecánica o utilizando medios y aparatos electrónicos. Este registro formará parte de la contabilidad del contribuyente.
+V. Llevar un registro de los clientes y usuarios con quienes realicen las actividades, que permita identificar en forma diaria el monto de los billetes, boletos o contraseñas, apuestas y los premios obtenidos en efectivo, en especie o el valor de los servicios que se obtengan por la celebración de lotería, rifas, sorteos, concursos y juegos con cruce de apuestas legalmente permitidos incluyendo los que se realicen de forma manual, mecánica o utilizando medios y aparatos electrónicos. Este registro formará parte de la contabilidad del contribuyente.
 
 ###### Artículo 40-BIS.
 
@@ -611,25 +611,25 @@ Llevar un registro de los clientes y usuarios con quienes realicen las actividad
 
 No pagarán este Impuesto:
 
-Los partidos y organizaciones políticas reconocidas;
+I. Los partidos y organizaciones políticas reconocidas;
 
-Las asociaciones religiosas registradas ante la Secretaría de Gobernación;
+II. Las asociaciones religiosas registradas ante la Secretaría de Gobernación;
 
-Las agencias autorizadas que efectúen los sorteos para la adjudicación de vehículos automóviles;
+III. Las agencias autorizadas que efectúen los sorteos para la adjudicación de vehículos automóviles;
 
-Las dependencias del Gobierno del Estado y los municipios;
+IV. Las dependencias del Gobierno del Estado y los municipios;
 
-Los obtenidos de sorteos de bonos del ahorro nacional y de planes de ahorro administrados por el Patronato del Ahorro Nacional, y
+V. Los obtenidos de sorteos de bonos del ahorro nacional y de planes de ahorro administrados por el Patronato del Ahorro Nacional, y
 
-Cuando se de algunos de los siguientes supuestos:
+VI. Cuando se de algunos de los siguientes supuestos:
 
 *REFORMADO, P.O. 24 DE DICIEMBRE DE 2014*
 
-\- Los juegos con apuestas o sorteos se lleven a cabo por personas morales sin fines de lucro autorizadas para recibir donativos deducibles para los efectos de la Ley de Impuesto sobre la Renta, a que se refiere el Artículo 79, fracciones VI, IX Y XVII de dicha Ley, siempre que destine la totalidad de sus ingresos, una vez descontados los premios efectivamente pagados, a los fines para los cuales fueron constituidas;
+a). - Los juegos con apuestas o sorteos se lleven a cabo por personas morales sin fines de lucro autorizadas para recibir donativos deducibles para los efectos de la Ley de Impuesto sobre la Renta, a que se refiere el Artículo 79, fracciones VI, IX Y XVII de dicha Ley, siempre que destine la totalidad de sus ingresos, una vez descontados los premios efectivamente pagados, a los fines para los cuales fueron constituidas;
 
-\- Tratándose de sorteos, cuando los participantes obtengan dicha calidad sin sujetarse a pago, a la adquisición de un bien o a la contratación de un servicio; o
+b). - Tratándose de sorteos, cuando los participantes obtengan dicha calidad sin sujetarse a pago, a la adquisición de un bien o a la contratación de un servicio; o
 
-\- Tratándose de sorteos, cuando todos los participantes obtengan dicha calidad a título gratuito por el solo hecho de adquirir o contratar un servicio.
+c). - Tratándose de sorteos, cuando todos los participantes obtengan dicha calidad a título gratuito por el solo hecho de adquirir o contratar un servicio.
 
 #### Capítulo V BIS · DEL IMPUESTO A LAS EROGACIONES EN JUEGOS Y CONCURSOS
 
@@ -641,11 +641,11 @@ Cuando se de algunos de los siguientes supuestos:
 
 Están obligados al pago del impuesto previsto en este Capítulo las personas que realicen erogaciones para participar en las siguientes actividades en el territorio del Estado de Campeche:
 
-Juegos y concursos con cruce de apuestas, independientemente del nombre con el que se designen;
+I. Juegos y concursos con cruce de apuestas, independientemente del nombre con el que se designen;
 
-Juegos y concursos en los que el premio se obtenga por el mero azar o la destreza del participante en el uso de máquinas, independientemente que en el desarrollo de los mismos se utilicen imágenes visuales electrónicas como números, símbolos, figuras u otras similares, y
+II. Juegos y concursos en los que el premio se obtenga por el mero azar o la destreza del participante en el uso de máquinas, independientemente que en el desarrollo de los mismos se utilicen imágenes visuales electrónicas como números, símbolos, figuras u otras similares, y
 
-Juegos en los que sólo se reciban, capten, crucen o exploten apuestas.
+III. Juegos en los que sólo se reciban, capten, crucen o exploten apuestas.
 
 ##### Sección SEGUNDA · DE LA BASE Y TASA
 
@@ -709,13 +709,13 @@ Las sanciones económicas que, en su caso, se impongan por el incumplimiento a l
 
 Serán responsables solidarios del impuesto, en adición al operador del establecimiento en el que se realicen los juegos y concursos o en los que se instalen las máquinas de juegos, cualquiera de las siguientes personas físicas o morales, cuando no sean ellas quienes reciban los pagos del contribuyente:
 
-Las que organicen, administren, exploten o patrocinen los juegos referidos en el artículo 40-A;
+I. Las que organicen, administren, exploten o patrocinen los juegos referidos en el artículo 40-A;
 
-Los arrendatarios de los establecimientos en los que se realicen los juegos o concursos a que se refiere el artículo 40-A;
+II. Los arrendatarios de los establecimientos en los que se realicen los juegos o concursos a que se refiere el artículo 40-A;
 
-Las que reciban cantidades a fin de permitir a terceros la participación en los juegos objeto del presente impuesto, y
+III. Las que reciban cantidades a fin de permitir a terceros la participación en los juegos objeto del presente impuesto, y
 
-Los propietarios o legítimos poseedores de las máquinas de juegos a que se refiere este Capítulo.
+IV. Los propietarios o legítimos poseedores de las máquinas de juegos a que se refiere este Capítulo.
 
 #### Capítulo VI · DEL IMPUESTO SOBRE TENENCIA O USO DE VEHICULOS
 
@@ -921,9 +921,9 @@ El impuesto se causa en el momento en el que se perciban los ingresos derivados 
 
 Los contribuyentes de este impuesto tienen, además de las obligaciones señaladas en este capítulo y en las demás disposiciones fiscales, las siguientes:
 
-Presentar las declaraciones relativas al impuesto previsto en el presente capítulo. Si un contribuyente tuviera varios establecimientos en el Estado, presentará una declaración por cada establecimiento, o bien una concentrada por todo el Estado.
+I. Presentar las declaraciones relativas al impuesto previsto en el presente capítulo. Si un contribuyente tuviera varios establecimientos en el Estado, presentará una declaración por cada establecimiento, o bien una concentrada por todo el Estado.
 
-Registrar la obligación de pago del presente impuesto y los establecimientos en los que se realicen las actividades gravadas, ante las oficinas recaudadoras del Estado respectiva, dentro de los 15 días siguientes a que inicie operaciones o a que empiece a enajenar las bebidas señaladas en el artículo 53-I.
+II. Registrar la obligación de pago del presente impuesto y los establecimientos en los que se realicen las actividades gravadas, ante las oficinas recaudadoras del Estado respectiva, dentro de los 15 días siguientes a que inicie operaciones o a que empiece a enajenar las bebidas señaladas en el artículo 53-I.
 
 ### Título TERCERO · DE LOS DERECHOS
 
@@ -939,63 +939,63 @@ Unidades de Medida y
 
 Actualización
 
-Papel sellado especial para certificados de actas por hoja.45
+I. Papel sellado especial para certificados de actas por hoja.45
 
-Por certificación de cualquier acto que conste en los libros del Registro
+II. Por certificación de cualquier acto que conste en los libros del Registro
 
 Civil, además del papel.6
 
-Por expedición de la primera copia certificada del acta de registro de nacimiento. Exento
+III. Por expedición de la primera copia certificada del acta de registro de nacimiento. Exento
 
-Por la práctica a domicilio de registros de nacimientos, además del papel 2
+IV. Por la práctica a domicilio de registros de nacimientos, además del papel 2
 
-Legitimaciones 1
+V. Legitimaciones 1
 
-Adopciones 4
+VI. Adopciones 4
 
-Registro de reconocimiento de hijos naturales:
+VII. Registro de reconocimiento de hijos naturales:
 
-Si el reconocimiento se hace al registrar el nacimiento 1
+a) Si el reconocimiento se hace al registrar el nacimiento 1
 
-Si el reconocimiento se hace después de registrado el nacimiento 1
+b) Si el reconocimiento se hace después de registrado el nacimiento 1
 
-Matrimonios:
+VIII. Matrimonios:
 
-Celebrados en las oficinas en horas hábiles 2
+a) Celebrados en las oficinas en horas hábiles 2
 
-Celebrados en las oficinas en horas inhábiles 3.5
+b) Celebrados en las oficinas en horas inhábiles 3.5
 
-Celebrados en domicilio en horas hábiles 15
+c) Celebrados en domicilio en horas hábiles 15
 
-Celebrados en domicilio en horas inhábiles 25
+d) Celebrados en domicilio en horas inhábiles 25
 
-Por inscripción de un acta de nacimiento procedente del extranjero, debidamente requisitada 9
+IX. Por inscripción de un acta de nacimiento procedente del extranjero, debidamente requisitada 9
 
-Por inscripción de un acta de matrimonio procedente del extranjero, debidamente requisitada 9
+X. Por inscripción de un acta de matrimonio procedente del extranjero, debidamente requisitada 9
 
-Por cada uno de los actos del Código Civil del Estado 2
+XI. Por cada uno de los actos del Código Civil del Estado 2
 
-Registro de actas de fallecimiento EXENTO
+XII. Registro de actas de fallecimiento EXENTO
 
-Registro de actas de fallecimiento provenientes del extranjero debidamente requisitadas EXENTO
+XIII. Registro de actas de fallecimiento provenientes del extranjero debidamente requisitadas EXENTO
 
-Por registro de habilitación de edad 1
+XIV. Por registro de habilitación de edad 1
 
-Registro de Tutela 2
+XV. Registro de Tutela 2
 
-Por cada dispensa de Ley, cualquiera que fuese su naturaleza 2
+XVI. Por cada dispensa de Ley, cualquiera que fuese su naturaleza 2
 
-Por cada constancia oficial del registro de actas de nacimiento 1
+XVII. Por cada constancia oficial del registro de actas de nacimiento 1
 
-Anotaciones de:
+XVIII. Anotaciones de:
 
-Rectificación de Actas 9
+a) Rectificación de Actas 9
 
-Cambio del Régimen Patrimonial 25
+b) Cambio del Régimen Patrimonial 25
 
 *ADICIONADA, P.O. 27 DE DICIEMBRE DE 2017*
 
-Por la expedición a través de medios electrónicos de copias autorizadas de las actas del Estado Civil de las Personas con registro en el Estado de Campeche. 0.6
+XIX. Por la expedición a través de medios electrónicos de copias autorizadas de las actas del Estado Civil de las Personas con registro en el Estado de Campeche. 0.6
 
 ###### Artículo 55.
 
@@ -1009,7 +1009,7 @@ El pago de los derechos que establece el artículo anterior, deberá hacerse por
 
 Los Derechos por los servicios que preste el Estado a través del Registro Público de la Propiedad y de Comercio, se causarán y pagarán de la forma siguiente:
 
-Por la inscripción de actos contenidos en documentos relativos a actos de comercio, sociedades y personas morales mercantiles.
+I. Por la inscripción de actos contenidos en documentos relativos a actos de comercio, sociedades y personas morales mercantiles.
 
 Concepto Unidades de Medida y Actualización
 
@@ -1077,7 +1077,7 @@ Sociedades Mercantiles 4
 
 27\. Inscripción de Cancelación de Inscripción de comercio 4
 
-Por la inscripción de actos contenidos en documentos relativos a la propiedad, limitaciones o gravámenes de bienes inmuebles.
+II. Por la inscripción de actos contenidos en documentos relativos a la propiedad, limitaciones o gravámenes de bienes inmuebles.
 
 Concepto Unidades de Medida y Actualización
 
@@ -1191,7 +1191,7 @@ Concepto Unidades de Medida y Actualización
 
 55\. Inscripción de Créditos y traslativos otorgados para adquisición o construcción de vivienda de interés social o popular 4
 
-Por la inscripción de actos contenidos en documentos relativos a (Sociedades o asociaciones) personas morales civiles.
+III. Por la inscripción de actos contenidos en documentos relativos a (Sociedades o asociaciones) personas morales civiles.
 
 Concepto Unidades de Medida y Actualización
 
@@ -1213,7 +1213,7 @@ Concepto Unidades de Medida y Actualización
 
 9\. Inscripción de Anotación de Litigio 3
 
-Por la expedición de documentos correspondientes a copias simples, copias certificadas, certificados consultas de folio, búsquedas, inscripciones, calificaciones, registros de firma y sello y demás documentos no especificados:
+IV. Por la expedición de documentos correspondientes a copias simples, copias certificadas, certificados consultas de folio, búsquedas, inscripciones, calificaciones, registros de firma y sello y demás documentos no especificados:
 
 Concepto Unidad de Medida y Actualización
 
@@ -1277,11 +1277,11 @@ Concepto Unidad de Medida y Actualización
 
 La Hacienda Pública percibirá derechos por:
 
-Legalización de firma;
+I. Legalización de firma;
 
-Certificación de documentos que expidan las autoridades incluyendo la que verse sobre actos o hechos pasados ante ellas; con excepción de las certificaciones que expidan los Juzgados y Salas del Poder Judicial del Estado de Campeche que provengan de expedientes formados por servicios que correspondan a la impartición de justicia; y
+II. Certificación de documentos que expidan las autoridades incluyendo la que verse sobre actos o hechos pasados ante ellas; con excepción de las certificaciones que expidan los Juzgados y Salas del Poder Judicial del Estado de Campeche que provengan de expedientes formados por servicios que correspondan a la impartición de justicia; y
 
-Las copias simples o fotostáticas de documentos que expidan las autoridades o dependencias sobre actos o hechos pasados ante ellas, distintos a las referidas en el artículo 59.
+III. Las copias simples o fotostáticas de documentos que expidan las autoridades o dependencias sobre actos o hechos pasados ante ellas, distintos a las referidas en el artículo 59.
 
 ###### Artículo 58.
 
@@ -1291,27 +1291,27 @@ Por los conceptos especificados en el artículo anterior se causarán los derech
 
 Unidades de Medida y Actualización
 
-Por la legalización de firmas:
+I. Por la legalización de firmas:
 
-Que efectúen los funcionarios o empleados autorizados legalmente para ello, del Poder Ejecutivo o del Judicial 2
+a) Que efectúen los funcionarios o empleados autorizados legalmente para ello, del Poder Ejecutivo o del Judicial 2
 
-Certificado de Educación Media Superior 3
+b) Certificado de Educación Media Superior 3
 
-Certificado de Educación Superior 4
+c) Certificado de Educación Superior 4
 
-Títulos Profesionales 5
+d) Títulos Profesionales 5
 
-Legalización de documentos de apostillamiento 7
+e) Legalización de documentos de apostillamiento 7
 
-Otros certificados no especificados 2
+f) Otros certificados no especificados 2
 
-Por los servicios a que se refiere la fracción II del artículo anterior.
+II. Por los servicios a que se refiere la fracción II del artículo anterior.
 
-Por la primera hoja 1.15
+a) Por la primera hoja 1.15
 
-Por las hojas subsiguientes, cada una.1
+b) Por las hojas subsiguientes, cada una.1
 
-(DEROGADA, P.O. 29 DE DICIEMBRE DE 2025)
+III. (DEROGADA, P.O. 29 DE DICIEMBRE DE 2025)
 
 ###### Artículo 59.
 
@@ -1321,23 +1321,23 @@ Tratándose de los servicios a que se refiere la Ley de Transparencia y Acceso a
 
 Unidades de Medida y Actualización
 
-Por expedición de copias certificadas, constancias y cualesquiera otra certificación de documentos que expidan los Entes Públicos:
+I. Por expedición de copias certificadas, constancias y cualesquiera otra certificación de documentos que expidan los Entes Públicos:
 
-Por la primera hoja:.59
+a) Por la primera hoja:.59
 
-Por las hojas subsecuentes, cada una:.017
+b) Por las hojas subsecuentes, cada una:.017
 
 Por expedición de copias simples:
 
-Por no más de 20 hojas: EXENTO
+a) Por no más de 20 hojas: EXENTO
 
-Por hojas subsecuentes, cada una:.017
+b) Por hojas subsecuentes, cada una:.017
 
 Por reproducción de copias en medios electrónicos:
 
-Discos magnéticos y CD, por cada uno:.47
+a) Discos magnéticos y CD, por cada uno:.47
 
-DVD, por cada uno:.34
+b) DVD, por cada uno:.34
 
 Si el interesado aporta el medio magnético u óptico en el que será almacenada la información, la reproducción será sin costo. Lo anterior queda sujeto a la compatibilidad del medio magnético u óptico que aporte el solicitante y el equipo de reproducción o grabación con que cuente el Ente Público.
 
@@ -1375,9 +1375,9 @@ La expedición de testimonios de escrituras o instrumentos públicos, causará u
 
 Unidades de Medida y Actualización
 
-Por la primera hoja 1
+I. Por la primera hoja 1
 
-Por las hojas subsiguientes, cada una.2
+II. Por las hojas subsiguientes, cada una.2
 
 ###### Artículo 64.
 
@@ -1387,13 +1387,13 @@ La búsqueda de expedientes en los archivos del Gobierno causarán los derechos 
 
 Unidades de Medida y Actualización
 
-Por escrituras o documentos a fecha fija, dentro del último año 1
+I. Por escrituras o documentos a fecha fija, dentro del último año 1
 
-Por escrituras o documentos a fecha fija, anteriores al año en curso 1.5
+II. Por escrituras o documentos a fecha fija, anteriores al año en curso 1.5
 
-Por escrituras o documentos de un año fijo, sin determinar mes ni día 2
+III. Por escrituras o documentos de un año fijo, sin determinar mes ni día 2
 
-Por escrituras o documentos de fecha indeterminada la cuota anterior más 3
+IV. Por escrituras o documentos de fecha indeterminada la cuota anterior más 3
 
 ###### Artículo 65.
 
@@ -1403,13 +1403,13 @@ El Estado, a través del Servicio de Administración Fiscal del Estado de Campec
 
 Unidades de Medida y Actualización
 
-Por expedición de folios notariales para la modalidad abierta, por cada uno.08
+I. Por expedición de folios notariales para la modalidad abierta, por cada uno.08
 
-Por certificación de folios notariales en la modalidad abierta:
+II. Por certificación de folios notariales en la modalidad abierta:
 
-Por 150 folios 5
+a) Por 150 folios 5
 
-Por cada folio de manera unitaria.034
+b) Por cada folio de manera unitaria.034
 
 Por los demás servicios que preste el Archivo General de Notarías o, en su caso, la Secretaria de Gobierno, que no se encuentren especificados en este capítulo, los interesados pagarán 2 veces el valor diario de la Unidad de Medida y Actualización, por cada servicio.
 
@@ -1437,25 +1437,25 @@ La Hacienda Pública percibirá ingresos por:
 
 Unidades de Medida y Actualización
 
-Los fiats que expida el Ejecutivo para el ejercicio del notariado.
+I. Los fiats que expida el Ejecutivo para el ejercicio del notariado.
 
-Expedición de fiats 100
+a) Expedición de fiats 100
 
-Expedición de nombramientos de titular de Notaría 100
+b) Expedición de nombramientos de titular de Notaría 100
 
-Exámenes para obtener el fíat de Notario
+II. Exámenes para obtener el fíat de Notario
 
 Público o para la titularidad de una Notaría Pública:
 
-Examen de prueba teórica 50
+a) Examen de prueba teórica 50
 
-Examen de prueba práctica 50
+b) Examen de prueba práctica 50
 
-Los títulos o diplomas de especialidades técnicas que sean registrados o reconocidos por alguna dependencia oficial:
+III. Los títulos o diplomas de especialidades técnicas que sean registrados o reconocidos por alguna dependencia oficial:
 
-Por cada título o diploma 2
+a) Por cada título o diploma 2
 
-Revalidación de títulos 1
+b) Revalidación de títulos 1
 
 ###### Artículo 69.
 
@@ -1549,21 +1549,21 @@ El pago de este derecho deberá hacerse previamente al ingreso de los monumentos
 
 Están obligadas a pagar el derecho por el uso o aprovechamiento de los monumentos históricos inmuebles, las personas físicas y morales que usen o aprovechen dichos bienes, conforme a lo que a continuación se señala:
 
-0.5805 por cada metro cuadrado o fracción, cuando el uso o goce consista en la realización de actividades comerciales y el espacio no exceda de 30 metros cuadrados.
+I. 0.5805 por cada metro cuadrado o fracción, cuando el uso o goce consista en la realización de actividades comerciales y el espacio no exceda de 30 metros cuadrados.
 
 El pago del derecho a que se refiere esta fracción se efectuará mensualmente mediante declaración que se presentará en las oficinas autorizadas a más tardar el día 17 del mes siguiente al que corresponda el pago.
 
-0.3481 por cada metro cuadrado o fracción que se use, goce o aproveche para cada evento cultural de hasta cuatro horas de duración, incluido el tiempo de montaje y desmontaje de instalaciones, realizado en espacios exteriores de cualquier tipo. El pago del derecho a que se refiere esta fracción, se efectuará previamente a la realización del evento.
+II. 0.3481 por cada metro cuadrado o fracción que se use, goce o aproveche para cada evento cultural de hasta cuatro horas de duración, incluido el tiempo de montaje y desmontaje de instalaciones, realizado en espacios exteriores de cualquier tipo. El pago del derecho a que se refiere esta fracción, se efectuará previamente a la realización del evento.
 
-96.743 por evento cultural de hasta cuatro horas de duración, incluido el tiempo de montaje y desmontaje de equipos y accesorios, realizado en espacios cerrados, tales como auditorios, vestíbulos y salas.
+III. 96.743 por evento cultural de hasta cuatro horas de duración, incluido el tiempo de montaje y desmontaje de equipos y accesorios, realizado en espacios cerrados, tales como auditorios, vestíbulos y salas.
 
 El pago del derecho a que se refiere esta fracción se efectuará previamente a la realización del evento.
 
 Para los efectos de este artículo, no estarán obligados al pago de los derechos los siguientes:
 
-Las instituciones públicas que realicen conjuntamente con la Secretaría de Turismo, eventos turísticos, culturales, educativos, cívicos o de asistencia social, previa celebración de un convenio; y
+a) Las instituciones públicas que realicen conjuntamente con la Secretaría de Turismo, eventos turísticos, culturales, educativos, cívicos o de asistencia social, previa celebración de un convenio; y
 
-Las instituciones públicas que realicen de manera conjunta con la Secretaría de Turismo, actividades turísticas y culturales de promoción, difusión y comercialización, previa celebración de un convenio.
+b) Las instituciones públicas que realicen de manera conjunta con la Secretaría de Turismo, actividades turísticas y culturales de promoción, difusión y comercialización, previa celebración de un convenio.
 
 #### Capítulo VII · POR SERVICIOS PRESTADOS POR EL PODER JUDICIAL DEL ESTADO DE CAMPECHE, LAS AUTORIDADES DE LAS SECRETARÍAS DE LA ADMINISTRACIÓN PÚBLICA ESTATAL Y SUS ÓRGANOS ADMINISTRATIVOS DESCONCENTRADOS
 
@@ -1575,23 +1575,23 @@ Por los servicios que de acuerdo con sus respectivas atribuciones presten el Pod
 
 *REFORMADA [N. DE E. CON SUS INCISOS], P.O. 22 DE DICIEMBRE DE 2016*
 
-Por el ingreso a concursos sobre el monto del costo estimado, se pagarán los siguientes derechos:
+I. Por el ingreso a concursos sobre el monto del costo estimado, se pagarán los siguientes derechos:
 
 Unidades de Medida y Actualización
 
-\- Por el registro a concurso 6
+a). - Por el registro a concurso 6
 
-\- Por inscripción y venta de bases 9 a 35
+b). - Por inscripción y venta de bases 9 a 35
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
 
-Por el registro al padrón de proveedores, contratistas y prestadores de servicio pagarán anualmente 6
+II. Por el registro al padrón de proveedores, contratistas y prestadores de servicio pagarán anualmente 6
 
 *REFORMADA [N. DE E. CON SUS INCISOS], P.O. 22 DE DICIEMBRE DE 2016*
 
-Perforación de pozos
+III. Perforación de pozos
 
-\- Cuando se efectúe la perforación de pozos con perforadora de pulseta, sin incluir la tubería para ademe, se causarán y pagarán derechos de acuerdo con el número de veces el valor diario de la Unidad de Medida y Actualización según lo establece la siguiente:
+A). - Cuando se efectúe la perforación de pozos con perforadora de pulseta, sin incluir la tubería para ademe, se causarán y pagarán derechos de acuerdo con el número de veces el valor diario de la Unidad de Medida y Actualización según lo establece la siguiente:
 
 T A R I F A
 
@@ -1603,7 +1603,7 @@ DE 51 A 100 Kms. 35.62
 
 DE 101 A 150 Kms. o más 38.86
 
-\- Cuando se efectúe la perforación de pozos con perforadora rotaría, sin incluir la tubería para ademe, se causarán y pagarán derechos de acuerdo con el número de veces el valor diario de la Unidad de Medida y Actualización según lo establece la siguiente:
+B). - Cuando se efectúe la perforación de pozos con perforadora rotaría, sin incluir la tubería para ademe, se causarán y pagarán derechos de acuerdo con el número de veces el valor diario de la Unidad de Medida y Actualización según lo establece la siguiente:
 
 T A R I F A
 
@@ -1615,7 +1615,7 @@ DE 51 A 100 Kms. 48.57
 
 DE 101 A 150 Kms. o más 51.81
 
-\- En el transporte, instalación, desmantelamiento y operación del equipo de aforo, se causarán y pagarán derechos de acuerdo con el número de veces el valor diario de la Unidad de Medida y Actualización según lo establece la siguiente:
+C). - En el transporte, instalación, desmantelamiento y operación del equipo de aforo, se causarán y pagarán derechos de acuerdo con el número de veces el valor diario de la Unidad de Medida y Actualización según lo establece la siguiente:
 
 T A R I F A
 
@@ -1623,13 +1623,13 @@ Diámetro de tubería
 
 6" 8" 10"
 
-\- Transporte de equipo de aforo en un radiohasta de 50 Kms. 77.72 97.15 129.53
+a). - Transporte de equipo de aforo en un radiohasta de 50 Kms. 77.72 97.15 129.53
 
 1.- Por Kilometro adicional o fracción 0.64 0.64 0.64
 
-\- Instalación y desmantelamiento 77.72 97.15 129.53
+b). - Instalación y desmantelamiento 77.72 97.15 129.53
 
-\- Operación del equipo durante el desarrollo y aforo:
+c). - Operación del equipo durante el desarrollo y aforo:
 
 1.- Hasta 24 horas 233.16 291.45 388.60
 
@@ -1637,147 +1637,147 @@ Diámetro de tubería
 
 *REFORMADA [N. DE E. CON SUS INCISOS], P.O. 22 DE DICIEMBRE DE 2016*
 
-Preparación de suelos
+IV. Preparación de suelos
 
-\- Cuando se efectúe la preparación de suelos con tractor de 120 caballos de fuerza, se causarán y pagarán derechos por hectárea, de acuerdo con el número veces el valor diario de la Unidad de Medida y Actualización según lo establece la siguiente:
-
-T A R I F A
-
-\- Desvaradora 10.83
-
-\- Barbecho arado de 4 discos 19.89
-
-\- Rastra agrícola de 32 discos 10.81
-
-\- Siembra y fertilización 3.00
-
-\- Construcción de bordos 3.48
-
-\- Construcción de canales de riego 3.59
-
-\- Surcado 8.80
-
-\- Cuando se efectúe la preparación de suelos con tractor de 165 caballos de fuerza, se causarán y pagarán derechos por hectárea, de acuerdo con el número veces el valor diario de la Unidad de Medida y Actualización según lo establece la siguiente:
+A). - Cuando se efectúe la preparación de suelos con tractor de 120 caballos de fuerza, se causarán y pagarán derechos por hectárea, de acuerdo con el número veces el valor diario de la Unidad de Medida y Actualización según lo establece la siguiente:
 
 T A R I F A
 
-\- Barbecho con arado de 5 discos 21.88
+a). - Desvaradora 10.83
 
-\- Rastra semipesada 19.26
+b). - Barbecho arado de 4 discos 19.89
 
-\- Tabloneo de nivelación 17.42
+c). - Rastra agrícola de 32 discos 10.81
 
-\- Construcción de canal principal 7.40
+d). - Siembra y fertilización 3.00
 
-\- Construcción de bordo canal principal 7.44
+e). - Construcción de bordos 3.48
 
-\- Esparcidora 4.06
+f). - Construcción de canales de riego 3.59
 
-\- Tape de siembra en arroz 8.11
+g). - Surcado 8.80
+
+B). - Cuando se efectúe la preparación de suelos con tractor de 165 caballos de fuerza, se causarán y pagarán derechos por hectárea, de acuerdo con el número veces el valor diario de la Unidad de Medida y Actualización según lo establece la siguiente:
+
+T A R I F A
+
+a). - Barbecho con arado de 5 discos 21.88
+
+b). - Rastra semipesada 19.26
+
+c). - Tabloneo de nivelación 17.42
+
+d). - Construcción de canal principal 7.40
+
+e). - Construcción de bordo canal principal 7.44
+
+f). - Esparcidora 4.06
+
+g). - Tape de siembra en arroz 8.11
 
 *REFORMADA [N. DE E. CON SUS INCISOS], P.O. 22 DE DICIEMBRE DE 2016*
 
-Cuando se efectúe la venta de árboles por unidad se causarán y pagarán derechos, de acuerdo con el número de veces el valor diario de la Unidad de Medida y Actualización según lo establece la siguiente:
+V. Cuando se efectúe la venta de árboles por unidad se causarán y pagarán derechos, de acuerdo con el número de veces el valor diario de la Unidad de Medida y Actualización según lo establece la siguiente:
 
 T A R I F A
 
-\- Naranja valenciana injertada en patrón resistente a la enfermedad denominada "tristeza de los cítricos" 0.64
+a). - Naranja valenciana injertada en patrón resistente a la enfermedad denominada "tristeza de los cítricos" 0.64
 
-\- Naranja valenciana injertada en patrón agrio 0.19
+b). - Naranja valenciana injertada en patrón agrio 0.19
 
-\- Mango Tommy Atkíns 0.45
+c). - Mango Tommy Atkíns 0.45
 
-\- Guanábana seleccionada 0.51
+d). - Guanábana seleccionada 0.51
 
-\- Marañón 0.25
+e). - Marañón 0.25
 
-\- Pitahaya 0.32
+f). - Pitahaya 0.32
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
 
-Cuando se efectúe la venta de productos avícolas consistente en un paquete familiar de aves que conste de 8 hembras y 2 machos, se causarán y pagarán derechos, por un importe de 3.23 veces el valor diario de la Unidad de Medida y Actualización.
+VI. Cuando se efectúe la venta de productos avícolas consistente en un paquete familiar de aves que conste de 8 hembras y 2 machos, se causarán y pagarán derechos, por un importe de 3.23 veces el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADA [N. DE E. CON SUS INCISOS], P.O. 22 DE DICIEMBRE DE 2016*
 
-Por la evaluación, dictaminación y autorización del informe preventivo para el aprovechamiento de materiales pétreos:
+VII. Por la evaluación, dictaminación y autorización del informe preventivo para el aprovechamiento de materiales pétreos:
 
 Unidades de Medida y Actualización
 
-De 0.1 a 3 hectáreas 180
+a) De 0.1 a 3 hectáreas 180
 
-De 3.1 a 5 hectáreas 250
+b) De 3.1 a 5 hectáreas 250
 
-De 5.1 a 10 hectáreas 300
+c) De 5.1 a 10 hectáreas 300
 
-Mayores a 10 hectáreas y menores a 30 hectáreas 500
+d) Mayores a 10 hectáreas y menores a 30 hectáreas 500
 
 Para los efectos de esta fracción, previo a la solicitud de esta contraprestación será requisito indispensable que los contribuyentes acrediten haber cumplido con las obligaciones fiscales que les imponen, en su caso, las fracciones I y III del artículo 19 de esta Ley y, conforme se den las situaciones jurídicas de hecho, cumplir con el resto de obligaciones que les impone el referido artículo 19 y demás aplicables de esta misma Ley.
 
 *REFORMADA [N. DE E. CON SUS INCISOS], P.O. 22 DE DICIEMBRE DE 2016*
 
-Por la evaluación y dictaminación del informe preventivo para la realización de obras públicas o privadas:
+VII Bis. Por la evaluación y dictaminación del informe preventivo para la realización de obras públicas o privadas:
 
 Unidades de Medida y Actualización
 
-(SIC) De 0.1 a 3 hectáreas 180
+b) (SIC) De 0.1 a 3 hectáreas 180
 
-De 3.1 a 5 hectáreas 250
+b) De 3.1 a 5 hectáreas 250
 
-De 5.1 a 10 hectáreas 270
-
-*REFORMADA [N. DE E. CON SUS INCISOS], P.O. 22 DE DICIEMBRE DE 2016*
-
-Por la recepción y evaluación del informe preventivo, para fraccionamientos, unidades habitacionales, desarrollo turístico estatales, obra pública estatal o privada:
-
-De 5000 a 10000m2 80
-
-De 10001 m2 en adelante 172
-
-*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
-
-Por la recepción y evaluación del informe preventivo, de las industrias señaladas en el inciso c) del artículo 34 de la Ley del Equilibrio Ecológico y Protección al Ambiente del Estado de Campeche, a excepción de maquiladoras 80
-
-*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
-
-Por la recepción y evaluación del informe preventivo de maquiladoras 172
-
-*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
-
-Por la recepción y evaluación del informe preventivo para la construcción de caminos estatales o rurales 172
+c) De 5.1 a 10 hectáreas 270
 
 *REFORMADA [N. DE E. CON SUS INCISOS], P.O. 22 DE DICIEMBRE DE 2016*
 
-Por la evaluación y dictaminación de la manifestación de Impacto Ambiental
+VIII. Por la recepción y evaluación del informe preventivo, para fraccionamientos, unidades habitacionales, desarrollo turístico estatales, obra pública estatal o privada:
+
+a) De 5000 a 10000m2 80
+
+b) De 10001 m2 en adelante 172
+
+*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
+
+IX. Por la recepción y evaluación del informe preventivo, de las industrias señaladas en el inciso c) del artículo 34 de la Ley del Equilibrio Ecológico y Protección al Ambiente del Estado de Campeche, a excepción de maquiladoras 80
+
+*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
+
+X. Por la recepción y evaluación del informe preventivo de maquiladoras 172
+
+*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
+
+XI. Por la recepción y evaluación del informe preventivo para la construcción de caminos estatales o rurales 172
+
+*REFORMADA [N. DE E. CON SUS INCISOS], P.O. 22 DE DICIEMBRE DE 2016*
+
+XII. Por la evaluación y dictaminación de la manifestación de Impacto Ambiental
 
 Unidades de Medida y Actualización
 
-\- Modalidad General 180
+a). - Modalidad General 180
 
-\- Modalidad Intermedia 270
+b). - Modalidad Intermedia 270
 
-\- Modalidad especifica 360
+c). - Modalidad especifica 360
 
-\- Por la renovación o refrendo anual en cualquiera de sus modalidades 100
+d). - Por la renovación o refrendo anual en cualquiera de sus modalidades 100
 
 *REFORMADA [N. DE E. CON SUS INCISOS], P.O. 22 DE DICIEMBRE DE 2016*
 
-Por la evaluación y dictaminación de:
+XIII. Por la evaluación y dictaminación de:
 
-\- Estudio de Daños 180
+a). - Estudio de Daños 180
 
-\- Estudio de Riesgo 180
-
-*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
-
-Por la expedición de cédula de operación 40
+b). - Estudio de Riesgo 180
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
 
-Por la recepción y evaluación del dictamen de impacto ambiental en su modalidad general para el aprovechamiento forestal y selvas tropicales 172
+XIV. Por la expedición de cédula de operación 40
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
 
-Por la inscripción al padrón del Registro
+XV. Por la recepción y evaluación del dictamen de impacto ambiental en su modalidad general para el aprovechamiento forestal y selvas tropicales 172
+
+*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
+
+XVI. Por la inscripción al padrón del Registro
 
 Estatal Vehicular de vehículos usados de procedencia extranjera, regularizados en cualquier parte del territorio
 
@@ -1787,77 +1787,77 @@ Unidad de Medida y Actualización.
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
 
-Por la evaluación y dictaminación de modificaciones a proyectos autorizados en materia de impacto ambiental 100
+XVII. Por la evaluación y dictaminación de modificaciones a proyectos autorizados en materia de impacto ambiental 100
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
 
-Por la aclaración, rectificación o ampliación al contenido de la
+XVIII. Por la aclaración, rectificación o ampliación al contenido de la
 
 Manifestación del Impacto Ambiental 100
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
 
-Por la evaluación técnica para la procedencia Operativa de un centro de Verificación vehicular de manera anual 180
+XIX. Por la evaluación técnica para la procedencia Operativa de un centro de Verificación vehicular de manera anual 180
 
 *REFORMADA [N. DE E. CON SUS INCISOS], P.O. 22 DE DICIEMBRE DE 2016*
 
-Por el ingreso a las áreas protegidas de competencia estatal:
+XX. Por el ingreso a las áreas protegidas de competencia estatal:
 
-En unidades motorizadas particulares 30
+a) En unidades motorizadas particulares 30
 
-En unidades no motorizadas particulares 1
+b) En unidades no motorizadas particulares 1
 
-En unidades para actividades de turismo, educativas o científicas 20
+c) En unidades para actividades de turismo, educativas o científicas 20
 
-Para la realización de actividades de pernoctar o turismo 2
-
-*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
-
-Por la expedición de la autorización para la posesión de un animal manifiestamente feroz o peligroso por naturaleza, a que se refiere el art. 7 de la Ley de Protección de los Animales del Estado 5
+d) Para la realización de actividades de pernoctar o turismo 2
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
 
-Por consulta que se realice al padrón vehicular 2
+XXI. Por la expedición de la autorización para la posesión de un animal manifiestamente feroz o peligroso por naturaleza, a que se refiere el art. 7 de la Ley de Protección de los Animales del Estado 5
+
+*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
+
+XXII. Por consulta que se realice al padrón vehicular 2
 
 Están exentas de este pago las consultas al padrón vehicular que sean solicitadas por autoridades administrativas o judiciales.
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
 
-Por expedición de la constancia de carácter informativo prevista en el artículo 17 del Código
+XXIII. Por expedición de la constancia de carácter informativo prevista en el artículo 17 del Código
 
 Fiscal del Estado de Campeche. 3
 
 *REFORMADA [N. DE E. CON SUS INCISOS], P.O. 26 DE DICIEMBRE DE 2024*
 
-Por los servicios prestados en materia de transporte y movilidad de pasajeros y carga en sus diversas modalidades, de conformidad con la legislación aplicable, se causarán y pagarán los siguientes derechos:
+XXIV. Por los servicios prestados en materia de transporte y movilidad de pasajeros y carga en sus diversas modalidades, de conformidad con la legislación aplicable, se causarán y pagarán los siguientes derechos:
 
 Concepto Unidades de Medidas y Actualización
 
-Por el estudio para la solicitud de concesión de servicio público de transporte de pasajeros y carga en las modalidades de autobuses, colectivos, taxis, carga en general, grúas, BRT, DRT y servicio mixto. 50
+a) Por el estudio para la solicitud de concesión de servicio público de transporte de pasajeros y carga en las modalidades de autobuses, colectivos, taxis, carga en general, grúas, BRT, DRT y servicio mixto. 50
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2025*
 
-Por el estudio para la solicitud de concesión de servicio especializado de transporte para la modalidad de mototaxis. 25
+b) Por el estudio para la solicitud de concesión de servicio especializado de transporte para la modalidad de mototaxis. 25
 
-Por el otorgamiento de una concesión de servicio público de transporte, a solicitud de la parte interesada, en las modalidades de autobuses, colectivos, taxis, carga en general y grúas. 40
+c) Por el otorgamiento de una concesión de servicio público de transporte, a solicitud de la parte interesada, en las modalidades de autobuses, colectivos, taxis, carga en general y grúas. 40
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2025*
 
-Por el otorgamiento de una concesión de servicio público de transporte, a solicitud de la parte interesada, para la modalidad de mototaxis. 20
+d) Por el otorgamiento de una concesión de servicio público de transporte, a solicitud de la parte interesada, para la modalidad de mototaxis. 20
 
-Por el otorgamiento de una concesión en la modalidad de BRT o DRT. 4820
+e) Por el otorgamiento de una concesión en la modalidad de BRT o DRT. 4820
 
-Por el otorgamiento de la concesión en la modalidad de servicio mixto. 20
+f) Por el otorgamiento de la concesión en la modalidad de servicio mixto. 20
 
-Por la próroga (sic) de una concesión de servicio público de transporte de pasajeros y carga, en las modalidades de autobuses, colectivos, taxis, carga en general y grúas. 40
+g) Por la próroga (sic) de una concesión de servicio público de transporte de pasajeros y carga, en las modalidades de autobuses, colectivos, taxis, carga en general y grúas. 40
 
-Por la prórroga de una concesión del servicio de transporte público en la modalidad de mototaxis. 8
+h) Por la prórroga de una concesión del servicio de transporte público en la modalidad de mototaxis. 8
 
-Por la prórroga de una concesión del servicio público de transporte, en la modalidad de BRT o DRT. 4820
+i) Por la prórroga de una concesión del servicio público de transporte, en la modalidad de BRT o DRT. 4820
 
-Por la prórroga de una concesión del servicio público de transporte, en la modalidad de servicio mixto. 20
+j) Por la prórroga de una concesión del servicio público de transporte, en la modalidad de servicio mixto. 20
 
-Por la expedición de un nuevo
+k) Por la expedición de un nuevo
 
 ### Título · de concesión de servicio público
 
@@ -1869,15 +1869,15 @@ Por los servicios prestados en materia de Actividades de Agentes Inmobiliarios, 
 
 Concepto Unidades de Medida y Actualización
 
-Por inscripción en el Registro Estatal de Agentes
+I. Por inscripción en el Registro Estatal de Agentes
 
 Inmobiliarios y expedición de acreditaciones como
 
 Agente inmobiliario 12
 
-Por Renovación de Acreditación como Agente inmobiliario. 12
+II. Por Renovación de Acreditación como Agente inmobiliario. 12
 
-Reposición por extravío o destrucción de la
+III. Reposición por extravío o destrucción de la
 
 Acreditación como Agente inmobiliario 10
 
@@ -1889,25 +1889,25 @@ Por los servicios prestados en materia de Protección Civil de conformidad con l
 
 CONCEPTO Unidades de Medida y Actualización
 
-Elaboración de Dictámenes de
+I. Elaboración de Dictámenes de
 
 Análisis de Peligro o Riesgo. 48
 
-Revisión de Dictámenes de Análisis de Peligro o Riesgo elaborados por
+II. Revisión de Dictámenes de Análisis de Peligro o Riesgo elaborados por
 
 Municipios o por Terceros Acreditados. 8
 
-Expedición de Constancias de Registro que se otorguen a las personas físicas capacitadoras e instructores en materia de protección civil. 35
+III. Expedición de Constancias de Registro que se otorguen a las personas físicas capacitadoras e instructores en materia de protección civil. 35
 
-Prorroga/revalidación de
+IV. Prorroga/revalidación de
 
 Constancias de Registro que se otorguen a las personas físicas capacitadoras e instructores en materia de protección civil. 20
 
-Expedición de Constancias de
+V. Expedición de Constancias de
 
 Registro que se otorguen a las empresas capacitadoras e instructores en materia de protección civil. 45
 
-Prórroga/revalidación de
+VI. Prórroga/revalidación de
 
 Constancias de Registro que se otorguen a las empresas capacitadoras e instructores en materia de protección civil 25
 
@@ -1919,39 +1919,39 @@ Por los servicios que proporciona la Secretaría de Protección y Seguridad Ciud
 
 Concepto Unidades de Medida y Actualización
 
-Para regular la prestación de servicios de empresas de seguridad privada:
+I. Para regular la prestación de servicios de empresas de seguridad privada:
 
-Por la inscripción y autorización expedida por la Unidad de Registro
+a) Por la inscripción y autorización expedida por la Unidad de Registro
 
 Estatal de Empresas, Personal y
 
 Equipo de Seguridad Privada en sus distintas modalidades. 30
 
-Por la Revalidación de la Autorización expedida por la Unidad de Registro
+b) Por la Revalidación de la Autorización expedida por la Unidad de Registro
 
 Estatal de Empresas, Personal y
 
 Equipo de Seguridad Privada en sus distintas modalidades. 20
 
-Por la consulta de antecedentes policiales y la inscripción en el
+c) Por la consulta de antecedentes policiales y la inscripción en el
 
 Registro Nacional del Personal de
 
 Seguridad Pública mediante la expedición de la Clave Única de Identificación Permanente del personal operativo que preste servicios de seguridad privada. 3
 
-Por la autorización a empresas de seguridad privada, para el uso de torretas color ámbar, verde o la combinación de éstos, a vehículos utilitarios de las empresas de seguridad privada por el período de un año. 20
+d) Por la autorización a empresas de seguridad privada, para el uso de torretas color ámbar, verde o la combinación de éstos, a vehículos utilitarios de las empresas de seguridad privada por el período de un año. 20
 
-Para regular la prestación de servicios de las escuelas e instructores de manejo de vehículos:
+II. Para regular la prestación de servicios de las escuelas e instructores de manejo de vehículos:
 
-Por la expedición del permiso oficial de funcionamiento de escuelas de manejo. 70
+a) Por la expedición del permiso oficial de funcionamiento de escuelas de manejo. 70
 
-Por la revalidación del permiso oficial de funcionamiento de escuelas de manejo. 60
+b) Por la revalidación del permiso oficial de funcionamiento de escuelas de manejo. 60
 
-Expedición de constancia de verificación vehicular y revisión mecánica por cada vehículo registrado de las escuelas de manejo. 15
+c) Expedición de constancia de verificación vehicular y revisión mecánica por cada vehículo registrado de las escuelas de manejo. 15
 
-Expedición de constancia de verificación física de bienes y cumplimiento de requisitos de seguridad de las instalaciones. 15
+d) Expedición de constancia de verificación física de bienes y cumplimiento de requisitos de seguridad de las instalaciones. 15
 
-Constancia de certificación como instructor de escuelas de manejo. 15
+e) Constancia de certificación como instructor de escuelas de manejo. 15
 
 #### Capítulo VIII · EXPEDICIÓN Y REVALIDACIÓN DE LICENCIAS Y PERMISOS EN MATERIA DE BEBIDAS ALCOHÓLICAS
 
@@ -1963,23 +1963,23 @@ Por la expedición de licencias para la distribución, almacenamiento, venta y c
 
 TARIFA Unidades de Medida y Actualización
 
-Restaurante, Hotel y Motel, Distribuidora, Bodega,
+I. Restaurante, Hotel y Motel, Distribuidora, Bodega,
 
 Almacén, Deposito y Casino. 2650
 
-Cabaret o Centro Nocturno, Discoteca, Bar y Cantina. 2900
+II. Cabaret o Centro Nocturno, Discoteca, Bar y Cantina. 2900
 
-Charrería. 2240
+III. Charrería. 2240
 
-Salón cerveza, Salón Baile, Billar o Boliche. 1965
+IV. Salón cerveza, Salón Baile, Billar o Boliche. 1965
 
-Licorería, Agencia y Subagencia, Minisúper, Tienda de Conveniencia, Franquicia, Expendio y Botanero. 2522
+V. Licorería, Agencia y Subagencia, Minisúper, Tienda de Conveniencia, Franquicia, Expendio y Botanero. 2522
 
-Minisúper Local, Tienda de Abarrotes, Lonchería y
+VI. Minisúper Local, Tienda de Abarrotes, Lonchería y
 
 Coctelería. 1620
 
-Supermercado. 3400
+VII. Supermercado. 3400
 
 *REFORMADO, P.O. 26 DE DICIEMBRE DE 2024*
 
@@ -2003,17 +2003,17 @@ TARIFA
 
 Unidades de Medida y Actualización
 
-Cabaret o Centro Nocturno,
+I. Cabaret o Centro Nocturno,
 
 Bar, Cantina, Casino 22
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2023*
 
-Discoteca, Salón Cerveza, Salón de Baile,
+II. Discoteca, Salón Cerveza, Salón de Baile,
 
 Restaurante, Distribuidora, Bodega, Almacén, Hotel y Motel, Billar o Boliche, Supermercados, Franquicia. 20
 
-Licorería, Minisúper, Tienda de Conveniencia,
+III. Licorería, Minisúper, Tienda de Conveniencia,
 
 Agencia o Subagencia, Depósito, Expendio y
 
@@ -2021,9 +2021,9 @@ Batanero, Fabrica de Bebidas
 
 Alcohólicas 14
 
-Lonchería, Coctelería, Minisúper Local y Tienda de Abarrotes 10
+IV. Lonchería, Coctelería, Minisúper Local y Tienda de Abarrotes 10
 
-Charrería 6
+V. Charrería 6
 
 ###### Artículo 76.
 
@@ -2033,23 +2033,23 @@ Por revalidación de licencias para la distribución, almacenamiento, venta y co
 
 TARIFA Unidades de Medida y Actualización
 
-Restaurante, Hotel y Motel, Distribuidora, Bodega,
+I. Restaurante, Hotel y Motel, Distribuidora, Bodega,
 
 Almacén, Depósito, Salón Cerveza, Salón de Baile,
 
 Cantina, Boliche y Casino. 94
 
-Cabaret o Centro Nocturno, Discoteca, y Bar. 152
+II. Cabaret o Centro Nocturno, Discoteca, y Bar. 152
 
-Licorería, Agencia y Subagencia, Minisúper, Tienda de Conveniencia, Franquicia, Expendio y Botanero. 66
+III. Licorería, Agencia y Subagencia, Minisúper, Tienda de Conveniencia, Franquicia, Expendio y Botanero. 66
 
-Minisúper Local, Tienda de Abarrotes, Lonchería,
+IV. Minisúper Local, Tienda de Abarrotes, Lonchería,
 
 Coctelería, y Billar. 55
 
-Supermercado 212
+V. Supermercado 212
 
-Charrería 34
+VI. Charrería 34
 
 ###### Artículo 77.
 
@@ -2067,19 +2067,19 @@ Por la autorización de modificaciones o adecuaciones y demás movimientos tales
 
 Tarifa Unidades de Medida y Actualización
 
-Por duplicado de licencia 26
+I. Por duplicado de licencia 26
 
-Por cambio de domicilio de la licencia 300
+II. Por cambio de domicilio de la licencia 300
 
-Por reposición de una licencia 40
+III. Por reposición de una licencia 40
 
-Por cambio o ampliación de giro de la licencia 300
+IV. Por cambio o ampliación de giro de la licencia 300
 
-Por cambio de razón social 300
+V. Por cambio de razón social 300
 
-Por arrendamiento o comodato, anualmente 250
+VI. Por arrendamiento o comodato, anualmente 250
 
-Permiso especial por fallecimiento de la o el titular 26
+VII. Permiso especial por fallecimiento de la o el titular 26
 
 ###### Artículo 79.
 
@@ -2109,23 +2109,23 @@ Para la determinación de las condiciones socioeconómicas de los usuarios de lo
 
 En la aplicación de las cuotas de los derechos por servicios prestados por instituciones de salud pública a que refiere el artículo 79-D de esta Ley, deberán observarse los siguientes aspectos específicos:
 
-Las cuotas de recuperación que obtenga el Estado por los servicios públicos de salud serán destinadas para los programas y apoyos de asistencia médica y de rehabilitación en el Estado.
+I. Las cuotas de recuperación que obtenga el Estado por los servicios públicos de salud serán destinadas para los programas y apoyos de asistencia médica y de rehabilitación en el Estado.
 
 *REFORMADA, P.O. 16 DE DICIEMBRE DE 2021*
 
-Los servicios de salud, medicamentos e insumos que se otorguen a personas sin seguridad social serán gratuitos, y se regirán por lo establecido en el Título Tercero Bis de la Ley General de Salud y el Acuerdo de Coordinación que para tal efecto se haya celebrado con el Instituto de Salud para el Bienestar.
+II. Los servicios de salud, medicamentos e insumos que se otorguen a personas sin seguridad social serán gratuitos, y se regirán por lo establecido en el Título Tercero Bis de la Ley General de Salud y el Acuerdo de Coordinación que para tal efecto se haya celebrado con el Instituto de Salud para el Bienestar.
 
-Los servicios de salud y atención médica que se presten derivados de los acuerdos o convenios que se celebren con otras instituciones, se sujetarán a las cuotas pactadas en los mismos.
+III. Los servicios de salud y atención médica que se presten derivados de los acuerdos o convenios que se celebren con otras instituciones, se sujetarán a las cuotas pactadas en los mismos.
 
-Los ingresos que se obtengan por concepto de medicamentos y material de curación, se aplicarán en esos mismos rubros y en las unidades que los generen.
+IV. Los ingresos que se obtengan por concepto de medicamentos y material de curación, se aplicarán en esos mismos rubros y en las unidades que los generen.
 
-El costo de los paquetes incluye el servicio, medicamentos y material de curación.
+V. El costo de los paquetes incluye el servicio, medicamentos y material de curación.
 
-Los servicios de salud y atención médica que se presten a los internos derivados de los acuerdos o convenios que se celebren con la Secretaría de Seguridad Pública, se sujetarán a las cuotas pactadas en los mismos.
+VI. Los servicios de salud y atención médica que se presten a los internos derivados de los acuerdos o convenios que se celebren con la Secretaría de Seguridad Pública, se sujetarán a las cuotas pactadas en los mismos.
 
-La recaudación de estas cuotas de recuperación se hará a través de las ventanillas de la Secretaría de Finanzas y se remitirá al Instituto de Servicios Descentralizados de Salud Pública para que, a su vez, otorgue lo que corresponda a la Administración de la Beneficencia Pública, conforme a lo establecido en su acuerdo de creación.
+VII. La recaudación de estas cuotas de recuperación se hará a través de las ventanillas de la Secretaría de Finanzas y se remitirá al Instituto de Servicios Descentralizados de Salud Pública para que, a su vez, otorgue lo que corresponda a la Administración de la Beneficencia Pública, conforme a lo establecido en su acuerdo de creación.
 
-El procedimiento y los tiempos para que la Secretaría de Finanzas remita lo recaudado por concepto de cuotas de recuperación se sujetará al convenio de Coordinación que celebren la Secretaría de Finanzas de la Administración Pública Estatal y el Instituto Descentralizado de Servicios de Salud Pública del Estado de Campeche.
+VIII. El procedimiento y los tiempos para que la Secretaría de Finanzas remita lo recaudado por concepto de cuotas de recuperación se sujetará al convenio de Coordinación que celebren la Secretaría de Finanzas de la Administración Pública Estatal y el Instituto Descentralizado de Servicios de Salud Pública del Estado de Campeche.
 
 ###### Artículo 79-D.
 
@@ -2149,97 +2149,97 @@ NOMBRE DEL SERVICIO UMA
 
 SERVICIOS DE EDUCACIÓN
 
-Por solicitud de RVOE de tipo superior 333.08
+I. Por solicitud de RVOE de tipo superior 333.08
 
-Cambios a cada plan y programa de estudio de tipo superior con reconocimiento de validez oficial 54.48
+II. Cambios a cada plan y programa de estudio de tipo superior con reconocimiento de validez oficial 54.48
 
-Cambio o ampliación de domicilio, o establecimiento de un plantel adicional, respecto de cada plan de estudios con reconocimiento de validez oficial 47.62
+III. Cambio o ampliación de domicilio, o establecimiento de un plantel adicional, respecto de cada plan de estudios con reconocimiento de validez oficial 47.62
 
-Por solicitud, estudio y resolución del trámite de autorización para impartir educación preescolar, primaria, secundaria, normal y demás para la formación de maestros, sea cual fuere la modalidad 86.85
+IV. Por solicitud, estudio y resolución del trámite de autorización para impartir educación preescolar, primaria, secundaria, normal y demás para la formación de maestros, sea cual fuere la modalidad 86.85
 
-Por solicitud, estudio y resolución del trámite de reconocimiento de validez oficial de estudios de los niveles medio superior o equivalente y de formación para el trabajo, sea cual fuere la modalidad 86.85
+V. Por solicitud, estudio y resolución del trámite de reconocimiento de validez oficial de estudios de los niveles medio superior o equivalente y de formación para el trabajo, sea cual fuere la modalidad 86.85
 
-Exámenes profesionales o de grado de tipo superior 2.73
+VI. Exámenes profesionales o de grado de tipo superior 2.73
 
-Exámenes profesionales o de grado de tipo medio superior 1.38
+VII. Exámenes profesionales o de grado de tipo medio superior 1.38
 
-Exámenes a título de suficiencia de educación secundaria y de educación media superior 0.31
+VIII. Exámenes a título de suficiencia de educación secundaria y de educación media superior 0.31
 
-Exámenes a título de suficiencia de tipo superior, por materia 1
+IX. Exámenes a título de suficiencia de tipo superior, por materia 1
 
-Exámenes extraordinarios, por materia de educación secundaria y de educación media superior 0.25
+X. Exámenes extraordinarios, por materia de educación secundaria y de educación media superior 0.25
 
-Exámenes extraordinarios, por materia de tipo superior 1
+XI. Exámenes extraordinarios, por materia de tipo superior 1
 
-Expedición de duplicado de certificados de terminación de estudios de educación básica y educación media superior 0.64
+XII. Expedición de duplicado de certificados de terminación de estudios de educación básica y educación media superior 0.64
 
-Expedición de duplicado de certificados de terminación de estudios de tipo superior 2.02
+XIII. Expedición de duplicado de certificados de terminación de estudios de tipo superior 2.02
 
-Revisión de certificados de estudio, por grado escolar de educación básica y educación media superior 0.16
+XIV. Revisión de certificados de estudio, por grado escolar de educación básica y educación media superior 0.16
 
-Revisión de certificados de estudio, por grado escolar de tipo superior 0.53
+XV. Revisión de certificados de estudio, por grado escolar de tipo superior 0.53
 
-Revalidación de estudios de educación básica 0.43
+XVI. Revalidación de estudios de educación básica 0.43
 
-Revalidación de estudios de educación media-superior 4.4
+XVII. Revalidación de estudios de educación media-superior 4.4
 
-Revalidación de estudios de educación superior 13.24
+XVIII. Revalidación de estudios de educación superior 13.24
 
-Equivalencia de estudios de educación media-superior 4.4
+XIX. Equivalencia de estudios de educación media-superior 4.4
 
-Equivalencia de estudios de educación superior 13.24
+XX. Equivalencia de estudios de educación superior 13.24
 
-Inspección y vigilancia de establecimiento educativo particular, por alumno inscrito en ejercicio escolar de educación media superior 0.47
+XXI. Inspección y vigilancia de establecimiento educativo particular, por alumno inscrito en ejercicio escolar de educación media superior 0.47
 
-Inspección y vigilancia de establecimiento educativo particular, por alumno inscrito en cada ejercicio escolar de educación secundaria 0.46
+XXII. Inspección y vigilancia de establecimiento educativo particular, por alumno inscrito en cada ejercicio escolar de educación secundaria 0.46
 
-Inspección y vigilancia de establecimiento educativo particular, por alumno inscrito en cada ejercicio escolar de educación primaria 0.1
+XXIII. Inspección y vigilancia de establecimiento educativo particular, por alumno inscrito en cada ejercicio escolar de educación primaria 0.1
 
-Inspección y vigilancia de establecimiento educativo particular, por alumno inscrito en cada ejercicio escolar de educación preescolar 0.1
+XXIV. Inspección y vigilancia de establecimiento educativo particular, por alumno inscrito en cada ejercicio escolar de educación preescolar 0.1
 
-Inspección y vigilancia de establecimiento educativo particular, por alumno inscrito en cada ejercicio escolar de educación superior 1.24
+XXV. Inspección y vigilancia de establecimiento educativo particular, por alumno inscrito en cada ejercicio escolar de educación superior 1.24
 
-Expedición de duplicado de certificados de terminación de estudios de escuelas estatales de educación media superior
+XXVI. Expedición de duplicado de certificados de terminación de estudios de escuelas estatales de educación media superior
 
 (ANGLI LARA) 18.61
 
-Exámenes extraordinarios por materia en preparatorias estatales de educación media superior (ANGLI LARA) 1.86
+XXVII. Exámenes extraordinarios por materia en preparatorias estatales de educación media superior (ANGLI LARA) 1.86
 
-Expedición de duplicado de credencial de escuelas estatales de educación media superior (ANGLI LARA) 1.24
+XXVIII. Expedición de duplicado de credencial de escuelas estatales de educación media superior (ANGLI LARA) 1.24
 
-Expedición de duplicado de certificado parcial de estudios de escuelas estatales de educación media superior (ANGLI LARA) 7.44
+XXIX. Expedición de duplicado de certificado parcial de estudios de escuelas estatales de educación media superior (ANGLI LARA) 7.44
 
-Expedición de constancia de estudios de escuelas estatales de educación media superior (ANGLI LARA) 0.74
+XXX. Expedición de constancia de estudios de escuelas estatales de educación media superior (ANGLI LARA) 0.74
 
-Cuota de inscripción por semestre de escuelas estatales de educación media superior
+XXXI. Cuota de inscripción por semestre de escuelas estatales de educación media superior
 
 (ANGLI LARA) 40.32
 
-Expedición de duplicado de certificados de terminación de estudios de escuelas estatales de educación media superior
+XXXII. Expedición de duplicado de certificados de terminación de estudios de escuelas estatales de educación media superior
 
 (CHAMPOTÓN) 4.34
 
-Exámenes extraordinarios por materia en preparatorias estatales de educación media superior (CHAMPOTÓN) 0.87
+XXXIII. Exámenes extraordinarios por materia en preparatorias estatales de educación media superior (CHAMPOTÓN) 0.87
 
-Expedición de duplicado de certificados parcial de estudios de escuelas estatales de educación media superior (CHAMPOTÓN) 4.34
+XXXIV. Expedición de duplicado de certificados parcial de estudios de escuelas estatales de educación media superior (CHAMPOTÓN) 4.34
 
-Expedición de constancia de estudios de escuelas estatales de educación media superior
+XXXV. Expedición de constancia de estudios de escuelas estatales de educación media superior
 
 (CHAMPOTÓN) 0.25
 
-Exámenes de regularización por materia en preparatorias estatales de educación media superior (CHAMPOTÓN) 1.86
+XXXVI. Exámenes de regularización por materia en preparatorias estatales de educación media superior (CHAMPOTÓN) 1.86
 
-Cuota de inscripción por semestre de escuelas estatales de educación media superior
-
-(CHAMPOTÓN) 1.24
-
-Cuota de colegiatura mensual de escuelas estatales de educación media superior
+XXXVII. Cuota de inscripción por semestre de escuelas estatales de educación media superior
 
 (CHAMPOTÓN) 1.24
 
-Registro de Colegio de Profesionistas 49.63
+XXXVIII. Cuota de colegiatura mensual de escuelas estatales de educación media superior
 
-Registro de Establecimiento Educativo
+(CHAMPOTÓN) 1.24
+
+XXXIX. Registro de Colegio de Profesionistas 49.63
+
+XL. Registro de Establecimiento Educativo
 
 Legalmente Autorizado para Expedir Títulos
 
@@ -2247,21 +2247,21 @@ Profesionales, Diplomas de Especialidad o
 
 Grados Académicos 6.2
 
-Registro de Título Electrónico 6.2
+XLI. Registro de Título Electrónico 6.2
 
-Cotejo y Revisión de Documentos Para
+XLII. Cotejo y Revisión de Documentos Para
 
 Expedición De Títulos 18.61
 
-Enmienda al Registro Profesional en relación con Colegios de Profesionistas 3.1
+XLIII. Enmienda al Registro Profesional en relación con Colegios de Profesionistas 3.1
 
-Enmienda al Registro Profesional en relación con Establecimiento Educativo 3.1
+XLIV. Enmienda al Registro Profesional en relación con Establecimiento Educativo 3.1
 
-Enmienda al Registro Profesional en relación con el Título Profesional o Grado
+XLV. Enmienda al Registro Profesional en relación con el Título Profesional o Grado
 
 Académico 1.24
 
-Enmienda al Registro Profesional
+XLVI. Enmienda al Registro Profesional
 
 Inscripción de Asociado a un Colegio de
 
@@ -2269,11 +2269,11 @@ Profesionistas que no figuren en el Registro
 
 Original 0.31
 
-Enmienda al Registro Profesional en relación con Federaciones de Colegios de
+XLVII. Enmienda al Registro Profesional en relación con Federaciones de Colegios de
 
 Profesionistas 3.1
 
-Enmienda al Registro Profesional
+XLVIII. Enmienda al Registro Profesional
 
 Inscripción de Asociado a una Federación de
 
@@ -2281,115 +2281,115 @@ Colegios de Profesionistas que no figure en el
 
 Registro Original 3.1
 
-Renovación del Consejo Directivo de un
+XLIX. Renovación del Consejo Directivo de un
 
 Colegio 4.96
 
-Cambio de Domicilio de Colegio de
+L. Cambio de Domicilio de Colegio de
 
 Profesionistas 3.1
 
-Expedición de Autorización Provisional para
+LI. Expedición de Autorización Provisional para
 
 Ejercer por estar el Título Profesional en Trámite o como Pasante 2.48
 
-Constancias de Antecedentes Profesionales 1.86
+LII. Constancias de Antecedentes Profesionales 1.86
 
-Registro de Federación de Colegios de
+LIII. Registro de Federación de Colegios de
 
 Profesionistas 62.03
 
-Renovación de Consejo de Federación de
+LIV. Renovación de Consejo de Federación de
 
 Colegios de Profesionistas 6.2
 
-Registro de Firmas 1.24
+LV. Registro de Firmas 1.24
 
-Registro de Sellos 1.24
+LVI. Registro de Sellos 1.24
 
-Registro de Consejo de Certificación de
+LVII. Registro de Consejo de Certificación de
 
 Especialidades 4.96
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2023*
 
-Duplicado de credencial (PREPARATORIA
+LVIII. Duplicado de credencial (PREPARATORIA
 
 ABIERTA); 0.63
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2023*
 
-Solicitud de examen (PREPARATORIA
+LIX. Solicitud de examen (PREPARATORIA
 
 ABIERTA); 0.96
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2023*
 
-Duplicado del certificado de terminación de estudios
+LX. Duplicado del certificado de terminación de estudios
 
 (PREPARATORIA) 1.45
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2023*
 
-Inscripción (PREPARATORIA ABIERTA); 3.37
+LXI. Inscripción (PREPARATORIA ABIERTA); 3.37
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2023*
 
-Constancia de inscripción (PREPARATORIA
+LXII. Constancia de inscripción (PREPARATORIA
 
 ABIERTA); 0.96
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2023*
 
-Copia de solicitud de examen (PREPARATORIA
+LXIII. Copia de solicitud de examen (PREPARATORIA
 
 ABIERTA); 0.48
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2023*
 
-Impresión de historial académico
+LXIV. Impresión de historial académico
 
 (PREPARATORIA ABIERTA); 0.48
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2023*
 
-Actualización de historial y búsqueda
+LXV. Actualización de historial y búsqueda
 
 (PREPARATORIA ABIERTA); 0.96
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2023*
 
-Renuncia de calificaciones (PREPARATORIA
+LXVI. Renuncia de calificaciones (PREPARATORIA
 
 ABIERTA); 0.96
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2023*
 
-Cambio de área (PREPARATORIA ABIERTA); 0.96
+LXVII. Cambio de área (PREPARATORIA ABIERTA); 0.96
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2023*
 
-Reactivación (PREPARATORIA ABIERTA); 1.45
+LXVIII. Reactivación (PREPARATORIA ABIERTA); 1.45
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2023*
 
-Constancia de certificación (PREPARATORIA
+LXIX. Constancia de certificación (PREPARATORIA
 
 ABIERTA); 0.96
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2023*
 
-Autenticación de certificado (PREPARATORIA
+LXX. Autenticación de certificado (PREPARATORIA
 
 ABIERTA); 0.96
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2023*
 
-Cotejo de copias (PREPARATORIA ABIERTA), y 1.45
+LXXI. Cotejo de copias (PREPARATORIA ABIERTA), y 1.45
 
 *ADICIONADA, P.O. 26 DE DICIEMBRE DE 2023*
 
-Recuperación documento electrónico de certificación (PREPARATORIA ABIERTA). 1.93
+LXXII. Recuperación documento electrónico de certificación (PREPARATORIA ABIERTA). 1.93
 
 #### Capítulo XI · DE LOS SERVICIOS PRESTADOS POR EL PERIÓDICO OFICIAL DEL ESTADO
 
@@ -2411,23 +2411,23 @@ Los pagos que deban efectuar los interesados ingresarán a la oficina recaudador
 
 Los derechos que se pagarán por las publicaciones que se realicen en el Periódico Oficial del Estado serán los siguientes:
 
-Por publicación Unidades de Medida y
+I. Por publicación Unidades de Medida y
 
 Actualización
 
-Anual 1,000
+a) Anual 1,000
 
-Por plana entera 15.38
+b) Por plana entera 15.38
 
-Por media plana 7.69
+c) Por media plana 7.69
 
-Por cuarto de plana 3.84
+d) Por cuarto de plana 3.84
 
-La expedición de copias certificadas de las ediciones publicadas
+II. La expedición de copias certificadas de las ediciones publicadas
 
-Por la primera hoja 1.53
+a) Por la primera hoja 1.53
 
-Por las subsiguientes.1
+b) Por las subsiguientes.1
 
 ###### Artículo 79-I.
 
@@ -2447,13 +2447,13 @@ Los Poderes Legislativo y Judicial, así como las Secretarías, Dependencias y E
 
 Se consideran Productos los ingresos que perciba el Estado por los siguientes actos:
 
-Uso, aprovechamiento o enajenación de bienes de dominio privado del Estado, de conformidad con las disposiciones legales aplicables;
+I. Uso, aprovechamiento o enajenación de bienes de dominio privado del Estado, de conformidad con las disposiciones legales aplicables;
 
-Intereses financieros;
+II. Intereses financieros;
 
-Las contraprestaciones por los servicios que preste el Estado en sus funciones de derecho privado; e
+III. Las contraprestaciones por los servicios que preste el Estado en sus funciones de derecho privado; e
 
-Ingresos por la enajenación de bienes muebles e inmuebles no sujetos al régimen de dominio público.
+IV. Ingresos por la enajenación de bienes muebles e inmuebles no sujetos al régimen de dominio público.
 
 Los bienes que integran el patrimonio del Estado son inalienables, imprescriptibles e inembargables, y no podrán ser objeto de gravamen alguno. Dichos bienes sólo podrán enajenarse en los términos de la Ley de Bienes del Estado de Campeche y de sus Municipios y, en su caso, la Ley para el Fomento de las Actividades Económicas y Empresariales en el Estado de Campeche y demás leyes aplicables.
 
@@ -2577,13 +2577,13 @@ El cheque recibido por las autoridades fiscales que sea presentado en tiempo y n
 
 Se consideran asimismo aprovechamientos:
 
-Las concesiones y contratos;
+I. Las concesiones y contratos;
 
-Las indemnizaciones a favor del Estado; y
+II. Las indemnizaciones a favor del Estado; y
 
 *REFORMADA, P.O. DE 27 DE DICIEMBRE DE 2019*
 
-Aportación a cargo de contratistas y destajistas que realicen obras en el Estado por el 1% sobre el pago de cada una, para obras y acciones de beneficio social.
+III. Aportación a cargo de contratistas y destajistas que realicen obras en el Estado por el 1% sobre el pago de cada una, para obras y acciones de beneficio social.
 
 ### Título QUINTO bis · DE LOS INGRESOS POR VENTA DE BIENES, PRESTACIÓN DE SERVICIOS Y OTROS INGRESOS
 
@@ -2595,23 +2595,23 @@ Aportación a cargo de contratistas y destajistas que realicen obras en el Estad
 
 Se consideran ingresos por ventas de bienes, prestaciones de servicios y otros ingresos, a los ingresos propios obtenidos por las instituciones públicas de seguridad social, las Empresas Productivas del Estado, las Entidades de la Administración Pública Paraestatal, los Poderes Legislativo y Judicial y los Órganos Autónomos, por sus actividades de producción, comercialización o prestación de servicios; así como otros ingresos por sus actividades diversas no inherentes a su operación que generen recursos, de acuerdo con los siguientes conceptos:
 
-Ingresos por ventas de bienes y prestación de servicios de instituciones públicas de seguridad social;
+I. Ingresos por ventas de bienes y prestación de servicios de instituciones públicas de seguridad social;
 
-Ingresos por ventas de bienes y prestación de servicios de empresas productivas del Estado;
+II. Ingresos por ventas de bienes y prestación de servicios de empresas productivas del Estado;
 
-Ingresos por ventas de bienes y prestación de servicios de entidades paraestatales y fideicomisos no empresariales y no financieros;
+III. Ingresos por ventas de bienes y prestación de servicios de entidades paraestatales y fideicomisos no empresariales y no financieros;
 
-Ingresos por ventas de bienes y prestación de servicios de entidades paraestatales empresariales no financieras con participación Estatal mayoritaria;
+IV. Ingresos por ventas de bienes y prestación de servicios de entidades paraestatales empresariales no financieras con participación Estatal mayoritaria;
 
-Ingresos por ventas de bienes y prestación de servicios de entidades paraestatales empresariales financieras monetarias con participación Estatal mayoritaria;
+V. Ingresos por ventas de bienes y prestación de servicios de entidades paraestatales empresariales financieras monetarias con participación Estatal mayoritaria;
 
-Ingresos por ventas de bienes y prestación de servicios de entidades paraestatales empresariales financieras no monetarias con participación Estatal mayoritaria;
+VI. Ingresos por ventas de bienes y prestación de servicios de entidades paraestatales empresariales financieras no monetarias con participación Estatal mayoritaria;
 
-Ingresos por ventas de bienes y prestación de servicios de Fideicomisos Financieros Públicos con participación Estatal mayoritaria;
+VII. Ingresos por ventas de bienes y prestación de servicios de Fideicomisos Financieros Públicos con participación Estatal mayoritaria;
 
-Ingresos por ventas de bienes y prestación de servicios de los Poderes Legislativo y Judicial, y de los órganos autónomos; y
+VIII. Ingresos por ventas de bienes y prestación de servicios de los Poderes Legislativo y Judicial, y de los órganos autónomos; y
 
-Otros Ingresos.
+IX. Otros Ingresos.
 
 ### Título SEXTO · DE LOS ACCESORIOS
 
